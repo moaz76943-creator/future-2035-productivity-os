@@ -116,5 +116,15 @@
       "birds_insects": "Birds and insects",
       "sea_life": "Sea life"
     }
+  },
+  "verbs": {
+    "en": "Verb conjugation",
+    "emoji": "🔤",
+    "subs": {
+      "present": "Present tense",
+      "past": "Past tense",
+      "future": "Future tense",
+      "commands": "Commands"
+    }
   }
 }

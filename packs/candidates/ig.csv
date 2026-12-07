@@ -1,0 +1,661 @@
+lang,id,lvl,pos,main,sub,ar,target
+ig,ig_0003,1,adj,home,colors,أخضر,akwụkwọ ndụ
+ig,ig_0005,1,adj,home,colors,أبيض,ọcha
+ig,ig_0006,1,adj,home,colors,أسود,ojii
+ig,ig_0012,3,adj,home,colors,ذهبي,ọla edo
+ig,ig_0013,3,adj,home,colors,فضي,ọla ọcha
+ig,ig_0014,3,adj,home,colors,لون فاتح,agba dị ọcha
+ig,ig_0015,3,adj,home,colors,لون داكن,agba gbara ọchịchịrị
+ig,ig_0016,1,n,home,kitchen,مطبخ,kitchin
+ig,ig_0021,2,n,home,kitchen,قدر طبخ,ite esi nri
+ig,ig_0022,2,n,home,kitchen,مقلاة,efere ighe nri
+ig,ig_0024,2,n,home,kitchen,صينية,efere nkpọrọ
+ig,ig_0025,3,n,home,kitchen,لوح تقطيع,osisi ibe ihe
+ig,ig_0028,1,n,home,bathroom,منشفة,akwa nhicha ahụ
+ig,ig_0029,2,n,home,bathroom,فرشاة أسنان,ọcha eze
+ig,ig_0031,3,n,home,bathroom,حوض استحمام,efere ịsa ahụ
+ig,ig_0032,1,n,home,bedroom,غرفة نوم,ụlọ ihi ụra
+ig,ig_0034,1,n,home,bedroom,وسادة,ohiri isi
+ig,ig_0036,2,n,home,bedroom,خزانة ملابس,igbe uwe
+ig,ig_0037,3,n,home,bedroom,مرتبة سرير,matiresi akwa
+ig,ig_0038,1,n,home,living,غرفة معيشة,ụlọ mbata
+ig,ig_0044,2,n,home,appliances,مروحة,fann
+ig,ig_0048,1,n,life,produce,برتقال فاكهة,oroma ụtọ
+ig,ig_0050,1,n,life,produce,طماطم,tọmatọ
+ig,ig_0052,2,n,life,produce,جزر,karọt
+ig,ig_0054,3,n,life,produce,أناناس,nkwụ bekee
+ig,ig_0055,3,n,life,produce,بطيخ,anyụ mmiri
+ig,ig_0059,1,n,life,food_drink,بيضة,àkwá
+ig,ig_0069,2,n,life,spices_grains,فاصوليا,àgwà
+ig,ig_0070,2,n,life,spices_grains,زيت نباتي,mmanụ nri
+ig,ig_0071,3,n,life,spices_grains,زنجبيل,jinja
+ig,ig_0073,1,n,life,clothing,بنطال,uwe ogologo ọkpa
+ig,ig_0076,2,n,life,clothing,معطف,uwe oyi
+ig,ig_0083,3,n,life,body_health,راحة,ezumike
+ig,ig_0089,2,adj,life,family_traits,لطيف,ọma obi
+ig,ig_0090,3,adj,life,family_traits,مجتهد,ọrụ siri ike
+ig,ig_0093,1,n,study,school,قلم,mkpịsị akwụkwọ
+ig,ig_0097,2,n,study,school,مكتبة,ọba akwụkwọ
+ig,ig_0098,3,n,study,school,بحث,nchọpụta
+ig,ig_0103,3,n,study,office_tech,شبكة,netwọk
+ig,ig_0105,1,n,study,numbers_time,اثنان,abụọ
+ig,ig_0106,1,n,study,numbers_time,ثلاثة,atọ
+ig,ig_0107,1,n,study,numbers_time,أربعة,anọ
+ig,ig_0111,2,n,study,numbers_time,أسبوع,izu ụka
+ig,ig_0116,1,v,study,core_verbs,يقرأ,ịgụ akwụkwọ
+ig,ig_0117,1,v,study,core_verbs,يكتب,ide ihe
+ig,ig_0118,1,v,study,core_verbs,يتعلم,ịmụ ihe
+ig,ig_0119,1,v,study,core_verbs,يذهب,ịga
+ig,ig_0120,1,v,study,core_verbs,يأتي,ịbịa
+ig,ig_0121,1,v,study,core_verbs,يأكل,iri nri
+ig,ig_0122,1,v,study,core_verbs,يشرب,ịṅụ mmiri
+ig,ig_0123,1,v,study,core_verbs,ينام,ịrahụ ụra
+ig,ig_0124,2,v,study,core_verbs,يعمل,ịrụ ọrụ
+ig,ig_0125,2,v,study,core_verbs,يساعد,inyere aka
+ig,ig_0126,2,v,study,core_verbs,يفهم,ịghọta
+ig,ig_0127,2,v,study,core_verbs,يتذكر,icheta
+ig,ig_0128,2,v,study,core_verbs,يشرح,ịkọwa
+ig,ig_0129,2,v,study,core_verbs,يبدأ,ịmalite
+ig,ig_0130,2,v,study,core_verbs,ينهي,ịmecha
+ig,ig_0131,3,v,study,verbs_daily,يقرأ الآن,ọ na agụ akwụkwọ ugbu a
+ig,ig_0132,3,v,study,verbs_daily,قرأ أمس,ọ gụrụ akwụkwọ ụnyaahụ
+ig,ig_0133,3,v,study,verbs_daily,سيقرأ غداً,ọ ga agụ akwụkwọ echi
+ig,ig_0134,3,v,study,verbs_daily,يكتب الآن,ọ na ede ihe ugbu a
+ig,ig_0135,3,v,study,verbs_daily,كتب درساً,ọ dere ihe
+ig,ig_0136,3,v,study,verbs_daily,يتعلم بجد,ọ na amụ ihe nke ọma
+ig,ig_0137,3,v,study,verbs_daily,يدرس يومياً,ọ na amụ ihe kwa ụbọchị
+ig,ig_0138,3,v,study,verbs_daily,يستمع جيداً,ọ na ege ntị nke ọma
+ig,ig_0139,3,v,study,verbs_daily,يتحدث بوضوح,ọ na ekwu okwu doro anya
+ig,ig_0140,3,v,study,verbs_daily,يذهب مبكراً,ọ na aga n ụtụtụ
+ig,ig_0141,3,v,study,verbs_daily,يأكل ببطء,ọ na eri nri nwayọọ
+ig,ig_0142,3,v,study,verbs_daily,يشرب الماء,ọ na aṅụ mmiri
+ig,ig_0143,3,v,study,verbs_daily,ينام مبكراً,ọ na arahụ ụra n ụtụtụ
+ig,ig_0144,3,v,study,verbs_daily,يعمل بجدية,ọ na arụ ọrụ siri ike
+ig,ig_0145,3,v,study,verbs_daily,يساعد الآخرين,ọ na enyere ndị ọzọ aka
+ig,ig_0146,1,adv,study,grammar_links,هنا,ebe a
+ig,ig_0147,1,adv,study,grammar_links,هناك,ebe ahụ
+ig,ig_0148,1,adv,study,grammar_links,الآن,ugbu a
+ig,ig_0150,2,adv,study,grammar_links,دائماً,mgbe niile
+ig,ig_0153,2,adv,study,grammar_links,فقط,naanị
+ig,ig_0154,3,adv,study,grammar_links,لذلك,ya mere
+ig,ig_0155,3,adv,study,grammar_links,بوضوح,nke ọma
+ig,ig_0156,3,adv,study,grammar_links,خطوة بخطوة,nzọụkwụ site na nzọụkwụ
+ig,ig_0157,1,phr,study,polite_phrases,مرحباً,ndewo
+ig,ig_0158,1,phr,study,polite_phrases,صباح الخير,ụtụtụ ọma
+ig,ig_0159,1,phr,study,polite_phrases,مساء الخير,mgbede ọma
+ig,ig_0160,1,phr,study,polite_phrases,شكراً لك,daalụ
+ig,ig_0161,1,phr,study,polite_phrases,نعم,ee
+ig,ig_0162,1,phr,study,polite_phrases,لا,mba
+ig,ig_0163,2,phr,study,polite_phrases,كيف حالك,kedu ka ị mere
+ig,ig_0164,2,phr,study,polite_phrases,أنا بخير,ọ dị m mma
+ig,ig_0165,2,phr,study,polite_phrases,إلى اللقاء,ka e mesịa
+ig,ig_0166,3,phr,study,polite_phrases,أتمنى لك التوفيق,ana m achọrọ gị ọganihu
+ig,ig_0167,3,phr,study,polite_phrases,أشكرك جزيلاً,daalụ nke ukwuu
+ig,ig_0168,1,n,world,nature_weather,شمس,anyanwụ
+ig,ig_0169,1,n,world,nature_weather,مطر,mmiri ozuzo
+ig,ig_0170,1,n,world,nature_weather,سماء,elu igwe
+ig,ig_0176,1,adj,home,colors,أحمر فاتح,uhie dị ọcha
+ig,ig_0178,1,adj,home,colors,أخضر فاتح,akwụkwọ ndụ dị ọcha
+ig,ig_0180,2,adj,home,colors,أخضر داكن,akwụkwọ ndụ gbara ọchịchịrị
+ig,ig_0181,3,adj,home,colors,لون دافئ,agba na ekpo ọkụ
+ig,ig_0182,1,n,home,kitchen,ملعقة صغيرة,obere ngaji
+ig,ig_0184,1,n,home,kitchen,وعاء طعام,efere nri
+ig,ig_0185,1,n,home,kitchen,كوب ماء,iko mmiri
+ig,ig_0187,2,n,home,kitchen,مصفاة,ihe nzacha
+ig,ig_0188,2,n,home,kitchen,مغرفة,ngaji ofe
+ig,ig_0189,3,n,home,kitchen,مقياس المطبخ,ihe ọ̀tụ̀tụ̀ kitchin
+ig,ig_0190,1,n,home,bathroom,معجون أسنان,ncha eze
+ig,ig_0191,1,n,home,bathroom,مشط,mbo isi
+ig,ig_0192,2,n,home,bathroom,منشفة صغيرة,obere akwa nhicha
+ig,ig_0193,2,n,home,bathroom,إسفنجة,ọgbo ịsa ahụ
+ig,ig_0194,3,n,home,bathroom,حوض غسيل اليدين,efere ịkwọ aka
+ig,ig_0195,3,n,home,bathroom,خزانة الأدوية,igbe ọgwụ
+ig,ig_0197,1,n,home,bedroom,منبه,elekere mkpọte ụra
+ig,ig_0198,2,n,home,bedroom,مصباح طاولة,oriọna tebụl
+ig,ig_0199,2,n,home,bedroom,درج,dọrọwa
+ig,ig_0200,3,n,home,bedroom,غرفة هادئة,ụlọ dị jụụ
+ig,ig_0201,3,n,home,bedroom,غطاء وسادة,mkpuchi ohiri isi
+ig,ig_0202,1,n,home,living,أريكة,oche dị nro
+ig,ig_0203,1,n,home,living,سجادة,kapeti
+ig,ig_0204,1,n,home,living,ستارة,akwa windo
+ig,ig_0206,1,n,home,living,أرضية,ala ụlọ
+ig,ig_0207,1,n,home,living,سقف,uko ụlọ
+ig,ig_0209,2,n,home,living,رف كتب,selifu akwụkwọ
+ig,ig_0211,2,n,home,living,شرفة,baranda
+ig,ig_0212,3,n,home,living,إضاءة طبيعية,ìhè eke
+ig,ig_0213,1,n,home,appliances,فرن,ọkụ esi nri
+ig,ig_0214,1,n,home,appliances,مكواة,ayọn
+ig,ig_0215,1,n,home,appliances,تلفاز,televishọn
+ig,ig_0217,2,n,home,appliances,غسالة ملابس,igwe ịsa akwa
+ig,ig_0218,3,n,home,appliances,منقي هواء,ihe na asacha ikuku
+ig,ig_0221,1,n,home,garden_clean,عشب,ahịhịa ndụ
+ig,ig_0222,2,n,home,garden_clean,بوابة,ọnụ ụzọ ámá
+ig,ig_0223,3,n,home,garden_clean,بذور الزهور,mkpụrụ ifuru
+ig,ig_0225,1,n,life,produce,ليمون,oroma nkịrịsị
+ig,ig_0227,1,n,life,produce,ثوم,galik
+ig,ig_0229,2,n,life,produce,سبانخ,akwụkwọ nri
+ig,ig_0230,2,n,life,produce,ملفوف,kabeji
+ig,ig_0231,2,n,life,produce,باذنجان,aṅara
+ig,ig_0232,3,n,life,produce,فواكه طازجة,mkpụrụ osisi ọhụrụ
+ig,ig_0233,3,n,life,produce,خضروات طازجة,akwụkwọ nri ọhụrụ
+ig,ig_0237,1,n,life,food_drink,عصير,mmiri mkpụrụ osisi
+ig,ig_0239,2,n,life,food_drink,سلطة,saladi
+ig,ig_0240,2,n,life,food_drink,كعكة,keeki
+ig,ig_0242,3,n,life,food_drink,وجبة متوازنة,nri zuru oke
+ig,ig_0243,3,n,life,food_drink,ماء نقي,mmiri dị ọcha
+ig,ig_0245,1,n,life,spices_grains,فلفل أسود,ose ojii
+ig,ig_0247,2,n,life,spices_grains,سمسم,mkpụrụ sesame
+ig,ig_0248,2,n,life,spices_grains,نعناع,minti
+ig,ig_0249,2,n,life,spices_grains,قرفة,sinamọn
+ig,ig_0250,2,n,life,spices_grains,فول سوداني,ahụekere
+ig,ig_0251,3,n,life,spices_grains,حبوب كاملة,mkpụrụ ọka zuru ezu
+ig,ig_0252,3,n,life,spices_grains,كركم,tụmerik
+ig,ig_0253,3,n,life,spices_grains,بذور صحية,mkpụrụ ahụ ike
+ig,ig_0255,1,n,life,clothing,فستان,uwe nwanyị
+ig,ig_0256,1,n,life,clothing,حزام,eriri uwe
+ig,ig_0257,1,n,life,clothing,نظارات,ugegbe anya
+ig,ig_0259,2,n,life,clothing,قفازات,uwe aka
+ig,ig_0262,3,n,life,clothing,قماش قطني,akwa owu
+ig,ig_0263,3,n,life,clothing,ملابس يومية,uwe kwa ụbọchị
+ig,ig_0268,1,n,life,body_health,شعر,ntutu isi
+ig,ig_0271,2,n,life,body_health,ظهر,azụ ahụ
+ig,ig_0272,3,n,life,body_health,تنفس عميق,iku ume miri emi
+ig,ig_0277,1,n,life,family_traits,طفل,nwatakịrị
+ig,ig_0278,2,n,life,family_traits,جد,nna ochie
+ig,ig_0279,2,n,life,family_traits,جدة,nne ochie
+ig,ig_0280,2,adj,life,family_traits,ذكي,nwere amamihe
+ig,ig_0282,3,adj,life,family_traits,متعاون,onye inyeaka
+ig,ig_0285,1,n,study,school,ممحاة,ihe nhichapụ
+ig,ig_0287,1,n,study,school,فصل دراسي,klaasị
+ig,ig_0288,2,n,study,school,واجب منزلي,ọrụ ụlọ
+ig,ig_0293,1,n,study,office_tech,شاشة,ihuenyo
+ig,ig_0295,1,n,study,office_tech,مكتب,ọfịs
+ig,ig_0296,1,n,study,office_tech,ورقة,mpempe akwụkwọ
+ig,ig_0297,2,n,study,office_tech,بطارية,batrị
+ig,ig_0298,2,n,study,office_tech,شاحن,chaja
+ig,ig_0299,2,n,study,office_tech,حاسوب محمول,laptọọpụ
+ig,ig_0300,2,n,study,office_tech,طابعة,igwe obibi akwụkwọ
+ig,ig_0301,3,n,study,office_tech,قاعدة بيانات,ebe nchekwa data
+ig,ig_0304,1,n,study,numbers_time,ستة,isii
+ig,ig_0305,1,n,study,numbers_time,سبعة,asaa
+ig,ig_0306,1,n,study,numbers_time,ثمانية,asatọ
+ig,ig_0307,1,n,study,numbers_time,تسعة,itoolu
+ig,ig_0309,1,n,study,numbers_time,مئة,narị
+ig,ig_0314,1,adv,study,numbers_time,غداً,echi
+ig,ig_0317,3,n,study,numbers_time,جدول يومي,usoro kwa ụbọchị
+ig,ig_0318,1,v,study,core_verbs,يسمع,ịnụ
+ig,ig_0319,1,v,study,core_verbs,يتحدث,ikwu okwu
+ig,ig_0321,1,v,study,core_verbs,يعرف,ịma
+ig,ig_0322,1,v,study,core_verbs,يفكر,iche echiche
+ig,ig_0323,2,v,study,core_verbs,يفتح,imeghe
+ig,ig_0324,2,v,study,core_verbs,يغلق,imechi
+ig,ig_0325,2,v,study,core_verbs,يسأل,ịjụ ajụjụ
+ig,ig_0326,2,v,study,core_verbs,يجيب,ịza ajụjụ
+ig,ig_0327,2,v,study,core_verbs,يختار,ịhọrọ
+ig,ig_0328,3,v,study,verbs_daily,أقرأ الآن,ana m agụ akwụkwọ ugbu a
+ig,ig_0329,3,v,study,verbs_daily,قرأت أمس,agụrụ m akwụkwọ ụnyaahụ
+ig,ig_0330,3,v,study,verbs_daily,سأقرأ غداً,aga m agụ akwụkwọ echi
+ig,ig_0331,3,v,study,verbs_daily,أكتب الآن,ana m ede ihe ugbu a
+ig,ig_0332,3,v,study,verbs_daily,أتعلم بجد,ana m amụ ihe nke ọma
+ig,ig_0333,3,v,study,verbs_daily,نحن نقرأ معاً,anyị na agụ akwụkwọ ọnụ
+ig,ig_0334,3,v,study,verbs_daily,نحن نكتب بوضوح,anyị na ede ihe nke ọma
+ig,ig_0335,3,v,study,verbs_daily,نحن نتعلم كل يوم,anyị na amụ ihe kwa ụbọchị
+ig,ig_0336,3,v,study,verbs_daily,هو يفهم الدرس,ọ ghọtara nkuzi ahụ
+ig,ig_0337,3,v,study,verbs_daily,هو يتذكر القاعدة,ọ na echeta iwu ahụ
+ig,ig_0338,3,v,study,verbs_daily,هو يشرح الفكرة,ọ na akọwa echiche ahụ
+ig,ig_0339,3,v,study,verbs_daily,هو يبدأ العمل,ọ na amalite ọrụ ahụ
+ig,ig_0340,3,v,study,verbs_daily,هو ينهي المهمة,ọ mechara ọrụ ahụ
+ig,ig_0341,3,v,study,verbs_daily,هو ينظم وقته,ọ na ahazi oge ya
+ig,ig_0342,3,v,study,verbs_daily,هو يبحث عن المعرفة,ọ na achọ ihe ọmụma
+ig,ig_0343,1,n,study,grammar_links,أنا,mụ
+ig,ig_0347,1,adv,study,grammar_links,لكن,mana
+ig,ig_0348,2,adv,study,grammar_links,لأن,n ihu na
+ig,ig_0349,1,phr,study,polite_phrases,من فضلك,biko
+ig,ig_0350,1,phr,study,polite_phrases,عفواً,ọ dịghị ihe ọ bụ
+ig,ig_0351,1,phr,study,polite_phrases,أنا آسف,ndo
+ig,ig_0352,2,phr,study,polite_phrases,مرحباً بك,nnọọ
+ig,ig_0353,2,phr,study,polite_phrases,عمل رائع,ọrụ ọma
+ig,ig_0354,3,phr,study,polite_phrases,شكراً على وقتك,daalụ maka oge gị
+ig,ig_0355,1,n,world,nature_weather,قمر,ọnwa abalị
+ig,ig_0356,1,n,world,nature_weather,نجمة,kpakpando
+ig,ig_0357,1,n,world,nature_weather,سحابة,ígwé ojii
+ig,ig_0360,2,n,world,nature_weather,شاطئ,ụsọ osimiri
+ig,ig_0362,2,n,world,nature_weather,حرارة معتدلة,ihere dị nro
+ig,ig_0363,3,n,world,nature_weather,حماية البيئة,nchekwa gburugburu ebe obibi
+ig,ig_0364,3,n,world,nature_weather,تغير الفصول,mgbanwe oge
+ig,ig_0365,1,n,world,animals_plants,سمكة صغيرة,obere azụ
+ig,ig_0366,1,n,world,animals_plants,ورقة شجر,akwụkwọ osisi
+ig,ig_0371,2,n,world,animals_plants,بذرة,mkpụrụ osisi
+ig,ig_0372,2,n,world,animals_plants,نبات أخضر,osisi ndụ
+ig,ig_0373,3,n,world,animals_plants,توازن بيئي,nhazi gburugburu
+ig,ig_0374,3,n,world,animals_plants,موطن طبيعي,ebe obibi eke
+ig,ig_0375,1,n,world,transport_travel,دراجة,ịnyịnya ígwè
+ig,ig_0376,1,n,world,transport_travel,حافلة,bọọsụ
+ig,ig_0378,1,n,world,transport_travel,طريق,ụzọ njem
+ig,ig_0380,2,n,world,transport_travel,جواز سفر,paspọọtụ
+ig,ig_0381,2,n,world,transport_travel,محطة,ọdụ ụgbọ
+ig,ig_0383,3,n,world,transport_travel,تخطيط الرحلة,atụmatụ njem
+ig,ig_0384,3,n,world,transport_travel,سلامة السفر,nchekwa njem
+ig,ig_0389,2,n,world,city_directions,جنوب,ndịda
+ig,ig_0392,3,n,world,city_directions,منطقة سكنية,ebe obibi ndị mmadụ
+ig,ig_0393,3,n,world,city_directions,إشارات واضحة,akara doro anya
+ig,ig_0396,1,n,world,jobs_sports,بناء,onye na arụ ụlọ
+ig,ig_0397,2,n,world,jobs_sports,كرة قدم,bọọlụ ụkwụ
+ig,ig_0399,2,n,world,jobs_sports,جري,ịgba ọsọ
+ig,ig_0400,2,n,world,jobs_sports,فريق,otu egwuregwu
+ig,ig_0401,3,n,world,jobs_sports,تطوير المهارات,mmepe nkà
+ig,ig_0402,3,n,world,jobs_sports,لياقة بدنية,ahụ ike siri ike
+ig,ig_0403,3,n,world,jobs_sports,روح رياضية,mmụọ egwuregwu
+ig,ig_0404,1,n,world,materials_shop,زجاج,enyo siri ike
+ig,ig_0405,1,n,world,materials_shop,ورق مقوى,kaadiboodu
+ig,ig_0409,2,n,world,materials_shop,ميزان,ihe ọ̀tụ̀tụ̀
+ig,ig_0410,2,n,world,materials_shop,تغليف,nkwakọba
+ig,ig_0411,3,n,world,materials_shop,معيار الجودة,ụkpụrụ ịdị mma
+ig,ig_0412,3,n,world,materials_shop,وحدة قياس,ngalaba ọ̀tụ̀tụ̀
+ig,ig_0413,3,n,world,materials_shop,مواد متينة,ihe siri ike
+ig,ig_0414,2,n,home,living,طاولة صغيرة,obere tebụl
+ig,ig_0415,2,n,study,school,ملخص الدرس,nchịkọta nkuzi
+ig,ig_0416,1,adj,home,colors,أحمر داكن,uhie gbara ọchịchịrị
+ig,ig_0418,2,adj,home,colors,برتقالي فاتح,oroma dị ọcha
+ig,ig_0419,2,adj,home,colors,وردي فاتح,pinki dị ọcha
+ig,ig_0422,3,adj,home,colors,لون محايد,agba na anọghị n ụzọ
+ig,ig_0423,3,adj,home,colors,لون هادئ,agba dị jụụ
+ig,ig_0424,3,adj,home,colors,لون ناصع,agba na egbu maramara
+ig,ig_0425,3,adj,home,colors,لون متناسق,agba kwekọrọ ọnụ
+ig,ig_0426,1,n,home,kitchen,ملعقة خشبية,ngaji osisi
+ig,ig_0427,1,n,home,kitchen,كوب زجاجي,iko ugegbe
+ig,ig_0428,1,n,home,kitchen,صحن كبير,nnukwu efere
+ig,ig_0430,2,n,home,kitchen,مقلاة صغيرة,obere efere ighe nri
+ig,ig_0431,2,n,home,kitchen,ملعقة تقليب,ngaji ntụgharị
+ig,ig_0432,2,n,home,kitchen,مئزر مطبخ,akwa kitchin
+ig,ig_0433,3,n,home,kitchen,مؤقت الطبخ,elekere oge isi nri
+ig,ig_0434,3,n,home,kitchen,وعاء خلط,efere ngwakọta
+ig,ig_0435,3,n,home,kitchen,رف التوابل,selifu ihe nri
+ig,ig_0437,1,n,home,bathroom,صابون يدين,ncha aka
+ig,ig_0438,2,n,home,bathroom,رف الحمام,selifu ụlọ ịsa ahụ
+ig,ig_0439,2,n,home,bathroom,حامل فرشاة الأسنان,ebe ntinye ọcha eze
+ig,ig_0440,2,n,home,bathroom,موزع الصابون,ihe ntinye ncha
+ig,ig_0441,2,n,home,bathroom,منشفة قطنية,akwa nhicha owu
+ig,ig_0442,3,n,home,bathroom,تهوية الحمام,ikuku ụlọ ịsa ahụ
+ig,ig_0443,3,n,home,bathroom,ممسحة الحمام,ihe nhicha ala ụlọ ịsa ahụ
+ig,ig_0444,3,n,home,bathroom,حوض غسيل الوجه,efere ịkwọ ihu
+ig,ig_0445,3,n,home,bathroom,سجادة الحمام,kapeti ụlọ ịsa ahụ
+ig,ig_0446,1,n,home,bedroom,وسادة ناعمة,ohiri isi dị nro
+ig,ig_0447,1,n,home,bedroom,بطانية دافئة,akwa mkpuchi na ekpo ọkụ
+ig,ig_0448,1,n,home,bedroom,سرير مفرد,akwa otu onye
+ig,ig_0449,2,n,home,bedroom,سرير مزدوج,akwa mmadụ abụọ
+ig,ig_0450,2,n,home,bedroom,مصباح السرير,oriọna akụkụ akwa
+ig,ig_0452,2,n,home,bedroom,بطانية قطنية,akwa mkpuchi owu
+ig,ig_0453,3,n,home,bedroom,مسند الظهر,ihe nkwado azụ
+ig,ig_0454,3,n,home,bedroom,مقعد صغير,obere oche
+ig,ig_0455,3,n,home,bedroom,غطاء المرتبة,mkpuchi matiresi
+ig,ig_0456,1,n,home,living,طاولة خشبية,tebụl osisi
+ig,ig_0457,1,n,home,living,كرسي خشبي,oche osisi
+ig,ig_0458,1,n,home,appliances,ثلاجة منزلية,friji ụlọ
+ig,ig_0460,2,n,home,living,مصباح أرضي,oriọna ala
+ig,ig_0464,2,n,home,garden_clean,أصيص نبات,ite osisi
+ig,ig_0465,2,n,home,garden_clean,مجرفة,ngwọ ala
+ig,ig_0467,2,n,home,garden_clean,سلة غسيل,nkata uwe
+ig,ig_0468,2,n,home,appliances,خلاط,igwe ngwakọta
+ig,ig_0469,2,n,home,appliances,محمصة خبز,igwe ihe ụfụ achịcha
+ig,ig_0471,2,n,home,appliances,مدفأة,ihe na ekpo ọkụ
+ig,ig_0472,3,n,home,appliances,كفاءة الطاقة,ịrụ ọrụ ike nke ọma
+ig,ig_0474,3,n,home,garden_clean,أدوات البستنة,ngwa ọrụ ogige
+ig,ig_0475,3,n,home,garden_clean,سقي النباتات,ịgbà mmiri n osisi
+ig,ig_0476,1,n,life,produce,تفاحة خضراء,apụl akwụkwọ ndụ
+ig,ig_0477,1,n,life,produce,موز طازج,unere ọhụrụ
+ig,ig_0478,1,n,life,produce,بطاطس مسلوقة,nduku esiri esi
+ig,ig_0481,2,n,life,produce,عصير طازج,mmiri mkpụrụ osisi ọhụrụ
+ig,ig_0482,2,n,life,produce,شريحة ليمون,iberibe oroma nkịrịsị
+ig,ig_0483,3,n,life,produce,حصاد الموسم,owuwe ihe ubi oge
+ig,ig_0484,3,n,life,produce,منتجات عضوية,ngwaahịa eke
+ig,ig_0485,3,n,life,produce,قيمة غذائية,uru nri
+ig,ig_0486,1,n,life,food_drink,كوب حليب,iko mmiri ara ehi
+ig,ig_0487,1,n,life,food_drink,قطعة خبز,iberibe achịcha
+ig,ig_0488,1,n,life,food_drink,ماء بارد,mmiri oyi
+ig,ig_0489,2,n,life,food_drink,حساء ساخن,ofe na ekpo ọkụ
+ig,ig_0490,2,n,life,food_drink,شاي دافئ,tii na ekpo ọkụ
+ig,ig_0492,2,n,life,food_drink,سمك مشوي,azụ aṅara n ọkụ
+ig,ig_0493,3,n,life,food_drink,نظام غذائي صحي,usoro nri dị mma
+ig,ig_0494,3,n,life,food_drink,طعام منزلي,nri e mere n ụlọ
+ig,ig_0495,3,n,life,food_drink,شرب الماء,ịṅụ mmiri dị ọcha
+ig,ig_0496,1,n,life,spices_grains,أرز أبيض,osikapa ọcha
+ig,ig_0497,1,n,life,spices_grains,ملح الطعام,nnu tebụl
+ig,ig_0500,2,n,life,spices_grains,تتبيلة طبيعية,ihe na atọ ụtọ nri eke
+ig,ig_0501,2,n,life,spices_grains,عشبة عطرية,ahịhịa na esi ísì ụtọ
+ig,ig_0503,3,n,life,spices_grains,دقيق القمح,ntụ ọka wit
+ig,ig_0505,3,n,life,spices_grains,توابل خفيفة,ihe nri dị nro
+ig,ig_0506,1,n,life,clothing,قميص أبيض,uwe elu ọcha
+ig,ig_0507,1,n,life,clothing,بنطال أزرق,uwe ogologo ọkpa anụnụ
+ig,ig_0508,2,n,life,clothing,معطف شتوي,uwe oyi siri ike
+ig,ig_0509,2,n,life,clothing,حذاء مريح,akpụkpọ ụkwụ dị mma
+ig,ig_0510,2,n,life,clothing,ملابس قطنية,uwe owu dị nro
+ig,ig_0511,2,n,life,clothing,قبعة شمسية,okpu anwụ
+ig,ig_0513,3,n,life,clothing,قماش ناعم,akwa dị nro
+ig,ig_0514,3,n,life,clothing,مقاس مناسب,nha kwesịrị ekwesị
+ig,ig_0515,3,n,life,clothing,حقيبة مدرسية,akpa akwụkwọ
+ig,ig_0516,1,n,life,body_health,يد يمنى,aka nri nke onye
+ig,ig_0517,1,n,life,body_health,يد يسرى,aka ekpe nke onye
+ig,ig_0518,2,n,life,body_health,جسم سليم,ahụ dị mma
+ig,ig_0520,2,n,life,body_health,نوم كافٍ,ụra zuru ezu
+ig,ig_0521,2,n,life,body_health,نشاط بدني,mmega ahụ
+ig,ig_0522,3,n,life,body_health,عادات صحية,omume ahụ ike
+ig,ig_0523,3,n,life,body_health,رعاية صحية,nlekọta ahụ ike
+ig,ig_0524,3,n,life,body_health,تركيز ذهني,ntinye uche n uche
+ig,ig_0526,1,n,life,family_traits,فرد العائلة,onye otu ezinụlọ
+ig,ig_0527,1,adj,life,family_traits,طيب القلب,obi ọma
+ig,ig_0528,2,n,life,family_traits,صديق مخلص,enyi kwesịrị ntụkwasị obi
+ig,ig_0529,2,adj,life,family_traits,متعاون جداً,onye na enyere aka nke ukwuu
+ig,ig_0530,2,adj,life,family_traits,منضبط,onye na edebe iwu
+ig,ig_0531,2,adj,life,family_traits,محترم,onye nwere nkwanye ùgwù
+ig,ig_0532,3,n,life,family_traits,روح التعاون,mmụọ imekọ ihe ọnụ
+ig,ig_0533,3,adj,life,family_traits,واثق بنفسه,onye nwere obi ike
+ig,ig_0534,3,adj,life,family_traits,حريص على التعلم,onye chọrọ ịmụ ihe
+ig,ig_0535,3,adj,life,family_traits,متزن,onye kwụ ọtọ
+ig,ig_0536,3,v,study,verbs_daily,نحن نستمع جيداً,anyị na ege ntị nke ọma
+ig,ig_0537,3,v,study,verbs_daily,نحن نتحدث بوضوح,anyị na ekwu okwu doro anya
+ig,ig_0538,3,v,study,verbs_daily,نحن نذهب مبكراً,anyị na aga n ụtụtụ
+ig,ig_0539,3,v,study,verbs_daily,نحن نأكل معاً,anyị na eri nri ọnụ
+ig,ig_0540,3,v,study,verbs_daily,نحن نشرب الماء,anyị na aṅụ mmiri
+ig,ig_0541,3,v,study,verbs_daily,نحن ننام مبكراً,anyị na arahụ ụra n ụtụtụ
+ig,ig_0542,3,v,study,verbs_daily,نحن نعمل بجدية,anyị na arụ ọrụ siri ike
+ig,ig_0543,3,v,study,verbs_daily,نحن نساعد بعضنا,anyị na enyere onwe anyị aka
+ig,ig_0544,3,v,study,verbs_daily,نحن نفهم الدرس,anyị na aghọta nkuzi
+ig,ig_0545,3,v,study,verbs_daily,نحن نتذكر جيداً,anyị na echeta nke ọma
+ig,ig_0546,3,v,study,verbs_daily,نحن نشرح الفكرة,anyị na akọwa echiche
+ig,ig_0547,3,v,study,verbs_daily,نحن نبدأ اليوم,anyị na amalite taa
+ig,ig_0548,3,v,study,verbs_daily,نحن ننهي العمل,anyị na emecha ọrụ
+ig,ig_0549,3,v,study,verbs_daily,نحن ننظم الوقت,anyị na ahazi oge
+ig,ig_0550,3,v,study,verbs_daily,نحن نراجع الدرس,anyị na emeghari nkuzi
+ig,ig_0551,3,v,study,verbs_daily,هي تقرأ كتاباً,ọ na agụ akwụkwọ
+ig,ig_0552,3,v,study,verbs_daily,هي تكتب رسالة,ọ na ede akwụkwọ ozi
+ig,ig_0554,3,v,study,verbs_daily,هي تساعد صديقتها,ọ na enyere enyi ya aka
+ig,ig_0555,1,n,study,school,قلم أزرق,mkpịsị akwụkwọ anụnụ
+ig,ig_0556,1,n,study,school,ورقة بيضاء,mpempe akwụkwọ ọcha
+ig,ig_0557,1,adv,study,grammar_links,الآن فوراً,ugbu a ozugbo
+ig,ig_0558,1,phr,study,polite_phrases,أهلاً وسهلاً,nnọọ nke ọma
+ig,ig_0559,2,n,study,school,ملاحظة مهمة,ndetu dị mkpa
+ig,ig_0560,2,n,study,school,خطة دراسية,atụmatụ ọmụmụ
+ig,ig_0561,2,n,study,office_tech,شاشة لمس,ihuenyo mmetụ aka
+ig,ig_0563,2,n,study,numbers_time,ربع ساعة,nkeji iri na ise
+ig,ig_0564,2,n,study,numbers_time,يوم دراسي,ụbọchị akwụkwọ
+ig,ig_0565,2,adv,study,grammar_links,في كل مكان,ebe niile
+ig,ig_0566,2,adv,study,grammar_links,بهدوء,n udo
+ig,ig_0567,2,phr,study,polite_phrases,شكراً على المساعدة,daalụ maka enyemaka
+ig,ig_0568,2,phr,study,polite_phrases,أراك غداً,ka anyị hụ echi
+ig,ig_0569,3,n,study,school,مهارة القراءة,nkà ịgụ ihe
+ig,ig_0570,3,n,study,school,مهارة الكتابة,nkà ide ihe
+ig,ig_0571,3,n,study,school,فهم المقروء,nghọta ihe a gụrụ
+ig,ig_0572,3,n,study,office_tech,أداة ذكية,ngwa ọrụ nwere ọgụgụ isi
+ig,ig_0573,3,n,study,office_tech,تنظيم الملفات,nhazi faịlụ
+ig,ig_0574,3,n,study,numbers_time,فترة تركيز,oge ntinye uche
+ig,ig_0575,3,adv,study,grammar_links,بشكل منظم,n usoro a haziri ahazi
+ig,ig_0576,3,adv,study,grammar_links,في الوقت المحدد,n oge a kara aka
+ig,ig_0577,3,phr,study,polite_phrases,أتمنى لك يوماً جميلاً,ka ụbọchị gị dị mma
+ig,ig_0579,3,phr,study,polite_phrases,بداية موفقة,mmalite dị mma
+ig,ig_0580,1,n,world,nature_weather,شمس مشرقة,anyanwụ na achasi ike
+ig,ig_0581,1,n,world,nature_weather,سماء زرقاء,elu igwe anụnụ
+ig,ig_0582,1,n,world,animals_plants,طائر صغير,obere nnụnụ
+ig,ig_0583,1,n,world,animals_plants,كلب ودود,nkịta dị mma
+ig,ig_0584,1,n,world,transport_travel,سيارة جديدة,ụgbọala ọhụrụ
+ig,ig_0586,1,n,world,city_directions,شارع نظيف,okporo ámá dị ọcha
+ig,ig_0588,1,n,world,jobs_sports,طبيب ماهر,dọkịta nwere nkà
+ig,ig_0589,1,n,world,materials_shop,صندوق صغير,obere igbe
+ig,ig_0590,2,n,world,nature_weather,نسيم الصباح,ikuku ụtụtụ dị nro
+ig,ig_0591,2,n,world,nature_weather,طقس معتدل,ọnọdụ ihu igwe dị mma
+ig,ig_0592,2,n,world,nature_weather,بحر هادئ,oké osimiri dị jụụ
+ig,ig_0593,2,n,world,nature_weather,جبل عالٍ,ugwu dị elu
+ig,ig_0594,2,n,world,animals_plants,غابة خضراء,ọhịa akwụkwọ ndụ
+ig,ig_0595,2,n,world,animals_plants,نبات منزلي,osisi ụlọ
+ig,ig_0596,2,n,world,animals_plants,حياة بحرية,ndụ mmiri
+ig,ig_0597,2,n,world,animals_plants,زهرة برية,ifuru ọhịa
+ig,ig_0598,2,n,world,transport_travel,حقيبة خفيفة,akpa dị mfe
+ig,ig_0599,2,n,world,transport_travel,رحلة قصيرة,njem dị mkpirikpi
+ig,ig_0600,2,n,world,transport_travel,محطة القطار,ọdụ ụgbọ okporo ígwè
+ig,ig_0601,2,n,world,transport_travel,مقعد المسافر,oche njem
+ig,ig_0602,2,n,world,city_directions,حديقة المدينة,ọgba obodo
+ig,ig_0603,2,n,world,city_directions,طريق مستقيم,ụzọ kwụ ọtọ
+ig,ig_0604,2,n,world,city_directions,اتجاه الشمال,ụzọ ugwu
+ig,ig_0605,2,n,world,city_directions,محطة الحافلات,ọdụ bọọsụ
+ig,ig_0606,2,n,world,jobs_sports,عمل جماعي,ịrụkọ ọrụ ọnụ
+ig,ig_0607,2,n,world,jobs_sports,تدريب رياضي,ọzụzụ egwuregwu
+ig,ig_0608,2,n,world,jobs_sports,مهندس معماري,onye na ese atụmatụ ụlọ
+ig,ig_0609,2,n,world,jobs_sports,سباق الجري,ọsọ ịgba
+ig,ig_0610,2,n,world,materials_shop,مادة خام,ihe eji eme ihe
+ig,ig_0611,2,n,world,materials_shop,سعر مناسب,ọnụ ahịa dị mma
+ig,ig_0612,2,n,world,materials_shop,مقياس الوزن,ihe ntụle ibu
+ig,ig_0613,2,n,world,materials_shop,تغليف آمن,nkwakọba dị nchebe
+ig,ig_0614,3,n,world,nature_weather,ضوء النهار,ìhè ehihie
+ig,ig_0615,3,n,world,nature_weather,ساحل رملي,ụsọ osimiri nwere ájá
+ig,ig_0616,3,n,world,animals_plants,أشجار الظل,osisi ndo
+ig,ig_0617,3,n,world,animals_plants,نباتات موسمية,osisi oge
+ig,ig_0618,3,n,world,transport_travel,وسيلة نقل,ụzọ e si aga njem
+ig,ig_0619,3,n,world,transport_travel,مسار مباشر,ụzọ kwụ ọtọ ozugbo
+ig,ig_0620,3,n,world,city_directions,تخطيط المدينة,nhazi obodo
+ig,ig_0621,3,n,world,city_directions,ممر آمن,ụzọ dị nchebe
+ig,ig_0622,3,n,world,jobs_sports,مهنة علمية,ọrụ sayensị
+ig,ig_0623,3,n,world,materials_shop,تقدير الكمية,atụmatụ ọnụọgụgụ
+ig,ig_0624,3,n,world,materials_shop,حفظ المنتجات,nchekwa ngwaahịa
+ig,ig_0625,3,n,world,materials_shop,دقة القياس,izipụta ihe ọ̀tụ̀tụ̀
+ig,ig_0626,3,n,world,materials_shop,مواد صلبة,ihe siri ike nke ukwuu
+ig,ig_0627,3,n,world,nature_weather,شروق الشمس,ọpụpụ anyanwụ
+ig,ig_0628,3,n,world,nature_weather,غروب الشمس,ọdịda anyanwụ n abalị
+ig,ig_0629,3,n,world,animals_plants,زراعة الأشجار,ịkụ osisi
+ig,ig_0630,3,n,world,animals_plants,حماية النباتات,nchekwa osisi
+ig,ig_0631,3,n,world,transport_travel,وصول آمن,nbata dị nchebe
+ig,ig_0632,3,n,world,transport_travel,مغادرة مبكرة,ịpụ n ụtụtụ
+ig,ig_0633,3,n,world,city_directions,ساحة عامة,ámá obodo
+ig,ig_0634,3,n,world,city_directions,معبر مشاة,ụzọ ndị na aga ije
+ig,ig_0635,3,n,world,jobs_sports,تعاون الفريق,nkwado otu
+ig,ig_0636,3,n,world,jobs_sports,ممارسة الرياضة,ịme egwuregwu
+ig,ig_0637,3,n,world,materials_shop,فحص الجودة,nyocha ịdị mma
+ig,ig_0638,3,n,world,materials_shop,ترتيب البضائع,nhazi ngwaahịa
+ig,ig_0639,3,n,world,materials_shop,مواد نظيفة,ihe ndị dị ọcha
+ig,ig_0640,1,n,home,kitchen,كوب صغير,obere iko
+ig,ig_0641,1,n,home,kitchen,طبق صغير,obere efere
+ig,ig_0642,1,n,home,kitchen,ملعقة نظيفة,ngaji dị ọcha
+ig,ig_0643,1,n,life,food_drink,خبز طازج,achịcha ọhụrụ
+ig,ig_0644,1,n,life,food_drink,حليب طازج,mmiri ara ehi ọhụrụ
+ig,ig_0647,2,n,home,living,كرسي كبير,nnukwu oche
+ig,ig_0648,2,n,study,school,صفحة كتاب,peeji akwụkwọ
+ig,ig_0649,2,n,study,school,فصل جديد,klaasị ọhụrụ
+ig,ig_0650,2,n,world,nature_weather,سماء صافية,elu igwe doro anya
+ig,ig_0651,2,n,world,nature_weather,نسيم بارد,ikuku oyi
+ig,ig_0652,3,n,study,school,مراجعة الدرس,nlele nkuzi
+ig,ig_0653,3,n,study,school,تمرين تطبيقي,mmemme nkuzi
+ig,ig_0654,3,n,world,nature_weather,رعاية الطبيعة,nlekọta okike
+ig,ig_0655,3,n,world,transport_travel,رحلة آمنة,njem dị nchebe
+ig,ig_0656,1,adj,home,colors,ذهبي لامع,ọla edo na egbu maramara
+ig,ig_0657,1,adj,home,colors,فضي لامع,ọla ọcha na egbu maramara
+ig,ig_0658,2,adj,home,colors,أزرق سماوي,anụnụ elu igwe
+ig,ig_0659,2,adj,home,colors,أخضر زيتوني,akwụkwọ ndụ oliv
+ig,ig_0661,3,adj,home,colors,تدرج لوني,mgbanwe agba
+ig,ig_0662,3,adj,home,colors,لون طبيعي,agba eke
+ig,ig_0663,3,adj,home,colors,لون ناعم,agba dị nro
+ig,ig_0664,1,n,home,kitchen,سكين طعام,mma nri
+ig,ig_0665,1,n,home,kitchen,وعاء عميق,efere miri emi
+ig,ig_0666,1,n,home,kitchen,إبريق ماء,ite mmiri ọṅụṅụ
+ig,ig_0667,2,n,home,kitchen,مبشرة,ihe nkọcha nri
+ig,ig_0668,2,n,home,kitchen,مقشرة,mma mkpụrụ osisi
+ig,ig_0669,2,n,home,kitchen,منديل طعام,akwa nhicha ọnụ
+ig,ig_0670,2,n,home,kitchen,خزانة مطبخ,kọbọọdụ kitchin
+ig,ig_0671,3,n,home,kitchen,خفاقة يدوية,ihe ngwakọta aka
+ig,ig_0672,3,n,home,kitchen,مصفاة معكرونة,efere nzacha pasita
+ig,ig_0674,1,n,home,bathroom,دش استحمام,mmiri ịsa ahụ
+ig,ig_0675,1,n,home,bathroom,فرشاة شعر,bụrọshụ isi
+ig,ig_0678,2,n,home,bathroom,رف مناشف,ebe nkwụnye akwa nhicha
+ig,ig_0679,3,n,home,bathroom,غسول فم,mmiri ịkwọ ọnụ
+ig,ig_0680,3,n,home,bathroom,مجرى ماء,ụzọ mmiri
+ig,ig_0681,3,n,home,bathroom,نظافة شخصية,ịdị ọcha nke onwe
+ig,ig_0682,1,n,home,bedroom,علاقة ملابس,ihe nkwụnye uwe
+ig,ig_0683,1,n,home,bedroom,ساعة منبهة,elekere ụtụtụ
+ig,ig_0684,2,n,home,bedroom,لحاف,akwa mkpuchi dị arọ
+ig,ig_0685,2,n,home,bedroom,طاولة جانبية,obere tebụl akụkụ akwa
+ig,ig_0686,2,n,home,bedroom,خزانة أدراج,igbe dọrọwa
+ig,ig_0687,2,n,home,bedroom,مهد طفل,akwa nwatakịrị
+ig,ig_0688,3,n,home,bedroom,مفرش سرير,akwa nhazi akwa
+ig,ig_0689,3,n,home,bedroom,ستائر معتمة,akwa windo gbara ọchịchịrị
+ig,ig_0690,1,n,home,living,رف,selifu
+ig,ig_0691,1,n,home,living,باب خشبي,ụzọ osisi
+ig,ig_0692,2,n,home,living,كرسي بذراعين,oche nwere ogwe aka
+ig,ig_0694,2,n,home,living,ممر,ụzọ nime ụlọ
+ig,ig_0695,2,n,home,living,درج المنزل,steepụ ụlọ
+ig,ig_0698,1,n,home,appliances,مكيف هواء,igwe ikuku oyi
+ig,ig_0701,2,n,home,appliances,مجمد,friji oyi siri ike
+ig,ig_0702,2,n,home,appliances,مجفف شعر,igwe na akpọcha ntutu
+ig,ig_0705,3,n,home,appliances,منظم حرارة,ihe nchịkwa okpomọkụ
+ig,ig_0706,1,n,home,garden_clean,سلة مهملات,nkata ahịhịa
+ig,ig_0707,1,n,home,garden_clean,زهرة جميلة,ifuru mara mma
+ig,ig_0708,1,n,home,garden_clean,سياج,ogige mgbidi
+ig,ig_0709,1,n,home,garden_clean,تربة,ájá ubi
+ig,ig_0710,2,n,home,garden_clean,ممسحة أرضية,ihe nhicha ala
+ig,ig_0711,2,n,home,garden_clean,منظف غسيل,ncha ịsa akwa
+ig,ig_0712,2,n,home,garden_clean,مرشة ماء,ite ịgbà mmiri
+ig,ig_0713,2,n,home,garden_clean,مشبك غسيل,ihe njide uwe
+ig,ig_0714,3,n,home,garden_clean,مشط حديقة,ihe nchịkọta ahịhịa
+ig,ig_0715,3,n,home,garden_clean,سماد طبيعي,nri ala eke
+ig,ig_0716,1,n,life,produce,فراولة,sịtrọberị
+ig,ig_0717,1,n,life,produce,خس,letụs
+ig,ig_0719,1,n,life,produce,خوخ,piich
+ig,ig_0720,2,n,life,produce,كرز,cherị
+ig,ig_0721,2,n,life,produce,تين,fig
+ig,ig_0722,2,n,life,produce,رمان,pọmegranet
+ig,ig_0723,2,n,life,produce,فلفل حلو,ose dị ụtọ
+ig,ig_0724,3,n,life,produce,بروكلي,brọkọlị
+ig,ig_0725,3,n,life,produce,كرفس,selerị
+ig,ig_0726,1,n,life,food_drink,جبن,chiiz
+ig,ig_0727,2,n,life,food_drink,زبادي,yọgọt
+ig,ig_0728,2,n,life,food_drink,مربى,jam
+ig,ig_0729,2,n,life,food_drink,معكرونة,pasita
+ig,ig_0730,2,n,life,food_drink,شطيرة,sanwichi
+ig,ig_0731,2,n,life,food_drink,بسكويت,biskịt
+ig,ig_0732,2,n,life,food_drink,مثلجات,aịs kriim
+ig,ig_0733,3,n,life,food_drink,وجبة خفيفة,obere nri
+ig,ig_0734,3,n,life,food_drink,شاي أعشاب,tii ahịhịa
+ig,ig_0735,1,n,life,spices_grains,عدس,lentil
+ig,ig_0736,2,n,life,spices_grains,حمص,agwa ọcha
+ig,ig_0737,2,n,life,spices_grains,شوفان,oots
+ig,ig_0738,2,n,life,spices_grains,شعير,baalị
+ig,ig_0739,2,n,life,spices_grains,كمون,kumin
+ig,ig_0741,2,n,life,spices_grains,لوز,almọnd
+ig,ig_0742,2,n,life,spices_grains,زيت زيتون,mmanụ oliv
+ig,ig_0743,3,n,life,spices_grains,هيل,kadamọm
+ig,ig_0744,3,n,life,spices_grains,ريحان,basil
+ig,ig_0746,1,n,life,clothing,تنورة,sket
+ig,ig_0747,2,n,life,clothing,كنزة صوفية,sweta
+ig,ig_0748,2,n,life,clothing,حذاء طويل,buut
+ig,ig_0750,2,n,life,clothing,ربطة عنق,taị
+ig,ig_0751,2,n,life,clothing,جيب,akpa uwe
+ig,ig_0752,2,n,life,clothing,زر,bọtịn
+ig,ig_0753,3,n,life,clothing,سحاب,zip
+ig,ig_0754,3,n,life,clothing,نظارة شمسية,ugegbe anwụ
+ig,ig_0756,1,n,life,body_health,ساق,ọkpa
+ig,ig_0761,2,n,life,body_health,معدة,afọ nri
+ig,ig_0763,3,n,life,body_health,ضمادة,bandeji
+ig,ig_0768,2,adj,life,family_traits,قوي,siri ike
+ig,ig_0770,2,adj,life,family_traits,شجاع,nwere obi ike dị ukwuu
+ig,ig_0771,2,adj,life,family_traits,صبور,nwere ndidi
+ig,ig_0772,3,adj,life,family_traits,كريم,onye na emesapụ aka
+ig,ig_0773,3,adj,life,family_traits,حكيم,onye maara ihe
+ig,ig_0774,3,adj,life,family_traits,عادل,onye ikpe ziri ezi
+ig,ig_0776,2,n,study,school,سبورة,bọọdụ ojii
+ig,ig_0778,2,n,study,school,مادة دراسية,isiokwu ọmụmụ
+ig,ig_0780,3,n,study,school,بحث علمي,nnyocha sayensị
+ig,ig_0781,3,n,study,school,تخرج,ngụcha akwụkwọ
+ig,ig_0782,1,n,study,office_tech,فأرة حاسوب,maụsụ kọmputa
+ig,ig_0783,2,n,study,office_tech,كلمة مرور,okwuntụghe
+ig,ig_0784,2,n,study,office_tech,موقع إلكتروني,websaịtị
+ig,ig_0786,2,n,study,office_tech,كاميرا,kamera
+ig,ig_0787,3,n,study,office_tech,نسخة احتياطية,nchekwa ndabere
+ig,ig_0788,3,n,study,office_tech,مستند,akwụkwọ ozi
+ig,ig_0791,2,n,study,numbers_time,فصل الربيع,oge opupu ihe ubi
+ig,ig_0792,2,n,study,numbers_time,فصل الصيف,oge okpomọkụ
+ig,ig_0793,2,n,study,numbers_time,فصل الخريف,oge mgbụsị akwụkwọ
+ig,ig_0794,2,n,study,numbers_time,فصل الشتاء,oge oyi
+ig,ig_0795,3,n,study,numbers_time,بداية,mmalite
+ig,ig_0796,3,n,study,numbers_time,نهاية,njedebe
+ig,ig_0797,2,v,study,core_verbs,يحاول,ịnwale
+ig,ig_0798,2,v,study,core_verbs,يبني,iwu ụlọ
+ig,ig_0799,2,v,study,core_verbs,يبحث,ịchọ
+ig,ig_0802,2,v,study,core_verbs,ينظف,ịsacha
+ig,ig_0803,3,v,study,core_verbs,يشارك,ịkekọrịta
+ig,ig_0804,3,v,study,core_verbs,يحفظ,ichekwa
+ig,ig_0805,3,v,study,verbs_daily,هم يقرأون الكتب,ha na agụ akwụkwọ
+ig,ig_0806,3,v,study,verbs_daily,هم يكتبون الدروس,ha na ede nkuzi
+ig,ig_0807,3,v,study,verbs_daily,هم يتعلمون معاً,ha na amụ ihe ọnụ
+ig,ig_0808,3,v,study,verbs_daily,هم يذهبون إلى المدرسة,ha na aga ụlọ akwụkwọ
+ig,ig_0809,3,v,study,verbs_daily,هم يعملون بجد,ha na arụ ọrụ nke ọma
+ig,ig_0810,3,v,study,verbs_daily,أنت تقرأ جيداً,ị na agụ ihe nke ọma
+ig,ig_0811,3,v,study,verbs_daily,أنت تكتب بوضوح,ị na ede ihe doro anya
+ig,ig_0813,3,v,study,verbs_daily,أنت تساعد صديقك,ị na enyere enyi gị aka
+ig,ig_0814,3,v,study,verbs_daily,أنت تفهم الدرس,ị ghọtara nkuzi
+ig,ig_0815,3,v,study,verbs_daily,سأكتب غداً,aga m ede ihe echi
+ig,ig_0816,3,v,study,verbs_daily,سأتعلم أكثر,aga m amụtakwu ihe
+ig,ig_0817,3,v,study,verbs_daily,سأذهب مبكراً,aga m aga n ụtụtụ
+ig,ig_0818,3,v,study,verbs_daily,سأساعد أخي,aga m enyere nwanne m aka
+ig,ig_0819,3,v,study,verbs_daily,سأنظم وقتي,aga m ahazi oge m
+ig,ig_0820,3,v,study,verbs_daily,کتبنا ملخصاً,anyị dere nchịkọta
+ig,ig_0821,3,v,study,verbs_daily,قرأنا القصة,anyị gụrụ akụkọ ahụ
+ig,ig_0822,3,v,study,verbs_daily,تعلمنا القاعدة,anyị mụtara iwu ahụ
+ig,ig_0823,3,v,study,verbs_daily,أنهينا المشروع,anyị mechara ọrụ ahụ
+ig,ig_0824,3,v,study,verbs_daily,حفظنا المعلومات,anyị chekwara ozi ahụ
+ig,ig_0826,1,n,study,grammar_links,هم,ha
+ig,ig_0827,1,adv,study,grammar_links,أو,ma ọ bụ
+ig,ig_0828,1,adv,study,grammar_links,في,n ime
+ig,ig_0829,1,adv,study,grammar_links,على,n elu
+ig,ig_0830,1,adv,study,grammar_links,تحت,n okpuru
+ig,ig_0831,2,adv,study,grammar_links,بين,n etiti
+ig,ig_0832,2,adv,study,grammar_links,قبل,tupu
+ig,ig_0833,2,adv,study,grammar_links,بعد,mgbe e mesịrị
+ig,ig_0835,1,phr,study,polite_phrases,تصبح على خير,ka chi foo
+ig,ig_0836,1,phr,study,polite_phrases,لو سمحت,biko nke ukwuu
+ig,ig_0837,2,phr,study,polite_phrases,تشرفت بلقائك,obi dị m ụtọ izute gị
+ig,ig_0838,2,phr,study,polite_phrases,لا مشكلة,nsogbu adịghị
+ig,ig_0839,3,phr,study,polite_phrases,هل يمكنك المساعدة,ị nwere ike inyere m aka
+ig,ig_0840,1,n,world,nature_weather,ماء المطر,mmiri nke ozuzo
+ig,ig_0841,1,n,world,nature_weather,ضوء الشمس,ìhè anyanwụ
+ig,ig_0842,2,n,world,nature_weather,بحيرة,ọdọ mmiri
+ig,ig_0843,2,n,world,nature_weather,جزيرة,agwaetiti
+ig,ig_0844,2,n,world,nature_weather,ضباب,alụlụ
+ig,ig_0846,3,n,world,nature_weather,مناخ معتدل,ihu igwe dị mma
+ig,ig_0847,3,n,world,nature_weather,موارد طبيعية,akụ sitere n okike
+ig,ig_0848,3,n,world,nature_weather,هواء نقي,ikuku dị ọcha
+ig,ig_0849,3,n,world,nature_weather,مياه عذبة,mmiri dị ụtọ
+ig,ig_0851,1,n,world,animals_plants,ماعز,ewu
+ig,ig_0852,1,n,world,animals_plants,دجاجة,nnekwu ọkụkọ
+ig,ig_0855,2,n,world,animals_plants,نخلة,osisi nkwụ ojii
+ig,ig_0856,2,n,world,animals_plants,عشب أخضر,ahịhịa akwụkwọ ndụ
+ig,ig_0858,3,n,world,animals_plants,نمو النبات,uto osisi
+ig,ig_0859,3,n,world,animals_plants,رعاية الحيوان,nlekọta anụmanụ
+ig,ig_0864,2,n,world,transport_travel,سرعة آمنة,ọsọ dị nchebe
+ig,ig_0865,3,n,world,transport_travel,نقل عام,ụgbọ njem ọha
+ig,ig_0866,3,n,world,transport_travel,مسافة طويلة,ebe dị anya
+ig,ig_0867,3,n,world,transport_travel,جدول الرحلات,usoro njem
+ig,ig_0868,3,n,world,transport_travel,وجهة السفر,ebe a na aga
+ig,ig_0869,1,n,world,city_directions,مبنى,ụlọ elu
+ig,ig_0870,1,n,world,city_directions,حديقة حي,ogige obodo
+ig,ig_0873,2,n,world,city_directions,شمال شرق,ugwu ọwụwa anyanwụ
+ig,ig_0874,2,n,world,city_directions,جنوب غرب,ndịda ọdịda anyanwụ
+ig,ig_0875,3,n,world,city_directions,بنية تحتية,ihe owuwu obodo
+ig,ig_0876,3,n,world,city_directions,خدمات عامة,ọrụ ọha
+ig,ig_0877,3,n,world,city_directions,نظافة المدينة,ịdị ọcha obodo
+ig,ig_0878,3,n,world,city_directions,تنظيم المرور,nhazi ụzọ
+ig,ig_0879,1,n,world,jobs_sports,خياط,onye na akwa ákwà
+ig,ig_0880,1,n,world,jobs_sports,نجار,ọkwa osisi
+ig,ig_0881,2,n,world,jobs_sports,سباح,onye na egwu mmiri
+ig,ig_0882,2,n,world,jobs_sports,عداء,onye na agba ọsọ
+ig,ig_0884,2,n,world,jobs_sports,هدف رياضي,goolu
+ig,ig_0885,3,n,world,jobs_sports,مهارة مهنية,nkà ọrụ
+ig,ig_0886,3,n,world,jobs_sports,تدريب مستمر,ọzụzụ mgbe niile
+ig,ig_0887,3,n,world,jobs_sports,إنجاز,mmezu
+ig,ig_0888,3,n,world,jobs_sports,روح الفريق,mmụọ otu
+ig,ig_0889,1,n,world,materials_shop,بلاستيك,plastik
+ig,ig_0890,1,n,world,materials_shop,ورق,akwụkwọ dị nro
+ig,ig_0891,2,n,world,materials_shop,قائمة تسوق,ndepụta ahịa
+ig,ig_0893,2,n,world,materials_shop,بائع,onye na ere ahịa
+ig,ig_0894,2,n,world,materials_shop,كمية,ọnụọgụgụ
+ig,ig_0895,3,n,world,materials_shop,جودة عالية,ịdị mma dị elu
+ig,ig_0896,3,n,world,materials_shop,تخزين آمن,nchekwa dị mma
+ig,ig_0898,3,n,world,materials_shop,توازن العرض,nhazi ngwaahịa ahịa
+ig,ig_0899,1,n,home,kitchen,طبق عميق,efere miri emi nta
+ig,ig_0900,1,n,life,produce,تفاح حلو,apụl dị ụtọ

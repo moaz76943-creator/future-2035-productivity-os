@@ -1,0 +1,315 @@
+lang,id,lvl,pos,main,sub,ar,target
+zh,zh_0016,1,noun,home,kitchen,سكين مطبخ,菜刀
+zh,zh_0017,1,noun,home,kitchen,قدر,锅
+zh,zh_0027,1,noun,home,bathroom,صنبور ماء,水龙头
+zh,zh_0045,1,noun,home,living,رف كتب,书架
+zh,zh_0059,1,noun,home,garden_clean,مسحوق غسيل,洗衣粉
+zh,zh_0060,1,noun,home,garden_clean,إسفنجة تنظيف,海绵
+zh,zh_0061,1,noun,home,garden_clean,أصيص نباتات,花盆
+zh,zh_0069,2,noun,home,colors,أزرق سماوي,天蓝色
+zh,zh_0070,2,noun,home,colors,أزرق داكن,深蓝色
+zh,zh_0071,2,noun,home,colors,لون فاتح,浅色
+zh,zh_0072,2,noun,home,colors,لون داكن,深色
+zh,zh_0075,2,noun,home,kitchen,عيدان طعام,筷子
+zh,zh_0077,2,noun,home,kitchen,خزانة المطبخ,橱柜
+zh,zh_0079,2,noun,home,kitchen,مصفاة طعام,漏勺
+zh,zh_0080,2,noun,home,kitchen,مريلة مطبخ,围裙
+zh,zh_0081,2,noun,home,kitchen,سلة مهملات,垃圾桶
+zh,zh_0082,2,noun,home,bathroom,حوض غسيل اليدين,洗手池
+zh,zh_0085,2,noun,home,bathroom,منشفة استحمام,浴巾
+zh,zh_0086,2,noun,home,bathroom,غسول اليدين,洗手液
+zh,zh_0087,2,noun,home,bathroom,ورق حمام,卫生纸
+zh,zh_0088,2,noun,home,bathroom,غسول جسم,沐浴露
+zh,zh_0089,2,noun,home,bathroom,مقص أظافر,指甲剪
+zh,zh_0090,2,noun,home,bathroom,سلة غسيل,脏衣篮
+zh,zh_0094,2,noun,home,bedroom,طاولة بجانب السرير,床头柜
+zh,zh_0098,2,noun,home,bedroom,ستارة معتمة,遮光窗帘
+zh,zh_0099,2,noun,home,bedroom,ناموسية,蚊帐
+zh,zh_0106,2,noun,home,living,خزانة أحذية,鞋柜
+zh,zh_0108,2,noun,home,living,مصباح سقف,吊灯
+zh,zh_0109,2,noun,home,appliances,قدر طبخ الأرز,电饭煲
+zh,zh_0114,2,noun,home,appliances,غسالة صحون,洗碗机
+zh,zh_0117,2,noun,home,appliances,جهاز تحكم عن بعد,遥控器
+zh,zh_0118,2,noun,home,garden_clean,مجرفة قمامة,簸箕
+zh,zh_0119,2,noun,home,garden_clean,سائل غسيل الصحون,洗洁精
+zh,zh_0120,2,noun,home,garden_clean,سائل غسيل الملابس,洗衣液
+zh,zh_0122,2,noun,home,garden_clean,إبريق سقي النباتات,浇水壶
+zh,zh_0125,2,noun,home,garden_clean,مجرفة حديقة,铲子
+zh,zh_0126,2,noun,home,garden_clean,كيس قمامة,垃圾袋
+zh,zh_0129,3,adj,home,colors,شفاف,透明
+zh,zh_0130,3,adj,home,colors,زاهي اللون,鲜艳
+zh,zh_0131,3,verb,home,colors,يبهت لونه,褪色
+zh,zh_0132,3,phrase,home,colors,ألوان متناسقة,配色协调
+zh,zh_0133,3,phrase,home,colors,هذا اللون مريح للعين,这个颜色很护眼
+zh,zh_0134,3,phrase,home,colors,أحب الألوان الهادئة في المنزل,我喜欢家里柔和的颜色
+zh,zh_0135,3,noun,home,kitchen,صينية تقديم,托盘
+zh,zh_0136,3,noun,home,kitchen,برطمان محكم الإغلاق,密封罐
+zh,zh_0137,3,noun,home,kitchen,فوطة مطبخ,抹布
+zh,zh_0138,3,noun,home,kitchen,غلاف حفظ الطعام,保鲜膜
+zh,zh_0141,3,phrase,home,kitchen,من فضلك ناولني الملعقة,请把勺子递给我
+zh,zh_0142,3,phrase,home,kitchen,المطبخ نظيف ومرتب اليوم,今天厨房很干净整洁
+zh,zh_0143,3,noun,home,bathroom,سجادة مانعة للانزلاق,防滑垫
+zh,zh_0144,3,noun,home,bathroom,حامل مناشف,毛巾架
+zh,zh_0147,3,verb,home,bathroom,يغسل يديه,洗手
+zh,zh_0149,3,phrase,home,bathroom,أغلق الصنبور جيداً بعد الاستخدام,用完水请关紧水龙头
+zh,zh_0150,3,phrase,home,bathroom,الأرضية مبللة فاحذر الانزلاق,地面湿滑请注意安全
+zh,zh_0152,3,noun,home,bedroom,غطاء لحاف,被套
+zh,zh_0153,3,noun,home,bedroom,صندوق تخزين,收纳箱
+zh,zh_0155,3,verb,home,bedroom,يرتب السرير,整理床铺
+zh,zh_0156,3,verb,home,bedroom,يفتح النافذة للتهوية,开窗通风
+zh,zh_0157,3,phrase,home,bedroom,أطفئ المصباح قبل النوم,睡觉前请关掉台灯
+zh,zh_0158,3,phrase,home,bedroom,أحب غرفة النوم الهادئة والمرتبة,我喜欢安静整洁的卧室
+zh,zh_0159,3,noun,home,living,مزهرية,花瓶
+zh,zh_0160,3,noun,home,living,إطار صورة,相框
+zh,zh_0161,3,noun,home,living,مقعد صغير,凳子
+zh,zh_0164,3,phrase,home,living,تفضل بالجلوس في غرفة المعيشة,请在客厅坐一下
+zh,zh_0165,3,phrase,home,living,أشعة الشمس تملأ الصالة صباحاً,早晨阳光照进客厅
+zh,zh_0166,3,phrase,home,living,ضع المفاتيح عند المدخل,请把钥匙放在玄关
+zh,zh_0170,3,noun,home,appliances,شفاط مطبخ,抽油烟机
+zh,zh_0173,3,phrase,home,appliances,اضبط المكيف على درجة مريحة,请把空调调到舒适的温度
+zh,zh_0174,3,phrase,home,appliances,تأكد من إطفاء الأجهزة قبل الخروج,出门前请检查电器是否关闭
+zh,zh_0175,3,noun,home,garden_clean,منظف الزجاج,玻璃清洁剂
+zh,zh_0176,3,noun,home,garden_clean,قفازات تنظيف,橡胶手套
+zh,zh_0177,3,noun,home,garden_clean,سماد عضوي,有机肥
+zh,zh_0178,3,noun,home,garden_clean,فرز النفايات,垃圾分类
+zh,zh_0179,3,verb,home,garden_clean,يكنس الأرضية,扫地
+zh,zh_0180,3,verb,home,garden_clean,يمسح الأرضية,拖地
+zh,zh_0181,3,phrase,home,garden_clean,حان وقت سقي الزهور في الحديقة,该给花园里的花浇水了
+zh,zh_0190,1,noun,life,produce,بطاطا,土豆
+zh,zh_0201,1,noun,life,food_drink,لحم دجاج,鸡肉
+zh,zh_0205,1,noun,life,spices_grains,زيت طبخ,食用油
+zh,zh_0206,1,noun,life,spices_grains,خل,醋
+zh,zh_0207,1,noun,life,spices_grains,ثوم,大蒜
+zh,zh_0209,1,noun,life,spices_grains,أرز غير مطبوخ,大米
+zh,zh_0210,1,noun,life,spices_grains,دقيق قمح,面粉
+zh,zh_0211,1,noun,life,spices_grains,فول صويا,黄豆
+zh,zh_0212,1,noun,life,spices_grains,ذرة,玉米
+zh,zh_0235,1,noun,life,family_traits,أخ أكبر,哥哥
+zh,zh_0236,1,noun,life,family_traits,أخ أصغر,弟弟
+zh,zh_0237,1,noun,life,family_traits,أخت كبرى,姐姐
+zh,zh_0238,1,noun,life,family_traits,أخت صغرى,妹妹
+zh,zh_0251,2,noun,life,produce,فلفل أخضر,青椒
+zh,zh_0252,2,noun,life,produce,فطر,蘑菇
+zh,zh_0258,2,noun,life,food_drink,لحم غنم,羊肉
+zh,zh_0260,2,noun,life,food_drink,سلطة خضار,蔬菜沙拉
+zh,zh_0267,2,noun,life,spices_grains,صلصة صويا,酱油
+zh,zh_0268,2,noun,life,spices_grains,زيت زيتون,橄榄油
+zh,zh_0273,2,noun,life,clothing,سترة صوفية,毛衣
+zh,zh_0274,2,noun,life,clothing,تيشيرت,短袖衫
+zh,zh_0275,2,noun,life,clothing,بنطال جينز,牛仔裤
+zh,zh_0276,2,noun,life,clothing,ملابس رياضية,运动服
+zh,zh_0278,2,noun,life,clothing,معطف مطر,雨衣
+zh,zh_0281,2,noun,life,clothing,جيب الملابس,口袋
+zh,zh_0282,2,noun,life,clothing,زر قميص,纽扣
+zh,zh_0284,2,noun,life,body_health,أسنان,牙齿
+zh,zh_0290,2,noun,life,body_health,زكام,感冒
+zh,zh_0295,2,noun,life,family_traits,عم,叔叔
+zh,zh_0296,2,noun,life,family_traits,خالة,阿姨
+zh,zh_0298,2,adj,life,family_traits,طيب القلب,善良
+zh,zh_0301,2,adj,life,family_traits,مجتهد,勤奋
+zh,zh_0303,3,noun,life,produce,كيوي,猕猴桃
+zh,zh_0305,3,noun,life,produce,قرنبيط أخضر,西兰花
+zh,zh_0306,3,noun,life,produce,يقطين,南瓜
+zh,zh_0308,3,adj,life,produce,ناضج,成熟
+zh,zh_0309,3,verb,life,produce,يقشر الفاكهة,削皮
+zh,zh_0310,3,verb,life,produce,يغسل الخضار,洗菜
+zh,zh_0312,3,phrase,life,produce,تناول الخضار كل يوم مفيد للجسم,每天吃蔬菜对身体好
+zh,zh_0315,3,noun,life,food_drink,طعام حلال,清真食品
+zh,zh_0317,3,adj,life,food_drink,لذيذ,美味
+zh,zh_0318,3,adj,life,food_drink,متوازن غذائياً,营养均衡
+zh,zh_0319,3,verb,life,food_drink,يشرب ماء دافئاً,喝温水
+zh,zh_0320,3,verb,life,food_drink,يطلب الطعام,点菜
+zh,zh_0322,3,phrase,life,food_drink,الفطور الصحي يمنحنا نشاطاً طوال اليوم,健康的早餐让我们精力充沛
+zh,zh_0327,3,noun,life,spices_grains,حبوب كاملة,全谷物
+zh,zh_0328,3,adj,life,spices_grains,عطري الرائحة,清香
+zh,zh_0329,3,verb,life,spices_grains,يتبل الطعام,调味
+zh,zh_0330,3,verb,life,spices_grains,ينقع الحبوب في الماء,浸泡谷物
+zh,zh_0331,3,phrase,life,spices_grains,أضف قليلاً من الملح والكمون,加一点盐和孜然
+zh,zh_0332,3,phrase,life,spices_grains,احفظ التوابل في مكان جاف وبارد,请把香料放在阴凉干燥处
+zh,zh_0333,3,noun,life,clothing,مقاس الملابس,尺码
+zh,zh_0334,3,noun,life,clothing,قماش قطني,纯棉面料
+zh,zh_0335,3,noun,life,clothing,سحاب الملابس,拉链
+zh,zh_0336,3,noun,life,clothing,معطف شتوي,冬装外套
+zh,zh_0337,3,adj,life,clothing,مريح في اللبس,合身舒适
+zh,zh_0338,3,adj,life,clothing,دافئ,保暖
+zh,zh_0339,3,verb,life,clothing,يقيس الملابس,试穿
+zh,zh_0340,3,verb,life,clothing,يطوي الملابس,叠衣服
+zh,zh_0343,3,noun,life,body_health,جهاز المناعة,免疫力
+zh,zh_0344,3,noun,life,body_health,فحص طبي,体检
+zh,zh_0345,3,noun,life,body_health,وصفة طبية,处方
+zh,zh_0346,3,noun,life,body_health,إسعافات أولية,急救
+zh,zh_0347,3,verb,life,body_health,يتنفس بعمق,深呼吸
+zh,zh_0348,3,verb,life,body_health,يمارس الرياضة,锻炼身体
+zh,zh_0349,3,verb,life,body_health,يرتاح جيداً,好好休息
+zh,zh_0350,3,verb,life,body_health,يتعافى بسرعة,早日康复
+zh,zh_0352,3,phrase,life,body_health,اشرب الكثير من الماء واسترح جيداً,请多喝水并好好休息
+zh,zh_0353,3,noun,life,family_traits,صلة الرحم,亲情
+zh,zh_0354,3,noun,life,family_traits,الاحترام المتبادل,互相尊重
+zh,zh_0355,3,noun,life,family_traits,روح التعاون,合作精神
+zh,zh_0359,3,verb,life,family_traits,يساعد والديه,帮父母做事
+zh,zh_0360,3,verb,life,family_traits,يحترم الكبار,尊敬长辈
+zh,zh_0361,3,phrase,life,family_traits,أحب قضاء الوقت مع عائلتي,我喜欢和家人在一起
+zh,zh_0362,3,phrase,life,family_traits,نحن نساعد بعضنا البعض في المنزل,我们在家里互相帮助
+zh,zh_0372,1,noun,study,school,حقيبة مدرسية,书包
+zh,zh_0384,1,num,study,numbers_time,اثنان,二
+zh,zh_0385,1,num,study,numbers_time,ثلاثة,三
+zh,zh_0386,1,num,study,numbers_time,أربعة,四
+zh,zh_0387,1,num,study,numbers_time,خمسة,五
+zh,zh_0405,1,pron,study,grammar_links,هو أو هي,他
+zh,zh_0407,1,pron,study,grammar_links,هذا,这
+zh,zh_0408,1,pron,study,grammar_links,ذاك,那
+zh,zh_0410,1,adv,study,grammar_links,أيضاً,也
+zh,zh_0411,1,adv,study,grammar_links,جداً,很
+zh,zh_0418,1,phrase,study,polite_phrases,لا بأس,没关系
+zh,zh_0422,1,phrase,study,polite_phrases,حسناً,好的
+zh,zh_0432,2,noun,study,school,زميل دراسة,同学
+zh,zh_0439,2,noun,study,office_tech,خطة عمل,计划
+zh,zh_0442,2,noun,study,office_tech,اتصال لاسلكي,无线网络
+zh,zh_0443,2,num,study,numbers_time,ستة,六
+zh,zh_0444,2,num,study,numbers_time,سبعة,七
+zh,zh_0445,2,num,study,numbers_time,ثمانية,八
+zh,zh_0446,2,num,study,numbers_time,تسعة,九
+zh,zh_0447,2,num,study,numbers_time,مائة,一百
+zh,zh_0453,2,verb,study,core_verbs,يراجع,复习
+zh,zh_0454,2,verb,study,core_verbs,يحفظ,背诵
+zh,zh_0458,2,verb,study,core_verbs,يخطط,规划
+zh,zh_0459,2,verb,study,core_verbs,يركز,集中注意力
+zh,zh_0461,2,verb,study,core_verbs,يبحث,查找
+zh,zh_0466,2,conj,study,grammar_links,إذا أو لو,如果
+zh,zh_0471,2,adv,study,grammar_links,فقط,只
+zh,zh_0472,2,prep,study,grammar_links,في أو داخل,在
+zh,zh_0473,2,phrase,study,polite_phrases,تفضل بالدخول,请进
+zh,zh_0474,2,phrase,study,polite_phrases,أهلاً بك,欢迎
+zh,zh_0475,2,phrase,study,polite_phrases,هل يمكنك مساعدتي,请问你能帮我吗
+zh,zh_0476,2,phrase,study,polite_phrases,تحدث ببطء من فضلك,请说慢一点
+zh,zh_0477,2,phrase,study,polite_phrases,أراك غداً,明天见
+zh,zh_0479,2,phrase,study,polite_phrases,بالتوفيق,祝你好运
+zh,zh_0480,2,phrase,study,polite_phrases,عذراً على الإزعاج,不好意思打扰了
+zh,zh_0481,2,phrase,study,polite_phrases,أنا موافق,我同意
+zh,zh_0482,2,phrase,study,polite_phrases,شكراً على المساعدة,谢谢你的帮助
+zh,zh_0484,3,noun,study,school,مهارة التعلم,学习能力
+zh,zh_0485,3,noun,study,school,ملاحظة دراسية,笔记
+zh,zh_0486,3,noun,study,school,ملخص الدرس,总结
+zh,zh_0487,3,verb,study,school,يدون الملاحظات,记笔记
+zh,zh_0488,3,verb,study,school,يلخص المحتوى,整理重点
+zh,zh_0489,3,adj,study,school,منظم,有条理
+zh,zh_0490,3,adj,study,school,واضح ومفهوم,清晰易懂
+zh,zh_0491,3,phrase,study,school,المراجعة المنتظمة تقوي الذاكرة,定期复习能巩固记忆
+zh,zh_0492,3,phrase,study,school,أنهيت قراءة الفصل الدراسي اليوم,我今天读完了这一章
+zh,zh_0494,3,noun,study,office_tech,كفاءة العمل,工作效率
+zh,zh_0495,3,noun,study,office_tech,إعدادات النظام,系统设置
+zh,zh_0496,3,noun,study,office_tech,واجهة المستخدم,用户界面
+zh,zh_0497,3,verb,study,office_tech,ينظم الملفات,整理文件
+zh,zh_0498,3,verb,study,office_tech,يتحقق من البيانات,核对数据
+zh,zh_0499,3,adj,study,office_tech,سريع الاستجابة,响应迅速
+zh,zh_0501,3,phrase,study,office_tech,احفظ نسخة احتياطية من ملفاتك بانتظام,请定期备份重要文件
+zh,zh_0502,3,phrase,study,office_tech,الأدوات المنظمة ترفع كفاءة الإنجاز,有序的工具能提高效率
+zh,zh_0504,3,num,study,numbers_time,عشرة آلاف,一万
+zh,zh_0506,3,noun,study,numbers_time,إدارة الوقت,时间管理
+zh,zh_0507,3,adv,study,numbers_time,في الموعد المحدد,准时
+zh,zh_0508,3,adv,study,numbers_time,تدريجياً,逐步
+zh,zh_0509,3,verb,study,numbers_time,ينظم الوقت,安排时间
+zh,zh_0510,3,verb,study,numbers_time,يلتزم بالموعد,按时完成
+zh,zh_0512,3,phrase,study,numbers_time,خطوات صغيرة يومية تصنع فرقاً كبيراً,每天一小步积累成大进步
+zh,zh_0513,3,verb,study,core_verbs,يطبق عملياً,实践
+zh,zh_0517,3,verb,study,core_verbs,يتغلب على الصعوبات,克服困难
+zh,zh_0518,3,verb,study,core_verbs,يحقق هدفاً,实现目标
+zh,zh_0519,3,adj,study,core_verbs,واضح,明确
+zh,zh_0520,3,adj,study,core_verbs,مفيد,有用
+zh,zh_0521,3,phrase,study,core_verbs,الفهم العميق أفضل من الحفظ السطحي,深入理解比死记硬背更好
+zh,zh_0522,3,phrase,study,core_verbs,الاستمرار في التدريب يبني الثقة,坚持练习能建立自信
+zh,zh_0523,3,conj,study,grammar_links,بالإضافة إلى ذلك,此外
+zh,zh_0524,3,conj,study,grammar_links,على الرغم من ذلك,尽管如此
+zh,zh_0525,3,conj,study,grammar_links,من جهة أخرى,另一方面
+zh,zh_0526,3,conj,study,grammar_links,بناءً على ذلك,因此
+zh,zh_0527,3,adv,study,grammar_links,بشكل خاص,尤其
+zh,zh_0528,3,adv,study,grammar_links,بالفعل,已经
+zh,zh_0529,3,adv,study,grammar_links,مؤخراً,最近
+zh,zh_0530,3,adv,study,grammar_links,بوضوح,清楚地
+zh,zh_0531,3,phrase,study,grammar_links,إذا راجعت يومياً فستتذكر بسهولة,如果每天复习就会很容易记住
+zh,zh_0533,3,phrase,study,polite_phrases,أشكرك جزيل الشكر على وقتك,非常感谢你的时间
+zh,zh_0534,3,phrase,study,polite_phrases,هل لي بسؤال لو سمحت,请问我可以问一个问题吗
+zh,zh_0536,3,phrase,study,polite_phrases,أقدّر ملاحظاتك المفيدة,感谢你宝贵的建议
+zh,zh_0537,3,phrase,study,polite_phrases,خذ وقتك ولا تتعجل,不着急慢慢来
+zh,zh_0538,3,phrase,study,polite_phrases,أتمنى لك يوماً مليئاً بالنجاح,祝你今天顺利愉快
+zh,zh_0539,3,phrase,study,polite_phrases,لنبدأ معاً خطوة بخطوة,我们一步一步开始吧
+zh,zh_0541,3,phrase,study,polite_phrases,سأكون ممتناً لو أعدت هذه النقطة,如果能再讲一遍我将非常感激
+zh,zh_0542,3,phrase,study,polite_phrases,إلى لقاء قريب إن شاء الله,期待下次再见
+zh,zh_0574,1,noun,world,city_directions,طريق,路
+zh,zh_0580,1,noun,world,city_directions,أمام,前面
+zh,zh_0581,1,noun,world,city_directions,خلف,后面
+zh,zh_0588,1,noun,world,jobs_sports,كرة القدم,足球
+zh,zh_0589,1,noun,world,jobs_sports,كرة السلة,篮球
+zh,zh_0594,1,noun,world,materials_shop,سوق,市场
+zh,zh_0599,1,noun,world,materials_shop,زجاج,玻璃
+zh,zh_0604,2,noun,world,nature_weather,درجة الحرارة,温度
+zh,zh_0611,2,adj,world,nature_weather,مشمس,晴朗
+zh,zh_0612,2,adj,world,nature_weather,غائم,多云
+zh,zh_0614,2,noun,world,animals_plants,نمر,老虎
+zh,zh_0619,2,noun,world,animals_plants,غصن شجرة,树枝
+zh,zh_0620,2,noun,world,animals_plants,جذر النبات,树根
+zh,zh_0623,2,noun,world,transport_travel,مترو الأنفاق,地铁
+zh,zh_0626,2,noun,world,transport_travel,نزل إقامة,宾馆
+zh,zh_0628,2,noun,world,transport_travel,سائح,游客
+zh,zh_0630,2,noun,world,transport_travel,رحلة جوية,航班
+zh,zh_0631,2,verb,world,transport_travel,ينطلق,出发
+zh,zh_0640,2,noun,world,city_directions,ساحة عامة,广场
+zh,zh_0642,2,noun,world,city_directions,عنوان,地址
+zh,zh_0646,2,noun,world,jobs_sports,صحفي,记者
+zh,zh_0648,2,noun,world,jobs_sports,تنس الطاولة,乒乓球
+zh,zh_0649,2,noun,world,jobs_sports,كرة التنس,网球
+zh,zh_0651,2,noun,world,jobs_sports,مباراة,比赛
+zh,zh_0655,2,noun,world,materials_shop,مخبز,面包店
+zh,zh_0656,2,noun,world,materials_shop,فاتورة شراء,收据
+zh,zh_0661,2,noun,world,materials_shop,خزف,陶瓷
+zh,zh_0662,2,noun,world,materials_shop,ورق مقوى,纸板
+zh,zh_0664,3,noun,world,nature_weather,نشرة جوية,天气预报
+zh,zh_0666,3,noun,world,nature_weather,رطوبة الجو,湿度
+zh,zh_0667,3,adj,world,nature_weather,معتدل,温和
+zh,zh_0668,3,adj,world,nature_weather,رطب,潮湿
+zh,zh_0669,3,verb,world,nature_weather,تشرق الشمس,太阳升起
+zh,zh_0670,3,verb,world,nature_weather,يهطل المطر,下雨
+zh,zh_0671,3,phrase,world,nature_weather,الطقس اليوم مشمس ومناسب للمشي,今天天气晴朗适合散步
+zh,zh_0672,3,phrase,world,nature_weather,حماية البيئة مسؤولية الجميع,保护环境是每个人的责任
+zh,zh_0674,3,noun,world,animals_plants,بومة,猫头鹰
+zh,zh_0675,3,noun,world,animals_plants,نباتات خضراء,绿色植物
+zh,zh_0676,3,noun,world,animals_plants,غابة مطيرة,雨林
+zh,zh_0677,3,noun,world,animals_plants,حياة برية,野生动物
+zh,zh_0678,3,verb,world,animals_plants,يزرع الأشجار,植树
+zh,zh_0679,3,verb,world,animals_plants,يرعى الحيوانات,照顾动物
+zh,zh_0680,3,adj,world,animals_plants,نادر,珍稀
+zh,zh_0681,3,phrase,world,animals_plants,الأشجار تنقي الهواء وتجمل المدينة,树木能净化空气并美化城市
+zh,zh_0682,3,phrase,world,animals_plants,الطيور تغرد فوق الأغصان في الصباح,早晨鸟儿在树枝上歌唱
+zh,zh_0683,3,noun,world,transport_travel,مواصلات عامة,公共交通
+zh,zh_0684,3,noun,world,transport_travel,قطار فائق السرعة,高铁
+zh,zh_0685,3,noun,world,transport_travel,حجز تذكرة,预订车票
+zh,zh_0686,3,noun,world,transport_travel,بوابة الصعود,登机口
+zh,zh_0687,3,verb,world,transport_travel,يبدل المواصلات,换乘
+zh,zh_0688,3,verb,world,transport_travel,يستكشف مكاناً,探索
+zh,zh_0689,3,adj,world,transport_travel,سريع ومريح,快捷舒适
+zh,zh_0692,3,phrase,world,transport_travel,السفر يوسع الآفاق ويعلمنا ثقافات جديدة,旅行能开阔眼界并了解新文化
+zh,zh_0694,3,noun,world,city_directions,رصيف المشاة,人行道
+zh,zh_0695,3,noun,world,city_directions,موقف حافلات,公交车站
+zh,zh_0696,3,noun,world,city_directions,مسافة,距离
+zh,zh_0697,3,verb,world,city_directions,يتجه مباشرة,直走
+zh,zh_0698,3,verb,world,city_directions,ينعطف يساراً,向左转
+zh,zh_0699,3,adj,world,city_directions,قريب,附近
+zh,zh_0700,3,adj,world,city_directions,بعيد,遥远
+zh,zh_0703,3,noun,world,jobs_sports,مهنة,职业
+zh,zh_0704,3,noun,world,jobs_sports,خبرة عملية,工作经验
+zh,zh_0705,3,noun,world,jobs_sports,لياقة بدنية,体能
+zh,zh_0706,3,noun,world,jobs_sports,روح رياضية,体育精神
+zh,zh_0707,3,verb,world,jobs_sports,يتدرب بانتظام,坚持训练
+zh,zh_0708,3,verb,world,jobs_sports,يتعاون مع الفريق,团队合作
+zh,zh_0709,3,adj,world,jobs_sports,محترف,专业
+zh,zh_0710,3,adj,world,jobs_sports,نشيط,充满活力
+zh,zh_0712,3,phrase,world,jobs_sports,الرياضة المنتظمة تقوي الجسم والعقل,规律运动能强健体魄和精神
+zh,zh_0713,3,noun,world,materials_shop,جودة عالية,高质量
+zh,zh_0714,3,noun,world,materials_shop,مواد صديقة للبيئة,环保材料
+zh,zh_0716,3,noun,world,materials_shop,خدمة العملاء,客户服务
+zh,zh_0717,3,verb,world,materials_shop,يشتري حاجياته,购物
+zh,zh_0718,3,verb,world,materials_shop,يدفع الثمن,付款
+zh,zh_0719,3,adj,world,materials_shop,متين,结实耐用
+zh,zh_0720,3,adj,world,materials_shop,معقول السعر,价格合理
+zh,zh_0721,3,phrase,world,materials_shop,كم سعر هذا المنتج من فضلك,请问这个商品多少钱
+zh,zh_0722,3,phrase,world,materials_shop,نفضل استخدام المواد القابلة لإعادة التدوير,我们提倡使用可回收材料

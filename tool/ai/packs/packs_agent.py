@@ -25,12 +25,15 @@ import time
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.dirname(HERE))
+import audit  # noqa: E402
 import concepts  # noqa: E402
 import gloss  # noqa: E402
 import levels  # noqa: E402
+import lists  # noqa: E402
 import promote  # noqa: E402
 import quality  # noqa: E402
 import rules  # noqa: E402
+import spotcheck  # noqa: E402
 import stats  # noqa: E402
 from router import NoModelAvailable, Router  # noqa: E402
 
@@ -70,9 +73,10 @@ def as_json(text):
 
 
 class Agent:
-    def __init__(self, root, src, shard, shards, minutes, only=()):
+    def __init__(self, root, src, shard, shards, minutes, only=(), audit_only=False):
         self.root, self.src, self.shard, self.shards = root, src, shard, shards
         self.only = [c for c in only if c]
+        self.audit_only = audit_only
         self.stop_at = time.time() + minutes * 60
         self.concept_until = time.time() + minutes * 60 * 0.45  # concepts never use more than 45%
         self.catalog = {k: v for k, v in load(os.path.join(HERE, 'catalog.json'), {}).items() if k[0] != '_'}
@@ -80,7 +84,9 @@ class Agent:
         self.concepts = load(self.concepts_path, {})
         _BY_AR.clear()
         _BY_AR.update(levels.concept_index(load(os.path.join(root, 'packs', 'ar.json'), {}).get('items')))
-        self.shared = gloss.concept_keys(self.concepts, load(os.path.join(root, 'packs', 'en.json'), {}).get('items'))
+        self.en_items = load(os.path.join(root, 'packs', 'en.json'), {}).get('items') or {}
+        self.shared = gloss.concept_keys(self.concepts, self.en_items)
+        self.by_ar = _BY_AR
         self.router = Router(log=self.log)
         self.lines = []
         self.seeds = self.load_seeds()
@@ -112,6 +118,21 @@ class Agent:
 
     def save_concepts(self):
         save(self.concepts_path, self.concepts)
+
+    def clean(self, lang):
+        """Certain defects of this language's pack go to packs/quarantine/ and are redone; words are
+        normalized (NFC, Persian letters). Runs before any new work on the language."""
+        code = lang['code']
+        pack = self.load_pack(code)
+        had_pron = 'pron' in load(self.pack_path(code), {})   # written pronunciation is never kept
+        changed, gone, note = quality.clean_pack(pack, code, lang.get('script'), self.shared)
+        changed = changed or had_pron
+        if note:
+            self.log(f'- {code} audit: {note}')
+        if changed:
+            audit.write_quarantine(self.root, code, gone)
+            self.save_pack(code, pack)
+            self.log(f'- {code} audit: {len(gone)} defective words quarantined, spelling normalized')
 
     def pack_path(self, code):
         return os.path.join(self.root, 'packs', f'{code}.json')
@@ -168,7 +189,7 @@ class Agent:
             pack = self.load_pack(x['code'])
             backlog[x['code']] = len(gloss.targets(pack, self.shared))
             return len(pack['items']) < levels.lang_cap(x['code'])['max_items'] or backlog[x['code']] > 0
-        pool = self.only and mine or [x for x in mine if todo(x)] or mine
+        pool = (self.only or self.audit_only) and mine or [x for x in mine if todo(x)] or mine
         prio = levels.priority_langs()  # hub language (Hindi) is always handled first
         # hub first, then the languages with the most list words nobody can read yet (per 500)
         return sorted(pool, key=lambda x: (x['code'] not in prio, -(backlog.get(x['code'], 0) // 500), levels.lang_tier(x['code']),
@@ -207,7 +228,7 @@ class Agent:
             if not self.in_tree(key) or len(pack['items']) >= cap['max_items']:
                 continue
             have_b = sum(1 for k in pack['items'] if k.startswith(f'{key}.'))
-            need = min(25, cap['per_branch'] - have_b, cap['max_items'] - len(pack['items']))
+            need = min(40, cap['per_branch'] - have_b, cap['max_items'] - len(pack['items']))
             if need <= 0:
                 continue
             todo = {}
@@ -237,8 +258,9 @@ class Agent:
                     if isinstance(v, dict):
                         v, say = v.get('word', ''), str(v.get('pron') or '').strip()[:60]
                     if k in rest and isinstance(v, str) and v.strip():
-                        if not rules.term_problem(v, script, rest[k]['en']):
-                            draft[k] = v.strip()
+                        v = quality.normalize(v, code, script)
+                        if not rules.term_problem(v, script, rest[k]['en']) and not quality.word_problems(v, code, script)[0]:
+                            draft[k] = v
                             if say and script != 'Latn':
                                 todo[k]['seed'] = (draft[k], say)  # keeps the pronunciation
             bad = self.critic(review, {k: {'en': todo[k]['en'], 'note': todo[k]['note'], 'word': v}
@@ -296,6 +318,9 @@ class Agent:
                 for k, ws in self.concepts.items() if self.in_tree(k) for cid, w in ws.items()}
         emoji = {f'{cat}': c.get('emoji', '') for cat, c in self.catalog.items()}
         emoji.update({f'{k}.{cid}': w['emoji'] for k, ws in self.concepts.items() for cid, w in ws.items() if w.get('emoji')})
+        # English words that came from the user's own lists (v_en_..., not concepts) stay.
+        kept = load(os.path.join(self.root, 'packs', 'en.json'), {}).get('items', {})
+        items = {**{k: v for k, v in kept.items() if k not in items and isinstance(v, str)}, **items}
         en_pack = {'lang': 'en', 'names': names, 'items': items, 'emoji': emoji}
         levels.tag_pack(en_pack, 'en')
         save(os.path.join(self.root, 'packs', 'en.json'), en_pack)
@@ -306,29 +331,42 @@ class Agent:
         signal.signal(signal.SIGTERM, lambda *_: sys.exit(0))
         self.log(f'  shard {self.shard}/{self.shards} start, {len(self.router.providers)} providers')
         try:
-            if self.shard == 0:
+            if self.shard == 0 and not self.audit_only:
                 concepts.import_seed(self)
                 concepts.fill(self)
                 if time.time() < self.concept_until:
                     promote.run(self)
                 self.english()
             langs = self.languages()
+            if self.audit_only and self.shard == 0:  # packs of languages the app has no table for
+                known = {x['code'] for x in load(os.path.join(self.src, 'lib', 'l10n', 'languages.json'), [])}
+                extra = [os.path.basename(f)[:-5] for f in glob.glob(os.path.join(self.root, 'packs', '*.json'))]
+                audit.run(self.root, self.src, fix=[c for c in extra if c not in known and c not in ('concepts', 'media_manifest')])
             for lang in langs:
                 if not self.time_left():
                     break
+                self.clean(lang)
+                if self.audit_only:
+                    continue
                 # A big pile of list words nobody can read yet comes first: more words are worth
                 # less than making the existing ones usable in every app language.
                 big = len(gloss.targets(self.load_pack(lang['code']), self.shared)) > 500
                 if big:
                     gloss.run(self, lang, self.shared)
                 self.translate(lang)
+                if self.time_left():
+                    lists.run(self, lang)   # the owner's own lists, reviewed
                 if not big and self.time_left():
                     gloss.run(self, lang, self.shared)
+                if self.time_left():
+                    spotcheck.run(self, lang, self.en_items)
         except NoModelAvailable:
             self.log('- every model is resting; progress so far is saved')
         finally:
             if self.shard == 0:
                 stats.write(self.root)
+                with open(os.path.join(self.root, 'packs', 'AUDIT.md'), 'w', encoding='utf-8') as f:
+                    f.write(audit.report(audit.run(self.root, self.src)))
             self.router.save()
             day = datetime.date.today().isoformat()
             log = os.path.join(self.root, 'packs', 'log', f'{day}-s{self.shard}.md')
@@ -343,4 +381,4 @@ def arg(name, default):
 
 if __name__ == '__main__':
     Agent(arg('--root', '.'), arg('--src', '.'), int(arg('--shard', '0')), int(arg('--shards', '1')),
-          float(arg('--minutes', '30')), arg('--langs', '').replace(',', ' ').split()).run()
+          float(arg('--minutes', '30')), arg('--langs', '').replace(',', ' ').split(), '--audit-only' in sys.argv).run()

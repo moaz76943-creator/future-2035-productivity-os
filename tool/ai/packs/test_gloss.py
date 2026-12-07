@@ -206,5 +206,156 @@ class ConceptsTests(unittest.TestCase):
         self.assertEqual(sorted(ag.concepts['home.kitchen']), ['fridge'])  # beer banned, spoon critic-dropped
 
 
+class AuditTests(unittest.TestCase):
+    def test_normalize_persian_letters_and_invisible_marks(self):
+        self.assertEqual(quality.normalize('كتاب\u200b ي', 'fa', 'Arab'), 'کتاب ی')
+        self.assertEqual(quality.normalize('می\u200cخواهم', 'fa', 'Arab'), 'می\u200cخواهم')   # ZWNJ stays
+        self.assertEqual(quality.normalize('a\u200cb', 'de', 'Latn'), 'ab')
+        self.assertEqual(quality.normalize('كتاب', 'ar', 'Arab'), 'كتاب')                       # Arabic keeps its letters
+
+    def test_word_problems(self):
+        e, _ = quality.word_problems('новый новый новый', 'ru', 'Cyrl')
+        self.assertIn('repeated word (degenerate text)', e)
+        e, _ = quality.word_problems('लaundry', 'hi', 'Deva')
+        self.assertTrue(e)
+        e, w = quality.word_problems('कुर्सी', 'hi', 'Deva')
+        self.assertEqual((e, w), ([], []))
+        e, w = quality.word_problems('x' * 60, 'de', 'Latn', trusted=True)
+        self.assertEqual(e, [])
+        self.assertIn('longer than 48 characters', w)
+        self.assertEqual(quality.word_problems('телина', 'ro', None)[0], [])   # no script table: no script check
+
+    def test_audit_and_quarantine(self):
+        pack = {'items': {'a.b.door': 'дверь', 'a.b.junk': 'новый новый', 'v_ru_1': 'Привет'}, 'levels': {'a.b.junk': 'A1'},
+                'gloss': {'a.b.junk': {'en': 'x'}}, 'pron': {'a': 'b'}}
+        res = quality.audit_pack(pack, 'ru', 'Cyrl', {'a.b.door', 'a.b.junk'})
+        self.assertEqual([k for k, _ in res['errors']].count('a.b.junk'), 1)
+        self.assertIn('pron', [k for k, _ in res['errors']])
+        gone = quality.quarantine(pack, res['errors'])
+        self.assertEqual(list(gone), ['a.b.junk'])
+        self.assertNotIn('a.b.junk', pack['levels'])
+        self.assertNotIn('a.b.junk', pack['gloss'])
+        self.assertNotIn('pron', pack)
+
+    def test_clean_pack_never_wipes_a_pack(self):
+        pack = {'items': {f'a.b.w{i}': 'bad bad' for i in range(10)}}
+        changed, gone, note = quality.clean_pack(pack, 'ru', 'Cyrl', {f'a.b.w{i}' for i in range(10)})
+        self.assertEqual((len(pack['items']), gone), (10, {}))
+        self.assertIn('not removed', note)
+
+    def test_clean_pack_removes_a_few_and_normalizes(self):
+        pack = {'items': {'a.b.k': 'كتاب', 'a.b.ok1': 'میز', 'a.b.ok2': 'در', 'a.b.ok3': 'پنجره', 'a.b.bad': 'door door door'}}
+        changed, gone, _ = quality.clean_pack(pack, 'fa', 'Arab', set(pack['items']))
+        self.assertTrue(changed)
+        self.assertEqual(list(gone), ['a.b.bad'])
+        self.assertEqual(pack['items']['a.b.k'], 'کتاب')
+
+class SpotcheckTest(unittest.TestCase):
+    class Fake:
+        def __init__(self, root, bad):
+            self.root, self.bad, self.pack, self.lines = root, bad, None, []
+
+        def load_pack(self, code):
+            return self.pack
+
+        def save_pack(self, code, pack):
+            self.pack = pack
+
+        def critic(self, task, items, drafted_by):
+            return None if self.bad is None else {k for k in self.bad if k in items}
+
+        def log(self, line):
+            self.lines.append(line)
+
+    def make(self, bad):
+        import tempfile
+        agent = self.Fake(tempfile.mkdtemp(), bad)
+        agent.pack = {'items': {f'a.b.w{i}': f'w{i}' for i in range(60)}, 'ar': {'a.b.w1': 'x'}}
+        return agent
+
+    def test_flagged_words_are_quarantined_and_rate_kept(self):
+        import spotcheck
+        agent = self.make({f'a.b.w{i}' for i in range(60)})
+        n = spotcheck.run(agent, {'code': 'xx', 'english': 'Xish'}, {'a.b.w2': 'two'}, n=40)
+        self.assertEqual(n, 40)
+        self.assertEqual(len(agent.pack['items']), 20)
+        self.assertEqual(agent.pack['qa'], {'checked': 40, 'flagged': 40})
+        self.assertEqual(spotcheck.error_rate(agent.pack), 1.0)
+
+    def test_no_critic_changes_nothing_and_small_packs_are_skipped(self):
+        import spotcheck
+        agent = self.make(None)
+        self.assertIsNone(spotcheck.run(agent, {'code': 'xx', 'english': 'X'}, {}, n=40))
+        self.assertEqual(len(agent.pack['items']), 60)
+        agent.pack = {'items': {'a': 'b'}}
+        self.assertEqual(spotcheck.run(agent, {'code': 'xx', 'english': 'X'}, {}, n=40), 0)
+
+    def test_sample_carries_meanings(self):
+        import spotcheck
+        rows = spotcheck.sample({'items': {'a.b.k': 'kitab'}, 'ar': {'a.b.k': 'كتاب'}}, {'a.b.k': 'book'}, 5)
+        self.assertEqual(rows['a.b.k'], {'word': 'kitab', 'en': 'book', 'ar': 'كتاب'})
+
+
+class ListsTest(unittest.TestCase):
+    def setUp(self):
+        import csv
+        import os
+        import tempfile
+        self.src, self.root = tempfile.mkdtemp(), tempfile.mkdtemp()
+        os.makedirs(os.path.join(self.src, 'packs', 'candidates'))
+        rows = [('xx_1', 'home', 'kitchen', 'ملعقة', 'kaşık'), ('xx_2', 'home', 'kitchen', 'شوكة', 'çatal'),
+                ('xx_3', 'home', 'kitchen', 'سكين', 'bıçak'), ('xx_4', 'verbs', 'past', 'ذهب', 'gitti')]
+        with open(os.path.join(self.src, 'packs', 'candidates', 'tr.csv'), 'w', encoding='utf-8', newline='') as f:
+            w = csv.writer(f)
+            w.writerow(['lang', 'id', 'lvl', 'pos', 'main', 'sub', 'ar', 'target'])
+            for i, m, s, ar, word in rows:
+                w.writerow(['tr', i, '1', 'n', m, s, ar, word])
+        outer = self
+        self.pack = {'lang': 'tr', 'names': {}, 'items': {'home.kitchen.spoon': 'kaşık'}}
+
+        class Fake:
+            src, root, lines = outer.src, outer.root, []
+            by_ar = {'home.kitchen': {'شوكة': 'home.kitchen.fork'}}
+
+            def load_pack(self, code):
+                return outer.pack
+
+            def save_pack(self, code, pack):
+                outer.pack = pack
+
+            def critic(self, task, items, by):
+                return {'xx_3'}
+
+            def time_left(self):
+                return True
+
+            def log(self, m):
+                self.lines.append(m)
+        self.agent = Fake()
+
+    def test_reviewed_words_enter_duplicates_and_rejected_do_not(self):
+        import lists
+        n = lists.run(self.agent, {'code': 'tr', 'english': 'Turkish'})
+        items = self.pack['items']
+        self.assertEqual(n, 2)
+        self.assertEqual(items['home.kitchen.fork'], 'çatal')       # became the shared concept
+        self.assertEqual(items['verbs.past.xx_4'], 'gitti')          # the conjugation section
+        self.assertNotIn('bıçak', items.values())                   # rejected by the reviewer
+        self.assertEqual(list(items.values()).count('kaşık'), 1)    # the duplicate was not added
+        self.assertEqual(self.pack['ar']['verbs.past.xx_4'], 'ذهب')
+        self.assertEqual(lists.pending(self.agent, 'tr'), [])   # nothing is reviewed twice
+        import os
+        self.assertTrue(os.path.exists(os.path.join(self.root, 'packs', 'quarantine', 'tr.json')))
+
+    def test_make_candidates_routes_tense_sentences_and_filters_padding(self):
+        import make_candidates as mc
+        self.assertEqual(mc.route({'main': 'study', 'sub': 'core_verbs', 'ar': 'يتعلم لغة جديدة ماضٍ جمع'}),
+                         ('verbs', 'past', 'يتعلم لغة جديدة'))
+        self.assertEqual(mc.route({'main': 'x', 'sub': 'verb_conjugation', 'ar': 'يشرح'}), ('study', 'verbs_daily', 'يشرح'))
+        self.assertTrue(mc.leak('fa', 'من ہم'))
+        self.assertTrue(mc.leak('ro', 'măr roșu dulce nou'))
+        self.assertFalse(mc.leak('ro', 'măr roșu'))
+
+
 if __name__ == '__main__':
     unittest.main()

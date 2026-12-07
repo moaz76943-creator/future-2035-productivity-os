@@ -12,6 +12,12 @@ BANNED = re.compile(
     r'underwear|lingerie|bra|tattoo|cigarette|cigar|tobacco|smok\w*|vape|drug\w*|weed|gun|rifle|pistol|'
     r'bomb|weapon|kill\w*|murder|blood|dead|death|grave|ghost|devil|demon|hell|curse|stupid|idiot|ugly|'
     r'fat|hate|interest rate|usury|loan)\b', re.I)
+# The same policy for Arabic meanings (the app's bridge language) in the owner's word lists.
+BANNED_AR = re.compile(
+    r'(خمر|نبيذ|بيرة|كحول|مسكر|خنزير|قمار|ميسر|يانصيب|موسيق|أغني|غناء|يغني|رقص|حبيب|عشيق|غرام|قبلة|تقبيل|'
+    r'تدخين|سيجار|دخان|مخدر|حشيش|كنيس|صليب|معبد|وثن|أصنام|تمثال|سحر|ساحر|برج الحظ|تنجيم|بيكيني|مايوه|'
+    r'ملابس داخلية|وشم|قتل|دماء|دم |موت|قبر|جثة|شيطان|إبليس|لعنة|مسدس|بندقية|قنبلة|سلاح|جنس|غبي|قبيح|يكره|'
+    r'كراهية|فوائد البنك|ربا|قرض)')
 # Emoji that show living beings, body parts or religious/forbidden things are not used.
 BAD_EMOJI = re.compile(
     r'(FACE|PERSON|PEOPLE|RUNNER|SURFER|SWIMMER|ROWER|BICYCLIST|SKIER|SNOWBOARDER|GOLFER|LIFTER|JUGGLING|'
