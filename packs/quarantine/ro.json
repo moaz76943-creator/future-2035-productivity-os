@@ -3,6 +3,14 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "heater"
  },
+ "home.colors.ro_0073": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "bleu"
+ },
+ "home.tools_repair.measure": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "măsor"
+ },
  "life.produce.celery": {
   "reason": "not in Latn script",
   "word": "телина"
@@ -30,6 +38,10 @@
  "v_ro_01984": {
   "reason": "spot-check: reviewer flagged it",
   "word": "tastatură wireless birou nou"
+ },
+ "v_ro_02006": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "zi liberă odihnă nou"
  },
  "v_ro_02041": {
   "reason": "repeated word (degenerate text)",
@@ -74,6 +86,10 @@
  "v_ro_02211": {
   "reason": "repeated word (degenerate text)",
   "word": "morcov portocaliu dulce nou nou"
+ },
+ "v_ro_02212": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "pară coaptă zemoasă nou"
  },
  "v_ro_02213": {
   "reason": "repeated word (degenerate text)",
@@ -1022,6 +1038,14 @@
  "v_ro_02734": {
   "reason": "repeated word (degenerate text)",
   "word": "sticlă transparentă plană nou nou"
+ },
+ "v_ro_02735": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "fier rezistent brut atelier nou"
+ },
+ "v_ro_02737": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "bumbac curat natural nou"
  },
  "v_ro_02741": {
   "reason": "repeated word (degenerate text)",
@@ -2166,6 +2190,10 @@
  "v_ro_03143": {
   "reason": "spot-check: reviewer flagged it",
   "word": "morcov portocaliu dulce rădăcină"
+ },
+ "v_ro_03144": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "pară zemoasă coaptă fruct"
  },
  "v_ro_03208": {
   "reason": "repeated word (degenerate text)",
@@ -4543,6 +4571,14 @@
   "reason": "repeated word (degenerate text)",
   "word": "plantă ornamentală ghiveci acasă nou nou nou"
  },
+ "v_ro_04880": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "unt proaspăt natural produs"
+ },
+ "v_ro_04881": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "iaurt alb natural produs"
+ },
  "v_ro_04896": {
   "reason": "repeated word (degenerate text)",
   "word": "bulgur fin cereală nou nou nou"
@@ -4979,9 +5015,21 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "soluție curățat geamuri casnice"
  },
+ "v_ro_05462": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "semințe aromate anason nou"
+ },
  "v_ro_05468": {
   "reason": "repeated word (degenerate text)",
   "word": "busuioc uscat aromat nou nou"
+ },
+ "v_ro_05515": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "ședință regulată echipă nou"
+ },
+ "v_ro_05530": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "zile liniștite weekend nou"
  },
  "v_ro_05551": {
   "reason": "spot-check: reviewer flagged it",
@@ -5234,6 +5282,10 @@
  "v_ro_05826": {
   "reason": "repeated word (degenerate text)",
   "word": "îți doresc însănătoșire grabnică nou nou"
+ },
+ "v_ro_05840": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "apus cald seară orizont nou"
  },
  "v_ro_05841": {
   "reason": "repeated word (degenerate text)",
@@ -7010,5 +7062,9 @@
  "world.city_directions.ro_2182_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "poartă veche oraș"
+ },
+ "world.jobs_sports.ro_0709_b1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "electrician"
  }
 }
