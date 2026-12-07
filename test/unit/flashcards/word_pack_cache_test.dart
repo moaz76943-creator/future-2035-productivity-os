@@ -37,4 +37,19 @@ void main() {
     final offline = packs(MockClient((_) async => http.Response('', 500)));
     await expectLater(offline.load('es'), throwsA(isA<http.ClientException>()));
   });
+
+  test('prune keeps only the chosen languages; pairedKeys hides one-sided concepts', () async {
+    final p = packs(MockClient((_) async => http.Response(_v1, 200)));
+    for (final c in ['de', 'fr', 'es']) {
+      await p.load(c);
+    }
+    await p.prune({'de', 'en'});
+    expect(File('${dir.path}/word_packs/de.json').existsSync(), isTrue);
+    expect(File('${dir.path}/word_packs/fr.json').existsSync(), isFalse);
+    expect(File('${dir.path}/word_packs/es.json').existsSync(), isFalse);
+
+    final a = WordPack.parse('{"items":{"x.y.1":"a","x.y.2":"b"}}');
+    final b = WordPack.parse('{"items":{"x.y.2":"B"}}');
+    expect(pairedKeys(a, b), {'x.y.2'});
+  });
 }
