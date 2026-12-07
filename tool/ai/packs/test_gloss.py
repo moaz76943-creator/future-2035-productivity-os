@@ -206,5 +206,50 @@ class ConceptsTests(unittest.TestCase):
         self.assertEqual(sorted(ag.concepts['home.kitchen']), ['fridge'])  # beer banned, spoon critic-dropped
 
 
+class AuditTests(unittest.TestCase):
+    def test_normalize_persian_letters_and_invisible_marks(self):
+        self.assertEqual(quality.normalize('كتاب\u200b ي', 'fa', 'Arab'), 'کتاب ی')
+        self.assertEqual(quality.normalize('می\u200cخواهم', 'fa', 'Arab'), 'می\u200cخواهم')   # ZWNJ stays
+        self.assertEqual(quality.normalize('a\u200cb', 'de', 'Latn'), 'ab')
+        self.assertEqual(quality.normalize('كتاب', 'ar', 'Arab'), 'كتاب')                       # Arabic keeps its letters
+
+    def test_word_problems(self):
+        e, _ = quality.word_problems('новый новый новый', 'ru', 'Cyrl')
+        self.assertIn('repeated word (degenerate text)', e)
+        e, _ = quality.word_problems('लaundry', 'hi', 'Deva')
+        self.assertTrue(e)
+        e, w = quality.word_problems('कुर्सी', 'hi', 'Deva')
+        self.assertEqual((e, w), ([], []))
+        e, w = quality.word_problems('x' * 60, 'de', 'Latn', trusted=True)
+        self.assertEqual(e, [])
+        self.assertIn('longer than 48 characters', w)
+        self.assertEqual(quality.word_problems('телина', 'ro', None)[0], [])   # no script table: no script check
+
+    def test_audit_and_quarantine(self):
+        pack = {'items': {'a.b.door': 'дверь', 'a.b.junk': 'новый новый', 'v_ru_1': 'Привет'}, 'levels': {'a.b.junk': 'A1'},
+                'gloss': {'a.b.junk': {'en': 'x'}}, 'pron': {'a': 'b'}}
+        res = quality.audit_pack(pack, 'ru', 'Cyrl', {'a.b.door', 'a.b.junk'})
+        self.assertEqual([k for k, _ in res['errors']].count('a.b.junk'), 1)
+        self.assertIn('pron', [k for k, _ in res['errors']])
+        gone = quality.quarantine(pack, res['errors'])
+        self.assertEqual(list(gone), ['a.b.junk'])
+        self.assertNotIn('a.b.junk', pack['levels'])
+        self.assertNotIn('a.b.junk', pack['gloss'])
+        self.assertNotIn('pron', pack)
+
+    def test_clean_pack_never_wipes_a_pack(self):
+        pack = {'items': {f'a.b.w{i}': 'bad bad' for i in range(10)}}
+        changed, gone, note = quality.clean_pack(pack, 'ru', 'Cyrl', {f'a.b.w{i}' for i in range(10)})
+        self.assertEqual((len(pack['items']), gone), (10, {}))
+        self.assertIn('not removed', note)
+
+    def test_clean_pack_removes_a_few_and_normalizes(self):
+        pack = {'items': {'a.b.k': 'كتاب', 'a.b.ok1': 'میز', 'a.b.ok2': 'در', 'a.b.ok3': 'پنجره', 'a.b.bad': 'door door door'}}
+        changed, gone, _ = quality.clean_pack(pack, 'fa', 'Arab', set(pack['items']))
+        self.assertTrue(changed)
+        self.assertEqual(list(gone), ['a.b.bad'])
+        self.assertEqual(pack['items']['a.b.k'], 'کتاب')
+
+
 if __name__ == '__main__':
     unittest.main()

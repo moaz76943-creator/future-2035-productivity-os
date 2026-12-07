@@ -38,6 +38,7 @@ jobs:
       AI_STATE: ${{ github.workspace }}/.ai-state/health.json
       PYTHONUNBUFFERED: '1'
       DF_LANGS: ${{ github.event.inputs.langs }}
+      DF_AUDIT: ${{ github.event.inputs.audit }}
     steps:
     - uses: actions/checkout@v5
       with:
@@ -60,7 +61,7 @@ jobs:
     - name: Build words
       if: env.SKIP != '1'
       run: "timeout 25m python3 src/tool/ai/packs/packs_agent.py --root content --src\
-        \ src \\\n  --shard ${{ matrix.shard }} --shards 8 --minutes 20 --langs \"$DF_LANGS\" || echo \"\
+        \ src \\\n  --shard ${{ matrix.shard }} --shards 8 --minutes 20 --langs \"$DF_LANGS\" $([ \"$DF_AUDIT\" = true ] && echo --audit-only) || echo \"\
         agent stopped; saved work is kept\"\n"
     - name: Validate and push
       if: env.SKIP != '1'
@@ -95,6 +96,10 @@ jobs:
         description: 'Only these language codes, e.g. "hi ur bn" (empty = the normal rotation)'
         required: false
         default: ''
+      audit:
+        description: 'true = only clean the packs (quarantine certain defects, normalize spelling), no model calls'
+        required: false
+        default: 'false'
       chain:
         description: 'Round counter of the self-restarting chain (leave empty)'
         required: false
