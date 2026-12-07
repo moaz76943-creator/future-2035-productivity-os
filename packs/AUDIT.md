@@ -78,6 +78,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | ky | 729 | 0 | 11 | home.appliances.food_processor: duplicate of home.appliances.blender |
 | ru | 5635 | 0 | 11 | v_ru_02678: longer than 48 characters |
 | uk | 2572 | 0 | 11 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
+| eu | 2515 | 0 | 10 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
 | uz | 2438 | 0 | 10 | home.appliances.refrigerator: duplicate of home.appliances.freezer |
 | de | 3589 | 0 | 9 | advanced_topics.society_and_tech.de_b2_002: longer than 48 characters |
 | et | 2498 | 0 | 9 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
@@ -92,7 +93,6 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | gl | 2493 | 0 | 7 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | ln | 735 | 0 | 7 | life.body_health.hand: duplicate of life.body_health.arm |
 | te | 2907 | 0 | 7 | home.bedroom.duvet: duplicate of home.bedroom.blanket |
-| eu | 753 | 0 | 6 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
 | hr | 2493 | 0 | 6 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | ka | 733 | 0 | 6 | home.bedroom.duvet: duplicate of home.bedroom.blanket |
 | ku | 732 | 0 | 6 | study.core_verbs.study: duplicate of study.core_verbs.read |
