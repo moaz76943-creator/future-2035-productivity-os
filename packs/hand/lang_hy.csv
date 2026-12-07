@@ -1,0 +1,1812 @@
+branch,en,hy
+home.furniture,chair,աթոռ
+home.furniture,table,սեղան
+home.furniture,sofa,բազմոց
+home.furniture,bed,մահճակալ
+home.furniture,wardrobe,հագուստի պահարան
+home.furniture,bookshelf,գրադարակ
+home.furniture,desk,գրասեղան
+home.furniture,drawer,դարակ
+home.furniture,stool,աթոռակ
+home.furniture,armchair,բազկաթոռ
+home.furniture,cabinet,պահարան
+home.furniture,shelf,դարակաշար
+home.furniture,dining table,ճաշասեղան
+home.furniture,coffee table,սուրճի սեղան
+home.furniture,mirror,հայելի
+home.furniture,carpet,գորգ
+home.furniture,curtain,վարագույր
+home.furniture,cushion,դեկորատիվ բարձ
+home.furniture,bench,նստարան
+home.furniture,cupboard,պահարանիկ
+home.furniture,crib,օրորոց
+home.furniture,hanger,կախիչ
+home.furniture,shoe rack,կոշիկների դարակ
+home.furniture,nightstand,գիշերային սեղան
+home.house_rooms,living room,հյուրասենյակ
+home.house_rooms,bedroom,ննջարան
+home.house_rooms,kitchen,խոհանոց
+home.house_rooms,bathroom,լոգարան
+home.house_rooms,toilet,զուգարան
+home.house_rooms,hall,սրահ
+home.house_rooms,balcony,պատշգամբ
+home.house_rooms,garage,ավտոտնակ
+home.house_rooms,attic,ձեղնահարկ
+home.house_rooms,basement,նկուղ
+home.house_rooms,roof,տանիք
+home.house_rooms,corridor,միջանցք
+home.house_rooms,staircase,աստիճաններ
+home.house_rooms,yard,բակ
+home.house_rooms,garden,պարտեզ
+home.house_rooms,guest room,հյուրերի սենյակ
+home.house_rooms,study room,աշխատասենյակ
+home.house_rooms,storeroom,պահեստ
+home.house_rooms,laundry room,լվացքատուն
+home.house_rooms,entrance,մուտք
+home.house_rooms,ceiling,առաստաղ
+home.house_rooms,floor,հատակ
+home.house_rooms,wall,պատ
+home.house_rooms,window sill,պատուհանի գոգ
+home.tools_repair,hammer,մուրճ
+home.tools_repair,screwdriver,պտուտակահան
+home.tools_repair,wrench,պտուտակի բանալի
+home.tools_repair,pliers,աքցան
+home.tools_repair,saw,սղոց
+home.tools_repair,drill,գայլիկոն
+home.tools_repair,nail,մեխ
+home.tools_repair,screw,պտուտակ
+home.tools_repair,bolt,հեղույս
+home.tools_repair,nut,մանեկ
+home.tools_repair,ladder,սանդուղք
+home.tools_repair,toolbox,գործիքների արկղ
+home.tools_repair,tape measure,ժապավենային չափիչ
+home.tools_repair,glue,սոսինձ
+home.tools_repair,paintbrush,վրձին
+home.tools_repair,sandpaper,հղկաթուղթ
+home.tools_repair,spirit level,հարթաչափ
+home.tools_repair,flashlight,գրպանի լապտեր
+home.tools_repair,extension cord,երկարացման լար
+home.tools_repair,spanner,մեխանիկական բանալի
+home.tools_repair,chisel,հատիչ
+home.tools_repair,shovel,թի
+home.tools_repair,rope,պարան
+home.tools_repair,repair,վերանորոգում
+home.electronics,television,հեռուստացույց
+home.electronics,remote control,հեռակառավարիչ
+home.electronics,computer,համակարգիչ
+home.electronics,laptop,նոթբուք
+home.electronics,tablet,պլանշետ
+home.electronics,mobile phone,բջջային հեռախոս
+home.electronics,charger,լիցքավորիչ
+home.electronics,battery,մարտկոց
+home.electronics,headset,ականջակալ խոսափողով
+home.electronics,keyboard,ստեղնաշար
+home.electronics,computer mouse,մկնիկ
+home.electronics,monitor,մոնիտոր
+home.electronics,printer,տպիչ
+home.electronics,camera,տեսախցիկ
+home.electronics,router,երթուղիչ
+home.electronics,cable,մալուխ
+home.electronics,plug,խրոց
+home.electronics,socket,վարդակ
+home.electronics,switch,անջատիչ
+home.electronics,power bank,արտաքին մարտկոց
+home.electronics,speaker,բարձրախոս
+home.electronics,display,էկրան
+home.electronics,flash drive,ֆլեշ կրիչ
+home.electronics,smart watch,խելացի ժամացույց
+home.bedding_laundry,pillow,բարձ
+home.bedding_laundry,blanket,ծածկոց
+home.bedding_laundry,bed sheet,սավան
+home.bedding_laundry,mattress,ներքնակ
+home.bedding_laundry,quilt,կարկատանե ծածկոց
+home.bedding_laundry,pillowcase,բարձի երես
+home.bedding_laundry,duvet,թեթև վերմակ
+home.bedding_laundry,detergent,լվացքի փոշի
+home.bedding_laundry,washing machine,լվացքի մեքենա
+home.bedding_laundry,clothesline,լվացքի պարան
+home.bedding_laundry,clothes peg,հագուստի ամրակ
+home.bedding_laundry,iron,արդուկ
+home.bedding_laundry,ironing board,արդուկման տախտակ
+home.bedding_laundry,laundry basket,լվացքի զամբյուղ
+home.bedding_laundry,fabric softener,կտորի փափկեցուցիչ
+home.bedding_laundry,stain,բիծ
+home.bedding_laundry,dryer,չորանոց
+home.bedding_laundry,folded clothes,ծալած հագուստ
+home.bedding_laundry,bed cover,մահճակալի ծածկոց
+home.bedding_laundry,prayer mat,աղոթքի գորգ
+home.cooking_tools,pot,կաթսա
+home.cooking_tools,pan,փոքր կաթսա
+home.cooking_tools,frying pan,տապակ
+home.cooking_tools,kettle,թեյնիկ
+home.cooking_tools,ladle,շերեփ
+home.cooking_tools,spatula,խոհանոցային թիակ
+home.cooking_tools,whisk,հարիչ
+home.cooking_tools,grater,քերիչ
+home.cooking_tools,colander,քամիչ
+home.cooking_tools,cutting board,կտրատելու տախտակ
+home.cooking_tools,rolling pin,գրտնակ
+home.cooking_tools,measuring cup,չափիչ բաժակ
+home.cooking_tools,pressure cooker,ճնշման կաթսա
+home.cooking_tools,teapot,թեյի թեյնիկ
+home.cooking_tools,tongs,խոհանոցային աքցան
+home.cooking_tools,peeler,մաքրիչ
+home.cooking_tools,baking tray,թխելու սկուտեղ
+home.cooking_tools,lid,կափարիչ
+home.cooking_tools,mortar and pestle,հավանգ
+home.cooking_tools,oven mitt,վառարանի ձեռնոց
+home.cooking_tools,blender,բլենդեր
+home.cooking_tools,strainer,մաղ
+home.cooking_tools,apron,գոգնոց
+home.doors_windows,door,դուռ
+home.doors_windows,window,պատուհան
+home.doors_windows,handle,բռնակ
+home.doors_windows,lock,կողպեք
+home.doors_windows,key,բանալի
+home.doors_windows,doorbell,զանգ
+home.doors_windows,hinge,ծխնի
+home.doors_windows,gate,դարպաս
+home.doors_windows,glass,ապակի
+home.doors_windows,curtain rod,վարագույրի ձող
+home.doors_windows,shutter,փեղկ
+home.doors_windows,doorway,դռան բացվածք
+home.doors_windows,frame,շրջանակ
+home.doors_windows,screen door,ցանցավոր դուռ
+home.doors_windows,blinds,ժալյուզի
+home.doors_windows,peephole,դռան հայելի
+home.doors_windows,latch,փական
+home.doors_windows,knock,թակոց
+home.decor_light,lamp,լամպ
+home.decor_light,light bulb,էլեկտրական լամպ
+home.decor_light,chandelier,ջահ
+home.decor_light,candle,մոմ
+home.decor_light,vase,ծաղկամանել
+home.decor_light,picture frame,նկարի շրջանակ
+home.decor_light,painting,նկար
+home.decor_light,wallpaper,պաստառ
+home.decor_light,clock,պատի ժամացույց
+home.decor_light,rug,թեթև գորգ
+home.decor_light,flower pot,ծաղկամանի տարա
+home.decor_light,night light,գիշերային լույս
+home.decor_light,lantern,լապտեր
+home.decor_light,shade,աբաժուր
+home.decor_light,ornament,զարդ
+home.decor_light,sunlight,արևի լույս
+home.decor_light,shadow,ստվեր
+home.decor_light,bright,պայծառ
+home.decor_light,dim,աղոտ
+life.drinks,water,ջուր
+life.drinks,juice,հյութ
+life.drinks,tea,թեյ
+life.drinks,coffee,սուրճ
+life.drinks,milk,կաթ
+life.drinks,lemonade,լիմոնադ
+life.drinks,orange juice,նարնջի հյութ
+life.drinks,apple juice,խնձորի հյութ
+life.drinks,mineral water,հանքային ջուր
+life.drinks,sparkling water,գազավորված ջուր
+life.drinks,soda,սոդա
+life.drinks,smoothie,սմուզի
+life.drinks,milkshake,կաթնային կոկտեյլ
+life.drinks,green tea,կանաչ թեյ
+life.drinks,mint tea,անանուխի թեյ
+life.drinks,hot chocolate,տաք շոկոլադ
+life.drinks,buttermilk,թան
+life.drinks,yogurt drink,մածնի ըմպելիք
+life.drinks,coconut water,կոկոսի ջուր
+life.drinks,pomegranate juice,նռան հյութ
+life.drinks,carrot juice,գազարի հյութ
+life.drinks,ice,սառույց
+life.drinks,cold drink,սառը ըմպելիք
+life.drinks,hot drink,տաք ըմպելիք
+life.drinks,thirsty,ծարավ
+life.dairy_bakery,bread,հաց
+life.dairy_bakery,butter,կարագ
+life.dairy_bakery,cheese,պանիր
+life.dairy_bakery,yogurt,մածուն
+life.dairy_bakery,cream,սերուցք
+life.dairy_bakery,cake,տորթ
+life.dairy_bakery,biscuit,թխվածքաբլիթ
+life.dairy_bakery,toast,տոստ
+life.dairy_bakery,bun,բուլկի
+life.dairy_bakery,croissant,կրուասան
+life.dairy_bakery,flour,ալյուր
+life.dairy_bakery,dough,խմոր
+life.dairy_bakery,bakery,հացի փուռ
+life.dairy_bakery,pie,կարկանդակ
+life.dairy_bakery,muffin,մաֆին
+life.dairy_bakery,baguette,բագետ
+life.dairy_bakery,flatbread,լավաշ
+life.dairy_bakery,fresh cheese,թարմ պանիր
+life.dairy_bakery,ghee,հալած կարագ
+life.dairy_bakery,cream cheese,սերուցքային պանիր
+life.dairy_bakery,sliced bread,կտրատած հաց
+life.dairy_bakery,whole wheat bread,ամբողջահատիկ հաց
+life.dairy_bakery,egg,ձու
+life.dairy_bakery,baked,թխած
+life.meat_fish,chicken,հավ
+life.meat_fish,beef,տավարի միս
+life.meat_fish,lamb,գառան միս
+life.meat_fish,mutton,ոչխարի միս
+life.meat_fish,fish,ձուկ
+life.meat_fish,shrimp,մանր ծովախեցգետին
+life.meat_fish,tuna,թունա
+life.meat_fish,salmon,սաղմոն
+life.meat_fish,minced meat,աղացած միս
+life.meat_fish,meatball,կոտլետ
+life.meat_fish,kebab,քյաբաբ
+life.meat_fish,grilled chicken,խորոված հավ
+life.meat_fish,roast,տապակած միս
+life.meat_fish,steak,սթեյք
+life.meat_fish,liver,լյարդ
+life.meat_fish,turkey,հնդկահավ
+life.meat_fish,sardine,սարդինա
+life.meat_fish,crab,խեցգետին
+life.meat_fish,fish fillet,ձկան ֆիլե
+life.meat_fish,bone broth,ոսկրի արգանակ
+life.meat_fish,halal meat,հալալ միս
+life.meat_fish,fresh fish,թարմ ձուկ
+life.meat_fish,frozen meat,սառեցրած միս
+life.meat_fish,butcher,մսագործ
+life.sweets_snacks,chocolate,շոկոլադ
+life.sweets_snacks,candy,կոնֆետ
+life.sweets_snacks,ice cream,պաղպաղակ
+life.sweets_snacks,cookie,թխվածքաբլիթիկ
+life.sweets_snacks,chips,չիպսեր
+life.sweets_snacks,popcorn,պոպկորն
+life.sweets_snacks,nuts,ընկույզ
+life.sweets_snacks,almond,նուշ
+life.sweets_snacks,peanut,գետնանուշ
+life.sweets_snacks,cashew,կաշյու
+life.sweets_snacks,raisin,չամիչ
+life.sweets_snacks,dates,խուրմա
+life.sweets_snacks,honey,մեղր
+life.sweets_snacks,jam,մուրաբա
+life.sweets_snacks,pudding,պուդինգ
+life.sweets_snacks,sweet,քաղցրավենիք
+life.sweets_snacks,baklava,փախլավա
+life.sweets_snacks,donut,դոնաթ
+life.sweets_snacks,dried fruit,չրեր
+life.sweets_snacks,granola,գրանոլա
+life.sweets_snacks,pancake,բլիթ
+life.sweets_snacks,snack,թեթև ուտելիք
+life.sweets_snacks,sugar,շաքար
+life.sweets_snacks,sweetness,քաղցրություն
+life.sweets_snacks,dessert,աղանդեր
+life.cooking_methods,boil,եռացնել
+life.cooking_methods,fry,տապակել
+life.cooking_methods,bake,թխել
+life.cooking_methods,grill,խորովել
+life.cooking_methods,steam,շոգեխաշել
+life.cooking_methods,roast,թրծել
+life.cooking_methods,stir,խառնել
+life.cooking_methods,chop,կտրատել
+life.cooking_methods,slice,մանր կտրատել
+life.cooking_methods,peel,մաքրել
+life.cooking_methods,mix,շաղախել
+life.cooking_methods,knead,հունցել
+life.cooking_methods,pour,լցնել
+life.cooking_methods,season,համեմել
+life.cooking_methods,wash vegetables,բանջարեղենը լվանալ
+life.cooking_methods,cook,պատրաստել
+life.cooking_methods,heat,տաքացնել
+life.cooking_methods,cool down,սառեցնել
+life.cooking_methods,taste,համտեսել
+life.cooking_methods,serve,մատուցել
+life.cooking_methods,stew,դանդաղ եփել
+life.cooking_methods,sprinkle,ցանել
+life.cooking_methods,cut into cubes,խորանարդիկներով կտրատել
+life.cooking_methods,cooked,պատրաստված
+life.restaurant,restaurant,ռեստորան
+life.restaurant,menu,ճաշացանկ
+life.restaurant,waiter,մատուցող
+life.restaurant,bill,հաշիվ
+life.restaurant,table for two,սեղան երկուսի համար
+life.restaurant,order,պատվեր
+life.restaurant,breakfast,նախաճաշ
+life.restaurant,lunch,ճաշ
+life.restaurant,dinner,ընթրիք
+life.restaurant,starter,նախուտեստ
+life.restaurant,main course,հիմնական ուտեստ
+life.restaurant,tip,թեյավճար
+life.restaurant,napkin,անձեռոցիկ
+life.restaurant,plate,ափսե
+life.restaurant,fork,պատառաքաղ
+life.restaurant,spoon,գդալ
+life.restaurant,knife,դանակ
+life.restaurant,cup,բաժակ
+life.restaurant,bowl,թասիկ
+life.restaurant,reservation,ամրագրում
+life.restaurant,delicious,համեղ
+life.restaurant,hungry,քաղցած
+life.restaurant,full,կուշտ
+life.restaurant,takeaway,հետը տանելու
+life.restaurant,chef,ավագ խոհարար
+life.personal_care,soap,օճառ
+life.personal_care,shampoo,շամպուն
+life.personal_care,toothbrush,ատամի խոզանակ
+life.personal_care,toothpaste,ատամի մածուկ
+life.personal_care,towel,սրբիչ
+life.personal_care,comb,սանր
+life.personal_care,razor,ածելի
+life.personal_care,perfume,օծանելիք
+life.personal_care,lotion,լոսյոն
+life.personal_care,sunscreen,արևապաշտպան քսուք
+life.personal_care,nail clipper,եղունգի մկրատ
+life.personal_care,tissue,թղթե անձեռոց
+life.personal_care,deodorant,դեզոդորանտ
+life.personal_care,hair oil,մազի յուղ
+life.personal_care,cotton,բամբակ
+life.personal_care,mouthwash,բերանի ողողման հեղուկ
+life.personal_care,miswak,
+life.personal_care,face wash,երեսի լվացման միջոց
+life.personal_care,hand wash,ձեռքի լվացման միջոց
+life.personal_care,bath,լոգանք
+life.personal_care,haircut,մազակտրություն
+life.personal_care,beard,մորուք
+life.personal_care,clean hands,մաքուր ձեռքեր
+life.personal_care,hygiene,հիգիենա
+life.personal_care,mirror,հայելի
+life.medical,medicine,դեղ
+life.medical,tablet,հաբ
+life.medical,syrup,օշարակ
+life.medical,injection,ներարկում
+life.medical,bandage,վիրակապ
+life.medical,thermometer,ջերմաչափ
+life.medical,fever,ջերմություն
+life.medical,cough,հազ
+life.medical,cold,մրսածություն
+life.medical,headache,գլխացավ
+life.medical,stomachache,ստամոքսացավ
+life.medical,toothache,ատամնացավ
+life.medical,pain,ցավ
+life.medical,wound,վերք
+life.medical,first aid,առաջին օգնություն
+life.medical,ambulance,շտապ օգնություն
+life.medical,pharmacy,դեղատուն
+life.medical,nurse,բուժքույր
+life.medical,dentist,ատամնաբույժ
+life.medical,patient,հիվանդ
+life.medical,prescription,դեղատոմս
+life.medical,surgery,վիրահատություն
+life.medical,recovery,առողջացում
+life.medical,healthy,առողջ
+life.personality,kind,բարի
+life.personality,honest,ազնիվ
+life.personality,brave,համարձակ
+life.personality,patient,համբերատար
+life.personality,polite,քաղաքավարի
+life.personality,generous,առատաձեռն
+life.personality,funny,զվարճալի
+life.personality,smart,խելացի
+life.personality,shy,ամաչկոտ
+life.personality,lazy,ծույլ
+life.personality,hardworking,աշխատասեր
+life.personality,calm,հանգիստ
+life.personality,curious,հետաքրքրասեր
+life.personality,careful,զգույշ
+life.personality,creative,ստեղծագործ
+life.personality,modest,համեստ
+life.personality,trustworthy,վստահելի
+life.personality,friendly,բարեկամական
+life.personality,determined,վճռական
+life.personality,grateful,երախտապարտ
+life.personality,stubborn,համառ
+life.personality,responsible,պատասխանատու
+life.personality,selfish,եսասեր
+life.personality,cheerful,ուրախ
+life.relationships,friend,ընկեր
+life.relationships,neighbor,հարևան
+life.relationships,colleague,գործընկեր
+life.relationships,classmate,դասընկեր
+life.relationships,teacher,ուսուցիչ
+life.relationships,guest,հյուր
+life.relationships,host,տանտեր
+life.relationships,relative,ազգական
+life.relationships,cousin,զարմիկ
+life.relationships,uncle,հորեղբայր
+life.relationships,aunt,մորաքույր
+life.relationships,grandfather,պապ
+life.relationships,grandmother,տատ
+life.relationships,nephew,եղբոր որդի
+life.relationships,niece,եղբոր աղջիկ
+life.relationships,twin,երկվորյակ
+life.relationships,husband,ամուսին
+life.relationships,wife,կին
+life.relationships,in-laws,խնամիներ
+life.relationships,stranger,անծանոթ
+life.relationships,community,համայնք
+life.relationships,trust,վստահություն
+life.relationships,help,օգնություն
+life.relationships,visit,այցելություն
+life.relationships,promise,խոստում
+life.shopping,shop,խանութ
+life.shopping,market,շուկա
+life.shopping,supermarket,սուպերմարկետ
+life.shopping,price,գին
+life.shopping,discount,զեղչ
+life.shopping,cash,կանխիկ
+life.shopping,credit card,վարկային քարտ
+life.shopping,receipt,կտրոն
+life.shopping,basket,զամբյուղ
+life.shopping,shopping cart,գնումների սայլակ
+life.shopping,cashier,գանձապահ
+life.shopping,customer,հաճախորդ
+life.shopping,seller,վաճառող
+life.shopping,buy,գնել
+life.shopping,sell,վաճառել
+life.shopping,pay,վճարել
+life.shopping,change,մանրադրամ
+life.shopping,expensive,թանկ
+life.shopping,cheap,էժան
+life.shopping,size,չափս
+life.shopping,fit,համապատասխանել
+life.shopping,bag,պայուսակ
+life.shopping,shopping list,գնումների ցուցակ
+life.shopping,open,բաց
+life.shopping,closed,փակ
+life.hobbies,reading,ընթերցանություն
+life.hobbies,drawing,նկարչություն
+life.hobbies,painting,կերպարվեստ
+life.hobbies,photography,լուսանկարչություն
+life.hobbies,gardening,այգեգործություն
+life.hobbies,cooking,խոհարարություն
+life.hobbies,fishing,ձկնորսություն
+life.hobbies,hiking,արշավ
+life.hobbies,cycling,հեծանվավարություն
+life.hobbies,swimming,լող
+life.hobbies,chess,շախմատ
+life.hobbies,puzzle,գլուխկոտրուկ
+life.hobbies,collecting,հավաքածուների հավաքում
+life.hobbies,knitting,հյուսել
+life.hobbies,sewing,կարել
+life.hobbies,writing,գրել
+life.hobbies,calligraphy,գեղագրություն
+life.hobbies,travel,ճանապարհորդություն
+life.hobbies,camping,ճամբարային հանգիստ
+life.hobbies,football,ֆուտբոլ
+life.hobbies,cricket,կրիկետ
+life.hobbies,badminton,բադմինտոն
+life.hobbies,volunteering,կամավորություն
+life.hobbies,learning,սովորել
+life.kids_play,toy,խաղալիք
+life.kids_play,ball,գնդակ
+life.kids_play,doll,տիկնիկ
+life.kids_play,puzzle piece,գլուխկոտրուկի մաս
+life.kids_play,building blocks,կառուցողական խորանարդներ
+life.kids_play,slide,սահարան
+life.kids_play,swing,ճոճանակ
+life.kids_play,playground,խաղահրապարակ
+life.kids_play,kite,օդապարիկ
+life.kids_play,balloon,փուչիկ
+life.kids_play,crayon,մոմի ներկ
+life.kids_play,coloring book,գունազարդման գիրք
+life.kids_play,story,հեքիաթ
+life.kids_play,hide and seek,թաքստոց
+life.kids_play,jump rope,թռչկոտան
+life.kids_play,marbles,ապակե գնդիկներ
+life.kids_play,toy car,խաղալիք մեքենա
+life.kids_play,sandbox,ավազի արկղ
+life.kids_play,bicycle,հեծանիվ
+life.kids_play,play,խաղալ
+life.kids_play,laugh,ծիծաղել
+life.kids_play,race,մրցավազք
+life.kids_play,game,խաղ
+life.kids_play,team,թիմ
+life.appearance,tall,բարձրահասակ
+life.appearance,short,կարճահասակ
+life.appearance,thin,նիհար
+life.appearance,strong,ուժեղ
+life.appearance,young,երիտասարդ
+life.appearance,old,ծեր
+life.appearance,beautiful,գեղեցիկ
+life.appearance,handsome,գեղեցկադեմ
+life.appearance,neat,կոկիկ
+life.appearance,black hair,սև մազեր
+life.appearance,long hair,երկար մազեր
+life.appearance,curly hair,գանգուր մազեր
+life.appearance,brown eyes,շագանակագույն աչքեր
+life.appearance,smile,ժպիտ
+life.appearance,glasses,ակնոց
+life.appearance,hat,գլխարկ
+life.appearance,scarf,շարֆ
+life.appearance,clean clothes,մաքուր հագուստ
+life.appearance,pale,գունատ
+life.appearance,tanned,արևակեղ
+life.appearance,wrinkle,կնճիռ
+life.appearance,face,դեմք
+life.appearance,height,հասակ
+life.appearance,weight,քաշ
+life.senses,sight,տեսողություն
+life.senses,hearing,լսողություն
+life.senses,smell,հոտառություն
+life.senses,taste,համի զգացողություն
+life.senses,touch,շոշափում
+life.senses,see,տեսնել
+life.senses,hear,լսել
+life.senses,feel,զգալ
+life.senses,loud noise,աղմուկ
+life.senses,silence,լռություն
+life.senses,sweet taste,քաղցր համ
+life.senses,bitter,դառը
+life.senses,salty,աղի
+life.senses,sour taste,թթու
+life.senses,soft,փափուկ
+life.senses,rough,կոպիտ
+life.senses,smooth,հարթ
+life.senses,hot,տաք
+life.senses,cold,սառը
+life.senses,fragrant,բուրավետ
+life.senses,bright light,պայծառ լույս
+life.senses,sound,հնչյուն
+life.senses,color,գույն
+life.senses,blurry,մշուշոտ
+study.subjects,mathematics,մաթեմատիկա
+study.subjects,science,գիտություն
+study.subjects,physics,ֆիզիկա
+study.subjects,chemistry,քիմիա
+study.subjects,biology,կենսաբանություն
+study.subjects,history,պատմություն
+study.subjects,geography,աշխարհագրություն
+study.subjects,language,լեզու
+study.subjects,literature,գրականություն
+study.subjects,grammar,քերականություն
+study.subjects,art,արվեստ
+study.subjects,physical education,ֆիզկուլտուրա
+study.subjects,computer science,ինֆորմատիկա
+study.subjects,economics,տնտեսագիտություն
+study.subjects,philosophy,փիլիսոփայություն
+study.subjects,psychology,հոգեբանություն
+study.subjects,medicine,բժշկություն
+study.subjects,engineering,ճարտարագիտություն
+study.subjects,law,իրավունք
+study.subjects,astronomy,աստղագիտություն
+study.subjects,handwriting,ձեռագիր
+study.subjects,reading,կարդալու հմտություն
+study.subjects,spelling,ուղղագրություն
+study.subjects,subject,առարկա
+study.math,number,թիվ
+study.math,addition,գումարում
+study.math,subtraction,հանում
+study.math,multiplication,բազմապատկում
+study.math,division,բաժանում
+study.math,fraction,կոտորակ
+study.math,decimal,տասնորդական կոտորակ
+study.math,percentage,տոկոս
+study.math,equation,հավասարում
+study.math,angle,անկյուն
+study.math,triangle,եռանկյուն
+study.math,square,քառակուսի
+study.math,circle,շրջան
+study.math,rectangle,ուղղանկյուն
+study.math,line,գիծ
+study.math,area,մակերես
+study.math,perimeter,պարագիծ
+study.math,volume,ծավալ
+study.math,average,միջին
+study.math,zero,զրո
+study.math,even number,զույգ թիվ
+study.math,odd number,կենտ թիվ
+study.math,total,գումար
+study.math,calculate,հաշվարկել
+study.science_lab,experiment,փորձ
+study.science_lab,microscope,մանրադիտակ
+study.science_lab,test tube,փորձանոթ
+study.science_lab,beaker,ապակե բաժակ
+study.science_lab,magnet,մագնիս
+study.science_lab,atom,ատոմ
+study.science_lab,molecule,մոլեկուլ
+study.science_lab,energy,էներգիա
+study.science_lab,force,ուժ
+study.science_lab,gravity,ձգողություն
+study.science_lab,electricity,էլեկտրականություն
+study.science_lab,circuit,շղթա
+study.science_lab,temperature,ջերմաստիճան
+study.science_lab,measurement,չափում
+study.science_lab,scale,սանդղակ
+study.science_lab,result,արդյունք
+study.science_lab,hypothesis,վարկած
+study.science_lab,observation,դիտարկում
+study.science_lab,liquid,հեղուկ
+study.science_lab,solid,պինդ
+study.science_lab,gas,գազ
+study.science_lab,oxygen,թթվածին
+study.science_lab,cell,բջիջ
+study.science_lab,laboratory,լաբորատորիա
+study.computing,program,ծրագիր
+study.computing,software,ծրագրային ապահովում
+study.computing,hardware,սարքային ապահովում
+study.computing,file,ֆայլ
+study.computing,folder,թղթապանակ
+study.computing,password,գաղտնաբառ
+study.computing,internet,համացանց
+study.computing,website,կայք
+study.computing,email,էլեկտրոնային փոստ
+study.computing,download,ներբեռնել
+study.computing,upload,վերբեռնել
+study.computing,search,որոնել
+study.computing,click,սեղմել
+study.computing,data,տվյալներ
+study.computing,code,կոդ
+study.computing,application,հավելված
+study.computing,network,ցանց
+study.computing,virus,վիրուս
+study.computing,backup,պահուստային պատճեն
+study.computing,update,թարմացում
+study.computing,account,հաշիվ
+study.computing,link,հղում
+study.computing,save,պահպանել
+study.computing,delete,ջնջել
+study.phone_comm,phone call,հեռախոսազանգ
+study.phone_comm,message,հաղորդագրություն
+study.phone_comm,text message,կարճ հաղորդագրություն
+study.phone_comm,contact,կոնտակտ
+study.phone_comm,phone number,հեռախոսահամար
+study.phone_comm,signal,ազդանշան
+study.phone_comm,voicemail,ձայնային փոստ
+study.phone_comm,video call,տեսազանգ
+study.phone_comm,ring,զանգել
+study.phone_comm,answer the phone,պատասխանել զանգին
+study.phone_comm,hang up,ավարտել զանգը
+study.phone_comm,busy line,գիծը զբաղված է
+study.phone_comm,wrong number,սխալ համար
+study.phone_comm,speak slowly,խոսեք դանդաղ
+study.phone_comm,repeat please,"կրկնեք, խնդրում եմ"
+study.phone_comm,call back,հետ զանգել
+study.phone_comm,leave a message,հաղորդագրություն թողնել
+study.phone_comm,send,ուղարկել
+study.phone_comm,receive,ստանալ
+study.phone_comm,attachment,կցորդ
+study.phone_comm,reply,պատասխանել
+study.phone_comm,forward,վերահասցեավորել
+study.phone_comm,notification,ծանուցում
+study.phone_comm,online,առցանց
+study.adverbs,always,միշտ
+study.adverbs,never,երբեք
+study.adverbs,sometimes,երբեմն
+study.adverbs,often,հաճախ
+study.adverbs,usually,սովորաբար
+study.adverbs,rarely,հազվադեպ
+study.adverbs,now,հիմա
+study.adverbs,soon,շուտով
+study.adverbs,already,արդեն
+study.adverbs,yet,դեռ
+study.adverbs,again,կրկին
+study.adverbs,together,միասին
+study.adverbs,quickly,արագ
+study.adverbs,slowly,դանդաղ
+study.adverbs,carefully,զգուշորեն
+study.adverbs,well,լավ
+study.adverbs,very,շատ
+study.adverbs,too,չափազանց
+study.adverbs,almost,գրեթե
+study.adverbs,only,միայն
+study.adverbs,here,այստեղ
+study.adverbs,there,այնտեղ
+study.adverbs,everywhere,ամենուր
+study.adverbs,today,այսօր
+study.adverbs,tomorrow,վաղը
+study.adverbs,yesterday,երեկ
+study.prepositions,in,մեջ
+study.prepositions,on,վրա
+study.prepositions,under,տակ
+study.prepositions,above,վերևում
+study.prepositions,between,միջև
+study.prepositions,behind,հետևում
+study.prepositions,in front of,առջևում
+study.prepositions,next to,կողքին
+study.prepositions,near,մոտ
+study.prepositions,inside,ներսում
+study.prepositions,outside,դրսում
+study.prepositions,with,հետ
+study.prepositions,without,առանց
+study.prepositions,from,ից
+study.prepositions,to,դեպի
+study.prepositions,for,համար
+study.prepositions,about,մասին
+study.prepositions,before,առաջ
+study.prepositions,after,հետո
+study.prepositions,during,ընթացքում
+study.prepositions,until,մինչև
+study.prepositions,across,այն կողմ
+study.prepositions,through,միջով
+study.prepositions,towards,ուղղությամբ
+study.prepositions,around,շուրջը
+study.verbs_motion,go,գնալ
+study.verbs_motion,come,գալ
+study.verbs_motion,walk,քայլել
+study.verbs_motion,run,վազել
+study.verbs_motion,jump,ցատկել
+study.verbs_motion,climb,բարձրանալ
+study.verbs_motion,enter,մտնել
+study.verbs_motion,leave,հեռանալ
+study.verbs_motion,arrive,հասնել
+study.verbs_motion,return,վերադառնալ
+study.verbs_motion,turn,շրջվել
+study.verbs_motion,stop,կանգ առնել
+study.verbs_motion,follow,հետևել
+study.verbs_motion,go across,անցնել
+study.verbs_motion,fall,ընկնել
+study.verbs_motion,rise,վեր կենալ
+study.verbs_motion,move,շարժվել
+study.verbs_motion,travel,ճանապարհորդել
+study.verbs_motion,fly,թռչել
+study.verbs_motion,swim,լողալ
+study.verbs_motion,ride,հեծնել
+study.verbs_motion,drive,վարել
+study.verbs_motion,carry,տանել
+study.verbs_motion,push,հրել
+study.verbs_motion,pull,քաշել
+study.verbs_mind,think,մտածել
+study.verbs_mind,know,իմանալ
+study.verbs_mind,understand,հասկանալ
+study.verbs_mind,remember,հիշել
+study.verbs_mind,forget,մոռանալ
+study.verbs_mind,believe,հավատալ
+study.verbs_mind,decide,որոշել
+study.verbs_mind,imagine,պատկերացնել
+study.verbs_mind,learn,սովորել
+study.verbs_mind,wonder,զարմանալ
+study.verbs_mind,guess,գուշակել
+study.verbs_mind,doubt,կասկածել
+study.verbs_mind,hope,հուսալ
+study.verbs_mind,want,ուզել
+study.verbs_mind,need,կարիք ունենալ
+study.verbs_mind,like,հավանել
+study.verbs_mind,prefer,նախընտրել
+study.verbs_mind,choose,ընտրել
+study.verbs_mind,agree,համաձայնել
+study.verbs_mind,disagree,չհամաձայնել
+study.verbs_mind,focus,կենտրոնանալ
+study.verbs_mind,notice,նկատել
+study.verbs_mind,realize,գիտակցել
+study.verbs_mind,consider,քննարկել
+study.business,company,ընկերություն
+study.business,manager,մենեջեր
+study.business,employee,աշխատակից
+study.business,salary,աշխատավարձ
+study.business,contract,պայմանագիր
+study.business,customer service,հաճախորդների սպասարկում
+study.business,profit,շահույթ
+study.business,price list,գնացուցակ
+study.business,invoice,հաշիվ-ապրանքագիր
+study.business,meeting room,նիստերի սենյակ
+study.business,project,նախագիծ
+study.business,deadline,վերջնաժամկետ
+study.business,budget,բյուջե
+study.business,client,պատվիրատու
+study.business,partner,գործակից
+study.business,market,շուկա
+study.business,product,արտադրանք
+study.business,service,ծառայություն
+study.business,report,զեկույց
+study.business,goal,նպատակ
+study.business,team leader,թիմի ղեկավար
+study.business,interview,հարցազրույց
+study.business,resume,ռեզյումե
+study.business,trade,առևտուր
+study.documents,document,փաստաթուղթ
+study.documents,form,ձևաթուղթ
+study.documents,signature,ստորագրություն
+study.documents,passport,անձնագիր
+study.documents,identity card,նույնականացման քարտ
+study.documents,certificate,վկայական
+study.documents,letter,նամակ
+study.documents,envelope,ծրար
+study.documents,stamp,կնիք
+study.documents,copy,պատճեն
+study.documents,original,բնագիր
+study.documents,application form,դիմումի ձև
+study.documents,address,հասցե
+study.documents,year of birth,ծննդյան տարի
+study.documents,name,անուն
+study.documents,page,էջ
+study.documents,folder,փաթեթ
+study.documents,paper,թուղթ
+study.documents,pen,գրիչ
+study.documents,print,տպել
+study.documents,scan,սկանավորել
+study.documents,fill in,լրացնել
+study.documents,sign,ստորագրել
+study.documents,file,ֆայլ
+study.media_news,news,նորություններ
+study.media_news,newspaper,թերթ
+study.media_news,magazine,ամսագիր
+study.media_news,radio,ռադիո
+study.media_news,television channel,հեռուստաալիք
+study.media_news,headline,վերնագիր
+study.media_news,article,հոդված
+study.media_news,report,ռեպորտաժ
+study.media_news,journalist,լրագրող
+study.media_news,interview,հարցազրույց տալ
+study.media_news,documentary,վավերագրական ֆիլմ
+study.media_news,weather forecast,եղանակի տեսություն
+study.media_news,advertisement,գովազդ
+study.media_news,source,ակունք
+study.media_news,fact,փաստ
+study.media_news,opinion,կարծիք
+study.media_news,channel,ալիք
+study.media_news,podcast,փոդքասթ
+study.media_news,video,տեսանյութ
+study.media_news,photo,լուսանկար
+study.media_news,subscribe,բաժանորդագրվել
+study.media_news,publish,հրապարակել
+study.media_news,read the news,ընթերցել նորությունները
+study.media_news,watch,դիտել
+study.media_news,broadcast,հեռարձակում
+study.language_learning,word,բառ
+study.language_learning,sentence,նախադասություն
+study.language_learning,letter,տառ
+study.language_learning,alphabet,այբուբեն
+study.language_learning,pronunciation,արտասանություն
+study.language_learning,meaning,նշանակություն
+study.language_learning,translation,թարգմանություն
+study.language_learning,dictionary,բառարան
+study.language_learning,vocabulary,բառապաշար
+study.language_learning,conversation,զրույց
+study.language_learning,question,հարց
+study.language_learning,answer,պատասխան
+study.language_learning,example,օրինակ
+study.language_learning,mistake,սխալ
+study.language_learning,correct,ճիշտ
+study.language_learning,practice,վարժանք
+study.language_learning,lesson,դաս
+study.language_learning,accent,առոգանություն
+study.language_learning,native speaker,մայրենի լեզվի կրող
+study.language_learning,fluent,սահուն
+study.language_learning,beginner,սկսնակ
+study.language_learning,advanced,առաջադեմ
+study.language_learning,memorize,անգիր սովորել
+study.language_learning,review,կրկնություն
+study.exams_study,exam,քննություն
+study.exams_study,test,թեստ
+study.exams_study,grade,գնահատական
+study.exams_study,pass,հանձնել
+study.exams_study,fail,չհանձնել
+study.exams_study,homework,տնային աշխատանք
+study.exams_study,notebook,տետր
+study.exams_study,textbook,դասագիրք
+study.exams_study,timetable,դասացուցակ
+study.exams_study,schedule,ժամանակացույց
+study.exams_study,revision,վերանայում
+study.exams_study,score,միավոր
+study.exams_study,diploma,դիպլոմ
+study.exams_study,degree,աստիճան
+study.exams_study,scholarship,կրթաթոշակ
+study.exams_study,semester,կիսամյակ
+study.exams_study,lecture,դասախոսություն
+study.exams_study,library,գրադարան
+study.exams_study,student,ուսանող
+study.exams_study,university,համալսարան
+study.exams_study,school,դպրոց
+study.exams_study,research,հետազոտություն
+study.exams_study,knowledge,գիտելիք
+study.exams_study,concentrate,ուշադրություն կենտրոնացնել
+study.quantities,a lot,մեծ քանակությամբ
+study.quantities,a little,քիչ
+study.quantities,many,բազում
+study.quantities,few,սակավ
+study.quantities,some,որոշ
+study.quantities,all,բոլորը
+study.quantities,none,ոչ մեկը
+study.quantities,half,կես
+study.quantities,quarter,քառորդ
+study.quantities,double,կրկնակի
+study.quantities,pair,զույգ
+study.quantities,dozen,տասնյակ
+study.quantities,hundred,հարյուր
+study.quantities,thousand,հազար
+study.quantities,million,միլիոն
+study.quantities,kilogram,կիլոգրամ
+study.quantities,gram,գրամ
+study.quantities,liter,լիտր
+study.quantities,meter,մետր
+study.quantities,kilometer,կիլոմետր
+study.quantities,centimeter,սանտիմետր
+study.quantities,piece,կտոր
+study.quantities,bunch,փունջ
+study.quantities,enough,բավարար
+study.quantities,more,ավելի
+study.quantities,less,պակաս
+study.calendar,day,օր
+study.calendar,week,շաբաթ
+study.calendar,month,ամիս
+study.calendar,year,տարի
+study.calendar,Monday,երկուշաբթի
+study.calendar,Tuesday,երեքշաբթի
+study.calendar,Wednesday,չորեքշաբթի
+study.calendar,Thursday,հինգշաբթի
+study.calendar,Friday,ուրբաթ
+study.calendar,Saturday,շաբաթ օր
+study.calendar,Sunday,կիրակի
+study.calendar,weekend,հանգստյան օրեր
+study.calendar,January,հունվար
+study.calendar,February,փետրվար
+study.calendar,March,մարտ
+study.calendar,April,ապրիլ
+study.calendar,May,մայիս
+study.calendar,June,հունիս
+study.calendar,July,հուլիս
+study.calendar,August,օգոստոս
+study.calendar,September,սեպտեմբեր
+study.calendar,October,հոկտեմբեր
+study.calendar,November,նոյեմբեր
+study.calendar,December,դեկտեմբեր
+study.calendar,season,եղանակ
+study.calendar,spring,գարուն
+study.calendar,summer,ամառ
+study.calendar,autumn,աշուն
+study.calendar,winter,ձմեռ
+study.calendar,hour,ժամ
+study.calendar,minute,րոպե
+study.calendar,second,վայրկյան
+study.calendar,noon,կեսօր
+study.calendar,midnight,կեսգիշեր
+study.calendar,calendar,օրացույց
+study.calendar,day of the month,ամսաթիվ
+study.calendar,holiday,տոն
+study.calendar,Ramadan,Ռամադան
+study.calendar,Eid,Իդ
+world.geography,mountain,լեռ
+world.geography,hill,բլուր
+world.geography,valley,հովիտ
+world.geography,river,գետ
+world.geography,lake,լիճ
+world.geography,sea,ծով
+world.geography,ocean,օվկիանոս
+world.geography,island,կղզի
+world.geography,desert,անապատ
+world.geography,forest,անտառ
+world.geography,plain,դաշտավայր
+world.geography,plateau,բարձրավանդակ
+world.geography,coast,ափ
+world.geography,beach,լողափ
+world.geography,waterfall,ջրվեժ
+world.geography,volcano,հրաբուխ
+world.geography,cave,քարանձավ
+world.geography,map,քարտեզ
+world.geography,continent,մայրցամաք
+world.geography,north,հյուսիս
+world.geography,south,հարավ
+world.geography,east,արևելք
+world.geography,west,արևմուտք
+world.geography,globe,գլոբուս
+world.water_sea,wave,ծփանք
+world.water_sea,tide,մակընթացություն
+world.water_sea,salt water,աղի ջուր
+world.water_sea,fresh water,քաղցրահամ ջուր
+world.water_sea,spring,աղբյուր
+world.water_sea,well,հոր
+world.water_sea,pond,լճակ
+world.water_sea,stream,առու
+world.water_sea,rain,անձրև
+world.water_sea,flood,ջրհեղեղ
+world.water_sea,dam,ամբարտակ
+world.water_sea,bay,ծոց
+world.water_sea,harbor,նավահանգիստ
+world.water_sea,boat,նավակ
+world.water_sea,ship,նավ
+world.water_sea,sail,առագաստ
+world.water_sea,anchor,խարիսխ
+world.water_sea,lighthouse,փարոս
+world.water_sea,shell,խեցի
+world.water_sea,coral,կորալ
+world.water_sea,sand,ավազ
+world.water_sea,deep,խորը
+world.water_sea,shallow,ծանծաղ
+world.water_sea,drop,կաթիլ
+world.countries,country,երկիր
+world.countries,capital,մայրաքաղաք
+world.countries,flag,դրոշ
+world.countries,border,սահման
+world.countries,citizen,քաղաքացի
+world.countries,nationality,ազգություն
+world.countries,Saudi Arabia,Սաուդյան Արաբիա
+world.countries,Egypt,Եգիպտոս
+world.countries,Jordan,Հորդանան
+world.countries,Syria,Սիրիա
+world.countries,Iraq,Իրաք
+world.countries,Turkey,Թուրքիա
+world.countries,Iran,Իրան
+world.countries,India,Հնդկաստան
+world.countries,Pakistan,Պակիստան
+world.countries,Bangladesh,Բանգլադեշ
+world.countries,China,Չինաստան
+world.countries,Japan,Ճապոնիա
+world.countries,Indonesia,Ինդոնեզիա
+world.countries,Malaysia,Մալայզիա
+world.countries,Russia,Ռուսաստան
+world.countries,Germany,Գերմանիա
+world.countries,France,Ֆրանսիա
+world.countries,Spain,Իսպանիա
+world.countries,Italy,Իտալիա
+world.countries,United Kingdom,Մեծ Բրիտանիա
+world.countries,United States,Ամերիկայի Միացյալ Նահանգներ
+world.countries,Canada,Կանադա
+world.countries,Brazil,Բրազիլիա
+world.countries,Nigeria,Նիգերիա
+world.countries,Morocco,Մարոկկո
+world.countries,Australia,Ավստրալիա
+world.plants_trees,tree,ծառ
+world.plants_trees,flower,ծաղիկ
+world.plants_trees,rose,վարդ
+world.plants_trees,grass,խոտ
+world.plants_trees,leaf,տերև
+world.plants_trees,branch,ճյուղ
+world.plants_trees,root,արմատ
+world.plants_trees,seed,սերմ
+world.plants_trees,trunk,բուն
+world.plants_trees,bush,թուփ
+world.plants_trees,palm tree,արմավենի
+world.plants_trees,olive tree,ձիթենի
+world.plants_trees,oak,կաղնի
+world.plants_trees,pine,սոճի
+world.plants_trees,bamboo,բամբուկ
+world.plants_trees,cactus,կակտուս
+world.plants_trees,moss,մամուռ
+world.plants_trees,petal,թերթիկ
+world.plants_trees,fruit tree,պտղատու ծառ
+world.plants_trees,mango tree,մանգոյի ծառ
+world.plants_trees,banana tree,բանանի ծառ
+world.plants_trees,bloom,ծաղկել
+world.plants_trees,grow,աճել
+world.plants_trees,plant,բույս
+world.farm,farm,ֆերմա
+world.farm,farmer,ֆերմեր
+world.farm,field,դաշտ
+world.farm,crop,բերք
+world.farm,harvest,բերքահավաք
+world.farm,plow,հերկել
+world.farm,tractor,տրակտոր
+world.farm,barn,ամբար
+world.farm,irrigation,ոռոգում
+world.farm,wheat,ցորեն
+world.farm,rice,բրինձ
+world.farm,corn,եգիպտացորեն
+world.farm,barley,գարի
+world.farm,orchard,պտղատու այգի
+world.farm,greenhouse,ջերմոց
+world.farm,fertilizer,պարարտանյութ
+world.farm,soil,հող
+world.farm,scarecrow,
+world.farm,well water,հորի ջուր
+world.farm,hay,չոր խոտ
+world.farm,sheep,ոչխար
+world.farm,cow,կով
+world.farm,goat,այծ
+world.farm,chicken,հավ
+world.space,sun,արև
+world.space,moon,լուսին
+world.space,star,աստղ
+world.space,planet,մոլորակ
+world.space,earth,երկրագունդ
+world.space,Mars,Մարս
+world.space,Jupiter,Յուպիտեր
+world.space,Saturn,Սատուրն
+world.space,galaxy,գալակտիկա
+world.space,sky,երկինք
+world.space,cloud,ամպ
+world.space,comet,գիսաստղ
+world.space,rocket,հրթիռ
+world.space,astronaut,տիեզերագնաց
+world.space,telescope,աստղադիտակ
+world.space,orbit,ուղեծիր
+world.space,eclipse,խավարում
+world.space,universe,տիեզերք
+world.space,satellite,արբանյակ
+world.space,space,տիեզերական տարածք
+world.space,light year,լուսային տարի
+world.space,crescent moon,նորալուսին
+world.space,full moon,լիալուսին
+world.space,night sky,գիշերային երկինք
+world.environment,nature,բնություն
+world.environment,environment,շրջակա միջավայր
+world.environment,pollution,աղտոտում
+world.environment,recycling,վերամշակում
+world.environment,waste,թափոններ
+world.environment,climate,կլիմա
+world.environment,energy saving,էներգիայի խնայում
+world.environment,solar energy,արևային էներգիա
+world.environment,wind energy,քամու էներգիա
+world.environment,clean air,մաքուր օդ
+world.environment,drought,երաշտ
+world.environment,earthquake,երկրաշարժ
+world.environment,storm,փոթորիկ
+world.environment,protect,պաշտպանել
+world.environment,save water,ջուր խնայել
+world.environment,plastic,պլաստիկ
+world.environment,trash can,աղբամանն
+world.environment,reuse,կրկին օգտագործել
+world.environment,green,կանաչ
+world.environment,wildlife,վայրի բնություն
+world.environment,natural resources,բնական ռեսուրսներ
+world.environment,planet earth,Երկիր մոլորակ
+world.environment,temperature rise,ջերմաստիճանի բարձրացում
+world.environment,garbage,աղբ
+world.buildings_places,house,տուն
+world.buildings_places,apartment,բնակարան
+world.buildings_places,building,շենք
+world.buildings_places,school,դպրոց
+world.buildings_places,hospital,հիվանդանոց
+world.buildings_places,mosque,մզկիթ
+world.buildings_places,library,գրադարան
+world.buildings_places,bank,բանկ
+world.buildings_places,post office,փոստ
+world.buildings_places,police station,ոստիկանության բաժին
+world.buildings_places,fire station,հրշեջ կայան
+world.buildings_places,market place,շուկայական հրապարակ
+world.buildings_places,park,զբոսայգի
+world.buildings_places,museum,թանգարան
+world.buildings_places,stadium,մարզադաշտ
+world.buildings_places,factory,գործարան
+world.buildings_places,bakery,հացի փուռ
+world.buildings_places,pharmacy,դեղատուն
+world.buildings_places,university,համալսարան
+world.buildings_places,bridge,կամուրջ
+world.buildings_places,tower,աշտարակ
+world.buildings_places,castle,ամրոց
+world.buildings_places,village,գյուղ
+world.buildings_places,city,քաղաք
+world.buildings_places,street,փողոց
+world.vehicles,car,մեքենա
+world.vehicles,bus,ավտոբուս
+world.vehicles,train,գնացք
+world.vehicles,airplane,ինքնաթիռ
+world.vehicles,bicycle,հեծանիվ
+world.vehicles,motorcycle,մոտոցիկլ
+world.vehicles,truck,բեռնատար
+world.vehicles,taxi,տաքսի
+world.vehicles,tram,տրամվայ
+world.vehicles,metro,մետրո
+world.vehicles,helicopter,ուղղաթիռ
+world.vehicles,ambulance car,շտապ օգնության մեքենա
+world.vehicles,tractor,տրակտոր
+world.vehicles,scooter,սկուտեր
+world.vehicles,rickshaw,ռիկշա
+world.vehicles,wheel,անիվ
+world.vehicles,engine,շարժիչ
+world.vehicles,fuel,վառելիք
+world.vehicles,tire,անվադող
+world.vehicles,steering wheel,ղեկ
+world.vehicles,seat belt,անվտանգության գոտի
+world.vehicles,brake,արգելակ
+world.vehicles,horn,ձայնային ազդանշան
+world.vehicles,license plate,պետհամարանիշ
+world.airport,airport,օդանավակայան
+world.airport,flight,չվերթ
+world.airport,ticket,տոմս
+world.airport,boarding pass,նստելու թույլտվություն
+world.airport,luggage,ուղեբեռ
+world.airport,suitcase,ճամպրուկ
+world.airport,passport control,անձնագրային ստուգում
+world.airport,customs,մաքսատուն
+world.airport,gate,ելք
+world.airport,runway,թռիչքուղի
+world.airport,pilot,օդաչու
+world.airport,passenger,ուղևոր
+world.airport,departure,մեկնում
+world.airport,arrival,ժամանում
+world.airport,delay,ուշացում
+world.airport,check-in,գրանցում
+world.airport,window seat,պատուհանի մոտի նստատեղ
+world.airport,security check,անվտանգության ստուգում
+world.airport,visa,վիզա
+world.airport,baggage claim,ուղեբեռի ստացում
+world.airport,take off,թռիչք կատարել
+world.airport,land,վայրէջք կատարել
+world.airport,round trip,երկկողմանի ուղևորություն
+world.airport,terminal,տերմինալ
+world.hotel_tourism,hotel,հյուրանոց
+world.hotel_tourism,room,սենյակ
+world.hotel_tourism,reception,ընդունարան
+world.hotel_tourism,reservation,համարի ամրագրում
+world.hotel_tourism,key card,բանալի-քարտ
+world.hotel_tourism,breakfast included,նախաճաշը ներառված է
+world.hotel_tourism,tourist,զբոսաշրջիկ
+world.hotel_tourism,guide,ուղեցույց
+world.hotel_tourism,tour,էքսկուրսիա
+world.hotel_tourism,souvenir,հուշանվեր
+world.hotel_tourism,postcard,բացիկ
+world.hotel_tourism,sightseeing,տեսարժան վայրեր այցելել
+world.hotel_tourism,camera,ֆոտոխցիկ
+world.hotel_tourism,map,զբոսաշրջային քարտեզ
+world.hotel_tourism,vacation,արձակուրդ
+world.hotel_tourism,check out,թողնել հյուրանոցը
+world.hotel_tourism,room for one,մեկտեղանոց համար
+world.hotel_tourism,double room,երկտեղանոց համար
+world.hotel_tourism,towel service,սրբիչների սպասարկում
+world.hotel_tourism,elevator,վերելակ
+world.hotel_tourism,view,տեսարան
+world.hotel_tourism,ancient site,հնագույն հուշարձան
+world.hotel_tourism,travel bag,ճամփորդական պայուսակ
+world.sports_fitness,exercise,վարժություն
+world.sports_fitness,run,վազք
+world.sports_fitness,walk,զբոսանք
+world.sports_fitness,stretch,ձգում
+world.sports_fitness,push-up,վեր հրում
+world.sports_fitness,sit-up,որովայնի մկանների վարժություն
+world.sports_fitness,yoga,յոգա
+world.sports_fitness,gym,մարզասրահ
+world.sports_fitness,coach,մարզիչ
+world.sports_fitness,team sport,թիմային մարզաձև
+world.sports_fitness,match,հանդիպում
+world.sports_fitness,goal,գոլ
+world.sports_fitness,referee,մրցավար
+world.sports_fitness,winner,հաղթող
+world.sports_fitness,loser,պարտվող
+world.sports_fitness,medal,մեդալ
+world.sports_fitness,tennis,թենիս
+world.sports_fitness,basketball,բասկետբոլ
+world.sports_fitness,volleyball,վոլեյբոլ
+world.sports_fitness,wrestling,ըմբշամարտ
+world.sports_fitness,archery,նետաձգություն
+world.sports_fitness,jogging,թեթև վազք
+world.sports_fitness,sweat,քրտինք
+world.sports_fitness,warm up,ջերմացում
+world.sports_fitness,fit,մարզավիճակում
+world.professions,doctor,բժիշկ
+world.professions,teacher,ուսուցիչ
+world.professions,engineer,ինժեներ
+world.professions,farmer,հողագործ
+world.professions,driver,վարորդ
+world.professions,pilot,օդաչու
+world.professions,nurse,բուժքույր
+world.professions,lawyer,փաստաբան
+world.professions,judge,դատավոր
+world.professions,police officer,ոստիկան
+world.professions,firefighter,հրշեջ
+world.professions,baker,հացթուխ
+world.professions,tailor,դերձակ
+world.professions,carpenter,հյուսն
+world.professions,plumber,ջրմուղագործ
+world.professions,electrician,էլեկտրիկ
+world.professions,mechanic,մեխանիկ
+world.professions,cook,խոհարար
+world.professions,shopkeeper,խանութպան
+world.professions,accountant,հաշվապահ
+world.professions,programmer,ծրագրավորող
+world.professions,writer,գրող
+world.professions,artist,նկարիչ
+world.professions,scientist,գիտնական
+world.professions,pharmacist,դեղագործ
+world.workplace_tools,computer desk,համակարգչի սեղան
+world.workplace_tools,stapler,ստեպլեր
+world.workplace_tools,scissors,մկրատ
+world.workplace_tools,ruler,քանոն
+world.workplace_tools,pencil,մատիտ
+world.workplace_tools,eraser,ռետին
+world.workplace_tools,marker,մարկեր
+world.workplace_tools,notepad,բլոկնոտ
+world.workplace_tools,calculator,հաշվիչ
+world.workplace_tools,whiteboard,սպիտակ գրատախտակ
+world.workplace_tools,projector,պրոյեկտոր
+world.workplace_tools,photocopier,պատճենահանող սարք
+world.workplace_tools,paper clip,սկրեպ
+world.workplace_tools,helmet,սաղավարտ
+world.workplace_tools,gloves,ձեռնոցներ
+world.workplace_tools,safety glasses,պաշտպանիչ ակնոց
+world.workplace_tools,uniform,համազգեստ
+world.workplace_tools,badge,նշան
+world.workplace_tools,forklift,բարձիչ
+world.workplace_tools,crane,կռունկ
+world.workplace_tools,bulldozer,բուլդոզեր
+world.workplace_tools,wheelbarrow,ձեռնասայլակ
+world.workplace_tools,workbench,աշխատանքային սեղան
+world.safety,danger,վտանգ
+world.safety,safe,անվտանգ
+world.safety,careful,զգուշացեք
+world.safety,fire,հրդեհ
+world.safety,fire extinguisher,կրակմարիչ
+world.safety,emergency exit,վթարային ելք
+world.safety,help,օգնեք
+world.safety,police,ոստիկանություն
+world.safety,warning,նախազգուշացում
+world.safety,alarm,տագնապ
+world.safety,first aid kit,առաջին օգնության պայուսակ
+world.safety,seat belt safety,գոտին կապել
+world.safety,helmet safety,սաղավարտ կրել
+world.safety,crosswalk,հետիոտնային անցում
+world.safety,traffic light,լուսացույց
+world.safety,red light,կարմիր լույս
+world.safety,green light,կանաչ լույս
+world.safety,speed limit,արագության սահմանափակում
+world.safety,accident,վթար
+world.safety,lost,կորած
+world.safety,slippery,սայթաքուն
+world.safety,do not touch,ձեռք մի տվեք
+world.safety,no entry,մուտքն արգելվում է
+world.safety,careful driving,զգույշ վարել
+world.directions,left,ձախ
+world.directions,right,աջ
+world.directions,straight,ուղիղ
+world.directions,up,վերև
+world.directions,down,ներքև
+world.directions,here,այս տեղում
+world.directions,there,այն տեղում
+world.directions,far,հեռու
+world.directions,near,մոտակա
+world.directions,corner,փողոցի անկյուն
+world.directions,intersection,խաչմերուկ
+world.directions,turn left,թեքվել ձախ
+world.directions,turn right,թեքվել աջ
+world.directions,go straight,գնալ ուղիղ
+world.directions,opposite,դիմացը
+world.directions,beside,կողքից
+world.directions,middle,մեջտեղ
+world.directions,where is,որտեղ է
+world.directions,distance,հեռավորություն
+world.directions,address,հասցե
+world.directions,road sign,ճանապարհային նշան
+world.directions,map reading,քարտեզ կարդալ
+world.directions,lost way,ճանապարհը կորցնել
+world.directions,route,երթուղի
+world.shapes_sizes,round,կլոր
+world.shapes_sizes,square shape,քառակուսի տեսք
+world.shapes_sizes,triangle shape,եռանկյուն տեսք
+world.shapes_sizes,oval,օվալ
+world.shapes_sizes,star shape,աստղաձև
+world.shapes_sizes,straight line,ուղիղ գիծ
+world.shapes_sizes,curve,կորագիծ
+world.shapes_sizes,big,մեծ
+world.shapes_sizes,small,փոքր
+world.shapes_sizes,huge,հսկայական
+world.shapes_sizes,tiny,մանրիկ
+world.shapes_sizes,wide,լայն
+world.shapes_sizes,narrow,նեղ
+world.shapes_sizes,long,երկար
+world.shapes_sizes,thick,հաստ
+world.shapes_sizes,thin layer,բարակ շերտ
+world.shapes_sizes,flat,տափակ
+world.shapes_sizes,deep hole,խոր փոս
+world.shapes_sizes,pattern,նախշ
+world.shapes_sizes,striped,գծավոր
+world.shapes_sizes,dotted,կետավոր
+world.shapes_sizes,size,չափ
+world.shapes_sizes,shape,ձև
+world.shapes_sizes,corner point,անկյունային կետ
+world.materials,wood,փայտ
+world.materials,metal,մետաղ
+world.materials,iron metal,երկաթ
+world.materials,steel,պողպատ
+world.materials,gold,ոսկի
+world.materials,silver,արծաթ
+world.materials,copper,պղինձ
+world.materials,aluminum,ալյումին
+world.materials,glass material,ապակե նյութ
+world.materials,plastic material,պլաստմասս
+world.materials,rubber,կաուչուկ
+world.materials,leather,կաշի
+world.materials,cotton fabric,բամբակյա կտոր
+world.materials,wool,բուրդ
+world.materials,silk,մետաքս
+world.materials,paper material,թղթե նյութ
+world.materials,cardboard,ստվարաթուղթ
+world.materials,stone,քար
+world.materials,brick,աղյուս
+world.materials,cement,ցեմենտ
+world.materials,clay,կավ
+world.materials,concrete,բետոն
+world.materials,marble,մարմար
+world.materials,ceramic,կերամիկա
+world.wild_animals,lion,առյուծ
+world.wild_animals,tiger,վագր
+world.wild_animals,elephant,փիղ
+world.wild_animals,bear,արջ
+world.wild_animals,wolf,գայլ
+world.wild_animals,fox,աղվես
+world.wild_animals,deer,եղջերու
+world.wild_animals,monkey,կապիկ
+world.wild_animals,giraffe,ընձուղտ
+world.wild_animals,zebra,զեբր
+world.wild_animals,camel,ուղտ
+world.wild_animals,leopard,ընձառյուծ
+world.wild_animals,rhinoceros,ռնգեղջյուր
+world.wild_animals,hippopotamus,գետաձի
+world.wild_animals,crocodile,կոկորդիլոս
+world.wild_animals,snake,օձ
+world.wild_animals,turtle,կրիա
+world.wild_animals,rabbit,ճագար
+world.wild_animals,squirrel,սկյուռ
+world.wild_animals,jackal,շնագայլ
+world.wild_animals,kangaroo,կենգուրու
+world.wild_animals,panda,պանդա
+world.wild_animals,gazelle,եղնիկ
+world.farm_pets,cat,կատու
+world.farm_pets,dog,շուն
+world.farm_pets,horse,ձի
+world.farm_pets,donkey,ավանակ
+world.farm_pets,cow farm,կթու կով
+world.farm_pets,buffalo,գոմեշ
+world.farm_pets,goat farm,այծ
+world.farm_pets,sheep farm,ոչխար
+world.farm_pets,rooster,աքաղաղ
+world.farm_pets,duck,բադ
+world.farm_pets,goose,սագ
+world.farm_pets,pigeon,աղավնի
+world.farm_pets,parrot,թութակ
+world.farm_pets,fish pet,ակվարիումի ձուկ
+world.farm_pets,hamster,համստեր
+world.farm_pets,kitten,կատվի ձագ
+world.farm_pets,puppy,շան ձագ
+world.farm_pets,calf,հորթ
+world.farm_pets,lamb animal,գառ
+world.farm_pets,pet food,կենդանիների կեր
+world.farm_pets,pet,ընտանի կենդանի
+world.farm_pets,cage,վանդակ
+world.farm_pets,leash,փոկ
+world.birds_insects,bird,թռչուն
+world.birds_insects,eagle,արծիվ
+world.birds_insects,owl,բու
+world.birds_insects,sparrow,ճնճղուկ
+world.birds_insects,crow,ագռավ
+world.birds_insects,falcon,բազե
+world.birds_insects,peacock,սիրամարգ
+world.birds_insects,swan,կարապ
+world.birds_insects,ostrich,ջայլամ
+world.birds_insects,penguin,պինգվին
+world.birds_insects,bee,մեղու
+world.birds_insects,butterfly,թիթեռ
+world.birds_insects,ant,մրջյուն
+world.birds_insects,fly,ճանճ
+world.birds_insects,mosquito,մոծակ
+world.birds_insects,spider,սարդ
+world.birds_insects,beetle,բզեզ
+world.birds_insects,grasshopper,ծղրիդ
+world.birds_insects,dragonfly,ճպուռ
+world.birds_insects,ladybug,զատիկ
+world.birds_insects,wing,թև
+world.birds_insects,nest,բույն
+world.birds_insects,feather,փետուր
+world.birds_insects,beehive,փեթակ
+world.sea_life,fish,ձուկ
+world.sea_life,whale,կետ
+world.sea_life,dolphin,դելֆին
+world.sea_life,shark,շնաձուկ
+world.sea_life,octopus,ութոտնուկ
+world.sea_life,jellyfish,մեդուզա
+world.sea_life,starfish,ծովաստղ
+world.sea_life,seahorse,ծովային ձիուկ
+world.sea_life,crab animal,խեցգետին
+world.sea_life,lobster,օմար
+world.sea_life,seal,ծովային փոկ
+world.sea_life,turtle sea,ծովային կրիա
+world.sea_life,clam,միդիա
+world.sea_life,seaweed,ջրիմուռ
+world.sea_life,fin,լողակ
+world.sea_life,scales,թեփուկ
+world.sea_life,gills,մաղձ
+world.sea_life,school of fish,ձկների երամ
+life.body_health,skin,մաշկ
+life.body_health,lip,շուրթ
+life.body_health,forehead,ճակատ
+life.body_health,eyebrow,հոնք
+life.body_health,eyelash,թարթիչ
+life.body_health,palm,ձեռքի ափ
+life.body_health,fist,բռունցք
+life.body_health,thumb,բութ մատ
+life.body_health,nail,եղունգ
+life.body_health,wrist,դաստակ
+life.body_health,ankle,կոճ
+life.body_health,toe,ոտքի մատ
+life.body_health,waist,գոտկատեղ
+life.body_health,throat,կոկորդ
+life.body_health,lung,թոք
+life.body_health,kidney,երիկամ
+life.body_health,spine,ողնաշար
+life.body_health,vein,երակ
+life.body_health,tear,արցունք
+life.body_health,voice,ձայն
+life.relationships,man,տղամարդ
+life.relationships,woman,տիկին
+life.relationships,boy,տղա
+life.relationships,girl,աղջիկ
+life.relationships,baby,նորածին
+life.relationships,child,երեխա
+life.relationships,adult,մեծահասակ
+life.relationships,elder,տարեց
+life.relationships,people,մարդիկ
+life.relationships,person,մարդ
+life.relationships,family,ընտանիք
+life.relationships,parents,ծնողներ
+life.relationships,brother-in-law,փեսա
+life.relationships,orphan,որբ
+life.relationships,widow,այրի
+life.relationships,leader,առաջնորդ
+life.relationships,member,անդամ
+life.relationships,group,խումբ
+life.relationships,crowd,ամբոխ
+life.relationships,pair of friends,ընկերների զույգ
+study.verbs_daily,give,տալ
+study.verbs_daily,take,վերցնել
+study.verbs_daily,make,պատրաստել
+study.verbs_daily,say,ասել
+study.verbs_daily,tell,պատմել
+study.verbs_daily,sit,նստել
+study.verbs_daily,stand,կանգնել
+study.verbs_daily,live,ապրել
+study.verbs_daily,find,գտնել
+study.verbs_daily,lose,կորցնել
+study.verbs_daily,keep,պահել
+study.verbs_daily,bring,բերել
+study.verbs_daily,show,ցույց տալ
+study.verbs_daily,call,կանչել
+study.verbs_daily,try,փորձել
+study.verbs_daily,use,օգտագործել
+study.verbs_daily,change,փոխել
+study.verbs_daily,build,կառուցել
+study.verbs_daily,break,կոտրել
+study.verbs_daily,fix,ուղղել
+study.verbs_daily,cut,կտրել
+study.verbs_daily,wash,լվանալ
+study.verbs_daily,cook meal,ճաշ եփել
+study.verbs_daily,eat,ուտել
+study.verbs_daily,drink,խմել
+study.verbs_daily,sleep,քնել
+study.verbs_daily,wake up,արթնանալ
+study.verbs_daily,wear,հագնել
+study.verbs_daily,open,բացել
+study.verbs_daily,close,փակել
+study.verbs_daily,buy,ձեռք բերել
+study.verbs_daily,pay for,վճարում կատարել
+study.verbs_daily,meet,հանդիպել
+study.verbs_daily,visit,այցելել
+study.verbs_daily,invite,հրավիրել
+study.verbs_daily,thank,շնորհակալություն հայտնել
+study.verbs_daily,love,սիրել
+study.verbs_daily,smile,ժպտալ
+study.verbs_daily,cry,լաց լինել
+study.verbs_daily,shout,գոռալ
+study.verbs_daily,whisper,շշնջալ
+study.verbs_daily,teach,սովորեցնել
+study.verbs_daily,count,հաշվել
+study.verbs_daily,draw,նկարել
+study.verbs_daily,sweep,աղբ սրբել
+study.verbs_daily,pray,աղոթել
+study.verbs_daily,rest,հանգստանալ
+study.verbs_daily,born,ծնվել
+study.verbs_daily,grow up,մեծանալ
+study.verbs_daily,die,մահանալ
+life.produce,grape,խաղող
+life.produce,apple,խնձոր
+life.produce,banana,բանան
+life.produce,mango,մանգո
+life.produce,watermelon,ձմերուկ
+life.produce,melon,սեխ
+life.produce,pear,տանձ
+life.produce,peach,դեղձ
+life.produce,plum,սալոր
+life.produce,fig,թուզ
+life.produce,pomegranate,նուռ
+life.produce,strawberry,ելակ
+life.produce,guava,գուավա
+life.produce,papaya,պապայա
+life.produce,tomato,լոլիկ
+life.produce,potato,կարտոֆիլ
+life.produce,eggplant,սմբուկ
+life.produce,cauliflower,ծաղկակաղամբ
+life.produce,cabbage,կաղամբ
+life.produce,peas,ոլոռ
+life.produce,beans,լոբի
+life.produce,okra,բամիա
+life.produce,radish,բողկ
+life.produce,beetroot,ճակնդեղ
+life.produce,pumpkin,դդում
+life.produce,lettuce,աղցանի տերև
+life.produce,coriander,գինձ
+life.produce,parsley,մաղադանոս
+life.produce,mint,անանուխ
+life.produce,green chili,կանաչ չիլի
+life.spices_grains,oil,բուսական ձեթ
+life.spices_grains,salt,աղ
+life.spices_grains,black pepper,սև պղպեղ
+life.spices_grains,cumin,զիրա
+life.spices_grains,turmeric,քրքում
+life.spices_grains,cinnamon,դարչին
+life.spices_grains,cardamom,հիլ
+life.spices_grains,clove,մեխակ
+life.spices_grains,vinegar,քացախ
+life.spices_grains,lentils,ոսպ
+life.spices_grains,chickpeas,սիսեռ
+life.spices_grains,oats,վարսակ
+life.spices_grains,semolina,մանկա
+life.spices_grains,yeast,խմորիչ
+life.spices_grains,baking powder,փխրեցուցիչ
+life.spices_grains,sesame,քնջութ
+life.spices_grains,saffron spice,զաֆրան
+life.spices_grains,ginger root,կոճապղպեղ
+life.spices_grains,garlic clove,սխտոր
+life.spices_grains,cooking oil,կերակրի ձեթ
+life.clothing,shirt,վերնաշապիկ
+life.clothing,trousers,տաբատ
+life.clothing,dress,զգեստ
+life.clothing,skirt,կիսաշրջազգեստ
+life.clothing,coat,վերարկու
+life.clothing,sweater,սվիտր
+life.clothing,belt,գոտի
+life.clothing,socks,գուլպա
+life.clothing,shoes,կոշիկ
+life.clothing,sandals,սանդալներ
+life.clothing,boots,երկարաճիտ կոշիկ
+life.clothing,pocket,գրպան
+life.clothing,button,կոճակ
+life.clothing,zipper,շղթա
+life.clothing,sleeve,թևք
+life.clothing,collar,օձիք
+life.clothing,pajamas,պիժամա
+life.clothing,traditional dress,ազգային հագուստ
+life.clothing,headscarf,գլխաշոր
+life.clothing,turban,չալմա
+life.clothing,cap,կեպկա
+life.clothing,raincoat,անձրևանոց
+life.clothing,gloves clothing,ձեռնոց
+life.clothing,umbrella,հովանոց
+life.clothing,uniform clothing,դպրոցական համազգեստ
+home.furniture,sofa bed,բացվող բազմոց
+home.furniture,bunk bed,երկհարկանի մահճակալ
+home.furniture,dressing table,զարդասեղան
+home.furniture,wall shelf,պատի դարակ
+home.furniture,office chair,գրասենյակային աթոռ
+home.furniture,folding chair,ծալովի աթոռ
+home.furniture,chest,սնդուկ
+home.furniture,screen divider,միջնապատ
+home.house_rooms,dining room,ճաշասենյակ
+home.house_rooms,children's room,մանկական սենյակ
+home.house_rooms,prayer room,աղոթասենյակ
+home.house_rooms,terrace,տեռաս
+home.house_rooms,porch,գավիթ
+home.house_rooms,courtyard,ներքին բակ
+home.house_rooms,pantry,մառան
+home.house_rooms,stairs,աստիճանավանդակ
+home.house_rooms,chimney,ծխնելույզ
+home.house_rooms,fence,ցանկապատ
+home.tools_repair,paint,ներկ
+home.tools_repair,paint roller,ներկի գլանիկ
+home.tools_repair,wire,լար
+home.tools_repair,pipe,խողովակ
+home.tools_repair,tap,ծորակ
+home.tools_repair,leak,արտահոսք
+home.tools_repair,crack,ճեղք
+home.tools_repair,hole,անցք
+home.tools_repair,tool,գործիք
+home.tools_repair,measure,չափել
+home.tools_repair,tighten,ձգել
+home.tools_repair,loosen,թուլացնել
+home.tools_repair,paint wall,պատը ներկել
+home.electronics,earphones,ականջակալներ
+home.electronics,microphone,խոսափող
+home.electronics,webcam,վեբ-տեսախցիկ
+home.electronics,hard drive,կոշտ սկավառակ
+home.electronics,wifi,անլար ցանց
+home.electronics,bluetooth,բլուտութ
+home.electronics,touch screen,հպումային էկրան
+home.electronics,fan,օդափոխիչ
+home.electronics,air conditioner,օդորակիչ
+home.electronics,heater,ջեռուցիչ
+home.electronics,refrigerator,սառնարան
+home.electronics,microwave,միկրոալիքային վառարան
+home.electronics,vacuum cleaner,փոշեծծիչ
+home.electronics,water heater,ջրատաքացուցիչ
+home.electronics,electric kettle,էլեկտրական թեյնիկ
+home.electronics,remote battery,հեռակառավարիչի մարտկոց
+home.electronics,power cut,հոսանքի անջատում
+home.electronics,turn on,միացնել
+home.electronics,turn off,անջատել
+home.electronics,charge,լիցքավորել
+home.electronics,plug in,խրոցակել
+life.drinks,cup of tea,մի բաժակ թեյ
+life.drinks,cup of water,մի բաժակ ջուր
+life.drinks,glass,ապակե բաժակ
+life.drinks,bottle,շիշ
+life.drinks,jug,սափոր
+life.drinks,straw,ծղոտե խողովակ
+life.drinks,sugar in tea,թեյ շաքարով
+life.drinks,black tea,սև թեյ
+life.drinks,spiced tea,համեմունքներով թեյ
+life.drinks,sweet drink,քաղցր ըմպելիք
+life.drinks,sip,ըմպել
+life.drinks,quench thirst,ծարավը հագեցնել
+life.drinks,pour water,ջուր լցնել
+life.drinks,boiled water,եռացրած ջուր
+life.dairy_bakery,paneer,հնդկական պանիր
+life.dairy_bakery,naan,նան
+life.dairy_bakery,roti,տափակ հաց
+life.dairy_bakery,paratha,պարատա
+life.dairy_bakery,sandwich,սենդվիչ
+life.dairy_bakery,pizza,պիցցա
+life.dairy_bakery,cereal,հացահատիկային շիլա
+life.dairy_bakery,omelette,օմլետ
+life.dairy_bakery,boiled egg,խաշած ձու
+life.dairy_bakery,fried egg,տապակած ձու
+life.dairy_bakery,whipped cream,հարած սերուցք
+life.dairy_bakery,loaf,հացի կտոր
+life.dairy_bakery,crumb,փշրանք
+life.dairy_bakery,crust,հացի կեղև
+life.meat_fish,rice and chicken,բրինձ հավի մսով
+life.meat_fish,fish curry,համեմունքով ձուկ
+life.meat_fish,chicken breast,հավի կրծքամիս
+life.meat_fish,goat meat,այծի միս
+life.meat_fish,sausage,երշիկ
+life.meat_fish,fresh meat,թարմ միս
+life.meat_fish,fishing net,ձկնորսական ցանց
+life.meat_fish,fishbone,ձկան ոսկոր
+life.meat_fish,egg,ձու
+life.restaurant,waitress,մատուցողուհի
+life.restaurant,buffet,շվեդական սեղան
+life.restaurant,fast food,արագ սնունդ
+life.restaurant,café,սրճարան
+life.restaurant,canteen,ճաշարան
+life.restaurant,sweet dish,քաղցր ուտեստ
+life.restaurant,spicy food,կծու ուտելիք
+life.restaurant,not spicy,կծու չէ
+life.restaurant,water please,"ջուր, խնդրում եմ"
+life.restaurant,the bill please,"հաշիվը, խնդրում եմ"
+life.restaurant,enjoy your meal,բարի ախորժակ
+life.restaurant,I am vegetarian,ես բուսակեր եմ
+life.restaurant,salt shaker,աղամանի
+life.restaurant,tray,սկուտեղ
+life.personal_care,shaving,սափրվել
+life.personal_care,brushing teeth,ատամները լվանալ
+life.personal_care,washing hair,մազերը լվանալ
+life.personal_care,trimming nails,եղունգները կտրել
+life.personal_care,combing hair,մազերը սանրել
+life.personal_care,ablution,ծիսական լվացում
+life.personal_care,bathroom mirror,լոգարանի հայելի
+life.personal_care,bath towel,լոգանքի սրբիչ
+life.personal_care,hair dryer,մազի չորացուցիչ
+life.personal_care,cream,կրեմ
+life.personal_care,henna,հինա
+life.personal_care,kohl,աչքի սև ներկ
+life.personal_care,oil massage,յուղով մերսում
+life.medical,sick,հիվանդագին
+life.medical,sore throat,կոկորդի ցավ
+life.medical,runny nose,հարբուխ
+life.medical,sneeze,փռշտալ
+life.medical,dizzy,գլխապտույտ
+life.medical,vomit,փսխում
+life.medical,diarrhea,փորլուծություն
+life.medical,rash,ցանավորում
+life.medical,swelling,այտուց
+life.medical,X-ray,ռենտգեն
+life.medical,vaccination,պատվաստում
+life.medical,eye drops,աչքի կաթիլներ
+life.medical,cough syrup,հազի օշարակ
+life.medical,painkiller,ցավազրկող
+life.medical,ointment,քսուք
+life.medical,wheelchair,անվասայլակ
+life.medical,crutches,հենակներ
+life.medical,health,առողջություն
+life.medical,rest,հանգիստ
+life.shopping,bargain,սակարկել
+life.shopping,sale,վաճառք զեղչով
+life.shopping,brand,ապրանքանիշ
+life.shopping,label,պիտակ
+life.shopping,fresh,թարմ
+life.shopping,packet,փաթեթ
+life.shopping,weigh,կշռել
+life.shopping,scale shop,կշեռք
+life.shopping,try on,փորձել հագնելով
+life.shopping,fitting room,փորձարկման խցիկ
+life.shopping,return,վերադարձնել
+life.shopping,refund,գումարի վերադարձ
+life.shopping,online shopping,առցանց գնումներ
+life.shopping,delivery,առաքում
+life.shopping,order online,առցանց պատվիրել
+life.shopping,shopping mall,առևտրի կենտրոն
+life.shopping,grocery store,մթերային խանութ
+life.hobbies,reading books,գրքեր կարդալ
+life.hobbies,painting pictures,նկարներ նկարել
+life.hobbies,taking photos,լուսանկարել
+life.hobbies,growing plants,բույսեր աճեցնել
+life.hobbies,bird watching,թռչուններ դիտել
+life.hobbies,walking in the park,զբոսնել այգում
+life.hobbies,board game,սեղանի խաղ
+life.hobbies,carrom,
+life.hobbies,ludo,լուդո
+life.hobbies,jigsaw,փազլ
+life.hobbies,embroidery,ասեղնագործություն
+life.hobbies,pottery,խեցեգործություն
+life.hobbies,woodwork,փայտամշակում
+life.hobbies,storytelling,հեքիաթներ պատմել
+life.hobbies,learning languages,լեզուներ սովորել
+life.hobbies,memorizing,հիշողության վարժանք
+life.hobbies,exploring,ուսումնասիրել

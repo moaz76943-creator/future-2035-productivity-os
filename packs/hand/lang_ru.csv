@@ -1,0 +1,1812 @@
+branch,en,ru
+home.furniture,chair,стул
+home.furniture,table,стол
+home.furniture,sofa,диван
+home.furniture,bed,кровать
+home.furniture,wardrobe,платяной шкаф
+home.furniture,bookshelf,книжный шкаф
+home.furniture,desk,письменный стол
+home.furniture,drawer,ящик
+home.furniture,stool,табурет
+home.furniture,armchair,кресло
+home.furniture,cabinet,тумба
+home.furniture,shelf,полка
+home.furniture,dining table,обеденный стол
+home.furniture,coffee table,журнальный столик
+home.furniture,mirror,зеркало
+home.furniture,carpet,ковер
+home.furniture,curtain,штора
+home.furniture,cushion,диванная подушка
+home.furniture,bench,скамья
+home.furniture,cupboard,буфет
+home.furniture,crib,детская кроватка
+home.furniture,hanger,вешалка
+home.furniture,shoe rack,обувница
+home.furniture,nightstand,прикроватная тумбочка
+home.house_rooms,living room,гостиная
+home.house_rooms,bedroom,спальня
+home.house_rooms,kitchen,кухня
+home.house_rooms,bathroom,ванная
+home.house_rooms,toilet,туалет
+home.house_rooms,hall,прихожая
+home.house_rooms,balcony,балкон
+home.house_rooms,garage,гараж
+home.house_rooms,attic,мансарда
+home.house_rooms,basement,подвал
+home.house_rooms,roof,крыша
+home.house_rooms,corridor,коридор
+home.house_rooms,staircase,лестница
+home.house_rooms,yard,двор
+home.house_rooms,garden,сад
+home.house_rooms,guest room,гостевая комната
+home.house_rooms,study room,кабинет
+home.house_rooms,storeroom,кладовая
+home.house_rooms,laundry room,прачечная
+home.house_rooms,entrance,вход
+home.house_rooms,ceiling,потолок
+home.house_rooms,floor,пол
+home.house_rooms,wall,стена
+home.house_rooms,window sill,подоконник
+home.tools_repair,hammer,молоток
+home.tools_repair,screwdriver,отвертка
+home.tools_repair,wrench,гаечный ключ
+home.tools_repair,pliers,плоскогубцы
+home.tools_repair,saw,пила
+home.tools_repair,drill,дрель
+home.tools_repair,nail,гвоздь
+home.tools_repair,screw,шуруп
+home.tools_repair,bolt,болт
+home.tools_repair,nut,гайка
+home.tools_repair,ladder,стремянка
+home.tools_repair,toolbox,ящик для инструментов
+home.tools_repair,tape measure,рулетка
+home.tools_repair,glue,клей
+home.tools_repair,paintbrush,кисть
+home.tools_repair,sandpaper,наждачная бумага
+home.tools_repair,spirit level,уровень
+home.tools_repair,flashlight,фонарик
+home.tools_repair,extension cord,удлинитель
+home.tools_repair,spanner,разводной ключ
+home.tools_repair,chisel,стамеска
+home.tools_repair,shovel,лопата
+home.tools_repair,rope,веревка
+home.tools_repair,repair,ремонт
+home.electronics,television,телевизор
+home.electronics,remote control,пульт
+home.electronics,computer,компьютер
+home.electronics,laptop,ноутбук
+home.electronics,tablet,планшет
+home.electronics,mobile phone,мобильный телефон
+home.electronics,charger,зарядное устройство
+home.electronics,battery,батарейка
+home.electronics,headset,гарнитура
+home.electronics,keyboard,клавиатура
+home.electronics,computer mouse,компьютерная мышь
+home.electronics,monitor,монитор
+home.electronics,printer,принтер
+home.electronics,camera,фотоаппарат
+home.electronics,router,роутер
+home.electronics,cable,кабель
+home.electronics,plug,вилка
+home.electronics,socket,розетка
+home.electronics,switch,выключатель
+home.electronics,power bank,внешний аккумулятор
+home.electronics,speaker,колонка
+home.electronics,display,дисплей
+home.electronics,flash drive,флешка
+home.electronics,smart watch,умные часы
+home.bedding_laundry,pillow,подушка
+home.bedding_laundry,blanket,одеяло
+home.bedding_laundry,bed sheet,простыня
+home.bedding_laundry,mattress,матрас
+home.bedding_laundry,quilt,стеганое одеяло
+home.bedding_laundry,pillowcase,наволочка
+home.bedding_laundry,duvet,пододеяльник
+home.bedding_laundry,detergent,стиральный порошок
+home.bedding_laundry,washing machine,стиральная машина
+home.bedding_laundry,clothesline,бельевая веревка
+home.bedding_laundry,clothes peg,прищепка
+home.bedding_laundry,iron,утюг
+home.bedding_laundry,ironing board,гладильная доска
+home.bedding_laundry,laundry basket,корзина для белья
+home.bedding_laundry,fabric softener,кондиционер для белья
+home.bedding_laundry,stain,пятно
+home.bedding_laundry,dryer,сушильная машина
+home.bedding_laundry,folded clothes,сложенная одежда
+home.bedding_laundry,bed cover,покрывало
+home.bedding_laundry,prayer mat,молитвенный коврик
+home.cooking_tools,pot,кастрюля
+home.cooking_tools,pan,сотейник
+home.cooking_tools,frying pan,сковорода
+home.cooking_tools,kettle,чайник
+home.cooking_tools,ladle,половник
+home.cooking_tools,spatula,лопатка
+home.cooking_tools,whisk,венчик
+home.cooking_tools,grater,терка
+home.cooking_tools,colander,дуршлаг
+home.cooking_tools,cutting board,разделочная доска
+home.cooking_tools,rolling pin,скалка
+home.cooking_tools,measuring cup,мерный стакан
+home.cooking_tools,pressure cooker,скороварка
+home.cooking_tools,teapot,заварочный чайник
+home.cooking_tools,tongs,щипцы
+home.cooking_tools,peeler,овощечистка
+home.cooking_tools,baking tray,противень
+home.cooking_tools,lid,крышка
+home.cooking_tools,mortar and pestle,ступка
+home.cooking_tools,oven mitt,прихватка
+home.cooking_tools,blender,блендер
+home.cooking_tools,strainer,сито
+home.cooking_tools,apron,фартук
+home.doors_windows,door,дверь
+home.doors_windows,window,окно
+home.doors_windows,handle,ручка
+home.doors_windows,lock,замок
+home.doors_windows,key,ключ
+home.doors_windows,doorbell,звонок
+home.doors_windows,hinge,петля
+home.doors_windows,gate,калитка
+home.doors_windows,glass,стекло
+home.doors_windows,curtain rod,карниз
+home.doors_windows,shutter,ставни
+home.doors_windows,doorway,дверной проем
+home.doors_windows,frame,рама
+home.doors_windows,screen door,москитная дверь
+home.doors_windows,blinds,жалюзи
+home.doors_windows,peephole,глазок
+home.doors_windows,latch,засов
+home.doors_windows,knock,стук
+home.decor_light,lamp,лампа
+home.decor_light,light bulb,лампочка
+home.decor_light,chandelier,люстра
+home.decor_light,candle,свеча
+home.decor_light,vase,ваза
+home.decor_light,picture frame,фоторамка
+home.decor_light,painting,картина
+home.decor_light,wallpaper,обои
+home.decor_light,clock,настенные часы
+home.decor_light,rug,половик
+home.decor_light,flower pot,цветочный горшок
+home.decor_light,night light,ночник
+home.decor_light,lantern,фонарь
+home.decor_light,shade,абажур
+home.decor_light,ornament,украшение
+home.decor_light,sunlight,солнечный свет
+home.decor_light,shadow,тень
+home.decor_light,bright,яркий
+home.decor_light,dim,тусклый
+life.drinks,water,вода
+life.drinks,juice,сок
+life.drinks,tea,чай
+life.drinks,coffee,кофе
+life.drinks,milk,молоко
+life.drinks,lemonade,лимонад
+life.drinks,orange juice,апельсиновый сок
+life.drinks,apple juice,яблочный сок
+life.drinks,mineral water,минеральная вода
+life.drinks,sparkling water,газированная вода
+life.drinks,soda,газировка
+life.drinks,smoothie,смузи
+life.drinks,milkshake,молочный коктейль
+life.drinks,green tea,зеленый чай
+life.drinks,mint tea,мятный чай
+life.drinks,hot chocolate,горячий шоколад
+life.drinks,buttermilk,пахта
+life.drinks,yogurt drink,кисломолочный напиток
+life.drinks,coconut water,кокосовая вода
+life.drinks,pomegranate juice,гранатовый сок
+life.drinks,carrot juice,морковный сок
+life.drinks,ice,лед
+life.drinks,cold drink,холодный напиток
+life.drinks,hot drink,горячий напиток
+life.drinks,thirsty,жаждущий
+life.dairy_bakery,bread,хлеб
+life.dairy_bakery,butter,масло
+life.dairy_bakery,cheese,сыр
+life.dairy_bakery,yogurt,йогурт
+life.dairy_bakery,cream,сливки
+life.dairy_bakery,cake,торт
+life.dairy_bakery,biscuit,галета
+life.dairy_bakery,toast,тост
+life.dairy_bakery,bun,булочка
+life.dairy_bakery,croissant,круассан
+life.dairy_bakery,flour,мука
+life.dairy_bakery,dough,тесто
+life.dairy_bakery,bakery,пекарня
+life.dairy_bakery,pie,пирог
+life.dairy_bakery,muffin,маффин
+life.dairy_bakery,baguette,багет
+life.dairy_bakery,flatbread,лепешка
+life.dairy_bakery,fresh cheese,свежий сыр
+life.dairy_bakery,ghee,топленое масло
+life.dairy_bakery,cream cheese,сливочный сыр
+life.dairy_bakery,sliced bread,нарезной хлеб
+life.dairy_bakery,whole wheat bread,цельнозерновой хлеб
+life.dairy_bakery,egg,яйцо
+life.dairy_bakery,baked,запеченный
+life.meat_fish,chicken,курица
+life.meat_fish,beef,говядина
+life.meat_fish,lamb,ягнятина
+life.meat_fish,mutton,баранина
+life.meat_fish,fish,рыба
+life.meat_fish,shrimp,креветки
+life.meat_fish,tuna,тунец
+life.meat_fish,salmon,лосось
+life.meat_fish,minced meat,фарш
+life.meat_fish,meatball,тефтеля
+life.meat_fish,kebab,кебаб
+life.meat_fish,grilled chicken,курица гриль
+life.meat_fish,roast,жаркое
+life.meat_fish,steak,стейк
+life.meat_fish,liver,печень
+life.meat_fish,turkey,индейка
+life.meat_fish,sardine,сардина
+life.meat_fish,crab,краб
+life.meat_fish,fish fillet,филе рыбы
+life.meat_fish,bone broth,костный бульон
+life.meat_fish,halal meat,халяльное мясо
+life.meat_fish,fresh fish,свежая рыба
+life.meat_fish,frozen meat,замороженное мясо
+life.meat_fish,butcher,мясник
+life.sweets_snacks,chocolate,шоколад
+life.sweets_snacks,candy,конфета
+life.sweets_snacks,ice cream,мороженое
+life.sweets_snacks,cookie,печенье
+life.sweets_snacks,chips,чипсы
+life.sweets_snacks,popcorn,попкорн
+life.sweets_snacks,nuts,орехи
+life.sweets_snacks,almond,миндаль
+life.sweets_snacks,peanut,арахис
+life.sweets_snacks,cashew,кешью
+life.sweets_snacks,raisin,изюм
+life.sweets_snacks,dates,финики
+life.sweets_snacks,honey,мед
+life.sweets_snacks,jam,варенье
+life.sweets_snacks,pudding,пудинг
+life.sweets_snacks,sweet,сладкое
+life.sweets_snacks,baklava,пахлава
+life.sweets_snacks,donut,пончик
+life.sweets_snacks,dried fruit,сухофрукты
+life.sweets_snacks,granola,гранола
+life.sweets_snacks,pancake,блин
+life.sweets_snacks,snack,перекус
+life.sweets_snacks,sugar,сахар
+life.sweets_snacks,sweetness,сладость
+life.sweets_snacks,dessert,десерт
+life.cooking_methods,boil,варить
+life.cooking_methods,fry,жарить
+life.cooking_methods,bake,печь
+life.cooking_methods,grill,готовить на гриле
+life.cooking_methods,steam,готовить на пару
+life.cooking_methods,roast,поджаривать
+life.cooking_methods,stir,помешивать
+life.cooking_methods,chop,рубить
+life.cooking_methods,slice,нарезать ломтиками
+life.cooking_methods,peel,чистить
+life.cooking_methods,mix,смешивать
+life.cooking_methods,knead,месить
+life.cooking_methods,pour,наливать
+life.cooking_methods,season,приправлять
+life.cooking_methods,wash vegetables,мыть овощи
+life.cooking_methods,cook,готовить
+life.cooking_methods,heat,разогревать
+life.cooking_methods,cool down,охлаждать
+life.cooking_methods,taste,пробовать
+life.cooking_methods,serve,подавать
+life.cooking_methods,stew,тушить
+life.cooking_methods,sprinkle,посыпать
+life.cooking_methods,cut into cubes,нарезать кубиками
+life.cooking_methods,cooked,приготовленный
+life.restaurant,restaurant,ресторан
+life.restaurant,menu,меню
+life.restaurant,waiter,официант
+life.restaurant,bill,счет
+life.restaurant,table for two,столик на двоих
+life.restaurant,order,заказ
+life.restaurant,breakfast,завтрак
+life.restaurant,lunch,обед
+life.restaurant,dinner,ужин
+life.restaurant,starter,закуска
+life.restaurant,main course,основное блюдо
+life.restaurant,tip,чаевые
+life.restaurant,napkin,салфетка
+life.restaurant,plate,тарелка
+life.restaurant,fork,вилка
+life.restaurant,spoon,ложка
+life.restaurant,knife,нож
+life.restaurant,cup,чашка
+life.restaurant,bowl,миска
+life.restaurant,reservation,бронирование
+life.restaurant,delicious,вкусный
+life.restaurant,hungry,голодный
+life.restaurant,full,сытый
+life.restaurant,takeaway,с собой
+life.restaurant,chef,шеф-повар
+life.personal_care,soap,мыло
+life.personal_care,shampoo,шампунь
+life.personal_care,toothbrush,зубная щетка
+life.personal_care,toothpaste,зубная паста
+life.personal_care,towel,полотенце
+life.personal_care,comb,расческа
+life.personal_care,razor,бритва
+life.personal_care,perfume,духи
+life.personal_care,lotion,лосьон
+life.personal_care,sunscreen,солнцезащитный крем
+life.personal_care,nail clipper,книпсер
+life.personal_care,tissue,бумажный платок
+life.personal_care,deodorant,дезодорант
+life.personal_care,hair oil,масло для волос
+life.personal_care,cotton,вата
+life.personal_care,mouthwash,ополаскиватель для рта
+life.personal_care,miswak,
+life.personal_care,face wash,гель для умывания
+life.personal_care,hand wash,жидкое мыло
+life.personal_care,bath,ванна
+life.personal_care,haircut,стрижка
+life.personal_care,beard,борода
+life.personal_care,clean hands,чистые руки
+life.personal_care,hygiene,гигиена
+life.personal_care,mirror,зеркальце
+life.medical,medicine,лекарство
+life.medical,tablet,таблетка
+life.medical,syrup,сироп
+life.medical,injection,укол
+life.medical,bandage,бинт
+life.medical,thermometer,градусник
+life.medical,fever,жар
+life.medical,cough,кашель
+life.medical,cold,простуда
+life.medical,headache,головная боль
+life.medical,stomachache,боль в животе
+life.medical,toothache,зубная боль
+life.medical,pain,боль
+life.medical,wound,рана
+life.medical,first aid,первая помощь
+life.medical,ambulance,скорая помощь
+life.medical,pharmacy,аптека
+life.medical,nurse,медсестра
+life.medical,dentist,стоматолог
+life.medical,patient,пациент
+life.medical,prescription,рецепт
+life.medical,surgery,операция
+life.medical,recovery,выздоровление
+life.medical,healthy,здоровый
+life.personality,kind,добрый
+life.personality,honest,честный
+life.personality,brave,смелый
+life.personality,patient,терпеливый
+life.personality,polite,вежливый
+life.personality,generous,щедрый
+life.personality,funny,смешной
+life.personality,smart,умный
+life.personality,shy,застенчивый
+life.personality,lazy,ленивый
+life.personality,hardworking,трудолюбивый
+life.personality,calm,спокойный
+life.personality,curious,любопытный
+life.personality,careful,осторожный
+life.personality,creative,творческий
+life.personality,modest,скромный
+life.personality,trustworthy,надежный
+life.personality,friendly,дружелюбный
+life.personality,determined,решительный
+life.personality,grateful,благодарный
+life.personality,stubborn,упрямый
+life.personality,responsible,ответственный
+life.personality,selfish,эгоистичный
+life.personality,cheerful,веселый
+life.relationships,friend,друг
+life.relationships,neighbor,сосед
+life.relationships,colleague,коллега
+life.relationships,classmate,одноклассник
+life.relationships,teacher,учитель
+life.relationships,guest,гость
+life.relationships,host,хозяин
+life.relationships,relative,родственник
+life.relationships,cousin,двоюродный брат
+life.relationships,uncle,дядя
+life.relationships,aunt,тетя
+life.relationships,grandfather,дедушка
+life.relationships,grandmother,бабушка
+life.relationships,nephew,племянник
+life.relationships,niece,племянница
+life.relationships,twin,близнец
+life.relationships,husband,муж
+life.relationships,wife,жена
+life.relationships,in-laws,свойственники
+life.relationships,stranger,незнакомец
+life.relationships,community,сообщество
+life.relationships,trust,доверие
+life.relationships,help,помощь
+life.relationships,visit,визит
+life.relationships,promise,обещание
+life.shopping,shop,магазин
+life.shopping,market,рынок
+life.shopping,supermarket,супермаркет
+life.shopping,price,цена
+life.shopping,discount,скидка
+life.shopping,cash,наличные
+life.shopping,credit card,кредитная карта
+life.shopping,receipt,чек
+life.shopping,basket,корзина
+life.shopping,shopping cart,тележка
+life.shopping,cashier,кассир
+life.shopping,customer,покупатель
+life.shopping,seller,продавец
+life.shopping,buy,покупать
+life.shopping,sell,продавать
+life.shopping,pay,платить
+life.shopping,change,сдача
+life.shopping,expensive,дорогой
+life.shopping,cheap,дешевый
+life.shopping,size,размер
+life.shopping,fit,сидеть по фигуре
+life.shopping,bag,сумка
+life.shopping,shopping list,список покупок
+life.shopping,open,открыто
+life.shopping,closed,закрыто
+life.hobbies,reading,чтение
+life.hobbies,drawing,рисование
+life.hobbies,painting,живопись
+life.hobbies,photography,фотография
+life.hobbies,gardening,садоводство
+life.hobbies,cooking,кулинария
+life.hobbies,fishing,рыбалка
+life.hobbies,hiking,поход
+life.hobbies,cycling,велоспорт
+life.hobbies,swimming,плавание
+life.hobbies,chess,шахматы
+life.hobbies,puzzle,головоломка
+life.hobbies,collecting,коллекционирование
+life.hobbies,knitting,вязание
+life.hobbies,sewing,шитье
+life.hobbies,writing,письмо
+life.hobbies,calligraphy,каллиграфия
+life.hobbies,travel,путешествие
+life.hobbies,camping,кемпинг
+life.hobbies,football,футбол
+life.hobbies,cricket,крикет
+life.hobbies,badminton,бадминтон
+life.hobbies,volunteering,волонтерство
+life.hobbies,learning,обучение
+life.kids_play,toy,игрушка
+life.kids_play,ball,мяч
+life.kids_play,doll,кукла
+life.kids_play,puzzle piece,деталь пазла
+life.kids_play,building blocks,конструктор
+life.kids_play,slide,горка
+life.kids_play,swing,качели
+life.kids_play,playground,детская площадка
+life.kids_play,kite,воздушный змей
+life.kids_play,balloon,воздушный шар
+life.kids_play,crayon,мелки
+life.kids_play,coloring book,раскраска
+life.kids_play,story,сказка
+life.kids_play,hide and seek,прятки
+life.kids_play,jump rope,скакалка
+life.kids_play,marbles,стеклянные шарики
+life.kids_play,toy car,машинка
+life.kids_play,sandbox,песочница
+life.kids_play,bicycle,велосипед
+life.kids_play,play,играть
+life.kids_play,laugh,смеяться
+life.kids_play,race,гонка
+life.kids_play,game,игра
+life.kids_play,team,команда
+life.appearance,tall,высокий
+life.appearance,short,низкий
+life.appearance,thin,худой
+life.appearance,strong,сильный
+life.appearance,young,молодой
+life.appearance,old,старый
+life.appearance,beautiful,красивый
+life.appearance,handsome,привлекательный
+life.appearance,neat,аккуратный
+life.appearance,black hair,черные волосы
+life.appearance,long hair,длинные волосы
+life.appearance,curly hair,кудрявые волосы
+life.appearance,brown eyes,карие глаза
+life.appearance,smile,улыбка
+life.appearance,glasses,очки
+life.appearance,hat,шляпа
+life.appearance,scarf,шарф
+life.appearance,clean clothes,чистая одежда
+life.appearance,pale,бледный
+life.appearance,tanned,загорелый
+life.appearance,wrinkle,морщина
+life.appearance,face,лицо
+life.appearance,height,рост
+life.appearance,weight,вес
+life.senses,sight,зрение
+life.senses,hearing,слух
+life.senses,smell,обоняние
+life.senses,taste,вкус
+life.senses,touch,осязание
+life.senses,see,видеть
+life.senses,hear,слышать
+life.senses,feel,чувствовать
+life.senses,loud noise,громкий шум
+life.senses,silence,тишина
+life.senses,sweet taste,сладкий вкус
+life.senses,bitter,горький
+life.senses,salty,соленый
+life.senses,sour taste,кислый вкус
+life.senses,soft,мягкий
+life.senses,rough,шершавый
+life.senses,smooth,гладкий
+life.senses,hot,горячий
+life.senses,cold,холодный
+life.senses,fragrant,ароматный
+life.senses,bright light,яркий свет
+life.senses,sound,звук
+life.senses,color,цвет
+life.senses,blurry,размытый
+study.subjects,mathematics,математика
+study.subjects,science,естествознание
+study.subjects,physics,физика
+study.subjects,chemistry,химия
+study.subjects,biology,биология
+study.subjects,history,история
+study.subjects,geography,география
+study.subjects,language,язык
+study.subjects,literature,литература
+study.subjects,grammar,грамматика
+study.subjects,art,искусство
+study.subjects,physical education,физкультура
+study.subjects,computer science,информатика
+study.subjects,economics,экономика
+study.subjects,philosophy,философия
+study.subjects,psychology,психология
+study.subjects,medicine,медицина
+study.subjects,engineering,инженерия
+study.subjects,law,право
+study.subjects,astronomy,астрономия
+study.subjects,handwriting,почерк
+study.subjects,reading,чтение
+study.subjects,spelling,правописание
+study.subjects,subject,предмет
+study.math,number,число
+study.math,addition,сложение
+study.math,subtraction,вычитание
+study.math,multiplication,умножение
+study.math,division,деление
+study.math,fraction,дробь
+study.math,decimal,десятичная дробь
+study.math,percentage,процент
+study.math,equation,уравнение
+study.math,angle,угол
+study.math,triangle,треугольник
+study.math,square,квадрат
+study.math,circle,круг
+study.math,rectangle,прямоугольник
+study.math,line,линия
+study.math,area,площадь
+study.math,perimeter,периметр
+study.math,volume,объем
+study.math,average,среднее значение
+study.math,zero,ноль
+study.math,even number,четное число
+study.math,odd number,нечетное число
+study.math,total,сумма
+study.math,calculate,вычислять
+study.science_lab,experiment,эксперимент
+study.science_lab,microscope,микроскоп
+study.science_lab,test tube,пробирка
+study.science_lab,beaker,мензурка
+study.science_lab,magnet,магнит
+study.science_lab,atom,атом
+study.science_lab,molecule,молекула
+study.science_lab,energy,энергия
+study.science_lab,force,сила
+study.science_lab,gravity,гравитация
+study.science_lab,electricity,электричество
+study.science_lab,circuit,электрическая цепь
+study.science_lab,temperature,температура
+study.science_lab,measurement,измерение
+study.science_lab,scale,шкала
+study.science_lab,result,результат
+study.science_lab,hypothesis,гипотеза
+study.science_lab,observation,наблюдение
+study.science_lab,liquid,жидкость
+study.science_lab,solid,твердое тело
+study.science_lab,gas,газ
+study.science_lab,oxygen,кислород
+study.science_lab,cell,клетка
+study.science_lab,laboratory,лаборатория
+study.computing,program,программа
+study.computing,software,программное обеспечение
+study.computing,hardware,аппаратное обеспечение
+study.computing,file,файл
+study.computing,folder,папка
+study.computing,password,пароль
+study.computing,internet,интернет
+study.computing,website,веб-сайт
+study.computing,email,электронная почта
+study.computing,download,скачивание
+study.computing,upload,загрузка
+study.computing,search,поиск
+study.computing,click,щелчок
+study.computing,data,данные
+study.computing,code,код
+study.computing,application,приложение
+study.computing,network,сеть
+study.computing,virus,вирус
+study.computing,backup,резервная копия
+study.computing,update,обновление
+study.computing,account,аккаунт
+study.computing,link,ссылка
+study.computing,save,сохранять
+study.computing,delete,удалять
+study.phone_comm,phone call,телефонный звонок
+study.phone_comm,message,сообщение
+study.phone_comm,text message,текстовое сообщение
+study.phone_comm,contact,контакт
+study.phone_comm,phone number,номер телефона
+study.phone_comm,signal,сигнал
+study.phone_comm,voicemail,голосовая почта
+study.phone_comm,video call,видеозвонок
+study.phone_comm,ring,звонить
+study.phone_comm,answer the phone,ответить на звонок
+study.phone_comm,hang up,положить трубку
+study.phone_comm,busy line,занято
+study.phone_comm,wrong number,неправильный номер
+study.phone_comm,speak slowly,говорите медленно
+study.phone_comm,repeat please,повторите пожалуйста
+study.phone_comm,call back,перезвонить
+study.phone_comm,leave a message,оставить сообщение
+study.phone_comm,send,отправлять
+study.phone_comm,receive,получать
+study.phone_comm,attachment,вложение
+study.phone_comm,reply,отвечать
+study.phone_comm,forward,пересылать
+study.phone_comm,notification,уведомление
+study.phone_comm,online,онлайн
+study.adverbs,always,всегда
+study.adverbs,never,никогда
+study.adverbs,sometimes,иногда
+study.adverbs,often,часто
+study.adverbs,usually,обычно
+study.adverbs,rarely,редко
+study.adverbs,now,сейчас
+study.adverbs,soon,скоро
+study.adverbs,already,уже
+study.adverbs,yet,еще
+study.adverbs,again,снова
+study.adverbs,together,вместе
+study.adverbs,quickly,быстро
+study.adverbs,slowly,медленно
+study.adverbs,carefully,осторожно
+study.adverbs,well,хорошо
+study.adverbs,very,очень
+study.adverbs,too,слишком
+study.adverbs,almost,почти
+study.adverbs,only,только
+study.adverbs,here,здесь
+study.adverbs,there,там
+study.adverbs,everywhere,везде
+study.adverbs,today,сегодня
+study.adverbs,tomorrow,завтра
+study.adverbs,yesterday,вчера
+study.prepositions,in,в
+study.prepositions,on,на
+study.prepositions,under,под
+study.prepositions,above,над
+study.prepositions,between,между
+study.prepositions,behind,за
+study.prepositions,in front of,перед
+study.prepositions,next to,рядом с
+study.prepositions,near,около
+study.prepositions,inside,внутри
+study.prepositions,outside,снаружи
+study.prepositions,with,с
+study.prepositions,without,без
+study.prepositions,from,из
+study.prepositions,to,к
+study.prepositions,for,для
+study.prepositions,about,о
+study.prepositions,before,прежде
+study.prepositions,after,после
+study.prepositions,during,во время
+study.prepositions,until,вплоть до
+study.prepositions,across,через
+study.prepositions,through,сквозь
+study.prepositions,towards,в сторону
+study.prepositions,around,вокруг
+study.verbs_motion,go,идти
+study.verbs_motion,come,приходить
+study.verbs_motion,walk,гулять
+study.verbs_motion,run,бежать
+study.verbs_motion,jump,прыгать
+study.verbs_motion,climb,лезть
+study.verbs_motion,enter,входить
+study.verbs_motion,leave,уходить
+study.verbs_motion,arrive,прибывать
+study.verbs_motion,return,возвращаться
+study.verbs_motion,turn,поворачивать
+study.verbs_motion,stop,останавливаться
+study.verbs_motion,follow,следовать
+study.verbs_motion,go across,пересекать
+study.verbs_motion,fall,падать
+study.verbs_motion,rise,подниматься
+study.verbs_motion,move,двигаться
+study.verbs_motion,travel,путешествовать
+study.verbs_motion,fly,летать
+study.verbs_motion,swim,плавать
+study.verbs_motion,ride,ехать верхом
+study.verbs_motion,drive,водить
+study.verbs_motion,carry,нести
+study.verbs_motion,push,толкать
+study.verbs_motion,pull,тянуть
+study.verbs_mind,think,думать
+study.verbs_mind,know,знать
+study.verbs_mind,understand,понимать
+study.verbs_mind,remember,помнить
+study.verbs_mind,forget,забывать
+study.verbs_mind,believe,верить
+study.verbs_mind,decide,решать
+study.verbs_mind,imagine,воображать
+study.verbs_mind,learn,учиться
+study.verbs_mind,wonder,удивляться
+study.verbs_mind,guess,догадываться
+study.verbs_mind,doubt,сомневаться
+study.verbs_mind,hope,надеяться
+study.verbs_mind,want,хотеть
+study.verbs_mind,need,нуждаться
+study.verbs_mind,like,нравиться
+study.verbs_mind,prefer,предпочитать
+study.verbs_mind,choose,выбирать
+study.verbs_mind,agree,соглашаться
+study.verbs_mind,disagree,не соглашаться
+study.verbs_mind,focus,сосредоточиваться
+study.verbs_mind,notice,замечать
+study.verbs_mind,realize,осознавать
+study.verbs_mind,consider,рассматривать
+study.business,company,компания
+study.business,manager,менеджер
+study.business,employee,сотрудник
+study.business,salary,зарплата
+study.business,contract,контракт
+study.business,customer service,обслуживание клиентов
+study.business,profit,прибыль
+study.business,price list,прейскурант
+study.business,invoice,счет-фактура
+study.business,meeting room,переговорная
+study.business,project,проект
+study.business,deadline,крайний срок
+study.business,budget,бюджет
+study.business,client,клиент
+study.business,partner,партнер
+study.business,market,рынок сбыта
+study.business,product,продукт
+study.business,service,услуга
+study.business,report,отчет
+study.business,goal,цель
+study.business,team leader,руководитель группы
+study.business,interview,собеседование
+study.business,resume,резюме
+study.business,trade,ремесло
+study.documents,document,документ
+study.documents,form,бланк
+study.documents,signature,подпись
+study.documents,passport,паспорт
+study.documents,identity card,удостоверение личности
+study.documents,certificate,сертификат
+study.documents,letter,письмо
+study.documents,envelope,конверт
+study.documents,stamp,марка
+study.documents,copy,копия
+study.documents,original,оригинал
+study.documents,application form,заявление
+study.documents,address,адрес
+study.documents,year of birth,год рождения
+study.documents,name,имя
+study.documents,page,страница
+study.documents,folder,папка
+study.documents,paper,бумага
+study.documents,pen,ручка
+study.documents,print,печатать
+study.documents,scan,сканировать
+study.documents,fill in,заполнять
+study.documents,sign,подписывать
+study.documents,file,досье
+study.media_news,news,новости
+study.media_news,newspaper,газета
+study.media_news,magazine,журнал
+study.media_news,radio,радио
+study.media_news,television channel,телеканал
+study.media_news,headline,заголовок
+study.media_news,article,статья
+study.media_news,report,репортаж
+study.media_news,journalist,журналист
+study.media_news,interview,интервью
+study.media_news,documentary,документальный фильм
+study.media_news,weather forecast,прогноз погоды
+study.media_news,advertisement,реклама
+study.media_news,source,источник
+study.media_news,fact,факт
+study.media_news,opinion,мнение
+study.media_news,channel,новостной канал
+study.media_news,podcast,подкаст
+study.media_news,video,видео
+study.media_news,photo,снимок
+study.media_news,subscribe,подписываться
+study.media_news,publish,публиковать
+study.media_news,read the news,читать новости
+study.media_news,watch,смотреть
+study.media_news,broadcast,трансляция
+study.language_learning,word,слово
+study.language_learning,sentence,предложение
+study.language_learning,letter,буква
+study.language_learning,alphabet,алфавит
+study.language_learning,pronunciation,произношение
+study.language_learning,meaning,значение
+study.language_learning,translation,перевод
+study.language_learning,dictionary,словарь
+study.language_learning,vocabulary,лексика
+study.language_learning,conversation,разговор
+study.language_learning,question,вопрос
+study.language_learning,answer,ответ
+study.language_learning,example,пример
+study.language_learning,mistake,ошибка
+study.language_learning,correct,исправлять
+study.language_learning,practice,практика
+study.language_learning,lesson,урок
+study.language_learning,accent,акцент
+study.language_learning,native speaker,носитель языка
+study.language_learning,fluent,свободно владеющий
+study.language_learning,beginner,начинающий
+study.language_learning,advanced,продвинутый
+study.language_learning,memorize,заучивать
+study.language_learning,review,повторение
+study.exams_study,exam,экзамен
+study.exams_study,test,тест
+study.exams_study,grade,оценка
+study.exams_study,pass,сдать
+study.exams_study,fail,провалить
+study.exams_study,homework,домашнее задание
+study.exams_study,notebook,тетрадь
+study.exams_study,textbook,учебник
+study.exams_study,timetable,расписание
+study.exams_study,schedule,график
+study.exams_study,revision,пересмотр
+study.exams_study,score,балл
+study.exams_study,diploma,диплом
+study.exams_study,degree,степень
+study.exams_study,scholarship,стипендия
+study.exams_study,semester,семестр
+study.exams_study,lecture,лекция
+study.exams_study,library,библиотека
+study.exams_study,student,студент
+study.exams_study,university,университет
+study.exams_study,school,школа
+study.exams_study,research,исследование
+study.exams_study,knowledge,знания
+study.exams_study,concentrate,сосредоточиться
+study.quantities,a lot,много
+study.quantities,a little,немного
+study.quantities,many,многие
+study.quantities,few,немногие
+study.quantities,some,некоторые
+study.quantities,all,все
+study.quantities,none,никто
+study.quantities,half,половина
+study.quantities,quarter,четверть
+study.quantities,double,двойной
+study.quantities,pair,пара
+study.quantities,dozen,дюжина
+study.quantities,hundred,сто
+study.quantities,thousand,тысяча
+study.quantities,million,миллион
+study.quantities,kilogram,килограмм
+study.quantities,gram,грамм
+study.quantities,liter,литр
+study.quantities,meter,метр
+study.quantities,kilometer,километр
+study.quantities,centimeter,сантиметр
+study.quantities,piece,кусок
+study.quantities,bunch,связка
+study.quantities,enough,достаточно
+study.quantities,more,больше
+study.quantities,less,меньше
+study.calendar,day,день
+study.calendar,week,неделя
+study.calendar,month,месяц
+study.calendar,year,год
+study.calendar,Monday,понедельник
+study.calendar,Tuesday,вторник
+study.calendar,Wednesday,среда
+study.calendar,Thursday,четверг
+study.calendar,Friday,пятница
+study.calendar,Saturday,суббота
+study.calendar,Sunday,воскресенье
+study.calendar,weekend,выходные
+study.calendar,January,январь
+study.calendar,February,февраль
+study.calendar,March,март
+study.calendar,April,апрель
+study.calendar,May,май
+study.calendar,June,июнь
+study.calendar,July,июль
+study.calendar,August,август
+study.calendar,September,сентябрь
+study.calendar,October,октябрь
+study.calendar,November,ноябрь
+study.calendar,December,декабрь
+study.calendar,season,время года
+study.calendar,spring,весна
+study.calendar,summer,лето
+study.calendar,autumn,осень
+study.calendar,winter,зима
+study.calendar,hour,час
+study.calendar,minute,минута
+study.calendar,second,секунда
+study.calendar,noon,полдень
+study.calendar,midnight,полночь
+study.calendar,calendar,календарь
+study.calendar,day of the month,число месяца
+study.calendar,holiday,праздник
+study.calendar,Ramadan,Рамадан
+study.calendar,Eid,Ураза-байрам
+world.geography,mountain,гора
+world.geography,hill,холм
+world.geography,valley,долина
+world.geography,river,река
+world.geography,lake,озеро
+world.geography,sea,море
+world.geography,ocean,океан
+world.geography,island,остров
+world.geography,desert,пустыня
+world.geography,forest,лес
+world.geography,plain,равнина
+world.geography,plateau,плато
+world.geography,coast,побережье
+world.geography,beach,пляж
+world.geography,waterfall,водопад
+world.geography,volcano,вулкан
+world.geography,cave,пещера
+world.geography,map,карта
+world.geography,continent,континент
+world.geography,north,север
+world.geography,south,юг
+world.geography,east,восток
+world.geography,west,запад
+world.geography,globe,глобус
+world.water_sea,wave,волна
+world.water_sea,tide,прилив
+world.water_sea,salt water,соленая вода
+world.water_sea,fresh water,пресная вода
+world.water_sea,spring,родник
+world.water_sea,well,колодец
+world.water_sea,pond,пруд
+world.water_sea,stream,ручей
+world.water_sea,rain,дождь
+world.water_sea,flood,наводнение
+world.water_sea,dam,плотина
+world.water_sea,bay,залив
+world.water_sea,harbor,гавань
+world.water_sea,boat,лодка
+world.water_sea,ship,корабль
+world.water_sea,sail,парус
+world.water_sea,anchor,якорь
+world.water_sea,lighthouse,маяк
+world.water_sea,shell,ракушка
+world.water_sea,coral,коралл
+world.water_sea,sand,песок
+world.water_sea,deep,глубокий
+world.water_sea,shallow,мелкий
+world.water_sea,drop,капля
+world.countries,country,страна
+world.countries,capital,столица
+world.countries,flag,флаг
+world.countries,border,граница
+world.countries,citizen,гражданин
+world.countries,nationality,национальность
+world.countries,Saudi Arabia,Саудовская Аравия
+world.countries,Egypt,Египет
+world.countries,Jordan,Иордания
+world.countries,Syria,Сирия
+world.countries,Iraq,Ирак
+world.countries,Turkey,Турция
+world.countries,Iran,Иран
+world.countries,India,Индия
+world.countries,Pakistan,Пакистан
+world.countries,Bangladesh,Бангладеш
+world.countries,China,Китай
+world.countries,Japan,Япония
+world.countries,Indonesia,Индонезия
+world.countries,Malaysia,Малайзия
+world.countries,Russia,Россия
+world.countries,Germany,Германия
+world.countries,France,Франция
+world.countries,Spain,Испания
+world.countries,Italy,Италия
+world.countries,United Kingdom,Великобритания
+world.countries,United States,Соединенные Штаты
+world.countries,Canada,Канада
+world.countries,Brazil,Бразилия
+world.countries,Nigeria,Нигерия
+world.countries,Morocco,Марокко
+world.countries,Australia,Австралия
+world.plants_trees,tree,дерево
+world.plants_trees,flower,цветок
+world.plants_trees,rose,роза
+world.plants_trees,grass,трава
+world.plants_trees,leaf,лист
+world.plants_trees,branch,ветка
+world.plants_trees,root,корень
+world.plants_trees,seed,семя
+world.plants_trees,trunk,ствол
+world.plants_trees,bush,куст
+world.plants_trees,palm tree,пальма
+world.plants_trees,olive tree,олива
+world.plants_trees,oak,дуб
+world.plants_trees,pine,сосна
+world.plants_trees,bamboo,бамбук
+world.plants_trees,cactus,кактус
+world.plants_trees,moss,мох
+world.plants_trees,petal,лепесток
+world.plants_trees,fruit tree,плодовое дерево
+world.plants_trees,mango tree,манговое дерево
+world.plants_trees,banana tree,банановое дерево
+world.plants_trees,bloom,цвести
+world.plants_trees,grow,расти
+world.plants_trees,plant,сажать
+world.farm,farm,ферма
+world.farm,farmer,фермер
+world.farm,field,поле
+world.farm,crop,урожай
+world.farm,harvest,жатва
+world.farm,plow,пахать
+world.farm,tractor,трактор
+world.farm,barn,амбар
+world.farm,irrigation,орошение
+world.farm,wheat,пшеница
+world.farm,rice,рис
+world.farm,corn,кукуруза
+world.farm,barley,ячмень
+world.farm,orchard,фруктовый сад
+world.farm,greenhouse,теплица
+world.farm,fertilizer,удобрение
+world.farm,soil,почва
+world.farm,scarecrow,пугало
+world.farm,well water,колодезная вода
+world.farm,hay,сено
+world.farm,sheep,овца
+world.farm,cow,корова
+world.farm,goat,коза
+world.farm,chicken,курица
+world.space,sun,солнце
+world.space,moon,луна
+world.space,star,звезда
+world.space,planet,планета
+world.space,earth,земля
+world.space,Mars,Марс
+world.space,Jupiter,Юпитер
+world.space,Saturn,Сатурн
+world.space,galaxy,галактика
+world.space,sky,небо
+world.space,cloud,облако
+world.space,comet,комета
+world.space,rocket,ракета
+world.space,astronaut,астронавт
+world.space,telescope,телескоп
+world.space,orbit,орбита
+world.space,eclipse,затмение
+world.space,universe,вселенная
+world.space,satellite,спутник
+world.space,space,космос
+world.space,light year,световой год
+world.space,crescent moon,полумесяц
+world.space,full moon,полнолуние
+world.space,night sky,ночное небо
+world.environment,nature,природа
+world.environment,environment,окружающая среда
+world.environment,pollution,загрязнение
+world.environment,recycling,переработка
+world.environment,waste,отходы
+world.environment,climate,климат
+world.environment,energy saving,экономия энергии
+world.environment,solar energy,солнечная энергия
+world.environment,wind energy,энергия ветра
+world.environment,clean air,чистый воздух
+world.environment,drought,засуха
+world.environment,earthquake,землетрясение
+world.environment,storm,буря
+world.environment,protect,защищать
+world.environment,save water,экономить воду
+world.environment,plastic,пластик
+world.environment,trash can,мусорный бак
+world.environment,reuse,повторно использовать
+world.environment,green,зеленый
+world.environment,wildlife,дикая природа
+world.environment,natural resources,природные ресурсы
+world.environment,planet earth,планета Земля
+world.environment,temperature rise,повышение температуры
+world.environment,garbage,мусор
+world.buildings_places,house,дом
+world.buildings_places,apartment,квартира
+world.buildings_places,building,здание
+world.buildings_places,school,школьное здание
+world.buildings_places,hospital,больница
+world.buildings_places,mosque,мечеть
+world.buildings_places,library,библиотека
+world.buildings_places,bank,банк
+world.buildings_places,post office,почта
+world.buildings_places,police station,полицейский участок
+world.buildings_places,fire station,пожарная часть
+world.buildings_places,market place,торговая площадь
+world.buildings_places,park,парк
+world.buildings_places,museum,музей
+world.buildings_places,stadium,стадион
+world.buildings_places,factory,завод
+world.buildings_places,bakery,булочная
+world.buildings_places,pharmacy,аптека
+world.buildings_places,university,вуз
+world.buildings_places,bridge,мост
+world.buildings_places,tower,башня
+world.buildings_places,castle,замок
+world.buildings_places,village,деревня
+world.buildings_places,city,город
+world.buildings_places,street,улица
+world.vehicles,car,автомобиль
+world.vehicles,bus,автобус
+world.vehicles,train,поезд
+world.vehicles,airplane,самолет
+world.vehicles,bicycle,велосипед
+world.vehicles,motorcycle,мотоцикл
+world.vehicles,truck,грузовик
+world.vehicles,taxi,такси
+world.vehicles,tram,трамвай
+world.vehicles,metro,метро
+world.vehicles,helicopter,вертолет
+world.vehicles,ambulance car,санитарная машина
+world.vehicles,tractor,трактор
+world.vehicles,scooter,самокат
+world.vehicles,rickshaw,рикша
+world.vehicles,wheel,колесо
+world.vehicles,engine,двигатель
+world.vehicles,fuel,топливо
+world.vehicles,tire,шина
+world.vehicles,steering wheel,руль
+world.vehicles,seat belt,ремень безопасности
+world.vehicles,brake,тормоз
+world.vehicles,horn,гудок
+world.vehicles,license plate,номерной знак
+world.airport,airport,аэропорт
+world.airport,flight,рейс
+world.airport,ticket,билет
+world.airport,boarding pass,посадочный талон
+world.airport,luggage,багаж
+world.airport,suitcase,чемодан
+world.airport,passport control,паспортный контроль
+world.airport,customs,таможня
+world.airport,gate,выход на посадку
+world.airport,runway,взлетная полоса
+world.airport,pilot,пилот
+world.airport,passenger,пассажир
+world.airport,departure,вылет
+world.airport,arrival,прибытие
+world.airport,delay,задержка
+world.airport,check-in,регистрация
+world.airport,window seat,место у окна
+world.airport,security check,досмотр
+world.airport,visa,виза
+world.airport,baggage claim,получение багажа
+world.airport,take off,взлетать
+world.airport,land,приземляться
+world.airport,round trip,билет туда и обратно
+world.airport,terminal,терминал
+world.hotel_tourism,hotel,отель
+world.hotel_tourism,room,номер
+world.hotel_tourism,reception,стойка регистрации
+world.hotel_tourism,reservation,бронирование номера
+world.hotel_tourism,key card,ключ-карта
+world.hotel_tourism,breakfast included,завтрак включен
+world.hotel_tourism,tourist,турист
+world.hotel_tourism,guide,гид
+world.hotel_tourism,tour,экскурсия
+world.hotel_tourism,souvenir,сувенир
+world.hotel_tourism,postcard,открытка
+world.hotel_tourism,sightseeing,осмотр достопримечательностей
+world.hotel_tourism,camera,камера
+world.hotel_tourism,map,путеводная карта
+world.hotel_tourism,vacation,отпуск
+world.hotel_tourism,check out,выписаться
+world.hotel_tourism,room for one,одноместный номер
+world.hotel_tourism,double room,двухместный номер
+world.hotel_tourism,towel service,услуга полотенец
+world.hotel_tourism,elevator,лифт
+world.hotel_tourism,view,вид
+world.hotel_tourism,ancient site,древний памятник
+world.hotel_tourism,travel bag,дорожная сумка
+world.sports_fitness,exercise,упражнение
+world.sports_fitness,run,бег
+world.sports_fitness,walk,ходьба
+world.sports_fitness,stretch,растяжка
+world.sports_fitness,push-up,отжимание
+world.sports_fitness,sit-up,скручивания
+world.sports_fitness,yoga,йога
+world.sports_fitness,gym,тренажерный зал
+world.sports_fitness,coach,тренер
+world.sports_fitness,team sport,командный спорт
+world.sports_fitness,match,матч
+world.sports_fitness,goal,гол
+world.sports_fitness,referee,рефери
+world.sports_fitness,winner,победитель
+world.sports_fitness,loser,проигравший
+world.sports_fitness,medal,медаль
+world.sports_fitness,tennis,теннис
+world.sports_fitness,basketball,баскетбол
+world.sports_fitness,volleyball,волейбол
+world.sports_fitness,wrestling,борьба
+world.sports_fitness,archery,стрельба из лука
+world.sports_fitness,jogging,пробежка
+world.sports_fitness,sweat,пот
+world.sports_fitness,warm up,разминка
+world.sports_fitness,fit,в форме
+world.professions,doctor,врач
+world.professions,teacher,учитель
+world.professions,engineer,инженер
+world.professions,farmer,фермер
+world.professions,driver,водитель
+world.professions,pilot,пилот
+world.professions,nurse,медбрат
+world.professions,lawyer,юрист
+world.professions,judge,судья
+world.professions,police officer,полицейский
+world.professions,firefighter,пожарный
+world.professions,baker,пекарь
+world.professions,tailor,портной
+world.professions,carpenter,плотник
+world.professions,plumber,сантехник
+world.professions,electrician,электрик
+world.professions,mechanic,автомеханик
+world.professions,cook,повар
+world.professions,shopkeeper,лавочник
+world.professions,accountant,бухгалтер
+world.professions,programmer,программист
+world.professions,writer,писатель
+world.professions,artist,художник
+world.professions,scientist,ученый
+world.professions,pharmacist,фармацевт
+world.workplace_tools,computer desk,компьютерный стол
+world.workplace_tools,stapler,степлер
+world.workplace_tools,scissors,ножницы
+world.workplace_tools,ruler,линейка
+world.workplace_tools,pencil,карандаш
+world.workplace_tools,eraser,ластик
+world.workplace_tools,marker,маркер
+world.workplace_tools,notepad,блокнот
+world.workplace_tools,calculator,калькулятор
+world.workplace_tools,whiteboard,белая доска
+world.workplace_tools,projector,проектор
+world.workplace_tools,photocopier,копир
+world.workplace_tools,paper clip,скрепка
+world.workplace_tools,helmet,каска
+world.workplace_tools,gloves,перчатки
+world.workplace_tools,safety glasses,защитные очки
+world.workplace_tools,uniform,форма
+world.workplace_tools,badge,бейдж
+world.workplace_tools,forklift,погрузчик
+world.workplace_tools,crane,кран
+world.workplace_tools,bulldozer,бульдозер
+world.workplace_tools,wheelbarrow,тачка
+world.workplace_tools,workbench,верстак
+world.safety,danger,опасность
+world.safety,safe,безопасный
+world.safety,careful,осторожный
+world.safety,fire,огонь
+world.safety,fire extinguisher,огнетушитель
+world.safety,emergency exit,аварийный выход
+world.safety,help,помощь
+world.safety,police,полиция
+world.safety,warning,предупреждение
+world.safety,alarm,сигнализация
+world.safety,first aid kit,аптечка
+world.safety,seat belt safety,пристегнуть ремень
+world.safety,helmet safety,защитный шлем
+world.safety,crosswalk,пешеходный переход
+world.safety,traffic light,светофор
+world.safety,red light,красный свет
+world.safety,green light,зеленый свет
+world.safety,speed limit,ограничение скорости
+world.safety,accident,авария
+world.safety,lost,потерянный
+world.safety,slippery,скользкий
+world.safety,do not touch,не трогать
+world.safety,no entry,вход воспрещен
+world.safety,careful driving,осторожное вождение
+world.directions,left,налево
+world.directions,right,направо
+world.directions,straight,прямо
+world.directions,up,вверх
+world.directions,down,вниз
+world.directions,here,тут
+world.directions,there,там
+world.directions,far,далеко
+world.directions,near,близко
+world.directions,corner,угол
+world.directions,intersection,перекресток
+world.directions,turn left,поверните налево
+world.directions,turn right,поверните направо
+world.directions,go straight,идите прямо
+world.directions,opposite,напротив
+world.directions,beside,рядом
+world.directions,middle,посередине
+world.directions,where is,где находится
+world.directions,distance,расстояние
+world.directions,address,адрес
+world.directions,road sign,дорожный знак
+world.directions,map reading,чтение карты
+world.directions,lost way,заблудиться
+world.directions,route,маршрут
+world.shapes_sizes,round,круглый
+world.shapes_sizes,square shape,квадратная форма
+world.shapes_sizes,triangle shape,треугольная форма
+world.shapes_sizes,oval,овал
+world.shapes_sizes,star shape,форма звезды
+world.shapes_sizes,straight line,прямая линия
+world.shapes_sizes,curve,кривая
+world.shapes_sizes,big,большой
+world.shapes_sizes,small,маленький
+world.shapes_sizes,huge,огромный
+world.shapes_sizes,tiny,крошечный
+world.shapes_sizes,wide,широкий
+world.shapes_sizes,narrow,узкий
+world.shapes_sizes,long,длинный
+world.shapes_sizes,thick,толстый
+world.shapes_sizes,thin layer,тонкий слой
+world.shapes_sizes,flat,плоский
+world.shapes_sizes,deep hole,глубокая яма
+world.shapes_sizes,pattern,узор
+world.shapes_sizes,striped,полосатый
+world.shapes_sizes,dotted,в горошек
+world.shapes_sizes,size,размер
+world.shapes_sizes,shape,форма
+world.shapes_sizes,corner point,вершина угла
+world.materials,wood,дерево
+world.materials,metal,металл
+world.materials,iron metal,железо
+world.materials,steel,сталь
+world.materials,gold,золото
+world.materials,silver,серебро
+world.materials,copper,медь
+world.materials,aluminum,алюминий
+world.materials,glass material,стекло
+world.materials,plastic material,пластмасса
+world.materials,rubber,резина
+world.materials,leather,кожа
+world.materials,cotton fabric,хлопковая ткань
+world.materials,wool,шерсть
+world.materials,silk,шелк
+world.materials,paper material,бумага
+world.materials,cardboard,картон
+world.materials,stone,камень
+world.materials,brick,кирпич
+world.materials,cement,цемент
+world.materials,clay,глина
+world.materials,concrete,бетон
+world.materials,marble,мрамор
+world.materials,ceramic,керамика
+world.wild_animals,lion,лев
+world.wild_animals,tiger,тигр
+world.wild_animals,elephant,слон
+world.wild_animals,bear,медведь
+world.wild_animals,wolf,волк
+world.wild_animals,fox,лиса
+world.wild_animals,deer,олень
+world.wild_animals,monkey,обезьяна
+world.wild_animals,giraffe,жираф
+world.wild_animals,zebra,зебра
+world.wild_animals,camel,верблюд
+world.wild_animals,leopard,леопард
+world.wild_animals,rhinoceros,носорог
+world.wild_animals,hippopotamus,бегемот
+world.wild_animals,crocodile,крокодил
+world.wild_animals,snake,змея
+world.wild_animals,turtle,черепаха
+world.wild_animals,rabbit,кролик
+world.wild_animals,squirrel,белка
+world.wild_animals,jackal,шакал
+world.wild_animals,kangaroo,кенгуру
+world.wild_animals,panda,панда
+world.wild_animals,gazelle,газель
+world.farm_pets,cat,кошка
+world.farm_pets,dog,собака
+world.farm_pets,horse,лошадь
+world.farm_pets,donkey,осел
+world.farm_pets,cow farm,корова
+world.farm_pets,buffalo,буйвол
+world.farm_pets,goat farm,козел
+world.farm_pets,sheep farm,овца
+world.farm_pets,rooster,петух
+world.farm_pets,duck,утка
+world.farm_pets,goose,гусь
+world.farm_pets,pigeon,голубь
+world.farm_pets,parrot,попугай
+world.farm_pets,fish pet,рыбка
+world.farm_pets,hamster,хомяк
+world.farm_pets,kitten,котенок
+world.farm_pets,puppy,щенок
+world.farm_pets,calf,теленок
+world.farm_pets,lamb animal,ягненок
+world.farm_pets,pet food,корм для животных
+world.farm_pets,pet,домашнее животное
+world.farm_pets,cage,клетка
+world.farm_pets,leash,поводок
+world.birds_insects,bird,птица
+world.birds_insects,eagle,орел
+world.birds_insects,owl,сова
+world.birds_insects,sparrow,воробей
+world.birds_insects,crow,ворона
+world.birds_insects,falcon,сокол
+world.birds_insects,peacock,павлин
+world.birds_insects,swan,лебедь
+world.birds_insects,ostrich,страус
+world.birds_insects,penguin,пингвин
+world.birds_insects,bee,пчела
+world.birds_insects,butterfly,бабочка
+world.birds_insects,ant,муравей
+world.birds_insects,fly,муха
+world.birds_insects,mosquito,комар
+world.birds_insects,spider,паук
+world.birds_insects,beetle,жук
+world.birds_insects,grasshopper,кузнечик
+world.birds_insects,dragonfly,стрекоза
+world.birds_insects,ladybug,божья коровка
+world.birds_insects,wing,крыло
+world.birds_insects,nest,гнездо
+world.birds_insects,feather,перо
+world.birds_insects,beehive,улей
+world.sea_life,fish,рыба
+world.sea_life,whale,кит
+world.sea_life,dolphin,дельфин
+world.sea_life,shark,акула
+world.sea_life,octopus,осьминог
+world.sea_life,jellyfish,медуза
+world.sea_life,starfish,морская звезда
+world.sea_life,seahorse,морской конек
+world.sea_life,crab animal,краб
+world.sea_life,lobster,омар
+world.sea_life,seal,тюлень
+world.sea_life,turtle sea,морская черепаха
+world.sea_life,clam,моллюск
+world.sea_life,seaweed,водоросли
+world.sea_life,fin,плавник
+world.sea_life,scales,чешуя
+world.sea_life,gills,жабры
+world.sea_life,school of fish,косяк рыб
+life.body_health,skin,кожа
+life.body_health,lip,губа
+life.body_health,forehead,лоб
+life.body_health,eyebrow,бровь
+life.body_health,eyelash,ресница
+life.body_health,palm,ладонь
+life.body_health,fist,кулак
+life.body_health,thumb,большой палец
+life.body_health,nail,ноготь
+life.body_health,wrist,запястье
+life.body_health,ankle,лодыжка
+life.body_health,toe,палец ноги
+life.body_health,waist,талия
+life.body_health,throat,горло
+life.body_health,lung,легкое
+life.body_health,kidney,почка
+life.body_health,spine,позвоночник
+life.body_health,vein,вена
+life.body_health,tear,слеза
+life.body_health,voice,голос
+life.relationships,man,мужчина
+life.relationships,woman,женщина
+life.relationships,boy,мальчик
+life.relationships,girl,девочка
+life.relationships,baby,младенец
+life.relationships,child,ребенок
+life.relationships,adult,взрослый
+life.relationships,elder,старик
+life.relationships,people,люди
+life.relationships,person,человек
+life.relationships,family,семья
+life.relationships,parents,родители
+life.relationships,brother-in-law,деверь
+life.relationships,orphan,сирота
+life.relationships,widow,вдова
+life.relationships,leader,лидер
+life.relationships,member,член
+life.relationships,group,группа
+life.relationships,crowd,толпа
+life.relationships,pair of friends,пара друзей
+study.verbs_daily,give,давать
+study.verbs_daily,take,брать
+study.verbs_daily,make,делать
+study.verbs_daily,say,говорить
+study.verbs_daily,tell,рассказывать
+study.verbs_daily,sit,сидеть
+study.verbs_daily,stand,стоять
+study.verbs_daily,live,жить
+study.verbs_daily,find,находить
+study.verbs_daily,lose,терять
+study.verbs_daily,keep,хранить
+study.verbs_daily,bring,приносить
+study.verbs_daily,show,показывать
+study.verbs_daily,call,звать
+study.verbs_daily,try,пытаться
+study.verbs_daily,use,использовать
+study.verbs_daily,change,менять
+study.verbs_daily,build,строить
+study.verbs_daily,break,ломать
+study.verbs_daily,fix,чинить
+study.verbs_daily,cut,резать
+study.verbs_daily,wash,мыть
+study.verbs_daily,cook meal,готовить еду
+study.verbs_daily,eat,есть
+study.verbs_daily,drink,пить
+study.verbs_daily,sleep,спать
+study.verbs_daily,wake up,просыпаться
+study.verbs_daily,wear,носить
+study.verbs_daily,open,открывать
+study.verbs_daily,close,закрывать
+study.verbs_daily,buy,покупать
+study.verbs_daily,pay for,оплачивать
+study.verbs_daily,meet,встречать
+study.verbs_daily,visit,посещать
+study.verbs_daily,invite,приглашать
+study.verbs_daily,thank,благодарить
+study.verbs_daily,love,любить
+study.verbs_daily,smile,улыбаться
+study.verbs_daily,cry,плакать
+study.verbs_daily,shout,кричать
+study.verbs_daily,whisper,шептать
+study.verbs_daily,teach,преподавать
+study.verbs_daily,count,считать
+study.verbs_daily,draw,рисовать
+study.verbs_daily,sweep,подметать
+study.verbs_daily,pray,молиться
+study.verbs_daily,rest,отдыхать
+study.verbs_daily,born,рожденный
+study.verbs_daily,grow up,взрослеть
+study.verbs_daily,die,умирать
+life.produce,grape,виноград
+life.produce,apple,яблоко
+life.produce,banana,банан
+life.produce,mango,манго
+life.produce,watermelon,арбуз
+life.produce,melon,дыня
+life.produce,pear,груша
+life.produce,peach,персик
+life.produce,plum,слива
+life.produce,fig,инжир
+life.produce,pomegranate,гранат
+life.produce,strawberry,клубника
+life.produce,guava,гуава
+life.produce,papaya,папайя
+life.produce,tomato,помидор
+life.produce,potato,картофель
+life.produce,eggplant,баклажан
+life.produce,cauliflower,цветная капуста
+life.produce,cabbage,капуста
+life.produce,peas,горох
+life.produce,beans,фасоль
+life.produce,okra,бамия
+life.produce,radish,редис
+life.produce,beetroot,свекла
+life.produce,pumpkin,тыква
+life.produce,lettuce,салат
+life.produce,coriander,кинза
+life.produce,parsley,петрушка
+life.produce,mint,мята
+life.produce,green chili,зеленый острый перец
+life.spices_grains,oil,растительное масло
+life.spices_grains,salt,соль
+life.spices_grains,black pepper,черный перец
+life.spices_grains,cumin,тмин
+life.spices_grains,turmeric,куркума
+life.spices_grains,cinnamon,корица
+life.spices_grains,cardamom,кардамон
+life.spices_grains,clove,гвоздика
+life.spices_grains,vinegar,уксус
+life.spices_grains,lentils,чечевица
+life.spices_grains,chickpeas,нут
+life.spices_grains,oats,овсяные хлопья
+life.spices_grains,semolina,манная крупа
+life.spices_grains,yeast,дрожжи
+life.spices_grains,baking powder,разрыхлитель
+life.spices_grains,sesame,кунжут
+life.spices_grains,saffron spice,шафран
+life.spices_grains,ginger root,имбирь
+life.spices_grains,garlic clove,зубчик чеснока
+life.spices_grains,cooking oil,масло для готовки
+life.clothing,shirt,рубашка
+life.clothing,trousers,брюки
+life.clothing,dress,платье
+life.clothing,skirt,юбка
+life.clothing,coat,пальто
+life.clothing,sweater,свитер
+life.clothing,belt,ремень
+life.clothing,socks,носки
+life.clothing,shoes,туфли
+life.clothing,sandals,сандалии
+life.clothing,boots,сапоги
+life.clothing,pocket,карман
+life.clothing,button,пуговица
+life.clothing,zipper,молния
+life.clothing,sleeve,рукав
+life.clothing,collar,воротник
+life.clothing,pajamas,пижама
+life.clothing,traditional dress,национальный костюм
+life.clothing,headscarf,платок
+life.clothing,turban,тюрбан
+life.clothing,cap,кепка
+life.clothing,raincoat,плащ
+life.clothing,gloves clothing,перчатки
+life.clothing,umbrella,зонт
+life.clothing,uniform clothing,форменная одежда
+home.furniture,sofa bed,диван-кровать
+home.furniture,bunk bed,двухъярусная кровать
+home.furniture,dressing table,туалетный столик
+home.furniture,wall shelf,настенная полка
+home.furniture,office chair,офисное кресло
+home.furniture,folding chair,складной стул
+home.furniture,chest,сундук
+home.furniture,screen divider,ширма
+home.house_rooms,dining room,обеденная комната
+home.house_rooms,children's room,детская комната
+home.house_rooms,prayer room,молельная комната
+home.house_rooms,terrace,терраса
+home.house_rooms,porch,крыльцо
+home.house_rooms,courtyard,внутренний двор
+home.house_rooms,pantry,кладовка
+home.house_rooms,stairs,ступени
+home.house_rooms,chimney,дымоход
+home.house_rooms,fence,забор
+home.tools_repair,paint,краска
+home.tools_repair,paint roller,валик
+home.tools_repair,wire,проволока
+home.tools_repair,pipe,труба
+home.tools_repair,tap,кран
+home.tools_repair,leak,протечка
+home.tools_repair,crack,трещина
+home.tools_repair,hole,отверстие
+home.tools_repair,tool,инструмент
+home.tools_repair,measure,измерять
+home.tools_repair,tighten,затягивать
+home.tools_repair,loosen,ослаблять
+home.tools_repair,paint wall,красить стену
+home.electronics,earphones,наушники
+home.electronics,microphone,микрофон
+home.electronics,webcam,веб-камера
+home.electronics,hard drive,жесткий диск
+home.electronics,wifi,вайфай
+home.electronics,bluetooth,блютуз
+home.electronics,touch screen,сенсорный экран
+home.electronics,fan,вентилятор
+home.electronics,air conditioner,кондиционер
+home.electronics,heater,обогреватель
+home.electronics,refrigerator,холодильник
+home.electronics,microwave,микроволновка
+home.electronics,vacuum cleaner,пылесос
+home.electronics,water heater,водонагреватель
+home.electronics,electric kettle,электрочайник
+home.electronics,remote battery,батарейка для пульта
+home.electronics,power cut,отключение электричества
+home.electronics,turn on,включать
+home.electronics,turn off,выключать
+home.electronics,charge,заряжать
+home.electronics,plug in,подключать к розетке
+life.drinks,cup of tea,чашка чая
+life.drinks,cup of water,стакан воды
+life.drinks,glass,стакан
+life.drinks,bottle,бутылка
+life.drinks,jug,кувшин
+life.drinks,straw,соломинка
+life.drinks,sugar in tea,сахар в чае
+life.drinks,black tea,черный чай
+life.drinks,spiced tea,пряный чай
+life.drinks,sweet drink,сладкий напиток
+life.drinks,sip,глоток
+life.drinks,quench thirst,утолять жажду
+life.drinks,pour water,наливать воду
+life.drinks,boiled water,кипяченая вода
+life.dairy_bakery,paneer,индийский сыр
+life.dairy_bakery,naan,наан
+life.dairy_bakery,roti,тонкая лепешка
+life.dairy_bakery,paratha,слоеная лепешка
+life.dairy_bakery,sandwich,сэндвич
+life.dairy_bakery,pizza,пицца
+life.dairy_bakery,cereal,хлопья для завтрака
+life.dairy_bakery,omelette,омлет
+life.dairy_bakery,boiled egg,вареное яйцо
+life.dairy_bakery,fried egg,жареное яйцо
+life.dairy_bakery,whipped cream,взбитые сливки
+life.dairy_bakery,loaf,буханка
+life.dairy_bakery,crumb,крошка
+life.dairy_bakery,crust,корка
+life.meat_fish,rice and chicken,рис с курицей
+life.meat_fish,fish curry,рыбное карри
+life.meat_fish,chicken breast,куриная грудка
+life.meat_fish,goat meat,козлятина
+life.meat_fish,sausage,колбаса
+life.meat_fish,fresh meat,свежее мясо
+life.meat_fish,fishing net,рыболовная сеть
+life.meat_fish,fishbone,рыбья кость
+life.meat_fish,egg,яйцо
+life.restaurant,waitress,официантка
+life.restaurant,buffet,шведский стол
+life.restaurant,fast food,фастфуд
+life.restaurant,café,кафе
+life.restaurant,canteen,столовая
+life.restaurant,sweet dish,сладкое блюдо
+life.restaurant,spicy food,острая еда
+life.restaurant,not spicy,неострый
+life.restaurant,water please,воды пожалуйста
+life.restaurant,the bill please,счет пожалуйста
+life.restaurant,enjoy your meal,приятного аппетита
+life.restaurant,I am vegetarian,я вегетарианец
+life.restaurant,salt shaker,солонка
+life.restaurant,tray,поднос
+life.personal_care,shaving,бритье
+life.personal_care,brushing teeth,чистка зубов
+life.personal_care,washing hair,мытье головы
+life.personal_care,trimming nails,стрижка ногтей
+life.personal_care,combing hair,расчесывание
+life.personal_care,ablution,омовение
+life.personal_care,bathroom mirror,зеркало в ванной
+life.personal_care,bath towel,банное полотенце
+life.personal_care,hair dryer,фен
+life.personal_care,cream,крем
+life.personal_care,henna,хна
+life.personal_care,kohl,сурьма
+life.personal_care,oil massage,массаж с маслом
+life.medical,sick,больной
+life.medical,sore throat,боль в горле
+life.medical,runny nose,насморк
+life.medical,sneeze,чихать
+life.medical,dizzy,головокружение
+life.medical,vomit,рвота
+life.medical,diarrhea,понос
+life.medical,rash,сыпь
+life.medical,swelling,отек
+life.medical,X-ray,рентген
+life.medical,vaccination,прививка
+life.medical,eye drops,глазные капли
+life.medical,cough syrup,сироп от кашля
+life.medical,painkiller,обезболивающее
+life.medical,ointment,мазь
+life.medical,wheelchair,инвалидная коляска
+life.medical,crutches,костыли
+life.medical,health,здоровье
+life.medical,rest,отдых
+life.shopping,bargain,торг
+life.shopping,sale,распродажа
+life.shopping,brand,бренд
+life.shopping,label,этикетка
+life.shopping,fresh,свежий
+life.shopping,packet,упаковка
+life.shopping,weigh,взвешивать
+life.shopping,scale shop,весы
+life.shopping,try on,примерять
+life.shopping,fitting room,примерочная
+life.shopping,return,возврат
+life.shopping,refund,возврат денег
+life.shopping,online shopping,онлайн-покупки
+life.shopping,delivery,доставка
+life.shopping,order online,заказывать онлайн
+life.shopping,shopping mall,торговый центр
+life.shopping,grocery store,продуктовый магазин
+life.hobbies,reading books,чтение книг
+life.hobbies,painting pictures,рисование картин
+life.hobbies,taking photos,фотографирование
+life.hobbies,growing plants,выращивание растений
+life.hobbies,bird watching,наблюдение за птицами
+life.hobbies,walking in the park,прогулка в парке
+life.hobbies,board game,настольная игра
+life.hobbies,carrom,
+life.hobbies,ludo,лудо
+life.hobbies,jigsaw,пазл
+life.hobbies,embroidery,вышивание
+life.hobbies,pottery,гончарное дело
+life.hobbies,woodwork,столярное дело
+life.hobbies,storytelling,рассказывание историй
+life.hobbies,learning languages,изучение языков
+life.hobbies,memorizing,заучивание
+life.hobbies,exploring,исследование

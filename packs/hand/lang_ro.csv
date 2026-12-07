@@ -1,0 +1,1812 @@
+branch,en,ro
+home.furniture,chair,scaun
+home.furniture,table,masă
+home.furniture,sofa,canapea
+home.furniture,bed,pat
+home.furniture,wardrobe,dulap de haine
+home.furniture,bookshelf,bibliotecă
+home.furniture,desk,birou
+home.furniture,drawer,sertar
+home.furniture,stool,taburet
+home.furniture,armchair,fotoliu
+home.furniture,cabinet,vitrină
+home.furniture,shelf,raft
+home.furniture,dining table,masă de sufragerie
+home.furniture,coffee table,măsuță de cafea
+home.furniture,mirror,oglindă
+home.furniture,carpet,covor
+home.furniture,curtain,perdea
+home.furniture,cushion,pernă decorativă
+home.furniture,bench,bancă
+home.furniture,cupboard,bufet
+home.furniture,crib,pătuț
+home.furniture,hanger,umeraș
+home.furniture,shoe rack,suport pentru pantofi
+home.furniture,nightstand,noptieră
+home.house_rooms,living room,living
+home.house_rooms,bedroom,dormitor
+home.house_rooms,kitchen,bucătărie
+home.house_rooms,bathroom,baie
+home.house_rooms,toilet,toaletă
+home.house_rooms,hall,hol
+home.house_rooms,balcony,balcon
+home.house_rooms,garage,garaj
+home.house_rooms,attic,mansardă
+home.house_rooms,basement,subsol
+home.house_rooms,roof,acoperiș
+home.house_rooms,corridor,coridor
+home.house_rooms,staircase,scară
+home.house_rooms,yard,curte
+home.house_rooms,garden,grădină
+home.house_rooms,guest room,cameră de oaspeți
+home.house_rooms,study room,cameră de studiu
+home.house_rooms,storeroom,debara
+home.house_rooms,laundry room,spălătorie
+home.house_rooms,entrance,intrare
+home.house_rooms,ceiling,tavan
+home.house_rooms,floor,podea
+home.house_rooms,wall,perete
+home.house_rooms,window sill,pervaz
+home.tools_repair,hammer,ciocan
+home.tools_repair,screwdriver,șurubelniță
+home.tools_repair,wrench,cheie fixă
+home.tools_repair,pliers,clește
+home.tools_repair,saw,fierăstrău
+home.tools_repair,drill,bormașină
+home.tools_repair,nail,cui
+home.tools_repair,screw,șurub
+home.tools_repair,bolt,
+home.tools_repair,nut,piuliță
+home.tools_repair,ladder,scară de mână
+home.tools_repair,toolbox,cutie de scule
+home.tools_repair,tape measure,ruletă
+home.tools_repair,glue,adeziv
+home.tools_repair,paintbrush,pensulă
+home.tools_repair,sandpaper,hârtie abrazivă
+home.tools_repair,spirit level,nivelă
+home.tools_repair,flashlight,lanternă
+home.tools_repair,extension cord,prelungitor
+home.tools_repair,spanner,cheie franceză
+home.tools_repair,chisel,daltă
+home.tools_repair,shovel,lopată
+home.tools_repair,rope,frânghie
+home.tools_repair,repair,reparație
+home.electronics,television,televizor
+home.electronics,remote control,telecomandă
+home.electronics,computer,computer
+home.electronics,laptop,laptop
+home.electronics,tablet,tabletă
+home.electronics,mobile phone,telefon mobil
+home.electronics,charger,încărcător
+home.electronics,battery,baterie
+home.electronics,headset,căști cu microfon
+home.electronics,keyboard,tastatură
+home.electronics,computer mouse,mouse
+home.electronics,monitor,monitor
+home.electronics,printer,imprimantă
+home.electronics,camera,aparat foto
+home.electronics,router,ruter
+home.electronics,cable,cablu
+home.electronics,plug,ștecher
+home.electronics,socket,priză
+home.electronics,switch,întrerupător
+home.electronics,power bank,baterie externă
+home.electronics,speaker,difuzor
+home.electronics,display,ecran
+home.electronics,flash drive,stick de memorie
+home.electronics,smart watch,ceas inteligent
+home.bedding_laundry,pillow,pernă
+home.bedding_laundry,blanket,pătură
+home.bedding_laundry,bed sheet,cearșaf
+home.bedding_laundry,mattress,saltea
+home.bedding_laundry,quilt,plapumă
+home.bedding_laundry,pillowcase,față de pernă
+home.bedding_laundry,duvet,husă de plapumă
+home.bedding_laundry,detergent,detergent
+home.bedding_laundry,washing machine,mașină de spălat
+home.bedding_laundry,clothesline,sfoară de rufe
+home.bedding_laundry,clothes peg,clamă de rufe
+home.bedding_laundry,iron,fier de călcat
+home.bedding_laundry,ironing board,masă de călcat
+home.bedding_laundry,laundry basket,coș de rufe
+home.bedding_laundry,fabric softener,balsam de rufe
+home.bedding_laundry,stain,pată
+home.bedding_laundry,dryer,uscător
+home.bedding_laundry,folded clothes,haine împăturite
+home.bedding_laundry,bed cover,cuvertură
+home.bedding_laundry,prayer mat,covor de rugăciune
+home.cooking_tools,pot,oală
+home.cooking_tools,pan,cratiță
+home.cooking_tools,frying pan,tigaie
+home.cooking_tools,kettle,fierbător
+home.cooking_tools,ladle,polonic
+home.cooking_tools,spatula,spatulă
+home.cooking_tools,whisk,tel de bătut
+home.cooking_tools,grater,răzătoare
+home.cooking_tools,colander,strecurătoare
+home.cooking_tools,cutting board,tocător
+home.cooking_tools,rolling pin,făcăleț
+home.cooking_tools,measuring cup,cană gradată
+home.cooking_tools,pressure cooker,oală sub presiune
+home.cooking_tools,teapot,ceainic
+home.cooking_tools,tongs,clește de bucătărie
+home.cooking_tools,peeler,curățător de legume
+home.cooking_tools,baking tray,tavă de copt
+home.cooking_tools,lid,capac
+home.cooking_tools,mortar and pestle,mojar
+home.cooking_tools,oven mitt,mănușă de bucătărie
+home.cooking_tools,blender,blender
+home.cooking_tools,strainer,sită
+home.cooking_tools,apron,șorț
+home.doors_windows,door,ușă
+home.doors_windows,window,fereastră
+home.doors_windows,handle,mâner
+home.doors_windows,lock,încuietoare
+home.doors_windows,key,cheie
+home.doors_windows,doorbell,sonerie
+home.doors_windows,hinge,balama
+home.doors_windows,gate,poartă
+home.doors_windows,glass,geam
+home.doors_windows,curtain rod,galerie de perdele
+home.doors_windows,shutter,obloane
+home.doors_windows,doorway,prag
+home.doors_windows,frame,toc
+home.doors_windows,screen door,ușă cu plasă
+home.doors_windows,blinds,jaluzele
+home.doors_windows,peephole,vizor
+home.doors_windows,latch,zăvor
+home.doors_windows,knock,ciocănit
+home.decor_light,lamp,lampă
+home.decor_light,light bulb,bec
+home.decor_light,chandelier,candelabru
+home.decor_light,candle,lumânare
+home.decor_light,vase,vază
+home.decor_light,picture frame,ramă foto
+home.decor_light,painting,tablou
+home.decor_light,wallpaper,tapet
+home.decor_light,clock,ceas de perete
+home.decor_light,rug,covoraș
+home.decor_light,flower pot,ghiveci
+home.decor_light,night light,veioză
+home.decor_light,lantern,felinar
+home.decor_light,shade,abajur
+home.decor_light,ornament,ornament
+home.decor_light,sunlight,lumina soarelui
+home.decor_light,shadow,umbră
+home.decor_light,bright,strălucitor
+home.decor_light,dim,estompat
+life.drinks,water,apă
+life.drinks,juice,suc
+life.drinks,tea,ceai
+life.drinks,coffee,cafea
+life.drinks,milk,lapte
+life.drinks,lemonade,limonadă
+life.drinks,orange juice,suc de portocale
+life.drinks,apple juice,suc de mere
+life.drinks,mineral water,apă minerală
+life.drinks,sparkling water,apă carbogazoasă
+life.drinks,soda,suc acidulat
+life.drinks,smoothie,smoothie
+life.drinks,milkshake,milkshake
+life.drinks,green tea,ceai verde
+life.drinks,mint tea,ceai de mentă
+life.drinks,hot chocolate,ciocolată caldă
+life.drinks,buttermilk,zară
+life.drinks,yogurt drink,băutură din iaurt
+life.drinks,coconut water,apă de cocos
+life.drinks,pomegranate juice,suc de rodie
+life.drinks,carrot juice,suc de morcovi
+life.drinks,ice,gheață
+life.drinks,cold drink,băutură rece
+life.drinks,hot drink,băutură caldă
+life.drinks,thirsty,însetat
+life.dairy_bakery,bread,pâine
+life.dairy_bakery,butter,unt
+life.dairy_bakery,cheese,brânză
+life.dairy_bakery,yogurt,iaurt
+life.dairy_bakery,cream,smântână
+life.dairy_bakery,cake,tort
+life.dairy_bakery,biscuit,biscuit
+life.dairy_bakery,toast,pâine prăjită
+life.dairy_bakery,bun,chiflă
+life.dairy_bakery,croissant,corn
+life.dairy_bakery,flour,făină
+life.dairy_bakery,dough,aluat
+life.dairy_bakery,bakery,brutărie
+life.dairy_bakery,pie,plăcintă
+life.dairy_bakery,muffin,brioșă
+life.dairy_bakery,baguette,baghetă
+life.dairy_bakery,flatbread,lipie
+life.dairy_bakery,fresh cheese,brânză proaspătă
+life.dairy_bakery,ghee,unt topit
+life.dairy_bakery,cream cheese,cremă de brânză
+life.dairy_bakery,sliced bread,pâine feliată
+life.dairy_bakery,whole wheat bread,pâine integrală
+life.dairy_bakery,egg,ou
+life.dairy_bakery,baked,copt
+life.meat_fish,chicken,pui
+life.meat_fish,beef,carne de vită
+life.meat_fish,lamb,carne de miel
+life.meat_fish,mutton,carne de oaie
+life.meat_fish,fish,pește
+life.meat_fish,shrimp,creveți
+life.meat_fish,tuna,ton
+life.meat_fish,salmon,somon
+life.meat_fish,minced meat,carne tocată
+life.meat_fish,meatball,chiftea
+life.meat_fish,kebab,kebab
+life.meat_fish,grilled chicken,pui la grătar
+life.meat_fish,roast,friptură
+life.meat_fish,steak,biftec
+life.meat_fish,liver,ficat
+life.meat_fish,turkey,curcan
+life.meat_fish,sardine,sardină
+life.meat_fish,crab,crab
+life.meat_fish,fish fillet,file de pește
+life.meat_fish,bone broth,supă de oase
+life.meat_fish,halal meat,carne halal
+life.meat_fish,fresh fish,pește proaspăt
+life.meat_fish,frozen meat,carne congelată
+life.meat_fish,butcher,măcelar
+life.sweets_snacks,chocolate,ciocolată
+life.sweets_snacks,candy,bomboană
+life.sweets_snacks,ice cream,înghețată
+life.sweets_snacks,cookie,fursec
+life.sweets_snacks,chips,chipsuri
+life.sweets_snacks,popcorn,floricele de porumb
+life.sweets_snacks,nuts,nuci
+life.sweets_snacks,almond,migdală
+life.sweets_snacks,peanut,arahide
+life.sweets_snacks,cashew,caju
+life.sweets_snacks,raisin,stafidă
+life.sweets_snacks,dates,curmale
+life.sweets_snacks,honey,miere
+life.sweets_snacks,jam,gem
+life.sweets_snacks,pudding,budincă
+life.sweets_snacks,sweet,dulce
+life.sweets_snacks,baklava,baclava
+life.sweets_snacks,donut,gogoașă
+life.sweets_snacks,dried fruit,fructe uscate
+life.sweets_snacks,granola,granola
+life.sweets_snacks,pancake,clătită
+life.sweets_snacks,snack,gustare
+life.sweets_snacks,sugar,zahăr
+life.sweets_snacks,sweetness,gust dulce
+life.sweets_snacks,dessert,desert
+life.cooking_methods,boil,fierb
+life.cooking_methods,fry,prăjesc
+life.cooking_methods,bake,coc
+life.cooking_methods,grill,fac la grătar
+life.cooking_methods,steam,gătesc la abur
+life.cooking_methods,roast,rumenesc
+life.cooking_methods,stir,amestec
+life.cooking_methods,chop,tai mărunt
+life.cooking_methods,slice,tai felii
+life.cooking_methods,peel,curăț de coajă
+life.cooking_methods,mix,combin
+life.cooking_methods,knead,frământ
+life.cooking_methods,pour,torn
+life.cooking_methods,season,condimentez
+life.cooking_methods,wash vegetables,spăl legumele
+life.cooking_methods,cook,gătesc
+life.cooking_methods,heat,încălzesc
+life.cooking_methods,cool down,răcesc
+life.cooking_methods,taste,gust
+life.cooking_methods,serve,servesc
+life.cooking_methods,stew,fac tocăniță
+life.cooking_methods,sprinkle,presar
+life.cooking_methods,cut into cubes,tai cuburi
+life.cooking_methods,cooked,gătit
+life.restaurant,restaurant,restaurant
+life.restaurant,menu,meniu
+life.restaurant,waiter,chelner
+life.restaurant,bill,notă de plată
+life.restaurant,table for two,masă pentru doi
+life.restaurant,order,comandă
+life.restaurant,breakfast,mic dejun
+life.restaurant,lunch,prânz
+life.restaurant,dinner,cină
+life.restaurant,starter,aperitiv
+life.restaurant,main course,fel principal
+life.restaurant,tip,bacșiș
+life.restaurant,napkin,șervețel
+life.restaurant,plate,farfurie
+life.restaurant,fork,furculiță
+life.restaurant,spoon,lingură
+life.restaurant,knife,cuțit
+life.restaurant,cup,ceașcă
+life.restaurant,bowl,bol
+life.restaurant,reservation,rezervare
+life.restaurant,delicious,delicios
+life.restaurant,hungry,flămând
+life.restaurant,full,sătul
+life.restaurant,takeaway,la pachet
+life.restaurant,chef,bucătar-șef
+life.personal_care,soap,săpun
+life.personal_care,shampoo,șampon
+life.personal_care,toothbrush,periuță de dinți
+life.personal_care,toothpaste,pastă de dinți
+life.personal_care,towel,prosop
+life.personal_care,comb,pieptene
+life.personal_care,razor,aparat de ras
+life.personal_care,perfume,parfum
+life.personal_care,lotion,loțiune
+life.personal_care,sunscreen,cremă de soare
+life.personal_care,nail clipper,tăietor de unghii
+life.personal_care,tissue,șervețel de hârtie
+life.personal_care,deodorant,deodorant
+life.personal_care,hair oil,ulei de păr
+life.personal_care,cotton,vată
+life.personal_care,mouthwash,apă de gură
+life.personal_care,miswak,
+life.personal_care,face wash,gel de curățare
+life.personal_care,hand wash,săpun lichid
+life.personal_care,bath,îmbăiere
+life.personal_care,haircut,tuns
+life.personal_care,beard,barbă
+life.personal_care,clean hands,mâini curate
+life.personal_care,hygiene,igienă
+life.personal_care,mirror,oglinjoară
+life.medical,medicine,medicament
+life.medical,tablet,pastilă
+life.medical,syrup,sirop
+life.medical,injection,injecție
+life.medical,bandage,bandaj
+life.medical,thermometer,termometru
+life.medical,fever,febră
+life.medical,cough,tuse
+life.medical,cold,răceală
+life.medical,headache,durere de cap
+life.medical,stomachache,durere de stomac
+life.medical,toothache,durere de dinți
+life.medical,pain,durere
+life.medical,wound,rană
+life.medical,first aid,prim ajutor
+life.medical,ambulance,ambulanță
+life.medical,pharmacy,farmacie
+life.medical,nurse,asistentă
+life.medical,dentist,dentist
+life.medical,patient,pacient
+life.medical,prescription,rețetă
+life.medical,surgery,operație
+life.medical,recovery,recuperare
+life.medical,healthy,sănătos
+life.personality,kind,bun
+life.personality,honest,sincer
+life.personality,brave,curajos
+life.personality,patient,răbdător
+life.personality,polite,politicos
+life.personality,generous,generos
+life.personality,funny,amuzant
+life.personality,smart,isteț
+life.personality,shy,timid
+life.personality,lazy,leneș
+life.personality,hardworking,harnic
+life.personality,calm,calm
+life.personality,curious,curios
+life.personality,careful,atent
+life.personality,creative,creativ
+life.personality,modest,modest
+life.personality,trustworthy,de încredere
+life.personality,friendly,prietenos
+life.personality,determined,hotărât
+life.personality,grateful,recunoscător
+life.personality,stubborn,încăpățânat
+life.personality,responsible,responsabil
+life.personality,selfish,egoist
+life.personality,cheerful,vesel
+life.relationships,friend,prieten
+life.relationships,neighbor,vecin
+life.relationships,colleague,coleg
+life.relationships,classmate,coleg de clasă
+life.relationships,teacher,profesor
+life.relationships,guest,oaspete
+life.relationships,host,gazdă
+life.relationships,relative,rudă
+life.relationships,cousin,văr
+life.relationships,uncle,unchi
+life.relationships,aunt,mătușă
+life.relationships,grandfather,bunic
+life.relationships,grandmother,bunică
+life.relationships,nephew,nepot
+life.relationships,niece,nepoată
+life.relationships,twin,geamăn
+life.relationships,husband,soț
+life.relationships,wife,soție
+life.relationships,in-laws,rude prin alianță
+life.relationships,stranger,străin
+life.relationships,community,comunitate
+life.relationships,trust,încredere
+life.relationships,help,ajutor
+life.relationships,visit,vizită
+life.relationships,promise,promisiune
+life.shopping,shop,magazin
+life.shopping,market,piață
+life.shopping,supermarket,supermarket
+life.shopping,price,preț
+life.shopping,discount,reducere
+life.shopping,cash,numerar
+life.shopping,credit card,card de credit
+life.shopping,receipt,bon fiscal
+life.shopping,basket,coș
+life.shopping,shopping cart,cărucior de cumpărături
+life.shopping,cashier,casier
+life.shopping,customer,client
+life.shopping,seller,vânzător
+life.shopping,buy,cumpăr
+life.shopping,sell,vând
+life.shopping,pay,plătesc
+life.shopping,change,rest
+life.shopping,expensive,scump
+life.shopping,cheap,ieftin
+life.shopping,size,mărime
+life.shopping,fit,se potrivește
+life.shopping,bag,geantă
+life.shopping,shopping list,listă de cumpărături
+life.shopping,open,deschis
+life.shopping,closed,închis
+life.hobbies,reading,citit
+life.hobbies,drawing,desen
+life.hobbies,painting,pictură
+life.hobbies,photography,fotografie
+life.hobbies,gardening,grădinărit
+life.hobbies,cooking,gătit
+life.hobbies,fishing,pescuit
+life.hobbies,hiking,drumeții
+life.hobbies,cycling,ciclism
+life.hobbies,swimming,înot
+life.hobbies,chess,șah
+life.hobbies,puzzle,rebus
+life.hobbies,collecting,colecționare
+life.hobbies,knitting,tricotat
+life.hobbies,sewing,cusut
+life.hobbies,writing,scris
+life.hobbies,calligraphy,caligrafie
+life.hobbies,travel,călătorie
+life.hobbies,camping,camping
+life.hobbies,football,fotbal
+life.hobbies,cricket,crichet
+life.hobbies,badminton,badminton
+life.hobbies,volunteering,voluntariat
+life.hobbies,learning,învățare
+life.kids_play,toy,jucărie
+life.kids_play,ball,minge
+life.kids_play,doll,păpușă
+life.kids_play,puzzle piece,piesă de puzzle
+life.kids_play,building blocks,cuburi de construcție
+life.kids_play,slide,tobogan
+life.kids_play,swing,leagăn
+life.kids_play,playground,loc de joacă
+life.kids_play,kite,zmeu
+life.kids_play,balloon,balon
+life.kids_play,crayon,creioane colorate
+life.kids_play,coloring book,carte de colorat
+life.kids_play,story,poveste
+life.kids_play,hide and seek,de-a v-ați ascunselea
+life.kids_play,jump rope,coardă de sărit
+life.kids_play,marbles,biluțe de sticlă
+life.kids_play,toy car,mașinuță
+life.kids_play,sandbox,groapă cu nisip
+life.kids_play,bicycle,bicicletă
+life.kids_play,play,mă joc
+life.kids_play,laugh,râd
+life.kids_play,race,întrecere
+life.kids_play,game,joc
+life.kids_play,team,echipă
+life.appearance,tall,înalt
+life.appearance,short,scund
+life.appearance,thin,slab
+life.appearance,strong,puternic
+life.appearance,young,tânăr
+life.appearance,old,bătrân
+life.appearance,beautiful,frumos
+life.appearance,handsome,chipeș
+life.appearance,neat,îngrijit
+life.appearance,black hair,păr negru
+life.appearance,long hair,păr lung
+life.appearance,curly hair,păr creț
+life.appearance,brown eyes,ochi căprui
+life.appearance,smile,zâmbet
+life.appearance,glasses,ochelari
+life.appearance,hat,pălărie
+life.appearance,scarf,eșarfă
+life.appearance,clean clothes,haine curate
+life.appearance,pale,palid
+life.appearance,tanned,bronzat
+life.appearance,wrinkle,zbârcitură
+life.appearance,face,față
+life.appearance,height,înălțime
+life.appearance,weight,greutate
+life.senses,sight,vedere
+life.senses,hearing,auz
+life.senses,smell,miros
+life.senses,taste,gust
+life.senses,touch,pipăit
+life.senses,see,văd
+life.senses,hear,aud
+life.senses,feel,simt
+life.senses,loud noise,zgomot puternic
+life.senses,silence,liniște
+life.senses,sweet taste,gust dulce
+life.senses,bitter,amar
+life.senses,salty,sărat
+life.senses,sour taste,gust acru
+life.senses,soft,moale
+life.senses,rough,aspru
+life.senses,smooth,neted
+life.senses,hot,fierbinte
+life.senses,cold,rece
+life.senses,fragrant,parfumat
+life.senses,bright light,lumină puternică
+life.senses,sound,sunet
+life.senses,color,culoare
+life.senses,blurry,neclar
+study.subjects,mathematics,matematică
+study.subjects,science,științe
+study.subjects,physics,fizică
+study.subjects,chemistry,chimie
+study.subjects,biology,biologie
+study.subjects,history,istorie
+study.subjects,geography,geografie
+study.subjects,language,limbă
+study.subjects,literature,literatură
+study.subjects,grammar,gramatică
+study.subjects,art,artă
+study.subjects,physical education,educație fizică
+study.subjects,computer science,informatică
+study.subjects,economics,economie
+study.subjects,philosophy,filosofie
+study.subjects,psychology,psihologie
+study.subjects,medicine,medicină
+study.subjects,engineering,inginerie
+study.subjects,law,drept
+study.subjects,astronomy,astronomie
+study.subjects,handwriting,scris de mână
+study.subjects,reading,citire
+study.subjects,spelling,ortografie
+study.subjects,subject,materie
+study.math,number,număr
+study.math,addition,adunare
+study.math,subtraction,scădere
+study.math,multiplication,înmulțire
+study.math,division,împărțire
+study.math,fraction,fracție
+study.math,decimal,zecimală
+study.math,percentage,procent
+study.math,equation,ecuație
+study.math,angle,unghi
+study.math,triangle,triunghi
+study.math,square,pătrat
+study.math,circle,cerc
+study.math,rectangle,dreptunghi
+study.math,line,linie
+study.math,area,arie
+study.math,perimeter,perimetru
+study.math,volume,volum
+study.math,average,medie
+study.math,zero,zero
+study.math,even number,număr par
+study.math,odd number,număr impar
+study.math,total,total
+study.math,calculate,calculez
+study.science_lab,experiment,experiment
+study.science_lab,microscope,microscop
+study.science_lab,test tube,eprubetă
+study.science_lab,beaker,pahar gradat
+study.science_lab,magnet,magnet
+study.science_lab,atom,atom
+study.science_lab,molecule,moleculă
+study.science_lab,energy,energie
+study.science_lab,force,forță
+study.science_lab,gravity,gravitație
+study.science_lab,electricity,electricitate
+study.science_lab,circuit,circuit electric
+study.science_lab,temperature,temperatură
+study.science_lab,measurement,măsurare
+study.science_lab,scale,scară
+study.science_lab,result,rezultat
+study.science_lab,hypothesis,ipoteză
+study.science_lab,observation,observație
+study.science_lab,liquid,lichid
+study.science_lab,solid,solid
+study.science_lab,gas,gaz
+study.science_lab,oxygen,oxigen
+study.science_lab,cell,celulă
+study.science_lab,laboratory,laborator
+study.computing,program,program
+study.computing,software,software
+study.computing,hardware,hardware
+study.computing,file,fișier
+study.computing,folder,dosar
+study.computing,password,parolă
+study.computing,internet,internet
+study.computing,website,site web
+study.computing,email,e-mail
+study.computing,download,descărcare
+study.computing,upload,încărcare
+study.computing,search,căutare
+study.computing,click,clic
+study.computing,data,date
+study.computing,code,cod
+study.computing,application,aplicație
+study.computing,network,rețea
+study.computing,virus,virus
+study.computing,backup,copie de rezervă
+study.computing,update,actualizare
+study.computing,account,cont
+study.computing,link,link
+study.computing,save,salvez
+study.computing,delete,șterg
+study.phone_comm,phone call,apel telefonic
+study.phone_comm,message,mesaj
+study.phone_comm,text message,mesaj text
+study.phone_comm,contact,contact
+study.phone_comm,phone number,număr de telefon
+study.phone_comm,signal,semnal
+study.phone_comm,voicemail,mesagerie vocală
+study.phone_comm,video call,apel video
+study.phone_comm,ring,sun
+study.phone_comm,answer the phone,răspund la telefon
+study.phone_comm,hang up,închid telefonul
+study.phone_comm,busy line,ocupat
+study.phone_comm,wrong number,număr greșit
+study.phone_comm,speak slowly,vorbiți rar
+study.phone_comm,repeat please,repetați vă rog
+study.phone_comm,call back,sun înapoi
+study.phone_comm,leave a message,las un mesaj
+study.phone_comm,send,trimit
+study.phone_comm,receive,primesc
+study.phone_comm,attachment,atașament
+study.phone_comm,reply,răspund
+study.phone_comm,forward,redirecționez
+study.phone_comm,notification,notificare
+study.phone_comm,online,online
+study.adverbs,always,întotdeauna
+study.adverbs,never,niciodată
+study.adverbs,sometimes,uneori
+study.adverbs,often,des
+study.adverbs,usually,de obicei
+study.adverbs,rarely,rar
+study.adverbs,now,acum
+study.adverbs,soon,curând
+study.adverbs,already,deja
+study.adverbs,yet,încă
+study.adverbs,again,din nou
+study.adverbs,together,împreună
+study.adverbs,quickly,repede
+study.adverbs,slowly,încet
+study.adverbs,carefully,cu atenție
+study.adverbs,well,bine
+study.adverbs,very,foarte
+study.adverbs,too,prea
+study.adverbs,almost,aproape
+study.adverbs,only,doar
+study.adverbs,here,aici
+study.adverbs,there,acolo
+study.adverbs,everywhere,peste tot
+study.adverbs,today,astăzi
+study.adverbs,tomorrow,mâine
+study.adverbs,yesterday,ieri
+study.prepositions,in,în
+study.prepositions,on,pe
+study.prepositions,under,sub
+study.prepositions,above,deasupra
+study.prepositions,between,între
+study.prepositions,behind,în spatele
+study.prepositions,in front of,în fața
+study.prepositions,next to,alături de
+study.prepositions,near,aproape de
+study.prepositions,inside,înăuntru
+study.prepositions,outside,afară
+study.prepositions,with,cu
+study.prepositions,without,fără
+study.prepositions,from,de la
+study.prepositions,to,la
+study.prepositions,for,pentru
+study.prepositions,about,despre
+study.prepositions,before,înainte
+study.prepositions,after,după
+study.prepositions,during,în timpul
+study.prepositions,until,până
+study.prepositions,across,dincolo
+study.prepositions,through,prin
+study.prepositions,towards,spre
+study.prepositions,around,în jurul
+study.verbs_motion,go,merg
+study.verbs_motion,come,vin
+study.verbs_motion,walk,umblu
+study.verbs_motion,run,alerg
+study.verbs_motion,jump,sar
+study.verbs_motion,climb,urc
+study.verbs_motion,enter,intru
+study.verbs_motion,leave,ies
+study.verbs_motion,arrive,sosesc
+study.verbs_motion,return,mă întorc
+study.verbs_motion,turn,cotesc
+study.verbs_motion,stop,mă opresc
+study.verbs_motion,follow,urmez
+study.verbs_motion,go across,traversez
+study.verbs_motion,fall,cad
+study.verbs_motion,rise,mă ridic
+study.verbs_motion,move,mă mișc
+study.verbs_motion,travel,călătoresc
+study.verbs_motion,fly,zbor
+study.verbs_motion,swim,înot
+study.verbs_motion,ride,călăresc
+study.verbs_motion,drive,conduc
+study.verbs_motion,carry,duc
+study.verbs_motion,push,împing
+study.verbs_motion,pull,trag
+study.verbs_mind,think,gândesc
+study.verbs_mind,know,știu
+study.verbs_mind,understand,înțeleg
+study.verbs_mind,remember,țin minte
+study.verbs_mind,forget,uit
+study.verbs_mind,believe,cred
+study.verbs_mind,decide,decid
+study.verbs_mind,imagine,îmi imaginez
+study.verbs_mind,learn,învăț
+study.verbs_mind,wonder,mă întreb
+study.verbs_mind,guess,presupun
+study.verbs_mind,doubt,mă îndoiesc
+study.verbs_mind,hope,sper
+study.verbs_mind,want,vreau
+study.verbs_mind,need,am nevoie
+study.verbs_mind,like,îmi place
+study.verbs_mind,prefer,prefer
+study.verbs_mind,choose,aleg
+study.verbs_mind,agree,sunt de acord
+study.verbs_mind,disagree,nu sunt de acord
+study.verbs_mind,focus,mă concentrez
+study.verbs_mind,notice,observ
+study.verbs_mind,realize,îmi dau seama
+study.verbs_mind,consider,consider
+study.business,company,companie
+study.business,manager,manager
+study.business,employee,angajat
+study.business,salary,salariu
+study.business,contract,contract
+study.business,customer service,serviciu clienți
+study.business,profit,profit
+study.business,price list,listă de prețuri
+study.business,invoice,factură
+study.business,meeting room,sală de ședințe
+study.business,project,proiect
+study.business,deadline,termen limită
+study.business,budget,buget
+study.business,client,client
+study.business,partner,partener
+study.business,market,piață de desfacere
+study.business,product,produs
+study.business,service,serviciu
+study.business,report,raport
+study.business,goal,obiectiv
+study.business,team leader,șef de echipă
+study.business,interview,interviu de angajare
+study.business,resume,curriculum vitae
+study.business,trade,meserie
+study.documents,document,document
+study.documents,form,formular
+study.documents,signature,semnătură
+study.documents,passport,pașaport
+study.documents,identity card,carte de identitate
+study.documents,certificate,certificat
+study.documents,letter,scrisoare
+study.documents,envelope,plic
+study.documents,stamp,timbru
+study.documents,copy,copie
+study.documents,original,original
+study.documents,application form,cerere
+study.documents,address,adresă
+study.documents,year of birth,an de naștere
+study.documents,name,nume
+study.documents,page,pagină
+study.documents,folder,dosar
+study.documents,paper,hârtie
+study.documents,pen,pix
+study.documents,print,tipăresc
+study.documents,scan,scanez
+study.documents,fill in,completez
+study.documents,sign,semnez
+study.documents,file,fișier
+study.media_news,news,știri
+study.media_news,newspaper,ziar
+study.media_news,magazine,revistă
+study.media_news,radio,radio
+study.media_news,television channel,canal de televiziune
+study.media_news,headline,titlu
+study.media_news,article,articol
+study.media_news,report,reportaj
+study.media_news,journalist,jurnalist
+study.media_news,interview,interviu
+study.media_news,documentary,documentar
+study.media_news,weather forecast,prognoza meteo
+study.media_news,advertisement,reclamă
+study.media_news,source,sursă
+study.media_news,fact,fapt
+study.media_news,opinion,opinie
+study.media_news,channel,canal de știri
+study.media_news,podcast,podcast
+study.media_news,video,videoclip
+study.media_news,photo,fotografie
+study.media_news,subscribe,mă abonez
+study.media_news,publish,public
+study.media_news,read the news,citesc știrile
+study.media_news,watch,mă uit
+study.media_news,broadcast,transmisiune
+study.language_learning,word,cuvânt
+study.language_learning,sentence,propoziție
+study.language_learning,letter,literă
+study.language_learning,alphabet,alfabet
+study.language_learning,pronunciation,pronunție
+study.language_learning,meaning,sens
+study.language_learning,translation,traducere
+study.language_learning,dictionary,dicționar
+study.language_learning,vocabulary,vocabular
+study.language_learning,conversation,conversație
+study.language_learning,question,întrebare
+study.language_learning,answer,răspuns
+study.language_learning,example,exemplu
+study.language_learning,mistake,greșeală
+study.language_learning,correct,corectez
+study.language_learning,practice,exercițiu
+study.language_learning,lesson,lecție
+study.language_learning,accent,accent
+study.language_learning,native speaker,vorbitor nativ
+study.language_learning,fluent,fluent
+study.language_learning,beginner,începător
+study.language_learning,advanced,avansat
+study.language_learning,memorize,memorez
+study.language_learning,review,recapitulare
+study.exams_study,exam,examen
+study.exams_study,test,test
+study.exams_study,grade,notă
+study.exams_study,pass,promovez
+study.exams_study,fail,nu promovez
+study.exams_study,homework,temă
+study.exams_study,notebook,caiet
+study.exams_study,textbook,manual
+study.exams_study,timetable,orar
+study.exams_study,schedule,program
+study.exams_study,revision,revizuire
+study.exams_study,score,punctaj
+study.exams_study,diploma,diplomă
+study.exams_study,degree,licență
+study.exams_study,scholarship,bursă
+study.exams_study,semester,semestru
+study.exams_study,lecture,curs
+study.exams_study,library,bibliotecă
+study.exams_study,student,student
+study.exams_study,university,universitate
+study.exams_study,school,școală
+study.exams_study,research,cercetare
+study.exams_study,knowledge,cunoștințe
+study.exams_study,concentrate,îmi concentrez atenția
+study.quantities,a lot,mult
+study.quantities,a little,puțin
+study.quantities,many,mulți
+study.quantities,few,puțini
+study.quantities,some,câțiva
+study.quantities,all,toți
+study.quantities,none,niciunul
+study.quantities,half,jumătate
+study.quantities,quarter,sfert
+study.quantities,double,dublu
+study.quantities,pair,pereche
+study.quantities,dozen,duzină
+study.quantities,hundred,sută
+study.quantities,thousand,mie
+study.quantities,million,milion
+study.quantities,kilogram,kilogram
+study.quantities,gram,gram
+study.quantities,liter,litru
+study.quantities,meter,metru
+study.quantities,kilometer,kilometru
+study.quantities,centimeter,centimetru
+study.quantities,piece,bucată
+study.quantities,bunch,legătură
+study.quantities,enough,suficient
+study.quantities,more,mai mult
+study.quantities,less,mai puțin
+study.calendar,day,zi
+study.calendar,week,săptămână
+study.calendar,month,lună
+study.calendar,year,an
+study.calendar,Monday,luni
+study.calendar,Tuesday,marți
+study.calendar,Wednesday,miercuri
+study.calendar,Thursday,joi
+study.calendar,Friday,vineri
+study.calendar,Saturday,sâmbătă
+study.calendar,Sunday,duminică
+study.calendar,weekend,weekend
+study.calendar,January,ianuarie
+study.calendar,February,februarie
+study.calendar,March,martie
+study.calendar,April,aprilie
+study.calendar,May,mai
+study.calendar,June,iunie
+study.calendar,July,iulie
+study.calendar,August,august
+study.calendar,September,septembrie
+study.calendar,October,octombrie
+study.calendar,November,noiembrie
+study.calendar,December,decembrie
+study.calendar,season,anotimp
+study.calendar,spring,primăvară
+study.calendar,summer,vară
+study.calendar,autumn,toamnă
+study.calendar,winter,iarnă
+study.calendar,hour,oră
+study.calendar,minute,minut
+study.calendar,second,secundă
+study.calendar,noon,amiază
+study.calendar,midnight,miezul nopții
+study.calendar,calendar,calendar
+study.calendar,day of the month,ziua lunii
+study.calendar,holiday,sărbătoare
+study.calendar,Ramadan,Ramadan
+study.calendar,Eid,Eid
+world.geography,mountain,munte
+world.geography,hill,deal
+world.geography,valley,vale
+world.geography,river,râu
+world.geography,lake,lac
+world.geography,sea,mare
+world.geography,ocean,ocean
+world.geography,island,insulă
+world.geography,desert,deșert
+world.geography,forest,pădure
+world.geography,plain,câmpie
+world.geography,plateau,platou
+world.geography,coast,coastă
+world.geography,beach,plajă
+world.geography,waterfall,cascadă
+world.geography,volcano,vulcan
+world.geography,cave,peșteră
+world.geography,map,hartă
+world.geography,continent,continent
+world.geography,north,nord
+world.geography,south,sud
+world.geography,east,est
+world.geography,west,vest
+world.geography,globe,glob
+world.water_sea,wave,val
+world.water_sea,tide,maree
+world.water_sea,salt water,apă sărată
+world.water_sea,fresh water,apă dulce
+world.water_sea,spring,izvor
+world.water_sea,well,fântână
+world.water_sea,pond,iaz
+world.water_sea,stream,pârâu
+world.water_sea,rain,ploaie
+world.water_sea,flood,inundație
+world.water_sea,dam,baraj
+world.water_sea,bay,golf
+world.water_sea,harbor,port
+world.water_sea,boat,barcă
+world.water_sea,ship,navă
+world.water_sea,sail,pânză
+world.water_sea,anchor,ancoră
+world.water_sea,lighthouse,far
+world.water_sea,shell,scoică
+world.water_sea,coral,coral
+world.water_sea,sand,nisip
+world.water_sea,deep,adânc
+world.water_sea,shallow,puțin adânc
+world.water_sea,drop,picătură
+world.countries,country,țară
+world.countries,capital,capitală
+world.countries,flag,steag
+world.countries,border,graniță
+world.countries,citizen,cetățean
+world.countries,nationality,naționalitate
+world.countries,Saudi Arabia,Arabia Saudită
+world.countries,Egypt,Egipt
+world.countries,Jordan,Iordania
+world.countries,Syria,Siria
+world.countries,Iraq,Irak
+world.countries,Turkey,Turcia
+world.countries,Iran,Iran
+world.countries,India,India
+world.countries,Pakistan,Pakistan
+world.countries,Bangladesh,Bangladesh
+world.countries,China,China
+world.countries,Japan,Japonia
+world.countries,Indonesia,Indonezia
+world.countries,Malaysia,Malaysia
+world.countries,Russia,Rusia
+world.countries,Germany,Germania
+world.countries,France,Franța
+world.countries,Spain,Spania
+world.countries,Italy,Italia
+world.countries,United Kingdom,Regatul Unit
+world.countries,United States,Statele Unite
+world.countries,Canada,Canada
+world.countries,Brazil,Brazilia
+world.countries,Nigeria,Nigeria
+world.countries,Morocco,Maroc
+world.countries,Australia,Australia
+world.plants_trees,tree,copac
+world.plants_trees,flower,floare
+world.plants_trees,rose,trandafir
+world.plants_trees,grass,iarbă
+world.plants_trees,leaf,frunză
+world.plants_trees,branch,ramură
+world.plants_trees,root,rădăcină
+world.plants_trees,seed,sămânță
+world.plants_trees,trunk,trunchi
+world.plants_trees,bush,tufiș
+world.plants_trees,palm tree,palmier
+world.plants_trees,olive tree,măslin
+world.plants_trees,oak,stejar
+world.plants_trees,pine,pin
+world.plants_trees,bamboo,bambus
+world.plants_trees,cactus,cactus
+world.plants_trees,moss,mușchi
+world.plants_trees,petal,petală
+world.plants_trees,fruit tree,pom fructifer
+world.plants_trees,mango tree,arbore de mango
+world.plants_trees,banana tree,bananier
+world.plants_trees,bloom,înfloresc
+world.plants_trees,grow,cresc
+world.plants_trees,plant,plantez
+world.farm,farm,fermă
+world.farm,farmer,fermier
+world.farm,field,câmp
+world.farm,crop,recoltă
+world.farm,harvest,seceriș
+world.farm,plow,arat
+world.farm,tractor,tractor
+world.farm,barn,hambar
+world.farm,irrigation,irigații
+world.farm,wheat,grâu
+world.farm,rice,orez
+world.farm,corn,porumb
+world.farm,barley,orz
+world.farm,orchard,livadă
+world.farm,greenhouse,seră
+world.farm,fertilizer,îngrășământ
+world.farm,soil,sol
+world.farm,scarecrow,sperietoare
+world.farm,well water,apă de fântână
+world.farm,hay,fân
+world.farm,sheep,oaie
+world.farm,cow,vacă
+world.farm,goat,capră
+world.farm,chicken,găină
+world.space,sun,soare
+world.space,moon,lună
+world.space,star,stea
+world.space,planet,planetă
+world.space,earth,pământ
+world.space,Mars,Marte
+world.space,Jupiter,Jupiter
+world.space,Saturn,Saturn
+world.space,galaxy,galaxie
+world.space,sky,cer
+world.space,cloud,nor
+world.space,comet,cometă
+world.space,rocket,rachetă
+world.space,astronaut,astronaut
+world.space,telescope,telescop
+world.space,orbit,orbită
+world.space,eclipse,eclipsă
+world.space,universe,univers
+world.space,satellite,satelit
+world.space,space,spațiu
+world.space,light year,an-lumină
+world.space,crescent moon,semilună
+world.space,full moon,lună plină
+world.space,night sky,cerul nopții
+world.environment,nature,natură
+world.environment,environment,mediu
+world.environment,pollution,poluare
+world.environment,recycling,reciclare
+world.environment,waste,deșeuri
+world.environment,climate,climă
+world.environment,energy saving,economisirea energiei
+world.environment,solar energy,energie solară
+world.environment,wind energy,energie eoliană
+world.environment,clean air,aer curat
+world.environment,drought,secetă
+world.environment,earthquake,cutremur
+world.environment,storm,furtună
+world.environment,protect,protejez
+world.environment,save water,economisesc apa
+world.environment,plastic,plastic
+world.environment,trash can,coș de gunoi
+world.environment,reuse,refolosesc
+world.environment,green,verde
+world.environment,wildlife,faună sălbatică
+world.environment,natural resources,resurse naturale
+world.environment,planet earth,planeta Pământ
+world.environment,temperature rise,creșterea temperaturii
+world.environment,garbage,gunoi
+world.buildings_places,house,casă
+world.buildings_places,apartment,apartament
+world.buildings_places,building,clădire
+world.buildings_places,school,școală
+world.buildings_places,hospital,spital
+world.buildings_places,mosque,moschee
+world.buildings_places,library,bibliotecă
+world.buildings_places,bank,bancă
+world.buildings_places,post office,poștă
+world.buildings_places,police station,secție de poliție
+world.buildings_places,fire station,stație de pompieri
+world.buildings_places,market place,piață
+world.buildings_places,park,parc
+world.buildings_places,museum,muzeu
+world.buildings_places,stadium,stadion
+world.buildings_places,factory,fabrică
+world.buildings_places,bakery,brutărie
+world.buildings_places,pharmacy,farmacie
+world.buildings_places,university,universitate
+world.buildings_places,bridge,pod
+world.buildings_places,tower,turn
+world.buildings_places,castle,castel
+world.buildings_places,village,sat
+world.buildings_places,city,oraș
+world.buildings_places,street,stradă
+world.vehicles,car,mașină
+world.vehicles,bus,autobuz
+world.vehicles,train,tren
+world.vehicles,airplane,avion
+world.vehicles,bicycle,bicicletă
+world.vehicles,motorcycle,motocicletă
+world.vehicles,truck,camion
+world.vehicles,taxi,taxi
+world.vehicles,tram,tramvai
+world.vehicles,metro,metrou
+world.vehicles,helicopter,elicopter
+world.vehicles,ambulance car,ambulanță
+world.vehicles,tractor,tractor
+world.vehicles,scooter,trotinetă
+world.vehicles,rickshaw,rickșă
+world.vehicles,wheel,roată
+world.vehicles,engine,motor
+world.vehicles,fuel,combustibil
+world.vehicles,tire,anvelopă
+world.vehicles,steering wheel,volan
+world.vehicles,seat belt,centură de siguranță
+world.vehicles,brake,frână
+world.vehicles,horn,claxon
+world.vehicles,license plate,număr de înmatriculare
+world.airport,airport,aeroport
+world.airport,flight,zbor
+world.airport,ticket,bilet
+world.airport,boarding pass,cartelă de îmbarcare
+world.airport,luggage,bagaje
+world.airport,suitcase,valiză
+world.airport,passport control,control de pașapoarte
+world.airport,customs,vamă
+world.airport,gate,poartă de îmbarcare
+world.airport,runway,pistă
+world.airport,pilot,pilot
+world.airport,passenger,pasager
+world.airport,departure,plecare
+world.airport,arrival,sosire
+world.airport,delay,întârziere
+world.airport,check-in,înregistrare
+world.airport,window seat,loc la geam
+world.airport,security check,control de securitate
+world.airport,visa,viză
+world.airport,baggage claim,ridicarea bagajelor
+world.airport,take off,decolez
+world.airport,land,aterizez
+world.airport,round trip,dus-întors
+world.airport,terminal,terminal
+world.hotel_tourism,hotel,hotel
+world.hotel_tourism,room,cameră
+world.hotel_tourism,reception,recepție
+world.hotel_tourism,reservation,rezervare
+world.hotel_tourism,key card,cartelă de cameră
+world.hotel_tourism,breakfast included,mic dejun inclus
+world.hotel_tourism,tourist,turist
+world.hotel_tourism,guide,ghid
+world.hotel_tourism,tour,tur
+world.hotel_tourism,souvenir,suvenir
+world.hotel_tourism,postcard,carte poștală
+world.hotel_tourism,sightseeing,vizitarea obiectivelor
+world.hotel_tourism,camera,aparat foto
+world.hotel_tourism,map,hartă
+world.hotel_tourism,vacation,vacanță
+world.hotel_tourism,check out,eliberez camera
+world.hotel_tourism,room for one,cameră single
+world.hotel_tourism,double room,cameră dublă
+world.hotel_tourism,towel service,serviciu de prosoape
+world.hotel_tourism,elevator,lift
+world.hotel_tourism,view,priveliște
+world.hotel_tourism,ancient site,sit antic
+world.hotel_tourism,travel bag,geantă de voiaj
+world.sports_fitness,exercise,exercițiu fizic
+world.sports_fitness,run,alergare
+world.sports_fitness,walk,mers
+world.sports_fitness,stretch,întindere
+world.sports_fitness,push-up,flotări
+world.sports_fitness,sit-up,abdomene
+world.sports_fitness,yoga,yoga
+world.sports_fitness,gym,sală de sport
+world.sports_fitness,coach,antrenor
+world.sports_fitness,team sport,sport de echipă
+world.sports_fitness,match,meci
+world.sports_fitness,goal,gol
+world.sports_fitness,referee,arbitru
+world.sports_fitness,winner,câștigător
+world.sports_fitness,loser,învins
+world.sports_fitness,medal,medalie
+world.sports_fitness,tennis,tenis
+world.sports_fitness,basketball,baschet
+world.sports_fitness,volleyball,volei
+world.sports_fitness,wrestling,lupte
+world.sports_fitness,archery,tir cu arcul
+world.sports_fitness,jogging,alergare ușoară
+world.sports_fitness,sweat,transpirație
+world.sports_fitness,warm up,încălzire
+world.sports_fitness,fit,în formă
+world.professions,doctor,medic
+world.professions,teacher,profesor
+world.professions,engineer,inginer
+world.professions,farmer,fermier
+world.professions,driver,șofer
+world.professions,pilot,pilot
+world.professions,nurse,asistent medical
+world.professions,lawyer,avocat
+world.professions,judge,judecător
+world.professions,police officer,polițist
+world.professions,firefighter,pompier
+world.professions,baker,brutar
+world.professions,tailor,croitor
+world.professions,carpenter,tâmplar
+world.professions,plumber,instalator
+world.professions,electrician,electrician
+world.professions,mechanic,mecanic
+world.professions,cook,bucătar
+world.professions,shopkeeper,negustor
+world.professions,accountant,contabil
+world.professions,programmer,programator
+world.professions,writer,scriitor
+world.professions,artist,artist
+world.professions,scientist,om de știință
+world.professions,pharmacist,farmacist
+world.workplace_tools,computer desk,birou pentru computer
+world.workplace_tools,stapler,capsator
+world.workplace_tools,scissors,foarfecă
+world.workplace_tools,ruler,riglă
+world.workplace_tools,pencil,creion
+world.workplace_tools,eraser,radieră
+world.workplace_tools,marker,marker
+world.workplace_tools,notepad,bloc-notes
+world.workplace_tools,calculator,calculator
+world.workplace_tools,whiteboard,tablă albă
+world.workplace_tools,projector,proiector
+world.workplace_tools,photocopier,fotocopiator
+world.workplace_tools,paper clip,agrafă
+world.workplace_tools,helmet,cască de protecție
+world.workplace_tools,gloves,mănuși
+world.workplace_tools,safety glasses,ochelari de protecție
+world.workplace_tools,uniform,uniformă
+world.workplace_tools,badge,ecuson
+world.workplace_tools,forklift,stivuitor
+world.workplace_tools,crane,macara
+world.workplace_tools,bulldozer,buldozer
+world.workplace_tools,wheelbarrow,roabă
+world.workplace_tools,workbench,banc de lucru
+world.safety,danger,pericol
+world.safety,safe,sigur
+world.safety,careful,precaut
+world.safety,fire,foc
+world.safety,fire extinguisher,extinctor
+world.safety,emergency exit,ieșire de urgență
+world.safety,help,ajutor
+world.safety,police,poliție
+world.safety,warning,avertisment
+world.safety,alarm,alarmă
+world.safety,first aid kit,trusă de prim ajutor
+world.safety,seat belt safety,centură de siguranță
+world.safety,helmet safety,cască de siguranță
+world.safety,crosswalk,trecere de pietoni
+world.safety,traffic light,semafor
+world.safety,red light,lumină roșie
+world.safety,green light,lumină verde
+world.safety,speed limit,limită de viteză
+world.safety,accident,accident
+world.safety,lost,pierdut
+world.safety,slippery,alunecos
+world.safety,do not touch,nu atingeți
+world.safety,no entry,intrare interzisă
+world.safety,careful driving,conducere prudentă
+world.directions,left,stânga
+world.directions,right,dreapta
+world.directions,straight,drept înainte
+world.directions,up,sus
+world.directions,down,jos
+world.directions,here,aici
+world.directions,there,acolo
+world.directions,far,departe
+world.directions,near,aproape
+world.directions,corner,colț
+world.directions,intersection,intersecție
+world.directions,turn left,virați la stânga
+world.directions,turn right,virați la dreapta
+world.directions,go straight,mergeți drept înainte
+world.directions,opposite,vizavi
+world.directions,beside,alături
+world.directions,middle,la mijloc
+world.directions,where is,unde este
+world.directions,distance,distanță
+world.directions,address,adresă
+world.directions,road sign,indicator rutier
+world.directions,map reading,citirea hărții
+world.directions,lost way,drum greșit
+world.directions,route,traseu
+world.shapes_sizes,round,rotund
+world.shapes_sizes,square shape,formă pătrată
+world.shapes_sizes,triangle shape,formă triunghiulară
+world.shapes_sizes,oval,oval
+world.shapes_sizes,star shape,formă de stea
+world.shapes_sizes,straight line,linie dreaptă
+world.shapes_sizes,curve,curbă
+world.shapes_sizes,big,mare
+world.shapes_sizes,small,mic
+world.shapes_sizes,huge,uriaș
+world.shapes_sizes,tiny,minuscul
+world.shapes_sizes,wide,lat
+world.shapes_sizes,narrow,îngust
+world.shapes_sizes,long,lung
+world.shapes_sizes,thick,gros
+world.shapes_sizes,thin layer,strat subțire
+world.shapes_sizes,flat,plat
+world.shapes_sizes,deep hole,groapă adâncă
+world.shapes_sizes,pattern,model
+world.shapes_sizes,striped,vărgat
+world.shapes_sizes,dotted,cu buline
+world.shapes_sizes,size,dimensiune
+world.shapes_sizes,shape,formă
+world.shapes_sizes,corner point,vârf de colț
+world.materials,wood,lemn
+world.materials,metal,metal
+world.materials,iron metal,fier
+world.materials,steel,oțel
+world.materials,gold,aur
+world.materials,silver,argint
+world.materials,copper,cupru
+world.materials,aluminum,aluminiu
+world.materials,glass material,sticlă
+world.materials,plastic material,plastic
+world.materials,rubber,cauciuc
+world.materials,leather,piele
+world.materials,cotton fabric,țesătură de bumbac
+world.materials,wool,lână
+world.materials,silk,mătase
+world.materials,paper material,hârtie
+world.materials,cardboard,carton
+world.materials,stone,piatră
+world.materials,brick,cărămidă
+world.materials,cement,ciment
+world.materials,clay,lut
+world.materials,concrete,beton
+world.materials,marble,marmură
+world.materials,ceramic,ceramică
+world.wild_animals,lion,leu
+world.wild_animals,tiger,tigru
+world.wild_animals,elephant,elefant
+world.wild_animals,bear,urs
+world.wild_animals,wolf,lup
+world.wild_animals,fox,vulpe
+world.wild_animals,deer,cerb
+world.wild_animals,monkey,maimuță
+world.wild_animals,giraffe,girafă
+world.wild_animals,zebra,zebră
+world.wild_animals,camel,cămilă
+world.wild_animals,leopard,leopard
+world.wild_animals,rhinoceros,rinocer
+world.wild_animals,hippopotamus,hipopotam
+world.wild_animals,crocodile,crocodil
+world.wild_animals,snake,șarpe
+world.wild_animals,turtle,broască țestoasă
+world.wild_animals,rabbit,iepure
+world.wild_animals,squirrel,veveriță
+world.wild_animals,jackal,șacal
+world.wild_animals,kangaroo,cangur
+world.wild_animals,panda,panda
+world.wild_animals,gazelle,gazelă
+world.farm_pets,cat,pisică
+world.farm_pets,dog,câine
+world.farm_pets,horse,cal
+world.farm_pets,donkey,măgar
+world.farm_pets,cow farm,vacă
+world.farm_pets,buffalo,bivol
+world.farm_pets,goat farm,capră
+world.farm_pets,sheep farm,oaie
+world.farm_pets,rooster,cocoș
+world.farm_pets,duck,rață
+world.farm_pets,goose,gâscă
+world.farm_pets,pigeon,porumbel
+world.farm_pets,parrot,papagal
+world.farm_pets,fish pet,pește de acvariu
+world.farm_pets,hamster,hamster
+world.farm_pets,kitten,pisoi
+world.farm_pets,puppy,cățeluș
+world.farm_pets,calf,vițel
+world.farm_pets,lamb animal,miel
+world.farm_pets,pet food,hrană pentru animale
+world.farm_pets,pet,animal de companie
+world.farm_pets,cage,cușcă
+world.farm_pets,leash,lesă
+world.birds_insects,bird,pasăre
+world.birds_insects,eagle,vultur
+world.birds_insects,owl,bufniță
+world.birds_insects,sparrow,vrabie
+world.birds_insects,crow,cioară
+world.birds_insects,falcon,șoim
+world.birds_insects,peacock,păun
+world.birds_insects,swan,lebădă
+world.birds_insects,ostrich,struț
+world.birds_insects,penguin,pinguin
+world.birds_insects,bee,albină
+world.birds_insects,butterfly,fluture
+world.birds_insects,ant,furnică
+world.birds_insects,fly,muscă
+world.birds_insects,mosquito,țânțar
+world.birds_insects,spider,păianjen
+world.birds_insects,beetle,gândac
+world.birds_insects,grasshopper,lăcustă
+world.birds_insects,dragonfly,libelulă
+world.birds_insects,ladybug,buburuză
+world.birds_insects,wing,aripă
+world.birds_insects,nest,cuib
+world.birds_insects,feather,pană
+world.birds_insects,beehive,stup
+world.sea_life,fish,pește
+world.sea_life,whale,balenă
+world.sea_life,dolphin,delfin
+world.sea_life,shark,rechin
+world.sea_life,octopus,caracatiță
+world.sea_life,jellyfish,meduză
+world.sea_life,starfish,stea de mare
+world.sea_life,seahorse,căluț de mare
+world.sea_life,crab animal,crab
+world.sea_life,lobster,homar
+world.sea_life,seal,focă
+world.sea_life,turtle sea,broască țestoasă marină
+world.sea_life,clam,scoică
+world.sea_life,seaweed,alge
+world.sea_life,fin,înotătoare
+world.sea_life,scales,solzi
+world.sea_life,gills,branhii
+world.sea_life,school of fish,banc de pești
+life.body_health,skin,piele
+life.body_health,lip,buză
+life.body_health,forehead,frunte
+life.body_health,eyebrow,sprânceană
+life.body_health,eyelash,geană
+life.body_health,palm,palmă
+life.body_health,fist,pumn
+life.body_health,thumb,degetul mare
+life.body_health,nail,unghie
+life.body_health,wrist,încheietura mâinii
+life.body_health,ankle,glezna
+life.body_health,toe,deget de la picior
+life.body_health,waist,talie
+life.body_health,throat,gât
+life.body_health,lung,plămân
+life.body_health,kidney,rinichi
+life.body_health,spine,coloană vertebrală
+life.body_health,vein,venă
+life.body_health,tear,lacrimă
+life.body_health,voice,voce
+life.relationships,man,bărbat
+life.relationships,woman,femeie
+life.relationships,boy,băiat
+life.relationships,girl,fată
+life.relationships,baby,bebeluș
+life.relationships,child,copil
+life.relationships,adult,adult
+life.relationships,elder,bătrân
+life.relationships,people,oameni
+life.relationships,person,persoană
+life.relationships,family,familie
+life.relationships,parents,părinți
+life.relationships,brother-in-law,cumnat
+life.relationships,orphan,orfan
+life.relationships,widow,văduvă
+life.relationships,leader,lider
+life.relationships,member,membru
+life.relationships,group,grup
+life.relationships,crowd,mulțime
+life.relationships,pair of friends,pereche de prieteni
+study.verbs_daily,give,dau
+study.verbs_daily,take,iau
+study.verbs_daily,make,fac
+study.verbs_daily,say,spun
+study.verbs_daily,tell,povestesc
+study.verbs_daily,sit,stau jos
+study.verbs_daily,stand,stau în picioare
+study.verbs_daily,live,locuiesc
+study.verbs_daily,find,găsesc
+study.verbs_daily,lose,pierd
+study.verbs_daily,keep,păstrez
+study.verbs_daily,bring,aduc
+study.verbs_daily,show,arăt
+study.verbs_daily,call,chem
+study.verbs_daily,try,încerc
+study.verbs_daily,use,folosesc
+study.verbs_daily,change,schimb
+study.verbs_daily,build,construiesc
+study.verbs_daily,break,sparg
+study.verbs_daily,fix,repar
+study.verbs_daily,cut,tai
+study.verbs_daily,wash,spăl
+study.verbs_daily,cook meal,pregătesc masa
+study.verbs_daily,eat,mănânc
+study.verbs_daily,drink,beau
+study.verbs_daily,sleep,dorm
+study.verbs_daily,wake up,mă trezesc
+study.verbs_daily,wear,port
+study.verbs_daily,open,deschid
+study.verbs_daily,close,închid
+study.verbs_daily,buy,cumpăr
+study.verbs_daily,pay for,plătesc pentru
+study.verbs_daily,meet,întâlnesc
+study.verbs_daily,visit,vizitez
+study.verbs_daily,invite,invit
+study.verbs_daily,thank,mulțumesc
+study.verbs_daily,love,iubesc
+study.verbs_daily,smile,zâmbesc
+study.verbs_daily,cry,plâng
+study.verbs_daily,shout,strig
+study.verbs_daily,whisper,șoptesc
+study.verbs_daily,teach,predau
+study.verbs_daily,count,număr
+study.verbs_daily,draw,desenez
+study.verbs_daily,sweep,mătur
+study.verbs_daily,pray,mă rog
+study.verbs_daily,rest,mă odihnesc
+study.verbs_daily,born,născut
+study.verbs_daily,grow up,cresc mare
+study.verbs_daily,die,mor
+life.produce,grape,struguri
+life.produce,apple,măr
+life.produce,banana,banană
+life.produce,mango,mango
+life.produce,watermelon,pepene verde
+life.produce,melon,pepene galben
+life.produce,pear,pară
+life.produce,peach,piersică
+life.produce,plum,prună
+life.produce,fig,smochină
+life.produce,pomegranate,rodie
+life.produce,strawberry,căpșună
+life.produce,guava,guava
+life.produce,papaya,papaya
+life.produce,tomato,roșie
+life.produce,potato,cartof
+life.produce,eggplant,vânătă
+life.produce,cauliflower,conopidă
+life.produce,cabbage,varză
+life.produce,peas,mazăre
+life.produce,beans,fasole
+life.produce,okra,bame
+life.produce,radish,ridiche
+life.produce,beetroot,sfeclă roșie
+life.produce,pumpkin,dovleac
+life.produce,lettuce,salată verde
+life.produce,coriander,coriandru
+life.produce,parsley,pătrunjel
+life.produce,mint,mentă
+life.produce,green chili,ardei iute verde
+life.spices_grains,oil,ulei
+life.spices_grains,salt,sare
+life.spices_grains,black pepper,piper negru
+life.spices_grains,cumin,chimen
+life.spices_grains,turmeric,turmeric
+life.spices_grains,cinnamon,scorțișoară
+life.spices_grains,cardamom,cardamom
+life.spices_grains,clove,cuișoare
+life.spices_grains,vinegar,oțet
+life.spices_grains,lentils,linte
+life.spices_grains,chickpeas,năut
+life.spices_grains,oats,fulgi de ovăz
+life.spices_grains,semolina,griș
+life.spices_grains,yeast,drojdie
+life.spices_grains,baking powder,praf de copt
+life.spices_grains,sesame,susan
+life.spices_grains,saffron spice,șofran
+life.spices_grains,ginger root,ghimbir
+life.spices_grains,garlic clove,cățel de usturoi
+life.spices_grains,cooking oil,ulei de gătit
+life.clothing,shirt,cămașă
+life.clothing,trousers,pantaloni
+life.clothing,dress,rochie
+life.clothing,skirt,fustă
+life.clothing,coat,palton
+life.clothing,sweater,pulover
+life.clothing,belt,curea
+life.clothing,socks,ciorapi
+life.clothing,shoes,pantofi
+life.clothing,sandals,sandale
+life.clothing,boots,cizme
+life.clothing,pocket,buzunar
+life.clothing,button,nasture
+life.clothing,zipper,fermoar
+life.clothing,sleeve,mânecă
+life.clothing,collar,guler
+life.clothing,pajamas,pijama
+life.clothing,traditional dress,costum tradițional
+life.clothing,headscarf,basma
+life.clothing,turban,turban
+life.clothing,cap,șapcă
+life.clothing,raincoat,pelerină de ploaie
+life.clothing,gloves clothing,mănuși
+life.clothing,umbrella,umbrelă
+life.clothing,uniform clothing,uniformă
+home.furniture,sofa bed,canapea extensibilă
+home.furniture,bunk bed,pat suprapus
+home.furniture,dressing table,măsuță de toaletă
+home.furniture,wall shelf,raft de perete
+home.furniture,office chair,scaun de birou
+home.furniture,folding chair,scaun pliant
+home.furniture,chest,ladă
+home.furniture,screen divider,paravan
+home.house_rooms,dining room,sufragerie
+home.house_rooms,children's room,camera copiilor
+home.house_rooms,prayer room,cameră de rugăciune
+home.house_rooms,terrace,terasă
+home.house_rooms,porch,pridvor
+home.house_rooms,courtyard,curte interioară
+home.house_rooms,pantry,cămară
+home.house_rooms,stairs,trepte
+home.house_rooms,chimney,horn
+home.house_rooms,fence,gard
+home.tools_repair,paint,vopsea
+home.tools_repair,paint roller,trafalet
+home.tools_repair,wire,sârmă
+home.tools_repair,pipe,țeavă
+home.tools_repair,tap,robinet
+home.tools_repair,leak,scurgere
+home.tools_repair,crack,crăpătură
+home.tools_repair,hole,gaură
+home.tools_repair,tool,unealtă
+home.tools_repair,measure,măsor
+home.tools_repair,tighten,strâng
+home.tools_repair,loosen,slăbesc
+home.tools_repair,paint wall,vopsesc peretele
+home.electronics,earphones,căști
+home.electronics,microphone,microfon
+home.electronics,webcam,cameră web
+home.electronics,hard drive,hard disk
+home.electronics,wifi,wifi
+home.electronics,bluetooth,bluetooth
+home.electronics,touch screen,ecran tactil
+home.electronics,fan,ventilator
+home.electronics,air conditioner,aer condiționat
+home.electronics,heater,încălzitor
+home.electronics,refrigerator,frigider
+home.electronics,microwave,cuptor cu microunde
+home.electronics,vacuum cleaner,aspirator
+home.electronics,water heater,boiler
+home.electronics,electric kettle,fierbător electric
+home.electronics,remote battery,baterie pentru telecomandă
+home.electronics,power cut,pană de curent
+home.electronics,turn on,pornesc
+home.electronics,turn off,opresc
+home.electronics,charge,încarc
+home.electronics,plug in,conectez la priză
+life.drinks,cup of tea,ceașcă de ceai
+life.drinks,cup of water,pahar cu apă
+life.drinks,glass,pahar
+life.drinks,bottle,sticlă
+life.drinks,jug,cană
+life.drinks,straw,pai
+life.drinks,sugar in tea,zahăr în ceai
+life.drinks,black tea,ceai negru
+life.drinks,spiced tea,ceai cu mirodenii
+life.drinks,sweet drink,băutură dulce
+life.drinks,sip,înghițitură
+life.drinks,quench thirst,îmi potolesc setea
+life.drinks,pour water,torn apă
+life.drinks,boiled water,apă fiartă
+life.dairy_bakery,paneer,brânză indiană
+life.dairy_bakery,naan,pâine naan
+life.dairy_bakery,roti,pâine plată
+life.dairy_bakery,paratha,pâine foietată
+life.dairy_bakery,sandwich,sandviș
+life.dairy_bakery,pizza,pizza
+life.dairy_bakery,cereal,cereale
+life.dairy_bakery,omelette,omletă
+life.dairy_bakery,boiled egg,ou fiert
+life.dairy_bakery,fried egg,ou prăjit
+life.dairy_bakery,whipped cream,frișcă
+life.dairy_bakery,loaf,pâine rotundă
+life.dairy_bakery,crumb,firimituri
+life.dairy_bakery,crust,coajă de pâine
+life.meat_fish,rice and chicken,pui cu orez
+life.meat_fish,fish curry,tocană de pește
+life.meat_fish,chicken breast,piept de pui
+life.meat_fish,goat meat,carne de capră
+life.meat_fish,sausage,cârnat
+life.meat_fish,fresh meat,carne proaspătă
+life.meat_fish,fishing net,plasă de pescuit
+life.meat_fish,fishbone,os de pește
+life.meat_fish,egg,ou
+life.restaurant,waitress,ospătăriță
+life.restaurant,buffet,bufet suedez
+life.restaurant,fast food,fast-food
+life.restaurant,café,cafenea
+life.restaurant,canteen,cantină
+life.restaurant,sweet dish,desert dulce
+life.restaurant,spicy food,mâncare picantă
+life.restaurant,not spicy,nepicant
+life.restaurant,water please,apă vă rog
+life.restaurant,the bill please,nota vă rog
+life.restaurant,enjoy your meal,poftă bună
+life.restaurant,I am vegetarian,sunt vegetarian
+life.restaurant,salt shaker,solniță
+life.restaurant,tray,tavă
+life.personal_care,shaving,bărbierit
+life.personal_care,brushing teeth,spălat pe dinți
+life.personal_care,washing hair,spălat pe cap
+life.personal_care,trimming nails,tăierea unghiilor
+life.personal_care,combing hair,pieptănat
+life.personal_care,ablution,abluțiune
+life.personal_care,bathroom mirror,oglinda din baie
+life.personal_care,bath towel,prosop de baie
+life.personal_care,hair dryer,uscător de păr
+life.personal_care,cream,cremă
+life.personal_care,henna,henna
+life.personal_care,kohl,kohl
+life.personal_care,oil massage,masaj cu ulei
+life.medical,sick,bolnav
+life.medical,sore throat,dureri în gât
+life.medical,runny nose,nas care curge
+life.medical,sneeze,strănut
+life.medical,dizzy,amețit
+life.medical,vomit,vomit
+life.medical,diarrhea,diaree
+life.medical,rash,erupție
+life.medical,swelling,umflătură
+life.medical,X-ray,radiografie
+life.medical,vaccination,vaccinare
+life.medical,eye drops,picături pentru ochi
+life.medical,cough syrup,sirop de tuse
+life.medical,painkiller,analgezic
+life.medical,ointment,unguent
+life.medical,wheelchair,scaun cu rotile
+life.medical,crutches,cârje
+life.medical,health,sănătate
+life.medical,rest,odihnă
+life.shopping,bargain,târguială
+life.shopping,sale,promoție
+life.shopping,brand,marcă
+life.shopping,label,etichetă
+life.shopping,fresh,proaspăt
+life.shopping,packet,pachet
+life.shopping,weigh,cântăresc
+life.shopping,scale shop,cântar
+life.shopping,try on,probez
+life.shopping,fitting room,cabină de probă
+life.shopping,return,returnare
+life.shopping,refund,rambursare
+life.shopping,online shopping,cumpărături online
+life.shopping,delivery,livrare
+life.shopping,order online,comand online
+life.shopping,shopping mall,mall
+life.shopping,grocery store,băcănie
+life.hobbies,reading books,lectura de cărți
+life.hobbies,painting pictures,pictarea de tablouri
+life.hobbies,taking photos,realizarea de fotografii
+life.hobbies,growing plants,cultivarea plantelor
+life.hobbies,bird watching,observarea păsărilor
+life.hobbies,walking in the park,plimbare în parc
+life.hobbies,board game,joc de societate
+life.hobbies,carrom,
+life.hobbies,ludo,Nu te supăra frate
+life.hobbies,jigsaw,puzzle
+life.hobbies,embroidery,broderie
+life.hobbies,pottery,olărit
+life.hobbies,woodwork,tâmplărie
+life.hobbies,storytelling,povestirea
+life.hobbies,learning languages,învățarea limbilor
+life.hobbies,memorizing,memorizare
+life.hobbies,exploring,explorare

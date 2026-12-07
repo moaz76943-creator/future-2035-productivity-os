@@ -1,0 +1,1812 @@
+branch,en,cs
+home.furniture,chair,židle
+home.furniture,table,stůl
+home.furniture,sofa,pohovka
+home.furniture,bed,postel
+home.furniture,wardrobe,šatní skříň
+home.furniture,bookshelf,knihovna
+home.furniture,desk,psací stůl
+home.furniture,drawer,zásuvka
+home.furniture,stool,stolička
+home.furniture,armchair,křeslo
+home.furniture,cabinet,skříňka
+home.furniture,shelf,police
+home.furniture,dining table,jídelní stůl
+home.furniture,coffee table,konferenční stolek
+home.furniture,mirror,zrcadlo
+home.furniture,carpet,koberec
+home.furniture,curtain,záclona
+home.furniture,cushion,polštářek
+home.furniture,bench,lavice
+home.furniture,cupboard,příborník
+home.furniture,crib,dětská postýlka
+home.furniture,hanger,ramínko
+home.furniture,shoe rack,botník
+home.furniture,nightstand,noční stolek
+home.house_rooms,living room,obývací pokoj
+home.house_rooms,bedroom,ložnice
+home.house_rooms,kitchen,kuchyně
+home.house_rooms,bathroom,koupelna
+home.house_rooms,toilet,toaleta
+home.house_rooms,hall,hala
+home.house_rooms,balcony,balkon
+home.house_rooms,garage,garáž
+home.house_rooms,attic,podkroví
+home.house_rooms,basement,suterén
+home.house_rooms,roof,střecha
+home.house_rooms,corridor,chodba
+home.house_rooms,staircase,schodiště
+home.house_rooms,yard,dvůr
+home.house_rooms,garden,zahrada
+home.house_rooms,guest room,pokoj pro hosty
+home.house_rooms,study room,pracovna
+home.house_rooms,storeroom,skladiště
+home.house_rooms,laundry room,prádelna
+home.house_rooms,entrance,vchod
+home.house_rooms,ceiling,strop
+home.house_rooms,floor,podlaha
+home.house_rooms,wall,zeď
+home.house_rooms,window sill,parapet
+home.tools_repair,hammer,kladivo
+home.tools_repair,screwdriver,šroubovák
+home.tools_repair,wrench,francouzský klíč
+home.tools_repair,pliers,kleště
+home.tools_repair,saw,pila
+home.tools_repair,drill,vrtačka
+home.tools_repair,nail,hřebík
+home.tools_repair,screw,šroub
+home.tools_repair,bolt,svorník
+home.tools_repair,nut,matice
+home.tools_repair,ladder,žebřík
+home.tools_repair,toolbox,kufřík na nářadí
+home.tools_repair,tape measure,svinovací metr
+home.tools_repair,glue,lepidlo
+home.tools_repair,paintbrush,štětec
+home.tools_repair,sandpaper,brusný papír
+home.tools_repair,spirit level,vodováha
+home.tools_repair,flashlight,baterka
+home.tools_repair,extension cord,prodlužovačka
+home.tools_repair,spanner,montážní klíč
+home.tools_repair,chisel,sekáč
+home.tools_repair,shovel,lopata
+home.tools_repair,rope,provaz
+home.tools_repair,repair,oprava
+home.electronics,television,televize
+home.electronics,remote control,dálkový ovladač
+home.electronics,computer,počítač
+home.electronics,laptop,notebook
+home.electronics,tablet,tablet
+home.electronics,mobile phone,mobilní telefon
+home.electronics,charger,nabíječka
+home.electronics,battery,baterie
+home.electronics,headset,sluchátka s mikrofonem
+home.electronics,keyboard,klávesnice
+home.electronics,computer mouse,myš
+home.electronics,monitor,monitor
+home.electronics,printer,tiskárna
+home.electronics,camera,fotoaparát
+home.electronics,router,směrovač
+home.electronics,cable,kabel
+home.electronics,plug,zástrčka
+home.electronics,socket,elektrická zásuvka
+home.electronics,switch,vypínač
+home.electronics,power bank,powerbanka
+home.electronics,speaker,reproduktor
+home.electronics,display,displej
+home.electronics,flash drive,flash disk
+home.electronics,smart watch,chytré hodinky
+home.bedding_laundry,pillow,polštář
+home.bedding_laundry,blanket,deka
+home.bedding_laundry,bed sheet,prostěradlo
+home.bedding_laundry,mattress,matrace
+home.bedding_laundry,quilt,prošívaná přikrývka
+home.bedding_laundry,pillowcase,povlak na polštář
+home.bedding_laundry,duvet,peřina
+home.bedding_laundry,detergent,prací prášek
+home.bedding_laundry,washing machine,pračka
+home.bedding_laundry,clothesline,šňůra na prádlo
+home.bedding_laundry,clothes peg,kolíček na prádlo
+home.bedding_laundry,iron,žehlička
+home.bedding_laundry,ironing board,žehlicí prkno
+home.bedding_laundry,laundry basket,koš na prádlo
+home.bedding_laundry,fabric softener,aviváž
+home.bedding_laundry,stain,skvrna
+home.bedding_laundry,dryer,sušička
+home.bedding_laundry,folded clothes,složené oblečení
+home.bedding_laundry,bed cover,přehoz
+home.bedding_laundry,prayer mat,modlitební koberec
+home.cooking_tools,pot,hrnec
+home.cooking_tools,pan,kastrol
+home.cooking_tools,frying pan,pánev
+home.cooking_tools,kettle,konvice
+home.cooking_tools,ladle,naběračka
+home.cooking_tools,spatula,obracečka
+home.cooking_tools,whisk,šlehač
+home.cooking_tools,grater,struhadlo
+home.cooking_tools,colander,cedník
+home.cooking_tools,cutting board,prkénko
+home.cooking_tools,rolling pin,válec na těsto
+home.cooking_tools,measuring cup,odměrka
+home.cooking_tools,pressure cooker,tlakový hrnec
+home.cooking_tools,teapot,čajová konvice
+home.cooking_tools,tongs,kuchyňské kleště
+home.cooking_tools,peeler,škrabka
+home.cooking_tools,baking tray,plech na pečení
+home.cooking_tools,lid,poklice
+home.cooking_tools,mortar and pestle,hmoždíř
+home.cooking_tools,oven mitt,chňapka
+home.cooking_tools,blender,mixér
+home.cooking_tools,strainer,sítko
+home.cooking_tools,apron,zástěra
+home.doors_windows,door,dveře
+home.doors_windows,window,okno
+home.doors_windows,handle,klika
+home.doors_windows,lock,zámek
+home.doors_windows,key,klíč
+home.doors_windows,doorbell,zvonek
+home.doors_windows,hinge,pant
+home.doors_windows,gate,brána
+home.doors_windows,glass,sklo
+home.doors_windows,curtain rod,garnýž
+home.doors_windows,shutter,okenice
+home.doors_windows,doorway,dveřní otvor
+home.doors_windows,frame,rám
+home.doors_windows,screen door,dveře se sítí
+home.doors_windows,blinds,žaluzie
+home.doors_windows,peephole,kukátko
+home.doors_windows,latch,petlice
+home.doors_windows,knock,klepání
+home.decor_light,lamp,lampa
+home.decor_light,light bulb,žárovka
+home.decor_light,chandelier,lustr
+home.decor_light,candle,svíčka
+home.decor_light,vase,váza
+home.decor_light,picture frame,rámeček na obrázek
+home.decor_light,painting,obraz
+home.decor_light,wallpaper,tapeta
+home.decor_light,clock,hodiny
+home.decor_light,rug,kobereček
+home.decor_light,flower pot,květináč
+home.decor_light,night light,noční světlo
+home.decor_light,lantern,lucerna
+home.decor_light,shade,stínidlo
+home.decor_light,ornament,ozdoba
+home.decor_light,sunlight,sluneční světlo
+home.decor_light,shadow,stín
+home.decor_light,bright,jasný
+home.decor_light,dim,tlumený
+life.drinks,water,voda
+life.drinks,juice,šťáva
+life.drinks,tea,čaj
+life.drinks,coffee,káva
+life.drinks,milk,mléko
+life.drinks,lemonade,limonáda
+life.drinks,orange juice,pomerančový džus
+life.drinks,apple juice,jablečný džus
+life.drinks,mineral water,minerální voda
+life.drinks,sparkling water,perlivá voda
+life.drinks,soda,sodovka
+life.drinks,smoothie,smoothie
+life.drinks,milkshake,mléčný koktejl
+life.drinks,green tea,zelený čaj
+life.drinks,mint tea,mátový čaj
+life.drinks,hot chocolate,horká čokoláda
+life.drinks,buttermilk,podmáslí
+life.drinks,yogurt drink,jogurtový nápoj
+life.drinks,coconut water,kokosová voda
+life.drinks,pomegranate juice,džus z granátového jablka
+life.drinks,carrot juice,mrkvová šťáva
+life.drinks,ice,led
+life.drinks,cold drink,studený nápoj
+life.drinks,hot drink,horký nápoj
+life.drinks,thirsty,žíznivý
+life.dairy_bakery,bread,chléb
+life.dairy_bakery,butter,máslo
+life.dairy_bakery,cheese,sýr
+life.dairy_bakery,yogurt,jogurt
+life.dairy_bakery,cream,smetana
+life.dairy_bakery,cake,dort
+life.dairy_bakery,biscuit,sušenka
+life.dairy_bakery,toast,topinka
+life.dairy_bakery,bun,houska
+life.dairy_bakery,croissant,croissant
+life.dairy_bakery,flour,mouka
+life.dairy_bakery,dough,těsto
+life.dairy_bakery,bakery,pekárna
+life.dairy_bakery,pie,koláč
+life.dairy_bakery,muffin,muffin
+life.dairy_bakery,baguette,bageta
+life.dairy_bakery,flatbread,placka
+life.dairy_bakery,fresh cheese,tvaroh
+life.dairy_bakery,ghee,přepuštěné máslo
+life.dairy_bakery,cream cheese,smetanový sýr
+life.dairy_bakery,sliced bread,krájený chléb
+life.dairy_bakery,whole wheat bread,celozrnný chléb
+life.dairy_bakery,egg,vejce
+life.dairy_bakery,baked,upečený
+life.meat_fish,chicken,kuřecí maso
+life.meat_fish,beef,hovězí maso
+life.meat_fish,lamb,jehněčí maso
+life.meat_fish,mutton,skopové maso
+life.meat_fish,fish,ryba
+life.meat_fish,shrimp,kreveta
+life.meat_fish,tuna,tuňák
+life.meat_fish,salmon,losos
+life.meat_fish,minced meat,mleté maso
+life.meat_fish,meatball,karbanátek
+life.meat_fish,kebab,kebab
+life.meat_fish,grilled chicken,grilované kuře
+life.meat_fish,roast,pečené maso
+life.meat_fish,steak,biftek
+life.meat_fish,liver,játra
+life.meat_fish,turkey,krůta
+life.meat_fish,sardine,sardinka
+life.meat_fish,crab,krab
+life.meat_fish,fish fillet,rybí filé
+life.meat_fish,bone broth,kostní vývar
+life.meat_fish,halal meat,halal maso
+life.meat_fish,fresh fish,čerstvá ryba
+life.meat_fish,frozen meat,mražené maso
+life.meat_fish,butcher,řezník
+life.sweets_snacks,chocolate,čokoláda
+life.sweets_snacks,candy,bonbon
+life.sweets_snacks,ice cream,zmrzlina
+life.sweets_snacks,cookie,koláček
+life.sweets_snacks,chips,brambůrky
+life.sweets_snacks,popcorn,popcorn
+life.sweets_snacks,nuts,ořechy
+life.sweets_snacks,almond,mandle
+life.sweets_snacks,peanut,arašíd
+life.sweets_snacks,cashew,kešu
+life.sweets_snacks,raisin,rozinka
+life.sweets_snacks,dates,datle
+life.sweets_snacks,honey,med
+life.sweets_snacks,jam,džem
+life.sweets_snacks,pudding,pudink
+life.sweets_snacks,sweet,cukroví
+life.sweets_snacks,baklava,baklava
+life.sweets_snacks,donut,donut
+life.sweets_snacks,dried fruit,sušené ovoce
+life.sweets_snacks,granola,granola
+life.sweets_snacks,pancake,palačinka
+life.sweets_snacks,snack,svačina
+life.sweets_snacks,sugar,cukr
+life.sweets_snacks,sweetness,sladkost
+life.sweets_snacks,dessert,dezert
+life.cooking_methods,boil,vařit
+life.cooking_methods,fry,smažit
+life.cooking_methods,bake,péct
+life.cooking_methods,grill,grilovat
+life.cooking_methods,steam,dusit v páře
+life.cooking_methods,roast,opékat
+life.cooking_methods,stir,míchat
+life.cooking_methods,chop,nasekat
+life.cooking_methods,slice,nakrájet
+life.cooking_methods,peel,loupat
+life.cooking_methods,mix,promíchat
+life.cooking_methods,knead,hníst
+life.cooking_methods,pour,nalít
+life.cooking_methods,season,ochutit
+life.cooking_methods,wash vegetables,umýt zeleninu
+life.cooking_methods,cook,připravit jídlo
+life.cooking_methods,heat,ohřát
+life.cooking_methods,cool down,vychladit
+life.cooking_methods,taste,ochutnat
+life.cooking_methods,serve,podávat
+life.cooking_methods,stew,dusit
+life.cooking_methods,sprinkle,posypat
+life.cooking_methods,cut into cubes,nakrájet na kostky
+life.cooking_methods,cooked,uvařený
+life.restaurant,restaurant,restaurace
+life.restaurant,menu,jídelní lístek
+life.restaurant,waiter,číšník
+life.restaurant,bill,účet
+life.restaurant,table for two,stůl pro dva
+life.restaurant,order,objednávka
+life.restaurant,breakfast,snídaně
+life.restaurant,lunch,oběd
+life.restaurant,dinner,večeře
+life.restaurant,starter,předkrm
+life.restaurant,main course,hlavní chod
+life.restaurant,tip,spropitné
+life.restaurant,napkin,ubrousek
+life.restaurant,plate,talíř
+life.restaurant,fork,vidlička
+life.restaurant,spoon,lžíce
+life.restaurant,knife,nůž
+life.restaurant,cup,šálek
+life.restaurant,bowl,miska
+life.restaurant,reservation,rezervace
+life.restaurant,delicious,chutný
+life.restaurant,hungry,hladový
+life.restaurant,full,sytý
+life.restaurant,takeaway,s sebou
+life.restaurant,chef,šéfkuchař
+life.personal_care,soap,mýdlo
+life.personal_care,shampoo,šampon
+life.personal_care,toothbrush,kartáček na zuby
+life.personal_care,toothpaste,zubní pasta
+life.personal_care,towel,ručník
+life.personal_care,comb,hřeben
+life.personal_care,razor,břitva
+life.personal_care,perfume,parfém
+life.personal_care,lotion,pleťové mléko
+life.personal_care,sunscreen,opalovací krém
+life.personal_care,nail clipper,nůžky na nehty
+life.personal_care,tissue,papírový kapesník
+life.personal_care,deodorant,deodorant
+life.personal_care,hair oil,vlasový olej
+life.personal_care,cotton,vata
+life.personal_care,mouthwash,ústní voda
+life.personal_care,miswak,
+life.personal_care,face wash,mycí gel na obličej
+life.personal_care,hand wash,tekuté mýdlo
+life.personal_care,bath,koupel
+life.personal_care,haircut,střih
+life.personal_care,beard,vousy
+life.personal_care,clean hands,čisté ruce
+life.personal_care,hygiene,hygiena
+life.personal_care,mirror,zrcátko
+life.medical,medicine,lék
+life.medical,tablet,tableta
+life.medical,syrup,sirup
+life.medical,injection,injekce
+life.medical,bandage,obvaz
+life.medical,thermometer,teploměr
+life.medical,fever,horečka
+life.medical,cough,kašel
+life.medical,cold,rýma
+life.medical,headache,bolest hlavy
+life.medical,stomachache,bolest břicha
+life.medical,toothache,bolest zubu
+life.medical,pain,bolest
+life.medical,wound,rána
+life.medical,first aid,první pomoc
+life.medical,ambulance,sanitka
+life.medical,pharmacy,lékárna
+life.medical,nurse,zdravotní sestra
+life.medical,dentist,zubař
+life.medical,patient,pacient
+life.medical,prescription,recept
+life.medical,surgery,operace
+life.medical,recovery,uzdravení
+life.medical,healthy,zdravý
+life.personality,kind,laskavý
+life.personality,honest,poctivý
+life.personality,brave,odvážný
+life.personality,patient,trpělivý
+life.personality,polite,zdvořilý
+life.personality,generous,štědrý
+life.personality,funny,vtipný
+life.personality,smart,chytrý
+life.personality,shy,stydlivý
+life.personality,lazy,líný
+life.personality,hardworking,pracovitý
+life.personality,calm,klidný
+life.personality,curious,zvědavý
+life.personality,careful,opatrný
+life.personality,creative,tvořivý
+life.personality,modest,skromný
+life.personality,trustworthy,důvěryhodný
+life.personality,friendly,přátelský
+life.personality,determined,odhodlaný
+life.personality,grateful,vděčný
+life.personality,stubborn,tvrdohlavý
+life.personality,responsible,zodpovědný
+life.personality,selfish,sobecký
+life.personality,cheerful,veselý
+life.relationships,friend,přítel
+life.relationships,neighbor,soused
+life.relationships,colleague,kolega
+life.relationships,classmate,spolužák
+life.relationships,teacher,učitel
+life.relationships,guest,host
+life.relationships,host,hostitel
+life.relationships,relative,příbuzný
+life.relationships,cousin,bratranec
+life.relationships,uncle,strýc
+life.relationships,aunt,teta
+life.relationships,grandfather,dědeček
+life.relationships,grandmother,babička
+life.relationships,nephew,synovec
+life.relationships,niece,neteř
+life.relationships,twin,dvojče
+life.relationships,husband,manžel
+life.relationships,wife,manželka
+life.relationships,in-laws,tchán a tchyně
+life.relationships,stranger,cizinec
+life.relationships,community,komunita
+life.relationships,trust,důvěra
+life.relationships,help,pomoc
+life.relationships,visit,návštěva
+life.relationships,promise,slib
+life.shopping,shop,obchod
+life.shopping,market,trh
+life.shopping,supermarket,supermarket
+life.shopping,price,cena
+life.shopping,discount,sleva
+life.shopping,cash,hotovost
+life.shopping,credit card,kreditní karta
+life.shopping,receipt,účtenka
+life.shopping,basket,košík
+life.shopping,shopping cart,nákupní vozík
+life.shopping,cashier,pokladní
+life.shopping,customer,zákazník
+life.shopping,seller,prodavač
+life.shopping,buy,koupit
+life.shopping,sell,prodat
+life.shopping,pay,zaplatit
+life.shopping,change,drobné
+life.shopping,expensive,drahý
+life.shopping,cheap,levný
+life.shopping,size,velikost
+life.shopping,fit,padnout
+life.shopping,bag,taška
+life.shopping,shopping list,nákupní seznam
+life.shopping,open,otevřeno
+life.shopping,closed,zavřeno
+life.hobbies,reading,čtení
+life.hobbies,drawing,kreslení
+life.hobbies,painting,malování
+life.hobbies,photography,fotografování
+life.hobbies,gardening,zahradničení
+life.hobbies,cooking,vaření
+life.hobbies,fishing,rybaření
+life.hobbies,hiking,turistika
+life.hobbies,cycling,cyklistika
+life.hobbies,swimming,plavání
+life.hobbies,chess,šachy
+life.hobbies,puzzle,hlavolam
+life.hobbies,collecting,sbírání
+life.hobbies,knitting,pletení
+life.hobbies,sewing,šití
+life.hobbies,writing,psaní
+life.hobbies,calligraphy,kaligrafie
+life.hobbies,travel,cestování
+life.hobbies,camping,kempování
+life.hobbies,football,fotbal
+life.hobbies,cricket,kriket
+life.hobbies,badminton,badminton
+life.hobbies,volunteering,dobrovolnictví
+life.hobbies,learning,učení
+life.kids_play,toy,hračka
+life.kids_play,ball,míč
+life.kids_play,doll,panenka
+life.kids_play,puzzle piece,dílek skládačky
+life.kids_play,building blocks,stavebnice
+life.kids_play,slide,skluzavka
+life.kids_play,swing,houpačka
+life.kids_play,playground,hřiště
+life.kids_play,kite,drak
+life.kids_play,balloon,balónek
+life.kids_play,crayon,pastelka
+life.kids_play,coloring book,omalovánky
+life.kids_play,story,pohádka
+life.kids_play,hide and seek,schovávaná
+life.kids_play,jump rope,švihadlo
+life.kids_play,marbles,kuličky
+life.kids_play,toy car,autíčko
+life.kids_play,sandbox,pískoviště
+life.kids_play,bicycle,kolo
+life.kids_play,play,hrát si
+life.kids_play,laugh,smát se
+life.kids_play,race,závod
+life.kids_play,game,hra
+life.kids_play,team,tým
+life.appearance,tall,vysoký
+life.appearance,short,malý
+life.appearance,thin,hubený
+life.appearance,strong,silný
+life.appearance,young,mladý
+life.appearance,old,starý
+life.appearance,beautiful,krásný
+life.appearance,handsome,pohledný
+life.appearance,neat,upravený
+life.appearance,black hair,černé vlasy
+life.appearance,long hair,dlouhé vlasy
+life.appearance,curly hair,kudrnaté vlasy
+life.appearance,brown eyes,hnědé oči
+life.appearance,smile,úsměv
+life.appearance,glasses,brýle
+life.appearance,hat,klobouk
+life.appearance,scarf,šála
+life.appearance,clean clothes,čisté oblečení
+life.appearance,pale,bledý
+life.appearance,tanned,opálený
+life.appearance,wrinkle,vráska
+life.appearance,face,obličej
+life.appearance,height,výška
+life.appearance,weight,váha
+life.senses,sight,zrak
+life.senses,hearing,sluch
+life.senses,smell,čich
+life.senses,taste,chuť
+life.senses,touch,hmat
+life.senses,see,vidět
+life.senses,hear,slyšet
+life.senses,feel,cítit
+life.senses,loud noise,hlasitý hluk
+life.senses,silence,ticho
+life.senses,sweet taste,sladká chuť
+life.senses,bitter,hořký
+life.senses,salty,slaný
+life.senses,sour taste,kyselá chuť
+life.senses,soft,měkký
+life.senses,rough,drsný
+life.senses,smooth,hladký
+life.senses,hot,horký
+life.senses,cold,studený
+life.senses,fragrant,voňavý
+life.senses,bright light,ostré světlo
+life.senses,sound,zvuk
+life.senses,color,barva
+life.senses,blurry,rozmazaný
+study.subjects,mathematics,matematika
+study.subjects,science,přírodní vědy
+study.subjects,physics,fyzika
+study.subjects,chemistry,chemie
+study.subjects,biology,biologie
+study.subjects,history,dějepis
+study.subjects,geography,zeměpis
+study.subjects,language,jazyk
+study.subjects,literature,literatura
+study.subjects,grammar,gramatika
+study.subjects,art,umění
+study.subjects,physical education,tělesná výchova
+study.subjects,computer science,informatika
+study.subjects,economics,ekonomie
+study.subjects,philosophy,filozofie
+study.subjects,psychology,psychologie
+study.subjects,medicine,medicína
+study.subjects,engineering,inženýrství
+study.subjects,law,právo
+study.subjects,astronomy,astronomie
+study.subjects,handwriting,rukopis
+study.subjects,reading,čtenářská gramotnost
+study.subjects,spelling,pravopis
+study.subjects,subject,předmět
+study.math,number,číslo
+study.math,addition,sčítání
+study.math,subtraction,odčítání
+study.math,multiplication,násobení
+study.math,division,dělení
+study.math,fraction,zlomek
+study.math,decimal,desetinné číslo
+study.math,percentage,procento
+study.math,equation,rovnice
+study.math,angle,úhel
+study.math,triangle,trojúhelník
+study.math,square,čtverec
+study.math,circle,kruh
+study.math,rectangle,obdélník
+study.math,line,přímka
+study.math,area,obsah
+study.math,perimeter,obvod
+study.math,volume,objem
+study.math,average,průměr
+study.math,zero,nula
+study.math,even number,sudé číslo
+study.math,odd number,liché číslo
+study.math,total,součet
+study.math,calculate,vypočítat
+study.science_lab,experiment,pokus
+study.science_lab,microscope,mikroskop
+study.science_lab,test tube,zkumavka
+study.science_lab,beaker,kádinka
+study.science_lab,magnet,magnet
+study.science_lab,atom,atom
+study.science_lab,molecule,molekula
+study.science_lab,energy,energie
+study.science_lab,force,síla
+study.science_lab,gravity,gravitace
+study.science_lab,electricity,elektřina
+study.science_lab,circuit,elektrický obvod
+study.science_lab,temperature,teplota
+study.science_lab,measurement,měření
+study.science_lab,scale,stupnice
+study.science_lab,result,výsledek
+study.science_lab,hypothesis,hypotéza
+study.science_lab,observation,pozorování
+study.science_lab,liquid,kapalina
+study.science_lab,solid,pevná látka
+study.science_lab,gas,plyn
+study.science_lab,oxygen,kyslík
+study.science_lab,cell,buňka
+study.science_lab,laboratory,laboratoř
+study.computing,program,program
+study.computing,software,software
+study.computing,hardware,hardware
+study.computing,file,soubor
+study.computing,folder,složka
+study.computing,password,heslo
+study.computing,internet,internet
+study.computing,website,webová stránka
+study.computing,email,e-mail
+study.computing,download,stáhnout
+study.computing,upload,nahrát
+study.computing,search,hledat
+study.computing,click,kliknout
+study.computing,data,data
+study.computing,code,kód
+study.computing,application,aplikace
+study.computing,network,síť
+study.computing,virus,virus
+study.computing,backup,záloha
+study.computing,update,aktualizace
+study.computing,account,účet
+study.computing,link,odkaz
+study.computing,save,uložit
+study.computing,delete,smazat
+study.phone_comm,phone call,telefonní hovor
+study.phone_comm,message,zpráva
+study.phone_comm,text message,textová zpráva
+study.phone_comm,contact,kontakt
+study.phone_comm,phone number,telefonní číslo
+study.phone_comm,signal,signál
+study.phone_comm,voicemail,hlasová schránka
+study.phone_comm,video call,videohovor
+study.phone_comm,ring,zazvonit
+study.phone_comm,answer the phone,zvednout telefon
+study.phone_comm,hang up,zavěsit
+study.phone_comm,busy line,obsazená linka
+study.phone_comm,wrong number,špatné číslo
+study.phone_comm,speak slowly,mluvte pomalu
+study.phone_comm,repeat please,opakujte prosím
+study.phone_comm,call back,zavolat zpět
+study.phone_comm,leave a message,zanechat vzkaz
+study.phone_comm,send,odeslat
+study.phone_comm,receive,přijmout
+study.phone_comm,attachment,příloha
+study.phone_comm,reply,odpovědět
+study.phone_comm,forward,přeposlat
+study.phone_comm,notification,oznámení
+study.phone_comm,online,online
+study.adverbs,always,vždy
+study.adverbs,never,nikdy
+study.adverbs,sometimes,někdy
+study.adverbs,often,často
+study.adverbs,usually,obvykle
+study.adverbs,rarely,zřídka
+study.adverbs,now,nyní
+study.adverbs,soon,brzy
+study.adverbs,already,již
+study.adverbs,yet,ještě
+study.adverbs,again,znovu
+study.adverbs,together,společně
+study.adverbs,quickly,rychle
+study.adverbs,slowly,pomalu
+study.adverbs,carefully,pozorně
+study.adverbs,well,dobře
+study.adverbs,very,velmi
+study.adverbs,too,příliš
+study.adverbs,almost,téměř
+study.adverbs,only,pouze
+study.adverbs,here,tady
+study.adverbs,there,tam
+study.adverbs,everywhere,všude
+study.adverbs,today,dnes
+study.adverbs,tomorrow,zítra
+study.adverbs,yesterday,včera
+study.prepositions,in,v
+study.prepositions,on,na
+study.prepositions,under,pod
+study.prepositions,above,nad
+study.prepositions,between,mezi
+study.prepositions,behind,za
+study.prepositions,in front of,před
+study.prepositions,next to,vedle
+study.prepositions,near,blízko
+study.prepositions,inside,uvnitř
+study.prepositions,outside,venku
+study.prepositions,with,s
+study.prepositions,without,bez
+study.prepositions,from,od
+study.prepositions,to,k
+study.prepositions,for,pro
+study.prepositions,about,o
+study.prepositions,before,předtím
+study.prepositions,after,potom
+study.prepositions,during,během
+study.prepositions,until,dokud
+study.prepositions,across,přes
+study.prepositions,through,skrz
+study.prepositions,towards,směrem
+study.prepositions,around,kolem
+study.verbs_motion,go,jít
+study.verbs_motion,come,přijít
+study.verbs_motion,walk,chodit
+study.verbs_motion,run,běžet
+study.verbs_motion,jump,skákat
+study.verbs_motion,climb,lézt
+study.verbs_motion,enter,vstoupit
+study.verbs_motion,leave,odejít
+study.verbs_motion,arrive,dorazit
+study.verbs_motion,return,vrátit se
+study.verbs_motion,turn,otočit se
+study.verbs_motion,stop,zastavit
+study.verbs_motion,follow,následovat
+study.verbs_motion,go across,přejít
+study.verbs_motion,fall,padat
+study.verbs_motion,rise,vstát
+study.verbs_motion,move,pohybovat se
+study.verbs_motion,travel,cestovat
+study.verbs_motion,fly,letět
+study.verbs_motion,swim,plavat
+study.verbs_motion,ride,jet
+study.verbs_motion,drive,řídit
+study.verbs_motion,carry,nést
+study.verbs_motion,push,tlačit
+study.verbs_motion,pull,táhnout
+study.verbs_mind,think,myslet
+study.verbs_mind,know,vědět
+study.verbs_mind,understand,rozumět
+study.verbs_mind,remember,pamatovat si
+study.verbs_mind,forget,zapomenout
+study.verbs_mind,believe,věřit
+study.verbs_mind,decide,rozhodnout se
+study.verbs_mind,imagine,představit si
+study.verbs_mind,learn,naučit se
+study.verbs_mind,wonder,divit se
+study.verbs_mind,guess,hádat
+study.verbs_mind,doubt,pochybovat
+study.verbs_mind,hope,doufat
+study.verbs_mind,want,chtít
+study.verbs_mind,need,potřebovat
+study.verbs_mind,like,mít rád
+study.verbs_mind,prefer,upřednostnit
+study.verbs_mind,choose,vybrat
+study.verbs_mind,agree,souhlasit
+study.verbs_mind,disagree,nesouhlasit
+study.verbs_mind,focus,soustředit se
+study.verbs_mind,notice,všimnout si
+study.verbs_mind,realize,uvědomit si
+study.verbs_mind,consider,zvážit
+study.business,company,společnost
+study.business,manager,vedoucí
+study.business,employee,zaměstnanec
+study.business,salary,plat
+study.business,contract,smlouva
+study.business,customer service,zákaznický servis
+study.business,profit,zisk
+study.business,price list,ceník
+study.business,invoice,faktura
+study.business,meeting room,zasedací místnost
+study.business,project,projekt
+study.business,deadline,termín
+study.business,budget,rozpočet
+study.business,client,klient
+study.business,partner,partner
+study.business,market,trh
+study.business,product,výrobek
+study.business,service,služba
+study.business,report,hlášení
+study.business,goal,cíl
+study.business,team leader,vedoucí týmu
+study.business,interview,pohovor
+study.business,resume,životopis
+study.business,trade,obchodování
+study.documents,document,dokument
+study.documents,form,formulář
+study.documents,signature,podpis
+study.documents,passport,pas
+study.documents,identity card,občanský průkaz
+study.documents,certificate,osvědčení
+study.documents,letter,dopis
+study.documents,envelope,obálka
+study.documents,stamp,razítko
+study.documents,copy,kopie
+study.documents,original,originál
+study.documents,application form,přihláška
+study.documents,address,adresa
+study.documents,year of birth,rok narození
+study.documents,name,jméno
+study.documents,page,stránka
+study.documents,folder,desky
+study.documents,paper,papír
+study.documents,pen,pero
+study.documents,print,tisknout
+study.documents,scan,skenovat
+study.documents,fill in,vyplnit
+study.documents,sign,podepsat
+study.documents,file,spis
+study.media_news,news,novinky
+study.media_news,newspaper,noviny
+study.media_news,magazine,časopis
+study.media_news,radio,rádio
+study.media_news,television channel,televizní kanál
+study.media_news,headline,titulek
+study.media_news,article,článek
+study.media_news,report,reportáž
+study.media_news,journalist,novinář
+study.media_news,interview,rozhovor
+study.media_news,documentary,dokumentární film
+study.media_news,weather forecast,předpověď počasí
+study.media_news,advertisement,reklama
+study.media_news,source,zdroj
+study.media_news,fact,fakt
+study.media_news,opinion,názor
+study.media_news,channel,kanál
+study.media_news,podcast,podcast
+study.media_news,video,video
+study.media_news,photo,fotka
+study.media_news,subscribe,odebírat
+study.media_news,publish,zveřejnit
+study.media_news,read the news,číst zprávy
+study.media_news,watch,sledovat
+study.media_news,broadcast,vysílání
+study.language_learning,word,slovo
+study.language_learning,sentence,věta
+study.language_learning,letter,písmeno
+study.language_learning,alphabet,abeceda
+study.language_learning,pronunciation,výslovnost
+study.language_learning,meaning,význam
+study.language_learning,translation,překlad
+study.language_learning,dictionary,slovník
+study.language_learning,vocabulary,slovní zásoba
+study.language_learning,conversation,konverzace
+study.language_learning,question,otázka
+study.language_learning,answer,odpověď
+study.language_learning,example,příklad
+study.language_learning,mistake,chyba
+study.language_learning,correct,správně
+study.language_learning,practice,cvičení
+study.language_learning,lesson,lekce
+study.language_learning,accent,přízvuk
+study.language_learning,native speaker,rodilý mluvčí
+study.language_learning,fluent,plynulý
+study.language_learning,beginner,začátečník
+study.language_learning,advanced,pokročilý
+study.language_learning,memorize,zapamatovat si
+study.language_learning,review,opakování
+study.exams_study,exam,zkouška
+study.exams_study,test,test
+study.exams_study,grade,známka
+study.exams_study,pass,složit
+study.exams_study,fail,propadnout
+study.exams_study,homework,domácí úkol
+study.exams_study,notebook,sešit
+study.exams_study,textbook,učebnice
+study.exams_study,timetable,rozvrh hodin
+study.exams_study,schedule,harmonogram
+study.exams_study,revision,revize
+study.exams_study,score,skóre
+study.exams_study,diploma,diplom
+study.exams_study,degree,titul
+study.exams_study,scholarship,stipendium
+study.exams_study,semester,semestr
+study.exams_study,lecture,přednáška
+study.exams_study,library,knihovna
+study.exams_study,student,student
+study.exams_study,university,univerzita
+study.exams_study,school,škola
+study.exams_study,research,výzkum
+study.exams_study,knowledge,znalost
+study.exams_study,concentrate,koncentrovat se
+study.quantities,a lot,mnoho
+study.quantities,a little,trochu
+study.quantities,many,hodně
+study.quantities,few,málo
+study.quantities,some,některé
+study.quantities,all,všechno
+study.quantities,none,nic
+study.quantities,half,polovina
+study.quantities,quarter,čtvrtina
+study.quantities,double,dvojnásobek
+study.quantities,pair,pár
+study.quantities,dozen,tucet
+study.quantities,hundred,sto
+study.quantities,thousand,tisíc
+study.quantities,million,milion
+study.quantities,kilogram,kilogram
+study.quantities,gram,gram
+study.quantities,liter,litr
+study.quantities,meter,metr
+study.quantities,kilometer,kilometr
+study.quantities,centimeter,centimetr
+study.quantities,piece,kus
+study.quantities,bunch,svazek
+study.quantities,enough,dost
+study.quantities,more,více
+study.quantities,less,méně
+study.calendar,day,den
+study.calendar,week,týden
+study.calendar,month,měsíc
+study.calendar,year,rok
+study.calendar,Monday,pondělí
+study.calendar,Tuesday,úterý
+study.calendar,Wednesday,středa
+study.calendar,Thursday,čtvrtek
+study.calendar,Friday,pátek
+study.calendar,Saturday,sobota
+study.calendar,Sunday,neděle
+study.calendar,weekend,víkend
+study.calendar,January,leden
+study.calendar,February,únor
+study.calendar,March,březen
+study.calendar,April,duben
+study.calendar,May,květen
+study.calendar,June,červen
+study.calendar,July,červenec
+study.calendar,August,srpen
+study.calendar,September,září
+study.calendar,October,říjen
+study.calendar,November,listopad
+study.calendar,December,prosinec
+study.calendar,season,roční období
+study.calendar,spring,jaro
+study.calendar,summer,léto
+study.calendar,autumn,podzim
+study.calendar,winter,zima
+study.calendar,hour,hodina
+study.calendar,minute,minuta
+study.calendar,second,sekunda
+study.calendar,noon,poledne
+study.calendar,midnight,půlnoc
+study.calendar,calendar,kalendář
+study.calendar,day of the month,datum
+study.calendar,holiday,svátek
+study.calendar,Ramadan,ramadán
+study.calendar,Eid,bajram
+world.geography,mountain,hora
+world.geography,hill,kopec
+world.geography,valley,údolí
+world.geography,river,řeka
+world.geography,lake,jezero
+world.geography,sea,moře
+world.geography,ocean,oceán
+world.geography,island,ostrov
+world.geography,desert,poušť
+world.geography,forest,les
+world.geography,plain,rovina
+world.geography,plateau,náhorní plošina
+world.geography,coast,pobřeží
+world.geography,beach,pláž
+world.geography,waterfall,vodopád
+world.geography,volcano,sopka
+world.geography,cave,jeskyně
+world.geography,map,mapa
+world.geography,continent,kontinent
+world.geography,north,sever
+world.geography,south,jih
+world.geography,east,východ
+world.geography,west,západ
+world.geography,globe,glóbus
+world.water_sea,wave,vlna
+world.water_sea,tide,příliv
+world.water_sea,salt water,slaná voda
+world.water_sea,fresh water,sladká voda
+world.water_sea,spring,pramen
+world.water_sea,well,studna
+world.water_sea,pond,rybník
+world.water_sea,stream,potok
+world.water_sea,rain,déšť
+world.water_sea,flood,povodeň
+world.water_sea,dam,přehrada
+world.water_sea,bay,záliv
+world.water_sea,harbor,přístav
+world.water_sea,boat,člun
+world.water_sea,ship,loď
+world.water_sea,sail,plachta
+world.water_sea,anchor,kotva
+world.water_sea,lighthouse,maják
+world.water_sea,shell,lastura
+world.water_sea,coral,korál
+world.water_sea,sand,písek
+world.water_sea,deep,hluboký
+world.water_sea,shallow,mělký
+world.water_sea,drop,kapka
+world.countries,country,země
+world.countries,capital,hlavní město
+world.countries,flag,vlajka
+world.countries,border,hranice
+world.countries,citizen,občan
+world.countries,nationality,státní příslušnost
+world.countries,Saudi Arabia,Saúdská Arábie
+world.countries,Egypt,Egypt
+world.countries,Jordan,Jordánsko
+world.countries,Syria,Sýrie
+world.countries,Iraq,Irák
+world.countries,Turkey,Turecko
+world.countries,Iran,Írán
+world.countries,India,Indie
+world.countries,Pakistan,Pákistán
+world.countries,Bangladesh,Bangladéš
+world.countries,China,Čína
+world.countries,Japan,Japonsko
+world.countries,Indonesia,Indonésie
+world.countries,Malaysia,Malajsie
+world.countries,Russia,Rusko
+world.countries,Germany,Německo
+world.countries,France,Francie
+world.countries,Spain,Španělsko
+world.countries,Italy,Itálie
+world.countries,United Kingdom,Spojené království
+world.countries,United States,Spojené státy americké
+world.countries,Canada,Kanada
+world.countries,Brazil,Brazílie
+world.countries,Nigeria,Nigérie
+world.countries,Morocco,Maroko
+world.countries,Australia,Austrálie
+world.plants_trees,tree,strom
+world.plants_trees,flower,květina
+world.plants_trees,rose,růže
+world.plants_trees,grass,tráva
+world.plants_trees,leaf,list
+world.plants_trees,branch,větev
+world.plants_trees,root,kořen
+world.plants_trees,seed,semeno
+world.plants_trees,trunk,kmen
+world.plants_trees,bush,keř
+world.plants_trees,palm tree,palma
+world.plants_trees,olive tree,olivovník
+world.plants_trees,oak,dub
+world.plants_trees,pine,borovice
+world.plants_trees,bamboo,bambus
+world.plants_trees,cactus,kaktus
+world.plants_trees,moss,mech
+world.plants_trees,petal,okvětní lístek
+world.plants_trees,fruit tree,ovocný strom
+world.plants_trees,mango tree,mangovník
+world.plants_trees,banana tree,banánovník
+world.plants_trees,bloom,kvést
+world.plants_trees,grow,růst
+world.plants_trees,plant,rostlina
+world.farm,farm,farma
+world.farm,farmer,farmář
+world.farm,field,pole
+world.farm,crop,úroda
+world.farm,harvest,sklizeň
+world.farm,plow,orat
+world.farm,tractor,traktor
+world.farm,barn,stodola
+world.farm,irrigation,zavlažování
+world.farm,wheat,pšenice
+world.farm,rice,rýže
+world.farm,corn,kukuřice
+world.farm,barley,ječmen
+world.farm,orchard,sad
+world.farm,greenhouse,skleník
+world.farm,fertilizer,hnojivo
+world.farm,soil,půda
+world.farm,scarecrow,strašák
+world.farm,well water,voda ze studny
+world.farm,hay,seno
+world.farm,sheep,ovce
+world.farm,cow,kráva
+world.farm,goat,koza
+world.farm,chicken,slepice
+world.space,sun,slunce
+world.space,moon,měsíc
+world.space,star,hvězda
+world.space,planet,planeta
+world.space,earth,Země
+world.space,Mars,Mars
+world.space,Jupiter,Jupiter
+world.space,Saturn,Saturn
+world.space,galaxy,galaxie
+world.space,sky,obloha
+world.space,cloud,mrak
+world.space,comet,kometa
+world.space,rocket,raketa
+world.space,astronaut,kosmonaut
+world.space,telescope,dalekohled
+world.space,orbit,oběžná dráha
+world.space,eclipse,zatmění
+world.space,universe,vesmír
+world.space,satellite,družice
+world.space,space,kosmos
+world.space,light year,světelný rok
+world.space,crescent moon,srpek měsíce
+world.space,full moon,úplněk
+world.space,night sky,noční obloha
+world.environment,nature,příroda
+world.environment,environment,životní prostředí
+world.environment,pollution,znečištění
+world.environment,recycling,recyklace
+world.environment,waste,odpad
+world.environment,climate,klima
+world.environment,energy saving,úspora energie
+world.environment,solar energy,sluneční energie
+world.environment,wind energy,větrná energie
+world.environment,clean air,čistý vzduch
+world.environment,drought,sucho
+world.environment,earthquake,zemětřesení
+world.environment,storm,bouře
+world.environment,protect,chránit
+world.environment,save water,šetřit vodou
+world.environment,plastic,plast
+world.environment,trash can,odpadkový koš
+world.environment,reuse,znovu použít
+world.environment,green,zelený
+world.environment,wildlife,divoká zvěř
+world.environment,natural resources,přírodní zdroje
+world.environment,planet earth,planeta Země
+world.environment,temperature rise,nárůst teploty
+world.environment,garbage,smetí
+world.buildings_places,house,dům
+world.buildings_places,apartment,byt
+world.buildings_places,building,budova
+world.buildings_places,school,škola
+world.buildings_places,hospital,nemocnice
+world.buildings_places,mosque,mešita
+world.buildings_places,library,knihovna
+world.buildings_places,bank,banka
+world.buildings_places,post office,pošta
+world.buildings_places,police station,policejní stanice
+world.buildings_places,fire station,hasičská stanice
+world.buildings_places,market place,náměstí
+world.buildings_places,park,park
+world.buildings_places,museum,muzeum
+world.buildings_places,stadium,stadion
+world.buildings_places,factory,továrna
+world.buildings_places,bakery,pekárna
+world.buildings_places,pharmacy,lékárna
+world.buildings_places,university,univerzita
+world.buildings_places,bridge,most
+world.buildings_places,tower,věž
+world.buildings_places,castle,hrad
+world.buildings_places,village,vesnice
+world.buildings_places,city,město
+world.buildings_places,street,ulice
+world.vehicles,car,auto
+world.vehicles,bus,autobus
+world.vehicles,train,vlak
+world.vehicles,airplane,letadlo
+world.vehicles,bicycle,jízdní kolo
+world.vehicles,motorcycle,motocykl
+world.vehicles,truck,nákladní auto
+world.vehicles,taxi,taxi
+world.vehicles,tram,tramvaj
+world.vehicles,metro,metro
+world.vehicles,helicopter,vrtulník
+world.vehicles,ambulance car,záchranka
+world.vehicles,tractor,traktor
+world.vehicles,scooter,skútr
+world.vehicles,rickshaw,rikša
+world.vehicles,wheel,kolo
+world.vehicles,engine,motor
+world.vehicles,fuel,palivo
+world.vehicles,tire,pneumatika
+world.vehicles,steering wheel,volant
+world.vehicles,seat belt,bezpečnostní pás
+world.vehicles,brake,brzda
+world.vehicles,horn,klakson
+world.vehicles,license plate,registrační značka
+world.airport,airport,letiště
+world.airport,flight,let
+world.airport,ticket,jízdenka
+world.airport,boarding pass,palubní vstupenka
+world.airport,luggage,zavazadla
+world.airport,suitcase,kufr
+world.airport,passport control,pasová kontrola
+world.airport,customs,celnice
+world.airport,gate,východ k letadlu
+world.airport,runway,přistávací dráha
+world.airport,pilot,pilot
+world.airport,passenger,cestující
+world.airport,departure,odlet
+world.airport,arrival,přílet
+world.airport,delay,zpoždění
+world.airport,check-in,odbavení
+world.airport,window seat,místo u okna
+world.airport,security check,bezpečnostní kontrola
+world.airport,visa,vízum
+world.airport,baggage claim,výdej zavazadel
+world.airport,take off,vzlétnout
+world.airport,land,přistát
+world.airport,round trip,zpáteční cesta
+world.airport,terminal,terminál
+world.hotel_tourism,hotel,hotel
+world.hotel_tourism,room,pokoj
+world.hotel_tourism,reception,recepce
+world.hotel_tourism,reservation,rezervace pokoje
+world.hotel_tourism,key card,klíčová karta
+world.hotel_tourism,breakfast included,snídaně v ceně
+world.hotel_tourism,tourist,turista
+world.hotel_tourism,guide,průvodce
+world.hotel_tourism,tour,zájezd
+world.hotel_tourism,souvenir,suvenýr
+world.hotel_tourism,postcard,pohlednice
+world.hotel_tourism,sightseeing,prohlídka památek
+world.hotel_tourism,camera,kamera
+world.hotel_tourism,map,plánek města
+world.hotel_tourism,vacation,dovolená
+world.hotel_tourism,check out,odhlásit se
+world.hotel_tourism,room for one,jednolůžkový pokoj
+world.hotel_tourism,double room,dvoulůžkový pokoj
+world.hotel_tourism,towel service,služba ručníků
+world.hotel_tourism,elevator,výtah
+world.hotel_tourism,view,výhled
+world.hotel_tourism,ancient site,starověká památka
+world.hotel_tourism,travel bag,cestovní taška
+world.sports_fitness,exercise,tělesné cvičení
+world.sports_fitness,run,běh
+world.sports_fitness,walk,procházka
+world.sports_fitness,stretch,protahování
+world.sports_fitness,push-up,kliky
+world.sports_fitness,sit-up,sedy-lehy
+world.sports_fitness,yoga,jóga
+world.sports_fitness,gym,posilovna
+world.sports_fitness,coach,trenér
+world.sports_fitness,team sport,týmový sport
+world.sports_fitness,match,zápas
+world.sports_fitness,goal,gól
+world.sports_fitness,referee,rozhodčí
+world.sports_fitness,winner,vítěz
+world.sports_fitness,loser,poražený
+world.sports_fitness,medal,medaile
+world.sports_fitness,tennis,tenis
+world.sports_fitness,basketball,basketbal
+world.sports_fitness,volleyball,volejbal
+world.sports_fitness,wrestling,zápasení
+world.sports_fitness,archery,lukostřelba
+world.sports_fitness,jogging,klusání
+world.sports_fitness,sweat,pot
+world.sports_fitness,warm up,rozcvička
+world.sports_fitness,fit,ve formě
+world.professions,doctor,lékař
+world.professions,teacher,pedagog
+world.professions,engineer,inženýr
+world.professions,farmer,zemědělec
+world.professions,driver,řidič
+world.professions,pilot,letec
+world.professions,nurse,ošetřovatelka
+world.professions,lawyer,právník
+world.professions,judge,soudce
+world.professions,police officer,policista
+world.professions,firefighter,hasič
+world.professions,baker,pekař
+world.professions,tailor,krejčí
+world.professions,carpenter,truhlář
+world.professions,plumber,instalatér
+world.professions,electrician,elektrikář
+world.professions,mechanic,mechanik
+world.professions,cook,kuchař
+world.professions,shopkeeper,obchodník
+world.professions,accountant,účetní
+world.professions,programmer,programátor
+world.professions,writer,spisovatel
+world.professions,artist,umělec
+world.professions,scientist,vědec
+world.professions,pharmacist,lékárník
+world.workplace_tools,computer desk,počítačový stůl
+world.workplace_tools,stapler,sešívačka
+world.workplace_tools,scissors,nůžky
+world.workplace_tools,ruler,pravítko
+world.workplace_tools,pencil,tužka
+world.workplace_tools,eraser,guma
+world.workplace_tools,marker,fix
+world.workplace_tools,notepad,poznámkový blok
+world.workplace_tools,calculator,kalkulačka
+world.workplace_tools,whiteboard,bílá tabule
+world.workplace_tools,projector,projektor
+world.workplace_tools,photocopier,kopírka
+world.workplace_tools,paper clip,sponka
+world.workplace_tools,helmet,přilba
+world.workplace_tools,gloves,rukavice
+world.workplace_tools,safety glasses,ochranné brýle
+world.workplace_tools,uniform,stejnokroj
+world.workplace_tools,badge,odznak
+world.workplace_tools,forklift,vysokozdvižný vozík
+world.workplace_tools,crane,jeřáb
+world.workplace_tools,bulldozer,buldozer
+world.workplace_tools,wheelbarrow,kolečko
+world.workplace_tools,workbench,pracovní stůl
+world.safety,danger,nebezpečí
+world.safety,safe,bezpečný
+world.safety,careful,opatrně
+world.safety,fire,oheň
+world.safety,fire extinguisher,hasicí přístroj
+world.safety,emergency exit,nouzový východ
+world.safety,help,na pomoc
+world.safety,police,policie
+world.safety,warning,varování
+world.safety,alarm,poplach
+world.safety,first aid kit,lékárnička
+world.safety,seat belt safety,zapnout pásy
+world.safety,helmet safety,nasadit přilbu
+world.safety,crosswalk,přechod pro chodce
+world.safety,traffic light,semafor
+world.safety,red light,červená
+world.safety,green light,zelená
+world.safety,speed limit,omezení rychlosti
+world.safety,accident,nehoda
+world.safety,lost,ztracený
+world.safety,slippery,kluzký
+world.safety,do not touch,nedotýkat se
+world.safety,no entry,zákaz vstupu
+world.safety,careful driving,opatrná jízda
+world.directions,left,vlevo
+world.directions,right,vpravo
+world.directions,straight,rovně
+world.directions,up,nahoru
+world.directions,down,dolů
+world.directions,here,zde
+world.directions,there,tamhle
+world.directions,far,daleko
+world.directions,near,poblíž
+world.directions,corner,roh
+world.directions,intersection,křižovatka
+world.directions,turn left,odbočit vlevo
+world.directions,turn right,odbočit vpravo
+world.directions,go straight,jít rovně
+world.directions,opposite,naproti
+world.directions,beside,po boku
+world.directions,middle,uprostřed
+world.directions,where is,kde je
+world.directions,distance,vzdálenost
+world.directions,address,adresa
+world.directions,road sign,dopravní značka
+world.directions,map reading,čtení mapy
+world.directions,lost way,zabloudit
+world.directions,route,trasa
+world.shapes_sizes,round,kulatý
+world.shapes_sizes,square shape,čtvercový tvar
+world.shapes_sizes,triangle shape,trojúhelníkový tvar
+world.shapes_sizes,oval,ovál
+world.shapes_sizes,star shape,tvar hvězdy
+world.shapes_sizes,straight line,rovná čára
+world.shapes_sizes,curve,křivka
+world.shapes_sizes,big,velký
+world.shapes_sizes,small,malý
+world.shapes_sizes,huge,obrovský
+world.shapes_sizes,tiny,nepatrný
+world.shapes_sizes,wide,široký
+world.shapes_sizes,narrow,úzký
+world.shapes_sizes,long,dlouhý
+world.shapes_sizes,thick,tlustý
+world.shapes_sizes,thin layer,tenká vrstva
+world.shapes_sizes,flat,plochý
+world.shapes_sizes,deep hole,hluboká jáma
+world.shapes_sizes,pattern,vzor
+world.shapes_sizes,striped,pruhovaný
+world.shapes_sizes,dotted,puntíkovaný
+world.shapes_sizes,size,rozměr
+world.shapes_sizes,shape,tvar
+world.shapes_sizes,corner point,vrchol
+world.materials,wood,dřevo
+world.materials,metal,kov
+world.materials,iron metal,železo
+world.materials,steel,ocel
+world.materials,gold,zlato
+world.materials,silver,stříbro
+world.materials,copper,měď
+world.materials,aluminum,hliník
+world.materials,glass material,skleněný materiál
+world.materials,plastic material,umělá hmota
+world.materials,rubber,kaučuk
+world.materials,leather,kůže
+world.materials,cotton fabric,bavlněná látka
+world.materials,wool,vlna
+world.materials,silk,hedvábí
+world.materials,paper material,papírovina
+world.materials,cardboard,karton
+world.materials,stone,kámen
+world.materials,brick,cihla
+world.materials,cement,cement
+world.materials,clay,jíl
+world.materials,concrete,beton
+world.materials,marble,mramor
+world.materials,ceramic,keramika
+world.wild_animals,lion,lev
+world.wild_animals,tiger,tygr
+world.wild_animals,elephant,slon
+world.wild_animals,bear,medvěd
+world.wild_animals,wolf,vlk
+world.wild_animals,fox,liška
+world.wild_animals,deer,jelen
+world.wild_animals,monkey,opice
+world.wild_animals,giraffe,žirafa
+world.wild_animals,zebra,zebra
+world.wild_animals,camel,velbloud
+world.wild_animals,leopard,levhart
+world.wild_animals,rhinoceros,nosorožec
+world.wild_animals,hippopotamus,hroch
+world.wild_animals,crocodile,krokodýl
+world.wild_animals,snake,had
+world.wild_animals,turtle,želva
+world.wild_animals,rabbit,králík
+world.wild_animals,squirrel,veverka
+world.wild_animals,jackal,šakal
+world.wild_animals,kangaroo,klokan
+world.wild_animals,panda,panda
+world.wild_animals,gazelle,gazela
+world.farm_pets,cat,kočka
+world.farm_pets,dog,pes
+world.farm_pets,horse,kůň
+world.farm_pets,donkey,osel
+world.farm_pets,cow farm,dojnice
+world.farm_pets,buffalo,buvol
+world.farm_pets,goat farm,kozel
+world.farm_pets,sheep farm,beran
+world.farm_pets,rooster,kohout
+world.farm_pets,duck,kachna
+world.farm_pets,goose,husa
+world.farm_pets,pigeon,holub
+world.farm_pets,parrot,papoušek
+world.farm_pets,fish pet,akvarijní rybka
+world.farm_pets,hamster,křeček
+world.farm_pets,kitten,koťátko
+world.farm_pets,puppy,štěně
+world.farm_pets,calf,tele
+world.farm_pets,lamb animal,jehně
+world.farm_pets,pet food,krmivo pro zvířata
+world.farm_pets,pet,domácí mazlíček
+world.farm_pets,cage,klec
+world.farm_pets,leash,vodítko
+world.birds_insects,bird,pták
+world.birds_insects,eagle,orel
+world.birds_insects,owl,sova
+world.birds_insects,sparrow,vrabec
+world.birds_insects,crow,vrána
+world.birds_insects,falcon,sokol
+world.birds_insects,peacock,páv
+world.birds_insects,swan,labuť
+world.birds_insects,ostrich,pštros
+world.birds_insects,penguin,tučňák
+world.birds_insects,bee,včela
+world.birds_insects,butterfly,motýl
+world.birds_insects,ant,mravenec
+world.birds_insects,fly,moucha
+world.birds_insects,mosquito,komár
+world.birds_insects,spider,pavouk
+world.birds_insects,beetle,brouk
+world.birds_insects,grasshopper,kobylka
+world.birds_insects,dragonfly,vážka
+world.birds_insects,ladybug,beruška
+world.birds_insects,wing,křídlo
+world.birds_insects,nest,hnízdo
+world.birds_insects,feather,pírko
+world.birds_insects,beehive,úl
+world.sea_life,fish,ryba
+world.sea_life,whale,velryba
+world.sea_life,dolphin,delfín
+world.sea_life,shark,žralok
+world.sea_life,octopus,chobotnice
+world.sea_life,jellyfish,medúza
+world.sea_life,starfish,hvězdice
+world.sea_life,seahorse,mořský koník
+world.sea_life,crab animal,krab
+world.sea_life,lobster,humr
+world.sea_life,seal,tuleň
+world.sea_life,turtle sea,mořská želva
+world.sea_life,clam,škeble
+world.sea_life,seaweed,mořská řasa
+world.sea_life,fin,ploutev
+world.sea_life,scales,šupiny
+world.sea_life,gills,žábry
+world.sea_life,school of fish,hejno ryb
+life.body_health,skin,pokožka
+life.body_health,lip,ret
+life.body_health,forehead,čelo
+life.body_health,eyebrow,obočí
+life.body_health,eyelash,řasa
+life.body_health,palm,dlaň
+life.body_health,fist,pěst
+life.body_health,thumb,palec
+life.body_health,nail,nehet
+life.body_health,wrist,zápěstí
+life.body_health,ankle,kotník
+life.body_health,toe,prst u nohy
+life.body_health,waist,pas
+life.body_health,throat,hrdlo
+life.body_health,lung,plíce
+life.body_health,kidney,ledvina
+life.body_health,spine,páteř
+life.body_health,vein,žíla
+life.body_health,tear,slza
+life.body_health,voice,hlas
+life.relationships,man,muž
+life.relationships,woman,žena
+life.relationships,boy,chlapec
+life.relationships,girl,dívka
+life.relationships,baby,miminko
+life.relationships,child,dítě
+life.relationships,adult,dospělý
+life.relationships,elder,stařec
+life.relationships,people,lidé
+life.relationships,person,osoba
+life.relationships,family,rodina
+life.relationships,parents,rodiče
+life.relationships,brother-in-law,švagr
+life.relationships,orphan,sirotek
+life.relationships,widow,vdova
+life.relationships,leader,vůdce
+life.relationships,member,člen
+life.relationships,group,skupina
+life.relationships,crowd,dav
+life.relationships,pair of friends,dvojice přátel
+study.verbs_daily,give,dát
+study.verbs_daily,take,vzít
+study.verbs_daily,make,udělat
+study.verbs_daily,say,říct
+study.verbs_daily,tell,vyprávět
+study.verbs_daily,sit,sedět
+study.verbs_daily,stand,stát
+study.verbs_daily,live,bydlet
+study.verbs_daily,find,najít
+study.verbs_daily,lose,ztratit
+study.verbs_daily,keep,ponechat
+study.verbs_daily,bring,přinést
+study.verbs_daily,show,ukázat
+study.verbs_daily,call,volat
+study.verbs_daily,try,zkusit
+study.verbs_daily,use,použít
+study.verbs_daily,change,změnit
+study.verbs_daily,build,postavit
+study.verbs_daily,break,rozbít
+study.verbs_daily,fix,opravit
+study.verbs_daily,cut,řezat
+study.verbs_daily,wash,mýt
+study.verbs_daily,cook meal,vařit jídlo
+study.verbs_daily,eat,jíst
+study.verbs_daily,drink,pít
+study.verbs_daily,sleep,spát
+study.verbs_daily,wake up,probudit se
+study.verbs_daily,wear,nosit
+study.verbs_daily,open,otevřít
+study.verbs_daily,close,zavřít
+study.verbs_daily,buy,nakoupit
+study.verbs_daily,pay for,platit
+study.verbs_daily,meet,setkat se
+study.verbs_daily,visit,navštívit
+study.verbs_daily,invite,pozvat
+study.verbs_daily,thank,poděkovat
+study.verbs_daily,love,milovat
+study.verbs_daily,smile,usmívat se
+study.verbs_daily,cry,plakat
+study.verbs_daily,shout,křičet
+study.verbs_daily,whisper,šeptat
+study.verbs_daily,teach,učit
+study.verbs_daily,count,počítat
+study.verbs_daily,draw,nakreslit
+study.verbs_daily,sweep,zametat
+study.verbs_daily,pray,modlit se
+study.verbs_daily,rest,odpočívat
+study.verbs_daily,born,narodit se
+study.verbs_daily,grow up,dospívat
+study.verbs_daily,die,zemřít
+life.produce,grape,hrozen
+life.produce,apple,jablko
+life.produce,banana,banán
+life.produce,mango,mango
+life.produce,watermelon,meloun
+life.produce,melon,cukrový meloun
+life.produce,pear,hruška
+life.produce,peach,broskev
+life.produce,plum,švestka
+life.produce,fig,fík
+life.produce,pomegranate,granátové jablko
+life.produce,strawberry,jahoda
+life.produce,guava,guava
+life.produce,papaya,papája
+life.produce,tomato,rajče
+life.produce,potato,brambor
+life.produce,eggplant,lilek
+life.produce,cauliflower,květák
+life.produce,cabbage,zelí
+life.produce,peas,hrách
+life.produce,beans,fazole
+life.produce,okra,okra
+life.produce,radish,ředkvička
+life.produce,beetroot,červená řepa
+life.produce,pumpkin,dýně
+life.produce,lettuce,salát
+life.produce,coriander,koriandr
+life.produce,parsley,petržel
+life.produce,mint,máta
+life.produce,green chili,zelená chilli papička
+life.spices_grains,oil,olej
+life.spices_grains,salt,sůl
+life.spices_grains,black pepper,černý pepř
+life.spices_grains,cumin,kmín
+life.spices_grains,turmeric,kurkuma
+life.spices_grains,cinnamon,skořice
+life.spices_grains,cardamom,kardamom
+life.spices_grains,clove,hřebíček
+life.spices_grains,vinegar,ocet
+life.spices_grains,lentils,čočka
+life.spices_grains,chickpeas,cizrna
+life.spices_grains,oats,ovesné vločky
+life.spices_grains,semolina,krupice
+life.spices_grains,yeast,droždí
+life.spices_grains,baking powder,prášek do pečiva
+life.spices_grains,sesame,sezam
+life.spices_grains,saffron spice,šafrán
+life.spices_grains,ginger root,zázvor
+life.spices_grains,garlic clove,česnek
+life.spices_grains,cooking oil,jedlý olej
+life.clothing,shirt,košile
+life.clothing,trousers,kalhoty
+life.clothing,dress,šaty
+life.clothing,skirt,sukně
+life.clothing,coat,kabát
+life.clothing,sweater,svetr
+life.clothing,belt,opasek
+life.clothing,socks,ponožky
+life.clothing,shoes,boty
+life.clothing,sandals,sandály
+life.clothing,boots,holínky
+life.clothing,pocket,kapsa
+life.clothing,button,knoflík
+life.clothing,zipper,zip
+life.clothing,sleeve,rukáv
+life.clothing,collar,límec
+life.clothing,pajamas,pyžamo
+life.clothing,traditional dress,lidový kroj
+life.clothing,headscarf,šátek
+life.clothing,turban,turban
+life.clothing,cap,čepice
+life.clothing,raincoat,pláštěnka
+life.clothing,gloves clothing,palčáky
+life.clothing,umbrella,deštník
+life.clothing,uniform clothing,školní uniforma
+home.furniture,sofa bed,rozkládací pohovka
+home.furniture,bunk bed,patrová postel
+home.furniture,dressing table,toaletní stolek
+home.furniture,wall shelf,nástěnná police
+home.furniture,office chair,kancelářská židle
+home.furniture,folding chair,skládací židle
+home.furniture,chest,truhla
+home.furniture,screen divider,paraván
+home.house_rooms,dining room,jídelní pokoj
+home.house_rooms,children's room,dětský pokoj
+home.house_rooms,prayer room,modlitebna
+home.house_rooms,terrace,terasa
+home.house_rooms,porch,veranda
+home.house_rooms,courtyard,nádvoří
+home.house_rooms,pantry,spíž
+home.house_rooms,stairs,schody
+home.house_rooms,chimney,komín
+home.house_rooms,fence,plot
+home.tools_repair,paint,barva
+home.tools_repair,paint roller,malířský váleček
+home.tools_repair,wire,drát
+home.tools_repair,pipe,trubka
+home.tools_repair,tap,kohoutek
+home.tools_repair,leak,únik
+home.tools_repair,crack,prasklina
+home.tools_repair,hole,díra
+home.tools_repair,tool,nástroj
+home.tools_repair,measure,změřit
+home.tools_repair,tighten,utáhnout
+home.tools_repair,loosen,povolit
+home.tools_repair,paint wall,natřít zeď
+home.electronics,earphones,špunty do uší
+home.electronics,microphone,mikrofon
+home.electronics,webcam,webkamera
+home.electronics,hard drive,pevný disk
+home.electronics,wifi,wifi
+home.electronics,bluetooth,bluetooth
+home.electronics,touch screen,dotykový displej
+home.electronics,fan,ventilátor
+home.electronics,air conditioner,klimatizace
+home.electronics,heater,topení
+home.electronics,refrigerator,lednička
+home.electronics,microwave,mikrovlnka
+home.electronics,vacuum cleaner,vysavač
+home.electronics,water heater,ohřívač vody
+home.electronics,electric kettle,rychlovarná konvice
+home.electronics,remote battery,baterie do ovladače
+home.electronics,power cut,výpadek proudu
+home.electronics,turn on,zapnout
+home.electronics,turn off,vypnout
+home.electronics,charge,nabíjet
+home.electronics,plug in,zapojit
+life.drinks,cup of tea,šálek čaje
+life.drinks,cup of water,sklenice vody
+life.drinks,glass,sklenice
+life.drinks,bottle,láhev
+life.drinks,jug,džbán
+life.drinks,straw,brčko
+life.drinks,sugar in tea,čaj s cukrem
+life.drinks,black tea,černý čaj
+life.drinks,spiced tea,kořeněný čaj
+life.drinks,sweet drink,sladký nápoj
+life.drinks,sip,usrkávat
+life.drinks,quench thirst,uhasit žízeň
+life.drinks,pour water,nalít vodu
+life.drinks,boiled water,převařená voda
+life.dairy_bakery,paneer,indický sýr
+life.dairy_bakery,naan,nan
+life.dairy_bakery,roti,roti
+life.dairy_bakery,paratha,paratha
+life.dairy_bakery,sandwich,sendvič
+life.dairy_bakery,pizza,pizza
+life.dairy_bakery,cereal,cereálie
+life.dairy_bakery,omelette,omeleta
+life.dairy_bakery,boiled egg,vejce natvrdo
+life.dairy_bakery,fried egg,sázené vejce
+life.dairy_bakery,whipped cream,šlehačka
+life.dairy_bakery,loaf,bochník
+life.dairy_bakery,crumb,drobek
+life.dairy_bakery,crust,kůrka
+life.meat_fish,rice and chicken,rýže s kuřetem
+life.meat_fish,fish curry,ryba na kari
+life.meat_fish,chicken breast,kuřecí prsa
+life.meat_fish,goat meat,kozí maso
+life.meat_fish,sausage,klobása
+life.meat_fish,fresh meat,čerstvé maso
+life.meat_fish,fishing net,rybářská síť
+life.meat_fish,fishbone,rybí kost
+life.meat_fish,egg,vejce
+life.restaurant,waitress,servírka
+life.restaurant,buffet,bufet
+life.restaurant,fast food,rychlé občerstvení
+life.restaurant,café,kavárna
+life.restaurant,canteen,jídelna
+life.restaurant,sweet dish,sladké jídlo
+life.restaurant,spicy food,pálivé jídlo
+life.restaurant,not spicy,nepálivé
+life.restaurant,water please,vodu prosím
+life.restaurant,the bill please,účet prosím
+life.restaurant,enjoy your meal,dobrou chuť
+life.restaurant,I am vegetarian,jsem vegetarián
+life.restaurant,salt shaker,solnička
+life.restaurant,tray,tác
+life.personal_care,shaving,holení
+life.personal_care,brushing teeth,čištění zubů
+life.personal_care,washing hair,mytí vlasů
+life.personal_care,trimming nails,stříhání nehtů
+life.personal_care,combing hair,česání vlasů
+life.personal_care,ablution,rituální omytí
+life.personal_care,bathroom mirror,koupelnové zrcadlo
+life.personal_care,bath towel,osuška
+life.personal_care,hair dryer,fén
+life.personal_care,cream,krém
+life.personal_care,henna,henna
+life.personal_care,kohl,oční linka
+life.personal_care,oil massage,olejová masáž
+life.medical,sick,nemocný
+life.medical,sore throat,bolest v krku
+life.medical,runny nose,tekoucí nos
+life.medical,sneeze,kýchnout
+life.medical,dizzy,závrať
+life.medical,vomit,zvracet
+life.medical,diarrhea,průjem
+life.medical,rash,vyrážka
+life.medical,swelling,otok
+life.medical,X-ray,rentgen
+life.medical,vaccination,očkování
+life.medical,eye drops,oční kapky
+life.medical,cough syrup,sirup proti kašli
+life.medical,painkiller,lék proti bolesti
+life.medical,ointment,mast
+life.medical,wheelchair,invalidní vozík
+life.medical,crutches,berle
+life.medical,health,zdraví
+life.medical,rest,klid
+life.shopping,bargain,smlouvat
+life.shopping,sale,výprodej
+life.shopping,brand,značka
+life.shopping,label,štítek
+life.shopping,fresh,čerstvý
+life.shopping,packet,balíček
+life.shopping,weigh,vážit
+life.shopping,scale shop,váha
+life.shopping,try on,zkusit si
+life.shopping,fitting room,zkušební kabinka
+life.shopping,return,vrátit zboží
+life.shopping,refund,vrácení peněz
+life.shopping,online shopping,nakupování online
+life.shopping,delivery,doručení
+life.shopping,order online,objednat online
+life.shopping,shopping mall,nákupní centrum
+life.shopping,grocery store,potraviny
+life.hobbies,reading books,čtení knih
+life.hobbies,painting pictures,malování obrazů
+life.hobbies,taking photos,focení
+life.hobbies,growing plants,pěstování rostlin
+life.hobbies,bird watching,pozorování ptáků
+life.hobbies,walking in the park,procházka v parku
+life.hobbies,board game,stolní hra
+life.hobbies,carrom,
+life.hobbies,ludo,člověče nezlob se
+life.hobbies,jigsaw,puzzle
+life.hobbies,embroidery,vyšívání
+life.hobbies,pottery,hrnčířství
+life.hobbies,woodwork,práce se dřevem
+life.hobbies,storytelling,vyprávění příběhů
+life.hobbies,learning languages,učení jazyků
+life.hobbies,memorizing,memorování
+life.hobbies,exploring,zkoumání
