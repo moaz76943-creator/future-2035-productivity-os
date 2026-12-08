@@ -22,9 +22,6 @@ class AppLocalizationsKo extends AppLocalizations {
   String get navFocus => '집중';
 
   @override
-  String get navCalendar => '캘린더';
-
-  @override
   String get navSpaces => '공간';
 
   @override
@@ -404,9 +401,6 @@ class AppLocalizationsKo extends AppLocalizations {
   String focusCycle(int current, int total) {
     return '사이클 $current/$total';
   }
-
-  @override
-  String get focusSkipBreak => '휴식 건너뛰기';
 
   @override
   String get focusStartBreak => '휴식 시작';
@@ -1662,12 +1656,6 @@ class AppLocalizationsKo extends AppLocalizations {
   String get settingsPrivacyStatement => '데이터는 이 기기에만 암호화되어 저장됩니다. 계정도, 분석도, 추적도 없습니다.';
 
   @override
-  String get backupTitle => '내 데이터 백업';
-
-  @override
-  String get backupDesc => '모든 내용의 사본입니다. 비밀번호는 선택 사항입니다.';
-
-  @override
   String get settingsRestore => '백업에서 복원';
 
   @override
@@ -1698,11 +1686,6 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => '비밀번호 확인';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return '선택 사항입니다. 비밀번호 없이 만들려면 비워 두거나 $count자 이상 입력하세요. 잃어버린 비밀번호는 복구할 수 없습니다.';
-  }
 
   @override
   String get backupPasswordMismatch => '비밀번호가 일치하지 않습니다';
@@ -2181,11 +2164,6 @@ class AppLocalizationsKo extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '복습 $count';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '새 카드 $count';
   }
 
   @override
@@ -3098,12 +3076,6 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get speechAppLanguage => '앱 언어';
-
-  @override
-  String get speechFrontLanguage => '앞면 언어';
-
-  @override
-  String get speechBackLanguage => '뒷면 언어';
 
   @override
   String get speechRepeat => '읽기 반복';
@@ -4121,7 +4093,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      '뽀모도로, 카운트다운, 자유 시간 중 하나를 고르고 시작을 누르세요. 휴식은 자동으로 이어질 수 있어요. 설정에서 종료 소리를 고르고, 집중하는 동안 방해 금지를 켜고, 세션마다 자연의 소리를 재생할 수 있습니다.';
+      '뽀모도로, 카운트다운, 자유 시간 중 하나를 고르고 시작을 누르세요. 휴식은 자동으로 이어질 수 있어요. 집중 화면의 세션 계획 아래에서 종료 소리와 세션마다 재생할 자연의 소리를 고를 수 있어요. 집중하는 동안 방해 금지는 설정에서 켭니다.';
 
   @override
   String get faqSoundsQ => '자연의 소리를 섞을 수 있나요?';
@@ -4690,19 +4662,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get focusCalmPacingHint => '초가 움직이지 않고 분 단위와 링만 표시';
 
   @override
-  String get focusFlipHint => '휴대폰을 뒤집어 놓으면 시작됩니다';
-
-  @override
   String get focusImmersive => '몰입 모드';
-
-  @override
-  String get focusImmersiveBlack => '완전한 검정(배터리 절약)';
-
-  @override
-  String get focusFlipToFocus => '뒤집어 집중';
-
-  @override
-  String get focusFlipToFocusHint => '몰입 모드에서 뒤집으면 시작, 들어 올리면 일시정지';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -4862,4 +4822,285 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get gameLevelGold => '골드';
+
+  @override
+  String get gameSentenceTitle => '문장 완성하기';
+
+  @override
+  String get gameNeedSentences => '이 게임을 하려면 예문에 해당 단어가 들어 있는 카드를 4장 이상 추가하세요.';
+
+  @override
+  String get gameStatsTitle => '게임';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 라운드',
+      one: '1라운드',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => '게임이 무엇인가요?';
+
+  @override
+  String get faqGamesA =>
+      '여섯 가지 게임으로 복습 일정에 영향을 주지 않고 덱을 연습합니다. 오늘의 라운드는 모든 덱에서 가장 어려운 카드를 섞습니다. 메달은 최고 점수를 보여 줍니다: 동 60%, 은 80%, 금 95%.';
+
+  @override
+  String get inviteFriendTitle => '친구 초대';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\"에서 $total개 중 $right개를 맞혔어요. 저를 이길 수 있나요?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => '오늘의 라운드가 준비됐어요';
+
+  @override
+  String get notifDailyRoundBody => '짧은 게임으로 단어를 생생하게 유지하세요.';
+
+  @override
+  String get settingsDailyRoundReminder => '오늘의 라운드 알림';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      '하루에 한 번, 플레이할 수 있는 카드가 4장 이상일 때만 알려 줍니다. 기본값은 꺼짐입니다.';
+
+  @override
+  String get packTopicHome => '집';
+
+  @override
+  String get packTopicLife => '생활';
+
+  @override
+  String get packTopicStudy => '공부';
+
+  @override
+  String get packTopicWorld => '세계';
+
+  @override
+  String get packTopicStudyWork => '공부와 일';
+
+  @override
+  String get packTopicDailyLife => '일상생활';
+
+  @override
+  String get packTopicBasics => '기초';
+
+  @override
+  String get packTopicAdvanced => '고급 주제';
+
+  @override
+  String get packTopicTravel => '여행';
+
+  @override
+  String get packTopicWork => '일';
+
+  @override
+  String get packTopicHealth => '건강';
+
+  @override
+  String get packTopicCareerTravel => '진로와 여행';
+
+  @override
+  String get packTopicSocietyTech => '사회와 기술';
+
+  @override
+  String get packTopicFoodDrink => '음식과 음료';
+
+  @override
+  String get notifBriefTitle => '오늘 하루';
+
+  @override
+  String notifBriefTasks(int count) {
+    return '오늘 할 일: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return '복습할 카드: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return '다음 예배: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => '아침 요약';
+
+  @override
+  String get settingsMorningBriefHint => '오늘 할 일, 복습할 카드, 다음 예배 시간을 알림 하나로';
+
+  @override
+  String get settingsMorningBriefTime => '요약 시간';
+
+  @override
+  String get reviewTrickyWord => '어려운 단어';
+
+  @override
+  String get reviewCalmVisuals => '눈 편안 모드';
+
+  @override
+  String get reviewTravelMode => '이동 모드';
+
+  @override
+  String get engagePromptTitle => 'Deep Focus가 도움이 되나요?';
+
+  @override
+  String get engagePromptBody => '공부에 도움이 된다면 간단한 평가나 친구에게 공유해 주시면 큰 힘이 됩니다.';
+
+  @override
+  String get engageRate => '앱 평가하기';
+
+  @override
+  String get engageDone => '다시 묻지 않기';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return '방금 Deep Focus에서 $minutes분간 방해 없이 집중 세션을 마쳤어요 🎯\n오프라인 학습 타이머, 스마트 플래시카드, 데일리 플래너:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Deep Focus로 더 똑똑하게 공부해요 — 오프라인 포모도로 타이머, 스마트 플래시카드, 할 일을 하나의 차분한 앱에서 📚✨\nGoogle Play에서 무료로 사용해 보세요:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Deep Focus에서 $days일 연속 학습 기록을 달성했어요 📚✨\n무료로 집중 습관을 만들어 보세요:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Deep Focus로 만든 학습 노트를 공유해요 📖💡\nGoogle Play에서 무료로 받고 오프라인에서도 똑똑하게 공부하세요:';
+
+  @override
+  String get engageShareChallenge =>
+      '오늘의 학습 챌린지: 몇 분이나 집중할 수 있나요? ⏱️🚀\nDeep Focus에서 함께해요 (무료 오프라인 타이머 & 플래시카드):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Deep Focus에서 “$badge” 배지를 받았어요 🏅\n무료로 집중 습관을 만들어 보세요:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days일 연속 학습!';
+  }
+
+  @override
+  String get engageBadgeFocus => '집중 5시간';
+
+  @override
+  String get engageBadgeCards => '카드 100장 복습';
+
+  @override
+  String get engageInviteStudy => '친구를 초대해 함께 공부하기';
+
+  @override
+  String engageShareWeekly(String time) {
+    return '이번 주에 Deep Focus로 $time 집중해서 공부했어요 📚✨\n집중 습관을 무료로 만들어 보세요:';
+  }
+
+  @override
+  String get flashSubtitle => '카드를 정리하고 똑똑하게 배우세요';
+
+  @override
+  String get tasksAddNewButton => '새 할 일 추가';
+
+  @override
+  String get focusReset => '초기화';
+
+  @override
+  String backupLast(String when) {
+    return '마지막 백업: $when';
+  }
+
+  @override
+  String get backupTitle => '내 데이터 백업';
+
+  @override
+  String get backupDesc => '모든 내용의 사본입니다. 비밀번호는 선택 사항입니다.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return '선택 사항입니다. 비밀번호 없이 만들려면 비워 두거나 $count자 이상 입력하세요. 잃어버린 비밀번호는 복구할 수 없습니다.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Deep Focus로 하루를 계획해요 — 할 일과 차분한 집중 타이머를 하나의 간단한 앱에서 ✅\nGoogle Play에서 무료로 사용해 보세요:';
+
+  @override
+  String get engageShareGoals =>
+      'Deep Focus로 목표를 향해 나아가요 — 작은 걸음을 차분하게 기록해요 🎯\nGoogle Play에서 무료로 사용해 보세요:';
+
+  @override
+  String get engageShareSounds =>
+      'Deep Focus에서 차분한 자연의 소리로 집중해요 — 비, 파도, 숲속의 새 🌿\nGoogle Play에서 무료로 사용해 보세요:';
+
+  @override
+  String get pairTitle => '언어 쌍';
+
+  @override
+  String get pairLearn => '배우는 언어';
+
+  @override
+  String get pairMine => '내 언어';
+
+  @override
+  String get pairSwap => '언어 바꾸기';
+
+  @override
+  String get sectionsMyWords => '내 단어';
+
+  @override
+  String get sectionsBrowse => '섹션';
+
+  @override
+  String get sectionsAll => '모든 단어';
+
+  @override
+  String get sectionsAsCards => '카드로 보기';
+
+  @override
+  String get sectionsAsList => '목록으로 보기';
+
+  @override
+  String get sectionsNew => '새 섹션';
+
+  @override
+  String get sectionsName => '섹션 이름';
+
+  @override
+  String get sectionsHidden => '숨긴 섹션';
+
+  @override
+  String get sectionsHide => '숨기기';
+
+  @override
+  String get sectionsRename => '이름 바꾸기';
+
+  @override
+  String get sectionsMerge => '다음으로 병합…';
+
+  @override
+  String get sectionsMove => '섹션으로 이동';
+
+  @override
+  String get sectionsStudyThis => '이 섹션 학습';
+
+  @override
+  String get sectionsStudyAll => '모두 학습';
+
+  @override
+  String get sectionsEmpty => '아직 아무것도 없어요';
+
+  @override
+  String get sectionsShowStats => '상단에 통계 표시';
 }

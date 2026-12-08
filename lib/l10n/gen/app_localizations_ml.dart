@@ -22,9 +22,6 @@ class AppLocalizationsMl extends AppLocalizations {
   String get navFocus => 'ഫോക്കസ്';
 
   @override
-  String get navCalendar => 'കലണ്ടർ';
-
-  @override
   String get navSpaces => 'ഇടങ്ങൾ';
 
   @override
@@ -408,9 +405,6 @@ class AppLocalizationsMl extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'സൈക്കിൾ $current / $total';
   }
-
-  @override
-  String get focusSkipBreak => 'ഇടവേള ഒഴിവാക്കുക';
 
   @override
   String get focusStartBreak => 'ഇടവേള ആരംഭിക്കുക';
@@ -1744,12 +1738,6 @@ class AppLocalizationsMl extends AppLocalizations {
       'നിങ്ങളുടെ ഡാറ്റ ഈ ഉപകരണത്തിൽ മാത്രം സംഭരിച്ച് എൻക്രിപ്റ്റ് ചെയ്തിരിക്കുന്നു. അക്കൗണ്ടോ അനലിറ്റിക്‌സോ ട്രാക്കിംഗോ ഇല്ല.';
 
   @override
-  String get backupTitle => 'എന്റെ ഡാറ്റ ബാക്കപ്പ് ചെയ്യുക';
-
-  @override
-  String get backupDesc => 'എല്ലാത്തിന്റെയും ഒരു പകർപ്പ്. പാസ്‌വേഡ് ഓപ്ഷണലാണ്.';
-
-  @override
   String get settingsRestore => 'ബാക്കപ്പിൽ നിന്ന് പുനഃസ്ഥാപിക്കുക';
 
   @override
@@ -1780,11 +1768,6 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'പാസ്‌വേഡ് സ്ഥിരീകരിക്കുക';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'ഓപ്ഷണൽ. പാസ്‌വേഡ് വേണ്ടെങ്കിൽ ശൂന്യമായി വിടുക, അല്ലെങ്കിൽ കുറഞ്ഞത് $count അക്ഷരങ്ങൾ ഉപയോഗിക്കുക. നഷ്ടപ്പെട്ട പാസ്‌വേഡ് വീണ്ടെടുക്കാനാവില്ല.';
-  }
 
   @override
   String get backupPasswordMismatch => 'പാസ്‌വേഡുകൾ പൊരുത്തപ്പെടുന്നില്ല';
@@ -2301,11 +2284,6 @@ class AppLocalizationsMl extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count സമയമായി';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count പുതിയത്';
   }
 
   @override
@@ -3281,12 +3259,6 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'ആപ്പ് ഭാഷ';
-
-  @override
-  String get speechFrontLanguage => 'മുൻവശത്തെ ഭാഷ';
-
-  @override
-  String get speechBackLanguage => 'പിൻവശത്തെ ഭാഷ';
 
   @override
   String get speechRepeat => 'ഓരോ വായനയും ആവർത്തിക്കുക';
@@ -4333,7 +4305,7 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'പൊമോഡോറോ, കൗണ്ട്‌ഡൗൺ അല്ലെങ്കിൽ പരിധിയില്ലാത്ത സമയം തിരഞ്ഞെടുത്ത് ആരംഭിക്കുക അമർത്തുക; ഇടവേളകൾ സ്വയമേവ തുടർന്നേക്കാം. ക്രമീകരണത്തിൽ പൂർത്തീകരണ ശബ്‌ദം തിരഞ്ഞെടുക്കാനും ഫോക്കസ് ചെയ്യുമ്പോൾ ശല്യപ്പെടുത്തരുത് ഓണാക്കാനും ഓരോ സെഷനിലും പ്രകൃതി ശബ്‌ദങ്ങൾ പ്ലേ ചെയ്യാനും കഴിയും.';
+      'പൊമോഡോറോ, കൗണ്ട്‌ഡൗൺ അല്ലെങ്കിൽ പരിധിയില്ലാത്ത സമയം തിരഞ്ഞെടുത്ത് ആരംഭിക്കുക അമർത്തുക; ഇടവേളകൾ സ്വയമേവ തുടർന്നേക്കാം. ഫോക്കസ് സ്ക്രീനിൽ സെഷൻ പ്ലാനിന് താഴെ പൂർത്തീകരണ ശബ്‌ദവും ഓരോ സെഷനിലെയും പ്രകൃതി ശബ്‌ദങ്ങളും തിരഞ്ഞെടുക്കാം. ഫോക്കസ് ചെയ്യുമ്പോൾ ശല്യപ്പെടുത്തരുത് ക്രമീകരണത്തിൽ ഓണാക്കുക.';
 
   @override
   String get faqSoundsQ => 'പ്രകൃതി ശബ്‌ദങ്ങൾ കലർത്താമോ?';
@@ -4932,20 +4904,7 @@ class AppLocalizationsMl extends AppLocalizations {
       'പൂർണ്ണ മിനിറ്റുകളും വളയവും മാത്രം, ടിക് ചെയ്യുന്ന സെക്കൻഡുകളില്ല';
 
   @override
-  String get focusFlipHint => 'ആരംഭിക്കാൻ ഫോൺ കമിഴ്ത്തി വയ്‌ക്കുക';
-
-  @override
   String get focusImmersive => 'ഇമ്മേഴ്‌സീവ് മോഡ്';
-
-  @override
-  String get focusImmersiveBlack => 'ശുദ്ധമായ കറുപ്പ് (ബാറ്ററി ലാഭിക്കുന്നു)';
-
-  @override
-  String get focusFlipToFocus => 'കമിഴ്ത്തി ഫോക്കസ്';
-
-  @override
-  String get focusFlipToFocusHint =>
-      'ഇമ്മേഴ്‌സീവ് മോഡിൽ: കമിഴ്ത്തുമ്പോൾ ആരംഭിക്കും, എടുക്കുമ്പോൾ താൽക്കാലികമായി നിർത്തും';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5109,4 +5068,288 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'സ്വർണം';
+
+  @override
+  String get gameSentenceTitle => 'വാക്യം പൂർത്തിയാക്കുക';
+
+  @override
+  String get gameNeedSentences =>
+      'ഈ ഗെയിം കളിക്കാൻ ഉദാഹരണത്തിൽ വാക്കുള്ള കുറഞ്ഞത് 4 കാർഡുകൾ ചേർക്കുക.';
+
+  @override
+  String get gameStatsTitle => 'ഗെയിമുകൾ';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count റൗണ്ടുകൾ',
+      one: '1 റൗണ്ട്',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'ഗെയിമുകൾ എന്തൊക്കെയാണ്?';
+
+  @override
+  String get faqGamesA =>
+      'ആറ് ഗെയിമുകൾ നിങ്ങളുടെ റിവ്യൂ ഷെഡ്യൂളിൽ തൊടാതെ ഡെക്ക് പരിശീലിപ്പിക്കുന്നു. ദിവസേനയുള്ള റൗണ്ട് എല്ലാ ഡെക്കുകളിലെയും ഏറ്റവും കഠിനമായ കാർഡുകൾ കലർത്തുന്നു. മെഡലുകൾ നിങ്ങളുടെ മികച്ച സ്കോർ കാണിക്കുന്നു: വെങ്കലം 60%, വെള്ളി 80%, സ്വർണം 95%.';
+
+  @override
+  String get inviteFriendTitle => 'സുഹൃത്തിനെ ക്ഷണിക്കുക';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" ൽ എനിക്ക് $total ൽ $right കിട്ടി. നിങ്ങൾക്ക് എന്നെ തോൽപ്പിക്കാമോ?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'ദിവസേനയുള്ള റൗണ്ട് തയ്യാറാണ്';
+
+  @override
+  String get notifDailyRoundBody => 'ഒരു ചെറിയ ഗെയിം നിങ്ങളുടെ വാക്കുകൾ പുതുമയോടെ നിലനിർത്തുന്നു.';
+
+  @override
+  String get settingsDailyRoundReminder => 'ദിവസേനയുള്ള റൗണ്ട് ഓർമ്മപ്പെടുത്തൽ';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'ദിവസത്തിൽ ഒരിക്കൽ, കളിക്കാൻ 4 കാർഡുകൾ ഉള്ളപ്പോൾ മാത്രം. സ്ഥിരമായി ഓഫ്.';
+
+  @override
+  String get packTopicHome => 'വീട്';
+
+  @override
+  String get packTopicLife => 'ജീവിതം';
+
+  @override
+  String get packTopicStudy => 'പഠനം';
+
+  @override
+  String get packTopicWorld => 'ലോകം';
+
+  @override
+  String get packTopicStudyWork => 'പഠനവും ജോലിയും';
+
+  @override
+  String get packTopicDailyLife => 'ദൈനംദിന ജീവിതം';
+
+  @override
+  String get packTopicBasics => 'അടിസ്ഥാനങ്ങൾ';
+
+  @override
+  String get packTopicAdvanced => 'ഉയർന്ന വിഷയങ്ങൾ';
+
+  @override
+  String get packTopicTravel => 'യാത്ര';
+
+  @override
+  String get packTopicWork => 'ജോലി';
+
+  @override
+  String get packTopicHealth => 'ആരോഗ്യം';
+
+  @override
+  String get packTopicCareerTravel => 'തൊഴിലും യാത്രയും';
+
+  @override
+  String get packTopicSocietyTech => 'സമൂഹവും സാങ്കേതികവിദ്യയും';
+
+  @override
+  String get packTopicFoodDrink => 'ഭക്ഷണവും പാനീയവും';
+
+  @override
+  String get notifBriefTitle => 'നിങ്ങളുടെ ദിവസം';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'ഇന്നത്തെ ജോലികൾ: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'ആവർത്തിക്കേണ്ട കാർഡുകൾ: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'അടുത്ത നമസ്കാരം: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'രാവിലത്തെ സംഗ്രഹം';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'ഇന്നത്തെ ജോലികളും ആവർത്തിക്കേണ്ട കാർഡുകളും അടുത്ത നമസ്കാരവും ഒരു അറിയിപ്പിൽ';
+
+  @override
+  String get settingsMorningBriefTime => 'സംഗ്രഹ സമയം';
+
+  @override
+  String get reviewTrickyWord => 'ബുദ്ധിമുട്ടുള്ള വാക്ക്';
+
+  @override
+  String get reviewCalmVisuals => 'കണ്ണിന് സുഖം';
+
+  @override
+  String get reviewTravelMode => 'യാത്രാ മോഡ്';
+
+  @override
+  String get engagePromptTitle => 'Deep Focus നിങ്ങളെ സഹായിക്കുന്നുണ്ടോ?';
+
+  @override
+  String get engagePromptBody =>
+      'ഇത് പഠനത്തിൽ സഹായിക്കുന്നുവെങ്കിൽ, ഒരു ചെറിയ റേറ്റിംഗോ സുഹൃത്തിനോട് പങ്കിടലോ ഞങ്ങൾക്ക് വളരെ വിലപ്പെട്ടതാണ്.';
+
+  @override
+  String get engageRate => 'ആപ്പ് റേറ്റ് ചെയ്യുക';
+
+  @override
+  String get engageDone => 'വീണ്ടും ചോദിക്കരുത്';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'ഞാൻ ഇപ്പോൾ Deep Focus-ൽ $minutes മിനിറ്റ് ശ്രദ്ധ വ്യതിചലിക്കാത്ത ഫോക്കസ് സെഷൻ പൂർത്തിയാക്കി 🎯\nഓഫ്‌ലൈൻ പഠന ടൈമർ, സ്മാർട്ട് ഫ്ലാഷ്‌കാർഡുകൾ, ഡെയ്‌ലി പ്ലാനർ:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Deep Focus ഉപയോഗിച്ച് കൂടുതൽ സ്മാർട്ടായി പഠിക്കുന്നു — ഓഫ്‌ലൈൻ പോമോഡോറോ ടൈമർ, സ്മാർട്ട് ഫ്ലാഷ്‌കാർഡുകൾ, ടാസ്‌കുകൾ ഒരു ശാന്തമായ ആപ്പിൽ 📚✨\nGoogle Play-യിൽ സൗജന്യമായി പരീക്ഷിക്കൂ:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Deep Focus-ൽ തുടർച്ചയായ $days ദിവസത്തെ പഠന സ്ട്രീക്ക് നേടി 📚✨\nസൗജന്യമായി ഫോക്കസ് ശീലം വളർത്തൂ:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Deep Focus ഉപയോഗിച്ച് തയ്യാറാക്കിയ എന്റെ പഠന കുറിപ്പുകൾ പങ്കിടുന്നു 📖💡\nGoogle Play-യിൽ നിന്ന് സൗജന്യമായി ഡൗൺലോഡ് ചെയ്ത് ഓഫ്‌ലൈനിൽ സ്മാർട്ടായി പഠിക്കൂ:';
+
+  @override
+  String get engageShareChallenge =>
+      'ഇന്നത്തെ പഠന വെല്ലുവിളി: എത്ര മിനിറ്റ് ഫോക്കസ് ചെയ്യാൻ കഴിയും? ⏱️🚀\nDeep Focus-ൽ എന്നോടൊപ്പം ചേരൂ (സൗജന്യ ഓഫ്‌ലൈൻ ടൈമറും ഫ്ലാഷ്‌കാർഡുകളും):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Deep Focus-ൽ “$badge” ബാഡ്ജ് നേടി 🏅\nസൗജന്യമായി ഫോക്കസ് ശീലം വളർത്തൂ:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days ദിവസത്തെ പഠന സ്ട്രീക്ക്!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 മണിക്കൂർ ഫോക്കസ്';
+
+  @override
+  String get engageBadgeCards => '100 കാർഡുകൾ റിവ്യൂ ചെയ്തു';
+
+  @override
+  String get engageInviteStudy => 'ഒരുമിച്ച് പഠിക്കാൻ സുഹൃത്തിനെ ക്ഷണിക്കൂ';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'ഈ ആഴ്ച ഞാൻ Deep Focus-ൽ $time ശ്രദ്ധയോടെ പഠിച്ചു 📚✨\nസൗജന്യമായി ഫോക്കസ് ശീലം വളർത്തൂ:';
+  }
+
+  @override
+  String get flashSubtitle => 'നിങ്ങളുടെ കാർഡുകൾ ക്രമീകരിച്ച് സ്മാർട്ടായി പഠിക്കൂ';
+
+  @override
+  String get tasksAddNewButton => 'പുതിയ ടാസ്‌ക് ചേർക്കുക';
+
+  @override
+  String get focusReset => 'റീസെറ്റ്';
+
+  @override
+  String backupLast(String when) {
+    return 'അവസാന ബാക്കപ്പ്: $when';
+  }
+
+  @override
+  String get backupTitle => 'എന്റെ ഡാറ്റ ബാക്കപ്പ് ചെയ്യുക';
+
+  @override
+  String get backupDesc => 'എല്ലാത്തിന്റെയും ഒരു പകർപ്പ്. പാസ്‌വേഡ് ഓപ്ഷണലാണ്.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'ഓപ്ഷണൽ. പാസ്‌വേഡ് വേണ്ടെങ്കിൽ ശൂന്യമായി വിടുക, അല്ലെങ്കിൽ കുറഞ്ഞത് $count അക്ഷരങ്ങൾ ഉപയോഗിക്കുക. നഷ്ടപ്പെട്ട പാസ്‌വേഡ് വീണ്ടെടുക്കാനാവില്ല.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Deep Focus ഉപയോഗിച്ച് എന്റെ ദിവസം ആസൂത്രണം ചെയ്യുന്നു — ടാസ്‌കുകളും ശാന്തമായ ഫോക്കസ് ടൈമറും ഒരു ലളിതമായ ആപ്പിൽ ✅\nGoogle Play-യിൽ സൗജന്യമായി പരീക്ഷിക്കൂ:';
+
+  @override
+  String get engageShareGoals =>
+      'Deep Focus ഉപയോഗിച്ച് എന്റെ ലക്ഷ്യങ്ങളിലേക്ക് മുന്നേറുന്നു — ചെറിയ ചുവടുകൾ, ശാന്തമായി ട്രാക്ക് ചെയ്യുന്നു 🎯\nGoogle Play-യിൽ സൗജന്യമായി പരീക്ഷിക്കൂ:';
+
+  @override
+  String get engageShareSounds =>
+      'Deep Focus-ൽ പ്രകൃതിയുടെ ശാന്തമായ ശബ്ദങ്ങളോടെ ശ്രദ്ധ കേന്ദ്രീകരിക്കുന്നു — മഴ, കടൽത്തിരകൾ, കാട്ടിലെ പക്ഷികൾ 🌿\nGoogle Play-യിൽ സൗജന്യമായി പരീക്ഷിക്കൂ:';
+
+  @override
+  String get pairTitle => 'ഭാഷാ ജോഡി';
+
+  @override
+  String get pairLearn => 'ഞാൻ പഠിക്കുന്നത്';
+
+  @override
+  String get pairMine => 'എന്റെ ഭാഷ';
+
+  @override
+  String get pairSwap => 'ഭാഷകൾ പരസ്പരം മാറ്റുക';
+
+  @override
+  String get sectionsMyWords => 'എന്റെ വാക്കുകൾ';
+
+  @override
+  String get sectionsBrowse => 'വിഭാഗങ്ങൾ';
+
+  @override
+  String get sectionsAll => 'എല്ലാ വാക്കുകളും';
+
+  @override
+  String get sectionsAsCards => 'കാർഡുകളായി കാണിക്കുക';
+
+  @override
+  String get sectionsAsList => 'പട്ടികയായി കാണിക്കുക';
+
+  @override
+  String get sectionsNew => 'പുതിയ വിഭാഗം';
+
+  @override
+  String get sectionsName => 'വിഭാഗത്തിന്റെ പേര്';
+
+  @override
+  String get sectionsHidden => 'മറച്ച വിഭാഗങ്ങൾ';
+
+  @override
+  String get sectionsHide => 'മറയ്ക്കുക';
+
+  @override
+  String get sectionsRename => 'പേര് മാറ്റുക';
+
+  @override
+  String get sectionsMerge => 'ഇതിലേക്ക് ലയിപ്പിക്കുക…';
+
+  @override
+  String get sectionsMove => 'വിഭാഗത്തിലേക്ക് മാറ്റുക';
+
+  @override
+  String get sectionsStudyThis => 'ഈ വിഭാഗം പഠിക്കുക';
+
+  @override
+  String get sectionsStudyAll => 'എല്ലാം പഠിക്കുക';
+
+  @override
+  String get sectionsEmpty => 'ഇവിടെ ഇതുവരെ ഒന്നുമില്ല';
+
+  @override
+  String get sectionsShowStats => 'മുകളിൽ കണക്കുകൾ കാണിക്കുക';
 }

@@ -22,9 +22,6 @@ class AppLocalizationsEl extends AppLocalizations {
   String get navFocus => 'Εστίαση';
 
   @override
-  String get navCalendar => 'Ημερολόγιο';
-
-  @override
   String get navSpaces => 'Χώροι';
 
   @override
@@ -406,9 +403,6 @@ class AppLocalizationsEl extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Κύκλος $current από $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Παράλειψη διαλείμματος';
 
   @override
   String get focusStartBreak => 'Έναρξη διαλείμματος';
@@ -1751,12 +1745,6 @@ class AppLocalizationsEl extends AppLocalizations {
       'Τα δεδομένα σας αποθηκεύονται μόνο σε αυτή τη συσκευή και είναι κρυπτογραφημένα. Χωρίς λογαριασμό, χωρίς αναλύσεις και χωρίς παρακολούθηση.';
 
   @override
-  String get backupTitle => 'Δημιουργία αντιγράφου ασφαλείας';
-
-  @override
-  String get backupDesc => 'Αντίγραφο όλων. Ο κωδικός είναι προαιρετικός.';
-
-  @override
   String get settingsRestore => 'Επαναφορά από αντίγραφο ασφαλείας';
 
   @override
@@ -1787,11 +1775,6 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Επιβεβαίωση κωδικού';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Προαιρετικό. Αφήστε κενό για χωρίς κωδικό ή χρησιμοποιήστε τουλάχιστον $count χαρακτήρες. Ένας χαμένος κωδικός δεν ανακτάται.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Οι κωδικοί δεν ταιριάζουν';
@@ -2312,11 +2295,6 @@ class AppLocalizationsEl extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count για επανάληψη';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count νέες';
   }
 
   @override
@@ -3291,12 +3269,6 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'Γλώσσα εφαρμογής';
-
-  @override
-  String get speechFrontLanguage => 'Γλώσσα μπροστινής όψης';
-
-  @override
-  String get speechBackLanguage => 'Γλώσσα πίσω όψης';
 
   @override
   String get speechRepeat => 'Επανάληψη κάθε ανάγνωσης';
@@ -4350,7 +4322,7 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Επιλέξτε Pomodoro, αντίστροφη μέτρηση ή ελεύθερο χρόνο και πατήστε «Έναρξη»· τα διαλείμματα μπορούν να ακολουθούν αυτόματα. Στις Ρυθμίσεις μπορείτε να διαλέξετε τον ήχο λήξης, να ενεργοποιήσετε το «Μην ενοχλείτε» κατά την εστίαση και να παίζουν οι ήχοι της φύσης σε κάθε συνεδρία.';
+      'Επιλέξτε Pomodoro, αντίστροφη μέτρηση ή ελεύθερο χρόνο και πατήστε «Έναρξη»· τα διαλείμματα μπορούν να ακολουθούν αυτόματα. Στην οθόνη εστίασης, κάτω από το πλάνο συνεδριών, διαλέγετε τον ήχο λήξης και τους ήχους της φύσης για κάθε συνεδρία. Το «Μην ενοχλείτε» κατά την εστίαση ενεργοποιείται στις Ρυθμίσεις.';
 
   @override
   String get faqSoundsQ => 'Μπορώ να συνδυάσω ήχους της φύσης;';
@@ -4949,20 +4921,7 @@ class AppLocalizationsEl extends AppLocalizations {
   String get focusCalmPacingHint => 'Μόνο ολόκληρα λεπτά και ο δακτύλιος, χωρίς δευτερόλεπτα';
 
   @override
-  String get focusFlipHint => 'Γυρίστε το τηλέφωνο ανάποδα για να ξεκινήσετε';
-
-  @override
   String get focusImmersive => 'Λειτουργία εμβύθισης';
-
-  @override
-  String get focusImmersiveBlack => 'Απόλυτο μαύρο (εξοικονομεί μπαταρία)';
-
-  @override
-  String get focusFlipToFocus => 'Γύρισμα για εστίαση';
-
-  @override
-  String get focusFlipToFocusHint =>
-      'Στη λειτουργία εμβύθισης: ανάποδα ξεκινά, όταν το σηκώνετε μπαίνει σε παύση';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5126,4 +5085,288 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Χρυσό';
+
+  @override
+  String get gameSentenceTitle => 'Συμπλήρωσε την πρόταση';
+
+  @override
+  String get gameNeedSentences =>
+      'Πρόσθεσε τουλάχιστον 4 κάρτες με παράδειγμα που περιέχει τη λέξη για να παίξεις αυτό το παιχνίδι.';
+
+  @override
+  String get gameStatsTitle => 'Παιχνίδια';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count γύροι',
+      one: '1 γύρος',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Τι είναι τα παιχνίδια;';
+
+  @override
+  String get faqGamesA =>
+      'Έξι παιχνίδια εξασκούν μια τράπουλα χωρίς να αγγίζουν το πρόγραμμα επανάληψης. Ο ημερήσιος γύρος αναμιγνύει τις δυσκολότερες κάρτες όλων των τραπουλών. Τα μετάλλια δείχνουν το καλύτερο σκορ: χάλκινο 60%, ασημένιο 80%, χρυσό 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Πρόσκληση φίλου';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Έκανα $right στα $total στο \"$game\". Μπορείς να με νικήσεις;';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Ο ημερήσιος γύρος είναι έτοιμος';
+
+  @override
+  String get notifDailyRoundBody => 'Ένα σύντομο παιχνίδι κρατά τις λέξεις σου φρέσκες.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Υπενθύμιση ημερήσιου γύρου';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Μία φορά την ημέρα, μόνο όταν υπάρχουν 4 κάρτες για παιχνίδι. Απενεργοποιημένο από προεπιλογή.';
+
+  @override
+  String get packTopicHome => 'Σπίτι';
+
+  @override
+  String get packTopicLife => 'Ζωή';
+
+  @override
+  String get packTopicStudy => 'Σπουδές';
+
+  @override
+  String get packTopicWorld => 'Κόσμος';
+
+  @override
+  String get packTopicStudyWork => 'Σπουδές και εργασία';
+
+  @override
+  String get packTopicDailyLife => 'Καθημερινή ζωή';
+
+  @override
+  String get packTopicBasics => 'Βασικά';
+
+  @override
+  String get packTopicAdvanced => 'Προχωρημένα θέματα';
+
+  @override
+  String get packTopicTravel => 'Ταξίδια';
+
+  @override
+  String get packTopicWork => 'Εργασία';
+
+  @override
+  String get packTopicHealth => 'Υγεία';
+
+  @override
+  String get packTopicCareerTravel => 'Καριέρα και ταξίδια';
+
+  @override
+  String get packTopicSocietyTech => 'Κοινωνία και τεχνολογία';
+
+  @override
+  String get packTopicFoodDrink => 'Φαγητό και ποτό';
+
+  @override
+  String get notifBriefTitle => 'Η μέρα σας';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Εργασίες σήμερα: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Κάρτες για επανάληψη: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Επόμενη προσευχή: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Πρωινή σύνοψη';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Οι σημερινές εργασίες, οι κάρτες για επανάληψη και η επόμενη προσευχή σε μία ειδοποίηση';
+
+  @override
+  String get settingsMorningBriefTime => 'Ώρα σύνοψης';
+
+  @override
+  String get reviewTrickyWord => 'Δύσκολη λέξη';
+
+  @override
+  String get reviewCalmVisuals => 'Άνεση ματιών';
+
+  @override
+  String get reviewTravelMode => 'Λειτουργία ταξιδιού';
+
+  @override
+  String get engagePromptTitle => 'Σας βοηθά το Deep Focus;';
+
+  @override
+  String get engagePromptBody =>
+      'Αν σας βοηθά στις σπουδές, μια γρήγορη βαθμολογία ή η κοινοποίηση σε έναν φίλο σημαίνει πολλά.';
+
+  @override
+  String get engageRate => 'Βαθμολογήστε την εφαρμογή';
+
+  @override
+  String get engageDone => 'Να μη ρωτηθώ ξανά';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Μόλις ολοκλήρωσα μια συνεδρία συγκέντρωσης $minutes λεπτών χωρίς περισπασμούς στο Deep Focus 🎯\nΧρονόμετρο μελέτης, έξυπνες κάρτες και πλάνο ημέρας χωρίς σύνδεση:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Μελετώ πιο έξυπνα με το Deep Focus — Pomodoro χωρίς σύνδεση, έξυπνες κάρτες και εργασίες σε μία ήρεμη εφαρμογή 📚✨\nΔοκιμάστε δωρεάν στο Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Πέτυχα σερί μελέτης $days ημερών στο Deep Focus 📚✨\nΧτίσε δωρεάν τη συνήθεια συγκέντρωσης:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Μοιράζομαι τις σημειώσεις μελέτης μου από το Deep Focus 📖💡\nΚατέβασέ το δωρεάν στο Google Play και μελέτησε πιο έξυπνα χωρίς σύνδεση:';
+
+  @override
+  String get engageShareChallenge =>
+      'Η πρόκληση μελέτης σήμερα: πόσα λεπτά συγκέντρωσης αντέχεις; ⏱️🚀\nΕλα μαζί μου στο Deep Focus (δωρεάν χρονόμετρο και κάρτες χωρίς σύνδεση):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Κέρδισα το σήμα «$badge» στο Deep Focus 🏅\nΧτίσε δωρεάν τη συνήθεια συγκέντρωσης:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return 'Σερί μελέτης $days ημερών!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 ώρες συγκέντρωσης';
+
+  @override
+  String get engageBadgeCards => '100 κάρτες επαναλήφθηκαν';
+
+  @override
+  String get engageInviteStudy => 'Κάλεσε έναν φίλο να μελετήσετε μαζί';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Αυτή την εβδομάδα συγκεντρώθηκα $time με το Deep Focus 📚✨\nΧτίσε τη συνήθεια της συγκέντρωσης δωρεάν:';
+  }
+
+  @override
+  String get flashSubtitle => 'Οργάνωσε τις κάρτες σου και μάθε έξυπνα';
+
+  @override
+  String get tasksAddNewButton => 'Προσθήκη νέας εργασίας';
+
+  @override
+  String get focusReset => 'Επαναφορά';
+
+  @override
+  String backupLast(String when) {
+    return 'Τελευταίο αντίγραφο ασφαλείας: $when';
+  }
+
+  @override
+  String get backupTitle => 'Δημιουργία αντιγράφου ασφαλείας';
+
+  @override
+  String get backupDesc => 'Αντίγραφο όλων. Ο κωδικός είναι προαιρετικός.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Προαιρετικό. Αφήστε κενό για χωρίς κωδικό ή χρησιμοποιήστε τουλάχιστον $count χαρακτήρες. Ένας χαμένος κωδικός δεν ανακτάται.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Οργανώνω τη μέρα μου με το Deep Focus — εργασίες και ένα ήρεμο χρονόμετρο συγκέντρωσης σε μία απλή εφαρμογή ✅\nΔοκιμάστε δωρεάν στο Google Play:';
+
+  @override
+  String get engageShareGoals =>
+      'Προχωρώ προς τους στόχους μου με το Deep Focus — μικρά βήματα, με ηρεμία 🎯\nΔοκιμάστε δωρεάν στο Google Play:';
+
+  @override
+  String get engageShareSounds =>
+      'Συγκεντρώνομαι με ήρεμους ήχους της φύσης στο Deep Focus — βροχή, κύματα και πουλιά του δάσους 🌿\nΔοκιμάστε δωρεάν στο Google Play:';
+
+  @override
+  String get pairTitle => 'Ζεύγος γλωσσών';
+
+  @override
+  String get pairLearn => 'Μαθαίνω';
+
+  @override
+  String get pairMine => 'Η γλώσσα μου';
+
+  @override
+  String get pairSwap => 'Εναλλαγή γλωσσών';
+
+  @override
+  String get sectionsMyWords => 'Οι λέξεις μου';
+
+  @override
+  String get sectionsBrowse => 'Ενότητες';
+
+  @override
+  String get sectionsAll => 'Όλες οι λέξεις';
+
+  @override
+  String get sectionsAsCards => 'Εμφάνιση ως κάρτες';
+
+  @override
+  String get sectionsAsList => 'Εμφάνιση ως λίστα';
+
+  @override
+  String get sectionsNew => 'Νέα ενότητα';
+
+  @override
+  String get sectionsName => 'Όνομα ενότητας';
+
+  @override
+  String get sectionsHidden => 'Κρυφές ενότητες';
+
+  @override
+  String get sectionsHide => 'Απόκρυψη';
+
+  @override
+  String get sectionsRename => 'Μετονομασία';
+
+  @override
+  String get sectionsMerge => 'Συγχώνευση σε…';
+
+  @override
+  String get sectionsMove => 'Μετακίνηση σε ενότητα';
+
+  @override
+  String get sectionsStudyThis => 'Μελέτη αυτής της ενότητας';
+
+  @override
+  String get sectionsStudyAll => 'Μελέτη όλων';
+
+  @override
+  String get sectionsEmpty => 'Δεν υπάρχει τίποτα ακόμα';
+
+  @override
+  String get sectionsShowStats => 'Εμφάνιση στατιστικών στην κορυφή';
 }

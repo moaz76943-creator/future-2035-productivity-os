@@ -22,9 +22,6 @@ class AppLocalizationsAf extends AppLocalizations {
   String get navFocus => 'Fokus';
 
   @override
-  String get navCalendar => 'Kalender';
-
-  @override
   String get navSpaces => 'Ruimtes';
 
   @override
@@ -405,9 +402,6 @@ class AppLocalizationsAf extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Siklus $current van $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Slaan pouse oor';
 
   @override
   String get focusStartBreak => 'Begin pouse';
@@ -1739,12 +1733,6 @@ class AppLocalizationsAf extends AppLocalizations {
       'Jou data word slegs op hierdie toestel gestoor en is geënkripteer. Daar is geen rekening, geen analise en geen dop nie.';
 
   @override
-  String get backupTitle => 'Rugsteun my data';
-
-  @override
-  String get backupDesc => '’n Kopie van alles. ’n Wagwoord is opsioneel.';
-
-  @override
   String get settingsRestore => 'Stel terug uit rugsteun';
 
   @override
@@ -1775,11 +1763,6 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Bevestig wagwoord';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Opsioneel. Los leeg vir geen wagwoord, of gebruik minstens $count karakters. ’n Verlore wagwoord kan nie herwin word nie.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Wagwoorde stem nie ooreen nie';
@@ -2298,11 +2281,6 @@ class AppLocalizationsAf extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count verval';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count nuut';
   }
 
   @override
@@ -3273,12 +3251,6 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'Apptaal';
-
-  @override
-  String get speechFrontLanguage => 'Taal van voorkant';
-
-  @override
-  String get speechBackLanguage => 'Taal van agterkant';
 
   @override
   String get speechRepeat => 'Herhaal elke lesing';
@@ -4326,7 +4298,7 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Kies Pomodoro, ’n aftelling of oop tyd en druk Begin; pouses kan outomaties volg. In Instellings kan jy die eindklank kies, Moenie steur nie tydens fokus aanskakel en jou natuurklanke met elke sessie speel.';
+      'Kies Pomodoro, ’n aftelling of oop tyd en druk Begin; pouses kan outomaties volg. Onder die sessieplan op die Fokus-skerm kies jy die eindklank en die natuurklanke vir elke sessie. Skakel Moenie steur nie tydens fokus in Instellings aan.';
 
   @override
   String get faqSoundsQ => 'Kan ek natuurklanke meng?';
@@ -4922,19 +4894,7 @@ class AppLocalizationsAf extends AppLocalizations {
   String get focusCalmPacingHint => 'Net hele minute en die ring, geen tikkende sekondes nie';
 
   @override
-  String get focusFlipHint => 'Draai die foon onderstebo om te begin';
-
-  @override
   String get focusImmersive => 'Onderdompelingsmodus';
-
-  @override
-  String get focusImmersiveBlack => 'Suiwer swart (spaar battery)';
-
-  @override
-  String get focusFlipToFocus => 'Draai om te fokus';
-
-  @override
-  String get focusFlipToFocusHint => 'In onderdompelingsmodus: onderstebo begin, optel onderbreek';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5098,4 +5058,288 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Goud';
+
+  @override
+  String get gameSentenceTitle => 'Voltooi die sin';
+
+  @override
+  String get gameNeedSentences =>
+      'Voeg minstens 4 kaartjies by waarvan die voorbeeldsin die woord bevat om hierdie speletjie te speel.';
+
+  @override
+  String get gameStatsTitle => 'Speletjies';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count rondtes',
+      one: '1 ronde',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Wat is die speletjies?';
+
+  @override
+  String get faqGamesA =>
+      'Ses speletjies oefen \'n stel sonder om jou hersieningskedule te raak. Die Daaglikse ronde meng die moeilikste kaartjies van alle stelle. Medaljes wys jou beste telling: brons 60%, silwer 80%, goud 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Nooi \'n vriend';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Ek het $right uit $total in \"$game\" gekry. Kan jy my klop?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Die daaglikse ronde is gereed';
+
+  @override
+  String get notifDailyRoundBody => '\'n Kort speletjie hou jou woorde vars.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Daaglikse ronde-herinnering';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Een keer per dag, net as 4 kaartjies speelbaar is. Standaard af.';
+
+  @override
+  String get packTopicHome => 'Huis';
+
+  @override
+  String get packTopicLife => 'Lewe';
+
+  @override
+  String get packTopicStudy => 'Studie';
+
+  @override
+  String get packTopicWorld => 'Wêreld';
+
+  @override
+  String get packTopicStudyWork => 'Studie en werk';
+
+  @override
+  String get packTopicDailyLife => 'Daaglikse lewe';
+
+  @override
+  String get packTopicBasics => 'Basiese woorde';
+
+  @override
+  String get packTopicAdvanced => 'Gevorderde onderwerpe';
+
+  @override
+  String get packTopicTravel => 'Reis';
+
+  @override
+  String get packTopicWork => 'Werk';
+
+  @override
+  String get packTopicHealth => 'Gesondheid';
+
+  @override
+  String get packTopicCareerTravel => 'Loopbaan en reis';
+
+  @override
+  String get packTopicSocietyTech => 'Samelewing en tegnologie';
+
+  @override
+  String get packTopicFoodDrink => 'Kos en drank';
+
+  @override
+  String get notifBriefTitle => 'Jou dag';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Take vandag: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Kaarte gereed: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Volgende gebed: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Oggendopsomming';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Vandag se take, kaarte om te hersien en die volgende gebed in een kennisgewing';
+
+  @override
+  String get settingsMorningBriefTime => 'Opsommingstyd';
+
+  @override
+  String get reviewTrickyWord => 'Moeilike woord';
+
+  @override
+  String get reviewCalmVisuals => 'Visuele gemak';
+
+  @override
+  String get reviewTravelMode => 'Reismodus';
+
+  @override
+  String get engagePromptTitle => 'Geniet jy Deep Focus?';
+
+  @override
+  String get engagePromptBody =>
+      'As dit jou studies help, beteken ’n vinnige gradering of ’n deel met ’n vriend baie.';
+
+  @override
+  String get engageRate => 'Gradeer die toep';
+
+  @override
+  String get engageDone => 'Moenie weer vra nie';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Het pas ’n fokussessie van $minutes minute sonder afleiding op Deep Focus voltooi 🎯\nStudietimer, slim flitskaarte en dagbeplanner, ook vanlyn:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Studeer slimmer met Deep Focus — vanlyn Pomodoro-timer, slim flitskaarte en take in een rustige toep 📚✨\nProbeer dit gratis op Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return '$days-dae studiereeks bereik op Deep Focus 📚✨\nBou jou fokusgewoonte gratis:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Deel my studienotas wat met Deep Focus gemaak is 📖💡\nLaai gratis af op Google Play en studeer slimmer vanlyn:';
+
+  @override
+  String get engageShareChallenge =>
+      'Vandag se studie-uitdaging: hoeveel fokusminute kan jy voltooi? ⏱️🚀\nSluit by my aan op Deep Focus (gratis vanlyn-timer en flitskaarte):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Die “$badge”-kentekens op Deep Focus verdien 🏅\nBou jou fokusgewoonte gratis:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days-dae studiereeks!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 uur fokus';
+
+  @override
+  String get engageBadgeCards => '100 kaarte hersien';
+
+  @override
+  String get engageInviteStudy => 'Nooi ’n vriend om saam te studeer';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Hierdie week het ek $time gefokus op Deep Focus 📚✨\nBou jou fokusgewoonte gratis:';
+  }
+
+  @override
+  String get flashSubtitle => 'Organiseer jou kaarte en leer slim';
+
+  @override
+  String get tasksAddNewButton => 'Voeg nuwe taak by';
+
+  @override
+  String get focusReset => 'Herstel';
+
+  @override
+  String backupLast(String when) {
+    return 'Laaste rugsteun: $when';
+  }
+
+  @override
+  String get backupTitle => 'Rugsteun my data';
+
+  @override
+  String get backupDesc => '’n Kopie van alles. ’n Wagwoord is opsioneel.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Opsioneel. Los leeg vir geen wagwoord, of gebruik minstens $count karakters. ’n Verlore wagwoord kan nie herwin word nie.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Beplan my dag met Deep Focus — take en ’n kalm fokustimer in een eenvoudige toep ✅\nProbeer dit gratis op Google Play:';
+
+  @override
+  String get engageShareGoals =>
+      'Werk aan my doelwitte met Deep Focus — klein stappies, kalm opgevolg 🎯\nProbeer dit gratis op Google Play:';
+
+  @override
+  String get engageShareSounds =>
+      'Fokus met kalm natuurgeluide op Deep Focus — reën, seegolwe en woudvoëls 🌿\nProbeer dit gratis op Google Play:';
+
+  @override
+  String get pairTitle => 'Taalpaar';
+
+  @override
+  String get pairLearn => 'Ek leer';
+
+  @override
+  String get pairMine => 'My taal';
+
+  @override
+  String get pairSwap => 'Wissel tale';
+
+  @override
+  String get sectionsMyWords => 'My woorde';
+
+  @override
+  String get sectionsBrowse => 'Afdelings';
+
+  @override
+  String get sectionsAll => 'Alle woorde';
+
+  @override
+  String get sectionsAsCards => 'Wys as kaarte';
+
+  @override
+  String get sectionsAsList => 'Wys as lys';
+
+  @override
+  String get sectionsNew => 'Nuwe afdeling';
+
+  @override
+  String get sectionsName => 'Afdelingnaam';
+
+  @override
+  String get sectionsHidden => 'Versteekte afdelings';
+
+  @override
+  String get sectionsHide => 'Versteek';
+
+  @override
+  String get sectionsRename => 'Hernoem';
+
+  @override
+  String get sectionsMerge => 'Voeg saam met…';
+
+  @override
+  String get sectionsMove => 'Skuif na afdeling';
+
+  @override
+  String get sectionsStudyThis => 'Leer hierdie afdeling';
+
+  @override
+  String get sectionsStudyAll => 'Leer alles';
+
+  @override
+  String get sectionsEmpty => 'Niks hier nie';
+
+  @override
+  String get sectionsShowStats => 'Wys statistiek bo-aan';
 }
