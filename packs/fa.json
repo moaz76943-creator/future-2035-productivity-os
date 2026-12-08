@@ -124,6 +124,7 @@
   "home.bathroom.fa_0896_b1": "مبرد أظافر",
   "home.bathroom.fa_0897_b1": "ملقط صغير",
   "home.bathroom.fa_0898_b1": "خزانة الحمام",
+  "home.bathroom.fa_0899_b1": "ممسحة الحمام",
   "home.bathroom.fa_0900_b1": "حامل مناشف جداري",
   "home.bathroom.fa_0902_b1": "رف الحمام",
   "home.bathroom.fa_0903_b1": "ستارة الحمام",
@@ -234,8 +235,10 @@
   "home.colors.fa_0879_b1": "خوخي ناعم",
   "home.colors.fa_0880_b1": "عاجي",
   "home.colors.fa_0881_b1": "شبه شفاف",
+  "home.colors.fa_0882_b1": "حيوي",
   "home.colors.fa_0884_b1": "مزيج الألوان",
   "home.colors.fa_0885_b1": "طيف الألوان",
+  "home.colors.fa_1492_a1": "أحمر زاهي",
   "home.colors.fa_1498_a1": "برتقالي زاهي",
   "home.colors.fa_1502_a1": "أرجواني فاتح",
   "home.colors.fa_1572_a2": "رملي فاتح",
@@ -259,31 +262,120 @@
   "home.garden_clean.fa_0125_a2": "مجرفة القمامة",
   "home.garden_clean.fa_0126": "كيس القمامة",
   "home.garden_clean.fa_0127": "إسفنجة الأطباق",
+  "home.garden_clean.fa_0128": "مرشة ماء",
+  "home.garden_clean.fa_0128_a2": "مرشة ماء",
   "home.garden_clean.fa_0129": "مجرفة صغيرة",
   "home.garden_clean.fa_0130": "مشط الحديقة",
   "home.garden_clean.fa_0130_a2": "مشط الحديقة",
   "home.garden_clean.fa_0131": "عشب الفناء",
   "home.garden_clean.fa_0132": "سياج الحديقة",
   "home.garden_clean.fa_0133": "قفازات التنظيف",
+  "home.garden_clean.fa_0176": "جزازة العشب",
+  "home.garden_clean.fa_0176_b1": "جزازة العشب",
   "home.garden_clean.fa_0177": "مقص الحديقة",
   "home.garden_clean.fa_0178": "عربة يد",
   "home.garden_clean.fa_0179": "سماد طبيعي",
   "home.garden_clean.fa_0180": "منظف الزجاج",
   "home.garden_clean.fa_0180_b1": "منظف الزجاج",
   "home.garden_clean.fa_0181": "مسح الغبار",
+  "home.garden_clean.fa_0182": "سقي الأزهار",
+  "home.garden_clean.fa_0182_b1": "سقي الأزهار",
   "home.garden_clean.fa_0789_a1": "حديقة منزلية",
   "home.garden_clean.fa_0790_a1": "مكنسة قش",
   "home.garden_clean.fa_0791_a1": "دلو بلاستيكي",
   "home.garden_clean.fa_0792_a1": "سلة مهملات صغيرة",
   "home.garden_clean.fa_0793_a1": "ممسحة الأرضية",
   "home.garden_clean.fa_0794_a1": "قماش تنظيف جاف",
+  "home.garden_clean.fa_0795_a1": "منظف الغسيل",
   "home.garden_clean.fa_0796_a1": "أصيص فخاري",
   "home.garden_clean.fa_0797_a1": "خرطوم الري",
   "home.garden_clean.fa_0798_a1": "نظيف تماما",
   "home.garden_clean.fa_0799_a1": "شجرة الفناء",
   "home.garden_clean.fa_0866_a2": "مجرفة يدوية",
   "home.garden_clean.fa_0867_a2": "كيس قمامة كبير",
-  "home.garden_clean.fa_0868_a2": "إسفنجة التنظيف"
+  "home.garden_clean.fa_0868_a2": "إسفنجة التنظيف",
+  "home.garden_clean.fa_0869_a2": "بخاخ النباتات",
+  "home.garden_clean.fa_0871_a2": "مجرفة صغيرة",
+  "home.garden_clean.fa_0872_a2": "مرج أخضر",
+  "home.garden_clean.fa_0873_a2": "سياج خشبي",
+  "home.garden_clean.fa_0874_a2": "قفازات مطاطية",
+  "home.garden_clean.fa_0875_a2": "عشب أخضر",
+  "home.garden_clean.fa_0876_a2": "نبات منزلي",
+  "home.kitchen.fa_0011": "مطبخ",
+  "home.kitchen.fa_0012": "صحن",
+  "home.kitchen.fa_0013": "كوب",
+  "home.kitchen.fa_0014": "ملعقة",
+  "home.kitchen.fa_0015": "شوكة",
+  "home.kitchen.fa_0017": "قدر",
+  "home.kitchen.fa_0018": "مقلاة",
+  "home.kitchen.fa_0019": "فنجان",
+  "home.kitchen.fa_0020": "طاولة الطعام",
+  "home.kitchen.fa_0080": "غلاية",
+  "home.kitchen.fa_0081": "وعاء",
+  "home.kitchen.fa_0082": "صينية",
+  "home.kitchen.fa_0083": "لوح تقطيع",
+  "home.kitchen.fa_0084": "مصفاة",
+  "home.kitchen.fa_0085": "مبشرة",
+  "home.kitchen.fa_0086": "مغرفة",
+  "home.kitchen.fa_0087": "منديل",
+  "home.kitchen.fa_0088": "مرطبان مربى",
+  "home.kitchen.fa_0141": "غربال",
+  "home.kitchen.fa_0142": "شوبك",
+  "home.kitchen.fa_0143": "مريلة",
+  "home.kitchen.fa_0143_b1": "مريلة",
+  "home.kitchen.fa_0144": "خزانة",
+  "home.kitchen.fa_0145": "منضدة المطبخ",
+  "home.kitchen.fa_0146": "أواني المطبخ",
+  "home.kitchen.fa_0147": "طهي الطعام",
+  "home.kitchen.fa_0734_a1": "ركن المطبخ",
+  "home.kitchen.fa_0735_a1": "طبق عميق",
+  "home.kitchen.fa_0736_a1": "كوب زجاجي",
+  "home.kitchen.fa_0737_a1": "ملعقة صغيرة",
+  "home.kitchen.fa_0738_a1": "ملعقة كبيرة",
+  "home.kitchen.fa_0740_a1": "قدر الطهي",
+  "home.kitchen.fa_0741_a1": "مقلاة عميقة",
+  "home.kitchen.fa_0742_a1": "فنجان قهوة",
+  "home.kitchen.fa_0743_a1": "طاولة الإفطار",
+  "home.kitchen.fa_0744_a1": "كأس ماء",
+  "home.kitchen.fa_0811_a2": "إبريق ماء",
+  "home.kitchen.fa_0812_a2": "وعاء السلطة",
+  "home.kitchen.fa_0813_a2": "صينية خبز",
+  "home.kitchen.fa_0814_a2": "لوح التقديم",
+  "home.kitchen.fa_0815_a2": "مصفاة الشاي",
+  "home.kitchen.fa_0816_a2": "مبشرة الجبن",
+  "home.kitchen.fa_0817_a2": "مغرفة الحساء",
+  "home.kitchen.fa_0818_a2": "مفرش طاولة",
+  "home.kitchen.fa_0819_a2": "وعاء الطعام",
+  "home.kitchen.fa_0820_a2": "سلة فواكه",
+  "home.kitchen.fa_0821_a2": "قالب كيك",
+  "home.kitchen.fa_0886_b1": "فتاحة علب",
+  "home.kitchen.fa_0887_b1": "عصارة حمضيات",
+  "home.kitchen.fa_0888_b1": "قفاز الفرن",
+  "home.kitchen.fa_0889_b1": "خزانة المؤن",
+  "home.kitchen.fa_0890_b1": "حوض المطبخ",
+  "home.kitchen.fa_0893_b1": "هاون حجري",
+  "home.kitchen.fa_0894_b1": "ميزان المطبخ",
+  "home.living.fa_0041": "غرفة المعيشة",
+  "home.living.fa_0042": "أريكة",
+  "home.living.fa_0043": "كرسي",
+  "home.living.fa_0044": "طاولة",
+  "home.living.fa_0045": "سجادة",
+  "home.living.fa_0046": "نافذة",
+  "home.living.fa_0047": "باب",
+  "home.living.fa_0048": "جدار",
+  "home.living.fa_0049": "مصباح",
+  "home.living.fa_0050": "كرسي مريح",
+  "home.living.fa_0107": "طاولة صغيرة",
+  "home.living.fa_0108": "رف الكتب",
+  "home.living.fa_0109": "رف حائطي",
+  "home.living.fa_0110": "إطار صورة",
+  "home.living.fa_0111": "مزهرية",
+  "home.living.fa_0112": "ساعة حائط",
+  "home.living.fa_0113": "سقف",
+  "home.living.fa_0114": "أرضية",
+  "home.living.fa_0115": "أثاث",
+  "home.living.fa_0162": "ثريا",
+  "home.living.fa_0163": "موقد"
  },
  "gloss": {
   "advanced_topics.society_and_tech.fa_b2_adv_soc_001": {
@@ -906,6 +998,11 @@
    "en": "bathroom cabinet",
    "hi": "गुसलखाने की अलमारी"
   },
+  "home.bathroom.fa_0899_b1": {
+   "ar": "ممسحة الحمام",
+   "en": "bathroom squeegee",
+   "hi": "मॉप"
+  },
   "home.bathroom.fa_0900_b1": {
    "ar": "حامل مناشف جداري",
    "en": "wall towel rack",
@@ -1456,6 +1553,11 @@
    "en": "translucent",
    "hi": "अर्ध पारदर्शी"
   },
+  "home.colors.fa_0882_b1": {
+   "ar": "حيوي",
+   "en": "vibrant",
+   "hi": "जीवंत"
+  },
   "home.colors.fa_0884_b1": {
    "ar": "مزيج الألوان",
    "en": "color combination",
@@ -1465,6 +1567,11 @@
    "ar": "طيف الألوان",
    "en": "color spectrum",
    "hi": "रंग स्पेक्ट्रम"
+  },
+  "home.colors.fa_1492_a1": {
+   "ar": "أحمر زاهي",
+   "en": "bright red",
+   "hi": "गाढ़ा लाल"
   },
   "home.colors.fa_1498_a1": {
    "ar": "برتقالي زاهي",
@@ -1581,6 +1688,16 @@
    "en": "dish sponge",
    "hi": "बर्तन का स्पंज"
   },
+  "home.garden_clean.fa_0128": {
+   "ar": "مرشة ماء",
+   "en": "watering can",
+   "hi": "वॉटरिंग कैन"
+  },
+  "home.garden_clean.fa_0128_a2": {
+   "ar": "مرشة ماء",
+   "en": "watering can",
+   "hi": "वॉटरिंग कैन"
+  },
   "home.garden_clean.fa_0129": {
    "ar": "مجرفة صغيرة",
    "en": "garden trowel",
@@ -1610,6 +1727,14 @@
    "ar": "قفازات التنظيف",
    "en": "cleaning gloves",
    "hi": "सफाई के दस्ताने"
+  },
+  "home.garden_clean.fa_0176": {
+   "ar": "جزازة العشب",
+   "en": "lawn mower"
+  },
+  "home.garden_clean.fa_0176_b1": {
+   "ar": "جزازة العشب",
+   "en": "lawn mower"
   },
   "home.garden_clean.fa_0177": {
    "ar": "مقص الحديقة",
@@ -1641,6 +1766,16 @@
    "en": "to dust",
    "hi": "धूल झाड़ना"
   },
+  "home.garden_clean.fa_0182": {
+   "ar": "سقي الأزهار",
+   "en": "watering flowers",
+   "hi": "फूलों को सींचना"
+  },
+  "home.garden_clean.fa_0182_b1": {
+   "ar": "سقي الأزهار",
+   "en": "watering flowers",
+   "hi": "फूलों को सींचना"
+  },
   "home.garden_clean.fa_0789_a1": {
    "ar": "حديقة منزلية",
    "en": "home garden",
@@ -1670,6 +1805,10 @@
    "ar": "قماش تنظيف جاف",
    "en": "dry wipe",
    "hi": "सूखा कपड़ा"
+  },
+  "home.garden_clean.fa_0795_a1": {
+   "ar": "منظف الغسيل",
+   "en": "laundry detergent"
   },
   "home.garden_clean.fa_0796_a1": {
    "ar": "أصيص فخاري",
@@ -1705,6 +1844,416 @@
    "ar": "إسفنجة التنظيف",
    "en": "cleaning sponge",
    "hi": "सफाई का स्पंज"
+  },
+  "home.garden_clean.fa_0869_a2": {
+   "ar": "بخاخ النباتات",
+   "en": "plant sprayer",
+   "hi": "पौधों का स्प्रे"
+  },
+  "home.garden_clean.fa_0871_a2": {
+   "ar": "مجرفة صغيرة",
+   "en": "trowel",
+   "hi": "खुरपी"
+  },
+  "home.garden_clean.fa_0872_a2": {
+   "ar": "مرج أخضر",
+   "en": "green lawn",
+   "hi": "हरा मैदान"
+  },
+  "home.garden_clean.fa_0873_a2": {
+   "ar": "سياج خشبي",
+   "en": "wooden fence",
+   "hi": "लकड़ी की बाड़"
+  },
+  "home.garden_clean.fa_0874_a2": {
+   "ar": "قفازات مطاطية",
+   "en": "rubber gloves",
+   "hi": "रबर के दस्ताने"
+  },
+  "home.garden_clean.fa_0875_a2": {
+   "ar": "عشب أخضر",
+   "en": "green grass",
+   "hi": "हरी घास"
+  },
+  "home.garden_clean.fa_0876_a2": {
+   "ar": "نبات منزلي",
+   "en": "houseplant",
+   "hi": "इनडोर पौधा"
+  },
+  "home.kitchen.fa_0011": {
+   "ar": "مطبخ",
+   "en": "kitchen",
+   "hi": "रसोई"
+  },
+  "home.kitchen.fa_0012": {
+   "ar": "صحن",
+   "en": "plate",
+   "hi": "थाली"
+  },
+  "home.kitchen.fa_0013": {
+   "ar": "كوب",
+   "en": "glass",
+   "hi": "ग्लास"
+  },
+  "home.kitchen.fa_0014": {
+   "ar": "ملعقة",
+   "en": "spoon",
+   "hi": "चम्मच"
+  },
+  "home.kitchen.fa_0015": {
+   "ar": "شوكة",
+   "en": "fork",
+   "hi": "कांटा"
+  },
+  "home.kitchen.fa_0017": {
+   "ar": "قدر",
+   "en": "pot",
+   "hi": "पतिला"
+  },
+  "home.kitchen.fa_0018": {
+   "ar": "مقلاة",
+   "en": "frying pan",
+   "hi": "तवा"
+  },
+  "home.kitchen.fa_0019": {
+   "ar": "فنجان",
+   "en": "cup",
+   "hi": "कप"
+  },
+  "home.kitchen.fa_0020": {
+   "ar": "طاولة الطعام",
+   "en": "dining table",
+   "hi": "खाने की मेज"
+  },
+  "home.kitchen.fa_0080": {
+   "ar": "غلاية",
+   "en": "kettle",
+   "hi": "केतली"
+  },
+  "home.kitchen.fa_0081": {
+   "ar": "وعاء",
+   "en": "bowl",
+   "hi": "कटोरा"
+  },
+  "home.kitchen.fa_0082": {
+   "ar": "صينية",
+   "en": "tray",
+   "hi": "ट्रे"
+  },
+  "home.kitchen.fa_0083": {
+   "ar": "لوح تقطيع",
+   "en": "cutting board",
+   "hi": "चॉपिंग बोर्ड"
+  },
+  "home.kitchen.fa_0084": {
+   "ar": "مصفاة",
+   "en": "colander",
+   "hi": "चलनी"
+  },
+  "home.kitchen.fa_0085": {
+   "ar": "مبشرة",
+   "en": "grater",
+   "hi": "कद्दूकस"
+  },
+  "home.kitchen.fa_0086": {
+   "ar": "مغرفة",
+   "en": "ladle",
+   "hi": "कलछी"
+  },
+  "home.kitchen.fa_0087": {
+   "ar": "منديل",
+   "en": "napkin",
+   "hi": "नेपकिन"
+  },
+  "home.kitchen.fa_0088": {
+   "ar": "مرطبان مربى",
+   "en": "jam jar",
+   "hi": "जाम का जार"
+  },
+  "home.kitchen.fa_0141": {
+   "ar": "غربال",
+   "en": "sieve",
+   "hi": "छन्नी"
+  },
+  "home.kitchen.fa_0142": {
+   "ar": "شوبك",
+   "en": "rolling pin",
+   "hi": "बेलन"
+  },
+  "home.kitchen.fa_0143": {
+   "ar": "مريلة",
+   "en": "apron",
+   "hi": "एप्रन"
+  },
+  "home.kitchen.fa_0143_b1": {
+   "ar": "مريلة",
+   "en": "apron",
+   "hi": "एप्रन"
+  },
+  "home.kitchen.fa_0144": {
+   "ar": "خزانة",
+   "en": "cabinet",
+   "hi": "अलमारी"
+  },
+  "home.kitchen.fa_0145": {
+   "ar": "منضدة المطبخ",
+   "en": "countertop",
+   "hi": "काउंटर"
+  },
+  "home.kitchen.fa_0146": {
+   "ar": "أواني المطبخ",
+   "en": "kitchenware",
+   "hi": "रसोई के बर्तन"
+  },
+  "home.kitchen.fa_0147": {
+   "ar": "طهي الطعام",
+   "en": "cooking",
+   "hi": "खाना पकाना"
+  },
+  "home.kitchen.fa_0734_a1": {
+   "ar": "ركن المطبخ",
+   "en": "kitchen corner",
+   "hi": "रसोई का कोना"
+  },
+  "home.kitchen.fa_0735_a1": {
+   "ar": "طبق عميق",
+   "en": "soup plate",
+   "hi": "गहरी थाली"
+  },
+  "home.kitchen.fa_0736_a1": {
+   "ar": "كوب زجاجي",
+   "en": "glass tumbler",
+   "hi": "कांच का गिलास"
+  },
+  "home.kitchen.fa_0737_a1": {
+   "ar": "ملعقة صغيرة",
+   "en": "teaspoon",
+   "hi": "छोटा चम्मच"
+  },
+  "home.kitchen.fa_0738_a1": {
+   "ar": "ملعقة كبيرة",
+   "en": "tablespoon",
+   "hi": "बड़ा चम्मच"
+  },
+  "home.kitchen.fa_0740_a1": {
+   "ar": "قدر الطهي",
+   "en": "cooking pot",
+   "hi": "पकाने का बर्तन"
+  },
+  "home.kitchen.fa_0741_a1": {
+   "ar": "مقلاة عميقة",
+   "en": "deep pan",
+   "hi": "कढ़ाई"
+  },
+  "home.kitchen.fa_0742_a1": {
+   "ar": "فنجان قهوة",
+   "en": "coffee cup",
+   "hi": "कॉफी कप"
+  },
+  "home.kitchen.fa_0743_a1": {
+   "ar": "طاولة الإفطار",
+   "en": "breakfast table",
+   "hi": "नाश्ते की मेज"
+  },
+  "home.kitchen.fa_0744_a1": {
+   "ar": "كأس ماء",
+   "en": "water goblet",
+   "hi": "पानी का गिलास"
+  },
+  "home.kitchen.fa_0811_a2": {
+   "ar": "إبريق ماء",
+   "en": "water pitcher",
+   "hi": "पानी का जग"
+  },
+  "home.kitchen.fa_0812_a2": {
+   "ar": "وعاء السلطة",
+   "en": "salad bowl",
+   "hi": "सलाद का कटोरा"
+  },
+  "home.kitchen.fa_0813_a2": {
+   "ar": "صينية خبز",
+   "en": "baking tray",
+   "hi": "बेकिंग ट्रे"
+  },
+  "home.kitchen.fa_0814_a2": {
+   "ar": "لوح التقديم",
+   "en": "serving board",
+   "hi": "परोसने का बोर्ड"
+  },
+  "home.kitchen.fa_0815_a2": {
+   "ar": "مصفاة الشاي",
+   "en": "tea strainer",
+   "hi": "चाय की छन्नी"
+  },
+  "home.kitchen.fa_0816_a2": {
+   "ar": "مبشرة الجبن",
+   "en": "cheese grater",
+   "hi": "चीज कद्दूकस"
+  },
+  "home.kitchen.fa_0817_a2": {
+   "ar": "مغرفة الحساء",
+   "en": "soup ladle",
+   "hi": "सूप की कलछी"
+  },
+  "home.kitchen.fa_0818_a2": {
+   "ar": "مفرش طاولة",
+   "en": "tablecloth",
+   "hi": "मेजपोश"
+  },
+  "home.kitchen.fa_0819_a2": {
+   "ar": "وعاء الطعام",
+   "en": "food container",
+   "hi": "भोजन का डिब्बा"
+  },
+  "home.kitchen.fa_0820_a2": {
+   "ar": "سلة فواكه",
+   "en": "fruit basket",
+   "hi": "फलों की टोकरी"
+  },
+  "home.kitchen.fa_0821_a2": {
+   "ar": "قالب كيك",
+   "en": "cake mold",
+   "hi": "केक का सांचा"
+  },
+  "home.kitchen.fa_0886_b1": {
+   "ar": "فتاحة علب",
+   "en": "can opener",
+   "hi": "कैन ओपनर"
+  },
+  "home.kitchen.fa_0887_b1": {
+   "ar": "عصارة حمضيات",
+   "en": "citrus juicer",
+   "hi": "जूसर"
+  },
+  "home.kitchen.fa_0888_b1": {
+   "ar": "قفاز الفرن",
+   "en": "oven mitt",
+   "hi": "ओवन का दस्ताना"
+  },
+  "home.kitchen.fa_0889_b1": {
+   "ar": "خزانة المؤن",
+   "en": "pantry",
+   "hi": "रसोई की अलमारी"
+  },
+  "home.kitchen.fa_0890_b1": {
+   "ar": "حوض المطبخ",
+   "en": "kitchen sink",
+   "hi": "सिंक"
+  },
+  "home.kitchen.fa_0893_b1": {
+   "ar": "هاون حجري",
+   "en": "mortar",
+   "hi": "ओखली"
+  },
+  "home.kitchen.fa_0894_b1": {
+   "ar": "ميزان المطبخ",
+   "en": "kitchen scale",
+   "hi": "रसोई का तराजू"
+  },
+  "home.living.fa_0041": {
+   "ar": "غرفة المعيشة",
+   "en": "living room",
+   "hi": "बैठक"
+  },
+  "home.living.fa_0042": {
+   "ar": "أريكة",
+   "en": "sofa",
+   "hi": "सोफा"
+  },
+  "home.living.fa_0043": {
+   "ar": "كرسي",
+   "en": "chair",
+   "hi": "कुर्सी"
+  },
+  "home.living.fa_0044": {
+   "ar": "طاولة",
+   "en": "table",
+   "hi": "मेज"
+  },
+  "home.living.fa_0045": {
+   "ar": "سجادة",
+   "en": "carpet",
+   "hi": "कालीन"
+  },
+  "home.living.fa_0046": {
+   "ar": "نافذة",
+   "en": "window",
+   "hi": "खिड़की"
+  },
+  "home.living.fa_0047": {
+   "ar": "باب",
+   "en": "door",
+   "hi": "दरवाजा"
+  },
+  "home.living.fa_0048": {
+   "ar": "جدار",
+   "en": "wall",
+   "hi": "दीवार"
+  },
+  "home.living.fa_0049": {
+   "ar": "مصباح",
+   "en": "lamp",
+   "hi": "चिराग"
+  },
+  "home.living.fa_0050": {
+   "ar": "كرسي مريح",
+   "en": "armchair",
+   "hi": "आरामदायक कुर्सी"
+  },
+  "home.living.fa_0107": {
+   "ar": "طاولة صغيرة",
+   "en": "side table",
+   "hi": "छोटी मेज"
+  },
+  "home.living.fa_0108": {
+   "ar": "رف الكتب",
+   "en": "bookshelf",
+   "hi": "किताबों की अलमारी"
+  },
+  "home.living.fa_0109": {
+   "ar": "رف حائطي",
+   "en": "wall shelf",
+   "hi": "दीवार की शेल्फ"
+  },
+  "home.living.fa_0110": {
+   "ar": "إطار صورة",
+   "en": "picture frame",
+   "hi": "फोटो फ्रेम"
+  },
+  "home.living.fa_0111": {
+   "ar": "مزهرية",
+   "en": "vase",
+   "hi": "फूलदान"
+  },
+  "home.living.fa_0112": {
+   "ar": "ساعة حائط",
+   "en": "wall clock",
+   "hi": "दीवार घड़ी"
+  },
+  "home.living.fa_0113": {
+   "ar": "سقف",
+   "en": "ceiling",
+   "hi": "छत"
+  },
+  "home.living.fa_0114": {
+   "ar": "أرضية",
+   "en": "floor",
+   "hi": "फर्श"
+  },
+  "home.living.fa_0115": {
+   "ar": "أثاث",
+   "en": "furniture",
+   "hi": "फर्नीचर"
+  },
+  "home.living.fa_0162": {
+   "ar": "ثريا",
+   "en": "chandelier",
+   "hi": "झूमर"
+  },
+  "home.living.fa_0163": {
+   "ar": "موقد",
+   "en": "fireplace",
+   "hi": "अंगीठी"
   }
  },
  "items": {
@@ -1735,6 +2284,26 @@
   "basics.greetings.thanks": "ممنون",
   "basics.greetings.welcome": "خوش آمدید",
   "basics.greetings.you_are_welcome": "خواهش می‌کنم",
+  "basics.numbers.eight": "هشت",
+  "basics.numbers.eighteen": "هجده",
+  "basics.numbers.eleven": "یازده",
+  "basics.numbers.fifteen": "پانزده",
+  "basics.numbers.five": "پنج",
+  "basics.numbers.four": "چهار",
+  "basics.numbers.fourteen": "چهارده",
+  "basics.numbers.nine": "نه",
+  "basics.numbers.nineteen": "نوزده",
+  "basics.numbers.one": "یک",
+  "basics.numbers.seven": "هفت",
+  "basics.numbers.seventeen": "هفده",
+  "basics.numbers.six": "شش",
+  "basics.numbers.sixteen": "شانزده",
+  "basics.numbers.ten": "ده",
+  "basics.numbers.thirteen": "سیزده",
+  "basics.numbers.three": "سه",
+  "basics.numbers.twelve": "دوازده",
+  "basics.numbers.twenty": "بیست",
+  "basics.numbers.two": "دو",
   "core_basics.actions_and_movement.cbm_act_fa_03": "راه رفتن",
   "core_basics.actions_and_movement.cbm_act_fa_05": "نشستن",
   "core_basics.actions_and_movement.cbm_act_fa_06": "ایستادن",
@@ -1972,6 +2541,8 @@
   "home.colors.carmine": "کارمین",
   "home.colors.celadon": "سلادون",
   "home.colors.cerulean": "سرولین",
+  "home.colors.copper": "مسی",
+  "home.colors.emerald": "زمردی",
   "home.colors.fa_0001": "قرمز",
   "home.colors.fa_0002": "آبی",
   "home.colors.fa_0003": "سبز",
@@ -2047,13 +2618,25 @@
   "home.colors.gold": "طلایی",
   "home.colors.gray": "خاکستری",
   "home.colors.green": "سبز",
+  "home.colors.indigo": "نیلی",
+  "home.colors.lavender": "اسطوخودوسی",
   "home.colors.maroon": "زرشکی",
+  "home.colors.mint": "نعنایی",
+  "home.colors.mustard": "خردلی",
   "home.colors.olive": "زیتونی",
   "home.colors.orange": "نارنجی",
+  "home.colors.peach": "هلویی",
   "home.colors.pink": "صورتی",
+  "home.colors.plum": "آلویی",
   "home.colors.purple": "بنفش",
   "home.colors.red": "قرمز",
+  "home.colors.rose": "صورتی گل رز",
+  "home.colors.ruby": "یاقوتی",
+  "home.colors.salmon": "ماهی قزل‌آلایی",
+  "home.colors.sand": "شنی",
+  "home.colors.scarlet": "ارغوانی",
   "home.colors.silver": "نقره‌ای",
+  "home.colors.teal": "سبزآبی",
   "home.colors.white": "سفید",
   "home.colors.yellow": "زرد",
   "home.cooking_tools.apron": "پیش‌بند",
@@ -3782,6 +4365,7 @@
   "study.core_verbs.collaborate": "همکاری کردن",
   "study.core_verbs.come": "آمدن",
   "study.core_verbs.compare": "مقایسه کردن",
+  "study.core_verbs.consult": "مشورت کردن",
   "study.core_verbs.discover": "پیدا کردن",
   "study.core_verbs.drink": "نوشیدن",
   "study.core_verbs.eat": "خوردن",
@@ -3848,8 +4432,12 @@
   "study.core_verbs.learn": "یاد گرفتن",
   "study.core_verbs.listen": "شنیدن",
   "study.core_verbs.open": "باز کردن",
+  "study.core_verbs.organize": "سازماندهی کردن",
+  "study.core_verbs.present": "ارائه دادن",
   "study.core_verbs.read": "خواندن",
   "study.core_verbs.remember": "به یاد آوردن",
+  "study.core_verbs.research": "پژوهش کردن",
+  "study.core_verbs.resolve": "حل کردن",
   "study.core_verbs.see": "دیدن",
   "study.core_verbs.sleep": "خوابیدن",
   "study.core_verbs.speak": "صحبت کردن",
@@ -3908,10 +4496,12 @@
   "study.exams_study.timetable": "برنامه کلاسی",
   "study.exams_study.university": "دانشگاه",
   "study.grammar_links.after": "بعد از",
+  "study.grammar_links.although": "اگرچه",
   "study.grammar_links.always": "همیشه",
   "study.grammar_links.and": "و",
   "study.grammar_links.because": "چون",
   "study.grammar_links.before": "قبل از",
+  "study.grammar_links.besides": "گذشته از این",
   "study.grammar_links.between": "بین",
   "study.grammar_links.but": "اما",
   "study.grammar_links.during": "در طول",
@@ -3980,22 +4570,34 @@
   "study.grammar_links.here": "اینجا",
   "study.grammar_links.however": "با این حال",
   "study.grammar_links.in": "در",
+  "study.grammar_links.indeed": "واقعاً",
   "study.grammar_links.meanwhile": "در همین حین",
+  "study.grammar_links.moreover": "افزون بر این",
   "study.grammar_links.never": "هرگز",
   "study.grammar_links.now": "اکنون",
   "study.grammar_links.often": "اغلب",
   "study.grammar_links.on": "روی",
   "study.grammar_links.or": "یا",
+  "study.grammar_links.otherwise": "وگرنه",
+  "study.grammar_links.plus": "به علاوه",
   "study.grammar_links.quickly": "به سرعت",
+  "study.grammar_links.rather": "بلکه",
   "study.grammar_links.slowly": "به آرامی",
+  "study.grammar_links.so": "پس",
   "study.grammar_links.sometimes": "گاهی",
+  "study.grammar_links.still": "هنوز",
+  "study.grammar_links.then": "سپس",
   "study.grammar_links.there": "آنجا",
   "study.grammar_links.therefore": "بنابراین",
   "study.grammar_links.they": "آن‌ها",
+  "study.grammar_links.though": "گرچه",
+  "study.grammar_links.thus": "درنتیجه",
   "study.grammar_links.together": "با هم",
   "study.grammar_links.under": "زیر",
+  "study.grammar_links.unless": "مگر اینکه",
   "study.grammar_links.w_i": "من",
   "study.grammar_links.we": "ما",
+  "study.grammar_links.yet": "تاکنون",
   "study.grammar_links.you": "شما",
   "study.language_learning.accent": "لهجه",
   "study.language_learning.advanced": "پیشرفته",
@@ -4164,11 +4766,13 @@
   "study.numbers_time.spring": "بهار",
   "study.numbers_time.summer": "تابستان",
   "study.numbers_time.ten": "ده",
+  "study.numbers_time.thousand": "هزار",
   "study.numbers_time.today": "امروز",
   "study.numbers_time.tomorrow": "فردا",
   "study.numbers_time.week": "هفته",
   "study.numbers_time.year": "سال",
   "study.numbers_time.yesterday": "دیروز",
+  "study.numbers_time.zero": "صفر",
   "study.office_tech.battery": "باتری",
   "study.office_tech.camera": "دوربین",
   "study.office_tech.charger": "شارژر",
@@ -4395,12 +4999,19 @@
   "study.polite_phrases.i_would_like_to": "می‌خواهم",
   "study.polite_phrases.i_would_like_to_propose": "پیشنهاد می‌کنم",
   "study.polite_phrases.if_you_dont_mind": "اگر مزاحم نمی‌شم",
+  "study.polite_phrases.let_me_know": "به من خبر بده",
+  "study.polite_phrases.may_i_ask": "می‌توانم بپرسم",
   "study.polite_phrases.no": "نه",
   "study.polite_phrases.no_problem": "مشکلی نیست",
+  "study.polite_phrases.no_worries": "نگران نباش",
   "study.polite_phrases.please": "لطفاً",
   "study.polite_phrases.see_you_later": "بعداً می‌بینمت",
   "study.polite_phrases.take_care": "مراقب خودتان باشید",
   "study.polite_phrases.thank_you": "ممنون",
+  "study.polite_phrases.thank_you_for_your_time": "از وقتی که گذاشتید ممنونم",
+  "study.polite_phrases.thank_you_in_advance": "پیشاپیش ممنون",
+  "study.polite_phrases.thank_you_very_much": "بسیار متشکرم",
+  "study.polite_phrases.would_you_mind": "ایرادی دارد",
   "study.polite_phrases.yes": "بله",
   "study.polite_phrases.you_are_welcome": "خواهش می‌کنم",
   "study.prepositions.about": "درباره",
@@ -4454,6 +5065,32 @@
   "study.quantities.quarter": "یک‌چهارم",
   "study.quantities.some": "چند",
   "study.quantities.thousand": "هزار",
+  "study.questions_pron.everyone": "همه",
+  "study.questions_pron.everything": "همه چیز",
+  "study.questions_pron.he": "او",
+  "study.questions_pron.him": "او را",
+  "study.questions_pron.how": "چگونه",
+  "study.questions_pron.it": "آن",
+  "study.questions_pron.me": "مرا",
+  "study.questions_pron.mine": "مال من",
+  "study.questions_pron.someone": "کسی",
+  "study.questions_pron.something": "چیزی",
+  "study.questions_pron.that": "آن چیز",
+  "study.questions_pron.them": "آنان را",
+  "study.questions_pron.these": "اینها",
+  "study.questions_pron.they": "ایشان",
+  "study.questions_pron.this": "این",
+  "study.questions_pron.those": "آنها",
+  "study.questions_pron.us": "ما را",
+  "study.questions_pron.we": "ما",
+  "study.questions_pron.what": "چه",
+  "study.questions_pron.when": "کی",
+  "study.questions_pron.where": "کجا",
+  "study.questions_pron.which": "کدام",
+  "study.questions_pron.who": "چه کسی",
+  "study.questions_pron.why": "چرا",
+  "study.questions_pron.you": "تو",
+  "study.questions_pron.yours": "مال تو",
   "study.school.book": "کتاب",
   "study.school.dictionary": "فرهنگ لغت",
   "study.school.eraser": "پاک‌کن",
@@ -6635,6 +7272,26 @@
   "basics.greetings.thanks": "B2",
   "basics.greetings.welcome": "B2",
   "basics.greetings.you_are_welcome": "B2",
+  "basics.numbers.eight": "B1",
+  "basics.numbers.eighteen": "B1",
+  "basics.numbers.eleven": "B1",
+  "basics.numbers.fifteen": "B1",
+  "basics.numbers.five": "B1",
+  "basics.numbers.four": "B1",
+  "basics.numbers.fourteen": "B1",
+  "basics.numbers.nine": "B1",
+  "basics.numbers.nineteen": "B1",
+  "basics.numbers.one": "B1",
+  "basics.numbers.seven": "B1",
+  "basics.numbers.seventeen": "B1",
+  "basics.numbers.six": "B2",
+  "basics.numbers.sixteen": "B2",
+  "basics.numbers.ten": "B2",
+  "basics.numbers.thirteen": "B2",
+  "basics.numbers.three": "B2",
+  "basics.numbers.twelve": "B2",
+  "basics.numbers.twenty": "B2",
+  "basics.numbers.two": "B2",
   "core_basics.actions_and_movement.cbm_act_fa_03": "B1",
   "core_basics.actions_and_movement.cbm_act_fa_05": "B1",
   "core_basics.actions_and_movement.cbm_act_fa_06": "B1",
@@ -6872,6 +7529,8 @@
   "home.colors.carmine": "B2",
   "home.colors.celadon": "B2",
   "home.colors.cerulean": "B2",
+  "home.colors.copper": "B2",
+  "home.colors.emerald": "B2",
   "home.colors.fa_0001": "A1",
   "home.colors.fa_0002": "A1",
   "home.colors.fa_0003": "A1",
@@ -6947,13 +7606,25 @@
   "home.colors.gold": "B2",
   "home.colors.gray": "B2",
   "home.colors.green": "B2",
+  "home.colors.indigo": "B2",
+  "home.colors.lavender": "B2",
   "home.colors.maroon": "B2",
+  "home.colors.mint": "B2",
+  "home.colors.mustard": "B2",
   "home.colors.olive": "B2",
   "home.colors.orange": "B2",
+  "home.colors.peach": "B2",
   "home.colors.pink": "B2",
+  "home.colors.plum": "B2",
   "home.colors.purple": "B2",
   "home.colors.red": "B2",
+  "home.colors.rose": "B2",
+  "home.colors.ruby": "B2",
+  "home.colors.salmon": "B2",
+  "home.colors.sand": "B2",
+  "home.colors.scarlet": "B2",
   "home.colors.silver": "B2",
+  "home.colors.teal": "B2",
   "home.colors.white": "B2",
   "home.colors.yellow": "B2",
   "home.cooking_tools.apron": "B1",
@@ -8682,6 +9353,7 @@
   "study.core_verbs.collaborate": "B2",
   "study.core_verbs.come": "B1",
   "study.core_verbs.compare": "B2",
+  "study.core_verbs.consult": "B2",
   "study.core_verbs.discover": "B2",
   "study.core_verbs.drink": "B1",
   "study.core_verbs.eat": "B1",
@@ -8748,8 +9420,12 @@
   "study.core_verbs.learn": "B2",
   "study.core_verbs.listen": "B2",
   "study.core_verbs.open": "B2",
+  "study.core_verbs.organize": "B2",
+  "study.core_verbs.present": "B2",
   "study.core_verbs.read": "B2",
   "study.core_verbs.remember": "B2",
+  "study.core_verbs.research": "B2",
+  "study.core_verbs.resolve": "B2",
   "study.core_verbs.see": "B2",
   "study.core_verbs.sleep": "B2",
   "study.core_verbs.speak": "B2",
@@ -8808,10 +9484,12 @@
   "study.exams_study.timetable": "B2",
   "study.exams_study.university": "B2",
   "study.grammar_links.after": "A1",
+  "study.grammar_links.although": "B2",
   "study.grammar_links.always": "B2",
   "study.grammar_links.and": "A1",
   "study.grammar_links.because": "A1",
   "study.grammar_links.before": "A1",
+  "study.grammar_links.besides": "B2",
   "study.grammar_links.between": "B2",
   "study.grammar_links.but": "A1",
   "study.grammar_links.during": "B2",
@@ -8880,22 +9558,34 @@
   "study.grammar_links.here": "B2",
   "study.grammar_links.however": "B2",
   "study.grammar_links.in": "B2",
+  "study.grammar_links.indeed": "B2",
   "study.grammar_links.meanwhile": "B2",
+  "study.grammar_links.moreover": "B2",
   "study.grammar_links.never": "B2",
   "study.grammar_links.now": "B2",
   "study.grammar_links.often": "B2",
   "study.grammar_links.on": "B2",
   "study.grammar_links.or": "B2",
+  "study.grammar_links.otherwise": "B2",
+  "study.grammar_links.plus": "B2",
   "study.grammar_links.quickly": "B2",
+  "study.grammar_links.rather": "B2",
   "study.grammar_links.slowly": "B2",
+  "study.grammar_links.so": "B2",
   "study.grammar_links.sometimes": "B2",
+  "study.grammar_links.still": "B2",
+  "study.grammar_links.then": "B2",
   "study.grammar_links.there": "B2",
   "study.grammar_links.therefore": "B2",
   "study.grammar_links.they": "B2",
+  "study.grammar_links.though": "B2",
+  "study.grammar_links.thus": "B2",
   "study.grammar_links.together": "B2",
   "study.grammar_links.under": "B2",
+  "study.grammar_links.unless": "B2",
   "study.grammar_links.w_i": "B2",
   "study.grammar_links.we": "B2",
+  "study.grammar_links.yet": "B2",
   "study.grammar_links.you": "B2",
   "study.language_learning.accent": "B1",
   "study.language_learning.advanced": "B1",
@@ -9064,11 +9754,13 @@
   "study.numbers_time.spring": "B2",
   "study.numbers_time.summer": "B2",
   "study.numbers_time.ten": "B2",
+  "study.numbers_time.thousand": "B2",
   "study.numbers_time.today": "B2",
   "study.numbers_time.tomorrow": "B2",
   "study.numbers_time.week": "B2",
   "study.numbers_time.year": "B2",
   "study.numbers_time.yesterday": "B2",
+  "study.numbers_time.zero": "B2",
   "study.office_tech.battery": "B1",
   "study.office_tech.camera": "B1",
   "study.office_tech.charger": "B1",
@@ -9295,12 +9987,19 @@
   "study.polite_phrases.i_would_like_to": "B2",
   "study.polite_phrases.i_would_like_to_propose": "B2",
   "study.polite_phrases.if_you_dont_mind": "B2",
+  "study.polite_phrases.let_me_know": "B2",
+  "study.polite_phrases.may_i_ask": "B2",
   "study.polite_phrases.no": "B2",
   "study.polite_phrases.no_problem": "B2",
+  "study.polite_phrases.no_worries": "B2",
   "study.polite_phrases.please": "B2",
   "study.polite_phrases.see_you_later": "B2",
   "study.polite_phrases.take_care": "B2",
   "study.polite_phrases.thank_you": "B2",
+  "study.polite_phrases.thank_you_for_your_time": "B2",
+  "study.polite_phrases.thank_you_in_advance": "B2",
+  "study.polite_phrases.thank_you_very_much": "B2",
+  "study.polite_phrases.would_you_mind": "B2",
   "study.polite_phrases.yes": "B2",
   "study.polite_phrases.you_are_welcome": "B2",
   "study.prepositions.about": "A2",
@@ -9354,6 +10053,32 @@
   "study.quantities.quarter": "B1",
   "study.quantities.some": "B2",
   "study.quantities.thousand": "B2",
+  "study.questions_pron.everyone": "A1",
+  "study.questions_pron.everything": "A1",
+  "study.questions_pron.he": "A1",
+  "study.questions_pron.him": "A1",
+  "study.questions_pron.how": "A1",
+  "study.questions_pron.it": "A1",
+  "study.questions_pron.me": "A1",
+  "study.questions_pron.mine": "A1",
+  "study.questions_pron.someone": "A1",
+  "study.questions_pron.something": "A1",
+  "study.questions_pron.that": "A1",
+  "study.questions_pron.them": "A1",
+  "study.questions_pron.these": "A2",
+  "study.questions_pron.they": "A2",
+  "study.questions_pron.this": "A2",
+  "study.questions_pron.those": "A2",
+  "study.questions_pron.us": "A2",
+  "study.questions_pron.we": "A2",
+  "study.questions_pron.what": "A2",
+  "study.questions_pron.when": "A2",
+  "study.questions_pron.where": "A2",
+  "study.questions_pron.which": "A2",
+  "study.questions_pron.who": "A2",
+  "study.questions_pron.why": "A2",
+  "study.questions_pron.you": "B1",
+  "study.questions_pron.yours": "B1",
   "study.school.book": "B1",
   "study.school.dictionary": "B1",
   "study.school.eraser": "B1",
