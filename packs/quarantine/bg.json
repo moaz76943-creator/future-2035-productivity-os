@@ -1,4 +1,24 @@
 {
+ "home.colors.bg_1461_a2": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "тъмнобордо нюанс плат"
+ },
+ "life.body_health.bg_5976_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "здрав преден зъб орган"
+ },
+ "v_bg_01644": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "цветова композиция стая"
+ },
+ "v_bg_01906": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "дълбока чиния супа"
+ },
+ "v_bg_02225": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "газов котлон в кухня дома"
+ },
  "v_bg_02245": {
   "reason": "repeated word (degenerate text)",
   "word": "пресен сочен портокал нов нов"
@@ -6,6 +26,10 @@
  "v_bg_02273": {
   "reason": "repeated word (degenerate text)",
   "word": "смлян черен пипер нов нов"
+ },
+ "v_bg_02523": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "стабилен дървен стол у дома"
  },
  "v_bg_02554": {
   "reason": "repeated word (degenerate text)",
@@ -2499,6 +2523,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "здрав сив камък нов нов нов нов"
  },
+ "v_bg_03409": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "дебел опаковъчен картон склад нов"
+ },
  "v_bg_03421": {
   "reason": "repeated word (degenerate text)",
   "word": "дълбока чиния за супа нов нов нов нов"
@@ -3227,6 +3255,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "дебел опаковъчен картон склад нов нов"
  },
+ "v_bg_03995": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "доброжелателен отзивчив човек нов"
+ },
  "v_bg_04010": {
   "reason": "repeated word (degenerate text)",
   "word": "лек преносим лаптоп нов нов"
@@ -3238,6 +3270,10 @@
  "v_bg_04064": {
   "reason": "repeated word (degenerate text)",
   "word": "желая ти хубав ден нов нов"
+ },
+ "v_bg_04072": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "гореща пясъчна пустиня природа"
  },
  "v_bg_04165": {
   "reason": "repeated word (degenerate text)",
@@ -3254,6 +3290,10 @@
  "v_bg_04173": {
   "reason": "repeated word (degenerate text)",
   "word": "ароматен течен сапун нов нов"
+ },
+ "v_bg_04191": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "тих стенен часовник стая нов"
  },
  "v_bg_04219": {
   "reason": "repeated word (degenerate text)",
@@ -3822,6 +3862,10 @@
  "v_bg_04485": {
   "reason": "repeated word (degenerate text)",
   "word": "висок таван в стая нов нов"
+ },
+ "v_bg_04492": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "ръчен блендер за кухня у дома нов"
  },
  "v_bg_04493": {
   "reason": "repeated word (degenerate text)",
@@ -6695,6 +6739,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "слънчев балкон с гледка нов нов"
  },
+ "v_bg_05930": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "стаен термостат температура у дома нов"
+ },
  "v_bg_05931": {
   "reason": "repeated word (degenerate text)",
   "word": "самоходна косачка за трева нов нов"
@@ -7418,6 +7466,10 @@
  "v_bg_06195": {
   "reason": "repeated word (degenerate text)",
   "word": "хранителен органичен тор почва нов нов нов"
+ },
+ "v_bg_06197": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "старателно избърсвам прах мебели нов"
  },
  "v_bg_06198": {
   "reason": "repeated word (degenerate text)",
