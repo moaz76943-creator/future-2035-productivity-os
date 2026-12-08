@@ -68,7 +68,7 @@ class _DeckScreenState extends ConsumerState<DeckScreen> {
         return PopScope(
           canPop: _path.isEmpty,
           onPopInvokedWithResult: (didPop, _) {
-            if (!didPop && _path.isNotEmpty) _update(_path.removeLast);
+            if (!didPop) _goBack();
           },
           child: ModuleScaffold(
           title: deck.name,

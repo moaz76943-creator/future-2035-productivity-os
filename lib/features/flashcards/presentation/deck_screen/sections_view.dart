@@ -73,6 +73,18 @@ extension _DeckSections on _DeckScreenState {
     return trail;
   }
 
+  /// One step up. Sections with a single child were skipped on the way in, so skip them again.
+  void _goBack() => _update(() {
+    if (_path.isEmpty) return;
+    _path.removeLast();
+    while (_path.isNotEmpty) {
+      final i = _path.length - 1;
+      final v = i < _trail.length ? _trail[i] : null;
+      if (v == null || v.children.length != 1 || v.node.holdsWords) break;
+      _path.removeLast();
+    }
+  });
+
   /// Slivers of the section screen at the current place of [_path].
   List<Widget> _sectionSlivers(DeckRow deck, _SectionData d) {
     final l10n = context.l10n;
@@ -158,7 +170,7 @@ extension _DeckSections on _DeckScreenState {
             IconButton(
               key: const Key('sectionBack'),
               tooltip: l10n.actionBack,
-              onPressed: () => _update(_path.removeLast),
+              onPressed: _goBack,
               icon: const BackButtonIcon(),
             ),
           Expanded(
