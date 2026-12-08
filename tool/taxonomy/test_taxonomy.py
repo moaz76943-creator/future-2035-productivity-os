@@ -57,6 +57,22 @@ class TaxonomyTest(unittest.TestCase):
             self.assertLessEqual(set(names), titles, path)
             self.assertTrue(all(v.strip() for v in names.values()), path)
 
+    def test_every_app_language_has_all_titles(self):
+        # Every language of the app (regional variants use their base language) ships a full set of
+        # titles; English is the source of the titles and needs no file.
+        titles = {g['en'] for g in TREE['groups']}
+        titles |= {s['en'] for g in TREE['groups'] for s in g['sections']}
+        titles |= {l['en'] for g in TREE['groups'] for s in g['sections'] for l in s['leaves']}
+        langs = json.load(open(f'{HERE}/../../lib/l10n/languages.json', encoding='utf-8'))
+        for lang in langs:
+            code = lang['code']
+            if lang.get('base') or code == 'en':
+                continue
+            path = f'{HERE}/../../assets/taxonomy/names/{code}.json'
+            self.assertTrue(os.path.exists(path), f'missing titles for {code}')
+            names = json.load(open(path, encoding='utf-8'))
+            self.assertEqual(titles - set(names), set(), f'{code} lacks titles')
+
     def test_assets_match_tool_output(self):
         for f in ('sections.json', 'alias.json'):
             a = open(f'{HERE}/{f}', encoding='utf-8').read()
