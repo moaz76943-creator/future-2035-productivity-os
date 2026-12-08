@@ -32,6 +32,9 @@ import '../../backup/application/backup_ui.dart';
 import '../../../core/speech/tts_service.dart';
 import '../../settings/application/settings_providers.dart';
 import '../application/deck_view_prefs.dart';
+import '../application/section_edits_provider.dart';
+import '../application/section_names.dart';
+import '../application/section_prefs.dart';
 import '../application/flashcards_providers.dart';
 import '../application/listen_controller.dart';
 import '../domain/card_game.dart' show GameKind;
@@ -39,7 +42,15 @@ import '../domain/card_levels.dart';
 import 'game_meta.dart';
 import '../domain/speech_language.dart';
 import '../domain/world_languages.dart';
+import '../data/word_packs.dart' show packCode;
+import '../sections/section_assign.dart';
+import '../sections/section_edits.dart';
+import '../sections/section_tree.dart';
+import '../sections/taxonomy.dart';
+import 'review_screen.dart';
 import 'widgets/card_table.dart';
+import 'widgets/section_card.dart';
+import 'widgets/section_word_map.dart';
 import 'widgets/exam_line.dart';
 import 'widgets/language_picker.dart' show languageLabelOf, pickLanguage;
 import 'widgets/listen_bar.dart';
@@ -63,6 +74,8 @@ part 'deck_screen/deck_actions.dart';
 part 'deck_screen/deck_reorder.dart';
 part 'deck_screen/deck_cards.dart';
 part 'deck_screen/deck_menu.dart';
+part 'deck_screen/sections_view.dart';
+part 'deck_screen/sections_actions.dart';
 
 const _hue = ModuleHue.flashcards;
 
@@ -74,6 +87,7 @@ enum _DeckMenu {
   edit,
   pair,
   stats,
+  statsTop,
   layout,
   speech,
   delete,

@@ -13,6 +13,7 @@ import '../domain/card_import.dart';
 import '../domain/card_layout.dart';
 import '../domain/srs_scheduler.dart';
 import '../domain/study_streak.dart';
+import '../sections/section_assign.dart' show withSectionTag;
 
 part 'flashcards_repository/deck_stats.dart';
 part 'flashcards_repository/media.dart';

@@ -9,6 +9,16 @@ class _DeckScreenState extends ConsumerState<DeckScreen> {
   _CardFilter _filter = _CardFilter.all;
   String? _tag;
 
+  /// Where the section screen is: uids from the top, and the sections along that path.
+  final List<String> _path = [];
+  List<SectionView> _trail = const [];
+
+  /// Inside a section: the cards it lists (null = every card).
+  Set<String>? _sectionCardIds;
+
+  /// The full statistics card shown for this visit although the setting keeps it off.
+  bool _statsOpen = false;
+
   /// Multi-select (long-press a card). Empty = normal mode.
   final Set<String> _selected = {};
 
@@ -49,7 +59,18 @@ class _DeckScreenState extends ConsumerState<DeckScreen> {
             ],
           );
         }
-        return ModuleScaffold(
+        final sectionPrefs = ref.watch(sectionPrefsProvider).value ?? const SectionPrefs();
+        final sections = _sectionData(deck);
+        if (sections == null) {
+          _sectionCardIds = null;
+          _trail = const [];
+        }
+        return PopScope(
+          canPop: _path.isEmpty,
+          onPopInvokedWithResult: (didPop, _) {
+            if (!didPop) _goBack();
+          },
+          child: ModuleScaffold(
           title: deck.name,
           subtitle: deck.description.isEmpty ? null : deck.description,
           hue: _hue,
@@ -76,9 +97,13 @@ class _DeckScreenState extends ConsumerState<DeckScreen> {
               onPressed: () => _openMenu(deck),
             ),
           ],
-          floatingActionButtonLocation: listening ? FloatingActionButtonLocation.centerFloat : null,
+          floatingActionButtonLocation: listening || sections != null
+              ? FloatingActionButtonLocation.centerFloat
+              : null,
           floatingActionButton: listening
               ? const ListenBar()
+              : sections != null
+              ? _studyBar(deck, sections)
               : FloatingActionButton.extended(
                   heroTag: null, // deck pages stack over the cards tab: no FAB flight between them
                   key: const Key('addCardFab'),
@@ -87,9 +112,20 @@ class _DeckScreenState extends ConsumerState<DeckScreen> {
                   label: Text(l10n.cardNew),
                 ),
           slivers: [
-            SliverToBoxAdapter(child: _DeckHeader(deck: deck)),
-            ..._cardSlivers(deck),
+            SliverToBoxAdapter(
+              child: sectionPrefs.showStats || _statsOpen
+                  ? _DeckHeader(deck: deck)
+                  : _DeckGlance(deck: deck, onDetails: () => _update(() => _statsOpen = true)),
+            ),
+            if (sections != null)
+              ..._sectionSlivers(deck, sections)
+            else ...[
+              if (sectionPrefs.allWords)
+                SliverToBoxAdapter(child: _allWordsBar()),
+              ..._cardSlivers(deck),
+            ],
           ],
+          ),
         );
       },
     );

@@ -56,6 +56,22 @@ extension FlashcardsBulk on FlashcardsRepository {
         FlashcardsCompanion(deckId: Value(toDeckId), updatedAt: Value(_clock.nowUtc())),
       );
 
+  /// Puts the cards in a section by hand (tag `sec_<id>`, id = a fixed section, one the user
+  /// made, or 'other' for "my words"); the card's other tags stay as they are.
+  Future<void> setSection(Iterable<String> ids, String sectionId) async {
+    await _db.transaction(() async {
+      final rows = await (_db.select(_db.flashcards)..where((c) => c.id.isIn(ids))).get();
+      for (final r in rows) {
+        await (_db.update(_db.flashcards)..where((c) => c.id.equals(r.id))).write(
+          FlashcardsCompanion(
+            tags: Value(withSectionTag(r.tags, sectionId)),
+            updatedAt: Value(_clock.nowUtc()),
+          ),
+        );
+      }
+    });
+  }
+
   /// Adds [tag] to each card (no duplicates).
   Future<void> addTag(Iterable<String> ids, String tag) async {
     final t = tag.trim().replaceAll(RegExp(r'[,\s]+'), '-');

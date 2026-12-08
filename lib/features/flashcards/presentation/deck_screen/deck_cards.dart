@@ -42,6 +42,7 @@ extension _DeckCards on _DeckScreenState {
               _CardFilter.suspended => c.suspended,
             };
             if (!ok) return false;
+            if (_sectionCardIds != null && !_sectionCardIds!.contains(c.id)) return false;
             if (_tag != null && !c.tags.split(RegExp(r'[,\s]+')).contains(_tag)) return false;
             if (q.isEmpty) return true;
             return StudyRules.searchKey('${c.front} ${c.back} ${c.tags}').contains(q);
@@ -166,6 +167,12 @@ extension _DeckCards on _DeckScreenState {
                             tooltip: l10n.flashcardsMoveTo,
                             onPressed: () => _bulk('move', all),
                             icon: const Icon(Icons.drive_file_move_outline),
+                          ),
+                          IconButton(
+                            key: const Key('bulkSection'),
+                            tooltip: l10n.sectionsMove,
+                            onPressed: () => _bulk('section', all),
+                            icon: const Icon(Icons.folder_open_rounded),
                           ),
                           IconButton(
                             key: const Key('bulkDelete'),

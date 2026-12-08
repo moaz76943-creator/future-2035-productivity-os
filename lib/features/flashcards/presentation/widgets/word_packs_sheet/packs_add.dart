@@ -55,13 +55,21 @@ extension _PacksAdd on _WordPacksSheetState {
       mine,
       en,
     ).trim().replaceAll(RegExp(r'[,;\s]+'), '_');
+    // The section the words belong to travels with every card (tag 'sec_<leaf>').
+    final parts = key.split('.');
+    final known = parts.length == 2 ? ref.read(taxonomyProvider).value?.leaf(parts[1]) : null;
+    final leaf = known?.id;
     final cards = <ImportedCard>[];
     for (final e in learn.branch(key, level: plan.level).entries) {
       final meaning = plan.meaningOf(e.key);
       if (meaning == null) continue;
       final icon = en.emoji[e.key];
       final back = icon == null ? meaning : '$icon $meaning';
-      final tags = [learn.levels[e.key] ?? '', topic].where((t) => t.isNotEmpty).join(' ');
+      final tags = [
+        learn.levels[e.key] ?? '',
+        topic,
+        if (leaf != null) 'sec_$leaf',
+      ].where((t) => t.isNotEmpty).join(' ');
       cards.add(ImportedCard(e.value, back, tags: tags));
     }
     return cards;

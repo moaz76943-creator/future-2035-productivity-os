@@ -70,6 +70,50 @@ class _DeckHeader extends ConsumerWidget {
   }
 }
 
+/// The calm replacement of the big statistics card: one line of progress and a button that opens
+/// the full card (the setting "show statistics on top" keeps it open always).
+class _DeckGlance extends ConsumerWidget {
+  const _DeckGlance({required this.deck, required this.onDetails});
+  final DeckRow deck;
+  final VoidCallback onDetails;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final l10n = context.l10n;
+    final fmt = context.fmt;
+    final stats = ref.watch(deckStatsProvider(deck.id)).value;
+    final queue = ref.watch(studyQueueSizeProvider(deck.id)).value ?? 0;
+    final mature = stats == null || stats.total == 0 ? 0.0 : stats.mature / stats.total;
+    return Padding(
+      padding: const EdgeInsetsDirectional.fromSTEB(Space.page, Space.xs, Space.xs, 0),
+      child: Row(
+        children: [
+          GlowRing(
+            value: mature,
+            hue: _hue,
+            size: 34,
+            stroke: 4,
+            semanticsLabel: l10n.flashcardsMatureRing(fmt.percent(mature)),
+          ),
+          const SizedBox(width: Space.sm),
+          Expanded(
+            child: Text(
+              queue > 0 ? l10n.flashcardsReadyCount(queue) : l10n.deckNothingDue,
+              style: context.text.bodyMedium?.copyWith(color: context.lux.ink2),
+            ),
+          ),
+          IconButton(
+            key: const Key('deckStatsDetails'),
+            tooltip: l10n.flashcardsStats,
+            onPressed: onDetails,
+            icon: const Icon(Icons.insights_rounded),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
 class _Metric extends StatelessWidget {
   const _Metric({required this.value, required this.label});
   final String value;

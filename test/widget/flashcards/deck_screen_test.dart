@@ -12,6 +12,8 @@ AppLocalizations _l10n(WidgetTester t) => AppLocalizations.of(t.element(find.byT
 
 Future<(TestEnv, String)> _setup(WidgetTester tester, {String tag = 'en'}) async {
   final env = TestEnv();
+  // The calm one-line progress is the default; these tests use the full statistics card.
+  await tester.runAsync(() => env.db.writeValue('flash.sections.prefs', '{"stats":true}'));
   final repo = FlashcardsRepository(env.db, env.clock);
   late String deck;
   await tester.runAsync(() async {
@@ -165,6 +167,8 @@ void main() {
 
   testWidgets('large font in Arabic renders without layout errors', (tester) async {
     final env = TestEnv();
+    // The calm one-line progress is the default; these tests use the full statistics card.
+    await tester.runAsync(() => env.db.writeValue('flash.sections.prefs', '{"stats":true}'));
     final repo = FlashcardsRepository(env.db, env.clock);
     late String deck;
     await tester.runAsync(() async {
@@ -191,6 +195,8 @@ void main() {
     tester,
   ) async {
     final env = TestEnv();
+    // The calm one-line progress is the default; these tests use the full statistics card.
+    await tester.runAsync(() => env.db.writeValue('flash.sections.prefs', '{"stats":true}'));
     final repo = FlashcardsRepository(env.db, env.clock);
     late String deck;
     await tester.runAsync(() async {
@@ -253,6 +259,8 @@ void main() {
 
   testWidgets('long-press selects cards; bulk favourite and move to another deck', (tester) async {
     final env = TestEnv();
+    // The calm one-line progress is the default; these tests use the full statistics card.
+    await tester.runAsync(() => env.db.writeValue('flash.sections.prefs', '{"stats":true}'));
     final repo = FlashcardsRepository(env.db, env.clock);
     late String deck;
     late String other;
@@ -291,6 +299,8 @@ void main() {
 
   testWidgets('adding a duplicate front asks before saving', (tester) async {
     final env = TestEnv();
+    // The calm one-line progress is the default; these tests use the full statistics card.
+    await tester.runAsync(() => env.db.writeValue('flash.sections.prefs', '{"stats":true}'));
     final repo = FlashcardsRepository(env.db, env.clock);
     late String deck;
     await tester.runAsync(() async {
