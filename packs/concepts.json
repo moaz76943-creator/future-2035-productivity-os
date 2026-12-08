@@ -11115,6 +11115,11 @@
   }
  },
  "life.relationships": {
+  "acquaintance": {
+   "emoji": "",
+   "en": "acquaintance",
+   "note": "person one knows slightly"
+  },
   "adult": {
    "ar": "بالغ",
    "emoji": "",
@@ -11163,6 +11168,11 @@
    "en": "boy",
    "note": ""
   },
+  "breadwinner": {
+   "emoji": "",
+   "en": "breadwinner",
+   "note": "person who earns money to support a family"
+  },
   "bride": {
    "ar": "عروس",
    "emoji": "",
@@ -11199,6 +11209,16 @@
    "en": "community",
    "note": ""
   },
+  "companion": {
+   "emoji": "",
+   "en": "companion",
+   "note": "person who spends time with another"
+  },
+  "confidant": {
+   "emoji": "",
+   "en": "confidant",
+   "note": "trusted friend to share secrets with"
+  },
   "cousin": {
    "ar": "ابن العم",
    "emoji": "",
@@ -11216,6 +11236,11 @@
    "emoji": "",
    "en": "daughter-in-law",
    "note": ""
+  },
+  "descendant": {
+   "emoji": "",
+   "en": "descendant",
+   "note": "person descended from a specific ancestor"
   },
   "elder": {
    "ar": "كبير السن",
@@ -11258,6 +11283,16 @@
    "emoji": "",
    "en": "fiance",
    "note": ""
+  },
+  "forefather": {
+   "emoji": "",
+   "en": "forefather",
+   "note": "a member of past generations of one's family"
+  },
+  "foster_parent": {
+   "emoji": "",
+   "en": "foster parent",
+   "note": "person who raises a child temporarily"
   },
   "friend": {
    "ar": "صديق",
@@ -11313,11 +11348,26 @@
    "en": "group",
    "note": ""
   },
+  "guardian": {
+   "emoji": "",
+   "en": "guardian",
+   "note": "person legally responsible for another"
+  },
   "guest": {
    "ar": "ضيف",
    "emoji": "",
    "en": "guest",
    "note": ""
+  },
+  "half_brother": {
+   "emoji": "",
+   "en": "half-brother",
+   "note": "brother related through one parent only"
+  },
+  "half_sister": {
+   "emoji": "",
+   "en": "half-sister",
+   "note": "sister related through one parent only"
   },
   "help": {
    "ar": "مساعدة",
@@ -11330,6 +11380,11 @@
    "emoji": "",
    "en": "host",
    "note": ""
+  },
+  "household": {
+   "emoji": "🏠",
+   "en": "household",
+   "note": "house and its occupants regarded as a unit"
   },
   "husband": {
    "ar": "زوج",
@@ -11354,6 +11409,11 @@
    "emoji": "",
    "en": "leader",
    "note": ""
+  },
+  "lineage": {
+   "emoji": "",
+   "en": "lineage",
+   "note": "direct descent from an ancestor"
   },
   "man": {
    "ar": "رجل",
@@ -11397,6 +11457,11 @@
    "en": "niece",
    "note": ""
   },
+  "offspring": {
+   "emoji": "",
+   "en": "offspring",
+   "note": "person's children or young"
+  },
   "orphan": {
    "ar": "يتيم",
    "emoji": "",
@@ -11414,6 +11479,11 @@
    "emoji": "",
    "en": "parents",
    "note": ""
+  },
+  "peer": {
+   "emoji": "",
+   "en": "peer",
+   "note": "person of equal standing or age"
   },
   "people": {
    "ar": "ناس",
@@ -11456,6 +11526,26 @@
    "emoji": "",
    "en": "son-in-law",
    "note": ""
+  },
+  "stepdaughter": {
+   "emoji": "",
+   "en": "stepdaughter",
+   "note": "daughter of one's spouse from a previous marriage"
+  },
+  "stepfather": {
+   "emoji": "",
+   "en": "stepfather",
+   "note": "husband of one's parent by remarriage"
+  },
+  "stepmother": {
+   "emoji": "",
+   "en": "stepmother",
+   "note": "wife of one's parent by remarriage"
+  },
+  "stepson": {
+   "emoji": "",
+   "en": "stepson",
+   "note": "son of one's spouse from a previous marriage"
   },
   "stranger": {
    "ar": "غريب",
@@ -11504,6 +11594,11 @@
    "emoji": "",
    "en": "visit",
    "note": ""
+  },
+  "ward": {
+   "emoji": "",
+   "en": "ward",
+   "note": "person under the care of a guardian"
   },
   "wedding": {
    "ar": "زفاف",
@@ -18094,11 +18189,36 @@
   }
  },
  "study.opposites": {
+  "abstract": {
+   "emoji": "",
+   "en": "abstract",
+   "note": "existing in thought or as an idea, opposite of concrete"
+  },
+  "adequate": {
+   "emoji": "",
+   "en": "adequate",
+   "note": "satisfactory or acceptable in quality or quantity, opposite "
+  },
   "always": {
    "ar": "دائما",
    "emoji": "",
    "en": "always",
    "note": ""
+  },
+  "ambiguous": {
+   "emoji": "",
+   "en": "ambiguous",
+   "note": "open to more than one interpretation, opposite of explicit"
+  },
+  "authentic": {
+   "emoji": "",
+   "en": "authentic",
+   "note": "genuine and original, opposite of counterfeit"
+  },
+  "autonomous": {
+   "emoji": "",
+   "en": "autonomous",
+   "note": "acting independently or having freedom, opposite of dependen"
   },
   "back": {
    "ar": "خلف",
@@ -18123,6 +18243,11 @@
    "en": "bitter",
    "note": ""
   },
+  "careless": {
+   "emoji": "",
+   "en": "careless",
+   "note": "not giving sufficient attention or thought, opposite of meti"
+  },
   "clean": {
    "emoji": "",
    "en": "clean",
@@ -18138,6 +18263,41 @@
    "en": "cold",
    "note": "low temperature"
   },
+  "competent": {
+   "emoji": "",
+   "en": "competent",
+   "note": "having necessary skill or knowledge, opposite of incompetent"
+  },
+  "concise": {
+   "emoji": "",
+   "en": "concise",
+   "note": "giving information clearly and in few words, opposite of ver"
+  },
+  "concrete": {
+   "emoji": "",
+   "en": "concrete",
+   "note": "specific, definite, or physical, opposite of abstract"
+  },
+  "constructive": {
+   "emoji": "",
+   "en": "constructive",
+   "note": "serving a useful purpose or tending to build up, opposite of"
+  },
+  "conventional": {
+   "emoji": "",
+   "en": "conventional",
+   "note": "following accepted standards and traditions, opposite of inn"
+  },
+  "counterfeit": {
+   "emoji": "",
+   "en": "counterfeit",
+   "note": "made in exact imitation to deceive, opposite of authentic"
+  },
+  "counterproductive": {
+   "emoji": "",
+   "en": "counterproductive",
+   "note": "having the opposite of the desired effect, opposite of produ"
+  },
   "dark": {
    "emoji": "",
    "en": "dark",
@@ -18147,6 +18307,26 @@
    "emoji": "",
    "en": "day",
    "note": "time of light"
+  },
+  "deficient": {
+   "emoji": "",
+   "en": "deficient",
+   "note": "not having enough of a specified quality or ingredient, oppo"
+  },
+  "dependent": {
+   "emoji": "",
+   "en": "dependent",
+   "note": "requiring support or direction from others, opposite of auto"
+  },
+  "destructive": {
+   "emoji": "",
+   "en": "destructive",
+   "note": "causing harm or damage, opposite of constructive"
+  },
+  "diligent": {
+   "emoji": "",
+   "en": "diligent",
+   "note": "showing care and effort in work, opposite of negligent"
   },
   "dirty": {
    "emoji": "",
@@ -18164,6 +18344,11 @@
    "en": "easy",
    "note": "not difficult"
   },
+  "efficient": {
+   "emoji": "",
+   "en": "efficient",
+   "note": "achieving maximum productivity with minimal wasted effort, o"
+  },
   "empty": {
    "emoji": "",
    "en": "empty",
@@ -18174,6 +18359,11 @@
    "emoji": "",
    "en": "end",
    "note": ""
+  },
+  "explicit": {
+   "emoji": "",
+   "en": "explicit",
+   "note": "stated clearly and in detail, opposite of ambiguous"
   },
   "false": {
    "ar": "زائف",
@@ -18223,6 +18413,21 @@
    "en": "hot",
    "note": "high temperature"
   },
+  "incompetent": {
+   "emoji": "",
+   "en": "incompetent",
+   "note": "lacking necessary skill or ability, opposite of competent"
+  },
+  "inefficient": {
+   "emoji": "",
+   "en": "inefficient",
+   "note": "wasting time, energy, or materials, opposite of efficient"
+  },
+  "innovative": {
+   "emoji": "",
+   "en": "innovative",
+   "note": "introducing new ideas or original methods, opposite of conve"
+  },
   "inside": {
    "ar": "داخل",
    "emoji": "",
@@ -18263,6 +18468,21 @@
    "en": "low",
    "note": ""
   },
+  "lucrative": {
+   "emoji": "",
+   "en": "lucrative",
+   "note": "producing a great deal of profit, opposite of unprofitable"
+  },
+  "mandatory": {
+   "emoji": "",
+   "en": "mandatory",
+   "note": "required by law or rules, opposite of optional"
+  },
+  "meticulous": {
+   "emoji": "",
+   "en": "meticulous",
+   "note": "showing great attention to detail, opposite of careless"
+  },
   "more": {
    "ar": "أكثر",
    "emoji": "",
@@ -18280,6 +18500,11 @@
    "en": "near",
    "note": "close in distance"
   },
+  "negligent": {
+   "emoji": "",
+   "en": "negligent",
+   "note": "failing to take proper care in work, opposite of diligent"
+  },
   "never": {
    "ar": "أبدا",
    "emoji": "",
@@ -18296,6 +18521,11 @@
    "en": "night",
    "note": "time of darkness"
   },
+  "objective": {
+   "emoji": "",
+   "en": "objective",
+   "note": "based on neutral facts and evidence, opposite of subjective"
+  },
   "old": {
    "emoji": "",
    "en": "old",
@@ -18306,26 +18536,61 @@
    "en": "open",
    "note": "not closed"
   },
+  "optional": {
+   "emoji": "",
+   "en": "optional",
+   "note": "available to be chosen but not obligatory, opposite of manda"
+  },
   "outside": {
    "ar": "خارج",
    "emoji": "",
    "en": "outside",
    "note": ""
   },
+  "permanent": {
+   "emoji": "",
+   "en": "permanent",
+   "note": "intended to last indefinitely, opposite of temporary"
+  },
   "poor": {
    "emoji": "",
    "en": "poor",
    "note": "lacking money"
+  },
+  "practical": {
+   "emoji": "",
+   "en": "practical",
+   "note": "concerned with actual use and practice, opposite of theoreti"
+  },
+  "proactive": {
+   "emoji": "",
+   "en": "proactive",
+   "note": "creating or controlling a situation rather than responding, "
+  },
+  "productive": {
+   "emoji": "",
+   "en": "productive",
+   "note": "producing significant results or work, opposite of counterpr"
   },
   "quiet": {
    "emoji": "",
    "en": "quiet",
    "note": "low volume sound"
   },
+  "reactive": {
+   "emoji": "",
+   "en": "reactive",
+   "note": "acting in response to a situation rather than creating it, o"
+  },
   "rich": {
    "emoji": "",
    "en": "rich",
    "note": "having a lot of money"
+  },
+  "rigorous": {
+   "emoji": "",
+   "en": "rigorous",
+   "note": "extremely thorough and accurate, opposite of superficial"
   },
   "sad": {
    "emoji": "",
@@ -18353,6 +18618,16 @@
    "en": "strong",
    "note": "having great power"
   },
+  "subjective": {
+   "emoji": "",
+   "en": "subjective",
+   "note": "based on personal opinions or feelings, opposite of objectiv"
+  },
+  "superficial": {
+   "emoji": "",
+   "en": "superficial",
+   "note": "appearing to be true only until examined more closely, oppos"
+  },
   "sweet": {
    "ar": "حلو",
    "emoji": "",
@@ -18364,6 +18639,16 @@
    "emoji": "",
    "en": "tall",
    "note": ""
+  },
+  "temporary": {
+   "emoji": "⏳",
+   "en": "temporary",
+   "note": "lasting for a limited time only, opposite of permanent"
+  },
+  "theoretical": {
+   "emoji": "",
+   "en": "theoretical",
+   "note": "concerned with ideas rather than practical applications, opp"
   },
   "thick": {
    "ar": "سميك",
@@ -18383,11 +18668,21 @@
    "en": "true",
    "note": ""
   },
+  "unprofitable": {
+   "emoji": "",
+   "en": "unprofitable",
+   "note": "not yielding financial gain, opposite of lucrative"
+  },
   "up": {
    "ar": "أعلى",
    "emoji": "",
    "en": "up",
    "note": ""
+  },
+  "verbose": {
+   "emoji": "",
+   "en": "verbose",
+   "note": "using or expressed in more words than needed, opposite of co"
   },
   "wide": {
    "ar": "واسع",
@@ -19685,10 +19980,25 @@
   }
  },
  "study.questions_pron": {
+  "all": {
+   "emoji": "",
+   "en": "all",
+   "note": "the whole quantity"
+  },
   "another": {
    "emoji": "",
    "en": "another",
    "note": "one more or a different one"
+  },
+  "any": {
+   "emoji": "",
+   "en": "any",
+   "note": "any amount or number"
+  },
+  "anybody": {
+   "emoji": "",
+   "en": "anybody",
+   "note": "any person"
   },
   "anyone": {
    "emoji": "",
@@ -19700,6 +20010,11 @@
    "en": "anything",
    "note": "any thing or matter at all"
   },
+  "anywhere": {
+   "emoji": "",
+   "en": "anywhere",
+   "note": "in any place"
+  },
   "both": {
    "emoji": "",
    "en": "both",
@@ -19710,6 +20025,16 @@
    "en": "each",
    "note": "every individual one in a group"
   },
+  "either": {
+   "emoji": "",
+   "en": "either",
+   "note": "one of two"
+  },
+  "everybody": {
+   "emoji": "",
+   "en": "everybody",
+   "note": "all people"
+  },
   "everyone": {
    "emoji": "",
    "en": "everyone",
@@ -19719,6 +20044,11 @@
    "emoji": "",
    "en": "everything",
    "note": "all things or matters"
+  },
+  "everywhere": {
+   "emoji": "",
+   "en": "everywhere",
+   "note": "in all places"
   },
   "he": {
    "emoji": "",
@@ -19825,10 +20155,45 @@
    "en": "naught",
    "note": "nothing or zero in formal context"
   },
+  "neither": {
+   "emoji": "",
+   "en": "neither",
+   "note": "not one of two"
+  },
+  "nobody": {
+   "emoji": "",
+   "en": "nobody",
+   "note": "no person"
+  },
+  "none": {
+   "emoji": "",
+   "en": "none",
+   "note": "not any"
+  },
+  "nothing": {
+   "emoji": "",
+   "en": "nothing",
+   "note": "not anything"
+  },
+  "nowhere": {
+   "emoji": "",
+   "en": "nowhere",
+   "note": "in no place"
+  },
   "oneself": {
    "emoji": "",
    "en": "oneself",
    "note": "reflexive form of the general pronoun one"
+  },
+  "other": {
+   "emoji": "",
+   "en": "other",
+   "note": "different one"
+  },
+  "others": {
+   "emoji": "",
+   "en": "others",
+   "note": "other people or things"
   },
   "our": {
    "emoji": "",
@@ -19850,6 +20215,16 @@
    "en": "she",
    "note": "third person feminine subject"
   },
+  "some": {
+   "emoji": "",
+   "en": "some",
+   "note": "an unspecified amount"
+  },
+  "somebody": {
+   "emoji": "",
+   "en": "somebody",
+   "note": "some person"
+  },
   "someone": {
    "emoji": "",
    "en": "someone",
@@ -19859,6 +20234,11 @@
    "emoji": "",
    "en": "something",
    "note": "an unspecified thing or matter"
+  },
+  "somewhere": {
+   "emoji": "",
+   "en": "somewhere",
+   "note": "in some place"
   },
   "that": {
    "emoji": "",
