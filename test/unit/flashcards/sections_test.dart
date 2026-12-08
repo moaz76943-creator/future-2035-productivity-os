@@ -1,5 +1,7 @@
 import 'dart:io';
+import 'dart:ui' show Locale;
 
+import 'package:future_os/features/flashcards/application/section_names.dart';
 import 'package:future_os/features/flashcards/data/word_packs.dart';
 import 'package:future_os/features/flashcards/sections/pack_regroup.dart';
 import 'package:future_os/features/flashcards/sections/section_assign.dart';
@@ -50,6 +52,15 @@ void main() {
     expect(t['home'], 'Haus');
     expect(t['home.kitchen_dishes'], 'Küche');
     expect(t.containsKey('body'), isFalse);
+  });
+
+  test('title file code of a locale: language, Traditional Chinese on its own', () {
+    expect(sectionNamesCode(const Locale('en', 'GB')), 'en');
+    expect(sectionNamesCode(const Locale('pt', 'BR')), 'pt');
+    expect(sectionNamesCode(const Locale('zh')), 'zh');
+    expect(sectionNamesCode(const Locale('zh', 'CN')), 'zh');
+    expect(sectionNamesCode(const Locale('zh', 'TW')), 'zh_Hant');
+    expect(sectionNamesCode(const Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hant')), 'zh_Hant');
   });
 
   test('card tags: hand-made section wins and other tags stay', () {

@@ -13,7 +13,7 @@ extension _DeckSections on _DeckScreenState {
     final edits = ref.watch(sectionEditsProvider).value ?? const SectionEdits();
     final words = ref.watch(sectionWordMapProvider(deck.frontLang)).value ?? const <String, String>{};
     final names = ref
-        .watch(sectionNamesProvider(packCode(Localizations.localeOf(context).toLanguageTag())))
+        .watch(sectionNamesProvider(sectionNamesCode(Localizations.localeOf(context))))
         .value ??
         const <String, String>{};
     final now = ref.read(clockProvider).nowUtc();
