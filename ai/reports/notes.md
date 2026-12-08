@@ -1,0 +1,1 @@
+- 12-08 08:11 task lib/core/design_system/components/states.dart: patch did not apply: error: patch failed: lib/core/design_sy; The orbit illustration uses a hardcoded stroke width of 1 and full-opacity accent dots, making it visually prominent rather than soft and calm.
