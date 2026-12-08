@@ -56,7 +56,7 @@ extension FlashcardsBulk on FlashcardsRepository {
         FlashcardsCompanion(deckId: Value(toDeckId), updatedAt: Value(_clock.nowUtc())),
       );
 
-  /// Puts the cards in a section by hand (tag 'sec_<id>', id = a fixed section, one the user
+  /// Puts the cards in a section by hand (tag `sec_<id>`, id = a fixed section, one the user
   /// made, or 'other' for "my words"); the card's other tags stay as they are.
   Future<void> setSection(Iterable<String> ids, String sectionId) async {
     await _db.transaction(() async {

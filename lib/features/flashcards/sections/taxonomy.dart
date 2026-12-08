@@ -73,10 +73,12 @@ class Taxonomy {
     ];
     return Taxonomy._(
       groups,
-      {for (final e in (a['defaults'] as Map<String, dynamic>).entries) '${e.key}': '${e.value}'},
+      {for (final e in (a['defaults'] as Map<String, dynamic>).entries) e.key: '${e.value}'},
       {
         for (final e in (a['split'] as Map<String, dynamic>).entries)
-          '${e.key}': {for (final c in (e.value as Map<String, dynamic>).entries) '${c.key}': '${c.value}'},
+          e.key: {
+            for (final c in (e.value as Map<String, dynamic>).entries) c.key: '${c.value}',
+          },
       },
     );
   }

@@ -17,9 +17,9 @@ void main() {
     await tester.runAsync(() async {
       deck = await repo.createDeck('Words', color: 0xFF6C4CFF);
       await repo.importParsed(deck, [
-        ImportedCard('bowl', 'Schüssel', tags: 'sec_kitchen_dishes'),
-        ImportedCard('soap', 'Seife', tags: 'sec_bathroom'),
-        ImportedCard('mine', 'meins'),
+        const ImportedCard('bowl', 'Schüssel', tags: 'sec_kitchen_dishes'),
+        const ImportedCard('soap', 'Seife', tags: 'sec_bathroom'),
+        const ImportedCard('mine', 'meins'),
       ]);
     });
     await pumpScreen(tester, DeckScreen(deckId: deck), env: env);
