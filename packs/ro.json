@@ -190,6 +190,7 @@
   "home.colors.ro_1639_b1": "درجة وردي خوخي",
   "home.colors.ro_1640_b1": "درجة أبيض عاجي",
   "home.colors.ro_1641_b1": "قماش شبه شفاف",
+  "home.colors.ro_1642_b1": "لوحة ألوان زاهية",
   "home.colors.ro_1643_b1": "تشطيب سطح مات",
   "home.colors.ro_1644_b1": "نظام ألوان",
   "home.colors.ro_1645_b1": "طيف لوني واسع",
@@ -408,6 +409,8 @@
   "life.body_health.ro_1836_a2": "نوم عميق مريح",
   "life.body_health.ro_1837_a2": "صحة بدنية جيدة",
   "life.body_health.ro_6088_a1": "يد قوية صحية",
+  "life.body_health.ro_6159_a2": "علبة دواء",
+  "life.body_health.ro_6161_a2": "نوم عميق",
   "life.body_health.ro_6162_a2": "صحة بدنية جيدة",
   "life.clothing.ro_0216_a1": "قميص",
   "life.clothing.ro_0217_a1": "بنطال",
@@ -518,6 +521,7 @@
   "life.family_traits.ro_0910_a1": "صديق قريب",
   "life.family_traits.ro_0973_a2": "عم في العائلة",
   "life.family_traits.ro_0974_a2": "عمة في العائلة",
+  "life.family_traits.ro_0975_a2": "ابن العم",
   "life.family_traits.ro_0976_a2": "جار قريب",
   "life.family_traits.ro_0977_a2": "سعيد جدا",
   "life.family_traits.ro_0978_a2": "رجل طيب",
@@ -596,6 +600,7 @@
   "life.food_drink.ro_1002_b1": "شوكولاتة داكنة",
   "life.food_drink.ro_1004_b1": "لذيذ جدا",
   "life.food_drink.ro_1724_a1": "ماء شرب بارد",
+  "life.food_drink.ro_1725_a1": "خبز شيلم دافئ",
   "life.food_drink.ro_1800_a2": "حليب بارد طازج",
   "life.food_drink.ro_1801_a2": "جبن محلي طازج",
   "life.produce.ro_0183_a1": "تفاحة",
@@ -633,6 +638,97 @@
   "life.produce.ro_0837_a1": "برتقالة طازجة",
   "life.produce.ro_0838_a1": "عنقود عنب",
   "life.produce.ro_0839_a1": "فراولة حلوة",
+  "life.produce.ro_0840_a1": "بطيخ",
+  "life.produce.ro_0841_a1": "طماطم كرزية",
+  "life.produce.ro_0842_a1": "خيار طازج",
+  "life.produce.ro_0843_a1": "بطاطس مسلوقة",
+  "life.produce.ro_0844_a1": "بصل أبيض",
+  "life.produce.ro_0845_a1": "جزر حلو",
+  "life.produce.ro_0913_a2": "كمثرى عصيرية",
+  "life.produce.ro_0914_a2": "خوخ",
+  "life.produce.ro_0915_a2": "كرز داكن",
+  "life.produce.ro_0916_a2": "رمان أحمر",
+  "life.produce.ro_0917_a2": "ليمون حامض",
+  "life.produce.ro_0918_a2": "فص ثوم",
+  "life.produce.ro_0919_a2": "فلفل حلو",
+  "life.produce.ro_0920_a2": "باذنجان",
+  "life.produce.ro_0921_a2": "كوسة",
+  "life.produce.ro_0922_a2": "خس طازج",
+  "life.produce.ro_0985_b1": "تين مجفف",
+  "life.produce.ro_0986_b1": "مشمش مجفف",
+  "life.produce.ro_0987_b1": "برقوق",
+  "life.produce.ro_0988_b1": "أوراق السبانخ",
+  "life.produce.ro_0989_b1": "ملفوف أبيض",
+  "life.produce.ro_0990_b1": "قرنابيط",
+  "life.produce.ro_0991_b1": "بروكلي",
+  "life.produce.ro_0992_b1": "فجل أحمر",
+  "life.produce.ro_1712_a1": "ليمون أصفر",
+  "life.produce.ro_1788_a2": "ملفوف طازج",
+  "life.produce.ro_1789_a2": "سبانخ طازجة",
+  "life.produce.ro_6037_a1": "ليمون حامض",
+  "life.produce.ro_6109_a2": "فلفل أخضر",
+  "life.spices_grains.ro_0205_a1": "ملح",
+  "life.spices_grains.ro_0206_a1": "سكر",
+  "life.spices_grains.ro_0207_a1": "أرز",
+  "life.spices_grains.ro_0208_a1": "طحين",
+  "life.spices_grains.ro_0209_a1": "فلفل أسود",
+  "life.spices_grains.ro_0210_a1": "عدس",
+  "life.spices_grains.ro_0211_a1": "حمص",
+  "life.spices_grains.ro_0212_a1": "فاصولياء",
+  "life.spices_grains.ro_0213_a1": "قمح",
+  "life.spices_grains.ro_0214_a1": "ذرة",
+  "life.spices_grains.ro_0215_a1": "نعناع",
+  "life.spices_grains.ro_0269_a2": "كمون",
+  "life.spices_grains.ro_0270_a2": "قرفة",
+  "life.spices_grains.ro_0271_a2": "زعتر",
+  "life.spices_grains.ro_0272_a2": "سمسم",
+  "life.spices_grains.ro_0273_a2": "برغل",
+  "life.spices_grains.ro_0274_a2": "شوفان",
+  "life.spices_grains.ro_0275_a2": "زنجبيل",
+  "life.spices_grains.ro_0276_a2": "كركم",
+  "life.spices_grains.ro_0277_a2": "شبت",
+  "life.spices_grains.ro_0278_a2": "بهارات",
+  "life.spices_grains.ro_0327_b1": "قرنفل",
+  "life.spices_grains.ro_0328_b1": "هيل",
+  "life.spices_grains.ro_0329_b1": "كزبرة",
+  "life.spices_grains.ro_0330_b1": "يانسون",
+  "life.spices_grains.ro_0331_b1": "ورق غار",
+  "life.spices_grains.ro_0332_b1": "شعير",
+  "life.spices_grains.ro_0333_b1": "بزلاء",
+  "life.spices_grains.ro_0334_b1": "سميد",
+  "life.spices_grains.ro_0335_b1": "حبوب كاملة",
+  "life.spices_grains.ro_0861_a1": "ملح الطعام",
+  "life.spices_grains.ro_0862_a1": "سكر أبيض",
+  "life.spices_grains.ro_0863_a1": "أرز أبيض",
+  "life.spices_grains.ro_0864_a1": "دقيق القمح",
+  "life.spices_grains.ro_0865_a1": "فلفل أسود مطحون",
+  "life.spices_grains.ro_0866_a1": "عدس أحمر",
+  "life.spices_grains.ro_0867_a1": "حمص مسلوق",
+  "life.spices_grains.ro_0868_a1": "فاصولياء بيضاء",
+  "life.spices_grains.ro_0869_a1": "سنبلة قمح",
+  "life.spices_grains.ro_0870_a1": "حبوب الذرة",
+  "life.spices_grains.ro_0871_a1": "أوراق النعناع",
+  "life.spices_grains.ro_0937_a2": "كمون مطحون",
+  "life.spices_grains.ro_0938_a2": "قرفة مطحونة",
+  "life.spices_grains.ro_0939_a2": "زعتر بري",
+  "life.spices_grains.ro_0940_a2": "بذور السمسم",
+  "life.spices_grains.ro_0941_a2": "برغل ناعم",
+  "life.spices_grains.ro_0942_a2": "رقائق الشوفان",
+  "life.spices_grains.ro_0943_a2": "جذر الزنجبيل",
+  "life.spices_grains.ro_0944_a2": "مسحوق الكركم",
+  "life.spices_grains.ro_0945_a2": "شبت أخضر",
+  "life.spices_grains.ro_0946_a2": "بهارات متنوعة",
+  "life.spices_grains.ro_1007_b1": "قرنفل كامل",
+  "life.spices_grains.ro_1008_b1": "بذور الهيل",
+  "life.spices_grains.ro_1009_b1": "بذور الكزبرة",
+  "life.spices_grains.ro_1010_b1": "بذور اليانسون",
+  "life.spices_grains.ro_1011_b1": "ورق غار مجفف",
+  "life.spices_grains.ro_1012_b1": "حبوب الشعير",
+  "life.spices_grains.ro_1013_b1": "بزلاء خضراء",
+  "life.spices_grains.ro_1014_b1": "سميد القمح",
+  "life.spices_grains.ro_1737_a1": "ملح بحري خشن",
+  "life.spices_grains.ro_1812_a2": "بابريكا حلوة",
+  "life.spices_grains.ro_1813_a2": "حبوب الفلفل الأسود",
   "study_and_work.career_and_travel.ro_businesstrip_01": "رحلة عمل",
   "study_and_work.career_and_travel.ro_contract_01": "عقد عمل",
   "study_and_work.career_and_travel.ro_interview_01": "مقابلة عمل",
@@ -1366,6 +1462,11 @@
    "ar": "قماش شبه شفاف",
    "en": "semi transparent fabric",
    "hi": "अर्धपारदर्शी कपड़ा"
+  },
+  "home.colors.ro_1642_b1": {
+   "ar": "لوحة ألوان زاهية",
+   "en": "vivid fresh palette",
+   "hi": "जीवंत नया रंग-रुप"
   },
   "home.colors.ro_1643_b1": {
    "ar": "تشطيب سطح مات",
@@ -2307,6 +2408,16 @@
    "en": "strong healthy hand",
    "hi": "मजबूत स्वस्थ हाथ"
   },
+  "life.body_health.ro_6159_a2": {
+   "ar": "علبة دواء",
+   "en": "pill box",
+   "hi": "दवा का डिब्बा"
+  },
+  "life.body_health.ro_6161_a2": {
+   "ar": "نوم عميق",
+   "en": "deep sleep",
+   "hi": "गहरी नींद"
+  },
   "life.body_health.ro_6162_a2": {
    "ar": "صحة بدنية جيدة",
    "en": "good physical health",
@@ -2855,6 +2966,11 @@
    "en": "aunt in family",
    "hi": "परिवार में चाची"
   },
+  "life.family_traits.ro_0975_a2": {
+   "ar": "ابن العم",
+   "en": "cousin",
+   "hi": "चचेरा भाई"
+  },
   "life.family_traits.ro_0976_a2": {
    "ar": "جار قريب",
    "en": "close neighbor",
@@ -3245,6 +3361,11 @@
    "en": "cold drinking water",
    "hi": "ठंडा पेय जल"
   },
+  "life.food_drink.ro_1725_a1": {
+   "ar": "خبز شيلم دافئ",
+   "en": "warm rye bread",
+   "hi": "राई की रोटी"
+  },
   "life.food_drink.ro_1800_a2": {
    "ar": "حليب بارد طازج",
    "en": "fresh cold milk",
@@ -3429,9 +3550,484 @@
    "ar": "فراولة حلوة",
    "en": "sweet strawberry",
    "hi": "मीठी स्ट्रॉबेरी"
+  },
+  "life.produce.ro_0840_a1": {
+   "ar": "بطيخ",
+   "en": "watermelon",
+   "hi": "तरबूज"
+  },
+  "life.produce.ro_0841_a1": {
+   "ar": "طماطم كرزية",
+   "en": "cherry tomato",
+   "hi": "चेरी टमाटर"
+  },
+  "life.produce.ro_0842_a1": {
+   "ar": "خيار طازج",
+   "en": "crisp cucumber",
+   "hi": "खीरा"
+  },
+  "life.produce.ro_0843_a1": {
+   "ar": "بطاطس مسلوقة",
+   "en": "boiled potato",
+   "hi": "उबला आलू"
+  },
+  "life.produce.ro_0844_a1": {
+   "ar": "بصل أبيض",
+   "en": "white onion",
+   "hi": "सफेद प्याज"
+  },
+  "life.produce.ro_0845_a1": {
+   "ar": "جزر حلو",
+   "en": "sweet carrot",
+   "hi": "मीठी गाजर"
+  },
+  "life.produce.ro_0913_a2": {
+   "ar": "كمثرى عصيرية",
+   "en": "juicy pear",
+   "hi": "रसीला नाशपाती"
+  },
+  "life.produce.ro_0914_a2": {
+   "ar": "خوخ",
+   "en": "peach",
+   "hi": "आडू"
+  },
+  "life.produce.ro_0915_a2": {
+   "ar": "كرز داكن",
+   "en": "dark cherry",
+   "hi": "चेरी"
+  },
+  "life.produce.ro_0916_a2": {
+   "ar": "رمان أحمر",
+   "en": "red pomegranate",
+   "hi": "लाल अनार"
+  },
+  "life.produce.ro_0917_a2": {
+   "ar": "ليمون حامض",
+   "en": "sour lemon",
+   "hi": "खट्टा नींबू"
+  },
+  "life.produce.ro_0918_a2": {
+   "ar": "فص ثوم",
+   "en": "garlic clove",
+   "hi": "लहसुन की कली"
+  },
+  "life.produce.ro_0919_a2": {
+   "ar": "فلفل حلو",
+   "en": "bell pepper",
+   "hi": "शिमला मिर्च"
+  },
+  "life.produce.ro_0920_a2": {
+   "ar": "باذنجان",
+   "en": "eggplant",
+   "hi": "बैंगन"
+  },
+  "life.produce.ro_0921_a2": {
+   "ar": "كوسة",
+   "en": "zucchini",
+   "hi": "तोरई"
+  },
+  "life.produce.ro_0922_a2": {
+   "ar": "خس طازج",
+   "en": "fresh lettuce",
+   "hi": "ताजा सलाद"
+  },
+  "life.produce.ro_0985_b1": {
+   "ar": "تين مجفف",
+   "en": "dried fig",
+   "hi": "सूखा अंजीर"
+  },
+  "life.produce.ro_0986_b1": {
+   "ar": "مشمش مجفف",
+   "en": "dried apricot",
+   "hi": "सूखी खुबानी"
+  },
+  "life.produce.ro_0987_b1": {
+   "ar": "برقوق",
+   "en": "plum",
+   "hi": "आलूबुखारा"
+  },
+  "life.produce.ro_0988_b1": {
+   "ar": "أوراق السبانخ",
+   "en": "spinach leaves",
+   "hi": "पालक के पत्ते"
+  },
+  "life.produce.ro_0989_b1": {
+   "ar": "ملفوف أبيض",
+   "en": "white cabbage",
+   "hi": "पत्ता गोभी"
+  },
+  "life.produce.ro_0990_b1": {
+   "ar": "قرنابيط",
+   "en": "cauliflower",
+   "hi": "फूलगोभी"
+  },
+  "life.produce.ro_0991_b1": {
+   "ar": "بروكلي",
+   "en": "broccoli florets",
+   "hi": "ब्रोकली"
+  },
+  "life.produce.ro_0992_b1": {
+   "ar": "فجل أحمر",
+   "en": "red radish",
+   "hi": "लाल मूली"
+  },
+  "life.produce.ro_1712_a1": {
+   "ar": "ليمون أصفر",
+   "en": "yellow lemon",
+   "hi": "पीला नींबू"
+  },
+  "life.produce.ro_1788_a2": {
+   "ar": "ملفوف طازج",
+   "en": "fresh cabbage",
+   "hi": "ताजा पत्ता गोभी"
+  },
+  "life.produce.ro_1789_a2": {
+   "ar": "سبانخ طازجة",
+   "en": "fresh spinach",
+   "hi": "ताजा पालक"
+  },
+  "life.produce.ro_6037_a1": {
+   "ar": "ليمون حامض",
+   "en": "sour lemon",
+   "hi": "खट्टा नींबू"
+  },
+  "life.produce.ro_6109_a2": {
+   "ar": "فلفل أخضر",
+   "en": "green pepper",
+   "hi": "हरी शिमला मिर्च"
+  },
+  "life.spices_grains.ro_0205_a1": {
+   "ar": "ملح",
+   "en": "salt",
+   "hi": "नमक"
+  },
+  "life.spices_grains.ro_0206_a1": {
+   "ar": "سكر",
+   "en": "sugar",
+   "hi": "चीनी"
+  },
+  "life.spices_grains.ro_0207_a1": {
+   "ar": "أرز",
+   "en": "rice",
+   "hi": "चावल"
+  },
+  "life.spices_grains.ro_0208_a1": {
+   "ar": "طحين",
+   "en": "flour",
+   "hi": "आटा"
+  },
+  "life.spices_grains.ro_0209_a1": {
+   "ar": "فلفل أسود",
+   "en": "black pepper",
+   "hi": "काली मिर्च"
+  },
+  "life.spices_grains.ro_0210_a1": {
+   "ar": "عدس",
+   "en": "lentils",
+   "hi": "मसूर"
+  },
+  "life.spices_grains.ro_0211_a1": {
+   "ar": "حمص",
+   "en": "chickpeas",
+   "hi": "चना"
+  },
+  "life.spices_grains.ro_0212_a1": {
+   "ar": "فاصولياء",
+   "en": "beans",
+   "hi": "बीन्स"
+  },
+  "life.spices_grains.ro_0213_a1": {
+   "ar": "قمح",
+   "en": "wheat",
+   "hi": "गेहूं"
+  },
+  "life.spices_grains.ro_0214_a1": {
+   "ar": "ذرة",
+   "en": "corn",
+   "hi": "मक्का"
+  },
+  "life.spices_grains.ro_0215_a1": {
+   "ar": "نعناع",
+   "en": "mint",
+   "hi": "पुदीना"
+  },
+  "life.spices_grains.ro_0269_a2": {
+   "ar": "كمون",
+   "en": "cumin",
+   "hi": "जीरा"
+  },
+  "life.spices_grains.ro_0270_a2": {
+   "ar": "قرفة",
+   "en": "cinnamon",
+   "hi": "दालचीनी"
+  },
+  "life.spices_grains.ro_0271_a2": {
+   "ar": "زعتر",
+   "en": "thyme",
+   "hi": "अजवाइन का फूल"
+  },
+  "life.spices_grains.ro_0272_a2": {
+   "ar": "سمسم",
+   "en": "sesame",
+   "hi": "तिल"
+  },
+  "life.spices_grains.ro_0273_a2": {
+   "ar": "برغل",
+   "en": "bulgur",
+   "hi": "दलिया"
+  },
+  "life.spices_grains.ro_0274_a2": {
+   "ar": "شوفان",
+   "en": "oats",
+   "hi": "जई"
+  },
+  "life.spices_grains.ro_0275_a2": {
+   "ar": "زنجبيل",
+   "en": "ginger",
+   "hi": "अदरक"
+  },
+  "life.spices_grains.ro_0276_a2": {
+   "ar": "كركم",
+   "en": "turmeric",
+   "hi": "हल्दी"
+  },
+  "life.spices_grains.ro_0277_a2": {
+   "ar": "شبت",
+   "en": "dill",
+   "hi": "सोया"
+  },
+  "life.spices_grains.ro_0278_a2": {
+   "ar": "بهارات",
+   "en": "spices",
+   "hi": "मसाले"
+  },
+  "life.spices_grains.ro_0327_b1": {
+   "ar": "قرنفل",
+   "en": "cloves",
+   "hi": "लौंग"
+  },
+  "life.spices_grains.ro_0328_b1": {
+   "ar": "هيل",
+   "en": "cardamom",
+   "hi": "इलायची"
+  },
+  "life.spices_grains.ro_0329_b1": {
+   "ar": "كزبرة",
+   "en": "coriander",
+   "hi": "धनिया"
+  },
+  "life.spices_grains.ro_0330_b1": {
+   "ar": "يانسون",
+   "en": "anise",
+   "hi": "सौंफ"
+  },
+  "life.spices_grains.ro_0331_b1": {
+   "ar": "ورق غار",
+   "en": "bay leaf",
+   "hi": "तेजपत्ता"
+  },
+  "life.spices_grains.ro_0332_b1": {
+   "ar": "شعير",
+   "en": "barley",
+   "hi": "जौ"
+  },
+  "life.spices_grains.ro_0333_b1": {
+   "ar": "بزلاء",
+   "en": "peas",
+   "hi": "मटर"
+  },
+  "life.spices_grains.ro_0334_b1": {
+   "ar": "سميد",
+   "en": "semolina",
+   "hi": "सूजी"
+  },
+  "life.spices_grains.ro_0335_b1": {
+   "ar": "حبوب كاملة",
+   "en": "whole grains",
+   "hi": "साबुत अनाज"
+  },
+  "life.spices_grains.ro_0861_a1": {
+   "ar": "ملح الطعام",
+   "en": "table salt",
+   "hi": "खाने का नमक"
+  },
+  "life.spices_grains.ro_0862_a1": {
+   "ar": "سكر أبيض",
+   "en": "white sugar",
+   "hi": "सफेद चीनी"
+  },
+  "life.spices_grains.ro_0863_a1": {
+   "ar": "أرز أبيض",
+   "en": "white rice",
+   "hi": "सफेद चावल"
+  },
+  "life.spices_grains.ro_0864_a1": {
+   "ar": "دقيق القمح",
+   "en": "wheat flour",
+   "hi": "गेहूं का आटा"
+  },
+  "life.spices_grains.ro_0865_a1": {
+   "ar": "فلفل أسود مطحون",
+   "en": "ground black pepper",
+   "hi": "पसी काली मिर्च"
+  },
+  "life.spices_grains.ro_0866_a1": {
+   "ar": "عدس أحمر",
+   "en": "red lentils",
+   "hi": "लाल मसूर"
+  },
+  "life.spices_grains.ro_0867_a1": {
+   "ar": "حمص مسلوق",
+   "en": "boiled chickpeas",
+   "hi": "उबले चने"
+  },
+  "life.spices_grains.ro_0868_a1": {
+   "ar": "فاصولياء بيضاء",
+   "en": "white beans",
+   "hi": "सफेद राजमा"
+  },
+  "life.spices_grains.ro_0869_a1": {
+   "ar": "سنبلة قمح",
+   "en": "wheat ear",
+   "hi": "गेहूं की बाली"
+  },
+  "life.spices_grains.ro_0870_a1": {
+   "ar": "حبوب الذرة",
+   "en": "corn kernels",
+   "hi": "मक्के के दाने"
+  },
+  "life.spices_grains.ro_0871_a1": {
+   "ar": "أوراق النعناع",
+   "en": "mint leaves",
+   "hi": "पुदीने की पत्तियां"
+  },
+  "life.spices_grains.ro_0937_a2": {
+   "ar": "كمون مطحون",
+   "en": "ground cumin",
+   "hi": "पिसा जीरा"
+  },
+  "life.spices_grains.ro_0938_a2": {
+   "ar": "قرفة مطحونة",
+   "en": "ground cinnamon",
+   "hi": "पिस दालचीनी"
+  },
+  "life.spices_grains.ro_0939_a2": {
+   "ar": "زعتر بري",
+   "en": "wild thyme",
+   "hi": "जंगली अजवाइन"
+  },
+  "life.spices_grains.ro_0940_a2": {
+   "ar": "بذور السمسم",
+   "en": "sesame seeds",
+   "hi": "तिल के बीज"
+  },
+  "life.spices_grains.ro_0941_a2": {
+   "ar": "برغل ناعم",
+   "en": "fine bulgur",
+   "hi": "बारीक दलिया"
+  },
+  "life.spices_grains.ro_0942_a2": {
+   "ar": "رقائق الشوفان",
+   "en": "oat flakes",
+   "hi": "ओट्स"
+  },
+  "life.spices_grains.ro_0943_a2": {
+   "ar": "جذر الزنجبيل",
+   "en": "ginger root",
+   "hi": "अदरक की जड़"
+  },
+  "life.spices_grains.ro_0944_a2": {
+   "ar": "مسحوق الكركم",
+   "en": "turmeric powder",
+   "hi": "हल्दी पाउडर"
+  },
+  "life.spices_grains.ro_0945_a2": {
+   "ar": "شبت أخضر",
+   "en": "fresh dill",
+   "hi": "हरा सोया"
+  },
+  "life.spices_grains.ro_0946_a2": {
+   "ar": "بهارات متنوعة",
+   "en": "mixed spices",
+   "hi": "मिश्रित मसाले"
+  },
+  "life.spices_grains.ro_1007_b1": {
+   "ar": "قرنفل كامل",
+   "en": "whole cloves",
+   "hi": "साबुत लौंग"
+  },
+  "life.spices_grains.ro_1008_b1": {
+   "ar": "بذور الهيل",
+   "en": "cardamom seeds",
+   "hi": "इलायची के बीज"
+  },
+  "life.spices_grains.ro_1009_b1": {
+   "ar": "بذور الكزبرة",
+   "en": "coriander seeds",
+   "hi": "धनिया के बीज"
+  },
+  "life.spices_grains.ro_1010_b1": {
+   "ar": "بذور اليانسون",
+   "en": "anise seeds",
+   "hi": "सौंफ के बीज"
+  },
+  "life.spices_grains.ro_1011_b1": {
+   "ar": "ورق غار مجفف",
+   "en": "dried bay leaf",
+   "hi": "सूखा तेजपत्ता"
+  },
+  "life.spices_grains.ro_1012_b1": {
+   "ar": "حبوب الشعير",
+   "en": "barley grains",
+   "hi": "जौ के दाने"
+  },
+  "life.spices_grains.ro_1013_b1": {
+   "ar": "بزلاء خضراء",
+   "en": "green peas",
+   "hi": "हरी मटर"
+  },
+  "life.spices_grains.ro_1014_b1": {
+   "ar": "سميد القمح",
+   "en": "wheat semolina",
+   "hi": "गेहूं की सूजी"
+  },
+  "life.spices_grains.ro_1737_a1": {
+   "ar": "ملح بحري خشن",
+   "en": "coarse sea salt",
+   "hi": "मोटा नमक"
+  },
+  "life.spices_grains.ro_1812_a2": {
+   "ar": "بابريكا حلوة",
+   "en": "sweet paprika",
+   "hi": "मीठी लाल मिर्च"
+  },
+  "life.spices_grains.ro_1813_a2": {
+   "ar": "حبوب الفلفل الأسود",
+   "en": "black peppercorns",
+   "hi": "साबुत काली मिर्च"
   }
  },
  "items": {
+  "basics.greetings.bye": "pa",
+  "basics.greetings.excuse_me": "scuzați-mă",
+  "basics.greetings.good_afternoon": "bună ziua",
+  "basics.greetings.good_evening": "bună seara",
+  "basics.greetings.good_morning": "bună dimineața",
+  "basics.greetings.good_night": "noapte bună",
+  "basics.greetings.goodbye": "la revedere",
+  "basics.greetings.have_a_nice_day": "o zi bună",
+  "basics.greetings.hello": "bună",
+  "basics.greetings.hi": "salut",
+  "basics.greetings.how_are_you": "ce mai faci",
+  "basics.greetings.nice_to_meet_you": "încântat de cunoștință",
+  "basics.greetings.please": "vă rog",
+  "basics.greetings.see_you_later": "ne vedem mai târziu",
+  "basics.greetings.sorry": "îmi pare rău",
+  "basics.greetings.take_care": "ai grijă de tine",
+  "basics.greetings.thank_you": "mulțumesc",
+  "basics.greetings.thanks": "mersi",
+  "basics.greetings.welcome": "bine ai venit",
+  "basics.greetings.you_are_welcome": "cu plăcere",
   "daily_life.home_and_city.ro_city_01": "oraș",
   "daily_life.home_and_city.ro_house_01": "casă",
   "daily_life.home_and_city.ro_park_01": "parc",
@@ -4374,6 +4970,47 @@
   "life.cooking_methods.stir": "amestec",
   "life.cooking_methods.taste": "gust",
   "life.cooking_methods.wash_vegetables": "spăl legumele",
+  "life.daily_routine.alarm": "ceas deșteptător",
+  "life.daily_routine.bag": "geantă",
+  "life.daily_routine.bedtime": "ora de culcare",
+  "life.daily_routine.brush": "perie",
+  "life.daily_routine.bus": "autobuz",
+  "life.daily_routine.chore": "treabă casnică",
+  "life.daily_routine.clock": "ceas",
+  "life.daily_routine.clothes": "haine",
+  "life.daily_routine.coffee": "cafea",
+  "life.daily_routine.comb": "pieptene",
+  "life.daily_routine.commute": "drum spre serviciu",
+  "life.daily_routine.deadline": "termen limită",
+  "life.daily_routine.errand": "comision",
+  "life.daily_routine.evening": "seară",
+  "life.daily_routine.exercise": "exerciții",
+  "life.daily_routine.groceries": "cumpărături alimentare",
+  "life.daily_routine.jacket": "jachetă",
+  "life.daily_routine.keys": "chei",
+  "life.daily_routine.laundry": "rufe",
+  "life.daily_routine.meeting": "ședință",
+  "life.daily_routine.morning": "dimineață",
+  "life.daily_routine.nap": "somn scurt",
+  "life.daily_routine.office": "birou",
+  "life.daily_routine.phone": "telefon",
+  "life.daily_routine.plan": "plan",
+  "life.daily_routine.prepare": "a pregăti",
+  "life.daily_routine.routine": "rutină",
+  "life.daily_routine.schedule": "program",
+  "life.daily_routine.shoes": "pantofi",
+  "life.daily_routine.shower": "duș",
+  "life.daily_routine.sleep": "a dormi",
+  "life.daily_routine.snack": "gustare",
+  "life.daily_routine.socks": "șosete",
+  "life.daily_routine.study": "a studia",
+  "life.daily_routine.tidy": "a face ordine",
+  "life.daily_routine.towel": "prosop",
+  "life.daily_routine.traffic": "trafic",
+  "life.daily_routine.walk": "a se plimba",
+  "life.daily_routine.wallet": "portofel",
+  "life.daily_routine.water": "apă",
+  "life.daily_routine.write": "a scrie",
   "life.dairy_bakery.baguette": "baghetă",
   "life.dairy_bakery.baked": "copt",
   "life.dairy_bakery.bakery": "brutărie",
@@ -4548,6 +5185,30 @@
   "life.family_traits.strong": "puternic",
   "life.family_traits.uncle": "unchi",
   "life.family_traits.wise": "înțelept",
+  "life.feelings.angry": "furios",
+  "life.feelings.anxious": "anxios",
+  "life.feelings.bored": "plictisit",
+  "life.feelings.calm": "calm",
+  "life.feelings.confident": "încrezător",
+  "life.feelings.confused": "confuz",
+  "life.feelings.curious": "curios",
+  "life.feelings.embarrassed": "stânjenit",
+  "life.feelings.excited": "entuziasmat",
+  "life.feelings.grateful": "recunoscător",
+  "life.feelings.guilty": "vinovat",
+  "life.feelings.happy": "fericit",
+  "life.feelings.homesick": "dor de casă",
+  "life.feelings.jealous": "gelos",
+  "life.feelings.lonely": "singur",
+  "life.feelings.nervous": "nervos",
+  "life.feelings.proud": "mândru",
+  "life.feelings.sad": "trist",
+  "life.feelings.scared": "speriat",
+  "life.feelings.shy": "timid",
+  "life.feelings.stressed": "stresat",
+  "life.feelings.surprised": "surprins",
+  "life.feelings.tired": "obosit",
+  "life.feelings.worried": "îngrijorat",
   "life.food_drink.beef": "carne de vită",
   "life.food_drink.biscuit": "biscuit",
   "life.food_drink.bread": "pâine",
@@ -4641,6 +5302,18 @@
   "life.food_drink.tea": "ceai",
   "life.food_drink.water": "apă",
   "life.food_drink.yogurt": "iaurt",
+  "life.greetings_manners.apologize": "a-și cere scuze",
+  "life.greetings_manners.bye": "pa",
+  "life.greetings_manners.dear": "dragă",
+  "life.greetings_manners.goodbye": "la revedere",
+  "life.greetings_manners.hello": "bună",
+  "life.greetings_manners.hi": "salut",
+  "life.greetings_manners.invite": "a invita",
+  "life.greetings_manners.please": "vă rog",
+  "life.greetings_manners.sir": "domnule",
+  "life.greetings_manners.sorry": "îmi pare rău",
+  "life.greetings_manners.thanks": "mersi",
+  "life.greetings_manners.welcome": "bine ai venit",
   "life.hobbies.badminton": "badminton",
   "life.hobbies.bird_watching": "observarea păsărilor",
   "life.hobbies.board_game": "joc de societate",
@@ -5217,6 +5890,28 @@
   "life.sweets_snacks.sugar": "zahăr",
   "life.sweets_snacks.sweet": "dulce",
   "life.sweets_snacks.sweetness": "gust dulce",
+  "study.adjectives.beautiful": "frumos",
+  "study.adjectives.boring": "plictisitor",
+  "study.adjectives.busy": "ocupat",
+  "study.adjectives.cheap": "ieftin",
+  "study.adjectives.clever": "isteț",
+  "study.adjectives.dangerous": "periculos",
+  "study.adjectives.difficult": "dificil",
+  "study.adjectives.early": "devreme",
+  "study.adjectives.easy": "ușor",
+  "study.adjectives.expensive": "scump",
+  "study.adjectives.famous": "faimos",
+  "study.adjectives.healthy": "sănătos",
+  "study.adjectives.honest": "sincer",
+  "study.adjectives.important": "important",
+  "study.adjectives.interesting": "interesant",
+  "study.adjectives.late": "târziu",
+  "study.adjectives.lazy": "leneș",
+  "study.adjectives.polite": "politicos",
+  "study.adjectives.ready": "gata",
+  "study.adjectives.safe": "sigur",
+  "study.adjectives.simple": "simplu",
+  "study.adjectives.useful": "util",
   "study.adverbs.again": "din nou",
   "study.adverbs.almost": "aproape",
   "study.adverbs.already": "deja",
@@ -5832,6 +6527,36 @@
   "study.office_tech.tablet": "tabletă",
   "study.office_tech.update": "actualizare",
   "study.office_tech.website": "site web",
+  "study.opposites.always": "întotdeauna",
+  "study.opposites.back": "în spate",
+  "study.opposites.begin": "a începe",
+  "study.opposites.big": "mare",
+  "study.opposites.clean": "curat",
+  "study.opposites.closed": "închis",
+  "study.opposites.cold": "rece",
+  "study.opposites.dark": "întunecat",
+  "study.opposites.day": "zi",
+  "study.opposites.dirty": "murdar",
+  "study.opposites.down": "jos",
+  "study.opposites.end": "a termina",
+  "study.opposites.false": "fals",
+  "study.opposites.far": "departe",
+  "study.opposites.front": "în față",
+  "study.opposites.high": "înalt",
+  "study.opposites.hot": "fierbinte",
+  "study.opposites.inside": "înăuntru",
+  "study.opposites.lose": "a pierde",
+  "study.opposites.low": "scund",
+  "study.opposites.near": "aproape",
+  "study.opposites.never": "niciodată",
+  "study.opposites.night": "noapte",
+  "study.opposites.open": "deschis",
+  "study.opposites.outside": "afară",
+  "study.opposites.small": "mic",
+  "study.opposites.strong": "puternic",
+  "study.opposites.true": "adevărat",
+  "study.opposites.up": "sus",
+  "study.opposites.win": "a câștiga",
   "study.phone_comm.answer_the_phone": "răspund la telefon",
   "study.phone_comm.attachment": "atașament",
   "study.phone_comm.busy_line": "ocupat",
@@ -10989,6 +11714,26 @@
  },
  "lang": "ro",
  "levels": {
+  "basics.greetings.bye": "B1",
+  "basics.greetings.excuse_me": "B1",
+  "basics.greetings.good_afternoon": "B1",
+  "basics.greetings.good_evening": "B1",
+  "basics.greetings.good_morning": "B1",
+  "basics.greetings.good_night": "B1",
+  "basics.greetings.goodbye": "B1",
+  "basics.greetings.have_a_nice_day": "B1",
+  "basics.greetings.hello": "B1",
+  "basics.greetings.hi": "B1",
+  "basics.greetings.how_are_you": "B1",
+  "basics.greetings.nice_to_meet_you": "B1",
+  "basics.greetings.please": "B2",
+  "basics.greetings.see_you_later": "B2",
+  "basics.greetings.sorry": "B2",
+  "basics.greetings.take_care": "B2",
+  "basics.greetings.thank_you": "B2",
+  "basics.greetings.thanks": "B2",
+  "basics.greetings.welcome": "B2",
+  "basics.greetings.you_are_welcome": "B2",
   "daily_life.home_and_city.ro_city_01": "B1",
   "daily_life.home_and_city.ro_house_01": "B1",
   "daily_life.home_and_city.ro_park_01": "B1",
@@ -11931,6 +12676,47 @@
   "life.cooking_methods.stir": "B2",
   "life.cooking_methods.taste": "B2",
   "life.cooking_methods.wash_vegetables": "B2",
+  "life.daily_routine.alarm": "A1",
+  "life.daily_routine.bag": "A1",
+  "life.daily_routine.bedtime": "A1",
+  "life.daily_routine.brush": "A1",
+  "life.daily_routine.bus": "A1",
+  "life.daily_routine.chore": "A1",
+  "life.daily_routine.clock": "A1",
+  "life.daily_routine.clothes": "A1",
+  "life.daily_routine.coffee": "A1",
+  "life.daily_routine.comb": "A1",
+  "life.daily_routine.commute": "A1",
+  "life.daily_routine.deadline": "A1",
+  "life.daily_routine.errand": "A2",
+  "life.daily_routine.evening": "A2",
+  "life.daily_routine.exercise": "A2",
+  "life.daily_routine.groceries": "A2",
+  "life.daily_routine.jacket": "A2",
+  "life.daily_routine.keys": "A2",
+  "life.daily_routine.laundry": "A2",
+  "life.daily_routine.meeting": "A2",
+  "life.daily_routine.morning": "A2",
+  "life.daily_routine.nap": "A2",
+  "life.daily_routine.office": "A2",
+  "life.daily_routine.phone": "A2",
+  "life.daily_routine.plan": "B1",
+  "life.daily_routine.prepare": "B1",
+  "life.daily_routine.routine": "B1",
+  "life.daily_routine.schedule": "B1",
+  "life.daily_routine.shoes": "B1",
+  "life.daily_routine.shower": "B1",
+  "life.daily_routine.sleep": "B1",
+  "life.daily_routine.snack": "B1",
+  "life.daily_routine.socks": "B1",
+  "life.daily_routine.study": "B1",
+  "life.daily_routine.tidy": "B1",
+  "life.daily_routine.towel": "B1",
+  "life.daily_routine.traffic": "B2",
+  "life.daily_routine.walk": "B2",
+  "life.daily_routine.wallet": "B2",
+  "life.daily_routine.water": "B2",
+  "life.daily_routine.write": "B2",
   "life.dairy_bakery.baguette": "A2",
   "life.dairy_bakery.baked": "A2",
   "life.dairy_bakery.bakery": "A2",
@@ -12105,6 +12891,30 @@
   "life.family_traits.strong": "B2",
   "life.family_traits.uncle": "B2",
   "life.family_traits.wise": "B2",
+  "life.feelings.angry": "A1",
+  "life.feelings.anxious": "A1",
+  "life.feelings.bored": "A1",
+  "life.feelings.calm": "A1",
+  "life.feelings.confident": "A1",
+  "life.feelings.confused": "A1",
+  "life.feelings.curious": "A1",
+  "life.feelings.embarrassed": "A1",
+  "life.feelings.excited": "A1",
+  "life.feelings.grateful": "A1",
+  "life.feelings.guilty": "A1",
+  "life.feelings.happy": "A1",
+  "life.feelings.homesick": "A2",
+  "life.feelings.jealous": "A2",
+  "life.feelings.lonely": "A2",
+  "life.feelings.nervous": "A2",
+  "life.feelings.proud": "A2",
+  "life.feelings.sad": "A2",
+  "life.feelings.scared": "A2",
+  "life.feelings.shy": "A2",
+  "life.feelings.stressed": "A2",
+  "life.feelings.surprised": "A2",
+  "life.feelings.tired": "A2",
+  "life.feelings.worried": "A2",
   "life.food_drink.beef": "A1",
   "life.food_drink.biscuit": "A1",
   "life.food_drink.bread": "A1",
@@ -12198,6 +13008,18 @@
   "life.food_drink.tea": "B2",
   "life.food_drink.water": "B2",
   "life.food_drink.yogurt": "B2",
+  "life.greetings_manners.apologize": "A1",
+  "life.greetings_manners.bye": "A1",
+  "life.greetings_manners.dear": "A1",
+  "life.greetings_manners.goodbye": "A1",
+  "life.greetings_manners.hello": "A1",
+  "life.greetings_manners.hi": "A1",
+  "life.greetings_manners.invite": "A1",
+  "life.greetings_manners.please": "A1",
+  "life.greetings_manners.sir": "A1",
+  "life.greetings_manners.sorry": "A1",
+  "life.greetings_manners.thanks": "A1",
+  "life.greetings_manners.welcome": "A1",
   "life.hobbies.badminton": "B1",
   "life.hobbies.bird_watching": "B1",
   "life.hobbies.board_game": "B1",
@@ -12774,6 +13596,28 @@
   "life.sweets_snacks.sugar": "B1",
   "life.sweets_snacks.sweet": "B1",
   "life.sweets_snacks.sweetness": "B2",
+  "study.adjectives.beautiful": "A1",
+  "study.adjectives.boring": "A1",
+  "study.adjectives.busy": "A1",
+  "study.adjectives.cheap": "A1",
+  "study.adjectives.clever": "A1",
+  "study.adjectives.dangerous": "A1",
+  "study.adjectives.difficult": "A1",
+  "study.adjectives.early": "A1",
+  "study.adjectives.easy": "A1",
+  "study.adjectives.expensive": "A1",
+  "study.adjectives.famous": "A1",
+  "study.adjectives.healthy": "A1",
+  "study.adjectives.honest": "A2",
+  "study.adjectives.important": "A2",
+  "study.adjectives.interesting": "A2",
+  "study.adjectives.late": "A2",
+  "study.adjectives.lazy": "A2",
+  "study.adjectives.polite": "A2",
+  "study.adjectives.ready": "A2",
+  "study.adjectives.safe": "A2",
+  "study.adjectives.simple": "A2",
+  "study.adjectives.useful": "A2",
   "study.adverbs.again": "A2",
   "study.adverbs.almost": "A2",
   "study.adverbs.already": "A2",
@@ -13389,6 +14233,36 @@
   "study.office_tech.tablet": "B2",
   "study.office_tech.update": "B2",
   "study.office_tech.website": "B2",
+  "study.opposites.always": "A1",
+  "study.opposites.back": "A1",
+  "study.opposites.begin": "A1",
+  "study.opposites.big": "A1",
+  "study.opposites.clean": "A1",
+  "study.opposites.closed": "A1",
+  "study.opposites.cold": "A1",
+  "study.opposites.dark": "A1",
+  "study.opposites.day": "A1",
+  "study.opposites.dirty": "A1",
+  "study.opposites.down": "A1",
+  "study.opposites.end": "A1",
+  "study.opposites.false": "A2",
+  "study.opposites.far": "A2",
+  "study.opposites.front": "A2",
+  "study.opposites.high": "A2",
+  "study.opposites.hot": "A2",
+  "study.opposites.inside": "A2",
+  "study.opposites.lose": "A2",
+  "study.opposites.low": "A2",
+  "study.opposites.near": "A2",
+  "study.opposites.never": "A2",
+  "study.opposites.night": "A2",
+  "study.opposites.open": "A2",
+  "study.opposites.outside": "B1",
+  "study.opposites.small": "B1",
+  "study.opposites.strong": "B1",
+  "study.opposites.true": "B1",
+  "study.opposites.up": "B1",
+  "study.opposites.win": "B1",
   "study.phone_comm.answer_the_phone": "B1",
   "study.phone_comm.attachment": "B1",
   "study.phone_comm.busy_line": "B1",
