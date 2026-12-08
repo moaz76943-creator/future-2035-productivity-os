@@ -1,0 +1,88 @@
+"""Second batch: the same 149 core concepts (see core1_build.EN) for 12 more major languages."""
+from core1_data import L
+DATA = {
+ 'ja': ('Jpan', L(
+  'こんにちは|やあ|バイバイ|さようなら|おはよう|よい午後を|こんばんは|おやすみ|お元気ですか|はじめまして|お願いします|ありがとうございます|ありがとう|どういたしまして|ごめんなさい|すみません|また後で|お大事に|良い一日を|ようこそ|親愛なる|様|謝る|招待する',
+  '怒った|不安な|退屈した|穏やかな|自信がある|混乱した|好奇心がある|恥ずかしい|わくわくした|感謝している|罪悪感のある|幸せな|ホームシックの|嫉妬した|孤独な|緊張した|誇らしい|悲しい|怖がった|内気な|驚いた|疲れた|心配した|ストレスを感じた',
+  '美しい|退屈な|忙しい|安い|賢い|危険な|難しい|早い|簡単な|高価な|有名な|健康な|正直な|重要な|面白い|遅い|怠け者の|礼儀正しい|準備ができた|安全な|単純な|役に立つ',
+  'いつも|決して|始める|終わる|大きい|小さい|きれいな|汚い|閉じた|開いた|冷たい|熱い|暗い|昼|夜|遠い|近い|前|後ろ|高い|低い|中|外|上|下|本当|偽り|勝つ|負ける|強い',
+  '目覚まし時計|就寝時間|家事|通勤|用事|夕方|食料品|会議|朝|計画|準備する|読む|日課|予定表|軽食|勉強する|片付ける|起きる|散歩する|洗う|書く|締め切り',
+  'かばん|ブラシ|時計|服|コーヒー|くし|飲む|運動|ジャケット|鍵|洗濯物|昼寝|オフィス|電話|靴|シャワー|眠る|靴下|タオル|財布|水|交通|バス')),
+ 'ko': ('Hang', L(
+  '안녕하세요|안녕|잘 가|안녕히 가세요|좋은 아침|좋은 오후|좋은 저녁|안녕히 주무세요|어떻게 지내세요|만나서 반갑습니다|제발|감사합니다|고마워|천만에요|미안해요|실례합니다|나중에 봐요|몸조심하세요|좋은 하루 보내세요|환영합니다|친애하는|선생님|사과하다|초대하다',
+  '화난|불안한|지루한|차분한|자신 있는|혼란스러운|호기심 많은|당황한|신나는|감사하는|죄책감이 드는|행복한|향수병에 걸린|질투하는|외로운|긴장한|자랑스러운|슬픈|겁먹은|수줍은|놀란|피곤한|걱정하는|스트레스 받는',
+  '아름다운|따분한|바쁜|저렴한|영리한|위험한|어려운|이른|쉬운|비싼|유명한|건강한|정직한|중요한|흥미로운|늦은|게으른|예의 바른|준비된|안전한|단순한|유용한',
+  '항상|절대|시작하다|끝나다|큰|작은|깨끗한|더러운|닫힌|열린|차가운|뜨거운|어두운|낮|밤|먼|가까운|앞|뒤|높은|낮은|안|밖|위|아래|참|거짓|이기다|지다|강한',
+  '알람 시계|취침 시간|집안일|출퇴근|심부름|저녁|장보기|회의|아침|계획|준비하다|읽다|일과|일정|간식|공부하다|정리하다|일어나다|걷다|씻다|쓰다|마감일',
+  '가방|솔|시계|옷|커피|빗|마시다|운동|재킷|열쇠|빨래|낮잠|사무실|전화|신발|샤워|자다|양말|수건|지갑|물|교통|버스')),
+ 'it': ('Latn', L(
+  'salve|ciao|ci vediamo|arrivederci|buongiorno|buon pomeriggio|buonasera|buonanotte|come stai|piacere di conoscerti|per favore|grazie|grazie mille|prego|mi dispiace|scusi|a più tardi|abbi cura di te|buona giornata|benvenuto|caro|signore|scusarsi|invitare',
+  'arrabbiato|ansioso|annoiato|calmo|sicuro di sé|confuso|curioso|imbarazzato|emozionato|grato|colpevole|felice|nostalgico|geloso|solo|nervoso|orgoglioso|triste|spaventato|timido|sorpreso|stanco|preoccupato|stressato',
+  'bello|noioso|occupato|economico|intelligente|pericoloso|difficile|presto|facile|costoso|famoso|sano|onesto|importante|interessante|tardi|pigro|educato|pronto|sicuro|semplice|utile',
+  'sempre|mai|iniziare|finire|grande|piccolo|pulito|sporco|chiuso|aperto|freddo|caldo|buio|giorno|notte|lontano|vicino|davanti|dietro|alto|basso|dentro|fuori|su|giù|vero|falso|vincere|perdere|forte',
+  'sveglia|ora di dormire|faccenda domestica|tragitto casa-lavoro|commissione|sera|spesa alimentare|riunione|mattina|piano|preparare|leggere|routine|programma|spuntino|studiare|riordinare|svegliarsi|camminare|lavare|scrivere|scadenza',
+  'borsa|spazzola|orologio|vestiti|caffè|pettine|bere|esercizio|giacca|chiavi|bucato|pisolino|ufficio|telefono|scarpe|doccia|dormire|calzini|asciugamano|portafoglio|acqua|traffico|autobus')),
+ 'pt': ('Latn', L(
+  'olá|oi|tchau|adeus|bom dia|boa tarde|boa noite|durma bem|como vai|prazer em conhecê-lo|por favor|obrigado|muito obrigado|de nada|desculpe|com licença|até logo|cuide-se|tenha um bom dia|bem-vindo|querido|senhor|pedir desculpas|convidar',
+  'zangado|ansioso|entediado|calmo|confiante|confuso|curioso|envergonhado|animado|grato|culpado|feliz|saudoso|ciumento|solitário|nervoso|orgulhoso|triste|assustado|tímido|surpreso|cansado|preocupado|estressado',
+  'bonito|chato|ocupado|barato|inteligente|perigoso|difícil|cedo|fácil|caro|famoso|saudável|honesto|importante|interessante|tarde|preguiçoso|educado|pronto|seguro|simples|útil',
+  'sempre|nunca|começar|terminar|grande|pequeno|limpo|sujo|fechado|aberto|frio|quente|escuro|dia|noite|longe|perto|frente|atrás|alto|baixo|dentro|fora|para cima|para baixo|verdadeiro|falso|ganhar|perder|forte',
+  'despertador|hora de dormir|tarefa doméstica|trajeto para o trabalho|recado|noite|compras de mercado|reunião|manhã|plano|preparar|ler|rotina|agenda|lanche|estudar|arrumar|acordar|caminhar|lavar|escrever|prazo',
+  'bolsa|escova|relógio|roupas|café|pente|beber|exercício|jaqueta|chaves|roupa suja|soneca|escritório|telefone|sapatos|chuveiro|dormir|meias|toalha|carteira|água|trânsito|ônibus')),
+ 'id': ('Latn', L(
+  'halo|hai|dadah|selamat tinggal|selamat pagi|selamat siang|selamat sore|selamat malam|apa kabar|senang bertemu denganmu|tolong|terima kasih|makasih|sama-sama|maaf|permisi|sampai jumpa nanti|jaga diri|semoga harimu menyenangkan|selamat datang|yang terhormat|tuan|meminta maaf|mengundang',
+  'marah|cemas|bosan|tenang|percaya diri|bingung|penasaran|malu|bersemangat|bersyukur|bersalah|bahagia|rindu rumah|cemburu|kesepian|gugup|bangga|sedih|takut|pemalu|terkejut|lelah|khawatir|stres',
+  'indah|membosankan|sibuk|murah|pintar|berbahaya|sulit|awal|mudah|mahal|terkenal|sehat|jujur|penting|menarik|terlambat|malas|sopan|siap|aman|sederhana|berguna',
+  'selalu|tidak pernah|mulai|berakhir|besar|kecil|bersih|kotor|tertutup|terbuka|dingin|panas|gelap|hari|malam|jauh|dekat|depan|belakang|tinggi|rendah|dalam|luar|atas|bawah|benar|salah|menang|kalah|kuat',
+  'alarm|waktu tidur|tugas rumah|perjalanan ke kantor|urusan|malam|belanja bahan makanan|rapat|pagi|rencana|menyiapkan|membaca|rutinitas|jadwal|camilan|belajar|merapikan|bangun|berjalan|mencuci|menulis|tenggat waktu',
+  'tas|sikat|jam|pakaian|kopi|sisir|minum|olahraga|jaket|kunci|cucian|tidur siang|kantor|telepon|sepatu|mandi|tidur|kaus kaki|handuk|dompet|air|lalu lintas|bus')),
+ 'vi': ('Latn', L(
+  'xin chào|chào|chào nhé|tạm biệt|chào buổi sáng|chào buổi chiều|chào buổi tối|chúc ngủ ngon|bạn khỏe không|rất vui được gặp bạn|làm ơn|cảm ơn bạn|cảm ơn|không có gì|xin lỗi|xin phép|hẹn gặp lại|bảo trọng|chúc một ngày tốt lành|chào mừng|thân mến|ông|tạ lỗi|mời',
+  'giận|lo lắng|chán|bình tĩnh|tự tin|bối rối|tò mò|xấu hổ|hào hứng|biết ơn|có lỗi|vui|nhớ nhà|ghen tị|cô đơn|căng thẳng|tự hào|buồn|sợ hãi|nhút nhát|ngạc nhiên|mệt|lo âu|áp lực',
+  'đẹp|nhàm chán|bận|rẻ|thông minh|nguy hiểm|khó|sớm|dễ|đắt|nổi tiếng|khỏe mạnh|trung thực|quan trọng|thú vị|muộn|lười|lịch sự|sẵn sàng|an toàn|đơn giản|hữu ích',
+  'luôn luôn|không bao giờ|bắt đầu|kết thúc|to|nhỏ|sạch|bẩn|đóng|mở|lạnh|nóng|tối|ngày|đêm|xa|gần|trước|sau|cao|thấp|trong|ngoài|lên|xuống|đúng|sai|thắng|thua|mạnh',
+  'đồng hồ báo thức|giờ đi ngủ|việc nhà|đi làm|việc vặt|buổi tối|đồ tạp hóa|cuộc họp|buổi sáng|kế hoạch|chuẩn bị|đọc|thói quen hằng ngày|lịch trình|đồ ăn nhẹ|học|dọn dẹp|thức dậy|đi dạo|rửa|viết|hạn chót',
+  'túi|bàn chải|đồng hồ|quần áo|cà phê|lược|uống|tập thể dục|áo khoác|chìa khóa|đồ giặt|ngủ trưa|văn phòng|điện thoại|giày|vòi sen|ngủ|tất|khăn tắm|ví|nước|giao thông|xe buýt')),
+ 'th': ('Thai', L(
+  'สวัสดี|หวัดดี|บ๊ายบาย|ลาก่อน|อรุณสวัสดิ์|สวัสดียามบ่าย|สวัสดียามเย็น|ราตรีสวัสดิ์|สบายดีไหม|ยินดีที่ได้รู้จัก|กรุณา|ขอบคุณ|ขอบใจ|ไม่เป็นไร|ขอโทษ|ขออภัย|ไว้เจอกัน|ดูแลตัวเองด้วย|ขอให้มีวันที่ดี|ยินดีต้อนรับ|ที่รัก|คุณผู้ชาย|กล่าวขอโทษ|เชิญ',
+  'โกรธ|กังวล|เบื่อ|สงบ|มั่นใจ|สับสน|อยากรู้|อาย|ตื่นเต้น|ซาบซึ้ง|รู้สึกผิด|มีความสุข|คิดถึงบ้าน|อิจฉา|เหงา|ประหม่า|ภูมิใจ|เศร้า|กลัว|ขี้อาย|ประหลาดใจ|เหนื่อย|เป็นห่วง|เครียด',
+  'สวย|น่าเบื่อ|ยุ่ง|ถูก|ฉลาด|อันตราย|ยาก|ก่อนเวลา|ง่าย|แพง|มีชื่อเสียง|แข็งแรง|ซื่อสัตย์|สำคัญ|น่าสนใจ|สาย|ขี้เกียจ|สุภาพ|พร้อม|ปลอดภัย|เรียบง่าย|มีประโยชน์',
+  'เสมอ|ไม่เคย|เริ่ม|จบ|ใหญ่|เล็ก|สะอาด|สกปรก|ปิด|เปิด|เย็น|ร้อน|มืด|กลางวัน|กลางคืน|ไกล|ใกล้|ด้านหน้า|ด้านหลัง|สูง|ต่ำ|ข้างใน|ข้างนอก|ขึ้น|ลง|จริง|เท็จ|ชนะ|แพ้|แกร่ง',
+  'นาฬิกาปลุก|เวลานอน|งานบ้าน|การเดินทางไปทำงาน|ธุระ|ตอนเย็น|ซื้อของชำ|การประชุม|ตอนเช้า|แผน|เตรียม|อ่าน|กิจวัตร|ตารางเวลา|ของว่าง|เรียน|จัดระเบียบ|ตื่นนอน|เดินเล่น|ล้าง|เขียน|กำหนดส่ง',
+  'กระเป๋า|แปรง|นาฬิกา|เสื้อผ้า|กาแฟ|หวี|ดื่ม|ออกกำลังกาย|แจ็กเก็ต|กุญแจ|ผ้าซัก|งีบ|สำนักงาน|โทรศัพท์|รองเท้า|ฝักบัว|นอนหลับ|ถุงเท้า|ผ้าเช็ดตัว|กระเป๋าสตางค์|น้ำ|การจราจร|รถเมล์')),
+ 'nl': ('Latn', L(
+  'hallo|hoi|doei|tot ziens|goedemorgen|goedemiddag|goedenavond|welterusten|hoe gaat het|aangenaam|alsjeblieft|dank je|bedankt|graag gedaan|sorry|pardon|tot later|pas goed op jezelf|fijne dag|welkom|lieve|meneer|zich verontschuldigen|uitnodigen',
+  'boos|angstig|verveeld|kalm|zelfverzekerd|verward|nieuwsgierig|beschaamd|opgewonden|dankbaar|schuldig|blij|heimwee hebbend|jaloers|eenzaam|nerveus|trots|verdrietig|bang|verlegen|verrast|moe|bezorgd|gestrest',
+  'mooi|saai|druk|goedkoop|slim|gevaarlijk|moeilijk|vroeg|makkelijk|duur|beroemd|gezond|eerlijk|belangrijk|interessant|laat|lui|beleefd|klaar|veilig|eenvoudig|nuttig',
+  'altijd|nooit|beginnen|eindigen|groot|klein|schoon|vies|gesloten|open|koud|heet|donker|dag|nacht|ver|dichtbij|voor|achter|hoog|laag|binnen|buiten|omhoog|omlaag|waar|onwaar|winnen|verliezen|sterk',
+  'wekker|bedtijd|huishoudelijke taak|woon-werkverkeer|boodschap|avond|boodschappen|vergadering|ochtend|plan|voorbereiden|lezen|routine|schema|tussendoortje|studeren|opruimen|wakker worden|wandelen|wassen|schrijven|uiterste termijn',
+  'tas|borstel|klok|kleren|koffie|kam|drinken|oefening|jas|sleutels|was|dutje|kantoor|telefoon|schoenen|douche|slapen|sokken|handdoek|portemonnee|water|verkeer|bus')),
+ 'uk': ('Cyrl', L(
+  'вітаю|привіт|бувай|до побачення|доброго ранку|добрий день|добрий вечір|на добраніч|як справи|приємно познайомитися|будь ласка|дякую|красно дякую|нема за що|вибачте|перепрошую|до зустрічі|бережи себе|гарного дня|ласкаво просимо|дорогий|пане|перепрошувати|запрошувати',
+  'сердитий|тривожний|знуджений|спокійний|впевнений|розгублений|допитливий|збентежений|схвильований|вдячний|винний|щасливий|тужливий за домом|ревнивий|самотній|нервовий|гордий|сумний|наляканий|сором\'язливий|здивований|втомлений|стурбований|напружений',
+  'гарний|нудний|зайнятий|дешевий|розумний|небезпечний|важкий|ранній|легкий|дорогий|відомий|здоровий|чесний|важливий|цікавий|пізній|лінивий|чемний|готовий|безпечний|простий|корисний',
+  'завжди|ніколи|починати|закінчувати|великий|маленький|чистий|брудний|зачинений|відчинений|холодний|гарячий|темний|день|ніч|далеко|близько|спереду|ззаду|високий|низький|всередині|надворі|вгору|вниз|правда|неправда|вигравати|програвати|сильний',
+  'будильник|час сну|хатня робота|дорога на роботу|доручення|вечір|продукти|зустріч|ранок|план|готувати|читати|розпорядок|розклад|перекус|вчитися|прибирати|прокидатися|гуляти|мити|писати|кінцевий термін',
+  'сумка|щітка|годинник|одяг|кава|гребінець|пити|вправи|куртка|ключі|прання|короткий сон|офіс|телефон|взуття|душ|спати|шкарпетки|рушник|гаманець|вода|затори|автобус')),
+ 'ro': ('Latn', L(
+  'bună|salut|pa|la revedere|bună dimineața|bună ziua|bună seara|noapte bună|ce mai faci|încântat de cunoștință|vă rog|mulțumesc|mersi|cu plăcere|îmi pare rău|scuzați-mă|ne vedem mai târziu|ai grijă de tine|o zi bună|bine ai venit|dragă|domnule|a-și cere scuze|a invita',
+  'furios|anxios|plictisit|calm|încrezător|confuz|curios|stânjenit|entuziasmat|recunoscător|vinovat|fericit|dor de casă|gelos|singur|nervos|mândru|trist|speriat|timid|surprins|obosit|îngrijorat|stresat',
+  'frumos|plictisitor|ocupat|ieftin|isteț|periculos|dificil|devreme|ușor|scump|faimos|sănătos|sincer|important|interesant|târziu|leneș|politicos|gata|sigur|simplu|util',
+  'întotdeauna|niciodată|a începe|a termina|mare|mic|curat|murdar|închis|deschis|rece|fierbinte|întunecat|zi|noapte|departe|aproape|în față|în spate|înalt|scund|înăuntru|afară|sus|jos|adevărat|fals|a câștiga|a pierde|puternic',
+  'ceas deșteptător|ora de culcare|treabă casnică|drum spre serviciu|comision|seară|cumpărături alimentare|ședință|dimineață|plan|a pregăti|a citi|rutină|program|gustare|a studia|a face ordine|a se trezi|a se plimba|a spăla|a scrie|termen limită',
+  'geantă|perie|ceas|haine|cafea|pieptene|a bea|exerciții|jachetă|chei|rufe|somn scurt|birou|telefon|pantofi|duș|a dormi|șosete|prosop|portofel|apă|trafic|autobuz')),
+ 'cs': ('Latn', L(
+  'dobrý den|ahoj|čau|na shledanou|dobré ráno|hezké odpoledne|dobrý večer|dobrou noc|jak se máš|těší mě|prosím|děkuji|díky|není zač|promiňte|s dovolením|uvidíme se později|opatruj se|hezký den|vítejte|drahý|pane|omluvit se|pozvat',
+  'naštvaný|úzkostný|znuděný|klidný|sebevědomý|zmatený|zvědavý|rozpačitý|nadšený|vděčný|provinilý|šťastný|stýskající se po domově|žárlivý|osamělý|nervózní|hrdý|smutný|vyděšený|stydlivý|překvapený|unavený|znepokojený|ve stresu',
+  'krásný|nudný|zaneprázdněný|levný|chytrý|nebezpečný|těžký|brzký|snadný|drahý|slavný|zdravý|poctivý|důležitý|zajímavý|pozdní|líný|zdvořilý|připravený|bezpečný|jednoduchý|užitečný',
+  'vždy|nikdy|začít|skončit|velký|malý|čistý|špinavý|zavřený|otevřený|studený|horký|tmavý|den|noc|daleko|blízko|vpředu|vzadu|vysoký|nízký|uvnitř|venku|nahoru|dolů|pravda|nepravda|vyhrát|prohrát|silný',
+  'budík|čas na spaní|domácí práce|dojíždění|pochůzka|večer|potraviny|schůzka|ráno|plán|připravit|číst|rutina|rozvrh|svačina|studovat|uklízet|probudit se|jít na procházku|mýt|psát|termín',
+  'taška|kartáč|hodiny|oblečení|káva|hřeben|pít|cvičení|bunda|klíče|prádlo|dřímota|kancelář|telefon|boty|sprcha|spát|ponožky|ručník|peněženka|voda|doprava|autobus')),
+ 'hu': ('Latn', L(
+  'helló|szia|viszlát|isten veled|jó reggelt|jó napot|jó estét|jó éjszakát|hogy vagy|örülök, hogy megismertelek|kérem|köszönöm|kösz|szívesen|bocsánat|elnézést|később találkozunk|vigyázz magadra|szép napot|üdvözöllek|kedves|úr|bocsánatot kér|meghív',
+  'dühös|szorongó|unatkozó|nyugodt|magabiztos|zavarodott|kíváncsi|zavarban lévő|izgatott|hálás|bűntudatos|boldog|honvágyas|féltékeny|magányos|ideges|büszke|szomorú|megijedt|félénk|meglepett|fáradt|aggódó|stresszes',
+  'szép|unalmas|elfoglalt|olcsó|okos|veszélyes|nehéz|korai|könnyű|drága|híres|egészséges|őszinte|fontos|érdekes|késő|lusta|udvarias|kész|biztonságos|egyszerű|hasznos',
+  'mindig|soha|kezd|vége|nagy|kicsi|tiszta|piszkos|zárt|nyitott|hideg|forró|sötét|nap|éjszaka|messze|közel|elöl|hátul|magas|alacsony|bent|kint|fel|le|igaz|hamis|nyer|veszít|erős',
+  'ébresztőóra|lefekvés ideje|házimunka|ingázás|elintéznivaló|este|élelmiszerbevásárlás|értekezlet|reggel|terv|előkészít|olvas|rutin|ütemterv|nasi|tanul|rendet rak|felébred|sétál|mos|ír|határidő',
+  'táska|kefe|óra|ruhák|kávé|fésű|iszik|testmozgás|dzseki|kulcsok|szennyes|szundi|iroda|telefon|cipő|zuhany|alszik|zokni|törölköző|pénztárca|víz|forgalom|busz')),
+}

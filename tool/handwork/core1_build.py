@@ -2,8 +2,10 @@
 """Core everyday words for sections that were empty in the big languages (greet, feelings, adjectives,
 opposites, routine, routine_rest).  Builds packs/hand/core_1.csv (branch,en,<codes>) and dry-runs each
 language through tool/ai/packs/hand.run against its real pack.
-usage: python3 tool/handwork/core1_build.py [PACKS_DIR]   (content-packs checkout; default ./packs)"""
+usage: python3 tool/handwork/core1_build.py PACKS_DIR [MODULE] [OUT.csv]   (content-packs checkout; MODULE has EN + DATA, default core1_data;
+the module may define EN itself, else the one below is used)"""
 import csv, json, os, shutil, sys, tempfile
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 R = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 sys.path.insert(0, R + '/tool/ai/packs')
 import hand
@@ -16,13 +18,16 @@ EN = {
  'routine': 'alarm|bedtime|chore|commute|errand|evening|groceries|meeting|morning|plan|prepare|read|routine|schedule|snack|study|tidy|wake|walk|wash|write|deadline',
  'routine_rest': 'bag|brush|clock|clothes|coffee|comb|drink|exercise|jacket|keys|laundry|nap|office|phone|shoes|shower|sleep|socks|towel|wallet|water|traffic|bus',
 }
-SECS = list(EN)
-from core1_data import DATA   # {code: (script, {section: 'w|w|...'})}
-PY = 0
 
 
 def main():
+    import importlib
+    global EN
     packs = sys.argv[1] if len(sys.argv) > 1 else 'packs'
+    mod = importlib.import_module(sys.argv[2] if len(sys.argv) > 2 else 'core1_data')
+    DATA = mod.DATA   # {code: (script, {section: 'w|w|...'})}
+    EN = getattr(mod, 'EN', EN)
+    SECS = list(EN)
     concepts = json.load(open(f'{packs}/concepts.json', encoding='utf-8'))
     alias = json.load(open(R + '/tool/taxonomy/alias.json', encoding='utf-8'))
     # (branch, en) rows of each section whose English is in our list
@@ -38,7 +43,7 @@ def main():
         for sec in SECS:
             assert len(d[sec].split('|')) == len(EN[sec].split('|')), (code, sec, len(d[sec].split('|')), len(EN[sec].split('|')))
     codes = list(DATA)
-    out = os.path.join(R, 'packs', 'hand', 'core_1.csv')
+    out = os.path.join(R, 'packs', 'hand', sys.argv[3] if len(sys.argv) > 3 else 'core_1.csv')
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, 'w', encoding='utf-8', newline='') as f:
         w = csv.writer(f)
@@ -49,7 +54,7 @@ def main():
     print('rows', len(rows), 'for', len(codes), 'languages ->', out)
     for code in codes:
         sc = DATA[code][0]
-        src = tempfile.mkdtemp(); os.makedirs(src + '/packs/hand'); shutil.copy(out, src + '/packs/hand/core_1.csv')
+        src = tempfile.mkdtemp(); os.makedirs(src + '/packs/hand'); shutil.copy(out, src + '/packs/hand/' + os.path.basename(out))
         pack = json.load(open(f'{packs}/{code}.json', encoding='utf-8'))
         before = len(pack['items'])
         class A: pass
