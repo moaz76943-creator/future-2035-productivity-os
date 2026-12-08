@@ -1,0 +1,108 @@
+branch,en,zh,ur,bg,sv,el,pl,ru,tr
+life.restaurant,appetite,食欲,بھوک,апетит,aptit,όρεξη,apetyt,аппетит,iştah
+life.restaurant,beverage,饮料,مشروب,напитка,dryck,ποτό,napój,напиток,içecek
+life.restaurant,cuisine,菜系,کھانوں کا انداز,кухня,kök,κουζίνα,kuchnia,кухня,mutfak
+life.restaurant,dessert menu,甜点菜单,میٹھے کا مینو,меню за десерти,dessertmeny,κατάλογος επιδορπίων,menu deserów,меню десертов,tatlı menüsü
+life.restaurant,drinks menu,饮品菜单,مشروبات کا مینو,меню с напитки,dryckesmeny,κατάλογος ποτών,karta napojów,карта напитков,içecek menüsü
+life.restaurant,ketchup,番茄酱,کیچپ,кетчуп,ketchup,κέτσαπ,keczup,кетчуп,ketçap
+life.restaurant,mayonnaise,蛋黄酱,مایونیز,майонеза,majonnäs,μαγιονέζα,majonez,майонез,mayonez
+life.restaurant,salad,沙拉,سلاد,салата,sallad,σαλάτα,sałatka,салат,salata
+life.restaurant,soup,汤,سوپ,супа,soppa,σούπα,zupa,суп,çorba
+life.restaurant,side dish,配菜,سائیڈ ڈش,гарнитура,tillbehör,συνοδευτικό,dodatek,гарнир,garnitür
+life.restaurant,reserve a table,订位,میز بُک کرنا,резервирам маса,boka bord,κλείνω τραπέζι,zarezerwować stolik,заказать столик,masa ayırtmak
+life.restaurant,window table,靠窗座位,کھڑکی کے پاس میز,маса до прозореца,bord vid fönstret,τραπέζι δίπλα στο παράθυρο,stolik przy oknie,столик у окна,cam kenarı masası
+life.restaurant,refill,续杯,دوبارہ بھرنا,допълване,påfyllning,ξαναγέμισμα,dolewka,добавка,ikinci doldurma
+life.restaurant,portion,份量,حصہ,порция,portion,μερίδα,porcja,порция еды,porsiyon
+life.restaurant,vegetarian dish,素食菜,سبزی کا کھانا,вегетарианско ястие,vegetarisk rätt,χορτοφαγικό πιάτο,danie wegetariańskie,вегетарианское блюдо,vejetaryen yemek
+life.restaurant,less salt,少盐,کم نمک,по-малко сол,mindre salt,λιγότερο αλάτι,mniej soli,поменьше соли,az tuzlu
+life.restaurant,no sugar,不加糖,بغیر چینی,без захар,utan socker,χωρίς ζάχαρη,bez cukru,без сахара,şekersiz
+life.restaurant,extra spicy,特辣,بہت تیز مرچ,много лют,extra stark,πολύ πικάντικο,bardzo ostry,очень острый,çok acılı
+life.restaurant,feast,盛宴,ضیافت,пир,festmåltid,γλέντι,uczta,пир горой,şölen
+life.restaurant,gourmet,美食家,لذیذ کھانوں کا شوقین,гурме,gourmet,γκουρμέ,smakosz,гурман,gurme
+life.restaurant,daily special,今日特餐,آج کی خاص ڈش,ястие на деня,dagens rätt,πιάτο της ημέρας,danie dnia,блюдо дня,günün yemeği
+life.restaurant,utensil,餐具,برتن,прибор,bestick,σκεύος,sztuciec,столовый прибор,çatal bıçak
+life.restaurant,pickle,泡菜,اچار,туршия,saltgurka,τουρσί,ogórek kiszony,маринад,turşu
+life.restaurant,seasoning,调味料,مصالحہ,подправка,krydda,καρύκευμα,przyprawa,приправа,baharat
+study.calendar,afternoon,下午,دوپہر کے بعد,следобед,eftermiddag,απόγευμα,popołudnie,вторая половина дня,öğleden sonra
+study.calendar,annual,每年的,سالانہ,годишен,årlig,ετήσιος,doroczny,ежегодный,yıllık
+study.calendar,century,世纪,صدی,век,århundrade,αιώνας,stulecie,столетие,yüzyıl
+study.calendar,daily,每天,روزانہ,ежедневен,daglig,καθημερινός,codzienny,ежедневный,günlük
+study.calendar,dawn,黎明,فجر کا وقت,зора,gryning,χαραυγή,świt,рассвет,şafak
+study.calendar,decade,十年,دہائی,десетилетие,decennium,δεκαετία,dekada,десятилетие,on yıl
+study.calendar,evening,晚上,شام,вечер,kväll,βράδυ,wieczór,вечер,akşam
+study.calendar,fortnight,两星期,پندرہ دن,две седмици,fjorton dagar,δεκαπενθήμερο,dwa tygodnie,две недели,iki hafta
+study.calendar,leap year,闰年,لیپ کا سال,високосна година,skottår,δίσεκτο έτος,rok przestępny,високосный год,artık yıl
+study.calendar,midday,正午,دوپہر,обед,middag,μεσημέρι,południe,полдень,öğle vakti
+study.calendar,millennium,千年,ہزاریہ,хилядолетие,årtusende,χιλιετία,tysiąclecie,тысячелетие,bin yıl
+study.calendar,monthly,每月,ماہانہ,месечен,månatlig,μηνιαίος,miesięczny,ежемесячный,aylık
+study.calendar,morning,早上,صبح,сутрин,morgon,πρωί,rano,утро,sabah
+study.calendar,New Year,新年,نیا سال,Нова година,nyår,Πρωτοχρονιά,Nowy Rok,Новый год,yılbaşı
+study.calendar,next week,下周,اگلا ہفتہ,следващата седмица,nästa vecka,την επόμενη εβδομάδα,w przyszłym tygodniu,на следующей неделе,gelecek hafta
+study.calendar,last week,上周,پچھلا ہفتہ,миналата седмица,förra veckan,την περασμένη εβδομάδα,w zeszłym tygodniu,на прошлой неделе,geçen hafta
+study.calendar,night,夜晚,رات,нощ,natt,νύχτα,noc,ночь,gece
+study.calendar,quarter,季度,سہ ماہی,тримесечие,kvartal,τρίμηνο,kwartał,квартал,çeyrek yıl
+study.calendar,sunrise,日出,طلوع آفتاب,изгрев,soluppgång,ανατολή,wschód słońca,восход,gün doğumu
+study.calendar,sunset,日落,غروب آفتاب,залез,solnedgång,ηλιοβασίλεμα,zachód słońca,закат,gün batımı
+study.calendar,weekday,工作日,ہفتے کا دن,делничен ден,vardag,καθημερινή,dzień roboczy,будний день,hafta içi
+study.calendar,weekly,每周,ہفتہ وار,седмичен,veckovis,εβδομαδιαίος,tygodniowy,еженедельный,haftalık
+study.calendar,yearly,每年,سالانہ بنیاد پر,ежегодно,årligen,ετησίως,rocznie,ежегодно,her yıl
+study.calendar,twilight,黄昏,شفق,здрач,skymning,λυκόφως,zmierzch,сумерки,alacakaranlık
+study.calendar,Eid al-Adha,宰牲节,عید الاضحیٰ,Курбан Байрам,Eid al-Adha,Εΐντ αλ-Άντχα,Id al-Adha,Курбан-байрам,Kurban Bayramı
+study.calendar,Eid al-Fitr,开斋节,عید الفطر,Рамазан Байрам,Eid al-Fitr,Εΐντ αλ-Φιτρ,Id al-Fitr,Ураза-байрам,Ramazan Bayramı
+study.calendar,Hijri calendar,伊斯兰历,ہجری تقویم,хиджра календар,hijrikalender,ημερολόγιο Εγίρας,kalendarz hidżry,календарь хиджры,hicri takvim
+life.shopping,checkout,结账,ادائیگی کاؤنٹر,каса,kassa,ταμείο,kasa,касса,kasa çıkışı
+life.shopping,coupon,优惠券,کوپن,купон,kupong,κουπόνι,kupon,купон,kupon
+life.shopping,defective,有缺陷,خراب,дефектен,felaktig,ελαττωματικός,wadliwy,бракованный,kusurlu
+life.shopping,exchange,换货,تبدیل کرنا,замяна,byte,ανταλλαγή,wymiana,обмен товара,değişim
+life.shopping,in stock,有货,دستیاب,налично,i lager,σε απόθεμα,dostępny,в наличии,stokta
+life.shopping,out of stock,缺货,ختم ہو گیا,изчерпан,slut i lager,εξαντλημένο,brak towaru,нет в наличии,stokta yok
+life.shopping,invoice,发票,بل,фактура,faktura,τιμολόγιο,faktura,счёт-фактура,fatura
+life.shopping,markdown,降价,قیمت میں کمی,намаление,prisnedsättning,μείωση τιμής,obniżka,уценка,indirim
+life.shopping,price tag,价签,قیمت کی پرچی,етикет с цена,prislapp,ετικέτα τιμής,metka cenowa,ценник,fiyat etiketi
+life.shopping,purchase,购买,خریداری,покупка,inköp,αγορά,zakup,покупка товара,satın alma
+life.shopping,queue,排队,قطار,опашка,kö,ουρά,kolejka,очередь,sıra
+life.shopping,retail,零售,پرچون,търговия на дребно,detaljhandel,λιανική,handel detaliczny,розница,perakende
+life.shopping,second hand,二手,پرانا استعمال شدہ,втора употреба,begagnad,μεταχειρισμένος,używany,подержанный,ikinci el
+life.shopping,shopping bag,购物袋,خریداری کا تھیلا,чанта за пазар,shoppingkasse,τσάντα αγορών,torba na zakupy,пакет для покупок,alışveriş torbası
+life.shopping,tax,税,ٹیکس,данък,skatt,φόρος,podatek,налог,vergi
+life.shopping,voucher,代金券,واؤچر,ваучер,presentkort,δωροεπιταγή,bon,ваучер на скидку,hediye çeki
+life.shopping,warranty,保修,ضمانت,гаранция,garanti,εγγύηση,gwarancja,гарантия,garanti belgesi
+life.shopping,wholesale,批发,تھوک,на едро,grossist,χονδρική,hurt,опт,toptan
+life.shopping,total price,总价,کل قیمت,обща цена,totalpris,συνολική τιμή,cena całkowita,общая цена,toplam fiyat
+life.shopping,new arrival,新品,نیا آنے والا مال,новост,nyhet,νέα άφιξη,nowość,новинка,yeni ürün
+life.shopping,cash on delivery,货到付款,ڈیلیوری پر ادائیگی,наложен платеж,postförskott,αντικαταβολή,płatność przy odbiorze,наложенный платёж,kapıda ödeme
+life.shopping,installment,分期付款,قسط,вноска,delbetalning,δόση,rata,рассрочка,taksit
+life.shopping,haggling,讨价还价,بھاؤ تاؤ,пазарене,prutande,παζάρεμα,targowanie się,торг,pazarlık
+life.shopping,clearance,清仓,کلیئرنس سیل,разпродажба,utförsäljning,ξεπούλημα,wyprzedaż,распродажа остатков,stok eritme
+life.family_traits,cousin,堂兄弟姐妹,کزن,братовчед,kusin,ξάδελφος,kuzyn,двоюродный брат,kuzen
+life.relationships,cousin,堂兄弟姐妹,کزن,братовчед,kusin,ξάδελφος,kuzyn,двоюродный брат,kuzen
+life.relationships,ancestor,祖先,آباؤ اجداد,предшественик,förfader,πρόγονος,przodek,предок,ata
+life.relationships,anniversary,周年纪念,سالگرہ کی تقریب,годишнина,årsdag,επέτειος,rocznica,годовщина,yıl dönümü
+life.relationships,best friend,最好的朋友,بہترین دوست,най-добър приятел,bästa vän,καλύτερος φίλος,najlepszy przyjaciel,лучший друг,en iyi arkadaş
+life.relationships,birthday,生日,سالگرہ,рожден ден,födelsedag,γενέθλια,urodziny,день рождения,doğum günü
+life.relationships,bride,新娘,دلہن,булка,brud,νύφη,panna młoda,невеста,gelin
+life.relationships,daughter-in-law,儿媳,بہو,снаха,svärdotter,,synowa,невестка,
+life.relationships,descendant,后代,اولاد در اولاد,потомък,ättling,απόγονος,potomek,потомок,torun
+life.relationships,elder brother,哥哥,بڑا بھائی,по-голям брат,storebror,μεγάλος αδελφός,starszy brat,старший брат,ağabey
+life.relationships,elder sister,姐姐,بڑی بہن,по-голяма сестра,storasyster,μεγάλη αδελφή,starsza siostra,старшая сестра,abla
+life.relationships,father-in-law,岳父,سسر,свекър,svärfar,πεθερός,teść,тесть,kayınpeder
+life.relationships,gift,礼物,تحفہ,подарък,present,δώρο,prezent,подарок,hediye
+life.relationships,granddaughter,孙女,پوتی,внучка,,εγγονή,wnuczka,внучка,kız torun
+life.relationships,grandson,孙子,پوتا,внук,,εγγονός,wnuk,внук,erkek torun
+life.relationships,groom,新郎,دولہا,младоженец,brudgum,γαμπρός,pan młody,жених,damat adayı
+life.relationships,mother-in-law,岳母,ساس,свекърва,svärmor,πεθερά,teściowa,тёща,kayınvalide
+life.relationships,newborn,新生儿,نومولود,новородено,nyfödd,νεογέννητο,noworodek,новорождённый,yenidoğan
+life.relationships,sibling,兄弟姐妹,بہن بھائی,брат или сестра,syskon,αδελφός ή αδελφή,rodzeństwo,брат или сестра,kardeş
+life.relationships,sister-in-law,嫂子,بھابھی,балдъза,svägerska,κουνιάδα,szwagierka,золовка,elti
+life.relationships,son-in-law,女婿,داماد,зет,svärson,γαμπρός της κόρης,zięć,зять,damat
+life.relationships,stepfather,继父,سوتیلا باپ,втори баща,styvfar,πατριός,ojczym,отчим,üvey baba
+life.relationships,stepmother,继母,سوتیلی ماں,мащеха,styvmor,μητριά,macocha,мачеха,üvey anne
+life.relationships,teenager,青少年,نوجوان,тийнейджър,tonåring,έφηβος,nastolatek,подросток,ergen
+life.relationships,toddler,幼儿,ننھا بچہ,прохождащо дете,småbarn,νήπιο,maluch,малыш,yeni yürüyen çocuk
+life.relationships,wedding,婚礼,شادی,сватба,bröllop,γάμος,wesele,свадьба,düğün
+life.relationships,younger brother,弟弟,چھوٹا بھائی,по-малък брат,lillebror,μικρός αδελφός,młodszy brat,младший брат,küçük erkek kardeş
+life.relationships,younger sister,妹妹,چھوٹی بہن,по-малка сестра,lillasyster,μικρή αδελφή,młodsza siostra,младшая сестра,küçük kız kardeş
+life.relationships,engagement,订婚,منگنی,годеж,förlovning,αρραβώνας,zaręczyny,помолвка,nişan
+life.relationships,invitation,邀请函,دعوت نامہ,покана,inbjudan,πρόσκληση,zaproszenie,приглашение,davetiye
+life.relationships,guardian,监护人,سرپرست,настойник,vårdnadshavare,κηδεμόνας,opiekun,опекун,vasi
+life.relationships,roommate,室友,ہم کمرہ,съквартирант,rumskamrat,συγκάτοικος,współlokator,сосед по комнате,oda arkadaşı
