@@ -1,0 +1,88 @@
+"""Words for core1_build.py: code -> (script, {section: 'w1|w2|...' in the order of EN})."""
+L = lambda *a: dict(zip(('greet', 'feelings', 'adjectives', 'opposites', 'routine', 'routine_rest'), a))
+DATA = {
+ 'pl': ('Latn', L(
+  'cześć|hej|pa|do widzenia|dzień dobry|miłego popołudnia|dobry wieczór|dobranoc|jak się masz|miło cię poznać|proszę|dziękuję|dzięki|nie ma za co|przepraszam|proszę wybaczyć|do zobaczenia|trzymaj się|miłego dnia|witaj|drogi|pan|przepraszać|zapraszać',
+  'zły|niespokojny|znudzony|spokojny|pewny siebie|zdezorientowany|ciekawy|zawstydzony|podekscytowany|wdzięczny|winny|szczęśliwy|tęskniący za domem|zazdrosny|samotny|zdenerwowany|dumny|smutny|przestraszony|nieśmiały|zaskoczony|zmęczony|zmartwiony|zestresowany',
+  'piękny|nudny|zajęty|tani|mądry|niebezpieczny|trudny|wczesny|łatwy|drogi|sławny|zdrowy|uczciwy|ważny|interesujący|spóźniony|leniwy|uprzejmy|gotowy|bezpieczny|prosty|przydatny',
+  'zawsze|nigdy|zaczynać|kończyć|duży|mały|czysty|brudny|zamknięty|otwarty|zimny|gorący|ciemny|dzień|noc|daleko|blisko|przód|tył|wysoki|niski|w środku|na zewnątrz|w górę|w dół|prawda|fałsz|wygrywać|przegrywać|silny',
+  'budzik|pora snu|obowiązek domowy|dojazd do pracy|sprawunek|wieczór|zakupy spożywcze|spotkanie|poranek|plan|przygotowywać|czytać|rutyna|harmonogram|przekąska|uczyć się|sprzątać|budzić się|spacerować|myć|pisać|termin',
+  'torba|szczotka|zegar|ubrania|kawa|grzebień|pić|ćwiczenia|kurtka|klucze|pranie|drzemka|biuro|telefon|buty|prysznic|spać|skarpetki|ręcznik|portfel|woda|ruch uliczny|autobus')),
+ 'ur': ('Arab', L(
+  'ہیلو|ہائے|الوداع|خدا حافظ|صبح بخیر|دوپہر بخیر|شام بخیر|شب بخیر|آپ کیسے ہیں|آپ سے مل کر خوشی ہوئی|براہ مہربانی|آپ کا شکریہ|شکریہ|کوئی بات نہیں|معاف کیجیے|معذرت|پھر ملیں گے|اپنا خیال رکھیں|آپ کا دن اچھا گزرے|خوش آمدید|عزیز|جناب|معافی مانگنا|مدعو کرنا',
+  'غصے میں|پریشان|اکتایا ہوا|پرسکون|پراعتماد|الجھا ہوا|متجسس|شرمندہ|پرجوش|شکر گزار|مجرم|خوش|وطن کی یاد میں|حسد کرنے والا|تنہا|گھبرایا ہوا|فخر کرنے والا|اداس|خوفزدہ|شرمیلا|حیران|تھکا ہوا|فکرمند|ذہنی دباؤ میں',
+  'خوبصورت|اکتا دینے والا|مصروف|سستا|ہوشیار|خطرناک|مشکل|جلدی|آسان|مہنگا|مشہور|صحت مند|ایماندار|اہم|دلچسپ|دیر سے|سست|مہذب|تیار|محفوظ|سادہ|مفید',
+  'ہمیشہ|کبھی نہیں|شروع کرنا|ختم کرنا|بڑا|چھوٹا|صاف|گندا|بند|کھلا|ٹھنڈا|گرم|اندھیرا|دن|رات|دور|قریب|آگے|پیچھے|اونچا|نیچا|اندر|باہر|اوپر|نیچے|سچ|جھوٹ|جیتنا|ہارنا|مضبوط',
+  'الارم|سونے کا وقت|گھریلو کام|آنا جانا|کام سے باہر جانا|شام|گروسری|ملاقات|صبح|منصوبہ|تیاری کرنا|پڑھنا|معمول|شیڈول|ہلکا ناشتہ|مطالعہ کرنا|صفائی کرنا|جاگنا|چہل قدمی کرنا|دھونا|لکھنا|آخری تاریخ',
+  'تھیلا|برش|گھڑی|کپڑے|کافی|کنگھی|پینا|ورزش|جیکٹ|چابیاں|دھلائی کے کپڑے|جھپکی|دفتر|فون|جوتے|شاور|سونا|موزے|تولیہ|بٹوہ|پانی|ٹریفک|بس')),
+ 'bg': ('Cyrl', L(
+  'здравей|здрасти|чао|довиждане|добро утро|добър ден|добър вечер|лека нощ|как си|приятно ми е|моля|благодаря|мерси|няма за какво|съжалявам|извинете|до скоро|пази се|приятен ден|добре дошъл|скъп|господин|извинявам се|каня',
+  'ядосан|тревожен|отегчен|спокоен|уверен|объркан|любопитен|смутен|развълнуван|благодарен|виновен|щастлив|носталгичен|ревнив|самотен|нервен|горд|тъжен|уплашен|срамежлив|изненадан|уморен|загрижен|стресиран',
+  'красив|скучен|зает|евтин|умен|опасен|труден|ранен|лесен|скъп|известен|здрав|честен|важен|интересен|късен|мързелив|учтив|готов|безопасен|прост|полезен',
+  'винаги|никога|започвам|завършвам|голям|малък|чист|мръсен|затворен|отворен|студен|горещ|тъмен|ден|нощ|далече|близо|отпред|отзад|висок|нисък|вътре|вън|нагоре|надолу|вярно|невярно|печеля|губя|силен',
+  'будилник|час за лягане|домакинска работа|пътуване до работа|поръчка|вечер|хранителни продукти|среща|сутрин|план|подготвям|чета|рутина|график|закуска|уча|подреждам|събуждам се|разхождам се|мия|пиша|краен срок',
+  'чанта|четка|часовник|дрехи|кафе|гребен|пия|упражнение|яке|ключове|пране|дрямка|офис|телефон|обувки|душ|спя|чорапи|кърпа|портфейл|вода|трафик|автобус')),
+ 'sv': ('Latn', L(
+  'hej|tjena|hejdå|adjö|god morgon|god eftermiddag|god kväll|god natt|hur mår du|trevligt att träffas|snälla|tack|tack så mycket|varsågod|förlåt|ursäkta|vi ses|ta hand om dig|ha en bra dag|välkommen|kära|herre|be om ursäkt|bjuda in',
+  'arg|orolig|uttråkad|lugn|självsäker|förvirrad|nyfiken|generad|upphetsad|tacksam|skyldig|glad|hemlängtan|svartsjuk|ensam|nervös|stolt|ledsen|rädd|blyg|förvånad|trött|bekymrad|stressad',
+  'vacker|tråkig|upptagen|billig|klok|farlig|svår|tidig|lätt|dyr|berömd|frisk|ärlig|viktig|intressant|sen|lat|artig|redo|säker|enkel|användbar',
+  'alltid|aldrig|börja|sluta|stor|liten|ren|smutsig|stängd|öppen|kall|het|mörk|dag|natt|långt|nära|fram|bak|hög|låg|inne|ute|upp|ner|sant|falskt|vinna|förlora|stark',
+  'väckarklocka|läggdags|syssla|pendling|ärende|kväll|matvaror|möte|morgon|plan|förbereda|läsa|rutin|schema|mellanmål|studera|städa|vakna|promenera|tvätta|skriva|deadline',
+  'väska|borste|klocka|kläder|kaffe|kam|dricka|motion|jacka|nycklar|tvätt|tupplur|kontor|telefon|skor|dusch|sova|strumpor|handduk|plånbok|vatten|trafik|buss')),
+ 'zh': ('Hans', L(
+  '你好|嗨|拜拜|再见|早上好|下午好|晚上好|晚安|你好吗|很高兴认识你|请|谢谢你|谢谢|不客气|对不起|劳驾|回头见|保重|祝你今天愉快|欢迎|亲爱的|先生|道歉|邀请',
+  '生气|焦虑|无聊|平静|自信|困惑|好奇|尴尬|兴奋|感激|内疚|开心|想家|嫉妒|孤独|紧张|自豪|难过|害怕|害羞|惊讶|疲倦|担心|压力大',
+  '美丽|乏味|忙碌|便宜|聪明|危险|困难|早|容易|昂贵|著名|健康|诚实|重要|有趣|晚|懒惰|有礼貌|准备好|安全|简单|有用',
+  '总是|从不|开始|结束|大|小|干净|脏|关着的|开着的|冷|热|黑暗|白天|夜晚|远|近|前面|后面|高|低|里面|外面|上|下|真|假|赢|输|强',
+  '闹钟|就寝时间|家务|通勤|跑腿|傍晚|杂货|会议|早晨|计划|准备|阅读|日常|日程|零食|学习|整理|醒来|散步|洗|写|截止日期',
+  '包|刷子|时钟|衣服|咖啡|梳子|喝|锻炼|夹克|钥匙|洗衣|小憩|办公室|手机|鞋|淋浴|睡觉|袜子|毛巾|钱包|水|交通|公交车')),
+ 'el': ('Grek', L(
+  'γεια σας|γεια|τα λέμε|αντίο|καλημέρα|καλό απόγευμα|καλησπέρα|καληνύχτα|τι κάνεις|χάρηκα για τη γνωριμία|παρακαλώ|ευχαριστώ|ευχαριστώ πολύ|τίποτα|συγγνώμη|με συγχωρείτε|τα λέμε αργότερα|να προσέχεις|καλή σου μέρα|καλώς ήρθες|αγαπητέ|κύριε|ζητώ συγγνώμη|προσκαλώ',
+  'θυμωμένος|ανήσυχος|βαριεστημένος|ήρεμος|σίγουρος για τον εαυτό του|μπερδεμένος|περίεργος|αμήχανος|ενθουσιασμένος|ευγνώμων|ένοχος|χαρούμενος|νοσταλγός|ζηλιάρης|μοναχικός|νευρικός|περήφανος|λυπημένος|φοβισμένος|ντροπαλός|έκπληκτος|κουρασμένος|προβληματισμένος|αγχωμένος',
+  'όμορφος|βαρετός|απασχολημένος|φθηνός|έξυπνος|επικίνδυνος|δύσκολος|νωρίς|εύκολος|ακριβός|διάσημος|υγιής|έντιμος|σημαντικός|ενδιαφέρων|αργά|τεμπέλης|ευγενικός|έτοιμος|ασφαλής|απλός|χρήσιμος',
+  'πάντα|ποτέ|αρχίζω|τελειώνω|μεγάλος|μικρός|καθαρός|βρώμικος|κλειστός|ανοιχτός|κρύος|ζεστός|σκοτεινός|μέρα|νύχτα|μακριά|κοντά|μπροστά|πίσω|ψηλός|χαμηλός|μέσα|έξω|πάνω|κάτω|αλήθεια|ψέμα|κερδίζω|χάνω|δυνατός',
+  'ξυπνητήρι|ώρα για ύπνο|δουλειά του σπιτιού|μετακίνηση προς τη δουλειά|θέλημα|βράδυ|ψώνια τροφίμων|συνάντηση|πρωί|σχέδιο|προετοιμάζω|διαβάζω|ρουτίνα|πρόγραμμα|σνακ|μελετώ|τακτοποιώ|ξυπνάω|περπατάω|πλένω|γράφω|προθεσμία',
+  'τσάντα|βούρτσα|ρολόι|ρούχα|καφές|χτένα|πίνω|άσκηση|μπουφάν|κλειδιά|μπουγάδα|υπνάκος|γραφείο|τηλέφωνο|παπούτσια|ντους|κοιμάμαι|κάλτσες|πετσέτα|πορτοφόλι|νερό|κίνηση|λεωφορείο')),
+ 'ru': ('Cyrl', L(
+  'здравствуйте|привет|пока|до свидания|доброе утро|добрый день|добрый вечер|спокойной ночи|как дела|приятно познакомиться|пожалуйста|спасибо|благодарю|не за что|извините|прошу прощения|до встречи|береги себя|хорошего дня|добро пожаловать|дорогой|господин|извиняться|приглашать',
+  'сердитый|тревожный|скучающий|спокойный|уверенный|растерянный|любопытный|смущённый|взволнованный|благодарный|виноватый|счастливый|тоскующий по дому|ревнивый|одинокий|нервный|гордый|грустный|испуганный|застенчивый|удивлённый|уставший|обеспокоенный|напряжённый',
+  'красивый|скучный|занятой|дешёвый|умный|опасный|трудный|ранний|лёгкий|дорогой|известный|здоровый|честный|важный|интересный|поздний|ленивый|вежливый|готовый|безопасный|простой|полезный',
+  'всегда|никогда|начинать|заканчивать|большой|маленький|чистый|грязный|закрытый|открытый|холодный|горячий|тёмный|день|ночь|далеко|близко|перед|зад|высокий|низкий|внутри|снаружи|вверх|вниз|правда|ложь|выигрывать|проигрывать|сильный',
+  'будильник|время ко сну|домашнее дело|дорога на работу|поручение|вечер|продукты|встреча|утро|план|готовить|читать|распорядок|расписание|перекус|учиться|убирать|просыпаться|гулять|мыть|писать|срок',
+  'сумка|щётка|часы|одежда|кофе|расчёска|пить|зарядка|куртка|ключи|стирка|короткий сон|офис|телефон|обувь|душ|спать|носки|полотенце|кошелёк|вода|пробки|автобус')),
+ 'tr': ('Latn', L(
+  'merhaba|selam|hoşça kal|güle güle|günaydın|tünaydın|iyi akşamlar|iyi geceler|nasılsın|tanıştığımıza memnun oldum|lütfen|teşekkür ederim|sağ ol|rica ederim|üzgünüm|affedersiniz|görüşürüz|kendine iyi bak|iyi günler|hoş geldin|sevgili|bay|özür dilemek|davet etmek',
+  'kızgın|endişeli|sıkılmış|sakin|kendinden emin|şaşkın|meraklı|utanmış|heyecanlı|minnettar|suçlu|mutlu|özlem duyan|kıskanç|yalnız|gergin|gururlu|üzgün|korkmuş|utangaç|şaşırmış|yorgun|kaygılı|stresli',
+  'güzel|sıkıcı|meşgul|ucuz|akıllı|tehlikeli|zor|erken|kolay|pahalı|ünlü|sağlıklı|dürüst|önemli|ilginç|geç|tembel|kibar|hazır|güvenli|basit|faydalı',
+  'her zaman|asla|başlamak|bitirmek|büyük|küçük|temiz|kirli|kapalı|açık|soğuk|sıcak|karanlık|gündüz|gece|uzak|yakın|ön|arka|yüksek|alçak|içeride|dışarıda|yukarı|aşağı|doğru|yanlış|kazanmak|kaybetmek|güçlü',
+  'çalar saat|yatma vakti|ev işi|işe gidiş geliş|ufak iş|akşam|market alışverişi|toplantı|sabah|plan|hazırlamak|okumak|rutin|program|atıştırmalık|ders çalışmak|toplamak|uyanmak|yürümek|yıkamak|yazmak|son tarih',
+  'çanta|fırça|saat|giysiler|kahve|tarak|içmek|egzersiz|ceket|anahtarlar|çamaşır|şekerleme|ofis|telefon|ayakkabı|duş|uyumak|çorap|havlu|cüzdan|su|trafik|otobüs')),
+ 'fa': ('Arab', L(
+  'سلام|درود|خداحافظ|به امید دیدار|صبح بخیر|بعدازظهر بخیر|عصر بخیر|شب بخیر|حال شما چطور است|از آشنایی با شما خوشحالم|لطفاً|متشکرم|ممنون|خواهش می‌کنم|متأسفم|ببخشید|بعداً می‌بینمت|مراقب خودت باش|روز خوبی داشته باشید|خوش آمدید|عزیز|آقا|عذرخواهی کردن|دعوت کردن',
+  'عصبانی|مضطرب|کسل|آرام|مطمئن|گیج|کنجکاو|شرمنده|هیجان‌زده|سپاسگزار|گناهکار|خوشحال|دلتنگ|حسود|تنها|عصبی|مفتخر|غمگین|ترسیده|خجالتی|متعجب|خسته|نگران|پراسترس',
+  'زیبا|خسته‌کننده|پرمشغله|ارزان|باهوش|خطرناک|سخت|زود|آسان|گران|مشهور|سالم|صادق|مهم|جالب|دیر|تنبل|مؤدب|آماده|امن|ساده|مفید',
+  'همیشه|هرگز|شروع کردن|پایان دادن|بزرگ|کوچک|تمیز|کثیف|بسته|باز|سرد|گرم|تاریک|روز|شب|دور|نزدیک|جلو|عقب|بلند|کم|داخل|بیرون|بالا|پایین|درست|نادرست|بردن|باختن|قوی',
+  'ساعت زنگ‌دار|وقت خواب|کار خانه|رفت‌وآمد|کار بیرون|عصر|خواربار|جلسه|صبح|طرح|آماده کردن|خواندن|روال|زمان‌بندی|میان‌وعده|مطالعه کردن|مرتب کردن|بیدار شدن|قدم زدن|شستن|نوشتن|مهلت',
+  'کیف|برس|ساعت|لباس‌ها|قهوه|شانه|نوشیدن|ورزش|کت|کلیدها|رختشویی|چرت|دفتر کار|تلفن|کفش|دوش|خوابیدن|جوراب|حوله|کیف پول|آب|ترافیک|اتوبوس')),
+ 'es': ('Latn', L(
+  'hola|buenas|chao|adiós|buenos días|buenas tardes|buenas noches|que descanses|cómo estás|mucho gusto|por favor|gracias|muchas gracias|de nada|lo siento|disculpe|hasta luego|cuídate|que tengas un buen día|bienvenido|querido|señor|disculparse|invitar',
+  'enojado|ansioso|aburrido|tranquilo|seguro de sí mismo|confundido|curioso|avergonzado|emocionado|agradecido|culpable|feliz|nostálgico|celoso|solo|nervioso|orgulloso|triste|asustado|tímido|sorprendido|cansado|preocupado|estresado',
+  'hermoso|aburrido|ocupado|barato|inteligente|peligroso|difícil|temprano|fácil|caro|famoso|sano|honesto|importante|interesante|tarde|perezoso|educado|listo|seguro|sencillo|útil',
+  'siempre|nunca|empezar|terminar|grande|pequeño|limpio|sucio|cerrado|abierto|frío|caliente|oscuro|día|noche|lejos|cerca|delante|detrás|alto|bajo|dentro|fuera|arriba|abajo|verdadero|falso|ganar|perder|fuerte',
+  'despertador|hora de dormir|tarea doméstica|trayecto al trabajo|recado|tarde|compras de comida|reunión|mañana|plan|preparar|leer|rutina|horario|merienda|estudiar|ordenar|despertarse|caminar|lavar|escribir|fecha límite',
+  'bolso|cepillo|reloj|ropa|café|peine|beber|ejercicio|chaqueta|llaves|colada|siesta|oficina|teléfono|zapatos|ducha|dormir|calcetines|toalla|cartera|agua|tráfico|autobús')),
+ 'fr': ('Latn', L(
+  'bonjour|salut|ciao|au revoir|bonne matinée|bon après-midi|bonsoir|bonne nuit|comment ça va|enchanté|s\'il vous plaît|merci|merci beaucoup|de rien|désolé|excusez-moi|à plus tard|prends soin de toi|bonne journée|bienvenue|cher|monsieur|s\'excuser|inviter',
+  'en colère|anxieux|ennuyé|calme|confiant|confus|curieux|gêné|excité|reconnaissant|coupable|heureux|nostalgique|jaloux|seul|nerveux|fier|triste|effrayé|timide|surpris|fatigué|inquiet|stressé',
+  'beau|ennuyeux|occupé|bon marché|intelligent|dangereux|difficile|tôt|facile|cher|célèbre|sain|honnête|important|intéressant|tard|paresseux|poli|prêt|sûr|simple|utile',
+  'toujours|jamais|commencer|finir|grand|petit|propre|sale|fermé|ouvert|froid|chaud|sombre|jour|nuit|loin|près|devant|derrière|haut|bas|dedans|dehors|en haut|en bas|vrai|faux|gagner|perdre|fort',
+  'réveil|heure du coucher|corvée|trajet domicile-travail|course|soirée|courses alimentaires|réunion|matin|projet|préparer|lire|routine|emploi du temps|goûter|étudier|ranger|se réveiller|marcher|laver|écrire|date limite',
+  'sac|brosse|horloge|vêtements|café|peigne|boire|exercice|veste|clés|lessive|sieste|bureau|téléphone|chaussures|douche|dormir|chaussettes|serviette|portefeuille|eau|circulation|bus')),
+ 'de': ('Latn', L(
+  'hallo|hi|tschüss|auf Wiedersehen|guten Morgen|guten Tag|guten Abend|gute Nacht|wie geht\'s|freut mich|bitte|danke|vielen Dank|gern geschehen|tut mir leid|Entschuldigung|bis später|pass auf dich auf|schönen Tag noch|willkommen|lieber|Herr|sich entschuldigen|einladen',
+  'wütend|ängstlich|gelangweilt|ruhig|selbstsicher|verwirrt|neugierig|verlegen|aufgeregt|dankbar|schuldig|glücklich|heimwehkrank|eifersüchtig|einsam|nervös|stolz|traurig|erschrocken|schüchtern|überrascht|müde|besorgt|gestresst',
+  'schön|langweilig|beschäftigt|billig|klug|gefährlich|schwierig|früh|leicht|teuer|berühmt|gesund|ehrlich|wichtig|interessant|spät|faul|höflich|bereit|sicher|einfach|nützlich',
+  'immer|nie|anfangen|enden|groß|klein|sauber|schmutzig|geschlossen|offen|kalt|heiß|dunkel|Tag|Nacht|weit|nah|vorne|hinten|hoch|niedrig|drinnen|draußen|oben|unten|wahr|falsch|gewinnen|verlieren|stark',
+  'Wecker|Schlafenszeit|Hausarbeit|Pendeln|Besorgung|Abend|Lebensmitteleinkauf|Besprechung|Morgen|Plan|vorbereiten|lesen|Routine|Zeitplan|Imbiss|lernen|aufräumen|aufwachen|spazieren|waschen|schreiben|Frist',
+  'Tasche|Bürste|Uhr|Kleidung|Kaffee|Kamm|trinken|Sport|Jacke|Schlüssel|Wäsche|Nickerchen|Büro|Telefon|Schuhe|Dusche|schlafen|Socken|Handtuch|Geldbeutel|Wasser|Verkehr|Bus')),
+}

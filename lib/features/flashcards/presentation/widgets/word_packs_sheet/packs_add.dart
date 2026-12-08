@@ -55,9 +55,9 @@ extension _PacksAdd on _WordPacksSheetState {
       mine,
       en,
     ).trim().replaceAll(RegExp(r'[,;\s]+'), '_');
-    // The section the words belong to travels with every card (tag 'sec_<leaf>').
+    // The section the words belong to travels with every card (tag 'sec_<section>').
     final parts = key.split('.');
-    final known = parts.length == 2 ? ref.read(taxonomyProvider).value?.leaf(parts[1]) : null;
+    final known = parts.length == 2 ? ref.read(taxonomyProvider).value?.section(parts[1]) : null;
     final leaf = known?.id;
     final cards = <ImportedCard>[];
     for (final e in learn.branch(key, level: plan.level).entries) {

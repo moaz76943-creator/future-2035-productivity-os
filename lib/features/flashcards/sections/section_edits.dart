@@ -1,7 +1,7 @@
 import 'dart:convert';
 
-/// A section the user made. [parent] is the uid of a group, a section, another custom node,
-/// or 'root' for the top level.
+/// A section the user made. [parent] is 'root' (a top-level card, like a group) or the uid of a
+/// group or of another top-level node of the user's (two levels only).
 class CustomSection {
   const CustomSection({required this.id, required this.parent, required this.title, this.emoji = '📁'});
 
@@ -64,6 +64,32 @@ class SectionEdits {
     merged: merged ?? this.merged,
     nextId: nextId ?? this.nextId,
   );
+
+  /// The edits seen through [move] (today's uid for one saved by an older version, see
+  /// Taxonomy.migrateUid). A title, hide or pin made on a part that was merged into a bigger
+  /// section is dropped (it would change the whole section); merges, order and the parents of
+  /// the user's own sections follow the move. The stored data is not rewritten.
+  SectionEdits migrated(String Function(String uid) move) {
+    bool same(String u) => move(u) == u;
+    List<String> mapped(List<String> l) => {for (final u in l) move(u)}.toList();
+    return SectionEdits(
+      titles: {for (final e in titles.entries) if (same(e.key)) e.key: e.value},
+      hidden: {for (final u in hidden) if (same(u)) u},
+      pinned: [for (final u in pinned) if (same(u)) u],
+      order: {
+        for (final e in order.entries)
+          if (same(e.key)) e.key: mapped(e.value),
+      },
+      custom: [
+        for (final c in custom) CustomSection(id: c.id, parent: move(c.parent), title: c.title, emoji: c.emoji),
+      ],
+      merged: {
+        for (final e in merged.entries)
+          if (move(e.key) != move(e.value)) move(e.key): move(e.value),
+      },
+      nextId: nextId,
+    );
+  }
 
   SectionEdits rename(String uid, String title) {
     final t = {...titles};

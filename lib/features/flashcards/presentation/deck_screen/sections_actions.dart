@@ -151,7 +151,7 @@ extension _DeckSectionActions on _DeckScreenState {
         final target = await _pickSection(exclude: v.uid);
         if (target != null && target != v.uid) _editSections((e) => e.mergeInto(v.uid, target));
       case 'new':
-        await _newSection(v.uid);
+        await _newSection(_trail.isEmpty ? v.uid : _trail.first.uid);
       case 'delete':
         _editSections((e) => e.removeCustom(v.uid));
     }
@@ -164,7 +164,7 @@ extension _DeckSectionActions on _DeckScreenState {
       showDragHandle: true,
       builder: (_) => Consumer(
         builder: (ctx, ref, _) {
-          final edits = ref.watch(sectionEditsProvider).value ?? const SectionEdits();
+          final edits = (ref.watch(sectionEditsProvider).value ?? const SectionEdits()).migrated(d.tax.migrateUid);
           return SafeArea(
             child: Column(
               mainAxisSize: MainAxisSize.min,
@@ -208,9 +208,7 @@ extension _DeckSectionActions on _DeckScreenState {
       ('o:other', context.l10n.sectionsMyWords),
       for (final g in tax.groups)
         for (final s in g.children)
-          for (final l in s.children)
-            if (l.uid != exclude)
-              (l.uid, [name(g), if (s.en != l.en) name(s), name(l)].join(' › ')),
+          if (s.uid != exclude) (s.uid, '${name(g)} › ${name(s)}'),
       for (final c in edits.custom)
         if (c.uid != exclude) (c.uid, edits.titles[c.uid] ?? c.title),
     ];

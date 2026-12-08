@@ -2,10 +2,11 @@ import 'dart:convert';
 
 import 'package:flutter/services.dart' show rootBundle;
 
-enum SecKind { group, section, leaf, custom, other }
+enum SecKind { group, section, custom, other }
 
-/// One node of the fixed section tree (group -> section -> leaf) or a node the user made.
-/// [uid] is unique across kinds ('g:home', 's:kitchen', 'l:kitchen_dishes', 'c:u3').
+/// One node of the fixed two-level tree (group -> section) or a node the user made.
+/// [uid] is unique across kinds ('g:home', 'l:kitchen', 'c:u3'); sections keep the 'l:' prefix
+/// they had as leaves, so edits saved by older versions still find them.
 class SecNode {
   const SecNode({
     required this.kind,
@@ -21,24 +22,21 @@ class SecNode {
   final String emoji;
   final List<SecNode> children;
 
-  String get uid => '${kind.name.substring(0, 1)}:$id';
+  String get uid => '${kind == SecKind.section ? 'l' : kind.name.substring(0, 1)}:$id';
 
   /// Nodes that hold words of their own (a card can sit in them).
-  bool get holdsWords => kind == SecKind.leaf || kind == SecKind.custom || kind == SecKind.other;
+  bool get holdsWords => kind != SecKind.group;
 }
 
 /// The fixed, language-independent section system (assets/taxonomy/*.json, built by
 /// tool/taxonomy/build.py). Pack keys are 'oldBranch.concept'; [remapKey] turns them into
-/// 'group.leaf.concept', the same for every language.
+/// 'group.section.concept', the same for every language.
 class Taxonomy {
-  Taxonomy._(this.groups, this._defaults, this._split) {
+  Taxonomy._(this.groups, this._defaults, this._split, this._legacy, this._oldSections) {
     for (final g in groups) {
       for (final s in g.children) {
-        for (final l in s.children) {
-          _leafGroup[l.id] = g.id;
-          _leaves[l.id] = l;
-          _byUid[l.uid] = l;
-        }
+        _sectionGroup[s.id] = g.id;
+        _sections[s.id] = s;
         _byUid[s.uid] = s;
       }
       _byUid[g.uid] = g;
@@ -48,8 +46,14 @@ class Taxonomy {
   final List<SecNode> groups;
   final Map<String, String> _defaults;
   final Map<String, Map<String, String>> _split;
-  final _leafGroup = <String, String>{};
-  final _leaves = <String, SecNode>{};
+
+  /// Ids of the earlier 3-level tree: leaf id -> the section it was merged into.
+  final Map<String, String> _legacy;
+
+  /// Earlier middle level: old section id -> its group id.
+  final Map<String, String> _oldSections;
+  final _sectionGroup = <String, String>{};
+  final _sections = <String, SecNode>{};
   final _byUid = <String, SecNode>{};
 
   static Taxonomy parse(String sectionsJson, String aliasJson) {
@@ -62,24 +66,24 @@ class Taxonomy {
       emoji: '${m['emoji']}',
       children: kids,
     );
+    Map<String, String> strings(Object? v) => {
+      if (v is Map<String, dynamic>) for (final e in v.entries) e.key: '${e.value}',
+    };
     final groups = [
       for (final g in (t['groups'] as List<dynamic>).cast<Map<String, dynamic>>())
         node(SecKind.group, g, [
           for (final s in (g['sections'] as List<dynamic>).cast<Map<String, dynamic>>())
-            node(SecKind.section, s, [
-              for (final l in (s['leaves'] as List<dynamic>).cast<Map<String, dynamic>>()) node(SecKind.leaf, l, const []),
-            ]),
+            node(SecKind.section, s, const []),
         ]),
     ];
     return Taxonomy._(
       groups,
-      {for (final e in (a['defaults'] as Map<String, dynamic>).entries) e.key: '${e.value}'},
+      strings(a['defaults']),
       {
-        for (final e in (a['split'] as Map<String, dynamic>).entries)
-          e.key: {
-            for (final c in (e.value as Map<String, dynamic>).entries) c.key: '${c.value}',
-          },
+        for (final e in (a['split'] as Map<String, dynamic>).entries) e.key: strings(e.value),
       },
+      strings(a['leaves']),
+      strings(a['oldSections']),
     );
   }
 
@@ -88,14 +92,29 @@ class Taxonomy {
     await rootBundle.loadString('assets/taxonomy/alias.json'),
   );
 
-  SecNode? leaf(String id) => _leaves[id];
+  /// The section with this id; ids of the earlier leaf level count as the section they joined.
+  SecNode? section(String id) => _sections[canonicalId(id)];
 
-  /// Any fixed node by its uid ('g:home', 's:kitchen', 'l:kitchen_dishes').
+  /// [id] of a section as it is today (an old leaf id becomes the section that absorbed it).
+  String canonicalId(String id) => _sections.containsKey(id) ? id : (_legacy[id] ?? id);
+
+  /// Any fixed node by its uid ('g:home', 'l:kitchen').
   SecNode? byUid(String uid) => _byUid[uid];
 
-  String? groupOfLeaf(String leafId) => _leafGroup[leafId];
+  String? groupOfSection(String id) => _sectionGroup[canonicalId(id)];
 
-  /// Old key 'life.kitchen.bowl' -> 'home.kitchen_dishes.bowl'. Keys of branches the taxonomy
+  /// Today's uid for a uid saved by an older version ('l:bathroom' -> 'l:bedroom_bath'); a
+  /// removed middle level ('s:kitchen') maps to its group ('g:home'); anything else is unchanged.
+  String migrateUid(String uid) {
+    if (uid.startsWith('l:')) return 'l:${canonicalId(uid.substring(2))}';
+    if (uid.startsWith('s:')) {
+      final g = _oldSections[uid.substring(2)];
+      return g == null ? uid : 'g:$g';
+    }
+    return uid;
+  }
+
+  /// Old key 'life.kitchen.bowl' -> 'home.kitchen.bowl'. Keys of branches the taxonomy
   /// does not know (list packs) are returned unchanged.
   String remapKey(String key) {
     final dot = key.lastIndexOf('.');
@@ -104,38 +123,36 @@ class Taxonomy {
     final cid = key.substring(dot + 1);
     final fallback = _defaults[branch];
     if (fallback == null) return key;
-    final leaf = _split[branch]?[cid] ?? fallback;
-    final group = _leafGroup[leaf];
-    return group == null ? key : '$group.$leaf.$cid';
+    final section = _split[branch]?[cid] ?? fallback;
+    final group = _sectionGroup[section];
+    return group == null ? key : '$group.$section.$cid';
   }
 
-  /// Leaf id of a (new or old) pack key, or null for keys outside the taxonomy.
-  String? leafOfKey(String key) {
+  /// Section id of a (new or old) pack key, or null for keys outside the taxonomy.
+  String? sectionOfKey(String key) {
     final parts = key.split('.');
-    if (parts.length >= 3 && _leaves.containsKey(parts[1]) && _leafGroup[parts[1]] == parts[0]) {
-      return parts[1];
+    if (parts.length >= 3) {
+      final id = canonicalId(parts[1]);
+      if (_sectionGroup[id] == parts[0]) return id;
     }
     final mapped = remapKey(key);
     return mapped == key ? null : mapped.split('.')[1];
   }
 
-  /// Titles of one language by id ('home', 'home.kitchen_dishes') from its English-keyed names;
+  /// Titles of one language by id ('home', 'home.kitchen') from its English-keyed names;
   /// titles it lacks are left out (the English pack's title is the fallback).
   Map<String, String> localTitles(Map<String, String> byEnglish) => {
     for (final g in groups) ...{
       g.id: ?byEnglish[g.en],
-      for (final s in g.children)
-        for (final l in s.children)
-          '${g.id}.${l.id}': ?byEnglish[l.en],
+      for (final s in g.children) '${g.id}.${s.id}': ?byEnglish[s.en],
     },
   };
 
-  /// English titles by id ('home', 'home.kitchen_dishes'), the fallback for every language.
+  /// English titles by id ('home', 'home.kitchen'), the fallback for every language.
   Map<String, String> get englishNames => {
     for (final g in groups) ...{
       g.id: g.en,
-      for (final s in g.children)
-        for (final l in s.children) '${g.id}.${l.id}': l.en,
+      for (final s in g.children) '${g.id}.${s.id}': s.en,
     },
   };
 }

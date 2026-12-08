@@ -1,137 +1,103 @@
-"""The section tree: group -> section -> leaf.  Pack keys stay 'group.leaf.concept' (two
-dotted levels before the concept id), so old apps still read the packs; the middle level
-(section) lives only in sections.json.  Titles are English (fallback for every language)."""
+"""The section tree: group -> section (two levels).  A section holds words directly; it is built by
+merging the old 'leaf' ids that spec_rules.py still uses.  Pack keys are 'group.section.concept'.
+Titles are English (fallback for every language).  Section ids that equal an old leaf id keep it."""
 
-# (group, title, emoji, [(section, title, emoji, [(leaf, title, emoji), ...]), ...])
+# (group, title, emoji, [(section, title, emoji, [old leaf ids merged into it]), ...])
 TREE = [
  ('basics', 'Basics & Phrases', '👋', [
-  ('greet', 'Greetings & manners', '🤝', [
-   ('greetings', 'Greetings', '👋'), ('thanks_sorry', 'Thanks & sorry', '🙏'),
-   ('etiquette', 'Etiquette', '🎩'), ('manner_traits', 'Polite character', '😊'),
-   ('talk_verbs', 'Speaking politely', '💬')]),
-  ('polite', 'Polite phrases', '💌', [
-   ('polite_thanks', 'Thanking', '🌸'), ('polite_requests', 'Asking kindly', '🙋'),
-   ('polite_closings', 'Wishes & closings', '✉️'), ('polite_replies', 'Answers & apologies', '💭')]),
-  ('asking', 'Questions & pronouns', '❓', [
-   ('question_words', 'Question words', '❓'), ('pronouns', 'Pronouns', '👤')]),
+  ('greet', 'Greetings & manners', '🤝', ['greetings', 'thanks_sorry', 'etiquette']),
+  ('polite_ask', 'Polite phrases', '🙋', ['polite_thanks', 'polite_requests']),
+  ('polite_end', 'Wishes & closings', '💌', ['polite_closings', 'polite_replies', 'manner_traits', 'talk_verbs']),
+  ('asking', 'Questions & pronouns', '❓', ['question_words', 'pronouns']),
  ]),
  ('time', 'Time & Numbers', '⏰', [
-  ('numbers', 'Numbers', '🔢', [
-   ('numbers_basic', 'Counting', '🔢'), ('numbers_math_words', 'Amounts & statistics', '📊')]),
-  ('calendar', 'Calendar', '📅', [
-   ('months', 'Months', '🗓️'), ('weekdays', 'Days & weeks', '📆'),
-   ('seasons_events', 'Seasons & holidays', '🌸'), ('day_parts', 'Parts of the day', '🌅')]),
-  ('time_words', 'Time words', '⌛', [
-   ('time_periods', 'Periods of time', '⏳'), ('time_flow', 'Timing & schedule', '🕰️')]),
+  ('numbers', 'Numbers', '🔢', ['numbers_basic', 'numbers_math_words']),
+  ('calendar', 'Calendar', '📅', ['months', 'weekdays', 'seasons_events', 'day_parts']),
+  ('time_words', 'Time words', '⌛', ['time_periods', 'time_flow']),
  ]),
  ('home', 'Home', '🏠', [
-  ('rooms', 'Rooms', '🚪', [
-   ('house_rooms', 'Parts of the house', '🏠'), ('doors_windows', 'Doors & windows', '🚪')]),
-  ('living', 'Living room', '🛋️', [('living_room', 'Living room', '🛋️'), ('decor_light', 'Decor & light', '💡')]),
-  ('bedroom', 'Bedroom', '🛏️', [('bedroom', 'Bedroom', '🛏️'), ('bedding_laundry', 'Bedding & laundry', '🧺')]),
-  ('bathroom', 'Bathroom', '🛁', [('bathroom', 'Bathroom', '🛁')]),
-  ('kitchen', 'Kitchen', '🍳', [
-   ('kitchen_dishes', 'Kitchen & table', '🍽️'), ('cooking_tools', 'Cooking tools', '🥘'),
-   ('kitchen_appliances', 'Kitchen appliances', '🔌')]),
-  ('furniture', 'Furniture', '🪑', [('furniture', 'Furniture', '🪑')]),
-  ('devices', 'Devices', '📱', [
-   ('devices_gadgets', 'Gadgets & computers', '💻'), ('devices_power', 'Power & home devices', '🔋')]),
-  ('garden_tools', 'Garden, cleaning & tools', '🧰', [
-   ('garden_clean', 'Garden & cleaning', '🧹'), ('tools_hand', 'Hand tools', '🔧'),
-   ('tools_repair', 'Repair & paint', '🎨')]),
-  ('colors', 'Colors', '🎨', [
-   ('colors_basic', 'Basic colors', '🌈'), ('colors_warm', 'Warm shades', '🍂'),
-   ('colors_cool', 'Cool shades', '🌊'), ('colors_gems', 'Light & shiny', '💎')]),
+  ('rooms', 'Rooms', '🚪', ['house_rooms', 'doors_windows']),
+  ('living', 'Living room', '🛋️', ['living_room', 'decor_light']),
+  ('bedroom_bath', 'Bedroom & bathroom', '🛏️', ['bedroom', 'bathroom']),
+  ('furniture', 'Furniture', '🪑', ['furniture', 'bedding_laundry']),
+  ('kitchen', 'Kitchen', '🍳', ['kitchen_dishes', 'cooking_tools']),
+  ('appliances', 'Devices', '🔌', ['kitchen_appliances', 'devices_power', 'devices_gadgets']),
+  ('garden_tools', 'Garden, cleaning & tools', '🧰', ['garden_clean', 'tools_hand', 'tools_repair']),
+  ('colors', 'Basic colors', '🎨', ['colors_basic', 'colors_gems']),
+  ('shades', 'Shades', '🌈', ['colors_warm', 'colors_cool']),
  ]),
  ('food', 'Food & Drink', '🍽️', [
-  ('produce', 'Fruit & vegetables', '🍎', [('fruits', 'Fruits', '🍎'), ('vegetables', 'Vegetables', '🥕')]),
-  ('pantry', 'Spices & grains', '🌾', [('spices', 'Spices & herbs', '🌿'), ('grains_pantry', 'Grains & pantry', '🍚')]),
-  ('dairy_bakery', 'Dairy & bakery', '🥐', [('dairy_eggs', 'Dairy & eggs', '🧀'), ('bakery', 'Bread & bakery', '🥖')]),
-  ('meat_sweets', 'Meat, fish & sweets', '🍗', [('meat_fish', 'Meat & fish', '🍗'), ('sweets_snacks', 'Sweets & snacks', '🍰')]),
-  ('drinks', 'Drinks', '🥤', [('drinks_hot', 'Tea & coffee', '☕'), ('drinks_cold', 'Cold drinks & water', '🥤')]),
-  ('cooking', 'Cooking', '👩‍🍳', [
-   ('cooking_methods', 'Cooking methods', '🔥'), ('food_ingredients', 'Everyday foods', '🥗'),
-   ('food_cooking', 'Recipes & preparation', '📖'), ('food_taste', 'Taste & flavor', '👅')]),
-  ('restaurant', 'Restaurant', '🍴', [
-   ('restaurant_order', 'Ordering', '🧾'), ('restaurant_table', 'Table & cutlery', '🥄'),
-   ('restaurant_requests', 'Wishes & taste', '😋')]),
+  ('produce', 'Fruit & vegetables', '🍎', ['fruits', 'vegetables']),
+  ('pantry', 'Spices & grains', '🌾', ['spices', 'grains_pantry']),
+  ('dairy_bakery', 'Dairy & bakery', '🥐', ['dairy_eggs', 'bakery']),
+  ('meat_sweets', 'Meat, fish & sweets', '🍗', ['meat_fish', 'sweets_snacks']),
+  ('drinks', 'Drinks', '🥤', ['drinks_hot', 'drinks_cold']),
+  ('cooking', 'Cooking', '👩‍🍳', ['cooking_methods', 'food_cooking']),
+  ('food_ingredients', 'Everyday foods', '🥗', ['food_ingredients', 'food_taste']),
+  ('restaurant', 'Restaurant', '🍴', ['restaurant_order', 'restaurant_table', 'restaurant_requests']),
  ]),
  ('body', 'Body & Health', '🩺', [
-  ('body_parts', 'The body', '🧍', [
-   ('body_head', 'Head & face', '🙂'), ('body_limbs', 'Arms, legs & trunk', '🦵'),
-   ('body_organs', 'Organs & bones', '🫀'), ('senses', 'Senses', '👁️')]),
-  ('health', 'Health', '💚', [
-   ('health_conditions', 'Illnesses', '🤒'), ('health_care', 'Healthy living', '🍎')]),
-  ('medical', 'Doctor & medicine', '🏥', [
-   ('medical_care', 'Clinic & hospital', '🏥'), ('medical_symptoms', 'Symptoms', '🌡️'), ('medicines', 'Medicine & first aid', '💊')]),
-  ('care', 'Personal care', '🧼', [('care_hygiene', 'Hygiene', '🧼'), ('care_beauty', 'Grooming & beauty', '💄')]),
+  ('body', 'The body', '🧍', ['body_head', 'body_limbs', 'body_organs']),
+  ('senses_health', 'Health', '👁️', ['senses', 'health_care']),
+  ('medical', 'Doctor & medicine', '🏥', ['health_conditions', 'medical_care', 'medical_symptoms', 'medicines']),
+  ('care', 'Personal care', '🧼', ['care_hygiene', 'care_beauty']),
  ]),
  ('people', 'People & Feelings', '👥', [
-  ('family', 'Family & friends', '👨‍👩‍👧', [
-   ('relatives_family', 'Family', '👨‍👩‍👧'), ('life_stages', 'Ages & people', '🧒'), ('social_life', 'Friends & occasions', '🎉')]),
-  ('character', 'Character', '🌟', [
-   ('personality', 'Personality', '🌟'), ('traits_kind', 'Kind traits', '💛'), ('traits_strong', 'Strong traits', '💪')]),
-  ('feelings', 'Feelings', '💗', [
-   ('feelings_joy', 'Joy & calm', '😊'), ('feelings_sad', 'Sadness & low mood', '😔'), ('feelings_stress', 'Worry & anger', '😟')]),
-  ('looks', 'Appearance', '🪞', [('appearance', 'Appearance', '🪞')]),
+  ('family', 'Family & friends', '👨‍👩‍👧', ['relatives_family', 'life_stages', 'social_life']),
+  ('looks', 'Personality', '🪞', ['personality', 'appearance']),
+  ('character', 'Character', '🌟', ['traits_kind', 'traits_strong']),
+  ('feelings', 'Feelings', '💗', ['feelings_joy', 'feelings_sad', 'feelings_stress']),
  ]),
  ('daily', 'Daily Life', '🧺', [
-  ('routine', 'Daily routine', '🌤️', [
-   ('routine_day', 'Through the day', '🌤️'), ('routine_habits', 'Habits & planning', '📝'),
-   ('routine_wellbeing', 'Rest & energy', '😴'), ('routine_items', 'Everyday things', '🎒')]),
-  ('shopping', 'Shopping', '🛍️', [('shopping_store', 'In the store', '🛒'), ('shopping_pay', 'Prices & paying', '💳')]),
-  ('clothing', 'Clothing', '👕', [('clothes_wear', 'Clothes', '👕'), ('clothes_accessories', 'Shoes & accessories', '👟')]),
-  ('hobbies', 'Hobbies', '🎨', [
-   ('hobbies_creative', 'Creative hobbies', '🎨'), ('hobbies_active', 'Active hobbies', '🚴'),
-   ('hobbies_calm', 'Calm & games', '♟️'), ('sports_fitness', 'Sports & fitness', '🏅'), ('kids_play', 'Kids & play', '🧸')]),
+  ('routine', 'Daily routine', '🌤️', ['routine_day', 'routine_habits']),
+  ('routine_rest', 'Everyday things', '😴', ['routine_wellbeing', 'routine_items']),
+  ('shopping', 'Shopping', '🛍️', ['shopping_store', 'shopping_pay']),
+  ('clothing', 'Clothing', '👕', ['clothes_wear', 'clothes_accessories']),
+  ('hobbies', 'Hobbies', '🎨', ['hobbies_creative', 'hobbies_active', 'hobbies_calm']),
+  ('sports_play', 'Sports & play', '🏅', ['sports_fitness', 'kids_play']),
  ]),
  ('world', 'World & Nature', '🌍', [
-  ('nature', 'Nature', '🌿', [
-   ('nature_weather', 'Weather & nature', '⛅'), ('geography', 'Landscapes', '⛰️'),
-   ('environment', 'Environment', '♻️'), ('plants_trees', 'Plants & trees', '🌳')]),
-  ('animals', 'Animals', '🐾', [
-   ('animals_basic', 'Common animals', '🐾'), ('wild_animals', 'Wild animals', '🦁'),
-   ('farm_pets', 'Pets & farm animals', '🐄'), ('birds_insects', 'Birds & insects', '🦋'), ('sea_life', 'Sea life', '🐟')]),
-  ('farm_sea', 'Farm & water', '🚜', [('farm', 'Farm', '🚜'), ('water_sea', 'Sea & water', '🌊')]),
-  ('safety', 'Safety', '⚠️', [('safety', 'Safety', '⚠️')]),
+  ('weather_env', 'Nature', '⛅', ['nature_weather', 'environment']),
+  ('landscape', 'Landscapes', '⛰️', ['geography', 'plants_trees']),
+  ('animals', 'Pets & farm animals', '🐾', ['animals_basic', 'farm_pets']),
+  ('wild_animals', 'Wild animals', '🦁', ['wild_animals', 'birds_insects']),
+  ('sea', 'Sea & water', '🌊', ['sea_life', 'water_sea']),
+  ('farm', 'Farm', '🚜', ['farm']),
+  ('safety', 'Safety', '⚠️', ['safety']),
  ]),
  ('travel', 'Travel & City', '🧭', [
-  ('transport', 'Transport', '🚌', [('vehicles', 'Vehicles', '🚗'), ('transport_travel', 'Travel & transport', '🚆')]),
-  ('trip', 'Airport & hotel', '✈️', [('airport', 'Airport', '🛫'), ('hotel_tourism', 'Hotel & tourism', '🏨')]),
-  ('city', 'City', '🏙️', [
-   ('buildings_places', 'Buildings & places', '🏛️'), ('city_directions', 'Streets & city', '🚏'), ('directions', 'Directions', '🧭')]),
-  ('countries', 'Countries', '🗺️', [
-   ('countries_arab', 'Arab countries', '🕌'), ('countries_asia', 'Asia', '🏯'),
-   ('countries_west', 'Europe & beyond', '🌎'), ('countries_terms', 'Country words', '🏳️')]),
+  ('transport', 'Transport', '🚌', ['vehicles', 'transport_travel']),
+  ('trip', 'Airport & hotel', '✈️', ['airport', 'hotel_tourism']),
+  ('city', 'City', '🏙️', ['buildings_places', 'city_directions']),
+  ('directions', 'Directions', '🧭', ['directions']),
+  ('countries', 'Countries', '🗺️', ['countries_arab', 'countries_asia', 'countries_west', 'countries_terms']),
  ]),
  ('work', 'Work & School', '💼', [
-  ('school', 'School', '🎒', [
-   ('school_life', 'In school', '🏫'), ('exams_study', 'Exams & study', '📝'), ('subjects', 'Subjects', '📚')]),
-  ('office', 'Business & office', '🏢', [
-   ('business', 'Business', '💼'), ('documents', 'Documents', '📄'), ('office_tech', 'Office & gadgets', '🖨️'), ('phone_comm', 'Phone & messages', '📞')]),
-  ('jobs', 'Jobs', '👷', [
-   ('professions', 'Professions', '🧑‍⚕️'), ('workplace_tools', 'Workplace tools', '🏗️'), ('jobs_sports', 'Jobs & sports', '🏆')]),
-  ('tech', 'Computers & media', '💻', [('computing', 'Computers', '💻'), ('media_news', 'Media & news', '📰')]),
+  ('school', 'School', '🏫', ['school_life', 'exams_study']),
+  ('subjects', 'Subjects', '📚', ['subjects']),
+  ('business', 'Business', '💼', ['business', 'documents']),
+  ('office_tech', 'Office & gadgets', '📞', ['office_tech', 'phone_comm']),
+  ('jobs', 'Jobs', '👷', ['professions', 'workplace_tools']),
+  ('jobs_sports', 'Jobs & sports', '🏆', ['jobs_sports']),
+  ('tech', 'Computers & media', '💻', ['computing', 'media_news']),
  ]),
  ('science', 'Science & Math', '🔬', [
-  ('math', 'Math', '➗', [('math_numbers', 'Numbers & operations', '➕'), ('math_shapes', 'Geometry', '📐'), ('shapes_sizes', 'Shapes & sizes', '🔷')]),
-  ('lab', 'Science', '🧪', [('science_lab', 'Laboratory', '🧪'), ('space', 'Space', '🪐')]),
-  ('materials', 'Materials', '🧱', [('materials', 'Materials', '🧱'), ('materials_shop', 'Market & materials', '🛒')]),
+  ('math', 'Math', '➗', ['math_numbers', 'math_shapes']),
+  ('shapes_sizes', 'Shapes & sizes', '🔷', ['shapes_sizes']),
+  ('lab', 'Science', '🧪', ['science_lab', 'space']),
+  ('materials', 'Materials', '🧱', ['materials', 'materials_shop']),
  ]),
  ('language', 'Language', '🔤', [
-  ('learning', 'Learning languages', '🗣️', [('language_learning', 'Language learning', '🗣️')]),
-  ('verbs', 'Verbs', '🏃', [
-   ('verbs_basic', 'Essential verbs', '🏃'), ('verbs_daily_home', 'Home & routine verbs', '🏠'),
-   ('verbs_social', 'Talking & meeting verbs', '💬'), ('verbs_daily_misc', 'Common verbs', '✅'),
-   ('verbs_analyze', 'Analyze & check', '🔍'), ('verbs_create', 'Design & build', '🛠️'), ('verbs_manage', 'Organize & improve', '📋'),
-   ('verbs_mind', 'Thinking verbs', '🧠'), ('verbs_motion', 'Motion verbs', '🚶')]),
-  ('describing', 'Describing', '🎨', [
-   ('adj_everyday', 'Everyday adjectives', '🌤️'), ('adj_character', 'Character adjectives', '🌟'),
-   ('adj_work_style', 'Work-style adjectives', '📈'), ('opposites_size', 'Opposites: space', '↔️'),
-   ('opposites_quality', 'Opposites: quality', '☯️'), ('adverbs', 'Adverbs', '⏩')]),
-  ('grammar', 'Small words', '🔗', [
-   ('prepositions', 'Prepositions', '📍'), ('quantities', 'Quantities', '⚖️'),
-   ('links_contrast', 'Contrast words', '↔️'), ('links_addition', 'Addition & result', '➕'),
-   ('links_time', 'Time & order words', '🕐'), ('links_other', 'Other link words', '🔗')]),
+  ('language_learning', 'Language learning', '🗣️', ['language_learning']),
+  ('verbs_basic', 'Essential verbs', '🏃', ['verbs_basic', 'verbs_daily_home']),
+  ('verbs_daily', 'Common verbs', '✅', ['verbs_social', 'verbs_daily_misc']),
+  ('verbs_work', 'Organize & improve', '🛠️', ['verbs_analyze', 'verbs_create', 'verbs_manage']),
+  ('verbs_mind', 'Thinking & motion verbs', '🧠', ['verbs_mind', 'verbs_motion']),
+  ('adjectives', 'Everyday adjectives', '🌤️', ['adj_everyday', 'adj_character']),
+  ('opposites', 'Opposites', '↔️', ['opposites_size', 'opposites_quality']),
+  ('adverbs', 'Adverbs', '⏩', ['adverbs', 'adj_work_style']),
+  ('prepositions', 'Prepositions', '📍', ['prepositions', 'quantities']),
+  ('links_logic', 'Contrast words', '🔗', ['links_contrast', 'links_addition']),
+  ('links_time', 'Time & order words', '🕐', ['links_time', 'links_other']),
  ]),
 ]
