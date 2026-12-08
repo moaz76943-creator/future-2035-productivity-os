@@ -78,9 +78,9 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | ca | 2577 | 0 | 20 | advanced_topics.society_and_tech.ca_1: longer than 48 characters |
 | af | 2618 | 0 | 19 | advanced_topics.society_and_tech.af_1: longer than 48 characters |
 | hi | 5487 | 0 | 17 | home.colors.maroon: duplicate of home.colors.crimson |
-| az | 2613 | 0 | 16 | advanced_topics.society_and_tech.az_1: punctuation at the edge |
+| az | 2625 | 0 | 16 | advanced_topics.society_and_tech.az_1: punctuation at the edge |
 | be | 2626 | 0 | 16 | advanced_topics.society_and_tech.be_1: punctuation at the edge |
-| bs | 2611 | 0 | 15 | advanced_topics.society_and_tech.bs_1: punctuation at the edge |
+| bs | 2625 | 0 | 15 | advanced_topics.society_and_tech.bs_1: punctuation at the edge |
 | id | 3107 | 0 | 14 | home.kitchen.teapot: duplicate of home.kitchen.pitcher |
 | ky | 2569 | 0 | 14 | home.appliances.food_processor: duplicate of home.appliances.blender |
 | hu | 2739 | 0 | 13 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
@@ -99,8 +99,8 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | fr | 3431 | 0 | 7 | basics.numbers_and_time.general.fr_0808: punctuation at the edge |
 | gl | 2623 | 0 | 7 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | ka | 2613 | 0 | 7 | home.bedroom.duvet: duplicate of home.bedroom.blanket |
-| te | 3029 | 0 | 7 | home.bedroom.duvet: duplicate of home.bedroom.blanket |
-| hr | 2610 | 0 | 6 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
+| te | 3043 | 0 | 7 | home.bedroom.duvet: duplicate of home.bedroom.blanket |
+| hr | 2623 | 0 | 6 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | mr | 2899 | 0 | 6 | life.clothing.shoes: duplicate of life.clothing.boots |
 | si | 2515 | 0 | 6 | home.appliances.refrigerator: duplicate of home.appliances.freezer |
 | sl | 2609 | 0 | 6 | home.kitchen.pitcher: duplicate of home.kitchen.mug |
@@ -116,7 +116,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | nl | 3658 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | pt | 3199 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | tr | 4415 | 0 | 3 | study.prepositions.from: punctuation at the edge |
-| da | 2605 | 0 | 2 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
+| da | 2619 | 0 | 2 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | en | 5324 | 0 | 2 | v_en_00867: punctuation at the edge |
 | kn | 2576 | 0 | 2 | life.family_traits.polite: duplicate of life.family_traits.humble |
 | ne | 2568 | 0 | 2 | study.polite_phrases.could_you_help_me: punctuation at the edge |
