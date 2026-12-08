@@ -67,6 +67,12 @@
   "home.appliances.ru_1510_a1": "مكنسة قوية",
   "home.appliances.ru_1586_a2": "غلاية شاي كهربائية",
   "home.appliances.ru_1587_a2": "عصارة طرد مركزي",
+  "home.appliances.ru_2451_a2": "غلاية كهربائية",
+  "home.appliances.ru_2452_a2": "عصارة",
+  "home.appliances.ru_3316_a2": "غلاية كهربائية",
+  "home.appliances.ru_4181_a2": "غلاية كهربائية",
+  "home.appliances.ru_4182_a2": "عصارة",
+  "home.appliances.ru_5902_a2": "ميكروويف صغير",
   "home.appliances.socket": "مقبس كهرباء",
   "home.appliances.television": "تلفاز",
   "home.appliances.toaster": "محمصة خبز",
@@ -93,6 +99,28 @@
   "home.bathroom.ru_0152": "مصرف المياه",
   "home.bathroom.ru_0153": "حامل الصابون",
   "home.bathroom.ru_0154": "يغسل يديه",
+  "home.bathroom.ru_0745_a1": "منشفة وجه",
+  "home.bathroom.ru_0746_a1": "حامل فرشاة الأسنان",
+  "home.bathroom.ru_0747_a1": "أنبوب معجون أسنان",
+  "home.bathroom.ru_0748_a1": "زجاجة شامبو",
+  "home.bathroom.ru_0749_a1": "مرآة حائط",
+  "home.bathroom.ru_0750_a1": "حوض غسيل",
+  "home.bathroom.ru_0751_a1": "صنبور ماء بارد",
+  "home.bathroom.ru_0752_a1": "رأس الدش",
+  "home.bathroom.ru_0811_a2": "فرشاة شعر",
+  "home.bathroom.ru_0812_a2": "إسفنجة استحمام",
+  "home.bathroom.ru_0813_a2": "حوض استحمام واسع",
+  "home.bathroom.ru_0814_a2": "لفة ورق مرحاض",
+  "home.bathroom.ru_0815_a2": "منشفة حمام كبيرة",
+  "home.bathroom.ru_0816_a2": "موزع صابون",
+  "home.bathroom.ru_0817_a2": "حصيرة حمام",
+  "home.bathroom.ru_0818_a2": "كيس غسيل",
+  "home.bathroom.ru_0819_a2": "كريم اليدين",
+  "home.bathroom.ru_1554_a2": "حوض عميق",
+  "home.bathroom.ru_5795_a1": "كوب فرشاة الأسنان",
+  "home.bathroom.ru_5796_a1": "أنبوب معجون أسنان",
+  "home.bathroom.ru_5797_a1": "زجاجة شامبو",
+  "home.bathroom.ru_5802_a1": "فرشاة أسنان ناعمة",
   "home.bathroom.shampoo": "شامبو",
   "home.bathroom.soap": "صابون",
   "home.bathroom.toothbrush": "فرشاة أسنان",
@@ -123,6 +151,28 @@
   "home.bedroom.ru_0159": "قيلولة",
   "home.bedroom.ru_0160": "يرتب السرير",
   "home.bedroom.ru_0161": "يستيقظ مبكراً",
+  "home.bedroom.ru_0753_a1": "غرفة نوم هادئة",
+  "home.bedroom.ru_0755_a1": "وسادة ناعمة",
+  "home.bedroom.ru_0756_a1": "بطانية صوف",
+  "home.bedroom.ru_0757_a1": "ملاءة قطنية",
+  "home.bedroom.ru_0758_a1": "خزانة ملابس",
+  "home.bedroom.ru_0759_a1": "مصباح ليلي",
+  "home.bedroom.ru_0760_a1": "منبه رقمي",
+  "home.bedroom.ru_0761_a1": "ستارة سميكة",
+  "home.bedroom.ru_0762_a1": "راحة الليل",
+  "home.bedroom.ru_0820_a2": "طاولة جانبية",
+  "home.bedroom.ru_0821_a2": "غطاء الوسادة",
+  "home.bedroom.ru_0822_a2": "مرتبة مريحة",
+  "home.bedroom.ru_0823_a2": "علاقات ملابس",
+  "home.bedroom.ru_0824_a2": "درج صغير",
+  "home.bedroom.ru_0825_a2": "غطاء اللحاف",
+  "home.bedroom.ru_0827_a2": "سرير أطفال",
+  "home.bedroom.ru_0828_a2": "بطانية دافئة",
+  "home.bedroom.ru_1488_a1": "سرير مريح",
+  "home.bedroom.ru_1564_a2": "مرتبة ناعمة",
+  "home.bedroom.ru_1565_a2": "بطانية دافئة",
+  "home.bedroom.ru_5811_a1": "ستارة معتمة",
+  "home.bedroom.ru_5880_a2": "طاولة بجانب السرير",
   "home.bedroom.wardrobe": "خزانة ملابس",
   "home.colors.beige": "بيج",
   "home.colors.black": "أسود",
@@ -933,6 +983,11 @@
    "en": "coffee machine",
    "hi": "कॉफी मशीन"
   },
+  "home.appliances.ru_0122": {
+   "ar": "جهاز التحكم",
+   "en": "remote control",
+   "hi": "रिमोट"
+  },
   "home.appliances.ru_0171": {
    "ar": "فريزر",
    "en": "freezer",
@@ -1067,6 +1122,464 @@
    "ar": "عصارة طرد مركزي",
    "en": "centrifugal juicer",
    "hi": "सेंट्रीफ्यूगल जूसर"
+  },
+  "home.appliances.ru_2451_a2": {
+   "ar": "غلاية كهربائية",
+   "en": "electric kettle",
+   "hi": "इलेक्ट्रिक केतली"
+  },
+  "home.appliances.ru_2452_a2": {
+   "ar": "عصارة",
+   "en": "juicer",
+   "hi": "जूसर"
+  },
+  "home.appliances.ru_3316_a2": {
+   "ar": "غلاية كهربائية",
+   "en": "electric kettle",
+   "hi": "इलेक्ट्रिक केतली"
+  },
+  "home.appliances.ru_4181_a2": {
+   "ar": "غلاية كهربائية",
+   "en": "electric kettle",
+   "hi": "इलेक्ट्रिक केतली"
+  },
+  "home.appliances.ru_4182_a2": {
+   "ar": "عصارة",
+   "en": "juicer",
+   "hi": "जूसर"
+  },
+  "home.appliances.ru_5902_a2": {
+   "ar": "ميكروويف صغير",
+   "en": "small microwave",
+   "hi": "छोटा माइक्रोवेव"
+  },
+  "home.bathroom.ru_0021": {
+   "ar": "حمام",
+   "en": "bathroom",
+   "hi": "गुसलखाना"
+  },
+  "home.bathroom.ru_0028": {
+   "ar": "حوض",
+   "en": "sink",
+   "hi": "सिंक"
+  },
+  "home.bathroom.ru_0029": {
+   "ar": "صنبور",
+   "en": "faucet",
+   "hi": "नल"
+  },
+  "home.bathroom.ru_0030": {
+   "ar": "دش",
+   "en": "shower",
+   "hi": "फव्वारा"
+  },
+  "home.bathroom.ru_0091": {
+   "ar": "حوض الاستحمام",
+   "en": "bathtub",
+   "hi": "बाथटब"
+  },
+  "home.bathroom.ru_0092": {
+   "ar": "ورق مرحاض",
+   "en": "toilet paper",
+   "hi": "टॉयलेट पेपर"
+  },
+  "home.bathroom.ru_0093": {
+   "ar": "رداء حمام",
+   "en": "bathrobe",
+   "hi": "गाउन"
+  },
+  "home.bathroom.ru_0094": {
+   "ar": "صابون سائل",
+   "en": "liquid soap",
+   "hi": "तरल साबुन"
+  },
+  "home.bathroom.ru_0095": {
+   "ar": "سجادة حمام",
+   "en": "bath mat",
+   "hi": "पायदान"
+  },
+  "home.bathroom.ru_0096": {
+   "ar": "سلة الغسيل",
+   "en": "laundry basket",
+   "hi": "कपड़ों की टोकरी"
+  },
+  "home.bathroom.ru_0097": {
+   "ar": "مرطب",
+   "en": "moisturizer",
+   "hi": "मॉइस्चराइजर"
+  },
+  "home.bathroom.ru_0148": {
+   "ar": "بلسم الشعر",
+   "en": "hair conditioner",
+   "hi": "कंडीशनर"
+  },
+  "home.bathroom.ru_0149": {
+   "ar": "خيط أسنان",
+   "en": "dental floss",
+   "hi": "डेंटल फ्लॉस"
+  },
+  "home.bathroom.ru_0150": {
+   "ar": "مقص أظافر",
+   "en": "nail scissors",
+   "hi": "नेल कैंची"
+  },
+  "home.bathroom.ru_0151": {
+   "ar": "رف الحمام",
+   "en": "bathroom shelf",
+   "hi": "बाथरूम शेल्फ"
+  },
+  "home.bathroom.ru_0152": {
+   "ar": "تصريف",
+   "en": "drain",
+   "hi": "नाली"
+  },
+  "home.bathroom.ru_0153": {
+   "ar": "صحن الصابون",
+   "en": "soap dish",
+   "hi": "साबुनदानी"
+  },
+  "home.bathroom.ru_0154": {
+   "ar": "غسل اليدين",
+   "en": "wash hands",
+   "hi": "हाथ धोना"
+  },
+  "home.bathroom.ru_0745_a1": {
+   "ar": "منشفة وجه",
+   "en": "face towel",
+   "hi": "चेहरे का तौलिया"
+  },
+  "home.bathroom.ru_0746_a1": {
+   "ar": "حامل فرشاة الأسنان",
+   "en": "toothbrush holder",
+   "hi": "टूथब्रश स्टैंड"
+  },
+  "home.bathroom.ru_0747_a1": {
+   "ar": "أنبوب معجون أسنان",
+   "en": "toothpaste tube",
+   "hi": "टूथपेस्ट ट्यूब"
+  },
+  "home.bathroom.ru_0748_a1": {
+   "ar": "زجاجة شامبو",
+   "en": "shampoo bottle",
+   "hi": "शैम्पू की बोतल"
+  },
+  "home.bathroom.ru_0749_a1": {
+   "ar": "مرآة حائط",
+   "en": "wall mirror",
+   "hi": "दीवार का शीशा"
+  },
+  "home.bathroom.ru_0750_a1": {
+   "ar": "حوض غسيل",
+   "en": "washbasin",
+   "hi": "वॉशबेसिन"
+  },
+  "home.bathroom.ru_0751_a1": {
+   "ar": "صنبور ماء بارد",
+   "en": "cold water tap"
+  },
+  "home.bathroom.ru_0752_a1": {
+   "ar": "رأس الدش",
+   "en": "shower head"
+  },
+  "home.bathroom.ru_0811_a2": {
+   "ar": "فرشاة شعر",
+   "en": "hairbrush",
+   "hi": "कंगी"
+  },
+  "home.bathroom.ru_0812_a2": {
+   "ar": "إسفنجة استحمام",
+   "en": "body sponge",
+   "hi": "शरीर का स्पंज"
+  },
+  "home.bathroom.ru_0813_a2": {
+   "ar": "حوض استحمام واسع",
+   "en": "spacious bath",
+   "hi": "बड़ा बाथटब"
+  },
+  "home.bathroom.ru_0814_a2": {
+   "ar": "لفة ورق مرحاض",
+   "en": "toilet paper roll",
+   "hi": "टॉयलेट रोल"
+  },
+  "home.bathroom.ru_0815_a2": {
+   "ar": "منشفة حمام كبيرة",
+   "en": "bath towel",
+   "hi": "बड़ा तौलिया"
+  },
+  "home.bathroom.ru_0816_a2": {
+   "ar": "موزع صابون",
+   "en": "soap dispenser",
+   "hi": "साबुन डिस्पेन्सर"
+  },
+  "home.bathroom.ru_0817_a2": {
+   "ar": "حصيرة حمام",
+   "en": "bath mat",
+   "hi": "बाथरूम मैट"
+  },
+  "home.bathroom.ru_0818_a2": {
+   "ar": "كيس غسيل",
+   "en": "laundry bag",
+   "hi": "कपड़ों की थैली"
+  },
+  "home.bathroom.ru_0819_a2": {
+   "ar": "كريم اليدين",
+   "en": "hand cream",
+   "hi": "हैंड क्रीम"
+  },
+  "home.bathroom.ru_1554_a2": {
+   "ar": "حوض عميق",
+   "en": "deep bath",
+   "hi": "गहरा बाथटब"
+  },
+  "home.bathroom.ru_5795_a1": {
+   "ar": "كوب فرشاة الأسنان",
+   "en": "toothbrush holder",
+   "hi": "टूथब्रश कप"
+  },
+  "home.bathroom.ru_5796_a1": {
+   "ar": "أنبوب معجون أسنان",
+   "en": "toothpaste tube",
+   "hi": "टूथपेस्ट ट्यूब"
+  },
+  "home.bathroom.ru_5797_a1": {
+   "ar": "زجاجة شامبو",
+   "en": "shampoo bottle",
+   "hi": "शैम्पू बोतल"
+  },
+  "home.bathroom.ru_5802_a1": {
+   "ar": "فرشاة أسنان ناعمة",
+   "en": "soft toothbrush",
+   "hi": "मुलायम टूथब्रश"
+  },
+  "home.bedroom.ru_0031": {
+   "ar": "غرفة نوم",
+   "en": "bedroom",
+   "hi": "शयनकक्ष"
+  },
+  "home.bedroom.ru_0037": {
+   "ar": "ضوء ليلي",
+   "en": "nightlight",
+   "hi": "नाइट लैंप"
+  },
+  "home.bedroom.ru_0038": {
+   "ar": "منبه",
+   "en": "alarm clock",
+   "hi": "अलार्म घड़ी"
+  },
+  "home.bedroom.ru_0039": {
+   "ar": "ستارة",
+   "en": "curtain",
+   "hi": "पर्दा"
+  },
+  "home.bedroom.ru_0040": {
+   "ar": "نوم",
+   "en": "sleep",
+   "hi": "नींद"
+  },
+  "home.bedroom.ru_0099": {
+   "ar": "غطاء وسادة",
+   "en": "pillowcase",
+   "hi": "तकिये का गिलाफ"
+  },
+  "home.bedroom.ru_0100": {
+   "ar": "مرتبة",
+   "en": "mattress",
+   "hi": "गद्दा"
+  },
+  "home.bedroom.ru_0103": {
+   "ar": "غطاء السرير",
+   "en": "bedspread",
+   "hi": "चादर"
+  },
+  "home.bedroom.ru_0106": {
+   "ar": "غطاء اللحاف",
+   "en": "duvet cover",
+   "hi": "रजाई का गिलाफ"
+  },
+  "home.bedroom.ru_0155": {
+   "ar": "مفرش السرير",
+   "en": "bedding",
+   "hi": "बिस्तर"
+  },
+  "home.bedroom.ru_0157": {
+   "ar": "وسادة طبية",
+   "en": "orthopedic pillow",
+   "hi": "ऑर्थोपेडिक तकिया"
+  },
+  "home.bedroom.ru_0159": {
+   "ar": "قيلولة",
+   "en": "nap",
+   "hi": "झपकी"
+  },
+  "home.bedroom.ru_0160": {
+   "ar": "ترتيب السرير",
+   "en": "make the bed",
+   "hi": "बिस्तर लगाना"
+  },
+  "home.bedroom.ru_0161": {
+   "ar": "الاستيقاظ مبكرا",
+   "en": "wake up early",
+   "hi": "जल्दी उठना"
+  },
+  "home.bedroom.ru_0753_a1": {
+   "ar": "غرفة نوم هادئة",
+   "en": "quiet bedroom",
+   "hi": "शांत शयनकक्ष"
+  },
+  "home.bedroom.ru_0755_a1": {
+   "ar": "وسادة ناعمة",
+   "en": "soft pillow",
+   "hi": "मुलायम तकिया"
+  },
+  "home.bedroom.ru_0756_a1": {
+   "ar": "بطانية صوف",
+   "en": "woolen blanket",
+   "hi": "ऊनी कंबल"
+  },
+  "home.bedroom.ru_0757_a1": {
+   "ar": "ملاءة قطنية",
+   "en": "cotton sheet",
+   "hi": "सूती चादर"
+  },
+  "home.bedroom.ru_0758_a1": {
+   "ar": "خزانة ملابس",
+   "en": "wardrobe",
+   "hi": "अलमारी"
+  },
+  "home.bedroom.ru_0759_a1": {
+   "ar": "مصباح ليلي",
+   "en": "night lamp",
+   "hi": "नाइट लैंप"
+  },
+  "home.bedroom.ru_0760_a1": {
+   "ar": "منبه رقمي",
+   "en": "digital alarm clock",
+   "hi": "डिजिटल अलार्म घड़ी"
+  },
+  "home.bedroom.ru_0761_a1": {
+   "ar": "ستارة سميكة",
+   "en": "thick curtain",
+   "hi": "मोटा पर्दा"
+  },
+  "home.bedroom.ru_0762_a1": {
+   "ar": "راحة الليل",
+   "en": "night rest",
+   "hi": "रात का आराम"
+  },
+  "home.bedroom.ru_0820_a2": {
+   "ar": "طاولة جانبية",
+   "en": "bedside table",
+   "hi": "बगल की मेज"
+  },
+  "home.bedroom.ru_0821_a2": {
+   "ar": "غطاء الوسادة",
+   "en": "pillow cover",
+   "hi": "तकिये का कवर"
+  },
+  "home.bedroom.ru_0822_a2": {
+   "ar": "مرتبة مريحة",
+   "en": "comfortable mattress",
+   "hi": "आरामदायक गद्दा"
+  },
+  "home.bedroom.ru_0823_a2": {
+   "ar": "علاقات ملابس",
+   "en": "clothes hangers",
+   "hi": "कपड़ों के हैंगर"
+  },
+  "home.bedroom.ru_0824_a2": {
+   "ar": "درج صغير",
+   "en": "small drawer",
+   "hi": "छोटा दराज"
+  },
+  "home.bedroom.ru_0825_a2": {
+   "ar": "غطاء اللحاف",
+   "en": "duvet cover",
+   "hi": "रजाई का कवर"
+  },
+  "home.bedroom.ru_0827_a2": {
+   "ar": "سرير أطفال",
+   "en": "toddler bed",
+   "hi": "बच्चे का बिस्तर"
+  },
+  "home.bedroom.ru_0828_a2": {
+   "ar": "بطانية دافئة",
+   "en": "warm blanket",
+   "hi": "गरम कंबल"
+  },
+  "home.bedroom.ru_1488_a1": {
+   "ar": "سرير مريح",
+   "en": "cozy bed",
+   "hi": "आरामदायक बिस्तर"
+  },
+  "home.bedroom.ru_1564_a2": {
+   "ar": "مرتبة ناعمة",
+   "en": "soft mattress",
+   "hi": "मुलायम गद्दा"
+  },
+  "home.bedroom.ru_1565_a2": {
+   "ar": "بطانية دافئة",
+   "en": "warm plaid",
+   "hi": "गरम कंबल"
+  },
+  "home.bedroom.ru_5811_a1": {
+   "ar": "ستارة معتمة",
+   "en": "blackout curtain",
+   "hi": "ब्लैकआउट पर्दा"
+  },
+  "home.bedroom.ru_5880_a2": {
+   "ar": "طاولة بجانب السرير",
+   "en": "bedside table",
+   "hi": "बगल की मेज"
+  },
+  "home.colors.ru_0010": {
+   "ar": "لون",
+   "en": "color",
+   "hi": "रंग"
+  },
+  "home.colors.ru_0073": {
+   "ar": "أزرق فاتح",
+   "en": "light blue",
+   "hi": "हल्का नीला"
+  },
+  "home.colors.ru_0075": {
+   "ar": "فيروزي",
+   "en": "turquoise",
+   "hi": "फिरोज़ी"
+  },
+  "home.colors.ru_0078": {
+   "ar": "فاتح",
+   "en": "light",
+   "hi": "हल्का"
+  },
+  "home.colors.ru_0079": {
+   "ar": "داكن",
+   "en": "dark",
+   "hi": "गाढ़ा"
+  },
+  "home.colors.ru_0135": {
+   "ar": "أرجواني",
+   "en": "lilac",
+   "hi": "बैंगनी"
+  },
+  "home.colors.ru_0137": {
+   "ar": "كريمي",
+   "en": "cream",
+   "hi": "मलाईदार"
+  },
+  "home.colors.ru_0138": {
+   "ar": "شفاف",
+   "en": "transparent",
+   "hi": "पारदर्शी"
+  },
+  "home.colors.ru_0139": {
+   "ar": "ساطع",
+   "en": "bright",
+   "hi": "चमकीला"
+  },
+  "home.colors.ru_0140": {
+   "ar": "شاحب",
+   "en": "pale",
+   "hi": "हल्का"
   }
  },
  "items": {
@@ -1104,6 +1617,26 @@
   "basics.greetings.thanks": "благодарю",
   "basics.greetings.welcome": "добро пожаловать",
   "basics.greetings.you_are_welcome": "не за что",
+  "basics.numbers.eight": "восемь",
+  "basics.numbers.eighteen": "восемнадцать",
+  "basics.numbers.eleven": "одиннадцать",
+  "basics.numbers.fifteen": "пятнадцать",
+  "basics.numbers.five": "пять",
+  "basics.numbers.four": "четыре",
+  "basics.numbers.fourteen": "четырнадцать",
+  "basics.numbers.nine": "девять",
+  "basics.numbers.nineteen": "девятнадцать",
+  "basics.numbers.one": "один",
+  "basics.numbers.seven": "семь",
+  "basics.numbers.seventeen": "семнадцать",
+  "basics.numbers.six": "шесть",
+  "basics.numbers.sixteen": "шестнадцать",
+  "basics.numbers.ten": "десять",
+  "basics.numbers.thirteen": "тринадцать",
+  "basics.numbers.three": "три",
+  "basics.numbers.twelve": "двенадцать",
+  "basics.numbers.twenty": "двадцать",
+  "basics.numbers.two": "два",
   "core_basics.actions_and_movement.ru_v_03": "гулять",
   "core_basics.actions_and_movement.ru_v_04": "бежать",
   "core_basics.actions_and_movement.ru_v_05": "сидеть",
@@ -1288,17 +1821,28 @@
   "home.bedroom.ru_5811_a1": "плотная светонепроницаемая штора окно",
   "home.bedroom.ru_5880_a2": "прикроватная тумбочка рядом кровать",
   "home.bedroom.wardrobe": "шкаф для одежды",
+  "home.colors.amber": "янтарный",
   "home.colors.beige": "бежевый",
   "home.colors.black": "чёрный",
   "home.colors.blue": "синий",
+  "home.colors.bronze": "бронзовый",
   "home.colors.brown": "коричневый",
+  "home.colors.copper": "медный",
+  "home.colors.crimson": "малиновый",
+  "home.colors.emerald": "изумрудный",
   "home.colors.gold": "золотой",
   "home.colors.gray": "серый",
   "home.colors.green": "зелёный",
+  "home.colors.indigo": "индиго",
+  "home.colors.lavender": "лавандовый",
   "home.colors.maroon": "бордовый",
+  "home.colors.mint": "мятный",
+  "home.colors.mustard": "горчичный",
   "home.colors.olive": "оливковый",
   "home.colors.orange": "оранжевый",
+  "home.colors.peach": "персиковый",
   "home.colors.pink": "розовый",
+  "home.colors.plum": "сливовый",
   "home.colors.purple": "фиолетовый",
   "home.colors.red": "красный",
   "home.colors.ru_0010": "цвет",
@@ -1349,7 +1893,12 @@
   "home.colors.ru_5850_a2": "песчаный оттенок домашнего ковра",
   "home.colors.ru_5852_a2": "медный блеск настольного светильника",
   "home.colors.ru_5854_a2": "стройное сочетание цветов интерьера дома",
+  "home.colors.ruby": "рубиновый",
+  "home.colors.salmon": "лососевый",
+  "home.colors.sand": "песочный",
+  "home.colors.scarlet": "алый",
   "home.colors.silver": "серебряный",
+  "home.colors.teal": "бирюзово-зелёный",
   "home.colors.white": "белый",
   "home.colors.yellow": "жёлтый",
   "home.cooking_tools.apron": "фартук",
@@ -2889,9 +3438,16 @@
   "study.computing.upload": "загрузка",
   "study.computing.virus": "вирус",
   "study.computing.website": "веб-сайт",
+  "study.core_verbs.adapt": "адаптироваться",
+  "study.core_verbs.advise": "советовать",
+  "study.core_verbs.analyze": "анализировать",
   "study.core_verbs.choose": "выбирать",
   "study.core_verbs.close": "закрывать",
+  "study.core_verbs.collaborate": "сотрудничать",
   "study.core_verbs.come": "приходить",
+  "study.core_verbs.compare": "сравнивать",
+  "study.core_verbs.consult": "консультироваться",
+  "study.core_verbs.design": "проектировать",
   "study.core_verbs.drink": "пить",
   "study.core_verbs.eat": "есть",
   "study.core_verbs.explain": "объяснять",
@@ -2899,12 +3455,17 @@
   "study.core_verbs.forget": "забывать",
   "study.core_verbs.go": "идти",
   "study.core_verbs.help": "помогать",
+  "study.core_verbs.improve": "улучшать",
   "study.core_verbs.know": "знать",
   "study.core_verbs.learn": "учиться",
   "study.core_verbs.listen": "слышать",
   "study.core_verbs.open": "открывать",
+  "study.core_verbs.organize": "организовывать",
+  "study.core_verbs.present": "представлять",
   "study.core_verbs.read": "читать",
   "study.core_verbs.remember": "помнить",
+  "study.core_verbs.research": "исследовать",
+  "study.core_verbs.resolve": "решать",
   "study.core_verbs.ru_0406": "делать",
   "study.core_verbs.ru_0465": "давать",
   "study.core_verbs.ru_0466": "брать",
@@ -2991,14 +3552,23 @@
   "study.exams_study.timetable": "расписание",
   "study.exams_study.university": "университет",
   "study.grammar_links.after": "после",
+  "study.grammar_links.although": "хотя",
   "study.grammar_links.and": "и",
   "study.grammar_links.because": "потому что",
   "study.grammar_links.before": "до",
+  "study.grammar_links.besides": "кроме того",
   "study.grammar_links.but": "но",
+  "study.grammar_links.he": "он",
   "study.grammar_links.here": "здесь",
   "study.grammar_links.however": "однако",
+  "study.grammar_links.indeed": "действительно",
+  "study.grammar_links.instead": "вместо этого",
+  "study.grammar_links.moreover": "более того",
   "study.grammar_links.now": "сейчас",
   "study.grammar_links.or": "или",
+  "study.grammar_links.otherwise": "иначе",
+  "study.grammar_links.plus": "плюс",
+  "study.grammar_links.rather": "скорее",
   "study.grammar_links.ru_0411": "этот",
   "study.grammar_links.ru_0412": "тот",
   "study.grammar_links.ru_0416": "очень",
@@ -3042,8 +3612,19 @@
   "study.grammar_links.ru_2806_a1": "довольно близко нас",
   "study.grammar_links.ru_2807_a1": "довольно рано утром",
   "study.grammar_links.ru_2872_a2": "также как примере",
+  "study.grammar_links.she": "она",
+  "study.grammar_links.still": "всё ещё",
+  "study.grammar_links.then": "затем",
   "study.grammar_links.there": "там",
   "study.grammar_links.therefore": "поэтому",
+  "study.grammar_links.they": "они",
+  "study.grammar_links.though": "впрочем",
+  "study.grammar_links.thus": "таким образом",
+  "study.grammar_links.unless": "если только не",
+  "study.grammar_links.w_i": "я",
+  "study.grammar_links.we": "мы",
+  "study.grammar_links.yet": "пока",
+  "study.grammar_links.you": "ты",
   "study.language_learning.accent": "акцент",
   "study.language_learning.advanced": "продвинутый",
   "study.language_learning.alphabet": "алфавит",
@@ -3187,11 +3768,13 @@
   "study.numbers_time.ru_7106_a1": "выходной день отдых",
   "study.numbers_time.second": "секунда",
   "study.numbers_time.ten": "десять",
+  "study.numbers_time.thousand": "тысяча",
   "study.numbers_time.today": "сегодня",
   "study.numbers_time.tomorrow": "завтра",
   "study.numbers_time.week": "неделя",
   "study.numbers_time.year": "год",
   "study.numbers_time.yesterday": "вчера",
+  "study.numbers_time.zero": "ноль",
   "study.office_tech.battery": "батарейка",
   "study.office_tech.camera": "камера",
   "study.office_tech.charger": "зарядное устройство",
@@ -3302,21 +3885,37 @@
   "study.phone_comm.voicemail": "голосовая почта",
   "study.phone_comm.wrong_number": "неправильный номер",
   "study.polite_phrases.after_you": "после вас",
+  "study.polite_phrases.at_your_earliest_convenience": "при первой возможности",
+  "study.polite_phrases.best_regards": "с уважением",
+  "study.polite_phrases.best_wishes": "с наилучшими пожеланиями",
   "study.polite_phrases.certainly": "конечно",
   "study.polite_phrases.could_you_help_me": "не могли бы вы мне помочь",
   "study.polite_phrases.could_you_please": "не могли бы вы",
   "study.polite_phrases.could_you_repeat_that": "не могли бы вы повторить",
   "study.polite_phrases.excuse_me": "простите пожалуйста",
+  "study.polite_phrases.excuse_me_for_the_interruption": "извините, что перебиваю",
   "study.polite_phrases.good_evening": "добрый вечер",
   "study.polite_phrases.good_morning": "доброе утро",
   "study.polite_phrases.good_night": "спокойной ночи",
   "study.polite_phrases.hello": "привет",
   "study.polite_phrases.how_are_you": "как дела",
+  "study.polite_phrases.i_am_at_your_disposal": "я в вашем распоряжении",
+  "study.polite_phrases.i_am_at_your_service": "к вашим услугам",
+  "study.polite_phrases.i_am_delighted_to_assist": "буду рад помочь",
   "study.polite_phrases.i_am_fine": "я в порядке",
+  "study.polite_phrases.i_am_grateful_for_your_support": "благодарен за вашу поддержку",
+  "study.polite_phrases.i_am_happy_to_assist": "рад помочь",
+  "study.polite_phrases.i_am_happy_to_help_further": "рад продолжить помощь",
+  "study.polite_phrases.i_am_honored": "для меня это честь",
+  "study.polite_phrases.i_am_obliged": "очень обязан",
+  "study.polite_phrases.i_am_sorry": "простите",
   "study.polite_phrases.i_apologize_for_the_delay": "извините за задержку",
   "study.polite_phrases.i_appreciate_it": "я ценю это",
+  "study.polite_phrases.i_appreciate_your_consideration": "благодарю за внимание",
   "study.polite_phrases.i_appreciate_your_help": "благодарю за помощь",
+  "study.polite_phrases.i_kindly_request": "убедительно прошу",
   "study.polite_phrases.i_look_forward_to": "я с нетерпением жду",
+  "study.polite_phrases.i_look_forward_to_your_response": "жду вашего ответа",
   "study.polite_phrases.i_understand": "я понимаю",
   "study.polite_phrases.i_wish_you_success": "желаю вам успеха",
   "study.polite_phrases.i_would_like_to": "я хотел бы",
@@ -3327,6 +3926,7 @@
   "study.polite_phrases.nice_to_meet_you": "очень приятно",
   "study.polite_phrases.no": "нет",
   "study.polite_phrases.no_problem": "нет проблем",
+  "study.polite_phrases.no_worries": "не беспокойтесь",
   "study.polite_phrases.please": "будьте добры",
   "study.polite_phrases.ru_0427": "до свидания",
   "study.polite_phrases.ru_0428": "добро пожаловать",
@@ -3377,6 +3977,9 @@
   "study.polite_phrases.ru_7142_a1": "до скорого скоро снова",
   "study.polite_phrases.see_you_later": "до скорой встречи",
   "study.polite_phrases.thank_you": "спасибо",
+  "study.polite_phrases.thank_you_in_advance": "заранее спасибо",
+  "study.polite_phrases.thank_you_very_much": "большое спасибо",
+  "study.polite_phrases.would_you_mind": "вы не возражаете",
   "study.polite_phrases.yes": "да",
   "study.polite_phrases.you_are_welcome": "пожалуйста",
   "study.prepositions.about": "о",
@@ -3430,6 +4033,35 @@
   "study.quantities.quarter": "четверть",
   "study.quantities.some": "некоторые",
   "study.quantities.thousand": "тысяча",
+  "study.questions_pron.everyone": "каждый",
+  "study.questions_pron.everything": "всё",
+  "study.questions_pron.he": "он",
+  "study.questions_pron.her": "её",
+  "study.questions_pron.him": "его",
+  "study.questions_pron.how": "как",
+  "study.questions_pron.it": "оно",
+  "study.questions_pron.me": "меня",
+  "study.questions_pron.my": "мой",
+  "study.questions_pron.our": "наш",
+  "study.questions_pron.she": "она",
+  "study.questions_pron.someone": "кто-то",
+  "study.questions_pron.something": "что-то",
+  "study.questions_pron.that": "то",
+  "study.questions_pron.them": "их",
+  "study.questions_pron.these": "эти",
+  "study.questions_pron.they": "они",
+  "study.questions_pron.this": "это",
+  "study.questions_pron.those": "те",
+  "study.questions_pron.us": "нас",
+  "study.questions_pron.we": "мы",
+  "study.questions_pron.what": "что",
+  "study.questions_pron.when": "когда",
+  "study.questions_pron.where": "где",
+  "study.questions_pron.which": "какой",
+  "study.questions_pron.who": "кто",
+  "study.questions_pron.why": "почему",
+  "study.questions_pron.you": "ты",
+  "study.questions_pron.your": "твой",
   "study.school.book": "книга",
   "study.school.dictionary": "словарь",
   "study.school.eraser": "ластик",
@@ -8654,6 +9286,26 @@
   "basics.greetings.thanks": "B2",
   "basics.greetings.welcome": "B2",
   "basics.greetings.you_are_welcome": "B2",
+  "basics.numbers.eight": "B1",
+  "basics.numbers.eighteen": "B1",
+  "basics.numbers.eleven": "B1",
+  "basics.numbers.fifteen": "B1",
+  "basics.numbers.five": "B1",
+  "basics.numbers.four": "B1",
+  "basics.numbers.fourteen": "B1",
+  "basics.numbers.nine": "B1",
+  "basics.numbers.nineteen": "B1",
+  "basics.numbers.one": "B1",
+  "basics.numbers.seven": "B1",
+  "basics.numbers.seventeen": "B1",
+  "basics.numbers.six": "B2",
+  "basics.numbers.sixteen": "B2",
+  "basics.numbers.ten": "B2",
+  "basics.numbers.thirteen": "B2",
+  "basics.numbers.three": "B2",
+  "basics.numbers.twelve": "B2",
+  "basics.numbers.twenty": "B2",
+  "basics.numbers.two": "B2",
   "core_basics.actions_and_movement.ru_v_03": "B1",
   "core_basics.actions_and_movement.ru_v_04": "B1",
   "core_basics.actions_and_movement.ru_v_05": "B1",
@@ -8838,17 +9490,28 @@
   "home.bedroom.ru_5811_a1": "C1",
   "home.bedroom.ru_5880_a2": "C1",
   "home.bedroom.wardrobe": "A1",
+  "home.colors.amber": "B2",
   "home.colors.beige": "A2",
   "home.colors.black": "A1",
   "home.colors.blue": "A1",
+  "home.colors.bronze": "B2",
   "home.colors.brown": "A1",
+  "home.colors.copper": "B2",
+  "home.colors.crimson": "B2",
+  "home.colors.emerald": "B2",
   "home.colors.gold": "A2",
   "home.colors.gray": "A2",
   "home.colors.green": "A1",
+  "home.colors.indigo": "B2",
+  "home.colors.lavender": "B2",
   "home.colors.maroon": "B1",
+  "home.colors.mint": "B2",
+  "home.colors.mustard": "B2",
   "home.colors.olive": "B1",
   "home.colors.orange": "A1",
+  "home.colors.peach": "B2",
   "home.colors.pink": "A1",
+  "home.colors.plum": "B2",
   "home.colors.purple": "A2",
   "home.colors.red": "A1",
   "home.colors.ru_0010": "A1",
@@ -8899,7 +9562,12 @@
   "home.colors.ru_5850_a2": "B2",
   "home.colors.ru_5852_a2": "B2",
   "home.colors.ru_5854_a2": "B2",
+  "home.colors.ruby": "B2",
+  "home.colors.salmon": "B2",
+  "home.colors.sand": "B2",
+  "home.colors.scarlet": "B2",
   "home.colors.silver": "A2",
+  "home.colors.teal": "B2",
   "home.colors.white": "A1",
   "home.colors.yellow": "A1",
   "home.cooking_tools.apron": "B1",
@@ -10439,9 +11107,16 @@
   "study.computing.upload": "B2",
   "study.computing.virus": "B2",
   "study.computing.website": "B2",
+  "study.core_verbs.adapt": "B2",
+  "study.core_verbs.advise": "B2",
+  "study.core_verbs.analyze": "B2",
   "study.core_verbs.choose": "B1",
   "study.core_verbs.close": "A2",
+  "study.core_verbs.collaborate": "B2",
   "study.core_verbs.come": "A1",
+  "study.core_verbs.compare": "B2",
+  "study.core_verbs.consult": "B2",
+  "study.core_verbs.design": "B2",
   "study.core_verbs.drink": "A1",
   "study.core_verbs.eat": "A1",
   "study.core_verbs.explain": "B1",
@@ -10449,12 +11124,17 @@
   "study.core_verbs.forget": "B1",
   "study.core_verbs.go": "A1",
   "study.core_verbs.help": "A2",
+  "study.core_verbs.improve": "B2",
   "study.core_verbs.know": "A2",
   "study.core_verbs.learn": "A2",
   "study.core_verbs.listen": "A1",
   "study.core_verbs.open": "A2",
+  "study.core_verbs.organize": "B2",
+  "study.core_verbs.present": "B2",
   "study.core_verbs.read": "A1",
   "study.core_verbs.remember": "B1",
+  "study.core_verbs.research": "B2",
+  "study.core_verbs.resolve": "B2",
   "study.core_verbs.ru_0406": "A1",
   "study.core_verbs.ru_0465": "A2",
   "study.core_verbs.ru_0466": "A2",
@@ -10541,14 +11221,23 @@
   "study.exams_study.timetable": "B2",
   "study.exams_study.university": "B2",
   "study.grammar_links.after": "A2",
+  "study.grammar_links.although": "B2",
   "study.grammar_links.and": "A1",
   "study.grammar_links.because": "A1",
   "study.grammar_links.before": "A2",
+  "study.grammar_links.besides": "B2",
   "study.grammar_links.but": "A1",
+  "study.grammar_links.he": "B2",
   "study.grammar_links.here": "A1",
   "study.grammar_links.however": "B1",
+  "study.grammar_links.indeed": "B2",
+  "study.grammar_links.instead": "B2",
+  "study.grammar_links.moreover": "B2",
   "study.grammar_links.now": "A1",
   "study.grammar_links.or": "A1",
+  "study.grammar_links.otherwise": "B2",
+  "study.grammar_links.plus": "B2",
+  "study.grammar_links.rather": "B2",
   "study.grammar_links.ru_0411": "A1",
   "study.grammar_links.ru_0412": "A1",
   "study.grammar_links.ru_0416": "A1",
@@ -10592,8 +11281,19 @@
   "study.grammar_links.ru_2806_a1": "B2",
   "study.grammar_links.ru_2807_a1": "B2",
   "study.grammar_links.ru_2872_a2": "B2",
+  "study.grammar_links.she": "B2",
+  "study.grammar_links.still": "B2",
+  "study.grammar_links.then": "B2",
   "study.grammar_links.there": "A1",
   "study.grammar_links.therefore": "B1",
+  "study.grammar_links.they": "B2",
+  "study.grammar_links.though": "B2",
+  "study.grammar_links.thus": "B2",
+  "study.grammar_links.unless": "B2",
+  "study.grammar_links.w_i": "B2",
+  "study.grammar_links.we": "B2",
+  "study.grammar_links.yet": "B2",
+  "study.grammar_links.you": "B2",
   "study.language_learning.accent": "B1",
   "study.language_learning.advanced": "B1",
   "study.language_learning.alphabet": "B1",
@@ -10737,11 +11437,13 @@
   "study.numbers_time.ru_7106_a1": "B2",
   "study.numbers_time.second": "B1",
   "study.numbers_time.ten": "A1",
+  "study.numbers_time.thousand": "B2",
   "study.numbers_time.today": "A1",
   "study.numbers_time.tomorrow": "A1",
   "study.numbers_time.week": "A2",
   "study.numbers_time.year": "A2",
   "study.numbers_time.yesterday": "A1",
+  "study.numbers_time.zero": "B2",
   "study.office_tech.battery": "A2",
   "study.office_tech.camera": "A2",
   "study.office_tech.charger": "A2",
@@ -10852,21 +11554,37 @@
   "study.phone_comm.voicemail": "B2",
   "study.phone_comm.wrong_number": "B2",
   "study.polite_phrases.after_you": "B2",
+  "study.polite_phrases.at_your_earliest_convenience": "B2",
+  "study.polite_phrases.best_regards": "B2",
+  "study.polite_phrases.best_wishes": "B2",
   "study.polite_phrases.certainly": "B2",
   "study.polite_phrases.could_you_help_me": "B2",
   "study.polite_phrases.could_you_please": "B2",
   "study.polite_phrases.could_you_repeat_that": "B2",
   "study.polite_phrases.excuse_me": "A2",
+  "study.polite_phrases.excuse_me_for_the_interruption": "B2",
   "study.polite_phrases.good_evening": "A1",
   "study.polite_phrases.good_morning": "A1",
   "study.polite_phrases.good_night": "A1",
   "study.polite_phrases.hello": "A1",
   "study.polite_phrases.how_are_you": "A2",
+  "study.polite_phrases.i_am_at_your_disposal": "B2",
+  "study.polite_phrases.i_am_at_your_service": "B2",
+  "study.polite_phrases.i_am_delighted_to_assist": "B2",
   "study.polite_phrases.i_am_fine": "B2",
+  "study.polite_phrases.i_am_grateful_for_your_support": "B2",
+  "study.polite_phrases.i_am_happy_to_assist": "B2",
+  "study.polite_phrases.i_am_happy_to_help_further": "B2",
+  "study.polite_phrases.i_am_honored": "B2",
+  "study.polite_phrases.i_am_obliged": "B2",
+  "study.polite_phrases.i_am_sorry": "B2",
   "study.polite_phrases.i_apologize_for_the_delay": "B2",
   "study.polite_phrases.i_appreciate_it": "B2",
+  "study.polite_phrases.i_appreciate_your_consideration": "B2",
   "study.polite_phrases.i_appreciate_your_help": "B2",
+  "study.polite_phrases.i_kindly_request": "B2",
   "study.polite_phrases.i_look_forward_to": "B2",
+  "study.polite_phrases.i_look_forward_to_your_response": "B2",
   "study.polite_phrases.i_understand": "B2",
   "study.polite_phrases.i_wish_you_success": "B2",
   "study.polite_phrases.i_would_like_to": "B2",
@@ -10877,6 +11595,7 @@
   "study.polite_phrases.nice_to_meet_you": "B2",
   "study.polite_phrases.no": "A1",
   "study.polite_phrases.no_problem": "B2",
+  "study.polite_phrases.no_worries": "B2",
   "study.polite_phrases.please": "A1",
   "study.polite_phrases.ru_0427": "A1",
   "study.polite_phrases.ru_0428": "A1",
@@ -10927,6 +11646,9 @@
   "study.polite_phrases.ru_7142_a1": "B2",
   "study.polite_phrases.see_you_later": "A2",
   "study.polite_phrases.thank_you": "A1",
+  "study.polite_phrases.thank_you_in_advance": "B2",
+  "study.polite_phrases.thank_you_very_much": "B2",
+  "study.polite_phrases.would_you_mind": "B2",
   "study.polite_phrases.yes": "A1",
   "study.polite_phrases.you_are_welcome": "A1",
   "study.prepositions.about": "A2",
@@ -10980,6 +11702,35 @@
   "study.quantities.quarter": "B1",
   "study.quantities.some": "B2",
   "study.quantities.thousand": "B2",
+  "study.questions_pron.everyone": "A1",
+  "study.questions_pron.everything": "A1",
+  "study.questions_pron.he": "A1",
+  "study.questions_pron.her": "A1",
+  "study.questions_pron.him": "A1",
+  "study.questions_pron.how": "A1",
+  "study.questions_pron.it": "A1",
+  "study.questions_pron.me": "A1",
+  "study.questions_pron.my": "A1",
+  "study.questions_pron.our": "A1",
+  "study.questions_pron.she": "A1",
+  "study.questions_pron.someone": "A1",
+  "study.questions_pron.something": "A2",
+  "study.questions_pron.that": "A2",
+  "study.questions_pron.them": "A2",
+  "study.questions_pron.these": "A2",
+  "study.questions_pron.they": "A2",
+  "study.questions_pron.this": "A2",
+  "study.questions_pron.those": "A2",
+  "study.questions_pron.us": "A2",
+  "study.questions_pron.we": "A2",
+  "study.questions_pron.what": "A2",
+  "study.questions_pron.when": "A2",
+  "study.questions_pron.where": "A2",
+  "study.questions_pron.which": "B1",
+  "study.questions_pron.who": "B1",
+  "study.questions_pron.why": "B1",
+  "study.questions_pron.you": "B1",
+  "study.questions_pron.your": "B1",
   "study.school.book": "A1",
   "study.school.dictionary": "A2",
   "study.school.eraser": "A1",
