@@ -22,9 +22,6 @@ class AppLocalizationsUz extends AppLocalizations {
   String get navFocus => 'Diqqat';
 
   @override
-  String get navCalendar => 'Taqvim';
-
-  @override
   String get navSpaces => 'Boʻlimlar';
 
   @override
@@ -406,9 +403,6 @@ class AppLocalizationsUz extends AppLocalizations {
   String focusCycle(int current, int total) {
     return '$current/$total-sikl';
   }
-
-  @override
-  String get focusSkipBreak => 'Tanaffusni oʻtkazib yuborish';
 
   @override
   String get focusStartBreak => 'Tanaffusni boshlash';
@@ -1742,12 +1736,6 @@ class AppLocalizationsUz extends AppLocalizations {
       'Maʼlumotlaringiz faqat shu qurilmada saqlanadi va shifrlangan. Hisob, tahlil va kuzatuv yoʻq.';
 
   @override
-  String get backupTitle => 'Ma’lumotlarimni zaxiralash';
-
-  @override
-  String get backupDesc => 'Hamma narsaning nusxasi. Parol majburiy emas.';
-
-  @override
   String get settingsRestore => 'Zaxira nusxadan tiklash';
 
   @override
@@ -1778,11 +1766,6 @@ class AppLocalizationsUz extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Parolni tasdiqlang';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Majburiy emas. Parolsiz uchun bo‘sh qoldiring yoki kamida $count ta belgi kiriting. Yo‘qolgan parolni tiklab bo‘lmaydi.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Parollar mos emas';
@@ -2300,11 +2283,6 @@ class AppLocalizationsUz extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count ta navbatda';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count ta yangi';
   }
 
   @override
@@ -3276,12 +3254,6 @@ class AppLocalizationsUz extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'Ilova tili';
-
-  @override
-  String get speechFrontLanguage => 'Old tomon tili';
-
-  @override
-  String get speechBackLanguage => 'Orqa tomon tili';
 
   @override
   String get speechRepeat => 'Har bir oʻqishni takrorlash';
@@ -4329,7 +4301,7 @@ class AppLocalizationsUz extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Pomodoro, teskari sanoq yoki ochiq vaqtni tanlab, «Boshlash» ni bosing; tanaffuslar avtomatik kelishi mumkin. Sozlamalarda yakunlash ovozini tanlash, diqqat paytida «Bezovta qilinmasin» ni yoqish va tabiat tovushlarini har bir seans bilan ijro etish mumkin.';
+      'Pomodoro, teskari sanoq yoki ochiq vaqtni tanlab, «Boshlash» ni bosing; tanaffuslar avtomatik kelishi mumkin. Diqqat ekranida seanslar rejasi ostida yakunlash ovozini va har bir seans uchun tabiat tovushlarini tanlang. Diqqat paytida «Bezovta qilinmasin» ni Sozlamalarda yoqing.';
 
   @override
   String get faqSoundsQ => 'Tabiat tovushlarini aralashtirsa boʻladimi?';
@@ -4926,20 +4898,7 @@ class AppLocalizationsUz extends AppLocalizations {
   String get focusCalmPacingHint => 'Faqat butun daqiqalar va halqa, taqillovchi soniyalarsiz';
 
   @override
-  String get focusFlipHint => 'Boshlash uchun telefonni yuzi bilan pastga qoʻying';
-
-  @override
   String get focusImmersive => 'Toʻliq shoʻngʻish rejimi';
-
-  @override
-  String get focusImmersiveBlack => 'Toʻliq qora (batareyani tejaydi)';
-
-  @override
-  String get focusFlipToFocus => 'Agʻdarib diqqat';
-
-  @override
-  String get focusFlipToFocusHint =>
-      'Shoʻngʻish rejimida: yuzi bilan pastga qoʻyish boshlaydi, koʻtarish pauza qiladi';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5103,4 +5062,288 @@ class AppLocalizationsUz extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Oltin';
+
+  @override
+  String get gameSentenceTitle => 'Gapni to‘ldiring';
+
+  @override
+  String get gameNeedSentences =>
+      'Bu o‘yinni o‘ynash uchun misolida so‘z bor kamida 4 ta karta qo‘shing.';
+
+  @override
+  String get gameStatsTitle => 'O\'yinlar';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count raund',
+      one: '1 raund',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'O‘yinlar nima?';
+
+  @override
+  String get faqGamesA =>
+      'Oltita o‘yin takrorlash jadvalingizga tegmasdan to‘plamni mashq qildiradi. Kunlik raund barcha to‘plamlardagi eng qiyin kartalarni aralashtiradi. Medallar eng yaxshi natijani ko‘rsatadi: bronza 60%, kumush 80%, oltin 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Do‘stingizni taklif qiling';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" o‘yinida $total tadan $right tasini topdim. Meni yenga olasizmi?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Kunlik raund tayyor';
+
+  @override
+  String get notifDailyRoundBody => 'Qisqa o‘yin so‘zlaringizni yangi saqlaydi.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Kunlik raund eslatmasi';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Kuniga bir marta, faqat 4 ta karta bilan o‘ynash mumkin bo‘lganda. Odatda o‘chirilgan.';
+
+  @override
+  String get packTopicHome => 'Uy';
+
+  @override
+  String get packTopicLife => 'Hayot';
+
+  @override
+  String get packTopicStudy => 'Taʼlim';
+
+  @override
+  String get packTopicWorld => 'Dunyo';
+
+  @override
+  String get packTopicStudyWork => 'Taʼlim va ish';
+
+  @override
+  String get packTopicDailyLife => 'Kundalik hayot';
+
+  @override
+  String get packTopicBasics => 'Asoslar';
+
+  @override
+  String get packTopicAdvanced => 'Murakkab mavzular';
+
+  @override
+  String get packTopicTravel => 'Sayohat';
+
+  @override
+  String get packTopicWork => 'Ish';
+
+  @override
+  String get packTopicHealth => 'Salomatlik';
+
+  @override
+  String get packTopicCareerTravel => 'Karyera va sayohat';
+
+  @override
+  String get packTopicSocietyTech => 'Jamiyat va texnologiya';
+
+  @override
+  String get packTopicFoodDrink => 'Ovqat va ichimliklar';
+
+  @override
+  String get notifBriefTitle => 'Kuningiz';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Bugungi vazifalar: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Takrorlash kartalari: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Keyingi namoz: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Ertalabki xulosa';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Bugungi vazifalar, takrorlash kartalari va keyingi namoz bitta bildirishnomada';
+
+  @override
+  String get settingsMorningBriefTime => 'Xulosa vaqti';
+
+  @override
+  String get reviewTrickyWord => 'Qiyin so‘z';
+
+  @override
+  String get reviewCalmVisuals => 'Ko‘z qulayligi';
+
+  @override
+  String get reviewTravelMode => 'Sayohat rejimi';
+
+  @override
+  String get engagePromptTitle => 'Deep Focus sizga yordam beryaptimi?';
+
+  @override
+  String get engagePromptBody =>
+      'Agar u o‘qishingizga yordam bersa, tezkor baho yoki do‘stga ulashish biz uchun juda muhim.';
+
+  @override
+  String get engageRate => 'Ilovani baholash';
+
+  @override
+  String get engageDone => 'Boshqa so‘ramaslik';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Deep Focus’da hozirgina chalg‘imasdan $minutes daqiqalik fokus seansini yakunladim 🎯\nOflayn o‘qish taymeri, aqlli kartochkalar va kunlik rejalashtirgich:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Deep Focus bilan aqlliroq o‘qiyman — oflayn Pomodoro taymeri, aqlli kartochkalar va vazifalar bitta sokin ilovada 📚✨\nGoogle Play’da bepul sinab ko‘ring:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Deep Focus’da ketma-ket $days kunlik o‘qish seriyasiga erishdim 📚✨\nFokus odatini bepul shakllantiring:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Deep Focus bilan tayyorlagan o‘quv yozuvlarim bilan bo‘lishaman 📖💡\nGoogle Play’dan bepul yuklab, oflayn aqlliroq o‘qing:';
+
+  @override
+  String get engageShareChallenge =>
+      'Bugungi o‘qish musobaqasi: necha daqiqa fokus qila olasiz? ⏱️🚀\nDeep Focus’da men bilan qo‘shiling (bepul oflayn taymer va kartochkalar):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Deep Focus’da “$badge” nishonini oldim 🏅\nFokus odatini bepul shakllantiring:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days kunlik o‘qish seriyasi!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 soat fokus';
+
+  @override
+  String get engageBadgeCards => '100 ta kartochka takrorlandi';
+
+  @override
+  String get engageInviteStudy => 'Do‘stingizni birga o‘qishga taklif qiling';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Bu hafta Deep Focus bilan $time diqqat bilan o‘qidim 📚✨\nDiqqat odatini bepul shakllantiring:';
+  }
+
+  @override
+  String get flashSubtitle => 'Kartalaringizni tartibga soling va aqlli o‘rganing';
+
+  @override
+  String get tasksAddNewButton => 'Yangi vazifa qo‘shish';
+
+  @override
+  String get focusReset => 'Asliga qaytarish';
+
+  @override
+  String backupLast(String when) {
+    return 'Oxirgi zaxira nusxa: $when';
+  }
+
+  @override
+  String get backupTitle => 'Ma’lumotlarimni zaxiralash';
+
+  @override
+  String get backupDesc => 'Hamma narsaning nusxasi. Parol majburiy emas.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Majburiy emas. Parolsiz uchun bo‘sh qoldiring yoki kamida $count ta belgi kiriting. Yo‘qolgan parolni tiklab bo‘lmaydi.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Kunimni Deep Focus bilan rejalashtiraman — vazifalar va sokin diqqat taymeri bitta oddiy ilovada ✅\nGoogle Play’da bepul sinab ko‘ring:';
+
+  @override
+  String get engageShareGoals =>
+      'Maqsadlarim sari Deep Focus bilan intilaman — kichik qadamlar, xotirjam kuzatiladi 🎯\nGoogle Play’da bepul sinab ko‘ring:';
+
+  @override
+  String get engageShareSounds =>
+      'Deep Focus’da tabiatning sokin tovushlari bilan diqqatni jamlayman — yomg‘ir, okean to‘lqinlari va o‘rmon qushlari 🌿\nGoogle Play’da bepul sinab ko‘ring:';
+
+  @override
+  String get pairTitle => 'Til juftligi';
+
+  @override
+  String get pairLearn => 'O\'rganyapman';
+
+  @override
+  String get pairMine => 'Mening tilim';
+
+  @override
+  String get pairSwap => 'Tillarni almashtirish';
+
+  @override
+  String get sectionsMyWords => 'Mening so‘zlarim';
+
+  @override
+  String get sectionsBrowse => 'Bo‘limlar';
+
+  @override
+  String get sectionsAll => 'Barcha so‘zlar';
+
+  @override
+  String get sectionsAsCards => 'Kartochkalar sifatida ko‘rsatish';
+
+  @override
+  String get sectionsAsList => 'Ro‘yxat sifatida ko‘rsatish';
+
+  @override
+  String get sectionsNew => 'Yangi bo‘lim';
+
+  @override
+  String get sectionsName => 'Bo‘lim nomi';
+
+  @override
+  String get sectionsHidden => 'Yashirin bo‘limlar';
+
+  @override
+  String get sectionsHide => 'Yashirish';
+
+  @override
+  String get sectionsRename => 'Nomini o‘zgartirish';
+
+  @override
+  String get sectionsMerge => 'Birlashtirish…';
+
+  @override
+  String get sectionsMove => 'Bo‘limga ko‘chirish';
+
+  @override
+  String get sectionsStudyThis => 'Shu bo‘limni o‘rganish';
+
+  @override
+  String get sectionsStudyAll => 'Hammasini o‘rganish';
+
+  @override
+  String get sectionsEmpty => 'Bu yerda hozircha hech narsa yo‘q';
+
+  @override
+  String get sectionsShowStats => 'Statistikani tepada ko‘rsatish';
 }
