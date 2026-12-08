@@ -11202,6 +11202,11 @@
    "en": "classmate",
    "note": ""
   },
+  "co_parent": {
+   "emoji": "",
+   "en": "co-parent",
+   "note": "a person who shares parenting duties"
+  },
   "colleague": {
    "ar": "زميل عمل",
    "emoji": "",
@@ -11265,6 +11270,11 @@
    "en": "elder sister",
    "note": ""
   },
+  "eldest": {
+   "emoji": "",
+   "en": "eldest",
+   "note": "the oldest child or member"
+  },
   "engagement": {
    "ar": "خطوبة",
    "emoji": "",
@@ -11288,6 +11298,11 @@
    "emoji": "",
    "en": "fiance",
    "note": ""
+  },
+  "firstborn": {
+   "emoji": "",
+   "en": "firstborn",
+   "note": "the first child born in a family"
   },
   "forefather": {
    "emoji": "",
@@ -11431,6 +11446,11 @@
    "en": "man",
    "note": ""
   },
+  "matriarch": {
+   "emoji": "",
+   "en": "matriarch",
+   "note": "female head of a family or clan"
+  },
   "member": {
    "ar": "عضو",
    "emoji": "",
@@ -11489,6 +11509,11 @@
    "emoji": "",
    "en": "parents",
    "note": ""
+  },
+  "patriarch": {
+   "emoji": "",
+   "en": "patriarch",
+   "note": "male head of a family or clan"
   },
   "peer": {
    "emoji": "",
@@ -11557,6 +11582,11 @@
    "en": "stepmother",
    "note": "wife of one's parent by remarriage"
   },
+  "stepsibling": {
+   "emoji": "",
+   "en": "stepsibling",
+   "note": "a sibling gained through a parent's remarriage"
+  },
   "stepson": {
    "emoji": "",
    "en": "stepson",
@@ -11620,6 +11650,11 @@
    "emoji": "",
    "en": "wedding",
    "note": ""
+  },
+  "wedlock": {
+   "emoji": "",
+   "en": "wedlock",
+   "note": "the state of being married"
   },
   "widow": {
    "ar": "أرملة",
@@ -12295,6 +12330,11 @@
    "en": "budgeting",
    "note": "planning how to spend a fixed amount of money"
   },
+  "bulk_buying": {
+   "emoji": "📦",
+   "en": "bulk buying",
+   "note": "purchasing large quantities at once"
+  },
   "buy": {
    "ar": "يشتري",
    "emoji": "",
@@ -12352,6 +12392,16 @@
    "emoji": "",
    "en": "closed",
    "note": ""
+  },
+  "compensation": {
+   "emoji": "",
+   "en": "compensation",
+   "note": "money awarded to balance a loss"
+  },
+  "cost_effective": {
+   "emoji": "",
+   "en": "cost-effective",
+   "note": "providing good value for money spent"
   },
   "counterfeit": {
    "emoji": "",
@@ -12414,6 +12464,11 @@
    "en": "exorbitant",
    "note": "unreasonably high cost or rate"
   },
+  "exorbitantly": {
+   "emoji": "",
+   "en": "exorbitantly",
+   "note": "to an unreasonably high degree"
+  },
   "expensive": {
    "ar": "غالٍ",
    "emoji": "",
@@ -12454,6 +12509,11 @@
    "en": "grocery store",
    "note": ""
   },
+  "haggling": {
+   "emoji": "",
+   "en": "haggling",
+   "note": "arguing over a price"
+  },
   "impulse_buy": {
    "emoji": "",
    "en": "impulse buy",
@@ -12486,6 +12546,16 @@
    "en": "label",
    "note": ""
   },
+  "lucrative": {
+   "emoji": "",
+   "en": "lucrative",
+   "note": "producing a large amount of profit"
+  },
+  "mark_up": {
+   "emoji": "",
+   "en": "mark up",
+   "note": "to increase the retail price"
+  },
   "markdown": {
    "emoji": "",
    "en": "markdown",
@@ -12501,6 +12571,16 @@
    "emoji": "🛍️",
    "en": "merchandise",
    "note": "goods to be bought and sold"
+  },
+  "monetary": {
+   "emoji": "",
+   "en": "monetary",
+   "note": "relating to money or currency"
+  },
+  "nest_egg": {
+   "emoji": "",
+   "en": "nest egg",
+   "note": "a sum of money saved for the future"
   },
   "new_arrival": {
    "ar": "وصل حديثا",
@@ -12532,6 +12612,11 @@
    "en": "out of stock",
    "note": ""
   },
+  "overcharge": {
+   "emoji": "",
+   "en": "overcharge",
+   "note": "to charge too high a price"
+  },
   "overpriced": {
    "emoji": "",
    "en": "overpriced",
@@ -12554,6 +12639,11 @@
    "emoji": "",
    "en": "price",
    "note": ""
+  },
+  "price_gouging": {
+   "emoji": "",
+   "en": "price gouging",
+   "note": "raising prices unfairly during crisis"
   },
   "price_tag": {
    "ar": "بطاقة السعر",
@@ -12588,6 +12678,11 @@
    "emoji": "",
    "en": "refund",
    "note": ""
+  },
+  "reimbursement": {
+   "emoji": "",
+   "en": "reimbursement",
+   "note": "repayment for expenses incurred"
   },
   "retail": {
    "ar": "تجزئة",
@@ -12667,6 +12762,16 @@
    "en": "size",
    "note": ""
   },
+  "squander": {
+   "emoji": "",
+   "en": "squander",
+   "note": "to waste money recklessly"
+  },
+  "store_credit": {
+   "emoji": "💳",
+   "en": "store credit",
+   "note": "refund usable only in that shop"
+  },
   "supermarket": {
    "ar": "سوبر ماركت",
    "emoji": "",
@@ -12678,6 +12783,11 @@
    "emoji": "",
    "en": "tax",
    "note": ""
+  },
+  "thriftiness": {
+   "emoji": "",
+   "en": "thriftiness",
+   "note": "the quality of using money carefully"
   },
   "total_price": {
    "ar": "السعر الإجمالي",
@@ -12695,6 +12805,11 @@
    "emoji": "",
    "en": "try on",
    "note": ""
+  },
+  "undercharge": {
+   "emoji": "",
+   "en": "undercharge",
+   "note": "to charge less than the correct price"
   },
   "vendor": {
    "emoji": "",
@@ -24165,6 +24280,11 @@
   }
  },
  "world.directions": {
+  "abutting": {
+   "emoji": "",
+   "en": "abutting",
+   "note": "directly touching or sharing a boundary"
+  },
   "address": {
    "ar": "عنوان المكان",
    "emoji": "",
@@ -24191,6 +24311,11 @@
    "emoji": "",
    "en": "aligned",
    "note": "placed in a straight line or correct position"
+  },
+  "asymmetrical": {
+   "emoji": "",
+   "en": "asymmetrical",
+   "note": "lacking symmetry or equal arrangement"
   },
   "at_the_corner": {
    "ar": "عند الزاوية",
@@ -24220,6 +24345,11 @@
    "en": "bordering",
    "note": "forming an edge alongside something"
   },
+  "cardinal_directions": {
+   "emoji": "",
+   "en": "cardinal directions",
+   "note": "the four main points of a compass"
+  },
   "centrality": {
    "emoji": "",
    "en": "centrality",
@@ -24235,6 +24365,16 @@
    "emoji": "",
    "en": "concentric",
    "note": "sharing the same center point"
+  },
+  "contiguous": {
+   "emoji": "",
+   "en": "contiguous",
+   "note": "sharing a common border or touching along a line"
+  },
+  "convergence": {
+   "emoji": "",
+   "en": "convergence",
+   "note": "the point where several lines or paths meet"
   },
   "corner": {
    "ar": "زاوية الشارع",
@@ -24258,6 +24398,11 @@
    "en": "distance",
    "note": ""
   },
+  "divergence": {
+   "emoji": "",
+   "en": "divergence",
+   "note": "the process of splitting or moving in different directions"
+  },
   "down": {
    "ar": "أسفل",
    "emoji": "",
@@ -24275,6 +24420,11 @@
    "en": "far",
    "note": ""
   },
+  "flank": {
+   "emoji": "",
+   "en": "flank",
+   "note": "the side or border of something"
+  },
   "flanking": {
    "emoji": "",
    "en": "flanking",
@@ -24285,6 +24435,11 @@
    "emoji": "",
    "en": "follow the road",
    "note": ""
+  },
+  "foreground": {
+   "emoji": "",
+   "en": "foreground",
+   "note": "the part of a view nearest to the observer"
   },
   "go_straight": {
    "ar": "امش مباشرة",
@@ -24330,6 +24485,11 @@
    "en": "intersection",
    "note": ""
   },
+  "interspersed": {
+   "emoji": "",
+   "en": "interspersed",
+   "note": "placed or scattered at intervals among other things"
+  },
   "juxtaposed": {
    "emoji": "",
    "en": "juxtaposed",
@@ -24357,6 +24517,11 @@
    "en": "left",
    "note": ""
   },
+  "linear": {
+   "emoji": "",
+   "en": "linear",
+   "note": "arranged in or extending along a straight line"
+  },
   "longitude": {
    "emoji": "🌐",
    "en": "longitude",
@@ -24374,6 +24539,11 @@
    "en": "map reading",
    "note": ""
   },
+  "margin": {
+   "emoji": "",
+   "en": "margin",
+   "note": "the outer edge or border of an area"
+  },
   "middle": {
    "ar": "وسط",
    "emoji": "",
@@ -24384,6 +24554,11 @@
    "emoji": "",
    "en": "midway",
    "note": "at half the distance between two places"
+  },
+  "nadir": {
+   "emoji": "",
+   "en": "nadir",
+   "note": "the lowest point of a position or celestial sphere"
   },
   "near": {
    "ar": "قريب",
@@ -24409,6 +24584,11 @@
    "en": "northeast",
    "note": ""
   },
+  "offset": {
+   "emoji": "",
+   "en": "offset",
+   "note": "placed out of line or slightly displaced from center"
+  },
   "on_the_left": {
    "ar": "على اليسار",
    "emoji": "",
@@ -24433,6 +24613,11 @@
    "en": "opposite side",
    "note": ""
   },
+  "orientation": {
+   "emoji": "",
+   "en": "orientation",
+   "note": "the relative position or direction of something"
+  },
   "outermost": {
    "emoji": "",
    "en": "outermost",
@@ -24442,6 +24627,11 @@
    "emoji": "",
    "en": "outlying",
    "note": "situated far from a main center"
+  },
+  "outward": {
+   "emoji": "",
+   "en": "outward",
+   "note": "directed toward the outside or away from the center"
   },
   "parallel": {
    "emoji": "",
@@ -24453,6 +24643,11 @@
    "en": "perimeter",
    "note": "the continuous line forming the boundary of an area"
   },
+  "periphery": {
+   "emoji": "",
+   "en": "periphery",
+   "note": "the outer boundary or surrounding area"
+  },
   "perpendicular": {
    "emoji": "",
    "en": "perpendicular",
@@ -24462,6 +24657,11 @@
    "emoji": "",
    "en": "proximity",
    "note": "nearness in space, time, or relationship"
+  },
+  "rearward": {
+   "emoji": "",
+   "en": "rearward",
+   "note": "directed toward or located at the back"
   },
   "recessed": {
    "emoji": "",
@@ -24508,11 +24708,31 @@
    "en": "stratified",
    "note": "arranged in layers or levels"
   },
+  "subjacent": {
+   "emoji": "",
+   "en": "subjacent",
+   "note": "lying directly underneath or below another object"
+  },
+  "superimposed": {
+   "emoji": "",
+   "en": "superimposed",
+   "note": "placed or laid over something else"
+  },
+  "tangential": {
+   "emoji": "",
+   "en": "tangential",
+   "note": "touching a curve lightly or diverging from a main line"
+  },
   "there": {
    "ar": "هناك بالضبط",
    "emoji": "",
    "en": "there",
    "note": ""
+  },
+  "transverse": {
+   "emoji": "",
+   "en": "transverse",
+   "note": "situated or extending across something"
   },
   "traversal": {
    "emoji": "",
@@ -24547,6 +24767,11 @@
    "en": "vector",
    "note": "a course or direction aiming toward a target"
   },
+  "vertical": {
+   "emoji": "",
+   "en": "vertical",
+   "note": "positioned at a right angle to a horizontal plane"
+  },
   "vicinity": {
    "emoji": "",
    "en": "vicinity",
@@ -24563,6 +24788,16 @@
    "emoji": "",
    "en": "where is",
    "note": ""
+  },
+  "zenith": {
+   "emoji": "",
+   "en": "zenith",
+   "note": "the highest point directly above an observer"
+  },
+  "zig_zag": {
+   "emoji": "",
+   "en": "zigzag",
+   "note": "a line or path that proceeds by sharp alternating turns"
   }
  },
  "world.environment": {

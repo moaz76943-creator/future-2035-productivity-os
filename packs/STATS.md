@@ -1,22 +1,22 @@
 # Word packs status
 
-Updated 2026-12-08 15:52 UTC (written by the pack agent).
+Updated 2026-12-08 16:13 UTC (written by the pack agent).
 
-- shared concepts (English): **5230**
+- shared concepts (English): **5277**
 - languages: **127**
-- words in all packs: **275040**
+- words in all packs: **275163**
 
 | language | words | on shared concepts | list words | list words with a bridge (gloss or Arabic) | spot-check error rate |
 |---|---:|---:|---:|---:|---:|
-| ro | 7703 | 2621 | 5082 | 661 | 39.2% of 120 |
+| ro | 7689 | 2620 | 5069 | 660 | 37.5% of 160 |
 | el | 7676 | 2470 | 5206 | 353 | - |
 | ru | 7666 | 2488 | 5178 | 415 | - |
 | sv | 7316 | 2449 | 4867 | 367 | - |
 | pl | 7089 | 2439 | 4650 | 312 | - |
-| bg | 6411 | 2443 | 3968 | 1292 | 43.8% of 80 |
-| hi | 5361 | 4796 | 565 | 84 | - |
-| en | 5190 | 5190 | 0 | 0 | - |
-| fa | 4985 | 2573 | 2412 | 376 | - |
+| bg | 6399 | 2443 | 3956 | 1288 | 39.2% of 120 |
+| hi | 5396 | 4831 | 565 | 84 | - |
+| en | 5237 | 5237 | 0 | 0 | - |
+| fa | 5021 | 2609 | 2412 | 376 | - |
 | cs | 4512 | 2629 | 1883 | 17 | - |
 | tr | 4415 | 2488 | 1927 | 386 | - |
 | ur | 4404 | 2437 | 1967 | 345 | - |
@@ -31,7 +31,7 @@ Updated 2026-12-08 15:52 UTC (written by the pack agent).
 | es | 3515 | 2634 | 881 | 0 | - |
 | ko | 3489 | 2627 | 862 | 0 | - |
 | fr | 3337 | 2631 | 706 | 117 | - |
-| fi | 3213 | 2502 | 711 | 0 | - |
+| fi | 3244 | 2533 | 711 | 0 | - |
 | mn | 3141 | 2471 | 670 | 0 | - |
 | kk | 3140 | 2469 | 671 | 46 | - |
 | pt | 3101 | 2633 | 468 | 0 | - |
