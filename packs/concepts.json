@@ -11688,11 +11688,31 @@
   }
  },
  "life.restaurant": {
+  "ambiance": {
+   "emoji": "",
+   "en": "ambiance",
+   "note": "the atmosphere or mood of a dining place"
+  },
+  "appetite": {
+   "emoji": "",
+   "en": "appetite",
+   "note": "a natural desire to eat food"
+  },
+  "beverage": {
+   "emoji": "🥤",
+   "en": "beverage",
+   "note": "a drink of any type"
+  },
   "bill": {
    "ar": "فاتورة",
    "emoji": "",
    "en": "bill",
    "note": ""
+  },
+  "bland": {
+   "emoji": "",
+   "en": "bland",
+   "note": "lacking strong flavor or taste"
   },
   "bowl": {
    "ar": "وعاء",
@@ -11724,6 +11744,11 @@
    "en": "canteen",
    "note": ""
   },
+  "caterer": {
+   "emoji": "",
+   "en": "caterer",
+   "note": "a person or company providing food for events"
+  },
   "chef": {
    "ar": "طاهي",
    "emoji": "",
@@ -11735,6 +11760,26 @@
    "emoji": "",
    "en": "chutney sauce",
    "note": ""
+  },
+  "complimentary": {
+   "emoji": "",
+   "en": "complimentary",
+   "note": "provided free of charge by the establishment"
+  },
+  "condiment": {
+   "emoji": "🧂",
+   "en": "condiment",
+   "note": "a substance used to impart flavor to food"
+  },
+  "cuisine": {
+   "emoji": "🍲",
+   "en": "cuisine",
+   "note": "a style or method of cooking characteristic of a region"
+  },
+  "culinary": {
+   "emoji": "",
+   "en": "culinary",
+   "note": "related to cooking or the kitchen"
   },
   "cup": {
    "ar": "فنجان",
@@ -11748,6 +11793,11 @@
    "en": "daily special",
    "note": ""
   },
+  "delicacy": {
+   "emoji": "",
+   "en": "delicacy",
+   "note": "a choice or rare item of food"
+  },
   "delicious": {
    "ar": "لذيذ",
    "emoji": "",
@@ -11759,6 +11809,16 @@
    "emoji": "",
    "en": "dessert menu",
    "note": ""
+  },
+  "digestive": {
+   "emoji": "",
+   "en": "digestive",
+   "note": "relating to the digestion of food"
+  },
+  "diner": {
+   "emoji": "",
+   "en": "diner",
+   "note": "a person who is eating at a restaurant"
   },
   "dinner": {
    "ar": "عشاء",
@@ -11790,6 +11850,16 @@
    "en": "fast food",
    "note": ""
   },
+  "feast": {
+   "emoji": "🍲",
+   "en": "feast",
+   "note": "a large and elaborate meal"
+  },
+  "flavorful": {
+   "emoji": "",
+   "en": "flavorful",
+   "note": "full of pleasant and distinct taste"
+  },
   "fork": {
    "ar": "شوكة",
    "emoji": "",
@@ -11801,6 +11871,26 @@
    "emoji": "",
    "en": "full",
    "note": ""
+  },
+  "garnish": {
+   "emoji": "🌿",
+   "en": "garnish",
+   "note": "a small decorative item added to a dish"
+  },
+  "gourmet": {
+   "emoji": "",
+   "en": "gourmet",
+   "note": "high quality, specialized, or refined food"
+  },
+  "gratuity": {
+   "emoji": "",
+   "en": "gratuity",
+   "note": "a tip given to a server"
+  },
+  "hospitality": {
+   "emoji": "",
+   "en": "hospitality",
+   "note": "friendly and generous reception of guests"
   },
   "hungry": {
    "ar": "جائع",
@@ -11825,6 +11915,11 @@
    "emoji": "",
    "en": "knife",
    "note": ""
+  },
+  "leisurely": {
+   "emoji": "",
+   "en": "leisurely",
+   "note": "unhurried and relaxed, as in a meal"
   },
   "less_salt": {
    "ar": "ملح أقل",
@@ -11874,11 +11969,26 @@
    "en": "not spicy",
    "note": ""
   },
+  "nourishing": {
+   "emoji": "",
+   "en": "nourishing",
+   "note": "providing substance necessary for growth and health"
+  },
   "order": {
    "ar": "طلب",
    "emoji": "",
    "en": "order",
    "note": ""
+  },
+  "palatable": {
+   "emoji": "",
+   "en": "palatable",
+   "note": "acceptable or pleasant to the taste"
+  },
+  "patron": {
+   "emoji": "",
+   "en": "patron",
+   "note": "a regular customer of a restaurant"
   },
   "pickle": {
    "ar": "مخلل",
@@ -11892,11 +12002,21 @@
    "en": "plate",
    "note": ""
   },
+  "portion": {
+   "emoji": "🍲",
+   "en": "portion",
+   "note": "an amount of food served for one person"
+  },
   "refill": {
    "ar": "إعادة تعبئة",
    "emoji": "",
    "en": "refill",
    "note": ""
+  },
+  "relish": {
+   "emoji": "",
+   "en": "relish",
+   "note": "to enjoy food greatly"
   },
   "reservation": {
    "ar": "حجز",
@@ -11928,6 +12048,26 @@
    "en": "salt shaker",
    "note": ""
   },
+  "savor": {
+   "emoji": "",
+   "en": "savor",
+   "note": "to taste and enjoy completely"
+  },
+  "scrumptious": {
+   "emoji": "",
+   "en": "scrumptious",
+   "note": "extremely tasty and delicious"
+  },
+  "seasoning": {
+   "emoji": "🧂",
+   "en": "seasoning",
+   "note": "salt, herbs, or spices added to food"
+  },
+  "side_dish": {
+   "emoji": "🥗",
+   "en": "side dish",
+   "note": "an extra food item served alongside the main course"
+  },
   "soup": {
    "ar": "شوربة",
    "emoji": "",
@@ -11939,6 +12079,11 @@
    "emoji": "",
    "en": "special dish",
    "note": ""
+  },
+  "specialty": {
+   "emoji": "🍲",
+   "en": "specialty",
+   "note": "a product or dish for which a place is famous"
   },
   "spicy_food": {
    "ar": "طعام حار",
@@ -11958,6 +12103,11 @@
    "en": "starter",
    "note": ""
   },
+  "succulent": {
+   "emoji": "",
+   "en": "succulent",
+   "note": "tender, juicy, and tasty"
+  },
   "sweet_dish": {
    "ar": "طبق حلو",
    "emoji": "",
@@ -11976,6 +12126,11 @@
    "en": "takeaway",
    "note": ""
   },
+  "tasteful": {
+   "emoji": "",
+   "en": "tasteful",
+   "note": "showing good aesthetic judgment or presentation"
+  },
   "the_bill_please": {
    "ar": "الحساب من فضلك",
    "emoji": "",
@@ -11993,6 +12148,11 @@
    "emoji": "",
    "en": "tray",
    "note": ""
+  },
+  "utensil": {
+   "emoji": "🥄",
+   "en": "utensil",
+   "note": "an implement used in the kitchen or for dining"
   },
   "vegetarian_dish": {
    "ar": "طبق نباتي",
@@ -14571,6 +14731,11 @@
    "en": "afternoon",
    "note": ""
   },
+  "annual": {
+   "emoji": "",
+   "en": "annual",
+   "note": "occurring once every year"
+  },
   "april": {
    "ar": "أبريل",
    "emoji": "",
@@ -14589,17 +14754,47 @@
    "en": "autumn",
    "note": ""
   },
+  "biennial": {
+   "emoji": "",
+   "en": "biennial",
+   "note": "taking place every two years"
+  },
+  "bimonthly": {
+   "emoji": "",
+   "en": "bimonthly",
+   "note": "occurring twice a month or every two months"
+  },
+  "biweekly": {
+   "emoji": "",
+   "en": "biweekly",
+   "note": "occurring every two weeks"
+  },
   "calendar": {
    "ar": "تقويم",
    "emoji": "",
    "en": "calendar",
    "note": ""
   },
+  "centennial": {
+   "emoji": "",
+   "en": "centennial",
+   "note": "a hundredth anniversary"
+  },
   "century": {
    "ar": "قرن",
    "emoji": "",
    "en": "century",
    "note": ""
+  },
+  "chronological": {
+   "emoji": "",
+   "en": "chronological",
+   "note": "arranged in the order of time"
+  },
+  "consecutive": {
+   "emoji": "",
+   "en": "consecutive",
+   "note": "following continuously in unbroken sequence"
   },
   "daily": {
    "ar": "يوميا",
@@ -14625,6 +14820,11 @@
    "en": "day of the month",
    "note": ""
   },
+  "daybreak": {
+   "emoji": "🌅",
+   "en": "daybreak",
+   "note": "the time in the morning when light first appears"
+  },
   "decade": {
    "ar": "عقد",
    "emoji": "",
@@ -14636,6 +14836,11 @@
    "emoji": "",
    "en": "December",
    "note": ""
+  },
+  "duration": {
+   "emoji": "⏱️",
+   "en": "duration",
+   "note": "the length of time that something continues"
   },
   "dusk": {
    "ar": "غسق",
@@ -14661,6 +14866,31 @@
    "en": "Eid al-Fitr",
    "note": ""
   },
+  "ephemeral": {
+   "emoji": "",
+   "en": "ephemeral",
+   "note": "lasting for a very short time"
+  },
+  "epoch": {
+   "emoji": "",
+   "en": "epoch",
+   "note": "a particular period of time in history or a person's life"
+  },
+  "equinox": {
+   "emoji": "☀️",
+   "en": "equinox",
+   "note": "time when day and night are of equal length"
+  },
+  "era": {
+   "emoji": "",
+   "en": "era",
+   "note": "a long and distinct period of history"
+  },
+  "eve": {
+   "emoji": "📅",
+   "en": "eve",
+   "note": "the day or period of time immediately before an event"
+  },
   "evening": {
    "ar": "مساء",
    "emoji": "",
@@ -14672,6 +14902,16 @@
    "emoji": "",
    "en": "February",
    "note": ""
+  },
+  "fleeting": {
+   "emoji": "",
+   "en": "fleeting",
+   "note": "lasting for a very short time"
+  },
+  "fortnight": {
+   "emoji": "",
+   "en": "fortnight",
+   "note": "a period of two weeks"
   },
   "friday": {
    "ar": "الجمعة",
@@ -14696,6 +14936,11 @@
    "emoji": "",
    "en": "hour",
    "note": ""
+  },
+  "interim": {
+   "emoji": "",
+   "en": "interim",
+   "note": "the time between two events"
   },
   "january": {
    "ar": "يناير",
@@ -14739,11 +14984,31 @@
    "en": "May",
    "note": ""
   },
+  "midday": {
+   "emoji": "☀️",
+   "en": "midday",
+   "note": "twelve o'clock in the middle of the day"
+  },
   "midnight": {
    "ar": "منتصف الليل",
    "emoji": "",
    "en": "midnight",
    "note": ""
+  },
+  "midsummer": {
+   "emoji": "☀️",
+   "en": "midsummer",
+   "note": "the middle of summer"
+  },
+  "midwinter": {
+   "emoji": "❄️",
+   "en": "midwinter",
+   "note": "the middle of winter"
+  },
+  "millennium": {
+   "emoji": "",
+   "en": "millennium",
+   "note": "a period of one thousand years"
   },
   "minute": {
    "ar": "دقيقة",
@@ -14756,6 +15021,11 @@
    "emoji": "",
    "en": "Monday",
    "note": ""
+  },
+  "monsoon": {
+   "emoji": "🌧️",
+   "en": "monsoon",
+   "note": "a rainy season in tropical areas"
   },
   "month": {
    "ar": "شهر",
@@ -14793,6 +15063,11 @@
    "en": "night",
    "note": ""
   },
+  "nightfall": {
+   "emoji": "🌙",
+   "en": "nightfall",
+   "note": "the coming of darkness at the end of the day"
+  },
   "noon": {
    "ar": "ظهر",
    "emoji": "",
@@ -14810,6 +15085,36 @@
    "emoji": "",
    "en": "October",
    "note": ""
+  },
+  "overdue": {
+   "emoji": "",
+   "en": "overdue",
+   "note": "not having happened by the expected time"
+  },
+  "perennial": {
+   "emoji": "",
+   "en": "perennial",
+   "note": "lasting or existing for a long or apparently infinite time"
+  },
+  "preceding": {
+   "emoji": "",
+   "en": "preceding",
+   "note": "coming before in time"
+  },
+  "provisional": {
+   "emoji": "",
+   "en": "provisional",
+   "note": "arranged for the present time only"
+  },
+  "punctual": {
+   "emoji": "",
+   "en": "punctual",
+   "note": "happening or doing something at the agreed time"
+  },
+  "quarter": {
+   "emoji": "📅",
+   "en": "quarter",
+   "note": "a three-month period in a year"
   },
   "ramadan": {
    "ar": "رمضان",
@@ -14835,17 +15140,32 @@
    "en": "second",
    "note": ""
   },
+  "semester": {
+   "emoji": "📅",
+   "en": "semester",
+   "note": "half-year term in a school or college"
+  },
   "september": {
    "ar": "سبتمبر",
    "emoji": "",
    "en": "September",
    "note": ""
   },
+  "solstice": {
+   "emoji": "☀️",
+   "en": "solstice",
+   "note": "time when the sun reaches its highest or lowest point"
+  },
   "spring": {
    "ar": "ربيع",
    "emoji": "",
    "en": "spring",
    "note": ""
+  },
+  "subsequent": {
+   "emoji": "",
+   "en": "subsequent",
+   "note": "coming after something in time"
   },
   "summer": {
    "ar": "صيف",
@@ -14871,17 +15191,47 @@
    "en": "sunset",
    "note": ""
   },
+  "temporary": {
+   "emoji": "",
+   "en": "temporary",
+   "note": "lasting for a limited period of time"
+  },
   "thursday": {
    "ar": "الخميس",
    "emoji": "",
    "en": "Thursday",
    "note": ""
   },
+  "timeframe": {
+   "emoji": "📅",
+   "en": "timeframe",
+   "note": "a specified period of time in which something occurs"
+  },
+  "timespan": {
+   "emoji": "⏱️",
+   "en": "timespan",
+   "note": "the amount of time between two events"
+  },
+  "transient": {
+   "emoji": "",
+   "en": "transient",
+   "note": "lasting only for a short time"
+  },
+  "trimester": {
+   "emoji": "📅",
+   "en": "trimester",
+   "note": "a period of three months"
+  },
   "tuesday": {
    "ar": "الثلاثاء",
    "emoji": "",
    "en": "Tuesday",
    "note": ""
+  },
+  "twilight": {
+   "emoji": "🌆",
+   "en": "twilight",
+   "note": "the soft glow from the sky when the sun is below the horizon"
   },
   "wednesday": {
    "ar": "الأربعاء",
@@ -24323,6 +24673,11 @@
    "en": "at the corner",
    "note": ""
   },
+  "bearing": {
+   "emoji": "",
+   "en": "bearing",
+   "note": "direction measured clockwise from north"
+  },
   "behind_you": {
    "ar": "خلفك",
    "emoji": "",
@@ -24375,6 +24730,11 @@
    "emoji": "",
    "en": "convergence",
    "note": "the point where several lines or paths meet"
+  },
+  "coordinates": {
+   "emoji": "",
+   "en": "coordinates",
+   "note": "set of numbers specifying a precise location"
   },
   "corner": {
    "ar": "زاوية الشارع",
@@ -24446,6 +24806,11 @@
    "emoji": "",
    "en": "go straight",
    "note": ""
+  },
+  "heading": {
+   "emoji": "",
+   "en": "heading",
+   "note": "direction in which a vehicle or vessel is moving"
   },
   "here": {
    "ar": "هنا بالضبط",
@@ -24782,6 +25147,11 @@
    "emoji": "",
    "en": "walking distance",
    "note": ""
+  },
+  "waypoint": {
+   "emoji": "",
+   "en": "waypoint",
+   "note": "intermediate reference point on a route"
   },
   "where_is": {
    "ar": "أين",

@@ -14,7 +14,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | tn | 828 | 5 | 13 | home.living.armchair: repeated word (degenerate text) |
 | ko | 3489 | 0 | 498 | home.appliances.light_bulb: duplicate of home.appliances.ko_0138 |
 | sw | 3628 | 0 | 483 | home.appliances.sw_0170_a1: duplicate of home.appliances.freezer |
-| fa | 5021 | 0 | 403 | home.appliances.fa_0059: duplicate of home.appliances.air_conditioner |
+| fa | 5057 | 0 | 403 | home.appliances.fa_0059: duplicate of home.appliances.air_conditioner |
 | ro | 7689 | 0 | 361 | home.appliances.ro_0053: duplicate of home.appliances.dishwasher |
 | haw | 796 | 3 | 20 | home.appliances.iron: repeated word (degenerate text) |
 | qu | 825 | 2 | 45 | world.nature_weather.forest: repeated word (degenerate text) |
@@ -77,7 +77,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | ja | 3018 | 0 | 40 | home.appliances.ja_0050: duplicate of home.appliances.fan |
 | ca | 2493 | 0 | 20 | advanced_topics.society_and_tech.ca_1: longer than 48 characters |
 | af | 2491 | 0 | 19 | advanced_topics.society_and_tech.af_1: longer than 48 characters |
-| hi | 5396 | 0 | 17 | home.colors.maroon: duplicate of home.colors.crimson |
+| hi | 5434 | 0 | 17 | home.colors.maroon: duplicate of home.colors.crimson |
 | az | 2499 | 0 | 16 | advanced_topics.society_and_tech.az_1: punctuation at the edge |
 | be | 2498 | 0 | 16 | advanced_topics.society_and_tech.be_1: punctuation at the edge |
 | bs | 2494 | 0 | 15 | advanced_topics.society_and_tech.bs_1: punctuation at the edge |
@@ -117,7 +117,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | pt | 3101 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | tr | 4415 | 0 | 3 | study.prepositions.from: punctuation at the edge |
 | da | 2487 | 0 | 2 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
-| en | 5237 | 0 | 2 | v_en_00867: punctuation at the edge |
+| en | 5311 | 0 | 2 | v_en_00867: punctuation at the edge |
 | kn | 2436 | 0 | 2 | life.family_traits.polite: duplicate of life.family_traits.humble |
 | ne | 2484 | 0 | 2 | study.polite_phrases.could_you_help_me: punctuation at the edge |
 | pl | 7089 | 0 | 2 | v_pl_04300: longer than 48 characters |
