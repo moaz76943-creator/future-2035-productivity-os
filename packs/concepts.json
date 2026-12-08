@@ -11191,6 +11191,11 @@
    "en": "child",
    "note": ""
   },
+  "clan": {
+   "emoji": "",
+   "en": "clan",
+   "note": "a large close-knit family group"
+  },
   "classmate": {
    "ar": "زميل دراسة",
    "emoji": "",
@@ -11404,6 +11409,11 @@
    "en": "invitation",
    "note": ""
   },
+  "kin": {
+   "emoji": "",
+   "en": "kin",
+   "note": "one's family and relations collectively"
+  },
   "leader": {
    "ar": "قائد",
    "emoji": "",
@@ -11514,6 +11524,11 @@
    "emoji": "",
    "en": "roommate",
    "note": ""
+  },
+  "sibling": {
+   "emoji": "",
+   "en": "sibling",
+   "note": "a brother or sister"
   },
   "sister_in_law": {
    "ar": "أخت الزوج",
@@ -12230,6 +12245,21 @@
   }
  },
  "life.shopping": {
+  "affordability": {
+   "emoji": "",
+   "en": "affordability",
+   "note": "the quality of being easy to pay for"
+  },
+  "affordable": {
+   "emoji": "",
+   "en": "affordable",
+   "note": "reasonably priced and within one's budget"
+  },
+  "authenticity": {
+   "emoji": "",
+   "en": "authenticity",
+   "note": "the quality of being genuine and original"
+  },
   "bag": {
    "ar": "كيس",
    "emoji": "",
@@ -12260,11 +12290,21 @@
    "en": "brand",
    "note": ""
   },
+  "budgeting": {
+   "emoji": "",
+   "en": "budgeting",
+   "note": "planning how to spend a fixed amount of money"
+  },
   "buy": {
    "ar": "يشتري",
    "emoji": "",
    "en": "buy",
    "note": ""
+  },
+  "buyer_remorse": {
+   "emoji": "",
+   "en": "buyer remorse",
+   "note": "feeling regret after making a purchase"
   },
   "cash": {
    "ar": "نقد",
@@ -12302,11 +12342,21 @@
    "en": "checkout",
    "note": ""
   },
+  "clearance": {
+   "emoji": "",
+   "en": "clearance",
+   "note": "the sale of goods at reduced prices to free up space"
+  },
   "closed": {
    "ar": "مغلق",
    "emoji": "",
    "en": "closed",
    "note": ""
+  },
+  "counterfeit": {
+   "emoji": "",
+   "en": "counterfeit",
+   "note": "an imitation made to deceive buyers"
   },
   "coupon": {
    "ar": "قسيمة",
@@ -12326,6 +12376,11 @@
    "en": "customer",
    "note": ""
   },
+  "defective": {
+   "emoji": "",
+   "en": "defective",
+   "note": "faulty or not working properly"
+  },
   "delivery": {
    "ar": "توصيل",
    "emoji": "",
@@ -12338,17 +12393,37 @@
    "en": "discount",
    "note": ""
   },
+  "down_payment": {
+   "emoji": "",
+   "en": "down payment",
+   "note": "an initial payment made when buying on credit"
+  },
+  "durable": {
+   "emoji": "",
+   "en": "durable",
+   "note": "able to withstand wear and tear over time"
+  },
   "exchange": {
    "ar": "استبدال",
    "emoji": "",
    "en": "exchange",
    "note": ""
   },
+  "exorbitant": {
+   "emoji": "",
+   "en": "exorbitant",
+   "note": "unreasonably high cost or rate"
+  },
   "expensive": {
    "ar": "غالٍ",
    "emoji": "",
    "en": "expensive",
    "note": ""
+  },
+  "extravagant": {
+   "emoji": "",
+   "en": "extravagant",
+   "note": "spending much more than necessary"
   },
   "fit": {
    "ar": "يناسب",
@@ -12368,11 +12443,21 @@
    "en": "fresh",
    "note": ""
   },
+  "frugal": {
+   "emoji": "",
+   "en": "frugal",
+   "note": "economical or careful with spending"
+  },
   "grocery_store": {
    "ar": "بقالة",
    "emoji": "",
    "en": "grocery store",
    "note": ""
+  },
+  "impulse_buy": {
+   "emoji": "",
+   "en": "impulse buy",
+   "note": "an unplanned purchase made on a sudden whim"
   },
   "in_stock": {
    "ar": "متوفر",
@@ -12380,17 +12465,42 @@
    "en": "in stock",
    "note": ""
   },
+  "installment": {
+   "emoji": "",
+   "en": "installment",
+   "note": "one of several partial payments over time"
+  },
+  "inventory": {
+   "emoji": "📦",
+   "en": "inventory",
+   "note": "complete list of items in stock"
+  },
+  "invoice": {
+   "emoji": "📄",
+   "en": "invoice",
+   "note": "an itemized bill requesting payment"
+  },
   "label": {
    "ar": "بطاقة سعر",
    "emoji": "",
    "en": "label",
    "note": ""
   },
+  "markdown": {
+   "emoji": "",
+   "en": "markdown",
+   "note": "a reduction in the selling price"
+  },
   "market": {
    "ar": "سوق",
    "emoji": "",
    "en": "market",
    "note": ""
+  },
+  "merchandise": {
+   "emoji": "🛍️",
+   "en": "merchandise",
+   "note": "goods to be bought and sold"
   },
   "new_arrival": {
    "ar": "وصل حديثا",
@@ -12422,6 +12532,11 @@
    "en": "out of stock",
    "note": ""
   },
+  "overpriced": {
+   "emoji": "",
+   "en": "overpriced",
+   "note": "costing more than its actual value"
+  },
   "packet": {
    "ar": "علبة",
    "emoji": "",
@@ -12446,6 +12561,11 @@
    "en": "price tag",
    "note": ""
   },
+  "purchase": {
+   "emoji": "",
+   "en": "purchase",
+   "note": "the act of buying something"
+  },
   "queue": {
    "ar": "طابور",
    "emoji": "",
@@ -12457,6 +12577,11 @@
    "emoji": "",
    "en": "receipt",
    "note": ""
+  },
+  "reckless_spending": {
+   "emoji": "",
+   "en": "reckless spending",
+   "note": "wasteful spending without thought of consequences"
   },
   "refund": {
    "ar": "استرداد",
@@ -12560,11 +12685,26 @@
    "en": "total price",
    "note": ""
   },
+  "transaction": {
+   "emoji": "",
+   "en": "transaction",
+   "note": "an instance of buying or selling something"
+  },
   "try_on": {
    "ar": "يجرب",
    "emoji": "",
    "en": "try on",
    "note": ""
+  },
+  "vendor": {
+   "emoji": "",
+   "en": "vendor",
+   "note": "a person or business offering goods for sale"
+  },
+  "voucher": {
+   "emoji": "🎟️",
+   "en": "voucher",
+   "note": "a paper or digital coupon entitling a discount"
   },
   "warranty": {
    "ar": "ضمان",
@@ -18381,6 +18521,11 @@
    "en": "fast",
    "note": "moving quickly"
   },
+  "flexible": {
+   "emoji": "",
+   "en": "flexible",
+   "note": "able to adapt to changing conditions"
+  },
   "front": {
    "ar": "أمام",
    "emoji": "",
@@ -18562,6 +18707,11 @@
    "en": "practical",
    "note": "concerned with actual use and practice, opposite of theoreti"
   },
+  "pragmatic": {
+   "emoji": "",
+   "en": "pragmatic",
+   "note": "focused on practical results rather than theory"
+  },
   "proactive": {
    "emoji": "",
    "en": "proactive",
@@ -18661,6 +18811,11 @@
    "emoji": "",
    "en": "thin",
    "note": ""
+  },
+  "thorough": {
+   "emoji": "",
+   "en": "thorough",
+   "note": "complete and detailed in every aspect"
   },
   "true": {
    "ar": "حقيقي",
@@ -24016,11 +24171,26 @@
    "en": "address",
    "note": ""
   },
+  "adjacent": {
+   "emoji": "",
+   "en": "adjacent",
+   "note": "lying near or next to"
+  },
+  "adjoining": {
+   "emoji": "",
+   "en": "adjoining",
+   "note": "touching or connected to"
+  },
   "ahead": {
    "ar": "أمام",
    "emoji": "",
    "en": "ahead",
    "note": ""
+  },
+  "aligned": {
+   "emoji": "",
+   "en": "aligned",
+   "note": "placed in a straight line or correct position"
   },
   "at_the_corner": {
    "ar": "عند الزاوية",
@@ -24040,17 +24210,47 @@
    "en": "beside",
    "note": ""
   },
+  "bisect": {
+   "emoji": "",
+   "en": "bisect",
+   "note": "to divide or cut into two equal parts"
+  },
+  "bordering": {
+   "emoji": "",
+   "en": "bordering",
+   "note": "forming an edge alongside something"
+  },
+  "centrality": {
+   "emoji": "",
+   "en": "centrality",
+   "note": "the quality or state of being in the middle"
+  },
   "compass": {
    "ar": "بوصلة",
    "emoji": "",
    "en": "compass",
    "note": ""
   },
+  "concentric": {
+   "emoji": "",
+   "en": "concentric",
+   "note": "sharing the same center point"
+  },
   "corner": {
    "ar": "زاوية الشارع",
    "emoji": "",
    "en": "corner",
    "note": ""
+  },
+  "crosswise": {
+   "emoji": "",
+   "en": "crosswise",
+   "note": "across or in a crossing direction"
+  },
+  "diagonal": {
+   "emoji": "",
+   "en": "diagonal",
+   "note": "slanting from one corner to another"
   },
   "distance": {
    "ar": "مسافة",
@@ -24064,11 +24264,21 @@
    "en": "down",
    "note": ""
   },
+  "equidistant": {
+   "emoji": "",
+   "en": "equidistant",
+   "note": "at an equal distance from two points"
+  },
   "far": {
    "ar": "بعيد",
    "emoji": "",
    "en": "far",
    "note": ""
+  },
+  "flanking": {
+   "emoji": "",
+   "en": "flanking",
+   "note": "positioned on both sides of something"
   },
   "follow_the_road": {
    "ar": "اتبع الطريق",
@@ -24088,11 +24298,31 @@
    "en": "here",
    "note": ""
   },
+  "horizontal": {
+   "emoji": "",
+   "en": "horizontal",
+   "note": "parallel to the plane of the horizon"
+  },
   "how_far": {
    "ar": "كم المسافة",
    "emoji": "",
    "en": "how far",
    "note": ""
+  },
+  "innermost": {
+   "emoji": "",
+   "en": "innermost",
+   "note": "farthest indoor or toward the center"
+  },
+  "intermediate": {
+   "emoji": "",
+   "en": "intermediate",
+   "note": "situated between two points or stages"
+  },
+  "intersecting": {
+   "emoji": "",
+   "en": "intersecting",
+   "note": "crossing or overlapping each other"
   },
   "intersection": {
    "ar": "تقاطع",
@@ -24100,17 +24330,37 @@
    "en": "intersection",
    "note": ""
   },
+  "juxtaposed": {
+   "emoji": "",
+   "en": "juxtaposed",
+   "note": "placed side by side for contrast"
+  },
   "landmark": {
    "ar": "معلم",
    "emoji": "",
    "en": "landmark",
    "note": ""
   },
+  "lateral": {
+   "emoji": "",
+   "en": "lateral",
+   "note": "relating to or situated on the side"
+  },
+  "latitude": {
+   "emoji": "🌐",
+   "en": "latitude",
+   "note": "distance north or south of the equator"
+  },
   "left": {
    "ar": "يسار",
    "emoji": "",
    "en": "left",
    "note": ""
+  },
+  "longitude": {
+   "emoji": "🌐",
+   "en": "longitude",
+   "note": "distance east or west of the prime meridian"
   },
   "lost_way": {
    "ar": "ضللت الطريق",
@@ -24129,6 +24379,11 @@
    "emoji": "",
    "en": "middle",
    "note": ""
+  },
+  "midway": {
+   "emoji": "",
+   "en": "midway",
+   "note": "at half the distance between two places"
   },
   "near": {
    "ar": "قريب",
@@ -24178,6 +24433,41 @@
    "en": "opposite side",
    "note": ""
   },
+  "outermost": {
+   "emoji": "",
+   "en": "outermost",
+   "note": "farthest from the center or inside"
+  },
+  "outlying": {
+   "emoji": "",
+   "en": "outlying",
+   "note": "situated far from a main center"
+  },
+  "parallel": {
+   "emoji": "",
+   "en": "parallel",
+   "note": "side by side and having the same distance continuously"
+  },
+  "perimeter": {
+   "emoji": "",
+   "en": "perimeter",
+   "note": "the continuous line forming the boundary of an area"
+  },
+  "perpendicular": {
+   "emoji": "",
+   "en": "perpendicular",
+   "note": "at an angle of ninety degrees to a line or surface"
+  },
+  "proximity": {
+   "emoji": "",
+   "en": "proximity",
+   "note": "nearness in space, time, or relationship"
+  },
+  "recessed": {
+   "emoji": "",
+   "en": "recessed",
+   "note": "set back into a surrounding space or wall"
+  },
   "right": {
    "ar": "يمين",
    "emoji": "",
@@ -24202,17 +24492,32 @@
    "en": "southwest",
    "note": ""
   },
+  "spatial": {
+   "emoji": "",
+   "en": "spatial",
+   "note": "relating to space and the position of things"
+  },
   "straight": {
    "ar": "مباشرة",
    "emoji": "",
    "en": "straight",
    "note": ""
   },
+  "stratified": {
+   "emoji": "",
+   "en": "stratified",
+   "note": "arranged in layers or levels"
+  },
   "there": {
    "ar": "هناك بالضبط",
    "emoji": "",
    "en": "there",
    "note": ""
+  },
+  "traversal": {
+   "emoji": "",
+   "en": "traversal",
+   "note": "the act of passing across or through an area"
   },
   "turn_left": {
    "ar": "انعطف يساراً",
@@ -24226,11 +24531,26 @@
    "en": "turn right",
    "note": ""
   },
+  "underlying": {
+   "emoji": "",
+   "en": "underlying",
+   "note": "situated directly beneath something"
+  },
   "up": {
    "ar": "أعلى",
    "emoji": "",
    "en": "up",
    "note": ""
+  },
+  "vector": {
+   "emoji": "",
+   "en": "vector",
+   "note": "a course or direction aiming toward a target"
+  },
+  "vicinity": {
+   "emoji": "",
+   "en": "vicinity",
+   "note": "the area near or surrounding a particular place"
   },
   "walking_distance": {
    "ar": "مسافة مشي",
