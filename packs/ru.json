@@ -166,6 +166,7 @@
   "home.bedroom.ru_0823_a2": "علاقات ملابس",
   "home.bedroom.ru_0824_a2": "درج صغير",
   "home.bedroom.ru_0825_a2": "غطاء اللحاف",
+  "home.bedroom.ru_0826_a2": "خزانة منخفضة",
   "home.bedroom.ru_0827_a2": "سرير أطفال",
   "home.bedroom.ru_0828_a2": "بطانية دافئة",
   "home.bedroom.ru_1488_a1": "سرير مريح",
@@ -197,6 +198,43 @@
   "home.colors.ru_0138": "شفاف",
   "home.colors.ru_0139": "زاهي الألوان",
   "home.colors.ru_0140": "باهت اللون",
+  "home.colors.ru_0723_a1": "لون قرمزي",
+  "home.colors.ru_0724_a1": "أزرق داكن",
+  "home.colors.ru_0725_a1": "أخضر فاتح",
+  "home.colors.ru_0726_a1": "أصفر ذهبي",
+  "home.colors.ru_0727_a1": "أبيض ناصع",
+  "home.colors.ru_0728_a1": "أسود فاحم",
+  "home.colors.ru_0729_a1": "برتقالي فاتح",
+  "home.colors.ru_0730_a1": "بني دافئ",
+  "home.colors.ru_0731_a1": "وردي ناعم",
+  "home.colors.ru_0732_a1": "درجة اللون",
+  "home.colors.ru_0793_a2": "رمادي داكن",
+  "home.colors.ru_0794_a2": "بنفسجي داكن",
+  "home.colors.ru_0795_a2": "أزرق بحري",
+  "home.colors.ru_0796_a2": "لون رملي",
+  "home.colors.ru_0797_a2": "لون سماوي",
+  "home.colors.ru_0798_a2": "لون نحاسي",
+  "home.colors.ru_0799_a2": "لون معدني",
+  "home.colors.ru_0800_a2": "لون متناغم",
+  "home.colors.ru_0801_a2": "لون متباين",
+  "home.colors.ru_1531_a2": "لون أخضر زيتوني",
+  "home.colors.ru_1532_a2": "لون عنابي داكن",
+  "home.colors.ru_2320_a1": "قماش أرجواني فاتح",
+  "home.colors.ru_5770_a1": "جدار أحمر داكن",
+  "home.colors.ru_5771_a1": "غرفة زرقاء داكنة",
+  "home.colors.ru_5772_a1": "أثاث أخضر فاتح",
+  "home.colors.ru_5773_a1": "غرفة معيشة ذهبية",
+  "home.colors.ru_5774_a1": "سقف أبيض ناصع",
+  "home.colors.ru_5775_a1": "إطار أسود فاحم",
+  "home.colors.ru_5776_a1": "مطبخ برتقالي فاتح",
+  "home.colors.ru_5777_a1": "أرضية بنية دافئة",
+  "home.colors.ru_5778_a1": "ستائر وردية ناعمة",
+  "home.colors.ru_5779_a1": "لون طلاء الجدار",
+  "home.colors.ru_5780_a1": "قماش بنفسجي فاتح",
+  "home.colors.ru_5847_a2": "بلاط رمادي داكن",
+  "home.colors.ru_5848_a2": "صالة بنفسجية داكنة",
+  "home.colors.ru_5850_a2": "لون سجادة رملي",
+  "home.colors.ru_5852_a2": "لمعان مصباح نحاسي",
   "home.colors.silver": "فضي",
   "home.colors.white": "أبيض",
   "home.colors.yellow": "أصفر",
@@ -226,6 +264,31 @@
   "home.garden_clean.ru_0180": "منظف الزجاج",
   "home.garden_clean.ru_0181": "ينفض الغبار",
   "home.garden_clean.ru_0182": "يسقي الزهور",
+  "home.garden_clean.ru_0783_a1": "حديقة منزلية",
+  "home.garden_clean.ru_0784_a1": "مكنسة قش",
+  "home.garden_clean.ru_0785_a1": "دلو بلاستيكي",
+  "home.garden_clean.ru_0786_a1": "سلة مهملات صغيرة",
+  "home.garden_clean.ru_0787_a1": "ممسحة مبللة",
+  "home.garden_clean.ru_0788_a1": "خرقة جافة",
+  "home.garden_clean.ru_0789_a1": "منظف غسيل",
+  "home.garden_clean.ru_0790_a1": "أصيص فخاري",
+  "home.garden_clean.ru_0791_a1": "خرطوم ماء",
+  "home.garden_clean.ru_0792_a1": "نظيف تماما",
+  "home.garden_clean.ru_0847_a2": "مجرفة قمامة",
+  "home.garden_clean.ru_0848_a2": "كيس قمامة كبير",
+  "home.garden_clean.ru_0849_a2": "إسفنجة تنظيف",
+  "home.garden_clean.ru_0850_a2": "مرش زهور",
+  "home.garden_clean.ru_0851_a2": "مجرفة حديقة",
+  "home.garden_clean.ru_0852_a2": "مجرفة يدوية",
+  "home.garden_clean.ru_0853_a2": "عشب أخضر",
+  "home.garden_clean.ru_0854_a2": "سياج خشبي",
+  "home.garden_clean.ru_0855_a2": "قفازات مطاطية",
+  "home.garden_clean.ru_1521_a1": "شجرة فاكهة",
+  "home.garden_clean.ru_1597_a2": "عشب أخضر مقصوص",
+  "home.garden_clean.ru_1598_a2": "نبات منزلي زينة",
+  "home.garden_clean.ru_5836_a1": "حديقة منزلية خضراء",
+  "home.garden_clean.ru_5918_a2": "مجرفة يدوية صغيرة",
+  "home.garden_clean.ru_5923_a2": "نبات زينة منزلي",
   "home.kitchen.bowl": "وعاء عميق",
   "home.kitchen.cup": "كوب",
   "home.kitchen.fork": "شوكة",
@@ -988,6 +1051,11 @@
    "en": "remote control",
    "hi": "रिमोट"
   },
+  "home.appliances.ru_0169": {
+   "ar": "شفاط مطبخ",
+   "en": "range hood",
+   "hi": "चिमनी"
+  },
   "home.appliances.ru_0171": {
    "ar": "فريزر",
    "en": "freezer",
@@ -1172,6 +1240,11 @@
    "ar": "دش",
    "en": "shower",
    "hi": "फव्वारा"
+  },
+  "home.bathroom.ru_0090": {
+   "ar": "ليفة استحمام",
+   "en": "bath sponge",
+   "hi": "नहाने का स्पंज"
   },
   "home.bathroom.ru_0091": {
    "ar": "حوض الاستحمام",
@@ -1376,6 +1449,11 @@
    "en": "sleep",
    "hi": "नींद"
   },
+  "home.bedroom.ru_0098": {
+   "ar": "طاولة جانبية",
+   "en": "nightstand",
+   "hi": "बगल की मेज़"
+  },
   "home.bedroom.ru_0099": {
    "ar": "غطاء وسادة",
    "en": "pillowcase",
@@ -1496,6 +1574,11 @@
    "en": "duvet cover",
    "hi": "रजाई का कवर"
   },
+  "home.bedroom.ru_0826_a2": {
+   "ar": "خزانة منخفضة",
+   "en": "low dresser",
+   "hi": "नीची दराज"
+  },
   "home.bedroom.ru_0827_a2": {
    "ar": "سرير أطفال",
    "en": "toddler bed",
@@ -1580,6 +1663,460 @@
    "ar": "شاحب",
    "en": "pale",
    "hi": "हल्का"
+  },
+  "home.colors.ru_0723_a1": {
+   "ar": "لون قرمزي",
+   "en": "scarlet color",
+   "hi": "गहरा लाल रंग"
+  },
+  "home.colors.ru_0724_a1": {
+   "ar": "أزرق داكن",
+   "en": "dark blue",
+   "hi": "गहरा नीला"
+  },
+  "home.colors.ru_0725_a1": {
+   "ar": "أخضر فاتح",
+   "en": "light green",
+   "hi": "हल्का हरा"
+  },
+  "home.colors.ru_0726_a1": {
+   "ar": "أصفر ذهبي",
+   "en": "golden yellow",
+   "hi": "सुनहरा पीला"
+  },
+  "home.colors.ru_0727_a1": {
+   "ar": "أبيض ناصع",
+   "en": "snow white",
+   "hi": "बर्फ जैसा सफेद"
+  },
+  "home.colors.ru_0728_a1": {
+   "ar": "أسود فاحم",
+   "en": "coal black",
+   "hi": "गहरा काला"
+  },
+  "home.colors.ru_0729_a1": {
+   "ar": "برتقالي فاتح",
+   "en": "bright orange",
+   "hi": "चमकदार नारंगी"
+  },
+  "home.colors.ru_0730_a1": {
+   "ar": "بني دافئ",
+   "en": "warm brown",
+   "hi": "गर्म भूरा"
+  },
+  "home.colors.ru_0731_a1": {
+   "ar": "وردي ناعم",
+   "en": "soft pink",
+   "hi": "हल्का गुलाबी"
+  },
+  "home.colors.ru_0732_a1": {
+   "ar": "درجة اللون",
+   "en": "color shade",
+   "hi": "रंग की छटा"
+  },
+  "home.colors.ru_0793_a2": {
+   "ar": "رمادي داكن",
+   "en": "dark gray",
+   "hi": "गहरा स्लेटी"
+  },
+  "home.colors.ru_0794_a2": {
+   "ar": "بنفسجي داكن",
+   "en": "dark purple",
+   "hi": "गहरा बैंगनी"
+  },
+  "home.colors.ru_0795_a2": {
+   "ar": "أزرق بحري",
+   "en": "navy blue",
+   "hi": "गहरा नीला"
+  },
+  "home.colors.ru_0796_a2": {
+   "ar": "لون رملي",
+   "en": "sandy shade",
+   "hi": "रेतीला रंग"
+  },
+  "home.colors.ru_0797_a2": {
+   "ar": "لون سماوي",
+   "en": "azure color",
+   "hi": "आसमानी रंग"
+  },
+  "home.colors.ru_0798_a2": {
+   "ar": "لون نحاسي",
+   "en": "copper shade",
+   "hi": "तांबे का रंग"
+  },
+  "home.colors.ru_0799_a2": {
+   "ar": "لون معدني",
+   "en": "metallic color",
+   "hi": "धातु का रंग"
+  },
+  "home.colors.ru_0800_a2": {
+   "ar": "لون متناغم",
+   "en": "harmonious color",
+   "hi": "सुसंगत रंग"
+  },
+  "home.colors.ru_0801_a2": {
+   "ar": "لون متباين",
+   "en": "contrasting color",
+   "hi": "विपरीत रंग"
+  },
+  "home.colors.ru_1531_a2": {
+   "ar": "لون أخضر زيتوني",
+   "en": "olive green shade",
+   "hi": "जैतून हरा रंग"
+  },
+  "home.colors.ru_1532_a2": {
+   "ar": "لون عنابي داكن",
+   "en": "dark burgundy shade",
+   "hi": "गहरा मैरून रंग"
+  },
+  "home.colors.ru_2320_a1": {
+   "ar": "قماش أرجواني فاتح",
+   "en": "light lilac fabric",
+   "hi": "हल्का बैंगनी कपड़ा"
+  },
+  "home.colors.ru_5770_a1": {
+   "ar": "جدار أحمر داكن",
+   "en": "dark red wall",
+   "hi": "गहरी लाल दीवार"
+  },
+  "home.colors.ru_5771_a1": {
+   "ar": "غرفة زرقاء داكنة",
+   "en": "dark blue room",
+   "hi": "गहरा नीला कमरा"
+  },
+  "home.colors.ru_5772_a1": {
+   "ar": "أثاث أخضر فاتح",
+   "en": "light green furniture",
+   "hi": "हल्का हरा फर्नीचर"
+  },
+  "home.colors.ru_5773_a1": {
+   "ar": "غرفة معيشة ذهبية",
+   "en": "golden living room",
+   "hi": "सुनहरा बैठक कमरा"
+  },
+  "home.colors.ru_5774_a1": {
+   "ar": "سقف أبيض ناصع",
+   "en": "snow white ceiling",
+   "hi": "सफेद छत"
+  },
+  "home.colors.ru_5775_a1": {
+   "ar": "إطار أسود فاحم",
+   "en": "coal black frame",
+   "hi": "काला फ्रेम"
+  },
+  "home.colors.ru_5776_a1": {
+   "ar": "مطبخ برتقالي فاتح",
+   "en": "bright orange kitchen",
+   "hi": "चमकदार नारंगी रसोई"
+  },
+  "home.colors.ru_5777_a1": {
+   "ar": "أرضية بنية دافئة",
+   "en": "warm brown floor",
+   "hi": "गर्म भूरा फर्श"
+  },
+  "home.colors.ru_5778_a1": {
+   "ar": "ستائر وردية ناعمة",
+   "en": "soft pink curtains",
+   "hi": "हल्के गुलाबी पर्दे"
+  },
+  "home.colors.ru_5779_a1": {
+   "ar": "لون طلاء الجدار",
+   "en": "wall paint tone",
+   "hi": "दीवार पेंट रंग"
+  },
+  "home.colors.ru_5780_a1": {
+   "ar": "قماش بنفسجي فاتح",
+   "en": "light purple fabric",
+   "hi": "हल्का बैंगनी कपड़ा"
+  },
+  "home.colors.ru_5847_a2": {
+   "ar": "بلاط رمادي داكن",
+   "en": "dark gray tile",
+   "hi": "गहरी स्लेटी टाइल"
+  },
+  "home.colors.ru_5848_a2": {
+   "ar": "صالة بنفسجية داكنة",
+   "en": "dark purple hall",
+   "hi": "गहरा बैंगनी हॉल"
+  },
+  "home.colors.ru_5850_a2": {
+   "ar": "لون سجادة رملي",
+   "en": "sandy carpet shade",
+   "hi": "रेतीला कालीन रंग"
+  },
+  "home.colors.ru_5852_a2": {
+   "ar": "لمعان مصباح نحاسي",
+   "en": "copper lamp shine",
+   "hi": "तांबे लैंप चमक"
+  },
+  "home.garden_clean.ru_0064": {
+   "ar": "سلة مهملات",
+   "en": "trash can",
+   "hi": "कूड़ेदान"
+  },
+  "home.garden_clean.ru_0065": {
+   "ar": "ممسحة",
+   "en": "mop",
+   "hi": "पोछा"
+  },
+  "home.garden_clean.ru_0066": {
+   "ar": "خرقة",
+   "en": "rag",
+   "hi": "कपड़ा"
+  },
+  "home.garden_clean.ru_0067": {
+   "ar": "مسحوق غسيل",
+   "en": "laundry detergent"
+  },
+  "home.garden_clean.ru_0068": {
+   "ar": "أصيص زهور",
+   "en": "flower pot",
+   "hi": "गमला"
+  },
+  "home.garden_clean.ru_0070": {
+   "ar": "نظيف",
+   "en": "clean",
+   "hi": "साफ"
+  },
+  "home.garden_clean.ru_0126": {
+   "ar": "كيس قمامة",
+   "en": "trash bag",
+   "hi": "कूड़े की थैली"
+  },
+  "home.garden_clean.ru_0127": {
+   "ar": "إسفنجة أطباق",
+   "en": "dish sponge",
+   "hi": "बर्तन का स्पंज"
+  },
+  "home.garden_clean.ru_0128": {
+   "ar": "مرش ماء",
+   "en": "watering can"
+  },
+  "home.garden_clean.ru_0129": {
+   "ar": "مجرفة",
+   "en": "shovel",
+   "hi": "फावड़ा"
+  },
+  "home.garden_clean.ru_0131": {
+   "ar": "عشب",
+   "en": "lawn",
+   "hi": "घास का मैदान"
+  },
+  "home.garden_clean.ru_0132": {
+   "ar": "سياج",
+   "en": "fence",
+   "hi": "बाड़"
+  },
+  "home.garden_clean.ru_0133": {
+   "ar": "قفازات مطاطية",
+   "en": "rubber gloves",
+   "hi": "रबर के दस्ताने"
+  },
+  "home.garden_clean.ru_0176": {
+   "ar": "جزازة عشب",
+   "en": "lawnmower"
+  },
+  "home.garden_clean.ru_0177": {
+   "ar": "مقص تقليم",
+   "en": "pruning shears",
+   "hi": "छंटाई कैंची"
+  },
+  "home.garden_clean.ru_0178": {
+   "ar": "عربة يد",
+   "en": "wheelbarrow",
+   "hi": "ठेला"
+  },
+  "home.garden_clean.ru_0180": {
+   "ar": "منظف زجاج",
+   "en": "glass cleaner"
+  },
+  "home.garden_clean.ru_0181": {
+   "ar": "يمسح الغبار",
+   "en": "dust",
+   "hi": "धूल पोंछना"
+  },
+  "home.garden_clean.ru_0182": {
+   "ar": "يسقي الزهور",
+   "en": "water flowers"
+  },
+  "home.garden_clean.ru_0783_a1": {
+   "ar": "حديقة منزلية",
+   "en": "home garden",
+   "hi": "घर का बगीचा"
+  },
+  "home.garden_clean.ru_0784_a1": {
+   "ar": "مكنسة قش",
+   "en": "straw broom",
+   "hi": "घास की झाड़ू"
+  },
+  "home.garden_clean.ru_0785_a1": {
+   "ar": "دلو بلاستيكي",
+   "en": "plastic bucket",
+   "hi": "प्लास्टिक की बाल्टी"
+  },
+  "home.garden_clean.ru_0786_a1": {
+   "ar": "سلة مهملات صغيرة",
+   "en": "small trash can",
+   "hi": "छोटा कूड़ेदान"
+  },
+  "home.garden_clean.ru_0787_a1": {
+   "ar": "ممسحة مبللة",
+   "en": "wet mop",
+   "hi": "गीला पोछा"
+  },
+  "home.garden_clean.ru_0788_a1": {
+   "ar": "خرقة جافة",
+   "en": "dry rag",
+   "hi": "सूखा कपड़ा"
+  },
+  "home.garden_clean.ru_0789_a1": {
+   "ar": "منظف غسيل",
+   "en": "laundry detergent"
+  },
+  "home.garden_clean.ru_0790_a1": {
+   "ar": "أصيص فخاري",
+   "en": "clay pot",
+   "hi": "मिट्टी का गमला"
+  },
+  "home.garden_clean.ru_0791_a1": {
+   "ar": "خرطوم ماء",
+   "en": "garden hose",
+   "hi": "पानी का पाइप"
+  },
+  "home.garden_clean.ru_0792_a1": {
+   "ar": "نظيف تماما",
+   "en": "completely clean",
+   "hi": "पूरी तरह साफ"
+  },
+  "home.garden_clean.ru_0847_a2": {
+   "ar": "مجرفة قمامة",
+   "en": "dustpan",
+   "hi": "कूड़ा उठाने वाला"
+  },
+  "home.garden_clean.ru_0848_a2": {
+   "ar": "كيس قمامة كبير",
+   "en": "large trash bag",
+   "hi": "बड़ा कूड़ा बैग"
+  },
+  "home.garden_clean.ru_0849_a2": {
+   "ar": "إسفنجة تنظيف",
+   "en": "cleaning sponge",
+   "hi": "सफाई का स्पंज"
+  },
+  "home.garden_clean.ru_0850_a2": {
+   "ar": "مرش زهور",
+   "en": "flower watering can",
+   "hi": "फूल पानी डिब्बा"
+  },
+  "home.garden_clean.ru_0851_a2": {
+   "ar": "مجرفة حديقة",
+   "en": "garden shovel",
+   "hi": "बगीचे का फावड़ा"
+  },
+  "home.garden_clean.ru_0852_a2": {
+   "ar": "مجرفة يدوية",
+   "en": "hand trowel",
+   "hi": "हाथ का खुरपा"
+  },
+  "home.garden_clean.ru_0853_a2": {
+   "ar": "عشب أخضر",
+   "en": "green lawn",
+   "hi": "हरी घास"
+  },
+  "home.garden_clean.ru_0854_a2": {
+   "ar": "سياج خشبي",
+   "en": "wooden fence",
+   "hi": "लकड़ी की बाड़"
+  },
+  "home.garden_clean.ru_0855_a2": {
+   "ar": "قفازات مطاطية",
+   "en": "rubber gloves",
+   "hi": "रबर के दस्ताने"
+  },
+  "home.garden_clean.ru_1521_a1": {
+   "ar": "شجرة فاكهة",
+   "en": "fruit tree",
+   "hi": "फलदार पेड़"
+  },
+  "home.garden_clean.ru_1597_a2": {
+   "ar": "عشب أخضر مقصوص",
+   "en": "trimmed green grass",
+   "hi": "कटी हरी घास"
+  },
+  "home.garden_clean.ru_1598_a2": {
+   "ar": "نبات منزلي زينة",
+   "en": "decorative houseplant",
+   "hi": "सजावटी घर पौधा"
+  },
+  "home.garden_clean.ru_5836_a1": {
+   "ar": "حديقة منزلية خضراء",
+   "en": "green home garden",
+   "hi": "हरा घर बगीचा"
+  },
+  "home.garden_clean.ru_5918_a2": {
+   "ar": "مجرفة يدوية صغيرة",
+   "en": "small hand trowel",
+   "hi": "छोटा हाथ खुरपा"
+  },
+  "home.garden_clean.ru_5923_a2": {
+   "ar": "نبات زينة منزلي",
+   "en": "potted decorative plant",
+   "hi": "गमले का पौधा"
+  },
+  "home.kitchen.ru_0016": {
+   "ar": "سكين",
+   "en": "knife",
+   "hi": "चाकू"
+  },
+  "home.kitchen.ru_0017": {
+   "ar": "قدر",
+   "en": "cooking pot",
+   "hi": "पतीला"
+  },
+  "home.kitchen.ru_0019": {
+   "ar": "كوب",
+   "en": "cup",
+   "hi": "प्याला"
+  },
+  "home.kitchen.ru_0020": {
+   "ar": "طاولة طعام",
+   "en": "dining table",
+   "hi": "खाने की मेज़"
+  },
+  "home.kitchen.ru_0083": {
+   "ar": "لوح تقطيع",
+   "en": "cutting board",
+   "hi": "काटने का तख्ता"
+  },
+  "home.kitchen.ru_0087": {
+   "ar": "منديل",
+   "en": "napkin",
+   "hi": "नैपकिन"
+  },
+  "home.kitchen.ru_0088": {
+   "ar": "برطمان",
+   "en": "jar",
+   "hi": "मर्तबान"
+  },
+  "home.kitchen.ru_0141": {
+   "ar": "منخل",
+   "en": "sieve",
+   "hi": "छलनी"
+  },
+  "home.kitchen.ru_0142": {
+   "ar": "شوبك",
+   "en": "rolling pin",
+   "hi": "बेलन"
+  },
+  "home.kitchen.ru_0143": {
+   "ar": "مريلة",
+   "en": "apron",
+   "hi": "एप्रन"
+  },
+  "home.kitchen.ru_0144": {
+   "ar": "خزانة مطبخ",
+   "en": "kitchen cabinet",
+   "hi": "रसोई की अलमारी"
   }
  },
  "items": {
