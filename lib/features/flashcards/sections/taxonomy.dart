@@ -123,10 +123,10 @@ class Taxonomy {
   /// titles it lacks are left out (the English pack's title is the fallback).
   Map<String, String> localTitles(Map<String, String> byEnglish) => {
     for (final g in groups) ...{
-      if (byEnglish[g.en] case final t?) g.id: t,
+      g.id: ?byEnglish[g.en],
       for (final s in g.children)
         for (final l in s.children)
-          if (byEnglish[l.en] case final t?) '${g.id}.${l.id}': t,
+          '${g.id}.${l.id}': ?byEnglish[l.en],
     },
   };
 
