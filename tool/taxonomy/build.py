@@ -12,10 +12,14 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 
 def leaf_index():
-    idx = {}
+    """old leaf id -> (group, section); R still names leaves, sections merge them."""
+    idx, seen = {}, set()
     for g, _, _, secs in TREE:
         for s, _, _, leaves in secs:
-            for lf, _, _ in leaves:
+            if s in seen:
+                sys.exit(f'duplicate section id {s}')
+            seen.add(s)
+            for lf in leaves:
                 if lf in idx:
                     sys.exit(f'duplicate leaf id {lf}')
                 idx[lf] = (g, s)
@@ -60,36 +64,36 @@ def main():
             errs.append(f'rule for unknown branch {branch}')
             continue
         for cid, leaf in assign(branch, list(concepts[branch]), rule, leaves, errs).items():
-            g = leaves[leaf][0]
-            keys[f'{branch}.{cid}'] = f'{g}.{leaf}.{cid}'
-            count.setdefault(leaf, set()).add(cid)
-    for leaf in leaves:
-        if leaf not in count:
-            errs.append(f'leaf {leaf} is empty')
+            g, sec = leaves[leaf]
+            keys[f'{branch}.{cid}'] = f'{g}.{sec}.{cid}'
+            count.setdefault(sec, set()).add(cid)
+    secs_all = {s for _, s in leaves.values()}
+    for sec in secs_all:
+        if sec not in count:
+            errs.append(f'section {sec} is empty')
     if errs:
         print('\n'.join(errs[:80]))
         sys.exit(1)
     groups = []
     for g, gt, ge, secs in TREE:
-        sl = []
-        for s, st, se, lvs in secs:
-            sl.append({'id': s, 'en': st, 'emoji': se,
-                       'leaves': [{'id': l, 'en': t, 'emoji': e, 'n': len(count[l])} for l, t, e in lvs]})
+        sl = [{'id': s, 'en': st, 'emoji': se, 'n': len(count[s])} for s, st, se, _ in secs]
         groups.append({'id': g, 'en': gt, 'emoji': ge, 'sections': sl})
-    json.dump({'version': 1, 'groups': groups}, open(f'{HERE}/sections.json', 'w', encoding='utf-8'),
+    json.dump({'version': 2, 'groups': groups}, open(f'{HERE}/sections.json', 'w', encoding='utf-8'),
               ensure_ascii=False, indent=1)
     defaults, split = {}, {}
     for branch, rule in R.items():
-        defaults[branch] = rule if isinstance(rule, str) else rule[-1][0]
+        defaults[branch] = leaves[rule if isinstance(rule, str) else rule[-1][0]][1]
         if not isinstance(rule, str):
             split[branch] = {k.rsplit('.', 1)[1]: v.split('.')[1] for k, v in keys.items()
                              if k.rsplit('.', 1)[0] == branch and v.split('.')[1] != defaults[branch]}
     # defaults: old branch -> leaf for every concept not listed in split (also concepts added later)
-    json.dump({'version': 1, 'defaults': defaults, 'split': split},
+    json.dump({'version': 2, 'defaults': defaults, 'split': split,
+               'oldSections': json.load(open(f'{HERE}/legacy_sections.json')),
+               'leaves': {l: sec for l, (_, sec) in sorted(leaves.items()) if l != sec}},
               open(f'{HERE}/alias.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'), sort_keys=True)
     sizes = sorted(len(v) for v in count.values())
-    print(f'groups {len(groups)} sections {sum(len(g["sections"]) for g in groups)} leaves {len(leaves)}; '
-          f'concepts {len(keys)} -> {len(set(keys.values()))}; leaf size min {sizes[0]} median {sizes[len(sizes)//2]} max {sizes[-1]}')
+    print(f'groups {len(groups)} sections {sum(len(g["sections"]) for g in groups)}; '
+          f'concepts {len(keys)} -> {len(set(keys.values()))}; section size min {sizes[0]} median {sizes[len(sizes)//2]} max {sizes[-1]}')
     for l, v in sorted(count.items(), key=lambda kv: len(kv[1])):
         if len(v) < 12 or len(v) > 48:
             print(f'  {l}: {len(v)}')

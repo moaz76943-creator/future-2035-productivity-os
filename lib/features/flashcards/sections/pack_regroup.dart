@@ -2,9 +2,9 @@ import '../data/word_packs.dart';
 import 'taxonomy.dart';
 
 /// A pack seen through the section system: every key 'oldBranch.concept' becomes
-/// 'group.leaf.concept' (same for all languages), so the pack's tree is the new 3-level tree.
+/// 'group.section.concept' (same for all languages), so the pack's tree is the 2-level tree.
 extension WordPackRegroup on WordPack {
-  /// [localNames] are this language's section titles ('home', 'home.kitchen_dishes'); the English
+  /// [localNames] are this language's section titles ('home', 'home.kitchen'); the English
   /// pack gets the taxonomy's English titles, which every other language falls back to.
   WordPack regrouped(Taxonomy t, {Map<String, String> localNames = const {}, bool english = false}) {
     Map<String, V> remap<V>(Map<String, V> m) {
@@ -22,16 +22,12 @@ extension WordPackRegroup on WordPack {
       seen.add(p.length >= 2 ? '${p[0]}.${p[1]}' : k);
     }
     int rank(String branch) {
-      final leaf = branch.split('.').last;
-      final group = t.groupOfLeaf(leaf);
-      if (group == null) return 1 << 20;
+      final id = branch.split('.').last;
       var i = 0;
       for (final g in t.groups) {
         for (final s in g.children) {
-          for (final l in s.children) {
-            if (l.id == leaf) return i;
-            i++;
-          }
+          if (s.id == id) return i;
+          i++;
         }
       }
       return 1 << 20;

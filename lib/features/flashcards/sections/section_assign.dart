@@ -21,13 +21,13 @@ String withSectionTag(String tags, String? id) {
   return [...rest, if (id != null) '$_tagPrefix$id'].join(' ');
 }
 
-/// Lower-cased word -> leaf id for one regrouped pack (first word wins), so cards made from a
+/// Lower-cased word -> section id for one regrouped pack (first word wins), so cards made from a
 /// pack before the section system still land in their section without any change to the card.
-Map<String, String> leafByWord(WordPack pack, Taxonomy t) {
+Map<String, String> sectionByWord(WordPack pack, Taxonomy t) {
   final out = <String, String>{};
   for (final e in pack.items.entries) {
-    final leaf = t.leafOfKey(e.key);
-    if (leaf != null) out.putIfAbsent(e.value.trim().toLowerCase(), () => leaf);
+    final id = t.sectionOfKey(e.key);
+    if (id != null) out.putIfAbsent(e.value.trim().toLowerCase(), () => id);
   }
   return out;
 }

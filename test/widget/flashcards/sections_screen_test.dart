@@ -8,7 +8,7 @@ import '../../helpers.dart';
 import '../widget_helpers.dart';
 
 void main() {
-  testWidgets('words sit in sections: groups open into sections, then into their words', (
+  testWidgets('words sit in sections: a group shows its sections, a section shows its words', (
     tester,
   ) async {
     final env = TestEnv();
@@ -34,12 +34,12 @@ void main() {
 
     await tester.tap(find.text('Home'));
     await settle(tester);
-    expect(find.text('Bathroom'), findsOneWidget);
+    expect(find.text('Bedroom & bathroom'), findsOneWidget); // an old 'bathroom' tag lands here
     expect(find.text('Kitchen'), findsOneWidget);
     expect(find.byKey(const Key('studySection')), findsOneWidget);
 
-    // A section with a single sub-section opens straight onto its words.
-    await tester.tap(find.text('Bathroom'));
+    // Two levels: a section opens straight onto its words.
+    await tester.tap(find.text('Bedroom & bathroom'));
     await settle(tester);
     expect(find.text('soap'), findsOneWidget);
     expect(find.text('bowl'), findsNothing);

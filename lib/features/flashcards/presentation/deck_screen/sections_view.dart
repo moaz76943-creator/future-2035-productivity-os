@@ -10,7 +10,8 @@ extension _DeckSections on _DeckScreenState {
     final tax = ref.watch(taxonomyProvider).value;
     final cards = ref.watch(deckCardsProvider(deck.id)).value;
     if (prefs.allWords || tax == null || cards == null || cards.isEmpty) return null;
-    final edits = ref.watch(sectionEditsProvider).value ?? const SectionEdits();
+    final rawEdits = ref.watch(sectionEditsProvider).value ?? const SectionEdits();
+    final edits = rawEdits.migrated(tax.migrateUid);
     final words = ref.watch(sectionWordMapProvider(deck.frontLang)).value ?? const <String, String>{};
     final names = ref
         .watch(sectionNamesProvider(sectionNamesCode(Localizations.localeOf(context))))
@@ -22,7 +23,8 @@ extension _DeckSections on _DeckScreenState {
     final stats = <String, SectionStats>{};
     for (final c in cards) {
       var id = sectionOfCard(tags: c.tags, front: c.front, byWord: words);
-      if (id == null || (tax.leaf(id) == null && !custom.contains(id))) id = 'other';
+      if (id != null) id = tax.canonicalId(id);
+      if (id == null || (tax.section(id) == null && !custom.contains(id))) id = 'other';
       idOf[c.id] = id;
       final due = c.state != 'new' && !c.suspended && c.dueAt != null && !c.dueAt!.isAfter(now);
       stats[id] =
@@ -36,7 +38,7 @@ extension _DeckSections on _DeckScreenState {
     }
     final views = buildSectionTree(
       tax: tax,
-      edits: edits,
+      rawEdits: rawEdits,
       statsById: stats,
       nameOf: (n) => names[n.en] ?? n.en,
       otherTitle: context.l10n.sectionsMyWords,
@@ -57,7 +59,7 @@ extension _DeckSections on _DeckScreenState {
   }
 
   static String _uidOf(String id, Taxonomy tax) =>
-      id == 'other' ? 'o:other' : (tax.leaf(id) != null ? 'l:$id' : 'c:$id');
+      id == 'other' ? 'o:other' : (tax.section(id) != null ? 'l:$id' : 'c:$id');
 
   /// The sections along [_path] (stops at the first uid that no longer exists); kept in [_trail].
   List<SectionView> _resolveTrail(_SectionData d) {
@@ -73,16 +75,9 @@ extension _DeckSections on _DeckScreenState {
     return trail;
   }
 
-  /// One step up. Sections with a single child were skipped on the way in, so skip them again.
+  /// One step up (group -> its sections -> the groups).
   void _goBack() => _update(() {
-    if (_path.isEmpty) return;
-    _path.removeLast();
-    while (_path.isNotEmpty) {
-      final i = _path.length - 1;
-      final v = i < _trail.length ? _trail[i] : null;
-      if (v == null || v.children.length != 1 || v.node.holdsWords) break;
-      _path.removeLast();
-    }
+    if (_path.isNotEmpty) _path.removeLast();
   });
 
   /// Slivers of the section screen at the current place of [_path].
@@ -114,14 +109,7 @@ extension _DeckSections on _DeckScreenState {
     if (level.isEmpty) return const SliverToBoxAdapter(child: SizedBox.shrink());
     String group(SectionView v) =>
         v.node.kind == SecKind.group ? v.node.id : parentGroup;
-    void open(SectionView v) => _update(() {
-      var cur = v;
-      _path.add(cur.uid);
-      while (cur.children.length == 1 && !cur.node.holdsWords) {
-        cur = cur.children.first;
-        _path.add(cur.uid);
-      }
-    });
+    void open(SectionView v) => _update(() => _path.add(v.uid));
     final depth = _path.isEmpty ? 0 : 1;
     if (d.prefs.listMode) {
       return SliverPadding(
@@ -138,7 +126,7 @@ extension _DeckSections on _DeckScreenState {
         ),
       );
     }
-    final extent = MediaQuery.textScalerOf(context).scale(116).clamp(116.0, 210.0);
+    final extent = MediaQuery.textScalerOf(context).scale(132).clamp(132.0, 230.0);
     return SliverPadding(
       padding: const EdgeInsets.fromLTRB(Space.page, Space.xs, Space.page, 0),
       sliver: SliverGrid.builder(
@@ -208,7 +196,7 @@ extension _DeckSections on _DeckScreenState {
           IconButton(
             key: const Key('sectionNew'),
             tooltip: l10n.sectionsNew,
-            onPressed: () => _newSection(trail.isEmpty ? 'root' : trail.last.uid),
+            onPressed: () => _newSection(trail.isEmpty ? 'root' : trail.first.uid),
             icon: const Icon(Icons.create_new_folder_outlined),
           ),
           if (d.edits.hidden.isNotEmpty)
