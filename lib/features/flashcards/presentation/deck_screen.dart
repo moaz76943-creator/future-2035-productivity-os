@@ -42,7 +42,6 @@ import '../domain/card_levels.dart';
 import 'game_meta.dart';
 import '../domain/speech_language.dart';
 import '../domain/world_languages.dart';
-import '../data/word_packs.dart' show packCode;
 import '../sections/section_assign.dart';
 import '../sections/section_edits.dart';
 import '../sections/section_tree.dart';

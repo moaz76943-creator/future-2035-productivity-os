@@ -200,7 +200,7 @@ extension _DeckSectionActions on _DeckScreenState {
     if (tax == null) return null;
     final edits = ref.read(sectionEditsProvider).value ?? const SectionEdits();
     final names = ref
-        .read(sectionNamesProvider(packCode(Localizations.localeOf(context).toLanguageTag())))
+        .read(sectionNamesProvider(sectionNamesCode(Localizations.localeOf(context))))
         .value ??
         const <String, String>{};
     String name(SecNode n) => edits.titles[n.uid] ?? names[n.en] ?? n.en;

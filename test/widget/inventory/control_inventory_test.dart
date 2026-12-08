@@ -141,9 +141,9 @@ void main() {
           // Same harness limitation for the sounds player bar once an own audio file is
           // chosen (picked by the crawler from the in-memory engine): pause, play and stop
           // are verified on their own, icon and engine state, in
-          // test/widget/sounds/music_card_test.dart.
+          // test/widget/sounds/music_card_test.dart. The focus screen shows the same player bar.
           if (result == 'DEAD' &&
-              path == '/sounds' &&
+              (path == '/sounds' || path == '/focus') &&
               const {'Pause', 'Play', 'Stop'}.contains(c.label)) {
             result = 'OK_VERIFIED_SEPARATELY';
           }
