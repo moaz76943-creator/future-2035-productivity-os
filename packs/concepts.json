@@ -11688,6 +11688,16 @@
   }
  },
  "life.restaurant": {
+  "a_la_carte": {
+   "emoji": "",
+   "en": "a la carte",
+   "note": "ordering individual dishes rather than a set meal"
+  },
+  "al_dente": {
+   "emoji": "",
+   "en": "al dente",
+   "note": "cooked so as to be still firm when bitten"
+  },
   "ambiance": {
    "emoji": "",
    "en": "ambiance",
@@ -11793,6 +11803,11 @@
    "en": "daily special",
    "note": ""
   },
+  "delectable": {
+   "emoji": "",
+   "en": "delectable",
+   "note": "exceptionally delicious or appealing"
+  },
   "delicacy": {
    "emoji": "",
    "en": "delicacy",
@@ -11838,6 +11853,11 @@
    "en": "enjoy your meal",
    "note": ""
   },
+  "epicurean": {
+   "emoji": "",
+   "en": "epicurean",
+   "note": "devoted to refined sensual enjoyment, especially of food"
+  },
   "extra_spicy": {
    "ar": "حار جدا",
    "emoji": "",
@@ -11876,6 +11896,11 @@
    "emoji": "🌿",
    "en": "garnish",
    "note": "a small decorative item added to a dish"
+  },
+  "gastronomy": {
+   "emoji": "",
+   "en": "gastronomy",
+   "note": "the practice or art of choosing, cooking, and eating good fo"
   },
   "gourmet": {
    "emoji": "",
@@ -11974,6 +11999,11 @@
    "en": "nourishing",
    "note": "providing substance necessary for growth and health"
   },
+  "omnivore": {
+   "emoji": "",
+   "en": "omnivore",
+   "note": "a person who eats food of both plant and animal origin"
+  },
   "order": {
    "ar": "طلب",
    "emoji": "",
@@ -11984,6 +12014,11 @@
    "emoji": "",
    "en": "palatable",
    "note": "acceptable or pleasant to the taste"
+  },
+  "palate": {
+   "emoji": "",
+   "en": "palate",
+   "note": "a person's appreciation of taste and flavor"
   },
   "patron": {
    "emoji": "",
@@ -12048,6 +12083,11 @@
    "en": "salt shaker",
    "note": ""
   },
+  "satiated": {
+   "emoji": "",
+   "en": "satiated",
+   "note": "satisfied to the full; completely full from eating"
+  },
   "savor": {
    "emoji": "",
    "en": "savor",
@@ -12108,6 +12148,11 @@
    "en": "succulent",
    "note": "tender, juicy, and tasty"
   },
+  "sumptuous": {
+   "emoji": "",
+   "en": "sumptuous",
+   "note": "splendid and expensive-looking, referring to a feast or meal"
+  },
   "sweet_dish": {
    "ar": "طبق حلو",
    "emoji": "",
@@ -12131,6 +12176,11 @@
    "en": "tasteful",
    "note": "showing good aesthetic judgment or presentation"
   },
+  "tasting_menu": {
+   "emoji": "",
+   "en": "tasting menu",
+   "note": "a collection of small courses served as one meal"
+  },
   "the_bill_please": {
    "ar": "الحساب من فضلك",
    "emoji": "",
@@ -12148,6 +12198,11 @@
    "emoji": "",
    "en": "tray",
    "note": ""
+  },
+  "unsavory": {
+   "emoji": "",
+   "en": "unsavory",
+   "note": "disagreeable to taste, smell, or look at"
   },
   "utensil": {
    "emoji": "🥄",
@@ -12177,6 +12232,11 @@
    "emoji": "",
    "en": "water please",
    "note": ""
+  },
+  "wholesome": {
+   "emoji": "",
+   "en": "wholesome",
+   "note": "conducive to or suggestive of good health and physical well-"
   },
   "window_table": {
    "ar": "طاولة بجانب النافذة",
