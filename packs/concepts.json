@@ -19730,6 +19730,26 @@
    "en": "her",
    "note": "third person feminine object"
   },
+  "hereby": {
+   "emoji": "",
+   "en": "hereby",
+   "note": "as a result of this statement"
+  },
+  "herein": {
+   "emoji": "",
+   "en": "herein",
+   "note": "in this document or matter"
+  },
+  "hereupon": {
+   "emoji": "",
+   "en": "hereupon",
+   "note": "after or as a result of this"
+  },
+  "herewith": {
+   "emoji": "",
+   "en": "herewith",
+   "note": "with this letter or document"
+  },
   "hers": {
    "emoji": "",
    "en": "hers",
@@ -19759,6 +19779,11 @@
    "emoji": "",
    "en": "how",
    "note": "question word for manner"
+  },
+  "howsoever": {
+   "emoji": "",
+   "en": "howsoever",
+   "note": "in whatever manner or degree"
   },
   "it": {
    "emoji": "",
@@ -19794,6 +19819,16 @@
    "emoji": "",
    "en": "myself",
    "note": "reflexive pronoun for the speaker"
+  },
+  "naught": {
+   "emoji": "",
+   "en": "naught",
+   "note": "nothing or zero in formal context"
+  },
+  "oneself": {
+   "emoji": "",
+   "en": "oneself",
+   "note": "reflexive form of the general pronoun one"
   },
   "our": {
    "emoji": "",
@@ -19850,6 +19885,41 @@
    "en": "themselves",
    "note": "reflexive pronoun for them"
   },
+  "thereby": {
+   "emoji": "",
+   "en": "thereby",
+   "note": "by that means or as a result of that"
+  },
+  "therefor": {
+   "emoji": "",
+   "en": "therefor",
+   "note": "for that object or purpose"
+  },
+  "therefrom": {
+   "emoji": "",
+   "en": "therefrom",
+   "note": "from that place or source"
+  },
+  "therein": {
+   "emoji": "",
+   "en": "therein",
+   "note": "in that place, document, or respect"
+  },
+  "thereof": {
+   "emoji": "",
+   "en": "thereof",
+   "note": "of that or of it"
+  },
+  "thereon": {
+   "emoji": "",
+   "en": "thereon",
+   "note": "on or upon that thing"
+  },
+  "therewith": {
+   "emoji": "",
+   "en": "therewith",
+   "note": "with that or immediately after that"
+  },
   "these": {
    "emoji": "",
    "en": "these",
@@ -19890,10 +19960,20 @@
    "en": "whatever",
    "note": "anything that, or any thing at all"
   },
+  "whatsoever": {
+   "emoji": "",
+   "en": "whatsoever",
+   "note": "used for emphasis after a negative statement"
+  },
   "when": {
    "emoji": "",
    "en": "when",
    "note": "question word for time"
+  },
+  "whence": {
+   "emoji": "",
+   "en": "whence",
+   "note": "from what place or source"
   },
   "whenever": {
    "emoji": "",
@@ -19905,6 +19985,41 @@
    "en": "where",
    "note": "question word for place"
   },
+  "whereby": {
+   "emoji": "",
+   "en": "whereby",
+   "note": "by which or through which means"
+  },
+  "wherefore": {
+   "emoji": "",
+   "en": "wherefore",
+   "note": "for what reason or as a result of which"
+  },
+  "wherefrom": {
+   "emoji": "",
+   "en": "wherefrom",
+   "note": "from which place or origin"
+  },
+  "wherein": {
+   "emoji": "",
+   "en": "wherein",
+   "note": "in which place, feature, or respect"
+  },
+  "whereof": {
+   "emoji": "",
+   "en": "whereof",
+   "note": "of what or of which"
+  },
+  "whereto": {
+   "emoji": "",
+   "en": "whereto",
+   "note": "to which place or purpose"
+  },
+  "whereupon": {
+   "emoji": "",
+   "en": "whereupon",
+   "note": "immediately after which"
+  },
   "wherever": {
    "emoji": "",
    "en": "wherever",
@@ -19915,15 +20030,50 @@
    "en": "which",
    "note": "question word for choice"
   },
+  "whichever": {
+   "emoji": "",
+   "en": "whichever",
+   "note": "any one that or regardless of which"
+  },
+  "whither": {
+   "emoji": "",
+   "en": "whither",
+   "note": "to what place or state"
+  },
   "who": {
    "emoji": "",
    "en": "who",
    "note": "question word for people"
   },
+  "whoever": {
+   "emoji": "",
+   "en": "whoever",
+   "note": "any person who"
+  },
+  "whomever": {
+   "emoji": "",
+   "en": "whomever",
+   "note": "object form for any person who"
+  },
+  "whomsoever": {
+   "emoji": "",
+   "en": "whomsoever",
+   "note": "formal object form meaning whatever person"
+  },
   "whose": {
    "emoji": "",
    "en": "whose",
    "note": "question word for possession"
+  },
+  "whosesoever": {
+   "emoji": "",
+   "en": "whosesoever",
+   "note": "formal possessive meaning belonging to any person"
+  },
+  "whosoever": {
+   "emoji": "",
+   "en": "whosoever",
+   "note": "formal variant of whoever"
   },
   "why": {
    "emoji": "",
