@@ -41,20 +41,19 @@ class SectionView {
 
   String get uid => node.uid;
   String get emoji => node.emoji;
-
-  /// Sections with one child only are skipped on the way in: the child is shown directly.
-  SectionView get shortcut => children.length == 1 && !node.holdsWords ? children.first.shortcut : this;
 }
 
-/// Ids of the word-holding nodes (leaf ids and custom ids, no prefix) -> counts of the cards
+/// Ids of the word-holding nodes (section ids and custom ids, no prefix) -> counts of the cards
 /// in them. Merged nodes are folded into their target; hidden and empty parts are left out.
+/// Two levels only: a group (or a card of the user's at the top) and the sections inside it.
 List<SectionView> buildSectionTree({
   required Taxonomy tax,
-  required SectionEdits edits,
+  required SectionEdits rawEdits,
   required Map<String, SectionStats> statsById,
   required String Function(SecNode node) nameOf,
   String otherTitle = '',
 }) {
+  final edits = rawEdits.migrated(tax.migrateUid);
   final byUid = <String, SectionStats>{};
   for (final e in statsById.entries) {
     final uid = _uidOfId(e.key, tax);
@@ -62,9 +61,27 @@ List<SectionView> buildSectionTree({
     byUid[target] = (byUid[target] ?? const SectionStats()) + e.value;
   }
 
+  // Where a section of the user's belongs: 'root' or a group, or (when it was made inside a
+  // section or deeper) the top-level node above it, so the tree never gets a third level.
+  final customById = {for (final c in edits.custom) c.uid: c};
+  String topOf(CustomSection c) {
+    var p = c.parent;
+    for (var i = 0; i < 4; i++) {
+      final up = customById[p];
+      if (up == null) break;
+      if (up.parent == 'root') return up.uid;
+      p = up.parent;
+    }
+    if (p.startsWith('l:')) {
+      final g = tax.groupOfSection(p.substring(2));
+      return g == null ? 'root' : 'g:$g';
+    }
+    return p == 'root' || tax.byUid(p) != null ? p : 'root';
+  }
+
   List<SecNode> customUnder(String parentUid) => [
     for (final c in edits.custom)
-      if (c.parent == parentUid)
+      if (topOf(c) == parentUid)
         SecNode(kind: SecKind.custom, id: c.id, en: c.title, emoji: c.emoji),
   ];
 
@@ -110,7 +127,7 @@ List<SectionView> buildSectionTree({
 
 String _uidOfId(String id, Taxonomy tax) {
   if (id == 'other') return 'o:other';
-  if (tax.leaf(id) != null) return 'l:$id';
+  if (tax.section(id) != null) return 'l:${tax.canonicalId(id)}';
   return 'c:$id';
 }
 
