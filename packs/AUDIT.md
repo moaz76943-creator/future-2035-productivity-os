@@ -85,8 +85,8 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | ky | 2569 | 0 | 14 | home.appliances.food_processor: duplicate of home.appliances.blender |
 | hu | 2739 | 0 | 13 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | ta | 2611 | 0 | 13 | home.bedroom.bedspread: duplicate of home.bedroom.bedsheet |
-| bg | 6459 | 0 | 11 | advanced_topics.society_and_tech.bg_1: longer than 48 characters |
-| ru | 7750 | 0 | 11 | v_ru_02678: longer than 48 characters |
+| bg | 6563 | 0 | 11 | advanced_topics.society_and_tech.bg_1: longer than 48 characters |
+| ru | 7852 | 0 | 11 | v_ru_02678: longer than 48 characters |
 | uk | 2793 | 0 | 11 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
 | eu | 2639 | 0 | 10 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
 | uz | 2569 | 0 | 10 | home.appliances.refrigerator: duplicate of home.appliances.freezer |
@@ -115,12 +115,12 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | nb | 2619 | 0 | 4 | home.appliances.oven: duplicate of home.appliances.heater |
 | nl | 3658 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | pt | 3199 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
-| tr | 4498 | 0 | 3 | study.prepositions.from: punctuation at the edge |
+| tr | 4601 | 0 | 3 | study.prepositions.from: punctuation at the edge |
 | da | 2619 | 0 | 2 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | en | 5324 | 0 | 2 | v_en_00867: punctuation at the edge |
 | kn | 2576 | 0 | 2 | life.family_traits.polite: duplicate of life.family_traits.humble |
 | ne | 2568 | 0 | 2 | study.polite_phrases.could_you_help_me: punctuation at the edge |
-| pl | 7213 | 0 | 2 | v_pl_04300: longer than 48 characters |
+| pl | 7316 | 0 | 2 | v_pl_04300: longer than 48 characters |
 | sk | 2611 | 0 | 2 | life.family_traits.wise: duplicate of life.family_traits.smart |
 | sr | 2560 | 0 | 2 | life.body_health.hand: duplicate of life.body_health.arm |
 | cs | 4607 | 0 | 1 | life.clothing.shoes: duplicate of life.clothing.boots |
