@@ -6018,7 +6018,6 @@
   "study.computing.upload": "încărcare",
   "study.computing.virus": "virus",
   "study.computing.website": "site web",
-  "study.core_verbs.analyze": "analiza",
   "study.core_verbs.answer": "răspunde",
   "study.core_verbs.ask": "întreba",
   "study.core_verbs.build": "construi",
@@ -6870,6 +6869,7 @@
   "study.verbs_daily.count": "număr",
   "study.verbs_daily.cry": "plâng",
   "study.verbs_daily.cut": "tai",
+  "study.verbs_daily.die": "mor",
   "study.verbs_daily.draw": "desenez",
   "study.verbs_daily.drink": "beau",
   "study.verbs_daily.eat": "mănânc",
@@ -13710,7 +13710,6 @@
   "study.computing.upload": "B2",
   "study.computing.virus": "B2",
   "study.computing.website": "B2",
-  "study.core_verbs.analyze": "A1",
   "study.core_verbs.answer": "A1",
   "study.core_verbs.ask": "A1",
   "study.core_verbs.build": "A1",
@@ -14562,6 +14561,7 @@
   "study.verbs_daily.count": "A1",
   "study.verbs_daily.cry": "A1",
   "study.verbs_daily.cut": "A1",
+  "study.verbs_daily.die": "B2",
   "study.verbs_daily.draw": "A2",
   "study.verbs_daily.drink": "A2",
   "study.verbs_daily.eat": "A2",
@@ -19489,7 +19489,7 @@
   "world.workplace_tools": "Loc de muncă și echipamente"
  },
  "qa": {
-  "checked": 160,
+  "checked": 200,
   "flagged": 60
  },
  "scale": "CEFR",
