@@ -126,7 +126,7 @@ extension _DeckSections on _DeckScreenState {
         ),
       );
     }
-    final extent = MediaQuery.textScalerOf(context).scale(116).clamp(116.0, 210.0);
+    final extent = MediaQuery.textScalerOf(context).scale(132).clamp(132.0, 230.0);
     return SliverPadding(
       padding: const EdgeInsets.fromLTRB(Space.page, Space.xs, Space.page, 0),
       sliver: SliverGrid.builder(
