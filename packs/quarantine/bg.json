@@ -7,6 +7,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "здрав преден зъб орган"
  },
+ "life.clothing.bg_6038_a2": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "свободна домашна пижама облекло"
+ },
  "life.family_traits.bg_5992_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "голямо щастливо семейство роднини"
@@ -18,6 +22,10 @@
  "life.food_drink.bg_6015_a2": {
   "reason": "spot-check: reviewer flagged it",
   "word": "лека вечерна вечеря хранене"
+ },
+ "life.produce.bg_5922_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "дребни чери домати зеленчук"
  },
  "life.produce.bg_5927_a1": {
   "reason": "spot-check: reviewer flagged it",
@@ -55,6 +63,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "ароматни семена кардамон подправка"
  },
+ "v_bg_01846": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "много щедър човек качество"
+ },
  "v_bg_01906": {
   "reason": "spot-check: reviewer flagged it",
   "word": "дълбока чиния супа"
@@ -75,6 +87,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "смлян черен пипер нов нов"
  },
+ "v_bg_02370": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "правя добро другите нов"
+ },
  "v_bg_02413": {
   "reason": "spot-check: reviewer flagged it",
   "word": "верен домашен куче дома"
@@ -86,6 +102,10 @@
  "v_bg_02523": {
   "reason": "spot-check: reviewer flagged it",
   "word": "стабилен дървен стол у дома"
+ },
+ "v_bg_02540": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "стенен климатик в стая у дома"
  },
  "v_bg_02554": {
   "reason": "repeated word (degenerate text)",
@@ -590,6 +610,10 @@
  "v_bg_02765": {
   "reason": "spot-check: reviewer flagged it",
   "word": "сръчен мебелен дърводелец работилница"
+ },
+ "v_bg_02767": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "ежедневна спортна активност здраве нов"
  },
  "v_bg_02771": {
   "reason": "repeated word (degenerate text)",
@@ -3343,6 +3367,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "дебел опаковъчен картон склад нов нов"
  },
+ "v_bg_03690": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "млада зелена тиквичка"
+ },
  "v_bg_03798": {
   "reason": "spot-check: reviewer flagged it",
   "word": "довиждане по-късно отново"
@@ -3383,6 +3411,14 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "гореща пясъчна пустиня природа"
  },
+ "v_bg_04085": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "усърдна медоносна пчела ливада"
+ },
+ "v_bg_04150": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "ясен контраст цветове стая нов"
+ },
  "v_bg_04165": {
   "reason": "repeated word (degenerate text)",
   "word": "мека гъба баня нов нов"
@@ -3398,6 +3434,10 @@
  "v_bg_04173": {
   "reason": "repeated word (degenerate text)",
   "word": "ароматен течен сапун нов нов"
+ },
+ "v_bg_04175": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "нощно шкафче до легло нов"
  },
  "v_bg_04191": {
   "reason": "spot-check: reviewer flagged it",
@@ -6431,6 +6471,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "вечер взимам топъл душ нов нов"
  },
+ "v_bg_05645": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "широко двойно легло спалня нов"
+ },
  "v_bg_05658": {
   "reason": "spot-check: reviewer flagged it",
   "word": "широк перваз прозорец стая"
@@ -8882,5 +8926,9 @@
  "v_bg_06581": {
   "reason": "repeated word (degenerate text)",
   "word": "основни производствени суровини производство нов нов нов нов"
+ },
+ "world.transport_travel.bg_1272_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "модерен автомобил"
  }
 }
