@@ -8,7 +8,8 @@ extension _DeckSectionActions on _DeckScreenState {
   /// study everything, and a small add button.
   Widget _studyBar(DeckRow deck, _SectionData d) {
     final l10n = context.l10n;
-    final here = _trail.isEmpty ? null : _trail.last;
+    final trail = _resolveTrail(d);
+    final here = trail.isEmpty ? null : trail.last;
     return ConstrainedBox(
       constraints: BoxConstraints(maxWidth: MediaQuery.sizeOf(context).width - 2 * Space.page),
       child: Row(

@@ -59,9 +59,8 @@ extension _DeckSections on _DeckScreenState {
   static String _uidOf(String id, Taxonomy tax) =>
       id == 'other' ? 'o:other' : (tax.leaf(id) != null ? 'l:$id' : 'c:$id');
 
-  /// Slivers of the section screen at the current place of [_path].
-  List<Widget> _sectionSlivers(DeckRow deck, _SectionData d) {
-    final l10n = context.l10n;
+  /// The sections along [_path] (stops at the first uid that no longer exists); kept in [_trail].
+  List<SectionView> _resolveTrail(_SectionData d) {
     var level = d.views;
     final trail = <SectionView>[];
     for (final uid in _path) {
@@ -71,6 +70,14 @@ extension _DeckSections on _DeckScreenState {
       level = next.children;
     }
     _trail = trail;
+    return trail;
+  }
+
+  /// Slivers of the section screen at the current place of [_path].
+  List<Widget> _sectionSlivers(DeckRow deck, _SectionData d) {
+    final l10n = context.l10n;
+    final trail = _resolveTrail(d);
+    final level = trail.isEmpty ? d.views : trail.last.children;
     final here = trail.isEmpty ? null : trail.last;
     final inWords = here != null && here.node.holdsWords && here.children.isEmpty;
     // A word-holding section lists its own cards (a section of mine may also have sub-sections).
