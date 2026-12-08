@@ -31,6 +31,7 @@ import gloss  # noqa: E402
 import hand  # noqa: E402
 import levels  # noqa: E402
 import lists  # noqa: E402
+import pick  # noqa: E402
 import promote  # noqa: E402
 import quality  # noqa: E402
 import rules  # noqa: E402
@@ -225,7 +226,8 @@ class Agent:
         cap = levels.lang_cap(code)
         if pack['items'] and levels.tag_pack(pack, code):
             save(path, pack)
-        for key in levels.ordered_keys(self.concepts):
+        hand_done = pick.hand_keys(self.src, code)  # words we wrote by hand are never asked again
+        for key in pick.branch_order(self.concepts, pack['items'], self.src):  # thinnest sections first
             if not self.in_tree(key) or len(pack['items']) >= cap['max_items']:
                 continue
             have_b = sum(1 for k in pack['items'] if k.startswith(f'{key}.'))
@@ -233,12 +235,9 @@ class Agent:
             if need <= 0:
                 continue
             todo = {}
-            for cid, w in self.concepts[key].items():
-                if f'{key}.{cid}' not in pack['items']:
-                    todo[f'{key}.{cid}'] = {'en': w['en'], 'note': w.get('note') or w.get('ar', ''),
-                                            'seed': (w['ar'], '') if code == 'ar' and w.get('ar') else seed.get((key, w.get('ar')))}
-                    if len(todo) >= need:
-                        break
+            for cid, w in pick.todo_for_branch(self.concepts, key, pack['items'], hand_done, need).items():
+                todo[f'{key}.{cid}'] = {'en': w['en'], 'note': w.get('note') or w.get('ar', ''),
+                                        'seed': (w['ar'], '') if code == 'ar' and w.get('ar') else seed.get((key, w.get('ar')))}
             if todo:
                 jobs.append((key, todo))
         done = 0
