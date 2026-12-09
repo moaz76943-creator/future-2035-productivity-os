@@ -25,6 +25,10 @@
  "study.calendar.eid": "Ураза-байрам",
  "study.calendar.eid_al_adha": "Курбан-байрам",
  "study.calendar.ramadan": "Рамадан",
+ "study.grammar_links.ru_1195_a2": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "условное если"
+ },
  "study.office_tech.ru_1169_a2": {
   "reason": "spot-check: reviewer flagged it",
   "word": "смартфонное приложение"
@@ -34,6 +38,10 @@
   "word": "громкая связь"
  },
  "study.verbs_daily.pray": "молиться",
+ "v_ru_01632": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "нижняя стопа ноги"
+ },
  "v_ru_01665": {
   "reason": "spot-check: reviewer flagged it",
   "word": "настольный рабочий компьютер"
@@ -58,6 +66,10 @@
  "v_ru_01833": {
   "reason": "repeated word (degenerate text)",
   "word": "тюбик зубной пасты новый новый"
+ },
+ "v_ru_01841": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "удобная односпальная кровать новый"
  },
  "v_ru_01863": {
   "reason": "repeated word (degenerate text)",
@@ -95,6 +107,10 @@
  "v_ru_02082": {
   "reason": "spot-check: reviewer flagged it",
   "word": "быстрый бег воздухе"
+ },
+ "v_ru_02088": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "гибкий бытовой пластик новый"
  },
  "v_ru_02128": {
   "reason": "repeated word (degenerate text)",
@@ -284,6 +300,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "маленькая любимая дочь новый новый"
  },
+ "v_ru_02248": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "нежная любимая бабушка новый"
+ },
  "v_ru_02249": {
   "reason": "repeated word (degenerate text)",
   "word": "весёлый маленький ребёнок новый новый"
@@ -428,9 +448,17 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "лёгкий шоссейный велосипед дороге"
  },
+ "v_ru_02363": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "жёлтое городское такси улице"
+ },
  "v_ru_02370": {
   "reason": "repeated word (degenerate text)",
   "word": "большой современный город новый новый"
+ },
+ "v_ru_02372": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "красивый семейный дом улице"
  },
  "v_ru_02373": "местная мечеть районе",
  "v_ru_02380": {
@@ -1654,6 +1682,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "выходной день отдыха новый новый новый"
  },
+ "v_ru_02914": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "утром иду школа новый"
+ },
  "v_ru_02915": {
   "reason": "repeated word (degenerate text)",
   "word": "быстро прихожу сюда новый новый новый"
@@ -1809,6 +1841,10 @@
  "v_ru_02992": {
   "reason": "repeated word (degenerate text)",
   "word": "большой современный город новый новый новый новый"
+ },
+ "v_ru_02994": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "красивый семейный дом улица"
  },
  "v_ru_02995": "местная мечеть район",
  "v_ru_02996": {
@@ -3176,6 +3212,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "сетевая розетка стене"
  },
+ "v_ru_03858": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "защитные резиновые перчатки новый"
+ },
  "v_ru_03988": {
   "reason": "repeated word (degenerate text)",
   "word": "жаркая песчаная пустыня новый новый"
@@ -3199,6 +3239,10 @@
  "v_ru_04081": {
   "reason": "repeated word (degenerate text)",
   "word": "ароматное жидкое мыло новый новый"
+ },
+ "v_ru_04125": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "декоративное растение горшке дома"
  },
  "v_ru_04127": {
   "reason": "repeated word (degenerate text)",
@@ -5868,6 +5912,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "колючий пустынный кактус новый"
  },
+ "v_ru_06250": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "тонкий косметический пинцет ванной"
+ },
  "v_ru_06260": {
   "reason": "repeated word (degenerate text)",
   "word": "прочный деревянный каркас кровати новый новый"
@@ -5999,6 +6047,10 @@
  "v_ru_06374": {
   "reason": "repeated word (degenerate text)",
   "word": "актуальная резервная копия новый новый"
+ },
+ "v_ru_06378": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "быстрый сканер документов новый"
  },
  "v_ru_06381": {
   "reason": "repeated word (degenerate text)",
@@ -7711,6 +7763,10 @@
  "v_ru_07379": {
   "reason": "repeated word (degenerate text)",
   "word": "тёплые вязаные зимние перчатки новый новый новый новый новый"
+ },
+ "v_ru_07380": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "элегантный официальный костюм одежда новый"
  },
  "v_ru_07393": {
   "reason": "spot-check: reviewer flagged it",
