@@ -24,6 +24,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "тъмнобордо нюанс плат"
  },
+ "home.colors.bg_5708_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "тон боя върху стена"
+ },
  "home.house_rooms.prayer_room": "молитвена стая",
  "home.kitchen.bg_0143": {
   "reason": "spot-check: reviewer flagged it",
@@ -75,6 +79,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "варено кокоше яйце продукт"
  },
+ "life.food_drink.bg_6013_a2": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "прясно изстискан портокалов сок напитка"
+ },
  "life.food_drink.bg_6015_a2": {
   "reason": "spot-check: reviewer flagged it",
   "word": "лека вечерна вечеря хранене"
@@ -99,6 +107,10 @@
  "life.produce.bg_5927_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "узрели сочни круши плод"
+ },
+ "life.produce.bg_5998_a2": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "ароматен кисел лимон плод"
  },
  "life.produce.bg_6000_a2": {
   "reason": "spot-check: reviewer flagged it",
@@ -191,6 +203,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "кухненски абсорбатор печка"
  },
+ "v_bg_01688": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "стенен ключ осветление"
+ },
  "v_bg_01695": {
   "reason": "spot-check: reviewer flagged it",
   "word": "препарат почистване стъкла"
@@ -259,6 +275,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "касова бележка наличност магазин"
  },
+ "v_bg_01895": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "тъмночервен цвят стена"
+ },
  "v_bg_01906": {
   "reason": "spot-check: reviewer flagged it",
   "word": "дълбока чиния супа"
@@ -270,6 +290,10 @@
  "v_bg_01957": {
   "reason": "spot-check: reviewer flagged it",
   "word": "традиционна метла двор"
+ },
+ "v_bg_01968": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "пресен сочен портокал нов"
  },
  "v_bg_02034": {
   "reason": "spot-check: reviewer flagged it",
@@ -322,6 +346,10 @@
  "v_bg_02250": {
   "reason": "spot-check: reviewer flagged it",
   "word": "хрупкава зелена краставица нов"
+ },
+ "v_bg_02254": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "узряла сочна круша нов"
  },
  "v_bg_02259": {
   "reason": "spot-check: reviewer flagged it",
@@ -410,6 +438,10 @@
  "v_bg_02452": {
   "reason": "spot-check: reviewer flagged it",
   "word": "грижовна болнична медицинска сестра клиника"
+ },
+ "v_bg_02464": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "естествено сурово дърво дърводелство"
  },
  "v_bg_02490": {
   "reason": "spot-check: reviewer flagged it",
@@ -934,6 +966,10 @@
  "v_bg_02747": {
   "reason": "spot-check: reviewer flagged it",
   "word": "удобно място пътник влак нов"
+ },
+ "v_bg_02750": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "широка градска улица център нов"
  },
  "v_bg_02753": {
   "reason": "repeated word (degenerate text)",
@@ -3843,6 +3879,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "една кратка минута нов"
  },
+ "v_bg_04037": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "уча усърдно всеки ден нов"
+ },
  "v_bg_04047": {
   "reason": "spot-check: reviewer flagged it",
   "word": "малко след всичко нов"
@@ -6295,6 +6335,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "пясъчен нюанс домашен килим нов нов"
  },
+ "v_bg_05025": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "лазурен нюанс завеси прозорец нов"
+ },
  "v_bg_05026": {
   "reason": "repeated word (degenerate text)",
   "word": "меден блясък настолна лампа нов нов"
@@ -7031,6 +7075,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "настолен телбод офис"
  },
+ "v_bg_05354": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "много драго помогна сега"
+ },
  "v_bg_05372": {
   "reason": "spot-check: reviewer flagged it",
   "word": "режа пресни зеленчуци вечеря нов"
@@ -7074,6 +7122,10 @@
  "v_bg_05526": {
   "reason": "spot-check: reviewer flagged it",
   "word": "планирам разумно своето бъдеще нов"
+ },
+ "v_bg_05531": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "вместо онзи вариант нов"
  },
  "v_bg_05536": {
   "reason": "repeated word (degenerate text)",
@@ -7534,6 +7586,10 @@
  "v_bg_05810": {
   "reason": "repeated word (degenerate text)",
   "word": "скоро пак ще видим нов нов"
+ },
+ "v_bg_05814": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "естествен планински водопад долина нов"
  },
  "v_bg_05822": {
   "reason": "repeated word (degenerate text)",
