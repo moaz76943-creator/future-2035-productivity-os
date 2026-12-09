@@ -3357,10 +3357,20 @@
    "en": "apron",
    "note": ""
   },
+  "bench_scraper": {
+   "emoji": "🥖",
+   "en": "bench scraper",
+   "note": "dough cutting tool"
+  },
   "blender": {
    "emoji": "🥤",
    "en": "blender",
    "note": "electric appliance for pureeing and mixing"
+  },
+  "bouquet_garni": {
+   "emoji": "🌿",
+   "en": "bouquet garni",
+   "note": "herb bundle for stocks"
   },
   "bowl": {
    "ar": "وعاء عميق",
@@ -3372,6 +3382,11 @@
    "emoji": "🍞",
    "en": "breadbox",
    "note": "container for keeping bread fresh"
+  },
+  "bundt_pan": {
+   "emoji": "🍰",
+   "en": "bundt pan",
+   "note": "ring-shaped cake mold"
   },
   "can_opener": {
    "ar": "فتاحة علب",
@@ -3388,6 +3403,11 @@
    "emoji": "🍋",
    "en": "citrus juicer",
    "note": "tool for extracting fruit juice"
+  },
+  "cloche": {
+   "emoji": "🔔",
+   "en": "cloche",
+   "note": "bell-shaped food cover"
   },
   "coffee_grinder": {
    "emoji": "☕",
@@ -3560,10 +3580,20 @@
    "en": "lunch box",
    "note": ""
   },
+  "mandoline": {
+   "emoji": "🥒",
+   "en": "mandoline",
+   "note": "adjustable vegetable slicer"
+  },
   "measuring_spoon": {
    "emoji": "🥄",
    "en": "measuring spoon",
    "note": "spoon for exact small amounts"
+  },
+  "mirepoix": {
+   "emoji": "🥕",
+   "en": "mirepoix",
+   "note": "diced vegetable base"
   },
   "mortar_and_pestle": {
    "emoji": "🥜",
@@ -3619,6 +3649,11 @@
    "en": "pastry brush",
    "note": "bristle brush for glazing dough or pans"
   },
+  "pastry_cutter": {
+   "emoji": "",
+   "en": "pastry cutter",
+   "note": "butter blending tool"
+  },
   "peeler": {
    "ar": "مقشرة",
    "emoji": "",
@@ -3653,6 +3688,11 @@
    "en": "pressure cooker",
    "note": "sealed pot for fast steam cooking"
   },
+  "proofing_basket": {
+   "emoji": "🧺",
+   "en": "proofing basket",
+   "note": "bread rising basket"
+  },
   "ramekin": {
    "emoji": "🍮",
    "en": "ramekin",
@@ -3679,6 +3719,11 @@
    "en": "rolling pin",
    "note": ""
   },
+  "sachet": {
+   "emoji": "🌿",
+   "en": "sachet",
+   "note": "spice bag for infusing"
+  },
   "salt_and_pepper": {
    "ar": "ملح وفلفل",
    "emoji": "",
@@ -3690,6 +3735,11 @@
    "emoji": "",
    "en": "serving dish",
    "note": ""
+  },
+  "silicone_mat": {
+   "emoji": "",
+   "en": "silicone mat",
+   "note": "nonstick baking liner"
   },
   "sink": {
    "ar": "حوض المطبخ",
@@ -3763,6 +3813,11 @@
    "emoji": "",
    "en": "table knife",
    "note": ""
+  },
+  "tart_pan": {
+   "emoji": "🥧",
+   "en": "tart pan",
+   "note": "fluted tart mold"
   },
   "teapot": {
    "ar": "إبريق شاي",
