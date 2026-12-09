@@ -27,3 +27,11 @@ All written by hand without native review. Please check first (these are the cel
 
 ## Batches 53-56 (uk sl nb ca hr sk; de fr es it pt nl; ru pl tr cs sv ro; hu fi el bg da id)
 Written by hand, no native review. Please check first: `pt` (Brazil vs Portugal forms were left blank where they differ: calf, thyroid, hormone, blender, fridge, dishwasher, wholesale, in stock), `ca` cranberry "nabiu vermell", `el` bride/groom (the same word means daughter/son-in-law, so those two were left blank), `id` loans (blueberry, cranberry, asparagus), `tr` toddler/grandson (left blank), `ro` shallot/lemongrass, `sv` "shoppingkasse", `da` "foodprocessor", `hu` "mogyoróhagyma".
+
+## Batches 57-62 (ms vi ko ja bn; ar fa ur zh th sr; lt lv et sq mk be; af gl eu bs az uz)
+Written by hand, no native review. Check first:
+- Katakana and English loan cells for kitchen devices, clothing and medical terms (`ja`, `ko`, `bn`, `th`, `ur`): they are the usual spoken forms but not verified.
+- `bn` loanword spellings for appliances and diseases; `ur` loan transliterations (ڈرپ, پریشر ککر, ٹیونک); `th` "ผ้าปอนโช", "เสื้อทูนิก".
+- `ar` "هودي", "عصابة رأس"; `fa` "ژاکت" (cardigan) and "پالتو" (overcoat); `sr` "дукс", "фармерке", "japanke" was fixed to "јапанке".
+- Tier B (`lt lv et sq mk be af gl eu bs az uz`): only common words were written; check `sq` "çmimi total", `mk` "образ" (cheek), `be` "лыдка" (calf), `eu` "kokots" (chin), `uz` "sholg'om", `az` "ən yaxın dost".
+- Words removed on purpose by the new owner screen (religious terms such as Eid, mosque, prayer mat; see CLEANUP_REPORT.md) are not in these batches.
