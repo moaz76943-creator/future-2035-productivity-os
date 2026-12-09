@@ -7,6 +7,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "bleu"
  },
+ "home.garden_clean.duster": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "pană de praf"
+ },
  "home.garden_clean.ro_1633_a2": {
   "reason": "spot-check: reviewer flagged it",
   "word": "gard lemn grădină"
@@ -28,6 +32,10 @@
   "reason": "candidate rejected by reviewer",
   "word": "iau stilou birou"
  },
+ "v_ro_01602": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "grădină verde casă"
+ },
  "v_ro_01614": {
   "reason": "spot-check: reviewer flagged it",
   "word": "portocală proaspătă zemoasă"
@@ -39,6 +47,10 @@
  "v_ro_01689": {
   "reason": "spot-check: reviewer flagged it",
   "word": "ghiozdan spate școală"
+ },
+ "v_ro_01741": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "nu aveți pentru ce deloc"
  },
  "v_ro_01827": {
   "reason": "spot-check: reviewer flagged it",
@@ -924,6 +936,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "stea luminoasă noapte cer nou nou"
  },
+ "v_ro_02682": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "câine credincios casnic acasă"
+ },
  "v_ro_02683": {
   "reason": "repeated word (degenerate text)",
   "word": "pasăre cântătoare pădure natură nou nou"
@@ -1263,6 +1279,10 @@
  "v_ro_02813": {
   "reason": "repeated word (degenerate text)",
   "word": "mătură tradițională în curte nou nou"
+ },
+ "v_ro_02814": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "găleată rezistentă plastic acasă nou"
  },
  "v_ro_02815": {
   "reason": "repeated word (degenerate text)",
@@ -2020,6 +2040,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "marfă foarte scumpă nou nou nou nou"
  },
+ "v_ro_03060": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "nuanță galbenă aurie în sufragerie acasă"
+ },
  "v_ro_03068": {
   "reason": "repeated word (degenerate text)",
   "word": "farfurie adâncă pentru supă nou nou nou"
@@ -2472,6 +2496,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "raze luminoase solare cer zi"
  },
+ "v_ro_03282": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "picături răcoroase ploaie pământ"
+ },
  "v_ro_03289": {
   "reason": "spot-check: reviewer flagged it",
   "word": "vremea astăzi afară nou"
@@ -2495,6 +2523,10 @@
  "v_ro_03299": {
   "reason": "repeated word (degenerate text)",
   "word": "floare frumoasă primăvară pajiște nou nou nou nou"
+ },
+ "v_ro_03303": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "păsărică mică cântec pădure nou"
  },
  "v_ro_03304": {
   "reason": "repeated word (degenerate text)",
@@ -2672,6 +2704,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "noptieră lângă pat nou nou"
  },
+ "v_ro_03697": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "mister mic pământ"
+ },
  "v_ro_03717": {
   "reason": "spot-check: reviewer flagged it",
   "word": "miere naturală flori nou"
@@ -2695,6 +2731,10 @@
  "v_ro_03844": {
   "reason": "spot-check: reviewer flagged it",
   "word": "mulțumesc din toată inima nou"
+ },
+ "v_ro_03846": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "nicio problemă deloc nou"
  },
  "v_ro_03864": {
   "reason": "repeated word (degenerate text)",
@@ -2755,6 +2795,10 @@
  "v_ro_04005": {
   "reason": "repeated word (degenerate text)",
   "word": "spanac verde proaspăt nou nou"
+ },
+ "v_ro_04008": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "miere flori naturală"
  },
  "v_ro_04010": {
   "reason": "repeated word (degenerate text)",
@@ -3003,6 +3047,10 @@
  "v_ro_04189": {
   "reason": "repeated word (degenerate text)",
   "word": "vânzător amabil magazin nou nou"
+ },
+ "v_ro_04193": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "echipă sportivă națională campionat"
  },
  "v_ro_04194": {
   "reason": "repeated word (degenerate text)",
@@ -4424,6 +4472,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "preț redus sezonier nou nou nou"
  },
+ "v_ro_04797": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "nuanță violet închisă în sală acasă"
+ },
  "v_ro_04802": {
   "reason": "repeated word (degenerate text)",
   "word": "nuanță metalică mâner ușă nou nou nou nou"
@@ -4655,6 +4707,10 @@
  "v_ro_04881": {
   "reason": "spot-check: reviewer flagged it",
   "word": "iaurt alb natural produs"
+ },
+ "v_ro_04885": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "salată proaspătă legume fel"
  },
  "v_ro_04896": {
   "reason": "repeated word (degenerate text)",
@@ -5084,9 +5140,21 @@
   "reason": "repeated word (degenerate text)",
   "word": "casă plată magazin zi nou nou nou nou"
  },
+ "v_ro_05136": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "suport perete prosoape"
+ },
+ "v_ro_05154": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "pervaz lat fereastră"
+ },
  "v_ro_05155": {
   "reason": "spot-check: reviewer flagged it",
   "word": "intrați luați loc comod"
+ },
+ "v_ro_05210": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "trening elastic antrenament"
  },
  "v_ro_05260": {
   "reason": "spot-check: reviewer flagged it",
@@ -5900,6 +5968,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "specialist farmacist farmacie oraș nou nou"
  },
+ "v_ro_06137": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "jurnalist investigație presă redacție nou"
+ },
  "v_ro_06138": {
   "reason": "repeated word (degenerate text)",
   "word": "interpret conferință întâlnire nou nou"
@@ -6572,6 +6644,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "sat liniștit rural zonă nou nou"
  },
+ "v_ro_06393": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "semaforului virati dreapta"
+ },
  "v_ro_06394": {
   "reason": "repeated word (degenerate text)",
   "word": "zonă comercială animată oraș nou nou nou"
@@ -6755,6 +6831,10 @@
  "v_ro_06459": {
   "reason": "repeated word (degenerate text)",
   "word": "pervaz lat fereastră cameră nou nou"
+ },
+ "v_ro_06461": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "comodă televizor sufragerie acasă nou"
  },
  "v_ro_06462": {
   "reason": "repeated word (degenerate text)",
