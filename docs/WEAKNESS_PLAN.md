@@ -63,3 +63,4 @@ Targets: every UI language ≥ 3000 words (57%) and every section ≥ 40 words a
 - Step 3 (automatic check): `tool/handwork/quality_scan.py` + `docs/QUALITY_SCAN.md` (phrases over 6 words, Latin letters in non-Latin scripts, brackets/digits, one word reused for 6+ concepts). Current packs show only a few dozen hints per language.
 - Step 4 (human review): `docs/review/<code>.csv` for 126 languages (150 sampled hand-written words each) with `docs/review/README.md`.
 - Scheduled re-runs: a recurring scheduled task re-measures, checks `df-packs` and ships the next gap batch.
+- Batch 16 (recurring plan): links_time, time_words, verbs_work, polite_end for zh ur bg sv el pl ru tr fa (core_16.csv, 67 concepts).
