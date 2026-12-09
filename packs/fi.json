@@ -2,7 +2,10 @@
  "ar": {
   "advanced_topics.society_and_tech.fi_b2_adv_soc_001": "تأثير الذكاء الاصطناعي",
   "advanced_topics.society_and_tech.fi_b2_adv_soc_002": "حماية البيانات الشخصية",
+  "advanced_topics.society_and_tech.fi_b2_adv_soc_003": "التحول الرقمي",
+  "advanced_topics.society_and_tech.fi_b2_adv_soc_004": "تحديات أخلاقية",
   "advanced_topics.society_and_tech.fi_b2_adv_soc_005": "انتشار المعلومات المضللة",
+  "advanced_topics.society_and_tech.fi_b2_adv_soc_006": "الوصول للتكنولوجيا",
   "advanced_topics.society_and_tech.fi_b2_adv_soc_007": "التطور التكنولوجي المستدام",
   "core_basics.actions_and_movement.cbm_act_fi_03": "يمشي",
   "core_basics.actions_and_movement.cbm_act_fi_04": "يركض",
@@ -72,11 +75,13 @@
   "home.colors.fi_0012": "ذهبي",
   "home.colors.fi_0013": "فضي",
   "home.colors.fi_0014": "بيج",
+  "home.colors.fi_0015": "أزرق داكن",
   "home.colors.fi_0016": "فيروزي",
   "home.colors.fi_0017": "أخضر زيتوني",
   "home.colors.fi_0019": "أزرق سماوي",
   "home.colors.fi_0020": "فاتح",
   "home.colors.fi_0021": "داكن",
+  "home.colors.fi_0022": "قرمزي",
   "home.colors.fi_0023": "أخضر زمردي",
   "home.colors.fi_0024": "أبيض عاجي",
   "home.colors.fi_0025": "نيلي",
@@ -91,8 +96,99 @@
   "home.garden_clean.fi_0163": "بوابة",
   "home.garden_clean.fi_0164": "تربة",
   "home.garden_clean.fi_0165": "ممسحة",
+  "home.garden_clean.fi_0166": "مجرفة الغبار",
   "home.garden_clean.fi_0167": "منظف",
-  "home.garden_clean.fi_0168": "خرطوم مياه"
+  "home.garden_clean.fi_0168": "خرطوم مياه",
+  "home.garden_clean.fi_0170": "أصيص أزهار",
+  "home.garden_clean.fi_0171": "مجرفة",
+  "home.garden_clean.fi_0172": "مقعد حديقة",
+  "home.garden_clean.fi_0173": "منفضة غبار",
+  "home.garden_clean.fi_0174": "سلة غسيل",
+  "home.garden_clean.fi_0175": "مشبك غسيل",
+  "home.garden_clean.fi_0178": "عربة يدوية",
+  "home.garden_clean.fi_0179": "سماد عضوي",
+  "home.garden_clean.fi_0180": "مقص أشجار",
+  "home.kitchen.fi_0026": "مطبخ",
+  "home.kitchen.fi_0027": "صحن",
+  "home.kitchen.fi_0028": "كوب",
+  "home.kitchen.fi_0029": "كأس",
+  "home.kitchen.fi_0030": "ملعقة",
+  "home.kitchen.fi_0031": "شوكة",
+  "home.kitchen.fi_0032": "سكين طعام",
+  "home.kitchen.fi_0033": "وعاء",
+  "home.kitchen.fi_0034": "قدر",
+  "home.kitchen.fi_0035": "مقلاة",
+  "home.kitchen.fi_0036": "إبريق شاي",
+  "home.kitchen.fi_0037": "كوب كبير",
+  "home.kitchen.fi_0038": "صينية",
+  "home.kitchen.fi_0039": "حوض غسيل",
+  "home.kitchen.fi_0040": "صنبور ماء",
+  "home.kitchen.fi_0041": "لوح تقطيع",
+  "home.kitchen.fi_0042": "مصفاة",
+  "home.kitchen.fi_0043": "مبشرة",
+  "home.kitchen.fi_0044": "مغرفة",
+  "home.kitchen.fi_0045": "ملعقة تقليب",
+  "home.kitchen.fi_0046": "مقشرة",
+  "home.kitchen.fi_0047": "مريلة",
+  "home.kitchen.fi_0048": "منديل",
+  "home.kitchen.fi_0049": "إبريق",
+  "home.kitchen.fi_0050": "غطاء",
+  "home.kitchen.fi_0051": "خزانة",
+  "home.kitchen.fi_0052": "مخفقة",
+  "home.kitchen.fi_0053": "شوبك",
+  "home.kitchen.fi_0055": "ملقط",
+  "home.kitchen.fi_0056": "فتاحة علب",
+  "home.kitchen.fi_0057": "مؤن",
+  "home.living.fi_0102": "غرفة جلوس",
+  "home.living.fi_0103": "أريكة",
+  "home.living.fi_0104": "كرسي",
+  "home.living.fi_0105": "طاولة",
+  "home.living.fi_0106": "سجاد كامل",
+  "home.living.fi_0107": "ستارة",
+  "home.living.fi_0108": "باب",
+  "home.living.fi_0109": "نافذة",
+  "home.living.fi_0110": "جدار",
+  "home.living.fi_0111": "أرضية",
+  "home.living.fi_0112": "سقف",
+  "home.living.fi_0113": "رف",
+  "home.living.fi_0114": "ساعة حائط",
+  "home.living.fi_0115": "مفتاح",
+  "home.living.fi_0116": "كرسي مريح",
+  "home.living.fi_0117": "طاولة قهوة",
+  "home.living.fi_0118": "رف كتب",
+  "home.living.fi_0119": "سجادة",
+  "home.living.fi_0120": "وسادة",
+  "home.living.fi_0121": "مدخل",
+  "home.living.fi_0122": "درج",
+  "home.living.fi_0123": "شرفة",
+  "home.living.fi_0124": "مقبض الباب",
+  "home.living.fi_0125": "قفل",
+  "home.living.fi_0126": "ثريا",
+  "home.living.fi_0127": "كرسي صغير",
+  "home.living.fi_0128": "ستائر معدنية",
+  "life.body_health.fi_0295": "رأس",
+  "life.body_health.fi_0296": "وجه",
+  "life.body_health.fi_0297": "عين",
+  "life.body_health.fi_0298": "أذن",
+  "life.body_health.fi_0299": "أنف",
+  "life.body_health.fi_0300": "فم",
+  "life.body_health.fi_0301": "سن",
+  "life.body_health.fi_0302": "شعر",
+  "life.body_health.fi_0303": "يد",
+  "life.body_health.fi_0304": "إصبع",
+  "life.body_health.fi_0305": "ذراع",
+  "life.body_health.fi_0306": "ساق",
+  "life.body_health.fi_0307": "قدم",
+  "life.body_health.fi_0308": "قلب",
+  "life.body_health.fi_0309": "صحة",
+  "life.body_health.fi_0310": "دواء",
+  "life.body_health.fi_0311": "رقبة",
+  "life.body_health.fi_0312": "كتف",
+  "life.body_health.fi_0313": "ظهر",
+  "life.body_health.fi_0314": "ركبة",
+  "life.body_health.fi_0315": "بطن",
+  "life.body_health.fi_0316": "لسان",
+  "life.body_health.fi_0317": "جبين"
  },
  "gloss": {
   "advanced_topics.society_and_tech.fi_b2_adv_soc_001": {
@@ -105,10 +201,25 @@
    "en": "personal data protection",
    "hi": "व्यक्तिगत डेटा सुरक्षा"
   },
+  "advanced_topics.society_and_tech.fi_b2_adv_soc_003": {
+   "ar": "التحول الرقمي",
+   "en": "digital transformation",
+   "hi": "डिजिटल बदलाव"
+  },
+  "advanced_topics.society_and_tech.fi_b2_adv_soc_004": {
+   "ar": "تحديات أخلاقية",
+   "en": "ethical challenges",
+   "hi": "नैतिक चुनौतियाँ"
+  },
   "advanced_topics.society_and_tech.fi_b2_adv_soc_005": {
    "ar": "انتشار المعلومات المضللة",
    "en": "spread of misinformation",
    "hi": "गलत जानकारी फैलना"
+  },
+  "advanced_topics.society_and_tech.fi_b2_adv_soc_006": {
+   "ar": "الوصول للتكنولوجيا",
+   "en": "technology access",
+   "hi": "तकनीक तक पहुँच"
   },
   "advanced_topics.society_and_tech.fi_b2_adv_soc_007": {
    "ar": "التطور التكنولوجي المستدام",
@@ -455,6 +566,11 @@
    "en": "beige",
    "hi": "बेज"
   },
+  "home.colors.fi_0015": {
+   "ar": "أزرق داكن",
+   "en": "navy blue",
+   "hi": "गहरा नीला"
+  },
   "home.colors.fi_0016": {
    "ar": "فيروزي",
    "en": "turquoise",
@@ -479,6 +595,11 @@
    "ar": "داكن",
    "en": "dark",
    "hi": "गहरा"
+  },
+  "home.colors.fi_0022": {
+   "ar": "قرمزي",
+   "en": "crimson",
+   "hi": "गहरा लाल"
   },
   "home.colors.fi_0023": {
    "ar": "أخضر زمردي",
@@ -550,6 +671,11 @@
    "en": "mop",
    "hi": "पोंछा"
   },
+  "home.garden_clean.fi_0166": {
+   "ar": "مجرفة الغبار",
+   "en": "dustpan",
+   "hi": "कूड़ा उठानेवाला"
+  },
   "home.garden_clean.fi_0167": {
    "ar": "منظف",
    "en": "detergent",
@@ -559,6 +685,456 @@
    "ar": "خرطوم مياه",
    "en": "water hose",
    "hi": "पानी का पाइप"
+  },
+  "home.garden_clean.fi_0170": {
+   "ar": "أصيص أزهار",
+   "en": "flowerpot",
+   "hi": "गमला"
+  },
+  "home.garden_clean.fi_0171": {
+   "ar": "مجرفة",
+   "en": "shovel",
+   "hi": "बेलचा"
+  },
+  "home.garden_clean.fi_0172": {
+   "ar": "مقعد حديقة",
+   "en": "garden bench",
+   "hi": "बगीचे की बेंच"
+  },
+  "home.garden_clean.fi_0173": {
+   "ar": "منفضة غبار",
+   "en": "duster",
+   "hi": "झाड़न"
+  },
+  "home.garden_clean.fi_0174": {
+   "ar": "سلة غسيل",
+   "en": "laundry basket",
+   "hi": "कपड़ों की टोकरी"
+  },
+  "home.garden_clean.fi_0175": {
+   "ar": "مشبك غسيل",
+   "en": "clothespin",
+   "hi": "कपड़े की चिमटी"
+  },
+  "home.garden_clean.fi_0178": {
+   "ar": "عربة يدوية",
+   "en": "wheelbarrow",
+   "hi": "ठेला गाड़ी"
+  },
+  "home.garden_clean.fi_0179": {
+   "ar": "سماد عضوي",
+   "en": "compost",
+   "hi": "खाद"
+  },
+  "home.garden_clean.fi_0180": {
+   "ar": "مقص أشجار",
+   "en": "pruning shears",
+   "hi": "बागवानी कैंची"
+  },
+  "home.kitchen.fi_0026": {
+   "ar": "مطبخ",
+   "en": "kitchen",
+   "hi": "रसोई"
+  },
+  "home.kitchen.fi_0027": {
+   "ar": "صحن",
+   "en": "plate",
+   "hi": "थाली"
+  },
+  "home.kitchen.fi_0028": {
+   "ar": "كوب",
+   "en": "cup",
+   "hi": "प्याला"
+  },
+  "home.kitchen.fi_0029": {
+   "ar": "كأس",
+   "en": "glass",
+   "hi": "गिलास"
+  },
+  "home.kitchen.fi_0030": {
+   "ar": "ملعقة",
+   "en": "spoon",
+   "hi": "चम्मच"
+  },
+  "home.kitchen.fi_0031": {
+   "ar": "شوكة",
+   "en": "fork",
+   "hi": "काँटा"
+  },
+  "home.kitchen.fi_0032": {
+   "ar": "سكين طعام",
+   "en": "table knife",
+   "hi": "खाने की छुरी"
+  },
+  "home.kitchen.fi_0033": {
+   "ar": "وعاء",
+   "en": "bowl",
+   "hi": "कटोरा"
+  },
+  "home.kitchen.fi_0034": {
+   "ar": "قدر",
+   "en": "pot",
+   "hi": "पतीला"
+  },
+  "home.kitchen.fi_0035": {
+   "ar": "مقلاة",
+   "en": "frying pan",
+   "hi": "कड़ाही"
+  },
+  "home.kitchen.fi_0036": {
+   "ar": "إبريق شاي",
+   "en": "teapot",
+   "hi": "चायदानी"
+  },
+  "home.kitchen.fi_0037": {
+   "ar": "كوب كبير",
+   "en": "mug",
+   "hi": "मग"
+  },
+  "home.kitchen.fi_0038": {
+   "ar": "صينية",
+   "en": "tray",
+   "hi": "थाल"
+  },
+  "home.kitchen.fi_0039": {
+   "ar": "حوض غسيل",
+   "en": "sink",
+   "hi": "सिंक"
+  },
+  "home.kitchen.fi_0040": {
+   "ar": "صنبور ماء",
+   "en": "water tap",
+   "hi": "नल"
+  },
+  "home.kitchen.fi_0041": {
+   "ar": "لوح تقطيع",
+   "en": "cutting board",
+   "hi": "कटिंग बोर्ड"
+  },
+  "home.kitchen.fi_0042": {
+   "ar": "مصفاة",
+   "en": "sieve",
+   "hi": "छलनी"
+  },
+  "home.kitchen.fi_0043": {
+   "ar": "مبشرة",
+   "en": "grater",
+   "hi": "कद्दूकस"
+  },
+  "home.kitchen.fi_0044": {
+   "ar": "مغرفة",
+   "en": "ladle",
+   "hi": "करछुल"
+  },
+  "home.kitchen.fi_0045": {
+   "ar": "ملعقة تقليب",
+   "en": "spatula",
+   "hi": "पलटा"
+  },
+  "home.kitchen.fi_0046": {
+   "ar": "مقشرة",
+   "en": "peeler",
+   "hi": "छिलनी"
+  },
+  "home.kitchen.fi_0047": {
+   "ar": "مريلة",
+   "en": "apron",
+   "hi": "एप्रन"
+  },
+  "home.kitchen.fi_0048": {
+   "ar": "منديل",
+   "en": "napkin",
+   "hi": "रूमाल"
+  },
+  "home.kitchen.fi_0049": {
+   "ar": "إبريق",
+   "en": "jug",
+   "hi": "जग"
+  },
+  "home.kitchen.fi_0050": {
+   "ar": "غطاء",
+   "en": "lid",
+   "hi": "ढक्कन"
+  },
+  "home.kitchen.fi_0051": {
+   "ar": "خزانة",
+   "en": "cupboard",
+   "hi": "अलमारी"
+  },
+  "home.kitchen.fi_0052": {
+   "ar": "مخفقة",
+   "en": "whisk",
+   "hi": "मथानी"
+  },
+  "home.kitchen.fi_0053": {
+   "ar": "شوبك",
+   "en": "rolling pin",
+   "hi": "बेलन"
+  },
+  "home.kitchen.fi_0055": {
+   "ar": "ملقط",
+   "en": "tongs",
+   "hi": "चिमटा"
+  },
+  "home.kitchen.fi_0056": {
+   "ar": "فتاحة علب",
+   "en": "can opener",
+   "hi": "कैन ओपनर"
+  },
+  "home.kitchen.fi_0057": {
+   "ar": "مؤن",
+   "en": "pantry",
+   "hi": "भंडार"
+  },
+  "home.living.fi_0102": {
+   "ar": "غرفة جلوس",
+   "en": "living room",
+   "hi": "बैठक"
+  },
+  "home.living.fi_0103": {
+   "ar": "أريكة",
+   "en": "sofa",
+   "hi": "सोफा"
+  },
+  "home.living.fi_0104": {
+   "ar": "كرسي",
+   "en": "chair",
+   "hi": "कुर्सी"
+  },
+  "home.living.fi_0105": {
+   "ar": "طاولة",
+   "en": "table",
+   "hi": "मेज"
+  },
+  "home.living.fi_0106": {
+   "ar": "سجاد كامل",
+   "en": "carpet",
+   "hi": "कालीन"
+  },
+  "home.living.fi_0107": {
+   "ar": "ستارة",
+   "en": "curtain",
+   "hi": "पर्दा"
+  },
+  "home.living.fi_0108": {
+   "ar": "باب",
+   "en": "door",
+   "hi": "दरवाज़ा"
+  },
+  "home.living.fi_0109": {
+   "ar": "نافذة",
+   "en": "window",
+   "hi": "खिड़की"
+  },
+  "home.living.fi_0110": {
+   "ar": "جدار",
+   "en": "wall",
+   "hi": "दीवार"
+  },
+  "home.living.fi_0111": {
+   "ar": "أرضية",
+   "en": "floor",
+   "hi": "फर्श"
+  },
+  "home.living.fi_0112": {
+   "ar": "سقف",
+   "en": "ceiling",
+   "hi": "छत"
+  },
+  "home.living.fi_0113": {
+   "ar": "رف",
+   "en": "shelf",
+   "hi": "ताक"
+  },
+  "home.living.fi_0114": {
+   "ar": "ساعة حائط",
+   "en": "wall clock",
+   "hi": "दीवार घड़ी"
+  },
+  "home.living.fi_0115": {
+   "ar": "مفتاح",
+   "en": "key",
+   "hi": "चाबी"
+  },
+  "home.living.fi_0116": {
+   "ar": "كرسي مريح",
+   "en": "armchair",
+   "hi": "आरामकुर्सी"
+  },
+  "home.living.fi_0117": {
+   "ar": "طاولة قهوة",
+   "en": "coffee table",
+   "hi": "छोटी मेज"
+  },
+  "home.living.fi_0118": {
+   "ar": "رف كتب",
+   "en": "bookshelf",
+   "hi": "किताबों की अलमारी"
+  },
+  "home.living.fi_0119": {
+   "ar": "سجادة",
+   "en": "rug",
+   "hi": "दरी"
+  },
+  "home.living.fi_0120": {
+   "ar": "وسادة",
+   "en": "cushion",
+   "hi": "कुशन"
+  },
+  "home.living.fi_0121": {
+   "ar": "مدخل",
+   "en": "hallway",
+   "hi": "गलियारा"
+  },
+  "home.living.fi_0122": {
+   "ar": "درج",
+   "en": "stairs",
+   "hi": "सीढ़ियाँ"
+  },
+  "home.living.fi_0123": {
+   "ar": "شرفة",
+   "en": "balcony",
+   "hi": "बालकनी"
+  },
+  "home.living.fi_0124": {
+   "ar": "مقبض الباب",
+   "en": "doorknob",
+   "hi": "दरवाज़े का दस्ता"
+  },
+  "home.living.fi_0125": {
+   "ar": "قفل",
+   "en": "lock",
+   "hi": "ताला"
+  },
+  "home.living.fi_0126": {
+   "ar": "ثريا",
+   "en": "chandelier",
+   "hi": "झूमर"
+  },
+  "home.living.fi_0127": {
+   "ar": "كرسي صغير",
+   "en": "stool",
+   "hi": "तिपाई"
+  },
+  "home.living.fi_0128": {
+   "ar": "ستائر معدنية",
+   "en": "blinds",
+   "hi": "चिलमन"
+  },
+  "life.body_health.fi_0295": {
+   "ar": "رأس",
+   "en": "head",
+   "hi": "सिर"
+  },
+  "life.body_health.fi_0296": {
+   "ar": "وجه",
+   "en": "face",
+   "hi": "चेहरा"
+  },
+  "life.body_health.fi_0297": {
+   "ar": "عين",
+   "en": "eye",
+   "hi": "आँख"
+  },
+  "life.body_health.fi_0298": {
+   "ar": "أذن",
+   "en": "ear",
+   "hi": "कान"
+  },
+  "life.body_health.fi_0299": {
+   "ar": "أنف",
+   "en": "nose",
+   "hi": "नाक"
+  },
+  "life.body_health.fi_0300": {
+   "ar": "فم",
+   "en": "mouth",
+   "hi": "मुँह"
+  },
+  "life.body_health.fi_0301": {
+   "ar": "سن",
+   "en": "tooth",
+   "hi": "दाँत"
+  },
+  "life.body_health.fi_0302": {
+   "ar": "شعر",
+   "en": "hair",
+   "hi": "बाल"
+  },
+  "life.body_health.fi_0303": {
+   "ar": "يد",
+   "en": "hand",
+   "hi": "हाथ"
+  },
+  "life.body_health.fi_0304": {
+   "ar": "إصبع",
+   "en": "finger",
+   "hi": "उँगली"
+  },
+  "life.body_health.fi_0305": {
+   "ar": "ذراع",
+   "en": "arm",
+   "hi": "बाँह"
+  },
+  "life.body_health.fi_0306": {
+   "ar": "ساق",
+   "en": "leg",
+   "hi": "टाँग"
+  },
+  "life.body_health.fi_0307": {
+   "ar": "قدم",
+   "en": "foot",
+   "hi": "पैर"
+  },
+  "life.body_health.fi_0308": {
+   "ar": "قلب",
+   "en": "heart",
+   "hi": "दिल"
+  },
+  "life.body_health.fi_0309": {
+   "ar": "صحة",
+   "en": "health",
+   "hi": "स्वास्थ्य"
+  },
+  "life.body_health.fi_0310": {
+   "ar": "دواء",
+   "en": "medicine",
+   "hi": "दवा"
+  },
+  "life.body_health.fi_0311": {
+   "ar": "رقبة",
+   "en": "neck",
+   "hi": "गर्दन"
+  },
+  "life.body_health.fi_0312": {
+   "ar": "كتف",
+   "en": "shoulder",
+   "hi": "कंधा"
+  },
+  "life.body_health.fi_0313": {
+   "ar": "ظهر",
+   "en": "back",
+   "hi": "पीठ"
+  },
+  "life.body_health.fi_0314": {
+   "ar": "ركبة",
+   "en": "knee",
+   "hi": "घुटना"
+  },
+  "life.body_health.fi_0315": {
+   "ar": "بطن",
+   "en": "stomach",
+   "hi": "पेट"
+  },
+  "life.body_health.fi_0316": {
+   "ar": "لسان",
+   "en": "tongue",
+   "hi": "जीभ"
+  },
+  "life.body_health.fi_0317": {
+   "ar": "جبين",
+   "en": "forehead",
+   "hi": "माथा"
   }
  },
  "items": {
@@ -667,6 +1243,7 @@
   "home.bathroom.bathrobe": "kylpytakki",
   "home.bathroom.bathroom": "kylpyhuone",
   "home.bathroom.bathtub": "kylpyamme",
+  "home.bathroom.bucket": "ämpäri",
   "home.bathroom.comb": "kampa",
   "home.bathroom.conditioner": "hoitoaine",
   "home.bathroom.dental_floss": "hammaslanka",
@@ -820,6 +1397,7 @@
   "home.cooking_tools.apron": "esiliina",
   "home.cooking_tools.baking_tray": "uunipelti",
   "home.cooking_tools.blender": "tehosekoitin",
+  "home.cooking_tools.can_opener": "tölkinavaaja",
   "home.cooking_tools.colander": "siivilä",
   "home.cooking_tools.cutting_board": "leikkuulauta",
   "home.cooking_tools.frying_pan": "paistinpannu",
@@ -1287,6 +1865,7 @@
   "life.body_health.skin": "iho",
   "life.body_health.spine": "selkäranka",
   "life.body_health.stomach": "vatsa",
+  "life.body_health.sweat": "hiki",
   "life.body_health.tear": "kyynel",
   "life.body_health.throat": "kurkku",
   "life.body_health.thumb": "peukalo",
@@ -1385,24 +1964,53 @@
   "life.cooking_methods.taste": "maistaa",
   "life.cooking_methods.wash_vegetables": "pestä vihannekset",
   "life.daily_routine.alarm": "herätyskello",
+  "life.daily_routine.bag": "laukku",
+  "life.daily_routine.bedtime": "nukkumaanmenoaika",
+  "life.daily_routine.brush": "harja",
   "life.daily_routine.bus": "bussi",
+  "life.daily_routine.chore": "kotityö",
   "life.daily_routine.clean": "siivota",
+  "life.daily_routine.clock": "kello",
+  "life.daily_routine.clothes": "vaatteet",
+  "life.daily_routine.coffee": "kahvi",
+  "life.daily_routine.comb": "kampa",
+  "life.daily_routine.commute": "työmatka",
+  "life.daily_routine.deadline": "määräaika",
   "life.daily_routine.dress": "pukeutua",
   "life.daily_routine.drink_water": "juoda",
+  "life.daily_routine.errand": "asia",
   "life.daily_routine.evening": "ilta",
+  "life.daily_routine.exercise": "liikunta",
+  "life.daily_routine.groceries": "ruokaostokset",
+  "life.daily_routine.jacket": "takki",
+  "life.daily_routine.keys": "avaimet",
+  "life.daily_routine.laundry": "pyykki",
+  "life.daily_routine.meeting": "kokous",
   "life.daily_routine.morning": "aamu",
   "life.daily_routine.nap": "päiväuni",
+  "life.daily_routine.office": "toimisto",
+  "life.daily_routine.phone": "puhelin",
+  "life.daily_routine.plan": "suunnitelma",
   "life.daily_routine.play": "leikkiä",
+  "life.daily_routine.prepare": "valmistella",
   "life.daily_routine.read_book": "lukea",
   "life.daily_routine.rise": "nousta",
   "life.daily_routine.routine": "rutiini",
   "life.daily_routine.schedule": "aikataulu",
+  "life.daily_routine.shoes": "kengät",
+  "life.daily_routine.shower": "suihku",
   "life.daily_routine.sleep": "nukkua",
+  "life.daily_routine.snack": "välipala",
+  "life.daily_routine.socks": "sukat",
   "life.daily_routine.study": "opiskella",
   "life.daily_routine.tidy": "järjestää",
+  "life.daily_routine.towel": "pyyhe",
+  "life.daily_routine.traffic": "liikenne",
   "life.daily_routine.wake_up": "herätä",
   "life.daily_routine.walk": "kävellä",
+  "life.daily_routine.wallet": "lompakko",
   "life.daily_routine.wash_face": "pestä",
+  "life.daily_routine.water": "vesi",
   "life.daily_routine.write": "kirjoittaa",
   "life.dairy_bakery.baguette": "patonki",
   "life.dairy_bakery.baked": "uunissa paistettu",
@@ -1552,23 +2160,30 @@
   "life.feelings.angry": "vihainen",
   "life.feelings.anxious": "ahdistunut",
   "life.feelings.bereft": "murtunut",
+  "life.feelings.bored": "tylsistynyt",
   "life.feelings.calm": "rauhallinen",
+  "life.feelings.confident": "itsevarma",
+  "life.feelings.confused": "hämmentynyt",
   "life.feelings.content": "tyytyväinen",
   "life.feelings.curious": "utelias",
   "life.feelings.elated": "innoissaan",
+  "life.feelings.embarrassed": "nolostunut",
   "life.feelings.envious": "kateellinen",
   "life.feelings.forlorn": "hylätty",
   "life.feelings.gloomy": "synkkä",
+  "life.feelings.grateful": "kiitollinen",
   "life.feelings.guarded": "varautunut",
   "life.feelings.guilty": "syyllinen",
   "life.feelings.happy": "onnellinen",
   "life.feelings.hollow": "tyhjä",
+  "life.feelings.homesick": "koti-ikävä",
   "life.feelings.hopeful": "toiveikas",
   "life.feelings.irate": "raivoissaan",
   "life.feelings.jaded": "leipääntynyt",
   "life.feelings.jealous": "mustasukkainen",
   "life.feelings.livid": "raivostunut",
   "life.feelings.lonely": "yksinäinen",
+  "life.feelings.nervous": "hermostunut",
   "life.feelings.pensive": "mietiskelevä",
   "life.feelings.placid": "tyyni",
   "life.feelings.proud": "ylpeä",
@@ -1576,10 +2191,13 @@
   "life.feelings.scared": "pelästynyt",
   "life.feelings.serene": "seesteinen",
   "life.feelings.shy": "ujo",
+  "life.feelings.stressed": "stressaantunut",
+  "life.feelings.surprised": "yllättynyt",
   "life.feelings.tense": "jännittynyt",
   "life.feelings.tired": "väsynyt",
   "life.feelings.uneasy": "levoton",
   "life.feelings.wistful": "haikea",
+  "life.feelings.worried": "huolestunut",
   "life.food_drink.beef": "naudanliha",
   "life.food_drink.biscuit": "keksi",
   "life.food_drink.bread": "leipä",
@@ -1875,6 +2493,7 @@
   "life.personality.smart": "älykäs",
   "life.personality.stubborn": "itsepäinen",
   "life.personality.trustworthy": "luotettava",
+  "life.personality.wise": "viisas",
   "life.produce.apple": "omena",
   "life.produce.apricot": "aprikoosi",
   "life.produce.banana": "banaani",
@@ -2022,6 +2641,7 @@
   "life.restaurant.plate": "lautanen",
   "life.restaurant.reservation": "pöytävaraus",
   "life.restaurant.restaurant": "ravintola",
+  "life.restaurant.salad": "salaatti",
   "life.restaurant.salt_shaker": "suolasirotin",
   "life.restaurant.spicy_food": "tulinen ruoka",
   "life.restaurant.spoon": "lusikka",
@@ -2182,6 +2802,31 @@
   "life.sweets_snacks.sugar": "sokeri",
   "life.sweets_snacks.sweet": "makeinen",
   "life.sweets_snacks.sweetness": "makeus",
+  "study.adjectives.beautiful": "kaunis",
+  "study.adjectives.boring": "tylsä",
+  "study.adjectives.busy": "kiireinen",
+  "study.adjectives.cheap": "halpa",
+  "study.adjectives.clever": "fiksu",
+  "study.adjectives.correct": "korjata",
+  "study.adjectives.creative": "luova",
+  "study.adjectives.curious": "utelias",
+  "study.adjectives.dangerous": "vaarallinen",
+  "study.adjectives.difficult": "vaikea",
+  "study.adjectives.early": "aikainen",
+  "study.adjectives.easy": "helppo",
+  "study.adjectives.expensive": "kallis",
+  "study.adjectives.famous": "kuuluisa",
+  "study.adjectives.healthy": "terve",
+  "study.adjectives.honest": "rehellinen",
+  "study.adjectives.important": "tärkeä",
+  "study.adjectives.interesting": "kiinnostava",
+  "study.adjectives.late": "myöhäinen",
+  "study.adjectives.lazy": "laiska",
+  "study.adjectives.polite": "kohtelias",
+  "study.adjectives.ready": "valmis",
+  "study.adjectives.safe": "turvallinen",
+  "study.adjectives.simple": "yksinkertainen",
+  "study.adjectives.useful": "hyödyllinen",
   "study.adverbs.again": "taas",
   "study.adverbs.almost": "melkein",
   "study.adverbs.already": "jo",
@@ -2240,6 +2885,7 @@
   "study.calendar.day_of_the_month": "päivämäärä",
   "study.calendar.december": "joulukuu",
   "study.calendar.eid": "id",
+  "study.calendar.evening": "ilta",
   "study.calendar.february": "helmikuu",
   "study.calendar.friday": "perjantai",
   "study.calendar.holiday": "pyhäpäivä",
@@ -2253,6 +2899,8 @@
   "study.calendar.minute": "minuutti",
   "study.calendar.monday": "maanantai",
   "study.calendar.month": "kuukausi",
+  "study.calendar.morning": "aamu",
+  "study.calendar.night": "yö",
   "study.calendar.noon": "keskipäivä",
   "study.calendar.november": "marraskuu",
   "study.calendar.october": "lokakuu",
@@ -2277,6 +2925,7 @@
   "study.computing.click": "napsautus",
   "study.computing.code": "koodi",
   "study.computing.data": "tiedot",
+  "study.computing.database": "tietokanta",
   "study.computing.delete": "poistaa",
   "study.computing.download": "lataus",
   "study.computing.email": "sähköposti",
@@ -2289,6 +2938,7 @@
   "study.computing.password": "salasana",
   "study.computing.program": "ohjelma",
   "study.computing.save": "tallentaa",
+  "study.computing.screen": "näyttö",
   "study.computing.search": "haku",
   "study.computing.software": "ohjelmisto",
   "study.computing.update": "päivitys",
@@ -2409,6 +3059,7 @@
   "study.exams_study.notebook": "vihko",
   "study.exams_study.pass": "läpäistä",
   "study.exams_study.research": "tutkimus",
+  "study.exams_study.result": "tulos",
   "study.exams_study.revision": "kertaus",
   "study.exams_study.schedule": "aikataulu",
   "study.exams_study.scholarship": "apuraha",
@@ -2688,6 +3339,43 @@
   "study.office_tech.tablet": "tabletti",
   "study.office_tech.update": "päivitys",
   "study.office_tech.website": "verkkosivusto",
+  "study.opposites.always": "aina",
+  "study.opposites.back": "takana",
+  "study.opposites.begin": "alkaa",
+  "study.opposites.big": "iso",
+  "study.opposites.bitter": "karvas",
+  "study.opposites.clean": "puhdas",
+  "study.opposites.closed": "suljettu",
+  "study.opposites.cold": "kylmä",
+  "study.opposites.dark": "pimeä",
+  "study.opposites.day": "päivä",
+  "study.opposites.dirty": "likainen",
+  "study.opposites.down": "alas",
+  "study.opposites.end": "loppu",
+  "study.opposites.false": "väärä",
+  "study.opposites.far": "kaukana",
+  "study.opposites.front": "edessä",
+  "study.opposites.high": "korkea",
+  "study.opposites.hot": "kuuma",
+  "study.opposites.inside": "sisällä",
+  "study.opposites.less": "vähemmän",
+  "study.opposites.lose": "hävitä",
+  "study.opposites.low": "matala",
+  "study.opposites.more": "enemmän",
+  "study.opposites.narrow": "kapea",
+  "study.opposites.near": "lähellä",
+  "study.opposites.never": "ei koskaan",
+  "study.opposites.night": "yö",
+  "study.opposites.open": "avoin",
+  "study.opposites.outside": "ulkona",
+  "study.opposites.short": "lyhyt",
+  "study.opposites.small": "pieni",
+  "study.opposites.strong": "vahva",
+  "study.opposites.tall": "pitkä",
+  "study.opposites.thick": "paksu",
+  "study.opposites.true": "tosi",
+  "study.opposites.up": "ylös",
+  "study.opposites.win": "voittaa",
   "study.phone_comm.answer_the_phone": "vastata puhelimeen",
   "study.phone_comm.attachment": "liite",
   "study.phone_comm.busy_line": "linja varattu",
@@ -2810,6 +3498,7 @@
   "study.quantities.dozen": "tusina",
   "study.quantities.enough": "riittävästi",
   "study.quantities.few": "harvat",
+  "study.quantities.foot": "jalkaterä",
   "study.quantities.gram": "gramma",
   "study.quantities.half": "puoli",
   "study.quantities.hundred": "sata",
@@ -2968,6 +3657,7 @@
   "study.verbs_daily.buy": "ostaa",
   "study.verbs_daily.call": "kutsua",
   "study.verbs_daily.change": "muuttaa",
+  "study.verbs_daily.clean": "siivota",
   "study.verbs_daily.close": "sulkea",
   "study.verbs_daily.cook_meal": "valmistaa ateria",
   "study.verbs_daily.count": "laskea",
@@ -3014,6 +3704,7 @@
   "study.verbs_mind.agree": "olla samaa mieltä",
   "study.verbs_mind.believe": "uskoa",
   "study.verbs_mind.choose": "valita",
+  "study.verbs_mind.compare": "verrata",
   "study.verbs_mind.consider": "harkita",
   "study.verbs_mind.decide": "päättää",
   "study.verbs_mind.disagree": "olla eri mieltä",
@@ -3293,6 +3984,7 @@
   "world.countries.united_states": "Yhdysvallat",
   "world.directions.address": "osoite",
   "world.directions.beside": "vieressä",
+  "world.directions.compass": "kompassi",
   "world.directions.corner": "kulma",
   "world.directions.distance": "etäisyys",
   "world.directions.down": "alas",
@@ -3321,6 +4013,7 @@
   "world.environment.earthquake": "maanjäristys",
   "world.environment.energy_saving": "energiansäästö",
   "world.environment.environment": "ympäristö",
+  "world.environment.flood": "tulva",
   "world.environment.garbage": "roskat",
   "world.environment.green": "vihreä",
   "world.environment.natural_resources": "luonnonvarat",
@@ -3343,6 +4036,7 @@
   "world.farm.barn": "lato",
   "world.farm.chicken": "kana",
   "world.farm.corn": "maissi",
+  "world.farm.cotton": "vanu",
   "world.farm.cow": "lehmä",
   "world.farm.crop": "sato",
   "world.farm.farm": "maatila",
@@ -3358,9 +4052,11 @@
   "world.farm.plow": "kyntää",
   "world.farm.rice": "riisi",
   "world.farm.scarecrow": "linnunpelätin",
+  "world.farm.seed": "siemen",
   "world.farm.sheep": "lammas",
   "world.farm.soil": "maaperä",
   "world.farm.tractor": "traktori",
+  "world.farm.well": "kaivo",
   "world.farm.well_water": "kaivovesi",
   "world.farm.wheat": "vehnä",
   "world.farm_pets.buffalo": "puhveli",
@@ -3411,6 +4107,7 @@
   "world.geography.waterfall": "vesiputous",
   "world.geography.west": "länsi",
   "world.hotel_tourism.ancient_site": "muinainen kohde",
+  "world.hotel_tourism.backpack": "reppu",
   "world.hotel_tourism.breakfast_included": "aamiainen sisältyy",
   "world.hotel_tourism.camera": "kamera",
   "world.hotel_tourism.check_out": "kirjautua ulos",
@@ -3435,6 +4132,7 @@
   "world.hotel_tourism.view": "näköala",
   "world.jobs_sports.archery": "jousiammunta",
   "world.jobs_sports.architect": "arkkitehti",
+  "world.jobs_sports.baker": "leipuri",
   "world.jobs_sports.basketball": "koripallo",
   "world.jobs_sports.carpenter": "puuseppä",
   "world.jobs_sports.chef": "kokki",
@@ -3477,6 +4175,7 @@
   "world.jobs_sports.fi_0690": "mitali",
   "world.jobs_sports.football": "jalkapallo",
   "world.jobs_sports.hiking": "vaellus",
+  "world.jobs_sports.journalist": "toimittaja",
   "world.jobs_sports.medal": "mitali",
   "world.jobs_sports.nurse": "sairaanhoitaja",
   "world.jobs_sports.pharmacist": "proviisori",
@@ -3683,6 +4382,7 @@
   "world.professions.shopkeeper": "kauppias",
   "world.professions.tailor": "räätäli",
   "world.professions.teacher": "opettaja",
+  "world.professions.translator": "kääntäjä",
   "world.professions.writer": "kirjailija",
   "world.safety.accident": "onnettomuus",
   "world.safety.alarm": "hälytys",
@@ -3791,6 +4491,7 @@
   "world.sports_fitness.sit_up": "vatsalihasliike",
   "world.sports_fitness.stretch": "venyttely",
   "world.sports_fitness.sweat": "hiki",
+  "world.sports_fitness.swimming": "uinti",
   "world.sports_fitness.team_sport": "joukkuelaji",
   "world.sports_fitness.tennis": "tennis",
   "world.sports_fitness.volleyball": "lentopallo",
@@ -4061,6 +4762,7 @@
   "home.bathroom.bathrobe": "A2",
   "home.bathroom.bathroom": "A2",
   "home.bathroom.bathtub": "A2",
+  "home.bathroom.bucket": "B2",
   "home.bathroom.comb": "A2",
   "home.bathroom.conditioner": "A2",
   "home.bathroom.dental_floss": "A2",
@@ -4214,6 +4916,7 @@
   "home.cooking_tools.apron": "B1",
   "home.cooking_tools.baking_tray": "B1",
   "home.cooking_tools.blender": "B1",
+  "home.cooking_tools.can_opener": "B2",
   "home.cooking_tools.colander": "B1",
   "home.cooking_tools.cutting_board": "B1",
   "home.cooking_tools.frying_pan": "B1",
@@ -4681,6 +5384,7 @@
   "life.body_health.skin": "B2",
   "life.body_health.spine": "B2",
   "life.body_health.stomach": "B2",
+  "life.body_health.sweat": "B2",
   "life.body_health.tear": "B2",
   "life.body_health.throat": "B2",
   "life.body_health.thumb": "B2",
@@ -4779,24 +5483,53 @@
   "life.cooking_methods.taste": "B2",
   "life.cooking_methods.wash_vegetables": "B2",
   "life.daily_routine.alarm": "A1",
+  "life.daily_routine.bag": "A2",
+  "life.daily_routine.bedtime": "A2",
+  "life.daily_routine.brush": "A2",
   "life.daily_routine.bus": "A1",
+  "life.daily_routine.chore": "A2",
   "life.daily_routine.clean": "A1",
+  "life.daily_routine.clock": "B1",
+  "life.daily_routine.clothes": "B1",
+  "life.daily_routine.coffee": "B1",
+  "life.daily_routine.comb": "B1",
+  "life.daily_routine.commute": "B1",
+  "life.daily_routine.deadline": "B1",
   "life.daily_routine.dress": "A1",
   "life.daily_routine.drink_water": "A1",
+  "life.daily_routine.errand": "B1",
   "life.daily_routine.evening": "A1",
+  "life.daily_routine.exercise": "B1",
+  "life.daily_routine.groceries": "B1",
+  "life.daily_routine.jacket": "B1",
+  "life.daily_routine.keys": "B1",
+  "life.daily_routine.laundry": "B1",
+  "life.daily_routine.meeting": "B2",
   "life.daily_routine.morning": "A1",
   "life.daily_routine.nap": "A1",
+  "life.daily_routine.office": "B2",
+  "life.daily_routine.phone": "B2",
+  "life.daily_routine.plan": "B2",
   "life.daily_routine.play": "A1",
+  "life.daily_routine.prepare": "B2",
   "life.daily_routine.read_book": "A1",
   "life.daily_routine.rise": "A1",
   "life.daily_routine.routine": "A1",
   "life.daily_routine.schedule": "A2",
+  "life.daily_routine.shoes": "B2",
+  "life.daily_routine.shower": "B2",
   "life.daily_routine.sleep": "A2",
+  "life.daily_routine.snack": "B2",
+  "life.daily_routine.socks": "B2",
   "life.daily_routine.study": "A2",
   "life.daily_routine.tidy": "A2",
+  "life.daily_routine.towel": "B2",
+  "life.daily_routine.traffic": "B2",
   "life.daily_routine.wake_up": "A2",
   "life.daily_routine.walk": "A2",
+  "life.daily_routine.wallet": "B2",
   "life.daily_routine.wash_face": "A2",
+  "life.daily_routine.water": "B2",
   "life.daily_routine.write": "A2",
   "life.dairy_bakery.baguette": "A2",
   "life.dairy_bakery.baked": "A2",
@@ -4946,23 +5679,30 @@
   "life.feelings.angry": "A1",
   "life.feelings.anxious": "A2",
   "life.feelings.bereft": "A1",
+  "life.feelings.bored": "B1",
   "life.feelings.calm": "A1",
+  "life.feelings.confident": "B1",
+  "life.feelings.confused": "B1",
   "life.feelings.content": "A2",
   "life.feelings.curious": "A2",
   "life.feelings.elated": "A2",
+  "life.feelings.embarrassed": "B1",
   "life.feelings.envious": "B1",
   "life.feelings.forlorn": "B1",
   "life.feelings.gloomy": "A2",
+  "life.feelings.grateful": "B1",
   "life.feelings.guarded": "B1",
   "life.feelings.guilty": "A2",
   "life.feelings.happy": "A1",
   "life.feelings.hollow": "A2",
+  "life.feelings.homesick": "B2",
   "life.feelings.hopeful": "B1",
   "life.feelings.irate": "A1",
   "life.feelings.jaded": "A1",
   "life.feelings.jealous": "B1",
   "life.feelings.livid": "A1",
   "life.feelings.lonely": "A2",
+  "life.feelings.nervous": "B2",
   "life.feelings.pensive": "B1",
   "life.feelings.placid": "A2",
   "life.feelings.proud": "A1",
@@ -4970,10 +5710,13 @@
   "life.feelings.scared": "A2",
   "life.feelings.serene": "A2",
   "life.feelings.shy": "A1",
+  "life.feelings.stressed": "B2",
+  "life.feelings.surprised": "B2",
   "life.feelings.tense": "A1",
   "life.feelings.tired": "A1",
   "life.feelings.uneasy": "A2",
   "life.feelings.wistful": "B1",
+  "life.feelings.worried": "B2",
   "life.food_drink.beef": "A1",
   "life.food_drink.biscuit": "A1",
   "life.food_drink.bread": "A1",
@@ -5269,6 +6012,7 @@
   "life.personality.smart": "B1",
   "life.personality.stubborn": "B1",
   "life.personality.trustworthy": "B1",
+  "life.personality.wise": "B2",
   "life.produce.apple": "A2",
   "life.produce.apricot": "A2",
   "life.produce.banana": "A2",
@@ -5416,6 +6160,7 @@
   "life.restaurant.plate": "A2",
   "life.restaurant.reservation": "B1",
   "life.restaurant.restaurant": "B1",
+  "life.restaurant.salad": "B2",
   "life.restaurant.salt_shaker": "B1",
   "life.restaurant.spicy_food": "B1",
   "life.restaurant.spoon": "B1",
@@ -5576,6 +6321,31 @@
   "life.sweets_snacks.sugar": "B1",
   "life.sweets_snacks.sweet": "B1",
   "life.sweets_snacks.sweetness": "B2",
+  "study.adjectives.beautiful": "A1",
+  "study.adjectives.boring": "A1",
+  "study.adjectives.busy": "A1",
+  "study.adjectives.cheap": "A1",
+  "study.adjectives.clever": "A1",
+  "study.adjectives.correct": "A1",
+  "study.adjectives.creative": "A1",
+  "study.adjectives.curious": "A1",
+  "study.adjectives.dangerous": "A1",
+  "study.adjectives.difficult": "A1",
+  "study.adjectives.early": "A1",
+  "study.adjectives.easy": "A1",
+  "study.adjectives.expensive": "A2",
+  "study.adjectives.famous": "A2",
+  "study.adjectives.healthy": "A2",
+  "study.adjectives.honest": "A2",
+  "study.adjectives.important": "A2",
+  "study.adjectives.interesting": "A2",
+  "study.adjectives.late": "A2",
+  "study.adjectives.lazy": "A2",
+  "study.adjectives.polite": "A2",
+  "study.adjectives.ready": "A2",
+  "study.adjectives.safe": "A2",
+  "study.adjectives.simple": "A2",
+  "study.adjectives.useful": "B1",
   "study.adverbs.again": "A2",
   "study.adverbs.almost": "A2",
   "study.adverbs.already": "A2",
@@ -5634,6 +6404,7 @@
   "study.calendar.day_of_the_month": "A1",
   "study.calendar.december": "A1",
   "study.calendar.eid": "A1",
+  "study.calendar.evening": "B2",
   "study.calendar.february": "A1",
   "study.calendar.friday": "A1",
   "study.calendar.holiday": "A1",
@@ -5647,6 +6418,8 @@
   "study.calendar.minute": "A2",
   "study.calendar.monday": "A2",
   "study.calendar.month": "A2",
+  "study.calendar.morning": "B2",
+  "study.calendar.night": "B2",
   "study.calendar.noon": "A2",
   "study.calendar.november": "A2",
   "study.calendar.october": "A2",
@@ -5671,6 +6444,7 @@
   "study.computing.click": "B1",
   "study.computing.code": "B1",
   "study.computing.data": "B1",
+  "study.computing.database": "B2",
   "study.computing.delete": "B1",
   "study.computing.download": "B1",
   "study.computing.email": "B1",
@@ -5683,6 +6457,7 @@
   "study.computing.password": "B2",
   "study.computing.program": "B2",
   "study.computing.save": "B2",
+  "study.computing.screen": "B2",
   "study.computing.search": "B2",
   "study.computing.software": "B2",
   "study.computing.update": "B2",
@@ -5803,6 +6578,7 @@
   "study.exams_study.notebook": "B1",
   "study.exams_study.pass": "B1",
   "study.exams_study.research": "B1",
+  "study.exams_study.result": "B2",
   "study.exams_study.revision": "B2",
   "study.exams_study.schedule": "B2",
   "study.exams_study.scholarship": "B2",
@@ -6082,6 +6858,43 @@
   "study.office_tech.tablet": "B2",
   "study.office_tech.update": "B2",
   "study.office_tech.website": "B2",
+  "study.opposites.always": "A1",
+  "study.opposites.back": "A1",
+  "study.opposites.begin": "A1",
+  "study.opposites.big": "A1",
+  "study.opposites.bitter": "A1",
+  "study.opposites.clean": "A1",
+  "study.opposites.closed": "A1",
+  "study.opposites.cold": "A1",
+  "study.opposites.dark": "A1",
+  "study.opposites.day": "A1",
+  "study.opposites.dirty": "A1",
+  "study.opposites.down": "A1",
+  "study.opposites.end": "A2",
+  "study.opposites.false": "A2",
+  "study.opposites.far": "A2",
+  "study.opposites.front": "A2",
+  "study.opposites.high": "A2",
+  "study.opposites.hot": "A2",
+  "study.opposites.inside": "A2",
+  "study.opposites.less": "A2",
+  "study.opposites.lose": "A2",
+  "study.opposites.low": "A2",
+  "study.opposites.more": "A2",
+  "study.opposites.narrow": "A2",
+  "study.opposites.near": "B1",
+  "study.opposites.never": "B1",
+  "study.opposites.night": "B1",
+  "study.opposites.open": "B1",
+  "study.opposites.outside": "B1",
+  "study.opposites.short": "B1",
+  "study.opposites.small": "B1",
+  "study.opposites.strong": "B1",
+  "study.opposites.tall": "B1",
+  "study.opposites.thick": "B1",
+  "study.opposites.true": "B1",
+  "study.opposites.up": "B1",
+  "study.opposites.win": "B2",
   "study.phone_comm.answer_the_phone": "B1",
   "study.phone_comm.attachment": "B1",
   "study.phone_comm.busy_line": "B1",
@@ -6204,6 +7017,7 @@
   "study.quantities.dozen": "A2",
   "study.quantities.enough": "A2",
   "study.quantities.few": "A2",
+  "study.quantities.foot": "B2",
   "study.quantities.gram": "A2",
   "study.quantities.half": "A2",
   "study.quantities.hundred": "A2",
@@ -6362,6 +7176,7 @@
   "study.verbs_daily.buy": "A1",
   "study.verbs_daily.call": "A1",
   "study.verbs_daily.change": "A1",
+  "study.verbs_daily.clean": "B2",
   "study.verbs_daily.close": "A1",
   "study.verbs_daily.cook_meal": "A1",
   "study.verbs_daily.count": "A1",
@@ -6408,6 +7223,7 @@
   "study.verbs_mind.agree": "A2",
   "study.verbs_mind.believe": "A2",
   "study.verbs_mind.choose": "A2",
+  "study.verbs_mind.compare": "B2",
   "study.verbs_mind.consider": "A2",
   "study.verbs_mind.decide": "A2",
   "study.verbs_mind.disagree": "A2",
@@ -6687,6 +7503,7 @@
   "world.countries.united_states": "B2",
   "world.directions.address": "A1",
   "world.directions.beside": "A1",
+  "world.directions.compass": "B1",
   "world.directions.corner": "A1",
   "world.directions.distance": "A1",
   "world.directions.down": "A1",
@@ -6715,6 +7532,7 @@
   "world.environment.earthquake": "B1",
   "world.environment.energy_saving": "B1",
   "world.environment.environment": "B1",
+  "world.environment.flood": "B2",
   "world.environment.garbage": "B1",
   "world.environment.green": "B1",
   "world.environment.natural_resources": "B1",
@@ -6737,6 +7555,7 @@
   "world.farm.barn": "B1",
   "world.farm.chicken": "B1",
   "world.farm.corn": "B1",
+  "world.farm.cotton": "B2",
   "world.farm.cow": "B1",
   "world.farm.crop": "B1",
   "world.farm.farm": "B1",
@@ -6752,9 +7571,11 @@
   "world.farm.plow": "B2",
   "world.farm.rice": "B2",
   "world.farm.scarecrow": "B2",
+  "world.farm.seed": "B2",
   "world.farm.sheep": "B2",
   "world.farm.soil": "B2",
   "world.farm.tractor": "B2",
+  "world.farm.well": "B2",
   "world.farm.well_water": "B2",
   "world.farm.wheat": "B2",
   "world.farm_pets.buffalo": "B1",
@@ -6805,6 +7626,7 @@
   "world.geography.waterfall": "B1",
   "world.geography.west": "B1",
   "world.hotel_tourism.ancient_site": "B1",
+  "world.hotel_tourism.backpack": "B2",
   "world.hotel_tourism.breakfast_included": "B1",
   "world.hotel_tourism.camera": "B1",
   "world.hotel_tourism.check_out": "B1",
@@ -6829,6 +7651,7 @@
   "world.hotel_tourism.view": "B2",
   "world.jobs_sports.archery": "B1",
   "world.jobs_sports.architect": "B1",
+  "world.jobs_sports.baker": "B2",
   "world.jobs_sports.basketball": "B1",
   "world.jobs_sports.carpenter": "B1",
   "world.jobs_sports.chef": "B1",
@@ -6871,6 +7694,7 @@
   "world.jobs_sports.fi_0690": "B2",
   "world.jobs_sports.football": "B2",
   "world.jobs_sports.hiking": "B2",
+  "world.jobs_sports.journalist": "B2",
   "world.jobs_sports.medal": "B2",
   "world.jobs_sports.nurse": "B2",
   "world.jobs_sports.pharmacist": "B2",
@@ -7077,6 +7901,7 @@
   "world.professions.shopkeeper": "B1",
   "world.professions.tailor": "B1",
   "world.professions.teacher": "B1",
+  "world.professions.translator": "B2",
   "world.professions.writer": "B2",
   "world.safety.accident": "B1",
   "world.safety.alarm": "B1",
@@ -7185,6 +8010,7 @@
   "world.sports_fitness.sit_up": "B2",
   "world.sports_fitness.stretch": "B2",
   "world.sports_fitness.sweat": "B2",
+  "world.sports_fitness.swimming": "B2",
   "world.sports_fitness.team_sport": "B2",
   "world.sports_fitness.tennis": "B2",
   "world.sports_fitness.volleyball": "B2",
