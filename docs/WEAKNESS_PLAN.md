@@ -48,3 +48,9 @@ Measured with `python3 tool/taxonomy/coverage.py <content-packs>/packs`: 5275 sh
 - D3. Track progress with `coverage.py --md docs/COVERAGE.md` after each content-packs update.
 
 Targets: every UI language ≥ 3000 words (57%) and every section ≥ 40 words after A+B; ≥ 4000 after C/D.
+
+## Status update (2026-12-09)
+- A1 done: `df-packs.yml` now runs 3x daily at 09:07, 15:07 and 21:07 UTC (after the Gemini quota reset) instead of every 30 minutes.
+- C1 verified in code: `packCode()` in `word_packs.dart` maps en-GB, es-419, fr-CA and pt-PT/pt-BR to their base pack, so no extra packs are needed.
+- C2: `pt-BR` and `zh-CN` pack files are never requested by the app (`packCode` maps them to `pt` and `zh`); they are harmless leftovers.
+- B (batch 11): 189 everyday basics (opposites, adjectives, pronouns, greetings, food, bedroom/bath, kitchen, school) for zh ur bg sv el pl ru tr fa.

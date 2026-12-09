@@ -14,7 +14,7 @@ out = R + '/packs/hand/' + OUT
 rows = []
 for sec, blob in m.T.items():
     for line in blob.strip().split('\n'):
-        en, w = line.split('=', 1); w = w.split('|'); assert len(w) == 8, line
+        en, w = line.split('=', 1); w = w.split('|'); assert len(w) == len(m.CODES), line
         for b, mm in con.items():
             for cid, v in mm.items():
                 s = al['split'].get(b, {}).get(cid, al['defaults'].get(b))
