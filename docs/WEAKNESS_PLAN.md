@@ -64,3 +64,4 @@ Targets: every UI language ≥ 3000 words (57%) and every section ≥ 40 words a
 - Step 4 (human review): `docs/review/<code>.csv` for 126 languages (150 sampled hand-written words each) with `docs/review/README.md`.
 - Scheduled re-runs: a recurring scheduled task re-measures, checks `df-packs` and ships the next gap batch.
 - Batch 16 (recurring plan): links_time, time_words, verbs_work, polite_end for zh ur bg sv el pl ru tr fa (core_16.csv, 67 concepts).
+- Batch 17: directions, work verbs, character, feelings, polite phrases for fa th vi id (core_17.csv); zh_Hant +380 from the newly hand-written zh words (zh_hant_from_zh_2.csv).
