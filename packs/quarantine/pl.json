@@ -1,5 +1,9 @@
 {
  "home.bedding_laundry.prayer_mat": "dywanik do modlitwy",
+ "home.bedroom.pl_1488_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "przytulne łóżko odpoczynku"
+ },
  "home.house_rooms.prayer_room": "pokój modlitwy",
  "life.feelings.apathetic": "apatyczny",
  "life.feelings.indifferent": "obojętny",
@@ -15,6 +19,10 @@
   "word": "praca domowa pisemna"
  },
  "study.verbs_daily.pray": "modlić się",
+ "v_pl_01665": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "trzecia liczba trzy"
+ },
  "v_pl_02001": {
   "reason": "repeated word (degenerate text)",
   "word": "nie dziękuję uprzejmie nowy nowy"
@@ -2435,9 +2443,21 @@
   "reason": "repeated word (degenerate text)",
   "word": "naturalne surowe drewno stolarnia nowy nowy"
  },
+ "v_pl_03404": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "bliski przystanek autobusowy nowy"
+ },
+ "v_pl_03546": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "prażone ziarna sezamu nowy"
+ },
  "v_pl_03573": {
   "reason": "repeated word (degenerate text)",
   "word": "dolna część pleców nowy nowy"
+ },
+ "v_pl_03673": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "łagodne zielone wzgórze nowy"
  },
  "v_pl_03746": {
   "reason": "spot-check: reviewer flagged it",
@@ -4623,6 +4643,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "silny ból głowy nowy nowy"
  },
+ "v_pl_05484": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "biurkowy zszywacz papieru nowy"
+ },
  "v_pl_05622": {
   "reason": "repeated word (degenerate text)",
   "word": "wieczorem biorę ciepły prysznic nowy nowy"
@@ -6338,6 +6362,10 @@
  "v_pl_06630": {
   "reason": "repeated word (degenerate text)",
   "word": "zdrowy duch sportowy drużyny nowy nowy nowy nowy"
+ },
+ "v_pl_06631": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "lekki metal aluminium stop"
  },
  "v_pl_06634": {
   "reason": "repeated word (degenerate text)",
