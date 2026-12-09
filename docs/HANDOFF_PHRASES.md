@@ -60,3 +60,4 @@ Wave 2 batch 18: 74 new seeds added to phrase_spec.py, de fr es it pt nl + ar, 4
 Batch 19: the 74 new seeds for ru pl tr uk cs sv (516 cells; pl/cs 'proud of you' left blank, gender uncertain). Needs native review: ru/uk register of 'ты' vs 'вы', cs/pl tykání.
 Batch 20: the 74 new seeds for ro hu fi el bg da. Gendered forms (bg/el/ro) reworded neutrally. Needs native review: hu formal/informal mix, el diacritics, fi register.
 Batch 21: the 74 new seeds for id ms vi ca hr sk (515 cells; gendered hr/sk/ca forms reworded neutrally or left blank). Needs native review: ms vs id register, vi pronouns, ca informal/formal.
+Batch 22: the 74 new seeds for ko ja bn hi fa ur. hi/ur gendered forms reworded neutrally (permission/habit phrasings). Needs native review: ko/ja politeness level, bn tum/apni mix, fa colloquial vs formal, ur/hi neutral rewrites.
