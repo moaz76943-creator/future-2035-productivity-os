@@ -1,5 +1,21 @@
 {
+ "home.colors.aquamarine": "аквамарин",
+ "home.colors.auburn": "қызыл қоңыр",
+ "home.colors.cerulean": "аспан көк",
+ "home.colors.garnet": "анар түсті",
+ "home.colors.magenta": "қызылкүрең",
+ "home.colors.malachite": "малахит",
+ "home.colors.ochre": "охра",
+ "home.colors.saffron": "шафран",
+ "home.colors.sepia": "сепия",
+ "home.colors.umber": "умбра",
+ "home.colors.vermilion": "киноварь",
+ "life.clothing.kaftan": "кафтан",
+ "life.clothing.poncho": "пончо",
  "life.shopping.credit_card": "несие картасы",
+ "study.calendar.equinox": "күн-түн теңелуі",
+ "study.calendar.solstice": "күн тоқырауы",
+ "study.math.perpendicular": "перпендикуляр",
  "world.animals_plants.butterfly": {
   "reason": "not in Cyrl script",
   "word": "kóbelek"
@@ -41,6 +57,13 @@
   "word": "ósisdik"
  },
  "world.buildings_places.bank": "банк",
+ "world.directions.concentric": "шоғырлас",
+ "world.directions.intersecting": "қиылысатын",
+ "world.directions.latitude": "ендік",
+ "world.directions.longitude": "бойлық",
+ "world.directions.perpendicular": "перпендикуляр",
+ "world.directions.vector": "вектор",
+ "world.directions.zenith": "зенит",
  "world.nature_weather.climate": {
   "reason": "not in Cyrl script",
   "word": "klïmat"

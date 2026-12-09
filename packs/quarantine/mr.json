@@ -1,10 +1,27 @@
 {
+ "home.colors.aquamarine": "एक्वामरीन",
+ "home.colors.auburn": "तांबूस",
+ "home.colors.garnet": "माणिक लाल",
+ "home.colors.magenta": "मॅजेन्टा",
+ "home.colors.malachite": "मॅलाकाइट",
+ "home.colors.ochre": "गेरू",
+ "home.colors.periwinkle": "निळसर जांभळा",
+ "home.colors.sepia": "सेपिया",
+ "home.colors.vermilion": "शेंदूर",
  "home.electronics.power_bank": "पॉवर बँक",
+ "life.clothing.abaya": "अबाया",
+ "life.clothing.kaftan": "कफ्तान",
+ "life.clothing.kurta": "कुर्ता",
+ "life.clothing.poncho": "पोंचो",
+ "life.clothing.saree": "साडी",
  "life.shopping.credit_card": "पतपत्र",
+ "study.calendar.equinox": "विषुव",
+ "study.calendar.solstice": "अयनांत",
  "study.core_verbs.compare": {
   "reason": "not in Deva script",
   "word": "तुाлана करणे"
  },
+ "study.math.perpendicular": "लंब",
  "study.polite_phrases.thank_you_very_much": {
   "reason": "repeated word (degenerate text)",
   "word": "तुमचे खूप खूप आभार"
@@ -14,5 +31,12 @@
   "word": "جزيرة"
  },
  "v_mr_00920": "बँक",
- "world.buildings_places.bank": "बँक"
+ "world.buildings_places.bank": "बँक",
+ "world.directions.concentric": "समकेंद्री",
+ "world.directions.intersecting": "छेदणारा",
+ "world.directions.latitude": "अक्षांश",
+ "world.directions.longitude": "रेखांश",
+ "world.directions.perpendicular": "लंब",
+ "world.directions.vector": "सदिश",
+ "world.directions.zenith": "शिरोबिंदू"
 }

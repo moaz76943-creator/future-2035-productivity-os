@@ -1,8 +1,23 @@
 {
+ "home.colors.aquamarine": "аквамарин",
+ "home.colors.auburn": "костенлива",
+ "home.colors.cerulean": "небесносина",
+ "home.colors.garnet": "гранат",
+ "home.colors.magenta": "магента",
+ "home.colors.malachite": "малахит",
+ "home.colors.mauve": "светловиолетова",
+ "home.colors.ochre": "окер",
+ "home.colors.periwinkle": "светлосино-виолетова",
+ "home.colors.saffron": "шафран",
+ "home.colors.sepia": "сепија",
+ "home.colors.umber": "умбра",
+ "home.colors.vermilion": "цинобер",
  "home.garden_clean.clothespin": {
   "reason": "not in Cyrl script",
   "word": "štipaljka"
  },
+ "life.clothing.kaftan": "кафтан",
+ "life.clothing.poncho": "пончо",
  "life.family_traits.cousin": {
   "reason": "not in Cyrl script",
   "word": "bratučed"
@@ -40,9 +55,19 @@
   "word": "čaj"
  },
  "life.shopping.credit_card": "кредитна картичка",
+ "study.calendar.equinox": "рамноденица",
+ "study.calendar.solstice": "солстициум",
+ "study.math.perpendicular": "нормален",
  "study.school.classroom": {
   "reason": "not in Cyrl script",
   "word": "učilnica"
  },
- "world.buildings_places.bank": "банка"
+ "world.buildings_places.bank": "банка",
+ "world.directions.concentric": "концентричен",
+ "world.directions.intersecting": "што се сечат",
+ "world.directions.latitude": "географска ширина",
+ "world.directions.longitude": "географска должина",
+ "world.directions.perpendicular": "нормален",
+ "world.directions.vector": "вектор",
+ "world.directions.zenith": "зенит"
 }
