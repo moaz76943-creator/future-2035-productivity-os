@@ -87,6 +87,7 @@
   "home.garden_clean.kk_0172": "مقعد حديقة",
   "home.garden_clean.kk_0174": "سلة غسيل",
   "home.garden_clean.kk_0175": "مشبك غسيل",
+  "home.garden_clean.kk_0176": "جزازة العشب",
   "home.garden_clean.kk_0177": "مشط حديقة",
   "home.garden_clean.kk_0178": "عربة يد",
   "home.garden_clean.kk_0179": "سماد",
@@ -144,7 +145,99 @@
   "home.living.kk_0122": "درج",
   "home.living.kk_0123": "شرفة",
   "home.living.kk_0124": "مقبض باب",
-  "home.living.kk_0125": "قفل"
+  "home.living.kk_0125": "قفل",
+  "home.living.kk_0126": "ثريا",
+  "life.body_health.kk_0295": "رأس",
+  "life.body_health.kk_0296": "وجه",
+  "life.body_health.kk_0297": "عين",
+  "life.body_health.kk_0298": "أذن",
+  "life.body_health.kk_0299": "أنف",
+  "life.body_health.kk_0300": "فم",
+  "life.body_health.kk_0301": "سن",
+  "life.body_health.kk_0302": "شعر",
+  "life.body_health.kk_0303": "يد",
+  "life.body_health.kk_0304": "إصبع",
+  "life.body_health.kk_0306": "ساق",
+  "life.body_health.kk_0307": "قدم",
+  "life.body_health.kk_0308": "قلب",
+  "life.body_health.kk_0309": "صحة",
+  "life.body_health.kk_0310": "دواء",
+  "life.body_health.kk_0311": "رقبة",
+  "life.body_health.kk_0312": "كتف",
+  "life.body_health.kk_0313": "ظهر",
+  "life.body_health.kk_0314": "ركبة",
+  "life.body_health.kk_0315": "معدة",
+  "life.body_health.kk_0316": "لسان",
+  "life.body_health.kk_0317": "جبين",
+  "life.body_health.kk_0318": "كوع",
+  "life.body_health.kk_0319": "معصم",
+  "life.body_health.kk_0321": "حمى",
+  "life.body_health.kk_0322": "سعال",
+  "life.body_health.kk_0323": "صداع",
+  "life.body_health.kk_0324": "ضمادة",
+  "life.body_health.kk_0325": "فيتامين",
+  "life.body_health.kk_0326": "مناعة",
+  "life.clothing.kk_0267": "قميص",
+  "life.clothing.kk_0268": "بنطال",
+  "life.clothing.kk_0269": "أحذية",
+  "life.clothing.kk_0270": "جورب",
+  "life.clothing.kk_0271": "معطف",
+  "life.clothing.kk_0272": "سترة",
+  "life.clothing.kk_0274": "فستان",
+  "life.clothing.kk_0275": "تنورة",
+  "life.clothing.kk_0276": "حزام",
+  "life.clothing.kk_0277": "حقيبة",
+  "life.clothing.kk_0278": "نظارة",
+  "life.clothing.kk_0279": "سترة صوفية",
+  "life.clothing.kk_0280": "وشاح",
+  "life.clothing.kk_0281": "قفازات",
+  "life.clothing.kk_0282": "حذاء رياضي",
+  "life.clothing.kk_0283": "حذاء طويل",
+  "life.clothing.kk_0284": "صندل",
+  "life.clothing.kk_0285": "خف",
+  "life.clothing.kk_0286": "بدلة",
+  "life.clothing.kk_0287": "ربطة عنق",
+  "life.clothing.kk_0289": "جيب",
+  "life.clothing.kk_0290": "زر",
+  "life.clothing.kk_0291": "سحاب",
+  "life.clothing.kk_0292": "ياقة",
+  "life.clothing.kk_0293": "كم",
+  "life.clothing.kk_0294": "مظلة",
+  "life.family_traits.kk_0327": "عائلة",
+  "life.family_traits.kk_0328": "أب",
+  "life.family_traits.kk_0329": "أم",
+  "life.family_traits.kk_0330": "أخ",
+  "life.family_traits.kk_0331": "أخت",
+  "life.family_traits.kk_0332": "ابن",
+  "life.family_traits.kk_0333": "ابنة",
+  "life.family_traits.kk_0334": "جد",
+  "life.family_traits.kk_0335": "جدة",
+  "life.family_traits.kk_0336": "صديق",
+  "life.family_traits.kk_0337": "طفل",
+  "life.family_traits.kk_0338": "سعيد",
+  "life.family_traits.kk_0340": "قوي",
+  "life.family_traits.kk_0341": "ذكي",
+  "life.family_traits.kk_0342": "صبور",
+  "life.family_traits.kk_0344": "عمة",
+  "life.family_traits.kk_0345": "ابن العم",
+  "life.family_traits.kk_0346": "جار",
+  "life.family_traits.kk_0347": "صادق",
+  "life.family_traits.kk_0348": "شجاع",
+  "life.family_traits.kk_0349": "صامد",
+  "life.family_traits.kk_0350": "مهذب",
+  "life.family_traits.kk_0351": "نشيط",
+  "life.family_traits.kk_0352": "مساعد",
+  "life.family_traits.kk_0354": "مرح",
+  "life.family_traits.kk_0355": "كريم",
+  "life.family_traits.kk_0356": "متواضع",
+  "life.family_traits.kk_0357": "حكيم",
+  "life.family_traits.kk_0358": "مسؤول",
+  "life.family_traits.kk_0359": "فضولي",
+  "life.family_traits.kk_0360": "مبدع",
+  "life.food_drink.kk_0213": "ماء",
+  "life.food_drink.kk_0214": "خبز",
+  "life.food_drink.kk_0215": "حليب",
+  "life.food_drink.kk_0216": "جبن"
  },
  "gloss": {
   "core_basics.actions_and_movement.3": {
@@ -582,6 +675,10 @@
    "en": "clothespin",
    "hi": "चिमटी"
   },
+  "home.garden_clean.kk_0176": {
+   "ar": "جزازة العشب",
+   "en": "lawn mower"
+  },
   "home.garden_clean.kk_0177": {
    "ar": "مشط حديقة",
    "en": "rake",
@@ -871,6 +968,466 @@
    "ar": "قفل",
    "en": "lock",
    "hi": "ताला"
+  },
+  "home.living.kk_0126": {
+   "ar": "ثريا",
+   "en": "chandelier",
+   "hi": "झूमर"
+  },
+  "life.body_health.kk_0295": {
+   "ar": "رأس",
+   "en": "head",
+   "hi": "सिर"
+  },
+  "life.body_health.kk_0296": {
+   "ar": "وجه",
+   "en": "face",
+   "hi": "चेहरा"
+  },
+  "life.body_health.kk_0297": {
+   "ar": "عين",
+   "en": "eye",
+   "hi": "आंख"
+  },
+  "life.body_health.kk_0298": {
+   "ar": "أذن",
+   "en": "ear",
+   "hi": "कान"
+  },
+  "life.body_health.kk_0299": {
+   "ar": "أنف",
+   "en": "nose",
+   "hi": "नाक"
+  },
+  "life.body_health.kk_0300": {
+   "ar": "فم",
+   "en": "mouth",
+   "hi": "मुंह"
+  },
+  "life.body_health.kk_0301": {
+   "ar": "سن",
+   "en": "tooth",
+   "hi": "दांत"
+  },
+  "life.body_health.kk_0302": {
+   "ar": "شعر",
+   "en": "hair",
+   "hi": "बाल"
+  },
+  "life.body_health.kk_0303": {
+   "ar": "يد",
+   "en": "hand",
+   "hi": "हाथ"
+  },
+  "life.body_health.kk_0304": {
+   "ar": "إصبع",
+   "en": "finger",
+   "hi": "उंगली"
+  },
+  "life.body_health.kk_0306": {
+   "ar": "ساق",
+   "en": "leg",
+   "hi": "पैर"
+  },
+  "life.body_health.kk_0307": {
+   "ar": "قدم",
+   "en": "foot",
+   "hi": "पांव"
+  },
+  "life.body_health.kk_0308": {
+   "ar": "قلب",
+   "en": "heart",
+   "hi": "दिल"
+  },
+  "life.body_health.kk_0309": {
+   "ar": "صحة",
+   "en": "health",
+   "hi": "स्वास्थ्य"
+  },
+  "life.body_health.kk_0310": {
+   "ar": "دواء",
+   "en": "medicine",
+   "hi": "दवा"
+  },
+  "life.body_health.kk_0311": {
+   "ar": "رقبة",
+   "en": "neck",
+   "hi": "गर्दन"
+  },
+  "life.body_health.kk_0312": {
+   "ar": "كتف",
+   "en": "shoulder",
+   "hi": "कंधा"
+  },
+  "life.body_health.kk_0313": {
+   "ar": "ظهر",
+   "en": "back",
+   "hi": "पीठ"
+  },
+  "life.body_health.kk_0314": {
+   "ar": "ركبة",
+   "en": "knee",
+   "hi": "घुटना"
+  },
+  "life.body_health.kk_0315": {
+   "ar": "معدة",
+   "en": "stomach",
+   "hi": "पेट"
+  },
+  "life.body_health.kk_0316": {
+   "ar": "لسان",
+   "en": "tongue",
+   "hi": "जीभ"
+  },
+  "life.body_health.kk_0317": {
+   "ar": "جبين",
+   "en": "forehead",
+   "hi": "माथा"
+  },
+  "life.body_health.kk_0318": {
+   "ar": "كوع",
+   "en": "elbow",
+   "hi": "कोहनी"
+  },
+  "life.body_health.kk_0319": {
+   "ar": "معصم",
+   "en": "wrist",
+   "hi": "कलाई"
+  },
+  "life.body_health.kk_0321": {
+   "ar": "حمى",
+   "en": "fever",
+   "hi": "बुखार"
+  },
+  "life.body_health.kk_0322": {
+   "ar": "سعال",
+   "en": "cough",
+   "hi": "खांसी"
+  },
+  "life.body_health.kk_0323": {
+   "ar": "صداع",
+   "en": "headache",
+   "hi": "सिरदर्द"
+  },
+  "life.body_health.kk_0324": {
+   "ar": "ضمادة",
+   "en": "bandage",
+   "hi": "पट्टी"
+  },
+  "life.body_health.kk_0325": {
+   "ar": "فيتامين",
+   "en": "vitamin",
+   "hi": "विटामिन"
+  },
+  "life.body_health.kk_0326": {
+   "ar": "مناعة",
+   "en": "immunity",
+   "hi": "प्रतिरोधक क्षमता"
+  },
+  "life.clothing.kk_0267": {
+   "ar": "قميص",
+   "en": "shirt",
+   "hi": "कमीज़"
+  },
+  "life.clothing.kk_0268": {
+   "ar": "بنطال",
+   "en": "trousers",
+   "hi": "पतलून"
+  },
+  "life.clothing.kk_0269": {
+   "ar": "أحذية",
+   "en": "shoes",
+   "hi": "जूते"
+  },
+  "life.clothing.kk_0270": {
+   "ar": "جورب",
+   "en": "socks",
+   "hi": "मोज़े"
+  },
+  "life.clothing.kk_0271": {
+   "ar": "معطف",
+   "en": "coat",
+   "hi": "कोट"
+  },
+  "life.clothing.kk_0272": {
+   "ar": "سترة",
+   "en": "jacket",
+   "hi": "जैकेट"
+  },
+  "life.clothing.kk_0274": {
+   "ar": "فستان",
+   "en": "dress",
+   "hi": "पोशाक"
+  },
+  "life.clothing.kk_0275": {
+   "ar": "تنورة",
+   "en": "skirt",
+   "hi": "स्कर्ट"
+  },
+  "life.clothing.kk_0276": {
+   "ar": "حزام",
+   "en": "belt",
+   "hi": "बेल्ट"
+  },
+  "life.clothing.kk_0277": {
+   "ar": "حقيبة",
+   "en": "bag",
+   "hi": "बैग"
+  },
+  "life.clothing.kk_0278": {
+   "ar": "نظارة",
+   "en": "glasses",
+   "hi": "चश्मा"
+  },
+  "life.clothing.kk_0279": {
+   "ar": "سترة صوفية",
+   "en": "sweater",
+   "hi": "स्वेटर"
+  },
+  "life.clothing.kk_0280": {
+   "ar": "وشاح",
+   "en": "scarf",
+   "hi": "स्कार्फ"
+  },
+  "life.clothing.kk_0281": {
+   "ar": "قفازات",
+   "en": "gloves",
+   "hi": "दस्ताने"
+  },
+  "life.clothing.kk_0282": {
+   "ar": "حذاء رياضي",
+   "en": "sneakers",
+   "hi": "स्नीकर्स"
+  },
+  "life.clothing.kk_0283": {
+   "ar": "حذاء طويل",
+   "en": "boots",
+   "hi": "बूट"
+  },
+  "life.clothing.kk_0284": {
+   "ar": "صندل",
+   "en": "sandals",
+   "hi": "चप्पल"
+  },
+  "life.clothing.kk_0285": {
+   "ar": "خف",
+   "en": "slippers",
+   "hi": "स्लिपर"
+  },
+  "life.clothing.kk_0286": {
+   "ar": "بدلة",
+   "en": "suit",
+   "hi": "सूट"
+  },
+  "life.clothing.kk_0287": {
+   "ar": "ربطة عنق",
+   "en": "tie",
+   "hi": "टाई"
+  },
+  "life.clothing.kk_0289": {
+   "ar": "جيب",
+   "en": "pocket",
+   "hi": "जेब"
+  },
+  "life.clothing.kk_0290": {
+   "ar": "زر",
+   "en": "button",
+   "hi": "बटन"
+  },
+  "life.clothing.kk_0291": {
+   "ar": "سحاب",
+   "en": "zipper",
+   "hi": "ज़िप"
+  },
+  "life.clothing.kk_0292": {
+   "ar": "ياقة",
+   "en": "collar",
+   "hi": "कॉलर"
+  },
+  "life.clothing.kk_0293": {
+   "ar": "كم",
+   "en": "sleeve",
+   "hi": "आस्तीन"
+  },
+  "life.clothing.kk_0294": {
+   "ar": "مظلة",
+   "en": "umbrella",
+   "hi": "छाता"
+  },
+  "life.family_traits.kk_0327": {
+   "ar": "عائلة",
+   "en": "family",
+   "hi": "परिवार"
+  },
+  "life.family_traits.kk_0328": {
+   "ar": "أب",
+   "en": "father",
+   "hi": "पिता"
+  },
+  "life.family_traits.kk_0329": {
+   "ar": "أم",
+   "en": "mother",
+   "hi": "माता"
+  },
+  "life.family_traits.kk_0330": {
+   "ar": "أخ",
+   "en": "brother",
+   "hi": "भाई"
+  },
+  "life.family_traits.kk_0331": {
+   "ar": "أخت",
+   "en": "sister",
+   "hi": "बहन"
+  },
+  "life.family_traits.kk_0332": {
+   "ar": "ابن",
+   "en": "son",
+   "hi": "बेटा"
+  },
+  "life.family_traits.kk_0333": {
+   "ar": "ابنة",
+   "en": "daughter",
+   "hi": "बेटी"
+  },
+  "life.family_traits.kk_0334": {
+   "ar": "جد",
+   "en": "grandfather",
+   "hi": "दादा"
+  },
+  "life.family_traits.kk_0335": {
+   "ar": "جدة",
+   "en": "grandmother",
+   "hi": "दादी"
+  },
+  "life.family_traits.kk_0336": {
+   "ar": "صديق",
+   "en": "friend",
+   "hi": "दोस्त"
+  },
+  "life.family_traits.kk_0337": {
+   "ar": "طفل",
+   "en": "child",
+   "hi": "बच्चा"
+  },
+  "life.family_traits.kk_0338": {
+   "ar": "سعيد",
+   "en": "happy",
+   "hi": "खुश"
+  },
+  "life.family_traits.kk_0340": {
+   "ar": "قوي",
+   "en": "strong",
+   "hi": "मजबूत"
+  },
+  "life.family_traits.kk_0341": {
+   "ar": "ذكي",
+   "en": "smart",
+   "hi": "बुद्धिमान"
+  },
+  "life.family_traits.kk_0342": {
+   "ar": "صبور",
+   "en": "patient",
+   "hi": "धैर्यवान"
+  },
+  "life.family_traits.kk_0344": {
+   "ar": "عمة",
+   "en": "aunt",
+   "hi": "चाची"
+  },
+  "life.family_traits.kk_0345": {
+   "ar": "ابن العم",
+   "en": "cousin",
+   "hi": "चचेरा भाई"
+  },
+  "life.family_traits.kk_0346": {
+   "ar": "جار",
+   "en": "neighbor",
+   "hi": "पड़ोसी"
+  },
+  "life.family_traits.kk_0347": {
+   "ar": "صادق",
+   "en": "honest",
+   "hi": "ईमानदार"
+  },
+  "life.family_traits.kk_0348": {
+   "ar": "شجاع",
+   "en": "brave",
+   "hi": "बहादुर"
+  },
+  "life.family_traits.kk_0349": {
+   "ar": "صامد",
+   "en": "resilient",
+   "hi": "सहनशील"
+  },
+  "life.family_traits.kk_0350": {
+   "ar": "مهذب",
+   "en": "polite",
+   "hi": "विनम्र"
+  },
+  "life.family_traits.kk_0351": {
+   "ar": "نشيط",
+   "en": "active",
+   "hi": "सक्रिय"
+  },
+  "life.family_traits.kk_0352": {
+   "ar": "مساعد",
+   "en": "helpful",
+   "hi": "मददगार"
+  },
+  "life.family_traits.kk_0354": {
+   "ar": "مرح",
+   "en": "cheerful",
+   "hi": "हंसमुख"
+  },
+  "life.family_traits.kk_0355": {
+   "ar": "كريم",
+   "en": "generous",
+   "hi": "उदार"
+  },
+  "life.family_traits.kk_0356": {
+   "ar": "متواضع",
+   "en": "humble",
+   "hi": "विनम्र"
+  },
+  "life.family_traits.kk_0357": {
+   "ar": "حكيم",
+   "en": "wise",
+   "hi": "बुद्धिमान"
+  },
+  "life.family_traits.kk_0358": {
+   "ar": "مسؤول",
+   "en": "responsible",
+   "hi": "जिम्मेदार"
+  },
+  "life.family_traits.kk_0359": {
+   "ar": "فضولي",
+   "en": "curious",
+   "hi": "जिज्ञासु"
+  },
+  "life.family_traits.kk_0360": {
+   "ar": "مبدع",
+   "en": "creative",
+   "hi": "रचनात्मक"
+  },
+  "life.food_drink.kk_0213": {
+   "ar": "ماء",
+   "en": "water",
+   "hi": "पानी"
+  },
+  "life.food_drink.kk_0214": {
+   "ar": "خبز",
+   "en": "bread",
+   "hi": "रोटी"
+  },
+  "life.food_drink.kk_0215": {
+   "ar": "حليب",
+   "en": "milk",
+   "hi": "दूध"
+  },
+  "life.food_drink.kk_0216": {
+   "ar": "جبن",
+   "en": "cheese",
+   "hi": "पनीर"
   }
  },
  "items": {
