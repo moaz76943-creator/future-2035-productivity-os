@@ -35,3 +35,33 @@ Written by hand, no native review. Check first:
 - `ar` "هودي", "عصابة رأس"; `fa` "ژاکت" (cardigan) and "پالتو" (overcoat); `sr` "дукс", "фармерке", "japanke" was fixed to "јапанке".
 - Tier B (`lt lv et sq mk be af gl eu bs az uz`): only common words were written; check `sq` "çmimi total", `mk` "образ" (cheek), `be` "лыдка" (calf), `eu` "kokots" (chin), `uz` "sholg'om", `az` "ən yaxın dost".
 - Words removed on purpose by the new owner screen (religious terms such as Eid, mosque, prayer mat; see CLEANUP_REPORT.md) are not in these batches.
+
+## Phrases batch 1 (de fr es it pt nl; ar from the concept meaning)
+Written by hand, no native review. Check first: gender (masculine forms for "I am a student/lost/not sure", fr/es/it/pt/ar); formal vs informal register
+(service situations use Sie/vous/usted/Lei/u, friends use du/tu/tú/tu/você/je); `es` "billete" (Spain) vs "boleto/pasaje" (Latin America);
+`pt` "bilhete", "tarifa", "Valeu mesmo" (informal), "Melhoras"; `nl` "Beterschap", "Heel erg bedankt"; `fr` "Bonne continuation", "Ça fait longtemps";
+`ar` "أعمل بصفة", "أنظر فقط", "كلٌّ على حدة". Phrases such as "do you have" / "where can I find" are open fragments by design.
+
+## Phrases batch 2 (de fr es it pt nl; work, health, phone, feelings, daily)
+No native review. Check first: `pt` neutral choices where Brazil and Portugal differ ("Estou com tontura", "Preciso de um medicamento", "Entro em contato em breve", "Está calor", "Há vento"),
+`es` "Voy con retraso", "Me llevo muy bien" forms, `it` "Pronto, chi parla", `fr` "On s'entend très bien", "J'ai hâte", `nl` "Ik stuur je een berichtje", "Het doet het niet", `de` "Verzeihung, meine Aussprache ...".
+Left blank on purpose: pt (file, homework, appointment, call back, wifi password, forgot password, app, breakfast, shower, bus stop, train, menu, bag), es (stolen bag), de ("can I speak to").
+Masculine defaults for "I am tired/worried/nervous/sick/lost" in fr es it pt ar. Health phrases carry no allergy sentences (owner rule).
+
+## Phrases batch 3 (ru pl tr uk cs sv; greet, polite, shop, eat, travel)
+No native review. Check first: `pl` plural "Czy macie/możecie" in shops (avoids Pan/Pani on purpose), `pl` "Co ostatnio porabiasz", `cs` "Není to špatné", "Dovolte, abych se představil" (masculine),
+`tr` "Bana uymuyor", "Hesabı bölüşebilir miyiz", "Bu tren orada durur mu", "Olarak çalışıyorum" (open fragment), `sv` "Har ni" (plural you in shops), `uk` "Щасти" (good luck), `ru`/`uk` masculine forms
+for "I agree / I am not sure / I am lost / I would like a ..." and "Это получилось случайно" for "I did not mean to".
+
+## Phrases batch 4 (ru pl tr uk cs sv; work, health, phone, feelings, daily)
+No native review. Check first: `ru`/`uk` "Это продолжается два дня", "Я хожу на работу пешком", "Кто-нибудь говорит на моём языке" (shortened for the 48-character cell limit), `pl` "od dwóch dni", "Proszę o ciszę",
+"Chętnie poznam wasze opinie", `tr` "Bunu bitirmek için daha çok vakit lazım", "Görüşebilir miyim", "Bu benim erkek kardeşim"; `cs` "S radostí", "Mám objednání" (appointment), `sv` "Hur dags ska vi ses",
+"Jag hör av mig". Left blank: tr "let us meet at", "my parents live in" (need a place word before the fragment). Masculine defaults for ru/pl/cs/uk first-person adjectives and past forms.
+
+## Phrases batch 5 (ro hu fi el bg da; greet, polite, shop, eat, travel)
+No native review. Check first: `hu` formal "önök/ön" vs informal "te" mix (service = formal), blanks for "I am from / I live in / I work as" (hu needs a suffix on the place word); `fi` fragments "Olen kotoisin", "Asun", "Työskentelen";
+`el` "Χρόνια πολλά" (birthday) and "Περαστικά" (get well); `ro` "Însănătoșire grabnică", "Mii de mulțumiri"; `da` "De" (formal) vs "I" (plural you in shops); `bg` masculine forms ("Съгласен съм", "Не съм сигурен").
+
+## Phrases batch 6 (ro hu fi el bg da; work, health, phone, feelings, daily)
+No native review. Check first: `hu` "Ebben az ügyben hívom", "Később kitisztulhat az ég", "Ő a fivérem / nőtestvérem" (brother/sister without age), blank "my parents live in"; `el` "ουάι φάι" and "Η αναφορά επισυνάπτεται" (Greek script only, no Latin);
+`fi` "Yskittää", "Minua huimaa", "Annan tiedon"; `ro` "Mi-e amețeală", "Aștept părerile dumneavoastră"; `bg` "Вие ми се свят", "уайфай"; `da` "Jeg har tid efter arbejde", formal "De" vs "I".

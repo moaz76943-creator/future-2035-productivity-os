@@ -57,6 +57,8 @@ def main():
     leaves = leaf_index()
     errs, keys, count = [], {}, {}
     for branch in concepts:
+        if branch.startswith('phrases.'):
+            continue  # phrase sections live in phrase_sections.json (phrase_build.py), not in the word tree
         if branch not in R:
             errs.append(f'{branch}: no rule')
     for branch, rule in R.items():

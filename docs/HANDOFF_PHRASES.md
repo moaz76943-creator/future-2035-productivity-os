@@ -19,3 +19,26 @@ Same idea as the word sections: a few main groups, a few clear sections under ea
 3. Section titles per language (only languages where the title is certain; the rest show English).
 4. Translations of the 375 new seed phrases: through `tool/handwork` batches (phrase concepts get ids `phrases.<section>.<id>`; A-level languages first).
    Seeds are not concepts yet: they only become concepts when a batch translates them, so no empty cards reach users.
+
+## Translation batches (2026-12-09)
+- Builder: `python3 -W ignore tool/handwork/phrases_build.py <content-packs>/packs phrasesNN_data phrases_NN.csv` (data file: `en=ar|lang1|..|langN` per phrase section;
+  each English text must be a seed of `phrase_sections.json`; the concept lands in branch `phrases.<section>`, the Arabic meaning also feeds the `ar` pack).
+  Phrase branches are skipped by `tool/taxonomy/build.py` (their tree is `phrase_sections.json`, levels A1-C2 live there).
+- Seeds changed for the owner filter: removed wedding, card payment, allergy phrases; shortened 5 seeds over 40 characters; near-duplicates of existing concepts are skipped.
+- Batch 1 (`phrases_01.csv`, de fr es it pt nl + ar): greet, polite, shop, eat, travel (dir_ask, transport, airport), 157 phrases, 1093 accepted cells.
+  Blank on purpose: pt cells where Brazil and Portugal differ (bus, train, menu, bag). Still open: work, health, phone, feelings, daily seeds and the 20 other level-A languages.
+- Batch 2 (`phrases_02.csv`, same 6 languages + ar): work, health, phone, feelings, daily; 171 phrases, 1186 accepted cells. With batch 1: all 328 new seeds written so far
+  for de fr es it pt nl (+ ar) = 2279 cells. Seeds changed again for the filter (concept screen refused "spell" and "dead": now "how do you write it", "my phone has no battery").
+  Skipped on purpose as near-duplicates of existing concepts: how far is it, my luggage is lost, please stay calm, please leave a message, the line is busy, speak slowly variants,
+  less salt / no sugar / not too spicy please, water please, the bill please, I look forward to your reply, please accept my sincere thanks, if you do not mind,
+  I would be grateful if you could, can I have, can I have it without, I like / I do not like (fragments), the battery is low, there is no signal.
+- Next: translate the same 328 phrases for the other level-A languages (ru pl tr uk cs sv ... ko ja bn hi fa ur zh th sr sl nb fil), then add new phrases to `phrase_spec.py` (about 1,200 more to reach ~40 per topic).
+- Batch 3 (`phrases_03.csv`, ru pl tr uk cs sv): the 157 phrases of batch 1, 1097 accepted cells. Builder now takes lines without the Arabic column (it reuses `phrases01/02_data.py`)
+  and keeps working after the phrase concepts land in content-packs (do not rerun `phrase_build.py <packs>` for batches: it would add `keys`; the builder tolerates `phrases.*` keys anyway).
+  Blank on purpose: tr "I am from", "I live in". Next: the 171 phrases of batch 2 for ru pl tr uk cs sv.
+- Batch 4 (`phrases_04.csv`, ru pl tr uk cs sv): the 171 phrases of batch 2, 1195 accepted cells. Now all 328 written seeds exist in 12 languages + ar.
+  Running total of phrase cells (batches 1-4): 1093 + 1186 + 1097 + 1195 = 4571 accepted (sum of `phrases_build.py` TOTAL lines, before the df-packs screen).
+  Still open: the other 25 level-A languages (ro hu fi el bg da id ms vi ca hr sk ko ja bn hi fa ur zh th sr sl nb fil) and level B for these 328 phrases; ~220 seeds not yet written
+  (the ones skipped as near-duplicates stay skipped) and about 1,200 new phrases still to be added to `phrase_spec.py`.
+- Batch 5 (`phrases_05.csv`, ro hu fi el bg da): the 157 phrases of batch 1, 1096 accepted cells. Next: the 171 phrases of batch 2 for the same languages (batch 6).
+- Batch 6 (`phrases_06.csv`, ro hu fi el bg da): the 171 phrases of batch 2, 1196 accepted cells. Next: batches 7-8 (id ms vi ca hr sk).
