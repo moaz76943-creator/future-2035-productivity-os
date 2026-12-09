@@ -3,24 +3,42 @@
   "reason": "not in Taml script",
   "word": "முடி Brush"
  },
+ "home.colors.aquamarine": "அக்வாமரைன்",
+ "home.colors.auburn": "செம்பழுப்பு",
+ "home.colors.garnet": "மாணிக்கச் சிவப்பு",
+ "home.colors.magenta": "மெஜந்தா",
+ "home.colors.malachite": "மலாக்கைட்",
+ "home.colors.ochre": "காவி நிறம்",
+ "home.colors.periwinkle": "நீல ஊதா",
+ "home.colors.saffron": "குங்குமப்பூ நிறம்",
+ "home.colors.sepia": "செப்பியா",
+ "home.colors.vermilion": "சிந்தூரம்",
  "home.living.chandelier": {
   "reason": "not in Taml script",
   "word": "ঝাড়বাতি"
  },
+ "life.clothing.abaya": "அபாயா",
+ "life.clothing.kaftan": "கஃப்தான்",
+ "life.clothing.kurta": "குர்தா",
  "life.clothing.pants": {
   "reason": "not in Taml script",
   "word": "ሱடசட்டை"
  },
+ "life.clothing.poncho": "பொன்ச்சோ",
+ "life.clothing.saree": "புடவை",
  "life.food_drink.pie": {
   "reason": "not in Taml script",
   "word": "পাই"
  },
  "life.shopping.credit_card": "கடன் அட்டை",
  "life.shopping.tax": "வரி",
+ "study.calendar.equinox": "சம இரவு நாள்",
+ "study.calendar.solstice": "கதிர்த்திருப்பம்",
  "study.grammar_links.before": {
   "reason": "not in Taml script",
   "word": "முன்ன서"
  },
+ "study.math.perpendicular": "செங்குத்து",
  "study.numbers_time.deadline": {
   "reason": "not in Taml script",
   "word": "கடுand்கெடு"
@@ -37,5 +55,12 @@
  "world.city_directions.museum": {
   "reason": "not in Taml script",
   "word": "מוזיאון"
- }
+ },
+ "world.directions.concentric": "ஒருமைய",
+ "world.directions.intersecting": "வெட்டும்",
+ "world.directions.latitude": "அட்சரேகை",
+ "world.directions.longitude": "தீர்க்கரேகை",
+ "world.directions.perpendicular": "செங்குத்தான",
+ "world.directions.vector": "திசையன்",
+ "world.directions.zenith": "உச்சி"
 }
