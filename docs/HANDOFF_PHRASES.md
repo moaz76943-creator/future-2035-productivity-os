@@ -42,3 +42,4 @@ Same idea as the word sections: a few main groups, a few clear sections under ea
   (the ones skipped as near-duplicates stay skipped) and about 1,200 new phrases still to be added to `phrase_spec.py`.
 - Batch 5 (`phrases_05.csv`, ro hu fi el bg da): the 157 phrases of batch 1, 1096 accepted cells. Next: the 171 phrases of batch 2 for the same languages (batch 6).
 - Batch 6 (`phrases_06.csv`, ro hu fi el bg da): the 171 phrases of batch 2, 1196 accepted cells. Next: batches 7-8 (id ms vi ca hr sk).
+Batch 7: id ms vi ca hr sk, batch-1 phrases, 1099 cells accepted.
