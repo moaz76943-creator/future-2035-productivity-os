@@ -35,7 +35,8 @@
 - غطِّ المستويات كلها: A1–A2 (الأساسيات اليومية أولًا)، B1–B2، ثم C1–C2. استخدم تصنيف المستويات الموجود (tool/handwork/build_levels.py وlevels.py) ولا تبدأ بالمتقدم قبل أن يكتمل الأساسي في اللغة. خصوصية اللغة: إن كان لها نظام مستويات مختلف (مثل HSK للصينية وJLPT لليابانية وTOPIK للكورية) فتبعه ولا تفرضه من الإنجليزية.
 - الأقسام الأولى (الأضعف): feelings، opposites، adjectives، character، directions، clothing، colors، shades، links_logic، links_time، calendar، time_words، restaurant، math، routine_rest، language_learning، ثم pantry، produce، family، shopping، greet، asking، body، materials. وزّع الدفعات بحيث لا تُترك لغة بلا قسم أساسي.
 
-## الدفعة (كررها): 6 لغات لكل دفعة، نحو 600–1000 كلمة
+## الدفعة (كررها): 6 لغات لكل دفعة، نحو 1000 كلمة
+**قاعدة صارمة: كل ما تنتهي دفعة (نحو ألف كلمة) تُدمج فورًا في claude-dev (الخطوات 1 إلى 6 كاملة) قبل أن تبدأ الدفعة التالية. لا تجمّع دفعات ولا تؤجّل الدمج لآخر الجلسة.**
 1. اكتب tool/handwork/coreNN_data.py بصيغة core36_data.py (CODES وSCRIPT وT مفتاحها اسم القسم، السطر: en=لغة1|…|لغة6). استخدم كلمات en حرفيًا كما في ملف gaps.
 2. ابنِ وجرّب: python3 -W ignore tool/handwork/core9_build.py <مجلد>/packs coreNN_data core_NN.csv (يطبع المقبول لكل لغة؛ اجمعها).
 3. افحص الخلط: لا حرف لاتيني في لغة غير لاتينية، ولا حرف سيريلي داخل لغة لاتينية. بعد كل دفعة zh شغّل tool/handwork/zh_hant_convert.py أو حوّل عمود zh إلى zh_Hant (OpenCC s2twp).
