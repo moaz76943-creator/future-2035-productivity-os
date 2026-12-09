@@ -103,7 +103,14 @@
      "en": "Garden, cleaning & tools",
      "emoji": "🧰",
      "n": 88
-    },
+    }
+   ]
+  },
+  {
+   "id": "colors",
+   "en": "Colors",
+   "emoji": "🎨",
+   "sections": [
     {
      "id": "colors",
      "en": "Basic colors",
@@ -445,16 +452,10 @@
    ]
   },
   {
-   "id": "language",
-   "en": "Language",
-   "emoji": "🔤",
+   "id": "verbs",
+   "en": "Verbs",
+   "emoji": "🏃",
    "sections": [
-    {
-     "id": "language_learning",
-     "en": "Language learning",
-     "emoji": "🗣️",
-     "n": 47
-    },
     {
      "id": "verbs_basic",
      "en": "Essential verbs",
@@ -478,6 +479,19 @@
      "en": "Thinking & motion verbs",
      "emoji": "🧠",
      "n": 83
+    }
+   ]
+  },
+  {
+   "id": "language",
+   "en": "Language",
+   "emoji": "🔤",
+   "sections": [
+    {
+     "id": "language_learning",
+     "en": "Language learning",
+     "emoji": "🗣️",
+     "n": 47
     },
     {
      "id": "adjectives",

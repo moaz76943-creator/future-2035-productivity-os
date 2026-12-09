@@ -12,6 +12,7 @@ import os
 import re
 
 import levels
+import purge
 import quality
 import rules
 
@@ -68,7 +69,7 @@ def run(agent, lang):
                     hand.setdefault(f'{branch}.{cid}', c['ar'].strip())
     pack = agent.load_pack(code)
     items, added = pack['items'], {}
-    judged = set(items)
+    judged = set(items) | purge.hand_removals(agent.src).get(code, set())   # reviewed-and-removed cells are not re-added
     for key, word in sorted(hand.items()):
         if key in judged or not isinstance(word, str):
             continue

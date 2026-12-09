@@ -21,7 +21,7 @@ void main() {
   test('old keys regroup into the new tree, unknown keys stay', () {
     expect(tax.remapKey('home.kitchen.bowl'), 'home.kitchen.bowl');
     expect(tax.remapKey('life.body_health.heart'), 'body.body.heart');
-    expect(tax.remapKey('study.core_verbs.unlisted'), 'language.verbs_work.unlisted');
+    expect(tax.remapKey('study.core_verbs.unlisted'), 'verbs.verbs_work.unlisted');
     expect(tax.remapKey('study_and_work.career_and_travel.x'), 'study_and_work.career_and_travel.x');
     expect(tax.remapKey('home'), 'home');
     expect(tax.sectionOfKey('life.body_health.heart'), 'body');
