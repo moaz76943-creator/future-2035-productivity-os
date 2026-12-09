@@ -1,0 +1,177 @@
+branch,en,zh_Hant
+life.food_drink,sour,酸的
+life.food_drink,spicy,辣的
+life.food_drink,fresh,新鮮的
+life.food_drink,lemon,檸檬
+life.food_drink,onion,洋蔥
+life.food_drink,carrot,胡蘿蔔
+life.food_drink,garlic,大蒜
+life.food_drink,ginger,姜
+life.food_drink,pepper,胡椒
+life.food_drink,waffle,華夫餅
+life.food_drink,falafel,炸豆丸子
+life.food_drink,protein,蛋白質
+life.food_drink,spinach,菠菜
+life.food_drink,vitamin,維生素
+life.food_drink,cucumber,黃瓜
+life.food_drink,pineapple,菠蘿
+life.food_drink,appetite,食慾
+life.food_drink,vegetarian,素食者
+life.food_drink,frozen,冷凍的
+life.food_drink,canned,罐裝的
+life.food_drink,flavor,味道
+life.food_drink,feast,盛宴
+life.food_drink,aroma,香氣
+life.cooking_methods,soak,浸泡
+life.cooking_methods,blend,攪拌
+life.food_drink,blend,攪拌
+life.cooking_methods,grate,擦絲
+life.cooking_methods,grind,研磨
+life.cooking_methods,whisk,攪打
+life.cooking_methods,simmer,燉
+life.food_drink,simmer,燉
+life.cooking_methods,strain,過濾
+life.cooking_methods,defrost,解凍
+life.cooking_methods,squeeze,擠
+life.food_drink,marinate,醃製
+life.food_drink,recipe,食譜
+life.food_drink,ingredient,配料
+life.cooking_methods,deep fry,油炸
+life.food_drink,preserve,儲存
+life.meat_fish,oyster,牡蠣
+life.sweets_snacks,samosa,薩莫薩
+life.sweets_snacks,toffee,太妃糖
+life.sweets_snacks,brownie,布朗尼
+life.sweets_snacks,crackers,蘇打餅乾
+life.sweets_snacks,lollipop,棒棒糖
+life.sweets_snacks,pretzels,椒鹽捲餅
+life.sweets_snacks,cheesecake,芝士蛋糕
+life.meat_fish,meat shop,肉店
+life.meat_fish,fish market,魚市
+life.meat_fish,dried fish,魚乾
+life.meat_fish,fried fish,炸魚
+life.meat_fish,grilled fish,烤魚
+life.meat_fish,chicken leg,雞腿
+life.meat_fish,chicken wing,雞翅
+life.sweets_snacks,french fries,薯條
+life.sweets_snacks,cotton candy,棉花糖
+life.sweets_snacks,chewing gum,口香糖
+life.dairy_bakery,pastry,糕點
+life.dairy_bakery,cheddar,切達乾酪
+life.dairy_bakery,mozzarella,馬蘇裡拉
+life.dairy_bakery,sour cream,酸奶油
+life.dairy_bakery,pita bread,皮塔餅
+life.dairy_bakery,bread roll,小麵包
+life.dairy_bakery,powdered milk,奶粉
+life.dairy_bakery,condensed milk,煉乳
+life.dairy_bakery,cottage cheese,農家乾酪
+life.dairy_bakery,fresh cream,鮮奶油
+life.drinks,espresso,意式濃縮咖啡
+life.drinks,tea bag,茶包
+life.drinks,iced tea,冰茶
+life.drinks,milk tea,奶茶
+life.drinks,cold water,冷水
+life.drinks,ginger tea,薑茶
+life.drinks,herbal tea,花草茶
+life.drinks,warm water,溫水
+life.drinks,fruit juice,果汁
+life.drinks,lemon water,檸檬水
+life.drinks,energy drink,能量飲料
+life.drinks,drinking water,飲用水
+life.drinks,instant coffee,速溶咖啡
+life.drinks,sugarcane juice,甘蔗汁
+home.appliances,juicer,榨汁機
+home.electronics,earbuds,耳塞式耳機
+home.appliances,air fryer,空氣炸鍋
+home.appliances,gas stove,燃氣灶
+home.appliances,ceiling fan,吊扇
+home.appliances,exhaust fan,排氣扇
+home.appliances,rice cooker,電飯鍋
+home.electronics,memory card,儲存卡
+home.electronics,solar panel,太陽能電池板
+home.appliances,coffee maker,咖啡機
+home.appliances,electric oven,電烤箱
+home.appliances,sewing machine,縫紉機
+home.appliances,water purifier,淨水器
+home.electronics,charging cable,充電線
+home.electronics,wireless mouse,無線滑鼠
+home.appliances,water dispenser,飲水機
+home.electronics,game controller,遊戲手柄
+home.electronics,fitness tracker,健身手環
+home.appliances,induction cooker,電磁爐
+home.appliances,voltage stabilizer,穩壓器
+home.electronics,phone case,手機殼
+home.electronics,screen protector,螢幕保護膜
+home.electronics,laptop bag,電腦包
+home.electronics,video game,電子遊戲
+home.bedding_laundry,bleach,漂白劑
+home.furniture,bean bag,懶人沙發
+home.furniture,sofa set,沙發套裝
+home.furniture,tv stand,電視櫃
+home.bedding_laundry,bed linen,床單
+home.furniture,study table,書桌
+home.furniture,dining chair,餐椅
+home.furniture,rocking chair,搖椅
+home.furniture,computer chair,電腦椅
+home.bedding_laundry,mosquito net,蚊帳
+home.bedding_laundry,neck pillow,頸枕
+home.bedding_laundry,washing powder,洗衣粉
+home.bedding_laundry,laundry bag,洗衣袋
+home.bedding_laundry,fitted sheet,床笠
+home.bathroom,faucet,水龍頭
+home.bathroom,loofah,絲瓜絡
+home.bathroom,bath soap,香皂
+home.bedroom,bed frame,床架
+home.bathroom,hand towel,手巾
+home.bedroom,double bed,雙人床
+home.bedroom,sleep mask,眼罩
+home.bathroom,liquid soap,洗手液
+home.bathroom,shower head,花灑
+home.bathroom,toilet seat,馬桶座圈
+home.bathroom,toilet brush,馬桶刷
+home.bathroom,toilet paper,衛生紙
+home.bedroom,wall mirror,壁鏡
+home.bedroom,bedside lamp,床頭燈
+home.bedroom,sleeping bag,睡袋
+home.bedroom,mattress cover,床墊套
+home.bathroom,bathroom slippers,浴室拖鞋
+home.bedroom,bedroom slippers,室內拖鞋
+home.bedroom,night dress,睡裙
+home.house_rooms,lobby,大堂
+home.house_rooms,rooftop,屋頂
+home.house_rooms,veranda,陽臺
+home.doors_windows,doorstep,門階
+home.doors_windows,skylight,天窗
+home.house_rooms,playroom,遊戲室
+home.doors_windows,back door,後門
+home.doors_windows,front door,前門
+home.doors_windows,door lock,門鎖
+home.doors_windows,padlock,掛鎖
+home.doors_windows,sliding door,推拉門
+home.house_rooms,ground floor,一樓
+home.house_rooms,top floor,頂樓
+home.house_rooms,home office,家庭辦公室
+home.house_rooms,sitting room,客廳
+home.house_rooms,dressing room,更衣室
+home.house_rooms,master bedroom,主臥
+home.house_rooms,stairwell,樓梯間
+home.house_rooms,lift,電梯
+home.doors_windows,window frame,窗框
+home.doors_windows,door mat,門墊
+home.tools_repair,hacksaw,鋼鋸
+home.garden_clean,seedling,幼苗
+home.garden_clean,sprinkler,灑水器
+home.garden_clean,flower bed,花壇
+home.tools_repair,hand drill,手鑽
+home.tools_repair,pipe wrench,管鉗
+home.garden_clean,spray bottle,噴霧瓶
+home.garden_clean,garbage bag,垃圾袋
+home.garden_clean,floor cleaner,地板清潔劑
+home.garden_clean,window cleaner,玻璃清潔劑
+home.tools_repair,safety goggles,護目鏡
+home.garden_clean,gardening gloves,園藝手套
+home.tools_repair,workshop,車間
+home.tools_repair,adhesive tape,膠帶
+home.garden_clean,mop bucket,拖把桶
+home.garden_clean,cobweb,蜘蛛網
+home.tools_repair,paint can,油漆桶
