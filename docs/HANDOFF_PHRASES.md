@@ -50,3 +50,4 @@ Batch 10: ko ja bn hi fa ur, batch-2 phrases, 1194 cells accepted.
 Batch 11: zh th sr sl nb fil, batch-1 phrases, 1096 cells accepted.
 Batch 12: zh th sr sl nb fil, batch-2 phrases, 1195 cells accepted.
 Batch 13: zh_Hant generated from zh (OpenCC s2twp), 326 cells accepted.
+Batch 14 (Tier B): lt lv et is sq mk, 76 short common phrases, 530 cells accepted.

@@ -101,3 +101,8 @@ No native review. Check first: `hu` "Ebben az ügyben hívom", "Később kitiszt
 
 ## Phrases batch 13 (zh_Hant, derived from zh)
 - zh_Hant cells for all 326 zh phrases come from OpenCC s2twp (Taiwan wording), never typed by hand. A Traditional-Chinese native should check Taiwan-vs-Hong-Kong wording (e.g. 軟體/软件, 資訊).
+
+## Phrases batch 14 (Tier B: lt lv et is sq mk — 76 short common phrases only)
+- Tier B rule: only phrases I am certain of; gendered adjectives avoided (feelings, "I am not sure", "I am a student" are NOT included for these languages). Blanks: lt "you are right", mk "long time no see".
+- Formal register: lt jūs, lv jūs, et teie, sq ju, mk вие; is uses informal þú (Icelandic has no real formal register). mk "Ова, ве молам" stands for "I would like this".
+- Everything here needs a native pass before being treated as reviewed.
