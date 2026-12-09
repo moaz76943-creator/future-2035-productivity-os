@@ -3,3 +3,4 @@
 - 12-09 10:23 task lib/features/notes/presentation/note_editor_screen.dart: critic rejected: Unused private constants added to the file ; Toolbar implementation resides in part files (note_editor_actions.dart) not visible here; main file only shows imports and widget declaration
 - 12-09 11:21 task lib/features/habits/presentation/habits_screen.dart: patch did not apply: error: patch failed: lib/features/habit; _HabitRowTile shows streak but no weekly completion overview; users cannot see recent consistency at a glance.
 - 12-09 12:21 task lib/features/sounds/presentation/widgets/sound_tile.dart: patch did not apply: error: patch failed: lib/features/sound; Hard-coded padding values (6, 5) instead of Space tokens
+- 12-09 13:21 task lib/core/design_system/components/charts.dart: patch did not apply: error: patch failed: lib/core/design_sy; Hard-coded spacing values (20, 8, 3, 5, 2, 3.5, 10, 2.5) instead of Space tokens across all three chart painters
