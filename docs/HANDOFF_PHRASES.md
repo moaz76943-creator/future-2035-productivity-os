@@ -62,3 +62,4 @@ Batch 20: the 74 new seeds for ro hu fi el bg da. Gendered forms (bg/el/ro) rewo
 Batch 21: the 74 new seeds for id ms vi ca hr sk (515 cells; gendered hr/sk/ca forms reworded neutrally or left blank). Needs native review: ms vs id register, vi pronouns, ca informal/formal.
 Batch 22: the 74 new seeds for ko ja bn hi fa ur. hi/ur gendered forms reworded neutrally (permission/habit phrasings). Needs native review: ko/ja politeness level, bn tum/apni mix, fa colloquial vs formal, ur/hi neutral rewrites.
 Batch 23: the 74 new seeds for zh th sr sl nb fil. sl 'proud of you' left blank (gendered). Needs native review: th particles (neutral, no khrap/kha), sr Cyrillic ekavian/ijekavian mix, fil po/opo politeness.
+Batch 24: zh_Hant for the 74 new seeds, converted from the zh cells with OpenCC s2twp (74 cells). Needs native review: Taiwan wording.
