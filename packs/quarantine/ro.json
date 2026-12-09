@@ -46,6 +46,10 @@
   "word": "destul devreme dimineața"
  },
  "study.verbs_daily.pray": "mă rog",
+ "v_ro_01531": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "loc de pasager comod"
+ },
  "v_ro_01559": {
   "reason": "spot-check: reviewer flagged it",
   "word": "ceașcă porțelan cafea"
@@ -69,6 +73,10 @@
  "v_ro_01741": {
   "reason": "spot-check: reviewer flagged it",
   "word": "nu aveți pentru ce deloc"
+ },
+ "v_ro_01786": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "spre dreapta aici"
  },
  "v_ro_01827": {
   "reason": "spot-check: reviewer flagged it",
@@ -109,6 +117,10 @@
  "v_ro_02025": {
   "reason": "spot-check: reviewer flagged it",
   "word": "pronume demonstrativ acela nou"
+ },
+ "v_ro_02028": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "adverb timp acum nou"
  },
  "v_ro_02041": {
   "reason": "repeated word (degenerate text)",
@@ -501,6 +513,10 @@
  "v_ro_02433": {
   "reason": "repeated word (degenerate text)",
   "word": "ață rezistentă cusut nou nou"
+ },
+ "v_ro_02450": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "lingură mare pentru supă nou"
  },
  "v_ro_02455": {
   "reason": "repeated word (degenerate text)",
@@ -2789,6 +2805,10 @@
  "v_ro_03659": {
   "reason": "repeated word (degenerate text)",
   "word": "noptieră lângă pat nou nou"
+ },
+ "v_ro_03679": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "pernă decorativă canapea casă"
  },
  "v_ro_03697": {
   "reason": "spot-check: reviewer flagged it",
@@ -5242,6 +5262,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "cursă stradală oraș nou nou nou"
  },
+ "v_ro_05066": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "țesătură rezistentă țesută material"
+ },
  "v_ro_05067": {
   "reason": "repeated word (degenerate text)",
   "word": "factură oficială fiscală magazin nou nou"
@@ -5273,6 +5297,10 @@
  "v_ro_05155": {
   "reason": "spot-check: reviewer flagged it",
   "word": "intrați luați loc comod"
+ },
+ "v_ro_05163": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "prelungitor lung cablu"
  },
  "v_ro_05175": {
   "reason": "spot-check: reviewer flagged it",
@@ -5309,6 +5337,14 @@
  "v_ro_05400": {
   "reason": "spot-check: reviewer flagged it",
   "word": "perdea impermeabilă duș baie"
+ },
+ "v_ro_05403": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "pernă ergonomică gât nou"
+ },
+ "v_ro_05405": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "somn scurt ziua"
  },
  "v_ro_05410": {
   "reason": "spot-check: reviewer flagged it",
@@ -5906,6 +5942,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "pauză scurtă școală nou nou"
  },
+ "v_ro_06030": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "notiță scurtă olografă nou"
+ },
  "v_ro_06032": {
   "reason": "repeated word (degenerate text)",
   "word": "notă bună școlară nou nou"
@@ -6289,6 +6329,10 @@
  "v_ro_06206": {
   "reason": "repeated word (degenerate text)",
   "word": "boiler electric apă în casă nou nou"
+ },
+ "v_ro_06207": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "prelungitor lung acasă nou"
  },
  "v_ro_06208": {
   "reason": "repeated word (degenerate text)",
@@ -7423,6 +7467,10 @@
  "world.city_directions.ro_2182_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "poartă veche oraș"
+ },
+ "world.farm_pets.cow_farm": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "vacă"
  },
  "world.jobs_sports.ro_0709_b1": {
   "reason": "spot-check: reviewer flagged it",
