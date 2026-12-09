@@ -1,4 +1,4 @@
-name: DF word packs (hourly, 4 parallel agents)
+name: DF word packs (3x daily after the quota reset)
 permissions:
   contents: write
   actions: write   # the last job starts the next round while there is still work
@@ -89,7 +89,7 @@ jobs:
       run: "set -euo pipefail\nn=${CHAIN:-0}\n[ \"$n\" -lt 10 ] || { echo \"chain limit reached\"; exit 0; }\nsince=$(date -u -d '40 minutes ago' +%Y-%m-%dT%H:%M:%SZ)\ncount=$(gh api \"repos/${{ github.repository }}/commits?sha=content-packs&since=$since&per_page=5\" --jq 'length' 2>/dev/null || echo 0)\nif [ \"$count\" -gt 0 ]; then\n  gh workflow run df-packs.yml --repo ${{ github.repository }} --ref claude-dev -f chain=$((n + 1)) -f langs=\"$LANGS\"\n  echo \"next round started ($((n + 1)))\"\nelse\n  echo \"nothing was added; the schedule tries again later\"\nfi\n"
 'on':
   schedule:
-  - cron: 7,37 * * * *
+  - cron: 7 9,15,21 * * *
   workflow_dispatch:
     inputs:
       langs:
