@@ -78,6 +78,10 @@
  "study.calendar.eid_al_adha": "Курбан Байрам",
  "study.calendar.eid_al_fitr": "Рамазан Байрам",
  "study.calendar.ramadan": "Рамадан",
+ "study.grammar_links.bg_1105_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "наречие много"
+ },
  "study.numbers_time.bg_1079_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "вече утре"
@@ -85,6 +89,10 @@
  "study.numbers_time.bg_6161_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "четвъртото число четири"
+ },
+ "study.numbers_time.bg_6162_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "петото число пет"
  },
  "study.quantities.many": {
   "reason": "spot-check: reviewer flagged it",
@@ -126,6 +134,14 @@
  "v_bg_01816": {
   "reason": "spot-check: reviewer flagged it",
   "word": "ароматни семена кардамон подправка"
+ },
+ "v_bg_01824": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "сушен ароматен босилек билка"
+ },
+ "v_bg_01840": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "специалист местна аптека заведение"
  },
  "v_bg_01846": {
   "reason": "spot-check: reviewer flagged it",
@@ -1258,6 +1274,10 @@
  "v_bg_02951": {
   "reason": "repeated word (degenerate text)",
   "word": "днешен нов урок нов нов нов"
+ },
+ "v_bg_02952": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "училищна раница гръб нов"
  },
  "v_bg_02953": {
   "reason": "repeated word (degenerate text)",
@@ -3587,6 +3607,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "гореща пясъчна пустиня природа"
  },
+ "v_bg_04079": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "доста хладна вечер нов"
+ },
  "v_bg_04083": {
   "reason": "spot-check: reviewer flagged it",
   "word": "голям сив слон нов"
@@ -3622,6 +3646,14 @@
  "v_bg_04191": {
   "reason": "spot-check: reviewer flagged it",
   "word": "тих стенен часовник стая нов"
+ },
+ "v_bg_04195": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "декоративна възглавница диван у дома"
+ },
+ "v_bg_04197": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "малка микровълнова печка кухня"
  },
  "v_bg_04219": {
   "reason": "repeated word (degenerate text)",
@@ -4954,6 +4986,10 @@
  "v_bg_04727": {
   "reason": "repeated word (degenerate text)",
   "word": "различни стоки рафт нов нов"
+ },
+ "v_bg_04728": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "тъмносив нюанс плочка баня нов"
  },
  "v_bg_04735": {
   "reason": "repeated word (degenerate text)",
@@ -6711,6 +6747,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "много радостен видя пак"
  },
+ "v_bg_05550": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "скоро пак ще видим нов"
+ },
  "v_bg_05604": {
   "reason": "spot-check: reviewer flagged it",
   "word": "виден спортен успех отбор"
@@ -7243,6 +7283,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "здрава дървена рамка легло нов нов"
  },
+ "v_bg_05909": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "сутрин спретнато сгъвам одеяло нов"
+ },
  "v_bg_05912": {
   "reason": "repeated word (degenerate text)",
   "word": "тоалетка с огледало спалня нов нов"
@@ -7266,6 +7310,10 @@
  "v_bg_05931": {
   "reason": "repeated word (degenerate text)",
   "word": "самоходна косачка за трева нов нов"
+ },
+ "v_bg_05932": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "остри градински ножици клони нов"
  },
  "v_bg_05933": {
   "reason": "spot-check: reviewer flagged it",
@@ -8834,6 +8882,10 @@
  "v_bg_06453": {
   "reason": "repeated word (degenerate text)",
   "word": "остри градински ножици клони нов нов нов"
+ },
+ "v_bg_06454": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "градинска строителна количка пръст"
  },
  "v_bg_06455": {
   "reason": "repeated word (degenerate text)",
