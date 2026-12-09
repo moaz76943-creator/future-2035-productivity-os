@@ -1,4 +1,8 @@
 {
+ "home.appliances.bg_0748_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "домашен хладилник"
+ },
  "home.appliances.bg_0750_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "машина за чинии"
@@ -91,6 +95,10 @@
  "life.produce.bg_5927_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "узрели сочни круши плод"
+ },
+ "life.produce.bg_6000_a2": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "сладка зелена чушка зеленчук"
  },
  "life.shopping.credit_card": "кредитна карта",
  "life.shopping.scale_shop": {
@@ -259,6 +267,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "добре дошли всички заедно"
  },
+ "v_bg_02142": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "много близо тук"
+ },
  "v_bg_02176": {
   "reason": "spot-check: reviewer flagged it",
   "word": "светлолилав нюанс на плат дома"
@@ -274,6 +286,10 @@
  "v_bg_02211": {
   "reason": "spot-check: reviewer flagged it",
   "word": "дълъг удобен диван хол"
+ },
+ "v_bg_02217": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "гладка бяла стена стая"
  },
  "v_bg_02225": {
   "reason": "spot-check: reviewer flagged it",
@@ -362,6 +378,10 @@
  "v_bg_02415": {
   "reason": "spot-check: reviewer flagged it",
   "word": "бърз силен кон нов"
+ },
+ "v_bg_02425": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "модерен семеен автомобил пътуване"
  },
  "v_bg_02434": {
   "reason": "spot-check: reviewer flagged it",
@@ -3771,6 +3791,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "цял черен пипер нов"
  },
+ "v_bg_03965": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "кожен колан талия нов"
+ },
  "v_bg_03995": {
   "reason": "spot-check: reviewer flagged it",
   "word": "доброжелателен отзивчив човек нов"
@@ -6947,6 +6971,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "каса плащане магазин ден нов нов нов нов"
  },
+ "v_bg_05258": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "основен дневен обяд"
+ },
  "v_bg_05280": {
   "reason": "spot-check: reviewer flagged it",
   "word": "страничен джоб яке"
@@ -7066,6 +7094,10 @@
  "v_bg_05647": {
   "reason": "spot-check: reviewer flagged it",
   "word": "здрава дървена рамка легло нов"
+ },
+ "v_bg_05651": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "високо подово огледало спалня"
  },
  "v_bg_05658": {
   "reason": "spot-check: reviewer flagged it",
@@ -9649,6 +9681,10 @@
  },
  "world.buildings_places.bank": "банка",
  "world.buildings_places.mosque": "джамия",
+ "world.materials_shop.bg_6497_a2": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "различни стоки рафт витрина"
+ },
  "world.transport_travel.bg_1272_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "модерен автомобил"
