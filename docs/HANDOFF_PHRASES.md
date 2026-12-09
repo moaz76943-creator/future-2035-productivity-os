@@ -95,3 +95,4 @@ Batch 34 (docs only): HANDOFF_PHRASES.md summary of waves 2-3, lint tool and ope
 - `tool/handwork/w5_import_src.py` (raw English, topics 1-40 minus banking 15 and grooming 34) -> `w5_import.py` (normalise, deny list, dedupe vs existing seeds, topic->section map, HEURISTIC CEFR by length) -> `w5_seeds.json` + `phrase_spec.py`. Idioms/gendered/fragments were pruned by hand; 598 seeds remain, 6 of them are vocabulary concepts (skipped by `w5.py`).
 - `w5.py` (sorted A1..B2, batch = slice A:B, index-checked blocks like w4). Batch 42-48: slice 0:74, ar + 38 Tier-A languages (pt neutral wording). No native review of any cell.
 - Batch 49-55: slice 74:154 (80 seeds), ar + 38 Tier-A languages, 3,367 accepted cells (before df-packs screen).
+- Batch 56-62: slice 154:234 (80 seeds), ar + 38 Tier-A languages, 3,342 accepted cells (before df-packs screen).
