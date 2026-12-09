@@ -22,9 +22,6 @@ class AppLocalizationsFa extends AppLocalizations {
   String get navFocus => 'تمرکز';
 
   @override
-  String get navCalendar => 'تقویم';
-
-  @override
   String get navSpaces => 'فضاها';
 
   @override
@@ -406,9 +403,6 @@ class AppLocalizationsFa extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'دور $current از $total';
   }
-
-  @override
-  String get focusSkipBreak => 'رد کردن استراحت';
 
   @override
   String get focusStartBreak => 'شروع استراحت';
@@ -1761,12 +1755,6 @@ class AppLocalizationsFa extends AppLocalizations {
       'داده‌های شما فقط روی همین دستگاه و به‌صورت رمزگذاری‌شده ذخیره می‌شود. بدون حساب، بدون تحلیل، بدون ردیابی.';
 
   @override
-  String get backupTitle => 'پشتیبان‌گیری از اطلاعات من';
-
-  @override
-  String get backupDesc => 'یک نسخه از همه‌چیز. رمز عبور اختیاری است.';
-
-  @override
   String get settingsRestore => 'بازیابی از پشتیبان';
 
   @override
@@ -1797,11 +1785,6 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'تکرار رمز';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'اختیاری. برای بدون رمز خالی بگذارید، یا دست‌کم $count نویسه وارد کنید. رمز گم‌شده قابل بازیابی نیست.';
-  }
 
   @override
   String get backupPasswordMismatch => 'رمزها یکسان نیستند';
@@ -2317,11 +2300,6 @@ class AppLocalizationsFa extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count سررسید';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count جدید';
   }
 
   @override
@@ -3295,12 +3273,6 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'زبان برنامه';
-
-  @override
-  String get speechFrontLanguage => 'زبان رو';
-
-  @override
-  String get speechBackLanguage => 'زبان پشت';
 
   @override
   String get speechRepeat => 'تکرار هر خواندن';
@@ -4347,7 +4319,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'پومودورو، شمارش معکوس یا زمان آزاد را انتخاب کنید و شروع را بزنید؛ استراحت‌ها می‌توانند خودکار بیایند. در تنظیمات می‌توانید صدای پایان را انتخاب کنید، «مزاحم نشوید» را هنگام تمرکز روشن کنید و صداهای طبیعت را با هر جلسه پخش کنید.';
+      'پومودورو، شمارش معکوس یا زمان آزاد را انتخاب کنید و شروع را بزنید؛ استراحت‌ها می‌توانند خودکار بیایند. در صفحهٔ تمرکز، زیر برنامهٔ جلسه‌ها، صدای پایان و صداهای طبیعت هر جلسه را انتخاب کنید. «مزاحم نشوید» هنگام تمرکز را در تنظیمات روشن کنید.';
 
   @override
   String get faqSoundsQ => 'می‌توانم صداهای طبیعت را ترکیب کنم؟';
@@ -4945,19 +4917,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get focusCalmPacingHint => 'فقط دقیقه‌های کامل و حلقه، بدون ثانیه‌شمار';
 
   @override
-  String get focusFlipHint => 'برای شروع، گوشی را رو به پایین بگذارید';
-
-  @override
   String get focusImmersive => 'حالت غوطه‌ور';
-
-  @override
-  String get focusImmersiveBlack => 'سیاه خالص (صرفه‌جویی باتری)';
-
-  @override
-  String get focusFlipToFocus => 'برگرداندن برای تمرکز';
-
-  @override
-  String get focusFlipToFocusHint => 'در حالت غوطه‌ور: رو به پایین شروع می‌کند، برداشتن مکث می‌کند';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5120,4 +5080,287 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'طلا';
+
+  @override
+  String get gameSentenceTitle => 'جمله را کامل کنید';
+
+  @override
+  String get gameNeedSentences =>
+      'برای بازی کردن این بازی، دست‌کم 4 کارت اضافه کنید که جملهٔ مثالشان شامل کلمه باشد.';
+
+  @override
+  String get gameStatsTitle => 'بازی‌ها';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count دور',
+      one: '$count دور',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'بازی‌ها چیستند؟';
+
+  @override
+  String get faqGamesA =>
+      'شش بازی بدون دست زدن به برنامهٔ مرورتان، یک دسته را تمرین می‌دهند. دور روزانه سخت‌ترین کارت‌های همهٔ دسته‌ها را ترکیب می‌کند. مدال‌ها بهترین نتیجه را نشان می‌دهند: برنز 60%، نقره 80%، طلا 95%.';
+
+  @override
+  String get inviteFriendTitle => 'دعوت از دوست';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'در «$game» از $total تا، $right تا درست زدم. می‌توانی مرا ببری؟';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'دور روزانه آماده است';
+
+  @override
+  String get notifDailyRoundBody => 'یک بازی کوتاه کلماتتان را تازه نگه می‌دارد.';
+
+  @override
+  String get settingsDailyRoundReminder => 'یادآور دور روزانه';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'روزی یک بار، فقط وقتی 4 کارت برای بازی وجود دارد. به‌طور پیش‌فرض خاموش است.';
+
+  @override
+  String get packTopicHome => 'خانه';
+
+  @override
+  String get packTopicLife => 'زندگی';
+
+  @override
+  String get packTopicStudy => 'تحصیل';
+
+  @override
+  String get packTopicWorld => 'جهان';
+
+  @override
+  String get packTopicStudyWork => 'تحصیل و کار';
+
+  @override
+  String get packTopicDailyLife => 'زندگی روزمره';
+
+  @override
+  String get packTopicBasics => 'مبانی';
+
+  @override
+  String get packTopicAdvanced => 'موضوعات پیشرفته';
+
+  @override
+  String get packTopicTravel => 'سفر';
+
+  @override
+  String get packTopicWork => 'کار';
+
+  @override
+  String get packTopicHealth => 'سلامت';
+
+  @override
+  String get packTopicCareerTravel => 'شغل و سفر';
+
+  @override
+  String get packTopicSocietyTech => 'جامعه و فناوری';
+
+  @override
+  String get packTopicFoodDrink => 'غذا و نوشیدنی';
+
+  @override
+  String get notifBriefTitle => 'روز شما';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'کارهای امروز: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'کارت‌های مرور: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'نماز بعدی: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'خلاصهٔ صبح';
+
+  @override
+  String get settingsMorningBriefHint => 'کارهای امروز، کارت‌های مرور و نماز بعدی در یک اعلان';
+
+  @override
+  String get settingsMorningBriefTime => 'زمان خلاصه';
+
+  @override
+  String get reviewTrickyWord => 'واژهٔ دشوار';
+
+  @override
+  String get reviewCalmVisuals => 'آسایش چشم';
+
+  @override
+  String get reviewTravelMode => 'حالت سفر';
+
+  @override
+  String get engagePromptTitle => 'آیا Deep Focus به شما کمک می‌کند؟';
+
+  @override
+  String get engagePromptBody =>
+      'اگر در درس خواندن به شما کمک می‌کند، یک امتیاز سریع یا اشتراک‌گذاری با دوستی برایمان ارزشمند است.';
+
+  @override
+  String get engageRate => 'امتیاز دادن به برنامه';
+
+  @override
+  String get engageDone => 'دیگر نپرس';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'همین حالا یک جلسه تمرکز $minutes دقیقه‌ای بدون حواس‌پرتی در Deep Focus تمام کردم 🎯\nتایمر مطالعه، فلش‌کارت هوشمند و برنامه‌ریز روزانه، بدون نیاز به اینترنت:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'با Deep Focus هوشمندانه‌تر درس می‌خوانم — تایمر پومودورو، فلش‌کارت هوشمند و کارها در یک برنامهٔ آرام و بدون اینترنت 📚✨\nرایگان در Google Play امتحان کنید:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'در Deep Focus به رکورد $days روز مطالعهٔ پیاپی رسیدم 📚✨\nعادت تمرکز خود را رایگان بسازید:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'یادداشت‌های مطالعه‌ام را که با Deep Focus ساخته‌ام به اشتراک می‌گذارم 📖💡\nرایگان از Google Play دانلود کنید و بدون اینترنت هوشمندانه‌تر درس بخوانید:';
+
+  @override
+  String get engageShareChallenge =>
+      'چالش مطالعهٔ امروز: چند دقیقه تمرکز می‌توانید انجام دهید؟ ⏱️🚀\nبا من در Deep Focus همراه شوید (تایمر و فلش‌کارت رایگان و آفلاین):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'نشان «$badge» را در Deep Focus گرفتم 🏅\nعادت تمرکز خود را رایگان بسازید:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days روز مطالعهٔ پیاپی!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 ساعت تمرکز';
+
+  @override
+  String get engageBadgeCards => 'مرور 100 کارت';
+
+  @override
+  String get engageInviteStudy => 'دوستی را برای مطالعهٔ همراه دعوت کنید';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'این هفته $time با Deep Focus متمرکز مطالعه کردم 📚✨\nعادت تمرکز را رایگان بساز:';
+  }
+
+  @override
+  String get flashSubtitle => 'کارت‌هایت را مرتب کن و هوشمندانه یاد بگیر';
+
+  @override
+  String get tasksAddNewButton => 'افزودن کار جدید';
+
+  @override
+  String get focusReset => 'بازنشانی';
+
+  @override
+  String backupLast(String when) {
+    return 'آخرین پشتیبان: $when';
+  }
+
+  @override
+  String get backupTitle => 'پشتیبان‌گیری از اطلاعات من';
+
+  @override
+  String get backupDesc => 'یک نسخه از همه‌چیز. رمز عبور اختیاری است.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'اختیاری. برای بدون رمز خالی بگذارید، یا دست‌کم $count نویسه وارد کنید. رمز گم‌شده قابل بازیابی نیست.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'با Deep Focus روزم را برنامه‌ریزی می‌کنم — کارها و تایمر آرام تمرکز در یک برنامهٔ ساده ✅\nرایگان در Google Play امتحان کنید:';
+
+  @override
+  String get engageShareGoals =>
+      'با Deep Focus به هدف‌هایم نزدیک می‌شوم — گام‌های کوچک که آرام پیگیری می‌شوند 🎯\nرایگان در Google Play امتحان کنید:';
+
+  @override
+  String get engageShareSounds =>
+      'در Deep Focus با صداهای آرام طبیعت تمرکز می‌کنم — باران، موج دریا و پرندگان جنگل 🌿\nرایگان در Google Play امتحان کنید:';
+
+  @override
+  String get pairTitle => 'جفت زبان';
+
+  @override
+  String get pairLearn => 'در حال یادگیری';
+
+  @override
+  String get pairMine => 'زبان من';
+
+  @override
+  String get pairSwap => 'جابه‌جایی زبان‌ها';
+
+  @override
+  String get sectionsMyWords => 'واژه‌های من';
+
+  @override
+  String get sectionsBrowse => 'بخش‌ها';
+
+  @override
+  String get sectionsAll => 'همه واژه‌ها';
+
+  @override
+  String get sectionsAsCards => 'نمایش به‌صورت کارت';
+
+  @override
+  String get sectionsAsList => 'نمایش به‌صورت فهرست';
+
+  @override
+  String get sectionsNew => 'بخش جدید';
+
+  @override
+  String get sectionsName => 'نام بخش';
+
+  @override
+  String get sectionsHidden => 'بخش‌های پنهان';
+
+  @override
+  String get sectionsHide => 'پنهان کردن';
+
+  @override
+  String get sectionsRename => 'تغییر نام';
+
+  @override
+  String get sectionsMerge => 'ادغام در…';
+
+  @override
+  String get sectionsMove => 'انتقال به بخش';
+
+  @override
+  String get sectionsStudyThis => 'مطالعهٔ این بخش';
+
+  @override
+  String get sectionsStudyAll => 'مطالعهٔ همه';
+
+  @override
+  String get sectionsEmpty => 'هنوز چیزی اینجا نیست';
+
+  @override
+  String get sectionsShowStats => 'نمایش آمار در بالا';
 }

@@ -22,9 +22,6 @@ class AppLocalizationsEt extends AppLocalizations {
   String get navFocus => 'Fookus';
 
   @override
-  String get navCalendar => 'Kalender';
-
-  @override
   String get navSpaces => 'Ruumid';
 
   @override
@@ -405,9 +402,6 @@ class AppLocalizationsEt extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Tsükkel $current/$total';
   }
-
-  @override
-  String get focusSkipBreak => 'Jäta paus vahele';
 
   @override
   String get focusStartBreak => 'Alusta pausi';
@@ -1742,12 +1736,6 @@ class AppLocalizationsEt extends AppLocalizations {
       'Teie andmeid hoitakse ainult selles seadmes ja need on krüpteeritud. Kontot, analüütikat ega jälgimist pole.';
 
   @override
-  String get backupTitle => 'Varunda minu andmed';
-
-  @override
-  String get backupDesc => 'Koopia kõigest. Parool on valikuline.';
-
-  @override
   String get settingsRestore => 'Taasta varukoopiast';
 
   @override
@@ -1778,11 +1766,6 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Kinnitage parool';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Valikuline. Jäta tühjaks, kui parooli ei soovi, või kasuta vähemalt $count märki. Kaotatud parooli ei saa taastada.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Paroolid ei kattu';
@@ -2300,11 +2283,6 @@ class AppLocalizationsEt extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count korrata';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count uut';
   }
 
   @override
@@ -3275,12 +3253,6 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'Rakenduse keel';
-
-  @override
-  String get speechFrontLanguage => 'Esikülje keel';
-
-  @override
-  String get speechBackLanguage => 'Tagakülje keel';
 
   @override
   String get speechRepeat => 'Korda iga ettelugemist';
@@ -4326,7 +4298,7 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Valige Pomodoro, pöördloendus või vaba aeg ja vajutage „Alusta”; pausid võivad järgneda automaatselt. Seadetes saate valida lõpuheli, lülitada fookuse ajaks sisse režiimi „Ära sega” ja mängida igas seansis loodushelisid.';
+      'Valige Pomodoro, pöördloendus või vaba aeg ja vajutage „Alusta”; pausid võivad järgneda automaatselt. Fookuse ekraanil seansiplaani all valite lõpuheli ja iga seansi loodushelid. Režiimi „Ära sega” fookuse ajaks lülitate sisse seadetes.';
 
   @override
   String get faqSoundsQ => 'Kas saan loodushelisid segada?';
@@ -4921,20 +4893,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get focusCalmPacingHint => 'Ainult täisminutid ja ring, ilma tiksuvate sekunditeta';
 
   @override
-  String get focusFlipHint => 'Alustamiseks pöörake telefon ekraaniga alla';
-
-  @override
   String get focusImmersive => 'Süvenemisrežiim';
-
-  @override
-  String get focusImmersiveBlack => 'Puhas must (säästab akut)';
-
-  @override
-  String get focusFlipToFocus => 'Pööra fookuseks';
-
-  @override
-  String get focusFlipToFocusHint =>
-      'Süvenemisrežiimis: ekraaniga alla alustab, ülestõstmine peatab';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5098,4 +5057,288 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Kuld';
+
+  @override
+  String get gameSentenceTitle => 'Täienda lause';
+
+  @override
+  String get gameNeedSentences =>
+      'Selle mängu mängimiseks lisa vähemalt 4 kaarti, mille näitelause sisaldab sõna.';
+
+  @override
+  String get gameStatsTitle => 'Mängud';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count vooru',
+      one: '1 voor',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Mis mängud need on?';
+
+  @override
+  String get faqGamesA =>
+      'Kuus mängu harjutavad pakki, ilma et need puudutaksid sinu kordamisgraafikut. Päevane voor segab kõigi pakkide raskeimad kaardid. Medalid näitavad parimat tulemust: pronks 60%, hõbe 80%, kuld 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Kutsu sõber';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Sain mängus \"$game\" $right $total-st. Kas suudad mind võita?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Päevane voor on valmis';
+
+  @override
+  String get notifDailyRoundBody => 'Lühike mäng hoiab sõnad värskena.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Päevase vooru meeldetuletus';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Kord päevas, ainult kui mängimiseks on 4 kaarti. Vaikimisi väljas.';
+
+  @override
+  String get packTopicHome => 'Kodu';
+
+  @override
+  String get packTopicLife => 'Elu';
+
+  @override
+  String get packTopicStudy => 'Õppimine';
+
+  @override
+  String get packTopicWorld => 'Maailm';
+
+  @override
+  String get packTopicStudyWork => 'Õppimine ja töö';
+
+  @override
+  String get packTopicDailyLife => 'Igapäevaelu';
+
+  @override
+  String get packTopicBasics => 'Põhitõed';
+
+  @override
+  String get packTopicAdvanced => 'Edasijõudnute teemad';
+
+  @override
+  String get packTopicTravel => 'Reisimine';
+
+  @override
+  String get packTopicWork => 'Töö';
+
+  @override
+  String get packTopicHealth => 'Tervis';
+
+  @override
+  String get packTopicCareerTravel => 'Karjäär ja reisimine';
+
+  @override
+  String get packTopicSocietyTech => 'Ühiskond ja tehnoloogia';
+
+  @override
+  String get packTopicFoodDrink => 'Toit ja jook';
+
+  @override
+  String get notifBriefTitle => 'Sinu päev';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Tänased ülesanded: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Kordamist ootavad kaardid: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Järgmine palve: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Hommikune kokkuvõte';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Tänased ülesanded, kordamist ootavad kaardid ja järgmine palve ühes teates';
+
+  @override
+  String get settingsMorningBriefTime => 'Kokkuvõtte aeg';
+
+  @override
+  String get reviewTrickyWord => 'Raske sõna';
+
+  @override
+  String get reviewCalmVisuals => 'Silmade mugavus';
+
+  @override
+  String get reviewTravelMode => 'Reisirežiim';
+
+  @override
+  String get engagePromptTitle => 'Kas Deep Focus aitab sind?';
+
+  @override
+  String get engagePromptBody =>
+      'Kui see aitab õppida, tähendab kiire hinnang või jagamine sõbraga meile palju.';
+
+  @override
+  String get engageRate => 'Hinda rakendust';
+
+  @override
+  String get engageDone => 'Ära enam küsi';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Lõpetasin just Deep Focusis $minutes-minutilise häirimatu keskendumisseansi 🎯\nÕpitaimer, nutikad kaardid ja päevaplaneerija ka ilma internetita:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Õpin targemini Deep Focusiga — Pomodoro taimer ilma internetita, nutikad kaardid ja ülesanded ühes rahulikus rakenduses 📚✨\nProovi tasuta Google Plays:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Saavutasin Deep Focusis $days päeva õppeseeria 📚✨\nLoo keskendumisharjumus tasuta:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Jagan oma õppemärkmeid, mis on tehtud Deep Focusiga 📖💡\nLae tasuta alla Google Playst ja õpi nutikamalt ilma internetita:';
+
+  @override
+  String get engageShareChallenge =>
+      'Tänane õppeväljakutse: mitu minutit keskendumist sa suudad? ⏱️🚀\nLiitu minuga Deep Focusis (tasuta offline-taimer ja kaardid):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Teenisin Deep Focusis märgi „$badge“ 🏅\nLoo keskendumisharjumus tasuta:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days päeva õppeseeria!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 tundi keskendumist';
+
+  @override
+  String get engageBadgeCards => '100 kaarti kordatud';
+
+  @override
+  String get engageInviteStudy => 'Kutsu sõber koos õppima';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Sel nädalal keskendusin Deep Focusiga $time 📚✨\nLoo keskendumisharjumus tasuta:';
+  }
+
+  @override
+  String get flashSubtitle => 'Korrasta oma kaardid ja õpi nutikalt';
+
+  @override
+  String get tasksAddNewButton => 'Lisa uus ülesanne';
+
+  @override
+  String get focusReset => 'Lähtesta';
+
+  @override
+  String backupLast(String when) {
+    return 'Viimane varukoopia: $when';
+  }
+
+  @override
+  String get backupTitle => 'Varunda minu andmed';
+
+  @override
+  String get backupDesc => 'Koopia kõigest. Parool on valikuline.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Valikuline. Jäta tühjaks, kui parooli ei soovi, või kasuta vähemalt $count märki. Kaotatud parooli ei saa taastada.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Planeerin oma päeva Deep Focusiga — ülesanded ja rahulik fookustaimer ühes lihtsas rakenduses ✅\nProovi tasuta Google Plays:';
+
+  @override
+  String get engageShareGoals =>
+      'Liigun oma eesmärkide poole Deep Focusiga — väikesed sammud, rahulikult jälgitud 🎯\nProovi tasuta Google Plays:';
+
+  @override
+  String get engageShareSounds =>
+      'Keskendun Deep Focusis rahulike loodushelidega — vihm, merelained ja metsalinnud 🌿\nProovi tasuta Google Plays:';
+
+  @override
+  String get pairTitle => 'Keelepaar';
+
+  @override
+  String get pairLearn => 'Õpin';
+
+  @override
+  String get pairMine => 'Minu keel';
+
+  @override
+  String get pairSwap => 'Vaheta keeled';
+
+  @override
+  String get sectionsMyWords => 'Minu sõnad';
+
+  @override
+  String get sectionsBrowse => 'Jaotised';
+
+  @override
+  String get sectionsAll => 'Kõik sõnad';
+
+  @override
+  String get sectionsAsCards => 'Näita kaartidena';
+
+  @override
+  String get sectionsAsList => 'Näita loendina';
+
+  @override
+  String get sectionsNew => 'Uus jaotis';
+
+  @override
+  String get sectionsName => 'Jaotise nimi';
+
+  @override
+  String get sectionsHidden => 'Peidetud jaotised';
+
+  @override
+  String get sectionsHide => 'Peida';
+
+  @override
+  String get sectionsRename => 'Nimeta ümber';
+
+  @override
+  String get sectionsMerge => 'Ühenda…';
+
+  @override
+  String get sectionsMove => 'Teisalda jaotisse';
+
+  @override
+  String get sectionsStudyThis => 'Õpi seda jaotist';
+
+  @override
+  String get sectionsStudyAll => 'Õpi kõike';
+
+  @override
+  String get sectionsEmpty => 'Siin pole veel midagi';
+
+  @override
+  String get sectionsShowStats => 'Näita statistikat üleval';
 }

@@ -22,9 +22,6 @@ class AppLocalizationsSk extends AppLocalizations {
   String get navFocus => 'Sústredenie';
 
   @override
-  String get navCalendar => 'Kalendár';
-
-  @override
   String get navSpaces => 'Priestory';
 
   @override
@@ -408,9 +405,6 @@ class AppLocalizationsSk extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Kolo $current z $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Preskočiť prestávku';
 
   @override
   String get focusStartBreak => 'Začať prestávku';
@@ -1784,12 +1778,6 @@ class AppLocalizationsSk extends AppLocalizations {
       'Vaše údaje sú uložené len v tomto zariadení a sú šifrované. Žiadny účet, žiadna analytika ani sledovanie.';
 
   @override
-  String get backupTitle => 'Zálohovať moje údaje';
-
-  @override
-  String get backupDesc => 'Kópia všetkého. Heslo je voliteľné.';
-
-  @override
   String get settingsRestore => 'Obnoviť zo zálohy';
 
   @override
@@ -1820,11 +1808,6 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Potvrďte heslo';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Voliteľné. Nechajte prázdne pre zálohu bez hesla alebo zadajte aspoň $count znakov. Stratené heslo sa nedá obnoviť.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Heslá sa nezhodujú';
@@ -2350,11 +2333,6 @@ class AppLocalizationsSk extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count na opakovanie';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count nových';
   }
 
   @override
@@ -3337,12 +3315,6 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'Jazyk aplikácie';
-
-  @override
-  String get speechFrontLanguage => 'Jazyk prednej strany';
-
-  @override
-  String get speechBackLanguage => 'Jazyk zadnej strany';
 
   @override
   String get speechRepeat => 'Opakovať každé čítanie';
@@ -4396,7 +4368,7 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Vyberte Pomodoro, odpočítavanie alebo voľný čas a stlačte Spustiť; prestávky môžu nasledovať automaticky. V Nastaveniach môžete zvoliť zvuk na konci, zapnúť Nerušiť počas sústredenia a púšťať pri každom sedení zvuky prírody.';
+      'Vyberte Pomodoro, odpočítavanie alebo voľný čas a stlačte Spustiť; prestávky môžu nasledovať automaticky. Na obrazovke sústredenia pod plánom sedení zvolíte zvuk na konci a zvuky prírody pre každé sedenie. Nerušiť počas sústredenia zapnete v Nastaveniach.';
 
   @override
   String get faqSoundsQ => 'Môžem miešať zvuky prírody?';
@@ -4996,20 +4968,7 @@ class AppLocalizationsSk extends AppLocalizations {
   String get focusCalmPacingHint => 'Len celé minúty a kruh, žiadne tikajúce sekundy';
 
   @override
-  String get focusFlipHint => 'Otočte telefón displejom nadol a začnite';
-
-  @override
   String get focusImmersive => 'Pohlcujúci režim';
-
-  @override
-  String get focusImmersiveBlack => 'Čisto čierna (šetrí batériu)';
-
-  @override
-  String get focusFlipToFocus => 'Otočiť a sústrediť sa';
-
-  @override
-  String get focusFlipToFocusHint =>
-      'V pohlcujúcom režime: displej nadol spustí, zdvihnutie pozastaví';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5173,4 +5132,288 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Zlato';
+
+  @override
+  String get gameSentenceTitle => 'Doplň vetu';
+
+  @override
+  String get gameNeedSentences =>
+      'Ak chceš hrať túto hru, pridaj aspoň 4 kartičky, ktorých príklad obsahuje dané slovo.';
+
+  @override
+  String get gameStatsTitle => 'Hry';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count kôl',
+      one: '1 kolo',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Aké sú hry?';
+
+  @override
+  String get faqGamesA =>
+      'Šesť hier precvičuje sadu bez zásahu do plánu opakovania. Denné kolo mieša najťažšie kartičky zo všetkých sád. Medaily ukazujú najlepší výsledok: bronz 60 %, striebro 80 %, zlato 95 %.';
+
+  @override
+  String get inviteFriendTitle => 'Pozvi priateľa';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'V \"$game\" som mal $right z $total. Porazíš ma?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Denné kolo je pripravené';
+
+  @override
+  String get notifDailyRoundBody => 'Krátka hra udrží tvoje slovíčka sviežimi.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Pripomienka denného kola';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Raz denne, len keď sa dá hrať so 4 kartičkami. Predvolene vypnuté.';
+
+  @override
+  String get packTopicHome => 'Domov';
+
+  @override
+  String get packTopicLife => 'Život';
+
+  @override
+  String get packTopicStudy => 'Štúdium';
+
+  @override
+  String get packTopicWorld => 'Svet';
+
+  @override
+  String get packTopicStudyWork => 'Štúdium a práca';
+
+  @override
+  String get packTopicDailyLife => 'Každodenný život';
+
+  @override
+  String get packTopicBasics => 'Základy';
+
+  @override
+  String get packTopicAdvanced => 'Pokročilé témy';
+
+  @override
+  String get packTopicTravel => 'Cestovanie';
+
+  @override
+  String get packTopicWork => 'Práca';
+
+  @override
+  String get packTopicHealth => 'Zdravie';
+
+  @override
+  String get packTopicCareerTravel => 'Kariéra a cestovanie';
+
+  @override
+  String get packTopicSocietyTech => 'Spoločnosť a technológie';
+
+  @override
+  String get packTopicFoodDrink => 'Jedlo a pitie';
+
+  @override
+  String get notifBriefTitle => 'Váš deň';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Úlohy na dnes: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Karty na opakovanie: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Ďalšia modlitba: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Ranný prehľad';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Dnešné úlohy, karty na opakovanie a ďalšia modlitba v jednom upozornení';
+
+  @override
+  String get settingsMorningBriefTime => 'Čas prehľadu';
+
+  @override
+  String get reviewTrickyWord => 'Ťažké slovo';
+
+  @override
+  String get reviewCalmVisuals => 'Pohodlie pre oči';
+
+  @override
+  String get reviewTravelMode => 'Cestovný režim';
+
+  @override
+  String get engagePromptTitle => 'Pomáha vám Deep Focus?';
+
+  @override
+  String get engagePromptBody =>
+      'Ak vám pomáha pri učení, rýchle hodnotenie alebo zdieľanie s priateľom pre nás veľa znamená.';
+
+  @override
+  String get engageRate => 'Ohodnotiť aplikáciu';
+
+  @override
+  String get engageDone => 'Už sa nepýtať';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Práve som dokončil(a) $minutes-minútovú sústredenú reláciu bez vyrušení v Deep Focus 🎯\nČasovač na učenie, inteligentné kartičky a plánovač aj offline:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Učím sa múdrejšie s Deep Focus — offline Pomodoro časovač, inteligentné kartičky a úlohy v jednej pokojnej aplikácii 📚✨\nVyskúšajte zadarmo v Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Dosiahol(a) som $days-dňovú sériu učenia v Deep Focus 📚✨\nVybuduj si návyk sústredenia zadarmo:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Zdieľam svoje študijné poznámky vytvorené v Deep Focus 📖💡\nStiahni zadarmo z Google Play a uč sa múdrejšie offline:';
+
+  @override
+  String get engageShareChallenge =>
+      'Dnešná študijná výzva: koľko minút sústredenia zvládneš? ⏱️🚀\nPridaj sa ku mne v Deep Focus (zadarmo offline časovač a kartičky):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Získal(a) som odznak „$badge“ v Deep Focus 🏅\nVybuduj si návyk sústredenia zadarmo:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days-dňová séria učenia!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 hodín sústredenia';
+
+  @override
+  String get engageBadgeCards => '100 zopakovaných kartičiek';
+
+  @override
+  String get engageInviteStudy => 'Pozvi kamaráta, aby ste sa učili spolu';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Tento týždeň som sa sústredil(a) $time s Deep Focus 📚✨\nVybuduj si návyk sústredenia zadarmo:';
+  }
+
+  @override
+  String get flashSubtitle => 'Usporiadaj si karty a uč sa múdro';
+
+  @override
+  String get tasksAddNewButton => 'Pridať novú úlohu';
+
+  @override
+  String get focusReset => 'Obnoviť';
+
+  @override
+  String backupLast(String when) {
+    return 'Posledná záloha: $when';
+  }
+
+  @override
+  String get backupTitle => 'Zálohovať moje údaje';
+
+  @override
+  String get backupDesc => 'Kópia všetkého. Heslo je voliteľné.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Voliteľné. Nechajte prázdne pre zálohu bez hesla alebo zadajte aspoň $count znakov. Stratené heslo sa nedá obnoviť.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Plánujem deň s Deep Focus — úlohy a pokojný časovač sústredenia v jednej jednoduchej aplikácii ✅\nVyskúšajte zadarmo v Google Play:';
+
+  @override
+  String get engageShareGoals =>
+      'Mierim k svojim cieľom s Deep Focus — malé kroky, pokojne sledované 🎯\nVyskúšajte zadarmo v Google Play:';
+
+  @override
+  String get engageShareSounds =>
+      'Sústredím sa na pokojné zvuky prírody v Deep Focus — dážď, morské vlny a lesné vtáky 🌿\nVyskúšajte zadarmo v Google Play:';
+
+  @override
+  String get pairTitle => 'Jazykový pár';
+
+  @override
+  String get pairLearn => 'Učím sa';
+
+  @override
+  String get pairMine => 'Môj jazyk';
+
+  @override
+  String get pairSwap => 'Vymeniť jazyky';
+
+  @override
+  String get sectionsMyWords => 'Moje slovíčka';
+
+  @override
+  String get sectionsBrowse => 'Sekcie';
+
+  @override
+  String get sectionsAll => 'Všetky slovíčka';
+
+  @override
+  String get sectionsAsCards => 'Zobraziť ako karty';
+
+  @override
+  String get sectionsAsList => 'Zobraziť ako zoznam';
+
+  @override
+  String get sectionsNew => 'Nová sekcia';
+
+  @override
+  String get sectionsName => 'Názov sekcie';
+
+  @override
+  String get sectionsHidden => 'Skryté sekcie';
+
+  @override
+  String get sectionsHide => 'Skryť';
+
+  @override
+  String get sectionsRename => 'Premenovať';
+
+  @override
+  String get sectionsMerge => 'Zlúčiť s…';
+
+  @override
+  String get sectionsMove => 'Presunúť do sekcie';
+
+  @override
+  String get sectionsStudyThis => 'Učiť sa túto sekciu';
+
+  @override
+  String get sectionsStudyAll => 'Učiť sa všetko';
+
+  @override
+  String get sectionsEmpty => 'Zatiaľ tu nič nie je';
+
+  @override
+  String get sectionsShowStats => 'Zobraziť štatistiky hore';
 }

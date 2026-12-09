@@ -22,9 +22,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get navFocus => 'Focus';
 
   @override
-  String get navCalendar => 'Calendar';
-
-  @override
   String get navSpaces => 'Spaces';
 
   @override
@@ -405,9 +402,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Cycle $current of $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Skip break';
 
   @override
   String get focusStartBreak => 'Start break';
@@ -1737,12 +1731,6 @@ class AppLocalizationsEn extends AppLocalizations {
       'Your data is stored only on this device and encrypted. There is no account, no analytics and no tracking.';
 
   @override
-  String get backupTitle => 'Back up my data';
-
-  @override
-  String get backupDesc => 'A copy of everything. A password is optional.';
-
-  @override
   String get settingsRestore => 'Restore from backup';
 
   @override
@@ -1773,11 +1761,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Confirm password';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Optional. Leave empty for no password, or use at least $count characters. A lost password cannot be recovered.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Passwords do not match';
@@ -2294,11 +2277,6 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count due';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count new';
   }
 
   @override
@@ -3264,12 +3242,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'App language';
-
-  @override
-  String get speechFrontLanguage => 'Front language';
-
-  @override
-  String get speechBackLanguage => 'Back language';
 
   @override
   String get speechRepeat => 'Repeat each reading';
@@ -4312,7 +4284,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Choose Pomodoro, a countdown or open time and press Start; breaks can follow automatically. In Settings you can pick the end sound, turn on Do Not Disturb while focusing, and play your nature sounds with each session.';
+      'Choose Pomodoro, a countdown or open time and press Start; breaks can follow automatically. On the Focus screen, below the session plan, pick the end sound and the nature sounds for each session. Turn on Do Not Disturb while focusing in Settings.';
 
   @override
   String get faqSoundsQ => 'Can I mix nature sounds?';
@@ -4908,19 +4880,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get focusCalmPacingHint => 'Whole minutes and the ring only, no ticking seconds';
 
   @override
-  String get focusFlipHint => 'Turn the phone face down to start';
-
-  @override
   String get focusImmersive => 'Immersive mode';
-
-  @override
-  String get focusImmersiveBlack => 'Pure black (saves battery)';
-
-  @override
-  String get focusFlipToFocus => 'Flip to focus';
-
-  @override
-  String get focusFlipToFocusHint => 'In immersive mode: face down starts, picking it up pauses';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5084,6 +5044,290 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Gold';
+
+  @override
+  String get gameSentenceTitle => 'Complete the sentence';
+
+  @override
+  String get gameNeedSentences =>
+      'Add at least 4 cards whose example sentence contains the word to play this game.';
+
+  @override
+  String get gameStatsTitle => 'Games';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count rounds',
+      one: '1 round',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'What are the games?';
+
+  @override
+  String get faqGamesA =>
+      'Six games practise a deck without touching your review schedule. The Daily round mixes the hardest cards of all decks. Medals show your best score: bronze 60%, silver 80%, gold 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Invite a friend';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'I got $right of $total in \"$game\". Can you beat me?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Daily round is ready';
+
+  @override
+  String get notifDailyRoundBody => 'A short game keeps your words fresh.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Daily round reminder';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Once a day, only when 4 cards can be played. Off by default.';
+
+  @override
+  String get packTopicHome => 'Home';
+
+  @override
+  String get packTopicLife => 'Life';
+
+  @override
+  String get packTopicStudy => 'Study';
+
+  @override
+  String get packTopicWorld => 'World';
+
+  @override
+  String get packTopicStudyWork => 'Study and work';
+
+  @override
+  String get packTopicDailyLife => 'Daily life';
+
+  @override
+  String get packTopicBasics => 'Basics';
+
+  @override
+  String get packTopicAdvanced => 'Advanced topics';
+
+  @override
+  String get packTopicTravel => 'Travel';
+
+  @override
+  String get packTopicWork => 'Work';
+
+  @override
+  String get packTopicHealth => 'Health';
+
+  @override
+  String get packTopicCareerTravel => 'Career and travel';
+
+  @override
+  String get packTopicSocietyTech => 'Society and technology';
+
+  @override
+  String get packTopicFoodDrink => 'Food and drink';
+
+  @override
+  String get notifBriefTitle => 'Your day';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Tasks today: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Cards due: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Next prayer: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Morning summary';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Today\'s tasks, due cards and the next prayer in one note';
+
+  @override
+  String get settingsMorningBriefTime => 'Summary time';
+
+  @override
+  String get reviewTrickyWord => 'Tricky word';
+
+  @override
+  String get reviewCalmVisuals => 'Visual comfort';
+
+  @override
+  String get reviewTravelMode => 'Travel mode';
+
+  @override
+  String get engagePromptTitle => 'Enjoying Deep Focus?';
+
+  @override
+  String get engagePromptBody =>
+      'If it helps your study, a quick rating or a share with a friend means a lot.';
+
+  @override
+  String get engageRate => 'Rate the app';
+
+  @override
+  String get engageDone => 'Don\'t ask again';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Just completed a $minutes-minute distraction-free focus session on Deep Focus 🎯\nOffline study timer, smart flashcards & daily planner:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Studying smarter with Deep Focus — offline Pomodoro timer, smart flashcards & tasks in one calm app 📚✨\nTry it free on Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Hit a $days-day study streak on Deep Focus 📚✨\nBuild your focus habit free:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Sharing my study notes made with Deep Focus 📖💡\nDownload free on Google Play and study smarter offline:';
+
+  @override
+  String get engageShareChallenge =>
+      'Today\'s study challenge: how many focused minutes can you complete? ⏱️🚀\nJoin me on Deep Focus (free offline timer & flashcards):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Earned the “$badge” badge on Deep Focus 🏅\nBuild your focus habit free:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days-day study streak!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 hours of focus';
+
+  @override
+  String get engageBadgeCards => '100 cards reviewed';
+
+  @override
+  String get engageInviteStudy => 'Invite a friend to study with you';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'This week I focused $time on Deep Focus 📚✨\nBuild your focus habit free:';
+  }
+
+  @override
+  String get flashSubtitle => 'Organize your cards and learn smart';
+
+  @override
+  String get tasksAddNewButton => 'Add new task';
+
+  @override
+  String get focusReset => 'Reset';
+
+  @override
+  String backupLast(String when) {
+    return 'Last backup: $when';
+  }
+
+  @override
+  String get backupTitle => 'Back up my data';
+
+  @override
+  String get backupDesc => 'A copy of everything. A password is optional.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Optional. Leave empty for no password, or use at least $count characters. A lost password cannot be recovered.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Planning my day with Deep Focus — tasks and a calm focus timer in one simple app ✅\nTry it free on Google Play:';
+
+  @override
+  String get engageShareGoals =>
+      'Working toward my goals with Deep Focus — small steps, tracked calmly 🎯\nTry it free on Google Play:';
+
+  @override
+  String get engageShareSounds =>
+      'Focusing with calm nature sounds on Deep Focus — rain, ocean waves and forest birds 🌿\nTry it free on Google Play:';
+
+  @override
+  String get pairTitle => 'Language pair';
+
+  @override
+  String get pairLearn => 'I\'m learning';
+
+  @override
+  String get pairMine => 'My language';
+
+  @override
+  String get pairSwap => 'Swap languages';
+
+  @override
+  String get sectionsMyWords => 'My words';
+
+  @override
+  String get sectionsBrowse => 'Sections';
+
+  @override
+  String get sectionsAll => 'All words';
+
+  @override
+  String get sectionsAsCards => 'Show as cards';
+
+  @override
+  String get sectionsAsList => 'Show as list';
+
+  @override
+  String get sectionsNew => 'New section';
+
+  @override
+  String get sectionsName => 'Section name';
+
+  @override
+  String get sectionsHidden => 'Hidden sections';
+
+  @override
+  String get sectionsHide => 'Hide';
+
+  @override
+  String get sectionsRename => 'Rename';
+
+  @override
+  String get sectionsMerge => 'Merge into…';
+
+  @override
+  String get sectionsMove => 'Move to section';
+
+  @override
+  String get sectionsStudyThis => 'Study this section';
+
+  @override
+  String get sectionsStudyAll => 'Study all';
+
+  @override
+  String get sectionsEmpty => 'Nothing here yet';
+
+  @override
+  String get sectionsShowStats => 'Show statistics on top';
 }
 
 /// The translations for English, as used in the United Kingdom (`en_GB`).

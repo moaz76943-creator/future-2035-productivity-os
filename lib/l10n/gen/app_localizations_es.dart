@@ -22,9 +22,6 @@ class AppLocalizationsEs extends AppLocalizations {
   String get navFocus => 'Concentración';
 
   @override
-  String get navCalendar => 'Calendario';
-
-  @override
   String get navSpaces => 'Espacios';
 
   @override
@@ -406,9 +403,6 @@ class AppLocalizationsEs extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Ciclo $current de $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Omitir descanso';
 
   @override
   String get focusStartBreak => 'Iniciar descanso';
@@ -1747,12 +1741,6 @@ class AppLocalizationsEs extends AppLocalizations {
       'Tus datos se guardan solo en este dispositivo y están cifrados. Sin cuenta, sin analíticas y sin rastreo.';
 
   @override
-  String get backupTitle => 'Hacer copia de seguridad de mis datos';
-
-  @override
-  String get backupDesc => 'Una copia de todo. La contraseña es opcional.';
-
-  @override
   String get settingsRestore => 'Restaurar desde copia de seguridad';
 
   @override
@@ -1783,11 +1771,6 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Confirmar contraseña';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Opcional. Déjalo vacío para no usar contraseña, o usa al menos $count caracteres. Una contraseña perdida no se puede recuperar.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Las contraseñas no coinciden';
@@ -2306,11 +2289,6 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count pendientes';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count nuevas';
   }
 
   @override
@@ -3282,12 +3260,6 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'Idioma de la app';
-
-  @override
-  String get speechFrontLanguage => 'Idioma del anverso';
-
-  @override
-  String get speechBackLanguage => 'Idioma del reverso';
 
   @override
   String get speechRepeat => 'Repetir cada lectura';
@@ -4331,7 +4303,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Elige Pomodoro, cuenta atrás o tiempo libre y pulsa Empezar; los descansos pueden seguir solos. En Ajustes eliges el sonido final, activas No molestar durante el enfoque y reproduces tus sonidos naturales en cada sesión.';
+      'Elige Pomodoro, cuenta atrás o tiempo libre y pulsa Empezar; los descansos pueden seguir solos. En la pantalla de enfoque, bajo el plan de sesiones, eliges el sonido final y los sonidos naturales de cada sesión. No molestar durante el enfoque se activa en Ajustes.';
 
   @override
   String get faqSoundsQ => '¿Puedo mezclar sonidos naturales?';
@@ -4926,20 +4898,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get focusCalmPacingHint => 'Solo minutos enteros y el anillo, sin segundos';
 
   @override
-  String get focusFlipHint => 'Pon el teléfono boca abajo para empezar';
-
-  @override
   String get focusImmersive => 'Modo inmersivo';
-
-  @override
-  String get focusImmersiveBlack => 'Negro puro (ahorra batería)';
-
-  @override
-  String get focusFlipToFocus => 'Voltear para enfocarte';
-
-  @override
-  String get focusFlipToFocusHint =>
-      'En modo inmersivo: boca abajo empieza, al levantarlo se pausa';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5103,6 +5062,290 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Oro';
+
+  @override
+  String get gameSentenceTitle => 'Completa la frase';
+
+  @override
+  String get gameNeedSentences =>
+      'Añade al menos 4 tarjetas cuyo ejemplo contenga la palabra para jugar a este juego.';
+
+  @override
+  String get gameStatsTitle => 'Juegos';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count rondas',
+      one: '1 ronda',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => '¿Qué son los juegos?';
+
+  @override
+  String get faqGamesA =>
+      'Seis juegos practican un mazo sin tocar tu calendario de repaso. La ronda diaria mezcla las tarjetas más difíciles de todos los mazos. Las medallas muestran tu mejor puntuación: bronce 60 %, plata 80 %, oro 95 %.';
+
+  @override
+  String get inviteFriendTitle => 'Invita a un amigo';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Acerté $right de $total en \"$game\". ¿Puedes ganarme?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'La ronda diaria está lista';
+
+  @override
+  String get notifDailyRoundBody => 'Un juego corto mantiene frescas tus palabras.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Recordatorio de la ronda diaria';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Una vez al día, solo cuando hay 4 tarjetas jugables. Desactivado por defecto.';
+
+  @override
+  String get packTopicHome => 'Hogar';
+
+  @override
+  String get packTopicLife => 'Vida';
+
+  @override
+  String get packTopicStudy => 'Estudios';
+
+  @override
+  String get packTopicWorld => 'Mundo';
+
+  @override
+  String get packTopicStudyWork => 'Estudios y trabajo';
+
+  @override
+  String get packTopicDailyLife => 'Vida diaria';
+
+  @override
+  String get packTopicBasics => 'Lo básico';
+
+  @override
+  String get packTopicAdvanced => 'Temas avanzados';
+
+  @override
+  String get packTopicTravel => 'Viajes';
+
+  @override
+  String get packTopicWork => 'Trabajo';
+
+  @override
+  String get packTopicHealth => 'Salud';
+
+  @override
+  String get packTopicCareerTravel => 'Carrera y viajes';
+
+  @override
+  String get packTopicSocietyTech => 'Sociedad y tecnología';
+
+  @override
+  String get packTopicFoodDrink => 'Comida y bebida';
+
+  @override
+  String get notifBriefTitle => 'Tu día';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Tareas de hoy: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Tarjetas para repasar: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Próxima oración: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Resumen matutino';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Las tareas de hoy, las tarjetas para repasar y la próxima oración en un solo aviso';
+
+  @override
+  String get settingsMorningBriefTime => 'Hora del resumen';
+
+  @override
+  String get reviewTrickyWord => 'Palabra difícil';
+
+  @override
+  String get reviewCalmVisuals => 'Comodidad visual';
+
+  @override
+  String get reviewTravelMode => 'Modo viaje';
+
+  @override
+  String get engagePromptTitle => '¿Te ayuda Deep Focus?';
+
+  @override
+  String get engagePromptBody =>
+      'Si te ayuda a estudiar, una valoración rápida o compartirlo con un amigo significa mucho.';
+
+  @override
+  String get engageRate => 'Valorar la app';
+
+  @override
+  String get engageDone => 'No volver a preguntar';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Acabo de completar una sesión de enfoque de $minutes minutos sin distracciones en Deep Focus 🎯\nTemporizador de estudio, tarjetas inteligentes y planificador sin conexión:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Estudio mejor con Deep Focus: temporizador Pomodoro sin conexión, tarjetas inteligentes y tareas en una app tranquila 📚✨\nPruébala gratis en Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Logré una racha de estudio de $days días en Deep Focus 📚✨\nCrea tu hábito de concentración gratis:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Comparto mis apuntes de estudio hechos con Deep Focus 📖💡\nDescarga gratis en Google Play y estudia mejor sin conexión:';
+
+  @override
+  String get engageShareChallenge =>
+      'Reto de estudio de hoy: ¿cuántos minutos de enfoque puedes lograr? ⏱️🚀\nÚnete a mí en Deep Focus (temporizador y tarjetas gratis, sin conexión):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Conseguí la insignia «$badge» en Deep Focus 🏅\nCrea tu hábito de concentración gratis:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '¡Racha de estudio de $days días!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 horas de enfoque';
+
+  @override
+  String get engageBadgeCards => '100 tarjetas repasadas';
+
+  @override
+  String get engageInviteStudy => 'Invita a un amigo a estudiar contigo';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Esta semana me concentré $time con Deep Focus 📚✨\nCrea tu hábito de concentración gratis:';
+  }
+
+  @override
+  String get flashSubtitle => 'Organiza tus tarjetas y aprende de forma inteligente';
+
+  @override
+  String get tasksAddNewButton => 'Añadir nueva tarea';
+
+  @override
+  String get focusReset => 'Reiniciar';
+
+  @override
+  String backupLast(String when) {
+    return 'Última copia de seguridad: $when';
+  }
+
+  @override
+  String get backupTitle => 'Hacer copia de seguridad de mis datos';
+
+  @override
+  String get backupDesc => 'Una copia de todo. La contraseña es opcional.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Opcional. Déjalo vacío para no usar contraseña, o usa al menos $count caracteres. Una contraseña perdida no se puede recuperar.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Organizo mi día con Deep Focus: tareas y un temporizador de concentración tranquilo en una app sencilla ✅\nPruébala gratis en Google Play:';
+
+  @override
+  String get engageShareGoals =>
+      'Avanzo hacia mis metas con Deep Focus: pequeños pasos, con calma 🎯\nPruébala gratis en Google Play:';
+
+  @override
+  String get engageShareSounds =>
+      'Me concentro con sonidos relajantes de la naturaleza en Deep Focus: lluvia, olas del mar y pájaros del bosque 🌿\nPruébala gratis en Google Play:';
+
+  @override
+  String get pairTitle => 'Par de idiomas';
+
+  @override
+  String get pairLearn => 'Aprendo';
+
+  @override
+  String get pairMine => 'Mi idioma';
+
+  @override
+  String get pairSwap => 'Intercambiar idiomas';
+
+  @override
+  String get sectionsMyWords => 'Mis palabras';
+
+  @override
+  String get sectionsBrowse => 'Secciones';
+
+  @override
+  String get sectionsAll => 'Todas las palabras';
+
+  @override
+  String get sectionsAsCards => 'Ver como tarjetas';
+
+  @override
+  String get sectionsAsList => 'Ver como lista';
+
+  @override
+  String get sectionsNew => 'Sección nueva';
+
+  @override
+  String get sectionsName => 'Nombre de la sección';
+
+  @override
+  String get sectionsHidden => 'Secciones ocultas';
+
+  @override
+  String get sectionsHide => 'Ocultar';
+
+  @override
+  String get sectionsRename => 'Cambiar nombre';
+
+  @override
+  String get sectionsMerge => 'Combinar con…';
+
+  @override
+  String get sectionsMove => 'Mover a una sección';
+
+  @override
+  String get sectionsStudyThis => 'Estudiar esta sección';
+
+  @override
+  String get sectionsStudyAll => 'Estudiar todo';
+
+  @override
+  String get sectionsEmpty => 'Aquí todavía no hay nada';
+
+  @override
+  String get sectionsShowStats => 'Mostrar estadísticas arriba';
 }
 
 /// The translations for Spanish Castilian, as used in Latin America and the Caribbean (`es_419`).
@@ -5266,7 +5509,7 @@ class AppLocalizationsEs419 extends AppLocalizationsEs {
 
   @override
   String get faqFocusA =>
-      'Elige Pomodoro, cuenta regresiva o tiempo libre y toca Empezar; los descansos pueden seguir solos. En Configuración eliges el sonido final, activas No molestar durante el enfoque y reproduces tus sonidos naturales en cada sesión.';
+      'Elige Pomodoro, cuenta regresiva o tiempo libre y toca Empezar; los descansos pueden seguir solos. En la pantalla de enfoque, debajo del plan de sesiones, eliges el sonido final y los sonidos naturales de cada sesión. No molestar durante el enfoque se activa en Configuración.';
 
   @override
   String get faqCalendarA =>
