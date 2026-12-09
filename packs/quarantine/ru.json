@@ -1,5 +1,9 @@
 {
  "home.bedding_laundry.prayer_mat": "молитвенный коврик",
+ "home.colors.charcoal": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "угольный"
+ },
  "home.house_rooms.prayer_room": "молельная комната",
  "life.body_health.ru_1019_a2": {
   "reason": "spot-check: reviewer flagged it",
@@ -8,6 +12,10 @@
  "life.feelings.apathetic": "апатичный",
  "life.feelings.indifferent": "равнодушный",
  "life.meat_fish.halal_meat": "халяльное мясо",
+ "life.shopping.bargain": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "торг"
+ },
  "life.shopping.credit_card": "кредитная карта",
  "life.shopping.tax": "налог",
  "study.calendar.eid": "Ураза-байрам",
@@ -17,6 +25,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "смартфонное приложение"
  },
+ "study.phone_comm.speaker_phone": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "громкая связь"
+ },
  "study.verbs_daily.pray": "молиться",
  "v_ru_01665": {
   "reason": "spot-check: reviewer flagged it",
@@ -25,6 +37,10 @@
  "v_ru_01683": {
   "reason": "spot-check: reviewer flagged it",
   "word": "десятое число десять"
+ },
+ "v_ru_01737": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "высокая горная вершина новый"
  },
  "v_ru_01772": "районная городская мечеть",
  "v_ru_01833": {
@@ -43,6 +59,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "передняя часть головы новый новый"
  },
+ "v_ru_02009": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "указательное местоимение тот новый"
+ },
  "v_ru_02027": {
   "reason": "repeated word (degenerate text)",
   "word": "ясное голубое небо новый новый"
@@ -51,6 +71,10 @@
  "v_ru_02128": {
   "reason": "repeated word (degenerate text)",
   "word": "кран холодной воды новый новый"
+ },
+ "v_ru_02160": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "ручной аккумуляторный пылесос дома"
  },
  "v_ru_02163": {
   "reason": "repeated word (degenerate text)",
@@ -1767,6 +1791,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "плавание крытый бассейн тренировка новый новый"
  },
+ "v_ru_03014": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "быстрый бег природе"
+ },
  "v_ru_03015": {
   "reason": "repeated word (degenerate text)",
   "word": "кожаный футбольный мяч поле новый новый"
@@ -3092,6 +3120,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "очень солнечный день новый новый"
  },
+ "v_ru_04075": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "рулон туалетной бумаги ванной"
+ },
  "v_ru_04077": {
   "reason": "repeated word (degenerate text)",
   "word": "дозатор жидкого мыла новый новый"
@@ -3188,6 +3220,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "здоровая пищеварительная система новый новый"
  },
+ "v_ru_04185": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "хорошее физическое здоровье новый"
+ },
  "v_ru_04187": {
   "reason": "spot-check: reviewer flagged it",
   "word": "любимая тётя семье новый"
@@ -3259,6 +3295,10 @@
  "v_ru_04279": {
   "reason": "repeated word (degenerate text)",
   "word": "довольно прохладный вечер новый новый"
+ },
+ "v_ru_04297": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "удобный городской отель поездке"
  },
  "v_ru_04312": {
   "reason": "repeated word (degenerate text)",
@@ -5704,6 +5744,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "сильная головная боль новый новый"
  },
+ "v_ru_06106": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "тканевый пенал молнии"
+ },
  "v_ru_06260": {
   "reason": "repeated word (degenerate text)",
   "word": "прочный деревянный каркас кровати новый новый"
@@ -5864,6 +5908,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "для лучшего пояснения новый новый"
  },
+ "v_ru_06460": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "мощёный городской тротуар улице"
+ },
  "v_ru_06463": {
   "reason": "repeated word (degenerate text)",
   "word": "исторический центр города новый новый"
@@ -5871,6 +5919,10 @@
  "v_ru_06493": {
   "reason": "repeated word (degenerate text)",
   "word": "персиково-розовый тон комнаты новый новый"
+ },
+ "v_ru_06505": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "набор приборов на столе новый"
  },
  "v_ru_06507": {
   "reason": "repeated word (degenerate text)",
@@ -7759,6 +7811,10 @@
  "v_ru_07473": {
   "reason": "repeated word (degenerate text)",
   "word": "зелёная горная долина природа новый новый новый"
+ },
+ "v_ru_07477": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "особая красота природы пейзаж новый"
  },
  "v_ru_07478": {
   "reason": "repeated word (degenerate text)",
