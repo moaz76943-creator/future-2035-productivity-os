@@ -1,0 +1,123 @@
+branch,en,af,gl,eu,bs,az,uz
+life.produce,kiwi,kiwi,kiwi,kiwi,kivi,kivi,kivi
+life.produce,olive,olyf,oliva,oliba,maslina,zeytun,zaytun
+life.produce,orange,lemoen,laranxa,laranja,narandža,portağal,apelsin
+life.produce,avocado,avokado,abacate,,avokado,avokado,avokado
+life.produce,coconut,klapper,coco,kokoa,kokos,kokos,kokos
+life.produce,mushroom,sampioen,cogomelo,onddo,gljiva,göbələk,qo'ziqorin
+life.produce,ripe,ryp,maduro,heldu,zreo,yetişmiş,pishgan
+life.produce,leek,prei,porro,porru,poriluk,pırasa,
+life.produce,turnip,raap,nabo,nabo,repa,şalğam,sholg'om
+life.produce,mandarin,mandaryn,mandarina,mandarina,mandarina,mandarin,mandarin
+life.produce,grapefruit,pomelo,pomelo,pomeloa,grejpfrut,qreypfrut,greypfrut
+life.produce,raspberry,framboos,framboesa,mugurdi,malina,moruq,malina
+life.produce,blackberry,braambes,amora,masusta,kupina,böyürtkən,
+life.produce,blueberry,bloubessie,arando,ahabia,borovnica,qaragilə,
+life.produce,asparagus,aspersie,espárrago,,šparoga,qulançar,
+life.produce,artichoke,artisjok,alcachofa,orburu,artičoka,artişok,artishok
+life.produce,rhubarb,rabarber,ruibarbo,ruibarbo,rabarbara,,
+life.body_health,gum,tandvleis,encía,,desni,diş əti,milk
+life.body_health,rib,rib,costela,saihets-hezur,rebro,qabırğa,qovurg'a
+life.body_health,bone,been,óso,hezur,kost,sümük,suyak
+life.body_health,chin,ken,queixo,kokots,brada,çənə,iyak
+life.body_health,heel,hak,talón,orpoa,peta,daban,tovon
+life.body_health,brain,brein,cerebro,garuna,mozak,beyin,miya
+life.body_health,cheek,wang,meixela,masaila,obraz,yanaq,yonoq
+life.body_health,chest,bors,peito,bularra,prsa,sinə,ko'krak
+life.body_health,liver,lewer,fígado,gibela,jetra,qaraciyər,jigar
+life.body_health,nerve,senuwee,nervio,nerbioa,živac,sinir,nerv
+life.body_health,muscle,spier,músculo,muskulua,mišić,əzələ,mushak
+life.body_health,saliva,speeksel,saliva,listua,pljuvačka,tüpürcək,so'lak
+life.body_health,abdomen,buik,abdome,sabela,stomak,qarın,qorin
+life.body_health,hormone,hormoon,hormona,hormona,hormon,hormon,gormon
+life.body_health,skeleton,skelet,esqueleto,eskeletoa,skelet,skelet,skelet
+life.body_health,intestine,derm,intestino,heste,crijevo,bağırsaq,ichak
+life.body_health,joint,gewrig,articulación,giltza,zglob,oynaq,bo'g'im
+life.body_health,gland,klier,glándula,guruina,žlijezda,vəzi,bez
+life.body_health,thyroid,skildklier,tiroide,tiroidea,štitna žlijezda,qalxanvari vəzi,qalqonsimon bez
+life.body_health,pancreas,pankreas,páncreas,pankrea,pankreas,mədəaltı vəzi,oshqozon osti bezi
+life.body_health,heartbeat,hartklop,latexo,bihotz-taupada,otkucaj srca,ürək döyüntüsü,yurak urishi
+life.body_health,eyesight,gesigsvermoë,vista,ikusmena,vid,görmə,ko'rish
+life.body_health,calf,kuit,panturrilla,,list,baldır,boldir
+life.relationships,wedding,troue,voda,ezkontza,vjenčanje,toy,to'y
+life.relationships,birthday,verjaarsdag,aniversario,urtebetetzea,rođendan,ad günü,tug'ilgan kun
+life.relationships,gift,geskenk,regalo,oparia,poklon,hədiyyə,sovg'a
+life.relationships,bride,bruid,noiva,andregaia,nevjesta,gəlin,kelin
+life.relationships,groom,bruidegom,noivo,ezkongaia,mladoženja,bəy,kuyov
+life.relationships,ancestor,voorouer,antepasado,arbaso,predak,əcdad,ajdod
+life.relationships,teenager,tiener,adolescente,nerabea,tinejdžer,yeniyetmə,o'smir
+life.relationships,guardian,voog,titor,tutorea,staratelj,qəyyum,vasiy
+life.relationships,roommate,kamermaat,,gelakidea,cimer,otaq yoldaşı,xonadosh
+life.relationships,newborn,pasgebore,recén nado,jaioberria,novorođenče,yeni doğulmuş,yangi tug'ilgan
+life.relationships,grandson,kleinseun,neto,iloba,unuk,nəvə,nevara
+life.relationships,granddaughter,kleindogter,neta,,unuka,,
+life.relationships,stepfather,stiefpa,padrastro,aitaorde,očuh,ögey ata,o'gay ota
+life.relationships,stepmother,stiefma,madrastra,amaordea,maćeha,ögey ana,o'gay ona
+life.relationships,son-in-law,skoonseun,xenro,suhi,zet,kürəkən,
+life.relationships,daughter-in-law,skoondogter,nora,errain,snaha,,
+life.relationships,best friend,beste vriend,mellor amigo,lagunik onena,najbolji prijatelj,ən yaxın dost,eng yaqin do'st
+life.relationships,invitation,uitnodiging,invitación,gonbidapena,pozivnica,dəvət,taklif
+life.relationships,anniversary,herdenking,,urteurrena,godišnjica,ildönümü,yubiley
+life.relationships,acquaintance,kennis,coñecido,ezaguna,poznanik,tanış,tanish
+life.relationships,engagement,verloving,noivado,,zaruke,nişan,unashtiruv
+life.relationships,companion,metgesel,compañeiro,lagun,pratilac,yoldaş,hamroh
+life.relationships,firstborn,eersgeborene,primoxénito,,prvorođenac,ilk övlad,to'ng'ich farzand
+home.kitchen,oven,oond,forno,labea,pećnica,fırın,duxovka
+home.kitchen,refrigerator,yskas,frigorífico,hozkailua,frižider,soyuducu,muzlatgich
+home.kitchen,freezer,vrieskas,conxelador,izozkailua,zamrzivač,dondurucu,
+home.cooking_tools,blender,blender,batedora,irabiagailua,blender,blender,blender
+home.kitchen,blender,blender,batedora,irabiagailua,blender,blender,blender
+home.kitchen,toaster,broodrooster,torradora,txigorgailua,toster,toster,toster
+home.kitchen,dishwasher,skottelgoedwasser,lavalouzas,ontzi-garbigailua,perilica posuđa,qabyuyan maşın,idish yuvish mashinasi
+home.kitchen,electric kettle,elektriese ketel,chaleira eléctrica,,,elektrik çaynik,elektr choynak
+home.cooking_tools,sieve,sif,peneira,bahea,sito,ələk,elak
+home.kitchen,thermos,termos,termo,termoa,termos,termos,termos
+home.kitchen,wooden spoon,houtlepel,culler de madeira,zurezko koilara,drvena kašika,taxta qaşıq,yog'och qoshiq
+home.kitchen,water bottle,waterbottel,botella de auga,ur-botila,boca za vodu,su şüşəsi,suv shishasi
+home.cooking_tools,pressure cooker,drukkoker,olla a presión,presio-eltzea,ekspres lonac,təzyiq qazanı,bosimli qozon
+home.kitchen,pressure cooker,drukkoker,olla a presión,presio-eltzea,ekspres lonac,təzyiq qazanı,bosimli qozon
+home.kitchen,lunch box,kosblikkie,fiambreira,bazkaltzeko kutxa,kutija za ručak,nahar qabı,tushlik qutisi
+life.shopping,frugal,spaarsaam,aforrador,aurreztailea,štedljiv,qənaətcil,tejamkor
+life.shopping,vendor,verkoper,vendedor,saltzailea,prodavač,satıcı,sotuvchi
+life.shopping,durable,duursaam,duradeiro,iraunkorra,izdržljiv,davamlı,chidamli
+life.shopping,invoice,faktuur,factura,faktura,faktura,faktura,hisob-faktura
+life.shopping,exchange,ruil,troca,trukea,zamjena,dəyişmə,almashtirish
+life.shopping,defective,defek,defectuoso,akastuna,neispravan,nasaz,nuqsonli
+life.shopping,wholesale,groothandel,por xunto,handizkakoa,veleprodaja,topdan,ulgurji
+life.shopping,affordable,bekostigbaar,accesible,eskuragarria,pristupačan,əlçatan,arzon
+life.shopping,counterfeit,vals,falsificado,faltsutua,krivotvoren,saxta,soxta
+life.shopping,merchandise,handelsware,mercadoría,salgaia,roba,mal,tovar
+life.shopping,transaction,transaksie,transacción,transakzioa,transakcija,əməliyyat,tranzaksiya
+life.shopping,compensation,vergoeding,compensación,kalte-ordaina,naknada,kompensasiya,tovon
+life.shopping,subscription,intekening,subscrición,harpidetza,pretplata,abunəlik,obuna
+life.shopping,in stock,in voorraad,en existencias,stockean,na zalihama,anbarda var,omborda bor
+life.shopping,out of stock,uit voorraad,esgotado,stockik gabe,nema na zalihama,anbarda yoxdur,omborda yo'q
+life.shopping,price tag,prys etiket,etiqueta de prezo,prezio-etiketa,,qiymət etiketi,narx yorlig'i
+life.shopping,second hand,tweedehands,de segunda man,bigarren eskukoa,polovan,ikinci əl,ishlatilgan
+life.shopping,shopping bag,inkopiesak,bolsa de compras,erosketa-poltsa,vrećica za kupovinu,alış-veriş torbası,xarid sumkasi
+life.shopping,total price,totale prys,prezo total,prezio osoa,ukupna cijena,ümumi qiymət,umumiy narx
+study.questions_pron,all,almal,todos,guztiak,svi,hamısı,hammasi
+study.questions_pron,some,sommige,algúns,batzuk,neki,bəzi,ba'zi
+study.questions_pron,nobody,niemand,ninguén,inor ez,niko,heç kim,hech kim
+study.questions_pron,nothing,niks,nada,ezer ez,ništa,heç nə,hech narsa
+study.questions_pron,everywhere,oral,en todas partes,nonahi,svugdje,hər yerdə,hamma joyda
+study.questions_pron,somewhere,êrens,nalgures,nonbait,negdje,haradasa,bir joyda
+study.questions_pron,anything,enigiets,calquera cousa,edozer,bilo šta,hər hansı bir şey,har qanday narsa
+study.questions_pron,both,albei,ambos,biak,oba,hər ikisi,ikkalasi
+study.questions_pron,each,elke,cada,bakoitza,svaki,hər,har bir
+study.questions_pron,other,ander,outro,beste,drugi,digər,boshqa
+study.questions_pron,whose,wie se,de quen,noren,čiji,kimin,kimning
+life.greetings_manners,name,naam,nome,izena,ime,ad,ism
+life.greetings_manners,morning,oggend,mañá,goiza,jutro,səhər,ertalab
+life.greetings_manners,afternoon,middag,tarde,arratsaldea,poslijepodne,günorta,tushdan keyin
+life.greetings_manners,night,nag,noite,gaua,noć,gecə,tun
+life.greetings_manners,later,later,máis tarde,geroago,kasnije,sonra,keyinroq
+life.greetings_manners,praise,lof,eloxio,laudorioa,pohvala,tərif,maqtov
+life.greetings_manners,apology,verskoning,desculpa,barkamena,isprika,üzr,uzr
+life.greetings_manners,dignity,waardigheid,dignidade,duintasuna,dostojanstvo,ləyaqət,qadr-qimmat
+life.greetings_manners,gesture,gebaar,xesto,keinua,gesta,jest,ishora
+life.greetings_manners,farewell,afskeid,despedida,agur,oproštaj,vidalaşma,xayrlashuv
+life.greetings_manners,introduce,voorstel,presentar,aurkeztu,predstaviti,təqdim etmək,tanishtirmoq
+life.greetings_manners,introduction,bekendstelling,presentación,aurkezpena,predstavljanje,təqdimat,tanishtirish
+life.greetings_manners,formal,formeel,formal,formala,formalan,rəsmi,rasmiy
+life.greetings_manners,greet,groet,saudar,agurtu,pozdraviti,salamlamaq,salomlashmoq
