@@ -19,6 +19,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "автоматическая стиральная машина новый новый"
  },
+ "v_ru_01877": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "удобная швабра пола"
+ },
  "v_ru_01931": {
   "reason": "repeated word (degenerate text)",
   "word": "передняя часть головы новый новый"
@@ -284,6 +288,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "ранний утренний час новый новый"
  },
+ "v_ru_02293": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "быстро прихожу сюда новый"
+ },
  "v_ru_02295": {
   "reason": "repeated word (degenerate text)",
   "word": "пью чистую прохладную воду новый новый"
@@ -360,6 +368,10 @@
  "v_ru_02406": {
   "reason": "repeated word (degenerate text)",
   "word": "прочный серый камень новый новый"
+ },
+ "v_ru_02418": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "оттенок краски на стене новый"
  },
  "v_ru_02425": {
   "reason": "repeated word (degenerate text)",
@@ -1767,6 +1779,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "прочный серый камень новый новый новый новый"
  },
+ "v_ru_03029": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "прочная швейная нить шитьё"
+ },
  "v_ru_03031": {
   "reason": "repeated word (degenerate text)",
   "word": "рабочий уголок на кухне новый новый новый"
@@ -1802,6 +1818,10 @@
  "v_ru_03042": {
   "reason": "repeated word (degenerate text)",
   "word": "светлое пространство в ванной новый новый новый"
+ },
+ "v_ru_03043": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "ароматный кусок мыла ванная новый"
  },
  "v_ru_03044": {
   "reason": "repeated word (degenerate text)",
@@ -3216,9 +3236,17 @@
   "reason": "repeated word (degenerate text)",
   "word": "тихий узкий переулок новый новый"
  },
+ "v_ru_04324": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "открытый теннисный корт парке"
+ },
  "v_ru_04326": {
   "reason": "repeated word (degenerate text)",
   "word": "опытный тренер команды новый новый"
+ },
+ "v_ru_04335": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "официальный налоговый счёт магазине"
  },
  "v_ru_04340": {
   "reason": "repeated word (degenerate text)",
@@ -5196,6 +5224,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "скошенная зелёная трава двор новый новый"
  },
+ "v_ru_05325": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "свободная домашняя пижама одежда новый"
+ },
  "v_ru_05353": {
   "reason": "repeated word (degenerate text)",
   "word": "обычный деревянный карандаш новый новый новый новый новый"
@@ -5715,6 +5747,14 @@
  "v_ru_06363": {
   "reason": "repeated word (degenerate text)",
   "word": "короткая школьная перемена новый новый"
+ },
+ "v_ru_06365": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "систематическое научное исследование новый"
+ },
+ "v_ru_06370": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "утверждённый официальный документ новый"
  },
  "v_ru_06372": {
   "reason": "repeated word (degenerate text)",
@@ -7371,6 +7411,10 @@
  "v_ru_07379": {
   "reason": "repeated word (degenerate text)",
   "word": "тёплые вязаные зимние перчатки новый новый новый новый новый"
+ },
+ "v_ru_07393": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "очень терпеливый учитель урок новый"
  },
  "v_ru_07403": {
   "reason": "repeated word (degenerate text)",
