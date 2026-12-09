@@ -1,5 +1,10 @@
 {
+ "home.bedding_laundry.prayer_mat": "thảm cầu nguyện",
+ "home.house_rooms.prayer_room": "phòng cầu nguyện",
+ "life.meat_fish.halal_meat": "thịt halal",
  "life.shopping.credit_card": "thẻ tín dụng",
+ "study.calendar.eid": "lễ Eid",
+ "study.calendar.ramadan": "tháng Ramadan",
  "study.grammar_links.always": {
   "reason": "repeated word (degenerate text)",
   "word": "luôn luôn"
@@ -16,11 +21,13 @@
   "reason": "repeated word (degenerate text)",
   "word": "cứ từ từ đừng vội vàng nhé"
  },
+ "study.verbs_daily.pray": "cầu nguyện",
  "v_vi_01033": {
   "reason": "repeated word (degenerate text)",
   "word": "từ từ"
  },
  "world.buildings_places.bank": "ngân hàng",
+ "world.buildings_places.mosque": "nhà thờ Hồi giáo",
  "world.safety.helmet_safety": "đội mũ bảo hiểm",
  "world.workplace_tools.helmet": "mũ bảo hiểm"
 }

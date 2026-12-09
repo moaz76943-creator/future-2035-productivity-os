@@ -1,8 +1,10 @@
 {
+ "home.bedding_laundry.prayer_mat": "молитвен килимец",
  "home.colors.bg_1461_a2": {
   "reason": "spot-check: reviewer flagged it",
   "word": "тъмнобордо нюанс плат"
  },
+ "home.house_rooms.prayer_room": "молитвена стая",
  "life.body_health.bg_0348": {
   "reason": "spot-check: reviewer flagged it",
   "word": "настинка"
@@ -33,6 +35,7 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "лека вечерна вечеря хранене"
  },
+ "life.meat_fish.halal_meat": "халал месо",
  "life.medical.runny_nose": {
   "reason": "spot-check: reviewer flagged it",
   "word": "течащ нос"
@@ -67,6 +70,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "ситен булгур зърнена"
  },
+ "study.calendar.eid": "Байрам",
+ "study.calendar.eid_al_adha": "Курбан Байрам",
+ "study.calendar.eid_al_fitr": "Рамазан Байрам",
+ "study.calendar.ramadan": "Рамадан",
  "study.numbers_time.bg_1079_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "вече утре"
@@ -75,6 +82,7 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "четвъртото число четири"
  },
+ "study.verbs_daily.pray": "моля се",
  "v_bg_01517": {
   "reason": "spot-check: reviewer flagged it",
   "word": "дъждобран за дъжд"
@@ -107,6 +115,18 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "много щедър човек качество"
  },
+ "v_bg_01860": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "открита зелена ливада простор"
+ },
+ "v_bg_01862": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "точен домашен адрес дом"
+ },
+ "v_bg_01867": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "касова бележка наличност магазин"
+ },
  "v_bg_01906": {
   "reason": "spot-check: reviewer flagged it",
   "word": "дълбока чиния супа"
@@ -118,6 +138,14 @@
  "v_bg_02044": {
   "reason": "spot-check: reviewer flagged it",
   "word": "настолен компютър офис"
+ },
+ "v_bg_02099": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "добре дошли всички заедно"
+ },
+ "v_bg_02206": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "цифров нощен будилник спалня"
  },
  "v_bg_02225": {
   "reason": "spot-check: reviewer flagged it",
@@ -138,6 +166,14 @@
  "v_bg_02303": {
   "reason": "spot-check: reviewer flagged it",
   "word": "здрав преден зъб нов"
+ },
+ "v_bg_02314": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "малка любима дъщеря нов"
+ },
+ "v_bg_02326": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "синя химикалка писане нов"
  },
  "v_bg_02370": {
   "reason": "spot-check: reviewer flagged it",
@@ -631,6 +667,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "висок планински връх природа нов"
  },
+ "v_bg_02718": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "бързо течение река долина нов"
+ },
  "v_bg_02723": {
   "reason": "spot-check: reviewer flagged it",
   "word": "мила домашна котка у дома"
@@ -650,6 +690,10 @@
  "v_bg_02733": {
   "reason": "repeated word (degenerate text)",
   "word": "свободно диво животно нов нов"
+ },
+ "v_bg_02747": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "удобно място пътник влак нов"
  },
  "v_bg_02753": {
   "reason": "repeated word (degenerate text)",
@@ -3447,6 +3491,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "дебел опаковъчен картон склад нов нов"
  },
+ "v_bg_03663": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "памучна калъфка възглавница"
+ },
  "v_bg_03674": {
   "reason": "spot-check: reviewer flagged it",
   "word": "ръчен пасатор кухня"
@@ -3482,6 +3530,10 @@
  "v_bg_03995": {
   "reason": "spot-check: reviewer flagged it",
   "word": "доброжелателен отзивчив човек нов"
+ },
+ "v_bg_04005": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "номерирана страница книга нов"
  },
  "v_bg_04010": {
   "reason": "repeated word (degenerate text)",
@@ -6579,6 +6631,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "много отговорен ръководител нов"
  },
+ "v_bg_05508": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "спокойно вечерно време нов"
+ },
  "v_bg_05513": {
   "reason": "repeated word (degenerate text)",
   "word": "по всяко време нов нов"
@@ -6690,6 +6746,10 @@
  "v_bg_05695": {
   "reason": "repeated word (degenerate text)",
   "word": "студен ванилов сладолед нов нов"
+ },
+ "v_bg_05697": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "екстра върджин зехтин нов"
  },
  "v_bg_05698": {
   "reason": "repeated word (degenerate text)",
@@ -7266,6 +7326,10 @@
  "v_bg_05978": {
   "reason": "repeated word (degenerate text)",
   "word": "класическа яка риза нов нов нов"
+ },
+ "v_bg_05979": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "лек шал глава нов"
  },
  "v_bg_05980": {
   "reason": "repeated word (degenerate text)",
@@ -8483,6 +8547,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "глазирано керамично изделие у дома нов нов"
  },
+ "v_bg_06391": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "еластичен естествен каучук промишленост нов"
+ },
  "v_bg_06393": {
   "reason": "repeated word (degenerate text)",
   "word": "седмичен списък покупки у дома седмица нов нов"
@@ -9096,6 +9164,7 @@
   "word": "основни производствени суровини производство нов нов нов нов"
  },
  "world.buildings_places.bank": "банка",
+ "world.buildings_places.mosque": "джамия",
  "world.transport_travel.bg_1272_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "модерен автомобил"

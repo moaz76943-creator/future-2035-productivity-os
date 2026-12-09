@@ -31,6 +31,7 @@
   "reason": "not in Sinh script",
   "word": "δοντόβουρτσα"
  },
+ "home.bedding_laundry.prayer_mat": "යාච්ඤා පැදුර",
  "home.bedroom.alarm_clock": {
   "reason": "not in Sinh script",
   "word": "nāḍikāva"
@@ -131,6 +132,7 @@
   "reason": "not in Sinh script",
   "word": "අත්တွක්කුව"
  },
+ "home.house_rooms.prayer_room": "යාච්ඤා කාමරය",
  "home.kitchen.bowl": {
   "reason": "not in Sinh script",
   "word": "බန်းස්"
@@ -368,6 +370,7 @@
   "reason": "not in Sinh script",
   "word": "මෝಳ, පිටි ගුලිය"
  },
+ "life.meat_fish.halal_meat": "හලාල් මස්",
  "life.produce.fig": {
   "reason": "not in Sinh script",
   "word": "අंजीර"
@@ -475,6 +478,7 @@
  "study.calendar.decade": "දශකය",
  "study.calendar.duration": "කාලසීමාව",
  "study.calendar.dusk": "සන්ධ්යාව",
+ "study.calendar.eid": "ඊද්",
  "study.calendar.eid_al_adha": "ඊද් අල් අද්හා",
  "study.calendar.eid_al_fitr": "ඊද් අල් ෆිත්ර්",
  "study.calendar.epoch": "යුගය",
@@ -498,6 +502,7 @@
  "study.calendar.provisional": "තාවකාලික",
  "study.calendar.quarter": "කාර්තුව",
  "study.calendar.quarterly": "කාර්තුමය",
+ "study.calendar.ramadan": "රමළාන්",
  "study.calendar.semester": "සෙමෙස්ටරය",
  "study.calendar.solstice": "අයනය",
  "study.calendar.subsequent": "පසුව ඇති",
@@ -748,6 +753,7 @@
   "reason": "not in Sinh script",
   "word": "კათურა"
  },
+ "study.verbs_daily.pray": "යාච්ඤා කරන්න",
  "v_si_00716": {
   "reason": "not in Sinh script",
   "word": "గోధుమ"
@@ -793,6 +799,7 @@
   "word": "තිമിඟිලා"
  },
  "world.buildings_places.bank": "බැංකුව",
+ "world.buildings_places.mosque": "මුස්ලිම් පල්ලිය",
  "world.city_directions.square": {
   "reason": "not in Sinh script",
   "word": "చதுరස්ర"

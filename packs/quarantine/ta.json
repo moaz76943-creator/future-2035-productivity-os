@@ -3,6 +3,7 @@
   "reason": "not in Taml script",
   "word": "முடி Brush"
  },
+ "home.bedding_laundry.prayer_mat": "தொழுகை விரிப்பு",
  "home.colors.aquamarine": "அக்வாமரைன்",
  "home.colors.auburn": "செம்பழுப்பு",
  "home.colors.garnet": "மாணிக்கச் சிவப்பு",
@@ -13,6 +14,7 @@
  "home.colors.saffron": "குங்குமப்பூ நிறம்",
  "home.colors.sepia": "செப்பியா",
  "home.colors.vermilion": "சிந்தூரம்",
+ "home.house_rooms.prayer_room": "தொழுகை அறை",
  "home.living.chandelier": {
   "reason": "not in Taml script",
   "word": "ঝাড়বাতি"
@@ -30,9 +32,12 @@
   "reason": "not in Taml script",
   "word": "পাই"
  },
+ "life.meat_fish.halal_meat": "ஹலால் இறைச்சி",
  "life.shopping.credit_card": "கடன் அட்டை",
  "life.shopping.tax": "வரி",
+ "study.calendar.eid": "ஈத்",
  "study.calendar.equinox": "சம இரவு நாள்",
+ "study.calendar.ramadan": "ரமலான்",
  "study.calendar.solstice": "கதிர்த்திருப்பம்",
  "study.grammar_links.before": {
   "reason": "not in Taml script",
@@ -47,11 +52,13 @@
   "reason": "not in Taml script",
   "word": "வரவேற்பI"
  },
+ "study.verbs_daily.pray": "தொழுதல்",
  "world.animals_plants.dolphin": {
   "reason": "not in Taml script",
   "word": "டப்பா A"
  },
  "world.buildings_places.bank": "வங்கி",
+ "world.buildings_places.mosque": "பள்ளிவாசல்",
  "world.city_directions.museum": {
   "reason": "not in Taml script",
   "word": "מוזיאון"
