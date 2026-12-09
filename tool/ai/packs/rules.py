@@ -88,13 +88,13 @@ def emoji_ok(e):
     return True
 
 
-def concept_problem(cid, c):
+def concept_problem(cid, c, screened=True):
     if not ID.match(cid):
         return 'bad id'
     en = str(c.get('en', '')).strip()
     if not en or len(en) > 40 or '\n' in en:
         return 'bad English'
-    if BANNED.search(en) or BANNED.search(str(c.get('note', ''))):
+    if BANNED.search(en) or BANNED.search(str(c.get('note', ''))) or (screened and (screen(en) or screen(c.get('note', '')))):
         return 'not allowed'
     if not emoji_ok(c.get('emoji', '')):
         return 'emoji not allowed'
@@ -121,6 +121,9 @@ def term_problem(term, script, en=''):
     # own screen of unambiguous terms per language (finance_term).
     if finance_term(t, en):
         return 'money matter (tax, bank, interest, insurance, loan)'
+    cat = cell_screen(t)
+    if cat:
+        return f'screen: {cat}'
     return None
 
 
@@ -165,3 +168,143 @@ def finance_term(term, en=''):
     if en and _FIN_EXEMPT.search(en):
         return False
     return bool(_FIN_RE.search(unicodedata.normalize('NFC', str(term or ''))))
+
+
+# ---- Unified owner screen: haram / religious / rude / brand-or-person, one rule set for words and phrases ----
+# The English concept is the shared reference: a concept caught here leaves every language at the next purge
+# (the words go to packs/quarantine, nothing is lost). Cell checks below only catch the same ideas in a translation.
+# The screen never raises: it returns a category or None, and the caller quarantines. Doubtful = caught.
+def _rx(words):
+    return re.compile(r'\b(?:' + words + r')\b', re.I)
+
+
+SCREEN = {
+    'haram': _rx(
+        r'beers?|wines?|brandy|rum|gin|tequila|sake|booze|boozy|tipsy|intoxicat\w*|alcoholic|bartender|brewery|winery|vineyards?|'
+        r'hangover|mojito|sommelier|jackpot|roulette|blackjack|slot machines?|wager\w*|bookmaker|raffle|bingo|'
+        r'cocaine|heroin|marijuana|cannabis|opium|narcotics?|hashish|ecstasy|methamphetamine|overdose|junkie|hookah|shisha|'
+        r'swine|hogs?|boar|prosciutto|pepperoni|salami|pork\w*|sausages? roll|'
+        r'porn\w*|erotic\w*|nude|nudity|naked|brothel|prostitut\w*|adultery|fornicat\w*|seduc\w*|sensual\w*|aphrodisiac|'
+        r'intercourse|orgasm|foreplay|striptease|escort|mistress|affair|one-night stand|flirt\w*|'
+        r'sorcer\w*|wizards?|occult|tarot|fortune[- ]tell\w*|psychics?|se[aá]nce|voodoo|amulets?|talismans?|'
+        r'figurines?|sculptures?|totem|'
+        r'concerts?|melod\w*|lyrics|choir|orchestra|karaoke|playlist|rapper|singers?|dj|'
+        r'tipsy'),
+    'religious': _rx(
+        r'mosques?|masjid|church\w*|cathedrals?|chapels?|synagogues?|monaster\w*|convents?|abbey|altars?|minarets?|'
+        r'pray\w*|worship\w*|sermons?|priest\w*|pastors?|rabbis?|imams?|monks?|nuns?|bishops?|pope|clergy|preachers?|'
+        r'prophets?|prophecy|gods?|goddess\w*|allah|jesus|christ\w*|bible|biblical|qur\W?an|koran|torah|scriptures?|gospel|'
+        r'holy|sacred|saints?|angels?|heavens?|paradise|sins?|sinful|sinners?|bless\w*|baptis\w*|baptiz\w*|communion|'
+        r'ramadan|eid|hajj|umrah|pilgrim\w*|fasting|muslims?|islam\w*|christians?|jews?|jewish|hindus?|hinduism|'
+        r'buddh\w*|sikh\w*|atheis\w*|religio\w*|faith|pious|devout|crucif\w*|rosary|mantra|karma|nirvana|afterlife|'
+        r'reincarnation|zodiac|horoscope|astrolog\w*|ritual|rituals|sacrifice|sacrificial|halal|haram|kosher|'
+        r'hallelujah|amen|inshallah|mashallah|bismillah|lent|advent|diwali|hanukkah|passover|yom kippur|vesak'),
+    'rude': _rx(
+        r'fuck\w*|shit\w*|bitch\w*|bastards?|assholes?|damn\w*|dick|cock|pussy|slut\w*|whores?|cunt|nigg\w*|fagg?ots?|'
+        r'retard\w*|morons?|dumb|jerk|scum|racis\w*|sexis\w*|bigot\w*|xenophob\w*|hatred|hateful|'
+        r'cripple\w*|midgets?|spastic|massacre|genocide|tortur\w*|rape|rapist|molest\w*|terroris\w*|suicid\w*|assassin\w*|'
+        r'behead\w*|lynch\w*|hostage|incite\w*|incitement|extremis\w*|jihad\w*|crusade\w*|'
+        r'shut up|piss\w*|crap|screw you|go to hell|bullshit|badass'),
+    'brand/person': _rx(
+        r'coca[- ]?cola|pepsi|mcdonald\w*|nike|adidas|google|facebook|instagram|tiktok|whatsapp|youtube|netflix|amazon|'
+        r'ikea|starbucks|samsung|iphone|ipad|lego|barbie|disney|pok[eé]mon|nutella|walmart|toyota|ferrari|tesla|'
+        r'einstein|newton|messi|ronaldo|trump|obama|putin|biden|michael jackson|elvis|beyonc\w*|shakespeare|napoleon|hitler|'
+        r'mohamm?ed|moses|abraham|buddha|muhammad|gandhi|mandela'),
+}
+# Neutral wording that merely contains a screened stem stays (checked before the categories).
+_SCREEN_OK = re.compile(
+    r'\b(?:morning|evening|daily|weekly|bedtime|habit)[- ]ritual|\bmorning ritual|\bevening ritual|ritual-?stack|'
+    r'screen[- ]time|dumbbells?|gin(?:ger)\w*|rum(?:or|our)\w*|passion|affair\w* of|public affairs|current affairs|'
+    r'foreign affairs|boarding|boar\w*d|aboard|cockpit|cocktail sauce|escort\w* (?:service )?card|hogwash|'
+    r'seduc\w* by|angel investor|lentil|lent (?:the|me)|wager (?:of)? time|jerk (?:chicken|spice)|holy basil|gods?-given|'
+    r'good (?:morning|evening|night)|goodbye', re.I)
+_SCREEN_ORDER = ('haram', 'religious', 'rude', 'brand/person')
+
+
+def screen(text):
+    """-> category ('haram' | 'religious' | 'rude' | 'brand/person') for an English concept or phrase, else None."""
+    t = unicodedata.normalize('NFC', str(text or ''))
+    if not t.strip():
+        return None
+    t = _SCREEN_OK.sub(' ', t)
+    for cat in _SCREEN_ORDER:
+        if SCREEN[cat].search(t):
+            return cat
+    return None
+
+
+# The same ideas in translated cells: only unambiguous whole words per script (never a substring test, never a short
+# word that means something else elsewhere: ar شراب = syrup, ar جنس = material, hr puta = times, ms salak = a fruit).
+_CELL_TERMS = {
+    'religious': [
+        'الله', 'اللہ', 'مسجد', 'كنيسة', 'كنيسه', 'صلاة', 'نماز', 'دعاء', 'إن شاء', 'ان شاء', 'ماشاء', 'ما شاء', 'بسم', 'سبحان', 'الحمد', 'السلام عليكم',
+        'السلام علیکم', 'церковь', 'мечеть', 'молитва', 'аллах', 'храм', 'църква', 'црква', 'џамија', 'dieu', 'dios', 'deus', 'tanrı', 'tuhan',
+        'kirche', 'église', 'iglesia', 'igreja', 'chiesa', 'kościół', 'mecset', 'templom', 'moskee', 'kerk', 'moské', 'kyrka', 'kirkko', 'moskeija',
+        'camii', 'masjid', 'gereja', 'nhà thờ', '教堂', '清真寺', '寺庙', '祈祷', '礼拜', '上帝', '佛', '教会', '神社', '祈り', '교회', '기도', '하나님',
+        'โบสถ์', 'มัสยิด', 'พระเจ้า', 'चर्च', 'मंदिर', 'मस्जिद', 'प्रार्थना', 'भगवान', 'ঈশ্বর', 'মসজিদ', 'গির্জা', 'মন্দির', 'ਗੁਰਦੁਆਰਾ', 'கோவில்',
+        'தேவாலயம்', 'ದೇವಸ್ಥಾನ', 'ക്ഷേത്രം', 'ეკლესია', 'եկեղեցի', 'εκκλησία', 'τζαμί', 'θεός', 'ναός', 'προσευχή',
+    ],
+    'haram': [
+        'خمر', 'نبيذ', 'كحول', 'خنزير', 'قمار', 'ميسر', 'مخدرات', 'إباحي', 'مشروب كحولي', 'алкоголь', 'вино', 'пиво', 'водка', 'казино', 'наркотики',
+        'alkohol', 'alcool', 'alcohol', 'alkol', 'vodka', 'schwein', 'porc', 'cerdo', 'porco', 'maiale', 'varkensvlees', 'kasino', 'casino', 'şarap',
+        'domuz', 'minuman keras', 'rượu', 'lợn', '啤酒', '猪肉', '赌博', '毒品', '맥주', '돼지고기', '도박', 'เหล้า', 'เบียร์', 'การพนัน', 'शराब',
+        'सूअर', 'जुआ', 'মদ', 'শুকর', 'জুয়া', 'ਸ਼ਰਾਬ', 'பன்றி', 'పంది', 'ಹಂದಿ', 'പന്നി', 'κρασί', 'μπύρα', 'χοιρινό',
+    ],
+    'rude': [
+        'غبي', 'لعنة', 'عاهرة', 'احمق', 'أحمق', 'اللعنة', 'тупой', 'идиот', 'дурак', 'сука', 'блять', 'хуй', 'пизда', 'putain', 'merde', 'connard',
+        'scheiße', 'scheisse', 'arschloch', 'mierda', 'cabrón', 'gilipollas', 'cazzo', 'stronzo', 'vaffanculo', 'kurwa', 'gówno', 'aptal', 'orospu',
+        'bodoh', 'sialan', 'bangsat', 'đồ ngốc', '混蛋', '他妈的', '傻瓜', '笨蛋', '바보', '씨발', 'ばか', 'バカ', 'くそ', 'โง่', 'เหี้ย', 'बेवकूफ',
+        'βλάκας', 'μαλάκας',
+    ],
+}
+_NB = r'[\w\u0300-\u036f\u0900-\u0eff\u1000-\u109f]'   # word characters incl. combining marks of Indic/Thai scripts
+_CELL_RE = {}
+for _cat, _terms in _CELL_TERMS.items():
+    _CELL_RE[_cat] = re.compile(r'(?<!' + _NB + r')(?:ال|[وبلفك]ال)?(?:' + '|'.join(re.escape(w) for w in sorted(set(_terms), key=len, reverse=True))
+                                + r')(?!' + _NB + r')', re.I)
+# Neutral everyday farewells that contain a religious stem in some languages stay.
+_CELL_OK = re.compile(r'خدا ?حافظ|اللہ حافظ|الله حافظ', re.I)
+
+
+def cell_screen(term):
+    """-> category when a translated word or phrase is haram / religious / rude in its own language, else None."""
+    t = unicodedata.normalize('NFC', str(term or '')).strip()
+    if not t:
+        return None
+    t2 = _CELL_OK.sub(' ', t)
+    for cat in ('religious', 'haram', 'rude'):
+        if _CELL_RE[cat].search(t2):
+            return cat
+    return None
+
+
+_EXPLAIN = re.compile(r'\b(?:which is|that is|that has|which has|used to|someone who|a person who|something that|a kind of)\b|'
+                      r'\s[-–—]\s|[;:]', re.I)
+
+
+def phrase_problem(text, script='Latn', en=''):
+    """A phrase/sentence cell: -> reason or None. Stricter than term_problem (no brackets, digits, ellipsis,
+    mixed scripts, explanatory tails); never raises, the caller quarantines."""
+    t = str(text or '').strip()
+    if not t or len(t) > 120 or '\n' in t or '<' in t or '{' in t:
+        return 'bad text'
+    if re.search(r'[()\[\]]|\.\.\.|…', t):
+        return 'brackets or ellipsis'
+    if re.search(r'\d', t) and not re.search(r'\d', en):
+        return 'digits'
+    if len(t.split()) > 14:
+        return 'too long, explanatory'
+    want = SCRIPTS.get(script)
+    letters = [ch for ch in t if unicodedata.category(ch).startswith('L')]
+    if want and letters:
+        ok = sum(1 for ch in letters if any(w in unicodedata.name(ch, '') for w in want))
+        if ok / len(letters) < 0.9:
+            return f'not in {script} script'
+    if _EXPLAIN.search(t) and not _EXPLAIN.search(en):
+        return 'explanatory construction'
+    cat = cell_screen(t) or screen(t if script == 'Latn' else '')
+    if cat:
+        return f'screen: {cat}'
+    if finance_term(t, en):
+        return 'money matter (tax, bank, interest, insurance, loan)'
+    return None
