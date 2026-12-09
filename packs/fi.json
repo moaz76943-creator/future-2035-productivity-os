@@ -1,4 +1,566 @@
 {
+ "ar": {
+  "advanced_topics.society_and_tech.fi_b2_adv_soc_001": "تأثير الذكاء الاصطناعي",
+  "advanced_topics.society_and_tech.fi_b2_adv_soc_002": "حماية البيانات الشخصية",
+  "advanced_topics.society_and_tech.fi_b2_adv_soc_005": "انتشار المعلومات المضللة",
+  "advanced_topics.society_and_tech.fi_b2_adv_soc_007": "التطور التكنولوجي المستدام",
+  "core_basics.actions_and_movement.cbm_act_fi_03": "يمشي",
+  "core_basics.actions_and_movement.cbm_act_fi_04": "يركض",
+  "core_basics.actions_and_movement.cbm_act_fi_05": "يجلس",
+  "core_basics.actions_and_movement.cbm_act_fi_06": "يقف",
+  "core_basics.actions_and_movement.cbm_act_fi_07": "يقفز",
+  "daily_life.food_and_shopping.fi_fs_001": "سوبر ماركت",
+  "daily_life.food_and_shopping.fi_fs_005": "طازج",
+  "daily_life.food_and_shopping.fi_fs_006": "خضروات",
+  "home.appliances.fi_0129": "ثلاجة",
+  "home.appliances.fi_0130": "فرن",
+  "home.appliances.fi_0131": "موقد",
+  "home.appliances.fi_0132": "غسالة",
+  "home.appliances.fi_0135": "مكواة",
+  "home.appliances.fi_0136": "غلاية",
+  "home.appliances.fi_0137": "تلفاز",
+  "home.appliances.fi_0138": "مصباح",
+  "home.appliances.fi_0139": "ميكروويف",
+  "home.appliances.fi_0141": "محمصة",
+  "home.appliances.fi_0142": "مكنسة كهربائية",
+  "home.appliances.fi_0144": "مجمد",
+  "home.appliances.fi_0145": "سخان",
+  "home.appliances.fi_0146": "مجفف شعر",
+  "home.appliances.fi_0147": "مفتاح إضاءة",
+  "home.appliances.fi_0148": "مقبس كهربائي",
+  "home.appliances.fi_0149": "قابس",
+  "home.appliances.fi_0151": "محضر طعام",
+  "home.appliances.fi_0153": "مرطب جو",
+  "home.appliances.fi_0154": "منظم حرارة",
+  "home.bathroom.fi_0059": "صابون",
+  "home.bathroom.fi_0060": "منشفة",
+  "home.bathroom.fi_0061": "فرشاة أسنان",
+  "home.bathroom.fi_0062": "معجون",
+  "home.bathroom.fi_0063": "شامبو",
+  "home.bathroom.fi_0064": "مرآة",
+  "home.bathroom.fi_0065": "دش",
+  "home.bathroom.fi_0067": "فرشاة شعر",
+  "home.bathroom.fi_0068": "إسفنجة",
+  "home.bathroom.fi_0070": "منديل",
+  "home.bathroom.fi_0071": "بلسم",
+  "home.bathroom.fi_0074": "حامل مناشف",
+  "home.bathroom.fi_0075": "ستارة حمام",
+  "home.bathroom.fi_0076": "حوض غسيل",
+  "home.bathroom.fi_0078": "غسول فم",
+  "home.bedroom.fi_0082": "وسادة",
+  "home.bedroom.fi_0085": "خزانة ملابس",
+  "home.bedroom.fi_0087": "مصباح طاولة",
+  "home.bedroom.fi_0088": "علاقة ملابس",
+  "home.bedroom.fi_0089": "مرتبة",
+  "home.bedroom.fi_0091": "غطاء وسادة",
+  "home.bedroom.fi_0092": "طاولة بجانب السرير",
+  "home.bedroom.fi_0094": "درج",
+  "home.bedroom.fi_0097": "لحاف",
+  "home.bedroom.fi_0099": "لوح رأس السرير",
+  "home.bedroom.fi_0100": "طاولة زينة",
+  "home.colors.fi_0001": "أحمر",
+  "home.colors.fi_0002": "أزرق",
+  "home.colors.fi_0003": "أخضر",
+  "home.colors.fi_0004": "أصفر",
+  "home.colors.fi_0005": "أبيض",
+  "home.colors.fi_0006": "أسود",
+  "home.colors.fi_0007": "برتقالي",
+  "home.colors.fi_0008": "وردي",
+  "home.colors.fi_0009": "بنفسجي",
+  "home.colors.fi_0010": "بني",
+  "home.colors.fi_0011": "رمادي",
+  "home.colors.fi_0012": "ذهبي",
+  "home.colors.fi_0013": "فضي",
+  "home.colors.fi_0014": "بيج",
+  "home.colors.fi_0016": "فيروزي",
+  "home.colors.fi_0017": "أخضر زيتوني",
+  "home.colors.fi_0019": "أزرق سماوي",
+  "home.colors.fi_0020": "فاتح",
+  "home.colors.fi_0021": "داكن",
+  "home.colors.fi_0023": "أخضر زمردي",
+  "home.colors.fi_0024": "أبيض عاجي",
+  "home.colors.fi_0025": "نيلي",
+  "home.garden_clean.fi_0155": "حديقة",
+  "home.garden_clean.fi_0156": "مكنسة",
+  "home.garden_clean.fi_0157": "دلو",
+  "home.garden_clean.fi_0158": "سلة مهملات",
+  "home.garden_clean.fi_0159": "عشب",
+  "home.garden_clean.fi_0160": "زهرة",
+  "home.garden_clean.fi_0161": "شجرة",
+  "home.garden_clean.fi_0162": "سياج",
+  "home.garden_clean.fi_0163": "بوابة",
+  "home.garden_clean.fi_0164": "تربة",
+  "home.garden_clean.fi_0165": "ممسحة",
+  "home.garden_clean.fi_0167": "منظف",
+  "home.garden_clean.fi_0168": "خرطوم مياه"
+ },
+ "gloss": {
+  "advanced_topics.society_and_tech.fi_b2_adv_soc_001": {
+   "ar": "تأثير الذكاء الاصطناعي",
+   "en": "impact of ai",
+   "hi": "एआई का प्रभाव"
+  },
+  "advanced_topics.society_and_tech.fi_b2_adv_soc_002": {
+   "ar": "حماية البيانات الشخصية",
+   "en": "personal data protection",
+   "hi": "व्यक्तिगत डेटा सुरक्षा"
+  },
+  "advanced_topics.society_and_tech.fi_b2_adv_soc_005": {
+   "ar": "انتشار المعلومات المضللة",
+   "en": "spread of misinformation",
+   "hi": "गलत जानकारी फैलना"
+  },
+  "advanced_topics.society_and_tech.fi_b2_adv_soc_007": {
+   "ar": "التطور التكنولوجي المستدام",
+   "en": "sustainable technological development",
+   "hi": "टिकाऊ तकनीकी विकास"
+  },
+  "core_basics.actions_and_movement.cbm_act_fi_03": {
+   "ar": "يمشي",
+   "en": "walk",
+   "hi": "चलना"
+  },
+  "core_basics.actions_and_movement.cbm_act_fi_04": {
+   "ar": "يركض",
+   "en": "run",
+   "hi": "दौड़ना"
+  },
+  "core_basics.actions_and_movement.cbm_act_fi_05": {
+   "ar": "يجلس",
+   "en": "sit",
+   "hi": "बैठना"
+  },
+  "core_basics.actions_and_movement.cbm_act_fi_06": {
+   "ar": "يقف",
+   "en": "stand",
+   "hi": "खड़े होना"
+  },
+  "core_basics.actions_and_movement.cbm_act_fi_07": {
+   "ar": "يقفز",
+   "en": "jump",
+   "hi": "कूदना"
+  },
+  "daily_life.food_and_shopping.fi_fs_001": {
+   "ar": "سوبر ماركت",
+   "en": "supermarket",
+   "hi": "सुपरमार्केट"
+  },
+  "daily_life.food_and_shopping.fi_fs_005": {
+   "ar": "طازج",
+   "en": "fresh",
+   "hi": "ताज़ा"
+  },
+  "daily_life.food_and_shopping.fi_fs_006": {
+   "ar": "خضروات",
+   "en": "vegetables",
+   "hi": "सब्जियां"
+  },
+  "home.appliances.fi_0129": {
+   "ar": "ثلاجة",
+   "en": "refrigerator",
+   "hi": "फ्रिज"
+  },
+  "home.appliances.fi_0130": {
+   "ar": "فرن",
+   "en": "oven",
+   "hi": "ओवन"
+  },
+  "home.appliances.fi_0131": {
+   "ar": "موقد",
+   "en": "stove",
+   "hi": "चूल्हा"
+  },
+  "home.appliances.fi_0132": {
+   "ar": "غسالة",
+   "en": "washing machine",
+   "hi": "वॉशिंग मशीन"
+  },
+  "home.appliances.fi_0135": {
+   "ar": "مكواة",
+   "en": "iron",
+   "hi": "इस्तरी"
+  },
+  "home.appliances.fi_0136": {
+   "ar": "غلاية",
+   "en": "kettle",
+   "hi": "केतली"
+  },
+  "home.appliances.fi_0137": {
+   "ar": "تلفاز",
+   "en": "television",
+   "hi": "टेलीविजन"
+  },
+  "home.appliances.fi_0138": {
+   "ar": "مصباح",
+   "en": "light bulb",
+   "hi": "बल्ब"
+  },
+  "home.appliances.fi_0139": {
+   "ar": "ميكروويف",
+   "en": "microwave",
+   "hi": "माइक्रोवेव"
+  },
+  "home.appliances.fi_0141": {
+   "ar": "محمصة",
+   "en": "toaster",
+   "hi": "टोस्टर"
+  },
+  "home.appliances.fi_0142": {
+   "ar": "مكنسة كهربائية",
+   "en": "vacuum cleaner",
+   "hi": "वैक्यूम क्लीनर"
+  },
+  "home.appliances.fi_0144": {
+   "ar": "مجمد",
+   "en": "freezer",
+   "hi": "फ्रीजर"
+  },
+  "home.appliances.fi_0145": {
+   "ar": "سخان",
+   "en": "heater",
+   "hi": "हीटर"
+  },
+  "home.appliances.fi_0146": {
+   "ar": "مجفف شعر",
+   "en": "hair dryer",
+   "hi": "हेयर ड्रायर"
+  },
+  "home.appliances.fi_0147": {
+   "ar": "مفتاح إضاءة",
+   "en": "light switch",
+   "hi": "बिजली का स्विच"
+  },
+  "home.appliances.fi_0148": {
+   "ar": "مقبس كهربائي",
+   "en": "power outlet",
+   "hi": "सॉकेट"
+  },
+  "home.appliances.fi_0149": {
+   "ar": "قابس",
+   "en": "plug",
+   "hi": "प्लग"
+  },
+  "home.appliances.fi_0151": {
+   "ar": "محضر طعام",
+   "en": "food processor",
+   "hi": "फूड प्रोसेसर"
+  },
+  "home.appliances.fi_0153": {
+   "ar": "مرطب جو",
+   "en": "humidifier",
+   "hi": "ह्यूमिडिफायर"
+  },
+  "home.appliances.fi_0154": {
+   "ar": "منظم حرارة",
+   "en": "thermostat",
+   "hi": "थर्मोस्टेट"
+  },
+  "home.bathroom.fi_0059": {
+   "ar": "صابون",
+   "en": "soap",
+   "hi": "साबुन"
+  },
+  "home.bathroom.fi_0060": {
+   "ar": "منشفة",
+   "en": "towel",
+   "hi": "तौलिया"
+  },
+  "home.bathroom.fi_0061": {
+   "ar": "فرشاة أسنان",
+   "en": "toothbrush",
+   "hi": "टूथब्रश"
+  },
+  "home.bathroom.fi_0062": {
+   "ar": "معجون",
+   "en": "paste",
+   "hi": "पेस्ट"
+  },
+  "home.bathroom.fi_0063": {
+   "ar": "شامبو",
+   "en": "shampoo",
+   "hi": "शैंपू"
+  },
+  "home.bathroom.fi_0064": {
+   "ar": "مرآة",
+   "en": "mirror",
+   "hi": "आईना"
+  },
+  "home.bathroom.fi_0065": {
+   "ar": "دش",
+   "en": "shower",
+   "hi": "शॉवर"
+  },
+  "home.bathroom.fi_0067": {
+   "ar": "فرشاة شعر",
+   "en": "hairbrush",
+   "hi": "बालों का ब्रश"
+  },
+  "home.bathroom.fi_0068": {
+   "ar": "إسفنجة",
+   "en": "sponge",
+   "hi": "स्पंज"
+  },
+  "home.bathroom.fi_0070": {
+   "ar": "منديل",
+   "en": "tissue",
+   "hi": "टिश्यू पेपर"
+  },
+  "home.bathroom.fi_0071": {
+   "ar": "بلسم",
+   "en": "conditioner",
+   "hi": "कंडीशनर"
+  },
+  "home.bathroom.fi_0074": {
+   "ar": "حامل مناشف",
+   "en": "towel rack",
+   "hi": "तौलिया स्टैंड"
+  },
+  "home.bathroom.fi_0075": {
+   "ar": "ستارة حمام",
+   "en": "shower curtain",
+   "hi": "शॉवर का पर्दा"
+  },
+  "home.bathroom.fi_0076": {
+   "ar": "حوض غسيل",
+   "en": "sink",
+   "hi": "सिंक"
+  },
+  "home.bathroom.fi_0078": {
+   "ar": "غسول فم",
+   "en": "mouthwash",
+   "hi": "माउथवॉश"
+  },
+  "home.bedroom.fi_0082": {
+   "ar": "وسادة",
+   "en": "pillow",
+   "hi": "तकिया"
+  },
+  "home.bedroom.fi_0085": {
+   "ar": "خزانة ملابس",
+   "en": "wardrobe",
+   "hi": "अलमारी"
+  },
+  "home.bedroom.fi_0087": {
+   "ar": "مصباح طاولة",
+   "en": "table lamp",
+   "hi": "टेबल लैंप"
+  },
+  "home.bedroom.fi_0088": {
+   "ar": "علاقة ملابس",
+   "en": "clothes hanger",
+   "hi": "कपड़ों का हैंगर"
+  },
+  "home.bedroom.fi_0089": {
+   "ar": "مرتبة",
+   "en": "mattress",
+   "hi": "गद्दा"
+  },
+  "home.bedroom.fi_0091": {
+   "ar": "غطاء وسادة",
+   "en": "pillowcase",
+   "hi": "तकिये का गिलाफ"
+  },
+  "home.bedroom.fi_0092": {
+   "ar": "طاولة بجانب السرير",
+   "en": "nightstand",
+   "hi": "नाइटस्टैंड"
+  },
+  "home.bedroom.fi_0094": {
+   "ar": "درج",
+   "en": "drawer",
+   "hi": "दराज"
+  },
+  "home.bedroom.fi_0097": {
+   "ar": "لحاف",
+   "en": "duvet",
+   "hi": "रजाई"
+  },
+  "home.bedroom.fi_0099": {
+   "ar": "لوح رأس السرير",
+   "en": "headboard",
+   "hi": "पलंग का सिरहाना"
+  },
+  "home.bedroom.fi_0100": {
+   "ar": "طاولة زينة",
+   "en": "dressing table",
+   "hi": "ड्रेसिंग टेबल"
+  },
+  "home.colors.fi_0001": {
+   "ar": "أحمر",
+   "en": "red",
+   "hi": "लाल"
+  },
+  "home.colors.fi_0002": {
+   "ar": "أزرق",
+   "en": "blue",
+   "hi": "नीला"
+  },
+  "home.colors.fi_0003": {
+   "ar": "أخضر",
+   "en": "green",
+   "hi": "हरा"
+  },
+  "home.colors.fi_0004": {
+   "ar": "أصفر",
+   "en": "yellow",
+   "hi": "पीला"
+  },
+  "home.colors.fi_0005": {
+   "ar": "أبيض",
+   "en": "white",
+   "hi": "सफेद"
+  },
+  "home.colors.fi_0006": {
+   "ar": "أسود",
+   "en": "black",
+   "hi": "काला"
+  },
+  "home.colors.fi_0007": {
+   "ar": "برتقالي",
+   "en": "orange",
+   "hi": "नारंगी"
+  },
+  "home.colors.fi_0008": {
+   "ar": "وردي",
+   "en": "pink",
+   "hi": "गुलाबी"
+  },
+  "home.colors.fi_0009": {
+   "ar": "بنفسجي",
+   "en": "purple",
+   "hi": "बैंगनी"
+  },
+  "home.colors.fi_0010": {
+   "ar": "بني",
+   "en": "brown",
+   "hi": "भूरा"
+  },
+  "home.colors.fi_0011": {
+   "ar": "رمادي",
+   "en": "gray",
+   "hi": "स्लेटी"
+  },
+  "home.colors.fi_0012": {
+   "ar": "ذهبي",
+   "en": "golden",
+   "hi": "सुनहरा"
+  },
+  "home.colors.fi_0013": {
+   "ar": "فضي",
+   "en": "silver",
+   "hi": "चांदी जैसा"
+  },
+  "home.colors.fi_0014": {
+   "ar": "بيج",
+   "en": "beige",
+   "hi": "बेज"
+  },
+  "home.colors.fi_0016": {
+   "ar": "فيروزي",
+   "en": "turquoise",
+   "hi": "फ़िरोज़ी"
+  },
+  "home.colors.fi_0017": {
+   "ar": "أخضر زيتوني",
+   "en": "olive green",
+   "hi": "जैतून हरा"
+  },
+  "home.colors.fi_0019": {
+   "ar": "أزرق سماوي",
+   "en": "sky blue",
+   "hi": "आसमानी नीला"
+  },
+  "home.colors.fi_0020": {
+   "ar": "فاتح",
+   "en": "light",
+   "hi": "हल्का"
+  },
+  "home.colors.fi_0021": {
+   "ar": "داكن",
+   "en": "dark",
+   "hi": "गहरा"
+  },
+  "home.colors.fi_0023": {
+   "ar": "أخضر زمردي",
+   "en": "emerald green",
+   "hi": "पन्ना हरा"
+  },
+  "home.colors.fi_0024": {
+   "ar": "أبيض عاجي",
+   "en": "ivory white",
+   "hi": "हाथीदांत सफेद"
+  },
+  "home.colors.fi_0025": {
+   "ar": "نيلي",
+   "en": "indigo",
+   "hi": "नील रंग"
+  },
+  "home.garden_clean.fi_0155": {
+   "ar": "حديقة",
+   "en": "garden",
+   "hi": "बगीचा"
+  },
+  "home.garden_clean.fi_0156": {
+   "ar": "مكنسة",
+   "en": "broom",
+   "hi": "झाड़ू"
+  },
+  "home.garden_clean.fi_0157": {
+   "ar": "دلو",
+   "en": "bucket",
+   "hi": "बाल्टी"
+  },
+  "home.garden_clean.fi_0158": {
+   "ar": "سلة مهملات",
+   "en": "trash can",
+   "hi": "कूड़ेदान"
+  },
+  "home.garden_clean.fi_0159": {
+   "ar": "عشب",
+   "en": "grass",
+   "hi": "घास"
+  },
+  "home.garden_clean.fi_0160": {
+   "ar": "زهرة",
+   "en": "flower",
+   "hi": "फूल"
+  },
+  "home.garden_clean.fi_0161": {
+   "ar": "شجرة",
+   "en": "tree",
+   "hi": "पेड़"
+  },
+  "home.garden_clean.fi_0162": {
+   "ar": "سياج",
+   "en": "fence",
+   "hi": "बाड़"
+  },
+  "home.garden_clean.fi_0163": {
+   "ar": "بوابة",
+   "en": "gate",
+   "hi": "गेट"
+  },
+  "home.garden_clean.fi_0164": {
+   "ar": "تربة",
+   "en": "soil",
+   "hi": "मिट्टी"
+  },
+  "home.garden_clean.fi_0165": {
+   "ar": "ممسحة",
+   "en": "mop",
+   "hi": "पोंछा"
+  },
+  "home.garden_clean.fi_0167": {
+   "ar": "منظف",
+   "en": "detergent",
+   "hi": "डिटर्जेंट"
+  },
+  "home.garden_clean.fi_0168": {
+   "ar": "خرطوم مياه",
+   "en": "water hose",
+   "hi": "पानी का पाइप"
+  }
+ },
  "items": {
   "advanced_topics.society_and_tech.fi_b2_adv_soc_001": "tekoälyn vaikutus",
   "advanced_topics.society_and_tech.fi_b2_adv_soc_002": "henkilötietojen suoja",
