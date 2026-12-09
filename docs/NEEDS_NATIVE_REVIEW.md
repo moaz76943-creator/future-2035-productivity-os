@@ -2,7 +2,7 @@
 
 All hand batches (core_25 to core_35) were written without a native reviewer. Please check, in this order:
 
-- `tr` `lest` (links_logic) was written as "... diye" (a construction, not one word); replace or remove it.
+- (removed 2026-12-09, see docs/CLEANUP_REPORT.md) `tr` lest, `el` restless, the whole `sw` "mwenye ..." set, `si` batches 47-49.
 - `el` `restless` (feelings) may contain a Latin letter in the first character; re-type it in Greek.
 - Compound or sense-dependent cells: `de` "Prototyp bauen", `pt` "fazer brainstorming", `nl` "prototype maken", `sk` "oddaný" for committed, `ru` "преданный делу" for committed.
 - Languages not trusted without a reviewer and left untouched: bo, ug, dv, ff, gn, hmn, haw, ckb, as, fo and the other rare non-UI packs.
@@ -24,3 +24,6 @@ All written by hand without native review. Please check first (these are the cel
 - `eu zh bs mn ky fil`: `mn` and `ky` Cyrillic cells (many "-тай/-луу" adjectives are literal); `eu` "garratz-gozoa", "begirunetsua"; `fil` English loans ("flashcard", "subtitle", "shampoo").
 - zh_Hant: `packs/hand/zh_hant_from_zh_3.csv` and `zh_hant_from_zh_4.csv` are machine conversions (OpenCC s2twp) of the zh cells from batches 50 and 51; native review needed.
 - `he` (Hebrew) is not a UI language in this project (no pack), so it was skipped. Rare packs (bo ug dv ff gn hmn haw ckb as fo ...) were not touched on purpose.
+
+## Batches 53-56 (uk sl nb ca hr sk; de fr es it pt nl; ru pl tr cs sv ro; hu fi el bg da id)
+Written by hand, no native review. Please check first: `pt` (Brazil vs Portugal forms were left blank where they differ: calf, thyroid, hormone, blender, fridge, dishwasher, wholesale, in stock), `ca` cranberry "nabiu vermell", `el` bride/groom (the same word means daughter/son-in-law, so those two were left blank), `id` loans (blueberry, cranberry, asparagus), `tr` toddler/grandson (left blank), `ro` shallot/lemongrass, `sv` "shoppingkasse", `da` "foodprocessor", `hu` "mogyoróhagyma".

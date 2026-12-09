@@ -1,0 +1,1429 @@
+lang,branch,en,reason
+ur,life.food_drink,lemon,explanatory colour phrase
+el,home.bathroom,conditioner,Latin letters in Greek cell
+tl,study.polite_phrases,could you help me,explanatory phrase
+tl,study.polite_phrases,could you repeat that,explanatory phrase
+tl,study.polite_phrases,let me know,explanatory phrase
+tl,study.polite_phrases,may I ask,explanatory phrase
+tl,study.polite_phrases,thank you for your time,explanatory phrase
+tl,home.furniture,drawer,explanatory phrase
+tl,home.furniture,armchair,explanatory phrase
+tl,home.furniture,nightstand,explanatory phrase
+tl,home.house_rooms,attic,explanatory phrase
+tl,life.drinks,mint tea,explanatory phrase
+tl,life.meat_fish,lamb,explanatory phrase
+tl,life.restaurant,table for two,explanatory phrase
+tl,world.water_sea,tide,explanatory phrase
+tl,world.environment,wildlife,explanatory phrase
+tl,world.airport,window seat,explanatory phrase
+tl,world.hotel_tourism,room for one,explanatory phrase
+tl,world.hotel_tourism,double room,explanatory phrase
+tl,world.safety,first aid kit,explanatory phrase
+tl,world.safety,seat belt safety,explanatory phrase
+tl,world.directions,here,explanatory phrase
+tl,world.directions,there,explanatory phrase
+tl,world.farm_pets,pet food,explanatory phrase
+tl,home.house_rooms,children's room,explanatory phrase
+tl,life.restaurant,not spicy,explanatory phrase
+tl,life.personal_care,bathroom mirror,explanatory phrase
+sw,life.feelings,stressed,"explanatory construction, not one word"
+sw,study.adjectives,boring,"explanatory construction, not one word"
+sw,study.adjectives,interesting,"explanatory construction, not one word"
+sw,life.daily_routine,bedtime,"explanatory construction, not one word"
+sw,life.daily_routine,chore,"explanatory construction, not one word"
+sw,life.daily_routine,commute,"explanatory construction, not one word"
+sw,life.daily_routine,deadline,"explanatory construction, not one word"
+sw,life.daily_routine,routine,"explanatory construction, not one word"
+sw,life.daily_routine,clock,"explanatory construction, not one word"
+sw,life.daily_routine,laundry,"explanatory construction, not one word"
+th,life.feelings,ecstatic,doubtful
+sw,life.restaurant,appetite,"explanatory construction, not one word"
+sw,life.restaurant,utensil,"explanatory construction, not one word"
+sw,study.calendar,daily,"explanatory construction, not one word"
+sw,study.calendar,monthly,"explanatory construction, not one word"
+sw,study.calendar,weekday,"explanatory construction, not one word"
+sw,study.calendar,weekly,"explanatory construction, not one word"
+sw,study.calendar,yearly,"explanatory construction, not one word"
+sw,life.shopping,checkout,"explanatory construction, not one word"
+sw,life.family_traits,caring,"explanatory construction, not one word"
+sw,life.family_traits,diligent,"explanatory construction, not one word"
+sw,life.family_traits,hopeful,"explanatory construction, not one word"
+sw,world.directions,landmark,"explanatory construction, not one word"
+sw,study.core_verbs,optimize,"explanatory construction, not one word"
+sw,life.greetings_manners,cordial,"explanatory construction, not one word"
+sw,life.greetings_manners,gracious,"explanatory construction, not one word"
+sw,life.greetings_manners,polite,"explanatory construction, not one word"
+sw,study.polite_phrases,Kind regards,"explanatory construction, not one word"
+sw,study.polite_phrases,Warm regards,"explanatory construction, not one word"
+tr,study.grammar_links,lest,"construction ""... diye"", not one word"
+el,life.feelings,restless,Latin letter in a Greek word
+ar,life.feelings,ecstatic,doubtful form
+ur,life.clothing,thobe,loanword guess
+ur,home.colors,lemon,explanatory colour phrase
+th,home.colors,aquamarine,doubtful
+th,study.calendar,solstice,doubtful
+is,life.feelings,ecstatic,"idiom, not one word"
+lt,world.directions,zenith,"guessed academic/colour term, needs native review"
+lv,world.directions,zenith,"guessed academic/colour term, needs native review"
+et,world.directions,zenith,"guessed academic/colour term, needs native review"
+is,world.directions,zenith,"guessed academic/colour term, needs native review"
+sq,world.directions,zenith,"guessed academic/colour term, needs native review"
+mk,world.directions,zenith,"guessed academic/colour term, needs native review"
+lt,world.directions,latitude,"guessed academic/colour term, needs native review"
+lv,world.directions,latitude,wrong grammar
+et,world.directions,latitude,"guessed academic/colour term, needs native review"
+is,world.directions,latitude,"guessed academic/colour term, needs native review"
+sq,world.directions,latitude,"guessed academic/colour term, needs native review"
+mk,world.directions,latitude,"guessed academic/colour term, needs native review"
+lt,world.directions,longitude,"guessed academic/colour term, needs native review"
+lv,world.directions,longitude,"guessed academic/colour term, needs native review"
+et,world.directions,longitude,"guessed academic/colour term, needs native review"
+is,world.directions,longitude,"guessed academic/colour term, needs native review"
+sq,world.directions,longitude,"guessed academic/colour term, needs native review"
+mk,world.directions,longitude,"guessed academic/colour term, needs native review"
+lt,world.directions,concentric,"guessed academic/colour term, needs native review"
+lv,world.directions,concentric,"guessed academic/colour term, needs native review"
+et,world.directions,concentric,"guessed academic/colour term, needs native review"
+is,world.directions,concentric,"guessed academic/colour term, needs native review"
+sq,world.directions,concentric,"guessed academic/colour term, needs native review"
+mk,world.directions,concentric,"guessed academic/colour term, needs native review"
+lt,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+lv,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+et,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+is,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+sq,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+mk,world.directions,perpendicular,wrong sense (normal)
+lt,world.directions,vector,"guessed academic/colour term, needs native review"
+lv,world.directions,vector,"guessed academic/colour term, needs native review"
+et,world.directions,vector,"guessed academic/colour term, needs native review"
+is,world.directions,vector,"guessed academic/colour term, needs native review"
+sq,world.directions,vector,"guessed academic/colour term, needs native review"
+mk,world.directions,vector,"guessed academic/colour term, needs native review"
+lt,world.directions,intersecting,"guessed academic/colour term, needs native review"
+lv,world.directions,intersecting,"guessed academic/colour term, needs native review"
+et,world.directions,intersecting,"guessed academic/colour term, needs native review"
+is,world.directions,intersecting,"guessed academic/colour term, needs native review"
+sq,world.directions,intersecting,"guessed academic/colour term, needs native review"
+mk,world.directions,intersecting,explanatory phrase
+lt,life.clothing,kaftan,"guessed academic/colour term, needs native review"
+lv,life.clothing,kaftan,"guessed academic/colour term, needs native review"
+et,life.clothing,kaftan,"guessed academic/colour term, needs native review"
+is,life.clothing,kaftan,"guessed academic/colour term, needs native review"
+sq,life.clothing,kaftan,"guessed academic/colour term, needs native review"
+mk,life.clothing,kaftan,"guessed academic/colour term, needs native review"
+lt,life.clothing,poncho,"guessed academic/colour term, needs native review"
+lv,life.clothing,poncho,"guessed academic/colour term, needs native review"
+et,life.clothing,poncho,"guessed academic/colour term, needs native review"
+is,life.clothing,poncho,"guessed academic/colour term, needs native review"
+sq,life.clothing,poncho,"guessed academic/colour term, needs native review"
+mk,life.clothing,poncho,"guessed academic/colour term, needs native review"
+lt,home.colors,magenta,"guessed academic/colour term, needs native review"
+lv,home.colors,magenta,"guessed academic/colour term, needs native review"
+et,home.colors,magenta,"guessed academic/colour term, needs native review"
+is,home.colors,magenta,"guessed academic/colour term, needs native review"
+sq,home.colors,magenta,"guessed academic/colour term, needs native review"
+mk,home.colors,magenta,"guessed academic/colour term, needs native review"
+lt,home.colors,mauve,"guessed academic/colour term, needs native review"
+lv,home.colors,mauve,"guessed academic/colour term, needs native review"
+et,home.colors,mauve,"guessed academic/colour term, needs native review"
+is,home.colors,mauve,"guessed academic/colour term, needs native review"
+sq,home.colors,mauve,"guessed academic/colour term, needs native review"
+mk,home.colors,mauve,"guessed academic/colour term, needs native review"
+lt,home.colors,ochre,"guessed academic/colour term, needs native review"
+lv,home.colors,ochre,"guessed academic/colour term, needs native review"
+et,home.colors,ochre,"guessed academic/colour term, needs native review"
+is,home.colors,ochre,"guessed academic/colour term, needs native review"
+sq,home.colors,ochre,"guessed academic/colour term, needs native review"
+mk,home.colors,ochre,"guessed academic/colour term, needs native review"
+lt,home.colors,sepia,"guessed academic/colour term, needs native review"
+lv,home.colors,sepia,"guessed academic/colour term, needs native review"
+et,home.colors,sepia,"guessed academic/colour term, needs native review"
+is,home.colors,sepia,"guessed academic/colour term, needs native review"
+sq,home.colors,sepia,"guessed academic/colour term, needs native review"
+mk,home.colors,sepia,"guessed academic/colour term, needs native review"
+lt,home.colors,auburn,"guessed academic/colour term, needs native review"
+lv,home.colors,auburn,"guessed academic/colour term, needs native review"
+et,home.colors,auburn,"guessed academic/colour term, needs native review"
+is,home.colors,auburn,"guessed academic/colour term, needs native review"
+sq,home.colors,auburn,"guessed academic/colour term, needs native review"
+mk,home.colors,auburn,"guessed academic/colour term, needs native review"
+lt,home.colors,garnet,"guessed academic/colour term, needs native review"
+lv,home.colors,garnet,"guessed academic/colour term, needs native review"
+et,home.colors,garnet,"guessed academic/colour term, needs native review"
+is,home.colors,garnet,"guessed academic/colour term, needs native review"
+sq,home.colors,garnet,"guessed academic/colour term, needs native review"
+mk,home.colors,garnet,"guessed academic/colour term, needs native review"
+lt,home.colors,saffron,"guessed academic/colour term, needs native review"
+lv,home.colors,saffron,"guessed academic/colour term, needs native review"
+et,home.colors,saffron,"guessed academic/colour term, needs native review"
+is,home.colors,saffron,"guessed academic/colour term, needs native review"
+sq,home.colors,saffron,"guessed academic/colour term, needs native review"
+mk,home.colors,saffron,"guessed academic/colour term, needs native review"
+lt,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+lv,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+et,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+is,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+sq,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+mk,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+lt,home.colors,periwinkle,"guessed academic/colour term, needs native review"
+lv,home.colors,periwinkle,"guessed academic/colour term, needs native review"
+et,home.colors,periwinkle,"guessed academic/colour term, needs native review"
+is,home.colors,periwinkle,"guessed academic/colour term, needs native review"
+sq,home.colors,periwinkle,"guessed academic/colour term, needs native review"
+mk,home.colors,periwinkle,"guessed academic/colour term, needs native review"
+lt,home.colors,umber,"guessed academic/colour term, needs native review"
+lv,home.colors,umber,"guessed academic/colour term, needs native review"
+et,home.colors,umber,"guessed academic/colour term, needs native review"
+is,home.colors,umber,"guessed academic/colour term, needs native review"
+sq,home.colors,umber,"guessed academic/colour term, needs native review"
+mk,home.colors,umber,"guessed academic/colour term, needs native review"
+lt,home.colors,cerulean,"guessed academic/colour term, needs native review"
+lv,home.colors,cerulean,"guessed academic/colour term, needs native review"
+et,home.colors,cerulean,"guessed academic/colour term, needs native review"
+is,home.colors,cerulean,"guessed academic/colour term, needs native review"
+sq,home.colors,cerulean,"guessed academic/colour term, needs native review"
+mk,home.colors,cerulean,"guessed academic/colour term, needs native review"
+lt,home.colors,vermilion,"guessed academic/colour term, needs native review"
+lv,home.colors,vermilion,"guessed academic/colour term, needs native review"
+et,home.colors,vermilion,"guessed academic/colour term, needs native review"
+is,home.colors,vermilion,"guessed academic/colour term, needs native review"
+sq,home.colors,vermilion,"guessed academic/colour term, needs native review"
+mk,home.colors,vermilion,"guessed academic/colour term, needs native review"
+lt,home.colors,malachite,"guessed academic/colour term, needs native review"
+lv,home.colors,malachite,"guessed academic/colour term, needs native review"
+et,home.colors,malachite,"guessed academic/colour term, needs native review"
+is,home.colors,malachite,"guessed academic/colour term, needs native review"
+sq,home.colors,malachite,"guessed academic/colour term, needs native review"
+mk,home.colors,malachite,"guessed academic/colour term, needs native review"
+lt,study.calendar,equinox,"guessed academic/colour term, needs native review"
+lv,study.calendar,equinox,"guessed academic/colour term, needs native review"
+et,study.calendar,equinox,"guessed academic/colour term, needs native review"
+is,study.calendar,equinox,"guessed academic/colour term, needs native review"
+sq,study.calendar,equinox,"guessed academic/colour term, needs native review"
+mk,study.calendar,equinox,"guessed academic/colour term, needs native review"
+lt,study.calendar,solstice,"guessed academic/colour term, needs native review"
+lv,study.calendar,solstice,"guessed academic/colour term, needs native review"
+et,study.calendar,solstice,"guessed academic/colour term, needs native review"
+is,study.calendar,solstice,"guessed academic/colour term, needs native review"
+sq,study.calendar,solstice,"guessed academic/colour term, needs native review"
+mk,study.calendar,solstice,"guessed academic/colour term, needs native review"
+lt,study.math,perpendicular,"guessed academic/colour term, needs native review"
+lv,study.math,perpendicular,"guessed academic/colour term, needs native review"
+et,study.math,perpendicular,"guessed academic/colour term, needs native review"
+is,study.math,perpendicular,"guessed academic/colour term, needs native review"
+sq,study.math,perpendicular,"guessed academic/colour term, needs native review"
+mk,study.math,perpendicular,wrong sense (normal)
+ka,study.adjectives,insightful,wrong sense
+be,world.directions,zenith,"guessed academic/colour term, needs native review"
+hy,world.directions,zenith,"guessed academic/colour term, needs native review"
+ka,world.directions,zenith,"guessed academic/colour term, needs native review"
+az,world.directions,zenith,"guessed academic/colour term, needs native review"
+kk,world.directions,zenith,"guessed academic/colour term, needs native review"
+uz,world.directions,zenith,"guessed academic/colour term, needs native review"
+be,world.directions,latitude,"guessed academic/colour term, needs native review"
+hy,world.directions,latitude,"guessed academic/colour term, needs native review"
+ka,world.directions,latitude,"guessed academic/colour term, needs native review"
+az,world.directions,latitude,"guessed academic/colour term, needs native review"
+kk,world.directions,latitude,"guessed academic/colour term, needs native review"
+uz,world.directions,latitude,"guessed academic/colour term, needs native review"
+be,world.directions,longitude,"guessed academic/colour term, needs native review"
+hy,world.directions,longitude,"guessed academic/colour term, needs native review"
+ka,world.directions,longitude,"guessed academic/colour term, needs native review"
+az,world.directions,longitude,"guessed academic/colour term, needs native review"
+kk,world.directions,longitude,"guessed academic/colour term, needs native review"
+uz,world.directions,longitude,"guessed academic/colour term, needs native review"
+be,world.directions,concentric,"guessed academic/colour term, needs native review"
+hy,world.directions,concentric,"guessed academic/colour term, needs native review"
+ka,world.directions,concentric,"guessed academic/colour term, needs native review"
+az,world.directions,concentric,"guessed academic/colour term, needs native review"
+kk,world.directions,concentric,"guessed academic/colour term, needs native review"
+uz,world.directions,concentric,"guessed academic/colour term, needs native review"
+be,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+hy,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+ka,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+az,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+kk,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+uz,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+be,world.directions,vector,"guessed academic/colour term, needs native review"
+hy,world.directions,vector,"guessed academic/colour term, needs native review"
+ka,world.directions,vector,"guessed academic/colour term, needs native review"
+az,world.directions,vector,"guessed academic/colour term, needs native review"
+kk,world.directions,vector,"guessed academic/colour term, needs native review"
+uz,world.directions,vector,"guessed academic/colour term, needs native review"
+be,world.directions,intersecting,"guessed academic/colour term, needs native review"
+hy,world.directions,intersecting,"guessed academic/colour term, needs native review"
+ka,world.directions,intersecting,"guessed academic/colour term, needs native review"
+az,world.directions,intersecting,"guessed academic/colour term, needs native review"
+kk,world.directions,intersecting,"guessed academic/colour term, needs native review"
+uz,world.directions,intersecting,"guessed academic/colour term, needs native review"
+be,life.clothing,kaftan,"guessed academic/colour term, needs native review"
+hy,life.clothing,kaftan,"guessed academic/colour term, needs native review"
+ka,life.clothing,kaftan,"guessed academic/colour term, needs native review"
+az,life.clothing,kaftan,"guessed academic/colour term, needs native review"
+kk,life.clothing,kaftan,"guessed academic/colour term, needs native review"
+uz,life.clothing,kaftan,"guessed academic/colour term, needs native review"
+be,life.clothing,poncho,"guessed academic/colour term, needs native review"
+hy,life.clothing,poncho,"guessed academic/colour term, needs native review"
+ka,life.clothing,poncho,"guessed academic/colour term, needs native review"
+az,life.clothing,poncho,"guessed academic/colour term, needs native review"
+kk,life.clothing,poncho,"guessed academic/colour term, needs native review"
+uz,life.clothing,poncho,"guessed academic/colour term, needs native review"
+be,home.colors,magenta,"guessed academic/colour term, needs native review"
+hy,home.colors,magenta,"guessed academic/colour term, needs native review"
+ka,home.colors,magenta,"guessed academic/colour term, needs native review"
+az,home.colors,magenta,"guessed academic/colour term, needs native review"
+kk,home.colors,magenta,"guessed academic/colour term, needs native review"
+uz,home.colors,magenta,"guessed academic/colour term, needs native review"
+be,home.colors,ochre,"guessed academic/colour term, needs native review"
+hy,home.colors,ochre,"guessed academic/colour term, needs native review"
+ka,home.colors,ochre,"guessed academic/colour term, needs native review"
+az,home.colors,ochre,"guessed academic/colour term, needs native review"
+kk,home.colors,ochre,"guessed academic/colour term, needs native review"
+uz,home.colors,ochre,"guessed academic/colour term, needs native review"
+be,home.colors,sepia,"guessed academic/colour term, needs native review"
+hy,home.colors,sepia,"guessed academic/colour term, needs native review"
+ka,home.colors,sepia,"guessed academic/colour term, needs native review"
+az,home.colors,sepia,"guessed academic/colour term, needs native review"
+kk,home.colors,sepia,"guessed academic/colour term, needs native review"
+uz,home.colors,sepia,"guessed academic/colour term, needs native review"
+be,home.colors,auburn,"guessed academic/colour term, needs native review"
+hy,home.colors,auburn,"guessed academic/colour term, needs native review"
+ka,home.colors,auburn,"guessed academic/colour term, needs native review"
+az,home.colors,auburn,"guessed academic/colour term, needs native review"
+kk,home.colors,auburn,"guessed academic/colour term, needs native review"
+uz,home.colors,auburn,"guessed academic/colour term, needs native review"
+be,home.colors,garnet,"guessed academic/colour term, needs native review"
+hy,home.colors,garnet,"guessed academic/colour term, needs native review"
+ka,home.colors,garnet,"guessed academic/colour term, needs native review"
+az,home.colors,garnet,"guessed academic/colour term, needs native review"
+kk,home.colors,garnet,"guessed academic/colour term, needs native review"
+uz,home.colors,garnet,"guessed academic/colour term, needs native review"
+be,home.colors,saffron,"guessed academic/colour term, needs native review"
+hy,home.colors,saffron,"guessed academic/colour term, needs native review"
+ka,home.colors,saffron,"guessed academic/colour term, needs native review"
+az,home.colors,saffron,"guessed academic/colour term, needs native review"
+kk,home.colors,saffron,"guessed academic/colour term, needs native review"
+uz,home.colors,saffron,"guessed academic/colour term, needs native review"
+be,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+hy,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+ka,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+az,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+kk,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+uz,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+be,home.colors,umber,"guessed academic/colour term, needs native review"
+hy,home.colors,umber,"guessed academic/colour term, needs native review"
+ka,home.colors,umber,"guessed academic/colour term, needs native review"
+az,home.colors,umber,"guessed academic/colour term, needs native review"
+kk,home.colors,umber,"guessed academic/colour term, needs native review"
+uz,home.colors,umber,"guessed academic/colour term, needs native review"
+be,home.colors,cerulean,"guessed academic/colour term, needs native review"
+hy,home.colors,cerulean,"guessed academic/colour term, needs native review"
+ka,home.colors,cerulean,"guessed academic/colour term, needs native review"
+az,home.colors,cerulean,"guessed academic/colour term, needs native review"
+kk,home.colors,cerulean,"guessed academic/colour term, needs native review"
+uz,home.colors,cerulean,"guessed academic/colour term, needs native review"
+be,home.colors,vermilion,"guessed academic/colour term, needs native review"
+hy,home.colors,vermilion,"guessed academic/colour term, needs native review"
+ka,home.colors,vermilion,"guessed academic/colour term, needs native review"
+az,home.colors,vermilion,"guessed academic/colour term, needs native review"
+kk,home.colors,vermilion,"guessed academic/colour term, needs native review"
+uz,home.colors,vermilion,"guessed academic/colour term, needs native review"
+be,home.colors,malachite,"guessed academic/colour term, needs native review"
+hy,home.colors,malachite,"guessed academic/colour term, needs native review"
+ka,home.colors,malachite,"guessed academic/colour term, needs native review"
+az,home.colors,malachite,"guessed academic/colour term, needs native review"
+kk,home.colors,malachite,"guessed academic/colour term, needs native review"
+uz,home.colors,malachite,"guessed academic/colour term, needs native review"
+be,study.calendar,equinox,"guessed academic/colour term, needs native review"
+hy,study.calendar,equinox,"guessed academic/colour term, needs native review"
+ka,study.calendar,equinox,"guessed academic/colour term, needs native review"
+az,study.calendar,equinox,"guessed academic/colour term, needs native review"
+kk,study.calendar,equinox,"guessed academic/colour term, needs native review"
+uz,study.calendar,equinox,"guessed academic/colour term, needs native review"
+be,study.calendar,solstice,"guessed academic/colour term, needs native review"
+hy,study.calendar,solstice,"guessed academic/colour term, needs native review"
+ka,study.calendar,solstice,"guessed academic/colour term, needs native review"
+az,study.calendar,solstice,"guessed academic/colour term, needs native review"
+kk,study.calendar,solstice,"guessed academic/colour term, needs native review"
+uz,study.calendar,solstice,"guessed academic/colour term, needs native review"
+be,study.math,perpendicular,"guessed academic/colour term, needs native review"
+hy,study.math,perpendicular,"guessed academic/colour term, needs native review"
+ka,study.math,perpendicular,"guessed academic/colour term, needs native review"
+az,study.math,perpendicular,"guessed academic/colour term, needs native review"
+kk,study.math,perpendicular,"guessed academic/colour term, needs native review"
+uz,study.math,perpendicular,"guessed academic/colour term, needs native review"
+ta,world.directions,zenith,"guessed academic/colour term, needs native review"
+te,world.directions,zenith,"guessed academic/colour term, needs native review"
+ml,world.directions,zenith,"guessed academic/colour term, needs native review"
+kn,world.directions,zenith,"guessed academic/colour term, needs native review"
+mr,world.directions,zenith,"guessed academic/colour term, needs native review"
+gu,world.directions,zenith,"guessed academic/colour term, needs native review"
+ta,world.directions,latitude,"guessed academic/colour term, needs native review"
+te,world.directions,latitude,"guessed academic/colour term, needs native review"
+ml,world.directions,latitude,"guessed academic/colour term, needs native review"
+kn,world.directions,latitude,"guessed academic/colour term, needs native review"
+mr,world.directions,latitude,"guessed academic/colour term, needs native review"
+gu,world.directions,latitude,"guessed academic/colour term, needs native review"
+ta,world.directions,longitude,"guessed academic/colour term, needs native review"
+te,world.directions,longitude,"guessed academic/colour term, needs native review"
+ml,world.directions,longitude,"guessed academic/colour term, needs native review"
+kn,world.directions,longitude,"guessed academic/colour term, needs native review"
+mr,world.directions,longitude,"guessed academic/colour term, needs native review"
+gu,world.directions,longitude,"guessed academic/colour term, needs native review"
+ta,world.directions,concentric,"guessed academic/colour term, needs native review"
+te,world.directions,concentric,"guessed academic/colour term, needs native review"
+ml,world.directions,concentric,"guessed academic/colour term, needs native review"
+kn,world.directions,concentric,"guessed academic/colour term, needs native review"
+mr,world.directions,concentric,"guessed academic/colour term, needs native review"
+gu,world.directions,concentric,"guessed academic/colour term, needs native review"
+ta,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+te,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+ml,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+kn,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+mr,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+gu,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+ta,world.directions,vector,"guessed academic/colour term, needs native review"
+te,world.directions,vector,"guessed academic/colour term, needs native review"
+ml,world.directions,vector,"guessed academic/colour term, needs native review"
+kn,world.directions,vector,"guessed academic/colour term, needs native review"
+mr,world.directions,vector,"guessed academic/colour term, needs native review"
+gu,world.directions,vector,"guessed academic/colour term, needs native review"
+ta,world.directions,intersecting,"guessed academic/colour term, needs native review"
+te,world.directions,intersecting,"guessed academic/colour term, needs native review"
+ml,world.directions,intersecting,"guessed academic/colour term, needs native review"
+kn,world.directions,intersecting,"guessed academic/colour term, needs native review"
+mr,world.directions,intersecting,"guessed academic/colour term, needs native review"
+gu,world.directions,intersecting,"guessed academic/colour term, needs native review"
+ta,life.clothing,kaftan,"guessed academic/colour term, needs native review"
+te,life.clothing,kaftan,"guessed academic/colour term, needs native review"
+ml,life.clothing,kaftan,"guessed academic/colour term, needs native review"
+kn,life.clothing,kaftan,"guessed academic/colour term, needs native review"
+mr,life.clothing,kaftan,"guessed academic/colour term, needs native review"
+gu,life.clothing,kaftan,"guessed academic/colour term, needs native review"
+ta,life.clothing,poncho,"guessed academic/colour term, needs native review"
+te,life.clothing,poncho,"guessed academic/colour term, needs native review"
+ml,life.clothing,poncho,"guessed academic/colour term, needs native review"
+kn,life.clothing,poncho,"guessed academic/colour term, needs native review"
+mr,life.clothing,poncho,"guessed academic/colour term, needs native review"
+gu,life.clothing,poncho,"guessed academic/colour term, needs native review"
+ta,life.clothing,saree,"guessed academic/colour term, needs native review"
+te,life.clothing,saree,"guessed academic/colour term, needs native review"
+ml,life.clothing,saree,"guessed academic/colour term, needs native review"
+kn,life.clothing,saree,"guessed academic/colour term, needs native review"
+mr,life.clothing,saree,"guessed academic/colour term, needs native review"
+gu,life.clothing,saree,"guessed academic/colour term, needs native review"
+ta,life.clothing,kurta,"guessed academic/colour term, needs native review"
+te,life.clothing,kurta,"guessed academic/colour term, needs native review"
+ml,life.clothing,kurta,"guessed academic/colour term, needs native review"
+kn,life.clothing,kurta,"guessed academic/colour term, needs native review"
+mr,life.clothing,kurta,"guessed academic/colour term, needs native review"
+gu,life.clothing,kurta,"guessed academic/colour term, needs native review"
+ta,life.clothing,abaya,"guessed academic/colour term, needs native review"
+te,life.clothing,abaya,"guessed academic/colour term, needs native review"
+ml,life.clothing,abaya,"guessed academic/colour term, needs native review"
+kn,life.clothing,abaya,"guessed academic/colour term, needs native review"
+mr,life.clothing,abaya,"guessed academic/colour term, needs native review"
+gu,life.clothing,abaya,"guessed academic/colour term, needs native review"
+ta,home.colors,magenta,"guessed academic/colour term, needs native review"
+te,home.colors,magenta,"guessed academic/colour term, needs native review"
+ml,home.colors,magenta,"guessed academic/colour term, needs native review"
+kn,home.colors,magenta,"guessed academic/colour term, needs native review"
+mr,home.colors,magenta,"guessed academic/colour term, needs native review"
+gu,home.colors,magenta,"guessed academic/colour term, needs native review"
+ta,home.colors,ochre,"guessed academic/colour term, needs native review"
+te,home.colors,ochre,"guessed academic/colour term, needs native review"
+ml,home.colors,ochre,"guessed academic/colour term, needs native review"
+kn,home.colors,ochre,"guessed academic/colour term, needs native review"
+mr,home.colors,ochre,"guessed academic/colour term, needs native review"
+gu,home.colors,ochre,"guessed academic/colour term, needs native review"
+ta,home.colors,sepia,"guessed academic/colour term, needs native review"
+te,home.colors,sepia,"guessed academic/colour term, needs native review"
+ml,home.colors,sepia,"guessed academic/colour term, needs native review"
+kn,home.colors,sepia,"guessed academic/colour term, needs native review"
+mr,home.colors,sepia,"guessed academic/colour term, needs native review"
+gu,home.colors,sepia,"guessed academic/colour term, needs native review"
+ta,home.colors,auburn,"guessed academic/colour term, needs native review"
+te,home.colors,auburn,"guessed academic/colour term, needs native review"
+ml,home.colors,auburn,"guessed academic/colour term, needs native review"
+kn,home.colors,auburn,"guessed academic/colour term, needs native review"
+mr,home.colors,auburn,"guessed academic/colour term, needs native review"
+gu,home.colors,auburn,"guessed academic/colour term, needs native review"
+ta,home.colors,garnet,"guessed academic/colour term, needs native review"
+te,home.colors,garnet,"guessed academic/colour term, needs native review"
+ml,home.colors,garnet,"guessed academic/colour term, needs native review"
+kn,home.colors,garnet,"guessed academic/colour term, needs native review"
+mr,home.colors,garnet,"guessed academic/colour term, needs native review"
+gu,home.colors,garnet,"guessed academic/colour term, needs native review"
+ta,home.colors,saffron,"guessed academic/colour term, needs native review"
+te,home.colors,saffron,"guessed academic/colour term, needs native review"
+ml,home.colors,saffron,"guessed academic/colour term, needs native review"
+kn,home.colors,saffron,"guessed academic/colour term, needs native review"
+mr,home.colors,saffron,"guessed academic/colour term, needs native review"
+gu,home.colors,saffron,"guessed academic/colour term, needs native review"
+ta,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+te,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+ml,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+kn,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+mr,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+gu,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+ta,home.colors,umber,"guessed academic/colour term, needs native review"
+te,home.colors,umber,"guessed academic/colour term, needs native review"
+ml,home.colors,umber,"guessed academic/colour term, needs native review"
+kn,home.colors,umber,"guessed academic/colour term, needs native review"
+mr,home.colors,umber,"guessed academic/colour term, needs native review"
+gu,home.colors,umber,"guessed academic/colour term, needs native review"
+ta,home.colors,vermilion,"guessed academic/colour term, needs native review"
+te,home.colors,vermilion,"guessed academic/colour term, needs native review"
+ml,home.colors,vermilion,"guessed academic/colour term, needs native review"
+kn,home.colors,vermilion,"guessed academic/colour term, needs native review"
+mr,home.colors,vermilion,"guessed academic/colour term, needs native review"
+gu,home.colors,vermilion,"guessed academic/colour term, needs native review"
+ta,home.colors,malachite,"guessed academic/colour term, needs native review"
+te,home.colors,malachite,"guessed academic/colour term, needs native review"
+ml,home.colors,malachite,"guessed academic/colour term, needs native review"
+kn,home.colors,malachite,"guessed academic/colour term, needs native review"
+mr,home.colors,malachite,"guessed academic/colour term, needs native review"
+gu,home.colors,malachite,"guessed academic/colour term, needs native review"
+te,home.colors,cerulean,"guessed academic/colour term, needs native review"
+ml,home.colors,cerulean,"guessed academic/colour term, needs native review"
+kn,home.colors,cerulean,"guessed academic/colour term, needs native review"
+mr,home.colors,cerulean,"guessed academic/colour term, needs native review"
+gu,home.colors,cerulean,"guessed academic/colour term, needs native review"
+ta,home.colors,periwinkle,"guessed academic/colour term, needs native review"
+te,home.colors,periwinkle,"guessed academic/colour term, needs native review"
+ml,home.colors,periwinkle,"guessed academic/colour term, needs native review"
+kn,home.colors,periwinkle,"guessed academic/colour term, needs native review"
+mr,home.colors,periwinkle,"guessed academic/colour term, needs native review"
+gu,home.colors,periwinkle,"guessed academic/colour term, needs native review"
+ta,study.calendar,equinox,"guessed academic/colour term, needs native review"
+te,study.calendar,equinox,"guessed academic/colour term, needs native review"
+ml,study.calendar,equinox,"guessed academic/colour term, needs native review"
+kn,study.calendar,equinox,"guessed academic/colour term, needs native review"
+mr,study.calendar,equinox,"guessed academic/colour term, needs native review"
+gu,study.calendar,equinox,"guessed academic/colour term, needs native review"
+ta,study.calendar,solstice,"guessed academic/colour term, needs native review"
+te,study.calendar,solstice,"guessed academic/colour term, needs native review"
+ml,study.calendar,solstice,"guessed academic/colour term, needs native review"
+kn,study.calendar,solstice,"guessed academic/colour term, needs native review"
+mr,study.calendar,solstice,"guessed academic/colour term, needs native review"
+gu,study.calendar,solstice,"guessed academic/colour term, needs native review"
+ta,study.math,perpendicular,"guessed academic/colour term, needs native review"
+te,study.math,perpendicular,"guessed academic/colour term, needs native review"
+ml,study.math,perpendicular,"guessed academic/colour term, needs native review"
+kn,study.math,perpendicular,"guessed academic/colour term, needs native review"
+mr,study.math,perpendicular,"guessed academic/colour term, needs native review"
+gu,study.math,perpendicular,"guessed academic/colour term, needs native review"
+si,life.feelings,irate,Sinhala not trusted without a native reviewer
+si,life.feelings,tense,Sinhala not trusted without a native reviewer
+si,life.feelings,gloomy,Sinhala not trusted without a native reviewer
+si,life.feelings,serene,Sinhala not trusted without a native reviewer
+si,life.feelings,uneasy,Sinhala not trusted without a native reviewer
+si,life.feelings,content,Sinhala not trusted without a native reviewer
+sw,life.feelings,cynical,"explanatory construction, not one word"
+si,life.feelings,envious,Sinhala not trusted without a native reviewer
+sw,life.feelings,envious,"explanatory construction, not one word"
+si,life.feelings,hopeful,Sinhala not trusted without a native reviewer
+sw,life.feelings,hopeful,"explanatory construction, not one word"
+si,life.feelings,worried,Sinhala not trusted without a native reviewer
+sw,life.feelings,worried,"explanatory construction, not one word"
+si,life.feelings,blissful,Sinhala not trusted without a native reviewer
+sw,life.feelings,blissful,"explanatory construction, not one word"
+si,life.feelings,ecstatic,Sinhala not trusted without a native reviewer
+sw,life.feelings,ecstatic,"explanatory construction, not one word"
+si,life.feelings,insecure,Sinhala not trusted without a native reviewer
+sw,life.feelings,insecure,"explanatory construction, not one word"
+si,life.feelings,peaceful,Sinhala not trusted without a native reviewer
+si,life.feelings,relieved,Sinhala not trusted without a native reviewer
+si,life.feelings,restless,Sinhala not trusted without a native reviewer
+si,life.feelings,tranquil,Sinhala not trusted without a native reviewer
+si,life.feelings,irritable,Sinhala not trusted without a native reviewer
+sw,life.feelings,irritable,"explanatory construction, not one word"
+sw,life.feelings,nostalgic,"explanatory construction, not one word"
+si,life.feelings,overjoyed,Sinhala not trusted without a native reviewer
+sw,life.feelings,overjoyed,"explanatory construction, not one word"
+si,life.feelings,resentful,Sinhala not trusted without a native reviewer
+sw,life.feelings,resentful,"explanatory construction, not one word"
+si,life.feelings,bewildered,Sinhala not trusted without a native reviewer
+sw,life.feelings,bewildered,"explanatory construction, not one word"
+si,life.feelings,frustrated,Sinhala not trusted without a native reviewer
+si,life.feelings,optimistic,Sinhala not trusted without a native reviewer
+sw,life.feelings,optimistic,"explanatory construction, not one word"
+si,life.feelings,remorseful,Sinhala not trusted without a native reviewer
+sw,life.feelings,remorseful,"explanatory construction, not one word"
+si,life.feelings,triumphant,Sinhala not trusted without a native reviewer
+si,life.feelings,heartbroken,Sinhala not trusted without a native reviewer
+sw,life.feelings,heartbroken,"explanatory construction, not one word"
+si,life.feelings,indifferent,Sinhala not trusted without a native reviewer
+si,life.feelings,melancholic,Sinhala not trusted without a native reviewer
+sw,life.feelings,melancholic,"explanatory construction, not one word"
+si,life.feelings,overwhelmed,Sinhala not trusted without a native reviewer
+si,life.feelings,pessimistic,Sinhala not trusted without a native reviewer
+sw,life.feelings,pessimistic,"explanatory construction, not one word"
+si,life.feelings,apprehensive,Sinhala not trusted without a native reviewer
+sw,life.feelings,apprehensive,"explanatory construction, not one word"
+si,life.feelings,disappointed,Sinhala not trusted without a native reviewer
+si,life.feelings,compassionate,Sinhala not trusted without a native reviewer
+sw,life.feelings,compassionate,"explanatory construction, not one word"
+si,life.feelings,lonely,Sinhala not trusted without a native reviewer
+si,life.feelings,jealous,Sinhala not trusted without a native reviewer
+sw,life.feelings,jealous,"explanatory construction, not one word"
+si,life.feelings,guilty,Sinhala not trusted without a native reviewer
+sw,life.feelings,guilty,"explanatory construction, not one word"
+si,life.feelings,grateful,Sinhala not trusted without a native reviewer
+sw,life.feelings,grateful,"explanatory construction, not one word"
+si,life.feelings,anxious,Sinhala not trusted without a native reviewer
+sw,life.feelings,anxious,"explanatory construction, not one word"
+si,life.feelings,elated,Sinhala not trusted without a native reviewer
+sw,life.feelings,elated,"explanatory construction, not one word"
+si,life.feelings,hollow,Sinhala not trusted without a native reviewer
+si,life.feelings,pensive,Sinhala not trusted without a native reviewer
+sw,life.feelings,pensive,"explanatory construction, not one word"
+si,life.feelings,zealous,Sinhala not trusted without a native reviewer
+sw,life.feelings,zealous,"explanatory construction, not one word"
+si,life.feelings,agitated,Sinhala not trusted without a native reviewer
+si,life.feelings,dejected,Sinhala not trusted without a native reviewer
+si,life.feelings,resigned,Sinhala not trusted without a native reviewer
+si,life.feelings,yearning,Sinhala not trusted without a native reviewer
+si,life.feelings,apathetic,Sinhala not trusted without a native reviewer
+sw,life.feelings,apathetic,"explanatory construction, not one word"
+si,life.feelings,indignant,Sinhala not trusted without a native reviewer
+si,life.feelings,petrified,Sinhala not trusted without a native reviewer
+sw,life.feelings,petrified,"explanatory construction, not one word"
+si,life.feelings,despondent,Sinhala not trusted without a native reviewer
+sw,life.feelings,despondent,"explanatory construction, not one word"
+si,life.feelings,bittersweet,Sinhala not trusted without a native reviewer
+si,life.feelings,dumbfounded,Sinhala not trusted without a native reviewer
+si,life.feelings,exasperated,Sinhala not trusted without a native reviewer
+si,life.feelings,exhilarated,Sinhala not trusted without a native reviewer
+si,life.feelings,incredulous,Sinhala not trusted without a native reviewer
+si,life.feelings,disheartened,Sinhala not trusted without a native reviewer
+si,life.feelings,disillusioned,Sinhala not trusted without a native reviewer
+si,study.opposites,concise,Sinhala not trusted without a native reviewer
+si,study.opposites,verbose,Sinhala not trusted without a native reviewer
+sw,study.opposites,verbose,"explanatory construction, not one word"
+si,study.opposites,abstract,Sinhala not trusted without a native reviewer
+si,study.opposites,adequate,Sinhala not trusted without a native reviewer
+si,study.opposites,careless,Sinhala not trusted without a native reviewer
+si,study.opposites,concrete,Sinhala not trusted without a native reviewer
+si,study.opposites,diligent,Sinhala not trusted without a native reviewer
+sw,study.opposites,diligent,"explanatory construction, not one word"
+si,study.opposites,explicit,Sinhala not trusted without a native reviewer
+si,study.opposites,flexible,Sinhala not trusted without a native reviewer
+si,study.opposites,optional,Sinhala not trusted without a native reviewer
+si,study.opposites,thorough,Sinhala not trusted without a native reviewer
+si,study.opposites,ambiguous,Sinhala not trusted without a native reviewer
+si,study.opposites,authentic,Sinhala not trusted without a native reviewer
+si,study.opposites,competent,Sinhala not trusted without a native reviewer
+si,study.opposites,dependent,Sinhala not trusted without a native reviewer
+si,study.opposites,efficient,Sinhala not trusted without a native reviewer
+si,study.opposites,mandatory,Sinhala not trusted without a native reviewer
+si,study.opposites,negligent,Sinhala not trusted without a native reviewer
+si,study.opposites,objective,Sinhala not trusted without a native reviewer
+si,study.opposites,permanent,Sinhala not trusted without a native reviewer
+sw,study.opposites,permanent,"explanatory construction, not one word"
+si,study.opposites,practical,Sinhala not trusted without a native reviewer
+si,study.opposites,temporary,Sinhala not trusted without a native reviewer
+sw,study.opposites,temporary,"explanatory construction, not one word"
+si,study.opposites,autonomous,Sinhala not trusted without a native reviewer
+si,study.opposites,innovative,Sinhala not trusted without a native reviewer
+si,study.opposites,productive,Sinhala not trusted without a native reviewer
+si,study.opposites,subjective,Sinhala not trusted without a native reviewer
+si,study.opposites,counterfeit,Sinhala not trusted without a native reviewer
+si,study.opposites,destructive,Sinhala not trusted without a native reviewer
+si,study.opposites,superficial,Sinhala not trusted without a native reviewer
+sw,study.opposites,superficial,"explanatory construction, not one word"
+si,study.opposites,theoretical,Sinhala not trusted without a native reviewer
+si,study.opposites,constructive,Sinhala not trusted without a native reviewer
+si,study.opposites,conventional,Sinhala not trusted without a native reviewer
+sw,study.opposites,conventional,"explanatory construction, not one word"
+si,study.opposites,new,Sinhala not trusted without a native reviewer
+si,study.opposites,old,Sinhala not trusted without a native reviewer
+si,study.opposites,sad,Sinhala not trusted without a native reviewer
+si,study.opposites,easy,Sinhala not trusted without a native reviewer
+si,study.opposites,fast,Sinhala not trusted without a native reviewer
+si,study.opposites,full,Sinhala not trusted without a native reviewer
+si,study.opposites,hard,Sinhala not trusted without a native reviewer
+si,study.opposites,loud,Sinhala not trusted without a native reviewer
+sw,study.opposites,loud,"explanatory construction, not one word"
+si,study.opposites,love,Sinhala not trusted without a native reviewer
+si,study.opposites,poor,Sinhala not trusted without a native reviewer
+si,study.opposites,rich,Sinhala not trusted without a native reviewer
+si,study.opposites,slow,Sinhala not trusted without a native reviewer
+si,study.opposites,thin,Sinhala not trusted without a native reviewer
+si,study.opposites,wide,Sinhala not trusted without a native reviewer
+si,study.opposites,empty,Sinhala not trusted without a native reviewer
+si,study.opposites,happy,Sinhala not trusted without a native reviewer
+si,study.opposites,light,Sinhala not trusted without a native reviewer
+si,study.opposites,quiet,Sinhala not trusted without a native reviewer
+si,study.opposites,sweet,Sinhala not trusted without a native reviewer
+si,study.opposites,young,Sinhala not trusted without a native reviewer
+si,study.adjectives,free,Sinhala not trusted without a native reviewer
+si,study.adjectives,clear,Sinhala not trusted without a native reviewer
+si,study.adjectives,messy,Sinhala not trusted without a native reviewer
+si,study.adjectives,active,Sinhala not trusted without a native reviewer
+si,study.adjectives,patient,Sinhala not trusted without a native reviewer
+si,study.adjectives,tedious,Sinhala not trusted without a native reviewer
+sw,study.adjectives,tedious,"explanatory construction, not one word"
+si,study.adjectives,confident,Sinhala not trusted without a native reviewer
+si,study.adjectives,confusing,Sinhala not trusted without a native reviewer
+si,study.adjectives,demanding,Sinhala not trusted without a native reviewer
+si,study.adjectives,necessary,Sinhala not trusted without a native reviewer
+si,study.adjectives,rewarding,Sinhala not trusted without a native reviewer
+si,study.adjectives,stressful,Sinhala not trusted without a native reviewer
+si,study.adjectives,versatile,Sinhala not trusted without a native reviewer
+sw,study.adjectives,versatile,"explanatory construction, not one word"
+si,study.adjectives,reflective,Sinhala not trusted without a native reviewer
+sw,study.adjectives,reflective,"explanatory construction, not one word"
+si,study.adjectives,resourceful,Sinhala not trusted without a native reviewer
+si,study.adjectives,impossible,Sinhala not trusted without a native reviewer
+si,study.adjectives,rare,Sinhala not trusted without a native reviewer
+si,study.adjectives,sick,Sinhala not trusted without a native reviewer
+si,study.adjectives,sure,Sinhala not trusted without a native reviewer
+si,study.adjectives,wrong,Sinhala not trusted without a native reviewer
+si,study.adjectives,common,Sinhala not trusted without a native reviewer
+sw,study.adjectives,common,"explanatory construction, not one word"
+si,study.adjectives,normal,Sinhala not trusted without a native reviewer
+si,study.adjectives,popular,Sinhala not trusted without a native reviewer
+si,study.adjectives,special,Sinhala not trusted without a native reviewer
+si,study.adjectives,strange,Sinhala not trusted without a native reviewer
+si,study.adjectives,possible,Sinhala not trusted without a native reviewer
+si,study.adjectives,adaptable,Sinhala not trusted without a native reviewer
+si,study.adjectives,accountable,Sinhala not trusted without a native reviewer
+si,study.adjectives,insightful,Sinhala not trusted without a native reviewer
+sw,study.adjectives,insightful,"explanatory construction, not one word"
+si,study.adjectives,articulate,Sinhala not trusted without a native reviewer
+sw,study.adjectives,articulate,"explanatory construction, not one word"
+si,study.adjectives,ambitious,Sinhala not trusted without a native reviewer
+sw,study.adjectives,ambitious,"explanatory construction, not one word"
+si,study.adjectives,resilient,Sinhala not trusted without a native reviewer
+sw,study.adjectives,resilient,"explanatory construction, not one word"
+si,study.adjectives,collaborative,Sinhala not trusted without a native reviewer
+sw,study.adjectives,collaborative,"explanatory construction, not one word"
+si,study.adjectives,conscientious,Sinhala not trusted without a native reviewer
+si,life.family_traits,candid,Sinhala not trusted without a native reviewer
+si,life.family_traits,devoted,Sinhala not trusted without a native reviewer
+si,life.family_traits,dutiful,Sinhala not trusted without a native reviewer
+sw,life.family_traits,dutiful,"explanatory construction, not one word"
+si,life.family_traits,earnest,Sinhala not trusted without a native reviewer
+si,life.family_traits,sincere,Sinhala not trusted without a native reviewer
+si,life.family_traits,tactful,Sinhala not trusted without a native reviewer
+sw,life.family_traits,tactful,"explanatory construction, not one word"
+si,life.family_traits,balanced,Sinhala not trusted without a native reviewer
+si,life.family_traits,faithful,Sinhala not trusted without a native reviewer
+si,life.family_traits,gracious,Sinhala not trusted without a native reviewer
+si,life.family_traits,obedient,Sinhala not trusted without a native reviewer
+si,life.family_traits,punctual,Sinhala not trusted without a native reviewer
+sw,life.family_traits,punctual,"explanatory construction, not one word"
+si,life.family_traits,sensible,Sinhala not trusted without a native reviewer
+sw,life.family_traits,sensible,"explanatory construction, not one word"
+si,life.family_traits,tolerant,Sinhala not trusted without a native reviewer
+si,life.family_traits,attentive,Sinhala not trusted without a native reviewer
+si,life.family_traits,courteous,Sinhala not trusted without a native reviewer
+si,life.family_traits,forgiving,Sinhala not trusted without a native reviewer
+sw,life.family_traits,forgiving,"explanatory construction, not one word"
+si,life.family_traits,impartial,Sinhala not trusted without a native reviewer
+sw,life.family_traits,impartial,"explanatory construction, not one word"
+si,life.family_traits,steadfast,Sinhala not trusted without a native reviewer
+si,life.family_traits,altruistic,Sinhala not trusted without a native reviewer
+sw,life.family_traits,altruistic,"explanatory construction, not one word"
+si,life.family_traits,benevolent,Sinhala not trusted without a native reviewer
+sw,life.family_traits,benevolent,"explanatory construction, not one word"
+si,life.family_traits,consistent,Sinhala not trusted without a native reviewer
+si,life.family_traits,dependable,Sinhala not trusted without a native reviewer
+sw,life.family_traits,dependable,"explanatory construction, not one word"
+si,life.family_traits,diplomatic,Sinhala not trusted without a native reviewer
+si,life.family_traits,empathetic,Sinhala not trusted without a native reviewer
+sw,life.family_traits,empathetic,"explanatory construction, not one word"
+si,life.family_traits,harmonious,Sinhala not trusted without a native reviewer
+si,life.family_traits,hospitable,Sinhala not trusted without a native reviewer
+sw,life.family_traits,hospitable,"explanatory construction, not one word"
+si,life.family_traits,idealistic,Sinhala not trusted without a native reviewer
+sw,life.family_traits,idealistic,"explanatory construction, not one word"
+si,life.family_traits,principled,Sinhala not trusted without a native reviewer
+sw,life.family_traits,principled,"explanatory construction, not one word"
+si,life.family_traits,respectful,Sinhala not trusted without a native reviewer
+sw,life.family_traits,respectful,"explanatory construction, not one word"
+si,life.family_traits,supportive,Sinhala not trusted without a native reviewer
+sw,life.family_traits,supportive,"explanatory construction, not one word"
+si,life.family_traits,thoughtful,Sinhala not trusted without a native reviewer
+sw,life.family_traits,thoughtful,"explanatory construction, not one word"
+si,life.family_traits,charismatic,Sinhala not trusted without a native reviewer
+sw,life.family_traits,charismatic,"explanatory construction, not one word"
+si,life.family_traits,considerate,Sinhala not trusted without a native reviewer
+sw,life.family_traits,considerate,"explanatory construction, not one word"
+si,life.family_traits,cooperative,Sinhala not trusted without a native reviewer
+sw,life.family_traits,cooperative,"explanatory construction, not one word"
+si,life.family_traits,disciplined,Sinhala not trusted without a native reviewer
+sw,life.family_traits,disciplined,"explanatory construction, not one word"
+si,life.family_traits,encouraging,Sinhala not trusted without a native reviewer
+sw,life.family_traits,encouraging,"explanatory construction, not one word"
+si,life.family_traits,hardworking,Sinhala not trusted without a native reviewer
+si,life.family_traits,imaginative,Sinhala not trusted without a native reviewer
+sw,life.family_traits,imaginative,"explanatory construction, not one word"
+si,life.family_traits,independent,Sinhala not trusted without a native reviewer
+si,life.family_traits,industrious,Sinhala not trusted without a native reviewer
+sw,life.family_traits,industrious,"explanatory construction, not one word"
+si,life.family_traits,trustworthy,Sinhala not trusted without a native reviewer
+si,life.family_traits,affectionate,Sinhala not trusted without a native reviewer
+si,life.family_traits,compassionate,Sinhala not trusted without a native reviewer
+sw,life.family_traits,compassionate,"explanatory construction, not one word"
+si,life.family_traits,wise,Sinhala not trusted without a native reviewer
+sw,life.family_traits,wise,"explanatory construction, not one word"
+si,life.family_traits,magnanimous,Sinhala not trusted without a native reviewer
+si,life.family_traits,fair,Sinhala not trusted without a native reviewer
+si,life.family_traits,loyal,Sinhala not trusted without a native reviewer
+si,life.family_traits,gentle,Sinhala not trusted without a native reviewer
+si,life.family_traits,mature,Sinhala not trusted without a native reviewer
+si,life.family_traits,modest,Sinhala not trusted without a native reviewer
+si,life.family_traits,caring,Sinhala not trusted without a native reviewer
+si,life.family_traits,reliable,Sinhala not trusted without a native reviewer
+sw,life.family_traits,reliable,"explanatory construction, not one word"
+si,life.family_traits,committed,Sinhala not trusted without a native reviewer
+si,life.family_traits,equitable,Sinhala not trusted without a native reviewer
+sw,life.family_traits,equitable,"explanatory construction, not one word"
+si,world.directions,flank,Sinhala not trusted without a native reviewer
+pa,world.directions,zenith,"guessed academic/colour term, needs native review"
+ne,world.directions,zenith,"guessed academic/colour term, needs native review"
+si,world.directions,zenith,Sinhala not trusted without a native reviewer
+sw,world.directions,zenith,"guessed academic/colour term, needs native review"
+af,world.directions,zenith,"guessed academic/colour term, needs native review"
+gl,world.directions,zenith,"guessed academic/colour term, needs native review"
+si,world.directions,aligned,Sinhala not trusted without a native reviewer
+si,world.directions,lateral,Sinhala not trusted without a native reviewer
+sw,world.directions,lateral,"explanatory construction, not one word"
+si,world.directions,outward,Sinhala not trusted without a native reviewer
+si,world.directions,spatial,Sinhala not trusted without a native reviewer
+sw,world.directions,spatial,"explanatory construction, not one word"
+si,world.directions,adjacent,Sinhala not trusted without a native reviewer
+pa,world.directions,latitude,"guessed academic/colour term, needs native review"
+ne,world.directions,latitude,"guessed academic/colour term, needs native review"
+si,world.directions,latitude,Sinhala not trusted without a native reviewer
+sw,world.directions,latitude,"guessed academic/colour term, needs native review"
+af,world.directions,latitude,"guessed academic/colour term, needs native review"
+gl,world.directions,latitude,"guessed academic/colour term, needs native review"
+si,world.directions,vertical,Sinhala not trusted without a native reviewer
+si,world.directions,vicinity,Sinhala not trusted without a native reviewer
+pa,world.directions,longitude,"guessed academic/colour term, needs native review"
+ne,world.directions,longitude,"guessed academic/colour term, needs native review"
+si,world.directions,longitude,Sinhala not trusted without a native reviewer
+sw,world.directions,longitude,"guessed academic/colour term, needs native review"
+af,world.directions,longitude,"guessed academic/colour term, needs native review"
+gl,world.directions,longitude,"guessed academic/colour term, needs native review"
+si,world.directions,perimeter,Sinhala not trusted without a native reviewer
+si,world.directions,periphery,Sinhala not trusted without a native reviewer
+si,world.directions,proximity,Sinhala not trusted without a native reviewer
+pa,world.directions,concentric,"guessed academic/colour term, needs native review"
+ne,world.directions,concentric,"guessed academic/colour term, needs native review"
+si,world.directions,concentric,Sinhala not trusted without a native reviewer
+sw,world.directions,concentric,"explanatory construction, not one word"
+af,world.directions,concentric,"guessed academic/colour term, needs native review"
+gl,world.directions,concentric,"guessed academic/colour term, needs native review"
+si,world.directions,foreground,Sinhala not trusted without a native reviewer
+si,world.directions,horizontal,Sinhala not trusted without a native reviewer
+si,world.directions,coordinates,Sinhala not trusted without a native reviewer
+si,world.directions,orientation,Sinhala not trusted without a native reviewer
+pa,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+ne,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+si,world.directions,perpendicular,Sinhala not trusted without a native reviewer
+sw,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+af,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+gl,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+si,world.directions,northeast,Sinhala not trusted without a native reviewer
+si,world.directions,southwest,Sinhala not trusted without a native reviewer
+si,world.directions,how far,Sinhala not trusted without a native reviewer
+si,world.directions,behind you,Sinhala not trusted without a native reviewer
+si,world.directions,walking distance,Sinhala not trusted without a native reviewer
+sw,world.directions,walking distance,"explanatory construction, not one word"
+si,world.directions,cardinal directions,Sinhala not trusted without a native reviewer
+sw,world.directions,cardinal directions,"explanatory construction, not one word"
+si,world.directions,on the left,Sinhala not trusted without a native reviewer
+si,world.directions,on the right,Sinhala not trusted without a native reviewer
+si,world.directions,at the corner,Sinhala not trusted without a native reviewer
+si,world.directions,follow the road,Sinhala not trusted without a native reviewer
+si,world.directions,midway,Sinhala not trusted without a native reviewer
+sw,world.directions,midway,"explanatory construction, not one word"
+si,world.directions,margin,Sinhala not trusted without a native reviewer
+si,world.directions,heading,Sinhala not trusted without a native reviewer
+si,world.directions,linear,Sinhala not trusted without a native reviewer
+pa,world.directions,vector,"guessed academic/colour term, needs native review"
+ne,world.directions,vector,"guessed academic/colour term, needs native review"
+si,world.directions,vector,Sinhala not trusted without a native reviewer
+sw,world.directions,vector,"guessed academic/colour term, needs native review"
+af,world.directions,vector,"guessed academic/colour term, needs native review"
+gl,world.directions,vector,"guessed academic/colour term, needs native review"
+si,world.directions,adjoining,Sinhala not trusted without a native reviewer
+pa,world.directions,intersecting,"guessed academic/colour term, needs native review"
+ne,world.directions,intersecting,"guessed academic/colour term, needs native review"
+si,world.directions,intersecting,Sinhala not trusted without a native reviewer
+sw,world.directions,intersecting,"guessed academic/colour term, needs native review"
+af,world.directions,intersecting,"guessed academic/colour term, needs native review"
+gl,world.directions,intersecting,"guessed academic/colour term, needs native review"
+si,world.directions,north side,Sinhala not trusted without a native reviewer
+sw,world.directions,north side,"explanatory construction, not one word"
+si,world.directions,opposite side,Sinhala not trusted without a native reviewer
+sw,world.directions,opposite side,"explanatory construction, not one word"
+si,life.clothing,cape,Sinhala not trusted without a native reviewer
+si,life.clothing,tunic,Sinhala not trusted without a native reviewer
+si,life.clothing,blazer,Sinhala not trusted without a native reviewer
+si,life.clothing,hoodie,Sinhala not trusted without a native reviewer
+pa,life.clothing,kaftan,"guessed academic/colour term, needs native review"
+ne,life.clothing,kaftan,"guessed academic/colour term, needs native review"
+si,life.clothing,kaftan,Sinhala not trusted without a native reviewer
+sw,life.clothing,kaftan,"guessed academic/colour term, needs native review"
+af,life.clothing,kaftan,"guessed academic/colour term, needs native review"
+gl,life.clothing,kaftan,"guessed academic/colour term, needs native review"
+si,life.clothing,kimono,Sinhala not trusted without a native reviewer
+pa,life.clothing,poncho,"guessed academic/colour term, needs native review"
+ne,life.clothing,poncho,"guessed academic/colour term, needs native review"
+si,life.clothing,poncho,Sinhala not trusted without a native reviewer
+sw,life.clothing,poncho,"guessed academic/colour term, needs native review"
+af,life.clothing,poncho,"guessed academic/colour term, needs native review"
+gl,life.clothing,poncho,"guessed academic/colour term, needs native review"
+si,life.clothing,sarong,Sinhala not trusted without a native reviewer
+si,life.clothing,apparel,Sinhala not trusted without a native reviewer
+si,life.clothing,bandana,Sinhala not trusted without a native reviewer
+si,life.clothing,garment,Sinhala not trusted without a native reviewer
+si,life.clothing,cardigan,Sinhala not trusted without a native reviewer
+si,life.clothing,headband,Sinhala not trusted without a native reviewer
+sw,life.clothing,headband,"explanatory construction, not one word"
+si,life.clothing,jumpsuit,Sinhala not trusted without a native reviewer
+si,life.clothing,overalls,Sinhala not trusted without a native reviewer
+si,life.clothing,overcoat,Sinhala not trusted without a native reviewer
+si,life.clothing,sportswear,Sinhala not trusted without a native reviewer
+sw,life.clothing,sportswear,"explanatory construction, not one word"
+si,life.clothing,sweatpants,Sinhala not trusted without a native reviewer
+sw,life.clothing,sweatpants,"explanatory construction, not one word"
+si,life.clothing,windbreaker,Sinhala not trusted without a native reviewer
+sw,life.clothing,windbreaker,"explanatory construction, not one word"
+si,life.clothing,trench coat,Sinhala not trusted without a native reviewer
+sw,life.clothing,trench coat,"explanatory construction, not one word"
+si,life.clothing,vest,Sinhala not trusted without a native reviewer
+si,life.clothing,jeans,Sinhala not trusted without a native reviewer
+si,life.clothing,shawl,Sinhala not trusted without a native reviewer
+si,life.clothing,fabric,Sinhala not trusted without a native reviewer
+si,life.clothing,shorts,Sinhala not trusted without a native reviewer
+si,life.clothing,t-shirt,Sinhala not trusted without a native reviewer
+sw,life.clothing,t-shirt,"explanatory construction, not one word"
+si,life.clothing,tracksuit,Sinhala not trusted without a native reviewer
+sw,life.clothing,tracksuit,"explanatory construction, not one word"
+si,life.clothing,undershirt,Sinhala not trusted without a native reviewer
+sw,life.clothing,undershirt,"explanatory construction, not one word"
+si,life.clothing,handkerchief,Sinhala not trusted without a native reviewer
+si,life.clothing,bow tie,Sinhala not trusted without a native reviewer
+sw,life.clothing,bow tie,"explanatory construction, not one word"
+si,life.clothing,flip flops,Sinhala not trusted without a native reviewer
+si,life.clothing,knitwear,Sinhala not trusted without a native reviewer
+sw,life.clothing,knitwear,"explanatory construction, not one word"
+si,life.clothing,rainwear,Sinhala not trusted without a native reviewer
+sw,life.clothing,rainwear,"explanatory construction, not one word"
+si,life.clothing,workwear,Sinhala not trusted without a native reviewer
+sw,life.clothing,workwear,"explanatory construction, not one word"
+si,life.clothing,outerwear,Sinhala not trusted without a native reviewer
+sw,life.clothing,outerwear,"explanatory construction, not one word"
+si,life.clothing,headwear,Sinhala not trusted without a native reviewer
+sw,life.clothing,headwear,"explanatory construction, not one word"
+si,life.clothing,fleece jacket,Sinhala not trusted without a native reviewer
+sw,life.clothing,fleece jacket,"explanatory construction, not one word"
+si,life.clothing,anorak,Sinhala not trusted without a native reviewer
+si,life.clothing,joggers,Sinhala not trusted without a native reviewer
+sw,life.clothing,joggers,"explanatory construction, not one word"
+si,life.clothing,stole,Sinhala not trusted without a native reviewer
+si,life.clothing,attire,Sinhala not trusted without a native reviewer
+pa,life.clothing,saree,"guessed academic/colour term, needs native review"
+ne,life.clothing,saree,"guessed academic/colour term, needs native review"
+si,life.clothing,saree,Sinhala not trusted without a native reviewer
+sw,life.clothing,saree,"guessed academic/colour term, needs native review"
+af,life.clothing,saree,"guessed academic/colour term, needs native review"
+gl,life.clothing,saree,"guessed academic/colour term, needs native review"
+pa,life.clothing,kurta,"guessed academic/colour term, needs native review"
+ne,life.clothing,kurta,"guessed academic/colour term, needs native review"
+si,life.clothing,kurta,Sinhala not trusted without a native reviewer
+sw,life.clothing,kurta,"guessed academic/colour term, needs native review"
+af,life.clothing,kurta,"guessed academic/colour term, needs native review"
+gl,life.clothing,kurta,"guessed academic/colour term, needs native review"
+pa,life.clothing,abaya,"guessed academic/colour term, needs native review"
+ne,life.clothing,abaya,"guessed academic/colour term, needs native review"
+si,life.clothing,abaya,Sinhala not trusted without a native reviewer
+sw,life.clothing,abaya,"guessed academic/colour term, needs native review"
+af,life.clothing,abaya,"guessed academic/colour term, needs native review"
+gl,life.clothing,abaya,"guessed academic/colour term, needs native review"
+pa,life.clothing,thobe,"guessed academic/colour term, needs native review"
+ne,life.clothing,thobe,"guessed academic/colour term, needs native review"
+si,life.clothing,thobe,Sinhala not trusted without a native reviewer
+sw,life.clothing,thobe,"guessed academic/colour term, needs native review"
+af,life.clothing,thobe,"guessed academic/colour term, needs native review"
+gl,life.clothing,thobe,"guessed academic/colour term, needs native review"
+si,home.colors,tan,Sinhala not trusted without a native reviewer
+si,home.colors,cyan,Sinhala not trusted without a native reviewer
+si,home.colors,cream,Sinhala not trusted without a native reviewer
+si,home.colors,khaki,Sinhala not trusted without a native reviewer
+si,home.colors,lemon,Sinhala not trusted without a native reviewer
+sw,home.colors,lemon,"explanatory construction, not one word"
+si,home.colors,pearl,Sinhala not trusted without a native reviewer
+sw,home.colors,pearl,"explanatory construction, not one word"
+si,home.colors,violet,Sinhala not trusted without a native reviewer
+pa,home.colors,magenta,"guessed academic/colour term, needs native review"
+ne,home.colors,magenta,"guessed academic/colour term, needs native review"
+si,home.colors,magenta,Sinhala not trusted without a native reviewer
+sw,home.colors,magenta,"guessed academic/colour term, needs native review"
+af,home.colors,magenta,"guessed academic/colour term, needs native review"
+gl,home.colors,magenta,"guessed academic/colour term, needs native review"
+si,home.colors,platinum,Sinhala not trusted without a native reviewer
+si,home.colors,ivory,Sinhala not trusted without a native reviewer
+sw,home.colors,ivory,"explanatory construction, not one word"
+si,home.colors,lime,Sinhala not trusted without a native reviewer
+sw,home.colors,lime,"explanatory construction, not one word"
+si,home.colors,onyx,Sinhala not trusted without a native reviewer
+si,home.colors,alabaster,Sinhala not trusted without a native reviewer
+si,home.colors,jade,Sinhala not trusted without a native reviewer
+si,home.colors,moss,Sinhala not trusted without a native reviewer
+sw,home.colors,moss,"explanatory construction, not one word"
+si,home.colors,azure,Sinhala not trusted without a native reviewer
+sw,home.colors,azure,"explanatory construction, not one word"
+si,home.colors,coral,Sinhala not trusted without a native reviewer
+sw,home.colors,coral,"explanatory construction, not one word"
+si,home.colors,lilac,Sinhala not trusted without a native reviewer
+pa,home.colors,ochre,"guessed academic/colour term, needs native review"
+ne,home.colors,ochre,"guessed academic/colour term, needs native review"
+si,home.colors,ochre,Sinhala not trusted without a native reviewer
+sw,home.colors,ochre,explanatory phrase
+af,home.colors,ochre,"guessed academic/colour term, needs native review"
+gl,home.colors,ochre,"guessed academic/colour term, needs native review"
+pa,home.colors,sepia,"guessed academic/colour term, needs native review"
+ne,home.colors,sepia,"guessed academic/colour term, needs native review"
+si,home.colors,sepia,Sinhala not trusted without a native reviewer
+sw,home.colors,sepia,"guessed academic/colour term, needs native review"
+af,home.colors,sepia,"guessed academic/colour term, needs native review"
+gl,home.colors,sepia,"guessed academic/colour term, needs native review"
+si,home.colors,slate,Sinhala not trusted without a native reviewer
+sw,home.colors,slate,"explanatory construction, not one word"
+si,home.colors,wheat,Sinhala not trusted without a native reviewer
+sw,home.colors,wheat,"explanatory construction, not one word"
+pa,home.colors,auburn,"guessed academic/colour term, needs native review"
+ne,home.colors,auburn,"guessed academic/colour term, needs native review"
+si,home.colors,auburn,Sinhala not trusted without a native reviewer
+sw,home.colors,auburn,"guessed academic/colour term, needs native review"
+af,home.colors,auburn,"guessed academic/colour term, needs native review"
+gl,home.colors,auburn,"guessed academic/colour term, needs native review"
+si,home.colors,cobalt,Sinhala not trusted without a native reviewer
+pa,home.colors,garnet,"guessed academic/colour term, needs native review"
+ne,home.colors,garnet,"guessed academic/colour term, needs native review"
+si,home.colors,garnet,Sinhala not trusted without a native reviewer
+sw,home.colors,garnet,"guessed academic/colour term, needs native review"
+af,home.colors,garnet,"guessed academic/colour term, needs native review"
+gl,home.colors,garnet,"guessed academic/colour term, needs native review"
+si,home.colors,apricot,Sinhala not trusted without a native reviewer
+sw,home.colors,apricot,"explanatory construction, not one word"
+si,home.colors,fuchsia,Sinhala not trusted without a native reviewer
+pa,home.colors,saffron,"guessed academic/colour term, needs native review"
+ne,home.colors,saffron,"guessed academic/colour term, needs native review"
+si,home.colors,saffron,Sinhala not trusted without a native reviewer
+sw,home.colors,saffron,"guessed academic/colour term, needs native review"
+af,home.colors,saffron,"guessed academic/colour term, needs native review"
+gl,home.colors,saffron,"guessed academic/colour term, needs native review"
+si,home.colors,charcoal,Sinhala not trusted without a native reviewer
+sw,home.colors,charcoal,"explanatory construction, not one word"
+si,home.colors,chestnut,Sinhala not trusted without a native reviewer
+sw,home.colors,chestnut,"explanatory construction, not one word"
+si,home.colors,cinnamon,Sinhala not trusted without a native reviewer
+sw,home.colors,cinnamon,"explanatory construction, not one word"
+pa,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+ne,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+si,home.colors,aquamarine,Sinhala not trusted without a native reviewer
+sw,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+af,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+gl,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+si,home.colors,steel,Sinhala not trusted without a native reviewer
+sw,home.colors,steel,"explanatory construction, not one word"
+si,home.colors,fawn,Sinhala not trusted without a native reviewer
+pa,home.colors,umber,"guessed academic/colour term, needs native review"
+ne,home.colors,umber,"guessed academic/colour term, needs native review"
+si,home.colors,umber,Sinhala not trusted without a native reviewer
+sw,home.colors,umber,"guessed academic/colour term, needs native review"
+af,home.colors,umber,"guessed academic/colour term, needs native review"
+gl,home.colors,umber,"guessed academic/colour term, needs native review"
+si,home.colors,carmine,Sinhala not trusted without a native reviewer
+pa,home.colors,vermilion,"guessed academic/colour term, needs native review"
+ne,home.colors,vermilion,"guessed academic/colour term, needs native review"
+si,home.colors,vermilion,Sinhala not trusted without a native reviewer
+af,home.colors,vermilion,"guessed academic/colour term, needs native review"
+gl,home.colors,vermilion,"guessed academic/colour term, needs native review"
+si,home.colors,ultramarine,Sinhala not trusted without a native reviewer
+pa,home.colors,malachite,"guessed academic/colour term, needs native review"
+ne,home.colors,malachite,"guessed academic/colour term, needs native review"
+si,home.colors,malachite,Sinhala not trusted without a native reviewer
+sw,home.colors,malachite,"guessed academic/colour term, needs native review"
+af,home.colors,malachite,"guessed academic/colour term, needs native review"
+gl,home.colors,malachite,"guessed academic/colour term, needs native review"
+pa,home.colors,cerulean,"guessed academic/colour term, needs native review"
+ne,home.colors,cerulean,"guessed academic/colour term, needs native review"
+si,home.colors,cerulean,Sinhala not trusted without a native reviewer
+sw,home.colors,cerulean,"explanatory construction, not one word"
+af,home.colors,cerulean,"guessed academic/colour term, needs native review"
+gl,home.colors,cerulean,"guessed academic/colour term, needs native review"
+pa,home.colors,periwinkle,"guessed academic/colour term, needs native review"
+ne,home.colors,periwinkle,"guessed academic/colour term, needs native review"
+si,home.colors,periwinkle,Sinhala not trusted without a native reviewer
+sw,home.colors,periwinkle,"guessed academic/colour term, needs native review"
+af,home.colors,periwinkle,"guessed academic/colour term, needs native review"
+gl,home.colors,periwinkle,"guessed academic/colour term, needs native review"
+si,study.grammar_links,hence,Sinhala not trusted without a native reviewer
+si,study.grammar_links,albeit,Sinhala not trusted without a native reviewer
+si,study.grammar_links,namely,Sinhala not trusted without a native reviewer
+si,study.grammar_links,despite,Sinhala not trusted without a native reviewer
+si,study.grammar_links,equally,Sinhala not trusted without a native reviewer
+si,study.grammar_links,notably,Sinhala not trusted without a native reviewer
+si,study.grammar_links,whereas,Sinhala not trusted without a native reviewer
+si,study.grammar_links,likewise,Sinhala not trusted without a native reviewer
+si,study.grammar_links,evidently,Sinhala not trusted without a native reviewer
+si,study.grammar_links,precisely,Sinhala not trusted without a native reviewer
+si,study.grammar_links,similarly,Sinhala not trusted without a native reviewer
+si,study.grammar_links,conversely,Sinhala not trusted without a native reviewer
+si,study.grammar_links,explicitly,Sinhala not trusted without a native reviewer
+si,study.grammar_links,accordingly,Sinhala not trusted without a native reviewer
+si,study.grammar_links,furthermore,Sinhala not trusted without a native reviewer
+sw,study.grammar_links,furthermore,"explanatory construction, not one word"
+si,study.grammar_links,nonetheless,Sinhala not trusted without a native reviewer
+si,study.grammar_links,additionally,Sinhala not trusted without a native reviewer
+sw,study.grammar_links,additionally,"explanatory construction, not one word"
+si,study.grammar_links,consequently,Sinhala not trusted without a native reviewer
+si,study.grammar_links,nevertheless,Sinhala not trusted without a native reviewer
+si,study.grammar_links,specifically,Sinhala not trusted without a native reviewer
+si,study.grammar_links,alternatively,Sinhala not trusted without a native reviewer
+si,study.grammar_links,as,Sinhala not trusted without a native reviewer
+si,study.grammar_links,if,Sinhala not trusted without a native reviewer
+si,study.grammar_links,for,Sinhala not trusted without a native reviewer
+si,study.grammar_links,next,Sinhala not trusted without a native reviewer
+si,study.grammar_links,when,Sinhala not trusted without a native reviewer
+si,study.grammar_links,first,Sinhala not trusted without a native reviewer
+si,study.grammar_links,since,Sinhala not trusted without a native reviewer
+si,study.grammar_links,until,Sinhala not trusted without a native reviewer
+si,study.grammar_links,while,Sinhala not trusted without a native reviewer
+si,study.grammar_links,finally,Sinhala not trusted without a native reviewer
+si,study.grammar_links,firstly,Sinhala not trusted without a native reviewer
+si,study.grammar_links,further,Sinhala not trusted without a native reviewer
+si,study.grammar_links,granted,Sinhala not trusted without a native reviewer
+si,study.grammar_links,assuming,Sinhala not trusted without a native reviewer
+si,study.grammar_links,formerly,Sinhala not trusted without a native reviewer
+si,study.grammar_links,provided,Sinhala not trusted without a native reviewer
+si,study.grammar_links,whenever,Sinhala not trusted without a native reviewer
+si,study.grammar_links,eventually,Sinhala not trusted without a native reviewer
+si,study.grammar_links,previously,Sinhala not trusted without a native reviewer
+si,study.grammar_links,thereafter,Sinhala not trusted without a native reviewer
+si,study.grammar_links,ultimately,Sinhala not trusted without a native reviewer
+si,study.grammar_links,incidentally,Sinhala not trusted without a native reviewer
+si,study.grammar_links,subsequently,Sinhala not trusted without a native reviewer
+si,study.calendar,era,Sinhala not trusted without a native reviewer
+si,study.calendar,eve,Sinhala not trusted without a native reviewer
+si,study.calendar,epoch,Sinhala not trusted without a native reviewer
+si,study.calendar,annual,Sinhala not trusted without a native reviewer
+sw,study.calendar,annual,"explanatory construction, not one word"
+si,study.calendar,midday,Sinhala not trusted without a native reviewer
+pa,study.calendar,equinox,"guessed academic/colour term, needs native review"
+ne,study.calendar,equinox,"guessed academic/colour term, needs native review"
+si,study.calendar,equinox,Sinhala not trusted without a native reviewer
+sw,study.calendar,equinox,"guessed academic/colour term, needs native review"
+af,study.calendar,equinox,"guessed academic/colour term, needs native review"
+gl,study.calendar,equinox,"guessed academic/colour term, needs native review"
+si,study.calendar,monsoon,Sinhala not trusted without a native reviewer
+si,study.calendar,overdue,Sinhala not trusted without a native reviewer
+si,study.calendar,quarter,Sinhala not trusted without a native reviewer
+si,study.calendar,biweekly,Sinhala not trusted without a native reviewer
+sw,study.calendar,biweekly,"explanatory construction, not one word"
+si,study.calendar,daybreak,Sinhala not trusted without a native reviewer
+si,study.calendar,duration,Sinhala not trusted without a native reviewer
+si,study.calendar,fleeting,Sinhala not trusted without a native reviewer
+sw,study.calendar,fleeting,"explanatory construction, not one word"
+si,study.calendar,semester,Sinhala not trusted without a native reviewer
+pa,study.calendar,solstice,"guessed academic/colour term, needs native review"
+ne,study.calendar,solstice,"guessed academic/colour term, needs native review"
+si,study.calendar,solstice,Sinhala not trusted without a native reviewer
+sw,study.calendar,solstice,"guessed academic/colour term, needs native review"
+af,study.calendar,solstice,"guessed academic/colour term, needs native review"
+gl,study.calendar,solstice,"guessed academic/colour term, needs native review"
+si,study.calendar,twilight,Sinhala not trusted without a native reviewer
+si,study.calendar,fortnight,Sinhala not trusted without a native reviewer
+si,study.calendar,midsummer,Sinhala not trusted without a native reviewer
+sw,study.calendar,midsummer,"explanatory construction, not one word"
+si,study.calendar,midwinter,Sinhala not trusted without a native reviewer
+sw,study.calendar,midwinter,"explanatory construction, not one word"
+si,study.calendar,nightfall,Sinhala not trusted without a native reviewer
+si,study.calendar,perennial,Sinhala not trusted without a native reviewer
+sw,study.calendar,perennial,"explanatory construction, not one word"
+si,study.calendar,preceding,Sinhala not trusted without a native reviewer
+si,study.calendar,quarterly,Sinhala not trusted without a native reviewer
+sw,study.calendar,quarterly,"explanatory construction, not one word"
+si,study.calendar,timeframe,Sinhala not trusted without a native reviewer
+si,study.calendar,transient,Sinhala not trusted without a native reviewer
+sw,study.calendar,transient,"explanatory construction, not one word"
+si,study.calendar,trimester,Sinhala not trusted without a native reviewer
+sw,study.calendar,trimester,"explanatory construction, not one word"
+si,study.calendar,centennial,Sinhala not trusted without a native reviewer
+si,study.calendar,millennium,Sinhala not trusted without a native reviewer
+si,study.calendar,subsequent,Sinhala not trusted without a native reviewer
+si,study.calendar,consecutive,Sinhala not trusted without a native reviewer
+si,study.calendar,provisional,Sinhala not trusted without a native reviewer
+sw,study.calendar,provisional,"explanatory construction, not one word"
+si,study.calendar,dusk,Sinhala not trusted without a native reviewer
+si,study.calendar,decade,Sinhala not trusted without a native reviewer
+si,study.calendar,afternoon,Sinhala not trusted without a native reviewer
+si,study.calendar,New Year,Sinhala not trusted without a native reviewer
+si,study.calendar,last week,Sinhala not trusted without a native reviewer
+si,study.calendar,leap year,Sinhala not trusted without a native reviewer
+si,study.calendar,next week,Sinhala not trusted without a native reviewer
+si,study.calendar,Eid al-Fitr,Sinhala not trusted without a native reviewer
+si,study.calendar,Eid al-Adha,Sinhala not trusted without a native reviewer
+si,study.numbers_time,lag,Sinhala not trusted without a native reviewer
+si,study.numbers_time,annum,Sinhala not trusted without a native reviewer
+si,study.numbers_time,cycle,Sinhala not trusted without a native reviewer
+si,study.numbers_time,phase,Sinhala not trusted without a native reviewer
+si,study.numbers_time,stage,Sinhala not trusted without a native reviewer
+si,study.numbers_time,timer,Sinhala not trusted without a native reviewer
+si,study.numbers_time,agenda,Sinhala not trusted without a native reviewer
+si,study.numbers_time,period,Sinhala not trusted without a native reviewer
+sw,study.numbers_time,period,"explanatory construction, not one word"
+si,study.numbers_time,latency,Sinhala not trusted without a native reviewer
+si,study.numbers_time,biannual,Sinhala not trusted without a native reviewer
+sw,study.numbers_time,biannual,"explanatory construction, not one word"
+si,study.numbers_time,forecast,Sinhala not trusted without a native reviewer
+si,study.numbers_time,imminent,Sinhala not trusted without a native reviewer
+si,study.numbers_time,interval,Sinhala not trusted without a native reviewer
+sw,study.numbers_time,interval,"explanatory construction, not one word"
+si,study.numbers_time,sporadic,Sinhala not trusted without a native reviewer
+sw,study.numbers_time,sporadic,"explanatory construction, not one word"
+si,study.numbers_time,timeless,Sinhala not trusted without a native reviewer
+sw,study.numbers_time,timeless,"explanatory construction, not one word"
+si,study.numbers_time,timeline,Sinhala not trusted without a native reviewer
+sw,study.numbers_time,timeline,"explanatory construction, not one word"
+si,study.numbers_time,timezone,Sinhala not trusted without a native reviewer
+sw,study.numbers_time,timezone,"explanatory construction, not one word"
+si,study.numbers_time,milestone,Sinhala not trusted without a native reviewer
+si,study.numbers_time,tentative,Sinhala not trusted without a native reviewer
+sw,study.numbers_time,tentative,"explanatory construction, not one word"
+si,study.numbers_time,timetable,Sinhala not trusted without a native reviewer
+si,study.numbers_time,chronology,Sinhala not trusted without a native reviewer
+sw,study.numbers_time,chronology,"explanatory construction, not one word"
+si,study.numbers_time,recurrence,Sinhala not trusted without a native reviewer
+si,study.numbers_time,sequential,Sinhala not trusted without a native reviewer
+si,study.numbers_time,turnaround,Sinhala not trusted without a native reviewer
+sw,study.numbers_time,turnaround,"explanatory construction, not one word"
+si,study.numbers_time,preliminary,Sinhala not trusted without a native reviewer
+sw,study.numbers_time,preliminary,"explanatory construction, not one word"
+si,study.numbers_time,punctuality,Sinhala not trusted without a native reviewer
+si,study.numbers_time,synchronous,Sinhala not trusted without a native reviewer
+si,study.numbers_time,asynchronous,Sinhala not trusted without a native reviewer
+si,study.numbers_time,intermittent,Sinhala not trusted without a native reviewer
+sw,study.numbers_time,intermittent,"explanatory construction, not one word"
+si,life.restaurant,bland,Sinhala not trusted without a native reviewer
+sw,life.restaurant,bland,"explanatory construction, not one word"
+si,life.restaurant,diner,Sinhala not trusted without a native reviewer
+sw,life.restaurant,diner,"explanatory construction, not one word"
+si,life.restaurant,savor,Sinhala not trusted without a native reviewer
+si,life.restaurant,palate,Sinhala not trusted without a native reviewer
+si,life.restaurant,patron,Sinhala not trusted without a native reviewer
+si,life.restaurant,pickle,Sinhala not trusted without a native reviewer
+si,life.restaurant,refill,Sinhala not trusted without a native reviewer
+si,life.restaurant,cuisine,Sinhala not trusted without a native reviewer
+si,life.restaurant,garnish,Sinhala not trusted without a native reviewer
+sw,life.restaurant,garnish,"explanatory construction, not one word"
+si,life.restaurant,gourmet,Sinhala not trusted without a native reviewer
+si,life.restaurant,ambiance,Sinhala not trusted without a native reviewer
+si,life.restaurant,culinary,Sinhala not trusted without a native reviewer
+sw,life.restaurant,culinary,"explanatory construction, not one word"
+si,life.restaurant,delicacy,Sinhala not trusted without a native reviewer
+si,life.restaurant,gratuity,Sinhala not trusted without a native reviewer
+si,life.restaurant,omnivore,Sinhala not trusted without a native reviewer
+sw,life.restaurant,omnivore,"explanatory construction, not one word"
+si,life.restaurant,condiment,Sinhala not trusted without a native reviewer
+si,life.restaurant,flavorful,Sinhala not trusted without a native reviewer
+si,life.restaurant,seasoning,Sinhala not trusted without a native reviewer
+si,life.restaurant,specialty,Sinhala not trusted without a native reviewer
+si,life.restaurant,succulent,Sinhala not trusted without a native reviewer
+si,life.restaurant,wholesome,Sinhala not trusted without a native reviewer
+si,life.restaurant,delectable,Sinhala not trusted without a native reviewer
+si,life.restaurant,hospitality,Sinhala not trusted without a native reviewer
+si,life.restaurant,scrumptious,Sinhala not trusted without a native reviewer
+si,life.restaurant,side dish,Sinhala not trusted without a native reviewer
+si,life.restaurant,mayonnaise,Sinhala not trusted without a native reviewer
+si,life.restaurant,no sugar,Sinhala not trusted without a native reviewer
+si,life.restaurant,less salt,Sinhala not trusted without a native reviewer
+si,life.restaurant,drinks menu,Sinhala not trusted without a native reviewer
+sw,life.restaurant,drinks menu,"explanatory construction, not one word"
+si,life.restaurant,extra spicy,Sinhala not trusted without a native reviewer
+si,life.restaurant,dessert menu,Sinhala not trusted without a native reviewer
+sw,life.restaurant,dessert menu,"explanatory construction, not one word"
+si,life.restaurant,daily special,Sinhala not trusted without a native reviewer
+sw,life.restaurant,daily special,"explanatory construction, not one word"
+si,life.restaurant,vegetarian dish,Sinhala not trusted without a native reviewer
+sw,life.restaurant,vegetarian dish,"explanatory construction, not one word"
+si,life.restaurant,reserve a table,Sinhala not trusted without a native reviewer
+si,life.restaurant,window table,Sinhala not trusted without a native reviewer
+sw,life.restaurant,window table,"explanatory construction, not one word"
+si,study.math,cone,Sinhala not trusted without a native reviewer
+si,study.math,cube,Sinhala not trusted without a native reviewer
+si,study.math,plus,Sinhala not trusted without a native reviewer
+si,study.math,chart,Sinhala not trusted without a native reviewer
+si,study.math,graph,Sinhala not trusted without a native reviewer
+si,study.math,minus,Sinhala not trusted without a native reviewer
+si,study.math,power,Sinhala not trusted without a native reviewer
+si,study.math,ratio,Sinhala not trusted without a native reviewer
+si,study.math,equals,Sinhala not trusted without a native reviewer
+si,study.math,factor,Sinhala not trusted without a native reviewer
+si,study.math,radius,Sinhala not trusted without a native reviewer
+si,study.math,sphere,Sinhala not trusted without a native reviewer
+si,study.math,maximum,Sinhala not trusted without a native reviewer
+si,study.math,minimum,Sinhala not trusted without a native reviewer
+sw,study.math,minimum,"explanatory construction, not one word"
+si,study.math,cylinder,Sinhala not trusted without a native reviewer
+si,study.math,diameter,Sinhala not trusted without a native reviewer
+si,study.math,multiple,Sinhala not trusted without a native reviewer
+si,study.math,parallel,Sinhala not trusted without a native reviewer
+si,study.math,remainder,Sinhala not trusted without a native reviewer
+si,study.math,statistics,Sinhala not trusted without a native reviewer
+si,study.math,probability,Sinhala not trusted without a native reviewer
+pa,study.math,perpendicular,"guessed academic/colour term, needs native review"
+ne,study.math,perpendicular,"guessed academic/colour term, needs native review"
+si,study.math,perpendicular,Sinhala not trusted without a native reviewer
+sw,study.math,perpendicular,"guessed academic/colour term, needs native review"
+af,study.math,perpendicular,"guessed academic/colour term, needs native review"
+gl,study.math,perpendicular,"guessed academic/colour term, needs native review"
+si,study.math,less than,Sinhala not trusted without a native reviewer
+si,study.math,square root,Sinhala not trusted without a native reviewer
+sw,study.math,square root,"explanatory construction, not one word"
+si,study.math,greater than,Sinhala not trusted without a native reviewer
+si,study.math,prime number,Sinhala not trusted without a native reviewer
+si,study.math,whole number,Sinhala not trusted without a native reviewer
+si,study.math,negative number,Sinhala not trusted without a native reviewer
+si,study.math,positive number,Sinhala not trusted without a native reviewer
+si,life.daily_routine,doze,Sinhala not trusted without a native reviewer
+si,life.daily_routine,drowsy,Sinhala not trusted without a native reviewer
+sw,life.daily_routine,drowsy,"explanatory construction, not one word"
+si,life.daily_routine,snooze,Sinhala not trusted without a native reviewer
+si,life.daily_routine,unwind,Sinhala not trusted without a native reviewer
+si,life.daily_routine,fatigue,Sinhala not trusted without a native reviewer
+si,life.daily_routine,hydrate,Sinhala not trusted without a native reviewer
+si,life.daily_routine,shampoo,Sinhala not trusted without a native reviewer
+si,life.daily_routine,stretch,Sinhala not trusted without a native reviewer
+si,life.daily_routine,warm-up,Sinhala not trusted without a native reviewer
+si,life.daily_routine,sluggish,Sinhala not trusted without a native reviewer
+si,life.daily_routine,cool-down,Sinhala not trusted without a native reviewer
+si,life.daily_routine,oversleep,Sinhala not trusted without a native reviewer
+sw,life.daily_routine,oversleep,"explanatory construction, not one word"
+si,life.daily_routine,power-nap,Sinhala not trusted without a native reviewer
+si,life.daily_routine,rejuvenate,Sinhala not trusted without a native reviewer
+si,study.language_learning,noun,Sinhala not trusted without a native reviewer
+si,study.language_learning,verb,Sinhala not trusted without a native reviewer
+si,study.language_learning,idiom,Sinhala not trusted without a native reviewer
+si,study.language_learning,tense,Sinhala not trusted without a native reviewer
+si,study.language_learning,adverb,Sinhala not trusted without a native reviewer
+si,study.language_learning,plural,Sinhala not trusted without a native reviewer
+si,study.language_learning,antonym,Sinhala not trusted without a native reviewer
+si,study.language_learning,pronoun,Sinhala not trusted without a native reviewer
+si,study.language_learning,proverb,Sinhala not trusted without a native reviewer
+si,study.language_learning,synonym,Sinhala not trusted without a native reviewer
+si,study.language_learning,feminine,Sinhala not trusted without a native reviewer
+sw,study.language_learning,feminine,"explanatory construction, not one word"
+si,study.language_learning,speaking,Sinhala not trusted without a native reviewer
+si,study.language_learning,subtitle,Sinhala not trusted without a native reviewer
+si,study.language_learning,adjective,Sinhala not trusted without a native reviewer
+si,study.language_learning,flashcard,Sinhala not trusted without a native reviewer
+sw,study.language_learning,flashcard,"explanatory construction, not one word"
+si,study.language_learning,listening,Sinhala not trusted without a native reviewer
+si,study.language_learning,masculine,Sinhala not trusted without a native reviewer
+sw,study.language_learning,masculine,"explanatory construction, not one word"
+si,study.language_learning,punctuation,Sinhala not trusted without a native reviewer
+sw,study.language_learning,punctuation,"explanatory construction, not one word"
+si,study.language_learning,grammar rule,Sinhala not trusted without a native reviewer
+sw,study.language_learning,grammar rule,"explanatory construction, not one word"
+si,study.language_learning,mother tongue,Sinhala not trusted without a native reviewer
+sw,study.language_learning,mother tongue,"explanatory construction, not one word"
+si,study.language_learning,capital letter,Sinhala not trusted without a native reviewer
+si,study.language_learning,foreign language,Sinhala not trusted without a native reviewer
+sw,study.language_learning,foreign language,"explanatory construction, not one word"
+sw,basics.greetings,good afternoon,"explanatory construction, not one word"
+sw,basics.greetings,good evening,"explanatory construction, not one word"
+sw,basics.greetings,good morning,"explanatory construction, not one word"
+sw,basics.greetings,how are you,"explanatory construction, not one word"
+sw,basics.greetings,nice to meet you,"explanatory construction, not one word"
+eu,world.directions,zenith,"guessed academic/colour term, needs native review"
+bs,world.directions,zenith,"guessed academic/colour term, needs native review"
+mn,world.directions,zenith,"guessed academic/colour term, needs native review"
+ky,world.directions,zenith,"guessed academic/colour term, needs native review"
+eu,world.directions,latitude,"guessed academic/colour term, needs native review"
+bs,world.directions,latitude,"guessed academic/colour term, needs native review"
+mn,world.directions,latitude,"guessed academic/colour term, needs native review"
+ky,world.directions,latitude,"guessed academic/colour term, needs native review"
+eu,world.directions,longitude,"guessed academic/colour term, needs native review"
+bs,world.directions,longitude,"guessed academic/colour term, needs native review"
+mn,world.directions,longitude,"guessed academic/colour term, needs native review"
+ky,world.directions,longitude,"guessed academic/colour term, needs native review"
+eu,world.directions,concentric,"guessed academic/colour term, needs native review"
+bs,world.directions,concentric,"guessed academic/colour term, needs native review"
+mn,world.directions,concentric,"guessed academic/colour term, needs native review"
+ky,world.directions,concentric,"guessed academic/colour term, needs native review"
+eu,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+bs,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+mn,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+ky,world.directions,perpendicular,"guessed academic/colour term, needs native review"
+eu,world.directions,vector,"guessed academic/colour term, needs native review"
+bs,world.directions,vector,"guessed academic/colour term, needs native review"
+mn,world.directions,vector,"guessed academic/colour term, needs native review"
+ky,world.directions,vector,"guessed academic/colour term, needs native review"
+eu,world.directions,intersecting,"guessed academic/colour term, needs native review"
+bs,world.directions,intersecting,"guessed academic/colour term, needs native review"
+mn,world.directions,intersecting,"guessed academic/colour term, needs native review"
+ky,world.directions,intersecting,"guessed academic/colour term, needs native review"
+eu,home.colors,magenta,"guessed academic/colour term, needs native review"
+bs,home.colors,magenta,"guessed academic/colour term, needs native review"
+mn,home.colors,magenta,"guessed academic/colour term, needs native review"
+ky,home.colors,magenta,"guessed academic/colour term, needs native review"
+fil,home.colors,azure,explanatory phrase
+eu,home.colors,ochre,"guessed academic/colour term, needs native review"
+bs,home.colors,ochre,"guessed academic/colour term, needs native review"
+mn,home.colors,ochre,"guessed academic/colour term, needs native review"
+ky,home.colors,ochre,"guessed academic/colour term, needs native review"
+eu,home.colors,sepia,"guessed academic/colour term, needs native review"
+bs,home.colors,sepia,"guessed academic/colour term, needs native review"
+mn,home.colors,sepia,"guessed academic/colour term, needs native review"
+ky,home.colors,sepia,"guessed academic/colour term, needs native review"
+eu,home.colors,auburn,"guessed academic/colour term, needs native review"
+bs,home.colors,auburn,"guessed academic/colour term, needs native review"
+mn,home.colors,auburn,"guessed academic/colour term, needs native review"
+ky,home.colors,auburn,"guessed academic/colour term, needs native review"
+eu,home.colors,garnet,"guessed academic/colour term, needs native review"
+bs,home.colors,garnet,"guessed academic/colour term, needs native review"
+mn,home.colors,garnet,"guessed academic/colour term, needs native review"
+ky,home.colors,garnet,"guessed academic/colour term, needs native review"
+eu,home.colors,saffron,"guessed academic/colour term, needs native review"
+bs,home.colors,saffron,"guessed academic/colour term, needs native review"
+mn,home.colors,saffron,"guessed academic/colour term, needs native review"
+ky,home.colors,saffron,"guessed academic/colour term, needs native review"
+eu,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+bs,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+mn,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+ky,home.colors,aquamarine,"guessed academic/colour term, needs native review"
+eu,home.colors,umber,"guessed academic/colour term, needs native review"
+bs,home.colors,umber,"guessed academic/colour term, needs native review"
+mn,home.colors,umber,"guessed academic/colour term, needs native review"
+ky,home.colors,umber,"guessed academic/colour term, needs native review"
+eu,home.colors,vermilion,"guessed academic/colour term, needs native review"
+bs,home.colors,vermilion,"guessed academic/colour term, needs native review"
+mn,home.colors,vermilion,"guessed academic/colour term, needs native review"
+ky,home.colors,vermilion,"guessed academic/colour term, needs native review"
+eu,home.colors,malachite,"guessed academic/colour term, needs native review"
+bs,home.colors,malachite,"guessed academic/colour term, needs native review"
+mn,home.colors,malachite,"guessed academic/colour term, needs native review"
+ky,home.colors,malachite,"guessed academic/colour term, needs native review"
+sw,basics.numbers,eighteen,"explanatory construction, not one word"
+sw,basics.numbers,eleven,"explanatory construction, not one word"
+sw,basics.numbers,fifteen,"explanatory construction, not one word"
+sw,basics.numbers,fourteen,"explanatory construction, not one word"
+sw,basics.numbers,nineteen,"explanatory construction, not one word"
+sw,basics.numbers,seventeen,"explanatory construction, not one word"
+sw,basics.numbers,sixteen,"explanatory construction, not one word"
+sw,basics.numbers,thirteen,"explanatory construction, not one word"
+sw,basics.numbers,twelve,"explanatory construction, not one word"
+sw,study.grammar_links,besides,"explanatory construction, not one word"
+sw,study.grammar_links,plus,"explanatory construction, not one word"
+sw,study.grammar_links,therefore,"explanatory construction, not one word"
+sw,study.polite_phrases,thank you for your time,"explanatory construction, not one word"

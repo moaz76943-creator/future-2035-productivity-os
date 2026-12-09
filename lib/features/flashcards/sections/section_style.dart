@@ -15,6 +15,8 @@ const _hues = <String, double>{
   'work': 226,
   'science': 248,
   'language': 44,
+  'colors': 320,
+  'verbs': 100,
 };
 
 double _hueOf(String groupId) => _hues[groupId] ?? 210;
