@@ -20,5 +20,7 @@ def drop_concepts(concepts, keys):
 
 def split_pack(items, keys):
     """-> (removed words {key: word}); [items] is edited in place."""
-    gone = {k: items.pop(k) for k in [k for k in items if k in keys]}
-    return gone
+    def text(v):
+        return v if isinstance(v, str) else ' '.join(x for x in v.values() if isinstance(x, str)) if isinstance(v, dict) else ''
+    bad = [k for k, v in items.items() if k in keys or rules.finance_term(text(v))]
+    return {k: items.pop(k) for k in bad}
