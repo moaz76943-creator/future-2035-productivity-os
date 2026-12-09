@@ -307,19 +307,15 @@
        ]
       },
       {
-       "en": "best wishes on your wedding",
-       "level": "B1"
-      },
-      {
        "en": "all the best for the future",
        "level": "B1"
       },
       {
-       "en": "wishing you a speedy recovery",
+       "en": "warmest congratulations on your success",
        "level": "B2"
       },
       {
-       "en": "my warmest congratulations on your achievement",
+       "en": "wishing you a speedy recovery",
        "level": "B2"
       }
      ]
@@ -1360,14 +1356,6 @@
        "level": "A2"
       },
       {
-       "en": "can I pay by card",
-       "level": "A2"
-      },
-      {
-       "en": "do you accept cards",
-       "level": "B1"
-      },
-      {
        "en": "where do I pay",
        "level": "B1"
       },
@@ -1455,7 +1443,7 @@
        "level": "B2"
       },
       {
-       "en": "I would like to reserve a table for tonight",
+       "en": "I would like to book a table tonight",
        "level": "B2"
       }
      ]
@@ -1634,10 +1622,6 @@
        "level": "A2"
       },
       {
-       "en": "I am allergic to nuts",
-       "level": "A2"
-      },
-      {
        "en": "I do not eat meat",
        "level": "A2"
       },
@@ -1652,17 +1636,13 @@
       {
        "en": "could you prepare it without oil",
        "level": "B2"
-      },
-      {
-       "en": "is this dish suitable for someone with an allergy",
-       "level": "B2"
       }
      ]
     },
     {
      "id": "eat_bill",
      "title": "Bill & feedback",
-     "emoji": "💳",
+     "emoji": "🧾",
      "phrases": [
       {
        "en": "the bill please",
@@ -2160,7 +2140,7 @@
        "level": "B2"
       },
       {
-       "en": "I will get back to you as soon as possible",
+       "en": "I will get back to you soon",
        "level": "B2"
       }
      ]
@@ -2240,7 +2220,7 @@
        "level": "A2"
       },
       {
-       "en": "how do you spell it",
+       "en": "how do you write it",
        "level": "A2"
       },
       {
@@ -2303,11 +2283,11 @@
        "level": "B1"
       },
       {
-       "en": "please correct me if I make a mistake",
+       "en": "sorry my pronunciation is not good yet",
        "level": "B2"
       },
       {
-       "en": "I am sorry my pronunciation is not good yet",
+       "en": "please correct me if I make a mistake",
        "level": "B2"
       }
      ]
@@ -2354,10 +2334,6 @@
       },
       {
        "en": "it hurts here",
-       "level": "B1"
-      },
-      {
-       "en": "I am allergic to",
        "level": "B1"
       },
       {
@@ -2700,7 +2676,7 @@
        ]
       },
       {
-       "en": "my phone is dead",
+       "en": "my phone has no battery",
        "level": "A1"
       },
       {
@@ -2939,7 +2915,7 @@
        "level": "B2"
       },
       {
-       "en": "I would like to invite you to dinner",
+       "en": "would you like to join us for dinner",
        "level": "B2"
       }
      ]
