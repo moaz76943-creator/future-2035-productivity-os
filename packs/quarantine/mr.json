@@ -1,4 +1,5 @@
 {
+ "home.bedding_laundry.prayer_mat": "जानमाज",
  "home.colors.aquamarine": "एक्वामरीन",
  "home.colors.auburn": "तांबूस",
  "home.colors.garnet": "माणिक लाल",
@@ -9,13 +10,17 @@
  "home.colors.sepia": "सेपिया",
  "home.colors.vermilion": "शेंदूर",
  "home.electronics.power_bank": "पॉवर बँक",
+ "home.house_rooms.prayer_room": "नमाजाची खोली",
  "life.clothing.abaya": "अबाया",
  "life.clothing.kaftan": "कफ्तान",
  "life.clothing.kurta": "कुर्ता",
  "life.clothing.poncho": "पोंचो",
  "life.clothing.saree": "साडी",
+ "life.meat_fish.halal_meat": "हलाल मांस",
  "life.shopping.credit_card": "पतपत्र",
+ "study.calendar.eid": "ईद",
  "study.calendar.equinox": "विषुव",
+ "study.calendar.ramadan": "रमजान",
  "study.calendar.solstice": "अयनांत",
  "study.core_verbs.compare": {
   "reason": "not in Deva script",
@@ -26,12 +31,14 @@
   "reason": "repeated word (degenerate text)",
   "word": "तुमचे खूप खूप आभार"
  },
+ "study.verbs_daily.pray": "प्रार्थना करणे",
  "v_mr_00887": {
   "reason": "not in Deva script",
   "word": "جزيرة"
  },
  "v_mr_00920": "बँक",
  "world.buildings_places.bank": "बँक",
+ "world.buildings_places.mosque": "मशीद",
  "world.directions.concentric": "समकेंद्री",
  "world.directions.intersecting": "छेदणारा",
  "world.directions.latitude": "अक्षांश",

@@ -75,6 +75,7 @@
   "reason": "not in Cyrl script",
   "word": "držač za peškire"
  },
+ "home.bedding_laundry.prayer_mat": "серџада",
  "home.bedroom.bedroom": {
   "reason": "not in Cyrl script",
   "word": "spavaća soba"
@@ -143,6 +144,7 @@
   "reason": "not in Cyrl script",
   "word": "bašta"
  },
+ "home.house_rooms.prayer_room": "молитвена соба",
  "home.kitchen.can_opener": {
   "reason": "not in Cyrl script",
   "word": "otvarač za konzervu"
@@ -171,6 +173,7 @@
   "reason": "not in Cyrl script",
   "word": "кишobран"
  },
+ "life.meat_fish.halal_meat": "халал месо",
  "life.shopping.credit_card": "кредитна картица",
  "life.spices_grains.clove": {
   "reason": "not in Cyrl script",
@@ -188,6 +191,10 @@
   "reason": "not in Cyrl script",
   "word": "majčina dušica"
  },
+ "study.calendar.eid": "бајрам",
+ "study.calendar.eid_al_adha": "Бајрам жртве",
+ "study.calendar.eid_al_fitr": "Рамазански бајрам",
+ "study.calendar.ramadan": "рамазан",
  "study.core_verbs.come": {
   "reason": "not in Cyrl script",
   "word": "doći"
@@ -232,7 +239,9 @@
   "reason": "not in Cyrl script",
   "word": "pokušati"
  },
+ "study.verbs_daily.pray": "молити се",
  "world.buildings_places.bank": "банка",
+ "world.buildings_places.mosque": "џамија",
  "world.transport_travel.driver": {
   "reason": "not in Cyrl script",
   "word": "vozač"

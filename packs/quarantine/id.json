@@ -1,5 +1,10 @@
 {
+ "home.bedding_laundry.prayer_mat": "sajadah",
+ "home.house_rooms.prayer_room": "ruang salat",
+ "life.meat_fish.halal_meat": "daging halal",
  "life.shopping.credit_card": "kartu kredit",
+ "study.calendar.eid": "Idulfitri",
+ "study.calendar.ramadan": "Ramadan",
  "study.polite_phrases.id_0415_a1": {
   "reason": "repeated word (degenerate text)",
   "word": "sama sama"
@@ -8,11 +13,14 @@
   "reason": "repeated word (degenerate text)",
   "word": "tidak apa apa"
  },
+ "study.verbs_daily.pray": "berdoa",
  "world.animals_plants.id_0616_a2": {
   "reason": "repeated word (degenerate text)",
   "word": "kupu kupu"
  },
+ "world.birds_insects.sparrow": "burung gereja",
  "world.buildings_places.bank": "bank",
+ "world.buildings_places.mosque": "masjid",
  "world.city_directions.id_0638_a2": {
   "reason": "repeated word (degenerate text)",
   "word": "alun alun"

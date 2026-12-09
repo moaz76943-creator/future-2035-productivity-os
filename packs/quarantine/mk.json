@@ -1,4 +1,5 @@
 {
+ "home.bedding_laundry.prayer_mat": "серџада",
  "home.colors.aquamarine": "аквамарин",
  "home.colors.auburn": "костенлива",
  "home.colors.cerulean": "небесносина",
@@ -16,6 +17,7 @@
   "reason": "not in Cyrl script",
   "word": "štipaljka"
  },
+ "home.house_rooms.prayer_room": "соба за молитва",
  "life.clothing.kaftan": "кафтан",
  "life.clothing.poncho": "пончо",
  "life.family_traits.cousin": {
@@ -54,15 +56,20 @@
   "reason": "not in Cyrl script",
   "word": "čaj"
  },
+ "life.meat_fish.halal_meat": "халал месо",
  "life.shopping.credit_card": "кредитна картичка",
+ "study.calendar.eid": "бајрам",
  "study.calendar.equinox": "рамноденица",
+ "study.calendar.ramadan": "рамазан",
  "study.calendar.solstice": "солстициум",
  "study.math.perpendicular": "нормален",
  "study.school.classroom": {
   "reason": "not in Cyrl script",
   "word": "učilnica"
  },
+ "study.verbs_daily.pray": "се моли",
  "world.buildings_places.bank": "банка",
+ "world.buildings_places.mosque": "џамија",
  "world.directions.concentric": "концентричен",
  "world.directions.intersecting": "што се сечат",
  "world.directions.latitude": "географска ширина",
