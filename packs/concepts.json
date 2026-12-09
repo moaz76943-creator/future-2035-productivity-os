@@ -5129,10 +5129,25 @@
    "en": "abaya",
    "note": ""
   },
+  "activewear": {
+   "emoji": "",
+   "en": "activewear",
+   "note": "casual comfortable clothes for exercise"
+  },
   "anorak": {
    "emoji": "🧥",
    "en": "anorak",
    "note": "hooded windproof jacket"
+  },
+  "apparel": {
+   "emoji": "",
+   "en": "apparel",
+   "note": "clothing in general, formal term"
+  },
+  "attire": {
+   "emoji": "",
+   "en": "attire",
+   "note": "clothes worn for a specific occasion"
   },
   "bag": {
    "ar": "حقيبة",
@@ -5260,6 +5275,11 @@
    "en": "flip flops",
    "note": ""
   },
+  "garment": {
+   "emoji": "",
+   "en": "garment",
+   "note": "an individual item of clothing"
+  },
   "glasses": {
    "ar": "نظارات",
    "emoji": "",
@@ -5301,6 +5321,11 @@
    "en": "headscarf",
    "note": ""
   },
+  "headwear": {
+   "emoji": "🧢",
+   "en": "headwear",
+   "note": "coverings worn on the head"
+  },
   "headwrap": {
    "emoji": "🧣",
    "en": "headwrap",
@@ -5338,6 +5363,11 @@
    "en": "kimono",
    "note": "traditional Japanese wrap robe"
   },
+  "knitwear": {
+   "emoji": "🧶",
+   "en": "knitwear",
+   "note": "clothing made from knitted wool or yarn"
+  },
   "kurta": {
    "ar": "كورتا",
    "emoji": "",
@@ -5348,6 +5378,11 @@
    "emoji": "🧣",
    "en": "neckerchief",
    "note": "square cloth worn around neck"
+  },
+  "outerwear": {
+   "emoji": "🧥",
+   "en": "outerwear",
+   "note": "clothing worn over other clothes outdoors"
   },
   "overalls": {
    "emoji": "👖",
@@ -5397,6 +5432,11 @@
    "emoji": "",
    "en": "raincoat",
    "note": ""
+  },
+  "rainwear": {
+   "emoji": "🧥",
+   "en": "rainwear",
+   "note": "waterproof clothing worn in the rain"
   },
   "sandals": {
    "ar": "صندل",
@@ -5485,6 +5525,11 @@
    "emoji": "",
    "en": "socks",
    "note": ""
+  },
+  "sportswear": {
+   "emoji": "",
+   "en": "sportswear",
+   "note": "clothes designed for sports or active life"
   },
   "stole": {
    "emoji": "🧣",
@@ -5608,6 +5653,11 @@
    "emoji": "🧥",
    "en": "windbreaker",
    "note": "light wind-resistant jacket"
+  },
+  "workwear": {
+   "emoji": "",
+   "en": "workwear",
+   "note": "durable clothing suited for physical labor"
   },
   "zipper": {
    "ar": "سحاب",
@@ -10888,6 +10938,11 @@
    "en": "asparagus",
    "note": "tall, thin green vegetable spears"
   },
+  "avocado": {
+   "emoji": "🥑",
+   "en": "avocado",
+   "note": "Creamy green fruit with a large pit, often used in salads an"
+  },
   "banana": {
    "ar": "موزة",
    "emoji": "",
@@ -11154,6 +11209,11 @@
    "emoji": "",
    "en": "lychee",
    "note": ""
+  },
+  "mandarin": {
+   "emoji": "🍊",
+   "en": "mandarin",
+   "note": "Sweet, easy‑to‑peel orange citrus fruit"
   },
   "mango": {
    "ar": "مانجو",
@@ -13367,6 +13427,11 @@
    "en": "annatto",
    "note": "reddish seed used for food coloring and mild flavor"
   },
+  "arrowroot": {
+   "emoji": "🌿",
+   "en": "arrowroot",
+   "note": "starch used as a thickening agent"
+  },
   "asafoetida": {
    "ar": "حلتيت",
    "emoji": "",
@@ -13427,6 +13492,11 @@
    "en": "brown sugar",
    "note": ""
   },
+  "caraway": {
+   "emoji": "🌿",
+   "en": "caraway",
+   "note": "aromatic seeds used for flavoring"
+  },
   "cardamom": {
    "ar": "هيل",
    "emoji": "",
@@ -13458,6 +13528,11 @@
    "emoji": "🌿",
    "en": "chervil",
    "note": "delicate herb with a subtle aniseed flavor"
+  },
+  "chia_seed": {
+   "emoji": "🌱",
+   "en": "chia seed",
+   "note": "tiny edible seed rich in fiber"
   },
   "chickpeas": {
    "ar": "حمص",
@@ -13500,6 +13575,11 @@
    "en": "corn flour",
    "note": ""
   },
+  "cubeb": {
+   "emoji": "🌿",
+   "en": "cubeb",
+   "note": "tailed pepper variety with a pine-like aroma"
+  },
   "cumin": {
    "ar": "كمون",
    "emoji": "",
@@ -13528,11 +13608,21 @@
    "en": "fenugreek",
    "note": "bitter seed used in curries and blends"
   },
+  "flaxseed": {
+   "emoji": "🌱",
+   "en": "flaxseed",
+   "note": "nutritious seed also known as linseed"
+  },
   "flour": {
    "ar": "دقيق",
    "emoji": "",
    "en": "flour",
    "note": ""
+  },
+  "galangal": {
+   "emoji": "🫚",
+   "en": "galangal",
+   "note": "citrusy citrus spice root related to ginger"
   },
   "garam_masala": {
    "ar": "غارام ماسالا",
@@ -13570,6 +13660,11 @@
    "en": "jaggery",
    "note": ""
   },
+  "kalonji": {
+   "emoji": "🌱",
+   "en": "kalonji",
+   "note": "black seed with a pungent herbal flavor"
+  },
   "kidney_beans": {
    "ar": "فاصوليا حمراء",
    "emoji": "",
@@ -13581,6 +13676,11 @@
    "emoji": "",
    "en": "lentils",
    "note": ""
+  },
+  "long_pepper": {
+   "emoji": "🌿",
+   "en": "long pepper",
+   "note": "pungent flowering vine spice"
   },
   "marjoram": {
    "emoji": "🌿",
