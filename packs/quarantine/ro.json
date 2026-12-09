@@ -20,6 +20,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "grădină de casă"
  },
+ "home.garden_clean.ro_1559_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "pom fructifer grădină"
+ },
  "home.garden_clean.ro_1633_a2": {
   "reason": "spot-check: reviewer flagged it",
   "word": "gard lemn grădină"
@@ -126,9 +130,17 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "linguriță mică ceai nou"
  },
+ "v_ro_01843": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "robinet apă rece nou"
+ },
  "v_ro_01851": {
   "reason": "spot-check: reviewer flagged it",
   "word": "dulap încăpător haine nou"
+ },
+ "v_ro_01858": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "canapea lungă confortabilă nou"
  },
  "v_ro_01874": {
   "reason": "spot-check: reviewer flagged it",
@@ -150,9 +162,17 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "spice aurii grâu nou"
  },
+ "v_ro_01945": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "vârf sensibil nasului nou"
+ },
  "v_ro_01968": {
   "reason": "spot-check: reviewer flagged it",
   "word": "școală primară cartier oraș"
+ },
+ "v_ro_01972": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "caiet școlar notițe nou"
  },
  "v_ro_01984": {
   "reason": "spot-check: reviewer flagged it",
@@ -906,6 +926,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "mesaj text scurt nou nou"
  },
+ "v_ro_02613": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "imprimantă rapidă laser nou"
+ },
  "v_ro_02616": {
   "reason": "repeated word (degenerate text)",
   "word": "primul număr unu nou nou nou"
@@ -1525,6 +1549,10 @@
  "v_ro_02837": {
   "reason": "repeated word (degenerate text)",
   "word": "pâine proaspătă grâu nou nou"
+ },
+ "v_ro_02838": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "lapte proaspăt integral nou"
  },
  "v_ro_02839": {
   "reason": "repeated word (degenerate text)",
@@ -2874,6 +2902,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "condimente variate bucătărie"
  },
+ "v_ro_03484": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "mușchi puternic gâtului"
+ },
  "v_ro_03557": {
   "reason": "repeated word (degenerate text)",
   "word": "sunt bine mulțumesc nou nou"
@@ -2897,6 +2929,10 @@
  "v_ro_03679": {
   "reason": "spot-check: reviewer flagged it",
   "word": "pernă decorativă canapea casă"
+ },
+ "v_ro_03683": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "blender manual bucătărie casă"
  },
  "v_ro_03697": {
   "reason": "spot-check: reviewer flagged it",
@@ -3069,6 +3105,10 @@
  "v_ro_04043": {
   "reason": "repeated word (degenerate text)",
   "word": "mușchi puternic gâtului nou nou"
+ },
+ "v_ro_04046": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "gambă picior omului nou"
  },
  "v_ro_04047": {
   "reason": "repeated word (degenerate text)",
@@ -4241,6 +4281,10 @@
  "v_ro_04635": {
   "reason": "repeated word (degenerate text)",
   "word": "sistem digestiv sănătos nou nou nou nou"
+ },
+ "v_ro_04636": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "comprimat medical cutie nou"
  },
  "v_ro_04637": {
   "reason": "repeated word (degenerate text)",
@@ -5486,6 +5530,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "candelabru suspendat tavan cameră"
  },
+ "v_ro_05423": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "boiler electric apă casă"
+ },
  "v_ro_05429": {
   "reason": "spot-check: reviewer flagged it",
   "word": "foarfece ascuțite grădină ramuri"
@@ -5493,6 +5541,10 @@
  "v_ro_05432": {
   "reason": "spot-check: reviewer flagged it",
   "word": "soluție curățat geamuri casnice"
+ },
+ "v_ro_05435": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "tăiere primăvară pomi fructiferi nou"
  },
  "v_ro_05462": {
   "reason": "spot-check: reviewer flagged it",
@@ -5801,6 +5853,10 @@
  "v_ro_05834": {
   "reason": "spot-check: reviewer flagged it",
   "word": "vale montană verde natură"
+ },
+ "v_ro_05835": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "nivel umiditate aer afară nou"
  },
  "v_ro_05840": {
   "reason": "spot-check: reviewer flagged it",
@@ -7070,6 +7126,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "oțel rezistent inoxidabil nou nou"
  },
+ "v_ro_06409": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "produs ceramic smălțuit acasă"
+ },
  "v_ro_06410": {
   "reason": "repeated word (degenerate text)",
   "word": "cauciuc elastic natural industrie nou nou"
@@ -7289,6 +7349,10 @@
  "v_ro_06523": {
   "reason": "repeated word (degenerate text)",
   "word": "mănuși calde tricotate iarnă nou nou"
+ },
+ "v_ro_06538": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "om foarte generos trăsătură"
  },
  "v_ro_06547": {
   "reason": "repeated word (degenerate text)",
