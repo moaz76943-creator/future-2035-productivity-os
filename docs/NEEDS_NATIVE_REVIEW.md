@@ -73,3 +73,9 @@ No native review. Check first: `hu` "Ebben az ügyben hívom", "Később kitiszt
 ## Phrases batch 8 (id ms vi ca hr sk, batch-2 phrases)
 - id/ms: kamu/awak vs Anda split as in batch 7; "PR" (id, homework) is colloquial, check. id/ms "this is my brother/sister" use kakak/adik wording (age-neutral); vi uses "anh hoặc em" for the same reason.
 - ca/hr/sk: tu for friends, vostè/Vi for service; masculine speaker forms are defaults. vi class "em" (student to teacher) to review.
+
+## Phrases batch 9 (ko ja bn hi fa ur, batch-1 phrases)
+- ko: haeyo/hapsyo polite level throughout (friends too); "그쪽은 어때요" for "and you" chosen over 당신. ja: desu/masu; "個別に支払えますか" (々 is outside the Jpan script check).
+- hi/ur: aap forms; first-person verbs reworded to avoid masculine/feminine endings (e.g. "मुझे … की तलाश है", "मैं मांसाहारी नहीं हूँ"); "I do not eat meat" ur uses "گوشت خور نہیں ہوں" (check naturalness). "सेवा शुल्क/سروس چارج" check.
+- Stems with "…" (I am from, I live in, I work as, where can I find, which bus goes to ...) use the placeholder style; word order differs from English.
+- fa: polite شما forms; ur "مبارک" used for congratulations/birthday/new year (secular use, confirm). bn: apni for service, no tumi used.

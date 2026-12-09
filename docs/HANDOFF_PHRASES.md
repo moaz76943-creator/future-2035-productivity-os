@@ -44,3 +44,4 @@ Same idea as the word sections: a few main groups, a few clear sections under ea
 - Batch 6 (`phrases_06.csv`, ro hu fi el bg da): the 171 phrases of batch 2, 1196 accepted cells. Next: batches 7-8 (id ms vi ca hr sk).
 Batch 7: id ms vi ca hr sk, batch-1 phrases, 1099 cells accepted.
 Batch 8: id ms vi ca hr sk, batch-2 phrases, 1197 cells accepted.
+Batch 9: ko ja bn hi fa ur, batch-1 phrases, 1099 cells accepted.
