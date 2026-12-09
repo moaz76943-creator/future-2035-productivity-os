@@ -18,3 +18,13 @@ def test_purge_removes_from_concepts_and_packs_but_keeps_the_rest():
     assert purge.drop_concepts(concepts, keys) == 1 and list(concepts['life.shopping']) == ['coupon']
     items = {'life.shopping.tax': 'vergi', 'life.shopping.coupon': 'kupon'}
     assert purge.split_pack(items, keys) == {'life.shopping.tax': 'vergi'} and items == {'life.shopping.coupon': 'kupon'}
+
+
+def test_finance_term_screen():
+    for w in ('impuestos', 'ضريبة الدخل', '银行', 'banque', 'sağlık sigortası', 'ธนาคารกลาง', '增值税', 'podatek'):
+        assert rules.finance_term(w), w
+    for w in ('税関', 'ऋणात्मक', 'vergiet', 'ٹیکسی', 'långt', 'riba', 'Bank'):
+        assert not rules.finance_term(w), w
+    assert not rules.finance_term('पावर बैंक', 'power bank')
+    assert rules.term_problem('banque', 'Latn', 'savings') == 'money matter (tax, bank, interest, insurance, loan)'
+    assert purge.split_pack({'a.x': 'impôt', 'a.y': 'maison'}, set()) == {'a.x': 'impôt'}
