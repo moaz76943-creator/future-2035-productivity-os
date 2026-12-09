@@ -70,3 +70,23 @@ Batch 28: zh_Hant for the 104 wave-3 seeds, converted from the zh cells with Ope
 Batch 29 (wave 3): the 104 new seeds for ro hu fi el bg da (624 cells besides ar). Gendered forms avoided (ro/bg/el); el uses 'wireless network' because Latin 'Wi-Fi' fails the Greek script check. Needs native review: hu/fi (agglutinative, lint coverage weak), ro/da formal-informal mix, el check-in wording.
 Batch 30 (wave 3): the 104 new seeds for id ms vi ca hr sk (624 cells besides ar). Gendered hr/sk/ca forms reworded neutrally. Needs native review: id vs ms register (kamu/awak/Anda), vi pronoun choice (bạn/tôi), ca vosaltres/tu mix, hr/sk polite forms.
 Batch 31 (wave 3): the 104 new seeds for sr sl nb fil (416 cells besides ar). sr Cyrillic ekavian, gender-neutral rewrites for sr/sl. Needs native review: sr ekavian/ijekavian, sl dual forms avoided, nb bokmal du/dere mix, fil po/opo politeness mix.
+Batch 32 (wave 3): the 104 new seeds for bn hi fa ur (416 cells besides ar). hi/ur gender-neutral by permission/habit/obligation constructions; fa mixes formal and informal as the seed implies. Needs native review: bn apni/tumi mix, hi/ur neutral rewrites sound natural?, fa colloquial vs formal, ur Nastaliq spelling conventions (e.g. wifi, ambulance).
+Batch 33 (wave 3, Tier B): 29 short common seeds for lt lv et af gl bs sq mk be (261 cells besides ar). Only simple certain phrases; ka hy az kk uz ta te ml kn mr gu pa ne sw eu is mn ky not written (not certain enough without native review). Needs native review: be (Belarusian orthography, lint coverage weak), sq/mk, lt/lv/et inflections.
+
+## Waves 2 and 3 (batches 18-33)
+- Wave 2 (74 seeds, batches 18-24) and wave 3 (104 more seeds, batches 25-33) were appended to existing sections of `tool/taxonomy/phrase_spec.py`
+  (`phrase_sections.json` has 725 phrases). Wave 3 data files build their rows from `tool/handwork/w3.py` (one translation per line, same order as
+  `phrases25_data.py`), so a new language only needs a 104-line block.
+- Covered: all Tier A languages for waves 2 and 3 (pt only for wave 2, mostly blank where BR/PT differ); zh_Hant via OpenCC (batches 24, 28);
+  Tier B only lt lv et af gl bs sq mk be with 29 short phrases (batch 33). Not written: Tier C, he, and the other Tier B languages for waves 2-3.
+- No native reviewer: `tool/handwork/phrase_lint.py PACKS_DIR phrasesNN_data ...` flags words that appear nowhere in the language's other pack items or ARB
+  strings (typos / invented words only; weak for agglutinative languages ko hu fi). Every cell was also re-read against the English seed. Neither is a
+  substitute for native review (see docs/NEEDS_NATIVE_REVIEW.md).
+- Left blank or omitted for all languages: "you are a good friend" (gendered), "I walk my neighbor's dog on weekends" (over 48 chars).
+- Open: the Dart model/UI above (steps 1-2), the remaining ~1000 seeds of the 1200 request, Tier B waves 2-3, native review.
+Batch 34 (docs only): HANDOFF_PHRASES.md summary of waves 2-3, lint tool and open work.
+
+## Wave 4 (batches 35-41)
+- 122 new seeds appended to `tool/taxonomy/phrase_spec.py` (about 3 per section; `phrase_sections.json` now 847 phrases). Source lists live in `tool/handwork/w4_seeds.py`; `tool/handwork/w4.py` builds the data files from one numbered line per seed (`NNN translation`, index-checked, an index alone = blank cell).
+- Batch 35: ar de fr es it nl ru pt (951 cells). Batch 36: pl tr uk cs sv (725). Batch 37: ko ja zh th (601). Batch 38: ro hu fi el bg da (845). Batch 39: id ms vi ca hr sk (843). Batch 40: sr sl nb fil (602). Batch 41: bn hi fa ur (606). Total 5173 accepted cells. zh_Hant still to convert (`tool/handwork/zh_hant_convert.py`) once zh cells land in content-packs.
+- Progress against the 1,200-seed goal: 180 + 122 = 302 written, about 898 still to add (about 3 per section so far; sections need about 30 more each).
