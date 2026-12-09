@@ -3,6 +3,7 @@
   "reason": "not in Cyrl script",
   "word": "халаat"
  },
+ "home.bedding_laundry.prayer_mat": "малітоўны дыванок",
  "home.colors.aquamarine": "аквамарын",
  "home.colors.auburn": "каштанавы",
  "home.colors.cerulean": "нябесна-блакітны",
@@ -14,17 +15,23 @@
  "home.colors.sepia": "сэпія",
  "home.colors.umber": "умбра",
  "home.colors.vermilion": "кінавар",
+ "home.house_rooms.prayer_room": "малітоўны пакой",
  "life.clothing.kaftan": "каптан",
  "life.clothing.poncho": "пончо",
+ "life.meat_fish.halal_meat": "халяльнае мяса",
  "life.shopping.credit_card": "крэдытная картка",
+ "study.calendar.eid": "Байрам",
  "study.calendar.equinox": "раўнадзенства",
+ "study.calendar.ramadan": "Рамадан",
  "study.calendar.solstice": "сонцастаянне",
  "study.core_verbs.play": {
   "reason": "not in Cyrl script",
   "word": "ிருக்க"
  },
  "study.math.perpendicular": "перпендыкулярны",
+ "study.verbs_daily.pray": "маліцца",
  "world.buildings_places.bank": "банк",
+ "world.buildings_places.mosque": "мячэць",
  "world.city_directions.left": {
   "reason": "not in Cyrl script",
   "word": "левa"

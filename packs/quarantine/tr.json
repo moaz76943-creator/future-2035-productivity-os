@@ -1,20 +1,30 @@
 {
+ "home.bedding_laundry.prayer_mat": "seccade",
+ "home.house_rooms.prayer_room": "namaz odası",
  "life.feelings.apathetic": "ilgisiz",
  "life.feelings.indifferent": "kayıtsız",
+ "life.meat_fish.halal_meat": "helal et",
  "life.shopping.credit_card": "kredi kartı",
  "life.shopping.tax": "vergi",
+ "study.calendar.eid": "Bayram",
+ "study.calendar.eid_al_adha": "Kurban Bayramı",
+ "study.calendar.eid_al_fitr": "Ramazan Bayramı",
+ "study.calendar.ramadan": "Ramazan",
  "study.core_verbs.eat": {
   "reason": "repeated word (degenerate text)",
   "word": "yemek yemek"
  },
  "study.grammar_links.lest": "... diye",
+ "study.verbs_daily.pray": "dua etmek",
  "v_tr_01673": {
   "reason": "digits",
   "word": "temiz beyaz a4 kağıdı"
  },
+ "v_tr_01771": "mahalle merkez camii",
  "v_tr_02087": {
   "reason": "repeated word (degenerate text)",
   "word": "zaman zaman"
  },
- "world.buildings_places.bank": "banka"
+ "world.buildings_places.bank": "banka",
+ "world.buildings_places.mosque": "cami"
 }

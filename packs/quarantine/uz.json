@@ -1,4 +1,5 @@
 {
+ "home.bedding_laundry.prayer_mat": "joynamoz",
  "home.colors.aquamarine": "akvamarin",
  "home.colors.cerulean": "osmon rang",
  "home.colors.garnet": "anor",
@@ -9,6 +10,7 @@
  "home.colors.sepia": "sepiya",
  "home.colors.umber": "umbra",
  "home.colors.vermilion": "kinovar",
+ "home.house_rooms.prayer_room": "namoz xonasi",
  "life.body_health.ankle": {
   "reason": "not in Latn script",
   "word": "toʻpiq"
@@ -91,6 +93,7 @@
   "reason": "not in Latn script",
   "word": "shoʻrva"
  },
+ "life.meat_fish.halal_meat": "halol go'sht",
  "life.produce.apricot": {
   "reason": "not in Latn script",
   "word": "oʻrik"
@@ -104,7 +107,9 @@
   "reason": "not in Latn script",
   "word": "bugʻdoy"
  },
+ "study.calendar.eid": "hayit",
  "study.calendar.equinox": "tengkunlik",
+ "study.calendar.ramadan": "Ramazon",
  "study.calendar.solstice": "quyosh turishi",
  "study.grammar_links.however": {
   "reason": "not in Latn script",
@@ -123,6 +128,7 @@
   "reason": "not in Latn script",
   "word": "yoʻq"
  },
+ "study.verbs_daily.pray": "namoz o'qimoq",
  "v_uz_00716": {
   "reason": "not in Latn script",
   "word": "bugʻdoy"
@@ -140,6 +146,7 @@
   "word": "urugʻ"
  },
  "world.buildings_places.bank": "bank",
+ "world.buildings_places.mosque": "masjid",
  "world.city_directions.bridge": {
   "reason": "not in Latn script",
   "word": "koʻprik"
