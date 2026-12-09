@@ -1,0 +1,68 @@
+branch,en,zh,ur,bg,sv,el,pl,ru,tr,fa
+study.grammar_links,if,如果,اگر,ако,om,αν,jeśli,если,eğer,اگر
+study.grammar_links,next,接下来,اگلا,следващ,nästa,επόμενος,następny,следующий,sonraki,بعدی
+study.grammar_links,when,当,جب,когато,när,όταν,kiedy,когда,zaman,وقتی
+study.grammar_links,first,首先,پہلے,първо,först,πρώτα,najpierw,сначала,önce,اول
+study.grammar_links,since,自从,جب سے,откакто,sedan,από τότε που,odkąd,с тех пор как,-den beri,از وقتی که
+study.grammar_links,until,直到,جب تک,докато,tills,μέχρι,dopóki,пока не,-e kadar,تا زمانی که
+study.grammar_links,while,当……的时候,جبکہ,докато,medan,ενώ,podczas gdy,в то время как,iken,در حالی که
+study.grammar_links,during,在……期间,دوران,по време на,under,κατά τη διάρκεια,podczas,во время,boyunca,در طول
+study.grammar_links,finally,最后,آخر کار,накрая,till slut,τελικά,w końcu,наконец,sonunda,سرانجام
+study.grammar_links,firstly,第一,سب سے پہلے,първо на първо място,för det första,πρώτον,po pierwsze,во-первых,birincisi,اولاً
+study.grammar_links,further,此外,مزید,освен това,vidare,επιπλέον,ponadto,кроме того,ayrıca,علاوه بر این
+study.grammar_links,quickly,快速地,جلدی سے,бързо,snabbt,γρήγορα,szybko,быстро,çabucak,به سرعت
+study.grammar_links,meanwhile,同时,اسی دوران,междувременно,under tiden,εν τω μεταξύ,tymczasem,тем временем,bu arada,در همین حال
+study.grammar_links,eventually,最终,بالآخر,в крайна сметка,så småningom,τελικά με τον καιρό,ostatecznie,в конце концов,nihayetinde,در نهایت
+study.grammar_links,previously,以前,پہلے سے,преди това,tidigare,προηγουμένως,wcześniej,ранее,daha önce,پیش‌تر
+study.grammar_links,ultimately,最终,آخرکار,в крайна сметка по същество,i slutändan,εν τέλει,koniec końców,в конечном счёте,sonuçta,در نهایت امر
+study.grammar_links,whenever,每当,جب کبھی,всеки път когато,närhelst,όποτε,ilekroć,всякий раз когда,ne zaman,هر وقت
+study.grammar_links,formerly,以前曾,سابقہ طور پر,някога,tidigare om,παλαιότερα,dawniej,прежде,eskiden,سابقاً
+study.grammar_links,thereafter,此后,اس کے بعد,след това,därefter,έκτοτε,potem,после этого,ondan sonra,پس از آن
+study.numbers_time,time,时间,وقت,време,tid,χρόνος,czas,время,zaman,زمان
+study.numbers_time,period,时期,مدت,период,period,περίοδος,okres,период,dönem,دوره
+study.numbers_time,winter,冬天,سردی کا موسم,зима,vinter,χειμώνας,zima,зима,kış,زمستان
+study.numbers_time,quarter,季度,سہ ماہی,тримесечие,kvartal,τρίμηνο,kwartał,квартал,çeyrek,فصل مالی
+study.numbers_time,interval,间隔,وقفہ,интервал,intervall,διάστημα,przedział,интервал,aralık,فاصله زمانی
+study.numbers_time,timeline,时间线,وقت کی لکیر,хронология,tidslinje,χρονοδιάγραμμα,oś czasu,хронология событий,zaman çizelgesi,خط زمان
+study.numbers_time,timezone,时区,ٹائم زون,часова зона,tidszon,ζώνη ώρας,strefa czasowa,часовой пояс,saat dilimi,منطقه زمانی
+study.numbers_time,milestone,里程碑,سنگ میل,важен етап,milstolpe,ορόσημο έργου,kamień milowy,веха,kilometre taşı,نقطه عطف
+study.numbers_time,timetable,时间表,ٹائم ٹیبل,разписание,tidtabell,πρόγραμμα ωρών,rozkład,расписание,zaman tablosu,جدول زمانی
+study.numbers_time,stage,阶段,مرحلہ,етап,stadium,στάδιο,etap,этап,aşama,مرحله
+study.numbers_time,phase,阶段性,دور,фаза,fas,φάση,faza,фаза,evre,فاز
+study.numbers_time,semester,学期,سمسٹر,семестър,termin,εξάμηνο,semestr,семестр,yarıyıl,نیم‌سال
+study.numbers_time,timer,计时器,ٹائمر,таймер,timer,χρονόμετρο,minutnik,таймер,zamanlayıcı,تایمر
+study.numbers_time,overdue,逾期,مدت گزر چکی,просрочен,försenad,εκπρόθεσμος,zaległy,просроченный,gecikmiş,عقب‌افتاده
+study.core_verbs,audit,审计,آڈٹ کرنا,одитирам,granska,ελέγχω λογιστικά,zbadać księgi,проверять отчётность,denetlemek,حسابرسی کردن
+study.core_verbs,coach,辅导,رہنمائی کرنا,обучавам,coacha,εκπαιδεύω προπονητικά,szkolić,тренировать,koçluk yapmak,مربی‌گری کردن
+study.core_verbs,debug,调试,خرابی دور کرنا,отстранявам грешки,felsöka,εντοπίζω σφάλματα,debugować,отлаживать,hata ayıklamak,اشکال‌زدایی کردن
+study.core_verbs,draft,起草,مسودہ بنانا,изготвям чернова,skissa,συντάσσω,sporządzić projekt,составлять черновик,taslak hazırlamak,پیش‌نویس کردن
+study.core_verbs,pilot,试点,تجرباتی طور پر چلانا,тествам,pilotera,δοκιμάζω,pilotować,запускать пилотно,pilot uygulama yapmak,آزمایشی اجرا کردن
+study.core_verbs,assess,评估,جانچنا,оценявам,bedöma,αξιολογώ,oceniać,оценивать,değerlendirmek,ارزیابی کردن
+study.core_verbs,mentor,指导,سرپرستی کرنا,наставлявам,handleda,καθοδηγώ,mentorować,наставлять,akıl hocalığı yapmak,راهنمایی کردن
+study.core_verbs,refine,改进,بہتر بنانا,усъвършенствам,förfina,βελτιώνω,udoskonalać,совершенствовать,iyileştirmek,بهبود دادن
+study.core_verbs,revise,修订,نظرثانی کرنا,преглеждам,revidera,αναθεωρώ,poprawiać,пересматривать,gözden geçirmek,بازنگری کردن
+study.core_verbs,clarify,澄清,واضح کرنا,изяснявам,förtydliga,διευκρινίζω,wyjaśniać,уточнять,netleştirmek,روشن کردن
+study.core_verbs,compile,编译,مرتب کرنا,съставям,sammanställa,συγκεντρώνω,kompilować,составлять,derlemek,گردآوری کردن
+study.core_verbs,enhance,增强,بڑھانا,подобрявам,förbättra,ενισχύω,ulepszać,улучшать,geliştirmek,ارتقا دادن
+study.core_verbs,monitor,监控,نگرانی کرنا,наблюдавам,övervaka,παρακολουθώ,monitorować,контролировать,izlemek,پایش کردن
+study.core_verbs,automate,自动化,خودکار بنانا,автоматизирам,automatisera,αυτοματοποιώ,automatyzować,автоматизировать,otomatikleştirmek,خودکار کردن
+study.core_verbs,evaluate,评价,قدر لگانا,преценявам,utvärdera,εκτιμώ,ewaluować,оценивать результат,değer biçmek,سنجیدن
+study.core_verbs,innovate,创新,جدت لانا,внедрявам новости,förnya,καινοτομώ,wprowadzać innowacje,внедрять новое,yenilik yapmak,نوآوری کردن
+study.core_verbs,optimize,优化,بہترین بنانا,оптимизирам,optimera,βελτιστοποιώ,optymalizować,оптимизировать,optimize etmek,بهینه کردن
+study.core_verbs,validate,验证,تصدیق کرنا,валидирам,validera,επικυρώνω,zatwierdzać,проверять достоверность,doğrulamak,اعتبارسنجی کردن
+study.core_verbs,delegate,委派,ذمہ داری سونپنا,делегирам,delegera,αναθέτω,delegować,делегировать,yetki devretmek,تفویض کردن
+study.core_verbs,critique,评论,تنقید کرنا,критикувам,recensera,κριτικάρω,krytykować,рецензировать,eleştirmek,نقد کردن
+study.core_verbs,deploy,部署,تعینات کرنا,внедрявам,driftsätta,αναπτύσσω,wdrażać,развёртывать,dağıtmak,مستقر کردن
+life.greetings_manners,reply,回复,جواب دینا,отговарям,svara,απαντώ,odpowiadać,отвечать,yanıtlamak,پاسخ دادن
+life.greetings_manners,answer,回答,جواب,отговор,svar,απάντηση,odpowiedź,ответ,cevap,پاسخ
+life.greetings_manners,listen,聆听,سننا,слушам,lyssna,ακούω,słuchać,слушать,dinlemek,گوش دادن
+life.greetings_manners,polite,礼貌,مہذب,учтив,artig,ευγενικός,grzeczny,вежливый,nazik,مؤدب
+life.greetings_manners,respect,尊重,احترام,уважение,respekt,σεβασμός,szacunek,уважение к людям,saygı,احترام
+life.greetings_manners,respond,响应,جوابی ردعمل دینا,реагирам,besvara,ανταποκρίνομαι,reagować,откликаться,karşılık vermek,واکنش نشان دادن
+life.greetings_manners,inquire,询问,دریافت کرنا,осведомявам се,förfråga sig,ρωτώ,zapytać,осведомляться,sormak,پرس‌وجو کردن
+life.greetings_manners,speak,说话,بولنا,говоря,tala,μιλώ,mówić,говорить,konuşmak,صحبت کردن
+life.greetings_manners,courteous,有礼貌的,شائستہ,любезен,hövlig,ευπρεπής,uprzejmy,обходительный,kibar,مودب
+life.greetings_manners,considerate,体贴的,لحاظ کرنے والا,внимателен към другите,hänsynsfull,διακριτικός,troskliwy,деликатный,saygılı,ملاحظه‌کار
+life.greetings_manners,hospitality,好客,مہمان نوازی,гостоприемство,gästfrihet,φιλοξενία,gościnność,гостеприимство,konukseverlik,مهمان‌نوازی
+study.polite_phrases,of course,当然,بالکل,разбира се,självklart,φυσικά,oczywiście,конечно,elbette,البته
+study.polite_phrases,pardon me,请原谅,معاف کیجیے,извинете,ursäkta mig,συγγνώμη,przepraszam,простите меня,affedersiniz,ببخشید

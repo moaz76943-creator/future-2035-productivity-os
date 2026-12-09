@@ -426,7 +426,6 @@ life.shopping,supermarket,stormarknad
 life.shopping,price,pris
 life.shopping,discount,rabatt
 life.shopping,cash,kontanter
-life.shopping,credit card,kreditkort
 life.shopping,receipt,kvitto
 life.shopping,basket,korg
 life.shopping,shopping cart,kundvagn
@@ -1130,7 +1129,6 @@ world.buildings_places,school,skola
 world.buildings_places,hospital,sjukhus
 world.buildings_places,mosque,moské
 world.buildings_places,library,bibliotek
-world.buildings_places,bank,bank
 world.buildings_places,post office,postkontor
 world.buildings_places,police station,polisstation
 world.buildings_places,fire station,brandstation

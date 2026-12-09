@@ -58,3 +58,15 @@ Targets: every UI language ≥ 3000 words (57%) and every section ≥ 40 words a
 - B3 (2026-12-09): `tool/handwork/xbranch.py` reuses a word already translated in one branch for the same concept in another branch when English, note and Arabic meaning are identical (same sense). `packs/hand/xbranch.csv`: 25,249 offered words across 124 languages (about 35–140 accepted per language after `hand.run` filters; Arabic is the reference so it gets none).
 - C3 (cont.): numbers for la, mt, lb, fy, gd, ht, mi, mg, so, ha, yo, zu, xh (`core_14.csv`, only cells we are sure of). The other ~40 non-UI packs stay at 720 until a native reviewer is available.
 - B2 (2026-12-09): feelings, adjectives, opposites, routine and routine_rest (117 words each) for the 39 second-tier UI languages that had none (`core_15a.csv`, `core_15b.csv`); zh_Hant already had them from the zh conversion. Written without native review.
+
+## Execution log (2026-12-09)
+- Step 3 (automatic check): `tool/handwork/quality_scan.py` + `docs/QUALITY_SCAN.md` (phrases over 6 words, Latin letters in non-Latin scripts, brackets/digits, one word reused for 6+ concepts). Current packs show only a few dozen hints per language.
+- Step 4 (human review): `docs/review/<code>.csv` for 126 languages (150 sampled hand-written words each) with `docs/review/README.md`.
+- Scheduled re-runs: a recurring scheduled task re-measures, checks `df-packs` and ships the next gap batch.
+- Batch 16 (recurring plan): links_time, time_words, verbs_work, polite_end for zh ur bg sv el pl ru tr fa (core_16.csv, 67 concepts).
+- Batch 17: directions, work verbs, character, feelings, polite phrases for fa th vi id (core_17.csv); zh_Hant +380 from the newly hand-written zh words (zh_hant_from_zh_2.csv).
+- Target definition (2026-12-09): only 25 of 5355 concepts are archaic/legal function words (`tool/taxonomy/advanced.py`: hereby, whereby, whither, naught, ...). They stay in the packs but are excluded from the target with `coverage.py --core` (target 5330). The earlier guess of ~3500 everyday words was too low: the long tail is legitimate vocabulary.
+- Open: 1470 concepts have no Arabic meaning (5355 − 3885), mostly everyday words added later (fresh, shy, instead, ...). Filling them needs a concepts-patch step in the pipeline (`hand.run` only adds translations); until then `xbranch.py` cannot reuse them.
+- Batch 18: soup/salad/etc., calendar, shopping, character and direction basics (44 concepts) for the 39 second-tier UI languages (core_18.csv).
+- Owner's filter extended (2026-12-09): tax, banks, banking, credit cards, interest, mortgage, loan, insurance, investment (and Arabic ضريبة، بنك، تأمين، ...) are not taught. `tool/ai/packs/purge.py` removes such concepts from `concepts.json`, `en.json` and every pack at the next `df-packs` run (words go to `packs/quarantine/<lang>.json`, nothing is lost); `hand.run` rejects them. Homonyms stay (taxi, river bank, power bank). User cards in the app are never touched.
+- Batch 19: work verbs and polite-ending words for the 39 second-tier UI languages (core_19.csv). Per-language needs: docs/LANGUAGE_NEEDS.md.
