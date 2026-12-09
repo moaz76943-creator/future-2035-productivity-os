@@ -48,3 +48,13 @@ Measured with `python3 tool/taxonomy/coverage.py <content-packs>/packs`: 5275 sh
 - D3. Track progress with `coverage.py --md docs/COVERAGE.md` after each content-packs update.
 
 Targets: every UI language ≥ 3000 words (57%) and every section ≥ 40 words after A+B; ≥ 4000 after C/D.
+
+## Status update (2026-12-09)
+- A1 done: `df-packs.yml` now runs 3x daily at 09:07, 15:07 and 21:07 UTC (after the Gemini quota reset) instead of every 30 minutes.
+- C1 verified in code: `packCode()` in `word_packs.dart` maps en-GB, es-419, fr-CA and pt-PT/pt-BR to their base pack, so no extra packs are needed.
+- C2: `pt-BR` and `zh-CN` pack files are never requested by the app (`packCode` maps them to `pt` and `zh`); they are harmless leftovers.
+- B (batch 11): 189 everyday basics (opposites, adjectives, pronouns, greetings, food, bedroom/bath, kitchen, school) for zh ur bg sv el pl ru tr fa.
+- C3 started: `no` and `tl` (non-UI packs) reuse the reviewed `nb` / `fil` hand words (+1886 / +1885 words, `core_12.csv`); `eo`, `cy`, `ga`, `jv` got greetings, numbers, feelings, adjectives, opposites (`core_13.csv`, 126–128 words each, no native review yet). Remaining non-UI packs stay at 720; rare ones only with a native reviewer.
+- B3 (2026-12-09): `tool/handwork/xbranch.py` reuses a word already translated in one branch for the same concept in another branch when English, note and Arabic meaning are identical (same sense). `packs/hand/xbranch.csv`: 25,249 offered words across 124 languages (about 35–140 accepted per language after `hand.run` filters; Arabic is the reference so it gets none).
+- C3 (cont.): numbers for la, mt, lb, fy, gd, ht, mi, mg, so, ha, yo, zu, xh (`core_14.csv`, only cells we are sure of). The other ~40 non-UI packs stay at 720 until a native reviewer is available.
+- B2 (2026-12-09): feelings, adjectives, opposites, routine and routine_rest (117 words each) for the 39 second-tier UI languages that had none (`core_15a.csv`, `core_15b.csv`); zh_Hant already had them from the zh conversion. Written without native review.
