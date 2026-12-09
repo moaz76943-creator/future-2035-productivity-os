@@ -1,0 +1,81 @@
+branch,en,ar,ko,ja,zh,th
+phrases.airport,where is the security check,أين نقطة التفتيش الأمني,보안 검색대가 어디예요,保安検査場はどこですか,安检在哪里,จุดตรวจความปลอดภัยอยู่ที่ไหน
+phrases.airport,my flight was canceled,أُلغيت رحلتي,제 항공편이 취소됐어요,私の便が欠航になりました,我的航班被取消了,เที่ยวบินของฉันถูกยกเลิก
+phrases.airport,I missed my connecting flight,فاتتني رحلة الربط,연결 항공편을 놓쳤어요,乗り継ぎ便に乗り遅れました,我错过了转机航班,พลาดเที่ยวบินต่อเครื่อง
+phrases.airport,what time do we land,متى سنهبط,몇 시에 착륙해요,何時に着陸しますか,我们几点降落,เราจะลงจอดกี่โมง
+phrases.hotel,could we get fresh towels,هل يمكن أن نحصل على مناشف نظيفة,새 수건을 받을 수 있을까요,新しいタオルをいただけますか,能给我们换些干净的毛巾吗,ขอผ้าเช็ดตัวสะอาดได้ไหม
+phrases.hotel,what time is breakfast served,متى يُقدَّم الإفطار,아침 식사는 몇 시예요,朝食は何時ですか,早餐几点供应,เสิร์ฟอาหารเช้ากี่โมง
+phrases.hotel,where is the elevator,أين المصعد,엘리베이터가 어디예요,エレベーターはどこですか,电梯在哪里,ลิฟต์อยู่ที่ไหน
+phrases.hotel,is the apartment furnished,هل الشقة مفروشة,이 아파트는 가구가 있나요,この部屋は家具付きですか,这套公寓带家具吗,อพาร์ตเมนต์มีเฟอร์นิเจอร์ไหม
+phrases.hotel,can I schedule a viewing,هل يمكنني ترتيب موعد لمعاينتها,집을 보러 갈 약속을 잡을 수 있나요,内見の予約はできますか,我可以预约看房吗,นัดดูห้องได้ไหม
+phrases.hotel,how long is the lease,ما مدة عقد الإيجار,임대 계약 기간이 얼마예요,賃貸契約の期間はどのくらいですか,租期是多久,สัญญาเช่ากี่ปี
+phrases.hotel,when can I move in,متى يمكنني الانتقال,언제 입주할 수 있어요,いつ入居できますか,我什么时候可以搬进来,ย้ายเข้าได้เมื่อไร
+phrases.hotel,the sink is leaking,المغسلة تتسرب منها المياه,싱크대에서 물이 새요,流しから水が漏れています,水槽在漏水,อ่างล้างหน้ารั่ว
+phrases.hotel,the heater needs repairing,المدفأة تحتاج إلى إصلاح,난방기를 수리해야 해요,暖房の修理が必要です,暖气需要维修,เครื่องทำความร้อนต้องซ่อม
+phrases.hotel,the neighborhood is very family-friendly,الحي مناسب جدًا للعائلات,이 동네는 가족이 살기 좋아요,この地域はとても家族向けです,这个街区非常适合家庭,ย่านนี้เหมาะกับครอบครัวมาก
+phrases.hotel,everything is within walking distance,كل شيء على مسافة مشي,모든 곳이 걸어서 갈 수 있어요,すべて歩いて行ける距離です,一切都在步行范围内,ทุกอย่างอยู่ในระยะเดิน
+phrases.dir_ask,is it far from here,هل هو بعيد من هنا,여기서 멀어요,ここから遠いですか,离这里远吗,ไกลจากที่นี่ไหม
+phrases.dir_ask,it is on your right,إنه على يمينك,오른쪽에 있어요,右側にあります,在你的右边,อยู่ทางขวามือ
+phrases.dir_ask,take the second exit,اسلك المخرج الثاني,두 번째 출구로 나가세요,二つ目の出口で出てください,从第二个出口出去,ออกทางออกที่สอง
+phrases.transport,which train goes to downtown,أي قطار يذهب إلى وسط المدينة,어떤 기차가 시내로 가요,市内へ行く電車はどれですか,哪趟火车去市中心,รถไฟสายไหนไปใจกลางเมือง
+phrases.transport,"fill it up, please",املأ الخزان من فضلك,가득 채워 주세요,満タンにしてください,请加满油,เติมให้เต็มถัง
+phrases.transport,where can I park here,أين يمكنني ركن السيارة هنا,여기 어디에 주차할 수 있어요,ここのどこに駐車できますか,我在这里可以停在哪里,จอดรถที่นี่ได้ที่ไหน
+phrases.transport,we are stuck in traffic,نحن عالقون في الزحام,차가 막혀서 꼼짝 못 해요,渋滞にはまっています,我们堵在路上了,เรากำลังติดอยู่ในรถติด
+phrases.transport,I have a flat tire,أحد إطاراتي مثقوب,타이어에 펑크가 났어요,タイヤがパンクしました,我的轮胎爆了,ยางรถแตก
+phrases.transport,my car broke down,تعطلت سيارتي,차가 고장 났어요,車が故障しました,我的车坏了,รถเสีย
+phrases.transport,turn on the headlights,شغّل المصابيح الأمامية,전조등을 켜세요,ライトをつけてください,打开大灯,เปิดไฟหน้า
+phrases.transport,check your mirrors before turning,تفقد المرايا قبل الانعطاف,돌기 전에 거울을 확인하세요,曲がる前にミラーを確認してください,转弯前检查后视镜,ตรวจกระจกก่อนเลี้ยว
+phrases.transport,is parking free here,هل الموقف مجاني هنا,여기 주차는 무료인가요,ここの駐車は無料ですか,这里停车免费吗,ที่นี่จอดรถฟรีไหม
+phrases.transport,follow the GPS directions,اتبع إرشادات الملاحة,내비게이션 안내를 따르세요,ナビの案内に従ってください,按导航指示走,ทำตามเส้นทางจีพีเอส
+phrases.transport,let us take the highway,لنسلك الطريق السريع,고속도로로 가요,高速道路を使いましょう,我们走高速公路吧,ไปทางด่วนกันเถอะ
+phrases.transport,there is road construction ahead,هناك أعمال طرق في الأمام,앞에 도로 공사가 있어요,この先で道路工事があります,前方有道路施工,ข้างหน้ามีงานก่อสร้างถนน
+phrases.opinion,I think I am lost,لا أعرف مكاني,여기가 어디인지 모르겠어요,自分の居場所がわかりません,我不知道自己在哪里,ไม่รู้ว่าอยู่ตรงไหน
+phrases.opinion,from my point of view,من وجهة نظري,제 관점에서는,私の考えでは,在我看来,ในมุมมองของฉัน
+phrases.opinion,if you ask me,إن سألتني,제 생각을 묻는다면,私に言わせれば,如果你问我的话,ถ้าถามฉัน
+phrases.opinion,you are absolutely right,معك حق تمامًا,정말 맞는 말씀이에요,まったくその通りです,你说得完全正确,ถูกต้องที่สุด
+phrases.opinion,that is not true,هذا غير صحيح,그건 사실이 아니에요,それは事実ではありません,这不是真的,ไม่จริง
+phrases.opinion,let us agree to disagree,لنتفق على أن نختلف,서로 생각이 다르다는 걸 인정해요,お互いの意見の違いを認めましょう,我们求同存异吧,เห็นต่างกันได้
+phrases.opinion,it depends on the situation,هذا يعتمد على الموقف,상황에 따라 달라요,状況によります,这要看情况,ขึ้นอยู่กับสถานการณ์
+phrases.opinion,I could not agree more,أتفق معك تمامًا,전적으로 동의해요,まったく同感です,我完全同意,เห็นด้วยอย่างยิ่ง
+phrases.opinion,that is worth considering,هذا يستحق التفكير,생각해 볼 만해요,検討する価値があります,这值得考虑,น่าพิจารณา
+phrases.sights,is photography allowed here,هل التصوير مسموح هنا,여기서 사진을 찍어도 되나요,ここで写真を撮ってもいいですか,这里可以拍照吗,ถ่ายรูปที่นี่ได้ไหม
+phrases.sights,this view is breathtaking,هذه الإطلالة تخطف الأنفاس,이 경치는 숨이 멎을 만큼 아름다워요,この景色は息をのむほど美しいです,这景色令人叹为观止,วิวนี้สวยตะลึง
+phrases.sights,where can I buy souvenirs,أين يمكنني شراء الهدايا التذكارية,기념품은 어디서 살 수 있어요,お土産はどこで買えますか,在哪里可以买纪念品,ซื้อของที่ระลึกได้ที่ไหน
+phrases.sights,are audio guides available,هل تتوفر أدلة صوتية,오디오 가이드가 있나요,音声ガイドはありますか,有语音导览吗,มีไกด์เสียงไหม
+phrases.emergency,I lost my passport,فقدت جواز سفري,여권을 잃어버렸어요,パスポートをなくしました,我的护照丢了,ทำหนังสือเดินทางหาย
+phrases.emergency,my wallet was stolen,سُرقت محفظتي,지갑을 도난당했어요,財布を盗まれました,我的钱包被偷了,กระเป๋าสตางค์ถูกขโมย
+phrases.emergency,there has been an accident,وقع حادث,사고가 났어요,事故がありました,发生了事故,เกิดอุบัติเหตุ
+phrases.emergency,where is the emergency exit,أين مخرج الطوارئ,비상구가 어디예요,非常口はどこですか,紧急出口在哪里,ทางออกฉุกเฉินอยู่ที่ไหน
+phrases.emergency,please call the fire department,اتصل بالإطفاء من فضلك,소방서에 전화해 주세요,消防に電話してください,请打电话叫消防队,กรุณาโทรเรียกดับเพลิง
+phrases.emergency,I need urgent assistance,أحتاج إلى مساعدة عاجلة,긴급한 도움이 필요해요,緊急の助けが必要です,我需要紧急帮助,ต้องการความช่วยเหลือด่วน
+phrases.emergency,my phone was stolen,سُرق هاتفي,휴대폰을 도난당했어요,携帯電話を盗まれました,我的手机被偷了,โทรศัพท์ถูกขโมย
+phrases.emergency,please evacuate the building,يرجى إخلاء المبنى,건물에서 대피해 주세요,建物から避難してください,请撤离大楼,กรุณาอพยพออกจากอาคาร
+phrases.emergency,please keep a safe distance,يرجى الحفاظ على مسافة آمنة,안전거리를 유지해 주세요,安全な距離を保ってください,请保持安全距离,กรุณาเว้นระยะห่างที่ปลอดภัย
+phrases.pain,I have a sore throat,أشعر بألم في حلقي,목이 아파요,のどが痛いです,我喉咙痛,เจ็บคอ
+phrases.pain,I have a toothache,أشعر بألم في أسناني,이가 아파요,歯が痛いです,我牙疼,ปวดฟัน
+phrases.pain,please take a deep breath,تنفس بعمق من فضلك,깊게 숨을 쉬어 보세요,深呼吸してください,请深呼吸,กรุณาหายใจเข้าลึก ๆ
+phrases.pain,drink plenty of water,اشرب كثيرًا من الماء,물을 많이 드세요,水をたくさん飲んでください,多喝水,ดื่มน้ำเยอะ ๆ
+phrases.pharmacy,where is the nearest pharmacy,أين أقرب صيدلية,가장 가까운 약국이 어디예요,一番近い薬局はどこですか,最近的药店在哪里,ร้านขายยาที่ใกล้ที่สุดอยู่ที่ไหน
+phrases.office,I have a tight deadline,موعد التسليم ضيق عندي,마감이 빠듯해요,締め切りが迫っています,我的截止日期很紧,กำหนดส่งงานกระชั้นชิด
+phrases.office,let me check my schedule,دعني أراجع جدولي,일정을 확인해 볼게요,予定を確認します,让我查看一下日程,ขอดูตารางเวลาก่อน
+phrases.office,let us touch base later,لنتواصل لاحقًا,나중에 다시 이야기해요,また後で連絡しましょう,我们稍后再联系,ไว้ติดต่อกันทีหลัง
+phrases.office,can you handle this task,هل يمكنك تولي هذه المهمة,이 일을 맡아 줄 수 있어요,この仕事を任せられますか,你能处理这项任务吗,รับงานนี้ได้ไหม
+phrases.office,great job on the project,عمل رائع في المشروع,프로젝트를 정말 잘했어요,プロジェクトお疲れさまでした,项目做得很棒,ทำโครงการได้ยอดเยี่ยม
+phrases.office,let us divide the tasks,لنقسّم المهام,업무를 나눠요,作業を分担しましょう,我们来分配任务吧,แบ่งงานกันเถอะ
+phrases.office,we are ahead of schedule,نحن متقدمون عن الجدول,일정보다 앞서 있어요,予定より早く進んでいます,我们进度提前了,เราเร็วกว่ากำหนด
+phrases.office,let us double-check the details,لندقق في التفاصيل مرة أخرى,세부 사항을 다시 확인해요,詳細をもう一度確認しましょう,我们再核对一下细节,ตรวจรายละเอียดอีกครั้งกันเถอะ
+phrases.office,what are your greatest strengths,ما أبرز نقاط قوتك,가장 큰 강점이 뭐예요,あなたの一番の強みは何ですか,你最大的优势是什么,จุดแข็งที่สุดของคุณคืออะไร
+phrases.office,how do you handle pressure,كيف تتعامل مع الضغط,압박감을 어떻게 다루세요,プレッシャーにどう対処しますか,你如何应对压力,รับมือกับความกดดันอย่างไร
+phrases.office,when can you start,متى يمكنك البدء,언제 시작할 수 있어요,いつから始められますか,你什么时候可以开始,เริ่มงานได้เมื่อไร
+phrases.office,thank you for the opportunity,شكرًا على الفرصة,기회를 주셔서 감사합니다,機会をいただきありがとうございます,感谢你给我这个机会,ขอบคุณสำหรับโอกาส
+phrases.office,walk me through your resume,اعرض عليّ سيرتك الذاتية,이력서를 설명해 주세요,履歴書について説明してください,请介绍一下你的简历,ช่วยเล่าประวัติย่อให้ฟัง
+phrases.office,what are your career goals,ما أهدافك المهنية,경력 목표가 뭐예요,将来のキャリア目標は何ですか,你的职业目标是什么,เป้าหมายในอาชีพคืออะไร
+phrases.office,what is your biggest achievement,ما أكبر إنجاز لك,가장 큰 성과가 뭐예요,最大の成果は何ですか,你最大的成就是什么,ความสำเร็จที่ใหญ่ที่สุดคืออะไร
+phrases.office,I am very detail-oriented,أهتم بالتفاصيل كثيرًا,세부 사항에 매우 신경 써요,細かい点によく気を配ります,我非常注重细节,ใส่ใจรายละเอียดมาก
+phrases.office,I enjoy solving complex problems,أستمتع بحل المشكلات المعقدة,복잡한 문제를 푸는 걸 좋아해요,複雑な問題を解くのが好きです,我喜欢解决复杂的问题,ชอบแก้ปัญหาที่ซับซ้อน
+phrases.meeting,let us get started,لنبدأ,시작해요,始めましょう,我们开始吧,เริ่มกันเลย
+phrases.meeting,let us review today's agenda,لنراجع جدول أعمال اليوم,오늘 안건을 살펴봐요,今日の議題を確認しましょう,我们来看一下今天的议程,ดูวาระการประชุมวันนี้กัน
+phrases.meeting,you are on mute,الميكروفون مكتوم عندك,마이크가 꺼져 있어요,マイクがミュートになっています,你的麦克风静音了,ไมค์ถูกปิดเสียงอยู่
+phrases.meeting,does anyone have any questions,هل لدى أحد أسئلة,질문 있는 분 계세요,質問のある方はいますか,大家有问题吗,มีใครมีคำถามไหม
+phrases.meeting,can everyone hear me clearly,هل يسمعني الجميع بوضوح,모두 제 말이 잘 들리세요,みなさん、はっきり聞こえますか,大家都能听清楚吗,ทุกคนได้ยินชัดเจนไหม
+phrases.meeting,let us stay on topic,لنبقَ في صلب الموضوع,주제에 집중해요,本題に集中しましょう,我们不要偏离主题,อยู่ในหัวข้อกันเถอะ
