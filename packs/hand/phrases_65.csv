@@ -1,0 +1,81 @@
+branch,en,ar,ko,ja,zh,th
+phrases.meeting,could you clarify that point,هل يمكنك توضيح هذه النقطة,그 부분을 설명해 주시겠어요,その点を説明していただけますか,你能解释一下这一点吗,ช่วยอธิบายประเด็นนั้นได้ไหม
+phrases.meeting,what are our next steps,ما خطواتنا التالية,다음 단계는 뭐예요,次のステップは何ですか,我们的下一步是什么,ขั้นตอนต่อไปของเราคืออะไร
+phrases.meeting,let us assign action items,لنوزع مهام المتابعة,할 일을 나눠요,やることを割り振りましょう,我们来分配行动事项吧,มาแบ่งงานที่ต้องทำกันเถอะ
+phrases.call,"hold on a moment, please",لحظة من فضلك,잠시만 기다려 주세요,少しお待ちください,请稍等,กรุณารอสักครู่
+phrases.call,can I leave a message,هل يمكنني ترك رسالة,메시지를 남겨도 될까요,伝言を残せますか,我可以留言吗,ฝากข้อความได้ไหม
+phrases.call,"sorry, you are breaking up",عذرًا، الصوت متقطع,죄송해요 목소리가 끊겨요,すみません、声が途切れます,抱歉，你的声音断断续续,ขออภัย เสียงขาดหาย
+phrases.call,I can barely hear you,بالكاد أسمعك,거의 안 들려요,ほとんど聞こえません,我几乎听不清你,แทบไม่ได้ยินเลย
+phrases.call,"sorry, we got disconnected",عذرًا، انقطع الاتصال بنا,죄송해요 연결이 끊겼어요,すみません、切れてしまいました,抱歉，我们的通话断了,ขออภัย สายหลุด
+phrases.call,thank you for calling,شكرًا على اتصالك,전화 주셔서 감사합니다,お電話ありがとうございます,谢谢你的来电,ขอบคุณที่โทรมา
+phrases.call,I missed your call earlier,فاتتني مكالمتك سابقًا,아까 전화를 못 받았어요,先ほどの電話に出られませんでした,我之前错过了你的电话,พลาดสายของคุณเมื่อครู่
+phrases.message,please find the file attached,تجد الملف مرفقًا,파일을 첨부했어요,ファイルを添付しました,请查收附件,แนบไฟล์มาให้แล้ว
+phrases.message,thanks for your quick reply,شكرًا على ردك السريع,빠른 답변 감사해요,早い返信をありがとうございます,谢谢你的快速回复,ขอบคุณที่ตอบกลับเร็ว
+phrases.message,sorry for the late response,أعتذر عن تأخر الرد,답변이 늦어서 죄송해요,返信が遅くなってすみません,抱歉回复晚了,ขออภัยที่ตอบช้า
+phrases.message,just a quick reminder,مجرد تذكير سريع,간단히 다시 알려 드려요,念のためのお知らせです,只是一个快速提醒,แค่เตือนสั้น ๆ
+phrases.message,thank you for reaching out,شكرًا على تواصلك,연락 주셔서 감사합니다,ご連絡ありがとうございます,谢谢你联系我,ขอบคุณที่ติดต่อมา
+phrases.message,please review the document below,يرجى مراجعة المستند أدناه,아래 문서를 검토해 주세요,下の資料をご確認ください,请查看下面的文件,กรุณาตรวจสอบเอกสารด้านล่าง
+phrases.class,what is your major,ما تخصصك,전공이 뭐예요,専攻は何ですか,你的专业是什么,เรียนสาขาอะไร
+phrases.class,when is the assignment due,متى موعد تسليم الواجب,과제 마감이 언제예요,課題の締め切りはいつですか,作业什么时候截止,งานส่งเมื่อไร
+phrases.class,can I borrow your notes,هل يمكنني استعارة ملاحظاتك,필기를 빌릴 수 있을까요,ノートを借りてもいいですか,我可以借你的笔记吗,ขอยืมโน้ตหน่อยได้ไหม
+phrases.class,I passed the exam,نجحت في الامتحان,시험에 합격했어요,試験に合格しました,我通过了考试,สอบผ่านแล้ว
+phrases.class,how do you pronounce this,كيف تُنطق هذه الكلمة,이건 어떻게 발음해요,これはどう発音しますか,这个怎么发音,คำนี้ออกเสียงอย่างไร
+phrases.class,I am graduating this year,سأتخرج هذا العام,올해 졸업해요,今年卒業します,我今年毕业,ปีนี้จะจบการศึกษา
+phrases.class,which courses are you taking,ما المقررات التي تدرسها,어떤 수업을 듣고 있어요,どの授業を取っていますか,你在上哪些课,กำลังเรียนวิชาอะไรอยู่
+phrases.class,where is the lecture hall,أين قاعة المحاضرات,강의실이 어디예요,講義室はどこですか,阶梯教室在哪里,ห้องบรรยายอยู่ที่ไหน
+phrases.friends,do you have any siblings,هل لديك إخوة,형제자매가 있어요,兄弟姉妹はいますか,你有兄弟姐妹吗,มีพี่น้องไหม
+phrases.friends,I am an only child,,저는 외동이에요,私は一人っ子です,我是独生子女,เป็นลูกคนเดียว
+phrases.friends,I really miss you,اشتقت إليك كثيرًا,정말 보고 싶어요,とても会いたいです,我真的很想你,คิดถึงมาก
+phrases.friends,my parents live nearby,والداي يعيشان قريبًا,부모님이 근처에 사세요,両親は近くに住んでいます,我父母住在附近,พ่อแม่อยู่ใกล้ ๆ
+phrases.friends,family always comes first,العائلة تأتي أولًا دائمًا,가족이 항상 우선이에요,家族がいつも一番です,家人永远排在第一位,ครอบครัวสำคัญที่สุดเสมอ
+phrases.feel,I am exhausted today,أشعر بإرهاق شديد اليوم,오늘은 너무 지쳤어요,今日はとても疲れています,我今天筋疲力尽,วันนี้เหนื่อยมาก
+phrases.feel,that is a huge relief,يا له من ارتياح كبير,정말 다행이에요,本当にほっとしました,真是松了一口气,โล่งใจมาก
+phrases.feel,I was really surprised,كانت مفاجأة حقيقية,정말 놀랐어요,本当に驚きました,我真的很惊讶,ตกใจมาก
+phrases.feel,it makes me very happy,هذا يسعدني كثيرًا,그것 때문에 정말 행복해요,それはとても嬉しいです,这让我非常开心,เรื่องนี้ทำให้มีความสุขมาก
+phrases.request,may I borrow your pen,هل يمكنني استعارة قلمك,펜을 빌려도 될까요,ペンを借りてもいいですか,我可以借你的笔吗,ขอยืมปากกาหน่อยได้ไหม
+phrases.request,let us plan ahead,لنخطط مسبقًا,미리 계획해요,前もって計画しましょう,我们提前计划吧,วางแผนล่วงหน้ากันเถอะ
+phrases.request,I recommend starting early,أنصح بالبدء مبكرًا,일찍 시작하는 걸 추천해요,早めに始めることをおすすめします,我建议早点开始,แนะนำให้เริ่มตั้งแต่เนิ่น ๆ
+phrases.request,let us keep it simple,لنجعلها بسيطة,간단하게 해요,シンプルにしましょう,我们尽量简单,ทำให้เรียบง่ายเข้าไว้
+phrases.request,shall we get started,هل نبدأ,시작할까요,始めましょうか,我们开始吧,เริ่มกันเลยไหม
+phrases.request,how can we fix this,كيف يمكننا إصلاح هذا,이걸 어떻게 고칠 수 있을까요,どうすれば直せますか,我们怎么才能解决这个问题,จะแก้ปัญหานี้ได้อย่างไร
+phrases.request,this item arrived damaged,وصل هذا المنتج تالفًا,이 물건이 파손된 채 도착했어요,この商品は破損して届きました,这件物品到货时已损坏,สินค้านี้มาถึงในสภาพเสียหาย
+phrases.request,this is not working properly,هذا لا يعمل كما ينبغي,이건 제대로 작동하지 않아요,これは正しく動きません,这个运行不正常,อันนี้ทำงานไม่ถูกต้อง
+phrases.request,please check my order status,يرجى التحقق من حالة طلبي,제 주문 상태를 확인해 주세요,注文の状況を確認してください,请查询我的订单状态,กรุณาตรวจสอบสถานะคำสั่งซื้อ
+phrases.request,I appreciate your patience,أقدّر صبرك,기다려 주셔서 감사합니다,お待ちいただきありがとうございます,感谢您的耐心等待,ขอบคุณที่รอ
+phrases.routine_talk,have a restful sleep,أتمنى لك نومًا هانئًا,푹 주무세요,ゆっくり眠ってください,睡个好觉,นอนหลับให้สบาย
+phrases.routine_talk,do you work out regularly,هل تمارس الرياضة بانتظام,규칙적으로 운동하세요,定期的に運動していますか,你经常锻炼吗,ออกกำลังกายสม่ำเสมอไหม
+phrases.routine_talk,I go jogging every morning,أركض كل صباح,저는 매일 아침 조깅해요,毎朝ジョギングをします,我每天早上慢跑,วิ่งจ๊อกกิ้งทุกเช้า
+phrases.routine_talk,what is your favorite sport,ما رياضتك المفضلة,제일 좋아하는 운동이 뭐예요,好きなスポーツは何ですか,你最喜欢什么运动,กีฬาที่ชอบที่สุดคืออะไร
+phrases.routine_talk,what was the final score,ما النتيجة النهائية,최종 점수가 어떻게 됐어요,最終スコアはどうでしたか,最终比分是多少,สกอร์สุดท้ายเป็นเท่าไร
+phrases.routine_talk,my muscles are really sore,عضلاتي تؤلمني كثيرًا,근육이 너무 아파요,筋肉がとても痛いです,我的肌肉很酸痛,กล้ามเนื้อปวดมาก
+phrases.routine_talk,remember to stretch after exercising,تذكر أن تتمدد بعد التمرين,운동 후에 스트레칭을 잊지 마세요,運動のあとはストレッチを忘れずに,记得运动后拉伸,อย่าลืมยืดเส้นหลังออกกำลังกาย
+phrases.routine_talk,stay hydrated during your workout,حافظ على ترطيب جسمك أثناء التمرين,운동하는 동안 수분을 충분히 섭취하세요,運動中はしっかり水分をとってください,锻炼时要多喝水,ดื่มน้ำให้พอระหว่างออกกำลังกาย
+phrases.routine_talk,I am really into photography,أحب التصوير كثيرًا,사진에 푹 빠져 있어요,写真にとても夢中です,我非常迷恋摄影,หลงใหลการถ่ายภาพมาก
+phrases.routine_talk,I love listening to podcasts,أحب الاستماع إلى البودكاست,팟캐스트 듣는 걸 좋아해요,ポッドキャストを聞くのが大好きです,我喜欢听播客,ชอบฟังพอดแคสต์
+phrases.routine_talk,that movie was worth watching,كان الفيلم يستحق المشاهدة,그 영화는 볼 만했어요,その映画は見る価値がありました,那部电影值得一看,หนังเรื่องนั้นคุ้มค่าที่จะดู
+phrases.routine_talk,I enjoy reading history books,أستمتع بقراءة كتب التاريخ,역사책 읽는 걸 즐겨요,歴史の本を読むのが好きです,我喜欢读历史书,ชอบอ่านหนังสือประวัติศาสตร์
+phrases.routine_talk,do you like outdoor activities,هل تحب الأنشطة الخارجية,야외 활동을 좋아하세요,アウトドアは好きですか,你喜欢户外活动吗,ชอบกิจกรรมกลางแจ้งไหม
+phrases.routine_talk,gardening helps me relax,البستنة تساعدني على الاسترخاء,정원 가꾸기가 마음을 편하게 해요,ガーデニングはリラックスになります,园艺让我放松,การทำสวนช่วยให้ผ่อนคลาย
+phrases.routine_talk,I like solving puzzles,أحب حل الألغاز,퍼즐 푸는 걸 좋아해요,パズルを解くのが好きです,我喜欢解谜,ชอบแก้ปริศนา
+phrases.routine_talk,what is your favorite hobby,ما هوايتك المفضلة,제일 좋아하는 취미가 뭐예요,好きな趣味は何ですか,你最喜欢的爱好是什么,งานอดิเรกที่ชอบที่สุดคืออะไร
+phrases.routine_talk,that documentary was very informative,كان الفيلم الوثائقي مفيدًا جدًا,그 다큐멘터리는 정말 유익했어요,そのドキュメンタリーはとても勉強になりました,那部纪录片很有教育意义,สารคดีเรื่องนั้นให้ความรู้มาก
+phrases.home_talk,could you water the plants,هل يمكنك سقي النباتات,식물에 물을 줄 수 있어요,植物に水をやってもらえますか,你能给植物浇水吗,ช่วยรดน้ำต้นไม้ได้ไหม
+phrases.home_talk,I forgot my keys inside,نسيت مفاتيحي بالداخل,열쇠를 안에 두고 왔어요,鍵を中に置き忘れました,我把钥匙忘在里面了,ลืมกุญแจไว้ข้างใน
+phrases.home_talk,let us organize the closet,لنرتب الخزانة,옷장을 정리해요,クローゼットを整理しましょう,我们整理一下衣柜吧,มาจัดตู้เสื้อผ้ากันเถอะ
+phrases.home_talk,what is for dinner tonight,ما العشاء الليلة,오늘 저녁은 뭐예요,今夜の夕食は何ですか,今晚晚饭吃什么,คืนนี้กินอะไรดี
+phrases.home_talk,chop the onions finely,قطّع البصل ناعمًا,양파를 잘게 썰어 주세요,玉ねぎを細かく刻んでください,把洋葱切碎,หั่นหอมให้ละเอียด
+phrases.home_talk,turn off the stove,أطفئ الموقد,가스레인지를 꺼 주세요,コンロを消してください,关掉炉子,ปิดเตา
+phrases.tech,my phone battery is dead,بطارية هاتفي فارغة,휴대폰 배터리가 다 됐어요,携帯の電池が切れました,我的手机没电了,แบตเตอรี่โทรศัพท์หมด
+phrases.tech,I lost my wi-fi connection,انقطع اتصال الواي فاي,와이파이 연결이 끊겼어요,ワイファイがつながらなくなりました,我的无线网络断了,สัญญาณไวไฟหลุด
+phrases.tech,have you tried restarting it,هل جربت إعادة التشغيل,다시 시작해 보셨어요,再起動を試しましたか,你试过重启吗,ลองรีสตาร์ตหรือยัง
+phrases.tech,the app needs an update,التطبيق يحتاج إلى تحديث,앱을 업데이트해야 해요,アプリの更新が必要です,这个应用需要更新,แอปต้องอัปเดต
+phrases.tech,my storage is almost full,مساحة التخزين لديّ شبه ممتلئة,저장 공간이 거의 가득 찼어요,保存容量がほぼいっぱいです,我的存储空间快满了,พื้นที่เก็บข้อมูลเกือบเต็ม
+phrases.tech,click on the download button,اضغط على زر التنزيل,다운로드 버튼을 누르세요,ダウンロードのボタンを押してください,点击下载按钮,คลิกปุ่มดาวน์โหลด
+phrases.tech,the screen is too bright,الشاشة شديدة السطوع,화면이 너무 밝아요,画面が明るすぎます,屏幕太亮了,หน้าจอสว่างเกินไป
+phrases.tech,I received a notification,وصلني إشعار,알림을 받았어요,通知を受け取りました,我收到了一条通知,ได้รับการแจ้งเตือน
+phrases.tech,log in to your account,سجّل الدخول إلى حسابك,계정에 로그인하세요,アカウントにログインしてください,登录你的账户,เข้าสู่ระบบบัญชีของคุณ
+phrases.tech,remember to log out,تذكر تسجيل الخروج,로그아웃하는 걸 잊지 마세요,ログアウトを忘れないでください,记得退出登录,อย่าลืมออกจากระบบ
+phrases.tech,use a strong password,استخدم كلمة مرور قوية,강력한 비밀번호를 사용하세요,強いパスワードを使ってください,使用强密码,ใช้รหัสผ่านที่รัดกุม
+phrases.wishes,best wishes to you both,أطيب التمنيات لكما,두 분 모두 행복하세요,お二人の幸せを祈っています,祝你们两位一切顺利,ขอให้ทั้งสองท่านมีความสุข
+phrases.wishes,wishing you all the best,أتمنى لك كل التوفيق,모든 일이 잘되길 바랍니다,すべてがうまくいきますように,祝你一切顺利,ขอให้ทุกสิ่งสมหวัง
+phrases.wishes,congratulations on your graduation,تهانينا بمناسبة التخرج,졸업을 축하해요,ご卒業おめでとうございます,恭喜你毕业,ขอแสดงความยินดีที่สำเร็จการศึกษา

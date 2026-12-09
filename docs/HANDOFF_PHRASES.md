@@ -96,3 +96,4 @@ Batch 34 (docs only): HANDOFF_PHRASES.md summary of waves 2-3, lint tool and ope
 - `w5.py` (sorted A1..B2, batch = slice A:B, index-checked blocks like w4). Batch 42-48: slice 0:74, ar + 38 Tier-A languages (pt neutral wording). No native review of any cell.
 - Batch 49-55: slice 74:154 (80 seeds), ar + 38 Tier-A languages, 3,367 accepted cells (before df-packs screen).
 - Batch 56-62: slice 154:234 (80 seeds), ar + 38 Tier-A languages, 3,342 accepted cells (before df-packs screen).
+- Batch 63-69: slice 234:314 (80 seeds), ar + 38 Tier-A languages, 3,405 accepted cells (before df-packs screen). Cumulative w5: 314 of 592 seeds translated.

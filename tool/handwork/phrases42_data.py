@@ -588,7 +588,7 @@ LANG['pt'] = """001 Mantenha contato
 064 Pode repetir, por favor
 065 Não se preocupe com isso
 066 Não precisa agradecer
-067 Obrigado pela sugestão
+067 Agradeço a sugestão
 068 Sinto muito
 069 O erro foi meu
 070 Desculpe a espera
