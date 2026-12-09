@@ -3,6 +3,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "heater"
  },
+ "home.bathroom.ro_1589_a2": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "sac rufe murdare"
+ },
  "home.bedding_laundry.prayer_mat": "covor de rugăciune",
  "home.colors.ro_0073": {
   "reason": "spot-check: reviewer flagged it",
@@ -29,6 +33,10 @@
   "word": "gard lemn grădină"
  },
  "home.house_rooms.prayer_room": "cameră de rugăciune",
+ "home.kitchen.spatula": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "spatială"
+ },
  "home.tools_repair.measure": {
   "reason": "spot-check: reviewer flagged it",
   "word": "măsor"
@@ -109,6 +117,10 @@
  "v_ro_01689": {
   "reason": "spot-check: reviewer flagged it",
   "word": "ghiozdan spate școală"
+ },
+ "v_ro_01707": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "al cincilea număr cinci"
  },
  "v_ro_01728": {
   "reason": "spot-check: reviewer flagged it",
@@ -553,6 +565,10 @@
  "v_ro_02373": {
   "reason": "repeated word (degenerate text)",
   "word": "cal rapid puternic nou nou"
+ },
+ "v_ro_02377": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "floare frumoasă primăvară pajiște nou"
  },
  "v_ro_02378": {
   "reason": "repeated word (degenerate text)",
@@ -2898,6 +2914,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "temă de casă nou"
  },
+ "v_ro_03403": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "nuanță albastru marin"
+ },
  "v_ro_03437": {
   "reason": "spot-check: reviewer flagged it",
   "word": "cafetieră filtru casă"
@@ -2905,6 +2925,10 @@
  "v_ro_03438": {
   "reason": "spot-check: reviewer flagged it",
   "word": "făraș plastic gunoi"
+ },
+ "v_ro_03468": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "bulgur fin grâu"
  },
  "v_ro_03473": {
   "reason": "spot-check: reviewer flagged it",
@@ -2922,9 +2946,17 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "ceață deasă dimineață"
  },
+ "v_ro_03603": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "direcție sudică traseu"
+ },
  "v_ro_03622": {
   "reason": "spot-check: reviewer flagged it",
   "word": "reducere sezonieră magazin"
+ },
+ "v_ro_03625": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "casă marcat magazin"
  },
  "v_ro_03636": {
   "reason": "spot-check: reviewer flagged it",
@@ -2993,6 +3025,10 @@
  "v_ro_03800": {
   "reason": "spot-check: reviewer flagged it",
   "word": "al șaptelea număr șapte nou"
+ },
+ "v_ro_03801": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "al optulea număr opt nou"
  },
  "v_ro_03841": {
   "reason": "repeated word (degenerate text)",
@@ -3777,6 +3813,10 @@
  "v_ro_04440": {
   "reason": "repeated word (degenerate text)",
   "word": "seară destul răcoroasă nou nou"
+ },
+ "v_ro_04441": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "deal verde blând nou"
  },
  "v_ro_04443": {
   "reason": "repeated word (degenerate text)",
@@ -5050,6 +5090,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "diverse mirodenii bucătărie bucătărie"
  },
+ "v_ro_04904": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "pulover gros lână îmbrăcăminte"
+ },
  "v_ro_04925": {
   "reason": "repeated word (degenerate text)",
   "word": "unchi iubit familie nou nou nou nou nou"
@@ -5741,6 +5785,10 @@
  "v_ro_05751": {
   "reason": "repeated word (degenerate text)",
   "word": "control medical regulat nou nou"
+ },
+ "v_ro_05753": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "om complet cinstit nou"
  },
  "v_ro_05754": {
   "reason": "repeated word (degenerate text)",
@@ -7378,6 +7426,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "nas înfundat răceală simptom"
  },
+ "v_ro_06531": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "instrucțiuni administrare medicament prospect"
+ },
  "v_ro_06538": {
   "reason": "spot-check: reviewer flagged it",
   "word": "om foarte generos trăsătură"
@@ -7710,6 +7762,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "cauciuc elastic natural industrie nou nou nou"
  },
+ "v_ro_06672": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "bon fiscal numerar magazin nou"
+ },
  "v_ro_06674": {
   "reason": "repeated word (degenerate text)",
   "word": "cărucior mare cumpărături supermarket nou nou nou nou"
@@ -7747,5 +7803,9 @@
  "world.materials_shop.ro_2281_a2": {
   "reason": "spot-check: reviewer flagged it",
   "word": "produse diverse raft"
+ },
+ "world.nature_weather.ro_2144_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "stea luminoasă noapte"
  }
 }
