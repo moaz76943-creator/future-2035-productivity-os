@@ -3363,17 +3363,47 @@
    "en": "bowl",
    "note": ""
   },
+  "breadbox": {
+   "emoji": "🍞",
+   "en": "breadbox",
+   "note": "container for keeping bread fresh"
+  },
   "can_opener": {
    "ar": "فتاحة علب",
    "emoji": "",
    "en": "can opener",
    "note": ""
   },
+  "casserole_dish": {
+   "emoji": "🍲",
+   "en": "casserole dish",
+   "note": "deep ovenproof dish for baking"
+  },
+  "citrus_juicer": {
+   "emoji": "🍋",
+   "en": "citrus juicer",
+   "note": "tool for extracting fruit juice"
+  },
+  "coffee_grinder": {
+   "emoji": "☕",
+   "en": "coffee grinder",
+   "note": "device for crushing coffee beans"
+  },
   "colander": {
    "ar": "مصفاة معكرونة",
    "emoji": "",
    "en": "colander",
    "note": ""
+  },
+  "compost_bin": {
+   "emoji": "♻️",
+   "en": "compost bin",
+   "note": "container for organic kitchen waste"
+  },
+  "crockpot": {
+   "emoji": "🍲",
+   "en": "crockpot",
+   "note": "electric pot for slow cooking"
   },
   "cup": {
    "ar": "كوب",
@@ -3411,6 +3441,21 @@
    "en": "dish towel",
    "note": ""
   },
+  "dutch_oven": {
+   "emoji": "🍲",
+   "en": "Dutch oven",
+   "note": "heavy, lidded pot for stewing"
+  },
+  "electric_kettle": {
+   "emoji": "🫖",
+   "en": "electric kettle",
+   "note": "appliance for boiling water quickly"
+  },
+  "espresso_machine": {
+   "emoji": "☕",
+   "en": "espresso machine",
+   "note": "device for brewing strong coffee"
+  },
   "faucet": {
    "ar": "صنبور",
    "emoji": "",
@@ -3422,6 +3467,11 @@
    "emoji": "",
    "en": "fork",
    "note": ""
+  },
+  "garlic_press": {
+   "emoji": "🧄",
+   "en": "garlic press",
+   "note": "hand tool for crushing garlic"
   },
   "glass": {
    "ar": "كأس زجاجي",
@@ -3435,6 +3485,11 @@
    "en": "grater",
    "note": ""
   },
+  "ice_cube_tray": {
+   "emoji": "🧊",
+   "en": "ice cube tray",
+   "note": "mold for making ice cubes"
+  },
   "kitchen": {
    "ar": "مطبخ",
    "emoji": "",
@@ -3446,6 +3501,16 @@
    "emoji": "",
    "en": "kitchen counter",
    "note": ""
+  },
+  "kitchen_scale": {
+   "emoji": "⚖️",
+   "en": "kitchen scale",
+   "note": "device for weighing ingredients"
+  },
+  "kitchen_shears": {
+   "emoji": "✂️",
+   "en": "kitchen shears",
+   "note": "heavy-duty scissors for food"
   },
   "ladle": {
    "ar": "مغرفة",
@@ -3465,6 +3530,11 @@
    "en": "lunch box",
    "note": ""
   },
+  "measuring_spoon": {
+   "emoji": "🥄",
+   "en": "measuring spoon",
+   "note": "spoon for exact small amounts"
+  },
   "mug": {
    "ar": "فنجان كبير",
    "emoji": "",
@@ -3476,6 +3546,11 @@
    "emoji": "",
    "en": "napkin",
    "note": ""
+  },
+  "oven_mitt": {
+   "emoji": "🧤",
+   "en": "oven mitt",
+   "note": "padded glove for handling hot dishes"
   },
   "pan": {
    "ar": "مقلاة",
@@ -3512,6 +3587,11 @@
    "emoji": "",
    "en": "pot",
    "note": ""
+  },
+  "pressure_cooker": {
+   "emoji": "🍲",
+   "en": "pressure cooker",
+   "note": "sealed pot for fast steam cooking"
   },
   "rolling_pin": {
    "ar": "شوبك عجين",
@@ -3614,6 +3694,11 @@
    "emoji": "",
    "en": "whisk",
    "note": ""
+  },
+  "wok": {
+   "emoji": "🥘",
+   "en": "wok",
+   "note": "round-bottomed pan for stir-frying"
   },
   "wooden_spoon": {
    "ar": "ملعقة خشبية",
@@ -5330,6 +5415,11 @@
    "emoji": "🧣",
    "en": "headwrap",
    "note": "fabric wrapped around the head"
+  },
+  "hoodie": {
+   "emoji": "🧥",
+   "en": "hoodie",
+   "note": "casual hooded sweatshirt"
   },
   "jacket": {
    "ar": "سترة",
@@ -11250,6 +11340,11 @@
    "en": "okra",
    "note": ""
   },
+  "olive": {
+   "emoji": "🫒",
+   "en": "olive",
+   "note": "small oily fruit used for oil or eating"
+  },
   "onion": {
    "ar": "بصل",
    "emoji": "",
@@ -13421,6 +13516,11 @@
    "emoji": "",
    "en": "almond",
    "note": ""
+  },
+  "amaranth": {
+   "emoji": "🌱",
+   "en": "amaranth",
+   "note": "tiny protein‑rich grain"
   },
   "annatto": {
    "emoji": "🔴",
