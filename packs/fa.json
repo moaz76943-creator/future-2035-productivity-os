@@ -755,7 +755,104 @@
   "life.spices_grains.fa_0975_a1": "حبوب الذرة",
   "life.spices_grains.fa_0976_a1": "أوراق نعناع",
   "life.spices_grains.fa_0977_a1": "أرز إيراني معطر",
-  "life.spices_grains.fa_0978_a1": "زعفران أصيل"
+  "life.spices_grains.fa_0978_a1": "زعفران أصيل",
+  "life.spices_grains.fa_1042_a2": "كمون مطحون",
+  "life.spices_grains.fa_1043_a2": "قرفة مطحونة",
+  "life.spices_grains.fa_1044_a2": "زعتر بري",
+  "life.spices_grains.fa_1045_a2": "سمسم",
+  "life.spices_grains.fa_1046_a2": "برغل ناعم",
+  "life.spices_grains.fa_1047_a2": "رقائق الشوفان",
+  "life.spices_grains.fa_1048_a2": "جذر الزنجبيل",
+  "life.spices_grains.fa_1049_a2": "كركم مطحون",
+  "life.spices_grains.fa_1050_a2": "شبت طازج",
+  "life.spices_grains.fa_1051_a2": "بهارات مشكلة",
+  "life.spices_grains.fa_1052_a2": "سماق أحمر",
+  "life.spices_grains.fa_1053_a2": "هيل أخضر",
+  "life.spices_grains.fa_1746_a1": "ملح البحر",
+  "life.spices_grains.fa_1747_a1": "سكر بني",
+  "life.spices_grains.fa_1821_a2": "فلفل حلو",
+  "life.spices_grains.fa_1822_a2": "فلفل أسود حب",
+  "study.core_verbs.fa_0396": "ذهب",
+  "study.core_verbs.fa_0400": "قرأ",
+  "study.core_verbs.fa_0401": "كتب",
+  "study.core_verbs.fa_0402": "رأى",
+  "study.core_verbs.fa_0403": "سمع",
+  "study.core_verbs.fa_0404": "تحدث",
+  "study.core_verbs.fa_0405": "نام",
+  "study.core_verbs.fa_0406": "فعل",
+  "study.core_verbs.fa_0459": "فهم",
+  "study.core_verbs.fa_0460": "عرف",
+  "study.core_verbs.fa_0461": "تعلم",
+  "study.core_verbs.fa_0462": "درس",
+  "study.core_verbs.fa_0463": "فتح",
+  "study.core_verbs.fa_0465": "أعطى",
+  "study.core_verbs.fa_0466": "أخذ",
+  "study.core_verbs.fa_0467": "ساعد",
+  "study.core_verbs.fa_0468": "انتظر",
+  "study.core_verbs.fa_0516": "فكر",
+  "study.core_verbs.fa_0517": "تذكر",
+  "study.core_verbs.fa_0518": "نسی",
+  "study.core_verbs.fa_0520": "حاول",
+  "study.core_verbs.fa_0521": "بدأ",
+  "study.core_verbs.fa_0522": "أنهى",
+  "study.core_verbs.fa_0524": "خطط",
+  "study.core_verbs.fa_0524_b1": "تخطيط",
+  "study.core_verbs.fa_1195_a1": "أذهب للمدرسة",
+  "study.core_verbs.fa_1196_a1": "آتي إلى هنا",
+  "study.core_verbs.fa_1197_a1": "آكل الطعام",
+  "study.core_verbs.fa_1198_a1": "أشرب الماء",
+  "study.core_verbs.fa_1199_a1": "أقرأ كتابا",
+  "study.core_verbs.fa_1200_a1": "أكتب رسالة",
+  "study.core_verbs.fa_1201_a1": "أرى بوضوح",
+  "study.core_verbs.fa_1202_a1": "أسمع الصوت",
+  "study.core_verbs.fa_1203_a1": "أتحدث بهدوء",
+  "study.core_verbs.fa_1204_a1": "أنام جيدا",
+  "study.core_verbs.fa_1205_a1": "أفعل الخیر",
+  "study.core_verbs.fa_1206_a1": "أفتح الباب",
+  "study.core_verbs.fa_1207_a1": "أجلس على الكرسي",
+  "study.core_verbs.fa_1270_a2": "أفهم الدرس",
+  "study.core_verbs.fa_1271_a2": "أعرف الحقيقة",
+  "study.core_verbs.fa_1273_a2": "أدرس بجد",
+  "study.core_verbs.fa_1274_a2": "أفتح الباب",
+  "study.core_verbs.fa_1275_a2": "أغلق النافذة",
+  "study.core_verbs.fa_1276_a2": "أعطي هدية",
+  "study.core_verbs.fa_1277_a2": "آخذ القلم",
+  "study.core_verbs.fa_1278_a2": "أساعد صديقا",
+  "study.core_verbs.fa_1279_a2": "أنتظر الحافلة",
+  "study.core_verbs.fa_1281_a2": "أستمع بجدية",
+  "study.core_verbs.fa_1975_a1": "قراءة جريدة الصباح",
+  "study.core_verbs.fa_1976_a1": "شرب الشاي الساخن",
+  "study.core_verbs.fa_2049_a2": "المساعدة في البيت",
+  "study.core_verbs.fa_2050_a2": "تعلم اللغة الفارسية",
+  "study.grammar_links.fa_0407": "و",
+  "study.grammar_links.fa_0408": "أو",
+  "study.grammar_links.fa_0409": "لكن",
+  "study.grammar_links.fa_0410": "لأن",
+  "study.grammar_links.fa_0411": "هذا",
+  "study.grammar_links.fa_0412": "ذلك",
+  "study.grammar_links.fa_0413": "هنا",
+  "study.grammar_links.fa_0414": "هناك",
+  "study.grammar_links.fa_0415": "الآن",
+  "study.grammar_links.fa_0416": "جدا",
+  "study.grammar_links.fa_0417": "مع",
+  "study.grammar_links.fa_0469": "قبل",
+  "study.grammar_links.fa_0470": "بعد",
+  "study.grammar_links.fa_0471": "لأجل",
+  "study.grammar_links.fa_0472": "مثل",
+  "study.grammar_links.fa_0473": "إذا",
+  "study.grammar_links.fa_0474": "أيضا",
+  "study.grammar_links.fa_0475": "فقط",
+  "study.grammar_links.fa_0476": "قليلا",
+  "study.grammar_links.fa_0477": "ماذا",
+  "study.grammar_links.fa_0478": "أين",
+  "study.grammar_links.fa_0525": "ومع ذلك",
+  "study.grammar_links.fa_0526": "لذلك",
+  "study.grammar_links.fa_0527": "بدلا من",
+  "study.grammar_links.fa_0527_b1": "عوضا عن",
+  "study.grammar_links.fa_0528": "عن",
+  "study.grammar_links.fa_0529": "بدون",
+  "study.grammar_links.fa_0530": "على سبيل المثال",
+  "study.grammar_links.fa_0531": "بالطبع"
  },
  "gloss": {
   "advanced_topics.society_and_tech.fa_b2_adv_soc_001": {
@@ -4527,6 +4624,491 @@
    "ar": "زعفران أصيل",
    "en": "pure saffron",
    "hi": "असली केसर"
+  },
+  "life.spices_grains.fa_1042_a2": {
+   "ar": "كمون مطحون",
+   "en": "ground cumin",
+   "hi": "पिसा जीरा"
+  },
+  "life.spices_grains.fa_1043_a2": {
+   "ar": "قرفة مطحونة",
+   "en": "ground cinnamon",
+   "hi": "पिसी दालचीनी"
+  },
+  "life.spices_grains.fa_1044_a2": {
+   "ar": "زعتر بري",
+   "en": "wild thyme",
+   "hi": "जंगली अजवायन"
+  },
+  "life.spices_grains.fa_1045_a2": {
+   "ar": "سمسم",
+   "en": "sesame seeds",
+   "hi": "तिल के बीज"
+  },
+  "life.spices_grains.fa_1046_a2": {
+   "ar": "برغل ناعم",
+   "en": "fine bulgur",
+   "hi": "बारीक दलिया"
+  },
+  "life.spices_grains.fa_1047_a2": {
+   "ar": "رقائق الشوفان",
+   "en": "rolled oats",
+   "hi": "ओट्स"
+  },
+  "life.spices_grains.fa_1048_a2": {
+   "ar": "جذر الزنجبيل",
+   "en": "ginger root",
+   "hi": "अदरक की जड़"
+  },
+  "life.spices_grains.fa_1049_a2": {
+   "ar": "كركم مطحون",
+   "en": "turmeric powder",
+   "hi": "हल्दी पाउडर"
+  },
+  "life.spices_grains.fa_1050_a2": {
+   "ar": "شبت طازج",
+   "en": "fresh dill",
+   "hi": "ताज़ा सोया"
+  },
+  "life.spices_grains.fa_1051_a2": {
+   "ar": "بهارات مشكلة",
+   "en": "mixed spices",
+   "hi": "मिश्रित मसाले"
+  },
+  "life.spices_grains.fa_1052_a2": {
+   "ar": "سماق أحمر",
+   "en": "red sumac",
+   "hi": "लाल सुमाक"
+  },
+  "life.spices_grains.fa_1053_a2": {
+   "ar": "هيل أخضر",
+   "en": "green cardamom",
+   "hi": "हरी इलायची"
+  },
+  "life.spices_grains.fa_1746_a1": {
+   "ar": "ملح البحر",
+   "en": "sea salt",
+   "hi": "समुद्री नमक"
+  },
+  "life.spices_grains.fa_1747_a1": {
+   "ar": "سكر بني",
+   "en": "brown sugar",
+   "hi": "ब्राउन शुगर"
+  },
+  "life.spices_grains.fa_1821_a2": {
+   "ar": "فلفل حلو",
+   "en": "sweet pepper",
+   "hi": "मीठी मिर्च"
+  },
+  "life.spices_grains.fa_1822_a2": {
+   "ar": "فلفل أسود حب",
+   "en": "black peppercorn",
+   "hi": "काली मिर्च"
+  },
+  "study.core_verbs.fa_0396": {
+   "ar": "ذهب",
+   "en": "to go",
+   "hi": "जाना"
+  },
+  "study.core_verbs.fa_0400": {
+   "ar": "قرأ",
+   "en": "to read",
+   "hi": "पढ़ना"
+  },
+  "study.core_verbs.fa_0401": {
+   "ar": "كتب",
+   "en": "to write",
+   "hi": "लिखना"
+  },
+  "study.core_verbs.fa_0402": {
+   "ar": "رأى",
+   "en": "to see",
+   "hi": "देखना"
+  },
+  "study.core_verbs.fa_0403": {
+   "ar": "سمع",
+   "en": "to hear",
+   "hi": "सुनना"
+  },
+  "study.core_verbs.fa_0404": {
+   "ar": "تحدث",
+   "en": "to speak",
+   "hi": "बोलना"
+  },
+  "study.core_verbs.fa_0405": {
+   "ar": "نام",
+   "en": "to sleep",
+   "hi": "सोना"
+  },
+  "study.core_verbs.fa_0406": {
+   "ar": "فعل",
+   "en": "to do",
+   "hi": "करना"
+  },
+  "study.core_verbs.fa_0459": {
+   "ar": "فهم",
+   "en": "to understand",
+   "hi": "समझना"
+  },
+  "study.core_verbs.fa_0460": {
+   "ar": "عرف",
+   "en": "to know",
+   "hi": "जानना"
+  },
+  "study.core_verbs.fa_0461": {
+   "ar": "تعلم",
+   "en": "to learn",
+   "hi": "सीखना"
+  },
+  "study.core_verbs.fa_0462": {
+   "ar": "درس",
+   "en": "to study",
+   "hi": "पढ़ाई करना"
+  },
+  "study.core_verbs.fa_0463": {
+   "ar": "فتح",
+   "en": "to open",
+   "hi": "खोलना"
+  },
+  "study.core_verbs.fa_0465": {
+   "ar": "أعطى",
+   "en": "to give",
+   "hi": "देना"
+  },
+  "study.core_verbs.fa_0466": {
+   "ar": "أخذ",
+   "en": "to take",
+   "hi": "लेना"
+  },
+  "study.core_verbs.fa_0467": {
+   "ar": "ساعد",
+   "en": "to help",
+   "hi": "मदद करना"
+  },
+  "study.core_verbs.fa_0468": {
+   "ar": "انتظر",
+   "en": "to wait",
+   "hi": "इंतजार करना"
+  },
+  "study.core_verbs.fa_0516": {
+   "ar": "فكر",
+   "en": "to think",
+   "hi": "सोचना"
+  },
+  "study.core_verbs.fa_0517": {
+   "ar": "تذكر",
+   "en": "to remember",
+   "hi": "याद करना"
+  },
+  "study.core_verbs.fa_0518": {
+   "ar": "نسی",
+   "en": "to forget",
+   "hi": "भूलना"
+  },
+  "study.core_verbs.fa_0520": {
+   "ar": "حاول",
+   "en": "to try",
+   "hi": "कोशिश करना"
+  },
+  "study.core_verbs.fa_0521": {
+   "ar": "بدأ",
+   "en": "to start",
+   "hi": "शुरू करना"
+  },
+  "study.core_verbs.fa_0522": {
+   "ar": "أنهى",
+   "en": "to finish",
+   "hi": "खत्म करना"
+  },
+  "study.core_verbs.fa_0524": {
+   "ar": "خطط",
+   "en": "to plan",
+   "hi": "योजना बनाना"
+  },
+  "study.core_verbs.fa_0524_b1": {
+   "ar": "تخطيط",
+   "en": "to plan",
+   "hi": "योजना बनाना"
+  },
+  "study.core_verbs.fa_1195_a1": {
+   "ar": "أذهب للمدرسة",
+   "en": "going to school",
+   "hi": "स्कूल जा रहा"
+  },
+  "study.core_verbs.fa_1196_a1": {
+   "ar": "آتي إلى هنا",
+   "en": "coming here",
+   "hi": "यहाँ आ रहा"
+  },
+  "study.core_verbs.fa_1197_a1": {
+   "ar": "آكل الطعام",
+   "en": "eating food",
+   "hi": "खाना खा रहा"
+  },
+  "study.core_verbs.fa_1198_a1": {
+   "ar": "أشرب الماء",
+   "en": "drinking water",
+   "hi": "पानी पी रहा"
+  },
+  "study.core_verbs.fa_1199_a1": {
+   "ar": "أقرأ كتابا",
+   "en": "reading a book",
+   "hi": "किताब पढ़ रहा"
+  },
+  "study.core_verbs.fa_1200_a1": {
+   "ar": "أكتب رسالة",
+   "en": "writing a letter",
+   "hi": "खत लिख रहा"
+  },
+  "study.core_verbs.fa_1201_a1": {
+   "ar": "أرى بوضوح",
+   "en": "seeing clearly",
+   "hi": "साफ देखना"
+  },
+  "study.core_verbs.fa_1202_a1": {
+   "ar": "أسمع الصوت",
+   "en": "hearing sound",
+   "hi": "आवाज़ सुनना"
+  },
+  "study.core_verbs.fa_1203_a1": {
+   "ar": "أتحدث بهدوء",
+   "en": "speaking softly",
+   "hi": "धीरे बोलना"
+  },
+  "study.core_verbs.fa_1204_a1": {
+   "ar": "أنام جيدا",
+   "en": "sleeping well",
+   "hi": "अच्छी नींद"
+  },
+  "study.core_verbs.fa_1205_a1": {
+   "ar": "أفعل الخیر",
+   "en": "doing good",
+   "hi": "अच्छा काम करना"
+  },
+  "study.core_verbs.fa_1206_a1": {
+   "ar": "أفتح الباب",
+   "en": "opening the door",
+   "hi": "दरवाजा खोलना"
+  },
+  "study.core_verbs.fa_1207_a1": {
+   "ar": "أجلس على الكرسي",
+   "en": "sitting on chair",
+   "hi": "कुर्सी पर बैठना"
+  },
+  "study.core_verbs.fa_1270_a2": {
+   "ar": "أفهم الدرس",
+   "en": "understanding lesson",
+   "hi": "पाठ समझना"
+  },
+  "study.core_verbs.fa_1271_a2": {
+   "ar": "أعرف الحقيقة",
+   "en": "knowing truth",
+   "hi": "सच जानना"
+  },
+  "study.core_verbs.fa_1273_a2": {
+   "ar": "أدرس بجد",
+   "en": "studying hard",
+   "hi": "मन लगाकर पढ़ना"
+  },
+  "study.core_verbs.fa_1274_a2": {
+   "ar": "أفتح الباب",
+   "en": "opening door",
+   "hi": "दरवाजा खोल रहा"
+  },
+  "study.core_verbs.fa_1275_a2": {
+   "ar": "أغلق النافذة",
+   "en": "closing window",
+   "hi": "खिड़की बंद करना"
+  },
+  "study.core_verbs.fa_1276_a2": {
+   "ar": "أعطي هدية",
+   "en": "giving gift",
+   "hi": "उपहार देना"
+  },
+  "study.core_verbs.fa_1277_a2": {
+   "ar": "آخذ القلم",
+   "en": "picking up pen",
+   "hi": "कलम उठाना"
+  },
+  "study.core_verbs.fa_1278_a2": {
+   "ar": "أساعد صديقا",
+   "en": "helping friend",
+   "hi": "दोस्त की मदद"
+  },
+  "study.core_verbs.fa_1279_a2": {
+   "ar": "أنتظر الحافلة",
+   "en": "waiting for bus",
+   "hi": "बस का इंतजार"
+  },
+  "study.core_verbs.fa_1281_a2": {
+   "ar": "أستمع بجدية",
+   "en": "listening carefully",
+   "hi": "ध्यान से सुनना"
+  },
+  "study.core_verbs.fa_1975_a1": {
+   "ar": "قراءة جريدة الصباح",
+   "en": "reading morning paper",
+   "hi": "अखबार पढ़ना"
+  },
+  "study.core_verbs.fa_1976_a1": {
+   "ar": "شرب الشاي الساخن",
+   "en": "drinking hot tea",
+   "hi": "गरम चाय पीना"
+  },
+  "study.core_verbs.fa_2049_a2": {
+   "ar": "المساعدة في البيت",
+   "en": "helping at home",
+   "hi": "घर में मदद"
+  },
+  "study.core_verbs.fa_2050_a2": {
+   "ar": "تعلم اللغة الفارسية",
+   "en": "learning persian",
+   "hi": "फ़ारसी सीखना"
+  },
+  "study.grammar_links.fa_0407": {
+   "ar": "و",
+   "en": "and",
+   "hi": "और"
+  },
+  "study.grammar_links.fa_0408": {
+   "ar": "أو",
+   "en": "or",
+   "hi": "या"
+  },
+  "study.grammar_links.fa_0409": {
+   "ar": "لكن",
+   "en": "but",
+   "hi": "लेकिन"
+  },
+  "study.grammar_links.fa_0410": {
+   "ar": "لأن",
+   "en": "because",
+   "hi": "क्योंकि"
+  },
+  "study.grammar_links.fa_0411": {
+   "ar": "هذا",
+   "en": "this",
+   "hi": "यह"
+  },
+  "study.grammar_links.fa_0412": {
+   "ar": "ذلك",
+   "en": "that",
+   "hi": "वह"
+  },
+  "study.grammar_links.fa_0413": {
+   "ar": "هنا",
+   "en": "here",
+   "hi": "यहाँ"
+  },
+  "study.grammar_links.fa_0414": {
+   "ar": "هناك",
+   "en": "there",
+   "hi": "वहाँ"
+  },
+  "study.grammar_links.fa_0415": {
+   "ar": "الآن",
+   "en": "now",
+   "hi": "अब"
+  },
+  "study.grammar_links.fa_0416": {
+   "ar": "جدا",
+   "en": "very",
+   "hi": "बहुत"
+  },
+  "study.grammar_links.fa_0417": {
+   "ar": "مع",
+   "en": "with",
+   "hi": "साथ"
+  },
+  "study.grammar_links.fa_0469": {
+   "ar": "قبل",
+   "en": "before",
+   "hi": "पहले"
+  },
+  "study.grammar_links.fa_0470": {
+   "ar": "بعد",
+   "en": "after",
+   "hi": "बाद"
+  },
+  "study.grammar_links.fa_0471": {
+   "ar": "لأجل",
+   "en": "for",
+   "hi": "के लिए"
+  },
+  "study.grammar_links.fa_0472": {
+   "ar": "مثل",
+   "en": "like",
+   "hi": "जैसे"
+  },
+  "study.grammar_links.fa_0473": {
+   "ar": "إذا",
+   "en": "if",
+   "hi": "अगर"
+  },
+  "study.grammar_links.fa_0474": {
+   "ar": "أيضا",
+   "en": "also",
+   "hi": "भी"
+  },
+  "study.grammar_links.fa_0475": {
+   "ar": "فقط",
+   "en": "only",
+   "hi": "सिर्फ"
+  },
+  "study.grammar_links.fa_0476": {
+   "ar": "قليلا",
+   "en": "a little",
+   "hi": "थोड़ा"
+  },
+  "study.grammar_links.fa_0477": {
+   "ar": "ماذا",
+   "en": "what",
+   "hi": "क्या"
+  },
+  "study.grammar_links.fa_0478": {
+   "ar": "أين",
+   "en": "where",
+   "hi": "कहाँ"
+  },
+  "study.grammar_links.fa_0525": {
+   "ar": "ومع ذلك",
+   "en": "however",
+   "hi": "फिर भी"
+  },
+  "study.grammar_links.fa_0526": {
+   "ar": "لذلك",
+   "en": "therefore",
+   "hi": "इसलिए"
+  },
+  "study.grammar_links.fa_0527": {
+   "ar": "بدلا من",
+   "en": "instead of",
+   "hi": "की बजाय"
+  },
+  "study.grammar_links.fa_0527_b1": {
+   "ar": "عوضا عن",
+   "en": "instead of",
+   "hi": "के स्थान पर"
+  },
+  "study.grammar_links.fa_0528": {
+   "ar": "عن",
+   "en": "about",
+   "hi": "के बारे में"
+  },
+  "study.grammar_links.fa_0529": {
+   "ar": "بدون",
+   "en": "without",
+   "hi": "के बिना"
+  },
+  "study.grammar_links.fa_0530": {
+   "ar": "على سبيل المثال",
+   "en": "for example",
+   "hi": "उदाहरण के लिए"
+  },
+  "study.grammar_links.fa_0531": {
+   "ar": "بالطبع",
+   "en": "of course",
+   "hi": "बिल्कुल"
   }
  },
  "items": {
