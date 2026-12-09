@@ -98,3 +98,6 @@ No native review. Check first: `hu` "Ebben az ügyben hívom", "Később kitiszt
 - sr/sl: neutral wording used where a past participle would show gender; where English only allows it (feel: "Љут сам", "Lačen sem", "Utrujen sem", "Помало сам нервозан", "Ali mu lahko poveste, da sem klical") the masculine form is the default and needs a native check.
 - fil: "po" in service phrases; Latin loanwords avoided (talaksan, emerhensiya) but "email/password/wifi/app" kept as everyday Filipino usage.
 - nb: du throughout. zh_Hant is derived with OpenCC (not hand-reviewed).
+
+## Phrases batch 13 (zh_Hant, derived from zh)
+- zh_Hant cells for all 326 zh phrases come from OpenCC s2twp (Taiwan wording), never typed by hand. A Traditional-Chinese native should check Taiwan-vs-Hong-Kong wording (e.g. 軟體/软件, 資訊).
