@@ -82,10 +82,18 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "четвъртото число четири"
  },
+ "study.quantities.many": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "множество"
+ },
  "study.verbs_daily.pray": "моля се",
  "v_bg_01517": {
   "reason": "spot-check: reviewer flagged it",
   "word": "дъждобран за дъжд"
+ },
+ "v_bg_01595": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "бързо оздравяване желая"
  },
  "v_bg_01644": {
   "reason": "spot-check: reviewer flagged it",
@@ -94,6 +102,10 @@
  "v_bg_01729": {
   "reason": "spot-check: reviewer flagged it",
   "word": "ниво влажност въздуха"
+ },
+ "v_bg_01755": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "кратко закъснение полет"
  },
  "v_bg_01769": {
   "reason": "spot-check: reviewer flagged it",
@@ -143,6 +155,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "добре дошли всички заедно"
  },
+ "v_bg_02203": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "памучен чаршаф на легло"
+ },
  "v_bg_02206": {
   "reason": "spot-check: reviewer flagged it",
   "word": "цифров нощен будилник спалня"
@@ -178,6 +194,10 @@
  "v_bg_02370": {
   "reason": "spot-check: reviewer flagged it",
   "word": "правя добро другите нов"
+ },
+ "v_bg_02405": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "бистри морски води бряг"
  },
  "v_bg_02406": {
   "reason": "spot-check: reviewer flagged it",
@@ -3959,6 +3979,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "благодаря цялото сърце нов нов"
  },
+ "v_bg_04368": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "гъста утринна мъгла долина"
+ },
  "v_bg_04370": {
   "reason": "repeated word (degenerate text)",
   "word": "много слънчев ден нов нов"
@@ -4318,6 +4342,10 @@
  "v_bg_04538": {
   "reason": "repeated word (degenerate text)",
   "word": "сушена дива мащерка нов нов нов"
+ },
+ "v_bg_04539": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "печени семена сусам нов"
  },
  "v_bg_04540": {
   "reason": "repeated word (degenerate text)",
@@ -6607,6 +6635,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "страничен джоб яке"
  },
+ "v_bg_05281": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "класическа яка риза"
+ },
  "v_bg_05308": {
   "reason": "spot-check: reviewer flagged it",
   "word": "кратка ръчна бележка"
@@ -6639,6 +6671,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "по всяко време нов нов"
  },
+ "v_bg_05516": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "свободно вечерно време нов"
+ },
  "v_bg_05526": {
   "reason": "spot-check: reviewer flagged it",
   "word": "планирам разумно своето бъдеще нов"
@@ -6658,6 +6694,10 @@
  "v_bg_05604": {
   "reason": "spot-check: reviewer flagged it",
   "word": "виден спортен успех отбор"
+ },
+ "v_bg_05613": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "отлично качество изработка продукт"
  },
  "v_bg_05632": {
   "reason": "repeated word (degenerate text)",
@@ -6999,6 +7039,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "помня ясно часа срещата нов нов"
  },
+ "v_bg_05781": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "обяснявам просто главната мисъл нов"
+ },
  "v_bg_05782": {
   "reason": "repeated word (degenerate text)",
   "word": "опитвам упорито отново реша нов нов"
@@ -7091,6 +7135,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "специалист фармацевт аптека град нов"
  },
+ "v_bg_05860": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "приятелски подготвителен мач игрище нов"
+ },
  "v_bg_05866": {
   "reason": "repeated word (degenerate text)",
   "word": "лек метал алуминий нов нов"
@@ -7130,6 +7178,10 @@
  "v_bg_05891": {
   "reason": "repeated word (degenerate text)",
   "word": "комплект прибори на маса нов нов"
+ },
+ "v_bg_05892": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "режа свежи зеленчуци вечеря"
  },
  "v_bg_05895": {
   "reason": "repeated word (degenerate text)",
@@ -7898,6 +7950,10 @@
  "v_bg_06187": {
   "reason": "repeated word (degenerate text)",
   "word": "електрически бойлер вода в къща нов нов"
+ },
+ "v_bg_06190": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "компактен електрически нагревател стая нов"
  },
  "v_bg_06191": {
   "reason": "repeated word (degenerate text)",
