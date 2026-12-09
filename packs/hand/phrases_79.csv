@@ -1,0 +1,81 @@
+branch,en,ar,ko,ja,zh,th
+phrases.hotel,my key card is not working,بطاقة المفتاح لا تعمل,제 카드키가 작동하지 않아요,カードキーが使えません,我的房卡打不开了,คีย์การ์ดของฉันใช้ไม่ได้
+phrases.hotel,do you have any vacant rooms,هل لديكم غرف شاغرة,빈 방이 있나요,空いている部屋はありますか,你们有空房吗,มีห้องว่างไหม
+phrases.hotel,how much is a room per night,كم سعر الغرفة لليلة الواحدة,방은 하룻밤에 얼마인가요,一泊いくらですか,一间房一晚多少钱,ห้องพักคืนละเท่าไร
+phrases.hotel,can I get an extra key card,هل يمكنني الحصول على بطاقة مفتاح إضافية,카드키를 하나 더 받을 수 있나요,カードキーをもう一枚いただけますか,可以再给我一张房卡吗,ขอคีย์การ์ดเพิ่มอีกใบได้ไหม
+phrases.hotel,"could you clean the room, please",هل يمكنك تنظيف الغرفة من فضلك,방을 청소해 주시겠어요,部屋を掃除していただけますか,请帮我打扫一下房间,ช่วยทำความสะอาดห้องหน่อยได้ไหม
+phrases.hotel,can I request a late check-out,هل يمكنني طلب تسجيل خروج متأخر,늦은 체크아웃을 요청할 수 있나요,チェックアウトを遅らせてもいいですか,我可以申请晚点退房吗,ขอเช็กเอาต์ช้าได้ไหม
+phrases.hotel,how much is the monthly rent,كم الإيجار الشهري,월세는 얼마인가요,月の家賃はいくらですか,每月房租是多少,ค่าเช่ารายเดือนเท่าไร
+phrases.hotel,who do I contact for maintenance,بمن أتصل للصيانة,수리는 누구에게 연락하나요,修理はどこに連絡すればいいですか,维修要联系谁,ต้องติดต่อใครเรื่องซ่อมบำรุง
+phrases.hotel,does the building have an elevator,هل في المبنى مصعد,건물에 엘리베이터가 있나요,建物にエレベーターはありますか,这栋楼有电梯吗,อาคารนี้มีลิฟต์ไหม
+phrases.hotel,is it in a quiet neighborhood,هل هو في حي هادئ,조용한 동네인가요,静かな地域ですか,这是个安静的街区吗,ย่านนี้เงียบสงบไหม
+phrases.hotel,what floor is the apartment on,في أي طابق تقع الشقة,아파트는 몇 층인가요,部屋は何階ですか,这套公寓在几楼,อพาร์ตเมนต์อยู่ชั้นไหน
+phrases.dir_ask,"excuse me, how do I get to",عفوا، كيف أصل إلى,"실례합니다, 어떻게 가나요",すみません、どう行けばいいですか,打扰一下，请问怎么走,ขอโทษ ไปทางไหน
+phrases.dir_ask,turn left at the traffic light,انعطف يسارا عند إشارة المرور,신호등에서 왼쪽으로 도세요,信号を左に曲がってください,在红绿灯处左转,เลี้ยวซ้ายตรงไฟจราจร
+phrases.dir_ask,can you drop me off here,هل يمكنك إنزالي هنا,여기서 내려 주시겠어요,ここで降ろしてもらえますか,可以让我在这里下车吗,ช่วยจอดให้ลงตรงนี้ได้ไหม
+phrases.dir_ask,turn right at the next corner,انعطف يمينا عند الزاوية التالية,다음 모퉁이에서 오른쪽으로 도세요,次の角を右に曲がってください,在下一个路口右转,เลี้ยวขวาตรงหัวมุมถัดไป
+phrases.dir_ask,it is right across from the park,إنه مقابل الحديقة مباشرة,공원 바로 맞은편이에요,公園のすぐ向かいです,就在公园正对面,อยู่ตรงข้ามสวนสาธารณะพอดี
+phrases.dir_ask,can I walk there from here,هل يمكنني الوصول إليه سيرا من هنا,여기서 걸어갈 수 있나요,ここから歩いて行けますか,从这里可以走过去吗,เดินจากที่นี่ไปได้ไหม
+phrases.dir_ask,keep going until you see the bridge,استمر حتى ترى الجسر,다리가 보일 때까지 계속 가세요,橋が見えるまで進んでください,一直走到看见桥为止,ตรงไปจนเห็นสะพาน
+phrases.transport,"one ticket to the city center, please",تذكرة واحدة إلى وسط المدينة من فضلك,시내 중심가행 표 한 장 주세요,中心街まで一枚お願いします,请给我一张去市中心的票,ขอตั๋วไปใจกลางเมืองหนึ่งใบ
+phrases.transport,how many stops until the station,كم محطة حتى المحطة,역까지 몇 정거장인가요,駅まであといくつですか,到车站还有几站,อีกกี่ป้ายถึงสถานี
+phrases.transport,does this bus go to the airport,هل تذهب هذه الحافلة إلى المطار,이 버스는 공항에 가나요,このバスは空港に行きますか,这辆公交车去机场吗,รถเมล์คันนี้ไปสนามบินไหม
+phrases.transport,where can I buy a metro card,أين يمكنني شراء بطاقة المترو,지하철 카드는 어디서 사나요,地下鉄のカードはどこで買えますか,在哪里可以买地铁卡,ซื้อบัตรรถไฟใต้ดินได้ที่ไหน
+phrases.transport,what time does the next train arrive,متى يصل القطار التالي,다음 기차는 몇 시에 도착하나요,次の電車は何時に着きますか,下一趟火车几点到,รถไฟขบวนถัดไปมาถึงกี่โมง
+phrases.transport,where can I get a shopping cart,أين أجد عربة تسوق,쇼핑 카트는 어디서 가져가나요,ショッピングカートはどこにありますか,在哪里可以拿购物车,หยิบรถเข็นซื้อของได้ที่ไหน
+phrases.transport,I am training for a marathon,أتدرب على سباق الماراثون,마라톤을 준비하고 있어요,マラソンの練習をしています,我在为马拉松训练,ฉันกำลังฝึกซ้อมสำหรับวิ่งมาราธอน
+phrases.transport,is it an automatic or manual car,هل السيارة أوتوماتيكية أم يدوية,자동 기어인가요 수동 기어인가요,オートマですかマニュアルですか,这是自动挡还是手动挡,เป็นรถเกียร์อัตโนมัติหรือธรรมดา
+phrases.transport,"slow down, there is a speed bump",خفف السرعة، هناك مطب,"천천히 가요, 과속방지턱이 있어요",ゆっくり行って、段差があるよ,慢一点，前面有减速带,ขับช้าลงหน่อย มีเนินชะลอความเร็ว
+phrases.transport,where is the nearest gas station,أين أقرب محطة وقود,가장 가까운 주유소가 어디인가요,一番近いガソリンスタンドはどこですか,最近的加油站在哪里,ปั๊มน้ำมันที่ใกล้ที่สุดอยู่ที่ไหน
+phrases.transport,keep your eyes on the road,أبق عينيك على الطريق,앞을 잘 보세요,道路から目を離さないで,眼睛要看着路,มองถนนไว้
+phrases.transport,is there a parking space included,هل موقف السيارة مشمول,주차 자리가 포함되어 있나요,駐車場は含まれていますか,包含停车位吗,รวมที่จอดรถไหม
+phrases.opinion,what do you think about this,ما رأيك في هذا,이것에 대해 어떻게 생각하세요,これについてどう思いますか,你觉得这个怎么样,คุณคิดอย่างไรกับเรื่องนี้
+phrases.opinion,I am not so sure about that,لدي بعض التردد في هذا,그 점은 좀 확신이 없어요,それについては少し疑問があります,我对这一点有些疑问,ฉันยังมีข้อสงสัยในเรื่องนี้
+phrases.opinion,that is a very fair point,هذه نقطة وجيهة جدا,아주 타당한 지적이에요,とても的確な指摘ですね,这一点说得很有道理,เป็นประเด็นที่สมเหตุสมผลมาก
+phrases.opinion,I am with you on that,أنا معك في ذلك,그 점은 저도 같은 생각이에요,それには同感です,这一点我同意你,ฉันเห็นด้วยกับคุณ
+phrases.opinion,that makes a lot of sense,هذا منطقي جدا,아주 일리가 있어요,とても筋が通っています,这很有道理,ฟังดูสมเหตุสมผลมาก
+phrases.opinion,I am afraid I do not agree,لا أتفق مع هذا,안타깝지만 동의하지 않아요,残念ですが同意できません,很遗憾我不同意,เสียดาย ฉันไม่เห็นด้วย
+phrases.opinion,I see it a bit differently,أرى الأمر بشكل مختلف قليلا,저는 조금 다르게 봐요,私は少し違うように見ています,我的看法稍有不同,ฉันมองต่างไปเล็กน้อย
+phrases.opinion,let us look at both sides,لننظر إلى الجانبين,양쪽을 다 살펴봐요,両方の面を見てみましょう,让我们看看两个方面,ลองดูทั้งสองด้านกัน
+phrases.sights,what are the must-see places here,ما الأماكن التي لا ينبغي تفويتها هنا,여기서 꼭 가 볼 곳이 어디인가요,ここで外せない場所はどこですか,这里有哪些必去的地方,ที่นี่มีที่ไหนที่ห้ามพลาดบ้าง
+phrases.sights,what time does the museum open,متى يفتح المتحف,박물관은 몇 시에 열어요,博物館は何時に開きますか,博物馆几点开门,พิพิธภัณฑ์เปิดกี่โมง
+phrases.sights,could you take a photo of us,هل يمكنك التقاط صورة لنا,저희 사진 좀 찍어 주시겠어요,写真を撮っていただけますか,可以帮我们拍张照吗,ช่วยถ่ายรูปให้พวกเราหน่อยได้ไหม
+phrases.sights,how much is the entrance fee,كم رسم الدخول,입장료가 얼마인가요,入場料はいくらですか,门票多少钱,ค่าเข้าชมเท่าไร
+phrases.sights,where is the tourist information center,أين مركز المعلومات السياحية,관광 안내소가 어디인가요,観光案内所はどこですか,旅游咨询中心在哪里,ศูนย์ข้อมูลนักท่องเที่ยวอยู่ที่ไหน
+phrases.sights,is there a discount for students,هل يوجد خصم للطلاب,학생 할인이 있나요,学生割引はありますか,学生有优惠吗,มีส่วนลดสำหรับนักเรียนไหม
+phrases.sights,where is the nearest rest area,أين أقرب منطقة استراحة,가장 가까운 휴게소가 어디인가요,一番近い休憩所はどこですか,最近的休息区在哪里,จุดพักรถที่ใกล้ที่สุดอยู่ที่ไหน
+phrases.sights,is this area safe to walk around,هل المشي في هذه المنطقة آمن,이 지역은 걸어 다녀도 안전한가요,この辺りは歩いても安全ですか,这一带走路安全吗,เดินเล่นแถวนี้ปลอดภัยไหม
+phrases.sights,we are visiting for three days,نزورها لمدة ثلاثة أيام,사흘 동안 방문해요,三日間の滞在です,我们会参观三天,เรามาเที่ยวสามวัน
+phrases.sights,I really enjoyed visiting this city,استمتعت كثيرا بزيارة هذه المدينة,이 도시를 방문해서 정말 즐거웠어요,この街を訪れてとても楽しかったです,我很喜欢参观这座城市,ฉันชอบมาเที่ยวเมืองนี้มาก
+phrases.emergency,where is the nearest police station,أين أقرب مركز شرطة,가장 가까운 경찰서가 어디인가요,一番近い警察署はどこですか,最近的警察局在哪里,สถานีตำรวจที่ใกล้ที่สุดอยู่ที่ไหน
+phrases.emergency,do you have a first-aid kit,هل لديكم حقيبة إسعافات أولية,구급상자가 있나요,救急箱はありますか,你们有急救箱吗,มีชุดปฐมพยาบาลไหม
+phrases.pain,I need to see a doctor,أحتاج إلى مراجعة طبيب,진료를 받아야 해요,医者に診てもらいたいです,我需要看医生,ฉันต้องไปพบแพทย์
+phrases.pain,I have a fever and a cough,عندي حمى وسعال,열이 나고 기침이 나요,熱とせきがあります,我发烧还咳嗽,ฉันมีไข้และไอ
+phrases.pain,take it twice a day after meals,تناوله مرتين يوميا بعد الوجبات,하루에 두 번 식후에 드세요,一日二回食後に飲んでください,饭后服用，每天两次,ทานวันละสองครั้งหลังอาหาร
+phrases.pain,you need to get plenty of rest,تحتاج إلى قسط كبير من الراحة,충분히 쉬셔야 해요,十分に休む必要があります,你需要多休息,คุณต้องพักผ่อนให้มาก
+phrases.pharmacy,do I need a prescription for this,هل أحتاج إلى وصفة طبية لهذا,이것은 처방전이 필요한가요,これには処方箋が必要ですか,这个需要处方吗,ต้องมีใบสั่งยาสำหรับสิ่งนี้ไหม
+phrases.pharmacy,how often should I take this medicine,كم مرة يجب أن أتناول هذا الدواء,이 약은 얼마나 자주 먹나요,この薬はどのくらいの頻度で飲みますか,这种药多久吃一次,ควรทานยานี้บ่อยแค่ไหน
+phrases.pharmacy,I would like to book an appointment,أود حجز موعد,예약을 하고 싶어요,予約をお願いしたいです,我想预约,ฉันอยากนัดหมาย
+phrases.pharmacy,how long have you had these symptoms,منذ متى لديك هذه الأعراض,이런 증상이 얼마나 되었나요,いつからこの症状がありますか,这些症状有多久了,มีอาการเหล่านี้มานานแค่ไหนแล้ว
+phrases.office,I am working from home today,أعمل من المنزل اليوم,오늘은 재택근무를 해요,今日は在宅勤務です,我今天在家办公,วันนี้ฉันทำงานที่บ้าน
+phrases.office,could you give me an update,هل يمكنك إخباري بآخر المستجدات,진행 상황을 알려 주시겠어요,進み具合を教えていただけますか,可以告诉我最新进展吗,ช่วยแจ้งความคืบหน้าให้หน่อยได้ไหม
+phrases.office,I need to take a day off,أحتاج إلى يوم إجازة,하루 쉬어야 해요,一日休みが必要です,我需要请一天假,ฉันต้องลาหนึ่งวัน
+phrases.office,what is our top priority today,ما أولويتنا القصوى اليوم,오늘 가장 중요한 일이 무엇인가요,今日の最優先事項は何ですか,今天我们最优先的事是什么,วันนี้เรื่องสำคัญที่สุดคืออะไร
+phrases.office,I am working on the report,أعمل على التقرير,보고서를 작성하고 있어요,報告書を作成しています,我正在写报告,ฉันกำลังทำรายงานอยู่
+phrases.office,please send me the final version,أرجو أن ترسل لي النسخة النهائية,최종본을 보내 주세요,最終版を送ってください,请把最终版发给我,กรุณาส่งฉบับสุดท้ายมาให้ฉัน
+phrases.office,who is in charge of this project,من المسؤول عن هذا المشروع,이 프로젝트는 누가 맡고 있나요,このプロジェクトの責任者は誰ですか,这个项目由谁负责,ใครเป็นผู้รับผิดชอบโครงการนี้
+phrases.office,thank you for your hard work,شكرا على جهدك,수고해 주셔서 감사합니다,お疲れさまでした,谢谢你的辛勤工作,ขอบคุณที่ทำงานหนัก
+phrases.office,tell me a little about yourself,حدثني قليلا عن نفسك,자기소개를 조금 해 주세요,自己紹介をお願いします,请简单介绍一下你自己,ช่วยเล่าเกี่ยวกับตัวคุณสักหน่อย
+phrases.office,why do you want to work here,لماذا تريد العمل هنا,왜 여기서 일하고 싶으세요,なぜここで働きたいのですか,你为什么想在这里工作,ทำไมคุณถึงอยากทำงานที่นี่
+phrases.office,I have five years of experience,لدي خبرة خمس سنوات,오 년 경력이 있어요,五年の経験があります,我有五年的经验,ฉันมีประสบการณ์ห้าปี
+phrases.office,do you have any questions for us,هل لديك أي أسئلة لنا,저희에게 질문이 있으세요,何か私たちに質問はありますか,你有什么问题要问我们吗,คุณมีคำถามอะไรถามเราไหม
+phrases.office,why did you leave your last job,لماذا تركت عملك السابق,이전 직장을 왜 그만두셨나요,前の職場をなぜ辞めましたか,你为什么离开上一份工作,ทำไมคุณถึงออกจากงานเก่า
+phrases.office,how soon will I hear back,متى سأسمع منكم,언제쯤 연락을 받을 수 있나요,いつ頃連絡がもらえますか,我多久能收到回复,จะได้รับคำตอบเมื่อไร
+phrases.office,I am available to start next month,يمكنني البدء الشهر القادم,다음 달부터 시작할 수 있어요,来月から始められます,我下个月可以开始,ฉันเริ่มงานได้เดือนหน้า
+phrases.meeting,let us schedule a follow-up meeting,لنحدد موعدا لاجتماع متابعة,후속 회의 일정을 잡아요,次回の打ち合わせを決めましょう,我们安排一次后续会议吧,มานัดประชุมติดตามผลกันเถอะ
+phrases.meeting,I will send the meeting notes shortly,سأرسل ملاحظات الاجتماع قريبا,회의록을 곧 보내 드릴게요,議事録をまもなく送ります,我很快会发送会议记录,ฉันจะส่งบันทึกการประชุมให้เร็วๆ นี้
+phrases.meeting,let us look at the numbers,لننظر إلى الأرقام,수치를 살펴봐요,数字を見てみましょう,我们来看看数据,ลองดูตัวเลขกัน
+phrases.meeting,as you can see on this chart,كما ترى في هذا المخطط,이 도표에서 보시는 것처럼,このグラフにあるように,正如你在这张图表中看到的,อย่างที่เห็นในแผนภูมินี้
+phrases.meeting,let us wrap up the meeting,لننه الاجتماع,회의를 마무리해요,会議を終わりにしましょう,我们结束会议吧,มาสรุปการประชุมกันเถอะ
+phrases.meeting,thank you for your valuable input,شكرا على مساهمتك القيمة,귀중한 의견 감사합니다,貴重なご意見ありがとうございます,谢谢你宝贵的意见,ขอบคุณสำหรับความคิดเห็นที่มีค่า
+phrases.call,I think you have the wrong number,أظن أن الرقم خاطئ,전화를 잘못 거신 것 같아요,番号をお間違えのようです,我想你打错号码了,ฉันคิดว่าคุณโทรผิดเบอร์
