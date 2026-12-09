@@ -36,7 +36,18 @@ A2|how have you been
 A2|have a great weekend
 A2|talk to you later
 A1|safe travels
-A1|get home safely"""),
+A1|get home safely
+A2|it was great seeing you
+A2|say hi to your family for me
+A1|see you on monday
+A2|I have to go now
+A2|nice talking with you
+A1|until tomorrow
+A2|I will see you around
+A2|have a safe trip home
+A2|it was nice to see you
+A2|it was lovely to meet you
+A2|enjoy the rest of your day"""),
   ('intro', 'Introducing yourself', '🪪', """A1|my name is
 A1|what is your name
 A1|nice to meet you
@@ -66,7 +77,16 @@ B2|I would like you to meet my friend
 B1|how do you spell your name
 A2|are you new here
 B1|how long have you been here
-B1|it was a pleasure meeting you"""),
+B1|it was a pleasure meeting you
+A2|I work as a teacher
+A2|this is my first time here
+A2|what languages do you speak
+A2|nice to meet you too
+A1|this is my colleague
+A2|I am here on holiday
+A2|I am a student here
+A2|I live near the city center
+A2|I am learning english"""),
   ('smalltalk', 'Small talk', '💬', """A1|how are you
 A1|I am fine
 A1|and you
@@ -104,7 +124,14 @@ A2|have you been here before
 A1|what a coincidence
 A2|I know what you mean
 A1|speaking of which
-A2|time flies so fast"""),
+A2|time flies so fast
+A2|what are your plans for today
+B1|I have not seen you in ages
+A2|it is a lovely day today
+B1|how is your family doing
+A2|what do you like to do
+A2|what do you do on weekends
+B1|have you been to this area before"""),
   ('wishes', 'Wishes & occasions', '🎉', """A1|happy birthday
 A1|good luck
 A1|congratulations
@@ -151,7 +178,14 @@ A1|keep pushing forward
 A2|stay positive and patient
 A2|mistakes help you grow
 A2|you handled that really well
-B1|keep going, you are almost there"""),
+B1|keep going, you are almost there
+A2|I hope you feel better soon
+A2|have a safe flight
+A2|happy birthday to you
+A2|have a wonderful holiday
+A2|best wishes for the new year
+A2|enjoy your trip
+A2|have fun at the party"""),
  ]),
  ('polite', 'Politeness & apologies', '🙏', [
   ('thanks', 'Thanking people', '💐', """A1|thank you
@@ -180,7 +214,14 @@ A1|my pleasure
 A2|do not mention it
 A1|please help yourself
 A2|thanks for the suggestion
-B1|thank you for resolving this so quickly"""),
+B1|thank you for resolving this so quickly
+A2|thanks for the lift
+B1|I appreciate your kind words
+A2|thanks a lot for dinner
+B1|thank you for taking the time
+A2|that was very thoughtful of you
+A2|thanks for helping me out
+B1|I am thankful for your support"""),
   ('sorry', 'Saying sorry', '😔', """A1|sorry
 A1|I am sorry
 A1|excuse me
@@ -203,7 +244,14 @@ A2|I am so sorry
 A2|it was my mistake
 A2|sorry to keep you waiting
 B1|I did not mean to do that
-B1|we sincerely apologize for the inconvenience"""),
+B1|we sincerely apologize for the inconvenience
+A2|my apologies for the mix-up
+A2|I did not hear you properly
+A2|sorry, I made a mistake
+A2|excuse me for a moment
+A2|sorry for the noise
+A2|I am sorry about yesterday
+B1|it was my fault"""),
   ('request', 'Asking politely', '🤲', """A1|please
 A1|can I have
 A1|can you help me
@@ -249,7 +297,19 @@ A2|this is not working properly
 B1|could you replace this for me
 A2|please check my order status
 A2|I appreciate your patience
-B1|how soon can this be resolved"""),
+B1|how soon can this be resolved
+A2|could you help me with this
+A2|could you speak more slowly
+A2|could you write it down for me
+A2|could you open the window
+A2|would you mind waiting a moment
+A2|please turn down the volume
+A2|can you show me how it works
+A2|could I ask you something
+A2|could you pass the salt
+A2|please give me a hand
+A2|could you keep an eye on my bag
+A2|could you hold this for me"""),
   ('reply', 'Agreeing & replying', '✅', """A1|yes
 A1|no
 A1|of course
@@ -292,7 +352,16 @@ A2|at the same time
 A1|to be clear
 A1|in conclusion
 A2|in the long run
-A2|think outside the box"""),
+A2|think outside the box
+A2|of course, no problem
+A2|I would be happy to
+A2|that sounds good to me
+A2|I am afraid I cannot
+A1|sure thing
+A2|let me check for you
+A2|not at the moment
+A2|I will do my best
+A2|I am not sure yet"""),
   ('formal', 'Formal courtesy', '🤝', """B1|best regards
 B1|kind regards
 B1|I look forward to your reply
@@ -311,7 +380,16 @@ B1|it is a pleasure to meet you
 B2|please accept my apologies
 B2|I hope this finds you well
 B2|please excuse the late reply
-B2|I appreciate your understanding"""),
+B2|I appreciate your understanding
+B1|thank you for your prompt reply
+B1|I am writing to inquire about this
+B1|please find the attached document
+B2|we would be grateful for your assistance
+B1|I am available at your convenience
+B2|please accept our sincere apologies
+B1|kindly confirm your attendance
+B2|we regret any inconvenience caused
+B2|please let us know if you need anything else"""),
  ]),
  ('shop', 'Shopping', '🛍️', [
   ('shop_find', 'Finding things', '🔎', """A1|where is the shop
@@ -348,7 +426,17 @@ B1|it needs a little more salt
 B1|let us make a grocery list
 A2|where is the bakery section
 B1|I need a kilo of tomatoes
-A2|wash the fruit before eating"""),
+A2|wash the fruit before eating
+A2|do you sell phone cases
+A2|which aisle has the rice
+A2|is this item in stock
+A2|where can I find the dairy products
+A2|is there a pharmacy nearby
+A2|where do I find the cashier
+A2|do you have a bigger one
+A2|where are the shopping bags
+A2|where can I find the batteries
+A2|do you sell umbrellas"""),
   ('shop_price', 'Prices & bargaining', '🏷️', """A1|how much is it
 A1|it is too expensive
 A2|do you have anything cheaper
@@ -394,7 +482,17 @@ A2|I am open to suggestions
 B2|let us make sure both sides are happy
 A2|that works for me
 B1|can we agree on a timeline
-B1|let us finalize the agreement today"""),
+B1|let us finalize the agreement today
+A2|that is a bit expensive
+A2|is there a cheaper option
+A2|does it include delivery
+A2|what is the final price
+A2|how much for two of them
+A2|is there a discount today
+A2|that is a fair price
+A2|is that the best price
+A2|how much is this one
+A2|do you have a student discount"""),
   ('shop_try', 'Trying & choosing', '👕', """A1|I like it
 A1|I do not like it
 A2|can I try it on
@@ -439,7 +537,14 @@ A2|it matches your shirt nicely
 B1|I am trying to stay in shape
 B1|I am trying to eat healthier
 B2|I try to walk ten thousand steps a day
-B1|consistency is the key to fitness"""),
+B1|consistency is the key to fitness
+A2|it is too loose
+A2|I like the color
+A2|do you have it in black
+B1|it does not suit me
+A2|it is a little short
+A2|where can I try this on
+A2|it is just right"""),
   ('shop_pay', 'Paying & receipts', '🧾', """A1|I will pay in cash
 A2|can I have a bag
 A2|can I have a receipt
@@ -455,7 +560,13 @@ A2|do you have a bag
 B1|could you wrap it as a gift
 A2|I will pay now
 A2|please put it in a bag
-A2|do you accept cash"""),
+A2|do you accept cash
+A2|I would like a bag, please
+A2|please keep the change
+A2|can I get a gift receipt
+A2|can I pay at the counter
+A2|do you have a bag for this
+A2|can I get a bag for this"""),
  ]),
  ('eat', 'Restaurant & food', '🍴', [
   ('eat_table', 'Getting a table', '🪑', """A1|a table for two please
@@ -478,7 +589,14 @@ B1|I have a reservation under the name
 A2|please close the window
 A2|are these vegetables organic
 A2|please set the table
-B2|we have been waiting for over an hour"""),
+B2|we have been waiting for over an hour
+A2|can we sit outside
+A2|could we have a quieter table
+A2|is this seat taken
+A2|we are a group of five
+A2|can we move to another table
+A2|is there a table for four
+A2|we would like a table near the window"""),
   ('eat_order', 'Ordering', '📝', """A1|I would like water please
 A1|I would like this
 A1|what do you recommend
@@ -508,7 +626,18 @@ B1|I would like a coffee to go
 A1|everything was delicious
 A2|are you ready to order
 B1|we need a few more minutes
-B1|can I get a takeaway box"""),
+B1|can I get a takeaway box
+A2|I will have the soup
+A2|could I have some water
+A2|I would like it without onions
+A2|what is today's special
+A2|can I have the same
+A2|we are ready to order
+A2|could we get some more bread
+A2|is it served with rice
+A2|that is all, thank you
+A2|could I see the menu again
+A2|I would like the fish, please"""),
   ('eat_diet', 'Diet & preferences', '🥗', """A1|I am vegetarian
 A2|I do not eat meat
 A2|less salt please
@@ -526,7 +655,14 @@ A2|I do not eat sweets
 A2|no onions please
 B1|I prefer light food
 A2|do you have vegetarian options
-B1|are you allergic to any medication"""),
+B1|are you allergic to any medication
+A2|does this contain nuts
+A2|do you have gluten-free options
+A2|I am allergic to shellfish
+A2|please no sugar
+A2|is this suitable for children
+A2|I prefer less salt
+A2|is there anything without garlic"""),
   ('eat_bill', 'Bill & feedback', '🧾', """A1|the bill please
 A2|the food was delicious
 A2|it was very tasty
@@ -544,7 +680,16 @@ A2|the soup was good
 A2|everything was lovely
 B1|could we have a receipt
 A2|can we split the bill
-B1|could I have a receipt, please"""),
+B1|could I have a receipt, please
+A2|let us split the bill
+A2|I will pay for this one
+A2|could I get a receipt
+A2|the meal was excellent
+A2|we would like to pay now
+A2|please bring the check
+A2|thank you, it was lovely
+A2|can we have separate bills
+A2|the food was very tasty"""),
  ]),
  ('travel', 'Travel & directions', '🧭', [
   ('dir_ask', 'Asking the way', '🗺️', """A1|where is
@@ -578,7 +723,14 @@ B1|turn right at the next corner
 B1|it is right across from the park
 B1|can I walk there from here
 A2|take the second exit
-B1|keep going until you see the bridge"""),
+B1|keep going until you see the bridge
+A2|which way is the station
+A2|it is on your left
+A2|how long does it take on foot
+A2|is there a shortcut
+A2|is it near the square
+A2|is it a long walk
+A2|where is the nearest exit"""),
   ('transport', 'Bus, train & taxi', '🚌', """A1|one ticket please
 A2|where is the bus stop
 A2|which bus goes to
@@ -628,7 +780,17 @@ A2|let us take the highway
 A2|there is road construction ahead
 A1|buckle up, everyone
 B1|keep your eyes on the road
-B1|is there a parking space included"""),
+B1|is there a parking space included
+A2|where does this bus stop
+A2|what time is the last train
+A2|how much is a day ticket
+A2|does this train stop at the airport
+A2|please wake me at the next stop
+B1|how often do the buses run
+A2|which line goes downtown
+A2|do I need to change trains
+A2|which bus goes to the museum
+A2|where do I get off"""),
   ('airport', 'At the airport', '✈️', """A1|where is the gate
 A2|here is my passport
 A2|I have nothing to declare
@@ -661,7 +823,17 @@ A2|I missed my connecting flight
 B1|put your phone on airplane mode
 B2|could I have a blanket and a pillow
 A2|what time do we land
-B1|what is the purpose of your visit"""),
+B1|what is the purpose of your visit
+A2|where is the departure gate
+A2|I lost my suitcase
+A2|is this the line for security
+A2|I need to change my seat
+A2|what time does boarding start
+A2|where can I find a trolley
+A2|is my flight on time
+A2|where is the arrivals hall
+A2|where do I check in
+A2|my flight leaves at noon"""),
   ('hotel', 'Hotel & stay', '🏨', """A1|I have a reservation
 A2|a room for one night please
 A2|what time is breakfast
@@ -708,7 +880,13 @@ B1|is it in a quiet neighborhood
 B1|what floor is the apartment on
 A2|the heater needs repairing
 A2|the neighborhood is very family-friendly
-A2|everything is within walking distance"""),
+A2|everything is within walking distance
+A2|I have a booking for tonight
+A2|could I have a wake-up call
+A2|could I have another towel
+A2|can I leave my bag here
+A2|could I have a quieter room
+A2|could I have extra pillows"""),
   ('sights', 'Sightseeing', '📸', """A1|where is the museum
 A2|how much is the ticket
 A2|can you take a photo of us
@@ -742,7 +920,18 @@ A2|are audio guides available
 B1|where is the nearest rest area
 B1|is this area safe to walk around
 B1|we are visiting for three days
-B1|I really enjoyed visiting this city"""),
+B1|I really enjoyed visiting this city
+A2|what is that building called
+A2|can I take photos here
+A2|is the guided tour worth it
+A2|where is the best viewpoint
+A2|how old is this place
+A2|is it open on sundays
+A2|are there tickets left
+A2|what is this place famous for
+A2|is there an audio guide
+A2|how long is the tour
+A2|is this a good place for photos"""),
  ]),
  ('work', 'Work & study', '💼', [
   ('office', 'At work', '🏢', """A1|I am at work
@@ -800,7 +989,18 @@ A2|I am very detail-oriented
 A2|I enjoy solving complex problems
 B1|how soon will I hear back
 B2|what does a typical day look like here
-B1|I am available to start next month"""),
+B1|I am available to start next month
+A2|let me forward the email
+B1|can you review my draft
+B1|I will update the schedule
+A2|I need more time for this
+A2|where is the meeting room
+B1|please share the document with the team
+A2|I will send it by evening
+A2|I am in a meeting right now
+B1|let me check my calendar
+B1|I will get back to you shortly
+A2|I am working on it now"""),
   ('meeting', 'Meetings & email', '📧', """B1|let us start the meeting
 B1|can everyone hear me
 B1|I have a question
@@ -835,7 +1035,13 @@ B1|as you can see on this chart
 B1|let us wrap up the meeting
 A2|what are our next steps
 A2|let us assign action items
-B1|thank you for your valuable input"""),
+B1|thank you for your valuable input
+B1|let us start with the agenda
+B1|I will take notes today
+B1|thanks everyone for joining
+B1|let us hear everyone's ideas
+B1|let us schedule the next meeting
+B1|could you repeat the question"""),
   ('class', 'In class', '🎓', """A1|I do not understand
 A1|can you repeat please
 A2|how do you say this in English
@@ -871,7 +1077,15 @@ B1|let us review the last chapter
 B2|I got a high grade on the test
 A1|is attendance mandatory
 A2|where is the lecture hall
-B1|can I ask a question after class"""),
+B1|can I ask a question after class
+A2|I forgot my notebook
+A2|when is the next lesson
+A2|may I go to the restroom
+A2|I did not finish my work
+A2|can you check my answer
+A2|can you give me an example
+A2|I need some help with this
+A2|could you repeat the question please"""),
   ('language_help', 'Language help', '🗣️', """A1|do you speak English
 A1|I speak a little
 A2|I am learning
@@ -884,7 +1098,14 @@ B2|please correct me if I make a mistake
 B1|what does this word mean
 A2|I understand a little
 A2|I do not know this word
-B1|how do you say thanks in your language"""),
+B1|how do you say thanks in your language
+A2|could you say that again
+A2|what does that mean
+A2|can you spell that for me
+A2|I am still learning
+A2|can you write it for me
+A2|can you repeat that more slowly
+A2|how do you say thank you here"""),
  ]),
  ('health', 'Health & safety', '🩺', [
   ('pain', 'Feeling unwell', '🤒', """A1|I am sick
@@ -913,7 +1134,14 @@ A2|I have a sore throat
 A2|I have a toothache
 A2|please take a deep breath
 B1|you need to get plenty of rest
-A2|drink plenty of water"""),
+A2|drink plenty of water
+A2|my back hurts a lot
+A2|it hurts when I move
+A2|I have been sneezing all day
+A2|I feel very tired
+A2|I have a runny nose
+A2|I need to lie down
+A2|I have a stomachache"""),
   ('pharmacy', 'Pharmacy & doctor', '💊', """A2|where is the pharmacy
 A2|I need some medicine
 A2|how often should I take it
@@ -934,7 +1162,14 @@ B1|do I need a prescription for this
 B1|how often should I take this medicine
 B1|I would like to book an appointment
 A2|where is the nearest pharmacy
-B1|how long have you had these symptoms"""),
+B1|how long have you had these symptoms
+A2|is this safe for children
+A2|how many tablets should I take
+A2|do I need to take it with food
+A2|do you have vitamins
+A2|can you recommend something
+A2|do you have something for pain
+A2|do you have eye drops"""),
   ('emergency', 'Emergencies', '🚨', """A1|help
 A1|call the police
 A1|call an ambulance
@@ -967,7 +1202,12 @@ A2|my phone was stolen
 A2|please evacuate the building
 B1|do you have a first-aid kit
 A1|watch your step
-A2|please keep a safe distance"""),
+A2|please keep a safe distance
+A2|I need help now
+A2|please call the police
+A2|I have lost my wallet
+A2|someone fainted here
+A2|I need a doctor immediately"""),
  ]),
  ('phone', 'Phone & messages', '📱', [
   ('call', 'Phone calls', '📞', """A1|hello who is this
@@ -1003,7 +1243,14 @@ A2|sorry, we got disconnected
 A2|thank you for calling
 A2|I missed your call earlier
 B1|can I confirm your phone number
-B2|I will text you the details after this call"""),
+B2|I will text you the details after this call
+A2|could I speak to the person in charge
+A2|I am calling about my booking
+A2|please hold the line
+A2|could you call me back later
+A2|who is calling please
+A2|please call me back
+A2|I will call you in the evening"""),
   ('message', 'Texting & chat', '💬', """A1|I will text you
 A2|send me a message
 A2|I will send it now
@@ -1038,7 +1285,17 @@ B2|please let me know what works for you
 B2|I have copied my colleague on this email
 A2|please review the document below
 B1|let us keep this thread updated
-B2|I will get back to you by tomorrow"""),
+B2|I will get back to you by tomorrow
+A2|I will text you later
+A2|did you get my message
+A2|send me a message when you arrive
+A2|I will send you a photo
+A2|please reply when you can
+A2|check your email
+A2|let me know when you are home
+A2|I will message you tonight
+A2|send me the address
+A2|I will let you know by message"""),
   ('tech', 'Phone & internet problems', '📶', """A1|my phone has no battery
 A2|there is no signal
 A2|the battery is low
@@ -1074,7 +1331,17 @@ B1|put your phone on silent mode
 A2|I received a notification
 A2|log in to your account
 A2|remember to log out
-A2|use a strong password"""),
+A2|use a strong password
+A2|my phone battery is low
+A2|the screen is frozen
+A2|how do I reset the password
+A2|the sound is not working
+A2|can you restart the computer
+A2|I cannot open the file
+A2|please update the software
+A2|the connection is very slow
+A2|how do I turn this on
+A2|how do I connect to the printer"""),
  ]),
  ('feelings', 'Feelings, opinions & friends', '💞', [
   ('feel', 'How I feel', '🙂', """A1|I am happy
@@ -1104,7 +1371,16 @@ A2|that is a huge relief
 B1|I am glad to hear that
 A2|I was really surprised
 A2|it makes me very happy
-B1|I feel much more confident now"""),
+B1|I feel much more confident now
+A2|I feel great today
+A2|I am so tired
+A2|that makes me happy
+A2|I am very surprised
+A2|I feel a bit lonely
+A2|I am really looking forward to it
+A2|I feel calm and relaxed
+A2|I am feeling a bit down
+A2|I am really excited"""),
   ('opinion', 'Opinions & preferences', '🤔', """A1|I like
 A1|I do not like
 A2|I think so
@@ -1145,7 +1421,15 @@ B1|I am afraid I do not agree
 B1|I see it a bit differently
 A1|on the contrary
 A2|that is worth considering
-B1|let us look at both sides"""),
+B1|let us look at both sides
+B1|in my opinion it is a good idea
+B1|I have mixed feelings about it
+B1|that is a matter of taste
+A2|I prefer tea to coffee
+B1|that is exactly what I think
+B2|I see where you are coming from
+B1|I think we should wait
+B1|that is a good question"""),
   ('friends', 'Family & friends', '👨‍👩‍👧', """A1|this is my brother
 A1|this is my sister
 A1|I have two children
@@ -1178,7 +1462,18 @@ B1|we are having a family gathering
 B1|let us visit them this weekend
 B1|I am glad we stayed in touch
 B1|let us invite them over for dinner
-A2|family always comes first"""),
+A2|family always comes first
+A2|we should meet up soon
+A2|you are a great friend
+A2|I miss you
+A2|I had a lot of fun
+A2|what are your friends like
+A2|I will introduce you to my friends
+A2|let us stay in touch
+A2|thanks for being my friend
+A2|I trust you
+A2|we have known each other for years
+A2|let us do something fun together"""),
   ('invite', 'Invitations & plans', '📅', """A1|are you free today
 A2|would you like to come
 A2|let us meet at
@@ -1197,7 +1492,19 @@ B1|thank you for the invitation
 B1|I would love to, but I am busy
 A1|come in
 A2|please join us
-B1|let us go together"""),
+B1|let us go together
+A2|would you like to join us
+A2|are you free on saturday
+A2|let us have dinner together
+A2|I would love to come
+A2|thank you, but I cannot make it
+A2|what time should I come
+A2|can I bring something
+A2|come over for coffee
+A2|you are welcome to join
+A2|I will be happy to come
+A2|would you like to have lunch with me
+A2|I would like to invite you"""),
  ]),
  ('daily', 'Daily life', '🏡', [
   ('time_plans', 'Time & plans', '⏰', """A1|what time is it
@@ -1236,7 +1543,15 @@ B1|we are running out of time
 A2|what time does it open
 A2|the day after tomorrow
 A2|a few days ago
-A2|in a couple of hours"""),
+A2|in a couple of hours
+A2|what time is it now
+A2|I will be there at noon
+A2|I am free after lunch
+A2|what are you doing tonight
+A2|see you at the usual time
+A2|I am free tomorrow morning
+A2|let us meet next week
+A2|I will arrive a little early"""),
   ('weather', 'Weather talk', '🌦️', """A1|it is hot
 A1|it is cold
 A1|it is raining
@@ -1275,7 +1590,17 @@ A2|there is thick fog outside
 A2|it is snowing heavily
 A2|there is a storm coming
 B1|dress warmly, it is cold outside
-A2|let us stay indoors today"""),
+A2|let us stay indoors today
+A2|it is very windy
+A2|it might snow tomorrow
+A2|bring an umbrella
+A2|it is warm and humid
+A2|the sky is clear tonight
+A2|it is freezing outside
+A2|it is getting cloudy
+A2|the rain has stopped
+A2|it feels like autumn
+A2|it is a bit chilly today"""),
   ('home_talk', 'At home', '🛋️', """A1|I am home
 A1|dinner is ready
 A2|can you open the window
@@ -1308,7 +1633,15 @@ B1|can you give me the recipe
 B1|put the groceries in the fridge
 A2|chop the onions finely
 B1|let it simmer for ten minutes
-A2|turn off the stove"""),
+A2|turn off the stove
+A2|I need to cook dinner
+A2|could you close the door
+A2|let us do the dishes
+A2|please wipe the table
+A2|who is cooking tonight
+A2|I will water the plants
+A2|let us tidy up together
+A2|could you turn on the heating"""),
   ('routine_talk', 'Daily routine', '🌅', """A1|I wake up at seven
 A1|I go to work
 A2|I have breakfast at eight
@@ -1368,6 +1701,18 @@ A2|I like solving puzzles
 A2|what is your favorite hobby
 B1|I spend my weekends with family
 A2|that documentary was very informative
-B1|I am looking for a two-bedroom apartment"""),
+B1|I am looking for a two-bedroom apartment
+A2|I usually wake up early
+A2|I take a shower every morning
+A2|I brush my teeth twice a day
+A2|I go to work by bus
+A2|I eat lunch at noon
+A2|I go for a walk after dinner
+A2|I read before going to sleep
+A2|I tidy my desk every day
+A2|I drink water all day
+A2|I turn off the lights at night
+A2|I usually go to bed early
+A2|I have breakfast every morning"""),
  ]),
 ]
