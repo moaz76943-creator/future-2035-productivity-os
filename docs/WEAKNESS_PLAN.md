@@ -1,0 +1,50 @@
+# Remaining weaknesses and the plan to close them (measured 2026-12-09)
+
+Measured with `python3 tool/taxonomy/coverage.py <content-packs>/packs`: 5275 shared concepts, 72 sections, 128 packs.
+
+## Where we stand
+| Group | State |
+|---|---|
+| 71 UI languages | all now 2449–2731 words (47–52%); before this work 48 (zh_Hant) to 2349 |
+| English / Hindi / Arabic | 5235 / 4922 / 3880 (the reference ceiling) |
+| 58 packs that are not UI languages (am, cy, ga, jv, km, ug, bo, ...) | flat 720 (14%), never enriched |
+| Regional UI variants en_GB, es_419, fr_CA, pt_PT | no pack of their own (they use `base`) |
+| Stray files `pt-BR` (0 words), `zh-CN` (339) | duplicates of `pt` / `zh`; delete or alias |
+| Weakest 10 UI languages, before → now | zh_Hant 48→2459, pl 2178→2666, ur 2178→2626, bg 2183→2630, sv 2188→2449, zh 2189→2624, el 2210→2470, ru 2220→2674, tr 2236→2674, fa 2349→2645 |
+
+## Root causes
+1. **AI path is blocked, not slow.** `packs/log/*.md` on `content-packs` (about 470 shard runs): Gemini answers
+   `HTTP 429 (daily quota)` (about 200 each per model) or 503, NVIDIA 429/503/timeouts, one OpenRouter model
+   returns 404. So every shard ends with "every model is resting" and adds nothing; only hand CSVs (`packs/hand/*.csv`)
+   landed words. `pick.py` is therefore verified by unit tests only, never by a real run.
+2. **Uneven sections everywhere.** Mean share per section across all packs: feelings 8%, opposites 8%, adjectives 8%,
+   routine 8%, directions 15%, verbs_work 15%, greet 19%, adverbs 20%, asking 21%, shades 22%, calendar 22%.
+3. **~2600 allowed concepts still open per UI language** (`tool/taxonomy/gaps.py`).
+4. All new hand words were written without native review; zh_Hant is machine-converted from zh (OpenCC s2twp).
+
+## Plan (in order; each step ships as its own PR to `claude-dev`)
+**A. Unblock the AI line (cheap, biggest lever).**
+- A1. Rotate quota: run `df-packs.yml` once per day after the Gemini quota reset instead of the hourly chain; lower
+  `--shards` to 2 so each shard gets more calls per key.
+- A2. Remove dead models (404) from the router and keep 429-daily models off until the next day (health.json).
+- A3. After the first run that adds words, check `packs/log` for `accepted` lines to confirm `pick.py` (no repeats of hand words).
+
+**B. Even out sections for the 71 UI languages (hand batches, mechanical).**
+- B1. `python3 tool/taxonomy/gaps.py <packs> /tmp/todo --top 150` writes the thinnest-section-first list per language.
+- B2. Per language, fill the 8 weakest sections to ≥ 40 words (feelings, opposites, adjectives, routine, directions,
+  verbs_work, greet, adverbs) using the batch builders `core1_build.py` / `core9_build.py` (dry-run through `hand.run`).
+- B3. Order: big languages first (pl, ru, tr, ur, bg, sv, el, zh, fa), then the 40 second-tier ones.
+
+**C. Whole-language gaps.**
+- C1. Regional variants: confirm the app falls back to `base` for en_GB / es_419 / fr_CA / pt_PT; add small override
+  packs only for words that really differ (colour/colour, ordenador/computadora, ...).
+- C2. Delete or alias `pt-BR` and `zh-CN` (stray, 0 and 339 words).
+- C3. Non-UI packs (58 at 720): only after B. Do the natural, widely spoken ones first (jv, su, cy, ga, eo, km, my, lo, ha,
+  yo, ig, zu, xh, so, mg); the rare ones (bo, ug, dv, ...) only with a native reviewer.
+
+**D. Quality.**
+- D1. Native review of zh_Hant first (UI language, `reviewed: false`), then the 8 big languages' hand words.
+- D2. Run `python3 tool/ai/packs/audit.py` after each batch; `check_l10n`, `check_data_safety`, `fast_check` stay mandatory.
+- D3. Track progress with `coverage.py --md docs/COVERAGE.md` after each content-packs update.
+
+Targets: every UI language ≥ 3000 words (57%) and every section ≥ 40 words after A+B; ≥ 4000 after C/D.
