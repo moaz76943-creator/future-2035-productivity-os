@@ -1,0 +1,140 @@
+branch,en,lt,lv,et,sq,mk,be
+life.produce,kiwi,kivis,kivi,kiivi,kivi,киви,ківі
+life.produce,olive,alyvuogė,olīva,oliiv,ullirë,маслинка,аліва
+life.produce,orange,apelsinas,apelsīns,apelsin,portokall,портокал,апельсін
+life.produce,avocado,avokadas,avokado,avokaado,avokado,авокадо,авакада
+life.produce,coconut,kokosas,kokosrieksts,kookospähkel,arrë kokosi,кокос,кокас
+life.produce,mushroom,grybas,sēne,seen,kërpudhë,печурка,грыб
+life.produce,ripe,prinokęs,nogatavojies,küps,i pjekur,зрел,спелы
+life.produce,leek,poras,puravs,porru,presh,праз,
+life.produce,turnip,ropė,,naeris,rrepë,репа,рэпа
+life.produce,mandarin,mandarinas,mandarīns,mandariin,mandarinë,мандарина,мандарын
+life.produce,grapefruit,greipfrutas,greipfrūts,greip,,грејпфрут,грэйпфрут
+life.produce,raspberry,avietė,avene,vaarikas,mjedër,малина,маліна
+life.produce,blackberry,gervuogė,kazene,murakas,manaferrë,капина,ажына
+life.produce,blueberry,mėlynė,mellene,mustikas,boronicë,боровинка,чарніцы
+life.produce,cranberry,spanguolė,dzērvene,jõhvikas,,,журавіны
+life.produce,asparagus,šparagas,sparģelis,spargel,shpargu,аспарагус,спаржа
+life.produce,artichoke,artišokas,artišoks,artišokk,angjinare,артичока,артышок
+life.produce,rhubarb,rabarbaras,rabarbers,rabarber,,рабарбара,рэўнь
+life.produce,sweet potato,batatas,batāte,bataat,patate e ëmbël,сладок компир,батат
+life.body_health,gum,dantenos,smaganas,igemed,mishrat,,дзясны
+life.body_health,rib,šonkaulis,riba,roie,brinjë,ребро,рабро
+life.body_health,bone,kaulas,kauls,luu,kocka,коска,косць
+life.body_health,chin,smakras,zods,lõug,mjekër,брада,падбародак
+life.body_health,heel,kulnas,papēdis,kand,thembra,петица,пятка
+life.body_health,brain,smegenys,smadzenes,aju,tru,мозок,мозг
+life.body_health,cheek,skruostas,vaigs,põsk,faqe,образ,шчака
+life.body_health,chest,krūtinė,krūtis,rindkere,gjoks,градите,грудзі
+life.body_health,liver,kepenys,aknas,maks,mëlçi,црн дроб,печань
+life.body_health,nerve,nervas,nervs,närv,nerv,нерв,нерв
+life.body_health,skull,kaukolė,galvaskauss,,kafkë,череп,чэрап
+life.body_health,muscle,raumuo,muskulis,lihas,muskul,мускул,мускул
+life.body_health,saliva,seilės,siekalas,sülg,pështymë,плунка,сліна
+life.body_health,abdomen,pilvas,vēders,kõht,bark,стомак,жывот
+life.body_health,bladder,šlapimo pūslė,urīnpūslis,põis,fshikëz,мочен меур,мачавы пузыр
+life.body_health,hormone,hormonas,hormons,hormoon,hormon,хормон,гармон
+life.body_health,skeleton,skeletas,skelets,skelett,skelet,скелет,шкілет
+life.body_health,intestine,žarna,zarna,soolestik,zorrë,црево,кішка
+life.body_health,heartbeat,širdies plakimas,sirdspuksti,südamelöök,rrahje zemre,чукање на срцето,сардэчны ўдар
+life.body_health,eyesight,regėjimas,redze,nägemine,shikim,вид,зрок
+life.body_health,joint,sąnarys,locītava,liiges,nyje,зглоб,сустаў
+life.body_health,gland,liauka,dziedzeris,nääre,gjëndër,жлезда,залоза
+life.body_health,thyroid,skydliaukė,vairogdziedzeris,kilpnääre,tiroide,штитна жлезда,шчытападобная залоза
+life.body_health,pancreas,kasa,aizkuņģa dziedzeris,kõhunääre,pankreas,панкреас,падстраўнікавая залоза
+life.body_health,esophagus,stemplė,barības vads,söögitoru,ezofag,хранопровод,стрававод
+life.body_health,hip,klubas,gūža,puus,ijë,колк,сцягно
+life.body_health,calf,blauzda,ikri,säär,pulpë,,лыдка
+life.relationships,wedding,vestuvės,kāzas,pulmad,dasma,свадба,вяселле
+life.relationships,birthday,gimtadienis,dzimšanas diena,sünnipäev,ditëlindje,роденден,дзень нараджэння
+life.relationships,gift,dovana,dāvana,kingitus,dhuratë,подарок,падарунак
+life.relationships,bride,nuotaka,līgava,pruut,nuse,невеста,нявеста
+life.relationships,groom,jaunikis,līgavainis,peigmees,dhëndër,младоженец,жаніх
+life.relationships,ancestor,protėvis,sentēvs,esivanem,stërgjysh,предок,продак
+life.relationships,teenager,paauglys,pusaudzis,teismeline,adoleshent,тинејџер,падлетак
+life.relationships,guardian,globėjas,aizbildnis,eestkostja,kujdestar,старател,апякун
+life.relationships,roommate,kambario draugas,istabas biedrs,toakaaslane,shok dhome,,сусед па пакоі
+life.relationships,newborn,naujagimis,jaundzimušais,vastsündinu,i porsalindur,новороден,навароджаны
+life.relationships,grandson,anūkas,mazdēls,pojapoeg,nip,внук,унук
+life.relationships,granddaughter,anūkė,mazmeita,,mbesë,внука,унучка
+life.relationships,stepfather,patėvis,patēvs,võõrasisa,njerk,очув,айчым
+life.relationships,stepmother,pamotė,pamāte,võõrasema,njerkë,маќеа,мачыха
+life.relationships,son-in-law,žentas,znots,väimees,,зет,зяць
+life.relationships,daughter-in-law,marti,vedekla,minia,,снаа,нявестка
+life.relationships,best friend,geriausias draugas,labākais draugs,parim sõber,shok i ngushtë,најдобар пријател,лепшы сябар
+life.relationships,invitation,kvietimas,ielūgums,kutse,ftesë,покана,запрашэнне
+life.relationships,anniversary,metinės,gadadiena,aastapäev,përvjetor,годишнина,гадавіна
+life.relationships,acquaintance,pažįstamas,paziņa,tuttav,i njohur,познаник,знаёмы
+life.relationships,engagement,sužadėtuvės,saderināšanās,kihlus,fejesë,свршувка,заручыны
+life.relationships,companion,palydovas,pavadonis,kaaslane,shoqërues,придружник,спадарожнік
+life.relationships,firstborn,pirmagimis,pirmdzimtais,esmasündinu,i parëlindur,првороден,першынец
+home.kitchen,oven,orkaitė,cepeškrāsns,ahi,furrë,рерна,духоўка
+home.kitchen,refrigerator,šaldytuvas,ledusskapis,külmik,frigorifer,фрижидер,халадзільнік
+home.kitchen,freezer,šaldiklis,saldētava,sügavkülmik,ngrirës,замрзнувач,маразільнік
+home.cooking_tools,blender,trintuvas,blenderis,blender,blender,блендер,блэндар
+home.kitchen,blender,trintuvas,blenderis,blender,blender,блендер,блэндар
+home.kitchen,toaster,skrudintuvas,tosteris,röster,toaster,тостер,тостар
+home.kitchen,dishwasher,indaplovė,trauku mazgājamā mašīna,nõudepesumasin,pjatalarëse,машина за садови,посудамыйная машына
+home.kitchen,electric kettle,elektrinis virdulys,elektriskā tējkanna,elektriline veekeetja,ujëvarëse elektrike,електричен чајник,электрычны чайнік
+home.cooking_tools,sieve,sietas,siets,sõel,,сито,сіта
+home.kitchen,thermos,termosas,termoss,termos,termos,термос,тэрмас
+home.kitchen,wooden spoon,medinis šaukštas,koka karote,puulusikas,lugë druri,дрвена лажица,драўляная лыжка
+home.kitchen,water bottle,vandens butelis,ūdens pudele,veepudel,shishe uji,шише за вода,бутэлька з вадой
+home.cooking_tools,pressure cooker,greitpuodis,spiediena katls,kiirkeedupott,tenxhere me presion,експрес лонец,хуткаварка
+home.kitchen,pressure cooker,greitpuodis,spiediena katls,kiirkeedupott,tenxhere me presion,експрес лонец,хуткаварка
+home.kitchen,lunch box,priešpiečių dėžutė,pusdienu kaste,lõunakarp,kuti dreke,кутија за ручек,скрынка для абеду
+life.shopping,frugal,taupus,taupīgs,kokkuhoidlik,kursimtar,штедлив,эканомны
+life.shopping,vendor,pardavėjas,pārdevējs,müüja,shitës,продавач,прадавец
+life.shopping,durable,patvarus,izturīgs,vastupidav,i qëndrueshëm,издржлив,трывалы
+life.shopping,invoice,sąskaita faktūra,rēķins,arve,faturë,фактура,
+life.shopping,exchange,keitimas,apmaiņa,vahetus,këmbim,замена,абмен
+life.shopping,haggling,derėjimasis,kaulēšanās,kaubeldamine,pazarllëk,,
+life.shopping,defective,su defektu,bojāts,defektne,me defekt,дефектен,дэфектны
+life.shopping,wholesale,urmu,vairumtirdzniecība,hulgi,me shumicë,големо,гуртам
+life.shopping,affordable,prieinamas,pieejams,taskukohane,i përballueshëm,прифатлив,даступны
+life.shopping,counterfeit,padirbtas,viltots,võltsitud,i falsifikuar,фалсификуван,падробны
+life.shopping,merchandise,prekės,preces,kaup,mall,стока,тавар
+life.shopping,transaction,sandoris,darījums,tehing,transaksion,трансакција,транзакцыя
+life.shopping,compensation,kompensacija,kompensācija,hüvitis,kompensim,компензација,кампенсацыя
+life.shopping,subscription,prenumerata,abonements,tellimus,abonim,претплата,падпіска
+life.shopping,in stock,yra sandėlyje,ir noliktavā,laos,në stok,на залиха,ёсць у наяўнасці
+life.shopping,out of stock,nėra sandėlyje,nav noliktavā,laost otsas,nuk ka në stok,нема на залиха,няма ў наяўнасці
+life.shopping,price tag,kainos etiketė,cenu birka,hinnasilt,etiketë çmimi,,цэннік
+life.shopping,second hand,naudotas,lietots,kasutatud,i përdorur,половен,ужываны
+life.shopping,shopping bag,pirkinių krepšys,iepirkumu soma,ostukott,çantë blerjesh,торба за купување,сумка для пакупак
+life.shopping,total price,bendra kaina,kopējā cena,koguhind,çmimi total,вкупна цена,агульная цана
+study.questions_pron,all,visi,visi,kõik,të gjithë,сите,усе
+study.questions_pron,some,kai kurie,daži,mõned,disa,некои,некаторыя
+study.questions_pron,nobody,niekas,neviens,mitte keegi,askush,никој,ніхто
+study.questions_pron,nothing,nieko,nekas,mitte midagi,asgjë,ништо,нішто
+study.questions_pron,everywhere,visur,visur,igal pool,kudo,насекаде,усюды
+study.questions_pron,somewhere,kažkur,kaut kur,kuskil,diku,некаде,дзесьці
+study.questions_pron,anything,bet kas,jebkas,ükskõik mis,çdo gjë,било што,што заўгодна
+study.questions_pron,both,abu,abi,mõlemad,të dyja,двата,абодва
+study.questions_pron,each,kiekvienas,katrs,igaüks,secili,секој,кожны
+study.questions_pron,other,kitas,cits,teine,tjetër,друг,іншы
+study.questions_pron,whose,kieno,kura,kelle,i kujt,чиј,чый
+study.questions_pron,myself,aš pats,es pats,mina ise,vetë,јас сам,я сам
+study.questions_pron,yourself,tu pats,tu pats,sina ise,ti vetë,ти сам,ты сам
+study.questions_pron,ourselves,mes patys,mēs paši,meie ise,ne vetë,ние сами,мы самі
+study.questions_pron,themselves,jie patys,viņi paši,nemad ise,ata vetë,тие сами,яны самі
+study.questions_pron,ours,mūsų,mūsu,meie,jonë,наш,наш
+study.questions_pron,theirs,jų,viņu,nende,e tyre,нивни,іх
+life.greetings_manners,name,vardas,vārds,nimi,emër,име,імя
+life.greetings_manners,evening,vakaras,vakars,õhtu,mbrëmje,вечер,вечар
+life.greetings_manners,morning,rytas,rīts,hommik,mëngjes,утро,раніца
+life.greetings_manners,afternoon,popietė,pēcpusdiena,pärastlõuna,pasdite,попладне,пасля абеду
+life.greetings_manners,night,naktis,nakts,öö,natë,ноќ,ноч
+life.greetings_manners,later,vėliau,vēlāk,hiljem,më vonë,подоцна,пазней
+life.greetings_manners,excuse,pasiteisinimas,attaisnojums,,justifikim,изговор,апраўданне
+life.greetings_manners,praise,pagyrimas,uzslava,kiitus,lavdërim,пофалба,пахвала
+life.greetings_manners,apology,atsiprašymas,atvainošanās,vabandus,falje,извинување,выбачэнне
+life.greetings_manners,dignity,orumas,cieņa,väärikus,dinjitet,достоинство,годнасць
+life.greetings_manners,gesture,gestas,žests,žest,gjest,гест,жэст
+life.greetings_manners,manners,manieros,manieres,kombed,sjellje,манири,манеры
+life.greetings_manners,farewell,atsisveikinimas,atvadas,hüvasti,lamtumirë,збогување,развітанне
+life.greetings_manners,introduce,pristatyti,iepazīstināt,tutvustama,prezantoj,претстави,прадставіць
+life.greetings_manners,introduction,pristatymas,iepazīstināšana,tutvustus,prezantim,претставување,прадстаўленне
+life.greetings_manners,formal,oficialus,formāls,ametlik,formal,формален,афіцыйны
+life.greetings_manners,mister,ponas,kungs,härra,zoti,господин,спадар
+life.greetings_manners,greet,sveikinti,sveicināt,tervitama,përshëndes,поздрави,вітаць
