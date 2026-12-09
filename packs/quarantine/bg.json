@@ -19,6 +19,8 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "учтив приятен човек характер"
  },
+ "life.feelings.apathetic": "апатичен",
+ "life.feelings.indifferent": "безразличен",
  "life.food_drink.bg_6015_a2": {
   "reason": "spot-check: reviewer flagged it",
   "word": "лека вечерна вечеря хранене"
@@ -31,6 +33,8 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "узрели сочни круши плод"
  },
+ "life.shopping.credit_card": "кредитна карта",
+ "life.shopping.tax": "данък",
  "life.spices_grains.bg_0863_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "царевични зърна"
@@ -8927,6 +8931,7 @@
   "reason": "repeated word (degenerate text)",
   "word": "основни производствени суровини производство нов нов нов нов"
  },
+ "world.buildings_places.bank": "банка",
  "world.transport_travel.bg_1272_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "модерен автомобил"
