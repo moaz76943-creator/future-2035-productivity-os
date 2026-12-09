@@ -14679,6 +14679,12 @@
    "en": "can I speak to",
    "note": ""
   },
+  "can_you_hear_me": {
+   "ar": "هل تسمعني",
+   "emoji": "",
+   "en": "can you hear me",
+   "note": ""
+  },
   "can_you_speak_louder": {
    "ar": "هل يمكنك التحدث بصوت أعلى",
    "emoji": "",
@@ -14715,6 +14721,12 @@
    "en": "I will call you back",
    "note": ""
   },
+  "i_will_call_you_tomorrow": {
+   "ar": "سأتصل بك غدًا",
+   "emoji": "",
+   "en": "I will call you tomorrow",
+   "note": ""
+  },
   "please_hold_on": {
    "ar": "من فضلك انتظر على الخط",
    "emoji": "",
@@ -14735,6 +14747,12 @@
    "en": "could you give me an example",
    "note": ""
   },
+  "could_you_speak_a_bit_louder": {
+   "ar": "هل يمكنك التحدث بصوت أعلى قليلًا",
+   "emoji": "",
+   "en": "could you speak a bit louder",
+   "note": ""
+  },
   "how_do_you_say_this_in_english": {
    "ar": "كيف تقول هذا بالإنجليزية",
    "emoji": "",
@@ -14753,6 +14771,12 @@
    "en": "I do not understand",
    "note": ""
   },
+  "i_finished_the_exercise": {
+   "ar": "أنهيت التمرين",
+   "emoji": "",
+   "en": "I finished the exercise",
+   "note": ""
+  },
   "i_have_a_question_about_the_ho": {
    "ar": "لدي سؤال عن الواجب",
    "emoji": "",
@@ -14769,6 +14793,12 @@
    "ar": "ماذا تعني هذه الكلمة",
    "emoji": "",
    "en": "what does this word mean",
+   "note": ""
+  },
+  "what_page_are_we_on": {
+   "ar": "في أي صفحة نحن",
+   "emoji": "",
+   "en": "what page are we on",
    "note": ""
   }
  },
@@ -14809,6 +14839,36 @@
    "en": "is it within walking distance",
    "note": ""
   },
+  "is_there_a_toilet_nearby": {
+   "ar": "هل هناك مرحاض قريب",
+   "emoji": "",
+   "en": "is there a toilet nearby",
+   "note": ""
+  },
+  "it_is_on_the_left": {
+   "ar": "إنه على اليسار",
+   "emoji": "",
+   "en": "it is on the left",
+   "note": ""
+  },
+  "it_is_on_the_right": {
+   "ar": "إنه على اليمين",
+   "emoji": "",
+   "en": "it is on the right",
+   "note": ""
+  },
+  "it_is_straight_ahead": {
+   "ar": "إنه أمامك مباشرة",
+   "emoji": "",
+   "en": "it is straight ahead",
+   "note": ""
+  },
+  "where_is_the_nearest_bus_stop": {
+   "ar": "أين أقرب موقف حافلات",
+   "emoji": "",
+   "en": "where is the nearest bus stop",
+   "note": ""
+  },
   "where_is_the_station": {
    "ar": "أين المحطة",
    "emoji": "",
@@ -14827,6 +14887,12 @@
    "ar": "هل يمكننا الدفع كلٌّ على حدة",
    "emoji": "",
    "en": "can we pay separately",
+   "note": ""
+  },
+  "could_we_have_the_bill": {
+   "ar": "هل يمكننا الحصول على الفاتورة",
+   "emoji": "",
+   "en": "could we have the bill",
    "note": ""
   },
   "is_service_included": {
@@ -14885,10 +14951,22 @@
    "en": "I cannot eat dairy",
    "note": ""
   },
+  "i_do_not_eat_fish": {
+   "ar": "لا آكل السمك",
+   "emoji": "",
+   "en": "I do not eat fish",
+   "note": ""
+  },
   "i_do_not_eat_meat": {
    "ar": "لا آكل اللحوم",
    "emoji": "",
    "en": "I do not eat meat",
+   "note": ""
+  },
+  "is_it_gluten_free": {
+   "ar": "هل هو خالٍ من الغلوتين",
+   "emoji": "",
+   "en": "is it gluten free",
    "note": ""
   }
  },
@@ -14905,10 +14983,34 @@
    "en": "could we have some more bread please",
    "note": ""
   },
+  "could_we_order_now": {
+   "ar": "هل يمكننا الطلب الآن",
+   "emoji": "",
+   "en": "could we order now",
+   "note": ""
+  },
+  "do_you_have_a_children_menu": {
+   "ar": "هل لديكم قائمة للأطفال",
+   "emoji": "",
+   "en": "do you have a children menu",
+   "note": ""
+  },
   "i_will_have_the_same": {
    "ar": "سآخذ نفس الشيء",
    "emoji": "",
    "en": "I will have the same",
+   "note": ""
+  },
+  "i_would_like_a_glass_of_water": {
+   "ar": "أريد كوب ماء",
+   "emoji": "",
+   "en": "I would like a glass of water",
+   "note": ""
+  },
+  "i_would_like_a_small_portion": {
+   "ar": "أريد حصة صغيرة",
+   "emoji": "",
+   "en": "I would like a small portion",
    "note": ""
   },
   "i_would_like_this": {
@@ -15023,10 +15125,22 @@
    "en": "call the police",
    "note": ""
   },
+  "i_have_been_in_an_accident": {
+   "ar": "تعرضت لحادث",
+   "emoji": "",
+   "en": "I have been in an accident",
+   "note": ""
+  },
   "i_have_lost_my_passport": {
    "ar": "لقد أضعت جواز سفري",
    "emoji": "",
    "en": "I have lost my passport",
+   "note": ""
+  },
+  "i_need_help": {
+   "ar": "أحتاج إلى مساعدة",
+   "emoji": "",
+   "en": "I need help",
    "note": ""
   },
   "i_need_to_report_an_accident": {
@@ -15109,6 +15223,12 @@
    "en": "I am looking forward to it",
    "note": ""
   },
+  "i_am_proud_of_you": {
+   "ar": "أفتخر بك",
+   "emoji": "",
+   "en": "I am proud of you",
+   "note": ""
+  },
   "i_am_thirsty": {
    "ar": "أنا عطشان",
    "emoji": "",
@@ -15127,6 +15247,12 @@
    "en": "I am worried",
    "note": ""
   },
+  "i_feel_better_today": {
+   "ar": "أشعر بتحسن اليوم",
+   "emoji": "",
+   "en": "I feel better today",
+   "note": ""
+  },
   "i_feel_much_better_now": {
    "ar": "أشعر بتحسن كبير الآن",
    "emoji": "",
@@ -15139,6 +15265,12 @@
    "ar": "هو أعز أصدقائي",
    "emoji": "",
    "en": "he is my best friend",
+   "note": ""
+  },
+  "i_enjoy_your_company": {
+   "ar": "أستمتع بصحبتك",
+   "emoji": "",
+   "en": "I enjoy your company",
    "note": ""
   },
   "i_have_two_children": {
@@ -15259,6 +15391,18 @@
    "en": "I need to wash the dishes",
    "note": ""
   },
+  "i_will_cook_tonight": {
+   "ar": "سأطبخ الليلة",
+   "emoji": "",
+   "en": "I will cook tonight",
+   "note": ""
+  },
+  "please_close_the_door": {
+   "ar": "أغلق الباب من فضلك",
+   "emoji": "",
+   "en": "please close the door",
+   "note": ""
+  },
   "please_turn_off_the_light": {
    "ar": "من فضلك أطفئ الضوء",
    "emoji": "",
@@ -15281,6 +15425,44 @@
    "ar": "أين مفاتيحي",
    "emoji": "",
    "en": "where are my keys",
+   "note": ""
+  }
+ },
+ "phrases.hotel": {
+  "can_i_leave_my_luggage_here": {
+   "ar": "هل يمكنني ترك أمتعتي هنا",
+   "emoji": "",
+   "en": "can I leave my luggage here",
+   "note": ""
+  },
+  "could_i_have_a_late_check_out": {
+   "ar": "هل يمكنني المغادرة متأخرًا",
+   "emoji": "",
+   "en": "could I have a late check out",
+   "note": ""
+  },
+  "could_you_call_a_taxi_for_me": {
+   "ar": "هل يمكنك طلب سيارة أجرة لي",
+   "emoji": "",
+   "en": "could you call a taxi for me",
+   "note": ""
+  },
+  "i_booked_a_room_online": {
+   "ar": "حجزت غرفة عبر الإنترنت",
+   "emoji": "",
+   "en": "I booked a room online",
+   "note": ""
+  },
+  "the_air_conditioning_is_not_wo": {
+   "ar": "المكيف لا يعمل",
+   "emoji": "",
+   "en": "the air conditioning is not working",
+   "note": ""
+  },
+  "where_is_the_lift": {
+   "ar": "أين المصعد",
+   "emoji": "",
+   "en": "where is the lift",
    "note": ""
   }
  },
@@ -15395,10 +15577,22 @@
    "en": "let us do it another time",
    "note": ""
   },
+  "let_us_have_coffee_together": {
+   "ar": "لنشرب القهوة معًا",
+   "emoji": "",
+   "en": "let us have coffee together",
+   "note": ""
+  },
   "let_us_meet_at": {
    "ar": "لنلتقِ في",
    "emoji": "",
    "en": "let us meet at",
+   "note": ""
+  },
+  "shall_we_go_for_a_walk": {
+   "ar": "هل نذهب في نزهة",
+   "emoji": "",
+   "en": "shall we go for a walk",
    "note": ""
   },
   "thank_you_for_inviting_me": {
@@ -15483,10 +15677,22 @@
    "en": "can everyone hear me",
    "note": ""
   },
+  "could_you_share_your_screen": {
+   "ar": "هل يمكنك مشاركة شاشتك",
+   "emoji": "",
+   "en": "could you share your screen",
+   "note": ""
+  },
   "i_have_a_question": {
    "ar": "لدي سؤال",
    "emoji": "",
    "en": "I have a question",
+   "note": ""
+  },
+  "i_will_take_notes": {
+   "ar": "سأدوّن الملاحظات",
+   "emoji": "",
+   "en": "I will take notes",
    "note": ""
   },
   "i_would_like_to_draw_your_atte": {
@@ -15511,6 +15717,12 @@
    "ar": "لننتقل إلى النقطة التالية",
    "emoji": "",
    "en": "let us move on to the next point",
+   "note": ""
+  },
+  "let_us_set_the_next_steps": {
+   "ar": "لنحدد الخطوات التالية",
+   "emoji": "",
+   "en": "let us set the next steps",
    "note": ""
   },
   "let_us_start_the_meeting": {
@@ -15543,6 +15755,12 @@
    "ar": "أنا في الطريق",
    "emoji": "",
    "en": "I am on my way",
+   "note": ""
+  },
+  "i_am_running_late_please_wait": {
+   "ar": "سأتأخر، من فضلك انتظر",
+   "emoji": "",
+   "en": "I am running late, please wait",
    "note": ""
   },
   "i_just_saw_your_message": {
@@ -15601,6 +15819,12 @@
    "en": "can we talk later",
    "note": ""
   },
+  "could_we_move_the_meeting": {
+   "ar": "هل يمكننا تأجيل الاجتماع",
+   "emoji": "",
+   "en": "could we move the meeting",
+   "note": ""
+  },
   "could_you_send_me_the_file": {
    "ar": "هل يمكنك إرسال الملف إليّ",
    "emoji": "",
@@ -15631,6 +15855,12 @@
    "en": "I need more time to finish this",
    "note": ""
   },
+  "i_will_be_on_leave_tomorrow": {
+   "ar": "سأكون في إجازة غدًا",
+   "emoji": "",
+   "en": "I will be on leave tomorrow",
+   "note": ""
+  },
   "i_will_get_back_to_you_soon": {
    "ar": "سأعود إليك قريبًا",
    "emoji": "",
@@ -15647,6 +15877,12 @@
    "ar": "لنحدد موعدًا للاجتماع",
    "emoji": "",
    "en": "let us schedule a meeting",
+   "note": ""
+  },
+  "please_check_the_document": {
+   "ar": "يرجى مراجعة المستند",
+   "emoji": "",
+   "en": "please check the document",
    "note": ""
   },
   "the_deadline_is_tomorrow": {
@@ -15703,6 +15939,12 @@
    "ar": "من جهة لكن من جهة أخرى",
    "emoji": "",
    "en": "on the one hand but on the other hand",
+   "note": ""
+  },
+  "that_is_a_great_idea": {
+   "ar": "هذه فكرة رائعة",
+   "emoji": "",
+   "en": "that is a great idea",
    "note": ""
   },
   "to_be_honest": {
@@ -15779,10 +16021,28 @@
    "en": "it hurts here",
    "note": ""
   },
+  "my_back_hurts": {
+   "ar": "ظهري يؤلمني",
+   "emoji": "",
+   "en": "my back hurts",
+   "note": ""
+  },
+  "my_leg_hurts": {
+   "ar": "ساقي تؤلمني",
+   "emoji": "",
+   "en": "my leg hurts",
+   "note": ""
+  },
   "my_stomach_hurts": {
    "ar": "معدتي تؤلمني",
    "emoji": "",
    "en": "my stomach hurts",
+   "note": ""
+  },
+  "my_throat_is_sore": {
+   "ar": "حلقي يؤلمني",
+   "emoji": "",
+   "en": "my throat is sore",
    "note": ""
   }
  },
@@ -15805,10 +16065,22 @@
    "en": "do I need a prescription",
    "note": ""
   },
+  "do_you_have_something_for_a_co": {
+   "ar": "هل لديكم شيء للزكام",
+   "emoji": "",
+   "en": "do you have something for a cold",
+   "note": ""
+  },
   "how_long_will_it_take_to_recov": {
    "ar": "كم سيستغرق التعافي",
    "emoji": "",
    "en": "how long will it take to recover",
+   "note": ""
+  },
+  "how_many_times_a_day": {
+   "ar": "كم مرة في اليوم",
+   "emoji": "",
+   "en": "how many times a day",
    "note": ""
   },
   "how_often_should_i_take_it": {
@@ -15919,6 +16191,12 @@
    "en": "I am trying to get into a routine",
    "note": ""
   },
+  "i_go_for_a_walk_every_day": {
+   "ar": "أتمشى كل يوم",
+   "emoji": "",
+   "en": "I go for a walk every day",
+   "note": ""
+  },
   "i_go_to_bed_early": {
    "ar": "أنام مبكرًا",
    "emoji": "",
@@ -15941,6 +16219,12 @@
    "ar": "أحب أن أخطط ليومي في الليلة السابقة",
    "emoji": "",
    "en": "I like to plan my day the night before",
+   "note": ""
+  },
+  "i_read_before_bed": {
+   "ar": "أقرأ قبل النوم",
+   "emoji": "",
+   "en": "I read before bed",
    "note": ""
   },
   "i_take_a_shower_in_the_morning": {
@@ -16011,6 +16295,12 @@
    "en": "do you have this in another color",
    "note": ""
   },
+  "do_you_sell_water": {
+   "ar": "هل تبيعون الماء",
+   "emoji": "",
+   "en": "do you sell water",
+   "note": ""
+  },
   "i_am_just_looking": {
    "ar": "أنظر فقط",
    "emoji": "",
@@ -16021,6 +16311,12 @@
    "ar": "أبحث عن",
    "emoji": "",
    "en": "I am looking for",
+   "note": ""
+  },
+  "i_need_a_charger": {
+   "ar": "أحتاج إلى شاحن",
+   "emoji": "",
+   "en": "I need a charger",
    "note": ""
   },
   "is_this_on_sale": {
@@ -16039,6 +16335,12 @@
    "ar": "أين يمكنني أن أجد",
    "emoji": "",
    "en": "where can I find",
+   "note": ""
+  },
+  "where_is_the_checkout": {
+   "ar": "أين الدفع",
+   "emoji": "",
+   "en": "where is the checkout",
    "note": ""
   },
   "where_is_the_shop": {
@@ -16065,6 +16367,12 @@
    "ar": "هل يمكنك تغليفه كهدية",
    "emoji": "",
    "en": "can you wrap it as a gift",
+   "note": ""
+  },
+  "could_i_see_the_receipt_again": {
+   "ar": "هل يمكنني رؤية الإيصال مرة أخرى",
+   "emoji": "",
+   "en": "could I see the receipt again",
    "note": ""
   },
   "could_you_deliver_it_to_my_add": {
@@ -16105,6 +16413,12 @@
    "en": "can I have a discount",
    "note": ""
   },
+  "can_i_pay_by_card": {
+   "ar": "هل يمكنني الدفع بالبطاقة",
+   "emoji": "",
+   "en": "can I pay by card",
+   "note": ""
+  },
   "could_you_give_me_a_better_pri": {
    "ar": "هل يمكنك تقديم سعر أفضل",
    "emoji": "",
@@ -16133,6 +16447,12 @@
    "ar": "هل هناك خصم على اثنين",
    "emoji": "",
    "en": "is there a discount for two",
+   "note": ""
+  },
+  "is_this_price_final": {
+   "ar": "هل هذا السعر نهائي",
+   "emoji": "",
+   "en": "is this price final",
    "note": ""
   },
   "it_is_too_expensive": {
@@ -16173,6 +16493,12 @@
    "en": "could I return it",
    "note": ""
   },
+  "do_you_have_a_smaller_size": {
+   "ar": "هل لديكم مقاس أصغر",
+   "emoji": "",
+   "en": "do you have a smaller size",
+   "note": ""
+  },
   "i_do_not_like_it": {
    "ar": "لا يعجبني",
    "emoji": "",
@@ -16209,6 +16535,12 @@
    "en": "it does not fit",
    "note": ""
   },
+  "it_fits_well": {
+   "ar": "مقاسه مناسب",
+   "emoji": "",
+   "en": "it fits well",
+   "note": ""
+  },
   "it_is_too_big": {
    "ar": "إنه كبير جدًا",
    "emoji": "",
@@ -16228,11 +16560,49 @@
    "note": ""
   }
  },
+ "phrases.sights": {
+  "how_long_does_the_tour_take": {
+   "ar": "كم تستغرق الجولة",
+   "emoji": "",
+   "en": "how long does the tour take",
+   "note": ""
+  },
+  "is_it_open_today": {
+   "ar": "هل هو مفتوح اليوم",
+   "emoji": "",
+   "en": "is it open today",
+   "note": ""
+  },
+  "is_there_an_entrance_fee": {
+   "ar": "هل هناك رسوم دخول",
+   "emoji": "",
+   "en": "is there an entrance fee",
+   "note": ""
+  },
+  "what_is_the_best_way_to_get_th": {
+   "ar": "ما أفضل طريقة للوصول إلى هناك",
+   "emoji": "",
+   "en": "what is the best way to get there",
+   "note": ""
+  },
+  "where_can_i_buy_tickets": {
+   "ar": "أين يمكنني شراء التذاكر",
+   "emoji": "",
+   "en": "where can I buy tickets",
+   "note": ""
+  }
+ },
  "phrases.smalltalk": {
   "and_you": {
    "ar": "وأنت",
    "emoji": "",
    "en": "and you",
+   "note": ""
+  },
+  "do_you_like_it_here": {
+   "ar": "هل يعجبك المكان هنا",
+   "emoji": "",
+   "en": "do you like it here",
    "note": ""
   },
   "how_have_things_been_with_you_": {
@@ -16251,6 +16621,12 @@
    "ar": "كيف حال عائلتك",
    "emoji": "",
    "en": "how is your family",
+   "note": ""
+  },
+  "how_was_your_day": {
+   "ar": "كيف كان يومك",
+   "emoji": "",
+   "en": "how was your day",
    "note": ""
   },
   "i_hope_you_are_doing_well": {
@@ -16281,6 +16657,12 @@
    "ar": "ماذا تفعل للتسلية",
    "emoji": "",
    "en": "what do you do for fun",
+   "note": ""
+  },
+  "what_do_you_think_of_this_city": {
+   "ar": "ما رأيك في هذه المدينة",
+   "emoji": "",
+   "en": "what do you think of this city",
    "note": ""
   },
   "what_have_you_been_up_to": {
@@ -16329,6 +16711,12 @@
    "en": "could you help me connect to the wifi",
    "note": ""
   },
+  "how_do_i_restart_it": {
+   "ar": "كيف أعيد تشغيله",
+   "emoji": "",
+   "en": "how do I restart it",
+   "note": ""
+  },
   "i_forgot_my_password": {
    "ar": "نسيت كلمة المرور",
    "emoji": "",
@@ -16345,6 +16733,12 @@
    "ar": "نفدت بطارية هاتفي",
    "emoji": "",
    "en": "my phone has no battery",
+   "note": ""
+  },
+  "my_screen_is_frozen": {
+   "ar": "شاشتي متجمدة",
+   "emoji": "",
+   "en": "my screen is frozen",
    "note": ""
   },
   "the_app_keeps_crashing": {
@@ -16423,6 +16817,12 @@
    "en": "I am afraid I will be late",
    "note": ""
   },
+  "i_am_busy_this_afternoon": {
+   "ar": "لدي ارتباط بعد الظهر",
+   "emoji": "",
+   "en": "I am busy this afternoon",
+   "note": ""
+  },
   "i_am_free_after_work": {
    "ar": "أنا متفرغ بعد العمل",
    "emoji": "",
@@ -16459,6 +16859,12 @@
    "en": "it is late",
    "note": ""
   },
+  "see_you_at_noon": {
+   "ar": "أراك عند الظهر",
+   "emoji": "",
+   "en": "see you at noon",
+   "note": ""
+  },
   "what_are_you_doing_today": {
    "ar": "ماذا ستفعل اليوم",
    "emoji": "",
@@ -16485,6 +16891,12 @@
    "en": "could you let me know when we arrive",
    "note": ""
   },
+  "does_this_bus_go_to_the_center": {
+   "ar": "هل تذهب هذه الحافلة إلى المركز",
+   "emoji": "",
+   "en": "does this bus go to the center",
+   "note": ""
+  },
   "does_this_train_stop_at": {
    "ar": "هل يتوقف هذا القطار في",
    "emoji": "",
@@ -16509,10 +16921,22 @@
    "en": "is this seat free",
    "note": ""
   },
+  "is_this_the_right_platform": {
+   "ar": "هل هذا الرصيف الصحيح",
+   "emoji": "",
+   "en": "is this the right platform",
+   "note": ""
+  },
   "one_ticket_please": {
    "ar": "تذكرة واحدة من فضلك",
    "emoji": "",
    "en": "one ticket please",
+   "note": ""
+  },
+  "please_stop_here": {
+   "ar": "أوقف هنا من فضلك",
+   "emoji": "",
+   "en": "please stop here",
    "note": ""
   },
   "please_take_me_to_this_address": {
@@ -16533,6 +16957,12 @@
    "en": "what time does the train leave",
    "note": ""
   },
+  "where_do_i_change_trains": {
+   "ar": "أين أغير القطار",
+   "emoji": "",
+   "en": "where do I change trains",
+   "note": ""
+  },
   "where_is_the_bus_stop": {
    "ar": "أين موقف الحافلة",
    "emoji": "",
@@ -16547,10 +16977,22 @@
   }
  },
  "phrases.weather": {
+  "it_is_cloudy": {
+   "ar": "الجو غائم",
+   "emoji": "",
+   "en": "it is cloudy",
+   "note": ""
+  },
   "it_is_cold": {
    "ar": "الجو بارد",
    "emoji": "",
    "en": "it is cold",
+   "note": ""
+  },
+  "it_is_foggy": {
+   "ar": "هناك ضباب",
+   "emoji": "",
+   "en": "it is foggy",
    "note": ""
   },
   "it_is_hot": {
@@ -16563,6 +17005,12 @@
    "ar": "تمطر",
    "emoji": "",
    "en": "it is raining",
+   "note": ""
+  },
+  "it_is_snowing": {
+   "ar": "الثلج يتساقط",
+   "emoji": "",
+   "en": "it is snowing",
    "note": ""
   },
   "it_is_sunny_today": {
