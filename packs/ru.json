@@ -334,6 +334,7 @@
   "home.kitchen.ru_0810_a2": "حافظة طعام",
   "home.kitchen.ru_1466_a1": "كأس زجاجي",
   "home.kitchen.ru_1542_a2": "سلة فواكه منسوجة",
+  "home.kitchen.ru_1543_a2": "قالب كيك",
   "home.kitchen.spoon": "ملعقة",
   "home.kitchen.strainer": "مصفاة",
   "home.kitchen.teapot": "إبريق شاي",
@@ -445,12 +446,15 @@
   "life.body_health.ru_6039_a1": "مقدمة الرأس",
   "life.body_health.ru_6040_a1": "عين يمنى سليمة",
   "life.body_health.ru_6041_a1": "أذن يسرى سليمة",
+  "life.body_health.ru_6042_a1": "طرف أنف حساس",
   "life.body_health.ru_6044_a1": "راحة يد مفتوحة",
   "life.body_health.ru_6045_a1": "باطن القدم",
   "life.body_health.ru_6046_a1": "نبض قلب منتظم",
   "life.body_health.ru_6047_a1": "سن أمامي سليم",
   "life.body_health.ru_6048_a1": "خصلة شعر كثيفة",
   "life.body_health.ru_6049_a1": "الحالة الصحية العامة",
+  "life.body_health.ru_6050_a1": "ذراع قوية صحية",
+  "life.body_health.ru_6051_a1": "نبض هادئ طبيعي",
   "life.body_health.ru_6908_a1": "داخل الفم",
   "life.body_health.shoulder": "كتف",
   "life.body_health.stomach": "معدة",
@@ -479,13 +483,16 @@
   "life.clothing.ru_0344": "يرتدي الملابس",
   "life.clothing.ru_0938_a1": "قميص رسمي",
   "life.clothing.ru_0939_a1": "بنطلون طويل",
+  "life.clothing.ru_0940_a1": "حذاء جلدي",
   "life.clothing.ru_0941_a1": "جورب قطني",
   "life.clothing.ru_0942_a1": "معطف شتوي",
   "life.clothing.ru_0943_a1": "سترة خفيفة",
   "life.clothing.ru_0944_a1": "قبعة دافئة",
   "life.clothing.ru_0945_a1": "فستان صيفي",
   "life.clothing.ru_0946_a1": "تنورة قصيرة",
+  "life.clothing.ru_0947_a1": "قميص رياضي",
   "life.clothing.ru_0948_a1": "ملابس يومية",
+  "life.clothing.ru_1001_a2": "سترة دافئة",
   "life.clothing.ru_1002_a2": "وشاح صوفي",
   "life.clothing.ru_1003_a2": "قفاز شتوي",
   "life.clothing.ru_1004_a2": "حزام جلدي",
@@ -494,7 +501,9 @@
   "life.clothing.ru_1007_a2": "شبشب قطني",
   "life.clothing.ru_1009_a2": "بيجاما مريحة",
   "life.clothing.ru_1010_a2": "ربطة عنق حريرية",
+  "life.clothing.ru_2577_a1": "سترة دافئة ناعمة",
   "life.clothing.ru_2578_a1": "قميص خفيف واسع",
+  "life.clothing.ru_2641_a2": "سترة صوفية سميكة",
   "life.clothing.ru_6026_a1": "قميص أبيض رسمي",
   "life.clothing.ru_6027_a1": "بنطلون طويل مريح",
   "life.clothing.ru_6029_a1": "جورب قطني ناعم",
@@ -502,6 +511,7 @@
   "life.clothing.ru_6033_a1": "فستان صيفي خفيف",
   "life.clothing.ru_6034_a1": "تنورة قصيرة يومية",
   "life.clothing.ru_6036_a1": "ملابس يومية مريحة",
+  "life.clothing.ru_6037_a1": "سترة دافئة ناعمة",
   "life.clothing.ru_6038_a1": "قميص خفيف واسع",
   "life.clothing.scarf": "وشاح",
   "life.clothing.shirt": "قميص",
@@ -543,15 +553,38 @@
   "life.family_traits.ru_0963_a1": "أخ أكبر",
   "life.family_traits.ru_0964_a1": "أخت صغرى",
   "life.family_traits.ru_0965_a1": "ابن وحيد",
+  "life.family_traits.ru_0966_a1": "ابنة صغرى",
+  "life.family_traits.ru_0967_a1": "جد طيب",
+  "life.family_traits.ru_0968_a1": "جدة طيبة",
   "life.family_traits.ru_0969_a1": "طفل صغير",
   "life.family_traits.ru_0970_a1": "صديق مقرب",
+  "life.family_traits.ru_1021_a2": "عم",
+  "life.family_traits.ru_1023_a2": "ابن عم",
   "life.family_traits.ru_1024_a2": "جار قريب",
   "life.family_traits.ru_1025_a2": "سعيد جداً",
   "life.family_traits.ru_1026_a2": "لطيف في الحديث",
   "life.family_traits.ru_1027_a2": "ذكي جداً",
   "life.family_traits.ru_1028_a2": "مجتهد جداً",
+  "life.family_traits.ru_1029_a2": "حفيد صغير",
   "life.family_traits.ru_1030_a2": "طيب القلب",
   "life.family_traits.ru_2603_a1": "عائلة كبيرة سعيدة",
+  "life.family_traits.ru_2675_a2": "حفيدة صغيرة محبوبة",
+  "life.family_traits.ru_6052_a1": "عائلة صغيرة ودودة",
+  "life.family_traits.ru_6054_a1": "أب كريم حكيم",
+  "life.family_traits.ru_6055_a1": "أخ أكبر محبوب",
+  "life.family_traits.ru_6056_a1": "أخت صغرى محبوبة",
+  "life.family_traits.ru_6057_a1": "ابن وحيد محبوب",
+  "life.family_traits.ru_6058_a1": "ابنة صغيرة محبوبة",
+  "life.family_traits.ru_6059_a1": "جد طيب لطيف",
+  "life.family_traits.ru_6060_a1": "جدة لطيفة محبوبة",
+  "life.family_traits.ru_6061_a1": "طفل صغير مرح",
+  "life.family_traits.ru_6062_a1": "صديق مخلص مقرب",
+  "life.family_traits.ru_6063_a1": "عائلة كبيرة سعيدة",
+  "life.family_traits.ru_6064_a1": "صديقة طيبة مخلصة",
+  "life.family_traits.ru_6917_a1": "عائلة صغيرة متماسكة",
+  "life.family_traits.ru_6924_a1": "جد طيب لطيف",
+  "life.family_traits.ru_6925_a1": "جدة لطيفة محبوبة",
+  "life.family_traits.ru_6928_a1": "عائلة كبيرة سعيدة",
   "life.family_traits.sister": "أخت",
   "life.family_traits.smart": "ذكي",
   "life.family_traits.son": "ابن",
@@ -581,6 +614,34 @@
   "life.food_drink.ru_0324": "شوكولاتة",
   "life.food_drink.ru_0325": "زيت زيتون",
   "life.food_drink.ru_0326": "لذيذ",
+  "life.food_drink.ru_0916_a1": "مياه معدنية",
+  "life.food_drink.ru_0917_a1": "خبز طازج",
+  "life.food_drink.ru_0918_a1": "حليب كامل الدسم",
+  "life.food_drink.ru_0919_a1": "جبن طري",
+  "life.food_drink.ru_0920_a1": "بيضة مسلوقة",
+  "life.food_drink.ru_0921_a1": "شاي دافئ",
+  "life.food_drink.ru_0922_a1": "قهوة سوداء",
+  "life.food_drink.ru_0923_a1": "لحم مشوي",
+  "life.food_drink.ru_0924_a1": "صدر دجاج",
+  "life.food_drink.ru_0925_a1": "سمك طازج",
+  "life.food_drink.ru_0926_a1": "حساء ساخن",
+  "life.food_drink.ru_0981_a2": "زبدة طبيعية",
+  "life.food_drink.ru_0982_a2": "زبادي طبيعي",
+  "life.food_drink.ru_0983_a2": "عسل زهور",
+  "life.food_drink.ru_0984_a2": "مربى فواكه",
+  "life.food_drink.ru_0985_a2": "زيتون أسود",
+  "life.food_drink.ru_0986_a2": "سلطة خضار",
+  "life.food_drink.ru_0987_a2": "معكرونة مسلوقة",
+  "life.food_drink.ru_0988_a2": "عصير برتقال",
+  "life.food_drink.ru_0989_a2": "إفطار الصباح",
+  "life.food_drink.ru_0990_a2": "عشاء المساء",
+  "life.food_drink.ru_6000_a1": "مياه معدنية نقية",
+  "life.food_drink.ru_6002_a1": "حليب طازج كامل",
+  "life.food_drink.ru_6003_a1": "جبن طري ناعم",
+  "life.food_drink.ru_6006_a1": "قهوة سوداء قوية",
+  "life.food_drink.ru_6008_a1": "صدر دجاج طري",
+  "life.food_drink.ru_6009_a1": "سمك بحر طازج",
+  "life.food_drink.ru_6010_a1": "حساء منزلي ساخن",
   "life.food_drink.salad": "سلطة",
   "life.food_drink.sandwich": "شطيرة",
   "life.food_drink.soup": "حساء",
@@ -2373,6 +2434,11 @@
    "en": "woven fruit basket",
    "hi": "बुनी फल टोकरी"
   },
+  "home.kitchen.ru_1543_a2": {
+   "ar": "قالب كيك",
+   "en": "springform cake pan",
+   "hi": "केक का सांचा"
+  },
   "home.living.ru_0041": {
    "ar": "غرفة المعيشة",
    "en": "living room",
@@ -2765,6 +2831,11 @@
    "en": "healthy left ear",
    "hi": "स्वस्थ बायाँ कान"
   },
+  "life.body_health.ru_6042_a1": {
+   "ar": "طرف أنف حساس",
+   "en": "sensitive nose tip",
+   "hi": "संवेदनशील नाक नोक"
+  },
   "life.body_health.ru_6044_a1": {
    "ar": "راحة يد مفتوحة",
    "en": "open palm",
@@ -2794,10 +2865,25 @@
    "en": "general health condition",
    "hi": "सामान्य स्वास्थ्य स्थिति"
   },
+  "life.body_health.ru_6050_a1": {
+   "ar": "ذراع قوية صحية",
+   "en": "strong healthy arm",
+   "hi": "मज़बूत स्वस्थ हाथ"
+  },
+  "life.body_health.ru_6051_a1": {
+   "ar": "نبض هادئ طبيعي",
+   "en": "calm normal pulse",
+   "hi": "शांत सामान्य नाड़ी"
+  },
   "life.body_health.ru_6908_a1": {
    "ar": "داخل الفم",
    "en": "inside of mouth",
    "hi": "मुँह के अंदर"
+  },
+  "life.clothing.ru_0225": {
+   "ar": "قميص",
+   "en": "t shirt",
+   "hi": "टी शर्ट"
   },
   "life.clothing.ru_0226": {
    "ar": "ملابس",
@@ -2854,6 +2940,11 @@
    "en": "long trousers",
    "hi": "लंबी पतलून"
   },
+  "life.clothing.ru_0940_a1": {
+   "ar": "حذاء جلدي",
+   "en": "leather shoe",
+   "hi": "चमड़े का जूता"
+  },
   "life.clothing.ru_0941_a1": {
    "ar": "جورب قطني",
    "en": "cotton sock",
@@ -2884,10 +2975,20 @@
    "en": "short skirt",
    "hi": "छोटी स्कर्ट"
   },
+  "life.clothing.ru_0947_a1": {
+   "ar": "قميص رياضي",
+   "en": "sports t shirt",
+   "hi": "स्पोर्ट्स टी शर्ट"
+  },
   "life.clothing.ru_0948_a1": {
    "ar": "ملابس يومية",
    "en": "casual clothes",
    "hi": "आम कपड़े"
+  },
+  "life.clothing.ru_1001_a2": {
+   "ar": "سترة دافئة",
+   "en": "warm sweater",
+   "hi": "गर्म स्वेटर"
   },
   "life.clothing.ru_1002_a2": {
    "ar": "وشاح صوفي",
@@ -2929,10 +3030,20 @@
    "en": "silk tie",
    "hi": "रेशमी टाई"
   },
+  "life.clothing.ru_2577_a1": {
+   "ar": "سترة دافئة ناعمة",
+   "en": "warm soft sweater",
+   "hi": "गर्म मुलायम स्वेटर"
+  },
   "life.clothing.ru_2578_a1": {
    "ar": "قميص خفيف واسع",
    "en": "light loose shirt",
    "hi": "हल्की ढीली शर्ट"
+  },
+  "life.clothing.ru_2641_a2": {
+   "ar": "سترة صوفية سميكة",
+   "en": "thick wool sweater",
+   "hi": "मोटा ऊनी स्वेटर"
   },
   "life.clothing.ru_6026_a1": {
    "ar": "قميص أبيض رسمي",
@@ -2967,15 +3078,30 @@
    "en": "comfortable casual clothes",
    "hi": "आरामदायक आम कपड़े"
   },
+  "life.clothing.ru_6037_a1": {
+   "ar": "سترة دافئة ناعمة",
+   "en": "warm soft sweater",
+   "hi": "गर्म मुलायम स्वेटर"
+  },
   "life.clothing.ru_6038_a1": {
    "ar": "قميص خفيف واسع",
    "en": "light loose shirt",
    "hi": "हल्की ढीली शर्ट"
   },
+  "life.family_traits.ru_0301": {
+   "ar": "ابن العم",
+   "en": "cousin",
+   "hi": "चचेरा भाई"
+  },
   "life.family_traits.ru_0306": {
    "ar": "مجتهد",
    "en": "hardworking",
    "hi": "मेहनती"
+  },
+  "life.family_traits.ru_0308": {
+   "ar": "حفيد",
+   "en": "grandson",
+   "hi": "पोता"
   },
   "life.family_traits.ru_0360": {
    "ar": "ودود",
@@ -3011,6 +3137,21 @@
    "en": "only son",
    "hi": "इकलौता बेटा"
   },
+  "life.family_traits.ru_0966_a1": {
+   "ar": "ابنة صغرى",
+   "en": "younger daughter",
+   "hi": "छोटी बेटी"
+  },
+  "life.family_traits.ru_0967_a1": {
+   "ar": "جد طيب",
+   "en": "kind grandfather",
+   "hi": "दयालु दादाजी"
+  },
+  "life.family_traits.ru_0968_a1": {
+   "ar": "جدة طيبة",
+   "en": "kind grandmother",
+   "hi": "दयालु दादीजी"
+  },
   "life.family_traits.ru_0969_a1": {
    "ar": "طفل صغير",
    "en": "small child",
@@ -3020,6 +3161,16 @@
    "ar": "صديق مقرب",
    "en": "close friend",
    "hi": "करीबी दोस्त"
+  },
+  "life.family_traits.ru_1021_a2": {
+   "ar": "عم",
+   "en": "uncle",
+   "hi": "चाचा"
+  },
+  "life.family_traits.ru_1023_a2": {
+   "ar": "ابن عم",
+   "en": "cousin",
+   "hi": "चचेरा भाई"
   },
   "life.family_traits.ru_1024_a2": {
    "ar": "جار قريب",
@@ -3045,6 +3196,11 @@
    "en": "very hardworking",
    "hi": "बहुत मेहनती"
   },
+  "life.family_traits.ru_1029_a2": {
+   "ar": "حفيد صغير",
+   "en": "little grandson",
+   "hi": "छोटा पोता"
+  },
   "life.family_traits.ru_1030_a2": {
    "ar": "طيب القلب",
    "en": "good-natured",
@@ -3054,6 +3210,296 @@
    "ar": "عائلة كبيرة سعيدة",
    "en": "big happy family",
    "hi": "बड़ा खुशहाल परिवार"
+  },
+  "life.family_traits.ru_2675_a2": {
+   "ar": "حفيدة صغيرة محبوبة",
+   "en": "beloved little granddaughter",
+   "hi": "प्यारी छोटी पोती"
+  },
+  "life.family_traits.ru_6052_a1": {
+   "ar": "عائلة صغيرة ودودة",
+   "en": "friendly small family",
+   "hi": "मिलनसार छोटा परिवार"
+  },
+  "life.family_traits.ru_6054_a1": {
+   "ar": "أب كريم حكيم",
+   "en": "generous wise father",
+   "hi": "उदार बुद्धिमान पिता"
+  },
+  "life.family_traits.ru_6055_a1": {
+   "ar": "أخ أكبر محبوب",
+   "en": "beloved older brother",
+   "hi": "प्यारा बड़ा भाई"
+  },
+  "life.family_traits.ru_6056_a1": {
+   "ar": "أخت صغرى محبوبة",
+   "en": "beloved younger sister",
+   "hi": "प्यारी छोटी बहन"
+  },
+  "life.family_traits.ru_6057_a1": {
+   "ar": "ابن وحيد محبوب",
+   "en": "only beloved son",
+   "hi": "इकलौता प्यारा बेटा"
+  },
+  "life.family_traits.ru_6058_a1": {
+   "ar": "ابنة صغيرة محبوبة",
+   "en": "beloved little daughter",
+   "hi": "प्यारी छोटी बेटी"
+  },
+  "life.family_traits.ru_6059_a1": {
+   "ar": "جد طيب لطيف",
+   "en": "kind gentle grandfather",
+   "hi": "दयालु विनम्र दादाजी"
+  },
+  "life.family_traits.ru_6060_a1": {
+   "ar": "جدة لطيفة محبوبة",
+   "en": "gentle beloved grandmother",
+   "hi": "प्यारी सौम्य दादीजी"
+  },
+  "life.family_traits.ru_6061_a1": {
+   "ar": "طفل صغير مرح",
+   "en": "cheerful little child",
+   "hi": "हंसमुख छोटा बच्चा"
+  },
+  "life.family_traits.ru_6062_a1": {
+   "ar": "صديق مخلص مقرب",
+   "en": "loyal close friend",
+   "hi": "वफादार करीबी दोस्त"
+  },
+  "life.family_traits.ru_6063_a1": {
+   "ar": "عائلة كبيرة سعيدة",
+   "en": "big happy family",
+   "hi": "बड़ा खुशहाल परिवार"
+  },
+  "life.family_traits.ru_6064_a1": {
+   "ar": "صديقة طيبة مخلصة",
+   "en": "kind loyal friend",
+   "hi": "दयालु वफादार सहेली"
+  },
+  "life.family_traits.ru_6917_a1": {
+   "ar": "عائلة صغيرة متماسكة",
+   "en": "close small family",
+   "hi": "एकजुट छोटा परिवार"
+  },
+  "life.family_traits.ru_6924_a1": {
+   "ar": "جد طيب لطيف",
+   "en": "kind gentle grandfather",
+   "hi": "दयालु विनम्र दादाजी"
+  },
+  "life.family_traits.ru_6925_a1": {
+   "ar": "جدة لطيفة محبوبة",
+   "en": "gentle beloved grandmother",
+   "hi": "प्यारी सौम्य दादीजी"
+  },
+  "life.family_traits.ru_6928_a1": {
+   "ar": "عائلة كبيرة سعيدة",
+   "en": "big happy family",
+   "hi": "बड़ा खुशहाल परिवार"
+  },
+  "life.food_drink.ru_0198": {
+   "ar": "بيضة",
+   "en": "egg",
+   "hi": "अंडा"
+  },
+  "life.food_drink.ru_0201": {
+   "ar": "لحم",
+   "en": "meat",
+   "hi": "मांस"
+  },
+  "life.food_drink.ru_0260": {
+   "ar": "زبادي",
+   "en": "yogurt",
+   "hi": "दही"
+  },
+  "life.food_drink.ru_0263": {
+   "ar": "زيتون",
+   "en": "olives",
+   "hi": "जैतून"
+  },
+  "life.food_drink.ru_0266": {
+   "ar": "عصير فواكه",
+   "en": "fruit juice",
+   "hi": "फलों का रस"
+  },
+  "life.food_drink.ru_0319": {
+   "ar": "عصيدة",
+   "en": "porridge",
+   "hi": "दलिया"
+  },
+  "life.food_drink.ru_0324": {
+   "ar": "شوكولاتة",
+   "en": "chocolate",
+   "hi": "चॉकलेट"
+  },
+  "life.food_drink.ru_0325": {
+   "ar": "زيت زيتون",
+   "en": "olive oil",
+   "hi": "जैतून का तेल"
+  },
+  "life.food_drink.ru_0326": {
+   "ar": "لذيذ",
+   "en": "delicious",
+   "hi": "स्वादिष्ट"
+  },
+  "life.food_drink.ru_0916_a1": {
+   "ar": "مياه معدنية",
+   "en": "mineral water",
+   "hi": "मिनरल वाटर"
+  },
+  "life.food_drink.ru_0917_a1": {
+   "ar": "خبز طازج",
+   "en": "fresh bread",
+   "hi": "ताज़ी रोटी"
+  },
+  "life.food_drink.ru_0918_a1": {
+   "ar": "حليب كامل الدسم",
+   "en": "whole milk",
+   "hi": "फुल क्रीम दूध"
+  },
+  "life.food_drink.ru_0919_a1": {
+   "ar": "جبن طري",
+   "en": "soft cheese",
+   "hi": "नरम पनीर"
+  },
+  "life.food_drink.ru_0920_a1": {
+   "ar": "بيضة مسلوقة",
+   "en": "boiled egg",
+   "hi": "उबला अंडा"
+  },
+  "life.food_drink.ru_0921_a1": {
+   "ar": "شاي دافئ",
+   "en": "warm tea",
+   "hi": "गर्म चाय"
+  },
+  "life.food_drink.ru_0922_a1": {
+   "ar": "قهوة سوداء",
+   "en": "black coffee",
+   "hi": "ब्लैक कॉफ़ी"
+  },
+  "life.food_drink.ru_0923_a1": {
+   "ar": "لحم مشوي",
+   "en": "roasted meat",
+   "hi": "भुना मांस"
+  },
+  "life.food_drink.ru_0924_a1": {
+   "ar": "صدر دجاج",
+   "en": "chicken breast",
+   "hi": "चिकन ब्रेस्ट"
+  },
+  "life.food_drink.ru_0925_a1": {
+   "ar": "سمك طازج",
+   "en": "fresh fish",
+   "hi": "ताज़ी मछली"
+  },
+  "life.food_drink.ru_0926_a1": {
+   "ar": "حساء ساخن",
+   "en": "hot soup",
+   "hi": "गर्म सूप"
+  },
+  "life.food_drink.ru_0981_a2": {
+   "ar": "زبدة طبيعية",
+   "en": "natural butter",
+   "hi": "प्राकृतिक मक्खन"
+  },
+  "life.food_drink.ru_0982_a2": {
+   "ar": "زبادي طبيعي",
+   "en": "plain yogurt",
+   "hi": "सादा दही"
+  },
+  "life.food_drink.ru_0983_a2": {
+   "ar": "عسل زهور",
+   "en": "flower honey",
+   "hi": "फूलों का शहद"
+  },
+  "life.food_drink.ru_0984_a2": {
+   "ar": "مربى فواكه",
+   "en": "fruit jam",
+   "hi": "फलों का जैम"
+  },
+  "life.food_drink.ru_0985_a2": {
+   "ar": "زيتون أسود",
+   "en": "black olives",
+   "hi": "काले जैतून"
+  },
+  "life.food_drink.ru_0986_a2": {
+   "ar": "سلطة خضار",
+   "en": "vegetable salad",
+   "hi": "सब्ज़ी सलाद"
+  },
+  "life.food_drink.ru_0987_a2": {
+   "ar": "معكرونة مسلوقة",
+   "en": "boiled pasta",
+   "hi": "उबला पास्ता"
+  },
+  "life.food_drink.ru_0988_a2": {
+   "ar": "عصير برتقال",
+   "en": "orange juice",
+   "hi": "संतरे का रस"
+  },
+  "life.food_drink.ru_0989_a2": {
+   "ar": "إفطار الصباح",
+   "en": "morning breakfast",
+   "hi": "सुबह का नाश्ता"
+  },
+  "life.food_drink.ru_0990_a2": {
+   "ar": "عشاء المساء",
+   "en": "evening dinner",
+   "hi": "रात का खाना"
+  },
+  "life.food_drink.ru_6000_a1": {
+   "ar": "مياه معدنية نقية",
+   "en": "pure mineral water",
+   "hi": "शुद्ध मिनरल वाटर"
+  },
+  "life.food_drink.ru_6002_a1": {
+   "ar": "حليب طازج كامل",
+   "en": "fresh whole milk",
+   "hi": "ताज़ा पूरा दूध"
+  },
+  "life.food_drink.ru_6003_a1": {
+   "ar": "جبن طري ناعم",
+   "en": "soft tender cheese",
+   "hi": "नरम कोमल पनीर"
+  },
+  "life.food_drink.ru_6006_a1": {
+   "ar": "قهوة سوداء قوية",
+   "en": "strong black coffee",
+   "hi": "तेज़ ब्लैक कॉफ़ी"
+  },
+  "life.food_drink.ru_6008_a1": {
+   "ar": "صدر دجاج طري",
+   "en": "tender chicken breast",
+   "hi": "नरम चिकन ब्रेस्ट"
+  },
+  "life.food_drink.ru_6009_a1": {
+   "ar": "سمك بحر طازج",
+   "en": "fresh sea fish",
+   "hi": "ताज़ी समुद्री मछली"
+  },
+  "life.food_drink.ru_6010_a1": {
+   "ar": "حساء منزلي ساخن",
+   "en": "hot homemade soup",
+   "hi": "गर्म घरेलू सूप"
+  },
+  "life.produce.ru_0183": {
+   "ar": "تفاحة",
+   "en": "apple",
+   "hi": "सेब"
+  },
+  "life.produce.ru_0184": {
+   "ar": "موزة",
+   "en": "banana",
+   "hi": "केला"
+  },
+  "life.produce.ru_0185": {
+   "ar": "برتقالة",
+   "en": "orange",
+   "hi": "संतरा"
+  },
+  "life.produce.ru_0255": {
+   "ar": "فلفل",
+   "en": "pepper",
+   "hi": "मिर्च"
   }
  },
  "items": {
@@ -4353,9 +4799,12 @@
   "life.food_drink.spicy": "острый",
   "life.food_drink.tea": "чай",
   "life.food_drink.water": "вода",
+  "life.greetings_manners.answer": "ответ",
   "life.greetings_manners.apologize": "извиняться",
   "life.greetings_manners.apology": "извинение",
   "life.greetings_manners.bye": "пока",
+  "life.greetings_manners.considerate": "деликатный",
+  "life.greetings_manners.courteous": "обходительный",
   "life.greetings_manners.dear": "дорогой",
   "life.greetings_manners.evening": "добрый вечер",
   "life.greetings_manners.excuse": "извинять",
@@ -4365,15 +4814,23 @@
   "life.greetings_manners.goodbye": "до свидания",
   "life.greetings_manners.hello": "здравствуйте",
   "life.greetings_manners.hi": "привет",
+  "life.greetings_manners.hospitality": "гостеприимство",
+  "life.greetings_manners.inquire": "осведомляться",
   "life.greetings_manners.invite": "приглашать",
   "life.greetings_manners.later": "позже",
+  "life.greetings_manners.listen": "слушать",
   "life.greetings_manners.manners": "манеры",
   "life.greetings_manners.morning": "доброе утро",
   "life.greetings_manners.okay": "ладно",
   "life.greetings_manners.pardon": "простите",
   "life.greetings_manners.please": "пожалуйста",
+  "life.greetings_manners.polite": "вежливый",
+  "life.greetings_manners.reply": "отвечать",
+  "life.greetings_manners.respect": "уважение к людям",
+  "life.greetings_manners.respond": "откликаться",
   "life.greetings_manners.sir": "господин",
   "life.greetings_manners.sorry": "извините",
+  "life.greetings_manners.speak": "говорить",
   "life.greetings_manners.thank": "благодарить",
   "life.greetings_manners.thanks": "благодарю",
   "life.greetings_manners.welcome": "добро пожаловать",
@@ -5178,33 +5635,52 @@
   "study.core_verbs.adapt": "адаптироваться",
   "study.core_verbs.advise": "советовать",
   "study.core_verbs.analyze": "анализировать",
+  "study.core_verbs.assess": "оценивать",
+  "study.core_verbs.audit": "проверять отчётность",
+  "study.core_verbs.automate": "автоматизировать",
   "study.core_verbs.build": "строить",
   "study.core_verbs.choose": "выбирать",
+  "study.core_verbs.clarify": "уточнять",
   "study.core_verbs.close": "закрывать",
+  "study.core_verbs.coach": "тренировать",
   "study.core_verbs.collaborate": "сотрудничать",
   "study.core_verbs.come": "приходить",
   "study.core_verbs.compare": "сравнивать",
+  "study.core_verbs.compile": "составлять",
   "study.core_verbs.consult": "консультироваться",
+  "study.core_verbs.critique": "рецензировать",
+  "study.core_verbs.debug": "отлаживать",
+  "study.core_verbs.delegate": "делегировать",
+  "study.core_verbs.deploy": "развёртывать",
   "study.core_verbs.design": "проектировать",
+  "study.core_verbs.draft": "составлять черновик",
   "study.core_verbs.drink": "пить",
   "study.core_verbs.eat": "есть",
+  "study.core_verbs.evaluate": "оценивать результат",
   "study.core_verbs.explain": "объяснять",
   "study.core_verbs.finish": "заканчивать",
   "study.core_verbs.forget": "забывать",
   "study.core_verbs.go": "идти",
   "study.core_verbs.help": "помогать",
   "study.core_verbs.improve": "улучшать",
+  "study.core_verbs.innovate": "внедрять новое",
   "study.core_verbs.know": "знать",
   "study.core_verbs.learn": "учиться",
   "study.core_verbs.listen": "слышать",
+  "study.core_verbs.mentor": "наставлять",
+  "study.core_verbs.monitor": "контролировать",
   "study.core_verbs.open": "открывать",
+  "study.core_verbs.optimize": "оптимизировать",
   "study.core_verbs.organize": "организовывать",
+  "study.core_verbs.pilot": "запускать пилотно",
   "study.core_verbs.play": "играть",
   "study.core_verbs.present": "представлять",
   "study.core_verbs.read": "читать",
+  "study.core_verbs.refine": "совершенствовать",
   "study.core_verbs.remember": "помнить",
   "study.core_verbs.research": "исследовать",
   "study.core_verbs.resolve": "решать",
+  "study.core_verbs.revise": "пересматривать",
   "study.core_verbs.ru_0406": "делать",
   "study.core_verbs.ru_0465": "давать",
   "study.core_verbs.ru_0466": "брать",
@@ -5241,6 +5717,7 @@
   "study.core_verbs.think": "думать",
   "study.core_verbs.try": "стараться",
   "study.core_verbs.understand": "понимать",
+  "study.core_verbs.validate": "проверять достоверность",
   "study.core_verbs.write": "писать",
   "study.documents.address": "адрес",
   "study.documents.application_form": "заявление",
@@ -5302,20 +5779,30 @@
   "study.grammar_links.besides": "кроме того",
   "study.grammar_links.between": "между",
   "study.grammar_links.but": "но",
+  "study.grammar_links.during": "во время",
+  "study.grammar_links.eventually": "в конце концов",
+  "study.grammar_links.finally": "наконец",
+  "study.grammar_links.first": "сначала",
+  "study.grammar_links.firstly": "во-первых",
+  "study.grammar_links.formerly": "прежде",
   "study.grammar_links.he": "он",
   "study.grammar_links.here": "здесь",
   "study.grammar_links.however": "однако",
   "study.grammar_links.in": "в",
   "study.grammar_links.indeed": "действительно",
   "study.grammar_links.instead": "вместо этого",
+  "study.grammar_links.meanwhile": "тем временем",
   "study.grammar_links.moreover": "более того",
   "study.grammar_links.never": "никогда",
+  "study.grammar_links.next": "следующий",
   "study.grammar_links.now": "сейчас",
   "study.grammar_links.often": "часто",
   "study.grammar_links.on": "на",
   "study.grammar_links.or": "или",
   "study.grammar_links.otherwise": "иначе",
   "study.grammar_links.plus": "плюс",
+  "study.grammar_links.previously": "ранее",
+  "study.grammar_links.quickly": "быстро",
   "study.grammar_links.rather": "скорее",
   "study.grammar_links.ru_0411": "этот",
   "study.grammar_links.ru_0412": "тот",
@@ -5361,6 +5848,7 @@
   "study.grammar_links.ru_2807_a1": "довольно рано утром",
   "study.grammar_links.ru_2872_a2": "также как примере",
   "study.grammar_links.she": "она",
+  "study.grammar_links.since": "с тех пор как",
   "study.grammar_links.slowly": "медленно",
   "study.grammar_links.sometimes": "иногда",
   "study.grammar_links.still": "всё ещё",
@@ -5371,10 +5859,15 @@
   "study.grammar_links.though": "впрочем",
   "study.grammar_links.thus": "таким образом",
   "study.grammar_links.together": "вместе",
+  "study.grammar_links.ultimately": "в конечном счёте",
   "study.grammar_links.under": "под",
   "study.grammar_links.unless": "если только не",
+  "study.grammar_links.until": "пока не",
   "study.grammar_links.w_i": "я",
   "study.grammar_links.we": "мы",
+  "study.grammar_links.when": "когда",
+  "study.grammar_links.whenever": "всякий раз когда",
+  "study.grammar_links.while": "в то время как",
   "study.grammar_links.yet": "пока",
   "study.grammar_links.you": "ты",
   "study.language_learning.accent": "акцент",
@@ -5476,13 +5969,19 @@
   "study.numbers_time.era": "эра",
   "study.numbers_time.evening": "вечер",
   "study.numbers_time.hour": "час",
+  "study.numbers_time.interval": "интервал",
   "study.numbers_time.midnight": "полночь",
+  "study.numbers_time.milestone": "веха",
   "study.numbers_time.millennium": "тысячелетие",
   "study.numbers_time.minute": "минута",
   "study.numbers_time.month": "месяц",
   "study.numbers_time.morning": "утро",
   "study.numbers_time.night": "ночь",
   "study.numbers_time.one": "один",
+  "study.numbers_time.overdue": "просроченный",
+  "study.numbers_time.period": "период",
+  "study.numbers_time.phase": "фаза",
+  "study.numbers_time.quarter": "квартал",
   "study.numbers_time.ru_0386": "два",
   "study.numbers_time.ru_0387": "три",
   "study.numbers_time.ru_0388": "четыре",
@@ -5521,11 +6020,19 @@
   "study.numbers_time.ru_2781_a1": "выходной день отдыха",
   "study.numbers_time.ru_7106_a1": "выходной день отдых",
   "study.numbers_time.second": "секунда",
+  "study.numbers_time.semester": "семестр",
+  "study.numbers_time.stage": "этап",
   "study.numbers_time.ten": "десять",
   "study.numbers_time.thousand": "тысяча",
+  "study.numbers_time.time": "время",
+  "study.numbers_time.timeline": "хронология событий",
+  "study.numbers_time.timer": "таймер",
+  "study.numbers_time.timetable": "расписание",
+  "study.numbers_time.timezone": "часовой пояс",
   "study.numbers_time.today": "сегодня",
   "study.numbers_time.tomorrow": "завтра",
   "study.numbers_time.week": "неделя",
+  "study.numbers_time.winter": "зима",
   "study.numbers_time.year": "год",
   "study.numbers_time.yesterday": "вчера",
   "study.numbers_time.zero": "ноль",
@@ -5709,6 +6216,7 @@
   "study.polite_phrases.no": "нет",
   "study.polite_phrases.no_problem": "нет проблем",
   "study.polite_phrases.no_worries": "не беспокойтесь",
+  "study.polite_phrases.pardon_me": "простите меня",
   "study.polite_phrases.please": "будьте добры",
   "study.polite_phrases.ru_0427": "до свидания",
   "study.polite_phrases.ru_0428": "добро пожаловать",
@@ -12441,9 +12949,12 @@
   "life.food_drink.spicy": "B2",
   "life.food_drink.tea": "A1",
   "life.food_drink.water": "A1",
+  "life.greetings_manners.answer": "B1",
   "life.greetings_manners.apologize": "A1",
   "life.greetings_manners.apology": "A2",
   "life.greetings_manners.bye": "A1",
+  "life.greetings_manners.considerate": "B1",
+  "life.greetings_manners.courteous": "B1",
   "life.greetings_manners.dear": "A1",
   "life.greetings_manners.evening": "A2",
   "life.greetings_manners.excuse": "A2",
@@ -12453,15 +12964,23 @@
   "life.greetings_manners.goodbye": "A1",
   "life.greetings_manners.hello": "A1",
   "life.greetings_manners.hi": "A1",
+  "life.greetings_manners.hospitality": "B1",
+  "life.greetings_manners.inquire": "B1",
   "life.greetings_manners.invite": "A1",
   "life.greetings_manners.later": "A2",
+  "life.greetings_manners.listen": "B1",
   "life.greetings_manners.manners": "A2",
   "life.greetings_manners.morning": "A2",
   "life.greetings_manners.okay": "A2",
   "life.greetings_manners.pardon": "A2",
   "life.greetings_manners.please": "A1",
+  "life.greetings_manners.polite": "B1",
+  "life.greetings_manners.reply": "B1",
+  "life.greetings_manners.respect": "B1",
+  "life.greetings_manners.respond": "B1",
   "life.greetings_manners.sir": "A1",
   "life.greetings_manners.sorry": "A1",
+  "life.greetings_manners.speak": "B1",
   "life.greetings_manners.thank": "A2",
   "life.greetings_manners.thanks": "A1",
   "life.greetings_manners.welcome": "A1",
@@ -13266,33 +13785,52 @@
   "study.core_verbs.adapt": "B2",
   "study.core_verbs.advise": "B2",
   "study.core_verbs.analyze": "B2",
+  "study.core_verbs.assess": "B2",
+  "study.core_verbs.audit": "B2",
+  "study.core_verbs.automate": "B2",
   "study.core_verbs.build": "B2",
   "study.core_verbs.choose": "B1",
+  "study.core_verbs.clarify": "B2",
   "study.core_verbs.close": "A2",
+  "study.core_verbs.coach": "B2",
   "study.core_verbs.collaborate": "B2",
   "study.core_verbs.come": "A1",
   "study.core_verbs.compare": "B2",
+  "study.core_verbs.compile": "B2",
   "study.core_verbs.consult": "B2",
+  "study.core_verbs.critique": "B2",
+  "study.core_verbs.debug": "B2",
+  "study.core_verbs.delegate": "B2",
+  "study.core_verbs.deploy": "B2",
   "study.core_verbs.design": "B2",
+  "study.core_verbs.draft": "B2",
   "study.core_verbs.drink": "A1",
   "study.core_verbs.eat": "A1",
+  "study.core_verbs.evaluate": "B2",
   "study.core_verbs.explain": "B1",
   "study.core_verbs.finish": "B1",
   "study.core_verbs.forget": "B1",
   "study.core_verbs.go": "A1",
   "study.core_verbs.help": "A2",
   "study.core_verbs.improve": "B2",
+  "study.core_verbs.innovate": "B2",
   "study.core_verbs.know": "A2",
   "study.core_verbs.learn": "A2",
   "study.core_verbs.listen": "A1",
+  "study.core_verbs.mentor": "B2",
+  "study.core_verbs.monitor": "B2",
   "study.core_verbs.open": "A2",
+  "study.core_verbs.optimize": "B2",
   "study.core_verbs.organize": "B2",
+  "study.core_verbs.pilot": "B2",
   "study.core_verbs.play": "B2",
   "study.core_verbs.present": "B2",
   "study.core_verbs.read": "A1",
+  "study.core_verbs.refine": "B2",
   "study.core_verbs.remember": "B1",
   "study.core_verbs.research": "B2",
   "study.core_verbs.resolve": "B2",
+  "study.core_verbs.revise": "B2",
   "study.core_verbs.ru_0406": "A1",
   "study.core_verbs.ru_0465": "A2",
   "study.core_verbs.ru_0466": "A2",
@@ -13329,6 +13867,7 @@
   "study.core_verbs.think": "B1",
   "study.core_verbs.try": "B1",
   "study.core_verbs.understand": "A2",
+  "study.core_verbs.validate": "B2",
   "study.core_verbs.write": "A1",
   "study.documents.address": "B1",
   "study.documents.application_form": "B1",
@@ -13390,20 +13929,30 @@
   "study.grammar_links.besides": "B2",
   "study.grammar_links.between": "B2",
   "study.grammar_links.but": "A1",
+  "study.grammar_links.during": "B2",
+  "study.grammar_links.eventually": "B2",
+  "study.grammar_links.finally": "B2",
+  "study.grammar_links.first": "B2",
+  "study.grammar_links.firstly": "B2",
+  "study.grammar_links.formerly": "B2",
   "study.grammar_links.he": "B2",
   "study.grammar_links.here": "A1",
   "study.grammar_links.however": "B1",
   "study.grammar_links.in": "B2",
   "study.grammar_links.indeed": "B2",
   "study.grammar_links.instead": "B2",
+  "study.grammar_links.meanwhile": "B2",
   "study.grammar_links.moreover": "B2",
   "study.grammar_links.never": "B2",
+  "study.grammar_links.next": "B2",
   "study.grammar_links.now": "A1",
   "study.grammar_links.often": "B2",
   "study.grammar_links.on": "B2",
   "study.grammar_links.or": "A1",
   "study.grammar_links.otherwise": "B2",
   "study.grammar_links.plus": "B2",
+  "study.grammar_links.previously": "B2",
+  "study.grammar_links.quickly": "B2",
   "study.grammar_links.rather": "B2",
   "study.grammar_links.ru_0411": "A1",
   "study.grammar_links.ru_0412": "A1",
@@ -13449,6 +13998,7 @@
   "study.grammar_links.ru_2807_a1": "B2",
   "study.grammar_links.ru_2872_a2": "B2",
   "study.grammar_links.she": "B2",
+  "study.grammar_links.since": "B2",
   "study.grammar_links.slowly": "B2",
   "study.grammar_links.sometimes": "B2",
   "study.grammar_links.still": "B2",
@@ -13459,10 +14009,15 @@
   "study.grammar_links.though": "B2",
   "study.grammar_links.thus": "B2",
   "study.grammar_links.together": "B2",
+  "study.grammar_links.ultimately": "B2",
   "study.grammar_links.under": "B2",
   "study.grammar_links.unless": "B2",
+  "study.grammar_links.until": "B2",
   "study.grammar_links.w_i": "B2",
   "study.grammar_links.we": "B2",
+  "study.grammar_links.when": "B2",
+  "study.grammar_links.whenever": "B2",
+  "study.grammar_links.while": "B2",
   "study.grammar_links.yet": "B2",
   "study.grammar_links.you": "B2",
   "study.language_learning.accent": "B1",
@@ -13564,13 +14119,19 @@
   "study.numbers_time.era": "B2",
   "study.numbers_time.evening": "B1",
   "study.numbers_time.hour": "A1",
+  "study.numbers_time.interval": "B2",
   "study.numbers_time.midnight": "B2",
+  "study.numbers_time.milestone": "B2",
   "study.numbers_time.millennium": "B2",
   "study.numbers_time.minute": "A2",
   "study.numbers_time.month": "A2",
   "study.numbers_time.morning": "A2",
   "study.numbers_time.night": "B1",
   "study.numbers_time.one": "A1",
+  "study.numbers_time.overdue": "B2",
+  "study.numbers_time.period": "B2",
+  "study.numbers_time.phase": "B2",
+  "study.numbers_time.quarter": "B2",
   "study.numbers_time.ru_0386": "A1",
   "study.numbers_time.ru_0387": "A1",
   "study.numbers_time.ru_0388": "A1",
@@ -13609,11 +14170,19 @@
   "study.numbers_time.ru_2781_a1": "B2",
   "study.numbers_time.ru_7106_a1": "B2",
   "study.numbers_time.second": "B1",
+  "study.numbers_time.semester": "B2",
+  "study.numbers_time.stage": "B2",
   "study.numbers_time.ten": "A1",
   "study.numbers_time.thousand": "B2",
+  "study.numbers_time.time": "B2",
+  "study.numbers_time.timeline": "B2",
+  "study.numbers_time.timer": "B2",
+  "study.numbers_time.timetable": "B2",
+  "study.numbers_time.timezone": "B2",
   "study.numbers_time.today": "A1",
   "study.numbers_time.tomorrow": "A1",
   "study.numbers_time.week": "A2",
+  "study.numbers_time.winter": "B2",
   "study.numbers_time.year": "A2",
   "study.numbers_time.yesterday": "A1",
   "study.numbers_time.zero": "B2",
@@ -13797,6 +14366,7 @@
   "study.polite_phrases.no": "A1",
   "study.polite_phrases.no_problem": "B2",
   "study.polite_phrases.no_worries": "B2",
+  "study.polite_phrases.pardon_me": "B2",
   "study.polite_phrases.please": "A1",
   "study.polite_phrases.ru_0427": "A1",
   "study.polite_phrases.ru_0428": "A1",
