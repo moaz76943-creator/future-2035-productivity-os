@@ -7,10 +7,22 @@
   "reason": "not in Deva script",
   "word": "सिरруवा"
  },
+ "home.colors.aquamarine": "एक्वामरिन",
+ "home.colors.auburn": "रातो खैरो",
+ "home.colors.cerulean": "आकाशी",
+ "home.colors.garnet": "गार्नेट",
+ "home.colors.magenta": "म्याजेन्टा",
+ "home.colors.malachite": "मालाकाइट",
  "home.colors.maroon": {
   "reason": "not in Deva script",
   "word": "मroon"
  },
+ "home.colors.ochre": "गेरु",
+ "home.colors.periwinkle": "निलो बैजनी",
+ "home.colors.saffron": "केसरी",
+ "home.colors.sepia": "सेपिया",
+ "home.colors.umber": "अम्बर",
+ "home.colors.vermilion": "सिन्दूर",
  "home.electronics.power_bank": "पावर बैंक",
  "home.garden_clean.clothespin": {
   "reason": "latin letters in a non-Latin script",
@@ -32,14 +44,20 @@
   "reason": "not in Deva script",
   "word": "कुי्नु"
  },
+ "life.clothing.abaya": "अबाया",
+ "life.clothing.kaftan": "काफ्तान",
+ "life.clothing.kurta": "कुर्ता",
  "life.clothing.pajamas": {
   "reason": "not in Deva script",
   "word": "पジャमा"
  },
+ "life.clothing.poncho": "पोन्चो",
+ "life.clothing.saree": "साडी",
  "life.clothing.sleeve": {
   "reason": "not in Deva script",
   "word": "बाะला"
  },
+ "life.clothing.thobe": "थोब",
  "life.family_traits.cheerful": {
   "reason": "not in Deva script",
   "word": "हร्ीलो"
@@ -57,6 +75,9 @@
   "word": "मुmла"
  },
  "life.shopping.credit_card": "क्रेडिट कार्ड",
+ "study.calendar.equinox": "विषुव",
+ "study.calendar.solstice": "अयनान्त",
+ "study.math.perpendicular": "लम्ब",
  "study.office_tech.mouse": {
   "reason": "not in Deva script",
   "word": "माus"
@@ -82,6 +103,13 @@
   "word": "हвеल"
  },
  "world.buildings_places.bank": "बैंक",
+ "world.directions.concentric": "समकेन्द्रित",
+ "world.directions.intersecting": "काट्ने",
+ "world.directions.latitude": "अक्षांश",
+ "world.directions.longitude": "देशान्तर",
+ "world.directions.perpendicular": "लम्ब",
+ "world.directions.vector": "सदिश",
+ "world.directions.zenith": "शिरोबिन्दु",
  "world.jobs_sports.chef": {
   "reason": "not in Deva script",
   "word": "भान्σε"

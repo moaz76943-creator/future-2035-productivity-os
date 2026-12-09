@@ -3351,6 +3351,11 @@
   }
  },
  "home.kitchen": {
+  "air_fryer": {
+   "emoji": "🍟",
+   "en": "air fryer",
+   "note": "electric appliance that crisps food with hot air"
+  },
   "apron": {
    "ar": "مئزر مطبخ",
    "emoji": "",
@@ -3847,6 +3852,11 @@
    "emoji": "",
    "en": "tray",
    "note": ""
+  },
+  "waffle_iron": {
+   "emoji": "🧇",
+   "en": "waffle iron",
+   "note": "appliance for cooking waffle batter in a pattern"
   },
   "water_bottle": {
    "ar": "زجاجة ماء",
