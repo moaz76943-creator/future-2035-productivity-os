@@ -1,18 +1,37 @@
 {
+ "home.colors.aquamarine": "അക്വാമറൈൻ",
+ "home.colors.auburn": "ചെമ്പൻ",
+ "home.colors.garnet": "മാണിക്യച്ചുവപ്പ്",
+ "home.colors.magenta": "മജന്ത",
+ "home.colors.malachite": "മലാക്കൈറ്റ്",
+ "home.colors.ochre": "കാവി നിറം",
+ "home.colors.periwinkle": "നീല വയലറ്റ്",
  "home.colors.purple": {
   "reason": "not in Mlym script",
   "word": "ሐምራዊ"
  },
+ "home.colors.saffron": "കുങ്കുമ നിറം",
+ "home.colors.sepia": "സെപിയ",
+ "home.colors.umber": "അംബർ",
+ "home.colors.vermilion": "സിന്ദൂരം",
  "home.electronics.power_bank": "പവർ ബാങ്ക്",
  "home.kitchen.tongs": {
   "reason": "not in Mlym script",
   "word": "ચીણूकੋల്"
  },
+ "life.clothing.abaya": "അബായ",
+ "life.clothing.kaftan": "കഫ്താൻ",
+ "life.clothing.kurta": "കുർത്ത",
+ "life.clothing.poncho": "പോഞ്ചോ",
+ "life.clothing.saree": "സാരി",
  "life.shopping.credit_card": "ക്രെഡിറ്റ് കാർഡ്",
+ "study.calendar.equinox": "വിഷുവം",
+ "study.calendar.solstice": "അയനാന്തം",
  "study.grammar_links.often": {
   "reason": "not in Mlym script",
   "word": "తరచుയായി"
  },
+ "study.math.perpendicular": "ലംബം",
  "study.polite_phrases.good_evening": {
   "reason": "not in Mlym script",
   "word": "শুভ സായാഹ്നം"
@@ -38,6 +57,13 @@
   "reason": "not in Mlym script",
   "word": "തുូង്"
  },
+ "world.directions.concentric": "കേന്ദ്രീകൃതമായ",
+ "world.directions.intersecting": "ഖണ്ഡിക്കുന്ന",
+ "world.directions.latitude": "അക്ഷാംശം",
+ "world.directions.longitude": "രേഖാംശം",
+ "world.directions.perpendicular": "ലംബമായ",
+ "world.directions.vector": "സദിശം",
+ "world.directions.zenith": "ഉച്ചസ്ഥാനം",
  "world.materials_shop.invoice": {
   "reason": "not in Mlym script",
   "word": "ഇൻവോイス്"

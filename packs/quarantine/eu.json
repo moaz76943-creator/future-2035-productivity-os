@@ -1,4 +1,21 @@
 {
+ "home.colors.aquamarine": "akuamarina",
+ "home.colors.auburn": "gaztain-gorrixka",
+ "home.colors.garnet": "granatea",
+ "home.colors.magenta": "magenta",
+ "home.colors.malachite": "malakita",
+ "home.colors.ochre": "okrea",
+ "home.colors.saffron": "azafrai-kolorea",
+ "home.colors.sepia": "sepia",
+ "home.colors.umber": "umbra",
+ "home.colors.vermilion": "bermilioa",
  "life.shopping.credit_card": "kreditu-txartela",
- "world.buildings_places.bank": "banku"
+ "world.buildings_places.bank": "banku",
+ "world.directions.concentric": "kontzentrikoa",
+ "world.directions.intersecting": "ebakitzen dena",
+ "world.directions.latitude": "latitudea",
+ "world.directions.longitude": "longitudea",
+ "world.directions.perpendicular": "perpendikularra",
+ "world.directions.vector": "bektorea",
+ "world.directions.zenith": "zenita"
 }

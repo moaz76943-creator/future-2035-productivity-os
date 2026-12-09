@@ -40,6 +40,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "destul devreme dimineața"
  },
+ "v_ro_01559": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "ceașcă porțelan cafea"
+ },
  "v_ro_01602": {
   "reason": "spot-check: reviewer flagged it",
   "word": "grădină verde casă"
@@ -75,6 +79,10 @@
  "v_ro_01920": {
   "reason": "repeated word (degenerate text)",
   "word": "piper negru măcinat nou nou"
+ },
+ "v_ro_01924": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "spice aurii grâu nou"
  },
  "v_ro_01968": {
   "reason": "spot-check: reviewer flagged it",
@@ -400,6 +408,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "adverb timp acum nou nou"
  },
+ "v_ro_02341": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "prepoziție asociere cu nou"
+ },
  "v_ro_02342": {
   "reason": "repeated word (degenerate text)",
   "word": "destul aproape noi nou nou"
@@ -435,6 +447,10 @@
  "v_ro_02378": {
   "reason": "repeated word (degenerate text)",
   "word": "trandafir roșu parfumat nou nou"
+ },
+ "v_ro_02390": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "bilet valid călătorie tren"
  },
  "v_ro_02396": {
   "reason": "repeated word (degenerate text)",
@@ -503,6 +519,10 @@
  "v_ro_02474": {
   "reason": "spot-check: reviewer flagged it",
   "word": "lampă veghe blândă dormitor nou"
+ },
+ "v_ro_02480": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "canapea lungă confortabilă sufragerie"
  },
  "v_ro_02500": {
   "reason": "repeated word (degenerate text)",
@@ -847,6 +867,10 @@
  "v_ro_02634": {
   "reason": "repeated word (degenerate text)",
   "word": "scriu scrisoare scurtă prieten nou nou nou"
+ },
+ "v_ro_02636": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "ascult atent sunet slab nou"
  },
  "v_ro_02637": {
   "reason": "repeated word (degenerate text)",
@@ -2276,6 +2300,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "pară zemoasă coaptă fruct"
  },
+ "v_ro_03204": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "copil mic vesel prunc"
+ },
  "v_ro_03208": {
   "reason": "repeated word (degenerate text)",
   "word": "școală primară cartier oraș nou nou nou nou"
@@ -3084,6 +3112,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "antrenor experimentat echipă nou nou"
  },
+ "v_ro_04195": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "stadion mare urban eveniment nou"
+ },
  "v_ro_04209": {
   "reason": "repeated word (degenerate text)",
   "word": "produse diverse raft nou nou"
@@ -3131,6 +3163,10 @@
  "v_ro_04270": {
   "reason": "repeated word (degenerate text)",
   "word": "cafetieră casnică filtru cafea nou nou"
+ },
+ "v_ro_04275": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "storcător pentru fructe proaspete nou"
  },
  "v_ro_04279": {
   "reason": "spot-check: reviewer flagged it",
@@ -5208,9 +5244,17 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "frumusețe deosebită naturii"
  },
+ "v_ro_05333": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "trafic intens șosea"
+ },
  "v_ro_05410": {
   "reason": "spot-check: reviewer flagged it",
   "word": "candelabru suspendat tavan cameră"
+ },
+ "v_ro_05429": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "foarfece ascuțite grădină ramuri"
  },
  "v_ro_05432": {
   "reason": "spot-check: reviewer flagged it",
@@ -5255,6 +5299,14 @@
  "v_ro_05675": {
   "reason": "repeated word (degenerate text)",
   "word": "preș intrare intrare acasă"
+ },
+ "v_ro_05686": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "întrerupător perete lumină cameră nou"
+ },
+ "v_ro_05690": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "foarfece ascuțite grădină ramuri nou"
  },
  "v_ro_05696": {
   "reason": "repeated word (degenerate text)",
@@ -5535,6 +5587,10 @@
  "v_ro_05911": {
   "reason": "repeated word (degenerate text)",
   "word": "tai legume proaspete cină nou nou"
+ },
+ "v_ro_05914": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "apă gură revigorantă baie"
  },
  "v_ro_05916": {
   "reason": "repeated word (degenerate text)",
@@ -7300,5 +7356,9 @@
  "world.jobs_sports.ro_0709_b1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "electrician"
+ },
+ "world.materials_shop.ro_2281_a2": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "produse diverse raft"
  }
 }
