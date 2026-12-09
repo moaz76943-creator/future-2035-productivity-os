@@ -4,3 +4,6 @@
 - 12-09 11:21 task lib/features/habits/presentation/habits_screen.dart: patch did not apply: error: patch failed: lib/features/habit; _HabitRowTile shows streak but no weekly completion overview; users cannot see recent consistency at a glance.
 - 12-09 12:21 task lib/features/sounds/presentation/widgets/sound_tile.dart: patch did not apply: error: patch failed: lib/features/sound; Hard-coded padding values (6, 5) instead of Space tokens
 - 12-09 13:21 task lib/core/design_system/components/charts.dart: patch did not apply: error: patch failed: lib/core/design_sy; Hard-coded spacing values (20, 8, 3, 5, 2, 3.5, 10, 2.5) instead of Space tokens across all three chart painters
+- 12-09 14:24 task lib/features/onboarding/presentation/onboarding_screen.dart: patch did not apply: warning: recount: unexpected line: }
+
+e; Bottom row features two navigation buttons (Back + Next) with uneven spacing and alignment, resulting in a slightly cluttered control bar.
