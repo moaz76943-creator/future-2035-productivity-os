@@ -130,6 +130,7 @@
   "home.bathroom.tr_0873_b1": "خزانة رفوف حمام",
   "home.bathroom.tr_0874_b1": "مصرف أرضي",
   "home.bathroom.tr_0875_b1": "علاقة مناشف",
+  "home.bathroom.tr_0876_b1": "استحمام بماء دافئ",
   "home.bathroom.tr_1554_a2": "حوض استحمام عميق",
   "home.bedroom.bed": "سرير",
   "home.bedroom.bedsheet": "ملاءة سرير",
@@ -163,6 +164,7 @@
   "home.bedroom.tr_0758_a1": "خزانة ملابس",
   "home.bedroom.tr_0759_a1": "إضاءة ليلية",
   "home.bedroom.tr_0760_a1": "منبه رقمي",
+  "home.bedroom.tr_0761_a1": "ستارة معتمة",
   "home.bedroom.tr_0762_a1": "راحة ليلية",
   "home.bedroom.tr_0820_a2": "طاولة بجانب السرير",
   "home.bedroom.tr_0821_a2": "غطاء وسادة قطني",
@@ -182,6 +184,7 @@
   "home.bedroom.tr_0883_b1": "النوم مبكرا",
   "home.bedroom.tr_1488_a1": "سرير نوم مريح",
   "home.bedroom.tr_1564_a2": "مرتبة زنبركية سميكة",
+  "home.bedroom.tr_1565_a2": "بطانية ناعمة",
   "home.bedroom.wardrobe": "خزانة ملابس",
   "home.colors.beige": "بيج",
   "home.colors.black": "أسود",
@@ -213,6 +216,7 @@
   "home.colors.tr_0726_a1": "أصفر ذهبي",
   "home.colors.tr_0727_a1": "أبيض ناصع",
   "home.colors.tr_0728_a1": "أسود حالك",
+  "home.colors.tr_0729_a1": "برتقالي ساطع",
   "home.colors.tr_0730_a1": "بني دافئ",
   "home.colors.tr_0731_a1": "وردي ناعم",
   "home.colors.tr_0732_a1": "درجة اللون",
@@ -271,7 +275,9 @@
   "home.garden_clean.tr_0786_a1": "سلة مهملات صغيرة",
   "home.garden_clean.tr_0787_a1": "ممسحة أرضية مبللة",
   "home.garden_clean.tr_0788_a1": "قماش تنظيف جاف",
+  "home.garden_clean.tr_0789_a1": "منظف غسيل",
   "home.garden_clean.tr_0790_a1": "أصيص فخار",
+  "home.garden_clean.tr_0791_a1": "خرطوم مياه",
   "home.garden_clean.tr_0792_a1": "نظيف تماما",
   "home.garden_clean.tr_0847_a2": "مجرفة غبار",
   "home.garden_clean.tr_0848_a2": "كيس قمامة كبير",
@@ -279,13 +285,19 @@
   "home.garden_clean.tr_0850_a2": "إبريق ري النباتات",
   "home.garden_clean.tr_0851_a2": "مجرفة حديقة",
   "home.garden_clean.tr_0852_a2": "مجرفة يدوية",
+  "home.garden_clean.tr_0853_a2": "عشب أخضر",
   "home.garden_clean.tr_0854_a2": "سياج خشبي",
   "home.garden_clean.tr_0855_a2": "قفازات مطاطية",
+  "home.garden_clean.tr_0898_b1": "جزازة عشب",
+  "home.garden_clean.tr_0899_b1": "مقص تقليم",
+  "home.garden_clean.tr_0900_b1": "عربة يد",
   "home.garden_clean.tr_0901_b1": "سماد عضوي",
   "home.garden_clean.tr_0902_b1": "بخاخ تنظيف الزجاج",
+  "home.garden_clean.tr_0903_b1": "تنظيف الأثاث",
   "home.garden_clean.tr_0904_b1": "سقي نباتات الحديقة",
   "home.garden_clean.tr_1521_a1": "شجرة فاكهة",
   "home.garden_clean.tr_1597_a2": "عشب أخضر مقصوص",
+  "home.garden_clean.tr_1598_a2": "نبات أصيص",
   "home.kitchen.bowl": "وعاء عميق",
   "home.kitchen.cup": "كوب",
   "home.kitchen.fork": "شوكة",
@@ -331,12 +343,15 @@
   "home.kitchen.tr_0809_a2": "مفرش طاولة",
   "home.kitchen.tr_0810_a2": "علبة حفظ",
   "home.kitchen.tr_0863_b1": "فتاحة علب",
+  "home.kitchen.tr_0864_b1": "عصارة حمضيات",
   "home.kitchen.tr_0865_b1": "قفاز فرن",
   "home.kitchen.tr_0866_b1": "خزانة مؤن",
   "home.kitchen.tr_0867_b1": "حوض مطبخ",
   "home.kitchen.tr_0868_b1": "أدوات مائدة",
   "home.kitchen.tr_0869_b1": "تقطيع الخضار",
   "home.kitchen.tr_1466_a1": "كوب شرب زجاجي",
+  "home.kitchen.tr_1542_a2": "سلة فواكه",
+  "home.kitchen.tr_1543_a2": "قالب كيك معدني",
   "home.kitchen.tray": "صينية",
   "home.living.balcony": "شرفة",
   "home.living.carpet": "سجادة",
@@ -362,6 +377,35 @@
   "home.living.tr_0166": "ممسحة الأرجل",
   "home.living.tr_0167": "أثاث المنزل",
   "home.living.tr_0168": "أهلاً بكم في بيتنا",
+  "home.living.tr_0763_a1": "مساحة معيشة",
+  "home.living.tr_0764_a1": "أريكة طويلة",
+  "home.living.tr_0765_a1": "كرسي خشبي",
+  "home.living.tr_0766_a1": "طاولة دائرية",
+  "home.living.tr_0767_a1": "سجادة غرفة",
+  "home.living.tr_0768_a1": "نافذة كبيرة",
+  "home.living.tr_0769_a1": "باب الدخول",
+  "home.living.tr_0770_a1": "جدار أبيض",
+  "home.living.tr_0771_a1": "مصباح أرضي",
+  "home.living.tr_0772_a1": "كرسي بذراعين",
+  "home.living.tr_0829_a2": "طاولة جانبية",
+  "home.living.tr_0830_a2": "خزانة كتب",
+  "home.living.tr_0831_a2": "رف خشبي",
+  "home.living.tr_0832_a2": "لوحة جدارية",
+  "home.living.tr_0833_a2": "مزهرية زجاجية",
+  "home.living.tr_0834_a2": "ساعة حائط",
+  "home.living.tr_0835_a2": "سقف مرتفع",
+  "home.living.tr_0836_a2": "أرضية خشبية",
+  "home.living.tr_0837_a2": "أدوات منزلية",
+  "home.living.tr_0884_b1": "ثريا السقف",
+  "home.living.tr_0885_b1": "موقد المدفأة",
+  "home.living.tr_0886_b1": "شرفة مشمسة",
+  "home.living.tr_0887_b1": "بهو المدخل",
+  "home.living.tr_0888_b1": "ممسحة الباب",
+  "home.living.tr_0889_b1": "عتبة النافذة",
+  "home.living.tr_0890_b1": "تفضل بالجلوس",
+  "home.living.tr_1499_a1": "سجادة صالة كبيرة",
+  "home.living.tr_1575_a2": "وسادة زخرفية",
+  "home.living.tr_1576_a2": "ستارة شفافة",
   "home.living.wall_clock": "ساعة حائط",
   "home.living.window": "نافذة",
   "life.body_health.arm": "ذراع",
@@ -394,6 +438,36 @@
   "life.body_health.tr_0351": "صيدلية",
   "life.body_health.tr_0352": "وصفة طبية",
   "life.body_health.tr_0353": "سليم معافى",
+  "life.body_health.tr_0949_a1": "جبهة",
+  "life.body_health.tr_0950_a1": "العين اليمنى",
+  "life.body_health.tr_0951_a1": "الأذن اليسرى",
+  "life.body_health.tr_0952_a1": "طرف الأنف",
+  "life.body_health.tr_0953_a1": "داخل الفم",
+  "life.body_health.tr_0954_a1": "راحة اليد",
+  "life.body_health.tr_0955_a1": "باطن القدم",
+  "life.body_health.tr_0956_a1": "نبض القلب",
+  "life.body_health.tr_0957_a1": "سن أمامي",
+  "life.body_health.tr_0958_a1": "خصلة شعر",
+  "life.body_health.tr_0959_a1": "الحالة الصحية",
+  "life.body_health.tr_1011_a2": "تعبير الوجه",
+  "life.body_health.tr_1012_a2": "عضلة الرقبة",
+  "life.body_health.tr_1013_a2": "عظم الكتف",
+  "life.body_health.tr_1014_a2": "إصبع السبابة",
+  "life.body_health.tr_1015_a2": "سمانة الساق",
+  "life.body_health.tr_1016_a2": "مفصل الركبة",
+  "life.body_health.tr_1017_a2": "منطقة الخصر",
+  "life.body_health.tr_1018_a2": "الجهاز الهضمي",
+  "life.body_health.tr_1019_a2": "قرص دواء",
+  "life.body_health.tr_1020_a2": "طبيب العائلة",
+  "life.body_health.tr_1067_b1": "صداع شديد",
+  "life.body_health.tr_1068_b1": "حمى شديدة",
+  "life.body_health.tr_1069_b1": "سعال جاف",
+  "life.body_health.tr_1070_b1": "احتقان الأنف",
+  "life.body_health.tr_1071_b1": "جناح المستشفى",
+  "life.body_health.tr_1072_b1": "موظف الصيدلية",
+  "life.body_health.tr_1073_b1": "نشرة الدواء",
+  "life.body_health.tr_1074_b1": "مفصل المرفق",
+  "life.body_health.tr_1075_b1": "سليم تماما",
   "life.clothing.bag": "حقيبة",
   "life.clothing.belt": "حزام",
   "life.clothing.boots": "حذاء طويل",
@@ -1464,6 +1538,10 @@
    "en": "towel rack",
    "hi": "तौलिया टांगनी"
   },
+  "home.bathroom.tr_0876_b1": {
+   "ar": "استحمام بماء دافئ",
+   "en": "showering warm water"
+  },
   "home.bathroom.tr_1554_a2": {
    "ar": "حوض استحمام عميق",
    "en": "deep bathtub",
@@ -1574,6 +1652,11 @@
    "en": "digital alarm clock",
    "hi": "डिजिटल अलार्म घड़ी"
   },
+  "home.bedroom.tr_0761_a1": {
+   "ar": "ستارة معتمة",
+   "en": "blackout curtain",
+   "hi": "गहरा पर्दा"
+  },
   "home.bedroom.tr_0762_a1": {
    "ar": "راحة ليلية",
    "en": "night rest",
@@ -1666,6 +1749,11 @@
    "en": "thick spring mattress",
    "hi": "मोटा स्प्रिंग गद्दा"
   },
+  "home.bedroom.tr_1565_a2": {
+   "ar": "بطانية ناعمة",
+   "en": "soft fleece blanket",
+   "hi": "नरम कंबल"
+  },
   "home.colors.tr_0010": {
    "ar": "لون",
    "en": "color",
@@ -1740,6 +1828,11 @@
    "ar": "أسود حالك",
    "en": "jet black",
    "hi": "गहरा काला"
+  },
+  "home.colors.tr_0729_a1": {
+   "ar": "برتقالي ساطع",
+   "en": "bright orange",
+   "hi": "चमकीला नारंगी"
   },
   "home.colors.tr_0730_a1": {
    "ar": "بني دافئ",
@@ -1986,10 +2079,19 @@
    "en": "dry cleaning cloth",
    "hi": "सूखा सफाई कपड़ा"
   },
+  "home.garden_clean.tr_0789_a1": {
+   "ar": "منظف غسيل",
+   "en": "laundry detergent"
+  },
   "home.garden_clean.tr_0790_a1": {
    "ar": "أصيص فخار",
    "en": "clay pot",
    "hi": "मिट्टी का गमला"
+  },
+  "home.garden_clean.tr_0791_a1": {
+   "ar": "خرطوم مياه",
+   "en": "garden hose",
+   "hi": "पानी का पाइप"
   },
   "home.garden_clean.tr_0792_a1": {
    "ar": "نظيف تماما",
@@ -2026,6 +2128,11 @@
    "en": "hand trowel",
    "hi": "छोटा खुरपा"
   },
+  "home.garden_clean.tr_0853_a2": {
+   "ar": "عشب أخضر",
+   "en": "green lawn",
+   "hi": "हरी घास"
+  },
   "home.garden_clean.tr_0854_a2": {
    "ar": "سياج خشبي",
    "en": "wooden fence",
@@ -2036,6 +2143,20 @@
    "en": "rubber gloves",
    "hi": "रबर के दस्ताने"
   },
+  "home.garden_clean.tr_0898_b1": {
+   "ar": "جزازة عشب",
+   "en": "lawn mower"
+  },
+  "home.garden_clean.tr_0899_b1": {
+   "ar": "مقص تقليم",
+   "en": "pruning shears",
+   "hi": "बगीचे की कैंची"
+  },
+  "home.garden_clean.tr_0900_b1": {
+   "ar": "عربة يد",
+   "en": "wheelbarrow",
+   "hi": "ठेला गाड़ी"
+  },
   "home.garden_clean.tr_0901_b1": {
    "ar": "سماد عضوي",
    "en": "organic fertilizer",
@@ -2045,6 +2166,10 @@
    "ar": "بخاخ تنظيف الزجاج",
    "en": "glass cleaning spray",
    "hi": "कांच सफाई स्प्रे"
+  },
+  "home.garden_clean.tr_0903_b1": {
+   "ar": "تنظيف الأثاث",
+   "en": "dusting furniture"
   },
   "home.garden_clean.tr_0904_b1": {
    "ar": "سقي نباتات الحديقة",
@@ -2060,6 +2185,11 @@
    "ar": "عشب أخضر مقصوص",
    "en": "trimmed green grass",
    "hi": "कटी हरी घास"
+  },
+  "home.garden_clean.tr_1598_a2": {
+   "ar": "نبات أصيص",
+   "en": "potted plant",
+   "hi": "गमले का पौधा"
   },
   "home.kitchen.tr_0016": {
    "ar": "سكين",
@@ -2120,6 +2250,11 @@
    "ar": "خزانة مطبخ",
    "en": "kitchen cabinet",
    "hi": "रसोई की अलमारी"
+  },
+  "home.kitchen.tr_0146": {
+   "ar": "منضدة المطبخ",
+   "en": "kitchen counter",
+   "hi": "रसोई का काउंटर"
   },
   "home.kitchen.tr_0147": {
    "ar": "الطبخ",
@@ -2226,6 +2361,11 @@
    "en": "can opener",
    "hi": "डिब्बा खोलने वाला"
   },
+  "home.kitchen.tr_0864_b1": {
+   "ar": "عصارة حمضيات",
+   "en": "citrus juicer",
+   "hi": "नींबू निचोड़ने वाला"
+  },
   "home.kitchen.tr_0865_b1": {
    "ar": "قفاز فرن",
    "en": "oven mitt",
@@ -2256,6 +2396,16 @@
    "en": "glass drinking cup",
    "hi": "कांच का गिलास"
   },
+  "home.kitchen.tr_1542_a2": {
+   "ar": "سلة فواكه",
+   "en": "wicker fruit basket",
+   "hi": "फलों की टोकरी"
+  },
+  "home.kitchen.tr_1543_a2": {
+   "ar": "قالب كيك معدني",
+   "en": "metal cake pan",
+   "hi": "केक का सांचा"
+  },
   "home.living.tr_0041": {
    "ar": "غرفة المعيشة",
    "en": "living room",
@@ -2276,6 +2426,11 @@
    "en": "armchair",
    "hi": "आरामकुर्सी"
   },
+  "home.living.tr_0107": {
+   "ar": "طاولة قهوة",
+   "en": "coffee table",
+   "hi": "मेज़"
+  },
   "home.living.tr_0108": {
    "ar": "مكتبة",
    "en": "bookcase",
@@ -2290,6 +2445,410 @@
    "ar": "إطار صورة",
    "en": "photo frame",
    "hi": "फोटो फ्रेम"
+  },
+  "home.living.tr_0112": {
+   "ar": "مزهرية",
+   "en": "vase",
+   "hi": "फूलदान"
+  },
+  "home.living.tr_0114": {
+   "ar": "سقف",
+   "en": "ceiling",
+   "hi": "छत"
+  },
+  "home.living.tr_0115": {
+   "ar": "أرضية",
+   "en": "floor",
+   "hi": "फर्श"
+  },
+  "home.living.tr_0162": {
+   "ar": "ثريا",
+   "en": "chandelier",
+   "hi": "झूमर"
+  },
+  "home.living.tr_0163": {
+   "ar": "مدفأة",
+   "en": "fireplace",
+   "hi": "अंगीठी"
+  },
+  "home.living.tr_0165": {
+   "ar": "ممر",
+   "en": "hallway",
+   "hi": "गलियारा"
+  },
+  "home.living.tr_0166": {
+   "ar": "ممسحة أرجل",
+   "en": "doormat",
+   "hi": "पायदान"
+  },
+  "home.living.tr_0167": {
+   "ar": "أثاث المنزل",
+   "en": "home furniture",
+   "hi": "घर का फर्नीचर"
+  },
+  "home.living.tr_0168": {
+   "ar": "أهلا بكم",
+   "en": "welcome to home"
+  },
+  "home.living.tr_0763_a1": {
+   "ar": "مساحة معيشة",
+   "en": "living space",
+   "hi": "रहने की जगह"
+  },
+  "home.living.tr_0764_a1": {
+   "ar": "أريكة طويلة",
+   "en": "long sofa",
+   "hi": "लंबा सोफा"
+  },
+  "home.living.tr_0765_a1": {
+   "ar": "كرسي خشبي",
+   "en": "wooden chair",
+   "hi": "लकड़ी की कुर्सी"
+  },
+  "home.living.tr_0766_a1": {
+   "ar": "طاولة دائرية",
+   "en": "round table",
+   "hi": "गोल मेज़"
+  },
+  "home.living.tr_0767_a1": {
+   "ar": "سجادة غرفة",
+   "en": "room rug",
+   "hi": "कमरे का कालीन"
+  },
+  "home.living.tr_0768_a1": {
+   "ar": "نافذة كبيرة",
+   "en": "large window",
+   "hi": "बड़ी खिड़की"
+  },
+  "home.living.tr_0769_a1": {
+   "ar": "باب الدخول",
+   "en": "front door",
+   "hi": "मुख्य दरवाज़ा"
+  },
+  "home.living.tr_0770_a1": {
+   "ar": "جدار أبيض",
+   "en": "white wall",
+   "hi": "सफेद दीवार"
+  },
+  "home.living.tr_0771_a1": {
+   "ar": "مصباح أرضي",
+   "en": "floor lamp",
+   "hi": "स्टैंडिंग लैंप"
+  },
+  "home.living.tr_0772_a1": {
+   "ar": "كرسي بذراعين",
+   "en": "armchair",
+   "hi": "आरामकुर्सी"
+  },
+  "home.living.tr_0829_a2": {
+   "ar": "طاولة جانبية",
+   "en": "side table",
+   "hi": "छोटी मेज़"
+  },
+  "home.living.tr_0830_a2": {
+   "ar": "خزانة كتب",
+   "en": "bookcase",
+   "hi": "किताबों की अलमारी"
+  },
+  "home.living.tr_0831_a2": {
+   "ar": "رف خشبي",
+   "en": "wooden shelf",
+   "hi": "लकड़ी की शेल्फ"
+  },
+  "home.living.tr_0832_a2": {
+   "ar": "لوحة جدارية",
+   "en": "wall painting",
+   "hi": "दीवार की तस्वीर"
+  },
+  "home.living.tr_0833_a2": {
+   "ar": "مزهرية زجاجية",
+   "en": "glass vase",
+   "hi": "कांच का फूलदान"
+  },
+  "home.living.tr_0834_a2": {
+   "ar": "ساعة حائط",
+   "en": "wall clock",
+   "hi": "दीवार घड़ी"
+  },
+  "home.living.tr_0835_a2": {
+   "ar": "سقف مرتفع",
+   "en": "high ceiling",
+   "hi": "ऊंची छत"
+  },
+  "home.living.tr_0836_a2": {
+   "ar": "أرضية خشبية",
+   "en": "wooden floor",
+   "hi": "लकड़ी का फर्श"
+  },
+  "home.living.tr_0837_a2": {
+   "ar": "أدوات منزلية",
+   "en": "household items",
+   "hi": "घरेलू सामान"
+  },
+  "home.living.tr_0884_b1": {
+   "ar": "ثريا السقف",
+   "en": "ceiling chandelier",
+   "hi": "छत का झूमर"
+  },
+  "home.living.tr_0885_b1": {
+   "ar": "موقد المدفأة",
+   "en": "fireplace hearth",
+   "hi": "अंगीठी का चूल्हा"
+  },
+  "home.living.tr_0886_b1": {
+   "ar": "شرفة مشمسة",
+   "en": "sunny balcony",
+   "hi": "धूप वाली बालकनी"
+  },
+  "home.living.tr_0887_b1": {
+   "ar": "بهو المدخل",
+   "en": "entrance hall",
+   "hi": "प्रवेश कक्ष"
+  },
+  "home.living.tr_0888_b1": {
+   "ar": "ممسحة الباب",
+   "en": "front doormat",
+   "hi": "दरवाजे का पायदान"
+  },
+  "home.living.tr_0889_b1": {
+   "ar": "عتبة النافذة",
+   "en": "window sill",
+   "hi": "खिड़की की चौखट"
+  },
+  "home.living.tr_0890_b1": {
+   "ar": "تفضل بالجلوس",
+   "en": "please sit down",
+   "hi": "कृपया बैठिए"
+  },
+  "home.living.tr_1499_a1": {
+   "ar": "سجادة صالة كبيرة",
+   "en": "large living rug",
+   "hi": "बड़ा कालीन"
+  },
+  "home.living.tr_1575_a2": {
+   "ar": "وسادة زخرفية",
+   "en": "decorative cushion",
+   "hi": "सजावटी तकिया"
+  },
+  "home.living.tr_1576_a2": {
+   "ar": "ستارة شفافة",
+   "en": "sheer curtain",
+   "hi": "हल्का पर्दा"
+  },
+  "life.body_health.tr_0348": {
+   "ar": "زكام",
+   "en": "common cold",
+   "hi": "जुकाम"
+  },
+  "life.body_health.tr_0349": {
+   "ar": "طبيب",
+   "en": "doctor",
+   "hi": "डॉक्टर"
+  },
+  "life.body_health.tr_0350": {
+   "ar": "مستشفى",
+   "en": "hospital",
+   "hi": "अस्पताल"
+  },
+  "life.body_health.tr_0351": {
+   "ar": "صيدلية",
+   "en": "pharmacy",
+   "hi": "दवाखाना"
+  },
+  "life.body_health.tr_0352": {
+   "ar": "وصفة طبية",
+   "en": "prescription",
+   "hi": "दवा का पर्चा"
+  },
+  "life.body_health.tr_0353": {
+   "ar": "صحي",
+   "en": "healthy",
+   "hi": "स्वस्थ"
+  },
+  "life.body_health.tr_0949_a1": {
+   "ar": "جبهة",
+   "en": "forehead",
+   "hi": "माथा"
+  },
+  "life.body_health.tr_0950_a1": {
+   "ar": "العين اليمنى",
+   "en": "right eye",
+   "hi": "दाईं आंख"
+  },
+  "life.body_health.tr_0951_a1": {
+   "ar": "الأذن اليسرى",
+   "en": "left ear",
+   "hi": "बायां कान"
+  },
+  "life.body_health.tr_0952_a1": {
+   "ar": "طرف الأنف",
+   "en": "tip of nose",
+   "hi": "नाक की नोक"
+  },
+  "life.body_health.tr_0953_a1": {
+   "ar": "داخل الفم",
+   "en": "inside of mouth",
+   "hi": "मुंह के अंदर"
+  },
+  "life.body_health.tr_0954_a1": {
+   "ar": "راحة اليد",
+   "en": "palm of hand",
+   "hi": "हथेली"
+  },
+  "life.body_health.tr_0955_a1": {
+   "ar": "باطن القدم",
+   "en": "sole of foot",
+   "hi": "पैर का तलवा"
+  },
+  "life.body_health.tr_0956_a1": {
+   "ar": "نبض القلب",
+   "en": "heartbeat",
+   "hi": "दिल की धड़कन"
+  },
+  "life.body_health.tr_0957_a1": {
+   "ar": "سن أمامي",
+   "en": "front tooth",
+   "hi": "सामने का दांत"
+  },
+  "life.body_health.tr_0958_a1": {
+   "ar": "خصلة شعر",
+   "en": "lock of hair",
+   "hi": "बालों की लट"
+  },
+  "life.body_health.tr_0959_a1": {
+   "ar": "الحالة الصحية",
+   "en": "health condition",
+   "hi": "स्वास्थ्य स्थिति"
+  },
+  "life.body_health.tr_1011_a2": {
+   "ar": "تعبير الوجه",
+   "en": "facial expression",
+   "hi": "चेहरे के भाव"
+  },
+  "life.body_health.tr_1012_a2": {
+   "ar": "عضلة الرقبة",
+   "en": "neck muscle",
+   "hi": "गर्दन की मांसपेशी"
+  },
+  "life.body_health.tr_1013_a2": {
+   "ar": "عظم الكتف",
+   "en": "shoulder bone",
+   "hi": "कंधे की हड्डी"
+  },
+  "life.body_health.tr_1014_a2": {
+   "ar": "إصبع السبابة",
+   "en": "index finger",
+   "hi": "तर्जनी उंगली"
+  },
+  "life.body_health.tr_1015_a2": {
+   "ar": "سمانة الساق",
+   "en": "calf muscle",
+   "hi": "पिंडली"
+  },
+  "life.body_health.tr_1016_a2": {
+   "ar": "مفصل الركبة",
+   "en": "knee joint",
+   "hi": "घुटने का जोड़"
+  },
+  "life.body_health.tr_1017_a2": {
+   "ar": "منطقة الخصر",
+   "en": "waist area",
+   "hi": "कमर का हिस्सा"
+  },
+  "life.body_health.tr_1018_a2": {
+   "ar": "الجهاز الهضمي",
+   "en": "digestive system",
+   "hi": "पाचन तंत्र"
+  },
+  "life.body_health.tr_1019_a2": {
+   "ar": "قرص دواء",
+   "en": "medicine tablet",
+   "hi": "दवा की गोली"
+  },
+  "life.body_health.tr_1020_a2": {
+   "ar": "طبيب العائلة",
+   "en": "family doctor",
+   "hi": "पारिवारिक डॉक्टर"
+  },
+  "life.body_health.tr_1067_b1": {
+   "ar": "صداع شديد",
+   "en": "severe headache",
+   "hi": "तेज सिरदर्द"
+  },
+  "life.body_health.tr_1068_b1": {
+   "ar": "حمى شديدة",
+   "en": "high fever",
+   "hi": "तेज बुखार"
+  },
+  "life.body_health.tr_1069_b1": {
+   "ar": "سعال جاف",
+   "en": "dry cough",
+   "hi": "सूखी खांसी"
+  },
+  "life.body_health.tr_1070_b1": {
+   "ar": "احتقان الأنف",
+   "en": "nasal congestion",
+   "hi": "नाक बंद होना"
+  },
+  "life.body_health.tr_1071_b1": {
+   "ar": "جناح المستشفى",
+   "en": "hospital ward",
+   "hi": "अस्पताल वार्ड"
+  },
+  "life.body_health.tr_1072_b1": {
+   "ar": "موظف الصيدلية",
+   "en": "pharmacy clerk",
+   "hi": "दवा विक्रेता"
+  },
+  "life.body_health.tr_1073_b1": {
+   "ar": "نشرة الدواء",
+   "en": "medicine leaflet",
+   "hi": "दवा की पर्ची"
+  },
+  "life.body_health.tr_1074_b1": {
+   "ar": "مفصل المرفق",
+   "en": "elbow joint",
+   "hi": "कोहनी का जोड़"
+  },
+  "life.body_health.tr_1075_b1": {
+   "ar": "سليم تماما",
+   "en": "completely healthy",
+   "hi": "पूरी तरह स्वस्थ"
+  },
+  "life.clothing.tr_0225": {
+   "ar": "تي شيرت",
+   "en": "t shirt",
+   "hi": "टी शर्ट"
+  },
+  "life.clothing.tr_0226": {
+   "ar": "ملابس",
+   "en": "clothes",
+   "hi": "कपड़े"
+  },
+  "life.clothing.tr_0284": {
+   "ar": "نظارة",
+   "en": "glasses",
+   "hi": "चश्मा"
+  },
+  "life.clothing.tr_0336": {
+   "ar": "معطف مطر",
+   "en": "raincoat",
+   "hi": "बरसाती"
+  },
+  "life.clothing.tr_0337": {
+   "ar": "بدلة رياضية",
+   "en": "tracksuit",
+   "hi": "ट्रैकसूट"
+  },
+  "life.clothing.tr_0338": {
+   "ar": "زر",
+   "en": "button",
+   "hi": "बटन"
+  },
+  "life.clothing.tr_0339": {
+   "ar": "سحاب",
+   "en": "zipper",
+   "hi": "ज़िप"
   }
  },
  "items": {
@@ -3558,9 +4117,12 @@
   "life.food_drink.tr_1047_b1": "sızma zeytinyağı",
   "life.food_drink.tr_1048_b1": "çok lezzetli",
   "life.food_drink.water": "su",
+  "life.greetings_manners.answer": "cevap",
   "life.greetings_manners.apologize": "özür dilemek",
   "life.greetings_manners.apology": "özür",
   "life.greetings_manners.bye": "hoşça kal",
+  "life.greetings_manners.considerate": "saygılı",
+  "life.greetings_manners.courteous": "kibar",
   "life.greetings_manners.dear": "sevgili",
   "life.greetings_manners.evening": "iyi akşamlar",
   "life.greetings_manners.excuse": "affetmek",
@@ -3570,16 +4132,24 @@
   "life.greetings_manners.goodbye": "güle güle",
   "life.greetings_manners.hello": "merhaba",
   "life.greetings_manners.hi": "selam",
+  "life.greetings_manners.hospitality": "konukseverlik",
+  "life.greetings_manners.inquire": "sormak",
   "life.greetings_manners.invite": "davet etmek",
   "life.greetings_manners.later": "sonra",
+  "life.greetings_manners.listen": "dinlemek",
   "life.greetings_manners.manners": "görgü",
   "life.greetings_manners.morning": "günaydın",
   "life.greetings_manners.okay": "tamam",
   "life.greetings_manners.pardon": "pardon",
   "life.greetings_manners.please": "lütfen",
+  "life.greetings_manners.polite": "nazik",
   "life.greetings_manners.regards": "selamlar",
+  "life.greetings_manners.reply": "yanıtlamak",
+  "life.greetings_manners.respect": "saygı",
+  "life.greetings_manners.respond": "karşılık vermek",
   "life.greetings_manners.sir": "bay",
   "life.greetings_manners.sorry": "üzgünüm",
+  "life.greetings_manners.speak": "konuşmak",
   "life.greetings_manners.thank": "teşekkür etmek",
   "life.greetings_manners.thanks": "sağ ol",
   "life.greetings_manners.welcome": "hoş geldin",
@@ -4363,34 +4933,53 @@
   "study.core_verbs.adapt": "uyum sağlamak",
   "study.core_verbs.advise": "tavsiye etmek",
   "study.core_verbs.analyze": "analiz etmek",
+  "study.core_verbs.assess": "değerlendirmek",
+  "study.core_verbs.audit": "denetlemek",
+  "study.core_verbs.automate": "otomatikleştirmek",
   "study.core_verbs.build": "inşa etmek",
   "study.core_verbs.choose": "seçmek",
+  "study.core_verbs.clarify": "netleştirmek",
   "study.core_verbs.close": "kapatmak",
+  "study.core_verbs.coach": "koçluk yapmak",
   "study.core_verbs.collaborate": "işbirliği yapmak",
   "study.core_verbs.come": "gelmek",
   "study.core_verbs.compare": "karşılaştırmak",
+  "study.core_verbs.compile": "derlemek",
   "study.core_verbs.consult": "danışmak",
+  "study.core_verbs.critique": "eleştirmek",
+  "study.core_verbs.debug": "hata ayıklamak",
+  "study.core_verbs.delegate": "yetki devretmek",
+  "study.core_verbs.deploy": "dağıtmak",
   "study.core_verbs.design": "tasarlamak",
   "study.core_verbs.discover": "keşfetmek",
+  "study.core_verbs.draft": "taslak hazırlamak",
   "study.core_verbs.drink": "içmek",
   "study.core_verbs.eat": "yemek yemek",
+  "study.core_verbs.evaluate": "değer biçmek",
   "study.core_verbs.explain": "açıklamak",
   "study.core_verbs.finish": "bitirmek",
   "study.core_verbs.forget": "unutmak",
   "study.core_verbs.go": "gitmek",
   "study.core_verbs.help": "yardım etmek",
   "study.core_verbs.improve": "geliştirmek",
+  "study.core_verbs.innovate": "yenilik yapmak",
   "study.core_verbs.know": "bilmek",
   "study.core_verbs.learn": "öğrenmek",
   "study.core_verbs.listen": "duymak",
+  "study.core_verbs.mentor": "akıl hocalığı yapmak",
+  "study.core_verbs.monitor": "izlemek",
   "study.core_verbs.open": "açmak",
+  "study.core_verbs.optimize": "optimize etmek",
   "study.core_verbs.organize": "düzenlemek",
+  "study.core_verbs.pilot": "pilot uygulama yapmak",
   "study.core_verbs.play": "oynamak",
   "study.core_verbs.present": "sunmak",
   "study.core_verbs.read": "okumak",
+  "study.core_verbs.refine": "iyileştirmek",
   "study.core_verbs.remember": "hatırlamak",
   "study.core_verbs.research": "araştırmak",
   "study.core_verbs.resolve": "çözmek",
+  "study.core_verbs.revise": "gözden geçirmek",
   "study.core_verbs.see": "görmek",
   "study.core_verbs.sleep": "uyumak",
   "study.core_verbs.speak": "konuşmak",
@@ -4434,6 +5023,7 @@
   "study.core_verbs.tr_1246_b1": "geleceği planlıyorum",
   "study.core_verbs.try": "denemek",
   "study.core_verbs.understand": "anlamak",
+  "study.core_verbs.validate": "doğrulamak",
   "study.core_verbs.write": "yazmak",
   "study.documents.address": "adres",
   "study.documents.application_form": "başvuru formu",
@@ -4494,20 +5084,30 @@
   "study.grammar_links.besides": "ayrıca da",
   "study.grammar_links.between": "arasında",
   "study.grammar_links.but": "ama",
+  "study.grammar_links.during": "boyunca",
+  "study.grammar_links.eventually": "nihayetinde",
+  "study.grammar_links.finally": "sonunda",
+  "study.grammar_links.firstly": "birincisi",
+  "study.grammar_links.formerly": "eskiden",
   "study.grammar_links.he": "o",
   "study.grammar_links.here": "burada",
   "study.grammar_links.however": "ancak",
   "study.grammar_links.in": "içinde",
   "study.grammar_links.indeed": "gerçekten",
+  "study.grammar_links.meanwhile": "bu arada",
   "study.grammar_links.moreover": "üstelik",
   "study.grammar_links.never": "asla",
+  "study.grammar_links.next": "sonraki",
   "study.grammar_links.now": "şimdi",
   "study.grammar_links.often": "çoğu zaman",
   "study.grammar_links.on": "üzerinde",
   "study.grammar_links.or": "veya",
   "study.grammar_links.otherwise": "aksi takdirde",
   "study.grammar_links.plus": "artı",
+  "study.grammar_links.previously": "daha önce",
+  "study.grammar_links.quickly": "çabucak",
   "study.grammar_links.rather": "daha çok",
+  "study.grammar_links.since": "-den beri",
   "study.grammar_links.slowly": "yavaş",
   "study.grammar_links.sometimes": "bazen",
   "study.grammar_links.still": "hâlâ",
@@ -4566,10 +5166,15 @@
   "study.grammar_links.tr_1253_b1": "elbette kesinlikle",
   "study.grammar_links.tr_1254_b1": "büyük ihtimalle",
   "study.grammar_links.tr_1255_b1": "özellikle vurgulamak gerekirse",
+  "study.grammar_links.ultimately": "sonuçta",
   "study.grammar_links.under": "altında",
   "study.grammar_links.unless": "olmadıkça",
+  "study.grammar_links.until": "-e kadar",
   "study.grammar_links.w_i": "ben",
   "study.grammar_links.we": "biz",
+  "study.grammar_links.when": "zaman",
+  "study.grammar_links.whenever": "ne zaman",
+  "study.grammar_links.while": "iken",
   "study.grammar_links.yet": "henüz",
   "study.grammar_links.you": "sen",
   "study.language_learning.accent": "aksan",
@@ -4685,15 +5290,26 @@
   "study.numbers_time.lag": "gecikme",
   "study.numbers_time.leadtime": "tedarik süresi",
   "study.numbers_time.median": "medyan",
+  "study.numbers_time.milestone": "kilometre taşı",
   "study.numbers_time.millennium": "bin yıl",
   "study.numbers_time.minute": "dakika",
   "study.numbers_time.month": "ay",
   "study.numbers_time.morning": "sabah",
   "study.numbers_time.night": "gece",
   "study.numbers_time.one": "bir",
+  "study.numbers_time.overdue": "gecikmiş",
+  "study.numbers_time.phase": "evre",
+  "study.numbers_time.quarter": "çeyrek",
   "study.numbers_time.second": "saniye",
+  "study.numbers_time.semester": "yarıyıl",
+  "study.numbers_time.stage": "aşama",
   "study.numbers_time.ten": "on",
   "study.numbers_time.thousand": "bin",
+  "study.numbers_time.time": "zaman",
+  "study.numbers_time.timeline": "zaman çizelgesi",
+  "study.numbers_time.timer": "zamanlayıcı",
+  "study.numbers_time.timetable": "zaman tablosu",
+  "study.numbers_time.timezone": "saat dilimi",
   "study.numbers_time.today": "bugün",
   "study.numbers_time.tomorrow": "yarın",
   "study.numbers_time.tr_0386": "iki",
@@ -4740,6 +5356,7 @@
   "study.numbers_time.tr_1235_b1": "her an sürekli",
   "study.numbers_time.tr_1237_b1": "çok erken",
   "study.numbers_time.week": "hafta",
+  "study.numbers_time.winter": "kış",
   "study.numbers_time.year": "yıl",
   "study.numbers_time.yesterday": "dün",
   "study.numbers_time.zero": "sıfır",
@@ -8388,9 +9005,12 @@
   "life.food_drink.tr_1047_b1": "B2",
   "life.food_drink.tr_1048_b1": "B2",
   "life.food_drink.water": "A1",
+  "life.greetings_manners.answer": "B1",
   "life.greetings_manners.apologize": "A1",
   "life.greetings_manners.apology": "A2",
   "life.greetings_manners.bye": "A1",
+  "life.greetings_manners.considerate": "B1",
+  "life.greetings_manners.courteous": "B1",
   "life.greetings_manners.dear": "A1",
   "life.greetings_manners.evening": "A2",
   "life.greetings_manners.excuse": "A2",
@@ -8400,16 +9020,24 @@
   "life.greetings_manners.goodbye": "A1",
   "life.greetings_manners.hello": "A1",
   "life.greetings_manners.hi": "A1",
+  "life.greetings_manners.hospitality": "B1",
+  "life.greetings_manners.inquire": "B1",
   "life.greetings_manners.invite": "A1",
   "life.greetings_manners.later": "A2",
+  "life.greetings_manners.listen": "B1",
   "life.greetings_manners.manners": "A2",
   "life.greetings_manners.morning": "A2",
   "life.greetings_manners.okay": "A2",
   "life.greetings_manners.pardon": "A2",
   "life.greetings_manners.please": "A1",
+  "life.greetings_manners.polite": "B1",
   "life.greetings_manners.regards": "A2",
+  "life.greetings_manners.reply": "B1",
+  "life.greetings_manners.respect": "B1",
+  "life.greetings_manners.respond": "B1",
   "life.greetings_manners.sir": "A1",
   "life.greetings_manners.sorry": "A1",
+  "life.greetings_manners.speak": "B1",
   "life.greetings_manners.thank": "B1",
   "life.greetings_manners.thanks": "A1",
   "life.greetings_manners.welcome": "A1",
@@ -9193,34 +9821,53 @@
   "study.core_verbs.adapt": "B2",
   "study.core_verbs.advise": "B2",
   "study.core_verbs.analyze": "B2",
+  "study.core_verbs.assess": "B2",
+  "study.core_verbs.audit": "B2",
+  "study.core_verbs.automate": "B2",
   "study.core_verbs.build": "B2",
   "study.core_verbs.choose": "B1",
+  "study.core_verbs.clarify": "B2",
   "study.core_verbs.close": "A2",
+  "study.core_verbs.coach": "B2",
   "study.core_verbs.collaborate": "B2",
   "study.core_verbs.come": "A1",
   "study.core_verbs.compare": "B2",
+  "study.core_verbs.compile": "B2",
   "study.core_verbs.consult": "B2",
+  "study.core_verbs.critique": "B2",
+  "study.core_verbs.debug": "B2",
+  "study.core_verbs.delegate": "B2",
+  "study.core_verbs.deploy": "B2",
   "study.core_verbs.design": "B2",
   "study.core_verbs.discover": "B2",
+  "study.core_verbs.draft": "B2",
   "study.core_verbs.drink": "A1",
   "study.core_verbs.eat": "A1",
+  "study.core_verbs.evaluate": "B2",
   "study.core_verbs.explain": "B1",
   "study.core_verbs.finish": "B1",
   "study.core_verbs.forget": "B1",
   "study.core_verbs.go": "A1",
   "study.core_verbs.help": "A2",
   "study.core_verbs.improve": "B2",
+  "study.core_verbs.innovate": "B2",
   "study.core_verbs.know": "A2",
   "study.core_verbs.learn": "A2",
   "study.core_verbs.listen": "A1",
+  "study.core_verbs.mentor": "B2",
+  "study.core_verbs.monitor": "B2",
   "study.core_verbs.open": "A2",
+  "study.core_verbs.optimize": "B2",
   "study.core_verbs.organize": "B2",
+  "study.core_verbs.pilot": "B2",
   "study.core_verbs.play": "B2",
   "study.core_verbs.present": "B2",
   "study.core_verbs.read": "A1",
+  "study.core_verbs.refine": "B2",
   "study.core_verbs.remember": "B1",
   "study.core_verbs.research": "B2",
   "study.core_verbs.resolve": "B2",
+  "study.core_verbs.revise": "B2",
   "study.core_verbs.see": "A1",
   "study.core_verbs.sleep": "A1",
   "study.core_verbs.speak": "A1",
@@ -9264,6 +9911,7 @@
   "study.core_verbs.tr_1246_b1": "B2",
   "study.core_verbs.try": "B1",
   "study.core_verbs.understand": "A2",
+  "study.core_verbs.validate": "B2",
   "study.core_verbs.write": "A1",
   "study.documents.address": "B1",
   "study.documents.application_form": "B1",
@@ -9324,20 +9972,30 @@
   "study.grammar_links.besides": "B2",
   "study.grammar_links.between": "B2",
   "study.grammar_links.but": "A1",
+  "study.grammar_links.during": "B2",
+  "study.grammar_links.eventually": "B2",
+  "study.grammar_links.finally": "B2",
+  "study.grammar_links.firstly": "B2",
+  "study.grammar_links.formerly": "B2",
   "study.grammar_links.he": "B2",
   "study.grammar_links.here": "A1",
   "study.grammar_links.however": "B1",
   "study.grammar_links.in": "B2",
   "study.grammar_links.indeed": "B2",
+  "study.grammar_links.meanwhile": "B2",
   "study.grammar_links.moreover": "B2",
   "study.grammar_links.never": "B2",
+  "study.grammar_links.next": "B2",
   "study.grammar_links.now": "A1",
   "study.grammar_links.often": "B2",
   "study.grammar_links.on": "B2",
   "study.grammar_links.or": "A1",
   "study.grammar_links.otherwise": "B2",
   "study.grammar_links.plus": "B2",
+  "study.grammar_links.previously": "B2",
+  "study.grammar_links.quickly": "B2",
   "study.grammar_links.rather": "B2",
+  "study.grammar_links.since": "B2",
   "study.grammar_links.slowly": "B2",
   "study.grammar_links.sometimes": "B2",
   "study.grammar_links.still": "B2",
@@ -9396,10 +10054,15 @@
   "study.grammar_links.tr_1253_b1": "B2",
   "study.grammar_links.tr_1254_b1": "B2",
   "study.grammar_links.tr_1255_b1": "B2",
+  "study.grammar_links.ultimately": "B2",
   "study.grammar_links.under": "B2",
   "study.grammar_links.unless": "B2",
+  "study.grammar_links.until": "B2",
   "study.grammar_links.w_i": "B2",
   "study.grammar_links.we": "B2",
+  "study.grammar_links.when": "B2",
+  "study.grammar_links.whenever": "B2",
+  "study.grammar_links.while": "B2",
   "study.grammar_links.yet": "B2",
   "study.grammar_links.you": "B2",
   "study.language_learning.accent": "B1",
@@ -9515,15 +10178,26 @@
   "study.numbers_time.lag": "B2",
   "study.numbers_time.leadtime": "B2",
   "study.numbers_time.median": "B2",
+  "study.numbers_time.milestone": "B2",
   "study.numbers_time.millennium": "B2",
   "study.numbers_time.minute": "A2",
   "study.numbers_time.month": "A2",
   "study.numbers_time.morning": "A2",
   "study.numbers_time.night": "B1",
   "study.numbers_time.one": "A1",
+  "study.numbers_time.overdue": "B2",
+  "study.numbers_time.phase": "B2",
+  "study.numbers_time.quarter": "B2",
   "study.numbers_time.second": "B1",
+  "study.numbers_time.semester": "B2",
+  "study.numbers_time.stage": "B2",
   "study.numbers_time.ten": "A1",
   "study.numbers_time.thousand": "B2",
+  "study.numbers_time.time": "B2",
+  "study.numbers_time.timeline": "B2",
+  "study.numbers_time.timer": "B2",
+  "study.numbers_time.timetable": "B2",
+  "study.numbers_time.timezone": "B2",
   "study.numbers_time.today": "A1",
   "study.numbers_time.tomorrow": "A1",
   "study.numbers_time.tr_0386": "A1",
@@ -9570,6 +10244,7 @@
   "study.numbers_time.tr_1235_b1": "B2",
   "study.numbers_time.tr_1237_b1": "B2",
   "study.numbers_time.week": "A2",
+  "study.numbers_time.winter": "B2",
   "study.numbers_time.year": "A2",
   "study.numbers_time.yesterday": "A1",
   "study.numbers_time.zero": "B2",
