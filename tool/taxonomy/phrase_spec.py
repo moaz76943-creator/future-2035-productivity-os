@@ -56,8 +56,7 @@ A2|get well soon
 A2|enjoy your meal
 B1|all the best for the future
 B1|I wish you success
-B1|best wishes on your wedding
-B2|my warmest congratulations on your achievement
+B2|warmest congratulations on your success
 B2|wishing you a speedy recovery"""),
  ]),
  ('polite', 'Politeness & apologies', '🙏', [
@@ -162,12 +161,10 @@ B1|I will think about it
 B2|I would like to exchange this
 B2|could I return it"""),
   ('shop_pay', 'Paying & receipts', '🧾', """A1|I will pay in cash
-A2|can I pay by card
 A2|can I have a bag
 A2|can I have a receipt
 A2|keep the change
 B1|where do I pay
-B1|do you accept cards
 B1|can you wrap it as a gift
 B2|there seems to be a mistake in the bill
 B2|could you deliver it to my address"""),
@@ -182,7 +179,7 @@ A2|can I see the menu
 B1|we would like a quiet table
 B1|how long is the wait
 B2|could we move to another table
-B2|I would like to reserve a table for tonight"""),
+B2|I would like to book a table tonight"""),
   ('eat_order', 'Ordering', '📝', """A1|I would like water please
 A1|I would like this
 A1|what do you recommend
@@ -196,15 +193,13 @@ B2|could we have some more bread please
 B2|I would like to order for the table"""),
   ('eat_diet', 'Diet & preferences', '🥗', """A1|I am vegetarian
 A2|I do not eat meat
-A2|I am allergic to nuts
 A2|less salt please
 A2|no sugar please
 A2|not too spicy please
 B1|does it contain eggs
 B1|I cannot eat dairy
-B2|is this dish suitable for someone with an allergy
 B2|could you prepare it without oil"""),
-  ('eat_bill', 'Bill & feedback', '💳', """A1|the bill please
+  ('eat_bill', 'Bill & feedback', '🧾', """A1|the bill please
 A2|the food was delicious
 A2|it was very tasty
 A2|this is not what I ordered
@@ -276,7 +271,7 @@ A2|can we talk later
 B1|I will send you an email
 B1|the deadline is tomorrow
 B1|could you send me the file
-B2|I will get back to you as soon as possible
+B2|I will get back to you soon
 B2|let us schedule a meeting
 B2|I need more time to finish this"""),
   ('meeting', 'Meetings & email', '📧', """B1|let us start the meeting
@@ -306,7 +301,7 @@ A2|I do not speak much
 A2|please speak slowly
 B1|could you write it down
 B1|is there someone who speaks my language
-B2|I am sorry my pronunciation is not good yet
+B2|sorry my pronunciation is not good yet
 B2|please correct me if I make a mistake"""),
  ]),
  ('health', 'Health & safety', '🩺', [
@@ -319,7 +314,6 @@ A2|I feel dizzy
 A2|I need a doctor
 B1|it hurts here
 B1|I have had this for two days
-B1|I am allergic to
 B2|I have been feeling tired lately
 B2|could you give me something for the pain"""),
   ('pharmacy', 'Pharmacy & doctor', '💊', """A2|where is the pharmacy
@@ -418,7 +412,7 @@ A2|I would love to
 B1|are you free this weekend
 B1|thank you for inviting me
 B1|let us do it another time
-B2|I would like to invite you to dinner
+B2|would you like to join us for dinner
 B2|I am afraid I already have plans"""),
  ]),
  ('daily', 'Daily life', '🏡', [
