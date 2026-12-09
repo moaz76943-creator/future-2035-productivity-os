@@ -1,4 +1,554 @@
 {
+ "ar": {
+  "basics.courtesy.02_t1_101": "معذرة",
+  "core_basics.actions_and_movement.45": "يمشي",
+  "core_basics.actions_and_movement.46": "يركض",
+  "core_basics.actions_and_movement.47": "يجلس",
+  "core_basics.actions_and_movement.48": "يقف",
+  "core_basics.actions_and_movement.49": "يقفز",
+  "daily_life.food_and_shopping.144": "بيتزا",
+  "daily_life.home_and_city.it-04": "غرفة",
+  "home.appliances.it_0129": "ثلاجة",
+  "home.appliances.it_0130": "فرن",
+  "home.appliances.it_0131": "موقد",
+  "home.appliances.it_0132": "غسالة",
+  "home.appliances.it_0133": "مروحة",
+  "home.appliances.it_0134": "مكيف هواء",
+  "home.appliances.it_0135": "مكواة",
+  "home.appliances.it_0136": "غلاية",
+  "home.appliances.it_0137": "تلفاز",
+  "home.appliances.it_0139": "مايكرويف",
+  "home.appliances.it_0140": "خلاط",
+  "home.appliances.it_0141": "محمصة خبز",
+  "home.appliances.it_0142": "مكنسة كهربائية",
+  "home.appliances.it_0143": "غسالة صحون",
+  "home.appliances.it_0144": "مجمدة",
+  "home.appliances.it_0145": "مدفأة",
+  "home.appliances.it_0146": "مجفف شعر",
+  "home.appliances.it_0147": "مفتاح كهرباء",
+  "home.appliances.it_0148": "مقبس",
+  "home.appliances.it_0149": "قابس",
+  "home.appliances.it_0150": "مجفف ملابس",
+  "home.appliances.it_0151": "روبوت",
+  "home.appliances.it_0152": "منقي",
+  "home.appliances.it_0153": "مرطب",
+  "home.appliances.it_0154": "منظم الحرارة",
+  "home.appliances.it_0170_a1": "الثلاجة",
+  "home.appliances.it_0171_a1": "الفرن",
+  "home.appliances.it_0172_a1": "الموقد",
+  "home.appliances.it_0173_a1": "الغسالة",
+  "home.appliances.it_0174_a1": "المروحة",
+  "home.appliances.it_0175_a1": "مكيف الهواء",
+  "home.appliances.it_0176_a1": "المكواة",
+  "home.appliances.it_0177_a1": "الغلاية",
+  "home.appliances.it_0178_a1": "التلفاز",
+  "home.appliances.it_0180_a2": "المايكرويف",
+  "home.appliances.it_0181_a2": "الخلاط",
+  "home.appliances.it_0182_a2": "محمصة الخبز",
+  "home.appliances.it_0183_a2": "المكنسة الكهربائية",
+  "home.appliances.it_0184_a2": "غسالة الصحون",
+  "home.appliances.it_0185_a2": "المجمدة",
+  "home.appliances.it_0187_a2": "مجفف الشعر",
+  "home.appliances.it_0188_a2": "مفتاح الكهرباء",
+  "home.appliances.it_0189_a2": "المقبس الكهربائي",
+  "home.appliances.it_0190_a2": "السلك الكهربائي",
+  "home.appliances.it_0192_a2": "غسالة الملابس",
+  "home.appliances.it_0193_a2": "المصباح",
+  "home.appliances.it_0194_b1": "مجفف الملابس",
+  "home.appliances.it_0195_b1": "محضر الطعام",
+  "home.appliances.it_0196_b1": "منقي الهواء",
+  "home.appliances.it_0197_b1": "مرطب الهواء",
+  "home.appliances.it_0198_b1": "منظم الحرارة",
+  "home.appliances.it_0199_b1": "آلة القهوة",
+  "home.appliances.it_0200_b1": "مبرد الماء",
+  "home.appliances.it_0201_b1": "مقبس الحائط",
+  "home.appliances.it_0202_b1": "العداد",
+  "home.appliances.it_0203_b1": "إنذار",
+  "home.appliances.it_0204_b1": "الشاشة",
+  "home.bathroom.it_0058": "حمام",
+  "home.bathroom.it_0059": "صابون",
+  "home.bathroom.it_0060": "منشفة",
+  "home.bathroom.it_0061": "فرشاة أسنان",
+  "home.bathroom.it_0062": "معجون أسنان",
+  "home.bathroom.it_0063": "شامبو",
+  "home.bathroom.it_0064": "مرآة",
+  "home.bathroom.it_0065": "دش",
+  "home.bathroom.it_0066": "مشط",
+  "home.bathroom.it_0067": "فرشاة",
+  "home.bathroom.it_0068": "إسفنجة",
+  "home.bathroom.it_0069": "حوض الاستحمام",
+  "home.bathroom.it_0071": "بلسم",
+  "home.bathroom.it_0071_a1": "الحمام",
+  "home.bathroom.it_0072_a1": "الصابون",
+  "home.bathroom.it_0073": "سجادة حمام",
+  "home.bathroom.it_0073_a1": "المنشفة",
+  "home.bathroom.it_0074": "حامل المناشف",
+  "home.bathroom.it_0074_a1": "فرشاة الأسنان",
+  "home.bathroom.it_0075": "ستارة",
+  "home.bathroom.it_0075_a1": "معجون الأسنان",
+  "home.bathroom.it_0076": "مغسلة",
+  "home.bathroom.it_0076_a1": "الشامبو",
+  "home.bathroom.it_0077": "خيط أسنان",
+  "home.bathroom.it_0077_a1": "المرآة",
+  "home.bathroom.it_0078": "غسول الفم"
+ },
+ "gloss": {
+  "basics.courtesy.02_t1_101": {
+   "ar": "معذرة",
+   "en": "excuse me",
+   "hi": "माफ़ कीजिए"
+  },
+  "core_basics.actions_and_movement.45": {
+   "ar": "يمشي",
+   "en": "to walk",
+   "hi": "चलना"
+  },
+  "core_basics.actions_and_movement.46": {
+   "ar": "يركض",
+   "en": "to run",
+   "hi": "दौड़ना"
+  },
+  "core_basics.actions_and_movement.47": {
+   "ar": "يجلس",
+   "en": "to sit down",
+   "hi": "बैठना"
+  },
+  "core_basics.actions_and_movement.48": {
+   "ar": "يقف",
+   "en": "to stand",
+   "hi": "खड़े होना"
+  },
+  "core_basics.actions_and_movement.49": {
+   "ar": "يقفز",
+   "en": "to jump",
+   "hi": "कूदना"
+  },
+  "daily_life.food_and_shopping.144": {
+   "ar": "بيتزا",
+   "en": "pizza",
+   "hi": "पिज्जा"
+  },
+  "daily_life.home_and_city.it-04": {
+   "ar": "غرفة",
+   "en": "room",
+   "hi": "कमरा"
+  },
+  "home.appliances.it_0129": {
+   "ar": "ثلاجة",
+   "en": "refrigerator",
+   "hi": "फ्रिज"
+  },
+  "home.appliances.it_0130": {
+   "ar": "فرن",
+   "en": "oven",
+   "hi": "ओवन"
+  },
+  "home.appliances.it_0131": {
+   "ar": "موقد",
+   "en": "stove",
+   "hi": "चूल्हा"
+  },
+  "home.appliances.it_0132": {
+   "ar": "غسالة",
+   "en": "washing machine",
+   "hi": "वाशिंग मशीन"
+  },
+  "home.appliances.it_0133": {
+   "ar": "مروحة",
+   "en": "fan",
+   "hi": "पंखा"
+  },
+  "home.appliances.it_0134": {
+   "ar": "مكيف هواء",
+   "en": "air conditioner",
+   "hi": "एसी"
+  },
+  "home.appliances.it_0135": {
+   "ar": "مكواة",
+   "en": "iron",
+   "hi": "इस्त्री"
+  },
+  "home.appliances.it_0136": {
+   "ar": "غلاية",
+   "en": "kettle",
+   "hi": "केतली"
+  },
+  "home.appliances.it_0137": {
+   "ar": "تلفاز",
+   "en": "television",
+   "hi": "टेलीविजन"
+  },
+  "home.appliances.it_0139": {
+   "ar": "مايكرويف",
+   "en": "microwave",
+   "hi": "माइक्रोवेव"
+  },
+  "home.appliances.it_0140": {
+   "ar": "خلاط",
+   "en": "blender",
+   "hi": "ब्लेंडर"
+  },
+  "home.appliances.it_0141": {
+   "ar": "محمصة خبز",
+   "en": "toaster",
+   "hi": "टोस्टर"
+  },
+  "home.appliances.it_0142": {
+   "ar": "مكنسة كهربائية",
+   "en": "vacuum cleaner",
+   "hi": "वैक्यूम क्लीनर"
+  },
+  "home.appliances.it_0143": {
+   "ar": "غسالة صحون",
+   "en": "dishwasher",
+   "hi": "डिशवॉशर"
+  },
+  "home.appliances.it_0144": {
+   "ar": "مجمدة",
+   "en": "freezer",
+   "hi": "फ्रीज़र"
+  },
+  "home.appliances.it_0145": {
+   "ar": "مدفأة",
+   "en": "heater",
+   "hi": "हीटर"
+  },
+  "home.appliances.it_0146": {
+   "ar": "مجفف شعر",
+   "en": "hair dryer",
+   "hi": "हेयर ड्रायर"
+  },
+  "home.appliances.it_0147": {
+   "ar": "مفتاح كهرباء",
+   "en": "switch",
+   "hi": "स्विच"
+  },
+  "home.appliances.it_0148": {
+   "ar": "مقبس",
+   "en": "socket",
+   "hi": "सॉकेट"
+  },
+  "home.appliances.it_0149": {
+   "ar": "قابس",
+   "en": "plug",
+   "hi": "प्लग"
+  },
+  "home.appliances.it_0150": {
+   "ar": "مجفف ملابس",
+   "en": "dryer",
+   "hi": "ड्रायर"
+  },
+  "home.appliances.it_0151": {
+   "ar": "روبوت",
+   "en": "robot",
+   "hi": "रोबोट"
+  },
+  "home.appliances.it_0152": {
+   "ar": "منقي",
+   "en": "purifier",
+   "hi": "प्यूरीफायर"
+  },
+  "home.appliances.it_0153": {
+   "ar": "مرطب",
+   "en": "humidifier",
+   "hi": "ह्यूमिडिफायर"
+  },
+  "home.appliances.it_0154": {
+   "ar": "منظم الحرارة",
+   "en": "thermostat",
+   "hi": "थर्मोस्टेट"
+  },
+  "home.appliances.it_0170_a1": {
+   "ar": "الثلاجة",
+   "en": "the refrigerator",
+   "hi": "फ्रिज"
+  },
+  "home.appliances.it_0171_a1": {
+   "ar": "الفرن",
+   "en": "the oven",
+   "hi": "ओवन"
+  },
+  "home.appliances.it_0172_a1": {
+   "ar": "الموقد",
+   "en": "the stove",
+   "hi": "चूल्हा"
+  },
+  "home.appliances.it_0173_a1": {
+   "ar": "الغسالة",
+   "en": "the washing machine",
+   "hi": "वाशिंग मशीन"
+  },
+  "home.appliances.it_0174_a1": {
+   "ar": "المروحة",
+   "en": "the fan",
+   "hi": "पंखा"
+  },
+  "home.appliances.it_0175_a1": {
+   "ar": "مكيف الهواء",
+   "en": "the air conditioner",
+   "hi": "एसी"
+  },
+  "home.appliances.it_0176_a1": {
+   "ar": "المكواة",
+   "en": "the iron",
+   "hi": "इस्त्री"
+  },
+  "home.appliances.it_0177_a1": {
+   "ar": "الغلاية",
+   "en": "the kettle",
+   "hi": "केतली"
+  },
+  "home.appliances.it_0178_a1": {
+   "ar": "التلفاز",
+   "en": "the television",
+   "hi": "टेलीविजन"
+  },
+  "home.appliances.it_0180_a2": {
+   "ar": "المايكرويف",
+   "en": "the microwave",
+   "hi": "माइक्रोवेव"
+  },
+  "home.appliances.it_0181_a2": {
+   "ar": "الخلاط",
+   "en": "the blender",
+   "hi": "ब्लेंडर"
+  },
+  "home.appliances.it_0182_a2": {
+   "ar": "محمصة الخبز",
+   "en": "the toaster",
+   "hi": "टोस्टर"
+  },
+  "home.appliances.it_0183_a2": {
+   "ar": "المكنسة الكهربائية",
+   "en": "the vacuum cleaner",
+   "hi": "वैक्यूम क्लीनर"
+  },
+  "home.appliances.it_0184_a2": {
+   "ar": "غسالة الصحون",
+   "en": "the dishwasher",
+   "hi": "डिशवॉशर"
+  },
+  "home.appliances.it_0185_a2": {
+   "ar": "المجمدة",
+   "en": "the freezer",
+   "hi": "फ्रीज़र"
+  },
+  "home.appliances.it_0187_a2": {
+   "ar": "مجفف الشعر",
+   "en": "the hair dryer",
+   "hi": "हेयर ड्रायर"
+  },
+  "home.appliances.it_0188_a2": {
+   "ar": "مفتاح الكهرباء",
+   "en": "the switch",
+   "hi": "स्विच"
+  },
+  "home.appliances.it_0189_a2": {
+   "ar": "المقبس الكهربائي",
+   "en": "the electrical socket",
+   "hi": "सॉकेट"
+  },
+  "home.appliances.it_0190_a2": {
+   "ar": "السلك الكهربائي",
+   "en": "the power cord",
+   "hi": "बिजली का तार"
+  },
+  "home.appliances.it_0192_a2": {
+   "ar": "غسالة الملابس",
+   "en": "the washing machine",
+   "hi": "वाशिंग मशीन"
+  },
+  "home.appliances.it_0193_a2": {
+   "ar": "المصباح",
+   "en": "the lamp",
+   "hi": "लैंप"
+  },
+  "home.appliances.it_0194_b1": {
+   "ar": "مجفف الملابس",
+   "en": "the dryer",
+   "hi": "ड्रायर"
+  },
+  "home.appliances.it_0195_b1": {
+   "ar": "محضر الطعام",
+   "en": "the food processor",
+   "hi": "फूड प्रोसेसर"
+  },
+  "home.appliances.it_0196_b1": {
+   "ar": "منقي الهواء",
+   "en": "the air purifier",
+   "hi": "एयर प्यूरीफायर"
+  },
+  "home.appliances.it_0197_b1": {
+   "ar": "مرطب الهواء",
+   "en": "the humidifier",
+   "hi": "ह्यूमिडिफायर"
+  },
+  "home.appliances.it_0198_b1": {
+   "ar": "منظم الحرارة",
+   "en": "the thermostat",
+   "hi": "थर्मोस्टेट"
+  },
+  "home.appliances.it_0199_b1": {
+   "ar": "آلة القهوة",
+   "en": "the coffee machine",
+   "hi": "कॉफी मशीन"
+  },
+  "home.appliances.it_0200_b1": {
+   "ar": "مبرد الماء",
+   "en": "the water cooler",
+   "hi": "वाटर कूलर"
+  },
+  "home.appliances.it_0201_b1": {
+   "ar": "مقبس الحائط",
+   "en": "the wall socket",
+   "hi": "दीवार सॉकेट"
+  },
+  "home.appliances.it_0202_b1": {
+   "ar": "العداد",
+   "en": "the meter",
+   "hi": "मीटर"
+  },
+  "home.appliances.it_0203_b1": {
+   "ar": "إنذار",
+   "en": "the alarm",
+   "hi": "अलार्म"
+  },
+  "home.appliances.it_0204_b1": {
+   "ar": "الشاشة",
+   "en": "the screen",
+   "hi": "स्क्रीन"
+  },
+  "home.bathroom.it_0058": {
+   "ar": "حمام",
+   "en": "bathroom",
+   "hi": "गुसलखाना"
+  },
+  "home.bathroom.it_0059": {
+   "ar": "صابون",
+   "en": "soap",
+   "hi": "साबुन"
+  },
+  "home.bathroom.it_0060": {
+   "ar": "منشفة",
+   "en": "towel",
+   "hi": "तौलिया"
+  },
+  "home.bathroom.it_0061": {
+   "ar": "فرشاة أسنان",
+   "en": "toothbrush",
+   "hi": "टूथब्रश"
+  },
+  "home.bathroom.it_0062": {
+   "ar": "معجون أسنان",
+   "en": "toothpaste",
+   "hi": "टूथपेस्ट"
+  },
+  "home.bathroom.it_0063": {
+   "ar": "شامبو",
+   "en": "shampoo",
+   "hi": "शैम्पू"
+  },
+  "home.bathroom.it_0064": {
+   "ar": "مرآة",
+   "en": "mirror",
+   "hi": "शीशा"
+  },
+  "home.bathroom.it_0065": {
+   "ar": "دش",
+   "en": "shower",
+   "hi": "शावर"
+  },
+  "home.bathroom.it_0066": {
+   "ar": "مشط",
+   "en": "comb",
+   "hi": "कंघी"
+  },
+  "home.bathroom.it_0067": {
+   "ar": "فرشاة",
+   "en": "brush",
+   "hi": "ब्रश"
+  },
+  "home.bathroom.it_0068": {
+   "ar": "إسفنجة",
+   "en": "sponge",
+   "hi": "स्पंज"
+  },
+  "home.bathroom.it_0069": {
+   "ar": "حوض الاستحمام",
+   "en": "bathtub",
+   "hi": "बाथटब"
+  },
+  "home.bathroom.it_0071": {
+   "ar": "بلسم",
+   "en": "conditioner",
+   "hi": "कंडीशनर"
+  },
+  "home.bathroom.it_0071_a1": {
+   "ar": "الحمام",
+   "en": "the bathroom",
+   "hi": "गुसलखाना"
+  },
+  "home.bathroom.it_0072_a1": {
+   "ar": "الصابون",
+   "en": "the soap",
+   "hi": "साबुन"
+  },
+  "home.bathroom.it_0073": {
+   "ar": "سجادة حمام",
+   "en": "mat",
+   "hi": "चटाई"
+  },
+  "home.bathroom.it_0073_a1": {
+   "ar": "المنشفة",
+   "en": "the towel",
+   "hi": "तौलिया"
+  },
+  "home.bathroom.it_0074": {
+   "ar": "حامل المناشف",
+   "en": "towel rack",
+   "hi": "तौलिया स्टैंड"
+  },
+  "home.bathroom.it_0074_a1": {
+   "ar": "فرشاة الأسنان",
+   "en": "the toothbrush",
+   "hi": "टूथब्रश"
+  },
+  "home.bathroom.it_0075": {
+   "ar": "ستارة",
+   "en": "curtain",
+   "hi": "पर्दा"
+  },
+  "home.bathroom.it_0075_a1": {
+   "ar": "معجون الأسنان",
+   "en": "the toothpaste",
+   "hi": "टूथपेस्ट"
+  },
+  "home.bathroom.it_0076": {
+   "ar": "مغسلة",
+   "en": "sink",
+   "hi": "सिंक"
+  },
+  "home.bathroom.it_0076_a1": {
+   "ar": "الشامبو",
+   "en": "the shampoo",
+   "hi": "शैम्पू"
+  },
+  "home.bathroom.it_0077": {
+   "ar": "خيط أسنان",
+   "en": "dental floss",
+   "hi": "डेंटल फ्लॉस"
+  },
+  "home.bathroom.it_0077_a1": {
+   "ar": "المرآة",
+   "en": "the mirror",
+   "hi": "शीशा"
+  },
+  "home.bathroom.it_0078": {
+   "ar": "غسول الفم",
+   "en": "mouthwash",
+   "hi": "माउथवॉश"
+  }
+ },
  "items": {
   "basics.courtesy.02_t1_101": "Mi scusi",
   "basics.greetings.bye": "ci vediamo",
@@ -1950,7 +2500,6 @@
   "life.shopping.change": "resto",
   "life.shopping.cheap": "economico",
   "life.shopping.closed": "chiuso",
-  "life.shopping.credit_card": "carta di credito",
   "life.shopping.customer": "cliente",
   "life.shopping.delivery": "consegna",
   "life.shopping.discount": "sconto",
@@ -3512,7 +4061,6 @@
   "world.birds_insects.wing": "ala",
   "world.buildings_places.apartment": "appartamento",
   "world.buildings_places.bakery": "panificio",
-  "world.buildings_places.bank": "banca",
   "world.buildings_places.bridge": "ponte",
   "world.buildings_places.building": "edificio",
   "world.buildings_places.castle": "castello",
@@ -6299,7 +6847,6 @@
   "life.shopping.change": "A1",
   "life.shopping.cheap": "A1",
   "life.shopping.closed": "A1",
-  "life.shopping.credit_card": "A1",
   "life.shopping.customer": "A1",
   "life.shopping.delivery": "A2",
   "life.shopping.discount": "A2",
@@ -7861,7 +8408,6 @@
   "world.birds_insects.wing": "B2",
   "world.buildings_places.apartment": "A2",
   "world.buildings_places.bakery": "A2",
-  "world.buildings_places.bank": "A2",
   "world.buildings_places.bridge": "A2",
   "world.buildings_places.building": "A2",
   "world.buildings_places.castle": "A2",
