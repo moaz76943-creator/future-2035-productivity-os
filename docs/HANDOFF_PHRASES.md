@@ -19,3 +19,11 @@ Same idea as the word sections: a few main groups, a few clear sections under ea
 3. Section titles per language (only languages where the title is certain; the rest show English).
 4. Translations of the 375 new seed phrases: through `tool/handwork` batches (phrase concepts get ids `phrases.<section>.<id>`; A-level languages first).
    Seeds are not concepts yet: they only become concepts when a batch translates them, so no empty cards reach users.
+
+## Translation batches (2026-12-09)
+- Builder: `python3 -W ignore tool/handwork/phrases_build.py <content-packs>/packs phrasesNN_data phrases_NN.csv` (data file: `en=ar|lang1|..|langN` per phrase section;
+  each English text must be a seed of `phrase_sections.json`; the concept lands in branch `phrases.<section>`, the Arabic meaning also feeds the `ar` pack).
+  Phrase branches are skipped by `tool/taxonomy/build.py` (their tree is `phrase_sections.json`, levels A1-C2 live there).
+- Seeds changed for the owner filter: removed wedding, card payment, allergy phrases; shortened 5 seeds over 40 characters; near-duplicates of existing concepts are skipped.
+- Batch 1 (`phrases_01.csv`, de fr es it pt nl + ar): greet, polite, shop, eat, travel (dir_ask, transport, airport), 157 phrases, 1093 accepted cells.
+  Blank on purpose: pt cells where Brazil and Portugal differ (bus, train, menu, bag). Still open: work, health, phone, feelings, daily seeds and the 20 other level-A languages.

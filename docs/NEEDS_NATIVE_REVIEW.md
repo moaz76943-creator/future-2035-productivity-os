@@ -35,3 +35,9 @@ Written by hand, no native review. Check first:
 - `ar` "هودي", "عصابة رأس"; `fa` "ژاکت" (cardigan) and "پالتو" (overcoat); `sr` "дукс", "фармерке", "japanke" was fixed to "јапанке".
 - Tier B (`lt lv et sq mk be af gl eu bs az uz`): only common words were written; check `sq` "çmimi total", `mk` "образ" (cheek), `be` "лыдка" (calf), `eu` "kokots" (chin), `uz` "sholg'om", `az` "ən yaxın dost".
 - Words removed on purpose by the new owner screen (religious terms such as Eid, mosque, prayer mat; see CLEANUP_REPORT.md) are not in these batches.
+
+## Phrases batch 1 (de fr es it pt nl; ar from the concept meaning)
+Written by hand, no native review. Check first: gender (masculine forms for "I am a student/lost/not sure", fr/es/it/pt/ar); formal vs informal register
+(service situations use Sie/vous/usted/Lei/u, friends use du/tu/tú/tu/você/je); `es` "billete" (Spain) vs "boleto/pasaje" (Latin America);
+`pt` "bilhete", "tarifa", "Valeu mesmo" (informal), "Melhoras"; `nl` "Beterschap", "Heel erg bedankt"; `fr` "Bonne continuation", "Ça fait longtemps";
+`ar` "أعمل بصفة", "أنظر فقط", "كلٌّ على حدة". Phrases such as "do you have" / "where can I find" are open fragments by design.
