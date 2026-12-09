@@ -1,0 +1,75 @@
+branch,en,ar,ru,pl,tr,uk,cs,sv
+phrases.hotel,I booked a room online,حجزت غرفة عبر الإنترنت,Номер забронирован онлайн,Pokój mam zarezerwowany online,Odayı internetten ayırttım,Номер заброньовано онлайн,Pokoj mám zarezervovaný online,Jag har bokat ett rum online
+phrases.hotel,could you call a taxi for me,هل يمكنك طلب سيارة أجرة لي,"Вызовите мне такси, пожалуйста",Czy mogę prosić o taksówkę,Benim için bir taksi çağırabilir misiniz,"Викличте мені, будь ласка, таксі",Můžete mi zavolat taxi,Skulle ni kunna ringa efter en taxi åt mig
+phrases.hotel,can I leave my luggage here,هل يمكنني ترك أمتعتي هنا,Можно оставить здесь багаж,Czy mogę zostawić tu bagaż,Bagajımı burada bırakabilir miyim,Чи можна залишити тут багаж,Mohu tu nechat zavazadla,Kan jag lämna mitt bagage här
+phrases.hotel,where is the lift,أين المصعد,Где лифт,Gdzie jest winda,Asansör nerede,Де ліфт,Kde je výtah,Var finns hissen
+phrases.hotel,the air conditioning is not working,المكيف لا يعمل,Кондиционер не работает,Klimatyzacja nie działa,Klima çalışmıyor,Кондиціонер не працює,Klimatizace nefunguje,Luftkonditioneringen fungerar inte
+phrases.hotel,could I have a late check out,هل يمكنني المغادرة متأخرًا,Можно выехать позже,Czy mogę wymeldować się później,Daha geç çıkış yapabilir miyim,Чи можна виселитися пізніше,Mohu odjet později,Kan jag få checka ut senare
+phrases.sights,where can I buy tickets,أين يمكنني شراء التذاكر,Где можно купить билеты,Gdzie mogę kupić bilety,Biletleri nereden alabilirim,Де можна купити квитки,Kde mohu koupit lístky,Var kan jag köpa biljetter
+phrases.sights,is it open today,هل هو مفتوح اليوم,Сегодня открыто,Czy jest dziś otwarte,Bugün açık mı,Сьогодні відкрито,Je dnes otevřeno,Är det öppet idag
+phrases.sights,how long does the tour take,كم تستغرق الجولة,Сколько длится экскурсия,Jak długo trwa wycieczka,Tur ne kadar sürüyor,Скільки триває екскурсія,Jak dlouho trvá prohlídka,Hur lång tid tar turen
+phrases.sights,what is the best way to get there,ما أفضل طريقة للوصول إلى هناك,Как лучше всего туда добраться,Jak najlepiej tam dojechać,Oraya nasıl gidilir,Як найкраще туди дістатися,Jak se tam nejlépe dostat,Hur tar man sig dit bäst
+phrases.sights,is there an entrance fee,هل هناك رسوم دخول,Вход платный,Czy wstęp jest płatny,Giriş ücreti var mı,Вхід платний,Je vstupné,Kostar det något att komma in
+phrases.transport,does this bus go to the center,هل تذهب هذه الحافلة إلى المركز,Этот автобус идёт в центр,Czy ten autobus jedzie do centrum,Bu otobüs merkeze gider mi,Цей автобус їде до центру,Jede tento autobus do centra,Går den här bussen till centrum
+phrases.transport,where do I change trains,أين أغير القطار,Где мне сделать пересадку,Gdzie mam się przesiąść,Nerede aktarma yapmalıyım,Де мені робити пересадку,Kde mám přestoupit,Var ska jag byta tåg
+phrases.transport,please stop here,أوقف هنا من فضلك,"Остановитесь здесь, пожалуйста",Proszę się tu zatrzymać,Lütfen burada durun,"Зупиніться тут, будь ласка","Zastavte tady, prosím","Stanna här, tack"
+phrases.transport,is this the right platform,هل هذا الرصيف الصحيح,Это нужная платформа,Czy to właściwy peron,Doğru peron burası mı,Це потрібна платформа,Je to správné nástupiště,Är detta rätt perrong
+phrases.dir_ask,is there a toilet nearby,هل هناك مرحاض قريب,Здесь рядом есть туалет,Czy jest tu w pobliżu toaleta,Yakınlarda tuvalet var mı,Чи є поблизу туалет,Je tu poblíž toaleta,Finns det en toalett här i närheten
+phrases.dir_ask,where is the nearest bus stop,أين أقرب موقف حافلات,Где ближайшая автобусная остановка,Gdzie jest najbliższy przystanek autobusowy,En yakın otobüs durağı nerede,Де найближча автобусна зупинка,Kde je nejbližší autobusová zastávka,Var är närmaste busshållplats
+phrases.dir_ask,it is on the left,إنه على اليسار,Это слева,To jest po lewej,Solda,Це ліворуч,Je to vlevo,Det ligger till vänster
+phrases.dir_ask,it is on the right,إنه على اليمين,Это справа,To jest po prawej,Sağda,Це праворуч,Je to vpravo,Det ligger till höger
+phrases.dir_ask,it is straight ahead,إنه أمامك مباشرة,Это прямо впереди,To jest prosto,Hemen karşıda,Це просто попереду,Je to rovně,Det ligger rakt fram
+phrases.shop_find,I need a charger,أحتاج إلى شاحن,Мне нужна зарядка,Potrzebuję ładowarki,Bir şarj aletine ihtiyacım var,Мені потрібна зарядка,Potřebuji nabíječku,Jag behöver en laddare
+phrases.shop_find,where is the checkout,أين الدفع,Где касса,Gdzie jest kasa,Kasa nerede,Де каса,Kde je pokladna,Var är kassan
+phrases.shop_find,do you sell water,هل تبيعون الماء,У вас продаётся вода,Czy sprzedają Państwo wodę,Su satıyor musunuz,У вас продається вода,Prodáváte vodu,Säljer ni vatten
+phrases.shop_price,is this price final,هل هذا السعر نهائي,Это окончательная цена,Czy to jest cena ostateczna,Bu son fiyat mı,Це остаточна ціна,Je to konečná cena,Är det här slutpriset
+phrases.shop_price,can I pay by card,هل يمكنني الدفع بالبطاقة,Можно заплатить картой,Czy mogę zapłacić kartą,Kartla ödeyebilir miyim,Чи можна заплатити карткою,Mohu platit kartou,Kan jag betala med kort
+phrases.shop_try,do you have a smaller size,هل لديكم مقاس أصغر,У вас есть размер поменьше,Czy mają Państwo mniejszy rozmiar,Daha küçük bedeniniz var mı,У вас є менший розмір,Máte menší velikost,Har ni en mindre storlek
+phrases.shop_try,it fits well,مقاسه مناسب,Хорошо сидит,Dobrze leży,İyi oturdu,Добре сидить,Dobře sedí,Den passar bra
+phrases.shop_pay,could I see the receipt again,هل يمكنني رؤية الإيصال مرة أخرى,Можно ещё раз посмотреть чек,Czy mogę jeszcze raz zobaczyć paragon,Fişi tekrar görebilir miyim,Чи можна ще раз побачити чек,Mohu ještě jednou vidět účtenku,Kan jag få se kvittot igen
+phrases.eat_order,I would like a glass of water,أريد كوب ماء,"Стакан воды, пожалуйста",Poproszę szklankę wody,Bir bardak su istiyorum,"Склянку води, будь ласка",Prosím sklenici vody,Jag skulle vilja ha ett glas vatten
+phrases.eat_order,could we order now,هل يمكننا الطلب الآن,Можно сделать заказ,Czy możemy już zamówić,Şimdi sipariş verebilir miyiz,Чи можна зробити замовлення,Můžeme si už objednat,Kan vi beställa nu
+phrases.eat_order,I would like a small portion,أريد حصة صغيرة,"Мне маленькую порцию, пожалуйста",Poproszę małą porcję,Küçük bir porsiyon istiyorum,"Мені маленьку порцію, будь ласка",Prosím malou porci,Jag skulle vilja ha en liten portion
+phrases.eat_order,do you have a children menu,هل لديكم قائمة للأطفال,У вас есть детское меню,Czy mają Państwo menu dla dzieci,Çocuk menüsü var mı,У вас є дитяче меню,Máte dětské menu,Har ni en barnmeny
+phrases.eat_diet,I do not eat fish,لا آكل السمك,Я не ем рыбу,Nie jem ryb,Balık yemem,Я не їм рибу,Nejím ryby,Jag äter inte fisk
+phrases.eat_diet,is it gluten free,هل هو خالٍ من الغلوتين,Это без глютена,Czy to jest bezglutenowe,Glütensiz mi,Це без глютену,Je to bez lepku,Är det glutenfritt
+phrases.eat_bill,could we have the bill,هل يمكننا الحصول على الفاتورة,Можно счёт,Czy możemy prosić rachunek,Hesabı alabilir miyiz,Чи можна рахунок,Můžeme prosit účet,Kan vi få notan
+phrases.pain,my back hurts,ظهري يؤلمني,У меня болит спина,Boli mnie plecy,Sırtım ağrıyor,У мене болить спина,Bolí mě záda,Jag har ont i ryggen
+phrases.pain,my throat is sore,حلقي يؤلمني,У меня болит горло,Boli mnie gardło,Boğazım ağrıyor,У мене болить горло,Bolí mě v krku,Jag har ont i halsen
+phrases.pain,my leg hurts,ساقي تؤلمني,У меня болит нога,Boli mnie noga,Bacağım ağrıyor,У мене болить нога,Bolí mě noha,Jag har ont i benet
+phrases.pharmacy,do you have something for a cold,هل لديكم شيء للزكام,У вас есть что-нибудь от простуды,Czy macie coś na przeziębienie,Soğuk algınlığına iyi gelen bir şey var mı,У вас є щось від застуди,Máte něco na nachlazení,Har ni något mot förkylning
+phrases.pharmacy,how many times a day,كم مرة في اليوم,Сколько раз в день,Ile razy dziennie,Günde kaç kez,Скільки разів на день,Kolikrát denně,Hur många gånger om dagen
+phrases.emergency,I need help,أحتاج إلى مساعدة,Мне нужна помощь,Potrzebuję pomocy,Yardıma ihtiyacım var,Мені потрібна допомога,Potřebuji pomoc,Jag behöver hjälp
+phrases.emergency,I have been in an accident,تعرضت لحادث,Со мной произошёл несчастный случай,Zdarzył mi się wypadek,Kaza geçirdim,Зі мною трапилася аварія,Stala se mi nehoda,Jag har varit med om en olycka
+phrases.office,could we move the meeting,هل يمكننا تأجيل الاجتماع,Можем ли мы перенести встречу,Czy możemy przełożyć spotkanie,Toplantıyı erteleyebilir miyiz,Чи можемо ми перенести зустріч,Můžeme přesunout schůzku,Kan vi flytta mötet
+phrases.office,I will be on leave tomorrow,سأكون في إجازة غدًا,Завтра я в отпуске,Jutro mam wolne,Yarın izinliyim,Завтра я у відпустці,Zítra mám volno,Jag är ledig imorgon
+phrases.office,please check the document,يرجى مراجعة المستند,"Пожалуйста, проверьте документ",Proszę sprawdzić dokument,Lütfen belgeyi kontrol edin,"Будь ласка, перевірте документ",Zkontrolujte prosím dokument,"Kontrollera dokumentet, tack"
+phrases.meeting,could you share your screen,هل يمكنك مشاركة شاشتك,Вы можете показать свой экран,Czy mogą Państwo udostępnić ekran,Ekranınızı paylaşabilir misiniz,Чи можете ви показати свій екран,Můžete sdílet obrazovku,Kan ni dela er skärm
+phrases.meeting,I will take notes,سأدوّن الملاحظات,Я буду вести записи,Będę robić notatki,Not alacağım,Я вестиму нотатки,Budu si dělat poznámky,Jag för anteckningar
+phrases.meeting,let us set the next steps,لنحدد الخطوات التالية,Определим следующие шаги,Ustalmy kolejne kroki,Sonraki adımları belirleyelim,Визначмо наступні кроки,Určeme další kroky,Låt oss bestämma nästa steg
+phrases.class,what page are we on,في أي صفحة نحن,На какой мы странице,Na której jesteśmy stronie,Hangi sayfadayız,На якій ми сторінці,Na které jsme stránce,Vilken sida är vi på
+phrases.class,could you speak a bit louder,هل يمكنك التحدث بصوت أعلى قليلًا,"Говорите, пожалуйста, чуть громче",Proszę mówić trochę głośniej,Biraz daha yüksek sesle konuşabilir misiniz,"Говоріть, будь ласка, трохи голосніше",Mluvte prosím trochu hlasitěji,Kan ni prata lite högre
+phrases.class,I finished the exercise,أنهيت التمرين,Упражнение выполнено,Ćwiczenie jest zrobione,Alıştırmayı bitirdim,Вправу виконано,Cvičení mám hotové,Jag är klar med övningen
+phrases.call,I will call you tomorrow,سأتصل بك غدًا,Я позвоню вам завтра,Zadzwonię jutro,Sizi yarın arayacağım,Я зателефоную вам завтра,Zavolám vám zítra,Jag ringer er imorgon
+phrases.call,can you hear me,هل تسمعني,Вы меня слышите,Czy mnie słychać,Beni duyuyor musunuz,Ви мене чуєте,Slyšíte mě,Hör ni mig
+phrases.message,"I am running late, please wait",سأتأخر، من فضلك انتظر,"Я опаздываю, подожди, пожалуйста","Spóźnię się, poczekaj proszę","Gecikeceğim, lütfen bekle","Я запізнююся, зачекай, будь ласка","Zpozdím se, počkej prosím","Jag blir sen, vänta snälla"
+phrases.tech,my screen is frozen,شاشتي متجمدة,Мой экран завис,Mój ekran się zawiesił,Ekranım dondu,Мій екран завис,Moje obrazovka se zasekla,Min skärm har hängt sig
+phrases.tech,how do I restart it,كيف أعيد تشغيله,Как это перезагрузить,Jak to ponownie uruchomić,Bunu nasıl yeniden başlatırım,Як це перезавантажити,Jak to restartuji,Hur startar jag om den
+phrases.feel,I am proud of you,أفتخر بك,Я горжусь тобой,,Seninle gurur duyuyorum,Я пишаюся тобою,,Jag är stolt över dig
+phrases.feel,I feel better today,أشعر بتحسن اليوم,Сегодня мне лучше,Dziś czuję się lepiej,Bugün daha iyi hissediyorum,Сьогодні мені краще,Dnes se cítím lépe,Idag mår jag bättre
+phrases.opinion,that is a great idea,هذه فكرة رائعة,Это отличная идея,To świetny pomysł,Bu harika bir fikir,Це чудова ідея,To je skvělý nápad,Det är en bra idé
+phrases.friends,I enjoy your company,أستمتع بصحبتك,Мне приятно с тобой,Lubię twoje towarzystwo,Seninle olmak hoşuma gidiyor,Мені приємно з тобою,Je mi s tebou dobře,Jag trivs i ditt sällskap
+phrases.invite,shall we go for a walk,هل نذهب في نزهة,Пойдём погуляем,Pójdziemy na spacer,Yürüyüşe çıkalım mı,Підемо погуляємо,Půjdeme na procházku,Ska vi gå på en promenad
+phrases.invite,let us have coffee together,لنشرب القهوة معًا,Давай выпьем кофе вместе,Napijmy się razem kawy,Birlikte kahve içelim,Давай вип'ємо кави разом,Dejme si spolu kávu,Låt oss ta en kaffe tillsammans
+phrases.time_plans,see you at noon,أراك عند الظهر,Увидимся в полдень,Do zobaczenia w południe,Öğlen görüşürüz,Побачимося опівдні,Uvidíme se v poledne,Vi ses klockan tolv
+phrases.time_plans,I am busy this afternoon,لدي ارتباط بعد الظهر,У меня дела после обеда,Mam zajęcia po południu,Bu öğleden sonra işim var,У мене справи після обіду,Odpoledne mám něco na práci,Jag har en del att göra i eftermiddag
+phrases.weather,it is snowing,الثلج يتساقط,Идёт снег,Pada śnieg,Kar yağıyor,Йде сніг,Sněží,Det snöar
+phrases.weather,it is cloudy,الجو غائم,Облачно,Jest pochmurno,Hava bulutlu,Хмарно,Je zataženo,Det är molnigt
+phrases.weather,it is foggy,هناك ضباب,Туманно,Jest mgliście,Hava sisli,Туманно,Je mlha,Det är dimmigt
+phrases.home_talk,I will cook tonight,سأطبخ الليلة,Сегодня вечером я готовлю,Dziś wieczorem gotuję,Bu akşam ben yemek yapacağım,Сьогодні ввечері я готую,Dnes večer vařím já,Jag lagar mat ikväll
+phrases.home_talk,please close the door,أغلق الباب من فضلك,"Закрой дверь, пожалуйста","Zamknij drzwi, proszę",Lütfen kapıyı kapat,"Зачини двері, будь ласка",Zavři prosím dveře,"Stäng dörren, tack"
+phrases.routine_talk,I go for a walk every day,أتمشى كل يوم,Я гуляю каждый день,Codziennie chodzę na spacer,Her gün yürüyüşe çıkarım,Я гуляю щодня,Chodím na procházku každý den,Jag går en promenad varje dag
+phrases.routine_talk,I read before bed,أقرأ قبل النوم,Я читаю перед сном,Czytam przed snem,Yatmadan önce kitap okurum,Я читаю перед сном,Čtu před spaním,Jag läser innan jag somnar
+phrases.smalltalk,how was your day,كيف كان يومك,Как прошёл твой день,Jak minął ci dzień,Günün nasıldı,Як минув твій день,Jaký byl tvůj den,Hur har din dag varit
+phrases.smalltalk,what do you think of this city,ما رأيك في هذه المدينة,Что ты думаешь об этом городе,Co sądzisz o tym mieście,Bu şehir hakkında ne düşünüyorsun,Що ти думаєш про це місто,Co si myslíš o tomto městě,Vad tycker du om den här staden
+phrases.smalltalk,do you like it here,هل يعجبك المكان هنا,Тебе здесь нравится,Podoba ci się tutaj,Burası hoşuna gidiyor mu,Тобі тут подобається,Líbí se ti tady,Trivs du här
