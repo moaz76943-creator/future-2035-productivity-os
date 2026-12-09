@@ -1,0 +1,86 @@
+branch,en,ms,vi,ko,ja,bn,ar,fa,ur,zh,th,sr
+world.buildings_places,zoo,zoo,sở thú,동물원,動物園,চিড়িয়াখানা,حديقة حيوان,باغ وحش,چڑیا گھر,动物园,สวนสัตว์,зоолошки врт
+world.buildings_places,cinema,pawagam,rạp chiếu phim,영화관,映画館,সিনেমা হল,سينما,سینما,سنیما,电影院,โรงภาพยนตร์,биоскоп
+world.buildings_places,palace,istana,cung điện,궁전,宮殿,প্রাসাদ,قصر,کاخ,محل,宫殿,พระราชวัง,палата
+world.buildings_places,prison,penjara,nhà tù,감옥,刑務所,কারাগার,سجن,زندان,جیل,监狱,เรือนจำ,затвор
+world.city_directions,suburb,pinggir bandar,ngoại ô,교외,郊外,শহরতলি,ضاحية,حومه,مضافات,郊区,ชานเมือง,предграђе
+world.buildings_places,embassy,kedutaan,đại sứ quán,대사관,大使館,দূতাবাস,سفارة,سفارت,سفارت خانہ,大使馆,สถานทูต,амбасада
+world.city_directions,highway,lebuh raya,đường cao tốc,고속도로,高速道路,মহাসড়ক,طريق سريع,بزرگراه,شاہراہ,高速公路,ทางหลวง,аутопут
+world.buildings_places,cemetery,tanah perkuburan,nghĩa trang,묘지,墓地,কবরস্থান,مقبرة,قبرستان,قبرستان,墓地,สุสาน,гробље
+world.buildings_places,warehouse,gudang,nhà kho,창고,倉庫,গুদাম,مستودع,انبار,گودام,仓库,โกดัง,магацин
+world.buildings_places,skyscraper,pencakar langit,nhà chọc trời,고층 빌딩,高層ビル,আকাশচুম্বী ভবন,ناطحة سحاب,آسمان‌خراش,فلک بوس عمارت,摩天大楼,ตึกระฟ้า,облакодер
+world.city_directions,roundabout,bulatan,bùng binh,로터리,ロータリー,গোলচত্বর,دوار,میدان,چکر,环岛,วงเวียน,кружни ток
+world.city_directions,bus stop,perhentian bas,trạm xe buýt,버스 정류장,バス停,বাস স্টপ,موقف حافلات,ایستگاه اتوبوس,بس اسٹاپ,公交车站,ป้ายรถเมล์,аутобуско стајалиште
+world.buildings_places,town hall,dewan bandar raya,tòa thị chính,시청,市役所,টাউন হল,مبنى البلدية,شهرداری,ٹاؤن ہال,市政厅,ศาลากลาง,градска већница
+world.city_directions,main road,jalan utama,đường chính,큰길,大通り,প্রধান সড়ক,الطريق الرئيسي,جاده اصلی,مرکزی سڑک,主干道,ถนนสายหลัก,главна улица
+world.city_directions,taxi stand,perhentian teksi,bến taxi,택시 승강장,タクシー乗り場,ট্যাক্সি স্ট্যান্ড,موقف سيارات الأجرة,ایستگاه تاکسی,ٹیکسی اسٹینڈ,出租车站,จุดจอดรถแท็กซี่,такси станица
+world.buildings_places,barber shop,kedai gunting rambut,tiệm cắt tóc,이발소,床屋,সেলুন,صالون حلاقة,آرایشگاه مردانه,حجام کی دکان,理发店,ร้านตัดผม,берберница
+world.buildings_places,petrol station,stesen minyak,trạm xăng,주유소,ガソリンスタンド,পেট্রোল পাম্প,محطة وقود,پمپ بنزین,پیٹرول پمپ,加油站,ปั๊มน้ำมัน,бензинска пумпа
+world.buildings_places,railway station,stesen kereta api,ga tàu,기차역,駅,রেলস্টেশন,محطة قطار,ایستگاه راه‌آهن,ریلوے اسٹیشن,火车站,สถานีรถไฟ,железничка станица
+world.buildings_places,shopping centre,pusat membeli-belah,trung tâm mua sắm,쇼핑센터,ショッピングセンター,শপিং সেন্টার,مركز تسوق,مرکز خرید,شاپنگ سینٹر,购物中心,ศูนย์การค้า,тржни центар
+world.city_directions,pedestrian,pejalan kaki,người đi bộ,보행자,歩行者,পথচারী,,عابر پیاده,پیدل چلنے والا,行人,คนเดินถนน,пешак
+world.city_directions,flyover,jejantas,cầu vượt,고가도로,高架道路,ফ্লাইওভার,جسر علوي,روگذر,فلائی اوور,立交桥,,надвожњак
+world.vehicles,van,van,xe van,밴,バン,ভ্যান,فان,ون,وین,面包车,รถตู้,комби
+world.transport_travel,toll,tol,phí cầu đường,통행료,通行料,টোল,رسوم الطريق,عوارض,ٹول,过路费,ค่าทางด่วน,путарина
+world.transport_travel,ferry,feri,phà,여객선,フェリー,ফেরি,عبارة,کشتی,فیری,渡轮,เรือเฟอร์รี่,трајект
+world.transport_travel,parking,tempat letak kereta,bãi đỗ xe,주차,駐車場,পার্কিং,موقف سيارات,پارکینگ,پارکنگ,停车场,ที่จอดรถ,паркинг
+world.transport_travel,platform,platform,sân ga,승강장,ホーム,প্ল্যাটফর্ম,رصيف,سکو,پلیٹ فارم,站台,ชานชาลา,перон
+world.vehicles,headlight,lampu depan,đèn pha,헤드라이트,ヘッドライト,হেডলাইট,مصباح أمامي,چراغ جلو,ہیڈ لائٹ,车头灯,ไฟหน้า,фар
+world.vehicles,windshield,cermin depan,kính chắn gió,앞유리,フロントガラス,উইন্ডশিল্ড,زجاج أمامي,شیشه جلو,ونڈ اسکرین,挡风玻璃,กระจกหน้ารถ,шофершајбна
+world.transport_travel,flat tire,tayar pancit,xẹp lốp,펑크 난 타이어,パンクしたタイヤ,পাংচার,إطار مثقوب,پنچر,پنکچر,爆胎,ยางแบน,пукнута гума
+world.transport_travel,road trip,perjalanan jalan raya,chuyến đi đường dài,로드 트립,ロードトリップ,রোড ট্রিপ,رحلة برية,سفر جاده‌ای,روڈ ٹرپ,公路旅行,ทริปขับรถ,путовање аутомобилом
+world.transport_travel,bus ticket,tiket bas,vé xe buýt,버스표,バス切符,বাসের টিকিট,تذكرة حافلة,بلیت اتوبوس,بس کا ٹکٹ,公交车票,ตั๋วรถเมล์,аутобуска карта
+world.transport_travel,train ticket,tiket kereta api,vé tàu,기차표,電車の切符,ট্রেনের টিকিট,تذكرة قطار,بلیت قطار,ٹرین کا ٹکٹ,火车票,ตั๋วรถไฟ,возна карта
+world.vehicles,fire truck,trak bomba,xe cứu hỏa,소방차,消防車,ফায়ার ট্রাক,سيارة إطفاء,ماشین آتش‌نشانی,فائر ٹرک,消防车,รถดับเพลิง,ватрогасно возило
+world.vehicles,police car,kereta polis,xe cảnh sát,경찰차,パトカー,পুলিশের গাড়ি,سيارة شرطة,ماشین پلیس,پولیس کی گاڑی,警车,รถตำรวจ,полицијски аутомобил
+world.vehicles,spare tire,tayar ganti,lốp dự phòng,스페어타이어,スペアタイヤ,অতিরিক্ত টায়ার,إطار احتياطي,لاستیک زاپاس,فالتو ٹائر,备胎,ยางอะไหล่,резервна гума
+world.transport_travel,traffic jam,kesesakan lalu lintas,tắc đường,교통 체증,渋滞,যানজট,ازدحام مروري,ترافیک,ٹریفک جام,交通堵塞,รถติด,саобраћајна гужва
+world.vehicles,electric car,kereta elektrik,xe điện,전기차,電気自動車,বৈদ্যুতিক গাড়ি,سيارة كهربائية,خودروی برقی,برقی گاڑی,电动汽车,รถยนต์ไฟฟ้า,електрични аутомобил
+world.vehicles,excavator,jengkaut,máy xúc,굴착기,ショベルカー,এক্সক্যাভেটর,حفارة,بیل مکانیکی,کھدائی مشین,挖掘机,รถขุด,багер
+world.nature_weather,dew,embun,sương,이슬,露,শিশির,ندى,شبنم,اوس,露水,น้ำค้าง,роса
+world.nature_weather,hail,hujan batu,mưa đá,우박,雹,শিলাবৃষ্টি,برد,تگرگ,اولے,冰雹,ลูกเห็บ,град
+world.nature_weather,frost,fros,sương giá,서리,霜,,صقيع,یخبندان,پالا,霜,น้ำค้างแข็ง,мраз
+world.nature_weather,humid,lembap,ẩm ướt,습한,湿気の多い,আর্দ্র,رطب,مرطوب,,潮湿的,ชื้น,влажан
+world.nature_weather,windy,berangin,có gió,바람이 많이 부는,風の強い,,عاصف,بادخیز,ہوا دار,多风的,ลมแรง,ветровит
+world.nature_weather,cloudy,berawan,nhiều mây,흐린,曇りの,মেঘলা,غائم,ابری,ابر آلود,多云的,มีเมฆมาก,облачан
+world.nature_weather,cyclone,siklon,lốc xoáy,사이클론,サイクロン,ঘূর্ণিঝড়,إعصار حلزوني,گردباد,طوفان,气旋,พายุไซโคลน,циклон
+world.nature_weather,drizzle,hujan renyai,mưa phùn,이슬비,霧雨,গুঁড়িগুঁড়ি বৃষ্টি,رذاذ,نم‌نم باران,پھوار,毛毛雨,ฝนปรอย,ситна киша
+world.nature_weather,heatwave,gelombang haba,đợt nắng nóng,폭염,熱波,তাপপ্রবাহ,موجة حر,موج گرما,گرمی کی لہر,热浪,คลื่นความร้อน,топлотни талас
+world.nature_weather,forecast,ramalan cuaca,dự báo thời tiết,일기예보,天気予報,আবহাওয়ার পূর্বাভাস,توقعات الطقس,پیش‌بینی هوا,موسم کی پیشگوئی,天气预报,พยากรณ์อากาศ,временска прогноза
+world.nature_weather,sandstorm,ribut pasir,bão cát,모래폭풍,砂嵐,বালুঝড়,عاصفة رملية,طوفان شن,ریت کا طوفان,沙尘暴,พายุทราย,пешчана олуја
+world.environment,air pollution,pencemaran udara,ô nhiễm không khí,대기오염,大気汚染,বায়ুদূষণ,تلوث الهواء,آلودگی هوا,فضائی آلودگی,空气污染,มลพิษทางอากาศ,загађење ваздуха
+world.environment,global warming,pemanasan global,nóng lên toàn cầu,지구 온난화,地球温暖化,বৈশ্বিক উষ্ণতা,الاحتباس الحراري,گرمایش جهانی,عالمی حدت,全球变暖,ภาวะโลกร้อน,глобално загревање
+world.environment,renewable energy,tenaga boleh baharu,năng lượng tái tạo,재생 에너지,再生可能エネルギー,নবায়নযোগ্য শক্তি,طاقة متجددة,انرژی تجدیدپذیر,قابل تجدید توانائی,可再生能源,พลังงานหมุนเวียน,обновљива енергија
+world.environment,national park,taman negara,vườn quốc gia,국립공원,国立公園,জাতীয় উদ্যান,حديقة وطنية,پارک ملی,قومی پارک,国家公园,อุทยานแห่งชาติ,национални парк
+world.environment,noise pollution,pencemaran bunyi,ô nhiễm tiếng ồn,소음 공해,騒音公害,শব্দদূষণ,تلوث ضوضائي,آلودگی صوتی,شور کی آلودگی,噪音污染,มลพิษทางเสียง,загађење буком
+world.environment,water pollution,pencemaran air,ô nhiễm nước,수질 오염,水質汚染,জলদূষণ,تلوث المياه,آلودگی آب,آبی آلودگی,水污染,มลพิษทางน้ำ,загађење воде
+world.environment,ozone layer,lapisan ozon,tầng ôzôn,오존층,オゾン層,ওজোন স্তর,طبقة الأوزون,لایه اوزون,اوزون کی تہہ,臭氧层,ชั้นโอโซน,озонски омотач
+world.environment,fossil fuel,bahan api fosil,nhiên liệu hóa thạch,화석 연료,化石燃料,জীবাশ্ম জ্বালানি,وقود أحفوري,سوخت فسیلی,فوسل ایندھن,化石燃料,เชื้อเพลิงฟอสซิล,фосилно гориво
+world.environment,greenhouse effect,kesan rumah hijau,hiệu ứng nhà kính,온실 효과,温室効果,গ্রিনহাউস প্রভাব,,اثر گلخانه‌ای,گرین ہاؤس اثر,温室效应,ปรากฏการณ์เรือนกระจก,ефекат стаклене баште
+world.environment,deforestation,penebangan hutan,nạn phá rừng,산림 벌채,森林伐採,বন উজাড়,إزالة الغابات,جنگل‌زدایی,جنگلات کی کٹائی,森林砍伐,การตัดไม้ทำลายป่า,крчење шума
+world.environment,endangered species,spesies terancam,loài nguy cấp,멸종위기종,絶滅危惧種,বিপন্ন প্রজাতি,أنواع مهددة بالانقراض,گونه در خطر انقراض,خطرے میں پڑی نسل,濒危物种,สัตว์ใกล้สูญพันธุ์,угрожена врста
+world.environment,landfill,tapak pelupusan,bãi rác,매립지,埋立地,ভাগাড়,مكب نفايات,محل دفن زباله,کچرا گھر,垃圾填埋场,หลุมฝังกลบ,депонија
+world.environment,compost,kompos,phân hữu cơ ủ,퇴비,堆肥,কম্পোস্ট,سماد عضوي,کمپوست,کھاد,堆肥,ปุ๋ยหมัก,компост
+world.nature_weather,sunshine,cahaya matahari,ánh nắng,햇빛,日光,রোদ,ضوء الشمس,آفتاب,دھوپ,阳光,แสงแดด,сунчева светлост
+world.environment,plant a tree,tanam pokok,trồng cây,나무를 심다,木を植える,গাছ লাগানো,زراعة شجرة,درخت کاشتن,درخت لگانا,种树,ปลูกต้นไม้,посадити дрво
+world.wild_animals,bat,kelawar,con dơi,박쥐,コウモリ,বাদুড়,خفاش,خفاش,چمگادڑ,蝙蝠,ค้างคาว,слепи миш
+world.wild_animals,frog,katak,con ếch,개구리,カエル,ব্যাঙ,ضفدع,قورباغه,مینڈک,青蛙,กบ,жаба
+world.birds_insects,stork,bangau,con cò,황새,コウノトリ,,لقلق,لک‌لک,,鹳,,рода
+world.wild_animals,lizard,cicak,thằn lằn,도마뱀,トカゲ,,سحلية,مارمولک,چھپکلی,蜥蜴,กิ้งก่า,гуштер
+world.birds_insects,firefly,kelip-kelip,đom đóm,반딧불이,ホタル,জোনাকি,يراع,کرم شب‌تاب,جگنو,萤火虫,หิ่งห้อย,
+world.birds_insects,seagull,burung camar,chim hải âu,갈매기,カモメ,গাঙচিল,نورس,مرغ دریایی,,海鸥,นกนางนวล,галеб
+world.birds_insects,termite,anai-anai,con mối,흰개미,シロアリ,উইপোকা,نمل أبيض,موریانه,دیمک,白蚁,ปลวก,термит
+world.wild_animals,gorilla,gorila,khỉ đột,고릴라,ゴリラ,গরিলা,غوريلا,گوریل,گوریلا,大猩猩,กอริลลา,горила
+world.birds_insects,flamingo,flamingo,hồng hạc,홍학,フラミンゴ,ফ্লেমিংগো,فلامنغو,فلامینگو,فلیمنگو,火烈鸟,นกฟลามิงโก,фламингос
+world.birds_insects,scorpion,kala jengking,bọ cạp,전갈,サソリ,বিচ্ছু,عقرب,عقرب,بچھو,蝎子,แมงป่อง,шкорпион
+world.wild_animals,hedgehog,,,고슴도치,ハリネズミ,,قنفذ,خارپشت,,刺猬,,јеж
+world.wild_animals,porcupine,landak,nhím,호저,ヤマアラシ,শজারু,شيهم,,سیہہ,豪猪,เม่น,дикобраз
+world.birds_insects,cockroach,lipas,con gián,바퀴벌레,ゴキブリ,তেলাপোকা,صرصور,سوسک,لال بیگ,蟑螂,แมลงสาบ,бубашваба
+world.birds_insects,caterpillar,ulat,sâu bướm,애벌레,イモムシ,শুঁয়োপোকা,يرقة,کرم,سنڈی,毛毛虫,หนอนผีเสื้อ,гусеница
+world.birds_insects,kingfisher,burung pekaka,chim bói cá,물총새,カワセミ,মাছরাঙা,رفراف,ماهیخوار,,翠鸟,นกกระเต็น,водомар
+world.birds_insects,woodpecker,belatuk,chim gõ kiến,딱따구리,キツツキ,কাঠঠোকরা,نقار الخشب,دارکوب,,啄木鸟,นกหัวขวาน,детлић
+world.birds_insects,hummingbird,burung dengung,chim ruồi,벌새,ハチドリ,,طائر طنان,مرغ مگس‌خوار,ہمنگ برڈ,蜂鸟,นกฮัมมิงเบิร์ด,колибри
+world.wild_animals,polar bear,beruang kutub,gấu Bắc Cực,북극곰,ホッキョクグマ,মেরু ভালুক,دب قطبي,خرس قطبی,قطبی ریچھ,北极熊,หมีขั้วโลก,поларни медвед
+world.wild_animals,chimpanzee,cimpanzi,tinh tinh,침팬지,チンパンジー,শিম্পাঞ্জি,شمبانزي,شامپانزه,چمپینزی,黑猩猩,ชิมแปนซี,шимпанза
+world.wild_animals,orangutan,orang utan,đười ươi,오랑우탄,オランウータン,ওরাংওটান,إنسان الغاب,اورانگوتان,اورنگوٹان,红毛猩猩,อุรังอุตัง,орангутан
+world.birds_insects,wasp,tebuan,ong bắp cày,말벌,スズメバチ,ভীমরুল,دبور,زنبور,بھڑ,黄蜂,ตัวต่อ,оса
