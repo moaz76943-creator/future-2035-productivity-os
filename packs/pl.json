@@ -21,6 +21,36 @@
   "home.appliances.pl_0173": "سخان ماء",
   "home.appliances.pl_0174": "سلك توصيل كهربائي",
   "home.appliances.pl_0175": "مفتاح الكهرباء",
+  "home.appliances.pl_0773_a1": "ثلاجة",
+  "home.appliances.pl_0774_a1": "غسالة ملابس",
+  "home.appliances.pl_0775_a1": "غسالة أطباق",
+  "home.appliances.pl_0776_a1": "فرن كهربائي",
+  "home.appliances.pl_0777_a1": "موقد غاز",
+  "home.appliances.pl_0778_a1": "تلفزيون ذكي",
+  "home.appliances.pl_0779_a1": "مكواة بخار",
+  "home.appliances.pl_0780_a1": "مكنسة يدوية",
+  "home.appliances.pl_0781_a1": "مكيف هواء",
+  "home.appliances.pl_0782_a1": "مروحة غرفة",
+  "home.appliances.pl_0838_a2": "مايكرويف صغير",
+  "home.appliances.pl_0839_a2": "غلاية كهربائية",
+  "home.appliances.pl_0840_a2": "خلاط مطبخ",
+  "home.appliances.pl_0841_a2": "محمصة خبز",
+  "home.appliances.pl_0843_a2": "آلة القهوة",
+  "home.appliances.pl_0845_a2": "مقبس كهربائي",
+  "home.appliances.pl_1510_a1": "مكنسة منزلية",
+  "home.appliances.pl_1586_a2": "غلاية كهربائية",
+  "home.appliances.pl_1587_a2": "عصارة فواكه",
+  "home.appliances.pl_2451_a2": "غلاية كهربائية",
+  "home.appliances.pl_3317_a2": "عصارة فواكه",
+  "home.appliances.pl_5826_a1": "غسالة منزلية",
+  "home.appliances.pl_5828_a1": "فرن كهربائي",
+  "home.appliances.pl_5829_a1": "موقد غاز",
+  "home.appliances.pl_5832_a1": "مكنسة لاسلكية",
+  "home.appliances.pl_5833_a1": "مكيف جداري",
+  "home.appliances.pl_5834_a1": "مروحة كهربائية",
+  "home.appliances.pl_5904_a2": "خلاط يدوي",
+  "home.appliances.pl_5908_a2": "ريموت التلفزيون",
+  "home.appliances.pl_5912_a2": "عصارة فواكه",
   "home.appliances.refrigerator": "ثلاجة",
   "home.appliances.socket": "مقبس كهرباء",
   "home.appliances.television": "تلفاز",
@@ -48,6 +78,26 @@
   "home.bathroom.pl_0152": "مصرف المياه",
   "home.bathroom.pl_0153": "حامل الصابون",
   "home.bathroom.pl_0154": "يغسل يديه",
+  "home.bathroom.pl_0743_a1": "حمام",
+  "home.bathroom.pl_0745_a1": "منشفة وجه",
+  "home.bathroom.pl_0746_a1": "كوب الفرشاة",
+  "home.bathroom.pl_0747_a1": "أنبوب معجون",
+  "home.bathroom.pl_0748_a1": "زجاجة شامبو",
+  "home.bathroom.pl_0749_a1": "مرآة حائط",
+  "home.bathroom.pl_0750_a1": "مغسلة",
+  "home.bathroom.pl_0752_a1": "رأس الدش",
+  "home.bathroom.pl_0812_a2": "إسفنجة حمام",
+  "home.bathroom.pl_0813_a2": "حوض واسع",
+  "home.bathroom.pl_0814_a2": "لفة ورق",
+  "home.bathroom.pl_0815_a2": "منشفة حمام",
+  "home.bathroom.pl_0816_a2": "موزع صابون",
+  "home.bathroom.pl_0817_a2": "حصيرة حمام",
+  "home.bathroom.pl_0818_a2": "كيس غسيل",
+  "home.bathroom.pl_0819_a2": "كريم اليدين",
+  "home.bathroom.pl_1554_a2": "حوض عميق",
+  "home.bathroom.pl_5798_a1": "مرآة الحمام",
+  "home.bathroom.pl_5873_a2": "منشفة حمام",
+  "home.bathroom.pl_5875_a2": "حصيرة حمام",
   "home.bathroom.shampoo": "شامبو",
   "home.bathroom.soap": "صابون",
   "home.bathroom.toothbrush": "فرشاة أسنان",
@@ -729,6 +779,463 @@
   "world.transport_travel.taxi": "سيارة أجرة",
   "world.transport_travel.ticket": "تذكرة",
   "world.transport_travel.train": "قطار"
+ },
+ "gloss": {
+  "daily_life.home_and_city.pl_room_01": {
+   "ar": "غرفة",
+   "en": "room",
+   "hi": "कमरा"
+  },
+  "home.appliances.pl_0053": {
+   "ar": "غسالة صحون",
+   "en": "dishwasher",
+   "hi": "डिशवॉशर"
+  },
+  "home.appliances.pl_0116": {
+   "ar": "مايكرويف",
+   "en": "microwave",
+   "hi": "माइक्रोवेव"
+  },
+  "home.appliances.pl_0117": {
+   "ar": "غلاية كهربائية",
+   "en": "electric kettle",
+   "hi": "इलेक्ट्रिक केतली"
+  },
+  "home.appliances.pl_0118": {
+   "ar": "خلاط",
+   "en": "blender",
+   "hi": "ब्लेंडर"
+  },
+  "home.appliances.pl_0121": {
+   "ar": "صانع القهوة",
+   "en": "coffee maker",
+   "hi": "कॉफी मेकर"
+  },
+  "home.appliances.pl_0122": {
+   "ar": "جهاز التحكم",
+   "en": "remote control",
+   "hi": "रिमोट कंट्रोल"
+  },
+  "home.appliances.pl_0169": {
+   "ar": "شفاط المطبخ",
+   "en": "range hood",
+   "hi": "रसोई हुड"
+  },
+  "home.appliances.pl_0171": {
+   "ar": "مجمدة",
+   "en": "freezer",
+   "hi": "फ्रीज़र"
+  },
+  "home.appliances.pl_0172": {
+   "ar": "منقي الهواء",
+   "en": "air purifier",
+   "hi": "एयर प्यूरीफायर"
+  },
+  "home.appliances.pl_0173": {
+   "ar": "سخان الماء",
+   "en": "water heater",
+   "hi": "वाटर हीटर"
+  },
+  "home.appliances.pl_0174": {
+   "ar": "سلك تمديد",
+   "en": "extension cord",
+   "hi": "एक्सटेंशन बोर्ड"
+  },
+  "home.appliances.pl_0175": {
+   "ar": "مفتاح الكهرباء",
+   "en": "light switch",
+   "hi": "लाइट स्विच"
+  },
+  "home.appliances.pl_0773_a1": {
+   "ar": "ثلاجة",
+   "en": "refrigerator",
+   "hi": "फ्रीज"
+  },
+  "home.appliances.pl_0774_a1": {
+   "ar": "غسالة ملابس",
+   "en": "washing machine",
+   "hi": "वाशिंग मशीन"
+  },
+  "home.appliances.pl_0775_a1": {
+   "ar": "غسالة أطباق",
+   "en": "dishwasher",
+   "hi": "डिशवॉशर"
+  },
+  "home.appliances.pl_0776_a1": {
+   "ar": "فرن كهربائي",
+   "en": "electric oven",
+   "hi": "बिजली का ओवन"
+  },
+  "home.appliances.pl_0777_a1": {
+   "ar": "موقد غاز",
+   "en": "gas stove",
+   "hi": "गैस चूल्हा"
+  },
+  "home.appliances.pl_0778_a1": {
+   "ar": "تلفزيون ذكي",
+   "en": "smart tv",
+   "hi": "स्मार्ट टीवी"
+  },
+  "home.appliances.pl_0779_a1": {
+   "ar": "مكواة بخار",
+   "en": "steam iron",
+   "hi": "भाप की इस्त्री"
+  },
+  "home.appliances.pl_0780_a1": {
+   "ar": "مكنسة يدوية",
+   "en": "handheld vacuum",
+   "hi": "छोटा वैक्यूम"
+  },
+  "home.appliances.pl_0781_a1": {
+   "ar": "مكيف هواء",
+   "en": "air conditioner",
+   "hi": "एयर कंडीशनर"
+  },
+  "home.appliances.pl_0782_a1": {
+   "ar": "مروحة غرفة",
+   "en": "room fan",
+   "hi": "कमरे का पंखा"
+  },
+  "home.appliances.pl_0838_a2": {
+   "ar": "مايكرويف صغير",
+   "en": "small microwave",
+   "hi": "छोटा माइक्रोवेव"
+  },
+  "home.appliances.pl_0839_a2": {
+   "ar": "غلاية كهربائية",
+   "en": "electric kettle",
+   "hi": "बिजली की केतली"
+  },
+  "home.appliances.pl_0840_a2": {
+   "ar": "خلاط مطبخ",
+   "en": "kitchen blender",
+   "hi": "रसोई का ब्लेंडर"
+  },
+  "home.appliances.pl_0841_a2": {
+   "ar": "محمصة خبز",
+   "en": "bread toaster",
+   "hi": "टोस्टर"
+  },
+  "home.appliances.pl_0843_a2": {
+   "ar": "آلة القهوة",
+   "en": "coffee machine",
+   "hi": "कॉफी मशीन"
+  },
+  "home.appliances.pl_0845_a2": {
+   "ar": "مقبس كهربائي",
+   "en": "wall socket",
+   "hi": "बिजली का सॉकेट"
+  },
+  "home.appliances.pl_1510_a1": {
+   "ar": "مكنسة منزلية",
+   "en": "home vacuum",
+   "hi": "वैक्यूम क्लीनर"
+  },
+  "home.appliances.pl_1586_a2": {
+   "ar": "غلاية كهربائية",
+   "en": "electric kettle",
+   "hi": "इलेक्ट्रिक केतली"
+  },
+  "home.appliances.pl_1587_a2": {
+   "ar": "عصارة فواكه",
+   "en": "juicer",
+   "hi": "ज्यूसर"
+  },
+  "home.appliances.pl_2451_a2": {
+   "ar": "غلاية كهربائية",
+   "en": "electric kettle",
+   "hi": "इलेक्ट्रिक केतली"
+  },
+  "home.appliances.pl_3317_a2": {
+   "ar": "عصارة فواكه",
+   "en": "fruit juicer",
+   "hi": "ज्यूसर"
+  },
+  "home.appliances.pl_5826_a1": {
+   "ar": "غسالة منزلية",
+   "en": "washing machine",
+   "hi": "वाशिंग मशीन"
+  },
+  "home.appliances.pl_5828_a1": {
+   "ar": "فرن كهربائي",
+   "en": "electric oven",
+   "hi": "बिजली का ओवन"
+  },
+  "home.appliances.pl_5829_a1": {
+   "ar": "موقد غاز",
+   "en": "gas stove",
+   "hi": "गैस चूल्हा"
+  },
+  "home.appliances.pl_5832_a1": {
+   "ar": "مكنسة لاسلكية",
+   "en": "handheld vacuum",
+   "hi": "हैंड वैक्यूम"
+  },
+  "home.appliances.pl_5833_a1": {
+   "ar": "مكيف جداري",
+   "en": "air conditioner",
+   "hi": "एयर कंडीशनर"
+  },
+  "home.appliances.pl_5834_a1": {
+   "ar": "مروحة كهربائية",
+   "en": "electric fan",
+   "hi": "बिजली का पंखा"
+  },
+  "home.appliances.pl_5904_a2": {
+   "ar": "خلاط يدوي",
+   "en": "hand blender",
+   "hi": "हैंड ब्लेंडर"
+  },
+  "home.appliances.pl_5908_a2": {
+   "ar": "ريموت التلفزيون",
+   "en": "tv remote",
+   "hi": "टीवी रिमोट"
+  },
+  "home.appliances.pl_5912_a2": {
+   "ar": "عصارة فواكه",
+   "en": "juicer",
+   "hi": "ज्यूसर"
+  },
+  "home.bathroom.pl_0021": {
+   "ar": "حمام",
+   "en": "bathroom",
+   "hi": "गुसलखाना"
+  },
+  "home.bathroom.pl_0028": {
+   "ar": "مغسلة",
+   "en": "sink",
+   "hi": "सिंक"
+  },
+  "home.bathroom.pl_0029": {
+   "ar": "صنبور",
+   "en": "faucet",
+   "hi": "नल"
+  },
+  "home.bathroom.pl_0030": {
+   "ar": "دش",
+   "en": "shower",
+   "hi": "शावर"
+  },
+  "home.bathroom.pl_0090": {
+   "ar": "إسفنجة الاستحمام",
+   "en": "bath sponge",
+   "hi": "नहाने का स्पंज"
+  },
+  "home.bathroom.pl_0091": {
+   "ar": "حوض الاستحمام",
+   "en": "bathtub",
+   "hi": "बाथटब"
+  },
+  "home.bathroom.pl_0092": {
+   "ar": "ورق مرحاض",
+   "en": "toilet paper",
+   "hi": "टॉयलेट पेपर"
+  },
+  "home.bathroom.pl_0093": {
+   "ar": "رداء حمام",
+   "en": "bathrobe",
+   "hi": "गाउन"
+  },
+  "home.bathroom.pl_0094": {
+   "ar": "صابون سائل",
+   "en": "liquid soap",
+   "hi": "तरल साबुन"
+  },
+  "home.bathroom.pl_0095": {
+   "ar": "سجادة حمام",
+   "en": "bath mat",
+   "hi": "बाथ मैट"
+  },
+  "home.bathroom.pl_0096": {
+   "ar": "سلة الغسيل",
+   "en": "laundry basket",
+   "hi": "कपड़ों की टोकरी"
+  },
+  "home.bathroom.pl_0148": {
+   "ar": "بلسم شعر",
+   "en": "hair conditioner",
+   "hi": "हेयर कंडीशनर"
+  },
+  "home.bathroom.pl_0149": {
+   "ar": "خيط أسنان",
+   "en": "dental floss",
+   "hi": "दांतों का धागा"
+  },
+  "home.bathroom.pl_0150": {
+   "ar": "مقص أظافر",
+   "en": "nail scissors",
+   "hi": "नाखून की कैंची"
+  },
+  "home.bathroom.pl_0151": {
+   "ar": "رف الحمام",
+   "en": "bathroom shelf",
+   "hi": "बाथरूम की शेल्फ"
+  },
+  "home.bathroom.pl_0152": {
+   "ar": "مصرف",
+   "en": "drain",
+   "hi": "नाली"
+  },
+  "home.bathroom.pl_0153": {
+   "ar": "صبانة",
+   "en": "soap dish",
+   "hi": "साबुनदानी"
+  },
+  "home.bathroom.pl_0154": {
+   "ar": "غسل اليدين",
+   "en": "wash hands",
+   "hi": "हाथ धोना"
+  },
+  "home.bathroom.pl_0743_a1": {
+   "ar": "حمام",
+   "en": "bathroom",
+   "hi": "गुसलखाना"
+  },
+  "home.bathroom.pl_0745_a1": {
+   "ar": "منشفة وجه",
+   "en": "face towel",
+   "hi": "तौलिया"
+  },
+  "home.bathroom.pl_0746_a1": {
+   "ar": "كوب الفرشاة",
+   "en": "toothbrush cup",
+   "hi": "टूथब्रश कप"
+  },
+  "home.bathroom.pl_0747_a1": {
+   "ar": "أنبوب معجون",
+   "en": "toothpaste tube",
+   "hi": "टूथपेस्ट"
+  },
+  "home.bathroom.pl_0748_a1": {
+   "ar": "زجاجة شامبو",
+   "en": "shampoo bottle",
+   "hi": "शैम्पू की बोतल"
+  },
+  "home.bathroom.pl_0749_a1": {
+   "ar": "مرآة حائط",
+   "en": "wall mirror",
+   "hi": "दीवार का शीशा"
+  },
+  "home.bathroom.pl_0750_a1": {
+   "ar": "مغسلة",
+   "en": "washbasin",
+   "hi": "बेसिन"
+  },
+  "home.bathroom.pl_0752_a1": {
+   "ar": "رأس الدش",
+   "en": "shower head",
+   "hi": "शावर हेड"
+  },
+  "home.bathroom.pl_0812_a2": {
+   "ar": "إسفنجة حمام",
+   "en": "bath sponge",
+   "hi": "स्पंज"
+  },
+  "home.bathroom.pl_0813_a2": {
+   "ar": "حوض واسع",
+   "en": "spacious tub",
+   "hi": "बड़ा बाथटब"
+  },
+  "home.bathroom.pl_0814_a2": {
+   "ar": "لفة ورق",
+   "en": "toilet roll",
+   "hi": "टॉयलेट रोल"
+  },
+  "home.bathroom.pl_0815_a2": {
+   "ar": "منشفة حمام",
+   "en": "bath towel",
+   "hi": "बड़ा तौलिया"
+  },
+  "home.bathroom.pl_0816_a2": {
+   "ar": "موزع صابون",
+   "en": "soap dispenser",
+   "hi": "साबुन डिस्पेंसर"
+  },
+  "home.bathroom.pl_0817_a2": {
+   "ar": "حصيرة حمام",
+   "en": "bath mat",
+   "hi": "बाथ मैट"
+  },
+  "home.bathroom.pl_0818_a2": {
+   "ar": "كيس غسيل",
+   "en": "laundry bag",
+   "hi": "कपड़ों का थैला"
+  },
+  "home.bathroom.pl_0819_a2": {
+   "ar": "كريم اليدين",
+   "en": "hand cream",
+   "hi": "हाथ की क्रीम"
+  },
+  "home.bathroom.pl_1554_a2": {
+   "ar": "حوض عميق",
+   "en": "deep bathtub",
+   "hi": "गहरा बाथटब"
+  },
+  "home.bathroom.pl_5798_a1": {
+   "ar": "مرآة الحمام",
+   "en": "bathroom mirror",
+   "hi": "बाथरूम का शीशा"
+  },
+  "home.bathroom.pl_5873_a2": {
+   "ar": "منشفة حمام",
+   "en": "large bath towel",
+   "hi": "बड़ा तौलिया"
+  },
+  "home.bathroom.pl_5875_a2": {
+   "ar": "حصيرة حمام",
+   "en": "bath mat",
+   "hi": "बाथ मैट"
+  },
+  "home.bedroom.pl_0031": {
+   "ar": "غرفة نوم",
+   "en": "bedroom",
+   "hi": "सोने का कमरा"
+  },
+  "home.bedroom.pl_0037": {
+   "ar": "مصباح سرير",
+   "en": "bedside lamp",
+   "hi": "नाइट लैंप"
+  },
+  "home.bedroom.pl_0038": {
+   "ar": "منبه",
+   "en": "alarm clock",
+   "hi": "अलार्म घड़ी"
+  },
+  "home.bedroom.pl_0039": {
+   "ar": "ستارة",
+   "en": "curtain",
+   "hi": "पर्दा"
+  },
+  "home.bedroom.pl_0040": {
+   "ar": "نوم",
+   "en": "sleep",
+   "hi": "नींद"
+  },
+  "home.bedroom.pl_0098": {
+   "ar": "طاولة سرير",
+   "en": "nightstand",
+   "hi": "साइड टेबल"
+  },
+  "home.bedroom.pl_0099": {
+   "ar": "غطاء وسادة",
+   "en": "pillowcase",
+   "hi": "तकिए का गिलाफ"
+  },
+  "home.bedroom.pl_0100": {
+   "ar": "مرتبة",
+   "en": "mattress",
+   "hi": "गद्दा"
+  },
+  "home.bedroom.pl_0103": {
+   "ar": "مفرش سرير",
+   "en": "bedspread",
+   "hi": "चादर"
+  },
+  "home.bedroom.pl_0155": {
+   "ar": "فراش",
+   "en": "bedding",
+   "hi": "बिस्तर"
+  }
  },
  "items": {
   "basics.greetings.bye": "pa",
