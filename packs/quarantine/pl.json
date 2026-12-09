@@ -1,8 +1,16 @@
 {
+ "home.bedding_laundry.prayer_mat": "dywanik do modlitwy",
+ "home.house_rooms.prayer_room": "pokój modlitwy",
  "life.feelings.apathetic": "apatyczny",
  "life.feelings.indifferent": "obojętny",
+ "life.meat_fish.halal_meat": "mięso halal",
  "life.shopping.credit_card": "karta kredytowa",
  "life.shopping.tax": "podatek",
+ "study.calendar.eid": "id",
+ "study.calendar.eid_al_adha": "Id al-Adha",
+ "study.calendar.eid_al_fitr": "Id al-Fitr",
+ "study.calendar.ramadan": "ramadan",
+ "study.verbs_daily.pray": "modlić się",
  "v_pl_02001": {
   "reason": "repeated word (degenerate text)",
   "word": "nie dziękuję uprzejmie nowy nowy"
@@ -6299,5 +6307,6 @@
   "reason": "repeated word (degenerate text)",
   "word": "bezpieczne opakowanie transportowe ładunków nowy nowy nowy"
  },
- "world.buildings_places.bank": "bank"
+ "world.buildings_places.bank": "bank",
+ "world.buildings_places.mosque": "meczet"
 }

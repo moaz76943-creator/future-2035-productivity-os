@@ -1,8 +1,16 @@
 {
+ "home.bedding_laundry.prayer_mat": "молитвенный коврик",
+ "home.house_rooms.prayer_room": "молельная комната",
  "life.feelings.apathetic": "апатичный",
  "life.feelings.indifferent": "равнодушный",
+ "life.meat_fish.halal_meat": "халяльное мясо",
  "life.shopping.credit_card": "кредитная карта",
  "life.shopping.tax": "налог",
+ "study.calendar.eid": "Ураза-байрам",
+ "study.calendar.eid_al_adha": "Курбан-байрам",
+ "study.calendar.ramadan": "Рамадан",
+ "study.verbs_daily.pray": "молиться",
+ "v_ru_01772": "районная городская мечеть",
  "v_ru_01833": {
   "reason": "repeated word (degenerate text)",
   "word": "тюбик зубной пасты новый новый"
@@ -19,6 +27,7 @@
   "reason": "repeated word (degenerate text)",
   "word": "ясное голубое небо новый новый"
  },
+ "v_ru_02065": "местная районная мечеть",
  "v_ru_02128": {
   "reason": "repeated word (degenerate text)",
   "word": "кран холодной воды новый новый"
@@ -335,6 +344,7 @@
   "reason": "repeated word (degenerate text)",
   "word": "большой современный город новый новый"
  },
+ "v_ru_02373": "местная мечеть районе",
  "v_ru_02380": {
   "reason": "repeated word (degenerate text)",
   "word": "очень далеко отсюда новый новый"
@@ -867,6 +877,7 @@
   "reason": "repeated word (degenerate text)",
   "word": "большой современный город новый новый новый"
  },
+ "v_ru_02684": "местная мечеть районе новый",
  "v_ru_02685": {
   "reason": "repeated word (degenerate text)",
   "word": "зелёный общественный парк новый новый"
@@ -1683,6 +1694,7 @@
   "reason": "repeated word (degenerate text)",
   "word": "большой современный город новый новый новый новый"
  },
+ "v_ru_02995": "местная мечеть район",
  "v_ru_02996": {
   "reason": "repeated word (degenerate text)",
   "word": "зелёный общественный парк новый новый новый"
@@ -2911,6 +2923,7 @@
   "reason": "repeated word (degenerate text)",
   "word": "красивый семейный дом улица новый новый"
  },
+ "v_ru_03473": "местная мечеть район новый",
  "v_ru_03474": {
   "reason": "repeated word (degenerate text)",
   "word": "зелёный общественный парк новый новый новый новый новый"
@@ -7763,5 +7776,9 @@
   "reason": "repeated word (degenerate text)",
   "word": "основное производственное сырьё производство новый новый"
  },
- "world.buildings_places.bank": "банк"
+ "world.buildings_places.bank": "банк",
+ "world.buildings_places.mosque": "мечеть",
+ "world.city_directions.ru_0579": "мечеть",
+ "world.city_directions.ru_1301_a1": "красивая мечеть",
+ "world.city_directions.ru_6461_a1": "местная мечеть квартал"
 }

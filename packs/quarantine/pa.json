@@ -19,6 +19,7 @@
   "reason": "not in Guru script",
   "word": "ਨಳੀ"
  },
+ "home.bedding_laundry.prayer_mat": "ਜਾਨਮਾਜ਼",
  "home.colors.aquamarine": "ਐਕੁਆਮਰੀਨ",
  "home.colors.auburn": "ਲਾਲ-ਭੂਰਾ",
  "home.colors.cerulean": "ਅਸਮਾਨੀ",
@@ -39,6 +40,7 @@
  "home.colors.sepia": "ਸੈਪੀਆ",
  "home.colors.vermilion": "ਸਿੰਦੂਰੀ",
  "home.electronics.power_bank": "ਪਾਵਰ ਬੈਂਕ",
+ "home.house_rooms.prayer_room": "ਨਮਾਜ਼ ਵਾਲਾ ਕਮਰਾ",
  "home.kitchen.glass": {
   "reason": "not in Guru script",
   "word": "ਗਲਾ스"
@@ -109,6 +111,7 @@
   "reason": "not in Guru script",
   "word": "विनम्र"
  },
+ "life.meat_fish.halal_meat": "ਹਲਾਲ ਮਾਸ",
  "life.produce.carrot": {
   "reason": "not in Guru script",
   "word": "ਗাজਰ"
@@ -126,7 +129,11 @@
   "reason": "not in Guru script",
   "word": "ਜוਈ"
  },
+ "study.calendar.eid": "ਈਦ",
+ "study.calendar.eid_al_adha": "ਈਦ-ਉਲ-ਅਜ਼ਹਾ",
+ "study.calendar.eid_al_fitr": "ਈਦ-ਉਲ-ਫ਼ਿਤਰ",
  "study.calendar.equinox": "ਸਮਰਾਤ",
+ "study.calendar.ramadan": "ਰਮਜ਼ਾਨ",
  "study.calendar.solstice": "ਅਯਨਾਂਤ",
  "study.grammar_links.sometimes": {
   "reason": "not in Guru script",
@@ -177,6 +184,7 @@
   "reason": "not in Guru script",
   "word": "ਪੈﻦ"
  },
+ "study.verbs_daily.pray": "ਨਮਾਜ਼ ਪੜ੍ਹਨਾ",
  "v_pa_00718": {
   "reason": "not in Guru script",
   "word": "मूंगा"
@@ -242,6 +250,7 @@
   "word": "ह्वेल"
  },
  "world.buildings_places.bank": "ਬੈਂਕ",
+ "world.buildings_places.mosque": "ਮਸਜਿਦ",
  "world.city_directions.bakery": {
   "reason": "not in Guru script",
   "word": "बेकरी"
