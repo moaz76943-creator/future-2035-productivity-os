@@ -175,6 +175,14 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "celá pšenice na poli"
  },
+ "phrases.time_plans.what_time_does_it_open": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "V kolik to otevírá"
+ },
+ "phrases.transport.where_can_i_buy_a_metro_card": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "Kde mohu koupit kartu na metro"
+ },
  "study.calendar.eid": "bajram",
  "study.calendar.ramadan": "ramadán",
  "study.core_verbs.cs_2857": {
@@ -289,6 +297,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "odpovídajícím způsobem"
  },
+ "study.grammar_links.cs_2999": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "jednoduchá spojka a ve větě"
+ },
  "study.grammar_links.cs_3223": {
   "reason": "candidate rejected by reviewer",
   "word": "odporovací spojka ale v jasném hovoru"
@@ -386,6 +398,10 @@
   "word": "jasná bílá tabule ve třídě"
  },
  "study.verbs_daily.pray": "modlit se",
+ "v_cs_01881": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "odstín nátěru zdi"
+ },
  "v_cs_01898": {
   "reason": "spot-check: reviewer flagged it",
   "word": "nástěnné koupelnové zrcadlo"
