@@ -43,3 +43,23 @@ Same idea as the word sections: a few main groups, a few clear sections under ea
 - Batch 5 (`phrases_05.csv`, ro hu fi el bg da): the 157 phrases of batch 1, 1096 accepted cells. Next: the 171 phrases of batch 2 for the same languages (batch 6).
 - Batch 6 (`phrases_06.csv`, ro hu fi el bg da): the 171 phrases of batch 2, 1196 accepted cells. Next: batches 7-8 (id ms vi ca hr sk).
 Batch 7: id ms vi ca hr sk, batch-1 phrases, 1099 cells accepted.
+Batch 8: id ms vi ca hr sk, batch-2 phrases, 1197 cells accepted.
+Batch 9: ko ja bn hi fa ur, batch-1 phrases, 1099 cells accepted.
+Batch 10: ko ja bn hi fa ur, batch-2 phrases, 1194 cells accepted.
+  Running total (batches 1-10): 4571 + 1096 + 1196 + 1099 + 1199 + 1099 + 1193 = 11453 accepted (before the df-packs screen).
+Batch 11: zh th sr sl nb fil, batch-1 phrases, 1096 cells accepted.
+Batch 12: zh th sr sl nb fil, batch-2 phrases, 1195 cells accepted.
+Batch 13: zh_Hant generated from zh (OpenCC s2twp), 326 cells accepted.
+Batch 14 (Tier B): lt lv et is sq mk, 76 short common phrases, 530 cells accepted.
+Batch 15 (Tier B): be hy ka az kk uz, 76 short common phrases, 521 cells accepted.
+Batch 16 (Tier B): ta te ml kn mr gu, 63 short common phrases, 437 cells accepted.
+Batch 17 (Tier B): pa ne sw af gl eu bs mn ky, 63 short common phrases, 627 cells accepted.
+  Final running total (batches 1-17): 11453 + 1096 + 1193 + 326 + 530 + 521 + 437 + 627 = 16183 accepted (before the df-packs screen).
+Docs: totals after batch 17 (16183 cells); Tier C (si, rare packs) and he not written.
+Wave 2 batch 18: 74 new seeds added to phrase_spec.py, de fr es it pt nl + ar, 493 cells accepted.
+Batch 19: the 74 new seeds for ru pl tr uk cs sv (516 cells; pl/cs 'proud of you' left blank, gender uncertain). Needs native review: ru/uk register of 'ты' vs 'вы', cs/pl tykání.
+Batch 20: the 74 new seeds for ro hu fi el bg da. Gendered forms (bg/el/ro) reworded neutrally. Needs native review: hu formal/informal mix, el diacritics, fi register.
+Batch 21: the 74 new seeds for id ms vi ca hr sk (515 cells; gendered hr/sk/ca forms reworded neutrally or left blank). Needs native review: ms vs id register, vi pronouns, ca informal/formal.
+Batch 22: the 74 new seeds for ko ja bn hi fa ur. hi/ur gendered forms reworded neutrally (permission/habit phrasings). Needs native review: ko/ja politeness level, bn tum/apni mix, fa colloquial vs formal, ur/hi neutral rewrites.
+Batch 23: the 74 new seeds for zh th sr sl nb fil. sl 'proud of you' left blank (gendered). Needs native review: th particles (neutral, no khrap/kha), sr Cyrillic ekavian/ijekavian mix, fil po/opo politeness.
+Batch 24: zh_Hant for the 74 new seeds, converted from the zh cells with OpenCC s2twp (74 cells). Needs native review: Taiwan wording.

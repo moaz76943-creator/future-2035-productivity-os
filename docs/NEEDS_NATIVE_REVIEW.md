@@ -69,3 +69,63 @@ No native review. Check first: `hu` "Ebben az ügyben hívom", "Később kitiszt
 ## Phrases batch 7 (id ms vi ca hr sk, batch-1 phrases)
 - id/ms: Anda/anda for service, kamu/awak for friends; ms "Terima kasih tidak terhingga" and id "Selamat atas keberhasilanmu" were shortened for the 48-char limit.
 - vi: bạn used throughout (no age/status pronouns); ca: vostè/vós vs tu split; hr/sk: Vi/vy service, ti/ty friends; masculine past forms (hr/sk "Želio/Chcel", "Nisam siguran") are defaults to review.
+
+## Phrases batch 8 (id ms vi ca hr sk, batch-2 phrases)
+- id/ms: kamu/awak vs Anda split as in batch 7; "PR" (id, homework) is colloquial, check. id/ms "this is my brother/sister" use kakak/adik wording (age-neutral); vi uses "anh hoặc em" for the same reason.
+- ca/hr/sk: tu for friends, vostè/Vi for service; masculine speaker forms are defaults. vi class "em" (student to teacher) to review.
+
+## Phrases batch 9 (ko ja bn hi fa ur, batch-1 phrases)
+- ko: haeyo/hapsyo polite level throughout (friends too); "그쪽은 어때요" for "and you" chosen over 당신. ja: desu/masu; "個別に支払えますか" (々 is outside the Jpan script check).
+- hi/ur: aap forms; first-person verbs reworded to avoid masculine/feminine endings (e.g. "मुझे … की तलाश है", "मैं मांसाहारी नहीं हूँ"); "I do not eat meat" ur uses "گوشت خور نہیں ہوں" (check naturalness). "सेवा शुल्क/سروس چارج" check.
+- Stems with "…" (I am from, I live in, I work as, where can I find, which bus goes to ...) use the placeholder style; word order differs from English.
+- fa: polite شما forms; ur "مبارک" used for congratulations/birthday/new year (secular use, confirm). bn: apni for service, no tumi used.
+
+## Phrases batch 10 (ko ja bn hi fa ur, batch-2 phrases)
+- ko/ja: "this is my brother/sister" left blank (needs elder/younger distinction: 형/오빠/남동생, 兄/弟); ja avoids 々 (outside the Jpan script check), so しばらくお待ちください is used.
+- hi/ur: first-person verbs reworded to avoid gendered endings (e.g. "…पहुँच रहे हैं", "मेरी आँख सात बजे खुलती है"); routines use "…होता है/की आदत है" forms, check naturalness. hi "I will send you an email" and similar use "we" (करते हैं) as a neutral polite form.
+- fa: mix of formal (شما) and neutral polite forms; "او بهترین دوست من است" has no gender. bn: apni/polite; "ওকে বলবেন" for "tell him" is gender-neutral by design.
+- Stem phrases with "…" (can I speak to, I am calling about, I am excited about, on the one hand…) follow the placeholder style of batches 9.
+
+## Phrases batch 11 (zh th sr sl nb fil, batch-1 phrases)
+- zh (Hans): 您 for service phrases, 你 for friends; zh_Hant will be generated from zh with OpenCC s2twp, never hand-edited.
+- th: written without gendered particles (ครับ/ค่ะ) and mostly without first-person pronouns; "ฉันชื่อ" and a few "ของฉัน" cells use ฉัน (neutral/formal, men usually say ผม) — review. "เป็นนักศึกษา" assumes a university student.
+- sr: Cyrillic, ekavian; Vi for service, masculine/feminine past forms avoided with neutral wording (e.g. "Не знам где сам", "Није било намерно").
+- sl: vi/ti split as in earlier batches; nb: du everywhere (Norwegian has no formal register); "Jeg skal bytte fly" for "I have a connecting flight".
+- fil: "po" only in a few service phrases; blank for "I will pay in cash", "I would like a return ticket" and "I have a connecting flight" (no natural non-English Tagalog wording confirmed). Several fil cells were shortened to fit the 48-char limit.
+
+## Phrases batch 12 (zh th sr sl nb fil, batch-2 phrases)
+- zh/th: "this is my brother/sister" left blank (needs elder/younger: 哥哥/弟弟, พี่/น้อง). th avoids gender particles; "ฉัน" in a few cells (see batch 11).
+- sr/sl: neutral wording used where a past participle would show gender; where English only allows it (feel: "Љут сам", "Lačen sem", "Utrujen sem", "Помало сам нервозан", "Ali mu lahko poveste, da sem klical") the masculine form is the default and needs a native check.
+- fil: "po" in service phrases; Latin loanwords avoided (talaksan, emerhensiya) but "email/password/wifi/app" kept as everyday Filipino usage.
+- nb: du throughout. zh_Hant is derived with OpenCC (not hand-reviewed).
+
+## Phrases batch 13 (zh_Hant, derived from zh)
+- zh_Hant cells for all 326 zh phrases come from OpenCC s2twp (Taiwan wording), never typed by hand. A Traditional-Chinese native should check Taiwan-vs-Hong-Kong wording (e.g. 軟體/软件, 資訊).
+
+## Phrases batch 14 (Tier B: lt lv et is sq mk — 76 short common phrases only)
+- Tier B rule: only phrases I am certain of; gendered adjectives avoided (feelings, "I am not sure", "I am a student" are NOT included for these languages). Blanks: lt "you are right", mk "long time no see".
+- Formal register: lt jūs, lv jūs, et teie, sq ju, mk вие; is uses informal þú (Icelandic has no real formal register). mk "Ова, ве молам" stands for "I would like this".
+- Everything here needs a native pass before being treated as reviewed.
+
+## Phrases batch 15 (Tier B: be hy ka az kk uz — 76 short common phrases only)
+- Stems with "…" ("I am from", "I live in") only for be; blank for hy ka az kk uz (agglutinative word order). Blank: be "I did not mean to" (gender).
+- Religious-root words avoided on purpose: az "təqsir" (not günah), az "Ad günün təbrik olsun" (not mübarək), hy "Իմ սխալն է" (not մեղք). "rahmat/рахмет" (kk, uz) is the ordinary word for thanks and kept.
+- be "міліцыю" for police is the Belarusian official term; hy/ka sentence-final question marks omitted (Armenian ՞ mark) — add native punctuation on review. uz uses the Latin script with the apostrophe (o', g'). Not natively reviewed.
+
+## Phrases batch 16 (Tier B: ta te ml kn mr gu — 63 short common phrases only)
+- Only phrases I am certain of; stems with "…" and "I am from/live in" are NOT included (postpositional word order). Blank: "and you" for ta te ml kn.
+- Honorific/plural address (ta நீங்கள், te మీరు, ml നിങ്ങൾ, kn ನೀವು, mr तुम्ही, gu તમે); mr/gu first-person verbs only where there is no gender marking. No ZWNJ-containing cells (passport written without it).
+- Greeting-style wishes (शुभेच्छा / શુભકામના / శుభాకాంక్షలు ...) are secular wish words; a native should still confirm none reads as a blessing formula. Not natively reviewed.
+
+## Phrases batch 17 (Tier B: pa ne sw af gl eu bs mn ky — 63 short common phrases only)
+- Blank on purpose: pa "I speak a little" and "I cannot come" (gendered verbs), eu "can you help me" (unsure of the polite form). pa "may I come in" uses a neutral subjunctive.
+- sw "Ina pilipili" for "is it spicy"; af first/second person informal (jy); gl formal "vostede/Como se chama" in service phrases, informal elsewhere; bs uses "doktor" (Bosnian) and ijekavian forms; mn and ky formal address (Та / Сиз).
+- Religious-root words avoided where an alternative exists (ky "Бул менин катам" instead of күнөө; pa "ਵਧਾਈਆਂ" instead of ਮੁਬਾਰਕ). "рахмат/shukrani/ਧੰਨਵਾਦ" are the everyday words for thanks. Not natively reviewed.
+
+## Phrases section: not written on purpose (Tier C)
+- `si` (Sinhala) and every rare pack (bo ug dv ff gn hmn haw ckb as fo ...) have NO phrase cells; Hebrew is not a UI language. A native reviewer is needed before any of these is written.
+- Tier B languages have only 63-76 short phrases each (see batches 14-17 above); the longer, gendered or formal phrases of batches 1-2 were skipped there for certainty.
+
+## Phrases wave 2, batch 18 (74 NEW seeds added to phrase_spec.py; de fr es it pt nl + ar)
+- New seeds (hotel, sights, transport, directions, shopping, restaurant, health, office, class, calls, weather, home, routine, small talk) added to `tool/taxonomy/phrase_spec.py`; `phrase_sections.json` regenerated with the packs dir. The 101 older seeds (hello, thank you, yes, no ...) already exist as concepts in every pack and were not re-translated.
+- pt: many cells left blank because Brazil and Portugal differ (ingressos/bilhetes, trem/comboio, banheiro/casa de banho, tela/ecrã, resfriado/constipação, tu/você). Feelings with a gendered adjective ("I am proud of you") only written for de/nl and ar (neutral wording).
