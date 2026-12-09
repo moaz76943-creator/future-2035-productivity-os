@@ -121,3 +121,7 @@ No native review. Check first: `hu` "Ebben az ügyben hívom", "Később kitiszt
 - Blank on purpose: pa "I speak a little" and "I cannot come" (gendered verbs), eu "can you help me" (unsure of the polite form). pa "may I come in" uses a neutral subjunctive.
 - sw "Ina pilipili" for "is it spicy"; af first/second person informal (jy); gl formal "vostede/Como se chama" in service phrases, informal elsewhere; bs uses "doktor" (Bosnian) and ijekavian forms; mn and ky formal address (Та / Сиз).
 - Religious-root words avoided where an alternative exists (ky "Бул менин катам" instead of күнөө; pa "ਵਧਾਈਆਂ" instead of ਮੁਬਾਰਕ). "рахмат/shukrani/ਧੰਨਵਾਦ" are the everyday words for thanks. Not natively reviewed.
+
+## Phrases section: not written on purpose (Tier C)
+- `si` (Sinhala) and every rare pack (bo ug dv ff gn hmn haw ckb as fo ...) have NO phrase cells; Hebrew is not a UI language. A native reviewer is needed before any of these is written.
+- Tier B languages have only 63-76 short phrases each (see batches 14-17 above); the longer, gendered or formal phrases of batches 1-2 were skipped there for certainty.
