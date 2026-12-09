@@ -1,0 +1,139 @@
+branch,en,eu,zh,bs,mn,ky,fil
+world.directions,flank,alboa,侧面,bok,хажуу,капталы,tagiliran
+world.directions,zenith,zenita,天顶,zenit,орой,зенит,sukdulan
+world.directions,aligned,lerrokatua,对齐的,poravnat,эгнээнд,тегиз,nakahanay
+world.directions,lateral,alboko,侧向的,bočni,хажуугийн,капталдагы,patagilid
+world.directions,outward,kanporantz,向外,prema van,гадагш,сыртты көздөй,palabas
+world.directions,spatial,espaziala,空间的,prostorni,орон зайн,мейкиндик,pang-espasyo
+world.directions,adjacent,ondokoa,相邻的,susjedni,зэргэлдээх,жанаша,katabi
+world.directions,latitude,latitudea,纬度,geografska širina,өргөрөг,кеңдик,latitud
+world.directions,vertical,bertikala,垂直的,okomit,босоо,тик,patayo
+world.directions,vicinity,inguruak,附近,okolica,орчин,тегерек,kapaligiran
+world.directions,longitude,longitudea,经度,geografska dužina,уртраг,узундук,longhitud
+world.directions,perimeter,perimetroa,周长,opseg,периметр,периметр,perimetro
+world.directions,periphery,periferia,边缘,periferija,захын хэсэг,четки,laylayan
+world.directions,proximity,hurbiltasuna,邻近,blizina,ойр байдал,жакындык,pagkalapit
+world.directions,concentric,kontzentrikoa,同心的,koncentričan,төвлөрсөн,концентрдүү,magkasentro
+world.directions,foreground,lehen planoa,前景,prvi plan,урд хэсэг,алдыңкы план,harapan
+world.directions,horizontal,horizontala,水平的,vodoravan,хэвтээ,жаткан,pahalang
+world.directions,coordinates,koordenatuak,坐标,koordinate,координат,координаттар,mga koordinado
+world.directions,orientation,orientazioa,方位,orijentacija,чиг баримжаа,багыт,oryentasyon
+world.directions,perpendicular,perpendikularra,垂直的,okomit,перпендикуляр,перпендикуляр,patayo
+world.directions,northeast,ipar-ekialdea,东北,sjeveroistok,зүүн хойд,түндүк-чыгыш,hilagang-silangan
+world.directions,southwest,hego-mendebaldea,西南,jugozapad,баруун өмнөд,түштүк-батыш,timog-kanluran
+world.directions,how far,zenbat urrun,多远,koliko daleko,хэр хол,кандай алыс,gaano kalayo
+world.directions,behind you,zure atzean,在你后面,iza vas,таны ард,сенин артыңда,sa likod mo
+world.directions,walking distance,oinez distantzia,步行距离,pješačka udaljenost,алхах зай,жөө барчу аралык,layong lakaran
+world.directions,cardinal directions,oinarrizko norabideak,基本方位,strane svijeta,дэлхийн зүг,дүйнөнүн тарабы,mga pangunahing direksyon
+world.directions,on the left,ezkerrean,在左边,lijevo,зүүн талд,сол жакта,sa kaliwa
+world.directions,on the right,eskuinean,在右边,desno,баруун талд,оң жакта,sa kanan
+world.directions,at the corner,izkinan,在拐角处,na uglu,булан дээр,бурчта,sa kanto
+world.directions,follow the road,jarraitu errepideari,沿着这条路走,slijedite put,замаар яв,жолду ээрчи,sundan ang kalsada
+world.directions,midway,bidearen erdian,中途,na pola puta,дундуур,жарым жолдо,nasa kalagitnaan
+world.directions,margin,marjina,边距,margina,захын зай,чет,margin
+world.directions,heading,norabidea,方向,smjer,чиглэл,багыт,direksyon
+world.directions,linear,lineala,线性的,linearan,шугаман,сызыктуу,linyar
+world.directions,vector,bektorea,向量,vektor,вектор,вектор,bektor
+world.directions,adjoining,ondoan dagoena,毗连的,susjedni,залгаа,жанаша,magkadikit
+world.directions,intersecting,ebakitzen dena,相交的,sijeku,огтлолцсон,кесилишкен,nagsasalubong
+world.directions,north side,iparraldea,北侧,sjeverna strana,хойд тал,түндүк тарап,hilagang bahagi
+world.directions,opposite side,aurkako aldea,对面,suprotna strana,эсрэг тал,карама-каршы тарап,kabilang panig
+home.colors,tan,beltza-marroia,棕褐色,preplanuo,бараан шаргал,күрөң,kayumanggi
+home.colors,cyan,ziana,青色,cijan,тэнгэр цэнхэр,көгүш,sian
+home.colors,cream,krema,奶油色,krem,цөцгийн өнгө,каймак түс,krema
+home.colors,khaki,kaki,卡其色,kaki,хаки,хаки,kaki
+home.colors,lemon,limoi-kolorea,柠檬色,limun žuta,нимбэгний өнгө,лимон түс,dilaw na lemon
+home.colors,pearl,perla-kolorea,珍珠色,bisernobijela,сувдан,бермет түс,kulay perlas
+home.colors,violet,more,紫罗兰色,ljubičasta,нил ягаан,кызгылт көк,lila
+home.colors,magenta,magenta,品红色,magenta,маджента,маджента,magenta
+home.colors,platinum,platino-kolorea,铂金色,platinasta,цагаан алт,платина түс,kulay platino
+home.colors,ivory,boli-kolorea,象牙色,boja slonovače,заан соёо өнгө,пил сөөгү түс,kulay garing
+home.colors,lime,lima-kolorea,青柠色,limeta,нимбэгний ногоон,лайм,berdeng lime
+home.colors,onyx,oniza,黑玛瑙色,oniks,оникс,оникс,onyx
+home.colors,jade,jada,翡翠色,žad,хүрэн ногоон,нефрит,jade
+home.colors,moss,goroldio-kolorea,苔绿色,mahovinasta,хөвд ногоон,мөк түс,berdeng lumot
+home.colors,azure,urdin-zerua,天蓝色,azurna,тэнгэр цэнхэр,көк,bughaw na parang langit
+home.colors,coral,koral-kolorea,珊瑚色,koralna,шүр өнгө,маржан түс,kulay koral
+home.colors,lilac,lila,丁香紫,lila,голт ягаан,ачык кызгылт көк,lila
+home.colors,ochre,okrea,赭色,oker,охр,охра,okre
+home.colors,sepia,sepia,乌贼墨色,sepija,сепиа,сепия,sepia
+home.colors,wheat,gari-kolorea,麦色,pšenična,буудай өнгө,буудай түс,kulay trigo
+home.colors,auburn,gaztain-gorrixka,赤褐色,kestenjasta,улаавтар хүрэн,кызгылт күрөң,mapulang kayumanggi
+home.colors,cobalt,kobaltoa,钴蓝色,kobalt,кобальт,кобальт,kobalt
+home.colors,garnet,granatea,石榴红,granat,анар,гранат,garnet
+home.colors,apricot,abrikot-kolorea,杏色,marelica,чангаанз,өрүк түс,kulay aprikot
+home.colors,fuchsia,fuxia,紫红色,fuksija,фукси,фуксия,pukyutin
+home.colors,saffron,azafrai-kolorea,藏红花色,šafran,шафран,шафран,kulay safron
+home.colors,charcoal,ikatz-kolorea,炭灰色,boja ugljena,нүүрсэн өнгө,көмүр түс,kulay uling
+home.colors,chestnut,gaztain-kolorea,栗色,kestenjasta,туулайн хүрэн,каштан түс,kulay kastanyas
+home.colors,cinnamon,kanela-kolorea,肉桂色,boja cimeta,шанцай,корица түс,kulay kanela
+home.colors,aquamarine,akuamarina,海蓝宝石色,akvamarin,аквамарин,аквамарин,akwamarin
+home.colors,steel,altzairu-kolorea,钢蓝色,čelična,ган өнгө,болот түс,kulay bakal
+home.colors,fawn,marroi argia,淡黄褐色,svijetlosmeđa,цайвар хүрэн,ачык күрөң,maputlang kayumanggi
+home.colors,umber,umbra,赭褐色,umbra,умбра,умбра,umbra
+home.colors,carmine,karmina,胭脂红,karmin,кармин,кармин,karmin
+home.colors,vermilion,bermilioa,朱红色,cinober,цинобар,киноварь,bermilyon
+home.colors,ultramarine,ultramarina,群青色,ultramarin,ультрамарин,ультрамарин,ultramarino
+home.colors,malachite,malakita,孔雀石绿,malahit,малахит,малахит,malakit
+study.math,cone,konoa,圆锥,konus,конус,конус,kono
+study.math,cube,kuboa,立方体,kocka,куб,куб,kubo
+study.math,plus,gehi,加,plus,нэмэх,плюс,dagdag
+study.math,chart,diagrama,图表,dijagram,диаграмм,диаграмма,tsart
+study.math,graph,grafikoa,图,graf,график,график,grap
+study.math,minus,ken,减,minus,хасах,минус,bawas
+study.math,power,berretura,幂,potencija,зэрэг,даража,bilang na kapangyarihan
+study.math,ratio,erlazioa,比率,omjer,харьцаа,катыш,ratio
+study.math,equals,berdin,等于,jednako,тэнцүү,барабар,katumbas ng
+study.math,factor,faktorea,因数,faktor,үржигдэхүүн,көбөйтүүчү,salik
+study.math,radius,erradioa,半径,poluprečnik,радиус,радиус,radyus
+study.math,sphere,esfera,球体,sfera,бөмбөрцөг,шар,esperyo
+study.math,maximum,gehienezkoa,最大值,maksimum,дээд хэмжээ,максимум,pinakamataas
+study.math,minimum,gutxienekoa,最小值,minimum,доод хэмжээ,минимум,pinakamababa
+study.math,cylinder,zilindroa,圆柱体,valjak,цилиндр,цилиндр,silindro
+study.math,diameter,diametroa,直径,promjer,диаметр,диаметр,diyametro
+study.math,multiple,multiploa,倍数,višekratnik,үржвэр,эселик,multiplo
+study.math,parallel,paraleloa,平行的,paralelan,зэрэгцээ,параллель,magkaparalelo
+study.math,remainder,hondarra,余数,ostatak,үлдэгдэл,калдык,natira
+study.math,statistics,estatistika,统计学,statistika,статистик,статистика,estadistika
+study.math,probability,probabilitatea,概率,vjerovatnoća,магадлал,ыктымалдуулук,probabilidad
+study.math,less than,baino gutxiago,小于,manje od,-аас бага,кем,mas mababa sa
+study.math,square root,erro karratua,平方根,kvadratni korijen,квадрат язгуур,квадрат тамыр,parisukat na ugat
+study.math,greater than,baino gehiago,大于,veće od,-аас их,чоң,mas mataas sa
+study.math,prime number,zenbaki lehena,质数,prost broj,анхны тоо,жөнөкөй сан,
+study.math,whole number,zenbaki osoa,整数,cijeli broj,бүхэл тоо,бүтүн сан,buong bilang
+study.math,negative number,zenbaki negatiboa,负数,negativan broj,сөрөг тоо,терс сан,negatibong bilang
+study.math,positive number,zenbaki positiboa,正数,pozitivan broj,эерэг тоо,оң сан,positibong bilang
+life.daily_routine,doze,lo-kuluxka egin,打盹,dremuckati,,көз ирмөө,umidlip
+life.daily_routine,drowsy,logura,昏昏欲睡的,pospan,нойрмог,уйкучул,inaantok
+life.daily_routine,snooze,siesta labur,小睡,dremež,жаахан унтах,,saglit na tulog
+life.daily_routine,unwind,lasaitu,放松,opustiti se,тайвшрах,эс алуу,magpahinga
+life.daily_routine,fatigue,nekea,疲劳,umor,ядаргаа,чарчоо,pagod
+life.daily_routine,hydrate,ura edan,补水,hidrirati,ус уух,суу ичүү,uminom ng tubig
+life.daily_routine,shampoo,xanpua,洗发水,šampon,шампунь,шампунь,shampoo
+life.daily_routine,stretch,luzatu,伸展,istezanje,сунгах,чоюлуу,mag-unat
+life.daily_routine,warm-up,berotzea,热身,zagrijavanje,халаалт,жылытуу,pampainit
+life.daily_routine,sluggish,astuna,迟钝的,troma,удаан,жай,matamlay
+life.daily_routine,oversleep,lo gehiegi egin,睡过头,prespavati,хэтрүүлэн унтах,уктап калуу,
+life.daily_routine,rejuvenate,berpiztu,恢复活力,pomladiti,сэргээх,жаңыртуу,magpabata
+study.language_learning,noun,izena,名词,imenica,нэр үг,зат атооч,pangngalan
+study.language_learning,verb,aditza,动词,glagol,үйл үг,этиш,pandiwa
+study.language_learning,idiom,idiomatikoa,习语,idiom,хэлц үг,идиома,idyoma
+study.language_learning,tense,aldia,时态,vrijeme,цаг,чак,panahunan
+study.language_learning,adverb,adberbioa,副词,prilog,үйл үгийн тодотгол,тактооч,pang-abay
+study.language_learning,plural,plurala,复数,množina,олон тоо,көптүк,maramihan
+study.language_learning,antonym,antonimoa,反义词,antonim,эсрэг утга,антоним,kasalungat
+study.language_learning,pronoun,izenordaina,代词,zamjenica,төлөөний үг,ат атооч,panghalip
+study.language_learning,proverb,atsotitza,谚语,poslovica,зүйр цэцэн үг,макал,salawikain
+study.language_learning,synonym,sinonimoa,同义词,sinonim,ижил утгатай үг,синоним,kasingkahulugan
+study.language_learning,feminine,femeninoa,阴性,ženski rod,эмэгтэй хүйс,ургаачы род,pambabae
+study.language_learning,speaking,hitz egitea,口语,govor,ярих,сүйлөө,pagsasalita
+study.language_learning,subtitle,azpitituluak,字幕,titl,хадмал орчуулга,коштомча жазуу,subtitle
+study.language_learning,adjective,adjektiboa,形容词,pridjev,тэмдэг нэр,сын атооч,pang-uri
+study.language_learning,flashcard,ikasketa-txartela,单词卡,kartica za učenje,сурах карт,окуу картасы,flashcard
+study.language_learning,listening,entzumena,听力,slušanje,сонсох,угуу,pakikinig
+study.language_learning,masculine,maskulinoa,阳性,muški rod,эрэгтэй хүйс,эркек род,panlalaki
+study.language_learning,punctuation,puntuazioa,标点符号,interpunkcija,цэг тэмдэг,тыныш белгилер,bantas
+study.language_learning,grammar rule,gramatika-araua,语法规则,gramatičko pravilo,дүрмийн дүрэм,грамматикалык эреже,tuntunin sa balarila
+study.language_learning,mother tongue,ama hizkuntza,母语,maternji jezik,эх хэл,эне тили,katutubong wika
+study.language_learning,capital letter,letra larria,大写字母,veliko slovo,том үсэг,баш тамга,malaking titik
+study.language_learning,foreign language,atzerriko hizkuntza,外语,strani jezik,гадаад хэл,чет тил,banyagang wika
