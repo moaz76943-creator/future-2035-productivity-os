@@ -93,7 +93,19 @@
        ]
       },
       {
+       "en": "safe travels",
+       "level": "A1"
+      },
+      {
        "en": "welcome back",
+       "level": "A1"
+      },
+      {
+       "en": "get home safely",
+       "level": "A1"
+      },
+      {
+       "en": "keep in touch",
        "level": "A1"
       },
       {
@@ -135,6 +147,10 @@
        "level": "A2"
       },
       {
+       "en": "have a great weekend",
+       "level": "A2"
+      },
+      {
        "en": "have a lovely day",
        "level": "A2"
       },
@@ -147,7 +163,23 @@
        ]
       },
       {
+       "en": "how are you doing",
+       "level": "A2"
+      },
+      {
+       "en": "how have you been",
+       "level": "A2"
+      },
+      {
+       "en": "how is it going",
+       "level": "A2"
+      },
+      {
        "en": "see you next week",
+       "level": "A2"
+      },
+      {
+       "en": "talk to you later",
        "level": "A2"
       },
       {
@@ -244,6 +276,10 @@
        ]
       },
       {
+       "en": "are you new here",
+       "level": "A2"
+      },
+      {
        "en": "I am a student",
        "level": "A2",
        "keys": [
@@ -270,6 +306,18 @@
        ]
       },
       {
+       "en": "pleased to meet you",
+       "level": "A2"
+      },
+      {
+       "en": "where do you live",
+       "level": "A2"
+      },
+      {
+       "en": "I speak a little English",
+       "level": "A2"
+      },
+      {
        "en": "I am from a small town",
        "level": "A2"
       },
@@ -282,6 +330,26 @@
       },
       {
        "en": "I am here for work",
+       "level": "B1"
+      },
+      {
+       "en": "how do you spell your name",
+       "level": "B1"
+      },
+      {
+       "en": "how long have you been here",
+       "level": "B1"
+      },
+      {
+       "en": "it was a pleasure meeting you",
+       "level": "B1"
+      },
+      {
+       "en": "sorry, I did not catch your name",
+       "level": "B1"
+      },
+      {
+       "en": "what do you do for a living",
        "level": "B1"
       },
       {
@@ -301,6 +369,10 @@
        "keys": [
         "phrases.intro.allow_me_to_introduce_my_famil"
        ]
+      },
+      {
+       "en": "I would like you to meet my friend",
+       "level": "B2"
       }
      ]
     },
@@ -324,6 +396,10 @@
        ]
       },
       {
+       "en": "by the way",
+       "level": "A1"
+      },
+      {
        "en": "how are you",
        "level": "A1",
        "keys": [
@@ -339,8 +415,24 @@
        ]
       },
       {
+       "en": "speaking of which",
+       "level": "A1"
+      },
+      {
+       "en": "that makes sense",
+       "level": "A1"
+      },
+      {
+       "en": "what a coincidence",
+       "level": "A1"
+      },
+      {
        "en": "it is nice here",
        "level": "A1"
+      },
+      {
+       "en": "tell me more",
+       "level": "A2"
       },
       {
        "en": "are you from here",
@@ -348,6 +440,18 @@
       },
       {
        "en": "did you sleep well",
+       "level": "A2"
+      },
+      {
+       "en": "do you live nearby",
+       "level": "A2"
+      },
+      {
+       "en": "how is the family",
+       "level": "A2"
+      },
+      {
+       "en": "how is work going",
        "level": "A2"
       },
       {
@@ -365,7 +469,23 @@
        ]
       },
       {
+       "en": "nothing much, just working",
+       "level": "A2"
+      },
+      {
+       "en": "time flies so fast",
+       "level": "A2"
+      },
+      {
        "en": "what a beautiful day",
+       "level": "A2"
+      },
+      {
+       "en": "what a small world",
+       "level": "A2"
+      },
+      {
+       "en": "any plans for the weekend",
        "level": "A2"
       },
       {
@@ -380,11 +500,23 @@
        ]
       },
       {
+       "en": "have you been here before",
+       "level": "A2"
+      },
+      {
        "en": "how is your day going",
        "level": "A2",
        "keys": [
         "phrases.smalltalk.how_is_your_day_going"
        ]
+      },
+      {
+       "en": "how was the traffic today",
+       "level": "A2"
+      },
+      {
+       "en": "I know what you mean",
+       "level": "A2"
       },
       {
        "en": "what have you been up to",
@@ -442,6 +574,10 @@
        "keys": [
         "phrases.smalltalk.how_have_things_been_with_you_"
        ]
+      },
+      {
+       "en": "what do you do in your free time",
+       "level": "B2"
       }
      ]
     },
@@ -472,6 +608,38 @@
        ]
       },
       {
+       "en": "welcome home",
+       "level": "A1"
+      },
+      {
+       "en": "believe in yourself",
+       "level": "A1"
+      },
+      {
+       "en": "enjoy your vacation",
+       "level": "A1"
+      },
+      {
+       "en": "hang in there",
+       "level": "A1"
+      },
+      {
+       "en": "keep pushing forward",
+       "level": "A1"
+      },
+      {
+       "en": "never stop learning",
+       "level": "A1"
+      },
+      {
+       "en": "practice makes perfect",
+       "level": "A1"
+      },
+      {
+       "en": "you deserve it",
+       "level": "A1"
+      },
+      {
        "en": "enjoy your holiday",
        "level": "A2"
       },
@@ -497,6 +665,22 @@
        ]
       },
       {
+       "en": "congratulations on your graduation",
+       "level": "A2"
+      },
+      {
+       "en": "do not give up",
+       "level": "A2"
+      },
+      {
+       "en": "every small step counts",
+       "level": "A2"
+      },
+      {
+       "en": "everything will be alright",
+       "level": "A2"
+      },
+      {
        "en": "have a good trip",
        "level": "A2",
        "keys": [
@@ -508,7 +692,67 @@
        "level": "A2"
       },
       {
+       "en": "I believe in you",
+       "level": "A2"
+      },
+      {
+       "en": "mistakes help you grow",
+       "level": "A2"
+      },
+      {
+       "en": "stay positive and patient",
+       "level": "A2"
+      },
+      {
+       "en": "wishing you continued success",
+       "level": "A2"
+      },
+      {
+       "en": "you can do it",
+       "level": "A2"
+      },
+      {
+       "en": "you have got this",
+       "level": "A2"
+      },
+      {
+       "en": "best wishes to you both",
+       "level": "A2"
+      },
+      {
+       "en": "congratulations on your new job",
+       "level": "A2"
+      },
+      {
        "en": "good luck with your exam",
+       "level": "A2"
+      },
+      {
+       "en": "hard work always pays off",
+       "level": "A2"
+      },
+      {
+       "en": "keep up the good work",
+       "level": "A2"
+      },
+      {
+       "en": "stay focused on your goal",
+       "level": "A2"
+      },
+      {
+       "en": "well done on your achievement",
+       "level": "A2"
+      },
+      {
+       "en": "wishing you all the best",
+       "level": "A2"
+      },
+      {
+       "en": "you are making great progress",
+       "level": "A2"
+      },
+      {
+       "en": "you handled that really well",
        "level": "A2"
       },
       {
@@ -530,7 +774,23 @@
        ]
       },
       {
+       "en": "I am so happy for you",
+       "level": "B1"
+      },
+      {
        "en": "I wish you all the best",
+       "level": "B1"
+      },
+      {
+       "en": "keep going, you are almost there",
+       "level": "B1"
+      },
+      {
+       "en": "may your new home bring you happiness",
+       "level": "B1"
+      },
+      {
+       "en": "take it one step at a time",
        "level": "B1"
       },
       {
@@ -577,12 +837,20 @@
        ]
       },
       {
+       "en": "my pleasure",
+       "level": "A1"
+      },
+      {
        "en": "thank you",
        "level": "A1",
        "keys": [
         "basics.greetings.thank_you",
         "study.polite_phrases.thank_you"
        ]
+      },
+      {
+       "en": "please help yourself",
+       "level": "A1"
       },
       {
        "en": "you are welcome",
@@ -625,6 +893,14 @@
        "level": "A2"
       },
       {
+       "en": "do not mention it",
+       "level": "A2"
+      },
+      {
+       "en": "no problem at all",
+       "level": "A2"
+      },
+      {
        "en": "Please accept my gratitude",
        "level": "A2",
        "keys": [
@@ -636,7 +912,19 @@
        "level": "A2"
       },
       {
+       "en": "thanks for the suggestion",
+       "level": "A2"
+      },
+      {
        "en": "thanks for your advice",
+       "level": "A2"
+      },
+      {
+       "en": "could you repeat that, please",
+       "level": "A2"
+      },
+      {
+       "en": "do not worry about it",
        "level": "A2"
       },
       {
@@ -721,6 +1009,10 @@
        ]
       },
       {
+       "en": "thank you for resolving this so quickly",
+       "level": "B1"
+      },
+      {
        "en": "thank you in advance",
        "level": "B2",
        "keys": [
@@ -801,6 +1093,10 @@
        "level": "A2"
       },
       {
+       "en": "I am so sorry",
+       "level": "A2"
+      },
+      {
        "en": "I made a mistake",
        "level": "A2"
       },
@@ -812,7 +1108,15 @@
        ]
       },
       {
+       "en": "it was my mistake",
+       "level": "A2"
+      },
+      {
        "en": "sorry I am late",
+       "level": "A2"
+      },
+      {
+       "en": "sorry to keep you waiting",
        "level": "A2"
       },
       {
@@ -855,6 +1159,14 @@
        "level": "B1"
       },
       {
+       "en": "we sincerely apologize for the inconvenience",
+       "level": "B1"
+      },
+      {
+       "en": "I did not mean to do that",
+       "level": "B1"
+      },
+      {
        "en": "please accept my apologies",
        "level": "B2",
        "keys": [
@@ -893,6 +1205,14 @@
       },
       {
        "en": "can I have",
+       "level": "A1"
+      },
+      {
+       "en": "count me in",
+       "level": "A1"
+      },
+      {
+       "en": "maybe another time",
        "level": "A1"
       },
       {
@@ -956,6 +1276,14 @@
        "level": "A2"
       },
       {
+       "en": "I appreciate your patience",
+       "level": "A2"
+      },
+      {
+       "en": "I recommend starting early",
+       "level": "A2"
+      },
+      {
        "en": "I would like to",
        "level": "A2",
        "keys": [
@@ -968,6 +1296,10 @@
        "keys": [
         "study.polite_phrases.if_you_dont_mind"
        ]
+      },
+      {
+       "en": "let us plan ahead",
+       "level": "A2"
       },
       {
        "en": "may I come in",
@@ -984,6 +1316,14 @@
        ]
       },
       {
+       "en": "shall we get started",
+       "level": "A2"
+      },
+      {
+       "en": "this item arrived damaged",
+       "level": "A2"
+      },
+      {
        "en": "could you open the door",
        "level": "A2"
       },
@@ -993,6 +1333,26 @@
        "keys": [
         "phrases.language_help.could_you_write_it_down"
        ]
+      },
+      {
+       "en": "how can we fix this",
+       "level": "A2"
+      },
+      {
+       "en": "let us keep it simple",
+       "level": "A2"
+      },
+      {
+       "en": "may I borrow your pen",
+       "level": "A2"
+      },
+      {
+       "en": "please check my order status",
+       "level": "A2"
+      },
+      {
+       "en": "this is not working properly",
+       "level": "A2"
       },
       {
        "en": "would you mind",
@@ -1013,6 +1373,10 @@
        ]
       },
       {
+       "en": "could I speak to the manager",
+       "level": "B1"
+      },
+      {
        "en": "could you do me a favor",
        "level": "B1",
        "keys": [
@@ -1024,7 +1388,63 @@
        "level": "B1"
       },
       {
+       "en": "could you pass me that book",
+       "level": "B1"
+      },
+      {
+       "en": "could you replace this for me",
+       "level": "B1"
+      },
+      {
+       "en": "how about going for a walk",
+       "level": "B1"
+      },
+      {
+       "en": "how soon can this be resolved",
+       "level": "B1"
+      },
+      {
+       "en": "let us figure this out together",
+       "level": "B1"
+      },
+      {
+       "en": "what do you suggest we do",
+       "level": "B1"
+      },
+      {
        "en": "would you mind opening the window",
+       "level": "B1"
+      },
+      {
+       "en": "can I ask you a quick question",
+       "level": "B1"
+      },
+      {
+       "en": "I am not satisfied with this service",
+       "level": "B1"
+      },
+      {
+       "en": "I will look into it right away",
+       "level": "B1"
+      },
+      {
+       "en": "I would like to file a complaint",
+       "level": "B1"
+      },
+      {
+       "en": "there seems to be a problem here",
+       "level": "B1"
+      },
+      {
+       "en": "this is not what I paid for",
+       "level": "B1"
+      },
+      {
+       "en": "why do not we grab some lunch",
+       "level": "B1"
+      },
+      {
+       "en": "would you be able to help me",
        "level": "B1"
       },
       {
@@ -1053,6 +1473,39 @@
      "emoji": "✅",
      "phrases": [
       {
+       "en": "actually",
+       "level": "A1"
+      },
+      {
+       "en": "anyway",
+       "level": "A1"
+      },
+      {
+       "en": "basically",
+       "level": "A1"
+      },
+      {
+       "en": "furthermore",
+       "level": "A1",
+       "keys": [
+        "study.grammar_links.furthermore"
+       ]
+      },
+      {
+       "en": "however",
+       "level": "A1",
+       "keys": [
+        "study.grammar_links.however"
+       ]
+      },
+      {
+       "en": "meanwhile",
+       "level": "A1",
+       "keys": [
+        "study.grammar_links.meanwhile"
+       ]
+      },
+      {
        "en": "no",
        "level": "A1",
        "keys": [
@@ -1067,11 +1520,26 @@
        ]
       },
       {
+       "en": "therefore",
+       "level": "A1",
+       "keys": [
+        "study.grammar_links.therefore"
+       ]
+      },
+      {
        "en": "yes",
        "level": "A1",
        "keys": [
         "study.polite_phrases.yes"
        ]
+      },
+      {
+       "en": "above all",
+       "level": "A1"
+      },
+      {
+       "en": "after all",
+       "level": "A1"
       },
       {
        "en": "after you",
@@ -1081,11 +1549,30 @@
        ]
       },
       {
+       "en": "for example",
+       "level": "A1",
+       "keys": [
+        "study.adverbs.for_example"
+       ]
+      },
+      {
+       "en": "for instance",
+       "level": "A1"
+      },
+      {
        "en": "I understand",
        "level": "A1",
        "keys": [
         "study.polite_phrases.i_understand"
        ]
+      },
+      {
+       "en": "in conclusion",
+       "level": "A1"
+      },
+      {
+       "en": "in fact",
+       "level": "A1"
       },
       {
        "en": "of course",
@@ -1100,6 +1587,25 @@
        "keys": [
         "study.polite_phrases.well_done"
        ]
+      },
+      {
+       "en": "as a result",
+       "level": "A1"
+      },
+      {
+       "en": "first of all",
+       "level": "A1",
+       "keys": [
+        "study.adverbs.first_of_all"
+       ]
+      },
+      {
+       "en": "in other words",
+       "level": "A1"
+      },
+      {
+       "en": "to be clear",
+       "level": "A1"
       },
       {
        "en": "maybe",
@@ -1144,6 +1650,26 @@
        "keys": [
         "study.polite_phrases.that_sounds_good"
        ]
+      },
+      {
+       "en": "at the same time",
+       "level": "A2"
+      },
+      {
+       "en": "in addition to that",
+       "level": "A2"
+      },
+      {
+       "en": "in the long run",
+       "level": "A2"
+      },
+      {
+       "en": "on the other hand",
+       "level": "A2"
+      },
+      {
+       "en": "think outside the box",
+       "level": "A2"
       },
       {
        "en": "I do not know yet",
@@ -1540,6 +2066,10 @@
        ]
       },
       {
+       "en": "it smells amazing",
+       "level": "A1"
+      },
+      {
        "en": "I am looking for",
        "level": "A1",
        "keys": [
@@ -1572,6 +2102,10 @@
        ]
       },
       {
+       "en": "check the expiration date",
+       "level": "A2"
+      },
+      {
        "en": "do you sell water",
        "level": "A2",
        "keys": [
@@ -1591,6 +2125,10 @@
        "keys": [
         "phrases.shop_find.i_need_a_charger"
        ]
+      },
+      {
+       "en": "is this fruit fresh",
+       "level": "A2"
       },
       {
        "en": "is this on sale",
@@ -1616,6 +2154,22 @@
       },
       {
        "en": "is there a market nearby",
+       "level": "A2"
+      },
+      {
+       "en": "this is out of stock",
+       "level": "A2"
+      },
+      {
+       "en": "wash the fruit before eating",
+       "level": "A2"
+      },
+      {
+       "en": "where is the bakery section",
+       "level": "A2"
+      },
+      {
+       "en": "where is the dairy aisle",
        "level": "A2"
       },
       {
@@ -1651,7 +2205,27 @@
        ]
       },
       {
+       "en": "can you help me find this",
+       "level": "B1"
+      },
+      {
+       "en": "I am just looking, thank you",
+       "level": "B1"
+      },
+      {
        "en": "I am looking for a gift",
+       "level": "B1"
+      },
+      {
+       "en": "I need a kilo of tomatoes",
+       "level": "B1"
+      },
+      {
+       "en": "it needs a little more salt",
+       "level": "B1"
+      },
+      {
+       "en": "let us make a grocery list",
        "level": "B1"
       },
       {
@@ -1660,6 +2234,10 @@
        "keys": [
         "phrases.shop_find.do_you_have_this_in_another_co"
        ]
+      },
+      {
+       "en": "we are out of milk and bread",
+       "level": "B1"
       },
       {
        "en": "do you have anything similar",
@@ -1736,6 +2314,10 @@
        ]
       },
       {
+       "en": "is there any discount",
+       "level": "A2"
+      },
+      {
        "en": "is this price final",
        "level": "A2",
        "keys": [
@@ -1744,6 +2326,14 @@
       },
       {
        "en": "that is too much",
+       "level": "A2"
+      },
+      {
+       "en": "that works for me",
+       "level": "A2"
+      },
+      {
+       "en": "we have a deal",
        "level": "A2"
       },
       {
@@ -1765,6 +2355,18 @@
        ]
       },
       {
+       "en": "can I pay in cash",
+       "level": "A2"
+      },
+      {
+       "en": "can I renew the contract",
+       "level": "A2"
+      },
+      {
+       "en": "could you meet me halfway",
+       "level": "A2"
+      },
+      {
        "en": "do you have anything cheaper",
        "level": "A2",
        "keys": [
@@ -1772,11 +2374,39 @@
        ]
       },
       {
+       "en": "how much does this cost",
+       "level": "A2"
+      },
+      {
+       "en": "I am open to suggestions",
+       "level": "A2"
+      },
+      {
+       "en": "is that your final offer",
+       "level": "A2"
+      },
+      {
+       "en": "it is a win-win situation",
+       "level": "A2"
+      },
+      {
+       "en": "that sounds fair to me",
+       "level": "A2"
+      },
+      {
+       "en": "think about the long-term benefits",
+       "level": "A2"
+      },
+      {
        "en": "what is the total price",
        "level": "A2",
        "keys": [
         "phrases.shop_price.what_is_the_total_price"
        ]
+      },
+      {
+       "en": "what is your return policy",
+       "level": "A2"
       },
       {
        "en": "is delivery included",
@@ -1793,7 +2423,27 @@
        ]
       },
       {
+       "en": "can we agree on a timeline",
+       "level": "B1"
+      },
+      {
+       "en": "can we find a middle ground",
+       "level": "B1"
+      },
+      {
+       "en": "can we work out a deal",
+       "level": "B1"
+      },
+      {
+       "en": "does this come with a warranty",
+       "level": "B1"
+      },
+      {
        "en": "how much for all of it",
+       "level": "B1"
+      },
+      {
+       "en": "I would like a full refund",
        "level": "B1"
       },
       {
@@ -1802,6 +2452,42 @@
        "keys": [
         "phrases.shop_price.is_there_a_discount_for_two"
        ]
+      },
+      {
+       "en": "let us discuss the terms clearly",
+       "level": "B1"
+      },
+      {
+       "en": "let us finalize the agreement today",
+       "level": "B1"
+      },
+      {
+       "en": "let us put it in writing",
+       "level": "B1"
+      },
+      {
+       "en": "let us read the contract carefully",
+       "level": "B1"
+      },
+      {
+       "en": "can I exchange this for another size",
+       "level": "B1"
+      },
+      {
+       "en": "I would like to return this item",
+       "level": "B1"
+      },
+      {
+       "en": "is there any flexibility on the price",
+       "level": "B1"
+      },
+      {
+       "en": "let us review the details before signing",
+       "level": "B1"
+      },
+      {
+       "en": "what if we try it this way",
+       "level": "B1"
       },
       {
        "en": "that is more than I expected",
@@ -1816,6 +2502,18 @@
        "keys": [
         "phrases.shop_price.could_you_give_me_a_better_pri"
        ]
+      },
+      {
+       "en": "let us make sure both sides are happy",
+       "level": "B2"
+      },
+      {
+       "en": "what are the main benefits of this option",
+       "level": "B2"
+      },
+      {
+       "en": "let me think about it and get back to you",
+       "level": "B2"
       }
      ]
     },
@@ -1846,6 +2544,10 @@
        ]
       },
       {
+       "en": "it fits perfectly",
+       "level": "A1"
+      },
+      {
        "en": "it fits well",
        "level": "A1",
        "keys": [
@@ -1864,6 +2566,10 @@
        "level": "A2"
       },
       {
+       "en": "I prefer casual clothes",
+       "level": "A2"
+      },
+      {
        "en": "I will take it",
        "level": "A2",
        "keys": [
@@ -1871,11 +2577,31 @@
        ]
       },
       {
+       "en": "is it machine washable",
+       "level": "A2"
+      },
+      {
        "en": "it does not fit",
        "level": "A2",
        "keys": [
         "phrases.shop_try.it_does_not_fit"
        ]
+      },
+      {
+       "en": "put on your jacket",
+       "level": "A2"
+      },
+      {
+       "en": "roll up your sleeves",
+       "level": "A2"
+      },
+      {
+       "en": "this shirt needs ironing",
+       "level": "A2"
+      },
+      {
+       "en": "zip up your coat",
+       "level": "A2"
       },
       {
        "en": "can I try it on",
@@ -1889,7 +2615,47 @@
        "level": "A2"
       },
       {
+       "en": "everything is neat and clean",
+       "level": "A2"
+      },
+      {
        "en": "I need a different size",
+       "level": "A2"
+      },
+      {
+       "en": "is there a dress code",
+       "level": "A2"
+      },
+      {
+       "en": "it matches your shirt nicely",
+       "level": "A2"
+      },
+      {
+       "en": "let us try something new",
+       "level": "A2"
+      },
+      {
+       "en": "that color really suits you",
+       "level": "A2"
+      },
+      {
+       "en": "these shoes are very comfortable",
+       "level": "A2"
+      },
+      {
+       "en": "this fabric feels very soft",
+       "level": "A2"
+      },
+      {
+       "en": "what should I wear tonight",
+       "level": "A2"
+      },
+      {
+       "en": "where are the fitting rooms",
+       "level": "A2"
+      },
+      {
+       "en": "you look really sharp today",
        "level": "A2"
       },
       {
@@ -1925,7 +2691,39 @@
        "level": "B1"
       },
       {
+       "en": "consistency is the key to fitness",
+       "level": "B1"
+      },
+      {
+       "en": "do you have this in cotton",
+       "level": "B1"
+      },
+      {
+       "en": "I am trying to eat healthier",
+       "level": "B1"
+      },
+      {
+       "en": "I need a warm winter coat",
+       "level": "B1"
+      },
+      {
+       "en": "I need to change my clothes",
+       "level": "B1"
+      },
+      {
+       "en": "that jacket looks great on you",
+       "level": "B1"
+      },
+      {
+       "en": "where did you get those shoes",
+       "level": "B1"
+      },
+      {
        "en": "do you have it in another color",
+       "level": "B1"
+      },
+      {
+       "en": "I am trying to stay in shape",
        "level": "B1"
       },
       {
@@ -1941,6 +2739,14 @@
        "keys": [
         "phrases.shop_try.i_would_like_to_exchange_this"
        ]
+      },
+      {
+       "en": "I try to walk ten thousand steps a day",
+       "level": "B2"
+      },
+      {
+       "en": "it is a bit too tight around the waist",
+       "level": "B2"
       }
      ]
     },
@@ -2101,6 +2907,10 @@
        ]
       },
       {
+       "en": "are these vegetables organic",
+       "level": "A2"
+      },
+      {
        "en": "I have a reservation",
        "level": "A2",
        "keys": [
@@ -2109,6 +2919,14 @@
       },
       {
        "en": "is this table free",
+       "level": "A2"
+      },
+      {
+       "en": "please close the window",
+       "level": "A2"
+      },
+      {
+       "en": "please set the table",
        "level": "A2"
       },
       {
@@ -2159,6 +2977,10 @@
        "level": "B1"
       },
       {
+       "en": "I have a reservation under the name",
+       "level": "B1"
+      },
+      {
        "en": "could we move to another table",
        "level": "B2",
        "keys": [
@@ -2171,6 +2993,10 @@
        "keys": [
         "phrases.eat_table.i_would_like_to_book_a_table_t"
        ]
+      },
+      {
+       "en": "we have been waiting for over an hour",
+       "level": "B2"
       }
      ]
     },
@@ -2236,6 +3062,10 @@
        ]
       },
       {
+       "en": "everything was delicious",
+       "level": "A1"
+      },
+      {
        "en": "I would like coffee",
        "level": "A1"
       },
@@ -2298,7 +3128,15 @@
        "level": "A2"
       },
       {
+       "en": "are you ready to order",
+       "level": "A2"
+      },
+      {
        "en": "can I have it without",
+       "level": "A2"
+      },
+      {
+       "en": "could we get some water",
        "level": "A2"
       },
       {
@@ -2338,7 +3176,15 @@
        ]
       },
       {
+       "en": "can I get a takeaway box",
+       "level": "B1"
+      },
+      {
        "en": "could I have it without onions",
+       "level": "B1"
+      },
+      {
+       "en": "could I see the menu, please",
        "level": "B1"
       },
       {
@@ -2349,11 +3195,23 @@
        ]
       },
       {
+       "en": "I will have the grilled chicken",
+       "level": "B1"
+      },
+      {
+       "en": "we need a few more minutes",
+       "level": "B1"
+      },
+      {
        "en": "can I have a few more minutes",
        "level": "B1",
        "keys": [
         "phrases.eat_order.can_i_have_a_few_more_minutes"
        ]
+      },
+      {
+       "en": "I would like a coffee to go",
+       "level": "B1"
       },
       {
        "en": "could we have some more bread please",
@@ -2442,6 +3300,10 @@
        "level": "A2"
       },
       {
+       "en": "do you have vegetarian options",
+       "level": "A2"
+      },
+      {
        "en": "I am allergic to nuts",
        "level": "A2"
       },
@@ -2483,6 +3345,10 @@
       },
       {
        "en": "I prefer light food",
+       "level": "B1"
+      },
+      {
+       "en": "are you allergic to any medication",
        "level": "B1"
       },
       {
@@ -2533,6 +3399,10 @@
        "level": "A2"
       },
       {
+       "en": "can we split the bill",
+       "level": "A2"
+      },
+      {
        "en": "could we have the bill",
        "level": "A2",
        "keys": [
@@ -2570,6 +3440,10 @@
       },
       {
        "en": "could we have a receipt",
+       "level": "B1"
+      },
+      {
+       "en": "could I have a receipt, please",
        "level": "B1"
       },
       {
@@ -2665,6 +3539,10 @@
        ]
       },
       {
+       "en": "go straight ahead",
+       "level": "A1"
+      },
+      {
        "en": "it is straight ahead",
        "level": "A1",
        "keys": [
@@ -2754,6 +3632,18 @@
        "level": "A2"
       },
       {
+       "en": "take the second exit",
+       "level": "A2"
+      },
+      {
+       "en": "is it far from here",
+       "level": "A2"
+      },
+      {
+       "en": "it is on your right",
+       "level": "A2"
+      },
+      {
        "en": "where is the nearest bus stop",
        "level": "A2",
        "keys": [
@@ -2775,11 +3665,39 @@
        ]
       },
       {
+       "en": "can I walk there from here",
+       "level": "B1"
+      },
+      {
+       "en": "can you drop me off here",
+       "level": "B1"
+      },
+      {
+       "en": "turn left at the traffic light",
+       "level": "B1"
+      },
+      {
+       "en": "turn right at the next corner",
+       "level": "B1"
+      },
+      {
+       "en": "excuse me, how do I get to",
+       "level": "B1"
+      },
+      {
        "en": "how do I get to the airport",
        "level": "B1",
        "keys": [
         "phrases.dir_ask.how_do_i_get_to_the_airport"
        ]
+      },
+      {
+       "en": "it is right across from the park",
+       "level": "B1"
+      },
+      {
+       "en": "keep going until you see the bridge",
+       "level": "B1"
       },
       {
        "en": "which way is the city center",
@@ -2803,6 +3721,18 @@
      "emoji": "🚌",
      "phrases": [
       {
+       "en": "drive safely",
+       "level": "A1"
+      },
+      {
+       "en": "watch out",
+       "level": "A1"
+      },
+      {
+       "en": "buckle up, everyone",
+       "level": "A1"
+      },
+      {
        "en": "one ticket please",
        "level": "A1",
        "keys": [
@@ -2821,6 +3751,18 @@
        ]
       },
       {
+       "en": "fill it up, please",
+       "level": "A2"
+      },
+      {
+       "en": "follow the GPS directions",
+       "level": "A2"
+      },
+      {
+       "en": "is parking free here",
+       "level": "A2"
+      },
+      {
        "en": "is this seat free",
        "level": "A2",
        "keys": [
@@ -2828,11 +3770,27 @@
        ]
       },
       {
+       "en": "my car broke down",
+       "level": "A2"
+      },
+      {
+       "en": "turn on the headlights",
+       "level": "A2"
+      },
+      {
        "en": "which bus goes to",
        "level": "A2",
        "keys": [
         "phrases.transport.which_bus_goes_to"
        ]
+      },
+      {
+       "en": "check your mirrors before turning",
+       "level": "A2"
+      },
+      {
+       "en": "I have a flat tire",
+       "level": "A2"
       },
       {
        "en": "is this the right bus",
@@ -2844,6 +3802,22 @@
        "keys": [
         "phrases.transport.is_this_the_right_platform"
        ]
+      },
+      {
+       "en": "let us take the highway",
+       "level": "A2"
+      },
+      {
+       "en": "there is road construction ahead",
+       "level": "A2"
+      },
+      {
+       "en": "we are stuck in traffic",
+       "level": "A2"
+      },
+      {
+       "en": "where can I park here",
+       "level": "A2"
       },
       {
        "en": "where do I change trains",
@@ -2865,6 +3839,10 @@
       },
       {
        "en": "where is the ticket office",
+       "level": "A2"
+      },
+      {
+       "en": "which train goes to downtown",
        "level": "A2"
       },
       {
@@ -2915,11 +3893,59 @@
        ]
       },
       {
+       "en": "how many stops until the station",
+       "level": "B1"
+      },
+      {
+       "en": "I am training for a marathon",
+       "level": "B1"
+      },
+      {
        "en": "I would like a return ticket",
        "level": "B1",
        "keys": [
         "phrases.transport.i_would_like_a_return_ticket"
        ]
+      },
+      {
+       "en": "is there a parking space included",
+       "level": "B1"
+      },
+      {
+       "en": "keep your eyes on the road",
+       "level": "B1"
+      },
+      {
+       "en": "where is the nearest gas station",
+       "level": "B1"
+      },
+      {
+       "en": "does this bus go to the airport",
+       "level": "B1"
+      },
+      {
+       "en": "is it an automatic or manual car",
+       "level": "B1"
+      },
+      {
+       "en": "one ticket to the city center, please",
+       "level": "B1"
+      },
+      {
+       "en": "slow down, there is a speed bump",
+       "level": "B1"
+      },
+      {
+       "en": "what time does the next train arrive",
+       "level": "B1"
+      },
+      {
+       "en": "where can I buy a metro card",
+       "level": "B1"
+      },
+      {
+       "en": "where can I get a shopping cart",
+       "level": "B1"
       },
       {
        "en": "we missed our connection",
@@ -2934,6 +3960,10 @@
        "keys": [
         "phrases.transport.could_you_let_me_know_when_we_"
        ]
+      },
+      {
+       "en": "I would like to rent a car for three days",
+       "level": "B2"
       }
      ]
     },
@@ -2993,11 +4023,19 @@
        ]
       },
       {
+       "en": "nothing to declare",
+       "level": "A1"
+      },
+      {
        "en": "where is the gate",
        "level": "A1",
        "keys": [
         "phrases.airport.where_is_the_gate"
        ]
+      },
+      {
+       "en": "fasten your seatbelt, please",
+       "level": "A2"
       },
       {
        "en": "here is my passport",
@@ -3018,6 +4056,14 @@
        ]
       },
       {
+       "en": "my flight was canceled",
+       "level": "A2"
+      },
+      {
+       "en": "my luggage is missing",
+       "level": "A2"
+      },
+      {
        "en": "where is passport control",
        "level": "A2"
       },
@@ -3029,6 +4075,26 @@
        ]
       },
       {
+       "en": "I missed my connecting flight",
+       "level": "A2"
+      },
+      {
+       "en": "I prefer an aisle seat",
+       "level": "A2"
+      },
+      {
+       "en": "is the flight on time",
+       "level": "A2"
+      },
+      {
+       "en": "my flight has been delayed",
+       "level": "A2"
+      },
+      {
+       "en": "what time do we land",
+       "level": "A2"
+      },
+      {
        "en": "where is the baggage claim",
        "level": "A2",
        "keys": [
@@ -3036,7 +4102,15 @@
        ]
       },
       {
+       "en": "where is the check-in counter",
+       "level": "A2"
+      },
+      {
        "en": "where is the check-in desk",
+       "level": "A2"
+      },
+      {
+       "en": "where is the security check",
        "level": "A2"
       },
       {
@@ -3059,7 +4133,31 @@
        "level": "B1"
       },
       {
+       "en": "how many bags are you checking",
+       "level": "B1"
+      },
+      {
        "en": "I would like a window seat",
+       "level": "B1"
+      },
+      {
+       "en": "put your phone on airplane mode",
+       "level": "B1"
+      },
+      {
+       "en": "here is my passport and boarding pass",
+       "level": "B1"
+      },
+      {
+       "en": "I would like a window seat, please",
+       "level": "B1"
+      },
+      {
+       "en": "what is the purpose of your visit",
+       "level": "B1"
+      },
+      {
+       "en": "which gate does my flight leave from",
        "level": "B1"
       },
       {
@@ -3075,6 +4173,10 @@
        "keys": [
         "phrases.airport.i_need_to_change_my_flight"
        ]
+      },
+      {
+       "en": "could I have a blanket and a pillow",
+       "level": "B2"
       }
      ]
     },
@@ -3137,11 +4239,43 @@
        "level": "A1"
       },
       {
+       "en": "is the apartment furnished",
+       "level": "A2"
+      },
+      {
+       "en": "the heater needs repairing",
+       "level": "A2"
+      },
+      {
+       "en": "the sink is leaking",
+       "level": "A2"
+      },
+      {
        "en": "what time is breakfast",
        "level": "A2"
       },
       {
+       "en": "where is the elevator",
+       "level": "A2"
+      },
+      {
        "en": "can I have the key",
+       "level": "A2"
+      },
+      {
+       "en": "can I schedule a viewing",
+       "level": "A2"
+      },
+      {
+       "en": "could we get fresh towels",
+       "level": "A2"
+      },
+      {
+       "en": "everything is within walking distance",
+       "level": "A2"
+      },
+      {
+       "en": "how long is the lease",
        "level": "A2"
       },
       {
@@ -3156,7 +4290,19 @@
        "level": "A2"
       },
       {
+       "en": "the neighborhood is very family-friendly",
+       "level": "A2"
+      },
+      {
        "en": "the room is too noisy",
+       "level": "A2"
+      },
+      {
+       "en": "what time is breakfast served",
+       "level": "A2"
+      },
+      {
+       "en": "when can I move in",
        "level": "A2"
       },
       {
@@ -3194,7 +4340,35 @@
        "level": "B1"
       },
       {
+       "en": "can I request a late check-out",
+       "level": "B1"
+      },
+      {
        "en": "could I have an extra towel",
+       "level": "B1"
+      },
+      {
+       "en": "could you clean the room, please",
+       "level": "B1"
+      },
+      {
+       "en": "do you have any vacant rooms",
+       "level": "B1"
+      },
+      {
+       "en": "does the building have an elevator",
+       "level": "B1"
+      },
+      {
+       "en": "how much is the monthly rent",
+       "level": "B1"
+      },
+      {
+       "en": "is it in a quiet neighborhood",
+       "level": "B1"
+      },
+      {
+       "en": "my key card is not working",
        "level": "B1"
       },
       {
@@ -3203,6 +4377,18 @@
        "keys": [
         "phrases.hotel.the_air_conditioning_is_not_wo"
        ]
+      },
+      {
+       "en": "what floor is the apartment on",
+       "level": "B1"
+      },
+      {
+       "en": "who do I contact for maintenance",
+       "level": "B1"
+      },
+      {
+       "en": "can I get an extra key card",
+       "level": "B1"
       },
       {
        "en": "could I have a late check out",
@@ -3216,11 +4402,31 @@
        "level": "B1"
       },
       {
+       "en": "how much is a room per night",
+       "level": "B1"
+      },
+      {
+       "en": "I would like to check in, please",
+       "level": "B1"
+      },
+      {
        "en": "could we have an extra towel",
        "level": "B2"
       },
       {
        "en": "I would like to extend my stay",
+       "level": "B2"
+      },
+      {
+       "en": "can I extend my stay by one night",
+       "level": "B2"
+      },
+      {
+       "en": "there is no hot water in the shower",
+       "level": "B2"
+      },
+      {
+       "en": "can you store my luggage for a few hours",
        "level": "B2"
       }
      ]
@@ -3249,7 +4455,19 @@
        ]
       },
       {
+       "en": "are audio guides available",
+       "level": "A2"
+      },
+      {
+       "en": "is photography allowed here",
+       "level": "A2"
+      },
+      {
        "en": "is there a map",
+       "level": "A2"
+      },
+      {
+       "en": "this view is breathtaking",
        "level": "A2"
       },
       {
@@ -3269,6 +4487,10 @@
       },
       {
        "en": "what time does it close",
+       "level": "A2"
+      },
+      {
+       "en": "where can I buy souvenirs",
        "level": "A2"
       },
       {
@@ -3299,6 +4521,46 @@
        "level": "B1"
       },
       {
+       "en": "how much is the entrance fee",
+       "level": "B1"
+      },
+      {
+       "en": "I really enjoyed visiting this city",
+       "level": "B1"
+      },
+      {
+       "en": "is there a discount for students",
+       "level": "B1"
+      },
+      {
+       "en": "we are visiting for three days",
+       "level": "B1"
+      },
+      {
+       "en": "what are the must-see places here",
+       "level": "B1"
+      },
+      {
+       "en": "what time does the museum open",
+       "level": "B1"
+      },
+      {
+       "en": "where is the nearest rest area",
+       "level": "B1"
+      },
+      {
+       "en": "where is the tourist information center",
+       "level": "B1"
+      },
+      {
+       "en": "could you take a photo of us",
+       "level": "B1"
+      },
+      {
+       "en": "is this area safe to walk around",
+       "level": "B1"
+      },
+      {
        "en": "what are the best places to visit",
        "level": "B1"
       },
@@ -3319,6 +4581,10 @@
       },
       {
        "en": "could you recommend a local restaurant",
+       "level": "B2"
+      },
+      {
+       "en": "do you have a map of the city",
        "level": "B2"
       }
      ]
@@ -3350,11 +4616,31 @@
        ]
       },
       {
+       "en": "I am very detail-oriented",
+       "level": "A2"
+      },
+      {
        "en": "I have a meeting",
        "level": "A2",
        "keys": [
         "phrases.office.i_have_a_meeting"
        ]
+      },
+      {
+       "en": "when can you start",
+       "level": "A2"
+      },
+      {
+       "en": "can you handle this task",
+       "level": "A2"
+      },
+      {
+       "en": "great job on the project",
+       "level": "A2"
+      },
+      {
+       "en": "how do you handle pressure",
+       "level": "A2"
       },
       {
        "en": "I am busy right now",
@@ -3368,7 +4654,55 @@
        "level": "A2"
       },
       {
+       "en": "I enjoy solving complex problems",
+       "level": "A2"
+      },
+      {
+       "en": "I have a tight deadline",
+       "level": "A2"
+      },
+      {
        "en": "I need a short break",
+       "level": "A2"
+      },
+      {
+       "en": "let me check my schedule",
+       "level": "A2"
+      },
+      {
+       "en": "let us divide the tasks",
+       "level": "A2"
+      },
+      {
+       "en": "let us double-check the details",
+       "level": "A2"
+      },
+      {
+       "en": "let us touch base later",
+       "level": "A2"
+      },
+      {
+       "en": "thank you for the opportunity",
+       "level": "A2"
+      },
+      {
+       "en": "walk me through your resume",
+       "level": "A2"
+      },
+      {
+       "en": "we are ahead of schedule",
+       "level": "A2"
+      },
+      {
+       "en": "what are your career goals",
+       "level": "A2"
+      },
+      {
+       "en": "what are your greatest strengths",
+       "level": "A2"
+      },
+      {
+       "en": "what is your biggest achievement",
        "level": "A2"
       },
       {
@@ -3412,11 +4746,31 @@
        "level": "B1"
       },
       {
+       "en": "could you give me an update",
+       "level": "B1"
+      },
+      {
        "en": "could you send me the file",
        "level": "B1",
        "keys": [
         "phrases.office.could_you_send_me_the_file"
        ]
+      },
+      {
+       "en": "how soon will I hear back",
+       "level": "B1"
+      },
+      {
+       "en": "I am working from home today",
+       "level": "B1"
+      },
+      {
+       "en": "I am working on the report",
+       "level": "B1"
+      },
+      {
+       "en": "I have five years of experience",
+       "level": "B1"
       },
       {
        "en": "I will send you an email",
@@ -3426,7 +4780,47 @@
        ]
       },
       {
+       "en": "please send me the final version",
+       "level": "B1"
+      },
+      {
+       "en": "tell me a little about yourself",
+       "level": "B1"
+      },
+      {
+       "en": "thank you for your hard work",
+       "level": "B1"
+      },
+      {
+       "en": "what is our top priority today",
+       "level": "B1"
+      },
+      {
+       "en": "do you have any questions for us",
+       "level": "B1"
+      },
+      {
+       "en": "I am available to start next month",
+       "level": "B1"
+      },
+      {
+       "en": "I need to take a day off",
+       "level": "B1"
+      },
+      {
        "en": "I will get back to you today",
+       "level": "B1"
+      },
+      {
+       "en": "who is in charge of this project",
+       "level": "B1"
+      },
+      {
+       "en": "why did you leave your last job",
+       "level": "B1"
+      },
+      {
+       "en": "why do you want to work here",
        "level": "B1"
       },
       {
@@ -3449,6 +4843,26 @@
        "keys": [
         "phrases.office.i_will_get_back_to_you_soon"
        ]
+      },
+      {
+       "en": "I will get back to you on that",
+       "level": "B2"
+      },
+      {
+       "en": "I will take care of it right away",
+       "level": "B2"
+      },
+      {
+       "en": "what does a typical day look like here",
+       "level": "B2"
+      },
+      {
+       "en": "what skills can you bring to this role",
+       "level": "B2"
+      },
+      {
+       "en": "I am a fast learner and a team player",
+       "level": "B2"
       }
      ]
     },
@@ -3457,6 +4871,10 @@
      "title": "Meetings & email",
      "emoji": "📧",
      "phrases": [
+      {
+       "en": "to sum up",
+       "level": "A1"
+      },
       {
        "en": "let us begin",
        "level": "A2"
@@ -3469,7 +4887,43 @@
        ]
       },
       {
+       "en": "let us get started",
+       "level": "A2"
+      },
+      {
+       "en": "you are on mute",
+       "level": "A2"
+      },
+      {
+       "en": "can everyone hear me clearly",
+       "level": "A2"
+      },
+      {
        "en": "can everyone see my screen",
+       "level": "A2"
+      },
+      {
+       "en": "could you clarify that point",
+       "level": "A2"
+      },
+      {
+       "en": "does anyone have any questions",
+       "level": "A2"
+      },
+      {
+       "en": "let us assign action items",
+       "level": "A2"
+      },
+      {
+       "en": "let us review today's agenda",
+       "level": "A2"
+      },
+      {
+       "en": "let us stay on topic",
+       "level": "A2"
+      },
+      {
+       "en": "what are our next steps",
        "level": "A2"
       },
       {
@@ -3509,11 +4963,35 @@
        "level": "B1"
       },
       {
+       "en": "let us look at the numbers",
+       "level": "B1"
+      },
+      {
+       "en": "let us schedule a follow-up meeting",
+       "level": "B1"
+      },
+      {
        "en": "let us take a short break",
        "level": "B1"
       },
       {
+       "en": "let us wrap up the meeting",
+       "level": "B1"
+      },
+      {
+       "en": "thank you for your valuable input",
+       "level": "B1"
+      },
+      {
        "en": "that is all from my side",
+       "level": "B1"
+      },
+      {
+       "en": "as you can see on this chart",
+       "level": "B1"
+      },
+      {
+       "en": "I will send the meeting notes shortly",
        "level": "B1"
       },
       {
@@ -3587,6 +5065,10 @@
        ]
       },
       {
+       "en": "is attendance mandatory",
+       "level": "A1"
+      },
+      {
        "en": "can you repeat please",
        "level": "A1"
       },
@@ -3620,7 +5102,19 @@
        ]
       },
       {
+       "en": "I passed the exam",
+       "level": "A2"
+      },
+      {
+       "en": "what is your major",
+       "level": "A2"
+      },
+      {
        "en": "can I ask a question",
+       "level": "A2"
+      },
+      {
+       "en": "can I borrow your notes",
        "level": "A2"
       },
       {
@@ -3632,6 +5126,10 @@
        "level": "A2"
       },
       {
+       "en": "how do you pronounce this",
+       "level": "A2"
+      },
+      {
        "en": "how do you write it",
        "level": "A2",
        "keys": [
@@ -3639,11 +5137,27 @@
        ]
       },
       {
+       "en": "I am graduating this year",
+       "level": "A2"
+      },
+      {
        "en": "what does this word mean",
        "level": "A2",
        "keys": [
         "phrases.class.what_does_this_word_mean"
        ]
+      },
+      {
+       "en": "when is the assignment due",
+       "level": "A2"
+      },
+      {
+       "en": "where is the lecture hall",
+       "level": "A2"
+      },
+      {
+       "en": "which courses are you taking",
+       "level": "A2"
       },
       {
        "en": "could you speak a bit louder",
@@ -3675,11 +5189,35 @@
        ]
       },
       {
+       "en": "I am preparing for my exams",
+       "level": "B1"
+      },
+      {
+       "en": "I did not understand this part",
+       "level": "B1"
+      },
+      {
+       "en": "let us review the last chapter",
+       "level": "B1"
+      },
+      {
+       "en": "can I ask a question after class",
+       "level": "B1"
+      },
+      {
        "en": "I have a question about the homework",
        "level": "B1",
        "keys": [
         "phrases.class.i_have_a_question_about_the_ho"
        ]
+      },
+      {
+       "en": "I need to finish my research paper",
+       "level": "B1"
+      },
+      {
+       "en": "let us study together at the library",
+       "level": "B1"
       },
       {
        "en": "may I leave the room",
@@ -3694,6 +5232,14 @@
        "keys": [
         "phrases.class.could_you_give_me_an_example"
        ]
+      },
+      {
+       "en": "I got a high grade on the test",
+       "level": "B2"
+      },
+      {
+       "en": "please raise your hand if you have a question",
+       "level": "B2"
       }
      ]
     },
@@ -3847,11 +5393,19 @@
        "level": "A2"
       },
       {
+       "en": "drink plenty of water",
+       "level": "A2"
+      },
+      {
        "en": "I have a cough",
        "level": "A2",
        "keys": [
         "phrases.pain.i_have_a_cough"
        ]
+      },
+      {
+       "en": "I have a toothache",
+       "level": "A2"
       },
       {
        "en": "I need a doctor",
@@ -3868,11 +5422,27 @@
        ]
       },
       {
+       "en": "I have a sore throat",
+       "level": "A2"
+      },
+      {
+       "en": "please take a deep breath",
+       "level": "A2"
+      },
+      {
        "en": "it hurts here",
        "level": "B1",
        "keys": [
         "phrases.pain.it_hurts_here"
        ]
+      },
+      {
+       "en": "I need to see a doctor",
+       "level": "B1"
+      },
+      {
+       "en": "I have a fever and a cough",
+       "level": "B1"
       },
       {
        "en": "I have had a fever since yesterday",
@@ -3884,6 +5454,14 @@
        "keys": [
         "phrases.pain.i_have_had_this_for_two_days"
        ]
+      },
+      {
+       "en": "take it twice a day after meals",
+       "level": "B1"
+      },
+      {
+       "en": "you need to get plenty of rest",
+       "level": "B1"
       },
       {
        "en": "I have been feeling tired lately",
@@ -3943,6 +5521,10 @@
        ]
       },
       {
+       "en": "where is the nearest pharmacy",
+       "level": "A2"
+      },
+      {
        "en": "how often should I take it",
        "level": "A2",
        "keys": [
@@ -3987,6 +5569,22 @@
       },
       {
        "en": "should I take it with food",
+       "level": "B1"
+      },
+      {
+       "en": "do I need a prescription for this",
+       "level": "B1"
+      },
+      {
+       "en": "how long have you had these symptoms",
+       "level": "B1"
+      },
+      {
+       "en": "how often should I take this medicine",
+       "level": "B1"
+      },
+      {
+       "en": "I would like to book an appointment",
        "level": "B1"
       },
       {
@@ -4074,6 +5672,18 @@
        ]
       },
       {
+       "en": "is everyone okay",
+       "level": "A1"
+      },
+      {
+       "en": "someone is injured",
+       "level": "A1"
+      },
+      {
+       "en": "watch your step",
+       "level": "A1"
+      },
+      {
        "en": "call for help",
        "level": "A2"
       },
@@ -4087,6 +5697,14 @@
       },
       {
        "en": "someone is hurt",
+       "level": "A2"
+      },
+      {
+       "en": "I lost my passport",
+       "level": "A2"
+      },
+      {
+       "en": "I need urgent assistance",
        "level": "A2"
       },
       {
@@ -4104,7 +5722,19 @@
        ]
       },
       {
+       "en": "my phone was stolen",
+       "level": "A2"
+      },
+      {
+       "en": "my wallet was stolen",
+       "level": "A2"
+      },
+      {
        "en": "please call an ambulance",
+       "level": "A2"
+      },
+      {
+       "en": "please evacuate the building",
        "level": "A2"
       },
       {
@@ -4122,6 +5752,22 @@
        ]
       },
       {
+       "en": "please call the fire department",
+       "level": "A2"
+      },
+      {
+       "en": "please keep a safe distance",
+       "level": "A2"
+      },
+      {
+       "en": "there has been an accident",
+       "level": "A2"
+      },
+      {
+       "en": "where is the emergency exit",
+       "level": "A2"
+      },
+      {
        "en": "please stay calm",
        "level": "B1"
       },
@@ -4133,11 +5779,19 @@
        ]
       },
       {
+       "en": "do you have a first-aid kit",
+       "level": "B1"
+      },
+      {
        "en": "I have been in an accident",
        "level": "B1",
        "keys": [
         "phrases.emergency.i_have_been_in_an_accident"
        ]
+      },
+      {
+       "en": "where is the nearest police station",
+       "level": "B1"
       },
       {
        "en": "someone needs medical help",
@@ -4267,7 +5921,31 @@
        ]
       },
       {
+       "en": "sorry, we got disconnected",
+       "level": "A2"
+      },
+      {
+       "en": "thank you for calling",
+       "level": "A2"
+      },
+      {
+       "en": "can I leave a message",
+       "level": "A2"
+      },
+      {
        "en": "can you call me later",
+       "level": "A2"
+      },
+      {
+       "en": "hold on a moment, please",
+       "level": "A2"
+      },
+      {
+       "en": "I can barely hear you",
+       "level": "A2"
+      },
+      {
+       "en": "I missed your call earlier",
        "level": "A2"
       },
       {
@@ -4286,6 +5964,10 @@
       },
       {
        "en": "please hold on a moment",
+       "level": "A2"
+      },
+      {
+       "en": "sorry, you are breaking up",
        "level": "A2"
       },
       {
@@ -4316,6 +5998,22 @@
        "level": "B1"
       },
       {
+       "en": "can I confirm your phone number",
+       "level": "B1"
+      },
+      {
+       "en": "please transfer me to customer service",
+       "level": "B1"
+      },
+      {
+       "en": "speaking, how can I help you",
+       "level": "B1"
+      },
+      {
+       "en": "I think you have the wrong number",
+       "level": "B1"
+      },
+      {
        "en": "I am calling about",
        "level": "B2",
        "keys": [
@@ -4328,6 +6026,18 @@
        "keys": [
         "phrases.call.could_you_tell_him_i_called"
        ]
+      },
+      {
+       "en": "I will call you back in ten minutes",
+       "level": "B2"
+      },
+      {
+       "en": "let me call you from a better spot",
+       "level": "B2"
+      },
+      {
+       "en": "I will text you the details after this call",
+       "level": "B2"
       }
      ]
     },
@@ -4358,6 +6068,14 @@
        ]
       },
       {
+       "en": "as discussed earlier",
+       "level": "A1"
+      },
+      {
+       "en": "for your information",
+       "level": "A1"
+      },
+      {
        "en": "I will text you",
        "level": "A1",
        "keys": [
@@ -4373,6 +6091,10 @@
       },
       {
        "en": "please call me",
+       "level": "A2"
+      },
+      {
+       "en": "just a quick reminder",
        "level": "A2"
       },
       {
@@ -4403,6 +6125,26 @@
        "keys": [
         "phrases.message.i_will_send_it_now"
        ]
+      },
+      {
+       "en": "please find the file attached",
+       "level": "A2"
+      },
+      {
+       "en": "please review the document below",
+       "level": "A2"
+      },
+      {
+       "en": "sorry for the late response",
+       "level": "A2"
+      },
+      {
+       "en": "thank you for reaching out",
+       "level": "A2"
+      },
+      {
+       "en": "thanks for your quick reply",
+       "level": "A2"
       },
       {
        "en": "I am running late, please wait",
@@ -4445,6 +6187,26 @@
        ]
       },
       {
+       "en": "feel free to reach out anytime",
+       "level": "B1"
+      },
+      {
+       "en": "let us keep this thread updated",
+       "level": "B1"
+      },
+      {
+       "en": "looking forward to hearing from you",
+       "level": "B1"
+      },
+      {
+       "en": "please confirm receipt of this email",
+       "level": "B1"
+      },
+      {
+       "en": "I hope this email finds you well",
+       "level": "B1"
+      },
+      {
        "en": "I will be there in ten minutes",
        "level": "B1",
        "keys": [
@@ -4464,6 +6226,22 @@
        "keys": [
         "phrases.message.can_you_send_me_your_location"
        ]
+      },
+      {
+       "en": "I have copied my colleague on this email",
+       "level": "B2"
+      },
+      {
+       "en": "I will get back to you by tomorrow",
+       "level": "B2"
+      },
+      {
+       "en": "let me know if you need anything else",
+       "level": "B2"
+      },
+      {
+       "en": "please let me know what works for you",
+       "level": "B2"
       }
      ]
     },
@@ -4487,6 +6265,10 @@
        ]
       },
       {
+       "en": "my laptop froze",
+       "level": "A1"
+      },
+      {
        "en": "my phone has no battery",
        "level": "A1",
        "keys": [
@@ -4494,11 +6276,19 @@
        ]
       },
       {
+       "en": "I received a notification",
+       "level": "A2"
+      },
+      {
        "en": "my screen is frozen",
        "level": "A2",
        "keys": [
         "phrases.tech.my_screen_is_frozen"
        ]
+      },
+      {
+       "en": "remember to log out",
+       "level": "A2"
       },
       {
        "en": "the battery is low",
@@ -4509,6 +6299,18 @@
        "level": "A2"
       },
       {
+       "en": "use a strong password",
+       "level": "A2"
+      },
+      {
+       "en": "click on the download button",
+       "level": "A2"
+      },
+      {
+       "en": "have you tried restarting it",
+       "level": "A2"
+      },
+      {
        "en": "how do I restart it",
        "level": "A2",
        "keys": [
@@ -4516,7 +6318,27 @@
        ]
       },
       {
+       "en": "I lost my wi-fi connection",
+       "level": "A2"
+      },
+      {
+       "en": "log in to your account",
+       "level": "A2"
+      },
+      {
+       "en": "my phone battery is dead",
+       "level": "A2"
+      },
+      {
        "en": "my phone is not working",
+       "level": "A2"
+      },
+      {
+       "en": "my storage is almost full",
+       "level": "A2"
+      },
+      {
+       "en": "the app needs an update",
        "level": "A2"
       },
       {
@@ -4525,6 +6347,10 @@
        "keys": [
         "phrases.tech.the_internet_is_not_working"
        ]
+      },
+      {
+       "en": "the screen is too bright",
+       "level": "A2"
       },
       {
        "en": "the sound is too low",
@@ -4557,6 +6383,10 @@
        "level": "B1"
       },
       {
+       "en": "can you send me the link",
+       "level": "B1"
+      },
+      {
        "en": "I need to charge my phone",
        "level": "B1",
        "keys": [
@@ -4564,7 +6394,27 @@
        ]
       },
       {
+       "en": "please share the file with me",
+       "level": "B1"
+      },
+      {
+       "en": "put your phone on silent mode",
+       "level": "B1"
+      },
+      {
+       "en": "the internet is really slow today",
+       "level": "B1"
+      },
+      {
        "en": "can you help me with this app",
+       "level": "B1"
+      },
+      {
+       "en": "how do I connect to the wi-fi",
+       "level": "B1"
+      },
+      {
+       "en": "make sure to back up your files",
        "level": "B1"
       },
       {
@@ -4580,6 +6430,10 @@
        "keys": [
         "phrases.tech.could_you_help_me_connect_to_t"
        ]
+      },
+      {
+       "en": "do you have a charger I can borrow",
+       "level": "B2"
       }
      ]
     }
@@ -4649,6 +6503,10 @@
        "level": "A2"
       },
       {
+       "en": "I am exhausted today",
+       "level": "A2"
+      },
+      {
        "en": "I feel better today",
        "level": "A2",
        "keys": [
@@ -4660,7 +6518,19 @@
        "level": "A2"
       },
       {
+       "en": "I was really surprised",
+       "level": "A2"
+      },
+      {
        "en": "I am a little nervous",
+       "level": "A2"
+      },
+      {
+       "en": "it makes me very happy",
+       "level": "A2"
+      },
+      {
+       "en": "that is a huge relief",
        "level": "A2"
       },
       {
@@ -4682,11 +6552,39 @@
        ]
       },
       {
+       "en": "I am a bit stressed out",
+       "level": "B1"
+      },
+      {
+       "en": "I am glad to hear that",
+       "level": "B1"
+      },
+      {
        "en": "I am looking forward to it",
        "level": "B1",
        "keys": [
         "phrases.feel.i_am_looking_forward_to_it"
        ]
+      },
+      {
+       "en": "I am really excited about this",
+       "level": "B1"
+      },
+      {
+       "en": "I am really grateful for this",
+       "level": "B1"
+      },
+      {
+       "en": "I feel much more confident now",
+       "level": "B1"
+      },
+      {
+       "en": "it does not matter to me",
+       "level": "B1"
+      },
+      {
+       "en": "I am a little worried about it",
+       "level": "B1"
       },
       {
        "en": "I am a bit nervous",
@@ -4710,7 +6608,23 @@
      "emoji": "🤔",
      "phrases": [
       {
+       "en": "exactly",
+       "level": "A1"
+      },
+      {
+       "en": "good point",
+       "level": "A1"
+      },
+      {
        "en": "I like",
+       "level": "A1"
+      },
+      {
+       "en": "I respectfully disagree",
+       "level": "A1"
+      },
+      {
+       "en": "on the contrary",
        "level": "A1"
       },
       {
@@ -4740,11 +6654,35 @@
        "level": "A2"
       },
       {
+       "en": "if you ask me",
+       "level": "A2"
+      },
+      {
+       "en": "that is not true",
+       "level": "A2"
+      },
+      {
+       "en": "that is worth considering",
+       "level": "A2"
+      },
+      {
        "en": "what do you think",
        "level": "A2",
        "keys": [
         "phrases.opinion.what_do_you_think"
        ]
+      },
+      {
+       "en": "you are absolutely right",
+       "level": "A2"
+      },
+      {
+       "en": "from my point of view",
+       "level": "A2"
+      },
+      {
+       "en": "I could not agree more",
+       "level": "A2"
       },
       {
        "en": "I do not think so",
@@ -4754,7 +6692,19 @@
        ]
       },
       {
+       "en": "I think I am lost",
+       "level": "A2"
+      },
+      {
+       "en": "it depends on the situation",
+       "level": "A2"
+      },
+      {
        "en": "it is up to you",
+       "level": "A2"
+      },
+      {
+       "en": "let us agree to disagree",
        "level": "A2"
       },
       {
@@ -4792,6 +6742,38 @@
        "keys": [
         "phrases.opinion.that_is_a_great_idea"
        ]
+      },
+      {
+       "en": "I am with you on that",
+       "level": "B1"
+      },
+      {
+       "en": "I see it a bit differently",
+       "level": "B1"
+      },
+      {
+       "en": "let us look at both sides",
+       "level": "B1"
+      },
+      {
+       "en": "that is a very fair point",
+       "level": "B1"
+      },
+      {
+       "en": "that makes a lot of sense",
+       "level": "B1"
+      },
+      {
+       "en": "what do you think about this",
+       "level": "B1"
+      },
+      {
+       "en": "I am afraid I do not agree",
+       "level": "B1"
+      },
+      {
+       "en": "I am not so sure about that",
+       "level": "B1"
       },
       {
        "en": "to be honest",
@@ -4847,7 +6829,15 @@
        "level": "A2"
       },
       {
+       "en": "family always comes first",
+       "level": "A2"
+      },
+      {
        "en": "how was your weekend",
+       "level": "A2"
+      },
+      {
+       "en": "I really miss you",
        "level": "A2"
       },
       {
@@ -4858,11 +6848,23 @@
        ]
       },
       {
+       "en": "my parents live nearby",
+       "level": "A2"
+      },
+      {
+       "en": "do you have any siblings",
+       "level": "A2"
+      },
+      {
        "en": "he is my best friend",
        "level": "A2",
        "keys": [
         "phrases.friends.he_is_my_best_friend"
        ]
+      },
+      {
+       "en": "I am an only child",
+       "level": "A2"
       },
       {
        "en": "I have a close friend",
@@ -4903,6 +6905,46 @@
       },
       {
        "en": "you are a good friend",
+       "level": "B1"
+      },
+      {
+       "en": "are we still on for tonight",
+       "level": "B1"
+      },
+      {
+       "en": "let us visit them this weekend",
+       "level": "B1"
+      },
+      {
+       "en": "say hello to everyone for me",
+       "level": "B1"
+      },
+      {
+       "en": "we are having a family gathering",
+       "level": "B1"
+      },
+      {
+       "en": "we have been friends for years",
+       "level": "B1"
+      },
+      {
+       "en": "you can always count on me",
+       "level": "B1"
+      },
+      {
+       "en": "I am glad we stayed in touch",
+       "level": "B1"
+      },
+      {
+       "en": "I have two brothers and one sister",
+       "level": "B1"
+      },
+      {
+       "en": "let us invite them over for dinner",
+       "level": "B1"
+      },
+      {
+       "en": "thanks for always being there for me",
        "level": "B1"
       },
       {
@@ -5070,11 +7112,31 @@
        ]
       },
       {
+       "en": "just a second",
+       "level": "A1"
+      },
+      {
+       "en": "take your time",
+       "level": "A1"
+      },
+      {
        "en": "what time is it",
        "level": "A1",
        "keys": [
         "phrases.time_plans.what_time_is_it"
        ]
+      },
+      {
+       "en": "a few days ago",
+       "level": "A2"
+      },
+      {
+       "en": "are you free tomorrow",
+       "level": "A2"
+      },
+      {
+       "en": "as soon as possible",
+       "level": "A2"
       },
       {
        "en": "I am free tomorrow",
@@ -5095,7 +7157,19 @@
        ]
       },
       {
+       "en": "the day after tomorrow",
+       "level": "A2"
+      },
+      {
        "en": "what day is it",
+       "level": "A2"
+      },
+      {
+       "en": "what is today's date",
+       "level": "A2"
+      },
+      {
+       "en": "how long will it take",
        "level": "A2"
       },
       {
@@ -5106,6 +7180,22 @@
        ]
       },
       {
+       "en": "I will be right back",
+       "level": "A2"
+      },
+      {
+       "en": "in a couple of hours",
+       "level": "A2"
+      },
+      {
+       "en": "it is half past three",
+       "level": "A2"
+      },
+      {
+       "en": "it takes about twenty minutes",
+       "level": "A2"
+      },
+      {
        "en": "what are you doing today",
        "level": "A2",
        "keys": [
@@ -5114,6 +7204,14 @@
       },
       {
        "en": "what are you doing tomorrow",
+       "level": "A2"
+      },
+      {
+       "en": "what day is it today",
+       "level": "A2"
+      },
+      {
+       "en": "what time does it open",
        "level": "A2"
       },
       {
@@ -5143,6 +7241,22 @@
       },
       {
        "en": "we have plenty of time",
+       "level": "B1"
+      },
+      {
+       "en": "I am running a bit late",
+       "level": "B1"
+      },
+      {
+       "en": "I will be there on time",
+       "level": "B1"
+      },
+      {
+       "en": "let us reschedule for next week",
+       "level": "B1"
+      },
+      {
+       "en": "we are running out of time",
        "level": "B1"
       },
       {
@@ -5227,6 +7341,18 @@
        ]
       },
       {
+       "en": "it is cloudy today",
+       "level": "A2"
+      },
+      {
+       "en": "it is pouring outside",
+       "level": "A2"
+      },
+      {
+       "en": "it is snowing heavily",
+       "level": "A2"
+      },
+      {
        "en": "it is sunny today",
        "level": "A2",
        "keys": [
@@ -5242,7 +7368,51 @@
        "level": "A2"
       },
       {
+       "en": "do not forget your umbrella",
+       "level": "A2"
+      },
+      {
+       "en": "it is a beautiful day",
+       "level": "A2"
+      },
+      {
+       "en": "it is a bit chilly",
+       "level": "A2"
+      },
+      {
+       "en": "it is boiling hot today",
+       "level": "A2"
+      },
+      {
+       "en": "it is freezing cold outside",
+       "level": "A2"
+      },
+      {
        "en": "it is going to rain",
+       "level": "A2"
+      },
+      {
+       "en": "it is really humid today",
+       "level": "A2"
+      },
+      {
+       "en": "it is sunny and warm",
+       "level": "A2"
+      },
+      {
+       "en": "it is very windy today",
+       "level": "A2"
+      },
+      {
+       "en": "let us stay indoors today",
+       "level": "A2"
+      },
+      {
+       "en": "there is a storm coming",
+       "level": "A2"
+      },
+      {
+       "en": "there is thick fog outside",
        "level": "A2"
       },
       {
@@ -5268,6 +7438,14 @@
        ]
       },
       {
+       "en": "dress warmly, it is cold outside",
+       "level": "B1"
+      },
+      {
+       "en": "hopefully, it will clear up soon",
+       "level": "B1"
+      },
+      {
        "en": "it looks like it will rain",
        "level": "B1",
        "keys": [
@@ -5275,11 +7453,27 @@
        ]
       },
       {
+       "en": "what is the forecast for tomorrow",
+       "level": "B1"
+      },
+      {
+       "en": "what is the temperature right now",
+       "level": "B1"
+      },
+      {
+       "en": "what is the weather like today",
+       "level": "B1"
+      },
+      {
        "en": "it is supposed to clear up later",
        "level": "B2",
        "keys": [
         "phrases.weather.it_is_supposed_to_clear_up_lat"
        ]
+      },
+      {
+       "en": "it looks like it is going to rain",
+       "level": "B2"
       }
      ]
     },
@@ -5310,6 +7504,10 @@
        ]
       },
       {
+       "en": "chop the onions finely",
+       "level": "A2"
+      },
+      {
        "en": "I will cook tonight",
        "level": "A2",
        "keys": [
@@ -5322,6 +7520,10 @@
       },
       {
        "en": "please wash your hands",
+       "level": "A2"
+      },
+      {
+       "en": "turn off the stove",
        "level": "A2"
       },
       {
@@ -5343,6 +7545,18 @@
        ]
       },
       {
+       "en": "could you water the plants",
+       "level": "A2"
+      },
+      {
+       "en": "I forgot my keys inside",
+       "level": "A2"
+      },
+      {
+       "en": "let us organize the closet",
+       "level": "A2"
+      },
+      {
        "en": "please take off your shoes",
        "level": "A2"
       },
@@ -5352,6 +7566,10 @@
        "keys": [
         "phrases.home_talk.please_turn_off_the_light"
        ]
+      },
+      {
+       "en": "what is for dinner tonight",
+       "level": "A2"
       },
       {
        "en": "I need to wash the dishes",
@@ -5372,7 +7590,35 @@
        "level": "B1"
       },
       {
+       "en": "can you give me the recipe",
+       "level": "B1"
+      },
+      {
+       "en": "could you take out the trash",
+       "level": "B1"
+      },
+      {
        "en": "could you turn on the light",
+       "level": "B1"
+      },
+      {
+       "en": "did you lock the front door",
+       "level": "B1"
+      },
+      {
+       "en": "I need to do the laundry",
+       "level": "B1"
+      },
+      {
+       "en": "I need to iron my clothes",
+       "level": "B1"
+      },
+      {
+       "en": "let it simmer for ten minutes",
+       "level": "B1"
+      },
+      {
+       "en": "put the groceries in the fridge",
        "level": "B1"
       },
       {
@@ -5381,6 +7627,14 @@
        "keys": [
         "phrases.home_talk.can_you_help_me_with_the_cooki"
        ]
+      },
+      {
+       "en": "I am going to sweep the floor",
+       "level": "B1"
+      },
+      {
+       "en": "let us tidy up the living room",
+       "level": "B1"
       },
       {
        "en": "we need to fix this",
@@ -5404,6 +7658,10 @@
      "emoji": "🌅",
      "phrases": [
       {
+       "en": "no spoilers, please",
+       "level": "A1"
+      },
+      {
        "en": "I go to work",
        "level": "A1",
        "keys": [
@@ -5418,11 +7676,23 @@
        ]
       },
       {
+       "en": "gardening helps me relax",
+       "level": "A2"
+      },
+      {
+       "en": "have a restful sleep",
+       "level": "A2"
+      },
+      {
        "en": "I brush my teeth",
        "level": "A2"
       },
       {
        "en": "I get up early",
+       "level": "A2"
+      },
+      {
+       "en": "I like solving puzzles",
        "level": "A2"
       },
       {
@@ -5438,6 +7708,26 @@
        "keys": [
         "phrases.routine_talk.i_walk_to_work"
        ]
+      },
+      {
+       "en": "do you like outdoor activities",
+       "level": "A2"
+      },
+      {
+       "en": "do you work out regularly",
+       "level": "A2"
+      },
+      {
+       "en": "I am really into photography",
+       "level": "A2"
+      },
+      {
+       "en": "I enjoy reading history books",
+       "level": "A2"
+      },
+      {
+       "en": "I go jogging every morning",
+       "level": "A2"
       },
       {
        "en": "I go to bed early",
@@ -5459,6 +7749,42 @@
       },
       {
        "en": "I leave home at eight",
+       "level": "A2"
+      },
+      {
+       "en": "I love listening to podcasts",
+       "level": "A2"
+      },
+      {
+       "en": "my muscles are really sore",
+       "level": "A2"
+      },
+      {
+       "en": "remember to stretch after exercising",
+       "level": "A2"
+      },
+      {
+       "en": "stay hydrated during your workout",
+       "level": "A2"
+      },
+      {
+       "en": "that documentary was very informative",
+       "level": "A2"
+      },
+      {
+       "en": "that movie was worth watching",
+       "level": "A2"
+      },
+      {
+       "en": "what is your favorite hobby",
+       "level": "A2"
+      },
+      {
+       "en": "what is your favorite sport",
+       "level": "A2"
+      },
+      {
+       "en": "what was the final score",
        "level": "A2"
       },
       {
@@ -5484,6 +7810,34 @@
        "level": "B1"
       },
       {
+       "en": "can you recommend a good book",
+       "level": "B1"
+      },
+      {
+       "en": "I am getting ready for work",
+       "level": "B1"
+      },
+      {
+       "en": "I am going to the gym",
+       "level": "B1"
+      },
+      {
+       "en": "I am heading to bed now",
+       "level": "B1"
+      },
+      {
+       "en": "I am learning a new language",
+       "level": "B1"
+      },
+      {
+       "en": "I need to make my bed",
+       "level": "B1"
+      },
+      {
+       "en": "I spend my weekends with family",
+       "level": "B1"
+      },
+      {
        "en": "I try to exercise every day",
        "level": "B1",
        "keys": [
@@ -5498,8 +7852,68 @@
        ]
       },
       {
+       "en": "let us go hiking this weekend",
+       "level": "B1"
+      },
+      {
+       "en": "set the alarm for six o'clock",
+       "level": "B1"
+      },
+      {
+       "en": "swimming is great for your back",
+       "level": "B1"
+      },
+      {
+       "en": "take a short rest between sets",
+       "level": "B1"
+      },
+      {
+       "en": "the match ended in a draw",
+       "level": "B1"
+      },
+      {
+       "en": "what are you watching these days",
+       "level": "B1"
+      },
+      {
+       "en": "who won the match last night",
+       "level": "B1"
+      },
+      {
+       "en": "do not forget to warm up first",
+       "level": "B1"
+      },
+      {
+       "en": "I am looking for a two-bedroom apartment",
+       "level": "B1"
+      },
+      {
+       "en": "I enjoy traveling and exploring new places",
+       "level": "B1"
+      },
+      {
+       "en": "I wake up at seven every morning",
+       "level": "B1"
+      },
+      {
        "en": "I walk my neighbor's dog on weekends",
        "level": "B1"
+      },
+      {
+       "en": "let us go to the cinema tonight",
+       "level": "B1"
+      },
+      {
+       "en": "let us play a game of football",
+       "level": "B1"
+      },
+      {
+       "en": "what kind of movies do you like",
+       "level": "B1"
+      },
+      {
+       "en": "I am going to take a quick nap",
+       "level": "B2"
       },
       {
        "en": "I am trying to get into a routine",
@@ -5514,6 +7928,10 @@
        "keys": [
         "phrases.routine_talk.i_like_to_plan_my_day_the_nigh"
        ]
+      },
+      {
+       "en": "let us go for a picnic in the park",
+       "level": "B2"
       }
      ]
     }

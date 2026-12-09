@@ -136,3 +136,9 @@ No native review. Check first: `hu` "Ebben az ügyben hívom", "Később kitiszt
 - Register is mixed on purpose where the English is neutral (de du/Sie, fr tu/vous, ru ty/vy, pl ty/Pan, cs tykani/vykani, tr sen/siz, uk ty/vy, sv du/ni, hu te/On, ko haeyo/hamnida, ja desu/masu, fa informal/formal). Needs native review.
 - Possible wording issues to check first: tr `Bugun gunlerden ne`, ko `당신의 언어로` (formal address), hu `Hogy mondjak a koszonomot a nyelveden`, fil `Banayad na init ngayon`, el `Gevmatizo to mesimeri`, nb/da loan `weekend/boarding`, ca `Avui fa una temperatura agradable`.
 - Skipped as near-duplicates of existing concepts (partial per language): `my head hurts`, `sorry I am late`, `that is true`, `what is the price`, `it is urgent`, `when does boarding start`, `could we have a receipt` and `that was not my intention` in languages that already had them.
+
+## Cells found wrong by LanguageTool, still live in content-packs (replace when packs can be corrected)
+- de `does it contain milk`: live `Enthält das Milch`, correct `Enthält es Milch`.
+- sk `is there a toilet nearby`: live `Je tu poblízku toaleta`, correct `Je tu blízko toaleta`.
+- sl `my back hurts`: live `Bolí me hrbet`, correct `Boli me hrbet`.
+- Flagged but not changed (native view needed): uk `Доставка включена`, uk `Давай/Давайте ...` (style), ca `Sóc/Véns` (IEC accent), ar rules on `لا يعمل` negations (probably false positives).
