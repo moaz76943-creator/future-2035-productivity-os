@@ -7,3 +7,4 @@
 - 12-09 14:24 task lib/features/onboarding/presentation/onboarding_screen.dart: patch did not apply: warning: recount: unexpected line: }
 
 e; Bottom row features two navigation buttons (Back + Next) with uneven spacing and alignment, resulting in a slightly cluttered control bar.
+- 12-09 15:21 improve lib/features/focus/application/focus_providers.dart: no patch; The `focusWorkSecondsProvider` uses a tuple `(DateTime, DateTime)` as the family parameter. Tuples don't implement proper equality/hashCode for Riverpod's famil
