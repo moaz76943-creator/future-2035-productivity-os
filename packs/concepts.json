@@ -3357,6 +3357,11 @@
    "en": "apron",
    "note": ""
   },
+  "blender": {
+   "emoji": "🥤",
+   "en": "blender",
+   "note": "electric appliance for pureeing and mixing"
+  },
   "bowl": {
    "ar": "وعاء عميق",
    "emoji": "",
@@ -3441,6 +3446,11 @@
    "en": "dish towel",
    "note": ""
   },
+  "dishwasher": {
+   "emoji": "🧼",
+   "en": "dishwasher",
+   "note": "machine that automatically washes dishes"
+  },
   "double_boiler": {
    "emoji": "🍲",
    "en": "double boiler",
@@ -3467,11 +3477,21 @@
    "en": "faucet",
    "note": ""
   },
+  "food_processor": {
+   "emoji": "🥫",
+   "en": "food processor",
+   "note": "motorized tool for chopping, slicing, shredding"
+  },
   "fork": {
    "ar": "شوكة",
    "emoji": "",
    "en": "fork",
    "note": ""
+  },
+  "freezer": {
+   "emoji": "🧊",
+   "en": "freezer",
+   "note": "compartment or unit keeping food frozen solid"
   },
   "garlic_press": {
    "emoji": "🧄",
@@ -3517,6 +3537,11 @@
    "en": "kitchen shears",
    "note": "heavy-duty scissors for food"
   },
+  "kitchen_timer": {
+   "emoji": "⏲️",
+   "en": "kitchen timer",
+   "note": "countdown alarm for cooking intervals"
+  },
   "ladle": {
    "ar": "مغرفة",
    "emoji": "",
@@ -3540,6 +3565,16 @@
    "en": "measuring spoon",
    "note": "spoon for exact small amounts"
   },
+  "mortar_and_pestle": {
+   "emoji": "🥜",
+   "en": "mortar and pestle",
+   "note": "heavy bowl and club for grinding spices"
+  },
+  "muffin_tin": {
+   "emoji": "🧁",
+   "en": "muffin tin",
+   "note": "pan with cup-shaped cavities for muffins"
+  },
   "mug": {
    "ar": "فنجان كبير",
    "emoji": "",
@@ -3551,6 +3586,11 @@
    "emoji": "",
    "en": "napkin",
    "note": ""
+  },
+  "oven": {
+   "emoji": "🔥",
+   "en": "oven",
+   "note": "enclosed heated chamber for baking and roasting"
   },
   "oven_mitt": {
    "emoji": "🧤",
@@ -3569,11 +3609,26 @@
    "en": "pantry",
    "note": ""
   },
+  "parchment_paper": {
+   "emoji": "📄",
+   "en": "parchment paper",
+   "note": "non-stick baking paper for lining pans"
+  },
+  "pastry_brush": {
+   "emoji": "🖌️",
+   "en": "pastry brush",
+   "note": "bristle brush for glazing dough or pans"
+  },
   "peeler": {
    "ar": "مقشرة",
    "emoji": "",
    "en": "peeler",
    "note": ""
+  },
+  "pie_dish": {
+   "emoji": "🥧",
+   "en": "pie dish",
+   "note": "sloped round dish for baking pies"
   },
   "pitcher": {
    "ar": "إبريق ماء",
@@ -3597,6 +3652,21 @@
    "emoji": "🍲",
    "en": "pressure cooker",
    "note": "sealed pot for fast steam cooking"
+  },
+  "ramekin": {
+   "emoji": "🍮",
+   "en": "ramekin",
+   "note": "small ceramic dish for individual portions"
+  },
+  "range_hood": {
+   "emoji": "💨",
+   "en": "range hood",
+   "note": "ventilated canopy removing steam and odors"
+  },
+  "refrigerator": {
+   "emoji": "❄️",
+   "en": "refrigerator",
+   "note": "large cold-storage appliance for perishables"
   },
   "roasting_pan": {
    "emoji": "🥘",
@@ -3662,10 +3732,25 @@
    "en": "spoon",
    "note": ""
   },
+  "springform_pan": {
+   "emoji": "🎂",
+   "en": "springform pan",
+   "note": "round pan with removable sides for delicate cakes"
+  },
+  "stand_mixer": {
+   "emoji": "🍰",
+   "en": "stand mixer",
+   "note": "heavy-duty countertop mixer with bowl"
+  },
   "stockpot": {
    "emoji": "🍲",
    "en": "stockpot",
    "note": "large deep pot for making broth"
+  },
+  "storage_container": {
+   "emoji": "📦",
+   "en": "storage container",
+   "note": "lidded box for keeping dry or leftover food"
   },
   "strainer": {
    "ar": "مصفاة",
@@ -3690,6 +3775,11 @@
    "emoji": "",
    "en": "thermos",
    "note": ""
+  },
+  "toaster": {
+   "emoji": "🍞",
+   "en": "toaster",
+   "note": "slot appliance for browning bread slices"
   },
   "tongs": {
    "ar": "ملاقط طعام",
@@ -3725,9 +3815,24 @@
    "emoji": "",
    "en": "wooden spoon",
    "note": ""
+  },
+  "zester": {
+   "emoji": "🍋",
+   "en": "zester",
+   "note": "small tool removing citrus peel threads"
   }
  },
  "home.living": {
+  "accent_wall": {
+   "emoji": "🎨",
+   "en": "accent wall",
+   "note": "wall painted or treated differently"
+  },
+  "air_conditioner": {
+   "emoji": "❄️",
+   "en": "air conditioner",
+   "note": "unit that cools and dehumidifies air"
+  },
   "air_freshener": {
    "ar": "معطر جو",
    "emoji": "",
@@ -3746,11 +3851,21 @@
    "en": "balcony",
    "note": ""
   },
+  "bench": {
+   "emoji": "🪑",
+   "en": "bench",
+   "note": "long seat for multiple people"
+  },
   "blinds": {
    "ar": "ستائر شرائح",
    "emoji": "",
    "en": "blinds",
    "note": ""
+  },
+  "bookcase": {
+   "emoji": "📚",
+   "en": "bookcase",
+   "note": "tall freestanding shelves for books"
   },
   "bookshelf": {
    "ar": "مكتبة كتب",
@@ -3776,6 +3891,11 @@
    "en": "chair",
    "note": ""
   },
+  "chaise_lounge": {
+   "emoji": "🛋️",
+   "en": "chaise lounge",
+   "note": "elongated chair for reclining"
+  },
   "chandelier": {
    "ar": "ثريا",
    "emoji": "",
@@ -3794,6 +3914,11 @@
    "en": "coffee table",
    "note": ""
   },
+  "credenza": {
+   "emoji": "🗄️",
+   "en": "credenza",
+   "note": "low sideboard with storage cabinets"
+  },
   "curtain": {
    "ar": "ستارة",
    "emoji": "",
@@ -3806,6 +3931,11 @@
    "en": "cushion",
    "note": ""
   },
+  "display_cabinet": {
+   "emoji": "🗄️",
+   "en": "display cabinet",
+   "note": "glass-fronted cabinet for collectibles"
+  },
   "door": {
    "ar": "باب",
    "emoji": "",
@@ -3817,6 +3947,11 @@
    "emoji": "",
    "en": "doorknob",
    "note": ""
+  },
+  "entertainment_center": {
+   "emoji": "📺",
+   "en": "entertainment center",
+   "note": "large unit housing TV and media gear"
   },
   "family_photo": {
    "ar": "صورة عائلية",
@@ -3835,6 +3970,11 @@
    "emoji": "",
    "en": "floor",
    "note": ""
+  },
+  "floor_lamp": {
+   "emoji": "💡",
+   "en": "floor lamp",
+   "note": "tall standing lamp for ambient light"
   },
   "floor_mat": {
    "ar": "حصيرة أرضية",
@@ -3884,17 +4024,47 @@
    "en": "magazine rack",
    "note": ""
   },
+  "media_console": {
+   "emoji": "📺",
+   "en": "media console",
+   "note": "low cabinet for electronics and storage"
+  },
   "newspaper_rack": {
    "ar": "حامل جرائد",
    "emoji": "",
    "en": "newspaper rack",
    "note": ""
   },
+  "ottoman": {
+   "emoji": "🪑",
+   "en": "ottoman",
+   "note": "upholstered footrest or low seat"
+  },
+  "power_outlet": {
+   "emoji": "🔌",
+   "en": "power outlet",
+   "note": "wall socket for electrical plugs"
+  },
+  "recessed_lighting": {
+   "emoji": "💡",
+   "en": "recessed lighting",
+   "note": "fixtures set flush into ceiling"
+  },
+  "recliner": {
+   "emoji": "🪑",
+   "en": "recliner",
+   "note": "chair with adjustable back and footrest"
+  },
   "rug": {
    "ar": "بساط صغير",
    "emoji": "",
    "en": "rug",
    "note": ""
+  },
+  "sectional": {
+   "emoji": "🛋️",
+   "en": "sectional",
+   "note": "modular sofa with multiple pieces"
   },
   "shelf": {
    "ar": "رف",
@@ -3907,6 +4077,11 @@
    "emoji": "",
    "en": "sitting area",
    "note": ""
+  },
+  "slipcover": {
+   "emoji": "🛋️",
+   "en": "slipcover",
+   "note": "removable fitted fabric cover for furniture"
   },
   "sofa": {
    "ar": "أريكة",
@@ -3932,6 +4107,41 @@
    "en": "table",
    "note": ""
   },
+  "table_lamp": {
+   "emoji": "💡",
+   "en": "table lamp",
+   "note": "small lamp for side or console tables"
+  },
+  "throw_blanket": {
+   "emoji": "🛋️",
+   "en": "throw blanket",
+   "note": "light decorative blanket for draping"
+  },
+  "throw_pillow": {
+   "emoji": "🛋️",
+   "en": "throw pillow",
+   "note": "small decorative cushion"
+  },
+  "track_lighting": {
+   "emoji": "💡",
+   "en": "track lighting",
+   "note": "adjustable fixtures on a mounted rail"
+  },
+  "upholstery": {
+   "emoji": "🧵",
+   "en": "upholstery",
+   "note": "fabric or leather covering on furniture"
+  },
+  "vase": {
+   "emoji": "🏺",
+   "en": "vase",
+   "note": "decorative container for flowers"
+  },
+  "wainscoting": {
+   "emoji": "🪵",
+   "en": "wainscoting",
+   "note": "wood paneling on lower wall section"
+  },
   "wall": {
    "ar": "جدار",
    "emoji": "",
@@ -3955,6 +4165,11 @@
    "emoji": "",
    "en": "window",
    "note": ""
+  },
+  "window_seat": {
+   "emoji": "🪟",
+   "en": "window seat",
+   "note": "built-in bench beneath a window"
   }
  },
  "home.tools_repair": {

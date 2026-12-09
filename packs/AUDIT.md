@@ -6,13 +6,13 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 |---|---:|---:|---:|---|
 | fi | 3582 | 0 | 694 | home.appliances.food_processor: duplicate of home.appliances.fi_0151 |
 | it | 4343 | 0 | 679 | home.appliances.it_0133: duplicate of home.appliances.fan |
-| bn | 4215 | 0 | 669 | advanced_topics.society_and_tech.bn_4: longer than 48 characters |
+| bn | 4451 | 0 | 669 | advanced_topics.society_and_tech.bn_4: longer than 48 characters |
 | kk | 3491 | 0 | 668 | home.appliances.light_bulb: duplicate of home.appliances.kk_0138 |
 | mn | 3492 | 0 | 663 | home.appliances.mn_0005: duplicate of home.appliances.fan |
 | es | 3643 | 0 | 576 | basics.numbers_and_time.general.es_0807: punctuation at the edge |
 | ig | 876 | 5 | 29 | home.bedroom.bedsheet: repeated word (degenerate text) |
 | tn | 828 | 5 | 13 | home.living.armchair: repeated word (degenerate text) |
-| ko | 3614 | 0 | 498 | home.appliances.light_bulb: duplicate of home.appliances.ko_0138 |
+| ko | 3736 | 0 | 498 | home.appliances.light_bulb: duplicate of home.appliances.ko_0138 |
 | sw | 3964 | 0 | 483 | home.appliances.sw_0170_a1: duplicate of home.appliances.freezer |
 | fa | 5419 | 0 | 403 | home.appliances.fa_0059: duplicate of home.appliances.air_conditioner |
 | ro | 7815 | 0 | 361 | home.appliances.ro_0053: duplicate of home.appliances.dishwasher |
@@ -77,16 +77,16 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | ja | 3441 | 0 | 40 | home.appliances.ja_0050: duplicate of home.appliances.fan |
 | ca | 2843 | 0 | 20 | advanced_topics.society_and_tech.ca_1: longer than 48 characters |
 | af | 2841 | 0 | 19 | advanced_topics.society_and_tech.af_1: longer than 48 characters |
-| hi | 5641 | 0 | 17 | home.colors.maroon: duplicate of home.colors.crimson |
+| hi | 5642 | 0 | 17 | home.colors.maroon: duplicate of home.colors.crimson |
 | az | 2844 | 0 | 16 | advanced_topics.society_and_tech.az_1: punctuation at the edge |
 | be | 2850 | 0 | 16 | advanced_topics.society_and_tech.be_1: punctuation at the edge |
 | bs | 2848 | 0 | 15 | advanced_topics.society_and_tech.bs_1: punctuation at the edge |
-| id | 3354 | 0 | 14 | home.kitchen.teapot: duplicate of home.kitchen.pitcher |
+| id | 3389 | 0 | 14 | home.kitchen.teapot: duplicate of home.kitchen.pitcher |
 | ky | 2837 | 0 | 14 | home.appliances.food_processor: duplicate of home.appliances.blender |
 | hu | 2769 | 0 | 13 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | ta | 2838 | 0 | 13 | home.bedroom.bedspread: duplicate of home.bedroom.bedsheet |
 | bg | 6849 | 0 | 11 | advanced_topics.society_and_tech.bg_1: longer than 48 characters |
-| ru | 8144 | 0 | 11 | v_ru_02678: longer than 48 characters |
+| ru | 8179 | 0 | 11 | v_ru_02678: longer than 48 characters |
 | uk | 2823 | 0 | 11 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
 | eu | 2862 | 0 | 10 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
 | uz | 2819 | 0 | 10 | home.appliances.refrigerator: duplicate of home.appliances.freezer |
@@ -104,10 +104,10 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | mr | 3120 | 0 | 6 | life.clothing.shoes: duplicate of life.clothing.boots |
 | si | 2779 | 0 | 6 | home.appliances.refrigerator: duplicate of home.appliances.freezer |
 | sl | 2828 | 0 | 6 | home.kitchen.pitcher: duplicate of home.kitchen.mug |
+| tr | 4913 | 0 | 6 | study.grammar_links.despite: punctuation at the edge |
 | hy | 2840 | 0 | 5 | home.bathroom.bathtub: duplicate of home.bathroom.bathroom |
 | ms | 2836 | 0 | 5 | home.garden_clean.dustpan: duplicate of home.garden_clean.broom |
 | sq | 2839 | 0 | 5 | home.kitchen.mug: duplicate of home.kitchen.cup |
-| tr | 4882 | 0 | 5 | study.grammar_links.since: punctuation at the edge |
 | gu | 2842 | 0 | 4 | home.kitchen.strainer: duplicate of home.kitchen.colander |
 | is | 2845 | 0 | 4 | life.family_traits.uncle: duplicate of life.family_traits.cousin |
 | lv | 3016 | 0 | 4 | home.garden_clean.shovel: duplicate of home.garden_clean.broom |
@@ -117,10 +117,10 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | nl | 3690 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | pt | 3228 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | da | 2843 | 0 | 2 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
-| en | 5449 | 0 | 2 | v_en_00867: punctuation at the edge |
+| en | 5492 | 0 | 2 | v_en_00867: punctuation at the edge |
 | kn | 2811 | 0 | 2 | life.family_traits.polite: duplicate of life.family_traits.humble |
 | ne | 2833 | 0 | 2 | study.polite_phrases.could_you_help_me: punctuation at the edge |
-| pl | 7606 | 0 | 2 | v_pl_04300: longer than 48 characters |
+| pl | 7643 | 0 | 2 | v_pl_04300: longer than 48 characters |
 | sk | 2832 | 0 | 2 | life.family_traits.wise: duplicate of life.family_traits.smart |
 | sr | 2800 | 0 | 2 | life.body_health.hand: duplicate of life.body_health.arm |
 | cs | 4637 | 0 | 1 | life.clothing.shoes: duplicate of life.clothing.boots |
