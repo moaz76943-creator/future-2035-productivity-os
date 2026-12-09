@@ -54,3 +54,4 @@ Targets: every UI language ≥ 3000 words (57%) and every section ≥ 40 words a
 - C1 verified in code: `packCode()` in `word_packs.dart` maps en-GB, es-419, fr-CA and pt-PT/pt-BR to their base pack, so no extra packs are needed.
 - C2: `pt-BR` and `zh-CN` pack files are never requested by the app (`packCode` maps them to `pt` and `zh`); they are harmless leftovers.
 - B (batch 11): 189 everyday basics (opposites, adjectives, pronouns, greetings, food, bedroom/bath, kitchen, school) for zh ur bg sv el pl ru tr fa.
+- C3 started: `no` and `tl` (non-UI packs) reuse the reviewed `nb` / `fil` hand words (+1886 / +1885 words, `core_12.csv`); `eo`, `cy`, `ga`, `jv` got greetings, numbers, feelings, adjectives, opposites (`core_13.csv`, 126–128 words each, no native review yet). Remaining non-UI packs stay at 720; rare ones only with a native reviewer.
