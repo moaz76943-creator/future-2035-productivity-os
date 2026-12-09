@@ -5,6 +5,10 @@
   "word": "przytulne łóżko odpoczynku"
  },
  "home.house_rooms.prayer_room": "pokój modlitwy",
+ "life.body_health.pl_6050_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "silna zdrowa ręka anatomia"
+ },
  "life.feelings.apathetic": "apatyczny",
  "life.feelings.indifferent": "obojętny",
  "life.meat_fish.halal_meat": "mięso halal",
@@ -26,6 +30,14 @@
  "v_pl_02001": {
   "reason": "repeated word (degenerate text)",
   "word": "nie dziękuję uprzejmie nowy nowy"
+ },
+ "v_pl_02034": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "szybki pociąg międzymiastowy podróży"
+ },
+ "v_pl_02061": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "zręczny stolarz meblowy warsztatu"
  },
  "v_pl_02103": {
   "reason": "spot-check: reviewer flagged it",
@@ -134,6 +146,10 @@
  "v_pl_02196": {
   "reason": "repeated word (degenerate text)",
   "word": "słodkie ziarna kukurydzy nowy nowy"
+ },
+ "v_pl_02197": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "świeże liście mięty nowy"
  },
  "v_pl_02198": {
   "reason": "repeated word (degenerate text)",
@@ -1082,6 +1098,10 @@
  "v_pl_02710": {
   "reason": "repeated word (degenerate text)",
   "word": "śnieżnobiały kolor na suficie w domu nowy nowy"
+ },
+ "v_pl_02714": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "jasnoróżowy kolor na zasłonie w domu nowy"
  },
  "v_pl_02715": {
   "reason": "repeated word (degenerate text)",
@@ -2443,9 +2463,17 @@
   "reason": "repeated word (degenerate text)",
   "word": "naturalne surowe drewno stolarnia nowy nowy"
  },
+ "v_pl_03225": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "pachnące mydło płynie"
+ },
  "v_pl_03404": {
   "reason": "spot-check: reviewer flagged it",
   "word": "bliski przystanek autobusowy nowy"
+ },
+ "v_pl_03410": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "stały pasażer linii"
  },
  "v_pl_03546": {
   "reason": "spot-check: reviewer flagged it",
@@ -2454,6 +2482,10 @@
  "v_pl_03573": {
   "reason": "repeated word (degenerate text)",
   "word": "dolna część pleców nowy nowy"
+ },
+ "v_pl_03589": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "mała kochana wnuczka nowy"
  },
  "v_pl_03673": {
   "reason": "spot-check: reviewer flagged it",
@@ -3662,6 +3694,10 @@
  "v_pl_04423": {
   "reason": "repeated word (degenerate text)",
   "word": "suszony dziki tymianek nowy nowy nowy"
+ },
+ "v_pl_04424": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "prażone nasiona sezamu nowy"
  },
  "v_pl_04425": {
   "reason": "repeated word (degenerate text)",
@@ -4898,6 +4934,10 @@
  "v_pl_05781": {
   "reason": "repeated word (degenerate text)",
   "word": "najpierw powiedzmy to nowy nowy"
+ },
+ "v_pl_05797": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "zielona dolina górska przyroda"
  },
  "v_pl_05814": {
   "reason": "repeated word (degenerate text)",
@@ -6330,6 +6370,10 @@
  "v_pl_06584": {
   "reason": "repeated word (degenerate text)",
   "word": "wyjątkowe piękno przyrody krajobraz nowy nowy nowy"
+ },
+ "v_pl_06585": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "cichy poranny świt niebo"
  },
  "v_pl_06586": {
   "reason": "repeated word (degenerate text)",
