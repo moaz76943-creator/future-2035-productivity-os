@@ -33,6 +33,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "лека вечерна вечеря хранене"
  },
+ "life.medical.runny_nose": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "течащ нос"
+ },
  "life.produce.bg_5922_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "дребни чери домати зеленчук"
@@ -46,6 +50,10 @@
   "word": "узрели сочни круши плод"
  },
  "life.shopping.credit_card": "кредитна карта",
+ "life.shopping.scale_shop": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "везна"
+ },
  "life.shopping.tax": "данък",
  "life.spices_grains.bg_0863_a1": {
   "reason": "spot-check: reviewer flagged it",
@@ -82,6 +90,10 @@
  "v_bg_01769": {
   "reason": "spot-check: reviewer flagged it",
   "word": "специалист фармацевт аптека"
+ },
+ "v_bg_01803": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "ароматен млад чесън реколта"
  },
  "v_bg_01809": {
   "reason": "spot-check: reviewer flagged it",
@@ -130,6 +142,10 @@
  "v_bg_02370": {
   "reason": "spot-check: reviewer flagged it",
   "word": "правя добро другите нов"
+ },
+ "v_bg_02406": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "висок планински връх природа"
  },
  "v_bg_02413": {
   "reason": "spot-check: reviewer flagged it",
@@ -670,6 +686,10 @@
  "v_bg_02771": {
   "reason": "repeated word (degenerate text)",
   "word": "бързо бягане открито нов нов"
+ },
+ "v_bg_02775": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "естествено сурово дърво дърводелство нов"
  },
  "v_bg_02776": {
   "reason": "repeated word (degenerate text)",
@@ -3959,6 +3979,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "намалена сезонна цена нов нов"
  },
+ "v_bg_04441": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "метален нюанс дръжка врата"
+ },
  "v_bg_04443": {
   "reason": "repeated word (degenerate text)",
   "word": "ясен контраст цветове стая нов нов"
@@ -6351,6 +6375,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "бърз див заек гора нов нов нов нов"
  },
+ "v_bg_05176": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "трудолюбива медоносна пчела ливада нов"
+ },
  "v_bg_05177": {
   "reason": "repeated word (degenerate text)",
   "word": "ярка ливадна пеперуда лято нов нов"
@@ -6543,6 +6571,14 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "елегантен официален костюм нов"
  },
+ "v_bg_05478": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "много смел човек нов"
+ },
+ "v_bg_05481": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "много отговорен ръководител нов"
+ },
  "v_bg_05513": {
   "reason": "repeated word (degenerate text)",
   "word": "по всяко време нов нов"
@@ -6570,6 +6606,10 @@
  "v_bg_05632": {
   "reason": "repeated word (degenerate text)",
   "word": "режа пресни зеленчуци вечеря нов нов"
+ },
+ "v_bg_05637": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "тънка козметична пинсета баня нов"
  },
  "v_bg_05641": {
   "reason": "repeated word (degenerate text)",
@@ -7042,6 +7082,10 @@
  "v_bg_05897": {
   "reason": "repeated word (degenerate text)",
   "word": "тънка козметична пинсета баня нов нов"
+ },
+ "v_bg_05898": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "висящо шкафче в баня нов"
  },
  "v_bg_05899": {
   "reason": "repeated word (degenerate text)",
@@ -8178,6 +8222,10 @@
  "v_bg_06299": {
   "reason": "repeated word (degenerate text)",
   "word": "точна дата събитие нов нов нов"
+ },
+ "v_bg_06302": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "понякога забравям ключ къща"
  },
  "v_bg_06304": {
   "reason": "repeated word (degenerate text)",
