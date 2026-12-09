@@ -35,6 +35,7 @@
   "home.appliances.el_0776_a1": "فرن كهربائي",
   "home.appliances.el_0777_a1": "موقد غاز",
   "home.appliances.el_0778_a1": "تلفزيون ذكي",
+  "home.appliances.el_0779_a1": "مكواة بخار",
   "home.appliances.el_0780_a1": "مكنسة يدوية",
   "home.appliances.el_0781_a1": "مكيف هواء",
   "home.appliances.el_0782_a1": "مروحة",
@@ -53,6 +54,7 @@
   "home.appliances.el_3316_a2": "غلاية شاي",
   "home.appliances.el_4182_a2": "عصارة فواكه",
   "home.appliances.el_5829_a1": "موقد غاز",
+  "home.appliances.el_5832_a1": "مكنسة لاسلكية",
   "home.appliances.el_5835_a1": "مكنسة كهربائية",
   "home.appliances.el_5906_a2": "مجفف شعر",
   "home.appliances.el_6700_a1": "مكنسة كهربائية",
@@ -87,6 +89,22 @@
   "home.bathroom.el_0152": "مصرف المياه",
   "home.bathroom.el_0153": "حامل الصابون",
   "home.bathroom.el_0154": "يغسل يديه",
+  "home.bathroom.el_0743_a1": "منطقة الغسيل",
+  "home.bathroom.el_0745_a1": "منشفة الوجه",
+  "home.bathroom.el_0746_a1": "كوب فرشاة الأسنان",
+  "home.bathroom.el_0747_a1": "أنبوب معجون الأسنان",
+  "home.bathroom.el_0748_a1": "زجاجة الشامبو",
+  "home.bathroom.el_0750_a1": "حوض غسيل",
+  "home.bathroom.el_0752_a1": "رأس الدش",
+  "home.bathroom.el_0811_a2": "مشط الشعر",
+  "home.bathroom.el_0812_a2": "إسفنجة حمام",
+  "home.bathroom.el_0813_a2": "حوض استحمام واسع",
+  "home.bathroom.el_0814_a2": "لفة ورق تواليت",
+  "home.bathroom.el_0815_a2": "منشفة حمام كبيرة",
+  "home.bathroom.el_0817_a2": "حصيرة حمام",
+  "home.bathroom.el_0818_a2": "حقيبة الغسيل",
+  "home.bathroom.el_0819_a2": "كريم اليدين",
+  "home.bathroom.el_5873_a2": "منشفة حمام",
   "home.bathroom.mirror": "مرآة",
   "home.bathroom.shampoo": "شامبو",
   "home.bathroom.soap": "صابون",
@@ -114,6 +132,28 @@
   "home.bedroom.el_0159": "قيلولة",
   "home.bedroom.el_0160": "يرتب السرير",
   "home.bedroom.el_0161": "يستيقظ مبكراً",
+  "home.bedroom.el_0755_a1": "وسادة ناعمة",
+  "home.bedroom.el_0756_a1": "بطانية صوف",
+  "home.bedroom.el_0757_a1": "ملاءة قطنية",
+  "home.bedroom.el_0758_a1": "خزانة ملابس",
+  "home.bedroom.el_0759_a1": "مصباح ليلي",
+  "home.bedroom.el_0760_a1": "منبه رقمي",
+  "home.bedroom.el_0761_a1": "ستارة تعتيم",
+  "home.bedroom.el_0762_a1": "راحة الليل",
+  "home.bedroom.el_0820_a2": "طاولة جانبية",
+  "home.bedroom.el_0822_a2": "مرتبة مريحة",
+  "home.bedroom.el_0823_a2": "شماعة معاطف",
+  "home.bedroom.el_0824_a2": "درج صغير",
+  "home.bedroom.el_0825_a2": "لحاف",
+  "home.bedroom.el_0826_a2": "خزانة أدراج",
+  "home.bedroom.el_0827_a2": "سرير أطفال",
+  "home.bedroom.el_0828_a2": "لحاف شتوي",
+  "home.bedroom.el_1488_a1": "سرير مريح",
+  "home.bedroom.el_1564_a2": "مرتبة ناعمة",
+  "home.bedroom.el_1565_a2": "بطانية دافئة",
+  "home.bedroom.el_5809_a1": "مصباح ليلي هادئ",
+  "home.bedroom.el_5810_a1": "منبه رقمي",
+  "home.bedroom.el_5887_a2": "سرير أطفال آمن",
   "home.bedroom.hanger": "علاقة ملابس",
   "home.bedroom.headboard": "لوح رأس السرير",
   "home.bedroom.pillow": "وسادة",
@@ -132,6 +172,21 @@
   "home.colors.el_0138": "شفاف",
   "home.colors.el_0139": "زاهي الألوان",
   "home.colors.el_0140": "باهت اللون",
+  "home.colors.el_0725_a1": "أخضر فاتح",
+  "home.colors.el_0726_a1": "أصفر ذهبي",
+  "home.colors.el_0727_a1": "أبيض ناصع",
+  "home.colors.el_0728_a1": "أسود داكن",
+  "home.colors.el_0729_a1": "برتقالي زاهي",
+  "home.colors.el_0730_a1": "بني دافئ",
+  "home.colors.el_0731_a1": "وردي ناعم",
+  "home.colors.el_0732_a1": "درجة اللون",
+  "home.colors.el_0793_a2": "رمادي داكن",
+  "home.colors.el_0794_a2": "أرجواني داكن",
+  "home.colors.el_0796_a2": "درجة رملية",
+  "home.colors.el_0797_a2": "لون أزرق فاتح",
+  "home.colors.el_0798_a2": "درجة نحاسية",
+  "home.colors.el_0799_a2": "بريق معدني",
+  "home.colors.el_0800_a2": "متناسق",
   "home.colors.gold": "ذهبي",
   "home.colors.gray": "رمادي",
   "home.colors.green": "أخضر",
@@ -932,6 +987,11 @@
    "en": "smart tv",
    "hi": "स्मार्ट टीवी"
   },
+  "home.appliances.el_0779_a1": {
+   "ar": "مكواة بخار",
+   "en": "steam iron",
+   "hi": "भाप की इस्त्री"
+  },
   "home.appliances.el_0780_a1": {
    "ar": "مكنسة يدوية",
    "en": "handheld vacuum",
@@ -1022,6 +1082,11 @@
    "en": "gas hob",
    "hi": "गैस चूल्हा"
   },
+  "home.appliances.el_5832_a1": {
+   "ar": "مكنسة لاسلكية",
+   "en": "cordless vacuum",
+   "hi": "वायरलेस वैक्यूम क्लिनर"
+  },
   "home.appliances.el_5835_a1": {
    "ar": "مكنسة كهربائية",
    "en": "vacuum cleaner",
@@ -1056,6 +1121,436 @@
    "ar": "دش",
    "en": "shower",
    "hi": "शावर"
+  },
+  "home.bathroom.el_0090": {
+   "ar": "إسفنجة استحمام",
+   "en": "bath sponge",
+   "hi": "नाहाने का स्पंज"
+  },
+  "home.bathroom.el_0091": {
+   "ar": "حوض استحمام",
+   "en": "bathtub",
+   "hi": "बाथटब"
+  },
+  "home.bathroom.el_0092": {
+   "ar": "ورق تواليت",
+   "en": "toilet paper",
+   "hi": "टॉयलेट पेपर"
+  },
+  "home.bathroom.el_0093": {
+   "ar": "رداء حمام",
+   "en": "bathrobe",
+   "hi": "बाथरोब"
+  },
+  "home.bathroom.el_0096": {
+   "ar": "سلة الغسيل",
+   "en": "laundry basket",
+   "hi": "कपड़ों की टोकरी"
+  },
+  "home.bathroom.el_0097": {
+   "ar": "كريم مرطب",
+   "en": "moisturizer",
+   "hi": "मॉइस्चराइज़र"
+  },
+  "home.bathroom.el_0148": {
+   "ar": "منعم الشعر",
+   "en": "hair conditioner",
+   "hi": "हेयर कंडीशनर"
+  },
+  "home.bathroom.el_0150": {
+   "ar": "قصافة أظافر",
+   "en": "nail clippers",
+   "hi": "नेल कटर"
+  },
+  "home.bathroom.el_0151": {
+   "ar": "رف الحمام",
+   "en": "bathroom shelf",
+   "hi": "बाथरूम की शेल्फ"
+  },
+  "home.bathroom.el_0152": {
+   "ar": "مصرف",
+   "en": "drain",
+   "hi": "नाली"
+  },
+  "home.bathroom.el_0153": {
+   "ar": "صحن الصابون",
+   "en": "soap dish",
+   "hi": "साबुनदानी"
+  },
+  "home.bathroom.el_0154": {
+   "ar": "غسل اليدين",
+   "en": "wash hands",
+   "hi": "हाथ धोना"
+  },
+  "home.bathroom.el_0743_a1": {
+   "ar": "منطقة الغسيل",
+   "en": "washing area",
+   "hi": "धोने की जगह"
+  },
+  "home.bathroom.el_0745_a1": {
+   "ar": "منشفة الوجه",
+   "en": "face towel",
+   "hi": "चेहरे का तौलिया"
+  },
+  "home.bathroom.el_0746_a1": {
+   "ar": "كوب فرشاة الأسنان",
+   "en": "toothbrush holder",
+   "hi": "टूथब्रश कप"
+  },
+  "home.bathroom.el_0747_a1": {
+   "ar": "أنبوب معجون الأسنان",
+   "en": "toothpaste tube",
+   "hi": "टूथपेस्ट ट्यूब"
+  },
+  "home.bathroom.el_0748_a1": {
+   "ar": "زجاجة الشامبو",
+   "en": "shampoo bottle",
+   "hi": "शैम्पू की बोतल"
+  },
+  "home.bathroom.el_0750_a1": {
+   "ar": "حوض غسيل",
+   "en": "washbasin",
+   "hi": "वाशबेसिन"
+  },
+  "home.bathroom.el_0752_a1": {
+   "ar": "رأس الدش",
+   "en": "shower head",
+   "hi": "फव्वारा"
+  },
+  "home.bathroom.el_0811_a2": {
+   "ar": "مشط الشعر",
+   "en": "hair comb",
+   "hi": "कंगी"
+  },
+  "home.bathroom.el_0812_a2": {
+   "ar": "إسفنجة حمام",
+   "en": "bath sponge",
+   "hi": "स्पंज"
+  },
+  "home.bathroom.el_0813_a2": {
+   "ar": "حوض استحمام واسع",
+   "en": "spacious bathtub",
+   "hi": "बड़ा बाथटब"
+  },
+  "home.bathroom.el_0814_a2": {
+   "ar": "لفة ورق تواليت",
+   "en": "toilet paper roll",
+   "hi": "टॉयलेट रोल"
+  },
+  "home.bathroom.el_0815_a2": {
+   "ar": "منشفة حمام كبيرة",
+   "en": "bath towel",
+   "hi": "बड़ा तौलिया"
+  },
+  "home.bathroom.el_0817_a2": {
+   "ar": "حصيرة حمام",
+   "en": "bath mat",
+   "hi": "बाथरूम मैट"
+  },
+  "home.bathroom.el_0818_a2": {
+   "ar": "حقيبة الغسيل",
+   "en": "laundry bag",
+   "hi": "कपड़ों की थैली"
+  },
+  "home.bathroom.el_0819_a2": {
+   "ar": "كريم اليدين",
+   "en": "hand cream",
+   "hi": "हैंड क्रीम"
+  },
+  "home.bathroom.el_5873_a2": {
+   "ar": "منشفة حمام",
+   "en": "bath towel",
+   "hi": "तौलिया"
+  },
+  "home.bedroom.el_0031": {
+   "ar": "غرفة النوم",
+   "en": "bedroom",
+   "hi": "शयनकक्ष"
+  },
+  "home.bedroom.el_0037": {
+   "ar": "مصباح طاولة",
+   "en": "table lamp",
+   "hi": "टेबल लैंप"
+  },
+  "home.bedroom.el_0038": {
+   "ar": "منبه",
+   "en": "alarm clock",
+   "hi": "अलार्म घड़ी"
+  },
+  "home.bedroom.el_0039": {
+   "ar": "ستارة",
+   "en": "curtain",
+   "hi": "पर्दा"
+  },
+  "home.bedroom.el_0040": {
+   "ar": "نوم",
+   "en": "sleep",
+   "hi": "नींद"
+  },
+  "home.bedroom.el_0098": {
+   "ar": "طاولة جانبية",
+   "en": "nightstand",
+   "hi": "बेडसाइड टेबल"
+  },
+  "home.bedroom.el_0099": {
+   "ar": "غطاء وسادة",
+   "en": "pillowcase",
+   "hi": "तकिए का कवर"
+  },
+  "home.bedroom.el_0100": {
+   "ar": "مرتبة",
+   "en": "mattress",
+   "hi": "गद्दा"
+  },
+  "home.bedroom.el_0103": {
+   "ar": "غطاء السرير",
+   "en": "bedspread",
+   "hi": "चादर"
+  },
+  "home.bedroom.el_0159": {
+   "ar": "قيلولة",
+   "en": "nap",
+   "hi": "दोपहर की नींद"
+  },
+  "home.bedroom.el_0160": {
+   "ar": "ترتيب السرير",
+   "en": "make the bed",
+   "hi": "बिस्तर लगाना"
+  },
+  "home.bedroom.el_0161": {
+   "ar": "الاستيقاظ مبكرا",
+   "en": "wake up early",
+   "hi": "जल्दी उठना"
+  },
+  "home.bedroom.el_0755_a1": {
+   "ar": "وسادة ناعمة",
+   "en": "soft pillow",
+   "hi": "नरम तकिया"
+  },
+  "home.bedroom.el_0756_a1": {
+   "ar": "بطانية صوف",
+   "en": "woolen blanket",
+   "hi": "ऊनी कम्बल"
+  },
+  "home.bedroom.el_0757_a1": {
+   "ar": "ملاءة قطنية",
+   "en": "cotton sheet",
+   "hi": "सूती चादर"
+  },
+  "home.bedroom.el_0758_a1": {
+   "ar": "خزانة ملابس",
+   "en": "wardrobe",
+   "hi": "कपड़ों की अलमारी"
+  },
+  "home.bedroom.el_0759_a1": {
+   "ar": "مصباح ليلي",
+   "en": "night lamp",
+   "hi": "नाइट लैंप"
+  },
+  "home.bedroom.el_0760_a1": {
+   "ar": "منبه رقمي",
+   "en": "digital alarm clock",
+   "hi": "डिजिटल अलार्म घड़ी"
+  },
+  "home.bedroom.el_0761_a1": {
+   "ar": "ستارة تعتيم",
+   "en": "blackout curtain",
+   "hi": "गाढ़ा पर्दा"
+  },
+  "home.bedroom.el_0762_a1": {
+   "ar": "راحة الليل",
+   "en": "night rest",
+   "hi": "रात का आराम"
+  },
+  "home.bedroom.el_0820_a2": {
+   "ar": "طاولة جانبية",
+   "en": "bedside table",
+   "hi": "बेडसाइड मेज"
+  },
+  "home.bedroom.el_0822_a2": {
+   "ar": "مرتبة مريحة",
+   "en": "comfortable mattress",
+   "hi": "आरामदायक गद्दा"
+  },
+  "home.bedroom.el_0823_a2": {
+   "ar": "شماعة معاطف",
+   "en": "coat hanger",
+   "hi": "कपड़े का हैंगर"
+  },
+  "home.bedroom.el_0824_a2": {
+   "ar": "درج صغير",
+   "en": "small drawer",
+   "hi": "छोटी दराज"
+  },
+  "home.bedroom.el_0825_a2": {
+   "ar": "لحاف",
+   "en": "duvet",
+   "hi": "रजाई"
+  },
+  "home.bedroom.el_0826_a2": {
+   "ar": "خزانة أدراج",
+   "en": "dresser",
+   "hi": "दराजों की अलमारी"
+  },
+  "home.bedroom.el_0827_a2": {
+   "ar": "سرير أطفال",
+   "en": "crib",
+   "hi": "बच्चे का बिस्तर"
+  },
+  "home.bedroom.el_0828_a2": {
+   "ar": "لحاف شتوي",
+   "en": "winter duvet",
+   "hi": "सर्दियों की रजाई"
+  },
+  "home.bedroom.el_1488_a1": {
+   "ar": "سرير مريح",
+   "en": "comfortable bed",
+   "hi": "आरामदायक बिस्तर"
+  },
+  "home.bedroom.el_1564_a2": {
+   "ar": "مرتبة ناعمة",
+   "en": "soft mattress",
+   "hi": "मुलायम गद्दा"
+  },
+  "home.bedroom.el_1565_a2": {
+   "ar": "بطانية دافئة",
+   "en": "warm blanket",
+   "hi": "गर्म कंबल"
+  },
+  "home.bedroom.el_5809_a1": {
+   "ar": "مصباح ليلي هادئ",
+   "en": "soft nightlight",
+   "hi": "धीमी नाइट लाइट"
+  },
+  "home.bedroom.el_5810_a1": {
+   "ar": "منبه رقمي",
+   "en": "digital alarm clock",
+   "hi": "डिजिटल अलार्म घड़ी"
+  },
+  "home.bedroom.el_5887_a2": {
+   "ar": "سرير أطفال آمن",
+   "en": "safe crib",
+   "hi": "सुरक्षित शिशु पालना"
+  },
+  "home.colors.el_0010": {
+   "ar": "لون",
+   "en": "color",
+   "hi": "रंग"
+  },
+  "home.colors.el_0073": {
+   "ar": "أزرق فاتح",
+   "en": "light blue",
+   "hi": "हल्का नीला"
+  },
+  "home.colors.el_0075": {
+   "ar": "فيروزي",
+   "en": "turquoise",
+   "hi": "फिरोज़ी"
+  },
+  "home.colors.el_0078": {
+   "ar": "فاتح",
+   "en": "light colored",
+   "hi": "हल्का रंग"
+  },
+  "home.colors.el_0079": {
+   "ar": "داكن",
+   "en": "dark colored",
+   "hi": "गहरा रंग"
+  },
+  "home.colors.el_0137": {
+   "ar": "كرييمي",
+   "en": "cream",
+   "hi": "क्रीम रंग"
+  },
+  "home.colors.el_0138": {
+   "ar": "شفاف",
+   "en": "transparent",
+   "hi": "पारदर्शी"
+  },
+  "home.colors.el_0139": {
+   "ar": "زاهي",
+   "en": "vivid",
+   "hi": "चमकदार"
+  },
+  "home.colors.el_0140": {
+   "ar": "باهت",
+   "en": "pale",
+   "hi": "फीका"
+  },
+  "home.colors.el_0725_a1": {
+   "ar": "أخضر فاتح",
+   "en": "light green",
+   "hi": "हल्का हरा"
+  },
+  "home.colors.el_0726_a1": {
+   "ar": "أصفر ذهبي",
+   "en": "golden yellow",
+   "hi": "सुनहरा पीला"
+  },
+  "home.colors.el_0727_a1": {
+   "ar": "أبيض ناصع",
+   "en": "pure white",
+   "hi": "बिल्कुल सफेद"
+  },
+  "home.colors.el_0728_a1": {
+   "ar": "أسود داكن",
+   "en": "deep black",
+   "hi": "बिल्कुल काला"
+  },
+  "home.colors.el_0729_a1": {
+   "ar": "برتقالي زاهي",
+   "en": "bright orange",
+   "hi": "चमकीला नारंगी"
+  },
+  "home.colors.el_0730_a1": {
+   "ar": "بني دافئ",
+   "en": "warm brown",
+   "hi": "गर्म भूरा"
+  },
+  "home.colors.el_0731_a1": {
+   "ar": "وردي ناعم",
+   "en": "soft pink",
+   "hi": "हल्का गुलाबी"
+  },
+  "home.colors.el_0732_a1": {
+   "ar": "درجة اللون",
+   "en": "color shade",
+   "hi": "रंग की रंगत"
+  },
+  "home.colors.el_0793_a2": {
+   "ar": "رمادي داكن",
+   "en": "dark grey",
+   "hi": "गहरा स्लेटी"
+  },
+  "home.colors.el_0794_a2": {
+   "ar": "أرجواني داكن",
+   "en": "dark purple",
+   "hi": "गहरा बैंगनी"
+  },
+  "home.colors.el_0796_a2": {
+   "ar": "درجة رملية",
+   "en": "sandy shade",
+   "hi": "रेतीला रंग"
+  },
+  "home.colors.el_0797_a2": {
+   "ar": "لون أزرق فاتح",
+   "en": "light blue",
+   "hi": "हल्का नीला रंग"
+  },
+  "home.colors.el_0798_a2": {
+   "ar": "درجة نحاسية",
+   "en": "copper shade",
+   "hi": "तांबई रंग"
+  },
+  "home.colors.el_0799_a2": {
+   "ar": "بريق معدني",
+   "en": "metallic shine",
+   "hi": "धातु जैसी चमक"
+  },
+  "home.colors.el_0800_a2": {
+   "ar": "متناسق",
+   "en": "harmonious",
+   "hi": "सुसंगत"
   }
  },
  "items": {
@@ -2360,9 +2855,12 @@
   "life.food_drink.tea": "το τσάι",
   "life.food_drink.water": "το νερό",
   "life.food_drink.yogurt": "γιαούρτι",
+  "life.greetings_manners.answer": "απάντηση",
   "life.greetings_manners.apologize": "ζητώ συγγνώμη",
   "life.greetings_manners.apology": "συγγνώμη έκφραση",
   "life.greetings_manners.bye": "τα λέμε",
+  "life.greetings_manners.considerate": "διακριτικός",
+  "life.greetings_manners.courteous": "ευπρεπής",
   "life.greetings_manners.dear": "αγαπητέ",
   "life.greetings_manners.evening": "καλησπέρα",
   "life.greetings_manners.excuse": "συγχωρώ",
@@ -2372,16 +2870,24 @@
   "life.greetings_manners.goodbye": "αντίο",
   "life.greetings_manners.hello": "γεια σας",
   "life.greetings_manners.hi": "γεια",
+  "life.greetings_manners.hospitality": "φιλοξενία",
+  "life.greetings_manners.inquire": "ρωτώ",
   "life.greetings_manners.invite": "προσκαλώ",
   "life.greetings_manners.later": "αργότερα",
+  "life.greetings_manners.listen": "ακούω",
   "life.greetings_manners.manners": "τρόπους",
   "life.greetings_manners.mister": "κύριος",
   "life.greetings_manners.morning": "καλημέρα",
   "life.greetings_manners.okay": "εντάξει",
   "life.greetings_manners.please": "παρακαλώ",
+  "life.greetings_manners.polite": "ευγενικός",
   "life.greetings_manners.regards": "χαιρετίσματα",
+  "life.greetings_manners.reply": "απαντώ",
+  "life.greetings_manners.respect": "σεβασμός",
+  "life.greetings_manners.respond": "ανταποκρίνομαι",
   "life.greetings_manners.sir": "κύριε",
   "life.greetings_manners.sorry": "συγγνώμη",
+  "life.greetings_manners.speak": "μιλώ",
   "life.greetings_manners.thank": "ευχαριστώ",
   "life.greetings_manners.thanks": "ευχαριστώ πολύ",
   "life.greetings_manners.welcome": "καλώς ήρθες",
@@ -3221,14 +3727,25 @@
   "study.core_verbs.adapt": "προσαρμόζομαι",
   "study.core_verbs.advise": "συμβουλεύω",
   "study.core_verbs.analyze": "αναλύω",
+  "study.core_verbs.assess": "αξιολογώ",
+  "study.core_verbs.audit": "ελέγχω λογιστικά",
+  "study.core_verbs.automate": "αυτοματοποιώ",
   "study.core_verbs.build": "χτίζω",
   "study.core_verbs.choose": "επιλέγω",
+  "study.core_verbs.clarify": "διευκρινίζω",
   "study.core_verbs.close": "κλείνω",
+  "study.core_verbs.coach": "εκπαιδεύω προπονητικά",
   "study.core_verbs.collaborate": "συνεργάζομαι",
   "study.core_verbs.come": "έρχομαι",
   "study.core_verbs.compare": "συγκρίνω",
+  "study.core_verbs.compile": "συγκεντρώνω",
   "study.core_verbs.consult": "συμβουλεύομαι",
+  "study.core_verbs.critique": "κριτικάρω",
+  "study.core_verbs.debug": "εντοπίζω σφάλματα",
+  "study.core_verbs.delegate": "αναθέτω",
+  "study.core_verbs.deploy": "αναπτύσσω",
   "study.core_verbs.discover": "ανακαλύπτω",
+  "study.core_verbs.draft": "συντάσσω",
   "study.core_verbs.drink": "πίνω",
   "study.core_verbs.eat": "τρώω",
   "study.core_verbs.el_0406": "κάνω",
@@ -3257,23 +3774,31 @@
   "study.core_verbs.el_7114_a1": "ακούω προσεκτικά ήσυχο ήχο",
   "study.core_verbs.el_7115_a1": "μιλώ ήρεμα συνάδελφος",
   "study.core_verbs.el_7119_a1": "πίνω ζεστό αφέψημα βράδυ",
+  "study.core_verbs.enhance": "ενισχύω",
+  "study.core_verbs.evaluate": "εκτιμώ",
   "study.core_verbs.explain": "εξηγώ",
   "study.core_verbs.finish": "τελειώνω",
   "study.core_verbs.forget": "ξεχνάω",
   "study.core_verbs.go": "πηγαίνω",
   "study.core_verbs.help": "βοηθάω",
   "study.core_verbs.improve": "βελτιώνω",
+  "study.core_verbs.innovate": "καινοτομώ",
   "study.core_verbs.know": "ξέρω",
   "study.core_verbs.learn": "μαθαίνω",
   "study.core_verbs.listen": "ακούω",
+  "study.core_verbs.mentor": "καθοδηγώ",
+  "study.core_verbs.monitor": "παρακολουθώ",
   "study.core_verbs.open": "ανοίγω",
+  "study.core_verbs.optimize": "βελτιστοποιώ",
   "study.core_verbs.organize": "οργανώνω",
+  "study.core_verbs.pilot": "δοκιμάζω",
   "study.core_verbs.play": "παίζω",
   "study.core_verbs.present": "παρουσιάζω",
   "study.core_verbs.read": "διαβάζω",
   "study.core_verbs.remember": "θυμάμαι",
   "study.core_verbs.research": "ερευνώ",
   "study.core_verbs.resolve": "επιλύω",
+  "study.core_verbs.revise": "αναθεωρώ",
   "study.core_verbs.see": "βλέπω",
   "study.core_verbs.sleep": "κοιμάμαι",
   "study.core_verbs.speak": "μιλάω",
@@ -3282,6 +3807,7 @@
   "study.core_verbs.think": "σκέφτομαι",
   "study.core_verbs.try": "προσπαθώ",
   "study.core_verbs.understand": "καταλαβαίνω",
+  "study.core_verbs.validate": "επικυρώνω",
   "study.core_verbs.write": "γράφω",
   "study.documents.address": "διεύθυνση",
   "study.documents.application_form": "αίτηση",
@@ -3343,6 +3869,7 @@
   "study.grammar_links.besides": "εξάλλου",
   "study.grammar_links.between": "ανάμεσα",
   "study.grammar_links.but": "αλλά",
+  "study.grammar_links.during": "κατά τη διάρκεια",
   "study.grammar_links.el_0411": "αυτό",
   "study.grammar_links.el_0412": "εκείνο",
   "study.grammar_links.el_0416": "πολύ",
@@ -3387,36 +3914,52 @@
   "study.grammar_links.el_7120_a1": "συμπλεκτικός σύνδεσμος και",
   "study.grammar_links.el_7129_a1": "ποσοτικό επίρρημα πολύ",
   "study.grammar_links.el_7197_a2": "όπως παράδειγμα κείμενο",
+  "study.grammar_links.eventually": "τελικά με τον καιρό",
+  "study.grammar_links.finally": "τελικά",
+  "study.grammar_links.first": "πρώτα",
+  "study.grammar_links.firstly": "πρώτον",
+  "study.grammar_links.formerly": "παλαιότερα",
   "study.grammar_links.he": "αυτός",
   "study.grammar_links.here": "εδώ",
   "study.grammar_links.however": "ωστόσο",
   "study.grammar_links.in": "σε",
   "study.grammar_links.indeed": "πράγματι",
   "study.grammar_links.instead": "αντί",
+  "study.grammar_links.meanwhile": "εν τω μεταξύ",
   "study.grammar_links.moreover": "επιπλέον",
   "study.grammar_links.never": "ποτέ",
+  "study.grammar_links.next": "επόμενος",
   "study.grammar_links.now": "τώρα",
   "study.grammar_links.often": "συχνά",
   "study.grammar_links.on": "πάνω σε",
   "study.grammar_links.or": "ή",
   "study.grammar_links.otherwise": "διαφορετικά",
   "study.grammar_links.plus": "συν",
+  "study.grammar_links.previously": "προηγουμένως",
+  "study.grammar_links.quickly": "γρήγορα",
   "study.grammar_links.rather": "μάλλον",
   "study.grammar_links.she": "αυτή",
+  "study.grammar_links.since": "από τότε που",
   "study.grammar_links.slowly": "αργά",
   "study.grammar_links.so": "έτσι",
   "study.grammar_links.sometimes": "μερικές φορές",
   "study.grammar_links.still": "ακόμα",
   "study.grammar_links.there": "εκεί",
+  "study.grammar_links.thereafter": "έκτοτε",
   "study.grammar_links.therefore": "γι αυτό",
   "study.grammar_links.they": "αυτοί",
   "study.grammar_links.though": "μολονότι",
   "study.grammar_links.thus": "άρα",
   "study.grammar_links.together": "μαζί",
+  "study.grammar_links.ultimately": "εν τέλει",
   "study.grammar_links.under": "κάτω από",
   "study.grammar_links.unless": "εκτός αν",
+  "study.grammar_links.until": "μέχρι",
   "study.grammar_links.w_i": "εγώ",
   "study.grammar_links.we": "εμείς",
+  "study.grammar_links.when": "όταν",
+  "study.grammar_links.whenever": "όποτε",
+  "study.grammar_links.while": "ενώ",
   "study.grammar_links.yet": "ακόμη",
   "study.grammar_links.you": "εσύ",
   "study.language_learning.accent": "τόνος φωνής",
@@ -3532,18 +4075,32 @@
   "study.numbers_time.el_7106_a1": "ημέρα αργίας ξεκούραση",
   "study.numbers_time.evening": "το βράδυ",
   "study.numbers_time.hour": "η ώρα",
+  "study.numbers_time.interval": "διάστημα",
   "study.numbers_time.midnight": "μεσάνυχτα",
+  "study.numbers_time.milestone": "ορόσημο έργου",
   "study.numbers_time.minute": "το λεπτό",
   "study.numbers_time.month": "ο μήνας",
   "study.numbers_time.morning": "το πρωί",
   "study.numbers_time.night": "η νύχτα",
   "study.numbers_time.one": "ένα",
+  "study.numbers_time.overdue": "εκπρόθεσμος",
+  "study.numbers_time.period": "περίοδος",
+  "study.numbers_time.phase": "φάση",
+  "study.numbers_time.quarter": "τρίμηνο",
   "study.numbers_time.second": "το δευτερόλεπτο",
+  "study.numbers_time.semester": "εξάμηνο",
+  "study.numbers_time.stage": "στάδιο",
   "study.numbers_time.ten": "δέκα",
   "study.numbers_time.thousand": "χίλια",
+  "study.numbers_time.time": "χρόνος",
+  "study.numbers_time.timeline": "χρονοδιάγραμμα",
+  "study.numbers_time.timer": "χρονόμετρο",
+  "study.numbers_time.timetable": "πρόγραμμα ωρών",
+  "study.numbers_time.timezone": "ζώνη ώρας",
   "study.numbers_time.today": "σήμερα",
   "study.numbers_time.tomorrow": "αύριο",
   "study.numbers_time.week": "η εβδομάδα",
+  "study.numbers_time.winter": "χειμώνας",
   "study.numbers_time.year": "το έτος",
   "study.numbers_time.yesterday": "χθες",
   "study.numbers_time.zero": "μηδέν",
@@ -3762,6 +4319,7 @@
   "study.polite_phrases.no": "όχι",
   "study.polite_phrases.no_problem": "κανένα πρόβλημα",
   "study.polite_phrases.no_worries": "μην ανησυχείς",
+  "study.polite_phrases.of_course": "φυσικά",
   "study.polite_phrases.please": "παρακαλώ",
   "study.polite_phrases.see_you_later": "τα λέμε αργότερα",
   "study.polite_phrases.thank_you": "ευχαριστώ πολύ",
@@ -10496,9 +11054,12 @@
   "life.food_drink.tea": "A1",
   "life.food_drink.water": "A1",
   "life.food_drink.yogurt": "B2",
+  "life.greetings_manners.answer": "B1",
   "life.greetings_manners.apologize": "A1",
   "life.greetings_manners.apology": "A2",
   "life.greetings_manners.bye": "A1",
+  "life.greetings_manners.considerate": "B1",
+  "life.greetings_manners.courteous": "B1",
   "life.greetings_manners.dear": "A1",
   "life.greetings_manners.evening": "A2",
   "life.greetings_manners.excuse": "A2",
@@ -10508,16 +11069,24 @@
   "life.greetings_manners.goodbye": "A1",
   "life.greetings_manners.hello": "A1",
   "life.greetings_manners.hi": "A1",
+  "life.greetings_manners.hospitality": "B1",
+  "life.greetings_manners.inquire": "B1",
   "life.greetings_manners.invite": "A1",
   "life.greetings_manners.later": "A2",
+  "life.greetings_manners.listen": "B1",
   "life.greetings_manners.manners": "A2",
   "life.greetings_manners.mister": "A2",
   "life.greetings_manners.morning": "A2",
   "life.greetings_manners.okay": "A2",
   "life.greetings_manners.please": "A1",
+  "life.greetings_manners.polite": "B1",
   "life.greetings_manners.regards": "A2",
+  "life.greetings_manners.reply": "B1",
+  "life.greetings_manners.respect": "B1",
+  "life.greetings_manners.respond": "B1",
   "life.greetings_manners.sir": "A1",
   "life.greetings_manners.sorry": "A1",
+  "life.greetings_manners.speak": "B1",
   "life.greetings_manners.thank": "B1",
   "life.greetings_manners.thanks": "A1",
   "life.greetings_manners.welcome": "A1",
@@ -11357,14 +11926,25 @@
   "study.core_verbs.adapt": "B2",
   "study.core_verbs.advise": "B2",
   "study.core_verbs.analyze": "B2",
+  "study.core_verbs.assess": "B2",
+  "study.core_verbs.audit": "B2",
+  "study.core_verbs.automate": "B2",
   "study.core_verbs.build": "B2",
   "study.core_verbs.choose": "B1",
+  "study.core_verbs.clarify": "B2",
   "study.core_verbs.close": "A2",
+  "study.core_verbs.coach": "B2",
   "study.core_verbs.collaborate": "B2",
   "study.core_verbs.come": "A1",
   "study.core_verbs.compare": "B2",
+  "study.core_verbs.compile": "B2",
   "study.core_verbs.consult": "B2",
+  "study.core_verbs.critique": "B2",
+  "study.core_verbs.debug": "B2",
+  "study.core_verbs.delegate": "B2",
+  "study.core_verbs.deploy": "B2",
   "study.core_verbs.discover": "B2",
+  "study.core_verbs.draft": "B2",
   "study.core_verbs.drink": "A1",
   "study.core_verbs.eat": "A1",
   "study.core_verbs.el_0406": "A1",
@@ -11393,23 +11973,31 @@
   "study.core_verbs.el_7114_a1": "B1",
   "study.core_verbs.el_7115_a1": "B1",
   "study.core_verbs.el_7119_a1": "B1",
+  "study.core_verbs.enhance": "B2",
+  "study.core_verbs.evaluate": "B2",
   "study.core_verbs.explain": "B1",
   "study.core_verbs.finish": "B1",
   "study.core_verbs.forget": "B1",
   "study.core_verbs.go": "A1",
   "study.core_verbs.help": "A2",
   "study.core_verbs.improve": "B2",
+  "study.core_verbs.innovate": "B2",
   "study.core_verbs.know": "A2",
   "study.core_verbs.learn": "A2",
   "study.core_verbs.listen": "A1",
+  "study.core_verbs.mentor": "B2",
+  "study.core_verbs.monitor": "B2",
   "study.core_verbs.open": "A2",
+  "study.core_verbs.optimize": "B2",
   "study.core_verbs.organize": "B2",
+  "study.core_verbs.pilot": "B2",
   "study.core_verbs.play": "B2",
   "study.core_verbs.present": "B2",
   "study.core_verbs.read": "A1",
   "study.core_verbs.remember": "B1",
   "study.core_verbs.research": "B2",
   "study.core_verbs.resolve": "B2",
+  "study.core_verbs.revise": "B2",
   "study.core_verbs.see": "A1",
   "study.core_verbs.sleep": "A1",
   "study.core_verbs.speak": "A1",
@@ -11418,6 +12006,7 @@
   "study.core_verbs.think": "B1",
   "study.core_verbs.try": "B1",
   "study.core_verbs.understand": "A2",
+  "study.core_verbs.validate": "B2",
   "study.core_verbs.write": "A1",
   "study.documents.address": "B1",
   "study.documents.application_form": "B1",
@@ -11479,6 +12068,7 @@
   "study.grammar_links.besides": "B2",
   "study.grammar_links.between": "B2",
   "study.grammar_links.but": "A1",
+  "study.grammar_links.during": "B2",
   "study.grammar_links.el_0411": "A1",
   "study.grammar_links.el_0412": "A1",
   "study.grammar_links.el_0416": "A1",
@@ -11523,36 +12113,52 @@
   "study.grammar_links.el_7120_a1": "B2",
   "study.grammar_links.el_7129_a1": "B2",
   "study.grammar_links.el_7197_a2": "B2",
+  "study.grammar_links.eventually": "B2",
+  "study.grammar_links.finally": "B2",
+  "study.grammar_links.first": "B2",
+  "study.grammar_links.firstly": "B2",
+  "study.grammar_links.formerly": "B2",
   "study.grammar_links.he": "B2",
   "study.grammar_links.here": "A1",
   "study.grammar_links.however": "B1",
   "study.grammar_links.in": "B2",
   "study.grammar_links.indeed": "B2",
   "study.grammar_links.instead": "B2",
+  "study.grammar_links.meanwhile": "B2",
   "study.grammar_links.moreover": "B2",
   "study.grammar_links.never": "B2",
+  "study.grammar_links.next": "B2",
   "study.grammar_links.now": "A1",
   "study.grammar_links.often": "B2",
   "study.grammar_links.on": "B2",
   "study.grammar_links.or": "A1",
   "study.grammar_links.otherwise": "B2",
   "study.grammar_links.plus": "B2",
+  "study.grammar_links.previously": "B2",
+  "study.grammar_links.quickly": "B2",
   "study.grammar_links.rather": "B2",
   "study.grammar_links.she": "B2",
+  "study.grammar_links.since": "B2",
   "study.grammar_links.slowly": "B2",
   "study.grammar_links.so": "B2",
   "study.grammar_links.sometimes": "B2",
   "study.grammar_links.still": "B2",
   "study.grammar_links.there": "A1",
+  "study.grammar_links.thereafter": "B2",
   "study.grammar_links.therefore": "B1",
   "study.grammar_links.they": "B2",
   "study.grammar_links.though": "B2",
   "study.grammar_links.thus": "B2",
   "study.grammar_links.together": "B2",
+  "study.grammar_links.ultimately": "B2",
   "study.grammar_links.under": "B2",
   "study.grammar_links.unless": "B2",
+  "study.grammar_links.until": "B2",
   "study.grammar_links.w_i": "B2",
   "study.grammar_links.we": "B2",
+  "study.grammar_links.when": "B2",
+  "study.grammar_links.whenever": "B2",
+  "study.grammar_links.while": "B2",
   "study.grammar_links.yet": "B2",
   "study.grammar_links.you": "B2",
   "study.language_learning.accent": "B1",
@@ -11668,18 +12274,32 @@
   "study.numbers_time.el_7106_a1": "B2",
   "study.numbers_time.evening": "B1",
   "study.numbers_time.hour": "A1",
+  "study.numbers_time.interval": "B2",
   "study.numbers_time.midnight": "B2",
+  "study.numbers_time.milestone": "B2",
   "study.numbers_time.minute": "A2",
   "study.numbers_time.month": "A2",
   "study.numbers_time.morning": "A2",
   "study.numbers_time.night": "B1",
   "study.numbers_time.one": "A1",
+  "study.numbers_time.overdue": "B2",
+  "study.numbers_time.period": "B2",
+  "study.numbers_time.phase": "B2",
+  "study.numbers_time.quarter": "B2",
   "study.numbers_time.second": "B1",
+  "study.numbers_time.semester": "B2",
+  "study.numbers_time.stage": "B2",
   "study.numbers_time.ten": "A1",
   "study.numbers_time.thousand": "B2",
+  "study.numbers_time.time": "B2",
+  "study.numbers_time.timeline": "B2",
+  "study.numbers_time.timer": "B2",
+  "study.numbers_time.timetable": "B2",
+  "study.numbers_time.timezone": "B2",
   "study.numbers_time.today": "A1",
   "study.numbers_time.tomorrow": "A1",
   "study.numbers_time.week": "A2",
+  "study.numbers_time.winter": "B2",
   "study.numbers_time.year": "A2",
   "study.numbers_time.yesterday": "A1",
   "study.numbers_time.zero": "B2",
@@ -11898,6 +12518,7 @@
   "study.polite_phrases.no": "A1",
   "study.polite_phrases.no_problem": "B2",
   "study.polite_phrases.no_worries": "B2",
+  "study.polite_phrases.of_course": "B2",
   "study.polite_phrases.please": "A1",
   "study.polite_phrases.see_you_later": "A2",
   "study.polite_phrases.thank_you": "A1",

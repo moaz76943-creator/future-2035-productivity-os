@@ -3441,6 +3441,11 @@
    "en": "dish towel",
    "note": ""
   },
+  "double_boiler": {
+   "emoji": "🍲",
+   "en": "double boiler",
+   "note": "two pots stacked for gentle heating"
+  },
   "dutch_oven": {
    "emoji": "🍲",
    "en": "Dutch oven",
@@ -3593,6 +3598,11 @@
    "en": "pressure cooker",
    "note": "sealed pot for fast steam cooking"
   },
+  "roasting_pan": {
+   "emoji": "🥘",
+   "en": "roasting pan",
+   "note": "large pan for roasting food"
+  },
   "rolling_pin": {
    "ar": "شوبك عجين",
    "emoji": "",
@@ -3616,6 +3626,11 @@
    "emoji": "",
    "en": "sink",
    "note": ""
+  },
+  "slotted_spoon": {
+   "emoji": "🥄",
+   "en": "slotted spoon",
+   "note": "spoon with holes for draining liquid"
   },
   "soup_bowl": {
    "ar": "وعاء حساء",
@@ -3646,6 +3661,11 @@
    "emoji": "",
    "en": "spoon",
    "note": ""
+  },
+  "stockpot": {
+   "emoji": "🍲",
+   "en": "stockpot",
+   "note": "large deep pot for making broth"
   },
   "strainer": {
    "ar": "مصفاة",
@@ -13522,6 +13542,11 @@
    "en": "amaranth",
    "note": "tiny protein‑rich grain"
   },
+  "aniseed": {
+   "emoji": "🌱",
+   "en": "aniseed",
+   "note": "sweet, aromatic seed used as a spice"
+  },
   "annatto": {
    "emoji": "🔴",
    "en": "annatto",
@@ -13675,6 +13700,11 @@
    "en": "corn flour",
    "note": ""
   },
+  "couscous": {
+   "emoji": "🍲",
+   "en": "couscous",
+   "note": "tiny steamed balls of semolina"
+  },
   "cubeb": {
    "emoji": "🌿",
    "en": "cubeb",
@@ -13754,6 +13784,11 @@
    "en": "gram flour",
    "note": ""
   },
+  "horseradish": {
+   "emoji": "🫚",
+   "en": "horseradish",
+   "note": "pungent root grated as a condiment"
+  },
   "jaggery": {
    "ar": "دبس السكر",
    "emoji": "",
@@ -13770,6 +13805,11 @@
    "emoji": "",
    "en": "kidney beans",
    "note": ""
+  },
+  "lemongrass": {
+   "emoji": "🌿",
+   "en": "lemongrass",
+   "note": "fragrant stalk used in cooking"
   },
   "lentils": {
    "ar": "عدس",
