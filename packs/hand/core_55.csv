@@ -1,0 +1,188 @@
+branch,en,ru,pl,tr,cs,sv,ro
+life.produce,kiwi,киви,kiwi,kivi,kiwi,kiwi,kiwi
+life.produce,leek,лук-порей,por,pırasa,pórek,purjolök,praz
+life.produce,ripe,спелый,dojrzały,olgun,zralý,mogen,copt
+life.produce,unripe,незрелый,niedojrzały,ham,nezralý,omogen,necopt
+life.produce,olive,олива,oliwka,zeytin,oliva,oliv,măslină
+life.produce,citrus,цитрусовые,cytrusy,narenciye,citrusy,citrusfrukt,citrice
+life.produce,fennel,фенхель,koper włoski,rezene,fenykl,fänkål,fenicul
+life.produce,legume,бобовые,rośliny strączkowe,baklagil,luštěnina,baljväxt,leguminoasă
+life.produce,lychee,личи,liczi,liçi,liči,litchi,litchi
+life.produce,orange,апельсин,pomarańcza,portakal,pomeranč,apelsin,portocală
+life.produce,turnip,репа,rzepa,şalgam,tuřín,rova,nap
+life.produce,avocado,авокадо,awokado,avokado,avokádo,avokado,avocado
+life.produce,coconut,кокос,kokos,hindistan cevizi,kokos,kokosnöt,nucă de cocos
+life.produce,parsnip,пастернак,pasternak,yaban havucu,pastinák,palsternacka,păstârnac
+life.produce,rhubarb,ревень,rabarbar,ravent,rebarbora,rabarber,rubarbă
+life.produce,shallot,шалот,szalotka,arpacık soğan,šalotka,schalottenlök,șalotă
+life.produce,mandarin,мандарин,mandarynka,mandalina,mandarinka,mandarin,mandarină
+life.produce,mushroom,гриб,grzyb,mantar,houba,svamp,ciupercă
+life.produce,artichoke,артишок,karczoch,enginar,artyčok,kronärtskocka,anghinare
+life.produce,asparagus,спаржа,szparagi,kuşkonmaz,chřest,sparris,sparanghel
+life.produce,blueberry,черника,borówka,yaban mersini,borůvka,blåbär,afină
+life.produce,cranberry,клюква,żurawina,,klikva,tranbär,
+life.produce,persimmon,хурма,persymona,hurma,tomel,kaki,kaki
+life.produce,raspberry,малина,malina,ahududu,malina,hallon,zmeură
+life.produce,blackberry,ежевика,jeżyna,böğürtlen,ostružina,björnbär,mură
+life.produce,grapefruit,грейпфрут,grejpfrut,greyfurt,grapefruit,grapefrukt,grepfrut
+life.produce,watercress,кресс-салат,rukiew wodna,su teresi,řeřicha,vattenkrasse,năsturel
+life.produce,sweet potato,батат,batat,tatlı patates,batát,sötpotatis,cartof dulce
+life.produce,arugula,руккола,rukola,roka,rukola,ruccola,rucola
+life.spices_grains,basil,базилик,bazylia,fesleğen,bazalka,basilika,busuioc
+life.spices_grains,sage,шалфей,szałwia,adaçayı,šalvěj,salvia,salvie
+life.spices_grains,oregano,орегано,oregano,kekik,oregano,oregano,oregano
+life.spices_grains,nutmeg,мускатный орех,gałka muszkatołowa,muskat,muškátový oříšek,muskotnöt,nucșoară
+life.spices_grains,couscous,кускус,kuskus,kuskus,kuskus,couscous,cuscus
+life.spices_grains,flaxseed,семена льна,siemię lniane,keten tohumu,lněné semínko,linfrö,semințe de in
+life.spices_grains,marjoram,майоран,majeranek,mercanköşk,majoránka,mejram,maghiran
+life.spices_grains,rosemary,розмарин,rozmaryn,biberiye,rozmarýn,rosmarin,rozmarin
+life.spices_grains,tamarind,тамаринд,tamaryndowiec,demirhindi,tamarind,tamarind,tamarind
+life.spices_grains,tarragon,эстрагон,estragon,tarhun,estragon,dragon,tarhon
+life.spices_grains,lemongrass,лемонграсс,trawa cytrynowa,limon otu,citronová tráva,citrongräs,iarbă de lămâie
+life.spices_grains,horseradish,хрен,chrzan,bayırturpu,křen,pepparrot,hrean
+life.spices_grains,bay leaf,лавровый лист,liść laurowy,defne yaprağı,bobkový list,lagerblad,foaie de dafin
+life.spices_grains,sea salt,морская соль,sól morska,deniz tuzu,mořská sůl,havssalt,sare de mare
+life.spices_grains,rock salt,каменная соль,sól kamienna,kaya tuzu,kamenná sůl,stensalt,sare gemă
+life.spices_grains,brown rice,бурый рис,brązowy ryż,esmer pirinç,hnědá rýže,brunt ris,orez brun
+life.spices_grains,brown sugar,коричневый сахар,brązowy cukier,esmer şeker,hnědý cukr,farinsocker,zahăr brun
+life.spices_grains,corn flour,кукурузная мука,mąka kukurydziana,mısır unu,kukuřičná mouka,majsmjöl,făină de porumb
+life.spices_grains,wheat flour,пшеничная мука,mąka pszenna,buğday unu,pšeničná mouka,vetemjöl,făină de grâu
+life.spices_grains,kidney beans,красная фасоль,czerwona fasola,barbunya,červené fazole,kidneybönor,fasole roșie
+life.spices_grains,mustard seeds,семена горчицы,nasiona gorczycy,hardal tohumu,hořčičná semínka,senapsfrön,semințe de muștar
+life.spices_grains,poppy seeds,мак,mak,haşhaş tohumu,mák,vallmofrön,semințe de mac
+life.spices_grains,white pepper,белый перец,biały pieprz,beyaz biber,bílý pepř,vitpeppar,piper alb
+life.spices_grains,star anise,бадьян,anyż gwiazdkowy,yıldız anason,badyán,stjärnanis,anason stelat
+life.spices_grains,millet,просо,proso,darı,proso,hirs,mei
+life.body_health,gum,десна,dziąsło,diş eti,dáseň,tandkött,gingie
+life.body_health,rib,ребро,żebro,kaburga,žebro,revben,coastă
+life.body_health,bone,кость,kość,kemik,kost,ben,os
+life.body_health,calf,икра,łydka,baldır,lýtko,vad,
+life.body_health,chin,подбородок,podbródek,çene,brada,haka,bărbie
+life.body_health,heel,пятка,pięta,topuk,pata,häl,călcâi
+life.body_health,brain,мозг,mózg,beyin,mozek,hjärna,creier
+life.body_health,cheek,щека,policzek,yanak,tvář,kind,obraz
+life.body_health,chest,грудь,klatka piersiowa,göğüs,hruď,bröst,piept
+life.body_health,liver,печень,wątroba,karaciğer,játra,lever,ficat
+life.body_health,muscle,мышца,mięsień,kas,sval,muskel,muşchi
+life.body_health,skull,череп,czaszka,kafatası,lebka,skalle,craniu
+life.body_health,pulse,пульс,puls,nabız,puls,puls,puls
+life.body_health,nerve,нерв,nerw,sinir,nerv,nerv,nerv
+life.body_health,joint,сустав,staw,eklem,kloub,led,articulație
+life.body_health,tendon,сухожилие,ścięgno,kiriş,šlacha,sena,tendon
+life.body_health,skeleton,скелет,szkielet,iskelet,kostra,skelett,schelet
+life.body_health,bladder,мочевой пузырь,pęcherz,mesane,močový měchýř,urinblåsa,vezică urinară
+life.body_health,breath,дыхание,oddech,nefes,dech,andedräkt,respirație
+life.body_health,saliva,слюна,ślina,tükürük,slina,saliv,salivă
+life.body_health,thyroid,щитовидная железа,tarczyca,tiroid,štítná žláza,sköldkörtel,tiroidă
+life.body_health,heartbeat,сердцебиение,bicie serca,kalp atışı,tlukot srdce,hjärtslag,bătaie de inimă
+life.body_health,hormone,гормон,hormon,hormon,hormon,hormon,hormon
+life.body_health,spinal cord,спинной мозг,rdzeń kręgowy,omurilik,mícha,ryggmärg,măduvă spinării
+life.body_health,intestine,кишечник,jelito,bağırsak,střevo,tarm,intestin
+life.body_health,gland,железа,gruczoł,bez,žláza,körtel,glandă
+life.body_health,eyesight,зрение,wzrok,görme,zrak,syn,vedere
+life.relationships,newborn,новорождённый,noworodek,yenidoğan,novorozenec,nyfödd,nou-născut
+life.relationships,toddler,малыш,brzdąc,,batole,småbarn,
+life.relationships,wedding,свадьба,wesele,düğün,svatba,bröllop,nuntă
+life.relationships,teenager,подросток,nastolatek,ergen,teenager,tonåring,adolescent
+life.relationships,birthday,день рождения,urodziny,doğum günü,narozeniny,födelsedag,zi de naștere
+life.relationships,ancestor,предок,przodek,ata,předek,förfader,strămoș
+life.relationships,grandson,внук,wnuk,,vnuk,,
+life.relationships,granddaughter,внучка,wnuczka,,vnučka,,
+life.relationships,stepfather,отчим,ojczym,üvey baba,otčím,styvfar,tată vitreg
+life.relationships,stepmother,мачеха,macocha,üvey anne,macecha,styvmor,mamă vitregă
+life.relationships,stepson,пасынок,pasierb,üvey oğul,nevlastní syn,styvson,fiu vitreg
+life.relationships,stepdaughter,падчерица,pasierbica,üvey kız,nevlastní dcera,styvdotter,fiică vitregă
+life.relationships,son-in-law,зять,zięć,damat,zeť,svärson,ginere
+life.relationships,daughter-in-law,невестка,synowa,gelin,snacha,svärdotter,noră
+life.relationships,descendant,потомок,potomek,torun,potomek,ättling,descendent
+life.relationships,roommate,сосед по комнате,współlokator,oda arkadaşı,spolubydlící,rumskamrat,coleg de cameră
+life.relationships,best friend,лучший друг,najlepszy przyjaciel,en iyi arkadaş,nejlepší kamarád,bästa vän,cel mai bun prieten
+life.relationships,acquaintance,знакомый,znajomy,tanıdık,známý,bekant,cunoscut
+life.relationships,anniversary,годовщина,rocznica,yıldönümü,výročí,årsdag,aniversare
+life.relationships,engagement,помолвка,zaręczyny,nişan,zasnoubení,förlovning,logodnă
+life.relationships,bride,невеста,panna młoda,,nevěsta,brud,mireasă
+life.relationships,groom,жених,pan młody,,ženich,brudgum,mire
+life.relationships,guardian,опекун,opiekun,vasi,poručník,förmyndare,tutore
+life.relationships,kin,родня,krewni,akrabalar,příbuzní,släkt,rude
+life.relationships,clan,клан,klan,klan,klan,klan,clan
+life.relationships,household,домохозяйство,gospodarstwo domowe,hane,domácnost,hushåll,gospodărie
+home.kitchen,oven,духовка,piekarnik,fırın,trouba,ugn,cuptor
+home.cooking_tools,sieve,сито,sito,elek,síto,sil,sită
+home.cooking_tools,blender,блендер,blender,blender,mixér,mixer,blender
+home.kitchen,blender,блендер,blender,blender,mixér,mixer,blender
+home.kitchen,freezer,морозильник,zamrażarka,derin dondurucu,mraznička,frys,congelator
+home.kitchen,toaster,тостер,toster,tost makinesi,toustovač,brödrost,prăjitor de pâine
+home.kitchen,dishwasher,посудомоечная машина,zmywarka,bulaşık makinesi,myčka,diskmaskin,mașină de spălat vase
+home.kitchen,refrigerator,холодильник,lodówka,buzdolabı,lednička,kylskåp,frigider
+home.kitchen,thermos,термос,termos,termos,termoska,termos,termos
+home.cooking_tools,wok,вок,wok,wok,wok,wok,wok
+home.kitchen,wok,вок,wok,wok,wok,wok,wok
+home.cooking_tools,oven mitt,прихватка,rękawica kuchenna,fırın eldiveni,chňapka,grytlapp,mănușă de bucătărie
+home.kitchen,oven mitt,прихватка,rękawica kuchenna,fırın eldiveni,chňapka,grytlapp,mănușă de bucătărie
+home.kitchen,dish towel,кухонное полотенце,ścierka kuchenna,mutfak havlusu,utěrka,kökshandduk,prosop de bucătărie
+home.cooking_tools,mixing bowl,миска для смешивания,miska do mieszania,karıştırma kabı,mísa na míchání,bunke,castron de amestecat
+home.kitchen,garlic press,пресс для чеснока,praska do czosnku,sarımsak ezici,lis na česnek,vitlökspress,storcător de usturoi
+home.kitchen,wooden spoon,деревянная ложка,drewniana łyżka,tahta kaşık,dřevěná lžíce,träslev,lingură de lemn
+home.cooking_tools,bottle opener,открывалка для бутылок,otwieracz do butelek,şişe açacağı,otvírák na lahve,kapsylöppnare,desfăcător de sticle
+home.kitchen,kitchen scale,кухонные весы,waga kuchenna,mutfak terazisi,kuchyňská váha,köksvåg,cântar de bucătărie
+home.cooking_tools,pressure cooker,скороварка,szybkowar,düdüklü tencere,tlakový hrnec,tryckkokare,oală sub presiune
+home.kitchen,pressure cooker,скороварка,szybkowar,düdüklü tencere,tlakový hrnec,tryckkokare,oală sub presiune
+home.kitchen,coffee grinder,кофемолка,młynek do kawy,kahve değirmeni,mlýnek na kávu,kaffekvarn,râșniță de cafea
+home.kitchen,food processor,кухонный комбайн,robot kuchenny,mutfak robotu,kuchyňský robot,matberedare,robot de bucătărie
+home.kitchen,kitchen shears,кухонные ножницы,nożyczki kuchenne,mutfak makası,kuchyňské nůžky,kökssax,foarfecă de bucătărie
+home.kitchen,ice cube tray,форма для льда,foremka do lodu,buz kalıbı,forma na led,iskubsbricka,tavă pentru cuburi de gheață
+home.kitchen,water bottle,бутылка для воды,butelka na wodę,su şişesi,láhev na vodu,vattenflaska,sticlă de apă
+home.kitchen,lunch box,ланч-бокс,pudełko na lunch,beslenme çantası,krabička na svačinu,matlåda,cutie de prânz
+home.kitchen,dish soap,средство для мытья посуды,płyn do naczyń,bulaşık deterjanı,prostředek na nádobí,diskmedel,detergent de vase
+life.shopping,price tag,ценник,metka z ceną,fiyat etiketi,cenovka,prislapp,etichetă de preț
+life.shopping,shopping bag,сумка для покупок,torba na zakupy,alışveriş çantası,nákupní taška,shoppingkasse,sacoșă
+life.shopping,second hand,секонд-хенд,z drugiej ręki,ikinci el,z druhé ruky,second hand,la mâna a doua
+life.shopping,out of stock,нет в наличии,brak w magazynie,stokta yok,není skladem,slutsåld,stoc epuizat
+life.shopping,in stock,в наличии,dostępny,stokta var,skladem,i lager,în stoc
+life.shopping,wholesale,оптовый,hurtowy,toptan,velkoobchodní,partihandel,en-gros
+life.shopping,affordable,доступный,przystępny cenowo,uygun fiyatlı,cenově dostupný,prisvärd,accesibil
+life.shopping,defective,бракованный,wadliwy,kusurlu,vadný,defekt,defect
+life.shopping,cash on delivery,наложенный платёж,płatność przy odbiorze,kapıda ödeme,dobírka,postförskott,plata la livrare
+life.shopping,impulse buy,импульсивная покупка,zakup impulsywny,dürtüsel alışveriş,impulzivní nákup,impulsköp,cumpărătură impulsivă
+life.shopping,frugal,бережливый,oszczędny,tutumlu,šetrný,sparsam,econom
+life.shopping,counterfeit,поддельный,podrobiony,sahte,padělaný,förfalskad,contrafăcut
+life.daily_routine,play,играть,grać,oynamak,hrát,spela,a juca
+life.daily_routine,rise,вставать,wstawać,kalkmak,vstávat,stiga upp,a se ridica
+life.daily_routine,clean,убирать,sprzątać,temizlemek,uklízet,städa,a curăța
+life.daily_routine,dress,одеваться,ubierać się,giyinmek,oblékat se,klä sig,a se îmbrăca
+life.daily_routine,organize,организовать,organizować,düzenlemek,organizovat,organisera,a organiza
+life.daily_routine,punctual,пунктуальный,punktualny,dakik,dochvilný,punktlig,punctual
+life.daily_routine,delegate,делегировать,delegować,,delegovat,delegera,a delega
+life.restaurant,gratuity,чаевые,napiwek,bahşiş,spropitné,dricks,bacșiș
+life.restaurant,nourishing,питательный,pożywny,besleyici,výživný,närande,hrănitor
+study.questions_pron,nothing,ничего,nic,hiçbir şey,nic,ingenting,nimic
+study.questions_pron,nobody,никто,nikt,hiç kimse,nikdo,ingen,nimeni
+study.questions_pron,somebody,кто-то,ktoś,biri,někdo,någon,cineva
+study.questions_pron,everybody,все,wszyscy,herkes,všichni,alla,toată lumea
+study.questions_pron,anything,что угодно,cokolwiek,herhangi bir şey,cokoli,vad som helst,orice
+study.questions_pron,somewhere,где-то,gdzieś,bir yerde,někde,någonstans,undeva
+study.questions_pron,nowhere,нигде,nigdzie,hiçbir yerde,nikde,ingenstans,nicăieri
+study.questions_pron,everywhere,везде,wszędzie,her yerde,všude,överallt,peste tot
+study.questions_pron,anywhere,где угодно,gdziekolwiek,herhangi bir yerde,kdekoli,var som helst,oriunde
+study.questions_pron,each,каждый,każdy,her,každý,varje,fiecare
+study.questions_pron,both,оба,oba,ikisi de,oba,båda,amândoi
+study.questions_pron,some,некоторые,niektóre,bazı,někteří,några,unii
+study.questions_pron,whose,чей,czyj,kimin,čí,vems,al cui
+life.greetings_manners,morning,утро,ranek,sabah,ráno,morgon,dimineață
+life.greetings_manners,evening,вечер,wieczór,akşam,večer,kväll,seară
+life.greetings_manners,night,ночь,noc,gece,noc,natt,noapte
+life.greetings_manners,name,имя,imię,ad,jméno,namn,nume
+life.greetings_manners,farewell,прощание,pożegnanie,veda,rozloučení,avsked,rămas-bun
+life.greetings_manners,apology,извинение,przeprosiny,özür,omluva,ursäkt,scuze
+life.greetings_manners,thank,благодарить,dziękować,teşekkür etmek,děkovat,tacka,a mulțumi
+life.greetings_manners,greetings,приветствие,pozdrowienia,selamlar,pozdravy,hälsningar,salutări
+life.greetings_manners,introduce,представить,przedstawić,tanıştırmak,představit,presentera,a prezenta
+life.greetings_manners,gratitude,благодарность,wdzięczność,minnettarlık,vděčnost,tacksamhet,recunoștință
+life.greetings_manners,compliment,комплимент,komplement,iltifat,kompliment,komplimang,compliment
+life.greetings_manners,praise,похвала,pochwała,övgü,pochvala,beröm,laudă
+life.greetings_manners,courtesy,вежливость,uprzejmość,nezaket,zdvořilost,artighet,politețe
+life.greetings_manners,manners,манеры,maniery,görgü,chování,uppförande,maniere
+life.greetings_manners,appreciate,ценить,doceniać,takdir etmek,cenit,uppskatta,a aprecia
+life.greetings_manners,formal,официальный,formalny,resmi,formální,formell,formal
+life.greetings_manners,dignity,достоинство,godność,haysiyet,důstojnost,värdighet,demnitate
+life.greetings_manners,gesture,жест,gest,jest,gesto,gest,gest
