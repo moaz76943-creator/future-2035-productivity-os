@@ -5,9 +5,17 @@
   "word": "угольный"
  },
  "home.house_rooms.prayer_room": "молельная комната",
+ "home.living.ru_5819_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "большое светлое окно гостиная"
+ },
  "life.body_health.ru_1019_a2": {
   "reason": "spot-check: reviewer flagged it",
   "word": "лекарственная таблетка"
+ },
+ "life.clothing.ru_6036_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "удобная повседневная одежда гардероб"
  },
  "life.family_traits.ru_6055_a1": {
   "reason": "spot-check: reviewer flagged it",
@@ -24,6 +32,10 @@
   "word": "мягкий нежный сыр продукт"
  },
  "life.meat_fish.halal_meat": "халяльное мясо",
+ "life.produce.ru_6852_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "красное сладкое яблоко фрукт"
+ },
  "life.shopping.bargain": {
   "reason": "spot-check: reviewer flagged it",
   "word": "торг"
@@ -65,6 +77,10 @@
  "v_ru_01683": {
   "reason": "spot-check: reviewer flagged it",
   "word": "десятое число десять"
+ },
+ "v_ru_01726": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "до свидания скоро"
  },
  "v_ru_01737": {
   "reason": "spot-check: reviewer flagged it",
@@ -552,6 +568,10 @@
  "v_ru_02439": {
   "reason": "repeated word (degenerate text)",
   "word": "кран холодной воды новый новый новый"
+ },
+ "v_ru_02450": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "плотная затемняющая штора окне"
  },
  "v_ru_02457": {
   "reason": "repeated word (degenerate text)",
@@ -3192,6 +3212,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "открытая парковка город новый новый"
  },
+ "v_ru_03483": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "квалифицированный инженер-электрик работа новый"
+ },
  "v_ru_03484": {
   "reason": "repeated word (degenerate text)",
   "word": "заботливая больничная медсестра клиника новый новый"
@@ -3275,6 +3299,10 @@
  "v_ru_03858": {
   "reason": "spot-check: reviewer flagged it",
   "word": "защитные резиновые перчатки новый"
+ },
+ "v_ru_03896": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "практичная сумка плечо"
  },
  "v_ru_03988": {
   "reason": "repeated word (degenerate text)",
@@ -5596,6 +5624,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "скошенная зелёная трава двор новый новый"
  },
+ "v_ru_05284": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "красный спелый гранат фрукт"
+ },
  "v_ru_05319": {
   "reason": "spot-check: reviewer flagged it",
   "word": "тёплые зимние перчатки аксессуар новый"
@@ -5603,6 +5635,10 @@
  "v_ru_05325": {
   "reason": "spot-check: reviewer flagged it",
   "word": "свободная домашняя пижама одежда новый"
+ },
+ "v_ru_05326": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "шёлковый официальный галстук аксессуар новый"
  },
  "v_ru_05329": {
   "reason": "spot-check: reviewer flagged it",
@@ -6036,6 +6072,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "освежающий ополаскиватель полости"
  },
+ "v_ru_06045": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "тёплый сэндвич сыром"
+ },
  "v_ru_06076": {
   "reason": "repeated word (degenerate text)",
   "word": "сильная головная боль новый новый"
@@ -6251,6 +6291,10 @@
  "v_ru_06448": {
   "reason": "spot-check: reviewer flagged it",
   "word": "безопасный взлёт рейса поездке"
+ },
+ "v_ru_06455": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "путешествую охотно миру"
  },
  "v_ru_06460": {
   "reason": "spot-check: reviewer flagged it",
@@ -6735,6 +6779,10 @@
  "v_ru_06769": {
   "reason": "repeated word (degenerate text)",
   "word": "электронные кухонные весы дома новый новый"
+ },
+ "v_ru_06770": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "освежающий ополаскиватель рта ванная"
  },
  "v_ru_06771": {
   "reason": "repeated word (degenerate text)",
@@ -7859,6 +7907,10 @@
  "v_ru_07314": {
   "reason": "repeated word (degenerate text)",
   "word": "коврик у входа дома новый новый"
+ },
+ "v_ru_07315": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "широкий подоконник окно комнаты"
  },
  "v_ru_07316": {
   "reason": "repeated word (degenerate text)",
