@@ -79,3 +79,9 @@ No native review. Check first: `hu` "Ebben az ügyben hívom", "Később kitiszt
 - hi/ur: aap forms; first-person verbs reworded to avoid masculine/feminine endings (e.g. "मुझे … की तलाश है", "मैं मांसाहारी नहीं हूँ"); "I do not eat meat" ur uses "گوشت خور نہیں ہوں" (check naturalness). "सेवा शुल्क/سروس چارج" check.
 - Stems with "…" (I am from, I live in, I work as, where can I find, which bus goes to ...) use the placeholder style; word order differs from English.
 - fa: polite شما forms; ur "مبارک" used for congratulations/birthday/new year (secular use, confirm). bn: apni for service, no tumi used.
+
+## Phrases batch 10 (ko ja bn hi fa ur, batch-2 phrases)
+- ko/ja: "this is my brother/sister" left blank (needs elder/younger distinction: 형/오빠/남동생, 兄/弟); ja avoids 々 (outside the Jpan script check), so しばらくお待ちください is used.
+- hi/ur: first-person verbs reworded to avoid gendered endings (e.g. "…पहुँच रहे हैं", "मेरी आँख सात बजे खुलती है"); routines use "…होता है/की आदत है" forms, check naturalness. hi "I will send you an email" and similar use "we" (करते हैं) as a neutral polite form.
+- fa: mix of formal (شما) and neutral polite forms; "او بهترین دوست من است" has no gender. bn: apni/polite; "ওকে বলবেন" for "tell him" is gender-neutral by design.
+- Stem phrases with "…" (can I speak to, I am calling about, I am excited about, on the one hand…) follow the placeholder style of batches 9.

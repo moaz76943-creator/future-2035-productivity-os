@@ -45,3 +45,4 @@ Same idea as the word sections: a few main groups, a few clear sections under ea
 Batch 7: id ms vi ca hr sk, batch-1 phrases, 1099 cells accepted.
 Batch 8: id ms vi ca hr sk, batch-2 phrases, 1197 cells accepted.
 Batch 9: ko ja bn hi fa ur, batch-1 phrases, 1099 cells accepted.
+Batch 10: ko ja bn hi fa ur, batch-2 phrases, 1194 cells accepted.
