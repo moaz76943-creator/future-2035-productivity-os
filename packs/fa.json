@@ -386,6 +386,7 @@
   "home.living.fa_0165": "ممر",
   "home.living.fa_0166": "ممسحة أرجل",
   "home.living.fa_0167": "عتبة النافذة",
+  "home.living.fa_0168": "مرحبا بك",
   "home.living.fa_0767_a1": "غرفة المعيشة",
   "home.living.fa_0768_a1": "أريكة طويلة",
   "home.living.fa_0769_a1": "كرسي خشبي",
@@ -398,6 +399,7 @@
   "home.living.fa_0776_a1": "كرسي مريح",
   "home.living.fa_0777_a1": "سجادة الصالة",
   "home.living.fa_0844_a2": "طاولة جانبية صغيرة",
+  "home.living.fa_0845_a2": "خزانة كتب خشبية",
   "home.living.fa_0846_a2": "رف خشبي",
   "home.living.fa_0847_a2": "لوحة فنية",
   "home.living.fa_0848_a2": "مزهرية زجاجية",
@@ -437,6 +439,7 @@
   "life.body_health.fa_0351": "وصفة طبية",
   "life.body_health.fa_0352": "مرفق",
   "life.body_health.fa_0353": "سليم",
+  "life.body_health.fa_0992_a1": "جبهة",
   "life.body_health.fa_0993_a1": "العين اليمنى",
   "life.body_health.fa_0994_a1": "الأذن اليسرى",
   "life.body_health.fa_0995_a1": "طرف الأنف",
@@ -469,7 +472,96 @@
   "life.clothing.fa_0218": "حذاء",
   "life.clothing.fa_0219": "جوارب",
   "life.clothing.fa_0220": "معطف",
-  "life.clothing.fa_0221": "سترة"
+  "life.clothing.fa_0221": "سترة",
+  "life.clothing.fa_0222": "قبعة",
+  "life.clothing.fa_0224": "تنورة",
+  "life.clothing.fa_0225": "قميص قصير الأكمام",
+  "life.clothing.fa_0225_a1": "قميص قصير الأكمام",
+  "life.clothing.fa_0226": "ملابس",
+  "life.clothing.fa_0280": "وشاح",
+  "life.clothing.fa_0281": "قفازات",
+  "life.clothing.fa_0282": "حزام",
+  "life.clothing.fa_0283": "حقيبة",
+  "life.clothing.fa_0284": "نظارة",
+  "life.clothing.fa_0285": "خف",
+  "life.clothing.fa_0286": "حذاء برقبة",
+  "life.clothing.fa_0287": "منامة",
+  "life.clothing.fa_0288": "ربطة عنق",
+  "life.clothing.fa_0336": "معطف المطر",
+  "life.clothing.fa_0337": "بدلة رياضية",
+  "life.clothing.fa_0338": "زر",
+  "life.clothing.fa_0339": "سحاب",
+  "life.clothing.fa_0340": "جيب",
+  "life.clothing.fa_0341": "ياقة",
+  "life.clothing.fa_0342": "حجاب",
+  "life.clothing.fa_0343": "مقاس الملابس",
+  "life.clothing.fa_0344": "ارتداء الملابس",
+  "life.clothing.fa_0979_a1": "قميص رسمي",
+  "life.clothing.fa_0980_a1": "بنطال طويلا",
+  "life.clothing.fa_0981_a1": "حذاء جلدي",
+  "life.clothing.fa_0982_a1": "جوارب قطنية",
+  "life.clothing.fa_0983_a1": "معطف شتوي",
+  "life.clothing.fa_0984_a1": "سترة خفيفة",
+  "life.clothing.fa_0985_a1": "قبعة دافئة",
+  "life.clothing.fa_0986_a1": "ملابس صيفية",
+  "life.clothing.fa_0987_a1": "تنورة قصيرة",
+  "life.clothing.fa_0988_a1": "قميص رياضي",
+  "life.clothing.fa_0989_a1": "ملابس يومية",
+  "life.clothing.fa_0990_a1": "حذاء مريح",
+  "life.clothing.fa_0991_a1": "وشاح ناعم",
+  "life.clothing.fa_1055_a2": "وشاح صوفي",
+  "life.clothing.fa_1056_a2": "قفازات شتوية",
+  "life.clothing.fa_1057_a2": "حزام جلدي",
+  "life.clothing.fa_1058_a2": "حقيبة كتف",
+  "life.clothing.fa_1059_a2": "نظارة شمسية",
+  "life.clothing.fa_1060_a2": "خف قطني",
+  "life.clothing.fa_1061_a2": "حذاء طويل",
+  "life.clothing.fa_1062_a2": "منامة مريحة",
+  "life.clothing.fa_1063_a2": "ربطة عنق حريرية",
+  "life.clothing.fa_1064_a2": "معطف بسيط",
+  "life.clothing.fa_1065_a2": "جوارب سميكة",
+  "life.clothing.fa_1760_a1": "قميص خفيف بارد",
+  "life.clothing.fa_1833_a2": "حذاء الجري",
+  "life.clothing.fa_1834_a2": "سترة جلدية كلاسيكية",
+  "life.family_traits.fa_0238": "عائلة",
+  "life.family_traits.fa_0239": "أم",
+  "life.family_traits.fa_0240": "أب",
+  "life.family_traits.fa_0241": "أخ",
+  "life.family_traits.fa_0242": "أخت",
+  "life.family_traits.fa_0243": "ابن",
+  "life.family_traits.fa_0244": "ابنة",
+  "life.family_traits.fa_0245": "جد",
+  "life.family_traits.fa_0246": "جدة",
+  "life.family_traits.fa_0247": "طفل",
+  "life.family_traits.fa_0248": "صديق",
+  "life.family_traits.fa_0299": "عم",
+  "life.family_traits.fa_0300": "خال",
+  "life.family_traits.fa_0301": "عمة",
+  "life.family_traits.fa_0302": "خالة",
+  "life.family_traits.fa_0303": "ابن العم",
+  "life.family_traits.fa_0304": "جار",
+  "life.family_traits.fa_0305": "سعيد",
+  "life.family_traits.fa_0306": "لطيف",
+  "life.family_traits.fa_0307": "ذكي",
+  "life.family_traits.fa_0308": "مجتهد",
+  "life.family_traits.fa_0308_a2": "مجتهد",
+  "life.family_traits.fa_0354": "صادق",
+  "life.family_traits.fa_0355": "صبور",
+  "life.family_traits.fa_0356": "كريم",
+  "life.family_traits.fa_0357": "متواضع",
+  "life.family_traits.fa_0358": "شجاع",
+  "life.family_traits.fa_0359": "هادئ",
+  "life.family_traits.fa_0360": "حميم",
+  "life.family_traits.fa_0361": "مسؤول",
+  "life.family_traits.fa_0361_b1": "مسؤول",
+  "life.family_traits.fa_0362": "زميل",
+  "life.family_traits.fa_1005_a1": "عائلة صغيرة",
+  "life.family_traits.fa_1006_a1": "أم حنونة",
+  "life.family_traits.fa_1007_a1": "أب كريم",
+  "life.family_traits.fa_1008_a1": "أخ أكبر",
+  "life.family_traits.fa_1009_a1": "أخت أصغر",
+  "life.family_traits.fa_1010_a1": "ابن وحيد",
+  "life.family_traits.fa_1011_a1": "فتاة صغيرة"
  },
  "gloss": {
   "advanced_topics.society_and_tech.fa_b2_adv_soc_001": {
@@ -2399,6 +2491,11 @@
    "en": "windowsill",
    "hi": "खिड़की की चौखट"
   },
+  "home.living.fa_0168": {
+   "ar": "مرحبا بك",
+   "en": "welcome to home",
+   "hi": "घर में स्वागत"
+  },
   "home.living.fa_0767_a1": {
    "ar": "غرفة المعيشة",
    "en": "living room",
@@ -2458,6 +2555,11 @@
    "ar": "طاولة جانبية صغيرة",
    "en": "small side table",
    "hi": "छोटी साइड मेज"
+  },
+  "home.living.fa_0845_a2": {
+   "ar": "خزانة كتب خشبية",
+   "en": "wooden bookcase",
+   "hi": "लकड़ी की अलमारी"
   },
   "home.living.fa_0846_a2": {
    "ar": "رف خشبي",
@@ -2654,6 +2756,11 @@
    "en": "healthy",
    "hi": "स्वस्थ"
   },
+  "life.body_health.fa_0992_a1": {
+   "ar": "جبهة",
+   "en": "forehead",
+   "hi": "माथा"
+  },
   "life.body_health.fa_0993_a1": {
    "ar": "العين اليمنى",
    "en": "right eye",
@@ -2818,6 +2925,451 @@
    "ar": "سترة",
    "en": "jacket",
    "hi": "जैकेट"
+  },
+  "life.clothing.fa_0222": {
+   "ar": "قبعة",
+   "en": "hat",
+   "hi": "टोपी"
+  },
+  "life.clothing.fa_0224": {
+   "ar": "تنورة",
+   "en": "skirt",
+   "hi": "स्कर्ट"
+  },
+  "life.clothing.fa_0225": {
+   "ar": "قميص قصير الأكمام",
+   "en": "t shirt",
+   "hi": "टी शर्ट"
+  },
+  "life.clothing.fa_0225_a1": {
+   "ar": "قميص قصير الأكمام",
+   "en": "t shirt",
+   "hi": "टी शर्ट"
+  },
+  "life.clothing.fa_0226": {
+   "ar": "ملابس",
+   "en": "clothes",
+   "hi": "कपड़े"
+  },
+  "life.clothing.fa_0280": {
+   "ar": "وشاح",
+   "en": "scarf",
+   "hi": "मफलर"
+  },
+  "life.clothing.fa_0281": {
+   "ar": "قفازات",
+   "en": "gloves",
+   "hi": "दस्ताने"
+  },
+  "life.clothing.fa_0282": {
+   "ar": "حزام",
+   "en": "belt",
+   "hi": "बेल्ट"
+  },
+  "life.clothing.fa_0283": {
+   "ar": "حقيبة",
+   "en": "bag",
+   "hi": "थैला"
+  },
+  "life.clothing.fa_0284": {
+   "ar": "نظارة",
+   "en": "glasses",
+   "hi": "चश्मा"
+  },
+  "life.clothing.fa_0285": {
+   "ar": "خف",
+   "en": "slippers",
+   "hi": "चप्पल"
+  },
+  "life.clothing.fa_0286": {
+   "ar": "حذاء برقبة",
+   "en": "boots",
+   "hi": "बूट"
+  },
+  "life.clothing.fa_0287": {
+   "ar": "منامة",
+   "en": "pyjamas",
+   "hi": "नाइटशूट"
+  },
+  "life.clothing.fa_0288": {
+   "ar": "ربطة عنق",
+   "en": "tie",
+   "hi": "टाई"
+  },
+  "life.clothing.fa_0336": {
+   "ar": "معطف المطر",
+   "en": "raincoat",
+   "hi": "बरसाती"
+  },
+  "life.clothing.fa_0337": {
+   "ar": "بدلة رياضية",
+   "en": "tracksuit",
+   "hi": "ट्रैकसूट"
+  },
+  "life.clothing.fa_0338": {
+   "ar": "زر",
+   "en": "button",
+   "hi": "बटन"
+  },
+  "life.clothing.fa_0339": {
+   "ar": "سحاب",
+   "en": "zipper",
+   "hi": "ज़िप"
+  },
+  "life.clothing.fa_0340": {
+   "ar": "جيب",
+   "en": "pocket",
+   "hi": "जेब"
+  },
+  "life.clothing.fa_0341": {
+   "ar": "ياقة",
+   "en": "collar",
+   "hi": "कॉलर"
+  },
+  "life.clothing.fa_0342": {
+   "ar": "حجاب",
+   "en": "headscarf",
+   "hi": "स्कार्फ"
+  },
+  "life.clothing.fa_0343": {
+   "ar": "مقاس الملابس",
+   "en": "clothing size",
+   "hi": "कपड़े का नाप"
+  },
+  "life.clothing.fa_0344": {
+   "ar": "ارتداء الملابس",
+   "en": "getting dressed",
+   "hi": "कपड़े पहनना"
+  },
+  "life.clothing.fa_0979_a1": {
+   "ar": "قميص رسمي",
+   "en": "formal shirt",
+   "hi": "फॉर्मल शर्ट"
+  },
+  "life.clothing.fa_0980_a1": {
+   "ar": "بنطال طويلا",
+   "en": "trousers",
+   "hi": "पेंट"
+  },
+  "life.clothing.fa_0981_a1": {
+   "ar": "حذاء جلدي",
+   "en": "leather shoes",
+   "hi": "चमड़े के जूते"
+  },
+  "life.clothing.fa_0982_a1": {
+   "ar": "جوارب قطنية",
+   "en": "cotton socks",
+   "hi": "सूती मोज़े"
+  },
+  "life.clothing.fa_0983_a1": {
+   "ar": "معطف شتوي",
+   "en": "winter coat",
+   "hi": "सर्दियों का कोट"
+  },
+  "life.clothing.fa_0984_a1": {
+   "ar": "سترة خفيفة",
+   "en": "light jacket",
+   "hi": "हल्की जैकेट"
+  },
+  "life.clothing.fa_0985_a1": {
+   "ar": "قبعة دافئة",
+   "en": "warm hat",
+   "hi": "गर्म टोपी"
+  },
+  "life.clothing.fa_0986_a1": {
+   "ar": "ملابس صيفية",
+   "en": "summer clothes",
+   "hi": "गर्मी के कपड़े"
+  },
+  "life.clothing.fa_0987_a1": {
+   "ar": "تنورة قصيرة",
+   "en": "short skirt",
+   "hi": "छोटी स्कर्ट"
+  },
+  "life.clothing.fa_0988_a1": {
+   "ar": "قميص رياضي",
+   "en": "sports t shirt",
+   "hi": "स्पोर्ट्स टी शर्ट"
+  },
+  "life.clothing.fa_0989_a1": {
+   "ar": "ملابس يومية",
+   "en": "casual clothes",
+   "hi": "साधारण कपड़े"
+  },
+  "life.clothing.fa_0990_a1": {
+   "ar": "حذاء مريح",
+   "en": "casual shoes",
+   "hi": "आरामदायक जूते"
+  },
+  "life.clothing.fa_0991_a1": {
+   "ar": "وشاح ناعم",
+   "en": "soft scarf",
+   "hi": "मुलायम स्कार्फ"
+  },
+  "life.clothing.fa_1055_a2": {
+   "ar": "وشاح صوفي",
+   "en": "woolen scarf",
+   "hi": "ऊनी मफलर"
+  },
+  "life.clothing.fa_1056_a2": {
+   "ar": "قفازات شتوية",
+   "en": "winter gloves",
+   "hi": "सर्दी के दस्ताने"
+  },
+  "life.clothing.fa_1057_a2": {
+   "ar": "حزام جلدي",
+   "en": "leather belt",
+   "hi": "चमड़े की बेल्ट"
+  },
+  "life.clothing.fa_1058_a2": {
+   "ar": "حقيبة كتف",
+   "en": "shoulder bag",
+   "hi": "कंधे का बैग"
+  },
+  "life.clothing.fa_1059_a2": {
+   "ar": "نظارة شمسية",
+   "en": "sunglasses",
+   "hi": "धूप का चश्मा"
+  },
+  "life.clothing.fa_1060_a2": {
+   "ar": "خف قطني",
+   "en": "cotton slippers",
+   "hi": "सूती चप्पल"
+  },
+  "life.clothing.fa_1061_a2": {
+   "ar": "حذاء طويل",
+   "en": "tall boots",
+   "hi": "ऊंचे बूट"
+  },
+  "life.clothing.fa_1062_a2": {
+   "ar": "منامة مريحة",
+   "en": "comfortable pyjamas",
+   "hi": "आरामदायक नाइटशूट"
+  },
+  "life.clothing.fa_1063_a2": {
+   "ar": "ربطة عنق حريرية",
+   "en": "silk tie",
+   "hi": "रेशमी टाई"
+  },
+  "life.clothing.fa_1064_a2": {
+   "ar": "معطف بسيط",
+   "en": "simple overcoat",
+   "hi": "सादा ओवरकोट"
+  },
+  "life.clothing.fa_1065_a2": {
+   "ar": "جوارب سميكة",
+   "en": "thick socks",
+   "hi": "मोटे मोज़े"
+  },
+  "life.clothing.fa_1760_a1": {
+   "ar": "قميص خفيف بارد",
+   "en": "light cool shirt",
+   "hi": "हल्की ठंडी कमीज"
+  },
+  "life.clothing.fa_1833_a2": {
+   "ar": "حذاء الجري",
+   "en": "running shoes",
+   "hi": "दौड़ने के जूते"
+  },
+  "life.clothing.fa_1834_a2": {
+   "ar": "سترة جلدية كلاسيكية",
+   "en": "classic leather jacket",
+   "hi": "क्लासिक लेदर जैकेट"
+  },
+  "life.family_traits.fa_0238": {
+   "ar": "عائلة",
+   "en": "family",
+   "hi": "परिवार"
+  },
+  "life.family_traits.fa_0239": {
+   "ar": "أم",
+   "en": "mother",
+   "hi": "मां"
+  },
+  "life.family_traits.fa_0240": {
+   "ar": "أب",
+   "en": "father",
+   "hi": "पिता"
+  },
+  "life.family_traits.fa_0241": {
+   "ar": "أخ",
+   "en": "brother",
+   "hi": "भाई"
+  },
+  "life.family_traits.fa_0242": {
+   "ar": "أخت",
+   "en": "sister",
+   "hi": "बहन"
+  },
+  "life.family_traits.fa_0243": {
+   "ar": "ابن",
+   "en": "son",
+   "hi": "बेटा"
+  },
+  "life.family_traits.fa_0244": {
+   "ar": "ابنة",
+   "en": "daughter",
+   "hi": "बेटी"
+  },
+  "life.family_traits.fa_0245": {
+   "ar": "جد",
+   "en": "grandfather",
+   "hi": "दादा"
+  },
+  "life.family_traits.fa_0246": {
+   "ar": "جدة",
+   "en": "grandmother",
+   "hi": "दादी"
+  },
+  "life.family_traits.fa_0247": {
+   "ar": "طفل",
+   "en": "child",
+   "hi": "बच्चा"
+  },
+  "life.family_traits.fa_0248": {
+   "ar": "صديق",
+   "en": "friend",
+   "hi": "दोस्त"
+  },
+  "life.family_traits.fa_0299": {
+   "ar": "عم",
+   "en": "paternal uncle",
+   "hi": "चाचा"
+  },
+  "life.family_traits.fa_0300": {
+   "ar": "خال",
+   "en": "maternal uncle",
+   "hi": "मामा"
+  },
+  "life.family_traits.fa_0301": {
+   "ar": "عمة",
+   "en": "paternal aunt",
+   "hi": "बुआ"
+  },
+  "life.family_traits.fa_0302": {
+   "ar": "خالة",
+   "en": "maternal aunt",
+   "hi": "मौसी"
+  },
+  "life.family_traits.fa_0303": {
+   "ar": "ابن العم",
+   "en": "cousin",
+   "hi": "चचेरा भाई"
+  },
+  "life.family_traits.fa_0304": {
+   "ar": "جار",
+   "en": "neighbour",
+   "hi": "पड़ोसी"
+  },
+  "life.family_traits.fa_0305": {
+   "ar": "سعيد",
+   "en": "happy",
+   "hi": "खुश"
+  },
+  "life.family_traits.fa_0306": {
+   "ar": "لطيف",
+   "en": "kind",
+   "hi": "दयालु"
+  },
+  "life.family_traits.fa_0307": {
+   "ar": "ذكي",
+   "en": "smart",
+   "hi": "होशियार"
+  },
+  "life.family_traits.fa_0308": {
+   "ar": "مجتهد",
+   "en": "hardworking",
+   "hi": "मेहनती"
+  },
+  "life.family_traits.fa_0308_a2": {
+   "ar": "مجتهد",
+   "en": "hardworking",
+   "hi": "मेहनती"
+  },
+  "life.family_traits.fa_0354": {
+   "ar": "صادق",
+   "en": "honest",
+   "hi": "ईमानदार"
+  },
+  "life.family_traits.fa_0355": {
+   "ar": "صبور",
+   "en": "patient",
+   "hi": "धैर्यवान"
+  },
+  "life.family_traits.fa_0356": {
+   "ar": "كريم",
+   "en": "generous",
+   "hi": "उदार"
+  },
+  "life.family_traits.fa_0357": {
+   "ar": "متواضع",
+   "en": "humble",
+   "hi": "विनम्र"
+  },
+  "life.family_traits.fa_0358": {
+   "ar": "شجاع",
+   "en": "brave",
+   "hi": "बहादुर"
+  },
+  "life.family_traits.fa_0359": {
+   "ar": "هادئ",
+   "en": "calm",
+   "hi": "शांत"
+  },
+  "life.family_traits.fa_0360": {
+   "ar": "حميم",
+   "en": "intimate",
+   "hi": "घनिष्ठ"
+  },
+  "life.family_traits.fa_0361": {
+   "ar": "مسؤول",
+   "en": "responsible",
+   "hi": "जिम्मेदार"
+  },
+  "life.family_traits.fa_0361_b1": {
+   "ar": "مسؤول",
+   "en": "responsible",
+   "hi": "जिम्मेदार"
+  },
+  "life.family_traits.fa_0362": {
+   "ar": "زميل",
+   "en": "colleague",
+   "hi": "सहकर्मी"
+  },
+  "life.family_traits.fa_1005_a1": {
+   "ar": "عائلة صغيرة",
+   "en": "small family",
+   "hi": "छोटा परिवार"
+  },
+  "life.family_traits.fa_1006_a1": {
+   "ar": "أم حنونة",
+   "en": "kind mother",
+   "hi": "दयालु मां"
+  },
+  "life.family_traits.fa_1007_a1": {
+   "ar": "أب كريم",
+   "en": "generous father",
+   "hi": "उदार पिता"
+  },
+  "life.family_traits.fa_1008_a1": {
+   "ar": "أخ أكبر",
+   "en": "older brother",
+   "hi": "बड़ा भाई"
+  },
+  "life.family_traits.fa_1009_a1": {
+   "ar": "أخت أصغر",
+   "en": "younger sister",
+   "hi": "छोटी बहन"
+  },
+  "life.family_traits.fa_1010_a1": {
+   "ar": "ابن وحيد",
+   "en": "only son",
+   "hi": "इकलौता बेटा"
+  },
+  "life.family_traits.fa_1011_a1": {
+   "ar": "فتاة صغيرة",
+   "en": "little girl",
+   "hi": "छोटी बच्ची"
   }
  },
  "items": {
@@ -2934,6 +3486,7 @@
   "home.appliances.fa_1634_a2": "آب میوه گیری میوه تازه",
   "home.appliances.fan": "پنکه",
   "home.appliances.hair_dryer": "سشوار",
+  "home.appliances.heater": "بخاری",
   "home.appliances.iron": "اتو",
   "home.appliances.light_bulb": "حباب برق",
   "home.appliances.oven": "فر",
@@ -3415,9 +3968,17 @@
   "home.garden_clean.fa_0874_a2": "دستکش لاستیکی",
   "home.garden_clean.fa_0875_a2": "چمن سبز",
   "home.garden_clean.fa_0876_a2": "گیاه آپارتمانی",
+  "home.garden_clean.fence": "نرده",
+  "home.garden_clean.flower": "گل",
   "home.garden_clean.garden": "باغچه",
+  "home.garden_clean.gate": "دروازه",
+  "home.garden_clean.grass": "چمن",
   "home.garden_clean.hose": "شیلنگ آب",
+  "home.garden_clean.laundry_basket": "سبد لباس",
   "home.garden_clean.rake": "شنه‌کش باغچه",
+  "home.garden_clean.shovel": "بیل",
+  "home.garden_clean.soil": "خاک",
+  "home.garden_clean.tree": "درخت",
   "home.house_rooms.attic": "اتاق زیر شیروانی",
   "home.house_rooms.balcony": "بالکن",
   "home.house_rooms.basement": "زیرزمین",
@@ -3457,6 +4018,7 @@
   "home.kitchen.can_opener": "بازکن کنسرو",
   "home.kitchen.cup": "لیوان",
   "home.kitchen.cupboard": "کمد آشپزخانه",
+  "home.kitchen.cutting_board": "تخته برش",
   "home.kitchen.dish_rack": "جاظرفی",
   "home.kitchen.dish_soap": "مایع ظرفشویی",
   "home.kitchen.fa_0011": "آشپزخانه",
@@ -3541,6 +4103,7 @@
   "home.living.balcony": "بالکن",
   "home.living.carpet": "فرش",
   "home.living.chair": "صندلی",
+  "home.living.curtain": "پرده",
   "home.living.door": "در",
   "home.living.fa_0041": "اتاق نشیمن",
   "home.living.fa_0042": "مبل",
@@ -3590,6 +4153,10 @@
   "home.living.fa_0852_a2": "وسایل مبلمان",
   "home.living.fa_0853_a2": "کوسن نرم",
   "home.living.fa_0854_a2": "پرده پذیرایی",
+  "home.living.floor": "کف",
+  "home.living.key": "کلید",
+  "home.living.lock": "قفل",
+  "home.living.shelf": "قفسه",
   "home.living.sofa": "مبل",
   "home.living.table": "میز",
   "home.living.wall_clock": "ساعت دیواری",
@@ -3763,6 +4330,7 @@
   "life.body_health.skin": "پوست",
   "life.body_health.spine": "ستون فقرات",
   "life.body_health.stomach": "معده",
+  "life.body_health.sweat": "عرق",
   "life.body_health.tear": "اشک",
   "life.body_health.throat": "گلو",
   "life.body_health.thumb": "شست",
@@ -4140,6 +4708,7 @@
   "life.family_traits.mother": "مادر",
   "life.family_traits.neighbor": "همسایه",
   "life.family_traits.patient": "صبور",
+  "life.family_traits.punctual": "وقت‌شناس",
   "life.family_traits.responsible": "مسئولیت‌پذیر",
   "life.family_traits.sister": "خواهر",
   "life.family_traits.smart": "باهوش",
@@ -4519,6 +5088,7 @@
   "life.produce.cauliflower": "گل‌کلم",
   "life.produce.cherry": "گیلاس",
   "life.produce.coriander": "گشنیز",
+  "life.produce.corn": "ذرت",
   "life.produce.cucumber": "خیار",
   "life.produce.eggplant": "بادمجان",
   "life.produce.fa_0183": "سیب",
@@ -4680,6 +5250,7 @@
   "life.restaurant.plate": "بشقاب",
   "life.restaurant.reservation": "رزرو",
   "life.restaurant.restaurant": "رستوران",
+  "life.restaurant.salad": "سالاد",
   "life.restaurant.salt_shaker": "نمکدان",
   "life.restaurant.spicy_food": "غذای تند",
   "life.restaurant.spoon": "قاشق",
@@ -4758,6 +5329,7 @@
   "life.shopping.supermarket": "سوپرمارکت",
   "life.shopping.try_on": "امتحان کردن لباس",
   "life.shopping.weigh": "وزن کردن",
+  "life.spices_grains.almond": "بادام",
   "life.spices_grains.baking_powder": "بیکینگ پودر",
   "life.spices_grains.barley": "جو",
   "life.spices_grains.black_pepper": "فلفل سیاه",
@@ -4988,6 +5560,7 @@
   "study.calendar.day_of_the_month": "روز ماه",
   "study.calendar.december": "دسامبر",
   "study.calendar.eid": "عید",
+  "study.calendar.evening": "عصر",
   "study.calendar.february": "فوریه",
   "study.calendar.friday": "جمعه",
   "study.calendar.holiday": "تعطیلات",
@@ -5001,6 +5574,8 @@
   "study.calendar.minute": "دقیقه",
   "study.calendar.monday": "دوشنبه",
   "study.calendar.month": "ماه",
+  "study.calendar.morning": "صبح",
+  "study.calendar.night": "شب",
   "study.calendar.noon": "ظهر",
   "study.calendar.november": "نوامبر",
   "study.calendar.october": "اکتبر",
@@ -5025,6 +5600,7 @@
   "study.computing.click": "کلیک کردن",
   "study.computing.code": "کد",
   "study.computing.data": "داده",
+  "study.computing.database": "پایگاه داده",
   "study.computing.delete": "حذف کردن",
   "study.computing.download": "بارگیری",
   "study.computing.email": "رایانامه",
@@ -5037,6 +5613,7 @@
   "study.computing.password": "گذرواژه",
   "study.computing.program": "برنامه",
   "study.computing.save": "ذخیره کردن",
+  "study.computing.screen": "صفحه‌نمایش",
   "study.computing.search": "جست‌وجو",
   "study.computing.software": "نرم‌افزار",
   "study.computing.update": "به‌روزرسانی",
@@ -5134,6 +5711,7 @@
   "study.core_verbs.listen": "شنیدن",
   "study.core_verbs.open": "باز کردن",
   "study.core_verbs.organize": "سازماندهی کردن",
+  "study.core_verbs.play": "بازی کردن",
   "study.core_verbs.present": "ارائه دادن",
   "study.core_verbs.read": "خواندن",
   "study.core_verbs.remember": "به یاد آوردن",
@@ -5187,6 +5765,7 @@
   "study.exams_study.notebook": "دفتر",
   "study.exams_study.pass": "قبول شدن",
   "study.exams_study.research": "پژوهش",
+  "study.exams_study.result": "نتیجه",
   "study.exams_study.revision": "بازبینی",
   "study.exams_study.schedule": "زمان‌بندی",
   "study.exams_study.scholarship": "بورسیه",
@@ -5481,6 +6060,7 @@
   "study.office_tech.charger": "شارژر",
   "study.office_tech.computer": "رایانه",
   "study.office_tech.database": "پایگاه داده",
+  "study.office_tech.desk": "میز تحریر",
   "study.office_tech.email": "پست الکترونیک",
   "study.office_tech.fa_0374": "رایانه",
   "study.office_tech.fa_0375": "تلفن",
@@ -5545,6 +6125,7 @@
   "study.office_tech.fa_1949_a1": "میز کار دفتری",
   "study.office_tech.fa_2025_a2": "گذرواژه امن شخصی",
   "study.office_tech.fa_2026_a2": "ارتباط سریع شبکه ای",
+  "study.office_tech.file": "پرونده",
   "study.office_tech.folder": "پوشه",
   "study.office_tech.headphones": "هدفون",
   "study.office_tech.internet": "اینترنت",
@@ -5552,10 +6133,14 @@
   "study.office_tech.laptop": "لپ‌تاپ",
   "study.office_tech.message": "پیام",
   "study.office_tech.paper": "برگه",
+  "study.office_tech.password": "گذرواژه",
   "study.office_tech.phone": "تلفن",
   "study.office_tech.printer": "چاپگر",
   "study.office_tech.screen": "صفحه‌نمایش",
+  "study.office_tech.software": "نرم‌افزار",
+  "study.office_tech.speaker": "بلندگو",
   "study.office_tech.tablet": "تبلت",
+  "study.office_tech.website": "وب‌سایت",
   "study.opposites.always": "همیشه",
   "study.opposites.back": "عقب",
   "study.opposites.begin": "شروع کردن",
@@ -5775,6 +6360,7 @@
   "study.quantities.dozen": "دوجین",
   "study.quantities.enough": "کافی",
   "study.quantities.few": "اندک",
+  "study.quantities.foot": "پا",
   "study.quantities.gram": "گرم",
   "study.quantities.half": "نیم",
   "study.quantities.hundred": "صد",
@@ -5986,6 +6572,7 @@
   "study.verbs_daily.buy": "خرید کردن",
   "study.verbs_daily.call": "صدا زدن",
   "study.verbs_daily.change": "تغییر دادن",
+  "study.verbs_daily.clean": "تمیز کردن",
   "study.verbs_daily.close": "بستن",
   "study.verbs_daily.cook_meal": "غذا آماده کردن",
   "study.verbs_daily.count": "شمردن",
@@ -6032,6 +6619,7 @@
   "study.verbs_mind.agree": "موافقت کردن",
   "study.verbs_mind.believe": "باور داشتن",
   "study.verbs_mind.choose": "انتخاب کردن",
+  "study.verbs_mind.compare": "مقایسه کردن",
   "study.verbs_mind.consider": "در نظر گرفتن",
   "study.verbs_mind.decide": "تصمیم گرفتن",
   "study.verbs_mind.disagree": "مخالفت کردن",
@@ -7098,9 +7686,12 @@
   "world.animals_plants.butterfly": "پروانه",
   "world.animals_plants.camel": "شتر",
   "world.animals_plants.cat": "گربه",
+  "world.animals_plants.coral": "مرجان",
   "world.animals_plants.cow": "گاو",
+  "world.animals_plants.deer": "گوزن",
   "world.animals_plants.dog": "سگ",
   "world.animals_plants.dolphin": "دلفین",
+  "world.animals_plants.duck": "اردک",
   "world.animals_plants.eagle": "عقاب",
   "world.animals_plants.elephant": "فیل",
   "world.animals_plants.fa_0554": "گربه",
@@ -7153,15 +7744,21 @@
   "world.animals_plants.fa_2240_a2": "ریشه عمیق درخت",
   "world.animals_plants.fa_2241_a2": "آهو چابک جنگل",
   "world.animals_plants.fa_2242_a2": "جغد آرام شب",
+  "world.animals_plants.falcon": "شاهین",
   "world.animals_plants.giraffe": "زرافه",
   "world.animals_plants.horse": "اسب",
   "world.animals_plants.leaf": "برگ درخت",
   "world.animals_plants.lion": "شیر درنده",
+  "world.animals_plants.palm_tree": "نخل",
+  "world.animals_plants.penguin": "پنگوئن",
+  "world.animals_plants.pigeon": "کبوتر",
   "world.animals_plants.plant": "گیاه",
   "world.animals_plants.rabbit": "خرگوش",
+  "world.animals_plants.root": "ریشه",
   "world.animals_plants.seed": "دانه",
   "world.animals_plants.sheep": "گوسفند",
   "world.animals_plants.turtle": "لاک‌پشت",
+  "world.animals_plants.whale": "نهنگ",
   "world.birds_insects.ant": "مورچه",
   "world.birds_insects.bee": "زنبور عسل",
   "world.birds_insects.beehive": "کندوی عسل",
@@ -7266,6 +7863,7 @@
   "world.city_directions.fa_2264_a2": "جهت غربی مسیر",
   "world.city_directions.fa_2265_a2": "میدان باز شهر",
   "world.city_directions.fa_2266_a2": "کوچه باریک آرام",
+  "world.city_directions.hospital": "بیمارستان",
   "world.city_directions.house": "خانه",
   "world.city_directions.intersection": "چهارراه",
   "world.city_directions.left": "چپ",
@@ -7274,11 +7872,14 @@
   "world.city_directions.neighborhood": "محله",
   "world.city_directions.north": "شمال",
   "world.city_directions.park": "پارک",
+  "world.city_directions.pharmacy": "داروخانه",
   "world.city_directions.post_office": "اداره پست",
   "world.city_directions.restaurant": "رستوران",
   "world.city_directions.right": "راست",
+  "world.city_directions.shop": "مغازه",
   "world.city_directions.south": "جنوب",
   "world.city_directions.street": "خیابان",
+  "world.city_directions.traffic_light": "چراغ راهنمایی",
   "world.city_directions.village": "روستا",
   "world.city_directions.west": "غرب",
   "world.countries.australia": "استرالیا",
@@ -7343,6 +7944,7 @@
   "world.environment.earthquake": "زلزله",
   "world.environment.energy_saving": "صرفه‌جویی انرژی",
   "world.environment.environment": "محیط زیست",
+  "world.environment.flood": "سیل",
   "world.environment.garbage": "زباله",
   "world.environment.green": "سازگار با محیط زیست",
   "world.environment.natural_resources": "منابع طبیعی",
@@ -7365,6 +7967,7 @@
   "world.farm.barn": "انبار کشاورزی",
   "world.farm.chicken": "مرغ خانگی",
   "world.farm.corn": "ذرت",
+  "world.farm.cotton": "پنبه",
   "world.farm.cow": "گاو",
   "world.farm.crop": "محصول کشاورزی",
   "world.farm.farm": "مزرعه",
@@ -7380,9 +7983,11 @@
   "world.farm.plow": "گاوآهن",
   "world.farm.rice": "برنج",
   "world.farm.scarecrow": "مترسک",
+  "world.farm.seed": "دانه",
   "world.farm.sheep": "گوسفند",
   "world.farm.soil": "خاک",
   "world.farm.tractor": "تراکتور",
+  "world.farm.well": "چاه",
   "world.farm.well_water": "آب چاه",
   "world.farm.wheat": "گندم",
   "world.farm_pets.buffalo": "گاومیش",
@@ -7455,8 +8060,12 @@
   "world.hotel_tourism.travel_bag": "ساک سفر",
   "world.hotel_tourism.vacation": "تعطیلات سفر",
   "world.hotel_tourism.view": "منظره",
+  "world.jobs_sports.archery": "تیراندازی با کمان",
+  "world.jobs_sports.baker": "نانوا",
   "world.jobs_sports.carpenter": "نجار",
   "world.jobs_sports.chef": "آشپز",
+  "world.jobs_sports.dentist": "دندان‌پزشک",
+  "world.jobs_sports.doctor": "پزشک",
   "world.jobs_sports.electrician": "برق‌کار",
   "world.jobs_sports.engineer": "مهندس",
   "world.jobs_sports.fa_0587": "مهندس",
@@ -7511,14 +8120,20 @@
   "world.jobs_sports.fa_2277_a2": "داور دقیق مسابقه",
   "world.jobs_sports.fa_2278_a2": "مسابقه دو استقامت",
   "world.jobs_sports.farmer": "کشاورز",
+  "world.jobs_sports.journalist": "روزنامه‌نگار",
+  "world.jobs_sports.medal": "مدال",
+  "world.jobs_sports.nurse": "پرستار بیمارستان",
   "world.jobs_sports.pharmacist": "داروساز",
   "world.jobs_sports.pilot": "خلبان",
+  "world.jobs_sports.plumber": "لوله‌کش",
   "world.jobs_sports.programmer": "برنامه‌نویس",
   "world.jobs_sports.running": "دویدن",
+  "world.jobs_sports.scientist": "دانشمند",
   "world.jobs_sports.sport": "ورزش",
   "world.jobs_sports.stadium": "ورزشگاه",
   "world.jobs_sports.swimming": "شنا",
   "world.jobs_sports.tailor": "خیاط",
+  "world.jobs_sports.team": "تیم",
   "world.jobs_sports.tennis": "تنیس",
   "world.jobs_sports.translator": "مترجم",
   "world.materials.aluminum": "آلومینیوم",
@@ -7546,6 +8161,7 @@
   "world.materials.wood": "چوب",
   "world.materials.wool": "پشم",
   "world.materials_shop.aluminum": "آلومینیوم",
+  "world.materials_shop.clay": "خاک رس",
   "world.materials_shop.copper": "مس",
   "world.materials_shop.cotton": "پنبه",
   "world.materials_shop.customer": "مشتری",
@@ -7598,14 +8214,21 @@
   "world.materials_shop.fa_2288_a2": "صندوق پرداخت فروشگاه",
   "world.materials_shop.fa_2289_a2": "قیمت تخفیف خورده فصل",
   "world.materials_shop.fa_2290_a2": "کالاهای متنوع قفسه",
+  "world.materials_shop.kilogram": "کیلوگرم",
   "world.materials_shop.leather": "چرم طبیعی",
+  "world.materials_shop.marble": "مرمر",
+  "world.materials_shop.metal": "فلز",
+  "world.materials_shop.meter": "متر",
   "world.materials_shop.money": "پول",
   "world.materials_shop.plastic": "پلاستیک",
   "world.materials_shop.price": "قیمت",
   "world.materials_shop.rubber": "لاستیک",
+  "world.materials_shop.sand": "شن",
+  "world.materials_shop.seller": "فروشنده",
   "world.materials_shop.silk": "ابریشم",
   "world.materials_shop.steel": "فولاد",
   "world.materials_shop.stone": "سنگ",
+  "world.materials_shop.weight": "وزن",
   "world.materials_shop.wood": "چوب",
   "world.materials_shop.wool": "پشم",
   "world.nature_weather.beach": "ساحل",
@@ -7666,7 +8289,10 @@
   "world.nature_weather.humidity": "رطوبت",
   "world.nature_weather.island": "جزیره",
   "world.nature_weather.lake": "دریاچه",
+  "world.nature_weather.moon": "ماه",
   "world.nature_weather.mountain": "کوه",
+  "world.nature_weather.ocean": "اقیانوس",
+  "world.nature_weather.planet": "سیاره",
   "world.nature_weather.rain": "باران",
   "world.nature_weather.rainbow": "رنگین‌کمان",
   "world.nature_weather.river": "رودخانه",
@@ -7728,6 +8354,7 @@
   "world.professions.shopkeeper": "مغازه‌دار",
   "world.professions.tailor": "خیاط",
   "world.professions.teacher": "آموزگار",
+  "world.professions.translator": "مترجم",
   "world.professions.writer": "نویسنده",
   "world.safety.accident": "تصادف",
   "world.safety.alarm": "آلارم",
@@ -7836,6 +8463,7 @@
   "world.sports_fitness.sit_up": "دراز و نشست",
   "world.sports_fitness.stretch": "کشش بدن",
   "world.sports_fitness.sweat": "عرق",
+  "world.sports_fitness.swimming": "شنا",
   "world.sports_fitness.team_sport": "ورزش تیمی",
   "world.sports_fitness.tennis": "تنیس",
   "world.sports_fitness.volleyball": "والیبال",
@@ -7846,7 +8474,9 @@
   "world.sports_fitness.yoga": "یوگا",
   "world.transport_travel.airplane": "هواپیما",
   "world.transport_travel.airport": "فرودگاه",
+  "world.transport_travel.arrival": "ورود",
   "world.transport_travel.bicycle": "دوچرخه",
+  "world.transport_travel.boat": "قایق",
   "world.transport_travel.bus": "اتوبوس",
   "world.transport_travel.car": "ماشین",
   "world.transport_travel.driver": "راننده",
@@ -7899,6 +8529,7 @@
   "world.transport_travel.fa_2252_a2": "بندر بزرگ دریایی",
   "world.transport_travel.fa_2253_a2": "ساعات حرکت قطار",
   "world.transport_travel.fa_2254_a2": "بار سبک مسافرتی",
+  "world.transport_travel.fuel": "سوخت",
   "world.transport_travel.harbor": "بندر",
   "world.transport_travel.hotel": "هتل",
   "world.transport_travel.map": "نقشه",
@@ -7909,6 +8540,8 @@
   "world.transport_travel.taxi": "تاکسی",
   "world.transport_travel.ticket": "بلیط",
   "world.transport_travel.train": "قطار",
+  "world.transport_travel.truck": "کامیون",
+  "world.transport_travel.wheel": "چرخ",
   "world.vehicles.airplane": "هواپیما",
   "world.vehicles.ambulance_car": "خودروی آمبولانس",
   "world.vehicles.bicycle": "دوچرخه",
@@ -8119,6 +8752,7 @@
   "home.appliances.fa_1634_a2": "C1",
   "home.appliances.fan": "C1",
   "home.appliances.hair_dryer": "C1",
+  "home.appliances.heater": "C1",
   "home.appliances.iron": "C1",
   "home.appliances.light_bulb": "C1",
   "home.appliances.oven": "C1",
@@ -8600,9 +9234,17 @@
   "home.garden_clean.fa_0874_a2": "C1",
   "home.garden_clean.fa_0875_a2": "C1",
   "home.garden_clean.fa_0876_a2": "C1",
+  "home.garden_clean.fence": "C1",
+  "home.garden_clean.flower": "C1",
   "home.garden_clean.garden": "C1",
+  "home.garden_clean.gate": "C1",
+  "home.garden_clean.grass": "C1",
   "home.garden_clean.hose": "C1",
+  "home.garden_clean.laundry_basket": "C1",
   "home.garden_clean.rake": "C1",
+  "home.garden_clean.shovel": "C1",
+  "home.garden_clean.soil": "C1",
+  "home.garden_clean.tree": "C1",
   "home.house_rooms.attic": "A2",
   "home.house_rooms.balcony": "A2",
   "home.house_rooms.basement": "A2",
@@ -8642,6 +9284,7 @@
   "home.kitchen.can_opener": "C1",
   "home.kitchen.cup": "A2",
   "home.kitchen.cupboard": "C1",
+  "home.kitchen.cutting_board": "C1",
   "home.kitchen.dish_rack": "C1",
   "home.kitchen.dish_soap": "C1",
   "home.kitchen.fa_0011": "A1",
@@ -8726,6 +9369,7 @@
   "home.living.balcony": "A2",
   "home.living.carpet": "A2",
   "home.living.chair": "A2",
+  "home.living.curtain": "C1",
   "home.living.door": "A2",
   "home.living.fa_0041": "A1",
   "home.living.fa_0042": "A1",
@@ -8775,6 +9419,10 @@
   "home.living.fa_0852_a2": "C1",
   "home.living.fa_0853_a2": "C1",
   "home.living.fa_0854_a2": "C1",
+  "home.living.floor": "C1",
+  "home.living.key": "C1",
+  "home.living.lock": "C1",
+  "home.living.shelf": "C1",
   "home.living.sofa": "C1",
   "home.living.table": "C1",
   "home.living.wall_clock": "C1",
@@ -8948,6 +9596,7 @@
   "life.body_health.skin": "B2",
   "life.body_health.spine": "B2",
   "life.body_health.stomach": "B2",
+  "life.body_health.sweat": "B2",
   "life.body_health.tear": "B2",
   "life.body_health.throat": "B2",
   "life.body_health.thumb": "B2",
@@ -9325,6 +9974,7 @@
   "life.family_traits.mother": "B2",
   "life.family_traits.neighbor": "B2",
   "life.family_traits.patient": "B2",
+  "life.family_traits.punctual": "B2",
   "life.family_traits.responsible": "B2",
   "life.family_traits.sister": "B2",
   "life.family_traits.smart": "B2",
@@ -9704,6 +10354,7 @@
   "life.produce.cauliflower": "A2",
   "life.produce.cherry": "A2",
   "life.produce.coriander": "C1",
+  "life.produce.corn": "C1",
   "life.produce.cucumber": "A2",
   "life.produce.eggplant": "A2",
   "life.produce.fa_0183": "A1",
@@ -9865,6 +10516,7 @@
   "life.restaurant.plate": "A2",
   "life.restaurant.reservation": "B1",
   "life.restaurant.restaurant": "B1",
+  "life.restaurant.salad": "B2",
   "life.restaurant.salt_shaker": "B1",
   "life.restaurant.spicy_food": "B1",
   "life.restaurant.spoon": "B1",
@@ -9943,6 +10595,7 @@
   "life.shopping.supermarket": "B2",
   "life.shopping.try_on": "B2",
   "life.shopping.weigh": "B2",
+  "life.spices_grains.almond": "C1",
   "life.spices_grains.baking_powder": "C1",
   "life.spices_grains.barley": "A2",
   "life.spices_grains.black_pepper": "A2",
@@ -10173,6 +10826,7 @@
   "study.calendar.day_of_the_month": "A1",
   "study.calendar.december": "A1",
   "study.calendar.eid": "A1",
+  "study.calendar.evening": "B2",
   "study.calendar.february": "A1",
   "study.calendar.friday": "A1",
   "study.calendar.holiday": "A1",
@@ -10186,6 +10840,8 @@
   "study.calendar.minute": "A2",
   "study.calendar.monday": "A2",
   "study.calendar.month": "A2",
+  "study.calendar.morning": "B2",
+  "study.calendar.night": "B2",
   "study.calendar.noon": "A2",
   "study.calendar.november": "A2",
   "study.calendar.october": "A2",
@@ -10210,6 +10866,7 @@
   "study.computing.click": "B1",
   "study.computing.code": "B1",
   "study.computing.data": "B1",
+  "study.computing.database": "C1",
   "study.computing.delete": "B1",
   "study.computing.download": "B1",
   "study.computing.email": "B1",
@@ -10222,6 +10879,7 @@
   "study.computing.password": "B2",
   "study.computing.program": "B2",
   "study.computing.save": "B2",
+  "study.computing.screen": "C1",
   "study.computing.search": "B2",
   "study.computing.software": "B2",
   "study.computing.update": "B2",
@@ -10319,6 +10977,7 @@
   "study.core_verbs.listen": "B2",
   "study.core_verbs.open": "B2",
   "study.core_verbs.organize": "B2",
+  "study.core_verbs.play": "B2",
   "study.core_verbs.present": "B2",
   "study.core_verbs.read": "B2",
   "study.core_verbs.remember": "B2",
@@ -10372,6 +11031,7 @@
   "study.exams_study.notebook": "B1",
   "study.exams_study.pass": "B1",
   "study.exams_study.research": "B2",
+  "study.exams_study.result": "C1",
   "study.exams_study.revision": "B2",
   "study.exams_study.schedule": "B2",
   "study.exams_study.scholarship": "B2",
@@ -10666,6 +11326,7 @@
   "study.office_tech.charger": "B1",
   "study.office_tech.computer": "B1",
   "study.office_tech.database": "B1",
+  "study.office_tech.desk": "C2",
   "study.office_tech.email": "B1",
   "study.office_tech.fa_0374": "A1",
   "study.office_tech.fa_0375": "A1",
@@ -10730,6 +11391,7 @@
   "study.office_tech.fa_1949_a1": "C2",
   "study.office_tech.fa_2025_a2": "C2",
   "study.office_tech.fa_2026_a2": "C2",
+  "study.office_tech.file": "C2",
   "study.office_tech.folder": "C2",
   "study.office_tech.headphones": "C2",
   "study.office_tech.internet": "C2",
@@ -10737,10 +11399,14 @@
   "study.office_tech.laptop": "C2",
   "study.office_tech.message": "C2",
   "study.office_tech.paper": "C2",
+  "study.office_tech.password": "C2",
   "study.office_tech.phone": "C2",
   "study.office_tech.printer": "C2",
   "study.office_tech.screen": "C2",
+  "study.office_tech.software": "C2",
+  "study.office_tech.speaker": "C2",
   "study.office_tech.tablet": "C2",
+  "study.office_tech.website": "C2",
   "study.opposites.always": "A1",
   "study.opposites.back": "A1",
   "study.opposites.begin": "A1",
@@ -10960,6 +11626,7 @@
   "study.quantities.dozen": "A2",
   "study.quantities.enough": "A2",
   "study.quantities.few": "A2",
+  "study.quantities.foot": "B2",
   "study.quantities.gram": "A2",
   "study.quantities.half": "A2",
   "study.quantities.hundred": "A2",
@@ -11171,6 +11838,7 @@
   "study.verbs_daily.buy": "A1",
   "study.verbs_daily.call": "A1",
   "study.verbs_daily.change": "A1",
+  "study.verbs_daily.clean": "B2",
   "study.verbs_daily.close": "A1",
   "study.verbs_daily.cook_meal": "A1",
   "study.verbs_daily.count": "A1",
@@ -11217,6 +11885,7 @@
   "study.verbs_mind.agree": "A2",
   "study.verbs_mind.believe": "A2",
   "study.verbs_mind.choose": "A2",
+  "study.verbs_mind.compare": "B2",
   "study.verbs_mind.consider": "A2",
   "study.verbs_mind.decide": "A2",
   "study.verbs_mind.disagree": "A2",
@@ -12283,9 +12952,12 @@
   "world.animals_plants.butterfly": "B1",
   "world.animals_plants.camel": "B1",
   "world.animals_plants.cat": "B1",
+  "world.animals_plants.coral": "C2",
   "world.animals_plants.cow": "B1",
+  "world.animals_plants.deer": "C2",
   "world.animals_plants.dog": "B1",
   "world.animals_plants.dolphin": "B1",
+  "world.animals_plants.duck": "C2",
   "world.animals_plants.eagle": "B1",
   "world.animals_plants.elephant": "B1",
   "world.animals_plants.fa_0554": "A1",
@@ -12338,15 +13010,21 @@
   "world.animals_plants.fa_2240_a2": "C2",
   "world.animals_plants.fa_2241_a2": "C2",
   "world.animals_plants.fa_2242_a2": "C2",
+  "world.animals_plants.falcon": "C2",
   "world.animals_plants.giraffe": "C2",
   "world.animals_plants.horse": "C2",
   "world.animals_plants.leaf": "C2",
   "world.animals_plants.lion": "C2",
+  "world.animals_plants.palm_tree": "C2",
+  "world.animals_plants.penguin": "C2",
+  "world.animals_plants.pigeon": "C2",
   "world.animals_plants.plant": "C2",
   "world.animals_plants.rabbit": "C2",
+  "world.animals_plants.root": "C2",
   "world.animals_plants.seed": "C2",
   "world.animals_plants.sheep": "C2",
   "world.animals_plants.turtle": "C2",
+  "world.animals_plants.whale": "C2",
   "world.birds_insects.ant": "B1",
   "world.birds_insects.bee": "B1",
   "world.birds_insects.beehive": "B1",
@@ -12451,6 +13129,7 @@
   "world.city_directions.fa_2264_a2": "C2",
   "world.city_directions.fa_2265_a2": "C2",
   "world.city_directions.fa_2266_a2": "C2",
+  "world.city_directions.hospital": "C2",
   "world.city_directions.house": "C2",
   "world.city_directions.intersection": "C2",
   "world.city_directions.left": "C2",
@@ -12459,11 +13138,14 @@
   "world.city_directions.neighborhood": "C2",
   "world.city_directions.north": "C2",
   "world.city_directions.park": "C2",
+  "world.city_directions.pharmacy": "C2",
   "world.city_directions.post_office": "C2",
   "world.city_directions.restaurant": "C2",
   "world.city_directions.right": "C2",
+  "world.city_directions.shop": "C2",
   "world.city_directions.south": "C2",
   "world.city_directions.street": "C2",
+  "world.city_directions.traffic_light": "C2",
   "world.city_directions.village": "C2",
   "world.city_directions.west": "C2",
   "world.countries.australia": "B1",
@@ -12528,6 +13210,7 @@
   "world.environment.earthquake": "B1",
   "world.environment.energy_saving": "B1",
   "world.environment.environment": "B1",
+  "world.environment.flood": "C1",
   "world.environment.garbage": "B1",
   "world.environment.green": "B1",
   "world.environment.natural_resources": "B1",
@@ -12550,6 +13233,7 @@
   "world.farm.barn": "B1",
   "world.farm.chicken": "B1",
   "world.farm.corn": "B1",
+  "world.farm.cotton": "C1",
   "world.farm.cow": "B1",
   "world.farm.crop": "B1",
   "world.farm.farm": "B1",
@@ -12565,9 +13249,11 @@
   "world.farm.plow": "B2",
   "world.farm.rice": "B2",
   "world.farm.scarecrow": "B2",
+  "world.farm.seed": "C1",
   "world.farm.sheep": "B2",
   "world.farm.soil": "B2",
   "world.farm.tractor": "B2",
+  "world.farm.well": "C1",
   "world.farm.well_water": "B2",
   "world.farm.wheat": "B2",
   "world.farm_pets.buffalo": "B1",
@@ -12640,8 +13326,12 @@
   "world.hotel_tourism.travel_bag": "B2",
   "world.hotel_tourism.vacation": "B2",
   "world.hotel_tourism.view": "B2",
+  "world.jobs_sports.archery": "C2",
+  "world.jobs_sports.baker": "C2",
   "world.jobs_sports.carpenter": "B1",
   "world.jobs_sports.chef": "B1",
+  "world.jobs_sports.dentist": "C2",
+  "world.jobs_sports.doctor": "C2",
   "world.jobs_sports.electrician": "B1",
   "world.jobs_sports.engineer": "B1",
   "world.jobs_sports.fa_0587": "A1",
@@ -12696,14 +13386,20 @@
   "world.jobs_sports.fa_2277_a2": "C2",
   "world.jobs_sports.fa_2278_a2": "C2",
   "world.jobs_sports.farmer": "C2",
+  "world.jobs_sports.journalist": "C2",
+  "world.jobs_sports.medal": "C2",
+  "world.jobs_sports.nurse": "C2",
   "world.jobs_sports.pharmacist": "C2",
   "world.jobs_sports.pilot": "C2",
+  "world.jobs_sports.plumber": "C2",
   "world.jobs_sports.programmer": "C2",
   "world.jobs_sports.running": "C2",
+  "world.jobs_sports.scientist": "C2",
   "world.jobs_sports.sport": "C2",
   "world.jobs_sports.stadium": "C2",
   "world.jobs_sports.swimming": "C2",
   "world.jobs_sports.tailor": "C2",
+  "world.jobs_sports.team": "C2",
   "world.jobs_sports.tennis": "C2",
   "world.jobs_sports.translator": "C2",
   "world.materials.aluminum": "B1",
@@ -12731,6 +13427,7 @@
   "world.materials.wood": "B2",
   "world.materials.wool": "B2",
   "world.materials_shop.aluminum": "B1",
+  "world.materials_shop.clay": "C2",
   "world.materials_shop.copper": "B1",
   "world.materials_shop.cotton": "B1",
   "world.materials_shop.customer": "B1",
@@ -12783,14 +13480,21 @@
   "world.materials_shop.fa_2288_a2": "C2",
   "world.materials_shop.fa_2289_a2": "C2",
   "world.materials_shop.fa_2290_a2": "C2",
+  "world.materials_shop.kilogram": "C2",
   "world.materials_shop.leather": "C2",
+  "world.materials_shop.marble": "C2",
+  "world.materials_shop.metal": "C2",
+  "world.materials_shop.meter": "C2",
   "world.materials_shop.money": "C2",
   "world.materials_shop.plastic": "C2",
   "world.materials_shop.price": "C2",
   "world.materials_shop.rubber": "C2",
+  "world.materials_shop.sand": "C2",
+  "world.materials_shop.seller": "C2",
   "world.materials_shop.silk": "C2",
   "world.materials_shop.steel": "C2",
   "world.materials_shop.stone": "C2",
+  "world.materials_shop.weight": "C2",
   "world.materials_shop.wood": "C2",
   "world.materials_shop.wool": "C2",
   "world.nature_weather.beach": "B1",
@@ -12851,7 +13555,10 @@
   "world.nature_weather.humidity": "C2",
   "world.nature_weather.island": "C2",
   "world.nature_weather.lake": "C2",
+  "world.nature_weather.moon": "C2",
   "world.nature_weather.mountain": "C2",
+  "world.nature_weather.ocean": "C2",
+  "world.nature_weather.planet": "C2",
   "world.nature_weather.rain": "C2",
   "world.nature_weather.rainbow": "C2",
   "world.nature_weather.river": "C2",
@@ -12913,6 +13620,7 @@
   "world.professions.shopkeeper": "B1",
   "world.professions.tailor": "B1",
   "world.professions.teacher": "B1",
+  "world.professions.translator": "B2",
   "world.professions.writer": "B2",
   "world.safety.accident": "B1",
   "world.safety.alarm": "B1",
@@ -13021,6 +13729,7 @@
   "world.sports_fitness.sit_up": "B2",
   "world.sports_fitness.stretch": "B2",
   "world.sports_fitness.sweat": "B2",
+  "world.sports_fitness.swimming": "C1",
   "world.sports_fitness.team_sport": "B2",
   "world.sports_fitness.tennis": "B2",
   "world.sports_fitness.volleyball": "B2",
@@ -13031,7 +13740,9 @@
   "world.sports_fitness.yoga": "C1",
   "world.transport_travel.airplane": "B1",
   "world.transport_travel.airport": "B1",
+  "world.transport_travel.arrival": "C2",
   "world.transport_travel.bicycle": "B1",
+  "world.transport_travel.boat": "C2",
   "world.transport_travel.bus": "B1",
   "world.transport_travel.car": "B1",
   "world.transport_travel.driver": "B1",
@@ -13084,6 +13795,7 @@
   "world.transport_travel.fa_2252_a2": "C2",
   "world.transport_travel.fa_2253_a2": "C2",
   "world.transport_travel.fa_2254_a2": "C2",
+  "world.transport_travel.fuel": "C2",
   "world.transport_travel.harbor": "C2",
   "world.transport_travel.hotel": "C2",
   "world.transport_travel.map": "C2",
@@ -13094,6 +13806,8 @@
   "world.transport_travel.taxi": "C2",
   "world.transport_travel.ticket": "C2",
   "world.transport_travel.train": "C2",
+  "world.transport_travel.truck": "C2",
+  "world.transport_travel.wheel": "C2",
   "world.vehicles.airplane": "A2",
   "world.vehicles.ambulance_car": "A2",
   "world.vehicles.bicycle": "A2",
