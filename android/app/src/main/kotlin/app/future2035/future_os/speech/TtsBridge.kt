@@ -3,6 +3,7 @@ package app.future2035.future_os.speech
 import android.app.Activity
 import android.content.ActivityNotFoundException
 import android.content.Intent
+import android.media.AudioAttributes
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
@@ -33,6 +34,9 @@ class TtsBridge(private val activity: Activity, messenger: BinaryMessenger) {
     private val pending = mutableMapOf<String, MethodChannel.Result>()
     private var sequence = 0
 
+    /** Reading studio: report the word being spoken (`range` calls back to Dart). */
+    private var emitRanges = false
+
     init {
         channel.setMethodCallHandler { call, result ->
             when (call.method) {
@@ -45,6 +49,8 @@ class TtsBridge(private val activity: Activity, messenger: BinaryMessenger) {
                     pauseMs = (call.argument<Int>("pauseMs") ?: 700).coerceIn(0, 10_000).toLong(),
                     voiceName = call.argument<String>("voice"),
                     await = call.argument<Boolean>("await") == true,
+                    ranges = call.argument<Boolean>("ranges") == true,
+                    volume = (call.argument<Double>("volume") ?: 1.0).toFloat().coerceIn(0f, 1f),
                     result = result,
                 )
                 "stop" -> {
@@ -69,6 +75,15 @@ class TtsBridge(private val activity: Activity, messenger: BinaryMessenger) {
                     val set = try { engine?.availableLanguages ?: emptySet() } catch (e: Exception) { emptySet() }
                     result.success(set.map { it.toLanguageTag() }.distinct().sorted())
                 }
+                "segment" -> {
+                    // Word boundaries (ICU) for scripts written without spaces.
+                    val text = call.argument<String>("text").orEmpty()
+                    val tag = call.argument<String>("languageTag")
+                    Thread {
+                        val out = try { boundaries(text, tag) } catch (e: Exception) { IntArray(0) }
+                        main.post { result.success(out) }
+                    }.start()
+                }
                 "openSettings" -> result.success(openSettings())
                 else -> result.notImplemented()
             }
@@ -77,7 +92,7 @@ class TtsBridge(private val activity: Activity, messenger: BinaryMessenger) {
 
     private fun speak(
         text: String, tag: String?, rate: Float, pitch: Float, repeat: Int, pauseMs: Long,
-        voiceName: String?, await: Boolean, result: MethodChannel.Result,
+        voiceName: String?, await: Boolean, ranges: Boolean, volume: Float, result: MethodChannel.Result,
     ) {
         if (text.isBlank()) { result.success("empty"); return }
         withEngine { engine ->
@@ -101,6 +116,7 @@ class TtsBridge(private val activity: Activity, messenger: BinaryMessenger) {
                     engine.voice = v
                 }
             }
+            emitRanges = ranges
             engine.setSpeechRate(rate)
             engine.setPitch(pitch)
             // A new request replaces the old one; anyone waiting on it is told so.
@@ -108,12 +124,13 @@ class TtsBridge(private val activity: Activity, messenger: BinaryMessenger) {
             val run = ++sequence
             val clipped = text.take(TextToSpeech.getMaxSpeechInputLength())
             var lastId = "fos_${run}_0"
-            var code = engine.speak(clipped, TextToSpeech.QUEUE_FLUSH, Bundle(), lastId)
+            val params = Bundle().apply { putFloat(TextToSpeech.Engine.KEY_PARAM_VOLUME, volume) }
+            var code = engine.speak(clipped, TextToSpeech.QUEUE_FLUSH, params, lastId)
             for (i in 1 until repeat) {
                 if (code != TextToSpeech.SUCCESS) break
                 if (pauseMs > 0) engine.playSilentUtterance(pauseMs, TextToSpeech.QUEUE_ADD, "fos_gap_${run}_$i")
                 lastId = "fos_${run}_$i"
-                code = engine.speak(clipped, TextToSpeech.QUEUE_ADD, Bundle(), lastId)
+                code = engine.speak(clipped, TextToSpeech.QUEUE_ADD, params, lastId)
             }
             when {
                 code != TextToSpeech.SUCCESS -> result.success("unavailable")
@@ -121,6 +138,19 @@ class TtsBridge(private val activity: Activity, messenger: BinaryMessenger) {
                 else -> result.success("ok")
             }
         }
+    }
+
+    private fun boundaries(text: String, tag: String?): IntArray {
+        val locale = if (tag.isNullOrEmpty()) Locale.ROOT else Locale.forLanguageTag(tag)
+        val it = java.text.BreakIterator.getWordInstance(locale)
+        it.setText(text)
+        val list = ArrayList<Int>()
+        var b = it.first()
+        while (b != java.text.BreakIterator.DONE) {
+            list.add(b)
+            b = it.next()
+        }
+        return list.toIntArray()
     }
 
     private fun finish(id: String?, status: String) {
@@ -157,8 +187,19 @@ class TtsBridge(private val activity: Activity, messenger: BinaryMessenger) {
                 ready = status == TextToSpeech.SUCCESS
                 failed = !ready
                 if (failed) { tts?.shutdown(); tts = null }
+                // Speech attributes: the engine mixes with the nature sounds instead of replacing them.
+                tts?.setAudioAttributes(
+                    AudioAttributes.Builder()
+                        .setUsage(AudioAttributes.USAGE_MEDIA)
+                        .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
+                        .build()
+                )
                 tts?.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
                     override fun onStart(utteranceId: String?) {}
+                    override fun onRangeStart(utteranceId: String?, start: Int, end: Int, frame: Int) {
+                        if (!emitRanges) return
+                        main.post { channel.invokeMethod("range", mapOf("start" to start, "end" to end)) }
+                    }
                     override fun onDone(utteranceId: String?) = finish(utteranceId, "ok")
                     override fun onStop(utteranceId: String?, interrupted: Boolean) = finish(utteranceId, "stopped")
                     override fun onError(utteranceId: String?, errorCode: Int) = finish(utteranceId, "unavailable")

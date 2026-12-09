@@ -46,6 +46,7 @@ class DatabaseNewerThanAppException implements Exception {
     Milestones,
     CardMedia,
     NoteImages,
+    ReadingTexts,
   ],
 )
 class AppDatabase extends _$AppDatabase {
@@ -57,11 +58,11 @@ class AppDatabase extends _$AppDatabase {
   int get schemaVersion => currentSchemaVersion;
 
   /// Also read by the app start (upgrade snapshot) and by tool/check_data_safety.py.
-  static const int currentSchemaVersion = 11;
+  static const int currentSchemaVersion = 12;
 
   /// Tables introduced after schema v1, by version. Older backups lack them and
   /// restore them empty instead of being rejected.
-  static const tablesAddedIn = {'milestones': 3, 'card_media': 7, 'note_images': 8};
+  static const tablesAddedIn = {'milestones': 3, 'card_media': 7, 'note_images': 8, 'reading_texts': 12};
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
@@ -142,6 +143,13 @@ class AppDatabase extends _$AppDatabase {
         // v11: optional card colour per goal.
         await _addColumn(m, goals, goals.color);
       }
+      if (from < 12) {
+        // v12: reading studio texts. A new table; nothing existing is touched.
+        await _createTable(m, readingTexts);
+        await customStatement(
+          'CREATE INDEX IF NOT EXISTS idx_reading_texts_read ON reading_texts (last_read_at)',
+        );
+      }
     },
     beforeOpen: (details) async {
       await customStatement('PRAGMA foreign_keys = ON');
@@ -185,6 +193,7 @@ class AppDatabase extends _$AppDatabase {
       'CREATE INDEX IF NOT EXISTS idx_milestones_project ON milestones (project_id, due_at)',
       'CREATE INDEX IF NOT EXISTS idx_card_media_card ON card_media (card_id)',
       'CREATE INDEX IF NOT EXISTS idx_note_images_note ON note_images (note_id)',
+      'CREATE INDEX IF NOT EXISTS idx_reading_texts_read ON reading_texts (last_read_at)',
     ];
     for (final s in statements) {
       await customStatement(s);

@@ -12594,6 +12594,800 @@ class NoteImagesCompanion extends UpdateCompanion<NoteImage> {
   }
 }
 
+class $ReadingTextsTable extends ReadingTexts
+    with TableInfo<$ReadingTextsTable, ReadingTextRow> {
+  @override
+  final GeneratedDatabase attachedDatabase;
+  final String? _alias;
+  $ReadingTextsTable(this.attachedDatabase, [this._alias]);
+  static const VerificationMeta _createdAtMeta = const VerificationMeta(
+    'createdAt',
+  );
+  @override
+  late final GeneratedColumn<DateTime> createdAt = GeneratedColumn<DateTime>(
+    'created_at',
+    aliasedName,
+    false,
+    type: DriftSqlType.dateTime,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _updatedAtMeta = const VerificationMeta(
+    'updatedAt',
+  );
+  @override
+  late final GeneratedColumn<DateTime> updatedAt = GeneratedColumn<DateTime>(
+    'updated_at',
+    aliasedName,
+    false,
+    type: DriftSqlType.dateTime,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _idMeta = const VerificationMeta('id');
+  @override
+  late final GeneratedColumn<String> id = GeneratedColumn<String>(
+    'id',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _titleMeta = const VerificationMeta('title');
+  @override
+  late final GeneratedColumn<String> title = GeneratedColumn<String>(
+    'title',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+    defaultValue: const Constant(''),
+  );
+  static const VerificationMeta _bodyMeta = const VerificationMeta('body');
+  @override
+  late final GeneratedColumn<String> body = GeneratedColumn<String>(
+    'body',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+    defaultValue: const Constant(''),
+  );
+  static const VerificationMeta _charCountMeta = const VerificationMeta(
+    'charCount',
+  );
+  @override
+  late final GeneratedColumn<int> charCount = GeneratedColumn<int>(
+    'char_count',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: false,
+    defaultValue: const Constant(0),
+  );
+  static const VerificationMeta _languageMeta = const VerificationMeta(
+    'language',
+  );
+  @override
+  late final GeneratedColumn<String> language = GeneratedColumn<String>(
+    'language',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+    defaultValue: const Constant(''),
+  );
+  static const VerificationMeta _sourceMeta = const VerificationMeta('source');
+  @override
+  late final GeneratedColumn<String> source = GeneratedColumn<String>(
+    'source',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+    defaultValue: const Constant('paste'),
+  );
+  static const VerificationMeta _positionMeta = const VerificationMeta(
+    'position',
+  );
+  @override
+  late final GeneratedColumn<int> position = GeneratedColumn<int>(
+    'position',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: false,
+    defaultValue: const Constant(0),
+  );
+  static const VerificationMeta _furthestMeta = const VerificationMeta(
+    'furthest',
+  );
+  @override
+  late final GeneratedColumn<int> furthest = GeneratedColumn<int>(
+    'furthest',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: false,
+    defaultValue: const Constant(0),
+  );
+  static const VerificationMeta _bookmarksMeta = const VerificationMeta(
+    'bookmarks',
+  );
+  @override
+  late final GeneratedColumn<String> bookmarks = GeneratedColumn<String>(
+    'bookmarks',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+    defaultValue: const Constant('[]'),
+  );
+  static const VerificationMeta _chaptersMeta = const VerificationMeta(
+    'chapters',
+  );
+  @override
+  late final GeneratedColumn<String> chapters = GeneratedColumn<String>(
+    'chapters',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+    defaultValue: const Constant('[]'),
+  );
+  static const VerificationMeta _loopMeta = const VerificationMeta('loop');
+  @override
+  late final GeneratedColumn<String> loop = GeneratedColumn<String>(
+    'loop',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+    defaultValue: const Constant(''),
+  );
+  static const VerificationMeta _lastReadAtMeta = const VerificationMeta(
+    'lastReadAt',
+  );
+  @override
+  late final GeneratedColumn<DateTime> lastReadAt = GeneratedColumn<DateTime>(
+    'last_read_at',
+    aliasedName,
+    true,
+    type: DriftSqlType.dateTime,
+    requiredDuringInsert: false,
+  );
+  @override
+  List<GeneratedColumn> get $columns => [
+    createdAt,
+    updatedAt,
+    id,
+    title,
+    body,
+    charCount,
+    language,
+    source,
+    position,
+    furthest,
+    bookmarks,
+    chapters,
+    loop,
+    lastReadAt,
+  ];
+  @override
+  String get aliasedName => _alias ?? actualTableName;
+  @override
+  String get actualTableName => $name;
+  static const String $name = 'reading_texts';
+  @override
+  VerificationContext validateIntegrity(
+    Insertable<ReadingTextRow> instance, {
+    bool isInserting = false,
+  }) {
+    final context = VerificationContext();
+    final data = instance.toColumns(true);
+    if (data.containsKey('created_at')) {
+      context.handle(
+        _createdAtMeta,
+        createdAt.isAcceptableOrUnknown(data['created_at']!, _createdAtMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_createdAtMeta);
+    }
+    if (data.containsKey('updated_at')) {
+      context.handle(
+        _updatedAtMeta,
+        updatedAt.isAcceptableOrUnknown(data['updated_at']!, _updatedAtMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_updatedAtMeta);
+    }
+    if (data.containsKey('id')) {
+      context.handle(_idMeta, id.isAcceptableOrUnknown(data['id']!, _idMeta));
+    } else if (isInserting) {
+      context.missing(_idMeta);
+    }
+    if (data.containsKey('title')) {
+      context.handle(
+        _titleMeta,
+        title.isAcceptableOrUnknown(data['title']!, _titleMeta),
+      );
+    }
+    if (data.containsKey('body')) {
+      context.handle(
+        _bodyMeta,
+        body.isAcceptableOrUnknown(data['body']!, _bodyMeta),
+      );
+    }
+    if (data.containsKey('char_count')) {
+      context.handle(
+        _charCountMeta,
+        charCount.isAcceptableOrUnknown(data['char_count']!, _charCountMeta),
+      );
+    }
+    if (data.containsKey('language')) {
+      context.handle(
+        _languageMeta,
+        language.isAcceptableOrUnknown(data['language']!, _languageMeta),
+      );
+    }
+    if (data.containsKey('source')) {
+      context.handle(
+        _sourceMeta,
+        source.isAcceptableOrUnknown(data['source']!, _sourceMeta),
+      );
+    }
+    if (data.containsKey('position')) {
+      context.handle(
+        _positionMeta,
+        position.isAcceptableOrUnknown(data['position']!, _positionMeta),
+      );
+    }
+    if (data.containsKey('furthest')) {
+      context.handle(
+        _furthestMeta,
+        furthest.isAcceptableOrUnknown(data['furthest']!, _furthestMeta),
+      );
+    }
+    if (data.containsKey('bookmarks')) {
+      context.handle(
+        _bookmarksMeta,
+        bookmarks.isAcceptableOrUnknown(data['bookmarks']!, _bookmarksMeta),
+      );
+    }
+    if (data.containsKey('chapters')) {
+      context.handle(
+        _chaptersMeta,
+        chapters.isAcceptableOrUnknown(data['chapters']!, _chaptersMeta),
+      );
+    }
+    if (data.containsKey('loop')) {
+      context.handle(
+        _loopMeta,
+        loop.isAcceptableOrUnknown(data['loop']!, _loopMeta),
+      );
+    }
+    if (data.containsKey('last_read_at')) {
+      context.handle(
+        _lastReadAtMeta,
+        lastReadAt.isAcceptableOrUnknown(
+          data['last_read_at']!,
+          _lastReadAtMeta,
+        ),
+      );
+    }
+    return context;
+  }
+
+  @override
+  Set<GeneratedColumn> get $primaryKey => {id};
+  @override
+  ReadingTextRow map(Map<String, dynamic> data, {String? tablePrefix}) {
+    final effectivePrefix = tablePrefix != null ? '$tablePrefix.' : '';
+    return ReadingTextRow(
+      createdAt: attachedDatabase.typeMapping.read(
+        DriftSqlType.dateTime,
+        data['${effectivePrefix}created_at'],
+      )!,
+      updatedAt: attachedDatabase.typeMapping.read(
+        DriftSqlType.dateTime,
+        data['${effectivePrefix}updated_at'],
+      )!,
+      id: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}id'],
+      )!,
+      title: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}title'],
+      )!,
+      body: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}body'],
+      )!,
+      charCount: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}char_count'],
+      )!,
+      language: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}language'],
+      )!,
+      source: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}source'],
+      )!,
+      position: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}position'],
+      )!,
+      furthest: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}furthest'],
+      )!,
+      bookmarks: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}bookmarks'],
+      )!,
+      chapters: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}chapters'],
+      )!,
+      loop: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}loop'],
+      )!,
+      lastReadAt: attachedDatabase.typeMapping.read(
+        DriftSqlType.dateTime,
+        data['${effectivePrefix}last_read_at'],
+      ),
+    );
+  }
+
+  @override
+  $ReadingTextsTable createAlias(String alias) {
+    return $ReadingTextsTable(attachedDatabase, alias);
+  }
+}
+
+class ReadingTextRow extends DataClass implements Insertable<ReadingTextRow> {
+  final DateTime createdAt;
+  final DateTime updatedAt;
+  final String id;
+  final String title;
+  final String body;
+
+  /// Number of characters in [body] (so the library never loads big texts).
+  final int charCount;
+
+  /// BCP-47 tag of the text (detected or chosen), '' = not decided yet.
+  final String language;
+
+  /// Where it came from: paste, txt, md, pdf, docx, epub, srt.
+  final String source;
+
+  /// Character offset where reading stopped (auto-resume).
+  final int position;
+
+  /// Furthest character offset reached; with the length it gives the percent done.
+  final int furthest;
+
+  /// JSON list of bookmarked character offsets.
+  final String bookmarks;
+
+  /// JSON list of `[title, offset]` (book chapters); `[]` when none.
+  final String chapters;
+
+  /// A-B loop of the last session, `start,end` offsets or ''.
+  final String loop;
+  final DateTime? lastReadAt;
+  const ReadingTextRow({
+    required this.createdAt,
+    required this.updatedAt,
+    required this.id,
+    required this.title,
+    required this.body,
+    required this.charCount,
+    required this.language,
+    required this.source,
+    required this.position,
+    required this.furthest,
+    required this.bookmarks,
+    required this.chapters,
+    required this.loop,
+    this.lastReadAt,
+  });
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    map['created_at'] = Variable<DateTime>(createdAt);
+    map['updated_at'] = Variable<DateTime>(updatedAt);
+    map['id'] = Variable<String>(id);
+    map['title'] = Variable<String>(title);
+    map['body'] = Variable<String>(body);
+    map['char_count'] = Variable<int>(charCount);
+    map['language'] = Variable<String>(language);
+    map['source'] = Variable<String>(source);
+    map['position'] = Variable<int>(position);
+    map['furthest'] = Variable<int>(furthest);
+    map['bookmarks'] = Variable<String>(bookmarks);
+    map['chapters'] = Variable<String>(chapters);
+    map['loop'] = Variable<String>(loop);
+    if (!nullToAbsent || lastReadAt != null) {
+      map['last_read_at'] = Variable<DateTime>(lastReadAt);
+    }
+    return map;
+  }
+
+  ReadingTextsCompanion toCompanion(bool nullToAbsent) {
+    return ReadingTextsCompanion(
+      createdAt: Value(createdAt),
+      updatedAt: Value(updatedAt),
+      id: Value(id),
+      title: Value(title),
+      body: Value(body),
+      charCount: Value(charCount),
+      language: Value(language),
+      source: Value(source),
+      position: Value(position),
+      furthest: Value(furthest),
+      bookmarks: Value(bookmarks),
+      chapters: Value(chapters),
+      loop: Value(loop),
+      lastReadAt: lastReadAt == null && nullToAbsent
+          ? const Value.absent()
+          : Value(lastReadAt),
+    );
+  }
+
+  factory ReadingTextRow.fromJson(
+    Map<String, dynamic> json, {
+    ValueSerializer? serializer,
+  }) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return ReadingTextRow(
+      createdAt: serializer.fromJson<DateTime>(json['createdAt']),
+      updatedAt: serializer.fromJson<DateTime>(json['updatedAt']),
+      id: serializer.fromJson<String>(json['id']),
+      title: serializer.fromJson<String>(json['title']),
+      body: serializer.fromJson<String>(json['body']),
+      charCount: serializer.fromJson<int>(json['charCount']),
+      language: serializer.fromJson<String>(json['language']),
+      source: serializer.fromJson<String>(json['source']),
+      position: serializer.fromJson<int>(json['position']),
+      furthest: serializer.fromJson<int>(json['furthest']),
+      bookmarks: serializer.fromJson<String>(json['bookmarks']),
+      chapters: serializer.fromJson<String>(json['chapters']),
+      loop: serializer.fromJson<String>(json['loop']),
+      lastReadAt: serializer.fromJson<DateTime?>(json['lastReadAt']),
+    );
+  }
+  @override
+  Map<String, dynamic> toJson({ValueSerializer? serializer}) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return <String, dynamic>{
+      'createdAt': serializer.toJson<DateTime>(createdAt),
+      'updatedAt': serializer.toJson<DateTime>(updatedAt),
+      'id': serializer.toJson<String>(id),
+      'title': serializer.toJson<String>(title),
+      'body': serializer.toJson<String>(body),
+      'charCount': serializer.toJson<int>(charCount),
+      'language': serializer.toJson<String>(language),
+      'source': serializer.toJson<String>(source),
+      'position': serializer.toJson<int>(position),
+      'furthest': serializer.toJson<int>(furthest),
+      'bookmarks': serializer.toJson<String>(bookmarks),
+      'chapters': serializer.toJson<String>(chapters),
+      'loop': serializer.toJson<String>(loop),
+      'lastReadAt': serializer.toJson<DateTime?>(lastReadAt),
+    };
+  }
+
+  ReadingTextRow copyWith({
+    DateTime? createdAt,
+    DateTime? updatedAt,
+    String? id,
+    String? title,
+    String? body,
+    int? charCount,
+    String? language,
+    String? source,
+    int? position,
+    int? furthest,
+    String? bookmarks,
+    String? chapters,
+    String? loop,
+    Value<DateTime?> lastReadAt = const Value.absent(),
+  }) => ReadingTextRow(
+    createdAt: createdAt ?? this.createdAt,
+    updatedAt: updatedAt ?? this.updatedAt,
+    id: id ?? this.id,
+    title: title ?? this.title,
+    body: body ?? this.body,
+    charCount: charCount ?? this.charCount,
+    language: language ?? this.language,
+    source: source ?? this.source,
+    position: position ?? this.position,
+    furthest: furthest ?? this.furthest,
+    bookmarks: bookmarks ?? this.bookmarks,
+    chapters: chapters ?? this.chapters,
+    loop: loop ?? this.loop,
+    lastReadAt: lastReadAt.present ? lastReadAt.value : this.lastReadAt,
+  );
+  ReadingTextRow copyWithCompanion(ReadingTextsCompanion data) {
+    return ReadingTextRow(
+      createdAt: data.createdAt.present ? data.createdAt.value : this.createdAt,
+      updatedAt: data.updatedAt.present ? data.updatedAt.value : this.updatedAt,
+      id: data.id.present ? data.id.value : this.id,
+      title: data.title.present ? data.title.value : this.title,
+      body: data.body.present ? data.body.value : this.body,
+      charCount: data.charCount.present ? data.charCount.value : this.charCount,
+      language: data.language.present ? data.language.value : this.language,
+      source: data.source.present ? data.source.value : this.source,
+      position: data.position.present ? data.position.value : this.position,
+      furthest: data.furthest.present ? data.furthest.value : this.furthest,
+      bookmarks: data.bookmarks.present ? data.bookmarks.value : this.bookmarks,
+      chapters: data.chapters.present ? data.chapters.value : this.chapters,
+      loop: data.loop.present ? data.loop.value : this.loop,
+      lastReadAt: data.lastReadAt.present
+          ? data.lastReadAt.value
+          : this.lastReadAt,
+    );
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('ReadingTextRow(')
+          ..write('createdAt: $createdAt, ')
+          ..write('updatedAt: $updatedAt, ')
+          ..write('id: $id, ')
+          ..write('title: $title, ')
+          ..write('body: $body, ')
+          ..write('charCount: $charCount, ')
+          ..write('language: $language, ')
+          ..write('source: $source, ')
+          ..write('position: $position, ')
+          ..write('furthest: $furthest, ')
+          ..write('bookmarks: $bookmarks, ')
+          ..write('chapters: $chapters, ')
+          ..write('loop: $loop, ')
+          ..write('lastReadAt: $lastReadAt')
+          ..write(')'))
+        .toString();
+  }
+
+  @override
+  int get hashCode => Object.hash(
+    createdAt,
+    updatedAt,
+    id,
+    title,
+    body,
+    charCount,
+    language,
+    source,
+    position,
+    furthest,
+    bookmarks,
+    chapters,
+    loop,
+    lastReadAt,
+  );
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      (other is ReadingTextRow &&
+          other.createdAt == this.createdAt &&
+          other.updatedAt == this.updatedAt &&
+          other.id == this.id &&
+          other.title == this.title &&
+          other.body == this.body &&
+          other.charCount == this.charCount &&
+          other.language == this.language &&
+          other.source == this.source &&
+          other.position == this.position &&
+          other.furthest == this.furthest &&
+          other.bookmarks == this.bookmarks &&
+          other.chapters == this.chapters &&
+          other.loop == this.loop &&
+          other.lastReadAt == this.lastReadAt);
+}
+
+class ReadingTextsCompanion extends UpdateCompanion<ReadingTextRow> {
+  final Value<DateTime> createdAt;
+  final Value<DateTime> updatedAt;
+  final Value<String> id;
+  final Value<String> title;
+  final Value<String> body;
+  final Value<int> charCount;
+  final Value<String> language;
+  final Value<String> source;
+  final Value<int> position;
+  final Value<int> furthest;
+  final Value<String> bookmarks;
+  final Value<String> chapters;
+  final Value<String> loop;
+  final Value<DateTime?> lastReadAt;
+  final Value<int> rowid;
+  const ReadingTextsCompanion({
+    this.createdAt = const Value.absent(),
+    this.updatedAt = const Value.absent(),
+    this.id = const Value.absent(),
+    this.title = const Value.absent(),
+    this.body = const Value.absent(),
+    this.charCount = const Value.absent(),
+    this.language = const Value.absent(),
+    this.source = const Value.absent(),
+    this.position = const Value.absent(),
+    this.furthest = const Value.absent(),
+    this.bookmarks = const Value.absent(),
+    this.chapters = const Value.absent(),
+    this.loop = const Value.absent(),
+    this.lastReadAt = const Value.absent(),
+    this.rowid = const Value.absent(),
+  });
+  ReadingTextsCompanion.insert({
+    required DateTime createdAt,
+    required DateTime updatedAt,
+    required String id,
+    this.title = const Value.absent(),
+    this.body = const Value.absent(),
+    this.charCount = const Value.absent(),
+    this.language = const Value.absent(),
+    this.source = const Value.absent(),
+    this.position = const Value.absent(),
+    this.furthest = const Value.absent(),
+    this.bookmarks = const Value.absent(),
+    this.chapters = const Value.absent(),
+    this.loop = const Value.absent(),
+    this.lastReadAt = const Value.absent(),
+    this.rowid = const Value.absent(),
+  }) : createdAt = Value(createdAt),
+       updatedAt = Value(updatedAt),
+       id = Value(id);
+  static Insertable<ReadingTextRow> custom({
+    Expression<DateTime>? createdAt,
+    Expression<DateTime>? updatedAt,
+    Expression<String>? id,
+    Expression<String>? title,
+    Expression<String>? body,
+    Expression<int>? charCount,
+    Expression<String>? language,
+    Expression<String>? source,
+    Expression<int>? position,
+    Expression<int>? furthest,
+    Expression<String>? bookmarks,
+    Expression<String>? chapters,
+    Expression<String>? loop,
+    Expression<DateTime>? lastReadAt,
+    Expression<int>? rowid,
+  }) {
+    return RawValuesInsertable({
+      if (createdAt != null) 'created_at': createdAt,
+      if (updatedAt != null) 'updated_at': updatedAt,
+      if (id != null) 'id': id,
+      if (title != null) 'title': title,
+      if (body != null) 'body': body,
+      if (charCount != null) 'char_count': charCount,
+      if (language != null) 'language': language,
+      if (source != null) 'source': source,
+      if (position != null) 'position': position,
+      if (furthest != null) 'furthest': furthest,
+      if (bookmarks != null) 'bookmarks': bookmarks,
+      if (chapters != null) 'chapters': chapters,
+      if (loop != null) 'loop': loop,
+      if (lastReadAt != null) 'last_read_at': lastReadAt,
+      if (rowid != null) 'rowid': rowid,
+    });
+  }
+
+  ReadingTextsCompanion copyWith({
+    Value<DateTime>? createdAt,
+    Value<DateTime>? updatedAt,
+    Value<String>? id,
+    Value<String>? title,
+    Value<String>? body,
+    Value<int>? charCount,
+    Value<String>? language,
+    Value<String>? source,
+    Value<int>? position,
+    Value<int>? furthest,
+    Value<String>? bookmarks,
+    Value<String>? chapters,
+    Value<String>? loop,
+    Value<DateTime?>? lastReadAt,
+    Value<int>? rowid,
+  }) {
+    return ReadingTextsCompanion(
+      createdAt: createdAt ?? this.createdAt,
+      updatedAt: updatedAt ?? this.updatedAt,
+      id: id ?? this.id,
+      title: title ?? this.title,
+      body: body ?? this.body,
+      charCount: charCount ?? this.charCount,
+      language: language ?? this.language,
+      source: source ?? this.source,
+      position: position ?? this.position,
+      furthest: furthest ?? this.furthest,
+      bookmarks: bookmarks ?? this.bookmarks,
+      chapters: chapters ?? this.chapters,
+      loop: loop ?? this.loop,
+      lastReadAt: lastReadAt ?? this.lastReadAt,
+      rowid: rowid ?? this.rowid,
+    );
+  }
+
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    if (createdAt.present) {
+      map['created_at'] = Variable<DateTime>(createdAt.value);
+    }
+    if (updatedAt.present) {
+      map['updated_at'] = Variable<DateTime>(updatedAt.value);
+    }
+    if (id.present) {
+      map['id'] = Variable<String>(id.value);
+    }
+    if (title.present) {
+      map['title'] = Variable<String>(title.value);
+    }
+    if (body.present) {
+      map['body'] = Variable<String>(body.value);
+    }
+    if (charCount.present) {
+      map['char_count'] = Variable<int>(charCount.value);
+    }
+    if (language.present) {
+      map['language'] = Variable<String>(language.value);
+    }
+    if (source.present) {
+      map['source'] = Variable<String>(source.value);
+    }
+    if (position.present) {
+      map['position'] = Variable<int>(position.value);
+    }
+    if (furthest.present) {
+      map['furthest'] = Variable<int>(furthest.value);
+    }
+    if (bookmarks.present) {
+      map['bookmarks'] = Variable<String>(bookmarks.value);
+    }
+    if (chapters.present) {
+      map['chapters'] = Variable<String>(chapters.value);
+    }
+    if (loop.present) {
+      map['loop'] = Variable<String>(loop.value);
+    }
+    if (lastReadAt.present) {
+      map['last_read_at'] = Variable<DateTime>(lastReadAt.value);
+    }
+    if (rowid.present) {
+      map['rowid'] = Variable<int>(rowid.value);
+    }
+    return map;
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('ReadingTextsCompanion(')
+          ..write('createdAt: $createdAt, ')
+          ..write('updatedAt: $updatedAt, ')
+          ..write('id: $id, ')
+          ..write('title: $title, ')
+          ..write('body: $body, ')
+          ..write('charCount: $charCount, ')
+          ..write('language: $language, ')
+          ..write('source: $source, ')
+          ..write('position: $position, ')
+          ..write('furthest: $furthest, ')
+          ..write('bookmarks: $bookmarks, ')
+          ..write('chapters: $chapters, ')
+          ..write('loop: $loop, ')
+          ..write('lastReadAt: $lastReadAt, ')
+          ..write('rowid: $rowid')
+          ..write(')'))
+        .toString();
+  }
+}
+
 abstract class _$AppDatabase extends GeneratedDatabase {
   _$AppDatabase(QueryExecutor e) : super(e);
   $AppDatabaseManager get managers => $AppDatabaseManager(this);
@@ -12624,6 +13418,7 @@ abstract class _$AppDatabase extends GeneratedDatabase {
   late final $MilestonesTable milestones = $MilestonesTable(this);
   late final $CardMediaTable cardMedia = $CardMediaTable(this);
   late final $NoteImagesTable noteImages = $NoteImagesTable(this);
+  late final $ReadingTextsTable readingTexts = $ReadingTextsTable(this);
   @override
   Iterable<TableInfo<Table, Object?>> get allTables =>
       allSchemaEntities.whereType<TableInfo<Table, Object?>>();
@@ -12654,6 +13449,7 @@ abstract class _$AppDatabase extends GeneratedDatabase {
     milestones,
     cardMedia,
     noteImages,
+    readingTexts,
   ];
   @override
   StreamQueryUpdateRules get streamUpdateRules => const StreamQueryUpdateRules([
@@ -24202,6 +24998,388 @@ typedef $$NoteImagesTableProcessedTableManager =
       NoteImage,
       PrefetchHooks Function({bool noteId})
     >;
+typedef $$ReadingTextsTableCreateCompanionBuilder =
+    ReadingTextsCompanion Function({
+      required DateTime createdAt,
+      required DateTime updatedAt,
+      required String id,
+      Value<String> title,
+      Value<String> body,
+      Value<int> charCount,
+      Value<String> language,
+      Value<String> source,
+      Value<int> position,
+      Value<int> furthest,
+      Value<String> bookmarks,
+      Value<String> chapters,
+      Value<String> loop,
+      Value<DateTime?> lastReadAt,
+      Value<int> rowid,
+    });
+typedef $$ReadingTextsTableUpdateCompanionBuilder =
+    ReadingTextsCompanion Function({
+      Value<DateTime> createdAt,
+      Value<DateTime> updatedAt,
+      Value<String> id,
+      Value<String> title,
+      Value<String> body,
+      Value<int> charCount,
+      Value<String> language,
+      Value<String> source,
+      Value<int> position,
+      Value<int> furthest,
+      Value<String> bookmarks,
+      Value<String> chapters,
+      Value<String> loop,
+      Value<DateTime?> lastReadAt,
+      Value<int> rowid,
+    });
+
+class $$ReadingTextsTableFilterComposer
+    extends Composer<_$AppDatabase, $ReadingTextsTable> {
+  $$ReadingTextsTableFilterComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnFilters<DateTime> get createdAt => $composableBuilder(
+    column: $table.createdAt,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<DateTime> get updatedAt => $composableBuilder(
+    column: $table.updatedAt,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get id => $composableBuilder(
+    column: $table.id,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get title => $composableBuilder(
+    column: $table.title,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get body => $composableBuilder(
+    column: $table.body,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get charCount => $composableBuilder(
+    column: $table.charCount,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get language => $composableBuilder(
+    column: $table.language,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get source => $composableBuilder(
+    column: $table.source,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get position => $composableBuilder(
+    column: $table.position,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get furthest => $composableBuilder(
+    column: $table.furthest,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get bookmarks => $composableBuilder(
+    column: $table.bookmarks,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get chapters => $composableBuilder(
+    column: $table.chapters,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get loop => $composableBuilder(
+    column: $table.loop,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<DateTime> get lastReadAt => $composableBuilder(
+    column: $table.lastReadAt,
+    builder: (column) => ColumnFilters(column),
+  );
+}
+
+class $$ReadingTextsTableOrderingComposer
+    extends Composer<_$AppDatabase, $ReadingTextsTable> {
+  $$ReadingTextsTableOrderingComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnOrderings<DateTime> get createdAt => $composableBuilder(
+    column: $table.createdAt,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<DateTime> get updatedAt => $composableBuilder(
+    column: $table.updatedAt,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get id => $composableBuilder(
+    column: $table.id,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get title => $composableBuilder(
+    column: $table.title,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get body => $composableBuilder(
+    column: $table.body,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get charCount => $composableBuilder(
+    column: $table.charCount,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get language => $composableBuilder(
+    column: $table.language,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get source => $composableBuilder(
+    column: $table.source,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get position => $composableBuilder(
+    column: $table.position,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get furthest => $composableBuilder(
+    column: $table.furthest,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get bookmarks => $composableBuilder(
+    column: $table.bookmarks,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get chapters => $composableBuilder(
+    column: $table.chapters,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get loop => $composableBuilder(
+    column: $table.loop,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<DateTime> get lastReadAt => $composableBuilder(
+    column: $table.lastReadAt,
+    builder: (column) => ColumnOrderings(column),
+  );
+}
+
+class $$ReadingTextsTableAnnotationComposer
+    extends Composer<_$AppDatabase, $ReadingTextsTable> {
+  $$ReadingTextsTableAnnotationComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  GeneratedColumn<DateTime> get createdAt =>
+      $composableBuilder(column: $table.createdAt, builder: (column) => column);
+
+  GeneratedColumn<DateTime> get updatedAt =>
+      $composableBuilder(column: $table.updatedAt, builder: (column) => column);
+
+  GeneratedColumn<String> get id =>
+      $composableBuilder(column: $table.id, builder: (column) => column);
+
+  GeneratedColumn<String> get title =>
+      $composableBuilder(column: $table.title, builder: (column) => column);
+
+  GeneratedColumn<String> get body =>
+      $composableBuilder(column: $table.body, builder: (column) => column);
+
+  GeneratedColumn<int> get charCount =>
+      $composableBuilder(column: $table.charCount, builder: (column) => column);
+
+  GeneratedColumn<String> get language =>
+      $composableBuilder(column: $table.language, builder: (column) => column);
+
+  GeneratedColumn<String> get source =>
+      $composableBuilder(column: $table.source, builder: (column) => column);
+
+  GeneratedColumn<int> get position =>
+      $composableBuilder(column: $table.position, builder: (column) => column);
+
+  GeneratedColumn<int> get furthest =>
+      $composableBuilder(column: $table.furthest, builder: (column) => column);
+
+  GeneratedColumn<String> get bookmarks =>
+      $composableBuilder(column: $table.bookmarks, builder: (column) => column);
+
+  GeneratedColumn<String> get chapters =>
+      $composableBuilder(column: $table.chapters, builder: (column) => column);
+
+  GeneratedColumn<String> get loop =>
+      $composableBuilder(column: $table.loop, builder: (column) => column);
+
+  GeneratedColumn<DateTime> get lastReadAt => $composableBuilder(
+    column: $table.lastReadAt,
+    builder: (column) => column,
+  );
+}
+
+class $$ReadingTextsTableTableManager
+    extends
+        RootTableManager<
+          _$AppDatabase,
+          $ReadingTextsTable,
+          ReadingTextRow,
+          $$ReadingTextsTableFilterComposer,
+          $$ReadingTextsTableOrderingComposer,
+          $$ReadingTextsTableAnnotationComposer,
+          $$ReadingTextsTableCreateCompanionBuilder,
+          $$ReadingTextsTableUpdateCompanionBuilder,
+          (
+            ReadingTextRow,
+            BaseReferences<_$AppDatabase, $ReadingTextsTable, ReadingTextRow>,
+          ),
+          ReadingTextRow,
+          PrefetchHooks Function()
+        > {
+  $$ReadingTextsTableTableManager(_$AppDatabase db, $ReadingTextsTable table)
+    : super(
+        TableManagerState(
+          db: db,
+          table: table,
+          createFilteringComposer: () =>
+              $$ReadingTextsTableFilterComposer($db: db, $table: table),
+          createOrderingComposer: () =>
+              $$ReadingTextsTableOrderingComposer($db: db, $table: table),
+          createComputedFieldComposer: () =>
+              $$ReadingTextsTableAnnotationComposer($db: db, $table: table),
+          updateCompanionCallback:
+              ({
+                Value<DateTime> createdAt = const Value.absent(),
+                Value<DateTime> updatedAt = const Value.absent(),
+                Value<String> id = const Value.absent(),
+                Value<String> title = const Value.absent(),
+                Value<String> body = const Value.absent(),
+                Value<int> charCount = const Value.absent(),
+                Value<String> language = const Value.absent(),
+                Value<String> source = const Value.absent(),
+                Value<int> position = const Value.absent(),
+                Value<int> furthest = const Value.absent(),
+                Value<String> bookmarks = const Value.absent(),
+                Value<String> chapters = const Value.absent(),
+                Value<String> loop = const Value.absent(),
+                Value<DateTime?> lastReadAt = const Value.absent(),
+                Value<int> rowid = const Value.absent(),
+              }) => ReadingTextsCompanion(
+                createdAt: createdAt,
+                updatedAt: updatedAt,
+                id: id,
+                title: title,
+                body: body,
+                charCount: charCount,
+                language: language,
+                source: source,
+                position: position,
+                furthest: furthest,
+                bookmarks: bookmarks,
+                chapters: chapters,
+                loop: loop,
+                lastReadAt: lastReadAt,
+                rowid: rowid,
+              ),
+          createCompanionCallback:
+              ({
+                required DateTime createdAt,
+                required DateTime updatedAt,
+                required String id,
+                Value<String> title = const Value.absent(),
+                Value<String> body = const Value.absent(),
+                Value<int> charCount = const Value.absent(),
+                Value<String> language = const Value.absent(),
+                Value<String> source = const Value.absent(),
+                Value<int> position = const Value.absent(),
+                Value<int> furthest = const Value.absent(),
+                Value<String> bookmarks = const Value.absent(),
+                Value<String> chapters = const Value.absent(),
+                Value<String> loop = const Value.absent(),
+                Value<DateTime?> lastReadAt = const Value.absent(),
+                Value<int> rowid = const Value.absent(),
+              }) => ReadingTextsCompanion.insert(
+                createdAt: createdAt,
+                updatedAt: updatedAt,
+                id: id,
+                title: title,
+                body: body,
+                charCount: charCount,
+                language: language,
+                source: source,
+                position: position,
+                furthest: furthest,
+                bookmarks: bookmarks,
+                chapters: chapters,
+                loop: loop,
+                lastReadAt: lastReadAt,
+                rowid: rowid,
+              ),
+          withReferenceMapper: (p0) => p0
+              .map(
+                (e) => (
+                  e.readTable<$ReadingTextsTable, ReadingTextRow>(table),
+                  BaseReferences<
+                    _$AppDatabase,
+                    $ReadingTextsTable,
+                    ReadingTextRow
+                  >(db, table, e),
+                ),
+              )
+              .toList(),
+          prefetchHooksCallback: null,
+        ),
+      );
+}
+
+typedef $$ReadingTextsTableProcessedTableManager =
+    ProcessedTableManager<
+      _$AppDatabase,
+      $ReadingTextsTable,
+      ReadingTextRow,
+      $$ReadingTextsTableFilterComposer,
+      $$ReadingTextsTableOrderingComposer,
+      $$ReadingTextsTableAnnotationComposer,
+      $$ReadingTextsTableCreateCompanionBuilder,
+      $$ReadingTextsTableUpdateCompanionBuilder,
+      (
+        ReadingTextRow,
+        BaseReferences<_$AppDatabase, $ReadingTextsTable, ReadingTextRow>,
+      ),
+      ReadingTextRow,
+      PrefetchHooks Function()
+    >;
 
 class $AppDatabaseManager {
   final _$AppDatabase _db;
@@ -24256,4 +25434,6 @@ class $AppDatabaseManager {
       $$CardMediaTableTableManager(_db, _db.cardMedia);
   $$NoteImagesTableTableManager get noteImages =>
       $$NoteImagesTableTableManager(_db, _db.noteImages);
+  $$ReadingTextsTableTableManager get readingTexts =>
+      $$ReadingTextsTableTableManager(_db, _db.readingTexts);
 }
