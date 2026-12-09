@@ -46,7 +46,6 @@
   "home.appliances.bg_1511_a2": "آلة قهوة منزلية",
   "home.appliances.bg_1512_a2": "تلفاز عن بعد",
   "home.appliances.bg_1513_a2": "مقبس حائط",
-  "home.appliances.bg_1514_a2": "مصباح موفر",
   "home.appliances.bg_1515_a2": "غلاية كهربائية",
   "home.appliances.bg_1516_a2": "عصارة",
   "home.appliances.bg_2380_a2": "غلاية كهربائية",
@@ -335,7 +334,6 @@
   "home.living.bg_1502_a2": "أرضية خشبية دافئة",
   "home.living.bg_1503_a2": "أثاث منفصل",
   "home.living.bg_1504_a2": "وسادة أريكة زخرفية",
-  "home.living.bg_1505_a2": "ستارة القاعة",
   "home.living.carpet": "سجادة",
   "home.living.chair": "كرسي",
   "home.living.door": "باب",
@@ -465,7 +463,6 @@
   "life.clothing.bg_5963_a1": "قميص يومي قصير",
   "life.clothing.bg_5964_a1": "قميص رياضي",
   "life.clothing.bg_5965_a1": "ملابس يومية",
-  "life.clothing.bg_5966_a1": "سترة دافئة ناعمة",
   "life.clothing.bg_5967_a1": "قميص فضفاض خفيف",
   "life.clothing.bg_6030_a2": "سترة صوف سميكة",
   "life.clothing.bg_6031_a2": "وشاح صوف ناعم",
@@ -589,7 +586,6 @@
   "life.food_drink.bg_0848_a1": "لحم",
   "life.food_drink.bg_0849_a1": "دجاج",
   "life.food_drink.bg_0850_a1": "سمك",
-  "life.food_drink.bg_0851_a1": "شوربة",
   "life.food_drink.bg_0918_a2": "زبدة",
   "life.food_drink.bg_0919_a2": "زبادي",
   "life.food_drink.bg_0920_a2": "عسل",
@@ -753,7 +749,6 @@
   "life.spices_grains.bg_0864_a1": "نعناع",
   "life.spices_grains.bg_0930_a2": "كمون",
   "life.spices_grains.bg_0931_a2": "قرفة مطحونة",
-  "life.spices_grains.bg_0932_a2": "عدس بري",
   "life.spices_grains.bg_0933_a2": "بذرة سمسم",
   "life.spices_grains.bg_0934_a2": "برغل ناعم",
   "life.spices_grains.bg_0935_a2": "بذور الشوفان",
@@ -774,7 +769,6 @@
   "life.spices_grains.bg_5949_a1": "فاصوليا بيضاء جافة",
   "life.spices_grains.bg_5950_a1": "حقول حبوب ذهبية",
   "life.spices_grains.bg_5951_a1": "بذور بطيخ حلوة",
-  "life.spices_grains.bg_5952_a1": "أوراق نعناع طازجة",
   "life.spices_grains.bg_5953_a1": "ملح بحر طبيعي",
   "life.spices_grains.bg_5954_a1": "سكر قصب طبيعي",
   "life.spices_grains.bg_6018_a2": "كمون مطحون",
@@ -1350,7 +1344,6 @@
   "v_bg_01721": "قل هذا أولاً",
   "v_bg_01722": "سعيد برؤيتك",
   "v_bg_01723": "نلتقي قريبًا",
-  "v_bg_01724": "مناخ محلي",
   "v_bg_01725": "موسم الربيع",
   "v_bg_01726": "موسم الخريف",
   "v_bg_01727": "شلال",
@@ -2352,11 +2345,6 @@
    "ar": "مقبس حائط",
    "en": "wall socket",
    "hi": "दीवार सॉकेट"
-  },
-  "home.appliances.bg_1514_a2": {
-   "ar": "مصباح موفر",
-   "en": "energy saving bulb",
-   "hi": "कम बिजली बल्ब"
   },
   "home.appliances.bg_1515_a2": {
    "ar": "غلاية كهربائية",
@@ -3463,11 +3451,6 @@
    "en": "sofa back cushion",
    "hi": "सजावटी पीठ तकिया"
   },
-  "home.living.bg_1505_a2": {
-   "ar": "ستارة القاعة",
-   "en": "hall curtain",
-   "hi": "कक्ष का पर्दा"
-  },
   "life.body_health.bg_0298": {
    "ar": "طبيب",
    "en": "doctor",
@@ -3952,11 +3935,6 @@
    "en": "daily clothes",
    "hi": "रोजाना के कपड़े"
   },
-  "life.clothing.bg_5966_a1": {
-   "ar": "سترة دافئة ناعمة",
-   "en": "warm soft sweater",
-   "hi": "गर्म मुलायम स्वेटर"
-  },
   "life.clothing.bg_5967_a1": {
    "ar": "قميص فضفاض خفيف",
    "en": "light loose shirt",
@@ -4361,11 +4339,6 @@
    "ar": "سمك",
    "en": "fish",
    "hi": "मछली"
-  },
-  "life.food_drink.bg_0851_a1": {
-   "ar": "شوربة",
-   "en": "soup",
-   "hi": "सूप"
   },
   "life.food_drink.bg_0918_a2": {
    "ar": "زبدة",
@@ -4952,11 +4925,6 @@
    "en": "ground cinnamon",
    "hi": "पिसी दालचीनी"
   },
-  "life.spices_grains.bg_0932_a2": {
-   "ar": "عدس بري",
-   "en": "wild lentil",
-   "hi": "जंगली मसूर"
-  },
   "life.spices_grains.bg_0933_a2": {
    "ar": "بذرة سمسم",
    "en": "sesame seed",
@@ -5056,11 +5024,6 @@
    "ar": "بذور بطيخ حلوة",
    "en": "sweet watermelon seeds",
    "hi": "मीठे तरबूज बीज"
-  },
-  "life.spices_grains.bg_5952_a1": {
-   "ar": "أوراق نعناع طازجة",
-   "en": "fresh mint leaves",
-   "hi": "ताजा पुदीना पत्ते"
   },
   "life.spices_grains.bg_5953_a1": {
    "ar": "ملح بحر طبيعي",
@@ -7349,11 +7312,6 @@
    "ar": "نلتقي قريبًا",
    "en": "see you soon",
    "hi": "जल्द मिलेंगे"
-  },
-  "v_bg_01724": {
-   "ar": "مناخ محلي",
-   "en": "local climate",
-   "hi": "स्थानीय जलवायु"
   },
   "v_bg_01725": {
    "ar": "موسم الربيع",
@@ -10417,7 +10375,6 @@
   "home.appliances.bg_1511_a2": "домашна кафемашина кухня",
   "home.appliances.bg_1512_a2": "дистанционно телевизор дом",
   "home.appliances.bg_1513_a2": "стенен контакт ток",
-  "home.appliances.bg_1514_a2": "икономична лед крушка",
   "home.appliances.bg_1515_a2": "електрическа кана чай",
   "home.appliances.bg_1516_a2": "сокоизстисквачка пресни плодове",
   "home.appliances.bg_2380_a2": "електрическа кана за чай",
@@ -10702,6 +10659,7 @@
   "home.decor_light.ornament": "украшение",
   "home.decor_light.painting": "картина",
   "home.decor_light.picture_frame": "рамка за снимка",
+  "home.decor_light.rug": "пътека",
   "home.decor_light.shade": "абажур",
   "home.decor_light.shadow": "сянка",
   "home.decor_light.sunlight": "слънчева светлина",
@@ -11011,7 +10969,6 @@
   "home.living.bg_1502_a2": "топъл дървен под",
   "home.living.bg_1503_a2": "отделни мебели дом",
   "home.living.bg_1504_a2": "декоративна възглавница диван",
-  "home.living.bg_1505_a2": "лека завеса хол",
   "home.living.carpet": "килим",
   "home.living.chair": "стол",
   "home.living.curtain": "завеса",
@@ -11256,7 +11213,6 @@
   "life.clothing.bg_5963_a1": "къса ежедневна пола облекло",
   "life.clothing.bg_5964_a1": "удобна спортна тениска облекло",
   "life.clothing.bg_5965_a1": "удобни ежедневни дрехи гардероб",
-  "life.clothing.bg_5966_a1": "топъл мек пуловер облекло",
   "life.clothing.bg_5967_a1": "лека свободна риза облекло",
   "life.clothing.bg_6030_a2": "дебел вълнен пуловер облекло",
   "life.clothing.bg_6031_a2": "мек вълнен шал аксесоар",
@@ -11704,7 +11660,6 @@
   "life.food_drink.bg_0848_a1": "печено месо",
   "life.food_drink.bg_0849_a1": "пилешки гърди",
   "life.food_drink.bg_0850_a1": "прясна риба",
-  "life.food_drink.bg_0851_a1": "гореща супа",
   "life.food_drink.bg_0918_a2": "натурално масло",
   "life.food_drink.bg_0919_a2": "натурално кисело мляко",
   "life.food_drink.bg_0920_a2": "цветен мед",
@@ -12410,7 +12365,6 @@
   "life.spices_grains.bg_0864_a1": "листа мента",
   "life.spices_grains.bg_0930_a2": "смлян кимион",
   "life.spices_grains.bg_0931_a2": "смляна канела",
-  "life.spices_grains.bg_0932_a2": "дива мащерка",
   "life.spices_grains.bg_0933_a2": "сусамово семе",
   "life.spices_grains.bg_0934_a2": "фин булгур",
   "life.spices_grains.bg_0935_a2": "овесени ядки",
@@ -12431,7 +12385,6 @@
   "life.spices_grains.bg_5949_a1": "сух бял боб бобови",
   "life.spices_grains.bg_5950_a1": "златни житни класове нива",
   "life.spices_grains.bg_5951_a1": "сладки царевични зърна семе",
-  "life.spices_grains.bg_5952_a1": "пресни листа мента листни",
   "life.spices_grains.bg_5953_a1": "натурална морска сол подправка",
   "life.spices_grains.bg_5954_a1": "натурална тръстикова захар продукт",
   "life.spices_grains.bg_6018_a2": "ароматен смлян кимион подправка",
@@ -14444,6 +14397,7 @@
   "study.school.library": "библиотека",
   "study.school.notebook": "тетрадка",
   "study.school.page": "страница",
+  "study.school.pen": "химикал",
   "study.school.pencil": "молив",
   "study.school.principal": "директор",
   "study.school.research": "научно изследване",
@@ -14825,7 +14779,6 @@
   "v_bg_01721": "първо кажем това",
   "v_bg_01722": "много се радвам видя отново",
   "v_bg_01723": "скоро пак ще видим",
-  "v_bg_01724": "умерен местен климат",
   "v_bg_01725": "цъфтящ пролетен сезон",
   "v_bg_01726": "златист есенен сезон",
   "v_bg_01727": "природен планински водопад",
@@ -15786,7 +15739,6 @@
   "v_bg_03326": "да абсолютно вярно разбира нов",
   "v_bg_03331": "сърдечни благодарности вас всички нов",
   "v_bg_03332": "ярки слънчеви лъчи небе нов",
-  "v_bg_03335": "хладни дъждовни капки въздух нов",
   "v_bg_03337": "мек топъл бриз вятър",
   "v_bg_03342": "днешното време навън нов",
   "v_bg_03344": "ярка нощна звезда небе нов",
@@ -16305,7 +16257,6 @@
   "v_bg_04133": "червена чиста мед нов",
   "v_bg_04134": "здрав тъкан плат нов",
   "v_bg_04135": "официална данъчна фактура магазин",
-  "v_bg_04137": "малък хранителен магазин квартал",
   "v_bg_04138": "редовен клиент магазин квартал",
   "v_bg_04139": "каса плащане магазин ден",
   "v_bg_04140": "намалена сезонна цена нов",
@@ -16378,7 +16329,6 @@
   "v_bg_04236": "прясна зеленчукова салата нов",
   "v_bg_04246": "печени сусамови семена нов",
   "v_bg_04247": "ситен булгур зърно нов",
-  "v_bg_04252": "различни кухненски подправки нов",
   "v_bg_04253": "сладък смлян червен пипер",
   "v_bg_04265": "леки обувки бягане нов",
   "v_bg_04267": "изразителни черти лице нов",
@@ -16518,7 +16468,6 @@
   "v_bg_04621": "знам добре истината случая",
   "v_bg_04631": "изучавам постепенно български език нов",
   "v_bg_04632": "точно преди всичко нов",
-  "v_bg_04633": "точно след всичко нов",
   "v_bg_04635": "подобно пример текст нов",
   "v_bg_04637": "също този начин нов",
   "v_bg_04639": "малко по-малко по-рано нов",
@@ -17921,7 +17870,6 @@
   "world.plants_trees.grass": "трева",
   "world.plants_trees.grow": "растя",
   "world.plants_trees.leaf": "лист",
-  "world.plants_trees.mango_tree": "манго",
   "world.plants_trees.moss": "мъх",
   "world.plants_trees.oak": "дъб",
   "world.plants_trees.olive_tree": "маслина",
@@ -18317,7 +18265,6 @@
   "home.appliances.bg_1511_a2": "B2",
   "home.appliances.bg_1512_a2": "B2",
   "home.appliances.bg_1513_a2": "B2",
-  "home.appliances.bg_1514_a2": "B2",
   "home.appliances.bg_1515_a2": "B2",
   "home.appliances.bg_1516_a2": "B2",
   "home.appliances.bg_2380_a2": "B2",
@@ -18602,6 +18549,7 @@
   "home.decor_light.ornament": "B1",
   "home.decor_light.painting": "B1",
   "home.decor_light.picture_frame": "B2",
+  "home.decor_light.rug": "B2",
   "home.decor_light.shade": "B2",
   "home.decor_light.shadow": "B2",
   "home.decor_light.sunlight": "B2",
@@ -18911,7 +18859,6 @@
   "home.living.bg_1502_a2": "B2",
   "home.living.bg_1503_a2": "B2",
   "home.living.bg_1504_a2": "B2",
-  "home.living.bg_1505_a2": "B2",
   "home.living.carpet": "A1",
   "home.living.chair": "A1",
   "home.living.curtain": "B2",
@@ -19156,7 +19103,6 @@
   "life.clothing.bg_5963_a1": "B2",
   "life.clothing.bg_5964_a1": "B2",
   "life.clothing.bg_5965_a1": "B2",
-  "life.clothing.bg_5966_a1": "B2",
   "life.clothing.bg_5967_a1": "B2",
   "life.clothing.bg_6030_a2": "B2",
   "life.clothing.bg_6031_a2": "B2",
@@ -19604,7 +19550,6 @@
   "life.food_drink.bg_0848_a1": "A2",
   "life.food_drink.bg_0849_a1": "A2",
   "life.food_drink.bg_0850_a1": "A2",
-  "life.food_drink.bg_0851_a1": "A2",
   "life.food_drink.bg_0918_a2": "A2",
   "life.food_drink.bg_0919_a2": "A2",
   "life.food_drink.bg_0920_a2": "A2",
@@ -20310,7 +20255,6 @@
   "life.spices_grains.bg_0864_a1": "B1",
   "life.spices_grains.bg_0930_a2": "B1",
   "life.spices_grains.bg_0931_a2": "B1",
-  "life.spices_grains.bg_0932_a2": "B2",
   "life.spices_grains.bg_0933_a2": "B2",
   "life.spices_grains.bg_0934_a2": "B2",
   "life.spices_grains.bg_0935_a2": "B2",
@@ -20331,7 +20275,6 @@
   "life.spices_grains.bg_5949_a1": "B2",
   "life.spices_grains.bg_5950_a1": "B2",
   "life.spices_grains.bg_5951_a1": "B2",
-  "life.spices_grains.bg_5952_a1": "B2",
   "life.spices_grains.bg_5953_a1": "B2",
   "life.spices_grains.bg_5954_a1": "B2",
   "life.spices_grains.bg_6018_a2": "B2",
@@ -22344,6 +22287,7 @@
   "study.school.library": "B2",
   "study.school.notebook": "A1",
   "study.school.page": "A2",
+  "study.school.pen": "B2",
   "study.school.pencil": "A2",
   "study.school.principal": "B2",
   "study.school.research": "B1",
@@ -22725,7 +22669,6 @@
   "v_bg_01721": "B1",
   "v_bg_01722": "B1",
   "v_bg_01723": "B1",
-  "v_bg_01724": "B1",
   "v_bg_01725": "B1",
   "v_bg_01726": "B1",
   "v_bg_01727": "B1",
@@ -23686,7 +23629,6 @@
   "v_bg_03326": "B1",
   "v_bg_03331": "B1",
   "v_bg_03332": "B1",
-  "v_bg_03335": "B1",
   "v_bg_03337": "B1",
   "v_bg_03342": "B1",
   "v_bg_03344": "B1",
@@ -24205,7 +24147,6 @@
   "v_bg_04133": "B1",
   "v_bg_04134": "B1",
   "v_bg_04135": "B1",
-  "v_bg_04137": "B1",
   "v_bg_04138": "B1",
   "v_bg_04139": "B1",
   "v_bg_04140": "B1",
@@ -24278,7 +24219,6 @@
   "v_bg_04236": "B1",
   "v_bg_04246": "B1",
   "v_bg_04247": "B1",
-  "v_bg_04252": "B1",
   "v_bg_04253": "B1",
   "v_bg_04265": "B1",
   "v_bg_04267": "B1",
@@ -24418,7 +24358,6 @@
   "v_bg_04621": "B1",
   "v_bg_04631": "B1",
   "v_bg_04632": "B1",
-  "v_bg_04633": "B1",
   "v_bg_04635": "B1",
   "v_bg_04637": "B1",
   "v_bg_04639": "B1",
@@ -25821,7 +25760,6 @@
   "world.plants_trees.grass": "B1",
   "world.plants_trees.grow": "B1",
   "world.plants_trees.leaf": "B1",
-  "world.plants_trees.mango_tree": "B1",
   "world.plants_trees.moss": "B2",
   "world.plants_trees.oak": "B2",
   "world.plants_trees.olive_tree": "B2",
@@ -26234,8 +26172,8 @@
   "world.workplace_tools": "Работно място и оборудване"
  },
  "qa": {
-  "checked": 920,
-  "flagged": 293
+  "checked": 960,
+  "flagged": 305
  },
  "scale": "CEFR",
  "tier": 2
