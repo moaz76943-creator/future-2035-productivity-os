@@ -781,6 +781,7 @@
   "study.core_verbs.ro_1172_a2": "أخذ القلم",
   "study.core_verbs.ro_1173_a2": "مساعدة صديق",
   "study.core_verbs.ro_1174_a2": "انتظار الحافلة",
+  "study.core_verbs.ro_1234_b1": "أفكر بعمق",
   "study.core_verbs.ro_1235_b1": "تذكر الاجتماع",
   "study.core_verbs.ro_1236_b1": "نسيان المفتاح",
   "study.core_verbs.ro_1237_b1": "شرح الفكرة",
@@ -914,6 +915,91 @@
   "study.numbers_time.ro_1223_b1": "ثانية واحدة",
   "study.numbers_time.ro_1224_b1": "فترة المساء",
   "study.numbers_time.ro_1225_b1": "منتصف الليل",
+  "study.numbers_time.ro_1226_b1": "تقويم سنوي",
+  "study.numbers_time.ro_1227_b1": "موعد محدد",
+  "study.numbers_time.ro_1228_b1": "عطلة نهاية الأسبوع",
+  "study.numbers_time.ro_1229_b1": "في أي وقت",
+  "study.numbers_time.ro_1231_b1": "مبكر جدا",
+  "study.numbers_time.ro_1953_a1": "ساعة الصباح الباكر",
+  "study.numbers_time.ro_1954_a1": "يوم عطلة",
+  "study.numbers_time.ro_6352_a2": "فترة صباح مشرقة",
+  "study.office_tech.ro_0374_a1": "حاسوب",
+  "study.office_tech.ro_0375_a1": "هاتف",
+  "study.office_tech.ro_0376_a1": "شاشة",
+  "study.office_tech.ro_0377_a1": "لوحة مفاتيح",
+  "study.office_tech.ro_0378_a1": "فأرة",
+  "study.office_tech.ro_0379_a1": "إنترنت",
+  "study.office_tech.ro_0380_a1": "مكتب",
+  "study.office_tech.ro_0381_a1": "ملف",
+  "study.office_tech.ro_0382_a1": "رسالة",
+  "study.office_tech.ro_0383_a1": "ورقة",
+  "study.office_tech.ro_0384_a1": "طابعة",
+  "study.office_tech.ro_0439_a2": "حاسوب محمول",
+  "study.office_tech.ro_0440_a2": "جهاز لوحي",
+  "study.office_tech.ro_0441_a2": "شاحن",
+  "study.office_tech.ro_0442_a2": "بطارية",
+  "study.office_tech.ro_0443_a2": "سماعات",
+  "study.office_tech.ro_0445_a2": "كلمة المرور",
+  "study.office_tech.ro_0446_a2": "مجلد",
+  "study.office_tech.ro_0447_a2": "تطبيق",
+  "study.office_tech.ro_0448_a2": "بريد إلكتروني",
+  "study.office_tech.ro_0498_b1": "مستند",
+  "study.office_tech.ro_0499_b1": "اجتماع عمل",
+  "study.office_tech.ro_0500_b1": "مشروع",
+  "study.office_tech.ro_0501_b1": "تقرير",
+  "study.office_tech.ro_0502_b1": "نسخة احتياطية",
+  "study.office_tech.ro_0503_b1": "تحديث",
+  "study.office_tech.ro_0504_b1": "قاعدة بيانات",
+  "study.office_tech.ro_0505_b1": "دباسة",
+  "study.office_tech.ro_0506_b1": "ماسح ضوئي",
+  "study.office_tech.ro_1064_a1": "حاسوب مكتبي",
+  "study.office_tech.ro_1065_a1": "هاتف محمول",
+  "study.office_tech.ro_1066_a1": "شاشة عرض",
+  "study.office_tech.ro_1067_a1": "لوحة مفاتيح لاسلكية",
+  "study.office_tech.ro_1068_a1": "فأرة لاسلكية",
+  "study.office_tech.ro_1069_a1": "شبكة الإنترنت",
+  "study.office_tech.ro_1070_a1": "مكتب إداري",
+  "study.office_tech.ro_1071_a1": "ملف نصي",
+  "study.office_tech.ro_1072_a1": "رسالة نصية",
+  "study.office_tech.ro_1073_a1": "ورقة بيضاء",
+  "study.office_tech.ro_1074_a1": "طابعة ليزر",
+  "study.office_tech.ro_1141_a2": "حاسوب محمول خفيف",
+  "study.office_tech.ro_1142_a2": "جهاز لوحي رقمي",
+  "study.office_tech.ro_1143_a2": "شاحن سريع",
+  "study.office_tech.ro_1144_a2": "بطارية قابلة للشحن",
+  "study.office_tech.ro_1145_a2": "سماعات أذن",
+  "study.office_tech.ro_1146_a2": "كاميرا رقمية",
+  "study.office_tech.ro_1147_a2": "كلمة مرور قوية",
+  "study.office_tech.ro_1148_a2": "مجلد ملفات",
+  "study.office_tech.ro_1149_a2": "تطبيق جوال",
+  "study.office_tech.ro_1150_a2": "رسالة إلكترونية",
+  "study.office_tech.ro_1212_b1": "مستند رسمي",
+  "study.office_tech.ro_1213_b1": "اجتماع فريق",
+  "study.office_tech.ro_1214_b1": "مشروع بحث",
+  "study.office_tech.ro_1215_b1": "تقرير سنوي",
+  "study.office_tech.ro_1217_b1": "تحديث النظام",
+  "study.office_tech.ro_1218_b1": "نظام قاعدة بيانات",
+  "study.office_tech.ro_1219_b1": "دباسة مكتب",
+  "study.office_tech.ro_1220_b1": "ماسح ضوئي مكتبي",
+  "study.office_tech.ro_1940_a1": "مكتب عمل مريح",
+  "study.office_tech.ro_2017_a2": "اتصال شبكة سريع",
+  "study.office_tech.ro_6265_a1": "مكتب مريح للعمل",
+  "study.polite_phrases.ro_0418_a1": "مرحبا",
+  "study.polite_phrases.ro_0419_a1": "صباح الخير",
+  "study.polite_phrases.ro_0420_a1": "مساء الخير",
+  "study.polite_phrases.ro_0421_a1": "تصبح على خير",
+  "study.polite_phrases.ro_0422_a1": "شكرا",
+  "study.polite_phrases.ro_0423_a1": "عفوا",
+  "study.polite_phrases.ro_0424_a1": "من فضلك",
+  "study.polite_phrases.ro_0425_a1": "نعم",
+  "study.polite_phrases.ro_0426_a1": "لا",
+  "study.polite_phrases.ro_0427_a1": "وداعا",
+  "study.polite_phrases.ro_0428_a1": "أهلا بك",
+  "study.polite_phrases.ro_0479_a2": "كيف حالك",
+  "study.polite_phrases.ro_0481_a2": "أنا آسف",
+  "study.polite_phrases.ro_0482_a2": "اعذرني",
+  "study.polite_phrases.ro_0484_a2": "أراك قريبا",
+  "study.polite_phrases.ro_0487_a2": "لا مشكلة",
   "study_and_work.career_and_travel.ro_businesstrip_01": "رحلة عمل",
   "study_and_work.career_and_travel.ro_contract_01": "عقد عمل",
   "study_and_work.career_and_travel.ro_interview_01": "مقابلة عمل",
@@ -4443,6 +4529,11 @@
    "en": "wait for bus",
    "hi": "बस का इंतजार"
   },
+  "study.core_verbs.ro_1234_b1": {
+   "ar": "أفكر بعمق",
+   "en": "think deeply",
+   "hi": "गहराई से सोचना"
+  },
   "study.core_verbs.ro_1235_b1": {
    "ar": "تذكر الاجتماع",
    "en": "remember the meeting",
@@ -5107,6 +5198,431 @@
    "ar": "منتصف الليل",
    "en": "midnight",
    "hi": "आधी रात"
+  },
+  "study.numbers_time.ro_1226_b1": {
+   "ar": "تقويم سنوي",
+   "en": "annual calendar",
+   "hi": "वार्षिक कैलेंडर"
+  },
+  "study.numbers_time.ro_1227_b1": {
+   "ar": "موعد محدد",
+   "en": "scheduled appointment",
+   "hi": "निर्धारित अपॉइंटमेंट"
+  },
+  "study.numbers_time.ro_1228_b1": {
+   "ar": "عطلة نهاية الأسبوع",
+   "en": "weekend",
+   "hi": "सप्ताहांत"
+  },
+  "study.numbers_time.ro_1229_b1": {
+   "ar": "في أي وقت",
+   "en": "at any time",
+   "hi": "किसी भी समय"
+  },
+  "study.numbers_time.ro_1231_b1": {
+   "ar": "مبكر جدا",
+   "en": "very early",
+   "hi": "बहुत जल्दी"
+  },
+  "study.numbers_time.ro_1953_a1": {
+   "ar": "ساعة الصباح الباكر",
+   "en": "early morning hour",
+   "hi": "सुबह का समय"
+  },
+  "study.numbers_time.ro_1954_a1": {
+   "ar": "يوم عطلة",
+   "en": "day off",
+   "hi": "छुट्टी का दिन"
+  },
+  "study.numbers_time.ro_6352_a2": {
+   "ar": "فترة صباح مشرقة",
+   "en": "bright morning period",
+   "hi": "चमकदार सुबह"
+  },
+  "study.office_tech.ro_0374_a1": {
+   "ar": "حاسوب",
+   "en": "computer",
+   "hi": "कंप्यूटर"
+  },
+  "study.office_tech.ro_0375_a1": {
+   "ar": "هاتف",
+   "en": "phone",
+   "hi": "फोन"
+  },
+  "study.office_tech.ro_0376_a1": {
+   "ar": "شاشة",
+   "en": "screen",
+   "hi": "स्क्रीन"
+  },
+  "study.office_tech.ro_0377_a1": {
+   "ar": "لوحة مفاتيح",
+   "en": "keyboard",
+   "hi": "कीबोर्ड"
+  },
+  "study.office_tech.ro_0378_a1": {
+   "ar": "فأرة",
+   "en": "mouse",
+   "hi": "माउस"
+  },
+  "study.office_tech.ro_0379_a1": {
+   "ar": "إنترنت",
+   "en": "internet",
+   "hi": "इंटरनेट"
+  },
+  "study.office_tech.ro_0380_a1": {
+   "ar": "مكتب",
+   "en": "office",
+   "hi": "दफ्तर"
+  },
+  "study.office_tech.ro_0381_a1": {
+   "ar": "ملف",
+   "en": "file",
+   "hi": "फाइल"
+  },
+  "study.office_tech.ro_0382_a1": {
+   "ar": "رسالة",
+   "en": "message",
+   "hi": "संदेश"
+  },
+  "study.office_tech.ro_0383_a1": {
+   "ar": "ورقة",
+   "en": "sheet",
+   "hi": "कागज"
+  },
+  "study.office_tech.ro_0384_a1": {
+   "ar": "طابعة",
+   "en": "printer",
+   "hi": "प्रिंटर"
+  },
+  "study.office_tech.ro_0439_a2": {
+   "ar": "حاسوب محمول",
+   "en": "laptop",
+   "hi": "लैपटॉप"
+  },
+  "study.office_tech.ro_0440_a2": {
+   "ar": "جهاز لوحي",
+   "en": "tablet",
+   "hi": "टैबलेट"
+  },
+  "study.office_tech.ro_0441_a2": {
+   "ar": "شاحن",
+   "en": "charger",
+   "hi": "चार्जर"
+  },
+  "study.office_tech.ro_0442_a2": {
+   "ar": "بطارية",
+   "en": "battery",
+   "hi": "बैटरी"
+  },
+  "study.office_tech.ro_0443_a2": {
+   "ar": "سماعات",
+   "en": "headphones",
+   "hi": "हेडफोन"
+  },
+  "study.office_tech.ro_0445_a2": {
+   "ar": "كلمة المرور",
+   "en": "password",
+   "hi": "पासवर्ड"
+  },
+  "study.office_tech.ro_0446_a2": {
+   "ar": "مجلد",
+   "en": "folder",
+   "hi": "फोल्डर"
+  },
+  "study.office_tech.ro_0447_a2": {
+   "ar": "تطبيق",
+   "en": "application",
+   "hi": "ऐप"
+  },
+  "study.office_tech.ro_0448_a2": {
+   "ar": "بريد إلكتروني",
+   "en": "email",
+   "hi": "ईमेल"
+  },
+  "study.office_tech.ro_0498_b1": {
+   "ar": "مستند",
+   "en": "document",
+   "hi": "दस्तावेज"
+  },
+  "study.office_tech.ro_0499_b1": {
+   "ar": "اجتماع عمل",
+   "en": "work meeting",
+   "hi": "काम की बैठक"
+  },
+  "study.office_tech.ro_0500_b1": {
+   "ar": "مشروع",
+   "en": "project",
+   "hi": "परियोजना"
+  },
+  "study.office_tech.ro_0501_b1": {
+   "ar": "تقرير",
+   "en": "report",
+   "hi": "रिपोर्ट"
+  },
+  "study.office_tech.ro_0502_b1": {
+   "ar": "نسخة احتياطية",
+   "en": "backup",
+   "hi": "बैकअप"
+  },
+  "study.office_tech.ro_0503_b1": {
+   "ar": "تحديث",
+   "en": "update",
+   "hi": "अपडेट"
+  },
+  "study.office_tech.ro_0504_b1": {
+   "ar": "قاعدة بيانات",
+   "en": "database",
+   "hi": "डेटाबेस"
+  },
+  "study.office_tech.ro_0505_b1": {
+   "ar": "دباسة",
+   "en": "stapler",
+   "hi": "स्टेपलर"
+  },
+  "study.office_tech.ro_0506_b1": {
+   "ar": "ماسح ضوئي",
+   "en": "scanner",
+   "hi": "स्कैनर"
+  },
+  "study.office_tech.ro_1064_a1": {
+   "ar": "حاسوب مكتبي",
+   "en": "desktop computer",
+   "hi": "डेस्कटॉप कंप्यूटर"
+  },
+  "study.office_tech.ro_1065_a1": {
+   "ar": "هاتف محمول",
+   "en": "mobile phone",
+   "hi": "मोबाइल फोन"
+  },
+  "study.office_tech.ro_1066_a1": {
+   "ar": "شاشة عرض",
+   "en": "monitor screen",
+   "hi": "मॉनिटर स्क्रीन"
+  },
+  "study.office_tech.ro_1067_a1": {
+   "ar": "لوحة مفاتيح لاسلكية",
+   "en": "wireless keyboard",
+   "hi": "वायरलेस कीबोर्ड"
+  },
+  "study.office_tech.ro_1068_a1": {
+   "ar": "فأرة لاسلكية",
+   "en": "wireless mouse",
+   "hi": "वायरलेस माउस"
+  },
+  "study.office_tech.ro_1069_a1": {
+   "ar": "شبكة الإنترنت",
+   "en": "internet network",
+   "hi": "इंटरनेट नेटवर्क"
+  },
+  "study.office_tech.ro_1070_a1": {
+   "ar": "مكتب إداري",
+   "en": "administrative office",
+   "hi": "प्रशासनिक कार्यालय"
+  },
+  "study.office_tech.ro_1071_a1": {
+   "ar": "ملف نصي",
+   "en": "text file",
+   "hi": "टेक्स्ट फाइल"
+  },
+  "study.office_tech.ro_1072_a1": {
+   "ar": "رسالة نصية",
+   "en": "text message",
+   "hi": "टेक्स्ट संदेश"
+  },
+  "study.office_tech.ro_1073_a1": {
+   "ar": "ورقة بيضاء",
+   "en": "white paper sheet",
+   "hi": "सफेद कागज"
+  },
+  "study.office_tech.ro_1074_a1": {
+   "ar": "طابعة ليزر",
+   "en": "laser printer",
+   "hi": "लेजर प्रिंटर"
+  },
+  "study.office_tech.ro_1141_a2": {
+   "ar": "حاسوب محمول خفيف",
+   "en": "lightweight portable laptop",
+   "hi": "हल्का लैपटॉप"
+  },
+  "study.office_tech.ro_1142_a2": {
+   "ar": "جهاز لوحي رقمي",
+   "en": "digital tablet",
+   "hi": "डिजिटल टैबलेट"
+  },
+  "study.office_tech.ro_1143_a2": {
+   "ar": "شاحن سريع",
+   "en": "fast charger",
+   "hi": "फास्ट चार्जर"
+  },
+  "study.office_tech.ro_1144_a2": {
+   "ar": "بطارية قابلة للشحن",
+   "en": "rechargeable battery",
+   "hi": "रिचार्जेबल बैटरी"
+  },
+  "study.office_tech.ro_1145_a2": {
+   "ar": "سماعات أذن",
+   "en": "earbuds",
+   "hi": "ईयरबड्स"
+  },
+  "study.office_tech.ro_1146_a2": {
+   "ar": "كاميرا رقمية",
+   "en": "digital camera",
+   "hi": "डिजिटल कैमरा"
+  },
+  "study.office_tech.ro_1147_a2": {
+   "ar": "كلمة مرور قوية",
+   "en": "strong password",
+   "hi": "मजबूत पासवर्ड"
+  },
+  "study.office_tech.ro_1148_a2": {
+   "ar": "مجلد ملفات",
+   "en": "file folder",
+   "hi": "फाइल फोल्डर"
+  },
+  "study.office_tech.ro_1149_a2": {
+   "ar": "تطبيق جوال",
+   "en": "mobile app",
+   "hi": "मोबाइल ऐप"
+  },
+  "study.office_tech.ro_1150_a2": {
+   "ar": "رسالة إلكترونية",
+   "en": "electronic message",
+   "hi": "इलेक्ट्रॉनिक संदेश"
+  },
+  "study.office_tech.ro_1212_b1": {
+   "ar": "مستند رسمي",
+   "en": "official document",
+   "hi": "आधिकारिक दस्तावेज"
+  },
+  "study.office_tech.ro_1213_b1": {
+   "ar": "اجتماع فريق",
+   "en": "team meeting",
+   "hi": "टीम बैठक"
+  },
+  "study.office_tech.ro_1214_b1": {
+   "ar": "مشروع بحث",
+   "en": "research project",
+   "hi": "अनुसंधान परियोजना"
+  },
+  "study.office_tech.ro_1215_b1": {
+   "ar": "تقرير سنوي",
+   "en": "annual report",
+   "hi": "वार्षिक रिपोर्ट"
+  },
+  "study.office_tech.ro_1217_b1": {
+   "ar": "تحديث النظام",
+   "en": "system update",
+   "hi": "सिस्टम अपडेट"
+  },
+  "study.office_tech.ro_1218_b1": {
+   "ar": "نظام قاعدة بيانات",
+   "en": "database system",
+   "hi": "डेटाबेस सिस्टम"
+  },
+  "study.office_tech.ro_1219_b1": {
+   "ar": "دباسة مكتب",
+   "en": "office stapler",
+   "hi": "ऑफिस स्टेपलर"
+  },
+  "study.office_tech.ro_1220_b1": {
+   "ar": "ماسح ضوئي مكتبي",
+   "en": "office scanner",
+   "hi": "ऑफिस स्कैनर"
+  },
+  "study.office_tech.ro_1940_a1": {
+   "ar": "مكتب عمل مريح",
+   "en": "comfortable work desk",
+   "hi": "आरामदायक कार्य मेज"
+  },
+  "study.office_tech.ro_2017_a2": {
+   "ar": "اتصال شبكة سريع",
+   "en": "fast network connection",
+   "hi": "तेज नेटवर्क कनेक्शन"
+  },
+  "study.office_tech.ro_6265_a1": {
+   "ar": "مكتب مريح للعمل",
+   "en": "comfortable office desk",
+   "hi": "आरामदायक ऑफिस मेज"
+  },
+  "study.polite_phrases.ro_0418_a1": {
+   "ar": "مرحبا",
+   "en": "hello",
+   "hi": "नमस्ते"
+  },
+  "study.polite_phrases.ro_0419_a1": {
+   "ar": "صباح الخير",
+   "en": "good morning",
+   "hi": "सुप्रभात"
+  },
+  "study.polite_phrases.ro_0420_a1": {
+   "ar": "مساء الخير",
+   "en": "good evening",
+   "hi": "शुभ संध्या"
+  },
+  "study.polite_phrases.ro_0421_a1": {
+   "ar": "تصبح على خير",
+   "en": "good night",
+   "hi": "शुभ रात्रि"
+  },
+  "study.polite_phrases.ro_0422_a1": {
+   "ar": "شكرا",
+   "en": "thank you",
+   "hi": "धन्यवाद"
+  },
+  "study.polite_phrases.ro_0423_a1": {
+   "ar": "عفوا",
+   "en": "you're welcome",
+   "hi": "आपका स्वागत है"
+  },
+  "study.polite_phrases.ro_0424_a1": {
+   "ar": "من فضلك",
+   "en": "please",
+   "hi": "कृपया"
+  },
+  "study.polite_phrases.ro_0425_a1": {
+   "ar": "نعم",
+   "en": "yes",
+   "hi": "हाँ"
+  },
+  "study.polite_phrases.ro_0426_a1": {
+   "ar": "لا",
+   "en": "no",
+   "hi": "नहीं"
+  },
+  "study.polite_phrases.ro_0427_a1": {
+   "ar": "وداعا",
+   "en": "goodbye",
+   "hi": "अलविदा"
+  },
+  "study.polite_phrases.ro_0428_a1": {
+   "ar": "أهلا بك",
+   "en": "welcome",
+   "hi": "स्वागत है"
+  },
+  "study.polite_phrases.ro_0479_a2": {
+   "ar": "كيف حالك",
+   "en": "how are you",
+   "hi": "आप कैसे हैं"
+  },
+  "study.polite_phrases.ro_0481_a2": {
+   "ar": "أنا آسف",
+   "en": "i'm sorry",
+   "hi": "मुझे खेद है"
+  },
+  "study.polite_phrases.ro_0482_a2": {
+   "ar": "اعذرني",
+   "en": "excuse me",
+   "hi": "माफ कीजिए"
+  },
+  "study.polite_phrases.ro_0484_a2": {
+   "ar": "أراك قريبا",
+   "en": "see you soon",
+   "hi": "जल्द मिलते हैं"
+  },
+  "study.polite_phrases.ro_0487_a2": {
+   "ar": "لا مشكلة",
+   "en": "no problem",
+   "hi": "कोई बात नहीं"
   }
  },
  "items": {
