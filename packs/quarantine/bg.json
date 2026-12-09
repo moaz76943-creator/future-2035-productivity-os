@@ -1,5 +1,13 @@
 {
+ "home.appliances.bg_0750_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "машина за чинии"
+ },
  "home.bedding_laundry.prayer_mat": "молитвен килимец",
+ "home.bedroom.bg_0158": {
+  "reason": "candidate rejected by reviewer",
+  "word": "табла на легло"
+ },
  "home.bedroom.bg_1493_a2": {
   "reason": "spot-check: reviewer flagged it",
   "word": "мек матрак спалня"
@@ -12,6 +20,10 @@
  "home.kitchen.bg_0143": {
   "reason": "spot-check: reviewer flagged it",
   "word": "престилка"
+ },
+ "home.tools_repair.spanner": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "френски ключ"
  },
  "life.body_health.bg_0348": {
   "reason": "spot-check: reviewer flagged it",
@@ -251,6 +263,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "пресен сочен портокал нов нов"
  },
+ "v_bg_02247": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "сладка прясна ягода нов"
+ },
  "v_bg_02250": {
   "reason": "spot-check: reviewer flagged it",
   "word": "хрупкава зелена краставица нов"
@@ -278,6 +294,10 @@
  "v_bg_02326": {
   "reason": "spot-check: reviewer flagged it",
   "word": "синя химикалка писане нов"
+ },
+ "v_bg_02353": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "обикновен работен ден нов"
  },
  "v_bg_02359": {
   "reason": "spot-check: reviewer flagged it",
@@ -902,6 +922,10 @@
  "v_bg_02787": {
   "reason": "spot-check: reviewer flagged it",
   "word": "плътен опаковъчен картон склад нов"
+ },
+ "v_bg_02793": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "въгленочерен цвят на рамка у дома нов"
  },
  "v_bg_02797": {
   "reason": "repeated word (degenerate text)",
@@ -3071,6 +3095,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "голям холен килим у дома нов нов нов"
  },
+ "v_bg_03464": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "вместителен домашен хладилник кухня нов"
+ },
  "v_bg_03465": {
   "reason": "repeated word (degenerate text)",
   "word": "автоматична пералня у дома нов нов нов"
@@ -3683,6 +3711,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "маслинен нюанс на възглавница дома"
  },
+ "v_bg_03882": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "ароматен течен сапун нов"
+ },
  "v_bg_03920": {
   "reason": "spot-check: reviewer flagged it",
   "word": "малка ръчна лопатка почва"
@@ -3798,6 +3830,10 @@
  "v_bg_04206": {
   "reason": "spot-check: reviewer flagged it",
   "word": "електрическа кана за чай нов"
+ },
+ "v_bg_04211": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "лейка за поливане растения нов"
  },
  "v_bg_04219": {
   "reason": "repeated word (degenerate text)",
@@ -4222,6 +4258,10 @@
  "v_bg_04410": {
   "reason": "repeated word (degenerate text)",
   "word": "тиха тясна уличка нов нов"
+ },
+ "v_bg_04413": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "местен мъжки фризьор салон"
  },
  "v_bg_04419": {
   "reason": "repeated word (degenerate text)",
@@ -6851,6 +6891,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "класическа яка риза"
  },
+ "v_bg_05285": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "силно главоболие деня"
+ },
  "v_bg_05308": {
   "reason": "spot-check: reviewer flagged it",
   "word": "кратка ръчна бележка"
@@ -6918,6 +6962,10 @@
  "v_bg_05551": {
   "reason": "spot-check: reviewer flagged it",
   "word": "умерен местен климат природа"
+ },
+ "v_bg_05569": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "разлистен клон дърво пролет"
  },
  "v_bg_05604": {
   "reason": "spot-check: reviewer flagged it",
@@ -9458,6 +9506,10 @@
  "v_bg_06564": {
   "reason": "repeated word (degenerate text)",
   "word": "светофара завийте надясно нов нов нов нов нов"
+ },
+ "v_bg_06565": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "оживен търговски район град нов"
  },
  "v_bg_06566": {
   "reason": "repeated word (degenerate text)",
