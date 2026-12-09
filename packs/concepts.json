@@ -482,6 +482,11 @@
    "en": "bathroom",
    "note": ""
   },
+  "bathroom_cabinet": {
+   "emoji": "🗄️",
+   "en": "bathroom cabinet",
+   "note": "wall-mounted storage cupboard"
+  },
   "bathroom_shelf": {
    "ar": "رف الحمام",
    "emoji": "",
@@ -536,6 +541,16 @@
    "en": "faucet",
    "note": ""
   },
+  "glass_cleaner": {
+   "emoji": "🧴",
+   "en": "glass cleaner",
+   "note": "streak-free spray for mirrors"
+  },
+  "grout_cleaner": {
+   "emoji": "🧴",
+   "en": "grout cleaner",
+   "note": "narrow brush with concentrated formula"
+  },
   "hairbrush": {
    "ar": "فرشاة شعر",
    "emoji": "",
@@ -547,6 +562,16 @@
    "emoji": "",
    "en": "hand towel",
    "note": ""
+  },
+  "handheld_shower": {
+   "emoji": "🚿",
+   "en": "handheld shower",
+   "note": "detachable hose-mounted head"
+  },
+  "laundry_basket": {
+   "emoji": "🧺",
+   "en": "laundry basket",
+   "note": "ventilated hamper for dirty clothes"
   },
   "liquid_soap": {
    "ar": "صابون سائل",
@@ -566,11 +591,26 @@
    "en": "mirror",
    "note": ""
   },
+  "mirrored_cabinet": {
+   "emoji": "🪞",
+   "en": "mirrored cabinet",
+   "note": "storage unit with mirrored door"
+  },
+  "mold_spray": {
+   "emoji": "🧴",
+   "en": "mold spray",
+   "note": "antifungal treatment for tile joints"
+  },
   "mouthwash": {
    "ar": "غسول فم",
    "emoji": "",
    "en": "mouthwash",
    "note": ""
+  },
+  "rainfall_showerhead": {
+   "emoji": "🚿",
+   "en": "rainfall showerhead",
+   "note": "wide overhead spray panel"
   },
   "scrub_brush": {
    "ar": "فرشاة تنظيف",
@@ -608,6 +648,11 @@
    "en": "soap",
    "note": ""
   },
+  "soap_dispenser": {
+   "emoji": "🧴",
+   "en": "soap dispenser",
+   "note": "pump bottle for liquid cleanser"
+  },
   "sponge": {
    "ar": "إسفنجة",
    "emoji": "",
@@ -631,6 +676,11 @@
    "emoji": "",
    "en": "toilet paper",
    "note": ""
+  },
+  "toilet_roll_holder": {
+   "emoji": "🧻",
+   "en": "toilet roll holder",
+   "note": "spindle or covered dispenser"
   },
   "toilet_seat": {
    "ar": "مقعد المرحاض",
@@ -1215,6 +1265,11 @@
    "en": "nightstand",
    "note": ""
   },
+  "ottoman_bed": {
+   "emoji": "🛏️",
+   "en": "ottoman bed",
+   "note": "bed whose base lifts up to reveal storage space underneath"
+  },
   "pendant_light": {
    "emoji": "💡",
    "en": "pendant light",
@@ -1247,6 +1302,11 @@
    "emoji": "💡",
    "en": "reading lamp",
    "note": "lamp providing focused light for reading in bed"
+  },
+  "reading_nook": {
+   "emoji": "📚",
+   "en": "reading nook",
+   "note": "small cozy corner for reading in a bedroom"
   },
   "rocking_chair": {
    "emoji": "🪑",
