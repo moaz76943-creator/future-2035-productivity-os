@@ -7,3 +7,4 @@
 - 16:13 tests dropped by gates: not allowed for agents: lib/features/notes/presentation/notes_screen.dart
 - 17:13 tests dropped by gates: not allowed for agents: lib/features/notes/presentation/notes_screen.dart
 - 18:11 tests dropped by gates: not allowed for agents: lib/features/notes/presentation/notes_screen.dart
+- 19:12 tests dropped by gates: not allowed for agents: lib/features/notes/presentation/notes_screen.dart
