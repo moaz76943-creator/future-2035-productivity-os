@@ -98,3 +98,4 @@ Batch 34 (docs only): HANDOFF_PHRASES.md summary of waves 2-3, lint tool and ope
 - Batch 56-62: slice 154:234 (80 seeds), ar + 38 Tier-A languages, 3,342 accepted cells (before df-packs screen).
 - Batch 63-69: slice 234:314 (80 seeds), ar + 38 Tier-A languages, 3,405 accepted cells (before df-packs screen). Cumulative w5: 314 of 592 seeds translated.
 - Batch 70-76: slice 314:394 (80 seeds), ar + 38 Tier-A languages, about 3,400 accepted cells (before df-packs screen). Cumulative w5: 394 of 592 seeds translated. No native speaker reviewed any cell.
+- Batch 77-83: slice 394:474 (80 seeds), ar + 38 Tier-A languages, about 3,400 accepted cells (before df-packs screen). Cumulative w5: 474 of 592 seeds translated. No native speaker reviewed any cell.
