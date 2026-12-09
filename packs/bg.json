@@ -1615,18 +1615,23 @@
   "v_bg_01958": "دلو بلاستيكي متين",
   "v_bg_01959": "سلة مهملات صغيرة",
   "v_bg_01960": "ممسحة أرضية عملية",
+  "v_bg_01961": "قماش جاف للغبار",
   "v_bg_01962": "منظف غسيل سائل",
   "v_bg_01963": "أصيص نباتات فخاري",
   "v_bg_01964": "خرطوم حديقة مرن",
+  "v_bg_01965": "مساحة نظيفة تماما",
   "v_bg_01966": "تفاحة حمراء حلوة",
   "v_bg_01967": "موزة صفراء ناضجة",
+  "v_bg_01968": "برتقال طازج",
   "v_bg_01969": "عنقود عنب ناضج",
   "v_bg_01970": "فراولة طازجة حلوة",
+  "v_bg_01971": "بطيخ صيفي",
   "v_bg_01972": "طماطم كرزية صغيرة",
   "v_bg_01973": "خيار أخضر مقرمش",
   "v_bg_01974": "بطاطس مسلوقة دافئة",
   "v_bg_01975": "بصل أبيض طازج",
   "v_bg_01976": "جزرة برتقالية حلوة",
+  "v_bg_01977": "كمثرى ناضجة",
   "v_bg_01978": "مياه معدنية نقية",
   "v_bg_01979": "خبز قمح طازج",
   "v_bg_01980": "حليب طازج كامل",
@@ -1693,6 +1698,7 @@
   "v_bg_02043": "سبورة بيضاء للفصل",
   "v_bg_02045": "هاتف ذكي للعمل",
   "v_bg_02046": "شاشة كمبيوتر كبيرة",
+  "v_bg_02047": "لوحة مفاتيح لاسلكية",
   "v_bg_02048": "فأرة كمبيوتر لاسلكية",
   "v_bg_02049": "اتصال إنترنت سريع",
   "v_bg_02050": "مكتب إداري مشرق",
@@ -1708,7 +1714,40 @@
   "v_bg_02060": "الرقم الخامس خمسة",
   "v_bg_02061": "الرقم العاشر عشرة",
   "v_bg_02062": "يوم عمل عادي",
+  "v_bg_02065": "صباح الغد",
+  "v_bg_02066": "مساء أمس",
+  "v_bg_02067": "الذهاب إلى المدرسة",
+  "v_bg_02068": "القدوم هنا بسرعة",
+  "v_bg_02069": "أكل طعام دافئ",
+  "v_bg_02070": "شرب ماء بارد",
+  "v_bg_02071": "قراءة كتاب",
+  "v_bg_02072": "كتابة رسالة",
+  "v_bg_02073": "رؤية الهدف",
+  "v_bg_02074": "سماع صوت هادئ",
+  "v_bg_02075": "التحدث بهدوء",
+  "v_bg_02076": "النوم بعمق",
+  "v_bg_02077": "فعل الخير",
+  "v_bg_02078": "و",
+  "v_bg_02079": "أو",
+  "v_bg_02080": "لكن",
+  "v_bg_02081": "لأن",
+  "v_bg_02082": "هذا",
+  "v_bg_02083": "ذلك",
+  "v_bg_02084": "هنا",
+  "v_bg_02085": "هناك",
+  "v_bg_02086": "الآن",
+  "v_bg_02087": "جدا",
+  "v_bg_02088": "مع",
+  "v_bg_02089": "أهلا صديقي العزيز",
   "v_bg_02090": "صباح الخير للجميع",
+  "v_bg_02091": "مساء الخير صديقي",
+  "v_bg_02092": "تصبحون على خير",
+  "v_bg_02093": "شكرا لك صديقي",
+  "v_bg_02094": "عفوا",
+  "v_bg_02095": "ساعدني من فضلك",
+  "v_bg_02096": "نعم بالطبع",
+  "v_bg_02097": "لا شكرا",
+  "v_bg_02099": "أهلا بالجميع",
   "v_bg_02100": "أشعة الشمس الساطعة",
   "v_bg_02101": "سماء زرقاء صافية",
   "v_bg_02102": "سحابة بيضاء خفيفة",
@@ -1721,6 +1760,7 @@
   "v_bg_02109": "غابة جبلية كثيفة",
   "v_bg_02111": "قطة منزلية لطيفة",
   "v_bg_02112": "كلب منزلي وفي",
+  "v_bg_02113": "طائر الغابة",
   "v_bg_02114": "حصان سريع قوي",
   "v_bg_02115": "بقرة حلوب هادئة",
   "v_bg_02116": "خروف صوف أبيض",
@@ -1731,12 +1771,14 @@
   "v_bg_02121": "حيوان بري حر",
   "v_bg_02122": "سيارة عائلية حديثة",
   "v_bg_02123": "حافلة ركاب مدينة",
+  "v_bg_02124": "قطار سريع",
   "v_bg_02125": "طائرة ركاب كبيرة",
   "v_bg_02126": "سفينة شحن كبيرة",
   "v_bg_02127": "دراجة طريق خفيفة",
   "v_bg_02128": "تاكسي مدينة أصفر",
   "v_bg_02129": "تذكرة سفر صالحة",
   "v_bg_02130": "حقيبة سفر متينة",
+  "v_bg_02131": "مطار دولي",
   "v_bg_02132": "طريق سريع حديث",
   "v_bg_02133": "مدينة حديثة كبيرة",
   "v_bg_02134": "شارع مدينة واسع",
@@ -1744,6 +1786,49 @@
   "v_bg_02136": "مسجد الحي المحلي",
   "v_bg_02137": "حديقة عامة خضراء",
   "v_bg_02138": "سوق محلي مزدحم",
+  "v_bg_02141": "مباشرة للأمام",
+  "v_bg_02142": "قريب جدا",
+  "v_bg_02143": "بعيد جدا",
+  "v_bg_02144": "مهندس كهربائي",
+  "v_bg_02146": "طاه خبير",
+  "v_bg_02147": "نجار ماهر",
+  "v_bg_02148": "مزارع مجتهد",
+  "v_bg_02149": "نشاط رياضي يومي",
+  "v_bg_02150": "مباراة كرة قدم",
+  "v_bg_02151": "لعبة كرة سلة",
+  "v_bg_02152": "سباحة داخلية",
+  "v_bg_02153": "جري سريع",
+  "v_bg_02154": "كرة قدم جلدية",
+  "v_bg_02155": "خشب خام طبيعي",
+  "v_bg_02156": "زجاج مسطح شفاف",
+  "v_bg_02157": "حديد خام قوي",
+  "v_bg_02158": "بلاستيك مرن",
+  "v_bg_02159": "قطن طبيعي نقي",
+  "v_bg_02160": "متجر محلي قريب",
+  "v_bg_02161": "سعر معقول",
+  "v_bg_02162": "عملات معدنية صغيرة",
+  "v_bg_02163": "بضائع رخيصة جدا",
+  "v_bg_02164": "بضائع غالية جدا",
+  "v_bg_02165": "حجر رمادي قوي",
+  "v_bg_02166": "لون أحمر داكن",
+  "v_bg_02167": "لون أزرق داكن",
+  "v_bg_02168": "لون أخضر فاتح",
+  "v_bg_02169": "لون أصفر ذهبي",
+  "v_bg_02170": "لون أبيض ثلجي",
+  "v_bg_02171": "لون أسود فحمي",
+  "v_bg_02172": "لون برتقالي ساطع",
+  "v_bg_02173": "لون بني دافئ",
+  "v_bg_02174": "لون وردي ناعم",
+  "v_bg_02175": "ظل طلاء الجدار",
+  "v_bg_02176": "ظل أرجواني فاتح",
+  "v_bg_02177": "مساحة عمل المطبخ",
+  "v_bg_02179": "كوب زجاجي شفاف",
+  "v_bg_02180": "ملعقة شاي صغيرة",
+  "v_bg_02181": "ملعقة حساء كبيرة",
+  "v_bg_02182": "سكين خبز حاد",
+  "v_bg_02183": "قدر طهي عميق",
+  "v_bg_02185": "فنجان قهوة خزفي",
+  "v_bg_02186": "طاولة إفطار خشبية",
   "world.animals_plants.ant": "نملة",
   "world.animals_plants.bee": "نحلة",
   "world.animals_plants.bg_0560": "شجرة",
@@ -8472,6 +8557,11 @@
    "en": "practical floor mop",
    "hi": "व्यावहारिक फर्श पोंछा"
   },
+  "v_bg_01961": {
+   "ar": "قماش جاف للغبار",
+   "en": "dry dust cloth",
+   "hi": "सूखा कपड़ा"
+  },
   "v_bg_01962": {
    "ar": "منظف غسيل سائل",
    "en": "liquid laundry detergent",
@@ -8487,6 +8577,11 @@
    "en": "flexible garden hose",
    "hi": "लचीला बगीचा पाइप"
   },
+  "v_bg_01965": {
+   "ar": "مساحة نظيفة تماما",
+   "en": "completely clean space",
+   "hi": "बिल्कुल साफ जगह"
+  },
   "v_bg_01966": {
    "ar": "تفاحة حمراء حلوة",
    "en": "sweet red apple",
@@ -8497,6 +8592,11 @@
    "en": "ripe yellow banana",
    "hi": "पका पीला केला"
   },
+  "v_bg_01968": {
+   "ar": "برتقال طازج",
+   "en": "fresh juicy orange",
+   "hi": "ताजा संतरा"
+  },
   "v_bg_01969": {
    "ar": "عنقود عنب ناضج",
    "en": "ripe grape bunch",
@@ -8506,6 +8606,11 @@
    "ar": "فراولة طازجة حلوة",
    "en": "sweet fresh strawberry",
    "hi": "मीठी ताजी स्ट्रॉबेरी"
+  },
+  "v_bg_01971": {
+   "ar": "بطيخ صيفي",
+   "en": "juicy summer watermelon",
+   "hi": "रसीला तरबूज"
   },
   "v_bg_01972": {
    "ar": "طماطم كرزية صغيرة",
@@ -8531,6 +8636,11 @@
    "ar": "جزرة برتقالية حلوة",
    "en": "sweet orange carrot",
    "hi": "मीठी नारंगी गाजर"
+  },
+  "v_bg_01977": {
+   "ar": "كمثرى ناضجة",
+   "en": "ripe juicy pear",
+   "hi": "पकी नाशपाती"
   },
   "v_bg_01978": {
    "ar": "مياه معدنية نقية",
@@ -8862,6 +8972,11 @@
    "en": "large computer monitor",
    "hi": "बड़ा कंप्यूटर मॉनिटर"
   },
+  "v_bg_02047": {
+   "ar": "لوحة مفاتيح لاسلكية",
+   "en": "wireless office keyboard",
+   "hi": "वायरलेस कीबोर्ड"
+  },
   "v_bg_02048": {
    "ar": "فأرة كمبيوتر لاسلكية",
    "en": "wireless computer mouse",
@@ -8937,10 +9052,175 @@
    "en": "ordinary work day",
    "hi": "सामान्य कार्य दिवस"
   },
+  "v_bg_02065": {
+   "ar": "صباح الغد",
+   "en": "tomorrow morning",
+   "hi": "कल सुबह"
+  },
+  "v_bg_02066": {
+   "ar": "مساء أمس",
+   "en": "yesterday evening",
+   "hi": "कल शाम"
+  },
+  "v_bg_02067": {
+   "ar": "الذهاب إلى المدرسة",
+   "en": "going to school",
+   "hi": "स्कूल जाना"
+  },
+  "v_bg_02068": {
+   "ar": "القدوم هنا بسرعة",
+   "en": "coming here quickly",
+   "hi": "जल्दी आना"
+  },
+  "v_bg_02069": {
+   "ar": "أكل طعام دافئ",
+   "en": "eating warm food",
+   "hi": "गरम खाना खाना"
+  },
+  "v_bg_02070": {
+   "ar": "شرب ماء بارد",
+   "en": "drinking cold water",
+   "hi": "ठंडा पानी पीना"
+  },
+  "v_bg_02071": {
+   "ar": "قراءة كتاب",
+   "en": "reading a book",
+   "hi": "किताब पढ़ना"
+  },
+  "v_bg_02072": {
+   "ar": "كتابة رسالة",
+   "en": "writing a letter",
+   "hi": "पत्र लिखना"
+  },
+  "v_bg_02073": {
+   "ar": "رؤية الهدف",
+   "en": "seeing the goal",
+   "hi": "लक्ष्य देखना"
+  },
+  "v_bg_02074": {
+   "ar": "سماع صوت هادئ",
+   "en": "hearing quiet sound",
+   "hi": "धीमी आवाज सुनना"
+  },
+  "v_bg_02075": {
+   "ar": "التحدث بهدوء",
+   "en": "speaking calmly",
+   "hi": "शांति से बोलना"
+  },
+  "v_bg_02076": {
+   "ar": "النوم بعمق",
+   "en": "sleeping deeply",
+   "hi": "गहरी नींद सोना"
+  },
+  "v_bg_02077": {
+   "ar": "فعل الخير",
+   "en": "doing good",
+   "hi": "भलाई करना"
+  },
+  "v_bg_02078": {
+   "ar": "و",
+   "en": "and",
+   "hi": "और"
+  },
+  "v_bg_02079": {
+   "ar": "أو",
+   "en": "or",
+   "hi": "या"
+  },
+  "v_bg_02080": {
+   "ar": "لكن",
+   "en": "but",
+   "hi": "लेकिन"
+  },
+  "v_bg_02081": {
+   "ar": "لأن",
+   "en": "because",
+   "hi": "क्योंकि"
+  },
+  "v_bg_02082": {
+   "ar": "هذا",
+   "en": "this",
+   "hi": "यह"
+  },
+  "v_bg_02083": {
+   "ar": "ذلك",
+   "en": "that",
+   "hi": "वह"
+  },
+  "v_bg_02084": {
+   "ar": "هنا",
+   "en": "here",
+   "hi": "यहाँ"
+  },
+  "v_bg_02085": {
+   "ar": "هناك",
+   "en": "there",
+   "hi": "वहाँ"
+  },
+  "v_bg_02086": {
+   "ar": "الآن",
+   "en": "now",
+   "hi": "अभी"
+  },
+  "v_bg_02087": {
+   "ar": "جدا",
+   "en": "very",
+   "hi": "बहुत"
+  },
+  "v_bg_02088": {
+   "ar": "مع",
+   "en": "with",
+   "hi": "के साथ"
+  },
+  "v_bg_02089": {
+   "ar": "أهلا صديقي العزيز",
+   "en": "welcome dear friend",
+   "hi": "स्वागत है दोस्त"
+  },
   "v_bg_02090": {
    "ar": "صباح الخير للجميع",
    "en": "good morning everyone",
    "hi": "सुप्रभात सभी लोग"
+  },
+  "v_bg_02091": {
+   "ar": "مساء الخير صديقي",
+   "en": "good evening friend",
+   "hi": "शुभ संध्या दोस्त"
+  },
+  "v_bg_02092": {
+   "ar": "تصبحون على خير",
+   "en": "good night everyone",
+   "hi": "शुभ रात्रि सबको"
+  },
+  "v_bg_02093": {
+   "ar": "شكرا لك صديقي",
+   "en": "thank you friend",
+   "hi": "धन्यवाद दोस्त"
+  },
+  "v_bg_02094": {
+   "ar": "عفوا",
+   "en": "you are welcome",
+   "hi": "कोई बात नहीं"
+  },
+  "v_bg_02095": {
+   "ar": "ساعدني من فضلك",
+   "en": "please help me",
+   "hi": "कृपया मदद करें"
+  },
+  "v_bg_02096": {
+   "ar": "نعم بالطبع",
+   "en": "yes of course",
+   "hi": "हाँ बिल्कुल"
+  },
+  "v_bg_02097": {
+   "ar": "لا شكرا",
+   "en": "no thank you",
+   "hi": "नहीं धन्यवाद"
+  },
+  "v_bg_02099": {
+   "ar": "أهلا بالجميع",
+   "en": "welcome everyone",
+   "hi": "सबका स्वागत है"
   },
   "v_bg_02100": {
    "ar": "أشعة الشمس الساطعة",
@@ -9002,6 +9282,11 @@
    "en": "loyal house dog",
    "hi": "वफादार पालतू कुत्ता"
   },
+  "v_bg_02113": {
+   "ar": "طائر الغابة",
+   "en": "forest bird",
+   "hi": "जंगली पक्षी"
+  },
   "v_bg_02114": {
    "ar": "حصان سريع قوي",
    "en": "fast strong horse",
@@ -9052,6 +9337,11 @@
    "en": "city passenger bus",
    "hi": "शहरी यात्री बस"
   },
+  "v_bg_02124": {
+   "ar": "قطار سريع",
+   "en": "fast intercity train",
+   "hi": "तेज ट्रेन"
+  },
   "v_bg_02125": {
    "ar": "طائرة ركاب كبيرة",
    "en": "large passenger plane",
@@ -9081,6 +9371,11 @@
    "ar": "حقيبة سفر متينة",
    "en": "sturdy travel suitcase",
    "hi": "मजबूत यात्रा सूटकेस"
+  },
+  "v_bg_02131": {
+   "ar": "مطار دولي",
+   "en": "international airport",
+   "hi": "अंतर्राष्ट्रीय हवाई अड्डा"
   },
   "v_bg_02132": {
    "ar": "طريق سريع حديث",
@@ -9116,6 +9411,221 @@
    "ar": "سوق محلي مزدحم",
    "en": "busy local market",
    "hi": "व्यस्त स्थानीय बाजार"
+  },
+  "v_bg_02141": {
+   "ar": "مباشرة للأمام",
+   "en": "straight ahead",
+   "hi": "सीधे आगे"
+  },
+  "v_bg_02142": {
+   "ar": "قريب جدا",
+   "en": "very close",
+   "hi": "बहुत पास"
+  },
+  "v_bg_02143": {
+   "ar": "بعيد جدا",
+   "en": "very far",
+   "hi": "बहुत दूर"
+  },
+  "v_bg_02144": {
+   "ar": "مهندس كهربائي",
+   "en": "electrical engineer",
+   "hi": "इलेक्ट्रिकल इंजीनियर"
+  },
+  "v_bg_02146": {
+   "ar": "طاه خبير",
+   "en": "experienced chef",
+   "hi": "अनुभवी रसोइया"
+  },
+  "v_bg_02147": {
+   "ar": "نجار ماهر",
+   "en": "skilled carpenter",
+   "hi": "कुशल बढ़ई"
+  },
+  "v_bg_02148": {
+   "ar": "مزارع مجتهد",
+   "en": "hardworking farmer",
+   "hi": "मेहनती किसान"
+  },
+  "v_bg_02149": {
+   "ar": "نشاط رياضي يومي",
+   "en": "daily sport activity",
+   "hi": "दैनिक खेल गतिविधि"
+  },
+  "v_bg_02150": {
+   "ar": "مباراة كرة قدم",
+   "en": "exciting football match",
+   "hi": "रोमांचक फुटबॉल मैच"
+  },
+  "v_bg_02151": {
+   "ar": "لعبة كرة سلة",
+   "en": "fast basketball game",
+   "hi": "तेज बास्केटबॉल खेल"
+  },
+  "v_bg_02152": {
+   "ar": "سباحة داخلية",
+   "en": "indoor swimming",
+   "hi": "इनडोर तैराकी"
+  },
+  "v_bg_02153": {
+   "ar": "جري سريع",
+   "en": "fast outdoor running",
+   "hi": "तेज दौड़ना"
+  },
+  "v_bg_02154": {
+   "ar": "كرة قدم جلدية",
+   "en": "leather football",
+   "hi": "चमड़े की फुटबॉल"
+  },
+  "v_bg_02155": {
+   "ar": "خشب خام طبيعي",
+   "en": "natural raw wood",
+   "hi": "कच्ची लकड़ी"
+  },
+  "v_bg_02156": {
+   "ar": "زجاج مسطح شفاف",
+   "en": "clear flat glass",
+   "hi": "पारदर्शी कांच"
+  },
+  "v_bg_02157": {
+   "ar": "حديد خام قوي",
+   "en": "strong raw iron",
+   "hi": "मजबूत लोहा"
+  },
+  "v_bg_02158": {
+   "ar": "بلاستيك مرن",
+   "en": "flexible plastic",
+   "hi": "लचीला प्लास्टिक"
+  },
+  "v_bg_02159": {
+   "ar": "قطن طبيعي نقي",
+   "en": "pure natural cotton",
+   "hi": "शुद्ध कपास"
+  },
+  "v_bg_02160": {
+   "ar": "متجر محلي قريب",
+   "en": "nearby local shop",
+   "hi": "पास की दुकान"
+  },
+  "v_bg_02161": {
+   "ar": "سعر معقول",
+   "en": "reasonable retail price",
+   "hi": "उचित कीमत"
+  },
+  "v_bg_02162": {
+   "ar": "عملات معدنية صغيرة",
+   "en": "small metal coins",
+   "hi": "छोटे सिक्के"
+  },
+  "v_bg_02163": {
+   "ar": "بضائع رخيصة جدا",
+   "en": "very cheap goods",
+   "hi": "बहुत सस्ता सामान"
+  },
+  "v_bg_02164": {
+   "ar": "بضائع غالية جدا",
+   "en": "very expensive goods",
+   "hi": "बहुत महंगा सामान"
+  },
+  "v_bg_02165": {
+   "ar": "حجر رمادي قوي",
+   "en": "strong grey stone",
+   "hi": "मजबूत पत्थर"
+  },
+  "v_bg_02166": {
+   "ar": "لون أحمر داكن",
+   "en": "dark red color",
+   "hi": "गहरा लाल रंग"
+  },
+  "v_bg_02167": {
+   "ar": "لون أزرق داكن",
+   "en": "dark blue color",
+   "hi": "गहरा नीला रंग"
+  },
+  "v_bg_02168": {
+   "ar": "لون أخضر فاتح",
+   "en": "light green color",
+   "hi": "हल्का हरा रंग"
+  },
+  "v_bg_02169": {
+   "ar": "لون أصفر ذهبي",
+   "en": "golden yellow color",
+   "hi": "सुनहरा पीला रंग"
+  },
+  "v_bg_02170": {
+   "ar": "لون أبيض ثلجي",
+   "en": "snow white color",
+   "hi": "बर्फ जैसा सफेद"
+  },
+  "v_bg_02171": {
+   "ar": "لون أسود فحمي",
+   "en": "charcoal black color",
+   "hi": "गहरा काला रंग"
+  },
+  "v_bg_02172": {
+   "ar": "لون برتقالي ساطع",
+   "en": "bright orange color",
+   "hi": "चमकदार नारंगी रंग"
+  },
+  "v_bg_02173": {
+   "ar": "لون بني دافئ",
+   "en": "warm brown color",
+   "hi": "भूरा रंग"
+  },
+  "v_bg_02174": {
+   "ar": "لون وردي ناعم",
+   "en": "soft pink color",
+   "hi": "हल्का गुलाबी रंग"
+  },
+  "v_bg_02175": {
+   "ar": "ظل طلاء الجدار",
+   "en": "wall paint shade",
+   "hi": "पेंट का रंग"
+  },
+  "v_bg_02176": {
+   "ar": "ظل أرجواني فاتح",
+   "en": "light purple shade",
+   "hi": "हल्का बैंगनी रंग"
+  },
+  "v_bg_02177": {
+   "ar": "مساحة عمل المطبخ",
+   "en": "kitchen workspace",
+   "hi": "रसोई की जगह"
+  },
+  "v_bg_02179": {
+   "ar": "كوب زجاجي شفاف",
+   "en": "clear kitchen glass",
+   "hi": "कांच का गिलास"
+  },
+  "v_bg_02180": {
+   "ar": "ملعقة شاي صغيرة",
+   "en": "small teaspoon",
+   "hi": "छोटा चम्मच"
+  },
+  "v_bg_02181": {
+   "ar": "ملعقة حساء كبيرة",
+   "en": "big soup spoon",
+   "hi": "बड़ा चम्मच"
+  },
+  "v_bg_02182": {
+   "ar": "سكين خبز حاد",
+   "en": "sharp bread knife",
+   "hi": "तेज चाकू"
+  },
+  "v_bg_02183": {
+   "ar": "قدر طهي عميق",
+   "en": "deep cooking pot",
+   "hi": "गहरा बर्तन"
+  },
+  "v_bg_02185": {
+   "ar": "فنجان قهوة خزفي",
+   "en": "porcelain coffee cup",
+   "hi": "कॉफी का कप"
+  },
+  "v_bg_02186": {
+   "ar": "طاولة إفطار خشبية",
+   "en": "wooden breakfast table",
+   "hi": "लकड़ी की मेज"
   }
  },
  "items": {
@@ -10405,9 +10915,12 @@
   "life.food_drink.spicy": "люто",
   "life.food_drink.tea": "чай",
   "life.food_drink.water": "вода",
+  "life.greetings_manners.answer": "отговор",
   "life.greetings_manners.apologize": "извинявам се",
   "life.greetings_manners.apology": "извинение",
   "life.greetings_manners.bye": "чао",
+  "life.greetings_manners.considerate": "внимателен към другите",
+  "life.greetings_manners.courteous": "любезен",
   "life.greetings_manners.dear": "скъп",
   "life.greetings_manners.evening": "добър вечер",
   "life.greetings_manners.excuse": "извинявам",
@@ -10417,16 +10930,24 @@
   "life.greetings_manners.goodbye": "довиждане",
   "life.greetings_manners.hello": "здравей",
   "life.greetings_manners.hi": "здрасти",
+  "life.greetings_manners.hospitality": "гостоприемство",
+  "life.greetings_manners.inquire": "осведомявам се",
   "life.greetings_manners.invite": "каня",
   "life.greetings_manners.later": "по-късно",
+  "life.greetings_manners.listen": "слушам",
   "life.greetings_manners.manners": "обноски",
   "life.greetings_manners.morning": "добро утро",
   "life.greetings_manners.okay": "добре",
   "life.greetings_manners.pardon": "извинете",
   "life.greetings_manners.please": "моля",
+  "life.greetings_manners.polite": "учтив",
   "life.greetings_manners.regards": "поздрави",
+  "life.greetings_manners.reply": "отговарям",
+  "life.greetings_manners.respect": "уважение",
+  "life.greetings_manners.respond": "реагирам",
   "life.greetings_manners.sir": "господин",
   "life.greetings_manners.sorry": "съжалявам",
+  "life.greetings_manners.speak": "говоря",
   "life.greetings_manners.thank": "благодаря",
   "life.greetings_manners.thanks": "мерси",
   "life.greetings_manners.welcome": "добре дошъл",
@@ -11258,6 +11779,9 @@
   "study.core_verbs.advise": "съветвам",
   "study.core_verbs.allocate": "разпределям",
   "study.core_verbs.analyze": "анализирам",
+  "study.core_verbs.assess": "оценявам",
+  "study.core_verbs.audit": "одитирам",
+  "study.core_verbs.automate": "автоматизирам",
   "study.core_verbs.bg_0406": "правя",
   "study.core_verbs.bg_0465": "давам",
   "study.core_verbs.bg_0466": "вземам",
@@ -11291,32 +11815,48 @@
   "study.core_verbs.bg_6256_a2": "помагам редовно вкъщи",
   "study.core_verbs.build": "строя",
   "study.core_verbs.choose": "избирам",
+  "study.core_verbs.clarify": "изяснявам",
   "study.core_verbs.close": "затварям",
+  "study.core_verbs.coach": "обучавам",
   "study.core_verbs.collaborate": "сътруднича",
   "study.core_verbs.come": "идвам",
   "study.core_verbs.compare": "сравнявам",
+  "study.core_verbs.compile": "съставям",
   "study.core_verbs.consult": "консултирам се",
+  "study.core_verbs.critique": "критикувам",
+  "study.core_verbs.debug": "отстранявам грешки",
+  "study.core_verbs.delegate": "делегирам",
+  "study.core_verbs.deploy": "внедрявам",
   "study.core_verbs.design": "проектирам",
   "study.core_verbs.discover": "откривам",
+  "study.core_verbs.draft": "изготвям чернова",
   "study.core_verbs.drink": "пия",
   "study.core_verbs.eat": "ям",
+  "study.core_verbs.evaluate": "преценявам",
   "study.core_verbs.explain": "обяснявам",
   "study.core_verbs.finish": "приключвам",
   "study.core_verbs.forget": "забравям",
   "study.core_verbs.go": "отивам",
   "study.core_verbs.help": "помагам",
   "study.core_verbs.improve": "подобрявам",
+  "study.core_verbs.innovate": "внедрявам новости",
   "study.core_verbs.know": "зная",
   "study.core_verbs.learn": "уча се",
   "study.core_verbs.listen": "чувам",
+  "study.core_verbs.mentor": "наставлявам",
+  "study.core_verbs.monitor": "наблюдавам",
   "study.core_verbs.open": "отварям",
+  "study.core_verbs.optimize": "оптимизирам",
   "study.core_verbs.organize": "организирам",
+  "study.core_verbs.pilot": "тествам",
   "study.core_verbs.play": "играя",
   "study.core_verbs.present": "представям",
   "study.core_verbs.read": "чета",
+  "study.core_verbs.refine": "усъвършенствам",
   "study.core_verbs.remember": "помня",
   "study.core_verbs.research": "изследвам",
   "study.core_verbs.resolve": "решавам",
+  "study.core_verbs.revise": "преглеждам",
   "study.core_verbs.see": "виждам",
   "study.core_verbs.sleep": "спя",
   "study.core_verbs.speak": "говоря",
@@ -11325,6 +11865,7 @@
   "study.core_verbs.think": "мисля",
   "study.core_verbs.try": "опитвам се",
   "study.core_verbs.understand": "разбирам",
+  "study.core_verbs.validate": "валидирам",
   "study.core_verbs.write": "пиша",
   "study.documents.address": "адрес",
   "study.documents.application_form": "заявление",
@@ -11430,21 +11971,31 @@
   "study.grammar_links.bg_1943_a2": "почти винаги навреме",
   "study.grammar_links.bg_1944_a2": "напълно ясно всички",
   "study.grammar_links.but": "но",
+  "study.grammar_links.during": "по време на",
+  "study.grammar_links.eventually": "в крайна сметка",
+  "study.grammar_links.finally": "накрая",
+  "study.grammar_links.first": "първо",
+  "study.grammar_links.firstly": "първо на първо място",
+  "study.grammar_links.formerly": "някога",
   "study.grammar_links.he": "той",
   "study.grammar_links.here": "тук",
   "study.grammar_links.however": "въпреки това",
   "study.grammar_links.in": "в",
   "study.grammar_links.indeed": "наистина",
+  "study.grammar_links.meanwhile": "междувременно",
   "study.grammar_links.moreover": "нещо повече",
   "study.grammar_links.never": "никога",
+  "study.grammar_links.next": "следващ",
   "study.grammar_links.now": "сега",
   "study.grammar_links.often": "често",
   "study.grammar_links.on": "върху",
   "study.grammar_links.or": "или",
   "study.grammar_links.otherwise": "иначе",
   "study.grammar_links.plus": "плюс",
+  "study.grammar_links.quickly": "бързо",
   "study.grammar_links.rather": "по-скоро",
   "study.grammar_links.she": "тя",
+  "study.grammar_links.since": "откакто",
   "study.grammar_links.slowly": "бавно",
   "study.grammar_links.so": "така",
   "study.grammar_links.sometimes": "понякога",
@@ -11456,10 +12007,14 @@
   "study.grammar_links.though": "макар",
   "study.grammar_links.thus": "следователно",
   "study.grammar_links.together": "заедно",
+  "study.grammar_links.ultimately": "в крайна сметка по същество",
   "study.grammar_links.under": "под",
   "study.grammar_links.unless": "освен ако",
+  "study.grammar_links.until": "докато",
   "study.grammar_links.w_i": "аз",
   "study.grammar_links.we": "ние",
+  "study.grammar_links.when": "когато",
+  "study.grammar_links.whenever": "всеки път когато",
   "study.grammar_links.yet": "още",
   "study.grammar_links.you": "ти",
   "study.language_learning.accent": "акцент",
@@ -11586,19 +12141,33 @@
   "study.numbers_time.deadline": "краен срок",
   "study.numbers_time.evening": "вечер",
   "study.numbers_time.hour": "час",
+  "study.numbers_time.interval": "интервал",
   "study.numbers_time.midnight": "полунощ",
+  "study.numbers_time.milestone": "важен етап",
   "study.numbers_time.millennium": "хилядолетие",
   "study.numbers_time.minute": "минута",
   "study.numbers_time.month": "месец",
   "study.numbers_time.morning": "сутрин",
   "study.numbers_time.night": "нощ",
   "study.numbers_time.one": "едно",
+  "study.numbers_time.overdue": "просрочен",
+  "study.numbers_time.period": "период",
+  "study.numbers_time.phase": "фаза",
+  "study.numbers_time.quarter": "тримесечие",
   "study.numbers_time.second": "секунда",
+  "study.numbers_time.semester": "семестър",
+  "study.numbers_time.stage": "етап",
   "study.numbers_time.ten": "десет",
   "study.numbers_time.thousand": "хиляда",
+  "study.numbers_time.time": "време",
+  "study.numbers_time.timeline": "хронология",
+  "study.numbers_time.timer": "таймер",
+  "study.numbers_time.timetable": "разписание",
+  "study.numbers_time.timezone": "часова зона",
   "study.numbers_time.today": "днес",
   "study.numbers_time.tomorrow": "утре",
   "study.numbers_time.week": "седмица",
+  "study.numbers_time.winter": "зима",
   "study.numbers_time.year": "година",
   "study.numbers_time.yesterday": "вчера",
   "study.numbers_time.zero": "нула",
@@ -17201,9 +17770,12 @@
   "life.food_drink.spicy": "B2",
   "life.food_drink.tea": "A1",
   "life.food_drink.water": "A1",
+  "life.greetings_manners.answer": "B1",
   "life.greetings_manners.apologize": "A1",
   "life.greetings_manners.apology": "A2",
   "life.greetings_manners.bye": "A1",
+  "life.greetings_manners.considerate": "B1",
+  "life.greetings_manners.courteous": "B1",
   "life.greetings_manners.dear": "A1",
   "life.greetings_manners.evening": "A2",
   "life.greetings_manners.excuse": "A2",
@@ -17213,16 +17785,24 @@
   "life.greetings_manners.goodbye": "A1",
   "life.greetings_manners.hello": "A1",
   "life.greetings_manners.hi": "A1",
+  "life.greetings_manners.hospitality": "B1",
+  "life.greetings_manners.inquire": "B1",
   "life.greetings_manners.invite": "A1",
   "life.greetings_manners.later": "A2",
+  "life.greetings_manners.listen": "B1",
   "life.greetings_manners.manners": "A2",
   "life.greetings_manners.morning": "A2",
   "life.greetings_manners.okay": "A2",
   "life.greetings_manners.pardon": "A2",
   "life.greetings_manners.please": "A1",
+  "life.greetings_manners.polite": "B1",
   "life.greetings_manners.regards": "A2",
+  "life.greetings_manners.reply": "B1",
+  "life.greetings_manners.respect": "B1",
+  "life.greetings_manners.respond": "B1",
   "life.greetings_manners.sir": "A1",
   "life.greetings_manners.sorry": "A1",
+  "life.greetings_manners.speak": "B1",
   "life.greetings_manners.thank": "B1",
   "life.greetings_manners.thanks": "A1",
   "life.greetings_manners.welcome": "A1",
@@ -18054,6 +18634,9 @@
   "study.core_verbs.advise": "B2",
   "study.core_verbs.allocate": "B2",
   "study.core_verbs.analyze": "B2",
+  "study.core_verbs.assess": "B2",
+  "study.core_verbs.audit": "B2",
+  "study.core_verbs.automate": "B2",
   "study.core_verbs.bg_0406": "A1",
   "study.core_verbs.bg_0465": "A2",
   "study.core_verbs.bg_0466": "A2",
@@ -18087,32 +18670,48 @@
   "study.core_verbs.bg_6256_a2": "B1",
   "study.core_verbs.build": "B2",
   "study.core_verbs.choose": "B1",
+  "study.core_verbs.clarify": "B2",
   "study.core_verbs.close": "A2",
+  "study.core_verbs.coach": "B2",
   "study.core_verbs.collaborate": "B2",
   "study.core_verbs.come": "A1",
   "study.core_verbs.compare": "B2",
+  "study.core_verbs.compile": "B2",
   "study.core_verbs.consult": "B2",
+  "study.core_verbs.critique": "B2",
+  "study.core_verbs.debug": "B2",
+  "study.core_verbs.delegate": "B2",
+  "study.core_verbs.deploy": "B2",
   "study.core_verbs.design": "B2",
   "study.core_verbs.discover": "B2",
+  "study.core_verbs.draft": "B2",
   "study.core_verbs.drink": "A1",
   "study.core_verbs.eat": "A1",
+  "study.core_verbs.evaluate": "B2",
   "study.core_verbs.explain": "B1",
   "study.core_verbs.finish": "B1",
   "study.core_verbs.forget": "B1",
   "study.core_verbs.go": "A1",
   "study.core_verbs.help": "A2",
   "study.core_verbs.improve": "B2",
+  "study.core_verbs.innovate": "B2",
   "study.core_verbs.know": "A2",
   "study.core_verbs.learn": "A2",
   "study.core_verbs.listen": "A1",
+  "study.core_verbs.mentor": "B2",
+  "study.core_verbs.monitor": "B2",
   "study.core_verbs.open": "A2",
+  "study.core_verbs.optimize": "B2",
   "study.core_verbs.organize": "B2",
+  "study.core_verbs.pilot": "B2",
   "study.core_verbs.play": "B2",
   "study.core_verbs.present": "B2",
   "study.core_verbs.read": "A1",
+  "study.core_verbs.refine": "B2",
   "study.core_verbs.remember": "B1",
   "study.core_verbs.research": "B2",
   "study.core_verbs.resolve": "B2",
+  "study.core_verbs.revise": "B2",
   "study.core_verbs.see": "A1",
   "study.core_verbs.sleep": "A1",
   "study.core_verbs.speak": "A1",
@@ -18121,6 +18720,7 @@
   "study.core_verbs.think": "B1",
   "study.core_verbs.try": "B1",
   "study.core_verbs.understand": "A2",
+  "study.core_verbs.validate": "B2",
   "study.core_verbs.write": "A1",
   "study.documents.address": "B1",
   "study.documents.application_form": "B1",
@@ -18226,21 +18826,31 @@
   "study.grammar_links.bg_1943_a2": "B2",
   "study.grammar_links.bg_1944_a2": "B2",
   "study.grammar_links.but": "A1",
+  "study.grammar_links.during": "B2",
+  "study.grammar_links.eventually": "B2",
+  "study.grammar_links.finally": "B2",
+  "study.grammar_links.first": "B2",
+  "study.grammar_links.firstly": "B2",
+  "study.grammar_links.formerly": "B2",
   "study.grammar_links.he": "B2",
   "study.grammar_links.here": "A1",
   "study.grammar_links.however": "B1",
   "study.grammar_links.in": "B2",
   "study.grammar_links.indeed": "B2",
+  "study.grammar_links.meanwhile": "B2",
   "study.grammar_links.moreover": "B2",
   "study.grammar_links.never": "B2",
+  "study.grammar_links.next": "B2",
   "study.grammar_links.now": "A1",
   "study.grammar_links.often": "B2",
   "study.grammar_links.on": "B2",
   "study.grammar_links.or": "A1",
   "study.grammar_links.otherwise": "B2",
   "study.grammar_links.plus": "B2",
+  "study.grammar_links.quickly": "B2",
   "study.grammar_links.rather": "B2",
   "study.grammar_links.she": "B2",
+  "study.grammar_links.since": "B2",
   "study.grammar_links.slowly": "B2",
   "study.grammar_links.so": "B2",
   "study.grammar_links.sometimes": "B2",
@@ -18252,10 +18862,14 @@
   "study.grammar_links.though": "B2",
   "study.grammar_links.thus": "B2",
   "study.grammar_links.together": "B2",
+  "study.grammar_links.ultimately": "B2",
   "study.grammar_links.under": "B2",
   "study.grammar_links.unless": "B2",
+  "study.grammar_links.until": "B2",
   "study.grammar_links.w_i": "B2",
   "study.grammar_links.we": "B2",
+  "study.grammar_links.when": "B2",
+  "study.grammar_links.whenever": "B2",
   "study.grammar_links.yet": "B2",
   "study.grammar_links.you": "B2",
   "study.language_learning.accent": "B1",
@@ -18382,19 +18996,33 @@
   "study.numbers_time.deadline": "B2",
   "study.numbers_time.evening": "B1",
   "study.numbers_time.hour": "A1",
+  "study.numbers_time.interval": "B2",
   "study.numbers_time.midnight": "B2",
+  "study.numbers_time.milestone": "B2",
   "study.numbers_time.millennium": "B2",
   "study.numbers_time.minute": "A2",
   "study.numbers_time.month": "A2",
   "study.numbers_time.morning": "A2",
   "study.numbers_time.night": "B1",
   "study.numbers_time.one": "A1",
+  "study.numbers_time.overdue": "B2",
+  "study.numbers_time.period": "B2",
+  "study.numbers_time.phase": "B2",
+  "study.numbers_time.quarter": "B2",
   "study.numbers_time.second": "B1",
+  "study.numbers_time.semester": "B2",
+  "study.numbers_time.stage": "B2",
   "study.numbers_time.ten": "A1",
   "study.numbers_time.thousand": "B2",
+  "study.numbers_time.time": "B2",
+  "study.numbers_time.timeline": "B2",
+  "study.numbers_time.timer": "B2",
+  "study.numbers_time.timetable": "B2",
+  "study.numbers_time.timezone": "B2",
   "study.numbers_time.today": "A1",
   "study.numbers_time.tomorrow": "A1",
   "study.numbers_time.week": "A2",
+  "study.numbers_time.winter": "B2",
   "study.numbers_time.year": "A2",
   "study.numbers_time.yesterday": "A1",
   "study.numbers_time.zero": "B2",
