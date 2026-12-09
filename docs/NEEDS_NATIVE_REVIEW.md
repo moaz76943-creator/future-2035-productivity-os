@@ -52,3 +52,8 @@ Masculine defaults for "I am tired/worried/nervous/sick/lost" in fr es it pt ar.
 No native review. Check first: `pl` plural "Czy macie/możecie" in shops (avoids Pan/Pani on purpose), `pl` "Co ostatnio porabiasz", `cs` "Není to špatné", "Dovolte, abych se představil" (masculine),
 `tr` "Bana uymuyor", "Hesabı bölüşebilir miyiz", "Bu tren orada durur mu", "Olarak çalışıyorum" (open fragment), `sv` "Har ni" (plural you in shops), `uk` "Щасти" (good luck), `ru`/`uk` masculine forms
 for "I agree / I am not sure / I am lost / I would like a ..." and "Это получилось случайно" for "I did not mean to".
+
+## Phrases batch 4 (ru pl tr uk cs sv; work, health, phone, feelings, daily)
+No native review. Check first: `ru`/`uk` "Это продолжается два дня", "Я хожу на работу пешком", "Кто-нибудь говорит на моём языке" (shortened for the 48-character cell limit), `pl` "od dwóch dni", "Proszę o ciszę",
+"Chętnie poznam wasze opinie", `tr` "Bunu bitirmek için daha çok vakit lazım", "Görüşebilir miyim", "Bu benim erkek kardeşim"; `cs` "S radostí", "Mám objednání" (appointment), `sv` "Hur dags ska vi ses",
+"Jag hör av mig". Left blank: tr "let us meet at", "my parents live in" (need a place word before the fragment). Masculine defaults for ru/pl/cs/uk first-person adjectives and past forms.
