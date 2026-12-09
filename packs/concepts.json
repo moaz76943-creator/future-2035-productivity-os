@@ -3907,6 +3907,11 @@
    "en": "air freshener",
    "note": ""
   },
+  "air_purifier": {
+   "emoji": "💨",
+   "en": "air purifier",
+   "note": "device that cleans dust and particles from air"
+  },
   "armchair": {
    "ar": "كرسي بذراعين",
    "emoji": "",
@@ -3984,6 +3989,11 @@
    "emoji": "",
    "en": "chandelier",
    "note": ""
+  },
+  "chesterfield_sofa": {
+   "emoji": "🛋️",
+   "en": "Chesterfield sofa",
+   "note": "tufted sofa with rolled arms and back"
   },
   "coaster": {
    "ar": "قاعدة كوب",
@@ -4106,6 +4116,11 @@
    "emoji": "🔥",
    "en": "hearth",
    "note": "floor area in front of a fireplace"
+  },
+  "humidifier": {
+   "emoji": "🌫️",
+   "en": "humidifier",
+   "note": "device that adds moisture to indoor air"
   },
   "indoor_plant": {
    "ar": "نبات داخلي",
