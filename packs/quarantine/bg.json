@@ -31,6 +31,10 @@
  },
  "life.feelings.apathetic": "апатичен",
  "life.feelings.indifferent": "безразличен",
+ "life.food_drink.bg_5933_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "варено кокоше яйце продукт"
+ },
  "life.food_drink.bg_6015_a2": {
   "reason": "spot-check: reviewer flagged it",
   "word": "лека вечерна вечеря хранене"
@@ -1498,6 +1502,10 @@
  "v_bg_03030": {
   "reason": "repeated word (degenerate text)",
   "word": "гъста планинска гора природа нов нов"
+ },
+ "v_bg_03033": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "ярка нощна звезда небе"
  },
  "v_bg_03036": {
   "reason": "repeated word (degenerate text)",
@@ -3783,6 +3791,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "здрава храносмилателна система нов нов"
  },
+ "v_bg_04275": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "лекарствена таблетка опаковка нов"
+ },
  "v_bg_04276": {
   "reason": "repeated word (degenerate text)",
   "word": "опитен общопрактикуващ лекар нов нов"
@@ -3979,6 +3991,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "благодаря цялото сърце нов нов"
  },
+ "v_bg_04365": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "гореща пясъчна пустиня природа нов"
+ },
  "v_bg_04368": {
   "reason": "spot-check: reviewer flagged it",
   "word": "гъста утринна мъгла долина"
@@ -3998,6 +4014,10 @@
  "v_bg_04376": {
   "reason": "repeated word (degenerate text)",
   "word": "голям сив слон нов нов"
+ },
+ "v_bg_04377": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "бърз див заек гора нов"
  },
  "v_bg_04394": {
   "reason": "repeated word (degenerate text)",
@@ -6719,9 +6739,17 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "широко двойно легло спалня нов"
  },
+ "v_bg_05647": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "здрава дървена рамка легло нов"
+ },
  "v_bg_05658": {
   "reason": "spot-check: reviewer flagged it",
   "word": "широк перваз прозорец стая"
+ },
+ "v_bg_05672": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "градинска строителна количка почвата"
  },
  "v_bg_05678": {
   "reason": "spot-check: reviewer flagged it",
@@ -7239,6 +7267,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "самоходна косачка за трева нов нов"
  },
+ "v_bg_05933": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "градинска строителна количка земя"
+ },
  "v_bg_05934": {
   "reason": "repeated word (degenerate text)",
   "word": "хранителен органичен тор почва нов нов"
@@ -7566,6 +7598,10 @@
  "v_bg_06031": {
   "reason": "repeated word (degenerate text)",
   "word": "стенен годишен календар нов нов нов"
+ },
+ "v_bg_06032": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "определен час среща нов"
  },
  "v_bg_06033": {
   "reason": "repeated word (degenerate text)",
