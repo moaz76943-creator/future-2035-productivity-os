@@ -919,6 +919,7 @@
   "study.numbers_time.ro_1227_b1": "موعد محدد",
   "study.numbers_time.ro_1228_b1": "عطلة نهاية الأسبوع",
   "study.numbers_time.ro_1229_b1": "في أي وقت",
+  "study.numbers_time.ro_1230_b1": "من حين لآخر",
   "study.numbers_time.ro_1231_b1": "مبكر جدا",
   "study.numbers_time.ro_1953_a1": "ساعة الصباح الباكر",
   "study.numbers_time.ro_1954_a1": "يوم عطلة",
@@ -996,10 +997,105 @@
   "study.polite_phrases.ro_0427_a1": "وداعا",
   "study.polite_phrases.ro_0428_a1": "أهلا بك",
   "study.polite_phrases.ro_0479_a2": "كيف حالك",
+  "study.polite_phrases.ro_0480_a2": "أنا بخير شكرا",
   "study.polite_phrases.ro_0481_a2": "أنا آسف",
   "study.polite_phrases.ro_0482_a2": "اعذرني",
+  "study.polite_phrases.ro_0483_a2": "تشرفت بمعرفتك",
   "study.polite_phrases.ro_0484_a2": "أراك قريبا",
+  "study.polite_phrases.ro_0485_a2": "يوم سعيد",
+  "study.polite_phrases.ro_0486_a2": "بالهناء والشفاء",
   "study.polite_phrases.ro_0487_a2": "لا مشكلة",
+  "study.polite_phrases.ro_0488_a2": "شكرا جزيلا",
+  "study.polite_phrases.ro_0534_b1": "هل يمكنك مساعدتي",
+  "study.polite_phrases.ro_0535_b1": "لم أفهم جيدا",
+  "study.polite_phrases.ro_0536_b1": "هل يمكنك التكرار",
+  "study.polite_phrases.ro_0537_b1": "أعمل كثيرا اليوم",
+  "study.polite_phrases.ro_0538_b1": "بالتوفيق في الدراسة",
+  "study.polite_phrases.ro_0539_b1": "شكرا لوقتك",
+  "study.polite_phrases.ro_0540_b1": "بكل سرور",
+  "study.polite_phrases.ro_0541_b1": "أتمنى لك الشفاء",
+  "study.polite_phrases.ro_0542_b1": "أحسنت عملا",
+  "study.polite_phrases.ro_1116_a1": "مرحبا يا صديقي",
+  "study.polite_phrases.ro_1117_a1": "صباح الخير للجميع",
+  "study.polite_phrases.ro_1118_a1": "مساء الخير صديقي",
+  "study.polite_phrases.ro_1119_a1": "تصبحون على خير",
+  "study.polite_phrases.ro_1120_a1": "شكرا جزيلا صديقي",
+  "study.polite_phrases.ro_1122_a1": "من فضلك ساعدني",
+  "study.polite_phrases.ro_1123_a1": "نعم بالتأكيد",
+  "study.polite_phrases.ro_1124_a1": "لا شكرا لك",
+  "study.polite_phrases.ro_1125_a1": "إلى اللقاء قريبا",
+  "study.polite_phrases.ro_1126_a1": "أهلا بكم جميعا",
+  "study.polite_phrases.ro_1189_a2": "كيف حالك اليوم",
+  "study.polite_phrases.ro_1191_a2": "أنا آسف جدا",
+  "study.polite_phrases.ro_1192_a2": "عذرا على الإزعاج",
+  "study.polite_phrases.ro_1194_a2": "نتحدث لاحقا",
+  "study.polite_phrases.ro_1195_a2": "يوما سعيدا لك",
+  "study.polite_phrases.ro_1196_a2": "بالهناء يا صديقي",
+  "study.polite_phrases.ro_1197_a2": "لا تقلق أبدا",
+  "study.polite_phrases.ro_1198_a2": "شكرا من القلب",
+  "study.polite_phrases.ro_1256_b1": "ساعدني الآن",
+  "study.polite_phrases.ro_1257_b1": "لم أفهم جيدا",
+  "study.polite_phrases.ro_1258_b1": "هل يمكنك التكرار",
+  "study.polite_phrases.ro_1259_b1": "أدرس بجد اليوم",
+  "study.polite_phrases.ro_1260_b1": "بالتوفيق في الدراسة",
+  "study.polite_phrases.ro_1261_b1": "شكرا على وقتك",
+  "study.polite_phrases.ro_1262_b1": "يسعدني المساعدة",
+  "study.polite_phrases.ro_1263_b1": "أتمنى لك الشفاء",
+  "study.polite_phrases.ro_1264_b1": "عمل ممتاز حقا",
+  "study.polite_phrases.ro_1992_a1": "يوم جميل أصدقائي",
+  "study.polite_phrases.ro_1993_a1": "شكرا حارا للجميع",
+  "study.polite_phrases.ro_2064_a2": "أتمنى مساء جميلا",
+  "study.polite_phrases.ro_2065_a2": "لا مشكلة أبدا",
+  "study.polite_phrases.ro_6310_a1": "شكرا جزيلا صديقي",
+  "study.polite_phrases.ro_6311_a1": "لا بأس",
+  "study.polite_phrases.ro_6379_a2": "كيف حالك اليوم",
+  "study.polite_phrases.ro_6387_a2": "لا تقلق صديقي",
+  "study.school.ro_0363_a1": "مدرسة",
+  "study.school.ro_0364_a1": "معلم",
+  "study.school.ro_0365_a1": "طالب",
+  "study.school.ro_0366_a1": "كتاب",
+  "study.school.ro_0367_a1": "دفتر",
+  "study.school.ro_0368_a1": "قلم",
+  "study.school.ro_0369_a1": "ممحاة",
+  "study.school.ro_0370_a1": "فصل دراسي",
+  "study.school.ro_0371_a1": "درس",
+  "study.school.ro_0372_a1": "حقيبة مدرسية",
+  "study.school.ro_0373_a1": "سبورة",
+  "study.school.ro_0429_a2": "قلم رصاص",
+  "study.school.ro_0430_a2": "مبراة",
+  "study.school.ro_0431_a2": "مسطرة",
+  "study.school.ro_0432_a2": "واجب منزلي",
+  "study.school.ro_0433_a2": "امتحان",
+  "study.school.ro_0434_a2": "مكتبة عامة",
+  "study.school.ro_0435_a2": "قاموس",
+  "study.school.ro_0436_a2": "صفحة",
+  "study.school.ro_0437_a2": "سؤال",
+  "study.school.ro_0438_a2": "إجابة",
+  "study.school.ro_0489_b1": "جامعة",
+  "study.school.ro_0490_b1": "مختبر",
+  "study.school.ro_0491_b1": "جدول مدرسي",
+  "study.school.ro_0492_b1": "شهادة",
+  "study.school.ro_0493_b1": "استراحة مدرسية",
+  "study.school.ro_0494_b1": "ملاحظة",
+  "study.school.ro_0495_b1": "بحث علمي",
+  "study.school.ro_0496_b1": "درجة مدرسية",
+  "study.school.ro_0497_b1": "مقلمة",
+  "study.school.ro_1051_a1": "مدرسة ابتدائية",
+  "study.school.ro_1052_a1": "معلم الفصل",
+  "study.school.ro_1053_a1": "طالب مجتهد",
+  "study.school.ro_1054_a1": "كتاب مدرسي",
+  "study.school.ro_1055_a1": "دفتر ملاحظات",
+  "study.school.ro_1056_a1": "قلم حبر",
+  "study.school.ro_1057_a1": "ممحاة قلم",
+  "study.school.ro_1058_a1": "غرفة الصف",
+  "study.school.ro_1060_a1": "حقيبة مدرسية",
+  "study.school.ro_1061_a1": "سبورة بيضاء",
+  "study.school.ro_1129_a2": "قلم رصاص خشبي",
+  "study.school.ro_1130_a2": "مبراة يدوية",
+  "study.school.ro_1131_a2": "مسطرة مدرسية",
+  "study.school.ro_1133_a2": "امتحان نهائي",
+  "study.school.ro_1134_a2": "مكتبة جامعية",
+  "study.school.ro_1135_a2": "قاموس لغة",
   "study_and_work.career_and_travel.ro_businesstrip_01": "رحلة عمل",
   "study_and_work.career_and_travel.ro_contract_01": "عقد عمل",
   "study_and_work.career_and_travel.ro_interview_01": "مقابلة عمل",
@@ -5219,6 +5315,11 @@
    "en": "at any time",
    "hi": "किसी भी समय"
   },
+  "study.numbers_time.ro_1230_b1": {
+   "ar": "من حين لآخر",
+   "en": "now and then",
+   "hi": "कभी कभी"
+  },
   "study.numbers_time.ro_1231_b1": {
    "ar": "مبكر جدا",
    "en": "very early",
@@ -5604,6 +5705,11 @@
    "en": "how are you",
    "hi": "आप कैसे हैं"
   },
+  "study.polite_phrases.ro_0480_a2": {
+   "ar": "أنا بخير شكرا",
+   "en": "fine thank you",
+   "hi": "मैं ठीक हूँ"
+  },
   "study.polite_phrases.ro_0481_a2": {
    "ar": "أنا آسف",
    "en": "i'm sorry",
@@ -5614,15 +5720,485 @@
    "en": "excuse me",
    "hi": "माफ कीजिए"
   },
+  "study.polite_phrases.ro_0483_a2": {
+   "ar": "تشرفت بمعرفتك",
+   "en": "nice to meet",
+   "hi": "आपसे मिलकर खुशी"
+  },
   "study.polite_phrases.ro_0484_a2": {
    "ar": "أراك قريبا",
    "en": "see you soon",
    "hi": "जल्द मिलते हैं"
   },
+  "study.polite_phrases.ro_0485_a2": {
+   "ar": "يوم سعيد",
+   "en": "good day",
+   "hi": "शुभ दिन"
+  },
+  "study.polite_phrases.ro_0486_a2": {
+   "ar": "بالهناء والشفاء",
+   "en": "enjoy your meal",
+   "hi": "भोजन का आनंद"
+  },
   "study.polite_phrases.ro_0487_a2": {
    "ar": "لا مشكلة",
    "en": "no problem",
    "hi": "कोई बात नहीं"
+  },
+  "study.polite_phrases.ro_0488_a2": {
+   "ar": "شكرا جزيلا",
+   "en": "thank you kindly",
+   "hi": "बहुत धन्यवाद"
+  },
+  "study.polite_phrases.ro_0534_b1": {
+   "ar": "هل يمكنك مساعدتي",
+   "en": "can you help",
+   "hi": "क्या मदद करेंगे"
+  },
+  "study.polite_phrases.ro_0535_b1": {
+   "ar": "لم أفهم جيدا",
+   "en": "did not understand",
+   "hi": "मैं समझा नहीं"
+  },
+  "study.polite_phrases.ro_0536_b1": {
+   "ar": "هل يمكنك التكرار",
+   "en": "can you repeat",
+   "hi": "कृपया दोहराएं"
+  },
+  "study.polite_phrases.ro_0537_b1": {
+   "ar": "أعمل كثيرا اليوم",
+   "en": "working hard today",
+   "hi": "आज बहुत काम"
+  },
+  "study.polite_phrases.ro_0538_b1": {
+   "ar": "بالتوفيق في الدراسة",
+   "en": "good luck studying",
+   "hi": "पढ़ाई में शुभकामनाएं"
+  },
+  "study.polite_phrases.ro_0539_b1": {
+   "ar": "شكرا لوقتك",
+   "en": "thanks for time",
+   "hi": "समय का धन्यवाद"
+  },
+  "study.polite_phrases.ro_0540_b1": {
+   "ar": "بكل سرور",
+   "en": "with great pleasure",
+   "hi": "बड़ी खुशी से"
+  },
+  "study.polite_phrases.ro_0541_b1": {
+   "ar": "أتمنى لك الشفاء",
+   "en": "get well soon",
+   "hi": "जल्द स्वस्थ हों"
+  },
+  "study.polite_phrases.ro_0542_b1": {
+   "ar": "أحسنت عملا",
+   "en": "good job",
+   "hi": "शाबाश अच्छा काम"
+  },
+  "study.polite_phrases.ro_1116_a1": {
+   "ar": "مرحبا يا صديقي",
+   "en": "hello friend",
+   "hi": "नमस्ते दोस्त"
+  },
+  "study.polite_phrases.ro_1117_a1": {
+   "ar": "صباح الخير للجميع",
+   "en": "good morning everyone",
+   "hi": "सुप्रभात सभी को"
+  },
+  "study.polite_phrases.ro_1118_a1": {
+   "ar": "مساء الخير صديقي",
+   "en": "good evening friend",
+   "hi": "शुभ संध्या दोस्त"
+  },
+  "study.polite_phrases.ro_1119_a1": {
+   "ar": "تصبحون على خير",
+   "en": "good night everyone",
+   "hi": "शुभ रात्रि सभी"
+  },
+  "study.polite_phrases.ro_1120_a1": {
+   "ar": "شكرا جزيلا صديقي",
+   "en": "thanks a lot",
+   "hi": "बहुत धन्यवाद दोस्त"
+  },
+  "study.polite_phrases.ro_1122_a1": {
+   "ar": "من فضلك ساعدني",
+   "en": "please help me",
+   "hi": "कृपया मदद करें"
+  },
+  "study.polite_phrases.ro_1123_a1": {
+   "ar": "نعم بالتأكيد",
+   "en": "yes of course",
+   "hi": "हाँ बिल्कुल"
+  },
+  "study.polite_phrases.ro_1124_a1": {
+   "ar": "لا شكرا لك",
+   "en": "no thank you",
+   "hi": "नहीं धन्यवाद"
+  },
+  "study.polite_phrases.ro_1125_a1": {
+   "ar": "إلى اللقاء قريبا",
+   "en": "see you soon",
+   "hi": "जल्द मिलेंगे"
+  },
+  "study.polite_phrases.ro_1126_a1": {
+   "ar": "أهلا بكم جميعا",
+   "en": "welcome everyone",
+   "hi": "सभी का स्वागत"
+  },
+  "study.polite_phrases.ro_1189_a2": {
+   "ar": "كيف حالك اليوم",
+   "en": "how are you",
+   "hi": "आज कैसे हैं"
+  },
+  "study.polite_phrases.ro_1191_a2": {
+   "ar": "أنا آسف جدا",
+   "en": "very sorry",
+   "hi": "मुझे बहुत खेद"
+  },
+  "study.polite_phrases.ro_1192_a2": {
+   "ar": "عذرا على الإزعاج",
+   "en": "sorry to bother",
+   "hi": "क्षमा करें"
+  },
+  "study.polite_phrases.ro_1194_a2": {
+   "ar": "نتحدث لاحقا",
+   "en": "talk later",
+   "hi": "बाद में बात"
+  },
+  "study.polite_phrases.ro_1195_a2": {
+   "ar": "يوما سعيدا لك",
+   "en": "have nice day",
+   "hi": "आपका दिन शुभ"
+  },
+  "study.polite_phrases.ro_1196_a2": {
+   "ar": "بالهناء يا صديقي",
+   "en": "enjoy your meal",
+   "hi": "भोजन का आनंद"
+  },
+  "study.polite_phrases.ro_1197_a2": {
+   "ar": "لا تقلق أبدا",
+   "en": "do not worry",
+   "hi": "चिंता न करें"
+  },
+  "study.polite_phrases.ro_1198_a2": {
+   "ar": "شكرا من القلب",
+   "en": "thank you deeply",
+   "hi": "दिल से धन्यवाद"
+  },
+  "study.polite_phrases.ro_1256_b1": {
+   "ar": "ساعدني الآن",
+   "en": "help me now",
+   "hi": "अभी मदद करें"
+  },
+  "study.polite_phrases.ro_1257_b1": {
+   "ar": "لم أفهم جيدا",
+   "en": "did not understand",
+   "hi": "मैं नहीं समझा"
+  },
+  "study.polite_phrases.ro_1258_b1": {
+   "ar": "هل يمكنك التكرار",
+   "en": "please repeat that",
+   "hi": "यह दोहराएं"
+  },
+  "study.polite_phrases.ro_1259_b1": {
+   "ar": "أدرس بجد اليوم",
+   "en": "studying hard today",
+   "hi": "आज पढ़ाई कर"
+  },
+  "study.polite_phrases.ro_1260_b1": {
+   "ar": "بالتوفيق في الدراسة",
+   "en": "good luck studying",
+   "hi": "पढ़ाई में सफलता"
+  },
+  "study.polite_phrases.ro_1261_b1": {
+   "ar": "شكرا على وقتك",
+   "en": "thanks for time",
+   "hi": "समय का धन्यवाद"
+  },
+  "study.polite_phrases.ro_1262_b1": {
+   "ar": "يسعدني المساعدة",
+   "en": "happy to help",
+   "hi": "मदद करके खुशी"
+  },
+  "study.polite_phrases.ro_1263_b1": {
+   "ar": "أتمنى لك الشفاء",
+   "en": "get well soon",
+   "hi": "जल्द स्वस्थ हों"
+  },
+  "study.polite_phrases.ro_1264_b1": {
+   "ar": "عمل ممتاز حقا",
+   "en": "truly great job",
+   "hi": "बहुत बढ़िया काम"
+  },
+  "study.polite_phrases.ro_1992_a1": {
+   "ar": "يوم جميل أصدقائي",
+   "en": "nice day friends",
+   "hi": "शुभ दिन दोस्तों"
+  },
+  "study.polite_phrases.ro_1993_a1": {
+   "ar": "شكرا حارا للجميع",
+   "en": "warm thanks everyone",
+   "hi": "सभी को धन्यवाद"
+  },
+  "study.polite_phrases.ro_2064_a2": {
+   "ar": "أتمنى مساء جميلا",
+   "en": "have pleasant evening",
+   "hi": "शुभ संध्या"
+  },
+  "study.polite_phrases.ro_2065_a2": {
+   "ar": "لا مشكلة أبدا",
+   "en": "no problem",
+   "hi": "कोई समस्या नहीं"
+  },
+  "study.polite_phrases.ro_6310_a1": {
+   "ar": "شكرا جزيلا صديقي",
+   "en": "thanks friend",
+   "hi": "बहुत धन्यवाद दोस्त"
+  },
+  "study.polite_phrases.ro_6311_a1": {
+   "ar": "لا بأس",
+   "en": "never mind",
+   "hi": "कोई बात नहीं"
+  },
+  "study.polite_phrases.ro_6379_a2": {
+   "ar": "كيف حالك اليوم",
+   "en": "how are you",
+   "hi": "आज कैसे हो"
+  },
+  "study.polite_phrases.ro_6387_a2": {
+   "ar": "لا تقلق صديقي",
+   "en": "do not worry",
+   "hi": "चिंता मत करो"
+  },
+  "study.school.ro_0363_a1": {
+   "ar": "مدرسة",
+   "en": "school",
+   "hi": "स्कूल"
+  },
+  "study.school.ro_0364_a1": {
+   "ar": "معلم",
+   "en": "teacher",
+   "hi": "शिक्षक"
+  },
+  "study.school.ro_0365_a1": {
+   "ar": "طالب",
+   "en": "student",
+   "hi": "छात्र"
+  },
+  "study.school.ro_0366_a1": {
+   "ar": "كتاب",
+   "en": "book",
+   "hi": "किताब"
+  },
+  "study.school.ro_0367_a1": {
+   "ar": "دفتر",
+   "en": "notebook",
+   "hi": "कॉपी"
+  },
+  "study.school.ro_0368_a1": {
+   "ar": "قلم",
+   "en": "pen",
+   "hi": "कलम"
+  },
+  "study.school.ro_0369_a1": {
+   "ar": "ممحاة",
+   "en": "eraser",
+   "hi": "रबड़"
+  },
+  "study.school.ro_0370_a1": {
+   "ar": "فصل دراسي",
+   "en": "classroom",
+   "hi": "कक्षा"
+  },
+  "study.school.ro_0371_a1": {
+   "ar": "درس",
+   "en": "lesson",
+   "hi": "पाठ"
+  },
+  "study.school.ro_0372_a1": {
+   "ar": "حقيبة مدرسية",
+   "en": "backpack",
+   "hi": "बस्ता"
+  },
+  "study.school.ro_0373_a1": {
+   "ar": "سبورة",
+   "en": "board",
+   "hi": "श्यामपट्ट"
+  },
+  "study.school.ro_0429_a2": {
+   "ar": "قلم رصاص",
+   "en": "pencil",
+   "hi": "पेंसिल"
+  },
+  "study.school.ro_0430_a2": {
+   "ar": "مبراة",
+   "en": "sharpener",
+   "hi": "कटर"
+  },
+  "study.school.ro_0431_a2": {
+   "ar": "مسطرة",
+   "en": "ruler",
+   "hi": "पैमाना"
+  },
+  "study.school.ro_0432_a2": {
+   "ar": "واجب منزلي",
+   "en": "homework",
+   "hi": "गृहकार्य"
+  },
+  "study.school.ro_0433_a2": {
+   "ar": "امتحان",
+   "en": "exam",
+   "hi": "परीक्षा"
+  },
+  "study.school.ro_0434_a2": {
+   "ar": "مكتبة عامة",
+   "en": "public library",
+   "hi": "सार्वजनिक पुस्तकालय"
+  },
+  "study.school.ro_0435_a2": {
+   "ar": "قاموس",
+   "en": "dictionary",
+   "hi": "शब्दकोश"
+  },
+  "study.school.ro_0436_a2": {
+   "ar": "صفحة",
+   "en": "page",
+   "hi": "पृष्ठ"
+  },
+  "study.school.ro_0437_a2": {
+   "ar": "سؤال",
+   "en": "question",
+   "hi": "प्रश्न"
+  },
+  "study.school.ro_0438_a2": {
+   "ar": "إجابة",
+   "en": "answer",
+   "hi": "उत्तर"
+  },
+  "study.school.ro_0489_b1": {
+   "ar": "جامعة",
+   "en": "university",
+   "hi": "विश्वविद्यालय"
+  },
+  "study.school.ro_0490_b1": {
+   "ar": "مختبر",
+   "en": "laboratory",
+   "hi": "प्रयोगशाला"
+  },
+  "study.school.ro_0491_b1": {
+   "ar": "جدول مدرسي",
+   "en": "school schedule",
+   "hi": "समय सारणी"
+  },
+  "study.school.ro_0492_b1": {
+   "ar": "شهادة",
+   "en": "diploma",
+   "hi": "प्रमाणपत्र"
+  },
+  "study.school.ro_0493_b1": {
+   "ar": "استراحة مدرسية",
+   "en": "school break",
+   "hi": "अवकाश"
+  },
+  "study.school.ro_0494_b1": {
+   "ar": "ملاحظة",
+   "en": "note",
+   "hi": "टिप्पणी"
+  },
+  "study.school.ro_0495_b1": {
+   "ar": "بحث علمي",
+   "en": "scientific research",
+   "hi": "वैज्ञानिक शोध"
+  },
+  "study.school.ro_0496_b1": {
+   "ar": "درجة مدرسية",
+   "en": "school grade",
+   "hi": "अंक"
+  },
+  "study.school.ro_0497_b1": {
+   "ar": "مقلمة",
+   "en": "pencil case",
+   "hi": "कलमदान"
+  },
+  "study.school.ro_1051_a1": {
+   "ar": "مدرسة ابتدائية",
+   "en": "primary school",
+   "hi": "प्राथमिक विद्यालय"
+  },
+  "study.school.ro_1052_a1": {
+   "ar": "معلم الفصل",
+   "en": "class teacher",
+   "hi": "कक्षा शिक्षक"
+  },
+  "study.school.ro_1053_a1": {
+   "ar": "طالب مجتهد",
+   "en": "diligent student",
+   "hi": "मेहनती छात्र"
+  },
+  "study.school.ro_1054_a1": {
+   "ar": "كتاب مدرسي",
+   "en": "textbook",
+   "hi": "पाठ्यपुस्तक"
+  },
+  "study.school.ro_1055_a1": {
+   "ar": "دفتر ملاحظات",
+   "en": "notebook",
+   "hi": "कॉपी"
+  },
+  "study.school.ro_1056_a1": {
+   "ar": "قلم حبر",
+   "en": "ink pen",
+   "hi": "स्याही कलम"
+  },
+  "study.school.ro_1057_a1": {
+   "ar": "ممحاة قلم",
+   "en": "pencil eraser",
+   "hi": "पेंसिल रबड़"
+  },
+  "study.school.ro_1058_a1": {
+   "ar": "غرفة الصف",
+   "en": "classroom",
+   "hi": "कक्षा"
+  },
+  "study.school.ro_1060_a1": {
+   "ar": "حقيبة مدرسية",
+   "en": "school backpack",
+   "hi": "स्कूल बस्ता"
+  },
+  "study.school.ro_1061_a1": {
+   "ar": "سبورة بيضاء",
+   "en": "whiteboard",
+   "hi": "सफेद बोर्ड"
+  },
+  "study.school.ro_1129_a2": {
+   "ar": "قلم رصاص خشبي",
+   "en": "wooden pencil",
+   "hi": "लकड़ी की पेंसिल"
+  },
+  "study.school.ro_1130_a2": {
+   "ar": "مبراة يدوية",
+   "en": "manual sharpener",
+   "hi": "हाथ का कटर"
+  },
+  "study.school.ro_1131_a2": {
+   "ar": "مسطرة مدرسية",
+   "en": "school ruler",
+   "hi": "स्कूल पैमाना"
+  },
+  "study.school.ro_1133_a2": {
+   "ar": "امتحان نهائي",
+   "en": "final exam",
+   "hi": "अंतिम परीक्षा"
+  },
+  "study.school.ro_1134_a2": {
+   "ar": "مكتبة جامعية",
+   "en": "university library",
+   "hi": "विश्वविद्यालय पुस्तकालय"
+  },
+  "study.school.ro_1135_a2": {
+   "ar": "قاموس لغة",
+   "en": "language dictionary",
+   "hi": "भाषा शब्दकोश"
   }
  },
  "items": {
