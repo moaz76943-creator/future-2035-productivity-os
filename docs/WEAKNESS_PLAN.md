@@ -65,3 +65,5 @@ Targets: every UI language ≥ 3000 words (57%) and every section ≥ 40 words a
 - Scheduled re-runs: a recurring scheduled task re-measures, checks `df-packs` and ships the next gap batch.
 - Batch 16 (recurring plan): links_time, time_words, verbs_work, polite_end for zh ur bg sv el pl ru tr fa (core_16.csv, 67 concepts).
 - Batch 17: directions, work verbs, character, feelings, polite phrases for fa th vi id (core_17.csv); zh_Hant +380 from the newly hand-written zh words (zh_hant_from_zh_2.csv).
+- Target definition (2026-12-09): only 25 of 5355 concepts are archaic/legal function words (`tool/taxonomy/advanced.py`: hereby, whereby, whither, naught, ...). They stay in the packs but are excluded from the target with `coverage.py --core` (target 5330). The earlier guess of ~3500 everyday words was too low: the long tail is legitimate vocabulary.
+- Open: 1470 concepts have no Arabic meaning (5355 − 3885), mostly everyday words added later (fresh, shy, instead, ...). Filling them needs a concepts-patch step in the pipeline (`hand.run` only adds translations); until then `xbranch.py` cannot reuse them.

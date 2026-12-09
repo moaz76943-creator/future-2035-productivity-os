@@ -6,10 +6,14 @@ A concept counts for a language when packs/<lang>.json has a non-empty word for 
 30 languages and the weakest 40 (language, section) cells, kept short."""
 import json, os, sys, glob
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
 
 
-def measure(packs):
+def measure(packs, core=False):
     concepts = json.load(open(f'{packs}/concepts.json', encoding='utf-8'))
+    if core:
+        import advanced   # archaic words do not count toward the target
+        concepts = {b: {k: v for k, v in m.items() if not advanced.is_advanced(v.get('en', ''))} for b, m in concepts.items()}
     alias = json.load(open(f'{HERE}/alias.json', encoding='utf-8'))
     sec_of, size = {}, {}
     for b, m in concepts.items():
@@ -57,7 +61,7 @@ if __name__ == '__main__':
     a = [x for x in sys.argv[1:]]
     md = a[a.index('--md') + 1] if '--md' in a else None
     pk = next((x for x in a if not x.startswith('--') and os.path.isdir(x)), 'packs')
-    size, langs = measure(pk)
+    size, langs = measure(pk, '--core' in a)
     out, tot = report(size, langs, md)
     print(out)
     if '--json' in a:
