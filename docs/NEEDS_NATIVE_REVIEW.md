@@ -125,3 +125,7 @@ No native review. Check first: `hu` "Ebben az ügyben hívom", "Később kitiszt
 ## Phrases section: not written on purpose (Tier C)
 - `si` (Sinhala) and every rare pack (bo ug dv ff gn hmn haw ckb as fo ...) have NO phrase cells; Hebrew is not a UI language. A native reviewer is needed before any of these is written.
 - Tier B languages have only 63-76 short phrases each (see batches 14-17 above); the longer, gendered or formal phrases of batches 1-2 were skipped there for certainty.
+
+## Phrases wave 2, batch 18 (74 NEW seeds added to phrase_spec.py; de fr es it pt nl + ar)
+- New seeds (hotel, sights, transport, directions, shopping, restaurant, health, office, class, calls, weather, home, routine, small talk) added to `tool/taxonomy/phrase_spec.py`; `phrase_sections.json` regenerated with the packs dir. The 101 older seeds (hello, thank you, yes, no ...) already exist as concepts in every pack and were not re-translated.
+- pt: many cells left blank because Brazil and Portugal differ (ingressos/bilhetes, trem/comboio, banheiro/casa de banho, tela/ecrã, resfriado/constipação, tu/você). Feelings with a gendered adjective ("I am proud of you") only written for de/nl and ar (neutral wording).
