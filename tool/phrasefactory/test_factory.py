@@ -123,5 +123,16 @@ class T(unittest.TestCase):
                 ReleaseLock(p).__enter__()
 
 
+class Ingest(unittest.TestCase):
+    def test_fixes_are_real_seeds_and_pass_rules(self):
+        import json
+        from corrections import FIXES
+        tree = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'taxonomy', 'phrase_sections.json'), encoding='utf-8'))
+        seeds = {p['en'] for g in tree['groups'] for s in g['sections'] for p in s['phrases']}
+        for (lang, en), text in FIXES.items():
+            self.assertIn(en, seeds)
+            self.assertEqual(schema.check_record(schema.new_record(lang, lang, text, 'basic', 'A1', 'own_generation', {'kind': 'original', 'rank': None})), [])
+
+
 if __name__ == '__main__':
     unittest.main()
