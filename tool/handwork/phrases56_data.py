@@ -632,7 +632,7 @@ LANG['pt'] = """001 Onde fica o controle de segurança
 066 Quais são seus maiores pontos fortes
 067 Como você lida com a pressão
 068 Quando você pode começar
-069 Obrigado pela oportunidade
+069 Agradeço a oportunidade
 070 Fale-me sobre seu currículo
 071 Quais são seus objetivos de carreira
 072 Qual é a sua maior conquista
