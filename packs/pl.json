@@ -35,8 +35,10 @@
   "home.appliances.pl_0839_a2": "غلاية كهربائية",
   "home.appliances.pl_0840_a2": "خلاط مطبخ",
   "home.appliances.pl_0841_a2": "محمصة خبز",
+  "home.appliances.pl_0842_a2": "مجفف ملابس",
   "home.appliances.pl_0843_a2": "آلة القهوة",
   "home.appliances.pl_0845_a2": "مقبس كهربائي",
+  "home.appliances.pl_0846_a2": "مصباح موفر للطاقة",
   "home.appliances.pl_1510_a1": "مكنسة منزلية",
   "home.appliances.pl_1586_a2": "غلاية كهربائية",
   "home.appliances.pl_1587_a2": "عصارة فواكه",
@@ -85,7 +87,9 @@
   "home.bathroom.pl_0748_a1": "زجاجة شامبو",
   "home.bathroom.pl_0749_a1": "مرآة حائط",
   "home.bathroom.pl_0750_a1": "مغسلة",
+  "home.bathroom.pl_0751_a1": "صنبور ماء بارد",
   "home.bathroom.pl_0752_a1": "رأس الدش",
+  "home.bathroom.pl_0811_a2": "مشط شعر",
   "home.bathroom.pl_0812_a2": "إسفنجة حمام",
   "home.bathroom.pl_0813_a2": "حوض واسع",
   "home.bathroom.pl_0814_a2": "لفة ورق",
@@ -127,6 +131,31 @@
   "home.bedroom.pl_0159": "قيلولة",
   "home.bedroom.pl_0160": "يرتب السرير",
   "home.bedroom.pl_0161": "يستيقظ مبكراً",
+  "home.bedroom.pl_0753_a1": "غرفة نوم هادئة",
+  "home.bedroom.pl_0755_a1": "وسادة ناعمة",
+  "home.bedroom.pl_0756_a1": "بطانية صوف",
+  "home.bedroom.pl_0757_a1": "ملاءة قطنية",
+  "home.bedroom.pl_0758_a1": "خزانة ملابس",
+  "home.bedroom.pl_0759_a1": "إضاءة ليلية",
+  "home.bedroom.pl_0760_a1": "منبه رقمي",
+  "home.bedroom.pl_0761_a1": "ستارة معتمة",
+  "home.bedroom.pl_0762_a1": "راحة ليلية",
+  "home.bedroom.pl_0820_a2": "طاولة جانبية",
+  "home.bedroom.pl_0821_a2": "غطاء وسادة",
+  "home.bedroom.pl_0822_a2": "مرتبة مريحة",
+  "home.bedroom.pl_0823_a2": "شماعة معاطف",
+  "home.bedroom.pl_0824_a2": "درج صغير",
+  "home.bedroom.pl_0825_a2": "غطاء لحاف",
+  "home.bedroom.pl_0826_a2": "خزانة صغيرة",
+  "home.bedroom.pl_0827_a2": "سرير أطفال",
+  "home.bedroom.pl_0828_a2": "لحاف شتوي دافئ",
+  "home.bedroom.pl_1488_a1": "سرير مريح",
+  "home.bedroom.pl_1564_a2": "مرتبة ناعمة",
+  "home.bedroom.pl_1565_a2": "غطاء دافئ",
+  "home.bedroom.pl_5809_a1": "مصباح ليلي هادئ",
+  "home.bedroom.pl_5812_a1": "راحة ليلية هادئة",
+  "home.bedroom.pl_5887_a2": "سرير أطفال آمن",
+  "home.bedroom.pl_5890_a2": "بطانية دافئة",
   "home.bedroom.quilt": "لحاف",
   "home.bedroom.wardrobe": "خزانة ملابس",
   "home.colors.beige": "بيج",
@@ -150,6 +179,44 @@
   "home.colors.pl_0138": "شفاف",
   "home.colors.pl_0139": "زاهي الألوان",
   "home.colors.pl_0140": "باهت اللون",
+  "home.colors.pl_0723_a1": "قرمزي",
+  "home.colors.pl_0724_a1": "أزرق داكن",
+  "home.colors.pl_0725_a1": "أخضر فاتح",
+  "home.colors.pl_0726_a1": "أصفر ذهبي",
+  "home.colors.pl_0727_a1": "أبيض ناصع",
+  "home.colors.pl_0728_a1": "أسود فاحم",
+  "home.colors.pl_0729_a1": "برتقالي ساطع",
+  "home.colors.pl_0730_a1": "بني دافئ",
+  "home.colors.pl_0731_a1": "وردي ناعم",
+  "home.colors.pl_0732_a1": "درجة اللون",
+  "home.colors.pl_0793_a2": "رمادي داكن",
+  "home.colors.pl_0794_a2": "أرجواني داكن",
+  "home.colors.pl_0795_a2": "أزرق بحري",
+  "home.colors.pl_0796_a2": "رملي",
+  "home.colors.pl_0797_a2": "لازوردي",
+  "home.colors.pl_0798_a2": "نحاسي",
+  "home.colors.pl_0799_a2": "بريق معدني",
+  "home.colors.pl_0800_a2": "متناسق",
+  "home.colors.pl_0801_a2": "متباين",
+  "home.colors.pl_1455_a1": "درجة ليلكي فاتح",
+  "home.colors.pl_1531_a2": "درجة زيتونية",
+  "home.colors.pl_1532_a2": "درجة عنابية",
+  "home.colors.pl_5770_a1": "درجة حمراء داكنة",
+  "home.colors.pl_5771_a1": "درجة زرقاء داكنة",
+  "home.colors.pl_5772_a1": "درجة خضراء فاتحة",
+  "home.colors.pl_5773_a1": "درجة صفراء ذهبية",
+  "home.colors.pl_5774_a1": "درجة بيضاء ناصعة",
+  "home.colors.pl_5775_a1": "درجة سوداء فحمية",
+  "home.colors.pl_5776_a1": "درجة برتقالية ساطعة",
+  "home.colors.pl_5777_a1": "درجة بنية دافئة",
+  "home.colors.pl_5778_a1": "درجة وردية ناعمة",
+  "home.colors.pl_5779_a1": "درجة الدهان",
+  "home.colors.pl_5780_a1": "درجة أرجوانية فاتحة",
+  "home.colors.pl_5847_a2": "درجة رمادية داكنة",
+  "home.colors.pl_5848_a2": "درجة أرجوانية داكنة",
+  "home.colors.pl_5849_a2": "درجة بحرية",
+  "home.colors.pl_5852_a2": "بريق نحاسي",
+  "home.colors.pl_5854_a2": "تناسق الألوان",
   "home.colors.purple": "بنفسجي",
   "home.colors.red": "أحمر",
   "home.colors.silver": "فضي",
@@ -791,6 +858,11 @@
    "en": "dishwasher",
    "hi": "डिशवॉशर"
   },
+  "home.appliances.pl_0055": {
+   "ar": "موقد",
+   "en": "cooker",
+   "hi": "चूल्हा"
+  },
   "home.appliances.pl_0116": {
    "ar": "مايكرويف",
    "en": "microwave",
@@ -916,15 +988,28 @@
    "en": "bread toaster",
    "hi": "टोस्टर"
   },
+  "home.appliances.pl_0842_a2": {
+   "ar": "مجفف ملابس",
+   "en": "clothes dryer"
+  },
   "home.appliances.pl_0843_a2": {
    "ar": "آلة القهوة",
    "en": "coffee machine",
    "hi": "कॉफी मशीन"
   },
+  "home.appliances.pl_0844_a2": {
+   "en": "tv remote control",
+   "hi": "टीवी रिमोट"
+  },
   "home.appliances.pl_0845_a2": {
    "ar": "مقبس كهربائي",
    "en": "wall socket",
    "hi": "बिजली का सॉकेट"
+  },
+  "home.appliances.pl_0846_a2": {
+   "ar": "مصباح موفر للطاقة",
+   "en": "energy saving bulb",
+   "hi": "एलईडी बल्ब"
   },
   "home.appliances.pl_1510_a1": {
    "ar": "مكنسة منزلية",
@@ -1051,6 +1136,11 @@
    "en": "laundry basket",
    "hi": "कपड़ों की टोकरी"
   },
+  "home.bathroom.pl_0097": {
+   "ar": "كريم مرطب",
+   "en": "moisturizing cream",
+   "hi": "मॉइस्चराइजर"
+  },
   "home.bathroom.pl_0148": {
    "ar": "بلسم شعر",
    "en": "hair conditioner",
@@ -1121,10 +1211,19 @@
    "en": "washbasin",
    "hi": "बेसिन"
   },
+  "home.bathroom.pl_0751_a1": {
+   "ar": "صنبور ماء بارد",
+   "en": "cold water tap"
+  },
   "home.bathroom.pl_0752_a1": {
    "ar": "رأس الدش",
    "en": "shower head",
    "hi": "शावर हेड"
+  },
+  "home.bathroom.pl_0811_a2": {
+   "ar": "مشط شعر",
+   "en": "hair comb",
+   "hi": "कंगी"
   },
   "home.bathroom.pl_0812_a2": {
    "ar": "إسفنجة حمام",
@@ -1235,6 +1334,449 @@
    "ar": "فراش",
    "en": "bedding",
    "hi": "बिस्तर"
+  },
+  "home.bedroom.pl_0157": {
+   "ar": "وسادة طبية",
+   "en": "orthopedic pillow",
+   "hi": "आर्थोपेडिक तकीया"
+  },
+  "home.bedroom.pl_0159": {
+   "ar": "قيلولة",
+   "en": "nap",
+   "hi": "झपकी"
+  },
+  "home.bedroom.pl_0160": {
+   "ar": "ترتيب السرير",
+   "en": "make the bed",
+   "hi": "बिस्तर लगाना"
+  },
+  "home.bedroom.pl_0161": {
+   "ar": "الاستيقاظ بكرا",
+   "en": "wake up early",
+   "hi": "जल्दी उठना"
+  },
+  "home.bedroom.pl_0753_a1": {
+   "ar": "غرفة نوم هادئة",
+   "en": "quiet bedroom",
+   "hi": "शांत शयनकक्ष"
+  },
+  "home.bedroom.pl_0755_a1": {
+   "ar": "وسادة ناعمة",
+   "en": "soft pillow",
+   "hi": "मुलायम तकीया"
+  },
+  "home.bedroom.pl_0756_a1": {
+   "ar": "بطانية صوف",
+   "en": "woolen blanket",
+   "hi": "ऊनी कंबल"
+  },
+  "home.bedroom.pl_0757_a1": {
+   "ar": "ملاءة قطنية",
+   "en": "cotton sheet",
+   "hi": "सूती चादर"
+  },
+  "home.bedroom.pl_0758_a1": {
+   "ar": "خزانة ملابس",
+   "en": "wardrobe",
+   "hi": "अलमारी"
+  },
+  "home.bedroom.pl_0759_a1": {
+   "ar": "إضاءة ليلية",
+   "en": "night lighting",
+   "hi": "नाइट लाइट"
+  },
+  "home.bedroom.pl_0760_a1": {
+   "ar": "منبه رقمي",
+   "en": "digital alarm clock",
+   "hi": "डिजिटल अलार्म घड़ी"
+  },
+  "home.bedroom.pl_0761_a1": {
+   "ar": "ستارة معتمة",
+   "en": "blackout curtain",
+   "hi": "डार्क पर्दा"
+  },
+  "home.bedroom.pl_0762_a1": {
+   "ar": "راحة ليلية",
+   "en": "night rest",
+   "hi": "रात का आराम"
+  },
+  "home.bedroom.pl_0820_a2": {
+   "ar": "طاولة جانبية",
+   "en": "bedside table",
+   "hi": "बेडसाइड टेबल"
+  },
+  "home.bedroom.pl_0821_a2": {
+   "ar": "غطاء وسادة",
+   "en": "pillowcase",
+   "hi": "तकिए का गिलाफ"
+  },
+  "home.bedroom.pl_0822_a2": {
+   "ar": "مرتبة مريحة",
+   "en": "comfortable mattress",
+   "hi": "आरामदायक गद्दा"
+  },
+  "home.bedroom.pl_0823_a2": {
+   "ar": "شماعة معاطف",
+   "en": "coat rack",
+   "hi": "कोट हैंगर"
+  },
+  "home.bedroom.pl_0824_a2": {
+   "ar": "درج صغير",
+   "en": "small drawer",
+   "hi": "छोटा दराज"
+  },
+  "home.bedroom.pl_0825_a2": {
+   "ar": "غطاء لحاف",
+   "en": "duvet cover",
+   "hi": "रजाई का गिलाफ"
+  },
+  "home.bedroom.pl_0826_a2": {
+   "ar": "خزانة صغيرة",
+   "en": "low dresser",
+   "hi": "छोटी दराजदार अलमारी"
+  },
+  "home.bedroom.pl_0827_a2": {
+   "ar": "سرير أطفال",
+   "en": "child bed",
+   "hi": "बच्चे का बिस्तर"
+  },
+  "home.bedroom.pl_0828_a2": {
+   "ar": "لحاف شتوي دافئ",
+   "en": "warm winter duvet",
+   "hi": "गर्म रजाई"
+  },
+  "home.bedroom.pl_1488_a1": {
+   "ar": "سرير مريح",
+   "en": "cozy bed",
+   "hi": "आरामदायक बिस्तर"
+  },
+  "home.bedroom.pl_1564_a2": {
+   "ar": "مرتبة ناعمة",
+   "en": "soft mattress",
+   "hi": "मुलायम गद्दा"
+  },
+  "home.bedroom.pl_1565_a2": {
+   "ar": "غطاء دافئ",
+   "en": "warm blanket",
+   "hi": "गर्म कंबल"
+  },
+  "home.bedroom.pl_5809_a1": {
+   "ar": "مصباح ليلي هادئ",
+   "en": "soft night lamp",
+   "hi": "हल्की नाइट लैंप"
+  },
+  "home.bedroom.pl_5812_a1": {
+   "ar": "راحة ليلية هادئة",
+   "en": "peaceful night rest"
+  },
+  "home.bedroom.pl_5887_a2": {
+   "ar": "سرير أطفال آمن",
+   "en": "safe crib",
+   "hi": "सुरक्षित पालना"
+  },
+  "home.bedroom.pl_5890_a2": {
+   "ar": "بطانية دافئة",
+   "en": "warm blanket",
+   "hi": "गर्म कंबल"
+  },
+  "home.colors.pl_0010": {
+   "ar": "لون",
+   "en": "color",
+   "hi": "रंग"
+  },
+  "home.colors.pl_0073": {
+   "ar": "أزرق فاتح",
+   "en": "light blue",
+   "hi": "हल्का नीला"
+  },
+  "home.colors.pl_0075": {
+   "ar": "فيروزي",
+   "en": "turquoise",
+   "hi": "फिरोज़ी"
+  },
+  "home.colors.pl_0078": {
+   "ar": "فاتح",
+   "en": "bright",
+   "hi": "हल्का"
+  },
+  "home.colors.pl_0079": {
+   "ar": "داكن",
+   "en": "dark",
+   "hi": "गहरा"
+  },
+  "home.colors.pl_0138": {
+   "ar": "شفاف",
+   "en": "transparent",
+   "hi": "पारदर्शी"
+  },
+  "home.colors.pl_0139": {
+   "ar": "ساطع",
+   "en": "bright",
+   "hi": "चमकीला"
+  },
+  "home.colors.pl_0140": {
+   "ar": "باهت",
+   "en": "pale",
+   "hi": "हल्का"
+  },
+  "home.colors.pl_0723_a1": {
+   "ar": "قرمزي",
+   "en": "scarlet",
+   "hi": "सुर्ख लाल"
+  },
+  "home.colors.pl_0724_a1": {
+   "ar": "أزرق داكن",
+   "en": "dark blue",
+   "hi": "गहरा नीला"
+  },
+  "home.colors.pl_0725_a1": {
+   "ar": "أخضر فاتح",
+   "en": "light green",
+   "hi": "हल्का हरा"
+  },
+  "home.colors.pl_0726_a1": {
+   "ar": "أصفر ذهبي",
+   "en": "golden yellow",
+   "hi": "सुनहरा पीला"
+  },
+  "home.colors.pl_0727_a1": {
+   "ar": "أبيض ناصع",
+   "en": "snow white",
+   "hi": "बर्फ सफेद"
+  },
+  "home.colors.pl_0728_a1": {
+   "ar": "أسود فاحم",
+   "en": "jet black",
+   "hi": "गहरा काला"
+  },
+  "home.colors.pl_0729_a1": {
+   "ar": "برتقالي ساطع",
+   "en": "bright orange",
+   "hi": "चमकीला नारंगी"
+  },
+  "home.colors.pl_0730_a1": {
+   "ar": "بني دافئ",
+   "en": "warm brown",
+   "hi": "गर्म भूरा"
+  },
+  "home.colors.pl_0731_a1": {
+   "ar": "وردي ناعم",
+   "en": "soft pink",
+   "hi": "हल्का गुलाबी"
+  },
+  "home.colors.pl_0732_a1": {
+   "ar": "درجة اللون",
+   "en": "shade",
+   "hi": "रंग की छटा"
+  },
+  "home.colors.pl_0793_a2": {
+   "ar": "رمادي داكن",
+   "en": "dark grey",
+   "hi": "गहरा स्लेटी"
+  },
+  "home.colors.pl_0794_a2": {
+   "ar": "أرجواني داكن",
+   "en": "dark purple",
+   "hi": "गहरा बैगनी"
+  },
+  "home.colors.pl_0795_a2": {
+   "ar": "أزرق بحري",
+   "en": "sea blue",
+   "hi": "समुद्री नीला"
+  },
+  "home.colors.pl_0796_a2": {
+   "ar": "رملي",
+   "en": "sand color",
+   "hi": "रेतीला रंग"
+  },
+  "home.colors.pl_0797_a2": {
+   "ar": "لازوردي",
+   "en": "azure color",
+   "hi": "आस्मानी रंग"
+  },
+  "home.colors.pl_0798_a2": {
+   "ar": "نحاسي",
+   "en": "copper color",
+   "hi": "तांबई रंग"
+  },
+  "home.colors.pl_0799_a2": {
+   "ar": "بريق معدني",
+   "en": "metallic shine",
+   "hi": "धात्विक चमक"
+  },
+  "home.colors.pl_0800_a2": {
+   "ar": "متناسق",
+   "en": "matching",
+   "hi": "मिलता-जुलता"
+  },
+  "home.colors.pl_0801_a2": {
+   "ar": "متباين",
+   "en": "contrasting",
+   "hi": "विरोधी रंग"
+  },
+  "home.colors.pl_1455_a1": {
+   "ar": "درجة ليلكي فاتح",
+   "en": "light lilac shade",
+   "hi": "हल्का बैंगनी रंग"
+  },
+  "home.colors.pl_1531_a2": {
+   "ar": "درجة زيتونية",
+   "en": "olive shade",
+   "hi": "जैतून रंग"
+  },
+  "home.colors.pl_1532_a2": {
+   "ar": "درجة عنابية",
+   "en": "maroon shade",
+   "hi": "गहरा लाल रंग"
+  },
+  "home.colors.pl_5770_a1": {
+   "ar": "درجة حمراء داكنة",
+   "en": "dark red shade",
+   "hi": "गहरा लाल रंग"
+  },
+  "home.colors.pl_5771_a1": {
+   "ar": "درجة زرقاء داكنة",
+   "en": "dark blue shade",
+   "hi": "गहरा नीला रंग"
+  },
+  "home.colors.pl_5772_a1": {
+   "ar": "درجة خضراء فاتحة",
+   "en": "light green shade",
+   "hi": "हल्का हरा रंग"
+  },
+  "home.colors.pl_5773_a1": {
+   "ar": "درجة صفراء ذهبية",
+   "en": "golden yellow shade",
+   "hi": "सुनहरा पीला रंग"
+  },
+  "home.colors.pl_5774_a1": {
+   "ar": "درجة بيضاء ناصعة",
+   "en": "snow white shade",
+   "hi": "सफेद रंग"
+  },
+  "home.colors.pl_5775_a1": {
+   "ar": "درجة سوداء فحمية",
+   "en": "charcoal black shade",
+   "hi": "कोयले जैसा काला"
+  },
+  "home.colors.pl_5776_a1": {
+   "ar": "درجة برتقالية ساطعة",
+   "en": "bright orange shade",
+   "hi": "चमकीला नारंगी रंग"
+  },
+  "home.colors.pl_5777_a1": {
+   "ar": "درجة بنية دافئة",
+   "en": "warm brown shade",
+   "hi": "गर्म भूरा रंग"
+  },
+  "home.colors.pl_5778_a1": {
+   "ar": "درجة وردية ناعمة",
+   "en": "soft pink shade",
+   "hi": "हल्का गुलाबी रंग"
+  },
+  "home.colors.pl_5779_a1": {
+   "ar": "درجة الدهان",
+   "en": "paint tone",
+   "hi": "रंग की छटा"
+  },
+  "home.colors.pl_5780_a1": {
+   "ar": "درجة أرجوانية فاتحة",
+   "en": "light purple tone",
+   "hi": "हल्का बैगनी रंग"
+  },
+  "home.colors.pl_5847_a2": {
+   "ar": "درجة رمادية داكنة",
+   "en": "dark grey tone",
+   "hi": "गहरा स्लेटी रंग"
+  },
+  "home.colors.pl_5848_a2": {
+   "ar": "درجة أرجوانية داكنة",
+   "en": "dark purple shade",
+   "hi": "गहरा बैंगनी रंग"
+  },
+  "home.colors.pl_5849_a2": {
+   "ar": "درجة بحرية",
+   "en": "sea shade",
+   "hi": "समुद्री रंग"
+  },
+  "home.colors.pl_5852_a2": {
+   "ar": "بريق نحاسي",
+   "en": "copper shine",
+   "hi": "तांबे की चमक"
+  },
+  "home.colors.pl_5854_a2": {
+   "ar": "تناسق الألوان",
+   "en": "harmonious colors",
+   "hi": "संतुलित रंग"
+  },
+  "home.garden_clean.pl_0064": {
+   "ar": "سلة مهملات",
+   "en": "trash can",
+   "hi": "कूड़ादान"
+  },
+  "home.garden_clean.pl_0065": {
+   "ar": "ممسحة",
+   "en": "floor mop",
+   "hi": "पोछा"
+  },
+  "home.garden_clean.pl_0066": {
+   "ar": "خرقة",
+   "en": "cloth",
+   "hi": "कपड़ा"
+  },
+  "home.garden_clean.pl_0067": {
+   "ar": "مسحوق الغسيل",
+   "en": "washing powder",
+   "hi": "वाशिंग पाउडर"
+  },
+  "home.garden_clean.pl_0068": {
+   "ar": "أصيص",
+   "en": "flower pot",
+   "hi": "गमला"
+  },
+  "home.garden_clean.pl_0070": {
+   "ar": "نظيف",
+   "en": "clean",
+   "hi": "साफ"
+  },
+  "home.garden_clean.pl_0126": {
+   "ar": "كيس قمامة",
+   "en": "trash bag",
+   "hi": "कूड़े की थैली"
+  },
+  "home.garden_clean.pl_0127": {
+   "ar": "إسفنجة أطباق",
+   "en": "dish sponge",
+   "hi": "बर्तन का स्पंज"
+  },
+  "home.garden_clean.pl_0128": {
+   "ar": "مرشة مياه",
+   "en": "watering can",
+   "hi": "झारा"
+  },
+  "home.garden_clean.pl_0129": {
+   "ar": "مجرفة",
+   "en": "shovel",
+   "hi": "फावड़ा"
+  },
+  "home.garden_clean.pl_0132": {
+   "ar": "سياج",
+   "en": "fence",
+   "hi": "बाड़"
+  },
+  "home.garden_clean.pl_0133": {
+   "ar": "قفازات مطاطية",
+   "en": "rubber gloves",
+   "hi": "रबर के दस्ताने"
+  },
+  "home.garden_clean.pl_0176": {
+   "ar": "جزازة العشب",
+   "en": "lawn mower"
+  },
+  "home.garden_clean.pl_0177": {
+   "ar": "مقص تقليم",
+   "en": "pruning shears",
+   "hi": "कतरनी"
   }
  },
  "items": {
