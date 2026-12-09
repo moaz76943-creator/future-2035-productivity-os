@@ -1,6 +1,10 @@
 {
  "home.bedding_laundry.prayer_mat": "молитвенный коврик",
  "home.house_rooms.prayer_room": "молельная комната",
+ "life.body_health.ru_1019_a2": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "лекарственная таблетка"
+ },
  "life.feelings.apathetic": "апатичный",
  "life.feelings.indifferent": "равнодушный",
  "life.meat_fish.halal_meat": "халяльное мясо",
@@ -9,7 +13,19 @@
  "study.calendar.eid": "Ураза-байрам",
  "study.calendar.eid_al_adha": "Курбан-байрам",
  "study.calendar.ramadan": "Рамадан",
+ "study.office_tech.ru_1169_a2": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "смартфонное приложение"
+ },
  "study.verbs_daily.pray": "молиться",
+ "v_ru_01665": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "настольный рабочий компьютер"
+ },
+ "v_ru_01683": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "десятое число десять"
+ },
  "v_ru_01772": "районная городская мечеть",
  "v_ru_01833": {
   "reason": "repeated word (degenerate text)",
@@ -3048,6 +3064,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "толстый упаковочный картон склад новый новый"
  },
+ "v_ru_03507": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "тёмно фиолетовый цвет"
+ },
  "v_ru_03811": {
   "reason": "repeated word (degenerate text)",
   "word": "рулон туалетной бумаги новый новый"
@@ -3055,6 +3075,14 @@
  "v_ru_03812": {
   "reason": "repeated word (degenerate text)",
   "word": "большое банное полотенце новый новый"
+ },
+ "v_ru_03835": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "тихие настенные часы новый"
+ },
+ "v_ru_03848": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "сетевая розетка стене"
  },
  "v_ru_03988": {
   "reason": "repeated word (degenerate text)",
@@ -3731,6 +3759,10 @@
  "v_ru_04574": {
   "reason": "repeated word (degenerate text)",
   "word": "большой серый слон новый новый"
+ },
+ "v_ru_04590": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "подробная карта города поездке новый"
  },
  "v_ru_04603": {
   "reason": "repeated word (degenerate text)",
@@ -4524,6 +4556,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "металлический оттенок ручки двери новый новый"
  },
+ "v_ru_04928": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "чёткий контраст цветов комнаты новый"
+ },
  "v_ru_04929": {
   "reason": "repeated word (degenerate text)",
   "word": "оливковый оттенок домашней подушки новый новый новый"
@@ -5019,6 +5055,10 @@
  "v_ru_05190": {
   "reason": "repeated word (degenerate text)",
   "word": "внимательный судья матча поле новый новый новый"
+ },
+ "v_ru_05206": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "морской оттенок домашнего интерьера дома"
  },
  "v_ru_05207": {
   "reason": "repeated word (degenerate text)",
@@ -5775,6 +5815,10 @@
  "v_ru_06365": {
   "reason": "spot-check: reviewer flagged it",
   "word": "систематическое научное исследование новый"
+ },
+ "v_ru_06366": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "хорошая школьная оценка новый"
  },
  "v_ru_06370": {
   "reason": "spot-check: reviewer flagged it",
@@ -6828,6 +6872,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "глазурованное керамическое изделие дома новый новый"
  },
+ "v_ru_07006": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "чек оплаты наличными магазин"
+ },
  "v_ru_07009": {
   "reason": "repeated word (degenerate text)",
   "word": "отличное качество изготовления продукта новый новый"
@@ -7435,6 +7483,10 @@
  "v_ru_07345": {
   "reason": "repeated word (degenerate text)",
   "word": "мелко нарезанная свежая петрушка новый новый новый"
+ },
+ "v_ru_07362": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "ароматные семена аниса приправа"
  },
  "v_ru_07378": {
   "reason": "repeated word (degenerate text)",
