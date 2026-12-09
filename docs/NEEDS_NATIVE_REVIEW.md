@@ -106,3 +106,8 @@ No native review. Check first: `hu` "Ebben az ügyben hívom", "Később kitiszt
 - Tier B rule: only phrases I am certain of; gendered adjectives avoided (feelings, "I am not sure", "I am a student" are NOT included for these languages). Blanks: lt "you are right", mk "long time no see".
 - Formal register: lt jūs, lv jūs, et teie, sq ju, mk вие; is uses informal þú (Icelandic has no real formal register). mk "Ова, ве молам" stands for "I would like this".
 - Everything here needs a native pass before being treated as reviewed.
+
+## Phrases batch 15 (Tier B: be hy ka az kk uz — 76 short common phrases only)
+- Stems with "…" ("I am from", "I live in") only for be; blank for hy ka az kk uz (agglutinative word order). Blank: be "I did not mean to" (gender).
+- Religious-root words avoided on purpose: az "təqsir" (not günah), az "Ad günün təbrik olsun" (not mübarək), hy "Իմ սխալն է" (not մեղք). "rahmat/рахмет" (kk, uz) is the ordinary word for thanks and kept.
+- be "міліцыю" for police is the Belarusian official term; hy/ka sentence-final question marks omitted (Armenian ՞ mark) — add native punctuation on review. uz uses the Latin script with the apostrophe (o', g'). Not natively reviewed.
