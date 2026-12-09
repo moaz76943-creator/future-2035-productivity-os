@@ -27,3 +27,9 @@ Same idea as the word sections: a few main groups, a few clear sections under ea
 - Seeds changed for the owner filter: removed wedding, card payment, allergy phrases; shortened 5 seeds over 40 characters; near-duplicates of existing concepts are skipped.
 - Batch 1 (`phrases_01.csv`, de fr es it pt nl + ar): greet, polite, shop, eat, travel (dir_ask, transport, airport), 157 phrases, 1093 accepted cells.
   Blank on purpose: pt cells where Brazil and Portugal differ (bus, train, menu, bag). Still open: work, health, phone, feelings, daily seeds and the 20 other level-A languages.
+- Batch 2 (`phrases_02.csv`, same 6 languages + ar): work, health, phone, feelings, daily; 171 phrases, 1186 accepted cells. With batch 1: all 328 new seeds written so far
+  for de fr es it pt nl (+ ar) = 2279 cells. Seeds changed again for the filter (concept screen refused "spell" and "dead": now "how do you write it", "my phone has no battery").
+  Skipped on purpose as near-duplicates of existing concepts: how far is it, my luggage is lost, please stay calm, please leave a message, the line is busy, speak slowly variants,
+  less salt / no sugar / not too spicy please, water please, the bill please, I look forward to your reply, please accept my sincere thanks, if you do not mind,
+  I would be grateful if you could, can I have, can I have it without, I like / I do not like (fragments), the battery is low, there is no signal.
+- Next: translate the same 328 phrases for the other level-A languages (ru pl tr uk cs sv ... ko ja bn hi fa ur zh th sr sl nb fil), then add new phrases to `phrase_spec.py` (about 1,200 more to reach ~40 per topic).

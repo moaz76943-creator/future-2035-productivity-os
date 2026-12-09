@@ -289,7 +289,7 @@ A1|can you repeat please
 A2|how do you say this in English
 A2|what does this word mean
 A2|can you speak more slowly
-A2|how do you spell it
+A2|how do you write it
 B1|could you explain it again
 B1|I have a question about the homework
 B2|may I leave the room
@@ -359,7 +359,7 @@ B1|sorry I missed your call
 B1|let us keep in touch
 B2|I just saw your message
 B2|can you send me your location"""),
-  ('tech', 'Phone & internet problems', '📶', """A1|my phone is dead
+  ('tech', 'Phone & internet problems', '📶', """A1|my phone has no battery
 A2|there is no signal
 A2|the battery is low
 A2|what is the wifi password

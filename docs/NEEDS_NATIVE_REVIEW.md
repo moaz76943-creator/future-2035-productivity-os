@@ -41,3 +41,9 @@ Written by hand, no native review. Check first: gender (masculine forms for "I a
 (service situations use Sie/vous/usted/Lei/u, friends use du/tu/tú/tu/você/je); `es` "billete" (Spain) vs "boleto/pasaje" (Latin America);
 `pt` "bilhete", "tarifa", "Valeu mesmo" (informal), "Melhoras"; `nl` "Beterschap", "Heel erg bedankt"; `fr` "Bonne continuation", "Ça fait longtemps";
 `ar` "أعمل بصفة", "أنظر فقط", "كلٌّ على حدة". Phrases such as "do you have" / "where can I find" are open fragments by design.
+
+## Phrases batch 2 (de fr es it pt nl; work, health, phone, feelings, daily)
+No native review. Check first: `pt` neutral choices where Brazil and Portugal differ ("Estou com tontura", "Preciso de um medicamento", "Entro em contato em breve", "Está calor", "Há vento"),
+`es` "Voy con retraso", "Me llevo muy bien" forms, `it` "Pronto, chi parla", `fr` "On s'entend très bien", "J'ai hâte", `nl` "Ik stuur je een berichtje", "Het doet het niet", `de` "Verzeihung, meine Aussprache ...".
+Left blank on purpose: pt (file, homework, appointment, call back, wifi password, forgot password, app, breakfast, shower, bus stop, train, menu, bag), es (stolen bag), de ("can I speak to").
+Masculine defaults for "I am tired/worried/nervous/sick/lost" in fr es it pt ar. Health phrases carry no allergy sentences (owner rule).
