@@ -129,7 +129,7 @@ class Agent:
         code = lang['code']
         pack = self.load_pack(code)
         had_pron = 'pron' in load(self.pack_path(code), {})   # written pronunciation is never kept
-        removed = purge.split_pack(pack['items'], self.banned)
+        removed = purge.split_pack(pack['items'], self.banned | purge.hand_removals(self.src).get(code, set()))
         changed, gone, note = quality.clean_pack(pack, code, lang.get('script'), self.shared)
         gone = {**gone, **removed}
         changed = changed or had_pron or bool(removed)

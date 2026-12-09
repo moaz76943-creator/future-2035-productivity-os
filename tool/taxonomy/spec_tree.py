@@ -23,6 +23,8 @@ TREE = [
   ('kitchen', 'Kitchen', '🍳', ['kitchen_dishes', 'cooking_tools']),
   ('appliances', 'Devices', '🔌', ['kitchen_appliances', 'devices_power', 'devices_gadgets']),
   ('garden_tools', 'Garden, cleaning & tools', '🧰', ['garden_clean', 'tools_hand', 'tools_repair']),
+ ]),
+ ('colors', 'Colors', '🎨', [
   ('colors', 'Basic colors', '🎨', ['colors_basic', 'colors_gems']),
   ('shades', 'Shades', '🌈', ['colors_warm', 'colors_cool']),
  ]),
@@ -87,12 +89,14 @@ TREE = [
   ('lab', 'Science', '🧪', ['science_lab', 'space']),
   ('materials', 'Materials', '🧱', ['materials', 'materials_shop']),
  ]),
- ('language', 'Language', '🔤', [
-  ('language_learning', 'Language learning', '🗣️', ['language_learning']),
+ ('verbs', 'Verbs', '🏃', [
   ('verbs_basic', 'Essential verbs', '🏃', ['verbs_basic', 'verbs_daily_home']),
   ('verbs_daily', 'Common verbs', '✅', ['verbs_social', 'verbs_daily_misc']),
   ('verbs_work', 'Organize & improve', '🛠️', ['verbs_analyze', 'verbs_create', 'verbs_manage']),
   ('verbs_mind', 'Thinking & motion verbs', '🧠', ['verbs_mind', 'verbs_motion']),
+ ]),
+ ('language', 'Language', '🔤', [
+  ('language_learning', 'Language learning', '🗣️', ['language_learning']),
   ('adjectives', 'Everyday adjectives', '🌤️', ['adj_everyday', 'adj_character']),
   ('opposites', 'Opposites', '↔️', ['opposites_size', 'opposites_quality']),
   ('adverbs', 'Adverbs', '⏩', ['adverbs', 'adj_work_style']),
