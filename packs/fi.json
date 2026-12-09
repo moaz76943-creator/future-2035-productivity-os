@@ -188,7 +188,100 @@
   "life.body_health.fi_0314": "ركبة",
   "life.body_health.fi_0315": "بطن",
   "life.body_health.fi_0316": "لسان",
-  "life.body_health.fi_0317": "جبين"
+  "life.body_health.fi_0317": "جبين",
+  "life.body_health.fi_0318": "كوع",
+  "life.body_health.fi_0319": "معصم",
+  "life.body_health.fi_0320": "كاحل",
+  "life.body_health.fi_0321": "حمى",
+  "life.body_health.fi_0322": "سعال",
+  "life.body_health.fi_0323": "صداع",
+  "life.body_health.fi_0324": "ضمادة",
+  "life.body_health.fi_0325": "فيتامين",
+  "life.body_health.fi_0326": "مناعة",
+  "life.clothing.fi_0267": "قميص",
+  "life.clothing.fi_0268": "بنطال",
+  "life.clothing.fi_0269": "أحذية",
+  "life.clothing.fi_0270": "جورب",
+  "life.clothing.fi_0271": "سترة",
+  "life.clothing.fi_0272": "بلوزة",
+  "life.clothing.fi_0273": "قبعة",
+  "life.clothing.fi_0274": "فستان",
+  "life.clothing.fi_0275": "تنورة",
+  "life.clothing.fi_0276": "حزام",
+  "life.clothing.fi_0277": "حقيبة",
+  "life.clothing.fi_0278": "نظارات",
+  "life.clothing.fi_0279": "سترة صوفية",
+  "life.clothing.fi_0280": "وشاح",
+  "life.clothing.fi_0281": "قفازات",
+  "life.clothing.fi_0282": "حذاء رياضي",
+  "life.clothing.fi_0283": "أحذية طويلة",
+  "life.clothing.fi_0285": "شبشب",
+  "life.clothing.fi_0286": "بدلة",
+  "life.clothing.fi_0287": "ربطة عنق",
+  "life.clothing.fi_0288": "منامة",
+  "life.clothing.fi_0289": "جيب",
+  "life.clothing.fi_0290": "زر",
+  "life.clothing.fi_0291": "سحاب",
+  "life.clothing.fi_0292": "ياقة",
+  "life.clothing.fi_0293": "كم",
+  "life.clothing.fi_0294": "مظلة",
+  "life.family_traits.fi_0327": "عائلة",
+  "life.family_traits.fi_0328": "أب",
+  "life.family_traits.fi_0329": "أم",
+  "life.family_traits.fi_0330": "أخ",
+  "life.family_traits.fi_0331": "أخت",
+  "life.family_traits.fi_0332": "ابن",
+  "life.family_traits.fi_0333": "ابنة",
+  "life.family_traits.fi_0334": "جد",
+  "life.family_traits.fi_0335": "جدة",
+  "life.family_traits.fi_0336": "صديق",
+  "life.family_traits.fi_0337": "طفل",
+  "life.family_traits.fi_0338": "سعيد",
+  "life.family_traits.fi_0340": "قوي",
+  "life.family_traits.fi_0341": "ذكي",
+  "life.family_traits.fi_0342": "هادئ",
+  "life.family_traits.fi_0343": "عم",
+  "life.family_traits.fi_0344": "عمة",
+  "life.family_traits.fi_0345": "ابن العم",
+  "life.family_traits.fi_0346": "جار",
+  "life.family_traits.fi_0347": "صادق",
+  "life.family_traits.fi_0348": "شجاع",
+  "life.family_traits.fi_0349": "صبور",
+  "life.family_traits.fi_0350": "مهذب",
+  "life.family_traits.fi_0351": "نشيط",
+  "life.family_traits.fi_0352": "متعاون",
+  "life.family_traits.fi_0354": "مبتهج",
+  "life.family_traits.fi_0355": "سخي",
+  "life.family_traits.fi_0356": "تواضع",
+  "life.family_traits.fi_0357": "حكيم",
+  "life.family_traits.fi_0358": "مسؤول",
+  "life.family_traits.fi_0359": "فضولي",
+  "life.family_traits.fi_0360": "مبدع",
+  "life.food_drink.fi_0213": "ماء",
+  "life.food_drink.fi_0214": "خبز",
+  "life.food_drink.fi_0215": "حليب",
+  "life.food_drink.fi_0216": "جبن",
+  "life.food_drink.fi_0217": "بيض",
+  "life.food_drink.fi_0218": "زبدة",
+  "life.food_drink.fi_0219": "عسل",
+  "life.food_drink.fi_0220": "شاي",
+  "life.food_drink.fi_0221": "قهوة",
+  "life.food_drink.fi_0222": "عصير",
+  "life.food_drink.fi_0223": "دجاج",
+  "life.food_drink.fi_0224": "سمك",
+  "life.food_drink.fi_0225": "لحم بقر",
+  "life.food_drink.fi_0226": "حساء",
+  "life.food_drink.fi_0227": "سلطة",
+  "life.food_drink.fi_0228": "كعكة",
+  "life.food_drink.fi_0229": "لبن",
+  "life.food_drink.fi_0230": "مربى",
+  "life.food_drink.fi_0231": "معكرونة",
+  "life.food_drink.fi_0232": "شطيرة",
+  "life.food_drink.fi_0233": "بسكويت",
+  "life.food_drink.fi_0234": "مثلجات",
+  "life.food_drink.fi_0235": "لحم ضأن",
+  "life.food_drink.fi_0236": "فطيرة",
+  "life.food_drink.fi_0237": "فطور"
  },
  "gloss": {
   "advanced_topics.society_and_tech.fi_b2_adv_soc_001": {
@@ -1135,6 +1228,471 @@
    "ar": "جبين",
    "en": "forehead",
    "hi": "माथा"
+  },
+  "life.body_health.fi_0318": {
+   "ar": "كوع",
+   "en": "elbow",
+   "hi": "कोहनी"
+  },
+  "life.body_health.fi_0319": {
+   "ar": "معصم",
+   "en": "wrist",
+   "hi": "कलाई"
+  },
+  "life.body_health.fi_0320": {
+   "ar": "كاحل",
+   "en": "ankle",
+   "hi": "टखना"
+  },
+  "life.body_health.fi_0321": {
+   "ar": "حمى",
+   "en": "fever",
+   "hi": "बुखार"
+  },
+  "life.body_health.fi_0322": {
+   "ar": "سعال",
+   "en": "cough",
+   "hi": "खांसी"
+  },
+  "life.body_health.fi_0323": {
+   "ar": "صداع",
+   "en": "headache",
+   "hi": "सिरदर्द"
+  },
+  "life.body_health.fi_0324": {
+   "ar": "ضمادة",
+   "en": "bandage",
+   "hi": "पट्टी"
+  },
+  "life.body_health.fi_0325": {
+   "ar": "فيتامين",
+   "en": "vitamin",
+   "hi": "विटामिन"
+  },
+  "life.body_health.fi_0326": {
+   "ar": "مناعة",
+   "en": "immunity",
+   "hi": "प्रतिरक्षा"
+  },
+  "life.clothing.fi_0267": {
+   "ar": "قميص",
+   "en": "shirt",
+   "hi": "क़मीज़"
+  },
+  "life.clothing.fi_0268": {
+   "ar": "بنطال",
+   "en": "pants",
+   "hi": "पतलून"
+  },
+  "life.clothing.fi_0269": {
+   "ar": "أحذية",
+   "en": "shoes",
+   "hi": "जूते"
+  },
+  "life.clothing.fi_0270": {
+   "ar": "جورب",
+   "en": "sock",
+   "hi": "मोजा"
+  },
+  "life.clothing.fi_0271": {
+   "ar": "سترة",
+   "en": "jacket",
+   "hi": "जैकेट"
+  },
+  "life.clothing.fi_0272": {
+   "ar": "بلوزة",
+   "en": "blouse",
+   "hi": "ब्लाउज"
+  },
+  "life.clothing.fi_0273": {
+   "ar": "قبعة",
+   "en": "hat",
+   "hi": "टोपी"
+  },
+  "life.clothing.fi_0274": {
+   "ar": "فستان",
+   "en": "dress",
+   "hi": "पोशाक"
+  },
+  "life.clothing.fi_0275": {
+   "ar": "تنورة",
+   "en": "skirt",
+   "hi": "स्कर्ट"
+  },
+  "life.clothing.fi_0276": {
+   "ar": "حزام",
+   "en": "belt",
+   "hi": "बेल्ट"
+  },
+  "life.clothing.fi_0277": {
+   "ar": "حقيبة",
+   "en": "bag",
+   "hi": "थैला"
+  },
+  "life.clothing.fi_0278": {
+   "ar": "نظارات",
+   "en": "glasses",
+   "hi": "चश्मा"
+  },
+  "life.clothing.fi_0279": {
+   "ar": "سترة صوفية",
+   "en": "sweater",
+   "hi": "स्वेटर"
+  },
+  "life.clothing.fi_0280": {
+   "ar": "وشاح",
+   "en": "scarf",
+   "hi": "स्कार्फ"
+  },
+  "life.clothing.fi_0281": {
+   "ar": "قفازات",
+   "en": "gloves",
+   "hi": "दस्ताने"
+  },
+  "life.clothing.fi_0282": {
+   "ar": "حذاء رياضي",
+   "en": "sneakers",
+   "hi": "स्नीकर्स"
+  },
+  "life.clothing.fi_0283": {
+   "ar": "أحذية طويلة",
+   "en": "boots",
+   "hi": "बूट"
+  },
+  "life.clothing.fi_0285": {
+   "ar": "شبشب",
+   "en": "slippers",
+   "hi": "स्लिपर"
+  },
+  "life.clothing.fi_0286": {
+   "ar": "بدلة",
+   "en": "suit",
+   "hi": "सूट"
+  },
+  "life.clothing.fi_0287": {
+   "ar": "ربطة عنق",
+   "en": "tie",
+   "hi": "टाई"
+  },
+  "life.clothing.fi_0288": {
+   "ar": "منامة",
+   "en": "pajamas",
+   "hi": "पजामा"
+  },
+  "life.clothing.fi_0289": {
+   "ar": "جيب",
+   "en": "pocket",
+   "hi": "जेब"
+  },
+  "life.clothing.fi_0290": {
+   "ar": "زر",
+   "en": "button",
+   "hi": "बटन"
+  },
+  "life.clothing.fi_0291": {
+   "ar": "سحاب",
+   "en": "zipper",
+   "hi": "ज़िप"
+  },
+  "life.clothing.fi_0292": {
+   "ar": "ياقة",
+   "en": "collar",
+   "hi": "कॉलर"
+  },
+  "life.clothing.fi_0293": {
+   "ar": "كم",
+   "en": "sleeve",
+   "hi": "आस्तीन"
+  },
+  "life.clothing.fi_0294": {
+   "ar": "مظلة",
+   "en": "umbrella",
+   "hi": "छतरी"
+  },
+  "life.family_traits.fi_0327": {
+   "ar": "عائلة",
+   "en": "family",
+   "hi": "परिवार"
+  },
+  "life.family_traits.fi_0328": {
+   "ar": "أب",
+   "en": "father",
+   "hi": "पिता"
+  },
+  "life.family_traits.fi_0329": {
+   "ar": "أم",
+   "en": "mother",
+   "hi": "मां"
+  },
+  "life.family_traits.fi_0330": {
+   "ar": "أخ",
+   "en": "brother",
+   "hi": "भाई"
+  },
+  "life.family_traits.fi_0331": {
+   "ar": "أخت",
+   "en": "sister",
+   "hi": "बहन"
+  },
+  "life.family_traits.fi_0332": {
+   "ar": "ابن",
+   "en": "son",
+   "hi": "बेटा"
+  },
+  "life.family_traits.fi_0333": {
+   "ar": "ابنة",
+   "en": "daughter",
+   "hi": "बेटी"
+  },
+  "life.family_traits.fi_0334": {
+   "ar": "جد",
+   "en": "grandfather",
+   "hi": "दादा"
+  },
+  "life.family_traits.fi_0335": {
+   "ar": "جدة",
+   "en": "grandmother",
+   "hi": "दादी"
+  },
+  "life.family_traits.fi_0336": {
+   "ar": "صديق",
+   "en": "friend",
+   "hi": "दोस्त"
+  },
+  "life.family_traits.fi_0337": {
+   "ar": "طفل",
+   "en": "child",
+   "hi": "बच्चा"
+  },
+  "life.family_traits.fi_0338": {
+   "ar": "سعيد",
+   "en": "happy",
+   "hi": "खुश"
+  },
+  "life.family_traits.fi_0340": {
+   "ar": "قوي",
+   "en": "strong",
+   "hi": "मजबूत"
+  },
+  "life.family_traits.fi_0341": {
+   "ar": "ذكي",
+   "en": "smart",
+   "hi": "बुद्धिमान"
+  },
+  "life.family_traits.fi_0342": {
+   "ar": "هادئ",
+   "en": "calm",
+   "hi": "शांत"
+  },
+  "life.family_traits.fi_0343": {
+   "ar": "عم",
+   "en": "uncle",
+   "hi": "चाचा"
+  },
+  "life.family_traits.fi_0344": {
+   "ar": "عمة",
+   "en": "aunt",
+   "hi": "चाची"
+  },
+  "life.family_traits.fi_0345": {
+   "ar": "ابن العم",
+   "en": "cousin",
+   "hi": "चचेरा भाई"
+  },
+  "life.family_traits.fi_0346": {
+   "ar": "جار",
+   "en": "neighbor",
+   "hi": "पड़ोसी"
+  },
+  "life.family_traits.fi_0347": {
+   "ar": "صادق",
+   "en": "honest",
+   "hi": "ईमानदार"
+  },
+  "life.family_traits.fi_0348": {
+   "ar": "شجاع",
+   "en": "brave",
+   "hi": "बहादुर"
+  },
+  "life.family_traits.fi_0349": {
+   "ar": "صبور",
+   "en": "patient",
+   "hi": "धैर्यवान"
+  },
+  "life.family_traits.fi_0350": {
+   "ar": "مهذب",
+   "en": "polite",
+   "hi": "विनम्र"
+  },
+  "life.family_traits.fi_0351": {
+   "ar": "نشيط",
+   "en": "active",
+   "hi": "सक्रिय"
+  },
+  "life.family_traits.fi_0352": {
+   "ar": "متعاون",
+   "en": "helpful",
+   "hi": "मददगार"
+  },
+  "life.family_traits.fi_0354": {
+   "ar": "مبتهج",
+   "en": "cheerful",
+   "hi": "हंसमुख"
+  },
+  "life.family_traits.fi_0355": {
+   "ar": "سخي",
+   "en": "generous",
+   "hi": "उदार"
+  },
+  "life.family_traits.fi_0356": {
+   "ar": "تواضع",
+   "en": "humility",
+   "hi": "विनम्रता"
+  },
+  "life.family_traits.fi_0357": {
+   "ar": "حكيم",
+   "en": "wise",
+   "hi": "समझदार"
+  },
+  "life.family_traits.fi_0358": {
+   "ar": "مسؤول",
+   "en": "responsible",
+   "hi": "जिम्मेदार"
+  },
+  "life.family_traits.fi_0359": {
+   "ar": "فضولي",
+   "en": "curious",
+   "hi": "जिज्ञासु"
+  },
+  "life.family_traits.fi_0360": {
+   "ar": "مبدع",
+   "en": "creative",
+   "hi": "रचनात्मक"
+  },
+  "life.food_drink.fi_0213": {
+   "ar": "ماء",
+   "en": "water",
+   "hi": "पानी"
+  },
+  "life.food_drink.fi_0214": {
+   "ar": "خبز",
+   "en": "bread",
+   "hi": "रोटी"
+  },
+  "life.food_drink.fi_0215": {
+   "ar": "حليب",
+   "en": "milk",
+   "hi": "दूध"
+  },
+  "life.food_drink.fi_0216": {
+   "ar": "جبن",
+   "en": "cheese",
+   "hi": "पनीर"
+  },
+  "life.food_drink.fi_0217": {
+   "ar": "بيض",
+   "en": "egg",
+   "hi": "अंडा"
+  },
+  "life.food_drink.fi_0218": {
+   "ar": "زبدة",
+   "en": "butter",
+   "hi": "मक्खन"
+  },
+  "life.food_drink.fi_0219": {
+   "ar": "عسل",
+   "en": "honey",
+   "hi": "शहद"
+  },
+  "life.food_drink.fi_0220": {
+   "ar": "شاي",
+   "en": "tea",
+   "hi": "चाय"
+  },
+  "life.food_drink.fi_0221": {
+   "ar": "قهوة",
+   "en": "coffee",
+   "hi": "कॉफी"
+  },
+  "life.food_drink.fi_0222": {
+   "ar": "عصير",
+   "en": "juice",
+   "hi": "रस"
+  },
+  "life.food_drink.fi_0223": {
+   "ar": "دجاج",
+   "en": "chicken",
+   "hi": "मुर्गी"
+  },
+  "life.food_drink.fi_0224": {
+   "ar": "سمك",
+   "en": "fish",
+   "hi": "मछली"
+  },
+  "life.food_drink.fi_0225": {
+   "ar": "لحم بقر",
+   "en": "beef",
+   "hi": "गोमांस"
+  },
+  "life.food_drink.fi_0226": {
+   "ar": "حساء",
+   "en": "soup",
+   "hi": "सूप"
+  },
+  "life.food_drink.fi_0227": {
+   "ar": "سلطة",
+   "en": "salad",
+   "hi": "सलाद"
+  },
+  "life.food_drink.fi_0228": {
+   "ar": "كعكة",
+   "en": "cake",
+   "hi": "केक"
+  },
+  "life.food_drink.fi_0229": {
+   "ar": "لبن",
+   "en": "yogurt",
+   "hi": "दही"
+  },
+  "life.food_drink.fi_0230": {
+   "ar": "مربى",
+   "en": "jam",
+   "hi": "जैम"
+  },
+  "life.food_drink.fi_0231": {
+   "ar": "معكرونة",
+   "en": "pasta",
+   "hi": "पास्ता"
+  },
+  "life.food_drink.fi_0232": {
+   "ar": "شطيرة",
+   "en": "sandwich",
+   "hi": "सैंडविच"
+  },
+  "life.food_drink.fi_0233": {
+   "ar": "بسكويت",
+   "en": "cookie",
+   "hi": "बिस्कुट"
+  },
+  "life.food_drink.fi_0234": {
+   "ar": "مثلجات",
+   "en": "ice cream",
+   "hi": "आइसक्रीम"
+  },
+  "life.food_drink.fi_0235": {
+   "ar": "لحم ضأن",
+   "en": "mutton",
+   "hi": "भेड़ का मांस"
+  },
+  "life.food_drink.fi_0236": {
+   "ar": "فطيرة",
+   "en": "pie",
+   "hi": "पाई"
+  },
+  "life.food_drink.fi_0237": {
+   "ar": "فطور",
+   "en": "breakfast",
+   "hi": "नाश्ता"
   }
  },
  "items": {
@@ -2094,12 +2652,15 @@
   "life.family_traits.brave": "rohkea",
   "life.family_traits.brother": "veli",
   "life.family_traits.calm": "rauhallinen",
+  "life.family_traits.caring": "välittävä",
   "life.family_traits.cheerful": "iloinen",
   "life.family_traits.child": "lapsi",
   "life.family_traits.cousin": "serkku",
   "life.family_traits.creative": "luova",
   "life.family_traits.curious": "utelias",
   "life.family_traits.daughter": "tytär",
+  "life.family_traits.diligent": "ahkera",
+  "life.family_traits.fair": "reilu",
   "life.family_traits.family": "perhe",
   "life.family_traits.father": "isä",
   "life.family_traits.fi_0327": "perhe",
@@ -2136,20 +2697,27 @@
   "life.family_traits.fi_0358": "vastuullinen",
   "life.family_traits.fi_0359": "utelias",
   "life.family_traits.fi_0360": "luova",
+  "life.family_traits.flexible": "joustava",
   "life.family_traits.friend": "ystävä",
   "life.family_traits.generous": "antelias",
+  "life.family_traits.gentle": "lempeä",
   "life.family_traits.grandfather": "isoisä",
   "life.family_traits.grandmother": "isoäiti",
   "life.family_traits.grateful": "kiitollinen",
   "life.family_traits.happy": "onnellinen",
   "life.family_traits.helpful": "avulias",
   "life.family_traits.honest": "rehellinen",
+  "life.family_traits.hopeful": "toiveikas",
   "life.family_traits.humble": "nöyryys",
   "life.family_traits.kind": "ystävällinen",
+  "life.family_traits.loyal": "uskollinen",
+  "life.family_traits.mature": "kypsä",
+  "life.family_traits.modest": "vaatimaton",
   "life.family_traits.mother": "äiti",
   "life.family_traits.neighbor": "naapuri",
   "life.family_traits.patient": "kärsivällinen",
   "life.family_traits.polite": "kohtelias",
+  "life.family_traits.reliable": "luotettava",
   "life.family_traits.responsible": "vastuullinen",
   "life.family_traits.sister": "sisar",
   "life.family_traits.smart": "älykäs",
@@ -2615,6 +3183,8 @@
   "life.relationships.widow": "leski",
   "life.relationships.wife": "vaimo",
   "life.relationships.woman": "nainen",
+  "life.restaurant.appetite": "ruokahalu",
+  "life.restaurant.beverage": "juoma",
   "life.restaurant.bill": "lasku",
   "life.restaurant.bowl": "kulho",
   "life.restaurant.breakfast": "aamiainen",
@@ -2627,10 +3197,12 @@
   "life.restaurant.dinner": "illallinen",
   "life.restaurant.enjoy_your_meal": "hyvää ruokahalua",
   "life.restaurant.fast_food": "pikaruoka",
+  "life.restaurant.feast": "juhla-ateria",
   "life.restaurant.fork": "haarukka",
   "life.restaurant.full": "kylläinen",
   "life.restaurant.hungry": "nälkäinen",
   "life.restaurant.i_am_vegetarian": "olen kasvissyöjä",
+  "life.restaurant.ketchup": "ketsuppi",
   "life.restaurant.knife": "veitsi",
   "life.restaurant.lunch": "lounas",
   "life.restaurant.main_course": "pääruoka",
@@ -2639,10 +3211,12 @@
   "life.restaurant.not_spicy": "mietoa ruokaa",
   "life.restaurant.order": "tilaus",
   "life.restaurant.plate": "lautanen",
+  "life.restaurant.portion": "annos",
   "life.restaurant.reservation": "pöytävaraus",
   "life.restaurant.restaurant": "ravintola",
   "life.restaurant.salad": "salaatti",
   "life.restaurant.salt_shaker": "suolasirotin",
+  "life.restaurant.soup": "keitto",
   "life.restaurant.spicy_food": "tulinen ruoka",
   "life.restaurant.spoon": "lusikka",
   "life.restaurant.starter": "alkuruoka",
@@ -2652,6 +3226,7 @@
   "life.restaurant.the_bill_please": "lasku, kiitos",
   "life.restaurant.tip": "tippi",
   "life.restaurant.tray": "tarjotin",
+  "life.restaurant.utensil": "ruokailuvälineet",
   "life.restaurant.waiter": "tarjoilija",
   "life.restaurant.waitress": "tarjoilijatar",
   "life.restaurant.water_please": "vettä, kiitos",
@@ -2688,8 +3263,9 @@
   "life.shopping.cashier": "kassanhoitaja",
   "life.shopping.change": "vaihtoraha",
   "life.shopping.cheap": "halpa",
+  "life.shopping.checkout": "kassa",
   "life.shopping.closed": "suljettu",
-  "life.shopping.credit_card": "luottokortti",
+  "life.shopping.coupon": "kuponki",
   "life.shopping.customer": "asiakas",
   "life.shopping.delivery": "toimitus",
   "life.shopping.discount": "alennus",
@@ -2706,8 +3282,11 @@
   "life.shopping.packet": "paketti",
   "life.shopping.pay": "maksaa",
   "life.shopping.price": "hinta",
+  "life.shopping.purchase": "osto",
+  "life.shopping.queue": "jono",
   "life.shopping.receipt": "kuitti",
   "life.shopping.refund": "hyvitys",
+  "life.shopping.retail": "vähittäiskauppa",
   "life.shopping.return": "palauttaa",
   "life.shopping.sale": "alennusmyynti",
   "life.shopping.scale_shop": "kauppavaaka",
@@ -2720,6 +3299,8 @@
   "life.shopping.size": "koko",
   "life.shopping.supermarket": "supermarket",
   "life.shopping.try_on": "sovittaa",
+  "life.shopping.voucher": "lahjakortti",
+  "life.shopping.warranty": "takuu",
   "life.shopping.weigh": "punnita",
   "life.spices_grains.almond": "manteli",
   "life.spices_grains.baking_powder": "leivinjauhe",
@@ -2881,6 +3462,9 @@
   "study.calendar.august": "elokuu",
   "study.calendar.autumn": "syksy",
   "study.calendar.calendar": "kalenteri",
+  "study.calendar.century": "vuosisata",
+  "study.calendar.daily": "päivittäinen",
+  "study.calendar.dawn": "aamunkoitto",
   "study.calendar.day": "päivä",
   "study.calendar.day_of_the_month": "päivämäärä",
   "study.calendar.december": "joulukuu",
@@ -2899,6 +3483,7 @@
   "study.calendar.minute": "minuutti",
   "study.calendar.monday": "maanantai",
   "study.calendar.month": "kuukausi",
+  "study.calendar.monthly": "kuukausittainen",
   "study.calendar.morning": "aamu",
   "study.calendar.night": "yö",
   "study.calendar.noon": "keskipäivä",
@@ -2912,13 +3497,18 @@
   "study.calendar.spring": "kevät",
   "study.calendar.summer": "kesä",
   "study.calendar.sunday": "sunnuntai",
+  "study.calendar.sunrise": "auringonnousu",
+  "study.calendar.sunset": "auringonlasku",
   "study.calendar.thursday": "torstai",
   "study.calendar.tuesday": "tiistai",
   "study.calendar.wednesday": "keskiviikko",
   "study.calendar.week": "viikko",
+  "study.calendar.weekday": "arkipäivä",
   "study.calendar.weekend": "viikonloppu",
+  "study.calendar.weekly": "viikoittainen",
   "study.calendar.winter": "talvi",
   "study.calendar.year": "vuosi",
+  "study.calendar.yearly": "vuosittainen",
   "study.computing.account": "tili",
   "study.computing.application": "sovellus",
   "study.computing.backup": "varmuuskopio",
@@ -3867,7 +4457,6 @@
   "world.birds_insects.wing": "siipi",
   "world.buildings_places.apartment": "asunto",
   "world.buildings_places.bakery": "leipomo",
-  "world.buildings_places.bank": "pankki",
   "world.buildings_places.bridge": "silta",
   "world.buildings_places.building": "rakennus",
   "world.buildings_places.castle": "linna",
@@ -3983,21 +4572,26 @@
   "world.countries.united_kingdom": "Britannia",
   "world.countries.united_states": "Yhdysvallat",
   "world.directions.address": "osoite",
+  "world.directions.ahead": "edessä",
   "world.directions.beside": "vieressä",
   "world.directions.compass": "kompassi",
   "world.directions.corner": "kulma",
+  "world.directions.diagonal": "lävistäjä",
   "world.directions.distance": "etäisyys",
   "world.directions.down": "alas",
   "world.directions.far": "kaukana",
   "world.directions.go_straight": "mene suoraan",
   "world.directions.here": "tässä",
   "world.directions.intersection": "risteys",
+  "world.directions.landmark": "maamerkki",
   "world.directions.left": "vasen",
   "world.directions.lost_way": "eksyminen",
   "world.directions.map_reading": "kartan lukeminen",
   "world.directions.middle": "keskellä",
   "world.directions.near": "lähellä",
+  "world.directions.nearest": "lähin",
   "world.directions.opposite": "vastapäätä",
+  "world.directions.parallel": "yhdensuuntainen",
   "world.directions.right": "oikea",
   "world.directions.road_sign": "liikennemerkki",
   "world.directions.route": "reitti",
@@ -5613,12 +6207,15 @@
   "life.family_traits.brave": "A1",
   "life.family_traits.brother": "A1",
   "life.family_traits.calm": "A1",
+  "life.family_traits.caring": "B2",
   "life.family_traits.cheerful": "A1",
   "life.family_traits.child": "A1",
   "life.family_traits.cousin": "A1",
   "life.family_traits.creative": "A1",
   "life.family_traits.curious": "A1",
   "life.family_traits.daughter": "A1",
+  "life.family_traits.diligent": "B2",
+  "life.family_traits.fair": "B2",
   "life.family_traits.family": "A1",
   "life.family_traits.father": "A2",
   "life.family_traits.fi_0327": "A2",
@@ -5655,20 +6252,27 @@
   "life.family_traits.fi_0358": "B2",
   "life.family_traits.fi_0359": "B2",
   "life.family_traits.fi_0360": "B2",
+  "life.family_traits.flexible": "B2",
   "life.family_traits.friend": "B2",
   "life.family_traits.generous": "B2",
+  "life.family_traits.gentle": "B2",
   "life.family_traits.grandfather": "B2",
   "life.family_traits.grandmother": "B2",
   "life.family_traits.grateful": "B2",
   "life.family_traits.happy": "B2",
   "life.family_traits.helpful": "B2",
   "life.family_traits.honest": "B2",
+  "life.family_traits.hopeful": "B2",
   "life.family_traits.humble": "B2",
   "life.family_traits.kind": "B2",
+  "life.family_traits.loyal": "B2",
+  "life.family_traits.mature": "B2",
+  "life.family_traits.modest": "B2",
   "life.family_traits.mother": "B2",
   "life.family_traits.neighbor": "B2",
   "life.family_traits.patient": "B2",
   "life.family_traits.polite": "B2",
+  "life.family_traits.reliable": "B2",
   "life.family_traits.responsible": "B2",
   "life.family_traits.sister": "B2",
   "life.family_traits.smart": "B2",
@@ -6134,6 +6738,8 @@
   "life.relationships.widow": "B2",
   "life.relationships.wife": "B2",
   "life.relationships.woman": "B2",
+  "life.restaurant.appetite": "B2",
+  "life.restaurant.beverage": "B2",
   "life.restaurant.bill": "A1",
   "life.restaurant.bowl": "A1",
   "life.restaurant.breakfast": "A1",
@@ -6146,10 +6752,12 @@
   "life.restaurant.dinner": "A1",
   "life.restaurant.enjoy_your_meal": "A1",
   "life.restaurant.fast_food": "A1",
+  "life.restaurant.feast": "B2",
   "life.restaurant.fork": "A2",
   "life.restaurant.full": "A2",
   "life.restaurant.hungry": "A2",
   "life.restaurant.i_am_vegetarian": "A2",
+  "life.restaurant.ketchup": "B2",
   "life.restaurant.knife": "A2",
   "life.restaurant.lunch": "A2",
   "life.restaurant.main_course": "A2",
@@ -6158,10 +6766,12 @@
   "life.restaurant.not_spicy": "A2",
   "life.restaurant.order": "A2",
   "life.restaurant.plate": "A2",
+  "life.restaurant.portion": "B2",
   "life.restaurant.reservation": "B1",
   "life.restaurant.restaurant": "B1",
   "life.restaurant.salad": "B2",
   "life.restaurant.salt_shaker": "B1",
+  "life.restaurant.soup": "B2",
   "life.restaurant.spicy_food": "B1",
   "life.restaurant.spoon": "B1",
   "life.restaurant.starter": "B1",
@@ -6171,6 +6781,7 @@
   "life.restaurant.the_bill_please": "B1",
   "life.restaurant.tip": "B1",
   "life.restaurant.tray": "B1",
+  "life.restaurant.utensil": "B2",
   "life.restaurant.waiter": "B2",
   "life.restaurant.waitress": "B2",
   "life.restaurant.water_please": "B2",
@@ -6207,8 +6818,9 @@
   "life.shopping.cashier": "A1",
   "life.shopping.change": "A1",
   "life.shopping.cheap": "A1",
+  "life.shopping.checkout": "B2",
   "life.shopping.closed": "A1",
-  "life.shopping.credit_card": "A1",
+  "life.shopping.coupon": "B2",
   "life.shopping.customer": "A1",
   "life.shopping.delivery": "A2",
   "life.shopping.discount": "A2",
@@ -6225,8 +6837,11 @@
   "life.shopping.packet": "B1",
   "life.shopping.pay": "B1",
   "life.shopping.price": "B1",
+  "life.shopping.purchase": "B2",
+  "life.shopping.queue": "B2",
   "life.shopping.receipt": "B1",
   "life.shopping.refund": "B1",
+  "life.shopping.retail": "B2",
   "life.shopping.return": "B1",
   "life.shopping.sale": "B1",
   "life.shopping.scale_shop": "B1",
@@ -6239,6 +6854,8 @@
   "life.shopping.size": "B2",
   "life.shopping.supermarket": "B2",
   "life.shopping.try_on": "B2",
+  "life.shopping.voucher": "B2",
+  "life.shopping.warranty": "B2",
   "life.shopping.weigh": "B2",
   "life.spices_grains.almond": "A2",
   "life.spices_grains.baking_powder": "B2",
@@ -6400,6 +7017,9 @@
   "study.calendar.august": "A1",
   "study.calendar.autumn": "A1",
   "study.calendar.calendar": "A1",
+  "study.calendar.century": "B2",
+  "study.calendar.daily": "B2",
+  "study.calendar.dawn": "B2",
   "study.calendar.day": "A1",
   "study.calendar.day_of_the_month": "A1",
   "study.calendar.december": "A1",
@@ -6418,6 +7038,7 @@
   "study.calendar.minute": "A2",
   "study.calendar.monday": "A2",
   "study.calendar.month": "A2",
+  "study.calendar.monthly": "B2",
   "study.calendar.morning": "B2",
   "study.calendar.night": "B2",
   "study.calendar.noon": "A2",
@@ -6431,13 +7052,18 @@
   "study.calendar.spring": "B1",
   "study.calendar.summer": "B1",
   "study.calendar.sunday": "B1",
+  "study.calendar.sunrise": "B2",
+  "study.calendar.sunset": "B2",
   "study.calendar.thursday": "B1",
   "study.calendar.tuesday": "B1",
   "study.calendar.wednesday": "B1",
   "study.calendar.week": "B1",
+  "study.calendar.weekday": "B2",
   "study.calendar.weekend": "B2",
+  "study.calendar.weekly": "B2",
   "study.calendar.winter": "B2",
   "study.calendar.year": "B2",
+  "study.calendar.yearly": "B2",
   "study.computing.account": "B1",
   "study.computing.application": "B1",
   "study.computing.backup": "B1",
@@ -7386,7 +8012,6 @@
   "world.birds_insects.wing": "B2",
   "world.buildings_places.apartment": "A2",
   "world.buildings_places.bakery": "A2",
-  "world.buildings_places.bank": "A2",
   "world.buildings_places.bridge": "A2",
   "world.buildings_places.building": "A2",
   "world.buildings_places.castle": "A2",
@@ -7502,21 +8127,26 @@
   "world.countries.united_kingdom": "B2",
   "world.countries.united_states": "B2",
   "world.directions.address": "A1",
+  "world.directions.ahead": "B1",
   "world.directions.beside": "A1",
   "world.directions.compass": "B1",
   "world.directions.corner": "A1",
+  "world.directions.diagonal": "B1",
   "world.directions.distance": "A1",
   "world.directions.down": "A1",
   "world.directions.far": "A1",
   "world.directions.go_straight": "A1",
   "world.directions.here": "A1",
   "world.directions.intersection": "A1",
+  "world.directions.landmark": "B1",
   "world.directions.left": "A1",
   "world.directions.lost_way": "A1",
   "world.directions.map_reading": "A1",
   "world.directions.middle": "A2",
   "world.directions.near": "A2",
+  "world.directions.nearest": "B1",
   "world.directions.opposite": "A2",
+  "world.directions.parallel": "B1",
   "world.directions.right": "A2",
   "world.directions.road_sign": "A2",
   "world.directions.route": "A2",
