@@ -31,6 +31,10 @@
  },
  "life.feelings.apathetic": "апатичен",
  "life.feelings.indifferent": "безразличен",
+ "life.food_drink.bg_1691_a2": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "охладено прясно мляко"
+ },
  "life.food_drink.bg_5933_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "варено кокоше яйце продукт"
@@ -43,6 +47,10 @@
  "life.medical.runny_nose": {
   "reason": "spot-check: reviewer flagged it",
   "word": "течащ нос"
+ },
+ "life.produce.bg_0910_a2": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "кисел лимон"
  },
  "life.produce.bg_5922_a1": {
   "reason": "spot-check: reviewer flagged it",
@@ -69,6 +77,10 @@
  "life.spices_grains.bg_5945_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "фино пшенично брашно продукт"
+ },
+ "life.spices_grains.bg_6020_a2": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "сушена дива мащерка билка"
  },
  "life.spices_grains.bg_6022_a2": {
   "reason": "spot-check: reviewer flagged it",
@@ -147,6 +159,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "ароматни семена кардамон подправка"
  },
+ "v_bg_01822": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "ситен пшеничен грис зърнена"
+ },
  "v_bg_01824": {
   "reason": "spot-check: reviewer flagged it",
   "word": "сушен ароматен босилек билка"
@@ -211,6 +227,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "смлян черен пипер нов нов"
  },
+ "v_bg_02290": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "къса ежедневна пола нов"
+ },
  "v_bg_02303": {
   "reason": "spot-check: reviewer flagged it",
   "word": "здрав преден зъб нов"
@@ -227,6 +247,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "правя добро другите нов"
  },
+ "v_bg_02404": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "лек топъл бриз вятър"
+ },
  "v_bg_02405": {
   "reason": "spot-check: reviewer flagged it",
   "word": "бистри морски води бряг"
@@ -242,6 +266,10 @@
  "v_bg_02415": {
   "reason": "spot-check: reviewer flagged it",
   "word": "бърз силен кон нов"
+ },
+ "v_bg_02434": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "международно градско летище град"
  },
  "v_bg_02452": {
   "reason": "spot-check: reviewer flagged it",
@@ -3607,6 +3635,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "лек преносим лаптоп нов нов"
  },
+ "v_bg_04027": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "цяла календарна седмица нов"
+ },
  "v_bg_04047": {
   "reason": "spot-check: reviewer flagged it",
   "word": "малко след всичко нов"
@@ -3643,9 +3675,17 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "голямо морско пристанище бряг"
  },
+ "v_bg_04136": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "сезонна разпродажба стоки магазин"
+ },
  "v_bg_04150": {
   "reason": "spot-check: reviewer flagged it",
   "word": "ясен контраст цветове стая нов"
+ },
+ "v_bg_04160": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "ленена покривка на маса нов"
  },
  "v_bg_04165": {
   "reason": "repeated word (degenerate text)",
@@ -6731,6 +6771,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "кратка ръчна бележка"
  },
+ "v_bg_05377": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "тънка козметична пинсета баня"
+ },
  "v_bg_05439": {
   "reason": "spot-check: reviewer flagged it",
   "word": "ароматен зелен чай нов"
@@ -7335,6 +7379,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "слънчев балкон с гледка нов нов"
  },
+ "v_bg_05917": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "изтривалка при вход у дома"
+ },
  "v_bg_05926": {
   "reason": "spot-check: reviewer flagged it",
   "word": "електрически бойлер вода в къща нов"
@@ -7922,6 +7970,10 @@
  "v_bg_06117": {
   "reason": "repeated word (degenerate text)",
   "word": "специалист фармацевт аптека град нов нов"
+ },
+ "v_bg_06118": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "разследващ прес журналист редакция"
  },
  "v_bg_06121": {
   "reason": "repeated word (degenerate text)",
