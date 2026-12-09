@@ -7,6 +7,10 @@
   "reason": "candidate rejected by reviewer",
   "word": "denní hřeben pro úpravu vlasů"
  },
+ "home.bathroom.cs_3401": {
+  "reason": "candidate rejected by reviewer",
+  "word": "čistá podlaha koupelny denně"
+ },
  "home.bedding_laundry.prayer_mat": "modlitební koberec",
  "home.bedroom.cs_3183": {
   "reason": "candidate rejected by reviewer",
@@ -61,6 +65,14 @@
   "reason": "candidate rejected by reviewer",
   "word": "pohyblivý kolenní kloub v pohybu"
  },
+ "life.body_health.cs_3416": {
+  "reason": "candidate rejected by reviewer",
+  "word": "zdravá záda v těle"
+ },
+ "life.body_health.cs_3417": {
+  "reason": "candidate rejected by reviewer",
+  "word": "zdravá hlava při odpočinku"
+ },
  "life.clothing.cs_3048": {
   "reason": "candidate rejected by reviewer",
   "word": "silný vlněný svetr v zimě"
@@ -89,6 +101,10 @@
  "life.polite_phrases.cs_3209": {
   "reason": "candidate rejected by reviewer",
   "word": "dobrou noc všem lidem v noci"
+ },
+ "life.polite_phrases.cs_3429": {
+  "reason": "candidate rejected by reviewer",
+  "word": "na shledanou šťastnou cestu"
  },
  "life.produce.cs_2611": {
   "reason": "candidate rejected by reviewer",
@@ -133,6 +149,10 @@
   "reason": "candidate rejected by reviewer",
   "word": "předložka s trvale ve větě"
  },
+ "study.grammar_links.cs_3444": {
+  "reason": "candidate rejected by reviewer",
+  "word": "vylučovací výraz pouze v jasném projevu"
+ },
  "study.numbers_time.cs_3078": {
   "reason": "candidate rejected by reviewer",
   "word": "šesté číslo šest v pořadí"
@@ -148,6 +168,18 @@
  "study.numbers_time.cs_3230": {
   "reason": "candidate rejected by reviewer",
   "word": "zítra brzy ráno v určený čas"
+ },
+ "study.numbers_time.cs_3304": {
+  "reason": "candidate rejected by reviewer",
+  "word": "sedmé číslo sedm v pořadí"
+ },
+ "study.numbers_time.cs_3447": {
+  "reason": "candidate rejected by reviewer",
+  "word": "páté číslo pět v pořadí"
+ },
+ "study.numbers_time.cs_3448": {
+  "reason": "candidate rejected by reviewer",
+  "word": "desáté číslo deset v pořadí"
  },
  "study.office_tech.cs_3231": {
   "reason": "candidate rejected by reviewer",
@@ -190,6 +222,10 @@
   "reason": "candidate rejected by reviewer",
   "word": "znám dobře pravda věc"
  },
+ "verbs.future.cs_3348": {
+  "reason": "candidate rejected by reviewer",
+  "word": "uctivě a srdečně uctím hosta"
+ },
  "verbs.past.cs_3034": {
   "reason": "candidate rejected by reviewer",
   "word": "opatrně jsem zavřel rám okna"
@@ -221,6 +257,10 @@
  "verbs.past.cs_3284": {
   "reason": "candidate rejected by reviewer",
   "word": "upřímně a vděčně jsem poděkoval příteli"
+ },
+ "verbs.past.cs_3485": {
+  "reason": "candidate rejected by reviewer",
+  "word": "ráno jsem vyvětral vzduch v pokoji"
  },
  "verbs.present.cs_3035": {
   "reason": "candidate rejected by reviewer",
@@ -274,6 +314,22 @@
   "reason": "candidate rejected by reviewer",
   "word": "přicházím na nádraží včas"
  },
+ "verbs.present.cs_3297": {
+  "reason": "candidate rejected by reviewer",
+  "word": "pravidelně denně řeší cvičení"
+ },
+ "verbs.present.cs_3319": {
+  "reason": "candidate rejected by reviewer",
+  "word": "cestujeme s úplnou dochvilností"
+ },
+ "verbs.present.cs_3421": {
+  "reason": "candidate rejected by reviewer",
+  "word": "každý den jíme jídlo včas"
+ },
+ "verbs.present.cs_3439": {
+  "reason": "candidate rejected by reviewer",
+  "word": "pozorně se učí nový údaj"
+ },
  "world.animals_plants.cs_3085": {
   "reason": "candidate rejected by reviewer",
   "word": "silný horský lev v lese"
@@ -303,6 +359,10 @@
  "world.materials_shop.cs_3249": {
   "reason": "candidate rejected by reviewer",
   "word": "pevné železo v dílně v práci"
+ },
+ "world.materials_shop.cs_3324": {
+  "reason": "candidate rejected by reviewer",
+  "word": "jemné přírodní hedvábí v oděvu"
  },
  "world.nature_weather.cs_3250": {
   "reason": "candidate rejected by reviewer",
