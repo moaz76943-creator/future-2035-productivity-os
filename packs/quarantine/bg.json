@@ -28,6 +28,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "тон боя върху стена"
  },
+ "home.decor_light.rug": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "пътека"
+ },
  "home.house_rooms.prayer_room": "молитвена стая",
  "home.kitchen.bg_0143": {
   "reason": "spot-check: reviewer flagged it",
@@ -142,6 +146,10 @@
  "study.calendar.eid_al_adha": "Курбан Байрам",
  "study.calendar.eid_al_fitr": "Рамазан Байрам",
  "study.calendar.ramadan": "Рамадан",
+ "study.grammar_links.bg_1101_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "местоимение онзи"
+ },
  "study.grammar_links.bg_1105_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "наречие много"
@@ -174,6 +182,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "множество"
  },
+ "study.school.bg_0368": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "химикал"
+ },
  "study.verbs_daily.pray": "моля се",
  "v_bg_01509": {
   "reason": "spot-check: reviewer flagged it",
@@ -198,6 +210,10 @@
  "v_bg_01644": {
   "reason": "spot-check: reviewer flagged it",
   "word": "цветова композиция стая"
+ },
+ "v_bg_01646": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "практична отварачка консерви"
  },
  "v_bg_01682": {
   "reason": "spot-check: reviewer flagged it",
@@ -302,6 +318,10 @@
  "v_bg_02044": {
   "reason": "spot-check: reviewer flagged it",
   "word": "настолен компютър офис"
+ },
+ "v_bg_02075": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "говоря спокойно колега"
  },
  "v_bg_02099": {
   "reason": "spot-check: reviewer flagged it",
@@ -442,6 +462,10 @@
  "v_bg_02464": {
   "reason": "spot-check: reviewer flagged it",
   "word": "естествено сурово дърво дърводелство"
+ },
+ "v_bg_02471": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "метални дребни монети каса"
  },
  "v_bg_02490": {
   "reason": "spot-check: reviewer flagged it",
@@ -3923,6 +3947,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "голямо морско пристанище бряг"
  },
+ "v_bg_04112": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "северна посока път нов"
+ },
  "v_bg_04118": {
   "reason": "spot-check: reviewer flagged it",
   "word": "опитен граждански пилот авиация"
@@ -7107,6 +7135,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "много отговорен ръководител нов"
  },
+ "v_bg_05498": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "мащабен изследователски проект нов"
+ },
  "v_bg_05508": {
   "reason": "spot-check: reviewer flagged it",
   "word": "спокойно вечерно време нов"
@@ -7147,6 +7179,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "умерен местен климат природа"
  },
+ "v_bg_05562": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "висок петнист жираф нов"
+ },
  "v_bg_05569": {
   "reason": "spot-check: reviewer flagged it",
   "word": "разлистен клон дърво пролет"
@@ -7162,6 +7198,10 @@
  "v_bg_05613": {
   "reason": "spot-check: reviewer flagged it",
   "word": "отлично качество изработка продукт"
+ },
+ "v_bg_05628": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "топлоустойчива ръкавица за фурна нов"
  },
  "v_bg_05632": {
   "reason": "repeated word (degenerate text)",
@@ -7591,6 +7631,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "естествен планински водопад долина нов"
  },
+ "v_bg_05815": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "зелена планинска долина природа нов"
+ },
  "v_bg_05822": {
   "reason": "repeated word (degenerate text)",
   "word": "висок петнист жираф нов нов"
@@ -7634,6 +7678,10 @@
  "v_bg_05860": {
   "reason": "spot-check: reviewer flagged it",
   "word": "приятелски подготвителен мач игрище нов"
+ },
+ "v_bg_05864": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "виден спортен успех отбор нов"
  },
  "v_bg_05866": {
   "reason": "repeated word (degenerate text)",
@@ -9782,6 +9830,10 @@
  "v_bg_06581": {
   "reason": "repeated word (degenerate text)",
   "word": "основни производствени суровини производство нов нов нов нов"
+ },
+ "world.animals_plants.bg_6439_a2": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "голям сив слон савана"
  },
  "world.buildings_places.bank": "банка",
  "world.buildings_places.mosque": "джамия",
