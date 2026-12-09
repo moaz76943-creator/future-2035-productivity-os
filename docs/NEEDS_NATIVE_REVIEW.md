@@ -69,3 +69,7 @@ No native review. Check first: `hu` "Ebben az ügyben hívom", "Később kitiszt
 ## Phrases batch 7 (id ms vi ca hr sk, batch-1 phrases)
 - id/ms: Anda/anda for service, kamu/awak for friends; ms "Terima kasih tidak terhingga" and id "Selamat atas keberhasilanmu" were shortened for the 48-char limit.
 - vi: bạn used throughout (no age/status pronouns); ca: vostè/vós vs tu split; hr/sk: Vi/vy service, ti/ty friends; masculine past forms (hr/sk "Želio/Chcel", "Nisam siguran") are defaults to review.
+
+## Phrases batch 8 (id ms vi ca hr sk, batch-2 phrases)
+- id/ms: kamu/awak vs Anda split as in batch 7; "PR" (id, homework) is colloquial, check. id/ms "this is my brother/sister" use kakak/adik wording (age-neutral); vi uses "anh hoặc em" for the same reason.
+- ca/hr/sk: tu for friends, vostè/Vi for service; masculine speaker forms are defaults. vi class "em" (student to teacher) to review.
