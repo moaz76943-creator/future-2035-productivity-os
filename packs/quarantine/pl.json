@@ -10,10 +10,18 @@
  "study.calendar.eid_al_adha": "Id al-Adha",
  "study.calendar.eid_al_fitr": "Id al-Fitr",
  "study.calendar.ramadan": "ramadan",
+ "study.school.pl_7149": {
+  "reason": "candidate rejected by reviewer",
+  "word": "praca domowa pisemna"
+ },
  "study.verbs_daily.pray": "modlić się",
  "v_pl_02001": {
   "reason": "repeated word (degenerate text)",
   "word": "nie dziękuję uprzejmie nowy nowy"
+ },
+ "v_pl_02103": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "porcelanowa filiżanka do kawy nowy"
  },
  "v_pl_02153": {
   "reason": "repeated word (degenerate text)",
@@ -982,6 +990,10 @@
  "v_pl_02651": {
   "reason": "repeated word (degenerate text)",
   "word": "wolne dzikie zwierzę nowy nowy nowy"
+ },
+ "v_pl_02654": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "nowoczesny samochód rodzinny podróży nowy"
  },
  "v_pl_02661": {
   "reason": "repeated word (degenerate text)",
@@ -2347,6 +2359,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "jasna gwiazda nocna niebo nowy nowy"
  },
+ "v_pl_03149": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "wierny domowy pies dom nowy"
+ },
  "v_pl_03150": {
   "reason": "repeated word (degenerate text)",
   "word": "śpiewający ptak leśny przyroda nowy nowy nowy"
@@ -2422,6 +2438,14 @@
  "v_pl_03573": {
   "reason": "repeated word (degenerate text)",
   "word": "dolna część pleców nowy nowy"
+ },
+ "v_pl_03746": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "szklany dzbanek na wodę nowy"
+ },
+ "v_pl_03765": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "nawilżający krem do rąk nowy"
  },
  "v_pl_03811": {
   "reason": "repeated word (degenerate text)",
@@ -3175,6 +3199,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "dziewiąta liczba dziewięć nowy nowy nowy"
  },
+ "v_pl_04204": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "liczba całkowita sto nowy"
+ },
  "v_pl_04205": {
   "reason": "repeated word (degenerate text)",
   "word": "pełny tydzień kalendarzowy nowy nowy"
@@ -3602,6 +3630,10 @@
  "v_pl_04420": {
   "reason": "repeated word (degenerate text)",
   "word": "domowy świeży twaróg nowy nowy nowy nowy"
+ },
+ "v_pl_04421": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "aromatyczny mielony kmin nowy"
  },
  "v_pl_04422": {
   "reason": "repeated word (degenerate text)",
@@ -4563,6 +4595,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "cicha wąska uliczka nowy nowy nowy nowy"
  },
+ "v_pl_04848": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "narodowa drużyna sportowa mistrzostwa"
+ },
  "v_pl_04849": {
   "reason": "repeated word (degenerate text)",
   "word": "doświadczony trener drużyny nowy nowy nowy nowy nowy"
@@ -5247,6 +5283,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "naprawdę świetna robota dzisiaj nowy nowy"
  },
+ "v_pl_06056": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "złota pora jesienna przyroda nowy"
+ },
  "v_pl_06057": {
   "reason": "repeated word (degenerate text)",
   "word": "naturalny wodospad górski dolinie nowy nowy"
@@ -5342,6 +5382,10 @@
  "v_pl_06139": {
   "reason": "repeated word (degenerate text)",
   "word": "cienki pilnik do paznokci nowy nowy"
+ },
+ "v_pl_06142": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "odpływ podłogowy w łazience nowy"
  },
  "v_pl_06144": {
   "reason": "repeated word (degenerate text)",
@@ -6034,6 +6078,10 @@
  "v_pl_06485": {
   "reason": "repeated word (degenerate text)",
   "word": "zimą noszę ciepły płaszcz nowy nowy nowy nowy"
+ },
+ "v_pl_06504": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "całkowicie spokojny usposobienie charakter"
  },
  "v_pl_06510": {
   "reason": "repeated word (degenerate text)",
