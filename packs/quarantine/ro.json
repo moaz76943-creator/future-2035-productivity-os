@@ -8,9 +8,17 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "bleu"
  },
+ "home.colors.umber": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "umbră"
+ },
  "home.garden_clean.duster": {
   "reason": "spot-check: reviewer flagged it",
   "word": "pană de praf"
+ },
+ "home.garden_clean.ro_0753_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "grădină de casă"
  },
  "home.garden_clean.ro_1633_a2": {
   "reason": "spot-check: reviewer flagged it",
@@ -37,6 +45,14 @@
  "life.shopping.credit_card": "card de credit",
  "study.calendar.eid": "Eid",
  "study.calendar.ramadan": "Ramadan",
+ "study.computing.delete": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "șterg"
+ },
+ "study.core_verbs.ro_1236_b1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "uit cheia"
+ },
  "study.core_verbs.ro_7227": {
   "reason": "candidate rejected by reviewer",
   "word": "iau stilou birou"
@@ -53,6 +69,10 @@
  "v_ro_01559": {
   "reason": "spot-check: reviewer flagged it",
   "word": "ceașcă porțelan cafea"
+ },
+ "v_ro_01572": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "dormitor liniștit casă"
  },
  "v_ro_01602": {
   "reason": "spot-check: reviewer flagged it",
@@ -82,9 +102,17 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "oaie albă lână"
  },
+ "v_ro_01777": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "valiză solidă voiaj"
+ },
  "v_ro_01786": {
   "reason": "spot-check: reviewer flagged it",
   "word": "spre dreapta aici"
+ },
+ "v_ro_01817": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "culoare albă imaculată tavan casă"
  },
  "v_ro_01827": {
   "reason": "spot-check: reviewer flagged it",
@@ -93,6 +121,10 @@
  "v_ro_01851": {
   "reason": "spot-check: reviewer flagged it",
   "word": "dulap încăpător haine nou"
+ },
+ "v_ro_01874": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "fier călcat abur haine"
  },
  "v_ro_01884": {
   "reason": "spot-check: reviewer flagged it",
@@ -149,6 +181,10 @@
  "v_ro_02093": {
   "reason": "spot-check: reviewer flagged it",
   "word": "înainte drept mereu"
+ },
+ "v_ro_02108": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "minge piele fotbal teren"
  },
  "v_ro_02154": {
   "reason": "repeated word (degenerate text)",
@@ -2366,6 +2402,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "pară zemoasă coaptă fruct"
  },
+ "v_ro_03188": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "palmă deschisă mână anatomie"
+ },
  "v_ro_03204": {
   "reason": "spot-check: reviewer flagged it",
   "word": "copil mic vesel prunc"
@@ -2806,6 +2846,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "carton gros ambalaj depozit nou nou"
  },
+ "v_ro_03371": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "temă de casă nou"
+ },
  "v_ro_03437": {
   "reason": "spot-check: reviewer flagged it",
   "word": "cafetieră filtru casă"
@@ -2854,6 +2898,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "semințe prăjite susan nou"
  },
+ "v_ro_03744": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "ochelari întunecați soare"
+ },
  "v_ro_03750": {
   "reason": "spot-check: reviewer flagged it",
   "word": "jachetă clasică piele"
@@ -2889,6 +2937,10 @@
  "v_ro_03864": {
   "reason": "repeated word (degenerate text)",
   "word": "broască țestoasă mare mare"
+ },
+ "v_ro_03899": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "programator experimentat software birou"
  },
  "v_ro_03900": {
   "reason": "repeated word (degenerate text)",
@@ -4778,6 +4830,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "pătură caldă pentru relaxare nou nou"
  },
+ "v_ro_04838": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "măsuță laterală mică canapea"
+ },
  "v_ro_04839": {
   "reason": "repeated word (degenerate text)",
   "word": "raft lemn pe perete nou nou nou"
@@ -5354,6 +5410,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "curățenie generală întregii case"
  },
+ "v_ro_05179": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "frunze fragede spanac"
+ },
  "v_ro_05210": {
   "reason": "spot-check: reviewer flagged it",
   "word": "trening elastic antrenament"
@@ -5414,6 +5474,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "busuioc uscat aromat nou nou"
  },
+ "v_ro_05475": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "guler clasic cămașă nou"
+ },
  "v_ro_05515": {
   "reason": "spot-check: reviewer flagged it",
   "word": "ședință regulată echipă nou"
@@ -5457,6 +5521,10 @@
  "v_ro_05696": {
   "reason": "repeated word (degenerate text)",
   "word": "tăiere primăvară pomi fructiferi nou nou"
+ },
+ "v_ro_05697": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "curățenie generală întreagă casă"
  },
  "v_ro_05699": {
   "reason": "spot-check: reviewer flagged it",
@@ -5717,6 +5785,10 @@
  "v_ro_05866": {
   "reason": "repeated word (degenerate text)",
   "word": "trecere pietoni stradă nou nou"
+ },
+ "v_ro_05867": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "adresă exactă domiciliu acasă"
  },
  "v_ro_05868": {
   "reason": "repeated word (degenerate text)",
@@ -6009,6 +6081,10 @@
  "v_ro_06033": {
   "reason": "repeated word (degenerate text)",
   "word": "penar textil fermoar nou nou nou"
+ },
+ "v_ro_06035": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "lucrare diplomă universitate"
  },
  "v_ro_06036": {
   "reason": "repeated word (degenerate text)",
