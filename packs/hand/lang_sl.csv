@@ -426,7 +426,6 @@ life.shopping,supermarket,supermarket
 life.shopping,price,cena
 life.shopping,discount,popust
 life.shopping,cash,gotovina
-life.shopping,credit card,kreditna kartica
 life.shopping,receipt,račun za nakup
 life.shopping,basket,košarica
 life.shopping,shopping cart,nakupovalni voziček
@@ -1130,7 +1129,6 @@ world.buildings_places,school,šola
 world.buildings_places,hospital,bolnišnica
 world.buildings_places,mosque,mošeja
 world.buildings_places,library,knjižnica
-world.buildings_places,bank,banka
 world.buildings_places,post office,pošta
 world.buildings_places,police station,policijska postaja
 world.buildings_places,fire station,gasilska postaja

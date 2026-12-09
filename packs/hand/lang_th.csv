@@ -426,7 +426,6 @@ life.shopping,supermarket,ซูเปอร์มาร์เก็ต
 life.shopping,price,ราคา
 life.shopping,discount,ส่วนลด
 life.shopping,cash,เงินสด
-life.shopping,credit card,บัตรเครดิต
 life.shopping,receipt,ใบเสร็จรับเงิน
 life.shopping,basket,ตะกร้า
 life.shopping,shopping cart,รถเข็นช้อปปิ้ง
@@ -1130,7 +1129,6 @@ world.buildings_places,school,อาคารโรงเรียน
 world.buildings_places,hospital,โรงพยาบาล
 world.buildings_places,mosque,มัสยิด
 world.buildings_places,library,ห้องสมุดสาธารณะ
-world.buildings_places,bank,ธนาคาร
 world.buildings_places,post office,ที่ทำการไปรษณีย์
 world.buildings_places,police station,สถานีตำรวจ
 world.buildings_places,fire station,สถานีดับเพลิง
