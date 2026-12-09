@@ -73,7 +73,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get actionAdd => 'Toevoegen';
 
   @override
-  String get actionCreate => 'Maken';
+  String get actionCreate => 'Aanmaken';
 
   @override
   String get actionClose => 'Sluiten';
@@ -172,7 +172,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get stateSaved => 'Opgeslagen';
 
   @override
-  String get stateUnsaved => 'Niet-opgeslagen wijzigingen';
+  String get stateUnsaved => 'Niet opgeslagen wijzigingen';
 
   @override
   String get errorGenericTitle => 'Er ging iets mis';

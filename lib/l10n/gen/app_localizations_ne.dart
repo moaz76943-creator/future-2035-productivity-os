@@ -13,7 +13,7 @@ class AppLocalizationsNe extends AppLocalizations {
   String get appName => 'Deep Focus';
 
   @override
-  String get navHome => 'गृहपृष्ठ';
+  String get navHome => 'होम';
 
   @override
   String get navTasks => 'कार्यहरू';
@@ -22,7 +22,7 @@ class AppLocalizationsNe extends AppLocalizations {
   String get navFocus => 'ध्यान';
 
   @override
-  String get navSpaces => 'खण्डहरू';
+  String get navSpaces => 'स्पेसहरू';
 
   @override
   String get moduleProjects => 'परियोजनाहरू';
@@ -79,7 +79,7 @@ class AppLocalizationsNe extends AppLocalizations {
   String get actionClose => 'बन्द गर्नुहोस्';
 
   @override
-  String get actionBack => 'पछाडि';
+  String get actionBack => 'फर्कनुहोस्';
 
   @override
   String get actionUndo => 'पूर्ववत् गर्नुहोस्';
