@@ -92,3 +92,9 @@ No native review. Check first: `hu` "Ebben az ügyben hívom", "Később kitiszt
 - sr: Cyrillic, ekavian; Vi for service, masculine/feminine past forms avoided with neutral wording (e.g. "Не знам где сам", "Није било намерно").
 - sl: vi/ti split as in earlier batches; nb: du everywhere (Norwegian has no formal register); "Jeg skal bytte fly" for "I have a connecting flight".
 - fil: "po" only in a few service phrases; blank for "I will pay in cash", "I would like a return ticket" and "I have a connecting flight" (no natural non-English Tagalog wording confirmed). Several fil cells were shortened to fit the 48-char limit.
+
+## Phrases batch 12 (zh th sr sl nb fil, batch-2 phrases)
+- zh/th: "this is my brother/sister" left blank (needs elder/younger: 哥哥/弟弟, พี่/น้อง). th avoids gender particles; "ฉัน" in a few cells (see batch 11).
+- sr/sl: neutral wording used where a past participle would show gender; where English only allows it (feel: "Љут сам", "Lačen sem", "Utrujen sem", "Помало сам нервозан", "Ali mu lahko poveste, da sem klical") the masculine form is the default and needs a native check.
+- fil: "po" in service phrases; Latin loanwords avoided (talaksan, emerhensiya) but "email/password/wifi/app" kept as everyday Filipino usage.
+- nb: du throughout. zh_Hant is derived with OpenCC (not hand-reviewed).
