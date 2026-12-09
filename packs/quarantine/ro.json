@@ -33,6 +33,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "mână puternică sănătoasă anatomie"
  },
+ "life.drinks.pour_water": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "torn apă"
+ },
  "life.meat_fish.halal_meat": "carne halal",
  "life.produce.celery": {
   "reason": "not in Latn script",
@@ -60,6 +64,10 @@
  "study.grammar_links.ro_1980_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "destul devreme dimineața"
+ },
+ "study.school.ro_1135_a2": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "dicționar de limbă"
  },
  "study.verbs_daily.pray": "mă rog",
  "v_ro_01531": {
@@ -617,6 +625,10 @@
  "v_ro_02500": {
   "reason": "repeated word (degenerate text)",
   "word": "aspirator puternic casnic nou nou"
+ },
+ "v_ro_02506": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "cârpă uscată pentru praf nou"
  },
  "v_ro_02511": {
   "reason": "spot-check: reviewer flagged it",
@@ -2902,6 +2914,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "ochelari întunecați soare"
  },
+ "v_ro_03748": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "cravată mătase formală nou"
+ },
  "v_ro_03750": {
   "reason": "spot-check: reviewer flagged it",
   "word": "jachetă clasică piele"
@@ -3309,6 +3325,10 @@
  "v_ro_04243": {
   "reason": "repeated word (degenerate text)",
   "word": "noptieră lângă pat nou nou nou nou"
+ },
+ "v_ro_04254": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "măsuță mică laterală canapea"
  },
  "v_ro_04270": {
   "reason": "repeated word (degenerate text)",
@@ -5366,6 +5386,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "cursă stradală oraș nou nou nou"
  },
+ "v_ro_05062": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "lână naturală curată fir"
+ },
  "v_ro_05066": {
   "reason": "spot-check: reviewer flagged it",
   "word": "țesătură rezistentă țesută material"
@@ -5401,6 +5425,10 @@
  "v_ro_05155": {
   "reason": "spot-check: reviewer flagged it",
   "word": "intrați luați loc comod"
+ },
+ "v_ro_05157": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "corp iluminat tavan"
  },
  "v_ro_05163": {
   "reason": "spot-check: reviewer flagged it",
@@ -7413,6 +7441,10 @@
  "v_ro_06595": {
   "reason": "repeated word (degenerate text)",
   "word": "complet fără motiv nou nou nou nou"
+ },
+ "v_ro_06597": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "desigur fără îndoială"
  },
  "v_ro_06598": {
   "reason": "repeated word (degenerate text)",
