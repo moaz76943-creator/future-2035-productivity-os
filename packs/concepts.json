@@ -876,6 +876,11 @@
    "en": "alarm clock",
    "note": ""
   },
+  "bassinet": {
+   "emoji": "🛏️",
+   "en": "bassinet",
+   "note": "small basket-like bed for a newborn baby"
+  },
   "bed": {
    "ar": "سرير",
    "emoji": "",
@@ -887,6 +892,11 @@
    "emoji": "",
    "en": "bed frame",
    "note": ""
+  },
+  "bedding_set": {
+   "emoji": "🛏️",
+   "en": "bedding set",
+   "note": "matching set of sheets, pillowcases and cover"
   },
   "bedroom": {
    "ar": "غرفة نوم",
@@ -936,17 +946,37 @@
    "en": "blanket",
    "note": ""
   },
+  "blanket_chest": {
+   "emoji": "📦",
+   "en": "blanket chest",
+   "note": "long box at foot of bed for storing blankets"
+  },
+  "bolster_pillow": {
+   "emoji": "🛏️",
+   "en": "bolster pillow",
+   "note": "long firm pillow for support or decoration"
+  },
   "bunk_bed": {
    "ar": "سرير بطابقين",
    "emoji": "",
    "en": "bunk bed",
    "note": ""
   },
+  "comforter": {
+   "emoji": "🛏️",
+   "en": "comforter",
+   "note": "thick padded top blanket, common in US bedrooms"
+  },
   "crib": {
    "ar": "مهد طفل",
    "emoji": "",
    "en": "crib",
    "note": ""
+  },
+  "daybed": {
+   "emoji": "🛏️",
+   "en": "daybed",
+   "note": "bed that works as a sofa during the day"
   },
   "double_bed": {
    "ar": "سرير مزدوج",
@@ -972,6 +1002,31 @@
    "en": "duvet",
    "note": ""
   },
+  "duvet_cover": {
+   "emoji": "🛏️",
+   "en": "duvet cover",
+   "note": "removable washable cover for a duvet"
+  },
+  "fitted_sheet": {
+   "emoji": "🛏️",
+   "en": "fitted sheet",
+   "note": "sheet with elastic corners that grips the mattress"
+  },
+  "flat_sheet": {
+   "emoji": "🛏️",
+   "en": "flat sheet",
+   "note": "rectangular sheet laid over mattress under duvet"
+  },
+  "footboard": {
+   "emoji": "🛏️",
+   "en": "footboard",
+   "note": "panel at the foot end of a bed frame"
+  },
+  "four_poster_bed": {
+   "emoji": "🛏️",
+   "en": "four-poster bed",
+   "note": "bed with tall posts at each corner"
+  },
   "hanger": {
    "ar": "علاقة ملابس",
    "emoji": "",
@@ -984,11 +1039,26 @@
    "en": "headboard",
    "note": ""
   },
+  "humidifier": {
+   "emoji": "💧",
+   "en": "humidifier",
+   "note": "device that adds moisture to dry bedroom air"
+  },
   "lamp": {
    "ar": "مصباح طاولة",
    "emoji": "",
    "en": "lamp",
    "note": ""
+  },
+  "laundry_hamper": {
+   "emoji": "🧺",
+   "en": "laundry hamper",
+   "note": "basket for collecting dirty clothes"
+  },
+  "loft_bed": {
+   "emoji": "🛏️",
+   "en": "loft bed",
+   "note": "raised bed with usable space underneath"
   },
   "lullaby": {
    "ar": "تهويدة",
@@ -1008,17 +1078,37 @@
    "en": "mattress cover",
    "note": ""
   },
+  "mattress_protector": {
+   "emoji": "🛏️",
+   "en": "mattress protector",
+   "note": "thin pad protecting mattress from spills and wear"
+  },
+  "mattress_topper": {
+   "emoji": "🛏️",
+   "en": "mattress topper",
+   "note": "extra cushioning layer placed on top of mattress"
+  },
   "night_dress": {
    "ar": "ثوب نوم",
    "emoji": "",
    "en": "night dress",
    "note": ""
   },
+  "nightlight": {
+   "emoji": "💡",
+   "en": "nightlight",
+   "note": "small dim light left on through the night"
+  },
   "nightstand": {
    "ar": "طاولة جانبية",
    "emoji": "",
    "en": "nightstand",
    "note": ""
+  },
+  "pendant_light": {
+   "emoji": "💡",
+   "en": "pendant light",
+   "note": "light fixture hanging from the ceiling"
   },
   "pillow": {
    "ar": "وسادة",
@@ -1038,6 +1128,21 @@
    "en": "quilt",
    "note": ""
   },
+  "reading_lamp": {
+   "emoji": "💡",
+   "en": "reading lamp",
+   "note": "lamp providing focused light for reading in bed"
+  },
+  "roller_blind": {
+   "emoji": "🪟",
+   "en": "roller blind",
+   "note": "window covering that rolls up and down"
+  },
+  "sheer_curtains": {
+   "emoji": "🪟",
+   "en": "sheer curtains",
+   "note": "thin translucent curtains softening daylight"
+  },
   "sleep_mask": {
    "ar": "قناع النوم",
    "emoji": "",
@@ -1050,11 +1155,36 @@
    "en": "sleeping bag",
    "note": ""
   },
+  "throw_blanket": {
+   "emoji": "🛏️",
+   "en": "throw blanket",
+   "note": "small decorative blanket draped over bed or chair"
+  },
+  "trundle_bed": {
+   "emoji": "🛏️",
+   "en": "trundle bed",
+   "note": "extra bed stored underneath a main bed"
+  },
+  "under_bed_storage": {
+   "emoji": "📦",
+   "en": "under-bed storage",
+   "note": "boxes or drawers kept beneath the bed"
+  },
   "vanity_table": {
    "ar": "طاولة زينة",
    "emoji": "",
    "en": "vanity table",
    "note": ""
+  },
+  "venetian_blinds": {
+   "emoji": "🪟",
+   "en": "venetian blinds",
+   "note": "window covering made of horizontal slats"
+  },
+  "wake_up_light": {
+   "emoji": "💡",
+   "en": "wake-up light",
+   "note": "lamp that brightens gradually like sunrise"
   },
   "wall_mirror": {
    "ar": "مرآة جدارية",
@@ -1067,6 +1197,16 @@
    "emoji": "",
    "en": "wardrobe",
    "note": ""
+  },
+  "weighted_blanket": {
+   "emoji": "🛏️",
+   "en": "weighted blanket",
+   "note": "heavy blanket designed to feel like gentle pressure"
+  },
+  "white_noise_machine": {
+   "emoji": "🔊",
+   "en": "white noise machine",
+   "note": "device playing steady background sound for sleep"
   }
  },
  "home.colors": {
@@ -4012,6 +4152,11 @@
    "en": "credenza",
    "note": "low sideboard with storage cabinets"
   },
+  "crown_molding": {
+   "emoji": "🏠",
+   "en": "crown molding",
+   "note": "decorative trim where a wall meets the ceiling"
+  },
   "curtain": {
    "ar": "ستارة",
    "emoji": "",
@@ -4101,6 +4246,11 @@
    "en": "footstool",
    "note": ""
   },
+  "futon": {
+   "emoji": "🛏️",
+   "en": "futon",
+   "note": "foldable seat that unfolds into a bed"
+  },
   "hallway": {
    "ar": "ممر",
    "emoji": "",
@@ -4138,6 +4288,11 @@
    "emoji": "🪜",
    "en": "ladder shelf",
    "note": "leaning shelf unit shaped like a ladder"
+  },
+  "laminate_flooring": {
+   "emoji": "🪵",
+   "en": "laminate flooring",
+   "note": "synthetic floor covering made to look like wood"
   },
   "living_room": {
    "ar": "غرفة معيشة",
@@ -4203,10 +4358,20 @@
    "en": "pocket door",
    "note": "door that slides into a wall cavity"
   },
+  "pouf": {
+   "emoji": "🪑",
+   "en": "pouf",
+   "note": "soft round cushion used as a seat or footrest"
+  },
   "power_outlet": {
    "emoji": "🔌",
    "en": "power outlet",
    "note": "wall socket for electrical plugs"
+  },
+  "projector_screen": {
+   "emoji": "📽️",
+   "en": "projector screen",
+   "note": "wall screen for images from a projector"
   },
   "recessed_lighting": {
    "emoji": "💡",
@@ -4238,6 +4403,11 @@
    "emoji": "🛋️",
    "en": "settee",
    "note": "small sofa for two people"
+  },
+  "sheer_curtain": {
+   "emoji": "🪟",
+   "en": "sheer curtain",
+   "note": "light translucent curtain that softens daylight"
   },
   "shelf": {
    "ar": "رف",
@@ -14786,6 +14956,12 @@
    "en": "I have nothing to declare",
    "note": ""
   },
+  "i_missed_my_connection": {
+   "ar": "فاتتني رحلة الربط",
+   "emoji": "",
+   "en": "I missed my connection",
+   "note": ""
+  },
   "i_need_to_change_my_flight": {
    "ar": "أحتاج إلى تغيير رحلتي",
    "emoji": "",
@@ -14810,6 +14986,12 @@
    "en": "where is the baggage claim",
    "note": ""
   },
+  "where_is_the_check_in_desk": {
+   "ar": "أين مكتب تسجيل الوصول",
+   "emoji": "",
+   "en": "where is the check-in desk",
+   "note": ""
+  },
   "where_is_the_gate": {
    "ar": "أين البوابة",
    "emoji": "",
@@ -14824,6 +15006,12 @@
    "en": "can I speak to",
    "note": ""
   },
+  "can_i_speak_to_the_manager": {
+   "ar": "هل يمكنني التحدث إلى المدير",
+   "emoji": "",
+   "en": "can I speak to the manager",
+   "note": ""
+  },
   "can_you_hear_me": {
    "ar": "هل تسمعني",
    "emoji": "",
@@ -14834,6 +15022,12 @@
    "ar": "هل يمكنك التحدث بصوت أعلى",
    "emoji": "",
    "en": "can you speak louder",
+   "note": ""
+  },
+  "could_you_call_me_back": {
+   "ar": "هل يمكنك الاتصال بي لاحقًا",
+   "emoji": "",
+   "en": "could you call me back",
    "note": ""
   },
   "could_you_tell_him_i_called": {
@@ -14877,6 +15071,12 @@
    "emoji": "",
    "en": "please hold on",
    "note": ""
+  },
+  "please_hold_on_a_moment": {
+   "ar": "انتظر لحظة من فضلك",
+   "emoji": "",
+   "en": "please hold on a moment",
+   "note": ""
   }
  },
  "phrases.class": {
@@ -14902,6 +15102,12 @@
    "ar": "كيف تقول هذا بالإنجليزية",
    "emoji": "",
    "en": "how do you say this in English",
+   "note": ""
+  },
+  "how_do_you_say_this_word": {
+   "ar": "كيف تُقال هذه الكلمة",
+   "emoji": "",
+   "en": "how do you say this word",
    "note": ""
   },
   "how_do_you_write_it": {
@@ -14940,6 +15146,12 @@
    "en": "what does this word mean",
    "note": ""
   },
+  "what_is_the_homework": {
+   "ar": "ما الواجب المنزلي",
+   "emoji": "",
+   "en": "what is the homework",
+   "note": ""
+  },
   "what_page_are_we_on": {
    "ar": "في أي صفحة نحن",
    "emoji": "",
@@ -14964,6 +15176,12 @@
    "ar": "كيف أصل إلى المطار",
    "emoji": "",
    "en": "how do I get to the airport",
+   "note": ""
+  },
+  "how_far_is_it": {
+   "ar": "كم المسافة إلى هناك",
+   "emoji": "",
+   "en": "how far is it",
    "note": ""
   },
   "i_am_lost": {
@@ -15040,6 +15258,12 @@
    "en": "could we have the bill",
    "note": ""
   },
+  "could_we_pay_separately": {
+   "ar": "هل يمكننا الدفع بشكل منفصل",
+   "emoji": "",
+   "en": "could we pay separately",
+   "note": ""
+  },
   "is_service_included": {
    "ar": "هل الخدمة مشمولة",
    "emoji": "",
@@ -15090,6 +15314,24 @@
    "en": "does it contain eggs",
    "note": ""
   },
+  "does_it_contain_milk": {
+   "ar": "هل يحتوي على حليب",
+   "emoji": "",
+   "en": "does it contain milk",
+   "note": ""
+  },
+  "i_am_allergic_to_nuts": {
+   "ar": "لدي حساسية من المكسرات",
+   "emoji": "",
+   "en": "I am allergic to nuts",
+   "note": ""
+  },
+  "i_cannot_eat_anything_with_egg": {
+   "ar": "لا أستطيع تناول أي شيء فيه بيض",
+   "emoji": "",
+   "en": "I cannot eat anything with eggs",
+   "note": ""
+  },
   "i_cannot_eat_dairy": {
    "ar": "لا أستطيع تناول منتجات الألبان",
    "emoji": "",
@@ -15120,6 +15362,12 @@
    "ar": "هل يمكنني الحصول على بضع دقائق أخرى",
    "emoji": "",
    "en": "can I have a few more minutes",
+   "note": ""
+  },
+  "could_i_have_it_without_onions": {
+   "ar": "هل يمكن بدون بصل",
+   "emoji": "",
+   "en": "could I have it without onions",
    "note": ""
   },
   "could_we_have_some_more_bread_": {
@@ -15158,6 +15406,12 @@
    "en": "I would like a small portion",
    "note": ""
   },
+  "i_would_like_the_soup": {
+   "ar": "أريد الحساء",
+   "emoji": "",
+   "en": "I would like the soup",
+   "note": ""
+  },
   "i_would_like_this": {
    "ar": "أريد هذا",
    "emoji": "",
@@ -15174,6 +15428,12 @@
    "ar": "هل هو حار",
    "emoji": "",
    "en": "is it spicy",
+   "note": ""
+  },
+  "is_this_dish_spicy": {
+   "ar": "هل هذا الطبق حار",
+   "emoji": "",
+   "en": "is this dish spicy",
    "note": ""
   },
   "what_do_you_recommend": {
@@ -15250,6 +15510,12 @@
    "en": "I would like to book a table tonight",
    "note": ""
   },
+  "we_have_a_reservation": {
+   "ar": "لدينا حجز",
+   "emoji": "",
+   "en": "we have a reservation",
+   "note": ""
+  },
   "we_would_like_a_quiet_table": {
    "ar": "نود طاولة هادئة",
    "emoji": "",
@@ -15258,6 +15524,12 @@
   }
  },
  "phrases.emergency": {
+  "call_a_doctor": {
+   "ar": "اتصلوا بطبيب",
+   "emoji": "",
+   "en": "call a doctor",
+   "note": ""
+  },
   "call_an_ambulance": {
    "ar": "اتصل بالإسعاف",
    "emoji": "",
@@ -15306,6 +15578,18 @@
    "en": "my bag was stolen",
    "note": ""
   },
+  "please_call_an_ambulance": {
+   "ar": "اتصلوا بالإسعاف من فضلكم",
+   "emoji": "",
+   "en": "please call an ambulance",
+   "note": ""
+  },
+  "someone_is_hurt": {
+   "ar": "هناك شخص مصاب",
+   "emoji": "",
+   "en": "someone is hurt",
+   "note": ""
+  },
   "someone_needs_medical_help": {
    "ar": "شخص ما يحتاج إلى مساعدة طبية",
    "emoji": "",
@@ -15330,6 +15614,12 @@
    "ar": "أنا متوتر قليلًا",
    "emoji": "",
    "en": "I am a bit nervous",
+   "note": ""
+  },
+  "i_am_a_little_nervous": {
+   "ar": "أشعر بقليل من التوتر",
+   "emoji": "",
+   "en": "I am a little nervous",
    "note": ""
   },
   "i_am_angry": {
@@ -15405,11 +15695,37 @@
    "note": ""
   }
  },
+ "phrases.formal": {
+  "good_morning_everyone": {
+   "ar": "صباح الخير للجميع",
+   "emoji": "",
+   "en": "good morning, everyone",
+   "note": ""
+  },
+  "it_is_a_pleasure_to_meet_you": {
+   "ar": "يسرّني لقاؤكم",
+   "emoji": "",
+   "en": "it is a pleasure to meet you",
+   "note": ""
+  },
+  "thank_you_for_coming": {
+   "ar": "شكرًا لحضوركم",
+   "emoji": "",
+   "en": "thank you for coming",
+   "note": ""
+  }
+ },
  "phrases.friends": {
   "he_is_my_best_friend": {
    "ar": "هو أعز أصدقائي",
    "emoji": "",
    "en": "he is my best friend",
+   "note": ""
+  },
+  "how_was_your_weekend": {
+   "ar": "كيف كانت عطلة نهاية أسبوعك",
+   "emoji": "",
+   "en": "how was your weekend",
    "note": ""
   },
   "i_enjoy_your_company": {
@@ -15428,6 +15744,18 @@
    "ar": "أشتاق إلى عائلتي",
    "emoji": "",
    "en": "I miss my family",
+   "note": ""
+  },
+  "it_is_good_to_see_you_again": {
+   "ar": "من الجيد رؤيتك مرة أخرى",
+   "emoji": "",
+   "en": "it is good to see you again",
+   "note": ""
+  },
+  "let_us_catch_up_soon": {
+   "ar": "لنلتقِ قريبًا ونتحدث",
+   "emoji": "",
+   "en": "let us catch up soon",
    "note": ""
   },
   "my_parents_live_in": {
@@ -15468,6 +15796,18 @@
   }
  },
  "phrases.hello_bye": {
+  "good_to_see_you": {
+   "ar": "سعدت برؤيتك",
+   "emoji": "",
+   "en": "good to see you",
+   "note": ""
+  },
+  "have_a_good_evening": {
+   "ar": "أتمنى لك مساءً جميلًا",
+   "emoji": "",
+   "en": "have a good evening",
+   "note": ""
+  },
   "it_was_a_pleasure_seeing_you_a": {
    "ar": "سررت برؤيتك مجددًا",
    "emoji": "",
@@ -15478,6 +15818,12 @@
    "ar": "سعدت بالحديث معك",
    "emoji": "",
    "en": "it was nice talking to you",
+   "note": ""
+  },
+  "please_say_hello_to_your_famil": {
+   "ar": "سلّم لي على أسرتك",
+   "emoji": "",
+   "en": "please say hello to your family",
    "note": ""
   },
   "see_you_soon": {
@@ -15518,6 +15864,12 @@
    "en": "could you keep the noise down",
    "note": ""
   },
+  "could_you_turn_on_the_light": {
+   "ar": "هل يمكنك تشغيل الضوء",
+   "emoji": "",
+   "en": "could you turn on the light",
+   "note": ""
+  },
   "dinner_is_ready": {
    "ar": "العشاء جاهز",
    "emoji": "",
@@ -15542,10 +15894,22 @@
    "en": "I will cook tonight",
    "note": ""
   },
+  "i_will_wash_the_dishes": {
+   "ar": "سأغسل الأطباق",
+   "emoji": "",
+   "en": "I will wash the dishes",
+   "note": ""
+  },
   "please_close_the_door": {
    "ar": "أغلق الباب من فضلك",
    "emoji": "",
    "en": "please close the door",
+   "note": ""
+  },
+  "please_take_off_your_shoes": {
+   "ar": "من فضلك اخلع حذاءك",
+   "emoji": "",
+   "en": "please take off your shoes",
    "note": ""
   },
   "please_turn_off_the_light": {
@@ -15586,6 +15950,12 @@
    "en": "could I have a late check out",
    "note": ""
   },
+  "could_i_have_an_extra_towel": {
+   "ar": "هل يمكنني الحصول على منشفة إضافية",
+   "emoji": "",
+   "en": "could I have an extra towel",
+   "note": ""
+  },
   "could_you_call_a_taxi_for_me": {
    "ar": "هل يمكنك طلب سيارة أجرة لي",
    "emoji": "",
@@ -15598,10 +15968,28 @@
    "en": "I booked a room online",
    "note": ""
   },
+  "i_would_like_to_check_in": {
+   "ar": "أريد تسجيل الوصول",
+   "emoji": "",
+   "en": "I would like to check in",
+   "note": ""
+  },
   "the_air_conditioning_is_not_wo": {
    "ar": "المكيف لا يعمل",
    "emoji": "",
    "en": "the air conditioning is not working",
+   "note": ""
+  },
+  "the_room_is_too_noisy": {
+   "ar": "الغرفة صاخبة جدًا",
+   "emoji": "",
+   "en": "the room is too noisy",
+   "note": ""
+  },
+  "what_time_is_breakfast": {
+   "ar": "متى يُقدَّم الإفطار",
+   "emoji": "",
+   "en": "what time is breakfast",
    "note": ""
   },
   "where_is_the_lift": {
@@ -15628,6 +16016,30 @@
    "ar": "أنا من",
    "emoji": "",
    "en": "I am from",
+   "note": ""
+  },
+  "i_am_happy_to_be_here": {
+   "ar": "يسعدني أن أكون هنا",
+   "emoji": "",
+   "en": "I am happy to be here",
+   "note": ""
+  },
+  "i_am_new_here": {
+   "ar": "وصلت حديثًا إلى هنا",
+   "emoji": "",
+   "en": "I am new here",
+   "note": ""
+  },
+  "i_have_been_living_here_for_a_": {
+   "ar": "أعيش هنا منذ سنة",
+   "emoji": "",
+   "en": "I have been living here for a year",
+   "note": ""
+  },
+  "i_have_two_brothers": {
+   "ar": "لدي أخوان",
+   "emoji": "",
+   "en": "I have two brothers",
    "note": ""
   },
   "i_live_in": {
@@ -15698,6 +16110,12 @@
    "en": "are you free today",
    "note": ""
   },
+  "do_you_want_to_come": {
+   "ar": "هل تريد أن تأتي",
+   "emoji": "",
+   "en": "do you want to come",
+   "note": ""
+  },
   "i_am_afraid_i_already_have_pla": {
    "ar": "للأسف لدي خطط مسبقة",
    "emoji": "",
@@ -15714,6 +16132,12 @@
    "ar": "يسعدني ذلك",
    "emoji": "",
    "en": "I would love to",
+   "note": ""
+  },
+  "i_would_love_to_but_i_am_busy": {
+   "ar": "أود ذلك، لكن لدي ارتباط",
+   "emoji": "",
+   "en": "I would love to, but I am busy",
    "note": ""
   },
   "let_us_do_it_another_time": {
@@ -15744,6 +16168,12 @@
    "ar": "شكرًا على دعوتي",
    "emoji": "",
    "en": "thank you for inviting me",
+   "note": ""
+  },
+  "thank_you_for_the_invitation": {
+   "ar": "شكرًا على الدعوة",
+   "emoji": "",
+   "en": "thank you for the invitation",
    "note": ""
   },
   "what_time_shall_we_meet": {
@@ -15808,6 +16238,12 @@
    "en": "please correct me if I make a mistake",
    "note": ""
   },
+  "please_speak_slowly": {
+   "ar": "تحدّث ببطء من فضلك",
+   "emoji": "",
+   "en": "please speak slowly",
+   "note": ""
+  },
   "sorry_my_pronunciation_is_not_": {
    "ar": "عذرًا، نطقي ليس جيدًا بعد",
    "emoji": "",
@@ -15820,6 +16256,12 @@
    "ar": "هل يسمعني الجميع",
    "emoji": "",
    "en": "can everyone hear me",
+   "note": ""
+  },
+  "can_everyone_see_my_screen": {
+   "ar": "هل يرى الجميع شاشتي",
+   "emoji": "",
+   "en": "can everyone see my screen",
    "note": ""
   },
   "could_you_share_your_screen": {
@@ -15838,6 +16280,12 @@
    "ar": "سأدوّن الملاحظات",
    "emoji": "",
    "en": "I will take notes",
+   "note": ""
+  },
+  "i_would_like_to_add_something": {
+   "ar": "أود أن أضيف شيئًا",
+   "emoji": "",
+   "en": "I would like to add something",
    "note": ""
   },
   "i_would_like_to_draw_your_atte": {
@@ -15887,6 +16335,12 @@
    "emoji": "",
    "en": "thank you for joining us",
    "note": ""
+  },
+  "that_is_all_from_my_side": {
+   "ar": "هذا كل ما لدي",
+   "emoji": "",
+   "en": "that is all from my side",
+   "note": ""
   }
  },
  "phrases.message": {
@@ -15912,6 +16366,12 @@
    "ar": "رأيت رسالتك للتو",
    "emoji": "",
    "en": "I just saw your message",
+   "note": ""
+  },
+  "i_will_call_you_later": {
+   "ar": "سأتصل بك لاحقًا",
+   "emoji": "",
+   "en": "I will call you later",
    "note": ""
   },
   "i_will_let_you_know": {
@@ -15944,6 +16404,12 @@
    "en": "please reply",
    "note": ""
   },
+  "see_you_there": {
+   "ar": "نلتقي هناك",
+   "emoji": "",
+   "en": "see you there",
+   "note": ""
+  },
   "send_me_a_message": {
    "ar": "أرسل لي رسالة",
    "emoji": "",
@@ -15954,6 +16420,12 @@
    "ar": "عذرًا لأنني لم أرد على مكالمتك",
    "emoji": "",
    "en": "sorry I missed your call",
+   "note": ""
+  },
+  "thanks_for_your_message": {
+   "ar": "شكرًا على رسالتك",
+   "emoji": "",
+   "en": "thanks for your message",
    "note": ""
   }
  },
@@ -16012,10 +16484,22 @@
    "en": "I will get back to you soon",
    "note": ""
   },
+  "i_will_get_back_to_you_today": {
+   "ar": "سأعود إليك اليوم",
+   "emoji": "",
+   "en": "I will get back to you today",
+   "note": ""
+  },
   "i_will_send_you_an_email": {
    "ar": "سأرسل لك بريدًا إلكترونيًا",
    "emoji": "",
    "en": "I will send you an email",
+   "note": ""
+  },
+  "i_will_send_you_the_report": {
+   "ar": "سأرسل لك التقرير",
+   "emoji": "",
+   "en": "I will send you the report",
    "note": ""
   },
   "let_us_schedule_a_meeting": {
@@ -16028,6 +16512,12 @@
    "ar": "يرجى مراجعة المستند",
    "emoji": "",
    "en": "please check the document",
+   "note": ""
+  },
+  "please_send_it_by_tomorrow": {
+   "ar": "يرجى إرساله بحلول الغد",
+   "emoji": "",
+   "en": "please send it by tomorrow",
    "note": ""
   },
   "the_deadline_is_tomorrow": {
@@ -16056,10 +16546,22 @@
    "en": "I prefer this one",
    "note": ""
   },
+  "i_see_it_differently": {
+   "ar": "أرى الأمر بشكل مختلف",
+   "emoji": "",
+   "en": "I see it differently",
+   "note": ""
+  },
   "i_think_so": {
    "ar": "أعتقد ذلك",
    "emoji": "",
    "en": "I think so",
+   "note": ""
+  },
+  "i_think_so_too": {
+   "ar": "أظن ذلك أيضًا",
+   "emoji": "",
+   "en": "I think so too",
    "note": ""
   },
   "i_would_rather_stay_at_home": {
@@ -16118,6 +16620,12 @@
    "en": "I am sick",
    "note": ""
   },
+  "i_do_not_feel_well": {
+   "ar": "لست على ما يرام",
+   "emoji": "",
+   "en": "I do not feel well",
+   "note": ""
+  },
   "i_feel_dizzy": {
    "ar": "أشعر بالدوار",
    "emoji": "",
@@ -16146,6 +16654,12 @@
    "ar": "أشعر بالتعب مؤخرًا",
    "emoji": "",
    "en": "I have been feeling tired lately",
+   "note": ""
+  },
+  "i_have_had_a_fever_since_yeste": {
+   "ar": "لدي حمّى منذ أمس",
+   "emoji": "",
+   "en": "I have had a fever since yesterday",
    "note": ""
   },
   "i_have_had_this_for_two_days": {
@@ -16246,10 +16760,22 @@
    "en": "I need some medicine",
    "note": ""
   },
+  "i_need_something_for_a_headach": {
+   "ar": "أحتاج إلى شيء للصداع",
+   "emoji": "",
+   "en": "I need something for a headache",
+   "note": ""
+  },
   "should_i_rest": {
    "ar": "هل عليّ أن أرتاح",
    "emoji": "",
    "en": "should I rest",
+   "note": ""
+  },
+  "should_i_take_it_with_food": {
+   "ar": "هل أتناوله مع الطعام",
+   "emoji": "",
+   "en": "should I take it with food",
    "note": ""
   },
   "where_is_the_pharmacy": {
@@ -16284,16 +16810,34 @@
    "en": "I completely agree with you",
    "note": ""
   },
+  "i_do_not_know_yet": {
+   "ar": "لا أعرف بعد",
+   "emoji": "",
+   "en": "I do not know yet",
+   "note": ""
+  },
   "i_see_your_point": {
    "ar": "أفهم وجهة نظرك",
    "emoji": "",
    "en": "I see your point",
    "note": ""
   },
+  "let_me_think_about_it": {
+   "ar": "دعني أفكر في الأمر",
+   "emoji": "",
+   "en": "let me think about it",
+   "note": ""
+  },
   "that_is_a_fair_point_but": {
    "ar": "هذه نقطة وجيهة لكن",
    "emoji": "",
    "en": "that is a fair point but",
+   "note": ""
+  },
+  "that_is_fine": {
+   "ar": "هذا جيد",
+   "emoji": "",
+   "en": "that is fine",
    "note": ""
   },
   "you_are_right": {
@@ -16326,6 +16870,12 @@
    "ar": "هل يمكنني الدخول",
    "emoji": "",
    "en": "may I come in",
+   "note": ""
+  },
+  "would_you_mind_opening_the_win": {
+   "ar": "هل تمانع في فتح النافذة",
+   "emoji": "",
+   "en": "would you mind opening the window",
    "note": ""
   }
  },
@@ -16360,6 +16910,12 @@
    "en": "I have breakfast at eight",
    "note": ""
   },
+  "i_leave_home_at_eight": {
+   "ar": "أغادر المنزل في الثامنة",
+   "emoji": "",
+   "en": "I leave home at eight",
+   "note": ""
+  },
   "i_like_to_plan_my_day_the_nigh": {
    "ar": "أحب أن أخطط ليومي في الليلة السابقة",
    "emoji": "",
@@ -16384,6 +16940,12 @@
    "en": "I try to exercise every day",
    "note": ""
   },
+  "i_usually_cook_at_home": {
+   "ar": "عادةً أطبخ في المنزل",
+   "emoji": "",
+   "en": "I usually cook at home",
+   "note": ""
+  },
   "i_usually_get_home_around_six": {
    "ar": "أصل إلى البيت عادةً نحو السادسة",
    "emoji": "",
@@ -16400,6 +16962,12 @@
    "ar": "أمشي إلى العمل",
    "emoji": "",
    "en": "I walk to work",
+   "note": ""
+  },
+  "i_wash_my_face_every_morning": {
+   "ar": "أغسل وجهي كل صباح",
+   "emoji": "",
+   "en": "I wash my face every morning",
    "note": ""
   }
  },
@@ -16440,6 +17008,12 @@
    "en": "do you have this in another color",
    "note": ""
   },
+  "do_you_have_this_in_blue": {
+   "ar": "هل لديكم هذا باللون الأزرق",
+   "emoji": "",
+   "en": "do you have this in blue",
+   "note": ""
+  },
   "do_you_sell_water": {
    "ar": "هل تبيعون الماء",
    "emoji": "",
@@ -16456,6 +17030,12 @@
    "ar": "أبحث عن",
    "emoji": "",
    "en": "I am looking for",
+   "note": ""
+  },
+  "i_am_looking_for_a_gift": {
+   "ar": "أبحث عن هدية",
+   "emoji": "",
+   "en": "I am looking for a gift",
    "note": ""
   },
   "i_need_a_charger": {
@@ -16480,6 +17060,12 @@
    "ar": "أين يمكنني أن أجد",
    "emoji": "",
    "en": "where can I find",
+   "note": ""
+  },
+  "where_can_i_find_shoes": {
+   "ar": "أين أجد الأحذية",
+   "emoji": "",
+   "en": "where can I find shoes",
    "note": ""
   },
   "where_is_the_checkout": {
@@ -16526,10 +17112,28 @@
    "en": "could you deliver it to my address",
    "note": ""
   },
+  "could_you_wrap_it_as_a_gift": {
+   "ar": "هل يمكنكم تغليفه كهدية",
+   "emoji": "",
+   "en": "could you wrap it as a gift",
+   "note": ""
+  },
+  "do_you_have_a_bag": {
+   "ar": "هل لديكم كيس",
+   "emoji": "",
+   "en": "do you have a bag",
+   "note": ""
+  },
   "i_will_pay_in_cash": {
    "ar": "سأدفع نقدًا",
    "emoji": "",
    "en": "I will pay in cash",
+   "note": ""
+  },
+  "i_will_take_these_two": {
+   "ar": "سآخذ هذين",
+   "emoji": "",
+   "en": "I will take these two",
    "note": ""
   },
   "keep_the_change": {
@@ -16582,6 +17186,12 @@
    "en": "how much is it",
    "note": ""
   },
+  "how_much_is_this": {
+   "ar": "كم سعر هذا",
+   "emoji": "",
+   "en": "how much is this",
+   "note": ""
+  },
   "is_delivery_included": {
    "ar": "هل التوصيل مشمول",
    "emoji": "",
@@ -16632,6 +17242,12 @@
    "en": "can I try it on",
    "note": ""
   },
+  "can_i_try_this_on": {
+   "ar": "هل يمكنني تجربة هذا",
+   "emoji": "",
+   "en": "can I try this on",
+   "note": ""
+  },
   "could_i_return_it": {
    "ar": "هل يمكنني إرجاعه",
    "emoji": "",
@@ -16642,6 +17258,12 @@
    "ar": "هل لديكم مقاس أصغر",
    "emoji": "",
    "en": "do you have a smaller size",
+   "note": ""
+  },
+  "do_you_have_it_in_another_colo": {
+   "ar": "هل لديكم لون آخر",
+   "emoji": "",
+   "en": "do you have it in another color",
    "note": ""
   },
   "i_do_not_like_it": {
@@ -16706,6 +17328,12 @@
   }
  },
  "phrases.sights": {
+  "can_we_take_a_photo_here": {
+   "ar": "هل يمكننا التصوير هنا",
+   "emoji": "",
+   "en": "can we take a photo here",
+   "note": ""
+  },
   "how_long_does_the_tour_take": {
    "ar": "كم تستغرق الجولة",
    "emoji": "",
@@ -16730,10 +17358,22 @@
    "en": "what is the best way to get there",
    "note": ""
   },
+  "what_is_the_history_of_this_pl": {
+   "ar": "ما تاريخ هذا المكان",
+   "emoji": "",
+   "en": "what is the history of this place",
+   "note": ""
+  },
   "where_can_i_buy_tickets": {
    "ar": "أين يمكنني شراء التذاكر",
    "emoji": "",
    "en": "where can I buy tickets",
+   "note": ""
+  },
+  "where_is_the_best_view": {
+   "ar": "أين أفضل إطلالة",
+   "emoji": "",
+   "en": "where is the best view",
    "note": ""
   }
  },
@@ -16742,6 +17382,18 @@
    "ar": "وأنت",
    "emoji": "",
    "en": "and you",
+   "note": ""
+  },
+  "are_you_from_here": {
+   "ar": "هل أنت من هنا",
+   "emoji": "",
+   "en": "are you from here",
+   "note": ""
+  },
+  "do_you_come_here_often": {
+   "ar": "هل تأتي إلى هنا كثيرًا",
+   "emoji": "",
+   "en": "do you come here often",
    "note": ""
   },
   "do_you_like_it_here": {
@@ -16786,6 +17438,12 @@
    "en": "it is a small world",
    "note": ""
   },
+  "it_is_nice_here": {
+   "ar": "المكان جميل هنا",
+   "emoji": "",
+   "en": "it is nice here",
+   "note": ""
+  },
   "long_time_no_see": {
    "ar": "لم نلتقِ منذ زمن",
    "emoji": "",
@@ -16796,6 +17454,12 @@
    "ar": "ليس سيئًا",
    "emoji": "",
    "en": "not bad",
+   "note": ""
+  },
+  "what_brings_you_here": {
+   "ar": "ما الذي جاء بك إلى هنا",
+   "emoji": "",
+   "en": "what brings you here",
    "note": ""
   },
   "what_do_you_do_for_fun": {
@@ -16830,6 +17494,12 @@
    "en": "I did not mean to",
    "note": ""
   },
+  "i_made_a_mistake": {
+   "ar": "لقد أخطأت",
+   "emoji": "",
+   "en": "I made a mistake",
+   "note": ""
+  },
   "i_owe_you_an_apology": {
    "ar": "أدين لك باعتذار",
    "emoji": "",
@@ -16847,9 +17517,21 @@
    "emoji": "",
    "en": "sorry for the delay",
    "note": ""
+  },
+  "sorry_to_bother_you": {
+   "ar": "أعتذر عن الإزعاج",
+   "emoji": "",
+   "en": "sorry to bother you",
+   "note": ""
   }
  },
  "phrases.tech": {
+  "can_you_help_me_with_this_app": {
+   "ar": "هل يمكنك مساعدتي في هذا التطبيق",
+   "emoji": "",
+   "en": "can you help me with this app",
+   "note": ""
+  },
   "could_you_help_me_connect_to_t": {
    "ar": "هل يمكنك مساعدتي في الاتصال بالواي فاي",
    "emoji": "",
@@ -16898,6 +17580,12 @@
    "en": "the internet is not working",
    "note": ""
   },
+  "the_wi_fi_is_not_working": {
+   "ar": "شبكة الواي فاي لا تعمل",
+   "emoji": "",
+   "en": "the wi-fi is not working",
+   "note": ""
+  },
   "what_is_the_wifi_password": {
    "ar": "ما كلمة مرور الواي فاي",
    "emoji": "",
@@ -16940,6 +17628,12 @@
    "ar": "شكرًا لك كثيرًا",
    "emoji": "",
    "en": "thanks a lot",
+   "note": ""
+  },
+  "thanks_for_waiting": {
+   "ar": "شكرًا على انتظارك",
+   "emoji": "",
+   "en": "thanks for waiting",
    "note": ""
   },
   "that_is_very_kind_of_you": {
@@ -17004,6 +17698,12 @@
    "en": "it is late",
    "note": ""
   },
+  "let_us_meet_at_six": {
+   "ar": "لنلتقِ في السادسة",
+   "emoji": "",
+   "en": "let us meet at six",
+   "note": ""
+  },
   "see_you_at_noon": {
    "ar": "أراك عند الظهر",
    "emoji": "",
@@ -17014,6 +17714,12 @@
    "ar": "ماذا ستفعل اليوم",
    "emoji": "",
    "en": "what are you doing today",
+   "note": ""
+  },
+  "what_are_you_doing_tomorrow": {
+   "ar": "ماذا ستفعل غدًا",
+   "emoji": "",
+   "en": "what are you doing tomorrow",
    "note": ""
   },
   "what_time_does_it_start": {
@@ -17046,6 +17752,12 @@
    "ar": "هل يتوقف هذا القطار في",
    "emoji": "",
    "en": "does this train stop at",
+   "note": ""
+  },
+  "how_many_stops_is_it": {
+   "ar": "كم عدد المحطات",
+   "emoji": "",
+   "en": "how many stops is it",
    "note": ""
   },
   "how_much_is_the_fare": {
@@ -17102,6 +17814,12 @@
    "en": "what time does the train leave",
    "note": ""
   },
+  "when_does_the_next_train_leave": {
+   "ar": "متى يغادر القطار التالي",
+   "emoji": "",
+   "en": "when does the next train leave",
+   "note": ""
+  },
   "where_do_i_change_trains": {
    "ar": "أين أغير القطار",
    "emoji": "",
@@ -17118,6 +17836,12 @@
    "ar": "أي حافلة تذهب إلى",
    "emoji": "",
    "en": "which bus goes to",
+   "note": ""
+  },
+  "which_platform_does_it_leave_f": {
+   "ar": "من أي رصيف يغادر",
+   "emoji": "",
+   "en": "which platform does it leave from",
    "note": ""
   }
  },
@@ -17140,10 +17864,22 @@
    "en": "it is foggy",
    "note": ""
   },
+  "it_is_going_to_rain": {
+   "ar": "ستمطر قريبًا",
+   "emoji": "",
+   "en": "it is going to rain",
+   "note": ""
+  },
   "it_is_hot": {
    "ar": "الجو حار",
    "emoji": "",
    "en": "it is hot",
+   "note": ""
+  },
+  "it_is_hot_today": {
+   "ar": "الجو حار اليوم",
+   "emoji": "",
+   "en": "it is hot today",
    "note": ""
   },
   "it_is_raining": {
@@ -17188,6 +17924,12 @@
    "en": "take an umbrella",
    "note": ""
   },
+  "the_weather_is_changing": {
+   "ar": "الطقس يتغير",
+   "emoji": "",
+   "en": "the weather is changing",
+   "note": ""
+  },
   "the_weather_is_lovely_today": {
    "ar": "الطقس جميل اليوم",
    "emoji": "",
@@ -17226,6 +17968,12 @@
    "en": "good luck",
    "note": ""
   },
+  "good_luck_with_your_exam": {
+   "ar": "حظًا موفقًا في امتحانك",
+   "emoji": "",
+   "en": "good luck with your exam",
+   "note": ""
+  },
   "happy_birthday": {
    "ar": "عيد ميلاد سعيد",
    "emoji": "",
@@ -17242,6 +17990,12 @@
    "ar": "رحلة سعيدة",
    "emoji": "",
    "en": "have a good trip",
+   "note": ""
+  },
+  "i_hope_everything_goes_well": {
+   "ar": "آمل أن يسير كل شيء على ما يرام",
+   "emoji": "",
+   "en": "I hope everything goes well",
    "note": ""
   },
   "warmest_congratulations_on_you": {
