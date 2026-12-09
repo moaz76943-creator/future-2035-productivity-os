@@ -3,11 +3,27 @@
   "reason": "not in Cyrl script",
   "word": "халаat"
  },
+ "home.colors.aquamarine": "аквамарын",
+ "home.colors.auburn": "каштанавы",
+ "home.colors.cerulean": "нябесна-блакітны",
+ "home.colors.garnet": "гранатавы",
+ "home.colors.magenta": "пурпурны",
+ "home.colors.malachite": "малахіт",
+ "home.colors.ochre": "вохра",
+ "home.colors.saffron": "шафрановы",
+ "home.colors.sepia": "сэпія",
+ "home.colors.umber": "умбра",
+ "home.colors.vermilion": "кінавар",
+ "life.clothing.kaftan": "каптан",
+ "life.clothing.poncho": "пончо",
  "life.shopping.credit_card": "крэдытная картка",
+ "study.calendar.equinox": "раўнадзенства",
+ "study.calendar.solstice": "сонцастаянне",
  "study.core_verbs.play": {
   "reason": "not in Cyrl script",
   "word": "ிருக்க"
  },
+ "study.math.perpendicular": "перпендыкулярны",
  "world.buildings_places.bank": "банк",
  "world.city_directions.left": {
   "reason": "not in Cyrl script",
@@ -17,6 +33,13 @@
   "reason": "not in Cyrl script",
   "word": "правa"
  },
+ "world.directions.concentric": "канцэнтрычны",
+ "world.directions.intersecting": "перасякальны",
+ "world.directions.latitude": "шырата",
+ "world.directions.longitude": "даўгата",
+ "world.directions.perpendicular": "перпендыкулярны",
+ "world.directions.vector": "вектар",
+ "world.directions.zenith": "зеніт",
  "world.nature_weather.storm": {
   "reason": "not in Cyrl script",
   "word": "שטorm"

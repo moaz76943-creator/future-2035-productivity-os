@@ -1,4 +1,14 @@
 {
+ "home.colors.aquamarine": "akvamarin",
+ "home.colors.cerulean": "osmon rang",
+ "home.colors.garnet": "anor",
+ "home.colors.magenta": "magenta",
+ "home.colors.malachite": "malaxit",
+ "home.colors.ochre": "oxra",
+ "home.colors.saffron": "za'faron",
+ "home.colors.sepia": "sepiya",
+ "home.colors.umber": "umbra",
+ "home.colors.vermilion": "kinovar",
  "life.body_health.ankle": {
   "reason": "not in Latn script",
   "word": "toʻpiq"
@@ -43,10 +53,12 @@
   "reason": "not in Latn script",
   "word": "doʻppi"
  },
+ "life.clothing.kaftan": "kaftan",
  "life.clothing.pocket": {
   "reason": "not in Latn script",
   "word": "choʻntak"
  },
+ "life.clothing.poncho": "poncho",
  "life.clothing.shirt": {
   "reason": "not in Latn script",
   "word": "koʻylak"
@@ -92,10 +104,13 @@
   "reason": "not in Latn script",
   "word": "bugʻdoy"
  },
+ "study.calendar.equinox": "tengkunlik",
+ "study.calendar.solstice": "quyosh turishi",
  "study.grammar_links.however": {
   "reason": "not in Latn script",
   "word": "biроq"
  },
+ "study.math.perpendicular": "perpendikulyar",
  "study.numbers_time.decade": {
   "reason": "not in Latn script",
   "word": "oʻn yillik"
@@ -153,6 +168,13 @@
   "reason": "not in Latn script",
   "word": "gʻarb"
  },
+ "world.directions.concentric": "konsentrik",
+ "world.directions.intersecting": "kesishuvchi",
+ "world.directions.latitude": "kenglik",
+ "world.directions.longitude": "uzunlik",
+ "world.directions.perpendicular": "perpendikulyar",
+ "world.directions.vector": "vektor",
+ "world.directions.zenith": "zenit",
  "world.materials_shop.size": {
   "reason": "not in Latn script",
   "word": "oʻlcham"

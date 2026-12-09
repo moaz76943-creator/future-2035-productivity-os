@@ -1,9 +1,35 @@
 {
+ "home.colors.aquamarine": "એક્વામરીન",
+ "home.colors.auburn": "તામ્રવર્ણ",
+ "home.colors.cerulean": "આસમાની",
+ "home.colors.garnet": "માણેક લાલ",
+ "home.colors.magenta": "મેજેન્ટા",
+ "home.colors.malachite": "મેલાકાઇટ",
+ "home.colors.ochre": "ગેરુ",
+ "home.colors.periwinkle": "વાદળી જાંબલી",
+ "home.colors.sepia": "સેપિયા",
+ "home.colors.umber": "અંબર",
+ "home.colors.vermilion": "સિંદૂર",
  "home.electronics.power_bank": "પાવર બેંક",
+ "life.clothing.abaya": "અબાયા",
+ "life.clothing.kaftan": "કફ્તાન",
+ "life.clothing.kurta": "કુર્તા",
+ "life.clothing.poncho": "પોન્ચો",
+ "life.clothing.saree": "સાડી",
  "life.shopping.credit_card": "ક્રેડિટ કાર્ડ",
+ "study.calendar.equinox": "વિષુવ",
+ "study.calendar.solstice": "અયન",
+ "study.math.perpendicular": "લંબ",
  "study.polite_phrases.thank_you_very_much": {
   "reason": "repeated word (degenerate text)",
   "word": "ખૂબ ખૂબ આભાર"
  },
- "world.buildings_places.bank": "બેંક"
+ "world.buildings_places.bank": "બેંક",
+ "world.directions.concentric": "સમકેન્દ્રિત",
+ "world.directions.intersecting": "છેદતું",
+ "world.directions.latitude": "અક્ષાંશ",
+ "world.directions.longitude": "રેખાંશ",
+ "world.directions.perpendicular": "લંબ",
+ "world.directions.vector": "સદિશ",
+ "world.directions.zenith": "ઉચ્ચબિંદુ"
 }
