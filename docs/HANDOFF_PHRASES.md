@@ -40,3 +40,4 @@ Same idea as the word sections: a few main groups, a few clear sections under ea
   Running total of phrase cells (batches 1-4): 1093 + 1186 + 1097 + 1195 = 4571 accepted (sum of `phrases_build.py` TOTAL lines, before the df-packs screen).
   Still open: the other 25 level-A languages (ro hu fi el bg da id ms vi ca hr sk ko ja bn hi fa ur zh th sr sl nb fil) and level B for these 328 phrases; ~220 seeds not yet written
   (the ones skipped as near-duplicates stay skipped) and about 1,200 new phrases still to be added to `phrase_spec.py`.
+- Batch 5 (`phrases_05.csv`, ro hu fi el bg da): the 157 phrases of batch 1, 1096 accepted cells. Next: the 171 phrases of batch 2 for the same languages (batch 6).
