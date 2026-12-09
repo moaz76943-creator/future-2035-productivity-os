@@ -3452,6 +3452,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "опытный тренер команды новый новый"
  },
+ "v_ru_04329": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "уличный забег городе"
+ },
  "v_ru_04335": {
   "reason": "spot-check: reviewer flagged it",
   "word": "официальный налоговый счёт магазине"
@@ -3839,6 +3843,10 @@
  "v_ru_04524": {
   "reason": "repeated word (degenerate text)",
   "word": "новый календарный месяц новый новый новый"
+ },
+ "v_ru_04526": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "знаю хорошо правду дела новый"
  },
  "v_ru_04536": {
   "reason": "spot-check: reviewer flagged it",
@@ -4660,6 +4668,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "никаких проблем совсем новый новый новый"
  },
+ "v_ru_04855": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "жаркая песчаная пустыня природа новый"
+ },
  "v_ru_04860": {
   "reason": "repeated word (degenerate text)",
   "word": "очень солнечный день новый новый новый новый новый"
@@ -4935,6 +4947,14 @@
  "v_ru_04986": {
   "reason": "repeated word (degenerate text)",
   "word": "деревянный забор вокруг сада новый новый новый новый"
+ },
+ "v_ru_04989": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "мягкая спелая груша сад"
+ },
+ "v_ru_04993": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "ароматный кислый лимон плод"
  },
  "v_ru_04994": {
   "reason": "spot-check: reviewer flagged it",
@@ -5244,6 +5264,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "внимательный судья матча поле новый новый новый"
  },
+ "v_ru_05201": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "касса оплаты магазин день новый"
+ },
  "v_ru_05206": {
   "reason": "spot-check: reviewer flagged it",
   "word": "морской оттенок домашнего интерьера дома"
@@ -5483,6 +5507,10 @@
  "v_ru_05329": {
   "reason": "spot-check: reviewer flagged it",
   "word": "выразительные черты лица внешность новый"
+ },
+ "v_ru_05338": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "опытный терапевт клиника"
  },
  "v_ru_05349": {
   "reason": "spot-check: reviewer flagged it",
@@ -5892,9 +5920,17 @@
   "reason": "repeated word (degenerate text)",
   "word": "официальный налоговый счёт магазин новый новый"
  },
+ "v_ru_05491": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "сезонная скидка товары магазин новый"
+ },
  "v_ru_05494": {
   "reason": "repeated word (degenerate text)",
   "word": "касса оплаты магазин день новый новый"
+ },
+ "v_ru_05496": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "разные товары полка витрина новый"
  },
  "v_ru_06076": {
   "reason": "repeated word (degenerate text)",
@@ -5991,6 +6027,10 @@
  "v_ru_06339": {
   "reason": "repeated word (degenerate text)",
   "word": "сухой раздражающий кашель новый новый"
+ },
+ "v_ru_06343": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "инструкция приёму лекарства новый"
  },
  "v_ru_06344": {
   "reason": "repeated word (degenerate text)",
@@ -7091,6 +7131,10 @@
  "v_ru_06968": {
   "reason": "repeated word (degenerate text)",
   "word": "открытый зелёный луг новый новый новый"
+ },
+ "v_ru_06975": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "заправочная станция трасса маршрут"
  },
  "v_ru_06979": {
   "reason": "repeated word (degenerate text)",
