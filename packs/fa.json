@@ -646,6 +646,8 @@
   "life.food_drink.fa_1039_a2": "وجبة العشاء",
   "life.food_drink.fa_1040_a2": "حساء آش ساخن",
   "life.food_drink.fa_1041_a2": "أرز بالزعفران",
+  "life.food_drink.fa_1733_a1": "ماء شرب بارد",
+  "life.food_drink.fa_1734_a1": "خبز قمح دافئ",
   "life.food_drink.fa_1809_a2": "حليب طازج بارد",
   "life.food_drink.fa_1810_a2": "جبن محلي طازج",
   "life.produce.fa_0183": "تفاح",
@@ -657,7 +659,103 @@
   "life.produce.fa_0189": "طماطم",
   "life.produce.fa_0189_a1": "طماطم",
   "life.produce.fa_0190": "خيار",
-  "life.produce.fa_0191": "بطاطس"
+  "life.produce.fa_0191": "بطاطس",
+  "life.produce.fa_0191_a1": "بطاطس",
+  "life.produce.fa_0192": "بصل",
+  "life.produce.fa_0193": "جزر",
+  "life.produce.fa_0249": "كمثرى",
+  "life.produce.fa_0250": "خوخ",
+  "life.produce.fa_0251": "كرز",
+  "life.produce.fa_0252": "رمان",
+  "life.produce.fa_0253": "ليمون",
+  "life.produce.fa_0254": "ثوم",
+  "life.produce.fa_0255": "فلفل",
+  "life.produce.fa_0256": "باذنجان",
+  "life.produce.fa_0257": "كوسة",
+  "life.produce.fa_0258": "خس",
+  "life.produce.fa_0309": "تين",
+  "life.produce.fa_0310": "مشمش",
+  "life.produce.fa_0311": "برقوق",
+  "life.produce.fa_0312": "سبانخ",
+  "life.produce.fa_0313": "ملفوف",
+  "life.produce.fa_0314": "قرنبيط",
+  "life.produce.fa_0314_b1": "قرنبيط",
+  "life.produce.fa_0315": "بروكلي",
+  "life.produce.fa_0316": "فجل",
+  "life.produce.fa_0317": "بقدونس",
+  "life.produce.fa_0940_a1": "تفاحة حمراء",
+  "life.produce.fa_0941_a1": "موزة صفراء",
+  "life.produce.fa_0942_a1": "برتقال طازج",
+  "life.produce.fa_0943_a1": "عنقود عنب",
+  "life.produce.fa_0944_a1": "فراولة حلوة",
+  "life.produce.fa_0945_a1": "بطيخ صيفي",
+  "life.produce.fa_0946_a1": "طماطم كرزية",
+  "life.produce.fa_0947_a1": "خيار مقرمش",
+  "life.produce.fa_0948_a1": "بطاطس مسلوقة",
+  "life.produce.fa_0949_a1": "بصل أبيض",
+  "life.produce.fa_0950_a1": "جزر حلو",
+  "life.produce.fa_0951_a1": "عنب أخضر",
+  "life.produce.fa_0952_a1": "فاكهة الموسم",
+  "life.produce.fa_1018_a2": "كمثرى ناضجة",
+  "life.produce.fa_1019_a2": "خوخ ناعم",
+  "life.produce.fa_1020_a2": "كرز داكن",
+  "life.produce.fa_1021_a2": "رمان أحمر",
+  "life.produce.fa_1022_a2": "ليمون حامض",
+  "life.produce.fa_1023_a2": "فص ثوم",
+  "life.produce.fa_1024_a2": "فلفل رومي",
+  "life.produce.fa_1025_a2": "باذنجان بنفسجي",
+  "life.produce.fa_1026_a2": "كوسة خضراء",
+  "life.produce.fa_1027_a2": "خس طازج",
+  "life.produce.fa_1028_a2": "برقوق أحمر",
+  "life.produce.fa_1029_a2": "كرفس طازج",
+  "life.produce.fa_1720_a1": "كمثرى ناضجة رطبة",
+  "life.produce.fa_1721_a1": "ليمون أصفر حامض",
+  "life.produce.fa_1791_a2": "ليمون عطر طازج",
+  "life.produce.fa_1797_a2": "ملفوف أبيض طازج",
+  "life.produce.fa_1798_a2": "سبانخ أخضر طازج",
+  "life.spices_grains.fa_0205": "ملح",
+  "life.spices_grains.fa_0206": "سكر",
+  "life.spices_grains.fa_0207": "أرز",
+  "life.spices_grains.fa_0208": "طحين",
+  "life.spices_grains.fa_0209": "فلفل أسود",
+  "life.spices_grains.fa_0210": "عدس",
+  "life.spices_grains.fa_0211": "حمص",
+  "life.spices_grains.fa_0212": "فاصولياء",
+  "life.spices_grains.fa_0213": "قمح",
+  "life.spices_grains.fa_0214": "ذرة",
+  "life.spices_grains.fa_0215": "نعناع",
+  "life.spices_grains.fa_0269": "كمون",
+  "life.spices_grains.fa_0270": "قرفة",
+  "life.spices_grains.fa_0271": "زعتر",
+  "life.spices_grains.fa_0272": "سمسم",
+  "life.spices_grains.fa_0273": "برغل",
+  "life.spices_grains.fa_0274": "شوفان",
+  "life.spices_grains.fa_0275": "زنجبيل",
+  "life.spices_grains.fa_0276": "كركم",
+  "life.spices_grains.fa_0277": "سماق",
+  "life.spices_grains.fa_0278": "بهار",
+  "life.spices_grains.fa_0327": "قرنفل",
+  "life.spices_grains.fa_0328": "هيل",
+  "life.spices_grains.fa_0329": "كزبرة",
+  "life.spices_grains.fa_0330": "يانسون",
+  "life.spices_grains.fa_0331": "ورق غار",
+  "life.spices_grains.fa_0332": "شعير",
+  "life.spices_grains.fa_0333": "بازلاء",
+  "life.spices_grains.fa_0334": "زعفران",
+  "life.spices_grains.fa_0335": "حبوب كاملة",
+  "life.spices_grains.fa_0966_a1": "ملح الطعام",
+  "life.spices_grains.fa_0967_a1": "سكر أبيض",
+  "life.spices_grains.fa_0968_a1": "أرز أبيض",
+  "life.spices_grains.fa_0969_a1": "طحين قمح",
+  "life.spices_grains.fa_0970_a1": "فلفل أسود مطحون",
+  "life.spices_grains.fa_0971_a1": "عدس أحمر",
+  "life.spices_grains.fa_0972_a1": "حمص مطبوخ",
+  "life.spices_grains.fa_0973_a1": "فاصولياء بيضاء",
+  "life.spices_grains.fa_0974_a1": "سنابل قمح",
+  "life.spices_grains.fa_0975_a1": "حبوب الذرة",
+  "life.spices_grains.fa_0976_a1": "أوراق نعناع",
+  "life.spices_grains.fa_0977_a1": "أرز إيراني معطر",
+  "life.spices_grains.fa_0978_a1": "زعفران أصيل"
  },
  "gloss": {
   "advanced_topics.society_and_tech.fa_b2_adv_soc_001": {
@@ -979,11 +1077,6 @@
    "ar": "مقبس جداري",
    "en": "wall outlet",
    "hi": "दीवार का सॉकेट"
-  },
-  "home.appliances.fa_0863_a2": {
-   "ar": "مصباح موفر للطاقة",
-   "en": "energy saving bulb",
-   "hi": "बचत वाला बल्ब"
   },
   "home.appliances.fa_0864_a2": {
    "ar": "صانعة شاي كهربائية",
@@ -3887,6 +3980,14 @@
    "en": "saffron rice",
    "hi": "केसरिया चावल"
   },
+  "life.food_drink.fa_1733_a1": {
+   "ar": "ماء شرب بارد",
+   "en": "cold drinking water"
+  },
+  "life.food_drink.fa_1734_a1": {
+   "ar": "خبز قمح دافئ",
+   "en": "warm wheat bread"
+  },
   "life.food_drink.fa_1809_a2": {
    "ar": "حليب طازج بارد",
    "en": "cold fresh milk",
@@ -3946,6 +4047,486 @@
    "ar": "بطاطس",
    "en": "potato",
    "hi": "आलू"
+  },
+  "life.produce.fa_0191_a1": {
+   "ar": "بطاطس",
+   "en": "potato",
+   "hi": "आलू"
+  },
+  "life.produce.fa_0192": {
+   "ar": "بصل",
+   "en": "onion",
+   "hi": "प्याज"
+  },
+  "life.produce.fa_0193": {
+   "ar": "جزر",
+   "en": "carrot",
+   "hi": "गाजर"
+  },
+  "life.produce.fa_0249": {
+   "ar": "كمثرى",
+   "en": "pear",
+   "hi": "नाशपाती"
+  },
+  "life.produce.fa_0250": {
+   "ar": "خوخ",
+   "en": "peach",
+   "hi": "आडू"
+  },
+  "life.produce.fa_0251": {
+   "ar": "كرز",
+   "en": "cherry",
+   "hi": "चेरी"
+  },
+  "life.produce.fa_0252": {
+   "ar": "رمان",
+   "en": "pomegranate",
+   "hi": "अनार"
+  },
+  "life.produce.fa_0253": {
+   "ar": "ليمون",
+   "en": "lemon",
+   "hi": "नींबू"
+  },
+  "life.produce.fa_0254": {
+   "ar": "ثوم",
+   "en": "garlic",
+   "hi": "लहसुन"
+  },
+  "life.produce.fa_0255": {
+   "ar": "فلفل",
+   "en": "pepper",
+   "hi": "मिर्च"
+  },
+  "life.produce.fa_0256": {
+   "ar": "باذنجان",
+   "en": "eggplant",
+   "hi": "बैंगन"
+  },
+  "life.produce.fa_0257": {
+   "ar": "كوسة",
+   "en": "zucchini",
+   "hi": "तरोई"
+  },
+  "life.produce.fa_0258": {
+   "ar": "خس",
+   "en": "lettuce",
+   "hi": "सलाद पत्ता"
+  },
+  "life.produce.fa_0309": {
+   "ar": "تين",
+   "en": "fig",
+   "hi": "अंजीर"
+  },
+  "life.produce.fa_0310": {
+   "ar": "مشمش",
+   "en": "apricot",
+   "hi": "खुबानी"
+  },
+  "life.produce.fa_0311": {
+   "ar": "برقوق",
+   "en": "plum",
+   "hi": "आलूबुखारा"
+  },
+  "life.produce.fa_0312": {
+   "ar": "سبانخ",
+   "en": "spinach",
+   "hi": "पालक"
+  },
+  "life.produce.fa_0313": {
+   "ar": "ملفوف",
+   "en": "cabbage",
+   "hi": "पत्ता गोभी"
+  },
+  "life.produce.fa_0314": {
+   "ar": "قرنبيط",
+   "en": "cauliflower",
+   "hi": "फूलगोभी"
+  },
+  "life.produce.fa_0314_b1": {
+   "ar": "قرنبيط",
+   "en": "cauliflower",
+   "hi": "फूलगोभी"
+  },
+  "life.produce.fa_0315": {
+   "ar": "بروكلي",
+   "en": "broccoli",
+   "hi": "ब्रोकली"
+  },
+  "life.produce.fa_0316": {
+   "ar": "فجل",
+   "en": "radish",
+   "hi": "मूली"
+  },
+  "life.produce.fa_0317": {
+   "ar": "بقدونس",
+   "en": "parsley",
+   "hi": "अजमोद"
+  },
+  "life.produce.fa_0940_a1": {
+   "ar": "تفاحة حمراء",
+   "en": "red apple",
+   "hi": "लाल सेब"
+  },
+  "life.produce.fa_0941_a1": {
+   "ar": "موزة صفراء",
+   "en": "yellow banana",
+   "hi": "पीला केला"
+  },
+  "life.produce.fa_0942_a1": {
+   "ar": "برتقال طازج",
+   "en": "fresh orange",
+   "hi": "ताज़ा संतरा"
+  },
+  "life.produce.fa_0943_a1": {
+   "ar": "عنقود عنب",
+   "en": "grape cluster",
+   "hi": "अंगूर का गुच्छा"
+  },
+  "life.produce.fa_0944_a1": {
+   "ar": "فراولة حلوة",
+   "en": "sweet strawberry",
+   "hi": "मीठा स्ट्रॉबेरी"
+  },
+  "life.produce.fa_0945_a1": {
+   "ar": "بطيخ صيفي",
+   "en": "summer watermelon",
+   "hi": "गर्मियों का तरबूज"
+  },
+  "life.produce.fa_0946_a1": {
+   "ar": "طماطم كرزية",
+   "en": "cherry tomato",
+   "hi": "चेरी टमाटर"
+  },
+  "life.produce.fa_0947_a1": {
+   "ar": "خيار مقرمش",
+   "en": "crisp cucumber",
+   "hi": "कुरकुरा खीरा"
+  },
+  "life.produce.fa_0948_a1": {
+   "ar": "بطاطس مسلوقة",
+   "en": "boiled potato",
+   "hi": "उबला आलू"
+  },
+  "life.produce.fa_0949_a1": {
+   "ar": "بصل أبيض",
+   "en": "white onion",
+   "hi": "सफेद प्याज"
+  },
+  "life.produce.fa_0950_a1": {
+   "ar": "جزر حلو",
+   "en": "sweet carrot",
+   "hi": "मीठी गाजर"
+  },
+  "life.produce.fa_0951_a1": {
+   "ar": "عنب أخضر",
+   "en": "green grapes",
+   "hi": "हरे अंगूर"
+  },
+  "life.produce.fa_0952_a1": {
+   "ar": "فاكهة الموسم",
+   "en": "seasonal fruit",
+   "hi": "मौसमी फल"
+  },
+  "life.produce.fa_1018_a2": {
+   "ar": "كمثرى ناضجة",
+   "en": "ripe pear",
+   "hi": "पका नाशपाती"
+  },
+  "life.produce.fa_1019_a2": {
+   "ar": "خوخ ناعم",
+   "en": "velvet peach",
+   "hi": "मुलायम आडू"
+  },
+  "life.produce.fa_1020_a2": {
+   "ar": "كرز داكن",
+   "en": "dark cherry",
+   "hi": "गाढ़ा चेरी"
+  },
+  "life.produce.fa_1021_a2": {
+   "ar": "رمان أحمر",
+   "en": "red pomegranate",
+   "hi": "लाल अनार"
+  },
+  "life.produce.fa_1022_a2": {
+   "ar": "ليمون حامض",
+   "en": "sour lemon",
+   "hi": "खट्टा नींबू"
+  },
+  "life.produce.fa_1023_a2": {
+   "ar": "فص ثوم",
+   "en": "garlic clove",
+   "hi": "लहसुन की कली"
+  },
+  "life.produce.fa_1024_a2": {
+   "ar": "فلفل رومي",
+   "en": "bell pepper",
+   "hi": "शिमला मिर्च"
+  },
+  "life.produce.fa_1025_a2": {
+   "ar": "باذنجان بنفسجي",
+   "en": "purple eggplant",
+   "hi": "बैंगनी बैंगन"
+  },
+  "life.produce.fa_1026_a2": {
+   "ar": "كوسة خضراء",
+   "en": "green zucchini",
+   "hi": "हरी तरोई"
+  },
+  "life.produce.fa_1027_a2": {
+   "ar": "خس طازج",
+   "en": "fresh lettuce",
+   "hi": "ताज़ा सलाद पत्ता"
+  },
+  "life.produce.fa_1028_a2": {
+   "ar": "برقوق أحمر",
+   "en": "red plum",
+   "hi": "लाल आलूबुखारा"
+  },
+  "life.produce.fa_1029_a2": {
+   "ar": "كرفس طازج",
+   "en": "fresh celery",
+   "hi": "ताज़ा अजवाइन"
+  },
+  "life.produce.fa_1720_a1": {
+   "ar": "كمثرى ناضجة رطبة",
+   "en": "juicy ripe pear",
+   "hi": "रसीला पका नाशपाती"
+  },
+  "life.produce.fa_1721_a1": {
+   "ar": "ليمون أصفر حامض",
+   "en": "sour yellow lemon",
+   "hi": "खट्टा पीला नींबू"
+  },
+  "life.produce.fa_1791_a2": {
+   "ar": "ليمون عطر طازج",
+   "en": "fresh fragrant lime",
+   "hi": "ताज़ा सुगंधित नींबू"
+  },
+  "life.produce.fa_1797_a2": {
+   "ar": "ملفوف أبيض طازج",
+   "en": "fresh white cabbage",
+   "hi": "ताज़ी सफेद गोभी"
+  },
+  "life.produce.fa_1798_a2": {
+   "ar": "سبانخ أخضر طازج",
+   "en": "fresh green spinach",
+   "hi": "ताज़ा हरा पालक"
+  },
+  "life.spices_grains.fa_0205": {
+   "ar": "ملح",
+   "en": "salt",
+   "hi": "नमक"
+  },
+  "life.spices_grains.fa_0206": {
+   "ar": "سكر",
+   "en": "sugar",
+   "hi": "चीनी"
+  },
+  "life.spices_grains.fa_0207": {
+   "ar": "أرز",
+   "en": "rice",
+   "hi": "चावल"
+  },
+  "life.spices_grains.fa_0208": {
+   "ar": "طحين",
+   "en": "flour",
+   "hi": "आटा"
+  },
+  "life.spices_grains.fa_0209": {
+   "ar": "فلفل أسود",
+   "en": "black pepper",
+   "hi": "काली मिर्च"
+  },
+  "life.spices_grains.fa_0210": {
+   "ar": "عدس",
+   "en": "lentil",
+   "hi": "मसूर"
+  },
+  "life.spices_grains.fa_0211": {
+   "ar": "حمص",
+   "en": "chickpea",
+   "hi": "चना"
+  },
+  "life.spices_grains.fa_0212": {
+   "ar": "فاصولياء",
+   "en": "beans",
+   "hi": "राजमा"
+  },
+  "life.spices_grains.fa_0213": {
+   "ar": "قمح",
+   "en": "wheat",
+   "hi": "गेहूं"
+  },
+  "life.spices_grains.fa_0214": {
+   "ar": "ذرة",
+   "en": "corn",
+   "hi": "मक्का"
+  },
+  "life.spices_grains.fa_0215": {
+   "ar": "نعناع",
+   "en": "mint",
+   "hi": "पुदीना"
+  },
+  "life.spices_grains.fa_0269": {
+   "ar": "كمون",
+   "en": "cumin",
+   "hi": "जीरा"
+  },
+  "life.spices_grains.fa_0270": {
+   "ar": "قرفة",
+   "en": "cinnamon",
+   "hi": "दालचीनी"
+  },
+  "life.spices_grains.fa_0271": {
+   "ar": "زعتر",
+   "en": "thyme",
+   "hi": "अजवायन के फूल"
+  },
+  "life.spices_grains.fa_0272": {
+   "ar": "سمسم",
+   "en": "sesame",
+   "hi": "तिल"
+  },
+  "life.spices_grains.fa_0273": {
+   "ar": "برغل",
+   "en": "bulgur",
+   "hi": "दलिया"
+  },
+  "life.spices_grains.fa_0274": {
+   "ar": "شوفان",
+   "en": "oats",
+   "hi": "जई"
+  },
+  "life.spices_grains.fa_0275": {
+   "ar": "زنجبيل",
+   "en": "ginger",
+   "hi": "अदरक"
+  },
+  "life.spices_grains.fa_0276": {
+   "ar": "كركم",
+   "en": "turmeric",
+   "hi": "हल्दी"
+  },
+  "life.spices_grains.fa_0277": {
+   "ar": "سماق",
+   "en": "sumac",
+   "hi": "सुमाक"
+  },
+  "life.spices_grains.fa_0278": {
+   "ar": "بهار",
+   "en": "spice",
+   "hi": "मसाला"
+  },
+  "life.spices_grains.fa_0327": {
+   "ar": "قرنفل",
+   "en": "clove",
+   "hi": "लौंग"
+  },
+  "life.spices_grains.fa_0328": {
+   "ar": "هيل",
+   "en": "cardamom",
+   "hi": "इलायची"
+  },
+  "life.spices_grains.fa_0329": {
+   "ar": "كزبرة",
+   "en": "coriander",
+   "hi": "धनिया"
+  },
+  "life.spices_grains.fa_0330": {
+   "ar": "يانسون",
+   "en": "anise",
+   "hi": "सोंफ"
+  },
+  "life.spices_grains.fa_0331": {
+   "ar": "ورق غار",
+   "en": "bay leaf",
+   "hi": "तेजपत्ता"
+  },
+  "life.spices_grains.fa_0332": {
+   "ar": "شعير",
+   "en": "barley",
+   "hi": "जौ"
+  },
+  "life.spices_grains.fa_0333": {
+   "ar": "بازلاء",
+   "en": "peas",
+   "hi": "मटर"
+  },
+  "life.spices_grains.fa_0334": {
+   "ar": "زعفران",
+   "en": "saffron",
+   "hi": "केसर"
+  },
+  "life.spices_grains.fa_0335": {
+   "ar": "حبوب كاملة",
+   "en": "whole grains",
+   "hi": "साबुत अनाज"
+  },
+  "life.spices_grains.fa_0966_a1": {
+   "ar": "ملح الطعام",
+   "en": "table salt",
+   "hi": "खाने का नमक"
+  },
+  "life.spices_grains.fa_0967_a1": {
+   "ar": "سكر أبيض",
+   "en": "white sugar",
+   "hi": "सफेद चीनी"
+  },
+  "life.spices_grains.fa_0968_a1": {
+   "ar": "أرز أبيض",
+   "en": "white rice",
+   "hi": "सफेद चावल"
+  },
+  "life.spices_grains.fa_0969_a1": {
+   "ar": "طحين قمح",
+   "en": "wheat flour",
+   "hi": "गेहूं का आटा"
+  },
+  "life.spices_grains.fa_0970_a1": {
+   "ar": "فلفل أسود مطحون",
+   "en": "ground black pepper",
+   "hi": "पसी काली मिर्च"
+  },
+  "life.spices_grains.fa_0971_a1": {
+   "ar": "عدس أحمر",
+   "en": "red lentils",
+   "hi": "लाल मसूर"
+  },
+  "life.spices_grains.fa_0972_a1": {
+   "ar": "حمص مطبوخ",
+   "en": "cooked chickpeas",
+   "hi": "उबले चने"
+  },
+  "life.spices_grains.fa_0973_a1": {
+   "ar": "فاصولياء بيضاء",
+   "en": "white beans",
+   "hi": "सफेद राजमा"
+  },
+  "life.spices_grains.fa_0974_a1": {
+   "ar": "سنابل قمح",
+   "en": "wheat ears",
+   "hi": "गेहूं की बालियां"
+  },
+  "life.spices_grains.fa_0975_a1": {
+   "ar": "حبوب الذرة",
+   "en": "corn kernels",
+   "hi": "मक्के के दाने"
+  },
+  "life.spices_grains.fa_0976_a1": {
+   "ar": "أوراق نعناع",
+   "en": "mint leaves",
+   "hi": "पुदीने के पत्ते"
+  },
+  "life.spices_grains.fa_0977_a1": {
+   "ar": "أرز إيراني معطر",
+   "en": "fragrant iranian rice",
+   "hi": "खुशबूदार ईरानी चावल"
+  },
+  "life.spices_grains.fa_0978_a1": {
+   "ar": "زعفران أصيل",
+   "en": "pure saffron",
+   "hi": "असली केसर"
   }
  },
  "items": {
@@ -4055,7 +4636,6 @@
   "home.appliances.fa_0860_a2": "قهوه ساز خانگی",
   "home.appliances.fa_0861_a2": "کنترل تلویزیون",
   "home.appliances.fa_0862_a2": "پریز دیواری",
-  "home.appliances.fa_0863_a2": "لامپ کم مصرف",
   "home.appliances.fa_0864_a2": "چای ساز برقی",
   "home.appliances.fa_0865_a2": "آب میوه گیر خانگی",
   "home.appliances.fa_1633_a2": "چای ساز برقی خودکار",
@@ -5058,6 +5638,8 @@
   "life.daily_routine.exercise": "ورزش کردن",
   "life.daily_routine.fatigue": "خستگی",
   "life.daily_routine.groceries": "خواربار",
+  "life.daily_routine.habitual": "عادتی",
+  "life.daily_routine.hectic": "پرمشغله",
   "life.daily_routine.hydrate": "آب‌رسانی کردن",
   "life.daily_routine.jacket": "کت",
   "life.daily_routine.juggle": "مدیریت هم‌زمان",
@@ -5077,6 +5659,7 @@
   "life.daily_routine.power_nap": "چرت کوتاه",
   "life.daily_routine.prepare": "آماده کردن",
   "life.daily_routine.prioritize": "اولولیت‌بندی کردن",
+  "life.daily_routine.procrastinate": "امروز و فردا کردن",
   "life.daily_routine.punctual": "وقت‌شناس",
   "life.daily_routine.read_book": "خواندن",
   "life.daily_routine.reflect": "تأمل کردن",
@@ -6065,13 +6648,16 @@
   "study.adjectives.cheap": "ارزان",
   "study.adjectives.clear": "واضح",
   "study.adjectives.clever": "باهوش",
+  "study.adjectives.collaborative": "مشارکتی",
   "study.adjectives.common": "رایج",
   "study.adjectives.confident": "با اعتماد به نفس",
+  "study.adjectives.confusing": "گیج‌کننده",
   "study.adjectives.correct": "درست",
   "study.adjectives.creative": "خلاق",
   "study.adjectives.curious": "کنجکاو",
   "study.adjectives.dangerous": "خطرناک",
   "study.adjectives.decisive": "قاطع",
+  "study.adjectives.demanding": "پرتوقع",
   "study.adjectives.difficult": "سخت",
   "study.adjectives.diligent": "پشتکاردار",
   "study.adjectives.early": "زود",
@@ -6087,11 +6673,14 @@
   "study.adjectives.healthy": "سالم",
   "study.adjectives.honest": "صادق",
   "study.adjectives.important": "مهم",
+  "study.adjectives.impossible": "غیرممکن",
+  "study.adjectives.innovative": "نوآور",
   "study.adjectives.interesting": "جالب",
   "study.adjectives.late": "دیر",
   "study.adjectives.lazy": "تنبل",
   "study.adjectives.loud": "بلند",
   "study.adjectives.messy": "به‌هم‌ریخته",
+  "study.adjectives.necessary": "ضروری",
   "study.adjectives.new": "جدید",
   "study.adjectives.normal": "عادی",
   "study.adjectives.old": "قدیمی",
@@ -6106,6 +6695,7 @@
   "study.adjectives.rare": "نادر",
   "study.adjectives.ready": "آماده",
   "study.adjectives.reliable": "قابل‌اعتماد",
+  "study.adjectives.resourceful": "کاردان",
   "study.adjectives.rich": "ثروتمند",
   "study.adjectives.safe": "امن",
   "study.adjectives.sick": "بیمار",
@@ -6113,6 +6703,7 @@
   "study.adjectives.slow": "آرام",
   "study.adjectives.special": "خاص",
   "study.adjectives.strange": "عجیب",
+  "study.adjectives.stressful": "پراسترس",
   "study.adjectives.sure": "مطمئن",
   "study.adjectives.tedious": "کسل‌کننده",
   "study.adjectives.thorough": "کامل",
@@ -6421,15 +7012,22 @@
   "study.exams_study.textbook": "کتاب درسی",
   "study.exams_study.timetable": "برنامه کلاسی",
   "study.exams_study.university": "دانشگاه",
+  "study.grammar_links.accordingly": "بر همین اساس",
+  "study.grammar_links.additionally": "به‌علاوه",
   "study.grammar_links.after": "بعد از",
+  "study.grammar_links.alternatively": "در عوض",
   "study.grammar_links.although": "اگرچه",
   "study.grammar_links.always": "همیشه",
   "study.grammar_links.and": "و",
+  "study.grammar_links.as": "همچنان که",
   "study.grammar_links.because": "چون",
   "study.grammar_links.before": "قبل از",
   "study.grammar_links.besides": "گذشته از این",
   "study.grammar_links.between": "بین",
   "study.grammar_links.but": "اما",
+  "study.grammar_links.consequently": "در نتیجه",
+  "study.grammar_links.conversely": "برعکس",
+  "study.grammar_links.despite": "با وجود",
   "study.grammar_links.during": "در طول",
   "study.grammar_links.eventually": "در نهایت",
   "study.grammar_links.fa_0407": "و",
@@ -6499,13 +7097,16 @@
   "study.grammar_links.formerly": "سابقاً",
   "study.grammar_links.further": "علاوه بر این",
   "study.grammar_links.he": "او",
+  "study.grammar_links.hence": "از این رو",
   "study.grammar_links.here": "اینجا",
   "study.grammar_links.however": "با این حال",
   "study.grammar_links.in": "در",
   "study.grammar_links.indeed": "واقعاً",
   "study.grammar_links.meanwhile": "در همین حین",
   "study.grammar_links.moreover": "افزون بر این",
+  "study.grammar_links.namely": "یعنی",
   "study.grammar_links.never": "هرگز",
+  "study.grammar_links.nevertheless": "با این وجود",
   "study.grammar_links.next": "بعدی",
   "study.grammar_links.now": "اکنون",
   "study.grammar_links.often": "اغلب",
@@ -6516,11 +7117,14 @@
   "study.grammar_links.previously": "پیش‌تر",
   "study.grammar_links.quickly": "به سرعت",
   "study.grammar_links.rather": "بلکه",
+  "study.grammar_links.similarly": "به همین ترتیب",
   "study.grammar_links.since": "از وقتی که",
   "study.grammar_links.slowly": "به آرامی",
   "study.grammar_links.so": "پس",
   "study.grammar_links.sometimes": "گاهی",
+  "study.grammar_links.specifically": "به‌طور خاص",
   "study.grammar_links.still": "هنوز",
+  "study.grammar_links.subsequently": "متعاقباً",
   "study.grammar_links.then": "سپس",
   "study.grammar_links.there": "آنجا",
   "study.grammar_links.therefore": "بنابراین",
@@ -6694,10 +7298,14 @@
   "study.numbers_time.fa_1269_a2": "تاریخ دقیق امروز",
   "study.numbers_time.fa_1962_a1": "ساعت صبح زود",
   "study.numbers_time.fa_1963_a1": "روز تعطیل استراحت",
+  "study.numbers_time.forecast": "پیش‌بینی",
   "study.numbers_time.hour": "ساعت",
+  "study.numbers_time.imminent": "قریب‌الوقوع",
+  "study.numbers_time.intermittent": "متناوب",
   "study.numbers_time.interval": "فاصله زمانی",
   "study.numbers_time.midnight": "نیمه‌شب",
   "study.numbers_time.milestone": "نقطه عطف",
+  "study.numbers_time.millennium": "هزاره",
   "study.numbers_time.minute": "دقیقه",
   "study.numbers_time.month": "ماه",
   "study.numbers_time.morning": "صبح",
@@ -6705,10 +7313,16 @@
   "study.numbers_time.one": "یک",
   "study.numbers_time.overdue": "عقب‌افتاده",
   "study.numbers_time.phase": "فاز",
+  "study.numbers_time.preliminary": "مقدماتی",
+  "study.numbers_time.provisional": "موقت",
+  "study.numbers_time.punctual": "وقت‌شناس",
+  "study.numbers_time.punctuality": "وقت‌شناسی",
   "study.numbers_time.quarter": "فصل مالی",
+  "study.numbers_time.quarterly": "فصلی",
   "study.numbers_time.schedule": "برنامه",
   "study.numbers_time.second": "ثانیه",
   "study.numbers_time.semester": "نیم‌سال",
+  "study.numbers_time.sporadic": "پراکنده",
   "study.numbers_time.spring": "بهار",
   "study.numbers_time.stage": "مرحله",
   "study.numbers_time.summer": "تابستان",
@@ -6983,20 +7597,33 @@
   "study.polite_phrases.i_would_like_to_propose": "پیشنهاد می‌کنم",
   "study.polite_phrases.if_you_dont_mind": "اگر مزاحم نمی‌شم",
   "study.polite_phrases.kind_regards": "با سپاس و احترام",
+  "study.polite_phrases.kindly_let_me_know": "لطفاً به من اطلاع دهید",
   "study.polite_phrases.let_me_know": "به من خبر بده",
   "study.polite_phrases.may_i_ask": "می‌توانم بپرسم",
+  "study.polite_phrases.may_i_offer_my_assistance": "می‌توانم کمکتان کنم",
+  "study.polite_phrases.may_i_suggest": "می‌توانم پیشنهاد کنم",
   "study.polite_phrases.no": "نه",
   "study.polite_phrases.no_problem": "مشکلی نیست",
   "study.polite_phrases.no_worries": "نگران نباش",
   "study.polite_phrases.of_course": "البته",
   "study.polite_phrases.please": "لطفاً",
+  "study.polite_phrases.please_accept_my_apologies": "لطفاً عذرخواهی مرا بپذیرید",
+  "study.polite_phrases.please_accept_my_gratitude": "لطفاً سپاس مرا بپذیرید",
+  "study.polite_phrases.please_advise": "لطفاً راهنمایی کنید",
+  "study.polite_phrases.please_feel_free_to_reach_out": "لطفاً راحت با ما تماس بگیرید",
+  "study.polite_phrases.please_go_ahead": "لطفاً ادامه دهید",
+  "study.polite_phrases.please_let_me_know": "لطفاً خبر بدهید",
   "study.polite_phrases.see_you_later": "بعداً می‌بینمت",
   "study.polite_phrases.take_care": "مراقب خودتان باشید",
   "study.polite_phrases.thank_you": "ممنون",
+  "study.polite_phrases.thank_you_for_your_cooperation": "از همکاری شما سپاسگزارم",
+  "study.polite_phrases.thank_you_for_your_patience": "از صبر شما سپاسگزارم",
   "study.polite_phrases.thank_you_for_your_time": "از وقتی که گذاشتید ممنونم",
   "study.polite_phrases.thank_you_in_advance": "پیشاپیش ممنون",
   "study.polite_phrases.thank_you_very_much": "بسیار متشکرم",
   "study.polite_phrases.warm_regards": "با آرزوی بهترین‌ها",
+  "study.polite_phrases.with_appreciation": "با قدردانی",
+  "study.polite_phrases.would_it_be_possible_to": "آیا امکان دارد",
   "study.polite_phrases.would_you_mind": "ایرادی دارد",
   "study.polite_phrases.yes": "بله",
   "study.polite_phrases.you_are_welcome": "خواهش می‌کنم",
@@ -7429,7 +8056,6 @@
   "v_fa_01542": "گرفتگی بینی",
   "v_fa_01543": "بخش بیمارستان",
   "v_fa_01544": "متصدی داروخانه",
-  "v_fa_01545": "دستور مصرف دارو",
   "v_fa_01546": "مفصل آرنج",
   "v_fa_01547": "کاملاً تندرست",
   "v_fa_01548": "معاینه دقیق پزشکی",
@@ -7966,7 +8592,6 @@
   "v_fa_02080": "قهوه ساز خانگی جدید",
   "v_fa_02081": "کنترل از راه دور تلویزیون",
   "v_fa_02082": "پریز برق دیواری",
-  "v_fa_02083": "لامپ کم مصرف ال ای دی",
   "v_fa_02084": "خاک انداز جمع آوری زباله",
   "v_fa_02085": "کیسه زباله بزرگ مقاوم",
   "v_fa_02086": "اسفنج نرم نظافت",
@@ -8262,7 +8887,6 @@
   "v_fa_02376": "گرفتگی شدید بینی",
   "v_fa_02377": "بخش درمانی بیمارستان",
   "v_fa_02378": "متخصص داروخانه محلی",
-  "v_fa_02379": "دستور مصرف دارو جدید",
   "v_fa_02380": "مفصل آرنج دست",
   "v_fa_02381": "فرد کاملاً سالم",
   "v_fa_02382": "انسان کاملاً صادق",
@@ -9434,7 +10058,6 @@
   "home.appliances.fa_0860_a2": "C1",
   "home.appliances.fa_0861_a2": "C1",
   "home.appliances.fa_0862_a2": "C1",
-  "home.appliances.fa_0863_a2": "C1",
   "home.appliances.fa_0864_a2": "C1",
   "home.appliances.fa_0865_a2": "C1",
   "home.appliances.fa_1633_a2": "C1",
@@ -10437,6 +11060,8 @@
   "life.daily_routine.exercise": "A1",
   "life.daily_routine.fatigue": "B2",
   "life.daily_routine.groceries": "B1",
+  "life.daily_routine.habitual": "B2",
+  "life.daily_routine.hectic": "B2",
   "life.daily_routine.hydrate": "B2",
   "life.daily_routine.jacket": "B1",
   "life.daily_routine.juggle": "B2",
@@ -10456,6 +11081,7 @@
   "life.daily_routine.power_nap": "B2",
   "life.daily_routine.prepare": "B2",
   "life.daily_routine.prioritize": "B2",
+  "life.daily_routine.procrastinate": "B2",
   "life.daily_routine.punctual": "B2",
   "life.daily_routine.read_book": "A1",
   "life.daily_routine.reflect": "B2",
@@ -11294,7 +11920,6 @@
   "life.shopping.change": "A1",
   "life.shopping.cheap": "A1",
   "life.shopping.closed": "A1",
-  "life.shopping.credit_card": "A1",
   "life.shopping.customer": "A1",
   "life.shopping.delivery": "A2",
   "life.shopping.discount": "A2",
@@ -11445,13 +12070,16 @@
   "study.adjectives.cheap": "A1",
   "study.adjectives.clear": "B1",
   "study.adjectives.clever": "A1",
+  "study.adjectives.collaborative": "B2",
   "study.adjectives.common": "B2",
   "study.adjectives.confident": "B2",
+  "study.adjectives.confusing": "B2",
   "study.adjectives.correct": "B2",
   "study.adjectives.creative": "B2",
   "study.adjectives.curious": "B2",
   "study.adjectives.dangerous": "A1",
   "study.adjectives.decisive": "B2",
+  "study.adjectives.demanding": "B2",
   "study.adjectives.difficult": "A1",
   "study.adjectives.diligent": "B2",
   "study.adjectives.early": "A1",
@@ -11467,11 +12095,14 @@
   "study.adjectives.healthy": "A1",
   "study.adjectives.honest": "A2",
   "study.adjectives.important": "A2",
+  "study.adjectives.impossible": "B2",
+  "study.adjectives.innovative": "B2",
   "study.adjectives.interesting": "A2",
   "study.adjectives.late": "A2",
   "study.adjectives.lazy": "A2",
   "study.adjectives.loud": "B1",
   "study.adjectives.messy": "B2",
+  "study.adjectives.necessary": "B2",
   "study.adjectives.new": "A2",
   "study.adjectives.normal": "B2",
   "study.adjectives.old": "A2",
@@ -11486,6 +12117,7 @@
   "study.adjectives.rare": "B1",
   "study.adjectives.ready": "A2",
   "study.adjectives.reliable": "B2",
+  "study.adjectives.resourceful": "B2",
   "study.adjectives.rich": "B1",
   "study.adjectives.safe": "A2",
   "study.adjectives.sick": "B1",
@@ -11493,6 +12125,7 @@
   "study.adjectives.slow": "B1",
   "study.adjectives.special": "B2",
   "study.adjectives.strange": "B2",
+  "study.adjectives.stressful": "B2",
   "study.adjectives.sure": "B1",
   "study.adjectives.tedious": "B2",
   "study.adjectives.thorough": "B2",
@@ -11801,15 +12434,22 @@
   "study.exams_study.textbook": "B2",
   "study.exams_study.timetable": "B2",
   "study.exams_study.university": "B2",
+  "study.grammar_links.accordingly": "B2",
+  "study.grammar_links.additionally": "B2",
   "study.grammar_links.after": "A1",
+  "study.grammar_links.alternatively": "B2",
   "study.grammar_links.although": "B2",
   "study.grammar_links.always": "B2",
   "study.grammar_links.and": "A1",
+  "study.grammar_links.as": "B2",
   "study.grammar_links.because": "A1",
   "study.grammar_links.before": "A1",
   "study.grammar_links.besides": "B2",
   "study.grammar_links.between": "B2",
   "study.grammar_links.but": "A1",
+  "study.grammar_links.consequently": "B2",
+  "study.grammar_links.conversely": "B2",
+  "study.grammar_links.despite": "B2",
   "study.grammar_links.during": "B2",
   "study.grammar_links.eventually": "B2",
   "study.grammar_links.fa_0407": "A1",
@@ -11879,13 +12519,16 @@
   "study.grammar_links.formerly": "B2",
   "study.grammar_links.further": "B2",
   "study.grammar_links.he": "B2",
+  "study.grammar_links.hence": "B2",
   "study.grammar_links.here": "B2",
   "study.grammar_links.however": "B2",
   "study.grammar_links.in": "B2",
   "study.grammar_links.indeed": "B2",
   "study.grammar_links.meanwhile": "B2",
   "study.grammar_links.moreover": "B2",
+  "study.grammar_links.namely": "B2",
   "study.grammar_links.never": "B2",
+  "study.grammar_links.nevertheless": "B2",
   "study.grammar_links.next": "B2",
   "study.grammar_links.now": "B2",
   "study.grammar_links.often": "B2",
@@ -11896,11 +12539,14 @@
   "study.grammar_links.previously": "B2",
   "study.grammar_links.quickly": "B2",
   "study.grammar_links.rather": "B2",
+  "study.grammar_links.similarly": "B2",
   "study.grammar_links.since": "B2",
   "study.grammar_links.slowly": "B2",
   "study.grammar_links.so": "B2",
   "study.grammar_links.sometimes": "B2",
+  "study.grammar_links.specifically": "B2",
   "study.grammar_links.still": "B2",
+  "study.grammar_links.subsequently": "B2",
   "study.grammar_links.then": "B2",
   "study.grammar_links.there": "B2",
   "study.grammar_links.therefore": "B2",
@@ -12074,10 +12720,14 @@
   "study.numbers_time.fa_1269_a2": "B2",
   "study.numbers_time.fa_1962_a1": "B2",
   "study.numbers_time.fa_1963_a1": "B2",
+  "study.numbers_time.forecast": "B2",
   "study.numbers_time.hour": "B1",
+  "study.numbers_time.imminent": "B2",
+  "study.numbers_time.intermittent": "B2",
   "study.numbers_time.interval": "B2",
   "study.numbers_time.midnight": "B2",
   "study.numbers_time.milestone": "B2",
+  "study.numbers_time.millennium": "B2",
   "study.numbers_time.minute": "B1",
   "study.numbers_time.month": "B1",
   "study.numbers_time.morning": "B1",
@@ -12085,10 +12735,16 @@
   "study.numbers_time.one": "B2",
   "study.numbers_time.overdue": "B2",
   "study.numbers_time.phase": "B2",
+  "study.numbers_time.preliminary": "B2",
+  "study.numbers_time.provisional": "B2",
+  "study.numbers_time.punctual": "B2",
+  "study.numbers_time.punctuality": "B2",
   "study.numbers_time.quarter": "B2",
+  "study.numbers_time.quarterly": "B2",
   "study.numbers_time.schedule": "B2",
   "study.numbers_time.second": "B2",
   "study.numbers_time.semester": "B2",
+  "study.numbers_time.sporadic": "B2",
   "study.numbers_time.spring": "B2",
   "study.numbers_time.stage": "B2",
   "study.numbers_time.summer": "B2",
@@ -12363,20 +13019,33 @@
   "study.polite_phrases.i_would_like_to_propose": "B2",
   "study.polite_phrases.if_you_dont_mind": "B2",
   "study.polite_phrases.kind_regards": "B2",
+  "study.polite_phrases.kindly_let_me_know": "B2",
   "study.polite_phrases.let_me_know": "B2",
   "study.polite_phrases.may_i_ask": "B2",
+  "study.polite_phrases.may_i_offer_my_assistance": "B2",
+  "study.polite_phrases.may_i_suggest": "B2",
   "study.polite_phrases.no": "B2",
   "study.polite_phrases.no_problem": "B2",
   "study.polite_phrases.no_worries": "B2",
   "study.polite_phrases.of_course": "B2",
   "study.polite_phrases.please": "B2",
+  "study.polite_phrases.please_accept_my_apologies": "B2",
+  "study.polite_phrases.please_accept_my_gratitude": "B2",
+  "study.polite_phrases.please_advise": "B2",
+  "study.polite_phrases.please_feel_free_to_reach_out": "B2",
+  "study.polite_phrases.please_go_ahead": "B2",
+  "study.polite_phrases.please_let_me_know": "B2",
   "study.polite_phrases.see_you_later": "B2",
   "study.polite_phrases.take_care": "B2",
   "study.polite_phrases.thank_you": "B2",
+  "study.polite_phrases.thank_you_for_your_cooperation": "B2",
+  "study.polite_phrases.thank_you_for_your_patience": "B2",
   "study.polite_phrases.thank_you_for_your_time": "B2",
   "study.polite_phrases.thank_you_in_advance": "B2",
   "study.polite_phrases.thank_you_very_much": "B2",
   "study.polite_phrases.warm_regards": "B2",
+  "study.polite_phrases.with_appreciation": "B2",
+  "study.polite_phrases.would_it_be_possible_to": "B2",
   "study.polite_phrases.would_you_mind": "B2",
   "study.polite_phrases.yes": "B2",
   "study.polite_phrases.you_are_welcome": "B2",
@@ -12809,7 +13478,6 @@
   "v_fa_01542": "B1",
   "v_fa_01543": "B1",
   "v_fa_01544": "B1",
-  "v_fa_01545": "B1",
   "v_fa_01546": "B1",
   "v_fa_01547": "B1",
   "v_fa_01548": "B1",
@@ -13346,7 +14014,6 @@
   "v_fa_02080": "B1",
   "v_fa_02081": "B1",
   "v_fa_02082": "B1",
-  "v_fa_02083": "B1",
   "v_fa_02084": "B1",
   "v_fa_02085": "B1",
   "v_fa_02086": "B1",
@@ -13642,7 +14309,6 @@
   "v_fa_02376": "B1",
   "v_fa_02377": "B1",
   "v_fa_02378": "B1",
-  "v_fa_02379": "B1",
   "v_fa_02380": "B1",
   "v_fa_02381": "B1",
   "v_fa_02382": "B1",
@@ -13840,7 +14506,6 @@
   "world.birds_insects.wing": "B2",
   "world.buildings_places.apartment": "A2",
   "world.buildings_places.bakery": "A2",
-  "world.buildings_places.bank": "A2",
   "world.buildings_places.bridge": "A2",
   "world.buildings_places.building": "A2",
   "world.buildings_places.castle": "A2",
