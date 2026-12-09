@@ -58,3 +58,4 @@ Batch 17 (Tier B): pa ne sw af gl eu bs mn ky, 63 short common phrases, 627 cell
 Docs: totals after batch 17 (16183 cells); Tier C (si, rare packs) and he not written.
 Wave 2 batch 18: 74 new seeds added to phrase_spec.py, de fr es it pt nl + ar, 493 cells accepted.
 Batch 19: the 74 new seeds for ru pl tr uk cs sv (516 cells; pl/cs 'proud of you' left blank, gender uncertain). Needs native review: ru/uk register of 'ты' vs 'вы', cs/pl tykání.
+Batch 20: the 74 new seeds for ro hu fi el bg da. Gendered forms (bg/el/ro) reworded neutrally. Needs native review: hu formal/informal mix, el diacritics, fi register.
