@@ -53,6 +53,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "mână puternică sănătoasă anatomie"
  },
+ "life.clothing.sneakers": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "tenisid"
+ },
  "life.drinks.pour_water": {
   "reason": "spot-check: reviewer flagged it",
   "word": "torn apă"
@@ -113,6 +117,10 @@
  "v_ro_01561": {
   "reason": "spot-check: reviewer flagged it",
   "word": "spațiu luminos baie"
+ },
+ "v_ro_01566": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "sticlă șampon blând"
  },
  "v_ro_01572": {
   "reason": "spot-check: reviewer flagged it",
@@ -302,9 +310,17 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "minge piele fotbal teren"
  },
+ "v_ro_02133": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "nuanță vopsea pe perete"
+ },
  "v_ro_02154": {
   "reason": "repeated word (degenerate text)",
   "word": "robinet apă rece nou nou"
+ },
+ "v_ro_02161": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "cearșaf bumbac pe pat"
  },
  "v_ro_02182": {
   "reason": "spot-check: reviewer flagged it",
@@ -3042,6 +3058,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "nuanță albastru azuriu"
  },
+ "v_ro_03426": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "măsuță laterală canapea"
+ },
  "v_ro_03437": {
   "reason": "spot-check: reviewer flagged it",
   "word": "cafetieră filtru casă"
@@ -3209,6 +3229,10 @@
  "v_ro_03900": {
   "reason": "repeated word (degenerate text)",
   "word": "volei vară plajă plajă"
+ },
+ "v_ro_03928": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "nuanță măsliniu pernă casnică"
  },
  "v_ro_03942": {
   "reason": "repeated word (degenerate text)",
@@ -3538,6 +3562,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "stație autobuz apropiată stradă"
  },
+ "v_ro_04181": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "direcție sudică drum nou"
+ },
  "v_ro_04183": {
   "reason": "spot-check: reviewer flagged it",
   "word": "direcție vestică drum nou"
@@ -3701,6 +3729,10 @@
  "v_ro_04314": {
   "reason": "repeated word (degenerate text)",
   "word": "semințe prăjite susan nou nou"
+ },
+ "v_ro_04315": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "bulgur fin cereală nou"
  },
  "v_ro_04317": {
   "reason": "repeated word (degenerate text)",
@@ -5726,6 +5758,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "casă plată magazin zi nou nou nou nou"
  },
+ "v_ro_05132": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "pilă fină unghii"
+ },
  "v_ro_05136": {
   "reason": "spot-check: reviewer flagged it",
   "word": "suport perete prosoape"
@@ -5885,6 +5921,10 @@
  "v_ro_05601": {
   "reason": "repeated word (degenerate text)",
   "word": "croazieră liniștită mare mare"
+ },
+ "v_ro_05619": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "campionat anual sportiv oraș"
  },
  "v_ro_05635": {
   "reason": "spot-check: reviewer flagged it",
@@ -6210,9 +6250,17 @@
   "reason": "repeated word (degenerate text)",
   "word": "centru istoric oraș nou nou"
  },
+ "v_ro_05871": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "semaforului virați dreapta"
+ },
  "v_ro_05877": {
   "reason": "spot-check: reviewer flagged it",
   "word": "interpret conferință întâlnire nou"
+ },
+ "v_ro_05884": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "spirit sportiv sănătos echipă nou"
  },
  "v_ro_05885": {
   "reason": "repeated word (degenerate text)",
@@ -6881,6 +6929,10 @@
  "v_ro_06201": {
   "reason": "repeated word (degenerate text)",
   "word": "corp iluminat economic cameră nou nou"
+ },
+ "v_ro_06202": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "hotă bucătărie deasupra aragaz nou"
  },
  "v_ro_06205": {
   "reason": "repeated word (degenerate text)",
