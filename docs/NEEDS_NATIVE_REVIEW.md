@@ -61,3 +61,7 @@ No native review. Check first: `ru`/`uk` "Это продолжается два
 ## Phrases batch 5 (ro hu fi el bg da; greet, polite, shop, eat, travel)
 No native review. Check first: `hu` formal "önök/ön" vs informal "te" mix (service = formal), blanks for "I am from / I live in / I work as" (hu needs a suffix on the place word); `fi` fragments "Olen kotoisin", "Asun", "Työskentelen";
 `el` "Χρόνια πολλά" (birthday) and "Περαστικά" (get well); `ro` "Însănătoșire grabnică", "Mii de mulțumiri"; `da` "De" (formal) vs "I" (plural you in shops); `bg` masculine forms ("Съгласен съм", "Не съм сигурен").
+
+## Phrases batch 6 (ro hu fi el bg da; work, health, phone, feelings, daily)
+No native review. Check first: `hu` "Ebben az ügyben hívom", "Később kitisztulhat az ég", "Ő a fivérem / nőtestvérem" (brother/sister without age), blank "my parents live in"; `el` "ουάι φάι" and "Η αναφορά επισυνάπτεται" (Greek script only, no Latin);
+`fi` "Yskittää", "Minua huimaa", "Annan tiedon"; `ro` "Mi-e amețeală", "Aștept părerile dumneavoastră"; `bg` "Вие ми се свят", "уайфай"; `da` "Jeg har tid efter arbejde", formal "De" vs "I".
