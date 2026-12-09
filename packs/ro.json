@@ -285,6 +285,7 @@
   "home.kitchen.ro_0804_b1": "مبشرة جبن",
   "home.kitchen.ro_1504_a1": "كوب ماء",
   "home.kitchen.ro_1577_a2": "ملعقة حساء عميقة",
+  "home.kitchen.ro_1578_a2": "مفرش طاولة كتان",
   "home.kitchen.ro_1579_a2": "صندوق تخزين طعام",
   "home.kitchen.ro_1580_a2": "سلة فواكه منسوجة",
   "home.kitchen.ro_1581_a2": "قالب كيك معدني",
@@ -661,6 +662,7 @@
   "life.produce.ro_0990_b1": "قرنابيط",
   "life.produce.ro_0991_b1": "بروكلي",
   "life.produce.ro_0992_b1": "فجل أحمر",
+  "life.produce.ro_0993_b1": "بقدونس مفروم ناعم",
   "life.produce.ro_1712_a1": "ليمون أصفر",
   "life.produce.ro_1788_a2": "ملفوف طازج",
   "life.produce.ro_1789_a2": "سبانخ طازجة",
@@ -731,6 +733,7 @@
   "study.core_verbs.ro_0396_a1": "أنا أذهب",
   "study.core_verbs.ro_0397_a1": "أنا آتي",
   "study.core_verbs.ro_0398_a1": "أنا آكل",
+  "study.core_verbs.ro_0399_a1": "أنا أشرب",
   "study.core_verbs.ro_0400_a1": "أنا أقرأ",
   "study.core_verbs.ro_0401_a1": "أنا أكتب",
   "study.core_verbs.ro_0402_a1": "أنا أرى",
@@ -785,7 +788,12 @@
   "study.core_verbs.ro_1240_b1": "إنهاء المهمة",
   "study.core_verbs.ro_1241_b1": "اختيار الأفضل",
   "study.core_verbs.ro_1242_b1": "تخطيط المستقبل",
+  "study.core_verbs.ro_1966_a1": "قراءة جريدة الصباح",
+  "study.core_verbs.ro_1967_a1": "شرب شاي الأعشاب",
   "study.core_verbs.ro_2040_a2": "المساعدة في البيت",
+  "study.core_verbs.ro_2041_a2": "تعلم الرومانية تدريجيا",
+  "study.core_verbs.ro_6286_a1": "هدف واضح أمامنا",
+  "study.core_verbs.ro_6362_a2": "أخذ قلم الطاولة",
   "study.grammar_links.ro_0407_a1": "و",
   "study.grammar_links.ro_0408_a1": "أو",
   "study.grammar_links.ro_0409_a1": "لكن",
@@ -817,6 +825,95 @@
   "study.grammar_links.ro_0532_b1": "ربما",
   "study.grammar_links.ro_0533_b1": "خاصة",
   "study.grammar_links.ro_1103_a1": "حرف العطف و",
+  "study.grammar_links.ro_1104_a1": "أداة الربط أو",
+  "study.grammar_links.ro_1105_a1": "أداة الربط لكن",
+  "study.grammar_links.ro_1106_a1": "أداة الربط لأن",
+  "study.grammar_links.ro_1107_a1": "اسم الإشارة هذا",
+  "study.grammar_links.ro_1108_a1": "اسم الإشارة ذلك",
+  "study.grammar_links.ro_1109_a1": "ظرف المكان هنا",
+  "study.grammar_links.ro_1110_a1": "ظرف المكان هناك",
+  "study.grammar_links.ro_1111_a1": "ظرف الزمان الآن",
+  "study.grammar_links.ro_1112_a1": "ظرف الدرجة جدا",
+  "study.grammar_links.ro_1113_a1": "حرف الجر مع",
+  "study.grammar_links.ro_1177_a2": "قبل هذا",
+  "study.grammar_links.ro_1178_a2": "بعد هذا",
+  "study.grammar_links.ro_1179_a2": "لهذا الغرض",
+  "study.grammar_links.ro_1180_a2": "كما في المثال",
+  "study.grammar_links.ro_1181_a2": "أداة الشرط إذا",
+  "study.grammar_links.ro_1183_a2": "فقط هذا",
+  "study.grammar_links.ro_1184_a2": "أقل قليلا",
+  "study.grammar_links.ro_1185_a2": "أداة الاستفهام ما",
+  "study.grammar_links.ro_1186_a2": "أداة الاستفهام أين",
+  "study.grammar_links.ro_1245_b1": "مع ذلك",
+  "study.grammar_links.ro_1246_b1": "لذلك",
+  "study.grammar_links.ro_1247_b1": "بدلا من ذلك",
+  "study.grammar_links.ro_1248_b1": "في الجوار",
+  "study.grammar_links.ro_1249_b1": "تماما بدون",
+  "study.grammar_links.ro_1250_b1": "للتوضيح",
+  "study.grammar_links.ro_1251_b1": "بالتأكيد طبعا",
+  "study.grammar_links.ro_1252_b1": "ربما",
+  "study.grammar_links.ro_1253_b1": "بشكل خاص",
+  "study.grammar_links.ro_1979_a1": "قريب جدا منا",
+  "study.grammar_links.ro_1980_a1": "صباح باكر جدا",
+  "study.grammar_links.ro_2052_a2": "دائما تقريبا وقت",
+  "study.grammar_links.ro_2053_a2": "واضح تماما للجميع",
+  "study.grammar_links.ro_6303_a1": "حرف جر للمصاحبة",
+  "study.grammar_links.ro_6370_a2": "مثل مثال النص",
+  "study.grammar_links.ro_6373_a2": "فقط هذا",
+  "study.numbers_time.ro_0385_a1": "واحد",
+  "study.numbers_time.ro_0386_a1": "اثنان",
+  "study.numbers_time.ro_0387_a1": "ثلاثة",
+  "study.numbers_time.ro_0388_a1": "أربعة",
+  "study.numbers_time.ro_0389_a1": "خمسة",
+  "study.numbers_time.ro_0390_a1": "عشرة",
+  "study.numbers_time.ro_0391_a1": "يوم",
+  "study.numbers_time.ro_0392_a1": "ساعة",
+  "study.numbers_time.ro_0393_a1": "اليوم",
+  "study.numbers_time.ro_0394_a1": "غدا",
+  "study.numbers_time.ro_0395_a1": "أمس",
+  "study.numbers_time.ro_0449_a2": "ستة",
+  "study.numbers_time.ro_0450_a2": "سبعة",
+  "study.numbers_time.ro_0451_a2": "ثمانية",
+  "study.numbers_time.ro_0452_a2": "تسعة",
+  "study.numbers_time.ro_0453_a2": "مئة",
+  "study.numbers_time.ro_0454_a2": "أسبوع",
+  "study.numbers_time.ro_0455_a2": "شهر",
+  "study.numbers_time.ro_0456_a2": "سنة",
+  "study.numbers_time.ro_0457_a2": "دقيقة",
+  "study.numbers_time.ro_0458_a2": "صباح",
+  "study.numbers_time.ro_0507_b1": "ثانية",
+  "study.numbers_time.ro_0508_b1": "مساء",
+  "study.numbers_time.ro_0509_b1": "ليل",
+  "study.numbers_time.ro_0510_b1": "تقويم",
+  "study.numbers_time.ro_0511_b1": "موعد",
+  "study.numbers_time.ro_0512_b1": "عطلة نهاية الأسبوع",
+  "study.numbers_time.ro_0513_b1": "دائما",
+  "study.numbers_time.ro_0514_b1": "أحيانا",
+  "study.numbers_time.ro_0515_b1": "مبكرا",
+  "study.numbers_time.ro_1077_a1": "الرقم واحد",
+  "study.numbers_time.ro_1078_a1": "الرقم اثنان",
+  "study.numbers_time.ro_1079_a1": "الرقم ثلاثة",
+  "study.numbers_time.ro_1080_a1": "الرقم أربعة",
+  "study.numbers_time.ro_1081_a1": "الرقم خمسة",
+  "study.numbers_time.ro_1082_a1": "الرقم عشرة",
+  "study.numbers_time.ro_1083_a1": "يوم عمل",
+  "study.numbers_time.ro_1084_a1": "ساعة كاملة",
+  "study.numbers_time.ro_1085_a1": "حتى اليوم",
+  "study.numbers_time.ro_1086_a1": "بالفعل غدا",
+  "study.numbers_time.ro_1087_a1": "بالفعل أمس",
+  "study.numbers_time.ro_1153_a2": "الرقم ستة",
+  "study.numbers_time.ro_1154_a2": "الرقم سبعة",
+  "study.numbers_time.ro_1155_a2": "الرقم ثمانية",
+  "study.numbers_time.ro_1156_a2": "الرقم تسعة",
+  "study.numbers_time.ro_1157_a2": "الرقم مئة",
+  "study.numbers_time.ro_1158_a2": "أسبوع كامل",
+  "study.numbers_time.ro_1159_a2": "شهر كامل",
+  "study.numbers_time.ro_1160_a2": "سنة كاملة",
+  "study.numbers_time.ro_1161_a2": "دقيقة واحدة",
+  "study.numbers_time.ro_1162_a2": "فترة الصباح",
+  "study.numbers_time.ro_1223_b1": "ثانية واحدة",
+  "study.numbers_time.ro_1224_b1": "فترة المساء",
+  "study.numbers_time.ro_1225_b1": "منتصف الليل",
   "study_and_work.career_and_travel.ro_businesstrip_01": "رحلة عمل",
   "study_and_work.career_and_travel.ro_contract_01": "عقد عمل",
   "study_and_work.career_and_travel.ro_interview_01": "مقابلة عمل",
@@ -1935,6 +2032,11 @@
    "ar": "ملعقة حساء عميقة",
    "en": "deep soup ladle",
    "hi": "गहरा सूप चमचा"
+  },
+  "home.kitchen.ro_1578_a2": {
+   "ar": "مفرش طاولة كتان",
+   "en": "linen tablecloth",
+   "hi": "लिनन मेज़पोश"
   },
   "home.kitchen.ro_1579_a2": {
    "ar": "صندوق تخزين طعام",
@@ -3754,6 +3856,11 @@
    "en": "red radish",
    "hi": "लाल मूली"
   },
+  "life.produce.ro_0993_b1": {
+   "ar": "بقدونس مفروم ناعم",
+   "en": "finely chopped parsley",
+   "hi": "बारीक कटा अजमोद"
+  },
   "life.produce.ro_1712_a1": {
    "ar": "ليمون أصفر",
    "en": "yellow lemon",
@@ -4104,6 +4211,11 @@
    "en": "i eat",
    "hi": "मैं खाता हूँ"
   },
+  "study.core_verbs.ro_0399_a1": {
+   "ar": "أنا أشرب",
+   "en": "i drink",
+   "hi": "मैं पीता हूँ"
+  },
   "study.core_verbs.ro_0400_a1": {
    "ar": "أنا أقرأ",
    "en": "i read",
@@ -4366,10 +4478,35 @@
    "en": "plan the future",
    "hi": "भविष्य की योजना"
   },
+  "study.core_verbs.ro_1966_a1": {
+   "ar": "قراءة جريدة الصباح",
+   "en": "reading morning newspaper",
+   "hi": "सुबह अखबार पढ़ना"
+  },
+  "study.core_verbs.ro_1967_a1": {
+   "ar": "شرب شاي الأعشاب",
+   "en": "drinking herbal tea",
+   "hi": "हर्बल चाय पीना"
+  },
   "study.core_verbs.ro_2040_a2": {
    "ar": "المساعدة في البيت",
    "en": "help at home",
    "hi": "घर पर मदद"
+  },
+  "study.core_verbs.ro_2041_a2": {
+   "ar": "تعلم الرومانية تدريجيا",
+   "en": "learning romanian gradually",
+   "hi": "धीरे रोमानियाई सीखना"
+  },
+  "study.core_verbs.ro_6286_a1": {
+   "ar": "هدف واضح أمامنا",
+   "en": "clear goal ahead",
+   "hi": "आगे स्पष्ट लक्ष्य"
+  },
+  "study.core_verbs.ro_6362_a2": {
+   "ar": "أخذ قلم الطاولة",
+   "en": "take table pen",
+   "hi": "मेज पेन लेना"
   },
   "study.grammar_links.ro_0407_a1": {
    "ar": "و",
@@ -4525,6 +4662,451 @@
    "ar": "حرف العطف و",
    "en": "conjunction and",
    "hi": "और संयोजक"
+  },
+  "study.grammar_links.ro_1104_a1": {
+   "ar": "أداة الربط أو",
+   "en": "conjunction or",
+   "hi": "संयोजक या"
+  },
+  "study.grammar_links.ro_1105_a1": {
+   "ar": "أداة الربط لكن",
+   "en": "conjunction but",
+   "hi": "संयोजक लेकिन"
+  },
+  "study.grammar_links.ro_1106_a1": {
+   "ar": "أداة الربط لأن",
+   "en": "conjunction because",
+   "hi": "संयोजक क्योंकि"
+  },
+  "study.grammar_links.ro_1107_a1": {
+   "ar": "اسم الإشارة هذا",
+   "en": "pronoun this",
+   "hi": "सर्वनाम यह"
+  },
+  "study.grammar_links.ro_1108_a1": {
+   "ar": "اسم الإشارة ذلك",
+   "en": "pronoun that",
+   "hi": "सर्वनाम वह"
+  },
+  "study.grammar_links.ro_1109_a1": {
+   "ar": "ظرف المكان هنا",
+   "en": "adverb here",
+   "hi": "क्रियाविशेषण यहाँ"
+  },
+  "study.grammar_links.ro_1110_a1": {
+   "ar": "ظرف المكان هناك",
+   "en": "adverb there",
+   "hi": "क्रियाविशेषण वहाँ"
+  },
+  "study.grammar_links.ro_1111_a1": {
+   "ar": "ظرف الزمان الآن",
+   "en": "adverb now",
+   "hi": "क्रियाविशेषण अभी"
+  },
+  "study.grammar_links.ro_1112_a1": {
+   "ar": "ظرف الدرجة جدا",
+   "en": "adverb very",
+   "hi": "क्रियाविशेषण बहुत"
+  },
+  "study.grammar_links.ro_1113_a1": {
+   "ar": "حرف الجر مع",
+   "en": "preposition with",
+   "hi": "संबंधसूचक साथ"
+  },
+  "study.grammar_links.ro_1177_a2": {
+   "ar": "قبل هذا",
+   "en": "before this",
+   "hi": "इससे पहले"
+  },
+  "study.grammar_links.ro_1178_a2": {
+   "ar": "بعد هذا",
+   "en": "after this",
+   "hi": "इसके बाद"
+  },
+  "study.grammar_links.ro_1179_a2": {
+   "ar": "لهذا الغرض",
+   "en": "for this purpose",
+   "hi": "इस उद्देश्य से"
+  },
+  "study.grammar_links.ro_1180_a2": {
+   "ar": "كما في المثال",
+   "en": "as in example",
+   "hi": "उदाहरण के अनुसार"
+  },
+  "study.grammar_links.ro_1181_a2": {
+   "ar": "أداة الشرط إذا",
+   "en": "conjunction if",
+   "hi": "संयोजक अगर"
+  },
+  "study.grammar_links.ro_1183_a2": {
+   "ar": "فقط هذا",
+   "en": "just that",
+   "hi": "बस इतना ही"
+  },
+  "study.grammar_links.ro_1184_a2": {
+   "ar": "أقل قليلا",
+   "en": "slightly less",
+   "hi": "थोड़ा कम"
+  },
+  "study.grammar_links.ro_1185_a2": {
+   "ar": "أداة الاستفهام ما",
+   "en": "interrogative what",
+   "hi": "प्रश्नवाचक क्या"
+  },
+  "study.grammar_links.ro_1186_a2": {
+   "ar": "أداة الاستفهام أين",
+   "en": "interrogative where",
+   "hi": "प्रश्नवाचक कहाँ"
+  },
+  "study.grammar_links.ro_1245_b1": {
+   "ar": "مع ذلك",
+   "en": "however",
+   "hi": "हालांकि"
+  },
+  "study.grammar_links.ro_1246_b1": {
+   "ar": "لذلك",
+   "en": "therefore",
+   "hi": "इसलिए"
+  },
+  "study.grammar_links.ro_1247_b1": {
+   "ar": "بدلا من ذلك",
+   "en": "instead of that",
+   "hi": "उसके बजाय"
+  },
+  "study.grammar_links.ro_1248_b1": {
+   "ar": "في الجوار",
+   "en": "in surroundings",
+   "hi": "आस पास में"
+  },
+  "study.grammar_links.ro_1249_b1": {
+   "ar": "تماما بدون",
+   "en": "completely without",
+   "hi": "पूरी तरह बिना"
+  },
+  "study.grammar_links.ro_1250_b1": {
+   "ar": "للتوضيح",
+   "en": "for clarification",
+   "hi": "स्पष्टीकरण के लिए"
+  },
+  "study.grammar_links.ro_1251_b1": {
+   "ar": "بالتأكيد طبعا",
+   "en": "certainly of course",
+   "hi": "निश्चित रूप से"
+  },
+  "study.grammar_links.ro_1252_b1": {
+   "ar": "ربما",
+   "en": "probably maybe",
+   "hi": "शायद"
+  },
+  "study.grammar_links.ro_1253_b1": {
+   "ar": "بشكل خاص",
+   "en": "especially",
+   "hi": "विशेष रूप से"
+  },
+  "study.grammar_links.ro_1979_a1": {
+   "ar": "قريب جدا منا",
+   "en": "quite near us",
+   "hi": "हमारे काफी करीब"
+  },
+  "study.grammar_links.ro_1980_a1": {
+   "ar": "صباح باكر جدا",
+   "en": "quite early morning",
+   "hi": "सुबह काफी जल्दी"
+  },
+  "study.grammar_links.ro_2052_a2": {
+   "ar": "دائما تقريبا وقت",
+   "en": "almost always time",
+   "hi": "लगभग हमेशा समय"
+  },
+  "study.grammar_links.ro_2053_a2": {
+   "ar": "واضح تماما للجميع",
+   "en": "completely clear all",
+   "hi": "सभी को स्पष्ट"
+  },
+  "study.grammar_links.ro_6303_a1": {
+   "ar": "حرف جر للمصاحبة",
+   "en": "accompaniment preposition with",
+   "hi": "साथ वाला संबंधसूचक"
+  },
+  "study.grammar_links.ro_6370_a2": {
+   "ar": "مثل مثال النص",
+   "en": "like text example",
+   "hi": "पाठ उदाहरण जैसा"
+  },
+  "study.grammar_links.ro_6373_a2": {
+   "ar": "فقط هذا",
+   "en": "just this",
+   "hi": "बस यही"
+  },
+  "study.numbers_time.ro_0385_a1": {
+   "ar": "واحد",
+   "en": "one",
+   "hi": "एक"
+  },
+  "study.numbers_time.ro_0386_a1": {
+   "ar": "اثنان",
+   "en": "two",
+   "hi": "दो"
+  },
+  "study.numbers_time.ro_0387_a1": {
+   "ar": "ثلاثة",
+   "en": "three",
+   "hi": "तीन"
+  },
+  "study.numbers_time.ro_0388_a1": {
+   "ar": "أربعة",
+   "en": "four",
+   "hi": "चार"
+  },
+  "study.numbers_time.ro_0389_a1": {
+   "ar": "خمسة",
+   "en": "five",
+   "hi": "पाँच"
+  },
+  "study.numbers_time.ro_0390_a1": {
+   "ar": "عشرة",
+   "en": "ten",
+   "hi": "दस"
+  },
+  "study.numbers_time.ro_0391_a1": {
+   "ar": "يوم",
+   "en": "day",
+   "hi": "दिन"
+  },
+  "study.numbers_time.ro_0392_a1": {
+   "ar": "ساعة",
+   "en": "hour",
+   "hi": "घंटा"
+  },
+  "study.numbers_time.ro_0393_a1": {
+   "ar": "اليوم",
+   "en": "today",
+   "hi": "आज"
+  },
+  "study.numbers_time.ro_0394_a1": {
+   "ar": "غدا",
+   "en": "tomorrow",
+   "hi": "कल"
+  },
+  "study.numbers_time.ro_0395_a1": {
+   "ar": "أمس",
+   "en": "yesterday",
+   "hi": "कल"
+  },
+  "study.numbers_time.ro_0449_a2": {
+   "ar": "ستة",
+   "en": "six",
+   "hi": "छह"
+  },
+  "study.numbers_time.ro_0450_a2": {
+   "ar": "سبعة",
+   "en": "seven",
+   "hi": "सात"
+  },
+  "study.numbers_time.ro_0451_a2": {
+   "ar": "ثمانية",
+   "en": "eight",
+   "hi": "आठ"
+  },
+  "study.numbers_time.ro_0452_a2": {
+   "ar": "تسعة",
+   "en": "nine",
+   "hi": "नौ"
+  },
+  "study.numbers_time.ro_0453_a2": {
+   "ar": "مئة",
+   "en": "hundred",
+   "hi": "सौ"
+  },
+  "study.numbers_time.ro_0454_a2": {
+   "ar": "أسبوع",
+   "en": "week",
+   "hi": "सप्ताह"
+  },
+  "study.numbers_time.ro_0455_a2": {
+   "ar": "شهر",
+   "en": "month",
+   "hi": "महीना"
+  },
+  "study.numbers_time.ro_0456_a2": {
+   "ar": "سنة",
+   "en": "year",
+   "hi": "साल"
+  },
+  "study.numbers_time.ro_0457_a2": {
+   "ar": "دقيقة",
+   "en": "minute",
+   "hi": "मिनट"
+  },
+  "study.numbers_time.ro_0458_a2": {
+   "ar": "صباح",
+   "en": "morning",
+   "hi": "सुबह"
+  },
+  "study.numbers_time.ro_0507_b1": {
+   "ar": "ثانية",
+   "en": "second",
+   "hi": "सेकंड"
+  },
+  "study.numbers_time.ro_0508_b1": {
+   "ar": "مساء",
+   "en": "evening",
+   "hi": "शाम"
+  },
+  "study.numbers_time.ro_0509_b1": {
+   "ar": "ليل",
+   "en": "night",
+   "hi": "रात"
+  },
+  "study.numbers_time.ro_0510_b1": {
+   "ar": "تقويم",
+   "en": "calendar",
+   "hi": "कैलेंडर"
+  },
+  "study.numbers_time.ro_0511_b1": {
+   "ar": "موعد",
+   "en": "appointment",
+   "hi": "अपॉइंटमेंट"
+  },
+  "study.numbers_time.ro_0512_b1": {
+   "ar": "عطلة نهاية الأسبوع",
+   "en": "weekend",
+   "hi": "सप्ताहांत"
+  },
+  "study.numbers_time.ro_0513_b1": {
+   "ar": "دائما",
+   "en": "always",
+   "hi": "हमेशा"
+  },
+  "study.numbers_time.ro_0514_b1": {
+   "ar": "أحيانا",
+   "en": "sometimes",
+   "hi": "कभी कभी"
+  },
+  "study.numbers_time.ro_0515_b1": {
+   "ar": "مبكرا",
+   "en": "early",
+   "hi": "जल्दी"
+  },
+  "study.numbers_time.ro_1077_a1": {
+   "ar": "الرقم واحد",
+   "en": "number one",
+   "hi": "अंक एक"
+  },
+  "study.numbers_time.ro_1078_a1": {
+   "ar": "الرقم اثنان",
+   "en": "number two",
+   "hi": "अंक दो"
+  },
+  "study.numbers_time.ro_1079_a1": {
+   "ar": "الرقم ثلاثة",
+   "en": "number three",
+   "hi": "अंक तीन"
+  },
+  "study.numbers_time.ro_1080_a1": {
+   "ar": "الرقم أربعة",
+   "en": "number four",
+   "hi": "अंक चार"
+  },
+  "study.numbers_time.ro_1081_a1": {
+   "ar": "الرقم خمسة",
+   "en": "number five",
+   "hi": "अंक पाँच"
+  },
+  "study.numbers_time.ro_1082_a1": {
+   "ar": "الرقم عشرة",
+   "en": "number ten",
+   "hi": "संख्या दस"
+  },
+  "study.numbers_time.ro_1083_a1": {
+   "ar": "يوم عمل",
+   "en": "working day",
+   "hi": "कार्य दिवस"
+  },
+  "study.numbers_time.ro_1084_a1": {
+   "ar": "ساعة كاملة",
+   "en": "whole hour",
+   "hi": "पूरा घंटा"
+  },
+  "study.numbers_time.ro_1085_a1": {
+   "ar": "حتى اليوم",
+   "en": "even today",
+   "hi": "आज ही"
+  },
+  "study.numbers_time.ro_1086_a1": {
+   "ar": "بالفعل غدا",
+   "en": "already tomorrow",
+   "hi": "पहले से कल"
+  },
+  "study.numbers_time.ro_1087_a1": {
+   "ar": "بالفعل أمس",
+   "en": "already yesterday",
+   "hi": "पहले से कल"
+  },
+  "study.numbers_time.ro_1153_a2": {
+   "ar": "الرقم ستة",
+   "en": "number six",
+   "hi": "अंक छह"
+  },
+  "study.numbers_time.ro_1154_a2": {
+   "ar": "الرقم سبعة",
+   "en": "number seven",
+   "hi": "अंक सात"
+  },
+  "study.numbers_time.ro_1155_a2": {
+   "ar": "الرقم ثمانية",
+   "en": "number eight",
+   "hi": "अंक आठ"
+  },
+  "study.numbers_time.ro_1156_a2": {
+   "ar": "الرقم تسعة",
+   "en": "number nine",
+   "hi": "अंक नौ"
+  },
+  "study.numbers_time.ro_1157_a2": {
+   "ar": "الرقم مئة",
+   "en": "number hundred",
+   "hi": "संख्या सौ"
+  },
+  "study.numbers_time.ro_1158_a2": {
+   "ar": "أسبوع كامل",
+   "en": "whole week",
+   "hi": "पूरा सप्ताह"
+  },
+  "study.numbers_time.ro_1159_a2": {
+   "ar": "شهر كامل",
+   "en": "whole month",
+   "hi": "पूरा महीना"
+  },
+  "study.numbers_time.ro_1160_a2": {
+   "ar": "سنة كاملة",
+   "en": "whole year",
+   "hi": "पूरा साल"
+  },
+  "study.numbers_time.ro_1161_a2": {
+   "ar": "دقيقة واحدة",
+   "en": "one minute",
+   "hi": "एक मिनट"
+  },
+  "study.numbers_time.ro_1162_a2": {
+   "ar": "فترة الصباح",
+   "en": "morning period",
+   "hi": "सुबह का समय"
+  },
+  "study.numbers_time.ro_1223_b1": {
+   "ar": "ثانية واحدة",
+   "en": "one second",
+   "hi": "एक सेकंड"
+  },
+  "study.numbers_time.ro_1224_b1": {
+   "ar": "فترة المساء",
+   "en": "evening period",
+   "hi": "शाम का समय"
+  },
+  "study.numbers_time.ro_1225_b1": {
+   "ar": "منتصف الليل",
+   "en": "midnight",
+   "hi": "आधी रात"
   }
  },
  "items": {
@@ -4635,6 +5217,7 @@
   "home.bathroom.bathrobe": "halat de baie",
   "home.bathroom.bathroom": "baie",
   "home.bathroom.bathtub": "cadă",
+  "home.bathroom.bucket": "găleată",
   "home.bathroom.comb": "pieptene",
   "home.bathroom.conditioner": "balsam de păr",
   "home.bathroom.dental_floss": "ață dentară",
@@ -4851,6 +5434,7 @@
   "home.cooking_tools.apron": "șorț",
   "home.cooking_tools.baking_tray": "tavă de copt",
   "home.cooking_tools.blender": "blender",
+  "home.cooking_tools.can_opener": "deschizător de conserve",
   "home.cooking_tools.colander": "strecurătoare",
   "home.cooking_tools.cutting_board": "tocător",
   "home.cooking_tools.frying_pan": "tigaie",
@@ -5388,6 +5972,7 @@
   "life.body_health.skin": "piele",
   "life.body_health.spine": "coloană vertebrală",
   "life.body_health.stomach": "stomac",
+  "life.body_health.sweat": "transpirație",
   "life.body_health.tear": "lacrimă",
   "life.body_health.thumb": "degetul mare",
   "life.body_health.toe": "deget de la picior",
@@ -6067,6 +6652,7 @@
   "life.personality.smart": "isteț",
   "life.personality.stubborn": "încăpățânat",
   "life.personality.trustworthy": "de încredere",
+  "life.personality.wise": "înțelept",
   "life.produce.apple": "măr",
   "life.produce.apricot": "caisă",
   "life.produce.banana": "banană",
@@ -6245,6 +6831,7 @@
   "life.restaurant.plate": "farfurie",
   "life.restaurant.reservation": "rezervare",
   "life.restaurant.restaurant": "restaurant",
+  "life.restaurant.salad": "salată",
   "life.restaurant.salt_shaker": "solniță",
   "life.restaurant.spicy_food": "mâncare picantă",
   "life.restaurant.spoon": "lingură",
@@ -6447,6 +7034,9 @@
   "study.adjectives.busy": "ocupat",
   "study.adjectives.cheap": "ieftin",
   "study.adjectives.clever": "isteț",
+  "study.adjectives.correct": "corectez",
+  "study.adjectives.creative": "creativ",
+  "study.adjectives.curious": "curios",
   "study.adjectives.dangerous": "periculos",
   "study.adjectives.difficult": "dificil",
   "study.adjectives.early": "devreme",
@@ -6522,6 +7112,7 @@
   "study.calendar.day_of_the_month": "ziua lunii",
   "study.calendar.december": "decembrie",
   "study.calendar.eid": "Eid",
+  "study.calendar.evening": "seară",
   "study.calendar.february": "februarie",
   "study.calendar.friday": "vineri",
   "study.calendar.holiday": "sărbătoare",
@@ -6535,6 +7126,8 @@
   "study.calendar.minute": "minut",
   "study.calendar.monday": "luni",
   "study.calendar.month": "lună",
+  "study.calendar.morning": "dimineață",
+  "study.calendar.night": "noapte",
   "study.calendar.noon": "amiază",
   "study.calendar.november": "noiembrie",
   "study.calendar.october": "octombrie",
@@ -6559,6 +7152,7 @@
   "study.computing.click": "clic",
   "study.computing.code": "cod",
   "study.computing.data": "date",
+  "study.computing.database": "bază de date",
   "study.computing.delete": "șterg",
   "study.computing.download": "descărcare",
   "study.computing.email": "e-mail",
@@ -6571,6 +7165,7 @@
   "study.computing.password": "parolă",
   "study.computing.program": "program",
   "study.computing.save": "salvez",
+  "study.computing.screen": "ecran",
   "study.computing.search": "căutare",
   "study.computing.software": "software",
   "study.computing.update": "actualizare",
@@ -6722,6 +7317,7 @@
   "study.exams_study.notebook": "caiet",
   "study.exams_study.pass": "promovez",
   "study.exams_study.research": "cercetare",
+  "study.exams_study.result": "rezultat",
   "study.exams_study.revision": "revizuire",
   "study.exams_study.schedule": "program",
   "study.exams_study.scholarship": "bursă",
@@ -7106,6 +7702,7 @@
   "study.opposites.back": "în spate",
   "study.opposites.begin": "a începe",
   "study.opposites.big": "mare",
+  "study.opposites.bitter": "amar",
   "study.opposites.clean": "curat",
   "study.opposites.closed": "închis",
   "study.opposites.cold": "rece",
@@ -7113,6 +7710,7 @@
   "study.opposites.day": "zi",
   "study.opposites.dirty": "murdar",
   "study.opposites.down": "jos",
+  "study.opposites.easy": "ușor",
   "study.opposites.end": "a termina",
   "study.opposites.false": "fals",
   "study.opposites.far": "departe",
@@ -7120,8 +7718,11 @@
   "study.opposites.high": "înalt",
   "study.opposites.hot": "fierbinte",
   "study.opposites.inside": "înăuntru",
+  "study.opposites.less": "mai puțin",
   "study.opposites.lose": "a pierde",
   "study.opposites.low": "scund",
+  "study.opposites.more": "mai mult",
+  "study.opposites.narrow": "îngust",
   "study.opposites.near": "aproape",
   "study.opposites.never": "niciodată",
   "study.opposites.night": "noapte",
@@ -7129,6 +7730,7 @@
   "study.opposites.outside": "afară",
   "study.opposites.small": "mic",
   "study.opposites.strong": "puternic",
+  "study.opposites.thick": "gros",
   "study.opposites.true": "adevărat",
   "study.opposites.up": "sus",
   "study.opposites.win": "a câștiga",
@@ -7289,6 +7891,7 @@
   "study.quantities.dozen": "duzină",
   "study.quantities.enough": "suficient",
   "study.quantities.few": "puțini",
+  "study.quantities.foot": "talpă",
   "study.quantities.gram": "gram",
   "study.quantities.half": "jumătate",
   "study.quantities.hundred": "sută",
@@ -7533,6 +8136,7 @@
   "study.verbs_mind.agree": "sunt de acord",
   "study.verbs_mind.believe": "cred",
   "study.verbs_mind.choose": "aleg",
+  "study.verbs_mind.compare": "compara",
   "study.verbs_mind.consider": "consider",
   "study.verbs_mind.decide": "decid",
   "study.verbs_mind.disagree": "nu sunt de acord",
@@ -11521,6 +12125,7 @@
   "world.countries.united_states": "Statele Unite",
   "world.directions.address": "adresă",
   "world.directions.beside": "alături",
+  "world.directions.compass": "busolă",
   "world.directions.corner": "colț",
   "world.directions.distance": "distanță",
   "world.directions.down": "jos",
@@ -11549,6 +12154,7 @@
   "world.environment.earthquake": "cutremur",
   "world.environment.energy_saving": "economisirea energiei",
   "world.environment.environment": "mediu",
+  "world.environment.flood": "inundație",
   "world.environment.garbage": "gunoi",
   "world.environment.green": "verde",
   "world.environment.natural_resources": "resurse naturale",
@@ -11571,6 +12177,7 @@
   "world.farm.barn": "hambar",
   "world.farm.chicken": "găină",
   "world.farm.corn": "porumb",
+  "world.farm.cotton": "vată",
   "world.farm.cow": "vacă",
   "world.farm.crop": "recoltă",
   "world.farm.farm": "fermă",
@@ -11586,9 +12193,11 @@
   "world.farm.plow": "arat",
   "world.farm.rice": "orez",
   "world.farm.scarecrow": "sperietoare",
+  "world.farm.seed": "sămânță",
   "world.farm.sheep": "oaie",
   "world.farm.soil": "sol",
   "world.farm.tractor": "tractor",
+  "world.farm.well": "fântână",
   "world.farm.well_water": "apă de fântână",
   "world.farm.wheat": "grâu",
   "world.farm_pets.buffalo": "bivol",
@@ -11639,6 +12248,7 @@
   "world.geography.waterfall": "cascadă",
   "world.geography.west": "vest",
   "world.hotel_tourism.ancient_site": "sit antic",
+  "world.hotel_tourism.backpack": "ghiozdan",
   "world.hotel_tourism.breakfast_included": "mic dejun inclus",
   "world.hotel_tourism.camera": "aparat foto",
   "world.hotel_tourism.check_out": "eliberez camera",
@@ -11663,6 +12273,7 @@
   "world.hotel_tourism.view": "priveliște",
   "world.jobs_sports.archery": "tir cu arcul",
   "world.jobs_sports.architect": "arhitect",
+  "world.jobs_sports.baker": "brutar",
   "world.jobs_sports.basketball": "baschet",
   "world.jobs_sports.carpenter": "stolar",
   "world.jobs_sports.chef": "bucătar",
@@ -12012,6 +12623,7 @@
   "world.professions.shopkeeper": "negustor",
   "world.professions.tailor": "croitor",
   "world.professions.teacher": "profesor",
+  "world.professions.translator": "traducător",
   "world.professions.writer": "scriitor",
   "world.safety.accident": "accident",
   "world.safety.alarm": "alarmă",
@@ -12120,6 +12732,7 @@
   "world.sports_fitness.sit_up": "abdomene",
   "world.sports_fitness.stretch": "întindere",
   "world.sports_fitness.sweat": "transpirație",
+  "world.sports_fitness.swimming": "înot",
   "world.sports_fitness.team_sport": "sport de echipă",
   "world.sports_fitness.tennis": "tenis",
   "world.sports_fitness.volleyball": "volei",
@@ -12424,6 +13037,7 @@
   "home.bathroom.bathrobe": "A2",
   "home.bathroom.bathroom": "A2",
   "home.bathroom.bathtub": "A2",
+  "home.bathroom.bucket": "B2",
   "home.bathroom.comb": "A2",
   "home.bathroom.conditioner": "A2",
   "home.bathroom.dental_floss": "A2",
@@ -12640,6 +13254,7 @@
   "home.cooking_tools.apron": "B1",
   "home.cooking_tools.baking_tray": "B1",
   "home.cooking_tools.blender": "B1",
+  "home.cooking_tools.can_opener": "B2",
   "home.cooking_tools.colander": "B1",
   "home.cooking_tools.cutting_board": "B1",
   "home.cooking_tools.frying_pan": "B1",
@@ -13177,6 +13792,7 @@
   "life.body_health.skin": "B2",
   "life.body_health.spine": "B2",
   "life.body_health.stomach": "B2",
+  "life.body_health.sweat": "B2",
   "life.body_health.tear": "B2",
   "life.body_health.thumb": "B2",
   "life.body_health.toe": "B2",
@@ -13856,6 +14472,7 @@
   "life.personality.smart": "B1",
   "life.personality.stubborn": "B1",
   "life.personality.trustworthy": "B1",
+  "life.personality.wise": "B2",
   "life.produce.apple": "A2",
   "life.produce.apricot": "A2",
   "life.produce.banana": "A2",
@@ -14034,6 +14651,7 @@
   "life.restaurant.plate": "A2",
   "life.restaurant.reservation": "B1",
   "life.restaurant.restaurant": "B1",
+  "life.restaurant.salad": "B2",
   "life.restaurant.salt_shaker": "B1",
   "life.restaurant.spicy_food": "B1",
   "life.restaurant.spoon": "B1",
@@ -14236,6 +14854,9 @@
   "study.adjectives.busy": "A1",
   "study.adjectives.cheap": "A1",
   "study.adjectives.clever": "A1",
+  "study.adjectives.correct": "A2",
+  "study.adjectives.creative": "A2",
+  "study.adjectives.curious": "B1",
   "study.adjectives.dangerous": "A1",
   "study.adjectives.difficult": "A1",
   "study.adjectives.early": "A1",
@@ -14311,6 +14932,7 @@
   "study.calendar.day_of_the_month": "A1",
   "study.calendar.december": "A1",
   "study.calendar.eid": "A1",
+  "study.calendar.evening": "B2",
   "study.calendar.february": "A1",
   "study.calendar.friday": "A1",
   "study.calendar.holiday": "A1",
@@ -14324,6 +14946,8 @@
   "study.calendar.minute": "A2",
   "study.calendar.monday": "A2",
   "study.calendar.month": "A2",
+  "study.calendar.morning": "B2",
+  "study.calendar.night": "B2",
   "study.calendar.noon": "A2",
   "study.calendar.november": "A2",
   "study.calendar.october": "A2",
@@ -14348,6 +14972,7 @@
   "study.computing.click": "B1",
   "study.computing.code": "B1",
   "study.computing.data": "B1",
+  "study.computing.database": "B2",
   "study.computing.delete": "B1",
   "study.computing.download": "B1",
   "study.computing.email": "B1",
@@ -14360,6 +14985,7 @@
   "study.computing.password": "B2",
   "study.computing.program": "B2",
   "study.computing.save": "B2",
+  "study.computing.screen": "B2",
   "study.computing.search": "B2",
   "study.computing.software": "B2",
   "study.computing.update": "B2",
@@ -14511,6 +15137,7 @@
   "study.exams_study.notebook": "B1",
   "study.exams_study.pass": "B1",
   "study.exams_study.research": "B2",
+  "study.exams_study.result": "B2",
   "study.exams_study.revision": "B2",
   "study.exams_study.schedule": "B2",
   "study.exams_study.scholarship": "B2",
@@ -14895,6 +15522,7 @@
   "study.opposites.back": "A1",
   "study.opposites.begin": "A1",
   "study.opposites.big": "A1",
+  "study.opposites.bitter": "B1",
   "study.opposites.clean": "A1",
   "study.opposites.closed": "A1",
   "study.opposites.cold": "A1",
@@ -14902,6 +15530,7 @@
   "study.opposites.day": "A1",
   "study.opposites.dirty": "A1",
   "study.opposites.down": "A1",
+  "study.opposites.easy": "B1",
   "study.opposites.end": "A1",
   "study.opposites.false": "A2",
   "study.opposites.far": "A2",
@@ -14909,8 +15538,11 @@
   "study.opposites.high": "A2",
   "study.opposites.hot": "A2",
   "study.opposites.inside": "A2",
+  "study.opposites.less": "B1",
   "study.opposites.lose": "A2",
   "study.opposites.low": "A2",
+  "study.opposites.more": "B1",
+  "study.opposites.narrow": "B1",
   "study.opposites.near": "A2",
   "study.opposites.never": "A2",
   "study.opposites.night": "A2",
@@ -14918,6 +15550,7 @@
   "study.opposites.outside": "B1",
   "study.opposites.small": "B1",
   "study.opposites.strong": "B1",
+  "study.opposites.thick": "B1",
   "study.opposites.true": "B1",
   "study.opposites.up": "B1",
   "study.opposites.win": "B1",
@@ -15078,6 +15711,7 @@
   "study.quantities.dozen": "A2",
   "study.quantities.enough": "A2",
   "study.quantities.few": "A2",
+  "study.quantities.foot": "B2",
   "study.quantities.gram": "A2",
   "study.quantities.half": "A2",
   "study.quantities.hundred": "A2",
@@ -15322,6 +15956,7 @@
   "study.verbs_mind.agree": "A2",
   "study.verbs_mind.believe": "A2",
   "study.verbs_mind.choose": "A2",
+  "study.verbs_mind.compare": "B2",
   "study.verbs_mind.consider": "A2",
   "study.verbs_mind.decide": "A2",
   "study.verbs_mind.disagree": "A2",
@@ -19310,6 +19945,7 @@
   "world.countries.united_states": "B2",
   "world.directions.address": "A1",
   "world.directions.beside": "A1",
+  "world.directions.compass": "B1",
   "world.directions.corner": "A1",
   "world.directions.distance": "A1",
   "world.directions.down": "A1",
@@ -19338,6 +19974,7 @@
   "world.environment.earthquake": "B1",
   "world.environment.energy_saving": "B1",
   "world.environment.environment": "B1",
+  "world.environment.flood": "B2",
   "world.environment.garbage": "B1",
   "world.environment.green": "B1",
   "world.environment.natural_resources": "B1",
@@ -19360,6 +19997,7 @@
   "world.farm.barn": "B1",
   "world.farm.chicken": "B1",
   "world.farm.corn": "B1",
+  "world.farm.cotton": "B2",
   "world.farm.cow": "B1",
   "world.farm.crop": "B1",
   "world.farm.farm": "B1",
@@ -19375,9 +20013,11 @@
   "world.farm.plow": "B2",
   "world.farm.rice": "B2",
   "world.farm.scarecrow": "B2",
+  "world.farm.seed": "B2",
   "world.farm.sheep": "B2",
   "world.farm.soil": "B2",
   "world.farm.tractor": "B2",
+  "world.farm.well": "B2",
   "world.farm.well_water": "B2",
   "world.farm.wheat": "B2",
   "world.farm_pets.buffalo": "B1",
@@ -19428,6 +20068,7 @@
   "world.geography.waterfall": "B1",
   "world.geography.west": "B1",
   "world.hotel_tourism.ancient_site": "B1",
+  "world.hotel_tourism.backpack": "B2",
   "world.hotel_tourism.breakfast_included": "B1",
   "world.hotel_tourism.camera": "B1",
   "world.hotel_tourism.check_out": "B1",
@@ -19452,6 +20093,7 @@
   "world.hotel_tourism.view": "B2",
   "world.jobs_sports.archery": "B1",
   "world.jobs_sports.architect": "B1",
+  "world.jobs_sports.baker": "B2",
   "world.jobs_sports.basketball": "B1",
   "world.jobs_sports.carpenter": "B1",
   "world.jobs_sports.chef": "B1",
@@ -19801,6 +20443,7 @@
   "world.professions.shopkeeper": "B1",
   "world.professions.tailor": "B1",
   "world.professions.teacher": "B1",
+  "world.professions.translator": "B2",
   "world.professions.writer": "B2",
   "world.safety.accident": "B1",
   "world.safety.alarm": "B1",
@@ -19909,6 +20552,7 @@
   "world.sports_fitness.sit_up": "B2",
   "world.sports_fitness.stretch": "B2",
   "world.sports_fitness.sweat": "B2",
+  "world.sports_fitness.swimming": "B2",
   "world.sports_fitness.team_sport": "B2",
   "world.sports_fitness.tennis": "B2",
   "world.sports_fitness.volleyball": "B2",
