@@ -1,21 +1,65 @@
 {
+ "home.appliances.cs_3256": {
+  "reason": "candidate rejected by reviewer",
+  "word": "topinkovač na ranní snídani"
+ },
  "home.bathroom.cs_3028": {
   "reason": "candidate rejected by reviewer",
   "word": "denní hřeben pro úpravu vlasů"
  },
  "home.bedding_laundry.prayer_mat": "modlitební koberec",
+ "home.bedroom.cs_3183": {
+  "reason": "candidate rejected by reviewer",
+  "word": "tichá noc v domě odpočinek"
+ },
+ "home.colors.cs_3261": {
+  "reason": "candidate rejected by reviewer",
+  "word": "nebesky modrá barva na závěsu"
+ },
+ "home.colors.cs_3262": {
+  "reason": "candidate rejected by reviewer",
+  "word": "světle hnědá barva na dřevě"
+ },
+ "home.garden_clean.cs_3190": {
+  "reason": "candidate rejected by reviewer",
+  "word": "čisté koště na dvoře denně"
+ },
  "home.house_rooms.prayer_room": "modlitebna",
  "home.kitchen.cs_2970": {
   "reason": "candidate rejected by reviewer",
   "word": "čistá sklenice vody kuchyně"
  },
+ "home.kitchen.cs_3191": {
+  "reason": "candidate rejected by reviewer",
+  "word": "teplé jídlo na stole obecně"
+ },
+ "home.kitchen.cs_3270": {
+  "reason": "candidate rejected by reviewer",
+  "word": "dřevěné prkénko v kuchyni"
+ },
  "home.living.cs_2972": {
   "reason": "candidate rejected by reviewer",
   "word": "světlý pokoj doma obecně"
  },
+ "home.living.cs_3193": {
+  "reason": "candidate rejected by reviewer",
+  "word": "čisté okno v pokoji obecně"
+ },
+ "home.living.cs_3194": {
+  "reason": "candidate rejected by reviewer",
+  "word": "pevné dveře v domě obecně"
+ },
  "life.body_health.cs_2725": {
   "reason": "candidate rejected by reviewer",
   "word": "lékařské oddělení nemocnice zařízení"
+ },
+ "life.body_health.cs_3274": {
+  "reason": "candidate rejected by reviewer",
+  "word": "ukazováček ruky při psaní"
+ },
+ "life.body_health.cs_3275": {
+  "reason": "candidate rejected by reviewer",
+  "word": "pohyblivý kolenní kloub v pohybu"
  },
  "life.clothing.cs_3048": {
   "reason": "candidate rejected by reviewer",
@@ -25,12 +69,48 @@
   "reason": "candidate rejected by reviewer",
   "word": "dobrý blízký soused v sousedství"
  },
+ "life.family_traits.cs_3204": {
+  "reason": "candidate rejected by reviewer",
+  "word": "starší bratr pomocník doma"
+ },
+ "life.family_traits.cs_3205": {
+  "reason": "candidate rejected by reviewer",
+  "word": "mladší sestra milá doma"
+ },
+ "life.food_drink.cs_3207": {
+  "reason": "candidate rejected by reviewer",
+  "word": "čerstvé vejce ke snídani ráno"
+ },
  "life.meat_fish.halal_meat": "halal maso",
+ "life.polite_phrases.cs_3208": {
+  "reason": "candidate rejected by reviewer",
+  "word": "dobrý večer milý příteli večer"
+ },
+ "life.polite_phrases.cs_3209": {
+  "reason": "candidate rejected by reviewer",
+  "word": "dobrou noc všem lidem v noci"
+ },
  "life.produce.cs_2611": {
   "reason": "candidate rejected by reviewer",
   "word": "sladká zelená paprika zelenina"
  },
+ "life.produce.cs_3213": {
+  "reason": "candidate rejected by reviewer",
+  "word": "sladký pomeranč v sezóně"
+ },
+ "life.produce.cs_3214": {
+  "reason": "candidate rejected by reviewer",
+  "word": "čerstvá mrkev na poli v sezóně"
+ },
  "life.shopping.credit_card": "kreditní karta",
+ "life.spices_grains.cs_3215": {
+  "reason": "candidate rejected by reviewer",
+  "word": "sladký cukr do čaje"
+ },
+ "life.spices_grains.cs_3216": {
+  "reason": "candidate rejected by reviewer",
+  "word": "bílá mouka na domácí chléb"
+ },
  "study.calendar.eid": "bajram",
  "study.calendar.ramadan": "ramadán",
  "study.core_verbs.cs_2857": {
@@ -41,9 +121,45 @@
   "reason": "candidate rejected by reviewer",
   "word": "beru pero stůl"
  },
+ "study.grammar_links.cs_3223": {
+  "reason": "candidate rejected by reviewer",
+  "word": "odporovací spojka ale v jasném hovoru"
+ },
+ "study.grammar_links.cs_3224": {
+  "reason": "candidate rejected by reviewer",
+  "word": "příčinná spojka protože v přímém výkladu"
+ },
+ "study.grammar_links.cs_3226": {
+  "reason": "candidate rejected by reviewer",
+  "word": "předložka s trvale ve větě"
+ },
  "study.numbers_time.cs_3078": {
   "reason": "candidate rejected by reviewer",
   "word": "šesté číslo šest v pořadí"
+ },
+ "study.numbers_time.cs_3227": {
+  "reason": "candidate rejected by reviewer",
+  "word": "třetí číslo tři v pořadí"
+ },
+ "study.numbers_time.cs_3228": {
+  "reason": "candidate rejected by reviewer",
+  "word": "čtvrté číslo čtyři v pořadí"
+ },
+ "study.numbers_time.cs_3230": {
+  "reason": "candidate rejected by reviewer",
+  "word": "zítra brzy ráno v určený čas"
+ },
+ "study.office_tech.cs_3231": {
+  "reason": "candidate rejected by reviewer",
+  "word": "velká obrazovka na stole v kanceláři"
+ },
+ "study.office_tech.cs_3232": {
+  "reason": "candidate rejected by reviewer",
+  "word": "rychlý internet v kanceláři v práci"
+ },
+ "study.office_tech.cs_3233": {
+  "reason": "candidate rejected by reviewer",
+  "word": "světlá kancelář pro činnost"
  },
  "study.polite_phrases.cs_2881": {
   "reason": "candidate rejected by reviewer",
@@ -57,6 +173,18 @@
   "reason": "candidate rejected by reviewer",
   "word": "očíslovaná strana kniha"
  },
+ "study.school.cs_3234": {
+  "reason": "candidate rejected by reviewer",
+  "word": "velká třída ve škole ráno"
+ },
+ "study.school.cs_3235": {
+  "reason": "candidate rejected by reviewer",
+  "word": "nový sešit na stole denně"
+ },
+ "study.school.cs_3236": {
+  "reason": "candidate rejected by reviewer",
+  "word": "měkká guma s tužkou"
+ },
  "study.verbs_daily.pray": "modlit se",
  "verbs.commands.cs_2858": {
   "reason": "candidate rejected by reviewer",
@@ -66,16 +194,104 @@
   "reason": "candidate rejected by reviewer",
   "word": "opatrně jsem zavřel rám okna"
  },
+ "verbs.past.cs_3263": {
+  "reason": "candidate rejected by reviewer",
+  "word": "otřel jsem stůl čistým hadříkem"
+ },
+ "verbs.past.cs_3264": {
+  "reason": "candidate rejected by reviewer",
+  "word": "položil jsem klíč na správné místo"
+ },
+ "verbs.past.cs_3265": {
+  "reason": "candidate rejected by reviewer",
+  "word": "pustil jsem do pokoje čerstvý vzduch"
+ },
+ "verbs.past.cs_3267": {
+  "reason": "candidate rejected by reviewer",
+  "word": "večer jsem pevně zamkl dveře"
+ },
+ "verbs.past.cs_3278": {
+  "reason": "candidate rejected by reviewer",
+  "word": "přistoupila laskavě na pomoc hostu"
+ },
+ "verbs.past.cs_3279": {
+  "reason": "candidate rejected by reviewer",
+  "word": "sdělil jsem příteli radostnou zprávu"
+ },
+ "verbs.past.cs_3284": {
+  "reason": "candidate rejected by reviewer",
+  "word": "upřímně a vděčně jsem poděkoval příteli"
+ },
  "verbs.present.cs_3035": {
   "reason": "candidate rejected by reviewer",
   "word": "pravidelně pomáháme doma v domácnosti"
+ },
+ "verbs.present.cs_3201": {
+  "reason": "candidate rejected by reviewer",
+  "word": "navzájem se respektujeme s úctou"
+ },
+ "verbs.present.cs_3202": {
+  "reason": "candidate rejected by reviewer",
+  "word": "ona snídá včas každé ráno"
+ },
+ "verbs.present.cs_3203": {
+  "reason": "candidate rejected by reviewer",
+  "word": "laskavě ukazuje správnou cestu"
+ },
+ "verbs.present.cs_3218": {
+  "reason": "candidate rejected by reviewer",
+  "word": "on klade učiteli jasnou otázku"
+ },
+ "verbs.present.cs_3219": {
+  "reason": "candidate rejected by reviewer",
+  "word": "pomalu obracím stránku knihy"
+ },
+ "verbs.present.cs_3220": {
+  "reason": "candidate rejected by reviewer",
+  "word": "píšeme čitelná písmena na tabuli"
+ },
+ "verbs.present.cs_3221": {
+  "reason": "candidate rejected by reviewer",
+  "word": "každý den opakujeme novou lekci"
+ },
+ "verbs.present.cs_3222": {
+  "reason": "candidate rejected by reviewer",
+  "word": "perem označuji důležité slovo"
+ },
+ "verbs.present.cs_3243": {
+  "reason": "candidate rejected by reviewer",
+  "word": "ráno vstáváme brzy"
+ },
+ "verbs.present.cs_3244": {
+  "reason": "candidate rejected by reviewer",
+  "word": "pozorně sleduje dopravní značku"
+ },
+ "verbs.present.cs_3245": {
+  "reason": "candidate rejected by reviewer",
+  "word": "předem balím cestovní zavazadla"
+ },
+ "verbs.present.cs_3246": {
+  "reason": "candidate rejected by reviewer",
+  "word": "přicházím na nádraží včas"
  },
  "world.animals_plants.cs_3085": {
   "reason": "candidate rejected by reviewer",
   "word": "silný horský lev v lese"
  },
+ "world.animals_plants.cs_3239": {
+  "reason": "candidate rejected by reviewer",
+  "word": "klidná užitečná kráva na farmě"
+ },
+ "world.animals_plants.cs_3240": {
+  "reason": "candidate rejected by reviewer",
+  "word": "voňavá červená růže v zahradě ráno"
+ },
  "world.buildings_places.bank": "banka",
  "world.buildings_places.mosque": "mešita",
+ "world.jobs_sports.cs_3248": {
+  "reason": "candidate rejected by reviewer",
+  "word": "laskavá zdravotní sestra v nemocnici"
+ },
  "world.materials_shop.cs_3097": {
   "reason": "candidate rejected by reviewer",
   "word": "přírodní čistá vlna v přízi"
@@ -83,5 +299,21 @@
  "world.materials_shop.cs_3099": {
   "reason": "candidate rejected by reviewer",
   "word": "sezónní sleva zboží v obchodě"
+ },
+ "world.materials_shop.cs_3249": {
+  "reason": "candidate rejected by reviewer",
+  "word": "pevné železo v dílně v práci"
+ },
+ "world.nature_weather.cs_3250": {
+  "reason": "candidate rejected by reviewer",
+  "word": "bílý mrak na obloze ve dne"
+ },
+ "world.nature_weather.cs_3252": {
+  "reason": "candidate rejected by reviewer",
+  "word": "lehký vánek večer v zahradě"
+ },
+ "world.transport_travel.cs_3254": {
+  "reason": "candidate rejected by reviewer",
+  "word": "lehké jízdní kolo na silnici denně"
  }
 }
