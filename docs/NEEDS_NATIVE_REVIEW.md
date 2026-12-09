@@ -7,3 +7,20 @@ All hand batches (core_25 to core_35) were written without a native reviewer. Pl
 - Compound or sense-dependent cells: `de` "Prototyp bauen", `pt` "fazer brainstorming", `nl` "prototype maken", `sk` "oddaný" for committed, `ru` "преданный делу" for committed.
 - Languages not trusted without a reviewer and left untouched: bo, ug, dv, ff, gn, hmn, haw, ckb, as, fo and the other rare non-UI packs.
 - zh_Hant is converted from zh by machine (OpenCC); review first.
+
+## Batches 36-51 ("15,000 words" request): ar fa ur th sr sl, lt lv et is sq mk, be hy ka az kk uz, ta te ml kn mr gu, pa ne si sw af gl, eu zh bs mn ky fil
+
+All written by hand without native review. Please check first (these are the cells I trust least):
+- Every language: the long-tail academic words (zenith, latitude, concentric, perpendicular, vector, solstice, chronometer-style words) and the colour/shade names (cerulean, periwinkle, malachite, vermilion, umber, sepia, garnet, auburn). Many are loanwords or guessed equivalents.
+- `ar fa ur`: clothing loans (thobe, abaya, kaftan, kurta, saree, poncho); `ur` "تھوب" (thobe), "لیموں جیسا" (lemon colour); `ar` "منتشٍ" (ecstatic).
+- `th`: "ปีติยินดี", "อายนานต์" (solstice), "สีเขียวอมฟ้า" (aquamarine).
+- `sr sl`: "барвило мета" style colour phrases; `sl` "barvilo meta" (periwinkle) and "svetlo vijolična" (mauve).
+- `lt lv et is sq mk`: `lt` "žydrynė" (cerulean); `lv` "ģeogrāfiskā platums"; `is` "jaði", "fúksíubleikur", "kornblár", "hugsjónaríkur"; `sq` "ngjyrë jargavani", "i hidhur e i ëmbël"; `mk` "нормален" for perpendicular, "што се сечат" for intersecting.
+- `be hy ka az kk uz`: `ka` science and colour terms (ბინდი, ცინობარი, ფიქალისფერი, ჭკვიანი for insightful); `hy` "թիթեռ փողկապ", "քրքում" (saffron); `kk` "жан-жақты", "қызылкүрең" (magenta); `az` "en dairəsi", "uzunluq dairəsi"; `uz` "bag'rikeng" for magnanimous.
+- `ta te ml kn mr gu`: shade and clothing loanwords (te "మరకతం" is emerald, used for jade; ml "ചെമ്പൻ" for auburn; ta "கசப்பும் இனிப்பும்"); mr/gu academic words (अयनांत, सदिश, समकेंद्री, અયન).
+- `pa ne si`: Sinhala (si) is the least certain of all; please review all si cells first. `pa` "ਸ਼ਾਲੀਨ", "ਸਾਫ਼ਗੋ"; `ne` "ढुक्क", "डाही".
+- `sw`: many adjectives are "mwenye ..." constructions (calques of one word); `sw` "rangi ya udongo wa manjano" (ochre), "mwaka wa leap" was removed but similar calques may remain.
+- `af gl`: `af` "ergerlik" (exasperated), "heerlik"-type generic words; `gl` "padal" (palate), "cortaventos".
+- `eu zh bs mn ky fil`: `mn` and `ky` Cyrillic cells (many "-тай/-луу" adjectives are literal); `eu` "garratz-gozoa", "begirunetsua"; `fil` English loans ("flashcard", "subtitle", "shampoo").
+- zh_Hant: `packs/hand/zh_hant_from_zh_3.csv` and `zh_hant_from_zh_4.csv` are machine conversions (OpenCC s2twp) of the zh cells from batches 50 and 51; native review needed.
+- `he` (Hebrew) is not a UI language in this project (no pack), so it was skipped. Rare packs (bo ug dv ff gn hmn haw ckb as fo ...) were not touched on purpose.

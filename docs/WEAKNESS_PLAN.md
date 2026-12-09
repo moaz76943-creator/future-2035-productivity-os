@@ -76,3 +76,4 @@ Targets: every UI language ≥ 3000 words (57%) and every section ≥ 40 words a
 - Batches 36-41 (request "15,000 words", running total): 36 ar fa ur th sr sl 1024, 37 same 1173, 38 lt lv et is sq mk 1043, 39 same 720, 40 same 1225, 41 be hy ka az kk uz 976 = 6161 of 15,000 accepted (sum of core9_build.py lines). No native review. (he is not a UI language here, so it was skipped.)
 - Batches 42-46 (running total): 42 be hy ka az kk uz 670, 43 same 1208, 44 ta te ml kn mr gu 1016, 45 same 682, 46 same 1123; cumulative 10,860 of 15,000 accepted. No native review.
 - Batches 47-49 (running total): 47 pa ne si sw af gl 983, 48 same 687, 49 same 1134; cumulative 13,664 of 15,000 accepted. No native review.
+- Batches 50-51 (final, request "15,000 words"): 50 eu zh bs mn ky fil 920, 51 same 744; cumulative 15,328 of 15,000 accepted (target reached). Written by hand with no native review; see docs/NEEDS_NATIVE_REVIEW.md.
