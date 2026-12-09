@@ -21,6 +21,20 @@ class PreparedText {
 
   int get wordCount => words.length ~/ 2;
 
+  /// The word (as written, with its punctuation trimmed) and the sentence
+  /// around [offset], for the long-press menu.
+  ({String word, String sentence}) around(int offset) {
+    String pick(Int32List list) {
+      final c = ChunkList(list);
+      if (c.isEmpty) return '';
+      final i = c.indexAt(offset);
+      return text.substring(c.start(i), c.end(i));
+    }
+
+    final word = pick(words).replaceAll(RegExp(r'^[\p{P}\p{S}]+|[\p{P}\p{S}]+$', unicode: true), '');
+    return (word: word, sentence: pick(sentences).trim());
+  }
+
   /// Units for [mode]; [wordsPerChunk] only matters for [ReadMode.phrase].
   ChunkList chunks(ReadMode mode, {int wordsPerChunk = 3}) {
     final n = mode == ReadMode.phrase ? wordsPerChunk.clamp(1, 50) : 0;

@@ -7138,5 +7138,199 @@
   "sectionsShowStats": "Show statistics on top",
   "@sectionsShowStats": {
     "description": "Deck menu: keep the statistics card on top"
+  },
+  "moduleReading": "Reading studio",
+  "@moduleReading": {
+    "description": "Name of the reading and listening practice module (tile, page title)"
+  },
+  "readingEmpty": "Paste a text or import a file to practise reading and listening.",
+  "@readingEmpty": {
+    "description": "Empty state of the reading library"
+  },
+  "readingAddText": "Add a text",
+  "@readingAddText": {
+    "description": "Button / sheet title: add a text to read"
+  },
+  "readingPasteHint": "Paste or type your text here",
+  "@readingPasteHint": {
+    "description": "Hint inside the big text box of the add-text sheet"
+  },
+  "readingCleanText": "Clean text",
+  "@readingCleanText": {
+    "description": "Button that removes links, extra spaces and broken lines from the pasted text"
+  },
+  "readingTitleHint": "Title (optional)",
+  "@readingTitleHint": {
+    "description": "Hint of the title field"
+  },
+  "readingImportFile": "Import a file",
+  "@readingImportFile": {
+    "description": "Button: pick a file to read"
+  },
+  "readingFormats": "Supported files: {formats}",
+  "@readingFormats": {
+    "description": "Lists the file types that can be imported",
+    "placeholders": {
+      "formats": {
+        "type": "String"
+      }
+    }
+  },
+  "readingSaveRead": "Save and read",
+  "@readingSaveRead": {
+    "description": "Button: save the text in the library and open it"
+  },
+  "readingDeleteText": "Delete this text?",
+  "@readingDeleteText": {
+    "description": "Confirmation title when removing a saved text"
+  },
+  "readingProblemEncrypted": "This PDF is protected, so it cannot be read.",
+  "@readingProblemEncrypted": {
+    "description": "Import error for password-protected PDF files"
+  },
+  "readingProblemTooLarge": "This file is too large to open (limit 40 MB).",
+  "@readingProblemTooLarge": {
+    "description": "Import error for very large files"
+  },
+  "readingTruncated": "The text was very long, so only the first part was kept.",
+  "@readingTruncated": {
+    "description": "Notice after importing a huge file"
+  },
+  "readingModeWord": "Word",
+  "@readingModeWord": {
+    "description": "Reading unit: one word at a time (short segmented switch label)"
+  },
+  "readingModePhrase": "Phrase",
+  "@readingModePhrase": {
+    "description": "Reading unit: a few words at a time (short switch label)"
+  },
+  "readingModeSentence": "Sentence",
+  "@readingModeSentence": {
+    "description": "Reading unit: one sentence at a time (short switch label)"
+  },
+  "readingModeParagraph": "Paragraph",
+  "@readingModeParagraph": {
+    "description": "Reading unit: a whole paragraph, continuous (short switch label)"
+  },
+  "readingTimeLeft": "{time} left",
+  "@readingTimeLeft": {
+    "description": "Estimated time left to finish the text",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "readingPracticeTitle": "Practice",
+  "@readingPracticeTitle": {
+    "description": "Title of the sheet with repeat, pause and loop settings"
+  },
+  "readingRamp": "Gradual speed-up",
+  "@readingRamp": {
+    "description": "Switch: the first repeat is slow, later repeats are faster"
+  },
+  "readingBookmarks": "Bookmarks",
+  "@readingBookmarks": {
+    "description": "Title of the list of saved places in the text"
+  },
+  "readingChapters": "Chapters",
+  "@readingChapters": {
+    "description": "Title of the list of chapters of a book"
+  },
+  "readingAutoScroll": "Follow the reading",
+  "@readingAutoScroll": {
+    "description": "Switch: the page scrolls to keep the spoken line in view"
+  },
+  "readingFocusDim": "Dim the rest of the text",
+  "@readingFocusDim": {
+    "description": "Switch: text that is not being read is slightly faded"
+  },
+  "readingStyleTitle": "Text style",
+  "@readingStyleTitle": {
+    "description": "Title of the sheet for fonts, sizes and colours"
+  },
+  "readingFont": "Font",
+  "@readingFont": {
+    "description": "Label of the font choice"
+  },
+  "readingAuto": "Automatic",
+  "@readingAuto": {
+    "description": "Choice: decided automatically (font, alignment, pause length)"
+  },
+  "readingFontSerif": "Serif",
+  "@readingFontSerif": {
+    "description": "Font choice: letters with small feet, like printed books"
+  },
+  "readingFontSans": "Sans-serif",
+  "@readingFontSans": {
+    "description": "Font choice: plain letters without feet"
+  },
+  "readingSize": "Size",
+  "@readingSize": {
+    "description": "Label of the text size slider"
+  },
+  "readingWeight": "Weight",
+  "@readingWeight": {
+    "description": "Label of the text thickness slider (regular to bold)"
+  },
+  "readingLineSpacing": "Line spacing",
+  "@readingLineSpacing": {
+    "description": "Label of the space between lines"
+  },
+  "readingLetterSpacing": "Letter spacing",
+  "@readingLetterSpacing": {
+    "description": "Label of the space between letters"
+  },
+  "readingWordSpacing": "Word spacing",
+  "@readingWordSpacing": {
+    "description": "Label of the space between words"
+  },
+  "readingMargins": "Side margins",
+  "@readingMargins": {
+    "description": "Label of the left and right page margins"
+  },
+  "readingAlign": "Alignment",
+  "@readingAlign": {
+    "description": "Label of the text alignment choice"
+  },
+  "readingAlignCenter": "Centre",
+  "@readingAlignCenter": {
+    "description": "Alignment choice: centred text"
+  },
+  "readingAlignJustify": "Justified",
+  "@readingAlignJustify": {
+    "description": "Alignment choice: text spread to both edges"
+  },
+  "readingPageColor": "Page colour",
+  "@readingPageColor": {
+    "description": "Label of the page background colours"
+  },
+  "readingTextColor": "Text colour",
+  "@readingTextColor": {
+    "description": "Label of the text colours"
+  },
+  "readingHighlight": "Highlight",
+  "@readingHighlight": {
+    "description": "Label of the colour that marks the line being read"
+  },
+  "readingCustomTint": "Custom light tint",
+  "@readingCustomTint": {
+    "description": "Label of a slider that makes a custom pale page colour"
+  },
+  "readingContrastWarn": "That colour would be hard to read on this page.",
+  "@readingContrastWarn": {
+    "description": "Shown when a text colour does not contrast enough with the page"
+  },
+  "readingDuck": "Lower the nature sounds while speaking",
+  "@readingDuck": {
+    "description": "Switch: nature sounds get quieter while words are spoken"
+  },
+  "readingSlowListen": "Listen slowly",
+  "@readingSlowListen": {
+    "description": "Menu item: speak the pressed word slowly"
+  },
+  "readingSaveCard": "Save as flashcard",
+  "@readingSaveCard": {
+    "description": "Menu item: add the pressed word to a flashcard deck"
   }
 }
