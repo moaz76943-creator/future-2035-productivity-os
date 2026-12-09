@@ -1,4 +1,8 @@
 {
+ "life.feelings.apathetic": "apatyczny",
+ "life.feelings.indifferent": "obojętny",
+ "life.shopping.credit_card": "karta kredytowa",
+ "life.shopping.tax": "podatek",
  "v_pl_02001": {
   "reason": "repeated word (degenerate text)",
   "word": "nie dziękuję uprzejmie nowy nowy"
@@ -6294,5 +6298,6 @@
  "v_pl_06641": {
   "reason": "repeated word (degenerate text)",
   "word": "bezpieczne opakowanie transportowe ładunków nowy nowy nowy"
- }
+ },
+ "world.buildings_places.bank": "bank"
 }

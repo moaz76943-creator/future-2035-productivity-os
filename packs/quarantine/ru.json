@@ -1,4 +1,8 @@
 {
+ "life.feelings.apathetic": "апатичный",
+ "life.feelings.indifferent": "равнодушный",
+ "life.shopping.credit_card": "кредитная карта",
+ "life.shopping.tax": "налог",
  "v_ru_01833": {
   "reason": "repeated word (degenerate text)",
   "word": "тюбик зубной пасты новый новый"
@@ -7758,5 +7762,6 @@
  "v_ru_07533": {
   "reason": "repeated word (degenerate text)",
   "word": "основное производственное сырьё производство новый новый"
- }
+ },
+ "world.buildings_places.bank": "банк"
 }
