@@ -50,7 +50,6 @@ home.bedroom,bed frame,إطار السرير,पलंग का ढाँचा
 home.bedroom,wall mirror,مرآة جدارية,दीवार का दर्पण
 home.bedroom,sleep mask,قناع النوم,नींद का मास्क
 home.bedroom,night dress,ثوب نوم,रात की पोशाक
-home.bedroom,single bed,سرير فردي,इकहरा पलंग
 home.bedroom,double bed,سرير مزدوج,दोहरा पलंग
 home.bedroom,bedroom door,باب غرفة النوم,शयनकक्ष का दरवाज़ा
 home.bedroom,bedroom slippers,خف غرفة النوم,कमरे की चप्पल
@@ -76,7 +75,6 @@ home.decor_light,fairy lights,أضواء زينة,सजावटी बत्�
 home.decor_light,wall art,لوحة جدارية,दीवार की सजावट
 home.decor_light,mirror frame,إطار مرآة,दर्पण का फ्रेम
 home.decor_light,photo album,ألبوم صور,फोटो एल्बम
-home.decor_light,statue,تمثال,मूर्ति
 home.decor_light,flower arrangement,تنسيق زهور,फूलों की सजावट
 home.decor_light,oil lamp,سراج زيت,दीया
 home.decor_light,incense,بخور,धूप
@@ -119,7 +117,6 @@ home.furniture,sofa set,طقم كنب,सोफ़ा सेट
 home.furniture,tv stand,حامل تلفاز,टीवी स्टैंड
 home.furniture,wooden chest,صندوق خشبي,लकड़ी की पेटी
 home.furniture,swing chair,كرسي أرجوحة,झूला कुर्सी
-home.furniture,bar stool,كرسي مرتفع,ऊँचा स्टूल
 home.furniture,computer chair,كرسي كمبيوتر,कंप्यूटर कुर्सी
 home.furniture,study table,طاولة مذاكرة,पढ़ाई की मेज़
 home.furniture,floor cushion,وسادة أرضية,फ़र्श की गद्दी
@@ -127,7 +124,6 @@ home.furniture,wall unit,وحدة جدارية,दीवार की इका�
 home.garden_clean,garbage bag,كيس قمامة,कचरे की थैली
 home.garden_clean,sprinkler,رشاش,फुहारा
 home.garden_clean,flower bed,حوض زهور,क्यारी
-home.garden_clean,weed,عشب ضار,खरपतवार
 home.garden_clean,seedling,شتلة,पौध
 home.garden_clean,gardening gloves,قفازات البستنة,बागवानी के दस्ताने
 home.garden_clean,spray bottle,زجاجة رش,स्प्रे की बोतल
@@ -205,12 +201,9 @@ life.appearance,black eyes,عيون سوداء,काली आँखें
 life.appearance,fair skin,بشرة فاتحة,गोरा रंग
 life.appearance,dark skin,بشرة داكنة,साँवला रंग
 life.appearance,well dressed,أنيق,सुसज्जित
-life.body_health,blood,دم,रक्त
-life.body_health,blood pressure,ضغط الدم,रक्तचाप
 life.body_health,sugar level,مستوى السكر,शर्करा स्तर
 life.body_health,diabetes,سكري,मधुमेह
 life.body_health,heart attack,نوبة قلبية,दिल का दौरा
-life.body_health,blood test,فحص الدم,खून की जाँच
 life.body_health,eyesight,قوة البصر,नज़र
 life.body_health,gum,لثة,मसूड़ा
 life.body_health,saliva,لعاب,लार
@@ -222,7 +215,6 @@ life.body_health,spinal cord,حبل شوكي,मेरुरज्जु
 life.body_health,liver,كبد,जिगर
 life.body_health,heartbeat,نبض القلب,धड़कन
 life.body_health,cholesterol,كوليسترول,कोलेस्ट्रॉल
-life.body_health,blood vessel,وعاء دموي,रक्त वाहिका
 life.body_health,immune system,جهاز المناعة,रोग प्रतिरोधक क्षमता
 life.body_health,healthy diet,نظام غذائي صحي,संतुलित आहार
 life.body_health,mental health,الصحة النفسية,मानसिक स्वास्थ्य
@@ -235,12 +227,10 @@ life.clothing,saree,ساري,साड़ी
 life.clothing,kurta,كورتا,कुर्ता
 life.clothing,bow tie,ربطة عنق فراشة,बो टाई
 life.clothing,handkerchief,منديل قماشي,रूमाल
-life.clothing,swimsuit,ثوب سباحة,तैराकी की पोशाक
 life.clothing,school uniform,زي مدرسي,स्कूल की वर्दी
 life.clothing,sports shoes,حذاء رياضي,खेल के जूते
 life.clothing,flip flops,شبشب,हवाई चप्पल
 life.clothing,undershirt,فانيلة,बनियान
-life.clothing,underwear,ملابس داخلية,अंतर्वस्त्र
 life.clothing,vest,سترة بلا أكمام,बिना बाँह की जैकेट
 life.clothing,shawl,شال,शॉल
 life.clothing,abaya,عباءة,अबाया
@@ -300,9 +290,6 @@ life.hobbies,stamp collecting,جمع الطوابع,डाक टिकट स�
 life.hobbies,coin collecting,جمع العملات,सिक्के जमा करना
 life.hobbies,origami,أوريغامي,ओरिगामी
 life.hobbies,sketching,رسم تخطيطي,रेखाचित्र बनाना
-life.hobbies,playing guitar,عزف الجيتار,गिटार बजाना
-life.hobbies,singing,غناء,गाना
-life.hobbies,dancing,رقص,नाचना
 life.hobbies,watching movies,مشاهدة الأفلام,फ़िल्में देखना
 life.hobbies,solving puzzles,حل الألغاز,पहेलियाँ सुलझाना
 life.hobbies,horse riding,ركوب الخيل,घुड़सवारी
@@ -332,7 +319,6 @@ life.kids_play,rocking horse,حصان هزاز,झूला घोड़ा
 life.meat_fish,chicken leg,ساق دجاج,मुर्गे की टाँग
 life.meat_fish,chicken wing,جناح دجاج,मुर्गे का पंख
 life.meat_fish,ribs,أضلاع,पसलियाँ
-life.meat_fish,smoked fish,سمك مدخن,धुआँ दी हुई मछली
 life.meat_fish,fried fish,سمك مقلي,तली मछली
 life.meat_fish,grilled fish,سمك مشوي,भुनी मछली
 life.meat_fish,dried fish,سمك مجفف,सूखी मछली
@@ -354,7 +340,6 @@ life.medical,side effect,أثر جانبي,दुष्प्रभाव
 life.medical,dosage,جرعة,खुराक
 life.medical,capsule,كبسولة,कैप्सूल
 life.medical,drip,محلول وريدي,ड्रिप
-life.medical,blood donation,تبرع بالدم,रक्तदान
 life.medical,operating room,غرفة العمليات,ऑपरेशन थिएटर
 life.medical,emergency room,قسم الطوارئ,आपातकालीन कक्ष
 life.medical,allergy medicine,دواء الحساسية,एलर्जी की दवा
@@ -401,7 +386,6 @@ life.produce,blueberry,توت أزرق,नीलबदरी
 life.produce,raspberry,توت العليق,रसभरी
 life.produce,cranberry,توت بري,क्रैनबेरी
 life.produce,coconut,جوز الهند,नारियल
-life.produce,date fruit,تمرة,खजूर
 life.produce,jackfruit,جاك فروت,कटहल
 life.produce,lychee,ليتشي,लीची
 life.produce,dragon fruit,فاكهة التنين,ड्रैगन फल
@@ -416,7 +400,6 @@ life.produce,mushroom,فطر,मशरूम
 life.produce,bitter gourd,قرع مر,करेला
 life.produce,bottle gourd,قرع,लौकी
 life.produce,ridge gourd,لوف,तोरी
-life.produce,drumstick,مورينغا,सहजन
 life.produce,curry leaves,أوراق الكاري,कढ़ी पत्ता
 life.produce,fenugreek leaves,أوراق الحلبة,मेथी
 life.produce,corn on the cob,ذرة مشوية,भुट्टा
@@ -500,7 +483,6 @@ life.shopping,new arrival,وصل حديثا,नया आया
 life.shopping,second hand,مستعمل,पुराना
 life.shopping,bill amount,فاتورة,बिल
 life.shopping,total price,السعر الإجمالي,कुल दाम
-life.shopping,tax,ضريبة,कर
 life.shopping,cash on delivery,الدفع عند الاستلام,डिलीवरी पर भुगतान
 life.spices_grains,nutmeg,جوزة الطيب,जायफल
 life.spices_grains,bay leaf,ورق الغار,तेज पत्ता
@@ -541,7 +523,6 @@ life.sweets_snacks,chewing gum,علكة,च्युइंग गम
 life.sweets_snacks,cotton candy,غزل البنات,बुढ़िया के बाल
 life.sweets_snacks,brownie,براوني,ब्राउनी
 life.sweets_snacks,cheesecake,تشيز كيك,चीज़केक
-life.sweets_snacks,cereal bar,لوح حبوب,अनाज की पट्टी
 life.sweets_snacks,trail mix,مكسرات مشكلة,मेवा मिश्रण
 life.sweets_snacks,crackers,بسكويت مالح,नमकीन बिस्कुट
 life.sweets_snacks,namkeen,وجبة خفيفة مالحة,नमकीन
@@ -558,7 +539,6 @@ study.adjectives,cheap,رخيص,सस्ता
 study.adjectives,dangerous,خطير,ख़तरनाक
 study.adjectives,safe,آمن,सुरक्षित
 study.adjectives,beautiful,جميل,सुंदर
-study.adjectives,ugly,قبيح,कुरूप
 study.adjectives,healthy,صحي,स्वस्थ
 study.adjectives,sick,مريض,बीमार
 study.adjectives,rich,غني,अमीर
@@ -605,16 +585,11 @@ study.business,headquarters,المقر الرئيسي,मुख्यालय
 study.business,income,دخل,आय
 study.business,expense,مصروف,ख़र्च
 study.business,loss,خسارة,नुकसान
-study.business,tax payment,ضريبة,कर
-study.business,bank account,حساب بنكي,बैंक खाता
-study.business,loan,قرض,ऋण
-study.business,investment,استثمار,निवेश
 study.business,shareholder,مساهم,हिस्सेदार
 study.business,startup,شركة ناشئة,नया उद्यम
 study.business,competitor,منافس,प्रतिस्पर्धी
 study.business,sales,مبيعات,बिक्री
 study.business,supplier,مورد,आपूर्तिकर्ता
-study.business,delivery date,موعد التسليم,वितरण की तारीख़
 study.business,negotiation,تفاوض,वार्ता
 study.business,promotion,ترقية,पदोन्नति
 study.business,resignation,استقالة,इस्तीफ़ा
@@ -645,7 +620,6 @@ study.calendar,daily,يوميا,रोज़ाना
 study.calendar,weekly,أسبوعيا,साप्ताहिक
 study.calendar,monthly,شهريا,मासिक
 study.calendar,yearly,سنويا,वार्षिक
-study.calendar,date,تاريخ,तारीख़
 study.computing,screen,شاشة,परदा
 study.computing,mobile app,تطبيق جوال,मोबाइल ऐप
 study.computing,social media,وسائل التواصل,सोशल मीडिया
@@ -663,7 +637,6 @@ study.computing,search engine,محرك بحث,खोज इंजन
 study.computing,copy text,نسخ,नकल करना
 study.computing,paste,لصق,चिपकाना
 study.computing,screenshot,لقطة شاشة,स्क्रीनशॉट
-study.computing,online banking,الخدمات المصرفية عبر الإنترنت,ऑनलाइन बैंकिंग
 study.computing,cyber security,أمن سيبراني,साइबर सुरक्षा
 study.computing,website address,عنوان الموقع,वेबसाइट पता
 study.computing,encryption,تشفير,कूटलेखन
@@ -672,14 +645,11 @@ study.documents,marriage certificate,عقد زواج,विवाह प्र�
 study.documents,driving licence,رخصة قيادة,ड्राइविंग लाइसेंस
 study.documents,visa application,طلب تأشيرة,वीज़ा आवेदन
 study.documents,residence permit,إقامة,निवास अनुमति
-study.documents,tax form,نموذج ضريبي,कर फ़ॉर्म
-study.documents,bank statement,كشف حساب,बैंक विवरण
 study.documents,agreement,اتفاق,समझौता
 study.documents,notary,كاتب عدل,नोटरी
 study.documents,official letter,خطاب رسمي,सरकारी पत्र
 study.documents,application letter,رسالة طلب,आवेदन पत्र
 study.documents,ID number,رقم الهوية,पहचान संख्या
-study.documents,date of birth,تاريخ الميلاد,जन्म तिथि
 study.documents,place of birth,مكان الميلاد,जन्म स्थान
 study.documents,photocopy,نسخة مصورة,फ़ोटोकॉपी
 study.documents,attested copy,نسخة مصدقة,सत्यापित प्रति
@@ -711,7 +681,6 @@ study.language_learning,adverb,ظرف,क्रियाविशेषण
 study.language_learning,pronoun,ضمير,सर्वनाम
 study.language_learning,preposition word,حرف جر,संबंधबोधक
 study.language_learning,tense,زمن,काल
-study.language_learning,singular,مفرد,एकवचन
 study.language_learning,plural,جمع,बहुवचन
 study.language_learning,masculine,مذكر,पुल्लिंग
 study.language_learning,feminine,مؤنث,स्त्रीलिंग
@@ -817,7 +786,6 @@ study.opposites,never,أبدا,कभी नहीं
 study.opposites,win,فوز,जीत
 study.opposites,lose,خسارة,हार
 study.opposites,love,حب,प्यार
-study.opposites,hate,كره,नफ़रत
 study.phone_comm,dial,يطلب الرقم,नंबर मिलाना
 study.phone_comm,ringtone,نغمة الرنين,रिंगटोन
 study.phone_comm,missed call,مكالمة فائتة,छूटी हुई कॉल
@@ -920,7 +888,6 @@ study.subjects,religion,الدين,धर्म
 study.subjects,ethics,الأخلاق,नीतिशास्त्र
 study.subjects,sociology,علم الاجتماع,समाजशास्त्र
 study.subjects,politics,السياسة,राजनीति
-study.subjects,music,الموسيقى,संगीत
 study.subjects,drama,المسرح,नाटक
 study.subjects,algebra,الجبر,बीजगणित
 study.subjects,geometry,الهندسة,ज्यामिति
@@ -957,7 +924,6 @@ study.verbs_daily,go shopping,يتسوق,ख़रीदारी करना
 study.verbs_daily,call a friend,يتصل بصديق,दोस्त को फ़ोन करना
 study.verbs_daily,take a walk,يتمشى,टहलना
 study.verbs_daily,read a book,يقرأ كتابا,किताब पढ़ना
-study.verbs_daily,listen to music,يستمع للموسيقى,संगीत सुनना
 study.verbs_daily,fast,يصوم,रोज़ा रखना
 study.verbs_mind,remind,يذكر,याद दिलाना
 study.verbs_mind,recall,يتذكر,स्मरण करना
@@ -992,7 +958,6 @@ study.verbs_motion,shake,يهز,हिलाना
 study.verbs_motion,bend,ينحني,झुकना
 study.verbs_motion,kneel,يركع,घुटने टेकना
 study.verbs_motion,spin,يدور,घूमना
-study.verbs_motion,cross,يعبر,पार करना
 study.verbs_motion,escape,يهرب,भागना
 study.verbs_motion,chase,يطارد,पीछा करना
 study.verbs_motion,wave hand,يلوح,हाथ हिलाना
@@ -1041,8 +1006,6 @@ world.buildings_places,shopping centre,مركز تسوق,ख़रीदार�
 world.buildings_places,petrol station,محطة وقود,पेट्रोल पंप
 world.buildings_places,bus stand,موقف حافلات,बस अड्डा
 world.buildings_places,railway station,محطة قطار,रेलवे स्टेशन
-world.buildings_places,church,كنيسة,गिरजाघर
-world.buildings_places,temple,معبد,मंदिर
 world.buildings_places,cemetery,مقبرة,कब्रिस्तान
 world.buildings_places,embassy,سفارة,दूतावास
 world.buildings_places,zoo,حديقة حيوان,चिड़ियाघर
@@ -1066,7 +1029,6 @@ world.city_directions,suburb,ضاحية,उपनगर
 world.city_directions,town,بلدة,क़स्बा
 world.city_directions,main road,الطريق الرئيسي,मुख्य सड़क
 world.city_directions,side street,شارع جانبي,बगल की गली
-world.city_directions,dead end,طريق مسدود,बंद गली
 world.city_directions,one way,اتجاه واحد,एकतरफ़ा मार्ग
 world.city_directions,pedestrian,مشاة,पैदल यात्री
 world.city_directions,signboard,لافتة,साइनबोर्ड
@@ -1077,7 +1039,6 @@ world.countries,Bhutan,بوتان,भूटान
 world.countries,Maldives,المالديف,मालदीव
 world.countries,Thailand,تايلاند,थाईलैंड
 world.countries,Vietnam,فيتنام,वियतनाम
-world.countries,Singapore,سنغافورة,सिंगापुर
 world.countries,South Korea,كوريا الجنوبية,दक्षिण कोरिया
 world.countries,Philippines,الفلبين,फ़िलीपींस
 world.countries,Kuwait,الكويت,कुवैत
@@ -1111,7 +1072,6 @@ world.directions,behind you,خلفك,आपके पीछे
 world.directions,on the left,على اليسار,बाईं ओर
 world.directions,on the right,على اليمين,दाईं ओर
 world.directions,at the corner,عند الزاوية,मोड़ पर
-world.directions,cross the road,اعبر الطريق,सड़क पार करो
 world.directions,follow the road,اتبع الطريق,सड़क पर चलते रहो
 world.directions,how far,كم المسافة,कितनी दूर
 world.directions,walking distance,مسافة مشي,पैदल दूरी
@@ -1202,7 +1162,6 @@ world.hotel_tourism,local food,طعام محلي,स्थानीय भोज
 world.hotel_tourism,traveler,مسافر,यात्री
 world.hotel_tourism,backpack,حقيبة ظهر,पीठ का थैला
 world.hotel_tourism,currency exchange,صرف العملات,मुद्रा विनिमय
-world.hotel_tourism,travel insurance,تأمين السفر,यात्रा बीमा
 world.hotel_tourism,monument,نصب تذكاري,स्मारक
 world.hotel_tourism,ruins,آثار,खंडहर
 world.jobs_sports,referee whistle,صافرة,सीटी
@@ -1299,11 +1258,8 @@ world.professions,principal teacher,ناظر,मुख्य अध्याप�
 world.professions,architect,مهندس معماري,स्थापत्यकार
 world.professions,designer,مصمم,डिज़ाइनर
 world.professions,actor,ممثل,अभिनेता
-world.professions,singer,مغني,गायक
-world.professions,musician,موسيقي,संगीतकार
 world.professions,poet,شاعر,कवि
 world.professions,translator,مترجم,अनुवादक
-world.professions,banker,مصرفي,बैंककर्मी
 world.professions,cashier job,أمين صندوق,खजांची
 world.professions,merchant,تاجر,व्यापारी
 world.professions,fisherman,صياد,मछुआरा
@@ -1315,7 +1271,6 @@ world.professions,clerk,موظف كتابي,क्लर्क
 world.professions,secretary,سكرتير,सचिव
 world.professions,manager boss,مدير,प्रबंधक
 world.safety,fire alarm,إنذار حريق,आग की घंटी
-world.safety,smoke,دخان,धुआँ
 world.safety,evacuation,إخلاء,निकासी
 world.safety,rescue,إنقاذ,बचाव
 world.safety,life jacket,سترة نجاة,जीवन रक्षक जैकेट

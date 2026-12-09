@@ -426,7 +426,6 @@ life.shopping,supermarket,szupermarket
 life.shopping,price,ár
 life.shopping,discount,kedvezmény
 life.shopping,cash,készpénz
-life.shopping,credit card,bankkártya
 life.shopping,receipt,nyugta
 life.shopping,basket,kosár
 life.shopping,shopping cart,bevásárlókocsi
@@ -1130,7 +1129,6 @@ world.buildings_places,school,iskola
 world.buildings_places,hospital,kórház
 world.buildings_places,mosque,mecset
 world.buildings_places,library,könyvtár
-world.buildings_places,bank,bank
 world.buildings_places,post office,posta
 world.buildings_places,police station,rendőrség
 world.buildings_places,fire station,tűzoltóság

@@ -426,7 +426,6 @@ life.shopping,supermarket,supermarket
 life.shopping,price,cena
 life.shopping,discount,zniżka
 life.shopping,cash,gotówka
-life.shopping,credit card,karta kredytowa
 life.shopping,receipt,paragon
 life.shopping,basket,koszyk
 life.shopping,shopping cart,wózek sklepowy
@@ -1130,7 +1129,6 @@ world.buildings_places,school,szkoła
 world.buildings_places,hospital,szpital
 world.buildings_places,mosque,meczet
 world.buildings_places,library,biblioteka
-world.buildings_places,bank,bank
 world.buildings_places,post office,poczta
 world.buildings_places,police station,komisariat
 world.buildings_places,fire station,straż pożarna

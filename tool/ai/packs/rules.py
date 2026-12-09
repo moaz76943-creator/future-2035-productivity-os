@@ -11,13 +11,17 @@ BANNED = re.compile(
     r'disco|kiss\w*|date|dating|boyfriend|girlfriend|lover|romanc\w*|sexy|sex\w*|bikini|swimsuit|'
     r'underwear|lingerie|bra|tattoo|cigarette|cigar|tobacco|smok\w*|vape|drug\w*|weed|gun|rifle|pistol|'
     r'bomb|weapon|kill\w*|murder|blood|dead|death|grave|ghost|devil|demon|hell|curse|stupid|idiot|ugly|'
-    r'fat|hate|interest rate|usury|loan)\b', re.I)
+    r'fat|hate|interest rate|usury|loan)\b|'
+    # money matters the owner does not want taught (tax, banks, interest, insurance, credit):
+    r'\b(?:taxes|taxation|taxed|taxpayers?|tax(?= (?:form|payment|return|refund|rate|office|bill))|tax\b|'
+    r'(?<!river )(?<!power )banks?|bankers?|banking|mortgages?|interests?|credit cards?|store credit|'
+    r'insurance|investments?|investors?|overdrafts?|dividends?|down payment|loans)\b', re.I)
 # The same policy for Arabic meanings (the app's bridge language) in the owner's word lists.
 _BANNED_AR_WORDS = set(
     'خمر نبيذ بيرة كحول مسكر خنزير قمار ميسر يانصيب موسيقى موسيقا أغنية أغاني غناء يغني رقص يرقص حبيب عشيق '
     'قبلة تقبيل تدخين سيجارة سجائر دخان مخدر مخدرات حشيش كنيسة صليب معبد وثن أصنام تمثال سحر ساحر تنجيم '
     'بيكيني مايوه وشم قتل دماء موت قبر جثة شيطان إبليس لعنة مسدس بندقية قنبلة سلاح جنس جنسي غبي قبيح يكره '
-    'كراهية ربا قرض فوائد'.split())
+    'كراهية ربا قرض فوائد ضريبة ضرائب بنك بنوك مصرفي تأمين رهن استثمار أرباح فائدة'.split())
 
 
 class _ArabicBan:
