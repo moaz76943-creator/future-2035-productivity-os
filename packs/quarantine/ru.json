@@ -13,6 +13,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "лекарственная таблетка"
  },
+ "life.body_health.ru_6041_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "здоровое левое ухо орган"
+ },
  "life.clothing.ru_6036_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "удобная повседневная одежда гардероб"
@@ -42,6 +46,10 @@
  },
  "life.shopping.credit_card": "кредитная карта",
  "life.shopping.tax": "налог",
+ "study.adjectives.reflective": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "рассудительный"
+ },
  "study.calendar.eid": "Ураза-байрам",
  "study.calendar.eid_al_adha": "Курбан-байрам",
  "study.calendar.ramadan": "Рамадан",
@@ -126,6 +134,10 @@
  "v_ru_01977": {
   "reason": "spot-check: reviewer flagged it",
   "word": "быстрый лазерный принтер новый"
+ },
+ "v_ru_01980": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "второе число два новый"
  },
  "v_ru_02009": {
   "reason": "spot-check: reviewer flagged it",
@@ -1947,6 +1959,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "очень далеко отсюда новый новый новый новый"
  },
+ "v_ru_03006": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "заботливая больничная медсестра клиника"
+ },
  "v_ru_03009": {
   "reason": "repeated word (degenerate text)",
   "word": "трудолюбивый местный фермер новый новый новый"
@@ -3111,6 +3127,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "красивый весенний цветок луг новый новый"
  },
+ "v_ru_03454": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "свободное дикое животное лес новый"
+ },
  "v_ru_03456": {
   "reason": "repeated word (degenerate text)",
   "word": "быстрая речная рыба вода новый новый"
@@ -3331,6 +3351,10 @@
  "v_ru_04091": {
   "reason": "spot-check: reviewer flagged it",
   "word": "тёплое зимнее одеяло спальне"
+ },
+ "v_ru_04119": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "острая садовая лопата земле"
  },
  "v_ru_04122": {
   "reason": "spot-check: reviewer flagged it",
@@ -5359,6 +5383,10 @@
  "v_ru_05136": {
   "reason": "spot-check: reviewer flagged it",
   "word": "сильная летняя гроза берег новый"
+ },
+ "v_ru_05140": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "очень дождливая погода сезон"
  },
  "v_ru_05143": {
   "reason": "repeated word (degenerate text)",
@@ -7440,6 +7468,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "широкий подоконник окна комнаты новый новый новый"
  },
+ "v_ru_07055": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "пожалуйста присаживайтесь удобно здесь новый"
+ },
  "v_ru_07058": {
   "reason": "repeated word (degenerate text)",
   "word": "кухонная вытяжка над плитой новый новый новый новый"
@@ -7756,6 +7788,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "высокий пятнистый жираф саванна"
  },
+ "v_ru_07220": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "умный морской дельфин вода новый"
+ },
  "v_ru_07221": {
   "reason": "repeated word (degenerate text)",
   "word": "гордый горный орёл небо новый новый"
@@ -7995,6 +8031,10 @@
  "v_ru_07393": {
   "reason": "spot-check: reviewer flagged it",
   "word": "очень терпеливый учитель урок новый"
+ },
+ "v_ru_07401": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "очень честный друг отношение"
  },
  "v_ru_07403": {
   "reason": "repeated word (degenerate text)",
