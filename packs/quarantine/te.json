@@ -7,10 +7,20 @@
   "reason": "not in Telu script",
   "word": "ట్రస్ಸರ್"
  },
+ "home.colors.aquamarine": "ఆక్వామెరైన్",
+ "home.colors.auburn": "ఎరుపు గోధుమ",
+ "home.colors.garnet": "గోమేధికం ఎరుపు",
+ "home.colors.magenta": "మెజెంటా",
+ "home.colors.malachite": "మలాకైట్",
+ "home.colors.ochre": "కావి రంగు",
+ "home.colors.periwinkle": "నీలి ఊదా",
  "home.colors.pink": {
   "reason": "not in Telu script",
   "word": "गुలాబీ"
  },
+ "home.colors.saffron": "కుంకుమపువ్వు రంగు",
+ "home.colors.sepia": "సెపియా",
+ "home.colors.vermilion": "సింధూరం",
  "home.garden_clean.rake": {
   "reason": "not in Telu script",
   "word": "రాಕೆಟ್"
@@ -35,11 +45,18 @@
   "reason": "not in Telu script",
   "word": "כתף"
  },
+ "life.clothing.abaya": "అబాయా",
+ "life.clothing.kaftan": "కఫ్తాన్",
+ "life.clothing.kurta": "కుర్తా",
+ "life.clothing.poncho": "పోన్చో",
  "life.clothing.skirt": {
   "reason": "not in Telu script",
   "word": "పాவாడ"
  },
  "life.shopping.credit_card": "క్రెడిట్ కార్డు",
+ "study.calendar.equinox": "విషువత్తు",
+ "study.calendar.solstice": "అయనాంతం",
+ "study.math.perpendicular": "లంబం",
  "study.numbers_time.hundred": {
   "reason": "not in Telu script",
   "word": "నూறு"
@@ -113,6 +130,13 @@
   "reason": "not in Telu script",
   "word": "सुरंग"
  },
+ "world.directions.concentric": "ఏకకేంద్రక",
+ "world.directions.intersecting": "ఖండించే",
+ "world.directions.latitude": "అక్షాంశం",
+ "world.directions.longitude": "రేఖాంశం",
+ "world.directions.perpendicular": "లంబంగా",
+ "world.directions.vector": "సదిశ",
+ "world.directions.zenith": "శిఖరం",
  "world.jobs_sports.tailor": {
   "reason": "not in Telu script",
   "word": "దರ್జి"
