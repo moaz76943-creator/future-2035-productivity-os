@@ -426,7 +426,6 @@ life.shopping,supermarket,supermarket
 life.shopping,price,hinta
 life.shopping,discount,alennus
 life.shopping,cash,käteinen
-life.shopping,credit card,luottokortti
 life.shopping,receipt,kuitti
 life.shopping,basket,kori
 life.shopping,shopping cart,ostoskärry
@@ -1130,7 +1129,6 @@ world.buildings_places,school,koulu
 world.buildings_places,hospital,sairaala
 world.buildings_places,mosque,moskeija
 world.buildings_places,library,kirjasto
-world.buildings_places,bank,pankki
 world.buildings_places,post office,posti
 world.buildings_places,police station,poliisiasema
 world.buildings_places,fire station,paloasema

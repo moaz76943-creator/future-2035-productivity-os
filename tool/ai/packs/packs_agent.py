@@ -33,6 +33,7 @@ import levels  # noqa: E402
 import lists  # noqa: E402
 import pick  # noqa: E402
 import promote  # noqa: E402
+import purge  # noqa: E402
 import quality  # noqa: E402
 import rules  # noqa: E402
 import spotcheck  # noqa: E402
@@ -87,6 +88,7 @@ class Agent:
         _BY_AR.clear()
         _BY_AR.update(levels.concept_index(load(os.path.join(root, 'packs', 'ar.json'), {}).get('items')))
         self.en_items = load(os.path.join(root, 'packs', 'en.json'), {}).get('items') or {}
+        self.banned = purge.banned_keys(self.concepts, self.en_items)   # no longer allowed: removed everywhere
         self.shared = gloss.concept_keys(self.concepts, self.en_items)
         self.by_ar = _BY_AR
         self.router = Router(log=self.log)
@@ -127,8 +129,10 @@ class Agent:
         code = lang['code']
         pack = self.load_pack(code)
         had_pron = 'pron' in load(self.pack_path(code), {})   # written pronunciation is never kept
+        removed = purge.split_pack(pack['items'], self.banned)
         changed, gone, note = quality.clean_pack(pack, code, lang.get('script'), self.shared)
-        changed = changed or had_pron
+        gone = {**gone, **removed}
+        changed = changed or had_pron or bool(removed)
         if note:
             self.log(f'- {code} audit: {note}')
         if changed:
@@ -320,7 +324,7 @@ class Agent:
         emoji.update({f'{k}.{cid}': w['emoji'] for k, ws in self.concepts.items() for cid, w in ws.items() if w.get('emoji')})
         # English words that came from the user's own lists (v_en_..., not concepts) stay.
         kept = load(os.path.join(self.root, 'packs', 'en.json'), {}).get('items', {})
-        items = {**{k: v for k, v in kept.items() if k not in items and isinstance(v, str)}, **items}
+        items = {**{k: v for k, v in kept.items() if k not in items and k not in self.banned and isinstance(v, str)}, **items}
         en_pack = {'lang': 'en', 'names': names, 'items': items, 'emoji': emoji}
         levels.tag_pack(en_pack, 'en')
         save(os.path.join(self.root, 'packs', 'en.json'), en_pack)
@@ -332,6 +336,8 @@ class Agent:
         self.log(f'  shard {self.shard}/{self.shards} start, {len(self.router.providers)} providers')
         try:
             if self.shard == 0 and not self.audit_only:
+                if purge.drop_concepts(self.concepts, self.banned):
+                    save(self.concepts_path, self.concepts)
                 concepts.import_seed(self)
                 hand.import_concepts(self)
                 concepts.fill(self)
