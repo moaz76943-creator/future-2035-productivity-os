@@ -1,0 +1,1 @@
+- 10:28 tests dropped by gates: not allowed for agents: lib/features/notes/presentation/notes_screen.dart
