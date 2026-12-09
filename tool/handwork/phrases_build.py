@@ -19,7 +19,7 @@ where = {p['en']: (s['id'], p['level']) for g in tree['groups'] for s in g['sect
 # Arabic meanings already written in earlier batches (lines of a later batch may omit the ar column)
 import glob
 AR = {}
-for f in sorted(glob.glob(HERE + '/phrases[0-9][0-9]_data.py')):
+for f in sorted(glob.glob(HERE + '/phrases[0-9]*_data.py')):
     mod = importlib.import_module(os.path.basename(f)[:-3])
     if mod is m:
         continue
