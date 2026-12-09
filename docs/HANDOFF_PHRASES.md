@@ -36,3 +36,7 @@ Same idea as the word sections: a few main groups, a few clear sections under ea
 - Batch 3 (`phrases_03.csv`, ru pl tr uk cs sv): the 157 phrases of batch 1, 1097 accepted cells. Builder now takes lines without the Arabic column (it reuses `phrases01/02_data.py`)
   and keeps working after the phrase concepts land in content-packs (do not rerun `phrase_build.py <packs>` for batches: it would add `keys`; the builder tolerates `phrases.*` keys anyway).
   Blank on purpose: tr "I am from", "I live in". Next: the 171 phrases of batch 2 for ru pl tr uk cs sv.
+- Batch 4 (`phrases_04.csv`, ru pl tr uk cs sv): the 171 phrases of batch 2, 1195 accepted cells. Now all 328 written seeds exist in 12 languages + ar.
+  Running total of phrase cells (batches 1-4): 1093 + 1186 + 1097 + 1195 = 4571 accepted (sum of `phrases_build.py` TOTAL lines, before the df-packs screen).
+  Still open: the other 25 level-A languages (ro hu fi el bg da id ms vi ca hr sk ko ja bn hi fa ur zh th sr sl nb fil) and level B for these 328 phrases; ~220 seeds not yet written
+  (the ones skipped as near-duplicates stay skipped) and about 1,200 new phrases still to be added to `phrase_spec.py`.
