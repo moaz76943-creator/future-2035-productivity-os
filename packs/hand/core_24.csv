@@ -1,0 +1,77 @@
+branch,en,ceb,jv,km,am
+basics.greetings,hello,kumusta,halo,សួស្តី,ሰላም
+life.greetings_manners,hello,kumusta,halo,សួស្តី,ሰላም
+basics.greetings,hi,hi,hai,សួស្តី,ሰላም
+life.greetings_manners,hi,hi,hai,សួស្តី,ሰላም
+basics.greetings,bye,babay,dadah,លាហើយ,ቻው
+life.greetings_manners,bye,babay,dadah,លាហើយ,ቻው
+basics.greetings,goodbye,paalam,sugeng tindak,លាហើយ,ደህና ሁን
+life.greetings_manners,goodbye,paalam,sugeng tindak,លាហើយ,ደህና ሁን
+life.greetings_manners,farewell,paalam,pamit,លាហើយ,ደህና ሁን
+basics.greetings,thanks,salamat,matur nuwun,អរគុណ,አመሰግናለሁ
+life.greetings_manners,thanks,salamat,matur nuwun,អរគុណ,አመሰግናለሁ
+life.greetings_manners,thank,salamat,matur nuwun,អរគុណ,አመሰግናለሁ
+basics.greetings,please,palihug,mangga,សូម,እባክህ
+life.greetings_manners,please,palihug,mangga,សូម,እባክህ
+basics.greetings,sorry,pasayloa ko,nuwun sewu,សុំទោស,ይቅርታ
+life.greetings_manners,sorry,pasayloa ko,nuwun sewu,សុំទោស,ይቅርታ
+life.greetings_manners,pardon,pasayloa ko,nyuwun pangapunten,សុំទោស,ይቅርታ
+basics.greetings,welcome,maayong pag-abot,wilujeng rawuh,សូមស្វាគមន៍,እንኳን ደህና መጣህ
+life.greetings_manners,welcome,maayong pag-abot,wilujeng rawuh,សូមស្វាគមន៍,እንኳን ደህና መጣህ
+life.greetings_manners,morning,buntag,esuk,ព្រឹក,ጠዋት
+life.greetings_manners,evening,gabii,sonten,ល្ងាច,ምሽት
+life.greetings_manners,afternoon,hapon,siang,រសៀល,ከሰዓት
+life.greetings_manners,night,gabii,bengi,យប់,ሌሊት
+life.greetings_manners,name,ngalan,jeneng,ឈ្មោះ,ስም
+life.greetings_manners,fine,maayo,apik,ល្អ,ደህና
+life.greetings_manners,good,maayo,apik,ល្អ,ጥሩ
+life.greetings_manners,okay,okay,oke,យល់ព្រម,እሺ
+life.greetings_manners,sir,ser,tuan,លោក,ጌታ
+life.greetings_manners,dear,minahal,ingkang minulya,ជាទីគោរព,ውድ
+life.greetings_manners,mister,ginoo,bapak,លោក,አቶ
+home.house_rooms,garage,garahe,garasi,ហ្គារ៉ាស,ጋራዥ
+home.house_rooms,stairs,hagdanan,undhak-undhakan,ជណ្តើរ,ደረጃ
+home.house_rooms,staircase,hagdanan,undhak-undhakan,ជណ្តើរ,ደረጃ
+home.house_rooms,ceiling,kisame,plafon,ពិដាន,ጣሪያ
+home.house_rooms,chimney,tsimenea,cerobong,ទុយោផ្សែង,ጭስ ማውጫ
+home.house_rooms,yard,bakuran,latar,ទីធ្លា,ግቢ
+home.house_rooms,courtyard,patyo,plataran,ទីធ្លា,ግቢ
+home.house_rooms,attic,atik,loteng,,ሰገነት
+home.house_rooms,basement,silong,ruang bawah tanah,បន្ទប់ក្រោមដី,
+home.house_rooms,corridor,koridor,lorong,ច្រករបៀង,ኮሪደር
+home.house_rooms,entrance,pasukanan,lawang mlebu,ច្រកចូល,መግቢያ
+home.house_rooms,terrace,terasa,teras,ថែរ៉ាស,በረንዳ
+home.house_rooms,porch,,teras,ថែរ៉ាស,በረንዳ
+home.doors_windows,front door,atubangang pultahan,lawang ngarep,ទ្វារមុខ,የፊት በር
+home.doors_windows,back door,likod nga pultahan,lawang mburi,ទ្វារក្រោយ,የኋላ በር
+home.house_rooms,dining room,kwarto sa pagkaon,ruang makan,បន្ទប់ញ៉ាំ,መመገቢያ ክፍል
+home.house_rooms,living room,sala,ruang tamu,បន្ទប់ទទួលភ្ញៀវ,ሳሎን
+home.house_rooms,guest room,kwarto sa bisita,kamar tamu,បន្ទប់ភ្ញៀវ,የእንግዳ ክፍል
+home.house_rooms,study room,kwarto sa pagtuon,ruang belajar,បន្ទប់សិក្សា,የጥናት ክፍል
+home.house_rooms,laundry room,labahan,ruang cuci,បន្ទប់បោកគក់,
+home.house_rooms,ground floor,unang andana,lantai dasar,ជាន់ផ្ទាល់ដី,ምድር ቤት
+home.doors_windows,doorbell,timbre,bel lawang,ជួងទ្វារ,የበር ደወል
+home.house_rooms,lobby,lobby,lobi,ឡូប៊ី,ሎቢ
+home.furniture,bench,bangko,bangku,កៅអីវែង,ረጅም ወንበር
+home.furniture,stool,,dhingklik,កៅអីតូច,
+home.bedding_laundry,pillow,unlan,bantal,ខ្នើយ,ትራስ
+home.furniture,cabinet,kabinet,lemari,ទូ,ቁምሳጥን
+home.furniture,cushion,kusyon,bantal kursi,ខ្នើយអង្គុយ,ትራስ
+home.bedding_laundry,mattress,kutson,kasur,ពូក,ፍራሽ
+home.furniture,armchair,,kursi malas,កៅអីមានដៃ,ምቹ ወንበር
+home.furniture,cupboard,aparador,lemari,ទូ,ቁምሳጥን
+home.furniture,bookshelf,estante sa libro,rak buku,ធ្នើរសៀវភៅ,የመጻሕፍት መደርደሪያ
+home.furniture,sofa,sopa,sofa,សាឡុង,ሶፋ
+home.furniture,dining table,lamesa sa pagkaon,meja makan,តុញ៉ាំបាយ,የምግብ ጠረጴዛ
+home.furniture,dining chair,lingkuranan sa pagkaon,kursi makan,កៅអីញ៉ាំបាយ,የምግብ ወንበር
+home.furniture,office chair,lingkuranan sa opisina,kursi kantor,កៅអីការិយាល័យ,የቢሮ ወንበር
+home.bedding_laundry,mosquito net,kulambo,kelambu,មុង,የወባ ትንኝ መከላከያ መረብ
+home.bedding_laundry,washing machine,makina sa paglaba,mesin cuci,ម៉ាស៊ីនបោកខោអាវ,የልብስ ማጠቢያ ማሽን
+home.bedding_laundry,ironing board,tablang plantsahan,papan setrika,ក្តារអ៊ុតខោអាវ,የመተኮሻ ሰሌዳ
+home.bedding_laundry,clothesline,sampayan,tali jemuran,ខ្សែបណ្តាក់ខោអាវ,የልብስ ማሰጫ ገመድ
+home.furniture,rocking chair,silya nga mogalaw-galaw,kursi goyang,កៅអីយោល,የሚወዛወዝ ወንበር
+home.furniture,folding chair,silya nga matuping,kursi lipat,កៅអីបត់,የሚታጠፍ ወንበር
+home.furniture,study table,lamesa sa pagtuon,meja belajar,តុសិក្សា,የጥናት ጠረጴዛ
+home.furniture,dressing table,,meja rias,តុតុបតែង,
+home.bedding_laundry,bed sheet,sapin sa higdaanan,sprei,ក្រណាត់ក្រាលពូក,አንሶላ
+home.bedding_laundry,duvet,habol,selimut,ភួយ,ብርድ ልብስ

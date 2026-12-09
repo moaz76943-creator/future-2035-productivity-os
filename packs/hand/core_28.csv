@@ -1,0 +1,220 @@
+branch,en,de,fr,es,it,pt,nl
+world.directions,ahead,voraus,devant,adelante,avanti,à frente,vooruit
+world.directions,flank,Flanke,flanc,flanco,fianco,flanco,flank
+world.directions,nadir,Nadir,nadir,nadir,nadir,nadir,nadir
+world.directions,bisect,halbieren,diviser en deux,bisecar,dividere a metà,dividir ao meio,doormidden delen
+world.directions,linear,linear,linéaire,lineal,lineare,linear,lineair
+world.directions,margin,Rand,marge,margen,margine,margem,marge
+world.directions,midway,auf halbem Weg,à mi-chemin,a medio camino,a metà strada,a meio caminho,halverwege
+world.directions,offset,versetzt,décalé,desplazado,spostato,deslocado,verschoven
+world.directions,vector,Vektor,vecteur,vector,vettore,vetor,vector
+world.directions,zenith,Zenit,zénith,cenit,zenit,zénite,zenit
+world.directions,aligned,ausgerichtet,aligné,alineado,allineato,alinhado,uitgelijnd
+world.directions,bearing,Peilung,relèvement,rumbo,rotta,rumo,peiling
+world.directions,heading,Kurs,cap,rumbo,direzione,direção,koers
+world.directions,lateral,seitlich,latéral,lateral,laterale,lateral,zijdelings
+world.directions,nearest,nächste,le plus proche,más cercano,più vicino,mais próximo,dichtstbijzijnde
+world.directions,outward,nach außen,vers l'extérieur,hacia afuera,verso l'esterno,para fora,naar buiten
+world.directions,spatial,räumlich,spatial,espacial,spaziale,espacial,ruimtelijk
+world.directions,adjacent,angrenzend,adjacent,adyacente,adiacente,adjacente,aangrenzend
+world.directions,diagonal,diagonal,diagonal,diagonal,diagonale,diagonal,diagonaal
+world.directions,landmark,Wahrzeichen,point de repère,punto de referencia,punto di riferimento,ponto de referência,oriëntatiepunt
+world.directions,latitude,Breitengrad,latitude,latitud,latitudine,latitude,breedtegraad
+world.directions,parallel,parallel,parallèle,paralelo,parallelo,paralelo,evenwijdig
+world.directions,vertical,senkrecht,vertical,vertical,verticale,vertical,verticaal
+world.directions,vicinity,Nähe,voisinage,vecindad,vicinanze,vizinhança,omgeving
+world.directions,waypoint,Wegpunkt,point de passage,punto de ruta,punto di passaggio,ponto de passagem,waypoint
+world.directions,adjoining,angrenzend,attenant,contiguo,attiguo,contíguo,belendend
+world.directions,bordering,angrenzend,limitrophe,limítrofe,confinante,limítrofe,grenzend
+world.directions,innermost,innerste,le plus intérieur,más interno,più interno,mais interior,binnenste
+world.directions,longitude,Längengrad,longitude,longitud,longitudine,longitude,lengtegraad
+world.directions,northeast,Nordosten,nord-est,noreste,nordest,nordeste,noordoosten
+world.directions,outermost,äußerste,le plus extérieur,más externo,più esterno,mais exterior,buitenste
+world.directions,perimeter,Umfang,périmètre,perímetro,perimetro,perímetro,omtrek
+world.directions,periphery,Peripherie,périphérie,periferia,periferia,periferia,periferie
+world.directions,proximity,Nähe,proximité,proximidad,vicinanza,proximidade,nabijheid
+world.directions,southwest,Südwesten,sud-ouest,suroeste,sudovest,sudoeste,zuidwesten
+world.directions,concentric,konzentrisch,concentrique,concéntrico,concentrico,concêntrico,concentrisch
+world.directions,contiguous,zusammenhängend,contigu,contiguo,contiguo,contíguo,aaneengesloten
+world.directions,foreground,Vordergrund,premier plan,primer plano,primo piano,primeiro plano,voorgrond
+world.directions,horizontal,waagerecht,horizontal,horizontal,orizzontale,horizontal,horizontaal
+world.directions,transverse,quer,transversal,transversal,trasversale,transversal,dwars
+world.directions,convergence,Annäherung,convergence,convergencia,convergenza,convergência,convergentie
+world.directions,coordinates,Koordinaten,coordonnées,coordenadas,coordinate,coordenadas,coördinaten
+world.directions,equidistant,gleich weit entfernt,équidistant,equidistante,equidistante,equidistante,op gelijke afstand
+world.directions,orientation,Ausrichtung,orientation,orientación,orientamento,orientação,oriëntatie
+world.directions,asymmetrical,asymmetrisch,asymétrique,asimétrico,asimmetrico,assimétrico,asymmetrisch
+world.directions,intermediate,dazwischenliegend,intermédiaire,intermedio,intermedio,intermédio,tussenliggend
+world.directions,intersecting,sich schneidend,sécant,secante,intersecante,secante,kruisend
+world.directions,perpendicular,senkrecht,perpendiculaire,perpendicular,perpendicolare,perpendicular,loodrecht
+world.directions,how far,wie weit,à quelle distance,a qué distancia,quanto dista,a que distância,hoe ver
+world.directions,behind you,hinter Ihnen,derrière vous,detrás de usted,dietro di lei,atrás de si,achter u
+world.directions,north side,Nordseite,côté nord,lado norte,lato nord,lado norte,noordkant
+world.directions,opposite side,gegenüberliegende Seite,côté opposé,lado opuesto,lato opposto,lado oposto,overkant
+world.directions,walking distance,Gehentfernung,à distance de marche,a poca distancia a pie,a pochi passi,a pé,loopafstand
+world.directions,cardinal directions,Himmelsrichtungen,points cardinaux,puntos cardinales,punti cardinali,pontos cardeais,windstreken
+world.directions,on the left,links,à gauche,a la izquierda,a sinistra,à esquerda,links
+world.directions,on the right,rechts,à droite,a la derecha,a destra,à direita,rechts
+world.directions,at the corner,an der Ecke,au coin,en la esquina,all'angolo,na esquina,op de hoek
+world.directions,follow the road,der Straße folgen,suivre la route,siga la carretera,segua la strada,siga a estrada,volg de weg
+life.clothing,cape,Umhang,cape,capa,mantella,capa,cape
+life.clothing,vest,Weste,gilet,chaleco,gilet,colete,vest
+life.clothing,cloak,Mantel,manteau,manto,mantello,manto,mantel
+life.clothing,jeans,Jeans,jean,vaqueros,jeans,jeans,spijkerbroek
+life.clothing,shawl,Schal,châle,chal,scialle,xale,sjaal
+life.clothing,smock,Kittel,blouse,blusa,camice,bata,kiel
+life.clothing,stole,Stola,étole,estola,stola,estola,stola
+life.clothing,tunic,Tunika,tunique,túnica,tunica,túnica,tuniek
+life.clothing,anorak,Anorak,anorak,anorak,giacca a vento,anoraque,anorak
+life.clothing,blazer,Blazer,blazer,americana,blazer,blazer,blazer
+life.clothing,fabric,Stoff,tissu,tela,tessuto,tecido,stof
+life.clothing,hoodie,Kapuzenpullover,sweat à capuche,sudadera con capucha,felpa con cappuccio,casaco com capuz,hoodie
+life.clothing,kaftan,Kaftan,caftan,caftán,caftano,cafetã,kaftan
+life.clothing,kimono,Kimono,kimono,kimono,kimono,quimono,kimono
+life.clothing,poncho,Poncho,poncho,poncho,poncho,poncho,poncho
+life.clothing,sarong,Sarong,sarong,pareo,sarong,sarongue,sarong
+life.clothing,shorts,Shorts,short,pantalones cortos,pantaloncini,calções,korte broek
+life.clothing,bandana,Bandana,bandana,pañuelo,bandana,bandana,bandana
+life.clothing,garment,Kleidungsstück,vêtement,prenda,indumento,peça de roupa,kledingstuk
+life.clothing,joggers,Jogginghose,pantalon de jogging,pantalón de chándal,pantaloni da jogging,calças de jogging,joggingbroek
+life.clothing,peacoat,Kurzmantel,caban,chaquetón,giaccone,casaco curto,pijjekker
+life.clothing,t-shirt,T-Shirt,t-shirt,camiseta,maglietta,camiseta,t-shirt
+life.clothing,cardigan,Strickjacke,cardigan,rebeca,cardigan,casaco de malha,vest
+life.clothing,headband,Stirnband,bandeau,diadema,fascia,fita de cabelo,haarband
+life.clothing,jumpsuit,Overall,combinaison,mono,tuta intera,macacão,jumpsuit
+life.clothing,overalls,Latzhose,salopette,peto,salopette,jardineiras,tuinbroek
+life.clothing,overcoat,Mantel,pardessus,abrigo,soprabito,sobretudo,overjas
+life.clothing,pinafore,Trägerkleid,robe chasuble,pichi,scamiciato,jardineira,schortjurk
+life.clothing,rainwear,Regenkleidung,vêtements de pluie,ropa de lluvia,abbigliamento antipioggia,roupa de chuva,regenkleding
+life.clothing,workwear,Arbeitskleidung,vêtements de travail,ropa de trabajo,abbigliamento da lavoro,roupa de trabalho,werkkleding
+life.clothing,outerwear,Oberbekleidung,vêtements d'extérieur,ropa de abrigo,capispalla,roupa exterior,bovenkleding
+life.clothing,tracksuit,Trainingsanzug,survêtement,chándal,tuta,fato de treino,trainingspak
+life.clothing,sportswear,Sportbekleidung,vêtements de sport,ropa deportiva,abbigliamento sportivo,roupa desportiva,sportkleding
+life.clothing,sweatpants,Jogginghose,pantalon de survêtement,pantalón de chándal,pantaloni della tuta,calças de fato de treino,joggingbroek
+life.clothing,undershirt,Unterhemd,maillot de corps,camiseta interior,canottiera,camisola interior,onderhemd
+life.clothing,windbreaker,Windjacke,coupe-vent,cortavientos,giacca a vento,corta-vento,windjack
+life.clothing,handkerchief,Taschentuch,mouchoir,pañuelo,fazzoletto,lenço,zakdoek
+life.clothing,bow tie,Fliege,nœud papillon,pajarita,farfallino,laço,vlinderstrik
+life.clothing,flip flops,Flipflops,tongs,chanclas,infradito,chinelos,teenslippers
+life.clothing,trench coat,Trenchcoat,trench-coat,gabardina,trench,gabardine,trenchcoat
+life.clothing,fleece jacket,Fleecejacke,veste polaire,chaqueta polar,giacca in pile,casaco polar,fleecevest
+life.clothing,thermal top,Thermoshirt,haut thermique,camiseta térmica,maglia termica,camisola térmica,thermoshirt
+life.restaurant,soup,Suppe,soupe,sopa,zuppa,sopa,soep
+life.restaurant,bland,fad,fade,soso,insipido,insosso,flauw
+life.restaurant,diner,Gast,client,comensal,commensale,cliente,gast
+life.restaurant,feast,Festmahl,festin,banquete,banchetto,banquete,feestmaal
+life.restaurant,savor,genießen,savourer,saborear,assaporare,saborear,genieten
+life.restaurant,palate,Gaumen,palais,paladar,palato,paladar,gehemelte
+life.restaurant,patron,Stammgast,client,cliente,cliente,cliente,klant
+life.restaurant,pickle,Essiggurke,cornichon,encurtido,sottaceto,conserva,augurk
+life.restaurant,refill,Nachfüllung,recharge,recarga,rabbocco,reabastecimento,bijvulling
+life.restaurant,relish,Würze,condiment,salsa,salsa piccante,molho,relish
+life.restaurant,cuisine,Küche,cuisine,cocina,cucina,culinária,keuken
+life.restaurant,garnish,Garnitur,garniture,guarnición,guarnizione,guarnição,garnering
+life.restaurant,gourmet,Feinschmecker,gourmet,gourmet,buongustaio,gourmet,fijnproever
+life.restaurant,ketchup,Ketchup,ketchup,kétchup,ketchup,ketchup,ketchup
+life.restaurant,portion,Portion,portion,porción,porzione,porção,portie
+life.restaurant,utensil,Besteck,ustensile,utensilio,utensile,utensílio,keukengerei
+life.restaurant,ambiance,Ambiente,ambiance,ambiente,atmosfera,ambiente,sfeer
+life.restaurant,appetite,Appetit,appétit,apetito,appetito,apetite,eetlust
+life.restaurant,beverage,Getränk,boisson,bebida,bevanda,bebida,drank
+life.restaurant,culinary,kulinarisch,culinaire,culinario,culinario,culinário,culinair
+life.restaurant,delicacy,Delikatesse,délice,delicadeza,prelibatezza,iguaria,delicatesse
+life.restaurant,condiment,Gewürz,condiment,condimento,condimento,condimento,specerij
+life.restaurant,seasoning,Gewürzmischung,assaisonnement,aderezo,condimento,tempero,kruiden
+life.restaurant,specialty,Spezialität,spécialité,especialidad,specialità,especialidade,specialiteit
+life.restaurant,succulent,saftig,succulent,suculento,succulento,suculento,sappig
+life.restaurant,wholesome,gesund,sain,saludable,sano,saudável,gezond
+life.restaurant,delectable,köstlich,délicieux,delicioso,delizioso,delicioso,heerlijk
+life.restaurant,gastronomy,Gastronomie,gastronomie,gastronomía,gastronomia,gastronomia,gastronomie
+life.restaurant,mayonnaise,Mayonnaise,mayonnaise,mayonesa,maionese,maionese,mayonaise
+life.restaurant,nourishing,nahrhaft,nourrissant,nutritivo,nutriente,nutritivo,voedzaam
+life.restaurant,hospitality,Gastfreundschaft,hospitalité,hospitalidad,ospitalità,hospitalidade,gastvrijheid
+life.restaurant,scrumptious,lecker,délicieux,riquísimo,squisito,delicioso,overheerlijk
+life.restaurant,complimentary,kostenlos,offert,de cortesía,in omaggio,oferecido,gratis
+life.restaurant,al dente,al dente,al dente,al dente,al dente,al dente,al dente
+life.restaurant,no sugar,ohne Zucker,sans sucre,sin azúcar,senza zucchero,sem açúcar,zonder suiker
+life.restaurant,less salt,weniger Salz,moins de sel,menos sal,meno sale,menos sal,minder zout
+life.restaurant,side dish,Beilage,accompagnement,guarnición,contorno,acompanhamento,bijgerecht
+life.restaurant,drinks menu,Getränkekarte,carte des boissons,carta de bebidas,carta delle bevande,carta de bebidas,drankenkaart
+life.restaurant,extra spicy,extra scharf,extra épicé,extra picante,extra piccante,extra picante,extra pittig
+life.restaurant,dessert menu,Dessertkarte,carte des desserts,carta de postres,menù dei dolci,menu de sobremesas,dessertkaart
+life.restaurant,special dish,Spezialgericht,plat spécial,plato especial,piatto speciale,prato especial,specialiteit van het huis
+life.restaurant,tasting menu,Degustationsmenü,menu dégustation,menú degustación,menù degustazione,menu de degustação,proeverijmenu
+life.restaurant,window table,Fenstertisch,table près de la fenêtre,mesa junto a la ventana,tavolo vicino alla finestra,mesa junto à janela,tafel bij het raam
+life.restaurant,daily special,Tagesgericht,plat du jour,plato del día,piatto del giorno,prato do dia,dagschotel
+life.restaurant,vegetarian dish,vegetarisches Gericht,plat végétarien,plato vegetariano,piatto vegetariano,prato vegetariano,vegetarisch gerecht
+life.restaurant,a la carte,à la carte,à la carte,a la carta,alla carta,à la carte,à la carte
+life.restaurant,reserve a table,einen Tisch reservieren,réserver une table,reservar una mesa,prenotare un tavolo,reservar uma mesa,een tafel reserveren
+study.calendar,era,Ära,ère,era,era,era,tijdperk
+study.calendar,eve,Vorabend,veille,víspera,vigilia,véspera,vooravond
+study.calendar,dawn,Morgendämmerung,aube,amanecer,alba,amanhecer,dageraad
+study.calendar,dusk,Abenddämmerung,crépuscule,anochecer,crepuscolo,entardecer,schemering
+study.calendar,daily,täglich,quotidien,diario,quotidiano,diário,dagelijks
+study.calendar,epoch,Epoche,époque,época,epoca,época,tijdperk
+study.calendar,annual,jährlich,annuel,anual,annuale,anual,jaarlijks
+study.calendar,decade,Jahrzehnt,décennie,década,decennio,década,decennium
+study.calendar,midday,Mittag,midi,mediodía,mezzogiorno,meio-dia,middaguur
+study.calendar,sunset,Sonnenuntergang,coucher de soleil,puesta de sol,tramonto,pôr do sol,zonsondergang
+study.calendar,weekly,wöchentlich,hebdomadaire,semanal,settimanale,semanal,wekelijks
+study.calendar,yearly,jährlich,annuel,anual,annuale,anual,jaarlijks
+study.calendar,century,Jahrhundert,siècle,siglo,secolo,século,eeuw
+study.calendar,equinox,Tagundnachtgleiche,équinoxe,equinoccio,equinozio,equinócio,equinox
+study.calendar,monsoon,Monsun,mousson,monzón,monsone,monção,moesson
+study.calendar,monthly,monatlich,mensuel,mensual,mensile,mensal,maandelijks
+study.calendar,quarter,Viertel,quart,cuarto,quarto,quarto,kwart
+study.calendar,sunrise,Sonnenaufgang,lever du soleil,amanecer,alba,nascer do sol,zonsopgang
+study.calendar,weekday,Wochentag,jour de semaine,día laborable,giorno feriale,dia útil,weekdag
+study.calendar,biweekly,zweiwöchentlich,bihebdomadaire,quincenal,bisettimanale,quinzenal,tweewekelijks
+study.calendar,daybreak,Tagesanbruch,point du jour,amanecer,alba,romper do dia,dageraad
+study.calendar,solstice,Sonnenwende,solstice,solsticio,solstizio,solstício,zonnewende
+study.calendar,twilight,Dämmerung,crépuscule,crepúsculo,crepuscolo,crepúsculo,schemering
+study.calendar,afternoon,Nachmittag,après-midi,tarde,pomeriggio,tarde,middag
+study.calendar,fortnight,vierzehn Tage,quinzaine,quincena,quindicina,quinzena,twee weken
+study.calendar,midsummer,Hochsommer,plein été,pleno verano,solstizio d'estate,pleno verão,hartje zomer
+study.calendar,midwinter,Mitte des Winters,plein hiver,pleno invierno,pieno inverno,pleno inverno,hartje winter
+study.calendar,nightfall,Einbruch der Nacht,tombée de la nuit,anochecer,calar della notte,anoitecer,vallen van de avond
+study.calendar,perennial,mehrjährig,vivace,perenne,perenne,perene,overblijvend
+study.calendar,timeframe,Zeitrahmen,délai,plazo,arco di tempo,prazo,tijdsbestek
+study.calendar,transient,vorübergehend,passager,pasajero,passeggero,passageiro,voorbijgaand
+study.calendar,millennium,Jahrtausend,millénaire,milenio,millennio,milénio,millennium
+study.calendar,subsequent,nachfolgend,ultérieur,posterior,successivo,subsequente,daaropvolgend
+study.calendar,consecutive,aufeinanderfolgend,consécutif,consecutivo,consecutivo,consecutivo,opeenvolgend
+study.calendar,New Year,Neujahr,Nouvel An,Año Nuevo,Capodanno,Ano Novo,Nieuwjaar
+study.calendar,last week,letzte Woche,la semaine dernière,la semana pasada,la settimana scorsa,na semana passada,vorige week
+study.calendar,leap year,Schaltjahr,année bissextile,año bisiesto,anno bisestile,ano bissexto,schrikkeljaar
+study.calendar,next week,nächste Woche,la semaine prochaine,la semana próxima,la settimana prossima,na próxima semana,volgende week
+study.numbers_time,lag,Verzögerung,décalage,retraso,ritardo,atraso,vertraging
+study.numbers_time,cycle,Zyklus,cycle,ciclo,ciclo,ciclo,cyclus
+study.numbers_time,phase,Phase,phase,fase,fase,fase,fase
+study.numbers_time,stage,Stufe,étape,etapa,fase,etapa,fase
+study.numbers_time,timer,Zeitmesser,minuteur,temporizador,timer,temporizador,timer
+study.numbers_time,agenda,Tagesordnung,ordre du jour,orden del día,ordine del giorno,ordem do dia,agenda
+study.numbers_time,period,Zeitraum,période,período,periodo,período,periode
+study.numbers_time,belated,verspätet,tardif,tardío,tardivo,tardio,laat
+study.numbers_time,interim,vorläufig,intérim,interino,ad interim,interino,tussentijds
+study.numbers_time,latency,Latenz,latence,latencia,latenza,latência,latentie
+study.numbers_time,overdue,überfällig,en retard,atrasado,in ritardo,atrasado,achterstallig
+study.numbers_time,duration,Dauer,durée,duración,durata,duração,duur
+study.numbers_time,imminent,bevorstehend,imminent,inminente,imminente,iminente,op handen
+study.numbers_time,interval,Intervall,intervalle,intervalo,intervallo,intervalo,interval
+study.numbers_time,punctual,pünktlich,ponctuel,puntual,puntuale,pontual,punctueel
+study.numbers_time,semester,Semester,semestre,semestre,semestre,semestre,semester
+study.numbers_time,sporadic,sporadisch,sporadique,esporádico,sporadico,esporádico,sporadisch
+study.numbers_time,temporal,zeitlich,temporel,temporal,temporale,temporal,tijdelijk
+study.numbers_time,timeless,zeitlos,intemporel,atemporal,senza tempo,intemporal,tijdloos
+study.numbers_time,timeline,Zeitleiste,chronologie,cronología,cronologia,cronologia,tijdlijn
+study.numbers_time,milestone,Meilenstein,jalon,hito,pietra miliare,marco,mijlpaal
+study.numbers_time,quarterly,vierteljährlich,trimestriel,trimestral,trimestrale,trimestral,driemaandelijks
+study.numbers_time,tentative,vorläufig,provisoire,provisional,provvisorio,provisório,voorlopig
+study.numbers_time,timetable,Fahrplan,horaire,horario,orario,horário,dienstregeling
+study.numbers_time,chronology,Chronologie,chronologie,cronología,cronologia,cronologia,chronologie
+study.numbers_time,sequential,aufeinanderfolgend,séquentiel,secuencial,sequenziale,sequencial,opeenvolgend
+study.numbers_time,turnaround,Bearbeitungszeit,délai de traitement,tiempo de respuesta,tempi di consegna,tempo de resposta,doorlooptijd
+study.numbers_time,chronometer,Chronometer,chronomètre,cronómetro,cronometro,cronómetro,chronometer
+study.numbers_time,preliminary,vorläufig,préliminaire,preliminar,preliminare,preliminar,voorlopig
+study.numbers_time,provisional,vorläufig,provisoire,provisional,provvisorio,provisório,voorlopig
+study.numbers_time,punctuality,Pünktlichkeit,ponctualité,puntualidad,puntualità,pontualidade,stiptheid
+study.numbers_time,synchronous,synchron,synchrone,síncrono,sincrono,síncrono,synchroon
+study.numbers_time,asynchronous,asynchron,asynchrone,asíncrono,asincrono,assíncrono,asynchroon
+study.numbers_time,intermittent,zeitweilig,intermittent,intermitente,intermittente,intermitente,onderbroken
