@@ -1,0 +1,134 @@
+branch,en,de,fr,es,it,pt,nl,ru,pl,tr,uk,cs
+world.buildings_places,barber shop,Herrenfriseur,salon de coiffure,barbería,barbiere,barbearia,herenkapper,барбершоп,zakład fryzjerski,berber dükkanı,барбершоп,holičství
+world.buildings_places,beauty salon,Schönheitssalon,salon de beauté,salón de belleza,salone di bellezza,salão de beleza,schoonheidssalon,салон красоты,salon kosmetyczny,güzellik salonu,салон краси,kosmetický salon
+world.buildings_places,bus stand,Busbahnhof,gare routière,estación de autobuses,autostazione,rodoviária,busstation,автовокзал,dworzec autobusowy,otogar,автовокзал,autobusové nádraží
+world.city_directions,bus stop,Bushaltestelle,arrêt de bus,parada de autobús,fermata dell'autobus,ponto de ônibus,bushalte,автобусная остановка,przystanek autobusowy,otobüs durağı,автобусна зупинка,autobusová zastávka
+world.buildings_places,cemetery,Friedhof,cimetière,cementerio,cimitero,cemitério,begraafplaats,кладбище,cmentarz,mezarlık,цвинтар,hřbitov
+world.buildings_places,cinema,Kino,cinéma,cine,cinema,cinema,bioscoop,кинотеатр,kino,sinema,кінотеатр,kino
+world.buildings_places,court,Gericht,tribunal,tribunal,tribunale,tribunal,rechtbank,суд,sąd,mahkeme,суд,soud
+world.buildings_places,embassy,Botschaft,ambassade,embajada,ambasciata,embaixada,ambassade,посольство,ambasada,büyükelçilik,посольство,velvyslanectví
+world.city_directions,flyover,Überführung,viaduc,paso elevado,cavalcavia,viaduto,viaduct,путепровод,wiadukt,üst geçit,шляхопровід,nadjezd
+world.buildings_places,fort,Festung,fort,fuerte,forte,forte,fort,крепость,fort,kale,фортеця,pevnost
+world.city_directions,highway,Autobahn,autoroute,autopista,autostrada,rodovia,snelweg,шоссе,autostrada,otoyol,шосе,dálnice
+world.city_directions,lane,Gasse,ruelle,callejón,vicolo,travessa,steegje,переулок,zaułek,ara sokak,провулок,ulička
+world.city_directions,main road,Hauptstraße,route principale,carretera principal,strada principale,estrada principal,hoofdweg,главная дорога,droga główna,ana cadde,головна дорога,hlavní silnice
+world.city_directions,one way,Einbahnstraße,sens unique,sentido único,senso unico,mão única,eenrichtingsverkeer,одностороннее движение,ulica jednokierunkowa,tek yön,односторонній рух,jednosměrka
+world.buildings_places,palace,Palast,palais,palacio,palazzo,palácio,paleis,дворец,pałac,saray,палац,palác
+world.city_directions,pedestrian,Fußgänger,piéton,peatón,pedone,pedestre,voetganger,пешеход,pieszy,yaya,пішохід,chodec
+world.buildings_places,petrol station,Tankstelle,station-service,gasolinera,distributore di benzina,posto de gasolina,tankstation,заправка,stacja benzynowa,benzin istasyonu,заправка,čerpací stanice
+world.buildings_places,prison,Gefängnis,prison,cárcel,prigione,prisão,gevangenis,тюрьма,więzienie,hapishane,в'язниця,vězení
+world.buildings_places,railway station,Bahnhof,gare,estación de tren,stazione ferroviaria,estação ferroviária,treinstation,железнодорожный вокзал,dworzec kolejowy,tren istasyonu,залізничний вокзал,nádraží
+world.city_directions,roundabout,Kreisverkehr,rond-point,rotonda,rotatoria,rotatória,rotonde,круговое движение,rondo,dönel kavşak,кругова розв'язка,kruhový objezd
+world.buildings_places,shopping centre,Einkaufszentrum,centre commercial,centro comercial,centro commerciale,shopping,winkelcentrum,торговый центр,centrum handlowe,alışveriş merkezi,торговий центр,nákupní centrum
+world.city_directions,side street,Seitenstraße,rue latérale,calle lateral,strada laterale,rua lateral,zijstraat,боковая улица,ulica boczna,yan sokak,бічна вулиця,boční ulice
+world.city_directions,signboard,Schild,panneau,letrero,insegna,placa,uithangbord,вывеска,szyld,tabela,вивіска,ceduli
+world.buildings_places,skyscraper,Wolkenkratzer,gratte-ciel,rascacielos,grattacielo,arranha-céu,wolkenkrabber,небоскрёб,wieżowiec,gökdelen,хмарочос,mrakodrap
+world.city_directions,suburb,Vorort,banlieue,suburbio,sobborgo,subúrbio,buitenwijk,пригород,przedmieście,banliyö,передмістя,předměstí
+world.city_directions,taxi stand,Taxistand,station de taxis,parada de taxis,posteggio dei taxi,ponto de táxi,taxistandplaats,стоянка такси,postój taksówek,taksi durağı,стоянка таксі,stanoviště taxi
+world.buildings_places,theater,Theater,théâtre,teatro,teatro,teatro,theater,театр,teatr,tiyatro,театр,divadlo
+world.city_directions,town,Stadt,ville,pueblo,cittadina,cidade,stad,город,miasto,kasaba,місто,město
+world.buildings_places,town hall,Rathaus,mairie,ayuntamiento,municipio,prefeitura,stadhuis,ратуша,ratusz,belediye binası,ратуша,radnice
+world.city_directions,underpass,Unterführung,passage souterrain,paso subterráneo,sottopassaggio,passagem subterrânea,onderdoorgang,подземный переход,przejście podziemne,alt geçit,підземний перехід,podchod
+world.buildings_places,warehouse,Lagerhaus,entrepôt,almacén,magazzino,armazém,magazijn,склад,magazyn,depo,склад,sklad
+world.buildings_places,zoo,Zoo,zoo,zoológico,zoo,zoológico,dierentuin,зоопарк,zoo,hayvanat bahçesi,зоопарк,zoo
+world.buildings_places,gym hall,Turnhalle,salle de sport,gimnasio,palestra,ginásio,sportzaal,спортзал,sala gimnastyczna,spor salonu,спортзал,tělocvična
+world.vehicles,accelerator,Gaspedal,accélérateur,acelerador,acceleratore,acelerador,gaspedaal,педаль газа,pedał gazu,gaz pedalı,педаль газу,plynový pedál
+world.vehicles,auto rickshaw,Autorikscha,tuk-tuk,mototaxi,risciò a motore,tuk-tuk,tuktuk,авторикша,riksza motorowa,tuk-tuk,авторикша,tuk-tuk
+world.transport_travel,bus ticket,Busfahrkarte,ticket de bus,billete de autobús,biglietto dell'autobus,bilhete de ônibus,busticket,билет на автобус,bilet autobusowy,otobüs bileti,квиток на автобус,jízdenka na autobus
+world.transport_travel,cargo,Fracht,cargaison,carga,carico,carga,lading,груз,ładunek,kargo,вантаж,náklad
+world.vehicles,clutch,Kupplung,embrayage,embrague,frizione,embreagem,koppeling,сцепление,sprzęgło,debriyaj,зчеплення,spojka
+world.transport_travel,driver's license,Führerschein,permis de conduire,carné de conducir,patente,carteira de motorista,rijbewijs,водительские права,prawo jazdy,ehliyet,водійське посвідчення,řidičský průkaz
+world.vehicles,electric car,Elektroauto,voiture électrique,coche eléctrico,auto elettrica,carro elétrico,elektrische auto,электромобиль,samochód elektryczny,elektrikli araba,електромобіль,elektromobil
+world.vehicles,excavator,Bagger,pelleteuse,excavadora,escavatore,escavadeira,graafmachine,экскаватор,koparka,ekskavatör,екскаватор,bagr
+world.transport_travel,ferry,Fähre,ferry,ferri,traghetto,balsa,veerboot,паром,prom,feribot,пором,trajekt
+world.vehicles,fire truck,Feuerwehrauto,camion de pompiers,camión de bomberos,autopompa,caminhão de bombeiros,brandweerwagen,пожарная машина,wóz strażacki,itfaiye aracı,пожежна машина,hasičské auto
+world.transport_travel,flat tire,Reifenpanne,pneu crevé,pinchazo,gomma a terra,pneu furado,lekke band,спущенная шина,przebita opona,patlak lastik,пробита шина,píchlá pneumatika
+world.vehicles,gear,Gang,vitesse,marcha,marcia,marcha,versnelling,передача,bieg,vites,передача,rychlost
+world.vehicles,headlight,Scheinwerfer,phare,faro,faro,farol,koplamp,фара,reflektor,far,фара,světlomet
+world.vehicles,jeep,Geländewagen,jeep,todoterreno,fuoristrada,jipe,terreinwagen,внедорожник,terenówka,cip,позашляховик,terénní vůz
+world.transport_travel,journey,Reise,voyage,viaje,viaggio,viagem,reis,путешествие,podróż,yolculuk,подорож,cesta
+world.transport_travel,parking,Parkplatz,parking,aparcamiento,parcheggio,estacionamento,parkeerplaats,парковка,parking,otopark,парковка,parkoviště
+world.transport_travel,petrol pump,Zapfsäule,pompe à essence,surtidor,pompa di benzina,bomba de gasolina,benzinepomp,бензоколонка,dystrybutor paliwa,benzin pompası,бензоколонка,čerpadlo
+world.transport_travel,platform,Bahnsteig,quai,andén,binario,plataforma,perron,платформа,peron,peron,платформа,nástupiště
+world.vehicles,police car,Polizeiauto,voiture de police,coche de policía,auto della polizia,viatura policial,politieauto,полицейская машина,radiowóz,polis arabası,поліцейська машина,policejní auto
+world.transport_travel,road trip,Autoreise,road trip,viaje por carretera,viaggio in auto,viagem de carro,roadtrip,поездка на машине,wycieczka samochodowa,araba yolculuğu,подорож автомобілем,výlet autem
+world.vehicles,spare tire,Ersatzreifen,roue de secours,rueda de repuesto,ruota di scorta,pneu sobressalente,reservewiel,запасное колесо,koło zapasowe,stepne,запасне колесо,rezervní kolo
+world.transport_travel,timetable train,Fahrplan,horaire des trains,horario de trenes,orario dei treni,horário de trens,treinschema,расписание поездов,rozkład jazdy pociągów,tren tarifesi,розклад поїздів,jízdní řád
+world.transport_travel,toll,Maut,péage,peaje,pedaggio,pedágio,tol,плата за проезд,opłata drogowa,geçiş ücreti,плата за проїзд,mýtné
+world.transport_travel,traffic jam,Stau,embouteillage,atasco,ingorgo,engarrafamento,file,пробка,korek,trafik sıkışıklığı,затор,dopravní zácpa
+world.transport_travel,train ticket,Zugfahrkarte,billet de train,billete de tren,biglietto del treno,bilhete de trem,treinkaartje,билет на поезд,bilet kolejowy,tren bileti,квиток на потяг,jízdenka na vlak
+world.vehicles,trunk,Kofferraum,coffre,maletero,bagagliaio,porta-malas,kofferbak,багажник,bagażnik,bagaj,багажник,kufr
+world.vehicles,van,Lieferwagen,fourgonnette,furgoneta,furgone,van,bestelbus,микроавтобус,furgonetka,minibüs,мікроавтобус,dodávka
+world.vehicles,windshield,Windschutzscheibe,pare-brise,parabrisas,parabrezza,para-brisa,voorruit,лобовое стекло,przednia szyba,ön cam,лобове скло,čelní sklo
+world.vehicles,mirror car,Rückspiegel,rétroviseur,espejo retrovisor,specchietto retrovisore,retrovisor,achteruitkijkspiegel,зеркало заднего вида,lusterko wsteczne,dikiz aynası,дзеркало заднього виду,zpětné zrcátko
+world.vehicles,battery car,Autobatterie,batterie de voiture,batería del coche,batteria dell'auto,bateria do carro,autoaccu,автомобильный аккумулятор,akumulator samochodowy,akü,автомобільний акумулятор,autobaterie
+world.transport_travel,car repair,Autoreparatur,réparation automobile,reparación de coches,riparazione auto,conserto de carro,autoreparatie,ремонт автомобиля,naprawa samochodu,araba tamiri,ремонт автомобіля,oprava auta
+life.body_health,allergy,Allergie,allergie,alergia,allergia,alergia,allergie,аллергия,alergia,alerji,алергія,alergie
+life.body_health,asthma,Asthma,asthme,asma,asma,asma,astma,астма,astma,astım,астма,astma
+life.body_health,bronchitis,Bronchitis,bronchite,bronquitis,bronchite,bronquite,bronchitis,бронхит,zapalenie oskrzeli,bronşit,бронхіт,bronchitida
+life.body_health,bruise,Prellung,bleu,moretón,livido,hematoma,blauwe plek,синяк,siniak,çürük,синець,modřina
+life.medical,capsule,Kapsel,gélule,cápsula,capsula,cápsula,capsule,капсула,kapsułka,kapsül,капсула,kapsle
+life.medical,checkup,Vorsorgeuntersuchung,bilan de santé,chequeo,controllo medico,check-up,controle,осмотр,badanie kontrolne,sağlık kontrolü,огляд,prohlídka
+life.body_health,cholesterol,Cholesterin,cholestérol,colesterol,colesterolo,colesterol,cholesterol,холестерин,cholesterol,kolesterol,холестерин,cholesterol
+life.body_health,concussion,Gehirnerschütterung,commotion cérébrale,conmoción cerebral,commozione cerebrale,concussão,hersenschudding,сотрясение мозга,wstrząśnienie mózgu,beyin sarsıntısı,струс мозку,otřes mozku
+life.body_health,dehydration,Dehydrierung,déshydratation,deshidratación,disidratazione,desidratação,uitdroging,обезвоживание,odwodnienie,dehidrasyon,зневоднення,dehydratace
+life.body_health,diabetes,Diabetes,diabète,diabetes,diabete,diabetes,diabetes,диабет,cukrzyca,diyabet,діабет,cukrovka
+life.body_health,disease,Krankheit,maladie,enfermedad,malattia,doença,ziekte,болезнь,choroba,hastalık,хвороба,nemoc
+life.medical,doctor appointment,Arzttermin,rendez-vous chez le médecin,cita médica,appuntamento dal medico,consulta médica,doktersafspraak,прием у врача,wizyta u lekarza,doktor randevusu,прийом у лікаря,návštěva lékaře
+life.medical,drip,Infusion,perfusion,gotero,flebo,soro,infuus,капельница,kroplówka,serum,крапельниця,kapačka
+life.body_health,eczema,Ekzem,eczéma,eccema,eczema,eczema,eczeem,экзема,egzema,egzama,екзема,ekzém
+life.medical,emergency room,Notaufnahme,salle des urgences,sala de urgencias,pronto soccorso,pronto-socorro,spoedeisende hulp,приёмное отделение,izba przyjęć,acil servis,приймальне відділення,pohotovost
+life.medical,face mask,Gesichtsmaske,masque,mascarilla,mascherina,máscara,mondkapje,маска,maseczka,maske,маска,rouška
+life.body_health,fatigue,Müdigkeit,fatigue,fatiga,affaticamento,fadiga,vermoeidheid,усталость,zmęczenie,yorgunluk,втома,únava
+life.body_health,flu,Grippe,grippe,gripe,influenza,gripe,griep,грипп,grypa,grip,грип,chřipka
+life.body_health,fracture,Knochenbruch,fracture,fractura,frattura,fratura,breuk,перелом,złamanie,kırık,перелом,zlomenina
+life.body_health,heart attack,Herzinfarkt,crise cardiaque,infarto,infarto,ataque cardíaco,hartaanval,инфаркт,zawał serca,kalp krizi,інфаркт,srdeční infarkt
+life.medical,herbal medicine,Heilkräuter,phytothérapie,medicina herbal,fitoterapia,fitoterapia,kruidengeneeskunde,фитотерапия,ziołolecznictwo,bitkisel tedavi,фітотерапія,bylinná léčba
+life.body_health,infection,Infektion,infection,infección,infezione,infecção,infectie,инфекция,infekcja,enfeksiyon,інфекція,infekce
+life.body_health,inflammation,Entzündung,inflammation,inflamación,infiammazione,inflamação,ontsteking,воспаление,stan zapalny,iltihap,запалення,zánět
+life.body_health,insomnia,Schlaflosigkeit,insomnie,insomnio,insonnia,insônia,slapeloosheid,бессонница,bezsenność,uykusuzluk,безсоння,nespavost
+life.body_health,migraine,Migräne,migraine,migraña,emicrania,enxaqueca,migraine,мигрень,migrena,migren,мігрень,migréna
+life.medical,operating room,Operationssaal,salle d'opération,quirófano,sala operatoria,sala de cirurgia,operatiekamer,операционная,sala operacyjna,ameliyathane,операційна,operační sál
+life.body_health,pneumonia,Lungenentzündung,pneumonie,neumonía,polmonite,pneumonia,longontsteking,пневмония,zapalenie płuc,zatürre,пневмонія,zápal plic
+life.medical,sanitizer,Desinfektionsmittel,gel hydroalcoolique,desinfectante,disinfettante,álcool em gel,ontsmettingsmiddel,антисептик,środek dezynfekujący,dezenfektan,антисептик,dezinfekce
+life.medical,sick leave,Krankschreibung,arrêt maladie,baja médica,congedo per malattia,licença médica,ziekteverlof,больничный,zwolnienie lekarskie,hastalık izni,лікарняний,pracovní neschopnost
+life.medical,side effect,Nebenwirkung,effet secondaire,efecto secundario,effetto collaterale,efeito colateral,bijwerking,побочный эффект,skutek uboczny,yan etki,побічна дія,vedlejší účinek
+life.medical,stethoscope,Stethoskop,stéthoscope,estetoscopio,stetoscopio,estetoscópio,stethoscoop,стетоскоп,stetoskop,stetoskop,стетоскоп,stetoskop
+life.body_health,symptom,Symptom,symptôme,síntoma,sintomo,sintoma,symptoom,симптом,objaw,belirti,симптом,příznak
+life.medical,test result,Testergebnis,résultat d'analyse,resultado de la prueba,risultato del test,resultado do exame,testuitslag,результат анализа,wynik badania,test sonucu,результат аналізу,výsledek testu
+life.medical,dosage,Dosierung,posologie,dosificación,dosaggio,dosagem,dosering,дозировка,dawkowanie,dozaj,дозування,dávkování
+life.body_health,osteoporosis,Osteoporose,ostéoporose,osteoporosis,osteoporosi,osteoporose,osteoporose,остеопороз,osteoporoza,osteoporoz,остеопороз,osteoporóza
+life.body_health,arthritis,Arthritis,arthrite,artritis,artrite,artrite,artritis,артрит,zapalenie stawów,artrit,артрит,artritida
+world.wild_animals,bat,Fledermaus,chauve-souris,murciélago,pipistrello,morcego,vleermuis,летучая мышь,nietoperz,yarasa,кажан,netopýr
+world.birds_insects,beak,Schnabel,bec,pico,becco,bico,snavel,клюв,dziób,gaga,дзьоб,zobák
+world.wild_animals,bison,Bison,bison,bisonte,bisonte,bisão,bizon,бизон,bizon,bizon,бізон,bizon
+world.birds_insects,caterpillar,Raupe,chenille,oruga,bruco,lagarta,rups,гусеница,gąsienica,tırtıl,гусениця,housenka
+world.wild_animals,chimpanzee,Schimpanse,chimpanzé,chimpancé,scimpanzé,chimpanzé,chimpansee,шимпанзе,szympans,şempanze,шимпанзе,šimpanz
+world.birds_insects,cockroach,Kakerlake,cafard,cucaracha,scarafaggio,barata,kakkerlak,таракан,karaluch,hamamböceği,тарган,šváb
+world.birds_insects,crane bird,Kranich,grue,grulla,gru,grou,kraanvogel,журавль,żuraw,turna,журавель,jeřáb
+world.birds_insects,cricket insect,Grille,grillon,grillo,grillo,grilo,krekel,сверчок,świerszcz,cırcır böceği,цвіркун,cvrček
+world.birds_insects,cuckoo,Kuckuck,coucou,cuco,cuculo,cuco,koekoek,кукушка,kukułka,guguk kuşu,зозуля,kukačka
+world.birds_insects,firefly,Glühwürmchen,luciole,luciérnaga,lucciola,vaga-lume,vuurvliegje,светлячок,świetlik,ateş böceği,світлячок,světluška
+world.birds_insects,flamingo,Flamingo,flamant rose,flamenco,fenicottero,flamingo,flamingo,фламинго,flaming,flamingo,фламінго,plameňák
+world.wild_animals,frog,Frosch,grenouille,rana,rana,sapo,kikker,лягушка,żaba,kurbağa,жаба,žába
+world.wild_animals,gorilla,Gorilla,gorille,gorila,gorilla,gorila,gorilla,горилла,goryl,goril,горила,gorila
+world.wild_animals,hedgehog,Igel,hérisson,erizo,riccio,ouriço,egel,ёж,jeż,kirpi,їжак,ježek
+world.birds_insects,hummingbird,Kolibri,colibri,colibrí,colibrì,beija-flor,kolibrie,колибри,koliber,sinekkuşu,колібрі,kolibřík
+world.wild_animals,hyena,Hyäne,hyène,hiena,iena,hiena,hyena,гиена,hiena,sırtlan,гієна,hyena
+world.birds_insects,kingfisher,Eisvogel,martin-pêcheur,martín pescador,martin pescatore,martim-pescador,ijsvogel,зимородок,zimorodek,yalıçapkını,рибалочка,ledňáček
+world.wild_animals,koala,Koala,koala,koala,koala,coala,koala,коала,koala,koala,коала,koala
+world.wild_animals,lizard,Eidechse,lézard,lagarto,lucertola,lagarto,hagedis,ящерица,jaszczurka,kertenkele,ящірка,ještěrka
+world.wild_animals,mongoose,Mungo,mangouste,mangosta,mangusta,mangusto,mangoeste,мангуст,mangusta,firavun faresi,мангуст,mangusta
+world.wild_animals,moose,Elch,élan,alce,alce,alce,eland,лось,łoś,geyik,лось,los
+world.birds_insects,nightingale,Nachtigall,rossignol,ruiseñor,usignolo,rouxinol,nachtegaal,соловей,słowik,bülbül,соловей,slavík
+world.wild_animals,orangutan,Orang-Utan,orang-outan,orangután,orango,orangotango,orang-oetan,орангутан,orangutan,orangutan,орангутан,orangutan
+world.wild_animals,polar bear,Eisbär,ours polaire,oso polar,orso polare,urso-polar,ijsbeer,белый медведь,niedźwiedź polarny,kutup ayısı,білий ведмідь,lední medvěd
+world.wild_animals,porcupine,Stachelschwein,porc-épic,puercoespín,istrice,porco-espinho,stekelvarken,дикобраз,jeżozwierz,oklu kirpi,дикобраз,dikobraz
+world.birds_insects,scorpion,Skorpion,scorpion,escorpión,scorpione,escorpião,schorpioen,скорпион,skorpion,akrep,скорпіон,štír
+world.birds_insects,seagull,Möwe,mouette,gaviota,gabbiano,gaivota,meeuw,чайка,mewa,martı,чайка,racek
+world.birds_insects,stork,Storch,cigogne,cigüeña,cicogna,cegonha,ooievaar,аист,bocian,leylek,лелека,čáp
+world.birds_insects,termite,Termite,termite,termita,termite,cupim,termiet,термит,termit,termit,терміт,termit
+world.birds_insects,wasp,Wespe,guêpe,avispa,vespa,vespa,wesp,оса,osa,eşek arısı,оса,vosa
+world.birds_insects,woodpecker,Specht,pivert,pájaro carpintero,picchio,pica-pau,specht,дятел,dzięcioł,ağaçkakan,дятел,datel
+world.birds_insects,worm,Wurm,ver,gusano,verme,minhoca,worm,червь,robak,solucan,черв'як,červ
+world.wild_animals,buffalo wild,Büffel,buffle,búfalo,bufalo,búfalo,buffel,буйвол,bawół,manda,буйвол,buvol
