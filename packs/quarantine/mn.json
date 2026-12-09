@@ -1,12 +1,22 @@
 {
+ "home.colors.aquamarine": "аквамарин",
+ "home.colors.auburn": "улаавтар хүрэн",
  "home.colors.dark": {
   "reason": "not in Cyrl script",
   "word": "баוр"
  },
+ "home.colors.garnet": "анар",
+ "home.colors.magenta": "маджента",
+ "home.colors.malachite": "малахит",
  "home.colors.mn_0090": {
   "reason": "not in Cyrl script",
   "word": "баוр"
  },
+ "home.colors.ochre": "охр",
+ "home.colors.saffron": "шафран",
+ "home.colors.sepia": "сепиа",
+ "home.colors.umber": "умбра",
+ "home.colors.vermilion": "цинобар",
  "home.kitchen.bowl": {
   "reason": "not in Cyrl script",
   "word": "яוга"
@@ -40,5 +50,12 @@
   "reason": "not in Cyrl script",
   "word": "үзκιрүүлэгч"
  },
- "world.buildings_places.bank": "банк"
+ "world.buildings_places.bank": "банк",
+ "world.directions.concentric": "төвлөрсөн",
+ "world.directions.intersecting": "огтлолцсон",
+ "world.directions.latitude": "өргөрөг",
+ "world.directions.longitude": "уртраг",
+ "world.directions.perpendicular": "перпендикуляр",
+ "world.directions.vector": "вектор",
+ "world.directions.zenith": "орой"
 }
