@@ -1,0 +1,177 @@
+branch,en,ro,hu,fi,el,bg,da
+world.directions,ahead,înainte,előre,eteenpäin,μπροστά,напред,forude
+world.directions,flank,flanc,oldal,sivusta,πλευρά,фланг,flanke
+world.directions,nadir,nadir,nadír,nadiiri,ναδίρ,надир,nadir
+world.directions,bisect,a împărți în două,kettéoszt,puolittaa,διχοτομώ,разполовявам,halvere
+world.directions,linear,liniar,lineáris,lineaarinen,γραμμικός,линеен,lineær
+world.directions,margin,margine,margó,marginaali,περιθώριο,поле,margen
+world.directions,midway,la jumătatea drumului,félúton,puolimatkassa,στα μισά του δρόμου,по средата на пътя,halvvejs
+world.directions,vector,vector,vektor,vektori,διάνυσμα,вектор,vektor
+world.directions,zenith,zenit,zenit,seniitti,ζενίθ,зенит,zenit
+world.directions,aligned,aliniat,igazított,kohdistettu,ευθυγραμμισμένος,подравнен,justeret
+world.directions,bearing,azimut,irányszög,suuntima,διόπτευση,азимут,pejling
+world.directions,heading,direcție,irány,suunta,πορεία,курс,kurs
+world.directions,lateral,lateral,oldalsó,sivu-,πλάγιος,страничен,lateral
+world.directions,nearest,cel mai apropiat,legközelebbi,lähin,πλησιέστερος,най-близък,nærmeste
+world.directions,outward,spre exterior,kifelé,ulospäin,προς τα έξω,навън,udad
+world.directions,spatial,spațial,térbeli,tilallinen,χωρικός,пространствен,rumlig
+world.directions,adjacent,adiacent,szomszédos,viereinen,παρακείμενος,съседен,tilstødende
+world.directions,diagonal,diagonală,átló,lävistäjä,διαγώνιος,диагонал,diagonal
+world.directions,landmark,reper,tereptárgy,maamerkki,ορόσημο,ориентир,vartegn
+world.directions,latitude,latitudine,szélesség,leveysaste,γεωγραφικό πλάτος,географска ширина,breddegrad
+world.directions,parallel,paralel,párhuzamos,yhdensuuntainen,παράλληλος,успореден,parallel
+world.directions,vertical,vertical,függőleges,pystysuora,κάθετος,вертикален,lodret
+world.directions,vicinity,vecinătate,környék,lähiseutu,γειτονιά,околност,nærhed
+world.directions,waypoint,punct de traseu,útpont,reittipiste,ενδιάμεσο σημείο,пътна точка,waypoint
+world.directions,adjoining,alăturat,szomszédos,vierekkäinen,όμορος,прилежащ,tilgrænsende
+world.directions,bordering,învecinat,határos,rajoittuva,συνορεύων,граничещ,grænsende
+world.directions,innermost,cel mai interior,legbelső,sisin,εσώτατος,най-вътрешен,inderst
+world.directions,longitude,longitudine,hosszúság,pituusaste,γεωγραφικό μήκος,географска дължина,længdegrad
+world.directions,northeast,nord-est,északkelet,koillinen,βορειοανατολικά,североизток,nordøst
+world.directions,outermost,cel mai exterior,legkülső,uloin,εξώτατος,най-външен,yderst
+world.directions,perimeter,perimetru,kerület,ympärysmitta,περίμετρος,периметър,omkreds
+world.directions,periphery,periferie,periféria,reuna-alue,περιφέρεια,периферия,periferi
+world.directions,proximity,apropiere,közelség,läheisyys,εγγύτητα,близост,nærhed
+world.directions,southwest,sud-vest,délnyugat,lounas,νοτιοδυτικά,югозапад,sydvest
+world.directions,concentric,concentric,koncentrikus,samankeskinen,ομόκεντρος,концентричен,koncentrisk
+world.directions,contiguous,contiguu,összefüggő,yhtenäinen,γειτονικός,съседен,sammenhængende
+world.directions,foreground,prim-plan,előtér,etualalla,πρώτο πλάνο,преден план,forgrund
+world.directions,horizontal,orizontal,vízszintes,vaakasuora,οριζόντιος,хоризонтален,vandret
+world.directions,transverse,transversal,keresztirányú,poikittainen,εγκάρσιος,напречен,tværgående
+world.directions,convergence,convergență,konvergencia,suppeneminen,σύγκλιση,сближаване,konvergens
+world.directions,coordinates,coordonate,koordináták,koordinaatit,συντεταγμένες,координати,koordinater
+world.directions,equidistant,echidistant,egyenlő távolságra lévő,yhtä kaukana,ισαπέχων,равноотдалечен,lige langt væk
+world.directions,orientation,orientare,tájékozódás,suuntautuminen,προσανατολισμός,ориентация,orientering
+world.directions,asymmetrical,asimetric,aszimmetrikus,epäsymmetrinen,ασύμμετρος,асиметричен,asymmetrisk
+world.directions,intermediate,intermediar,közbülső,välillä oleva,ενδιάμεσος,междинен,mellemliggende
+world.directions,intersecting,intersectat,metsző,leikkaava,τεμνόμενος,пресичащ се,skærende
+world.directions,perpendicular,perpendicular,merőleges,kohtisuora,κάθετος,перпендикулярен,vinkelret
+world.directions,how far,cât de departe,milyen messze,kuinka kaukana,πόσο μακριά,колко далеч,hvor langt
+world.directions,behind you,în spatele tău,mögötted,takanasi,πίσω σου,зад теб,bag dig
+world.directions,north side,partea de nord,északi oldal,pohjoispuoli,βόρεια πλευρά,северна страна,nordsiden
+world.directions,opposite side,partea opusă,átellenes oldal,vastakkainen puoli,απέναντι πλευρά,срещуположна страна,modsatte side
+world.directions,walking distance,distanță pe jos,gyalogtávolság,kävelymatka,απόσταση περπατήματος,разстояние пеша,gåafstand
+world.directions,cardinal directions,puncte cardinale,égtájak,ilmansuunnat,κύρια σημεία του ορίζοντα,посоки на света,verdenshjørner
+world.directions,on the left,la stânga,balra,vasemmalla,αριστερά,отляво,til venstre
+world.directions,on the right,la dreapta,jobbra,oikealla,δεξιά,отдясно,til højre
+world.directions,at the corner,la colț,a sarkon,kulmassa,στη γωνία,на ъгъла,på hjørnet
+world.directions,follow the road,urmează drumul,kövesd az utat,seuraa tietä,ακολούθησε τον δρόμο,следвай пътя,følg vejen
+life.clothing,cape,pelerină,köpeny,viitta,κάπα,пелерина,kappe
+life.clothing,vest,vestă,mellény,liivi,γιλέκο,жилетка,vest
+life.clothing,cloak,mantie,palást,viitta,μανδύας,наметало,kappe
+life.clothing,jeans,blugi,farmer,farkut,τζιν,дънки,jeans
+life.clothing,shawl,șal,kendő,huivi,σάλι,шал,sjal
+life.clothing,smock,halat,munkaköpeny,työtakki,ποδιά εργασίας,престилка,kittel
+life.clothing,stole,etolă,stóla,stola,εσάρπα,шал,stola
+life.clothing,tunic,tunică,tunika,tunika,χιτώνας,туника,tunika
+life.clothing,anorak,anorac,anorák,anorakki,ανοράκ,анорак,anorak
+life.clothing,blazer,sacou,blézer,bleiseri,σακάκι,сако,blazer
+life.clothing,fabric,țesătură,szövet,kangas,ύφασμα,плат,stof
+life.clothing,hoodie,hanorac,kapucnis pulóver,huppari,φούτερ με κουκούλα,суитшърт с качулка,hættetrøje
+life.clothing,kaftan,caftan,kaftán,kaftaani,καφτάνι,кафтан,kaftan
+life.clothing,kimono,chimono,kimonó,kimono,κιμονό,кимоно,kimono
+life.clothing,poncho,poncho,poncsó,poncho,πόντσο,пончо,poncho
+life.clothing,sarong,sarong,szarong,sarong,σαρόνγκ,саронг,sarong
+life.clothing,shorts,pantaloni scurți,rövidnadrág,shortsit,σορτς,къси панталони,shorts
+life.clothing,bandana,bandană,bandana,bandana,μπαντάνα,бандана,bandana
+life.clothing,garment,articol vestimentar,ruhadarab,vaate,ρούχο,дреха,beklædningsgenstand
+life.clothing,joggers,pantaloni de trening,melegítőnadrág,verkkarit,φόρμα,анцуг,joggingbukser
+life.clothing,peacoat,scurtă din stofă,rövid kabát,lyhyt takki,κοντό παλτό,късо палто,pjækkert
+life.clothing,t-shirt,tricou,póló,t-paita,μπλουζάκι,тениска,t-shirt
+life.clothing,cardigan,cardigan,kardigán,neuletakki,ζακέτα,жилетка,cardigan
+life.clothing,headband,bentiță,fejpánt,päänauha,κορδέλα μαλλιών,лента за глава,hårbånd
+life.clothing,jumpsuit,salopetă,kezeslábas,haalari,ολόσωμη φόρμα,гащеризон,jumpsuit
+life.clothing,overalls,salopetă de lucru,overál,työhaalari,φόρμα εργασίας,гащеризон,overalls
+life.clothing,overcoat,palton,felöltő,päällystakki,παλτό,палто,overfrakke
+life.clothing,workwear,haine de lucru,munkaruha,työvaatteet,ρούχα εργασίας,работно облекло,arbejdstøj
+life.clothing,outerwear,haine de exterior,felsőruházat,ulkovaatteet,εξωτερικά ρούχα,връхни дрехи,overtøj
+life.clothing,tracksuit,trening,melegítő,verryttelypuku,αθλητική φόρμα,анцуг,træningsdragt
+life.clothing,sportswear,îmbrăcăminte sport,sportruházat,urheiluvaatteet,αθλητικά ρούχα,спортно облекло,sportstøj
+life.clothing,sweatpants,pantaloni de trening,melegítőnadrág,collegehousut,φόρμα,долнище,joggingbukser
+life.clothing,undershirt,maiou,atléta,aluspaita,φανέλα,потник,undertrøje
+life.clothing,windbreaker,jachetă de vânt,széldzseki,tuulitakki,αντιανεμικό,ветровка,vindjakke
+life.clothing,handkerchief,batistă,zsebkendő,nenäliina,μαντήλι,носна кърпичка,lommetørklæde
+life.clothing,bow tie,papion,csokornyakkendő,rusetti,παπιγιόν,папийонка,butterfly
+life.clothing,flip flops,șlapi,papucs,varvassandaalit,σαγιονάρες,джапанки,klip-klapper
+life.clothing,trench coat,trenci,trenchcoat,trenssi,τρενς,тренчкот,trenchcoat
+life.clothing,fleece jacket,jachetă din fleece,polár dzseki,fleecetakki,φλις μπουφάν,поларено яке,fleecejakke
+home.colors,tan,bronzat,barnás,rusketus,μαύρισμα,тен,brunfarve
+home.colors,cyan,cian,ciánkék,syaani,κυανό,циан,cyan
+home.colors,ecru,ecru,ekrü,ecru,εκρού,екрю,ecru
+home.colors,lime,verde lămâie,lime,lime,λάιμ,лайм,lime
+home.colors,onyx,onix,ónix,onyx,όνυχας,оникс,onyks
+home.colors,cream,crem,krém,kerma,κρεμ,кремав,creme
+home.colors,khaki,kaki,khaki,kaki,χακί,каки,kaki
+home.colors,lemon,galben lămâie,citromsárga,sitruunankeltainen,λεμονί,лимонен,citrongul
+home.colors,pearl,perlat,gyöngyszínű,helmenvalkoinen,περλέ,перлен,perlefarvet
+home.colors,violet,violet,ibolya,violetti,βιολετί,виолетов,violet
+home.colors,magenta,magenta,bíbor,magenta,ματζέντα,магента,magenta
+home.colors,amethyst,ametist,ametiszt,ametisti,αμέθυστος,аметист,ametyst
+home.colors,platinum,platină,platina,platina,πλατίνα,платина,platin
+home.colors,fawn,căprui,őzbarna,vaalea ruskea,ξανθοκαφέ,светлокафяв,lysebrun
+home.colors,jade,jad,jáde,jade,νεφρίτης,нефрит,jade
+home.colors,moss,verde mușchi,mohazöld,sammaleenvihreä,βρυώδες πράσινο,мъхесто зелено,mosgrøn
+home.colors,azure,azuriu,azúr,taivaansininen,γαλάζιο,лазурен,azurblå
+home.colors,coral,coral,korall,korallinpunainen,κοράλλι,корал,koral
+home.colors,lilac,liliachiu,lila,vaaleanvioletti,λιλά,люляков,lilla
+home.colors,mauve,mov deschis,mályva,malva,μωβ,светлолилав,lysviolet
+home.colors,ochre,ocru,okker,okra,ώχρα,охра,okker
+home.colors,sepia,sepia,szépia,seepia,σέπια,сепия,sepia
+home.colors,slate,ardezie,palaszürke,liuskekivenharmaa,σχιστόλιθος,шисто,skifergrå
+home.colors,taupe,gri-maroniu,tópszín,taupe,τόουπ,таупе,taupe
+home.colors,umber,umbră,umbra,umbra,σκουρόχρωμη ώχρα,умбра,umbra
+home.colors,wheat,grâu,búzaszín,vehnänkeltainen,σιταρένιος,пшеничен,hvedefarvet
+home.colors,auburn,castaniu roșcat,gesztenyevörös,punaruskea,κοκκινοκάστανο,червеникавокафяв,rødbrun
+home.colors,cobalt,cobalt,kobaltkék,koboltinsininen,κοβάλτιο,кобалтов,koboltblå
+home.colors,garnet,granat,gránátvörös,granaatinpunainen,γρανάτης,гранат,granatrød
+home.colors,sienna,sienna,siena,siena,σιένα,сиена,sienna
+home.colors,apricot,caisă,barackszín,aprikoosi,βερίκοκο,кайсиев,abrikos
+home.colors,carmine,carmin,karmin,karmiini,καρμίνιο,кармин,karmin
+home.colors,fuchsia,fucsia,fukszia,fuksia,φούξια,фуксия,fuchsia
+home.colors,saffron,șofran,sáfrány,sahrami,ζαφορά,шафран,safran
+home.colors,cerulean,azuriu,égszínkék,taivaansininen,γαλανός,небесносин,himmelblå
+home.colors,charcoal,cărbune,szénszürke,hiilenharmaa,ανθρακί,въгленов,trækul
+home.colors,chestnut,castaniu,gesztenyebarna,kastanjanruskea,καστανός,кестеняв,kastanjebrun
+home.colors,cinnamon,scorțișoară,fahéjbarna,kanelinruskea,κανελί,канелен,kanelbrun
+home.colors,vermilion,vermillon,cinóber,sinooperinpunainen,βερμιγιόν,вермилион,cinnoberrød
+home.colors,aquamarine,acvamarin,akvamarin,akvamariini,ακουαμαρίνα,аквамарин,akvamarin
+home.colors,periwinkle,albăstrui-violet,meténg,talvio,βιολετί του περιπλοκάμου,синьо-виолетов,singrøn
+home.colors,ultramarine,ultramarin,ultramarin,ultramariini,βαθύ μπλε,ултрамарин,ultramarin
+study.calendar,era,eră,korszak,aikakausi,εποχή,ера,æra
+study.calendar,eve,ajun,előestéje,aatto,παραμονή,навечерие,aften før
+study.calendar,dawn,zori,hajnal,aamunkoitto,χαραυγή,зазоряване,daggry
+study.calendar,dusk,amurg,alkony,hämärä,σούρουπο,здрач,skumring
+study.calendar,daily,zilnic,napi,päivittäinen,καθημερινός,ежедневен,daglig
+study.calendar,epoch,epocă,korszak,aikakausi,εποχή,епоха,epoke
+study.calendar,annual,anual,éves,vuosittainen,ετήσιος,годишен,årlig
+study.calendar,decade,deceniu,évtized,vuosikymmen,δεκαετία,десетилетие,årti
+study.calendar,midday,amiază,dél,keskipäivä,μεσημέρι,обед,middag
+study.calendar,sunset,apus,naplemente,auringonlasku,ηλιοβασίλεμα,залез,solnedgang
+study.calendar,weekly,săptămânal,heti,viikoittainen,εβδομαδιαίος,седмичен,ugentlig
+study.calendar,yearly,anual,évenkénti,vuotuinen,ετήσιος,годишен,årlig
+study.calendar,century,secol,évszázad,vuosisata,αιώνας,век,århundrede
+study.calendar,equinox,echinocțiu,napéjegyenlőség,päiväntasaus,ισημερία,равноденствие,jævndøgn
+study.calendar,monsoon,muson,monszun,monsuuni,μουσώνας,мусон,monsun
+study.calendar,monthly,lunar,havi,kuukausittainen,μηνιαίος,месечен,månedlig
+study.calendar,quarter,sfert,negyed,neljännes,τέταρτο,четвърт,kvart
+study.calendar,sunrise,răsărit,napfelkelte,auringonnousu,ανατολή,изгрев,solopgang
+study.calendar,weekday,zi lucrătoare,hétköznap,arkipäivä,καθημερινή,делничен ден,hverdag
+study.calendar,biweekly,bisăptămânal,kéthetente,joka toinen viikko,δεκαπενθήμερος,двуседмичен,hver anden uge
+study.calendar,daybreak,revărsat de zori,virradat,päivänkoitto,χαράματα,разсъмване,dagslys
+study.calendar,solstice,solstițiu,napforduló,päivänseisaus,ηλιοστάσιο,слънцестоене,solhverv
+study.calendar,twilight,crepuscul,szürkület,hämärä,λυκόφως,здрач,tusmørke
+study.calendar,afternoon,după-amiază,délután,iltapäivä,απόγευμα,следобед,eftermiddag
+study.calendar,fortnight,două săptămâni,két hét,kaksi viikkoa,δεκαπενθήμερο,две седмици,fjorten dage
+study.calendar,midsummer,mijlocul verii,nyárközép,keskikesä,μέσα του καλοκαιριού,средата на лятото,midsommer
+study.calendar,midwinter,mijlocul iernii,télközép,keskitalvi,μέσα του χειμώνα,средата на зимата,midvinter
+study.calendar,nightfall,lăsarea nopții,esteledés,yön tulo,νυχτώνει,падане на нощта,nattens frembrud
+study.calendar,perennial,peren,évelő,monivuotinen,πολυετής,многогодишен,flerårig
+study.calendar,timeframe,interval de timp,időkeret,aikaikkuna,χρονικό πλαίσιο,времева рамка,tidsramme
+study.calendar,transient,trecător,múlékony,ohimenevä,φευγαλέος,преходен,forbigående
+study.calendar,millennium,mileniu,évezred,vuosituhat,χιλιετία,хилядолетие,årtusinde
+study.calendar,subsequent,ulterior,későbbi,myöhempi,επόμενος,последващ,efterfølgende
+study.calendar,consecutive,consecutiv,egymást követő,peräkkäinen,διαδοχικός,последователен,på hinanden følgende
+study.calendar,New Year,Anul Nou,újév,uusivuosi,Πρωτοχρονιά,Нова година,nytår
+study.calendar,last week,săptămâna trecută,múlt héten,viime viikolla,την περασμένη εβδομάδα,миналата седмица,sidste uge
+study.calendar,leap year,an bisect,szökőév,karkausvuosi,δίσεκτο έτος,високосна година,skudår
+study.calendar,next week,săptămâna viitoare,jövő héten,ensi viikolla,την επόμενη εβδομάδα,следващата седмица,næste uge
