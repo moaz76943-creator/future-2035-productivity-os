@@ -1,14 +1,17 @@
 {
+ "home.bedding_laundry.prayer_mat": "เสื่อละหมาด",
  "home.colors.aquamarine": "สีเขียวอมฟ้า",
  "home.garden_clean.watering_can": {
   "reason": "not in Thai script",
   "word": "bัวรดน้ำ"
  },
+ "home.house_rooms.prayer_room": "ห้องละหมาด",
  "life.family_traits.wise": {
   "reason": "not in Thai script",
   "word": "ฉลาด and wise"
  },
  "life.feelings.ecstatic": "ปีติยินดีสุดขีด",
+ "life.meat_fish.halal_meat": "เนื้อฮาลาล",
  "life.shopping.credit_card": "บัตรเครดิต",
  "life.spices_grains.lentils": {
   "reason": "not in Thai script",
@@ -18,7 +21,12 @@
   "reason": "not in Thai script",
   "word": "พาร์슬ีย์"
  },
+ "study.calendar.eid": "วันอีด",
+ "study.calendar.eid_al_adha": "วันอีดิ้ลอัฎฮา",
+ "study.calendar.eid_al_fitr": "วันอีดิ้ลฟิตรี",
+ "study.calendar.ramadan": "เดือนรอมฎอน",
  "study.calendar.solstice": "อายนานต์",
+ "study.verbs_daily.pray": "ละหมาด",
  "v_th_00796": {
   "reason": "not in Thai script",
   "word": "bัวรดน้ำ"
@@ -40,6 +48,7 @@
   "word": "ร้าน1ขนมปัง"
  },
  "world.buildings_places.bank": "ธนาคาร",
+ "world.buildings_places.mosque": "มัสยิด",
  "world.city_directions.bakery": {
   "reason": "digits",
   "word": "ร้าน1ขนมปัง"

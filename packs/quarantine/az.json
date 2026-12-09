@@ -1,4 +1,5 @@
 {
+ "home.bedding_laundry.prayer_mat": "namaz səccadəsi",
  "home.bedroom.bed": {
   "reason": "not in Latn script",
   "word": "çarペイ"
@@ -14,14 +15,20 @@
  "home.colors.sepia": "sepiya",
  "home.colors.umber": "umbra",
  "home.colors.vermilion": "sinabar",
+ "home.house_rooms.prayer_room": "namaz otağı",
  "life.clothing.kaftan": "kaftan",
  "life.clothing.poncho": "poncho",
+ "life.meat_fish.halal_meat": "halal ət",
  "life.shopping.credit_card": "kredit kartı",
+ "study.calendar.eid": "bayram",
  "study.calendar.equinox": "bərabərlik günü",
+ "study.calendar.ramadan": "Ramazan",
  "study.calendar.solstice": "gündönümü",
  "study.math.percentage": "faiz",
  "study.math.perpendicular": "perpendikulyar",
+ "study.verbs_daily.pray": "namaz qılmaq",
  "world.buildings_places.bank": "bank",
+ "world.buildings_places.mosque": "məscid",
  "world.directions.concentric": "konsentrik",
  "world.directions.intersecting": "kəsişən",
  "world.directions.latitude": "en dairəsi",

@@ -1,4 +1,5 @@
 {
+ "home.bedding_laundry.prayer_mat": "నమాజు చాప",
  "home.bedroom.bedspread": {
   "reason": "not in Telu script",
   "word": "మంచం పరവ"
@@ -25,6 +26,7 @@
   "reason": "not in Telu script",
   "word": "రాಕೆಟ್"
  },
+ "home.house_rooms.prayer_room": "ప్రార్థన గది",
  "home.kitchen.colander": {
   "reason": "not in Telu script",
   "word": "కొలன்డర్"
@@ -53,8 +55,11 @@
   "reason": "not in Telu script",
   "word": "పాவாడ"
  },
+ "life.meat_fish.halal_meat": "హలాల్ మాంసం",
  "life.shopping.credit_card": "క్రెడిట్ కార్డు",
+ "study.calendar.eid": "ఈద్",
  "study.calendar.equinox": "విషువత్తు",
+ "study.calendar.ramadan": "రంజాన్",
  "study.calendar.solstice": "అయనాంతం",
  "study.math.perpendicular": "లంబం",
  "study.numbers_time.hundred": {
@@ -65,6 +70,7 @@
   "reason": "not in Telu script",
   "word": "పರೀಕ್ಷ"
  },
+ "study.verbs_daily.pray": "ప్రార్థన చేయడం",
  "v_te_00248": {
   "reason": "not in Telu script",
   "word": "kotte"
@@ -118,6 +124,7 @@
   "word": "తాబేಲು"
  },
  "world.buildings_places.bank": "బ్యాంకు",
+ "world.buildings_places.mosque": "మసీదు",
  "world.city_directions.pharmacy": {
   "reason": "not in Telu script",
   "word": "औషధాలయం"
