@@ -85,3 +85,8 @@ Batch 33 (wave 3, Tier B): 29 short common seeds for lt lv et af gl bs sq mk be 
 - Left blank or omitted for all languages: "you are a good friend" (gendered), "I walk my neighbor's dog on weekends" (over 48 chars).
 - Open: the Dart model/UI above (steps 1-2), the remaining ~1000 seeds of the 1200 request, Tier B waves 2-3, native review.
 Batch 34 (docs only): HANDOFF_PHRASES.md summary of waves 2-3, lint tool and open work.
+
+## Wave 4 (batches 35-41)
+- 122 new seeds appended to `tool/taxonomy/phrase_spec.py` (about 3 per section; `phrase_sections.json` now 847 phrases). Source lists live in `tool/handwork/w4_seeds.py`; `tool/handwork/w4.py` builds the data files from one numbered line per seed (`NNN translation`, index-checked, an index alone = blank cell).
+- Batch 35: ar de fr es it nl ru pt (951 cells). Batch 36: pl tr uk cs sv (725). Batch 37: ko ja zh th (601). Batch 38: ro hu fi el bg da (845). Batch 39: id ms vi ca hr sk (843). Batch 40: sr sl nb fil (602). Batch 41: bn hi fa ur (606). Total 5173 accepted cells. zh_Hant still to convert (`tool/handwork/zh_hant_convert.py`) once zh cells land in content-packs.
+- Progress against the 1,200-seed goal: 180 + 122 = 302 written, about 898 still to add (about 3 per section so far; sections need about 30 more each).
