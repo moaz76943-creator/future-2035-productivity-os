@@ -1,0 +1,3149 @@
+{
+ "version": 1,
+ "levels": [
+  "A1",
+  "A2",
+  "B1",
+  "B2",
+  "C1",
+  "C2"
+ ],
+ "groups": [
+  {
+   "id": "greet",
+   "title": "Greetings & meeting people",
+   "emoji": "👋",
+   "sections": [
+    {
+     "id": "hello_bye",
+     "title": "Hello & goodbye",
+     "emoji": "🙋",
+     "phrases": [
+      {
+       "en": "bye",
+       "level": "A1",
+       "keys": [
+        "basics.greetings.bye",
+        "life.greetings_manners.bye"
+       ]
+      },
+      {
+       "en": "goodbye",
+       "level": "A1",
+       "keys": [
+        "basics.greetings.goodbye",
+        "life.greetings_manners.goodbye",
+        "study.polite_phrases.goodbye"
+       ]
+      },
+      {
+       "en": "hello",
+       "level": "A1",
+       "keys": [
+        "basics.greetings.hello",
+        "life.greetings_manners.hello",
+        "study.polite_phrases.hello"
+       ]
+      },
+      {
+       "en": "hi",
+       "level": "A1",
+       "keys": [
+        "basics.greetings.hi",
+        "life.greetings_manners.hi"
+       ]
+      },
+      {
+       "en": "welcome",
+       "level": "A1",
+       "keys": [
+        "basics.greetings.welcome",
+        "life.greetings_manners.welcome"
+       ]
+      },
+      {
+       "en": "good afternoon",
+       "level": "A1",
+       "keys": [
+        "basics.greetings.good_afternoon"
+       ]
+      },
+      {
+       "en": "good evening",
+       "level": "A1",
+       "keys": [
+        "basics.greetings.good_evening",
+        "study.polite_phrases.good_evening"
+       ]
+      },
+      {
+       "en": "good morning",
+       "level": "A1",
+       "keys": [
+        "basics.greetings.good_morning",
+        "study.polite_phrases.good_morning"
+       ]
+      },
+      {
+       "en": "good night",
+       "level": "A1",
+       "keys": [
+        "basics.greetings.good_night",
+        "study.polite_phrases.good_night"
+       ]
+      },
+      {
+       "en": "take care",
+       "level": "A1",
+       "keys": [
+        "basics.greetings.take_care",
+        "study.polite_phrases.take_care"
+       ]
+      },
+      {
+       "en": "see you later",
+       "level": "A1",
+       "keys": [
+        "basics.greetings.see_you_later",
+        "study.polite_phrases.see_you_later"
+       ]
+      },
+      {
+       "en": "see you tomorrow",
+       "level": "A1"
+      },
+      {
+       "en": "see you soon",
+       "level": "A2"
+      },
+      {
+       "en": "have a nice day",
+       "level": "A2",
+       "keys": [
+        "basics.greetings.have_a_nice_day",
+        "study.polite_phrases.have_a_nice_day"
+       ]
+      },
+      {
+       "en": "until next time",
+       "level": "B1"
+      },
+      {
+       "en": "it was nice talking to you",
+       "level": "B1"
+      },
+      {
+       "en": "it was a pleasure seeing you again",
+       "level": "B2"
+      }
+     ]
+    },
+    {
+     "id": "intro",
+     "title": "Introducing yourself",
+     "emoji": "🪪",
+     "phrases": [
+      {
+       "en": "I am from",
+       "level": "A1"
+      },
+      {
+       "en": "my name is",
+       "level": "A1"
+      },
+      {
+       "en": "nice to meet you",
+       "level": "A1",
+       "keys": [
+        "basics.greetings.nice_to_meet_you",
+        "study.polite_phrases.nice_to_meet_you"
+       ]
+      },
+      {
+       "en": "this is my friend",
+       "level": "A1"
+      },
+      {
+       "en": "what is your name",
+       "level": "A1"
+      },
+      {
+       "en": "where are you from",
+       "level": "A1"
+      },
+      {
+       "en": "I live in",
+       "level": "A2"
+      },
+      {
+       "en": "I work as",
+       "level": "A2"
+      },
+      {
+       "en": "I am a student",
+       "level": "A2"
+      },
+      {
+       "en": "let me introduce myself",
+       "level": "A2"
+      },
+      {
+       "en": "we have met before",
+       "level": "B1"
+      },
+      {
+       "en": "I would like you to meet my colleague",
+       "level": "B1"
+      },
+      {
+       "en": "allow me to introduce my family",
+       "level": "B2"
+      }
+     ]
+    },
+    {
+     "id": "smalltalk",
+     "title": "Small talk",
+     "emoji": "💬",
+     "phrases": [
+      {
+       "en": "and you",
+       "level": "A1"
+      },
+      {
+       "en": "not bad",
+       "level": "A1"
+      },
+      {
+       "en": "how are you",
+       "level": "A1",
+       "keys": [
+        "basics.greetings.how_are_you",
+        "study.polite_phrases.how_are_you"
+       ]
+      },
+      {
+       "en": "I am fine",
+       "level": "A1",
+       "keys": [
+        "study.polite_phrases.i_am_fine"
+       ]
+      },
+      {
+       "en": "long time no see",
+       "level": "A2"
+      },
+      {
+       "en": "how is your day going",
+       "level": "A2"
+      },
+      {
+       "en": "what have you been up to",
+       "level": "A2"
+      },
+      {
+       "en": "how is your family",
+       "level": "B1"
+      },
+      {
+       "en": "it is a small world",
+       "level": "B1"
+      },
+      {
+       "en": "what do you do for fun",
+       "level": "B1"
+      },
+      {
+       "en": "I hope you are doing well",
+       "level": "B2"
+      },
+      {
+       "en": "how have things been with you lately",
+       "level": "B2"
+      }
+     ]
+    },
+    {
+     "id": "wishes",
+     "title": "Wishes & occasions",
+     "emoji": "🎉",
+     "phrases": [
+      {
+       "en": "congratulations",
+       "level": "A1"
+      },
+      {
+       "en": "good luck",
+       "level": "A1"
+      },
+      {
+       "en": "happy birthday",
+       "level": "A1"
+      },
+      {
+       "en": "enjoy your meal",
+       "level": "A2",
+       "keys": [
+        "life.restaurant.enjoy_your_meal"
+       ]
+      },
+      {
+       "en": "get well soon",
+       "level": "A2"
+      },
+      {
+       "en": "happy new year",
+       "level": "A2"
+      },
+      {
+       "en": "have a good trip",
+       "level": "A2"
+      },
+      {
+       "en": "I wish you success",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.i_wish_you_success"
+       ]
+      },
+      {
+       "en": "best wishes on your wedding",
+       "level": "B1"
+      },
+      {
+       "en": "all the best for the future",
+       "level": "B1"
+      },
+      {
+       "en": "wishing you a speedy recovery",
+       "level": "B2"
+      },
+      {
+       "en": "my warmest congratulations on your achievement",
+       "level": "B2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "polite",
+   "title": "Politeness & apologies",
+   "emoji": "🙏",
+   "sections": [
+    {
+     "id": "thanks",
+     "title": "Thanking people",
+     "emoji": "💐",
+     "phrases": [
+      {
+       "en": "thanks",
+       "level": "A1",
+       "keys": [
+        "basics.greetings.thanks",
+        "life.greetings_manners.thanks"
+       ]
+      },
+      {
+       "en": "I'm grateful",
+       "level": "A1",
+       "keys": [
+        "study.polite_phrases.im_grateful"
+       ]
+      },
+      {
+       "en": "thank you",
+       "level": "A1",
+       "keys": [
+        "basics.greetings.thank_you",
+        "study.polite_phrases.thank_you"
+       ]
+      },
+      {
+       "en": "you are welcome",
+       "level": "A1",
+       "keys": [
+        "basics.greetings.you_are_welcome",
+        "study.polite_phrases.you_are_welcome"
+       ]
+      },
+      {
+       "en": "thank you very much",
+       "level": "A1",
+       "keys": [
+        "study.polite_phrases.thank_you_very_much"
+       ]
+      },
+      {
+       "en": "many thanks",
+       "level": "A2"
+      },
+      {
+       "en": "I appreciate it",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.i_appreciate_it"
+       ]
+      },
+      {
+       "en": "thanks a lot",
+       "level": "A2"
+      },
+      {
+       "en": "I appreciate your help",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.i_appreciate_your_help"
+       ]
+      },
+      {
+       "en": "Please accept my gratitude",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.please_accept_my_gratitude"
+       ]
+      },
+      {
+       "en": "that is very kind of you",
+       "level": "A2"
+      },
+      {
+       "en": "I really appreciate it",
+       "level": "B1"
+      },
+      {
+       "en": "I would be most appreciative",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.i_would_be_most_appreciative"
+       ]
+      },
+      {
+       "en": "I would be most grateful",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.i_would_be_most_grateful"
+       ]
+      },
+      {
+       "en": "Thank you for your cooperation",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.thank_you_for_your_cooperation"
+       ]
+      },
+      {
+       "en": "thank you for your help",
+       "level": "B1"
+      },
+      {
+       "en": "thank you for your patience",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.thank_you_for_your_patience"
+       ]
+      },
+      {
+       "en": "thank you for your time",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.thank_you_for_your_time"
+       ]
+      },
+      {
+       "en": "I am grateful for your support",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.i_am_grateful_for_your_support"
+       ]
+      },
+      {
+       "en": "I would like to thank you",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.i_would_like_to_thank_you"
+       ]
+      },
+      {
+       "en": "thank you in advance",
+       "level": "B2",
+       "keys": [
+        "study.polite_phrases.thank_you_in_advance"
+       ]
+      },
+      {
+       "en": "I am deeply grateful for your support",
+       "level": "B2"
+      },
+      {
+       "en": "I cannot thank you enough",
+       "level": "C1"
+      }
+     ]
+    },
+    {
+     "id": "sorry",
+     "title": "Saying sorry",
+     "emoji": "😔",
+     "phrases": [
+      {
+       "en": "sorry",
+       "level": "A1",
+       "keys": [
+        "basics.greetings.sorry",
+        "life.greetings_manners.sorry"
+       ]
+      },
+      {
+       "en": "excuse me",
+       "level": "A1",
+       "keys": [
+        "basics.greetings.excuse_me",
+        "study.polite_phrases.excuse_me"
+       ]
+      },
+      {
+       "en": "pardon me",
+       "level": "A1",
+       "keys": [
+        "study.polite_phrases.pardon_me"
+       ]
+      },
+      {
+       "en": "I am sorry",
+       "level": "A1",
+       "keys": [
+        "study.polite_phrases.i_am_sorry"
+       ]
+      },
+      {
+       "en": "no problem",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.no_problem"
+       ]
+      },
+      {
+       "en": "no worries",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.no_worries"
+       ]
+      },
+      {
+       "en": "it is my fault",
+       "level": "A2"
+      },
+      {
+       "en": "sorry for the delay",
+       "level": "B1"
+      },
+      {
+       "en": "sorry for the inconvenience",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.sorry_for_the_inconvenience"
+       ]
+      },
+      {
+       "en": "excuse me for the interruption",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.excuse_me_for_the_interruption"
+       ]
+      },
+      {
+       "en": "I apologize for the delay",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.i_apologize_for_the_delay"
+       ]
+      },
+      {
+       "en": "I did not mean to",
+       "level": "B1"
+      },
+      {
+       "en": "please accept my apologies",
+       "level": "B2",
+       "keys": [
+        "study.polite_phrases.please_accept_my_apologies"
+       ]
+      },
+      {
+       "en": "I apologize for the misunderstanding",
+       "level": "B2"
+      },
+      {
+       "en": "I owe you an apology",
+       "level": "C1"
+      }
+     ]
+    },
+    {
+     "id": "request",
+     "title": "Asking politely",
+     "emoji": "🤲",
+     "phrases": [
+      {
+       "en": "please",
+       "level": "A1",
+       "keys": [
+        "basics.greetings.please",
+        "life.greetings_manners.please",
+        "study.polite_phrases.please"
+       ]
+      },
+      {
+       "en": "can I have",
+       "level": "A1"
+      },
+      {
+       "en": "can you help me",
+       "level": "A1"
+      },
+      {
+       "en": "could you please",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.could_you_please"
+       ]
+      },
+      {
+       "en": "I kindly request",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.i_kindly_request"
+       ]
+      },
+      {
+       "en": "may I ask",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.may_i_ask"
+       ]
+      },
+      {
+       "en": "May I suggest",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.may_i_suggest"
+       ]
+      },
+      {
+       "en": "please go ahead",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.please_go_ahead"
+       ]
+      },
+      {
+       "en": "could you help me",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.could_you_help_me"
+       ]
+      },
+      {
+       "en": "could you repeat that",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.could_you_repeat_that"
+       ]
+      },
+      {
+       "en": "I would like to",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.i_would_like_to"
+       ]
+      },
+      {
+       "en": "if you don't mind",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.if_you_dont_mind"
+       ]
+      },
+      {
+       "en": "may I come in",
+       "level": "A2"
+      },
+      {
+       "en": "Please allow me to",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.please_allow_me_to"
+       ]
+      },
+      {
+       "en": "would you mind",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.would_you_mind"
+       ]
+      },
+      {
+       "en": "if you do not mind",
+       "level": "B1"
+      },
+      {
+       "en": "may I have a moment",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.may_i_have_a_moment"
+       ]
+      },
+      {
+       "en": "could you do me a favor",
+       "level": "B1"
+      },
+      {
+       "en": "I would be grateful if you could",
+       "level": "B2"
+      },
+      {
+       "en": "I would like to ask for your advice",
+       "level": "B2"
+      },
+      {
+       "en": "I would appreciate it if you could",
+       "level": "C1",
+       "keys": [
+        "study.polite_phrases.i_would_appreciate_if_you_could"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "reply",
+     "title": "Agreeing & replying",
+     "emoji": "✅",
+     "phrases": [
+      {
+       "en": "no",
+       "level": "A1",
+       "keys": [
+        "study.polite_phrases.no"
+       ]
+      },
+      {
+       "en": "okay",
+       "level": "A1",
+       "keys": [
+        "life.greetings_manners.okay"
+       ]
+      },
+      {
+       "en": "yes",
+       "level": "A1",
+       "keys": [
+        "study.polite_phrases.yes"
+       ]
+      },
+      {
+       "en": "after you",
+       "level": "A1",
+       "keys": [
+        "study.polite_phrases.after_you"
+       ]
+      },
+      {
+       "en": "I understand",
+       "level": "A1",
+       "keys": [
+        "study.polite_phrases.i_understand"
+       ]
+      },
+      {
+       "en": "of course",
+       "level": "A1",
+       "keys": [
+        "study.polite_phrases.of_course"
+       ]
+      },
+      {
+       "en": "well done",
+       "level": "A1",
+       "keys": [
+        "study.polite_phrases.well_done"
+       ]
+      },
+      {
+       "en": "maybe",
+       "level": "A2",
+       "keys": [
+        "study.adverbs.maybe"
+       ]
+      },
+      {
+       "en": "sure",
+       "level": "A2",
+       "keys": [
+        "study.adjectives.sure"
+       ]
+      },
+      {
+       "en": "I agree",
+       "level": "A2"
+      },
+      {
+       "en": "that sounds good",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.that_sounds_good"
+       ]
+      },
+      {
+       "en": "you are right",
+       "level": "B1"
+      },
+      {
+       "en": "I am not sure",
+       "level": "B1"
+      },
+      {
+       "en": "I see your point",
+       "level": "B1"
+      },
+      {
+       "en": "I am afraid I disagree",
+       "level": "B2"
+      },
+      {
+       "en": "I completely agree with you",
+       "level": "B2"
+      },
+      {
+       "en": "that is a fair point but",
+       "level": "C1"
+      }
+     ]
+    },
+    {
+     "id": "formal",
+     "title": "Formal courtesy",
+     "emoji": "🤝",
+     "phrases": [
+      {
+       "en": "Best wishes",
+       "level": "A1",
+       "keys": [
+        "study.polite_phrases.best_wishes"
+       ]
+      },
+      {
+       "en": "Please advise",
+       "level": "A1",
+       "keys": [
+        "study.polite_phrases.please_advise"
+       ]
+      },
+      {
+       "en": "Respectfully yours",
+       "level": "A1",
+       "keys": [
+        "study.polite_phrases.respectfully_yours"
+       ]
+      },
+      {
+       "en": "Warm regards",
+       "level": "A1",
+       "keys": [
+        "study.polite_phrases.warm_regards"
+       ]
+      },
+      {
+       "en": "With appreciation",
+       "level": "A1",
+       "keys": [
+        "study.polite_phrases.with_appreciation"
+       ]
+      },
+      {
+       "en": "I am honored",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.i_am_honored"
+       ]
+      },
+      {
+       "en": "I am obliged",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.i_am_obliged"
+       ]
+      },
+      {
+       "en": "let me know",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.let_me_know"
+       ]
+      },
+      {
+       "en": "Please find enclosed",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.please_find_enclosed"
+       ]
+      },
+      {
+       "en": "I appreciate your consideration",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.i_appreciate_your_consideration"
+       ]
+      },
+      {
+       "en": "I look forward to",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.i_look_forward_to"
+       ]
+      },
+      {
+       "en": "I value your input",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.i_value_your_input"
+       ]
+      },
+      {
+       "en": "Kindly let me know",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.kindly_let_me_know"
+       ]
+      },
+      {
+       "en": "please don't hesitate to",
+       "level": "A2",
+       "keys": [
+        "study.polite_phrases.please_dont_hesitate_to"
+       ]
+      },
+      {
+       "en": "best regards",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.best_regards"
+       ]
+      },
+      {
+       "en": "kind regards",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.kind_regards"
+       ]
+      },
+      {
+       "en": "please let me know",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.please_let_me_know"
+       ]
+      },
+      {
+       "en": "I am at your disposal",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.i_am_at_your_disposal"
+       ]
+      },
+      {
+       "en": "I am delighted to assist",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.i_am_delighted_to_assist"
+       ]
+      },
+      {
+       "en": "I am happy to assist",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.i_am_happy_to_assist"
+       ]
+      },
+      {
+       "en": "I would be honored to",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.i_would_be_honored_to"
+       ]
+      },
+      {
+       "en": "I would like to propose",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.i_would_like_to_propose"
+       ]
+      },
+      {
+       "en": "I would welcome the opportunity",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.i_would_welcome_the_opportunity"
+       ]
+      },
+      {
+       "en": "May I offer my assistance",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.may_i_offer_my_assistance"
+       ]
+      },
+      {
+       "en": "Please allow me to clarify",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.please_allow_me_to_clarify"
+       ]
+      },
+      {
+       "en": "I am happy to help further",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.i_am_happy_to_help_further"
+       ]
+      },
+      {
+       "en": "I look forward to your reply",
+       "level": "B1"
+      },
+      {
+       "en": "I look forward to your response",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.i_look_forward_to_your_response"
+       ]
+      },
+      {
+       "en": "I would be delighted to assist",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.i_would_be_delighted_to_assist"
+       ]
+      },
+      {
+       "en": "I would be happy to accommodate",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.i_would_be_happy_to_accommodate"
+       ]
+      },
+      {
+       "en": "I would be pleased to help",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.i_would_be_pleased_to_help"
+       ]
+      },
+      {
+       "en": "Please feel free to reach out",
+       "level": "B1",
+       "keys": [
+        "study.polite_phrases.please_feel_free_to_reach_out"
+       ]
+      },
+      {
+       "en": "please find attached",
+       "level": "B2",
+       "keys": [
+        "study.polite_phrases.please_find_attached"
+       ]
+      },
+      {
+       "en": "should you need anything",
+       "level": "B2",
+       "keys": [
+        "study.polite_phrases.should_you_need_anything"
+       ]
+      },
+      {
+       "en": "I am at your service",
+       "level": "B2",
+       "keys": [
+        "study.polite_phrases.i_am_at_your_service"
+       ]
+      },
+      {
+       "en": "at your earliest convenience",
+       "level": "C1",
+       "keys": [
+        "study.polite_phrases.at_your_earliest_convenience"
+       ]
+      },
+      {
+       "en": "I would be most obliged",
+       "level": "C1",
+       "keys": [
+        "study.polite_phrases.i_would_be_most_obliged"
+       ]
+      },
+      {
+       "en": "it would be my pleasure",
+       "level": "C1",
+       "keys": [
+        "study.polite_phrases.it_would_be_my_pleasure"
+       ]
+      },
+      {
+       "en": "please accept my sincere thanks",
+       "level": "C1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shop",
+   "title": "Shopping",
+   "emoji": "🛍️",
+   "sections": [
+    {
+     "id": "shop_find",
+     "title": "Finding things",
+     "emoji": "🔎",
+     "phrases": [
+      {
+       "en": "in stock",
+       "level": "A1",
+       "keys": [
+        "life.shopping.in_stock"
+       ]
+      },
+      {
+       "en": "new arrival",
+       "level": "A1",
+       "keys": [
+        "life.shopping.new_arrival"
+       ]
+      },
+      {
+       "en": "shopping list",
+       "level": "A1",
+       "keys": [
+        "life.shopping.shopping_list"
+       ]
+      },
+      {
+       "en": "do you have",
+       "level": "A1"
+      },
+      {
+       "en": "I am looking for",
+       "level": "A1"
+      },
+      {
+       "en": "where is the shop",
+       "level": "A1"
+      },
+      {
+       "en": "out of stock",
+       "level": "A2",
+       "keys": [
+        "life.shopping.out_of_stock"
+       ]
+      },
+      {
+       "en": "I am just looking",
+       "level": "A2"
+      },
+      {
+       "en": "is this on sale",
+       "level": "A2"
+      },
+      {
+       "en": "where can I find",
+       "level": "A2"
+      },
+      {
+       "en": "do you have a bigger size",
+       "level": "A2"
+      },
+      {
+       "en": "can you show me",
+       "level": "B1"
+      },
+      {
+       "en": "when does the shop open",
+       "level": "B1"
+      },
+      {
+       "en": "do you have this in another color",
+       "level": "B1"
+      },
+      {
+       "en": "do you have anything similar",
+       "level": "B2"
+      },
+      {
+       "en": "could you check if you have it in stock",
+       "level": "B2"
+      }
+     ]
+    },
+    {
+     "id": "shop_price",
+     "title": "Prices & bargaining",
+     "emoji": "🏷️",
+     "phrases": [
+      {
+       "en": "bulk buying",
+       "level": "A1",
+       "keys": [
+        "life.shopping.bulk_buying"
+       ]
+      },
+      {
+       "en": "price tag",
+       "level": "A1",
+       "keys": [
+        "life.shopping.price_tag"
+       ]
+      },
+      {
+       "en": "second hand",
+       "level": "A1",
+       "keys": [
+        "life.shopping.second_hand"
+       ]
+      },
+      {
+       "en": "total price",
+       "level": "A1",
+       "keys": [
+        "life.shopping.total_price"
+       ]
+      },
+      {
+       "en": "how much is it",
+       "level": "A1"
+      },
+      {
+       "en": "it is too expensive",
+       "level": "A1"
+      },
+      {
+       "en": "cash on delivery",
+       "level": "A2",
+       "keys": [
+        "life.shopping.cash_on_delivery"
+       ]
+      },
+      {
+       "en": "can I have a discount",
+       "level": "A2"
+      },
+      {
+       "en": "do you have anything cheaper",
+       "level": "A2"
+      },
+      {
+       "en": "what is the total price",
+       "level": "A2"
+      },
+      {
+       "en": "is delivery included",
+       "level": "B1"
+      },
+      {
+       "en": "that is a good price",
+       "level": "B1"
+      },
+      {
+       "en": "is there a discount for two",
+       "level": "B1"
+      },
+      {
+       "en": "that is more than I expected",
+       "level": "B2"
+      },
+      {
+       "en": "could you give me a better price",
+       "level": "B2"
+      }
+     ]
+    },
+    {
+     "id": "shop_try",
+     "title": "Trying & choosing",
+     "emoji": "👕",
+     "phrases": [
+      {
+       "en": "fitting room",
+       "level": "A1",
+       "keys": [
+        "life.shopping.fitting_room"
+       ]
+      },
+      {
+       "en": "try on",
+       "level": "A1",
+       "keys": [
+        "life.shopping.try_on"
+       ]
+      },
+      {
+       "en": "I like it",
+       "level": "A1"
+      },
+      {
+       "en": "I do not like it",
+       "level": "A1"
+      },
+      {
+       "en": "I will take it",
+       "level": "A2"
+      },
+      {
+       "en": "it does not fit",
+       "level": "A2"
+      },
+      {
+       "en": "can I try it on",
+       "level": "A2"
+      },
+      {
+       "en": "where is the fitting room",
+       "level": "A2"
+      },
+      {
+       "en": "it is too big",
+       "level": "B1"
+      },
+      {
+       "en": "it is too small",
+       "level": "B1"
+      },
+      {
+       "en": "I will think about it",
+       "level": "B1"
+      },
+      {
+       "en": "could I return it",
+       "level": "B2"
+      },
+      {
+       "en": "I would like to exchange this",
+       "level": "B2"
+      }
+     ]
+    },
+    {
+     "id": "shop_pay",
+     "title": "Paying & receipts",
+     "emoji": "🧾",
+     "phrases": [
+      {
+       "en": "shopping bag",
+       "level": "A1",
+       "keys": [
+        "life.shopping.shopping_bag"
+       ]
+      },
+      {
+       "en": "I will pay in cash",
+       "level": "A1"
+      },
+      {
+       "en": "keep the change",
+       "level": "A2"
+      },
+      {
+       "en": "can I have a bag",
+       "level": "A2"
+      },
+      {
+       "en": "can I have a receipt",
+       "level": "A2"
+      },
+      {
+       "en": "can I pay by card",
+       "level": "A2"
+      },
+      {
+       "en": "do you accept cards",
+       "level": "B1"
+      },
+      {
+       "en": "where do I pay",
+       "level": "B1"
+      },
+      {
+       "en": "can you wrap it as a gift",
+       "level": "B1"
+      },
+      {
+       "en": "could you deliver it to my address",
+       "level": "B2"
+      },
+      {
+       "en": "there seems to be a mistake in the bill",
+       "level": "B2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eat",
+   "title": "Restaurant & food",
+   "emoji": "🍴",
+   "sections": [
+    {
+     "id": "eat_table",
+     "title": "Getting a table",
+     "emoji": "🪑",
+     "phrases": [
+      {
+       "en": "window table",
+       "level": "A1",
+       "keys": [
+        "life.restaurant.window_table"
+       ]
+      },
+      {
+       "en": "a table for four please",
+       "level": "A1"
+      },
+      {
+       "en": "a table for two please",
+       "level": "A1"
+      },
+      {
+       "en": "reserve a table",
+       "level": "A2",
+       "keys": [
+        "life.restaurant.reserve_a_table"
+       ]
+      },
+      {
+       "en": "table for two",
+       "level": "A2",
+       "keys": [
+        "life.restaurant.table_for_two"
+       ]
+      },
+      {
+       "en": "I have a reservation",
+       "level": "A2"
+      },
+      {
+       "en": "can I see the menu",
+       "level": "A2"
+      },
+      {
+       "en": "can we sit by the window",
+       "level": "A2"
+      },
+      {
+       "en": "do you have a free table",
+       "level": "A2"
+      },
+      {
+       "en": "how long is the wait",
+       "level": "B1"
+      },
+      {
+       "en": "we would like a quiet table",
+       "level": "B1"
+      },
+      {
+       "en": "could we move to another table",
+       "level": "B2"
+      },
+      {
+       "en": "I would like to reserve a table for tonight",
+       "level": "B2"
+      }
+     ]
+    },
+    {
+     "id": "eat_order",
+     "title": "Ordering",
+     "emoji": "📝",
+     "phrases": [
+      {
+       "en": "daily special",
+       "level": "A1",
+       "keys": [
+        "life.restaurant.daily_special"
+       ]
+      },
+      {
+       "en": "dessert menu",
+       "level": "A1",
+       "keys": [
+        "life.restaurant.dessert_menu"
+       ]
+      },
+      {
+       "en": "drinks menu",
+       "level": "A1",
+       "keys": [
+        "life.restaurant.drinks_menu"
+       ]
+      },
+      {
+       "en": "main course",
+       "level": "A1",
+       "keys": [
+        "life.restaurant.main_course"
+       ]
+      },
+      {
+       "en": "side dish",
+       "level": "A1",
+       "keys": [
+        "life.restaurant.side_dish"
+       ]
+      },
+      {
+       "en": "special dish",
+       "level": "A1",
+       "keys": [
+        "life.restaurant.special_dish"
+       ]
+      },
+      {
+       "en": "tasting menu",
+       "level": "A1",
+       "keys": [
+        "life.restaurant.tasting_menu"
+       ]
+      },
+      {
+       "en": "water please",
+       "level": "A1",
+       "keys": [
+        "life.restaurant.water_please"
+       ]
+      },
+      {
+       "en": "I would like this",
+       "level": "A1"
+      },
+      {
+       "en": "what do you recommend",
+       "level": "A1"
+      },
+      {
+       "en": "I would like water please",
+       "level": "A1"
+      },
+      {
+       "en": "a la carte",
+       "level": "A2",
+       "keys": [
+        "life.restaurant.a_la_carte"
+       ]
+      },
+      {
+       "en": "is it spicy",
+       "level": "A2"
+      },
+      {
+       "en": "can I have it without",
+       "level": "A2"
+      },
+      {
+       "en": "I will have the same",
+       "level": "A2"
+      },
+      {
+       "en": "what is the dish of the day",
+       "level": "A2"
+      },
+      {
+       "en": "what is in this dish",
+       "level": "B1"
+      },
+      {
+       "en": "can I have a few more minutes",
+       "level": "B1"
+      },
+      {
+       "en": "could we have some more bread please",
+       "level": "B2"
+      },
+      {
+       "en": "I would like to order for the table",
+       "level": "B2"
+      }
+     ]
+    },
+    {
+     "id": "eat_diet",
+     "title": "Diet & preferences",
+     "emoji": "🥗",
+     "phrases": [
+      {
+       "en": "extra spicy",
+       "level": "A1",
+       "keys": [
+        "life.restaurant.extra_spicy"
+       ]
+      },
+      {
+       "en": "less salt",
+       "level": "A1",
+       "keys": [
+        "life.restaurant.less_salt"
+       ]
+      },
+      {
+       "en": "no sugar",
+       "level": "A1",
+       "keys": [
+        "life.restaurant.no_sugar"
+       ]
+      },
+      {
+       "en": "not spicy",
+       "level": "A1",
+       "keys": [
+        "life.restaurant.not_spicy"
+       ]
+      },
+      {
+       "en": "vegetarian dish",
+       "level": "A1",
+       "keys": [
+        "life.restaurant.vegetarian_dish"
+       ]
+      },
+      {
+       "en": "I am vegetarian",
+       "level": "A1",
+       "keys": [
+        "life.restaurant.i_am_vegetarian"
+       ]
+      },
+      {
+       "en": "less salt please",
+       "level": "A2"
+      },
+      {
+       "en": "no sugar please",
+       "level": "A2"
+      },
+      {
+       "en": "not too spicy please",
+       "level": "A2"
+      },
+      {
+       "en": "I am allergic to nuts",
+       "level": "A2"
+      },
+      {
+       "en": "I do not eat meat",
+       "level": "A2"
+      },
+      {
+       "en": "does it contain eggs",
+       "level": "B1"
+      },
+      {
+       "en": "I cannot eat dairy",
+       "level": "B1"
+      },
+      {
+       "en": "could you prepare it without oil",
+       "level": "B2"
+      },
+      {
+       "en": "is this dish suitable for someone with an allergy",
+       "level": "B2"
+      }
+     ]
+    },
+    {
+     "id": "eat_bill",
+     "title": "Bill & feedback",
+     "emoji": "💳",
+     "phrases": [
+      {
+       "en": "the bill please",
+       "level": "A1",
+       "keys": [
+        "life.restaurant.the_bill_please"
+       ]
+      },
+      {
+       "en": "it was very tasty",
+       "level": "A2"
+      },
+      {
+       "en": "the food was delicious",
+       "level": "A2"
+      },
+      {
+       "en": "this is not what I ordered",
+       "level": "A2"
+      },
+      {
+       "en": "is service included",
+       "level": "B1"
+      },
+      {
+       "en": "can we pay separately",
+       "level": "B1"
+      },
+      {
+       "en": "could we have the bill please",
+       "level": "B1"
+      },
+      {
+       "en": "the meal was cold",
+       "level": "B2"
+      },
+      {
+       "en": "please pass my compliments to the chef",
+       "level": "B2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "travel",
+   "title": "Travel & directions",
+   "emoji": "🧭",
+   "sections": [
+    {
+     "id": "dir_ask",
+     "title": "Asking the way",
+     "emoji": "🗺️",
+     "phrases": [
+      {
+       "en": "behind you",
+       "level": "A1",
+       "keys": [
+        "world.directions.behind_you"
+       ]
+      },
+      {
+       "en": "go straight",
+       "level": "A1",
+       "keys": [
+        "world.directions.go_straight"
+       ]
+      },
+      {
+       "en": "how far",
+       "level": "A1",
+       "keys": [
+        "world.directions.how_far"
+       ]
+      },
+      {
+       "en": "opposite side",
+       "level": "A1",
+       "keys": [
+        "world.directions.opposite_side"
+       ]
+      },
+      {
+       "en": "turn left",
+       "level": "A1",
+       "keys": [
+        "world.directions.turn_left"
+       ]
+      },
+      {
+       "en": "turn right",
+       "level": "A1",
+       "keys": [
+        "world.directions.turn_right"
+       ]
+      },
+      {
+       "en": "walking distance",
+       "level": "A1",
+       "keys": [
+        "world.directions.walking_distance"
+       ]
+      },
+      {
+       "en": "where is",
+       "level": "A1",
+       "keys": [
+        "world.directions.where_is"
+       ]
+      },
+      {
+       "en": "where is the station",
+       "level": "A1"
+      },
+      {
+       "en": "at the corner",
+       "level": "A2",
+       "keys": [
+        "world.directions.at_the_corner"
+       ]
+      },
+      {
+       "en": "follow the road",
+       "level": "A2",
+       "keys": [
+        "world.directions.follow_the_road"
+       ]
+      },
+      {
+       "en": "I am lost",
+       "level": "A2"
+      },
+      {
+       "en": "is it near",
+       "level": "A2"
+      },
+      {
+       "en": "on the left",
+       "level": "A2",
+       "keys": [
+        "world.directions.on_the_left"
+       ]
+      },
+      {
+       "en": "on the right",
+       "level": "A2",
+       "keys": [
+        "world.directions.on_the_right"
+       ]
+      },
+      {
+       "en": "how far is it",
+       "level": "A2"
+      },
+      {
+       "en": "can you show me on the map",
+       "level": "A2"
+      },
+      {
+       "en": "is it within walking distance",
+       "level": "B1"
+      },
+      {
+       "en": "how do I get to the airport",
+       "level": "B1"
+      },
+      {
+       "en": "which way is the city center",
+       "level": "B2"
+      },
+      {
+       "en": "could you tell me the way to",
+       "level": "B2"
+      }
+     ]
+    },
+    {
+     "id": "transport",
+     "title": "Bus, train & taxi",
+     "emoji": "🚌",
+     "phrases": [
+      {
+       "en": "one ticket please",
+       "level": "A1"
+      },
+      {
+       "en": "is this seat free",
+       "level": "A2"
+      },
+      {
+       "en": "which bus goes to",
+       "level": "A2"
+      },
+      {
+       "en": "where is the bus stop",
+       "level": "A2"
+      },
+      {
+       "en": "please take me to this address",
+       "level": "A2"
+      },
+      {
+       "en": "what time does the train leave",
+       "level": "A2"
+      },
+      {
+       "en": "does this train stop at",
+       "level": "B1"
+      },
+      {
+       "en": "how much is the fare",
+       "level": "B1"
+      },
+      {
+       "en": "I would like a return ticket",
+       "level": "B1"
+      },
+      {
+       "en": "we missed our connection",
+       "level": "B2"
+      },
+      {
+       "en": "could you let me know when we arrive",
+       "level": "B2"
+      }
+     ]
+    },
+    {
+     "id": "airport",
+     "title": "At the airport",
+     "emoji": "✈️",
+     "phrases": [
+      {
+       "en": "boarding pass",
+       "level": "A1",
+       "keys": [
+        "world.airport.boarding_pass"
+       ]
+      },
+      {
+       "en": "flight number",
+       "level": "A1",
+       "keys": [
+        "world.airport.flight_number"
+       ]
+      },
+      {
+       "en": "hand luggage",
+       "level": "A1",
+       "keys": [
+        "world.airport.hand_luggage"
+       ]
+      },
+      {
+       "en": "lost luggage",
+       "level": "A1",
+       "keys": [
+        "world.airport.lost_luggage"
+       ]
+      },
+      {
+       "en": "round trip",
+       "level": "A1",
+       "keys": [
+        "world.airport.round_trip"
+       ]
+      },
+      {
+       "en": "seat number",
+       "level": "A1",
+       "keys": [
+        "world.airport.seat_number"
+       ]
+      },
+      {
+       "en": "window seat",
+       "level": "A1",
+       "keys": [
+        "home.living.window_seat",
+        "world.airport.window_seat"
+       ]
+      },
+      {
+       "en": "where is the gate",
+       "level": "A1"
+      },
+      {
+       "en": "here is my passport",
+       "level": "A2"
+      },
+      {
+       "en": "my flight is delayed",
+       "level": "A2"
+      },
+      {
+       "en": "I have nothing to declare",
+       "level": "A2"
+      },
+      {
+       "en": "where is the baggage claim",
+       "level": "A2"
+      },
+      {
+       "en": "my luggage is lost",
+       "level": "B1"
+      },
+      {
+       "en": "what time is boarding",
+       "level": "B1"
+      },
+      {
+       "en": "I would like a window seat",
+       "level": "B1"
+      },
+      {
+       "en": "I have a connecting flight",
+       "level": "B2"
+      },
+      {
+       "en": "I need to change my flight",
+       "level": "B2"
+      }
+     ]
+    },
+    {
+     "id": "hotel",
+     "title": "Hotel & stay",
+     "emoji": "🏨",
+     "phrases": [
+      {
+       "en": "breakfast included",
+       "level": "A1",
+       "keys": [
+        "world.hotel_tourism.breakfast_included"
+       ]
+      },
+      {
+       "en": "check in",
+       "level": "A1",
+       "keys": [
+        "world.hotel_tourism.check_in"
+       ]
+      },
+      {
+       "en": "check out",
+       "level": "A1",
+       "keys": [
+        "world.hotel_tourism.check_out"
+       ]
+      },
+      {
+       "en": "double room",
+       "level": "A1",
+       "keys": [
+        "world.hotel_tourism.double_room"
+       ]
+      },
+      {
+       "en": "extra bed",
+       "level": "A1",
+       "keys": [
+        "world.hotel_tourism.extra_bed"
+       ]
+      },
+      {
+       "en": "room service",
+       "level": "A1",
+       "keys": [
+        "world.hotel_tourism.room_service"
+       ]
+      },
+      {
+       "en": "what time is breakfast",
+       "level": "A2"
+      },
+      {
+       "en": "can I have the key",
+       "level": "A2"
+      },
+      {
+       "en": "the room is too noisy",
+       "level": "A2"
+      },
+      {
+       "en": "a room for one night please",
+       "level": "A2"
+      },
+      {
+       "en": "is breakfast included",
+       "level": "B1"
+      },
+      {
+       "en": "there is no hot water",
+       "level": "B1"
+      },
+      {
+       "en": "what time is check out",
+       "level": "B1"
+      },
+      {
+       "en": "could we have an extra towel",
+       "level": "B2"
+      },
+      {
+       "en": "I would like to extend my stay",
+       "level": "B2"
+      }
+     ]
+    },
+    {
+     "id": "sights",
+     "title": "Sightseeing",
+     "emoji": "📸",
+     "phrases": [
+      {
+       "en": "where is the museum",
+       "level": "A1"
+      },
+      {
+       "en": "how much is the ticket",
+       "level": "A2"
+      },
+      {
+       "en": "what time does it close",
+       "level": "A2"
+      },
+      {
+       "en": "can you take a photo of us",
+       "level": "A2"
+      },
+      {
+       "en": "is there a guided tour",
+       "level": "B1"
+      },
+      {
+       "en": "what are the best places to visit",
+       "level": "B1"
+      },
+      {
+       "en": "is it worth visiting",
+       "level": "B2"
+      },
+      {
+       "en": "could you recommend a local restaurant",
+       "level": "B2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "title": "Work & study",
+   "emoji": "💼",
+   "sections": [
+    {
+     "id": "office",
+     "title": "At work",
+     "emoji": "🏢",
+     "phrases": [
+      {
+       "en": "I am at work",
+       "level": "A1"
+      },
+      {
+       "en": "can we talk later",
+       "level": "A2"
+      },
+      {
+       "en": "I have a meeting",
+       "level": "A2"
+      },
+      {
+       "en": "I am busy right now",
+       "level": "A2"
+      },
+      {
+       "en": "the deadline is tomorrow",
+       "level": "B1"
+      },
+      {
+       "en": "could you send me the file",
+       "level": "B1"
+      },
+      {
+       "en": "I will send you an email",
+       "level": "B1"
+      },
+      {
+       "en": "let us schedule a meeting",
+       "level": "B2"
+      },
+      {
+       "en": "I need more time to finish this",
+       "level": "B2"
+      },
+      {
+       "en": "I will get back to you as soon as possible",
+       "level": "B2"
+      }
+     ]
+    },
+    {
+     "id": "meeting",
+     "title": "Meetings & email",
+     "emoji": "📧",
+     "phrases": [
+      {
+       "en": "can everyone hear me",
+       "level": "B1"
+      },
+      {
+       "en": "I have a question",
+       "level": "B1"
+      },
+      {
+       "en": "let us start the meeting",
+       "level": "B1"
+      },
+      {
+       "en": "please find the report attached",
+       "level": "B2"
+      },
+      {
+       "en": "thank you for joining us",
+       "level": "B2"
+      },
+      {
+       "en": "let me summarize the main points",
+       "level": "B2"
+      },
+      {
+       "en": "I would welcome your feedback",
+       "level": "C1"
+      },
+      {
+       "en": "I would like to draw your attention to",
+       "level": "C1"
+      },
+      {
+       "en": "let us move on to the next point",
+       "level": "C1"
+      }
+     ]
+    },
+    {
+     "id": "class",
+     "title": "In class",
+     "emoji": "🎓",
+     "phrases": [
+      {
+       "en": "repeat please",
+       "level": "A1",
+       "keys": [
+        "study.phone_comm.repeat_please"
+       ]
+      },
+      {
+       "en": "speak slowly",
+       "level": "A1",
+       "keys": [
+        "study.phone_comm.speak_slowly"
+       ]
+      },
+      {
+       "en": "can you repeat please",
+       "level": "A1"
+      },
+      {
+       "en": "I do not understand",
+       "level": "A1"
+      },
+      {
+       "en": "can you speak more slowly",
+       "level": "A2"
+      },
+      {
+       "en": "how do you spell it",
+       "level": "A2"
+      },
+      {
+       "en": "what does this word mean",
+       "level": "A2"
+      },
+      {
+       "en": "how do you say this in English",
+       "level": "A2"
+      },
+      {
+       "en": "could you explain it again",
+       "level": "B1"
+      },
+      {
+       "en": "I have a question about the homework",
+       "level": "B1"
+      },
+      {
+       "en": "may I leave the room",
+       "level": "B2"
+      },
+      {
+       "en": "could you give me an example",
+       "level": "B2"
+      }
+     ]
+    },
+    {
+     "id": "language_help",
+     "title": "Language help",
+     "emoji": "🗣️",
+     "phrases": [
+      {
+       "en": "do you speak English",
+       "level": "A1"
+      },
+      {
+       "en": "I speak a little",
+       "level": "A1"
+      },
+      {
+       "en": "I am learning",
+       "level": "A2"
+      },
+      {
+       "en": "please speak slowly",
+       "level": "A2"
+      },
+      {
+       "en": "I do not speak much",
+       "level": "A2"
+      },
+      {
+       "en": "could you write it down",
+       "level": "B1"
+      },
+      {
+       "en": "is there someone who speaks my language",
+       "level": "B1"
+      },
+      {
+       "en": "please correct me if I make a mistake",
+       "level": "B2"
+      },
+      {
+       "en": "I am sorry my pronunciation is not good yet",
+       "level": "B2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "title": "Health & safety",
+   "emoji": "🩺",
+   "sections": [
+    {
+     "id": "pain",
+     "title": "Feeling unwell",
+     "emoji": "🤒",
+     "phrases": [
+      {
+       "en": "I am sick",
+       "level": "A1"
+      },
+      {
+       "en": "I have a fever",
+       "level": "A1"
+      },
+      {
+       "en": "I have a headache",
+       "level": "A1"
+      },
+      {
+       "en": "I feel dizzy",
+       "level": "A2"
+      },
+      {
+       "en": "my stomach hurts",
+       "level": "A2"
+      },
+      {
+       "en": "I have a cough",
+       "level": "A2"
+      },
+      {
+       "en": "I need a doctor",
+       "level": "A2"
+      },
+      {
+       "en": "it hurts here",
+       "level": "B1"
+      },
+      {
+       "en": "I am allergic to",
+       "level": "B1"
+      },
+      {
+       "en": "I have had this for two days",
+       "level": "B1"
+      },
+      {
+       "en": "I have been feeling tired lately",
+       "level": "B2"
+      },
+      {
+       "en": "could you give me something for the pain",
+       "level": "B2"
+      }
+     ]
+    },
+    {
+     "id": "pharmacy",
+     "title": "Pharmacy & doctor",
+     "emoji": "💊",
+     "phrases": [
+      {
+       "en": "I have an appointment",
+       "level": "A2"
+      },
+      {
+       "en": "I need some medicine",
+       "level": "A2"
+      },
+      {
+       "en": "where is the pharmacy",
+       "level": "A2"
+      },
+      {
+       "en": "how often should I take it",
+       "level": "A2"
+      },
+      {
+       "en": "should I rest",
+       "level": "B1"
+      },
+      {
+       "en": "are there any side effects",
+       "level": "B1"
+      },
+      {
+       "en": "do I need a prescription",
+       "level": "B1"
+      },
+      {
+       "en": "could you explain the treatment",
+       "level": "B2"
+      },
+      {
+       "en": "how long will it take to recover",
+       "level": "B2"
+      }
+     ]
+    },
+    {
+     "id": "emergency",
+     "title": "Emergencies",
+     "emoji": "🚨",
+     "phrases": [
+      {
+       "en": "help",
+       "level": "A1",
+       "keys": [
+        "life.relationships.help",
+        "study.core_verbs.help",
+        "study.verbs_daily.help",
+        "world.safety.help"
+       ]
+      },
+      {
+       "en": "emergency exit",
+       "level": "A1",
+       "keys": [
+        "world.safety.emergency_exit"
+       ]
+      },
+      {
+       "en": "emergency number",
+       "level": "A1",
+       "keys": [
+        "study.phone_comm.emergency_number"
+       ]
+      },
+      {
+       "en": "fire alarm",
+       "level": "A1",
+       "keys": [
+        "world.safety.fire_alarm"
+       ]
+      },
+      {
+       "en": "stay calm",
+       "level": "A1",
+       "keys": [
+        "world.safety.stay_calm"
+       ]
+      },
+      {
+       "en": "call an ambulance",
+       "level": "A1"
+      },
+      {
+       "en": "call the police",
+       "level": "A1"
+      },
+      {
+       "en": "it is an emergency",
+       "level": "A2"
+      },
+      {
+       "en": "my bag was stolen",
+       "level": "A2"
+      },
+      {
+       "en": "there is a fire",
+       "level": "A2"
+      },
+      {
+       "en": "I have lost my passport",
+       "level": "A2"
+      },
+      {
+       "en": "please stay calm",
+       "level": "B1"
+      },
+      {
+       "en": "where is the nearest hospital",
+       "level": "B1"
+      },
+      {
+       "en": "someone needs medical help",
+       "level": "B2"
+      },
+      {
+       "en": "I need to report an accident",
+       "level": "B2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phone",
+   "title": "Phone & messages",
+   "emoji": "📱",
+   "sections": [
+    {
+     "id": "call",
+     "title": "Phone calls",
+     "emoji": "📞",
+     "phrases": [
+      {
+       "en": "busy line",
+       "level": "A1",
+       "keys": [
+        "study.phone_comm.busy_line"
+       ]
+      },
+      {
+       "en": "call back",
+       "level": "A1",
+       "keys": [
+        "study.phone_comm.call_back"
+       ]
+      },
+      {
+       "en": "hang up",
+       "level": "A1",
+       "keys": [
+        "study.phone_comm.hang_up"
+       ]
+      },
+      {
+       "en": "missed call",
+       "level": "A1",
+       "keys": [
+        "study.phone_comm.missed_call"
+       ]
+      },
+      {
+       "en": "speaker phone",
+       "level": "A1",
+       "keys": [
+        "study.phone_comm.speaker_phone"
+       ]
+      },
+      {
+       "en": "wrong number",
+       "level": "A1",
+       "keys": [
+        "study.phone_comm.wrong_number"
+       ]
+      },
+      {
+       "en": "hello who is this",
+       "level": "A1"
+      },
+      {
+       "en": "answer the phone",
+       "level": "A2",
+       "keys": [
+        "study.phone_comm.answer_the_phone"
+       ]
+      },
+      {
+       "en": "leave a message",
+       "level": "A2",
+       "keys": [
+        "study.phone_comm.leave_a_message"
+       ]
+      },
+      {
+       "en": "please hold on",
+       "level": "A2"
+      },
+      {
+       "en": "can I speak to",
+       "level": "A2"
+      },
+      {
+       "en": "can you speak louder",
+       "level": "A2"
+      },
+      {
+       "en": "I will call you back",
+       "level": "A2"
+      },
+      {
+       "en": "please leave a message",
+       "level": "B1"
+      },
+      {
+       "en": "the line is busy",
+       "level": "B1"
+      },
+      {
+       "en": "I cannot hear you well",
+       "level": "B1"
+      },
+      {
+       "en": "I am calling about",
+       "level": "B2"
+      },
+      {
+       "en": "could you tell him I called",
+       "level": "B2"
+      }
+     ]
+    },
+    {
+     "id": "message",
+     "title": "Texting & chat",
+     "emoji": "💬",
+     "phrases": [
+      {
+       "en": "group chat",
+       "level": "A1",
+       "keys": [
+        "study.phone_comm.group_chat"
+       ]
+      },
+      {
+       "en": "text message",
+       "level": "A1",
+       "keys": [
+        "study.phone_comm.text_message"
+       ]
+      },
+      {
+       "en": "voice message",
+       "level": "A1",
+       "keys": [
+        "study.phone_comm.voice_message"
+       ]
+      },
+      {
+       "en": "I will text you",
+       "level": "A1"
+      },
+      {
+       "en": "please reply",
+       "level": "A2"
+      },
+      {
+       "en": "send me a message",
+       "level": "A2"
+      },
+      {
+       "en": "I am on my way",
+       "level": "A2"
+      },
+      {
+       "en": "I will send it now",
+       "level": "A2"
+      },
+      {
+       "en": "I will let you know",
+       "level": "B1"
+      },
+      {
+       "en": "let us keep in touch",
+       "level": "B1"
+      },
+      {
+       "en": "sorry I missed your call",
+       "level": "B1"
+      },
+      {
+       "en": "I just saw your message",
+       "level": "B2"
+      },
+      {
+       "en": "can you send me your location",
+       "level": "B2"
+      }
+     ]
+    },
+    {
+     "id": "tech",
+     "title": "Phone & internet problems",
+     "emoji": "📶",
+     "phrases": [
+      {
+       "en": "low battery",
+       "level": "A1",
+       "keys": [
+        "study.phone_comm.low_battery"
+       ]
+      },
+      {
+       "en": "no network",
+       "level": "A1",
+       "keys": [
+        "study.phone_comm.no_network"
+       ]
+      },
+      {
+       "en": "my phone is dead",
+       "level": "A1"
+      },
+      {
+       "en": "the battery is low",
+       "level": "A2"
+      },
+      {
+       "en": "there is no signal",
+       "level": "A2"
+      },
+      {
+       "en": "the internet is not working",
+       "level": "A2"
+      },
+      {
+       "en": "what is the wifi password",
+       "level": "A2"
+      },
+      {
+       "en": "I forgot my password",
+       "level": "B1"
+      },
+      {
+       "en": "I need to charge my phone",
+       "level": "B1"
+      },
+      {
+       "en": "the app keeps crashing",
+       "level": "B2"
+      },
+      {
+       "en": "could you help me connect to the wifi",
+       "level": "B2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "feelings",
+   "title": "Feelings, opinions & friends",
+   "emoji": "💞",
+   "sections": [
+    {
+     "id": "feel",
+     "title": "How I feel",
+     "emoji": "🙂",
+     "phrases": [
+      {
+       "en": "I am happy",
+       "level": "A1"
+      },
+      {
+       "en": "I am hungry",
+       "level": "A1"
+      },
+      {
+       "en": "I am thirsty",
+       "level": "A1"
+      },
+      {
+       "en": "I am tired",
+       "level": "A1"
+      },
+      {
+       "en": "I am angry",
+       "level": "A2"
+      },
+      {
+       "en": "I am bored",
+       "level": "A2"
+      },
+      {
+       "en": "I am worried",
+       "level": "A2"
+      },
+      {
+       "en": "I am excited about",
+       "level": "B1"
+      },
+      {
+       "en": "I am looking forward to it",
+       "level": "B1"
+      },
+      {
+       "en": "I am a bit nervous",
+       "level": "B2"
+      },
+      {
+       "en": "I feel much better now",
+       "level": "B2"
+      }
+     ]
+    },
+    {
+     "id": "opinion",
+     "title": "Opinions & preferences",
+     "emoji": "🤔",
+     "phrases": [
+      {
+       "en": "I like",
+       "level": "A1"
+      },
+      {
+       "en": "I do not like",
+       "level": "A1"
+      },
+      {
+       "en": "I think so",
+       "level": "A2"
+      },
+      {
+       "en": "I prefer this one",
+       "level": "A2"
+      },
+      {
+       "en": "what do you think",
+       "level": "A2"
+      },
+      {
+       "en": "I do not think so",
+       "level": "A2"
+      },
+      {
+       "en": "it depends",
+       "level": "B1"
+      },
+      {
+       "en": "in my opinion",
+       "level": "B1"
+      },
+      {
+       "en": "I have no idea",
+       "level": "B1"
+      },
+      {
+       "en": "to be honest",
+       "level": "B2"
+      },
+      {
+       "en": "I would rather stay at home",
+       "level": "B2"
+      },
+      {
+       "en": "on the one hand but on the other hand",
+       "level": "C1"
+      }
+     ]
+    },
+    {
+     "id": "friends",
+     "title": "Family & friends",
+     "emoji": "👨‍👩‍👧",
+     "phrases": [
+      {
+       "en": "I have two children",
+       "level": "A1"
+      },
+      {
+       "en": "this is my brother",
+       "level": "A1"
+      },
+      {
+       "en": "this is my sister",
+       "level": "A1"
+      },
+      {
+       "en": "my parents live in",
+       "level": "A2"
+      },
+      {
+       "en": "he is my best friend",
+       "level": "A2"
+      },
+      {
+       "en": "I miss my family",
+       "level": "B1"
+      },
+      {
+       "en": "we grew up together",
+       "level": "B1"
+      },
+      {
+       "en": "we get along very well",
+       "level": "B2"
+      },
+      {
+       "en": "we keep in touch regularly",
+       "level": "B2"
+      }
+     ]
+    },
+    {
+     "id": "invite",
+     "title": "Invitations & plans",
+     "emoji": "📅",
+     "phrases": [
+      {
+       "en": "are you free today",
+       "level": "A1"
+      },
+      {
+       "en": "I cannot come",
+       "level": "A2"
+      },
+      {
+       "en": "I would love to",
+       "level": "A2"
+      },
+      {
+       "en": "let us meet at",
+       "level": "A2"
+      },
+      {
+       "en": "what time shall we meet",
+       "level": "A2"
+      },
+      {
+       "en": "would you like to come",
+       "level": "A2"
+      },
+      {
+       "en": "are you free this weekend",
+       "level": "B1"
+      },
+      {
+       "en": "thank you for inviting me",
+       "level": "B1"
+      },
+      {
+       "en": "let us do it another time",
+       "level": "B1"
+      },
+      {
+       "en": "I am afraid I already have plans",
+       "level": "B2"
+      },
+      {
+       "en": "I would like to invite you to dinner",
+       "level": "B2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "daily",
+   "title": "Daily life",
+   "emoji": "🏡",
+   "sections": [
+    {
+     "id": "time_plans",
+     "title": "Time & plans",
+     "emoji": "⏰",
+     "phrases": [
+      {
+       "en": "it is early",
+       "level": "A1"
+      },
+      {
+       "en": "it is late",
+       "level": "A1"
+      },
+      {
+       "en": "what time is it",
+       "level": "A1"
+      },
+      {
+       "en": "I am running late",
+       "level": "A2"
+      },
+      {
+       "en": "what are you doing today",
+       "level": "A2"
+      },
+      {
+       "en": "what time does it start",
+       "level": "A2"
+      },
+      {
+       "en": "I will be there in ten minutes",
+       "level": "A2"
+      },
+      {
+       "en": "I am free after work",
+       "level": "B1"
+      },
+      {
+       "en": "I have to leave now",
+       "level": "B1"
+      },
+      {
+       "en": "could we make it a little earlier",
+       "level": "B2"
+      },
+      {
+       "en": "I am afraid I will be late",
+       "level": "B2"
+      }
+     ]
+    },
+    {
+     "id": "weather",
+     "title": "Weather talk",
+     "emoji": "🌦️",
+     "phrases": [
+      {
+       "en": "it is cold",
+       "level": "A1"
+      },
+      {
+       "en": "it is hot",
+       "level": "A1"
+      },
+      {
+       "en": "it is raining",
+       "level": "A1"
+      },
+      {
+       "en": "it is windy",
+       "level": "A2"
+      },
+      {
+       "en": "take an umbrella",
+       "level": "A2"
+      },
+      {
+       "en": "it is sunny today",
+       "level": "A2"
+      },
+      {
+       "en": "what is the weather like",
+       "level": "A2"
+      },
+      {
+       "en": "the weather is lovely today",
+       "level": "B1"
+      },
+      {
+       "en": "it looks like it will rain",
+       "level": "B1"
+      },
+      {
+       "en": "it is supposed to clear up later",
+       "level": "B2"
+      }
+     ]
+    },
+    {
+     "id": "home_talk",
+     "title": "At home",
+     "emoji": "🛋️",
+     "phrases": [
+      {
+       "en": "dinner is ready",
+       "level": "A1"
+      },
+      {
+       "en": "I am home",
+       "level": "A1"
+      },
+      {
+       "en": "where are my keys",
+       "level": "A2"
+      },
+      {
+       "en": "can you open the window",
+       "level": "A2"
+      },
+      {
+       "en": "please turn off the light",
+       "level": "A2"
+      },
+      {
+       "en": "I need to wash the dishes",
+       "level": "A2"
+      },
+      {
+       "en": "the house needs cleaning",
+       "level": "B1"
+      },
+      {
+       "en": "can you help me with the cooking",
+       "level": "B1"
+      },
+      {
+       "en": "we need to fix this",
+       "level": "B2"
+      },
+      {
+       "en": "could you keep the noise down",
+       "level": "B2"
+      }
+     ]
+    },
+    {
+     "id": "routine_talk",
+     "title": "Daily routine",
+     "emoji": "🌅",
+     "phrases": [
+      {
+       "en": "I go to work",
+       "level": "A1"
+      },
+      {
+       "en": "I wake up at seven",
+       "level": "A1"
+      },
+      {
+       "en": "I walk to work",
+       "level": "A2"
+      },
+      {
+       "en": "I go to bed early",
+       "level": "A2"
+      },
+      {
+       "en": "I have breakfast at eight",
+       "level": "A2"
+      },
+      {
+       "en": "I take a shower in the morning",
+       "level": "A2"
+      },
+      {
+       "en": "I try to exercise every day",
+       "level": "B1"
+      },
+      {
+       "en": "I usually get home around six",
+       "level": "B1"
+      },
+      {
+       "en": "I am trying to get into a routine",
+       "level": "B2"
+      },
+      {
+       "en": "I like to plan my day the night before",
+       "level": "B2"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
