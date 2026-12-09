@@ -1,0 +1,136 @@
+branch,en,de,fr,es,it,pt,nl,ru,pl,tr,uk,cs
+world.environment,air pollution,Luftverschmutzung,pollution de l'air,contaminación del aire,inquinamento atmosferico,poluição do ar,luchtvervuiling,загрязнение воздуха,zanieczyszczenie powietrza,hava kirliliği,забруднення повітря,znečištění ovzduší
+world.nature_weather,cloudy,bewölkt,nuageux,nublado,nuvoloso,nublado,bewolkt,облачно,pochmurny,bulutlu,хмарно,zataženo
+world.nature_weather,cyclone,Zyklon,cyclone,ciclón,ciclone,ciclone,cycloon,циклон,cyklon,siklon,циклон,cyklóna
+world.environment,deforestation,Abholzung,déforestation,deforestación,deforestazione,desmatamento,ontbossing,вырубка лесов,wylesianie,ormansızlaşma,вирубка лісів,odlesňování
+world.nature_weather,dew,Tau,rosée,rocío,rugiada,orvalho,dauw,роса,rosa,çiy,роса,rosa
+world.nature_weather,drizzle,Nieselregen,bruine,llovizna,pioggerella,garoa,motregen,морось,mżawka,çiseleme,мряка,mrholení
+world.environment,ecosystem,Ökosystem,écosystème,ecosistema,ecosistema,ecossistema,ecosysteem,экосистема,ekosystem,ekosistem,екосистема,ekosystém
+world.environment,endangered species,gefährdete Art,espèce menacée,especie en peligro,specie in via di estinzione,espécie ameaçada,bedreigde soort,исчезающий вид,gatunek zagrożony,nesli tükenen tür,вид під загрозою зникнення,ohrožený druh
+world.nature_weather,forecast,Vorhersage,prévision,pronóstico,previsione,previsão,voorspelling,прогноз,prognoza,tahmin,прогноз,předpověď
+world.environment,fossil fuel,fossiler Brennstoff,combustible fossile,combustible fósil,combustibile fossile,combustível fóssil,fossiele brandstof,ископаемое топливо,paliwo kopalne,fosil yakıt,викопне паливо,fosilní palivo
+world.nature_weather,frost,Frost,gel,helada,gelo,geada,vorst,мороз,mróz,don,мороз,mráz
+world.environment,global warming,globale Erwärmung,réchauffement climatique,calentamiento global,riscaldamento globale,aquecimento global,opwarming van de aarde,глобальное потепление,globalne ocieplenie,küresel ısınma,глобальне потепління,globální oteplování
+world.environment,greenhouse effect,Treibhauseffekt,effet de serre,efecto invernadero,effetto serra,efeito estufa,broeikaseffect,парниковый эффект,efekt cieplarniany,sera etkisi,парниковий ефект,skleníkový efekt
+world.nature_weather,hail,Hagel,grêle,granizo,grandine,granizo,hagel,град,grad,dolu,град,kroupy
+world.nature_weather,heatwave,Hitzewelle,canicule,ola de calor,ondata di caldo,onda de calor,hittegolf,жара,fala upałów,sıcak hava dalgası,спека,vlna horka
+world.nature_weather,humid,feucht,humide,húmedo,umido,úmido,vochtig,влажный,wilgotny,nemli,вологий,vlhký
+world.environment,landfill,Mülldeponie,décharge,vertedero,discarica,aterro,stortplaats,свалка,wysypisko,çöp depolama alanı,сміттєзвалище,skládka
+world.nature_weather,mist,Nebel,brume,neblina,foschia,névoa,nevel,дымка,mgiełka,sis,серпанок,mlha
+world.nature_weather,monsoon,Monsun,mousson,monzón,monsone,monção,moesson,муссон,monsun,muson,мусон,monzun
+world.environment,national park,Nationalpark,parc national,parque nacional,parco nazionale,parque nacional,nationaal park,национальный парк,park narodowy,milli park,національний парк,národní park
+world.environment,noise pollution,Lärmbelästigung,pollution sonore,contaminación acústica,inquinamento acustico,poluição sonora,geluidsoverlast,шумовое загрязнение,hałas,gürültü kirliliği,шумове забруднення,hluk
+world.environment,ozone layer,Ozonschicht,couche d'ozone,capa de ozono,strato di ozono,camada de ozônio,ozonlaag,озоновый слой,warstwa ozonowa,ozon tabakası,озоновий шар,ozonová vrstva
+world.environment,plant a tree,einen Baum pflanzen,planter un arbre,plantar un árbol,piantare un albero,plantar uma árvore,een boom planten,посадить дерево,zasadzić drzewo,ağaç dikmek,посадити дерево,zasadit strom
+world.environment,renewable energy,erneuerbare Energie,énergie renouvelable,energía renovable,energia rinnovabile,energia renovável,hernieuwbare energie,возобновляемая энергия,energia odnawialna,yenilenebilir enerji,відновлювана енергія,obnovitelná energie
+world.nature_weather,sandstorm,Sandsturm,tempête de sable,tormenta de arena,tempesta di sabbia,tempestade de areia,zandstorm,песчаная буря,burza piaskowa,kum fırtınası,піщана буря,písečná bouře
+world.nature_weather,season change,Jahreszeitenwechsel,changement de saison,cambio de estación,cambio di stagione,mudança de estação,seizoenswisseling,смена времён года,zmiana pór roku,mevsim değişimi,зміна пір року,střídání ročních období
+world.nature_weather,sunshine,Sonnenschein,soleil,luz del sol,luce del sole,luz do sol,zonneschijn,солнечный свет,światło słoneczne,güneş ışığı,сонячне світло,sluneční svit
+world.nature_weather,temperature degree,Grad Celsius,degré,grado de temperatura,grado di temperatura,grau de temperatura,graad,градус,stopień,derece,градус,stupeň
+world.environment,water pollution,Wasserverschmutzung,pollution de l'eau,contaminación del agua,inquinamento idrico,poluição da água,watervervuiling,загрязнение воды,zanieczyszczenie wody,su kirliliği,забруднення води,znečištění vody
+world.nature_weather,windy,windig,venteux,ventoso,ventoso,ventoso,winderig,ветрено,wietrznie,rüzgârlı,вітряно,větrno
+world.environment,compost,Kompost,compost,compost,compost,composto,compost,компост,kompost,kompost,компост,kompost
+world.nature_weather,cold wave,Kältewelle,vague de froid,ola de frío,ondata di freddo,onda de frio,koudegolf,волна холода,fala mrozów,soğuk hava dalgası,хвиля холоду,vlna mrazu
+study.computing,algorithm,Algorithmus,algorithme,algoritmo,algoritmo,algoritmo,algoritme,алгоритм,algorytm,algoritma,алгоритм,algoritmus
+study.computing,artificial intelligence,künstliche Intelligenz,intelligence artificielle,inteligencia artificial,intelligenza artificiale,inteligência artificial,kunstmatige intelligentie,искусственный интеллект,sztuczna inteligencja,yapay zekâ,штучний інтелект,umělá inteligence
+study.media_news,breaking news,Eilmeldung,dernière minute,última hora,ultime notizie,notícia de última hora,breaking news,срочные новости,najnowsze wiadomości,son dakika,термінові новини,aktuální zprávy
+study.computing,browser,Browser,navigateur,navegador,browser,navegador,browser,браузер,przeglądarka,tarayıcı,браузер,prohlížeč
+study.computing,chat,Chat,chat,chat,chat,chat,chat,чат,czat,sohbet,чат,chat
+study.computing,cloud storage,Cloud-Speicher,stockage cloud,almacenamiento en la nube,archiviazione cloud,armazenamento em nuvem,cloudopslag,облачное хранилище,chmura,bulut depolama,хмарне сховище,cloudové úložiště
+study.media_news,comment,Kommentar,commentaire,comentario,commento,comentário,reactie,комментарий,komentarz,yorum,коментар,komentář
+study.computing,copy text,Text kopieren,copier le texte,copiar texto,copiare il testo,copiar texto,tekst kopiëren,копировать текст,kopiuj tekst,metni kopyala,копіювати текст,kopírovat text
+study.computing,cyber security,Cybersicherheit,cybersécurité,ciberseguridad,sicurezza informatica,segurança cibernética,cyberbeveiliging,кибербезопасность,cyberbezpieczeństwo,siber güvenlik,кібербезпека,kybernetická bezpečnost
+study.media_news,editor,Editor,éditeur,editor,editor,editor,editor,редактор,edytor,düzenleyici,редактор,editor
+study.computing,encryption,Verschlüsselung,chiffrement,cifrado,crittografia,criptografia,encryptie,шифрование,szyfrowanie,şifreleme,шифрування,šifrování
+study.media_news,episode,Folge,épisode,episodio,episodio,episódio,aflevering,серия,odcinek,bölüm,серія,epizoda
+study.media_news,fake news,Falschmeldung,fausses nouvelles,noticias falsas,notizie false,notícias falsas,nepnieuws,фейковые новости,fałszywe wiadomości,sahte haber,фейкові новини,falešné zprávy
+study.media_news,film,Film,film,película,film,filme,film,фильм,film,film,фільм,film
+study.media_news,follow,folgen,suivre,seguir,seguire,seguir,volgen,подписаться,obserwować,takip et,підписатися,sledovat
+study.media_news,hashtag,Hashtag,hashtag,etiqueta,hashtag,hashtag,hashtag,хэштег,hashtag,etiket,хештег,hashtag
+study.media_news,like button,Gefällt-mir-Button,bouton j'aime,botón de me gusta,pulsante mi piace,botão curtir,like-knop,кнопка «нравится»,przycisk lubię to,beğen düğmesi,кнопка «подобається»,tlačítko líbí se
+study.media_news,live,live,en direct,en vivo,in diretta,ao vivo,live,в прямом эфире,na żywo,canlı,наживо,živě
+study.computing,login,Anmeldung,connexion,inicio de sesión,accesso,login,inloggen,вход,logowanie,giriş,вхід,přihlášení
+study.computing,logout,Abmeldung,déconnexion,cierre de sesión,disconnessione,sair,uitloggen,выход,wylogowanie,çıkış,вихід,odhlášení
+study.computing,mobile app,Handy-App,application mobile,aplicación móvil,app per cellulare,aplicativo móvel,mobiele app,мобильное приложение,aplikacja mobilna,mobil uygulama,мобільний застосунок,mobilní aplikace
+study.computing,paste,einfügen,coller,pegar,incollare,colar,plakken,вставить,wklej,yapıştır,вставити,vložit
+study.media_news,reporter,Reporter,reporter,reportero,cronista,repórter,verslaggever,репортёр,reporter,muhabir,репортер,reportér
+study.computing,screenshot,Bildschirmfoto,capture d'écran,captura de pantalla,screenshot,captura de tela,schermafbeelding,скриншот,zrzut ekranu,ekran görüntüsü,знімок екрана,snímek obrazovky
+study.computing,search engine,Suchmaschine,moteur de recherche,buscador,motore di ricerca,mecanismo de busca,zoekmachine,поисковая система,wyszukiwarka,arama motoru,пошукова система,vyhledávač
+study.media_news,series,Serie,série,serie,serie,série,serie,сериал,serial,dizi,серіал,seriál
+study.computing,server,Server,serveur,servidor,server,servidor,server,сервер,serwer,sunucu,сервер,server
+study.media_news,share,teilen,partager,compartir,condividere,compartilhar,delen,поделиться,udostępnij,paylaş,поділитися,sdílet
+study.computing,social media,soziale Medien,réseaux sociaux,redes sociales,social media,redes sociais,sociale media,социальные сети,media społecznościowe,sosyal medya,соціальні мережі,sociální sítě
+study.media_news,social media post,Beitrag,publication,publicación,post,publicação,bericht,пост,post,gönderi,допис,příspěvek
+study.media_news,sports news,Sportnachrichten,actualités sportives,noticias deportivas,notizie sportive,notícias esportivas,sportnieuws,спортивные новости,wiadomości sportowe,spor haberleri,спортивні новини,sportovní zprávy
+study.media_news,trailer,Trailer,bande-annonce,tráiler,trailer,trailer,trailer,трейлер,zwiastun,fragman,трейлер,upoutávka
+study.computing,username,Benutzername,nom d'utilisateur,nombre de usuario,nome utente,nome de usuário,gebruikersnaam,имя пользователя,nazwa użytkownika,kullanıcı adı,ім'я користувача,uživatelské jméno
+study.media_news,weather report,Wetterbericht,bulletin météo,parte meteorológico,bollettino meteo,boletim meteorológico,weerbericht,прогноз погоды,prognoza pogody,hava durumu raporu,прогноз погоди,předpověď počasí
+study.computing,website address,Webadresse,adresse du site,dirección web,indirizzo web,endereço do site,webadres,адрес сайта,adres strony,web adresi,адреса сайту,webová adresa
+study.media_news,newspaper stand,Zeitungskiosk,kiosque à journaux,quiosco de prensa,edicola,banca de jornal,krantenkiosk,газетный киоск,kiosk z gazetami,gazete bayii,газетний кіоск,novinový stánek
+study.business,agenda,Tagesordnung,ordre du jour,orden del día,ordine del giorno,pauta,agenda,повестка дня,porządek obrad,gündem,порядок денний,program jednání
+study.documents,agreement,Vereinbarung,accord,acuerdo,accordo,acordo,overeenkomst,соглашение,umowa,anlaşma,угода,dohoda
+study.documents,application letter,Bewerbungsschreiben,lettre de motivation,carta de solicitud,lettera di candidatura,carta de candidatura,sollicitatiebrief,заявление,list motywacyjny,başvuru mektubu,заява,motivační dopis
+study.documents,birth certificate,Geburtsurkunde,acte de naissance,partida de nacimiento,certificato di nascita,certidão de nascimento,geboorteakte,свидетельство о рождении,akt urodzenia,doğum belgesi,свідоцтво про народження,rodný list
+study.business,boss,Chef,patron,jefe,capo,chefe,baas,начальник,szef,patron,начальник,šéf
+study.business,branch office,Zweigstelle,succursale,sucursal,filiale,filial,filiaal,филиал,oddział,şube,філія,pobočka
+study.business,business card,Visitenkarte,carte de visite,tarjeta de visita,biglietto da visita,cartão de visita,visitekaartje,визитка,wizytówka,kartvizit,візитка,vizitka
+study.business,competitor,Konkurrent,concurrent,competidor,concorrente,concorrente,concurrent,конкурент,konkurent,rakip,конкурент,konkurent
+study.documents,driving licence,Führerschein,permis de conduire,permiso de conducir,patente di guida,carteira de habilitação,rijbewijs,водительское удостоверение,prawo jazdy,sürücü belgesi,водійське посвідчення,řidičský průkaz
+study.business,expense,Ausgabe,dépense,gasto,spesa,despesa,uitgave,расход,wydatek,gider,витрата,výdaj
+study.business,headquarters,Hauptsitz,siège social,sede central,sede centrale,sede,hoofdkantoor,штаб-квартира,siedziba główna,genel merkez,штаб-квартира,ústředí
+study.business,income,Einkommen,revenu,ingreso,reddito,renda,inkomen,доход,dochód,gelir,дохід,příjem
+study.business,job application,Bewerbung,candidature,solicitud de empleo,candidatura,candidatura a emprego,sollicitatie,заявка на работу,podanie o pracę,iş başvurusu,заява на роботу,žádost o práci
+study.business,loss,Verlust,perte,pérdida,perdita,perda,verlies,убыток,strata,zarar,збиток,ztráta
+study.documents,marriage certificate,Heiratsurkunde,acte de mariage,acta de matrimonio,certificato di matrimonio,certidão de casamento,huwelijksakte,свидетельство о браке,akt małżeństwa,evlilik belgesi,свідоцтво про шлюб,oddací list
+study.business,meeting,Besprechung,réunion,reunión,riunione,reunião,vergadering,совещание,spotkanie,toplantı,нарада,schůzka
+study.business,negotiation,Verhandlung,négociation,negociación,negoziazione,negociação,onderhandeling,переговоры,negocjacje,müzakere,переговори,vyjednávání
+study.documents,notary,Notar,notaire,notario,notaio,tabelião,notaris,нотариус,notariusz,noter,нотаріус,notář
+study.business,office,Büro,bureau,oficina,ufficio,escritório,kantoor,офис,biuro,ofis,офіс,kancelář
+study.documents,official letter,amtliches Schreiben,lettre officielle,carta oficial,lettera ufficiale,carta oficial,officiële brief,официальное письмо,pismo urzędowe,resmi yazı,офіційний лист,úřední dopis
+study.business,overtime,Überstunden,heures supplémentaires,horas extras,straordinario,horas extras,overwerk,сверхурочные,nadgodziny,fazla mesai,понаднормова робота,přesčas
+study.documents,passport photo,Passfoto,photo d'identité,foto de pasaporte,foto tessera,foto de passaporte,pasfoto,фото на паспорт,zdjęcie paszportowe,vesikalık fotoğraf,фото на паспорт,pasová fotografie
+study.documents,photocopy,Fotokopie,photocopie,fotocopia,fotocopia,fotocópia,fotokopie,ксерокопия,ksero,fotokopi,ксерокопія,fotokopie
+study.documents,place of birth,Geburtsort,lieu de naissance,lugar de nacimiento,luogo di nascita,local de nascimento,geboorteplaats,место рождения,miejsce urodzenia,doğum yeri,місце народження,místo narození
+study.business,presentation,Präsentation,présentation,presentación,presentazione,apresentação,presentatie,презентация,prezentacja,sunum,презентація,prezentace
+study.business,promotion,Beförderung,promotion,ascenso,promozione,promoção,promotie,повышение,awans,terfi,підвищення,povýšení
+study.business,resignation,Kündigung,démission,renuncia,dimissioni,demissão,ontslagname,увольнение по собственному желанию,rezygnacja,istifa,звільнення за власним бажанням,výpověď
+study.business,sales,Verkauf,ventes,ventas,vendite,vendas,verkoop,продажи,sprzedaż,satış,продаж,prodej
+study.business,shareholder,Aktionär,actionnaire,accionista,azionista,acionista,aandeelhouder,акционер,akcjonariusz,hissedar,акціонер,akcionář
+study.business,startup,Start-up,start-up,empresa emergente,startup,startup,startup,стартап,startup,girişim,стартап,startup
+study.business,supplier,Lieferant,fournisseur,proveedor,fornitore,fornecedor,leverancier,поставщик,dostawca,tedarikçi,постачальник,dodavatel
+study.business,vacancy,freie Stelle,poste vacant,vacante,posto vacante,vaga,vacature,вакансия,wakat,açık pozisyon,вакансія,volné místo
+study.documents,visa application,Visumantrag,demande de visa,solicitud de visado,richiesta di visto,pedido de visto,visumaanvraag,заявление на визу,wniosek wizowy,vize başvurusu,заява на візу,žádost o vízum
+study.business,work schedule,Arbeitsplan,horaire de travail,horario de trabajo,orario di lavoro,escala de trabalho,werkrooster,график работы,grafik pracy,çalışma programı,графік роботи,pracovní rozvrh
+study.documents,residence permit,Aufenthaltsgenehmigung,titre de séjour,permiso de residencia,permesso di soggiorno,autorização de residência,verblijfsvergunning,вид на жительство,zezwolenie na pobyt,oturma izni,посвідка на проживання,povolení k pobytu
+study.documents,ID number,Ausweisnummer,numéro d'identité,número de identificación,numero di documento,número de identidade,identiteitsnummer,номер удостоверения,numer dowodu,kimlik numarası,номер посвідчення,číslo dokladu
+study.phone_comm,area code,Vorwahl,indicatif régional,prefijo,prefisso,código de área,netnummer,телефонный код,numer kierunkowy,alan kodu,телефонний код,předvolba
+study.office_tech,binder,Ordner,classeur,carpeta,raccoglitore,pasta,ordner,папка-скоросшиватель,segregator,klasör,швидкозшивач,pořadač
+study.office_tech,conference call,Telefonkonferenz,conférence téléphonique,conferencia telefónica,teleconferenza,teleconferência,telefoonconferentie,телеконференция,telekonferencja,telekonferans,телеконференція,telefonická konference
+study.office_tech,desk calculator,Tischrechner,calculatrice de bureau,calculadora de escritorio,calcolatrice da tavolo,calculadora de mesa,bureaurekenmachine,настольный калькулятор,kalkulator biurkowy,masa hesap makinesi,настільний калькулятор,stolní kalkulačka
+study.office_tech,desk lamp,Schreibtischlampe,lampe de bureau,lámpara de escritorio,lampada da scrivania,luminária de mesa,bureaulamp,настольная лампа,lampka biurkowa,masa lambası,настільна лампа,stolní lampa
+study.phone_comm,emergency number,Notrufnummer,numéro d'urgence,número de emergencia,numero di emergenza,número de emergência,noodnummer,номер экстренной службы,numer alarmowy,acil durum numarası,номер екстреної служби,tísňové číslo
+study.phone_comm,emoji,Emoji,émoji,emoji,emoji,emoji,emoji,эмодзи,emotikona,emoji,емодзі,emoji
+study.phone_comm,group chat,Gruppenchat,discussion de groupe,chat de grupo,chat di gruppo,chat em grupo,groepschat,групповой чат,czat grupowy,grup sohbeti,груповий чат,skupinový chat
+study.office_tech,hole punch,Locher,perforatrice,perforadora,perforatore,furador,perforator,дырокол,dziurkacz,delgeç,діркопробивач,děrovač
+study.office_tech,ink cartridge,Tintenpatrone,cartouche d'encre,cartucho de tinta,cartuccia d'inchiostro,cartucho de tinta,inktcartridge,картридж,kartridż z tuszem,mürekkep kartuşu,картридж,inkoustová kazeta
+study.phone_comm,lock screen,Sperrbildschirm,écran de verrouillage,pantalla de bloqueo,schermata di blocco,tela de bloqueio,vergrendelscherm,экран блокировки,ekran blokady,kilit ekranı,екран блокування,zamykací obrazovka
+study.phone_comm,low battery,niedriger Akkustand,batterie faible,batería baja,batteria scarica,bateria fraca,batterij bijna leeg,низкий заряд,niski poziom baterii,düşük pil,низький заряд,slabá baterie
+study.phone_comm,missed call,verpasster Anruf,appel manqué,llamada perdida,chiamata persa,chamada perdida,gemiste oproep,пропущенный вызов,nieodebrane połączenie,cevapsız arama,пропущений дзвінок,zmeškaný hovor
+study.phone_comm,mobile data,mobile Daten,données mobiles,datos móviles,dati mobili,dados móveis,mobiele data,мобильный интернет,dane mobilne,mobil veri,мобільний інтернет,mobilní data
+study.office_tech,mouse pad,Mauspad,tapis de souris,alfombrilla de ratón,tappetino per mouse,mousepad,muismat,коврик для мыши,podkładka pod mysz,fare altlığı,килимок для миші,podložka pod myš
+study.phone_comm,mute,stummschalten,couper le son,silenciar,silenziare,silenciar,dempen,отключить звук,wyciszyć,sessize al,вимкнути звук,ztlumit
+study.phone_comm,no network,kein Netz,pas de réseau,sin red,nessuna rete,sem rede,geen netwerk,нет сети,brak sieci,ağ yok,немає мережі,žádná síť
+study.office_tech,paper tray,Papierfach,bac à papier,bandeja de papel,vassoio della carta,bandeja de papel,papierlade,лоток для бумаги,podajnik papieru,kağıt tepsisi,лоток для паперу,zásobník papíru
+study.phone_comm,phone screen,Handybildschirm,écran du téléphone,pantalla del teléfono,schermo del telefono,tela do celular,telefoonscherm,экран телефона,ekran telefonu,telefon ekranı,екран телефона,displej telefonu
+study.office_tech,power strip,Steckdosenleiste,multiprise,regleta,ciabatta elettrica,régua de energia,stekkerdoos,сетевой фильтр,listwa zasilająca,uzatma kablosu,подовжувач,prodlužovačka
+study.phone_comm,recharge,aufladen,recharger,recargar,ricaricare,recarregar,opladen,зарядить,naładować,şarj etmek,зарядити,nabít
+study.phone_comm,ringtone,Klingelton,sonnerie,tono de llamada,suoneria,toque,beltoon,рингтон,dzwonek,zil sesi,рінгтон,vyzváněcí tón
+study.office_tech,scanner,Scanner,scanner,escáner,scanner,scanner,scanner,сканер,skaner,tarayıcı,сканер,skener
+study.office_tech,shredder,Aktenvernichter,broyeur de papier,trituradora de papel,distruggidocumenti,fragmentadora,papierversnipperaar,шредер,niszczarka,kağıt öğütücü,шредер,skartovačka
+study.phone_comm,speaker phone,Freisprechfunktion,haut-parleur,altavoz,vivavoce,viva-voz,luidspreker,громкая связь,zestaw głośnomówiący,hoparlör,гучний зв'язок,hlasitý odposlech
+study.office_tech,sticky note,Haftnotiz,pense-bête adhésif,nota adhesiva,foglietto adesivo,nota adesiva,plakbriefje,стикер,karteczka samoprzylepna,yapışkanlı not,стікер,lepicí poznámka
+study.office_tech,video conference,Videokonferenz,visioconférence,videoconferencia,videoconferenza,videoconferência,videovergadering,видеоконференция,wideokonferencja,video konferans,відеоконференція,videokonference
+study.phone_comm,voice message,Sprachnachricht,message vocal,mensaje de voz,messaggio vocale,mensagem de voz,spraakbericht,голосовое сообщение,wiadomość głosowa,sesli mesaj,голосове повідомлення,hlasová zpráva
+study.phone_comm,volume,Lautstärke,volume,volumen,volume,volume,volume,громкость,głośność,ses düzeyi,гучність,hlasitost
+study.office_tech,whiteboard marker,Whiteboard-Marker,marqueur effaçable,rotulador de pizarra,pennarello per lavagna,marcador de quadro branco,whiteboardstift,маркер для доски,marker do tablicy,tahta kalemi,маркер для дошки,fix na tabuli
+study.phone_comm,dial,wählen,composer,marcar,comporre,discar,kiezen,набрать номер,wybierać numer,aramak,набрати номер,vytáčet
