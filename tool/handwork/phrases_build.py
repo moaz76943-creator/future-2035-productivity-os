@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Phrase batch builder. usage: phrases_build.py PACKS_DIR DATA_MODULE OUT_CSV
-DATA_MODULE has CODES, SCRIPT and T = {phrase section id: lines 'english=arabic|lang1|...|langN'}.
+DATA_MODULE has CODES, SCRIPT and T = {phrase section id: lines 'english=arabic|lang1|...|langN'} (the arabic column may be
+omitted when an earlier phrasesNN_data.py already has it).
 Every english text must be a phrase of tool/taxonomy/phrase_sections.json (section, level A1-C2 live there).
 Writes packs/hand/OUT_CSV (branch phrases.<section>, en, ar, <codes>) and dry-runs each language through hand.run's own
 checks, printing every rejected cell with its reason. Blank cell = skipped (not sure). Same en text in every language."""
@@ -14,12 +15,26 @@ import hand, quality, rules, purge
 P, MOD, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
 m = importlib.import_module(MOD)
 tree = json.load(open(R + '/tool/taxonomy/phrase_sections.json', encoding='utf-8'))
-where = {p['en']: (s['id'], p['level']) for g in tree['groups'] for s in g['sections'] for p in s['phrases'] if not p.get('keys')}
+where = {p['en']: (s['id'], p['level']) for g in tree['groups'] for s in g['sections'] for p in s['phrases'] if not [k for k in p.get('keys', []) if not k.startswith('phrases.')]}
+# Arabic meanings already written in earlier batches (lines of a later batch may omit the ar column)
+import glob
+AR = {}
+for f in sorted(glob.glob(HERE + '/phrases[0-9][0-9]_data.py')):
+    mod = importlib.import_module(os.path.basename(f)[:-3])
+    if mod is m:
+        continue
+    for blob in mod.T.values():
+        for line in blob.strip().split('\n'):
+            en0, rest0 = line.split('=', 1)
+            if len(rest0.split('|')) == len(mod.CODES) + 1:
+                AR.setdefault(en0, rest0.split('|')[0].strip())
 rows, bad, seen = [], [], set()
 for sec, blob in m.T.items():
     for line in blob.strip().split('\n'):
         en, rest = line.split('=', 1)
         w = [x.strip() for x in rest.split('|')]
+        if len(w) == len(m.CODES) and en in AR:
+            w = [AR[en]] + w
         if len(w) != len(m.CODES) + 1:
             bad.append(f'columns {len(w)} != {len(m.CODES) + 1}: {line}'); continue
         if en not in where or where[en][0] != sec:

@@ -47,3 +47,8 @@ No native review. Check first: `pt` neutral choices where Brazil and Portugal di
 `es` "Voy con retraso", "Me llevo muy bien" forms, `it` "Pronto, chi parla", `fr` "On s'entend très bien", "J'ai hâte", `nl` "Ik stuur je een berichtje", "Het doet het niet", `de` "Verzeihung, meine Aussprache ...".
 Left blank on purpose: pt (file, homework, appointment, call back, wifi password, forgot password, app, breakfast, shower, bus stop, train, menu, bag), es (stolen bag), de ("can I speak to").
 Masculine defaults for "I am tired/worried/nervous/sick/lost" in fr es it pt ar. Health phrases carry no allergy sentences (owner rule).
+
+## Phrases batch 3 (ru pl tr uk cs sv; greet, polite, shop, eat, travel)
+No native review. Check first: `pl` plural "Czy macie/możecie" in shops (avoids Pan/Pani on purpose), `pl` "Co ostatnio porabiasz", `cs` "Není to špatné", "Dovolte, abych se představil" (masculine),
+`tr` "Bana uymuyor", "Hesabı bölüşebilir miyiz", "Bu tren orada durur mu", "Olarak çalışıyorum" (open fragment), `sv` "Har ni" (plural you in shops), `uk` "Щасти" (good luck), `ru`/`uk` masculine forms
+for "I agree / I am not sure / I am lost / I would like a ..." and "Это получилось случайно" for "I did not mean to".

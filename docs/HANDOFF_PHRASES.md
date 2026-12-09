@@ -33,3 +33,6 @@ Same idea as the word sections: a few main groups, a few clear sections under ea
   less salt / no sugar / not too spicy please, water please, the bill please, I look forward to your reply, please accept my sincere thanks, if you do not mind,
   I would be grateful if you could, can I have, can I have it without, I like / I do not like (fragments), the battery is low, there is no signal.
 - Next: translate the same 328 phrases for the other level-A languages (ru pl tr uk cs sv ... ko ja bn hi fa ur zh th sr sl nb fil), then add new phrases to `phrase_spec.py` (about 1,200 more to reach ~40 per topic).
+- Batch 3 (`phrases_03.csv`, ru pl tr uk cs sv): the 157 phrases of batch 1, 1097 accepted cells. Builder now takes lines without the Arabic column (it reuses `phrases01/02_data.py`)
+  and keeps working after the phrase concepts land in content-packs (do not rerun `phrase_build.py <packs>` for batches: it would add `keys`; the builder tolerates `phrases.*` keys anyway).
+  Blank on purpose: tr "I am from", "I live in". Next: the 171 phrases of batch 2 for ru pl tr uk cs sv.
