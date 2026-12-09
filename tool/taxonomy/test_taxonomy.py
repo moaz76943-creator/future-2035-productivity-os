@@ -83,7 +83,7 @@ class TaxonomyTest(unittest.TestCase):
     def test_remap_and_old_leaf_ids(self):
         self.assertEqual(remap('home.kitchen.bowl'), 'home.kitchen.bowl')
         self.assertEqual(remap('life.body_health.heart'), 'body.body.heart')
-        self.assertEqual(remap('study.core_verbs.new_unlisted_verb'), 'language.verbs_work.new_unlisted_verb')
+        self.assertEqual(remap('study.core_verbs.new_unlisted_verb'), 'verbs.verbs_work.new_unlisted_verb')
         self.assertEqual(remap('study_and_work.career_and_travel.x'), 'study_and_work.career_and_travel.x')
         self.assertEqual(ALIAS['leaves']['bathroom'], 'bedroom_bath')
         self.assertEqual(ALIAS['leaves']['kitchen_dishes'], 'kitchen')

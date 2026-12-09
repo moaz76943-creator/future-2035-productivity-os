@@ -24,3 +24,17 @@ def split_pack(items, keys):
         return v if isinstance(v, str) else ' '.join(x for x in v.values() if isinstance(x, str)) if isinstance(v, dict) else ''
     bad = [k for k, v in items.items() if k in keys or rules.finance_term(text(v))]
     return {k: items.pop(k) for k in bad}
+
+
+def hand_removals(src):
+    """packs/hand/remove.csv (lang,branch,en,reason): cells a review found wrong. -> {lang: {key}}.
+    The words go to packs/quarantine like every other removal; nothing is lost."""
+    import csv, glob, os
+    from hand import concept_id
+    out = {}
+    for path in glob.glob(os.path.join(src, 'packs', 'hand', 'remove*.csv')):
+        with open(path, encoding='utf-8', newline='') as f:
+            for r in csv.DictReader(f):
+                if r.get('lang') and r.get('branch') and r.get('en'):
+                    out.setdefault(r['lang'], set()).add(f"{r['branch']}.{concept_id(r['en'])}")
+    return out

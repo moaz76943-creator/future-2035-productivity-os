@@ -2,7 +2,7 @@
 
 All hand batches (core_25 to core_35) were written without a native reviewer. Please check, in this order:
 
-- `tr` `lest` (links_logic) was written as "... diye" (a construction, not one word); replace or remove it.
+- (removed 2026-12-09, see docs/CLEANUP_REPORT.md) `tr` lest, `el` restless, the whole `sw` "mwenye ..." set, `si` batches 47-49.
 - `el` `restless` (feelings) may contain a Latin letter in the first character; re-type it in Greek.
 - Compound or sense-dependent cells: `de` "Prototyp bauen", `pt` "fazer brainstorming", `nl` "prototype maken", `sk` "oddaný" for committed, `ru` "преданный делу" for committed.
 - Languages not trusted without a reviewer and left untouched: bo, ug, dv, ff, gn, hmn, haw, ckb, as, fo and the other rare non-UI packs.
