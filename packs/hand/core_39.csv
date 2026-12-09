@@ -1,0 +1,137 @@
+branch,en,lt,lv,et,is,sq,mk
+world.directions,flank,šonas,sāns,külg,hlið,krah,бок
+world.directions,zenith,zenitas,zenīts,seniit,hápunktur,zenit,зенит
+world.directions,aligned,sulygiuotas,izlīdzināts,joondatud,samræmdur,i rreshtuar,порамнет
+world.directions,lateral,šoninis,sānu,külgmine,hliðlægur,anësor,страничен
+world.directions,outward,į išorę,uz āru,väljapoole,út á við,nga jashtë,нанадвор
+world.directions,spatial,erdvinis,telpisks,ruumiline,rúmlegur,hapësinor,просторен
+world.directions,adjacent,gretimas,blakus esošs,kõrvalolev,aðliggjandi,ngjitur,соседен
+world.directions,latitude,platuma,ģeogrāfiskā platums,laiuskraad,breiddargráða,gjerësi gjeografike,географска ширина
+world.directions,vertical,vertikalus,vertikāls,vertikaalne,lóðréttur,vertikal,вертикален
+world.directions,vicinity,apylinkė,apkārtne,ümbrus,nágrenni,afërsi,околина
+world.directions,longitude,ilguma,ģeogrāfiskā garums,pikkuskraad,lengdargráða,gjatësi gjeografike,географска должина
+world.directions,perimeter,perimetras,perimetrs,ümbermõõt,ummál,perimetër,периметар
+world.directions,periphery,periferija,perifērija,äärealad,jaðar,periferi,периферија
+world.directions,proximity,artumas,tuvums,lähedus,nálægð,afërsi,близина
+world.directions,concentric,koncentrinis,koncentrisks,kontsentriline,sammiðja,koncentrik,концентричен
+world.directions,foreground,priekinis planas,priekšplāns,esiplaan,forgrunnur,plan i parë,преден план
+world.directions,horizontal,horizontalus,horizontāls,horisontaalne,láréttur,horizontal,хоризонтален
+world.directions,coordinates,koordinatės,koordinātas,koordinaadid,hnit,koordinata,координати
+world.directions,orientation,orientacija,orientācija,orientatsioon,stefna,orientim,ориентација
+world.directions,perpendicular,statmenas,perpendikulārs,püstloodne,hornréttur,pingul,нормален
+world.directions,northeast,šiaurės rytai,ziemeļaustrumi,kirdeosa,norðaustur,verilindje,североисток
+world.directions,southwest,pietvakariai,dienvidrietumi,edela,suðvestur,jugperëndim,југозапад
+world.directions,how far,kaip toli,cik tālu,kui kaugel,hversu langt,sa larg,колку далеку
+world.directions,behind you,už jūsų,aiz jums,teie selja taga,fyrir aftan þig,pas jush,зад вас
+world.directions,walking distance,pėsčiomis pasiekiamas atstumas,gājiena attālums,jalutuskäigu kaugusel,göngufæri,distancë këmbë,на пешачко растојание
+world.directions,cardinal directions,pasaulio šalys,debespuses,ilmakaared,höfuðáttir,pikat kardinale,страни на светот
+world.directions,on the left,kairėje,pa kreisi,vasakul,til vinstri,në të majtë,лево
+world.directions,on the right,dešinėje,pa labi,paremal,til hægri,në të djathtë,десно
+world.directions,at the corner,kampe,stūrī,nurgal,á horninu,në qoshe,на аголот
+world.directions,follow the road,sekite keliu,sekojiet ceļam,järgi teed,fylgdu veginum,ndiq rrugën,следете го патот
+world.directions,midway,pusiaukelėje,pusceļā,poolel teel,miðja vegu,në gjysmë të rrugës,на половина пат
+world.directions,margin,paraštė,mala,veeris,spássía,margjinë,маргина
+world.directions,heading,kryptis,virziens,suund,stefna,drejtim,насока
+world.directions,linear,linijinis,lineārs,lineaarne,línulegur,linear,линеарен
+world.directions,vector,vektorius,vektors,vektor,vigur,vektor,вектор
+world.directions,adjoining,besiribojantis,piegulošs,piirnev,samliggjandi,ngjitur,соседен
+world.directions,intersecting,susikertantis,krustojošs,ristuv,sker,prerës,што се сечат
+world.directions,north side,šiaurinė pusė,ziemeļu puse,põhjapool,norðurhlið,ana veriore,северна страна
+world.directions,opposite side,priešinga pusė,pretējā puse,vastaskülg,andstæð hlið,ana e kundërt,спротивна страна
+life.clothing,cape,apsiaustas,apmetnis,keep,skikkja,pelerinë,пелерина
+life.clothing,cloak,apsiaustas,apmetnis,keep,skikkja,mantel,плашт
+life.clothing,smock,darbo švarkas,darba virsvalks,kitel,vinnusloppur,përparëse,кецеља
+life.clothing,tunic,tunika,tunika,tuunika,kyrtill,tunikë,туника
+life.clothing,blazer,švarkas,žakete,pintsak,jakkaföt,bleiser,сако
+life.clothing,hoodie,džemperis su gobtuvu,jaka ar kapuci,kapuutsiga dressipluus,hettupeysa,bluzë me kapuç,дуксер со качулка
+life.clothing,kaftan,kaftanas,kaftāns,kaftan,kaftan,kaftan,кафтан
+life.clothing,kimono,kimono,kimono,kimono,kimono,kimono,кимоно
+life.clothing,poncho,pončas,pončo,pontšo,poncho,poncho,пончо
+life.clothing,sarong,sarongas,sarongs,sarong,sarong,sarong,саронг
+life.clothing,apparel,apranga,apģērbs,rõivad,fatnaður,veshje,облека
+life.clothing,bandana,bandana,bandana,bandana,bandana,bandanë,бандана
+life.clothing,garment,drabužis,apģērba gabals,rõivaese,flík,veshje,облека
+life.clothing,cardigan,kardiganas,kardigāns,kardigan,prjónapeysa,kardigan,кардиган
+life.clothing,headband,galvajuostė,galvas lente,peapael,höfuðband,shirit koke,трака за глава
+life.clothing,jumpsuit,kombinezonas,kombinezons,kombinesoon,samfestingur,kombinezon,комбинезон
+life.clothing,overalls,kombinezonas,darba kombinezons,tööoverall,vinnugalli,tuta,комбинезон
+life.clothing,overcoat,paltas,mētelis,mantel,yfirhöfn,pallto,мантил
+life.clothing,sportswear,sportinė apranga,sporta apģērbs,spordirõivad,íþróttafatnaður,veshje sportive,спортска облека
+life.clothing,sweatpants,sportinės kelnės,sporta bikses,dressipüksid,æfingabuxur,pantallona sportive,тренерка
+life.clothing,windbreaker,vėjinė striukė,vējjaka,tuulekaitsejope,vindjakki,xhaketë kundër erës,ветровка
+life.clothing,trench coat,lietpaltis,apmetnis,trenchcoat,rykfrakki,pallto shiu,мантил
+life.clothing,vest,liemenė,veste,vest,vesti,jelek,елек
+life.clothing,jeans,džinsai,džinsi,teksad,gallabuxur,xhinse,фармерки
+life.clothing,shawl,šalis,šalle,sall,sjal,shall,шал
+life.clothing,fabric,audinys,audums,kangas,efni,pëlhurë,ткаенина
+life.clothing,shorts,šortai,šorti,lühikesed püksid,stuttbuxur,pantallona të shkurtra,шорцеви
+life.clothing,t-shirt,marškinėliai,T-krekls,t-särk,stuttermabolur,bluzë me mëngë të shkurtra,маица
+life.clothing,tracksuit,sportinis kostiumas,sporta tērps,dressid,íþróttagalli,tuta sportive,тренерка
+life.clothing,undershirt,apatiniai marškinėliai,apakšmētelis,alussärk,nærbolur,nënkomizë,поткошула
+life.clothing,handkerchief,nosinė,kabatlakats,taskurätik,vasaklútur,shami,марамче
+life.clothing,bow tie,peteliškė,tauriņš,kikilips,slaufa,papion,папионка
+life.clothing,flip flops,šlepetės,iešļūcenes,plätud,flipp-flopp,japanka,влечки
+life.clothing,knitwear,trikotažas,trikotāža,kudumid,prjónaföt,veshje të thurura,плетенки
+life.clothing,rainwear,lietaus apranga,lietus apģērbs,vihmarõivad,regnföt,veshje shiu,облека за дожд
+life.clothing,workwear,darbo apranga,darba apģērbs,töörõivad,vinnuföt,veshje pune,работна облека
+life.clothing,outerwear,viršutiniai drabužiai,virsdrēbes,ülerõivad,yfirfatnaður,veshje e jashtme,горна облека
+life.clothing,headwear,galvos apdangalai,galvassegas,peakatted,höfuðfatnaður,veshje koke,капи
+life.clothing,fleece jacket,flisinė striukė,flīsa jaka,fliisjope,flíspeysa,xhaketë me push,флис јакна
+life.clothing,track pants,sportinės kelnės,sporta bikses,dressipüksid,æfingabuxur,pantallona sportive,
+life.clothing,anorak,anorakas,anorāks,anorakk,anorakkur,anorak,анорак
+life.clothing,joggers,bėgimo kelnės,skriešanas bikses,jooksupüksid,hlaupabuxur,pantallona vrapimi,џогери
+life.clothing,overalls,kombinezonas,darba kombinezons,tööoverall,vinnugalli,tuta,комбинезон
+life.clothing,poncho,pončas,pončo,pontšo,poncho,poncho,пончо
+life.clothing,stole,šalis,stola,stoola,stóla,stolë,штола
+life.clothing,attire,apranga,ģērbs,riietus,klæðnaður,veshje,облека
+life.clothing,coveralls,kombinezonas,virsvalks,kombinesoon,samfestingur,tuta pune,работен комбинезон
+life.clothing,activewear,sportinė apranga,aktīvā apģērba,spordirõivad,íþróttaföt,veshje sportive,спортска облека
+life.clothing,neckerchief,kaklaskarė,kakla lakats,kaelarätik,hálsklútur,shami qafe,шамија
+life.clothing,duffel coat,dufelio paltas,dafelmētelis,dafelmantel,dúffeljakki,pallto duffel,дафл мантил
+home.colors,tan,rusvas,iededzis,päevitunud,sólbrúnn,,
+home.colors,cyan,žydras,ciāns,tsüaan,blágrænn,cian,цијан
+home.colors,cream,kreminis,krēmkrāsa,kreem,rjómalitaður,krem,крем
+home.colors,khaki,chaki,haki,khaki,kakí,kaki,каки
+home.colors,lemon,citrininis,citronkrāsa,sidrunkollane,sítrónugulur,limon,лимонски
+home.colors,pearl,perlinis,pērļu,pärlivalge,perlugrár,perla,бисерна
+home.colors,violet,violetinis,violets,violetne,fjólublár,vjollcë,виолетова
+home.colors,magenta,purpurinė,fuksīns,magenta,magenta,magenta,магента
+home.colors,platinum,platininis,platīna,plaatina,platínulitaður,platin,платина
+home.colors,ivory,dramblio kaulo,ziloņkaula,elevandiluu,fílabeinshvítur,fildisht,слонова коска
+home.colors,lime,laimo,laima,laim,lime,lime,лајм
+home.colors,onyx,oniksas,oniks,oonüks,ónyx,oniks,оникс
+home.colors,cream,kreminis,krēmkrāsa,kreem,rjómalitaður,krem,крем
+home.colors,jade,nefritas,nefrīts,nefriit,jaði,jade,жад
+home.colors,moss,samanų,sūnu,sammalroheline,mosagrænn,myshk,мов
+home.colors,azure,žydras,debeszils,asuur,himinblár,blu qielli,лазурна
+home.colors,coral,koralų,koraļļu,korall,kóralrauður,koral,коралова
+home.colors,lilac,alyvinis,ceriņkrāsa,lilla,ljósfjólublár,jargavan,јоргованова
+home.colors,mauve,šviesiai violetinis,gaiši violets,heleliilla,ljósrauðfjólublár,ngjyrë jargavani,светловиолетова
+home.colors,ochre,ochra,okers,oker,okkurgulur,okër,окер
+home.colors,sepia,sepija,sēpija,seepia,sepía,sepia,сепија
+home.colors,slate,šiferio pilka,šīfera pelēks,kiltkivihall,steingrár,ardhezë,шкрилест
+home.colors,wheat,kviečių,kviešu,nisukuldne,hveitilitaður,gruri,пченична
+home.colors,auburn,kaštoninė,kastaņbrūns,punakaspruun,rauðbrúnn,kafe e kuqërremtë,костенлива
+home.colors,cobalt,kobaltas,kobalta,koobalt,kóbaltblár,kobalt,кобалт
+home.colors,garnet,granatas,granāts,graanat,granatrauður,granat,гранат
+home.colors,apricot,abrikosų,aprikožu,aprikoosivärv,apríkósulitaður,kajsi,кајсија
+home.colors,fuchsia,fuksija,fuksija,fuksia,fúksíubleikur,fuksia,фуксија
+home.colors,saffron,šafrano,safrāna,safran,saffranlitaður,shafran,шафран
+home.colors,charcoal,anglies,ogļu,süsi,kolsvartur,qymyr,јаглен
+home.colors,chestnut,kaštoninis,kastaņu,kastan,kastaníubrúnn,gështenjë,костен
+home.colors,cinnamon,cinamono,kanēļu,kaneel,kanilbrúnn,kanellë,цимет
+home.colors,aquamarine,akvamarinas,akvamarīns,akvamariin,sjávarblár,akuamarin,аквамарин
+home.colors,periwinkle,žilvitinė,pervinka,kuuseriskas,fjólublá-bláleitur,vinka,светлосино-виолетова
+home.colors,steel,plieno,tērauda,teras,stállitaður,çelik,челик
+home.colors,fawn,gelsvai ruda,dzeltenbrūns,helepruun,ljósbrúnn,kafe e çelët,светлокафеава
+home.colors,umber,umbra,umbra,umber,umbra,umbra,умбра
+home.colors,wheat,kviečių,kviešu,nisukuldne,hveitilitaður,gruri,пченична
+home.colors,sienna,siena,sjēna,sienna,sienna,siena,сиена
+home.colors,carmine,karminas,karmīns,karmiin,karmín,karmin,кармин
+home.colors,russet,rusvai raudona,sarkanbrūns,punakaspruun,rauðbrúnn,,црвеникаво-кафеава
+home.colors,cerulean,žydrynė,debeszils,taevasinine,himinblár,blu qielli,небесносина
+home.colors,chartreuse,šartriuzas,šartrēzs,šartreuse,chartreuse,shartroz,шартрез
+home.colors,cornflower,rugiagėlių mėlyna,rudzupuķu zila,rukkilillesinine,kornblár,blu lule misri,метличесто сина
+home.colors,vermilion,cinoberis,cinobrs,sinoober,sinnoberrauður,cinabër,цинобер
+home.colors,ultramarine,ultramarinas,ultramarīns,ultramariin,ultramarín,ultramarin,ултрамарин
+home.colors,malachite,malachitas,malahīts,malahhiit,malakít,malakit,малахит
