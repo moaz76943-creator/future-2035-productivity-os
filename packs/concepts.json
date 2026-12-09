@@ -3886,6 +3886,11 @@
   }
  },
  "home.living": {
+  "accent_chair": {
+   "emoji": "🪑",
+   "en": "accent chair",
+   "note": "decorative chair used as a focal point"
+  },
   "accent_wall": {
    "emoji": "🎨",
    "en": "accent wall",
@@ -3914,10 +3919,25 @@
    "en": "balcony",
    "note": ""
   },
+  "bay_window": {
+   "emoji": "🪟",
+   "en": "bay window",
+   "note": "window projecting outward from a wall"
+  },
+  "bean_bag_chair": {
+   "emoji": "🪑",
+   "en": "bean bag chair",
+   "note": "soft seat filled with small pellets"
+  },
   "bench": {
    "emoji": "🪑",
    "en": "bench",
    "note": "long seat for multiple people"
+  },
+  "blackout_curtain": {
+   "emoji": "🪟",
+   "en": "blackout curtain",
+   "note": "thick curtain that blocks most light"
   },
   "blinds": {
    "ar": "ستائر شرائح",
@@ -3988,11 +4008,21 @@
    "en": "curtain",
    "note": ""
   },
+  "curtain_rod": {
+   "emoji": "🪟",
+   "en": "curtain rod",
+   "note": "rod for hanging curtains above a window"
+  },
   "cushion": {
    "ar": "وسادة أريكة",
    "emoji": "",
    "en": "cushion",
    "note": ""
+  },
+  "daybed": {
+   "emoji": "🛏️",
+   "en": "daybed",
+   "note": "sofa-like bed for sitting and sleeping"
   },
   "display_cabinet": {
    "emoji": "🗄️",
@@ -4010,6 +4040,11 @@
    "emoji": "",
    "en": "doorknob",
    "note": ""
+  },
+  "electric_fireplace": {
+   "emoji": "🔥",
+   "en": "electric fireplace",
+   "note": "fireplace with an electric heater and flame effect"
   },
   "entertainment_center": {
    "emoji": "📺",
@@ -4045,6 +4080,11 @@
    "en": "floor mat",
    "note": ""
   },
+  "floor_mirror": {
+   "emoji": "🪞",
+   "en": "floor mirror",
+   "note": "large mirror standing on the floor"
+  },
   "footstool": {
    "ar": "مسند قدمين",
    "emoji": "",
@@ -4056,6 +4096,16 @@
    "emoji": "",
    "en": "hallway",
    "note": ""
+  },
+  "hardwood_floor": {
+   "emoji": "🪵",
+   "en": "hardwood floor",
+   "note": "floor made of solid wood planks"
+  },
+  "hearth": {
+   "emoji": "🔥",
+   "en": "hearth",
+   "note": "floor area in front of a fireplace"
   },
   "indoor_plant": {
    "ar": "نبات داخلي",
@@ -4069,6 +4119,11 @@
    "en": "key",
    "note": ""
   },
+  "ladder_shelf": {
+   "emoji": "🪜",
+   "en": "ladder shelf",
+   "note": "leaning shelf unit shaped like a ladder"
+  },
   "living_room": {
    "ar": "غرفة معيشة",
    "emoji": "",
@@ -4081,16 +4136,31 @@
    "en": "lock",
    "note": ""
   },
+  "log_basket": {
+   "emoji": "🪵",
+   "en": "log basket",
+   "note": "basket for holding firewood logs"
+  },
   "magazine_rack": {
    "ar": "حامل مجلات",
    "emoji": "",
    "en": "magazine rack",
    "note": ""
   },
+  "mantelpiece": {
+   "emoji": "🔥",
+   "en": "mantelpiece",
+   "note": "decorative frame around a fireplace opening"
+  },
   "media_console": {
    "emoji": "📺",
    "en": "media console",
    "note": "low cabinet for electronics and storage"
+  },
+  "modular_sofa": {
+   "emoji": "🛋️",
+   "en": "modular sofa",
+   "note": "sofa made of separate movable sections"
   },
   "newspaper_rack": {
    "ar": "حامل جرائد",
@@ -4102,6 +4172,21 @@
    "emoji": "🪑",
    "en": "ottoman",
    "note": "upholstered footrest or low seat"
+  },
+  "parquet_flooring": {
+   "emoji": "🪵",
+   "en": "parquet flooring",
+   "note": "flooring with small wood blocks in patterns"
+  },
+  "pendant_light": {
+   "emoji": "💡",
+   "en": "pendant light",
+   "note": "light hanging from the ceiling on a cord"
+  },
+  "pocket_door": {
+   "emoji": "🚪",
+   "en": "pocket door",
+   "note": "door that slides into a wall cavity"
   },
   "power_outlet": {
    "emoji": "🔌",
@@ -4118,6 +4203,11 @@
    "en": "recliner",
    "note": "chair with adjustable back and footrest"
   },
+  "rocking_chair": {
+   "emoji": "🪑",
+   "en": "rocking chair",
+   "note": "chair with curved runners that rocks"
+  },
   "rug": {
    "ar": "بساط صغير",
    "emoji": "",
@@ -4128,6 +4218,11 @@
    "emoji": "🛋️",
    "en": "sectional",
    "note": "modular sofa with multiple pieces"
+  },
+  "settee": {
+   "emoji": "🛋️",
+   "en": "settee",
+   "note": "small sofa for two people"
   },
   "shelf": {
    "ar": "رف",
@@ -4140,6 +4235,21 @@
    "emoji": "",
    "en": "sitting area",
    "note": ""
+  },
+  "skylight": {
+   "emoji": "🪟",
+   "en": "skylight",
+   "note": "window set into a sloped roof or ceiling"
+  },
+  "sleeper_sofa": {
+   "emoji": "🛋️",
+   "en": "sleeper sofa",
+   "note": "sofa that folds out into a bed"
+  },
+  "sliding_door": {
+   "emoji": "🚪",
+   "en": "sliding door",
+   "note": "door that slides sideways to open"
   },
   "slipcover": {
    "emoji": "🛋️",
@@ -4164,6 +4274,11 @@
    "en": "stairs",
    "note": ""
   },
+  "storage_basket": {
+   "emoji": "🧺",
+   "en": "storage basket",
+   "note": "basket for holding blankets or other items"
+  },
   "table": {
    "ar": "طاولة",
    "emoji": "",
@@ -4174,6 +4289,11 @@
    "emoji": "💡",
    "en": "table lamp",
    "note": "small lamp for side or console tables"
+  },
+  "television": {
+   "emoji": "📺",
+   "en": "television",
+   "note": "screen for watching programs in the room"
   },
   "throw_blanket": {
    "emoji": "🛋️",
@@ -4223,6 +4343,11 @@
    "en": "wall paint",
    "note": ""
   },
+  "wall_sconce": {
+   "emoji": "💡",
+   "en": "wall sconce",
+   "note": "light fixture mounted on a wall"
+  },
   "window": {
    "ar": "نافذة",
    "emoji": "",
@@ -4233,6 +4358,11 @@
    "emoji": "🪟",
    "en": "window seat",
    "note": "built-in bench beneath a window"
+  },
+  "wingback_chair": {
+   "emoji": "🪑",
+   "en": "wingback chair",
+   "note": "armchair with a high back and side wings"
   }
  },
  "home.tools_repair": {
