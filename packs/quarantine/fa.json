@@ -1,12 +1,25 @@
 {
  "home.appliances.fa_0863_a2": "لامپ کم مصرف",
+ "home.bedding_laundry.prayer_mat": "جانماز",
+ "home.house_rooms.prayer_room": "اتاق نماز",
+ "life.meat_fish.halal_meat": "گوشت حلال",
  "life.shopping.credit_card": "کارت اعتباری",
+ "study.calendar.eid": "عید",
+ "study.calendar.eid_al_adha": "عید قربان",
+ "study.calendar.eid_al_fitr": "عید فطر",
+ "study.calendar.ramadan": "رمضان",
+ "study.subjects.religion": "دین",
+ "study.verbs_daily.pray": "نماز خواندن",
  "v_fa_01545": "دستور مصرف دارو",
  "v_fa_01900": {
   "reason": "repeated word (degenerate text)",
   "word": "کوله پشتی پشتی مدرسه"
  },
+ "v_fa_01994": "مسجد محله شهری",
  "v_fa_02083": "لامپ کم مصرف ال ای دی",
  "v_fa_02379": "دستور مصرف دارو جدید",
- "world.buildings_places.bank": "بانک"
+ "world.buildings_places.bank": "بانک",
+ "world.buildings_places.mosque": "مسجد",
+ "world.city_directions.fa_0579": "مسجد",
+ "world.city_directions.fa_1396_a1": "مسجد محله"
 }

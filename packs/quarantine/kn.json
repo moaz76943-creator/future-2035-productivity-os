@@ -1,4 +1,5 @@
 {
+ "home.bedding_laundry.prayer_mat": "ನಮಾಜ್ ಚಾಪೆ",
  "home.colors.aquamarine": "ಅಕ್ವಾಮರೀನ್",
  "home.colors.auburn": "ಕೆಂಗಂದು",
  "home.colors.beige": {
@@ -102,6 +103,7 @@
   "word": "Были"
  },
  "home.electronics.power_bank": "ಪವರ್ ಬ್ಯಾಂಕ್",
+ "home.house_rooms.prayer_room": "ಪ್ರಾರ್ಥನಾ ಕೋಣೆ",
  "home.kitchen.bowl": {
   "reason": "not in Knda script",
   "word": "Гинде"
@@ -187,12 +189,15 @@
   "reason": "not in Knda script",
   "word": "గొడుగు"
  },
+ "life.meat_fish.halal_meat": "ಹಲಾಲ್ ಮಾಂಸ",
  "life.produce.fig": {
   "reason": "not in Knda script",
   "word": "अंजीर"
  },
  "life.shopping.credit_card": "ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್",
+ "study.calendar.eid": "ಈದ್",
  "study.calendar.equinox": "ವಿಷುವತ್",
+ "study.calendar.ramadan": "ರಂಜಾನ್",
  "study.calendar.solstice": "ಅಯನ ಸಂಕ್ರಾಂತಿ",
  "study.core_verbs.analyze": {
   "reason": "not in Knda script",
@@ -227,11 +232,13 @@
   "reason": "not in Knda script",
   "word": "ఇమెయిల్"
  },
+ "study.verbs_daily.pray": "ಪ್ರಾರ್ಥಿಸುವುದು",
  "world.animals_plants.falcon": {
   "reason": "not in Knda script",
   "word": "lGಗಿ"
  },
  "world.buildings_places.bank": "ಬ್ಯಾಂಕ್",
+ "world.buildings_places.mosque": "ಮಸೀದಿ",
  "world.directions.concentric": "ಏಕಕೇಂದ್ರಿತ",
  "world.directions.intersecting": "ಛೇದಿಸುವ",
  "world.directions.latitude": "ಅಕ್ಷಾಂಶ",
