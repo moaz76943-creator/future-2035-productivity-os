@@ -116,3 +116,8 @@ No native review. Check first: `hu` "Ebben az ügyben hívom", "Később kitiszt
 - Only phrases I am certain of; stems with "…" and "I am from/live in" are NOT included (postpositional word order). Blank: "and you" for ta te ml kn.
 - Honorific/plural address (ta நீங்கள், te మీరు, ml നിങ്ങൾ, kn ನೀವು, mr तुम्ही, gu તમે); mr/gu first-person verbs only where there is no gender marking. No ZWNJ-containing cells (passport written without it).
 - Greeting-style wishes (शुभेच्छा / શુભકામના / శుభాకాంక్షలు ...) are secular wish words; a native should still confirm none reads as a blessing formula. Not natively reviewed.
+
+## Phrases batch 17 (Tier B: pa ne sw af gl eu bs mn ky — 63 short common phrases only)
+- Blank on purpose: pa "I speak a little" and "I cannot come" (gendered verbs), eu "can you help me" (unsure of the polite form). pa "may I come in" uses a neutral subjunctive.
+- sw "Ina pilipili" for "is it spicy"; af first/second person informal (jy); gl formal "vostede/Como se chama" in service phrases, informal elsewhere; bs uses "doktor" (Bosnian) and ijekavian forms; mn and ky formal address (Та / Сиз).
+- Religious-root words avoided where an alternative exists (ky "Бул менин катам" instead of күнөө; pa "ਵਧਾਈਆਂ" instead of ਮੁਬਾਰਕ). "рахмат/shukrani/ਧੰਨਵਾਦ" are the everyday words for thanks. Not natively reviewed.

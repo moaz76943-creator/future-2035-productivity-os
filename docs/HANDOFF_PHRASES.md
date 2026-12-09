@@ -53,3 +53,4 @@ Batch 13: zh_Hant generated from zh (OpenCC s2twp), 326 cells accepted.
 Batch 14 (Tier B): lt lv et is sq mk, 76 short common phrases, 530 cells accepted.
 Batch 15 (Tier B): be hy ka az kk uz, 76 short common phrases, 521 cells accepted.
 Batch 16 (Tier B): ta te ml kn mr gu, 63 short common phrases, 437 cells accepted.
+Batch 17 (Tier B): pa ne sw af gl eu bs mn ky, 63 short common phrases, 627 cells accepted.
