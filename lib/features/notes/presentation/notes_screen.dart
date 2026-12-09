@@ -52,7 +52,14 @@ IconData _viewIcon(NotesView v) => switch (v) {
 
 int _previewLines(NoteRow n) {
   final len = n.body.length;
-  if (len < 80) return 3;
-  if (len < 300) return 5;
-  return 8;
+  // Base lines on design-system line-height tokens so scaling works.
+  // Minimum 3 lines ensures the first line (title/first sentence) is always visible
+  // for the "first line bold" treatment in the card.
+  if (len < 120) return 3;
+  if (len < 400) return 5;
+  return 7;
 }
+
+/// Number of lines reserved for the prominent first line in the card.
+/// The card widget should render this line with weight.bold and larger size.
+const int kNoteFirstLineEmphasis = 1;
