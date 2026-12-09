@@ -111,3 +111,8 @@ No native review. Check first: `hu` "Ebben az ügyben hívom", "Később kitiszt
 - Stems with "…" ("I am from", "I live in") only for be; blank for hy ka az kk uz (agglutinative word order). Blank: be "I did not mean to" (gender).
 - Religious-root words avoided on purpose: az "təqsir" (not günah), az "Ad günün təbrik olsun" (not mübarək), hy "Իմ սխալն է" (not մեղք). "rahmat/рахмет" (kk, uz) is the ordinary word for thanks and kept.
 - be "міліцыю" for police is the Belarusian official term; hy/ka sentence-final question marks omitted (Armenian ՞ mark) — add native punctuation on review. uz uses the Latin script with the apostrophe (o', g'). Not natively reviewed.
+
+## Phrases batch 16 (Tier B: ta te ml kn mr gu — 63 short common phrases only)
+- Only phrases I am certain of; stems with "…" and "I am from/live in" are NOT included (postpositional word order). Blank: "and you" for ta te ml kn.
+- Honorific/plural address (ta நீங்கள், te మీరు, ml നിങ്ങൾ, kn ನೀವು, mr तुम्ही, gu તમે); mr/gu first-person verbs only where there is no gender marking. No ZWNJ-containing cells (passport written without it).
+- Greeting-style wishes (शुभेच्छा / શુભકામના / శుభాకాంక్షలు ...) are secular wish words; a native should still confirm none reads as a blessing formula. Not natively reviewed.
