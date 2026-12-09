@@ -1,4 +1,5 @@
 {
+ "home.bedding_laundry.prayer_mat": "നമസ്കാര പായ",
  "home.colors.aquamarine": "അക്വാമറൈൻ",
  "home.colors.auburn": "ചെമ്പൻ",
  "home.colors.garnet": "മാണിക്യച്ചുവപ്പ്",
@@ -15,6 +16,7 @@
  "home.colors.umber": "അംബർ",
  "home.colors.vermilion": "സിന്ദൂരം",
  "home.electronics.power_bank": "പവർ ബാങ്ക്",
+ "home.house_rooms.prayer_room": "പ്രാർത്ഥനാ മുറി",
  "home.kitchen.tongs": {
   "reason": "not in Mlym script",
   "word": "ચીણूकੋల്"
@@ -24,8 +26,11 @@
  "life.clothing.kurta": "കുർത്ത",
  "life.clothing.poncho": "പോഞ്ചോ",
  "life.clothing.saree": "സാരി",
+ "life.meat_fish.halal_meat": "ഹലാൽ ഇറച്ചി",
  "life.shopping.credit_card": "ക്രെഡിറ്റ് കാർഡ്",
+ "study.calendar.eid": "പെരുന്നാൾ",
  "study.calendar.equinox": "വിഷുവം",
+ "study.calendar.ramadan": "റമദാൻ",
  "study.calendar.solstice": "അയനാന്തം",
  "study.grammar_links.often": {
   "reason": "not in Mlym script",
@@ -52,7 +57,9 @@
   "reason": "not in Mlym script",
   "word": "विद्यार्थी"
  },
+ "study.verbs_daily.pray": "പ്രാർത്ഥിക്കുക",
  "world.buildings_places.bank": "ബാങ്ക്",
+ "world.buildings_places.mosque": "പള്ളി",
  "world.city_directions.tunnel": {
   "reason": "not in Mlym script",
   "word": "തുូង്"

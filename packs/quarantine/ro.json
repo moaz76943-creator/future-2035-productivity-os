@@ -3,6 +3,7 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "heater"
  },
+ "home.bedding_laundry.prayer_mat": "covor de rugăciune",
  "home.colors.ro_0073": {
   "reason": "spot-check: reviewer flagged it",
   "word": "bleu"
@@ -15,6 +16,7 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "gard lemn grădină"
  },
+ "home.house_rooms.prayer_room": "cameră de rugăciune",
  "home.tools_repair.measure": {
   "reason": "spot-check: reviewer flagged it",
   "word": "măsor"
@@ -23,6 +25,7 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "mână puternică sănătoasă anatomie"
  },
+ "life.meat_fish.halal_meat": "carne halal",
  "life.produce.celery": {
   "reason": "not in Latn script",
   "word": "телина"
@@ -32,6 +35,8 @@
   "word": "ardei gras verde dulce legumă"
  },
  "life.shopping.credit_card": "card de credit",
+ "study.calendar.eid": "Eid",
+ "study.calendar.ramadan": "Ramadan",
  "study.core_verbs.ro_7227": {
   "reason": "candidate rejected by reviewer",
   "word": "iau stilou birou"
@@ -40,6 +45,7 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "destul devreme dimineața"
  },
+ "study.verbs_daily.pray": "mă rog",
  "v_ro_01559": {
   "reason": "spot-check: reviewer flagged it",
   "word": "ceașcă porțelan cafea"
@@ -95,6 +101,10 @@
  "v_ro_02006": {
   "reason": "spot-check: reviewer flagged it",
   "word": "zi liberă odihnă nou"
+ },
+ "v_ro_02019": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "beau ceai fierbinte plante"
  },
  "v_ro_02025": {
   "reason": "spot-check: reviewer flagged it",
@@ -523,6 +533,10 @@
  "v_ro_02480": {
   "reason": "spot-check: reviewer flagged it",
   "word": "canapea lungă confortabilă sufragerie"
+ },
+ "v_ro_02493": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "cuptor electric în bucătărie acasă nou"
  },
  "v_ro_02500": {
   "reason": "repeated word (degenerate text)",
@@ -1019,6 +1033,10 @@
  "v_ro_02693": {
   "reason": "repeated word (degenerate text)",
   "word": "pește rapid râu apă nou nou"
+ },
+ "v_ro_02694": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "mașină modernă familie călătorie nou"
  },
  "v_ro_02695": {
   "reason": "repeated word (degenerate text)",
@@ -1840,6 +1858,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "bună dimineața tuturor oamenilor nou nou nou nou"
  },
+ "v_ro_02968": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "bună seara prietene meu"
+ },
  "v_ro_02969": {
   "reason": "repeated word (degenerate text)",
   "word": "noapte bună tuturor oamenilor nou nou nou nou"
@@ -2556,6 +2578,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "vremea astăzi afară nou"
  },
+ "v_ro_03290": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "lumină blândă lunară noapte"
+ },
  "v_ro_03294": {
   "reason": "repeated word (degenerate text)",
   "word": "pasăre cântătoare pădure natură nou nou nou nou"
@@ -2736,6 +2762,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "carton gros ambalaj depozit nou nou"
  },
+ "v_ro_03437": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "cafetieră filtru casă"
+ },
  "v_ro_03438": {
   "reason": "spot-check: reviewer flagged it",
   "word": "făraș plastic gunoi"
@@ -2771,6 +2801,10 @@
  "v_ro_03730": {
   "reason": "spot-check: reviewer flagged it",
   "word": "semințe prăjite susan nou"
+ },
+ "v_ro_03750": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "jachetă clasică piele"
  },
  "v_ro_03778": {
   "reason": "spot-check: reviewer flagged it",
@@ -3288,6 +3322,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "pijama lejeră casă nou nou"
  },
+ "v_ro_04332": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "cravată formală mătase"
+ },
  "v_ro_04333": {
   "reason": "repeated word (degenerate text)",
   "word": "pantofi alergare ușori nou nou"
@@ -3679,6 +3717,10 @@
  "v_ro_04501": {
   "reason": "repeated word (degenerate text)",
   "word": "preț redus sezonier nou nou"
+ },
+ "v_ro_04502": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "diverse produse raft"
  },
  "v_ro_04503": {
   "reason": "repeated word (degenerate text)",
@@ -4772,6 +4814,14 @@
   "reason": "repeated word (degenerate text)",
   "word": "plantă ornamentală ghiveci acasă nou nou nou"
  },
+ "v_ro_04872": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "rodie coaptă roșie fruct"
+ },
+ "v_ro_04876": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "dovlecel verde tânăr legumă"
+ },
  "v_ro_04880": {
   "reason": "spot-check: reviewer flagged it",
   "word": "unt proaspăt natural produs"
@@ -5224,6 +5274,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "intrați luați loc comod"
  },
+ "v_ro_05175": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "curățenie generală întregii case"
+ },
  "v_ro_05210": {
   "reason": "spot-check: reviewer flagged it",
   "word": "trening elastic antrenament"
@@ -5240,6 +5294,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "din când când rar"
  },
+ "v_ro_05287": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "în consecință prin urmare"
+ },
  "v_ro_05316": {
   "reason": "spot-check: reviewer flagged it",
   "word": "frumusețe deosebită naturii"
@@ -5247,6 +5305,10 @@
  "v_ro_05333": {
   "reason": "spot-check: reviewer flagged it",
   "word": "trafic intens șosea"
+ },
+ "v_ro_05400": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "perdea impermeabilă duș baie"
  },
  "v_ro_05410": {
   "reason": "spot-check: reviewer flagged it",
@@ -5567,6 +5629,10 @@
  "v_ro_05868": {
   "reason": "repeated word (degenerate text)",
   "word": "centru istoric oraș nou nou"
+ },
+ "v_ro_05877": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "interpret conferință întâlnire nou"
  },
  "v_ro_05885": {
   "reason": "repeated word (degenerate text)",
@@ -7000,6 +7066,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "pătrunjel proaspăt tocat mărunt nou nou nou nou"
  },
+ "v_ro_06491": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "usturoi tânăr aromat recoltă"
+ },
  "v_ro_06522": {
   "reason": "repeated word (degenerate text)",
   "word": "iarna port palton cald nou nou nou"
@@ -7349,6 +7419,7 @@
   "word": "телина"
  },
  "world.buildings_places.bank": "bancă",
+ "world.buildings_places.mosque": "moschee",
  "world.city_directions.ro_2182_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "poartă veche oraș"

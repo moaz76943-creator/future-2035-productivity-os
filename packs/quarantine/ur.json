@@ -1,17 +1,30 @@
 {
+ "home.bedding_laundry.prayer_mat": "جائے نماز",
  "home.colors.lemon": "لیموں جیسا",
  "home.electronics.power_bank": "پاور بینک",
+ "home.house_rooms.prayer_room": "نماز کا کمرہ",
  "life.clothing.thobe": "تھوب",
  "life.feelings.apathetic": "بے حس",
  "life.feelings.indifferent": "لاتعلق",
  "life.food_drink.lemon": "لیموں",
+ "life.meat_fish.halal_meat": "حلال گوشت",
  "life.shopping.credit_card": "کریڈٹ کارڈ",
  "life.shopping.tax": "ٹیکس",
+ "study.calendar.eid": "عید",
+ "study.calendar.eid_al_adha": "عید الاضحیٰ",
+ "study.calendar.eid_al_fitr": "عید الفطر",
+ "study.calendar.ramadan": "رمضان",
+ "study.polite_phrases.ur_0541": "اللہ آپ کو شفا دے",
+ "study.verbs_daily.pray": "نماز پڑھنا",
+ "v_ur_01743": "محلے کی مرکزی مسجد",
  "v_ur_02028": "سرکاری ٹیکس انوائس",
  "v_ur_02280": {
   "reason": "repeated word (degenerate text)",
   "word": "کبھی کبھار وقفے وقفے سے"
  },
  "world.buildings_places.bank": "بینک",
+ "world.buildings_places.mosque": "مسجد",
+ "world.city_directions.ur_0579": "مسجد",
+ "world.city_directions.ur_1307_a1": "محلے کی مسجد",
  "world.materials_shop.ur_1408_a2": "ٹیکس کی رسید"
 }
