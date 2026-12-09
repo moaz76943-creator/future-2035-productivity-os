@@ -1,4 +1,6 @@
 {
+ "home.colors.aquamarine": "ಅಕ್ವಾಮರೀನ್",
+ "home.colors.auburn": "ಕೆಂಗಂದು",
  "home.colors.beige": {
   "reason": "not in Knda script",
   "word": "Далде"
@@ -23,6 +25,7 @@
   "reason": "not in Knda script",
   "word": "Паче"
  },
+ "home.colors.garnet": "ಮಾಣಿಕ್ಯ ಕೆಂಪು",
  "home.colors.gold": {
   "reason": "not in Knda script",
   "word": "Бгара"
@@ -47,6 +50,8 @@
   "reason": "not in Knda script",
   "word": "Лигу"
  },
+ "home.colors.magenta": "ಮೆಜೆಂಟಾ",
+ "home.colors.malachite": "ಮಲಾಕೈಟ್",
  "home.colors.maroon": {
   "reason": "not in Knda script",
   "word": "Гдара"
@@ -55,6 +60,7 @@
   "reason": "not in Knda script",
   "word": "Гадгу"
  },
+ "home.colors.ochre": "ಕಾವಿ ಬಣ್ಣ",
  "home.colors.olive": {
   "reason": "not in Knda script",
   "word": "Оливи"
@@ -63,6 +69,7 @@
   "reason": "not in Knda script",
   "word": "Китары"
  },
+ "home.colors.periwinkle": "ನೀಲಿ ನೇರಳೆ",
  "home.colors.pink": {
   "reason": "not in Knda script",
   "word": "гулabe"
@@ -75,6 +82,8 @@
   "reason": "not in Knda script",
   "word": "кепу"
  },
+ "home.colors.saffron": "ಕೇಸರಿ ಬಣ್ಣ",
+ "home.colors.sepia": "ಸೆಪಿಯಾ",
  "home.colors.silver": {
   "reason": "not in Knda script",
   "word": "Белли"
@@ -87,6 +96,7 @@
   "reason": "not in Knda script",
   "word": "Туркоис"
  },
+ "home.colors.vermilion": "ಸಿಂಧೂರ",
  "home.colors.white": {
   "reason": "not in Knda script",
   "word": "Были"
@@ -168,6 +178,11 @@
   "reason": "not in Knda script",
   "word": "ಬಾಗಿಳ ಹಿಡುin"
  },
+ "life.clothing.abaya": "ಅಬಾಯ",
+ "life.clothing.kaftan": "ಕಫ್ತಾನ್",
+ "life.clothing.kurta": "ಕುರ್ತಾ",
+ "life.clothing.poncho": "ಪೋಂಚೊ",
+ "life.clothing.saree": "ಸೀರೆ",
  "life.clothing.umbrella": {
   "reason": "not in Knda script",
   "word": "గొడుగు"
@@ -177,6 +192,8 @@
   "word": "अंजीर"
  },
  "life.shopping.credit_card": "ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್",
+ "study.calendar.equinox": "ವಿಷುವತ್",
+ "study.calendar.solstice": "ಅಯನ ಸಂಕ್ರಾಂತಿ",
  "study.core_verbs.analyze": {
   "reason": "not in Knda script",
   "word": "विश्लेषಿಸು"
@@ -193,6 +210,7 @@
   "reason": "not in Knda script",
   "word": "நான்"
  },
+ "study.math.perpendicular": "ಲಂಬ",
  "study.numbers_time.afternoon": {
   "reason": "not in Knda script",
   "word": "மதிய"
@@ -214,6 +232,13 @@
   "word": "lGಗಿ"
  },
  "world.buildings_places.bank": "ಬ್ಯಾಂಕ್",
+ "world.directions.concentric": "ಏಕಕೇಂದ್ರಿತ",
+ "world.directions.intersecting": "ಛೇದಿಸುವ",
+ "world.directions.latitude": "ಅಕ್ಷಾಂಶ",
+ "world.directions.longitude": "ರೇಖಾಂಶ",
+ "world.directions.perpendicular": "ಲಂಬ",
+ "world.directions.vector": "ಸದಿಶ",
+ "world.directions.zenith": "ಉತ್ತುಂಗ",
  "world.nature_weather.breeze": {
   "reason": "not in Knda script",
   "word": "Aಳಿಗಾಳಿ"

@@ -1,8 +1,33 @@
 {
+ "home.colors.aquamarine": "akvamarinas",
+ "home.colors.auburn": "kaštoninė",
+ "home.colors.cerulean": "žydrynė",
+ "home.colors.garnet": "granatas",
+ "home.colors.magenta": "purpurinė",
+ "home.colors.malachite": "malachitas",
+ "home.colors.mauve": "šviesiai violetinis",
+ "home.colors.ochre": "ochra",
+ "home.colors.periwinkle": "žilvitinė",
+ "home.colors.saffron": "šafrano",
+ "home.colors.sepia": "sepija",
+ "home.colors.umber": "umbra",
+ "home.colors.vermilion": "cinoberis",
  "home.living.sofa": {
   "reason": "not in Latn script",
   "word": "沙发"
  },
+ "life.clothing.kaftan": "kaftanas",
+ "life.clothing.poncho": "pončas",
  "life.shopping.credit_card": "kreditinė kortelė",
- "world.buildings_places.bank": "bankas"
+ "study.calendar.equinox": "lygiadienis",
+ "study.calendar.solstice": "saulėgrįža",
+ "study.math.perpendicular": "statmenas",
+ "world.buildings_places.bank": "bankas",
+ "world.directions.concentric": "koncentrinis",
+ "world.directions.intersecting": "susikertantis",
+ "world.directions.latitude": "platuma",
+ "world.directions.longitude": "ilguma",
+ "world.directions.perpendicular": "statmenas",
+ "world.directions.vector": "vektorius",
+ "world.directions.zenith": "zenitas"
 }
