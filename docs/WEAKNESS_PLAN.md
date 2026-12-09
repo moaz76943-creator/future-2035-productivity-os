@@ -58,3 +58,8 @@ Targets: every UI language ≥ 3000 words (57%) and every section ≥ 40 words a
 - B3 (2026-12-09): `tool/handwork/xbranch.py` reuses a word already translated in one branch for the same concept in another branch when English, note and Arabic meaning are identical (same sense). `packs/hand/xbranch.csv`: 25,249 offered words across 124 languages (about 35–140 accepted per language after `hand.run` filters; Arabic is the reference so it gets none).
 - C3 (cont.): numbers for la, mt, lb, fy, gd, ht, mi, mg, so, ha, yo, zu, xh (`core_14.csv`, only cells we are sure of). The other ~40 non-UI packs stay at 720 until a native reviewer is available.
 - B2 (2026-12-09): feelings, adjectives, opposites, routine and routine_rest (117 words each) for the 39 second-tier UI languages that had none (`core_15a.csv`, `core_15b.csv`); zh_Hant already had them from the zh conversion. Written without native review.
+
+## Execution log (2026-12-09)
+- Step 3 (automatic check): `tool/handwork/quality_scan.py` + `docs/QUALITY_SCAN.md` (phrases over 6 words, Latin letters in non-Latin scripts, brackets/digits, one word reused for 6+ concepts). Current packs show only a few dozen hints per language.
+- Step 4 (human review): `docs/review/<code>.csv` for 126 languages (150 sampled hand-written words each) with `docs/review/README.md`.
+- Scheduled re-runs: a recurring scheduled task re-measures, checks `df-packs` and ships the next gap batch.
