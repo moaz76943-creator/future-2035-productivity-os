@@ -114,6 +114,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "dormitor liniștit casă"
  },
+ "v_ro_01585": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "măsuță rotundă sufragerie"
+ },
  "v_ro_01602": {
   "reason": "spot-check: reviewer flagged it",
   "word": "grădină verde casă"
@@ -630,6 +634,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "cal rapid puternic nou nou"
  },
+ "v_ro_02374": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "vacă liniștită lapte fermă nou"
+ },
  "v_ro_02377": {
   "reason": "spot-check: reviewer flagged it",
   "word": "floare frumoasă primăvară pajiște nou"
@@ -733,6 +741,10 @@
  "v_ro_02493": {
   "reason": "spot-check: reviewer flagged it",
   "word": "cuptor electric în bucătărie acasă nou"
+ },
+ "v_ro_02495": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "televizor inteligent în cameră nou"
  },
  "v_ro_02500": {
   "reason": "repeated word (degenerate text)",
@@ -1177,6 +1189,10 @@
  "v_ro_02662": {
   "reason": "repeated word (degenerate text)",
   "word": "da absolut corect desigur nou nou nou"
+ },
+ "v_ro_02663": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "nu mulțumesc politicos nou"
  },
  "v_ro_02664": {
   "reason": "repeated word (degenerate text)",
@@ -3070,9 +3086,17 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "blender manual bucătărie casă"
  },
+ "v_ro_03693": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "sac rezistent deșeuri"
+ },
  "v_ro_03697": {
   "reason": "spot-check: reviewer flagged it",
   "word": "mister mic pământ"
+ },
+ "v_ro_03706": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "rodie roșie coaptă nou"
  },
  "v_ro_03717": {
   "reason": "spot-check: reviewer flagged it",
@@ -3117,6 +3141,10 @@
  "v_ro_03792": {
   "reason": "spot-check: reviewer flagged it",
   "word": "cameră digitală buzunar nou"
+ },
+ "v_ro_03793": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "parolă puternică cont nou"
  },
  "v_ro_03799": {
   "reason": "spot-check: reviewer flagged it",
@@ -3222,9 +3250,17 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "miere flori naturală"
  },
+ "v_ro_04009": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "dulceață fructe făcută în casă"
+ },
  "v_ro_04010": {
   "reason": "repeated word (degenerate text)",
   "word": "măsline negre coapte nou nou"
+ },
+ "v_ro_04015": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "cină ușoară seară nou"
  },
  "v_ro_04019": {
   "reason": "repeated word (degenerate text)",
@@ -4254,6 +4290,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "blender manual pentru bucătărie acasă nou nou"
  },
+ "v_ro_04561": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "prăjitor pâine pentru mic dejun pâine nou"
+ },
  "v_ro_04563": {
   "reason": "repeated word (degenerate text)",
   "word": "cafetieră casnică filtru cafea nou nou nou"
@@ -5186,6 +5226,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "plantă ornamentală ghiveci acasă nou nou nou"
  },
+ "v_ro_04870": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "piersică dulce catifelată fruct"
+ },
  "v_ro_04872": {
   "reason": "spot-check: reviewer flagged it",
   "word": "rodie coaptă roșie fruct"
@@ -5954,6 +5998,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "instrucțiuni administrare medicament nou nou"
  },
+ "v_ro_05749": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "articulație cot mâinii nou"
+ },
  "v_ro_05751": {
   "reason": "repeated word (degenerate text)",
   "word": "control medical regulat nou nou"
@@ -6581,6 +6629,10 @@
  "v_ro_06115": {
   "reason": "repeated word (degenerate text)",
   "word": "aterizare lină zbor călătorie nou nou"
+ },
+ "v_ro_06116": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "trafic dens rutier oraș nou"
  },
  "v_ro_06120": {
   "reason": "repeated word (degenerate text)",
@@ -7861,6 +7913,10 @@
  "v_ro_06640": {
   "reason": "repeated word (degenerate text)",
   "word": "permis valabil conducere mașină nou nou"
+ },
+ "v_ro_06641": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "benzinărie autostradă traseu drum"
  },
  "v_ro_06642": {
   "reason": "repeated word (degenerate text)",
