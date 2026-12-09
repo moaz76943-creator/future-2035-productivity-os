@@ -5129,17 +5129,32 @@
    "en": "abaya",
    "note": ""
   },
+  "anorak": {
+   "emoji": "🧥",
+   "en": "anorak",
+   "note": "hooded windproof jacket"
+  },
   "bag": {
    "ar": "حقيبة",
    "emoji": "",
    "en": "bag",
    "note": ""
   },
+  "bandana": {
+   "emoji": "🧣",
+   "en": "bandana",
+   "note": "printed square head or neck cloth"
+  },
   "belt": {
    "ar": "حزام",
    "emoji": "",
    "en": "belt",
    "note": ""
+  },
+  "blazer": {
+   "emoji": "🧥",
+   "en": "blazer",
+   "note": "structured casual jacket"
   },
   "boots": {
    "ar": "حذاء طويل",
@@ -5165,6 +5180,21 @@
    "en": "cap",
    "note": ""
   },
+  "cape": {
+   "emoji": "🧥",
+   "en": "cape",
+   "note": "sleeveless cloak fastening at neck"
+  },
+  "cardigan": {
+   "emoji": "🧥",
+   "en": "cardigan",
+   "note": "knitted open-front sweater"
+  },
+  "cloak": {
+   "emoji": "🧥",
+   "en": "cloak",
+   "note": "full-length loose outer garment"
+  },
   "coat": {
    "ar": "معطف",
    "emoji": "",
@@ -5177,17 +5207,52 @@
    "en": "collar",
    "note": ""
   },
+  "coveralls": {
+   "emoji": "👖",
+   "en": "coveralls",
+   "note": "one-piece protective work garment"
+  },
+  "culottes": {
+   "emoji": "👖",
+   "en": "culottes",
+   "note": "knee-length flared trousers"
+  },
+  "djellaba": {
+   "emoji": "👘",
+   "en": "djellaba",
+   "note": "hooded long robe with loose fit"
+  },
   "dress": {
    "ar": "فستان",
    "emoji": "",
    "en": "dress",
    "note": ""
   },
+  "duffel_coat": {
+   "emoji": "🧥",
+   "en": "duffel coat",
+   "note": "hooded toggle-fastened wool coat"
+  },
+  "dungarees": {
+   "emoji": "👖",
+   "en": "dungarees",
+   "note": "sturdy denim overalls"
+  },
   "fabric": {
    "ar": "قماش",
    "emoji": "",
    "en": "fabric",
    "note": ""
+  },
+  "field_jacket": {
+   "emoji": "🧥",
+   "en": "field jacket",
+   "note": "military-style multi-pocket jacket"
+  },
+  "fleece_jacket": {
+   "emoji": "🧥",
+   "en": "fleece jacket",
+   "note": "soft insulated zip-up jacket"
   },
   "flip_flops": {
    "ar": "شبشب",
@@ -5225,11 +5290,21 @@
    "en": "hat",
    "note": ""
   },
+  "headband": {
+   "emoji": "🎀",
+   "en": "headband",
+   "note": "elastic band worn across forehead"
+  },
   "headscarf": {
    "ar": "حجاب",
    "emoji": "",
    "en": "headscarf",
    "note": ""
+  },
+  "headwrap": {
+   "emoji": "🧣",
+   "en": "headwrap",
+   "note": "fabric wrapped around the head"
   },
   "jacket": {
    "ar": "سترة",
@@ -5243,11 +5318,41 @@
    "en": "jeans",
    "note": ""
   },
+  "joggers": {
+   "emoji": "👖",
+   "en": "joggers",
+   "note": "tapered elastic-cuff sports trousers"
+  },
+  "jumpsuit": {
+   "emoji": "👕",
+   "en": "jumpsuit",
+   "note": "one-piece full-length garment"
+  },
+  "kaftan": {
+   "emoji": "👘",
+   "en": "kaftan",
+   "note": "long flowing robe with wide sleeves"
+  },
+  "kimono": {
+   "emoji": "👘",
+   "en": "kimono",
+   "note": "traditional Japanese wrap robe"
+  },
   "kurta": {
    "ar": "كورتا",
    "emoji": "",
    "en": "kurta",
    "note": ""
+  },
+  "neckerchief": {
+   "emoji": "🧣",
+   "en": "neckerchief",
+   "note": "square cloth worn around neck"
+  },
+  "overalls": {
+   "emoji": "👖",
+   "en": "overalls",
+   "note": "bibbed trousers with shoulder straps"
   },
   "pajamas": {
    "ar": "ملابس نوم",
@@ -5255,17 +5360,37 @@
    "en": "pajamas",
    "note": ""
   },
+  "palazzo_pants": {
+   "emoji": "👖",
+   "en": "palazzo pants",
+   "note": "wide-leg flowing trousers"
+  },
   "pants": {
    "ar": "بنطال",
    "emoji": "",
    "en": "pants",
    "note": ""
   },
+  "peacoat": {
+   "emoji": "🧥",
+   "en": "peacoat",
+   "note": "double-breasted wool naval coat"
+  },
+  "pinafore": {
+   "emoji": "👕",
+   "en": "pinafore",
+   "note": "sleeveless dress worn over top"
+  },
   "pocket": {
    "ar": "جيب",
    "emoji": "",
    "en": "pocket",
    "note": ""
+  },
+  "poncho": {
+   "emoji": "🧥",
+   "en": "poncho",
+   "note": "loose sleeveless outer garment"
   },
   "raincoat": {
    "ar": "معطف مطر",
@@ -5284,6 +5409,11 @@
    "emoji": "",
    "en": "saree",
    "note": ""
+  },
+  "sarong": {
+   "emoji": "👘",
+   "en": "sarong",
+   "note": "wrap skirt tied at waist"
   },
   "scarf": {
    "ar": "وشاح",
@@ -5333,6 +5463,11 @@
    "en": "slippers",
    "note": ""
   },
+  "smock": {
+   "emoji": "👕",
+   "en": "smock",
+   "note": "loose overgarment for messy work"
+  },
   "sneakers": {
    "ar": "حذاء رياضي",
    "emoji": "",
@@ -5351,6 +5486,11 @@
    "en": "socks",
    "note": ""
   },
+  "stole": {
+   "emoji": "🧣",
+   "en": "stole",
+   "note": "wide decorative shoulder wrap"
+  },
   "suit": {
    "ar": "بدلة رسمية",
    "emoji": "",
@@ -5363,11 +5503,26 @@
    "en": "sweater",
    "note": ""
   },
+  "sweatpants": {
+   "emoji": "👖",
+   "en": "sweatpants",
+   "note": "soft loose trousers for exercise"
+  },
   "t_shirt": {
    "ar": "قميص قطني",
    "emoji": "",
    "en": "t-shirt",
    "note": ""
+  },
+  "thermal_leggings": {
+   "emoji": "👖",
+   "en": "thermal leggings",
+   "note": "warm fitted leg base layer"
+  },
+  "thermal_top": {
+   "emoji": "👕",
+   "en": "thermal top",
+   "note": "insulating long-sleeve base layer"
   },
   "thobe": {
    "ar": "ثوب",
@@ -5381,6 +5536,11 @@
    "en": "tie",
    "note": ""
   },
+  "track_pants": {
+   "emoji": "👖",
+   "en": "track pants",
+   "note": "lightweight athletic trousers"
+  },
   "tracksuit": {
    "ar": "بدلة رياضية",
    "emoji": "",
@@ -5393,11 +5553,21 @@
    "en": "traditional dress",
    "note": ""
   },
+  "trench_coat": {
+   "emoji": "🧥",
+   "en": "trench coat",
+   "note": "long waterproof coat with belt"
+  },
   "trousers": {
    "ar": "",
    "emoji": "",
    "en": "trousers",
    "note": ""
+  },
+  "tunic": {
+   "emoji": "👕",
+   "en": "tunic",
+   "note": "knee-length loose upper garment"
   },
   "turban": {
    "ar": "عمامة",
@@ -5423,11 +5593,21 @@
    "en": "uniform clothing",
    "note": ""
   },
+  "utility_jacket": {
+   "emoji": "🧥",
+   "en": "utility jacket",
+   "note": "practical work jacket with many pockets"
+  },
   "vest": {
    "ar": "سترة بلا أكمام",
    "emoji": "",
    "en": "vest",
    "note": ""
+  },
+  "windbreaker": {
+   "emoji": "🧥",
+   "en": "windbreaker",
+   "note": "light wind-resistant jacket"
   },
   "zipper": {
    "ar": "سحاب",
@@ -10693,6 +10873,21 @@
    "en": "apricot",
    "note": ""
   },
+  "artichoke": {
+   "emoji": "🌿",
+   "en": "artichoke",
+   "note": "edible flower bud of a thistle-like plant"
+  },
+  "arugula": {
+   "emoji": "🥬",
+   "en": "arugula",
+   "note": "peppery, leafy salad green"
+  },
+  "asparagus": {
+   "emoji": "🌿",
+   "en": "asparagus",
+   "note": "tall, thin green vegetable spears"
+  },
   "banana": {
    "ar": "موزة",
    "emoji": "",
@@ -10723,6 +10918,11 @@
    "en": "bitter gourd",
    "note": ""
   },
+  "blackberry": {
+   "emoji": "🫐",
+   "en": "blackberry",
+   "note": "dark purple-black aggregate berry"
+  },
   "blueberry": {
    "ar": "توت أزرق",
    "emoji": "",
@@ -10741,17 +10941,32 @@
    "en": "broccoli",
    "note": ""
   },
+  "brussels_sprout": {
+   "emoji": "🥬",
+   "en": "Brussels sprout",
+   "note": "small, cabbage-like green bud"
+  },
   "cabbage": {
    "ar": "ملفوف",
    "emoji": "",
    "en": "cabbage",
    "note": ""
   },
+  "cantaloupe": {
+   "emoji": "🍈",
+   "en": "cantaloupe",
+   "note": "orange-fleshed melon with netted rind"
+  },
   "carrot": {
    "ar": "جزر",
    "emoji": "",
    "en": "carrot",
    "note": ""
+  },
+  "cassava": {
+   "emoji": "🥔",
+   "en": "cassava",
+   "note": "starchy tropical root vegetable"
   },
   "cauliflower": {
    "ar": "قرنبيط",
@@ -10770,6 +10985,11 @@
    "emoji": "",
    "en": "cherry",
    "note": ""
+  },
+  "citrus": {
+   "emoji": "🍋",
+   "en": "citrus",
+   "note": "acidic, juicy fruit family like lemons"
   },
   "coconut": {
    "ar": "جوز الهند",
@@ -10831,6 +11051,11 @@
    "en": "eggplant",
    "note": ""
   },
+  "fennel": {
+   "emoji": "🌿",
+   "en": "fennel",
+   "note": "aromatic vegetable with feathery leaves"
+  },
   "fenugreek_leaves": {
    "ar": "أوراق الحلبة",
    "emoji": "",
@@ -10861,6 +11086,11 @@
    "en": "grape",
    "note": ""
   },
+  "grapefruit": {
+   "emoji": "🍊",
+   "en": "grapefruit",
+   "note": "large, tart citrus fruit"
+  },
   "grapes": {
    "ar": "عنب",
    "emoji": "",
@@ -10885,6 +11115,11 @@
    "en": "jackfruit",
    "note": ""
   },
+  "kale": {
+   "emoji": "🥬",
+   "en": "kale",
+   "note": "dark, leafy green cabbage variety"
+  },
   "kiwi": {
    "ar": "كيوي",
    "emoji": "",
@@ -10896,6 +11131,11 @@
    "emoji": "",
    "en": "leek",
    "note": ""
+  },
+  "legume": {
+   "emoji": "🫛",
+   "en": "legume",
+   "note": "seed or pod from the pea family"
   },
   "lemon": {
    "ar": "ليمون",
@@ -10933,6 +11173,11 @@
    "en": "mint",
    "note": ""
   },
+  "mulberry": {
+   "emoji": "🫐",
+   "en": "mulberry",
+   "note": "sweet, dark berry from a deciduous tree"
+  },
   "mushroom": {
    "ar": "فطر",
    "emoji": "",
@@ -10963,6 +11208,11 @@
    "en": "parsley",
    "note": ""
   },
+  "parsnip": {
+   "emoji": "🥕",
+   "en": "parsnip",
+   "note": "cream-colored, sweet root vegetable"
+  },
   "peach": {
    "ar": "خوخ",
    "emoji": "",
@@ -10980,6 +11230,11 @@
    "emoji": "",
    "en": "peas",
    "note": ""
+  },
+  "persimmon": {
+   "emoji": "🍊",
+   "en": "persimmon",
+   "note": "sweet orange fruit with smooth skin"
   },
   "pineapple": {
    "ar": "أناناس",
@@ -11029,17 +11284,32 @@
    "en": "raw mango",
    "note": ""
   },
+  "rhubarb": {
+   "emoji": "🌿",
+   "en": "rhubarb",
+   "note": "tart red stalks used in desserts"
+  },
   "ridge_gourd": {
    "ar": "لوف",
    "emoji": "",
    "en": "ridge gourd",
    "note": ""
   },
+  "rind": {
+   "emoji": "🍊",
+   "en": "rind",
+   "note": "tough outer skin of a fruit"
+  },
   "ripe": {
    "ar": "ناضج",
    "emoji": "",
    "en": "ripe",
    "note": ""
+  },
+  "shallot": {
+   "emoji": "🧅",
+   "en": "shallot",
+   "note": "small, mild, elongated onion"
   },
   "spinach": {
    "ar": "سبانخ",
@@ -11071,6 +11341,11 @@
    "en": "sweet potato",
    "note": ""
   },
+  "tamarind": {
+   "emoji": "🫘",
+   "en": "tamarind",
+   "note": "tangy brown pod used in cooking"
+  },
   "tangerine": {
    "ar": "يوسفي",
    "emoji": "",
@@ -11082,6 +11357,11 @@
    "emoji": "",
    "en": "tomato",
    "note": ""
+  },
+  "tuber": {
+   "emoji": "🥔",
+   "en": "tuber",
+   "note": "thickened underground stem like a potato"
   },
   "turnip": {
    "ar": "لفت",
@@ -11095,6 +11375,11 @@
    "en": "unripe",
    "note": ""
   },
+  "watercress": {
+   "emoji": "🌿",
+   "en": "watercress",
+   "note": "peppery aquatic leafy green"
+  },
   "watermelon": {
    "ar": "بطيخ",
    "emoji": "",
@@ -11106,6 +11391,11 @@
    "emoji": "",
    "en": "yam",
    "note": ""
+  },
+  "zest": {
+   "emoji": "🍋",
+   "en": "zest",
+   "note": "outermost colored peel used for flavor"
   },
   "zucchini": {
    "ar": "كوسا",
@@ -13061,11 +13351,21 @@
   }
  },
  "life.spices_grains": {
+  "allspice": {
+   "emoji": "🫘",
+   "en": "allspice",
+   "note": "dried berry with flavors of cinnamon, nutmeg, and clove"
+  },
   "almond": {
    "ar": "لوز",
    "emoji": "",
    "en": "almond",
    "note": ""
+  },
+  "annatto": {
+   "emoji": "🔴",
+   "en": "annatto",
+   "note": "reddish seed used for food coloring and mild flavor"
   },
   "asafoetida": {
    "ar": "حلتيت",
@@ -13139,6 +13439,26 @@
    "en": "carom seeds",
    "note": ""
   },
+  "cassia": {
+   "emoji": "🪵",
+   "en": "cassia",
+   "note": "bark similar to cinnamon with a stronger flavor"
+  },
+  "cayenne_pepper": {
+   "emoji": "🌶️",
+   "en": "cayenne pepper",
+   "note": "hot red chili powder used for heat in cooking"
+  },
+  "celery_seed": {
+   "emoji": "🌱",
+   "en": "celery seed",
+   "note": "tiny seed used as a spice for savory flavor"
+  },
+  "chervil": {
+   "emoji": "🌿",
+   "en": "chervil",
+   "note": "delicate herb with a subtle aniseed flavor"
+  },
   "chickpeas": {
    "ar": "حمص",
    "emoji": "",
@@ -13169,6 +13489,11 @@
    "en": "coriander",
    "note": ""
   },
+  "coriander_seeds": {
+   "emoji": "🌱",
+   "en": "coriander seeds",
+   "note": "dried seeds of the cilantro plant with a citrusy warmth"
+  },
   "corn_flour": {
    "ar": "نشا الذرة",
    "emoji": "",
@@ -13181,6 +13506,11 @@
    "en": "cumin",
    "note": ""
   },
+  "dill_seeds": {
+   "emoji": "🌱",
+   "en": "dill seeds",
+   "note": "pungent dried seeds used in pickling and seasoning"
+  },
   "dried_ginger": {
    "ar": "زنجبيل مجفف",
    "emoji": "",
@@ -13192,6 +13522,11 @@
    "emoji": "",
    "en": "fennel",
    "note": ""
+  },
+  "fenugreek": {
+   "emoji": "🌱",
+   "en": "fenugreek",
+   "note": "bitter seed used in curries and blends"
   },
   "flour": {
    "ar": "دقيق",
@@ -13247,6 +13582,11 @@
    "en": "lentils",
    "note": ""
   },
+  "marjoram": {
+   "emoji": "🌿",
+   "en": "marjoram",
+   "note": "aromatic herb related to oregano"
+  },
   "millet": {
    "ar": "دخن",
    "emoji": "",
@@ -13271,6 +13611,11 @@
    "en": "mustard seeds",
    "note": ""
   },
+  "nigella_seeds": {
+   "emoji": "🌱",
+   "en": "nigella seeds",
+   "note": "black seeds with an onion-like, nutty flavor"
+  },
   "nutmeg": {
    "ar": "جوزة الطيب",
    "emoji": "",
@@ -13289,11 +13634,21 @@
    "en": "oil",
    "note": ""
   },
+  "paprika": {
+   "emoji": "🌶️",
+   "en": "paprika",
+   "note": "ground spice made from dried red capsicum peppers"
+  },
   "parsley": {
    "ar": "بقدونس",
    "emoji": "",
    "en": "parsley",
    "note": ""
+  },
+  "pink_peppercorn": {
+   "emoji": "🫘",
+   "en": "pink peppercorn",
+   "note": "dried berry with a mild, sweet-peppery flavor"
   },
   "poppy_seeds": {
    "ar": "بذور الخشخاش",
@@ -13319,17 +13674,32 @@
    "en": "rock salt",
    "note": ""
   },
+  "rosemary": {
+   "emoji": "🌿",
+   "en": "rosemary",
+   "note": "fragrant herb with needle-like leaves"
+  },
   "saffron_spice": {
    "ar": "زعفران",
    "emoji": "",
    "en": "saffron spice",
    "note": ""
   },
+  "sage": {
+   "emoji": "🌿",
+   "en": "sage",
+   "note": "herb with velvety leaves and a strong, savory flavor"
+  },
   "salt": {
    "ar": "ملح",
    "emoji": "",
    "en": "salt",
    "note": ""
+  },
+  "savory": {
+   "emoji": "🌿",
+   "en": "savory",
+   "note": "aromatic culinary herb related to thyme"
   },
   "sea_salt": {
    "ar": "ملح بحري",
@@ -13349,6 +13719,11 @@
    "en": "sesame",
    "note": ""
   },
+  "sichuan_pepper": {
+   "emoji": "🌿",
+   "en": "sichuan pepper",
+   "note": "spice creating a subtle numbing sensation on the tongue"
+  },
   "sorghum": {
    "ar": "ذرة رفيعة",
    "emoji": "",
@@ -13361,11 +13736,31 @@
    "en": "split lentils",
    "note": ""
   },
+  "star_anise": {
+   "emoji": "🌿",
+   "en": "star anise",
+   "note": "star-shaped spice with a licorice flavor"
+  },
   "sugar": {
    "ar": "سكر",
    "emoji": "",
    "en": "sugar",
    "note": ""
+  },
+  "sumac": {
+   "emoji": "🌿",
+   "en": "sumac",
+   "note": "tangy, reddish spice popular in Middle Eastern cuisine"
+  },
+  "tamarind": {
+   "emoji": "🫛",
+   "en": "tamarind",
+   "note": "sour fruit pod used as a spice and flavor agent"
+  },
+  "tarragon": {
+   "emoji": "🌿",
+   "en": "tarragon",
+   "note": "herb with a distinct anise-like flavor"
   },
   "thyme": {
    "ar": "زعتر",
@@ -13402,6 +13797,11 @@
    "emoji": "",
    "en": "wheat flour",
    "note": ""
+  },
+  "white_pepper": {
+   "emoji": "⚪",
+   "en": "white pepper",
+   "note": "peppercorns with the dark outer skin removed"
   },
   "yeast": {
    "ar": "خميرة",
