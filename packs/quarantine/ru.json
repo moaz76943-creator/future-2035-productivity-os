@@ -9,6 +9,14 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "лекарственная таблетка"
  },
+ "life.family_traits.ru_6055_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "старший любимый брат родственник"
+ },
+ "life.family_traits.ru_6056_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "младшая любимая сестра родственник"
+ },
  "life.feelings.apathetic": "апатичный",
  "life.feelings.indifferent": "равнодушный",
  "life.food_drink.ru_6003_a1": {
@@ -49,6 +57,10 @@
  "v_ru_01665": {
   "reason": "spot-check: reviewer flagged it",
   "word": "настольный рабочий компьютер"
+ },
+ "v_ru_01681": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "четвёртое число четыре"
  },
  "v_ru_01683": {
   "reason": "spot-check: reviewer flagged it",
@@ -460,6 +472,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "ароматная красная роза новый новый"
  },
+ "v_ru_02361": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "большой грузовой корабль море"
+ },
  "v_ru_02362": {
   "reason": "spot-check: reviewer flagged it",
   "word": "лёгкий шоссейный велосипед дороге"
@@ -504,6 +520,10 @@
  "v_ru_02406": {
   "reason": "repeated word (degenerate text)",
   "word": "прочный серый камень новый новый"
+ },
+ "v_ru_02408": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "плотный упаковочный картон складе"
  },
  "v_ru_02418": {
   "reason": "spot-check: reviewer flagged it",
@@ -1621,6 +1641,10 @@
  "v_ru_02875": {
   "reason": "repeated word (degenerate text)",
   "word": "начальная школа район город новый новый"
+ },
+ "v_ru_02876": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "классный руководитель класс школа новый"
  },
  "v_ru_02879": {
   "reason": "spot-check: reviewer flagged it",
@@ -3228,6 +3252,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "тёмно фиолетовый цвет"
  },
+ "v_ru_03702": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "как дела сегодня новый"
+ },
  "v_ru_03811": {
   "reason": "repeated word (degenerate text)",
   "word": "рулон туалетной бумаги новый новый"
@@ -3275,6 +3303,10 @@
  "v_ru_04091": {
   "reason": "spot-check: reviewer flagged it",
   "word": "тёплое зимнее одеяло спальне"
+ },
+ "v_ru_04122": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "деревянный забор вокруг сада новый"
  },
  "v_ru_04125": {
   "reason": "spot-check: reviewer flagged it",
@@ -3980,6 +4012,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "большой серый слон новый новый"
  },
+ "v_ru_04578": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "большая морская черепаха море новый"
+ },
  "v_ru_04590": {
   "reason": "spot-check: reviewer flagged it",
   "word": "подробная карта города поездке новый"
@@ -4039,6 +4075,10 @@
  "v_ru_04625": {
   "reason": "repeated word (degenerate text)",
   "word": "прочная тканая ткань новый новый"
+ },
+ "v_ru_04626": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "официальный налоговый счёт магазине новый"
  },
  "v_ru_04627": {
   "reason": "spot-check: reviewer flagged it",
@@ -6248,6 +6288,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "домашний камин в гостиной новый новый"
  },
+ "v_ru_06535": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "экономичный светильник потолке комнаты"
+ },
  "v_ru_06536": {
   "reason": "repeated word (degenerate text)",
   "word": "кухонная вытяжка над плитой новый новый"
@@ -7248,6 +7292,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "глазурованное керамическое изделие дома новый новый"
  },
+ "v_ru_07005": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "эластичный натуральный каучук промышленность"
+ },
  "v_ru_07006": {
   "reason": "spot-check: reviewer flagged it",
   "word": "чек оплаты наличными магазин"
@@ -7323,6 +7371,10 @@
  "v_ru_07045": {
   "reason": "repeated word (degenerate text)",
   "word": "утром аккуратно складываю плед новый новый"
+ },
+ "v_ru_07046": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "вечером ложусь засыпаю рано"
  },
  "v_ru_07050": {
   "reason": "repeated word (degenerate text)",
