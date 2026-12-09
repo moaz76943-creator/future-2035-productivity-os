@@ -3,6 +3,14 @@
   "reason": "candidate rejected by reviewer",
   "word": "topinkovač na ranní snídani"
  },
+ "home.appliances.cs_3548": {
+  "reason": "candidate rejected by reviewer",
+  "word": "úsporný domácí spotřebič doma"
+ },
+ "home.appliances.cs_3549": {
+  "reason": "candidate rejected by reviewer",
+  "word": "tichý ventilační přístroj v pokoji domu"
+ },
  "home.bathroom.cs_3028": {
   "reason": "candidate rejected by reviewer",
   "word": "denní hřeben pro úpravu vlasů"
@@ -53,6 +61,10 @@
   "reason": "candidate rejected by reviewer",
   "word": "pevné dveře v domě obecně"
  },
+ "home.living.cs_3850": {
+  "reason": "candidate rejected by reviewer",
+  "word": "jasný stůl v pokoji domu"
+ },
  "life.body_health.cs_2725": {
   "reason": "candidate rejected by reviewer",
   "word": "lékařské oddělení nemocnice zařízení"
@@ -76,6 +88,14 @@
  "life.clothing.cs_3048": {
   "reason": "candidate rejected by reviewer",
   "word": "silný vlněný svetr v zimě"
+ },
+ "life.clothing.cs_3851": {
+  "reason": "candidate rejected by reviewer",
+  "word": "čistá pohodlná košile na cestě"
+ },
+ "life.clothing.cs_3852": {
+  "reason": "candidate rejected by reviewer",
+  "word": "pevná pohodlná bota na cestě"
  },
  "life.family_traits.cs_3058": {
   "reason": "candidate rejected by reviewer",
@@ -118,6 +138,10 @@
   "reason": "candidate rejected by reviewer",
   "word": "čerstvá mrkev na poli v sezóně"
  },
+ "life.produce.cs_3512": {
+  "reason": "candidate rejected by reviewer",
+  "word": "čerstvá okrovka na poli"
+ },
  "life.shopping.credit_card": "kreditní karta",
  "life.spices_grains.cs_3215": {
   "reason": "candidate rejected by reviewer",
@@ -136,6 +160,106 @@
  "study.core_verbs.cs_2864": {
   "reason": "candidate rejected by reviewer",
   "word": "beru pero stůl"
+ },
+ "study.core_verbs.cs_3859": {
+  "reason": "candidate rejected by reviewer",
+  "word": "ráno brzy vstávám v domě"
+ },
+ "study.core_verbs.cs_3860": {
+  "reason": "candidate rejected by reviewer",
+  "word": "večer opakuji lekci doma"
+ },
+ "study.core_verbs.cs_3861": {
+  "reason": "candidate rejected by reviewer",
+  "word": "ve dne pilně pracuji v práci"
+ },
+ "study.core_verbs.cs_3862": {
+  "reason": "candidate rejected by reviewer",
+  "word": "myji si ruce čistou vodou doma"
+ },
+ "study.core_verbs.cs_3863": {
+  "reason": "candidate rejected by reviewer",
+  "word": "pozorně chápu nový údaj ve škole"
+ },
+ "study.core_verbs.cs_3865": {
+  "reason": "candidate rejected by reviewer",
+  "word": "kladu čistou knihu do pokoje"
+ },
+ "study.core_verbs.cs_3866": {
+  "reason": "candidate rejected by reviewer",
+  "word": "ráno se procházím po zahradě"
+ },
+ "study.core_verbs.cs_3867": {
+  "reason": "candidate rejected by reviewer",
+  "word": "pozorně poslouchám lekci učitele ve třídě"
+ },
+ "study.core_verbs.cs_3868": {
+  "reason": "candidate rejected by reviewer",
+  "word": "trávím pěkný čas s přítelem"
+ },
+ "study.core_verbs.cs_3869": {
+  "reason": "candidate rejected by reviewer",
+  "word": "opatrně zavírám dveře domu doma"
+ },
+ "study.core_verbs.cs_3870": {
+  "reason": "candidate rejected by reviewer",
+  "word": "večer sedím na dvoře domu"
+ },
+ "study.core_verbs.cs_3871": {
+  "reason": "candidate rejected by reviewer",
+  "word": "píšu čitelně do sešitu ve škole"
+ },
+ "study.core_verbs.cs_3872": {
+  "reason": "candidate rejected by reviewer",
+  "word": "každý den pravidelně pečuji o zdraví"
+ },
+ "study.core_verbs.cs_3873": {
+  "reason": "candidate rejected by reviewer",
+  "word": "ráno dýcháme čerstvý vzduch na zahradě"
+ },
+ "study.core_verbs.cs_3874": {
+  "reason": "candidate rejected by reviewer",
+  "word": "otvírám učebnici na stole ve škole"
+ },
+ "study.core_verbs.cs_3875": {
+  "reason": "candidate rejected by reviewer",
+  "word": "každý den si pamatuji nové slovo"
+ },
+ "study.core_verbs.cs_3876": {
+  "reason": "candidate rejected by reviewer",
+  "word": "večer jíme čerstvé ovoce doma"
+ },
+ "study.core_verbs.cs_3877": {
+  "reason": "candidate rejected by reviewer",
+  "word": "v noci chodím brzy spát doma"
+ },
+ "study.core_verbs.cs_3878": {
+  "reason": "candidate rejected by reviewer",
+  "word": "s láskou a upřímností pomáhám příteli"
+ },
+ "study.core_verbs.cs_3879": {
+  "reason": "candidate rejected by reviewer",
+  "word": "na cestě vidíme nové cesty"
+ },
+ "study.core_verbs.cs_3880": {
+  "reason": "candidate rejected by reviewer",
+  "word": "ráno otvírám okno pokoje doma"
+ },
+ "study.core_verbs.cs_3881": {
+  "reason": "candidate rejected by reviewer",
+  "word": "každý den vyhražuji čas na cvičení"
+ },
+ "study.core_verbs.cs_3882": {
+  "reason": "candidate rejected by reviewer",
+  "word": "snažíme se udržovat čistotu domu"
+ },
+ "study.core_verbs.cs_3883": {
+  "reason": "candidate rejected by reviewer",
+  "word": "s úctou a slušností poslouchám starší"
+ },
+ "study.core_verbs.cs_3884": {
+  "reason": "candidate rejected by reviewer",
+  "word": "večer přicházím blízko zahrady"
  },
  "study.grammar_links.cs_3223": {
   "reason": "candidate rejected by reviewer",
@@ -181,6 +305,14 @@
   "reason": "candidate rejected by reviewer",
   "word": "desáté číslo deset v pořadí"
  },
+ "study.numbers_time.cs_3523": {
+  "reason": "candidate rejected by reviewer",
+  "word": "osmé číslo osm v pořadí"
+ },
+ "study.numbers_time.cs_3524": {
+  "reason": "candidate rejected by reviewer",
+  "word": "deváté číslo devět v pořadí"
+ },
  "study.office_tech.cs_3231": {
   "reason": "candidate rejected by reviewer",
   "word": "velká obrazovka na stole v kanceláři"
@@ -217,6 +349,14 @@
   "reason": "candidate rejected by reviewer",
   "word": "měkká guma s tužkou"
  },
+ "study.school.cs_3528": {
+  "reason": "candidate rejected by reviewer",
+  "word": "uspořádaný školní záznam ve správě"
+ },
+ "study.school.cs_3887": {
+  "reason": "candidate rejected by reviewer",
+  "word": "jasná bílá tabule ve třídě"
+ },
  "study.verbs_daily.pray": "modlit se",
  "verbs.commands.cs_2858": {
   "reason": "candidate rejected by reviewer",
@@ -225,6 +365,74 @@
  "verbs.future.cs_3348": {
   "reason": "candidate rejected by reviewer",
   "word": "uctivě a srdečně uctím hosta"
+ },
+ "verbs.future.cs_3580": {
+  "reason": "candidate rejected by reviewer",
+  "word": "vždy se budeme ujímat pomoci druhým"
+ },
+ "verbs.future.cs_3592": {
+  "reason": "candidate rejected by reviewer",
+  "word": "jasně porozumím významu nových slov"
+ },
+ "verbs.future.cs_3595": {
+  "reason": "candidate rejected by reviewer",
+  "word": "každý den se naučím nová pravidla"
+ },
+ "verbs.future.cs_3596": {
+  "reason": "candidate rejected by reviewer",
+  "word": "čitelně si zapíšu body lekce"
+ },
+ "verbs.future.cs_3597": {
+  "reason": "candidate rejected by reviewer",
+  "word": "každý den budu procvičovat výslovnost"
+ },
+ "verbs.future.cs_3598": {
+  "reason": "candidate rejected by reviewer",
+  "word": "na každou otázku dám jasnou odpověď"
+ },
+ "verbs.future.cs_3599": {
+  "reason": "candidate rejected by reviewer",
+  "word": "rozšířím svou slovní zásobu"
+ },
+ "verbs.future.cs_3600": {
+  "reason": "candidate rejected by reviewer",
+  "word": "každodenním cvičením rozvinu dovednost"
+ },
+ "verbs.future.cs_3609": {
+  "reason": "candidate rejected by reviewer",
+  "word": "pojedeme do nových měst s nadšením"
+ },
+ "verbs.future.cs_3610": {
+  "reason": "candidate rejected by reviewer",
+  "word": "přesně se budu řídit pokyny trasy"
+ },
+ "verbs.future.cs_3611": {
+  "reason": "candidate rejected by reviewer",
+  "word": "pozorně si prohlédnu přírodní scenérie"
+ },
+ "verbs.future.cs_3612": {
+  "reason": "candidate rejected by reviewer",
+  "word": "zahájím cestu v určeném čase"
+ },
+ "verbs.future.cs_3613": {
+  "reason": "candidate rejected by reviewer",
+  "word": "navštívím nová místa se zájmem"
+ },
+ "verbs.future.cs_3614": {
+  "reason": "candidate rejected by reviewer",
+  "word": "během cesty zachovám opatrnost a pozornost"
+ },
+ "verbs.future.cs_3615": {
+  "reason": "candidate rejected by reviewer",
+  "word": "s respektem poznám novou kulturu"
+ },
+ "verbs.future.cs_3616": {
+  "reason": "candidate rejected by reviewer",
+  "word": "po cestě si zapíšu vzpomínky"
+ },
+ "verbs.future.cs_3617": {
+  "reason": "candidate rejected by reviewer",
+  "word": "z každé cesty získám užitečné ponaučení"
  },
  "verbs.past.cs_3034": {
   "reason": "candidate rejected by reviewer",
@@ -261,6 +469,10 @@
  "verbs.past.cs_3485": {
   "reason": "candidate rejected by reviewer",
   "word": "ráno jsem vyvětral vzduch v pokoji"
+ },
+ "verbs.past.cs_3910": {
+  "reason": "candidate rejected by reviewer",
+  "word": "cestovali jsme centrem města na výletě"
  },
  "verbs.present.cs_3035": {
   "reason": "candidate rejected by reviewer",
@@ -342,6 +554,10 @@
   "reason": "candidate rejected by reviewer",
   "word": "voňavá červená růže v zahradě ráno"
  },
+ "world.animals_plants.cs_3530": {
+  "reason": "candidate rejected by reviewer",
+  "word": "pilný mravenec na zemi zahrady"
+ },
  "world.buildings_places.bank": "banka",
  "world.buildings_places.mosque": "mešita",
  "world.jobs_sports.cs_3248": {
@@ -375,5 +591,9 @@
  "world.transport_travel.cs_3254": {
   "reason": "candidate rejected by reviewer",
   "word": "lehké jízdní kolo na silnici denně"
+ },
+ "world.transport_travel.cs_3547": {
+  "reason": "candidate rejected by reviewer",
+  "word": "jasná cestovní jízdenka v ruce"
  }
 }
