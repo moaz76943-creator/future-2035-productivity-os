@@ -1,4 +1,8 @@
 {
+ "home.appliances.cs_0843_a2": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "přístroj na kávu"
+ },
  "home.appliances.cs_3256": {
   "reason": "candidate rejected by reviewer",
   "word": "topinkovač na ranní snídani"
@@ -24,6 +28,10 @@
   "reason": "candidate rejected by reviewer",
   "word": "tichá noc v domě odpočinek"
  },
+ "home.bedroom.lamp": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "lampička"
+ },
  "home.colors.cs_3261": {
   "reason": "candidate rejected by reviewer",
   "word": "nebesky modrá barva na závěsu"
@@ -31,6 +39,10 @@
  "home.colors.cs_3262": {
   "reason": "candidate rejected by reviewer",
   "word": "světle hnědá barva na dřevě"
+ },
+ "home.cooking_tools.non_stick_pan": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "nepřilnavá pánev"
  },
  "home.garden_clean.cs_3190": {
   "reason": "candidate rejected by reviewer",
@@ -261,6 +273,10 @@
   "reason": "candidate rejected by reviewer",
   "word": "večer přicházím blízko zahrady"
  },
+ "study.grammar_links.accordingly": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "odpovídajícím způsobem"
+ },
  "study.grammar_links.cs_3223": {
   "reason": "candidate rejected by reviewer",
   "word": "odporovací spojka ale v jasném hovoru"
@@ -358,6 +374,18 @@
   "word": "jasná bílá tabule ve třídě"
  },
  "study.verbs_daily.pray": "modlit se",
+ "v_cs_01898": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "nástěnné koupelnové zrcadlo"
+ },
+ "v_cs_02246": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "pevný sval krku"
+ },
+ "v_cs_02364": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "jižní směr cesty"
+ },
  "verbs.commands.cs_2858": {
   "reason": "candidate rejected by reviewer",
   "word": "znám dobře pravda věc"
