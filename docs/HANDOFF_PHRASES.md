@@ -46,3 +46,5 @@ Batch 7: id ms vi ca hr sk, batch-1 phrases, 1099 cells accepted.
 Batch 8: id ms vi ca hr sk, batch-2 phrases, 1197 cells accepted.
 Batch 9: ko ja bn hi fa ur, batch-1 phrases, 1099 cells accepted.
 Batch 10: ko ja bn hi fa ur, batch-2 phrases, 1194 cells accepted.
+  Running total (batches 1-10): 4571 + 1096 + 1196 + 1099 + 1199 + 1099 + 1193 = 11453 accepted (before the df-packs screen).
+Batch 11: zh th sr sl nb fil, batch-1 phrases, 1096 cells accepted.

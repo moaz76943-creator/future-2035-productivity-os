@@ -85,3 +85,10 @@ No native review. Check first: `hu` "Ebben az ügyben hívom", "Később kitiszt
 - hi/ur: first-person verbs reworded to avoid gendered endings (e.g. "…पहुँच रहे हैं", "मेरी आँख सात बजे खुलती है"); routines use "…होता है/की आदत है" forms, check naturalness. hi "I will send you an email" and similar use "we" (करते हैं) as a neutral polite form.
 - fa: mix of formal (شما) and neutral polite forms; "او بهترین دوست من است" has no gender. bn: apni/polite; "ওকে বলবেন" for "tell him" is gender-neutral by design.
 - Stem phrases with "…" (can I speak to, I am calling about, I am excited about, on the one hand…) follow the placeholder style of batches 9.
+
+## Phrases batch 11 (zh th sr sl nb fil, batch-1 phrases)
+- zh (Hans): 您 for service phrases, 你 for friends; zh_Hant will be generated from zh with OpenCC s2twp, never hand-edited.
+- th: written without gendered particles (ครับ/ค่ะ) and mostly without first-person pronouns; "ฉันชื่อ" and a few "ของฉัน" cells use ฉัน (neutral/formal, men usually say ผม) — review. "เป็นนักศึกษา" assumes a university student.
+- sr: Cyrillic, ekavian; Vi for service, masculine/feminine past forms avoided with neutral wording (e.g. "Не знам где сам", "Није било намерно").
+- sl: vi/ti split as in earlier batches; nb: du everywhere (Norwegian has no formal register); "Jeg skal bytte fly" for "I have a connecting flight".
+- fil: "po" only in a few service phrases; blank for "I will pay in cash", "I would like a return ticket" and "I have a connecting flight" (no natural non-English Tagalog wording confirmed). Several fil cells were shortened to fit the 48-char limit.
