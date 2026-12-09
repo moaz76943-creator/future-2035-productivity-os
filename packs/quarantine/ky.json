@@ -1,4 +1,5 @@
 {
+ "life.shopping.credit_card": "кредит картасы",
  "life.spices_grains.lentils": {
   "reason": "not in Cyrl script",
   "word": "жаas"
@@ -6,5 +7,6 @@
  "study.polite_phrases.you_are_welcome": {
   "reason": "not in Cyrl script",
   "word": "arkaңыз"
- }
+ },
+ "world.buildings_places.bank": "банк"
 }

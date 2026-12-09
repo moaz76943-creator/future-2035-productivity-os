@@ -1,4 +1,8 @@
 {
+ "life.feelings.apathetic": "απαθής",
+ "life.feelings.indifferent": "αδιάφορος",
+ "life.shopping.credit_card": "πιστωτική κάρτα",
+ "life.shopping.tax": "φόρος",
  "v_el_02209": {
   "reason": "repeated word (degenerate text)",
   "word": "βρύση κρύου νερού νέο νέο"
@@ -7554,5 +7558,6 @@
  "v_el_07511": {
   "reason": "repeated word (degenerate text)",
   "word": "μεγάλο καρότσι αγορών σούπερ μάρκετ νέο νέο νέο"
- }
+ },
+ "world.buildings_places.bank": "τράπεζα"
 }

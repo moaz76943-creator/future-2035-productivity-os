@@ -5499,6 +5499,11 @@
    "en": "overalls",
    "note": "bibbed trousers with shoulder straps"
   },
+  "overcoat": {
+   "emoji": "🧥",
+   "en": "overcoat",
+   "note": "A long, heavy coat worn over other clothing for warmth."
+  },
   "pajamas": {
    "ar": "ملابس نوم",
    "emoji": "",
@@ -7579,6 +7584,11 @@
    "en": "neighbor",
    "note": ""
   },
+  "nurturing": {
+   "emoji": "",
+   "en": "nurturing",
+   "note": "providing care and encouragement"
+  },
   "obedient": {
    "emoji": "",
    "en": "obedient",
@@ -7631,11 +7641,6 @@
    "emoji": "",
    "en": "responsible",
    "note": ""
-  },
-  "selfless": {
-   "emoji": "",
-   "en": "selfless",
-   "note": "putting others' interests before one's own"
   },
   "sensible": {
    "emoji": "",
@@ -7736,9 +7741,10 @@
    "note": "feeling nervous worry"
   },
   "apathetic": {
+   "ar": "",
    "emoji": "",
    "en": "apathetic",
-   "note": "showing little or no emotion or interest"
+   "note": ""
   },
   "apprehensive": {
    "emoji": "",
@@ -7966,9 +7972,10 @@
    "note": "unable or unwilling to believe something"
   },
   "indifferent": {
+   "ar": "",
    "emoji": "",
    "en": "indifferent",
-   "note": "lack of interest, concern, or preference"
+   "note": ""
   },
   "indignant": {
    "emoji": "",
@@ -8009,11 +8016,6 @@
    "emoji": "",
    "en": "languid",
    "note": "slow and relaxed"
-  },
-  "listless": {
-   "emoji": "",
-   "en": "listless",
-   "note": "lacking energy or interest"
   },
   "livid": {
    "emoji": "",
@@ -13043,6 +13045,11 @@
    "en": "cash on delivery",
    "note": ""
   },
+  "cashback": {
+   "emoji": "",
+   "en": "cashback",
+   "note": "money returned to the buyer after a purchase"
+  },
   "cashier": {
    "ar": "أمين صندوق",
    "emoji": "",
@@ -13099,12 +13106,6 @@
    "en": "coupon",
    "note": ""
   },
-  "credit_card": {
-   "ar": "بطاقة ائتمان",
-   "emoji": "",
-   "en": "credit card",
-   "note": ""
-  },
   "customer": {
    "ar": "زبون",
    "emoji": "",
@@ -13127,11 +13128,6 @@
    "emoji": "",
    "en": "discount",
    "note": ""
-  },
-  "down_payment": {
-   "emoji": "",
-   "en": "down payment",
-   "note": "an initial payment made when buying on credit"
   },
   "durable": {
    "emoji": "",
@@ -13230,6 +13226,11 @@
    "emoji": "",
    "en": "label",
    "note": ""
+  },
+  "loyalty_program": {
+   "emoji": "",
+   "en": "loyalty",
+   "note": "customer reward scheme for repeat purchases"
   },
   "lucrative": {
    "emoji": "",
@@ -13347,6 +13348,11 @@
    "en": "queue",
    "note": ""
   },
+  "rebate": {
+   "emoji": "",
+   "en": "rebate",
+   "note": "partial refund given after buying a product"
+  },
   "receipt": {
    "ar": "إيصال",
    "emoji": "",
@@ -13452,21 +13458,15 @@
    "en": "squander",
    "note": "to waste money recklessly"
   },
-  "store_credit": {
-   "emoji": "💳",
-   "en": "store credit",
-   "note": "refund usable only in that shop"
+  "subscription": {
+   "emoji": "",
+   "en": "subscription",
+   "note": "recurring payment for continuous access to goods or services"
   },
   "supermarket": {
    "ar": "سوبر ماركت",
    "emoji": "",
    "en": "supermarket",
-   "note": ""
-  },
-  "tax": {
-   "ar": "ضريبة",
-   "emoji": "",
-   "en": "tax",
    "note": ""
   },
   "thriftiness": {
@@ -13574,6 +13574,11 @@
    "emoji": "",
    "en": "barley",
    "note": ""
+  },
+  "basil": {
+   "emoji": "🌿",
+   "en": "basil",
+   "note": "Sweet aromatic herb common in Italian and Thai cooking"
   },
   "basmati_rice": {
    "ar": "أرز بسمتي",
@@ -13873,6 +13878,11 @@
    "emoji": "",
    "en": "oil",
    "note": ""
+  },
+  "oregano": {
+   "emoji": "🌿",
+   "en": "oregano",
+   "note": "A pungent Mediterranean herb used dried or fresh"
   },
   "paprika": {
    "emoji": "🌶️",
@@ -15129,12 +15139,6 @@
    "en": "agenda",
    "note": ""
   },
-  "bank_account": {
-   "ar": "حساب بنكي",
-   "emoji": "",
-   "en": "bank account",
-   "note": ""
-  },
   "boss": {
    "ar": "رئيس العمل",
    "emoji": "",
@@ -15229,12 +15233,6 @@
    "ar": "مقابلة عمل",
    "emoji": "",
    "en": "interview",
-   "note": ""
-  },
-  "investment": {
-   "ar": "استثمار",
-   "emoji": "",
-   "en": "investment",
    "note": ""
   },
   "invoice": {
@@ -15391,12 +15389,6 @@
    "ar": "مورد",
    "emoji": "",
    "en": "supplier",
-   "note": ""
-  },
-  "tax_payment": {
-   "ar": "ضريبة",
-   "emoji": "",
-   "en": "tax payment",
    "note": ""
   },
   "team_leader": {
@@ -16150,12 +16142,6 @@
    "en": "network",
    "note": ""
   },
-  "online_banking": {
-   "ar": "الخدمات المصرفية عبر الإنترنت",
-   "emoji": "",
-   "en": "online banking",
-   "note": ""
-  },
   "password": {
    "ar": "كلمة مرور",
    "emoji": "",
@@ -16827,12 +16813,6 @@
    "en": "attested copy",
    "note": ""
   },
-  "bank_statement": {
-   "ar": "كشف حساب",
-   "emoji": "",
-   "en": "bank statement",
-   "note": ""
-  },
   "birth_certificate": {
    "ar": "شهادة ميلاد",
    "emoji": "",
@@ -17017,12 +16997,6 @@
    "ar": "ختم",
    "emoji": "",
    "en": "stamp",
-   "note": ""
-  },
-  "tax_form": {
-   "ar": "نموذج ضريبي",
-   "emoji": "",
-   "en": "tax form",
    "note": ""
   },
   "visa_application": {
@@ -24429,12 +24403,6 @@
    "en": "bakery",
    "note": ""
   },
-  "bank": {
-   "ar": "بنك",
-   "emoji": "",
-   "en": "bank",
-   "note": ""
-  },
   "barber_shop": {
    "ar": "محل حلاقة",
    "emoji": "",
@@ -27072,12 +27040,6 @@
    "en": "travel bag",
    "note": ""
   },
-  "travel_insurance": {
-   "ar": "تأمين السفر",
-   "emoji": "",
-   "en": "travel insurance",
-   "note": ""
-  },
   "traveler": {
    "ar": "مسافر",
    "emoji": "",
@@ -28480,12 +28442,6 @@
    "ar": "خباز",
    "emoji": "",
    "en": "baker",
-   "note": ""
-  },
-  "banker": {
-   "ar": "مصرفي",
-   "emoji": "",
-   "en": "banker",
    "note": ""
   },
   "barber": {

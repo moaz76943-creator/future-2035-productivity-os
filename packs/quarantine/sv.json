@@ -1,4 +1,8 @@
 {
+ "life.feelings.apathetic": "apatisk",
+ "life.feelings.indifferent": "likgiltig",
+ "life.shopping.credit_card": "kreditkort",
+ "life.shopping.tax": "skatt",
  "v_sv_02161": {
   "reason": "repeated word (degenerate text)",
   "word": "rött sött äpple ny ny"
@@ -5642,5 +5646,6 @@
  "v_sv_06693": {
   "reason": "repeated word (degenerate text)",
   "word": "säker transportförpackning gods ny ny ny"
- }
+ },
+ "world.buildings_places.bank": "bank"
 }
