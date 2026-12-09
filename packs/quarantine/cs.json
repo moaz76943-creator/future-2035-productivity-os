@@ -1,11 +1,87 @@
 {
+ "home.bathroom.cs_3028": {
+  "reason": "candidate rejected by reviewer",
+  "word": "denní hřeben pro úpravu vlasů"
+ },
  "home.bedding_laundry.prayer_mat": "modlitební koberec",
  "home.house_rooms.prayer_room": "modlitebna",
+ "home.kitchen.cs_2970": {
+  "reason": "candidate rejected by reviewer",
+  "word": "čistá sklenice vody kuchyně"
+ },
+ "home.living.cs_2972": {
+  "reason": "candidate rejected by reviewer",
+  "word": "světlý pokoj doma obecně"
+ },
+ "life.body_health.cs_2725": {
+  "reason": "candidate rejected by reviewer",
+  "word": "lékařské oddělení nemocnice zařízení"
+ },
+ "life.clothing.cs_3048": {
+  "reason": "candidate rejected by reviewer",
+  "word": "silný vlněný svetr v zimě"
+ },
+ "life.family_traits.cs_3058": {
+  "reason": "candidate rejected by reviewer",
+  "word": "dobrý blízký soused v sousedství"
+ },
  "life.meat_fish.halal_meat": "halal maso",
+ "life.produce.cs_2611": {
+  "reason": "candidate rejected by reviewer",
+  "word": "sladká zelená paprika zelenina"
+ },
  "life.shopping.credit_card": "kreditní karta",
  "study.calendar.eid": "bajram",
  "study.calendar.ramadan": "ramadán",
+ "study.core_verbs.cs_2857": {
+  "reason": "candidate rejected by reviewer",
+  "word": "rozumím snadno nová lekce"
+ },
+ "study.core_verbs.cs_2864": {
+  "reason": "candidate rejected by reviewer",
+  "word": "beru pero stůl"
+ },
+ "study.numbers_time.cs_3078": {
+  "reason": "candidate rejected by reviewer",
+  "word": "šesté číslo šest v pořadí"
+ },
+ "study.polite_phrases.cs_2881": {
+  "reason": "candidate rejected by reviewer",
+  "word": "jak máš dnes příteli"
+ },
+ "study.polite_phrases.cs_2890": {
+  "reason": "candidate rejected by reviewer",
+  "word": "děkuji celého srdce"
+ },
+ "study.school.cs_2828": {
+  "reason": "candidate rejected by reviewer",
+  "word": "očíslovaná strana kniha"
+ },
  "study.verbs_daily.pray": "modlit se",
+ "verbs.commands.cs_2858": {
+  "reason": "candidate rejected by reviewer",
+  "word": "znám dobře pravda věc"
+ },
+ "verbs.past.cs_3034": {
+  "reason": "candidate rejected by reviewer",
+  "word": "opatrně jsem zavřel rám okna"
+ },
+ "verbs.present.cs_3035": {
+  "reason": "candidate rejected by reviewer",
+  "word": "pravidelně pomáháme doma v domácnosti"
+ },
+ "world.animals_plants.cs_3085": {
+  "reason": "candidate rejected by reviewer",
+  "word": "silný horský lev v lese"
+ },
  "world.buildings_places.bank": "banka",
- "world.buildings_places.mosque": "mešita"
+ "world.buildings_places.mosque": "mešita",
+ "world.materials_shop.cs_3097": {
+  "reason": "candidate rejected by reviewer",
+  "word": "přírodní čistá vlna v přízi"
+ },
+ "world.materials_shop.cs_3099": {
+  "reason": "candidate rejected by reviewer",
+  "word": "sezónní sleva zboží v obchodě"
+ }
 }
