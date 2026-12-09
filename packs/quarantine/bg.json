@@ -5,6 +5,10 @@
   "word": "тъмнобордо нюанс плат"
  },
  "home.house_rooms.prayer_room": "молитвена стая",
+ "home.kitchen.bg_0143": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "престилка"
+ },
  "life.body_health.bg_0348": {
   "reason": "spot-check: reviewer flagged it",
   "word": "настинка"
@@ -94,6 +98,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "наречие много"
  },
+ "study.grammar_links.bg_1943_a2": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "почти винаги навреме"
+ },
  "study.numbers_time.bg_1079_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "вече утре"
@@ -134,6 +142,10 @@
  "v_bg_01729": {
   "reason": "spot-check: reviewer flagged it",
   "word": "ниво влажност въздуха"
+ },
+ "v_bg_01752": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "бензиностанция магистрала път"
  },
  "v_bg_01755": {
   "reason": "spot-check: reviewer flagged it",
@@ -211,6 +223,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "цифров нощен будилник спалня"
  },
+ "v_bg_02211": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "дълъг удобен диван хол"
+ },
  "v_bg_02225": {
   "reason": "spot-check: reviewer flagged it",
   "word": "газов котлон в кухня дома"
@@ -242,6 +258,10 @@
  "v_bg_02326": {
   "reason": "spot-check: reviewer flagged it",
   "word": "синя химикалка писане нов"
+ },
+ "v_bg_02359": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "почивен ден отдих нов"
  },
  "v_bg_02370": {
   "reason": "spot-check: reviewer flagged it",
@@ -275,9 +295,17 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "грижовна болнична медицинска сестра клиника"
  },
+ "v_bg_02490": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "прозрачна чаша в кухня нов"
+ },
  "v_bg_02503": {
   "reason": "spot-check: reviewer flagged it",
   "word": "тубичка паста зъби баня нов"
+ },
+ "v_bg_02507": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "кран студена вода нов"
  },
  "v_bg_02508": {
   "reason": "spot-check: reviewer flagged it",
@@ -966,6 +994,10 @@
  "v_bg_02835": {
   "reason": "repeated word (degenerate text)",
   "word": "кръгла масичка в хол нов нов"
+ },
+ "v_bg_02836": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "мек килим на под нов"
  },
  "v_bg_02837": {
   "reason": "repeated word (degenerate text)",
@@ -6771,6 +6803,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "кратка ръчна бележка"
  },
+ "v_bg_05372": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "режа пресни зеленчуци вечеря нов"
+ },
  "v_bg_05377": {
   "reason": "spot-check: reviewer flagged it",
   "word": "тънка козметична пинсета баня"
@@ -8075,6 +8111,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "водоустойчива завеса душ баня нов нов"
  },
+ "v_bg_06165": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "пълен комплект спално спалня нов"
+ },
  "v_bg_06166": {
   "reason": "repeated word (degenerate text)",
   "word": "широко двойно легло спалня нов нов нов"
@@ -8786,6 +8826,10 @@
  "v_bg_06391": {
   "reason": "spot-check: reviewer flagged it",
   "word": "еластичен естествен каучук промишленост нов"
+ },
+ "v_bg_06392": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "касова бележка брой магазин нов"
  },
  "v_bg_06393": {
   "reason": "repeated word (degenerate text)",
