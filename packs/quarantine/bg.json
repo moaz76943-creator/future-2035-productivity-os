@@ -15,6 +15,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "гъба за баня"
  },
+ "home.bathroom.bg_1479_a2": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "противохлъзгаща постелка баня"
+ },
  "home.bedding_laundry.prayer_mat": "молитвен килимец",
  "home.bedroom.bg_0158": {
   "reason": "candidate rejected by reviewer",
@@ -73,6 +77,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "топъл мек пуловер облекло"
  },
+ "life.clothing.bg_6035_a2": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "тъмни слънчеви очила аксесоар"
+ },
  "life.clothing.bg_6038_a2": {
   "reason": "spot-check: reviewer flagged it",
   "word": "свободна домашна пижама облекло"
@@ -98,6 +106,10 @@
  "life.food_drink.bg_5933_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "варено кокоше яйце продукт"
+ },
+ "life.food_drink.bg_5940_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "студена питейна вода извор"
  },
  "life.food_drink.bg_6013_a2": {
   "reason": "spot-check: reviewer flagged it",
@@ -165,6 +177,10 @@
  "life.spices_grains.bg_6022_a2": {
   "reason": "spot-check: reviewer flagged it",
   "word": "ситен булгур зърнена"
+ },
+ "phrases.shop_price.can_i_exchange_this_for_anothe": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "Мога ли да сменя с друг размер"
  },
  "study.calendar.eid": "Байрам",
  "study.calendar.eid_al_adha": "Курбан Байрам",
@@ -298,6 +314,10 @@
  "v_bg_01824": {
   "reason": "spot-check: reviewer flagged it",
   "word": "сушен ароматен босилек билка"
+ },
+ "v_bg_01831": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "класическа яка риза детайл"
  },
  "v_bg_01840": {
   "reason": "spot-check: reviewer flagged it",
@@ -443,6 +463,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "синя химикалка писане нов"
  },
+ "v_bg_02341": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "важен текстов файл нов"
+ },
  "v_bg_02353": {
   "reason": "spot-check: reviewer flagged it",
   "word": "обикновен работен ден нов"
@@ -462,6 +486,10 @@
  "v_bg_02386": {
   "reason": "spot-check: reviewer flagged it",
   "word": "добре дошъл скъпи приятелю нов"
+ },
+ "v_bg_02403": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "чист бял сняг зима"
  },
  "v_bg_02404": {
   "reason": "spot-check: reviewer flagged it",
@@ -3379,6 +3407,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "вътрешност уста тяло нов нов нов нов"
  },
+ "v_bg_03488": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "отворена длан ръка анатомия"
+ },
  "v_bg_03489": {
   "reason": "repeated word (degenerate text)",
   "word": "начално училище квартал град нов нов нов нов"
@@ -4526,6 +4558,10 @@
  "v_bg_04419": {
   "reason": "repeated word (degenerate text)",
   "word": "опитен треньор отбор нов нов"
+ },
+ "v_bg_04420": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "голям градски стадион събитие нов"
  },
  "v_bg_04423": {
   "reason": "repeated word (degenerate text)",
@@ -7167,6 +7203,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "основен дневен обяд"
  },
+ "v_bg_05260": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "топъл сандвич сирене"
+ },
  "v_bg_05280": {
   "reason": "spot-check: reviewer flagged it",
   "word": "страничен джоб яке"
@@ -7834,6 +7874,10 @@
  "v_bg_05899": {
   "reason": "repeated word (degenerate text)",
   "word": "подов сифон в баня нов нов"
+ },
+ "v_bg_05903": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "водонепропусклива завеса душ баня"
  },
  "v_bg_05905": {
   "reason": "repeated word (degenerate text)",
