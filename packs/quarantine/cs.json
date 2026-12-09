@@ -53,6 +53,10 @@
   "reason": "candidate rejected by reviewer",
   "word": "čistá sklenice vody kuchyně"
  },
+ "home.kitchen.cs_3119": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "odolný nerezový dřez v kuchyni"
+ },
  "home.kitchen.cs_3191": {
   "reason": "candidate rejected by reviewer",
   "word": "teplé jídlo na stole obecně"
@@ -72,6 +76,10 @@
  "home.living.cs_3194": {
   "reason": "candidate rejected by reviewer",
   "word": "pevné dveře v domě obecně"
+ },
+ "home.living.cs_3849": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "měkký koberec v pokoji domu"
  },
  "home.living.cs_3850": {
   "reason": "candidate rejected by reviewer",
@@ -162,6 +170,10 @@
  "life.spices_grains.cs_3216": {
   "reason": "candidate rejected by reviewer",
   "word": "bílá mouka na domácí chléb"
+ },
+ "life.spices_grains.cs_3514": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "celá pšenice na poli"
  },
  "study.calendar.eid": "bajram",
  "study.calendar.ramadan": "ramadán",
@@ -592,6 +604,10 @@
  },
  "world.buildings_places.bank": "banka",
  "world.buildings_places.mosque": "mešita",
+ "world.city_directions.cs_3089": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "východní směr na cestovní mapě"
+ },
  "world.jobs_sports.cs_3248": {
   "reason": "candidate rejected by reviewer",
   "word": "laskavá zdravotní sestra v nemocnici"
@@ -619,6 +635,10 @@
  "world.nature_weather.cs_3252": {
   "reason": "candidate rejected by reviewer",
   "word": "lehký vánek večer v zahradě"
+ },
+ "world.transport_travel.cs_2132_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "krátká trasa cesty"
  },
  "world.transport_travel.cs_3254": {
   "reason": "candidate rejected by reviewer",
