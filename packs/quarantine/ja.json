@@ -1,8 +1,15 @@
 {
+ "home.bedding_laundry.prayer_mat": "礼拝用マット",
+ "home.house_rooms.prayer_room": "礼拝室",
+ "life.meat_fish.halal_meat": "ハラール肉",
  "life.shopping.credit_card": "クレジットカード",
+ "study.calendar.eid": "イード",
+ "study.calendar.ramadan": "ラマダン",
  "study.grammar_links.sometimes": {
   "reason": "not in Jpan script",
   "word": "時々"
  },
- "world.buildings_places.bank": "銀行"
+ "study.verbs_daily.pray": "礼拝する",
+ "world.buildings_places.bank": "銀行",
+ "world.buildings_places.mosque": "モスク"
 }

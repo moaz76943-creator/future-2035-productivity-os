@@ -1,8 +1,17 @@
 {
+ "home.bedding_laundry.prayer_mat": "προσευχητάρι",
+ "home.house_rooms.prayer_room": "δωμάτιο προσευχής",
  "life.feelings.apathetic": "απαθής",
  "life.feelings.indifferent": "αδιάφορος",
+ "life.meat_fish.halal_meat": "χαλάλ κρέας",
  "life.shopping.credit_card": "πιστωτική κάρτα",
  "life.shopping.tax": "φόρος",
+ "study.calendar.eid": "Μπαϊράμι",
+ "study.calendar.eid_al_adha": "Εΐντ αλ-Άντχα",
+ "study.calendar.eid_al_fitr": "Εΐντ αλ-Φιτρ",
+ "study.calendar.ramadan": "Ραμαζάνι",
+ "study.verbs_daily.pray": "προσεύχομαι",
+ "v_el_02144": "τοπικό τζαμί γειτονιάς",
  "v_el_02209": {
   "reason": "repeated word (degenerate text)",
   "word": "βρύση κρύου νερού νέο νέο"
@@ -27,6 +36,7 @@
   "reason": "repeated word (degenerate text)",
   "word": "καληνύχτα σε όλους νέο νέο"
  },
+ "v_el_02441": "τοπικό τζαμί γειτονιάς νέο",
  "v_el_02504": {
   "reason": "repeated word (degenerate text)",
   "word": "βρύση κρύου νερού νέο νέο νέο"
@@ -275,6 +285,7 @@
   "reason": "repeated word (degenerate text)",
   "word": "μεγάλη σύγχρονη πόλη νέο νέο"
  },
+ "v_el_02749": "τοπικό τζαμί γειτονιά",
  "v_el_02754": {
   "reason": "repeated word (degenerate text)",
   "word": "ευθεία μπροστά πάντα νέο νέο"
@@ -759,6 +770,7 @@
   "reason": "repeated word (degenerate text)",
   "word": "μεγάλη σύγχρονη πόλη νέο νέο νέο"
  },
+ "v_el_03060": "τοπικό τζαμί συνοικία",
  "v_el_03061": {
   "reason": "repeated word (degenerate text)",
   "word": "πράσινο δημόσιο πάρκο νέο νέο"
@@ -1503,6 +1515,7 @@
   "reason": "repeated word (degenerate text)",
   "word": "μεγάλη σύγχρονη πόλη νέο νέο νέο νέο"
  },
+ "v_el_03371": "τοπικό τζαμί συνοικία νέο",
  "v_el_03372": {
   "reason": "repeated word (degenerate text)",
   "word": "πράσινο δημόσιο πάρκο νέο νέο νέο"
@@ -2727,6 +2740,7 @@
   "reason": "repeated word (degenerate text)",
   "word": "μεγάλη σύγχρονη πόλη νέο νέο νέο νέο νέο νέο"
  },
+ "v_el_03862": "τοπικό τζαμί γειτονιά νέο",
  "v_el_03863": {
   "reason": "repeated word (degenerate text)",
   "word": "πράσινο δημόσιο πάρκο νέο νέο νέο νέο νέο"
@@ -7559,5 +7573,8 @@
   "reason": "repeated word (degenerate text)",
   "word": "μεγάλο καρότσι αγορών σούπερ μάρκετ νέο νέο νέο"
  },
- "world.buildings_places.bank": "τράπεζα"
+ "world.buildings_places.bank": "τράπεζα",
+ "world.buildings_places.mosque": "τζαμί",
+ "world.city_directions.el_0579": "το τζαμί",
+ "world.city_directions.el_1301_a1": "τζαμί γειτονιάς"
 }

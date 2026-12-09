@@ -1,12 +1,19 @@
 {
+ "home.bedding_laundry.prayer_mat": "жайнамаз",
+ "home.house_rooms.prayer_room": "намаз бөлмөсү",
+ "life.meat_fish.halal_meat": "халал эт",
  "life.shopping.credit_card": "кредит картасы",
  "life.spices_grains.lentils": {
   "reason": "not in Cyrl script",
   "word": "жаas"
  },
+ "study.calendar.eid": "Айт",
+ "study.calendar.ramadan": "Рамазан",
  "study.polite_phrases.you_are_welcome": {
   "reason": "not in Cyrl script",
   "word": "arkaңыз"
  },
- "world.buildings_places.bank": "банк"
+ "study.verbs_daily.pray": "намаз окуу",
+ "world.buildings_places.bank": "банк",
+ "world.buildings_places.mosque": "мечит"
 }

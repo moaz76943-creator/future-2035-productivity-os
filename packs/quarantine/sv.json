@@ -1,8 +1,18 @@
 {
+ "home.bedding_laundry.prayer_mat": "bönematta",
+ "home.house_rooms.prayer_room": "bönerum",
  "life.feelings.apathetic": "apatisk",
  "life.feelings.indifferent": "likgiltig",
+ "life.meat_fish.halal_meat": "halalkött",
  "life.shopping.credit_card": "kreditkort",
  "life.shopping.tax": "skatt",
+ "study.calendar.eid": "eid",
+ "study.calendar.eid_al_adha": "Eid al-Adha",
+ "study.calendar.eid_al_fitr": "Eid al-Fitr",
+ "study.calendar.ramadan": "ramadan",
+ "study.verbs_daily.pray": "be",
+ "v_sv_01743": "lokal moské stadsdelen",
+ "v_sv_02048": "lokal moské i stadsdel",
  "v_sv_02161": {
   "reason": "repeated word (degenerate text)",
   "word": "rött sött äpple ny ny"
@@ -211,6 +221,7 @@
   "reason": "repeated word (degenerate text)",
   "word": "stor modern stad ny ny"
  },
+ "v_sv_02359": "lokal moské stadsdel",
  "v_sv_02360": {
   "reason": "repeated word (degenerate text)",
   "word": "grön offentlig park ny ny"
@@ -643,6 +654,7 @@
   "reason": "repeated word (degenerate text)",
   "word": "bred stadsgata centrum ny ny"
  },
+ "v_sv_02670": "lokal moské stadsdel ny",
  "v_sv_02671": {
   "reason": "repeated word (degenerate text)",
   "word": "grön offentlig park ny ny ny"
@@ -2191,6 +2203,7 @@
   "reason": "repeated word (degenerate text)",
   "word": "bred stadsgata centrum ny ny ny ny"
  },
+ "v_sv_03272": "lokal moské kvarter",
  "v_sv_03273": {
   "reason": "repeated word (degenerate text)",
   "word": "grön offentlig park ny ny ny ny ny"
@@ -5647,5 +5660,7 @@
   "reason": "repeated word (degenerate text)",
   "word": "säker transportförpackning gods ny ny ny"
  },
- "world.buildings_places.bank": "bank"
+ "world.buildings_places.bank": "bank",
+ "world.buildings_places.mosque": "moské",
+ "world.city_directions.sv_0579": "en moské"
 }

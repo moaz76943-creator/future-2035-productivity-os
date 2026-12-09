@@ -838,12 +838,6 @@
    "en": "pillowcase",
    "note": ""
   },
-  "prayer_mat": {
-   "ar": "سجادة صلاة",
-   "emoji": "",
-   "en": "prayer mat",
-   "note": ""
-  },
   "quilt": {
    "ar": "لحاف",
    "emoji": "",
@@ -3253,12 +3247,6 @@
    "en": "porch",
    "note": ""
   },
-  "prayer_room": {
-   "ar": "مصلى",
-   "emoji": "",
-   "en": "prayer room",
-   "note": ""
-  },
   "roof": {
    "ar": "سقف المنزل",
    "emoji": "",
@@ -3398,6 +3386,11 @@
    "emoji": "",
    "en": "can opener",
    "note": ""
+  },
+  "canister": {
+   "emoji": "🫙",
+   "en": "canister",
+   "note": "airtight container for dry goods such as flour or tea"
   },
   "casserole_dish": {
    "emoji": "🍲",
@@ -10256,12 +10249,6 @@
    "en": "grilled fish",
    "note": ""
   },
-  "halal_meat": {
-   "ar": "لحم حلال",
-   "emoji": "",
-   "en": "halal meat",
-   "note": ""
-  },
   "kebab": {
    "ar": "كباب",
    "emoji": "",
@@ -12619,11 +12606,6 @@
    "emoji": "",
    "en": "enjoy your meal",
    "note": ""
-  },
-  "epicurean": {
-   "emoji": "",
-   "en": "epicurean",
-   "note": "devoted to refined sensual enjoyment, especially of food"
   },
   "extra_spicy": {
    "ar": "حار جدا",
@@ -15845,24 +15827,6 @@
    "en": "dusk",
    "note": ""
   },
-  "eid": {
-   "ar": "عيد",
-   "emoji": "",
-   "en": "Eid",
-   "note": ""
-  },
-  "eid_al_adha": {
-   "ar": "عيد الأضحى",
-   "emoji": "",
-   "en": "Eid al-Adha",
-   "note": ""
-  },
-  "eid_al_fitr": {
-   "ar": "عيد الفطر",
-   "emoji": "",
-   "en": "Eid al-Fitr",
-   "note": ""
-  },
   "ephemeral": {
    "emoji": "",
    "en": "ephemeral",
@@ -16117,12 +16081,6 @@
    "emoji": "",
    "en": "quarterly",
    "note": "happening once every three months"
-  },
-  "ramadan": {
-   "ar": "رمضان",
-   "emoji": "",
-   "en": "Ramadan",
-   "note": ""
   },
   "saturday": {
    "ar": "السبت",
@@ -22900,12 +22858,6 @@
    "en": "reading",
    "note": ""
   },
-  "religion": {
-   "ar": "الدين",
-   "emoji": "",
-   "en": "religion",
-   "note": ""
-  },
   "science": {
    "ar": "علوم",
    "emoji": "",
@@ -23270,12 +23222,6 @@
    "emoji": "",
    "en": "practice",
    "note": "to repeat to improve"
-  },
-  "pray": {
-   "ar": "يصلي",
-   "emoji": "",
-   "en": "pray",
-   "note": ""
   },
   "prepare": {
    "emoji": "",
@@ -24820,12 +24766,6 @@
    "ar": "سوق شعبي",
    "emoji": "",
    "en": "market place",
-   "note": ""
-  },
-  "mosque": {
-   "ar": "مسجد",
-   "emoji": "",
-   "en": "mosque",
    "note": ""
   },
   "museum": {

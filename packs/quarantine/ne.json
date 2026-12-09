@@ -3,6 +3,7 @@
   "reason": "not in Deva script",
   "word": "चुво"
  },
+ "home.bedding_laundry.prayer_mat": "जानमाज",
  "home.bedroom.pillow": {
   "reason": "not in Deva script",
   "word": "सिरруवा"
@@ -28,6 +29,7 @@
   "reason": "latin letters in a non-Latin script",
   "word": "लुगा अड्याउने चिm्टा"
  },
+ "home.house_rooms.prayer_room": "प्रार्थना कोठा",
  "home.kitchen.tongs": {
   "reason": "not in Deva script",
   "word": "चिнто"
@@ -66,6 +68,7 @@
   "reason": "not in Deva script",
   "word": "दिдіको खाना"
  },
+ "life.meat_fish.halal_meat": "हलाल मासु",
  "life.produce.corn": {
   "reason": "not in Deva script",
   "word": "मaै"
@@ -75,7 +78,11 @@
   "word": "मुmла"
  },
  "life.shopping.credit_card": "क्रेडिट कार्ड",
+ "study.calendar.eid": "ईद",
+ "study.calendar.eid_al_adha": "इद-उल-अजहा",
+ "study.calendar.eid_al_fitr": "इद-उल-फित्र",
  "study.calendar.equinox": "विषुव",
+ "study.calendar.ramadan": "रमजान",
  "study.calendar.solstice": "अयनान्त",
  "study.math.perpendicular": "लम्ब",
  "study.office_tech.mouse": {
@@ -94,6 +101,7 @@
   "reason": "not in Deva script",
   "word": "छորो"
  },
+ "study.verbs_daily.pray": "प्रार्थना गर्नु",
  "world.animals_plants.turtle": {
   "reason": "not in Deva script",
   "word": "छुचé ढुङ्गे"
@@ -103,6 +111,7 @@
   "word": "हвеल"
  },
  "world.buildings_places.bank": "बैंक",
+ "world.buildings_places.mosque": "मस्जिद",
  "world.directions.concentric": "समकेन्द्रित",
  "world.directions.intersecting": "काट्ने",
  "world.directions.latitude": "अक्षांश",
