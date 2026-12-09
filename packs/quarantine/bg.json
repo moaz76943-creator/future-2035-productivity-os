@@ -7,6 +7,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "машина за чинии"
  },
+ "home.appliances.bg_1512_a2": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "дистанционно телевизор дом"
+ },
  "home.appliances.bg_1514_a2": {
   "reason": "spot-check: reviewer flagged it",
   "word": "икономична лед крушка"
@@ -99,6 +103,10 @@
  },
  "life.feelings.apathetic": "апатичен",
  "life.feelings.indifferent": "безразличен",
+ "life.food_drink.bg_0845_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "варено яйце"
+ },
  "life.food_drink.bg_0851_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "гореща супа"
@@ -263,6 +271,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "номер на обувка"
  },
+ "v_bg_01542": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "много отговорен"
+ },
  "v_bg_01595": {
   "reason": "spot-check: reviewer flagged it",
   "word": "бързо оздравяване желая"
@@ -298,6 +310,10 @@
  "v_bg_01729": {
   "reason": "spot-check: reviewer flagged it",
   "word": "ниво влажност въздуха"
+ },
+ "v_bg_01730": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "дневна температура средата"
  },
  "v_bg_01752": {
   "reason": "spot-check: reviewer flagged it",
@@ -534,6 +550,10 @@
  "v_bg_02406": {
   "reason": "spot-check: reviewer flagged it",
   "word": "висок планински връх природа"
+ },
+ "v_bg_02411": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "ясна нощна звезда небе"
  },
  "v_bg_02413": {
   "reason": "spot-check: reviewer flagged it",
@@ -3495,6 +3515,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "бяла дъска клас нов нов нов нов нов"
  },
+ "v_bg_03500": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "училищен чин клас нов"
+ },
  "v_bg_03501": {
   "reason": "repeated word (degenerate text)",
   "word": "дървен молив рисуване нов нов нов нов нов"
@@ -4107,6 +4131,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "малък хранителен магазин квартал"
  },
+ "v_bg_04138": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "редовен клиент магазин квартал"
+ },
  "v_bg_04149": {
   "reason": "spot-check: reviewer flagged it",
   "word": "хармоничен подбор цветове интериор у дома"
@@ -4610,6 +4638,10 @@
  "v_bg_04413": {
   "reason": "spot-check: reviewer flagged it",
   "word": "местен мъжки фризьор салон"
+ },
+ "v_bg_04417": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "открит тенис корт парк нов"
  },
  "v_bg_04419": {
   "reason": "repeated word (degenerate text)",
@@ -7299,6 +7331,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "тънка козметична пинсета баня"
  },
+ "v_bg_05425": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "зелени розички броколи нов"
+ },
  "v_bg_05439": {
   "reason": "spot-check: reviewer flagged it",
   "word": "ароматен зелен чай нов"
@@ -7374,6 +7410,10 @@
  "v_bg_05604": {
   "reason": "spot-check: reviewer flagged it",
   "word": "виден спортен успех отбор"
+ },
+ "v_bg_05605": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "здрав спортен дух отбор"
  },
  "v_bg_05609": {
   "reason": "spot-check: reviewer flagged it",
@@ -7678,6 +7718,10 @@
  "v_bg_05754": {
   "reason": "repeated word (degenerate text)",
   "word": "тиха читалня библиотека нов нов"
+ },
+ "v_bg_05755": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "дипломна работа университет"
  },
  "v_bg_05756": {
   "reason": "repeated word (degenerate text)",
@@ -8346,6 +8390,10 @@
  "v_bg_06034": {
   "reason": "repeated word (degenerate text)",
   "word": "по всяко време нов нов нов нов"
+ },
+ "v_bg_06035": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "понякога рядко"
  },
  "v_bg_06036": {
   "reason": "repeated word (degenerate text)",
@@ -10030,6 +10078,10 @@
  "v_bg_06581": {
   "reason": "repeated word (degenerate text)",
   "word": "основни производствени суровини производство нов нов нов нов"
+ },
+ "world.animals_plants.bg_6369_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "ароматна червена роза градина"
  },
  "world.animals_plants.bg_6439_a2": {
   "reason": "spot-check: reviewer flagged it",
