@@ -14,21 +14,32 @@
   "home.appliances.kk_0139": "ميكروويف",
   "home.appliances.kk_0141": "محمصة",
   "home.appliances.kk_0142": "مكنسة كهربائية",
+  "home.appliances.kk_0147": "مفتاح كهرباء",
   "home.appliances.kk_0148": "مقبس",
+  "home.appliances.kk_0149": "شوكة",
   "home.appliances.kk_0154": "منظم حرارة",
   "home.bathroom.kk_0059": "صابون",
+  "home.bathroom.kk_0060": "منشفة",
   "home.bathroom.kk_0061": "فرشاة أسنان",
   "home.bathroom.kk_0062": "معجون أسنان",
+  "home.bathroom.kk_0063": "شامبو",
   "home.bathroom.kk_0064": "مرآة",
   "home.bathroom.kk_0065": "دش",
+  "home.bathroom.kk_0068": "إسفنجة",
+  "home.bathroom.kk_0070": "منديل",
+  "home.bathroom.kk_0074": "علاقة مناشف",
   "home.bathroom.kk_0075": "ستارة دش",
+  "home.bathroom.kk_0076": "مغسلة",
   "home.bathroom.kk_0078": "غسول فم",
+  "home.bathroom.kk_0079": "مصرف",
   "home.bedroom.kk_0082": "وسادة",
   "home.bedroom.kk_0085": "خزانة ملابس",
+  "home.bedroom.kk_0086": "منبه",
   "home.bedroom.kk_0087": "مصباح طاولة",
   "home.bedroom.kk_0089": "مرتبة",
   "home.bedroom.kk_0091": "غطاء وسادة",
   "home.bedroom.kk_0092": "طاولة بجانب السرير",
+  "home.bedroom.kk_0097": "لحاف",
   "home.bedroom.kk_0100": "طاولة تزيين",
   "home.bedroom.kk_0101": "ستائر معتمة",
   "home.colors.kk_0001": "أحمر",
@@ -39,13 +50,101 @@
   "home.colors.kk_0006": "أسود",
   "home.colors.kk_0007": "برتقالي",
   "home.colors.kk_0008": "وردي",
+  "home.colors.kk_0009": "بنفسجي",
   "home.colors.kk_0010": "بني",
   "home.colors.kk_0011": "رمادي",
   "home.colors.kk_0012": "ذهبي",
   "home.colors.kk_0013": "فضي",
   "home.colors.kk_0014": "بيج",
+  "home.colors.kk_0015": "أزرق داكن",
   "home.colors.kk_0016": "فيروزي",
-  "home.colors.kk_0017": "زيتوني"
+  "home.colors.kk_0017": "زيتوني",
+  "home.colors.kk_0018": "أحمر داكن",
+  "home.colors.kk_0019": "أزرق سماوي",
+  "home.colors.kk_0020": "فاتح",
+  "home.colors.kk_0021": "داكن",
+  "home.colors.kk_0022": "أحمر فاتح",
+  "home.colors.kk_0023": "زمردي",
+  "home.colors.kk_0024": "عاجي",
+  "home.colors.kk_0025": "مزرق",
+  "home.garden_clean.kk_0155": "حديقة",
+  "home.garden_clean.kk_0156": "مكنسة",
+  "home.garden_clean.kk_0157": "دلو",
+  "home.garden_clean.kk_0158": "سلة مهملات",
+  "home.garden_clean.kk_0159": "عشب",
+  "home.garden_clean.kk_0160": "زهرة",
+  "home.garden_clean.kk_0161": "شجرة",
+  "home.garden_clean.kk_0162": "سياج",
+  "home.garden_clean.kk_0163": "بوابة",
+  "home.garden_clean.kk_0164": "تربة",
+  "home.garden_clean.kk_0165": "ممسحة",
+  "home.garden_clean.kk_0166": "مجرفة",
+  "home.garden_clean.kk_0167": "مسحوق غسيل",
+  "home.garden_clean.kk_0168": "خرطوم ماء",
+  "home.garden_clean.kk_0169": "مرش ماء",
+  "home.garden_clean.kk_0170": "أصيص زهور",
+  "home.garden_clean.kk_0171": "مجرفة",
+  "home.garden_clean.kk_0172": "مقعد حديقة",
+  "home.garden_clean.kk_0174": "سلة غسيل",
+  "home.garden_clean.kk_0175": "مشبك غسيل",
+  "home.garden_clean.kk_0177": "مشط حديقة",
+  "home.garden_clean.kk_0178": "عربة يد",
+  "home.garden_clean.kk_0179": "سماد",
+  "home.garden_clean.kk_0180": "مقص تقليم",
+  "home.kitchen.kk_0026": "مطبخ",
+  "home.kitchen.kk_0027": "صحن",
+  "home.kitchen.kk_0028": "وعاء",
+  "home.kitchen.kk_0029": "كوب",
+  "home.kitchen.kk_0030": "ملعقة",
+  "home.kitchen.kk_0032": "سكين مطبخ",
+  "home.kitchen.kk_0033": "سلطانية",
+  "home.kitchen.kk_0034": "قدر",
+  "home.kitchen.kk_0035": "مقلاة",
+  "home.kitchen.kk_0036": "إبريق شاي",
+  "home.kitchen.kk_0037": "كوب",
+  "home.kitchen.kk_0038": "طبق",
+  "home.kitchen.kk_0039": "حوض",
+  "home.kitchen.kk_0040": "صنبور",
+  "home.kitchen.kk_0041": "لوح تقطيع",
+  "home.kitchen.kk_0042": "مصفاة",
+  "home.kitchen.kk_0043": "مبشرة",
+  "home.kitchen.kk_0044": "مغرفة",
+  "home.kitchen.kk_0045": "ملعقة مسطحة",
+  "home.kitchen.kk_0046": "قشارة",
+  "home.kitchen.kk_0047": "مئزر",
+  "home.kitchen.kk_0049": "إبريق",
+  "home.kitchen.kk_0050": "غطاء",
+  "home.kitchen.kk_0051": "خزانة مطبخ",
+  "home.kitchen.kk_0052": "خفاقة",
+  "home.kitchen.kk_0053": "شوبك",
+  "home.kitchen.kk_0054": "مصفاة معكرونة",
+  "home.kitchen.kk_0055": "ملقط",
+  "home.kitchen.kk_0056": "فتاحة علب",
+  "home.kitchen.kk_0057": "مخزن",
+  "home.living.kk_0102": "غرفة معيشة",
+  "home.living.kk_0103": "أريكة",
+  "home.living.kk_0104": "كرسي",
+  "home.living.kk_0105": "طاولة",
+  "home.living.kk_0106": "سجادة",
+  "home.living.kk_0107": "ستارة",
+  "home.living.kk_0108": "باب",
+  "home.living.kk_0109": "نافذة",
+  "home.living.kk_0110": "جدار",
+  "home.living.kk_0111": "أرضية",
+  "home.living.kk_0112": "سقف",
+  "home.living.kk_0113": "رف",
+  "home.living.kk_0114": "ساعة حائط",
+  "home.living.kk_0115": "مفتاح",
+  "home.living.kk_0116": "كرسي بذراعين",
+  "home.living.kk_0117": "طاولة قهوة",
+  "home.living.kk_0118": "رف كتب",
+  "home.living.kk_0119": "بساط",
+  "home.living.kk_0120": "وسادة",
+  "home.living.kk_0121": "ممر",
+  "home.living.kk_0122": "درج",
+  "home.living.kk_0123": "شرفة",
+  "home.living.kk_0124": "مقبض باب",
+  "home.living.kk_0125": "قفل"
  },
  "gloss": {
   "core_basics.actions_and_movement.3": {
@@ -118,10 +217,20 @@
    "en": "vacuum cleaner",
    "hi": "वैक्यूम क्लीनर"
   },
+  "home.appliances.kk_0147": {
+   "ar": "مفتاح كهرباء",
+   "en": "switch",
+   "hi": "स्विच"
+  },
   "home.appliances.kk_0148": {
    "ar": "مقبس",
    "en": "socket",
    "hi": "सॉकेट"
+  },
+  "home.appliances.kk_0149": {
+   "ar": "شوكة",
+   "en": "fork",
+   "hi": "कांटा"
   },
   "home.appliances.kk_0154": {
    "ar": "منظم حرارة",
@@ -133,6 +242,11 @@
    "en": "soap",
    "hi": "साबुन"
   },
+  "home.bathroom.kk_0060": {
+   "ar": "منشفة",
+   "en": "towel",
+   "hi": "तौलिया"
+  },
   "home.bathroom.kk_0061": {
    "ar": "فرشاة أسنان",
    "en": "toothbrush",
@@ -142,6 +256,11 @@
    "ar": "معجون أسنان",
    "en": "toothpaste",
    "hi": "टूथपेस्ट"
+  },
+  "home.bathroom.kk_0063": {
+   "ar": "شامبو",
+   "en": "shampoo",
+   "hi": "शैम्पू"
   },
   "home.bathroom.kk_0064": {
    "ar": "مرآة",
@@ -153,15 +272,40 @@
    "en": "shower",
    "hi": "शावर"
   },
+  "home.bathroom.kk_0068": {
+   "ar": "إسفنجة",
+   "en": "sponge",
+   "hi": "स्पंज"
+  },
+  "home.bathroom.kk_0070": {
+   "ar": "منديل",
+   "en": "napkin",
+   "hi": "नैपकिन"
+  },
+  "home.bathroom.kk_0074": {
+   "ar": "علاقة مناشف",
+   "en": "towel rack",
+   "hi": "तौलिया रैक"
+  },
   "home.bathroom.kk_0075": {
    "ar": "ستارة دش",
    "en": "shower curtain",
    "hi": "शावर कर्टेन"
   },
+  "home.bathroom.kk_0076": {
+   "ar": "مغسلة",
+   "en": "washbasin",
+   "hi": "वॉशबेसिन"
+  },
   "home.bathroom.kk_0078": {
    "ar": "غسول فم",
    "en": "mouthwash",
    "hi": "माउथवॉश"
+  },
+  "home.bathroom.kk_0079": {
+   "ar": "مصرف",
+   "en": "drain",
+   "hi": "नाली"
   },
   "home.bedroom.kk_0082": {
    "ar": "وسادة",
@@ -172,6 +316,11 @@
    "ar": "خزانة ملابس",
    "en": "wardrobe",
    "hi": "अलमारी"
+  },
+  "home.bedroom.kk_0086": {
+   "ar": "منبه",
+   "en": "alarm clock",
+   "hi": "अलार्म घड़ी"
   },
   "home.bedroom.kk_0087": {
    "ar": "مصباح طاولة",
@@ -192,6 +341,11 @@
    "ar": "طاولة بجانب السرير",
    "en": "bedside table",
    "hi": "बेडसाइड टेबल"
+  },
+  "home.bedroom.kk_0097": {
+   "ar": "لحاف",
+   "en": "duvet",
+   "hi": "रजाई"
   },
   "home.bedroom.kk_0100": {
    "ar": "طاولة تزيين",
@@ -243,6 +397,11 @@
    "en": "pink",
    "hi": "गुलाबी"
   },
+  "home.colors.kk_0009": {
+   "ar": "بنفسجي",
+   "en": "purple",
+   "hi": "बैंगनी"
+  },
   "home.colors.kk_0010": {
    "ar": "بني",
    "en": "brown",
@@ -268,6 +427,11 @@
    "en": "beige",
    "hi": "बेज"
   },
+  "home.colors.kk_0015": {
+   "ar": "أزرق داكن",
+   "en": "dark blue",
+   "hi": "गहरा नीला"
+  },
   "home.colors.kk_0016": {
    "ar": "فيروزي",
    "en": "turquoise",
@@ -277,6 +441,436 @@
    "ar": "زيتوني",
    "en": "olive",
    "hi": "जैतूनी"
+  },
+  "home.colors.kk_0018": {
+   "ar": "أحمر داكن",
+   "en": "dark red",
+   "hi": "गहरा लाल"
+  },
+  "home.colors.kk_0019": {
+   "ar": "أزرق سماوي",
+   "en": "sky blue",
+   "hi": "आसमानी"
+  },
+  "home.colors.kk_0020": {
+   "ar": "فاتح",
+   "en": "light",
+   "hi": "हल्का"
+  },
+  "home.colors.kk_0021": {
+   "ar": "داكن",
+   "en": "dark",
+   "hi": "गहरा"
+  },
+  "home.colors.kk_0022": {
+   "ar": "أحمر فاتح",
+   "en": "light red",
+   "hi": "हल्का लाल"
+  },
+  "home.colors.kk_0023": {
+   "ar": "زمردي",
+   "en": "emerald",
+   "hi": "पन्ना हरा"
+  },
+  "home.colors.kk_0024": {
+   "ar": "عاجي",
+   "en": "ivory",
+   "hi": "हाथीदांत रंग"
+  },
+  "home.colors.kk_0025": {
+   "ar": "مزرق",
+   "en": "bluish",
+   "hi": "नीला सा"
+  },
+  "home.garden_clean.kk_0155": {
+   "ar": "حديقة",
+   "en": "garden",
+   "hi": "बगीचा"
+  },
+  "home.garden_clean.kk_0156": {
+   "ar": "مكنسة",
+   "en": "broom",
+   "hi": "झाड़ू"
+  },
+  "home.garden_clean.kk_0157": {
+   "ar": "دلو",
+   "en": "bucket",
+   "hi": "बाल्टी"
+  },
+  "home.garden_clean.kk_0158": {
+   "ar": "سلة مهملات",
+   "en": "trash can",
+   "hi": "कूड़ेदान"
+  },
+  "home.garden_clean.kk_0159": {
+   "ar": "عشب",
+   "en": "grass",
+   "hi": "घास"
+  },
+  "home.garden_clean.kk_0160": {
+   "ar": "زهرة",
+   "en": "flower",
+   "hi": "फूल"
+  },
+  "home.garden_clean.kk_0161": {
+   "ar": "شجرة",
+   "en": "tree",
+   "hi": "पेड़"
+  },
+  "home.garden_clean.kk_0162": {
+   "ar": "سياج",
+   "en": "fence",
+   "hi": "बाड़"
+  },
+  "home.garden_clean.kk_0163": {
+   "ar": "بوابة",
+   "en": "gate",
+   "hi": "फाटक"
+  },
+  "home.garden_clean.kk_0164": {
+   "ar": "تربة",
+   "en": "soil",
+   "hi": "मिट्टी"
+  },
+  "home.garden_clean.kk_0165": {
+   "ar": "ممسحة",
+   "en": "mop",
+   "hi": "पोछा"
+  },
+  "home.garden_clean.kk_0166": {
+   "ar": "مجرفة",
+   "en": "dustpan",
+   "hi": "सूप"
+  },
+  "home.garden_clean.kk_0167": {
+   "ar": "مسحوق غسيل",
+   "en": "laundry detergent",
+   "hi": "डिटर्जेंट"
+  },
+  "home.garden_clean.kk_0168": {
+   "ar": "خرطوم ماء",
+   "en": "garden hose",
+   "hi": "पाइप"
+  },
+  "home.garden_clean.kk_0169": {
+   "ar": "مرش ماء",
+   "en": "watering can",
+   "hi": "फुहारा"
+  },
+  "home.garden_clean.kk_0170": {
+   "ar": "أصيص زهور",
+   "en": "flower pot",
+   "hi": "गमला"
+  },
+  "home.garden_clean.kk_0171": {
+   "ar": "مجرفة",
+   "en": "shovel",
+   "hi": "फावड़ा"
+  },
+  "home.garden_clean.kk_0172": {
+   "ar": "مقعد حديقة",
+   "en": "garden bench",
+   "hi": "बगीचे की बेंच"
+  },
+  "home.garden_clean.kk_0174": {
+   "ar": "سلة غسيل",
+   "en": "laundry basket",
+   "hi": "कपड़ों की टोकरी"
+  },
+  "home.garden_clean.kk_0175": {
+   "ar": "مشبك غسيل",
+   "en": "clothespin",
+   "hi": "चिमटी"
+  },
+  "home.garden_clean.kk_0177": {
+   "ar": "مشط حديقة",
+   "en": "rake",
+   "hi": "पंजा"
+  },
+  "home.garden_clean.kk_0178": {
+   "ar": "عربة يد",
+   "en": "wheelbarrow",
+   "hi": "ठेला"
+  },
+  "home.garden_clean.kk_0179": {
+   "ar": "سماد",
+   "en": "fertilizer",
+   "hi": "खाद"
+  },
+  "home.garden_clean.kk_0180": {
+   "ar": "مقص تقليم",
+   "en": "pruning shears",
+   "hi": "बगीचे की कैंची"
+  },
+  "home.kitchen.kk_0026": {
+   "ar": "مطبخ",
+   "en": "kitchen",
+   "hi": "रसोई"
+  },
+  "home.kitchen.kk_0027": {
+   "ar": "صحن",
+   "en": "plate",
+   "hi": "थाली"
+  },
+  "home.kitchen.kk_0028": {
+   "ar": "وعاء",
+   "en": "bowl",
+   "hi": "कटोरी"
+  },
+  "home.kitchen.kk_0029": {
+   "ar": "كوب",
+   "en": "glass",
+   "hi": "गिलास"
+  },
+  "home.kitchen.kk_0030": {
+   "ar": "ملعقة",
+   "en": "spoon",
+   "hi": "चम्मच"
+  },
+  "home.kitchen.kk_0032": {
+   "ar": "سكين مطبخ",
+   "en": "kitchen knife",
+   "hi": "चाकू"
+  },
+  "home.kitchen.kk_0033": {
+   "ar": "سلطانية",
+   "en": "bowl",
+   "hi": "कटोरा"
+  },
+  "home.kitchen.kk_0034": {
+   "ar": "قدر",
+   "en": "pot",
+   "hi": "पतीला"
+  },
+  "home.kitchen.kk_0035": {
+   "ar": "مقلاة",
+   "en": "frying pan",
+   "hi": "तवा"
+  },
+  "home.kitchen.kk_0036": {
+   "ar": "إبريق شاي",
+   "en": "kettle",
+   "hi": "केतली"
+  },
+  "home.kitchen.kk_0037": {
+   "ar": "كوب",
+   "en": "mug",
+   "hi": "मग"
+  },
+  "home.kitchen.kk_0038": {
+   "ar": "طبق",
+   "en": "dish",
+   "hi": "परात"
+  },
+  "home.kitchen.kk_0039": {
+   "ar": "حوض",
+   "en": "sink",
+   "hi": "सिंक"
+  },
+  "home.kitchen.kk_0040": {
+   "ar": "صنبور",
+   "en": "faucet",
+   "hi": "नल"
+  },
+  "home.kitchen.kk_0041": {
+   "ar": "لوح تقطيع",
+   "en": "cutting board",
+   "hi": "चॉपिंग बोर्ड"
+  },
+  "home.kitchen.kk_0042": {
+   "ar": "مصفاة",
+   "en": "strainer",
+   "hi": "छलनी"
+  },
+  "home.kitchen.kk_0043": {
+   "ar": "مبشرة",
+   "en": "grater",
+   "hi": "कद्दूकस"
+  },
+  "home.kitchen.kk_0044": {
+   "ar": "مغرفة",
+   "en": "ladle",
+   "hi": "करछी"
+  },
+  "home.kitchen.kk_0045": {
+   "ar": "ملعقة مسطحة",
+   "en": "spatula",
+   "hi": "पलटा"
+  },
+  "home.kitchen.kk_0046": {
+   "ar": "قشارة",
+   "en": "peeler",
+   "hi": "छीलने वाला"
+  },
+  "home.kitchen.kk_0047": {
+   "ar": "مئزر",
+   "en": "apron",
+   "hi": "एप्रन"
+  },
+  "home.kitchen.kk_0049": {
+   "ar": "إبريق",
+   "en": "pitcher",
+   "hi": "जग"
+  },
+  "home.kitchen.kk_0050": {
+   "ar": "غطاء",
+   "en": "lid",
+   "hi": "ढक्कन"
+  },
+  "home.kitchen.kk_0051": {
+   "ar": "خزانة مطبخ",
+   "en": "kitchen cabinet",
+   "hi": "रसोई की अलमारी"
+  },
+  "home.kitchen.kk_0052": {
+   "ar": "خفاقة",
+   "en": "whisk",
+   "hi": "फेंटने वाला"
+  },
+  "home.kitchen.kk_0053": {
+   "ar": "شوبك",
+   "en": "rolling pin",
+   "hi": "बेलन"
+  },
+  "home.kitchen.kk_0054": {
+   "ar": "مصفاة معكرونة",
+   "en": "colander",
+   "hi": "छलनी"
+  },
+  "home.kitchen.kk_0055": {
+   "ar": "ملقط",
+   "en": "tongs",
+   "hi": "चिमटा"
+  },
+  "home.kitchen.kk_0056": {
+   "ar": "فتاحة علب",
+   "en": "can opener",
+   "hi": "डिब्बा खोलने वाला"
+  },
+  "home.kitchen.kk_0057": {
+   "ar": "مخزن",
+   "en": "pantry",
+   "hi": "भंडार"
+  },
+  "home.living.kk_0102": {
+   "ar": "غرفة معيشة",
+   "en": "living room",
+   "hi": "बैठक"
+  },
+  "home.living.kk_0103": {
+   "ar": "أريكة",
+   "en": "sofa",
+   "hi": "सोफा"
+  },
+  "home.living.kk_0104": {
+   "ar": "كرسي",
+   "en": "chair",
+   "hi": "कुर्सी"
+  },
+  "home.living.kk_0105": {
+   "ar": "طاولة",
+   "en": "table",
+   "hi": "मेज़"
+  },
+  "home.living.kk_0106": {
+   "ar": "سجادة",
+   "en": "carpet",
+   "hi": "कालीन"
+  },
+  "home.living.kk_0107": {
+   "ar": "ستارة",
+   "en": "curtain",
+   "hi": "पर्दा"
+  },
+  "home.living.kk_0108": {
+   "ar": "باب",
+   "en": "door",
+   "hi": "दरवाज़ा"
+  },
+  "home.living.kk_0109": {
+   "ar": "نافذة",
+   "en": "window",
+   "hi": "खिड़की"
+  },
+  "home.living.kk_0110": {
+   "ar": "جدار",
+   "en": "wall",
+   "hi": "दीवार"
+  },
+  "home.living.kk_0111": {
+   "ar": "أرضية",
+   "en": "floor",
+   "hi": "फर्श"
+  },
+  "home.living.kk_0112": {
+   "ar": "سقف",
+   "en": "ceiling",
+   "hi": "छत"
+  },
+  "home.living.kk_0113": {
+   "ar": "رف",
+   "en": "shelf",
+   "hi": "शेल्फ"
+  },
+  "home.living.kk_0114": {
+   "ar": "ساعة حائط",
+   "en": "wall clock",
+   "hi": "दीवार घड़ी"
+  },
+  "home.living.kk_0115": {
+   "ar": "مفتاح",
+   "en": "key",
+   "hi": "चाबी"
+  },
+  "home.living.kk_0116": {
+   "ar": "كرسي بذراعين",
+   "en": "armchair",
+   "hi": "आरामकुर्सी"
+  },
+  "home.living.kk_0117": {
+   "ar": "طاولة قهوة",
+   "en": "coffee table",
+   "hi": "कॉफी टेबल"
+  },
+  "home.living.kk_0118": {
+   "ar": "رف كتب",
+   "en": "bookshelf",
+   "hi": "किताबों की अलमारी"
+  },
+  "home.living.kk_0119": {
+   "ar": "بساط",
+   "en": "rug",
+   "hi": "दरी"
+  },
+  "home.living.kk_0120": {
+   "ar": "وسادة",
+   "en": "cushion",
+   "hi": "कुशन"
+  },
+  "home.living.kk_0121": {
+   "ar": "ممر",
+   "en": "hallway",
+   "hi": "गलियारा"
+  },
+  "home.living.kk_0122": {
+   "ar": "درج",
+   "en": "stairs",
+   "hi": "सीढ़ी"
+  },
+  "home.living.kk_0123": {
+   "ar": "شرفة",
+   "en": "balcony",
+   "hi": "बालकनी"
+  },
+  "home.living.kk_0124": {
+   "ar": "مقبض باب",
+   "en": "door handle",
+   "hi": "दरवाज़े का हैंडल"
+  },
+  "home.living.kk_0125": {
+   "ar": "قفل",
+   "en": "lock",
+   "hi": "ताला"
   }
  },
  "items": {
