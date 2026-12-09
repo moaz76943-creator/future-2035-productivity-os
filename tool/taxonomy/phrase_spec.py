@@ -92,7 +92,7 @@ A2|what a beautiful day
 A2|any plans for the weekend
 A2|nothing much, just working
 B2|what do you do in your free time
-A2|really? Tell me more
+A2|tell me more
 A1|that makes sense
 A1|by the way
 A2|what a small world
@@ -226,7 +226,6 @@ B1|could you give me a moment
 B1|can I ask you a quick question
 B1|why do not we grab some lunch
 B1|how about going for a walk
-A1|I am in
 A1|maybe another time
 B1|could you pass me that book
 A2|may I borrow your pen
@@ -292,21 +291,7 @@ A1|above all
 A2|at the same time
 A1|to be clear
 A1|in conclusion
-A1|piece of cake
-A1|under the weather
-A2|once in a blue moon
-A2|better late than never
-A2|so far, so good
-A2|easier said than done
-B1|time flies when you are having fun
-A2|actions speak louder than words
-A2|better safe than sorry
-B1|every cloud has a silver lining
 A2|in the long run
-A2|keep an eye on it
-A2|make up your mind
-A2|on the same page
-A2|out of the blue
 A2|think outside the box"""),
   ('formal', 'Formal courtesy', '🤝', """B1|best regards
 B1|kind regards
@@ -430,7 +415,6 @@ A2|I need a different size
 B1|the color is too bright
 A1|it fits perfectly
 A2|where are the fitting rooms
-B1|it is a bit too tight
 A2|let us try something new
 B1|that jacket looks great on you
 B1|where did you get those shoes
@@ -789,7 +773,6 @@ A2|let us touch base later
 A2|can you handle this task
 B1|I need to take a day off
 A2|great job on the project
-B1|let us call it a day
 B1|what is our top priority today
 A2|let us divide the tasks
 B1|I am working on the report
@@ -973,7 +956,7 @@ A2|it is urgent
 A2|please come quickly
 A2|I lost my passport
 A2|my wallet was stolen
-A2|there is been an accident
+A2|there has been an accident
 A2|where is the emergency exit
 A2|please call the fire department
 A1|someone is injured
@@ -1007,11 +990,8 @@ B1|could you call me back
 A2|can you call me later
 A2|who is calling
 B1|I cannot talk right now
-A2|hello, who is speaking
 A2|hold on a moment, please
-B2|I am sorry, he is not available right now
 A2|can I leave a message
-B2|could you ask him to call me back
 A2|sorry, you are breaking up
 A2|I can barely hear you
 B1|I think you have the wrong number
@@ -1146,14 +1126,12 @@ A2|that sounds interesting
 A2|it is up to you
 B1|I have no preference
 A2|I think I am lost
-A1|I think that
 B1|what do you think about this
 A2|from my point of view
 A2|if you ask me
 A2|you are absolutely right
 A1|exactly
 A1|good point
-B1|I see what you mean, but
 B1|I am not so sure about that
 A1|I respectfully disagree
 A2|that is not true
@@ -1161,7 +1139,6 @@ A2|let us agree to disagree
 A2|it depends on the situation
 B1|that is a very fair point
 A2|I could not agree more
-B2|you took the words right out of my mouth
 B1|I am with you on that
 B1|that makes a lot of sense
 B1|I am afraid I do not agree
@@ -1198,9 +1175,7 @@ B1|say hello to everyone for me
 B1|I have two brothers and one sister
 A2|my parents live nearby
 B1|we are having a family gathering
-B1|you are like a brother to me
 B1|let us visit them this weekend
-A2|he takes after his father
 B1|I am glad we stayed in touch
 B1|let us invite them over for dinner
 A2|family always comes first"""),
@@ -1372,7 +1347,6 @@ A2|remember to stretch after exercising
 A2|stay hydrated during your workout
 B1|let us play a game of football
 B1|the match ended in a draw
-A2|he scored an amazing goal
 B1|swimming is great for your back
 B1|take a short rest between sets
 B1|what kind of movies do you like

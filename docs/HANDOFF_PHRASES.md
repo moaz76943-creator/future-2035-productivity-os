@@ -90,3 +90,7 @@ Batch 34 (docs only): HANDOFF_PHRASES.md summary of waves 2-3, lint tool and ope
 - 122 new seeds appended to `tool/taxonomy/phrase_spec.py` (about 3 per section; `phrase_sections.json` now 847 phrases). Source lists live in `tool/handwork/w4_seeds.py`; `tool/handwork/w4.py` builds the data files from one numbered line per seed (`NNN translation`, index-checked, an index alone = blank cell).
 - Batch 35: ar de fr es it nl ru pt (951 cells). Batch 36: pl tr uk cs sv (725). Batch 37: ko ja zh th (601). Batch 38: ro hu fi el bg da (845). Batch 39: id ms vi ca hr sk (843). Batch 40: sr sl nb fil (602). Batch 41: bn hi fa ur (606). Total 5173 accepted cells. zh_Hant still to convert (`tool/handwork/zh_hant_convert.py`) once zh cells land in content-packs.
 - Progress against the 1,200-seed goal: 180 + 122 = 302 written, about 898 still to add (about 3 per section so far; sections need about 30 more each).
+
+## Wave 5 (seeds imported from the owner's two pasted English/Arabic batches)
+- `tool/handwork/w5_import_src.py` (raw English, topics 1-40 minus banking 15 and grooming 34) -> `w5_import.py` (normalise, deny list, dedupe vs existing seeds, topic->section map, HEURISTIC CEFR by length) -> `w5_seeds.json` + `phrase_spec.py`. Idioms/gendered/fragments were pruned by hand; 598 seeds remain, 6 of them are vocabulary concepts (skipped by `w5.py`).
+- `w5.py` (sorted A1..B2, batch = slice A:B, index-checked blocks like w4). Batch 42-48: slice 0:74, ar + 38 Tier-A languages (pt neutral wording). No native review of any cell.

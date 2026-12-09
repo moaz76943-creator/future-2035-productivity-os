@@ -431,6 +431,10 @@
        "level": "A1"
       },
       {
+       "en": "tell me more",
+       "level": "A2"
+      },
+      {
        "en": "are you from here",
        "level": "A2"
       },
@@ -466,10 +470,6 @@
       },
       {
        "en": "nothing much, just working",
-       "level": "A2"
-      },
-      {
-       "en": "really? Tell me more",
        "level": "A2"
       },
       {
@@ -1212,10 +1212,6 @@
        "level": "A1"
       },
       {
-       "en": "I am in",
-       "level": "A1"
-      },
-      {
        "en": "maybe another time",
        "level": "A1"
       },
@@ -1608,15 +1604,7 @@
        "level": "A1"
       },
       {
-       "en": "piece of cake",
-       "level": "A1"
-      },
-      {
        "en": "to be clear",
-       "level": "A1"
-      },
-      {
-       "en": "under the weather",
        "level": "A1"
       },
       {
@@ -1668,18 +1656,6 @@
        "level": "A2"
       },
       {
-       "en": "better late than never",
-       "level": "A2"
-      },
-      {
-       "en": "better safe than sorry",
-       "level": "A2"
-      },
-      {
-       "en": "easier said than done",
-       "level": "A2"
-      },
-      {
        "en": "in addition to that",
        "level": "A2"
       },
@@ -1688,23 +1664,7 @@
        "level": "A2"
       },
       {
-       "en": "make up your mind",
-       "level": "A2"
-      },
-      {
        "en": "on the other hand",
-       "level": "A2"
-      },
-      {
-       "en": "on the same page",
-       "level": "A2"
-      },
-      {
-       "en": "out of the blue",
-       "level": "A2"
-      },
-      {
-       "en": "so far, so good",
        "level": "A2"
       },
       {
@@ -1712,19 +1672,7 @@
        "level": "A2"
       },
       {
-       "en": "actions speak louder than words",
-       "level": "A2"
-      },
-      {
        "en": "I do not know yet",
-       "level": "A2"
-      },
-      {
-       "en": "keep an eye on it",
-       "level": "A2"
-      },
-      {
-       "en": "once in a blue moon",
        "level": "A2"
       },
       {
@@ -1754,14 +1702,6 @@
       },
       {
        "en": "let me think about it",
-       "level": "B1"
-      },
-      {
-       "en": "every cloud has a silver lining",
-       "level": "B1"
-      },
-      {
-       "en": "time flies when you are having fun",
        "level": "B1"
       },
       {
@@ -2768,10 +2708,6 @@
       },
       {
        "en": "I need to change my clothes",
-       "level": "B1"
-      },
-      {
-       "en": "it is a bit too tight",
        "level": "B1"
       },
       {
@@ -4844,10 +4780,6 @@
        ]
       },
       {
-       "en": "let us call it a day",
-       "level": "B1"
-      },
-      {
        "en": "please send me the final version",
        "level": "B1"
       },
@@ -5828,7 +5760,7 @@
        "level": "A2"
       },
       {
-       "en": "there is been an accident",
+       "en": "there has been an accident",
        "level": "A2"
       },
       {
@@ -5989,10 +5921,6 @@
        ]
       },
       {
-       "en": "hello, who is speaking",
-       "level": "A2"
-      },
-      {
        "en": "sorry, we got disconnected",
        "level": "A2"
       },
@@ -6100,19 +6028,11 @@
        ]
       },
       {
-       "en": "could you ask him to call me back",
-       "level": "B2"
-      },
-      {
        "en": "I will call you back in ten minutes",
        "level": "B2"
       },
       {
        "en": "let me call you from a better spot",
-       "level": "B2"
-      },
-      {
-       "en": "I am sorry, he is not available right now",
        "level": "B2"
       },
       {
@@ -6704,10 +6624,6 @@
        "level": "A1"
       },
       {
-       "en": "I think that",
-       "level": "A1"
-      },
-      {
        "en": "on the contrary",
        "level": "A1"
       },
@@ -6836,10 +6752,6 @@
        "level": "B1"
       },
       {
-       "en": "I see what you mean, but",
-       "level": "B1"
-      },
-      {
        "en": "let us look at both sides",
        "level": "B1"
       },
@@ -6876,10 +6788,6 @@
        "keys": [
         "phrases.opinion.i_would_rather_stay_at_home"
        ]
-      },
-      {
-       "en": "you took the words right out of my mouth",
-       "level": "B2"
       },
       {
        "en": "on the one hand but on the other hand",
@@ -6953,10 +6861,6 @@
        "keys": [
         "phrases.friends.he_is_my_best_friend"
        ]
-      },
-      {
-       "en": "he takes after his father",
-       "level": "A2"
       },
       {
        "en": "I am an only child",
@@ -7041,10 +6945,6 @@
       },
       {
        "en": "thanks for always being there for me",
-       "level": "B1"
-      },
-      {
-       "en": "you are like a brother to me",
        "level": "B1"
       },
       {
@@ -7815,10 +7715,6 @@
       },
       {
        "en": "do you work out regularly",
-       "level": "A2"
-      },
-      {
-       "en": "he scored an amazing goal",
        "level": "A2"
       },
       {
