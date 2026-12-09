@@ -1,4 +1,8 @@
 {
+ "life.feelings.apathetic": "ilgisiz",
+ "life.feelings.indifferent": "kayıtsız",
+ "life.shopping.credit_card": "kredi kartı",
+ "life.shopping.tax": "vergi",
  "study.core_verbs.eat": {
   "reason": "repeated word (degenerate text)",
   "word": "yemek yemek"
@@ -10,5 +14,6 @@
  "v_tr_02087": {
   "reason": "repeated word (degenerate text)",
   "word": "zaman zaman"
- }
+ },
+ "world.buildings_places.bank": "banka"
 }
