@@ -1,0 +1,127 @@
+branch,en,be,hy,ka,az,kk,uz
+world.directions,flank,флангі,թև,ფლანგი,cinah,қапталы,qanot
+world.directions,zenith,зеніт,զենիթ,ზენიტი,zenit,зенит,zenit
+world.directions,aligned,выраўнаваны,հավասարեցված,გასწორებული,düzləşdirilmiş,туралаған,tekislangan
+world.directions,lateral,бакавы,կողային,გვერდითი,yan,бүйірлік,yon
+world.directions,outward,вонкі,դեպի դուրս,გარეთკენ,xaricə,сыртқа,tashqariga
+world.directions,spatial,прасторавы,տարածական,სივრცითი,məkan,кеңістіктік,fazoviy
+world.directions,adjacent,сумежны,հարակից,მიმდებარე,qonşu,көрші,qo'shni
+world.directions,latitude,шырата,լայնություն,განედი,en dairəsi,ендік,kenglik
+world.directions,vertical,вертыкальны,ուղղահայաց,ვერტიკალური,şaquli,тік,vertikal
+world.directions,vicinity,наваколле,շրջակայք,შემოგარენი,ətraf,төңірек,atrof
+world.directions,longitude,даўгата,երկայնություն,გრძედი,uzunluq dairəsi,бойлық,uzunlik
+world.directions,perimeter,перыметр,պարագիծ,პერიმეტრი,perimetr,периметр,perimetr
+world.directions,periphery,перыферыя,ծայրամաս,პერიფერია,periferiya,шеткері,chekka
+world.directions,proximity,блізкасць,մոտիկություն,სიახლოვე,yaxınlıq,жақындық,yaqinlik
+world.directions,concentric,канцэнтрычны,համակենտրոն,კონცენტრული,konsentrik,шоғырлас,konsentrik
+world.directions,foreground,пярэдні план,առաջին պլան,წინა პლანი,ön plan,алдыңғы жоспар,oldingi reja
+world.directions,horizontal,гарызантальны,հորիզոնական,ჰორიზონტალური,üfüqi,көлденең,gorizontal
+world.directions,coordinates,каардынаты,կոորդինատներ,კოორდინატები,koordinatlar,координаттар,koordinatalar
+world.directions,orientation,арыентацыя,կողմնորոշում,ორიენტაცია,istiqamət,бағдар,yo'nalish
+world.directions,perpendicular,перпендыкулярны,ուղղահայաց,პერპენდიკულარული,perpendikulyar,перпендикуляр,perpendikulyar
+world.directions,northeast,паўночны ўсход,հյուսիսարևելք,ჩრდილო-აღმოსავლეთი,şimal-şərq,солтүстік-шығыс,shimoli-sharq
+world.directions,southwest,паўднёвы захад,հարավարևմուտք,სამხრეთ-დასავლეთი,cənub-qərb,оңтүстік-батыс,janubi-g'arb
+world.directions,how far,як далёка,որքան հեռու,რა მანძილზეა,nə qədər uzaqdır,қаншалықты алыс,qanchalik uzoq
+world.directions,behind you,за вамі,ձեր հետևում,თქვენს უკან,arxanızda,артыңызда,orqangizda
+world.directions,walking distance,адлегласць пешшу,քայլելու հեռավորություն,ფეხით მისასვლელი,piyada məsafə,жаяу жүру қашықтығы,piyoda masofa
+world.directions,cardinal directions,бакі свету,աշխարհի կողմեր,მხარეები,dünyanın tərəfləri,әлем тараптары,dunyo tomonlari
+world.directions,on the left,злева,ձախ կողմում,მარცხნივ,solda,сол жақта,chapda
+world.directions,on the right,справа,աջ կողմում,მარჯვნივ,sağda,оң жақта,o'ngda
+world.directions,at the corner,на рагу,անկյունում,კუთხეში,küncdə,бұрышта,burchakda
+world.directions,follow the road,ідзіце па дарозе,հետևեք ճանապարհին,გაჰყევით გზას,yolla gedin,жолмен жүріңіз,yo'l bo'ylab yuring
+world.directions,midway,на паўдарогі,կես ճանապարհին,შუა გზაზე,yarı yolda,жарты жолда,yarim yo'lda
+world.directions,margin,поле,լուսանցք,ველი,haşiyə,шет,chekka
+world.directions,heading,напрамак,ուղղություն,მიმართულება,istiqamət,бағыт,yo'nalish
+world.directions,linear,лінейны,գծային,წრფივი,xətti,сызықтық,chiziqli
+world.directions,vector,вектар,վեկտոր,ვექტორი,vektor,вектор,vektor
+world.directions,adjoining,сумежны,հարակից,მოსაზღვრე,bitişik,шектес,tutash
+world.directions,intersecting,перасякальны,հատվող,გადამკვეთი,kəsişən,қиылысатын,kesishuvchi
+world.directions,north side,паўночны бок,հյուսիսային կողմ,ჩრდილოეთი მხარე,şimal tərəf,солтүстік жақ,shimoliy tomon
+world.directions,opposite side,супрацьлеглы бок,հակառակ կողմ,საპირისპირო მხარე,əks tərəf,қарсы жақ,qarama-qarshi tomon
+life.clothing,cape,накідка,թիկնոց,მოსასხამი,plaş,жамылғы,yopinchiq
+life.clothing,cloak,плашч,թիկնոց,მოსასხამი,plaş,шапан,plash
+life.clothing,tunic,туніка,տունիկա,ტუნიკა,tunika,туника,tunika
+life.clothing,blazer,пінжак,բլեյզեր,ბლეიზერი,blazer,пиджак,pidjak
+life.clothing,hoodie,худзі,հուդի,ჰუდი,kapüşonlu,капюшонды,kapyushonli
+life.clothing,kaftan,каптан,կաֆտան,კაფტანი,kaftan,кафтан,kaftan
+life.clothing,kimono,кімано,կիմոնո,კიმონო,kimono,кимоно,kimono
+life.clothing,poncho,пончо,պոնչո,პონჩო,poncho,пончо,poncho
+life.clothing,sarong,саронг,սարոնգ,სარონგი,sarong,саронг,sarong
+life.clothing,apparel,адзенне,հագուստ,ტანსაცმელი,geyim,киім,kiyim
+life.clothing,bandana,бандана,բանդանա,ბანდანა,bandana,бандана,bandana
+life.clothing,garment,адзенне,հագուստ,სამოსი,geyim,киім,kiyim
+life.clothing,cardigan,кардыган,կարդիգան,კარდიგანი,kardiqan,кардиган,kardigan
+life.clothing,headband,павязка,գլխակապ,თავსაკრავი,baş bandı,бас таңғыш,bosh bandi
+life.clothing,jumpsuit,камбінезон,կոմբինեզոն,კომბინეზონი,kombinezon,комбинезон,kombinezon
+life.clothing,overalls,камбінезон,աշխատանքային համազգեստ,კომბინეზონი,kombinezon,комбинезон,kombinezon
+life.clothing,overcoat,паліто,վերարկու,პალტო,palto,пальто,palto
+life.clothing,sportswear,спартыўная адзенне,մարզահագուստ,სპორტული ტანსაცმელი,idman geyimi,спорт киімі,sport kiyimi
+life.clothing,sweatpants,спартыўныя штаны,մարզական տաբատ,სპორტული შარვალი,idman şalvarı,спорт шалбары,sport shimi
+life.clothing,windbreaker,ветраўхоўка,քամուց պաշտպանող բաճկոն,ქარსაფარი,küləkkeçirməz gödəkçə,жел өтпейтін күртеше,shamolkesar
+life.clothing,trench coat,плашч,թիկնոց-վերարկու,ტრენჩი,plaş,плащ,plash
+life.clothing,vest,камізэлька,ժիլետ,ჟილეტი,jilet,жилет,jilet
+life.clothing,jeans,джынсы,ջինս,ჯინსი,cins,джинсы,jinsi
+life.clothing,shawl,шаль,շալ,შალი,şal,,ro'mol
+life.clothing,fabric,тканіна,կտոր,ქსოვილი,parça,мата,mato
+life.clothing,shorts,шорты,շորտեր,შორტები,şort,шорты,shorti
+life.clothing,t-shirt,футболка,շապիկ,მაისური,köynək,футболка,futbolka
+life.clothing,tracksuit,спартыўны касцюм,մարզահագուստ,სპორტული კოსტუმი,idman kostyumu,спорт костюмі,sport kostyumi
+life.clothing,undershirt,майка,ներքնաշապիկ,ტრიკო,alt köynək,іш көйлек,ichki ko'ylak
+life.clothing,handkerchief,насоўка,թաշկինակ,ცხვირსახოცი,dəsmal,орамал,ro'molcha
+life.clothing,bow tie,гальштук-матылёк,թիթեռ փողկապ,პეპელა,kəpənək qalstuk,көбелек галстук,kapalak galstuk
+life.clothing,flip flops,шлёпанцы,հողաթափեր,ფლიპ-ფლოპები,şlyopka,шлепанец,shippak
+life.clothing,knitwear,трыкатаж,տրիկոտաժ,ტრიკოტაჟი,trikotaj,трикотаж,trikotaj
+life.clothing,rainwear,дажджавік,անձրևանոց հագուստ,წვიმის ტანსაცმელი,yağış geyimi,жаңбыр киімі,yomg'ir kiyimi
+life.clothing,workwear,рабочае адзенне,աշխատանքային հագուստ,სამუშაო ტანსაცმელი,iş geyimi,жұмыс киімі,ish kiyimi
+life.clothing,outerwear,верхняе адзенне,վերնահագուստ,ზედა ტანსაცმელი,üst geyim,сырт киім,ustki kiyim
+life.clothing,headwear,галаўныя ўборы,գլխարկներ,თავსაბურავი,baş geyimi,бас киім,bosh kiyim
+life.clothing,fleece jacket,флісавая куртка,ֆլիսե բաճկոն,ფლისის ქურთუკი,flis gödəkçə,флис күртеше,flis kurtka
+life.clothing,anorak,анарак,անորակ,ანორაკი,anorak,анорак,anorak
+life.clothing,joggers,джогеры,ջոգերներ,ჯოგერები,cogger,джоггер,jogger
+life.clothing,stole,палантын,շարֆ,შარფი,şal,шарф,sharf
+life.clothing,attire,адзенне,հագուստ,ტანსაცმელი,geyim,киім,kiyim
+life.clothing,coveralls,камбінезон,աշխատանքային համազգեստ,სპეცტანსაცმელი,kombinezon,комбинезон,kombinezon
+life.clothing,activewear,спартыўнае адзенне,մարզահագուստ,სპორტული ტანსაცმელი,idman geyimi,спорт киімі,sport kiyimi
+life.clothing,neckerchief,шыйная хустка,վզաշորիկ,ყელსახვევი,boyunbağı,мойын орамал,bo'yinbog'
+life.clothing,duffel coat,дафлкот,դաֆլ վերարկու,დაფლკოუტი,dafl palto,дафлкот,daflkot
+home.colors,tan,загарэлы,արևայրված,გარუჯული,qaralmış,күнге күйген,qoramtir
+home.colors,cyan,блакітны,ցիան,ცისფერი,firuzəyi,көгілдір,zangori
+home.colors,cream,крэмавы,կրեմ,კრემისფერი,krem,кілегей түсті,krem rang
+home.colors,khaki,хакі,խակի,ხაკი,xaki,хаки,xaki
+home.colors,lemon,лімонны,կիտրոնագույն,ლიმონისფერი,limon rəngli,лимон түсті,limon rang
+home.colors,pearl,жэмчужны,մարգարտագույն,მარგალიტისფერი,mirvari,інжу түсті,injuday
+home.colors,violet,фіялкавы,մանուշակագույն,იისფერი,bənövşəyi,күлгін,binafsha
+home.colors,magenta,пурпурны,մագենտա,მაგენტა,magenta,қызылкүрең,magenta
+home.colors,platinum,плацінавы,պլատինե,პლატინისფერი,platin,платина түсті,platina
+home.colors,ivory,слановая костка,փղոսկրագույն,სპილოს ძვლისფერი,fil sümüyü,піл сүйегі түсті,fil suyagi
+home.colors,lime,лайм,լայմ,ლაიმისფერი,laym,лайм,laym
+home.colors,onyx,онікс,օնիքս,ონიქსი,oniks,оникс,oniks
+home.colors,alabaster,алебастравы,ալեբաստր,ალებასტრისფერი,alabaster,алебастр,alebastr
+home.colors,jade,нефрыт,նեֆրիտ,ნეფრიტი,yaşıl nefrit,нефрит,nefrit
+home.colors,moss,мохавы,մամուռ,ხავსისფერი,yosun,мүк түсті,moxor
+home.colors,azure,лазурны,երկնագույն,ლაჟვარდი,göy,көк,zangori
+home.colors,coral,каралавы,մարջան,მარჯნისფერი,mərcan,маржан,marjon
+home.colors,lilac,бэзавы,մեղրածաղիկ,იასამნისფერი,şaftalı-bənövşəyi,алқызыл,binafsha
+home.colors,ochre,вохра,օխրա,ოხრა,oxra,охра,oxra
+home.colors,sepia,сэпія,սեպիա,სეპია,sepiya,сепия,sepiya
+home.colors,slate,сланцавы,թերթաքար,ფიქალისფერი,şifer,тақтатас түсті,shifer
+home.colors,wheat,пшанічны,ցորենագույն,ხორბლისფერი,buğda,бидай түсті,bug'doy rang
+home.colors,auburn,каштанавы,շականակագույն,წაბლისფერი,şabalıdı,қызыл қоңыр,jigarrang
+home.colors,cobalt,кобальтавы,կոբալտ,კობალტი,kobalt,кобальт,kobalt
+home.colors,garnet,гранатавы,նռնաքար,ბროწეულისფერი,nar,анар түсті,anor
+home.colors,apricot,абрыкосавы,ծիրանագույն,გარგარისფერი,ərik,өрік түсті,o'rik rang
+home.colors,fuchsia,фуксія,ֆուքսիա,ფუქსია,fuksiya,фуксия,fuksiya
+home.colors,saffron,шафрановы,քրքում,ზაფრანისფერი,zəfəran,шафран,za'faron
+home.colors,charcoal,вугальны,ածուխագույն,ნახშირისფერი,kömür,көмір түсті,ko'mir rang
+home.colors,chestnut,каштанавы,շագանակագույն,წაბლისფერი,şabalıdı,талшын түсті,kashtan rang
+home.colors,cinnamon,карычневы,դարչնագույն,დარიჩინისფერი,darçın,даршын түсті,dolchin
+home.colors,aquamarine,аквамарын,ակվամարին,აკვამარინი,akvamarin,аквамарин,akvamarin
+home.colors,steel,стальны,պողպատագույն,ფოლადისფერი,polad,болат түсті,po'lat rang
+home.colors,fawn,светла-карычневы,բաց շագանակագույն,ღია ყავისფერი,açıq qəhvəyi,ашық қоңыр,och jigarrang
+home.colors,umber,умбра,ումբրա,უმბრა,umbra,умбра,umbra
+home.colors,sienna,сіена,սիենա,სიენა,siyena,сиена,siyena
+home.colors,carmine,карамін,կարմին,კარმინი,karmin,кармин,karmin
+home.colors,cerulean,нябесна-блакітны,երկնագույն,ცისფერი,səma mavisi,аспан көк,osmon rang
+home.colors,vermilion,кінавар,ցինաբար,ცინობარი,sinabar,киноварь,kinovar
+home.colors,ultramarine,ультрамарын,ուլտրամարին,ულტრამარინი,ultramarin,ультрамарин,ultramarin
+home.colors,malachite,малахіт,մալաքիտ,მალაქიტი,malaxit,малахит,malaxit
