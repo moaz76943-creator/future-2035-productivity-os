@@ -16,7 +16,7 @@
    "iw",
    "syr"
   ],
-  "verification": "Doubtful word -> verify, never guess. Layer 1 local (hunspell + wordfreq, free, no tokens). Layer 2 translator back-check (Google Cloud Translation, or web search for a few words): the output is only used to CHECK, never copied into packs. Class A/V accept on local ok/none; B accept on ok or none (owner 2026-12-10: no key, languages Claude knows); C/D always need the translator; unverified or doubt => HOLD (packs/held), never delete. Dictionaries flagging >10% of existing words (ko ne ta hi fil ur) are noisy: doubt goes to the translator, not to hold."
+  "verification": "Doubtful word -> verify, never guess. Layer 1 local (hunspell + wordfreq, free, no tokens). Layer 2 (optional) translator back-check or web search: used only to CHECK, never copied. Owner decision 2026-12-10 (no translator key): classes A, B, V and C accept a word the local checker knows or has no opinion on; D accepts only when a dictionary knows it; any 'doubt' is HELD in packs/held (never deleted); words are single words only. Dictionaries flagging >10% of existing words (ko ne ta hi fil ur) are noisy: doubt goes to the translator when available, else hold."
  },
  "ability_classes": {
   "A": {
