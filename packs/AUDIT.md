@@ -73,7 +73,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | my | 1073 | 1 | 3 | pron: written pronunciation is not allowed |
 | th | 7039 | 0 | 103 | home.appliances.th_0049_a1: duplicate of home.appliances.television |
 | ti | 784 | 1 | 3 | pron: written pronunciation is not allowed |
-| en | 5743 | 1 | 2 | home.appliances.three_d_printer: digits |
+| en | 5777 | 1 | 2 | home.appliances.three_d_printer: digits |
 | eo | 732 | 1 | 2 | pron: written pronunciation is not allowed |
 | ja | 6046 | 0 | 40 | home.appliances.ja_0050: duplicate of home.appliances.fan |
 | af | 3496 | 0 | 20 | advanced_topics.society_and_tech.af_1: longer than 48 characters |

@@ -3745,6 +3745,11 @@
    "en": "air freshener",
    "note": "product that makes air smell pleasant"
   },
+  "all_purpose_cleaner": {
+   "emoji": "🧴",
+   "en": "all-purpose cleaner",
+   "note": "a cleaning product suitable for many surfaces"
+  },
   "bench": {
    "ar": "مقعد حديقة",
    "emoji": "",
@@ -3780,6 +3785,11 @@
    "en": "clothespin",
    "note": ""
   },
+  "clutter": {
+   "emoji": "",
+   "en": "clutter",
+   "note": "unwanted objects filling a space untidily"
+  },
   "cobweb": {
    "ar": "خيوط العنكبوت",
    "emoji": "",
@@ -3792,6 +3802,36 @@
    "en": "compost",
    "note": ""
   },
+  "cultivar": {
+   "emoji": "🌿",
+   "en": "cultivar",
+   "note": "a plant variety developed by selective breeding"
+  },
+  "cultivate": {
+   "emoji": "",
+   "en": "cultivate",
+   "note": "to prepare land and grow plants on it"
+  },
+  "deciduous": {
+   "emoji": "🌳",
+   "en": "deciduous",
+   "note": "describing a tree that sheds its leaves yearly"
+  },
+  "declutter": {
+   "emoji": "",
+   "en": "declutter",
+   "note": "to remove unwanted items to make a space tidy"
+  },
+  "deodorize": {
+   "emoji": "",
+   "en": "deodorize",
+   "note": "to remove an unpleasant smell from something"
+  },
+  "descaler": {
+   "emoji": "🧴",
+   "en": "descaler",
+   "note": "a product removing mineral deposits from kettles and pipes"
+  },
   "detergent": {
    "ar": "منظف غسيل",
    "emoji": "",
@@ -3802,6 +3842,11 @@
    "emoji": "🧴",
    "en": "disinfectant",
    "note": "product for hygienic cleaning of surfaces"
+  },
+  "dormant": {
+   "emoji": "",
+   "en": "dormant",
+   "note": "describing a plant inactive during winter"
   },
   "dust": {
    "ar": "غبار",
@@ -3821,6 +3866,11 @@
    "en": "dustpan",
    "note": ""
   },
+  "evergreen": {
+   "emoji": "🌲",
+   "en": "evergreen",
+   "note": "a plant keeping green leaves all year round"
+  },
   "fabric_softener": {
    "emoji": "🧴",
    "en": "fabric softener",
@@ -3831,6 +3881,11 @@
    "emoji": "",
    "en": "fence",
    "note": ""
+  },
+  "fertile": {
+   "emoji": "",
+   "en": "fertile",
+   "note": "describing soil rich enough for good plant growth"
   },
   "fertilizer": {
    "emoji": "🌱",
@@ -3885,6 +3940,11 @@
    "en": "gate",
    "note": ""
   },
+  "germination": {
+   "emoji": "",
+   "en": "germination",
+   "note": "the process of a seed starting to grow"
+  },
   "grass": {
    "ar": "عشب",
    "emoji": "",
@@ -3901,6 +3961,11 @@
    "en": "greenhouse",
    "note": "glass building for growing plants"
   },
+  "grime": {
+   "emoji": "",
+   "en": "grime",
+   "note": "thick dirt that builds up on surfaces"
+  },
   "hedge": {
    "emoji": "🌿",
    "en": "hedge",
@@ -3911,6 +3976,11 @@
    "emoji": "",
    "en": "hose",
    "note": ""
+  },
+  "hydroponics": {
+   "emoji": "",
+   "en": "hydroponics",
+   "note": "growing plants in water without soil"
   },
   "irrigation": {
    "emoji": "💧",
@@ -3939,6 +4009,11 @@
    "en": "lawnmower",
    "note": ""
   },
+  "limescale": {
+   "emoji": "",
+   "en": "limescale",
+   "note": "hard white mineral deposit left by water"
+  },
   "mop": {
    "ar": "ممسحة أرضية",
    "emoji": "",
@@ -3956,10 +4031,20 @@
    "en": "mulch",
    "note": "protective layer spread over soil"
   },
+  "musty": {
+   "emoji": "",
+   "en": "musty",
+   "note": "describing a stale, damp, unpleasant smell"
+  },
   "orchard": {
    "emoji": "🌳",
    "en": "orchard",
    "note": "land planted with fruit trees"
+  },
+  "overgrown": {
+   "emoji": "",
+   "en": "overgrown",
+   "note": "describing a garden covered by excessive plant growth"
   },
   "pathway": {
    "emoji": "🌿",
@@ -3971,17 +4056,72 @@
    "en": "pergola",
    "note": "garden structure with posts and open roof"
   },
+  "plunger": {
+   "emoji": "🪠",
+   "en": "plunger",
+   "note": "a tool with a rubber cup for clearing drains"
+  },
+  "pollination": {
+   "emoji": "",
+   "en": "pollination",
+   "note": "transfer of pollen to a flower to make seeds"
+  },
+  "pollinator": {
+   "emoji": "",
+   "en": "pollinator",
+   "note": "an insect or animal carrying pollen between flowers"
+  },
+  "pristine": {
+   "emoji": "",
+   "en": "pristine",
+   "note": "clean and neat, as if new and unused"
+  },
   "pruning_shears": {
    "ar": "مقص تقليم",
    "emoji": "",
    "en": "pruning shears",
    "note": ""
   },
+  "raised_bed": {
+   "emoji": "🌱",
+   "en": "raised bed",
+   "note": "a soil bed built above ground for growing plants"
+  },
   "rake": {
    "ar": "مشط حديقة",
    "emoji": "",
    "en": "rake",
    "note": ""
+  },
+  "recycling_bin": {
+   "emoji": "🗑️",
+   "en": "recycling bin",
+   "note": "a container for waste that can be recycled"
+  },
+  "rockery": {
+   "emoji": "🪨",
+   "en": "rockery",
+   "note": "a garden area made with rocks and small plants"
+  },
+  "rubber_gloves": {
+   "emoji": "🧤",
+   "en": "rubber gloves",
+   "note": "gloves worn to protect hands while cleaning"
+  },
+  "sanitize": {
+   "emoji": "",
+   "en": "sanitize",
+   "note": "to make something clean by removing germs"
+  },
+  "scour": {
+   "emoji": "",
+   "en": "scour",
+   "note": "to clean by rubbing hard with a rough material"
+  },
+  "scrub": {
+   "emoji": "",
+   "en": "scrub",
+   "note": "to rub a surface hard to remove dirt"
   },
   "seedling": {
    "ar": "شتلة",
@@ -4006,6 +4146,11 @@
    "en": "sponge",
    "note": "soft pad for washing and absorbing water"
   },
+  "spotless": {
+   "emoji": "",
+   "en": "spotless",
+   "note": "completely clean, with no dirt at all"
+  },
   "spray_bottle": {
    "ar": "زجاجة رش",
    "emoji": "",
@@ -4023,11 +4168,26 @@
    "en": "stain remover",
    "note": "product that removes marks from fabric"
   },
+  "sterilize": {
+   "emoji": "",
+   "en": "sterilize",
+   "note": "to destroy all germs using heat or chemicals"
+  },
+  "succulent": {
+   "emoji": "🌵",
+   "en": "succulent",
+   "note": "a plant with thick leaves storing water"
+  },
   "sweeping": {
    "ar": "كنس",
    "emoji": "",
    "en": "sweeping",
    "note": ""
+  },
+  "transplant": {
+   "emoji": "",
+   "en": "transplant",
+   "note": "to move a plant to a new growing place"
   },
   "trash_can": {
    "ar": "سلة مهملات",
@@ -15113,6 +15273,11 @@
    "emoji": "",
    "en": "brown sugar",
    "note": ""
+  },
+  "buckwheat": {
+   "emoji": "🌱",
+   "en": "buckwheat",
+   "note": "gluten-free pseudocereal"
   },
   "caraway": {
    "emoji": "🌿",
