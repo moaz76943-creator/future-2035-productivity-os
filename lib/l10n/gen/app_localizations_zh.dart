@@ -5208,6 +5208,30 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get readingSaveCard => '保存为卡片';
+
+  @override
+  String get sectionsPhrases => '短语';
+
+  @override
+  String get sectionsReorder => '调整分区顺序';
+
+  @override
+  String get listenSpeakTarget => '学习的语言';
+
+  @override
+  String get listenSpeakNative => '我的语言';
+
+  @override
+  String get listenSpeakBoth => '两种语言';
+
+  @override
+  String get focusBackground => '背景';
+
+  @override
+  String get focusBgColors => '纯色';
+
+  @override
+  String get focusBgDefault => '默认图片';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -10428,4 +10452,28 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get readingSaveCard => '儲存為卡片';
+
+  @override
+  String get sectionsPhrases => '短語';
+
+  @override
+  String get sectionsReorder => '調整分區順序';
+
+  @override
+  String get listenSpeakTarget => '學習的語言';
+
+  @override
+  String get listenSpeakNative => '我的語言';
+
+  @override
+  String get listenSpeakBoth => '兩種語言';
+
+  @override
+  String get focusBackground => '背景';
+
+  @override
+  String get focusBgColors => '純色';
+
+  @override
+  String get focusBgDefault => '預設圖片';
 }

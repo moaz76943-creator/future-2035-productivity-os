@@ -5245,4 +5245,28 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get readingSaveCard => '카드로 저장';
+
+  @override
+  String get sectionsPhrases => '문장';
+
+  @override
+  String get sectionsReorder => '섹션 순서 변경';
+
+  @override
+  String get listenSpeakTarget => '배우는 언어';
+
+  @override
+  String get listenSpeakNative => '내 언어';
+
+  @override
+  String get listenSpeakBoth => '두 언어 모두';
+
+  @override
+  String get focusBackground => '배경';
+
+  @override
+  String get focusBgColors => '단색';
+
+  @override
+  String get focusBgDefault => '기본 이미지';
 }

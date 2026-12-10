@@ -5485,4 +5485,28 @@ class AppLocalizationsKy extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Карта катары сактоо';
+
+  @override
+  String get sectionsPhrases => 'Сөз айкаштары';
+
+  @override
+  String get sectionsReorder => 'Бөлүмдөрдү иреттөө';
+
+  @override
+  String get listenSpeakTarget => 'Үйрөнүп жаткан тил';
+
+  @override
+  String get listenSpeakNative => 'Менин тилим';
+
+  @override
+  String get listenSpeakBoth => 'Эки тил тең';
+
+  @override
+  String get focusBackground => 'Фон';
+
+  @override
+  String get focusBgColors => 'Бир түстүү';
+
+  @override
+  String get focusBgDefault => 'Демейки сүрөт';
 }

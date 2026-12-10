@@ -49,6 +49,16 @@ class _FocusCorner extends ConsumerWidget {
           onPressed: onSettings,
         ),
         GlassCircleButton(
+          key: const Key('focusBackground'),
+          semanticLabel: l10n.focusBackground,
+          icon: const Icon(Icons.palette_outlined),
+          onPressed: () => showAppSheet<void>(
+            context: context,
+            showDragHandle: true,
+            builder: (_) => const _TimerBgSheet(),
+          ),
+        ),
+        GlassCircleButton(
           key: const Key('focusHeart'),
           semanticLabel: loved ? l10n.noteUnfavorite : l10n.noteFavorite,
           icon: Icon(

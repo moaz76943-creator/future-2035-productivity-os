@@ -117,6 +117,8 @@ void main() {
   testWidgets('listen mode reads front then back for each card, next and stop', (tester) async {
     final (env, _, tts) = await _open(tester);
     await tester.tap(find.byKey(const Key('listenButton')));
+    await settle(tester);
+    await tester.tap(find.byKey(const Key('listenMode_both')));
     await tester.pump();
     await tester.pump(const Duration(seconds: 3));
     expect(find.byKey(const Key('listenBar')), findsOneWidget);
@@ -130,6 +132,8 @@ void main() {
 
     // Played to the end, the bar goes away by itself.
     await tester.tap(find.byKey(const Key('listenButton')));
+    await settle(tester);
+    await tester.tap(find.byKey(const Key('listenMode_both')));
     await tester.pump();
     await tester.pump(const Duration(seconds: 8));
     await tester.pump(const Duration(seconds: 1));
@@ -137,10 +141,37 @@ void main() {
     await closeEnv(tester, env);
   });
 
+  testWidgets('listen mode can read only the language being learned, or only the own one', (
+    tester,
+  ) async {
+    final (env, _, tts) = await _open(tester);
+    await tester.tap(find.byKey(const Key('listenButton')));
+    await settle(tester);
+    await tester.tap(find.byKey(const Key('listenMode_target')));
+    await tester.pump();
+    await tester.pump(const Duration(seconds: 3));
+    expect(tts.said.map((e) => e.$2).toSet(), {'es-ES'}, reason: 'only the front language');
+    await tester.tap(find.byKey(const Key('listenStop')));
+    await settle(tester);
+    tts.said.clear();
+
+    await tester.tap(find.byKey(const Key('listenButton')));
+    await settle(tester);
+    await tester.tap(find.byKey(const Key('listenMode_native')));
+    await tester.pump();
+    await tester.pump(const Duration(seconds: 3));
+    expect(tts.said.map((e) => e.$2).toSet(), {'ar'}, reason: 'only the back language');
+    await tester.tap(find.byKey(const Key('listenStop')));
+    await settle(tester);
+    await closeEnv(tester, env);
+  });
+
   testWidgets('listen mode stops and explains when the language has no voice', (tester) async {
     final (env, _, tts) = await _open(tester);
     tts.result = TtsResult.languageUnavailable;
     await tester.tap(find.byKey(const Key('listenButton')));
+    await settle(tester);
+    await tester.tap(find.byKey(const Key('listenMode_both')));
     await settle(tester);
     expect(find.byKey(const Key('listenProblem')), findsOneWidget);
     expect(tts.said.length, 1, reason: 'does not race through the list');

@@ -5501,4 +5501,28 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Desa com a targeta';
+
+  @override
+  String get sectionsPhrases => 'Frases';
+
+  @override
+  String get sectionsReorder => 'Reordena les seccions';
+
+  @override
+  String get listenSpeakTarget => 'Llengua que aprenc';
+
+  @override
+  String get listenSpeakNative => 'La meva llengua';
+
+  @override
+  String get listenSpeakBoth => 'Les dues llengües';
+
+  @override
+  String get focusBackground => 'Fons';
+
+  @override
+  String get focusBgColors => 'Colors llisos';
+
+  @override
+  String get focusBgDefault => 'Imatge per defecte';
 }

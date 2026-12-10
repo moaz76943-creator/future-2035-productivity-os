@@ -155,7 +155,6 @@ class SectionRow extends StatelessWidget {
         child: InkWell(
           borderRadius: BorderRadius.circular(Radii.md),
           onTap: onTap,
-          onLongPress: onMenu,
           child: Padding(
             padding: const EdgeInsetsDirectional.fromSTEB(Space.sm, Space.xs, Space.xs, Space.xs),
             child: Row(

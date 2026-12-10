@@ -5489,4 +5489,28 @@ class AppLocalizationsUz extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Karta sifatida saqlash';
+
+  @override
+  String get sectionsPhrases => 'Iboralar';
+
+  @override
+  String get sectionsReorder => 'Bo‘limlarni qayta tartiblash';
+
+  @override
+  String get listenSpeakTarget => 'O‘rganayotgan tilim';
+
+  @override
+  String get listenSpeakNative => 'Mening tilim';
+
+  @override
+  String get listenSpeakBoth => 'Ikkala til';
+
+  @override
+  String get focusBackground => 'Fon';
+
+  @override
+  String get focusBgColors => 'Bir xil ranglar';
+
+  @override
+  String get focusBgDefault => 'Standart rasm';
 }

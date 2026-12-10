@@ -5400,4 +5400,28 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Simpan sebagai kartu';
+
+  @override
+  String get sectionsPhrases => 'Frasa';
+
+  @override
+  String get sectionsReorder => 'Urutkan bagian';
+
+  @override
+  String get listenSpeakTarget => 'Bahasa yang saya pelajari';
+
+  @override
+  String get listenSpeakNative => 'Bahasa saya';
+
+  @override
+  String get listenSpeakBoth => 'Kedua bahasa';
+
+  @override
+  String get focusBackground => 'Latar belakang';
+
+  @override
+  String get focusBgColors => 'Warna polos';
+
+  @override
+  String get focusBgDefault => 'Gambar bawaan';
 }

@@ -5496,4 +5496,28 @@ class AppLocalizationsGl extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Gardar como tarxeta';
+
+  @override
+  String get sectionsPhrases => 'Frases';
+
+  @override
+  String get sectionsReorder => 'Reordenar seccións';
+
+  @override
+  String get listenSpeakTarget => 'A lingua que aprendo';
+
+  @override
+  String get listenSpeakNative => 'A miña lingua';
+
+  @override
+  String get listenSpeakBoth => 'Ambas as dúas linguas';
+
+  @override
+  String get focusBackground => 'Fondo';
+
+  @override
+  String get focusBgColors => 'Cores lisas';
+
+  @override
+  String get focusBgDefault => 'Imaxe predeterminada';
 }

@@ -5484,4 +5484,28 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Stoor as flitskaart';
+
+  @override
+  String get sectionsPhrases => 'Frases';
+
+  @override
+  String get sectionsReorder => 'Rangskik afdelings';
+
+  @override
+  String get listenSpeakTarget => 'Taal wat ek leer';
+
+  @override
+  String get listenSpeakNative => 'My eie taal';
+
+  @override
+  String get listenSpeakBoth => 'Albei tale';
+
+  @override
+  String get focusBackground => 'Agtergrond';
+
+  @override
+  String get focusBgColors => 'Eenkleure';
+
+  @override
+  String get focusBgDefault => 'Verstekprent';
 }

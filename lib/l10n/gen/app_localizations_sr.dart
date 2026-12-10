@@ -5554,4 +5554,28 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Сачувај као картицу';
+
+  @override
+  String get sectionsPhrases => 'Фразе';
+
+  @override
+  String get sectionsReorder => 'Промени редослед одељака';
+
+  @override
+  String get listenSpeakTarget => 'Језик који учим';
+
+  @override
+  String get listenSpeakNative => 'Мој језик';
+
+  @override
+  String get listenSpeakBoth => 'Оба језика';
+
+  @override
+  String get focusBackground => 'Позадина';
+
+  @override
+  String get focusBgColors => 'Једнобојне боје';
+
+  @override
+  String get focusBgDefault => 'Подразумевана слика';
 }

@@ -1531,5 +1531,13 @@
   "readingContrastWarn": "Этот цвет будет трудно читать на этой странице.",
   "readingDuck": "Приглушать звуки природы во время речи",
   "readingSlowListen": "Слушать медленно",
-  "readingSaveCard": "Сохранить как карточку"
+  "readingSaveCard": "Сохранить как карточку",
+  "sectionsPhrases": "Фразы",
+  "sectionsReorder": "Изменить порядок разделов",
+  "listenSpeakTarget": "Изучаемый язык",
+  "listenSpeakNative": "Мой язык",
+  "listenSpeakBoth": "Оба языка",
+  "focusBackground": "Фон",
+  "focusBgColors": "Однотонные цвета",
+  "focusBgDefault": "Картинка по умолчанию"
 }

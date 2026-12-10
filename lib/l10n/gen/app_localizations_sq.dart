@@ -5490,4 +5490,28 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Ruaj si kartë';
+
+  @override
+  String get sectionsPhrases => 'Fraza';
+
+  @override
+  String get sectionsReorder => 'Rirenditi seksionet';
+
+  @override
+  String get listenSpeakTarget => 'Gjuha që po mësoj';
+
+  @override
+  String get listenSpeakNative => 'Gjuha ime';
+
+  @override
+  String get listenSpeakBoth => 'Të dyja gjuhët';
+
+  @override
+  String get focusBackground => 'Sfondi';
+
+  @override
+  String get focusBgColors => 'Ngjyra të plota';
+
+  @override
+  String get focusBgDefault => 'Imazhi parazgjedhur';
 }

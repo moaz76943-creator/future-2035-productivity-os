@@ -116,3 +116,14 @@ Batch 34 (docs only): HANDOFF_PHRASES.md summary of waves 2-3, lint tool and ope
 
 - Batches 139-142 (Tier B lt lv et af gl bs sq mk be, w7 seeds 0:320): 720+712+715+720 cells; 'w7.py' lists the 523 early seeds lacking Tier B. No native review.
 - Batches 143-145 (Tier B, w7 seeds 320:523): 720+718+381 cells. All 523 w7 seeds now covered for lt lv et af gl bs sq mk be. No native review.
+
+## App UI (steps 1-2 of "Open", done in one PR)
+- Phrases are in the section tree: `tool/taxonomy/phrase_asset.py` writes `assets/taxonomy/phrases.json` (10 groups, 40 sections, ids `ph_<id>` so they never clash with word sections).
+  `Taxonomy.parse(sections, alias, phrases)` appends them; pack key `phrases.<section>.<id>` belongs to `ph_<section>`; cards added from a phrase pack get tag `sec_ph_<section>`.
+  A "Phrases" chip appears next to "Sections" once the deck has phrase cards. Titles: `assets/taxonomy/names/<lang>.json` for ar de fr es it pt ru tr zh ja ko; other languages show the English title (step 3 open).
+- Section cards (`SectionTile`): tap the card to go in; tap its square or the arrow to slide the sub-sections down, tap one to go straight to it.
+  A long press on any card picks it up (`SliverReorderableList`); the order is saved in `SectionEdits.order` (key_values `flash.sections.v1`, no table change, survives updates).
+  The deck side menu has "Reorder sections" (`SectionsReorderSheet`, same store).
+- Headphones on the deck screen ask which side to read: the language being learned, the own language, or both (`ListenMode`).
+- Focus timer: a palette button in the corner of the timer picture (`timer_background.dart`): default picture, 10 plain colours (all >= 4.5:1 with the white clock) and the nature photos except thunder. Stored in `focus.prefs` as `timerBg`.
+- New ARB keys (8) for all 67 languages: written by hand, no native speaker reviewed any of them.

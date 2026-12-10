@@ -5481,4 +5481,28 @@ class AppLocalizationsNb extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Lagre som kort';
+
+  @override
+  String get sectionsPhrases => 'Setninger';
+
+  @override
+  String get sectionsReorder => 'Endre rekkefølge på seksjoner';
+
+  @override
+  String get listenSpeakTarget => 'Språket jeg lærer';
+
+  @override
+  String get listenSpeakNative => 'Mitt eget språk';
+
+  @override
+  String get listenSpeakBoth => 'Begge språkene';
+
+  @override
+  String get focusBackground => 'Bakgrunn';
+
+  @override
+  String get focusBgColors => 'Ensfargede';
+
+  @override
+  String get focusBgDefault => 'Standardbilde';
 }

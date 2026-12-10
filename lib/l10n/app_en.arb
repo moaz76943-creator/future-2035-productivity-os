@@ -7332,5 +7332,37 @@
   "readingSaveCard": "Save as flashcard",
   "@readingSaveCard": {
     "description": "Menu item: add the pressed word to a flashcard deck"
+  },
+  "sectionsPhrases": "Phrases",
+  "@sectionsPhrases": {
+    "description": "Chip: the phrase sections instead of the word sections"
+  },
+  "sectionsReorder": "Reorder sections",
+  "@sectionsReorder": {
+    "description": "Side menu / sheet title: put the sections in your own order by dragging"
+  },
+  "listenSpeakTarget": "Language I am learning",
+  "@listenSpeakTarget": {
+    "description": "Listen option: read the language being learned (front of the cards)"
+  },
+  "listenSpeakNative": "My own language",
+  "@listenSpeakNative": {
+    "description": "Listen option: read the user's own language (back of the cards)"
+  },
+  "listenSpeakBoth": "Both languages",
+  "@listenSpeakBoth": {
+    "description": "Listen option: read both languages"
+  },
+  "focusBackground": "Background",
+  "@focusBackground": {
+    "description": "Focus timer: title of the background picker"
+  },
+  "focusBgColors": "Solid colors",
+  "@focusBgColors": {
+    "description": "Focus timer: group of plain colour backgrounds"
+  },
+  "focusBgDefault": "Default picture",
+  "@focusBgDefault": {
+    "description": "Focus timer: the default background picture"
   }
 }

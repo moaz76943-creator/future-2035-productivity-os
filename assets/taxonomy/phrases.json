@@ -1,0 +1,275 @@
+{
+ "version": 1,
+ "groups": [
+  {
+   "id": "ph_greet",
+   "en": "Greetings & meeting people",
+   "emoji": "👋",
+   "sections": [
+    {
+     "id": "ph_hello_bye",
+     "en": "Hello & goodbye",
+     "emoji": "🙋"
+    },
+    {
+     "id": "ph_intro",
+     "en": "Introducing yourself",
+     "emoji": "🪪"
+    },
+    {
+     "id": "ph_smalltalk",
+     "en": "Small talk",
+     "emoji": "💬"
+    },
+    {
+     "id": "ph_wishes",
+     "en": "Wishes & occasions",
+     "emoji": "🎉"
+    }
+   ]
+  },
+  {
+   "id": "ph_polite",
+   "en": "Politeness & apologies",
+   "emoji": "🙏",
+   "sections": [
+    {
+     "id": "ph_thanks",
+     "en": "Thanking people",
+     "emoji": "💐"
+    },
+    {
+     "id": "ph_sorry",
+     "en": "Saying sorry",
+     "emoji": "😔"
+    },
+    {
+     "id": "ph_request",
+     "en": "Asking politely",
+     "emoji": "🤲"
+    },
+    {
+     "id": "ph_reply",
+     "en": "Agreeing & replying",
+     "emoji": "✅"
+    },
+    {
+     "id": "ph_formal",
+     "en": "Formal courtesy",
+     "emoji": "🤝"
+    }
+   ]
+  },
+  {
+   "id": "ph_shop",
+   "en": "Shopping",
+   "emoji": "🛍️",
+   "sections": [
+    {
+     "id": "ph_shop_find",
+     "en": "Finding things",
+     "emoji": "🔎"
+    },
+    {
+     "id": "ph_shop_price",
+     "en": "Prices & bargaining",
+     "emoji": "🏷️"
+    },
+    {
+     "id": "ph_shop_try",
+     "en": "Trying & choosing",
+     "emoji": "👕"
+    },
+    {
+     "id": "ph_shop_pay",
+     "en": "Paying & receipts",
+     "emoji": "🧾"
+    }
+   ]
+  },
+  {
+   "id": "ph_eat",
+   "en": "Restaurant & food",
+   "emoji": "🍴",
+   "sections": [
+    {
+     "id": "ph_eat_table",
+     "en": "Getting a table",
+     "emoji": "🪑"
+    },
+    {
+     "id": "ph_eat_order",
+     "en": "Ordering",
+     "emoji": "📝"
+    },
+    {
+     "id": "ph_eat_diet",
+     "en": "Diet & preferences",
+     "emoji": "🥗"
+    },
+    {
+     "id": "ph_eat_bill",
+     "en": "Bill & feedback",
+     "emoji": "🧾"
+    }
+   ]
+  },
+  {
+   "id": "ph_travel",
+   "en": "Travel & directions",
+   "emoji": "🧭",
+   "sections": [
+    {
+     "id": "ph_dir_ask",
+     "en": "Asking the way",
+     "emoji": "🗺️"
+    },
+    {
+     "id": "ph_transport",
+     "en": "Bus, train & taxi",
+     "emoji": "🚌"
+    },
+    {
+     "id": "ph_airport",
+     "en": "At the airport",
+     "emoji": "✈️"
+    },
+    {
+     "id": "ph_hotel",
+     "en": "Hotel & stay",
+     "emoji": "🏨"
+    },
+    {
+     "id": "ph_sights",
+     "en": "Sightseeing",
+     "emoji": "📸"
+    }
+   ]
+  },
+  {
+   "id": "ph_work",
+   "en": "Work & study",
+   "emoji": "💼",
+   "sections": [
+    {
+     "id": "ph_office",
+     "en": "At work",
+     "emoji": "🏢"
+    },
+    {
+     "id": "ph_meeting",
+     "en": "Meetings & email",
+     "emoji": "📧"
+    },
+    {
+     "id": "ph_class",
+     "en": "In class",
+     "emoji": "🎓"
+    },
+    {
+     "id": "ph_language_help",
+     "en": "Language help",
+     "emoji": "🗣️"
+    }
+   ]
+  },
+  {
+   "id": "ph_health",
+   "en": "Health & safety",
+   "emoji": "🩺",
+   "sections": [
+    {
+     "id": "ph_pain",
+     "en": "Feeling unwell",
+     "emoji": "🤒"
+    },
+    {
+     "id": "ph_pharmacy",
+     "en": "Pharmacy & doctor",
+     "emoji": "💊"
+    },
+    {
+     "id": "ph_emergency",
+     "en": "Emergencies",
+     "emoji": "🚨"
+    }
+   ]
+  },
+  {
+   "id": "ph_phone",
+   "en": "Phone & messages",
+   "emoji": "📱",
+   "sections": [
+    {
+     "id": "ph_call",
+     "en": "Phone calls",
+     "emoji": "📞"
+    },
+    {
+     "id": "ph_message",
+     "en": "Texting & chat",
+     "emoji": "💬"
+    },
+    {
+     "id": "ph_tech",
+     "en": "Phone & internet problems",
+     "emoji": "📶"
+    }
+   ]
+  },
+  {
+   "id": "ph_feelings",
+   "en": "Feelings, opinions & friends",
+   "emoji": "💞",
+   "sections": [
+    {
+     "id": "ph_feel",
+     "en": "How I feel",
+     "emoji": "🙂"
+    },
+    {
+     "id": "ph_opinion",
+     "en": "Opinions & preferences",
+     "emoji": "🤔"
+    },
+    {
+     "id": "ph_friends",
+     "en": "Family & friends",
+     "emoji": "👨‍👩‍👧"
+    },
+    {
+     "id": "ph_invite",
+     "en": "Invitations & plans",
+     "emoji": "📅"
+    }
+   ]
+  },
+  {
+   "id": "ph_daily",
+   "en": "Daily life",
+   "emoji": "🏡",
+   "sections": [
+    {
+     "id": "ph_time_plans",
+     "en": "Time & plans",
+     "emoji": "⏰"
+    },
+    {
+     "id": "ph_weather",
+     "en": "Weather talk",
+     "emoji": "🌦️"
+    },
+    {
+     "id": "ph_home_talk",
+     "en": "At home",
+     "emoji": "🛋️"
+    },
+    {
+     "id": "ph_routine_talk",
+     "en": "Daily routine",
+     "emoji": "🌅"
+    }
+   ]
+  }
+ ]
+}

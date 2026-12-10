@@ -5657,4 +5657,28 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'حفظ كبطاقة';
+
+  @override
+  String get sectionsPhrases => 'العبارات';
+
+  @override
+  String get sectionsReorder => 'ترتيب الأقسام';
+
+  @override
+  String get listenSpeakTarget => 'اللغة التي أتعلمها';
+
+  @override
+  String get listenSpeakNative => 'لغتي';
+
+  @override
+  String get listenSpeakBoth => 'اللغتان معاً';
+
+  @override
+  String get focusBackground => 'الخلفية';
+
+  @override
+  String get focusBgColors => 'ألوان سادة';
+
+  @override
+  String get focusBgDefault => 'الصورة الافتراضية';
 }

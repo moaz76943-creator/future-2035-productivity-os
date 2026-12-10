@@ -8,6 +8,10 @@ import '../../settings/application/settings_providers.dart';
 import '../domain/speech_language.dart';
 import '../domain/world_languages.dart';
 
+/// Which side of the cards the hands-free reader says: the language being learned (the front),
+/// the user's own language (the back), or both one after the other.
+enum ListenMode { target, native, both }
+
 /// Hands-free listening: reads every card of a list aloud, first column then
 /// second column, with short pauses, one card after another.
 class ListenState {
@@ -54,6 +58,7 @@ class ListenController extends Notifier<ListenState> {
   List<CardRow> _cards = const [];
   String _first = '', _second = '';
   bool _swapped = false;
+  ListenMode _mode = ListenMode.both;
   String _appTag = 'en';
 
   /// Bumped on every change; a running loop stops when it no longer matches.
@@ -88,10 +93,12 @@ class ListenController extends Notifier<ListenState> {
     required String backTag,
     required String appTag,
     required bool swapped,
+    ListenMode mode = ListenMode.both,
   }) {
     if (cards.isEmpty) return;
     _cards = List.unmodifiable(cards);
     _swapped = swapped;
+    _mode = mode;
     _appTag = appTag;
     _first = swapped ? backTag : frontTag;
     _second = swapped ? frontTag : backTag;
@@ -153,7 +160,13 @@ class ListenController extends Notifier<ListenState> {
       final c = _cards[state.index];
       final a = _swapped ? c.back : c.front;
       final b = _swapped ? c.front : c.back;
-      for (final (text, tag, gap) in [(a, _first, gapInside), (b, _second, gapBetween)]) {
+      // The front is the language being learned, the back the user's own.
+      final parts = switch (_mode) {
+        ListenMode.both => [(a, _first, gapInside), (b, _second, gapBetween)],
+        ListenMode.target => [(c.front, _swapped ? _second : _first, gapBetween)],
+        ListenMode.native => [(c.back, _swapped ? _first : _second, gapBetween)],
+      };
+      for (final (text, tag, gap) in parts) {
         final r = await say(text, tag);
         if (stale()) return;
         if (r == TtsResult.unavailable || r == TtsResult.languageUnavailable) {

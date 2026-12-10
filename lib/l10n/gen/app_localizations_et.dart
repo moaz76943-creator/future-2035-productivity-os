@@ -5483,4 +5483,28 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Salvesta kaardina';
+
+  @override
+  String get sectionsPhrases => 'Fraasid';
+
+  @override
+  String get sectionsReorder => 'Järjesta jaotised';
+
+  @override
+  String get listenSpeakTarget => 'Keel, mida õpin';
+
+  @override
+  String get listenSpeakNative => 'Minu keel';
+
+  @override
+  String get listenSpeakBoth => 'Mõlemad keeled';
+
+  @override
+  String get focusBackground => 'Taust';
+
+  @override
+  String get focusBgColors => 'Ühevärvilised';
+
+  @override
+  String get focusBgDefault => 'Vaikepilt';
 }

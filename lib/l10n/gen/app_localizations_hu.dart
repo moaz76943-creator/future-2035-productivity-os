@@ -5490,4 +5490,28 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Mentés kártyaként';
+
+  @override
+  String get sectionsPhrases => 'Kifejezések';
+
+  @override
+  String get sectionsReorder => 'Szakaszok átrendezése';
+
+  @override
+  String get listenSpeakTarget => 'A tanult nyelv';
+
+  @override
+  String get listenSpeakNative => 'Az anyanyelvem';
+
+  @override
+  String get listenSpeakBoth => 'Mindkét nyelv';
+
+  @override
+  String get focusBackground => 'Háttér';
+
+  @override
+  String get focusBgColors => 'Egyszínű';
+
+  @override
+  String get focusBgDefault => 'Alapértelmezett kép';
 }

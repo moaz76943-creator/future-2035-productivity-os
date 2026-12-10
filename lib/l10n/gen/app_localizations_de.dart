@@ -5499,4 +5499,28 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Als Lernkarte speichern';
+
+  @override
+  String get sectionsPhrases => 'Sätze';
+
+  @override
+  String get sectionsReorder => 'Bereiche sortieren';
+
+  @override
+  String get listenSpeakTarget => 'Die Sprache, die ich lerne';
+
+  @override
+  String get listenSpeakNative => 'Meine Sprache';
+
+  @override
+  String get listenSpeakBoth => 'Beide Sprachen';
+
+  @override
+  String get focusBackground => 'Hintergrund';
+
+  @override
+  String get focusBgColors => 'Einfarbig';
+
+  @override
+  String get focusBgDefault => 'Standardbild';
 }

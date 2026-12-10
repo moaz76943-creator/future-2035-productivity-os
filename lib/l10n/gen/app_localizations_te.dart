@@ -5486,4 +5486,28 @@ class AppLocalizationsTe extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'కార్డ్‌గా సేవ్ చేయి';
+
+  @override
+  String get sectionsPhrases => 'పదబంధాలు';
+
+  @override
+  String get sectionsReorder => 'విభాగాలను పునర్వ్యవస్థీకరించండి';
+
+  @override
+  String get listenSpeakTarget => 'నేర్చుకుంటున్న భాష';
+
+  @override
+  String get listenSpeakNative => 'నా భాష';
+
+  @override
+  String get listenSpeakBoth => 'రెండు భాషలు';
+
+  @override
+  String get focusBackground => 'నేపథ్యం';
+
+  @override
+  String get focusBgColors => 'ఒకే రంగులు';
+
+  @override
+  String get focusBgDefault => 'డిఫాల్ట్ చిత్రం';
 }

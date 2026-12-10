@@ -5483,4 +5483,28 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Карта ретінде сақтау';
+
+  @override
+  String get sectionsPhrases => 'Тіркестер';
+
+  @override
+  String get sectionsReorder => 'Бөлімдерді реттеу';
+
+  @override
+  String get listenSpeakTarget => 'Үйреніп жатқан тіл';
+
+  @override
+  String get listenSpeakNative => 'Менің тілім';
+
+  @override
+  String get listenSpeakBoth => 'Екі тіл де';
+
+  @override
+  String get focusBackground => 'Фон';
+
+  @override
+  String get focusBgColors => 'Бір түсті';
+
+  @override
+  String get focusBgDefault => 'Әдепкі сурет';
 }

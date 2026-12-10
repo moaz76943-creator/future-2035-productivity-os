@@ -13,6 +13,12 @@ class _DeckScreenState extends ConsumerState<DeckScreen> {
   final List<String> _path = [];
   List<SectionView> _trail = const [];
 
+  /// Main section cards whose sub-sections are slid open.
+  final Set<String> _expanded = {};
+
+  /// The section data of the last build (the side menu's reorder sheet starts from it).
+  _SectionData? _sectionsNow;
+
   /// Inside a section: the cards it lists (null = every card).
   Set<String>? _sectionCardIds;
 
@@ -61,6 +67,7 @@ class _DeckScreenState extends ConsumerState<DeckScreen> {
         }
         final sectionPrefs = ref.watch(sectionPrefsProvider).value ?? const SectionPrefs();
         final sections = _sectionData(deck);
+        _sectionsNow = sections;
         if (sections == null) {
           _sectionCardIds = null;
           _trail = const [];
@@ -81,7 +88,7 @@ class _DeckScreenState extends ConsumerState<DeckScreen> {
               isSelected: listening,
               icon: const Icon(Icons.headphones_outlined),
               selectedIcon: const Icon(Icons.headphones_rounded),
-              onPressed: () => _toggleListen(deck),
+              onPressed: () => unawaited(_toggleListen(deck)),
             ),
             // Speed, repeats and the voice for each language: one tap away, not buried in the menu.
             IconButton(
