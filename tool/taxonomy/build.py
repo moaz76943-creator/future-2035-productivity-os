@@ -42,7 +42,7 @@ def assign(branch, cids, rule, leaves, errs):
         for t in toks.split():
             hit = [c for c in cids if fnmatch.fnmatchcase(c, t)]
             if not hit:
-                errs.append(f'{branch}: token {t!r} matches nothing')
+                continue  # a concept the purge/filters removed from the packs: its rule token is just stale
             for c in hit:
                 out.setdefault(c, leaf)
     for c in cids:

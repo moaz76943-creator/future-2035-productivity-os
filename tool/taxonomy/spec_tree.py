@@ -49,6 +49,7 @@ TREE = [
   ('looks', 'Personality', '🪞', ['personality', 'appearance']),
   ('character', 'Character', '🌟', ['traits_kind', 'traits_strong']),
   ('feelings', 'Feelings', '💗', ['feelings_joy', 'feelings_sad', 'feelings_stress']),
+  ('ideas', 'Ideas & society', '💡', ['ideas_core', 'ideas_society']),
  ]),
  ('daily', 'Daily Life', '🧺', [
   ('routine', 'Daily routine', '🌤️', ['routine_day', 'routine_habits']),

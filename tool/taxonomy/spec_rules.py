@@ -3,6 +3,15 @@
 Tokens are fnmatch patterns on the concept id."""
 
 R = {
+ # ---- common words (frequency pilot): ideas & society get their own section ----
+ 'world.common_01': [
+  ('ideas_society', 'culture district industry information population production property region technology construction movement performance position public social style peace director life'),
+  ('adj_everyday', 'additional available bad best crazy different favorite final large little local main medical modern natural nice perfect personal positive private quick real same similar specific western alone'),
+  ('nature_weather', 'air'), ('hobbies_creative', 'album'), ('body_head', 'body'), ('kitchen_dishes', 'box'),
+  ('relatives_family', 'children female human'), ('food_ingredients', 'food'), ('house_rooms', 'home'),
+  ('media_news', 'movie picture'), ('geography', 'rock'), ('professions', 'job king'),
+  ('transport_travel', 'station track'), ('city_directions', 'place site'), ('shopping_store', 'store'),
+  ('ideas_core', None)],
  # ---- basics / time ----
  'basics.greetings': 'greetings',
  'basics.numbers': 'numbers_basic',
@@ -191,7 +200,7 @@ EXTRA_DEFAULTS = {
  'basics.numbers_and_time': 'numbers', 'verbs.present': 'verbs_daily',
  'verbs.future': 'verbs_daily', 'verbs.past': 'verbs_daily', 'home.core_verbs': 'verbs_daily',
  'common.people': 'jobs', 'common.objects': 'garden_tools', 'common.verbs': 'verbs_daily',
- 'common.qualities': 'adjectives', 'common.ideas': 'verbs_mind',
+ 'common.qualities': 'adjectives', 'common.ideas': 'ideas',
  'health.body_and_wellbeing.general': 'body', 'home.food_and_drink.general': 'pantry',
  'basics.numbers_and_time.general': 'numbers', 'basics.questions.general': 'asking',
  'life.weather_and_nature.pt-BR.life.2': 'weather_env', 'life.weather_and_nature.de.life.2': 'weather_env',
