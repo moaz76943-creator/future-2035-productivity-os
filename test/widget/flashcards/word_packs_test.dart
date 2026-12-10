@@ -78,6 +78,7 @@ class _WithPhrases implements WordPackSource {
         if (phrases)
           for (var i = 0; i < 5; i++) 'phrases.hello_bye.${pids[i]}': says[i],
       },
+      branchOrder: ['home.living', if (phrases) 'phrases.hello_bye'],
     );
   }
 }
