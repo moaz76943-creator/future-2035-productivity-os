@@ -5515,4 +5515,28 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Gorde txartel gisa';
+
+  @override
+  String get sectionsPhrases => 'Esaldiak';
+
+  @override
+  String get sectionsReorder => 'Antolatu atalak';
+
+  @override
+  String get listenSpeakTarget => 'Ikasten ari naizen hizkuntza';
+
+  @override
+  String get listenSpeakNative => 'Nire hizkuntza';
+
+  @override
+  String get listenSpeakBoth => 'Bi hizkuntzak';
+
+  @override
+  String get focusBackground => 'Atzeko planoa';
+
+  @override
+  String get focusBgColors => 'Kolore lauak';
+
+  @override
+  String get focusBgDefault => 'Irudi lehenetsia';
 }

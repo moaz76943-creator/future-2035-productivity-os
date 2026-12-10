@@ -5507,4 +5507,28 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'ذخیره به‌عنوان کارت';
+
+  @override
+  String get sectionsPhrases => 'عبارت‌ها';
+
+  @override
+  String get sectionsReorder => 'مرتب‌سازی بخش‌ها';
+
+  @override
+  String get listenSpeakTarget => 'زبانی که یاد می‌گیرم';
+
+  @override
+  String get listenSpeakNative => 'زبان من';
+
+  @override
+  String get listenSpeakBoth => 'هر دو زبان';
+
+  @override
+  String get focusBackground => 'پس‌زمینه';
+
+  @override
+  String get focusBgColors => 'رنگ‌های ساده';
+
+  @override
+  String get focusBgDefault => 'تصویر پیش‌فرض';
 }

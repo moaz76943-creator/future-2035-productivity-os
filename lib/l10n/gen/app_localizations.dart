@@ -9420,6 +9420,54 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Save as flashcard'**
   String get readingSaveCard;
+
+  /// Chip: the phrase sections instead of the word sections
+  ///
+  /// In en, this message translates to:
+  /// **'Phrases'**
+  String get sectionsPhrases;
+
+  /// Side menu / sheet title: put the sections in your own order by dragging
+  ///
+  /// In en, this message translates to:
+  /// **'Reorder sections'**
+  String get sectionsReorder;
+
+  /// Listen option: read the language being learned (front of the cards)
+  ///
+  /// In en, this message translates to:
+  /// **'Language I am learning'**
+  String get listenSpeakTarget;
+
+  /// Listen option: read the user's own language (back of the cards)
+  ///
+  /// In en, this message translates to:
+  /// **'My own language'**
+  String get listenSpeakNative;
+
+  /// Listen option: read both languages
+  ///
+  /// In en, this message translates to:
+  /// **'Both languages'**
+  String get listenSpeakBoth;
+
+  /// Focus timer: title of the background picker
+  ///
+  /// In en, this message translates to:
+  /// **'Background'**
+  String get focusBackground;
+
+  /// Focus timer: group of plain colour backgrounds
+  ///
+  /// In en, this message translates to:
+  /// **'Solid colors'**
+  String get focusBgColors;
+
+  /// Focus timer: the default background picture
+  ///
+  /// In en, this message translates to:
+  /// **'Default picture'**
+  String get focusBgDefault;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

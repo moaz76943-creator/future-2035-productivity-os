@@ -49,6 +49,8 @@ import '../sections/taxonomy.dart';
 import 'review_screen.dart';
 import 'widgets/card_table.dart';
 import 'widgets/section_card.dart';
+import 'widgets/section_tile.dart';
+import 'widgets/sections_reorder_sheet.dart';
 import 'widgets/section_word_map.dart';
 import 'widgets/exam_line.dart';
 import 'widgets/language_picker.dart' show languageLabelOf, pickLanguage;
@@ -89,6 +91,7 @@ enum _DeckMenu {
   statsTop,
   layout,
   speech,
+  reorder,
   delete,
 }
 

@@ -5517,4 +5517,28 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'அட்டையாகச் சேமி';
+
+  @override
+  String get sectionsPhrases => 'சொற்றொடர்கள்';
+
+  @override
+  String get sectionsReorder => 'பிரிவுகளை மறுவரிசைப்படுத்து';
+
+  @override
+  String get listenSpeakTarget => 'கற்கும் மொழி';
+
+  @override
+  String get listenSpeakNative => 'என் மொழி';
+
+  @override
+  String get listenSpeakBoth => 'இரு மொழிகளும்';
+
+  @override
+  String get focusBackground => 'பின்னணி';
+
+  @override
+  String get focusBgColors => 'ஒற்றை நிறங்கள்';
+
+  @override
+  String get focusBgDefault => 'இயல்புநிலை படம்';
 }

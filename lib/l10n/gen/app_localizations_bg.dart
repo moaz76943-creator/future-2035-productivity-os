@@ -5501,4 +5501,28 @@ class AppLocalizationsBg extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Запази като карта';
+
+  @override
+  String get sectionsPhrases => 'Фрази';
+
+  @override
+  String get sectionsReorder => 'Подреди разделите';
+
+  @override
+  String get listenSpeakTarget => 'Езикът, който уча';
+
+  @override
+  String get listenSpeakNative => 'Моят език';
+
+  @override
+  String get listenSpeakBoth => 'И двата езика';
+
+  @override
+  String get focusBackground => 'Фон';
+
+  @override
+  String get focusBgColors => 'Плътни цветове';
+
+  @override
+  String get focusBgDefault => 'Картина по подразбиране';
 }

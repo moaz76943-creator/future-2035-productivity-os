@@ -5474,4 +5474,28 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Kart olarak kaydet';
+
+  @override
+  String get sectionsPhrases => 'İfadeler';
+
+  @override
+  String get sectionsReorder => 'Bölümleri yeniden sırala';
+
+  @override
+  String get listenSpeakTarget => 'Öğrendiğim dil';
+
+  @override
+  String get listenSpeakNative => 'Kendi dilim';
+
+  @override
+  String get listenSpeakBoth => 'İki dil birden';
+
+  @override
+  String get focusBackground => 'Arka plan';
+
+  @override
+  String get focusBgColors => 'Düz renkler';
+
+  @override
+  String get focusBgDefault => 'Varsayılan resim';
 }

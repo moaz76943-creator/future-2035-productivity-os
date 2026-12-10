@@ -5613,4 +5613,28 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Сохранить как карточку';
+
+  @override
+  String get sectionsPhrases => 'Фразы';
+
+  @override
+  String get sectionsReorder => 'Изменить порядок разделов';
+
+  @override
+  String get listenSpeakTarget => 'Изучаемый язык';
+
+  @override
+  String get listenSpeakNative => 'Мой язык';
+
+  @override
+  String get listenSpeakBoth => 'Оба языка';
+
+  @override
+  String get focusBackground => 'Фон';
+
+  @override
+  String get focusBgColors => 'Однотонные цвета';
+
+  @override
+  String get focusBgDefault => 'Картинка по умолчанию';
 }

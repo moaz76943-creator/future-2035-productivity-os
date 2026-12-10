@@ -1531,5 +1531,13 @@
   "readingContrastWarn": "이 색은 이 페이지에서 읽기 어렵습니다.",
   "readingDuck": "말하는 동안 자연 소리 낮추기",
   "readingSlowListen": "천천히 듣기",
-  "readingSaveCard": "카드로 저장"
+  "readingSaveCard": "카드로 저장",
+  "sectionsPhrases": "문장",
+  "sectionsReorder": "섹션 순서 변경",
+  "listenSpeakTarget": "배우는 언어",
+  "listenSpeakNative": "내 언어",
+  "listenSpeakBoth": "두 언어 모두",
+  "focusBackground": "배경",
+  "focusBgColors": "단색",
+  "focusBgDefault": "기본 이미지"
 }

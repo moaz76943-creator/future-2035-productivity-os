@@ -38,6 +38,8 @@ class NoModelAvailable(Exception):
 
 
 def _post(url, headers, body, timeout):
+    # Groq sits behind Cloudflare, which answers 403 "error code: 1010" to Python's default User-Agent.
+    headers = {'User-Agent': 'df-packs/1.0', **headers}
     req = urllib.request.Request(url, data=json.dumps(body).encode(), headers=headers, method='POST')
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read().decode())
@@ -116,6 +118,8 @@ class Router:
         self.providers = [p for p in cfg['providers'] if not only or p['name'] in only]
         self.scores = cfg.get('scores', {})
         self.allow_paid = allow_paid
+        # Weak models never write or review vocabulary: they make errors that cost more to find than they save.
+        self.min_score = float(os.environ.get('DF_MIN_SCORE', '70'))
         self.log = log
         self.dead = set()      # (provider, key, model): gone for this run
         self.strikes = {}      # (provider, model) -> timeouts/server errors
@@ -123,6 +127,7 @@ class Router:
         self.key_quota = {}    # (provider, key) -> models that hit quota on it
         self.overload = {}     # (provider, model) -> 5xx/timeouts this run
         self.last_groq = 0.0
+        self.projects = {}     # (provider, key) -> Google project number seen on a quota error
         try:
             self.health = json.load(open(STATE, encoding='utf-8'))
         except (OSError, ValueError):
@@ -146,6 +151,9 @@ class Router:
     def save(self):
         now = time.time()
         self.health['_rest'] = {'|'.join(k): t for k, t in self.cool.items() if t - now > 900}
+        for (pn, m), n in self.strikes.items():   # a model that kept failing is not retried by the next run for 2 hours
+            if n >= 9:
+                self.health['_rest'][f'{pn}|*|{m}'] = now + 7200
         os.makedirs(os.path.dirname(STATE), exist_ok=True)
         with open(STATE, 'w', encoding='utf-8') as f:
             json.dump(self.health, f, indent=1)
@@ -202,6 +210,8 @@ class Router:
                 if avoid_m and _base(m) == _base(avoid_m):
                     continue  # the critic must be a different model, not the same one elsewhere
                 # Smartest first; a recently failing model drops 15 points, not to the bottom.
+                if self._score(p, m) < self.min_score:
+                    continue
                 rank = self._score(p, m) - (15 if self._recent_bad(p, m) else 0)
                 rows.append((-rank, i, j, p, m))
         now = time.time()
@@ -282,7 +292,23 @@ class Router:
                         pass
                     ra = e.headers.get('Retry-After') if e.headers else None
                     daily = e.code == 429 and re.search(r'per ?day|PerDay|daily', detail, re.I) is not None
-                    self.log(f'  {label}: HTTP {e.code}{" (daily quota)" if daily else ""}, next')
+                    # Which key (number only, never the value) and which quota was hit: proves whether the keys
+                    # share one Google project (same quota hit on every key) or are really separate.
+                    qid = re.search(r'(?:quotaId|quotaMetric)\W+([A-Za-z0-9_.\-/]+)', detail)
+                    proj = re.search(r'project(?:s|_number)?\W{1,4}(\d{6,})', detail)
+                    why = ''
+                    if e.code in (401, 403, 404, 400):   # the cause of a non-quota error, first words of the answer
+                        why = ' ' + re.sub(r'\s+', ' ', re.sub(r'[A-Za-z0-9_\-]{32,}', '…', detail))[:140]
+                    self.log(f'  {label} [{key}{", " + qid.group(1)[:60] if qid else ""}'
+                             f'{", project " + str(abs(hash(proj.group(1))) % 10000) if proj else ""}]: '
+                             f'HTTP {e.code}{" (daily quota)" if daily else ""}{why}, next')
+                    if daily and proj:
+                        # Google counts quota per PROJECT, not per key: keys of one project share it, so
+                        # asking the next key of that project is a wasted call.
+                        self.projects[(p['name'], key)] = proj.group(1)
+                        for (pn, k2), pr in list(self.projects.items()):
+                            if pn == p['name'] and pr == proj.group(1) and k2 != key:
+                                self._rest(p, k2, model, 429, None, True)
                     self._note(label, False)
                     if e.code >= 500:
                         self.strikes[(p['name'], model)] = self.strikes.get((p['name'], model), 0) + 1

@@ -5488,4 +5488,28 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'कार्ड के रूप में सहेजें';
+
+  @override
+  String get sectionsPhrases => 'वाक्यांश';
+
+  @override
+  String get sectionsReorder => 'अनुभाग क्रमबद्ध करें';
+
+  @override
+  String get listenSpeakTarget => 'सीखी जा रही भाषा';
+
+  @override
+  String get listenSpeakNative => 'मेरी भाषा';
+
+  @override
+  String get listenSpeakBoth => 'दोनों भाषाएँ';
+
+  @override
+  String get focusBackground => 'पृष्ठभूमि';
+
+  @override
+  String get focusBgColors => 'एकरंगी';
+
+  @override
+  String get focusBgDefault => 'डिफ़ॉल्ट चित्र';
 }

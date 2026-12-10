@@ -1,0 +1,26 @@
+name: DF keys check (manual, prints no secret)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  keys:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      DF_GEMINI_KEY_1: ${{ secrets.DF_GEMINI_KEY_1 }}
+      DF_GEMINI_KEY_2: ${{ secrets.DF_GEMINI_KEY_2 }}
+      DF_GEMINI_KEY_3: ${{ secrets.DF_GEMINI_KEY_3 }}
+      DF_GEMINI_KEY_4: ${{ secrets.DF_GEMINI_KEY_4 }}
+      DF_GEMINI_KEY_5: ${{ secrets.DF_GEMINI_KEY_5 }}
+      DF_GEMINI_KEY_6: ${{ secrets.DF_GEMINI_KEY_6 }}
+      DF_GEMINI_KEY_7: ${{ secrets.DF_GEMINI_KEY_7 }}
+      DF_GEMINI_KEY_8: ${{ secrets.DF_GEMINI_KEY_8 }}
+      DF_GEMINI_KEY_9: ${{ secrets.DF_GEMINI_KEY_9 }}
+      DF_OPENROUTER_KEY: ${{ secrets.DF_OPENROUTER_KEY }}
+      DF_OPENROUTER_KEY_2: ${{ secrets.DF_OPENROUTER_KEY_2 }}
+      DF_GROQ_KEY: ${{ secrets.DF_GROQ_KEY }}
+      DF_NVIDIA_KEY: ${{ secrets.DF_NVIDIA_KEY }}
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 tool/ai/check_keys.py

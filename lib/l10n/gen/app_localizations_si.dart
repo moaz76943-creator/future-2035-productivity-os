@@ -5531,4 +5531,28 @@ class AppLocalizationsSi extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'කාඩ්පතක් ලෙස සුරකින්න';
+
+  @override
+  String get sectionsPhrases => 'වාක්‍ය ඛණ්ඩ';
+
+  @override
+  String get sectionsReorder => 'කොටස් නැවත පෙළගස්වන්න';
+
+  @override
+  String get listenSpeakTarget => 'ඉගෙන ගන්නා භාෂාව';
+
+  @override
+  String get listenSpeakNative => 'මගේ භාෂාව';
+
+  @override
+  String get listenSpeakBoth => 'භාෂා දෙකම';
+
+  @override
+  String get focusBackground => 'පසුබිම';
+
+  @override
+  String get focusBgColors => 'තනි වර්ණ';
+
+  @override
+  String get focusBgDefault => 'පෙරනිමි රූපය';
 }

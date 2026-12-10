@@ -5376,4 +5376,28 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'ফ্ল্যাশকার্ড হিসেবে সংরক্ষণ করুন';
+
+  @override
+  String get sectionsPhrases => 'বাক্যাংশ';
+
+  @override
+  String get sectionsReorder => 'বিভাগ সাজান';
+
+  @override
+  String get listenSpeakTarget => 'যে ভাষা শিখছি';
+
+  @override
+  String get listenSpeakNative => 'আমার ভাষা';
+
+  @override
+  String get listenSpeakBoth => 'দুটি ভাষাই';
+
+  @override
+  String get focusBackground => 'পটভূমি';
+
+  @override
+  String get focusBgColors => 'সাধারণ রং';
+
+  @override
+  String get focusBgDefault => 'ডিফল্ট ছবি';
 }

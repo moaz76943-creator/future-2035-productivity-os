@@ -25,14 +25,7 @@ class _TimerFace extends StatelessWidget {
     return Stack(
       fit: StackFit.expand,
       children: [
-        Image.asset(
-          DeepFocusAssets.focusFullscreenBg,
-          filterQuality: FilterQuality.high,
-          isAntiAlias: true,
-          fit: BoxFit.cover,
-          errorBuilder: (_, _, _) =>
-              const CustomPaint(painter: LandscapePainter(mood: LandscapeMood.deep)),
-        ),
+        const _TimerBackdrop(),
         // Soft vertical scrim: even legibility for the clock, scene still visible.
         const DecoratedBox(
           decoration: BoxDecoration(

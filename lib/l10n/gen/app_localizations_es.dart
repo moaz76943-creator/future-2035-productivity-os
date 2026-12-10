@@ -5491,6 +5491,30 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Guardar como tarjeta';
+
+  @override
+  String get sectionsPhrases => 'Frases';
+
+  @override
+  String get sectionsReorder => 'Reordenar secciones';
+
+  @override
+  String get listenSpeakTarget => 'El idioma que aprendo';
+
+  @override
+  String get listenSpeakNative => 'Mi idioma';
+
+  @override
+  String get listenSpeakBoth => 'Ambos idiomas';
+
+  @override
+  String get focusBackground => 'Fondo';
+
+  @override
+  String get focusBgColors => 'Colores lisos';
+
+  @override
+  String get focusBgDefault => 'Imagen predeterminada';
 }
 
 /// The translations for Spanish Castilian, as used in Latin America and the Caribbean (`es_419`).

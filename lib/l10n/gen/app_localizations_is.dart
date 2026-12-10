@@ -5495,4 +5495,28 @@ class AppLocalizationsIs extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Vista sem spjald';
+
+  @override
+  String get sectionsPhrases => 'Setningar';
+
+  @override
+  String get sectionsReorder => 'Raða köflum';
+
+  @override
+  String get listenSpeakTarget => 'Tungumálið sem ég læri';
+
+  @override
+  String get listenSpeakNative => 'Mitt tungumál';
+
+  @override
+  String get listenSpeakBoth => 'Bæði tungumálin';
+
+  @override
+  String get focusBackground => 'Bakgrunnur';
+
+  @override
+  String get focusBgColors => 'Einlitir';
+
+  @override
+  String get focusBgDefault => 'Sjálfgefin mynd';
 }

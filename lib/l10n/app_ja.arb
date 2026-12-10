@@ -1531,5 +1531,13 @@
   "readingContrastWarn": "この色はこのページでは読みにくくなります。",
   "readingDuck": "話している間は自然音を小さくする",
   "readingSlowListen": "ゆっくり聞く",
-  "readingSaveCard": "カードとして保存"
+  "readingSaveCard": "カードとして保存",
+  "sectionsPhrases": "フレーズ",
+  "sectionsReorder": "セクションを並べ替え",
+  "listenSpeakTarget": "学習中の言語",
+  "listenSpeakNative": "自分の言語",
+  "listenSpeakBoth": "両方の言語",
+  "focusBackground": "背景",
+  "focusBgColors": "単色",
+  "focusBgDefault": "標準の画像"
 }

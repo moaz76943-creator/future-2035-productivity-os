@@ -5500,4 +5500,28 @@ class AppLocalizationsMk extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Зачувај како картичка';
+
+  @override
+  String get sectionsPhrases => 'Фрази';
+
+  @override
+  String get sectionsReorder => 'Преуреди ги деловите';
+
+  @override
+  String get listenSpeakTarget => 'Јазикот што го учам';
+
+  @override
+  String get listenSpeakNative => 'Мојот јазик';
+
+  @override
+  String get listenSpeakBoth => 'Двата јазика';
+
+  @override
+  String get focusBackground => 'Позадина';
+
+  @override
+  String get focusBgColors => 'Едноставни бои';
+
+  @override
+  String get focusBgDefault => 'Стандардна слика';
 }

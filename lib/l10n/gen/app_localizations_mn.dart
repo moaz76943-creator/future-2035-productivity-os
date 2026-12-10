@@ -5490,4 +5490,28 @@ class AppLocalizationsMn extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Карт болгон хадгалах';
+
+  @override
+  String get sectionsPhrases => 'Хэллэгүүд';
+
+  @override
+  String get sectionsReorder => 'Хэсгүүдийг дахин эрэмбэлэх';
+
+  @override
+  String get listenSpeakTarget => 'Сурч буй хэл';
+
+  @override
+  String get listenSpeakNative => 'Миний хэл';
+
+  @override
+  String get listenSpeakBoth => 'Хоёр хэл';
+
+  @override
+  String get focusBackground => 'Дэвсгэр';
+
+  @override
+  String get focusBgColors => 'Нэг өнгө';
+
+  @override
+  String get focusBgDefault => 'Үндсэн зураг';
 }

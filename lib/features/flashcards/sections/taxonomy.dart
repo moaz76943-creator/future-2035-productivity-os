@@ -26,6 +26,9 @@ class SecNode {
 
   /// Nodes that hold words of their own (a card can sit in them).
   bool get holdsWords => kind != SecKind.group;
+
+  /// A group or section of phrases (ids 'ph_...'), shown on the phrases side.
+  bool get isPhrase => id.startsWith('ph_');
 }
 
 /// The fixed, language-independent section system (assets/taxonomy/*.json, built by
@@ -56,7 +59,7 @@ class Taxonomy {
   final _sections = <String, SecNode>{};
   final _byUid = <String, SecNode>{};
 
-  static Taxonomy parse(String sectionsJson, String aliasJson) {
+  static Taxonomy parse(String sectionsJson, String aliasJson, [String? phrasesJson]) {
     final t = jsonDecode(sectionsJson) as Map<String, dynamic>;
     final a = jsonDecode(aliasJson) as Map<String, dynamic>;
     SecNode node(SecKind k, Map<String, dynamic> m, List<SecNode> kids) => SecNode(
@@ -69,12 +72,16 @@ class Taxonomy {
     Map<String, String> strings(Object? v) => {
       if (v is Map<String, dynamic>) for (final e in v.entries) e.key: '${e.value}',
     };
-    final groups = [
-      for (final g in (t['groups'] as List<dynamic>).cast<Map<String, dynamic>>())
+    List<SecNode> groupsOf(Map<String, dynamic> json) => [
+      for (final g in (json['groups'] as List<dynamic>).cast<Map<String, dynamic>>())
         node(SecKind.group, g, [
           for (final s in (g['sections'] as List<dynamic>).cast<Map<String, dynamic>>())
             node(SecKind.section, s, const []),
         ]),
+    ];
+    final groups = [
+      ...groupsOf(t),
+      if (phrasesJson != null) ...groupsOf(jsonDecode(phrasesJson) as Map<String, dynamic>),
     ];
     return Taxonomy._(
       groups,
@@ -90,6 +97,7 @@ class Taxonomy {
   static Future<Taxonomy> fromAssets() async => parse(
     await rootBundle.loadString('assets/taxonomy/sections.json'),
     await rootBundle.loadString('assets/taxonomy/alias.json'),
+    await rootBundle.loadString('assets/taxonomy/phrases.json'),
   );
 
   /// The section with this id; ids of the earlier leaf level count as the section they joined.
@@ -131,6 +139,11 @@ class Taxonomy {
   /// Section id of a (new or old) pack key, or null for keys outside the taxonomy.
   String? sectionOfKey(String key) {
     final parts = key.split('.');
+    // Phrase packs: 'phrases.<section>.<id>' sits in the phrase section 'ph_<section>'.
+    if (parts.length >= 3 && parts[0] == 'phrases') {
+      final id = 'ph_${parts[1]}';
+      return _sections.containsKey(id) ? id : null;
+    }
     if (parts.length >= 3) {
       final id = canonicalId(parts[1]);
       if (_sectionGroup[id] == parts[0]) return id;

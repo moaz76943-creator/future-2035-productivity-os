@@ -169,11 +169,11 @@
     52 lib/features/flashcards/application/flashcards_providers.dart
     62 lib/features/flashcards/application/incoming_deck.dart
     14 lib/features/flashcards/application/language_names.dart
-   174 lib/features/flashcards/application/listen_controller.dart  [ListenState,ListenController]
+   187 lib/features/flashcards/application/listen_controller.dart  [ListenMode,ListenState,ListenController]
     67 lib/features/flashcards/application/review_resume.dart  [ReviewResume,ReviewResumeStore]
     26 lib/features/flashcards/application/section_edits_provider.dart  [SectionEditsNotifier]
     32 lib/features/flashcards/application/section_names.dart
-    58 lib/features/flashcards/application/section_prefs.dart  [SectionPrefs,SectionPrefsNotifier]
+    68 lib/features/flashcards/application/section_prefs.dart  [SectionPrefs,SectionPrefsNotifier]
    117 lib/features/flashcards/data/card_file_import.dart  [CardFileError,CardFileException,CardFileImport]
     39 lib/features/flashcards/data/cards_transfer.dart  [CardsTransfer]
    100 lib/features/flashcards/data/flashcards_repository/activity.dart  [TodayActivity,FlashcardsActivity]
@@ -228,13 +228,13 @@
    295 lib/features/flashcards/presentation/deck_screen/deck_actions.dart  [_DeckActions]
    366 lib/features/flashcards/presentation/deck_screen/deck_cards.dart  [_DeckCards]
    304 lib/features/flashcards/presentation/deck_screen/deck_header.dart  [_DeckHeader,_DeckGlance,_Metric]
-   203 lib/features/flashcards/presentation/deck_screen/deck_menu.dart  [_DeckMenuSheet]
+   254 lib/features/flashcards/presentation/deck_screen/deck_menu.dart  [_DeckMenuSheet]
     68 lib/features/flashcards/presentation/deck_screen/deck_reorder.dart  [_DeckReorder]
-   133 lib/features/flashcards/presentation/deck_screen/deck_screen_state.dart  [_DeckScreenState]
+   140 lib/features/flashcards/presentation/deck_screen/deck_screen_state.dart  [_DeckScreenState]
    244 lib/features/flashcards/presentation/deck_screen/import_dialog_state.dart  [_ImportDialogState]
    277 lib/features/flashcards/presentation/deck_screen/sections_actions.dart  [_DeckSectionActions,_SectionPicker,_SectionPickerState]
-   284 lib/features/flashcards/presentation/deck_screen/sections_view.dart  [_DeckSections,_SectionData]
-   106 lib/features/flashcards/presentation/deck_screen.dart  [_DeckMenu,_CardFilter,_CardAction]
+   324 lib/features/flashcards/presentation/deck_screen/sections_view.dart  [_DeckSections,_SectionData]
+   109 lib/features/flashcards/presentation/deck_screen.dart  [_DeckMenu,_CardFilter,_CardAction]
    204 lib/features/flashcards/presentation/deck_stats_screen.dart  [DeckStatsScreen,_Body]
    168 lib/features/flashcards/presentation/deck_tile_actions.dart
     91 lib/features/flashcards/presentation/decks_screen/deck_header.dart  [_DecksHeader,_NewDeckButton]
@@ -272,21 +272,23 @@
    195 lib/features/flashcards/presentation/widgets/language_picker.dart  [LanguageButton,_LanguageSheet,_LanguageSheetState]
     92 lib/features/flashcards/presentation/widgets/listen_bar.dart  [ListenBar]
    124 lib/features/flashcards/presentation/widgets/record_sheet.dart  [_RecordSheet,_RecordSheetState]
-   205 lib/features/flashcards/presentation/widgets/section_card.dart  [SectionCard,_RingPainter,SectionRow]
+   204 lib/features/flashcards/presentation/widgets/section_card.dart  [SectionCard,_RingPainter,SectionRow]
+   262 lib/features/flashcards/presentation/widgets/section_tile.dart  [SectionBadge,SectionTile,_ChildRow]
     20 lib/features/flashcards/presentation/widgets/section_word_map.dart
+   170 lib/features/flashcards/presentation/widgets/sections_reorder_sheet.dart  [SectionsReorderSheet,_SectionsReorderSheetState]
    131 lib/features/flashcards/presentation/widgets/starter_sheet.dart  [_StarterSheet,_StarterSheetState]
    225 lib/features/flashcards/presentation/widgets/study_summary.dart  [TodayStudyCard,_WeekSheet,_Line]
    112 lib/features/flashcards/presentation/widgets/word_pack_level_bar.dart  [WordPackLevelBar]
     45 lib/features/flashcards/presentation/widgets/word_pack_topics.dart
-    77 lib/features/flashcards/presentation/widgets/word_packs_sheet/packs_add.dart  [_PacksAdd]
+    79 lib/features/flashcards/presentation/widgets/word_packs_sheet/packs_add.dart  [_PacksAdd]
    191 lib/features/flashcards/presentation/widgets/word_packs_sheet/packs_body.dart  [_PackPlan,_PacksBody]
    306 lib/features/flashcards/presentation/widgets/word_packs_sheet.dart  [WordPacksSheet,_WordPacksSheetState]
     48 lib/features/flashcards/sections/pack_regroup.dart  [WordPackRegroup]
     37 lib/features/flashcards/sections/section_assign.dart
    199 lib/features/flashcards/sections/section_edits.dart  [CustomSection,SectionEdits]
-    32 lib/features/flashcards/sections/section_style.dart
+    53 lib/features/flashcards/sections/section_style.dart
    150 lib/features/flashcards/sections/section_tree.dart  [SectionStats,SectionView]
-   158 lib/features/flashcards/sections/taxonomy.dart  [SecKind,SecNode,Taxonomy]
+   171 lib/features/flashcards/sections/taxonomy.dart  [SecKind,SecNode,Taxonomy]
     11 lib/features/focus/application/end_tone_labels.dart
    101 lib/features/focus/application/focus_controller/chain.dart  [FocusChain]
     47 lib/features/focus/application/focus_controller/focus_controller_state.dart  [FocusControllerState]
@@ -295,7 +297,7 @@
     37 lib/features/focus/application/focus_dnd_link.dart
     76 lib/features/focus/application/focus_draft.dart  [FocusDraft,FocusDraftNotifier]
    129 lib/features/focus/application/focus_plans.dart  [FocusPlan,FocusPlans,FocusPlansNotifier]
-    54 lib/features/focus/application/focus_prefs.dart  [FocusPrefs,FocusPrefsNotifier]
+    68 lib/features/focus/application/focus_prefs.dart  [FocusPrefs,FocusPrefsNotifier]
     18 lib/features/focus/application/focus_providers.dart
     66 lib/features/focus/data/dnd_platform.dart  [DndPlatform,ChannelDnd,MemoryDnd]
    128 lib/features/focus/data/focus_repository.dart  [FocusRepository,PendingPhase]
@@ -306,12 +308,13 @@
     64 lib/features/focus/presentation/focus_screen/end_tone_strip.dart  [EndToneStrip]
    162 lib/features/focus/presentation/focus_screen/focus_controls.dart  [_Controls,_SideButton]
    313 lib/features/focus/presentation/focus_screen/focus_screen_state.dart  [_FocusScreenState]
-   233 lib/features/focus/presentation/focus_screen/focus_tools.dart  [_FocusCorner,_FocusTools,_FocusPlansSheet]
+   243 lib/features/focus/presentation/focus_screen/focus_tools.dart  [_FocusCorner,_FocusTools,_FocusPlansSheet]
     61 lib/features/focus/presentation/focus_screen/linked_task.dart  [_LinkedTask]
     68 lib/features/focus/presentation/focus_screen/notice_cards.dart  [_NoticeCard,_InfoBanner]
    176 lib/features/focus/presentation/focus_screen/target_rings.dart  [_HistorySliver,_HistoryRow,_SessionNoteDialog]
-   108 lib/features/focus/presentation/focus_screen/timer_style.dart  [_TimerFace,_ModeSelector]
-    89 lib/features/focus/presentation/focus_screen.dart  [_StopChoice,FocusScreen]
+   200 lib/features/focus/presentation/focus_screen/timer_background.dart  [FocusBg,DefaultBg,ColorBg]
+   101 lib/features/focus/presentation/focus_screen/timer_style.dart  [_TimerFace,_ModeSelector]
+    92 lib/features/focus/presentation/focus_screen.dart  [_StopChoice,FocusScreen]
    300 lib/features/focus/presentation/focus_time_sheet.dart  [FocusPreset,_FocusTimeSheet,_FocusTimeSheetState]
    283 lib/features/focus/presentation/immersive_focus_screen.dart  [ImmersiveFocusScreen,_ImmersiveFocusScreenState,_Controls]
    358 lib/features/focus/presentation/session_plan.dart  [SessionPlanCard,_PresetRow,_PlanSwitch]

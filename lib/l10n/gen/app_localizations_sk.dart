@@ -5558,4 +5558,28 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Uložiť ako kartu';
+
+  @override
+  String get sectionsPhrases => 'Frázy';
+
+  @override
+  String get sectionsReorder => 'Zmeniť poradie sekcií';
+
+  @override
+  String get listenSpeakTarget => 'Jazyk, ktorý sa učím';
+
+  @override
+  String get listenSpeakNative => 'Môj jazyk';
+
+  @override
+  String get listenSpeakBoth => 'Oba jazyky';
+
+  @override
+  String get focusBackground => 'Pozadie';
+
+  @override
+  String get focusBgColors => 'Jednofarebné';
+
+  @override
+  String get focusBgDefault => 'Predvolený obrázok';
 }

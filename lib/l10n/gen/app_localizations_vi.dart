@@ -5360,4 +5360,28 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Lưu thành thẻ';
+
+  @override
+  String get sectionsPhrases => 'Cụm từ';
+
+  @override
+  String get sectionsReorder => 'Sắp xếp lại các mục';
+
+  @override
+  String get listenSpeakTarget => 'Ngôn ngữ đang học';
+
+  @override
+  String get listenSpeakNative => 'Ngôn ngữ của tôi';
+
+  @override
+  String get listenSpeakBoth => 'Cả hai ngôn ngữ';
+
+  @override
+  String get focusBackground => 'Nền';
+
+  @override
+  String get focusBgColors => 'Màu đơn sắc';
+
+  @override
+  String get focusBgDefault => 'Hình mặc định';
 }

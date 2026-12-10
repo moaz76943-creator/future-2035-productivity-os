@@ -5482,4 +5482,28 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Spara som kort';
+
+  @override
+  String get sectionsPhrases => 'Fraser';
+
+  @override
+  String get sectionsReorder => 'Ordna om avsnitt';
+
+  @override
+  String get listenSpeakTarget => 'Språket jag lär mig';
+
+  @override
+  String get listenSpeakNative => 'Mitt eget språk';
+
+  @override
+  String get listenSpeakBoth => 'Båda språken';
+
+  @override
+  String get focusBackground => 'Bakgrund';
+
+  @override
+  String get focusBgColors => 'Enfärgade';
+
+  @override
+  String get focusBgDefault => 'Standardbild';
 }

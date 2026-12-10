@@ -5528,4 +5528,28 @@ class AppLocalizationsPa extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'ਕਾਰਡ ਵਜੋਂ ਸੇਵ ਕਰੋ';
+
+  @override
+  String get sectionsPhrases => 'ਵਾਕ';
+
+  @override
+  String get sectionsReorder => 'ਭਾਗਾਂ ਦੀ ਤਰਤੀਬ ਬਦਲੋ';
+
+  @override
+  String get listenSpeakTarget => 'ਸਿੱਖੀ ਜਾ ਰਹੀ ਭਾਸ਼ਾ';
+
+  @override
+  String get listenSpeakNative => 'ਮੇਰੀ ਭਾਸ਼ਾ';
+
+  @override
+  String get listenSpeakBoth => 'ਦੋਵੇਂ ਭਾਸ਼ਾਵਾਂ';
+
+  @override
+  String get focusBackground => 'ਪਿਛੋਕੜ';
+
+  @override
+  String get focusBgColors => 'ਇੱਕ ਰੰਗ';
+
+  @override
+  String get focusBgDefault => 'ਮੂਲ ਤਸਵੀਰ';
 }

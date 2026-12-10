@@ -5475,4 +5475,28 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'कार्डको रूपमा सुरक्षित गर्नुहोस्';
+
+  @override
+  String get sectionsPhrases => 'वाक्यांश';
+
+  @override
+  String get sectionsReorder => 'खण्डहरूको क्रम मिलाउनुहोस्';
+
+  @override
+  String get listenSpeakTarget => 'सिकिरहेको भाषा';
+
+  @override
+  String get listenSpeakNative => 'मेरो भाषा';
+
+  @override
+  String get listenSpeakBoth => 'दुवै भाषा';
+
+  @override
+  String get focusBackground => 'पृष्ठभूमि';
+
+  @override
+  String get focusBgColors => 'एकल रङ';
+
+  @override
+  String get focusBgDefault => 'पूर्वनिर्धारित तस्बिर';
 }

@@ -5484,4 +5484,28 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Hifadhi kama kadi';
+
+  @override
+  String get sectionsPhrases => 'Misemo';
+
+  @override
+  String get sectionsReorder => 'Panga upya sehemu';
+
+  @override
+  String get listenSpeakTarget => 'Lugha ninayojifunza';
+
+  @override
+  String get listenSpeakNative => 'Lugha yangu';
+
+  @override
+  String get listenSpeakBoth => 'Lugha zote mbili';
+
+  @override
+  String get focusBackground => 'Mandharinyuma';
+
+  @override
+  String get focusBgColors => 'Rangi moja';
+
+  @override
+  String get focusBgDefault => 'Picha chaguomsingi';
 }

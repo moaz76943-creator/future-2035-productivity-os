@@ -5472,4 +5472,28 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'کارڈ کے طور پر محفوظ کریں';
+
+  @override
+  String get sectionsPhrases => 'جملے';
+
+  @override
+  String get sectionsReorder => 'حصوں کی ترتیب بدلیں';
+
+  @override
+  String get listenSpeakTarget => 'سیکھی جانے والی زبان';
+
+  @override
+  String get listenSpeakNative => 'میری زبان';
+
+  @override
+  String get listenSpeakBoth => 'دونوں زبانیں';
+
+  @override
+  String get focusBackground => 'پس منظر';
+
+  @override
+  String get focusBgColors => 'سادہ رنگ';
+
+  @override
+  String get focusBgDefault => 'ڈیفالٹ تصویر';
 }

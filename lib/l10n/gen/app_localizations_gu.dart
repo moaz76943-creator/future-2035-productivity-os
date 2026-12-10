@@ -5528,4 +5528,28 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'કાર્ડ તરીકે સાચવો';
+
+  @override
+  String get sectionsPhrases => 'વાક્યો';
+
+  @override
+  String get sectionsReorder => 'વિભાગો ગોઠવો';
+
+  @override
+  String get listenSpeakTarget => 'હું જે ભાષા શીખું છું';
+
+  @override
+  String get listenSpeakNative => 'મારી ભાષા';
+
+  @override
+  String get listenSpeakBoth => 'બંને ભાષાઓ';
+
+  @override
+  String get focusBackground => 'પૃષ્ઠભૂમિ';
+
+  @override
+  String get focusBgColors => 'એકરંગી';
+
+  @override
+  String get focusBgDefault => 'ડિફોલ્ટ ચિત્ર';
 }

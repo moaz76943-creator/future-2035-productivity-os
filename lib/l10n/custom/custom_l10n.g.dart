@@ -4000,6 +4000,30 @@ class _CustomL10n extends AppLocalizations {
   String get readingSaveCard => _o['readingSaveCard'] ?? _b.readingSaveCard;
 
   @override
+  String get sectionsPhrases => _o['sectionsPhrases'] ?? _b.sectionsPhrases;
+
+  @override
+  String get sectionsReorder => _o['sectionsReorder'] ?? _b.sectionsReorder;
+
+  @override
+  String get listenSpeakTarget => _o['listenSpeakTarget'] ?? _b.listenSpeakTarget;
+
+  @override
+  String get listenSpeakNative => _o['listenSpeakNative'] ?? _b.listenSpeakNative;
+
+  @override
+  String get listenSpeakBoth => _o['listenSpeakBoth'] ?? _b.listenSpeakBoth;
+
+  @override
+  String get focusBackground => _o['focusBackground'] ?? _b.focusBackground;
+
+  @override
+  String get focusBgColors => _o['focusBgColors'] ?? _b.focusBgColors;
+
+  @override
+  String get focusBgDefault => _o['focusBgDefault'] ?? _b.focusBgDefault;
+
+  @override
   String dashFocusOfTarget(String done, String target) => _b.dashFocusOfTarget(done, target);
 
   @override
@@ -5938,6 +5962,14 @@ const customWordKeys = <String>[
   'readingDuck',
   'readingSlowListen',
   'readingSaveCard',
+  'sectionsPhrases',
+  'sectionsReorder',
+  'listenSpeakTarget',
+  'listenSpeakNative',
+  'listenSpeakBoth',
+  'focusBackground',
+  'focusBgColors',
+  'focusBgDefault',
 ];
 
 /// The current app-language text of [key] (one of [customWordKeys]).
@@ -7272,5 +7304,13 @@ String customWordBase(AppLocalizations l, String key) => switch (key) {
   'readingDuck' => l.readingDuck,
   'readingSlowListen' => l.readingSlowListen,
   'readingSaveCard' => l.readingSaveCard,
+  'sectionsPhrases' => l.sectionsPhrases,
+  'sectionsReorder' => l.sectionsReorder,
+  'listenSpeakTarget' => l.listenSpeakTarget,
+  'listenSpeakNative' => l.listenSpeakNative,
+  'listenSpeakBoth' => l.listenSpeakBoth,
+  'focusBackground' => l.focusBackground,
+  'focusBgColors' => l.focusBgColors,
+  'focusBgDefault' => l.focusBgDefault,
   _ => '',
 };
