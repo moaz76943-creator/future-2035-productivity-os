@@ -36,14 +36,24 @@ Widget _app({
   ),
 );
 
+void _test(String name, Future<void> Function(WidgetTester tester) body) {
+  testWidgets(name, (tester) async {
+    // A phone-sized screen, so the numbers below do not depend on the default test surface.
+    tester.view.physicalSize = const Size(360, 800);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    await body(tester);
+  });
+}
+
 void main() {
-  testWidgets('without an ad the page keeps the whole screen', (tester) async {
+  _test('without an ad the page keeps the whole screen', (tester) async {
     await tester.pumpWidget(_app(ad: const SizedBox.shrink()));
     await tester.pumpAndSettle();
     expect(tester.getSize(find.byKey(_pageKey)), const Size(360, 800));
   });
 
-  testWidgets('with an ad it sits at the very bottom and the page ends above it', (tester) async {
+  _test('with an ad it sits at the very bottom and the page ends above it', (tester) async {
     await tester.pumpWidget(_app(ad: const SizedBox(key: _adKey, width: 320, height: 50)));
     await tester.pumpAndSettle();
     expect(tester.getSize(find.byKey(_pageKey)).height, 800 - BannerSlot.height);
@@ -51,7 +61,7 @@ void main() {
     expect(tester.getCenter(find.byKey(_adKey)).dx, 180);
   });
 
-  testWidgets('the banner takes the system bottom inset, the page above does not repeat it', (
+  _test('the banner takes the system bottom inset, the page above does not repeat it', (
     tester,
   ) async {
     double? pageInset;
@@ -73,7 +83,7 @@ void main() {
     expect(tester.getSize(find.byKey(_pageKey)).height, 800 - 24 - BannerSlot.height);
   });
 
-  testWidgets('without an ad the system inset still reaches the page', (tester) async {
+  _test('without an ad the system inset still reaches the page', (tester) async {
     double? pageInset;
     await tester.pumpWidget(
       _app(
@@ -91,9 +101,7 @@ void main() {
     expect(pageInset, 24);
   });
 
-  testWidgets('the banner steps aside while the keyboard is open and returns after', (
-    tester,
-  ) async {
+  _test('the banner steps aside while the keyboard is open and returns after', (tester) async {
     const ad = SizedBox(key: _adKey, width: 320, height: 50);
     await tester.pumpWidget(_app(ad: ad));
     await tester.pumpAndSettle();
@@ -108,7 +116,7 @@ void main() {
     expect(tester.getSize(find.byKey(_pageKey)).height, 750);
   });
 
-  testWidgets('the page keeps its state when the ad appears or goes away', (tester) async {
+  _test('the page keeps its state when the ad appears or goes away', (tester) async {
     final shown = ValueNotifier<bool>(false);
     addTearDown(shown.dispose);
     var inits = 0;
@@ -131,7 +139,7 @@ void main() {
     expect(inits, 1);
   });
 
-  testWidgets('where ads never run the child is returned untouched', (tester) async {
+  _test('where ads never run the child is returned untouched', (tester) async {
     await tester.pumpWidget(
       _app(ad: const SizedBox(key: _adKey, width: 320, height: 50), enabled: false),
     );
