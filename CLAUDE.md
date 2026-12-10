@@ -37,9 +37,12 @@ Mandatory for every agent (Claude, Gemini flash, opencode, api_runner via OpenRo
 3. **Minimal token logs**: run only tests of the touched files, e.g.
    `flutter test test/widget/flashcards/decks_screen_test.dart | tail -n 25`. Never run the full suite locally
    (20+ min): GitHub Actions does.
-4. **Single CI run**: trigger `Android APK CI` (`workflow_dispatch`) once, after the visual checks and
-   `bash tool/check_all.sh && bash tool/fast_check.sh` pass. If it fails: `bash tool/last_error.sh`.
-5. Always run `bash tool/fast_check.sh` before committing.
+4. **No app build / APK CI** unless the owner asks for it in that message (never `workflow_dispatch` on your own).
+   If a build the owner asked for fails: `bash tool/last_error.sh`.
+5. Code/UI changes: run `bash tool/fast_check.sh` before committing.
+6. **Word-pack batches (data only, `packs/`)**: light mode. Write words you know, one single word per cell, up to
+   the language's cap in `packs/language_rules.json`; run only `python3 tool/check_data_safety.py`, then
+   `bash tool/ship_words.sh "title"` (merges into `claude-dev`). Big batches (400-600 words, many languages), merge each one.
 
 ## 6. User Data Safety (an update must NEVER cost the user data)
 - Read `docs/DATA_SAFETY.md` before touching `lib/core/database`, backup/restore, word packs or `android/app/build.gradle.kts`.
