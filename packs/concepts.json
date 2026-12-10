@@ -3533,6 +3533,16 @@
    "en": "bench",
    "note": ""
   },
+  "blanket_box": {
+   "emoji": "📦",
+   "en": "blanket box",
+   "note": "low wooden chest for storing bedding"
+  },
+  "bookcase": {
+   "emoji": "📚",
+   "en": "bookcase",
+   "note": "tall piece of furniture with shelves for books"
+  },
   "bookshelf": {
    "ar": "رف كتب",
    "emoji": "",
@@ -3568,16 +3578,36 @@
    "en": "chair",
    "note": ""
   },
+  "chaise_longue": {
+   "emoji": "🛋️",
+   "en": "chaise longue",
+   "note": "long chair for reclining with legs stretched out"
+  },
   "chest": {
    "ar": "صندوق",
    "emoji": "",
    "en": "chest",
    "note": ""
   },
+  "chesterfield": {
+   "emoji": "🛋️",
+   "en": "chesterfield",
+   "note": "deep-buttoned leather sofa with rolled arms"
+  },
   "chiffonier": {
    "emoji": "🗄️",
    "en": "chiffonier",
    "note": "tall, elegant chest of drawers"
+  },
+  "club_chair": {
+   "emoji": "🪑",
+   "en": "club chair",
+   "note": "deeply upholstered leather or fabric armchair"
+  },
+  "coat_rack": {
+   "emoji": "🧥",
+   "en": "coat rack",
+   "note": "freestanding or wall-mounted stand for hanging coats"
   },
   "coffee_table": {
    "ar": "طاولة صغيرة",
@@ -3596,6 +3626,16 @@
    "en": "computer chair",
    "note": ""
   },
+  "counter_stool": {
+   "emoji": "🪑",
+   "en": "counter stool",
+   "note": "tall stool designed for a kitchen counter"
+  },
+  "credenza": {
+   "emoji": "🗄️",
+   "en": "credenza",
+   "note": "low sideboard or cabinet for dining or office storage"
+  },
   "crib": {
    "ar": "سرير أطفال",
    "emoji": "",
@@ -3608,6 +3648,11 @@
    "en": "cupboard",
    "note": ""
   },
+  "curio_cabinet": {
+   "emoji": "🗄️",
+   "en": "curio cabinet",
+   "note": "glass-enclosed cabinet for displaying collectibles"
+  },
   "curtain": {
    "ar": "ستارة",
    "emoji": "",
@@ -3619,6 +3664,11 @@
    "emoji": "",
    "en": "cushion",
    "note": ""
+  },
+  "daybed": {
+   "emoji": "🛏️",
+   "en": "daybed",
+   "note": "bed that doubles as a sofa during the day"
   },
   "desk": {
    "ar": "مكتب",
@@ -3637,6 +3687,16 @@
    "emoji": "",
    "en": "dining table",
    "note": ""
+  },
+  "divan": {
+   "emoji": "🛋️",
+   "en": "divan",
+   "note": "low backless sofa or bed base"
+  },
+  "drafting_table": {
+   "emoji": "📐",
+   "en": "drafting table",
+   "note": "angled desk used for technical drawing and art"
   },
   "drawer": {
    "ar": "درج",
@@ -3660,6 +3720,11 @@
    "en": "end table",
    "note": "small table placed at the side of a piece of furniture"
   },
+  "etagere": {
+   "emoji": "📚",
+   "en": "etagere",
+   "note": "open freestanding shelving unit for ornaments"
+  },
   "filing_cabinet": {
    "emoji": "🗄️",
    "en": "filing cabinet",
@@ -3682,16 +3747,51 @@
    "en": "footboard",
    "note": "vertical panel attached to the foot of a bed"
   },
+  "footstool": {
+   "emoji": "🪑",
+   "en": "footstool",
+   "note": "low stool for resting the feet while seated"
+  },
+  "four_poster_bed": {
+   "emoji": "🛏️",
+   "en": "four-poster bed",
+   "note": "bed with four tall corner posts"
+  },
+  "futon": {
+   "emoji": "🛋️",
+   "en": "futon",
+   "note": "padded mattress that folds into a sofa"
+  },
+  "hall_tree": {
+   "emoji": "🧥",
+   "en": "hall tree",
+   "note": "entryway furniture combining coat hooks and a bench"
+  },
   "hanger": {
    "ar": "علاقة ملابس",
    "emoji": "",
    "en": "hanger",
    "note": ""
   },
+  "hassock": {
+   "emoji": "🛋️",
+   "en": "hassock",
+   "note": "thick firm cushion used as a footstool or seat"
+  },
   "headboard": {
    "emoji": "🛏️",
    "en": "headboard",
    "note": "vertical panel attached to the head of a bed"
+  },
+  "hutch": {
+   "emoji": "🗄️",
+   "en": "hutch",
+   "note": "cabinet with open shelves stacked on top of a base"
+  },
+  "linen_press": {
+   "emoji": "🗄️",
+   "en": "linen press",
+   "note": "tall cupboard for storing folded household linens"
   },
   "magazine_rack": {
    "emoji": "📰",
@@ -3726,17 +3826,57 @@
    "en": "office chair",
    "note": ""
   },
+  "ottoman": {
+   "emoji": "🛋️",
+   "en": "ottoman",
+   "note": "low upholstered seat or footstool without a back"
+  },
+  "platform_bed": {
+   "emoji": "🛏️",
+   "en": "platform bed",
+   "note": "low bed frame with a solid flat base"
+  },
+  "pouf": {
+   "emoji": "🛋️",
+   "en": "pouf",
+   "note": "firm stuffed cushion used as a low seat"
+  },
+  "recliner": {
+   "emoji": "🛋️",
+   "en": "recliner",
+   "note": "armchair that tilts back with a raised footrest"
+  },
   "rocking_chair": {
    "ar": "كرسي هزاز",
    "emoji": "",
    "en": "rocking chair",
    "note": ""
   },
+  "rolltop_desk": {
+   "emoji": "🗄️",
+   "en": "rolltop desk",
+   "note": "desk with a flexible slatted cover that slides down"
+  },
   "screen_divider": {
    "ar": "حاجز",
    "emoji": "",
    "en": "screen divider",
    "note": ""
+  },
+  "secretary_desk": {
+   "emoji": "🗄️",
+   "en": "secretary desk",
+   "note": "desk with a hinged writing surface that folds shut"
+  },
+  "sectional": {
+   "emoji": "🛋️",
+   "en": "sectional",
+   "note": "large sofa made of multiple modular pieces"
+  },
+  "settee": {
+   "emoji": "🛋️",
+   "en": "settee",
+   "note": "small upholstered sofa for two or more people"
   },
   "shelf": {
    "ar": "رف",
@@ -3749,6 +3889,11 @@
    "emoji": "",
    "en": "shoe rack",
    "note": ""
+  },
+  "sideboard": {
+   "emoji": "🗄️",
+   "en": "sideboard",
+   "note": "long flat-topped cabinet for storing dishes and linens"
   },
   "sleigh_bed": {
    "emoji": "🛏️",
@@ -3802,6 +3947,11 @@
    "en": "tallboy",
    "note": "high chest of drawers, often in two stacked sections"
   },
+  "tea_trolley": {
+   "emoji": "🫖",
+   "en": "tea trolley",
+   "note": "wheeled cart used for serving tea and snacks"
+  },
   "trestle_table": {
    "emoji": "🪑",
    "en": "trestle table",
@@ -3833,6 +3983,11 @@
    "en": "vanity table",
    "note": "table used for personal grooming, usually with a mirror"
   },
+  "vitrine": {
+   "emoji": "🗄️",
+   "en": "vitrine",
+   "note": "glass-fronted cabinet for displaying delicate items"
+  },
   "wall_shelf": {
    "ar": "رف جداري",
    "emoji": "",
@@ -3850,6 +4005,16 @@
    "emoji": "",
    "en": "wardrobe",
    "note": ""
+  },
+  "windsor_chair": {
+   "emoji": "🪑",
+   "en": "Windsor chair",
+   "note": "wooden chair with a curved spindle back"
+  },
+  "wingback_chair": {
+   "emoji": "🪑",
+   "en": "wingback chair",
+   "note": "armchair with side panels extending from the back"
   },
   "wooden_chest": {
    "ar": "صندوق خشبي",
@@ -4400,17 +4565,47 @@
   }
  },
  "home.house_rooms": {
+  "alcove": {
+   "emoji": "",
+   "en": "alcove",
+   "note": "a small recessed section of a room"
+  },
+  "annex": {
+   "emoji": "🏠",
+   "en": "annex",
+   "note": "an additional building joined to a main house"
+  },
+  "archway": {
+   "emoji": "",
+   "en": "archway",
+   "note": "a curved structure spanning an opening or passage"
+  },
   "attic": {
    "ar": "علية",
    "emoji": "",
    "en": "attic",
    "note": ""
   },
+  "awning": {
+   "emoji": "",
+   "en": "awning",
+   "note": "a canvas or metal shelter over a window or doorway"
+  },
   "balcony": {
    "ar": "شرفة",
    "emoji": "",
    "en": "balcony",
    "note": ""
+  },
+  "balustrade": {
+   "emoji": "",
+   "en": "balustrade",
+   "note": "a row of small columns supporting a railing"
+  },
+  "banister": {
+   "emoji": "",
+   "en": "banister",
+   "note": "the handrail along a staircase"
   },
   "basement": {
    "ar": "قبو",
@@ -4424,11 +4619,26 @@
    "en": "bathroom",
    "note": ""
   },
+  "bay_window": {
+   "emoji": "🪟",
+   "en": "bay window",
+   "note": "a window projecting outward from the main wall"
+  },
+  "beam": {
+   "emoji": "🪵",
+   "en": "beam",
+   "note": "a long sturdy timber or metal support across a ceiling"
+  },
   "bedroom": {
    "ar": "غرفة نوم",
    "emoji": "",
    "en": "bedroom",
    "note": ""
+  },
+  "bungalow": {
+   "emoji": "🏡",
+   "en": "bungalow",
+   "note": "a low house having only one main story"
   },
   "ceiling": {
    "ar": "سقف الغرفة",
@@ -4454,11 +4664,21 @@
    "en": "corridor",
    "note": ""
   },
+  "cottage": {
+   "emoji": "🏡",
+   "en": "cottage",
+   "note": "a small, simple house, typically in the countryside"
+  },
   "courtyard": {
    "ar": "فناء داخلي",
    "emoji": "",
    "en": "courtyard",
    "note": ""
+  },
+  "crawl_space": {
+   "emoji": "",
+   "en": "crawl space",
+   "note": "a narrow space beneath a floor for pipes and wiring"
   },
   "dining_room": {
    "ar": "غرفة طعام",
@@ -4466,17 +4686,37 @@
    "en": "dining room",
    "note": ""
   },
+  "dormer": {
+   "emoji": "🪟",
+   "en": "dormer",
+   "note": "a window projecting vertically from a sloping roof"
+  },
   "dressing_room": {
    "ar": "غرفة الملابس",
    "emoji": "",
    "en": "dressing room",
    "note": ""
   },
+  "duplex": {
+   "emoji": "🏠",
+   "en": "duplex",
+   "note": "a house divided into two separate living units"
+  },
+  "eaves": {
+   "emoji": "",
+   "en": "eaves",
+   "note": "the overhanging lower edges of a roof"
+  },
   "entrance": {
    "ar": "مدخل",
    "emoji": "",
    "en": "entrance",
    "note": ""
+  },
+  "facade": {
+   "emoji": "🏛️",
+   "en": "facade",
+   "note": "the front or principal outer face of a building"
   },
   "fence": {
    "ar": "سياج",
@@ -4495,6 +4735,16 @@
    "emoji": "",
    "en": "floor",
    "note": ""
+  },
+  "foyer": {
+   "emoji": "",
+   "en": "foyer",
+   "note": "an entrance hall in a house or large building"
+  },
+  "gable": {
+   "emoji": "",
+   "en": "gable",
+   "note": "the triangular upper wall at the end of a ridged roof"
   },
   "garage": {
    "ar": "مرآب",
@@ -4520,11 +4770,21 @@
    "en": "guest room",
    "note": ""
   },
+  "gutter": {
+   "emoji": "",
+   "en": "gutter",
+   "note": "a trough along a roof edge to carry off rainwater"
+  },
   "hall": {
    "ar": "صالة",
    "emoji": "",
    "en": "hall",
    "note": ""
+  },
+  "hearth": {
+   "emoji": "🔥",
+   "en": "hearth",
+   "note": "the stone or brick floor in front of a fireplace"
   },
   "home_office": {
    "ar": "مكتب منزلي",
@@ -4562,17 +4822,72 @@
    "en": "lobby",
    "note": ""
   },
+  "loft": {
+   "emoji": "",
+   "en": "loft",
+   "note": "a large open space directly under a roof"
+  },
+  "mantelpiece": {
+   "emoji": "",
+   "en": "mantelpiece",
+   "note": "a decorative shelf above a fireplace"
+  },
   "master_bedroom": {
    "ar": "غرفة النوم الرئيسية",
    "emoji": "",
    "en": "master bedroom",
    "note": ""
   },
+  "mezzanine": {
+   "emoji": "",
+   "en": "mezzanine",
+   "note": "a low intermediate floor between two main floors"
+  },
+  "molding": {
+   "emoji": "",
+   "en": "molding",
+   "note": "a decorative strip of wood or plaster along a wall"
+  },
+  "mudroom": {
+   "emoji": "",
+   "en": "mudroom",
+   "note": "a small entrance room for muddy shoes and coats"
+  },
+  "paneling": {
+   "emoji": "🪵",
+   "en": "paneling",
+   "note": "wooden panels covering the walls of a room"
+  },
   "pantry": {
    "ar": "مخزن طعام",
    "emoji": "",
    "en": "pantry",
    "note": ""
+  },
+  "partition": {
+   "emoji": "",
+   "en": "partition",
+   "note": "a light interior wall dividing a room"
+  },
+  "patio": {
+   "emoji": "",
+   "en": "patio",
+   "note": "a paved outdoor area adjoining a house"
+  },
+  "penthouse": {
+   "emoji": "🏙️",
+   "en": "penthouse",
+   "note": "an apartment on the top floor of a tall building"
+  },
+  "pergola": {
+   "emoji": "",
+   "en": "pergola",
+   "note": "an outdoor garden structure with a slatted roof"
+  },
+  "pillar": {
+   "emoji": "🏛️",
+   "en": "pillar",
+   "note": "a tall vertical column supporting a structure"
   },
   "playroom": {
    "ar": "غرفة الألعاب",
@@ -4585,6 +4900,11 @@
    "emoji": "",
    "en": "porch",
    "note": ""
+  },
+  "portico": {
+   "emoji": "🏛️",
+   "en": "portico",
+   "note": "a roofed porch supported by columns at an entrance"
   },
   "roof": {
    "ar": "سقف المنزل",
@@ -4603,6 +4923,11 @@
    "emoji": "",
    "en": "sitting room",
    "note": ""
+  },
+  "skylight": {
+   "emoji": "🪟",
+   "en": "skylight",
+   "note": "a window installed in a roof or ceiling"
   },
   "staircase": {
    "ar": "درج السلالم",
@@ -4634,11 +4959,21 @@
    "en": "study room",
    "note": ""
   },
+  "sunroom": {
+   "emoji": "☀️",
+   "en": "sunroom",
+   "note": "a room with large windows to let in sunlight"
+  },
   "terrace": {
    "ar": "تراس",
    "emoji": "",
    "en": "terrace",
    "note": ""
+  },
+  "threshold": {
+   "emoji": "🚪",
+   "en": "threshold",
+   "note": "the strip of wood or stone at the bottom of a doorway"
   },
   "toilet": {
    "ar": "مرحاض",
@@ -4652,11 +4987,36 @@
    "en": "top floor",
    "note": ""
   },
+  "townhouse": {
+   "emoji": "🏘️",
+   "en": "townhouse",
+   "note": "a tall, narrow, multi-story row house"
+  },
+  "utility_room": {
+   "emoji": "",
+   "en": "utility room",
+   "note": "a room for household appliances like boilers and washers"
+  },
   "veranda": {
    "ar": "شرفة مظللة",
    "emoji": "",
    "en": "veranda",
    "note": ""
+  },
+  "vestibule": {
+   "emoji": "",
+   "en": "vestibule",
+   "note": "a small passage between the outer door and the interior"
+  },
+  "villa": {
+   "emoji": "🏡",
+   "en": "villa",
+   "note": "a large and luxurious country or suburban residence"
+  },
+  "wainscoting": {
+   "emoji": "🪵",
+   "en": "wainscoting",
+   "note": "wooden paneling on the lower part of an interior wall"
   },
   "wall": {
    "ar": "جدار",

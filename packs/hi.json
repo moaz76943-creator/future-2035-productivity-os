@@ -25,11 +25,30 @@
   "home.appliances.hair_dryer": "مجفف شعر",
   "home.appliances.heater": "مدفأة",
   "home.appliances.hi_0046_a1": "ثلاجة",
+  "home.appliances.hi_0047_a1": "غسالة ملابس",
   "home.appliances.hi_0048_a1": "مكيف هواء",
   "home.appliances.hi_0049_a1": "تلفاز",
+  "home.appliances.hi_0050_a1": "مروحة كهربائية",
+  "home.appliances.hi_0051_a1": "فرن ميكروويف",
   "home.appliances.hi_0052_a1": "فرن",
+  "home.appliances.hi_0053_a1": "غلاية كهربائية",
+  "home.appliances.hi_0054_a1": "مكنسة كهربائية",
+  "home.appliances.hi_0109_a2": "طباخة أرز",
   "home.appliances.hi_0110_a2": "خلاط",
+  "home.appliances.hi_0112_a2": "مجفف شعر",
+  "home.appliances.hi_0113_a2": "سخان ماء",
+  "home.appliances.hi_0114_a2": "غسالة صحون",
+  "home.appliances.hi_0115_a2": "محمصة خبز",
+  "home.appliances.hi_0116_a2": "مقبس كهربائي",
+  "home.appliances.hi_0117_a2": "جهاز تحكم",
   "home.appliances.hi_0167_b1": "منقي هواء",
+  "home.appliances.hi_0168_b1": "مرطب هواء",
+  "home.appliances.hi_0169_b1": "نشافة ملابس",
+  "home.appliances.hi_0170_b1": "مروحة شفط",
+  "home.appliances.hi_0171_b1": "توصيلة كهربائية",
+  "home.appliances.hi_0172_b1": "فصل القابس",
+  "home.appliances.hi_0173_b1": "ضبط حرارة المكيف",
+  "home.appliances.hi_0174_b1": "أطفئ الأجهزة",
   "home.appliances.humidifier": "مرطب هواء",
   "home.appliances.iron": "مكواة",
   "home.appliances.kettle": "غلاية كهربائية",
@@ -58,8 +77,23 @@
   "home.bathroom.hi_0022_a1": "فرشاة أسنان",
   "home.bathroom.hi_0023_a1": "معجون أسنان",
   "home.bathroom.hi_0025_a1": "شامبو",
+  "home.bathroom.hi_0082_a2": "مغسلة",
   "home.bathroom.hi_0083_a2": "حوض استحمام",
   "home.bathroom.hi_0084_a2": "دش",
+  "home.bathroom.hi_0085_a2": "منشفة حمام",
+  "home.bathroom.hi_0086_a2": "صابون يدين",
+  "home.bathroom.hi_0087_a2": "ورق حمام",
+  "home.bathroom.hi_0088_a2": "غسول جسم",
+  "home.bathroom.hi_0089_a2": "قصافة أظافر",
+  "home.bathroom.hi_0090_a2": "سلة غسيل",
+  "home.bathroom.hi_0143_b1": "بساط حمام",
+  "home.bathroom.hi_0144_b1": "حامل مناشف",
+  "home.bathroom.hi_0145_b1": "خيط أسنان",
+  "home.bathroom.hi_0146_b1": "غسول فم",
+  "home.bathroom.hi_0147_b1": "غسل اليدين",
+  "home.bathroom.hi_0148_b1": "تنظيف الأسنان",
+  "home.bathroom.hi_0149_b1": "أغلق الصنبور",
+  "home.bathroom.hi_0150_b1": "انتبه أرضية مبللة",
   "home.bathroom.mirror": "مرآة",
   "home.bathroom.mouthwash": "غسول فم",
   "home.bathroom.shampoo": "شامبو",
@@ -87,24 +121,30 @@
   "home.bedroom.duvet": "لحاف محشو",
   "home.bedroom.hanger": "علاقة ملابس",
   "home.bedroom.headboard": "لوح رأس السرير",
+  "home.bedroom.hi_0034_a1": "مصباح طاولة",
   "home.bedroom.hi_0035_a1": "ساعة منبه",
   "home.bedroom.hi_0036_a1": "نافذة",
   "home.bedroom.hi_0093_a2": "غطاء وسادة",
   "home.bedroom.hi_0094_a2": "طاولة السرير",
   "home.bedroom.hi_0095_a2": "علاقة ملابس",
   "home.bedroom.hi_0097_a2": "مكتب دراسة",
+  "home.bedroom.hi_0098_a2": "ستارة معتمة",
   "home.bedroom.hi_0099_a2": "ناموسية",
   "home.bedroom.hi_0151_b1": "خزانة أدراج",
   "home.bedroom.hi_0152_b1": "غطاء لحاف",
   "home.bedroom.hi_0153_b1": "صندوق تخزين",
   "home.bedroom.hi_0154_b1": "مفتاح إضاءة",
   "home.bedroom.hi_0155_b1": "ترتيب السرير",
+  "home.bedroom.hi_0156_b1": "فتح النافذة",
+  "home.bedroom.hi_0157_b1": "أطفئ المصباح",
+  "home.bedroom.hi_0158_b1": "غرفة هادئة نظيفة",
   "home.bedroom.lamp": "مصباح طاولة",
   "home.bedroom.mattress": "مرتبة سرير",
   "home.bedroom.nightstand": "طاولة جانبية",
   "home.bedroom.pillow": "وسادة",
   "home.bedroom.pillowcase": "غطاء وسادة",
   "home.bedroom.quilt": "لحاف",
+  "home.bedroom.side_table": "طاولة جانبية",
   "home.bedroom.vanity_table": "طاولة زينة",
   "home.bedroom.wardrobe": "خزانة ملابس",
   "home.colors.beige": "بيج",
@@ -140,6 +180,8 @@
   "home.colors.hi_0130_b1": "لامع",
   "home.colors.hi_0131_b1": "بهتان اللون",
   "home.colors.hi_0132_b1": "تناسق ألوان متوازن",
+  "home.colors.hi_0133_b1": "لون مريح",
+  "home.colors.hi_0134_b1": "ألوان هادئة",
   "home.colors.indigo": "نيلي",
   "home.colors.ivory": "عاجي",
   "home.colors.light": "فاتح",
@@ -155,6 +197,7 @@
   "home.colors.turquoise": "تركوازي",
   "home.colors.white": "أبيض",
   "home.colors.yellow": "أصفر",
+  "home.furniture.bar_stool": "كرسي مرتفع",
   "home.garden_clean.bench": "مقعد حديقة",
   "home.garden_clean.broom": "مكنسة يدوية",
   "home.garden_clean.bucket": "دلو",
@@ -181,11 +224,14 @@
   "home.garden_clean.hi_0124_a2": "مقص تقليم",
   "home.garden_clean.hi_0125_a2": "مجرفة صغيرة",
   "home.garden_clean.hi_0126_a2": "كيس قمامة",
+  "home.garden_clean.hi_0175_b1": "منظف زجاج",
   "home.garden_clean.hi_0176_b1": "قفازات تنظيف",
   "home.garden_clean.hi_0177_b1": "سماد عضوي",
   "home.garden_clean.hi_0178_b1": "فرز النفايات",
   "home.garden_clean.hi_0179_b1": "كنس الأرضية",
   "home.garden_clean.hi_0180_b1": "مسح الأرضية",
+  "home.garden_clean.hi_0181_b1": "سقي الزهور",
+  "home.garden_clean.hi_0182_b1": "تنظيف المنزل",
   "home.garden_clean.hose": "خرطوم ماء",
   "home.garden_clean.laundry_basket": "سلة غسيل",
   "home.garden_clean.lawnmower": "جزازة عشب",
@@ -198,6 +244,7 @@
   "home.garden_clean.tree": "شجرة",
   "home.garden_clean.watering_can": "مرشة ماء",
   "home.garden_clean.wheelbarrow": "عربة يدوية",
+  "home.house_rooms.prayer_room": "مصلى",
   "home.kitchen.apron": "مئزر مطبخ",
   "home.kitchen.bowl": "وعاء عميق",
   "home.kitchen.can_opener": "فتاحة علب",
@@ -208,7 +255,25 @@
   "home.kitchen.fork": "شوكة",
   "home.kitchen.glass": "كأس زجاجي",
   "home.kitchen.grater": "مبشرة",
+  "home.kitchen.hi_0010_a1": "مطبخ",
+  "home.kitchen.hi_0011_a1": "كوب",
+  "home.kitchen.hi_0073_a2": "لوح تقطيع",
+  "home.kitchen.hi_0074_a2": "مقلاة",
+  "home.kitchen.hi_0075_a2": "عيدان طعام",
+  "home.kitchen.hi_0076_a2": "حوض مطبخ",
+  "home.kitchen.hi_0077_a2": "خزانة صحون",
+  "home.kitchen.hi_0080_a2": "مريلة مطبخ",
+  "home.kitchen.hi_0081_a2": "سلة مهملات",
+  "home.kitchen.hi_0135_b1": "طبق تقديم",
+  "home.kitchen.hi_0136_b1": "وعاء محكم",
+  "home.kitchen.hi_0137_b1": "منشفة مطبخ",
+  "home.kitchen.hi_0138_b1": "غلاف بلاستيكي",
+  "home.kitchen.hi_0139_b1": "طبخ",
+  "home.kitchen.hi_0140_b1": "غسل الصحون",
+  "home.kitchen.hi_0141_b1": "أعطني الملعقة",
+  "home.kitchen.hi_0142_b1": "مطبخ نظيف",
   "home.kitchen.kitchen": "مطبخ",
+  "home.kitchen.kitchen_cabinet": "خزانة مطبخ",
   "home.kitchen.ladle": "مغرفة",
   "home.kitchen.lid": "غطاء القدر",
   "home.kitchen.mug": "فنجان كبير",
@@ -244,6 +309,22 @@
   "home.living.floor": "أرضية",
   "home.living.footstool": "مسند قدمين",
   "home.living.hallway": "ممر",
+  "home.living.hi_0037_a1": "غرفة معيشة",
+  "home.living.hi_0044_a1": "ساعة حائط",
+  "home.living.hi_0045_a1": "رف كتب",
+  "home.living.hi_0100_a2": "طاولة قهوة",
+  "home.living.hi_0101_a2": "وسادة",
+  "home.living.hi_0105_a2": "مدخل",
+  "home.living.hi_0106_a2": "خزانة أحذية",
+  "home.living.hi_0108_a2": "إضاءة سقف",
+  "home.living.hi_0159_b1": "مزهرية",
+  "home.living.hi_0160_b1": "إطار صورة",
+  "home.living.hi_0161_b1": "بساط صغير",
+  "home.living.hi_0162_b1": "مفتاح المنزل",
+  "home.living.hi_0163_b1": "مقبض باب",
+  "home.living.hi_0164_b1": "اجلس براحة",
+  "home.living.hi_0165_b1": "شمس الصباح",
+  "home.living.hi_0166_b1": "ضع المفاتيح",
   "home.living.key": "مفتاح",
   "home.living.living_room": "غرفة معيشة",
   "home.living.lock": "قفل",
@@ -255,6 +336,9 @@
   "home.living.wall": "جدار",
   "home.living.wall_clock": "ساعة حائط",
   "home.living.window": "نافذة",
+  "life.appearance.elderly": "مسن",
+  "life.appearance.slim": "نحيف",
+  "life.appearance.well_dressed": "أنيق",
   "life.body_health.ankle": "كاحل",
   "life.body_health.arm": "ذراع",
   "life.body_health.back": "ظهر",
@@ -274,6 +358,10 @@
   "life.body_health.headache": "صداع",
   "life.body_health.health": "صحة",
   "life.body_health.heart": "قلب",
+  "life.body_health.hi_0224_a1": "عين",
+  "life.body_health.hi_0227_a1": "فم",
+  "life.body_health.hi_0230_a1": "قلب",
+  "life.body_health.hi_0284_a2": "سن",
   "life.body_health.immunity": "مناعة",
   "life.body_health.knee": "ركبة",
   "life.body_health.leg": "ساق",
@@ -801,9 +889,21 @@
    "ar": "التنمية الاجتماعية المستدامة",
    "en": "sustainable social development"
   },
+  "advanced_topics.society_and_tech.53": {
+   "ar": "الإعلام والديمقراطية",
+   "en": "social media democracy"
+  },
+  "advanced_topics.society_and_tech.54": {
+   "ar": "المناخ والتقنية الخضراء",
+   "en": "climate green tech"
+  },
   "advanced_topics.society_and_tech.55": {
    "ar": "الفجوة الرقمية الحالية",
    "en": "current digital divide"
+  },
+  "advanced_topics.society_and_tech.56": {
+   "ar": "الأمن السيبراني",
+   "en": "cybersecurity"
   },
   "core_basics.actions_and_movement.hi_4": {
    "ar": "المشي",
@@ -837,6 +937,10 @@
    "ar": "ثلاجة",
    "en": "refrigerator"
   },
+  "home.appliances.hi_0047_a1": {
+   "ar": "غسالة ملابس",
+   "en": "washing machine"
+  },
   "home.appliances.hi_0048_a1": {
    "ar": "مكيف هواء",
    "en": "air conditioner"
@@ -845,17 +949,89 @@
    "ar": "تلفاز",
    "en": "television"
   },
+  "home.appliances.hi_0050_a1": {
+   "ar": "مروحة كهربائية",
+   "en": "electric fan"
+  },
+  "home.appliances.hi_0051_a1": {
+   "ar": "فرن ميكروويف",
+   "en": "microwave oven"
+  },
   "home.appliances.hi_0052_a1": {
    "ar": "فرن",
    "en": "oven"
+  },
+  "home.appliances.hi_0053_a1": {
+   "ar": "غلاية كهربائية",
+   "en": "electric kettle"
+  },
+  "home.appliances.hi_0054_a1": {
+   "ar": "مكنسة كهربائية",
+   "en": "vacuum cleaner"
+  },
+  "home.appliances.hi_0109_a2": {
+   "ar": "طباخة أرز",
+   "en": "rice cooker"
   },
   "home.appliances.hi_0110_a2": {
    "ar": "خلاط",
    "en": "blender"
   },
+  "home.appliances.hi_0112_a2": {
+   "ar": "مجفف شعر",
+   "en": "hair dryer"
+  },
+  "home.appliances.hi_0113_a2": {
+   "ar": "سخان ماء",
+   "en": "water heater"
+  },
+  "home.appliances.hi_0114_a2": {
+   "ar": "غسالة صحون",
+   "en": "dishwasher"
+  },
+  "home.appliances.hi_0115_a2": {
+   "ar": "محمصة خبز",
+   "en": "toaster"
+  },
+  "home.appliances.hi_0116_a2": {
+   "ar": "مقبس كهربائي",
+   "en": "power socket"
+  },
+  "home.appliances.hi_0117_a2": {
+   "ar": "جهاز تحكم",
+   "en": "remote control"
+  },
   "home.appliances.hi_0167_b1": {
    "ar": "منقي هواء",
    "en": "air purifier"
+  },
+  "home.appliances.hi_0168_b1": {
+   "ar": "مرطب هواء",
+   "en": "humidifier"
+  },
+  "home.appliances.hi_0169_b1": {
+   "ar": "نشافة ملابس",
+   "en": "clothes dryer"
+  },
+  "home.appliances.hi_0170_b1": {
+   "ar": "مروحة شفط",
+   "en": "exhaust fan"
+  },
+  "home.appliances.hi_0171_b1": {
+   "ar": "توصيلة كهربائية",
+   "en": "power strip"
+  },
+  "home.appliances.hi_0172_b1": {
+   "ar": "فصل القابس",
+   "en": "unplug"
+  },
+  "home.appliances.hi_0173_b1": {
+   "ar": "ضبط حرارة المكيف",
+   "en": "set ac temperature"
+  },
+  "home.appliances.hi_0174_b1": {
+   "ar": "أطفئ الأجهزة",
+   "en": "turn off appliances"
   },
   "home.bathroom.hi_0022_a1": {
    "ar": "فرشاة أسنان",
@@ -869,6 +1045,10 @@
    "ar": "شامبو",
    "en": "shampoo"
   },
+  "home.bathroom.hi_0082_a2": {
+   "ar": "مغسلة",
+   "en": "washbasin"
+  },
   "home.bathroom.hi_0083_a2": {
    "ar": "حوض استحمام",
    "en": "bathtub"
@@ -876,6 +1056,69 @@
   "home.bathroom.hi_0084_a2": {
    "ar": "دش",
    "en": "shower"
+  },
+  "home.bathroom.hi_0085_a2": {
+   "ar": "منشفة حمام",
+   "en": "bath towel"
+  },
+  "home.bathroom.hi_0086_a2": {
+   "ar": "صابون يدين",
+   "en": "hand soap"
+  },
+  "home.bathroom.hi_0087_a2": {
+   "ar": "ورق حمام",
+   "en": "toilet paper"
+  },
+  "home.bathroom.hi_0088_a2": {
+   "ar": "غسول جسم",
+   "en": "body wash"
+  },
+  "home.bathroom.hi_0089_a2": {
+   "ar": "قصافة أظافر",
+   "en": "nail clipper"
+  },
+  "home.bathroom.hi_0090_a2": {
+   "ar": "سلة غسيل",
+   "en": "laundry basket"
+  },
+  "home.bathroom.hi_0143_b1": {
+   "ar": "بساط حمام",
+   "en": "bath mat"
+  },
+  "home.bathroom.hi_0144_b1": {
+   "ar": "حامل مناشف",
+   "en": "towel rack"
+  },
+  "home.bathroom.hi_0145_b1": {
+   "ar": "خيط أسنان",
+   "en": "dental floss"
+  },
+  "home.bathroom.hi_0146_b1": {
+   "ar": "غسول فم",
+   "en": "mouthwash"
+  },
+  "home.bathroom.hi_0147_b1": {
+   "ar": "غسل اليدين",
+   "en": "wash hands"
+  },
+  "home.bathroom.hi_0148_b1": {
+   "ar": "تنظيف الأسنان",
+   "en": "brush teeth"
+  },
+  "home.bathroom.hi_0149_b1": {
+   "ar": "أغلق الصنبور",
+   "en": "close tap tightly"
+  },
+  "home.bathroom.hi_0150_b1": {
+   "ar": "انتبه أرضية مبللة",
+   "en": "wet floor caution"
+  },
+  "home.bedding_laundry.prayer_mat": {
+   "en": "prayer mat"
+  },
+  "home.bedroom.hi_0034_a1": {
+   "ar": "مصباح طاولة",
+   "en": "table lamp"
   },
   "home.bedroom.hi_0035_a1": {
    "ar": "ساعة منبه",
@@ -901,6 +1144,10 @@
    "ar": "مكتب دراسة",
    "en": "study desk"
   },
+  "home.bedroom.hi_0098_a2": {
+   "ar": "ستارة معتمة",
+   "en": "blackout curtain"
+  },
   "home.bedroom.hi_0099_a2": {
    "ar": "ناموسية",
    "en": "mosquito net"
@@ -924,6 +1171,22 @@
   "home.bedroom.hi_0155_b1": {
    "ar": "ترتيب السرير",
    "en": "make the bed"
+  },
+  "home.bedroom.hi_0156_b1": {
+   "ar": "فتح النافذة",
+   "en": "open window"
+  },
+  "home.bedroom.hi_0157_b1": {
+   "ar": "أطفئ المصباح",
+   "en": "turn off lamp"
+  },
+  "home.bedroom.hi_0158_b1": {
+   "ar": "غرفة هادئة نظيفة",
+   "en": "clean quiet bedroom"
+  },
+  "home.bedroom.side_table": {
+   "ar": "طاولة جانبية",
+   "en": "side table"
   },
   "home.colors.hi_0001_a1": {
    "ar": "أحمر",
@@ -1021,6 +1284,18 @@
    "ar": "تناسق ألوان متوازن",
    "en": "balanced color scheme"
   },
+  "home.colors.hi_0133_b1": {
+   "ar": "لون مريح",
+   "en": "soothing color"
+  },
+  "home.colors.hi_0134_b1": {
+   "ar": "ألوان هادئة",
+   "en": "calm soft colors"
+  },
+  "home.furniture.bar_stool": {
+   "ar": "كرسي مرتفع",
+   "en": "high stool"
+  },
   "home.garden_clean.hi_0056_a1": {
    "ar": "مكنسة",
    "en": "broom"
@@ -1069,6 +1344,10 @@
    "ar": "كيس قمامة",
    "en": "trash bag"
   },
+  "home.garden_clean.hi_0175_b1": {
+   "ar": "منظف زجاج",
+   "en": "glass cleaner"
+  },
   "home.garden_clean.hi_0176_b1": {
    "ar": "قفازات تنظيف",
    "en": "cleaning gloves"
@@ -1088,6 +1367,182 @@
   "home.garden_clean.hi_0180_b1": {
    "ar": "مسح الأرضية",
    "en": "mop the floor"
+  },
+  "home.garden_clean.hi_0181_b1": {
+   "ar": "سقي الزهور",
+   "en": "water the flowers"
+  },
+  "home.garden_clean.hi_0182_b1": {
+   "ar": "تنظيف المنزل",
+   "en": "clean house together"
+  },
+  "home.house_rooms.prayer_room": {
+   "ar": "مصلى",
+   "en": "prayer room"
+  },
+  "home.kitchen.hi_0010_a1": {
+   "ar": "مطبخ",
+   "en": "kitchen"
+  },
+  "home.kitchen.hi_0011_a1": {
+   "ar": "كوب",
+   "en": "cup"
+  },
+  "home.kitchen.hi_0073_a2": {
+   "ar": "لوح تقطيع",
+   "en": "cutting board"
+  },
+  "home.kitchen.hi_0074_a2": {
+   "ar": "مقلاة",
+   "en": "pan"
+  },
+  "home.kitchen.hi_0075_a2": {
+   "ar": "عيدان طعام",
+   "en": "chopsticks"
+  },
+  "home.kitchen.hi_0076_a2": {
+   "ar": "حوض مطبخ",
+   "en": "kitchen sink"
+  },
+  "home.kitchen.hi_0077_a2": {
+   "ar": "خزانة صحون",
+   "en": "dish cabinet"
+  },
+  "home.kitchen.hi_0080_a2": {
+   "ar": "مريلة مطبخ",
+   "en": "apron"
+  },
+  "home.kitchen.hi_0081_a2": {
+   "ar": "سلة مهملات",
+   "en": "trash can"
+  },
+  "home.kitchen.hi_0135_b1": {
+   "ar": "طبق تقديم",
+   "en": "serving platter"
+  },
+  "home.kitchen.hi_0136_b1": {
+   "ar": "وعاء محكم",
+   "en": "airtight container"
+  },
+  "home.kitchen.hi_0137_b1": {
+   "ar": "منشفة مطبخ",
+   "en": "kitchen towel"
+  },
+  "home.kitchen.hi_0138_b1": {
+   "ar": "غلاف بلاستيكي",
+   "en": "plastic wrap"
+  },
+  "home.kitchen.hi_0139_b1": {
+   "ar": "طبخ",
+   "en": "cooking"
+  },
+  "home.kitchen.hi_0140_b1": {
+   "ar": "غسل الصحون",
+   "en": "wash dishes"
+  },
+  "home.kitchen.hi_0141_b1": {
+   "ar": "أعطني الملعقة",
+   "en": "pass the spoon"
+  },
+  "home.kitchen.hi_0142_b1": {
+   "ar": "مطبخ نظيف",
+   "en": "clean tidy kitchen"
+  },
+  "home.kitchen.kitchen_cabinet": {
+   "ar": "خزانة مطبخ",
+   "en": "kitchen cabinet"
+  },
+  "home.living.hi_0037_a1": {
+   "ar": "غرفة معيشة",
+   "en": "living room"
+  },
+  "home.living.hi_0044_a1": {
+   "ar": "ساعة حائط",
+   "en": "wall clock"
+  },
+  "home.living.hi_0045_a1": {
+   "ar": "رف كتب",
+   "en": "bookshelf"
+  },
+  "home.living.hi_0100_a2": {
+   "ar": "طاولة قهوة",
+   "en": "coffee table"
+  },
+  "home.living.hi_0101_a2": {
+   "ar": "وسادة",
+   "en": "cushion"
+  },
+  "home.living.hi_0105_a2": {
+   "ar": "مدخل",
+   "en": "entrance"
+  },
+  "home.living.hi_0106_a2": {
+   "ar": "خزانة أحذية",
+   "en": "shoe rack"
+  },
+  "home.living.hi_0108_a2": {
+   "ar": "إضاءة سقف",
+   "en": "ceiling light"
+  },
+  "home.living.hi_0159_b1": {
+   "ar": "مزهرية",
+   "en": "vase"
+  },
+  "home.living.hi_0160_b1": {
+   "ar": "إطار صورة",
+   "en": "picture frame"
+  },
+  "home.living.hi_0161_b1": {
+   "ar": "بساط صغير",
+   "en": "small mat"
+  },
+  "home.living.hi_0162_b1": {
+   "ar": "مفتاح المنزل",
+   "en": "house key"
+  },
+  "home.living.hi_0163_b1": {
+   "ar": "مقبض باب",
+   "en": "door handle"
+  },
+  "home.living.hi_0164_b1": {
+   "ar": "اجلس براحة",
+   "en": "sit comfortably"
+  },
+  "home.living.hi_0165_b1": {
+   "ar": "شمس الصباح",
+   "en": "morning sunlight"
+  },
+  "home.living.hi_0166_b1": {
+   "ar": "ضع المفاتيح",
+   "en": "keep keys here"
+  },
+  "life.appearance.elderly": {
+   "ar": "مسن",
+   "en": "elderly"
+  },
+  "life.appearance.slim": {
+   "ar": "نحيف",
+   "en": "slim"
+  },
+  "life.appearance.well_dressed": {
+   "ar": "أنيق",
+   "en": "well dressed"
+  },
+  "life.body_health.hi_0224_a1": {
+   "ar": "عين",
+   "en": "eye"
+  },
+  "life.body_health.hi_0227_a1": {
+   "ar": "فم",
+   "en": "mouth"
+  },
+  "life.body_health.hi_0230_a1": {
+   "ar": "قلب",
+   "en": "heart"
+  },
+  "life.body_health.hi_0284_a2": {
+   "ar": "سن",
+   "en": "tooth"
   }
  },
  "items": {
