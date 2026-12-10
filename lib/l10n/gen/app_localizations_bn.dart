@@ -22,9 +22,6 @@ class AppLocalizationsBn extends AppLocalizations {
   String get navFocus => 'ফোকাস';
 
   @override
-  String get navCalendar => 'ক্যালেন্ডার';
-
-  @override
   String get navSpaces => 'স্পেস';
 
   @override
@@ -406,9 +403,6 @@ class AppLocalizationsBn extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'চক্র $current/$total';
   }
-
-  @override
-  String get focusSkipBreak => 'বিরতি এড়িয়ে যান';
 
   @override
   String get focusStartBreak => 'বিরতি শুরু করুন';
@@ -1683,12 +1677,6 @@ class AppLocalizationsBn extends AppLocalizations {
       'আপনার ডেটা শুধু এই ডিভাইসে এনক্রিপ্ট করে রাখা হয়। কোনো অ্যাকাউন্ট, বিশ্লেষণ বা ট্র্যাকিং নেই।';
 
   @override
-  String get backupTitle => 'আমার ডেটার ব্যাকআপ নিন';
-
-  @override
-  String get backupDesc => 'সবকিছুর একটি কপি। পাসওয়ার্ড ঐচ্ছিক।';
-
-  @override
   String get settingsRestore => 'ব্যাকআপ থেকে ফিরিয়ে আনুন';
 
   @override
@@ -1719,11 +1707,6 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'পাসওয়ার্ড নিশ্চিত করুন';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'ঐচ্ছিক। পাসওয়ার্ড ছাড়া রাখতে ফাঁকা রাখুন, অথবা কমপক্ষে $countটি অক্ষর দিন। হারানো পাসওয়ার্ড ফেরত পাওয়া যায় না।';
-  }
 
   @override
   String get backupPasswordMismatch => 'পাসওয়ার্ড মিলছে না';
@@ -2230,11 +2213,6 @@ class AppLocalizationsBn extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count বাকি';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count নতুন';
   }
 
   @override
@@ -3182,12 +3160,6 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'অ্যাপের ভাষা';
-
-  @override
-  String get speechFrontLanguage => 'সামনের দিকের ভাষা';
-
-  @override
-  String get speechBackLanguage => 'পেছনের দিকের ভাষা';
 
   @override
   String get speechRepeat => 'প্রতিটি পড়া আবার করুন';
@@ -4222,7 +4194,7 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'পোমোডোরো, কাউন্টডাউন বা মুক্ত সময় বেছে নিয়ে শুরু চাপুন; বিরতি নিজে থেকে আসতে পারে। সেটিংসে শেষের শব্দ বাছাই, ফোকাসের সময় বিরক্ত করবেন না চালু করা এবং প্রতিটি সেশনে প্রকৃতির শব্দ চালানো যায়।';
+      'পোমোডোরো, কাউন্টডাউন বা মুক্ত সময় বেছে নিয়ে শুরু চাপুন; বিরতি নিজে থেকে আসতে পারে। ফোকাস স্ক্রিনে সেশন পরিকল্পনার নিচে শেষের শব্দ ও প্রতিটি সেশনের প্রকৃতির শব্দ বাছুন। ফোকাসের সময় বিরক্ত করবেন না সেটিংসে চালু করুন।';
 
   @override
   String get faqSoundsQ => 'প্রকৃতির শব্দ মেশানো যায়?';
@@ -4814,19 +4786,7 @@ class AppLocalizationsBn extends AppLocalizations {
   String get focusCalmPacingHint => 'শুধু পুরো মিনিট আর রিং, সেকেন্ডের টিকটিক নেই';
 
   @override
-  String get focusFlipHint => 'শুরু করতে ফোন উপুড় করে রাখুন';
-
-  @override
   String get focusImmersive => 'নিমগ্ন মোড';
-
-  @override
-  String get focusImmersiveBlack => 'পুরো কালো (ব্যাটারি বাঁচায়)';
-
-  @override
-  String get focusFlipToFocus => 'উল্টে ফোকাস';
-
-  @override
-  String get focusFlipToFocusHint => 'নিমগ্ন মোডে: উপুড় করলে শুরু, তুললে বিরতি';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -4989,4 +4949,431 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'সোনা';
+
+  @override
+  String get gameSentenceTitle => 'বাক্যটি সম্পূর্ণ করুন';
+
+  @override
+  String get gameNeedSentences =>
+      'এই খেলাটি খেলতে অন্তত 4টি কার্ড যোগ করুন, যেগুলোর উদাহরণ বাক্যে শব্দটি আছে।';
+
+  @override
+  String get gameStatsTitle => 'গেম';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count রাউন্ড',
+      one: '$count রাউন্ড',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'গেমগুলো কী?';
+
+  @override
+  String get faqGamesA =>
+      'ছয়টি গেম আপনার রিভিউ সূচিতে হাত না দিয়ে ডেক অনুশীলন করায়। দৈনিক রাউন্ডে সব ডেকের সবচেয়ে কঠিন কার্ড মিশে থাকে। পদক আপনার সেরা ফল দেখায়: ব্রোঞ্জ 60%, রুপা 80%, সোনা 95%।';
+
+  @override
+  String get inviteFriendTitle => 'বন্ধুকে আমন্ত্রণ জানান';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" খেলায় আমি $total-এর মধ্যে $right পেয়েছি। আপনি কি আমাকে হারাতে পারবেন?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'দৈনিক রাউন্ড প্রস্তুত';
+
+  @override
+  String get notifDailyRoundBody => 'একটি ছোট খেলা আপনার শব্দগুলো তাজা রাখে।';
+
+  @override
+  String get settingsDailyRoundReminder => 'দৈনিক রাউন্ডের রিমাইন্ডার';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'দিনে একবার, শুধু যখন 4টি কার্ড খেলার মতো থাকে। ডিফল্টভাবে বন্ধ।';
+
+  @override
+  String get packTopicHome => 'বাড়ি';
+
+  @override
+  String get packTopicLife => 'জীবন';
+
+  @override
+  String get packTopicStudy => 'পড়াশোনা';
+
+  @override
+  String get packTopicWorld => 'বিশ্ব';
+
+  @override
+  String get packTopicStudyWork => 'পড়াশোনা ও কাজ';
+
+  @override
+  String get packTopicDailyLife => 'দৈনন্দিন জীবন';
+
+  @override
+  String get packTopicBasics => 'মৌলিক বিষয়';
+
+  @override
+  String get packTopicAdvanced => 'উন্নত বিষয়';
+
+  @override
+  String get packTopicTravel => 'ভ্রমণ';
+
+  @override
+  String get packTopicWork => 'কাজ';
+
+  @override
+  String get packTopicHealth => 'স্বাস্থ্য';
+
+  @override
+  String get packTopicCareerTravel => 'পেশা ও ভ্রমণ';
+
+  @override
+  String get packTopicSocietyTech => 'সমাজ ও প্রযুক্তি';
+
+  @override
+  String get packTopicFoodDrink => 'খাবার ও পানীয়';
+
+  @override
+  String get notifBriefTitle => 'আপনার দিন';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'আজকের কাজ: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'রিভিউয়ের কার্ড: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'পরবর্তী নামাজ: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'সকালের সারসংক্ষেপ';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'আজকের কাজ, রিভিউয়ের কার্ড ও পরবর্তী নামাজ একটি বিজ্ঞপ্তিতে';
+
+  @override
+  String get settingsMorningBriefTime => 'সারসংক্ষেপের সময়';
+
+  @override
+  String get reviewTrickyWord => 'কঠিন শব্দ';
+
+  @override
+  String get reviewCalmVisuals => 'চোখের আরাম';
+
+  @override
+  String get reviewTravelMode => 'ভ্রমণ মোড';
+
+  @override
+  String get engagePromptTitle => 'Deep Focus কি আপনার কাজে লাগছে?';
+
+  @override
+  String get engagePromptBody =>
+      'এটি পড়াশোনায় সাহায্য করলে একটি দ্রুত রেটিং বা বন্ধুর সঙ্গে শেয়ার আমাদের কাছে অনেক মূল্যবান।';
+
+  @override
+  String get engageRate => 'অ্যাপটি রেট করুন';
+
+  @override
+  String get engageDone => 'আর জিজ্ঞাসা করবেন না';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Deep Focus-এ এইমাত্র $minutes মিনিটের মনোযোগ ভাঙা ছাড়া ফোকাস সেশন শেষ করলাম 🎯\nঅফলাইন স্টাডি টাইমার, স্মার্ট ফ্ল্যাশকার্ড ও ডেইলি প্ল্যানার:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Deep Focus দিয়ে আরও বুদ্ধিমানের মতো পড়ছি — অফলাইন পোমোডোরো টাইমার, স্মার্ট ফ্ল্যাশকার্ড ও টাস্ক এক শান্ত অ্যাপে 📚✨\nGoogle Play-তে বিনামূল্যে চেষ্টা করুন:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Deep Focus-এ টানা $days দিনের পড়ার স্ট্রিক অর্জন করেছি 📚✨\nবিনামূল্যে ফোকাসের অভ্যাস গড়ুন:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Deep Focus দিয়ে তৈরি আমার স্টাডি নোট শেয়ার করছি 📖💡\nGoogle Play থেকে বিনামূল্যে ডাউনলোড করুন, অফলাইনে স্মার্টভাবে পড়ুন:';
+
+  @override
+  String get engageShareChallenge =>
+      'আজকের স্টাডি চ্যালেঞ্জ: আপনি কত মিনিট ফোকাস করতে পারবেন? ⏱️🚀\nDeep Focus-এ আমার সঙ্গে যোগ দিন (বিনামূল্যে অফলাইন টাইমার ও ফ্ল্যাশকার্ড):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Deep Focus-এ “$badge” ব্যাজ পেয়েছি 🏅\nবিনামূল্যে ফোকাসের অভ্যাস গড়ুন:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return 'টানা $days দিনের পড়ার স্ট্রিক!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 ঘণ্টা ফোকাস';
+
+  @override
+  String get engageBadgeCards => '100টি কার্ড রিভিউ';
+
+  @override
+  String get engageInviteStudy => 'বন্ধুকে একসঙ্গে পড়তে আমন্ত্রণ জানান';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'এই সপ্তাহে Deep Focus-এ আমি $time মনোযোগ দিয়ে পড়েছি 📚✨\nবিনামূল্যে মনোযোগের অভ্যাস গড়ে তোলো:';
+  }
+
+  @override
+  String get flashSubtitle => 'আপনার কার্ড গুছিয়ে নিন এবং স্মার্টভাবে শিখুন';
+
+  @override
+  String get tasksAddNewButton => 'নতুন কাজ যোগ করুন';
+
+  @override
+  String get focusReset => 'রিসেট';
+
+  @override
+  String backupLast(String when) {
+    return 'সর্বশেষ ব্যাকআপ: $when';
+  }
+
+  @override
+  String get backupTitle => 'আমার ডেটার ব্যাকআপ নিন';
+
+  @override
+  String get backupDesc => 'সবকিছুর একটি কপি। পাসওয়ার্ড ঐচ্ছিক।';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'ঐচ্ছিক। পাসওয়ার্ড ছাড়া রাখতে ফাঁকা রাখুন, অথবা কমপক্ষে $countটি অক্ষর দিন। হারানো পাসওয়ার্ড ফেরত পাওয়া যায় না।';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Deep Focus দিয়ে আমার দিন সাজাচ্ছি — টাস্ক ও শান্ত ফোকাস টাইমার একটি সহজ অ্যাপে ✅\nGoogle Play-তে বিনামূল্যে চেষ্টা করুন:';
+
+  @override
+  String get engageShareGoals =>
+      'Deep Focus দিয়ে লক্ষ্যের দিকে এগোচ্ছি — ছোট ছোট ধাপ, শান্তভাবে ট্র্যাক করা 🎯\nGoogle Play-তে বিনামূল্যে চেষ্টা করুন:';
+
+  @override
+  String get engageShareSounds =>
+      'Deep Focus-এ প্রকৃতির শান্ত শব্দে মনোযোগ দিচ্ছি — বৃষ্টি, সমুদ্রের ঢেউ ও বনের পাখি 🌿\nGoogle Play-তে বিনামূল্যে চেষ্টা করুন:';
+
+  @override
+  String get pairTitle => 'ভাষার জুটি';
+
+  @override
+  String get pairLearn => 'আমি শিখছি';
+
+  @override
+  String get pairMine => 'আমার ভাষা';
+
+  @override
+  String get pairSwap => 'ভাষা অদলবদল করুন';
+
+  @override
+  String get sectionsMyWords => 'আমার শব্দ';
+
+  @override
+  String get sectionsBrowse => 'বিভাগ';
+
+  @override
+  String get sectionsAll => 'সব শব্দ';
+
+  @override
+  String get sectionsAsCards => 'কার্ড হিসেবে দেখান';
+
+  @override
+  String get sectionsAsList => 'তালিকা হিসেবে দেখান';
+
+  @override
+  String get sectionsNew => 'নতুন বিভাগ';
+
+  @override
+  String get sectionsName => 'বিভাগের নাম';
+
+  @override
+  String get sectionsHidden => 'লুকানো বিভাগ';
+
+  @override
+  String get sectionsHide => 'লুকান';
+
+  @override
+  String get sectionsRename => 'নাম পরিবর্তন';
+
+  @override
+  String get sectionsMerge => 'এতে একত্র করুন…';
+
+  @override
+  String get sectionsMove => 'বিভাগে সরান';
+
+  @override
+  String get sectionsStudyThis => 'এই বিভাগ পড়ুন';
+
+  @override
+  String get sectionsStudyAll => 'সব পড়ুন';
+
+  @override
+  String get sectionsEmpty => 'এখানে এখনও কিছু নেই';
+
+  @override
+  String get sectionsShowStats => 'উপরে পরিসংখ্যান দেখান';
+
+  @override
+  String get moduleReading => 'পড়ার স্টুডিও';
+
+  @override
+  String get readingEmpty =>
+      'পড়া ও শোনার অনুশীলনের জন্য একটি লেখা পেস্ট করুন বা ফাইল আমদানি করুন।';
+
+  @override
+  String get readingAddText => 'লেখা যোগ করুন';
+
+  @override
+  String get readingPasteHint => 'আপনার লেখা এখানে পেস্ট বা টাইপ করুন';
+
+  @override
+  String get readingCleanText => 'লেখা পরিষ্কার করুন';
+
+  @override
+  String get readingTitleHint => 'শিরোনাম (ঐচ্ছিক)';
+
+  @override
+  String get readingImportFile => 'ফাইল আমদানি করুন';
+
+  @override
+  String readingFormats(String formats) {
+    return 'সমর্থিত ফাইল: $formats';
+  }
+
+  @override
+  String get readingSaveRead => 'সংরক্ষণ করে পড়ুন';
+
+  @override
+  String get readingDeleteText => 'এই লেখাটি মুছবেন?';
+
+  @override
+  String get readingProblemEncrypted => 'এই PDF সুরক্ষিত, তাই পড়া যাবে না।';
+
+  @override
+  String get readingProblemTooLarge => 'ফাইলটি খোলার জন্য খুব বড় (সীমা 40 MB)।';
+
+  @override
+  String get readingTruncated => 'লেখাটি খুব দীর্ঘ ছিল, তাই শুধু প্রথম অংশ রাখা হয়েছে।';
+
+  @override
+  String get readingModeWord => 'শব্দ';
+
+  @override
+  String get readingModePhrase => 'বাক্যাংশ';
+
+  @override
+  String get readingModeSentence => 'বাক্য';
+
+  @override
+  String get readingModeParagraph => 'অনুচ্ছেদ';
+
+  @override
+  String readingTimeLeft(String time) {
+    return '$time বাকি';
+  }
+
+  @override
+  String get readingPracticeTitle => 'অনুশীলন';
+
+  @override
+  String get readingRamp => 'ধীরে ধীরে গতি বাড়ানো';
+
+  @override
+  String get readingBookmarks => 'বুকমার্ক';
+
+  @override
+  String get readingChapters => 'অধ্যায়';
+
+  @override
+  String get readingAutoScroll => 'পড়া অনুসরণ করুন';
+
+  @override
+  String get readingFocusDim => 'বাকি লেখা ম্লান করুন';
+
+  @override
+  String get readingStyleTitle => 'লেখার ধরন';
+
+  @override
+  String get readingFont => 'ফন্ট';
+
+  @override
+  String get readingAuto => 'স্বয়ংক্রিয়';
+
+  @override
+  String get readingFontSerif => 'সেরিফ';
+
+  @override
+  String get readingFontSans => 'স্যান্স-সেরিফ';
+
+  @override
+  String get readingSize => 'আকার';
+
+  @override
+  String get readingWeight => 'পুরুত্ব';
+
+  @override
+  String get readingLineSpacing => 'লাইনের ব্যবধান';
+
+  @override
+  String get readingLetterSpacing => 'অক্ষরের ব্যবধান';
+
+  @override
+  String get readingWordSpacing => 'শব্দের ব্যবধান';
+
+  @override
+  String get readingMargins => 'পাশের মার্জিন';
+
+  @override
+  String get readingAlign => 'সারিবদ্ধকরণ';
+
+  @override
+  String get readingAlignCenter => 'মাঝে';
+
+  @override
+  String get readingAlignJustify => 'সমান';
+
+  @override
+  String get readingPageColor => 'পৃষ্ঠার রং';
+
+  @override
+  String get readingTextColor => 'লেখার রং';
+
+  @override
+  String get readingHighlight => 'হাইলাইট';
+
+  @override
+  String get readingCustomTint => 'নিজস্ব হালকা আভা';
+
+  @override
+  String get readingContrastWarn => 'এই রংটি এই পৃষ্ঠায় পড়া কঠিন হবে।';
+
+  @override
+  String get readingDuck => 'কথা বলার সময় প্রকৃতির শব্দ কমান';
+
+  @override
+  String get readingSlowListen => 'ধীরে শুনুন';
+
+  @override
+  String get readingSaveCard => 'ফ্ল্যাশকার্ড হিসেবে সংরক্ষণ করুন';
 }

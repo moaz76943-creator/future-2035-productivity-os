@@ -22,9 +22,6 @@ class AppLocalizationsAz extends AppLocalizations {
   String get navFocus => 'Fokus';
 
   @override
-  String get navCalendar => 'Təqvim';
-
-  @override
   String get navSpaces => 'Məkanlar';
 
   @override
@@ -406,9 +403,6 @@ class AppLocalizationsAz extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Dövr $current / $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Fasiləni ötür';
 
   @override
   String get focusStartBreak => 'Fasiləyə başla';
@@ -1740,12 +1734,6 @@ class AppLocalizationsAz extends AppLocalizations {
       'Məlumatlarınız yalnız bu cihazda saxlanılır və şifrələnir. Hesab, analitika və izləmə yoxdur.';
 
   @override
-  String get backupTitle => 'Məlumatlarımı ehtiyat nüsxələ';
-
-  @override
-  String get backupDesc => 'Hər şeyin nüsxəsi. Parol məcburi deyil.';
-
-  @override
   String get settingsRestore => 'Ehtiyat nüsxədən bərpa et';
 
   @override
@@ -1776,11 +1764,6 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Parolu təsdiqləyin';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'İstəyə bağlı. Parolsuz üçün boş buraxın və ya ən azı $count simvol istifadə edin. İtirilmiş parol bərpa olunmur.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Parollar uyğun gəlmir';
@@ -2298,11 +2281,6 @@ class AppLocalizationsAz extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count təkrar';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count yeni';
   }
 
   @override
@@ -3272,12 +3250,6 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'Tətbiq dili';
-
-  @override
-  String get speechFrontLanguage => 'Ön tərəfin dili';
-
-  @override
-  String get speechBackLanguage => 'Arxa tərəfin dili';
 
   @override
   String get speechRepeat => 'Hər oxunu təkrarla';
@@ -4324,7 +4296,7 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Pomodoro, geri sayım və ya sərbəst vaxt seçin və Başla düyməsini basın; fasilələr avtomatik gələ bilər. Ayarlarda bitmə səsini seçə, fokus zamanı “Narahat etməyin”i aktiv edə və hər sessiyada təbiət səslərini oxuda bilərsiniz.';
+      'Pomodoro, geri sayım və ya sərbəst vaxt seçin və Başla düyməsini basın; fasilələr avtomatik gələ bilər. Fokus ekranında sessiya planının altında bitmə səsini və hər sessiya üçün təbiət səslərini seçin. Fokus zamanı “Narahat etməyin”i Ayarlarda aktiv edin.';
 
   @override
   String get faqSoundsQ => 'Təbiət səslərini qarışdıra bilərəmmi?';
@@ -4921,19 +4893,7 @@ class AppLocalizationsAz extends AppLocalizations {
   String get focusCalmPacingHint => 'Yalnız tam dəqiqələr və halqa, saniyələr yoxdur';
 
   @override
-  String get focusFlipHint => 'Başlamaq üçün telefonu üzü aşağı çevirin';
-
-  @override
   String get focusImmersive => 'Dalma rejimi';
-
-  @override
-  String get focusImmersiveBlack => 'Tam qara (batareyaya qənaət edir)';
-
-  @override
-  String get focusFlipToFocus => 'Fokus üçün çevir';
-
-  @override
-  String get focusFlipToFocusHint => 'Dalma rejimində: üzü aşağı başladır, qaldırmaq dayandırır';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5097,4 +5057,430 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Qızıl';
+
+  @override
+  String get gameSentenceTitle => 'Cümləni tamamla';
+
+  @override
+  String get gameNeedSentences =>
+      'Bu oyunu oynamaq üçün nümunə cümləsində sözü olan ən azı 4 kart əlavə edin.';
+
+  @override
+  String get gameStatsTitle => 'Oyunlar';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count raund',
+      one: '1 raund',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Oyunlar nədir?';
+
+  @override
+  String get faqGamesA =>
+      'Altı oyun dəstə baxış cədvəlinizə toxunmadan məşq etdirir. Gündəlik raund bütün dəstlərin ən çətin kartlarını qarışdırır. Medallar ən yaxşı nəticəni göstərir: bürünc 60%, gümüş 80%, qızıl 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Dostunu dəvət et';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" oyununda $total sualdan $right düz cavab verdim. Məni keçə bilərsən?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Gündəlik raund hazırdır';
+
+  @override
+  String get notifDailyRoundBody => 'Qısa oyun sözlərinizi təzə saxlayır.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Gündəlik raund xatırlatması';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Gündə bir dəfə, yalnız 4 kart oynanıla biləndə. Susmaya görə söndürülüb.';
+
+  @override
+  String get packTopicHome => 'Ev';
+
+  @override
+  String get packTopicLife => 'Həyat';
+
+  @override
+  String get packTopicStudy => 'Təhsil';
+
+  @override
+  String get packTopicWorld => 'Dünya';
+
+  @override
+  String get packTopicStudyWork => 'Təhsil və iş';
+
+  @override
+  String get packTopicDailyLife => 'Gündəlik həyat';
+
+  @override
+  String get packTopicBasics => 'Əsaslar';
+
+  @override
+  String get packTopicAdvanced => 'Qabaqcıl mövzular';
+
+  @override
+  String get packTopicTravel => 'Səyahət';
+
+  @override
+  String get packTopicWork => 'İş';
+
+  @override
+  String get packTopicHealth => 'Sağlamlıq';
+
+  @override
+  String get packTopicCareerTravel => 'Karyera və səyahət';
+
+  @override
+  String get packTopicSocietyTech => 'Cəmiyyət və texnologiya';
+
+  @override
+  String get packTopicFoodDrink => 'Yemək və içki';
+
+  @override
+  String get notifBriefTitle => 'Gününüz';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Bugünkü tapşırıqlar: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Təkrar kartları: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Növbəti namaz: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Səhər xülasəsi';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Bugünkü tapşırıqlar, təkrar kartları və növbəti namaz bir bildirişdə';
+
+  @override
+  String get settingsMorningBriefTime => 'Xülasə vaxtı';
+
+  @override
+  String get reviewTrickyWord => 'Çətin söz';
+
+  @override
+  String get reviewCalmVisuals => 'Vizual rahatlıq';
+
+  @override
+  String get reviewTravelMode => 'Səyahət rejimi';
+
+  @override
+  String get engagePromptTitle => 'Deep Focus sizə kömək edir?';
+
+  @override
+  String get engagePromptBody =>
+      'Təhsilinizə kömək edirsə, sürətli qiymətləndirmə və ya dostla paylaşmaq bizim üçün çox dəyərlidir.';
+
+  @override
+  String get engageRate => 'Tətbiqi qiymətləndir';
+
+  @override
+  String get engageDone => 'Bir daha soruşma';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Deep Focus-da indicə $minutes dəqiqəlik diqqəti yayındırmayan fokus sessiyasını tamamladım 🎯\nOflayn dərs taymeri, ağıllı kartlar və gündəlik planlaşdırıcı:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Deep Focus ilə daha ağıllı oxuyuram — oflayn Pomodoro taymeri, ağıllı kartlar və tapşırıqlar bir sakit tətbiqdə 📚✨\nGoogle Play-də pulsuz sınayın:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Deep Focus-da $days günlük dərs seriyasına çatdım 📚✨\nFokus vərdişini pulsuz qur:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Deep Focus ilə hazırladığım dərs qeydlərini paylaşıram 📖💡\nGoogle Play-dən pulsuz yüklə və oflayn ağıllı oxu:';
+
+  @override
+  String get engageShareChallenge =>
+      'Bugünkü dərs çağırışı: neçə dəqiqə fokuslana bilərsən? ⏱️🚀\nDeep Focus-da mənə qoşul (pulsuz oflayn taymer və kartlar):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Deep Focus-da “$badge” nişanını qazandım 🏅\nFokus vərdişini pulsuz qur:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days günlük dərs seriyası!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 saat fokus';
+
+  @override
+  String get engageBadgeCards => '100 kart təkrarlandı';
+
+  @override
+  String get engageInviteStudy => 'Dostunu birgə oxumağa dəvət et';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Bu həftə Deep Focus ilə $time diqqətlə çalışdım 📚✨\nFokus vərdişini pulsuz qur:';
+  }
+
+  @override
+  String get flashSubtitle => 'Kartlarını təşkil et və ağıllı öyrən';
+
+  @override
+  String get tasksAddNewButton => 'Yeni tapşırıq əlavə et';
+
+  @override
+  String get focusReset => 'Sıfırla';
+
+  @override
+  String backupLast(String when) {
+    return 'Son ehtiyat nüsxə: $when';
+  }
+
+  @override
+  String get backupTitle => 'Məlumatlarımı ehtiyat nüsxələ';
+
+  @override
+  String get backupDesc => 'Hər şeyin nüsxəsi. Parol məcburi deyil.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'İstəyə bağlı. Parolsuz üçün boş buraxın və ya ən azı $count simvol istifadə edin. İtirilmiş parol bərpa olunmur.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Günümü Deep Focus ilə planlaşdırıram — tapşırıqlar və sakit fokus taymeri bir sadə tətbiqdə ✅\nGoogle Play-də pulsuz sınayın:';
+
+  @override
+  String get engageShareGoals =>
+      'Deep Focus ilə məqsədlərimə doğru irəliləyirəm — kiçik addımlar, sakit izləmə 🎯\nGoogle Play-də pulsuz sınayın:';
+
+  @override
+  String get engageShareSounds =>
+      'Deep Focus-da sakit təbiət səsləri ilə fokuslanıram — yağış, okean dalğaları və meşə quşları 🌿\nGoogle Play-də pulsuz sınayın:';
+
+  @override
+  String get pairTitle => 'Dil cütü';
+
+  @override
+  String get pairLearn => 'Öyrənirəm';
+
+  @override
+  String get pairMine => 'Dilim';
+
+  @override
+  String get pairSwap => 'Dilləri dəyiş';
+
+  @override
+  String get sectionsMyWords => 'Mənim sözlərim';
+
+  @override
+  String get sectionsBrowse => 'Bölmələr';
+
+  @override
+  String get sectionsAll => 'Bütün sözlər';
+
+  @override
+  String get sectionsAsCards => 'Kart kimi göstər';
+
+  @override
+  String get sectionsAsList => 'Siyahı kimi göstər';
+
+  @override
+  String get sectionsNew => 'Yeni bölmə';
+
+  @override
+  String get sectionsName => 'Bölmənin adı';
+
+  @override
+  String get sectionsHidden => 'Gizli bölmələr';
+
+  @override
+  String get sectionsHide => 'Gizlət';
+
+  @override
+  String get sectionsRename => 'Adını dəyiş';
+
+  @override
+  String get sectionsMerge => 'Birləşdir…';
+
+  @override
+  String get sectionsMove => 'Bölməyə köçür';
+
+  @override
+  String get sectionsStudyThis => 'Bu bölməni öyrən';
+
+  @override
+  String get sectionsStudyAll => 'Hamısını öyrən';
+
+  @override
+  String get sectionsEmpty => 'Burada hələ heç nə yoxdur';
+
+  @override
+  String get sectionsShowStats => 'Statistikanı yuxarıda göstər';
+
+  @override
+  String get moduleReading => 'Oxu studiyası';
+
+  @override
+  String get readingEmpty => 'Oxuma və dinləmə məşqi üçün mətn yapışdırın və ya fayl idxal edin.';
+
+  @override
+  String get readingAddText => 'Mətn əlavə et';
+
+  @override
+  String get readingPasteHint => 'Mətninizi bura yapışdırın və ya yazın';
+
+  @override
+  String get readingCleanText => 'Mətni təmizlə';
+
+  @override
+  String get readingTitleHint => 'Başlıq (könüllü)';
+
+  @override
+  String get readingImportFile => 'Fayl idxal et';
+
+  @override
+  String readingFormats(String formats) {
+    return 'Dəstəklənən fayllar: $formats';
+  }
+
+  @override
+  String get readingSaveRead => 'Saxla və oxu';
+
+  @override
+  String get readingDeleteText => 'Bu mətn silinsin?';
+
+  @override
+  String get readingProblemEncrypted => 'Bu PDF qorunur, ona görə oxunmur.';
+
+  @override
+  String get readingProblemTooLarge => 'Bu fayl açmaq üçün çox böyükdür (limit 40 MB).';
+
+  @override
+  String get readingTruncated => 'Mətn çox uzun idi, ona görə yalnız ilk hissəsi saxlandı.';
+
+  @override
+  String get readingModeWord => 'Söz';
+
+  @override
+  String get readingModePhrase => 'İfadə';
+
+  @override
+  String get readingModeSentence => 'Cümlə';
+
+  @override
+  String get readingModeParagraph => 'Abzas';
+
+  @override
+  String readingTimeLeft(String time) {
+    return '$time qalıb';
+  }
+
+  @override
+  String get readingPracticeTitle => 'Məşq';
+
+  @override
+  String get readingRamp => 'Tədricən sürətlənmə';
+
+  @override
+  String get readingBookmarks => 'Əlfəcinlər';
+
+  @override
+  String get readingChapters => 'Fəsillər';
+
+  @override
+  String get readingAutoScroll => 'Oxunuşu izlə';
+
+  @override
+  String get readingFocusDim => 'Mətnin qalan hissəsini solğunlaşdır';
+
+  @override
+  String get readingStyleTitle => 'Mətn üslubu';
+
+  @override
+  String get readingFont => 'Şrift';
+
+  @override
+  String get readingAuto => 'Avtomatik';
+
+  @override
+  String get readingFontSerif => 'Serifli';
+
+  @override
+  String get readingFontSans => 'Serifsiz';
+
+  @override
+  String get readingSize => 'Ölçü';
+
+  @override
+  String get readingWeight => 'Qalınlıq';
+
+  @override
+  String get readingLineSpacing => 'Sətir aralığı';
+
+  @override
+  String get readingLetterSpacing => 'Hərf aralığı';
+
+  @override
+  String get readingWordSpacing => 'Söz aralığı';
+
+  @override
+  String get readingMargins => 'Yan boşluqlar';
+
+  @override
+  String get readingAlign => 'Düzləndirmə';
+
+  @override
+  String get readingAlignCenter => 'Mərkəz';
+
+  @override
+  String get readingAlignJustify => 'Enə görə';
+
+  @override
+  String get readingPageColor => 'Səhifə rəngi';
+
+  @override
+  String get readingTextColor => 'Mətn rəngi';
+
+  @override
+  String get readingHighlight => 'Vurğu';
+
+  @override
+  String get readingCustomTint => 'Fərdi açıq çalar';
+
+  @override
+  String get readingContrastWarn => 'Bu rəngi bu səhifədə oxumaq çətin olar.';
+
+  @override
+  String get readingDuck => 'Danışarkən təbiət səslərini azalt';
+
+  @override
+  String get readingSlowListen => 'Yavaş dinlə';
+
+  @override
+  String get readingSaveCard => 'Kart kimi saxla';
 }

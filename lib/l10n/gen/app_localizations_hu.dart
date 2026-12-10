@@ -22,9 +22,6 @@ class AppLocalizationsHu extends AppLocalizations {
   String get navFocus => 'Fókusz';
 
   @override
-  String get navCalendar => 'Naptár';
-
-  @override
   String get navSpaces => 'Terek';
 
   @override
@@ -406,9 +403,6 @@ class AppLocalizationsHu extends AppLocalizations {
   String focusCycle(int current, int total) {
     return '$current. kör / $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Szünet kihagyása';
 
   @override
   String get focusStartBreak => 'Szünet indítása';
@@ -1742,12 +1736,6 @@ class AppLocalizationsHu extends AppLocalizations {
       'Az adataid csak ezen az eszközön tárolódnak, titkosítva. Nincs fiók, nincs elemzés és nincs követés.';
 
   @override
-  String get backupTitle => 'Adataim mentése';
-
-  @override
-  String get backupDesc => 'Másolat mindenről. A jelszó nem kötelező.';
-
-  @override
   String get settingsRestore => 'Visszaállítás biztonsági mentésből';
 
   @override
@@ -1778,11 +1766,6 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Jelszó megerősítése';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Nem kötelező. Hagyja üresen jelszó nélkül, vagy adjon meg legalább $count karaktert. Az elveszett jelszó nem állítható vissza.';
-  }
 
   @override
   String get backupPasswordMismatch => 'A jelszavak nem egyeznek';
@@ -2299,11 +2282,6 @@ class AppLocalizationsHu extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count esedékes';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count új';
   }
 
   @override
@@ -3274,12 +3252,6 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'Az alkalmazás nyelve';
-
-  @override
-  String get speechFrontLanguage => 'Az előlap nyelve';
-
-  @override
-  String get speechBackLanguage => 'A hátlap nyelve';
 
   @override
   String get speechRepeat => 'Minden felolvasás ismétlése';
@@ -4327,7 +4299,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Válaszd a Pomodorót, a visszaszámlálót vagy a szabad időt, és nyomd meg az Indítást; a szünetek automatikusan következhetnek. A Beállításokban kiválaszthatod a záróhangot, bekapcsolhatod a Ne zavarjanak fókusz közben módot, és minden munkamenethez lejátszhatod a természeti hangokat.';
+      'Válaszd a Pomodorót, a visszaszámlálót vagy a szabad időt, és nyomd meg az Indítást; a szünetek automatikusan következhetnek. A fókusz képernyőn a munkamenet-terv alatt választhatod ki a záróhangot és az egyes munkamenetek természeti hangjait. A Ne zavarjanak módot fókusz közben a Beállításokban kapcsolhatod be.';
 
   @override
   String get faqSoundsQ => 'Keverhetek természeti hangokat?';
@@ -4926,20 +4898,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get focusCalmPacingHint => 'Csak egész percek és a gyűrű, ketyegő másodpercek nélkül';
 
   @override
-  String get focusFlipHint => 'Fordítsd képernyővel lefelé a telefont a kezdéshez';
-
-  @override
   String get focusImmersive => 'Elmélyült mód';
-
-  @override
-  String get focusImmersiveBlack => 'Tiszta fekete (kíméli az akkumulátort)';
-
-  @override
-  String get focusFlipToFocus => 'Fordítsd meg a fókuszhoz';
-
-  @override
-  String get focusFlipToFocusHint =>
-      'Elmélyült módban: képernyővel lefelé indul, felemelve szünetel';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5103,4 +5062,432 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Arany';
+
+  @override
+  String get gameSentenceTitle => 'Egészítsd ki a mondatot';
+
+  @override
+  String get gameNeedSentences =>
+      'A játékhoz adj hozzá legalább 4 kártyát, amelynek példamondata tartalmazza a szót.';
+
+  @override
+  String get gameStatsTitle => 'Játékok';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count kör',
+      one: '1 kör',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Mik a játékok?';
+
+  @override
+  String get faqGamesA =>
+      'Hat játék gyakorolja a paklit anélkül, hogy az ismétlési ütemtervedhez nyúlna. A napi kör az összes pakli legnehezebb kártyáit keveri. Az érmek a legjobb eredményedet mutatják: bronz 60%, ezüst 80%, arany 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Hívj meg egy barátot';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'A(z) \"$game\" játékban $total-ból $right jó lett. Le tudsz győzni?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'A napi kör készen áll';
+
+  @override
+  String get notifDailyRoundBody => 'Egy rövid játék frissen tartja a szavaidat.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Napi kör emlékeztető';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Naponta egyszer, csak ha 4 kártyával lehet játszani. Alapértelmezés szerint kikapcsolva.';
+
+  @override
+  String get packTopicHome => 'Otthon';
+
+  @override
+  String get packTopicLife => 'Élet';
+
+  @override
+  String get packTopicStudy => 'Tanulás';
+
+  @override
+  String get packTopicWorld => 'Világ';
+
+  @override
+  String get packTopicStudyWork => 'Tanulás és munka';
+
+  @override
+  String get packTopicDailyLife => 'Hétköznapok';
+
+  @override
+  String get packTopicBasics => 'Alapok';
+
+  @override
+  String get packTopicAdvanced => 'Haladó témák';
+
+  @override
+  String get packTopicTravel => 'Utazás';
+
+  @override
+  String get packTopicWork => 'Munka';
+
+  @override
+  String get packTopicHealth => 'Egészség';
+
+  @override
+  String get packTopicCareerTravel => 'Karrier és utazás';
+
+  @override
+  String get packTopicSocietyTech => 'Társadalom és technológia';
+
+  @override
+  String get packTopicFoodDrink => 'Étel és ital';
+
+  @override
+  String get notifBriefTitle => 'A napod';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Mai feladatok: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Ismétlendő kártyák: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Következő ima: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Reggeli összefoglaló';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'A mai feladatok, az ismétlendő kártyák és a következő ima egy értesítésben';
+
+  @override
+  String get settingsMorningBriefTime => 'Összefoglaló ideje';
+
+  @override
+  String get reviewTrickyWord => 'Nehéz szó';
+
+  @override
+  String get reviewCalmVisuals => 'Szemkímélő mód';
+
+  @override
+  String get reviewTravelMode => 'Utazó mód';
+
+  @override
+  String get engagePromptTitle => 'Segít a Deep Focus?';
+
+  @override
+  String get engagePromptBody =>
+      'Ha segít a tanulásban, egy gyors értékelés vagy a barátoddal való megosztás sokat jelent.';
+
+  @override
+  String get engageRate => 'Alkalmazás értékelése';
+
+  @override
+  String get engageDone => 'Ne kérdezz újra';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Épp most fejeztem be egy $minutes perces, zavartalan fókuszülést a Deep Focusban 🎯\nTanulási időzítő, okos kártyák és napi tervező internet nélkül is:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Okosabban tanulok a Deep Focusszal — offline Pomodoro időzítő, okos kártyák és feladatok egyetlen nyugodt appban 📚✨\nPróbáld ki ingyen a Google Playen:';
+
+  @override
+  String engageShareStreak(int days) {
+    return '$days napos tanulási sorozatot értem el a Deep Focusban 📚✨\nÉpítsd ki ingyen a fókuszszokásodat:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Megosztom a Deep Focusszal készített tanulási jegyzeteimet 📖💡\nTöltsd le ingyen a Google Playről, és tanulj okosabban offline:';
+
+  @override
+  String get engageShareChallenge =>
+      'A mai tanulási kihívás: hány perc fókuszt bírsz ki? ⏱️🚀\nCsatlakozz hozzám a Deep Focuson (ingyenes offline időzítő és kártyák):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Megszereztem a „$badge” jelvényt a Deep Focusban 🏅\nÉpítsd ki ingyen a fókuszszokásodat:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days napos tanulási sorozat!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 óra fókusz';
+
+  @override
+  String get engageBadgeCards => '100 kártya átismételve';
+
+  @override
+  String get engageInviteStudy => 'Hívj meg egy barátot közös tanulásra';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Ezen a héten $time koncentráltam a Deep Focus-szal 📚✨\nAlakítsd ki az összpontosítás szokását ingyen:';
+  }
+
+  @override
+  String get flashSubtitle => 'Rendezd a kártyáidat, és tanulj okosan';
+
+  @override
+  String get tasksAddNewButton => 'Új feladat hozzáadása';
+
+  @override
+  String get focusReset => 'Visszaállítás';
+
+  @override
+  String backupLast(String when) {
+    return 'Utolsó mentés: $when';
+  }
+
+  @override
+  String get backupTitle => 'Adataim mentése';
+
+  @override
+  String get backupDesc => 'Másolat mindenről. A jelszó nem kötelező.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Nem kötelező. Hagyja üresen jelszó nélkül, vagy adjon meg legalább $count karaktert. Az elveszett jelszó nem állítható vissza.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'A napomat a Deep Focusszal tervezem — feladatok és nyugodt fókuszidőzítő egyetlen egyszerű appban ✅\nPróbáld ki ingyen a Google Playen:';
+
+  @override
+  String get engageShareGoals =>
+      'A céljaim felé haladok a Deep Focusszal — apró lépések, nyugodtan követve 🎯\nPróbáld ki ingyen a Google Playen:';
+
+  @override
+  String get engageShareSounds =>
+      'Nyugtató természeti hangokra fókuszálok a Deep Focusban — eső, tengerhullámok és erdei madarak 🌿\nPróbáld ki ingyen a Google Playen:';
+
+  @override
+  String get pairTitle => 'Nyelvpár';
+
+  @override
+  String get pairLearn => 'Tanulom';
+
+  @override
+  String get pairMine => 'Az én nyelvem';
+
+  @override
+  String get pairSwap => 'Nyelvek cseréje';
+
+  @override
+  String get sectionsMyWords => 'Saját szavaim';
+
+  @override
+  String get sectionsBrowse => 'Szakaszok';
+
+  @override
+  String get sectionsAll => 'Minden szó';
+
+  @override
+  String get sectionsAsCards => 'Megjelenítés kártyákként';
+
+  @override
+  String get sectionsAsList => 'Megjelenítés listaként';
+
+  @override
+  String get sectionsNew => 'Új szakasz';
+
+  @override
+  String get sectionsName => 'Szakasz neve';
+
+  @override
+  String get sectionsHidden => 'Rejtett szakaszok';
+
+  @override
+  String get sectionsHide => 'Elrejtés';
+
+  @override
+  String get sectionsRename => 'Átnevezés';
+
+  @override
+  String get sectionsMerge => 'Egyesítés ide…';
+
+  @override
+  String get sectionsMove => 'Áthelyezés szakaszba';
+
+  @override
+  String get sectionsStudyThis => 'Ennek a szakasznak a tanulása';
+
+  @override
+  String get sectionsStudyAll => 'Mindent tanulok';
+
+  @override
+  String get sectionsEmpty => 'Itt még nincs semmi';
+
+  @override
+  String get sectionsShowStats => 'Statisztika megjelenítése felül';
+
+  @override
+  String get moduleReading => 'Olvasóstúdió';
+
+  @override
+  String get readingEmpty =>
+      'Illessz be egy szöveget vagy importálj egy fájlt az olvasás és a hallás gyakorlásához.';
+
+  @override
+  String get readingAddText => 'Szöveg hozzáadása';
+
+  @override
+  String get readingPasteHint => 'Illeszd be vagy írd ide a szöveget';
+
+  @override
+  String get readingCleanText => 'Szöveg megtisztítása';
+
+  @override
+  String get readingTitleHint => 'Cím (nem kötelező)';
+
+  @override
+  String get readingImportFile => 'Fájl importálása';
+
+  @override
+  String readingFormats(String formats) {
+    return 'Támogatott fájlok: $formats';
+  }
+
+  @override
+  String get readingSaveRead => 'Mentés és olvasás';
+
+  @override
+  String get readingDeleteText => 'Törlöd ezt a szöveget?';
+
+  @override
+  String get readingProblemEncrypted => 'Ez a PDF védett, ezért nem olvasható.';
+
+  @override
+  String get readingProblemTooLarge => 'Ez a fájl túl nagy a megnyitáshoz (korlát: 40 MB).';
+
+  @override
+  String get readingTruncated =>
+      'A szöveg nagyon hosszú volt, ezért csak az első részét őriztük meg.';
+
+  @override
+  String get readingModeWord => 'Szó';
+
+  @override
+  String get readingModePhrase => 'Kifejezés';
+
+  @override
+  String get readingModeSentence => 'Mondat';
+
+  @override
+  String get readingModeParagraph => 'Bekezdés';
+
+  @override
+  String readingTimeLeft(String time) {
+    return '$time van hátra';
+  }
+
+  @override
+  String get readingPracticeTitle => 'Gyakorlás';
+
+  @override
+  String get readingRamp => 'Fokozatos gyorsítás';
+
+  @override
+  String get readingBookmarks => 'Könyvjelzők';
+
+  @override
+  String get readingChapters => 'Fejezetek';
+
+  @override
+  String get readingAutoScroll => 'Olvasás követése';
+
+  @override
+  String get readingFocusDim => 'A többi szöveg halványítása';
+
+  @override
+  String get readingStyleTitle => 'Szövegstílus';
+
+  @override
+  String get readingFont => 'Betűtípus';
+
+  @override
+  String get readingAuto => 'Automatikus';
+
+  @override
+  String get readingFontSerif => 'Talpas';
+
+  @override
+  String get readingFontSans => 'Talpatlan';
+
+  @override
+  String get readingSize => 'Méret';
+
+  @override
+  String get readingWeight => 'Vastagság';
+
+  @override
+  String get readingLineSpacing => 'Sortávolság';
+
+  @override
+  String get readingLetterSpacing => 'Betűköz';
+
+  @override
+  String get readingWordSpacing => 'Szóköz';
+
+  @override
+  String get readingMargins => 'Oldalsó margók';
+
+  @override
+  String get readingAlign => 'Igazítás';
+
+  @override
+  String get readingAlignCenter => 'Középre';
+
+  @override
+  String get readingAlignJustify => 'Sorkizárt';
+
+  @override
+  String get readingPageColor => 'Oldal színe';
+
+  @override
+  String get readingTextColor => 'Szöveg színe';
+
+  @override
+  String get readingHighlight => 'Kiemelés';
+
+  @override
+  String get readingCustomTint => 'Saját világos árnyalat';
+
+  @override
+  String get readingContrastWarn => 'Ezt a színt nehéz lenne olvasni ezen az oldalon.';
+
+  @override
+  String get readingDuck => 'Természeti hangok halkítása beszéd közben';
+
+  @override
+  String get readingSlowListen => 'Lassú meghallgatás';
+
+  @override
+  String get readingSaveCard => 'Mentés kártyaként';
 }

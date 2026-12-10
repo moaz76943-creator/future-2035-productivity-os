@@ -22,9 +22,6 @@ class AppLocalizationsZh extends AppLocalizations {
   String get navFocus => '专注';
 
   @override
-  String get navCalendar => '日历';
-
-  @override
   String get navSpaces => '空间';
 
   @override
@@ -404,9 +401,6 @@ class AppLocalizationsZh extends AppLocalizations {
   String focusCycle(int current, int total) {
     return '第 $current 轮，共 $total 轮';
   }
-
-  @override
-  String get focusSkipBreak => '跳过休息';
 
   @override
   String get focusStartBreak => '开始休息';
@@ -1660,12 +1654,6 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settingsPrivacyStatement => '你的数据仅加密存储在本设备上。无需账号，没有统计分析，也没有追踪。';
 
   @override
-  String get backupTitle => '备份我的数据';
-
-  @override
-  String get backupDesc => '保存所有内容的副本，密码可选。';
-
-  @override
   String get settingsRestore => '从备份恢复';
 
   @override
@@ -1696,11 +1684,6 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => '确认密码';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return '可选。留空则不设密码，或至少输入 $count 个字符。密码丢失后无法找回。';
-  }
 
   @override
   String get backupPasswordMismatch => '两次输入的密码不一致';
@@ -2178,11 +2161,6 @@ class AppLocalizationsZh extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count 待复习';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count 新卡';
   }
 
   @override
@@ -3109,12 +3087,6 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get speechAppLanguage => '应用语言';
-
-  @override
-  String get speechFrontLanguage => '正面语言';
-
-  @override
-  String get speechBackLanguage => '背面语言';
 
   @override
   String get speechRepeat => '每次朗读重复';
@@ -4117,7 +4089,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get faqFocusQ => '专注计时器如何使用？';
 
   @override
-  String get faqFocusA => '选择番茄钟、倒计时或自由计时并点“开始”，休息可自动开始。在设置中可选择结束提示音、专注时开启勿扰，并在每次专注时播放自然声音。';
+  String get faqFocusA =>
+      '选择番茄钟、倒计时或自由计时并点“开始”，休息可自动开始。在专注页面的专注计划下方，可选择结束提示音和每次专注的自然声音；专注时的勿扰模式在设置中开启。';
 
   @override
   String get faqSoundsQ => '可以混合自然声音吗？';
@@ -4664,19 +4637,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get focusCalmPacingHint => '只显示整分钟和圆环，不显示秒';
 
   @override
-  String get focusFlipHint => '将手机屏幕朝下即可开始';
-
-  @override
   String get focusImmersive => '沉浸模式';
-
-  @override
-  String get focusImmersiveBlack => '纯黑（省电）';
-
-  @override
-  String get focusFlipToFocus => '翻转开始专注';
-
-  @override
-  String get focusFlipToFocusHint => '沉浸模式下：屏幕朝下开始，拿起暂停';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -4836,6 +4797,417 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get gameLevelGold => '金牌';
+
+  @override
+  String get gameSentenceTitle => '补全句子';
+
+  @override
+  String get gameNeedSentences => '要玩这个游戏，请添加至少 4 张例句中包含该词的卡片。';
+
+  @override
+  String get gameStatsTitle => '游戏';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count 轮', one: '1 轮');
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => '游戏是什么？';
+
+  @override
+  String get faqGamesA => '六种游戏用来练习卡组，不会影响你的复习计划。每日一轮会混合所有卡组中最难的卡片。奖牌显示你的最高分：铜牌 60%，银牌 80%，金牌 95%。';
+
+  @override
+  String get inviteFriendTitle => '邀请朋友';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '我在“$game”中答对了 $right/$total，你能赢我吗？';
+  }
+
+  @override
+  String get notifDailyRoundTitle => '每日一轮已就绪';
+
+  @override
+  String get notifDailyRoundBody => '一个小游戏让你的单词保持新鲜。';
+
+  @override
+  String get settingsDailyRoundReminder => '每日一轮提醒';
+
+  @override
+  String get settingsDailyRoundReminderHint => '每天一次，仅当有 4 张卡片可玩时。默认关闭。';
+
+  @override
+  String get packTopicHome => '家居';
+
+  @override
+  String get packTopicLife => '生活';
+
+  @override
+  String get packTopicStudy => '学习';
+
+  @override
+  String get packTopicWorld => '世界';
+
+  @override
+  String get packTopicStudyWork => '学习与工作';
+
+  @override
+  String get packTopicDailyLife => '日常生活';
+
+  @override
+  String get packTopicBasics => '基础';
+
+  @override
+  String get packTopicAdvanced => '进阶话题';
+
+  @override
+  String get packTopicTravel => '旅行';
+
+  @override
+  String get packTopicWork => '工作';
+
+  @override
+  String get packTopicHealth => '健康';
+
+  @override
+  String get packTopicCareerTravel => '职业与旅行';
+
+  @override
+  String get packTopicSocietyTech => '社会与科技';
+
+  @override
+  String get packTopicFoodDrink => '饮食';
+
+  @override
+  String get notifBriefTitle => '你的一天';
+
+  @override
+  String notifBriefTasks(int count) {
+    return '今日任务：$count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return '待复习卡片：$count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return '下次礼拜：$name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => '晨间摘要';
+
+  @override
+  String get settingsMorningBriefHint => '今日任务、待复习卡片和下次礼拜时间合在一条通知里';
+
+  @override
+  String get settingsMorningBriefTime => '摘要时间';
+
+  @override
+  String get reviewTrickyWord => '难记的词';
+
+  @override
+  String get reviewCalmVisuals => '护眼模式';
+
+  @override
+  String get reviewTravelMode => '出行模式';
+
+  @override
+  String get engagePromptTitle => 'Deep Focus 对你有帮助吗？';
+
+  @override
+  String get engagePromptBody => '如果它对你的学习有帮助，快速评分或分享给朋友对我们意义重大。';
+
+  @override
+  String get engageRate => '给应用评分';
+
+  @override
+  String get engageDone => '不再询问';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return '我刚在 Deep Focus 完成了一次 $minutes 分钟的专注学习，全程无干扰 🎯\n离线学习计时器、智能记忆卡片和每日计划：';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      '我用 Deep Focus 更高效地学习——离线番茄钟、智能记忆卡片和任务，尽在一个平静的应用 📚✨\n在 Google Play 免费试用：';
+
+  @override
+  String engageShareStreak(int days) {
+    return '我在 Deep Focus 连续学习 $days 天了 📚✨\n免费养成专注习惯：';
+  }
+
+  @override
+  String get engageShareNotes => '分享我用 Deep Focus 整理的学习笔记 📖💡\n在 Google Play 免费下载，离线也能高效学习：';
+
+  @override
+  String get engageShareChallenge => '今日学习挑战：你能完成多少分钟的专注？ ⏱️🚀\n和我一起用 Deep Focus（免费离线计时器和记忆卡片）：';
+
+  @override
+  String engageShareBadge(String badge) {
+    return '我在 Deep Focus 获得了“$badge”徽章 🏅\n免费养成专注习惯：';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '连续学习 $days 天！';
+  }
+
+  @override
+  String get engageBadgeFocus => '专注满 5 小时';
+
+  @override
+  String get engageBadgeCards => '复习 100 张卡片';
+
+  @override
+  String get engageInviteStudy => '邀请朋友和你一起学习';
+
+  @override
+  String engageShareWeekly(String time) {
+    return '这周我用 Deep Focus 专注学习了 $time 📚✨\n免费养成专注习惯：';
+  }
+
+  @override
+  String get flashSubtitle => '整理你的卡片，聪明地学习';
+
+  @override
+  String get tasksAddNewButton => '添加新任务';
+
+  @override
+  String get focusReset => '重置';
+
+  @override
+  String backupLast(String when) {
+    return '上次备份：$when';
+  }
+
+  @override
+  String get backupTitle => '备份我的数据';
+
+  @override
+  String get backupDesc => '保存所有内容的副本，密码可选。';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return '可选。留空则不设密码，或至少输入 $count 个字符。密码丢失后无法找回。';
+  }
+
+  @override
+  String get engageShareTasks => '我用 Deep Focus 规划一天——任务和平静的专注计时器，尽在一个简洁的应用 ✅\n在 Google Play 免费试用：';
+
+  @override
+  String get engageShareGoals => '我用 Deep Focus 向目标前进——小步前行，平静记录 🎯\n在 Google Play 免费试用：';
+
+  @override
+  String get engageShareSounds => '我在 Deep Focus 中伴着宁静的自然之声专注——雨声、海浪和林间鸟鸣 🌿\n在 Google Play 免费试用：';
+
+  @override
+  String get pairTitle => '语言对';
+
+  @override
+  String get pairLearn => '我在学习';
+
+  @override
+  String get pairMine => '我的语言';
+
+  @override
+  String get pairSwap => '交换语言';
+
+  @override
+  String get sectionsMyWords => '我的单词';
+
+  @override
+  String get sectionsBrowse => '分类';
+
+  @override
+  String get sectionsAll => '所有单词';
+
+  @override
+  String get sectionsAsCards => '以卡片显示';
+
+  @override
+  String get sectionsAsList => '以列表显示';
+
+  @override
+  String get sectionsNew => '新建分类';
+
+  @override
+  String get sectionsName => '分类名称';
+
+  @override
+  String get sectionsHidden => '已隐藏的分类';
+
+  @override
+  String get sectionsHide => '隐藏';
+
+  @override
+  String get sectionsRename => '重命名';
+
+  @override
+  String get sectionsMerge => '合并到…';
+
+  @override
+  String get sectionsMove => '移到分类';
+
+  @override
+  String get sectionsStudyThis => '学习此分类';
+
+  @override
+  String get sectionsStudyAll => '全部学习';
+
+  @override
+  String get sectionsEmpty => '这里还没有内容';
+
+  @override
+  String get sectionsShowStats => '在顶部显示统计';
+
+  @override
+  String get moduleReading => '阅读工作室';
+
+  @override
+  String get readingEmpty => '粘贴文本或导入文件，练习朗读与听力。';
+
+  @override
+  String get readingAddText => '添加文本';
+
+  @override
+  String get readingPasteHint => '在此粘贴或输入文本';
+
+  @override
+  String get readingCleanText => '清理文本';
+
+  @override
+  String get readingTitleHint => '标题（可选）';
+
+  @override
+  String get readingImportFile => '导入文件';
+
+  @override
+  String readingFormats(String formats) {
+    return '支持的文件：$formats';
+  }
+
+  @override
+  String get readingSaveRead => '保存并阅读';
+
+  @override
+  String get readingDeleteText => '删除这段文本？';
+
+  @override
+  String get readingProblemEncrypted => '此 PDF 已被保护，无法读取。';
+
+  @override
+  String get readingProblemTooLarge => '文件过大，无法打开（上限 40 MB）。';
+
+  @override
+  String get readingTruncated => '文本过长，仅保留了前面部分。';
+
+  @override
+  String get readingModeWord => '单词';
+
+  @override
+  String get readingModePhrase => '短语';
+
+  @override
+  String get readingModeSentence => '句子';
+
+  @override
+  String get readingModeParagraph => '段落';
+
+  @override
+  String readingTimeLeft(String time) {
+    return '剩余 $time';
+  }
+
+  @override
+  String get readingPracticeTitle => '练习';
+
+  @override
+  String get readingRamp => '逐步加速';
+
+  @override
+  String get readingBookmarks => '书签';
+
+  @override
+  String get readingChapters => '章节';
+
+  @override
+  String get readingAutoScroll => '跟随朗读';
+
+  @override
+  String get readingFocusDim => '淡化其余文本';
+
+  @override
+  String get readingStyleTitle => '文本样式';
+
+  @override
+  String get readingFont => '字体';
+
+  @override
+  String get readingAuto => '自动';
+
+  @override
+  String get readingFontSerif => '衬线';
+
+  @override
+  String get readingFontSans => '无衬线';
+
+  @override
+  String get readingSize => '大小';
+
+  @override
+  String get readingWeight => '粗细';
+
+  @override
+  String get readingLineSpacing => '行距';
+
+  @override
+  String get readingLetterSpacing => '字距';
+
+  @override
+  String get readingWordSpacing => '词距';
+
+  @override
+  String get readingMargins => '左右边距';
+
+  @override
+  String get readingAlign => '对齐';
+
+  @override
+  String get readingAlignCenter => '居中';
+
+  @override
+  String get readingAlignJustify => '两端对齐';
+
+  @override
+  String get readingPageColor => '页面颜色';
+
+  @override
+  String get readingTextColor => '文字颜色';
+
+  @override
+  String get readingHighlight => '高亮';
+
+  @override
+  String get readingCustomTint => '自定义浅色调';
+
+  @override
+  String get readingContrastWarn => '这种颜色在此页面上很难阅读。';
+
+  @override
+  String get readingDuck => '说话时降低自然声音';
+
+  @override
+  String get readingSlowListen => '慢速收听';
+
+  @override
+  String get readingSaveCard => '保存为卡片';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -4853,9 +5225,6 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get navFocus => '專注';
-
-  @override
-  String get navCalendar => '行事曆';
 
   @override
   String get navSpaces => '空間';
@@ -5236,9 +5605,6 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String focusCycle(int current, int total) {
     return '第 $current / $total 輪';
   }
-
-  @override
-  String get focusSkipBreak => '略過休息';
 
   @override
   String get focusStartBreak => '開始休息';
@@ -6492,12 +6858,6 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get settingsPrivacyStatement => '你的資料只存在這台裝置上，並已加密。沒有帳號、沒有分析、沒有追蹤。';
 
   @override
-  String get backupTitle => '備份我的資料';
-
-  @override
-  String get backupDesc => '儲存所有內容的副本，密碼為選填。';
-
-  @override
   String get settingsRestore => '從備份還原';
 
   @override
@@ -6528,11 +6888,6 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get backupPasswordConfirm => '確認密碼';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return '選填。留空則不設密碼，或至少輸入 $count 個字元。密碼遺失後無法找回。';
-  }
 
   @override
   String get backupPasswordMismatch => '密碼不一致';
@@ -7010,11 +7365,6 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   @override
   String flashcardsDueCount(int count) {
     return '$count 張到期';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count 張新卡';
   }
 
   @override
@@ -7937,12 +8287,6 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get speechAppLanguage => '應用程式語言';
-
-  @override
-  String get speechFrontLanguage => '正面語言';
-
-  @override
-  String get speechBackLanguage => '背面語言';
 
   @override
   String get speechRepeat => '每次朗讀重複';
@@ -8952,7 +9296,8 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get faqFocusQ => '專注計時器怎麼運作？';
 
   @override
-  String get faqFocusA => '選擇番茄鐘、倒數或不限時，然後按「開始」；休息可以自動接續。在「設定」中可以選擇結束音效、專注時開啟「勿擾」，並在每次專注時播放大自然聲音。';
+  String get faqFocusA =>
+      '選擇番茄鐘、倒數或不限時，然後按「開始」；休息可以自動接續。在專注畫面的專注計畫下方，可以選擇結束音效和每次專注的大自然聲音；專注時的「勿擾」在「設定」中開啟。';
 
   @override
   String get faqSoundsQ => '可以混合大自然聲音嗎？';
@@ -9511,19 +9856,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get focusCalmPacingHint => '只顯示整數分鐘與圓環，不顯示跳動的秒數';
 
   @override
-  String get focusFlipHint => '將手機螢幕朝下放即可開始';
-
-  @override
   String get focusImmersive => '沉浸模式';
-
-  @override
-  String get focusImmersiveBlack => '純黑（省電）';
-
-  @override
-  String get focusFlipToFocus => '翻轉專注';
-
-  @override
-  String get focusFlipToFocusHint => '在沉浸模式中：螢幕朝下即開始，拿起手機即暫停';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -9683,4 +10016,416 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get gameLevelGold => '金牌';
+
+  @override
+  String get gameSentenceTitle => '補全句子';
+
+  @override
+  String get gameNeedSentences => '要玩這個遊戲，請新增至少 4 張例句中包含該詞的卡片。';
+
+  @override
+  String get gameStatsTitle => '遊戲';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count 輪', one: '1 輪');
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => '遊戲是什麼？';
+
+  @override
+  String get faqGamesA => '六種遊戲用來練習牌組，不會影響你的複習計畫。每日一輪會混合所有牌組中最難的卡片。獎牌顯示你的最高分：銅牌 60%，銀牌 80%，金牌 95%。';
+
+  @override
+  String get inviteFriendTitle => '邀請朋友';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '我在「$game」中答對了 $right/$total，你能贏我嗎？';
+  }
+
+  @override
+  String get notifDailyRoundTitle => '每日一輪已就緒';
+
+  @override
+  String get notifDailyRoundBody => '一個小遊戲讓你的單字保持新鮮。';
+
+  @override
+  String get settingsDailyRoundReminder => '每日一輪提醒';
+
+  @override
+  String get settingsDailyRoundReminderHint => '每天一次，僅當有 4 張卡片可玩時。預設關閉。';
+
+  @override
+  String get packTopicHome => '居家';
+
+  @override
+  String get packTopicLife => '生活';
+
+  @override
+  String get packTopicStudy => '學習';
+
+  @override
+  String get packTopicWorld => '世界';
+
+  @override
+  String get packTopicStudyWork => '學習與工作';
+
+  @override
+  String get packTopicDailyLife => '日常生活';
+
+  @override
+  String get packTopicBasics => '基礎';
+
+  @override
+  String get packTopicAdvanced => '進階話題';
+
+  @override
+  String get packTopicTravel => '旅行';
+
+  @override
+  String get packTopicWork => '工作';
+
+  @override
+  String get packTopicHealth => '健康';
+
+  @override
+  String get packTopicCareerTravel => '職涯與旅行';
+
+  @override
+  String get packTopicSocietyTech => '社會與科技';
+
+  @override
+  String get packTopicFoodDrink => '飲食';
+
+  @override
+  String get notifBriefTitle => '你的一天';
+
+  @override
+  String notifBriefTasks(int count) {
+    return '今日任務：$count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return '待複習卡片：$count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return '下次禮拜：$name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => '晨間摘要';
+
+  @override
+  String get settingsMorningBriefHint => '今日任務、待複習卡片和下次禮拜時間合在一則通知裡';
+
+  @override
+  String get settingsMorningBriefTime => '摘要時間';
+
+  @override
+  String get reviewTrickyWord => '難記的詞';
+
+  @override
+  String get reviewCalmVisuals => '護眼模式';
+
+  @override
+  String get reviewTravelMode => '出行模式';
+
+  @override
+  String get engagePromptTitle => 'Deep Focus 對你有幫助嗎？';
+
+  @override
+  String get engagePromptBody => '如果它對你的學習有幫助，快速評分或分享給朋友對我們意義重大。';
+
+  @override
+  String get engageRate => '為應用程式評分';
+
+  @override
+  String get engageDone => '不再詢問';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return '我剛在 Deep Focus 完成了一次 $minutes 分鐘的專注學習，全程無干擾 🎯\n離線學習計時器、智慧記憶卡片和每日計畫：';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      '我用 Deep Focus 更有效率地學習——離線番茄鐘、智慧記憶卡片和任務，盡在一個寧靜的應用程式 📚✨\n在 Google Play 免費試用：';
+
+  @override
+  String engageShareStreak(int days) {
+    return '我在 Deep Focus 連續學習 $days 天了 📚✨\n免費養成專注習慣：';
+  }
+
+  @override
+  String get engageShareNotes => '分享我用 Deep Focus 整理的學習筆記 📖💡\n在 Google Play 免費下載，離線也能高效學習：';
+
+  @override
+  String get engageShareChallenge => '今日學習挑戰：你能完成多少分鐘的專注？ ⏱️🚀\n和我一起用 Deep Focus（免費離線計時器和記憶卡片）：';
+
+  @override
+  String engageShareBadge(String badge) {
+    return '我在 Deep Focus 獲得了「$badge」徽章 🏅\n免費養成專注習慣：';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '連續學習 $days 天！';
+  }
+
+  @override
+  String get engageBadgeFocus => '專注滿 5 小時';
+
+  @override
+  String get engageBadgeCards => '複習 100 張卡片';
+
+  @override
+  String get engageInviteStudy => '邀請朋友和你一起學習';
+
+  @override
+  String engageShareWeekly(String time) {
+    return '這週我用 Deep Focus 專注學習了 $time 📚✨\n免費養成專注習慣：';
+  }
+
+  @override
+  String get flashSubtitle => '整理你的卡片，聰明地學習';
+
+  @override
+  String get tasksAddNewButton => '新增任務';
+
+  @override
+  String get focusReset => '重設';
+
+  @override
+  String backupLast(String when) {
+    return '上次備份：$when';
+  }
+
+  @override
+  String get backupTitle => '備份我的資料';
+
+  @override
+  String get backupDesc => '儲存所有內容的副本，密碼為選填。';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return '選填。留空則不設密碼，或至少輸入 $count 個字元。密碼遺失後無法找回。';
+  }
+
+  @override
+  String get engageShareTasks =>
+      '我用 Deep Focus 規劃一天——任務和平靜的專注計時器，盡在一個簡潔的應用程式 ✅\n在 Google Play 免費試用：';
+
+  @override
+  String get engageShareGoals => '我用 Deep Focus 朝目標前進——小步前行，平靜記錄 🎯\n在 Google Play 免費試用：';
+
+  @override
+  String get engageShareSounds => '我在 Deep Focus 中伴著寧靜的自然之聲專注——雨聲、海浪和林間鳥鳴 🌿\n在 Google Play 免費試用：';
+
+  @override
+  String get pairTitle => '語言對';
+
+  @override
+  String get pairLearn => '我在學習';
+
+  @override
+  String get pairMine => '我的語言';
+
+  @override
+  String get pairSwap => '交換語言';
+
+  @override
+  String get sectionsMyWords => '我的單字';
+
+  @override
+  String get sectionsBrowse => '分類';
+
+  @override
+  String get sectionsAll => '所有單字';
+
+  @override
+  String get sectionsAsCards => '以卡片顯示';
+
+  @override
+  String get sectionsAsList => '以清單顯示';
+
+  @override
+  String get sectionsNew => '新增分類';
+
+  @override
+  String get sectionsName => '分類名稱';
+
+  @override
+  String get sectionsHidden => '已隱藏的分類';
+
+  @override
+  String get sectionsHide => '隱藏';
+
+  @override
+  String get sectionsRename => '重新命名';
+
+  @override
+  String get sectionsMerge => '合併到…';
+
+  @override
+  String get sectionsMove => '移到分類';
+
+  @override
+  String get sectionsStudyThis => '學習此分類';
+
+  @override
+  String get sectionsStudyAll => '全部學習';
+
+  @override
+  String get sectionsEmpty => '這裡還沒有內容';
+
+  @override
+  String get sectionsShowStats => '在頂部顯示統計';
+
+  @override
+  String get moduleReading => '閱讀工作室';
+
+  @override
+  String get readingEmpty => '貼上文字或匯入檔案，練習朗讀與聽力。';
+
+  @override
+  String get readingAddText => '新增文字';
+
+  @override
+  String get readingPasteHint => '在此貼上或輸入文字';
+
+  @override
+  String get readingCleanText => '清理文字';
+
+  @override
+  String get readingTitleHint => '標題（選填）';
+
+  @override
+  String get readingImportFile => '匯入檔案';
+
+  @override
+  String readingFormats(String formats) {
+    return '支援的檔案：$formats';
+  }
+
+  @override
+  String get readingSaveRead => '儲存並閱讀';
+
+  @override
+  String get readingDeleteText => '刪除這段文字？';
+
+  @override
+  String get readingProblemEncrypted => '此 PDF 已受保護，無法讀取。';
+
+  @override
+  String get readingProblemTooLarge => '檔案過大，無法開啟（上限 40 MB）。';
+
+  @override
+  String get readingTruncated => '文字過長，僅保留前面部分。';
+
+  @override
+  String get readingModeWord => '單字';
+
+  @override
+  String get readingModePhrase => '片語';
+
+  @override
+  String get readingModeSentence => '句子';
+
+  @override
+  String get readingModeParagraph => '段落';
+
+  @override
+  String readingTimeLeft(String time) {
+    return '剩餘 $time';
+  }
+
+  @override
+  String get readingPracticeTitle => '練習';
+
+  @override
+  String get readingRamp => '逐步加速';
+
+  @override
+  String get readingBookmarks => '書籤';
+
+  @override
+  String get readingChapters => '章節';
+
+  @override
+  String get readingAutoScroll => '跟隨朗讀';
+
+  @override
+  String get readingFocusDim => '淡化其餘文字';
+
+  @override
+  String get readingStyleTitle => '文字樣式';
+
+  @override
+  String get readingFont => '字型';
+
+  @override
+  String get readingAuto => '自動';
+
+  @override
+  String get readingFontSerif => '襯線';
+
+  @override
+  String get readingFontSans => '無襯線';
+
+  @override
+  String get readingSize => '大小';
+
+  @override
+  String get readingWeight => '粗細';
+
+  @override
+  String get readingLineSpacing => '行距';
+
+  @override
+  String get readingLetterSpacing => '字距';
+
+  @override
+  String get readingWordSpacing => '詞距';
+
+  @override
+  String get readingMargins => '左右邊距';
+
+  @override
+  String get readingAlign => '對齊';
+
+  @override
+  String get readingAlignCenter => '置中';
+
+  @override
+  String get readingAlignJustify => '左右對齊';
+
+  @override
+  String get readingPageColor => '頁面顏色';
+
+  @override
+  String get readingTextColor => '文字顏色';
+
+  @override
+  String get readingHighlight => '醒目提示';
+
+  @override
+  String get readingCustomTint => '自訂淺色調';
+
+  @override
+  String get readingContrastWarn => '這種顏色在此頁面上很難閱讀。';
+
+  @override
+  String get readingDuck => '說話時降低自然聲音';
+
+  @override
+  String get readingSlowListen => '慢速收聽';
+
+  @override
+  String get readingSaveCard => '儲存為卡片';
 }

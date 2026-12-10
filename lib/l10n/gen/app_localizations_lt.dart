@@ -22,9 +22,6 @@ class AppLocalizationsLt extends AppLocalizations {
   String get navFocus => 'Fokusas';
 
   @override
-  String get navCalendar => 'Kalendorius';
-
-  @override
   String get navSpaces => 'Erdvės';
 
   @override
@@ -408,9 +405,6 @@ class AppLocalizationsLt extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Ciklas $current iš $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Praleisti pertrauką';
 
   @override
   String get focusStartBreak => 'Pradėti pertrauką';
@@ -1782,12 +1776,6 @@ class AppLocalizationsLt extends AppLocalizations {
       'Jūsų duomenys laikomi tik šiame įrenginyje ir yra užšifruoti. Nėra paskyros, analitikos ar sekimo.';
 
   @override
-  String get backupTitle => 'Sukurti mano duomenų atsarginę kopiją';
-
-  @override
-  String get backupDesc => 'Visko kopija. Slaptažodis neprivalomas.';
-
-  @override
   String get settingsRestore => 'Atkurti iš atsarginės kopijos';
 
   @override
@@ -1818,11 +1806,6 @@ class AppLocalizationsLt extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Patvirtinkite slaptažodį';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Neprivaloma. Palikite tuščią, jei slaptažodžio nereikia, arba naudokite bent $count simbolius. Pamiršto slaptažodžio atkurti neįmanoma.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Slaptažodžiai nesutampa';
@@ -2349,11 +2332,6 @@ class AppLocalizationsLt extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return 'Kartoti: $count';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return 'Naujų: $count';
   }
 
   @override
@@ -3337,12 +3315,6 @@ class AppLocalizationsLt extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'Programos kalba';
-
-  @override
-  String get speechFrontLanguage => 'Priekio kalba';
-
-  @override
-  String get speechBackLanguage => 'Galo kalba';
 
   @override
   String get speechRepeat => 'Kartoti kiekvieną skaitymą';
@@ -4398,7 +4370,7 @@ class AppLocalizationsLt extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Pasirinkite Pomodoro, atgalinį skaičiavimą ar laisvą laiką ir paspauskite „Pradėti“; pertraukos gali prasidėti automatiškai. Nustatymuose galite pasirinkti pabaigos garsą, įjungti „Netrukdyti“ fokusuojantis ir leisti gamtos garsus su kiekviena sesija.';
+      'Pasirinkite Pomodoro, atgalinį skaičiavimą ar laisvą laiką ir paspauskite „Pradėti“; pertraukos gali prasidėti automatiškai. Fokusavimo ekrane po sesijų planu pasirinkite pabaigos garsą ir kiekvienos sesijos gamtos garsus. „Netrukdyti“ fokusuojantis įjunkite Nustatymuose.';
 
   @override
   String get faqSoundsQ => 'Ar galiu maišyti gamtos garsus?';
@@ -4999,19 +4971,7 @@ class AppLocalizationsLt extends AppLocalizations {
   String get focusCalmPacingHint => 'Tik visos minutės ir žiedas, be tiksinčių sekundžių';
 
   @override
-  String get focusFlipHint => 'Apverskite telefoną ekranu žemyn, kad pradėtumėte';
-
-  @override
   String get focusImmersive => 'Įsigilinimo režimas';
-
-  @override
-  String get focusImmersiveBlack => 'Grynai juoda (taupo akumuliatorių)';
-
-  @override
-  String get focusFlipToFocus => 'Apversti fokusui';
-
-  @override
-  String get focusFlipToFocusHint => 'Įsigilinimo režime: ekranu žemyn pradeda, pakėlus pristabdo';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5176,4 +5136,434 @@ class AppLocalizationsLt extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Auksas';
+
+  @override
+  String get gameSentenceTitle => 'Užbaik sakinį';
+
+  @override
+  String get gameNeedSentences =>
+      'Norėdamas žaisti šį žaidimą, pridėk bent 4 korteles, kurių pavyzdys turi žodį.';
+
+  @override
+  String get gameStatsTitle => 'Žaidimai';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count raundų',
+      many: '$count raundo',
+      few: '$count raundai',
+      one: '$count raundas',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Kas yra žaidimai?';
+
+  @override
+  String get faqGamesA =>
+      'Šeši žaidimai lavina kaladę neliesdami tavo kartojimo grafiko. Dienos raundas sumaišo sunkiausias visų kaladžių korteles. Medaliai rodo geriausią rezultatą: bronza 60 %, sidabras 80 %, auksas 95 %.';
+
+  @override
+  String get inviteFriendTitle => 'Pakviesk draugą';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Žaidime \"$game\" gavau $right iš $total. Ar gali mane įveikti?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Dienos raundas paruoštas';
+
+  @override
+  String get notifDailyRoundBody => 'Trumpas žaidimas išlaiko tavo žodžius šviežius.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Dienos raundo priminimas';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Kartą per dieną, tik kai galima žaisti su 4 kortelėmis. Pagal numatymą išjungta.';
+
+  @override
+  String get packTopicHome => 'Namai';
+
+  @override
+  String get packTopicLife => 'Gyvenimas';
+
+  @override
+  String get packTopicStudy => 'Mokslai';
+
+  @override
+  String get packTopicWorld => 'Pasaulis';
+
+  @override
+  String get packTopicStudyWork => 'Mokslai ir darbas';
+
+  @override
+  String get packTopicDailyLife => 'Kasdienis gyvenimas';
+
+  @override
+  String get packTopicBasics => 'Pagrindai';
+
+  @override
+  String get packTopicAdvanced => 'Sudėtingesnės temos';
+
+  @override
+  String get packTopicTravel => 'Kelionės';
+
+  @override
+  String get packTopicWork => 'Darbas';
+
+  @override
+  String get packTopicHealth => 'Sveikata';
+
+  @override
+  String get packTopicCareerTravel => 'Karjera ir kelionės';
+
+  @override
+  String get packTopicSocietyTech => 'Visuomenė ir technologijos';
+
+  @override
+  String get packTopicFoodDrink => 'Maistas ir gėrimai';
+
+  @override
+  String get notifBriefTitle => 'Jūsų diena';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Šiandienos užduotys: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Kartotinos kortelės: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Kita malda: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Rytinė suvestinė';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Šiandienos užduotys, kartotinos kortelės ir kita malda viename pranešime';
+
+  @override
+  String get settingsMorningBriefTime => 'Suvestinės laikas';
+
+  @override
+  String get reviewTrickyWord => 'Sunkus žodis';
+
+  @override
+  String get reviewCalmVisuals => 'Akims patogumas';
+
+  @override
+  String get reviewTravelMode => 'Kelionės režimas';
+
+  @override
+  String get engagePromptTitle => 'Ar Deep Focus jums padeda?';
+
+  @override
+  String get engagePromptBody =>
+      'Jei padeda mokytis, greitas įvertinimas ar pasidalijimas su draugu mums labai svarbus.';
+
+  @override
+  String get engageRate => 'Įvertinti programėlę';
+
+  @override
+  String get engageDone => 'Daugiau neklausti';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Ką tik baigiau $minutes min. susikaupimo sesiją be blaškymosi programoje Deep Focus 🎯\nMokymosi laikmatis, išmaniosios kortelės ir dienos planuoklis be interneto:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Mokausi išmaniau su Deep Focus — Pomodoro laikmatis be interneto, išmaniosios kortelės ir užduotys vienoje ramioje programėlėje 📚✨\nIšbandykite nemokamai Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Deep Focus pasiekiau $days dienų mokymosi seriją 📚✨\nSukurk susikaupimo įprotį nemokamai:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Dalinuosi mokymosi užrašais, sukurtais su Deep Focus 📖💡\nAtsisiųsk nemokamai iš Google Play ir mokykis išmaniau be interneto:';
+
+  @override
+  String get engageShareChallenge =>
+      'Šiandienos mokymosi iššūkis: kiek minučių susikaupimo gali įveikti? ⏱️🚀\nPrisijunk prie manęs Deep Focus (nemokamas laikmatis ir kortelės be interneto):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Gavau „$badge“ ženkliuką programoje Deep Focus 🏅\nSukurk susikaupimo įprotį nemokamai:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days dienų mokymosi serija!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 valandos susikaupimo';
+
+  @override
+  String get engageBadgeCards => '100 kortelių pakartota';
+
+  @override
+  String get engageInviteStudy => 'Pakviesk draugą mokytis kartu';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Šią savaitę su Deep Focus susikaupiau $time 📚✨\nIšsiugdyk susikaupimo įprotį nemokamai:';
+  }
+
+  @override
+  String get flashSubtitle => 'Sutvarkyk savo korteles ir mokykis išmaniai';
+
+  @override
+  String get tasksAddNewButton => 'Pridėti naują užduotį';
+
+  @override
+  String get focusReset => 'Atstatyti';
+
+  @override
+  String backupLast(String when) {
+    return 'Paskutinė atsarginė kopija: $when';
+  }
+
+  @override
+  String get backupTitle => 'Sukurti mano duomenų atsarginę kopiją';
+
+  @override
+  String get backupDesc => 'Visko kopija. Slaptažodis neprivalomas.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Neprivaloma. Palikite tuščią, jei slaptažodžio nereikia, arba naudokite bent $count simbolius. Pamiršto slaptažodžio atkurti neįmanoma.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Planuoju dieną su Deep Focus — užduotys ir ramus susikaupimo laikmatis vienoje paprastoje programėlėje ✅\nIšbandykite nemokamai Google Play:';
+
+  @override
+  String get engageShareGoals =>
+      'Siekiu savo tikslų su Deep Focus — maži žingsniai, ramiai stebimi 🎯\nIšbandykite nemokamai Google Play:';
+
+  @override
+  String get engageShareSounds =>
+      'Susikaupiu su ramiais gamtos garsais Deep Focus — lietus, jūros bangos ir miško paukščiai 🌿\nIšbandykite nemokamai Google Play:';
+
+  @override
+  String get pairTitle => 'Kalbų pora';
+
+  @override
+  String get pairLearn => 'Mokausi';
+
+  @override
+  String get pairMine => 'Mano kalba';
+
+  @override
+  String get pairSwap => 'Sukeisti kalbas';
+
+  @override
+  String get sectionsMyWords => 'Mano žodžiai';
+
+  @override
+  String get sectionsBrowse => 'Skyriai';
+
+  @override
+  String get sectionsAll => 'Visi žodžiai';
+
+  @override
+  String get sectionsAsCards => 'Rodyti kaip korteles';
+
+  @override
+  String get sectionsAsList => 'Rodyti kaip sąrašą';
+
+  @override
+  String get sectionsNew => 'Naujas skyrius';
+
+  @override
+  String get sectionsName => 'Skyriaus pavadinimas';
+
+  @override
+  String get sectionsHidden => 'Paslėpti skyriai';
+
+  @override
+  String get sectionsHide => 'Slėpti';
+
+  @override
+  String get sectionsRename => 'Pervadinti';
+
+  @override
+  String get sectionsMerge => 'Sujungti su…';
+
+  @override
+  String get sectionsMove => 'Perkelti į skyrių';
+
+  @override
+  String get sectionsStudyThis => 'Mokytis šio skyriaus';
+
+  @override
+  String get sectionsStudyAll => 'Mokytis visko';
+
+  @override
+  String get sectionsEmpty => 'Čia dar nieko nėra';
+
+  @override
+  String get sectionsShowStats => 'Rodyti statistiką viršuje';
+
+  @override
+  String get moduleReading => 'Skaitymo studija';
+
+  @override
+  String get readingEmpty =>
+      'Įklijuokite tekstą arba importuokite failą, kad pratintumėtės skaityti ir klausyti.';
+
+  @override
+  String get readingAddText => 'Pridėti tekstą';
+
+  @override
+  String get readingPasteHint => 'Įklijuokite arba įveskite tekstą čia';
+
+  @override
+  String get readingCleanText => 'Išvalyti tekstą';
+
+  @override
+  String get readingTitleHint => 'Pavadinimas (neprivaloma)';
+
+  @override
+  String get readingImportFile => 'Importuoti failą';
+
+  @override
+  String readingFormats(String formats) {
+    return 'Palaikomi failai: $formats';
+  }
+
+  @override
+  String get readingSaveRead => 'Išsaugoti ir skaityti';
+
+  @override
+  String get readingDeleteText => 'Ištrinti šį tekstą?';
+
+  @override
+  String get readingProblemEncrypted => 'Šis PDF apsaugotas, todėl jo perskaityti neįmanoma.';
+
+  @override
+  String get readingProblemTooLarge =>
+      'Šis failas per didelis, kad jį būtų galima atidaryti (riba 40 MB).';
+
+  @override
+  String get readingTruncated => 'Tekstas buvo labai ilgas, todėl išsaugota tik pirmoji dalis.';
+
+  @override
+  String get readingModeWord => 'Žodis';
+
+  @override
+  String get readingModePhrase => 'Frazė';
+
+  @override
+  String get readingModeSentence => 'Sakinys';
+
+  @override
+  String get readingModeParagraph => 'Pastraipa';
+
+  @override
+  String readingTimeLeft(String time) {
+    return 'Liko $time';
+  }
+
+  @override
+  String get readingPracticeTitle => 'Pratimas';
+
+  @override
+  String get readingRamp => 'Palaipsniui greitėti';
+
+  @override
+  String get readingBookmarks => 'Žymės';
+
+  @override
+  String get readingChapters => 'Skyriai';
+
+  @override
+  String get readingAutoScroll => 'Sekti skaitymą';
+
+  @override
+  String get readingFocusDim => 'Pritemdyti likusį tekstą';
+
+  @override
+  String get readingStyleTitle => 'Teksto stilius';
+
+  @override
+  String get readingFont => 'Šriftas';
+
+  @override
+  String get readingAuto => 'Automatinis';
+
+  @override
+  String get readingFontSerif => 'Su užraitais';
+
+  @override
+  String get readingFontSans => 'Be užraitų';
+
+  @override
+  String get readingSize => 'Dydis';
+
+  @override
+  String get readingWeight => 'Storis';
+
+  @override
+  String get readingLineSpacing => 'Eilučių tarpai';
+
+  @override
+  String get readingLetterSpacing => 'Raidžių tarpai';
+
+  @override
+  String get readingWordSpacing => 'Žodžių tarpai';
+
+  @override
+  String get readingMargins => 'Šoninės paraštės';
+
+  @override
+  String get readingAlign => 'Lygiavimas';
+
+  @override
+  String get readingAlignCenter => 'Centruota';
+
+  @override
+  String get readingAlignJustify => 'Abipusė';
+
+  @override
+  String get readingPageColor => 'Puslapio spalva';
+
+  @override
+  String get readingTextColor => 'Teksto spalva';
+
+  @override
+  String get readingHighlight => 'Paryškinimas';
+
+  @override
+  String get readingCustomTint => 'Savas šviesus atspalvis';
+
+  @override
+  String get readingContrastWarn => 'Šią spalvą šiame puslapyje būtų sunku skaityti.';
+
+  @override
+  String get readingDuck => 'Pritildyti gamtos garsus kalbant';
+
+  @override
+  String get readingSlowListen => 'Klausyti lėtai';
+
+  @override
+  String get readingSaveCard => 'Išsaugoti kaip kortelę';
 }

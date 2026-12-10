@@ -22,9 +22,6 @@ class AppLocalizationsTr extends AppLocalizations {
   String get navFocus => 'Odak';
 
   @override
-  String get navCalendar => 'Takvim';
-
-  @override
   String get navSpaces => 'Alanlar';
 
   @override
@@ -405,9 +402,6 @@ class AppLocalizationsTr extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Döngü $current / $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Molayı atla';
 
   @override
   String get focusStartBreak => 'Molayı başlat';
@@ -1734,12 +1728,6 @@ class AppLocalizationsTr extends AppLocalizations {
       'Verilerin yalnızca bu cihazda, şifreli olarak saklanır. Hesap yok, analiz yok, takip yok.';
 
   @override
-  String get backupTitle => 'Verilerimi yedekle';
-
-  @override
-  String get backupDesc => 'Her şeyin bir kopyası. Parola isteğe bağlıdır.';
-
-  @override
   String get settingsRestore => 'Yedekten geri yükle';
 
   @override
@@ -1770,11 +1758,6 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Parolayı onayla';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'İsteğe bağlı. Parolasız için boş bırakın veya en az $count karakter kullanın. Kaybolan parola geri alınamaz.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Parolalar eşleşmiyor';
@@ -2291,11 +2274,6 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count bekliyor';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count yeni';
   }
 
   @override
@@ -3264,12 +3242,6 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'Uygulama dili';
-
-  @override
-  String get speechFrontLanguage => 'Ön yüz dili';
-
-  @override
-  String get speechBackLanguage => 'Arka yüz dili';
 
   @override
   String get speechRepeat => 'Her okumayı tekrarla';
@@ -4315,7 +4287,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Pomodoro, geri sayım ya da serbest süreyi seç ve Başlat\'a bas; molalar otomatik gelebilir. Ayarlar\'da bitiş sesini seçebilir, odaklanırken Rahatsız Etmeyin\'i açabilir ve doğa seslerini her oturumla çalabilirsin.';
+      'Pomodoro, geri sayım ya da serbest süreyi seç ve Başlat\'a bas; molalar otomatik gelebilir. Odak ekranında oturum planının altında bitiş sesini ve her oturumun doğa seslerini seçebilirsin. Odaklanırken Rahatsız Etmeyin\'i Ayarlar\'dan açabilirsin.';
 
   @override
   String get faqSoundsQ => 'Doğa seslerini karıştırabilir miyim?';
@@ -4911,20 +4883,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get focusCalmPacingHint => 'Yalnızca tam dakikalar ve halka, tıklayan saniyeler yok';
 
   @override
-  String get focusFlipHint => 'Başlamak için telefonu ters çevir';
-
-  @override
   String get focusImmersive => 'Sürükleyici mod';
-
-  @override
-  String get focusImmersiveBlack => 'Saf siyah (pil tasarrufu)';
-
-  @override
-  String get focusFlipToFocus => 'Çevir ve odaklan';
-
-  @override
-  String get focusFlipToFocusHint =>
-      'Sürükleyici modda: ters çevirmek başlatır, kaldırmak duraklatır';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5088,4 +5047,431 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Altın';
+
+  @override
+  String get gameSentenceTitle => 'Cümleyi tamamla';
+
+  @override
+  String get gameNeedSentences =>
+      'Bu oyunu oynamak için örneğinde kelimenin geçtiği en az 4 kart ekle.';
+
+  @override
+  String get gameStatsTitle => 'Oyunlar';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count tur',
+      one: '1 tur',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Oyunlar nedir?';
+
+  @override
+  String get faqGamesA =>
+      'Altı oyun, tekrar takvimine dokunmadan bir desteyi çalıştırır. Günlük tur tüm destelerin en zor kartlarını karıştırır. Madalyalar en iyi skorunu gösterir: bronz %60, gümüş %80, altın %95.';
+
+  @override
+  String get inviteFriendTitle => 'Arkadaşını davet et';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" oyununda $total sorudan $right doğru yaptım. Beni geçebilir misin?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Günlük tur hazır';
+
+  @override
+  String get notifDailyRoundBody => 'Kısa bir oyun kelimelerini taze tutar.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Günlük tur hatırlatıcısı';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Günde bir kez, yalnızca 4 kart oynanabilir olduğunda. Varsayılan olarak kapalı.';
+
+  @override
+  String get packTopicHome => 'Ev';
+
+  @override
+  String get packTopicLife => 'Yaşam';
+
+  @override
+  String get packTopicStudy => 'Eğitim';
+
+  @override
+  String get packTopicWorld => 'Dünya';
+
+  @override
+  String get packTopicStudyWork => 'Eğitim ve iş';
+
+  @override
+  String get packTopicDailyLife => 'Günlük yaşam';
+
+  @override
+  String get packTopicBasics => 'Temel bilgiler';
+
+  @override
+  String get packTopicAdvanced => 'İleri konular';
+
+  @override
+  String get packTopicTravel => 'Seyahat';
+
+  @override
+  String get packTopicWork => 'İş';
+
+  @override
+  String get packTopicHealth => 'Sağlık';
+
+  @override
+  String get packTopicCareerTravel => 'Kariyer ve seyahat';
+
+  @override
+  String get packTopicSocietyTech => 'Toplum ve teknoloji';
+
+  @override
+  String get packTopicFoodDrink => 'Yiyecek ve içecek';
+
+  @override
+  String get notifBriefTitle => 'Günün';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Bugünkü görevler: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Tekrar kartları: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Sonraki namaz: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Sabah özeti';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Bugünkü görevler, tekrar kartları ve sonraki namaz tek bildirimde';
+
+  @override
+  String get settingsMorningBriefTime => 'Özet saati';
+
+  @override
+  String get reviewTrickyWord => 'Zor kelime';
+
+  @override
+  String get reviewCalmVisuals => 'Göz konforu';
+
+  @override
+  String get reviewTravelMode => 'Seyahat modu';
+
+  @override
+  String get engagePromptTitle => 'Deep Focus işine yarıyor mu?';
+
+  @override
+  String get engagePromptBody =>
+      'Çalışmanıza yardımcı oluyorsa, kısa bir puan ya da bir arkadaşınla paylaşmak bizim için çok değerli.';
+
+  @override
+  String get engageRate => 'Uygulamayı puanla';
+
+  @override
+  String get engageDone => 'Bir daha sorma';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Deep Focus’ta az önce $minutes dakikalık dikkat dağıtmayan bir odak oturumunu tamamladım 🎯\nÇevrimdışı çalışma zamanlayıcısı, akıllı kartlar ve günlük planlayıcı:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Deep Focus ile daha akıllı çalışıyorum — çevrimdışı Pomodoro zamanlayıcısı, akıllı kartlar ve görevler tek sakin uygulamada 📚✨\nGoogle Play’de ücretsiz deneyin:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Deep Focus’ta $days günlük çalışma serisine ulaştım 📚✨\nOdak alışkanlığını ücretsiz oluştur:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Deep Focus ile hazırladığım çalışma notlarını paylaşıyorum 📖💡\nGoogle Play’den ücretsiz indir, çevrimdışı daha akıllı çalış:';
+
+  @override
+  String get engageShareChallenge =>
+      'Bugünün çalışma meydan okuması: kaç dakika odaklanabilirsin? ⏱️🚀\nDeep Focus’ta bana katıl (ücretsiz çevrimdışı zamanlayıcı ve kartlar):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Deep Focus’ta “$badge” rozetini kazandım 🏅\nOdak alışkanlığını ücretsiz oluştur:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days günlük çalışma serisi!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 saat odak';
+
+  @override
+  String get engageBadgeCards => '100 kart tekrarlandı';
+
+  @override
+  String get engageInviteStudy => 'Bir arkadaşını birlikte çalışmaya davet et';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Bu hafta Deep Focus ile $time odaklandım 📚✨\nOdak alışkanlığını ücretsiz oluştur:';
+  }
+
+  @override
+  String get flashSubtitle => 'Kartlarını düzenle ve akıllıca öğren';
+
+  @override
+  String get tasksAddNewButton => 'Yeni görev ekle';
+
+  @override
+  String get focusReset => 'Sıfırla';
+
+  @override
+  String backupLast(String when) {
+    return 'Son yedek: $when';
+  }
+
+  @override
+  String get backupTitle => 'Verilerimi yedekle';
+
+  @override
+  String get backupDesc => 'Her şeyin bir kopyası. Parola isteğe bağlıdır.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'İsteğe bağlı. Parolasız için boş bırakın veya en az $count karakter kullanın. Kaybolan parola geri alınamaz.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Günümü Deep Focus ile planlıyorum — görevler ve sakin bir odak zamanlayıcısı tek bir basit uygulamada ✅\nGoogle Play’de ücretsiz deneyin:';
+
+  @override
+  String get engageShareGoals =>
+      'Deep Focus ile hedeflerime ilerliyorum — küçük adımlar, sakin takip 🎯\nGoogle Play’de ücretsiz deneyin:';
+
+  @override
+  String get engageShareSounds =>
+      'Deep Focus’ta sakin doğa sesleriyle odaklanıyorum — yağmur, deniz dalgaları ve orman kuşları 🌿\nGoogle Play’de ücretsiz deneyin:';
+
+  @override
+  String get pairTitle => 'Dil çifti';
+
+  @override
+  String get pairLearn => 'Öğreniyorum';
+
+  @override
+  String get pairMine => 'Dilim';
+
+  @override
+  String get pairSwap => 'Dilleri değiştir';
+
+  @override
+  String get sectionsMyWords => 'Kelimelerim';
+
+  @override
+  String get sectionsBrowse => 'Bölümler';
+
+  @override
+  String get sectionsAll => 'Tüm kelimeler';
+
+  @override
+  String get sectionsAsCards => 'Kart olarak göster';
+
+  @override
+  String get sectionsAsList => 'Liste olarak göster';
+
+  @override
+  String get sectionsNew => 'Yeni bölüm';
+
+  @override
+  String get sectionsName => 'Bölüm adı';
+
+  @override
+  String get sectionsHidden => 'Gizli bölümler';
+
+  @override
+  String get sectionsHide => 'Gizle';
+
+  @override
+  String get sectionsRename => 'Yeniden adlandır';
+
+  @override
+  String get sectionsMerge => 'Şununla birleştir…';
+
+  @override
+  String get sectionsMove => 'Bölüme taşı';
+
+  @override
+  String get sectionsStudyThis => 'Bu bölümü çalış';
+
+  @override
+  String get sectionsStudyAll => 'Hepsini çalış';
+
+  @override
+  String get sectionsEmpty => 'Burada henüz bir şey yok';
+
+  @override
+  String get sectionsShowStats => 'İstatistikleri üstte göster';
+
+  @override
+  String get moduleReading => 'Okuma Stüdyosu';
+
+  @override
+  String get readingEmpty =>
+      'Okuma ve dinleme çalışmak için bir metin yapıştırın veya dosya içe aktarın.';
+
+  @override
+  String get readingAddText => 'Metin ekle';
+
+  @override
+  String get readingPasteHint => 'Metninizi buraya yapıştırın veya yazın';
+
+  @override
+  String get readingCleanText => 'Metni temizle';
+
+  @override
+  String get readingTitleHint => 'Başlık (isteğe bağlı)';
+
+  @override
+  String get readingImportFile => 'Dosya içe aktar';
+
+  @override
+  String readingFormats(String formats) {
+    return 'Desteklenen dosyalar: $formats';
+  }
+
+  @override
+  String get readingSaveRead => 'Kaydet ve oku';
+
+  @override
+  String get readingDeleteText => 'Bu metin silinsin mi?';
+
+  @override
+  String get readingProblemEncrypted => 'Bu PDF korumalı olduğu için okunamıyor.';
+
+  @override
+  String get readingProblemTooLarge => 'Bu dosya açılamayacak kadar büyük (sınır 40 MB).';
+
+  @override
+  String get readingTruncated => 'Metin çok uzundu, bu yüzden yalnızca ilk bölümü saklandı.';
+
+  @override
+  String get readingModeWord => 'Sözcük';
+
+  @override
+  String get readingModePhrase => 'İfade';
+
+  @override
+  String get readingModeSentence => 'Cümle';
+
+  @override
+  String get readingModeParagraph => 'Paragraf';
+
+  @override
+  String readingTimeLeft(String time) {
+    return '$time kaldı';
+  }
+
+  @override
+  String get readingPracticeTitle => 'Alıştırma';
+
+  @override
+  String get readingRamp => 'Kademeli hızlanma';
+
+  @override
+  String get readingBookmarks => 'Yer imleri';
+
+  @override
+  String get readingChapters => 'Bölümler';
+
+  @override
+  String get readingAutoScroll => 'Okumayı takip et';
+
+  @override
+  String get readingFocusDim => 'Metnin geri kalanını soluklaştır';
+
+  @override
+  String get readingStyleTitle => 'Metin stili';
+
+  @override
+  String get readingFont => 'Yazı tipi';
+
+  @override
+  String get readingAuto => 'Otomatik';
+
+  @override
+  String get readingFontSerif => 'Tırnaklı';
+
+  @override
+  String get readingFontSans => 'Tırnaksız';
+
+  @override
+  String get readingSize => 'Boyut';
+
+  @override
+  String get readingWeight => 'Kalınlık';
+
+  @override
+  String get readingLineSpacing => 'Satır aralığı';
+
+  @override
+  String get readingLetterSpacing => 'Harf aralığı';
+
+  @override
+  String get readingWordSpacing => 'Sözcük aralığı';
+
+  @override
+  String get readingMargins => 'Yan boşluklar';
+
+  @override
+  String get readingAlign => 'Hizalama';
+
+  @override
+  String get readingAlignCenter => 'Ortalı';
+
+  @override
+  String get readingAlignJustify => 'İki yana yaslı';
+
+  @override
+  String get readingPageColor => 'Sayfa rengi';
+
+  @override
+  String get readingTextColor => 'Metin rengi';
+
+  @override
+  String get readingHighlight => 'Vurgu';
+
+  @override
+  String get readingCustomTint => 'Kendi açık tonunuz';
+
+  @override
+  String get readingContrastWarn => 'Bu renk bu sayfada zor okunur.';
+
+  @override
+  String get readingDuck => 'Konuşurken doğa seslerini kıs';
+
+  @override
+  String get readingSlowListen => 'Yavaş dinle';
+
+  @override
+  String get readingSaveCard => 'Kart olarak kaydet';
 }

@@ -22,9 +22,6 @@ class AppLocalizationsIs extends AppLocalizations {
   String get navFocus => 'Einbeiting';
 
   @override
-  String get navCalendar => 'Dagatal';
-
-  @override
   String get navSpaces => 'Svæði';
 
   @override
@@ -406,9 +403,6 @@ class AppLocalizationsIs extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Lota $current af $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Sleppa hléi';
 
   @override
   String get focusStartBreak => 'Hefja hlé';
@@ -1757,12 +1751,6 @@ class AppLocalizationsIs extends AppLocalizations {
       'Gögnin þín eru aðeins geymd á þessu tæki og eru dulkóðuð. Enginn reikningur, engin greining og engin rakning.';
 
   @override
-  String get backupTitle => 'Taka öryggisafrit af gögnunum mínum';
-
-  @override
-  String get backupDesc => 'Afrit af öllu. Lykilorð er valfrjálst.';
-
-  @override
   String get settingsRestore => 'Endurheimta úr afriti';
 
   @override
@@ -1793,11 +1781,6 @@ class AppLocalizationsIs extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Staðfesta lykilorð';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Valfrjálst. Skildu eftir autt fyrir ekkert lykilorð eða notaðu að minnsta kosti $count stafi. Týnt lykilorð er ekki hægt að endurheimta.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Lykilorðin passa ekki saman';
@@ -2313,11 +2296,6 @@ class AppLocalizationsIs extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count á gjalddaga';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count ný';
   }
 
   @override
@@ -3286,12 +3264,6 @@ class AppLocalizationsIs extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'Tungumál forrits';
-
-  @override
-  String get speechFrontLanguage => 'Tungumál framhliðar';
-
-  @override
-  String get speechBackLanguage => 'Tungumál bakhliðar';
 
   @override
   String get speechRepeat => 'Endurtaka hvern lestur';
@@ -4337,7 +4309,7 @@ class AppLocalizationsIs extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Veldu Pomodoro, niðurtalningu eða opinn tíma og ýttu á Byrja; hlé geta fylgt sjálfkrafa. Í Stillingum geturðu valið lokahljóð, kveikt á Ónáðið ekki meðan einbeitt er og spilað náttúruhljóðin með hverri lotu.';
+      'Veldu Pomodoro, niðurtalningu eða opinn tíma og ýttu á Byrja; hlé geta fylgt sjálfkrafa. Á fókusskjánum, undir lotuáætluninni, velurðu lokahljóðið og náttúruhljóð hverrar lotu. Kveiktu á Ónáðið ekki meðan einbeitt er í Stillingum.';
 
   @override
   String get faqSoundsQ => 'Get ég blandað náttúruhljóðum?';
@@ -4933,20 +4905,7 @@ class AppLocalizationsIs extends AppLocalizations {
   String get focusCalmPacingHint => 'Aðeins heilar mínútur og hringurinn, engar tifandi sekúndur';
 
   @override
-  String get focusFlipHint => 'Snúðu símanum á hvolf til að byrja';
-
-  @override
   String get focusImmersive => 'Niðurdýfingarhamur';
-
-  @override
-  String get focusImmersiveBlack => 'Hreint svart (sparar rafhlöðu)';
-
-  @override
-  String get focusFlipToFocus => 'Snúa til að einbeita sér';
-
-  @override
-  String get focusFlipToFocusHint =>
-      'Í niðurdýfingarham: á hvolf byrjar, að taka hann upp gerir hlé';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5110,4 +5069,430 @@ class AppLocalizationsIs extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Gull';
+
+  @override
+  String get gameSentenceTitle => 'Kláraðu setninguna';
+
+  @override
+  String get gameNeedSentences =>
+      'Bættu við að minnsta kosti 4 spjöldum þar sem dæmið inniheldur orðið til að spila þennan leik.';
+
+  @override
+  String get gameStatsTitle => 'Leikir';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count umferðir',
+      one: '$count umferð',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Hvað eru leikirnir?';
+
+  @override
+  String get faqGamesA =>
+      'Sex leikir æfa bunka án þess að snerta upprifjunaráætlunina þína. Dagsumferðin blandar erfiðustu spjöldum allra bunka. Verðlaunapeningar sýna besta árangurinn: brons 60%, silfur 80%, gull 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Bjóddu vini';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Ég fékk $right af $total í \"$game\". Getur þú unnið mig?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Dagsumferðin er tilbúin';
+
+  @override
+  String get notifDailyRoundBody => 'Stuttur leikur heldur orðunum þínum ferskum.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Áminning um dagsumferð';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Einu sinni á dag, aðeins þegar hægt er að spila með 4 spjöldum. Slökkt sjálfgefið.';
+
+  @override
+  String get packTopicHome => 'Heimili';
+
+  @override
+  String get packTopicLife => 'Líf';
+
+  @override
+  String get packTopicStudy => 'Nám';
+
+  @override
+  String get packTopicWorld => 'Heimurinn';
+
+  @override
+  String get packTopicStudyWork => 'Nám og vinna';
+
+  @override
+  String get packTopicDailyLife => 'Daglegt líf';
+
+  @override
+  String get packTopicBasics => 'Grunnatriði';
+
+  @override
+  String get packTopicAdvanced => 'Framhaldsefni';
+
+  @override
+  String get packTopicTravel => 'Ferðalög';
+
+  @override
+  String get packTopicWork => 'Vinna';
+
+  @override
+  String get packTopicHealth => 'Heilsa';
+
+  @override
+  String get packTopicCareerTravel => 'Starfsferill og ferðalög';
+
+  @override
+  String get packTopicSocietyTech => 'Samfélag og tækni';
+
+  @override
+  String get packTopicFoodDrink => 'Matur og drykkur';
+
+  @override
+  String get notifBriefTitle => 'Dagurinn þinn';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Verkefni í dag: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Spjöld til upprifjunar: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Næsta bæn: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Morgunyfirlit';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Verkefni dagsins, spjöld til upprifjunar og næsta bæn í einni tilkynningu';
+
+  @override
+  String get settingsMorningBriefTime => 'Tími yfirlits';
+
+  @override
+  String get reviewTrickyWord => 'Erfitt orð';
+
+  @override
+  String get reviewCalmVisuals => 'Sjónræn þægindi';
+
+  @override
+  String get reviewTravelMode => 'Ferðastilling';
+
+  @override
+  String get engagePromptTitle => 'Hjálpar Deep Focus þér?';
+
+  @override
+  String get engagePromptBody =>
+      'Ef það hjálpar þér að læra skiptir fljótleg einkunn eða deiling með vini miklu máli.';
+
+  @override
+  String get engageRate => 'Gefa appinu einkunn';
+
+  @override
+  String get engageDone => 'Ekki spyrja aftur';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Var að ljúka $minutes mínútna einbeitingarlotu án truflana í Deep Focus 🎯\nNámstímamælir, snjöll minniskort og dagskipuleggjari án nettengingar:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Ég læri snjallara með Deep Focus — Pomodoro-tímamælir án nets, snjöll minniskort og verkefni í einu rólegu appi 📚✨\nProfaðu frítt á Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Náði $days daga námsröð í Deep Focus 📚✨\nByggðu upp einbeitingarvenjuna ókeypis:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Deili námsglósum sem ég gerði í Deep Focus 📖💡\nSæktu ókeypis á Google Play og lærðu snjallara án nets:';
+
+  @override
+  String get engageShareChallenge =>
+      'Námsáskorun dagsins: hversu margar mínútur nærðu að einbeita þér? ⏱️🚀\nVertu með mér í Deep Focus (ókeypis tímamælir og minniskort án nets):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Vann „$badge“-merkið í Deep Focus 🏅\nByggðu upp einbeitingarvenjuna ókeypis:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days daga námsröð!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 klst. einbeiting';
+
+  @override
+  String get engageBadgeCards => '100 spjöld yfirfarin';
+
+  @override
+  String get engageInviteStudy => 'Bjóddu vini að læra með þér';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Í þessari viku einbeitti ég mér í $time með Deep Focus 📚✨\nByggðu upp einbeitingarvenju frítt:';
+  }
+
+  @override
+  String get flashSubtitle => 'Skipuleggðu spilin þín og lærðu á snjallan hátt';
+
+  @override
+  String get tasksAddNewButton => 'Bæta við nýju verkefni';
+
+  @override
+  String get focusReset => 'Endurstilla';
+
+  @override
+  String backupLast(String when) {
+    return 'Síðasta afritun: $when';
+  }
+
+  @override
+  String get backupTitle => 'Taka öryggisafrit af gögnunum mínum';
+
+  @override
+  String get backupDesc => 'Afrit af öllu. Lykilorð er valfrjálst.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Valfrjálst. Skildu eftir autt fyrir ekkert lykilorð eða notaðu að minnsta kosti $count stafi. Týnt lykilorð er ekki hægt að endurheimta.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Ég skipulegg daginn með Deep Focus — verkefni og rólegur einbeitingartímamælir í einu einföldu appi ✅\nProfaðu frítt á Google Play:';
+
+  @override
+  String get engageShareGoals =>
+      'Ég vinn að markmiðum mínum með Deep Focus — lítil skref, fylgst með í ró 🎯\nProfaðu frítt á Google Play:';
+
+  @override
+  String get engageShareSounds =>
+      'Ég einbeiti mér með rólegum náttúruhljóðum í Deep Focus — rigning, sjávaröldur og skógarfuglar 🌿\nProfaðu frítt á Google Play:';
+
+  @override
+  String get pairTitle => 'Tungumálapar';
+
+  @override
+  String get pairLearn => 'Ég er að læra';
+
+  @override
+  String get pairMine => 'Mitt tungumál';
+
+  @override
+  String get pairSwap => 'Skipta um tungumál';
+
+  @override
+  String get sectionsMyWords => 'Orðin mín';
+
+  @override
+  String get sectionsBrowse => 'Kaflar';
+
+  @override
+  String get sectionsAll => 'Öll orð';
+
+  @override
+  String get sectionsAsCards => 'Sýna sem spjöld';
+
+  @override
+  String get sectionsAsList => 'Sýna sem lista';
+
+  @override
+  String get sectionsNew => 'Nýr kafli';
+
+  @override
+  String get sectionsName => 'Heiti kafla';
+
+  @override
+  String get sectionsHidden => 'Faldir kaflar';
+
+  @override
+  String get sectionsHide => 'Fela';
+
+  @override
+  String get sectionsRename => 'Endurnefna';
+
+  @override
+  String get sectionsMerge => 'Sameina við…';
+
+  @override
+  String get sectionsMove => 'Færa í kafla';
+
+  @override
+  String get sectionsStudyThis => 'Læra þennan kafla';
+
+  @override
+  String get sectionsStudyAll => 'Læra allt';
+
+  @override
+  String get sectionsEmpty => 'Ekkert hér ennþá';
+
+  @override
+  String get sectionsShowStats => 'Sýna tölfræði efst';
+
+  @override
+  String get moduleReading => 'Lestrarstofa';
+
+  @override
+  String get readingEmpty => 'Límdu inn texta eða fluttu inn skrá til að æfa lestur og hlustun.';
+
+  @override
+  String get readingAddText => 'Bæta við texta';
+
+  @override
+  String get readingPasteHint => 'Límdu eða skrifaðu textann þinn hér';
+
+  @override
+  String get readingCleanText => 'Hreinsa texta';
+
+  @override
+  String get readingTitleHint => 'Titill (valfrjálst)';
+
+  @override
+  String get readingImportFile => 'Flytja inn skrá';
+
+  @override
+  String readingFormats(String formats) {
+    return 'Studdar skrár: $formats';
+  }
+
+  @override
+  String get readingSaveRead => 'Vista og lesa';
+
+  @override
+  String get readingDeleteText => 'Eyða þessum texta?';
+
+  @override
+  String get readingProblemEncrypted => 'Þetta PDF er varið og ekki hægt að lesa það.';
+
+  @override
+  String get readingProblemTooLarge => 'Þessi skrá er of stór til að opna (hámark 40 MB).';
+
+  @override
+  String get readingTruncated => 'Textinn var mjög langur, svo aðeins fyrsti hlutinn var geymdur.';
+
+  @override
+  String get readingModeWord => 'Orð';
+
+  @override
+  String get readingModePhrase => 'Orðasamband';
+
+  @override
+  String get readingModeSentence => 'Setning';
+
+  @override
+  String get readingModeParagraph => 'Málsgrein';
+
+  @override
+  String readingTimeLeft(String time) {
+    return '$time eftir';
+  }
+
+  @override
+  String get readingPracticeTitle => 'Æfing';
+
+  @override
+  String get readingRamp => 'Smám saman hraðari';
+
+  @override
+  String get readingBookmarks => 'Bókamerki';
+
+  @override
+  String get readingChapters => 'Kaflar';
+
+  @override
+  String get readingAutoScroll => 'Fylgja lestrinum';
+
+  @override
+  String get readingFocusDim => 'Dempa restina af textanum';
+
+  @override
+  String get readingStyleTitle => 'Textastíll';
+
+  @override
+  String get readingFont => 'Letur';
+
+  @override
+  String get readingAuto => 'Sjálfvirkt';
+
+  @override
+  String get readingFontSerif => 'Með kólfum';
+
+  @override
+  String get readingFontSans => 'Án kólfa';
+
+  @override
+  String get readingSize => 'Stærð';
+
+  @override
+  String get readingWeight => 'Þykkt';
+
+  @override
+  String get readingLineSpacing => 'Línubil';
+
+  @override
+  String get readingLetterSpacing => 'Stafabil';
+
+  @override
+  String get readingWordSpacing => 'Orðabil';
+
+  @override
+  String get readingMargins => 'Hliðarspássíur';
+
+  @override
+  String get readingAlign => 'Röðun';
+
+  @override
+  String get readingAlignCenter => 'Miðjað';
+
+  @override
+  String get readingAlignJustify => 'Jafnað';
+
+  @override
+  String get readingPageColor => 'Litur síðu';
+
+  @override
+  String get readingTextColor => 'Litur texta';
+
+  @override
+  String get readingHighlight => 'Áhersla';
+
+  @override
+  String get readingCustomTint => 'Eigin ljós litur';
+
+  @override
+  String get readingContrastWarn => 'Þennan lit yrði erfitt að lesa á þessari síðu.';
+
+  @override
+  String get readingDuck => 'Lækka náttúruhljóð meðan talað er';
+
+  @override
+  String get readingSlowListen => 'Hlusta hægt';
+
+  @override
+  String get readingSaveCard => 'Vista sem spjald';
 }

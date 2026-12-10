@@ -22,9 +22,6 @@ class AppLocalizationsRo extends AppLocalizations {
   String get navFocus => 'Concentrare';
 
   @override
-  String get navCalendar => 'Calendar';
-
-  @override
   String get navSpaces => 'Spații';
 
   @override
@@ -408,9 +405,6 @@ class AppLocalizationsRo extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Runda $current din $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Omite pauza';
 
   @override
   String get focusStartBreak => 'Începe pauza';
@@ -1785,12 +1779,6 @@ class AppLocalizationsRo extends AppLocalizations {
       'Datele tale sunt stocate doar pe acest dispozitiv și sunt criptate. Fără cont, fără statistici de utilizare și fără urmărire.';
 
   @override
-  String get backupTitle => 'Fă o copie de rezervă a datelor mele';
-
-  @override
-  String get backupDesc => 'O copie a tuturor datelor. Parola este opțională.';
-
-  @override
   String get settingsRestore => 'Restabilește din copia de rezervă';
 
   @override
@@ -1821,11 +1809,6 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Confirmă parola';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Opțional. Lasă gol pentru fără parolă sau folosește cel puțin $count caractere. O parolă pierdută nu poate fi recuperată.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Parolele nu se potrivesc';
@@ -2353,11 +2336,6 @@ class AppLocalizationsRo extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count de recapitulat';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count noi';
   }
 
   @override
@@ -3340,12 +3318,6 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'Limba aplicației';
-
-  @override
-  String get speechFrontLanguage => 'Limba feței';
-
-  @override
-  String get speechBackLanguage => 'Limba versoului';
 
   @override
   String get speechRepeat => 'Repetă fiecare citire';
@@ -4401,7 +4373,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Alege Pomodoro, cronometru invers sau timp liber și apasă Pornește; pauzele pot urma automat. În Setări poți alege sunetul de final, poți activa Nu deranja în timpul concentrării și poți reda sunetele din natură la fiecare sesiune.';
+      'Alege Pomodoro, cronometru invers sau timp liber și apasă Pornește; pauzele pot urma automat. Pe ecranul de concentrare, sub planul sesiunilor, alegi sunetul de final și sunetele din natură pentru fiecare sesiune. Activezi Nu deranja în timpul concentrării din Setări.';
 
   @override
   String get faqSoundsQ => 'Pot combina sunete din natură?';
@@ -5003,20 +4975,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get focusCalmPacingHint => 'Doar minute întregi și cercul, fără secunde care ticăie';
 
   @override
-  String get focusFlipHint => 'Întoarce telefonul cu ecranul în jos ca să începi';
-
-  @override
   String get focusImmersive => 'Mod imersiv';
-
-  @override
-  String get focusImmersiveBlack => 'Negru pur (economisește bateria)';
-
-  @override
-  String get focusFlipToFocus => 'Întoarce pentru concentrare';
-
-  @override
-  String get focusFlipToFocusHint =>
-      'În modul imersiv: cu ecranul în jos pornește, ridicarea telefonului pune pe pauză';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5180,4 +5139,432 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Aur';
+
+  @override
+  String get gameSentenceTitle => 'Completează propoziția';
+
+  @override
+  String get gameNeedSentences =>
+      'Adaugă cel puțin 4 cartonașe al căror exemplu conține cuvântul pentru a juca acest joc.';
+
+  @override
+  String get gameStatsTitle => 'Jocuri';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count runde',
+      one: '1 rundă',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Ce sunt jocurile?';
+
+  @override
+  String get faqGamesA =>
+      'Șase jocuri exersează un pachet fără să atingă programul tău de recapitulare. Runda zilnică amestecă cele mai grele cartonașe din toate pachetele. Medaliile arată cel mai bun scor: bronz 60%, argint 80%, aur 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Invită un prieten';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Am făcut $right din $total la \"$game\". Mă poți întrece?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Runda zilnică este gata';
+
+  @override
+  String get notifDailyRoundBody => 'Un joc scurt îți păstrează cuvintele proaspete.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Memento pentru runda zilnică';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'O dată pe zi, doar când sunt 4 cartonașe de jucat. Dezactivat implicit.';
+
+  @override
+  String get packTopicHome => 'Casă';
+
+  @override
+  String get packTopicLife => 'Viață';
+
+  @override
+  String get packTopicStudy => 'Studiu';
+
+  @override
+  String get packTopicWorld => 'Lume';
+
+  @override
+  String get packTopicStudyWork => 'Studiu și muncă';
+
+  @override
+  String get packTopicDailyLife => 'Viața de zi cu zi';
+
+  @override
+  String get packTopicBasics => 'Noțiuni de bază';
+
+  @override
+  String get packTopicAdvanced => 'Subiecte avansate';
+
+  @override
+  String get packTopicTravel => 'Călătorii';
+
+  @override
+  String get packTopicWork => 'Muncă';
+
+  @override
+  String get packTopicHealth => 'Sănătate';
+
+  @override
+  String get packTopicCareerTravel => 'Carieră și călătorii';
+
+  @override
+  String get packTopicSocietyTech => 'Societate și tehnologie';
+
+  @override
+  String get packTopicFoodDrink => 'Mâncare și băutură';
+
+  @override
+  String get notifBriefTitle => 'Ziua ta';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Sarcini azi: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Cartonașe de repetat: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Următoarea rugăciune: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Rezumatul dimineții';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Sarcinile de azi, cartonașele de repetat și următoarea rugăciune într-o singură notificare';
+
+  @override
+  String get settingsMorningBriefTime => 'Ora rezumatului';
+
+  @override
+  String get reviewTrickyWord => 'Cuvânt dificil';
+
+  @override
+  String get reviewCalmVisuals => 'Confort vizual';
+
+  @override
+  String get reviewTravelMode => 'Mod călătorie';
+
+  @override
+  String get engagePromptTitle => 'Te ajută Deep Focus?';
+
+  @override
+  String get engagePromptBody =>
+      'Dacă te ajută la învățat, o notă rapidă sau o recomandare unui prieten înseamnă mult.';
+
+  @override
+  String get engageRate => 'Evaluează aplicația';
+
+  @override
+  String get engageDone => 'Nu mai întreba';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Tocmai am încheiat o sesiune de concentrare de $minutes minute, fără distrageri, în Deep Focus 🎯\nTemporizator de studiu, carduri inteligente și planificator, chiar și offline:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Învăț mai inteligent cu Deep Focus — temporizator Pomodoro offline, carduri inteligente și sarcini într-o singură aplicație liniștită 📚✨\nÎncearc-o gratuit pe Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Am ajuns la o serie de învățat de $days zile în Deep Focus 📚✨\nCreează-ți gratuit obiceiul de concentrare:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Îți împărtășesc notițele mele de studiu făcute cu Deep Focus 📖💡\nDescarcă gratuit din Google Play și învață mai inteligent offline:';
+
+  @override
+  String get engageShareChallenge =>
+      'Provocarea de studiu de azi: câte minute de concentrare poți face? ⏱️🚀\nAlătură-te mie în Deep Focus (temporizator și carduri gratuite, offline):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Am primit insigna „$badge” în Deep Focus 🏅\nCreează-ți gratuit obiceiul de concentrare:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return 'Serie de învățat de $days zile!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 ore de concentrare';
+
+  @override
+  String get engageBadgeCards => '100 de carduri repetate';
+
+  @override
+  String get engageInviteStudy => 'Invită un prieten să înveți împreună';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Săptămâna aceasta m-am concentrat $time cu Deep Focus 📚✨\nConstruiește-ți obiceiul de concentrare gratuit:';
+  }
+
+  @override
+  String get flashSubtitle => 'Organizează-ți cardurile și învață inteligent';
+
+  @override
+  String get tasksAddNewButton => 'Adaugă o sarcină nouă';
+
+  @override
+  String get focusReset => 'Resetează';
+
+  @override
+  String backupLast(String when) {
+    return 'Ultima copie de rezervă: $when';
+  }
+
+  @override
+  String get backupTitle => 'Fă o copie de rezervă a datelor mele';
+
+  @override
+  String get backupDesc => 'O copie a tuturor datelor. Parola este opțională.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Opțional. Lasă gol pentru fără parolă sau folosește cel puțin $count caractere. O parolă pierdută nu poate fi recuperată.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Îmi planific ziua cu Deep Focus — sarcini și un temporizator de concentrare liniștit într-o singură aplicație simplă ✅\nÎncearc-o gratuit pe Google Play:';
+
+  @override
+  String get engageShareGoals =>
+      'Mă apropii de obiectivele mele cu Deep Focus — pași mici, urmăriți cu calm 🎯\nÎncearc-o gratuit pe Google Play:';
+
+  @override
+  String get engageShareSounds =>
+      'Mă concentrez cu sunete liniștitoare ale naturii în Deep Focus — ploaie, valuri de mare și păsări din pădure 🌿\nÎncearc-o gratuit pe Google Play:';
+
+  @override
+  String get pairTitle => 'Pereche de limbi';
+
+  @override
+  String get pairLearn => 'Învăț';
+
+  @override
+  String get pairMine => 'Limba mea';
+
+  @override
+  String get pairSwap => 'Schimbă limbile';
+
+  @override
+  String get sectionsMyWords => 'Cuvintele mele';
+
+  @override
+  String get sectionsBrowse => 'Secțiuni';
+
+  @override
+  String get sectionsAll => 'Toate cuvintele';
+
+  @override
+  String get sectionsAsCards => 'Afișează ca fișe';
+
+  @override
+  String get sectionsAsList => 'Afișează ca listă';
+
+  @override
+  String get sectionsNew => 'Secțiune nouă';
+
+  @override
+  String get sectionsName => 'Numele secțiunii';
+
+  @override
+  String get sectionsHidden => 'Secțiuni ascunse';
+
+  @override
+  String get sectionsHide => 'Ascunde';
+
+  @override
+  String get sectionsRename => 'Redenumește';
+
+  @override
+  String get sectionsMerge => 'Îmbină cu…';
+
+  @override
+  String get sectionsMove => 'Mută în secțiune';
+
+  @override
+  String get sectionsStudyThis => 'Studiază această secțiune';
+
+  @override
+  String get sectionsStudyAll => 'Studiază tot';
+
+  @override
+  String get sectionsEmpty => 'Încă nu este nimic aici';
+
+  @override
+  String get sectionsShowStats => 'Afișează statisticile sus';
+
+  @override
+  String get moduleReading => 'Studio de citit';
+
+  @override
+  String get readingEmpty =>
+      'Lipește un text sau importă un fișier pentru a exersa citirea și ascultarea.';
+
+  @override
+  String get readingAddText => 'Adaugă text';
+
+  @override
+  String get readingPasteHint => 'Lipește sau scrie textul aici';
+
+  @override
+  String get readingCleanText => 'Curăță textul';
+
+  @override
+  String get readingTitleHint => 'Titlu (opțional)';
+
+  @override
+  String get readingImportFile => 'Importă fișier';
+
+  @override
+  String readingFormats(String formats) {
+    return 'Fișiere acceptate: $formats';
+  }
+
+  @override
+  String get readingSaveRead => 'Salvează și citește';
+
+  @override
+  String get readingDeleteText => 'Ștergi acest text?';
+
+  @override
+  String get readingProblemEncrypted => 'Acest PDF este protejat și nu poate fi citit.';
+
+  @override
+  String get readingProblemTooLarge =>
+      'Acest fișier este prea mare pentru a fi deschis (limită 40 MB).';
+
+  @override
+  String get readingTruncated => 'Textul era foarte lung, așa că a fost păstrată doar prima parte.';
+
+  @override
+  String get readingModeWord => 'Cuvânt';
+
+  @override
+  String get readingModePhrase => 'Expresie';
+
+  @override
+  String get readingModeSentence => 'Propoziție';
+
+  @override
+  String get readingModeParagraph => 'Paragraf';
+
+  @override
+  String readingTimeLeft(String time) {
+    return 'Mai sunt $time';
+  }
+
+  @override
+  String get readingPracticeTitle => 'Exercițiu';
+
+  @override
+  String get readingRamp => 'Accelerare treptată';
+
+  @override
+  String get readingBookmarks => 'Semne de carte';
+
+  @override
+  String get readingChapters => 'Capitole';
+
+  @override
+  String get readingAutoScroll => 'Urmărește citirea';
+
+  @override
+  String get readingFocusDim => 'Estompează restul textului';
+
+  @override
+  String get readingStyleTitle => 'Stilul textului';
+
+  @override
+  String get readingFont => 'Font';
+
+  @override
+  String get readingAuto => 'Automat';
+
+  @override
+  String get readingFontSerif => 'Cu serife';
+
+  @override
+  String get readingFontSans => 'Fără serife';
+
+  @override
+  String get readingSize => 'Mărime';
+
+  @override
+  String get readingWeight => 'Grosime';
+
+  @override
+  String get readingLineSpacing => 'Spațiu între rânduri';
+
+  @override
+  String get readingLetterSpacing => 'Spațiu între litere';
+
+  @override
+  String get readingWordSpacing => 'Spațiu între cuvinte';
+
+  @override
+  String get readingMargins => 'Margini laterale';
+
+  @override
+  String get readingAlign => 'Aliniere';
+
+  @override
+  String get readingAlignCenter => 'Centrat';
+
+  @override
+  String get readingAlignJustify => 'Aliniat la margini';
+
+  @override
+  String get readingPageColor => 'Culoarea paginii';
+
+  @override
+  String get readingTextColor => 'Culoarea textului';
+
+  @override
+  String get readingHighlight => 'Evidențiere';
+
+  @override
+  String get readingCustomTint => 'Nuanță deschisă proprie';
+
+  @override
+  String get readingContrastWarn => 'Această culoare ar fi greu de citit pe această pagină.';
+
+  @override
+  String get readingDuck => 'Redu sunetele naturii când se vorbește';
+
+  @override
+  String get readingSlowListen => 'Ascultă rar';
+
+  @override
+  String get readingSaveCard => 'Salvează ca fișă';
 }
