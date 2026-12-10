@@ -47,7 +47,7 @@ class WordIndexTest(unittest.TestCase):
     def test_plan_uses_pivot_of_old_lists(self):
         write(self.root, 'packs/hand/b.csv', 'branch,en,ar\nhome.x,chair,كرسي\nhome.x,bed,سرير\n')
         db = wi.connect(self.root)
-        got = [en for en, _ in wi.plan(db, 'es')]
+        got = [r[0] for r in wi.plan(db, 'es')]
         self.assertIn('lamp', got)
         self.assertIn('bed', got)
         self.assertNotIn('chair', got)    # es already has "silla" through the old list's Arabic pivot

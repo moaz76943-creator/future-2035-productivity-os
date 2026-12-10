@@ -1,5 +1,6 @@
 """Validates hand-written word rows (TSV: en<TAB>ar<TAB>lang1<TAB>lang2...) and writes packs/hand/<name>.csv.
 
+TSV rows may end with one extra cell: the concept's own branch (from `wordindex.py plan`).
 Usage: python3 freq_build.py <repo_root> <branch> <name> <lang,lang,...> <rows.tsv>...
 Rules (CLAUDE.md / PROVENANCE.md): one short word or term, in the language's own script, no digits,
 no duplicates in the topic, nothing blocked by rules.py. A word the writer was unsure of is simply absent
@@ -59,7 +60,7 @@ def build(rows_files, langs, branch, root='.'):
                 if word_ok(cells['ar'], 'ar', root):
                     rej[('ar', word_ok(cells['ar'], 'ar', root))] += 1
                     continue            # the Arabic pivot is required for a shared concept
-                row = {'branch': branch, 'en': en, 'ar': cells['ar']}
+                row = {'branch': parts[2 + len(langs)].strip() if len(parts) > 2 + len(langs) and parts[2 + len(langs)].strip() else branch, 'en': en, 'ar': cells['ar']}
                 for lg in langs:
                     why = word_ok(cells[lg], lg, root) if cells[lg] else 'empty'
                     if why:

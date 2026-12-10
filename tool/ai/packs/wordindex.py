@@ -105,7 +105,7 @@ def find(db, text, lang=None):
 
 
 def plan(db, lang, n=100):
-    q = ("SELECT en, MIN(word) FROM words WHERE lang='ar' AND en!='' "
+    q = ("SELECT en, MIN(word), branch FROM words WHERE lang='ar' AND en!='' "
          "AND en NOT IN (SELECT en FROM words WHERE lang=?1 AND en!='') "
          "AND norm NOT IN (SELECT pivot FROM words WHERE lang=?1 AND pivot!='') GROUP BY en ORDER BY branch, en LIMIT ?2")
     return db.execute(q, (lang, n)).fetchall()
@@ -129,7 +129,7 @@ def main(argv):
             print('\n'.join(new_words(db, a[0], f.read().split('\n'))))
     elif cmd == 'plan':
         rows = plan(db, a[0], int(a[1]) if len(a) > 1 else 100)
-        text = '\n'.join(f'{en}\t{ar}' for en, ar in rows)
+        text = '\n'.join(f'{en}\t{ar}\t{br}' for en, ar, br in rows)
         if len(a) > 2:
             open(a[2], 'w', encoding='utf-8').write(text + '\n')
             print(f'{len(rows)} concepts without a {a[0]} word -> {a[2]}')
