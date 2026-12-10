@@ -1,0 +1,182 @@
+branch,en,ar,es,fr
+study.calendar,bimonthly,كل شهرين,bimestral,bimestriel
+study.calendar,centennial,مئوي,centenario,centenaire
+study.calendar,fleeting,عابر,fugaz,éphémère
+study.calendar,preceding,سابق,anterior,précédent
+study.calendar,trimester,ثلث,trimestre,trimestre
+study.exams_study,essay,مقال,ensayo,essai
+study.language_learning,adjective,صفة,adjetivo,adjectif
+study.language_learning,capital letter,حرف كبير,letra mayúscula,lettre majuscule
+study.language_learning,dialect,لهجة,dialecto,dialecte
+study.language_learning,flashcard,بطاقة تعليمية,tarjeta de estudio,fiche de révision
+study.language_learning,foreign language,لغة أجنبية,lengua extranjera,langue étrangère
+study.language_learning,grammar rule,قاعدة نحوية,regla gramatical,règle de grammaire
+study.language_learning,listening,استماع,comprensión oral,compréhension orale
+study.language_learning,masculine,مذكر,masculino,masculin
+study.language_learning,mother tongue,لغة أم,lengua materna,langue maternelle
+study.language_learning,punctuation,علامات الترقيم,puntuación,ponctuation
+study.math,greater than,أكبر من,mayor que,supérieur à
+study.math,less than,أصغر من,menor que,inférieur à
+study.math,negative number,عدد سالب,número negativo,nombre négatif
+study.math,positive number,عدد موجب,número positivo,nombre positif
+study.math,prime number,عدد أولي,número primo,nombre premier
+study.math,probability,احتمال,probabilidad,probabilité
+study.math,remainder,باقي,resto,reste
+study.math,square root,جذر تربيعي,raíz cuadrada,racine carrée
+study.math,statistics,إحصاء,estadística,statistiques
+study.math,whole number,عدد صحيح,número entero,nombre entier
+study.numbers_time,timezone,منطقة زمنية,zona horaria,fuseau horaire
+study.prepositions,according to,وفقا لـ,según,selon
+study.prepositions,against,ضد,contra,contre
+study.prepositions,because of,بسبب,debido a,à cause de
+study.prepositions,beyond,ما وراء,más allá de,au-delà de
+study.prepositions,except,ما عدا,excepto,sauf
+study.prepositions,including,بما في ذلك,incluyendo,y compris
+study.prepositions,instead of,بدلا من,en lugar de,au lieu de
+study.quantities,every,كل,cada,chaque
+study.quantities,gallon,جالون,galón,gallon
+study.quantities,hectare,هكتار,hectárea,hectare
+study.quantities,inch,بوصة,pulgada,pouce
+study.quantities,mile,ميل,milla,
+study.quantities,milliliter,ملليلتر,mililitro,millilitre
+study.quantities,ounce,أونصة,onza,once
+study.quantities,pound,رطل,libra,livre
+study.quantities,several,عدة,varios,plusieurs
+study.quantities,square meter,متر مربع,metro cuadrado,mètre carré
+study.quantities,tonne,طن,tonelada,tonne
+study.questions_pron,another,آخر,otro,un autre
+study.questions_pron,anyone,أي شخص,cualquiera,n'importe qui
+study.questions_pron,myself,نفسي,yo mismo,moi-même
+study.questions_pron,others,آخرون,otros,les autres
+study.questions_pron,ourselves,أنفسنا,nosotros mismos,nous-mêmes
+study.questions_pron,themselves,أنفسهم,ellos mismos,eux-mêmes
+study.questions_pron,yourself,نفسك,tú mismo,toi-même
+study.school,chalk,طباشير,tiza,craie
+study.school,college,كلية,universidad,université
+study.school,field trip,رحلة مدرسية,excursión escolar,sortie scolaire
+study.school,kindergarten,روضة,jardín de infancia,maternelle
+study.school,principal,مدير المدرسة,director,directeur
+study.school,recess,استراحة,recreo,récréation
+study.school,school bus,حافلة مدرسية,autobús escolar,bus scolaire
+study.school,sports day,يوم رياضي,día deportivo,journée sportive
+study.science_lab,acid,حمض,ácido,acide
+study.science_lab,alkali,قلوي,álcali,alcali
+study.science_lab,boiling point,درجة الغليان,punto de ebullición,point d'ébullition
+study.science_lab,chemical,مادة كيميائية,producto químico,produit chimique
+study.science_lab,conclusion,استنتاج,conclusión,conclusion
+study.science_lab,dissolve,يذوب,disolver,dissoudre
+study.science_lab,electric current,تيار كهربائي,corriente eléctrica,courant électrique
+study.science_lab,evaporation,تبخر,evaporación,évaporation
+study.science_lab,evidence,دليل,prueba,preuve
+study.science_lab,freezing,تجمد,congelación,congélation
+study.science_lab,friction,احتكاك,fricción,frottement
+study.science_lab,lens,عدسة,lente,lentille
+study.science_lab,melting,انصهار,fusión,fusion
+study.science_lab,mixture,خليط,mezcla,mélange
+study.science_lab,prism,منشور,prisma,prisme
+study.science_lab,reaction,تفاعل,reacción,réaction
+study.science_lab,safety rule,قاعدة السلامة,norma de seguridad,règle de sécurité
+study.science_lab,sample,عينة,muestra,échantillon
+study.science_lab,solution,محلول,solución,solution
+study.science_lab,sound wave,موجة صوتية,onda sonora,onde sonore
+study.science_lab,speed,سرعة,velocidad,vitesse
+study.subjects,accounting,المحاسبة,contabilidad,comptabilité
+study.subjects,algebra,الجبر,álgebra,algèbre
+study.subjects,arabic language,اللغة العربية,lengua árabe,langue arabe
+study.subjects,archaeology,علم الآثار,arqueología,archéologie
+study.subjects,architecture,العمارة,arquitectura,architecture
+study.subjects,botany,علم النبات,botánica,botanique
+study.subjects,calculus,التفاضل والتكامل,cálculo,calcul infinitésimal
+study.subjects,commerce,التجارة,comercio,commerce
+study.subjects,drama,المسرح,teatro,théâtre
+study.subjects,english language,اللغة الإنجليزية,lengua inglesa,langue anglaise
+study.subjects,environmental science,علوم البيئة,ciencias ambientales,sciences de l'environnement
+study.subjects,ethics,الأخلاق,ética,éthique
+study.subjects,geology,الجيولوجيا,geología,géologie
+study.subjects,geometry,الهندسة,geometría,géométrie
+study.subjects,hindi language,اللغة الهندية,lengua hindi,langue hindi
+study.subjects,journalism,الصحافة,periodismo,journalisme
+study.subjects,nursing,التمريض,enfermería,soins infirmiers
+study.subjects,sociology,علم الاجتماع,sociología,sociologie
+study.subjects,trigonometry,حساب المثلثات,trigonometría,trigonométrie
+study.subjects,zoology,علم الحيوان,zoología,zoologie
+study.verbs_daily,call a friend,يتصل بصديق,,appeler un ami
+study.verbs_daily,check,يتحقق,comprobar,vérifier
+study.verbs_daily,clean the room,ينظف الغرفة,limpiar la habitación,nettoyer la chambre
+study.verbs_daily,come home,يعود إلى المنزل,volver a casa,
+study.verbs_daily,do homework,يؤدي الواجب,hacer los deberes,faire ses devoirs
+study.verbs_daily,do laundry,يغسل الملابس,hacer la colada,faire la lessive
+study.verbs_daily,fall asleep,يغفو,dormirse,s'endormir
+study.verbs_daily,get dressed,يلبس,vestirse,s'habiller
+study.verbs_daily,go shopping,يتسوق,ir de compras,faire les courses
+study.verbs_daily,go to bed,يذهب إلى النوم,,aller au lit
+study.verbs_daily,go to school,يذهب إلى المدرسة,,aller à l'école
+study.verbs_daily,go to work,يذهب إلى العمل,ir al trabajo,aller au travail
+study.verbs_daily,have breakfast,يتناول الفطور,desayunar,prendre le petit-déjeuner
+study.verbs_daily,read a book,يقرأ كتابا,leer un libro,lire un livre
+study.verbs_daily,repeat,يكرر,repetir,répéter
+study.verbs_daily,take a nap,يقيل,echar la siesta,faire la sieste
+study.verbs_daily,take a shower,يستحم,ducharse,prendre une douche
+study.verbs_daily,take a walk,يتمشى,dar un paseo,faire une promenade
+study.verbs_daily,take out trash,يخرج القمامة,sacar la basura,sortir les poubelles
+study.verbs_daily,wait,ينتظر,esperar,attendre
+study.verbs_daily,wash dishes,يغسل الأواني,lavar los platos,faire la vaisselle
+study.verbs_daily,watch television,يشاهد التلفاز,ver la televisión,regarder la télévision
+study.verbs_mind,admire,يعجب,admirar,admirer
+study.verbs_mind,dream,يحلم,soñar,rêver
+study.verbs_mind,expect,يتوقع,,s'attendre à
+study.verbs_mind,predict,يتنبأ,predecir,prédire
+study.verbs_mind,regret,يندم,lamentar,regretter
+study.verbs_mind,remind,يذكر,,rappeler
+study.verbs_mind,solve,يحل,resolver,résoudre
+study.verbs_mind,suppose,يفترض,suponer,supposer
+study.verbs_mind,surprise,يفاجئ,sorprender,surprendre
+study.verbs_mind,suspect,يشك,sospechar,soupçonner
+study.verbs_mind,worry,يقلق,preocuparse,s'inquiéter
+study.verbs_motion,bend,ينحني,doblarse,se pencher
+study.verbs_motion,bounce,يرتد,rebotar,rebondir
+study.verbs_motion,catch,يلتقط,atrapar,attraper
+study.verbs_motion,chase,يطارد,perseguir,poursuivre
+study.verbs_motion,crawl,يزحف,gatear,ramper
+study.verbs_motion,escape,يهرب,escapar,s'échapper
+study.verbs_motion,hurry,يسرع,darse prisa,se dépêcher
+study.verbs_motion,kick,يركل,patear,
+study.verbs_motion,kneel,يركع,arrodillarse,s'agenouiller
+study.verbs_motion,roll,يتدحرج,rodar,rouler
+study.verbs_motion,shake,يهز,sacudir,secouer
+study.verbs_motion,spin,يدور,,
+study.verbs_motion,step,يخطو,dar un paso,faire un pas
+study.verbs_motion,throw,يرمي,lanzar,jeter
+study.verbs_motion,wander,يتجول,vagar,flâner
+study.verbs_motion,wave hand,يلوح,,agiter la main
+world.airport,boarding gate,بوابة الصعود,,
+world.countries,afghanistan,أفغانستان,Afganistán,Afghanistan
+world.countries,algeria,الجزائر,Argelia,Algérie
+world.countries,argentina,الأرجنتين,Argentina,Argentine
+world.countries,bhutan,بوتان,Bután,Bhoutan
+world.countries,ethiopia,إثيوبيا,Etiopía,Éthiopie
+world.countries,greece,اليونان,Grecia,Grèce
+world.countries,kenya,كينيا,Kenia,Kenya
+world.countries,kuwait,الكويت,Kuwait,Koweït
+world.countries,lebanon,لبنان,Líbano,Liban
+world.countries,libya,ليبيا,Libia,Libye
+world.countries,maldives,المالديف,Maldivas,Maldives
+world.countries,mexico,المكسيك,México,Mexique
+world.countries,nepal,نيبال,Nepal,Népal
+world.countries,new zealand,نيوزيلندا,Nueva Zelanda,Nouvelle-Zélande
+world.countries,oman,عمان,Omán,Oman
+world.countries,palestine,فلسطين,Palestina,Palestine
+world.countries,philippines,الفلبين,Filipinas,Philippines
+world.countries,portugal,البرتغال,Portugal,Portugal
+world.countries,qatar,قطر,Catar,Qatar
+world.countries,south africa,جنوب أفريقيا,Sudáfrica,Afrique du Sud
+world.countries,south korea,كوريا الجنوبية,Corea del Sur,Corée du Sud
+world.countries,sri lanka,سريلانكا,Sri Lanka,Sri Lanka
+world.countries,sudan,السودان,Sudán,Soudan
+world.countries,sweden,السويد,Suecia,Suède
+world.countries,thailand,تايلاند,Tailandia,Thaïlande
+world.countries,tunisia,تونس,Túnez,Tunisie
+world.countries,ukraine,أوكرانيا,Ucrania,Ukraine
+world.countries,united arab emirates,الإمارات العربية المتحدة,Emiratos Árabes Unidos,Émirats arabes unis
+world.countries,vietnam,فيتنام,Vietnam,Viêt Nam
+world.countries,yemen,اليمن,Yemen,Yémen
