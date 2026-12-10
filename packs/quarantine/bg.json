@@ -160,6 +160,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "сладка зелена чушка зеленчук"
  },
+ "life.produce.sweet_potato": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "сладък картоф"
+ },
  "life.shopping.credit_card": "кредитна карта",
  "life.shopping.scale_shop": {
   "reason": "spot-check: reviewer flagged it",
@@ -189,6 +193,10 @@
  "life.spices_grains.bg_6022_a2": {
   "reason": "spot-check: reviewer flagged it",
   "word": "ситен булгур зърнена"
+ },
+ "life.spices_grains.garlic_clove": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "скилидка чесън"
  },
  "phrases.eat_order.could_i_see_the_menu_again": {
   "reason": "spot-check: reviewer flagged it",
@@ -225,6 +233,10 @@
  "study.grammar_links.ultimately": {
   "reason": "spot-check: reviewer flagged it",
   "word": "в крайна сметка по същество"
+ },
+ "study.language_learning.advanced": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "напреднал"
  },
  "study.numbers_time.bg_1079_a1": {
   "reason": "spot-check: reviewer flagged it",
@@ -3959,6 +3971,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "дебел опаковъчен картон склад нов нов"
  },
+ "v_bg_03628": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "добро здраве"
+ },
  "v_bg_03648": {
   "reason": "spot-check: reviewer flagged it",
   "word": "морскосин нюанс интериор"
@@ -3986,6 +4002,10 @@
  "v_bg_03748": {
   "reason": "spot-check: reviewer flagged it",
   "word": "номерирана страница книга"
+ },
+ "v_bg_03761": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "шесто число шест"
  },
  "v_bg_03790": {
   "reason": "spot-check: reviewer flagged it",
@@ -4846,6 +4866,10 @@
  "v_bg_04499": {
   "reason": "repeated word (degenerate text)",
   "word": "електрическа кана за чай нов нов"
+ },
+ "v_bg_04500": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "сокоизстисквачка за пресни плодове нов"
  },
  "v_bg_04501": {
   "reason": "repeated word (degenerate text)",
@@ -6454,6 +6478,10 @@
  "v_bg_04989": {
   "reason": "repeated word (degenerate text)",
   "word": "уютен семеен ресторант улица нов нов нов"
+ },
+ "v_bg_04990": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "местен пощенски клон квартал нов"
  },
  "v_bg_04991": {
   "reason": "repeated word (degenerate text)",
@@ -10089,6 +10117,10 @@
  },
  "world.buildings_places.bank": "банка",
  "world.buildings_places.mosque": "джамия",
+ "world.materials_shop.bg_6418_a1": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "близък местен магазин район"
+ },
  "world.materials_shop.bg_6497_a2": {
   "reason": "spot-check: reviewer flagged it",
   "word": "различни стоки рафт витрина"
