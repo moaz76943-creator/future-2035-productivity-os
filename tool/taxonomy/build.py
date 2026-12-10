@@ -5,7 +5,7 @@ Usage: python3 tool/taxonomy/build.py [PACKS_DIR]   (PACKS_DIR holds concepts.js
 `content-packs` branch; default ./packs).  Exit 1 on any uncovered branch/concept or typo."""
 import fnmatch, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from spec_tree import TREE
+from spec_tree import TREE, RETIRED
 from spec_rules import R, EXTRA_DEFAULTS
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -96,7 +96,7 @@ def main():
         defaults.setdefault(b, sec)
     json.dump({'version': 2, 'defaults': defaults, 'split': split,
                'oldSections': json.load(open(f'{HERE}/legacy_sections.json')),
-               'leaves': {l: sec for l, (_, sec) in sorted(leaves.items()) if l != sec}},
+               'leaves': {**{l: sec for l, (_, sec) in sorted(leaves.items()) if l != sec}, **RETIRED}},
               open(f'{HERE}/alias.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'), sort_keys=True)
     sizes = sorted(len(v) for v in count.values())
     print(f'groups {len(groups)} sections {sum(len(g["sections"]) for g in groups)}; '

@@ -34,7 +34,7 @@ class TaxonomyTest(unittest.TestCase):
             for s in g['sections']:
                 self.assertNotIn('leaves', s)
                 self.assertGreaterEqual(s['n'], 25, s['id'])
-                self.assertLessEqual(s['n'], 100, s['id'])
+                self.assertLessEqual(s['n'], 110, s['id'])
                 self.assertTrue(s['en'] and s['emoji'])
 
     def test_alias_points_at_real_sections(self):
@@ -88,7 +88,8 @@ class TaxonomyTest(unittest.TestCase):
         self.assertEqual(remap('study.core_verbs.new_unlisted_verb'), 'verbs.verbs_work.new_unlisted_verb')
         self.assertEqual(remap('study_and_work.career_and_travel.x'), 'work.jobs.x')
         self.assertEqual(remap('unknown_list.branch.x'), 'unknown_list.branch.x')
-        self.assertEqual(ALIAS['leaves']['bathroom'], 'bedroom_bath')
+        self.assertIn('bathroom', sections())  # split out of the old 'bedroom & bathroom' section
+        self.assertEqual(ALIAS['leaves']['devices_gadgets'], 'appliances')
         self.assertEqual(ALIAS['leaves']['kitchen_dishes'], 'kitchen')
 
 

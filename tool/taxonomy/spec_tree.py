@@ -16,13 +16,20 @@ TREE = [
   ('time_words', 'Time words', '⌛', ['time_periods', 'time_flow']),
  ]),
  ('home', 'Home', '🏠', [
-  ('rooms', 'Rooms', '🚪', ['house_rooms', 'doors_windows']),
-  ('living', 'Living room', '🛋️', ['living_room', 'decor_light']),
-  ('bedroom_bath', 'Bedroom & bathroom', '🛏️', ['bedroom', 'bathroom']),
-  ('furniture', 'Furniture', '🪑', ['furniture', 'bedding_laundry']),
-  ('kitchen', 'Kitchen', '🍳', ['kitchen_dishes', 'cooking_tools']),
-  ('appliances', 'Devices', '🔌', ['kitchen_appliances', 'devices_power', 'devices_gadgets']),
-  ('garden_tools', 'Garden, cleaning & tools', '🧰', ['garden_clean', 'tools_hand', 'tools_repair']),
+  ('rooms', 'Rooms', '🚪', ['house_rooms']),
+  ('doors_windows', 'Doors & windows', '🪟', ['doors_windows']),
+  ('living', 'Living room', '🛋️', ['living_room']),
+  ('decor', 'Decor & lighting', '🕯️', ['decor_light']),
+  ('bedroom', 'Bedroom', '🛏️', ['bedroom']),
+  ('bathroom', 'Bathroom', '🛁', ['bathroom']),
+  ('furniture', 'Furniture', '🪑', ['furniture']),
+  ('bedding', 'Bedding & laundry', '🧺', ['bedding_laundry']),
+  ('kitchen', 'Kitchen', '🍳', ['kitchen_dishes']),
+  ('cooking_tools', 'Cooking tools', '🥄', ['cooking_tools']),
+  ('kitchen_appliances', 'Kitchen appliances', '🫖', ['kitchen_appliances']),
+  ('appliances', 'Devices', '🔌', ['devices_power', 'devices_gadgets']),
+  ('garden_clean', 'Garden & cleaning', '🧹', ['garden_clean']),
+  ('garden_tools', 'Tools & repair', '🧰', ['tools_hand', 'tools_repair']),
  ]),
  ('colors', 'Colors', '🎨', [
   ('colors', 'Basic colors', '🎨', ['colors_basic', 'colors_gems']),
@@ -45,7 +52,8 @@ TREE = [
   ('care', 'Personal care', '🧼', ['care_hygiene', 'care_beauty']),
  ]),
  ('people', 'People & Feelings', '👥', [
-  ('family', 'Family & friends', '👨‍👩‍👧', ['relatives_family', 'life_stages', 'social_life']),
+  ('family', 'Family & friends', '👨‍👩‍👧', ['relatives_family', 'life_stages']),
+  ('social', 'Social life', '🎉', ['social_life']),
   ('looks', 'Personality', '🪞', ['personality', 'appearance']),
   ('character', 'Character', '🌟', ['traits_kind', 'traits_strong']),
   ('feelings', 'Feelings', '💗', ['feelings_joy', 'feelings_sad', 'feelings_stress']),
@@ -106,3 +114,6 @@ TREE = [
   ('links_time', 'Time & order words', '🕐', ['links_time', 'links_other']),
  ]),
 ]
+
+# Section ids that were split into several; a saved id (rename/hide/pin) follows the first successor.
+RETIRED = {'bedroom_bath': 'bedroom'}

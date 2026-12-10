@@ -31,13 +31,14 @@ void main() {
   });
 
   test('ids and uids of the old 3-level tree land in the merged section', () {
-    expect(tax.canonicalId('bathroom'), 'bedroom_bath');
+    expect(tax.canonicalId('bathroom'), 'bathroom');
+    expect(tax.canonicalId('bedroom_bath'), 'bedroom');
     expect(tax.canonicalId('kitchen_dishes'), 'kitchen');
     expect(tax.canonicalId('furniture'), 'furniture');
     expect(tax.canonicalId('u1'), 'u1');
     expect(tax.section('body_organs')?.id, 'body');
     expect(tax.groupOfSection('bedding_laundry'), 'home');
-    expect(tax.migrateUid('l:bathroom'), 'l:bedroom_bath');
+    expect(tax.migrateUid('l:bedroom_bath'), 'l:bedroom');
     expect(tax.migrateUid('s:kitchen'), 'g:home');
     expect(tax.migrateUid('c:u1'), 'c:u1');
     // Every group has several sections, every section holds words directly.

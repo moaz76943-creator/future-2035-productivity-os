@@ -28,7 +28,7 @@
      "id": "asking",
      "en": "Questions & pronouns",
      "emoji": "❓",
-     "n": 54
+     "n": 101
     }
    ]
   },
@@ -47,7 +47,7 @@
      "id": "calendar",
      "en": "Calendar",
      "emoji": "📅",
-     "n": 61
+     "n": 100
     },
     {
      "id": "time_words",
@@ -66,43 +66,85 @@
      "id": "rooms",
      "en": "Rooms",
      "emoji": "🚪",
-     "n": 79
+     "n": 93
+    },
+    {
+     "id": "doors_windows",
+     "en": "Doors & windows",
+     "emoji": "🪟",
+     "n": 32
     },
     {
      "id": "living",
      "en": "Living room",
      "emoji": "🛋️",
-     "n": 67
+     "n": 100
     },
     {
-     "id": "bedroom_bath",
-     "en": "Bedroom & bathroom",
+     "id": "decor",
+     "en": "Decor & lighting",
+     "emoji": "🕯️",
+     "n": 30
+    },
+    {
+     "id": "bedroom",
+     "en": "Bedroom",
      "emoji": "🛏️",
-     "n": 69
+     "n": 100
+    },
+    {
+     "id": "bathroom",
+     "en": "Bathroom",
+     "emoji": "🛁",
+     "n": 100
     },
     {
      "id": "furniture",
      "en": "Furniture",
      "emoji": "🪑",
-     "n": 77
+     "n": 98
+    },
+    {
+     "id": "bedding",
+     "en": "Bedding & laundry",
+     "emoji": "🧺",
+     "n": 33
     },
     {
      "id": "kitchen",
      "en": "Kitchen",
      "emoji": "🍳",
-     "n": 66
+     "n": 101
+    },
+    {
+     "id": "cooking_tools",
+     "en": "Cooking tools",
+     "emoji": "🥄",
+     "n": 37
+    },
+    {
+     "id": "kitchen_appliances",
+     "en": "Kitchen appliances",
+     "emoji": "🫖",
+     "n": 99
     },
     {
      "id": "appliances",
      "en": "Devices",
      "emoji": "🔌",
-     "n": 92
+     "n": 60
+    },
+    {
+     "id": "garden_clean",
+     "en": "Garden & cleaning",
+     "emoji": "🧹",
+     "n": 100
     },
     {
      "id": "garden_tools",
-     "en": "Garden, cleaning & tools",
+     "en": "Tools & repair",
      "emoji": "🧰",
-     "n": 88
+     "n": 50
     }
    ]
   },
@@ -134,13 +176,13 @@
      "id": "produce",
      "en": "Fruit & vegetables",
      "emoji": "🍎",
-     "n": 72
+     "n": 100
     },
     {
      "id": "pantry",
      "en": "Spices & grains",
      "emoji": "🌾",
-     "n": 58
+     "n": 100
     },
     {
      "id": "dairy_bakery",
@@ -152,7 +194,7 @@
      "id": "meat_sweets",
      "en": "Meat, fish & sweets",
      "emoji": "🍗",
-     "n": 89
+     "n": 88
     },
     {
      "id": "drinks",
@@ -170,13 +212,13 @@
      "id": "food_ingredients",
      "en": "Everyday foods",
      "emoji": "🥗",
-     "n": 76
+     "n": 77
     },
     {
      "id": "restaurant",
      "en": "Restaurant",
      "emoji": "🍴",
-     "n": 56
+     "n": 100
     }
    ]
   },
@@ -189,7 +231,7 @@
      "id": "body",
      "en": "The body",
      "emoji": "🧍",
-     "n": 81
+     "n": 82
     },
     {
      "id": "senses_health",
@@ -220,7 +262,13 @@
      "id": "family",
      "en": "Family & friends",
      "emoji": "👨‍👩‍👧",
-     "n": 77
+     "n": 55
+    },
+    {
+     "id": "social",
+     "en": "Social life",
+     "emoji": "🎉",
+     "n": 56
     },
     {
      "id": "looks",
@@ -269,25 +317,25 @@
      "id": "shopping",
      "en": "Shopping",
      "emoji": "🛍️",
-     "n": 59
+     "n": 101
     },
     {
      "id": "clothing",
      "en": "Clothing",
      "emoji": "👕",
-     "n": 52
+     "n": 100
     },
     {
      "id": "hobbies",
      "en": "Hobbies",
      "emoji": "🎨",
-     "n": 54
+     "n": 55
     },
     {
      "id": "sports_play",
      "en": "Sports & play",
      "emoji": "🏅",
-     "n": 81
+     "n": 79
     }
    ]
   },
@@ -300,13 +348,13 @@
      "id": "weather_env",
      "en": "Nature",
      "emoji": "⛅",
-     "n": 85
+     "n": 86
     },
     {
      "id": "landscape",
      "en": "Landscapes",
      "emoji": "⛰️",
-     "n": 84
+     "n": 85
     },
     {
      "id": "animals",
@@ -349,13 +397,13 @@
      "id": "transport",
      "en": "Transport",
      "emoji": "🚌",
-     "n": 77
+     "n": 78
     },
     {
      "id": "trip",
      "en": "Airport & hotel",
      "emoji": "✈️",
-     "n": 79
+     "n": 78
     },
     {
      "id": "city",
@@ -367,13 +415,13 @@
      "id": "directions",
      "en": "Directions",
      "emoji": "🧭",
-     "n": 39
+     "n": 100
     },
     {
      "id": "countries",
      "en": "Countries",
      "emoji": "🗺️",
-     "n": 64
+     "n": 63
     }
    ]
   },
@@ -392,13 +440,13 @@
      "id": "subjects",
      "en": "Subjects",
      "emoji": "📚",
-     "n": 46
+     "n": 44
     },
     {
      "id": "business",
      "en": "Business",
      "emoji": "💼",
-     "n": 90
+     "n": 85
     },
     {
      "id": "office_tech",
@@ -410,19 +458,19 @@
      "id": "jobs",
      "en": "Jobs",
      "emoji": "👷",
-     "n": 83
+     "n": 84
     },
     {
      "id": "jobs_sports",
      "en": "Jobs & sports",
      "emoji": "🏆",
-     "n": 48
+     "n": 47
     },
     {
      "id": "tech",
      "en": "Computers & media",
      "emoji": "💻",
-     "n": 88
+     "n": 89
     }
    ]
   },
@@ -503,13 +551,13 @@
      "id": "adjectives",
      "en": "Everyday adjectives",
      "emoji": "🌤️",
-     "n": 75
+     "n": 102
     },
     {
      "id": "opposites",
      "en": "Opposites",
      "emoji": "↔️",
-     "n": 57
+     "n": 100
     },
     {
      "id": "adverbs",
