@@ -5546,7 +5546,6 @@
   "study.grammar_links.cs_1192_a2": "potom",
   "study.grammar_links.cs_1193_a2": "kvůli tomu",
   "study.grammar_links.cs_1194_a2": "stejně jako",
-  "study.grammar_links.cs_1195_a2": "podmínkové pokud",
   "study.grammar_links.cs_1196_a2": "rovněž také",
   "study.grammar_links.cs_1197_a2": "pouze jen",
   "study.grammar_links.cs_1198_a2": "jen trochu",
@@ -13269,7 +13268,6 @@
   "study.grammar_links.cs_1192_a2": "B1",
   "study.grammar_links.cs_1193_a2": "B1",
   "study.grammar_links.cs_1194_a2": "B1",
-  "study.grammar_links.cs_1195_a2": "B1",
   "study.grammar_links.cs_1196_a2": "B2",
   "study.grammar_links.cs_1197_a2": "B2",
   "study.grammar_links.cs_1198_a2": "B2",
@@ -16764,8 +16762,8 @@
   "world.workplace_tools": "Pracoviště a vybavení"
  },
  "qa": {
-  "checked": 160,
-  "flagged": 17
+  "checked": 200,
+  "flagged": 18
  },
  "scale": "CEFR",
  "tier": 2
