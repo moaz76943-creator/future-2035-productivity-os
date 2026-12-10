@@ -19,8 +19,8 @@ class FocusPrefs {
   /// The photo behind the immersive clock (a nature sound's name).
   final String immersiveScene;
 
-  /// Behind the timer card: 'default' (the Deep Focus picture), 'c<AARRGGBB hex>' (a solid colour)
-  /// or 's<nature sound name>' (that sound's photo).
+  /// Behind the timer card: 'default' (the Deep Focus picture), `c` plus the AARRGGBB hex (a solid colour)
+  /// or `s` plus a nature sound's name (that sound's photo).
   final String timerBg;
 
   FocusPrefs copyWith({bool? calmPacing, String? immersiveScene, String? timerBg}) => FocusPrefs(
