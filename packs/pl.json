@@ -246,6 +246,36 @@
   "home.garden_clean.pl_0180": "منظف الزجاج",
   "home.garden_clean.pl_0181": "ينفض الغبار",
   "home.garden_clean.pl_0182": "يسقي الزهور",
+  "home.garden_clean.pl_0783_a1": "حديقة المنزل",
+  "home.garden_clean.pl_0784_a1": "مكنسة قش",
+  "home.garden_clean.pl_0785_a1": "دلو بلاستيك",
+  "home.garden_clean.pl_0786_a1": "سلة مهملات صغيرة",
+  "home.garden_clean.pl_0787_a1": "ممسحة أرضيات",
+  "home.garden_clean.pl_0788_a1": "قماشة جافة",
+  "home.garden_clean.pl_0789_a1": "مسحوق الغسيل",
+  "home.garden_clean.pl_0790_a1": "وعاء فخاري",
+  "home.garden_clean.pl_0791_a1": "خرطوم المياه",
+  "home.garden_clean.pl_0792_a1": "نظيف تماما",
+  "home.garden_clean.pl_0847_a2": "جاروف",
+  "home.garden_clean.pl_0848_a2": "كيس قمامة كبير",
+  "home.garden_clean.pl_0849_a2": "إسفنجة تنظيف",
+  "home.garden_clean.pl_0850_a2": "مرشة مياه",
+  "home.garden_clean.pl_0851_a2": "مجرفة حديقة",
+  "home.garden_clean.pl_0852_a2": "مجرفة صغيرة",
+  "home.garden_clean.pl_0853_a2": "عشب أخضر",
+  "home.garden_clean.pl_0854_a2": "سياج خشبي",
+  "home.garden_clean.pl_0855_a2": "قفازات مطاطية",
+  "home.garden_clean.pl_1521_a1": "شجرة فاكهة",
+  "home.garden_clean.pl_1597_a2": "عشب مقصوص",
+  "home.garden_clean.pl_1598_a2": "نبات زينة",
+  "home.garden_clean.pl_5836_a1": "حديقة خضراء",
+  "home.garden_clean.pl_5838_a1": "دلو متين",
+  "home.garden_clean.pl_5844_a1": "خرطوم مرن",
+  "home.garden_clean.pl_5845_a1": "مساحة نظيفة",
+  "home.garden_clean.pl_5918_a2": "مجرفة يدوية",
+  "home.garden_clean.pl_5920_a2": "سياج خشبي",
+  "home.garden_clean.pl_5922_a2": "عشب مقصوص",
+  "home.garden_clean.pl_5923_a2": "نبات زينة",
   "home.garden_clean.rake": "مشط حديقة",
   "home.kitchen.bowl": "وعاء عميق",
   "home.kitchen.cup": "كوب",
@@ -268,6 +298,27 @@
   "home.kitchen.pl_0145": "سطح العمل في المطبخ",
   "home.kitchen.pl_0146": "أواني المطبخ",
   "home.kitchen.pl_0147": "يطهو الطعام",
+  "home.kitchen.pl_0733_a1": "ركن المطبخ",
+  "home.kitchen.pl_0734_a1": "صحن عميق",
+  "home.kitchen.pl_0735_a1": "كأس ماء",
+  "home.kitchen.pl_0736_a1": "ملعقة صغيرة",
+  "home.kitchen.pl_0737_a1": "ملعقة كبيرة",
+  "home.kitchen.pl_0739_a1": "قدر طهي",
+  "home.kitchen.pl_0740_a1": "مقلاة عميقة",
+  "home.kitchen.pl_0741_a1": "فنجان قهوة",
+  "home.kitchen.pl_0742_a1": "طاولة الإفطار",
+  "home.kitchen.pl_0802_a2": "إبريق ماء",
+  "home.kitchen.pl_0803_a2": "وعاء السلطة",
+  "home.kitchen.pl_0804_a2": "صينية خبز",
+  "home.kitchen.pl_0805_a2": "لوح تقديم",
+  "home.kitchen.pl_0806_a2": "مصفاة شاي",
+  "home.kitchen.pl_0807_a2": "مبشرة جبن",
+  "home.kitchen.pl_0808_a2": "مغرفة حساء",
+  "home.kitchen.pl_0809_a2": "مفرش طاولة",
+  "home.kitchen.pl_0810_a2": "حاوية طعام",
+  "home.kitchen.pl_1466_a1": "كأس ماء",
+  "home.kitchen.pl_1542_a2": "سلة فواكه",
+  "home.kitchen.pl_1543_a2": "قالب كيك",
   "home.kitchen.plate": "طبق",
   "home.kitchen.spoon": "ملعقة",
   "home.kitchen.strainer": "مصفاة",
@@ -295,6 +346,28 @@
   "home.living.pl_0166": "ممسحة الأرجل",
   "home.living.pl_0167": "عتبة النافذة",
   "home.living.pl_0168": "أهلاً بكم في بيتنا",
+  "home.living.pl_0763_a1": "غرفة المعيشة",
+  "home.living.pl_0764_a1": "أريكة طويلة",
+  "home.living.pl_0765_a1": "كرسي خشبي",
+  "home.living.pl_0766_a1": "طاولة مستديرة",
+  "home.living.pl_0767_a1": "سجادة غرفة",
+  "home.living.pl_0768_a1": "نافذة كبيرة",
+  "home.living.pl_0769_a1": "الباب الأمامي",
+  "home.living.pl_0770_a1": "جدار أبيض",
+  "home.living.pl_0772_a1": "كرسي مريح",
+  "home.living.pl_0830_a2": "خزانة كتب",
+  "home.living.pl_0832_a2": "صورة على الحائط",
+  "home.living.pl_0833_a2": "مزهرية زجاجية",
+  "home.living.pl_0834_a2": "ساعة حائط",
+  "home.living.pl_0835_a2": "سقف مرتفع",
+  "home.living.pl_0836_a2": "أرضية خشبية",
+  "home.living.pl_0837_a2": "أجزاء الأثاث",
+  "home.living.pl_1575_a2": "وسادة أريكة مزخرفة",
+  "home.living.pl_1576_a2": "ستارة صالة خفيفة",
+  "home.living.pl_5820_a1": "باب أمامي آمن",
+  "home.living.pl_5823_a1": "كرسي استرخاء مريح",
+  "home.living.pl_5892_a2": "خزانة خشبية برفوف",
+  "home.living.pl_5900_a2": "وسادة أريكة مزخرفة",
   "home.living.sofa": "أريكة",
   "home.living.table": "طاولة",
   "home.living.wall_clock": "ساعة حائط",
@@ -326,6 +399,43 @@
   "life.body_health.pl_0351": "وصفة طبية",
   "life.body_health.pl_0352": "مرفق",
   "life.body_health.pl_0353": "سليم معافى",
+  "life.body_health.pl_0949_a1": "مقدمة الرأس",
+  "life.body_health.pl_0950_a1": "العين اليمنى",
+  "life.body_health.pl_0951_a1": "الأذن اليسرى",
+  "life.body_health.pl_0952_a1": "طرف الأنف",
+  "life.body_health.pl_0953_a1": "تجويف الفم",
+  "life.body_health.pl_0954_a1": "باطن الكف",
+  "life.body_health.pl_0955_a1": "باطن القدم",
+  "life.body_health.pl_0956_a1": "نبض القلب",
+  "life.body_health.pl_0957_a1": "سن أمامي",
+  "life.body_health.pl_0958_a1": "خصلة شعر",
+  "life.body_health.pl_0959_a1": "الحالة الصحية",
+  "life.body_health.pl_1011_a2": "ملامح الوجه",
+  "life.body_health.pl_1012_a2": "عضلة الرقبة",
+  "life.body_health.pl_1013_a2": "عظم الكتف",
+  "life.body_health.pl_1014_a2": "إصبع السبابة",
+  "life.body_health.pl_1015_a2": "بطة الساق",
+  "life.body_health.pl_1016_a2": "مفصل الركبة",
+  "life.body_health.pl_1017_a2": "أسفل الظهر",
+  "life.body_health.pl_1018_a2": "الجهاز الهضمي",
+  "life.body_health.pl_1019_a2": "قرص دواء",
+  "life.body_health.pl_1020_a2": "طبيب الأسرة",
+  "life.body_health.pl_1725_a1": "يد قوية صحية",
+  "life.body_health.pl_1726_a1": "نبض هادئ طبيعي",
+  "life.body_health.pl_1798_a2": "نوم عميق مريح",
+  "life.body_health.pl_1799_a2": "صحة بدنية جيدة",
+  "life.body_health.pl_6039_a1": "مقدمة الرأس",
+  "life.body_health.pl_6040_a1": "عين يمنى صحية",
+  "life.body_health.pl_6041_a1": "أذن يسرى صحية",
+  "life.body_health.pl_6042_a1": "طرف أنف حساس",
+  "life.body_health.pl_6043_a1": "داخل تجويف الفم",
+  "life.body_health.pl_6044_a1": "راحة يد مفتوحة",
+  "life.body_health.pl_6045_a1": "باطن القدم السفلي",
+  "life.body_health.pl_6046_a1": "إيقاع قلب منتظم",
+  "life.body_health.pl_6047_a1": "سن أمامي صحي",
+  "life.body_health.pl_6048_a1": "خصلة شعر كثيفة",
+  "life.body_health.pl_6049_a1": "الحالة الصحية العامة",
+  "life.body_health.pl_6051_a1": "نبض هادئ طبيعي",
   "life.body_health.shoulder": "كتف",
   "life.body_health.stomach": "معدة",
   "life.body_health.tooth": "سن",
@@ -350,6 +460,18 @@
   "life.clothing.pl_0342": "حجاب",
   "life.clothing.pl_0343": "مقاس الملابس",
   "life.clothing.pl_0344": "يرتدي الملابس",
+  "life.clothing.pl_0938_a1": "قميص أنيق",
+  "life.clothing.pl_0940_a1": "حذاء جلدي",
+  "life.clothing.pl_0942_a1": "معطف شتوي",
+  "life.clothing.pl_0943_a1": "سترة خفيفة",
+  "life.clothing.pl_0944_a1": "قبعة دافئة",
+  "life.clothing.pl_0945_a1": "فستان صيفي",
+  "life.clothing.pl_0947_a1": "قميص رياضي",
+  "life.clothing.pl_0948_a1": "ملابس يومية",
+  "life.clothing.pl_1002_a2": "وشاح صوفي",
+  "life.clothing.pl_1003_a2": "قفاز شتوي",
+  "life.clothing.pl_1005_a2": "حقيبة كتف",
+  "life.clothing.pl_1006_a2": "نظارات شمسية",
   "life.clothing.pocket": "جيب",
   "life.clothing.scarf": "وشاح",
   "life.clothing.shirt": "قميص",
@@ -414,11 +536,29 @@
   "life.food_drink.pl_0324": "شوكولاتة",
   "life.food_drink.pl_0325": "زيت زيتون",
   "life.food_drink.pl_0326": "لذيذ",
+  "life.food_drink.pl_6007_a1": "لحم مشوي طري",
+  "life.food_drink.pl_6008_a1": "صدر دجاج طري",
+  "life.food_drink.pl_6009_a1": "سمك بحري طازج",
+  "life.food_drink.pl_6010_a1": "شوربة منزلية ساخنة",
+  "life.food_drink.pl_6011_a1": "ماء شرب بارد",
+  "life.food_drink.pl_6012_a1": "خبز جاودار دافئ",
+  "life.food_drink.pl_6077_a2": "زبدة طبيعية طازجة",
+  "life.food_drink.pl_6078_a2": "زبادي أبيض طبيعي",
+  "life.food_drink.pl_6079_a2": "عسل زهور طبيعي",
+  "life.food_drink.pl_6080_a2": "مربى فواكه منزلي",
+  "life.food_drink.pl_6081_a2": "زيتون أسود ناضج",
+  "life.food_drink.pl_6082_a2": "سلطة خضار طازجة",
+  "life.food_drink.pl_6083_a2": "معكرونة إيطالية مطبوخة",
+  "life.food_drink.pl_6084_a2": "عصير برتقال طازج",
+  "life.food_drink.pl_6085_a2": "إفطار صباحي مشبع",
+  "life.food_drink.pl_6086_a2": "عشاء مسائي خفيف",
   "life.food_drink.salad": "سلطة",
   "life.food_drink.sandwich": "شطيرة",
   "life.food_drink.soup": "حساء",
   "life.food_drink.tea": "شاي",
   "life.food_drink.water": "ماء",
+  "life.kids_play.doll": "دمية",
+  "life.meat_fish.halal_meat": "لحم حلال",
   "life.produce.apricot": "مشمش",
   "life.produce.broccoli": "بروكلي",
   "life.produce.cabbage": "ملفوف",
@@ -441,6 +581,55 @@
   "life.produce.pl_0255": "فلفل",
   "life.produce.pl_0311": "برقوق",
   "life.produce.pl_0317": "بقدونس",
+  "life.produce.pl_0905_a1": "تفاحة حمراء",
+  "life.produce.pl_0906_a1": "موزة صفراء",
+  "life.produce.pl_0907_a1": "برتقالة طازجة",
+  "life.produce.pl_0908_a1": "عنقود عنب",
+  "life.produce.pl_0909_a1": "فراولة حلوة",
+  "life.produce.pl_0910_a1": "بطيخ صيفي",
+  "life.produce.pl_0911_a1": "طماطم كرزية",
+  "life.produce.pl_0912_a1": "خيار مقرمش",
+  "life.produce.pl_0913_a1": "بطاطس مسلوقة",
+  "life.produce.pl_0914_a1": "بصل أبيض",
+  "life.produce.pl_0915_a1": "جزر حلو",
+  "life.produce.pl_0971_a2": "كمثرى ناضجة",
+  "life.produce.pl_0972_a2": "خوخ مخملي",
+  "life.produce.pl_0973_a2": "كرز داكن",
+  "life.produce.pl_0974_a2": "رمان أحمر",
+  "life.produce.pl_0975_a2": "ليمون حامض",
+  "life.produce.pl_0976_a2": "فص ثوم",
+  "life.produce.pl_0977_a2": "فلفل حلو",
+  "life.produce.pl_0978_a2": "باذنجان بنفسجي",
+  "life.produce.pl_0979_a2": "كوسة خضراء",
+  "life.produce.pl_0980_a2": "خس طازج",
+  "life.produce.pl_1674_a1": "ليمون أصفر حامض",
+  "life.produce.pl_1750_a2": "ملفوف أبيض طازج",
+  "life.produce.pl_1751_a2": "سبانخ أخضر طازج",
+  "life.produce.pl_5987_a1": "تفاحة حمراء حلوة",
+  "life.produce.pl_5988_a1": "موزة صفراء ناضجة",
+  "life.produce.pl_5989_a1": "برتقالة طازجة عصيرية",
+  "life.produce.pl_5990_a1": "عنقود عنب ناضج",
+  "life.produce.pl_5991_a1": "فراولة طازجة حلوة",
+  "life.produce.pl_5992_a1": "بطيخ صيفي عصيري",
+  "life.produce.pl_5993_a1": "طماطم كرزية صغيرة",
+  "life.produce.pl_5994_a1": "خيار أخضر مقرمش",
+  "life.produce.pl_5995_a1": "بطاطس مسلوقة ساخنة",
+  "life.produce.pl_5996_a1": "بصل أبيض طازج",
+  "life.produce.pl_5997_a1": "جزر برتقالي حلو",
+  "life.produce.pl_5998_a1": "كمثرى ناضجة عصيرية",
+  "life.produce.pl_5999_a1": "ليمون أصفر حامض",
+  "life.produce.pl_6065_a2": "كمثرى ناضجة طرية",
+  "life.produce.pl_6066_a2": "خوخ حلو مخملي",
+  "life.produce.pl_6067_a2": "كرز حلو داكن",
+  "life.produce.pl_6068_a2": "رمان أحمر ناضج",
+  "life.produce.pl_6069_a2": "ليمون حامض عطري",
+  "life.produce.pl_6070_a2": "فص ثوم لاذع",
+  "life.produce.pl_6071_a2": "فلفل أخضر حلو",
+  "life.produce.pl_6072_a2": "باذنجان بنفسجي طازج",
+  "life.produce.pl_6073_a2": "كوسة خضراء طرية",
+  "life.produce.pl_6074_a2": "خس أخضر مقرمش",
+  "life.produce.pl_6075_a2": "ملفوف أبيض طازج",
+  "life.produce.pl_6076_a2": "سبانخ أخضر طازج",
   "life.produce.pomegranate": "رمان",
   "life.produce.potato": "بطاطس",
   "life.produce.radish": "فجل",
@@ -472,6 +661,23 @@
   "life.spices_grains.pl_0333": "بازلاء",
   "life.spices_grains.pl_0334": "سميد",
   "life.spices_grains.pl_0335": "حبوب كاملة",
+  "life.spices_grains.pl_0927_a1": "ملح الطعام",
+  "life.spices_grains.pl_0928_a1": "سكر أبيض",
+  "life.spices_grains.pl_0929_a1": "أرز أبيض",
+  "life.spices_grains.pl_0930_a1": "دقيق القمح",
+  "life.spices_grains.pl_0931_a1": "فلفل مطحون",
+  "life.spices_grains.pl_0932_a1": "عدس أحمر",
+  "life.spices_grains.pl_0933_a1": "حمص مطبوخ",
+  "life.spices_grains.pl_0934_a1": "فاصوليا بيضاء",
+  "life.spices_grains.pl_0935_a1": "سنابل القمح",
+  "life.spices_grains.pl_0936_a1": "حبوب الذرة",
+  "life.spices_grains.pl_0937_a1": "أوراق النعناع",
+  "life.spices_grains.pl_0991_a2": "كمون مطحون",
+  "life.spices_grains.pl_0992_a2": "قرفة مطحونة",
+  "life.spices_grains.pl_0993_a2": "زعتر بري",
+  "life.spices_grains.pl_0994_a2": "بذور السمسم",
+  "life.spices_grains.pl_0995_a2": "برغل ناعم",
+  "life.spices_grains.pl_0996_a2": "شوفان",
   "life.spices_grains.rice": "أرز",
   "life.spices_grains.salt": "ملح",
   "life.spices_grains.sesame": "سمسم",
@@ -1498,6 +1704,11 @@
    "en": "dark",
    "hi": "गहरा"
   },
+  "home.colors.pl_0137": {
+   "ar": "كريمي",
+   "en": "cream color",
+   "hi": "मलाईदार रंग"
+  },
   "home.colors.pl_0138": {
    "ar": "شفاف",
    "en": "transparent",
@@ -1753,6 +1964,11 @@
    "en": "shovel",
    "hi": "फावड़ा"
   },
+  "home.garden_clean.pl_0131": {
+   "ar": "عشب",
+   "en": "lawn",
+   "hi": "घास का मैदान"
+  },
   "home.garden_clean.pl_0132": {
    "ar": "سياج",
    "en": "fence",
@@ -1771,6 +1987,1318 @@
    "ar": "مقص تقليم",
    "en": "pruning shears",
    "hi": "कतरनी"
+  },
+  "home.garden_clean.pl_0178": {
+   "ar": "عربة يد",
+   "en": "wheelbarrow",
+   "hi": "हाथगाड़ी"
+  },
+  "home.garden_clean.pl_0180": {
+   "ar": "منظف الزجاج",
+   "en": "window cleaner",
+   "hi": "कांच साफ करनेवाला"
+  },
+  "home.garden_clean.pl_0181": {
+   "ar": "مسح الغبار",
+   "en": "dusting",
+   "hi": "धूल झाड़ना"
+  },
+  "home.garden_clean.pl_0182": {
+   "ar": "سقي الزهور",
+   "en": "water flowers",
+   "hi": "फूलों को सींचना"
+  },
+  "home.garden_clean.pl_0783_a1": {
+   "ar": "حديقة المنزل",
+   "en": "home garden",
+   "hi": "घर का बगीचा"
+  },
+  "home.garden_clean.pl_0784_a1": {
+   "ar": "مكنسة قش",
+   "en": "straw broom",
+   "hi": "झाड़ू"
+  },
+  "home.garden_clean.pl_0785_a1": {
+   "ar": "دلو بلاستيك",
+   "en": "plastic bucket",
+   "hi": "प्लास्टिक की बाल्टी"
+  },
+  "home.garden_clean.pl_0786_a1": {
+   "ar": "سلة مهملات صغيرة",
+   "en": "small wastebasket",
+   "hi": "छोटा कूड़ेदान"
+  },
+  "home.garden_clean.pl_0787_a1": {
+   "ar": "ممسحة أرضيات",
+   "en": "floor mop",
+   "hi": "पोछा"
+  },
+  "home.garden_clean.pl_0788_a1": {
+   "ar": "قماشة جافة",
+   "en": "dry cloth",
+   "hi": "सूखा कपड़ा"
+  },
+  "home.garden_clean.pl_0789_a1": {
+   "ar": "مسحوق الغسيل",
+   "en": "laundry detergent"
+  },
+  "home.garden_clean.pl_0790_a1": {
+   "ar": "وعاء فخاري",
+   "en": "clay pot",
+   "hi": "मिट्टी का गमला"
+  },
+  "home.garden_clean.pl_0791_a1": {
+   "ar": "خرطوم المياه",
+   "en": "garden hose",
+   "hi": "पानी का पाइप"
+  },
+  "home.garden_clean.pl_0792_a1": {
+   "ar": "نظيف تماما",
+   "en": "completely clean",
+   "hi": "बिल्कुल साफ"
+  },
+  "home.garden_clean.pl_0847_a2": {
+   "ar": "جاروف",
+   "en": "dustpan"
+  },
+  "home.garden_clean.pl_0848_a2": {
+   "ar": "كيس قمامة كبير",
+   "en": "large trash bag",
+   "hi": "बड़ा कचरा थैला"
+  },
+  "home.garden_clean.pl_0849_a2": {
+   "ar": "إسفنجة تنظيف",
+   "en": "cleaning sponge",
+   "hi": "सफाई का स्पंज"
+  },
+  "home.garden_clean.pl_0850_a2": {
+   "ar": "مرشة مياه",
+   "en": "watering can",
+   "hi": "सींचने का बर्तन"
+  },
+  "home.garden_clean.pl_0851_a2": {
+   "ar": "مجرفة حديقة",
+   "en": "garden spade",
+   "hi": "फावड़ा"
+  },
+  "home.garden_clean.pl_0852_a2": {
+   "ar": "مجرفة صغيرة",
+   "en": "trowel",
+   "hi": "खुरपी"
+  },
+  "home.garden_clean.pl_0853_a2": {
+   "ar": "عشب أخضر",
+   "en": "green lawn",
+   "hi": "हरी घास"
+  },
+  "home.garden_clean.pl_0854_a2": {
+   "ar": "سياج خشبي",
+   "en": "wooden fence",
+   "hi": "लकड़ी की बाड़"
+  },
+  "home.garden_clean.pl_0855_a2": {
+   "ar": "قفازات مطاطية",
+   "en": "rubber gloves",
+   "hi": "रबर के दस्ताने"
+  },
+  "home.garden_clean.pl_1521_a1": {
+   "ar": "شجرة فاكهة",
+   "en": "fruit tree",
+   "hi": "फलदार पेड़"
+  },
+  "home.garden_clean.pl_1597_a2": {
+   "ar": "عشب مقصوص",
+   "en": "mown grass",
+   "hi": "कटी हुई घास"
+  },
+  "home.garden_clean.pl_1598_a2": {
+   "ar": "نبات زينة",
+   "en": "potted plant",
+   "hi": "सजावटी गमला"
+  },
+  "home.garden_clean.pl_5836_a1": {
+   "ar": "حديقة خضراء",
+   "en": "green garden",
+   "hi": "हरा बगीचा"
+  },
+  "home.garden_clean.pl_5838_a1": {
+   "ar": "دلو متين",
+   "en": "durable bucket",
+   "hi": "मजबूत बाल्टी"
+  },
+  "home.garden_clean.pl_5844_a1": {
+   "ar": "خرطوم مرن",
+   "en": "garden hose",
+   "hi": "लचीला पाइप"
+  },
+  "home.garden_clean.pl_5845_a1": {
+   "ar": "مساحة نظيفة",
+   "en": "clean space",
+   "hi": "साफ जगह"
+  },
+  "home.garden_clean.pl_5918_a2": {
+   "ar": "مجرفة يدوية",
+   "en": "hand trowel",
+   "hi": "छोटी खुरपी"
+  },
+  "home.garden_clean.pl_5920_a2": {
+   "ar": "سياج خشبي",
+   "en": "wooden fence",
+   "hi": "लकड़ी का घेरा"
+  },
+  "home.garden_clean.pl_5922_a2": {
+   "ar": "عشب مقصوص",
+   "en": "cut grass",
+   "hi": "कटी हुई घास"
+  },
+  "home.garden_clean.pl_5923_a2": {
+   "ar": "نبات زينة",
+   "en": "indoor plant",
+   "hi": "सजावटी पौधा"
+  },
+  "home.house_rooms.prayer_room": {
+   "en": "prayer room",
+   "hi": "इबादतगाह"
+  },
+  "home.kitchen.pl_0017": {
+   "ar": "قدر",
+   "en": "pot",
+   "hi": "पतीला"
+  },
+  "home.kitchen.pl_0020": {
+   "ar": "طاولة طعام",
+   "en": "dining table",
+   "hi": "खाने की मेज"
+  },
+  "home.kitchen.pl_0083": {
+   "ar": "لوح تقطيع",
+   "en": "cutting board",
+   "hi": "काटने का तख्ता"
+  },
+  "home.kitchen.pl_0087": {
+   "ar": "منديل",
+   "en": "napkin",
+   "hi": "रुमाल"
+  },
+  "home.kitchen.pl_0088": {
+   "ar": "مرطبان",
+   "en": "jar",
+   "hi": "जार"
+  },
+  "home.kitchen.pl_0141": {
+   "ar": "مصفاة",
+   "en": "strainer",
+   "hi": "छलनी"
+  },
+  "home.kitchen.pl_0142": {
+   "ar": "نشابة",
+   "en": "rolling pin",
+   "hi": "बेलन"
+  },
+  "home.kitchen.pl_0143": {
+   "ar": "مريلة",
+   "en": "apron",
+   "hi": "एप्रन"
+  },
+  "home.kitchen.pl_0144": {
+   "ar": "خزانة مطبخ",
+   "en": "kitchen cabinet",
+   "hi": "रसोई की अलमारी"
+  },
+  "home.kitchen.pl_0146": {
+   "ar": "أواني المطبخ",
+   "en": "kitchenware",
+   "hi": "रसोई के बर्तन"
+  },
+  "home.kitchen.pl_0147": {
+   "ar": "طبخ الطعام",
+   "en": "cook food",
+   "hi": "खाना पकाना"
+  },
+  "home.kitchen.pl_0733_a1": {
+   "ar": "ركن المطبخ",
+   "en": "kitchenette",
+   "hi": "छोटा रसोईघर"
+  },
+  "home.kitchen.pl_0734_a1": {
+   "ar": "صحن عميق",
+   "en": "soup plate",
+   "hi": "गहरी थाली"
+  },
+  "home.kitchen.pl_0735_a1": {
+   "ar": "كأس ماء",
+   "en": "drinking glass",
+   "hi": "कांच का गिलास"
+  },
+  "home.kitchen.pl_0736_a1": {
+   "ar": "ملعقة صغيرة",
+   "en": "teaspoon",
+   "hi": "छोटी चम्मच"
+  },
+  "home.kitchen.pl_0737_a1": {
+   "ar": "ملعقة كبيرة",
+   "en": "tablespoon",
+   "hi": "बड़ी चम्मच"
+  },
+  "home.kitchen.pl_0739_a1": {
+   "ar": "قدر طهي",
+   "en": "cooking pot",
+   "hi": "पकाने का पतीला"
+  },
+  "home.kitchen.pl_0740_a1": {
+   "ar": "مقلاة عميقة",
+   "en": "deep pan",
+   "hi": "गहरी कड़ाही"
+  },
+  "home.kitchen.pl_0741_a1": {
+   "ar": "فنجان قهوة",
+   "en": "coffee cup",
+   "hi": "कॉफी कप"
+  },
+  "home.kitchen.pl_0742_a1": {
+   "ar": "طاولة الإفطار",
+   "en": "breakfast table",
+   "hi": "नाश्ते की मेज"
+  },
+  "home.kitchen.pl_0802_a2": {
+   "ar": "إبريق ماء",
+   "en": "water pitcher",
+   "hi": "पानी का जग"
+  },
+  "home.kitchen.pl_0803_a2": {
+   "ar": "وعاء السلطة",
+   "en": "salad bowl",
+   "hi": "सलाद का कटोरा"
+  },
+  "home.kitchen.pl_0804_a2": {
+   "ar": "صينية خبز",
+   "en": "baking sheet",
+   "hi": "बेकिंग ट्रे"
+  },
+  "home.kitchen.pl_0805_a2": {
+   "ar": "لوح تقديم",
+   "en": "serving board",
+   "hi": "परोसने का तख्ता"
+  },
+  "home.kitchen.pl_0806_a2": {
+   "ar": "مصفاة شاي",
+   "en": "tea strainer",
+   "hi": "चाय की छलनी"
+  },
+  "home.kitchen.pl_0807_a2": {
+   "ar": "مبشرة جبن",
+   "en": "cheese grater",
+   "hi": "कद्दूकस"
+  },
+  "home.kitchen.pl_0808_a2": {
+   "ar": "مغرفة حساء",
+   "en": "soup ladle",
+   "hi": "करछुल"
+  },
+  "home.kitchen.pl_0809_a2": {
+   "ar": "مفرش طاولة",
+   "en": "tablecloth",
+   "hi": "मेजपोश"
+  },
+  "home.kitchen.pl_0810_a2": {
+   "ar": "حاوية طعام",
+   "en": "food container",
+   "hi": "डब्बा"
+  },
+  "home.kitchen.pl_1466_a1": {
+   "ar": "كأس ماء",
+   "en": "glass of water",
+   "hi": "पानी का गिलास"
+  },
+  "home.kitchen.pl_1542_a2": {
+   "ar": "سلة فواكه",
+   "en": "fruit basket",
+   "hi": "फलों की टोकरी"
+  },
+  "home.kitchen.pl_1543_a2": {
+   "ar": "قالب كيك",
+   "en": "cake pan",
+   "hi": "केक का सांचा"
+  },
+  "home.living.pl_0041": {
+   "ar": "غرفة المعيشة",
+   "en": "living room",
+   "hi": "बैठक"
+  },
+  "home.living.pl_0048": {
+   "ar": "جدار",
+   "en": "wall",
+   "hi": "दीवार"
+  },
+  "home.living.pl_0050": {
+   "ar": "كرسي مريح",
+   "en": "armchair",
+   "hi": "आरामकुर्सी"
+  },
+  "home.living.pl_0107": {
+   "ar": "طاولة قهوة",
+   "en": "coffee table",
+   "hi": "छोटी मेज"
+  },
+  "home.living.pl_0108": {
+   "ar": "خزانة كتب",
+   "en": "bookcase",
+   "hi": "किताबों की अलमारी"
+  },
+  "home.living.pl_0109": {
+   "ar": "رف جداري",
+   "en": "wall shelf",
+   "hi": "दीवार की शेल्फ"
+  },
+  "home.living.pl_0110": {
+   "ar": "إطار صورة",
+   "en": "picture frame",
+   "hi": "फोटो फ्रेम"
+  },
+  "home.living.pl_0111": {
+   "ar": "زهرية",
+   "en": "vase",
+   "hi": "फूलदान"
+  },
+  "home.living.pl_0113": {
+   "ar": "سقف",
+   "en": "ceiling",
+   "hi": "छत"
+  },
+  "home.living.pl_0114": {
+   "ar": "أرضية",
+   "en": "floor",
+   "hi": "फर्श"
+  },
+  "home.living.pl_0115": {
+   "ar": "أثاث",
+   "en": "furniture",
+   "hi": "फर्नीचर"
+  },
+  "home.living.pl_0162": {
+   "ar": "ثريا",
+   "en": "chandelier",
+   "hi": "झूमर"
+  },
+  "home.living.pl_0163": {
+   "ar": "موقد",
+   "en": "fireplace",
+   "hi": "अंगीठी"
+  },
+  "home.living.pl_0165": {
+   "ar": "ردهة",
+   "en": "hallway",
+   "hi": "गलियारा"
+  },
+  "home.living.pl_0167": {
+   "ar": "حافة النافذة",
+   "en": "windowsill",
+   "hi": "खिड़की की सिल"
+  },
+  "home.living.pl_0168": {
+   "ar": "أهلا بكم",
+   "en": "welcome home",
+   "hi": "स्वागत है"
+  },
+  "home.living.pl_0763_a1": {
+   "ar": "غرفة المعيشة",
+   "en": "living room",
+   "hi": "बैठक"
+  },
+  "home.living.pl_0764_a1": {
+   "ar": "أريكة طويلة",
+   "en": "long sofa",
+   "hi": "लंबा सोफा"
+  },
+  "home.living.pl_0765_a1": {
+   "ar": "كرسي خشبي",
+   "en": "wooden chair",
+   "hi": "लकड़ी की कुर्सी"
+  },
+  "home.living.pl_0766_a1": {
+   "ar": "طاولة مستديرة",
+   "en": "round table",
+   "hi": "गोल मेज"
+  },
+  "home.living.pl_0767_a1": {
+   "ar": "سجادة غرفة",
+   "en": "room carpet",
+   "hi": "कमरे का कालीन"
+  },
+  "home.living.pl_0768_a1": {
+   "ar": "نافذة كبيرة",
+   "en": "large window",
+   "hi": "बड़ी खिड़की"
+  },
+  "home.living.pl_0769_a1": {
+   "ar": "الباب الأمامي",
+   "en": "front door",
+   "hi": "मुख्य दरवाजा"
+  },
+  "home.living.pl_0770_a1": {
+   "ar": "جدار أبيض",
+   "en": "white wall",
+   "hi": "सफेद दीवार"
+  },
+  "home.living.pl_0772_a1": {
+   "ar": "كرسي مريح",
+   "en": "comfortable armchair",
+   "hi": "आरामदायक कुर्सी"
+  },
+  "home.living.pl_0830_a2": {
+   "ar": "خزانة كتب",
+   "en": "bookcase",
+   "hi": "किताबों की अलमारी"
+  },
+  "home.living.pl_0832_a2": {
+   "ar": "صورة على الحائط",
+   "en": "picture on wall",
+   "hi": "दीवार पर तस्वीर"
+  },
+  "home.living.pl_0833_a2": {
+   "ar": "مزهرية زجاجية",
+   "en": "glass vase",
+   "hi": "कांच का फूलदान"
+  },
+  "home.living.pl_0834_a2": {
+   "ar": "ساعة حائط",
+   "en": "wall clock",
+   "hi": "दीवार घड़ी"
+  },
+  "home.living.pl_0835_a2": {
+   "ar": "سقف مرتفع",
+   "en": "high ceiling",
+   "hi": "ऊंची छत"
+  },
+  "home.living.pl_0836_a2": {
+   "ar": "أرضية خشبية",
+   "en": "wooden floor",
+   "hi": "लकड़ी का फर्श"
+  },
+  "home.living.pl_0837_a2": {
+   "ar": "أجزاء الأثاث",
+   "en": "furniture parts",
+   "hi": "फर्नीचर के हिस्से"
+  },
+  "home.living.pl_1575_a2": {
+   "ar": "وسادة أريكة مزخرفة",
+   "en": "decorative sofa cushion",
+   "hi": "सजावटी सोफा तकिया"
+  },
+  "home.living.pl_1576_a2": {
+   "ar": "ستارة صالة خفيفة",
+   "en": "light living curtain",
+   "hi": "हल्का पर्दा"
+  },
+  "home.living.pl_5820_a1": {
+   "ar": "باب أمامي آمن",
+   "en": "safe front door",
+   "hi": "सुरक्षित मुख्य दरवाजा"
+  },
+  "home.living.pl_5823_a1": {
+   "ar": "كرسي استرخاء مريح",
+   "en": "comfortable lounge armchair",
+   "hi": "आरामदायक कुर्सी"
+  },
+  "home.living.pl_5892_a2": {
+   "ar": "خزانة خشبية برفوف",
+   "en": "wooden shelf cabinet",
+   "hi": "लकड़ी की अलमारी"
+  },
+  "home.living.pl_5900_a2": {
+   "ar": "وسادة أريكة مزخرفة",
+   "en": "decorative sofa cushion",
+   "hi": "सजावटी सोफा तकिया"
+  },
+  "life.body_health.pl_0298": {
+   "ar": "طبيب",
+   "en": "doctor",
+   "hi": "डॉक्टर"
+  },
+  "life.body_health.pl_0348": {
+   "ar": "زكام",
+   "en": "runny nose",
+   "hi": "जुकाम"
+  },
+  "life.body_health.pl_0349": {
+   "ar": "مستشفى",
+   "en": "hospital",
+   "hi": "अस्पताल"
+  },
+  "life.body_health.pl_0350": {
+   "ar": "صيدلية",
+   "en": "pharmacy",
+   "hi": "दवाखाना"
+  },
+  "life.body_health.pl_0351": {
+   "ar": "وصفة طبية",
+   "en": "medical prescription",
+   "hi": "डॉक्टर का पर्चा"
+  },
+  "life.body_health.pl_0352": {
+   "ar": "مرفق",
+   "en": "elbow",
+   "hi": "कोहनी"
+  },
+  "life.body_health.pl_0353": {
+   "ar": "صحي",
+   "en": "healthy",
+   "hi": "स्वस्थ"
+  },
+  "life.body_health.pl_0949_a1": {
+   "ar": "مقدمة الرأس",
+   "en": "front of head"
+  },
+  "life.body_health.pl_0950_a1": {
+   "ar": "العين اليمنى",
+   "en": "right eye",
+   "hi": "दाहिनी आंख"
+  },
+  "life.body_health.pl_0951_a1": {
+   "ar": "الأذن اليسرى",
+   "en": "left ear",
+   "hi": "बायां कान"
+  },
+  "life.body_health.pl_0952_a1": {
+   "ar": "طرف الأنف",
+   "en": "tip of nose",
+   "hi": "नाक की नोक"
+  },
+  "life.body_health.pl_0953_a1": {
+   "ar": "تجويف الفم",
+   "en": "oral cavity",
+   "hi": "मुंह के अंदर"
+  },
+  "life.body_health.pl_0954_a1": {
+   "ar": "باطن الكف",
+   "en": "palm of hand",
+   "hi": "हथेली"
+  },
+  "life.body_health.pl_0955_a1": {
+   "ar": "باطن القدم",
+   "en": "sole of foot",
+   "hi": "पैर का तलवा"
+  },
+  "life.body_health.pl_0956_a1": {
+   "ar": "نبض القلب",
+   "en": "heartbeat",
+   "hi": "दिल की धड़कन"
+  },
+  "life.body_health.pl_0957_a1": {
+   "ar": "سن أمامي",
+   "en": "front tooth",
+   "hi": "सामने का दांत"
+  },
+  "life.body_health.pl_0958_a1": {
+   "ar": "خصلة شعر",
+   "en": "strand of hair",
+   "hi": "बालों की लट"
+  },
+  "life.body_health.pl_0959_a1": {
+   "ar": "الحالة الصحية",
+   "en": "health condition",
+   "hi": "स्वास्थ्य स्थिति"
+  },
+  "life.body_health.pl_1011_a2": {
+   "ar": "ملامح الوجه",
+   "en": "facial features",
+   "hi": "चेहरे के नक्श"
+  },
+  "life.body_health.pl_1012_a2": {
+   "ar": "عضلة الرقبة",
+   "en": "neck muscle",
+   "hi": "गर्दन की मांसपेशी"
+  },
+  "life.body_health.pl_1013_a2": {
+   "ar": "عظم الكتف",
+   "en": "shoulder bone",
+   "hi": "कंधे की हड्डी"
+  },
+  "life.body_health.pl_1014_a2": {
+   "ar": "إصبع السبابة",
+   "en": "index finger",
+   "hi": "तर्जनी उंगली"
+  },
+  "life.body_health.pl_1015_a2": {
+   "ar": "بطة الساق",
+   "en": "calf of leg",
+   "hi": "पैर की पिंडली"
+  },
+  "life.body_health.pl_1016_a2": {
+   "ar": "مفصل الركبة",
+   "en": "knee joint",
+   "hi": "घुटने का जोड़"
+  },
+  "life.body_health.pl_1017_a2": {
+   "ar": "أسفل الظهر",
+   "en": "lower back"
+  },
+  "life.body_health.pl_1018_a2": {
+   "ar": "الجهاز الهضمي",
+   "en": "digestive system",
+   "hi": "पाचन तंत्र"
+  },
+  "life.body_health.pl_1019_a2": {
+   "ar": "قرص دواء",
+   "en": "medical tablet",
+   "hi": "दवाई की गोली"
+  },
+  "life.body_health.pl_1020_a2": {
+   "ar": "طبيب الأسرة",
+   "en": "family doctor",
+   "hi": "पारिवारिक डॉक्टर"
+  },
+  "life.body_health.pl_1725_a1": {
+   "ar": "يد قوية صحية",
+   "en": "strong healthy hand",
+   "hi": "मजबूत स्वस्थ हाथ"
+  },
+  "life.body_health.pl_1726_a1": {
+   "ar": "نبض هادئ طبيعي",
+   "en": "calm normal pulse",
+   "hi": "शांत सामान्य नाड़ी"
+  },
+  "life.body_health.pl_1798_a2": {
+   "ar": "نوم عميق مريح",
+   "en": "deep restorative sleep",
+   "hi": "गहरी आरामदायक नींद"
+  },
+  "life.body_health.pl_1799_a2": {
+   "ar": "صحة بدنية جيدة",
+   "en": "good physical health",
+   "hi": "अच्छा शारीरिक स्वास्थ्य"
+  },
+  "life.body_health.pl_6039_a1": {
+   "ar": "مقدمة الرأس",
+   "en": "front of head"
+  },
+  "life.body_health.pl_6040_a1": {
+   "ar": "عين يمنى صحية",
+   "en": "healthy right eye",
+   "hi": "स्वस्थ दाहिनी आंख"
+  },
+  "life.body_health.pl_6041_a1": {
+   "ar": "أذن يسرى صحية",
+   "en": "healthy left ear",
+   "hi": "स्वस्थ बायां कान"
+  },
+  "life.body_health.pl_6042_a1": {
+   "ar": "طرف أنف حساس",
+   "en": "sensitive nose tip"
+  },
+  "life.body_health.pl_6043_a1": {
+   "ar": "داخل تجويف الفم",
+   "en": "inside oral cavity",
+   "hi": "मुंह के अंदर"
+  },
+  "life.body_health.pl_6044_a1": {
+   "ar": "راحة يد مفتوحة",
+   "en": "open hand palm",
+   "hi": "खुली हथेली"
+  },
+  "life.body_health.pl_6045_a1": {
+   "ar": "باطن القدم السفلي",
+   "en": "bottom foot sole",
+   "hi": "पैर का तलवा"
+  },
+  "life.body_health.pl_6046_a1": {
+   "ar": "إيقاع قلب منتظم",
+   "en": "steady heart rhythm"
+  },
+  "life.body_health.pl_6047_a1": {
+   "ar": "سن أمامي صحي",
+   "en": "healthy front tooth"
+  },
+  "life.body_health.pl_6048_a1": {
+   "ar": "خصلة شعر كثيفة",
+   "en": "thick hair strand"
+  },
+  "life.body_health.pl_6049_a1": {
+   "ar": "الحالة الصحية العامة",
+   "en": "general health condition",
+   "hi": "सामान्य स्वास्थ्य स्थिति"
+  },
+  "life.body_health.pl_6051_a1": {
+   "ar": "نبض هادئ طبيعي",
+   "en": "calm normal pulse",
+   "hi": "शांत सामान्य नाड़ी"
+  },
+  "life.clothing.pl_0226": {
+   "ar": "ملابس",
+   "en": "clothing",
+   "hi": "कपड़े"
+  },
+  "life.clothing.pl_0281": {
+   "ar": "قفاز",
+   "en": "glove",
+   "hi": "दस्ताना"
+  },
+  "life.clothing.pl_0284": {
+   "ar": "نظارات",
+   "en": "glasses",
+   "hi": "चश्मा"
+  },
+  "life.clothing.pl_0336": {
+   "ar": "معطف مطر",
+   "en": "raincoat",
+   "hi": "बरसाती कोट"
+  },
+  "life.clothing.pl_0342": {
+   "ar": "وشاح",
+   "en": "scarf",
+   "hi": "दुपट्टा"
+  },
+  "life.clothing.pl_0344": {
+   "ar": "يرتدي ملابس",
+   "en": "to get dressed",
+   "hi": "कपड़े पहनना"
+  },
+  "life.clothing.pl_0938_a1": {
+   "ar": "قميص أنيق",
+   "en": "elegant shirt",
+   "hi": "सुंदर शर्ट"
+  },
+  "life.clothing.pl_0940_a1": {
+   "ar": "حذاء جلدي",
+   "en": "leather shoe",
+   "hi": "चमड़े का जूता"
+  },
+  "life.clothing.pl_0942_a1": {
+   "ar": "معطف شتوي",
+   "en": "winter coat",
+   "hi": "सर्दी का कोट"
+  },
+  "life.clothing.pl_0943_a1": {
+   "ar": "سترة خفيفة",
+   "en": "light jacket",
+   "hi": "हल्की जैकेट"
+  },
+  "life.clothing.pl_0944_a1": {
+   "ar": "قبعة دافئة",
+   "en": "warm hat",
+   "hi": "गर्म टोपी"
+  },
+  "life.clothing.pl_0945_a1": {
+   "ar": "فستان صيفي",
+   "en": "summer dress",
+   "hi": "गर्मी की पोशाक"
+  },
+  "life.clothing.pl_0947_a1": {
+   "ar": "قميص رياضي",
+   "en": "sports t-shirt",
+   "hi": "स्पोर्ट्स टी-शर्ट"
+  },
+  "life.clothing.pl_0948_a1": {
+   "ar": "ملابس يومية",
+   "en": "everyday clothing",
+   "hi": "रोजमर्रा के कपड़े"
+  },
+  "life.clothing.pl_1002_a2": {
+   "ar": "وشاح صوفي",
+   "en": "wool scarf",
+   "hi": "ऊनी मफलर"
+  },
+  "life.clothing.pl_1003_a2": {
+   "ar": "قفاز شتوي",
+   "en": "winter glove",
+   "hi": "सर्दी का दस्ताना"
+  },
+  "life.clothing.pl_1005_a2": {
+   "ar": "حقيبة كتف",
+   "en": "shoulder bag",
+   "hi": "कंधे का बैग"
+  },
+  "life.clothing.pl_1006_a2": {
+   "ar": "نظارات شمسية",
+   "en": "sunglasses",
+   "hi": "धूप का चश्मा"
+  },
+  "life.food_drink.pl_6007_a1": {
+   "ar": "لحم مشوي طري",
+   "en": "juicy roasted meat",
+   "hi": "रसीला भुना मांस"
+  },
+  "life.food_drink.pl_6008_a1": {
+   "ar": "صدر دجاج طري",
+   "en": "tender chicken breast",
+   "hi": "नरम चिकन ब्रेस्ट"
+  },
+  "life.food_drink.pl_6009_a1": {
+   "ar": "سمك بحري طازج",
+   "en": "fresh sea fish",
+   "hi": "ताजी समुद्री मछली"
+  },
+  "life.food_drink.pl_6010_a1": {
+   "ar": "شوربة منزلية ساخنة",
+   "en": "hot homemade soup"
+  },
+  "life.food_drink.pl_6011_a1": {
+   "ar": "ماء شرب بارد",
+   "en": "cold drinking water"
+  },
+  "life.food_drink.pl_6012_a1": {
+   "ar": "خبز جاودار دافئ",
+   "en": "warm rye bread"
+  },
+  "life.food_drink.pl_6077_a2": {
+   "ar": "زبدة طبيعية طازجة",
+   "en": "fresh natural butter",
+   "hi": "ताजा प्राकृतिक मक्खन"
+  },
+  "life.food_drink.pl_6078_a2": {
+   "ar": "زبادي أبيض طبيعي",
+   "en": "natural white yogurt",
+   "hi": "सादा सफेद दही"
+  },
+  "life.food_drink.pl_6079_a2": {
+   "ar": "عسل زهور طبيعي",
+   "en": "natural flower honey"
+  },
+  "life.food_drink.pl_6080_a2": {
+   "ar": "مربى فواكه منزلي",
+   "en": "homemade fruit jam"
+  },
+  "life.food_drink.pl_6081_a2": {
+   "ar": "زيتون أسود ناضج",
+   "en": "ripe black olives",
+   "hi": "पका काला जैतून"
+  },
+  "life.food_drink.pl_6082_a2": {
+   "ar": "سلطة خضار طازجة",
+   "en": "fresh vegetable salad",
+   "hi": "ताजा सब्जी सलाद"
+  },
+  "life.food_drink.pl_6083_a2": {
+   "ar": "معكرونة إيطالية مطبوخة",
+   "en": "cooked italian pasta",
+   "hi": "पका हुआ पास्ता"
+  },
+  "life.food_drink.pl_6084_a2": {
+   "ar": "عصير برتقال طازج",
+   "en": "fresh orange juice"
+  },
+  "life.food_drink.pl_6085_a2": {
+   "ar": "إفطار صباحي مشبع",
+   "en": "hearty morning breakfast"
+  },
+  "life.food_drink.pl_6086_a2": {
+   "ar": "عشاء مسائي خفيف",
+   "en": "light evening dinner"
+  },
+  "life.kids_play.doll": {
+   "ar": "دمية",
+   "en": "doll",
+   "hi": "गुड़िया"
+  },
+  "life.meat_fish.halal_meat": {
+   "ar": "لحم حلال",
+   "en": "halal meat",
+   "hi": "हलाल मांस"
+  },
+  "life.produce.pl_0183": {
+   "ar": "تفاحة",
+   "en": "apple",
+   "hi": "सेब"
+  },
+  "life.produce.pl_0184": {
+   "ar": "موزة",
+   "en": "banana",
+   "hi": "केला"
+  },
+  "life.produce.pl_0185": {
+   "ar": "برتقالة",
+   "en": "orange",
+   "hi": "संतरा"
+  },
+  "life.produce.pl_0255": {
+   "ar": "فلفل رومي",
+   "en": "bell pepper",
+   "hi": "शिमला मिर्च"
+  },
+  "life.produce.pl_0311": {
+   "ar": "برقوق",
+   "en": "plum",
+   "hi": "आलूबुखारा"
+  },
+  "life.produce.pl_0317": {
+   "ar": "بقدونس",
+   "en": "parsley",
+   "hi": "अजमोद"
+  },
+  "life.produce.pl_0905_a1": {
+   "ar": "تفاحة حمراء",
+   "en": "red apple",
+   "hi": "लाल सेब"
+  },
+  "life.produce.pl_0906_a1": {
+   "ar": "موزة صفراء",
+   "en": "yellow banana",
+   "hi": "पीला केला"
+  },
+  "life.produce.pl_0907_a1": {
+   "ar": "برتقالة طازجة",
+   "en": "fresh orange",
+   "hi": "ताजा संतरा"
+  },
+  "life.produce.pl_0908_a1": {
+   "ar": "عنقود عنب",
+   "en": "bunch of grapes",
+   "hi": "अंगूर का गुच्छा"
+  },
+  "life.produce.pl_0909_a1": {
+   "ar": "فراولة حلوة",
+   "en": "sweet strawberry",
+   "hi": "मीठी स्ट्रॉबेरी"
+  },
+  "life.produce.pl_0910_a1": {
+   "ar": "بطيخ صيفي",
+   "en": "summer watermelon",
+   "hi": "गर्मी का तरबूज"
+  },
+  "life.produce.pl_0911_a1": {
+   "ar": "طماطم كرزية",
+   "en": "cherry tomato",
+   "hi": "चेरी टमाटर"
+  },
+  "life.produce.pl_0912_a1": {
+   "ar": "خيار مقرمش",
+   "en": "crunchy cucumber",
+   "hi": "कुरकुरा खीरा"
+  },
+  "life.produce.pl_0913_a1": {
+   "ar": "بطاطس مسلوقة",
+   "en": "boiled potato",
+   "hi": "उबला आलू"
+  },
+  "life.produce.pl_0914_a1": {
+   "ar": "بصل أبيض",
+   "en": "white onion",
+   "hi": "सफेद प्याज"
+  },
+  "life.produce.pl_0915_a1": {
+   "ar": "جزر حلو",
+   "en": "sweet carrot",
+   "hi": "मीठी गाजर"
+  },
+  "life.produce.pl_0971_a2": {
+   "ar": "كمثرى ناضجة",
+   "en": "ripe pear",
+   "hi": "पकी नाशपाती"
+  },
+  "life.produce.pl_0972_a2": {
+   "ar": "خوخ مخملي",
+   "en": "velvety peach",
+   "hi": "मखमली आड़ू"
+  },
+  "life.produce.pl_0973_a2": {
+   "ar": "كرز داكن",
+   "en": "dark cherry",
+   "hi": "गहरी चेरी"
+  },
+  "life.produce.pl_0974_a2": {
+   "ar": "رمان أحمر",
+   "en": "red pomegranate",
+   "hi": "लाल अनार"
+  },
+  "life.produce.pl_0975_a2": {
+   "ar": "ليمون حامض",
+   "en": "sour lemon",
+   "hi": "खट्टा नींबू"
+  },
+  "life.produce.pl_0976_a2": {
+   "ar": "فص ثوم",
+   "en": "garlic clove",
+   "hi": "लहसुन की कली"
+  },
+  "life.produce.pl_0977_a2": {
+   "ar": "فلفل حلو",
+   "en": "sweet pepper",
+   "hi": "मीठी मिर्च"
+  },
+  "life.produce.pl_0978_a2": {
+   "ar": "باذنجان بنفسجي",
+   "en": "purple eggplant",
+   "hi": "बैंगनी बैंगन"
+  },
+  "life.produce.pl_0979_a2": {
+   "ar": "كوسة خضراء",
+   "en": "green zucchini",
+   "hi": "हरी तोरी"
+  },
+  "life.produce.pl_0980_a2": {
+   "ar": "خس طازج",
+   "en": "fresh lettuce",
+   "hi": "ताजा सलाद पत्ता"
+  },
+  "life.produce.pl_1674_a1": {
+   "ar": "ليمون أصفر حامض",
+   "en": "sour yellow lemon",
+   "hi": "खट्टा पीला नींबू"
+  },
+  "life.produce.pl_1750_a2": {
+   "ar": "ملفوف أبيض طازج",
+   "en": "fresh white cabbage",
+   "hi": "ताजी सफेद गोभी"
+  },
+  "life.produce.pl_1751_a2": {
+   "ar": "سبانخ أخضر طازج",
+   "en": "fresh green spinach",
+   "hi": "ताजा हरा पालक"
+  },
+  "life.produce.pl_5987_a1": {
+   "ar": "تفاحة حمراء حلوة",
+   "en": "sweet red apple",
+   "hi": "मीठा लाल सेब"
+  },
+  "life.produce.pl_5988_a1": {
+   "ar": "موزة صفراء ناضجة",
+   "en": "ripe yellow banana",
+   "hi": "पका पीला केला"
+  },
+  "life.produce.pl_5989_a1": {
+   "ar": "برتقالة طازجة عصيرية",
+   "en": "fresh juicy orange",
+   "hi": "ताजा रसीला संतरा"
+  },
+  "life.produce.pl_5990_a1": {
+   "ar": "عنقود عنب ناضج",
+   "en": "ripe grape bunch",
+   "hi": "पका अंगूर गुच्छा"
+  },
+  "life.produce.pl_5991_a1": {
+   "ar": "فراولة طازجة حلوة",
+   "en": "sweet fresh strawberry",
+   "hi": "मीठी ताजी स्ट्रॉबेरी"
+  },
+  "life.produce.pl_5992_a1": {
+   "ar": "بطيخ صيفي عصيري",
+   "en": "juicy summer watermelon",
+   "hi": "रसीला गरमी तरबूज"
+  },
+  "life.produce.pl_5993_a1": {
+   "ar": "طماطم كرزية صغيرة",
+   "en": "small cherry tomatoes",
+   "hi": "छोटे चेरी टमाटर"
+  },
+  "life.produce.pl_5994_a1": {
+   "ar": "خيار أخضر مقرمش",
+   "en": "crunchy green cucumber",
+   "hi": "कुरकुरा हरा खीरा"
+  },
+  "life.produce.pl_5995_a1": {
+   "ar": "بطاطس مسلوقة ساخنة",
+   "en": "hot boiled potatoes",
+   "hi": "गरम उबले आलू"
+  },
+  "life.produce.pl_5996_a1": {
+   "ar": "بصل أبيض طازج",
+   "en": "fresh white onion",
+   "hi": "ताजा सफेद प्याज"
+  },
+  "life.produce.pl_5997_a1": {
+   "ar": "جزر برتقالي حلو",
+   "en": "sweet orange carrot",
+   "hi": "मीठी नारंगी गाजर"
+  },
+  "life.produce.pl_5998_a1": {
+   "ar": "كمثرى ناضجة عصيرية",
+   "en": "ripe juicy pear",
+   "hi": "पकी रसीली नाशपाती"
+  },
+  "life.produce.pl_5999_a1": {
+   "ar": "ليمون أصفر حامض",
+   "en": "sour yellow lemon",
+   "hi": "खट्टा पीला नींबू"
+  },
+  "life.produce.pl_6065_a2": {
+   "ar": "كمثرى ناضجة طرية",
+   "en": "soft ripe pear",
+   "hi": "नरम पकी नाशपाती"
+  },
+  "life.produce.pl_6066_a2": {
+   "ar": "خوخ حلو مخملي",
+   "en": "velvety sweet peach",
+   "hi": "मखमली मीठा आड़ू"
+  },
+  "life.produce.pl_6067_a2": {
+   "ar": "كرز حلو داكن",
+   "en": "dark sweet cherry",
+   "hi": "गहरी मीठी चेरी"
+  },
+  "life.produce.pl_6068_a2": {
+   "ar": "رمان أحمر ناضج",
+   "en": "red ripe pomegranate",
+   "hi": "लाल पका अनार"
+  },
+  "life.produce.pl_6069_a2": {
+   "ar": "ليمون حامض عطري",
+   "en": "aromatic sour lemon",
+   "hi": "सुगंधित खट्टा नींबू"
+  },
+  "life.produce.pl_6070_a2": {
+   "ar": "فص ثوم لاذع",
+   "en": "sharp garlic clove",
+   "hi": "तीखी लहसुन कली"
+  },
+  "life.produce.pl_6071_a2": {
+   "ar": "فلفل أخضر حلو",
+   "en": "sweet green pepper",
+   "hi": "मीठी हरी मिर्च"
+  },
+  "life.produce.pl_6072_a2": {
+   "ar": "باذنجان بنفسجي طازج",
+   "en": "fresh purple eggplant",
+   "hi": "ताजा बैंगनी बैंगन"
+  },
+  "life.produce.pl_6073_a2": {
+   "ar": "كوسة خضراء طرية",
+   "en": "young green zucchini",
+   "hi": "ताजी हरी तोरी"
+  },
+  "life.produce.pl_6074_a2": {
+   "ar": "خس أخضر مقرمش",
+   "en": "crunchy green lettuce",
+   "hi": "कुरकुरा हरा सलाद"
+  },
+  "life.produce.pl_6075_a2": {
+   "ar": "ملفوف أبيض طازج",
+   "en": "fresh white cabbage",
+   "hi": "ताजी सफेद गोभी"
+  },
+  "life.produce.pl_6076_a2": {
+   "ar": "سبانخ أخضر طازج",
+   "en": "fresh green spinach",
+   "hi": "ताजा हरा पालक"
+  },
+  "life.spices_grains.pl_0212": {
+   "ar": "فاصوليا",
+   "en": "beans",
+   "hi": "फलियां"
+  },
+  "life.spices_grains.pl_0214": {
+   "ar": "ذرة",
+   "en": "corn",
+   "hi": "मक्का"
+  },
+  "life.spices_grains.pl_0273": {
+   "ar": "حنطة سوداء",
+   "en": "buckwheat",
+   "hi": "कुट्टू"
+  },
+  "life.spices_grains.pl_0278": {
+   "ar": "توابل",
+   "en": "spices",
+   "hi": "मसाले"
+  },
+  "life.spices_grains.pl_0330": {
+   "ar": "يانسون",
+   "en": "anise",
+   "hi": "सौंफ"
+  },
+  "life.spices_grains.pl_0331": {
+   "ar": "ورق غار",
+   "en": "bay leaf",
+   "hi": "तेज पत्ता"
+  },
+  "life.spices_grains.pl_0333": {
+   "ar": "بازلاء",
+   "en": "peas",
+   "hi": "मटर"
+  },
+  "life.spices_grains.pl_0334": {
+   "ar": "سميد",
+   "en": "semolina",
+   "hi": "सूजी"
+  },
+  "life.spices_grains.pl_0335": {
+   "ar": "حبوب كاملة",
+   "en": "whole grain",
+   "hi": "साबुत अनाज"
+  },
+  "life.spices_grains.pl_0927_a1": {
+   "ar": "ملح الطعام",
+   "en": "table salt",
+   "hi": "खाने का नमक"
+  },
+  "life.spices_grains.pl_0928_a1": {
+   "ar": "سكر أبيض",
+   "en": "white sugar",
+   "hi": "सफेद चीनी"
+  },
+  "life.spices_grains.pl_0929_a1": {
+   "ar": "أرز أبيض",
+   "en": "white rice",
+   "hi": "सफेद चावल"
+  },
+  "life.spices_grains.pl_0930_a1": {
+   "ar": "دقيق القمح",
+   "en": "wheat flour",
+   "hi": "गेहूं का आटा"
+  },
+  "life.spices_grains.pl_0931_a1": {
+   "ar": "فلفل مطحون",
+   "en": "ground pepper",
+   "hi": "पिसी काली मिर्च"
+  },
+  "life.spices_grains.pl_0932_a1": {
+   "ar": "عدس أحمر",
+   "en": "red lentils",
+   "hi": "लाल मसूर दाल"
+  },
+  "life.spices_grains.pl_0933_a1": {
+   "ar": "حمص مطبوخ",
+   "en": "cooked chickpeas",
+   "hi": "उबले चने"
+  },
+  "life.spices_grains.pl_0934_a1": {
+   "ar": "فاصوليا بيضاء",
+   "en": "white beans",
+   "hi": "सफेद राजमा"
+  },
+  "life.spices_grains.pl_0935_a1": {
+   "ar": "سنابل القمح",
+   "en": "wheat ears",
+   "hi": "गेहूं की बालियां"
+  },
+  "life.spices_grains.pl_0936_a1": {
+   "ar": "حبوب الذرة",
+   "en": "corn kernels",
+   "hi": "मक्के के दाने"
+  },
+  "life.spices_grains.pl_0937_a1": {
+   "ar": "أوراق النعناع",
+   "en": "mint leaves",
+   "hi": "पुदीने के पत्ते"
+  },
+  "life.spices_grains.pl_0991_a2": {
+   "ar": "كمون مطحون",
+   "en": "ground cumin",
+   "hi": "पिसा जीरा"
+  },
+  "life.spices_grains.pl_0992_a2": {
+   "ar": "قرفة مطحونة",
+   "en": "ground cinnamon",
+   "hi": "पिसी दालचीनी"
+  },
+  "life.spices_grains.pl_0993_a2": {
+   "ar": "زعتر بري",
+   "en": "wild thyme",
+   "hi": "जंगली अजवायन"
+  },
+  "life.spices_grains.pl_0994_a2": {
+   "ar": "بذور السمسم",
+   "en": "sesame seeds",
+   "hi": "तिल के बीज"
+  },
+  "life.spices_grains.pl_0995_a2": {
+   "ar": "برغل ناعم",
+   "en": "fine bulgur",
+   "hi": "बारीक दलिया"
+  },
+  "life.spices_grains.pl_0996_a2": {
+   "ar": "شوفان",
+   "en": "oatmeal",
+   "hi": "ओट्स"
   }
  },
  "items": {
