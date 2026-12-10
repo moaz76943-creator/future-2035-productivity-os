@@ -5,8 +5,6 @@ Keeps single plain lowercase words that no hand CSV already has, passing rules.c
 Rejects are counted by reason so each batch can print a report.
 """
 import collections
-import csv
-import glob
 import os
 import re
 import sys
@@ -46,16 +44,9 @@ def inflected(w, vocab):
 
 
 def existing_en(root):
-    """English words already in the app: from the fast index when present, else by reading the CSVs."""
-    if os.path.exists(wordindex.db_path(root)):
-        db = wordindex.connect(root)
-        return {r[0] for r in db.execute("SELECT DISTINCT en FROM words WHERE en!=''")}
-    seen = set()
-    for path in glob.glob(os.path.join(root, 'packs', 'hand', '*.csv')):
-        with open(path, encoding='utf-8', newline='') as f:
-            for r in csv.DictReader(f):
-                seen.add((r.get('en') or '').strip().lower())
-    return seen
+    """English words already in the app, from the always-fresh word index."""
+    db = wordindex.connect(root)
+    return {r[0] for r in db.execute("SELECT DISTINCT en FROM words WHERE en!=''")}
 
 
 def pick(root, count, skip=0, ranked=None):

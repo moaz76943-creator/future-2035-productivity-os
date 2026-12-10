@@ -4,16 +4,21 @@ Source policy: words are written by Claude from its own knowledge of each langua
 No dictionary, PanLex or Wikidata data is copied. The frequency list (wordfreq) is used only to rank English concepts.
 No native speaker has reviewed any word. Unsure words are left empty, never guessed.
 
-## FIRST STEP of every session: the word index (saves reading 200k CSV lines)
-`python3 tool/ai/packs/wordindex.py build .` (3.5 s, writes git-ignored build/wordindex.sqlite), then:
-- `has . es casa` exit 0 = exists (prints where), exit 1 = absent.   - `find . lamp [lang]` search words/English.
-- `new . es list.txt` keep only words not yet in `es`.             - `gaps . es 50` English concepts with no `es` word.
-- `stats .` unique words per language. Rebuild after every merge. Never read packs/hand/*.csv whole.
+## FIRST STEP of every session: the word index (never read packs/hand/*.csv whole)
+It refreshes itself: every command re-reads only source files whose size/mtime changed, so any word added by any
+tool or `git pull` is searchable at once, with zero tokens. Run from the repo root:
+- `python3 tool/ai/packs/wordindex.py has . es casa` exit 0 = exists (`~` = same word without accents), 1 = absent
+- `... plan . es 300 /tmp/x.tsv` English<TAB>Arabic concepts `es` still lacks (uses the Arabic bridge of old lists): fill the `es` column only
+- `... new . es list.txt` | `find . lamp [lang]` | `gaps` is now `plan`
+- `... coverage .` all 71 languages: words, concepts, remaining to 20,000 | `stats .`
+- `... audit . es` project word checks on every word | `dupes . es` | `sample . es 50 7` random review words
+Languages and scripts come from lib/l10n/languages.json, never from a hand-written list.
 
 ## Tools (tool/ai/packs/)
 - `freq_candidates.py <root> <count> <out.txt> [skip]` picks new English concepts by rank; skips existing, inflected, excluded-topic words.
 - `freq_build.py <root> <branch> <name> <langs> rows.tsv...` validates TSV rows (en, ar, langs...) and writes `packs/hand/<name>.csv`; prints added/rejected.
-- Tests: `test_freq_candidates.py`, `test_freq_build.py`.
+- `wordindex.py` (+ `wordindex_rows.py`, `wordindex_reports.py`): the index above.
+- Tests: `test_freq_candidates.py`, `test_freq_build.py`, `test_wordindex.py`.
 
 ## Status
 | batch | branch | concepts | languages | state |

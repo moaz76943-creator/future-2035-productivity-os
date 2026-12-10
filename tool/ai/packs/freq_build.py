@@ -8,35 +8,28 @@ no duplicates in the topic, nothing blocked by rules.py. A word the writer was u
 import collections
 import csv
 import os
-import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import freq_candidates  # noqa: E402
 import hand  # noqa: E402
+import quality  # noqa: E402
 import rules  # noqa: E402
-
-SCRIPTS = {'ar': 'Arab', 'fa': 'Arab', 'ur': 'Arab', 'ru': 'Cyrl', 'uk': 'Cyrl', 'bg': 'Cyrl', 'sr': 'Cyrl',
-           'el': 'Grek', 'he': 'Hebr', 'hi': 'Deva', 'bn': 'Beng', 'th': 'Thai', 'ko': 'Hang',
-           'ja': 'Jpan', 'zh': 'Hans', 'zh_Hant': 'Hant'}
-RANGES = {'Arab': r'؀-ۿݐ-ݿࢠ-ࣿ', 'Cyrl': r'Ѐ-ӿ', 'Grek': r'Ͱ-Ͽἀ-῿',
-          'Hebr': r'֐-׿', 'Deva': r'ऀ-ॿ', 'Beng': r'ঀ-৿', 'Thai': r'฀-๿',
-          'Hang': r'가-힯', 'Jpan': r'぀-ヿ一-鿿', 'Hans': r'一-鿿', 'Hant': r'一-鿿'}
-LATIN = r'A-Za-zÀ-ɏḀ-ỿ'
+import wordindex_reports as rep  # noqa: E402
 
 
-def word_ok(word, lang):
-    """Returns None when fine, else the reason it is rejected."""
+
+def word_ok(word, lang, root='.'):
+    """None when fine, else the reason. Uses the project's own checks and the script from languages.json."""
     w = word.strip()
-    if not w or len(w) > 40 or '\n' in w:
-        return 'empty or too long'
-    if re.search(r'\d', w):
-        return 'contains digits'
+    if not w:
+        return 'empty'
     if len(w.split()) > 3:
         return 'not a short term'
-    ranges = RANGES.get(SCRIPTS.get(lang, 'Latn'), LATIN)
-    if not re.fullmatch(rf"[{ranges}̀-ͯـ '\-’·.]+", w):
-        return 'wrong script'
+    script = (rep.languages(root).get(lang) or {}).get('script')
+    errs, _ = quality.word_problems(w, lang, script)
+    if errs:
+        return errs[0]
     if lang == 'ar' and rules.BANNED_AR.search(w):
         return 'blocked (Arabic rules)'
     if rules.BANNED.search(w) or rules.screen(w):
@@ -44,7 +37,7 @@ def word_ok(word, lang):
     return None
 
 
-def build(rows_files, langs, branch):
+def build(rows_files, langs, branch, root='.'):
     """Returns (csv_rows, added Counter, rejected Counter of (lang, reason))."""
     seen, out = set(), []
     added, rej = collections.Counter(), collections.Counter()
@@ -63,12 +56,12 @@ def build(rows_files, langs, branch):
                 if freq_candidates.TOPIC.match(en) or rules.concept_problem(hand.concept_id(en), {'en': en}):
                     rej[('-', 'English concept blocked')] += 1
                     continue
-                if word_ok(cells['ar'], 'ar'):
-                    rej[('ar', word_ok(cells['ar'], 'ar'))] += 1
+                if word_ok(cells['ar'], 'ar', root):
+                    rej[('ar', word_ok(cells['ar'], 'ar', root))] += 1
                     continue            # the Arabic pivot is required for a shared concept
                 row = {'branch': branch, 'en': en, 'ar': cells['ar']}
                 for lg in langs:
-                    why = word_ok(cells[lg], lg) if cells[lg] else 'empty'
+                    why = word_ok(cells[lg], lg, root) if cells[lg] else 'empty'
                     if why:
                         row[lg] = ''
                         rej[(lg, why)] += 1
@@ -83,7 +76,7 @@ def build(rows_files, langs, branch):
 
 def main(argv):
     root, branch, name, langs, files = argv[1], argv[2], argv[3], argv[4].split(','), argv[5:]
-    out, added, rej = build(files, langs, branch)
+    out, added, rej = build(files, langs, branch, root)
     path = os.path.join(root, 'packs', 'hand', f'{name}.csv')
     with open(path, 'w', encoding='utf-8', newline='') as f:
         w = csv.DictWriter(f, ['branch', 'en', 'ar'] + langs)

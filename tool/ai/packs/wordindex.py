@@ -1,156 +1,147 @@
-"""One fast SQLite index of every word already in the packs, so agents never re-read the CSV/JSON files.
+"""Fast SQLite index of every word already in the packs, kept fresh automatically.
 
-  python3 wordindex.py build  <root>                     rebuild build/wordindex.sqlite (a few seconds)
-  python3 wordindex.py has    <root> <lang> <word>       exit 0 + where it is, exit 1 if absent
-  python3 wordindex.py find   <root> <text> [lang]       prefix/substring search over words and English
-  python3 wordindex.py new    <root> <lang> <file>       prints only the words of <file> (one per line) NOT yet in <lang>
-  python3 wordindex.py gaps   <root> <lang> [limit]      English concepts that have no word in <lang>
-  python3 wordindex.py stats  <root>                     words per language and source
+  python3 wordindex.py build    <root>                      full rebuild (only needed if the file is damaged)
+  python3 wordindex.py has      <root> <lang> <word>        exit 0 + where it is / exit 1 absent (accent-insensitive near match marked ~)
+  python3 wordindex.py find     <root> <text> [lang]        substring search over words and English
+  python3 wordindex.py new      <root> <lang> <file>        words of <file> (one per line) not yet in <lang>
+  python3 wordindex.py plan     <root> <lang> [n] [out.tsv] concepts (English<TAB>Arabic) that <lang> still lacks: a ready fill-in template
+  python3 wordindex.py coverage <root> [target=20000]       every language of lib/l10n/languages.json: words, concepts, remaining to target
+  python3 wordindex.py stats    <root>                      unique words per language
+  python3 wordindex.py sample   <root> <lang> [n] [seed]    random words for spot review
+  python3 wordindex.py audit    <root> <lang> [limit]       runs the project word checks on every word of <lang>
+  python3 wordindex.py dupes    <root> [lang]               same word under different concepts in one topic
 
-Sources (read only, never written): packs/hand/*.csv, packs/built/*.json, packs/seed/*.csv, packs/candidates/*.csv.
-The index is generated, git-ignored, and safe to delete. Nothing here touches user data or the app database.
+The index (build/wordindex.sqlite) is generated and git-ignored. Every query first compares each source file's
+size+mtime with the stored value and re-reads only the files that changed, so words added by any tool, by hand
+or by `git pull` are searchable immediately at no token cost. Sources are read only; user data is never touched.
 """
-import csv
 import glob
 import json
 import os
-import re
 import sqlite3
 import sys
-import unicodedata
 
-ARTICLES = re.compile(r"^(der|die|das|ein|eine|el|la|los|las|un|una|le|les|l'|il|lo|gli|i|o|a|os|as|the|to|de|het|een|en|et)[ ']\s*", re.I)
-SKIP_COLS = {'branch', 'en', 'ar', 'note', 'lang', 'id', 'lvl', 'pos', 'main', 'sub', 'target', 'pron'}
+import wordindex_rows as wr
+import wordindex_reports as rep
 
-
-def norm(word):
-    w = unicodedata.normalize('NFKC', str(word)).strip().lower()
-    w = re.sub(r"[ً-ٟـ]", '', w)          # Arabic diacritics and tatweel
-    w = ARTICLES.sub('', w)
-    return re.sub(r'\s+', ' ', w.strip(" .,;:!?'\"()"))
+norm, fold = wr.norm, wr.fold
 
 
 def db_path(root):
     return os.path.join(root, 'build', 'wordindex.sqlite')
 
 
-def _hand(root):
-    for path in sorted(glob.glob(os.path.join(root, 'packs', 'hand', '*.csv'))):
-        src = 'hand/' + os.path.basename(path)
-        with open(path, encoding='utf-8', newline='') as f:
-            for r in csv.DictReader(f):
-                en, branch = (r.get('en') or '').strip(), r.get('branch') or ''
-                if not en:
-                    continue
-                if (r.get('ar') or '').strip():
-                    yield 'ar', r['ar'], en, branch, src
-                yield 'en', en, en, branch, src
-                for k, v in r.items():
-                    if k and k not in SKIP_COLS and v and v.strip():
-                        yield k, v, en, branch, src
+def _sources(root):
+    out = {}
+    for pat in wr.PATTERNS:
+        for p in glob.glob(os.path.join(root, pat)):
+            st = os.stat(p)
+            out[os.path.relpath(p, root)] = f'{st.st_size}:{st.st_mtime_ns}'
+    return out
 
 
-def _built(root):
-    for path in sorted(glob.glob(os.path.join(root, 'packs', 'built', '*.json'))):
-        try:
-            with open(path, encoding='utf-8') as f:
-                d = json.load(f)
-        except ValueError:
-            continue
-        lang, items = d.get('lang') or os.path.basename(path)[:-5], d.get('items')
-        for it in items if isinstance(items, list) else []:
-            if it.get('target'):
-                yield lang, it['target'], '', f"{it.get('main', '')}.{it.get('sub', '')}", 'built/' + os.path.basename(path)
-            if it.get('ar'):
-                yield 'ar', it['ar'], '', f"{it.get('main', '')}.{it.get('sub', '')}", 'built/' + os.path.basename(path)
+def _open(root):
+    os.makedirs(os.path.dirname(db_path(root)), exist_ok=True)
+    db = sqlite3.connect(db_path(root))
+    db.executescript("""
+        CREATE TABLE IF NOT EXISTS words(lang TEXT, word TEXT, norm TEXT, fold TEXT, en TEXT, pivot TEXT, branch TEXT, src TEXT);
+        CREATE TABLE IF NOT EXISTS files(src TEXT PRIMARY KEY, sig TEXT);
+        CREATE INDEX IF NOT EXISTS i_norm ON words(lang, norm);
+        CREATE INDEX IF NOT EXISTS i_fold ON words(lang, fold);
+        CREATE INDEX IF NOT EXISTS i_pivot ON words(lang, pivot);
+        CREATE INDEX IF NOT EXISTS i_en ON words(en);
+        CREATE INDEX IF NOT EXISTS i_src ON words(src);""")
+    return db
 
 
-def _csv_lists(root, folder):
-    for path in sorted(glob.glob(os.path.join(root, 'packs', folder, '*.csv'))):
-        with open(path, encoding='utf-8', newline='') as f:
-            for r in csv.DictReader(f):
-                lang = r.get('lang') or os.path.basename(path)[:-4]
-                if r.get('target'):
-                    yield lang, r['target'], '', f"{r.get('main', '')}.{r.get('sub', '')}", f'{folder}/' + os.path.basename(path)
-
-
-def build(root):
-    path = db_path(root)
-    os.makedirs(os.path.dirname(path), exist_ok=True)
-    tmp = path + '.tmp'
-    if os.path.exists(tmp):
-        os.remove(tmp)
-    db = sqlite3.connect(tmp)
-    db.execute('CREATE TABLE words(lang TEXT, word TEXT, norm TEXT, en TEXT, branch TEXT, src TEXT)')
-    rows = [(lg, w.strip(), norm(w), en.lower(), br, src)
-            for gen in (_hand(root), _built(root), _csv_lists(root, 'seed'), _csv_lists(root, 'candidates'))
-            for lg, w, en, br, src in gen if w and w.strip()]
-    db.executemany('INSERT INTO words VALUES (?,?,?,?,?,?)', rows)
-    db.execute('CREATE INDEX i_lang_norm ON words(lang, norm)')
-    db.execute('CREATE INDEX i_en ON words(en)')
+def refresh(root, db):
+    """Re-reads only new/changed sources and drops removed ones. Returns the number of files touched."""
+    now, have = _sources(root), dict(db.execute('SELECT src, sig FROM files'))
+    todo = [s for s, sig in now.items() if have.get(s) != sig]
+    for s in list(have):
+        if s not in now:
+            todo.append(s)
+    for s in todo:
+        db.execute('DELETE FROM words WHERE src=?', (s,))
+        db.execute('DELETE FROM files WHERE src=?', (s,))
+        if s in now:
+            db.executemany('INSERT INTO words VALUES (?,?,?,?,?,?,?,?)', wr.rows_of(root, s))
+            db.execute('INSERT INTO files VALUES (?,?)', (s, now[s]))
     db.commit()
-    db.close()
-    os.replace(tmp, path)
-    return len(rows)
+    return len(todo)
 
 
 def connect(root):
-    if not os.path.exists(db_path(root)):
-        build(root)
-    return sqlite3.connect(db_path(root))
+    db = _open(root)
+    refresh(root, db)
+    return db
+
+
+def build(root):
+    if os.path.exists(db_path(root)):
+        os.remove(db_path(root))
+    db = _open(root)
+    refresh(root, db)
+    return db.execute('SELECT COUNT(*) FROM words').fetchone()[0]
 
 
 def has(db, lang, word):
-    return db.execute('SELECT word, branch, src FROM words WHERE lang=? AND norm=? LIMIT 5', (lang, norm(word))).fetchall()
+    exact = db.execute('SELECT word, branch, src FROM words WHERE lang=? AND norm=? LIMIT 5', (lang, norm(word))).fetchall()
+    if exact:
+        return exact
+    near = db.execute('SELECT "~" || word, branch, src FROM words WHERE lang=? AND fold=? LIMIT 5', (lang, fold(word))).fetchall()
+    return near
 
 
 def new_words(db, lang, words):
-    seen = {r[0] for r in db.execute('SELECT DISTINCT norm FROM words WHERE lang=?', (lang,))}
-    return [w for w in words if w.strip() and norm(w) not in seen]
+    seen = {r[0] for r in db.execute('SELECT DISTINCT fold FROM words WHERE lang=?', (lang,))}
+    return [w for w in words if w.strip() and fold(w) not in seen]
 
 
 def find(db, text, lang=None):
-    t = norm(text)
+    t = f'%{norm(text)}%'
     q = 'SELECT lang, word, en, branch FROM words WHERE (norm LIKE ? OR en LIKE ?)' + (' AND lang=?' if lang else '') + ' LIMIT 30'
-    return db.execute(q, (f'%{t}%', f'%{t}%') + ((lang,) if lang else ())).fetchall()
+    return db.execute(q, (t, t) + ((lang,) if lang else ())).fetchall()
 
 
-def gaps(db, lang, limit=50):
-    q = ("SELECT DISTINCT en FROM words WHERE en!='' AND en NOT IN (SELECT en FROM words WHERE lang=? AND en!='') LIMIT ?")
-    return [r[0] for r in db.execute(q, (lang, limit))]
-
-
-def stats(db):
-    return db.execute('SELECT lang, COUNT(DISTINCT norm), COUNT(*) FROM words GROUP BY lang ORDER BY 2 DESC').fetchall()
+def plan(db, lang, n=100):
+    q = ("SELECT en, MIN(word) FROM words WHERE lang='ar' AND en!='' "
+         "AND en NOT IN (SELECT en FROM words WHERE lang=?1 AND en!='') "
+         "AND norm NOT IN (SELECT pivot FROM words WHERE lang=?1 AND pivot!='') GROUP BY en ORDER BY branch, en LIMIT ?2")
+    return db.execute(q, (lang, n)).fetchall()
 
 
 def main(argv):
     cmd, root = argv[1], argv[2]
+    a = argv[3:]
     if cmd == 'build':
         print(f'indexed {build(root)} word rows -> {db_path(root)}')
         return 0
     db = connect(root)
     if cmd == 'has':
-        hit = has(db, argv[3], argv[4])
-        for h in hit:
-            print(' | '.join(h))
+        hit = has(db, a[0], a[1])
+        print('\n'.join(' | '.join(h) for h in hit))
         return 0 if hit else 1
     if cmd == 'find':
-        for r in find(db, argv[3], argv[4] if len(argv) > 4 else None):
-            print(' | '.join(r))
+        print('\n'.join(' | '.join(r) for r in find(db, a[0], a[1] if len(a) > 1 else None)))
     elif cmd == 'new':
-        with open(argv[4], encoding='utf-8') as f:
-            print('\n'.join(new_words(db, argv[3], f.read().split('\n'))))
-    elif cmd == 'gaps':
-        print('\n'.join(gaps(db, argv[3], int(argv[4]) if len(argv) > 4 else 50)))
-    elif cmd == 'stats':
-        for lg, uniq, rows in stats(db):
-            print(f'{lg:8s} unique={uniq:6d} rows={rows:6d}')
+        with open(a[1], encoding='utf-8') as f:
+            print('\n'.join(new_words(db, a[0], f.read().split('\n'))))
+    elif cmd == 'plan':
+        rows = plan(db, a[0], int(a[1]) if len(a) > 1 else 100)
+        text = '\n'.join(f'{en}\t{ar}' for en, ar in rows)
+        if len(a) > 2:
+            open(a[2], 'w', encoding='utf-8').write(text + '\n')
+            print(f'{len(rows)} concepts without a {a[0]} word -> {a[2]}')
+        else:
+            print(text)
+    else:
+        return rep.run(cmd, root, db, a)
     return 0
 
 
 if __name__ == '__main__':
     try:
         sys.exit(main(sys.argv))
-    except BrokenPipeError:   # e.g. piped into head
+    except BrokenPipeError:
         sys.exit(0)
