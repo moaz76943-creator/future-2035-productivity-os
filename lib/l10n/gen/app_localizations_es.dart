@@ -4313,6 +4313,12 @@ class AppLocalizationsEs extends AppLocalizations {
       'Activa hasta seis grabaciones reales, ajusta cada volumen y guarda la mezcla con un nombre. Siguen sonando en segundo plano y un temporizador puede detenerlas. No se usa música.';
 
   @override
+  String get faqReadingQ => '¿Cómo leo mis propios textos?';
+
+  @override
+  String get faqReadingA => 'Abre el Estudio de lectura, añade un texto o un archivo y léelo a tu manera. Toca una frase para escucharla y guardarla como tarjeta. Mientras lees pueden sonar sonidos suaves de la naturaleza.';
+
+  @override
   String get faqCalendarQ => '¿El calendario muestra fechas hégira?';
 
   @override

@@ -4103,6 +4103,12 @@ class AppLocalizationsJa extends AppLocalizations {
       '本物の録音を最大6つオンにし、それぞれ音量を調整して、名前を付けてミックスを保存できます。バックグラウンドでも再生が続き、スリープタイマーで止められます。音楽は使いません。';
 
   @override
+  String get faqReadingQ => '自分のテキストを読むには？';
+
+  @override
+  String get faqReadingA => '読書スタジオを開き、テキストやファイルを追加して、自分のスタイルで読みます。文をタップすると音声を聞けて、カードとして保存できます。読みながら静かな自然の音を流せます。';
+
+  @override
   String get faqCalendarQ => 'カレンダーにヒジュラ暦を表示できますか？';
 
   @override

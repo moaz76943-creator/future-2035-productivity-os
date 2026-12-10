@@ -369,7 +369,7 @@ LANG['vi'] = """001 Hẹn gặp lại tuần sau
 120 Tôi dậy sớm
 121 Tôi đánh răng
 122 Tôi ăn trưa lúc mười hai giờ"""
-LANG['ca'] = """001 Fins la setmana vinent
+LANG['ca'] = """001 Fins a la setmana vinent
 002 Que tinguis un bon dia
 003 Quin gust tornar-te a veure
 004 Sóc d'una ciutat petita
@@ -463,7 +463,7 @@ LANG['ca'] = """001 Fins la setmana vinent
 092 Ara no puc parlar
 093 Truca'm si us plau
 094 T'escriuré més tard
-095 Disculpa la tardança en respondre
+095 Disculpa el retard en respondre
 096 El meu telèfon no funciona
 097 El so és massa baix
 098 Actualitza l'aplicació si us plau

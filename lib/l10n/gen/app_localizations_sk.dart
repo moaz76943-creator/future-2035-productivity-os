@@ -4378,6 +4378,12 @@ class AppLocalizationsSk extends AppLocalizations {
       'Zapnite až šesť skutočných nahrávok, každej nastavte hlasitosť a mix si uložte pod názvom. Hrajú ďalej na pozadí a časovač spánku ich môže zastaviť. Žiadna hudba sa nepoužíva.';
 
   @override
+  String get faqReadingQ => 'Ako si prečítam vlastné texty?';
+
+  @override
+  String get faqReadingA => 'Otvorte Čítaciu štúdiu, pridajte text alebo súbor a čítajte po svojom. Ťuknutím na vetu ju počujete a uložíte ako kartu. Pri čítaní môžu hrať tiché zvuky prírody.';
+
+  @override
   String get faqCalendarQ => 'Dokáže kalendár zobraziť dátumy podľa hidžry?';
 
   @override

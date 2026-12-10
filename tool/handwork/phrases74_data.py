@@ -291,7 +291,7 @@ LANG['ca'] = """001 Felicitats per la teva nova feina
 045 Tens al·lèrgia a algun medicament
 046 Només miro, gràcies
 047 Em pots ajudar a trobar això
-048 S'ens ha acabat la llet i el pa
+048 Se'ns ha acabat la llet i el pa
 049 Cal una mica més de sal
 050 Fem una llista de la compra
 051 Necessito un quilo de tomàquets

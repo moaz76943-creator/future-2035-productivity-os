@@ -3070,6 +3070,12 @@ class _CustomL10n extends AppLocalizations {
   String get faqSoundsA => _o['faqSoundsA'] ?? _b.faqSoundsA;
 
   @override
+  String get faqReadingQ => _o['faqReadingQ'] ?? _b.faqReadingQ;
+
+  @override
+  String get faqReadingA => _o['faqReadingA'] ?? _b.faqReadingA;
+
+  @override
   String get faqCalendarQ => _o['faqCalendarQ'] ?? _b.faqCalendarQ;
 
   @override
@@ -5970,6 +5976,8 @@ const customWordKeys = <String>[
   'focusBackground',
   'focusBgColors',
   'focusBgDefault',
+  'faqReadingQ',
+  'faqReadingA',
 ];
 
 /// The current app-language text of [key] (one of [customWordKeys]).
@@ -7312,5 +7320,7 @@ String customWordBase(AppLocalizations l, String key) => switch (key) {
   'focusBackground' => l.focusBackground,
   'focusBgColors' => l.focusBgColors,
   'focusBgDefault' => l.focusBgDefault,
+  'faqReadingQ' => l.faqReadingQ,
+  'faqReadingA' => l.faqReadingA,
   _ => '',
 };

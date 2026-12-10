@@ -7364,5 +7364,13 @@
   "focusBgDefault": "Default picture",
   "@focusBgDefault": {
     "description": "Focus timer: the default background picture"
+  },
+  "faqReadingQ": "How do I read my own texts?",
+  "@faqReadingQ": {
+    "description": "FAQ question"
+  },
+  "faqReadingA": "Open Reading Studio, add a text or a file and read it your way. Tap a sentence to hear it and save it as a flashcard. Quiet nature sounds can play while you read.",
+  "@faqReadingA": {
+    "description": "FAQ answer"
   }
 }

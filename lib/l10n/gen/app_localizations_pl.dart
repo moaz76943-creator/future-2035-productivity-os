@@ -4400,6 +4400,12 @@ class AppLocalizationsPl extends AppLocalizations {
       'Włącz do sześciu prawdziwych nagrań, ustaw każdą głośność i zapisz miks pod nazwą. Grają dalej w tle, a wyłącznik czasowy może je zatrzymać. Nie używamy muzyki.';
 
   @override
+  String get faqReadingQ => 'Jak czytać własne teksty?';
+
+  @override
+  String get faqReadingA => 'Otwórz Studio czytania, dodaj tekst lub plik i czytaj po swojemu. Stuknij zdanie, aby je usłyszeć i zapisać jako fiszkę. Podczas czytania mogą grać ciche dźwięki natury.';
+
+  @override
   String get faqCalendarQ => 'Czy kalendarz może pokazywać daty hidżry?';
 
   @override

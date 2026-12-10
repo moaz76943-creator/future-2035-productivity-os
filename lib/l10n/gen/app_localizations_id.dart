@@ -4225,6 +4225,12 @@ class AppLocalizationsId extends AppLocalizations {
       'Nyalakan hingga enam rekaman asli, atur volume masing-masing, lalu simpan campurannya dengan nama. Suara terus diputar di latar belakang, dan timer tidur bisa menghentikannya. Tidak ada musik.';
 
   @override
+  String get faqReadingQ => 'Bagaimana cara membaca teks saya sendiri?';
+
+  @override
+  String get faqReadingA => 'Buka Studio Baca, tambahkan teks atau berkas, lalu baca dengan cara Anda. Ketuk kalimat untuk mendengarnya dan menyimpannya sebagai kartu. Suara alam yang tenang dapat diputar saat Anda membaca.';
+
+  @override
   String get faqCalendarQ => 'Bisakah kalender menampilkan tanggal Hijriah?';
 
   @override

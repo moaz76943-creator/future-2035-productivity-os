@@ -4322,6 +4322,12 @@ class AppLocalizationsCa extends AppLocalizations {
       'Activa fins a sis enregistraments reals, ajusta el volum de cadascun i desa la barreja amb un nom. Continuen sonant en segon pla i un temporitzador de son els pot aturar. No s’hi fa servir música.';
 
   @override
+  String get faqReadingQ => 'Com llegeixo els meus propis textos?';
+
+  @override
+  String get faqReadingA => 'Obre l\'Estudi de lectura, afegeix un text o un fitxer i llegeix-lo a la teva manera. Toca una frase per escoltar-la i desar-la com a targeta. Mentre llegeixes poden sonar sons de la natura suaus.';
+
+  @override
   String get faqCalendarQ => 'El calendari pot mostrar dates de l’hègira?';
 
   @override

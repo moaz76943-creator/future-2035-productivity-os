@@ -4294,6 +4294,12 @@ class AppLocalizationsEn extends AppLocalizations {
       'Turn on up to six real recordings, set each volume and save the mix by name. They keep playing in the background, and a sleep timer can stop them. No music is used.';
 
   @override
+  String get faqReadingQ => 'How do I read my own texts?';
+
+  @override
+  String get faqReadingA => 'Open Reading Studio, add a text or a file and read it your way. Tap a sentence to hear it and save it as a flashcard. Quiet nature sounds can play while you read.';
+
+  @override
   String get faqCalendarQ => 'Can the calendar show Hijri dates?';
 
   @override

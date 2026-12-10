@@ -4380,6 +4380,12 @@ class AppLocalizationsLt extends AppLocalizations {
       'Įjunkite iki šešių tikrų įrašų, nustatykite kiekvieno garsumą ir išsaugokite mišinį su pavadinimu. Jie skamba fone, o miego laikmatis gali juos sustabdyti. Muzika nenaudojama.';
 
   @override
+  String get faqReadingQ => 'Kaip skaityti savo tekstus?';
+
+  @override
+  String get faqReadingA => 'Atidarykite Skaitymo studiją, pridėkite tekstą ar failą ir skaitykite savaip. Palieskite sakinį, kad jį išgirstumėte ir išsaugotumėte kaip kortelę. Skaitant gali groti ramūs gamtos garsai.';
+
+  @override
   String get faqCalendarQ => 'Ar kalendorius gali rodyti hidžros datas?';
 
   @override

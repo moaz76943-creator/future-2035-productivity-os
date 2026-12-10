@@ -4309,6 +4309,12 @@ class AppLocalizationsDa extends AppLocalizations {
       'Slå op til seks ægte optagelser til, indstil lydstyrken for hver, og gem mixet med et navn. De fortsætter i baggrunden, og en sovetimer kan stoppe dem. Der bruges ingen musik.';
 
   @override
+  String get faqReadingQ => 'Hvordan læser jeg mine egne tekster?';
+
+  @override
+  String get faqReadingA => 'Åbn Læsestudiet, tilføj en tekst eller fil, og læs på din måde. Tryk på en sætning for at høre den og gemme den som kort. Rolige naturlyde kan spille, mens du læser.';
+
+  @override
   String get faqCalendarQ => 'Kan kalenderen vise islamiske datoer?';
 
   @override

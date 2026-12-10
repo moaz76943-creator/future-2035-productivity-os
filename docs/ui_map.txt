@@ -336,7 +336,7 @@
     95 lib/features/habits/presentation/widgets/habit_actions.dart
    310 lib/features/habits/presentation/widgets/habit_editor_sheet.dart  [HabitEditorSheet,_HabitEditorSheetState,_DayChip]
    132 lib/features/habits/presentation/widgets/habit_visuals.dart  [HabitCheckInButton,StreakLabel]
-   203 lib/features/help/domain/feature_guide.dart  [GuideEntry]
+   211 lib/features/help/domain/feature_guide.dart  [GuideEntry]
     78 lib/features/help/presentation/help_screen.dart  [HelpScreen]
    135 lib/features/help/presentation/tour_sheet.dart  [TourLauncher,_TourLauncherState,_Tour]
    349 lib/features/notes/application/note_text.dart  [NoteLineKind,NoteText,NoteListFormatter]

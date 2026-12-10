@@ -4319,6 +4319,12 @@ class AppLocalizationsIs extends AppLocalizations {
       'Kveiktu á allt að sex raunverulegum upptökum, stilltu hljóðstyrk hverrar og vistaðu blönduna með heiti. Þær spilast áfram í bakgrunni og svefntímastillir getur stöðvað þær. Engin tónlist er notuð.';
 
   @override
+  String get faqReadingQ => 'Hvernig les ég mína eigin texta?';
+
+  @override
+  String get faqReadingA => 'Opnaðu Lestrarstofuna, bættu við texta eða skrá og lestu á þinn hátt. Pikkaðu á setningu til að heyra hana og vista sem spjald. Hljóðlát náttúruhljóð geta spilað á meðan þú lest.';
+
+  @override
   String get faqCalendarQ => 'Getur dagatalið sýnt Hijri-dagsetningar?';
 
   @override
