@@ -115,3 +115,4 @@ Batch 34 (docs only): HANDOFF_PHRASES.md summary of waves 2-3, lint tool and ope
 - Batch 136-138 (Tier B, wave 5 `w5` slices 400:480, 480:592, 592:598): lt lv et af gl bs sq mk be, 720 + 1,009 + 54 accepted cells; batch 138 also carries Arabic for the last six w5 seeds. All 598 wave-5 seeds are now done for Tier B. Tier B so far: 345 wave-6 seeds + 598 wave-5 seeds + the earlier short ones. Not covered for Tier B: the wave 1-4 seeds. No native speaker reviewed any cell.
 
 - Batches 139-142 (Tier B lt lv et af gl bs sq mk be, w7 seeds 0:320): 720+712+715+720 cells; 'w7.py' lists the 523 early seeds lacking Tier B. No native review.
+- Batches 143-145 (Tier B, w7 seeds 320:523): 720+718+381 cells. All 523 w7 seeds now covered for lt lv et af gl bs sq mk be. No native review.
