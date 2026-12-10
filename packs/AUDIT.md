@@ -87,9 +87,9 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | hu | 4789 | 0 | 13 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | ta | 3344 | 0 | 13 | home.bedroom.bedspread: duplicate of home.bedroom.bedsheet |
 | bg | 8414 | 0 | 11 | advanced_topics.society_and_tech.bg_1: longer than 48 characters |
-| ru | 10428 | 0 | 11 | v_ru_02678: longer than 48 characters |
 | uk | 5449 | 0 | 11 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
 | eu | 3320 | 0 | 10 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
+| ru | 10421 | 0 | 10 | v_ru_02678: longer than 48 characters |
 | uz | 3445 | 0 | 10 | home.appliances.refrigerator: duplicate of home.appliances.freezer |
 | de | 6628 | 0 | 9 | advanced_topics.society_and_tech.de_b2_002: longer than 48 characters |
 | et | 3557 | 0 | 9 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
@@ -123,4 +123,4 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | pl | 9992 | 0 | 2 | v_pl_04300: longer than 48 characters |
 | sk | 4747 | 0 | 2 | life.family_traits.wise: duplicate of life.family_traits.smart |
 | sr | 5763 | 0 | 2 | life.body_health.hand: duplicate of life.body_health.arm |
-| cs | 7719 | 0 | 1 | life.clothing.shoes: duplicate of life.clothing.boots |
+| cs | 7717 | 0 | 1 | life.clothing.shoes: duplicate of life.clothing.boots |
