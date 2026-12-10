@@ -18,7 +18,7 @@ import verify_translate  # noqa: E402
 # what each ability class demands to accept a word (local verdict -> needs a translator confirmation?)
 POLICY = {
     'A': {'ok': 'accept', 'none': 'accept', 'doubt': 'hold'},
-    'B': {'ok': 'accept', 'none': 'translator', 'doubt': 'hold'},
+    'B': {'ok': 'accept', 'none': 'accept', 'doubt': 'hold'},
     'C': {'ok': 'translator', 'none': 'translator', 'doubt': 'hold'},
     'D': {'ok': 'translator', 'none': 'translator', 'doubt': 'hold'},
     'V': {'ok': 'accept', 'none': 'accept', 'doubt': 'hold'},

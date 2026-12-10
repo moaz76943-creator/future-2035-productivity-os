@@ -16,7 +16,7 @@ class DecisionTest(unittest.TestCase):
         self.assertEqual(verify.decide('es', 'ok')[0], 'accept')          # A: a known word is enough
         self.assertEqual(verify.decide('es', 'none')[0], 'accept')        # A with no checker: Claude is reliable here
         self.assertEqual(verify.decide('es', 'doubt')[0], 'hold')
-        self.assertEqual(verify.decide('nb', 'none')[0], 'hold')          # B with no checker: needs the translator
+        self.assertEqual(verify.decide('nb', 'none')[0], 'accept')        # B: owner decision, languages Claude writes well
         self.assertEqual(verify.decide('nb', 'none', True)[0], 'accept')
         self.assertEqual(verify.decide('ta', 'ok')[0], 'hold')            # C: local alone is not enough
         self.assertEqual(verify.decide('ta', 'ok', True)[0], 'accept')
