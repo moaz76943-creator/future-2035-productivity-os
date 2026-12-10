@@ -125,6 +125,7 @@ class Router:
         self.key_quota = {}    # (provider, key) -> models that hit quota on it
         self.overload = {}     # (provider, model) -> 5xx/timeouts this run
         self.last_groq = 0.0
+        self.projects = {}     # (provider, key) -> Google project number seen on a quota error
         try:
             self.health = json.load(open(STATE, encoding='utf-8'))
         except (OSError, ValueError):
@@ -292,8 +293,20 @@ class Router:
                     # Which key (number only, never the value) and which quota was hit: proves whether the keys
                     # share one Google project (same quota hit on every key) or are really separate.
                     qid = re.search(r'(?:quotaId|quotaMetric)\W+([A-Za-z0-9_.\-/]+)', detail)
-                    self.log(f'  {label} [{key}{", " + qid.group(1)[:60] if qid else ""}]: '
-                             f'HTTP {e.code}{" (daily quota)" if daily else ""}, next')
+                    proj = re.search(r'project(?:s|_number)?\W{1,4}(\d{6,})', detail)
+                    why = ''
+                    if e.code in (401, 403, 404, 400):   # the cause of a non-quota error, first words of the answer
+                        why = ' ' + re.sub(r'\s+', ' ', re.sub(r'[A-Za-z0-9_\-]{32,}', '…', detail))[:140]
+                    self.log(f'  {label} [{key}{", " + qid.group(1)[:60] if qid else ""}'
+                             f'{", project " + str(abs(hash(proj.group(1))) % 10000) if proj else ""}]: '
+                             f'HTTP {e.code}{" (daily quota)" if daily else ""}{why}, next')
+                    if daily and proj:
+                        # Google counts quota per PROJECT, not per key: keys of one project share it, so
+                        # asking the next key of that project is a wasted call.
+                        self.projects[(p['name'], key)] = proj.group(1)
+                        for (pn, k2), pr in list(self.projects.items()):
+                            if pn == p['name'] and pr == proj.group(1) and k2 != key:
+                                self._rest(p, k2, model, 429, None, True)
                     self._note(label, False)
                     if e.code >= 500:
                         self.strikes[(p['name'], model)] = self.strikes.get((p['name'], model), 0) + 1
