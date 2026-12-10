@@ -1,95 +1,95 @@
 branch,en,ar,hr,hu,et,gl,af
-life.produce,avocado,أفوكادو,,,,,
-life.produce,blackberry,عليق,,szeder,,,
-life.produce,blueberry,توت أزرق,,áfonya,,,
-life.produce,cassava,كسافا,,,,,
-life.produce,coconut,جوز الهند,,,,,
-life.produce,fennel,شمر,,,,,
-life.produce,kiwi,كيوي,,,,,
-life.produce,leek,كراث,,,,,
-life.produce,mushroom,فطر,,gomba,,,
-life.produce,orange,برتقال,,narancs,,,
-life.produce,persimmon,كاكا,,,,,
-life.produce,raspberry,توت العليق,,málna,,,
-life.produce,rhubarb,راوند,,,,,
-life.produce,turnip,لفت,,,,,
-life.produce,sweet potato,بطاطا حلوة,,,,,
+life.produce,avocado,أفوكادو,avokado,avokádó,avokaado,aguacate,avokado
+life.produce,blackberry,عليق,kupina,szeder,põldmari,amora,braambessie
+life.produce,blueberry,توت أزرق,borovnica,áfonya,mustikas,,bloubessie
+life.produce,cassava,كسافا,,manióka,,mandioca,
+life.produce,coconut,جوز الهند,kokos,kókuszdió,kookospähkel,coco,klapper
+life.produce,fennel,شمر,komorač,édeskömény,apteegitill,,vinkel
+life.produce,kiwi,كيوي,kivi,kiwi,kiivi,kiwi,kiwi
+life.produce,leek,كراث,poriluk,póréhagyma,porru,porro,prei
+life.produce,mushroom,فطر,gljiva,gomba,seen,cogomelo,sampioen
+life.produce,orange,برتقال,naranča,narancs,apelsin,laranxa,lemoen
+life.produce,persimmon,كاكا,kaki,datolyaszilva,,,
+life.produce,raspberry,توت العليق,malina,málna,vaarikas,framboesa,framboos
+life.produce,rhubarb,راوند,rabarbara,rebarbara,rabarber,ruibarbo,rabarber
+life.produce,turnip,لفت,repa,fehérrépa,naeris,nabo,raap
+life.produce,sweet potato,بطاطا حلوة,batat,édesburgonya,bataat,,
 life.produce,tamarind,تمر هندي,,,,,
-life.produce,artichoke,خرشوف,,,,,
-life.produce,asparagus,هليون,,,,,
-life.produce,ripe,ناضج,,érett,,,
-life.produce,unripe,غير ناضج,,éretlen,,,
-life.produce,spring onion,بصل أخضر,,,,,
-life.spices_grains,basil,ريحان,,,,,
-life.spices_grains,bay leaf,ورق الغار,,,,,
-life.spices_grains,brown rice,أرز بني,,barna rizs,,,
-life.spices_grains,brown sugar,سكر بني,,barna cukor,,,
-life.spices_grains,couscous,كسكس,,,,,
-life.spices_grains,flaxseed,بذور الكتان,,,,,
-life.spices_grains,horseradish,فجل حار,,torma,,,
-life.spices_grains,kidney beans,فاصوليا حمراء,,,,,
-life.spices_grains,lemongrass,عشبة الليمون,,,,,
-life.spices_grains,millet,دخن,,köles,,,
-life.spices_grains,nutmeg,جوزة الطيب,,,,,
-life.spices_grains,oregano,أوريغانو,,,,,
-life.spices_grains,paprika,بابريكا,,paprika,,,
-life.spices_grains,poppy seeds,بذور الخشخاش,,mák,,,
-life.spices_grains,rosemary,إكليل الجبل,,,,,
-life.spices_grains,sage,مريمية,,zsálya,,,
-life.spices_grains,sea salt,ملح البحر,,tengeri só,,,
-life.spices_grains,semolina,سميد,,,,,
-life.spices_grains,wheat flour,دقيق القمح,,,,,
-life.spices_grains,white pepper,فلفل أبيض,,fehér bors,,,
-life.spices_grains,star anise,يانسون نجمي,,,,,
-life.spices_grains,mustard seeds,بذور الخردل,,,,,
-life.spices_grains,baking powder,بيكنج باودر,,,,,
-life.dairy_bakery,condensed milk,حليب مكثف,,sűrített tej,,,
-life.dairy_bakery,cottage cheese,جبن قريش,,,,,
-life.dairy_bakery,mozzarella,موزاريلا,,,,,
-life.dairy_bakery,powdered milk,حليب مجفف,,,,,
-life.dairy_bakery,sour cream,قشدة حامضة,,tejföl,,,
-life.drinks,buttermilk,لبن مخيض,,író,,,
+life.produce,artichoke,خرشوف,artičoka,articsóka,artišokk,alcachofra,artisjok
+life.produce,asparagus,هليون,šparoga,spárga,spargel,espargo,aspersie
+life.produce,ripe,ناضج,zreo,érett,küps,maduro,ryp
+life.produce,unripe,غير ناضج,nezreo,éretlen,toores,,
+life.produce,spring onion,بصل أخضر,mladi luk,újhagyma,talisibul,cebolino,
+life.spices_grains,basil,ريحان,bosiljak,bazsalikom,basiilik,,
+life.spices_grains,bay leaf,ورق الغار,lovorov list,babérlevél,loorberileht,,lourierblaar
+life.spices_grains,brown rice,أرز بني,smeđa riža,barna rizs,pruun riis,,
+life.spices_grains,brown sugar,سكر بني,smeđi šećer,barna cukor,pruun suhkur,,
+life.spices_grains,couscous,كسكس,kuskus,kuszkusz,kuskuss,cuscús,koeskoes
+life.spices_grains,flaxseed,بذور الكتان,laneno sjeme,lenmag,linaseemned,,
+life.spices_grains,horseradish,فجل حار,hren,torma,mädarõigas,,
+life.spices_grains,kidney beans,فاصوليا حمراء,grah,vörösbab,punased oad,,
+life.spices_grains,lemongrass,عشبة الليمون,limunska trava,citromfű,,,sitroengras
+life.spices_grains,millet,دخن,proso,köles,hirss,,giers
+life.spices_grains,nutmeg,جوزة الطيب,muškatni oraščić,szerecsendió,muskaatpähkel,,neutmuskaat
+life.spices_grains,oregano,أوريغانو,origano,oregánó,pune,,
+life.spices_grains,paprika,بابريكا,paprika,paprika,paprika,,paprika
+life.spices_grains,poppy seeds,بذور الخشخاش,mak,mák,mooniseemned,,
+life.spices_grains,rosemary,إكليل الجبل,ružmarin,rozmaring,rosmariin,romeu,roosmaryn
+life.spices_grains,sage,مريمية,kadulja,zsálya,salvei,,salie
+life.spices_grains,sea salt,ملح البحر,morska sol,tengeri só,meresool,,seesout
+life.spices_grains,semolina,سميد,griz,búzadara,mannavaht,,
+life.spices_grains,wheat flour,دقيق القمح,pšenično brašno,búzaliszt,nisujahu,fariña de trigo,koringmeel
+life.spices_grains,white pepper,فلفل أبيض,bijeli papar,fehér bors,valge pipar,,
+life.spices_grains,star anise,يانسون نجمي,zvjezdasti anis,csillagánizs,tähtaniis,,
+life.spices_grains,mustard seeds,بذور الخردل,,mustármag,sinepiseemned,,
+life.spices_grains,baking powder,بيكنج باودر,prašak za pecivo,sütőpor,küpsetuspulber,,bakpoeier
+life.dairy_bakery,condensed milk,حليب مكثف,kondenzirano mlijeko,sűrített tej,kondenspiim,,
+life.dairy_bakery,cottage cheese,جبن قريش,,,kodujuust,,
+life.dairy_bakery,mozzarella,موزاريلا,mozzarella,mozzarella,mozzarella,mozzarella,mozzarella
+life.dairy_bakery,powdered milk,حليب مجفف,mlijeko u prahu,tejpor,piimapulber,,
+life.dairy_bakery,sour cream,قشدة حامضة,kiselo vrhnje,tejföl,hapukoor,,suurroom
+life.drinks,buttermilk,لبن مخيض,mlaćenica,író,pett,,karringmelk
 life.dairy_bakery,bread roll,خبز صغير,,,,,
-life.relationships,ancestor,جد قديم,,ős,,,
-life.relationships,anniversary,ذكرى سنوية,,évforduló,,,
-life.relationships,best friend,أفضل صديق,,legjobb barát,,,
-life.relationships,birthday,عيد ميلاد,,születésnap,,,
-life.relationships,bride,عروس,,menyasszony,,,
-life.relationships,groom,عريس,,vőlegény,,,
-life.relationships,clan,عشيرة,,klán,,,
-life.relationships,daughter-in-law,زوجة الابن,,,,,
-life.relationships,son-in-law,زوج الابنة,,,,,
-life.relationships,wedding,زفاف,,esküvő,,,
-life.relationships,guardian,وصي,,,,,
-life.relationships,newborn,مولود جديد,,újszülött,,,
-life.relationships,roommate,رفيق السكن,,,,,
-life.relationships,stepfather,زوج الأم,,,,,
-life.relationships,stepmother,زوجة الأب,,,,,
-life.relationships,teenager,مراهق,,tinédzser,,,
-life.relationships,toddler,طفل صغير,,,,,
-life.shopping,affordable,بسعر معقول,,megfizethető,,,
-life.shopping,defective,معيب,,hibás,,,
-life.shopping,durable,متين,,tartós,,,
-life.shopping,frugal,مقتصد,,,,,
-life.shopping,in stock,متوفر,,raktáron,,,
-life.shopping,price tag,بطاقة السعر,,,,,
-life.shopping,second hand,مستعمل,,használt,,,
-life.shopping,shopping bag,حقيبة تسوق,,,,,
-life.shopping,wholesale,بالجملة,,,,,
-life.body_health,arthritis,التهاب المفاصل,,ízületi gyulladás,,,
-life.body_health,bronchitis,التهاب الشعب الهوائية,,,,,
-life.body_health,cholesterol,كوليسترول,,koleszterin,,,
-life.body_health,concussion,ارتجاج,,,,,
-life.body_health,dehydration,جفاف,,kiszáradás,,,
-life.body_health,eczema,إكزيما,,,,,
-life.body_health,eyesight,بصر,,látás,,,
-life.body_health,flu,إنفلونزا,,influenza,,,
-life.body_health,heart attack,نوبة قلبية,,szívroham,,,
-life.body_health,immune system,جهاز المناعة,,immunrendszer,,,
-life.body_health,inflammation,التهاب,,gyulladás,,,
-life.body_health,metabolism,أيض,,anyagcsere,,,
-life.body_health,osteoporosis,هشاشة العظام,,,,,
-life.body_health,thyroid,غدة درقية,,pajzsmirigy,,,
-life.body_health,tendon,وتر,,,,,
-life.body_health,physiotherapy,علاج طبيعي,,,,,
-life.personal_care,tweezers,ملقط,,,,,
+life.relationships,ancestor,جد قديم,predak,ős,esivanem,antepasado,voorouer
+life.relationships,anniversary,ذكرى سنوية,obljetnica,évforduló,aastapäev,,herdenking
+life.relationships,best friend,أفضل صديق,najbolji prijatelj,legjobb barát,parim sõber,mellor amigo,beste vriend
+life.relationships,birthday,عيد ميلاد,rođendan,születésnap,sünnipäev,,verjaarsdag
+life.relationships,bride,عروس,mlada,menyasszony,mõrsja,noiva,bruid
+life.relationships,groom,عريس,mladoženja,vőlegény,peigmees,noivo,bruidegom
+life.relationships,clan,عشيرة,klan,klán,suguvõsa,,
+life.relationships,daughter-in-law,زوجة الابن,snaha,meny,miniä,nora,skoondogter
+life.relationships,son-in-law,زوج الابنة,zet,vő,väimees,xenro,skoonseun
+life.relationships,wedding,زفاف,vjenčanje,esküvő,pulm,voda,troue
+life.relationships,guardian,وصي,skrbnik,gyám,eestkostja,titor,voog
+life.relationships,newborn,مولود جديد,novorođenče,újszülött,vastsündinu,recén nado,pasgebore
+life.relationships,roommate,رفيق السكن,cimer,szobatárs,toakaaslane,,kamermaat
+life.relationships,stepfather,زوج الأم,očuh,mostohaapa,võõrasisa,padrasto,stiefvader
+life.relationships,stepmother,زوجة الأب,maćeha,mostohaanya,võõrasema,madrastra,stiefma
+life.relationships,teenager,مراهق,tinejdžer,tinédzser,teismeline,adolescente,tiener
+life.relationships,toddler,طفل صغير,malo dijete,totyogó,väikelaps,,kleuter
+life.shopping,affordable,بسعر معقول,pristupačan,megfizethető,taskukohane,,bekostigbaar
+life.shopping,defective,معيب,neispravan,hibás,vigane,,defektief
+life.shopping,durable,متين,izdržljiv,tartós,vastupidav,,duursaam
+life.shopping,frugal,مقتصد,štedljiv,takarékos,kokkuhoidlik,,spaarsaam
+life.shopping,in stock,متوفر,na zalihi,raktáron,laos,,in voorraad
+life.shopping,price tag,بطاقة السعر,,árcédula,hinnasilt,,prysetiket
+life.shopping,second hand,مستعمل,rabljen,használt,kasutatud,,tweedehands
+life.shopping,shopping bag,حقيبة تسوق,vrećica za kupnju,bevásárlótáska,ostukott,,inkopiesak
+life.shopping,wholesale,بالجملة,veleprodaja,nagykereskedelem,hulgimüük,,
+life.body_health,arthritis,التهاب المفاصل,artritis,ízületi gyulladás,artriit,artrite,artritis
+life.body_health,bronchitis,التهاب الشعب الهوائية,bronhitis,hörghurut,bronhiit,bronquite,brongitis
+life.body_health,cholesterol,كوليسترول,kolesterol,koleszterin,kolesterool,colesterol,cholesterol
+life.body_health,concussion,ارتجاج,potres mozga,agyrázkódás,,conmoción cerebral,harsingskudding
+life.body_health,dehydration,جفاف,dehidracija,kiszáradás,dehüdratsioon,deshidratación,dehidrasie
+life.body_health,eczema,إكزيما,ekcem,ekcéma,ekseem,eccema,
+life.body_health,eyesight,بصر,vid,látás,nägemine,vista,gesig
+life.body_health,flu,إنفلونزا,gripa,influenza,gripp,gripe,griep
+life.body_health,heart attack,نوبة قلبية,srčani udar,szívroham,infarkt,infarto,hartaanval
+life.body_health,immune system,جهاز المناعة,imunološki sustav,immunrendszer,immuunsüsteem,sistema inmunitario,immuunstelsel
+life.body_health,inflammation,التهاب,upala,gyulladás,põletik,inflamación,ontsteking
+life.body_health,metabolism,أيض,metabolizam,anyagcsere,ainevahetus,metabolismo,metabolisme
+life.body_health,osteoporosis,هشاشة العظام,osteoporoza,csontritkulás,osteoporoos,osteoporose,osteoporose
+life.body_health,thyroid,غدة درقية,štitnjača,pajzsmirigy,kilpnääre,tiroide,skildklier
+life.body_health,tendon,وتر,tetiva,ín,kõõlus,tendón,sening
+life.body_health,physiotherapy,علاج طبيعي,fizioterapija,fizioterápia,füsioteraapia,fisioterapia,fisioterapie
+life.personal_care,tweezers,ملقط,pinceta,csipesz,pintsetid,pinzas,
