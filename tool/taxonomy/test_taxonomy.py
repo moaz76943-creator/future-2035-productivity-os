@@ -20,7 +20,9 @@ def remap(key):
 
 
 def titles():
-    return {g['en'] for g in TREE['groups']} | {s['en'] for g in TREE['groups'] for s in g['sections']}
+    words = {g['en'] for g in TREE['groups']} | {s['en'] for g in TREE['groups'] for s in g['sections']}
+    phrases = json.load(open(os.path.join(HERE, '..', '..', 'assets', 'taxonomy', 'phrases.json'), encoding='utf-8'))
+    return words | {g['en'] for g in phrases['groups']} | {s['en'] for g in phrases['groups'] for s in g['sections']}
 
 
 class TaxonomyTest(unittest.TestCase):
