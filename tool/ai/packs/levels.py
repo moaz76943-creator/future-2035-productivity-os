@@ -1,56 +1,55 @@
-"""Language priority tiers, caps, and proficiency scales (CEFR/JLPT/HSK/TOPIK)."""
+"""Language ability classes, caps and proficiency scales (CEFR/JLPT/HSK/TOPIK), all read from the ONE rules file
+packs/language_rules.json (ability_classes, languages[code].ability, scales, branch_tiers, pivot_langs)."""
 import json
 import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CFG_PATH = os.path.normpath(os.path.join(HERE, '..', '..', '..', 'packs', 'expansion_config.json'))
+CFG_PATH = os.path.normpath(os.path.join(HERE, '..', '..', '..', 'packs', 'language_rules.json'))
 _CACHE = None
+_DEFAULT_CLASS = {'tier': 4, 'max_items': 4000, 'per_branch': 30, 'max_level': 3}
 
 
 def cfg():
     global _CACHE
     if _CACHE is None:
         try:
-            _CACHE = json.load(open(CFG_PATH, encoding='utf-8'))
+            with open(CFG_PATH, encoding='utf-8') as f:
+                _CACHE = json.load(f)
         except (OSError, ValueError):
             _CACHE = {}
     return _CACHE
 
 
+def _entry(code):
+    langs = cfg().get('languages', {})
+    return langs.get(code) or langs.get(code.replace('-', '_')) or langs.get(code.split('-')[0].split('_')[0]) or {}
+
+
+def lang_class(code):
+    """Ability class letter of a language (A very natural ... D hard, V variant); unknown codes get the default class."""
+    return _entry(code).get('ability') or cfg().get('default_rule_for_other_languages', {}).get('ability', 'D')
+
+
+def _class_cfg(code):
+    return cfg().get('ability_classes', {}).get(lang_class(code)) or _DEFAULT_CLASS
+
+
 def lang_tier(code):
-    tiers = cfg().get('tiers', {})
-    base = code.split('-')[0]
-    for t in ('1', '2'):
-        langs = tiers.get(t, {}).get('langs', [])
-        if code in langs or base in langs:
-            return int(t)
-    return 3
+    return int(_class_cfg(code).get('tier', 4))
 
 
 def lang_cap(code):
-    t = str(lang_tier(code))
-    d = cfg().get('tiers', {}).get(t, {'per_branch': 25, 'max_items': 625, 'max_level': 2})
-    ov = cfg().get('lang_overrides', {})
-    ov = ov.get(code) or ov.get(code.split('-')[0]) or {}
-    d = {**d, **ov}
+    """{'tier','per_branch','max_items','max_level'}: a CEILING per language. Packs already above it are left alone."""
+    d = _class_cfg(code)
     pb = int(os.environ.get('DF_WORDS_PER_BRANCH') or d.get('per_branch', 25))
-    return {'tier': int(t), 'per_branch': max(20, pb), 'max_items': int(d.get('max_items', pb * 25)), 'max_level': int(d.get('max_level', 2))}
-
-
-_RULES = None
+    known = _entry(code)   # a language the rules file does not know gets the most careful cap
+    return {'tier': int(d.get('tier', 4)), 'per_branch': max(20, pb), 'max_items': int(known.get('max_items') or 2500),
+            'max_level': int(d.get('max_level', 2))}
 
 
 def lang_rules(code, limit=1500):
     """The project's language-specific rules (packs/language_rules.json) as one prompt line."""
-    global _RULES
-    if _RULES is None:
-        try:
-            with open(os.path.join(os.path.dirname(CFG_PATH), 'language_rules.json'), encoding='utf-8') as f:
-                _RULES = json.load(f).get('languages', {})
-        except (OSError, ValueError):
-            _RULES = {}
-    e = _RULES.get(code) or _RULES.get(code.split('-')[0]) or {}
-    text = ' '.join(str(r) for r in e.get('rules', []))
+    text = ' '.join(str(r) for r in _entry(code).get('rules', []))
     return text[:limit]
 
 
@@ -65,8 +64,8 @@ def pivot_langs():
 
 
 def max_per_branch():
-    tiers = cfg().get('tiers', {})
-    vals = [int(v.get('per_branch', 40)) for v in tiers.values()] or [40]
+    classes = cfg().get('ability_classes', {})
+    vals = [int(v.get('per_branch', 40)) for v in classes.values()] or [40]
     return max(20, int(os.environ.get('DF_WORDS_PER_BRANCH') or max(vals)))
 
 

@@ -4,17 +4,18 @@ Source policy: words are written by Claude from its own knowledge of each langua
 No dictionary, PanLex or Wikidata data is copied. The frequency list (wordfreq) is used only to rank English concepts.
 No native speaker has reviewed any word. Unsure words are left empty, never guessed.
 
-## THE REAL TARGETS (owner clarified 2026-12-10; source: packs/expansion_config.json, read by tool/ai/packs/levels.py lang_cap)
-Not 20,000. Each language has its own cap `max_items` by tier: tier 1 = 9,000 (25 languages: en ar es fr de pt ru zh zh_Hant ja ko hi
-tr it id ur nl pl vi th fa bn uk sv el; hi = 10,000 override), tier 2 = 5,000 (41 languages), everything else = 2,500 (ky; variants
-en_GB es_419 pt_PT fr_CA have no pack of their own). Forbidden: he iw syr. Priority ladder + per-language capacity: packs/LANGUAGE_RULES.md,
-packs/language_rules.json, packs/expansion_plan.json. Quality before volume; no literal inflation.
-The REAL counts are the pack files on branch `content-packs` (packs/<lang>.json, `items`), written by the df-packs workflow
-(never re-run it by hand); `git show origin/content-packs:packs/<lang>.json`. wordindex.py only sees claude-dev sources, so its
-totals are lower than the real pack sizes (e.g. id: index 724, real 5,642).
-State on 2026-12-10 (real packs): tier 1 missing 50,089 words in total (ru pl sv el already over cap; lowest id 5,642, uk 5,449,
-pt 5,858, zh_Hant 5,939, ja 6,047); tier 2 missing 29,760 (lowest si 2,817, eu 3,320, pa 3,329); ky over cap.
-Work on languages furthest below their cap first, never above it.
+## THE TARGETS (owner, 2026-12-10): a ceiling per language, 2,500 to 6,000, by how reliably Claude writes it
+ONE rules file for everything: `packs/language_rules.json` (it replaced LANGUAGE_RULES.md, AGENT_EXPANSION_GUIDE.md,
+expansion_config.json, expansion_plan.json). It holds the policy, ability classes and caps, filters (hold, never delete),
+the word-index documentation, the priority ladder, scales and the specifics of every one of the 71 app languages.
+Classes: A 6,000 (19 languages) | B 5,500 (25) | C 5,000 (21) | D 4,000 (mn ky) | V 2,500 (en_GB es_419 pt_PT fr_CA, variants).
+The class is Claude's own honest assessment of its ability, not a measured accuracy. A cap is a ceiling: stop at it or earlier.
+A language already above its cap is left exactly as is (27 are: e.g. ru 10,421, el 10,084, pl 9,992). Never delete to reduce.
+Real counts: branch `content-packs` (`git show origin/content-packs:packs/<lang>.json`, `items`). wordindex.py only sees
+claude-dev sources, so it reads lower. Still below cap on 2026-12-10 (about 36,500 words in all): C class si 56%, eu 66%, pa ta gu ne kn ka hy ml
+~67%, is uz az mr te kk sw 68-85%; B class nb fil sk hr ca hu da gl af lt sl et lv 82-93%; D class ky 79%; A class id 94%, pt 98%, zh_Hant 99%.
+Work on the language furthest below its cap first. Filters: anything doubtful is HELD in `packs/held/*.csv` (and by purge.py in
+`packs/quarantine/<lang>.json` on content-packs), never deleted by a filter; `wordindex.py held .` summarises it.
 
 ## FIRST STEP of every session: the word index (never read packs/hand/*.csv whole)
 It refreshes itself: every command re-reads only source files whose size/mtime changed, so any word added by any

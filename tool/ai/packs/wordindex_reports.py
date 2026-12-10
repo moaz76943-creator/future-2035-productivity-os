@@ -54,6 +54,18 @@ def sample(db, lang, n=50, seed=1):
     return rows[:n]
 
 
+def held_summary(root):
+    """Counts of words/concepts the filters held (packs/held/*.csv): {(file, reason): n}."""
+    import csv
+    import glob
+    out = collections.Counter()
+    for path in sorted(glob.glob(os.path.join(root, 'packs', 'held', '*.csv'))):
+        with open(path, encoding='utf-8', newline='') as f:
+            for r in csv.DictReader(f):
+                out[(os.path.basename(path), r.get('reason', '?'))] += 1
+    return out
+
+
 def run(cmd, root, db, a):
     if cmd == 'coverage':
         total = 0
@@ -73,6 +85,10 @@ def run(cmd, root, db, a):
         print(f'{a[0]}: checked {n} words, {sum(reasons.values())} problems')
         for r, c in reasons.most_common():
             print(f'  {c:5d}  {r}: ' + ', '.join(ex[r][:8]))
+    elif cmd == 'held':
+        c = held_summary(root)
+        print('\n'.join(f'{n:5d}  {f}  {why}' for (f, why), n in c.most_common()))
+        print(f'{sum(c.values())} held in total (nothing is deleted; the owner decides)')
     elif cmd == 'dupes':
         rows = dupes(db, a[0] if a else None)
         print('\n'.join(f'{lg} {br} {w} <- {ens}' for lg, br, w, ens in rows))

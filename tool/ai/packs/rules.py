@@ -15,7 +15,7 @@ BANNED = re.compile(
     # money matters the owner does not want taught (tax, banks, interest, insurance, credit):
     r'\b(?:taxes|taxation|taxed|taxpayers?|tax(?= (?:form|payment|return|refund|rate|office|bill))|tax\b|'
     r'(?<!river )(?<!power )banks?|bankers?|banking|mortgages?|interests?|credit cards?|store credit|'
-    r'insurance|investments?|investors?|overdrafts?|dividends?|down payment|loans)\b', re.I)
+    r'insurance|investments?|investors?|overdrafts?|dividends?|down payment|loans|debts?|debtors?|creditors?|credit|stock markets?|stock exchange|shares? prices?|nicotine|e-cigarettes?|ashtrays?|snuff|romantic\w*|pawn\w*)\b', re.I)
 # The same policy for Arabic meanings (the app's bridge language) in the owner's word lists.
 _BANNED_AR_WORDS = set(
     'خمر نبيذ بيرة كحول مسكر خنزير قمار ميسر يانصيب موسيقى موسيقا أغنية أغاني غناء يغني رقص يرقص حبيب عشيق '
@@ -205,6 +205,13 @@ SCREEN = {
         r'cripple\w*|midgets?|spastic|massacre|genocide|tortur\w*|rape|rapist|molest\w*|terroris\w*|suicid\w*|assassin\w*|'
         r'behead\w*|lynch\w*|hostage|incite\w*|incitement|extremis\w*|jihad\w*|crusade\w*|'
         r'shut up|piss\w*|crap|screw you|go to hell|bullshit|badass'),
+    'doubtful': _rx(
+        r'incense|dolls?|puppets?|marionettes?|mannequins?|statues?|idols?|effigy|effigies|lucky charms?|evil eye|nazar'),
+    'politics': _rx(
+        r'govern\w*|politic\w*|president\w*|prime minister|ministers?|ministry|parliament\w*|senat\w*|congress|elections?|'
+        r'vot(?:e|es|ed|ing|ers?)|campaign\w*|part(?:y|ies) (?:leader|member)|armies|army|soldiers?|troops?|war|wars|'
+        r'battles?|battlefield|weapons?|missiles?|air force|naval forces?|refugees?|sanctions?|border (?:guard|control)|'
+        r'democra\w*|dictator\w*|regime|protest\w*|riots?|rebels?|occupation|colony|colonies|colonial\w*|independence day|national anthem|flag'),
     'brand/person': _rx(
         r'coca[- ]?cola|pepsi|mcdonald\w*|nike|adidas|google|facebook|instagram|tiktok|whatsapp|youtube|netflix|amazon|'
         r'ikea|starbucks|samsung|iphone|ipad|lego|barbie|disney|pok[eé]mon|nutella|walmart|toyota|ferrari|tesla|'
@@ -218,11 +225,11 @@ _SCREEN_OK = re.compile(
     r'foreign affairs|boarding|boar\w*d|aboard|cockpit|cocktail sauce|escort\w* (?:service )?card|hogwash|'
     r'seduc\w* by|angel investor|lentil|lent (?:the|me)|wager (?:of)? time|jerk (?:chicken|spice)|holy basil|gods?-given|'
     r'good (?:morning|evening|night)|goodbye', re.I)
-_SCREEN_ORDER = ('haram', 'religious', 'rude', 'brand/person')
+_SCREEN_ORDER = ('haram', 'religious', 'rude', 'doubtful', 'politics', 'brand/person')
 
 
 def screen(text):
-    """-> category ('haram' | 'religious' | 'rude' | 'brand/person') for an English concept or phrase, else None."""
+    """-> category ('haram' | 'religious' | 'rude' | 'doubtful' | 'politics' | 'brand/person') for an English concept or phrase, else None."""
     t = unicodedata.normalize('NFC', str(text or ''))
     if not t.strip():
         return None
@@ -245,6 +252,9 @@ _CELL_TERMS = {
         'தேவாலயம்', 'ದೇವಸ್ಥಾನ', 'ക്ഷേത്രം', 'ეკლესია', 'եկեղեցի', 'εκκλησία', 'τζαμί', 'θεός', 'ναός', 'προσευχή',
     ],
     'haram': [
+        'سيجارة', 'سجائر', 'سيجار', 'تبغ', 'تدخين', 'сигарета', 'сигареты', 'табак', 'курение', 'tabac', 'tabaco', 'tabacco',
+        'cigarette', 'cigarro', 'zigarette', 'sigara', 'tütün', 'rokok', 'tembakau', 'thuốc lá', '香烟', '香菸', '烟草', '菸草', '吸烟',
+        'たばこ', 'タバコ', '담배', '흡연', 'บุหรี่', 'ยาสูบ', 'सिगरेट', 'तंबाकू', 'তামাক', 'سگریت', 'تمباکو', 'σιγάρο', 'τσιγάρο', 'καπνός',
         'خمر', 'نبيذ', 'كحول', 'خنزير', 'قمار', 'ميسر', 'مخدرات', 'إباحي', 'مشروب كحولي', 'алкоголь', 'вино', 'пиво', 'водка', 'казино', 'наркотики',
         'alkohol', 'alcool', 'alcohol', 'alkol', 'vodka', 'schwein', 'porc', 'cerdo', 'porco', 'maiale', 'varkensvlees', 'kasino', 'casino', 'şarap',
         'domuz', 'minuman keras', 'rượu', 'lợn', '啤酒', '猪肉', '赌博', '毒品', '맥주', '돼지고기', '도박', 'เหล้า', 'เบียร์', 'การพนัน', 'शराब',

@@ -100,10 +100,10 @@ class RunTests(unittest.TestCase):
 
 
 class ConfigTests(unittest.TestCase):
-    def test_hindi_is_priority_with_higher_cap(self):
+    def test_hindi_is_priority_with_a_class_a_cap(self):
         self.assertEqual(levels.priority_langs()[0], 'hi')
         self.assertIn('hi', levels.pivot_langs())
-        self.assertGreater(levels.lang_cap('hi')['max_items'], levels.lang_cap('de')['max_items'])
+        self.assertGreaterEqual(levels.lang_cap('hi')['max_items'], levels.lang_cap('mn')['max_items'])
         self.assertEqual(levels.lang_cap('hi')['tier'], 1)
 
 

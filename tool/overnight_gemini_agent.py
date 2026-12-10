@@ -130,7 +130,7 @@ if "--test" in sys.argv:
 os.makedirs("packs/auto_batches", exist_ok=True)
 open(DONE_FILE, "a", encoding="utf-8").close()
 done = set(open(DONE_FILE, encoding="utf-8").read().splitlines())
-rules_md = open("packs/LANGUAGE_RULES.md", encoding="utf-8").read()[:2500] if os.path.isfile("packs/LANGUAGE_RULES.md") else ""
+rules_md = open("packs/language_rules.json", encoding="utf-8").read()[:2500] if os.path.isfile("packs/language_rules.json") else ""
 
 log(f"🚀 بدء التشغيل الليلي بالنموذج [{MODEL}] ({len(BATCHES)} دفعات)")
 

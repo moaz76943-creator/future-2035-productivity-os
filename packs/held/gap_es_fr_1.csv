@@ -1,0 +1,40 @@
+kind,lang,branch,en,word,reason
+word,fr,home.bathroom,bathroom slippers,chaussons de salle de bain,not a short term
+word,es,home.bedding_laundry,laundry bag,bolsa de la colada,not a short term
+word,es,home.bedroom,bed frame,estructura de la cama,not a short term
+word,fr,home.bedroom,bedroom door,porte de la chambre,not a short term
+concept,-,home.decor_light,incense,incense,screen: doubtful
+word,es,home.doors_windows,door lock,cerradura,same word as another concept in the topic
+word,fr,home.doors_windows,door lock,serrure,same word as another concept in the topic
+word,es,home.doors_windows,doorstep,umbral,same word as another concept in the topic
+word,fr,home.doors_windows,doorstep,seuil,same word as another concept in the topic
+word,fr,home.furniture,computer chair,chaise de bureau,same word as another concept in the topic
+word,fr,home.furniture,dining chair,chaise de salle à manger,not a short term
+word,es,home.house_rooms,lobby,vestíbulo,same word as another concept in the topic
+word,fr,home.house_rooms,lobby,hall,same word as another concept in the topic
+word,es,home.house_rooms,sitting room,sala de estar,same word as another concept in the topic
+word,fr,home.house_rooms,sitting room,salon,same word as another concept in the topic
+word,fr,home.kitchen,storage container,boîte de rangement,same word as another concept in the topic
+word,es,life.appearance,mustache,bigote,blocked by content rules
+word,es,life.appearance,slim,delgado,same word as another concept in the topic
+word,fr,life.appearance,slim,mince,same word as another concept in the topic
+concept,-,life.body_health,colon,colon,screen: politics
+word,es,life.clothing,dungarees,peto,same word as another concept in the topic
+word,fr,life.clothing,dungarees,salopette,same word as another concept in the topic
+word,es,life.clothing,school uniform,uniforme escolar,same word as another concept in the topic
+word,fr,life.clothing,school uniform,uniforme scolaire,same word as another concept in the topic
+word,es,life.clothing,track pants,pantalón de chándal,same word as another concept in the topic
+word,fr,life.clothing,track pants,pantalon de survêtement,same word as another concept in the topic
+word,es,life.cooking_methods,blend,mezclar,same word as another concept in the topic
+word,es,life.cooking_methods,deep fry,freír en abundante aceite,not a short term
+word,es,life.cooking_methods,simmer,cocer a fuego lento,not a short term
+word,fr,life.cooking_methods,simmer,mijoter,same word as another concept in the topic
+word,es,life.dairy_bakery,bread roll,panecillo,same word as another concept in the topic
+word,fr,life.dairy_bakery,bread roll,petit pain,same word as another concept in the topic
+word,es,life.dairy_bakery,brown bread,pan integral,same word as another concept in the topic
+word,fr,life.dairy_bakery,brown bread,pain complet,same word as another concept in the topic
+word,es,life.dairy_bakery,cupcake,magdalena,same word as another concept in the topic
+word,es,life.drinks,sugarcane juice,jugo de caña de azúcar,not a short term
+word,fr,life.drinks,sugarcane juice,jus de canne à sucre,not a short term
+word,fr,life.greetings_manners,excuse,excuse,same word as another concept in the topic
+word,es,life.greetings_manners,politeness,cortesía,same word as another concept in the topic

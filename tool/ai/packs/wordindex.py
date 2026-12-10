@@ -10,6 +10,7 @@
   python3 wordindex.py sample   <root> <lang> [n] [seed]    random words for spot review
   python3 wordindex.py audit    <root> <lang> [limit]       runs the project word checks on every word of <lang>
   python3 wordindex.py dupes    <root> [lang]               same word under different concepts in one topic
+  python3 wordindex.py held     <root>                      what the filters held in packs/held/*.csv (nothing is deleted)
 
 The index (build/wordindex.sqlite) is generated and git-ignored. Every query first compares each source file's
 size+mtime with the stored value and re-reads only the files that changed, so words added by any tool, by hand

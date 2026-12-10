@@ -23,7 +23,7 @@ def log(msg: str):
 
 def load_language_rules_hint() -> str:
     hints = []
-    for p in ("packs/language_rules.json", "packs/LANGUAGE_RULES.md"):
+    for p in ("packs/language_rules.json",):
         if os.path.isfile(p):
             try:
                 txt = open(p, encoding="utf-8", errors="replace").read()
