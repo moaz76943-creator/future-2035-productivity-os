@@ -297,6 +297,11 @@
    "en": "dishwasher",
    "note": ""
   },
+  "egg_boiler": {
+   "emoji": "🥚",
+   "en": "egg boiler",
+   "note": "Small appliance that steams or boils eggs to a chosen consis"
+  },
   "electric_blanket": {
    "emoji": "🛏️",
    "en": "electric blanket",
@@ -655,6 +660,11 @@
    "en": "tower fan",
    "note": "tall narrow fan that stands on the floor"
   },
+  "trash_compactor": {
+   "emoji": "🗑️",
+   "en": "trash compactor",
+   "note": "Machine that compresses household rubbish into a smaller vol"
+  },
   "vacuum_cleaner": {
    "ar": "مكنسة كهربائية",
    "emoji": "",
@@ -698,6 +708,11 @@
    "emoji": "",
    "en": "water dispenser",
    "note": ""
+  },
+  "water_distiller": {
+   "emoji": "💧",
+   "en": "water distiller",
+   "note": "Device that boils water and condenses the steam to produce p"
   },
   "water_heater": {
    "emoji": "🚿",
@@ -1000,6 +1015,11 @@
    "emoji": "🪞",
    "en": "mirrored cabinet",
    "note": "storage unit with mirrored door"
+  },
+  "mixer_tap": {
+   "emoji": "🚰",
+   "en": "mixer tap",
+   "note": "Tap that blends hot and cold water to a controlled temperatu"
   },
   "mold_spray": {
    "emoji": "🧴",
@@ -3750,6 +3770,16 @@
    "en": "all-purpose cleaner",
    "note": "a cleaning product suitable for many surfaces"
   },
+  "arbor": {
+   "emoji": "🌿",
+   "en": "arbor",
+   "note": "arched garden structure for climbing plants"
+  },
+  "bedding_plant": {
+   "emoji": "🌱",
+   "en": "bedding plant",
+   "note": "seasonal plant for temporary decorative displays"
+  },
   "bench": {
    "ar": "مقعد حديقة",
    "emoji": "",
@@ -3848,6 +3878,11 @@
    "en": "dormant",
    "note": "describing a plant inactive during winter"
   },
+  "drip_irrigation": {
+   "emoji": "💧",
+   "en": "drip irrigation",
+   "note": "slow watering system delivering water to roots"
+  },
   "dust": {
    "ar": "غبار",
    "emoji": "",
@@ -3865,6 +3900,11 @@
    "emoji": "",
    "en": "dustpan",
    "note": ""
+  },
+  "espalier": {
+   "emoji": "🌳",
+   "en": "espalier",
+   "note": "tree trained flat against a wall or fence"
   },
   "evergreen": {
    "emoji": "🌲",
@@ -3915,6 +3955,11 @@
    "emoji": "",
    "en": "flowerpot",
    "note": ""
+  },
+  "foliar_feed": {
+   "emoji": "🌿",
+   "en": "foliar feed",
+   "note": "liquid fertilizer applied directly to leaves"
   },
   "garbage_bag": {
    "ar": "كيس قمامة",
@@ -3970,6 +4015,11 @@
    "emoji": "🌿",
    "en": "hedge",
    "note": "trimmed row of shrubs forming a boundary"
+  },
+  "heirloom": {
+   "emoji": "🌱",
+   "en": "heirloom",
+   "note": "traditional plant variety passed down through generations"
   },
   "hose": {
    "ar": "خرطوم ماء",
