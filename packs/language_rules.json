@@ -7,7 +7,7 @@
   "no_guessing": "Never guess. A word that is not certain (meaning, spelling, register, gender, script) is left out and listed in packs/held/. Never fill a cell with another language.",
   "quality_first": "No literal inflation, filler, invented synonyms, machine-sounding or wrongly spelled words. Each language keeps its own rules (see languages).",
   "no_phonetics": "Never write pronunciation under a translation.",
-  "single_words": "One short word or term (at most 3 words), in the language's own script, no digits, no repeat inside a topic.",
+  "single_words": "Exactly one word per cell (no spaces), in the language's own script, no digits, no repeat inside a topic.",
   "additive_only": "Add only. Never delete or change an existing word or user data (docs/DATA_SAFETY.md).",
   "sources": "Own knowledge of the language (packs/PROVENANCE.md). No dictionary, PanLex, Wikidata or other dataset is copied into the packs. A frequency list may only rank English concepts.",
   "review": "No native speaker has reviewed any word except where languages.json says reviewed: true (only en). Report this honestly.",
@@ -16,7 +16,7 @@
    "iw",
    "syr"
   ],
-  "verification": "Doubtful word -> verify, never guess. Layer 1 local (hunspell + wordfreq, free, no tokens). Layer 2 (optional) translator back-check or web search: used only to CHECK, never copied. Owner decision 2026-12-10 (no translator key): classes A, B, V and C accept a word the local checker knows or has no opinion on; D accepts only when a dictionary knows it; any 'doubt' is HELD in packs/held (never deleted); words are single words only. Dictionaries flagging >10% of existing words (ko ne ta hi fil ur) are noisy: doubt goes to the translator when available, else hold."
+  "verification": "Local check only (hunspell + wordfreq, no tokens). A, B, C, V accept 'ok' and 'none'; D accepts only 'ok'; any 'doubt' is HELD in packs/held (never deleted), except in noisy-dictionary languages (ko ne ta hi fil ur) where doubt is accepted. No translator key is used."
  },
  "ability_classes": {
   "A": {
@@ -1179,5 +1179,12 @@
     "Afrikaans; no grammatical gender; article die; accented letters ê ë é è ô û ï are mandatory where spelled."
    ]
   }
+ },
+ "simple_mode": {
+  "owner_decision_2026-12-10": "Keep it simple. Write only words Claude knows for each language, up to its cap, single words only, in the language's own script.",
+  "per_batch": "Bigger batches (400-600 words), written for many languages at once, then ONE merge. Filter the concept list with wordindex.py plan first. Rejected or doubtful cells go to packs/held, never deleted.",
+  "checks": "A data-only batch runs only check_data_safety. Full tests run only when code/tools change.",
+  "never": "No app build, no APK CI, no workflow_dispatch. Never touch main, release/play-store or android-release.yml. Merge every finished batch into claude-dev.",
+  "per_language": "Reject a word whose script is not the language's own. Hold untranslated English loan spellings in Indic languages for review. Languages without a local dictionary rely on these rules."
  }
 }

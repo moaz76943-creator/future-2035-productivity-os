@@ -4,6 +4,12 @@ Source policy: words are written by Claude from its own knowledge of each langua
 No dictionary, PanLex or Wikidata data is copied. The frequency list (wordfreq) is used only to rank English concepts.
 No native speaker has reviewed any word. Unsure words are left empty, never guessed.
 
+## SIMPLE MODE (owner, 2026-12-10) - read this first
+Write words you know, up to each language's cap; one single word per cell; filter with `wordindex.py plan`.
+Bigger batches (400-600 words, many languages at once), then `bash tool/ship_words.sh "title"` = one merge into claude-dev.
+Data-only batches run only the data-safety check (full tests only when tools/code change). NO app build, NO APK CI.
+Held/doubtful cells go to packs/held. Never delete. No translator key. After the words: PHASE 2 regrouping.
+
 ## THE TARGETS (owner, 2026-12-10): a ceiling per language, 2,500 to 6,000, by how reliably Claude writes it
 ONE rules file for everything: `packs/language_rules.json` (it replaced LANGUAGE_RULES.md, AGENT_EXPANSION_GUIDE.md,
 expansion_config.json, expansion_plan.json). It holds the policy, ability classes and caps, filters (hold, never delete),
