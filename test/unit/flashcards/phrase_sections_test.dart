@@ -28,12 +28,18 @@ void main() {
     final phrases = tax.groups.where((g) => g.isPhrase).toList();
     expect(phrases.length, 10);
     expect(tax.groups.where((g) => !g.isPhrase).length, 14);
-    final ids = <String>{};
-    for (final g in tax.groups) {
-      expect(ids.add(g.id), isTrue, reason: g.id);
+    // Phrase ids ('ph_...') must not equal any word group or section id.
+    final wordIds = {
+      for (final g in tax.groups.where((g) => !g.isPhrase)) ...[g.id, for (final s in g.children) s.id],
+    };
+    final seen = <String>{};
+    for (final g in phrases) {
+      expect(wordIds.contains(g.id), isFalse, reason: g.id);
+      expect(seen.add(g.id), isTrue, reason: g.id);
       for (final s in g.children) {
-        expect(ids.add(s.id), isTrue, reason: s.id);
-        expect(s.isPhrase, g.isPhrase, reason: s.id);
+        expect(wordIds.contains(s.id), isFalse, reason: s.id);
+        expect(seen.add(s.id), isTrue, reason: s.id);
+        expect(s.isPhrase, isTrue, reason: s.id);
       }
     }
   });
@@ -69,8 +75,8 @@ void main() {
   test('dragging inside one side keeps the cards of the other side where they are', () {
     final all = [_view('w1'), _view('p1'), _view('w2'), _view('p2'), _view('w3')];
     final words = [all[0], all[2], all[4]];
-    expect(mergeSectionOrder(all, words, 2, 0), ['w3', 'p1', 'w1', 'p2', 'w2']);
-    expect(mergeSectionOrder(all, words, 0, 1), ['w2', 'p1', 'w1', 'p2', 'w3']);
-    expect(mergeSectionOrder(all, all, 0, 0), ['w1', 'p1', 'w2', 'p2', 'w3']);
+    expect(mergeSectionOrder(all, words, 2, 0), ['l:w3', 'l:p1', 'l:w1', 'l:p2', 'l:w2']);
+    expect(mergeSectionOrder(all, words, 0, 1), ['l:w2', 'l:p1', 'l:w1', 'l:p2', 'l:w3']);
+    expect(mergeSectionOrder(all, all, 0, 0), ['l:w1', 'l:p1', 'l:w2', 'l:p2', 'l:w3']);
   });
 }
