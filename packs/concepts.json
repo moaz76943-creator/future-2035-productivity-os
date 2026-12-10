@@ -1113,6 +1113,11 @@
    "en": "toilet seat",
    "note": ""
   },
+  "toilet_tank": {
+   "emoji": "🚽",
+   "en": "toilet tank",
+   "note": "Water reservoir behind the toilet"
+  },
   "toothbrush": {
    "ar": "فرشاة أسنان",
    "emoji": "",
@@ -1156,6 +1161,11 @@
    "emoji": "💡",
    "en": "vanity light",
    "note": "light fixture placed above or beside a mirror"
+  },
+  "vanity_mirror": {
+   "emoji": "🪞",
+   "en": "vanity mirror",
+   "note": "Mirror mounted on or above the vanity unit"
   },
   "vanity_unit": {
    "emoji": "",
@@ -33218,6 +33228,11 @@
    "emoji": "",
    "en": "close",
    "note": ""
+  },
+  "collaborate": {
+   "emoji": "",
+   "en": "collaborate",
+   "note": "work jointly on a project"
   },
   "come_home": {
    "ar": "يعود إلى المنزل",
