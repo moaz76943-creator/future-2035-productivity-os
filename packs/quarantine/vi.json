@@ -1,8 +1,14 @@
 {
  "home.bedding_laundry.prayer_mat": "thảm cầu nguyện",
  "home.house_rooms.prayer_room": "phòng cầu nguyện",
+ "life.kids_play.doll": "búp bê",
  "life.meat_fish.halal_meat": "thịt halal",
  "life.shopping.credit_card": "thẻ tín dụng",
+ "phrases.dir_ask.cross_the_street": "Băng qua đường",
+ "phrases.intro.how_do_you_spell_your_name": "Tên bạn đánh vần thế nào",
+ "phrases.language_help.can_you_spell_that_for_me": "Bạn đánh vần giúp tôi được không",
+ "phrases.shop_find.check_the_expiration_date": "Hãy kiểm tra hạn sử dụng",
+ "phrases.time_plans.what_is_today_s_date": "Hôm nay là ngày mấy",
  "study.calendar.eid": "lễ Eid",
  "study.calendar.ramadan": "tháng Ramadan",
  "study.grammar_links.always": {
@@ -28,6 +34,7 @@
  },
  "world.buildings_places.bank": "ngân hàng",
  "world.buildings_places.mosque": "nhà thờ Hồi giáo",
+ "world.countries.flag": "lá cờ",
  "world.safety.helmet_safety": "đội mũ bảo hiểm",
  "world.workplace_tools.helmet": "mũ bảo hiểm"
 }

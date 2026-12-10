@@ -10,8 +10,15 @@
   "word": "লaundry ঝুড়ি"
  },
  "home.house_rooms.prayer_room": "নামাজের ঘর",
+ "life.kids_play.doll": "পুতুল",
  "life.meat_fish.halal_meat": "হালাল মাংস",
  "life.shopping.credit_card": "ক্রেডিট কার্ড",
+ "phrases.dir_ask.cross_the_street": "রাস্তা পার হন",
+ "phrases.intro.how_do_you_spell_your_name": "তোমার নামের বানান কী",
+ "phrases.language_help.can_you_spell_that_for_me": "আপনি কি বানান করে বলবেন",
+ "phrases.shop_find.check_the_expiration_date": "মেয়াদ শেষের তারিখ দেখুন",
+ "phrases.tech.my_phone_battery_is_dead": "আমার ফোনের ব্যাটারি শেষ",
+ "phrases.time_plans.what_is_today_s_date": "আজ কত তারিখ",
  "study.calendar.eid": "ঈদ",
  "study.calendar.ramadan": "রমজান",
  "study.core_verbs.answer": {
@@ -352,5 +359,6 @@
  },
  "study.verbs_daily.pray": "নামাজ পড়া",
  "world.buildings_places.bank": "ব্যাংক",
- "world.buildings_places.mosque": "মসজিদ"
+ "world.buildings_places.mosque": "মসজিদ",
+ "world.countries.flag": "পতাকা"
 }

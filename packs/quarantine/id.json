@@ -1,8 +1,14 @@
 {
  "home.bedding_laundry.prayer_mat": "sajadah",
  "home.house_rooms.prayer_room": "ruang salat",
+ "life.kids_play.doll": "boneka",
  "life.meat_fish.halal_meat": "daging halal",
  "life.shopping.credit_card": "kartu kredit",
+ "phrases.dir_ask.cross_the_street": "Seberangi jalan",
+ "phrases.intro.how_do_you_spell_your_name": "Bagaimana mengeja namamu",
+ "phrases.language_help.can_you_spell_that_for_me": "Bisakah Anda mengejanya untuk saya",
+ "phrases.shop_find.check_the_expiration_date": "Periksa tanggal kedaluwarsa",
+ "phrases.time_plans.what_is_today_s_date": "Tanggal berapa hari ini",
  "study.calendar.eid": "Idulfitri",
  "study.calendar.ramadan": "Ramadan",
  "study.polite_phrases.id_0415_a1": {
@@ -13,6 +19,7 @@
   "reason": "repeated word (degenerate text)",
   "word": "tidak apa apa"
  },
+ "study.subjects.politics": "politik",
  "study.verbs_daily.pray": "berdoa",
  "world.animals_plants.id_0616_a2": {
   "reason": "repeated word (degenerate text)",
@@ -24,5 +31,6 @@
  "world.city_directions.id_0638_a2": {
   "reason": "repeated word (degenerate text)",
   "word": "alun alun"
- }
+ },
+ "world.countries.flag": "bendera"
 }

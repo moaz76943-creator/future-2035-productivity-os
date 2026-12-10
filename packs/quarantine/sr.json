@@ -173,6 +173,7 @@
   "reason": "not in Cyrl script",
   "word": "кишobран"
  },
+ "life.kids_play.doll": "лутка",
  "life.meat_fish.halal_meat": "халал месо",
  "life.shopping.credit_card": "кредитна картица",
  "life.spices_grains.clove": {
@@ -191,6 +192,12 @@
   "reason": "not in Cyrl script",
   "word": "majčina dušica"
  },
+ "phrases.dir_ask.cross_the_street": "Пређите улицу",
+ "phrases.intro.how_do_you_spell_your_name": "Како се пише твоје име",
+ "phrases.language_help.can_you_spell_that_for_me": "Можете ли да изговорите по слову",
+ "phrases.shop_find.check_the_expiration_date": "Провери рок трајања",
+ "phrases.tech.my_phone_battery_is_dead": "Батерија мог телефона је празна",
+ "phrases.time_plans.what_is_today_s_date": "Који је данас датум",
  "study.calendar.eid": "бајрам",
  "study.calendar.eid_al_adha": "Бајрам жртве",
  "study.calendar.eid_al_fitr": "Рамазански бајрам",
@@ -242,6 +249,7 @@
  "study.verbs_daily.pray": "молити се",
  "world.buildings_places.bank": "банка",
  "world.buildings_places.mosque": "џамија",
+ "world.countries.flag": "застава",
  "world.transport_travel.driver": {
   "reason": "not in Cyrl script",
   "word": "vozač"

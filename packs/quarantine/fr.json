@@ -1,11 +1,18 @@
 {
  "home.bedding_laundry.prayer_mat": "tapis de prière",
  "home.house_rooms.prayer_room": "salle de prière",
+ "life.kids_play.doll": "poupée",
  "life.meat_fish.halal_meat": "viande halal",
  "life.shopping.credit_card": "carte de crédit",
+ "phrases.dir_ask.cross_the_street": "Traverse la rue",
+ "phrases.intro.how_do_you_spell_your_name": "Comment s'écrit ton nom",
+ "phrases.language_help.can_you_spell_that_for_me": "Pouvez-vous l'épeler pour moi",
+ "phrases.shop_find.check_the_expiration_date": "Vérifie la date de péremption",
+ "phrases.time_plans.what_is_today_s_date": "Quelle est la date aujourd'hui",
  "study.calendar.eid": "Aïd",
  "study.calendar.ramadan": "ramadan",
  "study.verbs_daily.pray": "prier",
  "world.buildings_places.bank": "banque",
- "world.buildings_places.mosque": "mosquée"
+ "world.buildings_places.mosque": "mosquée",
+ "world.countries.flag": "drapeau"
 }

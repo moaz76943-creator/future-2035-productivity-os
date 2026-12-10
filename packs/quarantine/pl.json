@@ -11,9 +11,16 @@
  },
  "life.feelings.apathetic": "apatyczny",
  "life.feelings.indifferent": "obojętny",
+ "life.kids_play.doll": "lalka",
  "life.meat_fish.halal_meat": "mięso halal",
  "life.shopping.credit_card": "karta kredytowa",
  "life.shopping.tax": "podatek",
+ "phrases.dir_ask.cross_the_street": "Przejdź przez ulicę",
+ "phrases.intro.how_do_you_spell_your_name": "Jak się pisze twoje imię",
+ "phrases.language_help.can_you_spell_that_for_me": "Czy można to przeliterować",
+ "phrases.shop_find.check_the_expiration_date": "Sprawdź datę ważności",
+ "phrases.tech.my_phone_battery_is_dead": "Bateria w moim telefonie padła",
+ "phrases.time_plans.what_is_today_s_date": "Jaka dziś data",
  "study.calendar.eid": "id",
  "study.calendar.eid_al_adha": "Id al-Adha",
  "study.calendar.eid_al_fitr": "Id al-Fitr",
@@ -6428,5 +6435,6 @@
   "word": "bezpieczne opakowanie transportowe ładunków nowy nowy nowy"
  },
  "world.buildings_places.bank": "bank",
- "world.buildings_places.mosque": "meczet"
+ "world.buildings_places.mosque": "meczet",
+ "world.countries.flag": "flaga"
 }

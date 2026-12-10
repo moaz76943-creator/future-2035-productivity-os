@@ -131,6 +131,7 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "лека вечерна вечеря хранене"
  },
+ "life.kids_play.doll": "кукла",
  "life.meat_fish.halal_meat": "халал месо",
  "life.medical.runny_nose": {
   "reason": "spot-check: reviewer flagged it",
@@ -198,18 +199,24 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "скилидка чесън"
  },
+ "phrases.dir_ask.cross_the_street": "Пресечете улицата",
  "phrases.eat_order.could_i_see_the_menu_again": {
   "reason": "spot-check: reviewer flagged it",
   "word": "Може ли отново менюто"
  },
+ "phrases.intro.how_do_you_spell_your_name": "Как се пише името ти",
+ "phrases.language_help.can_you_spell_that_for_me": "Можете ли да го произнесете по букви",
  "phrases.pain.please_take_a_deep_breath": {
   "reason": "spot-check: reviewer flagged it",
   "word": "Поеми дълбоко въздух, моля"
  },
+ "phrases.shop_find.check_the_expiration_date": "Провери срока на годност",
  "phrases.shop_price.can_i_exchange_this_for_anothe": {
   "reason": "spot-check: reviewer flagged it",
   "word": "Мога ли да сменя с друг размер"
  },
+ "phrases.tech.my_phone_battery_is_dead": "Батерията на телефона ми се изтощи",
+ "phrases.time_plans.what_is_today_s_date": "Коя дата е днес",
  "study.calendar.eid": "Байрам",
  "study.calendar.eid_al_adha": "Курбан Байрам",
  "study.calendar.eid_al_fitr": "Рамазан Байрам",
@@ -10117,6 +10124,7 @@
  },
  "world.buildings_places.bank": "банка",
  "world.buildings_places.mosque": "джамия",
+ "world.countries.flag": "знаме",
  "world.materials_shop.bg_6418_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "близък местен магазин район"

@@ -43,6 +43,7 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "мягкий нежный сыр продукт"
  },
+ "life.kids_play.doll": "кукла",
  "life.meat_fish.halal_meat": "халяльное мясо",
  "life.personality.patient": {
   "reason": "spot-check: reviewer flagged it",
@@ -58,6 +59,12 @@
  },
  "life.shopping.credit_card": "кредитная карта",
  "life.shopping.tax": "налог",
+ "phrases.dir_ask.cross_the_street": "Перейдите улицу",
+ "phrases.intro.how_do_you_spell_your_name": "Как пишется твоё имя",
+ "phrases.language_help.can_you_spell_that_for_me": "Можете сказать это по буквам",
+ "phrases.shop_find.check_the_expiration_date": "Проверь срок годности",
+ "phrases.tech.my_phone_battery_is_dead": "Мой телефон разрядился",
+ "phrases.time_plans.what_is_today_s_date": "Какое сегодня число",
  "study.adjectives.reflective": {
   "reason": "spot-check: reviewer flagged it",
   "word": "рассудительный"
@@ -8556,5 +8563,6 @@
  "world.buildings_places.mosque": "мечеть",
  "world.city_directions.ru_0579": "мечеть",
  "world.city_directions.ru_1301_a1": "красивая мечеть",
- "world.city_directions.ru_6461_a1": "местная мечеть квартал"
+ "world.city_directions.ru_6461_a1": "местная мечеть квартал",
+ "world.countries.flag": "флаг"
 }

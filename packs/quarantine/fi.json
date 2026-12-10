@@ -1,11 +1,18 @@
 {
  "home.bedding_laundry.prayer_mat": "rukousmatto",
  "home.house_rooms.prayer_room": "rukoushuone",
+ "life.kids_play.doll": "nukke",
  "life.meat_fish.halal_meat": "halal-liha",
  "life.shopping.credit_card": "luottokortti",
+ "phrases.dir_ask.cross_the_street": "Ylitä katu",
+ "phrases.intro.how_do_you_spell_your_name": "Miten nimesi kirjoitetaan",
+ "phrases.language_help.can_you_spell_that_for_me": "Voisitteko tavata sen minulle",
+ "phrases.shop_find.check_the_expiration_date": "Tarkista viimeinen käyttöpäivä",
+ "phrases.time_plans.what_is_today_s_date": "Monesko päivä tänään on",
  "study.calendar.eid": "id",
  "study.calendar.ramadan": "ramadan",
  "study.verbs_daily.pray": "rukoilla",
  "world.buildings_places.bank": "pankki",
- "world.buildings_places.mosque": "moskeija"
+ "world.buildings_places.mosque": "moskeija",
+ "world.countries.flag": "lippu"
 }

@@ -1,11 +1,19 @@
 {
  "home.bedding_laundry.prayer_mat": "imaszőnyeg",
  "home.house_rooms.prayer_room": "imaszoba",
+ "life.kids_play.doll": "baba",
  "life.meat_fish.halal_meat": "halal hús",
  "life.shopping.credit_card": "bankkártya",
+ "phrases.dir_ask.cross_the_street": "Menjen át az úton",
+ "phrases.intro.how_do_you_spell_your_name": "Hogyan betűzöd a neved",
+ "phrases.language_help.can_you_spell_that_for_me": "Betűzné nekem",
+ "phrases.shop_find.check_the_expiration_date": "Ellenőrizd a lejárati dátumot",
+ "phrases.tech.my_phone_battery_is_dead": "Lemerült a telefonom akkumulátora",
+ "phrases.time_plans.what_is_today_s_date": "Hányadika van ma",
  "study.calendar.eid": "bajram",
  "study.calendar.ramadan": "ramadán",
  "study.verbs_daily.pray": "imádkozik",
  "world.buildings_places.bank": "bank",
- "world.buildings_places.mosque": "mecset"
+ "world.buildings_places.mosque": "mecset",
+ "world.countries.flag": "zászló"
 }

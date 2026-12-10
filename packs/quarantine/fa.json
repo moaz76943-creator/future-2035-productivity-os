@@ -2,12 +2,20 @@
  "home.appliances.fa_0863_a2": "لامپ کم مصرف",
  "home.bedding_laundry.prayer_mat": "جانماز",
  "home.house_rooms.prayer_room": "اتاق نماز",
+ "life.kids_play.doll": "عروسک",
  "life.meat_fish.halal_meat": "گوشت حلال",
  "life.shopping.credit_card": "کارت اعتباری",
+ "phrases.dir_ask.cross_the_street": "از خیابان رد شوید",
+ "phrases.intro.how_do_you_spell_your_name": "اسمت را چطور هجی می‌کنی",
+ "phrases.language_help.can_you_spell_that_for_me": "می‌شود آن را هجی کنید",
+ "phrases.shop_find.check_the_expiration_date": "تاریخ انقضا را بررسی کن",
+ "phrases.tech.my_phone_battery_is_dead": "باتری گوشی‌ام تمام شده است",
+ "phrases.time_plans.what_is_today_s_date": "امروز چندم است",
  "study.calendar.eid": "عید",
  "study.calendar.eid_al_adha": "عید قربان",
  "study.calendar.eid_al_fitr": "عید فطر",
  "study.calendar.ramadan": "رمضان",
+ "study.subjects.politics": "سیاست",
  "study.subjects.religion": "دین",
  "study.verbs_daily.pray": "نماز خواندن",
  "v_fa_01545": "دستور مصرف دارو",
@@ -21,5 +29,6 @@
  "world.buildings_places.bank": "بانک",
  "world.buildings_places.mosque": "مسجد",
  "world.city_directions.fa_0579": "مسجد",
- "world.city_directions.fa_1396_a1": "مسجد محله"
+ "world.city_directions.fa_1396_a1": "مسجد محله",
+ "world.countries.flag": "پرچم"
 }
