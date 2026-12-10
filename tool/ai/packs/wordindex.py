@@ -5,7 +5,7 @@
   python3 wordindex.py find     <root> <text> [lang]        substring search over words and English
   python3 wordindex.py new      <root> <lang> <file>        words of <file> (one per line) not yet in <lang>
   python3 wordindex.py plan     <root> <lang> [n] [out.tsv] concepts (English<TAB>Arabic) that <lang> still lacks: a ready fill-in template
-  python3 wordindex.py coverage <root> [target=20000]       every language of lib/l10n/languages.json: words, concepts, remaining to target
+  python3 wordindex.py coverage <root> [target]          every language: words, concepts, remaining to its own cap (or to [target])
   python3 wordindex.py stats    <root>                      unique words per language
   python3 wordindex.py sample   <root> <lang> [n] [seed]    random words for spot review
   python3 wordindex.py audit    <root> <lang> [limit]       runs the project word checks on every word of <lang>

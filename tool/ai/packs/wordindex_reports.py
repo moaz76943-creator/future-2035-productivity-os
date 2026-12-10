@@ -16,13 +16,15 @@ def languages(root):
         return {}
 
 
-def coverage(root, db, target=20000):
+def coverage(root, db, target=None):
     """Rows: (code, unique words, concepts with an English link, remaining to target). Includes languages with zero words."""
     langs = languages(root)
     uniq = dict(db.execute('SELECT lang, COUNT(DISTINCT fold) FROM words GROUP BY lang'))
     conc = dict(db.execute("SELECT lang, COUNT(DISTINCT en) FROM words WHERE en!='' GROUP BY lang"))
     codes = sorted(set(langs) | set(uniq), key=lambda c: -uniq.get(c, 0))
-    return [(c, uniq.get(c, 0), conc.get(c, 0), max(0, target - uniq.get(c, 0))) for c in codes]
+    import levels
+    cap = lambda c: target if target else levels.lang_cap(c)['max_items']  # default: each language's own cap
+    return [(c, uniq.get(c, 0), conc.get(c, 0), max(0, cap(c) - uniq.get(c, 0))) for c in codes]
 
 
 def audit(root, db, lang, limit=15):
@@ -69,8 +71,8 @@ def held_summary(root):
 def run(cmd, root, db, a):
     if cmd == 'coverage':
         total = 0
-        print(f"{'lang':8s} {'words':>7s} {'concepts':>8s} {'to target':>9s}")
-        for c, u, k, left in coverage(root, db, int(a[0]) if a else 20000):
+        print(f"{'lang':8s} {'words':>7s} {'concepts':>8s} {'to cap':>9s}")
+        for c, u, k, left in coverage(root, db, int(a[0]) if a else None):
             total += u
             print(f'{c:8s} {u:7d} {k:8d} {left:9d}')
         print(f'total unique words over all languages: {total}')
