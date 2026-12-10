@@ -1,1 +1,2 @@
 - 12-10 02:03 task lib/features/goals/presentation/widgets/goal_editor_sheet.dart: patch did not apply: error: patch failed: lib/features/goals; Optional fields (target, unit, deadline) are shown in a flat list when _advanced=true, making the sheet harder to scan on small screens or with large text.
+- 12-10 08:54 task lib/features/habits/presentation/widgets/habit_editor_sheet.dart: patch did not apply: error: patch failed: lib/features/habit; ColorSwatchPicker likely renders a grid/wrap; on narrow screens or with large text it can wrap unpredictably and be hard to scan.

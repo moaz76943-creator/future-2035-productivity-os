@@ -4308,12 +4308,6 @@ class AppLocalizationsEt extends AppLocalizations {
       'Lülitage sisse kuni kuus päris salvestist, määrake igaühe helitugevus ja salvestage segu nimega. Need mängivad taustal ja unetaimer saab need peatada. Muusikat ei kasutata.';
 
   @override
-  String get faqReadingQ => 'Kuidas lugeda oma tekste?';
-
-  @override
-  String get faqReadingA => 'Ava Lugemisstuudio, lisa tekst või fail ja loe omal moel. Puuduta lauset, et seda kuulata ja kaardina salvestada. Lugedes võivad mängida vaiksed loodushelid.';
-
-  @override
   String get faqCalendarQ => 'Kas kalender saab näidata hidžra kuupäevi?';
 
   @override
@@ -5513,4 +5507,11 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Vaikepilt';
+
+  @override
+  String get faqReadingQ => 'Kuidas lugeda oma tekste?';
+
+  @override
+  String get faqReadingA =>
+      'Ava Lugemisstuudio, lisa tekst või fail ja loe omal moel. Puuduta lauset, et seda kuulata ja kaardina salvestada. Lugedes võivad mängida vaiksed loodushelid.';
 }

@@ -4308,12 +4308,6 @@ class AppLocalizationsAf extends AppLocalizations {
       'Skakel tot ses egte opnames aan, stel elkeen se volume en stoor die mengsel met ’n naam. Hulle speel aan in die agtergrond, en ’n slaaptydhouer kan hulle stop. Geen musiek word gebruik nie.';
 
   @override
-  String get faqReadingQ => 'Hoe lees ek my eie tekste?';
-
-  @override
-  String get faqReadingA => 'Maak Leesstudio oop, voeg \'n teks of lêer by en lees dit op jou manier. Tik op \'n sin om dit te hoor en as flitskaart te stoor. Stil natuurklanke kan speel terwyl jy lees.';
-
-  @override
   String get faqCalendarQ => 'Kan die kalender Hidjri-datums wys?';
 
   @override
@@ -5514,4 +5508,11 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Verstekprent';
+
+  @override
+  String get faqReadingQ => 'Hoe lees ek my eie tekste?';
+
+  @override
+  String get faqReadingA =>
+      'Maak Leesstudio oop, voeg \'n teks of lêer by en lees dit op jou manier. Tik op \'n sin om dit te hoor en as flitskaart te stoor. Stil natuurklanke kan speel terwyl jy lees.';
 }

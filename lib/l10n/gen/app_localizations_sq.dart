@@ -4311,12 +4311,6 @@ class AppLocalizationsSq extends AppLocalizations {
       'Aktivizo deri në gjashtë regjistrime të vërteta, cakto volumin e secilit dhe ruaje përzierjen me emër. Ato vazhdojnë të luhen në sfond dhe një kohëmatës gjumi mund t’i ndalë. Nuk përdoret muzikë.';
 
   @override
-  String get faqReadingQ => 'Si t\'i lexoj tekstet e mia?';
-
-  @override
-  String get faqReadingA => 'Hap Studion e leximit, shto një tekst ose skedar dhe lexo në mënyrën tënde. Prek një fjali për ta dëgjuar dhe për ta ruajtur si kartë. Gjatë leximit mund të luajnë tinguj të qetë natyre.';
-
-  @override
   String get faqCalendarQ => 'A mund të shfaqë kalendari data hixhri?';
 
   @override
@@ -5520,4 +5514,11 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Imazhi parazgjedhur';
+
+  @override
+  String get faqReadingQ => 'Si t\'i lexoj tekstet e mia?';
+
+  @override
+  String get faqReadingA =>
+      'Hap Studion e leximit, shto një tekst ose skedar dhe lexo në mënyrën tënde. Prek një fjali për ta dëgjuar dhe për ta ruajtur si kartë. Gjatë leximit mund të luajnë tinguj të qetë natyre.';
 }
