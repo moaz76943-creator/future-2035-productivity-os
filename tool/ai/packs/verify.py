@@ -31,7 +31,7 @@ NOISY = {'ko', 'ne', 'ta', 'hi', 'fil', 'ur'}
 
 def _need(lang, local):
     if local == 'doubt' and lang in NOISY:
-        return 'translator'
+        return 'accept'     # the dictionary flags >10% of the words already in the app: its doubt carries no information
     return POLICY.get(levels.lang_class(lang), POLICY['D'])[local]
 
 

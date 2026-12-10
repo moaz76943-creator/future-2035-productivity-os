@@ -19,7 +19,8 @@ class DecisionTest(unittest.TestCase):
         self.assertEqual(verify.decide('nb', 'none')[0], 'accept')        # B: owner decision, languages Claude writes well
         self.assertEqual(verify.decide('nb', 'none', True)[0], 'accept')
         self.assertEqual(verify.decide('ta', 'ok')[0], 'accept')          # C: owner decision 2026-12-10, no key
-        self.assertEqual(verify.decide('ta', 'doubt')[0], 'hold')
+        self.assertEqual(verify.decide('ta', 'doubt')[0], 'accept')       # ta dictionary is noisy (24% of existing words flagged)
+        self.assertEqual(verify.decide('ka', 'doubt')[0], 'hold')
         self.assertEqual(verify.decide('ky', 'none', True)[0], 'accept')  # D with no checker needs the translator
         self.assertEqual(verify.decide('ky', 'none', False)[0], 'hold')
         self.assertIn('unverified', verify.decide('ky', 'none')[1])
