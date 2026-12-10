@@ -91,9 +91,18 @@ void main() {
       expect(found, {_consoleAppId, _consoleBannerUnit, _googleTestBannerUnit});
     });
 
-    test('the shell asks for the production unit (Release only decides which one is used)', () {
-      final shell = File('lib/app/shell/app_shell.dart').readAsStringSync();
-      expect(shell, contains('BottomBannerAdWidget(useProductionUnit: true)'));
+    test('the app-wide banner asks for the production unit (Release decides which is used)', () {
+      final banner = File('lib/app/shell/global_banner.dart').readAsStringSync();
+      expect(banner, contains('BottomBannerAdWidget(useProductionUnit: true)'));
+    });
+
+    test('exactly one banner exists, and the app puts it under every page', () {
+      final users = _sources()
+          .where((f) => f.readAsStringSync().contains('BottomBannerAdWidget('))
+          .map((f) => f.path.split('/').last)
+          .toSet();
+      expect(users, {'global_banner.dart', 'bottom_banner_ad_widget.dart'});
+      expect(File('lib/app/app.dart').readAsStringSync(), contains('GlobalBanner('));
     });
   });
 }

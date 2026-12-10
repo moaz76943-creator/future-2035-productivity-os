@@ -77,15 +77,14 @@ void main() {
     expect(tester.getSize(find.byType(BannerSlot)).height, 0);
   });
 
-  testWidgets('pages reserve the bar, plus the banner only while an ad is shown', (tester) async {
-    final shown = ValueNotifier<bool>(false);
-    addTearDown(shown.dispose);
+  testWidgets('pages reserve the bar only: the banner is app-wide, not part of the shell', (
+    tester,
+  ) async {
     late double height;
     await tester.pumpWidget(
       Directionality(
         textDirection: TextDirection.ltr,
         child: ShellScope(
-          notifier: shown,
           child: Builder(
             builder: (context) {
               height = ShellScope.navHeightOf(context);
@@ -96,9 +95,6 @@ void main() {
       ),
     );
     expect(height, ShellScope.barHeight);
-    shown.value = true;
-    await tester.pump();
-    expect(height, ShellScope.barHeight + BannerSlot.height);
   });
 
   testWidgets('outside the shell nothing is reserved', (tester) async {

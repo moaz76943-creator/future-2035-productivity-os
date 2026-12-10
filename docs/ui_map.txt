@@ -1,4 +1,4 @@
-    88 lib/app/app.dart  [FutureOsApp]
+    93 lib/app/app.dart  [FutureOsApp]
    108 lib/app/bootstrap/bootstrap.dart
     19 lib/app/bootstrap/font_licenses.dart
     61 lib/app/bootstrap/startup_error_app.dart  [StartupFailure,StartupErrorApp]
@@ -10,8 +10,9 @@
     92 lib/app/routing/deep_links.dart
     22 lib/app/routing/navigation.dart
     45 lib/app/routing/routes.dart  [Routes]
-   164 lib/app/shell/app_shell.dart  [AppShell,_AppShellState,ShellScope]
+   149 lib/app/shell/app_shell.dart  [AppShell,_AppShellState,ShellScope]
     88 lib/app/shell/banner_slot.dart  [BannerSlot,_BannerSlotState]
+    78 lib/app/shell/global_banner.dart  [GlobalBanner,_GlobalBannerState]
     83 lib/app/shell/nav_icons.dart  [NavGlyphKind,NavGlyph,_NavGlyphPainter]
     86 lib/app/shell/nav_tile.dart  [NavTile]
    173 lib/core/ads/bottom_banner_ad_widget.dart  [BottomBannerAdWidget,_BottomBannerAdWidgetState]
@@ -316,7 +317,7 @@
    101 lib/features/focus/presentation/focus_screen/timer_style.dart  [_TimerFace,_ModeSelector]
     92 lib/features/focus/presentation/focus_screen.dart  [_StopChoice,FocusScreen]
    300 lib/features/focus/presentation/focus_time_sheet.dart  [FocusPreset,_FocusTimeSheet,_FocusTimeSheetState]
-   283 lib/features/focus/presentation/immersive_focus_screen.dart  [ImmersiveFocusScreen,_ImmersiveFocusScreenState,_Controls]
+   279 lib/features/focus/presentation/immersive_focus_screen.dart  [ImmersiveFocusScreen,_ImmersiveFocusScreenState,_Controls]
    358 lib/features/focus/presentation/session_plan.dart  [SessionPlanCard,_PresetRow,_PlanSwitch]
     62 lib/features/goals/application/goals_providers.dart
    236 lib/features/goals/data/goals_repository.dart  [GoalPeriod,GoalStatus,GoalProgress]
