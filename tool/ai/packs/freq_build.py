@@ -16,6 +16,7 @@ import freq_candidates  # noqa: E402
 import hand  # noqa: E402
 import quality  # noqa: E402
 import rules  # noqa: E402
+import wordindex  # noqa: E402
 import wordindex_reports as rep  # noqa: E402
 
 
@@ -38,9 +39,22 @@ def word_ok(word, lang, root='.'):
     return None
 
 
+def topic_clash(db, lang, branch, word, en, taken):
+    """True when this word already stands for another concept in the same topic (index or earlier row of this batch)."""
+    key = (lang, branch, wordindex.norm(word))
+    if taken.get(key, en) != en:
+        return True
+    taken[key] = en
+    if db is None:
+        return False
+    return bool(db.execute("SELECT 1 FROM words WHERE lang=? AND branch=? AND norm=? AND en!='' AND en!=? LIMIT 1",
+                           (lang, branch, key[2], en)).fetchone())
+
+
 def build(rows_files, langs, branch, root='.'):
     """Returns (csv_rows, added Counter, rejected Counter of (lang, reason))."""
-    seen, out = set(), []
+    db = wordindex.connect(root) if os.path.isdir(os.path.join(root, 'packs')) else None
+    seen, out, taken = set(), [], {}
     added, rej = collections.Counter(), collections.Counter()
     cols = ['ar'] + langs
     for path in rows_files:
@@ -63,6 +77,8 @@ def build(rows_files, langs, branch, root='.'):
                 row = {'branch': parts[2 + len(langs)].strip() if len(parts) > 2 + len(langs) and parts[2 + len(langs)].strip() else branch, 'en': en, 'ar': cells['ar']}
                 for lg in langs:
                     why = word_ok(cells[lg], lg, root) if cells[lg] else 'empty'
+                    if not why and topic_clash(db, lg, row['branch'], cells[lg], en, taken):
+                        why = 'same word as another concept in the topic'
                     if why:
                         row[lg] = ''
                         rej[(lg, why)] += 1

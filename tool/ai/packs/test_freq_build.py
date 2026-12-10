@@ -25,6 +25,19 @@ class FreqBuildTest(unittest.TestCase):
         self.assertEqual(added['es'], 2)
         self.assertEqual(rej[('-', 'duplicate in topic')], 1)
 
+    def test_same_word_for_another_concept_in_topic_is_left_empty(self):
+        root = tempfile.mkdtemp()
+        os.makedirs(root + '/packs/hand')
+        with open(root + '/packs/hand/a.csv', 'w', encoding='utf-8') as f:
+            f.write('branch,en,ar,es\nsport.x,coach,مدرب,entrenador\n')
+        p = root + '/r.tsv'
+        with open(p, 'w', encoding='utf-8') as f:
+            f.write('trainer\tمدرب لياقة\tentrenador\tentraîneur\tsport.x\n')
+        rows, added, rej = fb.build([p], ['es', 'fr'], 'sport.x', root)
+        self.assertEqual(rows[0]['es'], '')
+        self.assertEqual(rows[0]['fr'], 'entraîneur')
+        self.assertEqual(rej[('es', 'same word as another concept in the topic')], 1)
+
 
 if __name__ == '__main__':
     unittest.main()

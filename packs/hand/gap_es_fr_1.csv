@@ -35,9 +35,9 @@ home.decor_light,fairy lights,أضواء زينة,guirnalda de luces,guirlande l
 home.decor_light,incense,بخور,incienso,encens
 home.decor_light,mirror frame,إطار مرآة,marco de espejo,cadre de miroir
 home.doors_windows,back door,الباب الخلفي,puerta trasera,porte de derrière
-home.doors_windows,door lock,قفل الباب,cerradura,serrure
+home.doors_windows,door lock,قفل الباب,,
 home.doors_windows,door mat,ممسحة الباب,felpudo,paillasson
-home.doors_windows,doorstep,عتبة,umbral,seuil
+home.doors_windows,doorstep,عتبة,,
 home.doors_windows,exit door,باب الخروج,puerta de salida,porte de sortie
 home.doors_windows,front door,الباب الأمامي,puerta principal,porte d'entrée
 home.doors_windows,mosquito screen,شبكة الباعوض,mosquitera,moustiquaire
@@ -47,7 +47,7 @@ home.doors_windows,sliding door,باب منزلق,puerta corredera,porte couliss
 home.doors_windows,window frame,إطار النافذة,marco de ventana,cadre de fenêtre
 home.doors_windows,window glass,زجاج النافذة,vidrio de ventana,vitre de fenêtre
 home.furniture,bean bag,مقعد كيس,puf,pouf
-home.furniture,computer chair,كرسي كمبيوتر,silla de ordenador,chaise de bureau
+home.furniture,computer chair,كرسي كمبيوتر,silla de ordenador,
 home.furniture,dining chair,كرسي طعام,silla de comedor,
 home.furniture,floor cushion,وسادة أرضية,cojín de suelo,coussin de sol
 home.furniture,rocking chair,كرسي هزاز,mecedora,fauteuil à bascule
@@ -71,15 +71,15 @@ home.house_rooms,first floor,الطابق الأول,primer piso,premier étage
 home.house_rooms,ground floor,الطابق الأرضي,planta baja,rez-de-chaussée
 home.house_rooms,home office,مكتب منزلي,despacho en casa,bureau à domicile
 home.house_rooms,lift,مصعد,ascensor,ascenseur
-home.house_rooms,lobby,ردهة,vestíbulo,hall
+home.house_rooms,lobby,ردهة,,
 home.house_rooms,master bedroom,غرفة النوم الرئيسية,dormitorio principal,chambre parentale
 home.house_rooms,playroom,غرفة ألعاب,sala de juegos,salle de jeux
 home.house_rooms,rooftop,سطح,azotea,toit-terrasse
-home.house_rooms,sitting room,غرفة الجلوس,sala de estar,salon
+home.house_rooms,sitting room,غرفة الجلوس,,
 home.house_rooms,top floor,الطابق العلوي,último piso,dernier étage
 home.kitchen,dish rack,حامل أطباق,escurreplatos,égouttoir
 home.kitchen,soup bowl,وعاء الحساء,plato hondo,bol à soupe
-home.kitchen,storage container,وعاء تخزين,recipiente de almacenaje,boîte de rangement
+home.kitchen,storage container,وعاء تخزين,recipiente de almacenaje,
 home.kitchen,thermos,ترمس,termo,thermos
 home.tools_repair,adhesive tape,شريط لاصق,cinta adhesiva,ruban adhésif
 home.tools_repair,electrical tape,شريط عازل,cinta aislante,ruban isolant
@@ -103,7 +103,7 @@ life.appearance,freckles,نمش,pecas,taches de rousseur
 life.appearance,gray hair,شعر رمادي,pelo gris,cheveux gris
 life.appearance,middle-aged,في منتصف العمر,de mediana edad,d'âge moyen
 life.appearance,mustache,شارب,,moustache
-life.appearance,slim,نحيف,delgado,mince
+life.appearance,slim,نحيف,,
 life.appearance,straight hair,شعر مستقيم,pelo liso,cheveux lisses
 life.body_health,abdomen,بطن,abdomen,abdomen
 life.body_health,cartilage,غضروف,cartílago,cartilage
@@ -118,18 +118,18 @@ life.body_health,neuron,عصبون,neurona,neurone
 life.body_health,pancreas,بنكرياس,páncreas,pancréas
 life.body_health,thyroid,غدة درقية,tiroides,thyroïde
 life.clothing,coveralls,بدلة عمل,mono de trabajo,combinaison de travail
-life.clothing,dungarees,بنطال بصدرية,peto,salopette
+life.clothing,dungarees,بنطال بصدرية,,
 life.clothing,knitwear,ملابس صوفية,prendas de punto,tricots
-life.clothing,school uniform,زي مدرسي,uniforme escolar,uniforme scolaire
-life.clothing,track pants,بنطال رياضي,pantalón de chándal,pantalon de survêtement
-life.cooking_methods,blend,يخلط,mezclar,mixer
+life.clothing,school uniform,زي مدرسي,,
+life.clothing,track pants,بنطال رياضي,,
+life.cooking_methods,blend,يخلط,,mixer
 life.cooking_methods,deep fry,يقلي بالغمر,,faire frire
 life.cooking_methods,defrost,يذيب الثلج,descongelar,décongeler
 life.cooking_methods,grate,يبشر,rallar,râper
 life.cooking_methods,grind,يطحن,moler,moudre
 life.cooking_methods,pressure cook,يطبخ بالضغط,cocinar a presión,cuire sous pression
 life.cooking_methods,roll dough,يفرد العجين,extender la masa,étaler la pâte
-life.cooking_methods,simmer,يغلي ببطء,,mijoter
+life.cooking_methods,simmer,يغلي ببطء,,
 life.cooking_methods,soak,ينقع,remojar,faire tremper
 life.cooking_methods,spread,يدهن,untar,tartiner
 life.cooking_methods,squeeze,يعصر,exprimir,presser
@@ -137,16 +137,16 @@ life.cooking_methods,strain,يصفي,colar,filtrer
 life.daily_routine,reset,إعادة ضبط,reiniciar,réinitialiser
 life.daily_routine,sanitize,تعقيم,desinfectar,désinfecter
 life.dairy_bakery,bread basket,سلة خبز,panera,corbeille à pain
-life.dairy_bakery,bread roll,خبز صغير,panecillo,petit pain
-life.dairy_bakery,brown bread,خبز أسمر,pan integral,pain complet
+life.dairy_bakery,bread roll,خبز صغير,,
+life.dairy_bakery,brown bread,خبز أسمر,,
 life.dairy_bakery,cheddar,شيدر,cheddar,cheddar
 life.dairy_bakery,cheese slice,شريحة جبن,loncha de queso,tranche de fromage
 life.dairy_bakery,condensed milk,حليب مكثف,leche condensada,lait concentré
 life.dairy_bakery,cottage cheese,جبن قريش,requesón,fromage blanc
-life.dairy_bakery,cupcake,كعكة صغيرة,magdalena,cupcake
+life.dairy_bakery,cupcake,كعكة صغيرة,,cupcake
 life.dairy_bakery,fresh cream,قشدة طازجة,nata fresca,crème fraîche
 life.dairy_bakery,mozzarella,موزاريلا,mozzarella,mozzarella
-life.dairy_bakery,pastry,معجنات,pasta,pâtisserie
+life.dairy_bakery,pastry,معجنات,bollería,pâtisserie
 life.dairy_bakery,pita bread,خبز عربي,pan de pita,pain pita
 life.dairy_bakery,powdered milk,حليب مجفف,leche en polvo,lait en poudre
 life.dairy_bakery,sour cream,قشدة حامضة,nata agria,crème aigre
@@ -176,7 +176,7 @@ life.food_drink,spicy,حار,picante,épicé
 life.food_drink,vegetarian,نباتي,vegetariano,végétarien
 life.food_drink,waffle,وافل,gofre,gaufre
 life.greetings_manners,diplomacy,دبلوماسية,diplomacia,diplomatie
-life.greetings_manners,excuse,عذر,excusa,excuse
+life.greetings_manners,excuse,عذر,excusa,
 life.greetings_manners,greet,يحيي,saludar,saluer
 life.greetings_manners,introduction,تعريف,presentación,présentation
-life.greetings_manners,politeness,تهذيب,cortesía,politesse
+life.greetings_manners,politeness,تهذيب,,politesse

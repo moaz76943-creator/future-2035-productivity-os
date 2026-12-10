@@ -21,18 +21,17 @@ Languages and scripts come from lib/l10n/languages.json, never from a hand-writt
 - Tests: `test_freq_candidates.py`, `test_freq_build.py`, `test_wordindex.py`.
 
 ## Status
-| batch | branch | concepts | languages | state |
-|---|---|---:|---|---|
-| freq_pilot_1 | world.common_01 | 109 | ar, es, fr | written, NOT wired to the catalog (new topic) |
-| gap_es_fr_1 | existing branches (home.*, life.*...) | 181 | es 175, fr 177 | live in existing topics, no wiring needed |
+| batch | branch | concepts | es words | fr words | state |
+|---|---|---:|---:|---:|---|
+| freq_pilot_1 | world.common_01 | 109 | 109 | 109 | NOT wired (new topic) |
+| gap_es_fr_1..4 | existing branches | 690 | 641 | 648 | live in existing topics, no wiring needed |
 
-Gap-fill (preferred, safest): `wordindex.py plan . es 100000 p_es.tsv` and the same for `fr`; 832 concepts lack both.
-Done: first 181 of them (alphabetical by branch: home.* and the start of life.*). Continue from `life.shopping` onward.
-Fill rows as `en<TAB>ar<TAB>lang1<TAB>lang2<TAB>branch` (the plan prints en, ar, branch) and run `freq_build.py`.
-Rejections so far: es 6 (not a short term 5, content rule 1), fr 4 (not a short term). Left empty, never guessed.
+es/fr gap-fill is DONE for everything translatable with confidence. Left on purpose (171 es / 155 fr): money matters, religion,
+politics, long sentences (>3 words), uncertain loanwords. `freq_build.py` now also leaves a cell empty when the word already
+stands for another concept in the same topic (reason: same word as another concept in the topic).
 
 ## Next
-1. Finish the remaining ~650 es/fr gap concepts, then show the 50-word sample (done once for batch 1, 49 fine, 1 fixed).
+1. es/fr gaps done. Next language pair: de + it (same method: plan, intersect, translate, freq_build).
 2. Run `wordindex.py plan` for de it pt ru tr zh ja ko hi id vi fa pl nl uk sv, fill the gaps (same existing branches).
 3. Only after gaps: new frequency concepts (`freq_candidates.py`) in a new topic; wire catalog.json, alias.json, sections.json, names/*.json.
 4. Known data issues (report only, do not delete): `wordindex.py audit . si|pa|sr|kn|uz|bn` shows words outside their script.
