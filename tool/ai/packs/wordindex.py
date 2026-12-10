@@ -10,6 +10,8 @@
   python3 wordindex.py sample   <root> <lang> [n] [seed]    random words for spot review
   python3 wordindex.py audit    <root> <lang> [limit]       runs the project word checks on every word of <lang>
   python3 wordindex.py dupes    <root> [lang]               same word under different concepts in one topic
+  python3 wordindex.py real     <root> [lang...]            real pack size vs cap per language (content-packs), lowest % first
+  python3 wordindex.py rules    <root> <lang>               that language's class, cap and specifics only (not the whole rules file)
   python3 wordindex.py held     <root>                      what the filters held in packs/held/*.csv (nothing is deleted)
 
 The index (build/wordindex.sqlite) is generated and git-ignored. Every query first compares each source file's
@@ -105,11 +107,24 @@ def find(db, text, lang=None):
     return db.execute(q, (t, t) + ((lang,) if lang else ())).fetchall()
 
 
-def plan(db, lang, n=100):
+def held_concepts(root, lang):
+    """English concepts the filters held (packs/held/*.csv), for this language or for all: plan never proposes them again."""
+    import csv
+    out = set()
+    for path in glob.glob(os.path.join(root, 'packs', 'held', '*.csv')):
+        with open(path, encoding='utf-8', newline='') as f:
+            for r in csv.DictReader(f):
+                if r.get('kind') == 'concept' or r.get('lang') in (lang, '-'):
+                    out.add((r.get('en') or '').strip().lower())
+    out.discard('')
+    return out
+
+
+def plan(db, lang, n=100, skip=frozenset()):
     q = ("SELECT en, MIN(word), branch FROM words WHERE lang='ar' AND en!='' "
          "AND en NOT IN (SELECT en FROM words WHERE lang=?1 AND en!='') "
-         "AND norm NOT IN (SELECT pivot FROM words WHERE lang=?1 AND pivot!='') GROUP BY en ORDER BY branch, en LIMIT ?2")
-    return db.execute(q, (lang, n)).fetchall()
+         "AND norm NOT IN (SELECT pivot FROM words WHERE lang=?1 AND pivot!='') GROUP BY en ORDER BY branch, en")
+    return [r for r in db.execute(q, (lang,)) if r[0] not in skip][:n]
 
 
 def main(argv):
@@ -129,7 +144,7 @@ def main(argv):
         with open(a[1], encoding='utf-8') as f:
             print('\n'.join(new_words(db, a[0], f.read().split('\n'))))
     elif cmd == 'plan':
-        rows = plan(db, a[0], int(a[1]) if len(a) > 1 else 100)
+        rows = plan(db, a[0], int(a[1]) if len(a) > 1 else 100, held_concepts(root, a[0]))
         text = '\n'.join(f'{en}\t{ar}\t{br}' for en, ar, br in rows)
         if len(a) > 2:
             open(a[2], 'w', encoding='utf-8').write(text + '\n')

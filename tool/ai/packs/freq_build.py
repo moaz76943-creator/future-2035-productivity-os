@@ -2,6 +2,7 @@
 
 TSV rows may end with one extra cell: the concept's own branch (from `wordindex.py plan`).
 Usage: python3 freq_build.py <repo_root> <branch> <name> <lang,lang,...> <rows.tsv>...
+   or: python3 freq_build.py fill <repo_root> <name> <lang,lang,...> <plan.tsv> <fill.tsv>...   (fill.tsv = english<TAB>word per language: far fewer tokens)
 Rules (CLAUDE.md / PROVENANCE.md): one short word or term, in the language's own script, no digits,
 no duplicates in the topic, nothing blocked by rules.py. A word the writer was unsure of is simply absent
 (empty cell): it is never guessed and never replaced by another language. Prints a report.
@@ -15,6 +16,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import freq_candidates  # noqa: E402
 import hand  # noqa: E402
 import quality  # noqa: E402
+import verify  # noqa: E402
 import rules  # noqa: E402
 import wordindex  # noqa: E402
 import wordindex_reports as rep  # noqa: E402
@@ -59,7 +61,7 @@ def hold(held, kind, lang, branch, en, word, reason):
         held.append({'kind': kind, 'lang': lang, 'branch': branch, 'en': en, 'word': word, 'reason': reason})
 
 
-def build(rows_files, langs, branch, root=REPO, held=None):
+def build(rows_files, langs, branch, root=REPO, held=None, verify_words=False, translate=None):
     """Returns (csv_rows, added Counter, rejected Counter of (lang, reason))."""
     db = wordindex.connect(root) if os.path.isdir(os.path.join(root, 'packs')) else None
     seen, out, taken = set(), [], {}
@@ -100,13 +102,52 @@ def build(rows_files, langs, branch, root=REPO, held=None):
                 seen.add(hand.concept_id(en))
                 added['ar'] += 1
                 out.append(row)
+    if verify_words:   # independent checks: unsure words are held for review, never guessed
+        kw = {'translate': translate} if translate else {}
+        for r, lg, w, why in verify.verify_rows(out, langs, root, **kw):
+            r[lg] = ''
+            added[lg] -= 1
+            rej[(lg, why)] += 1
+            hold(held, 'word', lg, r['branch'], r['en'], w, why)
     return out, added, rej
 
 
+def join_fill(plan_path, fill_files, langs, out_path):
+    """`fill` mode: the writer gives only `english<TAB>word1<TAB>word2` per line; the Arabic meaning and the topic come
+    from the plan file (wordindex.py plan: english, arabic, branch). Writes the usual rows TSV; returns unknown english count."""
+    plan = {}
+    with open(plan_path, encoding='utf-8') as f:
+        for line in f:
+            p = line.rstrip('\n').split('\t')
+            if len(p) >= 3:
+                plan[p[0].strip().lower()] = p
+    unknown = 0
+    with open(out_path, 'w', encoding='utf-8') as out:
+        for path in fill_files:
+            with open(path, encoding='utf-8') as f:
+                for line in f:
+                    p = line.rstrip('\n').split('\t')
+                    if len(p) < 1 + len(langs) or p[0].strip().lower() not in plan:
+                        unknown += 1
+                        continue
+                    en = p[0].strip().lower()
+                    out.write('\t'.join([en, plan[en][1]] + [c.strip() for c in p[1:1 + len(langs)]] + [plan[en][2]]) + '\n')
+    return unknown
+
+
 def main(argv):
+    verify_on = '--verify' in argv     # independent checks (spelling, frequency, translator back-check); see verify.py
+    argv = [a for a in argv if a != '--verify']
+    if argv[1] == 'fill':   # fill <root> <name> <langs> <plan.tsv> <fill.tsv>...
+        import tempfile
+        tmp = os.path.join(tempfile.mkdtemp(), 'rows.tsv')
+        bad = join_fill(argv[5], argv[6:], argv[4].split(','), tmp)
+        if bad:
+            print(f'{bad} fill line(s) skipped: unknown english or too few columns')
+        argv = [argv[0], argv[2], 'x', argv[3], argv[4], tmp]
     root, branch, name, langs, files = argv[1], argv[2], argv[3], argv[4].split(','), argv[5:]
     held = []
-    out, added, rej = build(files, langs, branch, root, held)
+    out, added, rej = build(files, langs, branch, root, held, verify_words=verify_on)
     path = os.path.join(root, 'packs', 'hand', f'{name}.csv')
     held_path = os.path.join(root, 'packs', 'held', f'{name}.csv')
     os.makedirs(os.path.dirname(held_path), exist_ok=True)
