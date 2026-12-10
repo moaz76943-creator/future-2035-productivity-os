@@ -16116,6 +16116,12 @@
    "en": "I lost my suitcase",
    "note": ""
   },
+  "i_missed_my_connecting_flight": {
+   "ar": "هل يمكنني ترتيب موعد لمعاينتها",
+   "emoji": "",
+   "en": "I missed my connecting flight",
+   "note": ""
+  },
   "i_missed_my_connection": {
    "ar": "فاتتني رحلة الربط",
    "emoji": "",
@@ -18074,6 +18080,18 @@
    "en": "it is a pleasure to meet you",
    "note": ""
   },
+  "kindly_confirm_your_attendance": {
+   "ar": "يرجى تأكيد حضورك",
+   "emoji": "",
+   "en": "kindly confirm your attendance",
+   "note": ""
+  },
+  "please_accept_our_sincere_apol": {
+   "ar": "يرجى قبول اعتذارنا الصادق",
+   "emoji": "",
+   "en": "please accept our sincere apologies",
+   "note": ""
+  },
   "please_excuse_the_late_reply": {
    "ar": "أعتذر عن تأخر الرد",
    "emoji": "",
@@ -18096,6 +18114,18 @@
    "ar": "شكرا على ردك السريع",
    "emoji": "",
    "en": "thank you for your prompt reply",
+   "note": ""
+  },
+  "we_regret_any_inconvenience_ca": {
+   "ar": "نأسف على أي إزعاج",
+   "emoji": "",
+   "en": "we regret any inconvenience caused",
+   "note": ""
+  },
+  "we_would_be_grateful_for_your_": {
+   "ar": "سنكون ممتنين لمساعدتكم",
+   "emoji": "",
+   "en": "we would be grateful for your assistance",
    "note": ""
   }
  },
@@ -19590,6 +19620,12 @@
    "en": "could you clarify that point",
    "note": ""
   },
+  "could_you_repeat_the_question": {
+   "ar": "هل يمكنك إعادة السؤال",
+   "emoji": "",
+   "en": "could you repeat the question",
+   "note": ""
+  },
   "could_you_share_your_screen": {
    "ar": "هل يمكنك مشاركة شاشتك",
    "emoji": "",
@@ -19624,6 +19660,12 @@
    "ar": "سأدوّن الملاحظات",
    "emoji": "",
    "en": "I will take notes",
+   "note": ""
+  },
+  "i_will_take_notes_today": {
+   "ar": "سأدوّن الملاحظات اليوم",
+   "emoji": "",
+   "en": "I will take notes today",
    "note": ""
   },
   "i_would_like_to_add_something": {
@@ -19662,6 +19704,12 @@
    "en": "let us begin",
    "note": ""
   },
+  "let_us_hear_everyone_s_ideas": {
+   "ar": "لنسمع أفكار الجميع",
+   "emoji": "",
+   "en": "let us hear everyone's ideas",
+   "note": ""
+  },
   "let_us_look_at_the_numbers": {
    "ar": "لننظر إلى الأرقام",
    "emoji": "",
@@ -19686,6 +19734,12 @@
    "en": "let us schedule a follow-up meeting",
    "note": ""
   },
+  "let_us_schedule_the_next_meeti": {
+   "ar": "لنحدد موعد الاجتماع القادم",
+   "emoji": "",
+   "en": "let us schedule the next meeting",
+   "note": ""
+  },
   "let_us_set_the_next_steps": {
    "ar": "لنحدد الخطوات التالية",
    "emoji": "",
@@ -19696,6 +19750,12 @@
    "ar": "لنبدأ الاجتماع",
    "emoji": "",
    "en": "let us start the meeting",
+   "note": ""
+  },
+  "let_us_start_with_the_agenda": {
+   "ar": "لنبدأ بجدول الأعمال",
+   "emoji": "",
+   "en": "let us start with the agenda",
    "note": ""
   },
   "let_us_stay_on_topic": {
@@ -19732,6 +19792,12 @@
    "ar": "شكرا على مساهمتك القيمة",
    "emoji": "",
    "en": "thank you for your valuable input",
+   "note": ""
+  },
+  "thanks_everyone_for_joining": {
+   "ar": "شكرا للجميع على الانضمام",
+   "emoji": "",
+   "en": "thanks everyone for joining",
    "note": ""
   },
   "that_is_all_from_my_side": {
@@ -20038,6 +20104,12 @@
    "en": "can you handle this task",
    "note": ""
   },
+  "can_you_review_my_draft": {
+   "ar": "هل يمكنك مراجعة مسودتي",
+   "emoji": "",
+   "en": "can you review my draft",
+   "note": ""
+  },
   "could_we_move_the_meeting": {
    "ar": "هل يمكننا تأجيل الاجتماع",
    "emoji": "",
@@ -20200,6 +20272,12 @@
    "en": "I will get back to you on that",
    "note": ""
   },
+  "i_will_get_back_to_you_shortly": {
+   "ar": "سأعود إليك قريبا",
+   "emoji": "",
+   "en": "I will get back to you shortly",
+   "note": ""
+  },
   "i_will_get_back_to_you_soon": {
    "ar": "سأعود إليك قريبًا",
    "emoji": "",
@@ -20234,6 +20312,18 @@
    "ar": "سأهتم بالأمر فورا",
    "emoji": "",
    "en": "I will take care of it right away",
+   "note": ""
+  },
+  "i_will_update_the_schedule": {
+   "ar": "سأحدّث الجدول",
+   "emoji": "",
+   "en": "I will update the schedule",
+   "note": ""
+  },
+  "let_me_check_my_calendar": {
+   "ar": "دعني أراجع التقويم",
+   "emoji": "",
+   "en": "let me check my calendar",
    "note": ""
   },
   "let_me_check_my_schedule": {
@@ -20294,6 +20384,12 @@
    "ar": "أرجو أن ترسل لي النسخة النهائية",
    "emoji": "",
    "en": "please send me the final version",
+   "note": ""
+  },
+  "please_share_the_document_with": {
+   "ar": "يرجى مشاركة المستند مع الفريق",
+   "emoji": "",
+   "en": "please share the document with the team",
    "note": ""
   },
   "tell_me_a_little_about_yoursel": {
@@ -20448,6 +20544,12 @@
    "en": "I do not think so",
    "note": ""
   },
+  "i_have_mixed_feelings_about_it": {
+   "ar": "لدي مشاعر متباينة تجاهها",
+   "emoji": "",
+   "en": "I have mixed feelings about it",
+   "note": ""
+  },
   "i_have_no_idea": {
    "ar": "ليس لدي أي فكرة",
    "emoji": "",
@@ -20490,6 +20592,12 @@
    "en": "I see it differently",
    "note": ""
   },
+  "i_see_where_you_are_coming_fro": {
+   "ar": "أفهم وجهة نظرك",
+   "emoji": "",
+   "en": "I see where you are coming from",
+   "note": ""
+  },
   "i_think_i_am_lost": {
    "ar": "لا أعرف مكاني",
    "emoji": "",
@@ -20508,6 +20616,12 @@
    "en": "I think so too",
    "note": ""
   },
+  "i_think_we_should_wait": {
+   "ar": "أعتقد أنه ينبغي أن ننتظر",
+   "emoji": "",
+   "en": "I think we should wait",
+   "note": ""
+  },
   "i_would_rather_stay_at_home": {
    "ar": "أفضّل البقاء في المنزل",
    "emoji": "",
@@ -20524,6 +20638,12 @@
    "ar": "في رأيي",
    "emoji": "",
    "en": "in my opinion",
+   "note": ""
+  },
+  "in_my_opinion_it_is_a_good_ide": {
+   "ar": "في رأيي هذه فكرة جيدة",
+   "emoji": "",
+   "en": "in my opinion it is a good idea",
    "note": ""
   },
   "it_depends": {
@@ -20568,16 +20688,34 @@
    "en": "on the one hand but on the other hand",
    "note": ""
   },
+  "that_is_a_good_question": {
+   "ar": "هذا سؤال جيد",
+   "emoji": "",
+   "en": "that is a good question",
+   "note": ""
+  },
   "that_is_a_great_idea": {
    "ar": "هذه فكرة رائعة",
    "emoji": "",
    "en": "that is a great idea",
    "note": ""
   },
+  "that_is_a_matter_of_taste": {
+   "ar": "هذا أمر يعود إلى الذوق",
+   "emoji": "",
+   "en": "that is a matter of taste",
+   "note": ""
+  },
   "that_is_a_very_fair_point": {
    "ar": "هذه نقطة وجيهة جدا",
    "emoji": "",
    "en": "that is a very fair point",
+   "note": ""
+  },
+  "that_is_exactly_what_i_think": {
+   "ar": "هذا بالضبط ما أفكر فيه",
+   "emoji": "",
+   "en": "that is exactly what I think",
    "note": ""
   },
   "that_is_not_true": {
@@ -21162,6 +21300,12 @@
    "en": "let me think about it",
    "note": ""
   },
+  "meanwhile": {
+   "ar": "كيف تسير الأمور",
+   "emoji": "",
+   "en": "meanwhile",
+   "note": ""
+  },
   "not_at_the_moment": {
    "ar": "ليس في الوقت الحالي",
    "emoji": "",
@@ -21220,6 +21364,12 @@
    "ar": "يبدو لي ذلك جيدا",
    "emoji": "",
    "en": "that sounds good to me",
+   "note": ""
+  },
+  "therefore": {
+   "ar": "كيف حالك",
+   "emoji": "",
+   "en": "therefore",
    "note": ""
   },
   "to_be_clear": {
@@ -22588,6 +22738,12 @@
    "en": "that works for me",
    "note": ""
   },
+  "think_about_the_long_term_bene": {
+   "ar": "أين غرف القياس",
+   "emoji": "",
+   "en": "think about the long-term benefits",
+   "note": ""
+  },
   "we_have_a_deal": {
    "ar": "اتفقنا",
    "emoji": "",
@@ -22774,6 +22930,12 @@
    "ar": "لا يناسب مقاسي",
    "emoji": "",
    "en": "it does not fit",
+   "note": ""
+  },
+  "it_does_not_suit_me": {
+   "ar": "هذا لا يناسبني",
+   "emoji": "",
+   "en": "it does not suit me",
    "note": ""
   },
   "it_fits_perfectly": {
@@ -24284,6 +24446,12 @@
    "en": "how much is the fare",
    "note": ""
   },
+  "how_often_do_the_buses_run": {
+   "ar": "كم مرة تعمل الحافلات",
+   "emoji": "",
+   "en": "how often do the buses run",
+   "note": ""
+  },
   "i_am_training_for_a_marathon": {
    "ar": "أتدرب على سباق الماراثون",
    "emoji": "",
@@ -24734,6 +24902,12 @@
    "ar": "الجو عاصف",
    "emoji": "",
    "en": "it is windy",
+   "note": ""
+  },
+  "it_looks_like_it_is_going_to_r": {
+   "ar": "أحاول أن أمشي عشرة آلاف خطوة يوميا",
+   "emoji": "",
+   "en": "it looks like it is going to rain",
    "note": ""
   },
   "it_looks_like_it_will_rain": {
