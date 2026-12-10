@@ -32,7 +32,7 @@ common.ideas,talent,موهبة,talento,bakat,talent,talent,,,,,,,天賦
 common.ideas,theory,نظرية,teoria,teori,teoria,teori,,,,,,,理論
 common.ideas,topic,موضوع,tópico,topik,tema,emne,,,,,,,主題
 common.ideas,tradition,تقليد,tradição,tradisi,tradició,tradition,,,,,,,傳統
-common.ideas,youth,شباب,juventude,masa muda,joventut,ungdom,,,,,,,青春
+common.ideas,youth,شباب,juventude,,joventut,ungdom,,,,,,,青春
 common.objects,ash,رماد,cinza,abu,cendra,aske,,,,,,,灰燼
 common.objects,axe,فأس,machado,kapak,destral,økse,,,,,,,斧頭
 common.objects,barrel,برميل,barril,tong,barril,tønde,,,,,,,木桶
@@ -42,14 +42,14 @@ common.objects,device,جهاز,dispositivo,perangkat,dispositiu,enhed,,,,,,,裝�
 common.objects,edge,حافة,borda,tepi,vora,kant,,,,,,,邊緣
 common.objects,equipment,معدات,equipamento,peralatan,equipament,udstyr,,,,,,,設備
 common.objects,festival,مهرجان,festival,festival,festival,festival,,,,,,,節慶
-common.objects,fountain,نافورة,fonte,air mancur,font,springvand,,,,,,,噴泉
-common.objects,glove,قفاز,luva,sarung tangan,guant,handske,,,,,,,手套
+common.objects,fountain,نافورة,fonte,,font,springvand,,,,,,,噴泉
+common.objects,glove,قفاز,luva,,guant,handske,,,,,,,手套
 common.objects,jar,مرطبان,pote,toples,pot,krukke,,,,,,,罐子
 common.objects,machine,آلة,máquina,mesin,màquina,maskine,,,,,,,機器
-common.objects,meadow,مرج,prado,padang rumput,prat,eng,,,,,,,草地
+common.objects,meadow,مرج,prado,,prat,eng,,,,,,,草地
 common.objects,meal,وجبة,refeição,hidangan,àpat,måltid,,,,,,,餐點
 common.objects,needle,إبرة,agulha,jarum,agulla,nål,,,,,,,針
-common.objects,pea,بازلاء,ervilha,kacang polong,pèsol,ært,,,,,,,豌豆
+common.objects,pea,بازلاء,ervilha,,pèsol,ært,,,,,,,豌豆
 common.objects,picnic,نزهة,piquenique,piknik,pícnic,picnic,,,,,,,野餐
 common.objects,snail,حلزون,caracol,siput,cargol,snegl,,,,,,,蝸牛
 common.objects,surface,سطح,superfície,permukaan,superfície,overflade,,,,,,,表面
@@ -60,7 +60,7 @@ common.people,audience,جمهور,audiência,penonton,públic,publikum,,,,,,,觀
 common.people,author,مؤلف,autor,penulis,autor,forfatter,,,,,,,作者
 common.people,buyer,مشتري,comprador,pembeli,comprador,køber,,,,,,,買家
 common.people,dancer,راقص,dançarino,penari,ballarí,danser,,,,,,,舞者
-common.people,gardener,بستاني,jardineiro,tukang kebun,jardiner,gartner,,,,,,,
+common.people,gardener,بستاني,jardineiro,,jardiner,gartner,,,,,,,
 common.people,guard,حارس,guarda,penjaga,guàrdia,vagt,,,,,,,
 common.people,hero,بطل,herói,pahlawan,heroi,helt,,,,,,,
 common.people,inventor,مخترع,inventor,penemu,inventor,opfinder,,,,,,,
@@ -78,7 +78,7 @@ common.qualities,wild,بري,selvagem,liar,salvatge,vild,,,,,,,
 common.verbs,accept,يقبل,aceitar,menerima,acceptar,acceptere,,,,,,,
 common.verbs,allow,يسمح,permitir,mengizinkan,permetre,tillade,,,,,,,
 common.verbs,avoid,يتجنب,evitar,menghindari,evitar,undgå,,,,,,,
-common.verbs,borrow,يستعير,pedir emprestado,meminjam,manllevar,låne,,,,,pedir,,
+common.verbs,borrow,يستعير,,meminjam,manllevar,låne,,,,,pedir,,
 common.verbs,burn,يحترق,queimar,membakar,cremar,brænde,,,,,,,
 common.verbs,continue,يستمر,continuar,melanjutkan,continuar,fortsætte,,,,,,,
 common.verbs,decrease,ينقص,diminuir,menurun,disminuir,falde,,,,,,,
@@ -88,7 +88,7 @@ common.verbs,fold,يطوي,dobrar,melipat,plegar,folde,,,,,,,
 common.verbs,forgive,يسامح,perdoar,memaafkan,perdonar,tilgive,,,,,,,
 common.verbs,freeze,يتجمد,congelar,membeku,congelar,fryse,,,,,,,
 common.verbs,increase,يزيد,aumentar,meningkat,augmentar,stige,,,,,,,
-common.verbs,lend,يعير,emprestar,meminjamkan,prestar,låne ud,,,,,,,
+common.verbs,lend,يعير,emprestar,meminjamkan,prestar,,,,,,,,
 common.verbs,melt,يذوب,derreter,meleleh,fondre,smelte,,,,,,,
 common.verbs,refuse,يرفض,recusar,menolak,refusar,nægte,,,,,,,
 common.verbs,yawn,تثاؤب,bocejar,menguap,badallar,gabe,,,,,,,

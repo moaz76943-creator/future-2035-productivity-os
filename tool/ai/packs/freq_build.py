@@ -93,6 +93,8 @@ def build(rows_files, langs, branch, root=REPO, held=None, verify_words=False, t
                         cells[lg] = ''      # this language already has the concept: add only, never replace
                         rej[(lg, 'concept already in the language')] += 1
                     why = word_ok(cells[lg], lg, root) if cells[lg] else 'empty'
+                    if not why and ' ' in cells[lg]:
+                        why = 'not a single word'      # owner rule: one word per cell
                     if not why and topic_clash(db, lg, row['branch'], cells[lg], en, taken):
                         why = 'same word as another concept in the topic'
                     if why:
