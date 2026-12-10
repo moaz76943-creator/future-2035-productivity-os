@@ -1,8 +1,20 @@
-# Handoff: 20,000-word expansion (written words, own-knowledge source)
+# Handoff: word expansion to each language's own cap (NOT 20,000) (written words, own-knowledge source)
 
 Source policy: words are written by Claude from its own knowledge of each language (packs/PROVENANCE.md).
 No dictionary, PanLex or Wikidata data is copied. The frequency list (wordfreq) is used only to rank English concepts.
 No native speaker has reviewed any word. Unsure words are left empty, never guessed.
+
+## THE REAL TARGETS (owner clarified 2026-12-10; source: packs/expansion_config.json, read by tool/ai/packs/levels.py lang_cap)
+Not 20,000. Each language has its own cap `max_items` by tier: tier 1 = 9,000 (25 languages: en ar es fr de pt ru zh zh_Hant ja ko hi
+tr it id ur nl pl vi th fa bn uk sv el; hi = 10,000 override), tier 2 = 5,000 (41 languages), everything else = 2,500 (ky; variants
+en_GB es_419 pt_PT fr_CA have no pack of their own). Forbidden: he iw syr. Priority ladder + per-language capacity: packs/LANGUAGE_RULES.md,
+packs/language_rules.json, packs/expansion_plan.json. Quality before volume; no literal inflation.
+The REAL counts are the pack files on branch `content-packs` (packs/<lang>.json, `items`), written by the df-packs workflow
+(never re-run it by hand); `git show origin/content-packs:packs/<lang>.json`. wordindex.py only sees claude-dev sources, so its
+totals are lower than the real pack sizes (e.g. id: index 724, real 5,642).
+State on 2026-12-10 (real packs): tier 1 missing 50,089 words in total (ru pl sv el already over cap; lowest id 5,642, uk 5,449,
+pt 5,858, zh_Hant 5,939, ja 6,047); tier 2 missing 29,760 (lowest si 2,817, eu 3,320, pa 3,329); ky over cap.
+Work on languages furthest below their cap first, never above it.
 
 ## FIRST STEP of every session: the word index (never read packs/hand/*.csv whole)
 It refreshes itself: every command re-reads only source files whose size/mtime changed, so any word added by any
