@@ -1,0 +1,346 @@
+branch,en,ar,nb,ca,sk,da,lv,sl,lt,fil
+world.birds_insects,beak,منقار,nebb,bec,zobák,næb,knābis,kljun,snapas,tuka
+world.birds_insects,caterpillar,يرقة,larve,eruga,húsenica,larve,kāpurs,gosenica,vikšras,higad
+world.birds_insects,cockroach,صرصور,kakerlakk,,šváb,,,,,ipis
+world.birds_insects,cuckoo,وقواق,gjøk,cucut,,gøg,dzeguze,,gegutė,
+world.birds_insects,firefly,يراع,ildflue,cuca de llum,,,,,,alitaptap
+world.birds_insects,flamingo,فلامنغو,flamingo,flamenc,,flamingo,,,,
+world.birds_insects,hummingbird,طائر طنان,kolibri,colibrí,,,kolibri,,kolibris,
+world.birds_insects,kingfisher,رفراف,isfugl,blauet,,,,,,
+world.birds_insects,nightingale,بلبل,nattergal,rossinyol,slávik,,lakstīgala,slavec,lakštingala,
+world.birds_insects,scorpion,عقرب,skorpion,escorpí,škorpión,,skorpions,škorpijon,skorpionas,alakdan
+world.birds_insects,seagull,نورس,måke,gavina,čajka,,kaija,galeb,žuvėdra,
+world.birds_insects,stork,لقلق,stork,cigonya,bocian,stork,stārķis,štorklja,gandras,
+world.birds_insects,termite,نمل أبيض,termitt,tèrmit,,,,,,anay
+world.birds_insects,wasp,دبور,veps,vespa,osa,,,osa,,
+world.birds_insects,woodpecker,نقار الخشب,hakkespett,picot,,,dzenis,,genys,
+world.birds_insects,worm,دودة,mark,cuc,červ,orm,tārps,črv,kirminas,bulate
+world.buildings_places,cemetery,مقبرة,kirkegård,cementiri,cintorín,kirkegård,kapsēta,pokopališče,kapinės,sementeryo
+world.buildings_places,cinema,سينما,kino,cinema,kino,biograf,kino,kino,kino,sinehan
+world.buildings_places,embassy,سفارة,ambassade,ambaixada,veľvyslanectvo,ambassade,vēstniecība,veleposlaništvo,ambasada,embahada
+world.buildings_places,fort,حصن,festning,fortalesa,pevnosť,fæstning,,trdnjava,tvirtovė,kuta
+world.buildings_places,palace,قصر,,palau,palác,palads,,palača,rūmai,palasyo
+world.buildings_places,petrol station,محطة وقود,bensinstasjon,gasolinera,,tankstation,degvielas stacija,bencinska črpalka,degalinė,gasolinahan
+world.buildings_places,railway station,محطة قطار,jernbanestasjon,estació de tren,železničná stanica,banegård,dzelzceļa stacija,železniška postaja,geležinkelio stotis,istasyon ng tren
+world.buildings_places,shopping centre,مركز تسوق,kjøpesenter,centre comercial,nákupné centrum,indkøbscenter,tirdzniecības centrs,nakupovalni center,prekybos centras,
+world.buildings_places,skyscraper,ناطحة سحاب,skyskraper,gratacels,mrakodrap,,,nebotičnik,dangoraižis,
+world.buildings_places,theater,مسرح,teater,teatre,divadlo,teater,teātris,gledališče,teatras,teatro
+world.buildings_places,town hall,دار البلدية,rådhus,ajuntament,radnica,rådhus,rātsnams,mestna hiša,rotušė,
+world.buildings_places,zoo,حديقة حيوان,dyrehage,zoològic,zoo,zoologisk have,zooloģiskais dārzs,živalski vrt,zoologijos sodas,zoo
+world.city_directions,bus stop,موقف حافلات,bussholdeplass,parada d'autobús,zastávka,,autobusa pietura,avtobusna postaja,autobusų stotelė,hintuan ng bus
+world.city_directions,highway,طريق سريع,motorvei,autopista,diaľnica,motorvej,,avtocesta,greitkelis,
+world.city_directions,roundabout,دوار,rundkjøring,rotonda,,rundkørsel,apļa krustojums,krožišče,žiedinė sankryža,
+world.city_directions,suburb,ضاحية,forstad,suburbi,predmestie,forstad,priekšpilsēta,predmestje,,
+world.city_directions,pedestrian,مشاة,fotgjenger,vianant,chodec,,gājējs,pešec,,
+world.geography,canyon,وادٍ عميق,kløft,canó,kaňon,kløft,kanjons,kanjon,kanjonas,
+world.geography,cliff,جرف,klippe,penya-segat,útes,klint,klints,,,bangin
+world.geography,glacier,نهر جليدي,isbre,glacera,ľadovec,,ledājs,ledenik,ledynas,
+world.geography,jungle,غابة استوائية,jungel,jungla,džungľa,jungle,džungļi,,džiunglės,
+world.geography,oasis,واحة,oase,oasi,oáza,oase,oāze,oaza,oazė,
+world.geography,peninsula,شبه جزيرة,halvøy,península,polostrov,halvø,pussala,polotok,pusiasalis,tangway
+world.geography,swamp,مستنقع,sump,pantà,močiar,sump,purvs,močvirje,pelkė,
+world.geography,summit,قمة,topp,cim,vrchol,top,virsotne,vrh,viršūnė,tuktok
+world.geography,equator,خط الاستواء,ekvator,equador,,ækvator,,,,ekwador
+world.geography,delta,دلتا,delta,delta,delta,delta,delta,delta,delta,delta
+world.geography,latitude,خط العرض,breddegrad,latitud,,breddegrad,ģeogrāfiskais platums,geografska širina,platuma,
+world.geography,longitude,خط الطول,lengdegrad,longitud,,,ģeogrāfiskais garums,geografska dolžina,ilguma,
+world.geography,hemisphere,نصف الكرة,halvkule,hemisferi,,halvkugle,puslode,,pusrutulis,
+world.nature_weather,cloudy,غائم,skyet,ennuvolat,,,mākoņains,oblačno,,maulap
+world.nature_weather,drizzle,رذاذ,yr,plugim,,,smalks lietus,,,ambon
+world.nature_weather,forecast,توقعات,værvarsel,previsió,predpoveď,,prognoze,napoved,prognozė,
+world.nature_weather,frost,صقيع,frost,gelada,mráz,frost,sals,slana,šalna,
+world.nature_weather,hail,برد,hagl,calamarsa,,hagl,krusa,toča,kruša,
+world.nature_weather,humid,رطب,fuktig,humit,vlhký,fugtig,mitrs,vlažen,drėgnas,mahalumigmig
+world.nature_weather,mist,ضباب خفيف,tåke,boirina,hmla,tåge,migla,megla,rūkas,
+world.nature_weather,windy,عاصف,vindfull,ventós,veterný,,vējains,,,mahangin
+world.nature_weather,dew,ندى,dugg,rosada,rosa,dug,rasa,rosa,rasa,hamog
+world.nature_weather,sandstorm,عاصفة رملية,sandstorm,tempesta de sorra,piesočná búrka,,smilšu vētra,peščeni vihar,smėlio audra,
+world.nature_weather,heatwave,موجة حر,hetebølge,onada de calor,,,karstuma vilnis,vročinski val,karščio banga,
+world.nature_weather,cyclone,إعصار,syklon,cicló,,,ciklons,,ciklonas,bagyo
+world.plants_trees,bark,لحاء,bark,escorça,kôra,bark,miza,skorja,žievė,balat
+world.plants_trees,sapling,شتلة شجرة,,plançó,,ungt træ,,,,punla
+world.plants_trees,shrub,شجيرة,,,,,,,,
+world.plants_trees,sunflower,دوار الشمس,solsikke,gira-sol,slnečnica,,,sončnica,,
+world.plants_trees,tulip,توليب,tulipan,tulipa,tulipán,,,tulipan,tulpė,
+world.plants_trees,lily,زنبق,lilje,lliri,ľalia,lilje,lilija,,lelija,
+world.plants_trees,willow,صفصاف,pil,salze,vŕba,pil,vītols,vrba,gluosnis,
+world.plants_trees,orchid,أوركيد,orkidé,orquídia,orchidea,,,,,
+world.plants_trees,vine,كرمة,vinranke,cep,vinič,,,trta,,
+world.plants_trees,jasmine,ياسمين,jasmin,gessamí,,jasmin,,jasmin,,sampaguita
+world.materials,brass,نحاس أصفر,messing,llautó,,messing,,,žalvaris,
+world.materials,coal,فحم,kull,carbó,uhlie,kul,ogles,premog,anglis,karbon
+world.materials,diamond,ألماس,diamant,diamant,diamant,diamant,dimants,diamant,deimantas,diyamante
+world.materials,granite,جرانيت,granitt,granit,,granit,granīts,granit,granitas,
+world.materials,gravel,حصى,grus,grava,štrk,grus,grants,,žvyras,
+world.materials,lead,رصاص,bly,plom,olovo,bly,svins,svinec,švinas,tingga
+world.materials,linen,كتان,lin,lli,ľan,hør,lins,lan,linas,lino
+world.materials,nylon,نايلون,nylon,niló,,nylon,,,,nylon
+world.materials,zinc,زنك,sink,zinc,zinok,zink,cinks,cink,cinkas,
+world.materials,petrol,بنزين,bensin,gasolina,benzín,benzin,benzīns,bencin,benzinas,gasolina
+world.materials,polyester,بوليستر,polyester,,,polyester,,,,
+world.materials_shop,bracelet,سوار,armbånd,braçalet,náramok,armbånd,,zapestnica,apyrankė,pulseras
+world.materials_shop,necklace,قلادة,halskjede,collaret,náhrdelník,halskæde,kaklarota,ogrlica,vėrinys,kuwintas
+world.materials_shop,earrings,أقراط,øredobber,arracades,náušnice,øreringe,auskari,uhani,auskarai,hikaw
+world.materials_shop,jeweler,صائغ,gullsmed,joier,,guldsmed,,,juvelyras,
+world.materials_shop,packing,تغليف,pakking,embalatge,balenie,,,pakiranje,,
+world.materials_shop,shop owner,صاحب المحل,butikkeier,propietari de botiga,majiteľ obchodu,,veikala īpašnieks,lastnik trgovine,parduotuvės savininkas,may-ari ng tindahan
+world.materials_shop,wholesaler,تاجر جملة,grossist,majorista,,,,,,
+world.airport,airline,شركة طيران,flyselskap,aerolínia,letecká spoločnosť,flyselskab,aviokompānija,letalska družba,oro linija,
+world.airport,cabin crew,طاقم الطائرة,kabinpersonale,tripulació de cabina,palubný personál,,salona apkalpe,,salono įgula,
+world.airport,cancelled flight,رحلة ملغاة,kansellert fly,vol cancel·lat,zrušený let,aflyst fly,atcelts reiss,odpovedan let,atšauktas skrydis,
+world.airport,connecting flight,رحلة ترانزيت,,vol de connexió,,,,povezovalni let,jungiamasis skrydis,
+world.airport,direct flight,رحلة مباشرة,direktefly,vol directe,priamy let,direkte fly,tiešais reiss,direktni let,tiesioginis skrydis,
+world.airport,economy class,الدرجة السياحية,økonomiklasse,classe turista,ekonomická trieda,,ekonomiskā klase,ekonomski razred,ekonominė klasė,
+world.airport,business class,درجة رجال الأعمال,businessklasse,classe business,business trieda,,biznesa klase,poslovni razred,verslo klasė,
+world.airport,flight number,رقم الرحلة,,número de vol,číslo letu,,reisa numurs,številka leta,skrydžio numeris,
+world.airport,hand luggage,حقيبة يد,håndbagasje,equipatge de mà,,,rokas bagāža,ročna prtljaga,rankinis bagažas,
+world.airport,lost luggage,أمتعة مفقودة,tapt bagasje,equipatge perdut,stratená batožina,mistet bagage,pazaudēta bagāža,izgubljena prtljaga,pamestas bagažas,
+world.airport,seat number,رقم المقعد,setenummer,número de seient,číslo sedadla,,sēdvietas numurs,številka sedeža,sėdimos vietos numeris,
+world.airport,turbulence,اضطراب جوي,turbulens,turbulència,,turbulens,,,,
+world.airport,control tower,برج المراقبة,flytårn,torre de control,riadiaca veža,,kontroles tornis,kontrolni stolp,valdymo bokštas,
+world.hotel_tourism,tour guide,مرشد سياحي,reiseleder,guia turístic,,,,turistični vodnik,,
+world.hotel_tourism,travel agency,وكالة سفر,reisebyrå,agència de viatges,cestovná kancelária,rejsebureau,ceļojumu aģentūra,potovalna agencija,kelionių agentūra,ahensya ng paglalakbay
+world.hotel_tourism,traveler,مسافر,reisende,viatger,cestovateľ,rejsende,ceļotājs,popotnik,keliautojas,manlalakbay
+world.hotel_tourism,room service,خدمة الغرف,romservice,servei d'habitacions,izbová služba,,numuru apkalpošana,,kambarių tarnyba,
+world.hotel_tourism,monument,نصب تذكاري,monument,monument,pamätník,monument,piemineklis,spomenik,paminklas,bantayog
+world.hotel_tourism,ruins,آثار,ruiner,ruïnes,ruiny,ruiner,drupas,razvaline,griuvėsiai,guho
+world.hotel_tourism,hotel manager,مدير الفندق,hotellsjef,director d'hotel,riaditeľ hotela,,viesnīcas vadītājs,direktor hotela,viešbučio vadovas,
+study.verbs_daily,brush teeth,ينظف أسنانه,pusse tennene,raspallar les dents,umývať si zuby,børste tænder,tīrīt zobus,,valyti dantis,
+study.verbs_daily,do homework,يؤدي الواجب,gjøre lekser,fer els deures,robiť domáce úlohy,lave lektier,taisīt mājasdarbus,delati domačo nalogo,daryti namų darbus,gumawa ng takdang-aralin
+study.verbs_daily,do laundry,يغسل الملابس,vaske klær,rentar la roba,prať bielizeň,vaske tøj,mazgāt veļu,prati perilo,skalbti,maglaba
+study.verbs_daily,fall asleep,يغفو,sovne,adormir-se,zaspať,falde i søvn,aizmigt,zaspati,užmigti,makatulog
+study.verbs_daily,get dressed,يلبس,kle på seg,vestir-se,obliecť sa,klæde sig på,,obleči se,apsirengti,magbihis
+study.verbs_daily,go shopping,يتسوق,gå på shopping,anar de compres,ísť nakupovať,gå shopping,iet iepirkties,iti po nakupih,eiti apsipirkti,
+study.verbs_daily,have breakfast,يتناول الفطور,spise frokost,esmorzar,raňajkovať,spise morgenmad,,,pusryčiauti,mag-almusal
+study.verbs_daily,wait,ينتظر,vente,esperar,čakať,vente,gaidīt,čakati,laukti,maghintay
+study.verbs_daily,wash dishes,يغسل الأواني,vaske opp,rentar els plats,umývať riad,vaske op,mazgāt traukus,,plauti indus,maghugas ng pinggan
+study.verbs_daily,watch television,يشاهد التلفاز,se på tv,mirar la televisió,pozerať televíziu,se tv,skatīties televizoru,gledati televizijo,žiūrėti televizorių,manood ng telebisyon
+study.verbs_daily,repeat,يكرر,gjenta,repetir,opakovať,gentage,atkārtot,ponoviti,kartoti,ulitin
+study.verbs_mind,worry,يقلق,bekymre seg,preocupar-se,robiť si starosti,bekymre sig,uztraukties,skrbeti,nerimauti,mag-alala
+study.verbs_mind,solve,يحل,løse,resoldre,riešiť,løse,atrisināt,rešiti,išspręsti,lutasin
+study.verbs_mind,surprise,يفاجئ,overraske,sorprendre,prekvapiť,overraske,pārsteigt,presenetiti,nustebinti,
+study.verbs_mind,remind,يذكر,minne,,pripomenúť,minde,atgādināt,spomniti,priminti,ipaalala
+study.verbs_mind,regret,يندم,angre,lamentar,ľutovať,fortryde,nožēlot,,gailėtis,magsisi
+study.verbs_mind,dream,يحلم,drømme,somiar,snívať,drømme,sapņot,sanjati,svajoti,mangarap
+study.verbs_mind,expect,يتوقع,forvente,,očakávať,forvente,,pričakovati,,
+study.verbs_mind,predict,يتنبأ,forutsi,predir,predpovedať,forudsige,prognozēt,napovedati,prognozuoti,hulaan
+study.verbs_mind,suppose,يفترض,anta,suposar,predpokladať,antage,pieņemt,domnevati,manyti,
+study.verbs_mind,suspect,يشك,mistenke,sospitar,,,,,įtarti,
+study.verbs_motion,bend,ينحني,bøye,doblegar,ohnúť,bøje,,,lenkti,yumuko
+study.verbs_motion,bounce,يرتد,sprette,rebotar,odraziť sa,,,,,
+study.verbs_motion,catch,يلتقط,fange,agafar,chytiť,fange,noķert,ujeti,pagauti,saluhin
+study.verbs_motion,chase,يطارد,jage,perseguir,prenasledovať,jage,vajāt,loviti,vaikytis,habulin
+study.verbs_motion,crawl,يزحف,krype,arrossegar-se,,kravle,rāpot,,,gumapang
+study.verbs_motion,escape,يهرب,rømme,escapar,uniknúť,flygte,bēgt,pobegniti,pabėgti,tumakas
+study.verbs_motion,hurry,يسرع,skynde seg,afanyar-se,ponáhľať sa,skynde sig,steigties,hiteti,skubėti,magmadali
+study.verbs_motion,kick,يركل,sparke,donar una puntada,kopnúť,sparke,,,,sipain
+study.verbs_motion,kneel,يركع,knele,agenollar-se,,,,,,lumuhod
+study.verbs_motion,roll,يتدحرج,rulle,rodar,,rulle,,,,gumulong
+study.verbs_motion,shake,يهز,riste,sacsejar,triasť,ryste,,,,
+study.verbs_motion,spin,يدور,snurre,,točiť,,,vrteti,sukti,umikot
+study.verbs_motion,throw,يرمي,kaste,llançar,hádzať,kaste,,vreči,mesti,ihagis
+study.verbs_motion,wander,يتجول,vandre,vagar,túlať sa,vandre,,,klajoti,gumala
+study.verbs_motion,step,يخطو,skritt,pas,krok,skridt,,korak,žingsnis,hakbang
+study.school,principal,مدير المدرسة,rektor,director,riaditeľ,rektor,,ravnatelj,direktorius,punong-guro
+study.school,recess,استراحة,friminutt,pati,prestávka,,,odmor,pertrauka,
+study.school,school bus,حافلة مدرسية,skolebuss,autobús escolar,školský autobus,,,šolski avtobus,mokyklinis autobusas,
+study.school,sports day,يوم رياضي,idrettsdag,jornada esportiva,športový deň,,,športni dan,sporto diena,
+study.science_lab,acid,حمض,syre,àcid,kyselina,syre,,kislina,rūgštis,asido
+study.science_lab,chemical,مادة كيميائية,kjemikalie,producte químic,,kemikalie,,,cheminė medžiaga,kemikal
+study.science_lab,conclusion,استنتاج,konklusjon,conclusió,záver,konklusion,,zaključek,išvada,konklusyon
+study.science_lab,electric current,تيار كهربائي,elektrisk strøm,corrent elèctric,elektrický prúd,elektrisk strøm,,električni tok,elektros srovė,
+study.science_lab,evaporation,تبخر,fordampning,evaporació,,,,,,
+study.science_lab,evidence,دليل,bevis,evidència,dôkaz,bevis,,dokaz,įrodymas,ebidensya
+study.science_lab,friction,احتكاك,friksjon,fricció,trenie,friktion,,trenje,trintis,
+study.science_lab,lens,عدسة,linse,,šošovka,linse,,leča,lęšis,lente
+study.science_lab,melting,انصهار,smelting,fusió,,,,taljenje,tirpimas,
+study.science_lab,mixture,خليط,blanding,barreja,zmes,blanding,,zmes,mišinys,
+study.science_lab,prism,منشور,prisme,prisma,hranol,,,prizma,,
+study.science_lab,reaction,تفاعل,reaksjon,reacció,reakcia,reaktion,,reakcija,reakcija,reaksyon
+study.science_lab,sample,عينة,prøve,mostra,vzorka,prøve,,vzorec,mėginys,sampol
+study.science_lab,solution,محلول,løsning,solució,riešenie,løsning,,rešitev,sprendimas,solusyon
+study.science_lab,sound wave,موجة صوتية,lydbølge,ona sonora,zvuková vlna,,,zvočni val,garso banga,
+study.science_lab,speed,سرعة,fart,velocitat,rýchlosť,hastighed,,hitrost,greitis,bilis
+study.subjects,algebra,الجبر,algebra,àlgebra,,,,,algebra,
+study.subjects,archaeology,علم الآثار,arkeologi,arqueologia,,arkæologi,,arheologija,archeologija,arkeolohiya
+study.subjects,architecture,العمارة,arkitektur,arquitectura,architektúra,arkitektur,,arhitektura,architektūra,arkitektura
+study.subjects,botany,علم النبات,botanikk,botànica,,,,botanika,,
+study.subjects,drama,المسرح,drama,drama,dráma,drama,,drama,drama,drama
+study.subjects,ethics,الأخلاق,etikk,ètica,etika,etik,,etika,etika,etika
+study.subjects,geology,الجيولوجيا,geologi,geologia,,geologi,,,,heolohiya
+study.subjects,geometry,الهندسة,geometri,geometria,geometria,geometri,,geometrija,geometrija,
+study.subjects,journalism,الصحافة,journalistikk,periodisme,,journalistik,,novinarstvo,žurnalistika,
+study.subjects,sociology,علم الاجتماع,sosiologi,sociologia,sociológia,sociologi,,sociologija,sociologija,sosyolohiya
+study.subjects,trigonometry,حساب المثلثات,trigonometri,trigonometria,,,,,,
+study.subjects,zoology,علم الحيوان,zoologi,zoologia,,,,zoologija,,
+world.common_01,alone,وحيد,alene,sol,sám,alene,,sam,vienas,mag-isa
+world.common_01,attention,انتباه,oppmerksomhet,atenció,pozornosť,opmærksomhed,,pozornost,dėmesys,atensyon
+world.common_01,available,متاح,tilgjengelig,disponible,dostupný,tilgængelig,,na voljo,prieinamas,magagamit
+world.common_01,bad,سيء,dårlig,dolent,zlý,dårlig,,slab,blogas,masama
+world.common_01,best,الأفضل,best,millor,najlepší,bedst,,najboljši,geriausias,pinakamahusay
+world.common_01,case,حالة,tilfelle,cas,prípad,tilfælde,,primer,atvejis,kaso
+world.common_01,cause,سبب,årsak,causa,príčina,årsag,,vzrok,priežastis,sanhi
+world.common_01,chance,فرصة,sjanse,oportunitat,šanca,chance,,priložnost,galimybė,pagkakataon
+world.common_01,crazy,مجنون,gal,boig,šialený,skør,,nor,beprotiškas,baliw
+world.common_01,culture,ثقافة,kultur,cultura,kultúra,kultur,,kultura,kultūra,kultura
+world.common_01,decision,قرار,beslutning,decisió,rozhodnutie,beslutning,,odločitev,sprendimas,desisyon
+world.common_01,difference,فرق,forskjell,diferència,rozdiel,forskel,,razlika,skirtumas,pagkakaiba
+world.common_01,different,مختلف,annerledes,diferent,odlišný,anderledes,,,skirtingas,iba
+world.common_01,director,مدير,direktør,director,riaditeľ,direktør,,direktor,direktorius,direktor
+world.common_01,district,حي,distrikt,districte,okres,distrikt,,okraj,rajonas,distrito
+world.common_01,effect,تأثير,effekt,efecte,účinok,effekt,,učinek,poveikis,epekto
+world.common_01,event,حدث,hendelse,esdeveniment,udalosť,begivenhed,,dogodek,įvykis,pangyayari
+world.common_01,experience,خبرة,erfaring,experiència,skúsenosť,erfaring,,izkušnja,patirtis,karanasan
+world.common_01,favorite,مفضل,favoritt,preferit,obľúbený,favorit,,priljubljen,mėgstamas,paborito
+world.common_01,female,أنثى,kvinnelig,femella,ženský,kvindelig,,ženski,moteriškas,babae
+world.common_01,fight,قتال,slåss,lluitar,bojovať,slås,,boriti se,kovoti,lumaban
+world.common_01,future,مستقبل,fremtid,futur,budúcnosť,fremtid,,prihodnost,ateitis,hinaharap
+world.common_01,growth,نمو,vekst,creixement,rast,vækst,,rast,augimas,paglago
+world.common_01,human,بشري,menneskelig,humà,ľudský,menneskelig,,človeški,žmogiškas,pantao
+world.common_01,idea,فكرة,idé,idea,nápad,idé,,ideja,idėja,ideya
+world.common_01,industry,صناعة,industri,indústria,priemysel,industri,,industrija,pramonė,industriya
+world.common_01,information,معلومات,informasjon,informació,informácia,information,,informacija,informacija,impormasyon
+world.common_01,large,كبير,stor,gran,veľký,stor,,velik,didelis,malaki
+world.common_01,level,مستوى,nivå,nivell,úroveň,niveau,,raven,lygis,antas
+world.common_01,life,حياة,liv,vida,život,liv,,življenje,gyvenimas,buhay
+world.common_01,list,قائمة,liste,llista,zoznam,liste,,seznam,sąrašas,listahan
+world.common_01,little,صغير,liten,petit,malý,lille,,majhen,mažas,maliit
+world.common_01,local,محلي,lokal,local,miestny,lokal,,,vietinis,lokal
+world.common_01,modern,حديث,moderne,modern,moderný,moderne,,moderen,modernus,moderno
+world.common_01,moment,لحظة,øyeblikk,moment,okamih,øjeblik,,trenutek,akimirka,sandali
+world.common_01,movement,حركة,bevegelse,moviment,pohyb,bevægelse,,gibanje,judėjimas,galaw
+world.common_01,natural,طبيعي,naturlig,natural,prirodzený,naturlig,,naraven,natūralus,natural
+world.common_01,past,ماضي,fortid,passat,minulosť,fortid,,preteklost,praeitis,nakaraan
+world.common_01,peace,سلام,fred,pau,mier,fred,,mir,taika,kapayapaan
+world.common_01,performance,أداء,forestilling,actuació,vystúpenie,forestilling,,nastop,pasirodymas,pagtatanghal
+world.common_01,personal,شخصي,personlig,personal,osobný,personlig,,oseben,asmeninis,personal
+world.common_01,picture,صورة,bilde,imatge,obraz,billede,,slika,paveikslas,larawan
+world.common_01,place,مكان,sted,lloc,miesto,sted,,kraj,vieta,lugar
+world.common_01,point,نقطة,punkt,punt,bod,punkt,,točka,taškas,punto
+world.common_01,population,سكان,befolkning,població,populácia,befolkning,,prebivalstvo,gyventojai,populasyon
+world.common_01,position,موضع,posisjon,posició,pozícia,position,,položaj,pozicija,posisyon
+world.common_01,positive,إيجابي,positiv,positiu,pozitívny,positiv,,pozitiven,teigiamas,positibo
+world.common_01,pressure,ضغط,trykk,pressió,tlak,tryk,,pritisk,slėgis,presyon
+world.common_01,problem,مشكلة,problem,problema,problém,problem,,problem,problema,problema
+world.common_01,property,ملكية,eiendom,propietat,majetok,ejendom,,lastnina,nuosavybė,ari-arian
+world.common_01,public,عام,offentlig,públic,verejný,offentlig,,,viešas,publiko
+world.common_01,range,نطاق,område,rang,rozsah,område,,obseg,diapazonas,saklaw
+world.common_01,real,حقيقي,ekte,real,skutočný,ægte,,resničen,tikras,totoo
+world.common_01,region,منطقة,region,regió,región,region,,regija,regionas,rehiyon
+world.common_01,relationship,علاقة,forhold,relació,vzťah,forhold,,odnos,santykis,ugnayan
+world.common_01,response,استجابة,svar,resposta,odpoveď,svar,,odgovor,atsakymas,tugon
+world.common_01,risk,مخاطرة,risiko,risc,riziko,risiko,,tveganje,rizika,panganib
+world.common_01,rock,صخرة,stein,roca,skala,sten,,skala,uola,bato
+world.common_01,role,دور,rolle,paper,úloha,rolle,,vloga,vaidmuo,papel
+world.common_01,same,نفس,samme,mateix,rovnaký,samme,,isti,toks pats,pareho
+world.common_01,section,قسم,seksjon,secció,sekcia,sektion,,oddelek,skyrius,seksyon
+world.common_01,side,جانب,side,costat,strana,side,,stran,pusė,gilid
+world.common_01,similar,مشابه,lignende,semblant,podobný,lignende,,podoben,panašus,katulad
+world.common_01,situation,وضع,situasjon,situació,situácia,situation,,situacija,situacija,sitwasyon
+world.common_01,social,اجتماعي,sosial,social,sociálny,social,,,socialinis,panlipunan
+world.common_01,specific,محدد,spesifikk,específic,konkrétny,specifik,,specifičen,specifinis,tiyak
+world.common_01,style,أسلوب,stil,estil,štýl,stil,,slog,stilius,estilo
+world.common_01,technology,تكنولوجيا,teknologi,tecnologia,technológia,teknologi,,tehnologija,technologija,teknolohiya
+world.common_01,thing,شيء,ting,cosa,vec,ting,,stvar,daiktas,bagay
+world.common_01,truth,حقيقة,sannhet,veritat,pravda,sandhed,,resnica,tiesa,katotohanan
+world.common_01,value,قيمة,verdi,valor,hodnota,værdi,,vrednost,vertė,halaga
+world.common_01,version,نسخة,versjon,versió,verzia,version,,različica,versija,bersyon
+world.common_01,wish,أمنية,ønske,desig,želanie,ønske,,želja,noras,hiling
+world.directions,horizontal,أفقي,horisontal,horitzontal,,vandret,,,horizontalus,pahalang
+world.directions,vertical,عمودي,vertikal,vertical,zvislý,lodret,,,vertikalus,
+world.directions,linear,خطي,lineær,lineal,lineárny,lineær,,,linijinis,
+world.directions,vector,متجه,vektor,vector,vektor,,,vektor,vektorius,
+world.directions,northeast,الشمال الشرقي,nordøst,nord-est,severovýchod,nordøst,,severovzhod,šiaurės rytai,
+world.directions,southwest,الجنوب الغربي,sørvest,sud-oest,juhozápad,sydvest,,jugozahod,,
+world.environment,compost,سماد عضوي,kompost,compost,,,,,,
+world.environment,ecosystem,نظام بيئي,økosystem,ecosistema,ekosystém,økosystem,,ekosistem,ekosistema,
+world.environment,global warming,احتباس حراري,global oppvarming,escalfament global,globálne otepľovanie,global opvarmning,,globalno segrevanje,visuotinis atšilimas,pag-init ng mundo
+world.environment,greenhouse effect,تأثير الصوبة,drivhuseffekt,efecte hivernacle,,,,učinek tople grede,šiltnamio efektas,
+world.environment,landfill,مكب نفايات,,abocador,skládka,,,odlagališče,sąvartynas,tapunan ng basura
+world.environment,national park,حديقة وطنية,nasjonalpark,parc nacional,národný park,nationalpark,,narodni park,nacionalinis parkas,pambansang liwasan
+world.environment,ozone layer,طبقة الأوزون,ozonlag,capa d'ozó,,,,,ozono sluoksnis,
+world.environment,renewable energy,طاقة متجددة,fornybar energi,energia renovable,,vedvarende energi,,,,nababagong enerhiya
+world.environment,air pollution,تلوث الهواء,luftforurensning,contaminació de l'aire,znečistenie ovzdušia,luftforurening,,onesnaženost zraka,oro tarša,polusyon sa hangin
+world.environment,water pollution,تلوث المياه,vannforurensning,contaminació de l'aigua,znečistenie vody,,,onesnaženost vode,vandens tarša,polusyon sa tubig
+world.environment,noise pollution,تلوث ضوضائي,støyforurensning,contaminació acústica,,,,,triukšmo tarša,
+world.environment,deforestation,إزالة الغابات,avskoging,desforestació,,,,krčenje gozdov,miškų kirtimas,pagkakalbo ng kagubatan
+world.environment,endangered species,أنواع مهددة,truede arter,espècie amenaçada,ohrozený druh,truede arter,,ogrožena vrsta,nykstanti rūšis,
+world.farm,plough,محراث,plog,arada,pluh,plov,,plug,plūgas,araro
+world.farm,sickle,منجل,sigd,dalla,,segl,,,,karit
+world.farm,sugarcane,قصب السكر,sukkerrør,canya de sucre,,,,sladkorni trs,,tubo
+world.farm,pesticide,مبيد حشري,sprøytemiddel,pesticida,,,,,,
+world.farm_pets,stable,إسطبل,stall,estable,,stald,,hlev,,kuwadra
+world.farm_pets,veterinarian,طبيب بيطري,veterinær,veterinari,veterinár,dyrlæge,,veterinar,veterinaras,beterinaryo
+world.farm_pets,cowshed,حظيرة بقر,fjøs,estable de vaques,,,,,,
+world.farm_pets,fish tank,حوض سمك,akvarium,aquari,akvárium,akvarium,,akvarij,akvariumas,
+study.adjectives,free,حر,gratis,gratuït,bezplatný,gratis,,brezplačen,nemokamas,
+study.adjectives,messy,فوضوي,rotete,desordenat,,rodet,,neurejen,netvarkingas,magulo
+study.adjectives,stressful,مجهد,stressende,estressant,,stressende,,,,
+study.adjectives,tedious,ممل,,,,,,,,
+study.adjectives,demanding,متطلب,krevende,exigent,náročný,krævende,,zahteven,,
+study.adverbs,at home,في المنزل,hjemme,a casa,doma,hjemme,,doma,namie,sa bahay
+study.adverbs,for example,على سبيل المثال,for eksempel,per exemple,napríklad,for eksempel,,na primer,pavyzdžiui,halimbawa
+study.calendar,last week,الأسبوع الماضي,forrige uke,la setmana passada,minulý týždeň,sidste uge,,prejšnji teden,praėjusią savaitę,nakaraang linggo
+study.calendar,next week,الأسبوع القادم,neste uke,la setmana vinent,budúci týždeň,næste uge,,naslednji teden,kitą savaitę,susunod na linggo
+study.calendar,new year,رأس السنة,nyttår,any nou,nový rok,nytår,,novo leto,naujieji metai,bagong taon
+study.computing,logout,تسجيل الخروج,,tancar la sessió,,log ud,,,,
+study.computing,username,اسم المستخدم,brukernavn,nom d'usuari,používateľské meno,brugernavn,,uporabniško ime,vartotojo vardas,
+study.computing,search engine,محرك بحث,søkemotor,cercador,vyhľadávač,,,iskalnik,paieškos sistema,
+study.computing,mobile app,تطبيق جوال,mobilapp,aplicació mòbil,mobilná aplikácia,,,mobilna aplikacija,mobilioji programėlė,
+study.computing,artificial intelligence,ذكاء اصطناعي,kunstig intelligens,intel·ligència artificial,umelá inteligencia,kunstig intelligens,,umetna inteligenca,dirbtinis intelektas,artipisyal na katalinuhan
+study.computing,cyber security,أمن سيبراني,cybersikkerhet,ciberseguretat,,,,,,
+study.computing,paste,لصق,lime inn,enganxar,vložiť,indsætte,,,,idikit
+study.exams_study,entrance exam,امتحان القبول,opptaksprøve,examen d'accés,,optagelsesprøve,,sprejemni izpit,,
+study.exams_study,exam hall,قاعة الامتحان,,sala d'exàmens,skúšobná miestnosť,,,,egzaminų salė,
+study.exams_study,study group,مجموعة دراسة,studiegruppe,grup d'estudi,,,,študijska skupina,mokymosi grupė,
+study.exams_study,study plan,خطة دراسة,studieplan,pla d'estudis,študijný plán,,,študijski načrt,studijų planas,
+study.exams_study,oral exam,امتحان شفهي,muntlig eksamen,examen oral,ústna skúška,mundtlig eksamen,,ustni izpit,egzaminas žodžiu,
+study.numbers_time,agenda,جدول أعمال,agenda,agenda,agenda,dagsorden,,dnevni red,darbotvarkė,
+study.numbers_time,chronology,تسلسل زمني,kronologi,,,,,,chronologija,
+study.numbers_time,sporadic,متقطع,sporadisk,esporàdic,,sporadisk,,,,
+study.numbers_time,punctuality,الالتزام بالمواعيد,punktlighet,puntualitat,presnosť,,,točnost,,
+study.office_tech,binder,مجلد حلقي,ringperm,arxivador,,,,,,
+study.office_tech,conference call,مكالمة جماعية,telefonmøte,conferència telefònica,,,,telefonska konferenca,,
+study.office_tech,mouse pad,لوحة الفأرة,musematte,estoreta de ratolí,,,,,,
+study.office_tech,power strip,مشترك كهرباء,grenuttak,regleta,,,,,,
+study.opposites,adequate,كاف,tilstrekkelig,adequat,dostatočný,tilstrækkelig,,zadosten,pakankamas,sapat
+study.opposites,ambiguous,غامض,tvetydig,ambigu,,,,,,
+study.opposites,careless,مهمل,uforsiktig,descuidat,,,,,neatsargus,
+study.opposites,concise,موجز,kortfattet,concís,stručný,kortfattet,,,,
+study.opposites,conventional,تقليدي,konvensjonell,convencional,,konventionel,,,,
+study.opposites,innovative,مبتكر,innovativ,innovador,inovatívny,innovativ,,inovativen,novatoriškas,
+study.opposites,theoretical,نظري,teoretisk,teòric,teoretický,teoretisk,,,teorinis,
+study.opposites,thorough,شامل,grundig,minuciós,,grundig,,temeljit,kruopštus,
+study.opposites,superficial,سطحي,overfladisk,superficial,,overfladisk,,,,mababaw
+study.opposites,destructive,مدمر,ødeleggende,destructiu,,ødelæggende,,uničujoč,,mapanira
+study.opposites,dependent,معتمد,avhengig,dependent,závislý,afhængig,,odvisen,,umaasa
+study.phone_comm,emergency number,رقم الطوارئ,nødnummer,número d'emergència,,,,,,numero ng emerhensiya
+study.phone_comm,group chat,دردشة جماعية,gruppechat,xat de grup,skupinový chat,,,skupinski klepet,,
+study.phone_comm,lock screen,شاشة القفل,,pantalla de bloqueig,,,,zaklenjen zaslon,,
+study.phone_comm,phone screen,شاشة الهاتف,,pantalla del telèfon,obrazovka telefónu,,,zaslon telefona,,
+study.prepositions,beyond,ما وراء,,més enllà de,,ud over,,onkraj,,lampas sa
+study.prepositions,over,فوق,,,,,,,,
+study.questions_pron,anyone,أي شخص,,qualsevol,ktokoľvek,,,kdorkoli,,kahit sino
+study.questions_pron,ourselves,أنفسنا,oss selv,nosaltres mateixos,my sami,os selv,,mi sami,,ating sarili
+study.questions_pron,themselves,أنفسهم,seg selv,ells mateixos,oni sami,sig selv,,oni sami,,kanilang sarili
+study.questions_pron,yourself,نفسك,deg selv,tu mateix,ty sám,dig selv,,,,iyong sarili
+study.questions_pron,whenever,متى ما,når som helst,sempre que,kedykoľvek,når som helst,,,,kailanman
+study.questions_pron,others,آخرون,andre,altres,ostatní,andre,,,,iba pa
+study.questions_pron,ours,لنا,,,,,,,,atin
+study.questions_pron,theirs,لهم,,,,,,,,kanila
+study.grammar_links,namely,أي,nemlig,és a dir,totiž,nemlig,,,,
+study.grammar_links,furthermore,علاوة على ذلك,,,,,,,,
+study.grammar_links,if,إذا,hvis,si,ak,hvis,,,,kung
+study.grammar_links,first,أولا,første,primer,prvý,første,,,,una
+study.grammar_links,firstly,أولا,for det første,,po prvé,for det første,,,,
+study.math,power,قوة,kraft,,sila,kraft,,,,lakas
+study.math,chart,مخطط,diagram,,diagram,diagram,,,,tsart
+study.media_news,hashtag,وسم,hashtag,,,,,,,hashtag
+study.media_news,share,مشاركة,dele,,zdieľať,dele,,,,ibahagi
+world.jobs_sports,captain,قائد الفريق,kaptein,,kapitán,kaptajn,,,,kapitan
+world.jobs_sports,champion,بطل,mester,,šampión,mester,,,,kampeon
+world.jobs_sports,cleaner,عامل نظافة,renholder,,,,,,,
+world.jobs_sports,goalkeeper,حارس مرمى,keeper,,brankár,målmand,,,,
+world.jobs_sports,photographer,مصور,fotograf,,fotograf,fotograf,,,,
+world.jobs_sports,security guard,حارس أمن,vakt,,,vagt,,,,guwardiya
+world.jobs_sports,tournament,بطولة,turnering,,turnaj,turnering,,,,paligsahan
