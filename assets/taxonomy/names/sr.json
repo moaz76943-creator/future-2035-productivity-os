@@ -14,7 +14,6 @@
 "Kitchen": "Кухиња",
 "Furniture": "Намештај",
 "Devices": "Уређаји",
-"Garden, cleaning & tools": "Башта, чишћење и алати",
 "Basic colors": "Основне боје",
 "Food & Drink": "Храна и пиће",
 "Fruit & vegetables": "Воће и поврће",
@@ -78,7 +77,6 @@
 "Prepositions": "Предлози",
 "Contrast words": "Речи супротности",
 "Time & order words": "Речи за време и редослед",
-"Bedroom & bathroom": "Спаваћа соба и купатило",
 "Shades": "Нијансе",
 "Sports & play": "Спорт и игра",
 "Thinking & motion verbs": "Глаголи мишљења и кретања",
@@ -132,5 +130,15 @@
 "Time & plans": "Време & планови",
 "Weather talk": "Разговор о времену",
 "At home": "Код куће",
-"Ideas & society": "Идеје и друштво"
+"Ideas & society": "Идеје и друштво",
+"Doors & windows": "Врата и прозори",
+"Decor & lighting": "Декор и осветљење",
+"Bedroom": "Спаваћа соба",
+"Bathroom": "Купатило",
+"Bedding & laundry": "Постељина и рубље",
+"Cooking tools": "Кухињски прибор",
+"Kitchen appliances": "Кухињски апарати",
+"Garden & cleaning": "Башта и чишћење",
+"Tools & repair": "Алат и поправке",
+"Social life": "Друштвени живот"
 }
