@@ -1,4 +1,4 @@
-name: DF word packs (3x daily after the quota reset)
+name: DF word packs (hourly, small budget so the daily quota lasts all day)
 permissions:
   contents: write
   actions: write   # the last job starts the next round while there is still work
@@ -12,12 +12,6 @@ jobs:
         shard:
         - 0
         - 1
-        - 2
-        - 3
-        - 4
-        - 5
-        - 6
-        - 7
     concurrency:
       group: df-packs-${{ matrix.shard }}
       cancel-in-progress: false
@@ -61,7 +55,7 @@ jobs:
     - name: Build words
       if: env.SKIP != '1'
       run: "timeout 25m python3 src/tool/ai/packs/packs_agent.py --root content --src\
-        \ src \\\n  --shard ${{ matrix.shard }} --shards 8 --minutes 20 --langs \"$DF_LANGS\" $([ \"$DF_AUDIT\" = true ] && echo --audit-only) || echo \"\
+        \ src \\\n  --shard ${{ matrix.shard }} --shards 2 --minutes 12 --langs \"$DF_LANGS\" $([ \"$DF_AUDIT\" = true ] && echo --audit-only) || echo \"\
         agent stopped; saved work is kept\"\n"
     - name: Validate and push
       if: env.SKIP != '1'
@@ -86,10 +80,10 @@ jobs:
       LANGS: ${{ github.event.inputs.langs }}
     steps:
     - name: Start the next round when this one added words
-      run: "set -euo pipefail\nn=${CHAIN:-0}\n[ \"$n\" -lt 10 ] || { echo \"chain limit reached\"; exit 0; }\nsince=$(date -u -d '40 minutes ago' +%Y-%m-%dT%H:%M:%SZ)\ncount=$(gh api \"repos/${{ github.repository }}/commits?sha=content-packs&since=$since&per_page=5\" --jq 'length' 2>/dev/null || echo 0)\nif [ \"$count\" -gt 0 ]; then\n  gh workflow run df-packs.yml --repo ${{ github.repository }} --ref claude-dev -f chain=$((n + 1)) -f langs=\"$LANGS\"\n  echo \"next round started ($((n + 1)))\"\nelse\n  echo \"nothing was added; the schedule tries again later\"\nfi\n"
+      run: "set -euo pipefail\nn=${CHAIN:-0}\n[ \"$n\" -lt 2 ] || { echo \"chain limit reached\"; exit 0; }\nsince=$(date -u -d '40 minutes ago' +%Y-%m-%dT%H:%M:%SZ)\ncount=$(gh api \"repos/${{ github.repository }}/commits?sha=content-packs&since=$since&per_page=5\" --jq 'length' 2>/dev/null || echo 0)\nif [ \"$count\" -gt 0 ]; then\n  gh workflow run df-packs.yml --repo ${{ github.repository }} --ref claude-dev -f chain=$((n + 1)) -f langs=\"$LANGS\"\n  echo \"next round started ($((n + 1)))\"\nelse\n  echo \"nothing was added; the schedule tries again later\"\nfi\n"
 'on':
   schedule:
-  - cron: 7 9,15,21 * * *
+  - cron: 7 * * * *
   workflow_dispatch:
     inputs:
       langs:
