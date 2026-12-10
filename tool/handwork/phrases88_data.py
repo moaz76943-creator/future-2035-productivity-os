@@ -270,7 +270,7 @@ LANG['ca'] = """001 Sóc aquí, en què puc ajudar
 024 Convidem-los a sopar
 025 Això em fa molta il·lusió
 026 Sento una mica d'estrès
-027 Em és igual
+027 M'és igual
 028 Això ho agraeixo de debò
 029 Això em preocupa una mica
 030 M'alegra sentir-ho

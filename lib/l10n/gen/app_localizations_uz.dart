@@ -4311,6 +4311,12 @@ class AppLocalizationsUz extends AppLocalizations {
       'Oltitagacha haqiqiy yozuvni yoqing, har birining ovoz balandligini sozlang va aralashmani nom bilan saqlang. Ular fonda ijro etilaveradi, uyqu taymeri esa ularni toʻxtatishi mumkin. Musiqa ishlatilmaydi.';
 
   @override
+  String get faqReadingQ => 'O‘z matnlarimni qanday o‘qiyman?';
+
+  @override
+  String get faqReadingA => 'O‘qish studiyasini oching, matn yoki fayl qo‘shing va o‘zingizcha o‘qing. Gapga tegib eshiting va kartochka sifatida saqlang. O‘qiyotganda sokin tabiat tovushlari yangrashi mumkin.';
+
+  @override
   String get faqCalendarQ => 'Taqvim hijriy sanalarni koʻrsata oladimi?';
 
   @override

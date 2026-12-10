@@ -4297,6 +4297,12 @@ class AppLocalizationsTr extends AppLocalizations {
       'Altı gerçek kayda kadar aç, her birinin sesini ayarla ve karışımı bir adla kaydet. Arka planda çalmaya devam ederler ve uyku zamanlayıcısı onları durdurabilir. Müzik kullanılmaz.';
 
   @override
+  String get faqReadingQ => 'Kendi metinlerimi nasıl okurum?';
+
+  @override
+  String get faqReadingA => 'Okuma Stüdyosu\'nu açın, bir metin veya dosya ekleyin ve kendi tarzınızda okuyun. Bir cümleye dokunup dinleyin ve kart olarak kaydedin. Okurken sakin doğa sesleri çalabilir.';
+
+  @override
   String get faqCalendarQ => 'Takvim Hicri tarihleri gösterebilir mi?';
 
   @override

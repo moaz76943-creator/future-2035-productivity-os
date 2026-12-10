@@ -483,7 +483,7 @@ LANG['nl'] = """001 Hoe gaat het op werk
 077 Mijn vlucht is vertraagd
 078 Gordel om, alstublieft
 079 Mijn bagage is zoek
-080 Ik heb liever een gangpad-stoel"""
+080 Ik zit liever aan het gangpad"""
 LANG['ru'] = """001 Как идёт работа
 002 Как семья
 003 Ты живёшь неподалёку

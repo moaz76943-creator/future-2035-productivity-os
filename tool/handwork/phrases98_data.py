@@ -205,7 +205,7 @@ LANG['fr'] = """001 À lundi
 039 Toutes mes excuses, j'ai fait une erreur
 040 Excuse-moi un instant
 041 Pardon pour le bruit
-042 Je m'excuse pour hier
+042 Pardon pour hier
 043 Pourrais-tu m'aider avec ça
 044 Pourrais-tu parler plus lentement
 045 Pourrais-tu me l'écrire

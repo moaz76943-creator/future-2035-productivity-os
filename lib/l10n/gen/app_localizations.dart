@@ -7354,6 +7354,18 @@ abstract class AppLocalizations {
   /// FAQ question
   ///
   /// In en, this message translates to:
+  /// **'How do I read my own texts?'**
+  String get faqReadingQ;
+
+  /// FAQ answer
+  ///
+  /// In en, this message translates to:
+  /// **'Open Reading Studio, add a text or a file and read it your way. Tap a sentence to hear it and save it as a flashcard. Quiet nature sounds can play while you read.'**
+  String get faqReadingA;
+
+  /// FAQ question
+  ///
+  /// In en, this message translates to:
   /// **'Can the calendar show Hijri dates?'**
   String get faqCalendarQ;
 

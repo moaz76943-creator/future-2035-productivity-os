@@ -299,7 +299,7 @@ LANG['ca'] = """001 Com va la feina
 053 Pensa en els beneficis a llarg termini
 054 Em sembla just
 055 Tracte fet
-056 És una situació on tothom hi guanya
+056 És una situació on tothom guanya
 057 Accepto suggeriments
 058 Em va bé
 059 On són els emprovadors

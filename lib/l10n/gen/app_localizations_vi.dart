@@ -4187,6 +4187,12 @@ class AppLocalizationsVi extends AppLocalizations {
       'Bật tối đa sáu bản ghi thật, chỉnh âm lượng từng bản và lưu bản phối theo tên. Chúng tiếp tục phát khi chạy nền, và hẹn giờ ngủ có thể dừng chúng. Không dùng nhạc.';
 
   @override
+  String get faqReadingQ => 'Làm sao để đọc văn bản của riêng tôi?';
+
+  @override
+  String get faqReadingA => 'Mở Studio đọc, thêm một văn bản hoặc tệp và đọc theo cách của bạn. Chạm vào một câu để nghe và lưu thành thẻ. Âm thanh thiên nhiên nhẹ nhàng có thể phát khi bạn đọc.';
+
+  @override
   String get faqCalendarQ => 'Lịch có hiển thị ngày Hồi lịch không?';
 
   @override

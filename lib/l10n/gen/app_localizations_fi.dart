@@ -4320,6 +4320,12 @@ class AppLocalizationsFi extends AppLocalizations {
       'Kytke päälle enintään kuusi aitoa äänitettä, säädä jokaisen voimakkuus ja tallenna miksaus nimellä. Ne soivat taustalla, ja uniajastin voi lopettaa ne. Musiikkia ei käytetä.';
 
   @override
+  String get faqReadingQ => 'Miten luen omia tekstejäni?';
+
+  @override
+  String get faqReadingA => 'Avaa Lukustudio, lisää teksti tai tiedosto ja lue omalla tavallasi. Napauta lausetta kuullaksesi sen ja tallentaaksesi sen kortiksi. Lukiessa voi soida rauhallisia luonnonääniä.';
+
+  @override
   String get faqCalendarQ => 'Voiko kalenteri näyttää islamilaiset päivämäärät?';
 
   @override
