@@ -44,6 +44,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "nepřilnavá pánev"
  },
+ "home.cooking_tools.pan": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "kastrol"
+ },
  "home.garden_clean.cs_3190": {
   "reason": "candidate rejected by reviewer",
   "word": "čisté koště na dvoře denně"
@@ -667,5 +671,9 @@
  "world.transport_travel.cs_3547": {
   "reason": "candidate rejected by reviewer",
   "word": "jasná cestovní jízdenka v ruce"
+ },
+ "world.workplace_tools.wheelbarrow": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "kolečko"
  }
 }
