@@ -3,14 +3,14 @@ life.cooking_methods,blend,يخلط,,mencampur,,,,,keverni,
 life.cooking_methods,defrost,يذيب الثلج,descongelar,mencairkan,descongelar,tø,tine,rozmrazovať,felolvasztani,odmrznuti
 life.cooking_methods,grate,يبشر,ralar,,ratllar,rive,rive,strúhať,reszelni,
 life.cooking_methods,grind,يطحن,moer,menggiling,moldre,male,male,mlieť,őrölni,mljeti
-life.cooking_methods,simmer,يغلي ببطء,,merebus perlahan,,småkoge,småkoke,dusiť,párolni,krčkati
-life.cooking_methods,soak,ينقع,deixar de molho,merendam,remullar,udblødte,bløtlegge,namáčať,áztatni,namakati
+life.cooking_methods,simmer,يغلي ببطء,,,,småkoge,småkoke,dusiť,párolni,krčkati
+life.cooking_methods,soak,ينقع,,merendam,remullar,udblødte,bløtlegge,namáčať,áztatni,namakati
 life.cooking_methods,strain,يصفي,coar,menyaring,colar,sigte,sile,precediť,szűrni,cijediti
 life.daily_routine,mundane,عادي,mundano,biasa,mundà,hverdagslig,hverdagslig,všedný,hétköznapi,svakodnevan
 life.daily_routine,sanitize,تعقيم,higienizar,,higienitzar,desinficere,desinfisere,dezinfikovať,fertőtleníteni,dezinficirati
 life.dairy_bakery,cheddar,شيدر,cheddar,cheddar,cheddar,cheddar,cheddar,čedar,,
 life.dairy_bakery,mozzarella,موزاريلا,mozarela,,mozzarella,mozzarella,mozzarella,mozzarella,mozzarella,
-life.dairy_bakery,sourdough,عجين مخمر,massa madre,adonan asam,massa mare,surdej,surdeig,kvások,kovász,kvasac
+life.dairy_bakery,sourdough,عجين مخمر,,,,surdej,surdeig,kvások,kovász,kvasac
 life.drinks,espresso,إسبريسو,espresso,espresso,espresso,espresso,espresso,espresso,eszpresszó,
 life.food_drink,canned,معلب,enlatado,,enllaunat,dåse,hermetisk,konzervovaný,konzerv,konzerviran
 life.food_drink,falafel,فلافل,falafel,,falàfel,falafel,falafel,,falafel,
@@ -29,41 +29,41 @@ life.hobbies,meditation,تأمل,meditação,meditasi,meditació,meditation,medi
 life.hobbies,origami,أوريغامي,origami,origami,origami,origami,origami,origami,origami,origami
 life.hobbies,sketching,رسم تخطيطي,esboço,sketsa,esbós,skitsering,,,vázlatolás,skiciranje
 life.kids_play,bubbles,فقاعات,bolhas,gelembung,bombolles,bobler,bobler,bubliny,buborékok,mjehurići
-life.kids_play,cartoon,رسوم متحركة,desenho animado,kartun,dibuixos animats,tegnefilm,tegnefilm,kreslený film,rajzfilm,crtić
+life.kids_play,cartoon,رسوم متحركة,,kartun,,tegnefilm,tegnefilm,,rajzfilm,crtić
 life.meat_fish,oyster,محار,ostra,tiram,ostra,østers,østers,ustrica,osztriga,kamenica
 life.medical,syringe,حقنة,seringa,suntikan,xeringa,sprøjte,,striekačka,fecskendő,štrcaljka
 life.personal_care,lipstick,أحمر شفاه,batom,lipstik,pintallavis,læbestift,leppestift,rúž,rúzs,ruž
 life.personal_care,manicure,مانيكير,manicure,,manicura,manicure,manikyr,manikúra,manikűr,manikura
 life.personal_care,moisturizer,مرطب,hidratante,,hidratant,fugtighedscreme,fuktighetskrem,hydratačný,hidratáló,
-life.personal_care,toothpick,عود أسنان,palito,tusuk gigi,escuradents,tandstik,tannpirker,,fogpiszkáló,čačkalica
+life.personal_care,toothpick,عود أسنان,palito,,escuradents,tandstik,tannpirker,,fogpiszkáló,čačkalica
 life.personal_care,tweezers,ملقط,pinça,,pinces,pincet,pinsett,pinzeta,csipesz,pinceta
-life.personality,adventurous,مغامر,aventureiro,suka petualangan,aventurer,eventyrlysten,eventyrlysten,dobrodružný,kalandvágyó,pustolovan
+life.personality,adventurous,مغامر,aventureiro,,aventurer,eventyrlysten,eventyrlysten,dobrodružný,kalandvágyó,pustolovan
 life.personality,emotional,عاطفي,emocional,emosional,emocional,følsom,følelsesladet,emocionálny,érzelmes,emocionalan
 life.personality,forgetful,كثير النسيان,esquecido,pelupa,oblidadís,glemsom,glemsom,zábudlivý,feledékeny,zaboravan
-life.personality,impatient,قليل الصبر,impaciente,tidak sabar,impacient,utålmodig,utålmodig,netrpezlivý,türelmetlen,nestrpljiv
+life.personality,impatient,قليل الصبر,impaciente,,impacient,utålmodig,utålmodig,netrpezlivý,türelmetlen,nestrpljiv
 life.personality,rude,فظ,rude,kasar,groller,uhøflig,uhøflig,hrubý,durva,grub
 life.personality,sensitive,حساس,sensível,sensitif,sensible,,følsom,citlivý,érzékeny,osjetljiv
 life.personality,serious,جاد,sério,serius,seriós,seriøs,seriøs,vážny,komoly,ozbiljan
 life.personality,talkative,ثرثار,falador,cerewet,xerraire,snakkesalig,pratsom,,beszédes,pričljiv
 life.produce,cassava,كسافا,mandioca,,iuca,kassava,kassava,kasava,manióka,manioka
 life.produce,jackfruit,جاك فروت,jaca,nangka,jaca,,,,,
-life.produce,kale,كرنب أجعد,couve,,col arrissada,grønkål,grønnkål,kel,kelkáposzta,kelj
+life.produce,kale,كرنب أجعد,couve,,,grønkål,grønnkål,kel,kelkáposzta,kelj
 life.produce,mulberry,توت,amora,,,morbær,,,eperfa,
 life.produce,rind,قشرة,casca,kulit,pell,skal,skall,kôra,héj,kora
-life.relationships,anniversary,ذكرى سنوية,,ulang tahun,,,,,,
+life.relationships,anniversary,ذكرى سنوية,,,,,,,,
 life.relationships,companion,رفيق,companheiro,teman,company,ledsager,følgesvenn,spoločník,társ,suputnik
 life.relationships,gift,هدية,presente,hadiah,regal,gave,gave,darček,ajándék,dar
 life.relationships,invitation,دعوة,convite,undangan,invitació,invitation,invitasjon,pozvánka,meghívó,pozivnica
-life.relationships,roommate,رفيق السكن,colega de quarto,teman sekamar,company d'habitació,,,,,
-life.relationships,toddler,طفل صغير,criança pequena,balita,nen petit,,,,,
+life.relationships,roommate,رفيق السكن,,,,,,,,
+life.relationships,toddler,طفل صغير,,balita,,,,,,
 life.senses,echo,صدى,eco,gema,eco,ekko,ekko,ozvena,visszhang,odjek
-life.shopping,durable,متين,durável,tahan lama,,holdbar,,,tartós,
+life.shopping,durable,متين,durável,,,holdbar,,,tartós,
 life.shopping,queue,طابور,fila,antrean,,,,,sor,
 life.shopping,wholesale,بالجملة,atacado,grosir,,,,,,
 life.spices_grains,paprika,بابريكا,páprica,paprika,,paprika,,,paprika,
 life.spices_grains,sumac,سماق,sumagre,,sumac,sumak,sumak,,szömörce,
 life.sweets_snacks,brownie,براوني,brownie,,brownie,brownie,brownie,,brownie,
-life.sweets_snacks,cheesecake,تشيز كيك,cheesecake,kue keju,pastís de formatge,cheesecake,ostekake,tvarohový koláč,sajttorta,
+life.sweets_snacks,cheesecake,تشيز كيك,cheesecake,,,cheesecake,ostekake,,sajttorta,
 life.spices_grains,fenugreek,حلبة,feno-grego,,fenigrec,bukkehorn,bukkehornkløver,,görögszéna,piskavica
 life.spices_grains,caraway,كراوية,,,,kommen,karve,,,kim
-life.spices_grains,aniseed,يانسون,anis,adas manis,anís,anis,anis,aníz,ánizs,anis
+life.spices_grains,aniseed,يانسون,anis,,anís,anis,anis,aníz,ánizs,anis
