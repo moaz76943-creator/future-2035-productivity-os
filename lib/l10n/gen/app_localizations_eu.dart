@@ -5380,7 +5380,7 @@ class AppLocalizationsEu extends AppLocalizations {
   String get sectionsShowStats => 'Erakutsi estatistikak goian';
 
   @override
-  String get moduleReading => 'Irakurketa estudioa';
+  String get moduleReading => 'Irakurketa praktika';
 
   @override
   String get readingEmpty =>

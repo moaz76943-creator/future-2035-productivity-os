@@ -5200,7 +5200,7 @@ class AppLocalizationsTh extends AppLocalizations {
   String get sectionsShowStats => 'แสดงสถิติด้านบน';
 
   @override
-  String get moduleReading => 'สตูดิโออ่าน';
+  String get moduleReading => 'ฝึกอ่าน';
 
   @override
   String get readingEmpty => 'วางข้อความหรือนำเข้าไฟล์เพื่อฝึกอ่านและฝึกฟัง';

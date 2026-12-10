@@ -33,6 +33,8 @@ class _EmptyDecks extends StatelessWidget {
           subtitle: l10n.starterBrowseHint,
           onTap: () => showStarterDecks(context),
         ),
+        const SizedBox(height: Space.sm),
+        const _ReadingShortcut(),
       ],
     );
   }
@@ -195,10 +197,7 @@ class _DraggableDeck extends StatelessWidget {
             label: context.l10n.flashDragHandle,
             child: Padding(
               key: Key('deckHandle_${deck.id}'),
-              padding: const EdgeInsets.symmetric(
-                horizontal: Space.xs,
-                vertical: Space.sm,
-              ),
+              padding: const EdgeInsets.symmetric(horizontal: Space.xs, vertical: Space.sm),
               child: const Icon(Icons.drag_indicator_rounded, color: DeepFocusVisuals.textMuted),
             ),
           ),
@@ -243,34 +242,58 @@ class _QuickTiles extends StatelessWidget {
     final l10n = context.l10n;
     return Padding(
       padding: const EdgeInsets.only(top: Space.sm),
-      child: IntrinsicHeight(
-        child: Row(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Expanded(
-              child: GlassQuickTile(
-                key: const Key('starterDecksCard'),
-                icon: Icons.auto_awesome_motion_rounded,
-                tone: const Color(0xFF8A70EE),
-                title: l10n.starterBrowse,
-                subtitle: l10n.starterBrowseHint,
-                onTap: () => showStarterDecks(context),
-              ),
+      child: Column(
+        children: [
+          IntrinsicHeight(
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Expanded(
+                  child: GlassQuickTile(
+                    key: const Key('starterDecksCard'),
+                    icon: Icons.auto_awesome_motion_rounded,
+                    tone: const Color(0xFF8A70EE),
+                    title: l10n.starterBrowse,
+                    subtitle: l10n.starterBrowseHint,
+                    onTap: () => showStarterDecks(context),
+                  ),
+                ),
+                const SizedBox(width: Space.sm),
+                Expanded(
+                  child: GlassQuickTile(
+                    key: const Key('wordPacksCard'),
+                    icon: Icons.translate_rounded,
+                    tone: const Color(0xFF2BB4D3),
+                    title: l10n.wordPacksTitle,
+                    subtitle: l10n.wordPacksHint,
+                    onTap: () => showWordPacks(context),
+                  ),
+                ),
+              ],
             ),
-            const SizedBox(width: Space.sm),
-            Expanded(
-              child: GlassQuickTile(
-                key: const Key('wordPacksCard'),
-                icon: Icons.translate_rounded,
-                tone: const Color(0xFF2BB4D3),
-                title: l10n.wordPacksTitle,
-                subtitle: l10n.wordPacksHint,
-                onTap: () => showWordPacks(context),
-              ),
-            ),
-          ],
-        ),
+          ),
+          const SizedBox(height: Space.sm),
+          const _ReadingShortcut(),
+        ],
       ),
+    );
+  }
+}
+
+/// Reading practice (the reading studio with spoken text) one tap from the cards, for any language.
+class _ReadingShortcut extends StatelessWidget {
+  const _ReadingShortcut();
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    return GlassQuickCard(
+      key: const Key('readingPracticeCard'),
+      icon: Icons.menu_book_rounded,
+      tone: const Color(0xFF4F8F6B),
+      title: l10n.moduleReading,
+      subtitle: l10n.readingEmpty,
+      onTap: () => context.push(Routes.reading),
     );
   }
 }

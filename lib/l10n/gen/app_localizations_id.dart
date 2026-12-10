@@ -5266,7 +5266,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get sectionsShowStats => 'Tampilkan statistik di atas';
 
   @override
-  String get moduleReading => 'Studio Membaca';
+  String get moduleReading => 'Latihan membaca';
 
   @override
   String get readingEmpty => 'Tempel teks atau impor berkas untuk melatih membaca dan menyimak.';

@@ -5241,7 +5241,7 @@ class AppLocalizationsBn extends AppLocalizations {
   String get sectionsShowStats => 'উপরে পরিসংখ্যান দেখান';
 
   @override
-  String get moduleReading => 'পড়ার স্টুডিও';
+  String get moduleReading => 'পড়ার অনুশীলন';
 
   @override
   String get readingEmpty =>

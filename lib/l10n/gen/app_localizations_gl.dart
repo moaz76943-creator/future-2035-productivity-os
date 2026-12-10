@@ -5360,7 +5360,7 @@ class AppLocalizationsGl extends AppLocalizations {
   String get sectionsShowStats => 'Amosar estatísticas arriba';
 
   @override
-  String get moduleReading => 'Estudo de lectura';
+  String get moduleReading => 'Práctica de lectura';
 
   @override
   String get readingEmpty =>

@@ -4479,7 +4479,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get faqReadingQ => 'كيف أقرأ نصوصي الخاصة؟';
 
   @override
-  String get faqReadingA => 'افتح استوديو القراءة وأضف نصاً أو ملفاً واقرأه بطريقتك. المس جملة لتسمعها وتحفظها كبطاقة. ويمكن تشغيل أصوات طبيعة هادئة أثناء القراءة.';
+  String get faqReadingA => 'افتح التدريب على القراءة وأضف نصاً أو ملفاً واقرأه بطريقتك. المس جملة لتسمعها وتحفظها كبطاقة. ويمكن تشغيل أصوات طبيعة هادئة أثناء القراءة.';
 
   @override
   String get faqCalendarQ => 'هل يعرض التقويم التاريخ الهجري؟';
@@ -5523,7 +5523,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get sectionsShowStats => 'إظهار الإحصاءات في الأعلى';
 
   @override
-  String get moduleReading => 'استوديو القراءة';
+  String get moduleReading => 'التدريب على القراءة';
 
   @override
   String get readingEmpty => 'الصق نصًا أو استورد ملفًا لتتدرّب على القراءة والاستماع.';

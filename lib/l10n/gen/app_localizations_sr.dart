@@ -5419,7 +5419,7 @@ class AppLocalizationsSr extends AppLocalizations {
   String get sectionsShowStats => 'Прикажи статистику на врху';
 
   @override
-  String get moduleReading => 'Студио за читање';
+  String get moduleReading => 'Вежба читања';
 
   @override
   String get readingEmpty =>

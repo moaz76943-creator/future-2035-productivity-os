@@ -334,6 +334,12 @@ class Agent:
                 for k, ws in self.concepts.items() if self.in_tree(k) for cid, w in ws.items()}
         emoji = {f'{cat}': c.get('emoji', '') for cat, c in self.catalog.items()}
         emoji.update({f'{k}.{cid}': w['emoji'] for k, ws in self.concepts.items() for cid, w in ws.items() if w.get('emoji')})
+        # Phrases (packs/hand/phrases_*.csv, branch phrases.<section>) have no catalog topic, but English
+        # must carry them: it is the pivot, the app language of many users and a language to learn.
+        for r in hand.rows(self):
+            if r['branch'].startswith('phrases.'):
+                text = re.sub(r'\bi\b', 'I', r['en'].strip())
+                items.setdefault(f"{r['branch']}.{hand.concept_id(r['en'])}", text[:1].upper() + text[1:])
         # English words that came from the user's own lists (v_en_..., not concepts) stay.
         kept = load(os.path.join(self.root, 'packs', 'en.json'), {}).get('items', {})
         items = {**{k: v for k, v in kept.items() if k not in items and k not in self.banned and isinstance(v, str)}, **items}

@@ -5349,7 +5349,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get sectionsShowStats => 'Näita statistikat üleval';
 
   @override
-  String get moduleReading => 'Lugemisstuudio';
+  String get moduleReading => 'Lugemisharjutus';
 
   @override
   String get readingEmpty => 'Kleebi tekst või impordi fail, et harjutada lugemist ja kuulamist.';

@@ -5355,7 +5355,7 @@ class AppLocalizationsMn extends AppLocalizations {
   String get sectionsShowStats => 'Статистикийг дээр харуулах';
 
   @override
-  String get moduleReading => 'Унших студи';
+  String get moduleReading => 'Унших дасгал';
 
   @override
   String get readingEmpty =>

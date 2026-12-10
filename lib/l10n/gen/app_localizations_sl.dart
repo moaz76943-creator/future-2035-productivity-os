@@ -5476,7 +5476,7 @@ class AppLocalizationsSl extends AppLocalizations {
   String get sectionsShowStats => 'Pokaži statistiko na vrhu';
 
   @override
-  String get moduleReading => 'Bralni studio';
+  String get moduleReading => 'Vaje branja';
 
   @override
   String get readingEmpty =>

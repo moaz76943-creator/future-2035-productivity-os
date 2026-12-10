@@ -5347,7 +5347,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get sectionsShowStats => 'Visa statistik högst upp';
 
   @override
-  String get moduleReading => 'Lässtudio';
+  String get moduleReading => 'Läsövning';
 
   @override
   String get readingEmpty =>

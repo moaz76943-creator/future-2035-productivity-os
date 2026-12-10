@@ -7360,7 +7360,7 @@ abstract class AppLocalizations {
   /// FAQ answer
   ///
   /// In en, this message translates to:
-  /// **'Open Reading Studio, add a text or a file and read it your way. Tap a sentence to hear it and save it as a flashcard. Quiet nature sounds can play while you read.'**
+  /// **'Open Reading practice, add a text or a file and read it your way. Tap a sentence to hear it and save it as a flashcard. Quiet nature sounds can play while you read.'**
   String get faqReadingA;
 
   /// FAQ question
@@ -9154,7 +9154,7 @@ abstract class AppLocalizations {
   /// Name of the reading and listening practice module (tile, page title)
   ///
   /// In en, this message translates to:
-  /// **'Reading studio'**
+  /// **'Reading practice'**
   String get moduleReading;
 
   /// Empty state of the reading library

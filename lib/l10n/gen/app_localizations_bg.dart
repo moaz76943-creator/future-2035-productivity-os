@@ -5366,7 +5366,7 @@ class AppLocalizationsBg extends AppLocalizations {
   String get sectionsShowStats => 'Покажи статистиката отгоре';
 
   @override
-  String get moduleReading => 'Студио за четене';
+  String get moduleReading => 'Упражнение по четене';
 
   @override
   String get readingEmpty =>

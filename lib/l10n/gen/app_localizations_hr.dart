@@ -5422,7 +5422,7 @@ class AppLocalizationsHr extends AppLocalizations {
   String get sectionsShowStats => 'Prikaži statistiku na vrhu';
 
   @override
-  String get moduleReading => 'Studio za čitanje';
+  String get moduleReading => 'Vježba čitanja';
 
   @override
   String get readingEmpty => 'Zalijepite tekst ili uvezite datoteku za vježbu čitanja i slušanja.';

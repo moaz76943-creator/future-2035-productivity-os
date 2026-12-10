@@ -5430,7 +5430,7 @@ class AppLocalizationsLt extends AppLocalizations {
   String get sectionsShowStats => 'Rodyti statistiką viršuje';
 
   @override
-  String get moduleReading => 'Skaitymo studija';
+  String get moduleReading => 'Skaitymo pratybos';
 
   @override
   String get readingEmpty =>

@@ -4297,7 +4297,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get faqReadingQ => 'How do I read my own texts?';
 
   @override
-  String get faqReadingA => 'Open Reading Studio, add a text or a file and read it your way. Tap a sentence to hear it and save it as a flashcard. Quiet nature sounds can play while you read.';
+  String get faqReadingA => 'Open Reading practice, add a text or a file and read it your way. Tap a sentence to hear it and save it as a flashcard. Quiet nature sounds can play while you read.';
 
   @override
   String get faqCalendarQ => 'Can the calendar show Hijri dates?';
@@ -5336,7 +5336,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sectionsShowStats => 'Show statistics on top';
 
   @override
-  String get moduleReading => 'Reading studio';
+  String get moduleReading => 'Reading practice';
 
   @override
   String get readingEmpty => 'Paste a text or import a file to practise reading and listening.';

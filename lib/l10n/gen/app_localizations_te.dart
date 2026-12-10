@@ -5351,7 +5351,7 @@ class AppLocalizationsTe extends AppLocalizations {
   String get sectionsShowStats => 'పైన గణాంకాలు చూపించు';
 
   @override
-  String get moduleReading => 'చదివే స్టూడియో';
+  String get moduleReading => 'చదువు సాధన';
 
   @override
   String get readingEmpty =>

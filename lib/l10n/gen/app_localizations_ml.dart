@@ -5360,7 +5360,7 @@ class AppLocalizationsMl extends AppLocalizations {
   String get sectionsShowStats => 'മുകളിൽ കണക്കുകൾ കാണിക്കുക';
 
   @override
-  String get moduleReading => 'വായനാ സ്റ്റുഡിയോ';
+  String get moduleReading => 'വായനാ പരിശീലനം';
 
   @override
   String get readingEmpty =>

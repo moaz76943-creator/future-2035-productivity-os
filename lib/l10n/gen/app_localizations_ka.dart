@@ -5350,7 +5350,7 @@ class AppLocalizationsKa extends AppLocalizations {
   String get sectionsShowStats => 'სტატისტიკის ზემოთ ჩვენება';
 
   @override
-  String get moduleReading => 'კითხვის სტუდია';
+  String get moduleReading => 'კითხვის პრაქტიკა';
 
   @override
   String get readingEmpty => 'ჩასვით ტექსტი ან შემოიტანეთ ფაილი კითხვისა და მოსმენის სავარჯიშოდ.';

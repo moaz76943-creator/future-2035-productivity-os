@@ -5338,7 +5338,7 @@ class AppLocalizationsUr extends AppLocalizations {
   String get sectionsShowStats => 'اوپر اعداد و شمار دکھائیں';
 
   @override
-  String get moduleReading => 'ریڈنگ اسٹوڈیو';
+  String get moduleReading => 'مطالعے کی مشق';
 
   @override
   String get readingEmpty => 'پڑھنے اور سننے کی مشق کے لیے متن چسپاں کریں یا فائل درآمد کریں۔';

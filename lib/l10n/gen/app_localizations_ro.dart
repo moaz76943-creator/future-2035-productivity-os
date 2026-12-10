@@ -5431,7 +5431,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get sectionsShowStats => 'Afișează statisticile sus';
 
   @override
-  String get moduleReading => 'Studio de citit';
+  String get moduleReading => 'Exercițiu de citit';
 
   @override
   String get readingEmpty =>

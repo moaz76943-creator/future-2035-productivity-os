@@ -5477,7 +5477,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get sectionsShowStats => 'Показывать статистику сверху';
 
   @override
-  String get moduleReading => 'Студия чтения';
+  String get moduleReading => 'Практика чтения';
 
   @override
   String get readingEmpty =>

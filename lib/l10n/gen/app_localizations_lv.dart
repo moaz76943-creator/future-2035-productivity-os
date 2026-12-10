@@ -5408,7 +5408,7 @@ class AppLocalizationsLv extends AppLocalizations {
   String get sectionsShowStats => 'Rādīt statistiku augšā';
 
   @override
-  String get moduleReading => 'Lasīšanas studija';
+  String get moduleReading => 'Lasīšanas vingrinājumi';
 
   @override
   String get readingEmpty =>

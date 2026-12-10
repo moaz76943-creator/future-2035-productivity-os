@@ -5424,7 +5424,7 @@ class AppLocalizationsSk extends AppLocalizations {
   String get sectionsShowStats => 'Zobraziť štatistiky hore';
 
   @override
-  String get moduleReading => 'Čitateľské štúdio';
+  String get moduleReading => 'Cvičenie čítania';
 
   @override
   String get readingEmpty => 'Vložte text alebo importujte súbor a trénujte čítanie a počúvanie.';

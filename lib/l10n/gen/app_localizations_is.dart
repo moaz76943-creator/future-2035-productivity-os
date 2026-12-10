@@ -5361,7 +5361,7 @@ class AppLocalizationsIs extends AppLocalizations {
   String get sectionsShowStats => 'Sýna tölfræði efst';
 
   @override
-  String get moduleReading => 'Lestrarstofa';
+  String get moduleReading => 'Lestrarþjálfun';
 
   @override
   String get readingEmpty => 'Límdu inn texta eða fluttu inn skrá til að æfa lestur og hlustun.';

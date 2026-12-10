@@ -54,6 +54,34 @@ class _MixedPacks implements WordPackSource {
   }
 }
 
+/// Words plus (optionally) phrases, like a real pack: English carries the phrase texts too.
+class _WithPhrases implements WordPackSource {
+  _WithPhrases({required this.phrases});
+  final bool phrases;
+
+  @override
+  Future<WordPack> load(String code) async {
+    final en = code == 'en';
+    if (!en && code != 'de') return const WordPack(names: {}, items: {});
+    const ids = ['sofa', 'lamp', 'table', 'chair', 'rug'];
+    const pids = ['see_you_soon', 'see_you_later', 'good_night', 'take_care', 'have_a_nice_day'];
+    final words = en
+        ? ['sofa', 'lamp', 'table', 'chair', 'rug']
+        : ['das Sofa', 'die Lampe', 'der Tisch', 'der Stuhl', 'der Teppich'];
+    final says = en
+        ? ['See you soon', 'See you later', 'Good night', 'Take care', 'Have a nice day']
+        : ['Bis bald', 'Bis später', 'Gute Nacht', 'Pass auf dich auf', 'Schönen Tag noch'];
+    return WordPack(
+      names: {'home': en ? 'Home' : 'Zuhause', 'home.living': 'Living room'},
+      items: {
+        for (var i = 0; i < 5; i++) 'home.living.${ids[i]}': words[i],
+        if (phrases)
+          for (var i = 0; i < 5; i++) 'phrases.hello_bye.${pids[i]}': says[i],
+      },
+    );
+  }
+}
+
 void main() {
   test('pack file parses; bad values are ignored; codes map from tags', () {
     final p = WordPack.parse('{"names":{"a":"A","a.b":"B"},"items":{"a.b.x":"x","a.b.y":3}}');
@@ -217,6 +245,53 @@ void main() {
       find.descendant(of: find.byKey(const Key('pairMine')), matching: find.text('Deutsch')),
       findsOneWidget,
     );
+    await closeEnv(tester, env);
+  });
+
+  testWidgets('phrases come in the same download, and a second download tops up the same deck', (
+    tester,
+  ) async {
+    final env = TestEnv();
+    await pumpScreen(
+      tester,
+      const Scaffold(body: WordPacksSheet()),
+      env: env,
+      overrides: [wordPackSourceProvider.overrideWithValue(_WithPhrases(phrases: false))],
+    );
+    await settle(tester);
+    await tester.tap(find.byKey(const Key('wordPacksLanguage')));
+    await settle(tester);
+    await tester.tap(find.text('Deutsch').last);
+    await settle(tester);
+    await tester.tap(find.byKey(const Key('wordPacksAddAll')));
+    await settle(tester);
+    var repo = FlashcardsRepository(env.db, env.clock);
+    var decks = await tester.runAsync(() => repo.watchDecks().first);
+    expect(decks!.length, 1);
+    expect((await tester.runAsync(() => repo.practiceCards(decks!.single.id)))!.length, 5);
+
+    // The pack now also carries phrases: downloading again adds them to the SAME deck.
+    await tester.pumpWidget(const SizedBox());
+    await pumpScreen(
+      tester,
+      const Scaffold(body: WordPacksSheet()),
+      env: env,
+      overrides: [wordPackSourceProvider.overrideWithValue(_WithPhrases(phrases: true))],
+    );
+    await settle(tester);
+    await tester.tap(find.byKey(const Key('wordPacksLanguage')));
+    await settle(tester);
+    await tester.tap(find.text('Deutsch').last);
+    await settle(tester);
+    await tester.tap(find.byKey(const Key('wordPacksAddAll')));
+    await settle(tester);
+    repo = FlashcardsRepository(env.db, env.clock);
+    decks = await tester.runAsync(() => repo.watchDecks().first);
+    expect(decks!.length, 1);
+    final cards = await tester.runAsync(() => repo.practiceCards(decks!.single.id));
+    expect(cards!.length, 10);
+    expect(cards.map((c) => c.front), contains('Bis bald'));
+    expect(cards.firstWhere((c) => c.front == 'Bis bald').back, 'See you soon');
     await closeEnv(tester, env);
   });
 }

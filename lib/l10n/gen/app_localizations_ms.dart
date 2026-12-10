@@ -5251,7 +5251,7 @@ class AppLocalizationsMs extends AppLocalizations {
   String get sectionsShowStats => 'Papar statistik di atas';
 
   @override
-  String get moduleReading => 'Studio Bacaan';
+  String get moduleReading => 'Latihan membaca';
 
   @override
   String get readingEmpty => 'Tampal teks atau import fail untuk melatih bacaan dan pendengaran.';

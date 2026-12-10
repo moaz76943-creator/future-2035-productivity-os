@@ -5339,7 +5339,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get sectionsShowStats => 'İstatistikleri üstte göster';
 
   @override
-  String get moduleReading => 'Okuma Stüdyosu';
+  String get moduleReading => 'Okuma alıştırması';
 
   @override
   String get readingEmpty =>

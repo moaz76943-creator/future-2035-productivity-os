@@ -5444,7 +5444,7 @@ class AppLocalizationsPl extends AppLocalizations {
   String get sectionsShowStats => 'Pokaż statystyki u góry';
 
   @override
-  String get moduleReading => 'Studio czytania';
+  String get moduleReading => 'Ćwiczenie czytania';
 
   @override
   String get readingEmpty => 'Wklej tekst lub zaimportuj plik, aby ćwiczyć czytanie i słuchanie.';

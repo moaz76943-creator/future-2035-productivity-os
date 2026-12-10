@@ -5382,7 +5382,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get sectionsShowStats => 'Mostrar estatísticas no topo';
 
   @override
-  String get moduleReading => 'Estúdio de leitura';
+  String get moduleReading => 'Prática de leitura';
 
   @override
   String get readingEmpty => 'Cole um texto ou importe um arquivo para praticar leitura e escuta.';

@@ -5111,7 +5111,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get sectionsShowStats => '상단에 통계 표시';
 
   @override
-  String get moduleReading => '읽기 스튜디오';
+  String get moduleReading => '읽기 연습';
 
   @override
   String get readingEmpty => '텍스트를 붙여넣거나 파일을 가져와 읽기와 듣기를 연습하세요.';

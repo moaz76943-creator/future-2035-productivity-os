@@ -5354,7 +5354,7 @@ class AppLocalizationsSq extends AppLocalizations {
   String get sectionsShowStats => 'Shfaq statistikat sipër';
 
   @override
-  String get moduleReading => 'Studio leximi';
+  String get moduleReading => 'Praktikë leximi';
 
   @override
   String get readingEmpty =>

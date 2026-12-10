@@ -239,7 +239,7 @@
    204 lib/features/flashcards/presentation/deck_stats_screen.dart  [DeckStatsScreen,_Body]
    168 lib/features/flashcards/presentation/deck_tile_actions.dart
     91 lib/features/flashcards/presentation/decks_screen/deck_header.dart  [_DecksHeader,_NewDeckButton]
-   276 lib/features/flashcards/presentation/decks_screen/deck_sections.dart  [_EmptyDecks,_DueBanner,_DailyRoundCard]
+   299 lib/features/flashcards/presentation/decks_screen/deck_sections.dart  [_EmptyDecks,_DueBanner,_DailyRoundCard]
    183 lib/features/flashcards/presentation/decks_screen/deck_tiles.dart  [_DeckTile,_DeckPicture,_DeckRing]
    112 lib/features/flashcards/presentation/decks_screen.dart  [DecksScreen]
     38 lib/features/flashcards/presentation/game_meta.dart
@@ -281,7 +281,7 @@
    225 lib/features/flashcards/presentation/widgets/study_summary.dart  [TodayStudyCard,_WeekSheet,_Line]
    112 lib/features/flashcards/presentation/widgets/word_pack_level_bar.dart  [WordPackLevelBar]
     45 lib/features/flashcards/presentation/widgets/word_pack_topics.dart
-    79 lib/features/flashcards/presentation/widgets/word_packs_sheet/packs_add.dart  [_PacksAdd]
+    92 lib/features/flashcards/presentation/widgets/word_packs_sheet/packs_add.dart  [_PacksAdd]
    191 lib/features/flashcards/presentation/widgets/word_packs_sheet/packs_body.dart  [_PackPlan,_PacksBody]
    306 lib/features/flashcards/presentation/widgets/word_packs_sheet.dart  [WordPacksSheet,_WordPacksSheetState]
     48 lib/features/flashcards/sections/pack_regroup.dart  [WordPackRegroup]

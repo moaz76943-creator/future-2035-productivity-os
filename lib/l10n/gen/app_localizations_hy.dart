@@ -5360,7 +5360,7 @@ class AppLocalizationsHy extends AppLocalizations {
   String get sectionsShowStats => 'Ցույց տալ վիճակագրությունը վերևում';
 
   @override
-  String get moduleReading => 'Ընթերցանության ստուդիա';
+  String get moduleReading => 'Ընթերցանության վարժանք';
 
   @override
   String get readingEmpty =>
