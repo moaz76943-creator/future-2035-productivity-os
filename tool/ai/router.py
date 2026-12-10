@@ -116,6 +116,8 @@ class Router:
         self.providers = [p for p in cfg['providers'] if not only or p['name'] in only]
         self.scores = cfg.get('scores', {})
         self.allow_paid = allow_paid
+        # Weak models never write or review vocabulary: they make errors that cost more to find than they save.
+        self.min_score = float(os.environ.get('DF_MIN_SCORE', '70'))
         self.log = log
         self.dead = set()      # (provider, key, model): gone for this run
         self.strikes = {}      # (provider, model) -> timeouts/server errors
@@ -202,6 +204,8 @@ class Router:
                 if avoid_m and _base(m) == _base(avoid_m):
                     continue  # the critic must be a different model, not the same one elsewhere
                 # Smartest first; a recently failing model drops 15 points, not to the bottom.
+                if self._score(p, m) < self.min_score:
+                    continue
                 rank = self._score(p, m) - (15 if self._recent_bad(p, m) else 0)
                 rows.append((-rank, i, j, p, m))
         now = time.time()

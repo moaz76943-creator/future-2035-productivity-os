@@ -149,6 +149,16 @@ class Agent:
     def save_pack(self, code, pack):
         save(self.pack_path(code), pack)
 
+    def ledger(self, code, key, drafter, critic, kept, asked, dropped):
+        """One JSON line per accepted batch (who wrote it, who reviewed it, every word), so a person can
+        verify the work: python3 tool/ai/packs/ledger_check.py <content>/packs/ledger"""
+        d = os.path.join(self.root, 'packs', 'ledger')
+        os.makedirs(d, exist_ok=True)
+        row = {'t': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'lang': code, 'section': key,
+               'drafter': drafter, 'critic': critic, 'asked': asked, 'dropped': dropped, 'words': kept}
+        with open(os.path.join(d, time.strftime('%Y-%m-%d', time.gmtime()) + f'-s{self.shard}.jsonl'), 'a', encoding='utf-8') as f:
+            f.write(json.dumps(row, ensure_ascii=False) + '\n')
+
     def time_left(self):
         return time.time() < self.stop_at
 
@@ -286,6 +296,8 @@ class Agent:
             levels.tag_pack(pack, code)
             save(path, pack)
             self.log(f'- {code} {key}: +{len(kept)} of {len(todo)} (critic dropped {len(draft) - len(kept)})')
+            if key != 'names' and kept:
+                self.ledger(code, key, label, getattr(self, 'last_critic', ''), kept, len(todo), len(draft) - len(kept))
         if len(pack['items']) >= cap['max_items']:
             self.recheck(code, review, pack, path)
 
