@@ -313,6 +313,11 @@
    "en": "electric oven",
    "note": ""
   },
+  "electric_shaver": {
+   "emoji": "🪒",
+   "en": "electric shaver",
+   "note": "battery-powered razor for removing facial hair"
+  },
   "espresso_machine": {
    "emoji": "☕",
    "en": "espresso machine",
@@ -402,6 +407,11 @@
    "emoji": "",
    "en": "induction cooker",
    "note": ""
+  },
+  "inkjet_printer": {
+   "emoji": "🖨️",
+   "en": "inkjet printer",
+   "note": "printer that sprays tiny drops of ink onto paper"
   },
   "iron": {
    "ar": "مكواة",
@@ -517,6 +527,11 @@
    "en": "pressure cooker",
    "note": "cooks food quickly under high pressure"
   },
+  "pressure_washer": {
+   "emoji": "💦",
+   "en": "pressure washer",
+   "note": "machine that cleans outdoor surfaces with a strong jet of wa"
+  },
   "projector": {
    "emoji": "📽️",
    "en": "projector",
@@ -555,6 +570,11 @@
    "en": "slow cooker",
    "note": "cooks food at low temperature over many hours"
   },
+  "smart_lock": {
+   "emoji": "🔐",
+   "en": "smart lock",
+   "note": "electronic lock opened with a phone, code, or fingerprint"
+  },
   "smart_toilet": {
    "emoji": "🚽",
    "en": "smart toilet",
@@ -580,6 +600,11 @@
    "emoji": "💨",
    "en": "steam cleaner",
    "note": "machine that cleans surfaces with hot steam"
+  },
+  "steam_mop": {
+   "emoji": "💨",
+   "en": "steam mop",
+   "note": "floor cleaning tool that uses hot steam on hard floors"
   },
   "stove": {
    "ar": "موقد",
@@ -1057,6 +1082,11 @@
    "en": "shower hose",
    "note": "flexible tube carrying water to a handheld shower"
   },
+  "shower_niche": {
+   "emoji": "🚿",
+   "en": "shower niche",
+   "note": "recessed shelf in the shower wall for bottles"
+  },
   "shower_squeegee": {
    "emoji": "🧽",
    "en": "shower squeegee",
@@ -1066,6 +1096,11 @@
    "emoji": "🪑",
    "en": "shower stool",
    "note": "water-resistant seat for showering"
+  },
+  "smart_toilet": {
+   "emoji": "🚽",
+   "en": "smart toilet",
+   "note": "toilet with built-in washing and warming features"
   },
   "soap": {
    "ar": "صابون",
