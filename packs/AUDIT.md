@@ -14,8 +14,8 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | tn | 828 | 5 | 13 | home.living.armchair: repeated word (degenerate text) |
 | ko | 6519 | 0 | 498 | home.appliances.light_bulb: duplicate of home.appliances.ko_0138 |
 | sw | 4263 | 0 | 481 | home.appliances.sw_0170_a1: duplicate of home.appliances.freezer |
-| fa | 8167 | 0 | 403 | home.appliances.fa_0059: duplicate of home.appliances.air_conditioner |
-| ro | 9550 | 0 | 361 | home.appliances.ro_0053: duplicate of home.appliances.dishwasher |
+| fa | 8202 | 0 | 403 | home.appliances.fa_0059: duplicate of home.appliances.air_conditioner |
+| ro | 9534 | 0 | 361 | home.appliances.ro_0053: duplicate of home.appliances.dishwasher |
 | haw | 796 | 3 | 20 | home.appliances.iron: repeated word (degenerate text) |
 | qu | 825 | 2 | 45 | world.nature_weather.forest: repeated word (degenerate text) |
 | lg | 792 | 2 | 31 | study.polite_phrases.thank_you_very_much: repeated word (degenerate text) |
@@ -73,7 +73,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | my | 1073 | 1 | 3 | pron: written pronunciation is not allowed |
 | th | 7039 | 0 | 103 | home.appliances.th_0049_a1: duplicate of home.appliances.television |
 | ti | 784 | 1 | 3 | pron: written pronunciation is not allowed |
-| en | 5711 | 1 | 2 | home.appliances.three_d_printer: digits |
+| en | 5729 | 1 | 2 | home.appliances.three_d_printer: digits |
 | eo | 732 | 1 | 2 | pron: written pronunciation is not allowed |
 | ja | 6046 | 0 | 40 | home.appliances.ja_0050: duplicate of home.appliances.fan |
 | af | 3496 | 0 | 20 | advanced_topics.society_and_tech.af_1: longer than 48 characters |
@@ -86,8 +86,8 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | ky | 3173 | 0 | 14 | home.appliances.food_processor: duplicate of home.appliances.blender |
 | hu | 4789 | 0 | 13 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | ta | 3344 | 0 | 13 | home.bedroom.bedspread: duplicate of home.bedroom.bedsheet |
-| bg | 8435 | 0 | 11 | advanced_topics.society_and_tech.bg_1: longer than 48 characters |
-| ru | 10446 | 0 | 11 | v_ru_02678: longer than 48 characters |
+| bg | 8430 | 0 | 11 | advanced_topics.society_and_tech.bg_1: longer than 48 characters |
+| ru | 10447 | 0 | 11 | v_ru_02678: longer than 48 characters |
 | uk | 5449 | 0 | 11 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
 | eu | 3320 | 0 | 10 | home.bedroom.quilt: duplicate of home.bedroom.blanket |
 | uz | 3445 | 0 | 10 | home.appliances.refrigerator: duplicate of home.appliances.freezer |
@@ -120,7 +120,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | da | 4848 | 0 | 2 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | kn | 3321 | 0 | 2 | life.family_traits.polite: duplicate of life.family_traits.humble |
 | ne | 3333 | 0 | 2 | study.polite_phrases.could_you_help_me: punctuation at the edge |
-| pl | 10010 | 0 | 2 | v_pl_04300: longer than 48 characters |
+| pl | 10003 | 0 | 2 | v_pl_04300: longer than 48 characters |
 | sk | 4747 | 0 | 2 | life.family_traits.wise: duplicate of life.family_traits.smart |
 | sr | 5763 | 0 | 2 | life.body_health.hand: duplicate of life.body_health.arm |
-| cs | 7722 | 0 | 1 | life.clothing.shoes: duplicate of life.clothing.boots |
+| cs | 7717 | 0 | 1 | life.clothing.shoes: duplicate of life.clothing.boots |

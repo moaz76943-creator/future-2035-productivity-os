@@ -426,6 +426,11 @@
    "en": "kitchen scale",
    "note": "device for weighing food in grams or ounces"
   },
+  "laser_printer": {
+   "emoji": "🖨️",
+   "en": "laser printer",
+   "note": "printer for sharp text and documents"
+  },
   "lawn_mower": {
    "emoji": "🌱",
    "en": "lawn mower",
@@ -550,6 +555,11 @@
    "en": "slow cooker",
    "note": "cooks food at low temperature over many hours"
   },
+  "smart_toilet": {
+   "emoji": "🚽",
+   "en": "smart toilet",
+   "note": "toilet with heated seat and automatic washing"
+  },
   "socket": {
    "ar": "مقبس كهرباء",
    "emoji": "",
@@ -616,6 +626,11 @@
    "en": "vacuum sealer",
    "note": "device that removes air from bags to seal food"
   },
+  "video_doorbell": {
+   "emoji": "🔔",
+   "en": "video doorbell",
+   "note": "doorbell with camera showing visitors"
+  },
   "voltage_stabilizer": {
    "ar": "منظم جهد",
    "emoji": "",
@@ -657,6 +672,11 @@
   }
  },
  "home.bathroom": {
+  "adhesive_bandage": {
+   "emoji": "🩹",
+   "en": "adhesive bandage",
+   "note": "sticky strip used to cover a small cut"
+  },
   "anti_fog_mirror": {
    "emoji": "",
    "en": "anti-fog mirror",
@@ -673,6 +693,16 @@
    "emoji": "",
    "en": "bath mug",
    "note": ""
+  },
+  "bath_plug": {
+   "emoji": "🫧",
+   "en": "bath plug",
+   "note": "stopper that seals the drain to fill a bathtub"
+  },
+  "bath_salts": {
+   "emoji": "🧂",
+   "en": "bath salts",
+   "note": "scented salts dissolved in bath water"
   },
   "bath_soap": {
    "ar": "صابون استحمام",
@@ -735,6 +765,11 @@
    "en": "bidet spray",
    "note": "hand-held nozzle for personal cleansing"
   },
+  "body_lotion": {
+   "emoji": "🧴",
+   "en": "body lotion",
+   "note": "moisturizing liquid applied to the skin"
+  },
   "body_wash": {
    "emoji": "🧴",
    "en": "body wash",
@@ -795,6 +830,11 @@
    "en": "drain cover",
    "note": "grate preventing debris from entering pipes"
   },
+  "drain_snake": {
+   "emoji": "🔧",
+   "en": "drain snake",
+   "note": "long flexible tool for clearing blocked pipes"
+  },
   "dual_flush_button": {
    "emoji": "",
    "en": "dual flush button",
@@ -825,6 +865,11 @@
    "emoji": "",
    "en": "floor tile",
    "note": "hard-wearing ceramic or stone covering bathroom floor"
+  },
+  "frosted_glass": {
+   "emoji": "🪟",
+   "en": "frosted glass",
+   "note": "matte glass that provides privacy while letting in light"
   },
   "glass_cleaner": {
    "emoji": "🧴",
@@ -927,10 +972,25 @@
    "en": "non-slip mat",
    "note": "textured mat reducing fall risk on wet surfaces"
   },
+  "pedal_bin": {
+   "emoji": "🗑️",
+   "en": "pedal bin",
+   "note": "small bin with a lid opened by a foot pedal"
+  },
   "plunger": {
    "emoji": "",
    "en": "plunger",
    "note": "rubber cup on handle clearing toilet or sink clogs"
+  },
+  "pop_up_drain": {
+   "emoji": "💧",
+   "en": "pop-up drain",
+   "note": "sink drain that opens and closes with a lift mechanism"
+  },
+  "pumice_stone": {
+   "emoji": "🪨",
+   "en": "pumice stone",
+   "note": "rough natural stone for smoothing hard skin"
   },
   "rainfall_showerhead": {
    "emoji": "🚿",
@@ -981,11 +1041,26 @@
    "en": "shower curtain",
    "note": ""
   },
+  "shower_enclosure": {
+   "emoji": "🚿",
+   "en": "shower enclosure",
+   "note": "glass panels that enclose a shower area"
+  },
   "shower_head": {
    "ar": "رأس الدش",
    "emoji": "",
    "en": "shower head",
    "note": ""
+  },
+  "shower_hose": {
+   "emoji": "🚿",
+   "en": "shower hose",
+   "note": "flexible tube carrying water to a handheld shower"
+  },
+  "shower_squeegee": {
+   "emoji": "🧽",
+   "en": "shower squeegee",
+   "note": "tool for wiping water from shower glass"
   },
   "shower_stool": {
    "emoji": "🪑",
@@ -1072,6 +1147,16 @@
    "en": "towel warmer",
    "note": "freestanding or wall rack heating towels"
   },
+  "underfloor_heating": {
+   "emoji": "🔥",
+   "en": "underfloor heating",
+   "note": "heating system installed beneath the bathroom floor"
+  },
+  "vanity_light": {
+   "emoji": "💡",
+   "en": "vanity light",
+   "note": "light fixture placed above or beside a mirror"
+  },
   "vanity_unit": {
    "emoji": "",
    "en": "vanity unit",
@@ -1087,6 +1172,11 @@
    "emoji": "",
    "en": "washbasin",
    "note": ""
+  },
+  "water_flosser": {
+   "emoji": "💦",
+   "en": "water flosser",
+   "note": "device that sprays pressurized water between teeth"
   }
  },
  "home.bedding_laundry": {
