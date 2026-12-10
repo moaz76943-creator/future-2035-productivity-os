@@ -1,418 +1,1182 @@
 {
-  "version": 1,
-  "flexible_policy": "هذا الملف مرجع إرشادي منظم ومرن للوكلاء: يُحدّث ويُوسّع عند الحاجة بناءً على تحقق لغوي موثق، ويمنع التوسع العشوائي أو الحشو غير المفيد أو تجاهل خصائص اللغات.",
-  "anti_inflation_principle": "مضاعفة الكلمات ليست ترجمة حرفية مكررة أو حشواً؛ بل توسع مدروس ومفحوص يحترم سلم الأولويات من الأكثر أهمية إلى الأقل أهمية، ويراعي سعة كل لغة وخصوصيتها.",
-  "priority_ladder": [
-    {
-      "tier": 1,
-      "name": "core_survival_and_daily_high_frequency",
-      "ar_label": "المستوى 1 (الأكثر أهمية): الأساسيات اليومية والضرورات المباشرة",
-      "topics": [
-        "basics.greetings",
-        "basics.courtesy",
-        "basics.questions",
-        "basics.pronouns_and_connectors",
-        "basics.numbers_and_time",
-        "home.food_and_drink",
-        "home.appliances",
-        "health.body_and_wellbeing"
-      ],
-      "target_share": 0.35
-    },
-    {
-      "tier": 2,
-      "name": "everyday_life_home_and_social",
-      "ar_label": "المستوى 2 (مهم جداً): الحياة اليومية والمنزل والتنقل والتواصل",
-      "topics": [
-        "home.colors",
-        "home.rooms_and_furniture",
-        "home.clothing",
-        "life.shopping_and_money",
-        "life.transport_and_directions",
-        "life.family_and_people",
-        "life.weather_and_nature"
-      ],
-      "target_share": 0.3
-    },
-    {
-      "tier": 3,
-      "name": "study_work_and_practical_contexts",
-      "ar_label": "المستوى 3 (متوسط/تطبيقي): الدراسة والعمل والسفر والخدمات",
-      "topics": [
-        "study.core_verbs",
-        "study.school_and_learning",
-        "work.office_and_professions",
-        "travel.hotel_and_airport",
-        "life.emotions_and_traits"
-      ],
-      "target_share": 0.2
-    },
-    {
-      "tier": 4,
-      "name": "domain_expansion_and_nuanced_vocabulary",
-      "ar_label": "المستوى 4 (الأقل أولوية / توسع تدريجي): المجالات المتخصصة والتفاصيل الدقيقة",
-      "topics": [
-        "world.countries_and_places",
-        "work.technology_and_tools",
-        "life.hobbies_and_sports",
-        "study.abstract_and_academic"
-      ],
-      "target_share": 0.15
-    }
-  ],
-  "languages": {
-    "de": {
-      "name": "German",
-      "native_name": "Deutsch",
-      "script": "Latin + Umlauts/Eszett (ä, ö, ü, ß)",
-      "expansion_capacity": "medium_high",
-      "max_recommended_expansion_factor": 2.0,
-      "rules": [
-        "كل اسم ألماني له جنس نحوي (Genus): مذكر (der)، مؤنث (die)، محايد (das)، والجمع في حالة الرفع (die).",
-        "توثيق أداة الجنس (der / die / das) بوضوح في بيانات/مرجع الكلمة الاسمية دون تلويث الكلمة المجردة إذا كانت المقارنة أو البحث يعتمد على الكلمة نفسها.",
-        "مراعاة كتابة الأسماء الألمانية بحرف أول كبير (Substantive großgeschrieben) بدقة.",
-        "مراعاة الحرف ß والـ Umlauts (ä, ö, ü) وعدم استبدالها عشوائياً إلا عند الضرورة المعجمية الموثقة.",
-        "عدم إجبار الأفعال أو الصفات أو حروف الجر على أداة جنس اسمية؛ الجنس النحوي يخص الأسماء فقط.",
-        "توثيق أداة الجنس (der / die / das) بوضوح في الحقول المخصصة للأسماء الألمانية مع الحفاظ على الكلمة واضحة ومطابقة لقواعد الكتابة الألمانية (بدء الأسماء بحرف كبير واحترام ä, ö, ü, ß).",
-        "عدم إجبار الأفعال أو الصفات أو الظروف على أداة تعريف اسمية."
-      ],
-      "gender_markers": {
-        "masculine": "der",
-        "feminine": "die",
-        "neuter": "das",
-        "plural": "die"
-      }
-    },
-    "en": {
-      "name": "English",
-      "native_name": "English",
-      "script": "Latin",
-      "expansion_capacity": "high",
-      "max_recommended_expansion_factor": 2.5,
-      "rules": [
-        "تمييز الأسماء القابلة للعد وغير القابلة للعد عند التوسع في الأمثلة أو السياقات.",
-        "توضيح الفروق بين المعاني الشائعة وتجنب الترجمات الحرفية غير الطبيعية.",
-        "توحيد الإملاء (مثل US/UK) بوضوح وعدم خلط صيغ مختصرة عامية في المستويات الأساسية."
-      ]
-    },
-    "es": {
-      "name": "Spanish",
-      "native_name": "Español",
-      "script": "Latin + diacritics (ñ, á, é, í, ó, ú, ü)",
-      "expansion_capacity": "high",
-      "max_recommended_expansion_factor": 2.2,
-      "rules": [
-        "مراعاة التذكير والتأنيث (el / la، los / las) في الأسماء والصفات المرتبطة بها.",
-        "الحفاظ على علامات التشكيل (tildes) و ñ بدقة لأنها تغيّر المعنى أو النطق.",
-        "تجنب التعابير الإقليمية الضيقة جداً في المستويات 1 و2 وتفضيل الفصيح الواضح المفهوم."
-      ]
-    },
-    "fr": {
-      "name": "French",
-      "native_name": "Français",
-      "script": "Latin + diacritics (é, è, ê, à, ç, etc.)",
-      "expansion_capacity": "medium_high",
-      "max_recommended_expansion_factor": 2.0,
-      "rules": [
-        "مراعاة الجنس النحوي للأسماء (le / la / l' / les) بدقة.",
-        "الحفاظ على علامات التشكيل والهمزات والـ cédille (ç) دون إسقاطها.",
-        "تجنب التوسع المفرط في الصيغ الأدبية النادرة قبل استكمال المستويات الأساسية."
-      ]
-    },
-    "it": {
-      "name": "Italian",
-      "native_name": "Italiano",
-      "script": "Latin",
-      "expansion_capacity": "medium_high",
-      "max_recommended_expansion_factor": 2.0,
-      "rules": [
-        "مراعاة الجنس والعدد للأسماء والصفات (il/lo/l'/la، i/gli/le).",
-        "الحفاظ على النبر الكتابي (accenti) في نهايات الكلمات عند الحاجة."
-      ]
-    },
-    "pt-BR": {
-      "name": "Portuguese (Brazil)",
-      "native_name": "Português (Brasil)",
-      "script": "Latin + diacritics (ã, õ, ç, é, ê, ó, ô, á)",
-      "expansion_capacity": "medium_high",
-      "max_recommended_expansion_factor": 2.0,
-      "rules": [
-        "اعتماد الصياغة البرازيلية الطبيعية (pt-BR) في المفردات والاستخدام اليومي.",
-        "مراعاة الجنس النحوي (o / a) وعلامات التشكيل (ç, ã, õ)."
-      ]
-    },
-    "nl": {
-      "name": "Dutch",
-      "native_name": "Nederlands",
-      "script": "Latin",
-      "expansion_capacity": "medium",
-      "max_recommended_expansion_factor": 1.8,
-      "rules": [
-        "مراعاة أداتي التعريف (de) للمذكر/المؤنث/الجمع و(het) للمحايد بدقة، لأنها من أكثر نقاط التعلم حساسية في الهولندية.",
-        "مراعاة قواعد تضاعف أو حذف أحرف العلة عند صياغة الجمع أو المشتقات."
-      ]
-    },
-    "ar": {
-      "name": "Arabic",
-      "native_name": "العربية",
-      "script": "Arabic",
-      "expansion_capacity": "high",
-      "max_recommended_expansion_factor": 2.2,
-      "rules": [
-        "استخدام صياغة عربية فصيحة واضحة ومباشرة ومفهومة عبر الدول العربية.",
-        "تجنب إقحام نطق صوتي مكتوب بحروف عربية تحت الترجمة أو الكلمات.",
-        "مراعاة التذكير والتأنيث والمفرد والجمع بدقة دون حشو لفظي."
-      ]
-    },
-    "hi": {
-      "name": "Hindi",
-      "native_name": "हिन्दी",
-      "script": "Devanagari",
-      "expansion_capacity": "high",
-      "max_recommended_expansion_factor": 2.2,
-      "rules": [
-        "اللغة الهندية لغة محورية ذات أولوية أولى في التطوير: تُعالَج أولاً في كل جولة، وتُربط بكل اللغات عبر مفاتيح المفاهيم المشتركة وعبر حقل الربط gloss.hi في حزم بقية اللغات.",
-        "الكتابة بخط الديفاناغري فقط وبترميز NFC؛ يُمنع الكتابة بالحروف اللاتينية والرومنة (ويُمنع النطق المكتوب تحت الترجمة).",
-        "الجنس النحوي مذكر ومؤنث فقط (لا محايد): الأسماء بصيغة المفرد المباشر، والصفات والأفعال تتبع جنس الاسم وعدده. لا توجد أداة تعريف في الهندية فلا تُضف أداة.",
-        "الأفعال بصيغة المصدر المنتهية بـ ना (مثل करना، जाना) ولا تُكتب مصرّفة.",
-        "النقطة (नुक़्ता) في क़ ख़ ग़ ज़ ड़ ढ़ फ़ تُكتب حين تكون الكلمة من أصل فارسي/عربي أو حين تغيّر النطق (ज़िंदगी، ख़बर، फ़ोन) ولا تُحذف عشوائياً؛ ويُميَّز ड़/ढ़ عن ड/ढ.",
-        "التمييز الصحيح بين الأنوسفارا (ं) والتشاندرابندو (ँ) وصحة الحروف المركّبة، وعدم خلط أشكال Unicode المتشابهة.",
-        "المستوى اللغوي: الهندوستانية اليومية المفهومة (بما فيها الكلمات الشائعة ذات الأصل الفارسي العربي أو الإنجليزي مثل दुकान، किताब، स्टेशन) في المستويات A1–B1؛ وتُضاف الألفاظ السنسكريتية الرسمية (तत्सम) في B2 فما فوق حيث تُستخدم فعلاً دون أن تحل محل الكلمة اليومية.",
-        "درجات المخاطبة तू / तुम / आप: في التحية والمجاملة تُستخدم صيغة आप المهذبة افتراضياً، وتُجنَّب العبارات الفجّة.",
-        "الأعداد والتواريخ تُكتب بالكلمات لا بالأرقام، ولا أرقام ديفاناغري داخل الكلمات.",
-        "تجنب الترجمة الحرفية من الإنجليزية، وراعِ حروف الجر اللاحقة (postpositions) وترتيب الجملة فاعل-مفعول-فعل.",
-        "كلمة الربط gloss.hi لأي كلمة في أي لغة: كلمة أو عبارة هندية قصيرة (حتى ثلاث كلمات) بالديفاناغري تحدد المعنى نفسه، بلا شرح ولا ترجمة حرفية."
-      ]
-    },
-    "ur": {
-      "name": "Urdu",
-      "native_name": "اردو",
-      "script": "Arabic (Nastaliq style)",
-      "expansion_capacity": "high",
-      "max_recommended_expansion_factor": 2.0,
-      "rules": [
-        "الكتابة بالخط العربي الفارسي واتجاهها من اليمين لليسار؛ استخدم الياء والكاف والهاء الأردية الصحيحة (ی ک ہ ھ ے) لا العربية (ي ك ه).",
-        "لا تنسخ التهجئة الهندية: الأردية تعتمد المفردات الفارسية والعربية، فاختر الكلمة التي يستعملها الناطق بالأردية فعلاً (مثل شکریہ لا धन्यवाद).",
-        "الجنس النحوي مذكر ومؤنث، والأفعال بصيغة المصدر المنتهية بـ نا، ويُراعى الفرق بين تو / تم / آپ في المجاملة.",
-        "الأردية والهندية لغتان متقاربتان نحواً؛ يُربطان عبر المفاتيح المشتركة وgloss.hi لا بنسخ الكلمات."
-      ]
-    },
-    "ru": {
-      "name": "Russian",
-      "native_name": "Русский",
-      "script": "Cyrillic",
-      "expansion_capacity": "high",
-      "max_recommended_expansion_factor": 2.0,
-      "rules": [
-        "ثلاثة أجناس نحوية (مذكر ومؤنث ومحايد)؛ الأسماء بصيغة المفرد المرفوع.",
-        "الأفعال لها زوج استمراري/تام: اكتب المصدر الاستمراري، وأضف التام عند الحاجة التعليمية (делать/сделать) دون حشو.",
-        "لا تُكتب علامات النبر داخل الكلمة، وتُكتب ё حيث تميّز المعنى فقط."
-      ]
-    },
-    "tr": {
-      "name": "Turkish",
-      "native_name": "Türkçe",
-      "script": "Latin + ç ğ ı İ ö ş ü",
-      "expansion_capacity": "medium_high",
-      "max_recommended_expansion_factor": 2.0,
-      "rules": [
-        "الأسماء بلا لواحق، والأفعال بصيغة المصدر المنتهية بـ -mak/-mek.",
-        "الحفاظ على الحروف ç ğ ı İ ö ş ü، وعدم الخلط بين i النقطية و ı بلا نقطة، ومراعاة قاعدة التصغير لـ I/İ.",
-        "اللغة لاصقة ومنسجمة الحركات: لا تُضِف لواحق ملكية أو جمع إلى الكلمة المعجمية."
-      ]
-    },
-    "ja": {
-      "name": "Japanese",
-      "native_name": "日本語",
-      "script": "Kanji + Hiragana + Katakana",
-      "expansion_capacity": "high",
-      "max_recommended_expansion_factor": 2.0,
-      "rules": [
-        "سلّم المستويات JLPT (N5 → N1). الكلمات المستعارة بالكاتاكانا، والكلمات التي لا تُكتب عادة بالكانجي تُكتب بالهيراغانا.",
-        "الأفعال بالصيغة المعجمية (る/う…)، بلا مسافات بين الكلمات، ويُمنع الروماجي (الرومنة).",
-        "اختر كتابة الكانجي الشائعة اليوم بلا أشكال قديمة."
-      ]
-    },
-    "zh": {
-      "name": "Chinese (Simplified)",
-      "native_name": "中文(简体)",
-      "script": "Hans",
-      "expansion_capacity": "high",
-      "max_recommended_expansion_factor": 2.0,
-      "rules": [
-        "الصينية المبسّطة هنا، والتقليدية في zh_Hant: لا تُنسخ إحداهما إلى الأخرى آلياً.",
-        "سلّم HSK؛ تُكتب الكلمات بالحروف الصينية فقط ويُمنع البينيين (الرومنة).",
-        "لا مسافات بين الكلمات، ويُراعى المصنِّف (量词) في الأسماء عند الحاجة التعليمية."
-      ]
-    },
-    "ko": {
-      "name": "Korean",
-      "native_name": "한국어",
-      "script": "Hangul",
-      "expansion_capacity": "high",
-      "max_recommended_expansion_factor": 2.0,
-      "rules": [
-        "سلّم TOPIK؛ الأفعال والصفات بالصيغة المعجمية المنتهية بـ -다، ويُمنع الرومنة.",
-        "في عبارات التحية والمجاملة تُستعمل الصيغة المهذبة (해요체/합쇼체) لا الصيغة العامية الجافة."
-      ]
-    },
-    "fa": {
-      "name": "Persian",
-      "native_name": "فارسی",
-      "script": "Arabic (Persian)",
-      "expansion_capacity": "medium_high",
-      "max_recommended_expansion_factor": 1.8,
-      "rules": [
-        "الفارسية لا العربية: ی و ک (لا ي و ك)، وفاصلة نصف المسافة (ZWNJ) في الكلمات المركبة مثل می‌خواهم و کتاب‌ها.",
-        "لا جنس نحوي في الفارسية؛ الأفعال بالمصدر المنتهي بـ -ن (مثل رفتن)، واتجاه الكتابة من اليمين لليسار."
-      ]
-    },
-    "id": {
-      "name": "Indonesian",
-      "native_name": "Bahasa Indonesia",
-      "script": "Latin",
-      "expansion_capacity": "medium_high",
-      "max_recommended_expansion_factor": 1.8,
-      "rules": [
-        "لا أجناس ولا أدوات تعريف؛ تُفضَّل الكلمة المعيارية (baku) على العامية في المستويات الأولى.",
-        "الأفعال بصيغتها الأساسية مع اللواحق عند الحاجة (membaca، makan)."
-      ]
-    },
-    "vi": {
-      "name": "Vietnamese",
-      "native_name": "Tiếng Việt",
-      "script": "Latin + tone marks",
-      "expansion_capacity": "medium_high",
-      "max_recommended_expansion_factor": 1.8,
-      "rules": [
-        "الحفاظ على كل علامات النغمة والحروف الخاصة (ă â đ ê ô ơ ư) دون إسقاطها فهي تغيّر المعنى.",
-        "لا تصريف ولا أجناس؛ الكلمة المركّبة تُكتب بمقاطعها المفصولة بمسافات."
-      ]
-    },
-    "th": {
-      "name": "Thai",
-      "native_name": "ไทย",
-      "script": "Thai",
-      "expansion_capacity": "medium_high",
-      "max_recommended_expansion_factor": 1.8,
-      "rules": [
-        "الكتابة بالخط التايلندي دون مسافات بين الكلمات، مع إبقاء علامات النغمة، ويُمنع الرومنة.",
-        "لا تصريف ولا أجناس نحوية؛ تُراعى درجات الأدب (ครับ/ค่ะ) في التحية والمجاملة."
-      ]
-    },
-    "pl": {
-      "name": "Polish",
-      "native_name": "Polski",
-      "script": "Latin + ą ć ę ł ń ó ś ź ż",
-      "expansion_capacity": "medium_high",
-      "max_recommended_expansion_factor": 1.8,
-      "rules": [
-        "الحفاظ على ą ć ę ł ń ó ś ź ż؛ ثلاثة أجناس وأسماء بصيغة المفرد المرفوع.",
-        "الأفعال لها زوج استمراري/تام: المصدر الاستمراري أولاً."
-      ]
-    },
-    "uk": {
-      "name": "Ukrainian",
-      "native_name": "Українська",
-      "script": "Cyrillic (і ї є ґ)",
-      "expansion_capacity": "medium_high",
-      "max_recommended_expansion_factor": 1.8,
-      "rules": [
-        "الأوكرانية لا الروسية: استخدم і ї є ґ والمفردات الأوكرانية لا نسخ التهجئة الروسية.",
-        "ثلاثة أجناس، والأفعال لها زوج استمراري/تام كالروسية."
-      ]
-    },
-    "sv": {
-      "name": "Swedish",
-      "native_name": "Svenska",
-      "script": "Latin + å ä ö",
-      "expansion_capacity": "medium",
-      "max_recommended_expansion_factor": 1.8,
-      "rules": [
-        "أسماء بجنسين (en/ett): يُذكر en أو ett مع الاسم عند الحاجة التعليمية كما في الألمانية.",
-        "الحفاظ على å ä ö وعدم استبدالها بـ a و o."
-      ]
-    },
-    "el": {
-      "name": "Greek",
-      "native_name": "Ελληνικά",
-      "script": "Greek (monotonic)",
-      "expansion_capacity": "medium",
-      "max_recommended_expansion_factor": 1.8,
-      "rules": [
-        "الكتابة اليونانية الحديثة أحادية النبر مع علامات النبر كاملة؛ الأسماء مع أداة التعريف (ο ή το) لإظهار الجنس.",
-        "الأفعال تُكتب بصيغة المتكلم المفرد في المضارع (الصيغة المعجمية اليونانية)."
-      ]
-    },
-    "bn": {
-      "name": "Bengali",
-      "native_name": "বাংলা",
-      "script": "Bengali",
-      "expansion_capacity": "medium_high",
-      "max_recommended_expansion_factor": 1.8,
-      "rules": [
-        "الكتابة بالخط البنغالي فقط بلا رومنة، ولا جنس نحوي في البنغالية.",
-        "الأفعال بصيغة المصدر؛ تُراعى درجات المخاطبة তুই / তুমি / আপনি واستعمل আপনি المهذبة في المجاملة."
-      ]
-    }
+ "version": 3,
+ "purpose": "The ONE file of language and word rules for every agent (Claude, Gemini, opencode, api_runner). It replaces packs/LANGUAGE_RULES.md, AGENT_EXPANSION_GUIDE.md, expansion_config.json and expansion_plan.json. tool/ai/packs/levels.py reads the caps and scales from here. Update it only with facts you are sure of.",
+ "policy": {
+  "caps": "Each language has its own cap between 2,500 and 6,000 words by how reliably Claude writes it (see ability_classes). The cap is a ceiling, never a target: stop at the cap or earlier.",
+  "already_over_cap": "A language already above its cap is left exactly as it is. Nothing is deleted or reduced to meet a cap.",
+  "no_guessing": "Never guess. A word that is not certain (meaning, spelling, register, gender, script) is left out and listed in packs/held/. Never fill a cell with another language.",
+  "quality_first": "No literal inflation, filler, invented synonyms, machine-sounding or wrongly spelled words. Each language keeps its own rules (see languages).",
+  "no_phonetics": "Never write pronunciation under a translation.",
+  "single_words": "One short word or term (at most 3 words), in the language's own script, no digits, no repeat inside a topic.",
+  "additive_only": "Add only. Never delete or change an existing word or user data (docs/DATA_SAFETY.md).",
+  "sources": "Own knowledge of the language (packs/PROVENANCE.md). No dictionary, PanLex, Wikidata or other dataset is copied into the packs. A frequency list may only rank English concepts.",
+  "review": "No native speaker has reviewed any word except where languages.json says reviewed: true (only en). Report this honestly.",
+  "forbidden_langs": [
+   "he",
+   "iw",
+   "syr"
+  ]
+ },
+ "ability_classes": {
+  "A": {
+   "tier": 1,
+   "max_items": 6000,
+   "per_branch": 100,
+   "max_level": 6,
+   "meaning": "Claude writes this language very naturally; spelling, grammar and everyday register are reliable."
   },
-  "default_rule_for_other_languages": {
-    "expansion_capacity": "conservative",
-    "max_recommended_expansion_factor": 1.6,
-    "rules": [
-      "التحقق من صحة الكلمة في سياقها الحقيقي قبل إضافتها، وعدم الاعتماد على ترجمة آلية خام غير مراجعة.",
-      "مراعاة خصوصية نظام الكتابة والعدد والنوع النحوي إن وُجد في اللغة.",
-      "عدم تضخيم اللغات ذات الموارد المحدودة بأعداد تفوق قدرتها الدقيقة؛ الجودة والوضوح مقدمان على الكثرة."
-    ]
+  "B": {
+   "tier": 2,
+   "max_items": 5500,
+   "per_branch": 60,
+   "max_level": 5,
+   "meaning": "Good: natural for common words; more care needed for specialised words and register."
   },
-  "updated_at_utc": "2026-12-07T03:00:00+00:00",
-  "auto_agent_mode": {
-    "enabled": true,
-    "priority_order": [
-      1,
-      2,
-      3,
-      4
-    ],
-    "no_literal_inflation": true,
-    "no_arabic_transliteration_under_translation": true,
-    "excluded_legacy_codes": [
-      "he",
-      "iw",
-      "syr"
-    ]
+  "C": {
+   "tier": 3,
+   "max_items": 5000,
+   "per_branch": 40,
+   "max_level": 4,
+   "meaning": "Medium: common words are safe, rarer words need caution; leave out anything not certain."
   },
-  "language_families": {
-    "indic": {
-      "langs": [
-        "hi",
-        "ur",
-        "bn",
-        "mr",
-        "ne",
-        "gu",
-        "pa",
-        "ta",
-        "te",
-        "kn",
-        "ml",
-        "si"
-      ],
-      "rules": [
-        "الهندية محور هذه العائلة: المراثية والنيبالية تشاركانها خط الديفاناغري لكنهما لغتان مستقلتان (المراثية ثلاثة أجناس)، فلا تُنسخ الكلمات من الهندية.",
-        "البنجابية بخط الجورموخي، والغوجاراتية بخطها الخاص، واللغات الدرافيدية (التاميلية والتيلوغوية والكانادية والمالايالامية) لاصقة وبخطوطها الخاصة: يُحافَظ على كل خط وعدم الخلط بينها.",
-        "الربط بين لغات العائلة يتم بالمفاتيح المشتركة وgloss.hi لا بالنقل الحرفي."
-      ]
-    }
+  "D": {
+   "tier": 4,
+   "max_items": 4000,
+   "per_branch": 30,
+   "max_level": 3,
+   "meaning": "Hard / limited ability: only very common, certain words; needs the most development and review."
   },
-  "pivot_policy": {
-    "gloss_languages": [
-      "en",
-      "hi",
-      "ar"
-    ],
-    "primary_hub": "hi",
-    "rule": "لكل كلمة قائمة (غير مرتبطة بمفتاح مفهوم مشترك) يُضاف حقل gloss: {en, hi, ar} بكلمات ربط قصيرة؛ العربية ليست اللغة الوحيدة للربط، والإنجليزية والهندية تُضافان معها، والهندية لها الأولوية في التطوير.",
-    "app_rule": "يعرض التطبيق معنى البطاقة بلغة التطبيق إن وُجد، ثم عبر أحد لغات الربط، ولا يعرض العربية للتطبيق غير العربي."
+  "V": {
+   "tier": 5,
+   "max_items": 2500,
+   "per_branch": 25,
+   "max_level": 2,
+   "meaning": "Regional variant of another language: only words that differ from the parent language."
   }
+ },
+ "priority_langs": [
+  "hi"
+ ],
+ "pivot_langs": [
+  "en",
+  "hi",
+  "ar"
+ ],
+ "pivot_policy": {
+  "gloss_languages": [
+   "en",
+   "hi",
+   "ar"
+  ],
+  "primary_hub": "hi",
+  "rule": "لكل كلمة قائمة (غير مرتبطة بمفتاح مفهوم مشترك) يُضاف حقل gloss: {en, hi, ar} بكلمات ربط قصيرة؛ العربية ليست اللغة الوحيدة للربط، والإنجليزية والهندية تُضافان معها، والهندية لها الأولوية في التطوير.",
+  "app_rule": "يعرض التطبيق معنى البطاقة بلغة التطبيق إن وُجد، ثم عبر أحد لغات الربط، ولا يعرض العربية للتطبيق غير العربي."
+ },
+ "scales": {
+  "ja": {
+   "name": "JLPT",
+   "labels": [
+    "N5",
+    "N4",
+    "N3",
+    "N2",
+    "N1",
+    "N1"
+   ]
+  },
+  "zh": {
+   "name": "HSK",
+   "labels": [
+    "HSK1",
+    "HSK2",
+    "HSK3",
+    "HSK4",
+    "HSK5",
+    "HSK6"
+   ]
+  },
+  "zh_Hant": {
+   "name": "HSK",
+   "labels": [
+    "HSK1",
+    "HSK2",
+    "HSK3",
+    "HSK4",
+    "HSK5",
+    "HSK6"
+   ]
+  },
+  "ko": {
+   "name": "TOPIK",
+   "labels": [
+    "TOPIK1",
+    "TOPIK2",
+    "TOPIK3",
+    "TOPIK4",
+    "TOPIK5",
+    "TOPIK6"
+   ]
+  },
+  "default": {
+   "name": "CEFR",
+   "labels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+   ]
+  }
+ },
+ "branch_tiers": {
+  "1": [
+   "study.polite_phrases",
+   "study.numbers_time",
+   "study.core_verbs",
+   "home.colors",
+   "life.food_drink",
+   "life.family_traits",
+   "life.body_health",
+   "study.grammar_links",
+   "life.greetings_manners",
+   "life.feelings",
+   "life.daily_routine",
+   "study.questions_pron",
+   "study.adjectives",
+   "study.verbs_daily",
+   "study.opposites",
+   "life.relationships",
+   "world.directions",
+   "life.shopping",
+   "life.restaurant",
+   "study.calendar"
+  ],
+  "2": [
+   "life.produce",
+   "life.clothing",
+   "life.spices_grains",
+   "home.kitchen",
+   "home.living",
+   "home.bedroom",
+   "home.bathroom",
+   "home.appliances",
+   "home.garden_clean",
+   "home.furniture",
+   "home.house_rooms",
+   "life.drinks",
+   "life.dairy_bakery",
+   "life.meat_fish",
+   "life.sweets_snacks",
+   "life.medical",
+   "life.personal_care",
+   "life.personality",
+   "study.adverbs",
+   "study.prepositions",
+   "study.verbs_motion",
+   "study.verbs_mind",
+   "study.quantities",
+   "world.geography",
+   "world.professions",
+   "world.buildings_places",
+   "world.vehicles"
+  ],
+  "3": [
+   "study.school",
+   "study.office_tech",
+   "world.transport_travel",
+   "world.city_directions",
+   "world.nature_weather",
+   "world.animals_plants",
+   "world.jobs_sports",
+   "world.materials_shop"
+  ]
+ },
+ "priority_ladder": [
+  {
+   "tier": 1,
+   "name": "core_survival_and_daily_high_frequency",
+   "ar_label": "المستوى 1 (الأكثر أهمية): الأساسيات اليومية والضرورات المباشرة",
+   "topics": [
+    "basics.greetings",
+    "basics.courtesy",
+    "basics.questions",
+    "basics.pronouns_and_connectors",
+    "basics.numbers_and_time",
+    "home.food_and_drink",
+    "home.appliances",
+    "health.body_and_wellbeing"
+   ],
+   "target_share": 0.35
+  },
+  {
+   "tier": 2,
+   "name": "everyday_life_home_and_social",
+   "ar_label": "المستوى 2 (مهم جداً): الحياة اليومية والمنزل والتنقل والتواصل",
+   "topics": [
+    "home.colors",
+    "home.rooms_and_furniture",
+    "home.clothing",
+    "life.shopping_and_money",
+    "life.transport_and_directions",
+    "life.family_and_people",
+    "life.weather_and_nature"
+   ],
+   "target_share": 0.3
+  },
+  {
+   "tier": 3,
+   "name": "study_work_and_practical_contexts",
+   "ar_label": "المستوى 3 (متوسط/تطبيقي): الدراسة والعمل والسفر والخدمات",
+   "topics": [
+    "study.core_verbs",
+    "study.school_and_learning",
+    "work.office_and_professions",
+    "travel.hotel_and_airport",
+    "life.emotions_and_traits"
+   ],
+   "target_share": 0.2
+  },
+  {
+   "tier": 4,
+   "name": "domain_expansion_and_nuanced_vocabulary",
+   "ar_label": "المستوى 4 (الأقل أولوية / توسع تدريجي): المجالات المتخصصة والتفاصيل الدقيقة",
+   "topics": [
+    "world.countries_and_places",
+    "work.technology_and_tools",
+    "life.hobbies_and_sports",
+    "study.abstract_and_academic"
+   ],
+   "target_share": 0.15
+  }
+ ],
+ "filters": {
+  "rule": "HOLD, NEVER DELETE: a filter never removes a word for good. Anything caught is saved (packs/held/*.csv on claude-dev; packs/quarantine/<lang>.json on content-packs via tool/ai/packs/purge.py) with its reason, and the owner decides later whether to delete it or release it. Clear cases are held too. Anything doubtful is held.",
+  "categories": {
+   "religion": "religions, worship, places of worship, religious people, scriptures, rites and feasts, symbols and any religious connotation (rules.py SCREEN religious + _CELL_TERMS religious).",
+   "haram": "alcohol, wine, beer, tobacco and smoking (cigarette, cigar, nicotine, vape, hookah), gambling, drugs, pork, sexual and romantic words (dating, kiss, erotic), magic, fortune telling, horoscopes, music and instruments.",
+   "doubtful": "idol-like or image words (dolls, puppets, statues, figurines), incense and ritual objects, anything with a suspicion of being forbidden.",
+   "rude": "insults, swearing, hate, violence, weapons, crime, terror, suicide.",
+   "money": "banks, interest, loans, credit, mortgage, insurance, investment, stock, taxes, tax-like fees (rules.finance_term).",
+   "politics": "politics, government, parties, elections, war, army, nationalities, countries in conflict wording.",
+   "names_brands": "brands, famous persons, proper names."
+  },
+  "where": {
+   "english concepts": "tool/ai/packs/rules.py: BANNED, SCREEN (haram, religious, rude, brand/person, doubtful), concept_problem",
+   "translated cells": "rules.py: _CELL_TERMS, cell_screen, finance_term, term_problem; quality.py: word_problems",
+   "new batches": "tool/ai/packs/freq_candidates.py and freq_build.py write every rejection to packs/held/",
+   "existing packs": "tool/ai/packs/purge.py moves matches to packs/quarantine/<lang>.json (nothing lost); python3 tool/ai/packs/purge.py report <packs_dir> <src> is a dry run"
+  }
+ },
+ "word_index": {
+  "what": "tool/ai/packs/wordindex.py (+ wordindex_rows.py, wordindex_reports.py): one SQLite file build/wordindex.sqlite (git-ignored, safe to delete) of every word in packs/hand/*.csv, packs/built/*.json, packs/seed/*.csv, packs/candidates/*.csv.",
+  "why": "Answer \"is this word already there?\" in milliseconds instead of reading 200,000 CSV lines. Saves tokens in maintenance, development and every batch.",
+  "auto_refresh": "Every command compares each source file size+mtime with the stored value and re-reads only changed files, so words added by any tool or git pull are searchable at once, with no command and no tokens.",
+  "columns": "lang, word, norm (no articles/Arabic marks), fold (also no Latin/Greek/Cyrillic accents), en, pivot (the Arabic word of the same row, so old lists without English still match), branch, src.",
+  "commands": {
+   "has <root> <lang> <word>": "exit 0 + where it is, exit 1 absent; ~ marks an accent-insensitive match",
+   "find <root> <text> [lang]": "substring search over words and English",
+   "new <root> <lang> <file>": "keeps only the words not yet in the language",
+   "plan <root> <lang> [n] [out.tsv]": "English, Arabic, branch of the concepts the language still lacks: a ready fill-in template",
+   "coverage <root> [target]": "all languages of lib/l10n/languages.json: words, concepts, remaining",
+   "stats / sample <lang> [n] [seed] / audit <lang> [limit] / dupes [lang]": "counts, random review words, project word checks on every word, same word for different concepts in one topic",
+   "held <root>": "summary of packs/held/*.csv by reason and language"
+  },
+  "limits": "It sees claude-dev sources only. The REAL pack sizes are on branch content-packs: git show origin/content-packs:packs/<lang>.json (items). The df-packs workflow merges the hand CSVs into the packs; never re-run it by hand.",
+  "batch_tools": "freq_candidates.py (rank new English concepts), freq_build.py (validate rows, write packs/hand/<name>.csv, hold rejects). Language and script come from lib/l10n/languages.json, never a hand-written list."
+ },
+ "agent_steps": [
+  "Read this file and docs/HANDOFF_WORDS.md before any change.",
+  "Fix defects before adding words (e.g. German nouns keep der/die/das, wrong script, misspelling).",
+  "Work on the languages furthest below their cap first, never above it; follow priority_ladder (tier 1 topics first).",
+  "Find gaps with wordindex.py plan; write only words you are certain of; build with freq_build.py; held words stay in packs/held/.",
+  "Run tool/check_all.sh and tool/fast_check.sh, then PR to claude-dev and squash-merge when clean. No app build unless the owner asks."
+ ],
+ "language_families": {
+  "indic": {
+   "langs": [
+    "hi",
+    "ur",
+    "bn",
+    "mr",
+    "ne",
+    "gu",
+    "pa",
+    "ta",
+    "te",
+    "kn",
+    "ml",
+    "si"
+   ],
+   "rules": [
+    "الهندية محور هذه العائلة: المراثية والنيبالية تشاركانها خط الديفاناغري لكنهما لغتان مستقلتان (المراثية ثلاثة أجناس)، فلا تُنسخ الكلمات من الهندية.",
+    "البنجابية بخط الجورموخي، والغوجاراتية بخطها الخاص، واللغات الدرافيدية (التاميلية والتيلوغوية والكانادية والمالايالامية) لاصقة وبخطوطها الخاصة: يُحافَظ على كل خط وعدم الخلط بينها.",
+    "الربط بين لغات العائلة يتم بالمفاتيح المشتركة وgloss.hi لا بالنقل الحرفي."
+   ]
+  }
+ },
+ "default_rule_for_other_languages": {
+  "ability": "D",
+  "rules": [
+   "التحقق من صحة الكلمة في سياقها الحقيقي قبل إضافتها، وعدم الاعتماد على ترجمة آلية خام غير مراجعة.",
+   "مراعاة خصوصية نظام الكتابة والعدد والنوع النحوي إن وُجد في اللغة.",
+   "عدم تضخيم اللغات ذات الموارد المحدودة بأعداد تفوق قدرتها الدقيقة؛ الجودة والوضوح مقدمان على الكثرة."
+  ]
+ },
+ "updated_at_utc": "2026-12-10",
+ "auto_agent_mode": {
+  "enabled": true,
+  "priority_order": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "no_literal_inflation": true,
+  "no_arabic_transliteration_under_translation": true,
+  "excluded_legacy_codes": [
+   "he",
+   "iw",
+   "syr"
+  ]
+ },
+ "languages": {
+  "en": {
+   "name": "English",
+   "native_name": "English",
+   "script": "Latn",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": true,
+   "rules": [
+    "تمييز الأسماء القابلة للعد وغير القابلة للعد عند التوسع في الأمثلة أو السياقات.",
+    "توضيح الفروق بين المعاني الشائعة وتجنب الترجمات الحرفية غير الطبيعية.",
+    "توحيد الإملاء (مثل US/UK) بوضوح وعدم خلط صيغ مختصرة عامية في المستويات الأساسية."
+   ]
+  },
+  "en_GB": {
+   "name": "English (UK)",
+   "native_name": "English (UK)",
+   "script": "Latn",
+   "ability": "V",
+   "max_items": 2500,
+   "variant_of": "en",
+   "native_reviewed": false,
+   "rules": [
+    "Variant of en: British spelling only where it differs (colour, tyre, lorry, flat)."
+   ]
+  },
+  "ar": {
+   "name": "Arabic",
+   "native_name": "العربية",
+   "script": "Arab",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "استخدام صياغة عربية فصيحة واضحة ومباشرة ومفهومة عبر الدول العربية.",
+    "تجنب إقحام نطق صوتي مكتوب بحروف عربية تحت الترجمة أو الكلمات.",
+    "مراعاة التذكير والتأنيث والمفرد والجمع بدقة دون حشو لفظي."
+   ]
+  },
+  "es": {
+   "name": "Spanish",
+   "native_name": "Español",
+   "script": "Latn",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "مراعاة التذكير والتأنيث (el / la، los / las) في الأسماء والصفات المرتبطة بها.",
+    "الحفاظ على علامات التشكيل (tildes) و ñ بدقة لأنها تغيّر المعنى أو النطق.",
+    "تجنب التعابير الإقليمية الضيقة جداً في المستويات 1 و2 وتفضيل الفصيح الواضح المفهوم."
+   ]
+  },
+  "es_419": {
+   "name": "Spanish (Latin America)",
+   "native_name": "Español (Latinoamérica)",
+   "script": "Latn",
+   "ability": "V",
+   "max_items": 2500,
+   "variant_of": "es",
+   "native_reviewed": false,
+   "rules": [
+    "Variant of es: Latin-American words only where they differ (computadora, carro, celular)."
+   ]
+  },
+  "pt": {
+   "name": "Portuguese (Brazil)",
+   "native_name": "Português (Brasil)",
+   "script": "Latn",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "اعتماد الصياغة البرازيلية الطبيعية (pt-BR) في المفردات والاستخدام اليومي.",
+    "مراعاة الجنس النحوي (o / a) وعلامات التشكيل (ç, ã, õ)."
+   ]
+  },
+  "pt_PT": {
+   "name": "Portuguese (Portugal)",
+   "native_name": "Português (Portugal)",
+   "script": "Latn",
+   "ability": "V",
+   "max_items": 2500,
+   "variant_of": "pt",
+   "native_reviewed": false,
+   "rules": [
+    "Variant of pt: European Portuguese words only where they differ (autocarro, casa de banho, telemóvel)."
+   ]
+  },
+  "zh": {
+   "name": "Chinese (Simplified)",
+   "native_name": "中文(简体)",
+   "script": "Hans",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "الصينية المبسّطة هنا، والتقليدية في zh_Hant: لا تُنسخ إحداهما إلى الأخرى آلياً.",
+    "سلّم HSK؛ تُكتب الكلمات بالحروف الصينية فقط ويُمنع البينيين (الرومنة).",
+    "لا مسافات بين الكلمات، ويُراعى المصنِّف (量词) في الأسماء عند الحاجة التعليمية."
+   ]
+  },
+  "zh_Hant": {
+   "name": "Chinese (Traditional)",
+   "native_name": "繁體中文",
+   "script": "Hant",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "Traditional characters only, never Simplified; Taiwan usage (e.g. 軟體, 網路); no spaces between words."
+   ]
+  },
+  "fr": {
+   "name": "French",
+   "native_name": "Français",
+   "script": "Latn",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "مراعاة الجنس النحوي للأسماء (le / la / l' / les) بدقة.",
+    "الحفاظ على علامات التشكيل والهمزات والـ cédille (ç) دون إسقاطها.",
+    "تجنب التوسع المفرط في الصيغ الأدبية النادرة قبل استكمال المستويات الأساسية."
+   ]
+  },
+  "fr_CA": {
+   "name": "French (Canada)",
+   "native_name": "Français (Canada)",
+   "script": "Latn",
+   "ability": "V",
+   "max_items": 2500,
+   "variant_of": "fr",
+   "native_reviewed": false,
+   "rules": [
+    "Variant of fr: Canadian French words only where they differ (courriel, char, magasiner)."
+   ]
+  },
+  "de": {
+   "name": "German",
+   "native_name": "Deutsch",
+   "script": "Latn",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "كل اسم ألماني له جنس نحوي (Genus): مذكر (der)، مؤنث (die)، محايد (das)، والجمع في حالة الرفع (die).",
+    "توثيق أداة الجنس (der / die / das) بوضوح في بيانات/مرجع الكلمة الاسمية دون تلويث الكلمة المجردة إذا كانت المقارنة أو البحث يعتمد على الكلمة نفسها.",
+    "مراعاة كتابة الأسماء الألمانية بحرف أول كبير (Substantive großgeschrieben) بدقة.",
+    "مراعاة الحرف ß والـ Umlauts (ä, ö, ü) وعدم استبدالها عشوائياً إلا عند الضرورة المعجمية الموثقة.",
+    "عدم إجبار الأفعال أو الصفات أو حروف الجر على أداة جنس اسمية؛ الجنس النحوي يخص الأسماء فقط.",
+    "توثيق أداة الجنس (der / die / das) بوضوح في الحقول المخصصة للأسماء الألمانية مع الحفاظ على الكلمة واضحة ومطابقة لقواعد الكتابة الألمانية (بدء الأسماء بحرف كبير واحترام ä, ö, ü, ß).",
+    "عدم إجبار الأفعال أو الصفات أو الظروف على أداة تعريف اسمية."
+   ]
+  },
+  "ru": {
+   "name": "Russian",
+   "native_name": "Русский",
+   "script": "Cyrl",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "ثلاثة أجناس نحوية (مذكر ومؤنث ومحايد)؛ الأسماء بصيغة المفرد المرفوع.",
+    "الأفعال لها زوج استمراري/تام: اكتب المصدر الاستمراري، وأضف التام عند الحاجة التعليمية (делать/сделать) دون حشو.",
+    "لا تُكتب علامات النبر داخل الكلمة، وتُكتب ё حيث تميّز المعنى فقط."
+   ]
+  },
+  "ja": {
+   "name": "Japanese",
+   "native_name": "日本語",
+   "script": "Jpan",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "سلّم المستويات JLPT (N5 → N1). الكلمات المستعارة بالكاتاكانا، والكلمات التي لا تُكتب عادة بالكانجي تُكتب بالهيراغانا.",
+    "الأفعال بالصيغة المعجمية (る/う…)، بلا مسافات بين الكلمات، ويُمنع الروماجي (الرومنة).",
+    "اختر كتابة الكانجي الشائعة اليوم بلا أشكال قديمة."
+   ]
+  },
+  "ko": {
+   "name": "Korean",
+   "native_name": "한국어",
+   "script": "Kore",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "سلّم TOPIK؛ الأفعال والصفات بالصيغة المعجمية المنتهية بـ -다، ويُمنع الرومنة.",
+    "في عبارات التحية والمجاملة تُستعمل الصيغة المهذبة (해요체/합쇼체) لا الصيغة العامية الجافة."
+   ]
+  },
+  "hi": {
+   "name": "Hindi",
+   "native_name": "हिन्दी",
+   "script": "Deva",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "اللغة الهندية لغة محورية ذات أولوية أولى في التطوير: تُعالَج أولاً في كل جولة، وتُربط بكل اللغات عبر مفاتيح المفاهيم المشتركة وعبر حقل الربط gloss.hi في حزم بقية اللغات.",
+    "الكتابة بخط الديفاناغري فقط وبترميز NFC؛ يُمنع الكتابة بالحروف اللاتينية والرومنة (ويُمنع النطق المكتوب تحت الترجمة).",
+    "الجنس النحوي مذكر ومؤنث فقط (لا محايد): الأسماء بصيغة المفرد المباشر، والصفات والأفعال تتبع جنس الاسم وعدده. لا توجد أداة تعريف في الهندية فلا تُضف أداة.",
+    "الأفعال بصيغة المصدر المنتهية بـ ना (مثل करना، जाना) ولا تُكتب مصرّفة.",
+    "النقطة (नुक़्ता) في क़ ख़ ग़ ज़ ड़ ढ़ फ़ تُكتب حين تكون الكلمة من أصل فارسي/عربي أو حين تغيّر النطق (ज़िंदगी، ख़बर، फ़ोन) ولا تُحذف عشوائياً؛ ويُميَّز ड़/ढ़ عن ड/ढ.",
+    "التمييز الصحيح بين الأنوسفارا (ं) والتشاندرابندو (ँ) وصحة الحروف المركّبة، وعدم خلط أشكال Unicode المتشابهة.",
+    "المستوى اللغوي: الهندوستانية اليومية المفهومة (بما فيها الكلمات الشائعة ذات الأصل الفارسي العربي أو الإنجليزي مثل दुकान، किताब، स्टेशन) في المستويات A1–B1؛ وتُضاف الألفاظ السنسكريتية الرسمية (तत्सम) في B2 فما فوق حيث تُستخدم فعلاً دون أن تحل محل الكلمة اليومية.",
+    "درجات المخاطبة तू / तुम / आप: في التحية والمجاملة تُستخدم صيغة आप المهذبة افتراضياً، وتُجنَّب العبارات الفجّة.",
+    "الأعداد والتواريخ تُكتب بالكلمات لا بالأرقام، ولا أرقام ديفاناغري داخل الكلمات.",
+    "تجنب الترجمة الحرفية من الإنجليزية، وراعِ حروف الجر اللاحقة (postpositions) وترتيب الجملة فاعل-مفعول-فعل.",
+    "كلمة الربط gloss.hi لأي كلمة في أي لغة: كلمة أو عبارة هندية قصيرة (حتى ثلاث كلمات) بالديفاناغري تحدد المعنى نفسه، بلا شرح ولا ترجمة حرفية."
+   ]
+  },
+  "id": {
+   "name": "Indonesian",
+   "native_name": "Bahasa Indonesia",
+   "script": "Latn",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "لا أجناس ولا أدوات تعريف؛ تُفضَّل الكلمة المعيارية (baku) على العامية في المستويات الأولى.",
+    "الأفعال بصيغتها الأساسية مع اللواحق عند الحاجة (membaca، makan)."
+   ]
+  },
+  "tr": {
+   "name": "Turkish",
+   "native_name": "Türkçe",
+   "script": "Latn",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "الأسماء بلا لواحق، والأفعال بصيغة المصدر المنتهية بـ -mak/-mek.",
+    "الحفاظ على الحروف ç ğ ı İ ö ş ü، وعدم الخلط بين i النقطية و ı بلا نقطة، ومراعاة قاعدة التصغير لـ I/İ.",
+    "اللغة لاصقة ومنسجمة الحركات: لا تُضِف لواحق ملكية أو جمع إلى الكلمة المعجمية."
+   ]
+  },
+  "it": {
+   "name": "Italian",
+   "native_name": "Italiano",
+   "script": "Latn",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "مراعاة الجنس والعدد للأسماء والصفات (il/lo/l'/la، i/gli/le).",
+    "الحفاظ على النبر الكتابي (accenti) في نهايات الكلمات عند الحاجة."
+   ]
+  },
+  "nl": {
+   "name": "Dutch",
+   "native_name": "Nederlands",
+   "script": "Latn",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "مراعاة أداتي التعريف (de) للمذكر/المؤنث/الجمع و(het) للمحايد بدقة، لأنها من أكثر نقاط التعلم حساسية في الهولندية.",
+    "مراعاة قواعد تضاعف أو حذف أحرف العلة عند صياغة الجمع أو المشتقات."
+   ]
+  },
+  "pl": {
+   "name": "Polish",
+   "native_name": "Polski",
+   "script": "Latn",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "الحفاظ على ą ć ę ł ń ó ś ź ż؛ ثلاثة أجناس وأسماء بصيغة المفرد المرفوع.",
+    "الأفعال لها زوج استمراري/تام: المصدر الاستمراري أولاً."
+   ]
+  },
+  "uk": {
+   "name": "Ukrainian",
+   "native_name": "Українська",
+   "script": "Cyrl",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "الأوكرانية لا الروسية: استخدم і ї є ґ والمفردات الأوكرانية لا نسخ التهجئة الروسية.",
+    "ثلاثة أجناس، والأفعال لها زوج استمراري/تام كالروسية."
+   ]
+  },
+  "vi": {
+   "name": "Vietnamese",
+   "native_name": "Tiếng Việt",
+   "script": "Latn",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "الحفاظ على كل علامات النغمة والحروف الخاصة (ă â đ ê ô ơ ư) دون إسقاطها فهي تغيّر المعنى.",
+    "لا تصريف ولا أجناس؛ الكلمة المركّبة تُكتب بمقاطعها المفصولة بمسافات."
+   ]
+  },
+  "th": {
+   "name": "Thai",
+   "native_name": "ไทย",
+   "script": "Thai",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "الكتابة بالخط التايلندي دون مسافات بين الكلمات، مع إبقاء علامات النغمة، ويُمنع الرومنة.",
+    "لا تصريف ولا أجناس نحوية؛ تُراعى درجات الأدب (ครับ/ค่ะ) في التحية والمجاملة."
+   ]
+  },
+  "ms": {
+   "name": "Malay",
+   "native_name": "Bahasa Melayu",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Latin script; no grammatical gender or articles; plural by reduplication (buku-buku) or a quantifier.",
+    "Malaysian standard: do not copy Indonesian words (e.g. kereta not mobil)."
+   ]
+  },
+  "fil": {
+   "name": "Filipino",
+   "native_name": "Filipino",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Latin script, Tagalog-based; verb affixes (mag-, -um-, -in-); plural marker mga; no grammatical gender.",
+    "Loanwords are written in Filipino spelling (kompyuter)."
+   ]
+  },
+  "fa": {
+   "name": "Persian",
+   "native_name": "فارسی",
+   "script": "Arab",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "الفارسية لا العربية: ی و ک (لا ي و ك)، وفاصلة نصف المسافة (ZWNJ) في الكلمات المركبة مثل می‌خواهم و کتاب‌ها.",
+    "لا جنس نحوي في الفارسية؛ الأفعال بالمصدر المنتهي بـ -ن (مثل رفتن)، واتجاه الكتابة من اليمين لليسار."
+   ]
+  },
+  "ur": {
+   "name": "Urdu",
+   "native_name": "اردو",
+   "script": "Arab",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "الكتابة بالخط العربي الفارسي واتجاهها من اليمين لليسار؛ استخدم الياء والكاف والهاء الأردية الصحيحة (ی ک ہ ھ ے) لا العربية (ي ك ه).",
+    "لا تنسخ التهجئة الهندية: الأردية تعتمد المفردات الفارسية والعربية، فاختر الكلمة التي يستعملها الناطق بالأردية فعلاً (مثل شکریہ لا धन्यवाद).",
+    "الجنس النحوي مذكر ومؤنث، والأفعال بصيغة المصدر المنتهية بـ نا، ويُراعى الفرق بين تو / تم / آپ في المجاملة.",
+    "الأردية والهندية لغتان متقاربتان نحواً؛ يُربطان عبر المفاتيح المشتركة وgloss.hi لا بنسخ الكلمات."
+   ]
+  },
+  "bn": {
+   "name": "Bengali",
+   "native_name": "বাংলা",
+   "script": "Beng",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "الكتابة بالخط البنغالي فقط بلا رومنة، ولا جنس نحوي في البنغالية.",
+    "الأفعال بصيغة المصدر؛ تُراعى درجات المخاطبة তুই / তুমি / আপনি واستعمل আপনি المهذبة في المجاملة."
+   ]
+  },
+  "sv": {
+   "name": "Swedish",
+   "native_name": "Svenska",
+   "script": "Latn",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "أسماء بجنسين (en/ett): يُذكر en أو ett مع الاسم عند الحاجة التعليمية كما في الألمانية.",
+    "الحفاظ على å ä ö وعدم استبدالها بـ a و o."
+   ]
+  },
+  "nb": {
+   "name": "Norwegian Bokmål",
+   "native_name": "Norsk bokmål",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Norwegian Bokmål only (code nb); letters æ ø å; compounds are one word; do not mix in Nynorsk.",
+    "Nouns: en/ei/et; write the bare noun."
+   ]
+  },
+  "da": {
+   "name": "Danish",
+   "native_name": "Dansk",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Letters æ ø å; two genders (en/et); compounds are one word; the definite article is a suffix (-en/-et), so write the bare noun."
+   ]
+  },
+  "fi": {
+   "name": "Finnish",
+   "native_name": "Suomi",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "No gender and no articles; 15 cases, so always the nominative singular; letters ä ö; compounds are one word."
+   ]
+  },
+  "cs": {
+   "name": "Czech",
+   "native_name": "Čeština",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Diacritics are mandatory (á č ď é ě í ň ó ř š ť ú ů ý ž); three genders; nominative singular; verbs in the infinitive."
+   ]
+  },
+  "sk": {
+   "name": "Slovak",
+   "native_name": "Slovenčina",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Diacritics ä ĺ ľ ŕ ô č š ž etc.; three genders; do not copy Czech words (they differ often)."
+   ]
+  },
+  "ro": {
+   "name": "Romanian",
+   "native_name": "Română",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Comma-below ș ț (not the cedilla forms), plus ă â î; three genders; the definite article is a suffix, so write the bare noun."
+   ]
+  },
+  "hu": {
+   "name": "Hungarian",
+   "native_name": "Magyar",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Letters ö ő ü ű (double acute is not umlaut); no gender; agglutinative; nominative singular."
+   ]
+  },
+  "el": {
+   "name": "Greek",
+   "native_name": "Ελληνικά",
+   "script": "Grek",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "الكتابة اليونانية الحديثة أحادية النبر مع علامات النبر كاملة؛ الأسماء مع أداة التعريف (ο ή το) لإظهار الجنس.",
+    "الأفعال تُكتب بصيغة المتكلم المفرد في المضارع (الصيغة المعجمية اليونانية)."
+   ]
+  },
+  "bg": {
+   "name": "Bulgarian",
+   "native_name": "Български",
+   "script": "Cyrl",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Cyrillic; three genders, no cases; the definite article is a suffix, so write the bare noun; do not use Russian forms."
+   ]
+  },
+  "hr": {
+   "name": "Croatian",
+   "native_name": "Hrvatski",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Latin with č ć đ š ž; Croatian lexicon only (tisuća, mlijeko), do not copy Serbian or Bosnian words."
+   ]
+  },
+  "sr": {
+   "name": "Serbian",
+   "native_name": "Српски",
+   "script": "Cyrl",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Cyrillic is the app script (languages.json); Latin Serbian is valid but is held for review, not mixed in.",
+    "Standard ekavian forms (млеко); three genders; do not copy Croatian or Bosnian."
+   ]
+  },
+  "sl": {
+   "name": "Slovenian",
+   "native_name": "Slovenščina",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Letters č š ž; has a dual number; three genders; stress marks are not written; nominative singular."
+   ]
+  },
+  "lt": {
+   "name": "Lithuanian",
+   "native_name": "Lietuvių",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Letters ą č ę ė į š ų ū ž; stress and tone marks are not written; nominative singular; no articles."
+   ]
+  },
+  "lv": {
+   "name": "Latvian",
+   "native_name": "Latviešu",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Letters ā č ē ģ ī ķ ļ ņ š ū ž; two genders; nominative singular; no articles."
+   ]
+  },
+  "et": {
+   "name": "Estonian",
+   "native_name": "Eesti",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Letters ä ö õ ü š ž; no gender, no articles; cases, so always the nominative singular."
+   ]
+  },
+  "ca": {
+   "name": "Catalan",
+   "native_name": "Català",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Catalan, not Spanish: keep l·l (col·legi), ç, accents à è é í ò ó ú, ny; articles el/la; two genders."
+   ]
+  },
+  "ta": {
+   "name": "Tamil",
+   "native_name": "தமிழ்",
+   "script": "Taml",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Tamil script; keep ழ ள ல and ன ந ண distinct; standard written Tamil, not colloquial; verbs are suffixed."
+   ]
+  },
+  "te": {
+   "name": "Telugu",
+   "native_name": "తెలుగు",
+   "script": "Telu",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Telugu script; standard written Telugu; words end in vowels; three genders (masculine, feminine-neuter shifts)."
+   ]
+  },
+  "mr": {
+   "name": "Marathi",
+   "native_name": "मराठी",
+   "script": "Deva",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Devanagari with ळ; three genders; do not copy Hindi words; nominative singular."
+   ]
+  },
+  "gu": {
+   "name": "Gujarati",
+   "native_name": "ગુજરાતી",
+   "script": "Gujr",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Gujarati script (no top line); three genders; do not copy Hindi words."
+   ]
+  },
+  "kn": {
+   "name": "Kannada",
+   "native_name": "ಕನ್ನಡ",
+   "script": "Knda",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Kannada script; three genders; standard written Kannada; do not use obsolete ಱ ೞ."
+   ]
+  },
+  "ml": {
+   "name": "Malayalam",
+   "native_name": "മലയാളം",
+   "script": "Mlym",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Malayalam script with the atomic chillu letters (ൻ ർ ൽ ൾ ൺ); standard written Malayalam; no gender on verbs."
+   ]
+  },
+  "pa": {
+   "name": "Punjabi",
+   "native_name": "ਪੰਜਾਬੀ",
+   "script": "Guru",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Gurmukhi script (India) only, never Shahmukhi; tonal language; do not copy Hindi."
+   ]
+  },
+  "ne": {
+   "name": "Nepali",
+   "native_name": "नेपाली",
+   "script": "Deva",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Devanagari; own vocabulary and honorific levels, do not copy Hindi; verbs agree in gender and honorific."
+   ]
+  },
+  "si": {
+   "name": "Sinhala",
+   "native_name": "සිංහල",
+   "script": "Sinh",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Sinhala script; write the standard written (not spoken) form; nouns in the base form."
+   ]
+  },
+  "az": {
+   "name": "Azerbaijani",
+   "native_name": "Azərbaycan",
+   "script": "Latn",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Latin with ə ç ğ ı ö ş ü; dotted İ/i and dotless I/ı are different letters; no gender; vowel harmony."
+   ]
+  },
+  "kk": {
+   "name": "Kazakh",
+   "native_name": "Қазақ тілі",
+   "script": "Cyrl",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Cyrillic with ә ғ қ ң ө ұ ү һ і; vowel harmony; no gender."
+   ]
+  },
+  "uz": {
+   "name": "Uzbek",
+   "native_name": "Oʻzbek",
+   "script": "Latn",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Official Latin script (oʻ, gʻ, sh, ch), not Cyrillic; no gender; vowel harmony not obligatory."
+   ]
+  },
+  "ka": {
+   "name": "Georgian",
+   "native_name": "ქართული",
+   "script": "Geor",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Georgian Mkhedruli script (no capital letters); nouns in the nominative; verbs are complex, give the masdar form."
+   ]
+  },
+  "hy": {
+   "name": "Armenian",
+   "native_name": "Հայերեն",
+   "script": "Armn",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Armenian script, Eastern Armenian standard (not Western); nouns in the nominative singular."
+   ]
+  },
+  "mn": {
+   "name": "Mongolian",
+   "native_name": "Монгол",
+   "script": "Cyrl",
+   "ability": "D",
+   "max_items": 4000,
+   "native_reviewed": false,
+   "rules": [
+    "Cyrillic (Khalkha) with ө ү; vowel harmony; no gender; hard language: only common certain words."
+   ]
+  },
+  "ky": {
+   "name": "Kyrgyz",
+   "native_name": "Кыргызча",
+   "script": "Cyrl",
+   "ability": "D",
+   "max_items": 4000,
+   "native_reviewed": false,
+   "rules": [
+    "Cyrillic with ң ө ү; vowel harmony; no gender; hard language: only common certain words."
+   ]
+  },
+  "sq": {
+   "name": "Albanian",
+   "native_name": "Shqip",
+   "script": "Latn",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Latin with ë ç; Standard (Tosk) Albanian only; the definite article is a suffix, so write the bare noun."
+   ]
+  },
+  "bs": {
+   "name": "Bosnian",
+   "native_name": "Bosanski",
+   "script": "Latn",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Latin; Bosnian lexicon (sedmica, historija, hljeb); do not copy Croatian or Serbian forms."
+   ]
+  },
+  "mk": {
+   "name": "Macedonian",
+   "native_name": "Македонски",
+   "script": "Cyrl",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Cyrillic Macedonian letters ѓ ќ ѕ љ њ џ; three genders; the definite article is a suffix; do not copy Bulgarian or Serbian forms."
+   ]
+  },
+  "be": {
+   "name": "Belarusian",
+   "native_name": "Беларуская",
+   "script": "Cyrl",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Cyrillic Belarusian with ў and і (not Russian и); official orthography; do not copy Russian words."
+   ]
+  },
+  "is": {
+   "name": "Icelandic",
+   "native_name": "Íslenska",
+   "script": "Latn",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Letters þ ð æ ö and accents á é í ó ú ý; three genders; nominative singular."
+   ]
+  },
+  "eu": {
+   "name": "Basque",
+   "native_name": "Euskara",
+   "script": "Latn",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Basque (Batua standard); no grammatical gender; letters ñ ç ü; ergative language, nouns in the absolutive."
+   ]
+  },
+  "gl": {
+   "name": "Galician",
+   "native_name": "Galego",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Galician (not Spanish or Portuguese): ñ, nh is not used; articles o/a; official RAG spelling."
+   ]
+  },
+  "sw": {
+   "name": "Swahili",
+   "native_name": "Kiswahili",
+   "script": "Latn",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Latin; noun classes (m-/wa-, ki-/vi-); write the singular noun; verbs in the infinitive with ku-."
+   ]
+  },
+  "af": {
+   "name": "Afrikaans",
+   "native_name": "Afrikaans",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Afrikaans; no grammatical gender; article die; accented letters ê ë é è ô û ï are mandatory where spelled."
+   ]
+  }
+ }
 }

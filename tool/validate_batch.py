@@ -3,7 +3,7 @@ import csv, glob, json, os, re, subprocess, sys
 errors = []
 
 # 1) فحص المرجع اللغوي
-for req in ["packs/LANGUAGE_RULES.md", "packs/language_rules.json", "packs/AGENT_EXPANSION_GUIDE.md"]:
+for req in ["packs/language_rules.json"]:
     if not os.path.isfile(req):
         errors.append(f"ملف مرجعي مفقود: {req}")
 

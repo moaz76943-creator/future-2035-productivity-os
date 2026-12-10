@@ -5,6 +5,7 @@ Keeps single plain lowercase words that no hand CSV already has, passing rules.c
 Rejects are counted by reason so each batch can print a report.
 """
 import collections
+import csv
 import os
 import re
 import sys
@@ -49,7 +50,7 @@ def existing_en(root):
     return {r[0] for r in db.execute("SELECT DISTINCT en FROM words WHERE en!=''")}
 
 
-def pick(root, count, skip=0, ranked=None):
+def pick(root, count, skip=0, ranked=None, held=None):
     """Returns (words, rejected Counter). `ranked` is an iterable of words by rank (default: wordfreq)."""
     if ranked is None:
         import wordfreq
@@ -64,12 +65,16 @@ def pick(root, count, skip=0, ranked=None):
             rej['function word'] += 1
         elif TOPIC.match(w):
             rej['excluded topic'] += 1
+            if held is not None:
+                held.append((w, 'excluded topic'))
         elif inflected(w, vocab):
             rej['inflected form'] += 1
         elif w in have:
             rej['already in the app'] += 1
         elif rules.concept_problem('x_' + w, {'en': w}):
             rej['blocked by content rules'] += 1
+            if held is not None:
+                held.append((w, 'screen: ' + (rules.screen(w) or 'content rules')))
         else:
             if skip > 0:
                 skip -= 1
@@ -81,9 +86,28 @@ def pick(root, count, skip=0, ranked=None):
     return out, rej
 
 
+def save_held(root, held):
+    """Appends the concepts the filters caught to packs/held/candidates_concepts.csv (no duplicates); nothing is deleted."""
+    path = os.path.join(root, 'packs', 'held', 'candidates_concepts.csv')
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    have = set()
+    if os.path.exists(path):
+        with open(path, encoding='utf-8', newline='') as f:
+            have = {r['en'] for r in csv.DictReader(f)}
+    new = [(w, why) for w, why in held if w not in have]
+    fresh = not os.path.exists(path)
+    with open(path, 'a', encoding='utf-8', newline='') as f:
+        wr = csv.writer(f)
+        if fresh:
+            wr.writerow(['en', 'reason'])
+        wr.writerows(new)
+
+
 def main(argv):
     root, count, path = argv[1], int(argv[2]), argv[3]
-    words, rej = pick(root, count, int(argv[4]) if len(argv) > 4 else 0)
+    held = []
+    words, rej = pick(root, count, int(argv[4]) if len(argv) > 4 else 0, held=held)
+    save_held(root, held)
     with open(path, 'w', encoding='utf-8') as f:
         f.write('\n'.join(words) + '\n')
     print(f'picked {len(words)}; rejected: ' + ', '.join(f'{k}={v}' for k, v in rej.most_common()))

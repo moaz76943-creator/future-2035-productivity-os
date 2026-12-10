@@ -3,7 +3,7 @@
 A pack word like German `v_de_01501 = "der Radweg"` has no concept key, so before this module its
 only bridge to other app languages was one Arabic meaning (and often none). Now each such word can
 carry `gloss: {"en": "bike lane", "hi": "साइकिल लेन", "ar": "مسار الدراجات"}` so the app can explain
-it in English, Hindi or Arabic. Hindi is the hub language (packs/expansion_config.json).
+it in English, Hindi or Arabic. Hindi is the hub language (packs/language_rules.json).
 
 Everything here is deterministic validation; models only propose, the critic reviews.
 """

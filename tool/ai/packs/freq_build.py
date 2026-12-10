@@ -21,7 +21,10 @@ import wordindex_reports as rep  # noqa: E402
 
 
 
-def word_ok(word, lang, root='.'):
+REPO = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..'))
+
+
+def word_ok(word, lang, root=REPO):
     """None when fine, else the reason. Uses the project's own checks and the script from languages.json."""
     w = word.strip()
     if not w:
@@ -51,7 +54,12 @@ def topic_clash(db, lang, branch, word, en, taken):
                            (lang, branch, key[2], en)).fetchone())
 
 
-def build(rows_files, langs, branch, root='.'):
+def hold(held, kind, lang, branch, en, word, reason):
+    if held is not None and word:
+        held.append({'kind': kind, 'lang': lang, 'branch': branch, 'en': en, 'word': word, 'reason': reason})
+
+
+def build(rows_files, langs, branch, root=REPO, held=None):
     """Returns (csv_rows, added Counter, rejected Counter of (lang, reason))."""
     db = wordindex.connect(root) if os.path.isdir(os.path.join(root, 'packs')) else None
     seen, out, taken = set(), [], {}
@@ -70,9 +78,12 @@ def build(rows_files, langs, branch, root='.'):
                     continue
                 if freq_candidates.TOPIC.match(en) or rules.concept_problem(hand.concept_id(en), {'en': en}):
                     rej[('-', 'English concept blocked')] += 1
+                    hold(held, 'concept', '-', parts[2 + len(langs)].strip() if len(parts) > 2 + len(langs) else branch, en, en,
+                         'screen: ' + (rules.screen(en) or 'content rules'))
                     continue
                 if word_ok(cells['ar'], 'ar', root):
                     rej[('ar', word_ok(cells['ar'], 'ar', root))] += 1
+                    hold(held, 'word', 'ar', branch, en, cells['ar'], word_ok(cells['ar'], 'ar', root))
                     continue            # the Arabic pivot is required for a shared concept
                 row = {'branch': parts[2 + len(langs)].strip() if len(parts) > 2 + len(langs) and parts[2 + len(langs)].strip() else branch, 'en': en, 'ar': cells['ar']}
                 for lg in langs:
@@ -82,6 +93,7 @@ def build(rows_files, langs, branch, root='.'):
                     if why:
                         row[lg] = ''
                         rej[(lg, why)] += 1
+                        hold(held, 'word', lg, row['branch'], en, cells[lg], why)
                     else:
                         row[lg] = cells[lg]
                         added[lg] += 1
@@ -93,13 +105,20 @@ def build(rows_files, langs, branch, root='.'):
 
 def main(argv):
     root, branch, name, langs, files = argv[1], argv[2], argv[3], argv[4].split(','), argv[5:]
-    out, added, rej = build(files, langs, branch, root)
+    held = []
+    out, added, rej = build(files, langs, branch, root, held)
     path = os.path.join(root, 'packs', 'hand', f'{name}.csv')
+    held_path = os.path.join(root, 'packs', 'held', f'{name}.csv')
+    os.makedirs(os.path.dirname(held_path), exist_ok=True)
+    with open(held_path, 'w', encoding='utf-8', newline='') as f:   # rejects are HELD for the owner, never silently dropped
+        w = csv.DictWriter(f, ['kind', 'lang', 'branch', 'en', 'word', 'reason'])
+        w.writeheader()
+        w.writerows(held)
     with open(path, 'w', encoding='utf-8', newline='') as f:
         w = csv.DictWriter(f, ['branch', 'en', 'ar'] + langs)
         w.writeheader()
         w.writerows(out)
-    print(f'{path}: {len(out)} concepts; added per language: {dict(added)}')
+    print(f'{path}: {len(out)} concepts; added per language: {dict(added)}; held for review: {len(held)} -> {held_path}')
     for (lg, why), n in rej.most_common():
         print(f'  rejected {n:4d}  {lg:3s} {why}')
 
