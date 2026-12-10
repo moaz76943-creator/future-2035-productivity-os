@@ -231,7 +231,7 @@ LANG['fr'] = """001 Pourrais-tu clarifier ce point
 065 Hache finement les oignons
 066 Éteins la cuisinière
 067 Mon téléphone n'a plus de batterie
-068 J'ai perdu la connexion wi-fi
+068 J'ai perdu la connexion wifi
 069 As-tu essayé de redémarrer
 070 L'application a besoin d'une mise à jour
 071 Mon stockage est presque plein

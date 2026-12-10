@@ -169,7 +169,7 @@ Danes se vam oglasim
 Pošljite to do jutri, prosim
 Ali vsi vidijo moj zaslon
 Želim nekaj dodati
-S moje strani je to vse
+Z moje strani je to vse
 Lahko to razložite še enkrat
 Kako se reče ta beseda
 Kaj je za domačo nalogo

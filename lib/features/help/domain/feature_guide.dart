@@ -73,6 +73,14 @@ final featureGuide = <GuideEntry>[
     answer: (l) => l.faqSoundsA,
   ),
   GuideEntry(
+    id: 'reading',
+    route: Routes.reading,
+    icon: Icons.menu_book_rounded,
+    hue: ModuleHue.notes,
+    question: (l) => l.faqReadingQ,
+    answer: (l) => l.faqReadingA,
+  ),
+  GuideEntry(
     id: 'calendar',
     route: Routes.calendar,
     icon: Icons.event_rounded,

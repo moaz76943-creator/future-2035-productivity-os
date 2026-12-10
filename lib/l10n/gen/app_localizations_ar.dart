@@ -4476,6 +4476,12 @@ class AppLocalizationsAr extends AppLocalizations {
       'شغّل حتى ستة تسجيلات حقيقية، واضبط مستوى كل منها، واحفظ المزيج باسم. تستمر في الخلفية، ويمكن لمؤقت النوم إيقافها. لا تُستخدم أي موسيقى.';
 
   @override
+  String get faqReadingQ => 'كيف أقرأ نصوصي الخاصة؟';
+
+  @override
+  String get faqReadingA => 'افتح استوديو القراءة وأضف نصاً أو ملفاً واقرأه بطريقتك. المس جملة لتسمعها وتحفظها كبطاقة. ويمكن تشغيل أصوات طبيعة هادئة أثناء القراءة.';
+
+  @override
   String get faqCalendarQ => 'هل يعرض التقويم التاريخ الهجري؟';
 
   @override

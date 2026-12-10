@@ -265,7 +265,7 @@ LANG['ca'] = """001 Podries aclarir aquest punt
 019 Puc fer servir els teus apunts
 020 He aprovat l'examen
 021 Com es pronuncia això
-022 Aquest any em gradúo
+022 Aquest any em graduo
 023 Quines assignatures cursos
 024 On és l'aula magna
 025 Tens germans

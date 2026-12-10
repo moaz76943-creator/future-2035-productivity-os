@@ -4361,6 +4361,12 @@ class AppLocalizationsLv extends AppLocalizations {
       'Ieslēdziet līdz sešiem īstiem ierakstiem, iestatiet katra skaļumu un saglabājiet miksu ar nosaukumu. Tie skan fonā, un miega taimeris var tos apturēt. Mūzika netiek izmantota.';
 
   @override
+  String get faqReadingQ => 'Kā lasīt savus tekstus?';
+
+  @override
+  String get faqReadingA => 'Atveriet Lasīšanas studiju, pievienojiet tekstu vai failu un lasiet pa savam. Pieskarieties teikumam, lai to dzirdētu un saglabātu kā kartīti. Lasot var skanēt mierīgas dabas skaņas.';
+
+  @override
   String get faqCalendarQ => 'Vai kalendārs var rādīt hidžras datumus?';
 
   @override

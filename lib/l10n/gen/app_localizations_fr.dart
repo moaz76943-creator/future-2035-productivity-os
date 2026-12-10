@@ -4347,6 +4347,12 @@ class AppLocalizationsFr extends AppLocalizations {
       'Activez jusqu’à six enregistrements réels, réglez chaque volume et enregistrez le mélange sous un nom. Ils continuent en arrière-plan et une minuterie peut les arrêter. Aucune musique n’est utilisée.';
 
   @override
+  String get faqReadingQ => 'Comment lire mes propres textes ?';
+
+  @override
+  String get faqReadingA => 'Ouvrez l\'Atelier de lecture, ajoutez un texte ou un fichier et lisez à votre façon. Touchez une phrase pour l\'écouter et l\'enregistrer comme carte. Des sons de la nature discrets peuvent jouer pendant la lecture.';
+
+  @override
   String get faqCalendarQ => 'Le calendrier affiche-t-il les dates de l’Hégire ?';
 
   @override

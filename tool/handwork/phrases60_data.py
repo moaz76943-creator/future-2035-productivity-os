@@ -298,7 +298,7 @@ LANG['ca'] = """001 On és el control de seguretat
 052 Si us plau, mantingueu una distància segura
 053 Em fa mal la gola
 054 Em fa mal una dent
-055 Respira fons, si us plau
+055 Respira profundament, si us plau
 056 Beu molta aigua
 057 On és la farmàcia més propera
 058 Tinc un termini molt ajustat

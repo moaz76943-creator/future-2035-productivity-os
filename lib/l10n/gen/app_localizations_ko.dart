@@ -4103,6 +4103,12 @@ class AppLocalizationsKo extends AppLocalizations {
       '실제 녹음을 최대 6개까지 켜고 각각 음량을 맞춘 뒤 이름을 붙여 믹스를 저장하세요. 백그라운드에서도 계속 재생되며 수면 타이머로 멈출 수 있어요. 음악은 사용하지 않습니다.';
 
   @override
+  String get faqReadingQ => '내 글은 어떻게 읽나요?';
+
+  @override
+  String get faqReadingA => '읽기 스튜디오를 열고 글이나 파일을 추가해 나만의 방식으로 읽어 보세요. 문장을 탭하면 소리를 듣고 카드로 저장할 수 있어요. 읽는 동안 잔잔한 자연의 소리를 틀 수 있어요.';
+
+  @override
   String get faqCalendarQ => '캘린더에 히즈라력 날짜를 표시할 수 있나요?';
 
   @override

@@ -4309,6 +4309,12 @@ class AppLocalizationsHu extends AppLocalizations {
       'Kapcsolj be legfeljebb hat valódi felvételt, állítsd be mindegyik hangerejét, és mentsd el a keveréket egy névvel. A háttérben szólnak tovább, és egy elalvási időzítő leállíthatja őket. Zenét nem használunk.';
 
   @override
+  String get faqReadingQ => 'Hogyan olvasom a saját szövegeimet?';
+
+  @override
+  String get faqReadingA => 'Nyisd meg az Olvasóstúdiót, adj hozzá egy szöveget vagy fájlt, és olvasd a saját módodon. Érints meg egy mondatot, hogy meghallgasd és kártyaként elmentsd. Olvasás közben halk természeti hangok szólhatnak.';
+
+  @override
   String get faqCalendarQ => 'Meg tudja jeleníteni a naptár a hidzsra szerinti dátumokat?';
 
   @override
