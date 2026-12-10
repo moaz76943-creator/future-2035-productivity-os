@@ -1,0 +1,150 @@
+branch,en,ar,nb,ca,sk,da,lv,sl,lt,fil,id
+life.clothing,fabric,قماش,stoff,teixit,látka,stof,audums,tkanina,audinys,tela,kain
+life.clothing,handkerchief,منديل,lommetørkle,mocador,,,,,,panyo,saputangan
+life.clothing,headband,عصابة رأس,hodebånd,diadema,,,galvas lente,,,,ikat kepala
+life.clothing,jeans,جينز,jeans,texans,,jeans,džinsi,kavbojke,džinsai,maong,
+life.clothing,shorts,شورت,shorts,pantalons curts,kraťasy,shorts,šorti,kratke hlače,šortai,,celana pendek
+life.clothing,shawl,شال,sjal,xal,šál,,šalle,šal,,,selendang
+life.clothing,t-shirt,تيشيرت,t-skjorte,samarreta,tričko,t-shirt,t-krekls,majica,marškinėliai,kamiseta,kaus
+life.clothing,kimono,كيمونو,kimono,quimono,kimono,kimono,,,,,kimono
+life.body_health,hip,ورك,hofte,maluc,,hofte,,bok,klubas,balakang,pinggul
+life.body_health,pancreas,بنكرياس,bukspyttkjertel,pàncrees,pankreas,,aizkuņģa dziedzeris,,kasa,,pankreas
+life.body_health,esophagus,مريء,spiserør,esòfag,,,barības vads,požiralnik,,,kerongkongan
+life.body_health,ligament,رباط,leddbånd,lligament,väz,,saite,vez,raištis,,
+life.body_health,neuron,عصبون,nevron,neurona,,,,,,,neuron
+life.body_health,cartilage,غضروف,brusk,cartílag,,brusk,,hrustanec,,,tulang rawan
+life.appearance,freckles,نمش,fregner,pigues,,,,,,,
+life.appearance,mustache,شارب,bart,,fúzy,overskæg,ūsas,brki,ūsai,,kumis
+life.appearance,bald,أصلع,skallet,calb,,skaldet,,,plikas,kalbo,botak
+life.appearance,slim,نحيف,slank,,štíhly,slank,slaids,vitek,,,langsing
+life.body_health,dermatitis,التهاب الجلد,dermatitt,dermatitis,,,,dermatitis,,dermatitis,
+life.body_health,lymph,لمف,lymfe,limfa,,,,,,,getah bening
+life.body_health,malnutrition,سوء التغذية,underernæring,desnutrició,,,,podhranjenost,,malnutrisyon,
+life.cooking_methods,soak,ينقع,bløtlegge,remullar,namočiť,,,,,,merendam
+life.cooking_methods,grate,يبشر,rive,ratllar,,rive,,,,,
+life.cooking_methods,grind,يطحن,male,moldre,,male,,,malti,,menggiling
+life.cooking_methods,strain,يصفي,sile,colar,,si,,,,,menyaring
+life.cooking_methods,defrost,يذيب الثلج,tine,descongelar,,,,,,tunawin,mencairkan
+life.cooking_methods,fill,يحشو,fylle,omplir,naplniť,fylde,piepildīt,napolniti,pildyti,punuin,mengisi
+life.cooking_methods,spread,يدهن,smøre,untar,,smøre,,,,,
+life.cooking_methods,squeeze,يعصر,presse,esprémer,,presse,spiest,stisniti,spausti,pisilin,memeras
+life.drinks,herbal tea,شاي أعشاب,urtete,infusió,bylinkový čaj,,zāļu tēja,zeliščni čaj,žolelių arbata,,teh herbal
+life.drinks,drinking water,ماء الشرب,drikkevann,aigua potable,pitná voda,drikkevand,dzeramais ūdens,pitna voda,geriamas vanduo,inuming tubig,air minum
+life.drinks,cold water,ماء بارد,kaldt vann,aigua freda,studená voda,koldt vand,auksts ūdens,hladna voda,šaltas vanduo,malamig na tubig,air dingin
+life.drinks,warm water,ماء دافئ,varmt vann,aigua calenta,teplá voda,varmt vand,silts ūdens,topla voda,šiltas vanduo,maligamgam na tubig,air hangat
+life.drinks,fruit juice,عصير فواكه,fruktjuice,suc de fruita,ovocný džús,,augļu sula,sadni sok,vaisių sultys,,jus buah
+life.family_traits,ambitious,طموح,ambisiøs,ambiciós,ambiciózny,ambitiøs,ambiciozs,ambiciozen,ambicingas,ambisyoso,ambisius
+life.family_traits,diplomatic,دبلوماسي,diplomatisk,diplomàtic,diplomatický,diplomatisk,,diplomatski,,,
+life.family_traits,disciplined,منضبط,disiplinert,disciplinat,,,,,,disiplinado,
+life.family_traits,respectful,محترم,respektfull,respectuós,,,,spoštljiv,,,
+life.family_traits,independent,مستقل,uavhengig,independent,nezávislý,uafhængig,neatkarīgs,neodvisen,nepriklausomas,,mandiri
+life.family_traits,imaginative,خيالي,fantasifull,imaginatiu,,,,domiseln,,malikhain,imajinatif
+life.family_traits,obedient,مطيع,lydig,obedient,poslušný,,paklausīgs,,,,patuh
+life.family_traits,tolerant,متسامح,tolerant,tolerant,,tolerant,,,,,toleran
+life.personality,sensitive,حساس,følsom,sensible,citlivý,følsom,jūtīgs,občutljiv,jautrus,sensitibo,sensitif
+life.personality,quiet,هادئ الطبع,stille,,tichý,stille,kluss,tih,tylus,tahimik,tenang
+life.personality,rude,فظ,uhøflig,groller,hrubý,,rupjš,,grubus,bastos,kasar
+life.personality,serious,جاد,seriøs,seriós,vážny,seriøs,nopietns,resen,rimtas,seryoso,serius
+life.personality,talkative,ثرثار,pratsom,xerraire,,,,zgovoren,,madaldal,cerewet
+life.personality,impatient,قليل الصبر,utålmodig,impacient,,utålmodig,,,,,tidak sabar
+life.personality,forgetful,كثير النسيان,glemsom,,,,,,,,pelupa
+life.personality,adventurous,مغامر,eventyrlysten,aventurer,dobrodružný,,,,,mapangahas,
+life.feelings,peaceful,مسالم,fredelig,pacífic,,fredelig,,,taikus,mapayapa,damai
+life.feelings,restless,قلق,rastløs,,,rastløs,,,,,gelisah
+life.feelings,pessimistic,متشائم,pessimistisk,pessimista,,pessimistisk,,,,,pesimis
+life.feelings,nostalgic,حنين,nostalgisk,nostàlgic,,nostalgisk,,,,,
+life.feelings,disappointed,خائب الأمل,skuffet,decebut,sklamaný,skuffet,,,,,kecewa
+life.feelings,frustrated,محبط,frustrert,frustrat,frustrovaný,frustreret,,,,,frustrasi
+life.feelings,envious,حسود,misunnelig,envejós,,misundelig,,,,naiinggit,iri
+life.feelings,indifferent,غير مبال,likegyldig,indiferent,ľahostajný,ligeglad,vienaldzīgs,ravnodušen,abejingas,,acuh
+life.food_drink,ingredient,مكوّن,ingrediens,ingredient,prísada,ingrediens,sastāvdaļa,sestavina,ingredientas,sangkap,bahan
+life.food_drink,recipe,وصفة,oppskrift,recepta,recept,opskrift,recepte,recept,receptas,,resep
+life.food_drink,flavor,نكهة,smak,gust,chuť,smag,garša,okus,skonis,lasa,rasa
+life.food_drink,protein,بروتين,protein,proteïna,bielkovina,protein,,beljakovina,baltymas,protina,protein
+life.food_drink,waffle,وافل,vaffel,gofre,,vaffel,,,,,
+life.food_drink,pepper,فلفل,pepper,pebre,čierne korenie,peber,pipari,poper,pipirai,paminta,lada
+life.food_drink,spicy,حار,krydret,picant,,krydret,,pekoč,aštrus,maanghang,pedas
+life.food_drink,sour,حامض,sur,àcid,kyslý,sur,,kisel,rūgštus,maasim,asam
+life.food_drink,vegetarian,نباتي,vegetarianer,vegetarià,vegetarián,vegetar,veģetārietis,,vegetaras,,vegetarian
+life.meat_fish,oyster,محار,østers,ostra,,østers,,,,talaba,tiram
+life.meat_fish,rabbit meat,لحم أرنب,kaninkjøtt,carn de conill,,,truša gaļa,,,karne ng kuneho,daging kelinci
+life.meat_fish,duck meat,لحم بط,,carn d'ànec,,,pīļu gaļa,,,karne ng pato,daging bebek
+life.meat_fish,fish market,سوق السمك,fiskemarked,mercat de peix,rybí trh,,zivju tirgus,ribja tržnica,žuvų turgus,palengke ng isda,pasar ikan
+life.meat_fish,dried fish,سمك مجفف,tørket fisk,peix sec,,tørret fisk,,,džiovinta žuvis,tuyo,ikan kering
+life.meat_fish,fried fish,سمك مقلي,stekt fisk,peix fregit,,stegt fisk,cepta zivs,,kepta žuvis,pritong isda,ikan goreng
+life.meat_fish,chicken wing,جناح دجاج,,ala de pollastre,kuracie krídlo,,vistas spārns,,,pakpak ng manok,sayap ayam
+life.meat_fish,chicken leg,ساق دجاج,kyllinglår,cuixa de pollastre,kuracie stehno,,,piščančje stegno,,hita ng manok,paha ayam
+life.medical,capsule,كبسولة,kapsel,càpsula,kapsula,kapsel,kapsula,kapsula,kapsulė,kapsula,kapsul
+life.medical,syringe,حقنة,,xeringa,striekačka,sprøjte,,,,,suntik
+life.medical,stethoscope,سماعة طبية,stetoskop,estetoscopi,,,,,,,
+life.medical,checkup,فحص دوري,helsesjekk,,,,,,,,
+life.medical,emergency room,غرفة الطوارئ,akuttmottak,urgències,pohotovosť,skadestue,,,,,unit gawat darurat
+life.medical,operating room,غرفة العمليات,operasjonsstue,quiròfan,operačná sála,,operāciju zāle,,,,ruang operasi
+life.medical,face mask,كمامة,ansiktsmaske,mascareta,,,sejas maska,,veido kaukė,,masker wajah
+life.medical,sick leave,إجازة مرضية,sykemelding,baixa mèdica,,,,bolniški dopust,,,cuti sakit
+life.medical,side effect,أثر جانبي,bivirkning,efecte secundari,vedľajší účinok,bivirkning,,stranski učinek,šalutinis poveikis,,efek samping
+life.medical,test result,نتيجة الفحص,testresultat,,výsledok testu,,testa rezultāts,rezultat testa,testo rezultatas,resulta ng pagsusuri,hasil tes
+life.personal_care,lipstick,أحمر شفاه,leppestift,pintallavis,rúž,læbestift,lūpu krāsa,,,lipstick,lipstik
+life.personal_care,nail polish,طلاء أظافر,neglelakk,esmalt d'ungles,lak na nechty,neglelak,nagu laka,lak za nohte,nagų lakas,,cat kuku
+life.personal_care,sunglasses,نظارة شمسية,solbriller,ulleres de sol,slnečné okuliare,solbriller,saulesbrilles,sončna očala,akiniai nuo saulės,salaming pang-araw,kacamata hitam
+life.personal_care,manicure,مانيكير,manikyr,manicura,,manicure,manikīrs,,manikiūras,,
+life.personal_care,hair clip,مشبك شعر,hårspenne,pinça de cabell,,,,,,,jepit rambut
+life.personal_care,lip balm,مرطب شفاه,leppepomade,bàlsam labial,balzam na pery,,lūpu balzams,balzam za ustnice,lūpų balzamas,,
+life.personal_care,shaving cream,كريم حلاقة,barberskum,escuma d'afaitar,pena na holenie,,,pena za britje,skutimosi putos,,busa cukur
+life.personal_care,body lotion,لوشن الجسم,,crema corporal,,,,losjon za telo,,,
+life.personal_care,toothpick,عود أسنان,tannpirker,escuradents,,,,,,,tusuk gigi
+life.personal_care,shower gel,جل استحمام,dusjsåpe,gel de dutxa,,,,,,,sabun mandi
+life.hobbies,origami,أوريغامي,origami,origami,origami,,,,,,origami
+life.hobbies,meditation,تأمل,meditasjon,meditació,meditácia,meditation,meditācija,meditacija,meditacija,,meditasi
+life.hobbies,rock climbing,تسلق الصخور,klatring,escalada,lezenie,klatring,,plezanje,,,panjat tebing
+life.hobbies,horse riding,ركوب الخيل,ridning,equitació,,ridning,jāšana,jahanje,jodinėjimas,,berkuda
+life.hobbies,baking,خبز الحلويات,baking,,pečenie,bagning,,peka,kepimas,,
+life.hobbies,stamp collecting,جمع الطوابع,frimerkesamling,col·lecció de segells,zbieranie známok,,,zbiranje znamk,pašto ženklų rinkimas,,koleksi perangko
+life.hobbies,coin collecting,جمع العملات,myntsamling,col·lecció de monedes,zbieranie mincí,,,zbiranje kovancev,monetų rinkimas,,koleksi koin
+life.kids_play,teddy bear,دب محشو,bamse,os de peluix,,bamse,rotaļu lācītis,,pliušinis meškiukas,,
+life.kids_play,rattle,خشخيشة,rangle,sonall,,,,,,,
+life.kids_play,toy box,صندوق ألعاب,,caixa de joguines,,,rotaļlietu kaste,zaboj za igrače,žaislų dėžė,kahon ng laruan,kotak mainan
+life.kids_play,toy train,قطار لعبة,leketog,tren de joguina,vláčik,,rotaļu vilciens,,žaislinis traukinys,laruang tren,kereta mainan
+life.kids_play,paper plane,طائرة ورقية,papirfly,avió de paper,papierové lietadlo,,papīra lidmašīna,papirnato letalo,popierinis lėktuvas,eroplanong papel,pesawat kertas
+life.kids_play,paper boat,قارب ورقي,,vaixell de paper,papierová loď,,,,,bangkang papel,perahu kertas
+life.kids_play,bubbles,فقاعات,bobler,bombolles,bubliny,bobler,burbuļi,mehurčki,burbulai,bula,gelembung
+life.kids_play,spinning top,فرفارة,snurrebass,baldufa,,,,,,,
+life.kids_play,coloring pencils,أقلام تلوين,fargeblyanter,,farebné ceruzky,,,,,kulay na lapis,pensil warna
+life.relationships,gift,هدية,gave,regal,darček,gave,dāvana,darilo,dovana,regalo,hadiah
+life.relationships,invitation,دعوة,invitasjon,invitació,pozvánka,,ielūgums,vabilo,kvietimas,imbitasyon,undangan
+life.relationships,granddaughter,حفيدة,,néta,vnučka,,mazmeita,vnukinja,anūkė,,
+life.relationships,grandson,حفيد,,nét,vnuk,,mazdēls,vnuk,anūkas,,
+life.relationships,mother-in-law,حماة,svigermor,sogra,svokra,svigermor,,,,,
+life.relationships,father-in-law,حما,svigerfar,sogre,svokor,svigerfar,,,,,
+life.relationships,sister-in-law,أخت الزوج,svigerinne,cunyada,,svigerinde,,,,,ipar
+life.relationships,firstborn,بكر,førstefødte,primogènit,prvorodený,førstefødte,,prvorojenec,pirmagimis,panganay,anak sulung
+life.relationships,younger brother,أخ أصغر,lillebror,germà petit,mladší brat,lillebror,jaunākais brālis,mlajši brat,jaunesnysis brolis,,adik laki-laki
+life.relationships,younger sister,أخت صغرى,lillesøster,germana petita,mladšia sestra,lillesøster,jaunākā māsa,mlajša sestra,jaunesnioji sesuo,,adik perempuan
+life.relationships,elder brother,أخ أكبر,storebror,germà gran,starší brat,storebror,vecākais brālis,starejši brat,vyresnysis brolis,kuya,kakak laki-laki
+life.relationships,elder sister,أخت كبرى,storesøster,germana gran,staršia sestra,storesøster,vecākā māsa,starejša sestra,vyresnioji sesuo,ate,kakak perempuan
+life.relationships,offspring,ذرية,avkom,descendència,,afkom,pēcnācējs,,palikuonis,supling,keturunan
+home.tools_repair,workshop,ورشة,verksted,taller,dielňa,værksted,darbnīca,delavnica,dirbtuvė,pagawaan,bengkel
+home.tools_repair,vise,ملزمة,skrustikke,,,,,,,,
+home.tools_repair,safety goggles,نظارات واقية,vernebriller,ulleres de protecció,ochranné okuliare,,,zaščitna očala,apsauginiai akiniai,,kacamata pengaman
+home.tools_repair,adhesive tape,شريط لاصق,teip,cinta adhesiva,lepiaca páska,tape,,lepilni trak,lipni juosta,,
+life.greetings_manners,afternoon,بعد الظهر,ettermiddag,tarda,popoludnie,eftermiddag,pēcpusdiena,popoldne,popietė,hapon,sore
+life.daily_routine,unwind,استرخاء,slappe av,,,slappe af,atpūsties,sprostiti se,atsipalaiduoti,magpahinga,bersantai
+life.daily_routine,drowsy,نعسان,søvnig,endormiscat,,,,zaspan,,inaantok,mengantuk
+life.daily_routine,oversleep,الإفراط في النوم,sove over,,zaspať,sove over,,zaspati,,,
+life.daily_routine,warm-up,إحماء,oppvarming,escalfament,,opvarmning,iesildīšanās,ogrevanje,apšilimas,,pemanasan
+life.greetings_manners,greet,يحيي,hilse,saludar,pozdraviť,hilse,,pozdraviti,sveikinti,bumati,menyapa
+life.greetings_manners,politeness,تهذيب,,,,,,,mandagumas,,kesopanan
+life.greetings_manners,excuse,عذر,,excusa,výhovorka,,attaisnojums,izgovor,pasiteisinimas,,
+life.senses,echo,صدى,ekko,eco,ozvena,ekko,atbalss,odmev,aidas,alingawngaw,gema
+life.senses,scent,رائحة عطرة,duft,olor,vôňa,duft,smarža,,kvapas,,aroma
+life.senses,shine,لمعان,skinne,brillar,žiariť,skinne,spīdēt,,,,bersinar
+life.senses,sharp,حاد,skarp,agut,ostrý,skarp,ass,oster,aštrus,matalas,tajam
+life.senses,heavy,ثقيل,tung,pesat,ťažký,tung,smags,težek,sunkus,mabigat,berat
+life.senses,dry,جاف,tørr,sec,suchý,tør,sauss,suh,sausas,tuyo,kering
+life.senses,light weight,خفيف,lett,lleuger,ľahký,let,viegls,lahek,lengvas,magaan,ringan
+life.food_drink,aroma,رائحة عطرة,aroma,aroma,,aroma,aromāts,aroma,aromatas,bango,aroma
+life.restaurant,delicacy,طبق شهي,delikatesse,,pochúťka,delikatesse,,poslastica,,,
+home.colors,pearl,لؤلؤي,perle,perla,perla,perle,pērle,biser,perlas,,mutiara
+home.colors,platinum,بلاتيني,platina,platí,,platin,,,platina,,
+home.colors,lime,ليموني فاتح,lime,llima,,lime,,,,dayap,jeruk nipis
+life.clothing,sarong,إزار,sarong,,,,,,,,sarung
