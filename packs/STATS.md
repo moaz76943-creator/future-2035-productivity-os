@@ -1,10 +1,10 @@
 # Word packs status
 
-Updated 2026-12-10 02:39 UTC (written by the pack agent).
+Updated 2026-12-10 02:46 UTC (written by the pack agent).
 
-- shared concepts (English): **7360**
+- shared concepts (English): **7363**
 - languages: **127**
-- words in all packs: **409056**
+- words in all packs: **413069**
 
 | language | words | on shared concepts | list words | list words with a bridge (gloss or Arabic) | spot-check error rate |
 |---|---:|---:|---:|---:|---:|
@@ -47,20 +47,20 @@ Updated 2026-12-10 02:39 UTC (written by the pack agent).
 | sk | 4747 | 4707 | 40 | 0 | - |
 | fil | 4643 | 4585 | 58 | 24 | - |
 | nb | 4519 | 4477 | 42 | 12 | - |
+| et | 4486 | 4422 | 64 | 22 | - |
+| lt | 4465 | 4412 | 53 | 12 | - |
+| mk | 4465 | 4411 | 54 | 15 | - |
+| sq | 4464 | 4416 | 48 | 0 | - |
+| gl | 4436 | 4372 | 64 | 21 | - |
+| af | 4431 | 4370 | 61 | 19 | - |
 | sw | 4263 | 3077 | 1186 | 0 | - |
 | lv | 4065 | 3852 | 213 | 15 | - |
 | bs | 4064 | 4012 | 52 | 19 | - |
 | kk | 4015 | 3337 | 678 | 238 | - |
-| et | 3872 | 3831 | 41 | 22 | - |
 | be | 3859 | 3820 | 39 | 20 | - |
-| lt | 3850 | 3819 | 31 | 12 | - |
-| sq | 3845 | 3820 | 25 | 0 | - |
-| gl | 3820 | 3778 | 42 | 21 | - |
 | mn | 3820 | 3143 | 677 | 0 | - |
-| af | 3814 | 3775 | 39 | 19 | - |
 | te | 3784 | 3328 | 456 | 0 | - |
 | mr | 3618 | 3321 | 297 | 16 | - |
-| mk | 3533 | 3513 | 20 | 15 | - |
 | az | 3488 | 3460 | 28 | 21 | - |
 | uz | 3445 | 3434 | 11 | 0 | - |
 | is | 3397 | 3379 | 18 | 11 | - |
