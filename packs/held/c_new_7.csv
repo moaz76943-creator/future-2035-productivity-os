@@ -1,0 +1,29 @@
+kind,lang,branch,en,word,reason
+word,ar,x,boulder,صخرة كبيرة,blocked (Arabic rules)
+word,is,world.geography,gorge,gljúfur,same word as another concept in the topic
+word,fil,world.geography,gorge,bangin,same word as another concept in the topic
+word,nb,world.geography,shore,strand,same word as another concept in the topic
+word,da,world.geography,shore,kyst,same word as another concept in the topic
+word,hr,world.geography,shore,obala,same word as another concept in the topic
+word,sl,world.geography,shore,obala,same word as another concept in the topic
+word,is,world.geography,shore,strönd,same word as another concept in the topic
+word,da,life.body_health,knuckle,knogle,same word as another concept in the topic
+word,gl,life.body_health,knuckle,nocello,same word as another concept in the topic
+word,hr,life.body_health,knuckle,zglob,same word as another concept in the topic
+word,sk,life.body_health,knuckle,kĺb,same word as another concept in the topic
+word,sl,life.body_health,blister,mehur,same word as another concept in the topic
+word,hu,life.body_health,blister,hólyag,same word as another concept in the topic
+concept,-,life.body_health,wart,wart,screen: content rules
+word,ca,life.body_health,hiccup,singlot,blocked by content rules
+word,ca,life.body_health,nostril,narina,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,life.body_health,nostril,narina,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,life.body_health,cramp,calambre,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,life.body_health,hiccup,solucio,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.geography,rapids,perej,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.body_health,hiccup,štikútka,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.geography,stalactite,stalaktitas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.body_health,dimple,duobutė,spelling doubt: unknown to the dictionary and the frequency list
+word,eu,life.body_health,tonsil,tonsila,spelling doubt: unknown to the dictionary and the frequency list
+word,is,world.geography,stalactite,dropasteinn,spelling doubt: unknown to the dictionary and the frequency list
+word,is,life.body_health,tonsil,hálskirtill,spelling doubt: unknown to the dictionary and the frequency list
+word,is,life.body_health,dimple,spékoppur,spelling doubt: unknown to the dictionary and the frequency list
