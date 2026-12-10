@@ -39,6 +39,10 @@ Languages and scripts come from lib/l10n/languages.json, never from a hand-writt
 - `verify.py check . <lang> w1 w2` / `audit . <lang>`; policy in language_rules.json policy.verification. Translator needs key host translation.googleapis.com (owner saves it via credential form); without it C/D/noisy-doubt cells are held as unverified.
 - 400-line rule: only hand-written Dart/Kotlin/Java (tool/check_file_size.py); word CSV/JSON not limited; keep Python tools <400.
 
+## AT CAP (do not add more; real count on content-packs + merged batches)
+id, pt, zh_Hant (2026-12-10). Others still below: run `wordindex.py real .` (content-packs counts, do NOT include batches merged after the last df-packs run: add them by hand: sum of non-empty cells per language in packs/hand/*_gap_*, *_new_*.csv).
+Concept pool: most concrete nouns already exist; new concepts are found with `wordindex.py new . en words.txt` (English concepts the app lacks), then `mk.py`-style lines -> plan/fill -> `freq_build.py fill ... --verify`.
+
 ## Status
 | batch | branch | concepts | es words | fr words | state |
 |---|---|---:|---:|---:|---|
