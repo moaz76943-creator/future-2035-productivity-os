@@ -38,6 +38,8 @@ class NoModelAvailable(Exception):
 
 
 def _post(url, headers, body, timeout):
+    # Groq sits behind Cloudflare, which answers 403 "error code: 1010" to Python's default User-Agent.
+    headers = {'User-Agent': 'df-packs/1.0', **headers}
     req = urllib.request.Request(url, data=json.dumps(body).encode(), headers=headers, method='POST')
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read().decode())

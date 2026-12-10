@@ -17,6 +17,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 
 def call(url, headers, body=None):
+    headers = {'User-Agent': 'df-packs/1.0', **headers}   # Cloudflare (Groq) blocks Python's default one with error 1010
     req = urllib.request.Request(url, data=json.dumps(body).encode() if body else None, headers=headers,
                                  method='POST' if body else 'GET')
     try:
