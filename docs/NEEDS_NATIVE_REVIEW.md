@@ -137,7 +137,7 @@ No native review. Check first: `hu` "Ebben az ügyben hívom", "Később kitiszt
 - Possible wording issues to check first: tr `Bugun gunlerden ne`, ko `당신의 언어로` (formal address), hu `Hogy mondjak a koszonomot a nyelveden`, fil `Banayad na init ngayon`, el `Gevmatizo to mesimeri`, nb/da loan `weekend/boarding`, ca `Avui fa una temperatura agradable`.
 - Skipped as near-duplicates of existing concepts (partial per language): `my head hurts`, `sorry I am late`, `that is true`, `what is the price`, `it is urgent`, `when does boarding start`, `could we have a receipt` and `that was not my intention` in languages that already had them.
 
-## Cells found wrong by LanguageTool, still live in content-packs (replace when packs can be corrected)
+## Cells found wrong by LanguageTool (FIXED in content-packs on 2026-12-09)
 - de `does it contain milk`: live `Enthält das Milch`, correct `Enthält es Milch`.
 - sk `is there a toilet nearby`: live `Je tu poblízku toaleta`, correct `Je tu blízko toaleta`.
 - sl `my back hurts`: live `Bolí me hrbet`, correct `Boli me hrbet`.
