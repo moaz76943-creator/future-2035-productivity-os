@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:flutter/services.dart' show rootBundle;
 import 'package:http/http.dart' as http;
 import 'package:path_provider/path_provider.dart';
 
@@ -82,9 +83,25 @@ class GithubWordPacks implements WordPackSource {
         t,
         english: code == 'en',
         localNames: names == null ? const {} : t.localTitles(names),
+        listSections: await _listSections(code),
       );
     } on Object {
       return pack; // the old topics still work if the taxonomy cannot be read
+    }
+  }
+
+  /// Section ('group.section') of each list word of [code] (assets/taxonomy/vmap/<code>.json,
+  /// built by tool/taxonomy/vmap.py); empty when the language has none.
+  Future<Map<String, String>> _listSections(String code) async {
+    try {
+      final j = jsonDecode(await rootBundle.loadString('assets/taxonomy/vmap/$code.json'));
+      return {
+        if (j is Map)
+          for (final e in j.entries)
+            if (e.value is String) '${e.key}': e.value as String,
+      };
+    } on Object {
+      return const {};
     }
   }
 

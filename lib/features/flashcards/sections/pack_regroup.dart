@@ -4,13 +4,25 @@ import 'taxonomy.dart';
 /// A pack seen through the section system: every key 'oldBranch.concept' becomes
 /// 'group.section.concept' (same for all languages), so the pack's tree is the 2-level tree.
 extension WordPackRegroup on WordPack {
-  /// [localNames] are this language's section titles ('home', 'home.kitchen'); the English
+  /// [localNames] are this language's section titles ('home', 'home.kitchen'); [listSections] puts
+  /// the list words into sections (assets/taxonomy/vmap); the English
   /// pack gets the taxonomy's English titles, which every other language falls back to.
-  WordPack regrouped(Taxonomy t, {Map<String, String> localNames = const {}, bool english = false}) {
+  WordPack regrouped(
+    Taxonomy t, {
+    Map<String, String> localNames = const {},
+    bool english = false,
+    Map<String, String> listSections = const {},
+  }) {
+    // List words (keys without a branch) sit in the 'group.section' the language's list map gives.
+    String newKey(String key) {
+      final home = listSections[key];
+      return home == null ? t.remapKey(key) : '$home.$key';
+    }
+
     Map<String, V> remap<V>(Map<String, V> m) {
       final out = <String, V>{};
       for (final e in m.entries) {
-        out.putIfAbsent(t.remapKey(e.key), () => e.value);
+        out.putIfAbsent(newKey(e.key), () => e.value);
       }
       return out;
     }

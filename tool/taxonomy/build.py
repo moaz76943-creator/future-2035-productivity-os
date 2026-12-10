@@ -6,7 +6,7 @@ Usage: python3 tool/taxonomy/build.py [PACKS_DIR]   (PACKS_DIR holds concepts.js
 import fnmatch, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from spec_tree import TREE
-from spec_rules import R
+from spec_rules import R, EXTRA_DEFAULTS
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -89,6 +89,11 @@ def main():
             split[branch] = {k.rsplit('.', 1)[1]: v.split('.')[1] for k, v in keys.items()
                              if k.rsplit('.', 1)[0] == branch and v.split('.')[1] != defaults[branch]}
     # defaults: old branch -> leaf for every concept not listed in split (also concepts added later)
+    secs_known = {sec for _, sec in leaves.values()}
+    for b, sec in EXTRA_DEFAULTS.items():
+        if sec not in secs_known:
+            sys.exit(f'EXTRA_DEFAULTS {b}: unknown section {sec}')
+        defaults.setdefault(b, sec)
     json.dump({'version': 2, 'defaults': defaults, 'split': split,
                'oldSections': json.load(open(f'{HERE}/legacy_sections.json')),
                'leaves': {l: sec for l, (_, sec) in sorted(leaves.items()) if l != sec}},
