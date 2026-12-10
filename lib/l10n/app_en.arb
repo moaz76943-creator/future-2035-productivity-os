@@ -7293,7 +7293,7 @@
   "@readingAlign": {
     "description": "Label of the text alignment choice"
   },
-  "readingAlignCenter": "Centre",
+  "readingAlignCenter": "Center",
   "@readingAlignCenter": {
     "description": "Alignment choice: centred text"
   },
@@ -7301,11 +7301,11 @@
   "@readingAlignJustify": {
     "description": "Alignment choice: text spread to both edges"
   },
-  "readingPageColor": "Page colour",
+  "readingPageColor": "Page color",
   "@readingPageColor": {
     "description": "Label of the page background colours"
   },
-  "readingTextColor": "Text colour",
+  "readingTextColor": "Text color",
   "@readingTextColor": {
     "description": "Label of the text colours"
   },
@@ -7317,7 +7317,7 @@
   "@readingCustomTint": {
     "description": "Label of a slider that makes a custom pale page colour"
   },
-  "readingContrastWarn": "That colour would be hard to read on this page.",
+  "readingContrastWarn": "That color would be hard to read on this page.",
   "@readingContrastWarn": {
     "description": "Shown when a text colour does not contrast enough with the page"
   },

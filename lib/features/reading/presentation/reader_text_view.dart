@@ -71,7 +71,7 @@ class ReaderTextView extends StatelessWidget {
         controller: controller,
         padding: EdgeInsetsDirectional.fromSTEB(
           style.hPadding,
-          24,
+          64,
           style.hPadding,
           bottomInset,
         ),

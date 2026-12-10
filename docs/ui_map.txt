@@ -6,10 +6,10 @@
     97 lib/app/localization/app_format.dart  [AppFormat,L10nX]
    123 lib/app/localization/app_locales.dart  [SupportedLanguage,AppLocales]
     58 lib/app/localization/fallback_localizations.dart  [FallbackLocalizationsDelegate,FallbackWidgetsLocalizationsDelegate,_RtlWidgetsLocalizations]
-   167 lib/app/routing/app_router.dart
+   171 lib/app/routing/app_router.dart
     92 lib/app/routing/deep_links.dart
     22 lib/app/routing/navigation.dart
-    43 lib/app/routing/routes.dart  [Routes]
+    45 lib/app/routing/routes.dart  [Routes]
    164 lib/app/shell/app_shell.dart  [AppShell,_AppShellState,ShellScope]
     88 lib/app/shell/banner_slot.dart  [BannerSlot,_BannerSlotState]
     83 lib/app/shell/nav_icons.dart  [NavGlyphKind,NavGlyph,_NavGlyphPainter]
@@ -18,11 +18,12 @@
     16 lib/core/backup/backup_errors.dart  [BackupError,BackupException]
    395 lib/core/backup/backup_service.dart  [BackupService]
     16 lib/core/backup/backup_values.dart
-   228 lib/core/database/app_database.dart  [DatabaseNewerThanAppException,AppDatabase]
+   237 lib/core/database/app_database.dart  [DatabaseNewerThanAppException,AppDatabase]
     67 lib/core/database/database_connection.dart  [CipherUnavailableException]
     98 lib/core/database/tables/goals.dart  [Goals,GoalEntries,GoalTasks]
    340 lib/core/database/tables/projects.dart  [Projects,Milestones,Tasks]
-    19 lib/core/database/tables.dart  [Timestamps]
+    38 lib/core/database/tables/reading.dart  [ReadingTexts]
+    20 lib/core/database/tables.dart  [Timestamps]
     96 lib/core/database/upgrade_snapshot.dart  [UpgradeSnapshot]
    163 lib/core/design_system/app_theme/lux_colors.dart  [LuxColors,LuxThemeX,AppFonts]
    313 lib/core/design_system/app_theme.dart  [AppTheme]
@@ -379,6 +380,42 @@
    173 lib/features/projects/presentation/project_editor_sheet.dart  [_ProjectEditor,_ProjectEditorState]
     19 lib/features/projects/presentation/project_visuals.dart
    177 lib/features/projects/presentation/projects_screen.dart  [ProjectsScreen,_ProjectsScreenState,ProjectCard]
+   118 lib/features/reading/application/reader_state.dart  [ReaderState]
+   349 lib/features/reading/application/reading_player.dart  [ReadingPlayer]
+    91 lib/features/reading/application/reading_providers.dart  [_StoredController,ReadingStyleController,ReadingPrefsController]
+    63 lib/features/reading/data/epub_text.dart  [EpubChapter,EpubText]
+    46 lib/features/reading/data/pdf_bidi.dart  [PdfBidi]
+   321 lib/features/reading/data/pdf_objects.dart  [PdfName,PdfRef,PdfFile]
+   331 lib/features/reading/data/pdf_text.dart  [PdfText,_Font,_Content]
+    46 lib/features/reading/data/reading_ambient.dart  [ChannelReadingAmbient,MemoryReadingAmbient]
+   136 lib/features/reading/data/reading_import.dart  [ImportProblem,ImportedText,ImportResult]
+   166 lib/features/reading/data/reading_repository.dart  [ReadingSummary,ReadingRepository]
+   161 lib/features/reading/data/reading_speaker.dart  [ChannelReadingSpeaker,MemoryReadingSpeaker]
+    81 lib/features/reading/data/text_formats.dart  [TextFormats]
+    35 lib/features/reading/domain/chunk_list.dart  [ChunkList]
+    68 lib/features/reading/domain/contrast.dart  [Contrast]
+   124 lib/features/reading/domain/language_detect.dart
+    24 lib/features/reading/domain/reading_estimate.dart
+   115 lib/features/reading/domain/reading_prefs.dart  [ReadingPrefs]
+   178 lib/features/reading/domain/reading_style.dart  [ReadingFont,ReadingAlign,ReadingStyle]
+   100 lib/features/reading/domain/sentence_splitter.dart  [SentenceSplitter]
+   147 lib/features/reading/domain/text_chunker.dart  [ReadMode,PreparedText]
+    66 lib/features/reading/domain/text_cleaner.dart  [TextCleaner]
+    57 lib/features/reading/domain/text_script.dart  [TextScript,TextScripts]
+    79 lib/features/reading/domain/word_scanner.dart  [WordScanner]
+   160 lib/features/reading/presentation/add_text_sheet.dart  [_AddTextSheet,_AddTextSheetState]
+    95 lib/features/reading/presentation/ambient_sheet.dart  [_AmbientSheet,_Level]
+    77 lib/features/reading/presentation/marks_sheet.dart  [_MarksSheet]
+   166 lib/features/reading/presentation/practice_sheet.dart  [_PracticeSheet,_VoiceRow]
+   309 lib/features/reading/presentation/reader_controls.dart  [ReaderControls,_ModeSwitch,_Letter]
+   211 lib/features/reading/presentation/reader_screen.dart  [ReaderScreen,_ReaderScreenState]
+    54 lib/features/reading/presentation/reader_screen_actions.dart  [_ReaderScreenActions]
+   214 lib/features/reading/presentation/reader_text_view.dart  [ReaderTextView,ReaderBlock,_ReaderBlockState]
+   134 lib/features/reading/presentation/reading_library_screen.dart  [ReadingLibraryScreen,_TextTile]
+    40 lib/features/reading/presentation/reading_text_style.dart
+    95 lib/features/reading/presentation/style_colors.dart  [Swatches,HueSlider,_HueSliderState]
+   169 lib/features/reading/presentation/style_sheet.dart  [_StyleSheet,_StyleSheetState]
+   144 lib/features/reading/presentation/word_menu.dart  [_WordMenu,_WordMenuState]
    111 lib/features/reports/data/monthly_report.dart  [MonthlyReport,MonthlyReportService]
    187 lib/features/reports/presentation/monthly_report_sheet.dart  [_ReportSheet,_ReportSheetState]
     22 lib/features/search/application/search_providers.dart
@@ -422,7 +459,7 @@
    138 lib/features/sounds/presentation/widgets/sound_tile.dart  [SoundTile]
     68 lib/features/sounds/presentation/widgets/sounds_sections.dart
     16 lib/features/sounds/presentation/widgets/toggle_sound.dart
-   299 lib/features/spaces/presentation/spaces_screen.dart  [SpacesScreen,_Space,_Featured]
+   306 lib/features/spaces/presentation/spaces_screen.dart  [SpacesScreen,_Space,_Featured]
     61 lib/features/tasks/application/tasks_providers.dart  [TaskFilterController]
    137 lib/features/tasks/data/tasks_repository/relations.dart  [TaskRelations]
    100 lib/features/tasks/data/tasks_repository/task_status.dart  [TaskStatus,TaskFilter,TaskDraft]

@@ -109,7 +109,8 @@ class _TextTile extends ConsumerWidget {
                           style: context.text.titleMedium,
                         ),
                       ),
-                      Flexible(flex: 0, child: Text(item.source.toUpperCase(), style: context.text.labelSmall)),
+                      if (item.source != 'paste')
+                        Flexible(flex: 0, child: Text(item.source.toUpperCase(), style: context.text.labelSmall)),
                     ],
                   ),
                   const SizedBox(height: 6),
