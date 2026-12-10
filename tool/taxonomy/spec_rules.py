@@ -190,6 +190,8 @@ EXTRA_DEFAULTS = {
  'life.polite_phrases': 'polite_ask', 'basics.questions': 'asking',
  'basics.numbers_and_time': 'numbers', 'verbs.present': 'verbs_daily',
  'verbs.future': 'verbs_daily', 'verbs.past': 'verbs_daily', 'home.core_verbs': 'verbs_daily',
+ 'common.people': 'jobs', 'common.objects': 'garden_tools', 'common.verbs': 'verbs_daily',
+ 'common.qualities': 'adjectives', 'common.ideas': 'verbs_mind',
  'health.body_and_wellbeing.general': 'body', 'home.food_and_drink.general': 'pantry',
  'basics.numbers_and_time.general': 'numbers', 'basics.questions.general': 'asking',
  'life.weather_and_nature.pt-BR.life.2': 'weather_env', 'life.weather_and_nature.de.life.2': 'weather_env',
