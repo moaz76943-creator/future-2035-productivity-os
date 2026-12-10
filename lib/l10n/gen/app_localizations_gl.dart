@@ -4317,12 +4317,6 @@ class AppLocalizationsGl extends AppLocalizations {
       'Activa ata seis gravacións reais, axusta o volume de cada unha e garda a mestura cun nome. Seguen soando en segundo plano e un temporizador de sono pode detelas. Non se usa música.';
 
   @override
-  String get faqReadingQ => 'Como leo os meus propios textos?';
-
-  @override
-  String get faqReadingA => 'Abre o Estudo de lectura, engade un texto ou un ficheiro e le á túa maneira. Toca unha frase para escoitala e gardala como tarxeta. Mentres le poden soar sons suaves da natureza.';
-
-  @override
   String get faqCalendarQ => 'O calendario pode amosar datas da héxira?';
 
   @override
@@ -5526,4 +5520,11 @@ class AppLocalizationsGl extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Imaxe predeterminada';
+
+  @override
+  String get faqReadingQ => 'Como leo os meus propios textos?';
+
+  @override
+  String get faqReadingA =>
+      'Abre o Estudo de lectura, engade un texto ou un ficheiro e le á túa maneira. Toca unha frase para escoitala e gardala como tarxeta. Mentres le poden soar sons suaves da natureza.';
 }

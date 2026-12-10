@@ -4209,12 +4209,6 @@ class AppLocalizationsMs extends AppLocalizations {
       'Hidupkan sehingga enam rakaman sebenar, tetapkan kelantangan setiap satu dan simpan campuran dengan nama. Ia terus dimainkan di latar belakang, dan pemasa tidur boleh menghentikannya. Tiada muzik digunakan.';
 
   @override
-  String get faqReadingQ => 'Bagaimana saya membaca teks sendiri?';
-
-  @override
-  String get faqReadingA => 'Buka Studio Bacaan, tambah teks atau fail dan baca mengikut cara anda. Ketik ayat untuk mendengarnya dan menyimpannya sebagai kad. Bunyi alam yang tenang boleh dimainkan semasa anda membaca.';
-
-  @override
   String get faqCalendarQ => 'Bolehkah kalendar menunjukkan tarikh Hijrah?';
 
   @override
@@ -5415,4 +5409,11 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Gambar lalai';
+
+  @override
+  String get faqReadingQ => 'Bagaimana saya membaca teks sendiri?';
+
+  @override
+  String get faqReadingA =>
+      'Buka Studio Bacaan, tambah teks atau fail dan baca mengikut cara anda. Ketik ayat untuk mendengarnya dan menyimpannya sebagai kad. Bunyi alam yang tenang boleh dimainkan semasa anda membaca.';
 }
