@@ -14,17 +14,24 @@ Widget _app({
   Widget? page,
 }) => Directionality(
   textDirection: TextDirection.ltr,
-  child: MediaQuery(
-    data: MediaQueryData(
-      size: const Size(360, 800),
-      padding: padding,
-      viewPadding: padding,
-      viewInsets: insets,
-    ),
-    child: GlobalBanner(
-      forceEnabled: enabled,
-      ad: ad,
-      child: page ?? const SizedBox.expand(key: _pageKey),
+  child: Align(
+    alignment: Alignment.topLeft,
+    child: SizedBox(
+      width: 360,
+      height: 800,
+      child: MediaQuery(
+        data: MediaQueryData(
+          size: const Size(360, 800),
+          padding: padding,
+          viewPadding: padding,
+          viewInsets: insets,
+        ),
+        child: GlobalBanner(
+          forceEnabled: enabled,
+          ad: ad,
+          child: page ?? const SizedBox.expand(key: _pageKey),
+        ),
+      ),
     ),
   ),
 );
