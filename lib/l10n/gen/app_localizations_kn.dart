@@ -5544,4 +5544,28 @@ class AppLocalizationsKn extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'ಕಾರ್ಡ್ ಆಗಿ ಉಳಿಸಿ';
+
+  @override
+  String get sectionsPhrases => 'ನುಡಿಗಟ್ಟುಗಳು';
+
+  @override
+  String get sectionsReorder => 'ವಿಭಾಗಗಳನ್ನು ಮರುಕ್ರಮಗೊಳಿಸಿ';
+
+  @override
+  String get listenSpeakTarget => 'ಕಲಿಯುತ್ತಿರುವ ಭಾಷೆ';
+
+  @override
+  String get listenSpeakNative => 'ನನ್ನ ಭಾಷೆ';
+
+  @override
+  String get listenSpeakBoth => 'ಎರಡೂ ಭಾಷೆಗಳು';
+
+  @override
+  String get focusBackground => 'ಹಿನ್ನೆಲೆ';
+
+  @override
+  String get focusBgColors => 'ಒಂದೇ ಬಣ್ಣ';
+
+  @override
+  String get focusBgDefault => 'ಡೀಫಾಲ್ಟ್ ಚಿತ್ರ';
 }

@@ -5500,4 +5500,28 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Tallenna kortiksi';
+
+  @override
+  String get sectionsPhrases => 'Fraasit';
+
+  @override
+  String get sectionsReorder => 'Järjestä osiot';
+
+  @override
+  String get listenSpeakTarget => 'Opiskelemani kieli';
+
+  @override
+  String get listenSpeakNative => 'Oma kieleni';
+
+  @override
+  String get listenSpeakBoth => 'Molemmat kielet';
+
+  @override
+  String get focusBackground => 'Tausta';
+
+  @override
+  String get focusBgColors => 'Yksiväriset';
+
+  @override
+  String get focusBgDefault => 'Oletuskuva';
 }

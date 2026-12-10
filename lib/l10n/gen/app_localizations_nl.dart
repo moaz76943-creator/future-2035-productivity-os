@@ -5494,4 +5494,28 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Opslaan als kaart';
+
+  @override
+  String get sectionsPhrases => 'Zinnen';
+
+  @override
+  String get sectionsReorder => 'Secties herschikken';
+
+  @override
+  String get listenSpeakTarget => 'De taal die ik leer';
+
+  @override
+  String get listenSpeakNative => 'Mijn eigen taal';
+
+  @override
+  String get listenSpeakBoth => 'Beide talen';
+
+  @override
+  String get focusBackground => 'Achtergrond';
+
+  @override
+  String get focusBgColors => 'Effen kleuren';
+
+  @override
+  String get focusBgDefault => 'Standaardafbeelding';
 }

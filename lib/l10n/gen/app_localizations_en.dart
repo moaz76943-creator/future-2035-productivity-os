@@ -5470,6 +5470,30 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Save as flashcard';
+
+  @override
+  String get sectionsPhrases => 'Phrases';
+
+  @override
+  String get sectionsReorder => 'Reorder sections';
+
+  @override
+  String get listenSpeakTarget => 'Language I am learning';
+
+  @override
+  String get listenSpeakNative => 'My own language';
+
+  @override
+  String get listenSpeakBoth => 'Both languages';
+
+  @override
+  String get focusBackground => 'Background';
+
+  @override
+  String get focusBgColors => 'Solid colors';
+
+  @override
+  String get focusBgDefault => 'Default picture';
 }
 
 /// The translations for English, as used in the United Kingdom (`en_GB`).

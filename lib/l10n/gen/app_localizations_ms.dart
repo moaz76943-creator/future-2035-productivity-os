@@ -5385,4 +5385,28 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Simpan sebagai kad';
+
+  @override
+  String get sectionsPhrases => 'Frasa';
+
+  @override
+  String get sectionsReorder => 'Susun semula bahagian';
+
+  @override
+  String get listenSpeakTarget => 'Bahasa yang saya pelajari';
+
+  @override
+  String get listenSpeakNative => 'Bahasa saya';
+
+  @override
+  String get listenSpeakBoth => 'Kedua-dua bahasa';
+
+  @override
+  String get focusBackground => 'Latar belakang';
+
+  @override
+  String get focusBgColors => 'Warna pepejal';
+
+  @override
+  String get focusBgDefault => 'Gambar lalai';
 }

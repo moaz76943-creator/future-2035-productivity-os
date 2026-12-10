@@ -105,47 +105,77 @@ extension _DeckSections on _DeckScreenState {
     ];
   }
 
+  /// The cards of one level, as a list that can be dragged into the user's own order (a long press
+  /// on a card picks it up). The order is saved at once in the section edits.
   Widget _sectionGrid(DeckRow deck, _SectionData d, List<SectionView> level, String parentGroup) {
     if (level.isEmpty) return const SliverToBoxAdapter(child: SizedBox.shrink());
-    String group(SectionView v) =>
-        v.node.kind == SecKind.group ? v.node.id : parentGroup;
+    final atRoot = _path.isEmpty;
+    // At the top the words and the phrases are two sides of one switch.
+    final shown = atRoot
+        ? [
+            for (final v in level)
+              if (v.node.isPhrase == d.phrasesSide) v,
+          ]
+        : level;
+    String group(SectionView v) => v.node.kind == SecKind.group ? v.node.id : parentGroup;
     void open(SectionView v) => _update(() => _path.add(v.uid));
-    final depth = _path.isEmpty ? 0 : 1;
-    if (d.prefs.listMode) {
-      return SliverPadding(
-        padding: const EdgeInsets.fromLTRB(Space.page, Space.xs, Space.page, 0),
-        sliver: SliverList.separated(
-          itemCount: level.length,
-          separatorBuilder: (_, _) => const SizedBox(height: Space.xs),
-          itemBuilder: (_, i) => SectionRow(
-            view: level[i],
-            groupId: group(level[i]),
-            onTap: () => open(level[i]),
-            onMenu: () => _openSectionMenu(deck, d, level[i]),
-          ),
-        ),
-      );
-    }
-    final extent = MediaQuery.textScalerOf(context).scale(132).clamp(132.0, 230.0);
+    final parentUid = atRoot ? 'root' : _trail.last.uid;
     return SliverPadding(
-      padding: const EdgeInsets.fromLTRB(Space.page, Space.xs, Space.page, 0),
-      sliver: SliverGrid.builder(
-        itemCount: level.length,
-        gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
-          crossAxisCount: 2,
-          mainAxisSpacing: Space.sm,
-          crossAxisSpacing: Space.sm,
-          mainAxisExtent: extent,
+      padding: const EdgeInsetsDirectional.fromSTEB(Space.page, Space.xs, Space.page, 0),
+      sliver: SliverReorderableList(
+        key: const Key('sectionReorderList'),
+        itemCount: shown.length,
+        onReorderItem: (from, to) => _reorderSections(level, shown, from, to, parentUid),
+        proxyDecorator: (child, _, animation) => AnimatedBuilder(
+          animation: animation,
+          builder: (_, c) => Transform.scale(
+            scale: 1 + 0.03 * Curves.easeOut.transform(animation.value),
+            child: c,
+          ),
+          child: Material(color: Colors.transparent, child: child),
         ),
-        itemBuilder: (_, i) => SectionCard(
-          view: level[i],
-          groupId: group(level[i]),
-          depth: depth,
-          onTap: () => open(level[i]),
-          onMenu: () => _openSectionMenu(deck, d, level[i]),
-        ),
+        itemBuilder: (_, i) {
+          final v = shown[i];
+          final tile = d.prefs.listMode
+              ? SectionRow(
+                  view: v,
+                  groupId: group(v),
+                  onTap: () => open(v),
+                  onMenu: () => _openSectionMenu(deck, d, v),
+                )
+              : SectionTile(
+                  view: v,
+                  groupId: group(v),
+                  expanded: _expanded.contains(v.uid),
+                  onOpen: () => open(v),
+                  onMenu: () => _openSectionMenu(deck, d, v),
+                  onToggle: atRoot && v.children.isNotEmpty
+                      ? () => _update(() {
+                          if (!_expanded.remove(v.uid)) _expanded.add(v.uid);
+                        })
+                      : null,
+                  onOpenChild: (c) => _update(() => _path..add(v.uid)..add(c.uid)),
+                );
+          return ReorderableDelayedDragStartListener(
+            key: ValueKey('section_${v.uid}'),
+            index: i,
+            child: Padding(padding: const EdgeInsets.only(bottom: Space.sm), child: tile),
+          );
+        },
       ),
     );
+  }
+
+  /// Saves the new order of [shown] (a part of [all] at the top: the words or the phrases side);
+  /// the other cards keep their places.
+  void _reorderSections(
+    List<SectionView> all,
+    List<SectionView> shown,
+    int from,
+    int to,
+    String parentUid,
+  ) {
+    _editSections((e) => e.reorder(parentUid, mergeSectionOrder(all, shown, from, to)));
   }
 
   Widget _sectionHeader(DeckRow deck, _SectionData d, List<SectionView> trail) {
@@ -169,9 +199,16 @@ extension _DeckSections on _DeckScreenState {
                       LuminousChoiceChip(
                         key: const Key('sectionsOn'),
                         label: Text(l10n.sectionsBrowse),
-                        selected: true,
-                        onSelected: (_) {},
+                        selected: !d.phrasesSide,
+                        onSelected: (_) => _setPrefs((p) => p.copyWith(phrases: false)),
                       ),
+                      if (d.views.any((v) => v.node.isPhrase))
+                        LuminousChoiceChip(
+                          key: const Key('sectionsPhrases'),
+                          label: Text(l10n.sectionsPhrases),
+                          selected: d.phrasesSide,
+                          onSelected: (_) => _setPrefs((p) => p.copyWith(phrases: true)),
+                        ),
                       LuminousChoiceChip(
                         key: const Key('sectionsAllWords'),
                         label: Text(l10n.sectionsAll),
@@ -261,6 +298,9 @@ class _SectionData {
   /// Card id -> uid of the word-holding section it is shown in (merges applied).
   final Map<String, String> uidOfCard;
   final SectionPrefs prefs;
+
+  /// The phrase sections are showing at the top (chosen, and there are phrases to show).
+  bool get phrasesSide => prefs.phrases && views.any((v) => v.node.isPhrase);
 
   static Set<String> _holders(SectionView v) => {
     if (v.node.holdsWords) v.uid,

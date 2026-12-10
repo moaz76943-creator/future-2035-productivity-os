@@ -5531,6 +5531,30 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Enregistrer comme carte';
+
+  @override
+  String get sectionsPhrases => 'Expressions';
+
+  @override
+  String get sectionsReorder => 'Réorganiser les sections';
+
+  @override
+  String get listenSpeakTarget => 'La langue que j\'apprends';
+
+  @override
+  String get listenSpeakNative => 'Ma langue';
+
+  @override
+  String get listenSpeakBoth => 'Les deux langues';
+
+  @override
+  String get focusBackground => 'Arrière-plan';
+
+  @override
+  String get focusBgColors => 'Couleurs unies';
+
+  @override
+  String get focusBgDefault => 'Image par défaut';
 }
 
 /// The translations for French, as used in Canada (`fr_CA`).

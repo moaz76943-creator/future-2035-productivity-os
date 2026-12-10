@@ -5611,4 +5611,28 @@ class AppLocalizationsSl extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Shrani kot kartico';
+
+  @override
+  String get sectionsPhrases => 'Fraze';
+
+  @override
+  String get sectionsReorder => 'Preuredi razdelke';
+
+  @override
+  String get listenSpeakTarget => 'Jezik, ki se ga učim';
+
+  @override
+  String get listenSpeakNative => 'Moj jezik';
+
+  @override
+  String get listenSpeakBoth => 'Oba jezika';
+
+  @override
+  String get focusBackground => 'Ozadje';
+
+  @override
+  String get focusBgColors => 'Enobarvne';
+
+  @override
+  String get focusBgDefault => 'Privzeta slika';
 }

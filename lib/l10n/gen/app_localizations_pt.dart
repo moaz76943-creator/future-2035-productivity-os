@@ -5516,6 +5516,30 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Salvar como cartão';
+
+  @override
+  String get sectionsPhrases => 'Frases';
+
+  @override
+  String get sectionsReorder => 'Reordenar seções';
+
+  @override
+  String get listenSpeakTarget => 'O idioma em estudo';
+
+  @override
+  String get listenSpeakNative => 'Meu idioma';
+
+  @override
+  String get listenSpeakBoth => 'Os dois idiomas';
+
+  @override
+  String get focusBackground => 'Plano de fundo';
+
+  @override
+  String get focusBgColors => 'Cores sólidas';
+
+  @override
+  String get focusBgDefault => 'Imagem padrão';
 }
 
 /// The translations for Portuguese, as used in Portugal (`pt_PT`).

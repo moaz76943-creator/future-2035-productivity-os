@@ -5474,4 +5474,28 @@ class AppLocalizationsMr extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'कार्ड म्हणून जतन करा';
+
+  @override
+  String get sectionsPhrases => 'वाक्ये';
+
+  @override
+  String get sectionsReorder => 'विभागांचा क्रम बदला';
+
+  @override
+  String get listenSpeakTarget => 'शिकत असलेली भाषा';
+
+  @override
+  String get listenSpeakNative => 'माझी भाषा';
+
+  @override
+  String get listenSpeakBoth => 'दोन्ही भाषा';
+
+  @override
+  String get focusBackground => 'पार्श्वभूमी';
+
+  @override
+  String get focusBgColors => 'एकरंगी';
+
+  @override
+  String get focusBgDefault => 'डीफॉल्ट चित्र';
 }

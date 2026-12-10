@@ -5618,4 +5618,28 @@ class AppLocalizationsBe extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Захаваць як картку';
+
+  @override
+  String get sectionsPhrases => 'Фразы';
+
+  @override
+  String get sectionsReorder => 'Парадкаваць раздзелы';
+
+  @override
+  String get listenSpeakTarget => 'Мова, якую вывучаю';
+
+  @override
+  String get listenSpeakNative => 'Мая мова';
+
+  @override
+  String get listenSpeakBoth => 'Абедзве мовы';
+
+  @override
+  String get focusBackground => 'Фон';
+
+  @override
+  String get focusBgColors => 'Аднаколерныя';
+
+  @override
+  String get focusBgDefault => 'Стандартная выява';
 }

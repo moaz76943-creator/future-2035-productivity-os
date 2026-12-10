@@ -5483,4 +5483,28 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Gem som kort';
+
+  @override
+  String get sectionsPhrases => 'Vendinger';
+
+  @override
+  String get sectionsReorder => 'Omarranger sektioner';
+
+  @override
+  String get listenSpeakTarget => 'Sproget jeg lærer';
+
+  @override
+  String get listenSpeakNative => 'Mit eget sprog';
+
+  @override
+  String get listenSpeakBoth => 'Begge sprog';
+
+  @override
+  String get focusBackground => 'Baggrund';
+
+  @override
+  String get focusBgColors => 'Ensfarvede';
+
+  @override
+  String get focusBgDefault => 'Standardbillede';
 }

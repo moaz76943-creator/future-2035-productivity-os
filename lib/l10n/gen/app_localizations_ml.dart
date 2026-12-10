@@ -5496,4 +5496,28 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'കാർഡായി സേവ് ചെയ്യുക';
+
+  @override
+  String get sectionsPhrases => 'ശൈലികൾ';
+
+  @override
+  String get sectionsReorder => 'വിഭാഗങ്ങൾ പുനഃക്രമീകരിക്കുക';
+
+  @override
+  String get listenSpeakTarget => 'പഠിക്കുന്ന ഭാഷ';
+
+  @override
+  String get listenSpeakNative => 'എന്റെ ഭാഷ';
+
+  @override
+  String get listenSpeakBoth => 'രണ്ട് ഭാഷകളും';
+
+  @override
+  String get focusBackground => 'പശ്ചാത്തലം';
+
+  @override
+  String get focusBgColors => 'ഒറ്റ നിറങ്ങൾ';
+
+  @override
+  String get focusBgDefault => 'സ്ഥിര ചിത്രം';
 }

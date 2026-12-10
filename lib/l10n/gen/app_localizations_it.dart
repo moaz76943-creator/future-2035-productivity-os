@@ -5504,4 +5504,28 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Salva come scheda';
+
+  @override
+  String get sectionsPhrases => 'Frasi';
+
+  @override
+  String get sectionsReorder => 'Riordina le sezioni';
+
+  @override
+  String get listenSpeakTarget => 'La lingua che imparo';
+
+  @override
+  String get listenSpeakNative => 'La mia lingua';
+
+  @override
+  String get listenSpeakBoth => 'Entrambe le lingue';
+
+  @override
+  String get focusBackground => 'Sfondo';
+
+  @override
+  String get focusBgColors => 'Tinte unite';
+
+  @override
+  String get focusBgDefault => 'Immagine predefinita';
 }

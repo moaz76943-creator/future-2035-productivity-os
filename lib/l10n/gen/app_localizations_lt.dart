@@ -5566,4 +5566,28 @@ class AppLocalizationsLt extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Išsaugoti kaip kortelę';
+
+  @override
+  String get sectionsPhrases => 'Frazės';
+
+  @override
+  String get sectionsReorder => 'Pertvarkyti skyrius';
+
+  @override
+  String get listenSpeakTarget => 'Kalba, kurią mokausi';
+
+  @override
+  String get listenSpeakNative => 'Mano kalba';
+
+  @override
+  String get listenSpeakBoth => 'Abi kalbos';
+
+  @override
+  String get focusBackground => 'Fonas';
+
+  @override
+  String get focusBgColors => 'Vienspalviai';
+
+  @override
+  String get focusBgDefault => 'Numatytasis paveikslėlis';
 }

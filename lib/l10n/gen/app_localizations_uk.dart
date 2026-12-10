@@ -5612,4 +5612,28 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Зберегти як картку';
+
+  @override
+  String get sectionsPhrases => 'Фрази';
+
+  @override
+  String get sectionsReorder => 'Змінити порядок розділів';
+
+  @override
+  String get listenSpeakTarget => 'Мова, яку вивчаю';
+
+  @override
+  String get listenSpeakNative => 'Моя мова';
+
+  @override
+  String get listenSpeakBoth => 'Обидві мови';
+
+  @override
+  String get focusBackground => 'Фон';
+
+  @override
+  String get focusBgColors => 'Однотонні кольори';
+
+  @override
+  String get focusBgDefault => 'Типове зображення';
 }

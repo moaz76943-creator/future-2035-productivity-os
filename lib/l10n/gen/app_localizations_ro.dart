@@ -5567,4 +5567,28 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Salvează ca fișă';
+
+  @override
+  String get sectionsPhrases => 'Expresii';
+
+  @override
+  String get sectionsReorder => 'Reordonează secțiunile';
+
+  @override
+  String get listenSpeakTarget => 'Limba pe care o învăț';
+
+  @override
+  String get listenSpeakNative => 'Limba mea';
+
+  @override
+  String get listenSpeakBoth => 'Ambele limbi';
+
+  @override
+  String get focusBackground => 'Fundal';
+
+  @override
+  String get focusBgColors => 'Culori simple';
+
+  @override
+  String get focusBgDefault => 'Imagine implicită';
 }

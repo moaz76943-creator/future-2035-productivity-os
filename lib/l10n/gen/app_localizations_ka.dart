@@ -5485,4 +5485,28 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'ბარათად შენახვა';
+
+  @override
+  String get sectionsPhrases => 'ფრაზები';
+
+  @override
+  String get sectionsReorder => 'განყოფილებების გადალაგება';
+
+  @override
+  String get listenSpeakTarget => 'ენა, რომელსაც ვსწავლობ';
+
+  @override
+  String get listenSpeakNative => 'ჩემი ენა';
+
+  @override
+  String get listenSpeakBoth => 'ორივე ენა';
+
+  @override
+  String get focusBackground => 'ფონი';
+
+  @override
+  String get focusBgColors => 'ერთფერი';
+
+  @override
+  String get focusBgDefault => 'ნაგულისხმევი სურათი';
 }

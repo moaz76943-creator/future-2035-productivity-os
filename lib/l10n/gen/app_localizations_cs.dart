@@ -5555,4 +5555,28 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Uložit jako kartu';
+
+  @override
+  String get sectionsPhrases => 'Fráze';
+
+  @override
+  String get sectionsReorder => 'Seřadit sekce';
+
+  @override
+  String get listenSpeakTarget => 'Jazyk, který se učím';
+
+  @override
+  String get listenSpeakNative => 'Můj jazyk';
+
+  @override
+  String get listenSpeakBoth => 'Oba jazyky';
+
+  @override
+  String get focusBackground => 'Pozadí';
+
+  @override
+  String get focusBgColors => 'Jednobarevné';
+
+  @override
+  String get focusBgDefault => 'Výchozí obrázek';
 }

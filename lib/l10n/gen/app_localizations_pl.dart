@@ -5578,4 +5578,28 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Zapisz jako fiszkę';
+
+  @override
+  String get sectionsPhrases => 'Zwroty';
+
+  @override
+  String get sectionsReorder => 'Zmień kolejność sekcji';
+
+  @override
+  String get listenSpeakTarget => 'Język, którego się uczę';
+
+  @override
+  String get listenSpeakNative => 'Mój język';
+
+  @override
+  String get listenSpeakBoth => 'Oba języki';
+
+  @override
+  String get focusBackground => 'Tło';
+
+  @override
+  String get focusBgColors => 'Jednolite kolory';
+
+  @override
+  String get focusBgDefault => 'Obraz domyślny';
 }

@@ -5544,4 +5544,28 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Saglabāt kā kartīti';
+
+  @override
+  String get sectionsPhrases => 'Frāzes';
+
+  @override
+  String get sectionsReorder => 'Pārkārtot sadaļas';
+
+  @override
+  String get listenSpeakTarget => 'Valoda, ko mācos';
+
+  @override
+  String get listenSpeakNative => 'Mana valoda';
+
+  @override
+  String get listenSpeakBoth => 'Abas valodas';
+
+  @override
+  String get focusBackground => 'Fons';
+
+  @override
+  String get focusBgColors => 'Vienkrāsaini';
+
+  @override
+  String get focusBgDefault => 'Noklusējuma attēls';
 }

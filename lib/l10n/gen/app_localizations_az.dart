@@ -5483,4 +5483,28 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Kart kimi saxla';
+
+  @override
+  String get sectionsPhrases => 'İfadələr';
+
+  @override
+  String get sectionsReorder => 'Bölmələri sırala';
+
+  @override
+  String get listenSpeakTarget => 'Öyrəndiyim dil';
+
+  @override
+  String get listenSpeakNative => 'Doğma dilim';
+
+  @override
+  String get listenSpeakBoth => 'Hər iki dil';
+
+  @override
+  String get focusBackground => 'Fon';
+
+  @override
+  String get focusBgColors => 'Düz rənglər';
+
+  @override
+  String get focusBgDefault => 'Defolt şəkil';
 }

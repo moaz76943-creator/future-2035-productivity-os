@@ -110,6 +110,8 @@ extension _DeckMenuSheet on _DeckScreenState {
                     ),
                     item(_DeckMenu.layout, Icons.view_agenda_outlined, l10n.flashcardsLayoutTitle),
                     item(_DeckMenu.speech, Icons.record_voice_over_outlined, l10n.speechTitle),
+                    if (_sectionsNow != null)
+                      item(_DeckMenu.reorder, Icons.swap_vert_rounded, l10n.sectionsReorder),
                     item(
                       _DeckMenu.delete,
                       Icons.delete_outline_rounded,
@@ -146,13 +148,30 @@ extension _DeckMenuSheet on _DeckScreenState {
         await showLayoutSheet(context, deck);
       case _DeckMenu.speech:
         await showSpeechSheet(context, deck);
+      case _DeckMenu.reorder:
+        await _reorderSectionsSheet();
       case _DeckMenu.delete:
         await _deleteDeck(deck);
     }
   }
 
+  /// The side menu's way to drag the sections (words and phrases) into the user's own order.
+  Future<void> _reorderSectionsSheet() {
+    final d = _sectionsNow;
+    if (d == null) return Future<void>.value();
+    return showAppSheet<void>(
+      context: context,
+      isScrollControlled: true,
+      showDragHandle: true,
+      builder: (_) => SectionsReorderSheet(
+        views: d.views,
+        onReorder: (parent, uids) => _editSections((e) => e.reorder(parent, uids)),
+      ),
+    );
+  }
+
   /// Reads the list as shown (filters, search and order apply), hands-free.
-  void _toggleListen(DeckRow deck) {
+  Future<void> _toggleListen(DeckRow deck) async {
     final listen = ref.read(listenControllerProvider.notifier);
     if (ref.read(listenControllerProvider).active) {
       listen.stop();
@@ -162,12 +181,44 @@ extension _DeckMenuSheet on _DeckScreenState {
       showMessage(context, context.l10n.flashListenEmpty);
       return;
     }
+    final mode = await _pickListenMode();
+    if (mode == null || !mounted) return;
     listen.start(
       _shown,
       frontTag: deck.frontLang,
       backTag: deck.backLang,
       appTag: Localizations.localeOf(context).toLanguageTag(),
       swapped: ref.read(deckViewPrefsProvider).swapped,
+      mode: mode,
+    );
+  }
+
+  /// The three ways to listen: the language being learned, the user's own, or both.
+  Future<ListenMode?> _pickListenMode() {
+    final l10n = context.l10n;
+    Widget tile(ListenMode m, IconData icon, String label) => ListTile(
+      key: Key('listenMode_${m.name}'),
+      leading: Icon(icon),
+      title: Text(label),
+      onTap: () => Navigator.of(context).pop(m),
+    );
+    return showAppSheet<ListenMode>(
+      context: context,
+      showDragHandle: true,
+      builder: (_) => SafeArea(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            ListTile(
+              leading: const Icon(Icons.headphones_rounded),
+              title: Text(l10n.flashListen, style: context.text.titleMedium),
+            ),
+            tile(ListenMode.target, Icons.record_voice_over_rounded, l10n.listenSpeakTarget),
+            tile(ListenMode.native, Icons.person_rounded, l10n.listenSpeakNative),
+            tile(ListenMode.both, Icons.swap_horiz_rounded, l10n.listenSpeakBoth),
+          ],
+        ),
+      ),
     );
   }
 

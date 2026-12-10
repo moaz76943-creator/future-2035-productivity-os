@@ -5515,4 +5515,28 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Αποθήκευση ως κάρτα';
+
+  @override
+  String get sectionsPhrases => 'Φράσεις';
+
+  @override
+  String get sectionsReorder => 'Αναδιάταξη ενοτήτων';
+
+  @override
+  String get listenSpeakTarget => 'Η γλώσσα που μαθαίνω';
+
+  @override
+  String get listenSpeakNative => 'Η γλώσσα μου';
+
+  @override
+  String get listenSpeakBoth => 'Και οι δύο γλώσσες';
+
+  @override
+  String get focusBackground => 'Φόντο';
+
+  @override
+  String get focusBgColors => 'Μονόχρωμα';
+
+  @override
+  String get focusBgDefault => 'Προεπιλεγμένη εικόνα';
 }

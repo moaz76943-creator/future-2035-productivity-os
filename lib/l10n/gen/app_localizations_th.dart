@@ -5334,4 +5334,28 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'บันทึกเป็นการ์ด';
+
+  @override
+  String get sectionsPhrases => 'วลี';
+
+  @override
+  String get sectionsReorder => 'จัดลำดับหมวดใหม่';
+
+  @override
+  String get listenSpeakTarget => 'ภาษาที่กำลังเรียน';
+
+  @override
+  String get listenSpeakNative => 'ภาษาของฉัน';
+
+  @override
+  String get listenSpeakBoth => 'ทั้งสองภาษา';
+
+  @override
+  String get focusBackground => 'พื้นหลัง';
+
+  @override
+  String get focusBgColors => 'สีพื้น';
+
+  @override
+  String get focusBgDefault => 'ภาพเริ่มต้น';
 }

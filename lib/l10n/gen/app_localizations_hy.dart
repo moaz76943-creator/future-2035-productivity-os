@@ -5495,4 +5495,28 @@ class AppLocalizationsHy extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'Պահել որպես քարտ';
+
+  @override
+  String get sectionsPhrases => 'Արտահայտություններ';
+
+  @override
+  String get sectionsReorder => 'Դասավորել բաժինները';
+
+  @override
+  String get listenSpeakTarget => 'Սովորվող լեզուն';
+
+  @override
+  String get listenSpeakNative => 'Իմ լեզուն';
+
+  @override
+  String get listenSpeakBoth => 'Երկու լեզուները';
+
+  @override
+  String get focusBackground => 'Ֆոն';
+
+  @override
+  String get focusBgColors => 'Միագույն';
+
+  @override
+  String get focusBgDefault => 'Լռելյայն պատկեր';
 }

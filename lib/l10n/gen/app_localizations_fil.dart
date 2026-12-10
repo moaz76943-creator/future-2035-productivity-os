@@ -5501,4 +5501,28 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'I-save bilang card';
+
+  @override
+  String get sectionsPhrases => 'Mga parirala';
+
+  @override
+  String get sectionsReorder => 'Ayusin ang mga seksyon';
+
+  @override
+  String get listenSpeakTarget => 'Wikang pinag-aaralan ko';
+
+  @override
+  String get listenSpeakNative => 'Sarili kong wika';
+
+  @override
+  String get listenSpeakBoth => 'Parehong wika';
+
+  @override
+  String get focusBackground => 'Likuran';
+
+  @override
+  String get focusBgColors => 'Mga solidong kulay';
+
+  @override
+  String get focusBgDefault => 'Default na larawan';
 }

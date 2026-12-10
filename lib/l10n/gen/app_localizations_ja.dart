@@ -5245,4 +5245,28 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get readingSaveCard => 'カードとして保存';
+
+  @override
+  String get sectionsPhrases => 'フレーズ';
+
+  @override
+  String get sectionsReorder => 'セクションを並べ替え';
+
+  @override
+  String get listenSpeakTarget => '学習中の言語';
+
+  @override
+  String get listenSpeakNative => '自分の言語';
+
+  @override
+  String get listenSpeakBoth => '両方の言語';
+
+  @override
+  String get focusBackground => '背景';
+
+  @override
+  String get focusBgColors => '単色';
+
+  @override
+  String get focusBgDefault => '標準の画像';
 }
