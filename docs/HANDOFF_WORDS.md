@@ -43,6 +43,12 @@ Languages and scripts come from lib/l10n/languages.json, never from a hand-writt
 id, pt, zh_Hant (2026-12-10). Others still below: run `wordindex.py real .` (content-packs counts, do NOT include batches merged after the last df-packs run: add them by hand: sum of non-empty cells per language in packs/hand/*_gap_*, *_new_*.csv).
 Concept pool: most concrete nouns already exist; new concepts are found with `wordindex.py new . en words.txt` (English concepts the app lacks), then `mk.py`-style lines -> plan/fill -> `freq_build.py fill ... --verify`.
 
+## Batch tools (all in tool/ai/packs, no data-file reading)
+- `fill_lines.py <langs> plan.tsv in.txt <dir>`: writer lines `english|lang=word;...` -> plan/fill; `freq_build.py fill . <name> <langs> plan fill --verify`.
+- `cap_status.py` (languages below cap, real + merged batches) and `cap_status.py trim <lang> <n>` (keep a language at its cap).
+- `bash tool/ship_words.sh "title"`: checks + commit + PR + squash-merge + reset. Always filter the writer list by `wordindex.py plan . <lang>` first (a concept the language already has is skipped).
+- PHASE 2 (after the words): regroup words into fitting sections and add new sections/branches (catalog.json, tool/taxonomy/spec_tree.py + spec_rules.py, alias.json, sections.json, names/*.json in all languages); never delete or change existing words.
+
 ## Status
 | batch | branch | concepts | es words | fr words | state |
 |---|---|---:|---:|---:|---|
