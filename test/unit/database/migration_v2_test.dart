@@ -61,7 +61,7 @@ void main() {
     expect(cards.single.extra, '');
     expect(
       (await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'),
-      11,
+      AppDatabase.currentSchemaVersion,
     );
     await (db.update(db.flashcards)..where((c) => c.id.equals('c1'))).write(
       const FlashcardsCompanion(extra: Value('{"example":"¡Hola!"}')),
@@ -121,7 +121,7 @@ void main() {
     expect((await db.select(db.milestones).getSingle()).title, 'Draft');
     expect(
       (await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'),
-      11,
+      AppDatabase.currentSchemaVersion,
     );
   });
 
@@ -165,7 +165,7 @@ void main() {
     expect(t.archivedAt, isNull);
     expect(
       (await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'),
-      11,
+      AppDatabase.currentSchemaVersion,
     );
   });
 
@@ -212,7 +212,7 @@ void main() {
     expect(deck.backLang, '');
     expect(
       (await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'),
-      11,
+      AppDatabase.currentSchemaVersion,
     );
   });
 
@@ -264,7 +264,7 @@ void main() {
     expect(cards['c2']!.lastReviewAt, isNull);
     expect(
       (await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'),
-      11,
+      AppDatabase.currentSchemaVersion,
     );
   });
 
@@ -313,7 +313,7 @@ void main() {
     expect((await db.select(db.cardMedia).getSingle()).bytes, [1, 2, 3]);
     expect(
       (await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'),
-      11,
+      AppDatabase.currentSchemaVersion,
     );
   });
 
@@ -353,7 +353,7 @@ void main() {
     expect((await db.select(db.noteImages).getSingle()).bytes, [1, 2, 3]);
     expect(
       (await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'),
-      11,
+      AppDatabase.currentSchemaVersion,
     );
   });
 
@@ -384,7 +384,7 @@ void main() {
     expect((await db.select(db.flashcards).getSingle()).position, 0);
     expect(
       (await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'),
-      11,
+      AppDatabase.currentSchemaVersion,
     );
   });
 }

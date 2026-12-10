@@ -22,9 +22,6 @@ class AppLocalizationsKk extends AppLocalizations {
   String get navFocus => 'Фокус';
 
   @override
-  String get navCalendar => 'Күнтізбе';
-
-  @override
   String get navSpaces => 'Кеңістіктер';
 
   @override
@@ -406,9 +403,6 @@ class AppLocalizationsKk extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Цикл $current/$total';
   }
-
-  @override
-  String get focusSkipBreak => 'Үзілісті өткізіп жіберу';
 
   @override
   String get focusStartBreak => 'Үзілісті бастау';
@@ -1742,12 +1736,6 @@ class AppLocalizationsKk extends AppLocalizations {
       'Деректеріңіз тек осы құрылғыда сақталады және шифрланған. Тіркелгі, аналитика және бақылау жоқ.';
 
   @override
-  String get backupTitle => 'Деректерімнің сақтық көшірмесін жасау';
-
-  @override
-  String get backupDesc => 'Барлығының көшірмесі. Құпиясөз міндетті емес.';
-
-  @override
   String get settingsRestore => 'Сақтық көшірмеден қалпына келтіру';
 
   @override
@@ -1778,11 +1766,6 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Құпиясөзді растаңыз';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Міндетті емес. Құпиясөзсіз болу үшін бос қалдырыңыз немесе кемінде $count таңба енгізіңіз. Жоғалған құпиясөзді қалпына келтіру мүмкін емес.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Құпиясөздер сәйкес емес';
@@ -2299,11 +2282,6 @@ class AppLocalizationsKk extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count кезекте';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count жаңа';
   }
 
   @override
@@ -3273,12 +3251,6 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'Қолданба тілі';
-
-  @override
-  String get speechFrontLanguage => 'Алдыңғы жақтың тілі';
-
-  @override
-  String get speechBackLanguage => 'Артқы жақтың тілі';
 
   @override
   String get speechRepeat => 'Әр оқуды қайталау';
@@ -4324,7 +4296,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Помодоро, кері санақ немесе ашық уақытты таңдап, «Бастау» түймесін басыңыз; үзілістер автоматты түрде келуі мүмкін. Параметрлерде аяқталу дыбысын таңдап, фокус кезінде «Мазаламау» режимін қосып, табиғат дыбыстарыңызды әр сеанспен ойнатуға болады.';
+      'Помодоро, кері санақ немесе ашық уақытты таңдап, «Бастау» түймесін басыңыз; үзілістер автоматты түрде келуі мүмкін. Фокус экранында сеанс жоспарының астында аяқталу дыбысын және әр сеанстың табиғат дыбыстарын таңдаңыз. Фокус кезінде «Мазаламау» режимін Параметрлерде қосыңыз.';
 
   @override
   String get faqSoundsQ => 'Табиғат дыбыстарын араластыруға бола ма?';
@@ -4920,20 +4892,7 @@ class AppLocalizationsKk extends AppLocalizations {
   String get focusCalmPacingHint => 'Тек толық минуттар мен шеңбер, тықылдаған секундтарсыз';
 
   @override
-  String get focusFlipHint => 'Бастау үшін телефонды бетімен төмен қаратыңыз';
-
-  @override
   String get focusImmersive => 'Батыру режимі';
-
-  @override
-  String get focusImmersiveBlack => 'Таза қара (батареяны үнемдейді)';
-
-  @override
-  String get focusFlipToFocus => 'Аударып фокусқа кіру';
-
-  @override
-  String get focusFlipToFocusHint =>
-      'Батыру режимінде: бетімен төмен қарату бастайды, көтеру кідіртеді';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5097,4 +5056,431 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Алтын';
+
+  @override
+  String get gameSentenceTitle => 'Сөйлемді толықтыр';
+
+  @override
+  String get gameNeedSentences =>
+      'Бұл ойынды ойнау үшін мысалында сөзі бар кемінде 4 карта қосыңыз.';
+
+  @override
+  String get gameStatsTitle => 'Ойындар';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count раунд',
+      one: '1 раунд',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Ойындар деген не?';
+
+  @override
+  String get faqGamesA =>
+      'Алты ойын қайталау кестесіне тимей, жинақты жаттықтырады. Күнделікті раунд барлық жинақтардағы ең қиын карталарды араластырады. Медальдар үздік нәтижені көрсетеді: қола 60%, күміс 80%, алтын 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Досты шақыр';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" ойынында $total сұрақтың $right дұрыс болды. Мені жеңе аласың ба?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Күнделікті раунд дайын';
+
+  @override
+  String get notifDailyRoundBody => 'Қысқа ойын сөздеріңізді жаңа күйде ұстайды.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Күнделікті раунд туралы еске салғыш';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Күніне бір рет, тек 4 карта ойнауға жарамды болғанда. Әдепкіде өшірулі.';
+
+  @override
+  String get packTopicHome => 'Үй';
+
+  @override
+  String get packTopicLife => 'Өмір';
+
+  @override
+  String get packTopicStudy => 'Оқу';
+
+  @override
+  String get packTopicWorld => 'Әлем';
+
+  @override
+  String get packTopicStudyWork => 'Оқу және жұмыс';
+
+  @override
+  String get packTopicDailyLife => 'Күнделікті өмір';
+
+  @override
+  String get packTopicBasics => 'Негіздер';
+
+  @override
+  String get packTopicAdvanced => 'Күрделі тақырыптар';
+
+  @override
+  String get packTopicTravel => 'Саяхат';
+
+  @override
+  String get packTopicWork => 'Жұмыс';
+
+  @override
+  String get packTopicHealth => 'Денсаулық';
+
+  @override
+  String get packTopicCareerTravel => 'Мансап және саяхат';
+
+  @override
+  String get packTopicSocietyTech => 'Қоғам және технология';
+
+  @override
+  String get packTopicFoodDrink => 'Тамақ және сусын';
+
+  @override
+  String get notifBriefTitle => 'Сіздің күніңіз';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Бүгінгі тапсырмалар: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Қайталайтын карталар: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Келесі намаз: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Таңғы қорытынды';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Бүгінгі тапсырмалар, қайталайтын карталар және келесі намаз бір хабарландыруда';
+
+  @override
+  String get settingsMorningBriefTime => 'Қорытынды уақыты';
+
+  @override
+  String get reviewTrickyWord => 'Қиын сөз';
+
+  @override
+  String get reviewCalmVisuals => 'Көзге жайлылық';
+
+  @override
+  String get reviewTravelMode => 'Саяхат режимі';
+
+  @override
+  String get engagePromptTitle => 'Deep Focus сізге көмектесе ме?';
+
+  @override
+  String get engagePromptBody =>
+      'Егер оқуға көмектессе, жылдам баға беру немесе досқа бөлісу біз үшін өте маңызды.';
+
+  @override
+  String get engageRate => 'Қолданбаны бағалау';
+
+  @override
+  String get engageDone => 'Қайта сұрамау';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Deep Focus-та жаңа ғана алаңдамай $minutes минуттық фокус сессиясын аяқтадым 🎯\nОфлайн оқу таймері, ақылды карточкалар және күн жоспарлаушысы:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Deep Focus арқылы ақылдырақ оқимын — офлайн Pomodoro таймері, ақылды карточкалар және тапсырмалар бір тыныш қолданбада 📚✨\nGoogle Play-де тегін сынап көріңіз:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Deep Focus-та $days күн қатарынан оқу сериясына жеттім 📚✨\nФокус әдетін тегін қалыптастырыңыз:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Deep Focus-пен жасалған оқу жазбаларыммен бөлісемін 📖💡\nGoogle Play-ден тегін жүктеп, офлайн ақылды оқыңыз:';
+
+  @override
+  String get engageShareChallenge =>
+      'Бүгінгі оқу челленджі: неше минут фокустана аласыз? ⏱️🚀\nDeep Focus-қа менімен қосылыңыз (тегін офлайн таймер және карточкалар):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Deep Focus-та «$badge» белгісін алдым 🏅\nФокус әдетін тегін қалыптастырыңыз:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days күндік оқу сериясы!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 сағат фокус';
+
+  @override
+  String get engageBadgeCards => '100 карточка қайталанды';
+
+  @override
+  String get engageInviteStudy => 'Досыңызды бірге оқуға шақырыңыз';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Осы аптада Deep Focus арқылы $time зейін қойып оқыдым 📚✨\nКөңіл бөлу әдетін тегін қалыптастыр:';
+  }
+
+  @override
+  String get flashSubtitle => 'Карточкаларыңды реттеп, ақылды үйрен';
+
+  @override
+  String get tasksAddNewButton => 'Жаңа тапсырма қосу';
+
+  @override
+  String get focusReset => 'Қалпына келтіру';
+
+  @override
+  String backupLast(String when) {
+    return 'Соңғы сақтық көшірме: $when';
+  }
+
+  @override
+  String get backupTitle => 'Деректерімнің сақтық көшірмесін жасау';
+
+  @override
+  String get backupDesc => 'Барлығының көшірмесі. Құпиясөз міндетті емес.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Міндетті емес. Құпиясөзсіз болу үшін бос қалдырыңыз немесе кемінде $count таңба енгізіңіз. Жоғалған құпиясөзді қалпына келтіру мүмкін емес.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Күнімді Deep Focus арқылы жоспарлаймын — тапсырмалар мен тыныш фокус таймері бір қарапайым қолданбада ✅\nGoogle Play-де тегін сынап көріңіз:';
+
+  @override
+  String get engageShareGoals =>
+      'Мақсаттарыма Deep Focus арқылы жақындаймын — шағын қадамдар, тыныш бақылау 🎯\nGoogle Play-де тегін сынап көріңіз:';
+
+  @override
+  String get engageShareSounds =>
+      'Deep Focus-та табиғаттың тыныш дыбыстарымен зейін қоямын — жаңбыр, мұхит толқындары және орман құстары 🌿\nGoogle Play-де тегін сынап көріңіз:';
+
+  @override
+  String get pairTitle => 'Тіл жұбы';
+
+  @override
+  String get pairLearn => 'Үйреніп жатырмын';
+
+  @override
+  String get pairMine => 'Менің тілім';
+
+  @override
+  String get pairSwap => 'Тілдерді ауыстыру';
+
+  @override
+  String get sectionsMyWords => 'Менің сөздерім';
+
+  @override
+  String get sectionsBrowse => 'Бөлімдер';
+
+  @override
+  String get sectionsAll => 'Барлық сөздер';
+
+  @override
+  String get sectionsAsCards => 'Карточка түрінде көрсету';
+
+  @override
+  String get sectionsAsList => 'Тізім түрінде көрсету';
+
+  @override
+  String get sectionsNew => 'Жаңа бөлім';
+
+  @override
+  String get sectionsName => 'Бөлім атауы';
+
+  @override
+  String get sectionsHidden => 'Жасырын бөлімдер';
+
+  @override
+  String get sectionsHide => 'Жасыру';
+
+  @override
+  String get sectionsRename => 'Атын өзгерту';
+
+  @override
+  String get sectionsMerge => 'Біріктіру…';
+
+  @override
+  String get sectionsMove => 'Бөлімге жылжыту';
+
+  @override
+  String get sectionsStudyThis => 'Осы бөлімді оқу';
+
+  @override
+  String get sectionsStudyAll => 'Барлығын оқу';
+
+  @override
+  String get sectionsEmpty => 'Мұнда әзірге ештеңе жоқ';
+
+  @override
+  String get sectionsShowStats => 'Статистиканы жоғарыда көрсету';
+
+  @override
+  String get moduleReading => 'Оқу студиясы';
+
+  @override
+  String get readingEmpty =>
+      'Оқу мен тыңдауды жаттықтыру үшін мәтінді қойыңыз немесе файлды импорттаңыз.';
+
+  @override
+  String get readingAddText => 'Мәтін қосу';
+
+  @override
+  String get readingPasteHint => 'Мәтінді осында қойыңыз немесе теріңіз';
+
+  @override
+  String get readingCleanText => 'Мәтінді тазалау';
+
+  @override
+  String get readingTitleHint => 'Атауы (міндетті емес)';
+
+  @override
+  String get readingImportFile => 'Файл импорттау';
+
+  @override
+  String readingFormats(String formats) {
+    return 'Қолдау көрсетілетін файлдар: $formats';
+  }
+
+  @override
+  String get readingSaveRead => 'Сақтау және оқу';
+
+  @override
+  String get readingDeleteText => 'Бұл мәтін жойылсын ба?';
+
+  @override
+  String get readingProblemEncrypted => 'Бұл PDF қорғалған, сондықтан оқылмайды.';
+
+  @override
+  String get readingProblemTooLarge => 'Бұл файл ашуға тым үлкен (шегі 40 МБ).';
+
+  @override
+  String get readingTruncated => 'Мәтін өте ұзын болды, сондықтан тек бірінші бөлігі сақталды.';
+
+  @override
+  String get readingModeWord => 'Сөз';
+
+  @override
+  String get readingModePhrase => 'Тіркес';
+
+  @override
+  String get readingModeSentence => 'Сөйлем';
+
+  @override
+  String get readingModeParagraph => 'Абзац';
+
+  @override
+  String readingTimeLeft(String time) {
+    return '$time қалды';
+  }
+
+  @override
+  String get readingPracticeTitle => 'Жаттығу';
+
+  @override
+  String get readingRamp => 'Біртіндеп жеделдету';
+
+  @override
+  String get readingBookmarks => 'Бетбелгілер';
+
+  @override
+  String get readingChapters => 'Тараулар';
+
+  @override
+  String get readingAutoScroll => 'Оқуды қадағалау';
+
+  @override
+  String get readingFocusDim => 'Қалған мәтінді күңгірттеу';
+
+  @override
+  String get readingStyleTitle => 'Мәтін стилі';
+
+  @override
+  String get readingFont => 'Қаріп';
+
+  @override
+  String get readingAuto => 'Автоматты';
+
+  @override
+  String get readingFontSerif => 'Сериф қарпі';
+
+  @override
+  String get readingFontSans => 'Серифсіз';
+
+  @override
+  String get readingSize => 'Өлшемі';
+
+  @override
+  String get readingWeight => 'Қалыңдығы';
+
+  @override
+  String get readingLineSpacing => 'Жол аралығы';
+
+  @override
+  String get readingLetterSpacing => 'Әріп аралығы';
+
+  @override
+  String get readingWordSpacing => 'Сөз аралығы';
+
+  @override
+  String get readingMargins => 'Бүйір жиектері';
+
+  @override
+  String get readingAlign => 'Туралау';
+
+  @override
+  String get readingAlignCenter => 'Ортада';
+
+  @override
+  String get readingAlignJustify => 'Ені бойынша';
+
+  @override
+  String get readingPageColor => 'Бет түсі';
+
+  @override
+  String get readingTextColor => 'Мәтін түсі';
+
+  @override
+  String get readingHighlight => 'Бөлектеу';
+
+  @override
+  String get readingCustomTint => 'Өз ашық реңкі';
+
+  @override
+  String get readingContrastWarn => 'Бұл түсті осы бетте оқу қиын болады.';
+
+  @override
+  String get readingDuck => 'Сөйлеген кезде табиғат дыбыстарын азайту';
+
+  @override
+  String get readingSlowListen => 'Баяу тыңдау';
+
+  @override
+  String get readingSaveCard => 'Карта ретінде сақтау';
 }

@@ -22,9 +22,6 @@ class AppLocalizationsSq extends AppLocalizations {
   String get navFocus => 'Përqendrimi';
 
   @override
-  String get navCalendar => 'Kalendari';
-
-  @override
   String get navSpaces => 'Hapësirat';
 
   @override
@@ -406,9 +403,6 @@ class AppLocalizationsSq extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Cikli $current nga $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Kapërce pushimin';
 
   @override
   String get focusStartBreak => 'Fillo pushimin';
@@ -1741,12 +1735,6 @@ class AppLocalizationsSq extends AppLocalizations {
       'Të dhënat e tua ruhen vetëm në këtë pajisje dhe janë të enkriptuara. Nuk ka llogari, analitikë apo gjurmim.';
 
   @override
-  String get backupTitle => 'Bëj kopje rezervë të të dhënave të mia';
-
-  @override
-  String get backupDesc => 'Një kopje e gjithçkaje. Fjalëkalimi është opsional.';
-
-  @override
   String get settingsRestore => 'Rikthe nga kopja rezervë';
 
   @override
@@ -1777,11 +1765,6 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Konfirmo fjalëkalimin';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Opsionale. Lëreni bosh për pa fjalëkalim ose përdorni të paktën $count karaktere. Fjalëkalimi i humbur nuk mund të rikthehet.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Fjalëkalimet nuk përputhen';
@@ -2300,11 +2283,6 @@ class AppLocalizationsSq extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count për përsëritje';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count të reja';
   }
 
   @override
@@ -3277,12 +3255,6 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'Gjuha e aplikacionit';
-
-  @override
-  String get speechFrontLanguage => 'Gjuha e pjesës së parme';
-
-  @override
-  String get speechBackLanguage => 'Gjuha e pjesës së pasme';
 
   @override
   String get speechRepeat => 'Përsërit çdo lexim';
@@ -4329,7 +4301,7 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Zgjidh Pomodoro, numërim mbrapsht ose kohë të lirë dhe shtyp Fillo; pushimet mund të vijnë automatikisht. Te Cilësimet mund të zgjedhësh tingullin e përfundimit, të aktivizosh Mos shqetëso gjatë përqendrimit dhe të luash tingujt e natyrës me çdo seancë.';
+      'Zgjidh Pomodoro, numërim mbrapsht ose kohë të lirë dhe shtyp Fillo; pushimet mund të vijnë automatikisht. Në ekranin e përqendrimit, poshtë planit të seancave, zgjidh tingullin e përfundimit dhe tingujt e natyrës për çdo seancë. Mos shqetëso gjatë përqendrimit aktivizohet te Cilësimet.';
 
   @override
   String get faqSoundsQ => 'A mund të përziej tinguj natyre?';
@@ -4926,20 +4898,7 @@ class AppLocalizationsSq extends AppLocalizations {
   String get focusCalmPacingHint => 'Vetëm minuta të plota dhe unaza, pa sekonda që ecin';
 
   @override
-  String get focusFlipHint => 'Ktheje telefonin me ekranin poshtë për të filluar';
-
-  @override
   String get focusImmersive => 'Modaliteti i zhytjes';
-
-  @override
-  String get focusImmersiveBlack => 'E zezë e pastër (kursen bateri)';
-
-  @override
-  String get focusFlipToFocus => 'Ktheje për përqendrim';
-
-  @override
-  String get focusFlipToFocusHint =>
-      'Në modalitetin e zhytjes: me ekran poshtë fillon, ngritja ndalon';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5103,4 +5062,432 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Ar';
+
+  @override
+  String get gameSentenceTitle => 'Plotëso fjalinë';
+
+  @override
+  String get gameNeedSentences =>
+      'Për ta luajtur këtë lojë, shto të paktën 4 karta, shembulli i të cilave përmban fjalën.';
+
+  @override
+  String get gameStatsTitle => 'Lojëra';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count raunde',
+      one: '1 raund',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Çfarë janë lojërat?';
+
+  @override
+  String get faqGamesA =>
+      'Gjashtë lojëra stërvitin një set pa prekur orarin tënd të përsëritjes. Raundi ditor përzien kartat më të vështira nga të gjitha setet. Medaljet tregojnë rezultatin tënd më të mirë: bronz 60%, argjend 80%, ar 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Fto një mik';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Në \"$game\" bëra $right nga $total. A mund të më mundësh?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Raundi ditor është gati';
+
+  @override
+  String get notifDailyRoundBody => 'Një lojë e shkurtër i mban fjalët e tua të freskëta.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Kujtesë për raundin ditor';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Një herë në ditë, vetëm kur ka 4 karta për t\'u luajtur. E çaktivizuar si parazgjedhje.';
+
+  @override
+  String get packTopicHome => 'Shtëpia';
+
+  @override
+  String get packTopicLife => 'Jeta';
+
+  @override
+  String get packTopicStudy => 'Studimi';
+
+  @override
+  String get packTopicWorld => 'Bota';
+
+  @override
+  String get packTopicStudyWork => 'Studimi dhe puna';
+
+  @override
+  String get packTopicDailyLife => 'Jeta e përditshme';
+
+  @override
+  String get packTopicBasics => 'Bazat';
+
+  @override
+  String get packTopicAdvanced => 'Tema të avancuara';
+
+  @override
+  String get packTopicTravel => 'Udhëtimi';
+
+  @override
+  String get packTopicWork => 'Puna';
+
+  @override
+  String get packTopicHealth => 'Shëndeti';
+
+  @override
+  String get packTopicCareerTravel => 'Karriera dhe udhëtimi';
+
+  @override
+  String get packTopicSocietyTech => 'Shoqëria dhe teknologjia';
+
+  @override
+  String get packTopicFoodDrink => 'Ushqimi dhe pijet';
+
+  @override
+  String get notifBriefTitle => 'Dita jote';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Detyrat e sotme: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Kartat për përsëritje: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Namazi i radhës: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Përmbledhja e mëngjesit';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Detyrat e sotme, kartat për përsëritje dhe namazi i radhës në një njoftim';
+
+  @override
+  String get settingsMorningBriefTime => 'Ora e përmbledhjes';
+
+  @override
+  String get reviewTrickyWord => 'Fjalë e vështirë';
+
+  @override
+  String get reviewCalmVisuals => 'Rehati për sytë';
+
+  @override
+  String get reviewTravelMode => 'Modaliteti udhëtim';
+
+  @override
+  String get engagePromptTitle => 'A po të ndihmon Deep Focus?';
+
+  @override
+  String get engagePromptBody =>
+      'Nëse të ndihmon në mësime, një vlerësim i shpejtë ose ndarja me një shok do të thotë shumë.';
+
+  @override
+  String get engageRate => 'Vlerëso aplikacionin';
+
+  @override
+  String get engageDone => 'Mos pyet më';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Sapo përfundova një seancë fokusi $minutes-minutëshe pa shpërqendrime në Deep Focus 🎯\nLlogaritës kohe studimi, karta inteligjente dhe planifikues ditor edhe pa internet:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Mësoj më zgjuar me Deep Focus — kohëmatës Pomodoro offline, karta inteligjente dhe detyra në një aplikacion të qetë 📚✨\nProvoje falas në Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Arrita një seri studimi $days ditore në Deep Focus 📚✨\nNdërto falas zakonin e fokusit:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Po ndaj shënimet e mia të studimit të bëra me Deep Focus 📖💡\nShkarkoje falas në Google Play dhe mëso më zgjuar pa internet:';
+
+  @override
+  String get engageShareChallenge =>
+      'Sfida e sotme e studimit: sa minuta fokus mund të bësh? ⏱️🚀\nBashkohu me mua në Deep Focus (kohëmatës dhe karta falas pa internet):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Fitova distinktivin “$badge” në Deep Focus 🏅\nNdërto falas zakonin e fokusit:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return 'Seri studimi $days ditore!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 orë fokus';
+
+  @override
+  String get engageBadgeCards => '100 karta të përsëritura';
+
+  @override
+  String get engageInviteStudy => 'Fto një shok të studiojë me ty';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Këtë javë u përqendrova $time me Deep Focus 📚✨\nNdërto zakonin e përqendrimit falas:';
+  }
+
+  @override
+  String get flashSubtitle => 'Organizo kartat e tua dhe mëso zgjuar';
+
+  @override
+  String get tasksAddNewButton => 'Shto detyrë të re';
+
+  @override
+  String get focusReset => 'Rivendos';
+
+  @override
+  String backupLast(String when) {
+    return 'Kopja e fundit rezervë: $when';
+  }
+
+  @override
+  String get backupTitle => 'Bëj kopje rezervë të të dhënave të mia';
+
+  @override
+  String get backupDesc => 'Një kopje e gjithçkaje. Fjalëkalimi është opsional.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Opsionale. Lëreni bosh për pa fjalëkalim ose përdorni të paktën $count karaktere. Fjalëkalimi i humbur nuk mund të rikthehet.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'E planifikoj ditën me Deep Focus — detyra dhe një kohëmatës i qetë përqendrimi në një aplikacion të thjeshtë ✅\nProvoje falas në Google Play:';
+
+  @override
+  String get engageShareGoals =>
+      'Po avancoj drejt qëllimeve të mia me Deep Focus — hapa të vegjël, të ndjekur qetësisht 🎯\nProvoje falas në Google Play:';
+
+  @override
+  String get engageShareSounds =>
+      'Përqendrohem me tinguj të qetë natyre në Deep Focus — shi, valë deti dhe zogj pylli 🌿\nProvoje falas në Google Play:';
+
+  @override
+  String get pairTitle => 'Çifti i gjuhëve';
+
+  @override
+  String get pairLearn => 'Po mësoj';
+
+  @override
+  String get pairMine => 'Gjuha ime';
+
+  @override
+  String get pairSwap => 'Këmbe gjuhët';
+
+  @override
+  String get sectionsMyWords => 'Fjalët e mia';
+
+  @override
+  String get sectionsBrowse => 'Seksione';
+
+  @override
+  String get sectionsAll => 'Të gjitha fjalët';
+
+  @override
+  String get sectionsAsCards => 'Shfaq si karta';
+
+  @override
+  String get sectionsAsList => 'Shfaq si listë';
+
+  @override
+  String get sectionsNew => 'Seksion i ri';
+
+  @override
+  String get sectionsName => 'Emri i seksionit';
+
+  @override
+  String get sectionsHidden => 'Seksione të fshehura';
+
+  @override
+  String get sectionsHide => 'Fshih';
+
+  @override
+  String get sectionsRename => 'Riemërto';
+
+  @override
+  String get sectionsMerge => 'Bashko me…';
+
+  @override
+  String get sectionsMove => 'Zhvendos te seksioni';
+
+  @override
+  String get sectionsStudyThis => 'Mëso këtë seksion';
+
+  @override
+  String get sectionsStudyAll => 'Mëso gjithçka';
+
+  @override
+  String get sectionsEmpty => 'Këtu ende nuk ka asgjë';
+
+  @override
+  String get sectionsShowStats => 'Shfaq statistikat sipër';
+
+  @override
+  String get moduleReading => 'Studio leximi';
+
+  @override
+  String get readingEmpty =>
+      'Ngjit një tekst ose importo një skedar për të stërvitur leximin dhe dëgjimin.';
+
+  @override
+  String get readingAddText => 'Shto tekst';
+
+  @override
+  String get readingPasteHint => 'Ngjite ose shkruaje tekstin këtu';
+
+  @override
+  String get readingCleanText => 'Pastro tekstin';
+
+  @override
+  String get readingTitleHint => 'Titulli (opsional)';
+
+  @override
+  String get readingImportFile => 'Importo skedar';
+
+  @override
+  String readingFormats(String formats) {
+    return 'Skedarë të mbështetur: $formats';
+  }
+
+  @override
+  String get readingSaveRead => 'Ruaj dhe lexo';
+
+  @override
+  String get readingDeleteText => 'Të fshihet ky tekst?';
+
+  @override
+  String get readingProblemEncrypted => 'Ky PDF është i mbrojtur dhe nuk mund të lexohet.';
+
+  @override
+  String get readingProblemTooLarge =>
+      'Ky skedar është shumë i madh për t\'u hapur (kufiri 40 MB).';
+
+  @override
+  String get readingTruncated => 'Teksti ishte shumë i gjatë, ndaj u ruajt vetëm pjesa e parë.';
+
+  @override
+  String get readingModeWord => 'Fjalë';
+
+  @override
+  String get readingModePhrase => 'Frazë';
+
+  @override
+  String get readingModeSentence => 'Fjali';
+
+  @override
+  String get readingModeParagraph => 'Paragraf';
+
+  @override
+  String readingTimeLeft(String time) {
+    return 'Mbeten $time';
+  }
+
+  @override
+  String get readingPracticeTitle => 'Ushtrim';
+
+  @override
+  String get readingRamp => 'Përshpejtim gradual';
+
+  @override
+  String get readingBookmarks => 'Faqeshënuesit';
+
+  @override
+  String get readingChapters => 'Kapitujt';
+
+  @override
+  String get readingAutoScroll => 'Ndiq leximin';
+
+  @override
+  String get readingFocusDim => 'Zbeh pjesën tjetër të tekstit';
+
+  @override
+  String get readingStyleTitle => 'Stili i tekstit';
+
+  @override
+  String get readingFont => 'Shkronjat';
+
+  @override
+  String get readingAuto => 'Automatik';
+
+  @override
+  String get readingFontSerif => 'Me serifë';
+
+  @override
+  String get readingFontSans => 'Pa serifë';
+
+  @override
+  String get readingSize => 'Madhësia';
+
+  @override
+  String get readingWeight => 'Trashësia';
+
+  @override
+  String get readingLineSpacing => 'Hapësira mes rreshtave';
+
+  @override
+  String get readingLetterSpacing => 'Hapësira mes shkronjave';
+
+  @override
+  String get readingWordSpacing => 'Hapësira mes fjalëve';
+
+  @override
+  String get readingMargins => 'Margjinat anësore';
+
+  @override
+  String get readingAlign => 'Rreshtimi';
+
+  @override
+  String get readingAlignCenter => 'Në qendër';
+
+  @override
+  String get readingAlignJustify => 'I drejtuar';
+
+  @override
+  String get readingPageColor => 'Ngjyra e faqes';
+
+  @override
+  String get readingTextColor => 'Ngjyra e tekstit';
+
+  @override
+  String get readingHighlight => 'Theksimi';
+
+  @override
+  String get readingCustomTint => 'Ngjyrë e hapur e personalizuar';
+
+  @override
+  String get readingContrastWarn => 'Kjo ngjyrë do të lexohej vështirë në këtë faqe.';
+
+  @override
+  String get readingDuck => 'Ul tingujt e natyrës gjatë të folurit';
+
+  @override
+  String get readingSlowListen => 'Dëgjo ngadalë';
+
+  @override
+  String get readingSaveCard => 'Ruaj si kartë';
 }

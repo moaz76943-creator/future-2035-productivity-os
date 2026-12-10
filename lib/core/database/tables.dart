@@ -5,6 +5,7 @@ import 'package:drift/drift.dart';
 
 part 'tables/projects.dart';
 part 'tables/goals.dart';
+part 'tables/reading.dart';
 
 /// All primary keys are client-generated UUID v4 strings so that records
 /// remain globally unique if optional synchronization is added later.

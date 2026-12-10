@@ -26,6 +26,8 @@ final class Mixer {
     private final Map<String, Entry> entries = new LinkedHashMap<>();
     private final Map<String, Float> volumes = new LinkedHashMap<>();
     private float master, masterTarget, masterStep;
+    /** Gentle level drop while a voice speaks (1 = no ducking); eased to avoid clicks. */
+    private float duck = 1f, duckTarget = 1f;
     private float[] l = new float[0], r = new float[0], tl = new float[0], tr = new float[0];
     private long seed = 1;
     private final SampleVoice.Source source;
@@ -74,6 +76,11 @@ final class Mixer {
         masterStep = 1f / Math.max(1f, seconds * Dsp.SR);
     }
 
+    /** Eases the whole mix to [level] (0..1) of its volume; 1 restores it. */
+    synchronized void setDuck(float level) {
+        duckTarget = Math.max(0f, Math.min(1f, level));
+    }
+
     /** True when the master is fully down (safe to pause the output). */
     synchronized boolean silent() {
         return master <= 0f && masterTarget <= 0f;
@@ -115,9 +122,12 @@ final class Mixer {
         for (int i = 0; i < frames; i++) {
             if (master < masterTarget) master = Math.min(masterTarget, master + masterStep);
             else if (master > masterTarget) master = Math.max(masterTarget, master - masterStep);
+            if (duck < duckTarget) duck = Math.min(duckTarget, duck + 0.00004f);
+            else if (duck > duckTarget) duck = Math.max(duckTarget, duck - 0.00004f);
+            float m = master * duck;
             // Several loud sounds together are tamed by the soft clipper.
-            float a = Dsp.softClip(l[i] * master * 1.15f) * 0.95f;
-            float b = Dsp.softClip(r[i] * master * 1.15f) * 0.95f;
+            float a = Dsp.softClip(l[i] * m * 1.15f) * 0.95f;
+            float b = Dsp.softClip(r[i] * m * 1.15f) * 0.95f;
             out[2 * i] = (short) (a * 32767f);
             out[2 * i + 1] = (short) (b * 32767f);
         }

@@ -63,6 +63,10 @@ object MusicTrack {
         onChange()
     }
 
+    /** Level while speech is read over the music (1 = unchanged). */
+    @Volatile var duck = 1f
+        set(value) { field = value; apply() }
+
     fun setVolume(v: Float) {
         volume = v.coerceIn(0f, 1f)
         apply()
@@ -104,7 +108,7 @@ object MusicTrack {
     }
 
     private fun apply() {
-        val v = volume * fade
+        val v = volume * fade * duck
         try { player?.setVolume(v, v) } catch (_: Exception) {}
     }
 

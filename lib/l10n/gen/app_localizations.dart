@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:material_ui/material_ui.dart' show GlobalMaterialLocalizations;
 import 'package:intl/intl.dart' as intl;
 
 import 'app_localizations_af.dart';
@@ -140,19 +140,13 @@ abstract class AppLocalizations {
   /// delegates.
   ///
   /// Returns a list of localizations delegates containing this delegate along with
-  /// GlobalMaterialLocalizations.delegate, GlobalCupertinoLocalizations.delegate,
-  /// and GlobalWidgetsLocalizations.delegate.
+  /// GlobalMaterialLocalizations.delegates.
   ///
   /// Additional delegates can be added by appending to this list in
   /// MaterialApp. This list does not have to be used at all if a custom list
   /// of delegates is preferred or required.
   static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
-      <LocalizationsDelegate<dynamic>>[
-        delegate,
-        GlobalMaterialLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
-      ];
+      <LocalizationsDelegate<dynamic>>[delegate, ...GlobalMaterialLocalizations.delegates];
 
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[
@@ -252,12 +246,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Focus'**
   String get navFocus;
-
-  /// Bottom navigation: calendar tab
-  ///
-  /// In en, this message translates to:
-  /// **'Calendar'**
-  String get navCalendar;
 
   /// Bottom navigation: hub with all other modules
   ///
@@ -972,12 +960,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Cycle {current} of {total}'**
   String focusCycle(int current, int total);
-
-  /// Button
-  ///
-  /// In en, this message translates to:
-  /// **'Skip break'**
-  String get focusSkipBreak;
 
   /// Button
   ///
@@ -3199,18 +3181,6 @@ abstract class AppLocalizations {
   /// **'Your data is stored only on this device and encrypted. There is no account, no analytics and no tracking.'**
   String get settingsPrivacyStatement;
 
-  /// Title of the backup card, sheet and dialog
-  ///
-  /// In en, this message translates to:
-  /// **'Back up my data'**
-  String get backupTitle;
-
-  /// Subtitle of the backup card when no backup was saved yet
-  ///
-  /// In en, this message translates to:
-  /// **'A copy of everything. A password is optional.'**
-  String get backupDesc;
-
   /// Setting
   ///
   /// In en, this message translates to:
@@ -3270,12 +3240,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Confirm password'**
   String get backupPasswordConfirm;
-
-  /// Help text under the optional backup password field
-  ///
-  /// In en, this message translates to:
-  /// **'Optional. Leave empty for no password, or use at least {count} characters. A lost password cannot be recovered.'**
-  String backupPasswordOptionalHint(int count);
 
   /// Validation
   ///
@@ -4038,12 +4002,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{count} due'**
   String flashcardsDueCount(int count);
-
-  /// Compact pill on a deck: number of cards never studied
-  ///
-  /// In en, this message translates to:
-  /// **'{count} new'**
-  String flashcardsNewCount(int count);
 
   /// Screen reader label for the ring showing the share of mature cards (interval of 21 days or more). percent is a formatted percentage
   ///
@@ -5568,18 +5526,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'App language'**
   String get speechAppLanguage;
-
-  /// speechFrontLanguage
-  ///
-  /// In en, this message translates to:
-  /// **'Front language'**
-  String get speechFrontLanguage;
-
-  /// speechBackLanguage
-  ///
-  /// In en, this message translates to:
-  /// **'Back language'**
-  String get speechBackLanguage;
 
   /// speechRepeat
   ///
@@ -7390,7 +7336,7 @@ abstract class AppLocalizations {
   /// FAQ answer
   ///
   /// In en, this message translates to:
-  /// **'Choose Pomodoro, a countdown or open time and press Start; breaks can follow automatically. In Settings you can pick the end sound, turn on Do Not Disturb while focusing, and play your nature sounds with each session.'**
+  /// **'Choose Pomodoro, a countdown or open time and press Start; breaks can follow automatically. On the Focus screen, below the session plan, pick the end sound and the nature sounds for each session. Turn on Do Not Disturb while focusing in Settings.'**
   String get faqFocusA;
 
   /// FAQ question
@@ -8395,35 +8341,11 @@ abstract class AppLocalizations {
   /// **'Whole minutes and the ring only, no ticking seconds'**
   String get focusCalmPacingHint;
 
-  /// Immersive focus: hint to put the phone face down to start
-  ///
-  /// In en, this message translates to:
-  /// **'Turn the phone face down to start'**
-  String get focusFlipHint;
-
   /// Button/title: immersive full-screen focus mode
   ///
   /// In en, this message translates to:
   /// **'Immersive mode'**
   String get focusImmersive;
-
-  /// Switch: immersive mode on pure black (saves battery on AMOLED)
-  ///
-  /// In en, this message translates to:
-  /// **'Pure black (saves battery)'**
-  String get focusImmersiveBlack;
-
-  /// Switch: start by turning the phone face down
-  ///
-  /// In en, this message translates to:
-  /// **'Flip to focus'**
-  String get focusFlipToFocus;
-
-  /// Flip to focus explanation
-  ///
-  /// In en, this message translates to:
-  /// **'In immersive mode: face down starts, picking it up pauses'**
-  String get focusFlipToFocusHint;
 
   /// Snack after dragging a note onto a notebook
   ///
@@ -8730,6 +8652,768 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Gold'**
   String get gameLevelGold;
+
+  /// Game name: complete the sentence
+  ///
+  /// In en, this message translates to:
+  /// **'Complete the sentence'**
+  String get gameSentenceTitle;
+
+  /// Sentence game needs cards with an example containing the word
+  ///
+  /// In en, this message translates to:
+  /// **'Add at least 4 cards whose example sentence contains the word to play this game.'**
+  String get gameNeedSentences;
+
+  /// Deck statistics section: games
+  ///
+  /// In en, this message translates to:
+  /// **'Games'**
+  String get gameStatsTitle;
+
+  /// Rounds of a game finished
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 round} other{{count} rounds}}'**
+  String gameRoundsCount(int count);
+
+  /// FAQ question
+  ///
+  /// In en, this message translates to:
+  /// **'What are the games?'**
+  String get faqGamesQ;
+
+  /// FAQ answer
+  ///
+  /// In en, this message translates to:
+  /// **'Six games practise a deck without touching your review schedule. The Daily round mixes the hardest cards of all decks. Medals show your best score: bronze 60%, silver 80%, gold 95%.'**
+  String get faqGamesA;
+
+  /// Settings About: invite a friend (share sheet)
+  ///
+  /// In en, this message translates to:
+  /// **'Invite a friend'**
+  String get inviteFriendTitle;
+
+  /// Share text after a game: score and challenge
+  ///
+  /// In en, this message translates to:
+  /// **'I got {right} of {total} in \"{game}\". Can you beat me?'**
+  String gameShareChallenge(int right, int total, String game);
+
+  /// Notification title: daily round
+  ///
+  /// In en, this message translates to:
+  /// **'Daily round is ready'**
+  String get notifDailyRoundTitle;
+
+  /// Notification body: daily round
+  ///
+  /// In en, this message translates to:
+  /// **'A short game keeps your words fresh.'**
+  String get notifDailyRoundBody;
+
+  /// Settings: daily round reminder switch
+  ///
+  /// In en, this message translates to:
+  /// **'Daily round reminder'**
+  String get settingsDailyRoundReminder;
+
+  /// Settings: daily round reminder hint
+  ///
+  /// In en, this message translates to:
+  /// **'Once a day, only when 4 cards can be played. Off by default.'**
+  String get settingsDailyRoundReminderHint;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Home'**
+  String get packTopicHome;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Life'**
+  String get packTopicLife;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Study'**
+  String get packTopicStudy;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'World'**
+  String get packTopicWorld;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Study and work'**
+  String get packTopicStudyWork;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Daily life'**
+  String get packTopicDailyLife;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Basics'**
+  String get packTopicBasics;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Advanced topics'**
+  String get packTopicAdvanced;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Travel'**
+  String get packTopicTravel;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Work'**
+  String get packTopicWork;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Health'**
+  String get packTopicHealth;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Career and travel'**
+  String get packTopicCareerTravel;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Society and technology'**
+  String get packTopicSocietyTech;
+
+  /// Topic name in Learn languages (word packs)
+  ///
+  /// In en, this message translates to:
+  /// **'Food and drink'**
+  String get packTopicFoodDrink;
+
+  /// Title of the morning summary notification
+  ///
+  /// In en, this message translates to:
+  /// **'Your day'**
+  String get notifBriefTitle;
+
+  /// Morning summary: number of tasks due today
+  ///
+  /// In en, this message translates to:
+  /// **'Tasks today: {count}'**
+  String notifBriefTasks(int count);
+
+  /// Morning summary: number of flashcards due
+  ///
+  /// In en, this message translates to:
+  /// **'Cards due: {count}'**
+  String notifBriefCards(int count);
+
+  /// Morning summary: the next prayer name and its time
+  ///
+  /// In en, this message translates to:
+  /// **'Next prayer: {name} {time}'**
+  String notifBriefPrayer(String name, String time);
+
+  /// Settings switch: one morning notification summarising the day
+  ///
+  /// In en, this message translates to:
+  /// **'Morning summary'**
+  String get settingsMorningBrief;
+
+  /// Settings hint under the morning summary switch
+  ///
+  /// In en, this message translates to:
+  /// **'Today\'s tasks, due cards and the next prayer in one note'**
+  String get settingsMorningBriefHint;
+
+  /// Settings row: time of the morning summary
+  ///
+  /// In en, this message translates to:
+  /// **'Summary time'**
+  String get settingsMorningBriefTime;
+
+  /// Quiet hint on the flipped review card for a word missed 4 or more times
+  ///
+  /// In en, this message translates to:
+  /// **'Tricky word'**
+  String get reviewTrickyWord;
+
+  /// Review screen menu: softer contrast and colours for long sessions
+  ///
+  /// In en, this message translates to:
+  /// **'Visual comfort'**
+  String get reviewCalmVisuals;
+
+  /// Review screen menu: reads cards aloud for hands-free study while travelling
+  ///
+  /// In en, this message translates to:
+  /// **'Travel mode'**
+  String get reviewTravelMode;
+
+  /// Card on the summary after a focus session or study round: asks gently for a rating or share
+  ///
+  /// In en, this message translates to:
+  /// **'Enjoying Deep Focus?'**
+  String get engagePromptTitle;
+
+  /// Body of the rate/share card
+  ///
+  /// In en, this message translates to:
+  /// **'If it helps your study, a quick rating or a share with a friend means a lot.'**
+  String get engagePromptBody;
+
+  /// Button: opens the app page on Google Play to rate it
+  ///
+  /// In en, this message translates to:
+  /// **'Rate the app'**
+  String get engageRate;
+
+  /// Button: never show the rate/share card again
+  ///
+  /// In en, this message translates to:
+  /// **'Don\'t ask again'**
+  String get engageDone;
+
+  /// Share message after a focus session; the store link is added after it
+  ///
+  /// In en, this message translates to:
+  /// **'Just completed a {minutes}-minute distraction-free focus session on Deep Focus 🎯\nOffline study timer, smart flashcards & daily planner:'**
+  String engageShareAchievement(int minutes);
+
+  /// General share message (settings, deck share, rate/share card); the store link is added after it
+  ///
+  /// In en, this message translates to:
+  /// **'Studying smarter with Deep Focus — offline Pomodoro timer, smart flashcards & tasks in one calm app 📚✨\nTry it free on Google Play:'**
+  String get engageShareGeneral;
+
+  /// Share message for a study streak; the store link follows
+  ///
+  /// In en, this message translates to:
+  /// **'Hit a {days}-day study streak on Deep Focus 📚✨\nBuild your focus habit free:'**
+  String engageShareStreak(int days);
+
+  /// Share message for notes or a summary; the store link follows
+  ///
+  /// In en, this message translates to:
+  /// **'Sharing my study notes made with Deep Focus 📖💡\nDownload free on Google Play and study smarter offline:'**
+  String get engageShareNotes;
+
+  /// Study challenge invitation; the store link follows
+  ///
+  /// In en, this message translates to:
+  /// **'Today\'s study challenge: how many focused minutes can you complete? ⏱️🚀\nJoin me on Deep Focus (free offline timer & flashcards):'**
+  String get engageShareChallenge;
+
+  /// Share message for a badge; the store link follows
+  ///
+  /// In en, this message translates to:
+  /// **'Earned the “{badge}” badge on Deep Focus 🏅\nBuild your focus habit free:'**
+  String engageShareBadge(String badge);
+
+  /// Card title: study streak reached
+  ///
+  /// In en, this message translates to:
+  /// **'{days}-day study streak!'**
+  String engageStreakTitle(int days);
+
+  /// Badge: 5 hours of focus
+  ///
+  /// In en, this message translates to:
+  /// **'5 hours of focus'**
+  String get engageBadgeFocus;
+
+  /// Badge: 100 cards reviewed
+  ///
+  /// In en, this message translates to:
+  /// **'100 cards reviewed'**
+  String get engageBadgeCards;
+
+  /// Button on the statistics screen: share a study challenge invitation
+  ///
+  /// In en, this message translates to:
+  /// **'Invite a friend to study with you'**
+  String get engageInviteStudy;
+
+  /// Share message for the weekly focus recap; {time} is the formatted focus time (for example 5 h 20 min); the store link follows
+  ///
+  /// In en, this message translates to:
+  /// **'This week I focused {time} on Deep Focus 📚✨\nBuild your focus habit free:'**
+  String engageShareWeekly(String time);
+
+  /// Short line under the Flashcards header title
+  ///
+  /// In en, this message translates to:
+  /// **'Organize your cards and learn smart'**
+  String get flashSubtitle;
+
+  /// Tasks empty state: label of the big button that opens the new-task editor
+  ///
+  /// In en, this message translates to:
+  /// **'Add new task'**
+  String get tasksAddNewButton;
+
+  /// Focus screen: button that resets the timer to its start
+  ///
+  /// In en, this message translates to:
+  /// **'Reset'**
+  String get focusReset;
+
+  /// Backup card: when the last backup file was saved
+  ///
+  /// In en, this message translates to:
+  /// **'Last backup: {when}'**
+  String backupLast(String when);
+
+  /// Title of the backup card, sheet and dialog
+  ///
+  /// In en, this message translates to:
+  /// **'Back up my data'**
+  String get backupTitle;
+
+  /// Subtitle of the backup card when no backup was saved yet
+  ///
+  /// In en, this message translates to:
+  /// **'A copy of everything. A password is optional.'**
+  String get backupDesc;
+
+  /// Help text under the optional backup password field
+  ///
+  /// In en, this message translates to:
+  /// **'Optional. Leave empty for no password, or use at least {count} characters. A lost password cannot be recovered.'**
+  String backupPasswordOptionalHint(int count);
+
+  /// Share text from the Tasks screen (no task content is ever included); the store link follows on a new line
+  ///
+  /// In en, this message translates to:
+  /// **'Planning my day with Deep Focus — tasks and a calm focus timer in one simple app ✅\nTry it free on Google Play:'**
+  String get engageShareTasks;
+
+  /// Share text from the Goals screen (no goal content is ever included); the store link follows on a new line
+  ///
+  /// In en, this message translates to:
+  /// **'Working toward my goals with Deep Focus — small steps, tracked calmly 🎯\nTry it free on Google Play:'**
+  String get engageShareGoals;
+
+  /// Share text from the Sounds screen; the store link follows on a new line
+  ///
+  /// In en, this message translates to:
+  /// **'Focusing with calm nature sounds on Deep Focus — rain, ocean waves and forest birds 🌿\nTry it free on Google Play:'**
+  String get engageShareSounds;
+
+  /// Language pair: pairTitle
+  ///
+  /// In en, this message translates to:
+  /// **'Language pair'**
+  String get pairTitle;
+
+  /// Language pair: pairLearn
+  ///
+  /// In en, this message translates to:
+  /// **'I\'m learning'**
+  String get pairLearn;
+
+  /// Language pair: pairMine
+  ///
+  /// In en, this message translates to:
+  /// **'My language'**
+  String get pairMine;
+
+  /// Language pair: pairSwap
+  ///
+  /// In en, this message translates to:
+  /// **'Swap languages'**
+  String get pairSwap;
+
+  /// Section holding the words the user added or moved by hand
+  ///
+  /// In en, this message translates to:
+  /// **'My words'**
+  String get sectionsMyWords;
+
+  /// Chip: browse the deck by sections
+  ///
+  /// In en, this message translates to:
+  /// **'Sections'**
+  String get sectionsBrowse;
+
+  /// Chip: flat list of all words
+  ///
+  /// In en, this message translates to:
+  /// **'All words'**
+  String get sectionsAll;
+
+  /// Tooltip: switch sections to cards
+  ///
+  /// In en, this message translates to:
+  /// **'Show as cards'**
+  String get sectionsAsCards;
+
+  /// Tooltip: switch sections to rows
+  ///
+  /// In en, this message translates to:
+  /// **'Show as list'**
+  String get sectionsAsList;
+
+  /// Create a section of my own
+  ///
+  /// In en, this message translates to:
+  /// **'New section'**
+  String get sectionsNew;
+
+  /// Hint of the section name field
+  ///
+  /// In en, this message translates to:
+  /// **'Section name'**
+  String get sectionsName;
+
+  /// Title of the list of hidden sections
+  ///
+  /// In en, this message translates to:
+  /// **'Hidden sections'**
+  String get sectionsHidden;
+
+  /// Hide a section
+  ///
+  /// In en, this message translates to:
+  /// **'Hide'**
+  String get sectionsHide;
+
+  /// Rename a section
+  ///
+  /// In en, this message translates to:
+  /// **'Rename'**
+  String get sectionsRename;
+
+  /// Merge a section into another
+  ///
+  /// In en, this message translates to:
+  /// **'Merge into…'**
+  String get sectionsMerge;
+
+  /// Move cards to a section
+  ///
+  /// In en, this message translates to:
+  /// **'Move to section'**
+  String get sectionsMove;
+
+  /// Bottom bar: study the open section
+  ///
+  /// In en, this message translates to:
+  /// **'Study this section'**
+  String get sectionsStudyThis;
+
+  /// Bottom bar: study everything
+  ///
+  /// In en, this message translates to:
+  /// **'Study all'**
+  String get sectionsStudyAll;
+
+  /// Empty state inside sections
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing here yet'**
+  String get sectionsEmpty;
+
+  /// Deck menu: keep the statistics card on top
+  ///
+  /// In en, this message translates to:
+  /// **'Show statistics on top'**
+  String get sectionsShowStats;
+
+  /// Name of the reading and listening practice module (tile, page title)
+  ///
+  /// In en, this message translates to:
+  /// **'Reading studio'**
+  String get moduleReading;
+
+  /// Empty state of the reading library
+  ///
+  /// In en, this message translates to:
+  /// **'Paste a text or import a file to practise reading and listening.'**
+  String get readingEmpty;
+
+  /// Button / sheet title: add a text to read
+  ///
+  /// In en, this message translates to:
+  /// **'Add a text'**
+  String get readingAddText;
+
+  /// Hint inside the big text box of the add-text sheet
+  ///
+  /// In en, this message translates to:
+  /// **'Paste or type your text here'**
+  String get readingPasteHint;
+
+  /// Button that removes links, extra spaces and broken lines from the pasted text
+  ///
+  /// In en, this message translates to:
+  /// **'Clean text'**
+  String get readingCleanText;
+
+  /// Hint of the title field
+  ///
+  /// In en, this message translates to:
+  /// **'Title (optional)'**
+  String get readingTitleHint;
+
+  /// Button: pick a file to read
+  ///
+  /// In en, this message translates to:
+  /// **'Import a file'**
+  String get readingImportFile;
+
+  /// Lists the file types that can be imported
+  ///
+  /// In en, this message translates to:
+  /// **'Supported files: {formats}'**
+  String readingFormats(String formats);
+
+  /// Button: save the text in the library and open it
+  ///
+  /// In en, this message translates to:
+  /// **'Save and read'**
+  String get readingSaveRead;
+
+  /// Confirmation title when removing a saved text
+  ///
+  /// In en, this message translates to:
+  /// **'Delete this text?'**
+  String get readingDeleteText;
+
+  /// Import error for password-protected PDF files
+  ///
+  /// In en, this message translates to:
+  /// **'This PDF is protected, so it cannot be read.'**
+  String get readingProblemEncrypted;
+
+  /// Import error for very large files
+  ///
+  /// In en, this message translates to:
+  /// **'This file is too large to open (limit 40 MB).'**
+  String get readingProblemTooLarge;
+
+  /// Notice after importing a huge file
+  ///
+  /// In en, this message translates to:
+  /// **'The text was very long, so only the first part was kept.'**
+  String get readingTruncated;
+
+  /// Reading unit: one word at a time (short segmented switch label)
+  ///
+  /// In en, this message translates to:
+  /// **'Word'**
+  String get readingModeWord;
+
+  /// Reading unit: a few words at a time (short switch label)
+  ///
+  /// In en, this message translates to:
+  /// **'Phrase'**
+  String get readingModePhrase;
+
+  /// Reading unit: one sentence at a time (short switch label)
+  ///
+  /// In en, this message translates to:
+  /// **'Sentence'**
+  String get readingModeSentence;
+
+  /// Reading unit: a whole paragraph, continuous (short switch label)
+  ///
+  /// In en, this message translates to:
+  /// **'Paragraph'**
+  String get readingModeParagraph;
+
+  /// Estimated time left to finish the text
+  ///
+  /// In en, this message translates to:
+  /// **'{time} left'**
+  String readingTimeLeft(String time);
+
+  /// Title of the sheet with repeat, pause and loop settings
+  ///
+  /// In en, this message translates to:
+  /// **'Practice'**
+  String get readingPracticeTitle;
+
+  /// Switch: the first repeat is slow, later repeats are faster
+  ///
+  /// In en, this message translates to:
+  /// **'Gradual speed-up'**
+  String get readingRamp;
+
+  /// Title of the list of saved places in the text
+  ///
+  /// In en, this message translates to:
+  /// **'Bookmarks'**
+  String get readingBookmarks;
+
+  /// Title of the list of chapters of a book
+  ///
+  /// In en, this message translates to:
+  /// **'Chapters'**
+  String get readingChapters;
+
+  /// Switch: the page scrolls to keep the spoken line in view
+  ///
+  /// In en, this message translates to:
+  /// **'Follow the reading'**
+  String get readingAutoScroll;
+
+  /// Switch: text that is not being read is slightly faded
+  ///
+  /// In en, this message translates to:
+  /// **'Dim the rest of the text'**
+  String get readingFocusDim;
+
+  /// Title of the sheet for fonts, sizes and colours
+  ///
+  /// In en, this message translates to:
+  /// **'Text style'**
+  String get readingStyleTitle;
+
+  /// Label of the font choice
+  ///
+  /// In en, this message translates to:
+  /// **'Font'**
+  String get readingFont;
+
+  /// Choice: decided automatically (font, alignment, pause length)
+  ///
+  /// In en, this message translates to:
+  /// **'Automatic'**
+  String get readingAuto;
+
+  /// Font choice: letters with small feet, like printed books
+  ///
+  /// In en, this message translates to:
+  /// **'Serif'**
+  String get readingFontSerif;
+
+  /// Font choice: plain letters without feet
+  ///
+  /// In en, this message translates to:
+  /// **'Sans-serif'**
+  String get readingFontSans;
+
+  /// Label of the text size slider
+  ///
+  /// In en, this message translates to:
+  /// **'Size'**
+  String get readingSize;
+
+  /// Label of the text thickness slider (regular to bold)
+  ///
+  /// In en, this message translates to:
+  /// **'Weight'**
+  String get readingWeight;
+
+  /// Label of the space between lines
+  ///
+  /// In en, this message translates to:
+  /// **'Line spacing'**
+  String get readingLineSpacing;
+
+  /// Label of the space between letters
+  ///
+  /// In en, this message translates to:
+  /// **'Letter spacing'**
+  String get readingLetterSpacing;
+
+  /// Label of the space between words
+  ///
+  /// In en, this message translates to:
+  /// **'Word spacing'**
+  String get readingWordSpacing;
+
+  /// Label of the left and right page margins
+  ///
+  /// In en, this message translates to:
+  /// **'Side margins'**
+  String get readingMargins;
+
+  /// Label of the text alignment choice
+  ///
+  /// In en, this message translates to:
+  /// **'Alignment'**
+  String get readingAlign;
+
+  /// Alignment choice: centred text
+  ///
+  /// In en, this message translates to:
+  /// **'Center'**
+  String get readingAlignCenter;
+
+  /// Alignment choice: text spread to both edges
+  ///
+  /// In en, this message translates to:
+  /// **'Justified'**
+  String get readingAlignJustify;
+
+  /// Label of the page background colours
+  ///
+  /// In en, this message translates to:
+  /// **'Page color'**
+  String get readingPageColor;
+
+  /// Label of the text colours
+  ///
+  /// In en, this message translates to:
+  /// **'Text color'**
+  String get readingTextColor;
+
+  /// Label of the colour that marks the line being read
+  ///
+  /// In en, this message translates to:
+  /// **'Highlight'**
+  String get readingHighlight;
+
+  /// Label of a slider that makes a custom pale page colour
+  ///
+  /// In en, this message translates to:
+  /// **'Custom light tint'**
+  String get readingCustomTint;
+
+  /// Shown when a text colour does not contrast enough with the page
+  ///
+  /// In en, this message translates to:
+  /// **'That color would be hard to read on this page.'**
+  String get readingContrastWarn;
+
+  /// Switch: nature sounds get quieter while words are spoken
+  ///
+  /// In en, this message translates to:
+  /// **'Lower the nature sounds while speaking'**
+  String get readingDuck;
+
+  /// Menu item: speak the pressed word slowly
+  ///
+  /// In en, this message translates to:
+  /// **'Listen slowly'**
+  String get readingSlowListen;
+
+  /// Menu item: add the pressed word to a flashcard deck
+  ///
+  /// In en, this message translates to:
+  /// **'Save as flashcard'**
+  String get readingSaveCard;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

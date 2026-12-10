@@ -22,9 +22,6 @@ class _CustomL10n extends AppLocalizations {
   String get navFocus => _o['navFocus'] ?? _b.navFocus;
 
   @override
-  String get navCalendar => _o['navCalendar'] ?? _b.navCalendar;
-
-  @override
   String get navSpaces => _o['navSpaces'] ?? _b.navSpaces;
 
   @override
@@ -362,9 +359,6 @@ class _CustomL10n extends AppLocalizations {
 
   @override
   String get focusNoTask => _o['focusNoTask'] ?? _b.focusNoTask;
-
-  @override
-  String get focusSkipBreak => _o['focusSkipBreak'] ?? _b.focusSkipBreak;
 
   @override
   String get focusStartBreak => _o['focusStartBreak'] ?? _b.focusStartBreak;
@@ -1351,12 +1345,6 @@ class _CustomL10n extends AppLocalizations {
   String get settingsPrivacyStatement => _o['settingsPrivacyStatement'] ?? _b.settingsPrivacyStatement;
 
   @override
-  String get backupTitle => _o['backupTitle'] ?? _b.backupTitle;
-
-  @override
-  String get backupDesc => _o['backupDesc'] ?? _b.backupDesc;
-
-  @override
   String get settingsRestore => _o['settingsRestore'] ?? _b.settingsRestore;
 
   @override
@@ -2279,12 +2267,6 @@ class _CustomL10n extends AppLocalizations {
 
   @override
   String get speechAppLanguage => _o['speechAppLanguage'] ?? _b.speechAppLanguage;
-
-  @override
-  String get speechFrontLanguage => _o['speechFrontLanguage'] ?? _b.speechFrontLanguage;
-
-  @override
-  String get speechBackLanguage => _o['speechBackLanguage'] ?? _b.speechBackLanguage;
 
   @override
   String get speechRepeat => _o['speechRepeat'] ?? _b.speechRepeat;
@@ -3532,19 +3514,7 @@ class _CustomL10n extends AppLocalizations {
   String get focusCalmPacingHint => _o['focusCalmPacingHint'] ?? _b.focusCalmPacingHint;
 
   @override
-  String get focusFlipHint => _o['focusFlipHint'] ?? _b.focusFlipHint;
-
-  @override
   String get focusImmersive => _o['focusImmersive'] ?? _b.focusImmersive;
-
-  @override
-  String get focusImmersiveBlack => _o['focusImmersiveBlack'] ?? _b.focusImmersiveBlack;
-
-  @override
-  String get focusFlipToFocus => _o['focusFlipToFocus'] ?? _b.focusFlipToFocus;
-
-  @override
-  String get focusFlipToFocusHint => _o['focusFlipToFocusHint'] ?? _b.focusFlipToFocusHint;
 
   @override
   String get notesDragHint => _o['notesDragHint'] ?? _b.notesDragHint;
@@ -3689,6 +3659,345 @@ class _CustomL10n extends AppLocalizations {
 
   @override
   String get gameLevelGold => _o['gameLevelGold'] ?? _b.gameLevelGold;
+
+  @override
+  String get gameSentenceTitle => _o['gameSentenceTitle'] ?? _b.gameSentenceTitle;
+
+  @override
+  String get gameNeedSentences => _o['gameNeedSentences'] ?? _b.gameNeedSentences;
+
+  @override
+  String get gameStatsTitle => _o['gameStatsTitle'] ?? _b.gameStatsTitle;
+
+  @override
+  String get faqGamesQ => _o['faqGamesQ'] ?? _b.faqGamesQ;
+
+  @override
+  String get faqGamesA => _o['faqGamesA'] ?? _b.faqGamesA;
+
+  @override
+  String get inviteFriendTitle => _o['inviteFriendTitle'] ?? _b.inviteFriendTitle;
+
+  @override
+  String get notifDailyRoundTitle => _o['notifDailyRoundTitle'] ?? _b.notifDailyRoundTitle;
+
+  @override
+  String get notifDailyRoundBody => _o['notifDailyRoundBody'] ?? _b.notifDailyRoundBody;
+
+  @override
+  String get settingsDailyRoundReminder => _o['settingsDailyRoundReminder'] ?? _b.settingsDailyRoundReminder;
+
+  @override
+  String get settingsDailyRoundReminderHint => _o['settingsDailyRoundReminderHint'] ?? _b.settingsDailyRoundReminderHint;
+
+  @override
+  String get packTopicHome => _o['packTopicHome'] ?? _b.packTopicHome;
+
+  @override
+  String get packTopicLife => _o['packTopicLife'] ?? _b.packTopicLife;
+
+  @override
+  String get packTopicStudy => _o['packTopicStudy'] ?? _b.packTopicStudy;
+
+  @override
+  String get packTopicWorld => _o['packTopicWorld'] ?? _b.packTopicWorld;
+
+  @override
+  String get packTopicStudyWork => _o['packTopicStudyWork'] ?? _b.packTopicStudyWork;
+
+  @override
+  String get packTopicDailyLife => _o['packTopicDailyLife'] ?? _b.packTopicDailyLife;
+
+  @override
+  String get packTopicBasics => _o['packTopicBasics'] ?? _b.packTopicBasics;
+
+  @override
+  String get packTopicAdvanced => _o['packTopicAdvanced'] ?? _b.packTopicAdvanced;
+
+  @override
+  String get packTopicTravel => _o['packTopicTravel'] ?? _b.packTopicTravel;
+
+  @override
+  String get packTopicWork => _o['packTopicWork'] ?? _b.packTopicWork;
+
+  @override
+  String get packTopicHealth => _o['packTopicHealth'] ?? _b.packTopicHealth;
+
+  @override
+  String get packTopicCareerTravel => _o['packTopicCareerTravel'] ?? _b.packTopicCareerTravel;
+
+  @override
+  String get packTopicSocietyTech => _o['packTopicSocietyTech'] ?? _b.packTopicSocietyTech;
+
+  @override
+  String get packTopicFoodDrink => _o['packTopicFoodDrink'] ?? _b.packTopicFoodDrink;
+
+  @override
+  String get notifBriefTitle => _o['notifBriefTitle'] ?? _b.notifBriefTitle;
+
+  @override
+  String get settingsMorningBrief => _o['settingsMorningBrief'] ?? _b.settingsMorningBrief;
+
+  @override
+  String get settingsMorningBriefHint => _o['settingsMorningBriefHint'] ?? _b.settingsMorningBriefHint;
+
+  @override
+  String get settingsMorningBriefTime => _o['settingsMorningBriefTime'] ?? _b.settingsMorningBriefTime;
+
+  @override
+  String get reviewTrickyWord => _o['reviewTrickyWord'] ?? _b.reviewTrickyWord;
+
+  @override
+  String get reviewCalmVisuals => _o['reviewCalmVisuals'] ?? _b.reviewCalmVisuals;
+
+  @override
+  String get reviewTravelMode => _o['reviewTravelMode'] ?? _b.reviewTravelMode;
+
+  @override
+  String get engagePromptTitle => _o['engagePromptTitle'] ?? _b.engagePromptTitle;
+
+  @override
+  String get engagePromptBody => _o['engagePromptBody'] ?? _b.engagePromptBody;
+
+  @override
+  String get engageRate => _o['engageRate'] ?? _b.engageRate;
+
+  @override
+  String get engageDone => _o['engageDone'] ?? _b.engageDone;
+
+  @override
+  String get engageShareGeneral => _o['engageShareGeneral'] ?? _b.engageShareGeneral;
+
+  @override
+  String get engageShareNotes => _o['engageShareNotes'] ?? _b.engageShareNotes;
+
+  @override
+  String get engageShareChallenge => _o['engageShareChallenge'] ?? _b.engageShareChallenge;
+
+  @override
+  String get engageBadgeFocus => _o['engageBadgeFocus'] ?? _b.engageBadgeFocus;
+
+  @override
+  String get engageBadgeCards => _o['engageBadgeCards'] ?? _b.engageBadgeCards;
+
+  @override
+  String get engageInviteStudy => _o['engageInviteStudy'] ?? _b.engageInviteStudy;
+
+  @override
+  String get flashSubtitle => _o['flashSubtitle'] ?? _b.flashSubtitle;
+
+  @override
+  String get tasksAddNewButton => _o['tasksAddNewButton'] ?? _b.tasksAddNewButton;
+
+  @override
+  String get focusReset => _o['focusReset'] ?? _b.focusReset;
+
+  @override
+  String get backupTitle => _o['backupTitle'] ?? _b.backupTitle;
+
+  @override
+  String get backupDesc => _o['backupDesc'] ?? _b.backupDesc;
+
+  @override
+  String get engageShareTasks => _o['engageShareTasks'] ?? _b.engageShareTasks;
+
+  @override
+  String get engageShareGoals => _o['engageShareGoals'] ?? _b.engageShareGoals;
+
+  @override
+  String get engageShareSounds => _o['engageShareSounds'] ?? _b.engageShareSounds;
+
+  @override
+  String get pairTitle => _o['pairTitle'] ?? _b.pairTitle;
+
+  @override
+  String get pairLearn => _o['pairLearn'] ?? _b.pairLearn;
+
+  @override
+  String get pairMine => _o['pairMine'] ?? _b.pairMine;
+
+  @override
+  String get pairSwap => _o['pairSwap'] ?? _b.pairSwap;
+
+  @override
+  String get sectionsMyWords => _o['sectionsMyWords'] ?? _b.sectionsMyWords;
+
+  @override
+  String get sectionsBrowse => _o['sectionsBrowse'] ?? _b.sectionsBrowse;
+
+  @override
+  String get sectionsAll => _o['sectionsAll'] ?? _b.sectionsAll;
+
+  @override
+  String get sectionsAsCards => _o['sectionsAsCards'] ?? _b.sectionsAsCards;
+
+  @override
+  String get sectionsAsList => _o['sectionsAsList'] ?? _b.sectionsAsList;
+
+  @override
+  String get sectionsNew => _o['sectionsNew'] ?? _b.sectionsNew;
+
+  @override
+  String get sectionsName => _o['sectionsName'] ?? _b.sectionsName;
+
+  @override
+  String get sectionsHidden => _o['sectionsHidden'] ?? _b.sectionsHidden;
+
+  @override
+  String get sectionsHide => _o['sectionsHide'] ?? _b.sectionsHide;
+
+  @override
+  String get sectionsRename => _o['sectionsRename'] ?? _b.sectionsRename;
+
+  @override
+  String get sectionsMerge => _o['sectionsMerge'] ?? _b.sectionsMerge;
+
+  @override
+  String get sectionsMove => _o['sectionsMove'] ?? _b.sectionsMove;
+
+  @override
+  String get sectionsStudyThis => _o['sectionsStudyThis'] ?? _b.sectionsStudyThis;
+
+  @override
+  String get sectionsStudyAll => _o['sectionsStudyAll'] ?? _b.sectionsStudyAll;
+
+  @override
+  String get sectionsEmpty => _o['sectionsEmpty'] ?? _b.sectionsEmpty;
+
+  @override
+  String get sectionsShowStats => _o['sectionsShowStats'] ?? _b.sectionsShowStats;
+
+  @override
+  String get moduleReading => _o['moduleReading'] ?? _b.moduleReading;
+
+  @override
+  String get readingEmpty => _o['readingEmpty'] ?? _b.readingEmpty;
+
+  @override
+  String get readingAddText => _o['readingAddText'] ?? _b.readingAddText;
+
+  @override
+  String get readingPasteHint => _o['readingPasteHint'] ?? _b.readingPasteHint;
+
+  @override
+  String get readingCleanText => _o['readingCleanText'] ?? _b.readingCleanText;
+
+  @override
+  String get readingTitleHint => _o['readingTitleHint'] ?? _b.readingTitleHint;
+
+  @override
+  String get readingImportFile => _o['readingImportFile'] ?? _b.readingImportFile;
+
+  @override
+  String get readingSaveRead => _o['readingSaveRead'] ?? _b.readingSaveRead;
+
+  @override
+  String get readingDeleteText => _o['readingDeleteText'] ?? _b.readingDeleteText;
+
+  @override
+  String get readingProblemEncrypted => _o['readingProblemEncrypted'] ?? _b.readingProblemEncrypted;
+
+  @override
+  String get readingProblemTooLarge => _o['readingProblemTooLarge'] ?? _b.readingProblemTooLarge;
+
+  @override
+  String get readingTruncated => _o['readingTruncated'] ?? _b.readingTruncated;
+
+  @override
+  String get readingModeWord => _o['readingModeWord'] ?? _b.readingModeWord;
+
+  @override
+  String get readingModePhrase => _o['readingModePhrase'] ?? _b.readingModePhrase;
+
+  @override
+  String get readingModeSentence => _o['readingModeSentence'] ?? _b.readingModeSentence;
+
+  @override
+  String get readingModeParagraph => _o['readingModeParagraph'] ?? _b.readingModeParagraph;
+
+  @override
+  String get readingPracticeTitle => _o['readingPracticeTitle'] ?? _b.readingPracticeTitle;
+
+  @override
+  String get readingRamp => _o['readingRamp'] ?? _b.readingRamp;
+
+  @override
+  String get readingBookmarks => _o['readingBookmarks'] ?? _b.readingBookmarks;
+
+  @override
+  String get readingChapters => _o['readingChapters'] ?? _b.readingChapters;
+
+  @override
+  String get readingAutoScroll => _o['readingAutoScroll'] ?? _b.readingAutoScroll;
+
+  @override
+  String get readingFocusDim => _o['readingFocusDim'] ?? _b.readingFocusDim;
+
+  @override
+  String get readingStyleTitle => _o['readingStyleTitle'] ?? _b.readingStyleTitle;
+
+  @override
+  String get readingFont => _o['readingFont'] ?? _b.readingFont;
+
+  @override
+  String get readingAuto => _o['readingAuto'] ?? _b.readingAuto;
+
+  @override
+  String get readingFontSerif => _o['readingFontSerif'] ?? _b.readingFontSerif;
+
+  @override
+  String get readingFontSans => _o['readingFontSans'] ?? _b.readingFontSans;
+
+  @override
+  String get readingSize => _o['readingSize'] ?? _b.readingSize;
+
+  @override
+  String get readingWeight => _o['readingWeight'] ?? _b.readingWeight;
+
+  @override
+  String get readingLineSpacing => _o['readingLineSpacing'] ?? _b.readingLineSpacing;
+
+  @override
+  String get readingLetterSpacing => _o['readingLetterSpacing'] ?? _b.readingLetterSpacing;
+
+  @override
+  String get readingWordSpacing => _o['readingWordSpacing'] ?? _b.readingWordSpacing;
+
+  @override
+  String get readingMargins => _o['readingMargins'] ?? _b.readingMargins;
+
+  @override
+  String get readingAlign => _o['readingAlign'] ?? _b.readingAlign;
+
+  @override
+  String get readingAlignCenter => _o['readingAlignCenter'] ?? _b.readingAlignCenter;
+
+  @override
+  String get readingAlignJustify => _o['readingAlignJustify'] ?? _b.readingAlignJustify;
+
+  @override
+  String get readingPageColor => _o['readingPageColor'] ?? _b.readingPageColor;
+
+  @override
+  String get readingTextColor => _o['readingTextColor'] ?? _b.readingTextColor;
+
+  @override
+  String get readingHighlight => _o['readingHighlight'] ?? _b.readingHighlight;
+
+  @override
+  String get readingCustomTint => _o['readingCustomTint'] ?? _b.readingCustomTint;
+
+  @override
+  String get readingContrastWarn => _o['readingContrastWarn'] ?? _b.readingContrastWarn;
+
+  @override
+  String get readingDuck => _o['readingDuck'] ?? _b.readingDuck;
+
+  @override
+  String get readingSlowListen => _o['readingSlowListen'] ?? _b.readingSlowListen;
+
+  @override
+  String get readingSaveCard => _o['readingSaveCard'] ?? _b.readingSaveCard;
 
   @override
   String dashFocusOfTarget(String done, String target) => _b.dashFocusOfTarget(done, target);
@@ -3838,9 +4147,6 @@ class _CustomL10n extends AppLocalizations {
   String settingsEraseConfirmBody(String word) => _b.settingsEraseConfirmBody(word);
 
   @override
-  String backupPasswordOptionalHint(int count) => _b.backupPasswordOptionalHint(count);
-
-  @override
   String backupRestored(int count) => _b.backupRestored(count);
 
   @override
@@ -3941,9 +4247,6 @@ class _CustomL10n extends AppLocalizations {
 
   @override
   String flashcardsDueCount(int count) => _b.flashcardsDueCount(count);
-
-  @override
-  String flashcardsNewCount(int count) => _b.flashcardsNewCount(count);
 
   @override
   String flashcardsMatureRing(String percent) => _b.flashcardsMatureRing(percent);
@@ -4259,6 +4562,48 @@ class _CustomL10n extends AppLocalizations {
 
   @override
   String gameBest(int percent) => _b.gameBest(percent);
+
+  @override
+  String gameRoundsCount(int count) => _b.gameRoundsCount(count);
+
+  @override
+  String gameShareChallenge(int right, int total, String game) => _b.gameShareChallenge(right, total, game);
+
+  @override
+  String notifBriefTasks(int count) => _b.notifBriefTasks(count);
+
+  @override
+  String notifBriefCards(int count) => _b.notifBriefCards(count);
+
+  @override
+  String notifBriefPrayer(String name, String time) => _b.notifBriefPrayer(name, time);
+
+  @override
+  String engageShareAchievement(int minutes) => _b.engageShareAchievement(minutes);
+
+  @override
+  String engageShareStreak(int days) => _b.engageShareStreak(days);
+
+  @override
+  String engageShareBadge(String badge) => _b.engageShareBadge(badge);
+
+  @override
+  String engageStreakTitle(int days) => _b.engageStreakTitle(days);
+
+  @override
+  String engageShareWeekly(String time) => _b.engageShareWeekly(time);
+
+  @override
+  String backupLast(String when) => _b.backupLast(when);
+
+  @override
+  String backupPasswordOptionalHint(int count) => _b.backupPasswordOptionalHint(count);
+
+  @override
+  String readingFormats(String formats) => _b.readingFormats(formats);
+
+  @override
+  String readingTimeLeft(String time) => _b.readingTimeLeft(time);
 }
 
 /// Every plain text the user can rename, in the order of the English file.
@@ -4267,7 +4612,6 @@ const customWordKeys = <String>[
   'navHome',
   'navTasks',
   'navFocus',
-  'navCalendar',
   'navSpaces',
   'moduleProjects',
   'moduleNotes',
@@ -4381,7 +4725,6 @@ const customWordKeys = <String>[
   'focusLinkTask',
   'focusLinkedTask',
   'focusNoTask',
-  'focusSkipBreak',
   'focusStartBreak',
   'focusStartNext',
   'focusSessionComplete',
@@ -5018,8 +5361,6 @@ const customWordKeys = <String>[
   'flashcardsImportFile',
   'speechTitle',
   'speechAppLanguage',
-  'speechFrontLanguage',
-  'speechBackLanguage',
   'speechRepeat',
   'speechRate',
   'speechAutoRead',
@@ -5435,11 +5776,7 @@ const customWordKeys = <String>[
   'focusFlowBreakStart',
   'focusCalmPacing',
   'focusCalmPacingHint',
-  'focusFlipHint',
   'focusImmersive',
-  'focusImmersiveBlack',
-  'focusFlipToFocus',
-  'focusFlipToFocusHint',
   'notesDragHint',
   'wordsTitle',
   'wordsSubtitle',
@@ -5490,6 +5827,117 @@ const customWordKeys = <String>[
   'gameLevelGold',
   'backupTitle',
   'backupDesc',
+  'gameSentenceTitle',
+  'gameNeedSentences',
+  'gameStatsTitle',
+  'faqGamesQ',
+  'faqGamesA',
+  'inviteFriendTitle',
+  'notifDailyRoundTitle',
+  'notifDailyRoundBody',
+  'settingsDailyRoundReminder',
+  'settingsDailyRoundReminderHint',
+  'packTopicHome',
+  'packTopicLife',
+  'packTopicStudy',
+  'packTopicWorld',
+  'packTopicStudyWork',
+  'packTopicDailyLife',
+  'packTopicBasics',
+  'packTopicAdvanced',
+  'packTopicTravel',
+  'packTopicWork',
+  'packTopicHealth',
+  'packTopicCareerTravel',
+  'packTopicSocietyTech',
+  'packTopicFoodDrink',
+  'notifBriefTitle',
+  'settingsMorningBrief',
+  'settingsMorningBriefHint',
+  'settingsMorningBriefTime',
+  'reviewTrickyWord',
+  'reviewCalmVisuals',
+  'reviewTravelMode',
+  'engagePromptTitle',
+  'engagePromptBody',
+  'engageRate',
+  'engageDone',
+  'engageShareGeneral',
+  'engageShareNotes',
+  'engageShareChallenge',
+  'engageBadgeFocus',
+  'engageBadgeCards',
+  'engageInviteStudy',
+  'flashSubtitle',
+  'tasksAddNewButton',
+  'focusReset',
+  'engageShareTasks',
+  'engageShareGoals',
+  'engageShareSounds',
+  'pairTitle',
+  'pairLearn',
+  'pairMine',
+  'pairSwap',
+  'sectionsMyWords',
+  'sectionsBrowse',
+  'sectionsAll',
+  'sectionsAsCards',
+  'sectionsAsList',
+  'sectionsNew',
+  'sectionsName',
+  'sectionsHidden',
+  'sectionsHide',
+  'sectionsRename',
+  'sectionsMerge',
+  'sectionsMove',
+  'sectionsStudyThis',
+  'sectionsStudyAll',
+  'sectionsEmpty',
+  'sectionsShowStats',
+  'moduleReading',
+  'readingEmpty',
+  'readingAddText',
+  'readingPasteHint',
+  'readingCleanText',
+  'readingTitleHint',
+  'readingImportFile',
+  'readingSaveRead',
+  'readingDeleteText',
+  'readingProblemEncrypted',
+  'readingProblemTooLarge',
+  'readingTruncated',
+  'readingModeWord',
+  'readingModePhrase',
+  'readingModeSentence',
+  'readingModeParagraph',
+  'readingPracticeTitle',
+  'readingRamp',
+  'readingBookmarks',
+  'readingChapters',
+  'readingAutoScroll',
+  'readingFocusDim',
+  'readingStyleTitle',
+  'readingFont',
+  'readingAuto',
+  'readingFontSerif',
+  'readingFontSans',
+  'readingSize',
+  'readingWeight',
+  'readingLineSpacing',
+  'readingLetterSpacing',
+  'readingWordSpacing',
+  'readingMargins',
+  'readingAlign',
+  'readingAlignCenter',
+  'readingAlignJustify',
+  'readingPageColor',
+  'readingTextColor',
+  'readingHighlight',
+  'readingCustomTint',
+  'readingContrastWarn',
+  'readingDuck',
+  'readingSlowListen',
+  'readingSaveCard',
 ];
 
 /// The current app-language text of [key] (one of [customWordKeys]).
@@ -5498,7 +5946,6 @@ String customWordBase(AppLocalizations l, String key) => switch (key) {
   'navHome' => l.navHome,
   'navTasks' => l.navTasks,
   'navFocus' => l.navFocus,
-  'navCalendar' => l.navCalendar,
   'navSpaces' => l.navSpaces,
   'moduleProjects' => l.moduleProjects,
   'moduleNotes' => l.moduleNotes,
@@ -5612,7 +6059,6 @@ String customWordBase(AppLocalizations l, String key) => switch (key) {
   'focusLinkTask' => l.focusLinkTask,
   'focusLinkedTask' => l.focusLinkedTask,
   'focusNoTask' => l.focusNoTask,
-  'focusSkipBreak' => l.focusSkipBreak,
   'focusStartBreak' => l.focusStartBreak,
   'focusStartNext' => l.focusStartNext,
   'focusSessionComplete' => l.focusSessionComplete,
@@ -6249,8 +6695,6 @@ String customWordBase(AppLocalizations l, String key) => switch (key) {
   'flashcardsImportFile' => l.flashcardsImportFile,
   'speechTitle' => l.speechTitle,
   'speechAppLanguage' => l.speechAppLanguage,
-  'speechFrontLanguage' => l.speechFrontLanguage,
-  'speechBackLanguage' => l.speechBackLanguage,
   'speechRepeat' => l.speechRepeat,
   'speechRate' => l.speechRate,
   'speechAutoRead' => l.speechAutoRead,
@@ -6666,11 +7110,7 @@ String customWordBase(AppLocalizations l, String key) => switch (key) {
   'focusFlowBreakStart' => l.focusFlowBreakStart,
   'focusCalmPacing' => l.focusCalmPacing,
   'focusCalmPacingHint' => l.focusCalmPacingHint,
-  'focusFlipHint' => l.focusFlipHint,
   'focusImmersive' => l.focusImmersive,
-  'focusImmersiveBlack' => l.focusImmersiveBlack,
-  'focusFlipToFocus' => l.focusFlipToFocus,
-  'focusFlipToFocusHint' => l.focusFlipToFocusHint,
   'notesDragHint' => l.notesDragHint,
   'wordsTitle' => l.wordsTitle,
   'wordsSubtitle' => l.wordsSubtitle,
@@ -6721,5 +7161,116 @@ String customWordBase(AppLocalizations l, String key) => switch (key) {
   'gameLevelGold' => l.gameLevelGold,
   'backupTitle' => l.backupTitle,
   'backupDesc' => l.backupDesc,
+  'gameSentenceTitle' => l.gameSentenceTitle,
+  'gameNeedSentences' => l.gameNeedSentences,
+  'gameStatsTitle' => l.gameStatsTitle,
+  'faqGamesQ' => l.faqGamesQ,
+  'faqGamesA' => l.faqGamesA,
+  'inviteFriendTitle' => l.inviteFriendTitle,
+  'notifDailyRoundTitle' => l.notifDailyRoundTitle,
+  'notifDailyRoundBody' => l.notifDailyRoundBody,
+  'settingsDailyRoundReminder' => l.settingsDailyRoundReminder,
+  'settingsDailyRoundReminderHint' => l.settingsDailyRoundReminderHint,
+  'packTopicHome' => l.packTopicHome,
+  'packTopicLife' => l.packTopicLife,
+  'packTopicStudy' => l.packTopicStudy,
+  'packTopicWorld' => l.packTopicWorld,
+  'packTopicStudyWork' => l.packTopicStudyWork,
+  'packTopicDailyLife' => l.packTopicDailyLife,
+  'packTopicBasics' => l.packTopicBasics,
+  'packTopicAdvanced' => l.packTopicAdvanced,
+  'packTopicTravel' => l.packTopicTravel,
+  'packTopicWork' => l.packTopicWork,
+  'packTopicHealth' => l.packTopicHealth,
+  'packTopicCareerTravel' => l.packTopicCareerTravel,
+  'packTopicSocietyTech' => l.packTopicSocietyTech,
+  'packTopicFoodDrink' => l.packTopicFoodDrink,
+  'notifBriefTitle' => l.notifBriefTitle,
+  'settingsMorningBrief' => l.settingsMorningBrief,
+  'settingsMorningBriefHint' => l.settingsMorningBriefHint,
+  'settingsMorningBriefTime' => l.settingsMorningBriefTime,
+  'reviewTrickyWord' => l.reviewTrickyWord,
+  'reviewCalmVisuals' => l.reviewCalmVisuals,
+  'reviewTravelMode' => l.reviewTravelMode,
+  'engagePromptTitle' => l.engagePromptTitle,
+  'engagePromptBody' => l.engagePromptBody,
+  'engageRate' => l.engageRate,
+  'engageDone' => l.engageDone,
+  'engageShareGeneral' => l.engageShareGeneral,
+  'engageShareNotes' => l.engageShareNotes,
+  'engageShareChallenge' => l.engageShareChallenge,
+  'engageBadgeFocus' => l.engageBadgeFocus,
+  'engageBadgeCards' => l.engageBadgeCards,
+  'engageInviteStudy' => l.engageInviteStudy,
+  'flashSubtitle' => l.flashSubtitle,
+  'tasksAddNewButton' => l.tasksAddNewButton,
+  'focusReset' => l.focusReset,
+  'engageShareTasks' => l.engageShareTasks,
+  'engageShareGoals' => l.engageShareGoals,
+  'engageShareSounds' => l.engageShareSounds,
+  'pairTitle' => l.pairTitle,
+  'pairLearn' => l.pairLearn,
+  'pairMine' => l.pairMine,
+  'pairSwap' => l.pairSwap,
+  'sectionsMyWords' => l.sectionsMyWords,
+  'sectionsBrowse' => l.sectionsBrowse,
+  'sectionsAll' => l.sectionsAll,
+  'sectionsAsCards' => l.sectionsAsCards,
+  'sectionsAsList' => l.sectionsAsList,
+  'sectionsNew' => l.sectionsNew,
+  'sectionsName' => l.sectionsName,
+  'sectionsHidden' => l.sectionsHidden,
+  'sectionsHide' => l.sectionsHide,
+  'sectionsRename' => l.sectionsRename,
+  'sectionsMerge' => l.sectionsMerge,
+  'sectionsMove' => l.sectionsMove,
+  'sectionsStudyThis' => l.sectionsStudyThis,
+  'sectionsStudyAll' => l.sectionsStudyAll,
+  'sectionsEmpty' => l.sectionsEmpty,
+  'sectionsShowStats' => l.sectionsShowStats,
+  'moduleReading' => l.moduleReading,
+  'readingEmpty' => l.readingEmpty,
+  'readingAddText' => l.readingAddText,
+  'readingPasteHint' => l.readingPasteHint,
+  'readingCleanText' => l.readingCleanText,
+  'readingTitleHint' => l.readingTitleHint,
+  'readingImportFile' => l.readingImportFile,
+  'readingSaveRead' => l.readingSaveRead,
+  'readingDeleteText' => l.readingDeleteText,
+  'readingProblemEncrypted' => l.readingProblemEncrypted,
+  'readingProblemTooLarge' => l.readingProblemTooLarge,
+  'readingTruncated' => l.readingTruncated,
+  'readingModeWord' => l.readingModeWord,
+  'readingModePhrase' => l.readingModePhrase,
+  'readingModeSentence' => l.readingModeSentence,
+  'readingModeParagraph' => l.readingModeParagraph,
+  'readingPracticeTitle' => l.readingPracticeTitle,
+  'readingRamp' => l.readingRamp,
+  'readingBookmarks' => l.readingBookmarks,
+  'readingChapters' => l.readingChapters,
+  'readingAutoScroll' => l.readingAutoScroll,
+  'readingFocusDim' => l.readingFocusDim,
+  'readingStyleTitle' => l.readingStyleTitle,
+  'readingFont' => l.readingFont,
+  'readingAuto' => l.readingAuto,
+  'readingFontSerif' => l.readingFontSerif,
+  'readingFontSans' => l.readingFontSans,
+  'readingSize' => l.readingSize,
+  'readingWeight' => l.readingWeight,
+  'readingLineSpacing' => l.readingLineSpacing,
+  'readingLetterSpacing' => l.readingLetterSpacing,
+  'readingWordSpacing' => l.readingWordSpacing,
+  'readingMargins' => l.readingMargins,
+  'readingAlign' => l.readingAlign,
+  'readingAlignCenter' => l.readingAlignCenter,
+  'readingAlignJustify' => l.readingAlignJustify,
+  'readingPageColor' => l.readingPageColor,
+  'readingTextColor' => l.readingTextColor,
+  'readingHighlight' => l.readingHighlight,
+  'readingCustomTint' => l.readingCustomTint,
+  'readingContrastWarn' => l.readingContrastWarn,
+  'readingDuck' => l.readingDuck,
+  'readingSlowListen' => l.readingSlowListen,
+  'readingSaveCard' => l.readingSaveCard,
   _ => '',
 };

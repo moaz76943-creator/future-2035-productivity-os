@@ -37,6 +37,13 @@ class SpacesScreen extends ConsumerWidget {
         Routes.sounds,
       ),
       _Space(
+        Icons.auto_stories_outlined,
+        DeepFocusAssets.spaceNotes,
+        l10n.moduleReading,
+        ModuleHue.notes,
+        Routes.reading,
+      ),
+      _Space(
         Icons.sticky_note_2_outlined,
         DeepFocusAssets.spaceNotes,
         l10n.moduleNotes,

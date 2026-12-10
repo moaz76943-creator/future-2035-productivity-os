@@ -62,6 +62,14 @@ class SoundscapeChannel(private val context: Context, messenger: BinaryMessenger
                     MusicTrack.setVolume((call.argument<Double>("volume") ?: 0.8).toFloat())
                     result.success(null)
                 }
+                "readingMode" -> {
+                    SoundEngine.setReadingMode(call.argument<Boolean>("on") == true)
+                    result.success(null)
+                }
+                "duck" -> {
+                    SoundEngine.setDuck((call.argument<Double>("level") ?: 1.0).toFloat())
+                    result.success(null)
+                }
                 "state" -> result.success(state())
                 else -> result.notImplemented()
             }

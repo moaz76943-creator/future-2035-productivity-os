@@ -22,9 +22,6 @@ class AppLocalizationsFil extends AppLocalizations {
   String get navFocus => 'Focus';
 
   @override
-  String get navCalendar => 'Kalendaryo';
-
-  @override
   String get navSpaces => 'Mga espasyo';
 
   @override
@@ -406,9 +403,6 @@ class AppLocalizationsFil extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Cycle $current sa $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Laktawan ang pahinga';
 
   @override
   String get focusStartBreak => 'Simulan ang pahinga';
@@ -1748,12 +1742,6 @@ class AppLocalizationsFil extends AppLocalizations {
       'Sa device na ito lang nakatago ang iyong data at naka-encrypt ito. Walang account, analytics o pagsubaybay.';
 
   @override
-  String get backupTitle => 'I-back up ang aking data';
-
-  @override
-  String get backupDesc => 'Kopya ng lahat. Opsyonal ang password.';
-
-  @override
   String get settingsRestore => 'I-restore mula sa backup';
 
   @override
@@ -1784,11 +1772,6 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Kumpirmahin ang password';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Opsyonal. Iwanang walang laman kung walang password, o gumamit ng hindi bababa sa $count character. Hindi na mababawi ang nawalang password.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Hindi magkatugma ang mga password';
@@ -2307,11 +2290,6 @@ class AppLocalizationsFil extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count takda';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count bago';
   }
 
   @override
@@ -3283,12 +3261,6 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'Wika ng app';
-
-  @override
-  String get speechFrontLanguage => 'Wika ng harap';
-
-  @override
-  String get speechBackLanguage => 'Wika ng likod';
 
   @override
   String get speechRepeat => 'Ulitin ang bawat pagbasa';
@@ -4337,7 +4309,7 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Pumili ng Pomodoro, countdown o bukas na oras at pindutin ang Simulan; maaaring awtomatikong sumunod ang mga pahinga. Sa Mga setting, maaari mong piliin ang tunog ng pagtatapos, i-on ang Huwag Istorbohin habang nagfo-focus, at patugtugin ang mga tunog ng kalikasan sa bawat session.';
+      'Pumili ng Pomodoro, countdown o bukas na oras at pindutin ang Simulan; maaaring awtomatikong sumunod ang mga pahinga. Sa screen ng Focus, sa ilalim ng plano ng session, piliin ang tunog ng pagtatapos at ang mga tunog ng kalikasan sa bawat session. I-on ang Huwag Istorbohin habang nagfo-focus sa Mga setting.';
 
   @override
   String get faqSoundsQ => 'Puwede ko bang paghaluin ang mga tunog ng kalikasan?';
@@ -4936,20 +4908,7 @@ class AppLocalizationsFil extends AppLocalizations {
   String get focusCalmPacingHint => 'Buong minuto at ang ring lang, walang tumitiktak na segundo';
 
   @override
-  String get focusFlipHint => 'Itaob ang telepono para magsimula';
-
-  @override
   String get focusImmersive => 'Immersive mode';
-
-  @override
-  String get focusImmersiveBlack => 'Purong itim (nakatitipid ng baterya)';
-
-  @override
-  String get focusFlipToFocus => 'Itaob para mag-focus';
-
-  @override
-  String get focusFlipToFocusHint =>
-      'Sa immersive mode: ang pagtaob ay nagsisimula, ang pagdampot ay nagpa-pause';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5114,4 +5073,432 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Ginto';
+
+  @override
+  String get gameSentenceTitle => 'Kumpletuhin ang pangungusap';
+
+  @override
+  String get gameNeedSentences =>
+      'Magdagdag ng hindi bababa sa 4 na card na may halimbawang naglalaman ng salita para makapaglaro nito.';
+
+  @override
+  String get gameStatsTitle => 'Mga laro';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count round',
+      one: '$count round',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Ano ang mga laro?';
+
+  @override
+  String get faqGamesA =>
+      'Anim na laro ang nagsasanay ng deck nang hindi ginagalaw ang iskedyul ng pagrerepaso mo. Pinaghahalo ng Pang-araw-araw na round ang pinakamahihirap na card ng lahat ng deck. Ipinapakita ng mga medalya ang pinakamataas mong iskor: tanso 60%, pilak 80%, ginto 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Mag-imbita ng kaibigan';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Naka-$right ako sa $total sa \"$game\". Kaya mo ba akong talunin?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Handa na ang Pang-araw-araw na round';
+
+  @override
+  String get notifDailyRoundBody => 'Ang maikling laro ay nagpapanatiling sariwa ng mga salita mo.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Paalala sa Pang-araw-araw na round';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Isang beses sa isang araw, kapag may 4 na card na puwedeng laruin. Naka-off bilang default.';
+
+  @override
+  String get packTopicHome => 'Tahanan';
+
+  @override
+  String get packTopicLife => 'Buhay';
+
+  @override
+  String get packTopicStudy => 'Pag-aaral';
+
+  @override
+  String get packTopicWorld => 'Mundo';
+
+  @override
+  String get packTopicStudyWork => 'Pag-aaral at trabaho';
+
+  @override
+  String get packTopicDailyLife => 'Pang-araw-araw na buhay';
+
+  @override
+  String get packTopicBasics => 'Mga batayan';
+
+  @override
+  String get packTopicAdvanced => 'Mas mataas na paksa';
+
+  @override
+  String get packTopicTravel => 'Paglalakbay';
+
+  @override
+  String get packTopicWork => 'Trabaho';
+
+  @override
+  String get packTopicHealth => 'Kalusugan';
+
+  @override
+  String get packTopicCareerTravel => 'Karera at paglalakbay';
+
+  @override
+  String get packTopicSocietyTech => 'Lipunan at teknolohiya';
+
+  @override
+  String get packTopicFoodDrink => 'Pagkain at inumin';
+
+  @override
+  String get notifBriefTitle => 'Ang araw mo';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Mga gawain ngayon: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Mga card na ire-review: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Susunod na dasal: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Buod sa umaga';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Mga gawain ngayon, mga card na ire-review at ang susunod na dasal sa iisang abiso';
+
+  @override
+  String get settingsMorningBriefTime => 'Oras ng buod';
+
+  @override
+  String get reviewTrickyWord => 'Mahirap na salita';
+
+  @override
+  String get reviewCalmVisuals => 'Ginhawa sa mata';
+
+  @override
+  String get reviewTravelMode => 'Mode sa paglalakbay';
+
+  @override
+  String get engagePromptTitle => 'Nakakatulong ba ang Deep Focus?';
+
+  @override
+  String get engagePromptBody =>
+      'Kung nakakatulong ito sa pag-aaral mo, malaking bagay ang mabilis na rating o pag-share sa kaibigan.';
+
+  @override
+  String get engageRate => 'I-rate ang app';
+
+  @override
+  String get engageDone => 'Huwag nang itanong';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Natapos ko lang ang $minutes minutong focus session nang walang distraksyon sa Deep Focus 🎯\nStudy timer, smart flashcards at daily planner kahit offline:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Mas matalinong pag-aaral gamit ang Deep Focus — offline Pomodoro timer, smart flashcards at mga gawain sa iisang kalmadong app 📚✨\nSubukan nang libre sa Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Naabot ko ang $days-araw na study streak sa Deep Focus 📚✨\nBuuin ang focus habit mo nang libre:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Ibinabahagi ko ang aking study notes na ginawa gamit ang Deep Focus 📖💡\nI-download nang libre sa Google Play at mag-aral nang mas matalino kahit offline:';
+
+  @override
+  String get engageShareChallenge =>
+      'Study challenge ngayon: ilang minuto ng focus ang kaya mo? ⏱️🚀\nSumama sa akin sa Deep Focus (libreng offline timer at flashcards):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Nakuha ko ang “$badge” badge sa Deep Focus 🏅\nBuuin ang focus habit mo nang libre:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days-araw na study streak!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 oras ng focus';
+
+  @override
+  String get engageBadgeCards => '100 card na-review';
+
+  @override
+  String get engageInviteStudy => 'Mag-imbita ng kaibigang mag-aral kasama mo';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Ngayong linggo, $time akong nag-focus sa Deep Focus 📚✨\nBuuin ang focus habit mo nang libre:';
+  }
+
+  @override
+  String get flashSubtitle => 'Ayusin ang iyong mga card at matuto nang matalino';
+
+  @override
+  String get tasksAddNewButton => 'Magdagdag ng bagong gawain';
+
+  @override
+  String get focusReset => 'I-reset';
+
+  @override
+  String backupLast(String when) {
+    return 'Huling backup: $when';
+  }
+
+  @override
+  String get backupTitle => 'I-back up ang aking data';
+
+  @override
+  String get backupDesc => 'Kopya ng lahat. Opsyonal ang password.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Opsyonal. Iwanang walang laman kung walang password, o gumamit ng hindi bababa sa $count character. Hindi na mababawi ang nawalang password.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Pinaplano ko ang araw ko gamit ang Deep Focus — mga gawain at kalmadong focus timer sa iisang simpleng app ✅\nSubukan nang libre sa Google Play:';
+
+  @override
+  String get engageShareGoals =>
+      'Inaabot ko ang mga layunin ko gamit ang Deep Focus — maliliit na hakbang, kalmadong sinusubaybayan 🎯\nSubukan nang libre sa Google Play:';
+
+  @override
+  String get engageShareSounds =>
+      'Nakatutok ako sa kalmadong tunog ng kalikasan sa Deep Focus — ulan, alon ng dagat at huni ng ibon sa gubat 🌿\nSubukan nang libre sa Google Play:';
+
+  @override
+  String get pairTitle => 'Pares ng wika';
+
+  @override
+  String get pairLearn => 'Nag-aaral ako ng';
+
+  @override
+  String get pairMine => 'Aking wika';
+
+  @override
+  String get pairSwap => 'Palitan ang mga wika';
+
+  @override
+  String get sectionsMyWords => 'Mga salita ko';
+
+  @override
+  String get sectionsBrowse => 'Mga seksyon';
+
+  @override
+  String get sectionsAll => 'Lahat ng salita';
+
+  @override
+  String get sectionsAsCards => 'Ipakita bilang mga card';
+
+  @override
+  String get sectionsAsList => 'Ipakita bilang listahan';
+
+  @override
+  String get sectionsNew => 'Bagong seksyon';
+
+  @override
+  String get sectionsName => 'Pangalan ng seksyon';
+
+  @override
+  String get sectionsHidden => 'Mga nakatagong seksyon';
+
+  @override
+  String get sectionsHide => 'Itago';
+
+  @override
+  String get sectionsRename => 'Palitan ang pangalan';
+
+  @override
+  String get sectionsMerge => 'Pagsamahin sa…';
+
+  @override
+  String get sectionsMove => 'Ilipat sa seksyon';
+
+  @override
+  String get sectionsStudyThis => 'Pag-aralan ang seksyong ito';
+
+  @override
+  String get sectionsStudyAll => 'Pag-aralan lahat';
+
+  @override
+  String get sectionsEmpty => 'Wala pa rito';
+
+  @override
+  String get sectionsShowStats => 'Ipakita ang istatistika sa itaas';
+
+  @override
+  String get moduleReading => 'Reading Studio';
+
+  @override
+  String get readingEmpty =>
+      'Mag-paste ng teksto o mag-import ng file para magsanay sa pagbasa at pakikinig.';
+
+  @override
+  String get readingAddText => 'Magdagdag ng teksto';
+
+  @override
+  String get readingPasteHint => 'I-paste o i-type dito ang iyong teksto';
+
+  @override
+  String get readingCleanText => 'Linisin ang teksto';
+
+  @override
+  String get readingTitleHint => 'Pamagat (opsyonal)';
+
+  @override
+  String get readingImportFile => 'Mag-import ng file';
+
+  @override
+  String readingFormats(String formats) {
+    return 'Mga sinusuportahang file: $formats';
+  }
+
+  @override
+  String get readingSaveRead => 'I-save at basahin';
+
+  @override
+  String get readingDeleteText => 'Buburahin ang tekstong ito?';
+
+  @override
+  String get readingProblemEncrypted => 'Protektado ang PDF na ito kaya hindi ito mababasa.';
+
+  @override
+  String get readingProblemTooLarge =>
+      'Masyadong malaki ang file na ito para mabuksan (limitasyon 40 MB).';
+
+  @override
+  String get readingTruncated => 'Napakahaba ng teksto, kaya ang unang bahagi lang ang itinabi.';
+
+  @override
+  String get readingModeWord => 'Salita';
+
+  @override
+  String get readingModePhrase => 'Parirala';
+
+  @override
+  String get readingModeSentence => 'Pangungusap';
+
+  @override
+  String get readingModeParagraph => 'Talata';
+
+  @override
+  String readingTimeLeft(String time) {
+    return '$time na lang';
+  }
+
+  @override
+  String get readingPracticeTitle => 'Pagsasanay';
+
+  @override
+  String get readingRamp => 'Unti-unting pagbilis';
+
+  @override
+  String get readingBookmarks => 'Mga bookmark';
+
+  @override
+  String get readingChapters => 'Mga kabanata';
+
+  @override
+  String get readingAutoScroll => 'Sundan ang pagbasa';
+
+  @override
+  String get readingFocusDim => 'Lumabuin ang natitirang teksto';
+
+  @override
+  String get readingStyleTitle => 'Estilo ng teksto';
+
+  @override
+  String get readingFont => 'Font';
+
+  @override
+  String get readingAuto => 'Awtomatiko';
+
+  @override
+  String get readingFontSerif => 'May serif';
+
+  @override
+  String get readingFontSans => 'Walang serif';
+
+  @override
+  String get readingSize => 'Laki';
+
+  @override
+  String get readingWeight => 'Kapal';
+
+  @override
+  String get readingLineSpacing => 'Espasyo ng linya';
+
+  @override
+  String get readingLetterSpacing => 'Espasyo ng titik';
+
+  @override
+  String get readingWordSpacing => 'Espasyo ng salita';
+
+  @override
+  String get readingMargins => 'Mga gilid na margin';
+
+  @override
+  String get readingAlign => 'Pagkakahanay';
+
+  @override
+  String get readingAlignCenter => 'Nasa gitna';
+
+  @override
+  String get readingAlignJustify => 'Justify';
+
+  @override
+  String get readingPageColor => 'Kulay ng pahina';
+
+  @override
+  String get readingTextColor => 'Kulay ng teksto';
+
+  @override
+  String get readingHighlight => 'Highlight';
+
+  @override
+  String get readingCustomTint => 'Sariling mapusyaw na kulay';
+
+  @override
+  String get readingContrastWarn => 'Mahirap basahin ang kulay na iyon sa pahinang ito.';
+
+  @override
+  String get readingDuck => 'Hinaan ang mga tunog ng kalikasan habang nagsasalita';
+
+  @override
+  String get readingSlowListen => 'Makinig nang mabagal';
+
+  @override
+  String get readingSaveCard => 'I-save bilang card';
 }

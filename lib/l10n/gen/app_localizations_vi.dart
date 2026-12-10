@@ -22,9 +22,6 @@ class AppLocalizationsVi extends AppLocalizations {
   String get navFocus => 'Tập trung';
 
   @override
-  String get navCalendar => 'Lịch';
-
-  @override
   String get navSpaces => 'Không gian';
 
   @override
@@ -404,9 +401,6 @@ class AppLocalizationsVi extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Chu kỳ $current / $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Bỏ qua giờ nghỉ';
 
   @override
   String get focusStartBreak => 'Bắt đầu nghỉ';
@@ -1688,12 +1682,6 @@ class AppLocalizationsVi extends AppLocalizations {
       'Dữ liệu của bạn chỉ được lưu trên thiết bị này và được mã hóa. Không tài khoản, không phân tích, không theo dõi.';
 
   @override
-  String get backupTitle => 'Sao lưu dữ liệu của tôi';
-
-  @override
-  String get backupDesc => 'Một bản sao của mọi thứ. Mật khẩu là tùy chọn.';
-
-  @override
   String get settingsRestore => 'Khôi phục từ bản sao lưu';
 
   @override
@@ -1724,11 +1712,6 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Xác nhận mật khẩu';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Tùy chọn. Để trống nếu không dùng mật khẩu, hoặc dùng ít nhất $count ký tự. Mật khẩu bị mất không thể khôi phục.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Mật khẩu không khớp';
@@ -2225,11 +2208,6 @@ class AppLocalizationsVi extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count cần ôn';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count mới';
   }
 
   @override
@@ -3173,12 +3151,6 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'Ngôn ngữ ứng dụng';
-
-  @override
-  String get speechFrontLanguage => 'Ngôn ngữ mặt trước';
-
-  @override
-  String get speechBackLanguage => 'Ngôn ngữ mặt sau';
 
   @override
   String get speechRepeat => 'Lặp lại mỗi lần đọc';
@@ -4205,7 +4177,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Chọn Pomodoro, đếm ngược hoặc thời gian tự do rồi nhấn Bắt đầu; giờ nghỉ có thể tự đến. Trong Cài đặt bạn có thể chọn âm báo kết thúc, bật Không làm phiền khi tập trung và phát âm thanh thiên nhiên mỗi phiên.';
+      'Chọn Pomodoro, đếm ngược hoặc thời gian tự do rồi nhấn Bắt đầu; giờ nghỉ có thể tự đến. Trên màn hình Tập trung, bên dưới kế hoạch phiên, chọn âm báo kết thúc và âm thanh thiên nhiên cho mỗi phiên. Bật Không làm phiền khi tập trung trong Cài đặt.';
 
   @override
   String get faqSoundsQ => 'Tôi có thể trộn âm thanh thiên nhiên không?';
@@ -4799,20 +4771,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get focusCalmPacingHint => 'Chỉ hiện số phút tròn và vòng tiến độ, không có giây nhảy';
 
   @override
-  String get focusFlipHint => 'Úp điện thoại xuống để bắt đầu';
-
-  @override
   String get focusImmersive => 'Chế độ đắm chìm';
-
-  @override
-  String get focusImmersiveBlack => 'Đen tuyệt đối (tiết kiệm pin)';
-
-  @override
-  String get focusFlipToFocus => 'Úp máy để tập trung';
-
-  @override
-  String get focusFlipToFocusHint =>
-      'Trong chế độ đắm chìm: úp xuống để bắt đầu, nhấc lên để tạm dừng';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -4976,4 +4935,429 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Vàng';
+
+  @override
+  String get gameSentenceTitle => 'Hoàn thành câu';
+
+  @override
+  String get gameNeedSentences => 'Để chơi trò này, hãy thêm ít nhất 4 thẻ có ví dụ chứa từ đó.';
+
+  @override
+  String get gameStatsTitle => 'Trò chơi';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count lượt',
+      one: '1 lượt',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Các trò chơi là gì?';
+
+  @override
+  String get faqGamesA =>
+      'Sáu trò chơi giúp luyện một bộ thẻ mà không đụng đến lịch ôn tập của bạn. Lượt hằng ngày trộn các thẻ khó nhất từ mọi bộ. Huy chương cho thấy điểm cao nhất của bạn: đồng 60%, bạc 80%, vàng 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Mời bạn bè';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Mình được $right trên $total ở \"$game\". Bạn có thắng được mình không?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Lượt hằng ngày đã sẵn sàng';
+
+  @override
+  String get notifDailyRoundBody => 'Một trò chơi ngắn giúp từ vựng của bạn luôn mới.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Nhắc lượt hằng ngày';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Mỗi ngày một lần, chỉ khi có 4 thẻ chơi được. Mặc định tắt.';
+
+  @override
+  String get packTopicHome => 'Nhà cửa';
+
+  @override
+  String get packTopicLife => 'Cuộc sống';
+
+  @override
+  String get packTopicStudy => 'Học tập';
+
+  @override
+  String get packTopicWorld => 'Thế giới';
+
+  @override
+  String get packTopicStudyWork => 'Học tập và công việc';
+
+  @override
+  String get packTopicDailyLife => 'Đời sống hằng ngày';
+
+  @override
+  String get packTopicBasics => 'Cơ bản';
+
+  @override
+  String get packTopicAdvanced => 'Chủ đề nâng cao';
+
+  @override
+  String get packTopicTravel => 'Du lịch';
+
+  @override
+  String get packTopicWork => 'Công việc';
+
+  @override
+  String get packTopicHealth => 'Sức khỏe';
+
+  @override
+  String get packTopicCareerTravel => 'Sự nghiệp và du lịch';
+
+  @override
+  String get packTopicSocietyTech => 'Xã hội và công nghệ';
+
+  @override
+  String get packTopicFoodDrink => 'Đồ ăn và thức uống';
+
+  @override
+  String get notifBriefTitle => 'Ngày của bạn';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Việc hôm nay: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Thẻ cần ôn: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Lần cầu nguyện tiếp theo: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Tóm tắt buổi sáng';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Việc hôm nay, thẻ cần ôn và lần cầu nguyện tiếp theo trong một thông báo';
+
+  @override
+  String get settingsMorningBriefTime => 'Giờ tóm tắt';
+
+  @override
+  String get reviewTrickyWord => 'Từ khó';
+
+  @override
+  String get reviewCalmVisuals => 'Dễ chịu cho mắt';
+
+  @override
+  String get reviewTravelMode => 'Chế độ di chuyển';
+
+  @override
+  String get engagePromptTitle => 'Deep Focus có giúp ích cho bạn?';
+
+  @override
+  String get engagePromptBody =>
+      'Nếu ứng dụng giúp việc học của bạn, một đánh giá nhanh hoặc chia sẻ cho bạn bè có ý nghĩa rất lớn.';
+
+  @override
+  String get engageRate => 'Đánh giá ứng dụng';
+
+  @override
+  String get engageDone => 'Không hỏi lại';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Vừa hoàn thành phiên tập trung $minutes phút không xao nhãng trên Deep Focus 🎯\nĐồng hồ học, thẻ ghi nhớ thông minh và kế hoạch ngày, dùng được cả khi offline:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Học thông minh hơn với Deep Focus — đồng hồ Pomodoro offline, thẻ ghi nhớ thông minh và công việc trong một ứng dụng nhẹ nhàng 📚✨\nDùng thử miễn phí trên Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Đạt chuỗi học $days ngày liên tiếp trên Deep Focus 📚✨\nXây dựng thói quen tập trung miễn phí:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Chia sẻ ghi chú học tập của mình làm bằng Deep Focus 📖💡\nTải miễn phí trên Google Play và học thông minh hơn khi offline:';
+
+  @override
+  String get engageShareChallenge =>
+      'Thử thách học hôm nay: bạn tập trung được bao nhiêu phút? ⏱️🚀\nCùng mình dùng Deep Focus (đồng hồ và thẻ ghi nhớ offline miễn phí):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Nhận huy hiệu “$badge” trên Deep Focus 🏅\nXây dựng thói quen tập trung miễn phí:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return 'Chuỗi học $days ngày!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 giờ tập trung';
+
+  @override
+  String get engageBadgeCards => 'Ôn 100 thẻ';
+
+  @override
+  String get engageInviteStudy => 'Mời bạn bè cùng học với bạn';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Tuần này mình đã tập trung $time với Deep Focus 📚✨\nXây dựng thói quen tập trung miễn phí:';
+  }
+
+  @override
+  String get flashSubtitle => 'Sắp xếp thẻ của bạn và học thông minh';
+
+  @override
+  String get tasksAddNewButton => 'Thêm việc mới';
+
+  @override
+  String get focusReset => 'Đặt lại';
+
+  @override
+  String backupLast(String when) {
+    return 'Bản sao lưu gần nhất: $when';
+  }
+
+  @override
+  String get backupTitle => 'Sao lưu dữ liệu của tôi';
+
+  @override
+  String get backupDesc => 'Một bản sao của mọi thứ. Mật khẩu là tùy chọn.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Tùy chọn. Để trống nếu không dùng mật khẩu, hoặc dùng ít nhất $count ký tự. Mật khẩu bị mất không thể khôi phục.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Lên kế hoạch cho ngày với Deep Focus — công việc và đồng hồ tập trung nhẹ nhàng trong một ứng dụng đơn giản ✅\nDùng thử miễn phí trên Google Play:';
+
+  @override
+  String get engageShareGoals =>
+      'Tiến tới mục tiêu cùng Deep Focus — từng bước nhỏ, theo dõi nhẹ nhàng 🎯\nDùng thử miễn phí trên Google Play:';
+
+  @override
+  String get engageShareSounds =>
+      'Tập trung với âm thanh thiên nhiên dịu nhẹ trên Deep Focus — mưa, sóng biển và chim rừng 🌿\nDùng thử miễn phí trên Google Play:';
+
+  @override
+  String get pairTitle => 'Cặp ngôn ngữ';
+
+  @override
+  String get pairLearn => 'Tôi đang học';
+
+  @override
+  String get pairMine => 'Ngôn ngữ của tôi';
+
+  @override
+  String get pairSwap => 'Đổi ngôn ngữ';
+
+  @override
+  String get sectionsMyWords => 'Từ của tôi';
+
+  @override
+  String get sectionsBrowse => 'Mục';
+
+  @override
+  String get sectionsAll => 'Tất cả từ';
+
+  @override
+  String get sectionsAsCards => 'Hiện dạng thẻ';
+
+  @override
+  String get sectionsAsList => 'Hiện dạng danh sách';
+
+  @override
+  String get sectionsNew => 'Mục mới';
+
+  @override
+  String get sectionsName => 'Tên mục';
+
+  @override
+  String get sectionsHidden => 'Mục đã ẩn';
+
+  @override
+  String get sectionsHide => 'Ẩn';
+
+  @override
+  String get sectionsRename => 'Đổi tên';
+
+  @override
+  String get sectionsMerge => 'Gộp vào…';
+
+  @override
+  String get sectionsMove => 'Chuyển sang mục';
+
+  @override
+  String get sectionsStudyThis => 'Học mục này';
+
+  @override
+  String get sectionsStudyAll => 'Học tất cả';
+
+  @override
+  String get sectionsEmpty => 'Chưa có gì ở đây';
+
+  @override
+  String get sectionsShowStats => 'Hiện thống kê ở trên cùng';
+
+  @override
+  String get moduleReading => 'Phòng đọc';
+
+  @override
+  String get readingEmpty => 'Dán văn bản hoặc nhập tệp để luyện đọc và nghe.';
+
+  @override
+  String get readingAddText => 'Thêm văn bản';
+
+  @override
+  String get readingPasteHint => 'Dán hoặc nhập văn bản của bạn tại đây';
+
+  @override
+  String get readingCleanText => 'Làm sạch văn bản';
+
+  @override
+  String get readingTitleHint => 'Tiêu đề (không bắt buộc)';
+
+  @override
+  String get readingImportFile => 'Nhập tệp';
+
+  @override
+  String readingFormats(String formats) {
+    return 'Tệp được hỗ trợ: $formats';
+  }
+
+  @override
+  String get readingSaveRead => 'Lưu và đọc';
+
+  @override
+  String get readingDeleteText => 'Xóa văn bản này?';
+
+  @override
+  String get readingProblemEncrypted => 'PDF này được bảo vệ nên không thể đọc.';
+
+  @override
+  String get readingProblemTooLarge => 'Tệp này quá lớn để mở (giới hạn 40 MB).';
+
+  @override
+  String get readingTruncated => 'Văn bản rất dài nên chỉ giữ lại phần đầu.';
+
+  @override
+  String get readingModeWord => 'Từ';
+
+  @override
+  String get readingModePhrase => 'Cụm từ';
+
+  @override
+  String get readingModeSentence => 'Câu';
+
+  @override
+  String get readingModeParagraph => 'Đoạn';
+
+  @override
+  String readingTimeLeft(String time) {
+    return 'Còn $time';
+  }
+
+  @override
+  String get readingPracticeTitle => 'Luyện tập';
+
+  @override
+  String get readingRamp => 'Tăng tốc dần';
+
+  @override
+  String get readingBookmarks => 'Dấu trang';
+
+  @override
+  String get readingChapters => 'Chương';
+
+  @override
+  String get readingAutoScroll => 'Theo dõi khi đọc';
+
+  @override
+  String get readingFocusDim => 'Làm mờ phần văn bản còn lại';
+
+  @override
+  String get readingStyleTitle => 'Kiểu văn bản';
+
+  @override
+  String get readingFont => 'Phông chữ';
+
+  @override
+  String get readingAuto => 'Tự động';
+
+  @override
+  String get readingFontSerif => 'Có chân';
+
+  @override
+  String get readingFontSans => 'Không chân';
+
+  @override
+  String get readingSize => 'Cỡ chữ';
+
+  @override
+  String get readingWeight => 'Độ đậm';
+
+  @override
+  String get readingLineSpacing => 'Giãn dòng';
+
+  @override
+  String get readingLetterSpacing => 'Giãn chữ';
+
+  @override
+  String get readingWordSpacing => 'Giãn từ';
+
+  @override
+  String get readingMargins => 'Lề hai bên';
+
+  @override
+  String get readingAlign => 'Căn lề';
+
+  @override
+  String get readingAlignCenter => 'Giữa';
+
+  @override
+  String get readingAlignJustify => 'Căn đều hai bên';
+
+  @override
+  String get readingPageColor => 'Màu trang';
+
+  @override
+  String get readingTextColor => 'Màu chữ';
+
+  @override
+  String get readingHighlight => 'Đánh dấu';
+
+  @override
+  String get readingCustomTint => 'Sắc nhạt tùy chỉnh';
+
+  @override
+  String get readingContrastWarn => 'Màu này sẽ khó đọc trên trang này.';
+
+  @override
+  String get readingDuck => 'Giảm âm thanh thiên nhiên khi đang nói';
+
+  @override
+  String get readingSlowListen => 'Nghe chậm';
+
+  @override
+  String get readingSaveCard => 'Lưu thành thẻ';
 }

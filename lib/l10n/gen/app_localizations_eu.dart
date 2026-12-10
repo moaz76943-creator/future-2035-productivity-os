@@ -22,9 +22,6 @@ class AppLocalizationsEu extends AppLocalizations {
   String get navFocus => 'Kontzentrazioa';
 
   @override
-  String get navCalendar => 'Egutegia';
-
-  @override
   String get navSpaces => 'Guneak';
 
   @override
@@ -406,9 +403,6 @@ class AppLocalizationsEu extends AppLocalizations {
   String focusCycle(int current, int total) {
     return '$current/$total. zikloa';
   }
-
-  @override
-  String get focusSkipBreak => 'Saltatu atsedena';
 
   @override
   String get focusStartBreak => 'Hasi atsedena';
@@ -1763,12 +1757,6 @@ class AppLocalizationsEu extends AppLocalizations {
       'Zure datuak gailu honetan bakarrik gordetzen dira eta zifratuta daude. Ez dago konturik, analitikarik ez jarraipenik.';
 
   @override
-  String get backupTitle => 'Egin nire datuen babeskopia';
-
-  @override
-  String get backupDesc => 'Dena kopiatzen da. Pasahitza aukerakoa da.';
-
-  @override
   String get settingsRestore => 'Leheneratu babeskopiatik';
 
   @override
@@ -1799,11 +1787,6 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Berretsi pasahitza';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Aukerakoa. Utzi hutsik pasahitzik ez nahi baduzu, edo erabili gutxienez $count karaktere. Galdutako pasahitza ezin da berreskuratu.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Pasahitzak ez datoz bat';
@@ -2323,11 +2306,6 @@ class AppLocalizationsEu extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count errepasatzeko';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count berri';
   }
 
   @override
@@ -3299,12 +3277,6 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'Aplikazioaren hizkuntza';
-
-  @override
-  String get speechFrontLanguage => 'Aurrealdearen hizkuntza';
-
-  @override
-  String get speechBackLanguage => 'Atzealdearen hizkuntza';
 
   @override
   String get speechRepeat => 'Errepikatu irakurketa bakoitza';
@@ -4354,7 +4326,7 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Aukeratu Pomodoro, atzerako kontaketa edo denbora librea eta sakatu Hasi; atsedenak automatikoki etor daitezke. Ezarpenetan amaierako soinua aukeratu, Ez molestatu kontzentratzean aktibatu eta naturako soinuak saio bakoitzarekin erreproduzi ditzakezu.';
+      'Aukeratu Pomodoro, atzerako kontaketa edo denbora librea eta sakatu Hasi; atsedenak automatikoki etor daitezke. Kontzentrazio-pantailan, saioen planaren azpian, aukeratu amaierako soinua eta saio bakoitzeko naturako soinuak. Ez molestatu kontzentratzean Ezarpenetan aktibatzen da.';
 
   @override
   String get faqSoundsQ => 'Naturako soinuak nahas ditzaket?';
@@ -4951,20 +4923,7 @@ class AppLocalizationsEu extends AppLocalizations {
   String get focusCalmPacingHint => 'Minutu osoak eta eraztuna soilik, segundorik gabe';
 
   @override
-  String get focusFlipHint => 'Jarri telefonoa ahoz behera hasteko';
-
-  @override
   String get focusImmersive => 'Murgiltze modua';
-
-  @override
-  String get focusImmersiveBlack => 'Beltz hutsa (bateria aurrezten du)';
-
-  @override
-  String get focusFlipToFocus => 'Biratu kontzentratzeko';
-
-  @override
-  String get focusFlipToFocusHint =>
-      'Murgiltze moduan: ahoz behera hasten da, altxatzean pausatzen da';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5129,4 +5088,431 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Urrea';
+
+  @override
+  String get gameSentenceTitle => 'Osatu esaldia';
+
+  @override
+  String get gameNeedSentences =>
+      'Joko hau jolasteko, gehitu gutxienez 4 txartel, adibideak hitza dutenak.';
+
+  @override
+  String get gameStatsTitle => 'Jokoak';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count txanda',
+      one: '1 txanda',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Zer dira jokoak?';
+
+  @override
+  String get faqGamesA =>
+      'Sei jokok sorta bat praktikatzen dute errepasoko egutegia ukitu gabe. Eguneko txandak sorta guztietako txartel zailenak nahasten ditu. Dominek zure punturik onena erakusten dute: brontzea 60%, zilarra 80%, urrea 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Gonbidatu lagun bat';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '\"$game\" jokoan ${total}tik $right asmatu ditut. Irabaz diezadakezu?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Eguneko txanda prest dago';
+
+  @override
+  String get notifDailyRoundBody => 'Joko labur batek hitzak berriz mantentzen ditu.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Eguneko txandaren gogorarazpena';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Egunean behin, jokatzeko 4 txartel daudenean soilik. Lehenespenez desaktibatuta.';
+
+  @override
+  String get packTopicHome => 'Etxea';
+
+  @override
+  String get packTopicLife => 'Bizitza';
+
+  @override
+  String get packTopicStudy => 'Ikasketak';
+
+  @override
+  String get packTopicWorld => 'Mundua';
+
+  @override
+  String get packTopicStudyWork => 'Ikasketak eta lana';
+
+  @override
+  String get packTopicDailyLife => 'Eguneroko bizitza';
+
+  @override
+  String get packTopicBasics => 'Oinarriak';
+
+  @override
+  String get packTopicAdvanced => 'Gai aurreratuak';
+
+  @override
+  String get packTopicTravel => 'Bidaiak';
+
+  @override
+  String get packTopicWork => 'Lana';
+
+  @override
+  String get packTopicHealth => 'Osasuna';
+
+  @override
+  String get packTopicCareerTravel => 'Karrera eta bidaiak';
+
+  @override
+  String get packTopicSocietyTech => 'Gizartea eta teknologia';
+
+  @override
+  String get packTopicFoodDrink => 'Janaria eta edaria';
+
+  @override
+  String get notifBriefTitle => 'Zure eguna';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Gaurko zereginak: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Errepasatzeko txartelak: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Hurrengo otoitza: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Goizeko laburpena';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Gaurko zereginak, errepasatzeko txartelak eta hurrengo otoitza jakinarazpen bakarrean';
+
+  @override
+  String get settingsMorningBriefTime => 'Laburpenaren ordua';
+
+  @override
+  String get reviewTrickyWord => 'Hitz zaila';
+
+  @override
+  String get reviewCalmVisuals => 'Begi-erosotasuna';
+
+  @override
+  String get reviewTravelMode => 'Bidaia modua';
+
+  @override
+  String get engagePromptTitle => 'Deep Focus lagungarri zaizu?';
+
+  @override
+  String get engagePromptBody =>
+      'Ikasten laguntzen badizu, balorazio azkar batek edo lagun batekin partekatzeak asko esan nahi du.';
+
+  @override
+  String get engageRate => 'Baloratu aplikazioa';
+
+  @override
+  String get engageDone => 'Ez galdetu berriro';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Deep Focus-en $minutes minutuko fokatze saio bat amaitu berri dut distrakziorik gabe 🎯\nIkasteko tenporizadorea, txartel adimentsuak eta planifikatzailea, konexiorik gabe:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Hobeto ikasten Deep Focus-ekin — Pomodoro tenporizadorea konexiorik gabe, txartel adimentsuak eta zereginak aplikazio lasai batean 📚✨\nProbatu doan Google Play-n:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Deep Focus-en $days eguneko ikasketa-segida lortu dut 📚✨\nSortu zure fokua-ohitura doan:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Deep Focus-ekin egindako ikasketa-oharrak partekatzen ditut 📖💡\nJaitsi doan Google Play-n eta ikasi hobeto konexiorik gabe:';
+
+  @override
+  String get engageShareChallenge =>
+      'Gaurko ikasketa-erronka: zenbat minutuz fokatu zaitezke? ⏱️🚀\nBatu niri Deep Focus-en (tenporizadore eta txartel doakoak, konexiorik gabe):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return '“$badge” domina lortu dut Deep Focus-en 🏅\nSortu zure fokua-ohitura doan:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days eguneko ikasketa-segida!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 orduko fokua';
+
+  @override
+  String get engageBadgeCards => '100 txartel errepasatuta';
+
+  @override
+  String get engageInviteStudy => 'Gonbidatu lagun bat zurekin ikastera';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Aste honetan $time kontzentratu naiz Deep Focus-ekin 📚✨\nSortu zure kontzentrazio ohitura doan:';
+  }
+
+  @override
+  String get flashSubtitle => 'Antolatu zure txartelak eta ikasi adimentsuki';
+
+  @override
+  String get tasksAddNewButton => 'Gehitu zeregin berria';
+
+  @override
+  String get focusReset => 'Berrezarri';
+
+  @override
+  String backupLast(String when) {
+    return 'Azken babeskopia: $when';
+  }
+
+  @override
+  String get backupTitle => 'Egin nire datuen babeskopia';
+
+  @override
+  String get backupDesc => 'Dena kopiatzen da. Pasahitza aukerakoa da.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Aukerakoa. Utzi hutsik pasahitzik ez nahi baduzu, edo erabili gutxienez $count karaktere. Galdutako pasahitza ezin da berreskuratu.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Nire eguna antolatzen dut Deep Focus-ekin — zereginak eta kontzentrazio-tenporizadore lasaia aplikazio sinple batean ✅\nProbatu doan Google Play-n:';
+
+  @override
+  String get engageShareGoals =>
+      'Nire helburuetara hurbiltzen naiz Deep Focus-ekin — urrats txikiak, lasai jarraituak 🎯\nProbatu doan Google Play-n:';
+
+  @override
+  String get engageShareSounds =>
+      'Natura-soinu lasaiekin kontzentratzen naiz Deep Focus-en — euria, itsas olatuak eta baso-txoriak 🌿\nProbatu doan Google Play-n:';
+
+  @override
+  String get pairTitle => 'Hizkuntza-bikotea';
+
+  @override
+  String get pairLearn => 'Ikasten ari naiz';
+
+  @override
+  String get pairMine => 'Nire hizkuntza';
+
+  @override
+  String get pairSwap => 'Trukatu hizkuntzak';
+
+  @override
+  String get sectionsMyWords => 'Nire hitzak';
+
+  @override
+  String get sectionsBrowse => 'Ataalak';
+
+  @override
+  String get sectionsAll => 'Hitz guztiak';
+
+  @override
+  String get sectionsAsCards => 'Erakutsi txartel gisa';
+
+  @override
+  String get sectionsAsList => 'Erakutsi zerrenda gisa';
+
+  @override
+  String get sectionsNew => 'Ataal berria';
+
+  @override
+  String get sectionsName => 'Ataalaren izena';
+
+  @override
+  String get sectionsHidden => 'Ezkutuko ataalak';
+
+  @override
+  String get sectionsHide => 'Ezkutatu';
+
+  @override
+  String get sectionsRename => 'Aldatu izena';
+
+  @override
+  String get sectionsMerge => 'Batu honekin…';
+
+  @override
+  String get sectionsMove => 'Eraman ataalera';
+
+  @override
+  String get sectionsStudyThis => 'Ikasi ataal hau';
+
+  @override
+  String get sectionsStudyAll => 'Ikasi dena';
+
+  @override
+  String get sectionsEmpty => 'Hemen oraindik ez dago ezer';
+
+  @override
+  String get sectionsShowStats => 'Erakutsi estatistikak goian';
+
+  @override
+  String get moduleReading => 'Irakurketa estudioa';
+
+  @override
+  String get readingEmpty =>
+      'Itsatsi testu bat edo inportatu fitxategi bat irakurketa eta entzumena praktikatzeko.';
+
+  @override
+  String get readingAddText => 'Gehitu testua';
+
+  @override
+  String get readingPasteHint => 'Itsatsi edo idatzi hemen zure testua';
+
+  @override
+  String get readingCleanText => 'Garbitu testua';
+
+  @override
+  String get readingTitleHint => 'Izenburua (aukerakoa)';
+
+  @override
+  String get readingImportFile => 'Inportatu fitxategia';
+
+  @override
+  String readingFormats(String formats) {
+    return 'Onartutako fitxategiak: $formats';
+  }
+
+  @override
+  String get readingSaveRead => 'Gorde eta irakurri';
+
+  @override
+  String get readingDeleteText => 'Testu hau ezabatu?';
+
+  @override
+  String get readingProblemEncrypted => 'PDF hau babestuta dago eta ezin da irakurri.';
+
+  @override
+  String get readingProblemTooLarge => 'Fitxategi hau handiegia da irekitzeko (muga 40 MB).';
+
+  @override
+  String get readingTruncated => 'Testua oso luzea zen, beraz lehen zatia soilik gorde da.';
+
+  @override
+  String get readingModeWord => 'Hitza';
+
+  @override
+  String get readingModePhrase => 'Esaldi laburra';
+
+  @override
+  String get readingModeSentence => 'Perpausa';
+
+  @override
+  String get readingModeParagraph => 'Paragrafoa';
+
+  @override
+  String readingTimeLeft(String time) {
+    return '$time geratzen dira';
+  }
+
+  @override
+  String get readingPracticeTitle => 'Praktika';
+
+  @override
+  String get readingRamp => 'Pixkanakako azelerazioa';
+
+  @override
+  String get readingBookmarks => 'Laster-markak';
+
+  @override
+  String get readingChapters => 'Kapituluak';
+
+  @override
+  String get readingAutoScroll => 'Jarraitu irakurketari';
+
+  @override
+  String get readingFocusDim => 'Iluntzen du gainerako testua';
+
+  @override
+  String get readingStyleTitle => 'Testuaren estiloa';
+
+  @override
+  String get readingFont => 'Letra-tipoa';
+
+  @override
+  String get readingAuto => 'Automatikoa';
+
+  @override
+  String get readingFontSerif => 'Serifdunak';
+
+  @override
+  String get readingFontSans => 'Serif gabeak';
+
+  @override
+  String get readingSize => 'Tamaina';
+
+  @override
+  String get readingWeight => 'Lodiera';
+
+  @override
+  String get readingLineSpacing => 'Lerro-tartea';
+
+  @override
+  String get readingLetterSpacing => 'Letren arteko tartea';
+
+  @override
+  String get readingWordSpacing => 'Hitzen arteko tartea';
+
+  @override
+  String get readingMargins => 'Alboko marjinak';
+
+  @override
+  String get readingAlign => 'Lerrokatzea';
+
+  @override
+  String get readingAlignCenter => 'Zentratua';
+
+  @override
+  String get readingAlignJustify => 'Justifikatua';
+
+  @override
+  String get readingPageColor => 'Orriaren kolorea';
+
+  @override
+  String get readingTextColor => 'Testuaren kolorea';
+
+  @override
+  String get readingHighlight => 'Nabarmentzea';
+
+  @override
+  String get readingCustomTint => 'Tonu argi pertsonalizatua';
+
+  @override
+  String get readingContrastWarn => 'Kolore hori zaila izango da orri honetan irakurtzeko.';
+
+  @override
+  String get readingDuck => 'Jaitsi naturaren soinuak hitz egiten den bitartean';
+
+  @override
+  String get readingSlowListen => 'Entzun poliki';
+
+  @override
+  String get readingSaveCard => 'Gorde txartel gisa';
 }

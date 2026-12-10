@@ -32,7 +32,7 @@ void main() {
     expect(task.color, isNull);
     expect(
       (await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'),
-      11,
+      AppDatabase.currentSchemaVersion,
     );
   });
 
@@ -60,7 +60,7 @@ void main() {
     expect(goal.color, isNull);
     expect(
       (await db.customSelect('PRAGMA user_version').getSingle()).read<int>('user_version'),
-      11,
+      AppDatabase.currentSchemaVersion,
     );
   });
 }

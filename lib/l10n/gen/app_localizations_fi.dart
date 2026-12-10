@@ -22,9 +22,6 @@ class AppLocalizationsFi extends AppLocalizations {
   String get navFocus => 'Keskitys';
 
   @override
-  String get navCalendar => 'Kalenteri';
-
-  @override
   String get navSpaces => 'Tilat';
 
   @override
@@ -406,9 +403,6 @@ class AppLocalizationsFi extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Kierros $current/$total';
   }
-
-  @override
-  String get focusSkipBreak => 'Ohita tauko';
 
   @override
   String get focusStartBreak => 'Aloita tauko';
@@ -1752,12 +1746,6 @@ class AppLocalizationsFi extends AppLocalizations {
       'Tietosi tallennetaan vain tälle laitteelle salattuina. Ei tiliä, ei analytiikkaa eikä seurantaa.';
 
   @override
-  String get backupTitle => 'Varmuuskopioi tietoni';
-
-  @override
-  String get backupDesc => 'Kopio kaikesta. Salasana on valinnainen.';
-
-  @override
   String get settingsRestore => 'Palauta varmuuskopiosta';
 
   @override
@@ -1788,11 +1776,6 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Vahvista salasana';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Valinnainen. Jätä tyhjäksi, jos et halua salasanaa, tai käytä vähintään $count merkkiä. Kadonnutta salasanaa ei voi palauttaa.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Salasanat eivät täsmää';
@@ -2310,11 +2293,6 @@ class AppLocalizationsFi extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count kerrattavana';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count uutta';
   }
 
   @override
@@ -3286,12 +3264,6 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'Sovelluksen kieli';
-
-  @override
-  String get speechFrontLanguage => 'Etupuolen kieli';
-
-  @override
-  String get speechBackLanguage => 'Takapuolen kieli';
 
   @override
   String get speechRepeat => 'Toista jokainen luenta';
@@ -4338,7 +4310,7 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Valitse Pomodoro, ajastin tai vapaa aika ja paina Aloita; tauot voivat seurata automaattisesti. Asetuksissa voit valita loppuäänen, kytkeä Älä häiritse -tilan keskittymisen ajaksi ja soittaa luonnon ääniä jokaisen istunnon aikana.';
+      'Valitse Pomodoro, ajastin tai vapaa aika ja paina Aloita; tauot voivat seurata automaattisesti. Keskittymisnäkymässä istuntosuunnitelman alla valitset loppuäänen ja kunkin istunnon luonnon äänet. Älä häiritse -tilan keskittymisen ajaksi kytket päälle asetuksissa.';
 
   @override
   String get faqSoundsQ => 'Voinko yhdistellä luonnon ääniä?';
@@ -4937,20 +4909,7 @@ class AppLocalizationsFi extends AppLocalizations {
   String get focusCalmPacingHint => 'Vain kokonaiset minuutit ja rengas, ei tikittäviä sekunteja';
 
   @override
-  String get focusFlipHint => 'Aloita kääntämällä puhelin näyttö alaspäin';
-
-  @override
   String get focusImmersive => 'Uppoutumistila';
-
-  @override
-  String get focusImmersiveBlack => 'Täysi musta (säästää akkua)';
-
-  @override
-  String get focusFlipToFocus => 'Käännä keskittyäksesi';
-
-  @override
-  String get focusFlipToFocusHint =>
-      'Uppoutumistilassa: näyttö alaspäin aloittaa, puhelimen nostaminen keskeyttää';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5114,4 +5073,431 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Kulta';
+
+  @override
+  String get gameSentenceTitle => 'Täydennä lause';
+
+  @override
+  String get gameNeedSentences =>
+      'Lisää vähintään 4 korttia, joiden esimerkki sisältää sanan, jotta voit pelata tätä peliä.';
+
+  @override
+  String get gameStatsTitle => 'Pelit';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count kierrosta',
+      one: '1 kierros',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Mitä pelit ovat?';
+
+  @override
+  String get faqGamesA =>
+      'Kuusi peliä harjoittaa pakkaa koskematta kertausaikatauluusi. Päivän kierros sekoittaa kaikkien pakkojen vaikeimmat kortit. Mitalit näyttävät parhaan tuloksesi: pronssi 60 %, hopea 80 %, kulta 95 %.';
+
+  @override
+  String get inviteFriendTitle => 'Kutsu ystävä';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Sain pelissä \"$game\" $right/$total. Voitatko minut?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Päivän kierros on valmis';
+
+  @override
+  String get notifDailyRoundBody => 'Lyhyt peli pitää sanasi tuoreina.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Päivän kierroksen muistutus';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Kerran päivässä, vain kun 4 korttia on pelattavissa. Oletuksena pois.';
+
+  @override
+  String get packTopicHome => 'Koti';
+
+  @override
+  String get packTopicLife => 'Elämä';
+
+  @override
+  String get packTopicStudy => 'Opiskelu';
+
+  @override
+  String get packTopicWorld => 'Maailma';
+
+  @override
+  String get packTopicStudyWork => 'Opiskelu ja työ';
+
+  @override
+  String get packTopicDailyLife => 'Arki';
+
+  @override
+  String get packTopicBasics => 'Perusteet';
+
+  @override
+  String get packTopicAdvanced => 'Edistyneet aiheet';
+
+  @override
+  String get packTopicTravel => 'Matkailu';
+
+  @override
+  String get packTopicWork => 'Työ';
+
+  @override
+  String get packTopicHealth => 'Terveys';
+
+  @override
+  String get packTopicCareerTravel => 'Ura ja matkailu';
+
+  @override
+  String get packTopicSocietyTech => 'Yhteiskunta ja teknologia';
+
+  @override
+  String get packTopicFoodDrink => 'Ruoka ja juoma';
+
+  @override
+  String get notifBriefTitle => 'Päiväsi';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Tämän päivän tehtävät: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Kerrattavat kortit: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Seuraava rukous: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Aamun yhteenveto';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Päivän tehtävät, kerrattavat kortit ja seuraava rukous yhdessä ilmoituksessa';
+
+  @override
+  String get settingsMorningBriefTime => 'Yhteenvedon aika';
+
+  @override
+  String get reviewTrickyWord => 'Hankala sana';
+
+  @override
+  String get reviewCalmVisuals => 'Silmille mukava';
+
+  @override
+  String get reviewTravelMode => 'Matkustustila';
+
+  @override
+  String get engagePromptTitle => 'Auttaako Deep Focus?';
+
+  @override
+  String get engagePromptBody =>
+      'Jos se auttaa opiskelussa, nopea arvostelu tai jakaminen ystävälle merkitsee paljon.';
+
+  @override
+  String get engageRate => 'Arvostele sovellus';
+
+  @override
+  String get engageDone => 'Älä kysy uudelleen';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Suoritin juuri $minutes minuutin keskittymisjakson ilman häiriöitä Deep Focusissa 🎯\nOpiskeluajastin, älykkäät kortit ja päiväsuunnittelija myös offline-tilassa:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Opiskelen fiksummin Deep Focusilla — offline-Pomodoro-ajastin, älykkäät kortit ja tehtävät yhdessä rauhallisessa sovelluksessa 📚✨\nKokeile ilmaiseksi Google Playssa:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Saavutin $days päivän opiskelusarjan Deep Focusissa 📚✨\nRakenna keskittymistottumuksesi ilmaiseksi:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Jaan Deep Focusilla tehdyt opiskelumuistiinpanoni 📖💡\nLataa ilmaiseksi Google Playsta ja opiskele fiksummin offline:';
+
+  @override
+  String get engageShareChallenge =>
+      'Päivän opiskeluhaaste: kuinka monta keskittymisminuuttia jaksat? ⏱️🚀\nLiity mukaan Deep Focusiin (ilmainen offline-ajastin ja kortit):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Ansaitsin “$badge”-merkin Deep Focusissa 🏅\nRakenna keskittymistottumuksesi ilmaiseksi:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days päivän opiskelusarja!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 tuntia keskittymistä';
+
+  @override
+  String get engageBadgeCards => '100 korttia kerrattu';
+
+  @override
+  String get engageInviteStudy => 'Kutsu ystävä opiskelemaan kanssasi';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Tällä viikolla keskityin $time Deep Focuksella 📚✨\nRakenna keskittymistottumus ilmaiseksi:';
+  }
+
+  @override
+  String get flashSubtitle => 'Järjestä korttisi ja opi viisaasti';
+
+  @override
+  String get tasksAddNewButton => 'Lisää uusi tehtävä';
+
+  @override
+  String get focusReset => 'Nollaa';
+
+  @override
+  String backupLast(String when) {
+    return 'Viimeisin varmuuskopio: $when';
+  }
+
+  @override
+  String get backupTitle => 'Varmuuskopioi tietoni';
+
+  @override
+  String get backupDesc => 'Kopio kaikesta. Salasana on valinnainen.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Valinnainen. Jätä tyhjäksi, jos et halua salasanaa, tai käytä vähintään $count merkkiä. Kadonnutta salasanaa ei voi palauttaa.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Suunnittelen päiväni Deep Focusilla — tehtävät ja rauhallinen keskittymisajastin yhdessä yksinkertaisessa sovelluksessa ✅\nKokeile ilmaiseksi Google Playssa:';
+
+  @override
+  String get engageShareGoals =>
+      'Etenen kohti tavoitteitani Deep Focusilla — pieniä askelia, rauhassa seurattuna 🎯\nKokeile ilmaiseksi Google Playssa:';
+
+  @override
+  String get engageShareSounds =>
+      'Keskityn Deep Focusissa rauhallisten luonnonäänten kanssa — sade, meren aallot ja metsän linnut 🌿\nKokeile ilmaiseksi Google Playssa:';
+
+  @override
+  String get pairTitle => 'Kielipari';
+
+  @override
+  String get pairLearn => 'Opiskelen';
+
+  @override
+  String get pairMine => 'Oma kieleni';
+
+  @override
+  String get pairSwap => 'Vaihda kielet';
+
+  @override
+  String get sectionsMyWords => 'Omat sanani';
+
+  @override
+  String get sectionsBrowse => 'Osiot';
+
+  @override
+  String get sectionsAll => 'Kaikki sanat';
+
+  @override
+  String get sectionsAsCards => 'Näytä korttoina';
+
+  @override
+  String get sectionsAsList => 'Näytä luettelona';
+
+  @override
+  String get sectionsNew => 'Uusi osio';
+
+  @override
+  String get sectionsName => 'Osion nimi';
+
+  @override
+  String get sectionsHidden => 'Piilotetut osiot';
+
+  @override
+  String get sectionsHide => 'Piilota';
+
+  @override
+  String get sectionsRename => 'Nimeä uudelleen';
+
+  @override
+  String get sectionsMerge => 'Yhdistä…';
+
+  @override
+  String get sectionsMove => 'Siirrä osioon';
+
+  @override
+  String get sectionsStudyThis => 'Opiskele tämä osio';
+
+  @override
+  String get sectionsStudyAll => 'Opiskele kaikki';
+
+  @override
+  String get sectionsEmpty => 'Täällä ei ole vielä mitään';
+
+  @override
+  String get sectionsShowStats => 'Näytä tilastot ylhäällä';
+
+  @override
+  String get moduleReading => 'Lukustudio';
+
+  @override
+  String get readingEmpty =>
+      'Liitä teksti tai tuo tiedosto harjoitellaksesi lukemista ja kuuntelua.';
+
+  @override
+  String get readingAddText => 'Lisää teksti';
+
+  @override
+  String get readingPasteHint => 'Liitä tai kirjoita tekstisi tähän';
+
+  @override
+  String get readingCleanText => 'Siivoa teksti';
+
+  @override
+  String get readingTitleHint => 'Otsikko (valinnainen)';
+
+  @override
+  String get readingImportFile => 'Tuo tiedosto';
+
+  @override
+  String readingFormats(String formats) {
+    return 'Tuetut tiedostot: $formats';
+  }
+
+  @override
+  String get readingSaveRead => 'Tallenna ja lue';
+
+  @override
+  String get readingDeleteText => 'Poistetaanko tämä teksti?';
+
+  @override
+  String get readingProblemEncrypted => 'Tämä PDF on suojattu, eikä sitä voi lukea.';
+
+  @override
+  String get readingProblemTooLarge => 'Tiedosto on liian suuri avattavaksi (raja 40 Mt).';
+
+  @override
+  String get readingTruncated => 'Teksti oli hyvin pitkä, joten vain ensimmäinen osa säilytettiin.';
+
+  @override
+  String get readingModeWord => 'Sana';
+
+  @override
+  String get readingModePhrase => 'Fraasi';
+
+  @override
+  String get readingModeSentence => 'Lause';
+
+  @override
+  String get readingModeParagraph => 'Kappale';
+
+  @override
+  String readingTimeLeft(String time) {
+    return '$time jäljellä';
+  }
+
+  @override
+  String get readingPracticeTitle => 'Harjoittelu';
+
+  @override
+  String get readingRamp => 'Asteittainen nopeutus';
+
+  @override
+  String get readingBookmarks => 'Kirjanmerkit';
+
+  @override
+  String get readingChapters => 'Luvut';
+
+  @override
+  String get readingAutoScroll => 'Seuraa lukua';
+
+  @override
+  String get readingFocusDim => 'Himmennä loput tekstistä';
+
+  @override
+  String get readingStyleTitle => 'Tekstin tyyli';
+
+  @override
+  String get readingFont => 'Fontti';
+
+  @override
+  String get readingAuto => 'Automaattinen';
+
+  @override
+  String get readingFontSerif => 'Serif';
+
+  @override
+  String get readingFontSans => 'Sans-serif';
+
+  @override
+  String get readingSize => 'Koko';
+
+  @override
+  String get readingWeight => 'Paksuus';
+
+  @override
+  String get readingLineSpacing => 'Riviväli';
+
+  @override
+  String get readingLetterSpacing => 'Kirjainväli';
+
+  @override
+  String get readingWordSpacing => 'Sanaväli';
+
+  @override
+  String get readingMargins => 'Sivumarginaalit';
+
+  @override
+  String get readingAlign => 'Tasaus';
+
+  @override
+  String get readingAlignCenter => 'Keskitetty';
+
+  @override
+  String get readingAlignJustify => 'Tasattu';
+
+  @override
+  String get readingPageColor => 'Sivun väri';
+
+  @override
+  String get readingTextColor => 'Tekstin väri';
+
+  @override
+  String get readingHighlight => 'Korostus';
+
+  @override
+  String get readingCustomTint => 'Oma vaalea sävy';
+
+  @override
+  String get readingContrastWarn => 'Tätä väriä olisi vaikea lukea tällä sivulla.';
+
+  @override
+  String get readingDuck => 'Hiljennä luonnonäänet puhuttaessa';
+
+  @override
+  String get readingSlowListen => 'Kuuntele hitaasti';
+
+  @override
+  String get readingSaveCard => 'Tallenna kortiksi';
 }

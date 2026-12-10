@@ -22,9 +22,6 @@ class AppLocalizationsCa extends AppLocalizations {
   String get navFocus => 'Concentració';
 
   @override
-  String get navCalendar => 'Calendari';
-
-  @override
   String get navSpaces => 'Espais';
 
   @override
@@ -405,9 +402,6 @@ class AppLocalizationsCa extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Cicle $current de $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Omet la pausa';
 
   @override
   String get focusStartBreak => 'Comença la pausa';
@@ -1747,12 +1741,6 @@ class AppLocalizationsCa extends AppLocalizations {
       'Les teves dades només es desen en aquest dispositiu i estan xifrades. No hi ha compte, ni analítiques ni seguiment.';
 
   @override
-  String get backupTitle => 'Fes una còpia de seguretat de les meves dades';
-
-  @override
-  String get backupDesc => 'Una còpia de tot. La contrasenya és opcional.';
-
-  @override
   String get settingsRestore => 'Restaura des d’una còpia de seguretat';
 
   @override
@@ -1783,11 +1771,6 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Confirma la contrasenya';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Opcional. Deixa-ho buit per no tenir contrasenya, o fes servir almenys $count caràcters. Una contrasenya perduda no es pot recuperar.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Les contrasenyes no coincideixen';
@@ -2308,11 +2291,6 @@ class AppLocalizationsCa extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count pendents';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count noves';
   }
 
   @override
@@ -3285,12 +3263,6 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'Idioma de l’aplicació';
-
-  @override
-  String get speechFrontLanguage => 'Idioma de l’anvers';
-
-  @override
-  String get speechBackLanguage => 'Idioma del revers';
 
   @override
   String get speechRepeat => 'Repeteix cada lectura';
@@ -4340,7 +4312,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Tria Pomodoro, un compte enrere o temps lliure i prem Inicia; les pauses poden començar automàticament. A Configuració pots triar el so final, activar No molestis mentre et concentres i reproduir els sons de la natura a cada sessió.';
+      'Tria Pomodoro, un compte enrere o temps lliure i prem Inicia; les pauses poden començar automàticament. A la pantalla d\'enfocament, sota el pla de sessions, tria el so final i els sons de la natura de cada sessió. Activa No molestis durant l\'enfocament a Configuració.';
 
   @override
   String get faqSoundsQ => 'Puc barrejar sons de la natura?';
@@ -4937,20 +4909,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get focusCalmPacingHint => 'Només minuts sencers i l’anell, sense segons que avancen';
 
   @override
-  String get focusFlipHint => 'Posa el telèfon cap per avall per començar';
-
-  @override
   String get focusImmersive => 'Mode immersiu';
-
-  @override
-  String get focusImmersiveBlack => 'Negre pur (estalvia bateria)';
-
-  @override
-  String get focusFlipToFocus => 'Gira per concentrar-te';
-
-  @override
-  String get focusFlipToFocusHint =>
-      'En mode immersiu: cap per avall comença, aixecar-lo posa en pausa';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5114,4 +5073,432 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Medalla d\'or';
+
+  @override
+  String get gameSentenceTitle => 'Completa la frase';
+
+  @override
+  String get gameNeedSentences =>
+      'Afegeix almenys 4 targetes amb un exemple que contingui la paraula per jugar a aquest joc.';
+
+  @override
+  String get gameStatsTitle => 'Jocs';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count rondes',
+      one: '1 ronda',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Què són els jocs?';
+
+  @override
+  String get faqGamesA =>
+      'Sis jocs practiquen una baralla sense tocar el teu calendari de repàs. La ronda diària barreja les targetes més difícils de totes les baralles. Les medalles mostren la teva millor puntuació: bronze 60%, plata 80%, or 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Convida un amic';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'He encertat $right de $total a \"$game\". Em pots guanyar?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'La ronda diària és a punt';
+
+  @override
+  String get notifDailyRoundBody => 'Un joc curt manté les teves paraules fresques.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Recordatori de la ronda diària';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Un cop al dia, només quan hi ha 4 targetes jugables. Desactivat per defecte.';
+
+  @override
+  String get packTopicHome => 'Casa';
+
+  @override
+  String get packTopicLife => 'Vida';
+
+  @override
+  String get packTopicStudy => 'Estudis';
+
+  @override
+  String get packTopicWorld => 'Món';
+
+  @override
+  String get packTopicStudyWork => 'Estudis i feina';
+
+  @override
+  String get packTopicDailyLife => 'Vida quotidiana';
+
+  @override
+  String get packTopicBasics => 'Bàsics';
+
+  @override
+  String get packTopicAdvanced => 'Temes avançats';
+
+  @override
+  String get packTopicTravel => 'Viatges';
+
+  @override
+  String get packTopicWork => 'Feina';
+
+  @override
+  String get packTopicHealth => 'Salut';
+
+  @override
+  String get packTopicCareerTravel => 'Carrera i viatges';
+
+  @override
+  String get packTopicSocietyTech => 'Societat i tecnologia';
+
+  @override
+  String get packTopicFoodDrink => 'Menjar i beure';
+
+  @override
+  String get notifBriefTitle => 'El teu dia';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Tasques d\'avui: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Targetes per repassar: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Propera pregària: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Resum del matí';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Les tasques d\'avui, les targetes per repassar i la propera pregària en un sol avís';
+
+  @override
+  String get settingsMorningBriefTime => 'Hora del resum';
+
+  @override
+  String get reviewTrickyWord => 'Paraula difícil';
+
+  @override
+  String get reviewCalmVisuals => 'Confort visual';
+
+  @override
+  String get reviewTravelMode => 'Mode viatge';
+
+  @override
+  String get engagePromptTitle => 'T’ajuda Deep Focus?';
+
+  @override
+  String get engagePromptBody =>
+      'Si t’ajuda a estudiar, una valoració ràpida o compartir-lo amb un amic significa molt.';
+
+  @override
+  String get engageRate => 'Valora l’aplicació';
+
+  @override
+  String get engageDone => 'No tornis a preguntar';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Acabo de completar una sessió de concentració de $minutes minuts sense distraccions a Deep Focus 🎯\nTemporitzador d’estudi, targetes intel·ligents i planificador sense connexió:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Estudio millor amb Deep Focus: temporitzador Pomodoro sense connexió, targetes intel·ligents i tasques en una sola aplicació tranquil·la 📚✨\nProva-la gratis a Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'He aconseguit una ratxa d’estudi de $days dies a Deep Focus 📚✨\nCrea gratis el teu hàbit de concentració:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Comparteixo els meus apunts d’estudi fets amb Deep Focus 📖💡\nBaixa’l gratis a Google Play i estudia millor sense connexió:';
+
+  @override
+  String get engageShareChallenge =>
+      'Repte d’estudi d’avui: quants minuts de concentració pots fer? ⏱️🚀\nUneix-te a mi a Deep Focus (temporitzador i targetes gratis, sense connexió):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'He guanyat la insígnia «$badge» a Deep Focus 🏅\nCrea gratis el teu hàbit de concentració:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return 'Ratxa d’estudi de $days dies!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 hores de concentració';
+
+  @override
+  String get engageBadgeCards => '100 targetes repassades';
+
+  @override
+  String get engageInviteStudy => 'Convida un amic a estudiar amb tu';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Aquesta setmana m\'he concentrat $time amb Deep Focus 📚✨\nCrea l\'hàbit de concentració gratis:';
+  }
+
+  @override
+  String get flashSubtitle => 'Organitza les teves targetes i aprèn de manera intel·ligent';
+
+  @override
+  String get tasksAddNewButton => 'Afegeix una tasca nova';
+
+  @override
+  String get focusReset => 'Reinicia';
+
+  @override
+  String backupLast(String when) {
+    return 'Última còpia de seguretat: $when';
+  }
+
+  @override
+  String get backupTitle => 'Fes una còpia de seguretat de les meves dades';
+
+  @override
+  String get backupDesc => 'Una còpia de tot. La contrasenya és opcional.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Opcional. Deixa-ho buit per no tenir contrasenya, o fes servir almenys $count caràcters. Una contrasenya perduda no es pot recuperar.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Planifico el dia amb Deep Focus: tasques i un temporitzador de concentració tranquil en una sola aplicació senzilla ✅\nProva-la gratis a Google Play:';
+
+  @override
+  String get engageShareGoals =>
+      'Treballo per assolir els meus objectius amb Deep Focus: petits passos, seguits amb calma 🎯\nProva-la gratis a Google Play:';
+
+  @override
+  String get engageShareSounds =>
+      'Em concentro amb sons de la natura relaxants a Deep Focus: pluja, ones del mar i ocells del bosc 🌿\nProva-la gratis a Google Play:';
+
+  @override
+  String get pairTitle => 'Parell d\'idiomes';
+
+  @override
+  String get pairLearn => 'Aprenc';
+
+  @override
+  String get pairMine => 'El meu idioma';
+
+  @override
+  String get pairSwap => 'Intercanvia els idiomes';
+
+  @override
+  String get sectionsMyWords => 'Les meves paraules';
+
+  @override
+  String get sectionsBrowse => 'Seccions';
+
+  @override
+  String get sectionsAll => 'Totes les paraules';
+
+  @override
+  String get sectionsAsCards => 'Mostra com a targetes';
+
+  @override
+  String get sectionsAsList => 'Mostra com a llista';
+
+  @override
+  String get sectionsNew => 'Secció nova';
+
+  @override
+  String get sectionsName => 'Nom de la secció';
+
+  @override
+  String get sectionsHidden => 'Seccions amagades';
+
+  @override
+  String get sectionsHide => 'Amaga';
+
+  @override
+  String get sectionsRename => 'Canvia el nom';
+
+  @override
+  String get sectionsMerge => 'Combina amb…';
+
+  @override
+  String get sectionsMove => 'Mou a una secció';
+
+  @override
+  String get sectionsStudyThis => 'Estudia aquesta secció';
+
+  @override
+  String get sectionsStudyAll => 'Estudia-ho tot';
+
+  @override
+  String get sectionsEmpty => 'Encara no hi ha res aquí';
+
+  @override
+  String get sectionsShowStats => 'Mostra les estadístiques a dalt';
+
+  @override
+  String get moduleReading => 'Estudi de lectura';
+
+  @override
+  String get readingEmpty =>
+      'Enganxa un text o importa un fitxer per practicar la lectura i l\'escolta.';
+
+  @override
+  String get readingAddText => 'Afegeix un text';
+
+  @override
+  String get readingPasteHint => 'Enganxa o escriu aquí el teu text';
+
+  @override
+  String get readingCleanText => 'Neteja el text';
+
+  @override
+  String get readingTitleHint => 'Títol (opcional)';
+
+  @override
+  String get readingImportFile => 'Importa un fitxer';
+
+  @override
+  String readingFormats(String formats) {
+    return 'Fitxers admesos: $formats';
+  }
+
+  @override
+  String get readingSaveRead => 'Desa i llegeix';
+
+  @override
+  String get readingDeleteText => 'Vols suprimir aquest text?';
+
+  @override
+  String get readingProblemEncrypted => 'Aquest PDF està protegit i no es pot llegir.';
+
+  @override
+  String get readingProblemTooLarge => 'Aquest fitxer és massa gran per obrir-lo (límit de 40 MB).';
+
+  @override
+  String get readingTruncated =>
+      'El text era molt llarg, així que només s\'ha conservat la primera part.';
+
+  @override
+  String get readingModeWord => 'Paraula';
+
+  @override
+  String get readingModePhrase => 'Frase breu';
+
+  @override
+  String get readingModeSentence => 'Oració';
+
+  @override
+  String get readingModeParagraph => 'Paràgraf';
+
+  @override
+  String readingTimeLeft(String time) {
+    return 'Queden $time';
+  }
+
+  @override
+  String get readingPracticeTitle => 'Pràctica';
+
+  @override
+  String get readingRamp => 'Acceleració gradual';
+
+  @override
+  String get readingBookmarks => 'Marcadors';
+
+  @override
+  String get readingChapters => 'Capítols';
+
+  @override
+  String get readingAutoScroll => 'Segueix la lectura';
+
+  @override
+  String get readingFocusDim => 'Atenua la resta del text';
+
+  @override
+  String get readingStyleTitle => 'Estil del text';
+
+  @override
+  String get readingFont => 'Tipus de lletra';
+
+  @override
+  String get readingAuto => 'Automàtic';
+
+  @override
+  String get readingFontSerif => 'Serif';
+
+  @override
+  String get readingFontSans => 'Sans serif';
+
+  @override
+  String get readingSize => 'Mida';
+
+  @override
+  String get readingWeight => 'Gruix';
+
+  @override
+  String get readingLineSpacing => 'Interlineat';
+
+  @override
+  String get readingLetterSpacing => 'Espaiat entre lletres';
+
+  @override
+  String get readingWordSpacing => 'Espaiat entre paraules';
+
+  @override
+  String get readingMargins => 'Marges laterals';
+
+  @override
+  String get readingAlign => 'Alineació';
+
+  @override
+  String get readingAlignCenter => 'Centrat';
+
+  @override
+  String get readingAlignJustify => 'Justificat';
+
+  @override
+  String get readingPageColor => 'Color de la pàgina';
+
+  @override
+  String get readingTextColor => 'Color del text';
+
+  @override
+  String get readingHighlight => 'Ressaltat';
+
+  @override
+  String get readingCustomTint => 'To clar personalitzat';
+
+  @override
+  String get readingContrastWarn => 'Aquest color serà difícil de llegir en aquesta pàgina.';
+
+  @override
+  String get readingDuck => 'Baixa els sons de la natura mentre es parla';
+
+  @override
+  String get readingSlowListen => 'Escolta lentament';
+
+  @override
+  String get readingSaveCard => 'Desa com a targeta';
 }

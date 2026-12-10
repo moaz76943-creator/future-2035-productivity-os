@@ -22,9 +22,6 @@ class AppLocalizationsHy extends AppLocalizations {
   String get navFocus => 'Կենտրոնացում';
 
   @override
-  String get navCalendar => 'Օրացույց';
-
-  @override
   String get navSpaces => 'Բաժիններ';
 
   @override
@@ -406,9 +403,6 @@ class AppLocalizationsHy extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Ցիկլ $current / $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Բաց թողնել ընդմիջումը';
 
   @override
   String get focusStartBreak => 'Սկսել ընդմիջումը';
@@ -1741,12 +1735,6 @@ class AppLocalizationsHy extends AppLocalizations {
       'Ձեր տվյալները պահվում են միայն այս սարքում և գաղտնագրված են։ Հաշիվ, վերլուծություն կամ հետևում չկա։';
 
   @override
-  String get backupTitle => 'Պահուստավորել իմ տվյալները';
-
-  @override
-  String get backupDesc => 'Ամեն ինչի պատճենը։ Գաղտնաբառը պարտադիր չէ։';
-
-  @override
   String get settingsRestore => 'Վերականգնել պահուստային պատճենից';
 
   @override
@@ -1777,11 +1765,6 @@ class AppLocalizationsHy extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Հաստատեք գաղտնաբառը';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Ըստ ցանկության։ Թողեք դատարկ՝ առանց գաղտնաբառի, կամ օգտագործեք առնվազն $count նիշ։ Կորած գաղտնաբառը հնարավոր չէ վերականգնել։';
-  }
 
   @override
   String get backupPasswordMismatch => 'Գաղտնաբառերը չեն համընկնում';
@@ -2301,11 +2284,6 @@ class AppLocalizationsHy extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count ժամկետով';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count նոր';
   }
 
   @override
@@ -3280,12 +3258,6 @@ class AppLocalizationsHy extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'Հավելվածի լեզու';
-
-  @override
-  String get speechFrontLanguage => 'Առջևի կողմի լեզու';
-
-  @override
-  String get speechBackLanguage => 'Հետևի կողմի լեզու';
 
   @override
   String get speechRepeat => 'Կրկնել յուրաքանչյուր ընթերցում';
@@ -4334,7 +4306,7 @@ class AppLocalizationsHy extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Ընտրեք Պոմոդորո, հետհաշվարկ կամ ազատ ժամանակ և սեղմեք «Սկսել». ընդմիջումները կարող են հետևել ինքնաշխատ։ Կարգավորումներում կարող եք ընտրել ավարտի ձայնը, միացնել «Չանհանգստացնել» կենտրոնացման ժամանակ և նվագարկել բնության ձայները յուրաքանչյուր սեանսի հետ։';
+      'Ընտրեք Պոմոդորո, հետհաշվարկ կամ ազատ ժամանակ և սեղմեք «Սկսել». ընդմիջումները կարող են հետևել ինքնաշխատ։ Կենտրոնացման էկրանին՝ սեանսների պլանի տակ, ընտրեք ավարտի ձայնը և յուրաքանչյուր սեանսի բնության ձայները։ «Չանհանգստացնել»-ը կենտրոնացման ժամանակ միացրեք Կարգավորումներում։';
 
   @override
   String get faqSoundsQ => 'Կարո՞ղ եմ խառնել բնության ձայները';
@@ -4932,20 +4904,7 @@ class AppLocalizationsHy extends AppLocalizations {
   String get focusCalmPacingHint => 'Միայն ամբողջական րոպեներ և օղակը, առանց վայրկյանների տկտկոցի';
 
   @override
-  String get focusFlipHint => 'Շրջեք հեռախոսը էկրանով դեպի ներքև՝ սկսելու համար';
-
-  @override
   String get focusImmersive => 'Ընկղման ռեժիմ';
-
-  @override
-  String get focusImmersiveBlack => 'Մաքուր սև (խնայում է մարտկոցը)';
-
-  @override
-  String get focusFlipToFocus => 'Շրջել՝ կենտրոնանալու համար';
-
-  @override
-  String get focusFlipToFocusHint =>
-      'Ընկղման ռեժիմում՝ էկրանով ներքև դնելը սկսում է, վերցնելը դադարեցնում';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5109,4 +5068,431 @@ class AppLocalizationsHy extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Ոսկի';
+
+  @override
+  String get gameSentenceTitle => 'Լրացրու նախադասությունը';
+
+  @override
+  String get gameNeedSentences =>
+      'Այս խաղը խաղալու համար ավելացրու առնվազն 4 քարտ, որոնց օրինակը պարունակում է բառը։';
+
+  @override
+  String get gameStatsTitle => 'Խաղեր';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count փուլ',
+      one: '$count փուլ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Ի՞նչ են խաղերը';
+
+  @override
+  String get faqGamesA =>
+      'Վեց խաղ վարժեցնում է քարտաշարը՝ առանց դիպչելու կրկնության ժամանակացույցին։ Օրվա փուլը խառնում է բոլոր քարտաշարերի ամենադժվար քարտերը։ Մեդալները ցույց են տալիս լավագույն արդյունքդ՝ բրոնզ 60%, արծաթ 80%, ոսկի 95%։';
+
+  @override
+  String get inviteFriendTitle => 'Հրավիրիր ընկերոջդ';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return '«$game» խաղում ստացա $right $total-ից։ Կարո՞ղ ես հաղթել ինձ';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Օրվա փուլը պատրաստ է';
+
+  @override
+  String get notifDailyRoundBody => 'Կարճ խաղը թարմ է պահում քո բառերը։';
+
+  @override
+  String get settingsDailyRoundReminder => 'Օրվա փուլի հիշեցում';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Օրը մեկ անգամ, միայն երբ 4 քարտ կարելի է խաղալ։ Լռելյայն անջատված է։';
+
+  @override
+  String get packTopicHome => 'Տուն';
+
+  @override
+  String get packTopicLife => 'Կյանք';
+
+  @override
+  String get packTopicStudy => 'Ուսում';
+
+  @override
+  String get packTopicWorld => 'Աշխարհ';
+
+  @override
+  String get packTopicStudyWork => 'Ուսում և աշխատանք';
+
+  @override
+  String get packTopicDailyLife => 'Առօրյա կյանք';
+
+  @override
+  String get packTopicBasics => 'Հիմունքներ';
+
+  @override
+  String get packTopicAdvanced => 'Առաջադեմ թեմաներ';
+
+  @override
+  String get packTopicTravel => 'Ճանապարհորդություն';
+
+  @override
+  String get packTopicWork => 'Աշխատանք';
+
+  @override
+  String get packTopicHealth => 'Առողջություն';
+
+  @override
+  String get packTopicCareerTravel => 'Կարիերա և ճանապարհորդություն';
+
+  @override
+  String get packTopicSocietyTech => 'Հասարակություն և տեխնոլոգիա';
+
+  @override
+  String get packTopicFoodDrink => 'Սնունդ և ըմպելիքներ';
+
+  @override
+  String get notifBriefTitle => 'Ձեր օրը';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Այսօրվա առաջադրանքներ՝ $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Կրկնելու քարտեր՝ $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Հաջորդ աղոթքը՝ $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Առավոտյան ամփոփում';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Այսօրվա առաջադրանքները, կրկնելու քարտերը և հաջորդ աղոթքը մեկ ծանուցման մեջ';
+
+  @override
+  String get settingsMorningBriefTime => 'Ամփոփման ժամը';
+
+  @override
+  String get reviewTrickyWord => 'Դժվար բառ';
+
+  @override
+  String get reviewCalmVisuals => 'Աչքի հարմարավետություն';
+
+  @override
+  String get reviewTravelMode => 'Ուղևորության ռեժիմ';
+
+  @override
+  String get engagePromptTitle => 'Deep Focus-ը օգնու՞մ է ձեզ';
+
+  @override
+  String get engagePromptBody =>
+      'Եթե այն օգնում է ուսմանը, արագ գնահատականը կամ ընկերոջ հետ կիսվելը մեզ համար շատ կարևոր է։';
+
+  @override
+  String get engageRate => 'Գնահատել հավելվածը';
+
+  @override
+  String get engageDone => 'Այլևս չհարցնել';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Հենց նոր ավարտեցի $minutes րոպեանոց կենտրոնացման սեանս առանց շեղման Deep Focus-ում 🎯\nՕֆլայն ուսումնական ժամաչափ, խելացի քարտեր և օրվա պլանավորիչ․';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Ավելի խելացի եմ սովորում Deep Focus-ով՝ օֆլայն Pomodoro ժամաչափ, խելացի քարտեր և առաջադրանքներ մեկ հանգիստ հավելվածում 📚✨\nՓորձեք անվճար Google Play-ում․';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Deep Focus-ում հասա $days օր անընդմեջ սովորելու շարքի 📚✨\nԱնվճար ձևավորեք կենտրոնացման սովորույթ․';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Կիսվում եմ Deep Focus-ով պատրաստած ուսումնական նոթերովս 📖💡\nԲեռնեք անվճար Google Play-ից և սովորեք ավելի խելացի առանց ինտերնետի․';
+
+  @override
+  String get engageShareChallenge =>
+      'Այսօրվա ուսումնական մարտահրավեր․ քանի րոպե կենտրոնացում կարող եք կատարել։ ⏱️🚀\nՄիացեք ինձ Deep Focus-ում (անվճար օֆլայն ժամաչափ և քարտեր)․';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Deep Focus-ում ստացա «$badge» կրծքանշանը 🏅\nԱնվճար ձևավորեք կենտրոնացման սովորույթ․';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return '$days օր անընդմեջ սովորելու շարք։';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 ժամ կենտրոնացում';
+
+  @override
+  String get engageBadgeCards => '100 քարտ կրկնված';
+
+  @override
+  String get engageInviteStudy => 'Հրավիրեք ընկերոջը միասին սովորելու';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Այս շաբաթ ես $time կենտրոնացած սովորեցի Deep Focus-ով 📚✨\nԱնվճար ձևավորիր կենտրոնացման սովորույթ՝';
+  }
+
+  @override
+  String get flashSubtitle => 'Կազմակերպիր քո քարտերը և սովորիր խելացի';
+
+  @override
+  String get tasksAddNewButton => 'Ավելացնել նոր առաջադրանք';
+
+  @override
+  String get focusReset => 'Զրոյացնել';
+
+  @override
+  String backupLast(String when) {
+    return 'Վերջին կրկնօրինակը՝ $when';
+  }
+
+  @override
+  String get backupTitle => 'Պահուստավորել իմ տվյալները';
+
+  @override
+  String get backupDesc => 'Ամեն ինչի պատճենը։ Գաղտնաբառը պարտադիր չէ։';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Ըստ ցանկության։ Թողեք դատարկ՝ առանց գաղտնաբառի, կամ օգտագործեք առնվազն $count նիշ։ Կորած գաղտնաբառը հնարավոր չէ վերականգնել։';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Օրս պլանավորում եմ Deep Focus-ով՝ առաջադրանքներ և հանգիստ կենտրոնացման ժամաչափ մեկ պարզ հավելվածում ✅\nՓորձեք անվճար Google Play-ում․';
+
+  @override
+  String get engageShareGoals =>
+      'Deep Focus-ով առաջ եմ գնում դեպի նպատակներս՝ փոքր քայլեր, հանգիստ հետևելով 🎯\nՓորձեք անվճար Google Play-ում․';
+
+  @override
+  String get engageShareSounds =>
+      'Deep Focus-ում կենտրոնանում եմ բնության հանգիստ հնչյուններով՝ անձրև, օվկիանոսի ալիքներ և անտառի թռչուններ 🌿\nՓորձեք անվճար Google Play-ում․';
+
+  @override
+  String get pairTitle => 'Լեզուների զույգ';
+
+  @override
+  String get pairLearn => 'Սովորում եմ';
+
+  @override
+  String get pairMine => 'Իմ լեզուն';
+
+  @override
+  String get pairSwap => 'Փոխանակել լեզուները';
+
+  @override
+  String get sectionsMyWords => 'Իմ բառերը';
+
+  @override
+  String get sectionsBrowse => 'Բաժիններ';
+
+  @override
+  String get sectionsAll => 'Բոլոր բառերը';
+
+  @override
+  String get sectionsAsCards => 'Ցուցադրել որպես քարտեր';
+
+  @override
+  String get sectionsAsList => 'Ցուցադրել որպես ցանկ';
+
+  @override
+  String get sectionsNew => 'Նոր բաժին';
+
+  @override
+  String get sectionsName => 'Բաժնի անունը';
+
+  @override
+  String get sectionsHidden => 'Թաքնված բաժիններ';
+
+  @override
+  String get sectionsHide => 'Թաքցնել';
+
+  @override
+  String get sectionsRename => 'Վերանվանել';
+
+  @override
+  String get sectionsMerge => 'Միավորել…';
+
+  @override
+  String get sectionsMove => 'Տեղափոխել բաժին';
+
+  @override
+  String get sectionsStudyThis => 'Սովորել այս բաժինը';
+
+  @override
+  String get sectionsStudyAll => 'Սովորել ամենը';
+
+  @override
+  String get sectionsEmpty => 'Այստեղ դեռ ոչինչ չկա';
+
+  @override
+  String get sectionsShowStats => 'Ցույց տալ վիճակագրությունը վերևում';
+
+  @override
+  String get moduleReading => 'Ընթերցանության ստուդիա';
+
+  @override
+  String get readingEmpty =>
+      'Տեղադրեք տեքստ կամ ներմուծեք ֆայլ՝ ընթերցանություն և լսողություն մարզելու համար։';
+
+  @override
+  String get readingAddText => 'Ավելացնել տեքստ';
+
+  @override
+  String get readingPasteHint => 'Տեղադրեք կամ մուտքագրեք ձեր տեքստն այստեղ';
+
+  @override
+  String get readingCleanText => 'Մաքրել տեքստը';
+
+  @override
+  String get readingTitleHint => 'Վերնագիր (ըստ ցանկության)';
+
+  @override
+  String get readingImportFile => 'Ներմուծել ֆայլ';
+
+  @override
+  String readingFormats(String formats) {
+    return 'Աջակցվող ֆայլեր՝ $formats';
+  }
+
+  @override
+  String get readingSaveRead => 'Պահել և կարդալ';
+
+  @override
+  String get readingDeleteText => 'Ջնջե՞լ այս տեքստը։';
+
+  @override
+  String get readingProblemEncrypted => 'Այս PDF-ը պաշտպանված է և չի կարող կարդացվել։';
+
+  @override
+  String get readingProblemTooLarge => 'Այս ֆայլը չափազանց մեծ է բացելու համար (սահմանը՝ 40 ՄԲ)։';
+
+  @override
+  String get readingTruncated => 'Տեքստը շատ երկար էր, ուստի պահվել է միայն առաջին մասը։';
+
+  @override
+  String get readingModeWord => 'Բառ';
+
+  @override
+  String get readingModePhrase => 'Բառակապակցություն';
+
+  @override
+  String get readingModeSentence => 'Նախադասություն';
+
+  @override
+  String get readingModeParagraph => 'Պարբերություն';
+
+  @override
+  String readingTimeLeft(String time) {
+    return 'Մնացել է $time';
+  }
+
+  @override
+  String get readingPracticeTitle => 'Վարժանք';
+
+  @override
+  String get readingRamp => 'Աստիճանական արագացում';
+
+  @override
+  String get readingBookmarks => 'Էջանիշեր';
+
+  @override
+  String get readingChapters => 'Գլուխներ';
+
+  @override
+  String get readingAutoScroll => 'Հետևել ընթերցանությանը';
+
+  @override
+  String get readingFocusDim => 'Մթագնել մնացած տեքստը';
+
+  @override
+  String get readingStyleTitle => 'Տեքստի ոճ';
+
+  @override
+  String get readingFont => 'Տառատեսակ';
+
+  @override
+  String get readingAuto => 'Ինքնաշխատ';
+
+  @override
+  String get readingFontSerif => 'Սերիֆով';
+
+  @override
+  String get readingFontSans => 'Առանց սերիֆի';
+
+  @override
+  String get readingSize => 'Չափ';
+
+  @override
+  String get readingWeight => 'Հաստություն';
+
+  @override
+  String get readingLineSpacing => 'Տողերի միջակայք';
+
+  @override
+  String get readingLetterSpacing => 'Տառերի միջակայք';
+
+  @override
+  String get readingWordSpacing => 'Բառերի միջակայք';
+
+  @override
+  String get readingMargins => 'Կողային լուսանցքներ';
+
+  @override
+  String get readingAlign => 'Հավասարեցում';
+
+  @override
+  String get readingAlignCenter => 'Կենտրոնում';
+
+  @override
+  String get readingAlignJustify => 'Լայնությամբ';
+
+  @override
+  String get readingPageColor => 'Էջի գույն';
+
+  @override
+  String get readingTextColor => 'Տեքստի գույն';
+
+  @override
+  String get readingHighlight => 'Ընդգծում';
+
+  @override
+  String get readingCustomTint => 'Սեփական բաց երանգ';
+
+  @override
+  String get readingContrastWarn => 'Այս գույնը դժվար կլինի կարդալ այս էջում։';
+
+  @override
+  String get readingDuck => 'Խոսելիս նվազեցնել բնության ձայները';
+
+  @override
+  String get readingSlowListen => 'Լսել դանդաղ';
+
+  @override
+  String get readingSaveCard => 'Պահել որպես քարտ';
 }

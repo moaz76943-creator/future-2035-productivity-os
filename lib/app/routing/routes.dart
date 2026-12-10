@@ -36,6 +36,8 @@ abstract final class Routes {
   static const search = '/search';
   static const assistant = '/assistant';
   static const sounds = '/sounds';
+  static const reading = '/reading';
+  static String reader(String id) => '/reading/$id';
   static const settings = '/settings';
   static const help = '/help';
   static const trash = '/trash';

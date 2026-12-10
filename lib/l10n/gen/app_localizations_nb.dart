@@ -22,9 +22,6 @@ class AppLocalizationsNb extends AppLocalizations {
   String get navFocus => 'Fokus';
 
   @override
-  String get navCalendar => 'Kalender';
-
-  @override
   String get navSpaces => 'Rom';
 
   @override
@@ -406,9 +403,6 @@ class AppLocalizationsNb extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Runde $current av $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Hopp over pausen';
 
   @override
   String get focusStartBreak => 'Start pause';
@@ -1744,12 +1738,6 @@ class AppLocalizationsNb extends AppLocalizations {
       'Dataene dine lagres bare på denne enheten og er kryptert. Ingen konto, ingen analyse og ingen sporing.';
 
   @override
-  String get backupTitle => 'Sikkerhetskopier dataene mine';
-
-  @override
-  String get backupDesc => 'En kopi av alt. Passord er valgfritt.';
-
-  @override
   String get settingsRestore => 'Gjenopprett fra sikkerhetskopi';
 
   @override
@@ -1780,11 +1768,6 @@ class AppLocalizationsNb extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Bekreft passordet';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Valgfritt. La stå tomt for ikke å bruke passord, eller bruk minst $count tegn. Et mistet passord kan ikke gjenopprettes.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Passordene er ikke like';
@@ -2302,11 +2285,6 @@ class AppLocalizationsNb extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return '$count til repetisjon';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return '$count nye';
   }
 
   @override
@@ -3272,12 +3250,6 @@ class AppLocalizationsNb extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'Appens språk';
-
-  @override
-  String get speechFrontLanguage => 'Forsidens språk';
-
-  @override
-  String get speechBackLanguage => 'Baksidens språk';
 
   @override
   String get speechRepeat => 'Gjenta hver opplesning';
@@ -4323,7 +4295,7 @@ class AppLocalizationsNb extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Velg Pomodoro, nedtelling eller fri tid og trykk på Start; pauser kan følge automatisk. I Innstillinger kan du velge sluttlyden, slå på Ikke forstyrr under fokus og spille naturlydene dine ved hver økt.';
+      'Velg Pomodoro, nedtelling eller fri tid og trykk på Start; pauser kan følge automatisk. På fokusskjermen under øktplanen velger du sluttlyden og naturlydene for hver økt. Slå på Ikke forstyrr under fokus i Innstillinger.';
 
   @override
   String get faqSoundsQ => 'Kan jeg blande naturlyder?';
@@ -4918,20 +4890,7 @@ class AppLocalizationsNb extends AppLocalizations {
   String get focusCalmPacingHint => 'Bare hele minutter og ringen, ingen tikkende sekunder';
 
   @override
-  String get focusFlipHint => 'Legg telefonen med skjermen ned for å starte';
-
-  @override
   String get focusImmersive => 'Fordypningsmodus';
-
-  @override
-  String get focusImmersiveBlack => 'Helsvart (sparer batteri)';
-
-  @override
-  String get focusFlipToFocus => 'Snu for å fokusere';
-
-  @override
-  String get focusFlipToFocusHint =>
-      'I fordypningsmodus: skjermen ned starter, å løfte telefonen setter på pause';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5095,4 +5054,431 @@ class AppLocalizationsNb extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Gull';
+
+  @override
+  String get gameSentenceTitle => 'Fullfør setningen';
+
+  @override
+  String get gameNeedSentences =>
+      'Legg til minst 4 kort der eksempelet inneholder ordet for å spille dette spillet.';
+
+  @override
+  String get gameStatsTitle => 'Spill';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count runder',
+      one: '1 runde',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Hva er spillene?';
+
+  @override
+  String get faqGamesA =>
+      'Seks spill trener en kortstokk uten å røre repetisjonsplanen din. Dagens runde blander de vanskeligste kortene fra alle stokker. Medaljer viser din beste poengsum: bronse 60 %, sølv 80 %, gull 95 %.';
+
+  @override
+  String get inviteFriendTitle => 'Inviter en venn';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'Jeg fikk $right av $total i \"$game\". Kan du slå meg?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Dagens runde er klar';
+
+  @override
+  String get notifDailyRoundBody => 'Et kort spill holder ordene dine ferske.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Påminnelse om dagens runde';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Én gang om dagen, bare når 4 kort kan spilles. Av som standard.';
+
+  @override
+  String get packTopicHome => 'Hjem';
+
+  @override
+  String get packTopicLife => 'Liv';
+
+  @override
+  String get packTopicStudy => 'Studier';
+
+  @override
+  String get packTopicWorld => 'Verden';
+
+  @override
+  String get packTopicStudyWork => 'Studier og arbeid';
+
+  @override
+  String get packTopicDailyLife => 'Hverdagsliv';
+
+  @override
+  String get packTopicBasics => 'Grunnleggende';
+
+  @override
+  String get packTopicAdvanced => 'Avanserte emner';
+
+  @override
+  String get packTopicTravel => 'Reise';
+
+  @override
+  String get packTopicWork => 'Arbeid';
+
+  @override
+  String get packTopicHealth => 'Helse';
+
+  @override
+  String get packTopicCareerTravel => 'Karriere og reise';
+
+  @override
+  String get packTopicSocietyTech => 'Samfunn og teknologi';
+
+  @override
+  String get packTopicFoodDrink => 'Mat og drikke';
+
+  @override
+  String get notifBriefTitle => 'Dagen din';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Oppgaver i dag: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Kort til repetisjon: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Neste bønn: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Morgenoversikt';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Dagens oppgaver, kort til repetisjon og neste bønn i ett varsel';
+
+  @override
+  String get settingsMorningBriefTime => 'Tidspunkt for oversikt';
+
+  @override
+  String get reviewTrickyWord => 'Vanskelig ord';
+
+  @override
+  String get reviewCalmVisuals => 'Øyekomfort';
+
+  @override
+  String get reviewTravelMode => 'Reisemodus';
+
+  @override
+  String get engagePromptTitle => 'Hjelper Deep Focus deg?';
+
+  @override
+  String get engagePromptBody =>
+      'Hvis den hjelper deg å studere, betyr en rask vurdering eller deling med en venn mye.';
+
+  @override
+  String get engageRate => 'Vurder appen';
+
+  @override
+  String get engageDone => 'Ikke spør igjen';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Har nettopp fullført en fokusøkt på $minutes minutter uten distraksjoner i Deep Focus 🎯\nStudietimer, smarte flashcards og dagsplanlegger – også offline:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Jeg studerer smartere med Deep Focus — offline Pomodoro-timer, smarte flashcards og oppgaver i én rolig app 📚✨\nPrøv den gratis på Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Nådde en studieserie på $days dager i Deep Focus 📚✨\nBygg fokusvanen din gratis:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Deler studienotatene mine laget med Deep Focus 📖💡\nLast ned gratis på Google Play og studer smartere offline:';
+
+  @override
+  String get engageShareChallenge =>
+      'Dagens studieutfordring: hvor mange fokusminutter klarer du? ⏱️🚀\nVær med i Deep Focus (gratis offline timer og flashcards):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Fikk «$badge»-merket i Deep Focus 🏅\nBygg fokusvanen din gratis:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return 'Studieserie på $days dager!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 timers fokus';
+
+  @override
+  String get engageBadgeCards => '100 kort repetert';
+
+  @override
+  String get engageInviteStudy => 'Inviter en venn til å studere med deg';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'Denne uken har jeg fokusert i $time med Deep Focus 📚✨\nBygg fokusvanen din gratis:';
+  }
+
+  @override
+  String get flashSubtitle => 'Organiser kortene dine og lær smart';
+
+  @override
+  String get tasksAddNewButton => 'Legg til ny oppgave';
+
+  @override
+  String get focusReset => 'Tilbakestill';
+
+  @override
+  String backupLast(String when) {
+    return 'Siste sikkerhetskopi: $when';
+  }
+
+  @override
+  String get backupTitle => 'Sikkerhetskopier dataene mine';
+
+  @override
+  String get backupDesc => 'En kopi av alt. Passord er valgfritt.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Valgfritt. La stå tomt for ikke å bruke passord, eller bruk minst $count tegn. Et mistet passord kan ikke gjenopprettes.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Jeg planlegger dagen med Deep Focus — oppgaver og en rolig fokustimer i én enkel app ✅\nPrøv den gratis på Google Play:';
+
+  @override
+  String get engageShareGoals =>
+      'Jeg jobber mot målene mine med Deep Focus — små steg, fulgt i ro og mak 🎯\nPrøv den gratis på Google Play:';
+
+  @override
+  String get engageShareSounds =>
+      'Jeg fokuserer med rolige naturlyder i Deep Focus — regn, havbølger og skogsfugler 🌿\nPrøv den gratis på Google Play:';
+
+  @override
+  String get pairTitle => 'Språkpar';
+
+  @override
+  String get pairLearn => 'Jeg lærer';
+
+  @override
+  String get pairMine => 'Mitt språk';
+
+  @override
+  String get pairSwap => 'Bytt språk';
+
+  @override
+  String get sectionsMyWords => 'Mine ord';
+
+  @override
+  String get sectionsBrowse => 'Seksjoner';
+
+  @override
+  String get sectionsAll => 'Alle ord';
+
+  @override
+  String get sectionsAsCards => 'Vis som kort';
+
+  @override
+  String get sectionsAsList => 'Vis som liste';
+
+  @override
+  String get sectionsNew => 'Ny seksjon';
+
+  @override
+  String get sectionsName => 'Navn på seksjonen';
+
+  @override
+  String get sectionsHidden => 'Skjulte seksjoner';
+
+  @override
+  String get sectionsHide => 'Skjul';
+
+  @override
+  String get sectionsRename => 'Gi nytt navn';
+
+  @override
+  String get sectionsMerge => 'Slå sammen med…';
+
+  @override
+  String get sectionsMove => 'Flytt til seksjon';
+
+  @override
+  String get sectionsStudyThis => 'Øv på denne seksjonen';
+
+  @override
+  String get sectionsStudyAll => 'Øv på alt';
+
+  @override
+  String get sectionsEmpty => 'Ingenting her ennå';
+
+  @override
+  String get sectionsShowStats => 'Vis statistikk øverst';
+
+  @override
+  String get moduleReading => 'Lesestudio';
+
+  @override
+  String get readingEmpty =>
+      'Lim inn en tekst eller importer en fil for å øve på lesing og lytting.';
+
+  @override
+  String get readingAddText => 'Legg til tekst';
+
+  @override
+  String get readingPasteHint => 'Lim inn eller skriv teksten din her';
+
+  @override
+  String get readingCleanText => 'Rydd opp i teksten';
+
+  @override
+  String get readingTitleHint => 'Tittel (valgfritt)';
+
+  @override
+  String get readingImportFile => 'Importer fil';
+
+  @override
+  String readingFormats(String formats) {
+    return 'Støttede filer: $formats';
+  }
+
+  @override
+  String get readingSaveRead => 'Lagre og les';
+
+  @override
+  String get readingDeleteText => 'Slette denne teksten?';
+
+  @override
+  String get readingProblemEncrypted => 'Denne PDF-en er beskyttet og kan ikke leses.';
+
+  @override
+  String get readingProblemTooLarge => 'Filen er for stor til å åpnes (grense 40 MB).';
+
+  @override
+  String get readingTruncated => 'Teksten var veldig lang, så bare den første delen ble beholdt.';
+
+  @override
+  String get readingModeWord => 'Ord';
+
+  @override
+  String get readingModePhrase => 'Frase';
+
+  @override
+  String get readingModeSentence => 'Setning';
+
+  @override
+  String get readingModeParagraph => 'Avsnitt';
+
+  @override
+  String readingTimeLeft(String time) {
+    return '$time igjen';
+  }
+
+  @override
+  String get readingPracticeTitle => 'Øving';
+
+  @override
+  String get readingRamp => 'Gradvis økt tempo';
+
+  @override
+  String get readingBookmarks => 'Bokmerker';
+
+  @override
+  String get readingChapters => 'Kapitler';
+
+  @override
+  String get readingAutoScroll => 'Følg lesingen';
+
+  @override
+  String get readingFocusDim => 'Dempe resten av teksten';
+
+  @override
+  String get readingStyleTitle => 'Tekststil';
+
+  @override
+  String get readingFont => 'Skrift';
+
+  @override
+  String get readingAuto => 'Automatisk';
+
+  @override
+  String get readingFontSerif => 'Serif';
+
+  @override
+  String get readingFontSans => 'Sans-serif';
+
+  @override
+  String get readingSize => 'Størrelse';
+
+  @override
+  String get readingWeight => 'Tykkelse';
+
+  @override
+  String get readingLineSpacing => 'Linjeavstand';
+
+  @override
+  String get readingLetterSpacing => 'Bokstavavstand';
+
+  @override
+  String get readingWordSpacing => 'Ordavstand';
+
+  @override
+  String get readingMargins => 'Sidemarger';
+
+  @override
+  String get readingAlign => 'Justering';
+
+  @override
+  String get readingAlignCenter => 'Sentrert';
+
+  @override
+  String get readingAlignJustify => 'Blokkjustert';
+
+  @override
+  String get readingPageColor => 'Sidefarge';
+
+  @override
+  String get readingTextColor => 'Tekstfarge';
+
+  @override
+  String get readingHighlight => 'Utheving';
+
+  @override
+  String get readingCustomTint => 'Egen lys nyanse';
+
+  @override
+  String get readingContrastWarn => 'Den fargen vil være vanskelig å lese på denne siden.';
+
+  @override
+  String get readingDuck => 'Dempe naturlyder mens det snakkes';
+
+  @override
+  String get readingSlowListen => 'Lytt sakte';
+
+  @override
+  String get readingSaveCard => 'Lagre som kort';
 }

@@ -37,6 +37,24 @@ object SoundEngine {
     private var focusRequest: AudioFocusRequest? = null
     private var resumeOnFocus = false
 
+    /**
+     * Reading mode: the speech engine may take short-lived audio focus; the nature
+     * sounds then keep playing (never paused by it) and only a permanent loss
+     * (another media app) pauses them. [setDuck] lowers them while words are spoken.
+     */
+    @Volatile private var coexistWithSpeech = false
+
+    fun setReadingMode(on: Boolean) {
+        coexistWithSpeech = on
+        if (!on) setDuck(1f)
+    }
+
+    /** 1 = full volume, lower values ease the mix and the own music down. */
+    fun setDuck(level: Float) {
+        mixer.setDuck(level)
+        MusicTrack.duck = level.coerceIn(0f, 1f)
+    }
+
     /** Playing (or fading in); false when paused or stopped. */
     @Volatile var playing = false
         private set
@@ -207,7 +225,7 @@ object SoundEngine {
                 pause()
             }
             AudioManager.AUDIOFOCUS_LOSS_TRANSIENT,
-            AudioManager.AUDIOFOCUS_LOSS_TRANSIENT_CAN_DUCK -> if (playing) {
+            AudioManager.AUDIOFOCUS_LOSS_TRANSIENT_CAN_DUCK -> if (playing && !coexistWithSpeech) {
                 resumeOnFocus = true
                 pause()
             }

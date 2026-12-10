@@ -22,9 +22,6 @@ class AppLocalizationsPl extends AppLocalizations {
   String get navFocus => 'Skupienie';
 
   @override
-  String get navCalendar => 'Kalendarz';
-
-  @override
   String get navSpaces => 'Przestrzenie';
 
   @override
@@ -410,9 +407,6 @@ class AppLocalizationsPl extends AppLocalizations {
   String focusCycle(int current, int total) {
     return 'Cykl $current z $total';
   }
-
-  @override
-  String get focusSkipBreak => 'Pomiń przerwę';
 
   @override
   String get focusStartBreak => 'Zacznij przerwę';
@@ -1797,12 +1791,6 @@ class AppLocalizationsPl extends AppLocalizations {
       'Twoje dane są przechowywane tylko na tym urządzeniu i szyfrowane. Bez konta, bez analityki, bez śledzenia.';
 
   @override
-  String get backupTitle => 'Utwórz kopię zapasową moich danych';
-
-  @override
-  String get backupDesc => 'Kopia wszystkiego. Hasło jest opcjonalne.';
-
-  @override
   String get settingsRestore => 'Przywróć z kopii';
 
   @override
@@ -1833,11 +1821,6 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get backupPasswordConfirm => 'Potwierdź hasło';
-
-  @override
-  String backupPasswordOptionalHint(int count) {
-    return 'Opcjonalne. Zostaw puste, by nie używać hasła, albo wpisz co najmniej $count znaków. Utraconego hasła nie można odzyskać.';
-  }
 
   @override
   String get backupPasswordMismatch => 'Hasła nie są zgodne';
@@ -2372,11 +2355,6 @@ class AppLocalizationsPl extends AppLocalizations {
   @override
   String flashcardsDueCount(int count) {
     return 'Do powtórki: $count';
-  }
-
-  @override
-  String flashcardsNewCount(int count) {
-    return 'Nowe: $count';
   }
 
   @override
@@ -3359,12 +3337,6 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get speechAppLanguage => 'Język aplikacji';
-
-  @override
-  String get speechFrontLanguage => 'Język przodu';
-
-  @override
-  String get speechBackLanguage => 'Język tyłu';
 
   @override
   String get speechRepeat => 'Powtarzaj każde czytanie';
@@ -4418,7 +4390,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Wybierz Pomodoro, odliczanie lub czas otwarty i naciśnij Start; przerwy mogą następować automatycznie. W Ustawieniach wybierzesz dźwięk zakończenia, włączysz Nie przeszkadzać podczas skupienia i odtworzysz dźwięki natury przy każdej sesji.';
+      'Wybierz Pomodoro, odliczanie lub czas otwarty i naciśnij Start; przerwy mogą następować automatycznie. Na ekranie skupienia pod planem sesji wybierzesz dźwięk zakończenia i dźwięki natury dla każdej sesji. Nie przeszkadzać podczas skupienia włączysz w Ustawieniach.';
 
   @override
   String get faqSoundsQ => 'Czy mogę miksować dźwięki natury?';
@@ -5016,20 +4988,7 @@ class AppLocalizationsPl extends AppLocalizations {
   String get focusCalmPacingHint => 'Tylko pełne minuty i pierścień, bez tykających sekund';
 
   @override
-  String get focusFlipHint => 'Połóż telefon ekranem w dół, aby zacząć';
-
-  @override
   String get focusImmersive => 'Tryb immersyjny';
-
-  @override
-  String get focusImmersiveBlack => 'Czysta czerń (oszczędza baterię)';
-
-  @override
-  String get focusFlipToFocus => 'Obróć, aby się skupić';
-
-  @override
-  String get focusFlipToFocusHint =>
-      'W trybie immersyjnym: ekranem w dół startuje, podniesienie wstrzymuje';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5193,4 +5152,430 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get gameLevelGold => 'Złoto';
+
+  @override
+  String get gameSentenceTitle => 'Uzupełnij zdanie';
+
+  @override
+  String get gameNeedSentences =>
+      'Aby zagrać w tę grę, dodaj co najmniej 4 fiszki, których przykład zawiera dane słowo.';
+
+  @override
+  String get gameStatsTitle => 'Gry';
+
+  @override
+  String gameRoundsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count rund',
+      one: '1 runda',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get faqGamesQ => 'Czym są gry?';
+
+  @override
+  String get faqGamesA =>
+      'Sześć gier ćwiczy talię, nie ruszając harmonogramu powtórek. Runda dnia miesza najtrudniejsze fiszki ze wszystkich talii. Medale pokazują najlepszy wynik: brąz 60%, srebro 80%, złoto 95%.';
+
+  @override
+  String get inviteFriendTitle => 'Zaproś znajomego';
+
+  @override
+  String gameShareChallenge(int right, int total, String game) {
+    return 'W \"$game\" mam $right z $total. Pokonasz mnie?';
+  }
+
+  @override
+  String get notifDailyRoundTitle => 'Runda dnia jest gotowa';
+
+  @override
+  String get notifDailyRoundBody => 'Krótka gra utrzymuje słówka w formie.';
+
+  @override
+  String get settingsDailyRoundReminder => 'Przypomnienie o rundzie dnia';
+
+  @override
+  String get settingsDailyRoundReminderHint =>
+      'Raz dziennie, tylko gdy można zagrać 4 fiszkami. Domyślnie wyłączone.';
+
+  @override
+  String get packTopicHome => 'Dom';
+
+  @override
+  String get packTopicLife => 'Życie';
+
+  @override
+  String get packTopicStudy => 'Nauka';
+
+  @override
+  String get packTopicWorld => 'Świat';
+
+  @override
+  String get packTopicStudyWork => 'Nauka i praca';
+
+  @override
+  String get packTopicDailyLife => 'Życie codzienne';
+
+  @override
+  String get packTopicBasics => 'Podstawy';
+
+  @override
+  String get packTopicAdvanced => 'Tematy zaawansowane';
+
+  @override
+  String get packTopicTravel => 'Podróże';
+
+  @override
+  String get packTopicWork => 'Praca';
+
+  @override
+  String get packTopicHealth => 'Zdrowie';
+
+  @override
+  String get packTopicCareerTravel => 'Kariera i podróże';
+
+  @override
+  String get packTopicSocietyTech => 'Społeczeństwo i technologia';
+
+  @override
+  String get packTopicFoodDrink => 'Jedzenie i picie';
+
+  @override
+  String get notifBriefTitle => 'Twój dzień';
+
+  @override
+  String notifBriefTasks(int count) {
+    return 'Zadania na dziś: $count';
+  }
+
+  @override
+  String notifBriefCards(int count) {
+    return 'Fiszki do powtórki: $count';
+  }
+
+  @override
+  String notifBriefPrayer(String name, String time) {
+    return 'Następna modlitwa: $name $time';
+  }
+
+  @override
+  String get settingsMorningBrief => 'Poranne podsumowanie';
+
+  @override
+  String get settingsMorningBriefHint =>
+      'Dzisiejsze zadania, fiszki do powtórki i następna modlitwa w jednym powiadomieniu';
+
+  @override
+  String get settingsMorningBriefTime => 'Godzina podsumowania';
+
+  @override
+  String get reviewTrickyWord => 'Trudne słowo';
+
+  @override
+  String get reviewCalmVisuals => 'Komfort dla oczu';
+
+  @override
+  String get reviewTravelMode => 'Tryb podróży';
+
+  @override
+  String get engagePromptTitle => 'Czy Deep Focus ci pomaga?';
+
+  @override
+  String get engagePromptBody =>
+      'Jeśli pomaga ci w nauce, szybka ocena lub polecenie znajomemu wiele dla nas znaczy.';
+
+  @override
+  String get engageRate => 'Oceń aplikację';
+
+  @override
+  String get engageDone => 'Nie pytaj ponownie';
+
+  @override
+  String engageShareAchievement(int minutes) {
+    return 'Właśnie ukończyłem(-am) $minutes-minutową sesję skupienia bez rozpraszaczy w Deep Focus 🎯\nTimer do nauki, inteligentne fiszki i planer dnia – także offline:';
+  }
+
+  @override
+  String get engageShareGeneral =>
+      'Uczę się mądrzej z Deep Focus — timer Pomodoro offline, inteligentne fiszki i zadania w jednej spokojnej aplikacji 📚✨\nWypróbuj za darmo w Google Play:';
+
+  @override
+  String engageShareStreak(int days) {
+    return 'Osiągnąłem(-ęłam) serię nauki $days dni w Deep Focus 📚✨\nZbuduj nawyk skupienia za darmo:';
+  }
+
+  @override
+  String get engageShareNotes =>
+      'Dzielę się notatkami do nauki stworzonymi w Deep Focus 📖💡\nPobierz za darmo z Google Play i ucz się mądrzej offline:';
+
+  @override
+  String get engageShareChallenge =>
+      'Dzisiejsze wyzwanie nauki: ile minut skupienia dasz radę zrobić? ⏱️🚀\nDołącz do mnie w Deep Focus (darmowy timer i fiszki offline):';
+
+  @override
+  String engageShareBadge(String badge) {
+    return 'Zdobyłem(-łam) odznakę „$badge” w Deep Focus 🏅\nZbuduj nawyk skupienia za darmo:';
+  }
+
+  @override
+  String engageStreakTitle(int days) {
+    return 'Seria nauki: $days dni!';
+  }
+
+  @override
+  String get engageBadgeFocus => '5 godzin skupienia';
+
+  @override
+  String get engageBadgeCards => '100 powtórzonych kart';
+
+  @override
+  String get engageInviteStudy => 'Zaproś znajomego do wspólnej nauki';
+
+  @override
+  String engageShareWeekly(String time) {
+    return 'W tym tygodniu skupiłem się na $time z Deep Focus 📚✨\nZbuduj nawyk skupienia za darmo:';
+  }
+
+  @override
+  String get flashSubtitle => 'Uporządkuj swoje karty i ucz się mądrze';
+
+  @override
+  String get tasksAddNewButton => 'Dodaj nowe zadanie';
+
+  @override
+  String get focusReset => 'Zresetuj';
+
+  @override
+  String backupLast(String when) {
+    return 'Ostatnia kopia zapasowa: $when';
+  }
+
+  @override
+  String get backupTitle => 'Utwórz kopię zapasową moich danych';
+
+  @override
+  String get backupDesc => 'Kopia wszystkiego. Hasło jest opcjonalne.';
+
+  @override
+  String backupPasswordOptionalHint(int count) {
+    return 'Opcjonalne. Zostaw puste, by nie używać hasła, albo wpisz co najmniej $count znaków. Utraconego hasła nie można odzyskać.';
+  }
+
+  @override
+  String get engageShareTasks =>
+      'Planuję dzień z Deep Focus — zadania i spokojny timer skupienia w jednej prostej aplikacji ✅\nWypróbuj za darmo w Google Play:';
+
+  @override
+  String get engageShareGoals =>
+      'Zmierzam do swoich celów z Deep Focus — małe kroki, spokojnie śledzone 🎯\nWypróbuj za darmo w Google Play:';
+
+  @override
+  String get engageShareSounds =>
+      'Skupiam się przy spokojnych dźwiękach natury w Deep Focus — deszcz, fale morskie i leśne ptaki 🌿\nWypróbuj za darmo w Google Play:';
+
+  @override
+  String get pairTitle => 'Para języków';
+
+  @override
+  String get pairLearn => 'Uczę się';
+
+  @override
+  String get pairMine => 'Mój język';
+
+  @override
+  String get pairSwap => 'Zamień języki';
+
+  @override
+  String get sectionsMyWords => 'Moje słowa';
+
+  @override
+  String get sectionsBrowse => 'Sekcje';
+
+  @override
+  String get sectionsAll => 'Wszystkie słowa';
+
+  @override
+  String get sectionsAsCards => 'Pokaż jako fiszki';
+
+  @override
+  String get sectionsAsList => 'Pokaż jako listę';
+
+  @override
+  String get sectionsNew => 'Nowa sekcja';
+
+  @override
+  String get sectionsName => 'Nazwa sekcji';
+
+  @override
+  String get sectionsHidden => 'Ukryte sekcje';
+
+  @override
+  String get sectionsHide => 'Ukryj';
+
+  @override
+  String get sectionsRename => 'Zmień nazwę';
+
+  @override
+  String get sectionsMerge => 'Połącz z…';
+
+  @override
+  String get sectionsMove => 'Przenieś do sekcji';
+
+  @override
+  String get sectionsStudyThis => 'Ucz się tej sekcji';
+
+  @override
+  String get sectionsStudyAll => 'Ucz się wszystkiego';
+
+  @override
+  String get sectionsEmpty => 'Na razie nic tu nie ma';
+
+  @override
+  String get sectionsShowStats => 'Pokaż statystyki u góry';
+
+  @override
+  String get moduleReading => 'Studio czytania';
+
+  @override
+  String get readingEmpty => 'Wklej tekst lub zaimportuj plik, aby ćwiczyć czytanie i słuchanie.';
+
+  @override
+  String get readingAddText => 'Dodaj tekst';
+
+  @override
+  String get readingPasteHint => 'Wklej lub wpisz tutaj swój tekst';
+
+  @override
+  String get readingCleanText => 'Oczyść tekst';
+
+  @override
+  String get readingTitleHint => 'Tytuł (opcjonalnie)';
+
+  @override
+  String get readingImportFile => 'Importuj plik';
+
+  @override
+  String readingFormats(String formats) {
+    return 'Obsługiwane pliki: $formats';
+  }
+
+  @override
+  String get readingSaveRead => 'Zapisz i czytaj';
+
+  @override
+  String get readingDeleteText => 'Usunąć ten tekst?';
+
+  @override
+  String get readingProblemEncrypted => 'Ten plik PDF jest chroniony i nie można go odczytać.';
+
+  @override
+  String get readingProblemTooLarge => 'Ten plik jest zbyt duży, aby go otworzyć (limit 40 MB).';
+
+  @override
+  String get readingTruncated => 'Tekst był bardzo długi, więc zachowano tylko pierwszą część.';
+
+  @override
+  String get readingModeWord => 'Słowo';
+
+  @override
+  String get readingModePhrase => 'Fraza';
+
+  @override
+  String get readingModeSentence => 'Zdanie';
+
+  @override
+  String get readingModeParagraph => 'Akapit';
+
+  @override
+  String readingTimeLeft(String time) {
+    return 'Pozostało $time';
+  }
+
+  @override
+  String get readingPracticeTitle => 'Ćwiczenie';
+
+  @override
+  String get readingRamp => 'Stopniowe przyspieszanie';
+
+  @override
+  String get readingBookmarks => 'Zakładki';
+
+  @override
+  String get readingChapters => 'Rozdziały';
+
+  @override
+  String get readingAutoScroll => 'Podążaj za czytaniem';
+
+  @override
+  String get readingFocusDim => 'Przyćmij resztę tekstu';
+
+  @override
+  String get readingStyleTitle => 'Styl tekstu';
+
+  @override
+  String get readingFont => 'Czcionka';
+
+  @override
+  String get readingAuto => 'Automatyczna';
+
+  @override
+  String get readingFontSerif => 'Szeryfowa';
+
+  @override
+  String get readingFontSans => 'Bezszeryfowa';
+
+  @override
+  String get readingSize => 'Rozmiar';
+
+  @override
+  String get readingWeight => 'Grubość';
+
+  @override
+  String get readingLineSpacing => 'Interlinia';
+
+  @override
+  String get readingLetterSpacing => 'Odstęp między literami';
+
+  @override
+  String get readingWordSpacing => 'Odstęp między słowami';
+
+  @override
+  String get readingMargins => 'Marginesy boczne';
+
+  @override
+  String get readingAlign => 'Wyrównanie';
+
+  @override
+  String get readingAlignCenter => 'Do środka';
+
+  @override
+  String get readingAlignJustify => 'Wyjustowane';
+
+  @override
+  String get readingPageColor => 'Kolor strony';
+
+  @override
+  String get readingTextColor => 'Kolor tekstu';
+
+  @override
+  String get readingHighlight => 'Wyróżnienie';
+
+  @override
+  String get readingCustomTint => 'Własny jasny odcień';
+
+  @override
+  String get readingContrastWarn => 'Ten kolor będzie trudny do odczytania na tej stronie.';
+
+  @override
+  String get readingDuck => 'Ścisz dźwięki natury podczas mówienia';
+
+  @override
+  String get readingSlowListen => 'Słuchaj powoli';
+
+  @override
+  String get readingSaveCard => 'Zapisz jako fiszkę';
 }
