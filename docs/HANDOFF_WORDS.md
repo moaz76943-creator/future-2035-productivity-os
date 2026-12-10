@@ -33,6 +33,12 @@ Languages and scripts come from lib/l10n/languages.json, never from a hand-writt
 - `wordindex.py` (+ `wordindex_rows.py`, `wordindex_reports.py`): the index above.
 - Tests: `test_freq_candidates.py`, `test_freq_build.py`, `test_wordindex.py`.
 
+## Verification + cheap commands (no data-file reading)
+- `wordindex.py real .` real counts vs caps; `rules . <lang>` that language's rules; `held .`; `plan . <lang> N` skips held concepts.
+- `freq_build.py fill <root> <name> <langs> plan.tsv fill.tsv` (writer gives only `english<TAB>word`; Arabic+branch joined) and `--verify` (cells that fail go to packs/held, never deleted).
+- `verify.py check . <lang> w1 w2` / `audit . <lang>`; policy in language_rules.json policy.verification. Translator needs key host translation.googleapis.com (owner saves it via credential form); without it C/D/noisy-doubt cells are held as unverified.
+- 400-line rule: only hand-written Dart/Kotlin/Java (tool/check_file_size.py); word CSV/JSON not limited; keep Python tools <400.
+
 ## Status
 | batch | branch | concepts | es words | fr words | state |
 |---|---|---:|---:|---:|---|

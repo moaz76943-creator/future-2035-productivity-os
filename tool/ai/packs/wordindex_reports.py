@@ -85,6 +85,16 @@ def run(cmd, root, db, a):
         print(f'{a[0]}: checked {n} words, {sum(reasons.values())} problems')
         for r, c in reasons.most_common():
             print(f'  {c:5d}  {r}: ' + ', '.join(ex[r][:8]))
+    elif cmd == 'real':
+        import wordindex_real
+        print('\n'.join(wordindex_real.status_lines(root, a or None)))
+    elif cmd == 'rules':
+        import levels
+        e = levels._entry(a[0])
+        cl = levels.cfg().get('ability_classes', {}).get(levels.lang_class(a[0]), {})
+        print(f"{a[0]} {e.get('name', '?')} ({e.get('native_name', '')}) script={e.get('script')} class={levels.lang_class(a[0])} "
+              f"cap={levels.lang_cap(a[0])['max_items']} native_reviewed={e.get('native_reviewed')}\nclass meaning: {cl.get('meaning', '')}")
+        print('\n'.join('- ' + str(r) for r in e.get('rules', [])))
     elif cmd == 'held':
         c = held_summary(root)
         print('\n'.join(f'{n:5d}  {f}  {why}' for (f, why), n in c.most_common()))

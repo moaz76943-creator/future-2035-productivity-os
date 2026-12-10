@@ -68,3 +68,4 @@ tool/external_prompt.md
 
 # generated word index (tool/ai/packs/wordindex.py)
 build/wordindex.sqlite*
+build/dicts_repo/
