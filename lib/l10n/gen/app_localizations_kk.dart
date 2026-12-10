@@ -5348,7 +5348,7 @@ class AppLocalizationsKk extends AppLocalizations {
   String get sectionsShowStats => 'Статистиканы жоғарыда көрсету';
 
   @override
-  String get moduleReading => 'Оқу студиясы';
+  String get moduleReading => 'Оқу жаттығуы';
 
   @override
   String get readingEmpty =>

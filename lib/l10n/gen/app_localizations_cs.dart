@@ -5421,7 +5421,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get sectionsShowStats => 'Zobrazit statistiky nahoře';
 
   @override
-  String get moduleReading => 'Čtecí studio';
+  String get moduleReading => 'Nácvik čtení';
 
   @override
   String get readingEmpty => 'Vložte text nebo importujte soubor a trénujte čtení a poslech.';

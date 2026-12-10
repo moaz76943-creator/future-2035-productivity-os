@@ -5354,7 +5354,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get sectionsShowStats => 'Statisztika megjelenítése felül';
 
   @override
-  String get moduleReading => 'Olvasóstúdió';
+  String get moduleReading => 'Olvasásgyakorlás';
 
   @override
   String get readingEmpty =>

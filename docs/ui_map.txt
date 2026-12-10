@@ -1,4 +1,4 @@
-    88 lib/app/app.dart  [FutureOsApp]
+    93 lib/app/app.dart  [FutureOsApp]
    108 lib/app/bootstrap/bootstrap.dart
     19 lib/app/bootstrap/font_licenses.dart
     61 lib/app/bootstrap/startup_error_app.dart  [StartupFailure,StartupErrorApp]
@@ -10,8 +10,9 @@
     92 lib/app/routing/deep_links.dart
     22 lib/app/routing/navigation.dart
     45 lib/app/routing/routes.dart  [Routes]
-   164 lib/app/shell/app_shell.dart  [AppShell,_AppShellState,ShellScope]
+   149 lib/app/shell/app_shell.dart  [AppShell,_AppShellState,ShellScope]
     88 lib/app/shell/banner_slot.dart  [BannerSlot,_BannerSlotState]
+    78 lib/app/shell/global_banner.dart  [GlobalBanner,_GlobalBannerState]
     83 lib/app/shell/nav_icons.dart  [NavGlyphKind,NavGlyph,_NavGlyphPainter]
     86 lib/app/shell/nav_tile.dart  [NavTile]
    173 lib/core/ads/bottom_banner_ad_widget.dart  [BottomBannerAdWidget,_BottomBannerAdWidgetState]
@@ -185,7 +186,7 @@
     96 lib/features/flashcards/data/flashcards_repository/media.dart  [FlashcardsMedia]
    221 lib/features/flashcards/data/flashcards_repository/study.dart  [FlashcardsStudy]
    151 lib/features/flashcards/data/flashcards_repository/transfer.dart  [FlashcardsTransfer]
-   200 lib/features/flashcards/data/flashcards_repository.dart  [FlashcardsRepository,PracticeFilter]
+   214 lib/features/flashcards/data/flashcards_repository.dart  [FlashcardsRepository,PracticeFilter]
    159 lib/features/flashcards/data/github_word_packs.dart  [GithubWordPacks]
     55 lib/features/flashcards/data/word_pack_media.dart  [WordPackMedia,GithubWordPackMedia]
    294 lib/features/flashcards/data/word_packs.dart  [WordPack]
@@ -238,7 +239,7 @@
    204 lib/features/flashcards/presentation/deck_stats_screen.dart  [DeckStatsScreen,_Body]
    168 lib/features/flashcards/presentation/deck_tile_actions.dart
     91 lib/features/flashcards/presentation/decks_screen/deck_header.dart  [_DecksHeader,_NewDeckButton]
-   276 lib/features/flashcards/presentation/decks_screen/deck_sections.dart  [_EmptyDecks,_DueBanner,_DailyRoundCard]
+   299 lib/features/flashcards/presentation/decks_screen/deck_sections.dart  [_EmptyDecks,_DueBanner,_DailyRoundCard]
    183 lib/features/flashcards/presentation/decks_screen/deck_tiles.dart  [_DeckTile,_DeckPicture,_DeckRing]
    112 lib/features/flashcards/presentation/decks_screen.dart  [DecksScreen]
     38 lib/features/flashcards/presentation/game_meta.dart
@@ -280,7 +281,7 @@
    225 lib/features/flashcards/presentation/widgets/study_summary.dart  [TodayStudyCard,_WeekSheet,_Line]
    112 lib/features/flashcards/presentation/widgets/word_pack_level_bar.dart  [WordPackLevelBar]
     45 lib/features/flashcards/presentation/widgets/word_pack_topics.dart
-    79 lib/features/flashcards/presentation/widgets/word_packs_sheet/packs_add.dart  [_PacksAdd]
+    89 lib/features/flashcards/presentation/widgets/word_packs_sheet/packs_add.dart  [_PacksAdd]
    191 lib/features/flashcards/presentation/widgets/word_packs_sheet/packs_body.dart  [_PackPlan,_PacksBody]
    306 lib/features/flashcards/presentation/widgets/word_packs_sheet.dart  [WordPacksSheet,_WordPacksSheetState]
     48 lib/features/flashcards/sections/pack_regroup.dart  [WordPackRegroup]
@@ -316,7 +317,7 @@
    101 lib/features/focus/presentation/focus_screen/timer_style.dart  [_TimerFace,_ModeSelector]
     92 lib/features/focus/presentation/focus_screen.dart  [_StopChoice,FocusScreen]
    300 lib/features/focus/presentation/focus_time_sheet.dart  [FocusPreset,_FocusTimeSheet,_FocusTimeSheetState]
-   283 lib/features/focus/presentation/immersive_focus_screen.dart  [ImmersiveFocusScreen,_ImmersiveFocusScreenState,_Controls]
+   279 lib/features/focus/presentation/immersive_focus_screen.dart  [ImmersiveFocusScreen,_ImmersiveFocusScreenState,_Controls]
    358 lib/features/focus/presentation/session_plan.dart  [SessionPlanCard,_PresetRow,_PlanSwitch]
     62 lib/features/goals/application/goals_providers.dart
    236 lib/features/goals/data/goals_repository.dart  [GoalPeriod,GoalStatus,GoalProgress]

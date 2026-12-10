@@ -5408,7 +5408,7 @@ class AppLocalizationsKn extends AppLocalizations {
   String get sectionsShowStats => 'ಮೇಲೆ ಅಂಕಿಅಂಶ ತೋರಿಸಿ';
 
   @override
-  String get moduleReading => 'ಓದುವ ಸ್ಟುಡಿಯೋ';
+  String get moduleReading => 'ಓದುವ ಅಭ್ಯಾಸ';
 
   @override
   String get readingEmpty =>

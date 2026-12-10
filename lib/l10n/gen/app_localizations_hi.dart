@@ -5353,7 +5353,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get sectionsShowStats => 'ऊपर आँकड़े दिखाएँ';
 
   @override
-  String get moduleReading => 'पढ़ने का स्टूडियो';
+  String get moduleReading => 'पढ़ने का अभ्यास';
 
   @override
   String get readingEmpty =>

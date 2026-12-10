@@ -5349,7 +5349,7 @@ class AppLocalizationsAz extends AppLocalizations {
   String get sectionsShowStats => 'Statistikanı yuxarıda göstər';
 
   @override
-  String get moduleReading => 'Oxu studiyası';
+  String get moduleReading => 'Oxu təlimi';
 
   @override
   String get readingEmpty => 'Oxuma və dinləmə məşqi üçün mətn yapışdırın və ya fayl idxal edin.';

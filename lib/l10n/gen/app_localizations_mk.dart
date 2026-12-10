@@ -5365,7 +5365,7 @@ class AppLocalizationsMk extends AppLocalizations {
   String get sectionsShowStats => 'Прикажи статистика горе';
 
   @override
-  String get moduleReading => 'Студио за читање';
+  String get moduleReading => 'Вежба за читање';
 
   @override
   String get readingEmpty => 'Залепете текст или увезете датотека за да вежбате читање и слушање.';

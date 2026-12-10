@@ -87,7 +87,14 @@ void main() {
         await repo.createDeck('One', color: 0xFF2EC4B6);
         await repo.createDeck('Two', color: 0xFF6C5CE7);
       });
-      await pumpScreen(tester, const DecksScreen(), localeTag: tag, env: env);
+      // Tall enough to build the whole list, footer button included (it ends the list).
+      await pumpScreen(
+        tester,
+        const DecksScreen(),
+        localeTag: tag,
+        env: env,
+        size: const Size(800, 1600),
+      );
       await settle(tester);
       final l10n = _l10n(tester);
       expect(find.text(l10n.flashTitle), findsOneWidget);

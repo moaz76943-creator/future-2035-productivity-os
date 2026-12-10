@@ -33,7 +33,7 @@ void main() {
     expect(tools.awake.last, false);
   });
 
-  testWidgets('it keeps the same ad banner slot as the other pages, and no flip hint', (
+  testWidgets('it has no banner of its own (the app-wide one sits under it), and no flip hint', (
     tester,
   ) async {
     await pumpScreen(
@@ -45,7 +45,7 @@ void main() {
       ],
     );
     await settle(tester);
-    expect(find.byType(BannerSlot), findsOneWidget);
+    expect(find.byType(BannerSlot), findsNothing);
     await tester.pumpWidget(const SizedBox());
   });
 

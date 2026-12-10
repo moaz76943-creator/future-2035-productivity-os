@@ -5483,7 +5483,7 @@ class AppLocalizationsBe extends AppLocalizations {
   String get sectionsShowStats => 'Паказваць статыстыку ўверсе';
 
   @override
-  String get moduleReading => 'Студыя чытання';
+  String get moduleReading => 'Практыка чытання';
 
   @override
   String get readingEmpty =>

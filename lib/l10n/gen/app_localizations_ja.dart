@@ -5111,7 +5111,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get sectionsShowStats => '統計を上部に表示';
 
   @override
-  String get moduleReading => '読書スタジオ';
+  String get moduleReading => '読書練習';
 
   @override
   String get readingEmpty => 'テキストを貼り付けるかファイルを取り込んで、読む力と聞く力を練習しましょう。';

@@ -5393,7 +5393,7 @@ class AppLocalizationsGu extends AppLocalizations {
   String get sectionsShowStats => 'ઉપર આંકડા બતાવો';
 
   @override
-  String get moduleReading => 'વાંચન સ્ટુડિયો';
+  String get moduleReading => 'વાંચન અભ્યાસ';
 
   @override
   String get readingEmpty =>

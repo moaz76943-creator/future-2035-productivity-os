@@ -5074,7 +5074,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get sectionsShowStats => '在顶部显示统计';
 
   @override
-  String get moduleReading => '阅读工作室';
+  String get moduleReading => '阅读练习';
 
   @override
   String get readingEmpty => '粘贴文本或导入文件，练习朗读与听力。';
@@ -10324,7 +10324,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get sectionsShowStats => '在頂部顯示統計';
 
   @override
-  String get moduleReading => '閱讀工作室';
+  String get moduleReading => '閱讀練習';
 
   @override
   String get readingEmpty => '貼上文字或匯入檔案，練習朗讀與聽力。';

@@ -17,6 +17,7 @@ import '../features/settings/data/settings_repository.dart';
 import '../l10n/gen/app_localizations.dart';
 import 'home_widget_link.dart';
 import 'localization/app_locales.dart';
+import 'shell/global_banner.dart';
 import 'routing/app_router.dart';
 import 'routing/deep_links.dart';
 
@@ -80,7 +81,11 @@ class FutureOsApp extends ConsumerWidget {
         return MediaQuery(
           // Support large accessibility text while keeping layouts usable.
           data: mq.copyWith(textScaler: mq.textScaler.clamp(maxScaleFactor: 2.0)),
-          child: MotionScope(reduceMotion: settings.reduceMotion, child: child!),
+          child: MotionScope(
+            reduceMotion: settings.reduceMotion,
+            // One banner under every page, so no screen (now or later) can lose it.
+            child: GlobalBanner(child: child!),
+          ),
         );
       },
     );

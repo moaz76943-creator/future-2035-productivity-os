@@ -5349,7 +5349,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get sectionsShowStats => 'Vis statistik øverst';
 
   @override
-  String get moduleReading => 'Læsestudie';
+  String get moduleReading => 'Læseøvelse';
 
   @override
   String get readingEmpty => 'Indsæt en tekst eller importér en fil for at øve læsning og lytning.';

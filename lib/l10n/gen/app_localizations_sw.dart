@@ -5348,7 +5348,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get sectionsShowStats => 'Onyesha takwimu juu';
 
   @override
-  String get moduleReading => 'Studio ya Kusoma';
+  String get moduleReading => 'Mazoezi ya kusoma';
 
   @override
   String get readingEmpty =>

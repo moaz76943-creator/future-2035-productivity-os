@@ -5377,7 +5377,7 @@ class AppLocalizationsEl extends AppLocalizations {
   String get sectionsShowStats => 'Εμφάνιση στατιστικών στην κορυφή';
 
   @override
-  String get moduleReading => 'Στούντιο ανάγνωσης';
+  String get moduleReading => 'Εξάσκηση ανάγνωσης';
 
   @override
   String get readingEmpty =>

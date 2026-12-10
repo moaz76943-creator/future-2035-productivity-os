@@ -5397,7 +5397,7 @@ class AppLocalizationsSi extends AppLocalizations {
   String get sectionsShowStats => 'ඉහළින් සංඛ්‍යාලේඛන පෙන්වන්න';
 
   @override
-  String get moduleReading => 'කියවීමේ ස්ටුඩියෝව';
+  String get moduleReading => 'කියවීමේ පුහුණුව';
 
   @override
   String get readingEmpty => 'කියවීම සහ ඇසීම පුහුණු වීමට පෙළක් අලවන්න හෝ ගොනුවක් ආයාත කරන්න.';

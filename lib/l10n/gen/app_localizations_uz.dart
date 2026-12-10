@@ -5354,7 +5354,7 @@ class AppLocalizationsUz extends AppLocalizations {
   String get sectionsShowStats => 'Statistikani tepada ko‘rsatish';
 
   @override
-  String get moduleReading => 'O\'qish studiyasi';
+  String get moduleReading => 'O‘qish mashqi';
 
   @override
   String get readingEmpty =>

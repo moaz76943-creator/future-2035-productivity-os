@@ -5341,7 +5341,7 @@ class AppLocalizationsNe extends AppLocalizations {
   String get sectionsShowStats => 'माथि तथ्यांक देखाउनुहोस्';
 
   @override
-  String get moduleReading => 'पढाइ स्टुडियो';
+  String get moduleReading => 'पढाइ अभ्यास';
 
   @override
   String get readingEmpty => 'पढाइ र सुनाइको अभ्यास गर्न पाठ टाँस्नुहोस् वा फाइल आयात गर्नुहोस्।';

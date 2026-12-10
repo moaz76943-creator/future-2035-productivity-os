@@ -7,8 +7,6 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../../app/localization/app_format.dart';
 import '../../../core/design_system/app_theme.dart';
-import '../../../app/shell/banner_slot.dart';
-import '../../../core/ads/bottom_banner_ad_widget.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/platform/focus_tools.dart';
 import '../../../core/providers/core_providers.dart';
@@ -188,10 +186,8 @@ class _ImmersiveFocusScreenState extends ConsumerState<ImmersiveFocusScreen> {
                       ),
                     ),
                   ),
+                  // The ad banner is the app-wide one under every page (GlobalBanner).
                   const SizedBox(height: Space.lg),
-                  // Same banner, size and behaviour as under the navigation bar on
-                  // every other page; it takes no space until an ad is really shown.
-                  const BannerSlot(child: BottomBannerAdWidget(useProductionUnit: true)),
                 ],
               ),
             ),

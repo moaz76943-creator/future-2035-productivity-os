@@ -5226,7 +5226,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get sectionsShowStats => 'Hiện thống kê ở trên cùng';
 
   @override
-  String get moduleReading => 'Phòng đọc';
+  String get moduleReading => 'Luyện đọc';
 
   @override
   String get readingEmpty => 'Dán văn bản hoặc nhập tệp để luyện đọc và nghe.';

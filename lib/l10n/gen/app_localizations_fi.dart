@@ -5365,7 +5365,7 @@ class AppLocalizationsFi extends AppLocalizations {
   String get sectionsShowStats => 'Näytä tilastot ylhäällä';
 
   @override
-  String get moduleReading => 'Lukustudio';
+  String get moduleReading => 'Lukuharjoitus';
 
   @override
   String get readingEmpty =>

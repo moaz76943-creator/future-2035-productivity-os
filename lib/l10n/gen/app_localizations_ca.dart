@@ -5365,7 +5365,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get sectionsShowStats => 'Mostra les estadístiques a dalt';
 
   @override
-  String get moduleReading => 'Estudi de lectura';
+  String get moduleReading => 'Pràctica de lectura';
 
   @override
   String get readingEmpty =>

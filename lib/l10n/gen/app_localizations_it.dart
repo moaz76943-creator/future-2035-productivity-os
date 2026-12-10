@@ -5367,7 +5367,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get sectionsShowStats => 'Mostra le statistiche in alto';
 
   @override
-  String get moduleReading => 'Studio di lettura';
+  String get moduleReading => 'Esercizio di lettura';
 
   @override
   String get readingEmpty =>

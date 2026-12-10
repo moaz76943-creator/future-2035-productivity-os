@@ -24,19 +24,26 @@ extension _PacksAdd on _WordPacksSheetState {
       }
       final repo = ref.read(flashcardsRepositoryProvider);
       final myTag = _backTag;
+      var imported = cards.length;
       if (cards.isNotEmpty) {
-        final id = await repo.createDeck(
-          title,
-          category: plan.level ?? '',
-          color: Palette.swatches[(front.hashCode & 0x7fffffff) % Palette.swatches.length]
-              .toARGB32(),
-        );
-        await repo.setDeckLanguages(id, front: front, back: myTag);
-        await repo.importParsed(id, cards);
+        // The same language pair again (for example after phrases were added to the pack)
+        // tops up the deck that already exists: only cards it lacks are added, nothing is
+        // changed or removed, and no second copy of the language appears.
+        final same = await repo.findDeck(name: title, front: front, back: myTag);
+        final id =
+            same?.id ??
+            await repo.createDeck(
+              title,
+              category: plan.level ?? '',
+              color: Palette.swatches[(front.hashCode & 0x7fffffff) % Palette.swatches.length]
+                  .toARGB32(),
+            );
+        if (same == null) await repo.setDeckLanguages(id, front: front, back: myTag);
+        imported = (await repo.importParsed(id, cards)).added;
       }
       if (!mounted) return;
       _update(() => _added.addAll([for (final b in plan.branches) _addedKey(b, plan.level)]));
-      showMessage(context, context.l10n.transferImported(cards.length));
+      showMessage(context, context.l10n.transferImported(imported));
     } catch (_) {
       if (mounted) showMessage(context, context.l10n.errorSaveFailed);
     } finally {
@@ -58,7 +65,10 @@ extension _PacksAdd on _WordPacksSheetState {
     // The section the words belong to travels with every card (tag 'sec_<section>').
     final parts = key.split('.');
     final known = parts.length == 2
-        ? ref.read(taxonomyProvider).value?.section(parts[0] == 'phrases' ? 'ph_${parts[1]}' : parts[1])
+        ? ref
+              .read(taxonomyProvider)
+              .value
+              ?.section(parts[0] == 'phrases' ? 'ph_${parts[1]}' : parts[1])
         : null;
     final leaf = known?.id;
     final cards = <ImportedCard>[];

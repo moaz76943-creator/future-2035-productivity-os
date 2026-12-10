@@ -5346,7 +5346,7 @@ class AppLocalizationsNb extends AppLocalizations {
   String get sectionsShowStats => 'Vis statistikk øverst';
 
   @override
-  String get moduleReading => 'Lesestudio';
+  String get moduleReading => 'Leseøvelse';
 
   @override
   String get readingEmpty =>

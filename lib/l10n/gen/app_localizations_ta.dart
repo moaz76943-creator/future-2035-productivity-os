@@ -5382,7 +5382,7 @@ class AppLocalizationsTa extends AppLocalizations {
   String get sectionsShowStats => 'மேலே புள்ளிவிவரங்களைக் காட்டு';
 
   @override
-  String get moduleReading => 'வாசிப்பு ஸ்டுடியோ';
+  String get moduleReading => 'வாசிப்புப் பயிற்சி';
 
   @override
   String get readingEmpty =>

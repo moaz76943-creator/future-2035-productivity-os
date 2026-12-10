@@ -5371,7 +5371,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get sectionsShowStats => 'نمایش آمار در بالا';
 
   @override
-  String get moduleReading => 'استودیوی خواندن';
+  String get moduleReading => 'تمرین خواندن';
 
   @override
   String get readingEmpty =>

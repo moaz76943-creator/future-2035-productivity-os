@@ -5365,7 +5365,7 @@ class AppLocalizationsFil extends AppLocalizations {
   String get sectionsShowStats => 'Ipakita ang istatistika sa itaas';
 
   @override
-  String get moduleReading => 'Reading Studio';
+  String get moduleReading => 'Pagsasanay sa pagbasa';
 
   @override
   String get readingEmpty =>

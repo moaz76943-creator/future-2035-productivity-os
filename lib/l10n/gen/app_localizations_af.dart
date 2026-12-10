@@ -5350,7 +5350,7 @@ class AppLocalizationsAf extends AppLocalizations {
   String get sectionsShowStats => 'Wys statistiek bo-aan';
 
   @override
-  String get moduleReading => 'Leesstudio';
+  String get moduleReading => 'Leesoefening';
 
   @override
   String get readingEmpty => 'Plak \'n teks of voer \'n lêer in om lees en luister te oefen.';

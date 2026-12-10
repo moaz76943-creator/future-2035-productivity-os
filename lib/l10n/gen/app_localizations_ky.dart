@@ -5350,7 +5350,7 @@ class AppLocalizationsKy extends AppLocalizations {
   String get sectionsShowStats => 'Статистиканы жогору жакта көрсөтүү';
 
   @override
-  String get moduleReading => 'Окуу студиясы';
+  String get moduleReading => 'Окуу көнүгүүсү';
 
   @override
   String get readingEmpty =>

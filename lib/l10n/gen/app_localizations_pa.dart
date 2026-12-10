@@ -5394,7 +5394,7 @@ class AppLocalizationsPa extends AppLocalizations {
   String get sectionsShowStats => 'ਉੱਪਰ ਅੰਕੜੇ ਦਿਖਾਓ';
 
   @override
-  String get moduleReading => 'ਪੜ੍ਹਨ ਸਟੂਡੀਓ';
+  String get moduleReading => 'ਪੜ੍ਹਨ ਦਾ ਅਭਿਆਸ';
 
   @override
   String get readingEmpty => 'ਪੜ੍ਹਨ ਅਤੇ ਸੁਣਨ ਦਾ ਅਭਿਆਸ ਕਰਨ ਲਈ ਲਿਖਤ ਪੇਸਟ ਕਰੋ ਜਾਂ ਫਾਈਲ ਇੰਪੋਰਟ ਕਰੋ।';
