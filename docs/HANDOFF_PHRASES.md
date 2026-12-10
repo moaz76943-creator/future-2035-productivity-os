@@ -111,4 +111,5 @@ Batch 34 (docs only): HANDOFF_PHRASES.md summary of waves 2-3, lint tool and ope
 - Batch 130 (Tier B + ar, wave 6 slice 320:345): the last 25 wave-6 seeds, ar + lt lv et af gl bs sq mk be, 250 accepted cells. All 345 wave-6 seeds are now done for Tier B. Not covered for Tier B: the 894 seeds of waves 1-5 (only about 29 short ones). No native speaker reviewed any cell.
 - Batch 131 (Tier B, wave 5 `w5` slice 0:80, the A1 seeds): lt lv et af gl bs sq mk be, 697 accepted cells. Also fixed mk `сè` (Latin è inside Cyrillic) to `сѐ` in batches 126-128. Tier B w5 progress: 80 of 598. No native speaker reviewed any cell.
 - Batch 132-133 (Tier B, wave 5 `w5` slices 80:160, 160:240): lt lv et af gl bs sq mk be, 711 + 721 accepted cells. Tier B w5 progress: 240 of 598. No native speaker reviewed any cell.
+- Batch 134-135 (Tier B, wave 5 `w5` slices 240:320, 320:400): lt lv et af gl bs sq mk be, 716 + 718 accepted cells. Tier B w5 progress: 400 of 598. No native speaker reviewed any cell.
 
