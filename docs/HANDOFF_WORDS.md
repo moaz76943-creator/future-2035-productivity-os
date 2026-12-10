@@ -23,7 +23,7 @@ tool or `git pull` is searchable at once, with zero tokens. Run from the repo ro
 - `python3 tool/ai/packs/wordindex.py has . es casa` exit 0 = exists (`~` = same word without accents), 1 = absent
 - `... plan . es 300 /tmp/x.tsv` English<TAB>Arabic concepts `es` still lacks (uses the Arabic bridge of old lists): fill the `es` column only
 - `... new . es list.txt` | `find . lamp [lang]` | `gaps` is now `plan`
-- `... coverage .` all 71 languages: words, concepts, remaining to 20,000 | `stats .`
+- `... coverage .` all 71 languages: words, concepts, remaining to each language's own cap | `stats .`
 - `... audit . es` project word checks on every word | `dupes . es` | `sample . es 50 7` random review words
 Languages and scripts come from lib/l10n/languages.json, never from a hand-written list.
 
