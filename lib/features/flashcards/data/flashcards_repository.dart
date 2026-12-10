@@ -99,6 +99,20 @@ class FlashcardsRepository {
             ..orderBy([(d) => OrderingTerm.asc(d.name)]))
           .watch();
 
+  /// The live deck with this name and language pair, if any (used to top a language deck up
+  /// instead of creating a second copy of it).
+  Future<DeckRow?> findDeck({required String name, required String front, required String back}) =>
+      (_db.select(_db.decks)
+            ..where(
+              (d) =>
+                  d.deletedAt.isNull() &
+                  d.name.equals(name) &
+                  d.frontLang.equals(front) &
+                  d.backLang.equals(back),
+            )
+            ..limit(1))
+          .getSingleOrNull();
+
   Stream<DeckRow?> watchDeck(String id) =>
       (_db.select(_db.decks)..where((d) => d.id.equals(id))).watchSingleOrNull();
 

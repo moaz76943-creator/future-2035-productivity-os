@@ -29,10 +29,7 @@ extension _PacksAdd on _WordPacksSheetState {
         // The same language pair again (for example after phrases were added to the pack)
         // tops up the deck that already exists: only cards it lacks are added, nothing is
         // changed or removed, and no second copy of the language appears.
-        final decks = await ref.read(decksProvider.future);
-        final same = decks
-            .where((d) => d.name == title && d.frontLang == front && d.backLang == myTag)
-            .firstOrNull;
+        final same = await repo.findDeck(name: title, front: front, back: myTag);
         final id =
             same?.id ??
             await repo.createDeck(
