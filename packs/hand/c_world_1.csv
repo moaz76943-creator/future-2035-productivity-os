@@ -1,0 +1,42 @@
+branch,en,ar,az,sw,is,eu,kk,uz,ka,hy,ne,ta,te,ml,kn,mr,gu,pa,si,be
+world.nature_weather,cloudy,غائم,buludlu,,skýjað,hodeitsu,бұлтты,bulutli,მოღრუბლული,ամպամած,,,మేఘావృతం,മേഘാവൃതം,ಮೋಡ,ढगाळ,વાદળછાયું,ਬੱਦਲਵਾਈ,,воблачна
+world.nature_weather,dew,ندى,şeh,umande,dögg,ihintza,шық,shudring,ნამი,ցող,शीत,பனி,,മഞ്ഞുതുള്ളി,ಇಬ್ಬನಿ,दव,ઝાકળ,ਤ੍ਰੇਲ,පිනි,раса
+world.nature_weather,drizzle,رذاذ,çiskin,manyunyu,,zirimiri,,,,,झरी,தூறல்,తుంపర,ചാറ്റൽമഴ,,रिमझिम,ઝરમર,ਕਣੀ,,імжа
+world.nature_weather,frost,صقيع,şaxta,barafu,frost,izotza,аяз,ayoz,ყინვა,սառնամանիք,हिउँ,உறைபனி,మంచు,ഹിമം,ಹಿಮ,दंव,હિમ,ਪਾਲਾ,හිම,мароз
+world.nature_weather,hail,برد,dolu,,hagl,txingorra,бұршақ,do'l,სეტყვა,կարկուտ,असिना,ஆலங்கட்டி,వడగళ్ళు,ആലിപ്പഴം,ಆಲಿಕಲ್ಲು,गारा,કરા,ਗੜੇ,,град
+world.nature_weather,mist,ضباب خفيف,duman,ukungu,þoka,laino,тұман,tuman,ნისლი,մառախուղ,कुहिरो,மூடுபனி,పొగమంచు,മൂടൽമഞ്ഞ്,ಮಂಜು,धुके,ધુમ્મસ,ਧੁੰਦ,මීදුම,туман
+world.nature_weather,sunshine,ضوء الشمس,,jua,sólskin,eguzkia,,,,,घाम,,సూర్యకాంతి,സൂര്യപ്രകാശം,ಬಿಸಿಲು,ऊन,તડકો,ਧੁੱਪ,,
+world.nature_weather,windy,عاصف,küləkli,,vindasamt,haizetsu,желді,shamolli,ქარიანი,քամոտ,,,గాలులు,കാറ്റുള്ള,ಗಾಳಿ,वादळी,પવનવાળું,ਹਵਾਦਾਰ,,ветраны
+world.geography,canyon,وادٍ عميق,kanyon,korongo,gljúfur,kanoia,шатқал,kanyon,კანიონი,կիրճ,खाडल,,,മലയിടുക്ക്,,,,ਖੱਡ,ඉලිප්පිය,каньён
+world.geography,cliff,جرف,qaya,mwamba,klettur,haitzarte,жартас,qoya,კლდე,ժայռ,चट्टान,பாறை,,പാറക്കെട്ട്,ಬಂಡೆ,कडा,ખડક,ਚੱਟਾਨ,පර්වතය,скала
+world.geography,delta,دلتا,delta,delta,óseyri,,атырау,delta,დელტა,դելտա,,,డెల్టా,ഡെൽറ്റ,ಡೆಲ್ಟಾ,,ડેલ્ટા,ਡੈਲਟਾ,ඩෙල්ටාව,дэльта
+world.geography,glacier,نهر جليدي,buzlaq,barafu,jökull,glaziarra,мұздық,muzlik,მყინვარი,սառցադաշտ,हिमनदी,,హిమానీనదం,ഹിമാനി,ಹಿಮನದಿ,हिमनदी,હિમનદી,ਗਲੇਸ਼ੀਅਰ,ග්ලැසියරය,ледавік
+world.geography,jungle,غابة استوائية,cəngəllik,,frumskógur,oihana,джунгли,,ჯუნგლი,ջունգլի,,,,,,,,,වනාන්තරය,джунглі
+world.geography,oasis,واحة,vahə,oasisi,vin,oasia,оазис,voha,ოაზისი,օազիս,,,ఒయాసిస్సు,മരുപ്പച്ച,ಮರುವನ,मरुउद्यान,મરુદ્યાન,ਮਰੁਦਿਆਨ,ඔයසිස්,аазіс
+world.geography,peninsula,شبه جزيرة,yarımada,rasi,skagi,penintsula,түбек,,ნახევარკუნძული,թերակղզի,,தீபகற்பம்,ద్వీపకల్పం,ഉപദ്വീപ്,,द्वीपकल्प,દ્વીપકલ્પ,ਪ੍ਰਾਇਦੀਪ,අර්ධද්වීපය,паўвостраў
+world.geography,swamp,مستنقع,bataqlıq,kinamasi,mýri,padura,батпақ,botqoq,ჭაობი,ճահիճ,दलदल,,,ചതുപ്പ്,ಜೌಗು,दलदल,કળણ,ਦਲਦਲ,,балота
+world.plants_trees,banyan,بانيان,banyan,mkuyu,,,баньян,banyan,ბანიანი,բանյան,,ஆலமரம்,,ആൽമരം,,वड,વડ,ਬੋਹੜ,,баньян
+world.plants_trees,bark,لحاء,qabıq,gome,börkur,azala,қабық,po'stloq,ქერქი,կեղև,बोक्रा,,బెరడు,മരത്തൊലി,ತೊಗಟೆ,साल,છાલ,ਛਿੱਲ,පොතු,кара
+world.plants_trees,jasmine,ياسمين,yasəmən,yasmini,,jasmina,жасмин,yasmin,,հասմիկ,चमेली,மல்லிகை,మల్లె,മുല്ല,ಮಲ್ಲಿಗೆ,चमेली,ચમેલી,ਚੰਬੇਲੀ,සම්පගුරු,язмін
+world.plants_trees,lily,زنبق,zanbaq,nyungunyungu,lilja,lirioa,лалагүл,nilufar,შროშანი,շուշան,,அல்லி,కలువ,ആമ്പൽ,ಲಿಲಿ,कमळ,કુમુદ,ਕੁਮੁਦ,ලිලි,лілея
+world.plants_trees,lotus,لوتس,lotos,lotasi,lótus,lotoa,лотос,lotus,ლოტოსი,լոտոս,कमल,தாமரை,తామర,താമര,ಕಮಲ,,કમળ,ਕਮਲ,නෙළුම,лотас
+world.plants_trees,orchid,أوركيد,orxideya,okidi,brönugras,orkidea,орхидея,orkide,ორქიდეა,խոլորձ,सुनाखरी,,ఆర్కిడ్,ഓർക്കിഡ്,ಆರ್ಕಿಡ್,ऑर्किड,ઓર્કિડ,ਆਰਕਿਡ,ඕකිඩ්,архідэя
+world.plants_trees,shrub,شجيرة,,,,sasia,,,,,,,,,,,ઝાડી,,,
+world.plants_trees,sunflower,دوار الشمس,günəbaxan,alizeti,sólblóm,,күнбағыс,kungaboqar,მზესუმზირა,արևածաղիկ,,சூரியகாந்தி,పొద్దుతిరుగుడు,സൂര്യകാന്തി,ಸೂರ್ಯಕಾಂತಿ,सूर्यफूल,સૂરજમુખી,ਸੂਰਜਮੁਖੀ,සූර්යකාන්ත,сланечнік
+world.plants_trees,tulip,توليب,lalə,tulipu,,tulipa,қызғалдақ,lola,ტიტა,կակաչ,,,ట్యూలిప్,ടുലിപ്,ಟುಲಿಪ್,ट्यूलिप,ટ્યૂલિપ,ਟਿਊਲਿਪ,ටියුලිප්,цюльпан
+world.plants_trees,willow,صفصاف,söyüd,,víðir,sahatsa,тал,tol,ტირიფი,ուռի,,,విల్లో,വില്ലോ,ವಿಲೋ,वीळ,વિલો,,විලෝ,вярба
+world.professions,actor,ممثل,aktyor,mwigizaji,leikari,aktorea,актер,aktyor,მსახიობი,դերասան,अभिनेता,நடிகர்,నటుడు,നടൻ,ನಟ,अभिनेता,અભિનેતા,ਅਦਾਕਾਰ,නළුවා,акцёр
+world.professions,architect,مهندس معماري,memar,,arkitekt,arkitektoa,сәулетші,me'mor,არქიტექტორი,ճարտարապետ,वास्तुकार,,వాస్తుశిల్పి,വാസ്തുശില്പി,ವಾಸ್ತುಶಿಲ್ಪಿ,वास्तुविशारद,આર્કિટેક્ટ,ਨਕਸ਼ਾਨਵੀਸ,,архітэктар
+world.professions,barber,حلاق,bərbər,kinyozi,rakari,bizargina,шаштараз,sartarosh,დალაქი,վարսավիր,नाउ,,మంగలి,ബാർബർ,ಕ್ಷೌರಿಕ,न्हावी,હજામ,ਨਾਈ,බාබර්,цырульнік
+world.professions,fisherman,صياد,balıqçı,mvuvi,sjómaður,arrantzalea,балықшы,baliqchi,მეთევზე,ձկնորս,माझी,மீனவர்,జాలరి,മത്സ്യത്തൊഴിലാളി,ಮೀನುಗಾರ,कोळी,માછીમાર,ਮਛੇਰਾ,ධීවරයා,рыбак
+world.professions,painter,دهان,,mchoraji,málari,margolaria,,,,,चित्रकार,ஓவியர்,చిత్రకారుడు,ചിത്രകാരൻ,ಚಿತ್ರಕಾರ,चित्रकार,ચિત્રકાર,ਚਿੱਤਰਕਾਰ,,жывапісец
+world.professions,poet,شاعر,şair,mshairi,skáld,poeta,ақын,shoir,პოეტი,բանաստեղծ,कवि,கவிஞர்,కవి,കവി,ಕವಿ,कवी,કવિ,ਕਵੀ,කවියා,паэт
+world.professions,professor,أستاذ جامعي,professor,profesa,prófessor,,профессор,professor,პროფესორი,պրոֆեսոր,प्राध्यापक,பேராசிரியர்,ప్రొఫెసర్,പ്രൊഫസർ,ಪ್ರಾಧ್ಯಾಪಕ,प्राध्यापक,પ્રોફેસર,ਪ੍ਰੋਫੈਸਰ,මහාචාර්ය,прафесар
+world.professions,secretary,سكرتير,katib,katibu,ritari,idazkaria,хатшы,kotib,მდივანი,քարտուղար,सचिव,செயலாளர்,కార్యదర్శి,സെക്രട്ടറി,ಕಾರ್ಯದರ್ಶಿ,सचिव,સચિવ,ਸਕੱਤਰ,ලේකම්,сакратар
+world.professions,surgeon,جراح,cərrah,,skurðlæknir,zirujaua,хирург,jarroh,ქირურგი,վիրաբույժ,,,శస్త్రచికిత్సకుడు,ശസ്ത്രക്രിയാവിദഗ്ധൻ,ಶಸ್ತ್ರಚಿಕಿತ್ಸಕ,शल्यचिकित्सक,શલ્યચિકિત્સક,ਸਰਜਨ,,хірург
+world.jobs_sports,captain,قائد الفريق,kapitan,nahodha,skipstjóri,kapitaina,капитан,kapitan,კაპიტანი,նավապետ,कप्तान,கேப்டன்,కెప్టెన్,ക്യാപ്റ്റൻ,ಕ್ಯಾಪ್ಟನ್,कर्णधार,કેપ્ટન,ਕਪਤਾਨ,කැප්ටන්,капітан
+world.jobs_sports,photographer,مصور,fotoqraf,,ljósmyndari,argazkilaria,фотограф,fotograf,ფოტოგრაფი,լուսանկարիչ,फोटोग्राफर,,ఫోటోగ్రాఫర్,ഫോട്ടോഗ്രാഫർ,ಛಾಯಾಗ್ರಾಹಕ,छायाचित्रकार,ફોટોગ્રાફર,ਫੋਟੋਗ੍ਰਾਫਰ,,фатограф
+world.buildings_places,cinema,سينما,kinoteatr,sinema,kvikmyndahús,zinema,кинотеатр,kinoteatr,კინოთეატრი,կինոթատրոն,सिनेमा,திரையரங்கம்,,,ಚಿತ್ರಮಂದಿರ,चित्रपटगृह,સિનેમા,ਸਿਨੇਮਾ,,кінатэатр
+world.buildings_places,palace,قصر,saray,ikulu,höll,jauregia,сарай,saroy,სასახლე,պալատ,दरबार,அரண்மனை,రాజభవనం,കൊട്ടാരം,ಅರಮನೆ,राजवाडा,મહેલ,ਮਹਿਲ,,палац
+world.buildings_places,skyscraper,ناطحة سحاب,göydələn,,skýjakljúfur,,,,ცათამბჯენი,երկնաքեր,,,ఆకాశహర్మ్యం,അംബരചുംബി,ಗಗನಚುಂಬಿ,,,,,хмарачос
+world.buildings_places,zoo,حديقة حيوان,zooparkı,,dýragarður,zoologikoa,,,ზოოპარკი,,चिडियाखाना,,జంతుప్రదర్శనశాల,മൃഗശാല,ಮೃಗಾಲಯ,प्राणिसंग्रहालय,પ્રાણીસંગ્રહાલય,ਚਿੜੀਆਘਰ,සත්වෝද්‍යානය,заапарк
