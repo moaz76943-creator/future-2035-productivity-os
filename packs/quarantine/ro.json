@@ -79,6 +79,18 @@
   "word": "ardei gras verde dulce legumă"
  },
  "life.shopping.credit_card": "card de credit",
+ "phrases.hotel.i_would_like_to_check_in": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "Aș dori să fac check-in"
+ },
+ "phrases.reply.as_a_result": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "Ca rezultat"
+ },
+ "phrases.sights.is_photography_allowed_here": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "Se poate fotografia aici"
+ },
  "study.calendar.eid": "Eid",
  "study.calendar.ramadan": "Ramadan",
  "study.computing.delete": {
@@ -234,6 +246,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "bucată parfumată săpun baie"
  },
+ "v_ro_01842": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "chiuvetă ceramică mâini nou"
+ },
  "v_ro_01843": {
   "reason": "spot-check: reviewer flagged it",
   "word": "robinet apă rece nou"
@@ -281,6 +297,10 @@
  "v_ro_01924": {
   "reason": "spot-check: reviewer flagged it",
   "word": "spice aurii grâu nou"
+ },
+ "v_ro_01935": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "căciulă tricotată caldă nou"
  },
  "v_ro_01945": {
   "reason": "spot-check: reviewer flagged it",
@@ -3278,6 +3298,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "mister mic pământ"
  },
+ "v_ro_03705": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "cireașă închisă dulce nou"
+ },
  "v_ro_03706": {
   "reason": "spot-check: reviewer flagged it",
   "word": "rodie roșie coaptă nou"
@@ -3378,6 +3402,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "cerb agil pădure natură"
  },
+ "v_ro_03880": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "port mare maritim coastă"
+ },
  "v_ro_03899": {
   "reason": "spot-check: reviewer flagged it",
   "word": "programator experimentat software birou"
@@ -3425,6 +3453,10 @@
  "v_ro_03953": {
   "reason": "spot-check: reviewer flagged it",
   "word": "față pernă bumbac pernă nou"
+ },
+ "v_ro_03970": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "podea lemn caldă acasă"
  },
  "v_ro_03977": {
   "reason": "spot-check: reviewer flagged it",
@@ -6018,6 +6050,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "mugure întreg cuișoare"
  },
+ "v_ro_05203": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "boabe hrănitoare orz"
+ },
  "v_ro_05210": {
   "reason": "spot-check: reviewer flagged it",
   "word": "trening elastic antrenament"
@@ -6114,6 +6150,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "ceapă verde proaspătă nou"
  },
+ "v_ro_05455": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "ulei măsline extravirgin nou"
+ },
  "v_ro_05456": {
   "reason": "spot-check: reviewer flagged it",
   "word": "mâncare foarte gustoasă nou"
@@ -6145,6 +6185,10 @@
  "v_ro_05500": {
   "reason": "spot-check: reviewer flagged it",
   "word": "coleg foarte cooperant nou"
+ },
+ "v_ro_05502": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "decizie foarte curajoasă nou"
  },
  "v_ro_05510": {
   "reason": "spot-check: reviewer flagged it",
@@ -7154,6 +7198,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "mojar piatră cu pistil nou nou"
  },
+ "v_ro_06174": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "cântar electronic bucătărie acasă nou"
+ },
  "v_ro_06176": {
   "reason": "repeated word (degenerate text)",
   "word": "pilă subțire pentru unghii nou nou"
@@ -8038,6 +8086,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "usturoi tânăr aromat recoltă"
  },
+ "v_ro_06503": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "mugure întreg cuișoare mirodenie"
+ },
  "v_ro_06514": {
   "reason": "spot-check: reviewer flagged it",
   "word": "palton impermeabil ploaie îmbrăcăminte"
@@ -8445,6 +8497,10 @@
  "v_ro_06782": {
   "reason": "not in Latn script",
   "word": "телина"
+ },
+ "v_ro_06815": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "termina"
  },
  "world.buildings_places.bank": "bancă",
  "world.buildings_places.mosque": "moschee",
