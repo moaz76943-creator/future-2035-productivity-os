@@ -3793,6 +3793,11 @@
    "en": "linen press",
    "note": "tall cupboard for storing folded household linens"
   },
+  "lowboy": {
+   "emoji": "🗄️",
+   "en": "lowboy",
+   "note": "a low chest of drawers on legs, often used as a side table"
+  },
   "magazine_rack": {
    "emoji": "📰",
    "en": "magazine rack",
@@ -3918,6 +3923,11 @@
    "en": "sofa set",
    "note": ""
   },
+  "step_stool": {
+   "emoji": "🪜",
+   "en": "step stool",
+   "note": "a small, sturdy stool with steps used to reach high shelves"
+  },
   "stool": {
    "ar": "مقعد بلا ظهر",
    "emoji": "",
@@ -3935,6 +3945,11 @@
    "emoji": "",
    "en": "swing chair",
    "note": ""
+  },
+  "swivel_chair": {
+   "emoji": "🪑",
+   "en": "swivel chair",
+   "note": "a chair with a seat that rotates on a central base"
   },
   "table": {
    "ar": "طاولة",
@@ -4580,6 +4595,11 @@
    "en": "archway",
    "note": "a curved structure spanning an opening or passage"
   },
+  "atrium": {
+   "emoji": "🏛️",
+   "en": "atrium",
+   "note": "central open-air or skylit courtyard inside a building"
+  },
   "attic": {
    "ar": "علية",
    "emoji": "",
@@ -4646,6 +4666,11 @@
    "en": "ceiling",
    "note": ""
   },
+  "cellar": {
+   "emoji": "",
+   "en": "cellar",
+   "note": "underground room used for storage"
+  },
   "children_s_room": {
    "ar": "غرفة أطفال",
    "emoji": "",
@@ -4657,6 +4682,16 @@
    "emoji": "",
    "en": "chimney",
    "note": ""
+  },
+  "cloakroom": {
+   "emoji": "🧥",
+   "en": "cloakroom",
+   "note": "small room near an entrance for coats"
+  },
+  "conservatory": {
+   "emoji": "🌿",
+   "en": "conservatory",
+   "note": "glass-walled room for growing plants"
   },
   "corridor": {
    "ar": "ممر",
@@ -4679,6 +4714,11 @@
    "emoji": "",
    "en": "crawl space",
    "note": "a narrow space beneath a floor for pipes and wiring"
+  },
+  "den": {
+   "emoji": "🛋️",
+   "en": "den",
+   "note": "cozy private room for reading or relaxing"
   },
   "dining_room": {
    "ar": "غرفة طعام",
@@ -4827,6 +4867,11 @@
    "en": "loft",
    "note": "a large open space directly under a roof"
   },
+  "loggia": {
+   "emoji": "🏛️",
+   "en": "loggia",
+   "note": "roofed gallery or corridor open on one side"
+  },
   "mantelpiece": {
    "emoji": "",
    "en": "mantelpiece",
@@ -4863,6 +4908,11 @@
    "emoji": "",
    "en": "pantry",
    "note": ""
+  },
+  "parlor": {
+   "emoji": "🛋️",
+   "en": "parlor",
+   "note": "formal sitting room for receiving guests"
   },
   "partition": {
    "emoji": "",

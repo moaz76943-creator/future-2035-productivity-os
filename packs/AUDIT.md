@@ -73,7 +73,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | my | 1073 | 1 | 3 | pron: written pronunciation is not allowed |
 | th | 7039 | 0 | 103 | home.appliances.th_0049_a1: duplicate of home.appliances.television |
 | ti | 784 | 1 | 3 | pron: written pronunciation is not allowed |
-| en | 7450 | 1 | 2 | home.appliances.three_d_printer: digits |
+| en | 7460 | 1 | 2 | home.appliances.three_d_printer: digits |
 | eo | 732 | 1 | 2 | pron: written pronunciation is not allowed |
 | ja | 6046 | 0 | 40 | home.appliances.ja_0050: duplicate of home.appliances.fan |
 | af | 4930 | 0 | 20 | advanced_topics.society_and_tech.af_1: longer than 48 characters |
@@ -116,7 +116,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | mk | 4947 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | nb | 4519 | 0 | 4 | home.appliances.oven: duplicate of home.appliances.heater |
 | nl | 6448 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
-| pt | 5858 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
+| pt | 5985 | 0 | 4 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | da | 4857 | 0 | 2 | home.bedroom.quilt: duplicate of home.bedroom.duvet |
 | kn | 3321 | 0 | 2 | life.family_traits.polite: duplicate of life.family_traits.humble |
 | ne | 3333 | 0 | 2 | study.polite_phrases.could_you_help_me: punctuation at the edge |

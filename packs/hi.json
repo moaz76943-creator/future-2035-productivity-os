@@ -257,6 +257,7 @@
   "home.kitchen.grater": "مبشرة",
   "home.kitchen.hi_0010_a1": "مطبخ",
   "home.kitchen.hi_0011_a1": "كوب",
+  "home.kitchen.hi_0017_a1": "قدر",
   "home.kitchen.hi_0073_a2": "لوح تقطيع",
   "home.kitchen.hi_0074_a2": "مقلاة",
   "home.kitchen.hi_0075_a2": "عيدان طعام",
@@ -362,6 +363,17 @@
   "life.body_health.hi_0227_a1": "فم",
   "life.body_health.hi_0230_a1": "قلب",
   "life.body_health.hi_0284_a2": "سن",
+  "life.body_health.hi_0290_a2": "زكام",
+  "life.body_health.hi_0343_b1": "جهاز المناعة",
+  "life.body_health.hi_0344_b1": "فحص طبي",
+  "life.body_health.hi_0345_b1": "وصفة طبية",
+  "life.body_health.hi_0346_b1": "إسعافات أولية",
+  "life.body_health.hi_0347_b1": "نفس عميق",
+  "life.body_health.hi_0348_b1": "ممارسة الرياضة",
+  "life.body_health.hi_0349_b1": "راحة جيدة",
+  "life.body_health.hi_0350_b1": "شفاء عاجل",
+  "life.body_health.hi_0351_b1": "النوم مبكرا",
+  "life.body_health.hi_0352_b1": "اشرب الماء",
   "life.body_health.immunity": "مناعة",
   "life.body_health.knee": "ركبة",
   "life.body_health.leg": "ساق",
@@ -385,12 +397,32 @@
   "life.clothing.glasses": "نظارات",
   "life.clothing.gloves": "قفازات",
   "life.clothing.hat": "قبعة",
+  "life.clothing.hi_0213_a1": "ملابس",
+  "life.clothing.hi_0214_a1": "قميص",
+  "life.clothing.hi_0218_a1": "حذاء",
+  "life.clothing.hi_0219_a1": "جورب",
+  "life.clothing.hi_0221_a1": "وشاح",
+  "life.clothing.hi_0274_a2": "قميص قطني",
+  "life.clothing.hi_0275_a2": "جينز",
+  "life.clothing.hi_0276_a2": "ملابس رياضية",
+  "life.clothing.hi_0277_a2": "حذاء رياضي",
+  "life.clothing.hi_0278_a2": "معطف مطر",
+  "life.clothing.hi_0333_b1": "مقاس الملابس",
+  "life.clothing.hi_0334_b1": "قماش قطني",
+  "life.clothing.hi_0336_b1": "معطف شتوي",
+  "life.clothing.hi_0337_b1": "مريح",
+  "life.clothing.hi_0338_b1": "دافئ",
+  "life.clothing.hi_0339_b1": "قياس الملابس",
+  "life.clothing.hi_0340_b1": "طي الملابس",
+  "life.clothing.hi_0341_b1": "مقاس أكبر",
+  "life.clothing.hi_0342_b1": "ارتد معطفا دافئا",
   "life.clothing.jacket": "سترة",
   "life.clothing.pajamas": "ملابس نوم",
   "life.clothing.pants": "بنطال",
   "life.clothing.pocket": "جيب",
   "life.clothing.sandals": "صندل",
   "life.clothing.scarf": "وشاح",
+  "life.clothing.school_uniform": "زي مدرسي",
   "life.clothing.shirt": "قميص",
   "life.clothing.shoes": "حذاء",
   "life.clothing.skirt": "تنورة",
@@ -398,11 +430,14 @@
   "life.clothing.slippers": "خف منزلي",
   "life.clothing.sneakers": "حذاء رياضي",
   "life.clothing.sock": "جورب",
+  "life.clothing.sports_shoes": "أحذية رياضية",
   "life.clothing.suit": "بدلة رسمية",
   "life.clothing.sweater": "كنزة صوفية",
   "life.clothing.tie": "ربطة عنق",
   "life.clothing.umbrella": "مظلة مطر",
   "life.clothing.zipper": "سحاب",
+  "life.cooking_methods.marinate": "تتبيل",
+  "life.dairy_bakery.cupcake": "كب كيك",
   "life.family_traits.active": "نشيط",
   "life.family_traits.aunt": "عمة أو خالة",
   "life.family_traits.brave": "شجاع",
@@ -423,6 +458,25 @@
   "life.family_traits.grateful": "ممتن",
   "life.family_traits.happy": "سعيد",
   "life.family_traits.helpful": "متعاون",
+  "life.family_traits.hi_0235_a1": "أخ أكبر",
+  "life.family_traits.hi_0236_a1": "أخ أصغر",
+  "life.family_traits.hi_0237_a1": "أخت كبرى",
+  "life.family_traits.hi_0238_a1": "أخت صغرى",
+  "life.family_traits.hi_0242_a1": "صديق",
+  "life.family_traits.hi_0293_a2": "ابن",
+  "life.family_traits.hi_0294_a2": "ابنة",
+  "life.family_traits.hi_0296_a2": "خالة",
+  "life.family_traits.hi_0297_a2": "جار",
+  "life.family_traits.hi_0301_a2": "مجتهد",
+  "life.family_traits.hi_0353_b1": "مودة عائلية",
+  "life.family_traits.hi_0354_b1": "احترام متبادل",
+  "life.family_traits.hi_0355_b1": "تعاون",
+  "life.family_traits.hi_0356_b1": "مهذب",
+  "life.family_traits.hi_0358_b1": "متفائل",
+  "life.family_traits.hi_0359_b1": "مساعدة الوالدين",
+  "life.family_traits.hi_0360_b1": "احترام الكبار",
+  "life.family_traits.hi_0361_b1": "وقت العائلة",
+  "life.family_traits.hi_0362_b1": "نساعد بعضنا",
   "life.family_traits.honest": "صادق",
   "life.family_traits.kind": "لطيف",
   "life.family_traits.mother": "أم",
@@ -430,11 +484,13 @@
   "life.family_traits.patient": "صبور",
   "life.family_traits.polite": "مهذب",
   "life.family_traits.responsible": "مسؤول",
+  "life.family_traits.selfless": "إيثار",
   "life.family_traits.sister": "أخت",
   "life.family_traits.smart": "ذكي",
   "life.family_traits.son": "ابن",
   "life.family_traits.strong": "قوي",
   "life.family_traits.uncle": "عم أو خال",
+  "life.feelings.listless": "خامل",
   "life.food_drink.beef": "لحم بقر",
   "life.food_drink.biscuit": "بسكويت",
   "life.food_drink.bread": "خبز",
@@ -449,6 +505,24 @@
   "life.food_drink.dough": "عجينة",
   "life.food_drink.egg": "بيضة",
   "life.food_drink.fish": "سمك",
+  "life.food_drink.hi_0196_a1": "عصير",
+  "life.food_drink.hi_0198_a1": "أرز مطبوخ",
+  "life.food_drink.hi_0199_a1": "شعيرية",
+  "life.food_drink.hi_0201_a1": "لحم دجاج",
+  "life.food_drink.hi_0257_a2": "لحم بقر",
+  "life.food_drink.hi_0258_a2": "لحم ضأن",
+  "life.food_drink.hi_0260_a2": "سلطة خضار",
+  "life.food_drink.hi_0262_a2": "عشاء",
+  "life.food_drink.hi_0313_b1": "غداء",
+  "life.food_drink.hi_0314_b1": "وجبة خفيفة",
+  "life.food_drink.hi_0315_b1": "طعام حلال",
+  "life.food_drink.hi_0316_b1": "قائمة طعام",
+  "life.food_drink.hi_0317_b1": "لذيذ",
+  "life.food_drink.hi_0318_b1": "تغذية متوازنة",
+  "life.food_drink.hi_0319_b1": "ماء دافئ",
+  "life.food_drink.hi_0320_b1": "طلب الطعام",
+  "life.food_drink.hi_0321_b1": "أعطني ماء دافئا",
+  "life.food_drink.hi_0322_b1": "فطور صحي",
   "life.food_drink.honey": "عسل",
   "life.food_drink.ice_cream": "مثلجات",
   "life.food_drink.jam": "مربى",
@@ -464,6 +538,13 @@
   "life.food_drink.tea": "شاي",
   "life.food_drink.water": "ماء",
   "life.food_drink.yogurt": "زبادي",
+  "life.kids_play.doll": "دمية",
+  "life.kids_play.paper_plane": "طائرة ورقية",
+  "life.kids_play.puppet": "دمية متحركة",
+  "life.meat_fish.halal_meat": "لحم حلال",
+  "life.medical.syringe": "حقنة",
+  "life.personal_care.moisturizer": "مرطب",
+  "life.personality.gentle": "لطيف",
   "life.produce.apple": "تفاحة",
   "life.produce.apricot": "مشمش",
   "life.produce.banana": "موزة",
@@ -480,6 +561,7 @@
   "life.produce.fig": "تين",
   "life.produce.garlic": "ثوم",
   "life.produce.grapes": "عنب",
+  "life.produce.hi_0244_a2": "خوخ",
   "life.produce.lemon": "ليمون",
   "life.produce.lettuce": "خس",
   "life.produce.mango": "مانجو",
@@ -1388,6 +1470,10 @@
    "ar": "كوب",
    "en": "cup"
   },
+  "home.kitchen.hi_0017_a1": {
+   "ar": "قدر",
+   "en": "cooking pot"
+  },
   "home.kitchen.hi_0073_a2": {
    "ar": "لوح تقطيع",
    "en": "cutting board"
@@ -1543,6 +1629,330 @@
   "life.body_health.hi_0284_a2": {
    "ar": "سن",
    "en": "tooth"
+  },
+  "life.body_health.hi_0290_a2": {
+   "ar": "زكام",
+   "en": "cold"
+  },
+  "life.body_health.hi_0343_b1": {
+   "ar": "جهاز المناعة",
+   "en": "immune system"
+  },
+  "life.body_health.hi_0344_b1": {
+   "ar": "فحص طبي",
+   "en": "health checkup"
+  },
+  "life.body_health.hi_0345_b1": {
+   "ar": "وصفة طبية",
+   "en": "prescription"
+  },
+  "life.body_health.hi_0346_b1": {
+   "ar": "إسعافات أولية",
+   "en": "first aid"
+  },
+  "life.body_health.hi_0347_b1": {
+   "ar": "نفس عميق",
+   "en": "deep breath"
+  },
+  "life.body_health.hi_0348_b1": {
+   "ar": "ممارسة الرياضة",
+   "en": "exercise"
+  },
+  "life.body_health.hi_0349_b1": {
+   "ar": "راحة جيدة",
+   "en": "rest well"
+  },
+  "life.body_health.hi_0350_b1": {
+   "ar": "شفاء عاجل",
+   "en": "get well soon"
+  },
+  "life.body_health.hi_0351_b1": {
+   "ar": "النوم مبكرا",
+   "en": "sleep early"
+  },
+  "life.body_health.hi_0352_b1": {
+   "ar": "اشرب الماء",
+   "en": "drink water"
+  },
+  "life.clothing.hi_0213_a1": {
+   "ar": "ملابس",
+   "en": "clothes"
+  },
+  "life.clothing.hi_0214_a1": {
+   "ar": "قميص",
+   "en": "shirt"
+  },
+  "life.clothing.hi_0218_a1": {
+   "ar": "حذاء",
+   "en": "shoe"
+  },
+  "life.clothing.hi_0219_a1": {
+   "ar": "جورب",
+   "en": "sock"
+  },
+  "life.clothing.hi_0221_a1": {
+   "ar": "وشاح",
+   "en": "scarf"
+  },
+  "life.clothing.hi_0274_a2": {
+   "ar": "قميص قطني",
+   "en": "t shirt"
+  },
+  "life.clothing.hi_0275_a2": {
+   "ar": "جينز",
+   "en": "jeans"
+  },
+  "life.clothing.hi_0276_a2": {
+   "ar": "ملابس رياضية",
+   "en": "sportswear"
+  },
+  "life.clothing.hi_0277_a2": {
+   "ar": "حذاء رياضي",
+   "en": "sports shoe"
+  },
+  "life.clothing.hi_0278_a2": {
+   "ar": "معطف مطر",
+   "en": "raincoat"
+  },
+  "life.clothing.hi_0333_b1": {
+   "ar": "مقاس الملابس",
+   "en": "clothing size"
+  },
+  "life.clothing.hi_0334_b1": {
+   "ar": "قماش قطني",
+   "en": "cotton fabric"
+  },
+  "life.clothing.hi_0336_b1": {
+   "ar": "معطف شتوي",
+   "en": "winter coat"
+  },
+  "life.clothing.hi_0337_b1": {
+   "ar": "مريح",
+   "en": "comfortable"
+  },
+  "life.clothing.hi_0338_b1": {
+   "ar": "دافئ",
+   "en": "warm"
+  },
+  "life.clothing.hi_0339_b1": {
+   "ar": "قياس الملابس",
+   "en": "try on clothes"
+  },
+  "life.clothing.hi_0340_b1": {
+   "ar": "طي الملابس",
+   "en": "fold clothes"
+  },
+  "life.clothing.hi_0341_b1": {
+   "ar": "مقاس أكبر",
+   "en": "bigger size"
+  },
+  "life.clothing.hi_0342_b1": {
+   "ar": "ارتد معطفا دافئا",
+   "en": "wear warm coat"
+  },
+  "life.clothing.school_uniform": {
+   "ar": "زي مدرسي",
+   "en": "school uniform"
+  },
+  "life.clothing.sports_shoes": {
+   "ar": "أحذية رياضية",
+   "en": "sports shoes"
+  },
+  "life.cooking_methods.marinate": {
+   "ar": "تتبيل",
+   "en": "marinate"
+  },
+  "life.dairy_bakery.cupcake": {
+   "ar": "كب كيك",
+   "en": "cupcake"
+  },
+  "life.family_traits.hi_0235_a1": {
+   "ar": "أخ أكبر",
+   "en": "older brother"
+  },
+  "life.family_traits.hi_0236_a1": {
+   "ar": "أخ أصغر",
+   "en": "younger brother"
+  },
+  "life.family_traits.hi_0237_a1": {
+   "ar": "أخت كبرى",
+   "en": "older sister"
+  },
+  "life.family_traits.hi_0238_a1": {
+   "ar": "أخت صغرى",
+   "en": "younger sister"
+  },
+  "life.family_traits.hi_0242_a1": {
+   "ar": "صديق",
+   "en": "friend"
+  },
+  "life.family_traits.hi_0293_a2": {
+   "ar": "ابن",
+   "en": "son"
+  },
+  "life.family_traits.hi_0294_a2": {
+   "ar": "ابنة",
+   "en": "daughter"
+  },
+  "life.family_traits.hi_0296_a2": {
+   "ar": "خالة",
+   "en": "maternal aunt"
+  },
+  "life.family_traits.hi_0297_a2": {
+   "ar": "جار",
+   "en": "neighbor"
+  },
+  "life.family_traits.hi_0301_a2": {
+   "ar": "مجتهد",
+   "en": "hardworking"
+  },
+  "life.family_traits.hi_0353_b1": {
+   "ar": "مودة عائلية",
+   "en": "family affection"
+  },
+  "life.family_traits.hi_0354_b1": {
+   "ar": "احترام متبادل",
+   "en": "mutual respect"
+  },
+  "life.family_traits.hi_0355_b1": {
+   "ar": "تعاون",
+   "en": "cooperation"
+  },
+  "life.family_traits.hi_0356_b1": {
+   "ar": "مهذب",
+   "en": "polite"
+  },
+  "life.family_traits.hi_0358_b1": {
+   "ar": "متفائل",
+   "en": "optimistic"
+  },
+  "life.family_traits.hi_0359_b1": {
+   "ar": "مساعدة الوالدين",
+   "en": "help parents"
+  },
+  "life.family_traits.hi_0360_b1": {
+   "ar": "احترام الكبار",
+   "en": "respect elders"
+  },
+  "life.family_traits.hi_0361_b1": {
+   "ar": "وقت العائلة",
+   "en": "family time"
+  },
+  "life.family_traits.hi_0362_b1": {
+   "ar": "نساعد بعضنا",
+   "en": "help each other"
+  },
+  "life.family_traits.selfless": {
+   "ar": "إيثار",
+   "en": "selfless"
+  },
+  "life.feelings.listless": {
+   "ar": "خامل",
+   "en": "listless"
+  },
+  "life.food_drink.hi_0196_a1": {
+   "ar": "عصير",
+   "en": "juice"
+  },
+  "life.food_drink.hi_0198_a1": {
+   "ar": "أرز مطبوخ",
+   "en": "cooked rice"
+  },
+  "life.food_drink.hi_0199_a1": {
+   "ar": "شعيرية",
+   "en": "vermicelli"
+  },
+  "life.food_drink.hi_0201_a1": {
+   "ar": "لحم دجاج",
+   "en": "chicken meat"
+  },
+  "life.food_drink.hi_0257_a2": {
+   "ar": "لحم بقر",
+   "en": "beef"
+  },
+  "life.food_drink.hi_0258_a2": {
+   "ar": "لحم ضأن",
+   "en": "lamb"
+  },
+  "life.food_drink.hi_0260_a2": {
+   "ar": "سلطة خضار",
+   "en": "vegetable salad"
+  },
+  "life.food_drink.hi_0262_a2": {
+   "ar": "عشاء",
+   "en": "dinner"
+  },
+  "life.food_drink.hi_0313_b1": {
+   "ar": "غداء",
+   "en": "lunch"
+  },
+  "life.food_drink.hi_0314_b1": {
+   "ar": "وجبة خفيفة",
+   "en": "snack"
+  },
+  "life.food_drink.hi_0315_b1": {
+   "ar": "طعام حلال",
+   "en": "halal food"
+  },
+  "life.food_drink.hi_0316_b1": {
+   "ar": "قائمة طعام",
+   "en": "menu"
+  },
+  "life.food_drink.hi_0317_b1": {
+   "ar": "لذيذ",
+   "en": "delicious"
+  },
+  "life.food_drink.hi_0318_b1": {
+   "ar": "تغذية متوازنة",
+   "en": "balanced nutrition"
+  },
+  "life.food_drink.hi_0319_b1": {
+   "ar": "ماء دافئ",
+   "en": "warm water"
+  },
+  "life.food_drink.hi_0320_b1": {
+   "ar": "طلب الطعام",
+   "en": "order food"
+  },
+  "life.food_drink.hi_0321_b1": {
+   "ar": "أعطني ماء دافئا",
+   "en": "give warm water"
+  },
+  "life.food_drink.hi_0322_b1": {
+   "ar": "فطور صحي",
+   "en": "healthy breakfast"
+  },
+  "life.kids_play.doll": {
+   "ar": "دمية",
+   "en": "doll"
+  },
+  "life.kids_play.paper_plane": {
+   "ar": "طائرة ورقية",
+   "en": "paper plane"
+  },
+  "life.kids_play.puppet": {
+   "ar": "دمية متحركة",
+   "en": "puppet"
+  },
+  "life.meat_fish.halal_meat": {
+   "ar": "لحم حلال",
+   "en": "halal meat"
+  },
+  "life.medical.syringe": {
+   "ar": "حقنة",
+   "en": "syringe"
+  },
+  "life.personal_care.moisturizer": {
+   "ar": "مرطب",
+   "en": "moisturizer"
+  },
+  "life.personality.gentle": {
+   "ar": "لطيف",
+   "en": "gentle"
+  },
+  "life.produce.hi_0244_a2": {
+   "ar": "خوخ",
+   "en": "peach"
   }
  },
  "items": {

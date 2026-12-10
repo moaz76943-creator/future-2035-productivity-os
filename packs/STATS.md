@@ -1,16 +1,16 @@
 # Word packs status
 
-Updated 2026-12-10 18:31 UTC (written by the pack agent).
+Updated 2026-12-10 18:46 UTC (written by the pack agent).
 
-- shared concepts (English): **7598**
+- shared concepts (English): **7608**
 - languages: **127**
-- words in all packs: **422838**
+- words in all packs: **423008**
 
 | language | words | on shared concepts | list words | list words with a bridge (gloss or Arabic) | spot-check error rate |
 |---|---:|---:|---:|---:|---:|
 | ru | 10421 | 5432 | 4989 | 796 | 26.9% of 720 |
 | el | 10084 | 4876 | 5208 | 407 | - |
-| pl | 9992 | 5360 | 4632 | 429 | 24.2% of 120 |
+| pl | 9992 | 5360 | 4632 | 636 | 24.2% of 120 |
 | sv | 9788 | 4917 | 4871 | 366 | - |
 | ro | 9513 | 4764 | 4749 | 1095 | 33.6% of 1200 |
 | bg | 8416 | 4753 | 3663 | 1691 | 30.4% of 1200 |
@@ -18,9 +18,9 @@ Updated 2026-12-10 18:31 UTC (written by the pack agent).
 | cs | 7722 | 5355 | 2367 | 500 | 8.3% of 240 |
 | it | 7711 | 6108 | 1603 | 91 | - |
 | ur | 7591 | 5623 | 1968 | 343 | - |
-| en | 7450 | 7450 | 0 | 0 | - |
+| en | 7460 | 7460 | 0 | 0 | - |
 | tr | 7359 | 5422 | 1937 | 573 | - |
-| hi | 7318 | 6738 | 580 | 173 | - |
+| hi | 7318 | 6738 | 580 | 255 | - |
 | es | 7163 | 6260 | 903 | 0 | - |
 | th | 7039 | 5769 | 1270 | 0 | - |
 | bn | 7026 | 5614 | 1412 | 0 | - |
@@ -32,8 +32,8 @@ Updated 2026-12-10 18:31 UTC (written by the pack agent).
 | zh | 6333 | 5957 | 376 | 0 | - |
 | ar | 6193 | 6147 | 46 | 0 | - |
 | ja | 6046 | 5638 | 408 | 199 | - |
-| zh_Hant | 5944 | 5934 | 10 | 0 | - |
-| pt | 5858 | 5382 | 476 | 0 | - |
+| pt | 5985 | 5505 | 480 | 0 | - |
+| zh_Hant | 5977 | 5964 | 13 | 0 | - |
 | sr | 5763 | 5747 | 16 | 0 | - |
 | ms | 5685 | 5671 | 14 | 0 | - |
 | id | 5641 | 5242 | 399 | 14 | - |
