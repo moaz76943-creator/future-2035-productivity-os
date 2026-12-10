@@ -89,6 +89,9 @@ def build(rows_files, langs, branch, root=REPO, held=None, verify_words=False, t
                     continue            # the Arabic pivot is required for a shared concept
                 row = {'branch': parts[2 + len(langs)].strip() if len(parts) > 2 + len(langs) and parts[2 + len(langs)].strip() else branch, 'en': en, 'ar': cells['ar']}
                 for lg in langs:
+                    if cells[lg] and db is not None and db.execute('select 1 from words where lang=? and en=? limit 1', (lg, en)).fetchone():
+                        cells[lg] = ''      # this language already has the concept: add only, never replace
+                        rej[(lg, 'concept already in the language')] += 1
                     why = word_ok(cells[lg], lg, root) if cells[lg] else 'empty'
                     if not why and topic_clash(db, lg, row['branch'], cells[lg], en, taken):
                         why = 'same word as another concept in the topic'
