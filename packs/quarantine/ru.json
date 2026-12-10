@@ -1,4 +1,8 @@
 {
+ "home.appliances.ru_2452_a2": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "соковыжималка свежих фруктов"
+ },
  "home.bedding_laundry.prayer_mat": "молитвенный коврик",
  "home.colors.charcoal": {
   "reason": "spot-check: reviewer flagged it",
@@ -31,11 +35,19 @@
  },
  "life.feelings.apathetic": "апатичный",
  "life.feelings.indifferent": "равнодушный",
+ "life.food_drink.ru_0263": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "оливки"
+ },
  "life.food_drink.ru_6003_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "мягкий нежный сыр продукт"
  },
  "life.meat_fish.halal_meat": "халяльное мясо",
+ "life.personality.patient": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "терпеливый"
+ },
  "life.produce.ru_6852_a1": {
   "reason": "spot-check: reviewer flagged it",
   "word": "красное сладкое яблоко фрукт"
@@ -70,6 +82,10 @@
   "word": "синяя шариковая ручка письмо"
  },
  "study.verbs_daily.pray": "молиться",
+ "v_ru_01577": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "спелая гроздь винограда"
+ },
  "v_ru_01632": {
   "reason": "spot-check: reviewer flagged it",
   "word": "нижняя стопа ноги"
@@ -126,6 +142,10 @@
  "v_ru_01877": {
   "reason": "spot-check: reviewer flagged it",
   "word": "удобная швабра пола"
+ },
+ "v_ru_01926": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "тёплая вязаная шапка новый"
  },
  "v_ru_01931": {
   "reason": "repeated word (degenerate text)",
@@ -375,6 +395,10 @@
  "v_ru_02256": {
   "reason": "repeated word (degenerate text)",
   "word": "иллюстрированный школьный учебник новый новый"
+ },
+ "v_ru_02262": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "школьный рюкзак спине"
  },
  "v_ru_02272": {
   "reason": "repeated word (degenerate text)",
@@ -1702,6 +1726,10 @@
   "reason": "repeated word (degenerate text)",
   "word": "сегодняшний новый урок новый новый новый"
  },
+ "v_ru_02891": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "беспроводная клавиатура офис новый"
+ },
  "v_ru_02892": {
   "reason": "repeated word (degenerate text)",
   "word": "беспроводная компьютерная мышь новый новый новый"
@@ -2774,6 +2802,10 @@
  "v_ru_03282": {
   "reason": "repeated word (degenerate text)",
   "word": "мощный домашний пылесос новый новый новый новый новый новый"
+ },
+ "v_ru_03283": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "зелёный сад рядом дом"
  },
  "v_ru_03284": {
   "reason": "repeated word (degenerate text)",
@@ -4095,6 +4127,10 @@
  "v_ru_04578": {
   "reason": "spot-check: reviewer flagged it",
   "word": "большая морская черепаха море новый"
+ },
+ "v_ru_04588": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "удобный городской отель поездке новый"
  },
  "v_ru_04590": {
   "reason": "spot-check: reviewer flagged it",
@@ -6148,6 +6184,10 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "освежающий ополаскиватель полости"
  },
+ "v_ru_05888": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "вероятнее всего возможно"
+ },
  "v_ru_06045": {
   "reason": "spot-check: reviewer flagged it",
   "word": "тёплый сэндвич сыром"
@@ -7559,6 +7599,10 @@
  "v_ru_07064": {
   "reason": "repeated word (degenerate text)",
   "word": "настенный выключатель света комнаты новый новый"
+ },
+ "v_ru_07065": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "компактный электрический обогреватель комнаты новый"
  },
  "v_ru_07066": {
   "reason": "repeated word (degenerate text)",
