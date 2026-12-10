@@ -26,9 +26,17 @@ Languages and scripts come from lib/l10n/languages.json, never from a hand-writt
 | freq_pilot_1 | world.common_01 | 109 | 109 | 109 | NOT wired (new topic) |
 | gap_es_fr_1..4 | existing branches | 690 | 641 | 648 | live in existing topics, no wiring needed |
 
+| gap_de_it_1..2 | existing branches | 347 | de 331 | it 328 | live (merged per batch) |
+
 es/fr gap-fill is DONE for everything translatable with confidence. Left on purpose (171 es / 155 fr): money matters, religion,
 politics, long sentences (>3 words), uncertain loanwords. `freq_build.py` now also leaves a cell empty when the word already
 stands for another concept in the same topic (reason: same word as another concept in the topic).
+
+## Workflow (owner's rule, 2026-12-10): NO app build / APK CI. Each finished batch: check_all + fast_check, PR to claude-dev, squash-merge,
+then `git fetch origin claude-dev && git reset --hard origin/claude-dev && git push --force-with-lease origin <branch>`.
+de/it: translated so far the same concepts as es/fr batches 1-2 (home, body, food, hobbies, shopping, family...). Still to do for de/it:
+the concepts of es/fr batches 3-4 (school, science, verbs, countries, farm, nature, jobs, safety, shapes, space, sports, work).
+Order of languages after that: pt ru tr zh ja ko hi id vi fa pl nl uk sv, then every other language of lib/l10n/languages.json.
 
 ## Next
 1. es/fr gaps done. Next language pair: de + it (same method: plan, intersect, translate, freq_build).
