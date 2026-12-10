@@ -5,7 +5,7 @@ Usage: python3 cap_status.py [trim <lang> <excess>]
   (no argument)       list the languages still below their cap, lowest percentage first
   trim <lang> <n>     blank the last n cells of <lang> in the newest batch CSVs (never touches old packs): keeps a language at its cap
 Real counts come from `wordindex.py real` (origin/content-packs, last df-packs build); batches merged after that build
-are counted from packs/hand/*_gap_*.csv, *_new_*.csv and c_*.csv.
+are counted from packs/hand/*_gap_*.csv, *_new_*.csv, c_*.csv and eu_mix_*.csv.
 """
 import collections
 import csv
@@ -16,7 +16,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
-PATTERNS = ('*_gap_*.csv', '*_new_*.csv', 'c_*.csv')
+PATTERNS = ('*_gap_*.csv', '*_new_*.csv', 'c_*.csv', 'eu_mix_*.csv')
 
 
 def batch_files():
