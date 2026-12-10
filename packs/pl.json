@@ -303,6 +303,7 @@
   "home.kitchen.pl_0735_a1": "كأس ماء",
   "home.kitchen.pl_0736_a1": "ملعقة صغيرة",
   "home.kitchen.pl_0737_a1": "ملعقة كبيرة",
+  "home.kitchen.pl_0738_a1": "سكين الخبز",
   "home.kitchen.pl_0739_a1": "قدر طهي",
   "home.kitchen.pl_0740_a1": "مقلاة عميقة",
   "home.kitchen.pl_0741_a1": "فنجان قهوة",
@@ -354,19 +355,26 @@
   "home.living.pl_0768_a1": "نافذة كبيرة",
   "home.living.pl_0769_a1": "الباب الأمامي",
   "home.living.pl_0770_a1": "جدار أبيض",
+  "home.living.pl_0771_a1": "مصباح أرضي",
   "home.living.pl_0772_a1": "كرسي مريح",
+  "home.living.pl_0829_a2": "طاولة جانبية",
   "home.living.pl_0830_a2": "خزانة كتب",
+  "home.living.pl_0831_a2": "رف خشبي",
   "home.living.pl_0832_a2": "صورة على الحائط",
   "home.living.pl_0833_a2": "مزهرية زجاجية",
   "home.living.pl_0834_a2": "ساعة حائط",
   "home.living.pl_0835_a2": "سقف مرتفع",
   "home.living.pl_0836_a2": "أرضية خشبية",
   "home.living.pl_0837_a2": "أجزاء الأثاث",
+  "home.living.pl_1499_a1": "سجادة صالة كبيرة",
   "home.living.pl_1575_a2": "وسادة أريكة مزخرفة",
   "home.living.pl_1576_a2": "ستارة صالة خفيفة",
+  "home.living.pl_5816_a1": "كرسي خشبي متين",
   "home.living.pl_5820_a1": "باب أمامي آمن",
   "home.living.pl_5823_a1": "كرسي استرخاء مريح",
+  "home.living.pl_5824_a1": "سجادة صالة كبيرة",
   "home.living.pl_5892_a2": "خزانة خشبية برفوف",
+  "home.living.pl_5898_a2": "أرضية خشبية دافئة",
   "home.living.pl_5900_a2": "وسادة أريكة مزخرفة",
   "home.living.sofa": "أريكة",
   "home.living.table": "طاولة",
@@ -461,17 +469,42 @@
   "life.clothing.pl_0343": "مقاس الملابس",
   "life.clothing.pl_0344": "يرتدي الملابس",
   "life.clothing.pl_0938_a1": "قميص أنيق",
+  "life.clothing.pl_0939_a1": "بنطلون طويل",
   "life.clothing.pl_0940_a1": "حذاء جلدي",
+  "life.clothing.pl_0941_a1": "جورب قطني",
   "life.clothing.pl_0942_a1": "معطف شتوي",
   "life.clothing.pl_0943_a1": "سترة خفيفة",
   "life.clothing.pl_0944_a1": "قبعة دافئة",
   "life.clothing.pl_0945_a1": "فستان صيفي",
+  "life.clothing.pl_0946_a1": "تنورة قصيرة",
   "life.clothing.pl_0947_a1": "قميص رياضي",
   "life.clothing.pl_0948_a1": "ملابس يومية",
+  "life.clothing.pl_1001_a2": "سترة دافئة",
   "life.clothing.pl_1002_a2": "وشاح صوفي",
   "life.clothing.pl_1003_a2": "قفاز شتوي",
+  "life.clothing.pl_1004_a2": "حزام جلدي",
   "life.clothing.pl_1005_a2": "حقيبة كتف",
   "life.clothing.pl_1006_a2": "نظارات شمسية",
+  "life.clothing.pl_1007_a2": "شبشب قطني",
+  "life.clothing.pl_1009_a2": "بيجاما مريحة",
+  "life.clothing.pl_1010_a2": "ربطة عنق حريرية",
+  "life.clothing.pl_1712_a1": "سترة ناعمة دافئة",
+  "life.clothing.pl_1713_a1": "قميص خفيف",
+  "life.clothing.pl_1776_a2": "سترة صوفية سميكة",
+  "life.clothing.pl_1786_a2": "أحذية جري خفيفة",
+  "life.clothing.pl_6026_a1": "قميص أبيض رسمي",
+  "life.clothing.pl_6027_a1": "بنطلون طويل مريح",
+  "life.clothing.pl_6028_a1": "أحذية جلدية متينة",
+  "life.clothing.pl_6029_a1": "جورب قطني ناعم",
+  "life.clothing.pl_6030_a1": "معطف شتوي دافئ",
+  "life.clothing.pl_6031_a1": "سترة خفيفة",
+  "life.clothing.pl_6032_a1": "قبعة صوفية دافئة",
+  "life.clothing.pl_6033_a1": "فستان صيفي خفيف",
+  "life.clothing.pl_6034_a1": "تنورة قصيرة يومية",
+  "life.clothing.pl_6035_a1": "قميص رياضي مريح",
+  "life.clothing.pl_6036_a1": "ملابس يومية مريحة",
+  "life.clothing.pl_6037_a1": "سترة ناعمة دافئة",
+  "life.clothing.pl_6038_a1": "قميص خفيف فضفاض",
   "life.clothing.pocket": "جيب",
   "life.clothing.scarf": "وشاح",
   "life.clothing.shirt": "قميص",
@@ -505,6 +538,41 @@
   "life.family_traits.pl_0306": "مجتهد",
   "life.family_traits.pl_0308": "حفيد",
   "life.family_traits.pl_0360": "ودود",
+  "life.family_traits.pl_0960_a1": "عائلة صغيرة",
+  "life.family_traits.pl_0961_a1": "أم حنونة",
+  "life.family_traits.pl_0962_a1": "أب كريم",
+  "life.family_traits.pl_0963_a1": "أخ أكبر",
+  "life.family_traits.pl_0964_a1": "أخت صغرى",
+  "life.family_traits.pl_0965_a1": "الابن الوحيد",
+  "life.family_traits.pl_0966_a1": "ابنة صغيرة",
+  "life.family_traits.pl_0967_a1": "جد طيب",
+  "life.family_traits.pl_0968_a1": "جدة لطيفة",
+  "life.family_traits.pl_0969_a1": "طفل صغير",
+  "life.family_traits.pl_0970_a1": "صديق مقرب",
+  "life.family_traits.pl_1024_a2": "جار قريب",
+  "life.family_traits.pl_1025_a2": "سعيد جداً",
+  "life.family_traits.pl_1026_a2": "شخص لطيف",
+  "life.family_traits.pl_1027_a2": "حكيم جداً",
+  "life.family_traits.pl_1028_a2": "مجتهد جداً",
+  "life.family_traits.pl_1029_a2": "حفيد صغير",
+  "life.family_traits.pl_1030_a2": "لطيف",
+  "life.family_traits.pl_1738_a1": "عائلة كبيرة سعيدة",
+  "life.family_traits.pl_1739_a1": "صديقة وفية طيبة",
+  "life.family_traits.pl_1810_a2": "حفيدة صغيرة محبوبة",
+  "life.family_traits.pl_1811_a2": "جارة طيبة لطيفة",
+  "life.family_traits.pl_6052_a1": "عائلة صغيرة مترابطة",
+  "life.family_traits.pl_6053_a1": "أم طيبة محبة",
+  "life.family_traits.pl_6054_a1": "أب كريم حكيم",
+  "life.family_traits.pl_6055_a1": "أخ أكبر محبوب",
+  "life.family_traits.pl_6056_a1": "أخت صغرى محبوبة",
+  "life.family_traits.pl_6057_a1": "الابن الوحيد المحبوب",
+  "life.family_traits.pl_6058_a1": "ابنة صغيرة محبوبة",
+  "life.family_traits.pl_6059_a1": "جد طيب لطيف",
+  "life.family_traits.pl_6060_a1": "جدة حنونة محبوبة",
+  "life.family_traits.pl_6061_a1": "طفل صغير مرح",
+  "life.family_traits.pl_6062_a1": "صديق مقرب وفي",
+  "life.family_traits.pl_6063_a1": "عائلة كبيرة سعيدة",
+  "life.family_traits.pl_6064_a1": "صديقة وفية طيبة",
   "life.family_traits.polite": "مهذب",
   "life.family_traits.responsible": "مسؤول",
   "life.family_traits.sister": "أخت",
@@ -536,6 +604,36 @@
   "life.food_drink.pl_0324": "شوكولاتة",
   "life.food_drink.pl_0325": "زيت زيتون",
   "life.food_drink.pl_0326": "لذيذ",
+  "life.food_drink.pl_0917_a1": "خبز طازج",
+  "life.food_drink.pl_0918_a1": "حليب كامل الدسم",
+  "life.food_drink.pl_0919_a1": "جبن طري",
+  "life.food_drink.pl_0920_a1": "بيض مسلوق",
+  "life.food_drink.pl_0921_a1": "شاي دافئ",
+  "life.food_drink.pl_0922_a1": "قهوة سوداء",
+  "life.food_drink.pl_0923_a1": "لحم مشوي",
+  "life.food_drink.pl_0924_a1": "صدر دجاج",
+  "life.food_drink.pl_0925_a1": "سمك طازج",
+  "life.food_drink.pl_0981_a2": "زبدة طبيعية",
+  "life.food_drink.pl_0982_a2": "زبادي طبيعي",
+  "life.food_drink.pl_0983_a2": "عسل الأزهار",
+  "life.food_drink.pl_0984_a2": "مربى الفواكه",
+  "life.food_drink.pl_0985_a2": "زيتون أسود",
+  "life.food_drink.pl_0986_a2": "سلطة خضار",
+  "life.food_drink.pl_0987_a2": "معكرونة مطبوخة",
+  "life.food_drink.pl_0988_a2": "عصير برتقال",
+  "life.food_drink.pl_0989_a2": "إفطار الصباح",
+  "life.food_drink.pl_0990_a2": "عشاء المساء",
+  "life.food_drink.pl_1686_a1": "ماء شرب بارد",
+  "life.food_drink.pl_1687_a1": "خبز شلمون دافئ",
+  "life.food_drink.pl_1762_a2": "حليب طازج مبرد",
+  "life.food_drink.pl_1763_a2": "جبن قريش طازج",
+  "life.food_drink.pl_6000_a1": "ماء معدني نقي",
+  "life.food_drink.pl_6001_a1": "خبز قمح طازج",
+  "life.food_drink.pl_6002_a1": "حليب كامل الدسم",
+  "life.food_drink.pl_6003_a1": "جبن طري خفيف",
+  "life.food_drink.pl_6004_a1": "بيض دجاج مسلوق",
+  "life.food_drink.pl_6005_a1": "شاي ساخن معطر",
+  "life.food_drink.pl_6006_a1": "قهوة سوداء قوية",
   "life.food_drink.pl_6007_a1": "لحم مشوي طري",
   "life.food_drink.pl_6008_a1": "صدر دجاج طري",
   "life.food_drink.pl_6009_a1": "سمك بحري طازج",
@@ -678,6 +776,26 @@
   "life.spices_grains.pl_0994_a2": "بذور السمسم",
   "life.spices_grains.pl_0995_a2": "برغل ناعم",
   "life.spices_grains.pl_0996_a2": "شوفان",
+  "life.spices_grains.pl_0997_a2": "جذر الزنجبيل",
+  "life.spices_grains.pl_0998_a2": "مسحوق الكركم",
+  "life.spices_grains.pl_1000_a2": "توابل متنوعة",
+  "life.spices_grains.pl_1699_a1": "ملح بحر طبيعي",
+  "life.spices_grains.pl_1700_a1": "سكر قصب طبيعي",
+  "life.spices_grains.pl_1774_a2": "بابريكا حلوة مطحونة",
+  "life.spices_grains.pl_1775_a2": "فلفل أسود حب",
+  "life.spices_grains.pl_6013_a1": "ملح طعام ناعم",
+  "life.spices_grains.pl_6014_a1": "سكر أبيض محبب",
+  "life.spices_grains.pl_6015_a1": "أرز أبيض طويل",
+  "life.spices_grains.pl_6016_a1": "دقيق قمح ناعم",
+  "life.spices_grains.pl_6017_a1": "فلفل أسود مطحون",
+  "life.spices_grains.pl_6018_a1": "عدس أحمر مجروش",
+  "life.spices_grains.pl_6019_a1": "حمص مطبوخ",
+  "life.spices_grains.pl_6020_a1": "فاصولياء بيضاء جافة",
+  "life.spices_grains.pl_6021_a1": "سنابل قمح",
+  "life.spices_grains.pl_6022_a1": "حبوب ذرة حلوة",
+  "life.spices_grains.pl_6023_a1": "أوراق نعناع طازجة",
+  "life.spices_grains.pl_6024_a1": "ملح بحر طبيعي",
+  "life.spices_grains.pl_6025_a1": "سكر قصب طبيعي",
   "life.spices_grains.rice": "أرز",
   "life.spices_grains.salt": "ملح",
   "life.spices_grains.sesame": "سمسم",
@@ -685,6 +803,10 @@
   "life.spices_grains.thyme": "زعتر",
   "life.spices_grains.turmeric": "كركم",
   "life.spices_grains.wheat": "قمح",
+  "study.calendar.eid": "عيد",
+  "study.calendar.eid_al_adha": "عيد الأضحى",
+  "study.calendar.eid_al_fitr": "عيد الفطر",
+  "study.calendar.ramadan": "رمضان",
   "study.core_verbs.choose": "يختار",
   "study.core_verbs.close": "يغلق",
   "study.core_verbs.come": "يأتي",
@@ -704,6 +826,27 @@
   "study.core_verbs.pl_0466": "يأخذ",
   "study.core_verbs.pl_0468": "ينتظر",
   "study.core_verbs.pl_0524": "يخطط",
+  "study.core_verbs.pl_1119_a1": "آتي إلى هنا",
+  "study.core_verbs.pl_1120_a1": "آكل الوجبة",
+  "study.core_verbs.pl_1121_a1": "أشرب الماء",
+  "study.core_verbs.pl_1122_a1": "أقرأ كتابا",
+  "study.core_verbs.pl_1123_a1": "أكتب رسالة",
+  "study.core_verbs.pl_1124_a1": "أرى بوضوح",
+  "study.core_verbs.pl_1125_a1": "أسمع صوتا",
+  "study.core_verbs.pl_1126_a1": "أتكلم بهدوء",
+  "study.core_verbs.pl_1127_a1": "أنام جيدا",
+  "study.core_verbs.pl_1128_a1": "أفعل الخير",
+  "study.core_verbs.pl_1181_a2": "أفهم الدرس",
+  "study.core_verbs.pl_1182_a2": "أعرف الحقيقة",
+  "study.core_verbs.pl_1183_a2": "أتعلّم اللغة",
+  "study.core_verbs.pl_1184_a2": "أدرس بجد",
+  "study.core_verbs.pl_1185_a2": "أفتح الباب",
+  "study.core_verbs.pl_1186_a2": "أغلق النافذة",
+  "study.core_verbs.pl_1187_a2": "أعطي هدية",
+  "study.core_verbs.pl_1188_a2": "آخذ القلم",
+  "study.core_verbs.pl_1189_a2": "أساعد الصديق",
+  "study.core_verbs.pl_1928_a1": "أقرأ الجريدة صباحا",
+  "study.core_verbs.pl_2003_a2": "أتعلّم البولندية تدريجيا",
   "study.core_verbs.read": "يقرأ",
   "study.core_verbs.remember": "يتذكر",
   "study.core_verbs.see": "يرى",
@@ -2160,10 +2303,20 @@
    "en": "prayer room",
    "hi": "इबादतगाह"
   },
+  "home.kitchen.pl_0016": {
+   "ar": "سكين",
+   "en": "knife",
+   "hi": "चाकू"
+  },
   "home.kitchen.pl_0017": {
    "ar": "قدر",
    "en": "pot",
    "hi": "पतीला"
+  },
+  "home.kitchen.pl_0019": {
+   "ar": "فنجان",
+   "en": "cup",
+   "hi": "कप"
   },
   "home.kitchen.pl_0020": {
    "ar": "طاولة طعام",
@@ -2239,6 +2392,11 @@
    "ar": "ملعقة كبيرة",
    "en": "tablespoon",
    "hi": "बड़ी चम्मच"
+  },
+  "home.kitchen.pl_0738_a1": {
+   "ar": "سكين الخبز",
+   "en": "bread knife",
+   "hi": "ब्रेड चाकू"
   },
   "home.kitchen.pl_0739_a1": {
    "ar": "قدر طهي",
@@ -2329,6 +2487,11 @@
    "ar": "جدار",
    "en": "wall",
    "hi": "दीवार"
+  },
+  "home.living.pl_0049": {
+   "ar": "مصباح",
+   "en": "lamp",
+   "hi": "लैंप"
   },
   "home.living.pl_0050": {
    "ar": "كرسي مريح",
@@ -2440,15 +2603,30 @@
    "en": "white wall",
    "hi": "सफेद दीवार"
   },
+  "home.living.pl_0771_a1": {
+   "ar": "مصباح أرضي",
+   "en": "floor lamp",
+   "hi": "फ्लोर लैंप"
+  },
   "home.living.pl_0772_a1": {
    "ar": "كرسي مريح",
    "en": "comfortable armchair",
    "hi": "आरामदायक कुर्सी"
   },
+  "home.living.pl_0829_a2": {
+   "ar": "طاولة جانبية",
+   "en": "side table",
+   "hi": "साइड टेबल"
+  },
   "home.living.pl_0830_a2": {
    "ar": "خزانة كتب",
    "en": "bookcase",
    "hi": "किताबों की अलमारी"
+  },
+  "home.living.pl_0831_a2": {
+   "ar": "رف خشبي",
+   "en": "wooden shelf",
+   "hi": "लकड़ी की शेल्फ"
   },
   "home.living.pl_0832_a2": {
    "ar": "صورة على الحائط",
@@ -2480,6 +2658,11 @@
    "en": "furniture parts",
    "hi": "फर्नीचर के हिस्से"
   },
+  "home.living.pl_1499_a1": {
+   "ar": "سجادة صالة كبيرة",
+   "en": "large living rug",
+   "hi": "बड़ा कालीन"
+  },
   "home.living.pl_1575_a2": {
    "ar": "وسادة أريكة مزخرفة",
    "en": "decorative sofa cushion",
@@ -2489,6 +2672,10 @@
    "ar": "ستارة صالة خفيفة",
    "en": "light living curtain",
    "hi": "हल्का पर्दा"
+  },
+  "home.living.pl_5816_a1": {
+   "ar": "كرسي خشبي متين",
+   "en": "sturdy wooden chair"
   },
   "home.living.pl_5820_a1": {
    "ar": "باب أمامي آمن",
@@ -2500,10 +2687,19 @@
    "en": "comfortable lounge armchair",
    "hi": "आरामदायक कुर्सी"
   },
+  "home.living.pl_5824_a1": {
+   "ar": "سجادة صالة كبيرة",
+   "en": "large living rug",
+   "hi": "बड़ा कालीन"
+  },
   "home.living.pl_5892_a2": {
    "ar": "خزانة خشبية برفوف",
    "en": "wooden shelf cabinet",
    "hi": "लकड़ी की अलमारी"
+  },
+  "home.living.pl_5898_a2": {
+   "ar": "أرضية خشبية دافئة",
+   "en": "warm wooden floor"
   },
   "home.living.pl_5900_a2": {
    "ar": "وسادة أريكة مزخرفة",
@@ -2743,10 +2939,30 @@
    "en": "raincoat",
    "hi": "बरसाती कोट"
   },
+  "life.clothing.pl_0337": {
+   "ar": "بدلة رياضية",
+   "en": "tracksuit",
+   "hi": "ट्रैकसूट"
+  },
+  "life.clothing.pl_0338": {
+   "ar": "زر",
+   "en": "button",
+   "hi": "बटन"
+  },
+  "life.clothing.pl_0339": {
+   "ar": "سحاب",
+   "en": "zipper",
+   "hi": "ज़िप"
+  },
   "life.clothing.pl_0342": {
    "ar": "وشاح",
    "en": "scarf",
    "hi": "दुपट्टा"
+  },
+  "life.clothing.pl_0343": {
+   "ar": "مقاس الملابس",
+   "en": "clothing size",
+   "hi": "कपड़ों का साइज"
   },
   "life.clothing.pl_0344": {
    "ar": "يرتدي ملابس",
@@ -2758,10 +2974,20 @@
    "en": "elegant shirt",
    "hi": "सुंदर शर्ट"
   },
+  "life.clothing.pl_0939_a1": {
+   "ar": "بنطلون طويل",
+   "en": "long pants",
+   "hi": "लंबी पैंट"
+  },
   "life.clothing.pl_0940_a1": {
    "ar": "حذاء جلدي",
    "en": "leather shoe",
    "hi": "चमड़े का जूता"
+  },
+  "life.clothing.pl_0941_a1": {
+   "ar": "جورب قطني",
+   "en": "cotton sock",
+   "hi": "सूती मोज़ा"
   },
   "life.clothing.pl_0942_a1": {
    "ar": "معطف شتوي",
@@ -2783,6 +3009,11 @@
    "en": "summer dress",
    "hi": "गर्मी की पोशाक"
   },
+  "life.clothing.pl_0946_a1": {
+   "ar": "تنورة قصيرة",
+   "en": "short skirt",
+   "hi": "छोटी स्कर्ट"
+  },
   "life.clothing.pl_0947_a1": {
    "ar": "قميص رياضي",
    "en": "sports t-shirt",
@@ -2792,6 +3023,11 @@
    "ar": "ملابس يومية",
    "en": "everyday clothing",
    "hi": "रोजमर्रा के कपड़े"
+  },
+  "life.clothing.pl_1001_a2": {
+   "ar": "سترة دافئة",
+   "en": "warm sweater",
+   "hi": "गर्म स्वेटर"
   },
   "life.clothing.pl_1002_a2": {
    "ar": "وشاح صوفي",
@@ -2803,6 +3039,11 @@
    "en": "winter glove",
    "hi": "सर्दी का दस्ताना"
   },
+  "life.clothing.pl_1004_a2": {
+   "ar": "حزام جلدي",
+   "en": "leather belt",
+   "hi": "चमड़े की बेल्ट"
+  },
   "life.clothing.pl_1005_a2": {
    "ar": "حقيبة كتف",
    "en": "shoulder bag",
@@ -2812,6 +3053,483 @@
    "ar": "نظارات شمسية",
    "en": "sunglasses",
    "hi": "धूप का चश्मा"
+  },
+  "life.clothing.pl_1007_a2": {
+   "ar": "شبشب قطني",
+   "en": "cotton slipper",
+   "hi": "सूती चप्पल"
+  },
+  "life.clothing.pl_1009_a2": {
+   "ar": "بيجاما مريحة",
+   "en": "comfortable pajamas",
+   "hi": "आरामदायक पाजामा"
+  },
+  "life.clothing.pl_1010_a2": {
+   "ar": "ربطة عنق حريرية",
+   "en": "silk tie",
+   "hi": "रेशमी टाई"
+  },
+  "life.clothing.pl_1712_a1": {
+   "ar": "سترة ناعمة دافئة",
+   "en": "warm soft sweater",
+   "hi": "गर्म मुलायम स्वेटर"
+  },
+  "life.clothing.pl_1713_a1": {
+   "ar": "قميص خفيف",
+   "en": "light airy shirt",
+   "hi": "हल्की हवादार शर्ट"
+  },
+  "life.clothing.pl_1776_a2": {
+   "ar": "سترة صوفية سميكة",
+   "en": "thick wool sweater",
+   "hi": "मोटा ऊनी स्वेटर"
+  },
+  "life.clothing.pl_1786_a2": {
+   "ar": "أحذية جري خفيفة",
+   "en": "light running shoes"
+  },
+  "life.clothing.pl_6026_a1": {
+   "ar": "قميص أبيض رسمي",
+   "en": "formal white shirt",
+   "hi": "औपचारिक सफेद शर्ट"
+  },
+  "life.clothing.pl_6027_a1": {
+   "ar": "بنطلون طويل مريح",
+   "en": "long comfortable pants",
+   "hi": "लंबी आरामदायक पैंट"
+  },
+  "life.clothing.pl_6028_a1": {
+   "ar": "أحذية جلدية متينة",
+   "en": "durable leather shoes"
+  },
+  "life.clothing.pl_6029_a1": {
+   "ar": "جورب قطني ناعم",
+   "en": "soft cotton sock",
+   "hi": "मुलायम सूती मोज़ा"
+  },
+  "life.clothing.pl_6030_a1": {
+   "ar": "معطف شتوي دافئ",
+   "en": "warm winter coat"
+  },
+  "life.clothing.pl_6031_a1": {
+   "ar": "سترة خفيفة",
+   "en": "light transitional jacket",
+   "hi": "हल्की जैकेट"
+  },
+  "life.clothing.pl_6032_a1": {
+   "ar": "قبعة صوفية دافئة",
+   "en": "warm knit hat",
+   "hi": "गर्म बुनी टोपी"
+  },
+  "life.clothing.pl_6033_a1": {
+   "ar": "فستان صيفي خفيف",
+   "en": "light summer dress"
+  },
+  "life.clothing.pl_6034_a1": {
+   "ar": "تنورة قصيرة يومية",
+   "en": "short casual skirt",
+   "hi": "छोटी रोज़ाना स्कर्ट"
+  },
+  "life.clothing.pl_6035_a1": {
+   "ar": "قميص رياضي مريح",
+   "en": "comfortable sports shirt",
+   "hi": "आरामदायक स्पोर्ट्स टी-शर्ट"
+  },
+  "life.clothing.pl_6036_a1": {
+   "ar": "ملابس يومية مريحة",
+   "en": "comfortable casual clothes",
+   "hi": "आरामदायक रोज़ाना कपड़े"
+  },
+  "life.clothing.pl_6037_a1": {
+   "ar": "سترة ناعمة دافئة",
+   "en": "warm soft sweater",
+   "hi": "गर्म मुलायम स्वेटर"
+  },
+  "life.clothing.pl_6038_a1": {
+   "ar": "قميص خفيف فضفاض",
+   "en": "light loose shirt",
+   "hi": "हल्की ढीली शर्ट"
+  },
+  "life.family_traits.pl_0306": {
+   "ar": "مجتهد",
+   "en": "hardworking",
+   "hi": "मेहनती"
+  },
+  "life.family_traits.pl_0308": {
+   "ar": "حفيد",
+   "en": "grandson",
+   "hi": "पोता"
+  },
+  "life.family_traits.pl_0360": {
+   "ar": "ودود",
+   "en": "friendly",
+   "hi": "मिलनसार"
+  },
+  "life.family_traits.pl_0960_a1": {
+   "ar": "عائلة صغيرة",
+   "en": "small family",
+   "hi": "छोटा परिवार"
+  },
+  "life.family_traits.pl_0961_a1": {
+   "ar": "أم حنونة",
+   "en": "affectionate mom",
+   "hi": "प्यारी माँ"
+  },
+  "life.family_traits.pl_0962_a1": {
+   "ar": "أب كريم",
+   "en": "generous dad",
+   "hi": "उदार पिता"
+  },
+  "life.family_traits.pl_0963_a1": {
+   "ar": "أخ أكبر",
+   "en": "older brother",
+   "hi": "बड़ा भाई"
+  },
+  "life.family_traits.pl_0964_a1": {
+   "ar": "أخت صغرى",
+   "en": "younger sister",
+   "hi": "छोटी बहन"
+  },
+  "life.family_traits.pl_0965_a1": {
+   "ar": "الابن الوحيد",
+   "en": "only son",
+   "hi": "इकलौता बेटा"
+  },
+  "life.family_traits.pl_0966_a1": {
+   "ar": "ابنة صغيرة",
+   "en": "little daughter",
+   "hi": "छोटी बेटी"
+  },
+  "life.family_traits.pl_0967_a1": {
+   "ar": "جد طيب",
+   "en": "good grandfather",
+   "hi": "अच्छे दादाजी"
+  },
+  "life.family_traits.pl_0968_a1": {
+   "ar": "جدة لطيفة",
+   "en": "nice grandmother",
+   "hi": "अच्छी दादीजी"
+  },
+  "life.family_traits.pl_0969_a1": {
+   "ar": "طفل صغير",
+   "en": "small child",
+   "hi": "छोटा बच्चा"
+  },
+  "life.family_traits.pl_0970_a1": {
+   "ar": "صديق مقرب",
+   "en": "close friend",
+   "hi": "करीबी दोस्त"
+  },
+  "life.family_traits.pl_1023_a2": {
+   "en": "cousin in family"
+  },
+  "life.family_traits.pl_1024_a2": {
+   "ar": "جار قريب",
+   "en": "close neighbor",
+   "hi": "करीबी पड़ोसी"
+  },
+  "life.family_traits.pl_1025_a2": {
+   "ar": "سعيد جداً",
+   "en": "very happy",
+   "hi": "बहुत खुश"
+  },
+  "life.family_traits.pl_1026_a2": {
+   "ar": "شخص لطيف",
+   "en": "nice person",
+   "hi": "अच्छा इंसान"
+  },
+  "life.family_traits.pl_1027_a2": {
+   "ar": "حكيم جداً",
+   "en": "very wise",
+   "hi": "बहुत बुद्धिमान"
+  },
+  "life.family_traits.pl_1028_a2": {
+   "ar": "مجتهد جداً",
+   "en": "very hardworking",
+   "hi": "बहुत मेहनती"
+  },
+  "life.family_traits.pl_1029_a2": {
+   "ar": "حفيد صغير",
+   "en": "little grandson",
+   "hi": "छोटा पोता"
+  },
+  "life.family_traits.pl_1030_a2": {
+   "ar": "لطيف",
+   "en": "kind",
+   "hi": "दयालु"
+  },
+  "life.family_traits.pl_1738_a1": {
+   "ar": "عائلة كبيرة سعيدة",
+   "en": "big happy family",
+   "hi": "बड़ा खुशहाल परिवार"
+  },
+  "life.family_traits.pl_1739_a1": {
+   "ar": "صديقة وفية طيبة",
+   "en": "good loyal friend",
+   "hi": "अच्छी वफादार दोस्त"
+  },
+  "life.family_traits.pl_1810_a2": {
+   "ar": "حفيدة صغيرة محبوبة",
+   "en": "little beloved granddaughter",
+   "hi": "छोटी प्यारी पोती"
+  },
+  "life.family_traits.pl_1811_a2": {
+   "ar": "جارة طيبة لطيفة",
+   "en": "good kind neighbor",
+   "hi": "अच्छी दयालु पड़ोसन"
+  },
+  "life.family_traits.pl_6052_a1": {
+   "ar": "عائلة صغيرة مترابطة",
+   "en": "close small family",
+   "hi": "करीबी छोटा परिवार"
+  },
+  "life.family_traits.pl_6053_a1": {
+   "ar": "أم طيبة محبة",
+   "en": "good loving mother"
+  },
+  "life.family_traits.pl_6054_a1": {
+   "ar": "أب كريم حكيم",
+   "en": "generous wise father",
+   "hi": "उदार बुद्धिमान पिता"
+  },
+  "life.family_traits.pl_6055_a1": {
+   "ar": "أخ أكبر محبوب",
+   "en": "older beloved brother",
+   "hi": "बड़ा प्यारा भाई"
+  },
+  "life.family_traits.pl_6056_a1": {
+   "ar": "أخت صغرى محبوبة",
+   "en": "younger beloved sister",
+   "hi": "छोटी प्यारी बहन"
+  },
+  "life.family_traits.pl_6057_a1": {
+   "ar": "الابن الوحيد المحبوب",
+   "en": "only beloved son",
+   "hi": "इकलौता प्यारा बेटा"
+  },
+  "life.family_traits.pl_6058_a1": {
+   "ar": "ابنة صغيرة محبوبة",
+   "en": "little beloved daughter",
+   "hi": "छोटी प्यारी बेटी"
+  },
+  "life.family_traits.pl_6059_a1": {
+   "ar": "جد طيب لطيف",
+   "en": "good gentle grandfather",
+   "hi": "अच्छे कोमल दादाजी"
+  },
+  "life.family_traits.pl_6060_a1": {
+   "ar": "جدة حنونة محبوبة",
+   "en": "affectionate beloved grandmother",
+   "hi": "प्यारी दादीजी"
+  },
+  "life.family_traits.pl_6061_a1": {
+   "ar": "طفل صغير مرح",
+   "en": "cheerful little child",
+   "hi": "हँसमुख छोटा बच्चा"
+  },
+  "life.family_traits.pl_6062_a1": {
+   "ar": "صديق مقرب وفي",
+   "en": "loyal close friend",
+   "hi": "वफादार करीबी दोस्त"
+  },
+  "life.family_traits.pl_6063_a1": {
+   "ar": "عائلة كبيرة سعيدة",
+   "en": "big happy family",
+   "hi": "बड़ा खुशहाल परिवार"
+  },
+  "life.family_traits.pl_6064_a1": {
+   "ar": "صديقة وفية طيبة",
+   "en": "good loyal friend",
+   "hi": "अच्छी वफादार दोस्त"
+  },
+  "life.food_drink.pl_0198": {
+   "ar": "بيضة",
+   "en": "egg",
+   "hi": "अंडा"
+  },
+  "life.food_drink.pl_0201": {
+   "ar": "لحم",
+   "en": "meat",
+   "hi": "मांस"
+  },
+  "life.food_drink.pl_0260": {
+   "ar": "زبادي",
+   "en": "yogurt",
+   "hi": "दही"
+  },
+  "life.food_drink.pl_0263": {
+   "ar": "زيتون",
+   "en": "olive",
+   "hi": "ज़ैतून"
+  },
+  "life.food_drink.pl_0266": {
+   "ar": "عصير فواكه",
+   "en": "fruit juice",
+   "hi": "फलों का रस"
+  },
+  "life.food_drink.pl_0324": {
+   "ar": "شوكولاتة",
+   "en": "chocolate",
+   "hi": "चॉकलेट"
+  },
+  "life.food_drink.pl_0325": {
+   "ar": "زيت زيتون",
+   "en": "olive oil",
+   "hi": "ज़ैतून का तेल"
+  },
+  "life.food_drink.pl_0326": {
+   "ar": "لذيذ",
+   "en": "tasty",
+   "hi": "स्वादिष्ट"
+  },
+  "life.food_drink.pl_0917_a1": {
+   "ar": "خبز طازج",
+   "en": "fresh bread",
+   "hi": "ताज़ा ब्रेड"
+  },
+  "life.food_drink.pl_0918_a1": {
+   "ar": "حليب كامل الدسم",
+   "en": "whole milk",
+   "hi": "फुल क्रीम दूध"
+  },
+  "life.food_drink.pl_0919_a1": {
+   "ar": "جبن طري",
+   "en": "soft cheese",
+   "hi": "मुलायम पनीर"
+  },
+  "life.food_drink.pl_0920_a1": {
+   "ar": "بيض مسلوق",
+   "en": "boiled egg",
+   "hi": "उबला अंडा"
+  },
+  "life.food_drink.pl_0921_a1": {
+   "ar": "شاي دافئ",
+   "en": "warm tea",
+   "hi": "गर्म चाय"
+  },
+  "life.food_drink.pl_0922_a1": {
+   "ar": "قهوة سوداء",
+   "en": "black coffee",
+   "hi": "ब्लैक कॉफी"
+  },
+  "life.food_drink.pl_0923_a1": {
+   "ar": "لحم مشوي",
+   "en": "roast meat",
+   "hi": "भुना मांस"
+  },
+  "life.food_drink.pl_0924_a1": {
+   "ar": "صدر دجاج",
+   "en": "chicken breast",
+   "hi": "चिकन ब्रेस्ट"
+  },
+  "life.food_drink.pl_0925_a1": {
+   "ar": "سمك طازج",
+   "en": "fresh fish",
+   "hi": "ताज़ा मछली"
+  },
+  "life.food_drink.pl_0981_a2": {
+   "ar": "زبدة طبيعية",
+   "en": "natural butter",
+   "hi": "प्राकृतिक मक्खन"
+  },
+  "life.food_drink.pl_0982_a2": {
+   "ar": "زبادي طبيعي",
+   "en": "plain yogurt",
+   "hi": "सादा दही"
+  },
+  "life.food_drink.pl_0983_a2": {
+   "ar": "عسل الأزهار",
+   "en": "flower honey",
+   "hi": "फूलों का शहद"
+  },
+  "life.food_drink.pl_0984_a2": {
+   "ar": "مربى الفواكه",
+   "en": "fruit jam",
+   "hi": "फल का जैम"
+  },
+  "life.food_drink.pl_0985_a2": {
+   "ar": "زيتون أسود",
+   "en": "black olives",
+   "hi": "काले जैतून"
+  },
+  "life.food_drink.pl_0986_a2": {
+   "ar": "سلطة خضار",
+   "en": "vegetable salad",
+   "hi": "सब्जी का सलाद"
+  },
+  "life.food_drink.pl_0987_a2": {
+   "ar": "معكرونة مطبوخة",
+   "en": "cooked pasta",
+   "hi": "पका हुआ पास्ता"
+  },
+  "life.food_drink.pl_0988_a2": {
+   "ar": "عصير برتقال",
+   "en": "orange juice",
+   "hi": "संतरे का रस"
+  },
+  "life.food_drink.pl_0989_a2": {
+   "ar": "إفطار الصباح",
+   "en": "morning breakfast",
+   "hi": "सुबह का नाश्ता"
+  },
+  "life.food_drink.pl_0990_a2": {
+   "ar": "عشاء المساء",
+   "en": "evening dinner",
+   "hi": "रात का खाना"
+  },
+  "life.food_drink.pl_1686_a1": {
+   "ar": "ماء شرب بارد",
+   "en": "cool drinking water"
+  },
+  "life.food_drink.pl_1687_a1": {
+   "ar": "خبز شلمون دافئ",
+   "en": "warm rye bread",
+   "hi": "गर्म राई रोटी"
+  },
+  "life.food_drink.pl_1762_a2": {
+   "ar": "حليب طازج مبرد",
+   "en": "chilled fresh milk",
+   "hi": "ठंडा ताज़ा दूध"
+  },
+  "life.food_drink.pl_1763_a2": {
+   "ar": "جبن قريش طازج",
+   "en": "homemade cottage cheese",
+   "hi": "घर का पनीर"
+  },
+  "life.food_drink.pl_6000_a1": {
+   "ar": "ماء معدني نقي",
+   "en": "pure mineral water",
+   "hi": "शुद्ध मिनरल वाटर"
+  },
+  "life.food_drink.pl_6001_a1": {
+   "ar": "خبز قمح طازج",
+   "en": "fresh wheat bread",
+   "hi": "ताज़ा गेहूं ब्रेड"
+  },
+  "life.food_drink.pl_6002_a1": {
+   "ar": "حليب كامل الدسم",
+   "en": "full cream milk",
+   "hi": "ताज़ा पूरा दूध"
+  },
+  "life.food_drink.pl_6003_a1": {
+   "ar": "جبن طري خفيف",
+   "en": "soft mild cheese",
+   "hi": "मुलायम हल्का पनीर"
+  },
+  "life.food_drink.pl_6004_a1": {
+   "ar": "بيض دجاج مسلوق",
+   "en": "boiled chicken egg",
+   "hi": "उबला मुर्गी अंडा"
+  },
+  "life.food_drink.pl_6005_a1": {
+   "ar": "شاي ساخن معطر",
+   "en": "hot aromatic tea",
+   "hi": "गर्म सुगंधित चाय"
+  },
+  "life.food_drink.pl_6006_a1": {
+   "ar": "قهوة سوداء قوية",
+   "en": "strong black coffee",
+   "hi": "कड़क ब्लैक कॉफी"
   },
   "life.food_drink.pl_6007_a1": {
    "ar": "لحم مشوي طري",
@@ -3299,6 +4017,291 @@
    "ar": "شوفان",
    "en": "oatmeal",
    "hi": "ओट्स"
+  },
+  "life.spices_grains.pl_0997_a2": {
+   "ar": "جذر الزنجبيل",
+   "en": "ginger root",
+   "hi": "अदरक की जड़"
+  },
+  "life.spices_grains.pl_0998_a2": {
+   "ar": "مسحوق الكركم",
+   "en": "turmeric powder",
+   "hi": "हल्दी पाउडर"
+  },
+  "life.spices_grains.pl_1000_a2": {
+   "ar": "توابل متنوعة",
+   "en": "assorted spices",
+   "hi": "विभिन्न मसाले"
+  },
+  "life.spices_grains.pl_1699_a1": {
+   "ar": "ملح بحر طبيعي",
+   "en": "natural sea salt",
+   "hi": "प्राकृतिक समुद्री नमक"
+  },
+  "life.spices_grains.pl_1700_a1": {
+   "ar": "سكر قصب طبيعي",
+   "en": "natural cane sugar",
+   "hi": "प्राकृतिक केन शुगर"
+  },
+  "life.spices_grains.pl_1774_a2": {
+   "ar": "بابريكا حلوة مطحونة",
+   "en": "sweet ground paprika",
+   "hi": "मीठी पिसी लालमिर्च"
+  },
+  "life.spices_grains.pl_1775_a2": {
+   "ar": "فلفل أسود حب",
+   "en": "whole black pepper",
+   "hi": "साबुत काली मिर्च"
+  },
+  "life.spices_grains.pl_6013_a1": {
+   "ar": "ملح طعام ناعم",
+   "en": "fine table salt"
+  },
+  "life.spices_grains.pl_6014_a1": {
+   "ar": "سكر أبيض محبب",
+   "en": "white granulated sugar",
+   "hi": "सफेद दानेदार चीनी"
+  },
+  "life.spices_grains.pl_6015_a1": {
+   "ar": "أرز أبيض طويل",
+   "en": "long grain rice"
+  },
+  "life.spices_grains.pl_6016_a1": {
+   "ar": "دقيق قمح ناعم",
+   "en": "fine wheat flour"
+  },
+  "life.spices_grains.pl_6017_a1": {
+   "ar": "فلفل أسود مطحون",
+   "en": "ground black pepper",
+   "hi": "पिसी काली मिर्च"
+  },
+  "life.spices_grains.pl_6018_a1": {
+   "ar": "عدس أحمر مجروش",
+   "en": "red split lentils",
+   "hi": "लाल मसूर दाल"
+  },
+  "life.spices_grains.pl_6019_a1": {
+   "ar": "حمص مطبوخ",
+   "en": "cooked chickpeas",
+   "hi": "उबले चने"
+  },
+  "life.spices_grains.pl_6020_a1": {
+   "ar": "فاصولياء بيضاء جافة",
+   "en": "dry white beans",
+   "hi": "सूखी सफेद राजमा"
+  },
+  "life.spices_grains.pl_6021_a1": {
+   "ar": "سنابل قمح",
+   "en": "ears of wheat",
+   "hi": "गेहूं की बालियां"
+  },
+  "life.spices_grains.pl_6022_a1": {
+   "ar": "حبوب ذرة حلوة",
+   "en": "sweet corn kernels",
+   "hi": "मक्के के दाने"
+  },
+  "life.spices_grains.pl_6023_a1": {
+   "ar": "أوراق نعناع طازجة",
+   "en": "fresh mint leaves"
+  },
+  "life.spices_grains.pl_6024_a1": {
+   "ar": "ملح بحر طبيعي",
+   "en": "natural sea salt",
+   "hi": "प्राकृतिक समुद्री नमक"
+  },
+  "life.spices_grains.pl_6025_a1": {
+   "ar": "سكر قصب طبيعي",
+   "en": "natural cane sugar",
+   "hi": "प्राकृतिक केन शुगर"
+  },
+  "study.calendar.eid": {
+   "ar": "عيد",
+   "en": "eid",
+   "hi": "ईद"
+  },
+  "study.calendar.eid_al_adha": {
+   "ar": "عيد الأضحى",
+   "en": "eid al adha",
+   "hi": "ईद उल अज़हा"
+  },
+  "study.calendar.eid_al_fitr": {
+   "ar": "عيد الفطر",
+   "en": "eid al fitr",
+   "hi": "ईद उल फ़ित्र"
+  },
+  "study.calendar.ramadan": {
+   "ar": "رمضان",
+   "en": "ramadan",
+   "hi": "रमज़ान"
+  },
+  "study.core_verbs.pl_0406": {
+   "ar": "يفعل",
+   "en": "to do",
+   "hi": "करना"
+  },
+  "study.core_verbs.pl_0465": {
+   "ar": "يعطي",
+   "en": "to give",
+   "hi": "देना"
+  },
+  "study.core_verbs.pl_0466": {
+   "ar": "يأخذ",
+   "en": "to take",
+   "hi": "लेना"
+  },
+  "study.core_verbs.pl_0468": {
+   "ar": "ينتظر",
+   "en": "to wait",
+   "hi": "इंतजार करना"
+  },
+  "study.core_verbs.pl_0524": {
+   "ar": "يخطط",
+   "en": "to plan",
+   "hi": "योजना बनाना"
+  },
+  "study.core_verbs.pl_1119_a1": {
+   "ar": "آتي إلى هنا",
+   "en": "i come here"
+  },
+  "study.core_verbs.pl_1120_a1": {
+   "ar": "آكل الوجبة",
+   "en": "i eat meal"
+  },
+  "study.core_verbs.pl_1121_a1": {
+   "ar": "أشرب الماء",
+   "en": "i drink water"
+  },
+  "study.core_verbs.pl_1122_a1": {
+   "ar": "أقرأ كتابا",
+   "en": "i read book"
+  },
+  "study.core_verbs.pl_1123_a1": {
+   "ar": "أكتب رسالة",
+   "en": "i write message"
+  },
+  "study.core_verbs.pl_1124_a1": {
+   "ar": "أرى بوضوح",
+   "en": "i see clearly"
+  },
+  "study.core_verbs.pl_1125_a1": {
+   "ar": "أسمع صوتا",
+   "en": "i hear sound"
+  },
+  "study.core_verbs.pl_1126_a1": {
+   "ar": "أتكلم بهدوء",
+   "en": "i speak calmly"
+  },
+  "study.core_verbs.pl_1127_a1": {
+   "ar": "أنام جيدا",
+   "en": "i sleep well"
+  },
+  "study.core_verbs.pl_1128_a1": {
+   "ar": "أفعل الخير",
+   "en": "i do good"
+  },
+  "study.core_verbs.pl_1181_a2": {
+   "ar": "أفهم الدرس",
+   "en": "i understand lesson"
+  },
+  "study.core_verbs.pl_1182_a2": {
+   "ar": "أعرف الحقيقة",
+   "en": "i know truth"
+  },
+  "study.core_verbs.pl_1183_a2": {
+   "ar": "أتعلّم اللغة",
+   "en": "i learn language"
+  },
+  "study.core_verbs.pl_1184_a2": {
+   "ar": "أدرس بجد",
+   "en": "i study hard"
+  },
+  "study.core_verbs.pl_1185_a2": {
+   "ar": "أفتح الباب",
+   "en": "i open door"
+  },
+  "study.core_verbs.pl_1186_a2": {
+   "ar": "أغلق النافذة",
+   "en": "i close window"
+  },
+  "study.core_verbs.pl_1187_a2": {
+   "ar": "أعطي هدية",
+   "en": "i give gift"
+  },
+  "study.core_verbs.pl_1188_a2": {
+   "ar": "آخذ القلم",
+   "en": "i take pen"
+  },
+  "study.core_verbs.pl_1189_a2": {
+   "ar": "أساعد الصديق",
+   "en": "i help friend"
+  },
+  "study.core_verbs.pl_1928_a1": {
+   "ar": "أقرأ الجريدة صباحا",
+   "en": "i read newspaper"
+  },
+  "study.core_verbs.pl_2003_a2": {
+   "ar": "أتعلّم البولندية تدريجيا",
+   "en": "i learn polish"
+  },
+  "study.grammar_links.pl_0411": {
+   "ar": "هذا",
+   "en": "this",
+   "hi": "यह"
+  },
+  "study.grammar_links.pl_0412": {
+   "ar": "ذلك",
+   "en": "that",
+   "hi": "वह"
+  },
+  "study.grammar_links.pl_0416": {
+   "ar": "جدا",
+   "en": "very",
+   "hi": "बहुत"
+  },
+  "study.grammar_links.pl_0417": {
+   "ar": "مع",
+   "en": "together with",
+   "hi": "के साथ"
+  },
+  "study.grammar_links.pl_0471": {
+   "ar": "لأجل",
+   "en": "for",
+   "hi": "के लिए"
+  },
+  "study.grammar_links.pl_0473": {
+   "ar": "إذا",
+   "en": "if",
+   "hi": "अगर"
+  },
+  "study.grammar_links.pl_0474": {
+   "ar": "أيضا",
+   "en": "also",
+   "hi": "भी"
+  },
+  "study.grammar_links.pl_0475": {
+   "ar": "فقط",
+   "en": "only",
+   "hi": "सिर्फ"
+  },
+  "study.grammar_links.pl_0476": {
+   "ar": "قليلا",
+   "en": "a little",
+   "hi": "थोड़ा"
+  },
+  "study.grammar_links.pl_0477": {
+   "ar": "ماذا",
+   "en": "what",
+   "hi": "क्या"
+  },
+  "study.grammar_links.pl_0478": {
+   "ar": "أين",
+   "en": "where",
+   "hi": "कहां"
+  },
+  "study.grammar_links.pl_0527": {
+   "ar": "بدلا من",
+   "en": "instead of",
+   "hi": "के बजाय"
   }
  },
  "items": {
