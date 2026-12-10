@@ -4,6 +4,12 @@ Source policy: words are written by Claude from its own knowledge of each langua
 No dictionary, PanLex or Wikidata data is copied. The frequency list (wordfreq) is used only to rank English concepts.
 No native speaker has reviewed any word. Unsure words are left empty, never guessed.
 
+## FIRST STEP of every session: the word index (saves reading 200k CSV lines)
+`python3 tool/ai/packs/wordindex.py build .` (3.5 s, writes git-ignored build/wordindex.sqlite), then:
+- `has . es casa` exit 0 = exists (prints where), exit 1 = absent.   - `find . lamp [lang]` search words/English.
+- `new . es list.txt` keep only words not yet in `es`.             - `gaps . es 50` English concepts with no `es` word.
+- `stats .` unique words per language. Rebuild after every merge. Never read packs/hand/*.csv whole.
+
 ## Tools (tool/ai/packs/)
 - `freq_candidates.py <root> <count> <out.txt> [skip]` picks new English concepts by rank; skips existing, inflected, excluded-topic words.
 - `freq_build.py <root> <branch> <name> <langs> rows.tsv...` validates TSV rows (en, ar, langs...) and writes `packs/hand/<name>.csv`; prints added/rejected.

@@ -13,6 +13,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import hand  # noqa: E402
+import wordindex  # noqa: E402
 import rules  # noqa: E402
 
 WORD = re.compile(r'^[a-z]{3,16}$')
@@ -45,6 +46,10 @@ def inflected(w, vocab):
 
 
 def existing_en(root):
+    """English words already in the app: from the fast index when present, else by reading the CSVs."""
+    if os.path.exists(wordindex.db_path(root)):
+        db = wordindex.connect(root)
+        return {r[0] for r in db.execute("SELECT DISTINCT en FROM words WHERE en!=''")}
     seen = set()
     for path in glob.glob(os.path.join(root, 'packs', 'hand', '*.csv')):
         with open(path, encoding='utf-8', newline='') as f:
