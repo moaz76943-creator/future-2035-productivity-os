@@ -1,0 +1,757 @@
+branch,en,ar,si
+common.ideas,ability,قدرة,හැකියාව
+common.ideas,achievement,إنجاز,ජයග්‍රහණය
+common.ideas,activity,نشاط,ක්‍රියාකාරකම
+common.ideas,adventure,مغامرة,වික්‍රමය
+common.ideas,alliance,تحالف,සන්ධානය
+common.ideas,appearance,مظهر,පෙනුම
+common.ideas,argument,جدال,තර්කය
+common.ideas,barrier,حاجز,බාධකය
+common.ideas,behavior,سلوك,හැසිරීම
+common.ideas,belief,اعتقاد,
+common.ideas,capacity,سعة,ධාරිතාව
+common.ideas,comfort,راحة,සුවපහසුව
+common.ideas,condition,حالة,තත්ත්වය
+common.ideas,conflict,صراع,ගැටුම
+common.ideas,connection,اتصال,සම්බන්ධතාවය
+common.ideas,creature,مخلوق,ජීවියා
+common.ideas,crisis,أزمة,අර්බුදය
+common.ideas,debate,نقاش,විවාදය
+common.ideas,defeat,هزيمة,පරාජයකරනවා
+common.ideas,destiny,مصير,දෛවය
+common.ideas,dilemma,معضلة,උභතෝකෝටිකය
+common.ideas,disaster,كارثة,ව්‍යසනය
+common.ideas,diversity,تنوع,විවිධත්වය
+common.ideas,duty,واجب,රාජකාරිය
+common.ideas,evolution,تطور,පරිණාමය
+common.ideas,expression,تعبير,ප්‍රකාශනය
+common.ideas,frontier,حدود,දේශසීමාව
+common.ideas,gap,فجوة,පරතරය
+common.ideas,importance,أهمية,වැදගත්කම
+common.ideas,influence,نفوذ,
+common.ideas,instruction,تعليمات,උපදෙස්
+common.ideas,issue,قضية,ගැටලුව
+common.ideas,landscape,منظر طبيعي,භූදර්ශනය
+common.ideas,legend,أسطورة,ජනප්‍රවාදය
+common.ideas,limit,حد أقصى,සීමාව
+common.ideas,location,موقع,ස්ථානය
+common.ideas,loyalty,ولاء,පක්ෂපාතිත්වය
+common.ideas,material,مادة,ද්‍රව්‍යය
+common.ideas,method,طريقة,ක්‍රමය
+common.ideas,motion,حركة,චලනය
+common.ideas,mystery,لغز,අභිරහස
+common.ideas,necessity,ضرورة,අවශ්‍යතාවය
+common.ideas,obstacle,عقبة,බාධාව
+common.ideas,occasion,مناسبة,අවස්ථාව
+common.ideas,origin,أصل,ආරම්භය
+common.ideas,permission,إذن,අවසරය
+common.ideas,personality,شخصية,පෞරුෂය
+common.ideas,principle,مبدأ,ප්‍රතිපත්තිය
+common.ideas,priority,أولوية,ප්‍රමුඛතාවය
+common.ideas,process,عملية,ක්‍රියාවලිය
+common.ideas,progress,تقدم,ප්‍රගතිය
+common.ideas,reality,واقع,යථාර්ථය
+common.ideas,rumor,إشاعة,කටකතාව
+common.ideas,scene,مشهد,දර්ශනය
+common.ideas,shortcut,اختصار,කෙටිපාර
+common.ideas,standard,معيار,ප්‍රමිතිය
+common.ideas,statement,بيان,ප්‍රකාශය
+common.ideas,strategy,استراتيجية,උපායමාර්ගය
+common.ideas,stress,ضغط نفسي,
+common.ideas,suggestion,اقتراح,යෝජනාව
+common.ideas,support,دعم,සහයෝගය
+common.ideas,target,هدف,ඉලක්කය
+common.ideas,tendency,ميل,ප්‍රවණතාවය
+common.ideas,variety,تنوع,ප්‍රභේදය
+common.ideas,virtue,فضيلة,ගුණධර්මය
+common.objects,barrel,برميل,පීප්පය
+common.objects,chain,سلسلة,දම්වැල
+common.objects,edge,حافة,දාරය
+common.people,audience,جمهور,ප්‍රේක්ෂකාගාරය
+common.people,author,مؤلف,කතුවරයා
+common.people,buyer,مشتري,ගැනුම්කරු
+common.people,gardener,بستاني,උයන්පල්ලා
+common.qualities,curved,منحنٍ,වක්‍ර
+common.qualities,digital,رقمي,ඩිජිටල්
+common.qualities,ordinary,عادي,සාමාන්‍ය
+common.qualities,pure,نقي,පිවිතුරු
+common.qualities,weak,ضعيف,දුර්වල
+common.verbs,avoid,يتجنب,වළකිනවා
+common.verbs,freeze,يتجمد,මිදෙනවා
+common.verbs,yawn,تثاؤب,ඈනුම්අරිනවා
+home.bathroom,faucet,حنفية,කරාමය
+home.cooking_tools,griddle,صاج,තැටිය
+home.cooking_tools,saucepan,قدر صغير,සාස්පාන
+home.cooking_tools,sieve,منخل,පෙරනය
+home.cooking_tools,wok,مقلاة صينية,
+home.doors_windows,doormat,ممسحة الباب,පාපිස්ස
+home.doors_windows,doorstep,عتبة,එළිපත්ත
+home.garden_clean,cobweb,خيط العنكبوت,මකුළුදැල
+home.garden_clean,dust,غبار,දූවිලි
+home.garden_clean,seedling,شتلة,පැළය
+home.garden_clean,sweeping,كنس,අතුගෑම
+home.house_rooms,antenna,هوائي,ඇන්ටෙනාව
+home.house_rooms,buckle,إبزيم,ගාංචුව
+home.house_rooms,cabin,كوخ,කුටිය
+home.house_rooms,canvas,قماش الرسم,කැන්වසය
+home.house_rooms,cork,فلين,කිරළ
+home.house_rooms,funnel,قمع,පුනීලය
+home.house_rooms,furnace,فرن صهر,උදුන
+home.house_rooms,hook,خطاف,කොක්ක
+home.house_rooms,ink,حبر,තීන්ත
+home.house_rooms,knot,عقدة,ගැටය
+home.house_rooms,lobby,ردهة,
+home.house_rooms,pebble,حصاة,ගල්කැටය
+home.house_rooms,tenant,مستأجر,කුලීකරු
+home.house_rooms,threshold,عتبة,එළිපත්ත
+home.house_rooms,veranda,شرفة مظللة,බරාඳය
+home.house_rooms,whistle,صفارة,නළාව
+home.tools_repair,chisel,إزميل,නියන
+home.tools_repair,pump,مضخة,පොම්පය
+home.tools_repair,roller,أسطوانة طلاء,රෝලරය
+home.tools_repair,workshop,ورشة,වැඩපළ
+life.appearance,bald,أصلع,තට්ට
+life.appearance,chubby,ممتلئ,තරබාරු
+life.appearance,elderly,مسن,වැඩිහිටි
+life.appearance,middle-aged,في منتصف العمر,මැදිවියේ
+life.appearance,mustache,شارب,උඩුරැවුල
+life.appearance,slim,نحيف,සිහින්
+life.body_health,allergy,حساسية,ආසාත්මිකතාවය
+life.body_health,antibiotic,مضاد حيوي,ප්‍රතිජීවකය
+life.body_health,asthma,ربو,ඇදුම
+life.body_health,bladder,مثانة,මුත්‍රාශය
+life.body_health,blister,بثرة,දියපට්ටය
+life.body_health,cartilage,غضروف,කාටිලේජය
+life.body_health,cholesterol,كوليسترول,කොලෙස්ටරෝල්
+life.body_health,diabetes,سكري,දියවැඩියාව
+life.body_health,digestion,هضم,ජීර්ණය
+life.body_health,disease,مرض,රෝගය
+life.body_health,earlobe,شحمة الأذن,කන්පෙත්ත
+life.body_health,flu,إنفلونزا,ඉන්ෆ්ලුවෙන්සා
+life.body_health,footprint,أثر قدم,පාසටහන
+life.body_health,gland,غدة,ග්‍රන්ථිය
+life.body_health,hiccup,حازوقة,ඉක්කාව
+life.body_health,hormone,هرمون,හෝමෝනය
+life.body_health,infection,عدوى,ආසාදනය
+life.body_health,inflammation,التهاب,ප්‍රදාහය
+life.body_health,ligament,رباط,බන්ධනිය
+life.body_health,lymph,لمف,වසා
+life.body_health,migraine,صداع نصفي,ඉරුවාරදය
+life.body_health,neuron,عصبون,නියුරෝනය
+life.body_health,nostril,منخر,නාස්පුඩුව
+life.body_health,osteoporosis,هشاشة العظام,ඔස්ටියෝපොරෝසිස්
+life.body_health,physiotherapy,علاج طبيعي,භෞතචිකිත්සාව
+life.body_health,pneumonia,التهاب رئوي,නියුමෝනියාව
+life.body_health,rehabilitation,إعادة تأهيل,පුනරුත්ථාපනය
+life.body_health,scar,ندبة,කැළල
+life.body_health,tonsil,لوزة,සෙම්ගෙඩි
+life.clothing,cloak,عباءة,සළුව
+life.clothing,denim,جينز قماش,ඩෙනිම්
+life.clothing,flipflops,شبشب,සෙරෙප්පු
+life.clothing,gown,ثوب سهرة,
+life.clothing,handbag,حقيبة يد,අත්බෑගය
+life.clothing,jersey,قميص رياضي,ජර්සිය
+life.clothing,mask,قناع,වෙස්මුහුණ
+life.cooking_methods,fill,يحشو,පුරවනවා
+life.cooking_methods,grate,يبشر,ගානවා
+life.cooking_methods,grind,يطحن,අඹරනවා
+life.cooking_methods,soak,ينقع,පොඟවනවා
+life.cooking_methods,spread,يدهن,තවරනවා
+life.cooking_methods,squeeze,يعصر,මිරිකනවා
+life.cooking_methods,strain,يصفي,පෙරනවා
+life.dairy_bakery,cupcake,كعكة صغيرة,කප්කේක්
+life.dairy_bakery,lassi,لبن مخيض,ලස්සි
+life.dairy_bakery,pastry,معجنات,පේස්ට්‍රි
+life.feelings,ambition,طموح,අභිලාෂය
+life.feelings,boredom,ملل,කම්මැලිකම
+life.feelings,curiosity,فضول,කුතුහලය
+life.feelings,empathy,تعاطف,සහකම්පනය
+life.feelings,jealousy,غيرة,ඊර්ෂ්‍යාව
+life.feelings,loneliness,وحدة,තනිකම
+life.feelings,mercy,رحمة,කරුණාව
+life.feelings,nostalgia,حنين,අතීතකාමය
+life.feelings,patience,صبر,ඉවසීම
+life.feelings,relief,ارتياح,සහනය
+life.feelings,shame,خجل,ලැජ්ජාව
+life.food_drink,aroma,رائحة عطرة,සුවඳ
+life.food_drink,gravy,مرق اللحم,හොද්ද
+life.food_drink,honeycomb,قرص عسل,මීවදය
+life.food_drink,pepper,فلفل,ගම්මිරිස්
+life.food_drink,porridge,عصيدة,කැඳ
+life.food_drink,preserve,يحفظ,සුරකිනවා
+life.food_drink,tofu,توفو,ටෝෆු
+life.greetings_manners,acknowledge,يعترف,පිළිගන්නවා
+life.greetings_manners,appreciate,يقدّر,අගයනවා
+life.greetings_manners,dignity,كرامة,
+life.greetings_manners,esteem,احترام,
+life.greetings_manners,farewell,وداع,සමුගැනීම
+life.greetings_manners,fine,بخير,හොඳයි
+life.greetings_manners,formal,رسمي,විධිමත්
+life.greetings_manners,gesture,إيماءة,අභිනය
+life.greetings_manners,introduction,تعريف,හැඳින්වීම
+life.greetings_manners,manners,آداب,ආචාරධර්ම
+life.greetings_manners,mister,سيد,මහතා
+life.greetings_manners,offer,عرض,දීමනාව
+life.greetings_manners,okay,حسنًا,හරි
+life.greetings_manners,politeness,تهذيب,විනීතකම
+life.greetings_manners,praise,مديح,ප්‍රශංසාකරනවා
+life.hobbies,ballet,باليه,බැලේ
+life.hobbies,meditation,تأمل,භාවනාව
+life.hobbies,origami,أوريغامي,ඔරිගාමි
+life.hobbies,parade,موكب,පෙළපාලිය
+life.hobbies,rehearsal,بروفة,පෙරහුරුව
+life.hobbies,riddle,لغز,තේරවිල්ල
+life.kids_play,bubbles,فقاعات,බුබුළු
+life.kids_play,cartoon,رسوم متحركة,කාටූනය
+life.kids_play,see-saw,أرجوحة متوازنة,සීසෝව
+life.meat_fish,broiler,دجاج لحم,බ්‍රොයිලර්
+life.meat_fish,oyster,محار,බෙල්ලා
+life.meat_fish,ribs,أضلاع,ඉළඇට
+life.medical,capsule,كبسولة,කරල
+life.medical,checkup,فحص دوري,පරීක්ෂාව
+life.medical,crutch,عكاز,කිහිලිකරුව
+life.medical,stethoscope,سماعة طبية,වෙදනළාව
+life.medical,syringe,حقنة,සිරින්ජය
+life.personal_care,sunglasses,نظارة شمسية,අව්කණ්ණාඩි
+life.personality,adventurous,مغامر,වික්‍රමාන්විත
+life.personality,emotional,عاطفي,හැඟීම්බර
+life.personality,impatient,قليل الصبر,නොඉවසිලිමත්
+life.personality,rude,فظ,අවිනීත
+life.personality,sensitive,حساس,සංවේදී
+life.personality,serious,جاد,බරපතල
+life.personality,talkative,ثرثار,කටකාර
+life.produce,asparagus,هليون,හාතාවාරිය
+life.produce,blueberry,توت أزرق,බ්ලූබෙරි
+life.produce,citrus,حمضيات,පැඟිරි
+life.produce,fennel,شمر,මහදුරු
+life.produce,kiwi,كيوي,කිවි
+life.produce,leek,كراث,ලීක්ස්
+life.produce,mushroom,فطر,බිම්මල්
+life.produce,rind,قشرة,පොත්ත
+life.produce,ripe,ناضج,ඉදුණු
+life.produce,unripe,غير ناضج,අමු
+life.relationships,clan,عشيرة,වංශය
+life.relationships,companion,رفيق,සගයා
+life.relationships,daughter-in-law,زوجة الابن,ලේලි
+life.relationships,father-in-law,حما,
+life.relationships,firstborn,بكر,කුළුඳුල්
+life.relationships,granddaughter,حفيدة,මිනිබිරිය
+life.relationships,grandson,حفيد,මුනුබුරා
+life.relationships,guardian,وصي,භාරකරු
+life.relationships,kin,أقارب,ඥාතීන්
+life.relationships,lineage,نسب,පරම්පරාව
+life.relationships,mother-in-law,حماة,නැන්දම්මා
+life.relationships,sister-in-law,أخت الزوج,නෑනා
+life.relationships,son-in-law,زوج الابنة,බෑනා
+life.relationships,stepfather,زوج الأم,සුළුපියා
+life.relationships,stepmother,زوجة الأب,කුඩම්මා
+life.relationships,toddler,طفل صغير,සිඟිත්තා
+life.restaurant,complimentary,مجاني,නොමිලේ
+life.senses,blunt,غير حاد,මොට
+life.senses,cool,بارد منعش,සිසිල්කරනවා
+life.senses,dull,باهت,මලානික
+life.senses,echo,صدى,දෝංකාරය
+life.senses,shine,لمعان,දීප්තිය
+life.senses,stench,رائحة كريهة,දුගඳ
+life.senses,sticky,لزج,ඇලෙනසුලු
+life.senses,tasteless,بلا طعم,නීරස
+life.shopping,cart,عربة تسوق,කරත්තය
+life.shopping,catalog,كتالوج,නාමාවලිය
+life.shopping,compensation,تعويض,වන්දිය
+life.shopping,defective,معيب,දෝෂසහිත
+life.shopping,durable,متين,කල්පවතින
+life.shopping,exchange,استبدال,හුවමාරුව
+life.shopping,extravagant,مسرف,නාස්තිකාර
+life.shopping,frugal,مقتصد,අරපිරිමැසුම්දායක
+life.shopping,inventory,مخزون,තොගය
+life.shopping,rebate,خصم,
+life.shopping,reimbursement,سداد,ප්‍රතිපූර්ණය
+life.shopping,subscription,اشتراك,දායකත්වය
+life.shopping,transaction,معاملة,ගනුදෙනුව
+life.shopping,wholesale,بالجملة,තොග
+life.spices_grains,asafoetida,حلتيت,පෙරුම්කායම්
+life.spices_grains,basil,ريحان,මදුරුතලා
+life.sweets_snacks,custard,كاسترد,කස්ටඩ්
+life.sweets_snacks,jelly,هلام,ජෙලි
+life.sweets_snacks,laddu,لادو,ලඩ්ඩු
+life.sweets_snacks,lollipop,مصاصة,ලොලිපොප්
+life.sweets_snacks,toffee,توفي,ටොෆි
+phrases.opinion,exactly,بالضبط,හරියටම
+phrases.reply,actually,بعبارة أخرى,ඇත්තටම
+phrases.reply,anyway,على أي حال,කොහොමවුණත්
+phrases.reply,basically,في الأساس,මූලිකවම
+phrases.reply,meanwhile,كيف تسير الأمور,අතරතුර
+phrases.wishes,congratulations,تهانينا,සුබපැතුම්
+study.adjectives,able,قادر,
+study.adjectives,absent,غائب,නොපැමිණි
+study.adjectives,abundant,وفير,බහුල
+study.adjectives,aggressive,عدواني,ආක්‍රමණශීලී
+study.adjectives,barren,قاحل,නිසරු
+study.adjectives,blank,فارغ,හිස්
+study.adjectives,cautious,حذر,සුපරීක්ෂාකාරී
+study.adjectives,certain,مؤكد,නිශ්චිත
+study.adjectives,cozy,مريح ودافئ,සුවපහසු
+study.adjectives,crooked,أعوج,ඇද
+study.adjectives,decent,لائق,විනීත
+study.adjectives,delicate,رقيق,සියුම්
+study.adjectives,eager,متحمس,උද්යෝගිමත්
+study.adjectives,faint,خافت,මඳ
+study.adjectives,fancy,فاخر,
+study.adjectives,frank,صريح,
+study.adjectives,graceful,رشيق,ලාලිත්‍යමය
+study.adjectives,grumpy,نكد,නුරුස්නා
+study.adjectives,immense,شاسع,අතිවිශාල
+study.adjectives,joyful,مبتهج,ප්‍රීතිමත්
+study.adjectives,mighty,جبار,බලවත්
+study.adjectives,noisy,صاخب,ඝෝෂාකාරී
+study.adjectives,sneaky,ماكر,කපටි
+study.adjectives,stiff,متيبس,
+study.adjectives,sturdy,متين,
+study.adjectives,vivid,زاهٍ,විචිත්‍ර
+study.adjectives,wicked,شرير,දුෂ්ට
+study.adverbs,later,لاحقا,පසුව
+study.adverbs,really,حقا,ඇත්තටම
+study.business,boss,رئيس,ප්‍රධානියා
+study.business,competitor,منافس,තරඟකරු
+study.business,expense,مصروف,වියදම
+study.business,headquarters,المقر الرئيسي,මූලස්ථානය
+study.business,income,دخل,ආදායම
+study.business,loss,خسارة,පාඩුව
+study.business,negotiation,تفاوض,සාකච්ඡාව
+study.business,overtime,ساعات إضافية,අතිකාල
+study.business,promotion,ترقية,උසස්වීම
+study.business,sales,مبيعات,විකුණුම්
+study.business,shareholder,مساهم,කොටස්කරු
+study.business,vacancy,وظيفة شاغرة,පුරප්පාඩුව
+study.calendar,bimonthly,كل شهرين,ද්විමාසික
+study.computing,algorithm,خوارزمية,ඇල්ගොරිතමය
+study.computing,bug,خلل برمجي,දෝෂය
+study.computing,chat,دردشة,කතාබහ
+study.computing,firewall,جدار ناري,ගිනිපවුර
+study.computing,hyperlink,رابط تشعبي,අධිසබැඳිය
+study.computing,login,تسجيل الدخول,පිවිසුම
+study.computing,motherboard,اللوحة الأم,මව්පුවරුව
+study.computing,paste,لصق,අලවනවා
+study.documents,notary,كاتب عدل,නොතාරිස්
+study.documents,photocopy,نسخة مصورة,ඡායාපිටපත
+study.exams_study,essay,مقال,රචනය
+study.exams_study,seminar,ندوة,සම්මන්ත්‍රණය
+study.exams_study,thesis,أطروحة,නිබන්ධනය
+study.exams_study,tuition,دروس خصوصية,ටියුෂන්
+study.media_news,comedy,كوميديا,ප්‍රහසනය
+study.media_news,film,فيلم,චිත්‍රපටය
+study.media_news,reporter,مراسل,වාර්තාකරු
+study.media_news,series,مسلسل,මාලාව
+study.media_news,share,مشاركة,බෙදාගන්නවා
+study.prepositions,against,ضد,විරුද්ධව
+study.prepositions,along,على طول,දිගේ
+study.prepositions,beyond,ما وراء,ඔබ්බට
+study.prepositions,except,ما عدا,හැර
+study.prepositions,including,بما في ذلك,ඇතුළුව
+study.prepositions,into,إلى داخل,තුළට
+study.prepositions,over,فوق,ඉහළින්
+study.quantities,couple,اثنان,යුවළ
+study.quantities,every,كل,සෑම
+study.quantities,extra,إضافي,අමතර
+study.quantities,gallon,جالون,ගැලුම
+study.quantities,mile,ميل,සැතපුම
+study.quantities,most,معظم,වැඩිම
+study.quantities,ounce,أونصة,අවුන්සය
+study.quantities,part,جزء,කොටස
+study.quantities,pound,رطل,රාත්තල
+study.quantities,several,عدة,කිහිපයක්
+study.quantities,tonne,طن,ටොන්
+study.quantities,whole,كامل,සම්පූර්ණ
+study.questions_pron,another,آخر,වෙනත්
+study.questions_pron,any,أي,ඕනෑම
+study.questions_pron,anyone,أي شخص,
+study.questions_pron,both,كلاهما,දෙකම
+study.questions_pron,everybody,الجميع,
+study.questions_pron,myself,نفسي,මමම
+study.questions_pron,other,آخر,අනෙක්
+study.questions_pron,others,آخرون,අනුන්
+study.questions_pron,ours,لنا,
+study.questions_pron,ourselves,أنفسنا,අපිම
+study.questions_pron,somebody,شخص ما,
+study.questions_pron,somewhere,مكان ما,කොහේහරි
+study.questions_pron,theirs,لهم,
+study.questions_pron,themselves,أنفسهم,ඔවුන්ම
+study.questions_pron,whose,لمن,කාගේ
+study.questions_pron,yourself,نفسك,ඔබම
+study.school,abacus,معداد,ඇබකසය
+study.school,attendance,حضور,පැමිණීම
+study.school,locker,خزانة صغيرة,ලොකරය
+study.school,protractor,منقلة,කෝණමානය
+study.science_lab,acid,حمض,අම්ලය
+study.science_lab,alkali,قلوي,භෂ්මය
+study.science_lab,chemical,مادة كيميائية,රසායනිකය
+study.science_lab,conclusion,استنتاج,නිගමනය
+study.science_lab,evaporation,تبخر,වාෂ්පීකරණය
+study.science_lab,evidence,دليل,සාක්ෂිය
+study.science_lab,freezing,تجمد,මිදීම
+study.science_lab,lens,عدسة,කාචය
+study.science_lab,melting,انصهار,දියවීම
+study.science_lab,pendulum,بندول,අවලම්බය
+study.science_lab,prism,منشور,ප්‍රිස්මය
+study.subjects,accounting,المحاسبة,ගිණුම්කරණය
+study.subjects,archaeology,علم الآثار,පුරාවිද්‍යාව
+study.subjects,calculus,التفاضل والتكامل,කලනය
+study.subjects,commerce,التجارة,වාණිජ්‍යය
+study.subjects,ethics,الأخلاق,ආචාරධර්ම
+study.subjects,trigonometry,حساب المثلثات,ත්‍රිකෝණමිතිය
+study.verbs_daily,abandon,يهجر,අතහරිනවා
+study.verbs_daily,absorb,يمتص,උරාගන්නවා
+study.verbs_daily,adjust,يضبط,සකසනවා
+study.verbs_daily,arrange,يرتب,අසුරනවා
+study.verbs_daily,attach,يرفق,අමුණනවා
+study.verbs_daily,bind,يربط,බඳිනවා
+study.verbs_daily,bury,يدفن,වළලනවා
+study.verbs_daily,capture,يأسر,අල්ලනවා
+study.verbs_daily,cheat,يغش,රවටනවා
+study.verbs_daily,chew,يمضغ,හපනවා
+study.verbs_daily,crush,يسحق,තළනවා
+study.verbs_daily,decay,يتعفن,දිරනවා
+study.verbs_daily,demand,يطالب,ඉල්ලුම
+study.verbs_daily,distribute,يوزّع,බෙදනවා
+study.verbs_daily,dodge,يتفادى,මගහරිනවා
+study.verbs_daily,drag,يسحب,අදිනවා
+study.verbs_daily,earn,يكسب,උපයනවා
+study.verbs_daily,educate,يعلّم,උගන්වනවා
+study.verbs_daily,elect,ينتخب,තෝරනවා
+study.verbs_daily,embrace,يعانق,වැළඳගන්නවා
+study.verbs_daily,emerge,يظهر,මතුවෙනවා
+study.verbs_daily,endure,يتحمل,ඉවසනවා
+study.verbs_daily,enjoy,يستمتع,විඳිනවා
+study.verbs_daily,examine,يفحص,පිරික්සනවා
+study.verbs_daily,exist,يوجد,පවතිනවා
+study.verbs_daily,explode,ينفجر,පුපුරනවා
+study.verbs_daily,fade,يتلاشى,මැකෙනවා
+study.verbs_daily,fetch,يجلب,ගෙනෙනවා
+study.verbs_daily,frighten,يخيف,බියගන්වනවා
+study.verbs_daily,hesitate,يتردد,පැකිළෙනවා
+study.verbs_daily,hug,يعانق,
+study.verbs_daily,identify,يحدد,හඳුනාගන්නවා
+study.verbs_daily,indicate,يشير,පෙන්වනවා
+study.verbs_daily,inform,يخبر,දන්වනවා
+study.verbs_daily,inspect,يفحص,
+study.verbs_daily,inspire,يلهم,පොළඹවනවා
+study.verbs_daily,invent,يخترع,නිපදවනවා
+study.verbs_daily,knit,يحيك,ගොතනවා
+study.verbs_daily,lick,يلعق,ලෙවකනවා
+study.verbs_daily,locate,يحدد موقع,සොයාගන්නවා
+study.verbs_daily,mumble,يتمتم,මුමුණනවා
+study.verbs_daily,obtain,يحصل,ලබාගන්නවා
+study.verbs_daily,overcome,يتغلب,ජයගන්නවා
+study.verbs_daily,persuade,يقنع,
+study.verbs_daily,pierce,يثقب,විදිනවා
+study.verbs_daily,pinch,يقرص,කොනිත්තනවා
+study.verbs_daily,pretend,يتظاهر,රඟපානවා
+study.verbs_daily,prevent,يمنع,වළක්වනවා
+study.verbs_daily,recognize,يتعرف,
+study.verbs_daily,release,يطلق سراح,මුදාහරිනවා
+study.verbs_daily,remain,يبقى,රැඳෙනවා
+study.verbs_daily,request,يطلب,ඉල්ලීම
+study.verbs_daily,rinse,يشطف,සෝදනවා
+study.verbs_daily,roar,يزأر,ගොරවනවා
+study.verbs_daily,rotate,يدور,කරකවනවා
+study.verbs_daily,rub,يفرك,අතුල්ලනවා
+study.verbs_daily,scatter,يبعثر,විසුරුවනවා
+study.verbs_daily,scratch,يخدش,සූරනවා
+study.verbs_daily,shiver,يرتجف,වෙව්ලනවා
+study.verbs_daily,shrink,يتقلص,හැකිළෙනවා
+study.verbs_daily,sigh,يتنهد,සුසුම්ලනවා
+study.verbs_daily,spill,يسكب,හලනවා
+study.verbs_daily,split,يشق,පැළුම
+study.verbs_daily,suffer,يعاني,විඳවනවා
+study.verbs_daily,tickle,يدغدغ,කිතිකවනවා
+study.verbs_daily,tolerate,يتحمل,
+study.verbs_daily,tremble,يرتعش,
+study.verbs_daily,urge,يحث,
+study.verbs_daily,weave,ينسج,වියනවා
+study.verbs_daily,wipe,يمسح,පිසිනවා
+study.verbs_daily,wrap,يلفّ,ඔතනවා
+study.verbs_mind,admire,يعجب,අගයනවා
+study.verbs_mind,regret,يندم,පසුතැවෙනවා
+study.verbs_mind,solve,يحل,විසඳනවා
+study.verbs_motion,escape,يهرب,පලායෑම
+study.verbs_motion,spin,يدور,කැරකෙනවා
+world.birds_insects,centipede,ذات المئة,පත්තෑයා
+world.birds_insects,cocoon,شرنقة,කෝෂය
+world.birds_insects,cuckoo,وقواق,කොහා
+world.birds_insects,dragonfly,يعسوب,බත්කූරා
+world.birds_insects,kingfisher,رفراف,පිළිහුඩුවා
+world.birds_insects,moth,عثة,සලබයා
+world.birds_insects,stork,لقلق,කොකා
+world.birds_insects,swallow,سنونو,ගිලිනවා
+world.birds_insects,termite,نمل أبيض,වේයා
+world.birds_insects,wasp,دبور,දෙබරා
+world.birds_insects,woodpecker,نقار الخشب,කෑරලා
+world.birds_insects,worm,دودة,පණුවා
+world.buildings_places,cemetery,مقبرة,කනත්ත
+world.buildings_places,cottage,كوخ,පැල්පත
+world.buildings_places,fort,حصن,බලකොටුව
+world.buildings_places,gallery,معرض,කලාගාරය
+world.buildings_places,ramp,منحدر,බෑවුම
+world.city_directions,lane,زقاق,පටුමග
+world.city_directions,pedestrian,مشاة,පදිකයා
+world.city_directions,roundabout,دوار,වටරවුම
+world.city_directions,signboard,لافتة,නාමපුවරුව
+world.city_directions,suburb,ضاحية,උපනගරය
+world.city_directions,town,بلدة,නගරය
+world.common_01,additional,إضافي,අතිරේක
+world.common_01,age,عمر,වයස
+world.common_01,air,هواء,වාතය
+world.common_01,album,ألبوم,ඇල්බමය
+world.common_01,alone,وحيد,තනිවම
+world.common_01,bad,سيء,නරක
+world.common_01,best,الأفضل,හොඳම
+world.common_01,body,جسم,ශරීරය
+world.common_01,case,حالة,සිද්ධිය
+world.common_01,cause,سبب,හේතුව
+world.common_01,character,شخصية,චරිතය
+world.common_01,children,أطفال,දරුවන්
+world.common_01,crazy,مجنون,පිස්සු
+world.common_01,culture,ثقافة,සංස්කෘතිය
+world.common_01,decision,قرار,තීරණය
+world.common_01,difference,فرق,වෙනස
+world.common_01,different,مختلف,වෙනස්
+world.common_01,event,حدث,සිදුවීම
+world.common_01,experience,خبرة,අත්දැකීම
+world.common_01,favorite,مفضل,ප්‍රියතම
+world.common_01,female,أنثى,ගැහැණු
+world.common_01,final,نهائي,අවසාන
+world.common_01,food,طعام,ආහාරය
+world.common_01,future,مستقبل,අනාගතය
+world.common_01,growth,نمو,වර්ධනය
+world.common_01,industry,صناعة,කර්මාන්තය
+world.common_01,information,معلومات,තොරතුරු
+world.common_01,king,ملك,රජු
+world.common_01,large,كبير,විශාල
+world.common_01,level,مستوى,මට්ටම
+world.common_01,life,حياة,ජීවිතය
+world.common_01,list,قائمة,ලැයිස්තුව
+world.common_01,little,صغير,කුඩා
+world.common_01,local,محلي,දේශීය
+world.common_01,main,رئيسي,ප්‍රධාන
+world.common_01,model,نموذج,ආකෘතිය
+world.common_01,modern,حديث,නවීන
+world.common_01,moment,لحظة,මොහොත
+world.common_01,movement,حركة,චලනය
+world.common_01,movie,فيلم,චිත්‍රපටය
+world.common_01,natural,طبيعي,ස්වභාවික
+world.common_01,note,ملاحظة,සටහන
+world.common_01,past,ماضي,අතීතය
+world.common_01,perfect,مثالي,පරිපූර්ණ
+world.common_01,performance,أداء,කාර්යසාධනය
+world.common_01,personal,شخصي,පෞද්ගලික
+world.common_01,place,مكان,ස්ථානය
+world.common_01,point,نقطة,ලක්ෂ්‍යය
+world.common_01,position,موضع,පිහිටීම
+world.common_01,positive,إيجابي,ධනාත්මක
+world.common_01,private,خاص,
+world.common_01,public,عام,පොදු
+world.common_01,range,نطاق,පරාසය
+world.common_01,real,حقيقي,සැබෑ
+world.common_01,recent,حديث,මෑත
+world.common_01,response,استجابة,ප්‍රතිචාරය
+world.common_01,role,دور,භූමිකාව
+world.common_01,section,قسم,අංශය
+world.common_01,sense,حاسة,සංවේදනය
+world.common_01,side,جانب,පැත්ත
+world.common_01,similar,مشابه,සමාන
+world.common_01,site,موقع,අඩවිය
+world.common_01,social,اجتماعي,සමාජීය
+world.common_01,specific,محدد,විශේෂිත
+world.common_01,thing,شيء,දෙය
+world.common_01,track,مسار,පථය
+world.common_01,version,نسخة,අනුවාදය
+world.common_01,western,غربي,බටහිර
+world.countries,palestine,فلسطين,පලස්තීනය
+world.countries,ukraine,أوكرانيا,යුක්රේනය
+world.environment,alley,زقاق,පටුමග
+world.environment,chip,رقاقة,චිපය
+world.environment,compost,سماد عضوي,කොම්පෝස්ට්
+world.environment,cursor,مؤشر,කර්සරය
+world.environment,hostel,نزل,
+world.environment,neutron,نيوترون,නියුට්‍රෝනය
+world.environment,nucleus,نواة,න්‍යෂ්ටිය
+world.environment,pavilion,جناح,මණ්ඩපය
+world.environment,plasma,بلازما,ප්ලාස්මා
+world.environment,sewer,مجرى,කාණුව
+world.environment,shed,سقيفة,මඩුව
+world.environment,snowflake,ندفة ثلج,හිමපියල්ල
+world.environment,whirlwind,دوامة هوائية,සුළිසුළඟ
+world.farm,pesticide,مبيد حشري,පළිබෝධනාශකය
+world.farm,rural,ريفي,ග්‍රාමීය
+world.farm,sickle,منجل,දෑකැත්ත
+world.farm_pets,cowshed,حظيرة بقر,ගවගාල
+world.farm_pets,pony,مهر,පෝනියා
+world.farm_pets,stable,إسطبل,ඉස්තාලය
+world.geography,algae,طحلب,ඇල්ගී
+world.geography,cavern,كهف كبير,
+world.geography,crater,فوهة,ආවාටය
+world.geography,equator,خط الاستواء,සමකය
+world.geography,gorge,مضيق جبلي,දුර්ගය
+world.geography,gulf,خليج,බොක්ක
+world.geography,hemisphere,نصف الكرة,අර්ධගෝලය
+world.geography,isthmus,برزخ,දේශසන්ධිය
+world.geography,lava,حمم,ලාවා
+world.geography,prairie,سهل عشبي,තෘණභූමිය
+world.geography,puddle,بركة صغيرة,දියකඩිත්ත
+world.geography,ridge,سلسلة جبلية,වැටිය
+world.geography,savanna,سافانا,සැවානා
+world.geography,slope,منحدر,බෑවුම
+world.geography,strait,مضيق,සමුද්‍රසන්ධිය
+world.geography,swamp,مستنقع,වගුර
+world.geography,tundra,توندرا,ටුන්ඩ්‍රා
+world.geography,wetland,أرض رطبة,තෙත්බිම
+world.geography,wildfire,حريق غابات,ලැව්ගින්න
+world.hotel_tourism,brochure,كتيب,අත්පත්‍රිකාව
+world.hotel_tourism,monument,نصب تذكاري,ස්මාරකය
+world.hotel_tourism,traveler,مسافر,
+world.jobs_sports,tournament,بطولة,තරඟාවලිය
+world.materials_shop,bracelet,سوار,වළල්ල
+world.materials_shop,earrings,أقراط,කරාබු
+world.materials_shop,jeweler,صائغ,රන්කරු
+world.plants_trees,marigold,قطيفة,දාස්පෙතියා
+world.plants_trees,peepal,تين مقدس,බෝගස
+world.plants_trees,sapling,شتلة,පැළය
+world.plants_trees,sprout,برعم,අංකුරය
+world.professions,clerk,موظف,ලිපිකරු
+world.professions,cyclist,دراج,පාපැදිකරු
+world.professions,designer,مصمم,නිර්මාණකරු
+world.professions,hairdresser,مصفف شعر,කරණවෑමියා
+world.professions,inspector,مفتش,පරීක්ෂක
+world.professions,librarian,أمين مكتبة,පුස්තකාලයාධිපති
+world.professions,lifeguard,منقذ سباحة,ජීවිතාරක්ෂකයා
+world.professions,merchant,تاجر,
+world.professions,miner,عامل منجم,පතල්කරු
+world.professions,potter,خزّاف,කුඹල්කරු
+world.professions,psychologist,عالم نفس,මනෝවිද්‍යාඥයා
+world.professions,shepherd,راعي,එඬේරා
+world.professions,weaver,نسّاج,වියන්නා
+world.professions,welder,لحّام,පෑස්සුම්කරු
+world.safety,rescue,إنقاذ,බේරාගැනීම
+world.sea_life,anchovy,أنشوجة,හාල්මැස්සා
+world.sea_life,aquarium,حوض أسماك,මින්මැදුර
+world.sea_life,eel,ثعبان البحر,ආඳා
+world.sea_life,herring,رنجة,හුරුල්ලා
+world.sea_life,mackerel,ماكريل,කුම්බලාවා
+world.sea_life,reef,شعاب,කොරල්පරය
+world.sea_life,squid,حبار,දැල්ලා
+world.sea_life,stingray,رعاد,මඩුවා
+world.shapes_sizes,medium,متوسط,මධ්‍යම
+world.shapes_sizes,spiral,حلزوني,සර්පිලාකාර
+world.space,mercury,عطارد,රසදිය
+world.space,neptune,نبتون,නෙප්චූන්
+world.space,uranus,أورانوس,යුරේනස්
+world.space,venus,الزهرة,සිකුරු
+world.sports_fitness,boxing,ملاكمة,බොක්සිං
+world.sports_fitness,kabaddi,كابادي,කබඩි
+world.sports_fitness,lap,لفة,වටය
+world.transport_travel,ferry,عبارة,පාරුව
+world.transport_travel,journey,رحلة طويلة,ගමන
+world.transport_travel,toll,رسوم الطريق,ගාස්තුව
+world.vehicles,boarding,صعود الطائرة,ගොඩවීම
+world.vehicles,checkpoint,نقطة تفتيش,මුරපොළ
+world.vehicles,gear,ناقل الحركة,ගියරය
+world.vehicles,pedal,دواسة,පැඩලය
+world.vehicles,van,شاحنة صغيرة,වෑන්
+world.vehicles,wagon,عربة,ගැල
+world.water_sea,canoe,قارب خفيف,ඔරුව
+world.water_sea,current,تيار مائي,දියවැල
+world.water_sea,foam,رغوة,පෙන
+world.water_sea,lagoon,بحيرة ساحلية,කලපුව
+world.water_sea,paddle,مجداف,හබල
+world.water_sea,pier,رصيف بحري,ජැටිය
+world.water_sea,raft,طوف,පහුර
+world.water_sea,whirlpool,دوامة ماء,දියසුළිය
+world.wild_animals,antler,قرن الغزال,අඟ
+world.wild_animals,baboon,بابون,බැබූන්
+world.wild_animals,cheetah,فهد,චීටා
+world.wild_animals,hippo,فرس النهر,හිපපොටේමස්
+world.wild_animals,hyena,ضبع,හයිනා
+world.wild_animals,llama,لاما,ලාමා
+world.wild_animals,mongoose,نمس,මුගටියා
+world.wild_animals,otter,قضاعة,දියබල්ලා
+world.wild_animals,porcupine,شيهم,ඉත්තෑවා
+world.wild_animals,rhino,وحيد القرن,
+world.workplace_tools,employer,صاحب عمل,සේවායෝජකයා
+world.workplace_tools,ledger,دفتر حسابات,ලෙජරය
+world.workplace_tools,scaffold,سقالة,පලංචිය
+world.workplace_tools,shift,مناوبة,මාරුවෙනවා
+world.workplace_tools,supervisor,مشرف,අධීක්ෂක
+world.workplace_tools,welding,لحام,පෑස්සුම
+common.objects,meal,وجبة,වේල
+common.objects,pea,بازلاء,මෑකරල්
+common.people,volunteer,متطوع,ස්වේච්ඡාසේවකයා
+world.wild_animals,iguana,إغوانا,තලගොයා
+common.objects,fountain,نافورة,උල්පත
+world.buildings_places,dome,قبة,ගෝලාකාරය
+study.school,atlas,أطلس,සිතියම්පොත
+study.verbs_daily,install,يثبت,ස්ථාපනය
+world.sea_life,perch,سمك الفرخ,පර්චසය
+study.questions_pron,each,كل واحد,එකිනෙක
+study.verbs_mind,surprise,يفاجئ,පුදුමකරනවා
+study.phone_comm,mute,كتم الصوت,ගොළු
+common.qualities,wild,بري,වනචාරී
+study.verbs_daily,polish,يلمّع,මදිනවා
+study.verbs_daily,gather,يجمع,එකතුකරනවා
+home.house_rooms,lift,مصعد,ඔසවනවා
+common.verbs,melt,يذوب,දියවෙනවා
+life.medical,drip,محلول وريدي,වෑහෙනවා
+study.verbs_daily,breathe,يتنفس,හුස්මගන්නවා
+study.verbs_daily,stare,يحدّق,බලාසිටිනවා
+study.verbs_daily,glance,يلقي نظرة,බලනවා
+study.verbs_daily,observe,يلاحظ,නිරීක්ෂණයකරනවා
+study.verbs_daily,disappear,يختفي,නොපෙනීයනවා
+study.verbs_daily,vanish,يختفي,අතුරුදහන්වෙනවා
+study.verbs_daily,survive,ينجو,බේරෙනවා
+common.verbs,continue,يستمر,දිගටමකරනවා
+study.verbs_daily,wait,ينتظر,
+study.verbs_daily,pursue,يلاحق,ලුහුබඳිනවා
+study.verbs_daily,flee,يهرب,පලායනවා
+study.verbs_daily,reach,يصل إلى,ළඟාවෙනවා
+study.verbs_daily,rush,يندفع,දුවනවා
+study.verbs_mind,dream,يحلم,සිහිනය
+study.verbs_mind,expect,يتوقع,බලාපොරොත්තුවෙනවා
+study.verbs_mind,suspect,يشك,සැකකරනවා
+study.verbs_mind,suppose,يفترض,සිතනවා
+study.verbs_daily,assume,يفترض,උපකල්පනයකරනවා
+study.verbs_mind,predict,يتنبأ,පුරෝකථනයකරනවා
+study.verbs_daily,estimate,يقدر,ඇස්තමේන්තුකරනවා
+study.verbs_daily,prove,يثبت,ඔප්පුකරනවා
+study.verbs_daily,describe,يصف,විස්තරකරනවා
+study.verbs_daily,suggest,يقترح,යෝජනාකරනවා
+study.verbs_daily,propose,يقترح,
+common.verbs,allow,يسمح,ඉඩදෙනවා
+study.verbs_daily,forbid,يحظر,තහනම්කරනවා
+common.verbs,refuse,يرفض,ප්‍රතික්ෂේපකරනවා
+study.verbs_daily,reject,يرفض,ප්‍රතික්ෂේපකරනවා
+study.verbs_daily,oppose,يعارض,විරුද්ධවෙනවා
+study.verbs_daily,argue,يجادل,තර්කකරනවා
+common.verbs,forgive,يسامح,සමාවදෙනවා
+study.verbs_daily,complain,يشتكي,පැමිණිලිකරනවා
+study.verbs_daily,encourage,يشجع,දිරිමත්කරනවා
+study.verbs_daily,convince,يقنع,ඒත්තුගන්වනවා
+study.verbs_daily,amaze,يذهل,මවිතකරනවා
+study.verbs_daily,obey,يطيع,කීකරුවෙනවා
+study.verbs_daily,connect,يوصل,සම්බන්ධකරනවා
+study.verbs_daily,combine,يدمج,
+study.verbs_daily,separate,يفصل,වෙන්කරනවා
+study.verbs_daily,replace,يستبدل,ආදේශකරනවා
+study.verbs_daily,develop,يطور,සංවර්ධනයකරනවා
+common.verbs,increase,يزيد,වැඩිකරනවා
+common.verbs,decrease,ينقص,අඩුකරනවා
+study.verbs_daily,reduce,يقلل,අඩුකරනවා
+study.verbs_daily,expand,يتوسع,පුළුල්වෙනවා
+study.verbs_daily,succeed,ينجح,සාර්ථකවෙනවා
+study.verbs_daily,manage,يدير,කළමනාකරණයකරනවා
+study.verbs_daily,compete,ينافس,තරඟකරනවා
+study.verbs_daily,cooperate,يتعاون,සහයෝගයෙන්වැඩකරනවා
+study.verbs_daily,participate,يشارك,සහභාගීවෙනවා
+study.verbs_daily,aim,يصوب,අරමුණ
+life.greetings_manners,excuse,عذر,නිදහසටකරුණ
+world.environment,font,خط,අකුරුරටාව
+home.house_rooms,hammock,أرجوحة شبكية,එල්ලෙනඇඳ
+world.vehicles,voyage,رحلة بحرية,මුහුදුගමන
