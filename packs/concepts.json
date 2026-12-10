@@ -590,6 +590,11 @@
    "en": "smart lock",
    "note": "electronic lock opened with a phone, code, or fingerprint"
   },
+  "smart_plug": {
+   "emoji": "🔌",
+   "en": "smart plug",
+   "note": "Wi‑Fi enabled outlet for remote control"
+  },
   "smart_toilet": {
    "emoji": "🚽",
    "en": "smart toilet",
@@ -3760,6 +3765,11 @@
   }
  },
  "home.garden_clean": {
+  "aerator": {
+   "emoji": "🌱",
+   "en": "aerator",
+   "note": "tool that perforates soil to improve air and water penetrati"
+  },
   "air_freshener": {
    "emoji": "🧴",
    "en": "air freshener",
@@ -4213,6 +4223,11 @@
    "en": "sprinkler",
    "note": ""
   },
+  "squeegee": {
+   "emoji": "🪟",
+   "en": "squeegee",
+   "note": "rubber-bladed tool for removing water from smooth surfaces"
+  },
   "stain_remover": {
    "emoji": "🧴",
    "en": "stain remover",
@@ -4233,6 +4248,11 @@
    "emoji": "",
    "en": "sweeping",
    "note": ""
+  },
+  "topiary": {
+   "emoji": "🌿",
+   "en": "topiary",
+   "note": "art of clipping shrubs into ornamental shapes"
   },
   "transplant": {
    "emoji": "",
@@ -4278,6 +4298,11 @@
    "emoji": "",
    "en": "window cleaner",
    "note": ""
+  },
+  "xeriscape": {
+   "emoji": "🏡",
+   "en": "xeriscape",
+   "note": "landscaping method that reduces or eliminates irrigation"
   }
  },
  "home.house_rooms": {
