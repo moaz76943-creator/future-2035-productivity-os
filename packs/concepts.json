@@ -358,6 +358,11 @@
    "en": "freezer",
    "note": ""
   },
+  "garage_door_opener": {
+   "emoji": "🚪",
+   "en": "garage door opener",
+   "note": "motor device that opens and closes a garage door"
+  },
   "garbage_disposal": {
    "emoji": "🗑️",
    "en": "garbage disposal",
@@ -501,6 +506,11 @@
    "en": "panel heater",
    "note": "flat electric heater mounted on a wall"
   },
+  "paper_shredder": {
+   "emoji": "🗑️",
+   "en": "paper shredder",
+   "note": "machine that cuts documents into thin strips"
+  },
   "pasta_maker": {
    "emoji": "🍝",
    "en": "pasta maker",
@@ -635,6 +645,11 @@
    "en": "toaster",
    "note": ""
   },
+  "toaster_oven": {
+   "emoji": "🍞",
+   "en": "toaster oven",
+   "note": "small oven on a counter for baking and toasting food"
+  },
   "tower_fan": {
    "emoji": "🌀",
    "en": "tower fan",
@@ -683,6 +698,11 @@
    "emoji": "",
    "en": "water dispenser",
    "note": ""
+  },
+  "water_heater": {
+   "emoji": "🚿",
+   "en": "water heater",
+   "note": "tank or unit that heats water for washing and showers"
   },
   "water_purifier": {
    "ar": "جهاز تنقية المياه",
