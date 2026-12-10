@@ -148,6 +148,9 @@ class Router:
     def save(self):
         now = time.time()
         self.health['_rest'] = {'|'.join(k): t for k, t in self.cool.items() if t - now > 900}
+        for (pn, m), n in self.strikes.items():   # a model that kept failing is not retried by the next run for 2 hours
+            if n >= 9:
+                self.health['_rest'][f'{pn}|*|{m}'] = now + 7200
         os.makedirs(os.path.dirname(STATE), exist_ok=True)
         with open(STATE, 'w', encoding='utf-8') as f:
             json.dump(self.health, f, indent=1)
@@ -286,7 +289,11 @@ class Router:
                         pass
                     ra = e.headers.get('Retry-After') if e.headers else None
                     daily = e.code == 429 and re.search(r'per ?day|PerDay|daily', detail, re.I) is not None
-                    self.log(f'  {label}: HTTP {e.code}{" (daily quota)" if daily else ""}, next')
+                    # Which key (number only, never the value) and which quota was hit: proves whether the keys
+                    # share one Google project (same quota hit on every key) or are really separate.
+                    qid = re.search(r'(?:quotaId|quotaMetric)\W+([A-Za-z0-9_.\-/]+)', detail)
+                    self.log(f'  {label} [{key}{", " + qid.group(1)[:60] if qid else ""}]: '
+                             f'HTTP {e.code}{" (daily quota)" if daily else ""}, next')
                     self._note(label, False)
                     if e.code >= 500:
                         self.strikes[(p['name'], model)] = self.strikes.get((p['name'], model), 0) + 1
