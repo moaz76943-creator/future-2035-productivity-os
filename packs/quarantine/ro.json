@@ -73,6 +73,7 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "torn apă"
  },
+ "life.kids_play.doll": "păpușă",
  "life.meat_fish.halal_meat": "carne halal",
  "life.produce.celery": {
   "reason": "not in Latn script",
@@ -83,18 +84,24 @@
   "word": "ardei gras verde dulce legumă"
  },
  "life.shopping.credit_card": "card de credit",
+ "phrases.dir_ask.cross_the_street": "Traversează strada",
  "phrases.hotel.i_would_like_to_check_in": {
   "reason": "spot-check: reviewer flagged it",
   "word": "Aș dori să fac check-in"
  },
+ "phrases.intro.how_do_you_spell_your_name": "Cum se scrie numele tău",
+ "phrases.language_help.can_you_spell_that_for_me": "Puteți să-mi spuneți literele",
  "phrases.reply.as_a_result": {
   "reason": "spot-check: reviewer flagged it",
   "word": "Ca rezultat"
  },
+ "phrases.shop_find.check_the_expiration_date": "Verifică data de expirare",
  "phrases.sights.is_photography_allowed_here": {
   "reason": "spot-check: reviewer flagged it",
   "word": "Se poate fotografia aici"
  },
+ "phrases.tech.my_phone_battery_is_dead": "Bateria telefonului meu s-a descărcat",
+ "phrases.time_plans.what_is_today_s_date": "Ce dată este azi",
  "study.calendar.eid": "Eid",
  "study.calendar.ramadan": "Ramadan",
  "study.computing.delete": {
@@ -8540,6 +8547,7 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "poartă veche oraș"
  },
+ "world.countries.flag": "steag",
  "world.farm_pets.cow_farm": {
   "reason": "spot-check: reviewer flagged it",
   "word": "vacă"

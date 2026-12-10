@@ -3,9 +3,16 @@
  "home.house_rooms.prayer_room": "bönerum",
  "life.feelings.apathetic": "apatisk",
  "life.feelings.indifferent": "likgiltig",
+ "life.kids_play.doll": "docka",
  "life.meat_fish.halal_meat": "halalkött",
  "life.shopping.credit_card": "kreditkort",
  "life.shopping.tax": "skatt",
+ "phrases.dir_ask.cross_the_street": "Korsa gatan",
+ "phrases.intro.how_do_you_spell_your_name": "Hur stavar man ditt namn",
+ "phrases.language_help.can_you_spell_that_for_me": "Kan du stava det åt mig",
+ "phrases.shop_find.check_the_expiration_date": "Kolla bäst före-datumet",
+ "phrases.tech.my_phone_battery_is_dead": "Batteriet i min telefon är slut",
+ "phrases.time_plans.what_is_today_s_date": "Vilket datum är det i dag",
  "study.calendar.eid": "eid",
  "study.calendar.eid_al_adha": "Eid al-Adha",
  "study.calendar.eid_al_fitr": "Eid al-Fitr",
@@ -5662,5 +5669,6 @@
  },
  "world.buildings_places.bank": "bank",
  "world.buildings_places.mosque": "moské",
- "world.city_directions.sv_0579": "en moské"
+ "world.city_directions.sv_0579": "en moské",
+ "world.countries.flag": "flagga"
 }

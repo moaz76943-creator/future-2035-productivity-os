@@ -1,11 +1,19 @@
 {
  "home.bedding_laundry.prayer_mat": "молитовний килимок",
  "home.house_rooms.prayer_room": "молитовна кімната",
+ "life.kids_play.doll": "лялька",
  "life.meat_fish.halal_meat": "халяльне м'ясо",
  "life.shopping.credit_card": "кредитна картка",
+ "phrases.dir_ask.cross_the_street": "Перейдіть вулицю",
+ "phrases.intro.how_do_you_spell_your_name": "Як пишеться твоє ім'я",
+ "phrases.language_help.can_you_spell_that_for_me": "Чи можна сказати це по літерах",
+ "phrases.shop_find.check_the_expiration_date": "Перевір термін придатності",
+ "phrases.tech.my_phone_battery_is_dead": "Мій телефон розрядився",
+ "phrases.time_plans.what_is_today_s_date": "Яке сьогодні число",
  "study.calendar.eid": "Ід",
  "study.calendar.ramadan": "Рамадан",
  "study.verbs_daily.pray": "молитися",
  "world.buildings_places.bank": "банк",
- "world.buildings_places.mosque": "мечеть"
+ "world.buildings_places.mosque": "мечеть",
+ "world.countries.flag": "прапор"
 }

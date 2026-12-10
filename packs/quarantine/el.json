@@ -3,9 +3,16 @@
  "home.house_rooms.prayer_room": "δωμάτιο προσευχής",
  "life.feelings.apathetic": "απαθής",
  "life.feelings.indifferent": "αδιάφορος",
+ "life.kids_play.doll": "κούκλα",
  "life.meat_fish.halal_meat": "χαλάλ κρέας",
  "life.shopping.credit_card": "πιστωτική κάρτα",
  "life.shopping.tax": "φόρος",
+ "phrases.dir_ask.cross_the_street": "Περάστε τον δρόμο",
+ "phrases.intro.how_do_you_spell_your_name": "Πώς γράφεται το όνομά σου",
+ "phrases.language_help.can_you_spell_that_for_me": "Μπορείτε να το συλλαβίσετε",
+ "phrases.shop_find.check_the_expiration_date": "Έλεγξε την ημερομηνία λήξης",
+ "phrases.tech.my_phone_battery_is_dead": "Η μπαταρία του τηλεφώνου μου τελείωσε",
+ "phrases.time_plans.what_is_today_s_date": "Τι ημερομηνία είναι σήμερα",
  "study.calendar.eid": "Μπαϊράμι",
  "study.calendar.eid_al_adha": "Εΐντ αλ-Άντχα",
  "study.calendar.eid_al_fitr": "Εΐντ αλ-Φιτρ",
@@ -7576,5 +7583,6 @@
  "world.buildings_places.bank": "τράπεζα",
  "world.buildings_places.mosque": "τζαμί",
  "world.city_directions.el_0579": "το τζαμί",
- "world.city_directions.el_1301_a1": "τζαμί γειτονιάς"
+ "world.city_directions.el_1301_a1": "τζαμί γειτονιάς",
+ "world.countries.flag": "σημαία"
 }

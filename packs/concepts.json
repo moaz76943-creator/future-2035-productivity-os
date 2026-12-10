@@ -2826,12 +2826,6 @@
    "en": "flower pot",
    "note": ""
   },
-  "incense": {
-   "ar": "بخور",
-   "emoji": "",
-   "en": "incense",
-   "note": ""
-  },
   "lamp": {
    "ar": "مصباح",
    "emoji": "",
@@ -3516,6 +3510,11 @@
    "en": "armchair",
    "note": ""
   },
+  "armoire": {
+   "emoji": "🚪",
+   "en": "armoire",
+   "note": "tall, ornate freestanding wardrobe or cabinet"
+  },
   "bean_bag": {
    "ar": "مقعد كيس",
    "emoji": "",
@@ -3552,6 +3551,11 @@
    "en": "cabinet",
    "note": ""
   },
+  "canopy_bed": {
+   "emoji": "🛏️",
+   "en": "canopy bed",
+   "note": "bed supported by four posts connected by an upper frame"
+  },
   "carpet": {
    "ar": "سجادة",
    "emoji": "",
@@ -3570,11 +3574,21 @@
    "en": "chest",
    "note": ""
   },
+  "chiffonier": {
+   "emoji": "🗄️",
+   "en": "chiffonier",
+   "note": "tall, elegant chest of drawers"
+  },
   "coffee_table": {
    "ar": "طاولة صغيرة",
    "emoji": "",
    "en": "coffee table",
    "note": ""
+  },
+  "commode": {
+   "emoji": "🗄️",
+   "en": "commode",
+   "note": "low, ornate chest of drawers or cabinet"
   },
   "computer_chair": {
    "ar": "كرسي كمبيوتر",
@@ -3636,6 +3650,21 @@
    "en": "dressing table",
    "note": ""
   },
+  "drop_leaf_table": {
+   "emoji": "🪑",
+   "en": "drop-leaf table",
+   "note": "table with collapsible hinged ends to save space"
+  },
+  "end_table": {
+   "emoji": "🪑",
+   "en": "end table",
+   "note": "small table placed at the side of a piece of furniture"
+  },
+  "filing_cabinet": {
+   "emoji": "🗄️",
+   "en": "filing cabinet",
+   "note": "office furniture with drawers for storing papers"
+  },
   "floor_cushion": {
    "ar": "وسادة أرضية",
    "emoji": "",
@@ -3648,17 +3677,42 @@
    "en": "folding chair",
    "note": ""
   },
+  "footboard": {
+   "emoji": "🛏️",
+   "en": "footboard",
+   "note": "vertical panel attached to the foot of a bed"
+  },
   "hanger": {
    "ar": "علاقة ملابس",
    "emoji": "",
    "en": "hanger",
    "note": ""
   },
+  "headboard": {
+   "emoji": "🛏️",
+   "en": "headboard",
+   "note": "vertical panel attached to the head of a bed"
+  },
+  "magazine_rack": {
+   "emoji": "📰",
+   "en": "magazine rack",
+   "note": "small stand or holder for keeping periodicals neat"
+  },
   "mirror": {
    "ar": "مرآة",
    "emoji": "",
    "en": "mirror",
    "note": ""
+  },
+  "murphy_bed": {
+   "emoji": "🛏️",
+   "en": "murphy bed",
+   "note": "bed that folds vertically into a wall cabinet"
+  },
+  "nesting_tables": {
+   "emoji": "🪑",
+   "en": "nesting tables",
+   "note": "set of small tables of graduating size that fit together"
   },
   "nightstand": {
    "ar": "طاولة بجانب السرير",
@@ -3695,6 +3749,11 @@
    "emoji": "",
    "en": "shoe rack",
    "note": ""
+  },
+  "sleigh_bed": {
+   "emoji": "🛏️",
+   "en": "sleigh bed",
+   "note": "bed featuring curved headboards and footboards"
   },
   "sofa": {
    "ar": "أريكة",
@@ -3738,11 +3797,41 @@
    "en": "table",
    "note": ""
   },
+  "tallboy": {
+   "emoji": "🗄️",
+   "en": "tallboy",
+   "note": "high chest of drawers, often in two stacked sections"
+  },
+  "trestle_table": {
+   "emoji": "🪑",
+   "en": "trestle table",
+   "note": "table supported by two or more vertical legs on a crossbar"
+  },
+  "trundle_bed": {
+   "emoji": "🛏️",
+   "en": "trundle bed",
+   "note": "low bed on wheels stored under a larger bed"
+  },
   "tv_stand": {
    "ar": "حامل تلفاز",
    "emoji": "",
    "en": "tv stand",
    "note": ""
+  },
+  "umbrella_stand": {
+   "emoji": "🌂",
+   "en": "umbrella stand",
+   "note": "container used for holding umbrellas near an entrance"
+  },
+  "valet_stand": {
+   "emoji": "👔",
+   "en": "valet stand",
+   "note": "freestanding rack designed to hold clothes for the next day"
+  },
+  "vanity_table": {
+   "emoji": "🪞",
+   "en": "vanity table",
+   "note": "table used for personal grooming, usually with a mirror"
   },
   "wall_shelf": {
    "ar": "رف جداري",
@@ -11356,12 +11445,6 @@
    "en": "crayon",
    "note": ""
   },
-  "doll": {
-   "ar": "دمية",
-   "emoji": "",
-   "en": "doll",
-   "note": ""
-  },
   "game": {
    "ar": "لعبة جماعية",
    "emoji": "",
@@ -11426,12 +11509,6 @@
    "ar": "ملعب أطفال",
    "emoji": "",
    "en": "playground",
-   "note": ""
-  },
-  "puppet": {
-   "ar": "دمية متحركة",
-   "emoji": "",
-   "en": "puppet",
    "note": ""
   },
   "puzzle_piece": {
@@ -33590,12 +33667,6 @@
    "en": "physics",
    "note": ""
   },
-  "politics": {
-   "ar": "السياسة",
-   "emoji": "",
-   "en": "politics",
-   "note": ""
-  },
   "psychology": {
    "ar": "علم النفس",
    "emoji": "",
@@ -35916,6 +35987,656 @@
    "note": ""
   }
  },
+ "world.common_01": {
+  "action": {
+   "ar": "فعل",
+   "emoji": "",
+   "en": "action",
+   "note": ""
+  },
+  "additional": {
+   "ar": "إضافي",
+   "emoji": "",
+   "en": "additional",
+   "note": ""
+  },
+  "age": {
+   "ar": "عمر",
+   "emoji": "",
+   "en": "age",
+   "note": ""
+  },
+  "air": {
+   "ar": "هواء",
+   "emoji": "",
+   "en": "air",
+   "note": ""
+  },
+  "album": {
+   "ar": "ألبوم",
+   "emoji": "",
+   "en": "album",
+   "note": ""
+  },
+  "alone": {
+   "ar": "وحيد",
+   "emoji": "",
+   "en": "alone",
+   "note": ""
+  },
+  "amount": {
+   "ar": "كمية",
+   "emoji": "",
+   "en": "amount",
+   "note": ""
+  },
+  "attention": {
+   "ar": "انتباه",
+   "emoji": "",
+   "en": "attention",
+   "note": ""
+  },
+  "available": {
+   "ar": "متاح",
+   "emoji": "",
+   "en": "available",
+   "note": ""
+  },
+  "bad": {
+   "ar": "سيء",
+   "emoji": "",
+   "en": "bad",
+   "note": ""
+  },
+  "best": {
+   "ar": "الأفضل",
+   "emoji": "",
+   "en": "best",
+   "note": ""
+  },
+  "body": {
+   "ar": "جسم",
+   "emoji": "",
+   "en": "body",
+   "note": ""
+  },
+  "box": {
+   "ar": "صندوق",
+   "emoji": "",
+   "en": "box",
+   "note": ""
+  },
+  "case": {
+   "ar": "حالة",
+   "emoji": "",
+   "en": "case",
+   "note": ""
+  },
+  "cause": {
+   "ar": "سبب",
+   "emoji": "",
+   "en": "cause",
+   "note": ""
+  },
+  "chance": {
+   "ar": "فرصة",
+   "emoji": "",
+   "en": "chance",
+   "note": ""
+  },
+  "character": {
+   "ar": "شخصية",
+   "emoji": "",
+   "en": "character",
+   "note": ""
+  },
+  "children": {
+   "ar": "أطفال",
+   "emoji": "",
+   "en": "children",
+   "note": ""
+  },
+  "choice": {
+   "ar": "خيار",
+   "emoji": "",
+   "en": "choice",
+   "note": ""
+  },
+  "construction": {
+   "ar": "بناء",
+   "emoji": "",
+   "en": "construction",
+   "note": ""
+  },
+  "crazy": {
+   "ar": "مجنون",
+   "emoji": "",
+   "en": "crazy",
+   "note": ""
+  },
+  "culture": {
+   "ar": "ثقافة",
+   "emoji": "",
+   "en": "culture",
+   "note": ""
+  },
+  "decision": {
+   "ar": "قرار",
+   "emoji": "",
+   "en": "decision",
+   "note": ""
+  },
+  "difference": {
+   "ar": "فرق",
+   "emoji": "",
+   "en": "difference",
+   "note": ""
+  },
+  "different": {
+   "ar": "مختلف",
+   "emoji": "",
+   "en": "different",
+   "note": ""
+  },
+  "director": {
+   "ar": "مدير",
+   "emoji": "",
+   "en": "director",
+   "note": ""
+  },
+  "district": {
+   "ar": "حي",
+   "emoji": "",
+   "en": "district",
+   "note": ""
+  },
+  "effect": {
+   "ar": "تأثير",
+   "emoji": "",
+   "en": "effect",
+   "note": ""
+  },
+  "event": {
+   "ar": "حدث",
+   "emoji": "",
+   "en": "event",
+   "note": ""
+  },
+  "experience": {
+   "ar": "خبرة",
+   "emoji": "",
+   "en": "experience",
+   "note": ""
+  },
+  "favorite": {
+   "ar": "مفضل",
+   "emoji": "",
+   "en": "favorite",
+   "note": ""
+  },
+  "female": {
+   "ar": "أنثى",
+   "emoji": "",
+   "en": "female",
+   "note": ""
+  },
+  "fight": {
+   "ar": "قتال",
+   "emoji": "",
+   "en": "fight",
+   "note": ""
+  },
+  "final": {
+   "ar": "نهائي",
+   "emoji": "",
+   "en": "final",
+   "note": ""
+  },
+  "food": {
+   "ar": "طعام",
+   "emoji": "",
+   "en": "food",
+   "note": ""
+  },
+  "fun": {
+   "ar": "متعة",
+   "emoji": "",
+   "en": "fun",
+   "note": ""
+  },
+  "future": {
+   "ar": "مستقبل",
+   "emoji": "",
+   "en": "future",
+   "note": ""
+  },
+  "growth": {
+   "ar": "نمو",
+   "emoji": "",
+   "en": "growth",
+   "note": ""
+  },
+  "home": {
+   "ar": "منزل",
+   "emoji": "",
+   "en": "home",
+   "note": ""
+  },
+  "human": {
+   "ar": "بشري",
+   "emoji": "",
+   "en": "human",
+   "note": ""
+  },
+  "idea": {
+   "ar": "فكرة",
+   "emoji": "",
+   "en": "idea",
+   "note": ""
+  },
+  "industry": {
+   "ar": "صناعة",
+   "emoji": "",
+   "en": "industry",
+   "note": ""
+  },
+  "information": {
+   "ar": "معلومات",
+   "emoji": "",
+   "en": "information",
+   "note": ""
+  },
+  "job": {
+   "ar": "وظيفة",
+   "emoji": "",
+   "en": "job",
+   "note": ""
+  },
+  "king": {
+   "ar": "ملك",
+   "emoji": "",
+   "en": "king",
+   "note": ""
+  },
+  "large": {
+   "ar": "كبير",
+   "emoji": "",
+   "en": "large",
+   "note": ""
+  },
+  "level": {
+   "ar": "مستوى",
+   "emoji": "",
+   "en": "level",
+   "note": ""
+  },
+  "life": {
+   "ar": "حياة",
+   "emoji": "",
+   "en": "life",
+   "note": ""
+  },
+  "list": {
+   "ar": "قائمة",
+   "emoji": "",
+   "en": "list",
+   "note": ""
+  },
+  "little": {
+   "ar": "صغير",
+   "emoji": "",
+   "en": "little",
+   "note": ""
+  },
+  "local": {
+   "ar": "محلي",
+   "emoji": "",
+   "en": "local",
+   "note": ""
+  },
+  "main": {
+   "ar": "رئيسي",
+   "emoji": "",
+   "en": "main",
+   "note": ""
+  },
+  "medical": {
+   "ar": "طبي",
+   "emoji": "",
+   "en": "medical",
+   "note": ""
+  },
+  "model": {
+   "ar": "نموذج",
+   "emoji": "",
+   "en": "model",
+   "note": ""
+  },
+  "modern": {
+   "ar": "حديث",
+   "emoji": "",
+   "en": "modern",
+   "note": ""
+  },
+  "moment": {
+   "ar": "لحظة",
+   "emoji": "",
+   "en": "moment",
+   "note": ""
+  },
+  "movement": {
+   "ar": "حركة",
+   "emoji": "",
+   "en": "movement",
+   "note": ""
+  },
+  "movie": {
+   "ar": "فيلم",
+   "emoji": "",
+   "en": "movie",
+   "note": ""
+  },
+  "natural": {
+   "ar": "طبيعي",
+   "emoji": "",
+   "en": "natural",
+   "note": ""
+  },
+  "nice": {
+   "ar": "لطيف",
+   "emoji": "",
+   "en": "nice",
+   "note": ""
+  },
+  "note": {
+   "ar": "ملاحظة",
+   "emoji": "",
+   "en": "note",
+   "note": ""
+  },
+  "past": {
+   "ar": "ماضي",
+   "emoji": "",
+   "en": "past",
+   "note": ""
+  },
+  "peace": {
+   "ar": "سلام",
+   "emoji": "",
+   "en": "peace",
+   "note": ""
+  },
+  "perfect": {
+   "ar": "مثالي",
+   "emoji": "",
+   "en": "perfect",
+   "note": ""
+  },
+  "performance": {
+   "ar": "أداء",
+   "emoji": "",
+   "en": "performance",
+   "note": ""
+  },
+  "personal": {
+   "ar": "شخصي",
+   "emoji": "",
+   "en": "personal",
+   "note": ""
+  },
+  "picture": {
+   "ar": "صورة",
+   "emoji": "",
+   "en": "picture",
+   "note": ""
+  },
+  "place": {
+   "ar": "مكان",
+   "emoji": "",
+   "en": "place",
+   "note": ""
+  },
+  "point": {
+   "ar": "نقطة",
+   "emoji": "",
+   "en": "point",
+   "note": ""
+  },
+  "population": {
+   "ar": "سكان",
+   "emoji": "",
+   "en": "population",
+   "note": ""
+  },
+  "position": {
+   "ar": "موضع",
+   "emoji": "",
+   "en": "position",
+   "note": ""
+  },
+  "positive": {
+   "ar": "إيجابي",
+   "emoji": "",
+   "en": "positive",
+   "note": ""
+  },
+  "pressure": {
+   "ar": "ضغط",
+   "emoji": "",
+   "en": "pressure",
+   "note": ""
+  },
+  "private": {
+   "ar": "خاص",
+   "emoji": "",
+   "en": "private",
+   "note": ""
+  },
+  "problem": {
+   "ar": "مشكلة",
+   "emoji": "",
+   "en": "problem",
+   "note": ""
+  },
+  "production": {
+   "ar": "إنتاج",
+   "emoji": "",
+   "en": "production",
+   "note": ""
+  },
+  "property": {
+   "ar": "ملكية",
+   "emoji": "",
+   "en": "property",
+   "note": ""
+  },
+  "public": {
+   "ar": "عام",
+   "emoji": "",
+   "en": "public",
+   "note": ""
+  },
+  "quality": {
+   "ar": "جودة",
+   "emoji": "",
+   "en": "quality",
+   "note": ""
+  },
+  "quick": {
+   "ar": "سريع",
+   "emoji": "",
+   "en": "quick",
+   "note": ""
+  },
+  "range": {
+   "ar": "نطاق",
+   "emoji": "",
+   "en": "range",
+   "note": ""
+  },
+  "real": {
+   "ar": "حقيقي",
+   "emoji": "",
+   "en": "real",
+   "note": ""
+  },
+  "region": {
+   "ar": "منطقة",
+   "emoji": "",
+   "en": "region",
+   "note": ""
+  },
+  "relationship": {
+   "ar": "علاقة",
+   "emoji": "",
+   "en": "relationship",
+   "note": ""
+  },
+  "response": {
+   "ar": "استجابة",
+   "emoji": "",
+   "en": "response",
+   "note": ""
+  },
+  "risk": {
+   "ar": "مخاطرة",
+   "emoji": "",
+   "en": "risk",
+   "note": ""
+  },
+  "rock": {
+   "ar": "صخرة",
+   "emoji": "",
+   "en": "rock",
+   "note": ""
+  },
+  "role": {
+   "ar": "دور",
+   "emoji": "",
+   "en": "role",
+   "note": ""
+  },
+  "same": {
+   "ar": "نفس",
+   "emoji": "",
+   "en": "same",
+   "note": ""
+  },
+  "section": {
+   "ar": "قسم",
+   "emoji": "",
+   "en": "section",
+   "note": ""
+  },
+  "sense": {
+   "ar": "حاسة",
+   "emoji": "",
+   "en": "sense",
+   "note": ""
+  },
+  "side": {
+   "ar": "جانب",
+   "emoji": "",
+   "en": "side",
+   "note": ""
+  },
+  "similar": {
+   "ar": "مشابه",
+   "emoji": "",
+   "en": "similar",
+   "note": ""
+  },
+  "site": {
+   "ar": "موقع",
+   "emoji": "",
+   "en": "site",
+   "note": ""
+  },
+  "situation": {
+   "ar": "وضع",
+   "emoji": "",
+   "en": "situation",
+   "note": ""
+  },
+  "social": {
+   "ar": "اجتماعي",
+   "emoji": "",
+   "en": "social",
+   "note": ""
+  },
+  "specific": {
+   "ar": "محدد",
+   "emoji": "",
+   "en": "specific",
+   "note": ""
+  },
+  "station": {
+   "ar": "محطة",
+   "emoji": "",
+   "en": "station",
+   "note": ""
+  },
+  "store": {
+   "ar": "متجر",
+   "emoji": "",
+   "en": "store",
+   "note": ""
+  },
+  "style": {
+   "ar": "أسلوب",
+   "emoji": "",
+   "en": "style",
+   "note": ""
+  },
+  "technology": {
+   "ar": "تكنولوجيا",
+   "emoji": "",
+   "en": "technology",
+   "note": ""
+  },
+  "thing": {
+   "ar": "شيء",
+   "emoji": "",
+   "en": "thing",
+   "note": ""
+  },
+  "track": {
+   "ar": "مسار",
+   "emoji": "",
+   "en": "track",
+   "note": ""
+  },
+  "truth": {
+   "ar": "حقيقة",
+   "emoji": "",
+   "en": "truth",
+   "note": ""
+  },
+  "value": {
+   "ar": "قيمة",
+   "emoji": "",
+   "en": "value",
+   "note": ""
+  },
+  "version": {
+   "ar": "نسخة",
+   "emoji": "",
+   "en": "version",
+   "note": ""
+  },
+  "western": {
+   "ar": "غربي",
+   "emoji": "",
+   "en": "western",
+   "note": ""
+  },
+  "wish": {
+   "ar": "أمنية",
+   "emoji": "",
+   "en": "wish",
+   "note": ""
+  }
+ },
  "world.countries": {
   "afghanistan": {
    "ar": "أفغانستان",
@@ -36005,12 +36726,6 @@
    "ar": "إثيوبيا",
    "emoji": "",
    "en": "Ethiopia",
-   "note": ""
-  },
-  "flag": {
-   "ar": "علم",
-   "emoji": "",
-   "en": "flag",
    "note": ""
   },
   "france": {
@@ -38268,12 +38983,6 @@
    "ar": "حارس أمن",
    "emoji": "",
    "en": "security guard",
-   "note": ""
-  },
-  "soldier": {
-   "ar": "جندي",
-   "emoji": "",
-   "en": "soldier",
    "note": ""
   },
   "sport": {

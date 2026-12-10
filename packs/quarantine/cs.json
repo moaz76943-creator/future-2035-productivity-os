@@ -137,6 +137,7 @@
   "reason": "candidate rejected by reviewer",
   "word": "čerstvé vejce ke snídani ráno"
  },
+ "life.kids_play.doll": "panenka",
  "life.meat_fish.halal_meat": "halal maso",
  "life.polite_phrases.cs_3208": {
   "reason": "candidate rejected by reviewer",
@@ -179,6 +180,12 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "celá pšenice na poli"
  },
+ "phrases.dir_ask.cross_the_street": "Přejděte ulici",
+ "phrases.intro.how_do_you_spell_your_name": "Jak se píše tvé jméno",
+ "phrases.language_help.can_you_spell_that_for_me": "Můžete to hláskovat",
+ "phrases.shop_find.check_the_expiration_date": "Zkontroluj datum spotřeby",
+ "phrases.tech.my_phone_battery_is_dead": "Můj telefon má vybitou baterii",
+ "phrases.time_plans.what_is_today_s_date": "Kolikátého je dnes",
  "phrases.time_plans.what_time_does_it_open": {
   "reason": "spot-check: reviewer flagged it",
   "word": "V kolik to otevírá"
@@ -632,6 +639,7 @@
   "reason": "spot-check: reviewer flagged it",
   "word": "východní směr na cestovní mapě"
  },
+ "world.countries.flag": "vlajka",
  "world.jobs_sports.cs_3248": {
   "reason": "candidate rejected by reviewer",
   "word": "laskavá zdravotní sestra v nemocnici"

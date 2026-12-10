@@ -1,11 +1,18 @@
 {
  "home.bedding_laundry.prayer_mat": "gebedskleed",
  "home.house_rooms.prayer_room": "gebedsruimte",
+ "life.kids_play.doll": "pop",
  "life.meat_fish.halal_meat": "halalvlees",
  "life.shopping.credit_card": "creditcard",
+ "phrases.dir_ask.cross_the_street": "Steek de straat over",
+ "phrases.language_help.can_you_spell_that_for_me": "Kunt u dat voor mij spellen",
+ "phrases.shop_find.check_the_expiration_date": "Controleer de houdbaarheidsdatum",
+ "phrases.tech.my_phone_battery_is_dead": "De batterij van mijn telefoon is leeg",
+ "phrases.time_plans.what_is_today_s_date": "Welke datum is het vandaag",
  "study.calendar.eid": "Eid",
  "study.calendar.ramadan": "ramadan",
  "study.verbs_daily.pray": "bidden",
  "world.buildings_places.bank": "bank als instelling",
- "world.buildings_places.mosque": "moskee"
+ "world.buildings_places.mosque": "moskee",
+ "world.countries.flag": "vlag"
 }

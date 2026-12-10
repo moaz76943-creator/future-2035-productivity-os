@@ -3,9 +3,15 @@
  "home.house_rooms.prayer_room": "namaz odası",
  "life.feelings.apathetic": "ilgisiz",
  "life.feelings.indifferent": "kayıtsız",
+ "life.kids_play.doll": "bebek",
  "life.meat_fish.halal_meat": "helal et",
  "life.shopping.credit_card": "kredi kartı",
  "life.shopping.tax": "vergi",
+ "phrases.dir_ask.cross_the_street": "Caddeyi geç",
+ "phrases.intro.how_do_you_spell_your_name": "Adın nasıl yazılıyor",
+ "phrases.language_help.can_you_spell_that_for_me": "Bunu hecelemeniz mümkün mü",
+ "phrases.shop_find.check_the_expiration_date": "Son kullanma tarihine bak",
+ "phrases.time_plans.what_is_today_s_date": "Bugün ayın kaçı",
  "study.calendar.eid": "Bayram",
  "study.calendar.eid_al_adha": "Kurban Bayramı",
  "study.calendar.eid_al_fitr": "Ramazan Bayramı",
@@ -15,6 +21,7 @@
   "word": "yemek yemek"
  },
  "study.grammar_links.lest": "... diye",
+ "study.subjects.politics": "siyaset",
  "study.verbs_daily.pray": "dua etmek",
  "v_tr_01673": {
   "reason": "digits",
@@ -26,5 +33,6 @@
   "word": "zaman zaman"
  },
  "world.buildings_places.bank": "banka",
- "world.buildings_places.mosque": "cami"
+ "world.buildings_places.mosque": "cami",
+ "world.countries.flag": "bayrak"
 }

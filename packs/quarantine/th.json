@@ -11,6 +11,7 @@
   "word": "ฉลาด and wise"
  },
  "life.feelings.ecstatic": "ปีติยินดีสุดขีด",
+ "life.kids_play.doll": "ตุ๊กตา",
  "life.meat_fish.halal_meat": "เนื้อฮาลาล",
  "life.shopping.credit_card": "บัตรเครดิต",
  "life.spices_grains.lentils": {
@@ -21,6 +22,12 @@
   "reason": "not in Thai script",
   "word": "พาร์슬ีย์"
  },
+ "phrases.dir_ask.cross_the_street": "ข้ามถนน",
+ "phrases.intro.how_do_you_spell_your_name": "ชื่อของคุณสะกดอย่างไร",
+ "phrases.language_help.can_you_spell_that_for_me": "ช่วยสะกดให้หน่อยได้ไหม",
+ "phrases.shop_find.check_the_expiration_date": "ตรวจวันหมดอายุ",
+ "phrases.tech.my_phone_battery_is_dead": "แบตเตอรี่โทรศัพท์หมด",
+ "phrases.time_plans.what_is_today_s_date": "วันนี้วันที่เท่าไร",
  "study.calendar.eid": "วันอีด",
  "study.calendar.eid_al_adha": "วันอีดิ้ลอัฎฮา",
  "study.calendar.eid_al_fitr": "วันอีดิ้ลฟิตรี",
@@ -52,5 +59,6 @@
  "world.city_directions.bakery": {
   "reason": "digits",
   "word": "ร้าน1ขนมปัง"
- }
+ },
+ "world.countries.flag": "ธงชาติ"
 }

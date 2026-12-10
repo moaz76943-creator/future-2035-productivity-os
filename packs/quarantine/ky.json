@@ -1,6 +1,9 @@
 {
  "home.bedding_laundry.prayer_mat": "жайнамаз",
+ "home.cooking_tools.baking_tray": "нан бышыруучу табак",
  "home.house_rooms.prayer_room": "намаз бөлмөсү",
+ "home.kitchen.plate": "табак",
+ "life.kids_play.doll": "куурчак",
  "life.meat_fish.halal_meat": "халал эт",
  "life.shopping.credit_card": "кредит картасы",
  "life.spices_grains.lentils": {
@@ -15,5 +18,6 @@
  },
  "study.verbs_daily.pray": "намаз окуу",
  "world.buildings_places.bank": "банк",
- "world.buildings_places.mosque": "мечит"
+ "world.buildings_places.mosque": "мечит",
+ "world.countries.flag": "туу"
 }

@@ -1,11 +1,19 @@
 {
  "home.bedding_laundry.prayer_mat": "bedetæppe",
  "home.house_rooms.prayer_room": "bederum",
+ "life.kids_play.doll": "dukke",
  "life.meat_fish.halal_meat": "halal-kød",
  "life.shopping.credit_card": "kreditkort",
+ "phrases.dir_ask.cross_the_street": "Kryds gaden",
+ "phrases.intro.how_do_you_spell_your_name": "Hvordan staver man dit navn",
+ "phrases.language_help.can_you_spell_that_for_me": "Kan du stave det for mig",
+ "phrases.shop_find.check_the_expiration_date": "Tjek holdbarhedsdatoen",
+ "phrases.tech.my_phone_battery_is_dead": "Batteriet i min telefon er dødt",
+ "phrases.time_plans.what_is_today_s_date": "Hvilken dato er det i dag",
  "study.calendar.eid": "eid",
  "study.calendar.ramadan": "ramadan",
  "study.verbs_daily.pray": "bede",
  "world.buildings_places.bank": "bank",
- "world.buildings_places.mosque": "moské"
+ "world.buildings_places.mosque": "moské",
+ "world.countries.flag": "flag"
 }
