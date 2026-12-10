@@ -19,8 +19,8 @@ import verify_translate  # noqa: E402
 POLICY = {
     'A': {'ok': 'accept', 'none': 'accept', 'doubt': 'hold'},
     'B': {'ok': 'accept', 'none': 'accept', 'doubt': 'hold'},
-    'C': {'ok': 'translator', 'none': 'translator', 'doubt': 'hold'},
-    'D': {'ok': 'translator', 'none': 'translator', 'doubt': 'hold'},
+    'C': {'ok': 'accept', 'none': 'accept', 'doubt': 'hold'},
+    'D': {'ok': 'accept', 'none': 'translator', 'doubt': 'hold'},
     'V': {'ok': 'accept', 'none': 'accept', 'doubt': 'hold'},
 }
 
