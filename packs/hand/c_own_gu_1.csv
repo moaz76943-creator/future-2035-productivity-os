@@ -50,7 +50,7 @@ common.ideas,process,عملية,પ્રક્રિયા
 common.ideas,progress,تقدم,પ્રગતિ
 common.ideas,reality,واقع,વાસ્તવિકતા
 common.ideas,rumor,إشاعة,અફવા
-common.ideas,shortcut,اختصار,ટૂંકોરસ્તો
+common.ideas,shortcut,اختصار,
 common.ideas,standard,معيار,ધોરણ
 common.ideas,statement,بيان,નિવેદન
 common.ideas,strategy,استراتيجية,વ્યૂહરચના
@@ -74,22 +74,22 @@ common.qualities,ordinary,عادي,સામાન્ય
 common.qualities,pure,نقي,શુદ્ધ
 common.qualities,weak,ضعيف,નબળું
 common.qualities,wild,بري,જંગલી
-common.verbs,allow,يسمح,પરવાનગીઆપવી
+common.verbs,allow,يسمح,
 common.verbs,avoid,يتجنب,ટાળવું
-common.verbs,borrow,يستعير,ઉધારલેવું
+common.verbs,borrow,يستعير,
 common.verbs,freeze,يتجمد,જામવું
-common.verbs,lend,يعير,ઉધારઆપવું
+common.verbs,lend,يعير,
 common.verbs,yawn,تثاؤب,બગાસું
 home.bathroom,faucet,حنفية,નળ
 home.bedding_laundry,bleach,مبيض,બ્લીચ
 home.bedroom,lullaby,تهويدة,હાલરડું
 home.cooking_tools,sieve,منخل,
 home.cooking_tools,wok,مقلاة صينية,
-home.doors_windows,skylight,نافذة سقفية,છતનીબારી
+home.doors_windows,skylight,نافذة سقفية,
 home.electronics,earbuds,سماعات أذن,ઇયરબડ
 home.garden_clean,backyard,فناء خلفي,વાડો
 home.garden_clean,birdhouse,بيت طيور,પક્ષીઘર
-home.garden_clean,cobweb,خيط العنكبوت,કરોળિયાનુંજાળું
+home.garden_clean,cobweb,خيط العنكبوت,
 home.garden_clean,kennel,بيت كلب,શ્વાનઘર
 home.garden_clean,seedling,شتلة,રોપો
 home.garden_clean,sprinkler,رشاش,ફુવારો
@@ -145,16 +145,16 @@ life.body_health,tonsil,لوزة,કાકડા
 life.clothing,beret,قبعة بيريه,બેરેટ
 life.clothing,earmuffs,واقيات الأذن,કાનઢાંકણ
 life.clothing,lace,دانتيل,લેસ
-life.clothing,shoelace,رباط حذاء,બૂટનીદોરી
+life.clothing,shoelace,رباط حذاء,
 life.cooking_methods,brew,خمّر الشاي,
 life.cooking_methods,defrost,يذيب الثلج,પીગળાવવું
 life.cooking_methods,fill,يحشو,ભરવું
 life.cooking_methods,grate,يبشر,છીણવું
 life.cooking_methods,grind,يطحن,દળવું
-life.cooking_methods,simmer,يغلي ببطء,ધીમેઉકાળવું
+life.cooking_methods,simmer,يغلي ببطء,
 life.cooking_methods,soak,ينقع,પલાળવું
 life.cooking_methods,strain,يصفي,ગાળવું
-life.daily_routine,sanitize,تعقيم,જંતુમુક્તકરવું
+life.daily_routine,sanitize,تعقيم,
 life.dairy_bakery,cupcake,كعكة صغيرة,કપકેક
 life.dairy_bakery,curd,لبن رائب,
 life.dairy_bakery,lassi,لبن مخيض,લસ્સી
@@ -170,9 +170,9 @@ life.feelings,shame,خجل,શરમ
 life.food_drink,canned,معلب,ડબ્બાબંધ
 life.food_drink,pepper,فلفل,મરી
 life.food_drink,preserve,يحفظ,સાચવવું
-life.food_drink,marinate,يتبل,મસાલોલગાડવો
+life.food_drink,marinate,يتبل,
 life.greetings_manners,acknowledge,يعترف,સ્વીકારવું
-life.greetings_manners,appreciate,يقدّر,પ્રશંસાકરવી
+life.greetings_manners,appreciate,يقدّر,
 life.greetings_manners,dignity,كرامة,ગૌરવ
 life.greetings_manners,diplomacy,دبلوماسية,રાજદ્વારી
 life.greetings_manners,esteem,احترام,
@@ -194,7 +194,7 @@ life.hobbies,scoreboard,لوحة النتائج,સ્કોરબોર્ડ
 life.hobbies,spotlight,كشاف ضوئي,સ્પોટલાઇટ
 life.kids_play,bubbles,فقاعات,પરપોટા
 life.kids_play,cartoon,رسوم متحركة,કાર્ટૂન
-life.kids_play,rattle,خشخيشة,ઝુનઝુનિયું
+life.kids_play,rattle,خشخيشة,
 life.meat_fish,oyster,محار,છીપ
 life.meat_fish,ribs,أضلاع,પાંસળી
 life.medical,capsule,كبسولة,કેપ્સ્યુલ
@@ -241,7 +241,7 @@ life.relationships,roommate,رفيق السكن,રૂમમેટ
 life.relationships,stepfather,زوج الأم,સાવકાપિતા
 life.relationships,stepmother,زوجة الأب,સાવકીમા
 life.relationships,teenager,مراهق,કિશોર
-life.relationships,toddler,طفل صغير,ઘૂંટણિયેચાલતુંબાળક
+life.relationships,toddler,طفل صغير,
 life.senses,blunt,غير حاد,બુઠ્ઠું
 life.senses,echo,صدى,પડઘો
 life.senses,shine,لمعان,ચમક
