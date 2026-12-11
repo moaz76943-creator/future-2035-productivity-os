@@ -1,0 +1,246 @@
+branch,en,ar,ja,ko,zh,zh_Hant
+common.objects,ash,,灰,재,灰,灰
+common.objects,axe,,斧,도끼,斧头,斧頭
+common.objects,banner,,旗,깃발,横幅,橫幅
+common.objects,barrel,,樽,통,木桶,木桶
+common.objects,beacon,,,봉화,,
+common.objects,bead,,ビーズ,,珠子,珠子
+common.objects,bean,,,,,
+common.objects,bin,,,,,
+common.objects,crate,,木箱,,板条箱,板條箱
+common.objects,crown,,王冠,왕관,王冠,王冠
+common.objects,dye,,染料,염료,染料,染料
+common.objects,edge,,縁,,,
+common.objects,equipment,,装備,장비,设备,設備
+common.objects,festival,,祭り,축제,节日,節日
+common.objects,fiber,,繊維,섬유,纤维,纖維
+common.objects,flask,,フラスコ,플라스크,烧瓶,燒瓶
+common.objects,fountain,,噴水,,喷泉,噴泉
+common.objects,glove,,,,,
+common.objects,goblet,,ゴブレット,잔,高脚杯,高腳杯
+common.objects,jar,,瓶,항아리,罐子,罐子
+common.objects,meadow,,牧草地,초원,草地,草地
+common.objects,meal,,食事,식사,饭菜,飯菜
+common.objects,needle,,針,바늘,针,針
+common.objects,parcel,,小包,소포,,
+common.objects,pea,,,,,
+common.objects,picnic,,ピクニック,소풍,野餐,野餐
+common.objects,purse,,,,,
+common.objects,snail,,カタツムリ,달팽이,蜗牛,蝸牛
+common.objects,tent,,テント,텐트,帐篷,帳篷
+common.objects,thread,,糸,실,,
+common.objects,torch,,たいまつ,횃불,火把,火把
+common.objects,trap,,罠,덫,陷阱,陷阱
+common.objects,vehicle,,乗り物,탈것,车辆,車輛
+common.objects,wand,,杖,지팡이,魔杖,魔杖
+common.objects,wreath,,花輪,화환,花环,花環
+common.qualities,alive,,生きている,살아 있는,活着的,活著的
+common.qualities,awake,,目が覚めた,깨어 있는,醒着的,醒著的
+common.qualities,bare,,裸の,벌거벗은,光秃秃的,光禿禿的
+common.qualities,chilly,,肌寒い,쌀쌀한,凉飕飕的,涼颼颼的
+common.qualities,crisp,,パリパリの,바삭한,酥脆的,酥脆的
+common.qualities,cruel,,残酷な,잔인한,残酷的,殘酷的
+common.qualities,curved,,湾曲した,굽은,,
+common.qualities,digital,,デジタルの,디지털의,数字的,數位的
+common.qualities,dusty,,ほこりっぽい,먼지투성이의,满是灰尘的,滿是灰塵的
+common.qualities,elastic,,伸縮性のある,탄력 있는,有弹性的,有彈性的
+common.qualities,fertile,,肥沃な,비옥한,肥沃的,肥沃的
+common.qualities,fluffy,,ふわふわの,폭신한,蓬松的,蓬鬆的
+common.qualities,foggy,,霧の深い,안개 낀,有雾的,有霧的
+common.qualities,glossy,,つやのある,윤기 나는,有光泽的,有光澤的
+common.qualities,icy,,凍てついた,얼음 같은,冰冷的,冰冷的
+common.qualities,juicy,,,즙이 많은,,
+common.qualities,lukewarm,,なまぬるい,미지근한,温的,溫的
+common.qualities,muddy,,泥だらけの,진흙투성이의,泥泞的,泥濘的
+common.qualities,ordinary,,,,普通的,普通的
+common.qualities,pure,,純粋な,순수한,纯净的,純淨的
+common.qualities,rotten,,腐った,썩은,腐烂的,腐爛的
+common.qualities,rusty,,さびた,녹슨,生锈的,生鏽的
+common.qualities,scarce,,乏しい,부족한,稀少的,稀少的
+common.qualities,silky,,絹のような,비단 같은,丝滑的,絲滑的
+common.qualities,sleepy,,眠い,졸린,困倦的,睏倦的
+common.qualities,tangled,,もつれた,엉킨,纠缠的,糾纏的
+common.qualities,weak,,弱い,약한,虚弱的,虛弱的
+common.qualities,wild,,野生の,야생의,野生的,野生的
+common.qualities,wrinkled,,しわだらけの,주름진,起皱的,起皺的
+home.house_rooms,acorn,,どんぐり,도토리,橡子,橡子
+home.house_rooms,antenna,,アンテナ,안테나,天线,天線
+home.house_rooms,basin,,洗面器,대야,脸盆,臉盆
+home.house_rooms,bookmark,,しおり,책갈피,书签,書籤
+home.house_rooms,buckle,,バックル,버클,扣子,扣環
+home.house_rooms,cabin,,小屋,오두막,小屋,小屋
+home.house_rooms,canvas,,キャンバス,캔버스,帆布,帆布
+home.house_rooms,cellar,,,지하 저장실,地窖,地窖
+home.house_rooms,cork,,コルク,코르크,软木塞,軟木塞
+home.house_rooms,diary,,日記帳,일기장,日记本,日記本
+home.house_rooms,funnel,,じょうご,깔때기,漏斗,漏斗
+home.house_rooms,furnace,,炉,용광로,熔炉,熔爐
+home.house_rooms,gutter,,雨どい,배수관,排水沟,排水溝
+home.house_rooms,hammock,,ハンモック,해먹,吊床,吊床
+home.house_rooms,hook,,フック,고리,钩子,鉤子
+home.house_rooms,hut,,,오막살이,茅屋,茅屋
+home.house_rooms,ink,,インク,잉크,墨水,墨水
+home.house_rooms,knot,,結び目,매듭,结,結
+home.house_rooms,landlord,,大家,집주인,房东,房東
+home.house_rooms,mat,,マット,매트,垫子,墊子
+home.house_rooms,pail,,,,,
+home.house_rooms,pebble,,小石,조약돌,鹅卵石,鵝卵石
+home.house_rooms,pillar,,柱,기둥,柱子,柱子
+home.house_rooms,rack,,ラック,,,
+home.house_rooms,sack,,袋,자루,麻袋,麻袋
+home.house_rooms,saddle,,鞍,안장,马鞍,馬鞍
+home.house_rooms,shelter,,避難所,대피소,避难所,避難所
+home.house_rooms,tenant,,借家人,세입자,租客,租客
+home.house_rooms,threshold,,敷居,문턱,门槛,
+home.house_rooms,tile,,タイル,타일,瓷砖,瓷磚
+home.house_rooms,vault,,金庫室,금고실,拱顶,拱頂
+home.house_rooms,whistle,,笛,호루라기,哨子,哨子
+study.verbs_motion,approach,,近づく,다가가다,接近,接近
+study.verbs_motion,ascend,,,,,
+study.verbs_motion,cast,,,,投掷,投擲
+study.verbs_motion,creep,,はう,,,
+study.verbs_motion,cringe,,ひるむ,움츠러들다,畏缩,畏縮
+study.verbs_motion,crouch,,しゃがむ,웅크리다,蹲下,蹲下
+study.verbs_motion,dive,,飛び込む,다이빙하다,潜水,潛水
+study.verbs_motion,fidget,,そわそわする,안절부절못하다,坐立不安,坐立不安
+study.verbs_motion,flinch,,たじろぐ,움찔하다,退缩,退縮
+study.verbs_motion,glide,,滑空する,활공하다,滑翔,滑翔
+study.verbs_motion,jog,,ジョギングする,조깅하다,,
+study.verbs_motion,leap,,,뛰어오르다,跳跃,跳躍
+study.verbs_motion,lurk,,潜む,숨어 있다,潜伏,潛伏
+study.verbs_motion,plunge,,突っ込む,뛰어들다,猛冲,猛衝
+study.verbs_motion,shrug,,肩をすくめる,어깨를 으쓱하다,耸肩,聳肩
+study.verbs_motion,shudder,,身震いする,몸서리치다,战栗,顫慄
+study.verbs_motion,skate,,スケートをする,스케이트를 타다,滑冰,滑冰
+study.verbs_motion,skip,,スキップする,깡충깡충 뛰다,蹦跳,蹦跳
+study.verbs_motion,sprint,,全力疾走する,전력 질주하다,冲刺,衝刺
+study.verbs_motion,squat,,しゃがみ込む,쪼그려 앉다,蹲,蹲
+study.verbs_motion,stoop,,かがむ,,弯腰,彎腰
+study.verbs_motion,stride,,大股で歩く,성큼성큼 걷다,大步走,大步走
+study.verbs_motion,stroll,,,산책하다,漫步,漫步
+study.verbs_motion,stumble,,つまずく,비틀거리다,绊倒,絆倒
+study.verbs_motion,sway,,揺れる,흔들리다,摇摆,搖擺
+study.verbs_motion,tilt,,傾ける,기울이다,倾斜,傾斜
+study.verbs_motion,trudge,,とぼとぼ歩く,터벅터벅 걷다,跋涉,跋涉
+study.verbs_motion,wrestle,,格闘する,레슬링하다,,
+world.geography,algae,,藻,조류,藻类,藻類
+world.geography,archipelago,,群島,군도,群岛,群島
+world.geography,brook,,,시냇물,,
+world.geography,canal,,運河,운하,运河,運河
+world.geography,cavern,,,,,
+world.geography,coastline,,海岸線,해안선,海岸线,海岸線
+world.geography,cove,,入り江,작은 만,小海湾,小海灣
+world.geography,crater,,火口,분화구,火山口,火山口
+world.geography,creek,,,개울,溪流,溪流
+world.geography,fjord,,フィヨルド,피오르,峡湾,峽灣
+world.geography,geyser,,間欠泉,간헐천,间歇泉,間歇泉
+world.geography,gorge,,,,,
+world.geography,gulf,,,,,
+world.geography,hillside,,山腹,산비탈,山坡,山坡
+world.geography,isthmus,,地峡,지협,地峡,地峽
+world.geography,lava,,溶岩,용암,熔岩,熔岩
+world.geography,peak,,,봉우리,山峰,山峰
+world.geography,prairie,,大草原,대초원,草原,草原
+world.geography,puddle,,水たまり,웅덩이,水坑,水坑
+world.geography,rapids,,急流,급류,急流,急流
+world.geography,ridge,,尾根,능선,山脊,山脊
+world.geography,savanna,,サバンナ,사바나,稀树草原,稀樹草原
+world.geography,slope,,斜面,경사면,斜坡,斜坡
+world.geography,stalactite,,鍾乳石,종유석,钟乳石,鐘乳石
+world.geography,trail,,小道,오솔길,小径,小徑
+world.geography,tundra,,ツンドラ,툰드라,苔原,苔原
+world.geography,wetland,,湿地,습지,湿地,濕地
+world.geography,wildfire,,山火事,산불,野火,野火
+world.plants_trees,banyan,,ガジュマル,반얀나무,榕树,榕樹
+world.plants_trees,bud,,つぼみ,꽃봉오리,花蕾,花蕾
+world.plants_trees,clover,,クローバー,클로버,三叶草,三葉草
+world.plants_trees,daisy,,デイジー,데이지,雏菊,雛菊
+world.plants_trees,dandelion,,タンポポ,민들레,蒲公英,蒲公英
+world.plants_trees,fern,,シダ,양치식물,蕨类,蕨類
+world.plants_trees,fir,,モミ,전나무,冷杉,冷杉
+world.plants_trees,grove,,木立,,小树林,小樹林
+world.plants_trees,hemp,,麻,삼,大麻纤维,大麻纖維
+world.plants_trees,herb,,ハーブ,허브,香草,香草
+world.plants_trees,ivy,,ツタ,담쟁이,常春藤,常春藤
+world.plants_trees,lily,,ユリ,백합,百合,百合
+world.plants_trees,lotus,,ハス,연꽃,莲花,蓮花
+world.plants_trees,maple,,カエデ,단풍나무,枫树,楓樹
+world.plants_trees,marigold,,マリーゴールド,금잔화,万寿菊,萬壽菊
+world.plants_trees,nettle,,イラクサ,쐐기풀,荨麻,蕁麻
+world.plants_trees,poppy,,ケシ,양귀비,罂粟花,罌粟花
+world.plants_trees,reed,,葦,갈대,芦苇,蘆葦
+world.plants_trees,sap,,樹液,수액,树液,樹液
+world.plants_trees,shrub,,,,,
+world.plants_trees,sprout,,芽,새싹,嫩芽,嫩芽
+world.plants_trees,stalk,,茎,,茎秆,莖稈
+world.plants_trees,stem,,,대,茎,莖
+world.plants_trees,thistle,,アザミ,엉겅퀴,蓟,薊
+world.plants_trees,twig,,小枝,잔가지,细枝,細枝
+world.plants_trees,vine,,つる,덩굴,藤蔓,藤蔓
+world.professions,astronomer,,天文学者,천문학자,天文学家,天文學家
+world.professions,attorney,,,,,
+world.professions,biologist,,生物学者,생물학자,生物学家,生物學家
+world.professions,blacksmith,,鍛冶屋,대장장이,铁匠,鐵匠
+world.professions,chemist,,化学者,화학자,化学家,化學家
+world.professions,cobbler,,靴修理屋,제화공,补鞋匠,補鞋匠
+world.professions,cyclist,,自転車選手,자전거 선수,骑自行车的人,騎自行車的人
+world.professions,diver,,ダイバー,잠수부,潜水员,潛水員
+world.professions,geologist,,地質学者,지질학자,地质学家,地質學家
+world.professions,hairdresser,,美容師,미용사,,
+world.professions,inspector,,検査官,검사관,检查员,檢查員
+world.professions,janitor,,用務員,관리인,清洁工,
+world.professions,librarian,,司書,사서,图书管理员,圖書館員
+world.professions,lifeguard,,救助員,인명 구조원,救生员,救生員
+world.professions,midwife,,助産師,조산사,助产士,助產士
+world.professions,miner,,鉱夫,광부,矿工,礦工
+world.professions,optician,,眼鏡技師,안경사,验光师,驗光師
+world.professions,porter,,ポーター,짐꾼,搬运工,搬運工
+world.professions,potter,,陶工,도공,陶工,陶工
+world.professions,psychologist,,心理学者,심리학자,心理学家,心理學家
+world.professions,sculptor,,彫刻家,조각가,雕塑家,雕塑家
+world.professions,shepherd,,羊飼い,양치기,牧羊人,牧羊人
+world.professions,weaver,,織工,직공,织工,織工
+world.professions,zookeeper,,飼育員,사육사,动物园管理员,動物園管理員
+world.sea_life,anchovy,,アンチョビ,멸치,凤尾鱼,
+world.sea_life,aquarium,,水族館,수족관,水族馆,水族館
+world.sea_life,carp,,コイ,잉어,鲤鱼,
+world.sea_life,catfish,,ナマズ,메기,鲶鱼,
+world.sea_life,cod,,タラ,대구,鳕鱼,
+world.sea_life,eel,,ウナギ,장어,鳗鱼,鰻魚
+world.sea_life,fishing boat,,漁船,어선,渔船,漁船
+world.sea_life,halibut,,オヒョウ,넙치,大比目鱼,
+world.sea_life,herring,,ニシン,청어,鲱鱼,
+world.sea_life,mackerel,,サバ,고등어,鲭鱼,
+world.sea_life,mussel,,ムール貝,홍합,贻贝,
+world.sea_life,perch,,パーチ,농어,鲈鱼,
+world.sea_life,pike,,カワカマス,강꼬치고기,梭子鱼,
+world.sea_life,reef,,岩礁,암초,礁石,礁石
+world.sea_life,sea turtle,,,,,
+world.sea_life,sea urchin,,ウニ,성게,海胆,海膽
+world.sea_life,seashell,,,,,
+world.sea_life,squid,,イカ,오징어,鱿鱼,魷魚
+world.sea_life,stingray,,エイ,가오리,鳐鱼,鰩魚
+world.sea_life,swordfish,,メカジキ,황새치,剑鱼,劍魚
+world.sea_life,trout,,マス,송어,鳟鱼,
+world.sea_life,tuna fish,,マグロ,,,鮪魚
+world.vehicles,accelerator,,アクセル,가속 페달,油门,油門
+world.vehicles,baggage,,,수하물,,
+world.vehicles,caravan,,キャラバン,대상,商队,商隊
+world.vehicles,carriage,,馬車,마차,马车,馬車
+world.vehicles,clutch,,クラッチ,클러치,离合器,離合器
+world.vehicles,dashboard,,ダッシュボード,계기판,仪表盘,儀表板
+world.vehicles,deck,,甲板,갑판,甲板,甲板
+world.vehicles,gear,,ギア,기어,齿轮,齒輪
+world.vehicles,gondola,,ゴンドラ,곤돌라,贡多拉,貢多拉
+world.vehicles,mast,,マスト,돛대,桅杆,桅杆
+world.vehicles,minibus,,ミニバス,미니버스,小巴,小巴
+world.vehicles,oar,,オール,노,桨,槳
+world.vehicles,pedal,,ペダル,페달,踏板,踏板
+world.vehicles,rail,,レール,레일,铁轨,鐵軌
+world.vehicles,rudder,,舵,방향타,舵,舵
+world.vehicles,sailboat,,帆船,범선,帆船,帆船
+world.vehicles,sled,,そり,썰매,雪橇,雪橇
+world.vehicles,submarine,,潜水艦,잠수함,潜水艇,潛水艇
+world.vehicles,voyage,,航海,항해,航行,航行
+world.vehicles,wagon,,荷馬車,짐마차,货车,貨車
+world.vehicles,yacht,,ヨット,요트,游艇,遊艇
