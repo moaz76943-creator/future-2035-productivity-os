@@ -1,0 +1,713 @@
+branch,en,ar,ta
+common.ideas,ability,قدرة,
+common.ideas,achievement,إنجاز,சாதனை
+common.ideas,activity,نشاط,செயல்பாடு
+common.ideas,adventure,مغامرة,சாகசம்
+common.ideas,alliance,تحالف,கூட்டணி
+common.ideas,appearance,مظهر,தோற்றம்
+common.ideas,argument,جدال,வாதம்
+common.ideas,barrier,حاجز,தடை
+common.ideas,behavior,سلوك,நடத்தை
+common.ideas,belief,اعتقاد,
+common.ideas,capacity,سعة,கொள்ளளவு
+common.ideas,comfort,راحة,வசதி
+common.ideas,conflict,صراع,மோதல்
+common.ideas,connection,اتصال,இணைப்பு
+common.ideas,creature,مخلوق,உயிரினம்
+common.ideas,crisis,أزمة,நெருக்கடி
+common.ideas,debate,نقاش,விவாதம்
+common.ideas,defeat,هزيمة,
+common.ideas,destiny,مصير,
+common.ideas,dilemma,معضلة,குழப்பம்
+common.ideas,disaster,كارثة,பேரழிவு
+common.ideas,diversity,تنوع,பன்முகத்தன்மை
+common.ideas,duty,واجب,கடமை
+common.ideas,emergency,طوارئ,அவசரம்
+common.ideas,evolution,تطور,பரிணாமம்
+common.ideas,expression,تعبير,வெளிப்பாடு
+common.ideas,frontier,حدود,
+common.ideas,function,وظيفة,செயல்
+common.ideas,gap,فجوة,இடைவெளி
+common.ideas,importance,أهمية,முக்கியத்துவம்
+common.ideas,impression,انطباع,
+common.ideas,influence,نفوذ,செல்வாக்கு
+common.ideas,instinct,غريزة,உள்ளுணர்வு
+common.ideas,instruction,تعليمات,அறிவுறுத்தல்
+common.ideas,issue,قضية,சிக்கல்
+common.ideas,landscape,منظر طبيعي,நிலப்பரப்பு
+common.ideas,legend,أسطورة,புராணம்
+common.ideas,limit,حد أقصى,வரம்பு
+common.ideas,location,موقع,இருப்பிடம்
+common.ideas,loyalty,ولاء,விசுவாசம்
+common.ideas,luxury,رفاهية,ஆடம்பரம்
+common.ideas,manner,أسلوب,முறை
+common.ideas,material,مادة,பொருள்
+common.ideas,method,طريقة,வழிமுறை
+common.ideas,motion,حركة,இயக்கம்
+common.ideas,mystery,لغز,மர்மம்
+common.ideas,necessity,ضرورة,அவசியம்
+common.ideas,obstacle,عقبة,இடையூறு
+common.ideas,occasion,مناسبة,நிகழ்வு
+common.ideas,origin,أصل,மூலம்
+common.ideas,pace,وتيرة,வேகம்
+common.ideas,permission,إذن,அனுமதி
+common.ideas,possibility,إمكانية,சாத்தியம்
+common.ideas,principle,مبدأ,கொள்கை
+common.ideas,priority,أولوية,முன்னுரிமை
+common.ideas,process,عملية,செயல்முறை
+common.ideas,progress,تقدم,முன்னேற்றம்
+common.ideas,reality,واقع,யதார்த்தம்
+common.ideas,relation,علاقة,தொடர்பு
+common.ideas,reputation,سمعة,நற்பெயர்
+common.ideas,resource,مورد,வளம்
+common.ideas,responsibility,مسؤولية,பொறுப்பு
+common.ideas,rumor,إشاعة,வதந்தி
+common.ideas,scene,مشهد,காட்சி
+common.ideas,shortcut,اختصار,குறுக்குவழி
+common.ideas,standard,معيار,தரம்
+common.ideas,statement,بيان,அறிக்கை
+common.ideas,strategy,استراتيجية,உத்தி
+common.ideas,suggestion,اقتراح,பரிந்துரை
+common.ideas,support,دعم,ஆதரவு
+common.ideas,symbol,رمز,சின்னம்
+common.ideas,target,هدف,இலக்கு
+common.ideas,task,مهمة,பணி
+common.ideas,technique,تقنية,நுட்பம்
+common.ideas,tension,توتر,பதற்றம்
+common.ideas,threat,تهديد,அச்சுறுத்தல்
+common.ideas,trend,اتجاه عام,போக்கு
+common.ideas,trouble,مشكلة,தொல்லை
+common.ideas,variety,تنوع,வகை
+common.ideas,virtue,فضيلة,அறம்
+common.ideas,vision,رؤية,பார்வை
+common.objects,barrel,برميل,பீப்பாய்
+common.objects,chain,سلسلة,சங்கிலி
+common.objects,meal,وجبة,உணவு
+common.objects,picnic,نزهة,சுற்றுலா
+common.people,audience,جمهور,பார்வையாளர்கள்
+common.people,author,مؤلف,எழுத்தாளர்
+common.people,buyer,مشتري,வாங்குபவர்
+common.people,dancer,راقص,நடனக்காரர்
+common.people,volunteer,متطوع,தன்னார்வலர்
+common.qualities,cruel,قاسٍ,கொடூரமான
+common.qualities,curved,منحنٍ,வளைந்த
+common.qualities,digital,رقمي,டிஜிட்டல்
+common.qualities,ordinary,عادي,சாதாரண
+common.qualities,pure,نقي,தூய
+common.qualities,weak,ضعيف,பலவீனமான
+common.qualities,wild,بري,காட்டு
+common.verbs,allow,يسمح,அனுமதித்தல்
+common.verbs,avoid,يتجنب,தவிர்த்தல்
+common.verbs,borrow,يستعير,கடன்வாங்குதல்
+common.verbs,freeze,يتجمد,உறைதல்
+common.verbs,lend,يعير,கடன்கொடுத்தல்
+common.verbs,yawn,تثاؤب,கொட்டாவிவிடுதல்
+home.bedding_laundry,bleach,مبيض,வெளுப்பான்
+home.cooking_tools,griddle,صاج,தோசைக்கல்
+home.cooking_tools,masher,مهراس,மத்து
+home.cooking_tools,wok,مقلاة صينية,
+home.garden_clean,backyard,فناء خلفي,கொல்லைப்புறம்
+home.garden_clean,cobweb,خيط العنكبوت,ஒட்டடை
+home.garden_clean,sprinkler,رشاش,தெளிப்பான்
+home.garden_clean,sweeping,كنس,பெருக்குதல்
+home.house_rooms,cork,فلين,தக்கை
+home.house_rooms,mailbox,صندوق البريد,அஞ்சல்பெட்டி
+home.house_rooms,pebble,حصاة,கூழாங்கல்
+home.house_rooms,tenant,مستأجر,குத்தகைதாரர்
+home.house_rooms,threshold,عتبة,வாசற்படி
+home.house_rooms,tile,بلاطة,ஓடு
+home.house_rooms,veranda,شرفة مظللة,தாழ்வாரம்
+home.house_rooms,whistle,صفارة,விசில்
+home.tools_repair,workshop,ورشة,பட்டறை
+life.appearance,chubby,ممتلئ,கொழுகொழுப்பான
+life.appearance,elderly,مسن,வயதான
+life.appearance,middle-aged,في منتصف العمر,நடுத்தர
+life.body_health,blister,بثرة,கொப்புளம்
+life.body_health,cramp,تشنج,பிடிப்பு
+life.body_health,dimple,غمازة,கன்னக்குழி
+life.body_health,eczema,إكزيما,கரப்பான்
+life.body_health,hiccup,حازوقة,விக்கல்
+life.body_health,kneecap,رضفة,முழங்கால்சில்லு
+life.body_health,lymph,لمف,நிணநீர்
+life.body_health,neuron,عصبون,நரம்பணு
+life.body_health,nostril,منخر,நாசித்துவாரம்
+life.body_health,scar,ندبة,தழும்பு
+life.cooking_methods,blend,يخلط,
+life.cooking_methods,fill,يحشو,நிரப்புதல்
+life.cooking_methods,grate,يبشر,துருவுதல்
+life.cooking_methods,grind,يطحن,அரைத்தல்
+life.cooking_methods,saute,يقلي بسرعة,வதக்குதல்
+life.cooking_methods,soak,ينقع,ஊறவைத்தல்
+life.cooking_methods,strain,يصفي,வடிகட்டுதல்
+life.daily_routine,allocate,تخصيص,ஒதுக்குதல்
+life.daily_routine,reset,إعادة ضبط,மீட்டமைத்தல்
+life.dairy_bakery,curd,لبن رائب,
+life.dairy_bakery,lassi,لبن مخيض,லஸ்ஸி
+life.feelings,ambition,طموح,லட்சியம்
+life.feelings,boredom,ملل,சலிப்பு
+life.feelings,curiosity,فضول,ஆர்வம்
+life.feelings,empathy,تعاطف,பச்சாதாபம்
+life.feelings,envy,حسد,
+life.feelings,loneliness,وحدة,
+life.feelings,mercy,رحمة,கருணை
+life.feelings,nostalgia,حنين,
+life.feelings,patience,صبر,பொறுமை
+life.feelings,relief,ارتياح,நிம்மதி
+life.feelings,shame,خجل,வெட்கம்
+life.food_drink,pepper,فلفل,மிளகு
+life.food_drink,preserve,يحفظ,பாதுகாத்தல்
+life.greetings_manners,acknowledge,يعترف,ஒப்புக்கொள்ளுதல்
+life.greetings_manners,appreciate,يقدّر,பாராட்டுதல்
+life.greetings_manners,commend,يثني على,புகழ்தல்
+life.greetings_manners,dignity,كرامة,கண்ணியம்
+life.greetings_manners,diplomacy,دبلوماسية,ராஜதந்திரம்
+life.greetings_manners,esteem,احترام,மதிப்பு
+life.greetings_manners,farewell,وداع,பிரியாவிடை
+life.greetings_manners,fine,بخير,நல்ல
+life.greetings_manners,formal,رسمي,முறையான
+life.greetings_manners,formality,رسمية,சம்பிரதாயம்
+life.greetings_manners,gesture,إيماءة,சைகை
+life.greetings_manners,greet,يحيي,வரவேற்றல்
+life.greetings_manners,introduction,تعريف,அறிமுகம்
+life.greetings_manners,manners,آداب,பண்பாடு
+life.greetings_manners,mister,سيد,திரு
+life.greetings_manners,okay,حسنًا,சரி
+life.greetings_manners,politeness,تهذيب,பணிவு
+life.greetings_manners,praise,مديح,புகழ்ச்சி
+life.hobbies,parade,موكب,அணிவகுப்பு
+life.hobbies,rehearsal,بروفة,ஒத்திகை
+life.hobbies,riddle,لغز,
+life.hobbies,sketching,رسم تخطيطي,
+life.kids_play,hopscotch,حجلة,பாண்டி
+life.kids_play,rattle,خشخيشة,கிலுகிலுப்பை
+life.meat_fish,ribs,أضلاع,விலாஎலும்பு
+life.medical,checkup,فحص دوري,பரிசோதனை
+life.medical,sanitizer,معقم,கிருமிநாசினி
+life.personal_care,toothpick,عود أسنان,பற்குச்சி
+life.personal_care,tweezers,ملقط,இடுக்கி
+life.personality,adventurous,مغامر,
+life.personality,emotional,عاطفي,உணர்ச்சிவசப்பட்ட
+life.personality,forgetful,كثير النسيان,மறதியான
+life.personality,open-minded,منفتح,திறந்தமனதுடைய
+life.personality,rude,فظ,முரட்டுத்தனமான
+life.personality,sensitive,حساس,மென்மையான
+life.personality,serious,جاد,தீவிரமான
+life.personality,talkative,ثرثار,வளவளப்பான
+life.produce,asparagus,هليون,தண்ணீர்விட்டான்
+life.produce,rind,قشرة,தோல்
+life.produce,unripe,غير ناضج,பச்சை
+life.relationships,clan,عشيرة,குலம்
+life.relationships,companion,رفيق,தோழன்
+life.relationships,engagement,خطوبة,நிச்சயதார்த்தம்
+life.relationships,kin,أقارب,
+life.relationships,lineage,نسب,வம்சாவளி
+life.restaurant,complimentary,مجاني,இலவச
+life.senses,blunt,غير حاد,மழுங்கிய
+life.senses,cool,بارد منعش,குளிர்ச்சியான
+life.senses,dull,باهت,மங்கலான
+life.senses,shine,لمعان,பளபளப்பு
+life.senses,stench,رائحة كريهة,துர்நாற்றம்
+life.senses,tasteless,بلا طعم,சுவையற்ற
+life.shopping,affordable,بسعر معقول,
+life.shopping,cart,عربة تسوق,
+life.shopping,catalog,كتالوج,பட்டியல்
+life.shopping,compensation,تعويض,இழப்பீடு
+life.shopping,defective,معيب,குறைபாடுள்ள
+life.shopping,durable,متين,நீடித்த
+life.shopping,exchange,استبدال,பரிமாற்றம்
+life.shopping,extravagant,مسرف,ஆடம்பரமான
+life.shopping,frugal,مقتصد,சிக்கனமான
+life.shopping,haggling,مساومة,பேரம்
+life.shopping,inventory,مخزون,சரக்கு
+life.shopping,rebate,خصم,
+life.shopping,retailer,بائع تجزئة,சில்லறைவிற்பனையாளர்
+life.shopping,subscription,اشتراك,சந்தா
+life.shopping,transaction,معاملة,பரிவர்த்தனை
+life.shopping,wholesale,بالجملة,மொத்தவிற்பனை
+life.spices_grains,basil,ريحان,துளசி
+life.spices_grains,flaxseed,بذور الكتان,ஆளிவிதை
+phrases.opinion,exactly,بالضبط,சரியாக
+phrases.reply,actually,بعبارة أخرى,உண்மையில்
+phrases.reply,anyway,على أي حال,எப்படியும்
+phrases.reply,basically,في الأساس,அடிப்படையில்
+phrases.reply,meanwhile,كيف تسير الأمور,இதற்கிடையில்
+study.adjectives,able,قادر,திறமையான
+study.adjectives,absent,غائب,இல்லாத
+study.adjectives,abundant,وفير,ஏராளமான
+study.adjectives,aggressive,عدواني,ஆக்ரோஷமான
+study.adjectives,awkward,محرج,சங்கடமான
+study.adjectives,barren,قاحل,வறண்ட
+study.adjectives,blank,فارغ,வெற்று
+study.adjectives,cautious,حذر,எச்சரிக்கையான
+study.adjectives,certain,مؤكد,நிச்சயமான
+study.adjectives,cozy,مريح ودافئ,இதமான
+study.adjectives,crooked,أعوج,கோணலான
+study.adjectives,decent,لائق,கண்ணியமான
+study.adjectives,delicate,رقيق,நுட்பமான
+study.adjectives,eager,متحمس,ஆர்வமான
+study.adjectives,faint,خافت,மங்கிய
+study.adjectives,frank,صريح,வெளிப்படையான
+study.adjectives,graceful,رشيق,அழகிய
+study.adjectives,grumpy,نكد,சிடுசிடுப்பான
+study.adjectives,handy,ماهر,உபயோகமான
+study.adjectives,immense,شاسع,பிரமாண்டமான
+study.adjectives,joyful,مبتهج,
+study.adjectives,mighty,جبار,வலிமையான
+study.adjectives,noisy,صاخب,சத்தமான
+study.adjectives,sneaky,ماكر,தந்திரமான
+study.adjectives,stiff,متيبس,
+study.adjectives,sturdy,متين,
+study.adjectives,vivid,زاهٍ,
+study.adjectives,wicked,شرير,கொடிய
+study.adjectives,witty,بارع الفكاهة,நகைச்சுவையான
+study.adverbs,later,لاحقا,பின்னர்
+study.adverbs,really,حقا,நிஜமாகவே
+study.business,boss,رئيس,முதலாளி
+study.business,competitor,منافس,போட்டியாளர்
+study.business,expense,مصروف,செலவு
+study.business,income,دخل,வருமானம்
+study.business,loss,خسارة,நஷ்டம்
+study.business,negotiation,تفاوض,பேச்சுவார்த்தை
+study.business,presentation,عرض تقديمي,விளக்கக்காட்சி
+study.business,promotion,ترقية,பதவிஉயர்வு
+study.business,resignation,استقالة,ராஜினாமா
+study.business,sales,مبيعات,விற்பனை
+study.business,shareholder,مساهم,பங்குதாரர்
+study.business,supplier,مورد,விநியோகஸ்தர்
+study.business,vacancy,وظيفة شاغرة,காலியிடம்
+study.computing,algorithm,خوارزمية,வழிமுறைமை
+study.computing,bandwidth,عرض النطاق,அலைவரிசை
+study.computing,bug,خلل برمجي,பிழை
+study.computing,chat,دردشة,அரட்டை
+study.computing,login,تسجيل الدخول,உள்நுழைவு
+study.computing,logout,تسجيل الخروج,வெளியேறுதல்
+study.computing,malware,برمجية خبيثة,தீம்பொருள்
+study.computing,motherboard,اللوحة الأم,தாய்ப்பலகை
+study.computing,paste,لصق,ஒட்டுதல்
+study.computing,username,اسم المستخدم,பயனர்பெயர்
+study.computing,webpage,صفحة ويب,இணையப்பக்கம்
+study.documents,photocopy,نسخة مصورة,
+study.exams_study,seminar,ندوة,கருத்தரங்கம்
+study.exams_study,thesis,أطروحة,ஆய்வறிக்கை
+study.media_news,comedy,كوميديا,நகைச்சுவை
+study.media_news,reporter,مراسل,நிருபர்
+study.media_news,sequel,جزء ثانٍ,தொடர்ச்சி
+study.media_news,series,مسلسل,தொடர்
+study.media_news,share,مشاركة,பகிர்வு
+study.media_news,trailer,مقطع دعائي,முன்னோட்டம்
+study.office_tech,scanner,ماسح ضوئي,ஸ்கேனர்
+study.prepositions,against,ضد,எதிராக
+study.prepositions,along,على طول,
+study.prepositions,beyond,ما وراء,அப்பால்
+study.prepositions,except,ما عدا,தவிர
+study.prepositions,including,بما في ذلك,உட்பட
+study.prepositions,into,إلى داخل,
+study.prepositions,over,فوق,
+study.quantities,couple,اثنان,ஜோடி
+study.quantities,every,كل,ஒவ்வொரு
+study.quantities,extra,إضافي,கூடுதல்
+study.quantities,gallon,جالون,கேலன்
+study.quantities,most,معظم,பெரும்பாலான
+study.quantities,ounce,أونصة,அவுன்ஸ்
+study.quantities,part,جزء,பகுதி
+study.quantities,plenty,وفرة,
+study.quantities,pound,رطل,பவுண்டு
+study.quantities,several,عدة,
+study.quantities,tonne,طن,டன்
+study.quantities,whole,كامل,முழு
+study.questions_pron,another,آخر,மற்றொரு
+study.questions_pron,any,أي,எந்த
+study.questions_pron,anyone,أي شخص,யாரும்
+study.questions_pron,anything,أي شيء,எதுவும்
+study.questions_pron,both,كلاهما,இருவரும்
+study.questions_pron,each,كل واحد,தலா
+study.questions_pron,everybody,الجميع,அனைவரும்
+study.questions_pron,myself,نفسي,நானே
+study.questions_pron,nobody,لا أحد,யாருமில்லை
+study.questions_pron,nothing,لا شيء,ஒன்றுமில்லை
+study.questions_pron,other,آخر,பிற
+study.questions_pron,others,آخرون,மற்றவர்கள்
+study.questions_pron,ours,لنا,நமது
+study.questions_pron,ourselves,أنفسنا,நாமே
+study.questions_pron,somebody,شخص ما,
+study.questions_pron,somewhere,مكان ما,எங்கோ
+study.questions_pron,theirs,لهم,அவர்களுடையது
+study.questions_pron,themselves,أنفسهم,அவர்களே
+study.questions_pron,whose,لمن,யாருடைய
+study.questions_pron,yourself,نفسك,நீங்களே
+study.school,attendance,حضور,வருகை
+study.science_lab,alkali,قلوي,காரம்
+study.science_lab,conclusion,استنتاج,முடிவுரை
+study.science_lab,dissolve,يذيب,கரைதல்
+study.science_lab,evaporation,تبخر,ஆவியாதல்
+study.science_lab,evidence,دليل,ஆதாரம்
+study.science_lab,freezing,تجمد,உறைபனி
+study.science_lab,melting,انصهار,உருகுதல்
+study.science_lab,prism,منشور,முப்பட்டகம்
+study.science_lab,reaction,تفاعل,எதிர்வினை
+study.science_lab,sample,عينة,மாதிரி
+study.science_lab,solution,محلول,கரைசல்
+study.subjects,accounting,المحاسبة,கணக்கியல்
+study.subjects,calculus,التفاضل والتكامل,நுண்கணிதம்
+study.subjects,commerce,التجارة,வணிகம்
+study.subjects,nursing,التمريض,செவிலியம்
+study.subjects,trigonometry,حساب المثلثات,முக்கோணவியல்
+study.verbs_daily,abandon,يهجر,கைவிடுதல்
+study.verbs_daily,absorb,يمتص,உறிஞ்சுதல்
+study.verbs_daily,adjust,يضبط,
+study.verbs_daily,adopt,يتبنى,தத்தெடுத்தல்
+study.verbs_daily,advance,يتقدم,முன்னேறுதல்
+study.verbs_daily,aim,يصوب,குறிவைத்தல்
+study.verbs_daily,alter,يغير,
+study.verbs_daily,amaze,يذهل,வியக்கவைத்தல்
+study.verbs_daily,approve,يوافق,அங்கீகரித்தல்
+study.verbs_daily,argue,يجادل,வாதிடுதல்
+study.verbs_daily,arrange,يرتب,ஒழுங்குபடுத்துதல்
+study.verbs_daily,assemble,يركّب,
+study.verbs_daily,assume,يفترض,அனுமானித்தல்
+study.verbs_daily,attract,يجذب,ஈர்த்தல்
+study.verbs_daily,bind,يربط,
+study.verbs_daily,blink,يرمش,சிமிட்டுதல்
+study.verbs_daily,bury,يدفن,புதைத்தல்
+study.verbs_daily,cancel,يلغي,ரத்துசெய்தல்
+study.verbs_daily,capture,يأسر,கைப்பற்றுதல்
+study.verbs_daily,carve,ينحت,செதுக்குதல்
+study.verbs_daily,cheat,يغش,ஏமாற்றுதல்
+study.verbs_daily,check,يتحقق,சரிபார்த்தல்
+study.verbs_daily,chew,يمضغ,மெல்லுதல்
+study.verbs_daily,claim,يدعي,உரிமைகோருதல்
+study.verbs_daily,collapse,ينهار,சரிதல்
+study.verbs_daily,complain,يشتكي,புகார்செய்தல்
+study.verbs_daily,confirm,يؤكد,உறுதிப்படுத்துதல்
+study.verbs_daily,confuse,يربك,குழப்புதல்
+study.verbs_daily,consume,يستهلك,நுகர்தல்
+study.verbs_daily,cooperate,يتعاون,ஒத்துழைத்தல்
+study.verbs_daily,crush,يسحق,நசுக்குதல்
+study.verbs_daily,decay,يتعفن,அழுகுதல்
+study.verbs_daily,demand,يطالب,கோருதல்
+study.verbs_daily,depend,يعتمد,சார்ந்திருத்தல்
+study.verbs_daily,describe,يصف,விவரித்தல்
+study.verbs_daily,deserve,يستحق,தகுதிபெறுதல்
+study.verbs_daily,develop,يطور,வளர்த்தல்
+study.verbs_daily,disappear,يختفي,மறைதல்
+study.verbs_daily,dismiss,يصرف,நீக்குதல்
+study.verbs_daily,distribute,يوزّع,விநியோகித்தல்
+study.verbs_daily,donate,يتبرع,நன்கொடையளித்தல்
+study.verbs_daily,drift,ينجرف,அடித்துச்செல்லுதல்
+study.verbs_daily,earn,يكسب,சம்பாதித்தல்
+study.verbs_daily,educate,يعلّم,
+study.verbs_daily,embrace,يعانق,அணைத்தல்
+study.verbs_daily,emerge,يظهر,வெளிப்படுதல்
+study.verbs_daily,enable,يمكّن,இயக்குதல்
+study.verbs_daily,encourage,يشجع,ஊக்குவித்தல்
+study.verbs_daily,endure,يتحمل,தாங்குதல்
+study.verbs_daily,engage,يشرك,ஈடுபடுதல்
+study.verbs_daily,ensure,يضمن,உறுதிசெய்தல்
+study.verbs_daily,estimate,يقدر,மதிப்பிடுதல்
+study.verbs_daily,examine,يفحص,பரிசோதித்தல்
+study.verbs_daily,exhaust,يُنهك,களைப்படையச்செய்தல்
+study.verbs_daily,expand,يتوسع,விரிவாக்குதல்
+study.verbs_daily,explode,ينفجر,வெடித்தல்
+study.verbs_daily,express,يعبر,வெளிப்படுத்துதல்
+study.verbs_daily,fade,يتلاشى,மங்குதல்
+study.verbs_daily,fasten,يشدّ,இறுக்குதல்
+study.verbs_daily,fetch,يجلب,
+study.verbs_daily,forbid,يحظر,தடைசெய்தல்
+study.verbs_daily,frighten,يخيف,பயமுறுத்துதல்
+study.verbs_daily,generate,يولد,உருவாக்குதல்
+study.verbs_daily,hesitate,يتردد,தயங்குதல்
+study.verbs_daily,hunt,يصطاد,வேட்டையாடுதல்
+study.verbs_daily,identify,يحدد,அடையாளம்காணுதல்
+study.verbs_daily,impress,يبهر,கவர்தல்
+study.verbs_daily,include,يتضمن,சேர்த்தல்
+study.verbs_daily,indicate,يشير,குறிப்பிடுதல்
+study.verbs_daily,inform,يخبر,தெரிவித்தல்
+study.verbs_daily,inspect,يفحص,ஆய்தல்
+study.verbs_daily,inspire,يلهم,தூண்டுதல்
+study.verbs_daily,interrupt,يقاطع,குறுக்கிடுதல்
+study.verbs_daily,involve,يشمل,உள்ளடக்குதல்
+study.verbs_daily,justify,يبرر,நியாயப்படுத்துதல்
+study.verbs_daily,knit,يحيك,பின்னுதல்
+study.verbs_daily,launch,يطلق,தொடங்குதல்
+study.verbs_daily,lean,يتكئ,சாய்தல்
+study.verbs_daily,lick,يلعق,நக்குதல்
+study.verbs_daily,locate,يحدد موقع,கண்டறிதல்
+study.verbs_daily,maintain,يصون,பராமரித்தல்
+study.verbs_daily,manage,يدير,நிர்வகித்தல்
+study.verbs_daily,mend,يرقّع,பழுதுபார்த்தல்
+study.verbs_daily,modify,يعدل,திருத்துதல்
+study.verbs_daily,motivate,يحفز,ஊக்கப்படுத்துதல்
+study.verbs_daily,mumble,يتمتم,
+study.verbs_daily,navigate,يتنقل,வழிநடத்துதல்
+study.verbs_daily,neglect,يهمل,
+study.verbs_daily,nod,يومئ,தலையாட்டுதல்
+study.verbs_daily,observe,يلاحظ,கவனித்தல்
+study.verbs_daily,obtain,يحصل,பெறுதல்
+study.verbs_daily,occur,يحدث,நிகழ்தல்
+study.verbs_daily,operate,يشغل,செயல்படுத்துதல்
+study.verbs_daily,oppose,يعارض,எதிர்த்தல்
+study.verbs_daily,overcome,يتغلب,வெல்லுதல்
+study.verbs_daily,participate,يشارك,பங்கேற்றல்
+study.verbs_daily,pierce,يثقب,துளையிடுதல்
+study.verbs_daily,pinch,يقرص,கிள்ளுதல்
+study.verbs_daily,polish,يلمّع,மெருகூட்டுதல்
+study.verbs_daily,pretend,يتظاهر,நடித்தல்
+study.verbs_daily,promote,يروج,
+study.verbs_daily,propose,يقترح,முன்மொழிதல்
+study.verbs_daily,punish,يعاقب,தண்டித்தல்
+study.verbs_daily,pursue,يلاحق,தொடர்தல்
+study.verbs_daily,reach,يصل إلى,அடைதல்
+study.verbs_daily,react,يتفاعل,எதிர்வினையாற்றுதல்
+study.verbs_daily,recognize,يتعرف,அடையாளம்கண்டுகொள்ளுதல்
+study.verbs_daily,recover,يتعافى,குணமடைதல்
+study.verbs_daily,rejoice,يبتهج,மகிழ்தல்
+study.verbs_daily,relax,يسترخي,
+study.verbs_daily,release,يطلق سراح,விடுவித்தல்
+study.verbs_daily,remain,يبقى,தங்குதல்
+study.verbs_daily,repeat,يكرر,மீண்டும்செய்தல்
+study.verbs_daily,represent,يمثل,பிரதிநிதித்துவப்படுத்துதல்
+study.verbs_daily,request,يطلب,வேண்டுதல்
+study.verbs_daily,require,يتطلب,தேவைப்படுதல்
+study.verbs_daily,resist,يقاوم,எதிர்த்துநிற்றல்
+study.verbs_daily,restore,يستعيد,மீட்டெடுத்தல்
+study.verbs_daily,reveal,يكشف,
+study.verbs_daily,rinse,يشطف,அலசுதல்
+study.verbs_daily,roar,يزأر,கர்ஜித்தல்
+study.verbs_daily,rub,يفرك,தேய்த்தல்
+study.verbs_daily,rush,يندفع,விரைதல்
+study.verbs_daily,scatter,يبعثر,சிதறுதல்
+study.verbs_daily,scratch,يخدش,சொறிதல்
+study.verbs_daily,separate,يفصل,
+study.verbs_daily,shiver,يرتجف,நடுங்குதல்
+study.verbs_daily,shrink,يتقلص,சுருங்குதல்
+study.verbs_daily,sigh,يتنهد,பெருமூச்சுவிடுதல்
+study.verbs_daily,split,يشق,பிளத்தல்
+study.verbs_daily,stare,يحدّق,வெறித்தல்
+study.verbs_daily,steal,يسرق,திருடுதல்
+study.verbs_daily,struggle,يكافح,போராடுதல்
+study.verbs_daily,succeed,ينجح,வெற்றிபெறுதல்
+study.verbs_daily,suffer,يعاني,துன்பப்படுதல்
+study.verbs_daily,suggest,يقترح,பரிந்துரைத்தல்
+study.verbs_daily,surround,يحيط,சூழ்தல்
+study.verbs_daily,survive,ينجو,உயிர்பிழைத்தல்
+study.verbs_daily,tickle,يدغدغ,கூச்சமூட்டுதல்
+study.verbs_daily,tolerate,يتحمل,பொறுத்தல்
+study.verbs_daily,transform,يحول,மாற்றியமைத்தல்
+study.verbs_daily,trim,يقصّ,கத்தரித்தல்
+study.verbs_daily,twist,يلوي,முறுக்குதல்
+study.verbs_daily,unite,يوحد,ஒன்றிணைத்தல்
+study.verbs_daily,upset,يزعج,வருத்தப்படுத்துதல்
+study.verbs_daily,urge,يحث,வலியுறுத்துதல்
+study.verbs_daily,wait,ينتظر,காத்திருத்தல்
+study.verbs_daily,weave,ينسج,நெய்தல்
+study.verbs_daily,witness,يشهد,சாட்சியமளித்தல்
+study.verbs_daily,wrap,يلفّ,சுற்றுதல்
+study.verbs_mind,admire,يعجب,வியத்தல்
+study.verbs_mind,expect,يتوقع,எதிர்பார்த்தல்
+study.verbs_mind,predict,يتنبأ,கணித்தல்
+study.verbs_mind,reason,يستدل,ஆராய்தல்
+study.verbs_mind,regret,يندم,வருந்துதல்
+study.verbs_mind,remind,يذكر,நினைவூட்டுதல்
+study.verbs_mind,solve,يحل,தீர்த்தல்
+study.verbs_mind,suppose,يفترض,கருதுதல்
+study.verbs_mind,surprise,يفاجئ,ஆச்சரியப்படுத்துதல்
+study.verbs_mind,suspect,يشك,
+study.verbs_mind,worry,يقلق,கவலைப்படுதல்
+world.birds_insects,kingfisher,رفراف,மீன்கொத்தி
+world.birds_insects,moth,عثة,அந்துப்பூச்சி
+world.birds_insects,pelican,بجع,கூழைக்கடா
+world.birds_insects,raven,غراب,அண்டங்காக்கை
+world.birds_insects,seagull,نورس,கடற்பறவை
+world.birds_insects,stork,لقلق,
+world.birds_insects,swallow,سنونو,தகைவிலான்
+world.birds_insects,termite,نمل أبيض,கரையான்
+world.birds_insects,wasp,دبور,குளவி
+world.birds_insects,woodpecker,نقار الخشب,மரங்கொத்தி
+world.birds_insects,worm,دودة,புழு
+world.buildings_places,escalator,سلم متحرك,நகரும்படிக்கட்டு
+world.buildings_places,theater,مسرح,
+world.city_directions,flyover,جسر علوي,மேம்பாலம்
+world.city_directions,pedestrian,مشاة,பாதசாரி
+world.city_directions,roundabout,دوار,ரவுண்டானா
+world.city_directions,signboard,لافتة,பலகை
+world.city_directions,suburb,ضاحية,புறநகர்
+world.city_directions,town,بلدة,நகரம்
+world.city_directions,underpass,نفق مشاة,சுரங்கப்பாதை
+world.common_01,air,هواء,காற்று
+world.common_01,available,متاح,கிடைக்கக்கூடிய
+world.common_01,bad,سيء,கெட்ட
+world.common_01,best,الأفضل,சிறந்த
+world.common_01,cause,سبب,காரணம்
+world.common_01,crazy,مجنون,பைத்தியம்
+world.common_01,difference,فرق,வேறுபாடு
+world.common_01,different,مختلف,வெவ்வேறு
+world.common_01,event,حدث,நிகழ்ச்சி
+world.common_01,experience,خبرة,அனுபவம்
+world.common_01,favorite,مفضل,பிடித்த
+world.common_01,female,أنثى,பெண்
+world.common_01,final,نهائي,இறுதி
+world.common_01,future,مستقبل,எதிர்காலம்
+world.common_01,growth,نمو,வளர்ச்சி
+world.common_01,industry,صناعة,தொழில்துறை
+world.common_01,information,معلومات,தகவல்
+world.common_01,job,وظيفة,வேலை
+world.common_01,large,كبير,பெரிய
+world.common_01,level,مستوى,நிலை
+world.common_01,life,حياة,வாழ்க்கை
+world.common_01,little,صغير,சிறிய
+world.common_01,local,محلي,உள்ளூர்
+world.common_01,main,رئيسي,முக்கிய
+world.common_01,model,نموذج,மாதிரி
+world.common_01,modern,حديث,நவீன
+world.common_01,moment,لحظة,கணம்
+world.common_01,movement,حركة,நகர்வு
+world.common_01,natural,طبيعي,இயற்கை
+world.common_01,note,ملاحظة,குறிப்பு
+world.common_01,past,ماضي,கடந்தகாலம்
+world.common_01,peace,سلام,அமைதி
+world.common_01,perfect,مثالي,சரியான
+world.common_01,performance,أداء,செயல்திறன்
+world.common_01,personal,شخصي,தனிப்பட்ட
+world.common_01,picture,صورة,படம்
+world.common_01,place,مكان,இடம்
+world.common_01,point,نقطة,புள்ளி
+world.common_01,population,سكان,மக்கள்தொகை
+world.common_01,position,موضع,பதவி
+world.common_01,positive,إيجابي,நேர்மறையான
+world.common_01,pressure,ضغط,அழுத்தம்
+world.common_01,private,خاص,தனியார்
+world.common_01,problem,مشكلة,பிரச்சனை
+world.common_01,production,إنتاج,உற்பத்தி
+world.common_01,property,ملكية,சொத்து
+world.common_01,public,عام,பொது
+world.common_01,range,نطاق,வரம்பு
+world.common_01,real,حقيقي,உண்மையான
+world.common_01,recent,حديث,சமீபத்திய
+world.common_01,region,منطقة,பிராந்தியம்
+world.common_01,relationship,علاقة,உறவு
+world.common_01,response,استجابة,பதில்
+world.common_01,risk,مخاطرة,ஆபத்து
+world.common_01,rock,صخرة,பாறை
+world.common_01,role,دور,பங்கு
+world.common_01,section,قسم,பிரிவு
+world.common_01,sense,حاسة,உணர்வு
+world.common_01,side,جانب,பக்கம்
+world.common_01,similar,مشابه,ஒத்த
+world.common_01,site,موقع,தளம்
+world.common_01,situation,وضع,சூழ்நிலை
+world.common_01,social,اجتماعي,சமூக
+world.common_01,specific,محدد,குறிப்பிட்ட
+world.common_01,style,أسلوب,பாணி
+world.common_01,technology,تكنولوجيا,தொழில்நுட்பம்
+world.common_01,track,مسار,தடம்
+world.common_01,truth,حقيقة,உண்மை
+world.common_01,version,نسخة,பதிப்பு
+world.common_01,western,غربي,மேற்கத்திய
+world.common_01,wish,أمنية,விருப்பம்
+world.countries,palestine,فلسطين,பாலஸ்தீனம்
+world.countries,ukraine,أوكرانيا,உக்ரைன்
+world.environment,blizzard,عاصفة ثلجية,பனிப்புயல்
+world.environment,chip,رقاقة,சில்லு
+world.environment,compost,سماد عضوي,உரம்
+world.environment,deforestation,إزالة الغابات,காடழிப்பு
+world.environment,ecosystem,نظام بيئي,சூழலியல்
+world.environment,landfill,مكب نفايات,குப்பைமேடு
+world.environment,neutron,نيوترون,நியூட்ரான்
+world.environment,nucleus,نواة,உட்கரு
+world.environment,pavilion,جناح,மண்டபம்
+world.environment,plasma,بلازما,பிளாஸ்மா
+world.environment,pollen,حبوب اللقاح,மகரந்தம்
+world.environment,sewer,مجرى,சாக்கடை
+world.environment,shed,سقيفة,கொட்டகை
+world.environment,touchscreen,شاشة لمس,தொடுதிரை
+world.environment,wavelength,طول موجي,அலைநீளம்
+world.environment,whirlwind,دوامة هوائية,
+world.farm,farmhouse,بيت مزرعة,பண்ணைவீடு
+world.farm,pesticide,مبيد حشري,பூச்சிக்கொல்லி
+world.farm,plough,محراث,கலப்பை
+world.farm,rural,ريفي,கிராமப்புற
+world.farm,sickle,منجل,அரிவாள்
+world.farm,sugarcane,قصب السكر,கரும்பு
+world.farm_pets,cowshed,حظيرة بقر,மாட்டுக்கொட்டகை
+world.farm_pets,mule,بغل,கோவேறுகழுதை
+world.farm_pets,ox,ثور,காளை
+world.farm_pets,stable,إسطبل,லாயம்
+world.farm_pets,veterinarian,طبيب بيطري,கால்நடைமருத்துவர்
+world.geography,algae,طحلب,பாசி
+world.geography,geyser,ينبوع حار,வெந்நீரூற்று
+world.geography,gorge,مضيق جبلي,
+world.geography,lava,حمم,எரிமலைக்குழம்பு
+world.geography,prairie,سهل عشبي,புல்வெளி
+world.geography,puddle,بركة صغيرة,குட்டை
+world.geography,strait,مضيق,நீரிணை
+world.geography,summit,قمة,சிகரம்
+world.geography,wildfire,حريق غابات,காட்டுத்தீ
+world.hotel_tourism,ruins,آثار,இடிபாடுகள்
+world.hotel_tourism,traveler,مسافر,பயணி
+world.jobs_sports,cleaner,عامل نظافة,தூய்மையாளர்
+world.jobs_sports,interpreter,مترجم فوري,மொழிபெயர்ப்பாளர்
+world.jobs_sports,tournament,بطولة,போட்டி
+world.materials_shop,bracelet,سوار,வளையல்
+world.materials_shop,jeweler,صائغ,பொற்கொல்லர்
+world.materials_shop,necklace,عقد,கழுத்தணி
+world.materials_shop,wholesaler,تاجر جملة,மொத்தவிற்பனையாளர்
+world.nature_weather,heatwave,موجة حر,வெப்பஅலை
+world.nature_weather,sandstorm,عاصفة رملية,மணல்புயல்
+world.plants_trees,marigold,قطيفة,சாமந்தி
+world.plants_trees,peepal,تين مقدس,அரசமரம்
+world.plants_trees,sapling,شتلة شجرة,மரக்கன்று
+world.plants_trees,vine,كرمة,கொடி
+world.professions,clerk,موظف,எழுத்தர்
+world.professions,cobbler,إسكافي,செருப்புதைப்பவர்
+world.professions,designer,مصمم,வடிவமைப்பாளர்
+world.professions,merchant,تاجر,வணிகர்
+world.professions,miner,عامل منجم,சுரங்கத்தொழிலாளி
+world.safety,evacuation,إخلاء,வெளியேற்றம்
+world.safety,rescue,إنقاذ,மீட்பு
+world.sea_life,catfish,قرموط,கெளுத்தி
+world.sea_life,mussel,بلح البحر,
+world.sea_life,reef,شعاب,பவளப்பாறை
+world.sea_life,squid,حبار,கணவாய்
+world.sea_life,stingray,رعاد,திருக்கை
+world.sea_life,swordfish,سمك السيف,வாள்மீன்
+world.shapes_sizes,bulky,ضخم,பருமனான
+world.shapes_sizes,medium,متوسط,நடுத்தர
+world.shapes_sizes,spiral,حلزوني,சுருள்
+world.space,mercury,عطارد,புதன்
+world.space,neptune,نبتون,நெப்டியூன்
+world.space,uranus,أورانوس,யுரேனஸ்
+world.space,venus,الزهرة,வெள்ளி
+world.sports_fitness,kabaddi,كابادي,கபடி
+world.sports_fitness,lap,لفة,சுற்று
+world.sports_fitness,stamina,قدرة التحمل,ஆற்றல்
+world.sports_fitness,weightlifting,رفع الأثقال,பளுதூக்குதல்
+world.transport_travel,ferry,عبارة,படகு
+world.transport_travel,journey,رحلة طويلة,பயணம்
+world.transport_travel,toll,رسوم الطريق,சுங்கம்
+world.vehicles,baggage,أمتعة,சாமான்
+world.vehicles,checkpoint,نقطة تفتيش,சோதனைச்சாவடி
+world.vehicles,clutch,دبرياج,கிளட்ச்
+world.vehicles,gear,ناقل الحركة,கியர்
+world.vehicles,van,شاحنة صغيرة,வேன்
+world.vehicles,voyage,رحلة بحرية,கடற்பயணம்
+world.water_sea,canoe,قارب خفيف,தோணி
+world.water_sea,current,تيار مائي,நீரோட்டம்
+world.water_sea,drowning,غرق,மூழ்குதல்
+world.water_sea,foam,رغوة,நுரை
+world.water_sea,lagoon,بحيرة ساحلية,காயல்
+world.water_sea,paddle,مجداف,துடுப்பு
+world.water_sea,raft,طوف,தெப்பம்
+world.water_sea,shipwreck,حطام سفينة,கப்பல்சிதைவு
+world.wild_animals,anteater,آكل النمل,எறும்புத்தின்னி
+world.wild_animals,bison,بيسون,காட்டெருமை
+world.wild_animals,cheetah,فهد,
+world.wild_animals,koala,كوالا,கோலா
+world.wild_animals,mongoose,نمس,கீரி
+world.wild_animals,otter,قضاعة,நீர்நாய்
+world.wild_animals,porcupine,شيهم,முள்ளம்பன்றி
+world.workplace_tools,internship,تدريب عملي,பயிற்சி
+world.workplace_tools,ledger,دفتر حسابات,பேரேடு
+world.workplace_tools,scaffold,سقالة,சாரம்
+world.workplace_tools,shift,مناوبة,முறைப்பணி
+world.workplace_tools,supervisor,مشرف,மேற்பார்வையாளர்
+world.workplace_tools,teamwork,عمل جماعي,குழுப்பணி
