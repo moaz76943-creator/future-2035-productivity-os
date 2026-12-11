@@ -1,0 +1,273 @@
+branch,en,ar,is
+common.objects,pea,,erta
+common.qualities,fluffy,,dúnmjúkur
+common.qualities,gritty,,grófkorna
+home.appliances,electric oven,,rafmagnsofn
+home.appliances,exhaust fan,,útsogsvifta
+home.appliances,extension board,,fjöltengi
+home.appliances,gas stove,,gaseldavél
+home.appliances,induction cooker,,spaneldavél
+home.appliances,rice cooker,,hrísgrjónapottur
+home.appliances,voltage stabilizer,,spennujafnari
+home.appliances,water dispenser,,vatnsskammtari
+home.bathroom,bath soap,,baðsápa
+home.bathroom,bathroom shelf,,baðherbergishilla
+home.bathroom,bathroom slippers,,baðinniskór
+home.bathroom,loofah,,baðsvampur
+home.bathroom,shower head,,sturtuhaus
+home.bathroom,toilet brush,,klósettbursti
+home.bathroom,toilet seat,,klósettseta
+home.bedding_laundry,clean sheets,,hrein lök
+home.bedding_laundry,dirty clothes,,óhrein föt
+home.bedding_laundry,fitted sheet,,teygjulak
+home.bedding_laundry,hand wash clothes,,handþvo föt
+home.bedding_laundry,laundry bag,,þvottapoki
+home.bedding_laundry,neck pillow,,hálskoddi
+home.bedding_laundry,washing powder,,þvottaduft
+home.bedroom,bed frame,,rúmgrind
+home.bedroom,bedroom door,,svefnherbergishurð
+home.bedroom,bedside lamp,,náttborðslampi
+home.bedroom,mattress cover,,dýnuhlíf
+home.bedroom,sleep mask,,svefngríma
+home.bedroom,sleeping bag,,svefnpoki
+home.bedroom,wall mirror,,veggspegill
+home.cooking_tools,baking mold,,bökunarform
+home.cooking_tools,bottle opener,,upptakari
+home.cooking_tools,griddle,,steikarhella
+home.cooking_tools,knife sharpener,,hnífabrýni
+home.cooking_tools,masher,,stappari
+home.cooking_tools,mixing bowl,,hræriskál
+home.cooking_tools,pizza cutter,,pítsuhjól
+home.cooking_tools,serving spoon,,framreiðsluskeið
+home.cooking_tools,steamer,,gufupottur
+home.cooking_tools,tea strainer,,tesía
+home.decor_light,decorative plate,,skrautdiskur
+home.decor_light,fairy lights,,ljósasería
+home.decor_light,floor lamp,,gólflampi
+home.decor_light,flower arrangement,,blómaskreyting
+home.decor_light,mirror frame,,spegilrammi
+home.decor_light,oil lamp,,olíulampi
+home.decor_light,paper lantern,,pappírslukt
+home.decor_light,tea light,,sprittkerti
+home.decor_light,wall art,,vegglist
+home.doors_windows,door mat,,dyramotta
+home.doors_windows,exit door,,útgangshurð
+home.doors_windows,mosquito screen,,flugnanet
+home.doors_windows,sliding door,,rennihurð
+home.doors_windows,window frame,,gluggakarmur
+home.doors_windows,window grill,,gluggarimlar
+home.electronics,charging cable,,hleðslusnúra
+home.electronics,game controller,,leikjastýri
+home.electronics,laptop bag,,fartölvutaska
+home.electronics,phone case,,símahulstur
+home.electronics,screen protector,,skjávörn
+home.electronics,smart speaker,,snjallhátalari
+home.electronics,smart tv,,snjallsjónvarp
+home.furniture,computer chair,,tölvustóll
+home.furniture,dining chair,,borðstofustóll
+home.furniture,floor cushion,,gólfpúði
+home.furniture,sofa set,,sófasett
+home.furniture,tv stand,,sjónvarpsborð
+home.furniture,wall unit,,veggsamstæða
+home.furniture,wooden chest,,trékista
+home.garden_clean,bird feeder,,fuglafóðrari
+home.garden_clean,broom,,kústur
+home.garden_clean,floor cleaner,,gólfhreinsir
+home.garden_clean,gardening gloves,,garðhanskar
+home.garden_clean,mop bucket,,skúringafata
+home.garden_clean,spray bottle,,úðabrúsi
+home.garden_clean,sweeping,,sópun
+home.garden_clean,window cleaner,,gluggahreinsir
+home.house_rooms,dressing room,,fataherbergi
+home.house_rooms,home office,,heimaskrifstofa
+home.house_rooms,master bedroom,,hjónaherbergi
+home.house_rooms,stairwell,,stigagangur
+home.kitchen,casserole dish,,eldfast mót
+home.kitchen,citrus juicer,,sítruspressa
+home.kitchen,coffee grinder,,kaffikvörn
+home.kitchen,compost bin,,moltutunna
+home.kitchen,dish rack,,uppþvottagrind
+home.kitchen,dish soap,,uppþvottalögur
+home.kitchen,dish towel,,viskustykki
+home.kitchen,double boiler,,vatnsbað
+home.kitchen,espresso machine,,espressóvél
+home.kitchen,garlic press,,hvítlaukspressa
+home.kitchen,ice cube tray,,klakabakki
+home.kitchen,kitchen counter,,eldhúsbekkur
+home.kitchen,kitchen shears,,eldhússkæri
+home.kitchen,lunch box,,nestisbox
+home.kitchen,measuring spoon,,mæliskeið
+home.kitchen,muffin tin,,múffuform
+home.kitchen,parchment paper,,bökunarpappír
+home.kitchen,pastry brush,,bökunarpensill
+home.kitchen,pie dish,,bökuform
+home.kitchen,range hood,,eldhúsháfur
+home.kitchen,roasting pan,,ofnfat
+home.kitchen,serving dish,,framreiðslufat
+home.kitchen,slotted spoon,,gatasleif
+home.kitchen,soup bowl,,súpuskál
+home.kitchen,spice rack,,kryddhilla
+home.kitchen,springform pan,,smelluform
+home.kitchen,stand mixer,,hrærivél
+home.kitchen,storage container,,geymsluílát
+home.kitchen,waffle iron,,vöfflujárn
+home.living,air freshener,,loftfrískari
+home.living,coaster,,glasamotta
+home.living,family photo,,fjölskyldumynd
+home.living,floor mat,,gólfmotta
+home.living,magazine rack,,tímaritastandur
+home.living,newspaper rack,,dagblaðastandur
+home.living,ottoman,,skemill
+home.living,sitting area,,setusvæði
+home.living,slipcover,,áklæði
+home.living,sofa cover,,sófaáklæði
+home.living,throw blanket,,sófateppi
+home.living,throw pillow,,skrautpúði
+home.living,upholstery,,bólstrun
+home.living,wall paint,,veggmálning
+home.tools_repair,adhesive tape,,límband
+home.tools_repair,electrical tape,,einangrunarlímband
+home.tools_repair,hand drill,,handborvél
+home.tools_repair,metal file,,málmþjöl
+home.tools_repair,paint can,,málningardós
+home.tools_repair,pipe wrench,,rörtöng
+home.tools_repair,putty knife,,kíttispaði
+home.tools_repair,repair shop,,viðgerðarverkstæði
+home.tools_repair,wall plug,,veggtappi
+life.body_health,body temperature,,líkamshiti
+life.body_health,callus,,sigg
+life.body_health,mental health,,geðheilsa
+life.clothing,pinafore,,smekkkjóll
+life.clothing,utility jacket,,vinnujakki
+life.cooking_methods,deep fry,,djúpsteikja
+life.cooking_methods,roll dough,,fletja út deig
+life.cooking_methods,saute,,snöggsteikja
+life.daily_routine,burnout,,kulnun
+life.daily_routine,dawdle,,slóra
+life.daily_routine,sanitize,,sótthreinsa
+life.dairy_bakery,bread basket,,brauðkarfa
+life.dairy_bakery,cheese slice,,ostasneið
+life.dairy_bakery,condensed milk,,niðursoðin mjólk
+life.dairy_bakery,pita bread,,pítubrauð
+life.dairy_bakery,powdered milk,,mjólkurduft
+life.dairy_bakery,sourdough,,súrdeig
+life.drinks,cardamom tea,,kardimommute
+life.drinks,energy drink,,orkudrykkur
+life.drinks,fruit juice,,ávaxtasafi
+life.drinks,ginger tea,,engiferte
+life.drinks,herbal tea,,jurtate
+life.drinks,iced tea,,íste
+life.drinks,instant coffee,,skyndikaffi
+life.drinks,lemon water,,sítrónuvatn
+life.drinks,milk tea,,mjólkurte
+life.drinks,sugarcane juice,,sykurreyrssafi
+life.drinks,tea bag,,tepoki
+life.feelings,frown,,yggla sig
+life.feelings,giggle,,flissa
+life.feelings,scowl,,ygglibrún
+life.feelings,sob,,kjökra
+life.feelings,temper,,skapbræði
+life.feelings,wince,,kippast við
+life.greetings_manners,commend,,hrósa
+life.greetings_manners,discreet,,nærgætinn
+life.greetings_manners,formality,,formfesta
+life.hobbies,blogging,,bloggskrif
+life.hobbies,coin collecting,,myntsöfnun
+life.hobbies,stamp collecting,,frímerkjasöfnun
+life.kids_play,coloring pencils,,trélitir
+life.kids_play,rocking horse,,rugguhestur
+life.kids_play,see-saw,,vegasalt
+life.kids_play,spinning top,,skopparakringla
+life.kids_play,tag game,,eltingaleikur
+life.kids_play,toy box,,leikfangakassi
+life.kids_play,toy train,,leikfangalest
+life.meat_fish,broiler,,holdakjúklingur
+life.meat_fish,camel meat,,úlfaldakjöt
+life.meat_fish,chicken leg,,kjúklingaleggur
+life.meat_fish,grilled fish,,grillaður fiskur
+life.meat_fish,meat shop,,kjötbúð
+life.medical,allergy medicine,,ofnæmislyf
+life.medical,clot,,blóðtappi
+life.medical,doctor appointment,,læknatími
+life.medical,emergency room,,bráðamóttaka
+life.medical,herbal medicine,,jurtalyf
+life.medical,operating room,,skurðstofa
+life.medical,sanitizer,,sótthreinsiefni
+life.personal_care,body lotion,,líkamskrem
+life.personal_care,face mask cream,,andlitsmaski
+life.personal_care,hair clip,,hárspenna
+life.personal_care,hair gel,,hárgel
+life.personal_care,lip balm,,varasalvi
+life.personal_care,shaving cream,,rakkrem
+life.personal_care,shower gel,,sturtusápa
+life.personal_care,talcum powder,,talkúmpúður
+life.personality,easygoing,,þægilegur í umgengni
+life.personality,open-minded,,víðsýnn
+life.personality,outgoing,,félagslyndur
+life.produce,arugula,,klettasalat
+life.produce,corn on the cob,,maískólfur
+life.produce,curry leaves,,karrílauf
+life.produce,dragon fruit,,drekaávöxtur
+life.produce,fruit basket,,ávaxtakarfa
+life.produce,legume,,belgjurt
+life.produce,plantain,,matarbanani
+life.produce,shallot,,skalottulaukur
+life.produce,watercress,,brunnkarsi
+life.produce,yam,,jamsrót
+life.produce,zest,,rifinn sítrusbörkur
+life.relationships,breadwinner,,fyrirvinna
+life.relationships,stepdaughter,,stjúpdóttir
+life.relationships,stepson,,stjúpsonur
+life.restaurant,a la carte,,af matseðli
+life.senses,whisper sound,,hvísl
+life.shopping,affordable,,á viðráðanlegu verði
+life.shopping,clearance,,rýmingarsala
+life.shopping,haggling,,prútt
+life.shopping,impulse buy,,skyndikaup
+life.shopping,installment,,afborgun
+life.shopping,markdown,,verðlækkun
+life.shopping,total price,,heildarverð
+life.spices_grains,basmati rice,,basmatíhrísgrjón
+life.spices_grains,cayenne pepper,,cayennepipar
+life.spices_grains,coriander seeds,,kóríanderfræ
+life.spices_grains,corn flour,,maísmjöl
+life.spices_grains,mace,,múskatblóm
+life.spices_grains,marjoram,,merjan
+life.spices_grains,mung beans,,mungbaunir
+life.spices_grains,red chili powder,,rautt chiliduft
+life.spices_grains,rock salt,,steinsalt
+life.spices_grains,sichuan pepper,,sichuanpipar
+life.spices_grains,sumac,,súmak
+life.spices_grains,tarragon,,fáfnisgras
+life.sweets_snacks,cheesecake,,ostakaka
+life.sweets_snacks,cotton candy,,sykurfrauð
+life.sweets_snacks,pretzels,,saltkringlur
+life.sweets_snacks,trail mix,,hnetublanda
+phrases.airport,"fasten your seatbelt, please",,Vinsamlegast spennið sætisbeltið
+phrases.airport,here is my passport and boarding pass,,Hér er vegabréfið mitt og brottfararspjaldið
+phrases.airport,i have a connecting flight,,Ég á tengiflug
+phrases.airport,i have nothing to declare,,Ég hef ekkert til að tollafgreiða
+phrases.airport,i lost my suitcase,,Ég týndi ferðatöskunni minni
+phrases.airport,i missed my connecting flight,,Ég missti af tengifluginu mínu
+phrases.airport,i missed my connection,,Ég missti af tengingunni
+phrases.airport,i prefer an aisle seat,,Ég vil helst gangsæti
+phrases.airport,"i would like a window seat, please",,Ég vil gjarnan gluggasæti
+phrases.airport,is this the line for security,,Er þetta röðin í öryggisleitina
+phrases.airport,put your phone on airplane mode,,Settu símann í flugstillingu
+phrases.airport,where can i find a trolley,,Hvar finn ég farangurskerru
+phrases.airport,where is passport control,,Hvar er vegabréfaeftirlitið
+phrases.airport,where is the arrivals hall,,Hvar er komusalurinn
+phrases.airport,where is the baggage claim,,Hvar er farangursafhendingin
+phrases.airport,where is the check-in counter,,Hvar er innritunarborðið
+phrases.airport,where is the check-in desk,,Hvar er innritunarafgreiðslan
+phrases.airport,where is the departure gate,,Hvar er brottfararhliðið
+phrases.airport,where is the security check,,Hvar er öryggisleitin
+phrases.call,can i speak to the manager,,Má ég tala við yfirmanninn
+phrases.call,can you hear me,,Heyrirðu í mér
+phrases.call,i am calling about my booking,,Ég er að hringja vegna bókunarinnar
+phrases.call,please transfer me to customer service,,Tengdu mig vinsamlegast við þjónustuver
+phrases.class,can i borrow your notes,,Má ég fá lánaðar glósurnar þínar
+phrases.class,i forgot my notebook,,Ég gleymdi stílabókinni minni
+phrases.class,is attendance mandatory,,Er mætingarskylda
+phrases.class,what is the homework,,Hver er heimavinnan
+life.produce,star fruit,,stjörnuávöxtur
