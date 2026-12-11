@@ -1,0 +1,449 @@
+branch,en,ar,tr
+life.clothing,tights,جوارب طويلة,külotlu
+life.clothing,velvet,مخمل,kadife
+life.cooking_methods,blend,يخلط,
+life.cooking_methods,brew,خمّر الشاي,demlemek
+life.cooking_methods,defrost,يذيب الثلج,çözdürmek
+life.cooking_methods,fill,يحشو,doldurmak
+life.cooking_methods,grate,يبشر,rendelemek
+life.cooking_methods,grind,يطحن,öğütmek
+life.cooking_methods,saute,يقلي بسرعة,soteleme
+life.cooking_methods,simmer,يغلي ببطء,kaynatmak
+life.cooking_methods,soak,ينقع,ıslatmak
+life.cooking_methods,spread,يدهن,sürmek
+life.cooking_methods,squeeze,يعصر,sıkmak
+life.cooking_methods,strain,يصفي,süzmek
+life.daily_routine,allocate,تخصيص,ayırmak
+life.daily_routine,doze,غفوة,uyuklamak
+life.daily_routine,oversleep,الإفراط في النوم,uyuyakalmak
+life.daily_routine,reset,إعادة ضبط,sıfırlamak
+life.daily_routine,sluggish,خامل,ağır
+life.daily_routine,snooze,غفوة,ertelemek
+life.daily_routine,unwind,استرخاء,gevşemek
+life.dairy_bakery,bagel,بيغل,simit
+life.dairy_bakery,cheddar,شيدر,çedar
+life.dairy_bakery,cupcake,كعكة صغيرة,
+life.dairy_bakery,lassi,لبن مخيض,ayran
+life.dairy_bakery,mozzarella,موزاريلا,mozzarella
+life.dairy_bakery,pastry,معجنات,
+life.dairy_bakery,scone,سكون,çörek
+life.dairy_bakery,sourdough,عجين مخمر,ekşi
+life.drinks,cocoa,كاكاو,kakao
+life.drinks,espresso,إسبريسو,espresso
+life.family_traits,wise,حكيم,bilge
+life.feelings,ambition,طموح,hırs
+life.feelings,anxiety,قلق,kaygı
+life.feelings,awe,رهبة,hayranlık
+life.feelings,bliss,نعيم,mutluluk
+life.feelings,boredom,ملل,sıkıntı
+life.feelings,chuckle,ضحك بخفوت,kıkırdamak
+life.feelings,confusion,ارتباك,şaşkınlık
+life.feelings,curiosity,فضول,merak
+life.feelings,delight,بهجة,sevinç
+life.feelings,desire,رغبة,arzu
+life.feelings,despair,يأس,umutsuzluk
+life.feelings,disgust,اشمئزاز,iğrenme
+life.feelings,dislike,كره,hoşlanmamak
+life.feelings,distress,كرب,
+life.feelings,dread,رعب,dehşet
+life.feelings,empathy,تعاطف,empati
+life.feelings,envy,حسد,imrenmek
+life.feelings,frown,عبس,kaşlarını
+life.feelings,fury,غضب شديد,hiddet
+life.feelings,giggle,قهقه,kıkırdama
+life.feelings,gloom,كآبة,kasvet
+life.feelings,grief,حزن عميق,keder
+life.feelings,grin,ابتسامة عريضة,sırıtmak
+life.feelings,groan,أنّ,inlemek
+life.feelings,guilt,ذنب,suçluluk
+life.feelings,jealousy,غيرة,kıskançlık
+life.feelings,joy,فرح,neşe
+life.feelings,laughter,ضحك,kahkaha
+life.feelings,longing,شوق,özlem
+life.feelings,mercy,رحمة,merhamet
+life.feelings,moan,أنين,inilti
+life.feelings,mood,مزاج,ruh
+life.feelings,nostalgia,حنين,nostalji
+life.feelings,panic,ذعر,panik
+life.feelings,patience,صبر,sabır
+life.feelings,pity,شفقة,acıma
+life.feelings,rage,غيظ,
+life.feelings,relief,ارتياح,rahatlama
+life.feelings,remorse,ندم,pişmanlık
+life.feelings,shame,خجل,utanç
+life.feelings,sob,نحب,hıçkırmak
+life.feelings,sorrow,أسى,hüzün
+life.feelings,sulk,تجهم,küsmek
+life.feelings,suspicion,شك,şüphe
+life.feelings,sympathy,تعاطف,sempati
+life.feelings,temper,مزاج حاد,huy
+life.feelings,thrill,إثارة,heyecan
+life.feelings,wince,تقلص من الألم,yüzünü
+life.feelings,zeal,حماس,şevk
+life.food_drink,burger,برغر,hamburger
+life.food_drink,burrito,بوريتو,burrito
+life.food_drink,cornflakes,رقائق الذرة,mısır
+life.food_drink,flavor,نكهة,lezzet
+life.food_drink,gravy,مرق اللحم,sos
+life.food_drink,honeycomb,قرص عسل,petek
+life.food_drink,hotdog,هوت دوغ,sosisli
+life.food_drink,hummus,حمص بطحينة,humus
+life.food_drink,ingredient,مكوّن,malzeme
+life.food_drink,lasagna,لازانيا,lazanya
+life.food_drink,marinate,يتبل,marine
+life.food_drink,noodles,نودلز,erişte
+life.food_drink,oatmeal,عصيدة الشوفان,yulaf
+life.food_drink,pineapple,أناناس,ananas
+life.food_drink,porridge,عصيدة,lapa
+life.food_drink,protein,بروتين,protein
+life.food_drink,recipe,وصفة,tarif
+life.food_drink,risotto,ريزوتو,risotto
+life.food_drink,sauce,صلصة,
+life.food_drink,spaghetti,سباغيتي,spagetti
+life.food_drink,sushi,سوشي,suşi
+life.food_drink,tofu,توفو,tofu
+life.food_drink,vegetarian,نباتي,vejetaryen
+life.food_drink,vitamin,فيتامين,vitamin
+life.food_drink,waffle,وافل,waffle
+life.greetings_manners,acknowledge,يعترف,onaylamak
+life.greetings_manners,commend,يثني على,övmek
+life.greetings_manners,diplomacy,دبلوماسية,diplomasi
+life.greetings_manners,discreet,متحفظ,ketum
+life.greetings_manners,esteem,احترام,
+life.greetings_manners,formality,رسمية,resmiyet
+life.greetings_manners,greet,يحيي,selamlamak
+life.greetings_manners,honor,شرف,onur
+life.greetings_manners,introduction,تعريف,tanıtım
+life.greetings_manners,offer,عرض,önermek
+life.greetings_manners,politeness,تهذيب,
+life.hobbies,baking,خبز الحلويات,pişirme
+life.hobbies,ballet,باليه,bale
+life.hobbies,blogging,التدوين,
+life.hobbies,circus,سيرك,sirk
+life.hobbies,clown,مهرج,palyaço
+life.hobbies,easel,حامل لوحة,şövale
+life.hobbies,firework,ألعاب نارية,havai
+life.hobbies,fireworks,ألعاب نارية,
+life.hobbies,kayaking,تجديف بالكاياك,kano
+life.hobbies,meditation,تأمل,meditasyon
+life.hobbies,origami,أوريغامي,origami
+life.hobbies,parade,موكب,geçit
+life.hobbies,rehearsal,بروفة,prova
+life.hobbies,scoreboard,لوحة النتائج,
+life.hobbies,sketching,رسم تخطيطي,eskiz
+life.hobbies,spotlight,كشاف ضوئي,spot
+life.kids_play,bubbles,فقاعات,baloncuklar
+life.kids_play,carousel,دوامة ملاهي,atlıkarınca
+life.kids_play,cartoon,رسوم متحركة,
+life.kids_play,cradle,مهد,beşik
+life.kids_play,hopscotch,حجلة,seksek
+life.kids_play,rattle,خشخيشة,çıngırak
+life.kids_play,sandcastle,قلعة رملية,kumdan
+life.kids_play,snowman,رجل ثلج,kardan
+life.kids_play,teddy bear,دب محشو,
+life.meat_fish,oyster,محار,istiridye
+life.meat_fish,ribs,أضلاع,kaburga
+life.medical,clot,جلطة,pıhtı
+life.medical,crutch,عكاز,koltuk
+life.medical,cure,شفاء,iyileştirmek
+life.medical,illness,مرض,hastalık
+life.medical,syringe,حقنة,şırınga
+life.personal_care,aftershave,عطر بعد الحلاقة,tıraş
+life.personal_care,lipstick,أحمر شفاه,ruj
+life.personal_care,manicure,مانيكير,manikür
+life.personal_care,moisturizer,مرطب,nemlendirici
+life.personal_care,sunglasses,نظارة شمسية,
+life.personal_care,toothpick,عود أسنان,kürdan
+life.personal_care,tweezers,ملقط,cımbız
+life.personality,adventurous,مغامر,maceracı
+life.personality,cruelty,قسوة,zulüm
+life.personality,easygoing,سهل التعامل,uyumlu
+life.personality,emotional,عاطفي,duygusal
+life.personality,energetic,نشيط,enerjik
+life.personality,forgetful,كثير النسيان,unutkan
+life.personality,generosity,كرم,cömertlik
+life.personality,humility,تواضع,
+life.personality,impatient,قليل الصبر,sabırsız
+life.personality,laziness,كسل,tembellik
+life.personality,outgoing,اجتماعي,girişken
+life.personality,rude,فظ,kaba
+life.personality,selfishness,أنانية,bencillik
+life.personality,sensitive,حساس,hassas
+life.personality,serious,جاد,ciddi
+life.personality,stingy,بخيل,cimri
+life.personality,stubbornness,عناد,inatçılık
+life.personality,talkative,ثرثار,konuşkan
+life.personality,timid,خجول,çekingen
+life.produce,beet,شمندر,
+life.produce,berry,توت,yemiş
+life.produce,brussels sprout,كرنب بروكسل,
+life.produce,cassava,كسافا,manyok
+life.produce,cranberry,توت بري,kızılcık
+life.produce,dragon fruit,فاكهة التنين,ejder
+life.produce,jackfruit,جاك فروت,
+life.produce,kale,كرنب أجعد,karalahana
+life.produce,kernel,نواة,çekirdek
+life.produce,mulberry,توت,dut
+life.produce,pod,قرن البازلاء,kabuk
+life.produce,rind,قشرة,
+life.produce,spring onion,بصل أخضر,
+life.produce,star fruit,فاكهة النجمة,karambola
+life.produce,yam,يام,yam
+life.relationships,companion,رفيق,yoldaş
+life.relationships,offspring,ذرية,yavru
+life.relationships,lineage,نسب,soy
+life.restaurant,ambiance,أجواء,ortam
+life.restaurant,caterer,متعهد حفلات,yemekçi
+life.restaurant,complimentary,مجاني,ikramlık
+life.restaurant,condiment,توابل,çeşni
+life.restaurant,culinary,طهوي,
+life.restaurant,delectable,شهي,nefis
+life.restaurant,delicacy,طبق شهي,lezzet
+life.restaurant,diner,رواد المطعم,müşteri
+life.restaurant,flavorful,لذيذ الطعم,
+life.restaurant,garnish,زينة الطبق,
+life.restaurant,omnivore,آكل كل شيء,
+life.restaurant,palate,حاسة التذوق,damak
+life.restaurant,savor,تذوق,tatmak
+life.restaurant,scrumptious,شهي,
+life.restaurant,specialty,تخصص,spesiyalite
+life.restaurant,succulent,طري,sulu
+life.restaurant,wholesome,صحي,sağlıklı
+life.senses,echo,صدى,yankı
+life.shopping,aisle,ممر,koridor
+life.shopping,barcode,رمز شريطي,barkod
+life.shopping,cart,عربة تسوق,araba
+life.shopping,catalog,كتالوج,katalog
+life.shopping,compensation,تعويض,tazminat
+life.shopping,durable,متين,dayanıklı
+life.shopping,extravagant,مسرف,müsrif
+life.shopping,inventory,مخزون,envanter
+life.shopping,merchandise,بضاعة,mal
+life.shopping,overpriced,باهظ الثمن,
+life.shopping,rebate,خصم,
+life.shopping,reimbursement,سداد,
+life.shopping,retailer,بائع تجزئة,perakendeci
+life.shopping,subscription,اشتراك,abonelik
+life.shopping,transaction,معاملة,işlem
+life.spices_grains,asafoetida,حلتيت,şeytantersi
+life.spices_grains,buckwheat,حنطة سوداء,karabuğday
+life.spices_grains,caraway,كراوية,
+life.spices_grains,chili,فلفل حار,
+life.spices_grains,dill,شبت,dereotu
+life.spices_grains,fenugreek,حلبة,çemen
+life.spices_grains,grain,حبة,tahıl
+life.spices_grains,hazelnut,بندق,fındık
+life.spices_grains,jaggery,دبس السكر,pekmez
+life.spices_grains,maize,ذرة صفراء,mısır
+life.spices_grains,paprika,بابريكا,paprika
+life.spices_grains,pistachio,فستق حلبي,
+life.spices_grains,rye,جاودار,çavdar
+life.spices_grains,sorghum,ذرة رفيعة,sorgum
+life.spices_grains,vanilla,فانيليا,vanilya
+life.sweets_snacks,brownie,براوني,brownie
+life.sweets_snacks,caramel,كراميل,karamel
+life.sweets_snacks,cheesecake,تشيز كيك,cheesecake
+life.sweets_snacks,cotton candy,غزل البنات,
+life.sweets_snacks,crackers,بسكويت مالح,kraker
+life.sweets_snacks,custard,كاسترد,muhallebi
+life.sweets_snacks,french fries,بطاطس مقلية,
+life.sweets_snacks,halwa,حلوى,helva
+life.sweets_snacks,jelly,هلام,jöle
+life.sweets_snacks,lollipop,مصاصة,lolipop
+life.sweets_snacks,popsicle,مثلجات عصا,
+life.sweets_snacks,pretzels,بريتزل,pretzel
+life.sweets_snacks,samosa,سمبوسة,samosa
+life.sweets_snacks,toffee,توفي,şekerleme
+study.adjectives,able,قادر,yetenekli
+study.adjectives,absent,غائب,yok
+study.adjectives,abundant,وفير,bol
+study.adjectives,aggressive,عدواني,saldırgan
+study.adjectives,ancient,قديم جدا,antik
+study.adjectives,awkward,محرج,beceriksiz
+study.adjectives,barren,قاحل,çorak
+study.adjectives,blank,فارغ,boş
+study.adjectives,bold,جريء,cesur
+study.adjectives,brief,موجز,kısa
+study.adjectives,brittle,هش,kırılgan
+study.adjectives,broad,عريض,geniş
+study.adjectives,cautious,حذر,temkinli
+study.adjectives,certain,مؤكد,kesin
+study.adjectives,clumsy,أخرق,sakar
+study.adjectives,complex,معقد,karmaşık
+study.adjectives,cozy,مريح ودافئ,samimi
+study.adjectives,crooked,أعوج,eğri
+study.adjectives,damp,رطب,nemli
+study.adjectives,decent,لائق,düzgün
+study.adjectives,delicate,رقيق,narin
+study.adjectives,dense,كثيف,yoğun
+study.adjectives,eager,متحمس,hevesli
+study.adjectives,enormous,هائل,muazzam
+study.adjectives,equal,متساو,eşit
+study.adjectives,essential,أساسي,elzem
+study.adjectives,exact,مضبوط,tam
+study.adjectives,excellent,ممتاز,mükemmel
+study.adjectives,exciting,مثير,heyecanlı
+study.adjectives,faint,خافت,soluk
+study.adjectives,familiar,مألوف,tanıdık
+study.adjectives,fancy,فاخر,süslü
+study.adjectives,fierce,شرس,şiddetli
+study.adjectives,firm,ثابت,sağlam
+study.adjectives,fragile,هش,
+study.adjectives,frank,صريح,
+study.adjectives,glad,مسرور,memnun
+study.adjectives,graceful,رشيق,zarif
+study.adjectives,greedy,جشع,açgözlü
+study.adjectives,grumpy,نكد,hırçın
+study.adjectives,handy,ماهر,elverişli
+study.adjectives,idle,خامل,aylak
+study.adjectives,immense,شاسع,engin
+study.adjectives,innocent,بريء,masum
+study.adjectives,intense,شديد,
+study.adjectives,joyful,مبتهج,neşeli
+study.adjectives,keen,حاد,istekli
+study.adjectives,loose,فضفاض,gevşek
+study.adjectives,lovely,جميل,hoş
+study.adjectives,lucky,محظوظ,şanslı
+study.adjectives,mighty,جبار,kudretli
+study.adjectives,mild,معتدل,ılımlı
+study.adjectives,moist,رطب,
+study.adjectives,naughty,شقي,yaramaz
+study.adjectives,noble,نبيل,asil
+study.adjectives,noisy,صاخب,gürültülü
+study.adjectives,obvious,واضح,bariz
+study.adjectives,odd,غريب,
+study.adjectives,powerful,قوي,güçlü
+study.adjectives,precious,ثمين,değerli
+study.adjectives,rapid,سريع,süratli
+study.adjectives,raw,نيء,çiğ
+study.adjectives,rigid,جامد,katı
+study.adjectives,secure,آمن,
+study.adjectives,silent,صامت,sessiz
+study.adjectives,silly,سخيف,saçma
+study.adjectives,slender,نحيل,
+study.adjectives,sneaky,ماكر,sinsi
+study.adjectives,steady,ثابت,sabit
+study.adjectives,steep,حاد الانحدار,dik
+study.adjectives,stiff,متيبس,sert
+study.adjectives,strict,صارم,
+study.adjectives,sturdy,متين,gürbüz
+study.adjectives,sudden,مفاجئ,ani
+study.adjectives,tender,حنون,yumuşak
+study.adjectives,tight,ضيق,sıkı
+study.adjectives,tough,صلب,
+study.adjectives,tricky,مخادع,
+study.adjectives,unique,فريد,benzersiz
+study.adjectives,vague,غامض,belirsiz
+study.adjectives,valuable,قيم,kıymetli
+study.adjectives,vast,واسع,
+study.adjectives,vivid,زاهٍ,canlı
+study.adjectives,wicked,شرير,kötü
+study.adjectives,witty,بارع الفكاهة,nükteli
+study.adjectives,wooden,خشبي,ahşap
+study.calendar,fleeting,عابر,
+study.calendar,preceding,سابق,önceki
+study.computing,bandwidth,عرض النطاق,
+study.computing,bug,خلل برمجي,böcek
+study.computing,cache,ذاكرة مؤقتة,önbellek
+study.computing,firewall,جدار ناري,
+study.computing,hyperlink,رابط تشعبي,
+study.computing,inbox,صندوق الوارد,
+study.computing,joystick,عصا تحكم,
+study.computing,malware,برمجية خبيثة,
+study.computing,motherboard,اللوحة الأم,anakart
+study.computing,robot,روبوت,robot
+study.computing,spam,بريد مزعج,istenmeyen
+study.computing,webpage,صفحة ويب,
+study.computing,widget,أداة مصغرة,bileşen
+study.language_learning,dialect,لهجة,lehçe
+study.language_learning,flashcard,بطاقة تعليمية,
+study.language_learning,listening,استماع,dinleme
+study.language_learning,masculine,مذكر,eril
+study.language_learning,punctuation,علامات الترقيم,noktalama
+study.math,probability,احتمال,olasılık
+study.math,remainder,باقي,kalan
+study.math,statistics,إحصاء,istatistik
+study.media_news,comedy,كوميديا,komedi
+study.media_news,sequel,جزء ثانٍ,devam
+study.office_tech,briefcase,حقيبة أوراق,
+study.office_tech,clipboard,لوح كتابة,panoya
+study.prepositions,against,ضد,karşı
+study.prepositions,along,على طول,boyunca
+study.prepositions,below,تحت,
+study.prepositions,beyond,ما وراء,ötesinde
+study.prepositions,except,ما عدا,hariç
+study.prepositions,including,بما في ذلك,dahil
+study.prepositions,into,إلى داخل,içine
+study.prepositions,over,فوق,
+study.quantities,every,كل,her
+study.quantities,extra,إضافي,ekstra
+study.quantities,gallon,جالون,galon
+study.quantities,hectare,هكتار,hektar
+study.quantities,inch,بوصة,inç
+study.quantities,milliliter,ملليلتر,mililitre
+study.quantities,most,معظم,çoğu
+study.quantities,ounce,أونصة,ons
+study.quantities,part,جزء,bölüm
+study.quantities,plenty,وفرة,bolca
+study.quantities,pound,رطل,libre
+study.quantities,several,عدة,birkaç
+study.quantities,tonne,طن,ton
+study.quantities,whole,كامل,bütün
+study.questions_pron,others,آخرون,diğerleri
+study.questions_pron,ourselves,أنفسنا,kendimiz
+study.questions_pron,themselves,أنفسهم,kendileri
+study.questions_pron,yourself,نفسك,kendin
+study.school,abacus,معداد,abaküs
+study.school,atlas,أطلس,atlas
+study.school,ballpoint,قلم حبر جاف,tükenmez
+study.school,highlighter,قلم تحديد,fosforlu
+study.school,locker,خزانة صغيرة,dolap
+study.school,protractor,منقلة,iletki
+study.science_lab,acid,حمض,asit
+study.science_lab,alkali,قلوي,alkali
+study.science_lab,chemical,مادة كيميائية,kimyasal
+study.science_lab,conclusion,استنتاج,
+study.science_lab,dissolve,يذيب,çözünmek
+study.science_lab,evaporation,تبخر,buharlaşma
+study.science_lab,evidence,دليل,kanıt
+study.science_lab,freezing,تجمد,donma
+study.science_lab,friction,احتكاك,sürtünme
+study.science_lab,lens,عدسة,mercek
+study.science_lab,magnifier,عدسة مكبرة,büyüteç
+study.science_lab,melting,انصهار,erime
+study.science_lab,mineral,معدن,mineral
+study.science_lab,mixture,خليط,karışım
+study.science_lab,pendulum,بندول,sarkaç
+study.science_lab,prism,منشور,prizma
+study.science_lab,reaction,تفاعل,tepkime
+study.science_lab,sample,عينة,örnek
+study.science_lab,solution,محلول,çözelti
+study.science_lab,speed,سرعة,hız
+study.subjects,accounting,المحاسبة,muhasebe
+study.subjects,algebra,الجبر,cebir
+study.subjects,archaeology,علم الآثار,arkeoloji
+study.subjects,architecture,العمارة,mimarlık
+study.subjects,botany,علم النبات,botanik
+study.subjects,calculus,التفاضل والتكامل,
+study.subjects,commerce,التجارة,ticaret
+study.subjects,drama,المسرح,drama
+study.subjects,ethics,الأخلاق,etik
+study.subjects,geology,الجيولوجيا,jeoloji
+study.subjects,geometry,الهندسة,geometri
+study.subjects,journalism,الصحافة,gazetecilik
+study.subjects,nursing,التمريض,hemşirelik
+study.subjects,sociology,علم الاجتماع,sosyoloji
+study.subjects,trigonometry,حساب المثلثات,trigonometri
+study.subjects,zoology,علم الحيوان,zooloji
+study.verbs_daily,abandon,يهجر,terketmek
+study.verbs_daily,absorb,يمتص,emmek
+study.verbs_daily,accelerate,يسرّع,hızlanmak
+study.verbs_daily,accuse,اتهم,suçlamak
+study.verbs_daily,achieve,حقق,başarmak
+study.verbs_daily,adjust,يضبط,ayarlamak
+study.verbs_daily,admit,اعترف,itiraf
+study.verbs_daily,adopt,يتبنى,benimsemek
+study.verbs_daily,adore,عشق,tapmak
+study.verbs_daily,advance,يتقدم,ilerlemek
+study.verbs_daily,afford,يستطيع تحمل كلفة,karşılamak
+study.verbs_daily,aim,يصوب,hedeflemek
