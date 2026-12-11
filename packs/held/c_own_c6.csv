@@ -1,0 +1,138 @@
+kind,lang,branch,en,word,reason
+word,ca,world.farm_animals,foal,poltre,same word as another concept in the topic
+word,sv,world.farm_animals,kid,killing,blocked by content rules
+word,ca,world.farm_pets,bird cage,gàbia,same word as another concept in the topic
+word,ro,world.farm_pets,stable,grajd,same word as another concept in the topic
+word,sv,world.geography,cavern,grotta,same word as another concept in the topic
+word,da,world.geography,cavern,grotte,same word as another concept in the topic
+word,nb,world.geography,cavern,grotte,same word as another concept in the topic
+word,ca,world.geography,cavern,cova,same word as another concept in the topic
+word,ro,world.geography,cavern,peșteră,same word as another concept in the topic
+word,ca,world.geography,coastline,costa,same word as another concept in the topic
+word,ro,world.geography,coastline,coastă,same word as another concept in the topic
+word,sv,world.geography,creek,bäck,same word as another concept in the topic
+word,nb,world.geography,creek,bekk,same word as another concept in the topic
+word,ca,world.geography,creek,rierol,same word as another concept in the topic
+word,ro,world.geography,creek,pârâu,same word as another concept in the topic
+word,sv,world.geography,gulf,vik,same word as another concept in the topic
+word,da,world.geography,gulf,bugt,same word as another concept in the topic
+word,ro,world.geography,gulf,golf,same word as another concept in the topic
+word,sv,world.geography,hillside,sluttning,blocked by content rules
+word,nb,world.geography,isthmus,eid,blocked by content rules
+word,ro,world.geography,marsh,mlaștină,same word as another concept in the topic
+word,da,world.geography,peak,top,same word as another concept in the topic
+word,nb,world.geography,peak,topp,same word as another concept in the topic
+word,ca,world.geography,peak,cim,same word as another concept in the topic
+word,nb,world.geography,ridge,ås,same word as another concept in the topic
+word,ro,world.geography,ridge,creastă,same word as another concept in the topic
+word,ca,world.geography,river bank,riba,same word as another concept in the topic
+word,ro,world.geography,summit,vârf,same word as another concept in the topic
+word,ro,world.geography,swamp,mlaștină,same word as another concept in the topic
+word,ro,world.hotel_tourism,city tour,tur,same word as another concept in the topic
+word,ro,world.hotel_tourism,tour guide,ghid,same word as another concept in the topic
+word,ro,world.materials,gemstone,piatră,same word as another concept in the topic
+word,ca,world.plants_trees,forest tree,arbre,same word as another concept in the topic
+word,ro,world.plants_trees,forest tree,copac,same word as another concept in the topic
+word,ca,world.plants_trees,herb,herba,same word as another concept in the topic
+word,sv,world.plants_trees,sapling,planta,same word as another concept in the topic
+word,sv,world.plants_trees,shrub,buske,same word as another concept in the topic
+word,sv,world.plants_trees,stem,stam,same word as another concept in the topic
+word,da,world.plants_trees,stem,stilk,same word as another concept in the topic
+word,nb,world.plants_trees,stem,stilk,same word as another concept in the topic
+word,ca,world.plants_trees,stem,tija,same word as another concept in the topic
+word,ro,world.plants_trees,stem,tulpină,same word as another concept in the topic
+word,ca,world.plants_trees,twig,branca,same word as another concept in the topic
+word,ro,world.plants_trees,twig,ramură,same word as another concept in the topic
+word,sv,world.professions,attorney,advokat,same word as another concept in the topic
+word,da,world.professions,attorney,advokat,same word as another concept in the topic
+word,nb,world.professions,attorney,advokat,same word as another concept in the topic
+word,ca,world.professions,attorney,advocat,same word as another concept in the topic
+word,ro,world.professions,attorney,avocat,same word as another concept in the topic
+word,nb,world.professions,hairdresser,frisør,same word as another concept in the topic
+word,ro,world.professions,merchant,negustor,same word as another concept in the topic
+word,ro,world.professions,professor,profesor,same word as another concept in the topic
+word,sv,world.professions,scholar,forskare,same word as another concept in the topic
+word,ca,world.professions,shepherd,pastor,blocked by content rules
+word,ca,world.safety,danger sign,perill,same word as another concept in the topic
+word,ro,world.safety,danger sign,pericol,same word as another concept in the topic
+word,ca,world.safety,fire alarm,alarma,same word as another concept in the topic
+word,ro,world.safety,fire alarm,alarmă,same word as another concept in the topic
+word,sv,world.safety,wet floor,halt,same word as another concept in the topic
+word,da,world.safety,wet floor,glat,same word as another concept in the topic
+word,nb,world.safety,wet floor,glatt,same word as another concept in the topic
+word,ro,world.sea_life,carp,crap,blocked by content rules
+word,sv,world.sea_life,mussel,mussla,same word as another concept in the topic
+word,ro,world.sea_life,mussel,scoică,same word as another concept in the topic
+word,ca,world.sea_life,reef,escull,same word as another concept in the topic
+word,ro,world.sea_life,reef,recif,same word as another concept in the topic
+word,sv,world.sea_life,sea turtle,havssköldpadda,same word as another concept in the topic
+word,nb,world.sea_life,seashell,skjell,same word as another concept in the topic
+word,ro,world.sea_life,seashell,scoică,same word as another concept in the topic
+word,sv,world.sea_life,squid,bläckfisk,same word as another concept in the topic
+word,da,world.sea_life,squid,blæksprutte,same word as another concept in the topic
+word,nb,world.sea_life,squid,blekksprut,same word as another concept in the topic
+word,ro,world.sea_life,swordfish,pește,same word as another concept in the topic
+word,ca,world.sea_life,whale shark,tauró,same word as another concept in the topic
+word,ro,world.sea_life,whale shark,rechin,same word as another concept in the topic
+word,da,world.shapes_sizes,extra large,kæmpestor,same word as another concept in the topic
+word,ca,world.shapes_sizes,extra large,enorme,same word as another concept in the topic
+word,ro,world.shapes_sizes,extra large,uriaș,same word as another concept in the topic
+word,da,world.shapes_sizes,petite,lille,same word as another concept in the topic
+word,nb,world.shapes_sizes,petite,liten,same word as another concept in the topic
+word,ro,world.shapes_sizes,petite,mic,same word as another concept in the topic
+word,sv,world.shapes_sizes,slim shape,smal,same word as another concept in the topic
+word,ca,world.space,new moon,lluna,same word as another concept in the topic
+word,ro,world.space,new moon,lună,same word as another concept in the topic
+word,ca,world.sports_fitness,football match,partit,same word as another concept in the topic
+word,ro,world.sports_fitness,football match,meci,same word as another concept in the topic
+word,ca,world.sports_fitness,table tennis,tennis,same word as another concept in the topic
+word,ro,world.sports_fitness,table tennis,tenis,same word as another concept in the topic
+word,sv,world.sports_fitness,trainer,tränare,same word as another concept in the topic
+word,ca,world.sports_fitness,trainer,entrenador,same word as another concept in the topic
+word,ro,world.sports_fitness,trainer,antrenor,same word as another concept in the topic
+word,ca,world.transport_travel,road trip,viatge,same word as another concept in the topic
+word,ca,world.transport_travel,train ticket,bitllet,same word as another concept in the topic
+word,ro,world.transport_travel,train ticket,bilet,same word as another concept in the topic
+word,ar,x,auto rickshaw,توك توك,repeated word (degenerate text)
+word,da,world.vehicles,battery car,elbil,same word as another concept in the topic
+word,nb,world.vehicles,battery car,elbil,same word as another concept in the topic
+word,sv,world.vehicles,deck,däck,same word as another concept in the topic
+word,da,world.vehicles,deck,dæk,same word as another concept in the topic
+word,nb,world.vehicles,deck,dekk,same word as another concept in the topic
+word,sv,world.vehicles,electric car,elbil,same word as another concept in the topic
+word,ca,world.vehicles,electric car,elèctric,same word as another concept in the topic
+word,ro,world.vehicles,electric car,electric,same word as another concept in the topic
+word,ca,world.vehicles,police car,cotxe,same word as another concept in the topic
+word,da,world.vehicles,sledge,slæde,same word as another concept in the topic
+word,ca,world.vehicles,sledge,trineu,same word as another concept in the topic
+word,ro,world.vehicles,sledge,sanie,same word as another concept in the topic
+word,ca,world.vehicles,spare tire,roda,same word as another concept in the topic
+word,ro,world.vehicles,spare tire,roată,same word as another concept in the topic
+word,sv,world.vehicles,wagon,vagn,same word as another concept in the topic
+word,da,world.vehicles,wagon,vogn,same word as another concept in the topic
+word,nb,world.vehicles,wagon,vogn,same word as another concept in the topic
+word,ca,world.water_sea,ocean wave,ona,same word as another concept in the topic
+word,ro,world.water_sea,ocean wave,val,same word as another concept in the topic
+word,ca,world.water_sea,pier,moll,same word as another concept in the topic
+word,ca,world.wild_animals,anteater,ós,same word as another concept in the topic
+word,ro,world.wild_animals,hare,iepure,same word as another concept in the topic
+word,sv,world.wild_animals,hippo,flodhäst,same word as another concept in the topic
+word,da,world.wild_animals,hippo,flodhest,same word as another concept in the topic
+word,nb,world.wild_animals,hippo,flodhest,same word as another concept in the topic
+word,ca,world.wild_animals,hippo,hipopòtam,same word as another concept in the topic
+word,ro,world.wild_animals,hippo,hipopotam,same word as another concept in the topic
+word,ca,world.wild_animals,polar bear,ós,same word as another concept in the topic
+word,ro,world.wild_animals,polar bear,urs,same word as another concept in the topic
+word,ca,world.wild_animals,porcupine,porc,screen: haram
+word,ro,world.wild_animals,porcupine,porc,screen: haram
+word,ca,world.wild_animals,raccoon,ós,same word as another concept in the topic
+word,ro,world.wild_animals,rattlesnake,șarpe,same word as another concept in the topic
+word,sv,world.wild_animals,rhino,noshörning,same word as another concept in the topic
+word,da,world.wild_animals,rhino,næsehorn,same word as another concept in the topic
+word,nb,world.wild_animals,rhino,neshorn,same word as another concept in the topic
+word,ca,world.wild_animals,rhino,rinoceront,same word as another concept in the topic
+word,ro,world.wild_animals,rhino,rinocer,same word as another concept in the topic
+word,ca,world.workplace_tools,hard hat,casc,same word as another concept in the topic
+word,ca,world.workplace_tools,work gloves,guants,same word as another concept in the topic
+word,ro,world.workplace_tools,work gloves,mănuși,same word as another concept in the topic
+word,da,home.decor_light,bulb,pære,same word as another concept in the topic
