@@ -1,5 +1,6 @@
 {
  "ar": {
+  "common.objects.stick": "عصا",
   "daily_life.home_and_city.pl_room_01": "غرفة",
   "home.appliances.air_conditioner": "مكيف هواء",
   "home.appliances.clothes_dryer": "مجفف ملابس",
@@ -107,6 +108,7 @@
   "home.bathroom.toothbrush": "فرشاة أسنان",
   "home.bathroom.toothpaste": "معجون أسنان",
   "home.bathroom.towel": "منشفة",
+  "home.bedding_laundry.comforter": "لحاف",
   "home.bedroom.bed": "سرير",
   "home.bedroom.bedsheet": "ملاءة سرير",
   "home.bedroom.blanket": "بطانية",
@@ -221,6 +223,7 @@
   "home.colors.silver": "فضي",
   "home.colors.white": "أبيض",
   "home.colors.yellow": "أصفر",
+  "home.doors_windows.doormat": "سجادة مدخل",
   "home.garden_clean.broom": "مكنسة يدوية",
   "home.garden_clean.bucket": "دلو",
   "home.garden_clean.compost": "سماد طبيعي",
@@ -277,6 +280,7 @@
   "home.garden_clean.pl_5922_a2": "عشب مقصوص",
   "home.garden_clean.pl_5923_a2": "نبات زينة",
   "home.garden_clean.rake": "مشط حديقة",
+  "home.house_rooms.vault": "قبو",
   "home.kitchen.bowl": "وعاء عميق",
   "home.kitchen.cup": "كوب",
   "home.kitchen.fork": "شوكة",
@@ -380,6 +384,7 @@
   "home.living.table": "طاولة",
   "home.living.wall_clock": "ساعة حائط",
   "home.living.window": "نافذة",
+  "life.appearance.elderly": "مسن",
   "life.body_health.back": "ظهر",
   "life.body_health.cough": "سعال",
   "life.body_health.ear": "أذن",
@@ -453,6 +458,7 @@
   "life.clothing.coat": "معطف",
   "life.clothing.collar": "ياقة",
   "life.clothing.dress": "فستان",
+  "life.clothing.flipflops": "شبشب",
   "life.clothing.hat": "قبعة",
   "life.clothing.jacket": "سترة",
   "life.clothing.pajamas": "ملابس نوم",
@@ -486,12 +492,14 @@
   "life.clothing.pl_1005_a2": "حقيبة كتف",
   "life.clothing.pl_1006_a2": "نظارات شمسية",
   "life.clothing.pl_1007_a2": "شبشب قطني",
+  "life.clothing.pl_1008_a2": "حذاء طويل",
   "life.clothing.pl_1009_a2": "بيجاما مريحة",
   "life.clothing.pl_1010_a2": "ربطة عنق حريرية",
   "life.clothing.pl_1712_a1": "سترة ناعمة دافئة",
   "life.clothing.pl_1713_a1": "قميص خفيف",
   "life.clothing.pl_1776_a2": "سترة صوفية سميكة",
   "life.clothing.pl_1786_a2": "أحذية جري خفيفة",
+  "life.clothing.pl_1787_a2": "سترة جلدية",
   "life.clothing.pl_6026_a1": "قميص أبيض رسمي",
   "life.clothing.pl_6027_a1": "بنطلون طويل مريح",
   "life.clothing.pl_6028_a1": "أحذية جلدية متينة",
@@ -507,11 +515,13 @@
   "life.clothing.pl_6038_a1": "قميص خفيف فضفاض",
   "life.clothing.pocket": "جيب",
   "life.clothing.scarf": "وشاح",
+  "life.clothing.school_uniform": "زي مدرسي",
   "life.clothing.shirt": "قميص",
   "life.clothing.shoes": "حذاء",
   "life.clothing.skirt": "تنورة",
   "life.clothing.slippers": "خف منزلي",
   "life.clothing.sock": "جورب",
+  "life.clothing.sports_shoes": "أحذية رياضية",
   "life.clothing.sweater": "كنزة صوفية",
   "life.clothing.tie": "ربطة عنق",
   "life.family_traits.aunt": "عمة أو خالة",
@@ -549,6 +559,8 @@
   "life.family_traits.pl_0968_a1": "جدة لطيفة",
   "life.family_traits.pl_0969_a1": "طفل صغير",
   "life.family_traits.pl_0970_a1": "صديق مقرب",
+  "life.family_traits.pl_1021_a2": "عم",
+  "life.family_traits.pl_1022_a2": "عمة",
   "life.family_traits.pl_1024_a2": "جار قريب",
   "life.family_traits.pl_1025_a2": "سعيد جداً",
   "life.family_traits.pl_1026_a2": "شخص لطيف",
@@ -604,6 +616,7 @@
   "life.food_drink.pl_0324": "شوكولاتة",
   "life.food_drink.pl_0325": "زيت زيتون",
   "life.food_drink.pl_0326": "لذيذ",
+  "life.food_drink.pl_0916_a1": "ماء معدني",
   "life.food_drink.pl_0917_a1": "خبز طازج",
   "life.food_drink.pl_0918_a1": "حليب كامل الدسم",
   "life.food_drink.pl_0919_a1": "جبن طري",
@@ -613,6 +626,7 @@
   "life.food_drink.pl_0923_a1": "لحم مشوي",
   "life.food_drink.pl_0924_a1": "صدر دجاج",
   "life.food_drink.pl_0925_a1": "سمك طازج",
+  "life.food_drink.pl_0926_a1": "شوربة ساخنة",
   "life.food_drink.pl_0981_a2": "زبدة طبيعية",
   "life.food_drink.pl_0982_a2": "زبادي طبيعي",
   "life.food_drink.pl_0983_a2": "عسل الأزهار",
@@ -655,8 +669,10 @@
   "life.food_drink.soup": "حساء",
   "life.food_drink.tea": "شاي",
   "life.food_drink.water": "ماء",
+  "life.hobbies.fireworks": "ألعاب نارية",
   "life.kids_play.doll": "دمية",
   "life.meat_fish.halal_meat": "لحم حلال",
+  "life.medical.cure": "دواء",
   "life.produce.apricot": "مشمش",
   "life.produce.broccoli": "بروكلي",
   "life.produce.cabbage": "ملفوف",
@@ -736,6 +752,7 @@
   "life.produce.tomato": "طماطم",
   "life.produce.watermelon": "بطيخ",
   "life.produce.zucchini": "كوسا",
+  "life.shopping.cart": "عربة تسوق",
   "life.spices_grains.barley": "شعير",
   "life.spices_grains.black_pepper": "فلفل أسود",
   "life.spices_grains.cardamom": "هيل",
@@ -778,6 +795,7 @@
   "life.spices_grains.pl_0996_a2": "شوفان",
   "life.spices_grains.pl_0997_a2": "جذر الزنجبيل",
   "life.spices_grains.pl_0998_a2": "مسحوق الكركم",
+  "life.spices_grains.pl_0999_a2": "شبت أخضر",
   "life.spices_grains.pl_1000_a2": "توابل متنوعة",
   "life.spices_grains.pl_1699_a1": "ملح بحر طبيعي",
   "life.spices_grains.pl_1700_a1": "سكر قصب طبيعي",
@@ -826,6 +844,7 @@
   "study.core_verbs.pl_0466": "يأخذ",
   "study.core_verbs.pl_0468": "ينتظر",
   "study.core_verbs.pl_0524": "يخطط",
+  "study.core_verbs.pl_1118_a1": "الذهاب إلى المدرسة",
   "study.core_verbs.pl_1119_a1": "آتي إلى هنا",
   "study.core_verbs.pl_1120_a1": "آكل الوجبة",
   "study.core_verbs.pl_1121_a1": "أشرب الماء",
@@ -845,7 +864,10 @@
   "study.core_verbs.pl_1187_a2": "أعطي هدية",
   "study.core_verbs.pl_1188_a2": "آخذ القلم",
   "study.core_verbs.pl_1189_a2": "أساعد الصديق",
+  "study.core_verbs.pl_1190_a2": "انتظار الحافلة",
   "study.core_verbs.pl_1928_a1": "أقرأ الجريدة صباحا",
+  "study.core_verbs.pl_1929_a1": "شرب شاي أعشاب",
+  "study.core_verbs.pl_2002_a2": "مساعدة في المنزل",
   "study.core_verbs.pl_2003_a2": "أتعلّم البولندية تدريجيا",
   "study.core_verbs.read": "يقرأ",
   "study.core_verbs.remember": "يتذكر",
@@ -886,8 +908,33 @@
   "study.grammar_links.pl_0531": "بالطبع",
   "study.grammar_links.pl_0532": "ربما",
   "study.grammar_links.pl_0533": "خاصة",
+  "study.grammar_links.pl_1129_a1": "و",
+  "study.grammar_links.pl_1130_a1": "أو",
+  "study.grammar_links.pl_1131_a1": "لكن",
+  "study.grammar_links.pl_1132_a1": "لأن",
+  "study.grammar_links.pl_1133_a1": "هذا",
+  "study.grammar_links.pl_1134_a1": "ذلك",
+  "study.grammar_links.pl_1135_a1": "هنا",
+  "study.grammar_links.pl_1136_a1": "هناك",
+  "study.grammar_links.pl_1137_a1": "الآن",
+  "study.grammar_links.pl_1138_a1": "جداً",
+  "study.grammar_links.pl_1191_a2": "قبل",
+  "study.grammar_links.pl_1192_a2": "بعد",
+  "study.grammar_links.pl_1193_a2": "لهذا الغرض",
+  "study.grammar_links.pl_1194_a2": "كما في المثال",
+  "study.grammar_links.pl_1195_a2": "إذا",
+  "study.grammar_links.pl_1196_a2": "أيضاً",
+  "study.grammar_links.pl_1197_a2": "فقط",
+  "study.grammar_links.pl_1198_a2": "أقل",
+  "study.grammar_links.pl_1199_a2": "ماذا",
+  "study.grammar_links.pl_1200_a2": "أين",
+  "study.grammar_links.pl_1941_a1": "بالقرب منا",
+  "study.grammar_links.pl_1942_a1": "صباحاً مبكراً",
+  "study.grammar_links.pl_2014_a2": "في الوقت المحدد",
+  "study.grammar_links.pl_2015_a2": "واضح",
   "study.grammar_links.there": "هناك",
   "study.grammar_links.therefore": "لذلك",
+  "study.language_learning.dialect": "لهجة",
   "study.numbers_time.calendar": "تقويم",
   "study.numbers_time.day": "يوم",
   "study.numbers_time.evening": "مساء",
@@ -911,6 +958,25 @@
   "study.numbers_time.pl_0513": "دائماً",
   "study.numbers_time.pl_0514": "أحياناً",
   "study.numbers_time.pl_0515": "مبكراً",
+  "study.numbers_time.pl_1107_a1": "واحد",
+  "study.numbers_time.pl_1108_a1": "اثنين",
+  "study.numbers_time.pl_1109_a1": "ثلاثة",
+  "study.numbers_time.pl_1110_a1": "أربعة",
+  "study.numbers_time.pl_1111_a1": "خمسة",
+  "study.numbers_time.pl_1112_a1": "عشرة",
+  "study.numbers_time.pl_1113_a1": "يوم عمل",
+  "study.numbers_time.pl_1114_a1": "ساعة",
+  "study.numbers_time.pl_1115_a1": "اليوم",
+  "study.numbers_time.pl_1116_a1": "غداً",
+  "study.numbers_time.pl_1171_a2": "ستة",
+  "study.numbers_time.pl_1172_a2": "سبعة",
+  "study.numbers_time.pl_1173_a2": "ثمانية",
+  "study.numbers_time.pl_1174_a2": "تسعة",
+  "study.numbers_time.pl_1175_a2": "مائة",
+  "study.numbers_time.pl_1176_a2": "أسبوع",
+  "study.numbers_time.pl_1177_a2": "شهر",
+  "study.numbers_time.pl_1178_a2": "سنة",
+  "study.numbers_time.pl_1179_a2": "دقيقة",
   "study.numbers_time.second": "ثانية",
   "study.numbers_time.ten": "عشرة",
   "study.numbers_time.today": "اليوم",
@@ -1196,6 +1262,11 @@
   "world.transport_travel.train": "قطار"
  },
  "gloss": {
+  "common.objects.stick": {
+   "ar": "عصا",
+   "en": "stick",
+   "hi": "लाठी"
+  },
   "daily_life.home_and_city.pl_room_01": {
    "ar": "غرفة",
    "en": "room",
@@ -1633,6 +1704,11 @@
    "en": "bath mat",
    "hi": "बाथ मैट"
   },
+  "home.bedding_laundry.comforter": {
+   "ar": "لحاف",
+   "en": "comforter",
+   "hi": "रजाई"
+  },
   "home.bedroom.pl_0031": {
    "ar": "غرفة نوم",
    "en": "bedroom",
@@ -2057,6 +2133,11 @@
    "en": "harmonious colors",
    "hi": "संतुलित रंग"
   },
+  "home.doors_windows.doormat": {
+   "ar": "سجادة مدخل",
+   "en": "doormat",
+   "hi": "दरमट"
+  },
   "home.garden_clean.pl_0064": {
    "ar": "سلة مهملات",
    "en": "trash can",
@@ -2303,6 +2384,11 @@
    "en": "prayer room",
    "hi": "इबादतगाह"
   },
+  "home.house_rooms.vault": {
+   "ar": "قبو",
+   "en": "vault",
+   "hi": "तहखाना"
+  },
   "home.kitchen.pl_0016": {
    "ar": "سكين",
    "en": "knife",
@@ -2357,6 +2443,11 @@
    "ar": "خزانة مطبخ",
    "en": "kitchen cabinet",
    "hi": "रसोई की अलमारी"
+  },
+  "home.kitchen.pl_0145": {
+   "ar": "سطح المطبخ",
+   "en": "kitchen counter",
+   "hi": "रसोई की सतह"
   },
   "home.kitchen.pl_0146": {
    "ar": "أواني المطبخ",
@@ -2553,6 +2644,11 @@
    "en": "hallway",
    "hi": "गलियारा"
   },
+  "home.living.pl_0166": {
+   "ar": "سجادة مدخل",
+   "en": "doormat",
+   "hi": "दरमट"
+  },
   "home.living.pl_0167": {
    "ar": "حافة النافذة",
    "en": "windowsill",
@@ -2705,6 +2801,11 @@
    "ar": "وسادة أريكة مزخرفة",
    "en": "decorative sofa cushion",
    "hi": "सजावटी सोफा तकिया"
+  },
+  "life.appearance.elderly": {
+   "ar": "مسن",
+   "en": "elderly",
+   "hi": "बूढ़ा"
   },
   "life.body_health.pl_0298": {
    "ar": "طبيب",
@@ -2919,6 +3020,11 @@
    "en": "calm normal pulse",
    "hi": "शांत सामान्य नाड़ी"
   },
+  "life.clothing.flipflops": {
+   "ar": "شبشب",
+   "en": "flip flops",
+   "hi": "चप्पल"
+  },
   "life.clothing.pl_0226": {
    "ar": "ملابس",
    "en": "clothing",
@@ -3059,6 +3165,11 @@
    "en": "cotton slipper",
    "hi": "सूती चप्पल"
   },
+  "life.clothing.pl_1008_a2": {
+   "ar": "حذاء طويل",
+   "en": "tall boot",
+   "hi": "लंबा जूता"
+  },
   "life.clothing.pl_1009_a2": {
    "ar": "بيجاما مريحة",
    "en": "comfortable pajamas",
@@ -3087,6 +3198,11 @@
   "life.clothing.pl_1786_a2": {
    "ar": "أحذية جري خفيفة",
    "en": "light running shoes"
+  },
+  "life.clothing.pl_1787_a2": {
+   "ar": "سترة جلدية",
+   "en": "leather jacket",
+   "hi": "चमड़े का कोट"
   },
   "life.clothing.pl_6026_a1": {
    "ar": "قميص أبيض رسمي",
@@ -3149,6 +3265,16 @@
    "ar": "قميص خفيف فضفاض",
    "en": "light loose shirt",
    "hi": "हल्की ढीली शर्ट"
+  },
+  "life.clothing.school_uniform": {
+   "ar": "زي مدرسي",
+   "en": "school uniform",
+   "hi": "स्कूल वर्दी"
+  },
+  "life.clothing.sports_shoes": {
+   "ar": "أحذية رياضية",
+   "en": "sports shoes",
+   "hi": "खेल के जूते"
   },
   "life.family_traits.pl_0306": {
    "ar": "مجتهد",
@@ -3219,6 +3345,16 @@
    "ar": "صديق مقرب",
    "en": "close friend",
    "hi": "करीबी दोस्त"
+  },
+  "life.family_traits.pl_1021_a2": {
+   "ar": "عم",
+   "en": "uncle",
+   "hi": "चाचा"
+  },
+  "life.family_traits.pl_1022_a2": {
+   "ar": "عمة",
+   "en": "aunt",
+   "hi": "चाची"
   },
   "life.family_traits.pl_1023_a2": {
    "en": "cousin in family"
@@ -3382,6 +3518,11 @@
    "en": "tasty",
    "hi": "स्वादिष्ट"
   },
+  "life.food_drink.pl_0916_a1": {
+   "ar": "ماء معدني",
+   "en": "mineral water",
+   "hi": "खनिज पानी"
+  },
   "life.food_drink.pl_0917_a1": {
    "ar": "خبز طازج",
    "en": "fresh bread",
@@ -3426,6 +3567,11 @@
    "ar": "سمك طازج",
    "en": "fresh fish",
    "hi": "ताज़ा मछली"
+  },
+  "life.food_drink.pl_0926_a1": {
+   "ar": "شوربة ساخنة",
+   "en": "hot soup",
+   "hi": "गर्म शोरबा"
   },
   "life.food_drink.pl_0981_a2": {
    "ar": "زبدة طبيعية",
@@ -3603,6 +3749,11 @@
    "ar": "عشاء مسائي خفيف",
    "en": "light evening dinner"
   },
+  "life.hobbies.fireworks": {
+   "ar": "ألعاب نارية",
+   "en": "fireworks",
+   "hi": "आतिशबाजी"
+  },
   "life.kids_play.doll": {
    "ar": "دمية",
    "en": "doll",
@@ -3612,6 +3763,11 @@
    "ar": "لحم حلال",
    "en": "halal meat",
    "hi": "हलाल मांस"
+  },
+  "life.medical.cure": {
+   "ar": "دواء",
+   "en": "medicine",
+   "hi": "दवा"
   },
   "life.produce.pl_0183": {
    "ar": "تفاحة",
@@ -3888,6 +4044,11 @@
    "en": "fresh green spinach",
    "hi": "ताजा हरा पालक"
   },
+  "life.shopping.cart": {
+   "ar": "عربة تسوق",
+   "en": "shopping cart",
+   "hi": "खरीदारी गाड़ी"
+  },
   "life.spices_grains.pl_0212": {
    "ar": "فاصوليا",
    "en": "beans",
@@ -3902,6 +4063,11 @@
    "ar": "حنطة سوداء",
    "en": "buckwheat",
    "hi": "कुट्टू"
+  },
+  "life.spices_grains.pl_0277": {
+   "ar": "شبت",
+   "en": "dill",
+   "hi": "सोआ"
   },
   "life.spices_grains.pl_0278": {
    "ar": "توابل",
@@ -4027,6 +4193,11 @@
    "ar": "مسحوق الكركم",
    "en": "turmeric powder",
    "hi": "हल्दी पाउडर"
+  },
+  "life.spices_grains.pl_0999_a2": {
+   "ar": "شبت أخضر",
+   "en": "green dill",
+   "hi": "हरा सोआ"
   },
   "life.spices_grains.pl_1000_a2": {
    "ar": "توابل متنوعة",
@@ -4159,6 +4330,11 @@
    "en": "to plan",
    "hi": "योजना बनाना"
   },
+  "study.core_verbs.pl_1118_a1": {
+   "ar": "الذهاب إلى المدرسة",
+   "en": "go to school",
+   "hi": "पाठशाला जाना"
+  },
   "study.core_verbs.pl_1119_a1": {
    "ar": "آتي إلى هنا",
    "en": "i come here"
@@ -4235,9 +4411,24 @@
    "ar": "أساعد الصديق",
    "en": "i help friend"
   },
+  "study.core_verbs.pl_1190_a2": {
+   "ar": "انتظار الحافلة",
+   "en": "wait for bus",
+   "hi": "बस का इंतज़ार"
+  },
   "study.core_verbs.pl_1928_a1": {
    "ar": "أقرأ الجريدة صباحا",
    "en": "i read newspaper"
+  },
+  "study.core_verbs.pl_1929_a1": {
+   "ar": "شرب شاي أعشاب",
+   "en": "drink herbal tea",
+   "hi": "जड़ी बूटी चाय"
+  },
+  "study.core_verbs.pl_2002_a2": {
+   "ar": "مساعدة في المنزل",
+   "en": "help at home",
+   "hi": "घर में मदद"
   },
   "study.core_verbs.pl_2003_a2": {
    "ar": "أتعلّم البولندية تدريجيا",
@@ -4267,6 +4458,11 @@
    "ar": "لأجل",
    "en": "for",
    "hi": "के लिए"
+  },
+  "study.grammar_links.pl_0472": {
+   "ar": "كيف",
+   "en": "how",
+   "hi": "कैसे"
   },
   "study.grammar_links.pl_0473": {
    "ar": "إذا",
@@ -4302,6 +4498,326 @@
    "ar": "بدلا من",
    "en": "instead of",
    "hi": "के बजाय"
+  },
+  "study.grammar_links.pl_0528": {
+   "ar": "حوالي",
+   "en": "about",
+   "hi": "लगभग"
+  },
+  "study.grammar_links.pl_0529": {
+   "ar": "بدون",
+   "en": "without",
+   "hi": "बिना"
+  },
+  "study.grammar_links.pl_0530": {
+   "ar": "على سبيل المثال",
+   "en": "for example",
+   "hi": "उदाहरण के लिए"
+  },
+  "study.grammar_links.pl_0531": {
+   "ar": "بالتأكيد",
+   "en": "of course",
+   "hi": "निश्चित रूप से"
+  },
+  "study.grammar_links.pl_0532": {
+   "ar": "ربما",
+   "en": "maybe",
+   "hi": "शायद"
+  },
+  "study.grammar_links.pl_0533": {
+   "ar": "بشكل خاص",
+   "en": "especially",
+   "hi": "विशेष रूप से"
+  },
+  "study.grammar_links.pl_1129_a1": {
+   "ar": "و",
+   "en": "and",
+   "hi": "और"
+  },
+  "study.grammar_links.pl_1130_a1": {
+   "ar": "أو",
+   "en": "or",
+   "hi": "या"
+  },
+  "study.grammar_links.pl_1131_a1": {
+   "ar": "لكن",
+   "en": "but",
+   "hi": "लेकिन"
+  },
+  "study.grammar_links.pl_1132_a1": {
+   "ar": "لأن",
+   "en": "because",
+   "hi": "क्योंकि"
+  },
+  "study.grammar_links.pl_1133_a1": {
+   "ar": "هذا",
+   "en": "this",
+   "hi": "यह"
+  },
+  "study.grammar_links.pl_1134_a1": {
+   "ar": "ذلك",
+   "en": "that",
+   "hi": "वह"
+  },
+  "study.grammar_links.pl_1135_a1": {
+   "ar": "هنا",
+   "en": "here",
+   "hi": "यहाँ"
+  },
+  "study.grammar_links.pl_1136_a1": {
+   "ar": "هناك",
+   "en": "there",
+   "hi": "वहाँ"
+  },
+  "study.grammar_links.pl_1137_a1": {
+   "ar": "الآن",
+   "en": "now",
+   "hi": "अब"
+  },
+  "study.grammar_links.pl_1138_a1": {
+   "ar": "جداً",
+   "en": "very",
+   "hi": "बहुत"
+  },
+  "study.grammar_links.pl_1191_a2": {
+   "ar": "قبل",
+   "en": "before",
+   "hi": "पहले"
+  },
+  "study.grammar_links.pl_1192_a2": {
+   "ar": "بعد",
+   "en": "after",
+   "hi": "बाद में"
+  },
+  "study.grammar_links.pl_1193_a2": {
+   "ar": "لهذا الغرض",
+   "en": "for this purpose",
+   "hi": "इस उद्देश्य से"
+  },
+  "study.grammar_links.pl_1194_a2": {
+   "ar": "كما في المثال",
+   "en": "as in example",
+   "hi": "उदाहरण की तरह"
+  },
+  "study.grammar_links.pl_1195_a2": {
+   "ar": "إذا",
+   "en": "if",
+   "hi": "अगर"
+  },
+  "study.grammar_links.pl_1196_a2": {
+   "ar": "أيضاً",
+   "en": "also",
+   "hi": "साथ ही"
+  },
+  "study.grammar_links.pl_1197_a2": {
+   "ar": "فقط",
+   "en": "only",
+   "hi": "केवल"
+  },
+  "study.grammar_links.pl_1198_a2": {
+   "ar": "أقل",
+   "en": "less",
+   "hi": "कम"
+  },
+  "study.grammar_links.pl_1199_a2": {
+   "ar": "ماذا",
+   "en": "what",
+   "hi": "क्या"
+  },
+  "study.grammar_links.pl_1200_a2": {
+   "ar": "أين",
+   "en": "where",
+   "hi": "कहाँ"
+  },
+  "study.grammar_links.pl_1941_a1": {
+   "ar": "بالقرب منا",
+   "en": "near us",
+   "hi": "हमारे पास"
+  },
+  "study.grammar_links.pl_1942_a1": {
+   "ar": "صباحاً مبكراً",
+   "en": "early morning",
+   "hi": "सुबह जल्दी"
+  },
+  "study.grammar_links.pl_2014_a2": {
+   "ar": "في الوقت المحدد",
+   "en": "on time",
+   "hi": "समय पर"
+  },
+  "study.grammar_links.pl_2015_a2": {
+   "ar": "واضح",
+   "en": "clear",
+   "hi": "स्पष्ट"
+  },
+  "study.language_learning.dialect": {
+   "ar": "لهجة",
+   "en": "dialect",
+   "hi": "बोली"
+  },
+  "study.numbers_time.pl_0386": {
+   "ar": "اثنين",
+   "en": "two",
+   "hi": "दो"
+  },
+  "study.numbers_time.pl_0387": {
+   "ar": "ثلاثة",
+   "en": "three",
+   "hi": "तीन"
+  },
+  "study.numbers_time.pl_0388": {
+   "ar": "أربعة",
+   "en": "four",
+   "hi": "चार"
+  },
+  "study.numbers_time.pl_0389": {
+   "ar": "خمسة",
+   "en": "five",
+   "hi": "पांच"
+  },
+  "study.numbers_time.pl_0449": {
+   "ar": "ستة",
+   "en": "six",
+   "hi": "छह"
+  },
+  "study.numbers_time.pl_0450": {
+   "ar": "سبعة",
+   "en": "seven",
+   "hi": "सात"
+  },
+  "study.numbers_time.pl_0451": {
+   "ar": "ثمانية",
+   "en": "eight",
+   "hi": "आठ"
+  },
+  "study.numbers_time.pl_0452": {
+   "ar": "تسعة",
+   "en": "nine",
+   "hi": "नौ"
+  },
+  "study.numbers_time.pl_0453": {
+   "ar": "مائة",
+   "en": "hundred",
+   "hi": "सौ"
+  },
+  "study.numbers_time.pl_0511": {
+   "ar": "موعد نهائي",
+   "en": "deadline",
+   "hi": "समय सीमा"
+  },
+  "study.numbers_time.pl_0512": {
+   "ar": "نهاية الأسبوع",
+   "en": "weekend",
+   "hi": "सप्ताहांत"
+  },
+  "study.numbers_time.pl_0513": {
+   "ar": "دائماً",
+   "en": "always",
+   "hi": "हमेशा"
+  },
+  "study.numbers_time.pl_0514": {
+   "ar": "أحياناً",
+   "en": "sometimes",
+   "hi": "कभी कभी"
+  },
+  "study.numbers_time.pl_0515": {
+   "ar": "مبكراً",
+   "en": "early",
+   "hi": "जल्दी"
+  },
+  "study.numbers_time.pl_1107_a1": {
+   "ar": "واحد",
+   "en": "one",
+   "hi": "एक"
+  },
+  "study.numbers_time.pl_1108_a1": {
+   "ar": "اثنين",
+   "en": "two",
+   "hi": "दो"
+  },
+  "study.numbers_time.pl_1109_a1": {
+   "ar": "ثلاثة",
+   "en": "three",
+   "hi": "तीन"
+  },
+  "study.numbers_time.pl_1110_a1": {
+   "ar": "أربعة",
+   "en": "four",
+   "hi": "चार"
+  },
+  "study.numbers_time.pl_1111_a1": {
+   "ar": "خمسة",
+   "en": "five",
+   "hi": "पांच"
+  },
+  "study.numbers_time.pl_1112_a1": {
+   "ar": "عشرة",
+   "en": "ten",
+   "hi": "दस"
+  },
+  "study.numbers_time.pl_1113_a1": {
+   "ar": "يوم عمل",
+   "en": "workday",
+   "hi": "कार्य दिवस"
+  },
+  "study.numbers_time.pl_1114_a1": {
+   "ar": "ساعة",
+   "en": "hour",
+   "hi": "घंटा"
+  },
+  "study.numbers_time.pl_1115_a1": {
+   "ar": "اليوم",
+   "en": "today",
+   "hi": "आज"
+  },
+  "study.numbers_time.pl_1116_a1": {
+   "ar": "غداً",
+   "en": "tomorrow",
+   "hi": "कल"
+  },
+  "study.numbers_time.pl_1171_a2": {
+   "ar": "ستة",
+   "en": "six",
+   "hi": "छह"
+  },
+  "study.numbers_time.pl_1172_a2": {
+   "ar": "سبعة",
+   "en": "seven",
+   "hi": "सात"
+  },
+  "study.numbers_time.pl_1173_a2": {
+   "ar": "ثمانية",
+   "en": "eight",
+   "hi": "आठ"
+  },
+  "study.numbers_time.pl_1174_a2": {
+   "ar": "تسعة",
+   "en": "nine",
+   "hi": "नौ"
+  },
+  "study.numbers_time.pl_1175_a2": {
+   "ar": "مائة",
+   "en": "hundred",
+   "hi": "सौ"
+  },
+  "study.numbers_time.pl_1176_a2": {
+   "ar": "أسبوع",
+   "en": "week",
+   "hi": "सप्ताह"
+  },
+  "study.numbers_time.pl_1177_a2": {
+   "ar": "شهر",
+   "en": "month",
+   "hi": "महीना"
+  },
+  "study.numbers_time.pl_1178_a2": {
+   "ar": "سنة",
+   "en": "year",
+   "hi": "साल"
+  },
+  "study.numbers_time.pl_1179_a2": {
+   "ar": "دقيقة",
+   "en": "minute",
+   "hi": "मिनट"
   }
  },
  "items": {
