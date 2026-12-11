@@ -203,6 +203,1906 @@
    "note": "The number 2"
   }
  },
+ "common.ideas": {
+  "ability": {
+   "ar": "قدرة",
+   "emoji": "",
+   "en": "ability",
+   "note": ""
+  },
+  "absence": {
+   "ar": "غياب",
+   "emoji": "",
+   "en": "absence",
+   "note": ""
+  },
+  "achievement": {
+   "ar": "إنجاز",
+   "emoji": "",
+   "en": "achievement",
+   "note": ""
+  },
+  "activity": {
+   "ar": "نشاط",
+   "emoji": "",
+   "en": "activity",
+   "note": ""
+  },
+  "adventure": {
+   "ar": "مغامرة",
+   "emoji": "",
+   "en": "adventure",
+   "note": ""
+  },
+  "advice": {
+   "ar": "نصيحة",
+   "emoji": "",
+   "en": "advice",
+   "note": ""
+  },
+  "alliance": {
+   "ar": "تحالف",
+   "emoji": "",
+   "en": "alliance",
+   "note": ""
+  },
+  "anger": {
+   "ar": "غضب",
+   "emoji": "",
+   "en": "anger",
+   "note": ""
+  },
+  "appearance": {
+   "ar": "مظهر",
+   "emoji": "",
+   "en": "appearance",
+   "note": ""
+  },
+  "argument": {
+   "ar": "جدال",
+   "emoji": "",
+   "en": "argument",
+   "note": ""
+  },
+  "attitude": {
+   "ar": "موقف",
+   "emoji": "",
+   "en": "attitude",
+   "note": ""
+  },
+  "barrier": {
+   "ar": "حاجز",
+   "emoji": "",
+   "en": "barrier",
+   "note": ""
+  },
+  "basis": {
+   "ar": "أساس",
+   "emoji": "",
+   "en": "basis",
+   "note": ""
+  },
+  "beauty": {
+   "ar": "جمال",
+   "emoji": "",
+   "en": "beauty",
+   "note": ""
+  },
+  "beginning": {
+   "ar": "بداية",
+   "emoji": "",
+   "en": "beginning",
+   "note": ""
+  },
+  "behavior": {
+   "ar": "سلوك",
+   "emoji": "",
+   "en": "behavior",
+   "note": ""
+  },
+  "belief": {
+   "ar": "اعتقاد",
+   "emoji": "",
+   "en": "belief",
+   "note": ""
+  },
+  "boundary": {
+   "ar": "حد",
+   "emoji": "",
+   "en": "boundary",
+   "note": ""
+  },
+  "bundle": {
+   "ar": "حزمة",
+   "emoji": "",
+   "en": "bundle",
+   "note": ""
+  },
+  "burden": {
+   "ar": "عبء",
+   "emoji": "",
+   "en": "burden",
+   "note": ""
+  },
+  "business": {
+   "ar": "تجارة",
+   "emoji": "",
+   "en": "business",
+   "note": ""
+  },
+  "capacity": {
+   "ar": "سعة",
+   "emoji": "",
+   "en": "capacity",
+   "note": ""
+  },
+  "ceremony": {
+   "ar": "حفل",
+   "emoji": "",
+   "en": "ceremony",
+   "note": ""
+  },
+  "collection": {
+   "ar": "مجموعة",
+   "emoji": "",
+   "en": "collection",
+   "note": ""
+  },
+  "comfort": {
+   "ar": "راحة",
+   "emoji": "",
+   "en": "comfort",
+   "note": ""
+  },
+  "comparison": {
+   "ar": "مقارنة",
+   "emoji": "",
+   "en": "comparison",
+   "note": ""
+  },
+  "competition": {
+   "ar": "منافسة",
+   "emoji": "",
+   "en": "competition",
+   "note": ""
+  },
+  "condition": {
+   "ar": "حالة",
+   "emoji": "",
+   "en": "condition",
+   "note": ""
+  },
+  "confidence": {
+   "ar": "ثقة",
+   "emoji": "",
+   "en": "confidence",
+   "note": ""
+  },
+  "conflict": {
+   "ar": "صراع",
+   "emoji": "",
+   "en": "conflict",
+   "note": ""
+  },
+  "connection": {
+   "ar": "اتصال",
+   "emoji": "",
+   "en": "connection",
+   "note": ""
+  },
+  "consequence": {
+   "ar": "عاقبة",
+   "emoji": "",
+   "en": "consequence",
+   "note": ""
+  },
+  "contrast": {
+   "ar": "تباين",
+   "emoji": "",
+   "en": "contrast",
+   "note": ""
+  },
+  "courage": {
+   "ar": "شجاعة",
+   "emoji": "",
+   "en": "courage",
+   "note": ""
+  },
+  "creature": {
+   "ar": "مخلوق",
+   "emoji": "",
+   "en": "creature",
+   "note": ""
+  },
+  "crisis": {
+   "ar": "أزمة",
+   "emoji": "",
+   "en": "crisis",
+   "note": ""
+  },
+  "custom": {
+   "ar": "عادة",
+   "emoji": "",
+   "en": "custom",
+   "note": ""
+  },
+  "damage": {
+   "ar": "",
+   "emoji": "",
+   "en": "damage",
+   "note": ""
+  },
+  "darkness": {
+   "ar": "ظلام",
+   "emoji": "",
+   "en": "darkness",
+   "note": ""
+  },
+  "debate": {
+   "ar": "نقاش",
+   "emoji": "",
+   "en": "debate",
+   "note": ""
+  },
+  "defeat": {
+   "ar": "هزيمة",
+   "emoji": "",
+   "en": "defeat",
+   "note": ""
+  },
+  "depth": {
+   "ar": "عمق",
+   "emoji": "",
+   "en": "depth",
+   "note": ""
+  },
+  "destiny": {
+   "ar": "مصير",
+   "emoji": "",
+   "en": "destiny",
+   "note": ""
+  },
+  "detail": {
+   "ar": "تفصيل",
+   "emoji": "",
+   "en": "detail",
+   "note": ""
+  },
+  "dilemma": {
+   "ar": "معضلة",
+   "emoji": "",
+   "en": "dilemma",
+   "note": ""
+  },
+  "direction": {
+   "ar": "اتجاه",
+   "emoji": "",
+   "en": "direction",
+   "note": ""
+  },
+  "disaster": {
+   "ar": "كارثة",
+   "emoji": "",
+   "en": "disaster",
+   "note": ""
+  },
+  "discovery": {
+   "ar": "اكتشاف",
+   "emoji": "",
+   "en": "discovery",
+   "note": ""
+  },
+  "diversity": {
+   "ar": "",
+   "emoji": "",
+   "en": "diversity",
+   "note": ""
+  },
+  "duty": {
+   "ar": "واجب",
+   "emoji": "",
+   "en": "duty",
+   "note": ""
+  },
+  "education": {
+   "ar": "تعليم",
+   "emoji": "",
+   "en": "education",
+   "note": ""
+  },
+  "effort": {
+   "ar": "جهد",
+   "emoji": "",
+   "en": "effort",
+   "note": ""
+  },
+  "emergency": {
+   "ar": "طوارئ",
+   "emoji": "",
+   "en": "emergency",
+   "note": ""
+  },
+  "emotion": {
+   "ar": "عاطفة",
+   "emoji": "",
+   "en": "emotion",
+   "note": ""
+  },
+  "enemy": {
+   "ar": "عدو",
+   "emoji": "",
+   "en": "enemy",
+   "note": ""
+  },
+  "equality": {
+   "ar": "مساواة",
+   "emoji": "",
+   "en": "equality",
+   "note": ""
+  },
+  "error": {
+   "ar": "خطأ",
+   "emoji": "",
+   "en": "error",
+   "note": ""
+  },
+  "evolution": {
+   "ar": "تطور",
+   "emoji": "",
+   "en": "evolution",
+   "note": ""
+  },
+  "exception": {
+   "ar": "استثناء",
+   "emoji": "",
+   "en": "exception",
+   "note": ""
+  },
+  "explanation": {
+   "ar": "شرح",
+   "emoji": "",
+   "en": "explanation",
+   "note": ""
+  },
+  "expression": {
+   "ar": "تعبير",
+   "emoji": "",
+   "en": "expression",
+   "note": ""
+  },
+  "failure": {
+   "ar": "فشل",
+   "emoji": "",
+   "en": "failure",
+   "note": ""
+  },
+  "fame": {
+   "ar": "شهرة",
+   "emoji": "",
+   "en": "fame",
+   "note": ""
+  },
+  "fashion": {
+   "ar": "موضة",
+   "emoji": "",
+   "en": "fashion",
+   "note": ""
+  },
+  "fault": {
+   "ar": "عيب",
+   "emoji": "",
+   "en": "fault",
+   "note": ""
+  },
+  "favor": {
+   "ar": "معروف",
+   "emoji": "",
+   "en": "favor",
+   "note": ""
+  },
+  "fear": {
+   "ar": "خوف",
+   "emoji": "",
+   "en": "fear",
+   "note": ""
+  },
+  "feature": {
+   "ar": "ميزة",
+   "emoji": "",
+   "en": "feature",
+   "note": ""
+  },
+  "feeling": {
+   "ar": "شعور",
+   "emoji": "",
+   "en": "feeling",
+   "note": ""
+  },
+  "flow": {
+   "ar": "تدفق",
+   "emoji": "",
+   "en": "flow",
+   "note": ""
+  },
+  "foundation": {
+   "ar": "",
+   "emoji": "",
+   "en": "foundation",
+   "note": ""
+  },
+  "fragment": {
+   "ar": "شظية",
+   "emoji": "",
+   "en": "fragment",
+   "note": ""
+  },
+  "freedom": {
+   "ar": "حرية",
+   "emoji": "",
+   "en": "freedom",
+   "note": ""
+  },
+  "frequency": {
+   "ar": "تردد",
+   "emoji": "",
+   "en": "frequency",
+   "note": ""
+  },
+  "friendship": {
+   "ar": "صداقة",
+   "emoji": "",
+   "en": "friendship",
+   "note": ""
+  },
+  "frontier": {
+   "ar": "حدود",
+   "emoji": "",
+   "en": "frontier",
+   "note": ""
+  },
+  "function": {
+   "ar": "وظيفة",
+   "emoji": "",
+   "en": "function",
+   "note": ""
+  },
+  "gap": {
+   "ar": "فجوة",
+   "emoji": "",
+   "en": "gap",
+   "note": ""
+  },
+  "generation": {
+   "ar": "جيل",
+   "emoji": "",
+   "en": "generation",
+   "note": ""
+  },
+  "glory": {
+   "ar": "مجد",
+   "emoji": "",
+   "en": "glory",
+   "note": ""
+  },
+  "gossip": {
+   "ar": "نميمة",
+   "emoji": "",
+   "en": "gossip",
+   "note": ""
+  },
+  "grace": {
+   "ar": "رشاقة",
+   "emoji": "",
+   "en": "grace",
+   "note": ""
+  },
+  "habit": {
+   "ar": "",
+   "emoji": "",
+   "en": "habit",
+   "note": ""
+  },
+  "harm": {
+   "ar": "ضرر",
+   "emoji": "",
+   "en": "harm",
+   "note": ""
+  },
+  "harmony": {
+   "ar": "تناغم",
+   "emoji": "",
+   "en": "harmony",
+   "note": ""
+  },
+  "heritage": {
+   "ar": "تراث",
+   "emoji": "",
+   "en": "heritage",
+   "note": ""
+  },
+  "hint": {
+   "ar": "تلميح",
+   "emoji": "",
+   "en": "hint",
+   "note": ""
+  },
+  "honesty": {
+   "ar": "صدق",
+   "emoji": "",
+   "en": "honesty",
+   "note": ""
+  },
+  "humor": {
+   "ar": "فكاهة",
+   "emoji": "",
+   "en": "humor",
+   "note": ""
+  },
+  "identity": {
+   "ar": "هوية",
+   "emoji": "",
+   "en": "identity",
+   "note": ""
+  },
+  "impact": {
+   "ar": "تأثير",
+   "emoji": "",
+   "en": "impact",
+   "note": ""
+  },
+  "importance": {
+   "ar": "أهمية",
+   "emoji": "",
+   "en": "importance",
+   "note": ""
+  },
+  "impression": {
+   "ar": "انطباع",
+   "emoji": "",
+   "en": "impression",
+   "note": ""
+  },
+  "influence": {
+   "ar": "نفوذ",
+   "emoji": "",
+   "en": "influence",
+   "note": ""
+  },
+  "injury": {
+   "ar": "إصابة",
+   "emoji": "",
+   "en": "injury",
+   "note": ""
+  },
+  "instinct": {
+   "ar": "غريزة",
+   "emoji": "",
+   "en": "instinct",
+   "note": ""
+  },
+  "instruction": {
+   "ar": "تعليمات",
+   "emoji": "",
+   "en": "instruction",
+   "note": ""
+  },
+  "invention": {
+   "ar": "اختراع",
+   "emoji": "",
+   "en": "invention",
+   "note": ""
+  },
+  "issue": {
+   "ar": "قضية",
+   "emoji": "",
+   "en": "issue",
+   "note": ""
+  },
+  "joke": {
+   "ar": "نكتة",
+   "emoji": "",
+   "en": "joke",
+   "note": ""
+  },
+  "judgment": {
+   "ar": "حكم",
+   "emoji": "",
+   "en": "judgment",
+   "note": ""
+  },
+  "justice": {
+   "ar": "عدل",
+   "emoji": "",
+   "en": "justice",
+   "note": ""
+  },
+  "kindness": {
+   "ar": "لطف",
+   "emoji": "",
+   "en": "kindness",
+   "note": ""
+  },
+  "landscape": {
+   "ar": "منظر طبيعي",
+   "emoji": "",
+   "en": "landscape",
+   "note": ""
+  },
+  "legend": {
+   "ar": "أسطورة",
+   "emoji": "",
+   "en": "legend",
+   "note": ""
+  },
+  "leisure": {
+   "ar": "فراغ",
+   "emoji": "",
+   "en": "leisure",
+   "note": ""
+  },
+  "length": {
+   "ar": "طول",
+   "emoji": "",
+   "en": "length",
+   "note": ""
+  },
+  "liberty": {
+   "ar": "",
+   "emoji": "",
+   "en": "liberty",
+   "note": ""
+  },
+  "limit": {
+   "ar": "حد أقصى",
+   "emoji": "",
+   "en": "limit",
+   "note": ""
+  },
+  "location": {
+   "ar": "موقع",
+   "emoji": "",
+   "en": "location",
+   "note": ""
+  },
+  "loyalty": {
+   "ar": "ولاء",
+   "emoji": "",
+   "en": "loyalty",
+   "note": ""
+  },
+  "luck": {
+   "ar": "حظ",
+   "emoji": "",
+   "en": "luck",
+   "note": ""
+  },
+  "luxury": {
+   "ar": "رفاهية",
+   "emoji": "",
+   "en": "luxury",
+   "note": ""
+  },
+  "majority": {
+   "ar": "أغلبية",
+   "emoji": "",
+   "en": "majority",
+   "note": ""
+  },
+  "manner": {
+   "ar": "أسلوب",
+   "emoji": "",
+   "en": "manner",
+   "note": ""
+  },
+  "material": {
+   "ar": "مادة",
+   "emoji": "",
+   "en": "material",
+   "note": ""
+  },
+  "memory": {
+   "ar": "ذاكرة",
+   "emoji": "",
+   "en": "memory",
+   "note": ""
+  },
+  "mess": {
+   "ar": "فوضى",
+   "emoji": "",
+   "en": "mess",
+   "note": ""
+  },
+  "method": {
+   "ar": "طريقة",
+   "emoji": "",
+   "en": "method",
+   "note": ""
+  },
+  "mold": {
+   "ar": "عفن",
+   "emoji": "",
+   "en": "mold",
+   "note": ""
+  },
+  "motion": {
+   "ar": "حركة",
+   "emoji": "",
+   "en": "motion",
+   "note": ""
+  },
+  "mystery": {
+   "ar": "لغز",
+   "emoji": "",
+   "en": "mystery",
+   "note": ""
+  },
+  "necessity": {
+   "ar": "ضرورة",
+   "emoji": "",
+   "en": "necessity",
+   "note": ""
+  },
+  "noise": {
+   "ar": "ضوضاء",
+   "emoji": "",
+   "en": "noise",
+   "note": ""
+  },
+  "obstacle": {
+   "ar": "عقبة",
+   "emoji": "",
+   "en": "obstacle",
+   "note": ""
+  },
+  "occasion": {
+   "ar": "مناسبة",
+   "emoji": "",
+   "en": "occasion",
+   "note": ""
+  },
+  "opportunity": {
+   "ar": "فرصة",
+   "emoji": "",
+   "en": "opportunity",
+   "note": ""
+  },
+  "option": {
+   "ar": "خيار",
+   "emoji": "",
+   "en": "option",
+   "note": ""
+  },
+  "origin": {
+   "ar": "أصل",
+   "emoji": "",
+   "en": "origin",
+   "note": ""
+  },
+  "pace": {
+   "ar": "وتيرة",
+   "emoji": "",
+   "en": "pace",
+   "note": ""
+  },
+  "permission": {
+   "ar": "إذن",
+   "emoji": "",
+   "en": "permission",
+   "note": ""
+  },
+  "personality": {
+   "ar": "شخصية",
+   "emoji": "",
+   "en": "personality",
+   "note": ""
+  },
+  "pleasure": {
+   "ar": "متعة",
+   "emoji": "",
+   "en": "pleasure",
+   "note": ""
+  },
+  "possibility": {
+   "ar": "إمكانية",
+   "emoji": "",
+   "en": "possibility",
+   "note": ""
+  },
+  "poverty": {
+   "ar": "فقر",
+   "emoji": "",
+   "en": "poverty",
+   "note": ""
+  },
+  "pride": {
+   "ar": "فخر",
+   "emoji": "",
+   "en": "pride",
+   "note": ""
+  },
+  "principle": {
+   "ar": "مبدأ",
+   "emoji": "",
+   "en": "principle",
+   "note": ""
+  },
+  "priority": {
+   "ar": "أولوية",
+   "emoji": "",
+   "en": "priority",
+   "note": ""
+  },
+  "privacy": {
+   "ar": "خصوصية",
+   "emoji": "",
+   "en": "privacy",
+   "note": ""
+  },
+  "process": {
+   "ar": "عملية",
+   "emoji": "",
+   "en": "process",
+   "note": ""
+  },
+  "progress": {
+   "ar": "تقدم",
+   "emoji": "",
+   "en": "progress",
+   "note": ""
+  },
+  "protection": {
+   "ar": "حماية",
+   "emoji": "",
+   "en": "protection",
+   "note": ""
+  },
+  "purpose": {
+   "ar": "غرض",
+   "emoji": "",
+   "en": "purpose",
+   "note": ""
+  },
+  "quantity": {
+   "ar": "كمية",
+   "emoji": "",
+   "en": "quantity",
+   "note": ""
+  },
+  "reality": {
+   "ar": "واقع",
+   "emoji": "",
+   "en": "reality",
+   "note": ""
+  },
+  "reflection": {
+   "ar": "انعكاس",
+   "emoji": "",
+   "en": "reflection",
+   "note": ""
+  },
+  "relation": {
+   "ar": "علاقة",
+   "emoji": "",
+   "en": "relation",
+   "note": ""
+  },
+  "reputation": {
+   "ar": "سمعة",
+   "emoji": "",
+   "en": "reputation",
+   "note": ""
+  },
+  "resource": {
+   "ar": "مورد",
+   "emoji": "",
+   "en": "resource",
+   "note": ""
+  },
+  "responsibility": {
+   "ar": "مسؤولية",
+   "emoji": "",
+   "en": "responsibility",
+   "note": ""
+  },
+  "reward": {
+   "ar": "مكافأة",
+   "emoji": "",
+   "en": "reward",
+   "note": ""
+  },
+  "rhyme": {
+   "ar": "قافية",
+   "emoji": "",
+   "en": "rhyme",
+   "note": ""
+  },
+  "rhythm": {
+   "ar": "إيقاع",
+   "emoji": "",
+   "en": "rhythm",
+   "note": ""
+  },
+  "ruin": {
+   "ar": "خراب",
+   "emoji": "",
+   "en": "ruin",
+   "note": ""
+  },
+  "rule": {
+   "ar": "قاعدة",
+   "emoji": "",
+   "en": "rule",
+   "note": ""
+  },
+  "rumor": {
+   "ar": "إشاعة",
+   "emoji": "",
+   "en": "rumor",
+   "note": ""
+  },
+  "safety": {
+   "ar": "أمان",
+   "emoji": "",
+   "en": "safety",
+   "note": ""
+  },
+  "scene": {
+   "ar": "مشهد",
+   "emoji": "",
+   "en": "scene",
+   "note": ""
+  },
+  "secret": {
+   "ar": "سر",
+   "emoji": "",
+   "en": "secret",
+   "note": ""
+  },
+  "security": {
+   "ar": "أمن",
+   "emoji": "",
+   "en": "security",
+   "note": ""
+  },
+  "shortcut": {
+   "ar": "اختصار",
+   "emoji": "",
+   "en": "shortcut",
+   "note": ""
+  },
+  "skill": {
+   "ar": "مهارة",
+   "emoji": "",
+   "en": "skill",
+   "note": ""
+  },
+  "speech": {
+   "ar": "خطاب",
+   "emoji": "",
+   "en": "speech",
+   "note": ""
+  },
+  "standard": {
+   "ar": "معيار",
+   "emoji": "",
+   "en": "standard",
+   "note": ""
+  },
+  "statement": {
+   "ar": "بيان",
+   "emoji": "",
+   "en": "statement",
+   "note": ""
+  },
+  "strategy": {
+   "ar": "استراتيجية",
+   "emoji": "",
+   "en": "strategy",
+   "note": ""
+  },
+  "strength": {
+   "ar": "قوة",
+   "emoji": "",
+   "en": "strength",
+   "note": ""
+  },
+  "stress": {
+   "ar": "ضغط نفسي",
+   "emoji": "",
+   "en": "stress",
+   "note": ""
+  },
+  "structure": {
+   "ar": "بنية",
+   "emoji": "",
+   "en": "structure",
+   "note": ""
+  },
+  "success": {
+   "ar": "نجاح",
+   "emoji": "",
+   "en": "success",
+   "note": ""
+  },
+  "suggestion": {
+   "ar": "اقتراح",
+   "emoji": "",
+   "en": "suggestion",
+   "note": ""
+  },
+  "support": {
+   "ar": "دعم",
+   "emoji": "",
+   "en": "support",
+   "note": ""
+  },
+  "symbol": {
+   "ar": "رمز",
+   "emoji": "",
+   "en": "symbol",
+   "note": ""
+  },
+  "talent": {
+   "ar": "موهبة",
+   "emoji": "",
+   "en": "talent",
+   "note": ""
+  },
+  "target": {
+   "ar": "هدف",
+   "emoji": "",
+   "en": "target",
+   "note": ""
+  },
+  "task": {
+   "ar": "مهمة",
+   "emoji": "",
+   "en": "task",
+   "note": ""
+  },
+  "technique": {
+   "ar": "تقنية",
+   "emoji": "",
+   "en": "technique",
+   "note": ""
+  },
+  "tendency": {
+   "ar": "ميل",
+   "emoji": "",
+   "en": "tendency",
+   "note": ""
+  },
+  "tension": {
+   "ar": "توتر",
+   "emoji": "",
+   "en": "tension",
+   "note": ""
+  },
+  "theory": {
+   "ar": "نظرية",
+   "emoji": "",
+   "en": "theory",
+   "note": ""
+  },
+  "thought": {
+   "ar": "فكرة",
+   "emoji": "",
+   "en": "thought",
+   "note": ""
+  },
+  "threat": {
+   "ar": "تهديد",
+   "emoji": "",
+   "en": "threat",
+   "note": ""
+  },
+  "topic": {
+   "ar": "موضوع",
+   "emoji": "",
+   "en": "topic",
+   "note": ""
+  },
+  "tradition": {
+   "ar": "تقليد",
+   "emoji": "",
+   "en": "tradition",
+   "note": ""
+  },
+  "tragedy": {
+   "ar": "مأساة",
+   "emoji": "",
+   "en": "tragedy",
+   "note": ""
+  },
+  "treasure": {
+   "ar": "كنز",
+   "emoji": "",
+   "en": "treasure",
+   "note": ""
+  },
+  "trend": {
+   "ar": "اتجاه عام",
+   "emoji": "",
+   "en": "trend",
+   "note": ""
+  },
+  "trick": {
+   "ar": "خدعة",
+   "emoji": "",
+   "en": "trick",
+   "note": ""
+  },
+  "trip": {
+   "ar": "رحلة",
+   "emoji": "",
+   "en": "trip",
+   "note": ""
+  },
+  "trouble": {
+   "ar": "مشكلة",
+   "emoji": "",
+   "en": "trouble",
+   "note": ""
+  },
+  "unity": {
+   "ar": "وحدة",
+   "emoji": "",
+   "en": "unity",
+   "note": ""
+  },
+  "variety": {
+   "ar": "تنوع",
+   "emoji": "",
+   "en": "variety",
+   "note": ""
+  },
+  "victory": {
+   "ar": "نصر",
+   "emoji": "",
+   "en": "victory",
+   "note": ""
+  },
+  "virtue": {
+   "ar": "فضيلة",
+   "emoji": "",
+   "en": "virtue",
+   "note": ""
+  },
+  "vision": {
+   "ar": "رؤية",
+   "emoji": "",
+   "en": "vision",
+   "note": ""
+  },
+  "weakness": {
+   "ar": "ضعف",
+   "emoji": "",
+   "en": "weakness",
+   "note": ""
+  },
+  "wealth": {
+   "ar": "ثراء",
+   "emoji": "",
+   "en": "wealth",
+   "note": ""
+  },
+  "wisdom": {
+   "ar": "حكمة",
+   "emoji": "",
+   "en": "wisdom",
+   "note": ""
+  },
+  "youth": {
+   "ar": "شباب",
+   "emoji": "",
+   "en": "youth",
+   "note": ""
+  }
+ },
+ "common.objects": {
+  "ash": {
+   "ar": "رماد",
+   "emoji": "",
+   "en": "ash",
+   "note": ""
+  },
+  "axe": {
+   "ar": "فأس",
+   "emoji": "",
+   "en": "axe",
+   "note": ""
+  },
+  "banner": {
+   "ar": "راية",
+   "emoji": "",
+   "en": "banner",
+   "note": ""
+  },
+  "barrel": {
+   "ar": "برميل",
+   "emoji": "",
+   "en": "barrel",
+   "note": ""
+  },
+  "beacon": {
+   "ar": "منارة",
+   "emoji": "",
+   "en": "beacon",
+   "note": ""
+  },
+  "bead": {
+   "ar": "خرزة",
+   "emoji": "",
+   "en": "bead",
+   "note": ""
+  },
+  "bean": {
+   "ar": "فاصولياء",
+   "emoji": "",
+   "en": "bean",
+   "note": ""
+  },
+  "bin": {
+   "ar": "صندوق نفايات",
+   "emoji": "",
+   "en": "bin",
+   "note": ""
+  },
+  "board": {
+   "ar": "لوح",
+   "emoji": "",
+   "en": "board",
+   "note": ""
+  },
+  "boot": {
+   "ar": "حذاء طويل",
+   "emoji": "",
+   "en": "boot",
+   "note": ""
+  },
+  "cane": {
+   "ar": "عصا",
+   "emoji": "",
+   "en": "cane",
+   "note": ""
+  },
+  "chain": {
+   "ar": "سلسلة",
+   "emoji": "",
+   "en": "chain",
+   "note": ""
+  },
+  "crate": {
+   "ar": "صندوق خشبي",
+   "emoji": "",
+   "en": "crate",
+   "note": ""
+  },
+  "crown": {
+   "ar": "تاج",
+   "emoji": "",
+   "en": "crown",
+   "note": ""
+  },
+  "device": {
+   "ar": "جهاز",
+   "emoji": "",
+   "en": "device",
+   "note": ""
+  },
+  "dish": {
+   "ar": "طبق",
+   "emoji": "",
+   "en": "dish",
+   "note": ""
+  },
+  "dye": {
+   "ar": "صبغة",
+   "emoji": "",
+   "en": "dye",
+   "note": ""
+  },
+  "edge": {
+   "ar": "حافة",
+   "emoji": "",
+   "en": "edge",
+   "note": ""
+  },
+  "equipment": {
+   "ar": "معدات",
+   "emoji": "",
+   "en": "equipment",
+   "note": ""
+  },
+  "festival": {
+   "ar": "مهرجان",
+   "emoji": "",
+   "en": "festival",
+   "note": ""
+  },
+  "fiber": {
+   "ar": "ليف",
+   "emoji": "",
+   "en": "fiber",
+   "note": ""
+  },
+  "flask": {
+   "ar": "قارورة",
+   "emoji": "",
+   "en": "flask",
+   "note": ""
+  },
+  "fountain": {
+   "ar": "نافورة",
+   "emoji": "",
+   "en": "fountain",
+   "note": ""
+  },
+  "gadget": {
+   "ar": "أداة صغيرة",
+   "emoji": "",
+   "en": "gadget",
+   "note": ""
+  },
+  "glove": {
+   "ar": "قفاز",
+   "emoji": "",
+   "en": "glove",
+   "note": ""
+  },
+  "goblet": {
+   "ar": "كأس",
+   "emoji": "",
+   "en": "goblet",
+   "note": ""
+  },
+  "hide": {
+   "ar": "جلد الحيوان",
+   "emoji": "",
+   "en": "hide",
+   "note": ""
+  },
+  "image": {
+   "ar": "صورة",
+   "emoji": "",
+   "en": "image",
+   "note": ""
+  },
+  "jar": {
+   "ar": "مرطبان",
+   "emoji": "",
+   "en": "jar",
+   "note": ""
+  },
+  "load": {
+   "ar": "حمولة",
+   "emoji": "",
+   "en": "load",
+   "note": ""
+  },
+  "machine": {
+   "ar": "آلة",
+   "emoji": "",
+   "en": "machine",
+   "note": ""
+  },
+  "meadow": {
+   "ar": "مرج",
+   "emoji": "",
+   "en": "meadow",
+   "note": ""
+  },
+  "meal": {
+   "ar": "وجبة",
+   "emoji": "",
+   "en": "meal",
+   "note": ""
+  },
+  "mud": {
+   "ar": "طين",
+   "emoji": "",
+   "en": "mud",
+   "note": ""
+  },
+  "needle": {
+   "ar": "إبرة",
+   "emoji": "",
+   "en": "needle",
+   "note": ""
+  },
+  "parcel": {
+   "ar": "طرد",
+   "emoji": "",
+   "en": "parcel",
+   "note": ""
+  },
+  "pea": {
+   "ar": "بازلاء",
+   "emoji": "",
+   "en": "pea",
+   "note": ""
+  },
+  "picnic": {
+   "ar": "نزهة",
+   "emoji": "",
+   "en": "picnic",
+   "note": ""
+  },
+  "purse": {
+   "ar": "محفظة",
+   "emoji": "",
+   "en": "purse",
+   "note": ""
+  },
+  "sandal": {
+   "ar": "صندل",
+   "emoji": "",
+   "en": "sandal",
+   "note": ""
+  },
+  "snail": {
+   "ar": "حلزون",
+   "emoji": "",
+   "en": "snail",
+   "note": ""
+  },
+  "strip": {
+   "ar": "شريط",
+   "emoji": "",
+   "en": "strip",
+   "note": ""
+  },
+  "surface": {
+   "ar": "سطح",
+   "emoji": "",
+   "en": "surface",
+   "note": ""
+  },
+  "tent": {
+   "ar": "خيمة",
+   "emoji": "",
+   "en": "tent",
+   "note": ""
+  },
+  "thread": {
+   "ar": "خيط",
+   "emoji": "",
+   "en": "thread",
+   "note": ""
+  },
+  "torch": {
+   "ar": "شعلة",
+   "emoji": "",
+   "en": "torch",
+   "note": ""
+  },
+  "trap": {
+   "ar": "فخ",
+   "emoji": "",
+   "en": "trap",
+   "note": ""
+  },
+  "vehicle": {
+   "ar": "مركبة",
+   "emoji": "",
+   "en": "vehicle",
+   "note": ""
+  },
+  "vessel": {
+   "ar": "وعاء",
+   "emoji": "",
+   "en": "vessel",
+   "note": ""
+  },
+  "wand": {
+   "ar": "عصا سحرية",
+   "emoji": "",
+   "en": "wand",
+   "note": ""
+  },
+  "wick": {
+   "ar": "فتيلة",
+   "emoji": "",
+   "en": "wick",
+   "note": ""
+  },
+  "wreath": {
+   "ar": "إكليل",
+   "emoji": "",
+   "en": "wreath",
+   "note": ""
+  }
+ },
+ "common.people": {
+  "audience": {
+   "ar": "جمهور",
+   "emoji": "",
+   "en": "audience",
+   "note": ""
+  },
+  "author": {
+   "ar": "مؤلف",
+   "emoji": "",
+   "en": "author",
+   "note": ""
+  },
+  "buyer": {
+   "ar": "مشتري",
+   "emoji": "",
+   "en": "buyer",
+   "note": ""
+  },
+  "dancer": {
+   "ar": "راقص",
+   "emoji": "",
+   "en": "dancer",
+   "note": ""
+  },
+  "gardener": {
+   "ar": "بستاني",
+   "emoji": "",
+   "en": "gardener",
+   "note": ""
+  },
+  "guard": {
+   "ar": "حارس",
+   "emoji": "",
+   "en": "guard",
+   "note": ""
+  },
+  "hero": {
+   "ar": "بطل",
+   "emoji": "",
+   "en": "hero",
+   "note": ""
+  },
+  "inventor": {
+   "ar": "مخترع",
+   "emoji": "",
+   "en": "inventor",
+   "note": ""
+  },
+  "queen": {
+   "ar": "ملكة",
+   "emoji": "",
+   "en": "queen",
+   "note": ""
+  },
+  "sailor": {
+   "ar": "بحار",
+   "emoji": "",
+   "en": "sailor",
+   "note": ""
+  },
+  "volunteer": {
+   "ar": "متطوع",
+   "emoji": "",
+   "en": "volunteer",
+   "note": ""
+  },
+  "worker": {
+   "ar": "عامل",
+   "emoji": "",
+   "en": "worker",
+   "note": ""
+  }
+ },
+ "common.qualities": {
+  "alive": {
+   "ar": "حي",
+   "emoji": "",
+   "en": "alive",
+   "note": ""
+  },
+  "awake": {
+   "ar": "مستيقظ",
+   "emoji": "",
+   "en": "awake",
+   "note": ""
+  },
+  "bare": {
+   "ar": "عار",
+   "emoji": "",
+   "en": "bare",
+   "note": ""
+  },
+  "chilly": {
+   "ar": "بارد قليلا",
+   "emoji": "",
+   "en": "chilly",
+   "note": ""
+  },
+  "crisp": {
+   "ar": "مقرمش",
+   "emoji": "",
+   "en": "crisp",
+   "note": ""
+  },
+  "cruel": {
+   "ar": "قاسٍ",
+   "emoji": "",
+   "en": "cruel",
+   "note": ""
+  },
+  "curved": {
+   "ar": "منحنٍ",
+   "emoji": "",
+   "en": "curved",
+   "note": ""
+  },
+  "digital": {
+   "ar": "رقمي",
+   "emoji": "",
+   "en": "digital",
+   "note": ""
+  },
+  "dusty": {
+   "ar": "مغبر",
+   "emoji": "",
+   "en": "dusty",
+   "note": ""
+  },
+  "elastic": {
+   "ar": "مرن",
+   "emoji": "",
+   "en": "elastic",
+   "note": ""
+  },
+  "fertile": {
+   "ar": "خصب",
+   "emoji": "",
+   "en": "fertile",
+   "note": ""
+  },
+  "fluffy": {
+   "ar": "رقيق الوبر",
+   "emoji": "",
+   "en": "fluffy",
+   "note": ""
+  },
+  "foggy": {
+   "ar": "ضبابي",
+   "emoji": "",
+   "en": "foggy",
+   "note": ""
+  },
+  "glossy": {
+   "ar": "لامع",
+   "emoji": "",
+   "en": "glossy",
+   "note": ""
+  },
+  "gritty": {
+   "ar": "خشن الحبيبات",
+   "emoji": "",
+   "en": "gritty",
+   "note": ""
+  },
+  "icy": {
+   "ar": "جليدي",
+   "emoji": "",
+   "en": "icy",
+   "note": ""
+  },
+  "juicy": {
+   "ar": "عصيري",
+   "emoji": "",
+   "en": "juicy",
+   "note": ""
+  },
+  "lukewarm": {
+   "ar": "فاتر",
+   "emoji": "",
+   "en": "lukewarm",
+   "note": ""
+  },
+  "misty": {
+   "ar": "ضبابي خفيف",
+   "emoji": "",
+   "en": "misty",
+   "note": ""
+  },
+  "muddy": {
+   "ar": "موحل",
+   "emoji": "",
+   "en": "muddy",
+   "note": ""
+  },
+  "murky": {
+   "ar": "عكر",
+   "emoji": "",
+   "en": "murky",
+   "note": ""
+  },
+  "ordinary": {
+   "ar": "عادي",
+   "emoji": "",
+   "en": "ordinary",
+   "note": ""
+  },
+  "plump": {
+   "ar": "ممتلئ",
+   "emoji": "",
+   "en": "plump",
+   "note": ""
+  },
+  "pure": {
+   "ar": "نقي",
+   "emoji": "",
+   "en": "pure",
+   "note": ""
+  },
+  "rotten": {
+   "ar": "فاسد",
+   "emoji": "",
+   "en": "rotten",
+   "note": ""
+  },
+  "rusty": {
+   "ar": "صدئ",
+   "emoji": "",
+   "en": "rusty",
+   "note": ""
+  },
+  "scarce": {
+   "ar": "نادر",
+   "emoji": "",
+   "en": "scarce",
+   "note": ""
+  },
+  "silky": {
+   "ar": "حريري",
+   "emoji": "",
+   "en": "silky",
+   "note": ""
+  },
+  "sleepy": {
+   "ar": "نعسان",
+   "emoji": "",
+   "en": "sleepy",
+   "note": ""
+  },
+  "sloppy": {
+   "ar": "مهمل",
+   "emoji": "",
+   "en": "sloppy",
+   "note": ""
+  },
+  "stormy": {
+   "ar": "عاصف",
+   "emoji": "",
+   "en": "stormy",
+   "note": ""
+  },
+  "tangled": {
+   "ar": "متشابك",
+   "emoji": "",
+   "en": "tangled",
+   "note": ""
+  },
+  "weak": {
+   "ar": "ضعيف",
+   "emoji": "",
+   "en": "weak",
+   "note": ""
+  },
+  "wild": {
+   "ar": "بري",
+   "emoji": "",
+   "en": "wild",
+   "note": ""
+  },
+  "wrinkled": {
+   "ar": "مجعد",
+   "emoji": "",
+   "en": "wrinkled",
+   "note": ""
+  }
+ },
+ "common.verbs": {
+  "accept": {
+   "ar": "يقبل",
+   "emoji": "",
+   "en": "accept",
+   "note": ""
+  },
+  "allow": {
+   "ar": "يسمح",
+   "emoji": "",
+   "en": "allow",
+   "note": ""
+  },
+  "avoid": {
+   "ar": "يتجنب",
+   "emoji": "",
+   "en": "avoid",
+   "note": ""
+  },
+  "borrow": {
+   "ar": "يستعير",
+   "emoji": "",
+   "en": "borrow",
+   "note": ""
+  },
+  "burn": {
+   "ar": "يحترق",
+   "emoji": "",
+   "en": "burn",
+   "note": ""
+  },
+  "continue": {
+   "ar": "يستمر",
+   "emoji": "",
+   "en": "continue",
+   "note": ""
+  },
+  "decrease": {
+   "ar": "ينقص",
+   "emoji": "",
+   "en": "decrease",
+   "note": ""
+  },
+  "dig": {
+   "ar": "يحفر",
+   "emoji": "",
+   "en": "dig",
+   "note": ""
+  },
+  "float": {
+   "ar": "يطفو",
+   "emoji": "",
+   "en": "float",
+   "note": ""
+  },
+  "fold": {
+   "ar": "يطوي",
+   "emoji": "",
+   "en": "fold",
+   "note": ""
+  },
+  "forgive": {
+   "ar": "يسامح",
+   "emoji": "",
+   "en": "forgive",
+   "note": ""
+  },
+  "freeze": {
+   "ar": "يتجمد",
+   "emoji": "",
+   "en": "freeze",
+   "note": ""
+  },
+  "increase": {
+   "ar": "يزيد",
+   "emoji": "",
+   "en": "increase",
+   "note": ""
+  },
+  "lend": {
+   "ar": "يعير",
+   "emoji": "",
+   "en": "lend",
+   "note": ""
+  },
+  "melt": {
+   "ar": "يذوب",
+   "emoji": "",
+   "en": "melt",
+   "note": ""
+  },
+  "refuse": {
+   "ar": "يرفض",
+   "emoji": "",
+   "en": "refuse",
+   "note": ""
+  },
+  "yawn": {
+   "ar": "تثاؤب",
+   "emoji": "",
+   "en": "yawn",
+   "note": ""
+  }
+ },
  "home.appliances": {
   "air_conditioner": {
    "ar": "مكيف هواء",
@@ -844,6 +2744,12 @@
    "emoji": "🧴",
    "en": "body wash",
    "note": "liquid soap for cleansing the body"
+  },
+  "bubble": {
+   "ar": "فقاعة",
+   "emoji": "",
+   "en": "bubble",
+   "note": ""
   },
   "bucket": {
    "ar": "دلو",
@@ -2578,6 +4484,12 @@
    "en": "can opener",
    "note": ""
   },
+  "chopsticks": {
+   "ar": "عيدان الطعام",
+   "emoji": "",
+   "en": "chopsticks",
+   "note": ""
+  },
   "colander": {
    "ar": "مصفاة",
    "emoji": "",
@@ -2702,6 +4614,12 @@
    "ar": "شوبك",
    "emoji": "",
    "en": "rolling pin",
+   "note": ""
+  },
+  "saucepan": {
+   "ar": "قدر صغير",
+   "emoji": "",
+   "en": "saucepan",
    "note": ""
   },
   "serving_spoon": {
@@ -2850,6 +4768,12 @@
    "en": "mirror frame",
    "note": ""
   },
+  "mosaic": {
+   "ar": "فسيفساء",
+   "emoji": "",
+   "en": "mosaic",
+   "note": ""
+  },
   "night_light": {
    "ar": "مصباح ليلي",
    "emoji": "",
@@ -2890,6 +4814,12 @@
    "ar": "إطار صورة",
    "emoji": "",
    "en": "picture frame",
+   "note": ""
+  },
+  "ribbon": {
+   "ar": "شريط",
+   "emoji": "",
+   "en": "ribbon",
    "note": ""
   },
   "rug": {
@@ -3783,6 +5713,12 @@
    "en": "headboard",
    "note": "vertical panel attached to the head of a bed"
   },
+  "highchair": {
+   "ar": "كرسي أطفال عال",
+   "emoji": "",
+   "en": "highchair",
+   "note": ""
+  },
   "hutch": {
    "emoji": "🗄️",
    "en": "hutch",
@@ -3792,6 +5728,11 @@
    "emoji": "🗄️",
    "en": "linen press",
    "note": "tall cupboard for storing folded household linens"
+  },
+  "loveseat": {
+   "emoji": "🛋️",
+   "en": "loveseat",
+   "note": "small sofa designed to seat two people"
   },
   "lowboy": {
    "emoji": "🗄️",
@@ -4059,6 +6000,12 @@
    "en": "arbor",
    "note": "arched garden structure for climbing plants"
   },
+  "backyard": {
+   "ar": "فناء خلفي",
+   "emoji": "",
+   "en": "backyard",
+   "note": ""
+  },
   "bedding_plant": {
    "emoji": "🌱",
    "en": "bedding plant",
@@ -4074,6 +6021,12 @@
    "ar": "مغذي طيور",
    "emoji": "",
    "en": "bird feeder",
+   "note": ""
+  },
+  "birdhouse": {
+   "ar": "بيت طيور",
+   "emoji": "",
+   "en": "birdhouse",
    "note": ""
   },
   "bleach": {
@@ -4325,6 +6278,12 @@
    "emoji": "🌿",
    "en": "ivy",
    "note": "climbing plant with evergreen leaves"
+  },
+  "kennel": {
+   "ar": "بيت كلب",
+   "emoji": "",
+   "en": "kennel",
+   "note": ""
   },
   "laundry_basket": {
    "ar": "سلة غسيل",
@@ -4580,6 +6539,12 @@
   }
  },
  "home.house_rooms": {
+  "acorn": {
+   "ar": "بلوطة",
+   "emoji": "",
+   "en": "acorn",
+   "note": ""
+  },
   "alcove": {
    "emoji": "",
    "en": "alcove",
@@ -4589,6 +6554,12 @@
    "emoji": "🏠",
    "en": "annex",
    "note": "an additional building joined to a main house"
+  },
+  "antenna": {
+   "ar": "هوائي",
+   "emoji": "",
+   "en": "antenna",
+   "note": ""
   },
   "archway": {
    "emoji": "",
@@ -4633,6 +6604,12 @@
    "en": "basement",
    "note": ""
   },
+  "basin": {
+   "ar": "حوض",
+   "emoji": "",
+   "en": "basin",
+   "note": ""
+  },
   "bathroom": {
    "ar": "حمام",
    "emoji": "",
@@ -4655,10 +6632,34 @@
    "en": "bedroom",
    "note": ""
   },
+  "bookmark": {
+   "ar": "فاصل كتاب",
+   "emoji": "",
+   "en": "bookmark",
+   "note": ""
+  },
+  "buckle": {
+   "ar": "إبزيم",
+   "emoji": "",
+   "en": "buckle",
+   "note": ""
+  },
   "bungalow": {
    "emoji": "🏡",
    "en": "bungalow",
    "note": "a low house having only one main story"
+  },
+  "cabin": {
+   "ar": "كوخ",
+   "emoji": "",
+   "en": "cabin",
+   "note": ""
+  },
+  "canvas": {
+   "ar": "قماش الرسم",
+   "emoji": "",
+   "en": "canvas",
+   "note": ""
   },
   "ceiling": {
    "ar": "سقف الغرفة",
@@ -4693,6 +6694,12 @@
    "en": "conservatory",
    "note": "glass-walled room for growing plants"
   },
+  "cork": {
+   "ar": "فلين",
+   "emoji": "",
+   "en": "cork",
+   "note": ""
+  },
   "corridor": {
    "ar": "ممر",
    "emoji": "",
@@ -4720,6 +6727,12 @@
    "en": "den",
    "note": "cozy private room for reading or relaxing"
   },
+  "diary": {
+   "ar": "مذكرات",
+   "emoji": "",
+   "en": "diary",
+   "note": ""
+  },
   "dining_room": {
    "ar": "غرفة طعام",
    "emoji": "",
@@ -4741,6 +6754,12 @@
    "emoji": "🏠",
    "en": "duplex",
    "note": "a house divided into two separate living units"
+  },
+  "dustbin": {
+   "ar": "سلة مهملات",
+   "emoji": "",
+   "en": "dustbin",
+   "note": ""
   },
   "eaves": {
    "emoji": "",
@@ -4780,6 +6799,18 @@
    "emoji": "",
    "en": "foyer",
    "note": "an entrance hall in a house or large building"
+  },
+  "funnel": {
+   "ar": "قمع",
+   "emoji": "",
+   "en": "funnel",
+   "note": ""
+  },
+  "furnace": {
+   "ar": "فرن صهر",
+   "emoji": "",
+   "en": "furnace",
+   "note": ""
   },
   "gable": {
    "emoji": "",
@@ -4821,6 +6852,12 @@
    "en": "hall",
    "note": ""
   },
+  "hammock": {
+   "ar": "أرجوحة شبكية",
+   "emoji": "",
+   "en": "hammock",
+   "note": ""
+  },
   "hearth": {
    "emoji": "🔥",
    "en": "hearth",
@@ -4832,10 +6869,40 @@
    "en": "home office",
    "note": ""
   },
+  "hook": {
+   "ar": "خطاف",
+   "emoji": "",
+   "en": "hook",
+   "note": ""
+  },
+  "hut": {
+   "ar": "كوخ صغير",
+   "emoji": "",
+   "en": "hut",
+   "note": ""
+  },
+  "ink": {
+   "ar": "حبر",
+   "emoji": "",
+   "en": "ink",
+   "note": ""
+  },
   "kitchen": {
    "ar": "مطبخ",
    "emoji": "",
    "en": "kitchen",
+   "note": ""
+  },
+  "knot": {
+   "ar": "عقدة",
+   "emoji": "",
+   "en": "knot",
+   "note": ""
+  },
+  "landlord": {
+   "ar": "مالك العقار",
+   "emoji": "",
+   "en": "landlord",
    "note": ""
   },
   "laundry_room": {
@@ -4872,6 +6939,12 @@
    "en": "loggia",
    "note": "roofed gallery or corridor open on one side"
   },
+  "mailbox": {
+   "ar": "صندوق البريد",
+   "emoji": "",
+   "en": "mailbox",
+   "note": ""
+  },
   "mantelpiece": {
    "emoji": "",
    "en": "mantelpiece",
@@ -4881,6 +6954,12 @@
    "ar": "غرفة النوم الرئيسية",
    "emoji": "",
    "en": "master bedroom",
+   "note": ""
+  },
+  "mat": {
+   "ar": "حصيرة",
+   "emoji": "",
+   "en": "mat",
    "note": ""
   },
   "mezzanine": {
@@ -4897,6 +6976,12 @@
    "emoji": "",
    "en": "mudroom",
    "note": "a small entrance room for muddy shoes and coats"
+  },
+  "pail": {
+   "ar": "دلو صغير",
+   "emoji": "",
+   "en": "pail",
+   "note": ""
   },
   "paneling": {
    "emoji": "🪵",
@@ -4923,6 +7008,12 @@
    "emoji": "",
    "en": "patio",
    "note": "a paved outdoor area adjoining a house"
+  },
+  "pebble": {
+   "ar": "حصاة",
+   "emoji": "",
+   "en": "pebble",
+   "note": ""
   },
   "penthouse": {
    "emoji": "🏙️",
@@ -4956,6 +7047,12 @@
    "en": "portico",
    "note": "a roofed porch supported by columns at an entrance"
   },
+  "rack": {
+   "ar": "رف معدني",
+   "emoji": "",
+   "en": "rack",
+   "note": ""
+  },
   "roof": {
    "ar": "سقف المنزل",
    "emoji": "",
@@ -4966,6 +7063,30 @@
    "ar": "سطح المنزل",
    "emoji": "",
    "en": "rooftop",
+   "note": ""
+  },
+  "sack": {
+   "ar": "كيس كبير",
+   "emoji": "",
+   "en": "sack",
+   "note": ""
+  },
+  "saddle": {
+   "ar": "سرج",
+   "emoji": "",
+   "en": "saddle",
+   "note": ""
+  },
+  "shelter": {
+   "ar": "مأوى",
+   "emoji": "",
+   "en": "shelter",
+   "note": ""
+  },
+  "shoe": {
+   "ar": "حذاء",
+   "emoji": "",
+   "en": "shoe",
    "note": ""
   },
   "sitting_room": {
@@ -5014,6 +7135,12 @@
    "en": "sunroom",
    "note": "a room with large windows to let in sunlight"
   },
+  "tenant": {
+   "ar": "مستأجر",
+   "emoji": "",
+   "en": "tenant",
+   "note": ""
+  },
   "terrace": {
    "ar": "تراس",
    "emoji": "",
@@ -5024,6 +7151,12 @@
    "emoji": "🚪",
    "en": "threshold",
    "note": "the strip of wood or stone at the bottom of a doorway"
+  },
+  "tile": {
+   "ar": "بلاطة",
+   "emoji": "",
+   "en": "tile",
+   "note": ""
   },
   "toilet": {
    "ar": "مرحاض",
@@ -5041,6 +7174,12 @@
    "emoji": "🏘️",
    "en": "townhouse",
    "note": "a tall, narrow, multi-story row house"
+  },
+  "tub": {
+   "ar": "حوض استحمام",
+   "emoji": "",
+   "en": "tub",
+   "note": ""
   },
   "utility_room": {
    "emoji": "",
@@ -5072,6 +7211,12 @@
    "ar": "جدار",
    "emoji": "",
    "en": "wall",
+   "note": ""
+  },
+  "whistle": {
+   "ar": "صفارة",
+   "emoji": "",
+   "en": "whistle",
    "note": ""
   },
   "window_sill": {
@@ -6181,6 +8326,36 @@
    "en": "adhesive tape",
    "note": ""
   },
+  "anvil": {
+   "ar": "سندان",
+   "emoji": "",
+   "en": "anvil",
+   "note": ""
+  },
+  "axle": {
+   "ar": "محور العجلة",
+   "emoji": "",
+   "en": "axle",
+   "note": ""
+  },
+  "beam": {
+   "ar": "عارضة",
+   "emoji": "",
+   "en": "beam",
+   "note": ""
+  },
+  "bellows": {
+   "ar": "منفاخ",
+   "emoji": "",
+   "en": "bellows",
+   "note": ""
+  },
+  "blade": {
+   "ar": "نصل",
+   "emoji": "",
+   "en": "blade",
+   "note": ""
+  },
   "bolt": {
    "ar": "مسمار قلاووظ",
    "emoji": "",
@@ -6193,10 +8368,34 @@
    "en": "chisel",
    "note": ""
   },
+  "clamp": {
+   "ar": "",
+   "emoji": "",
+   "en": "clamp",
+   "note": ""
+  },
+  "coil": {
+   "ar": "ملف",
+   "emoji": "",
+   "en": "coil",
+   "note": ""
+  },
+  "cord": {
+   "ar": "حبل رفيع",
+   "emoji": "",
+   "en": "cord",
+   "note": ""
+  },
   "crack": {
    "ar": "شق",
    "emoji": "",
    "en": "crack",
+   "note": ""
+  },
+  "crowbar": {
+   "ar": "عتلة",
+   "emoji": "",
+   "en": "crowbar",
    "note": ""
   },
   "drill": {
@@ -6217,10 +8416,22 @@
    "en": "extension cord",
    "note": ""
   },
+  "filter": {
+   "ar": "مرشح",
+   "emoji": "",
+   "en": "filter",
+   "note": ""
+  },
   "flashlight": {
    "ar": "مصباح يدوي",
    "emoji": "",
    "en": "flashlight",
+   "note": ""
+  },
+  "gauge": {
+   "ar": "مقياس",
+   "emoji": "",
+   "en": "gauge",
    "note": ""
   },
   "glue": {
@@ -6253,6 +8464,18 @@
    "en": "hole",
    "note": ""
   },
+  "keychain": {
+   "ar": "ميدالية مفاتيح",
+   "emoji": "",
+   "en": "keychain",
+   "note": ""
+  },
+  "knob": {
+   "ar": "مقبض",
+   "emoji": "",
+   "en": "knob",
+   "note": ""
+  },
   "ladder": {
    "ar": "سلم",
    "emoji": "",
@@ -6265,10 +8488,28 @@
    "en": "leak",
    "note": ""
   },
+  "lever": {
+   "ar": "رافعة",
+   "emoji": "",
+   "en": "lever",
+   "note": ""
+  },
+  "loom": {
+   "ar": "نول",
+   "emoji": "",
+   "en": "loom",
+   "note": ""
+  },
   "loosen": {
    "ar": "يرخي",
    "emoji": "",
    "en": "loosen",
+   "note": ""
+  },
+  "mallet": {
+   "ar": "مطرقة خشبية",
+   "emoji": "",
+   "en": "mallet",
    "note": ""
   },
   "measure": {
@@ -6283,10 +8524,28 @@
    "en": "metal file",
    "note": ""
   },
+  "mortar": {
+   "ar": "هاون",
+   "emoji": "",
+   "en": "mortar",
+   "note": ""
+  },
   "nail": {
    "ar": "مسمار",
    "emoji": "",
    "en": "nail",
+   "note": ""
+  },
+  "net": {
+   "ar": "شبكة",
+   "emoji": "",
+   "en": "net",
+   "note": ""
+  },
+  "nozzle": {
+   "ar": "فوهة",
+   "emoji": "",
+   "en": "nozzle",
    "note": ""
   },
   "nut": {
@@ -6325,6 +8584,18 @@
    "en": "paintbrush",
    "note": ""
   },
+  "pestle": {
+   "ar": "مدق",
+   "emoji": "",
+   "en": "pestle",
+   "note": ""
+  },
+  "pin": {
+   "ar": "دبوس",
+   "emoji": "",
+   "en": "pin",
+   "note": ""
+  },
   "pipe": {
    "ar": "أنبوب",
    "emoji": "",
@@ -6337,16 +8608,46 @@
    "en": "pipe wrench",
    "note": ""
   },
+  "plank": {
+   "ar": "لوح خشب",
+   "emoji": "",
+   "en": "plank",
+   "note": ""
+  },
+  "plaster": {
+   "ar": "جص",
+   "emoji": "",
+   "en": "plaster",
+   "note": ""
+  },
   "pliers": {
    "ar": "كماشة",
    "emoji": "",
    "en": "pliers",
    "note": ""
   },
+  "pole": {
+   "ar": "عمود",
+   "emoji": "",
+   "en": "pole",
+   "note": ""
+  },
+  "pump": {
+   "ar": "مضخة",
+   "emoji": "",
+   "en": "pump",
+   "note": ""
+  },
   "putty_knife": {
    "ar": "سكين معجون",
    "emoji": "",
    "en": "putty knife",
+   "note": ""
+  },
+  "reel": {
+   "ar": "بكرة",
+   "emoji": "",
+   "en": "reel",
    "note": ""
   },
   "repair": {
@@ -6359,6 +8660,24 @@
    "ar": "محل تصليح",
    "emoji": "",
    "en": "repair shop",
+   "note": ""
+  },
+  "rivet": {
+   "ar": "مسمار برشام",
+   "emoji": "",
+   "en": "rivet",
+   "note": ""
+  },
+  "rod": {
+   "ar": "قضيب",
+   "emoji": "",
+   "en": "rod",
+   "note": ""
+  },
+  "roller": {
+   "ar": "أسطوانة طلاء",
+   "emoji": "",
+   "en": "roller",
    "note": ""
   },
   "rope": {
@@ -6403,16 +8722,70 @@
    "en": "shovel",
    "note": ""
   },
+  "spade": {
+   "ar": "رفش",
+   "emoji": "",
+   "en": "spade",
+   "note": ""
+  },
   "spanner": {
    "ar": "مفتاح إنجليزي",
    "emoji": "",
    "en": "spanner",
    "note": ""
   },
+  "spindle": {
+   "ar": "مغزل",
+   "emoji": "",
+   "en": "spindle",
+   "note": ""
+  },
   "spirit_level": {
    "ar": "ميزان بناء",
    "emoji": "",
    "en": "spirit level",
+   "note": ""
+  },
+  "spoke": {
+   "ar": "شعاع العجلة",
+   "emoji": "",
+   "en": "spoke",
+   "note": ""
+  },
+  "spool": {
+   "ar": "بكرة خيط",
+   "emoji": "",
+   "en": "spool",
+   "note": ""
+  },
+  "stake": {
+   "ar": "وتد",
+   "emoji": "",
+   "en": "stake",
+   "note": ""
+  },
+  "stitch": {
+   "ar": "غرزة",
+   "emoji": "",
+   "en": "stitch",
+   "note": ""
+  },
+  "strap": {
+   "ar": "سير",
+   "emoji": "",
+   "en": "strap",
+   "note": ""
+  },
+  "string": {
+   "ar": "خيط",
+   "emoji": "",
+   "en": "string",
+   "note": ""
+  },
+  "tank": {
+   "ar": "خزان",
+   "emoji": "",
+   "en": "tank",
    "note": ""
   },
   "tap": {
@@ -6427,10 +8800,22 @@
    "en": "tape measure",
    "note": ""
   },
+  "thimble": {
+   "ar": "كشتبان",
+   "emoji": "",
+   "en": "thimble",
+   "note": ""
+  },
   "tighten": {
    "ar": "يشد",
    "emoji": "",
    "en": "tighten",
+   "note": ""
+  },
+  "tong": {
+   "ar": "ملقط كبير",
+   "emoji": "",
+   "en": "tong",
    "note": ""
   },
   "tool": {
@@ -6445,6 +8830,18 @@
    "en": "toolbox",
    "note": ""
   },
+  "trowel": {
+   "ar": "مالج",
+   "emoji": "",
+   "en": "trowel",
+   "note": ""
+  },
+  "valve": {
+   "ar": "صمام",
+   "emoji": "",
+   "en": "valve",
+   "note": ""
+  },
   "vise": {
    "ar": "ملزمة",
    "emoji": "",
@@ -6455,6 +8852,18 @@
    "ar": "رولبلوج",
    "emoji": "",
    "en": "wall plug",
+   "note": ""
+  },
+  "wedge": {
+   "ar": "إسفين",
+   "emoji": "",
+   "en": "wedge",
+   "note": ""
+  },
+  "winch": {
+   "ar": "ونش",
+   "emoji": "",
+   "en": "winch",
    "note": ""
   },
   "wire": {
@@ -6473,6 +8882,12 @@
    "ar": "مفتاح ربط",
    "emoji": "",
    "en": "wrench",
+   "note": ""
+  },
+  "yoke": {
+   "ar": "نير",
+   "emoji": "",
+   "en": "yoke",
    "note": ""
   }
  },
@@ -6717,10 +9132,22 @@
    "en": "ankle",
    "note": ""
   },
+  "antibiotic": {
+   "ar": "مضاد حيوي",
+   "emoji": "",
+   "en": "antibiotic",
+   "note": ""
+  },
   "arm": {
    "ar": "ذراع",
    "emoji": "",
    "en": "arm",
+   "note": ""
+  },
+  "artery": {
+   "ar": "شريان",
+   "emoji": "",
+   "en": "artery",
    "note": ""
   },
   "arthritis": {
@@ -6745,10 +9172,34 @@
    "en": "bandage",
    "note": ""
   },
+  "belch": {
+   "ar": "تجشأ",
+   "emoji": "",
+   "en": "belch",
+   "note": ""
+  },
   "bladder": {
    "emoji": "",
    "en": "bladder",
    "note": "organ storing urine"
+  },
+  "bleed": {
+   "ar": "نزف",
+   "emoji": "",
+   "en": "bleed",
+   "note": ""
+  },
+  "blister": {
+   "ar": "بثرة",
+   "emoji": "",
+   "en": "blister",
+   "note": ""
+  },
+  "blush": {
+   "ar": "احمر خجلا",
+   "emoji": "",
+   "en": "blush",
+   "note": ""
   },
   "body_temperature": {
    "ar": "حرارة الجسم",
@@ -6786,10 +9237,22 @@
    "en": "calf",
    "note": "back lower leg muscle"
   },
+  "callus": {
+   "ar": "مسمار القدم",
+   "emoji": "",
+   "en": "callus",
+   "note": ""
+  },
   "cartilage": {
    "emoji": "",
    "en": "cartilage",
    "note": "firm flexible connective tissue in joints and nose"
+  },
+  "cavity": {
+   "ar": "تجويف",
+   "emoji": "",
+   "en": "cavity",
+   "note": ""
   },
   "cerebellum": {
    "emoji": "",
@@ -6838,6 +9301,18 @@
    "en": "cough",
    "note": ""
   },
+  "cramp": {
+   "ar": "تشنج",
+   "emoji": "",
+   "en": "cramp",
+   "note": ""
+  },
+  "dandruff": {
+   "ar": "قشرة الرأس",
+   "emoji": "",
+   "en": "dandruff",
+   "note": ""
+  },
   "dehydration": {
    "emoji": "",
    "en": "dehydration",
@@ -6869,6 +9344,12 @@
    "en": "digestion",
    "note": "breakdown of food"
   },
+  "dimple": {
+   "ar": "غمازة",
+   "emoji": "",
+   "en": "dimple",
+   "note": ""
+  },
   "disease": {
    "emoji": "",
    "en": "disease",
@@ -6888,6 +9369,18 @@
    "ar": "أذن",
    "emoji": "",
    "en": "ear",
+   "note": ""
+  },
+  "eardrum": {
+   "ar": "طبلة الأذن",
+   "emoji": "",
+   "en": "eardrum",
+   "note": ""
+  },
+  "earlobe": {
+   "ar": "شحمة الأذن",
+   "emoji": "",
+   "en": "earlobe",
    "note": ""
   },
   "eczema": {
@@ -6939,6 +9432,12 @@
    "en": "eyelash",
    "note": ""
   },
+  "eyelid": {
+   "ar": "جفن",
+   "emoji": "",
+   "en": "eyelid",
+   "note": ""
+  },
   "eyesight": {
    "ar": "قوة البصر",
    "emoji": "",
@@ -6985,6 +9484,12 @@
    "en": "foot",
    "note": ""
   },
+  "footprint": {
+   "ar": "أثر قدم",
+   "emoji": "",
+   "en": "footprint",
+   "note": ""
+  },
   "forehead": {
    "ar": "جبين",
    "emoji": "",
@@ -6995,6 +9500,12 @@
    "emoji": "",
    "en": "fracture",
    "note": "break or crack in a bone"
+  },
+  "freckle": {
+   "ar": "نمش",
+   "emoji": "",
+   "en": "freckle",
+   "note": ""
   },
   "gastroenteritis": {
    "emoji": "",
@@ -7071,6 +9582,12 @@
    "en": "heel",
    "note": "back of the foot"
   },
+  "hiccup": {
+   "ar": "حازوقة",
+   "emoji": "",
+   "en": "hiccup",
+   "note": ""
+  },
   "hip": {
    "emoji": "",
    "en": "hip",
@@ -7123,6 +9640,18 @@
    "en": "intestine",
    "note": "long tube where digestion and nutrient absorption continue"
   },
+  "itch": {
+   "ar": "حكة",
+   "emoji": "",
+   "en": "itch",
+   "note": ""
+  },
+  "jaw": {
+   "ar": "فك",
+   "emoji": "",
+   "en": "jaw",
+   "note": ""
+  },
   "joint": {
    "ar": "مفصل",
    "emoji": "",
@@ -7141,6 +9670,18 @@
    "en": "knee",
    "note": ""
   },
+  "kneecap": {
+   "ar": "رضفة",
+   "emoji": "",
+   "en": "kneecap",
+   "note": ""
+  },
+  "knuckle": {
+   "ar": "مفصل الإصبع",
+   "emoji": "",
+   "en": "knuckle",
+   "note": ""
+  },
   "leg": {
    "ar": "ساق",
    "emoji": "",
@@ -7151,6 +9692,18 @@
    "emoji": "",
    "en": "ligament",
    "note": "tough band connecting bone to bone at joints"
+  },
+  "limb": {
+   "ar": "طرف",
+   "emoji": "",
+   "en": "limb",
+   "note": ""
+  },
+  "limp": {
+   "ar": "عرج",
+   "emoji": "",
+   "en": "limp",
+   "note": ""
   },
   "lip": {
    "ar": "شفة",
@@ -7241,6 +9794,12 @@
    "en": "nose",
    "note": ""
   },
+  "nostril": {
+   "ar": "منخر",
+   "emoji": "",
+   "en": "nostril",
+   "note": ""
+  },
   "osteoporosis": {
    "emoji": "",
    "en": "osteoporosis",
@@ -7257,10 +9816,22 @@
    "en": "pancreas",
    "note": "gland producing digestive enzymes and insulin"
   },
+  "pant": {
+   "ar": "لهث",
+   "emoji": "",
+   "en": "pant",
+   "note": ""
+  },
   "physiotherapy": {
    "emoji": "",
    "en": "physiotherapy",
    "note": "physical therapy for recovery"
+  },
+  "pimple": {
+   "ar": "حبة شباب",
+   "emoji": "",
+   "en": "pimple",
+   "note": ""
   },
   "pneumonia": {
    "emoji": "",
@@ -7299,6 +9870,18 @@
    "en": "saliva",
    "note": ""
   },
+  "scalp": {
+   "ar": "فروة الرأس",
+   "emoji": "",
+   "en": "scalp",
+   "note": ""
+  },
+  "scar": {
+   "ar": "ندبة",
+   "emoji": "",
+   "en": "scar",
+   "note": ""
+  },
   "shoulder": {
    "ar": "كتف",
    "emoji": "",
@@ -7322,6 +9905,12 @@
    "en": "skull",
    "note": ""
   },
+  "snore": {
+   "ar": "شخر",
+   "emoji": "",
+   "en": "snore",
+   "note": ""
+  },
   "spinal_cord": {
    "ar": "حبل شوكي",
    "emoji": "",
@@ -7334,6 +9923,12 @@
    "en": "spine",
    "note": ""
   },
+  "spit": {
+   "ar": "بصق",
+   "emoji": "",
+   "en": "spit",
+   "note": ""
+  },
   "stamina": {
    "emoji": "",
    "en": "stamina",
@@ -7343,6 +9938,12 @@
    "ar": "معدة",
    "emoji": "",
    "en": "stomach",
+   "note": ""
+  },
+  "stutter": {
+   "ar": "تلعثم",
+   "emoji": "",
+   "en": "stutter",
    "note": ""
   },
   "sugar_level": {
@@ -7402,10 +10003,22 @@
    "en": "tongue",
    "note": ""
   },
+  "tonsil": {
+   "ar": "لوزة",
+   "emoji": "",
+   "en": "tonsil",
+   "note": ""
+  },
   "tooth": {
    "ar": "سن",
    "emoji": "",
    "en": "tooth",
+   "note": ""
+  },
+  "urine": {
+   "ar": "بول",
+   "emoji": "",
+   "en": "urine",
    "note": ""
   },
   "vaccine": {
@@ -7435,6 +10048,18 @@
    "ar": "خصر",
    "emoji": "",
    "en": "waist",
+   "note": ""
+  },
+  "wink": {
+   "ar": "غمز",
+   "emoji": "",
+   "en": "wink",
+   "note": ""
+  },
+  "womb": {
+   "ar": "رحم",
+   "emoji": "",
+   "en": "womb",
    "note": ""
   },
   "wrist": {
@@ -7482,16 +10107,34 @@
    "en": "bandana",
    "note": "printed square head or neck cloth"
   },
+  "beanie": {
+   "ar": "قبعة صوفية",
+   "emoji": "",
+   "en": "beanie",
+   "note": ""
+  },
   "belt": {
    "ar": "حزام",
    "emoji": "",
    "en": "belt",
    "note": ""
   },
+  "beret": {
+   "ar": "قبعة بيريه",
+   "emoji": "",
+   "en": "beret",
+   "note": ""
+  },
   "blazer": {
    "emoji": "🧥",
    "en": "blazer",
    "note": "structured casual jacket"
+  },
+  "blouse": {
+   "ar": "بلوزة",
+   "emoji": "",
+   "en": "blouse",
+   "note": ""
   },
   "boots": {
    "ar": "حذاء طويل",
@@ -7554,6 +10197,12 @@
    "en": "culottes",
    "note": "knee-length flared trousers"
   },
+  "denim": {
+   "ar": "جينز قماش",
+   "emoji": "",
+   "en": "denim",
+   "note": ""
+  },
   "djellaba": {
    "emoji": "👘",
    "en": "djellaba",
@@ -7574,6 +10223,12 @@
    "emoji": "👖",
    "en": "dungarees",
    "note": "sturdy denim overalls"
+  },
+  "earmuffs": {
+   "ar": "واقيات الأذن",
+   "emoji": "",
+   "en": "earmuffs",
+   "note": ""
   },
   "fabric": {
    "ar": "قماش",
@@ -7618,6 +10273,18 @@
    "ar": "",
    "emoji": "",
    "en": "gloves clothing",
+   "note": ""
+  },
+  "gown": {
+   "ar": "ثوب سهرة",
+   "emoji": "",
+   "en": "gown",
+   "note": ""
+  },
+  "handbag": {
+   "ar": "حقيبة يد",
+   "emoji": "",
+   "en": "handbag",
    "note": ""
   },
   "handkerchief": {
@@ -7670,6 +10337,12 @@
    "en": "jeans",
    "note": ""
   },
+  "jersey": {
+   "ar": "قميص رياضي",
+   "emoji": "",
+   "en": "jersey",
+   "note": ""
+  },
   "joggers": {
    "emoji": "👖",
    "en": "joggers",
@@ -7684,6 +10357,12 @@
    "emoji": "👘",
    "en": "kaftan",
    "note": "long flowing robe with wide sleeves"
+  },
+  "kilt": {
+   "ar": "تنورة اسكتلندية",
+   "emoji": "",
+   "en": "kilt",
+   "note": ""
   },
   "kimono": {
    "emoji": "👘",
@@ -7701,10 +10380,46 @@
    "en": "kurta",
    "note": ""
   },
+  "lace": {
+   "ar": "دانتيل",
+   "emoji": "",
+   "en": "lace",
+   "note": ""
+  },
+  "leggings": {
+   "ar": "ليغنز",
+   "emoji": "",
+   "en": "leggings",
+   "note": ""
+  },
+  "loafers": {
+   "ar": "حذاء مريح",
+   "emoji": "",
+   "en": "loafers",
+   "note": ""
+  },
+  "locket": {
+   "ar": "قلادة",
+   "emoji": "",
+   "en": "locket",
+   "note": ""
+  },
+  "mask": {
+   "ar": "قناع",
+   "emoji": "",
+   "en": "mask",
+   "note": ""
+  },
   "neckerchief": {
    "emoji": "🧣",
    "en": "neckerchief",
    "note": "square cloth worn around neck"
+  },
+  "nightgown": {
+   "ar": "قميص نوم",
+   "emoji": "",
+   "en": "nightgown",
+   "note": ""
   },
   "outerwear": {
    "emoji": "🧥",
@@ -7805,6 +10520,12 @@
    "en": "shirt",
    "note": ""
   },
+  "shoelace": {
+   "ar": "رباط حذاء",
+   "emoji": "",
+   "en": "shoelace",
+   "note": ""
+  },
   "shoes": {
    "ar": "حذاء",
    "emoji": "",
@@ -7827,6 +10548,12 @@
    "ar": "كم القميص",
    "emoji": "",
    "en": "sleeve",
+   "note": ""
+  },
+  "slipper": {
+   "ar": "خف",
+   "emoji": "",
+   "en": "slipper",
    "note": ""
   },
   "slippers": {
@@ -7874,6 +10601,12 @@
    "en": "suit",
    "note": ""
   },
+  "suspenders": {
+   "ar": "حمالات بنطال",
+   "emoji": "",
+   "en": "suspenders",
+   "note": ""
+  },
   "sweater": {
    "ar": "كنزة صوفية",
    "emoji": "",
@@ -7911,6 +10644,12 @@
    "ar": "ربطة عنق",
    "emoji": "",
    "en": "tie",
+   "note": ""
+  },
+  "tights": {
+   "ar": "جوارب طويلة",
+   "emoji": "",
+   "en": "tights",
    "note": ""
   },
   "track_pants": {
@@ -7975,6 +10714,12 @@
    "en": "utility jacket",
    "note": "practical work jacket with many pockets"
   },
+  "velvet": {
+   "ar": "مخمل",
+   "emoji": "",
+   "en": "velvet",
+   "note": ""
+  },
   "vest": {
    "ar": "سترة بلا أكمام",
    "emoji": "",
@@ -8015,6 +10760,12 @@
    "ar": "يغلي",
    "emoji": "",
    "en": "boil",
+   "note": ""
+  },
+  "brew": {
+   "ar": "خمّر الشاي",
+   "emoji": "",
+   "en": "brew",
    "note": ""
   },
   "chop": {
@@ -8743,6 +11494,12 @@
   }
  },
  "life.dairy_bakery": {
+  "bagel": {
+   "ar": "بيغل",
+   "emoji": "",
+   "en": "bagel",
+   "note": ""
+  },
   "baguette": {
    "ar": "باغيت",
    "emoji": "",
@@ -9025,6 +11782,12 @@
    "en": "sandwich",
    "note": ""
   },
+  "scone": {
+   "ar": "سكون",
+   "emoji": "",
+   "en": "scone",
+   "note": ""
+  },
   "sliced_bread": {
    "ar": "خبز شرائح",
    "emoji": "",
@@ -9069,11 +11832,26 @@
   }
  },
  "life.drinks": {
+  "almond_milk": {
+   "emoji": "🌰",
+   "en": "almond milk",
+   "note": "Plant milk made from ground almonds"
+  },
+  "americano": {
+   "emoji": "☕",
+   "en": "americano",
+   "note": "Espresso diluted with hot water"
+  },
   "apple_juice": {
    "ar": "عصير تفاح",
    "emoji": "",
    "en": "apple juice",
    "note": ""
+  },
+  "ayran": {
+   "emoji": "🥛",
+   "en": "ayran",
+   "note": "Salty yogurt drink diluted with water"
   },
   "black_tea": {
    "ar": "شاي أسود",
@@ -9099,6 +11877,11 @@
    "en": "buttermilk",
    "note": ""
   },
+  "cappuccino": {
+   "emoji": "☕",
+   "en": "cappuccino",
+   "note": "Espresso with steamed milk and foam"
+  },
   "cardamom_tea": {
    "ar": "شاي بالهيل",
    "emoji": "",
@@ -9110,6 +11893,22 @@
    "emoji": "",
    "en": "carrot juice",
    "note": ""
+  },
+  "cashew_milk": {
+   "emoji": "🥜",
+   "en": "cashew milk",
+   "note": "Plant milk made from cashew nuts"
+  },
+  "cocoa": {
+   "ar": "كاكاو",
+   "emoji": "",
+   "en": "cocoa",
+   "note": ""
+  },
+  "coconut_milk": {
+   "emoji": "🥥",
+   "en": "coconut milk",
+   "note": "Creamy liquid extracted from grated coconut"
   },
   "coconut_water": {
    "ar": "ماء جوز الهند",
@@ -9123,6 +11922,11 @@
    "en": "coffee",
    "note": ""
   },
+  "cold_brew": {
+   "emoji": "☕",
+   "en": "cold brew",
+   "note": "Coffee steeped cold for many hours"
+  },
   "cold_drink": {
    "ar": "مشروب بارد",
    "emoji": "",
@@ -9134,6 +11938,11 @@
    "emoji": "",
    "en": "cold water",
    "note": ""
+  },
+  "cucumber_water": {
+   "emoji": "🥒",
+   "en": "cucumber water",
+   "note": "Water infused with cucumber slices"
   },
   "cup_of_tea": {
    "ar": "كوب شاي",
@@ -9147,11 +11956,26 @@
    "en": "cup of water",
    "note": ""
   },
+  "decaf_coffee": {
+   "emoji": "☕",
+   "en": "decaf coffee",
+   "note": "Coffee with most caffeine removed"
+  },
+  "doogh": {
+   "emoji": "🥛",
+   "en": "doogh",
+   "note": "Persian yogurt drink with mint and salt"
+  },
   "drinking_water": {
    "ar": "ماء الشرب",
    "emoji": "",
    "en": "drinking water",
    "note": ""
+  },
+  "electrolyte_drink": {
+   "emoji": "🥤",
+   "en": "electrolyte drink",
+   "note": "Beverage replenishing salts and minerals"
   },
   "energy_drink": {
    "ar": "مشروب طاقة",
@@ -9164,6 +11988,16 @@
    "emoji": "",
    "en": "espresso",
    "note": ""
+  },
+  "faluda": {
+   "emoji": "🍹",
+   "en": "faluda",
+   "note": "Cold dessert drink with vermicelli, basil seeds, rose syrup"
+  },
+  "flat_white": {
+   "emoji": "☕",
+   "en": "flat white",
+   "note": "Espresso with velvety microfoam milk"
   },
   "fruit_juice": {
    "ar": "عصير فواكه",
@@ -9182,6 +12016,11 @@
    "emoji": "",
    "en": "glass",
    "note": ""
+  },
+  "golden_milk": {
+   "emoji": "🥛",
+   "en": "golden milk",
+   "note": "Warm milk with turmeric and spices"
   },
   "green_tea": {
    "ar": "شاي أخضر",
@@ -9219,6 +12058,11 @@
    "en": "iced tea",
    "note": ""
   },
+  "infused_water": {
+   "emoji": "💧",
+   "en": "infused water",
+   "note": "Water flavored with fruits, herbs, or vegetables"
+  },
   "instant_coffee": {
    "ar": "قهوة سريعة",
    "emoji": "",
@@ -9237,6 +12081,21 @@
    "en": "juice",
    "note": ""
   },
+  "kefir": {
+   "emoji": "🥛",
+   "en": "kefir",
+   "note": "Fermented milk drink rich in probiotics"
+  },
+  "lassi": {
+   "emoji": "🥛",
+   "en": "lassi",
+   "note": "Yogurt-based drink, sweet or savory"
+  },
+  "latte": {
+   "emoji": "☕",
+   "en": "latte",
+   "note": "Espresso with a large amount of steamed milk"
+  },
   "lemon_water": {
    "ar": "ماء بالليمون",
    "emoji": "",
@@ -9248,6 +12107,11 @@
    "emoji": "",
    "en": "lemonade",
    "note": ""
+  },
+  "macchiato": {
+   "emoji": "☕",
+   "en": "macchiato",
+   "note": "Espresso stained with a dash of milk"
   },
   "milk": {
    "ar": "حليب",
@@ -9273,6 +12137,11 @@
    "en": "mineral water",
    "note": ""
   },
+  "mint_lemonade": {
+   "emoji": "🍋",
+   "en": "mint lemonade",
+   "note": "Lemonade infused with fresh mint leaves"
+  },
   "mint_tea": {
    "ar": "شاي بالنعناع",
    "emoji": "",
@@ -9296,6 +12165,11 @@
    "emoji": "",
    "en": "pour water",
    "note": ""
+  },
+  "protein_shake": {
+   "emoji": "🥤",
+   "en": "protein shake",
+   "note": "Blended drink high in protein powder"
   },
   "quench_thirst": {
    "ar": "يروي العطش",
@@ -9327,6 +12201,11 @@
    "en": "soda",
    "note": ""
   },
+  "soy_milk": {
+   "emoji": "🌱",
+   "en": "soy milk",
+   "note": "Plant milk made from soybeans"
+  },
   "sparkling_water": {
    "ar": "ماء غازي",
    "emoji": "",
@@ -9338,6 +12217,11 @@
    "emoji": "",
    "en": "spiced tea",
    "note": ""
+  },
+  "sports_drink": {
+   "emoji": "🥤",
+   "en": "sports drink",
+   "note": "Carbohydrate‑electrolyte beverage for exercise"
   },
   "straw": {
    "ar": "ماصة",
@@ -9380,6 +12264,11 @@
    "emoji": "",
    "en": "thirsty",
    "note": ""
+  },
+  "turmeric_latte": {
+   "emoji": "🥛",
+   "en": "turmeric latte",
+   "note": "Milk or plant milk flavored with turmeric"
   },
   "warm_water": {
    "ar": "ماء دافئ",
@@ -9942,6 +12831,12 @@
    "en": "agitated",
    "note": "feeling restless, nervous, or disturbed"
   },
+  "ambition": {
+   "ar": "طموح",
+   "emoji": "",
+   "en": "ambition",
+   "note": ""
+  },
   "ambivalent": {
    "emoji": "",
    "en": "ambivalent",
@@ -9951,6 +12846,12 @@
    "emoji": "",
    "en": "angry",
    "note": "feeling strong displeasure"
+  },
+  "anxiety": {
+   "ar": "قلق",
+   "emoji": "",
+   "en": "anxiety",
+   "note": ""
   },
   "anxious": {
    "emoji": "",
@@ -9968,6 +12869,12 @@
    "en": "apprehensive",
    "note": "anxious about something that may happen"
   },
+  "awe": {
+   "ar": "رهبة",
+   "emoji": "",
+   "en": "awe",
+   "note": ""
+  },
   "bereft": {
    "emoji": "",
    "en": "bereft",
@@ -9983,6 +12890,12 @@
    "en": "bittersweet",
    "note": "pleasure mixed with sadness or regret"
   },
+  "bliss": {
+   "ar": "نعيم",
+   "emoji": "",
+   "en": "bliss",
+   "note": ""
+  },
   "blissful": {
    "emoji": "",
    "en": "blissful",
@@ -9993,10 +12906,22 @@
    "en": "bored",
    "note": "feeling uninterested"
   },
+  "boredom": {
+   "ar": "ملل",
+   "emoji": "",
+   "en": "boredom",
+   "note": ""
+  },
   "calm": {
    "emoji": "",
    "en": "calm",
    "note": "feeling peaceful and relaxed"
+  },
+  "chuckle": {
+   "ar": "ضحك بخفوت",
+   "emoji": "",
+   "en": "chuckle",
+   "note": ""
   },
   "compassionate": {
    "emoji": "",
@@ -10013,6 +12938,12 @@
    "en": "confused",
    "note": "feeling uncertain or unclear"
   },
+  "confusion": {
+   "ar": "ارتباك",
+   "emoji": "",
+   "en": "confusion",
+   "note": ""
+  },
   "content": {
    "emoji": "",
    "en": "content",
@@ -10022,6 +12953,12 @@
    "emoji": "",
    "en": "crestfallen",
    "note": "sad and disappointed after a failure or setback"
+  },
+  "curiosity": {
+   "ar": "فضول",
+   "emoji": "",
+   "en": "curiosity",
+   "note": ""
   },
   "curious": {
    "emoji": "",
@@ -10038,6 +12975,24 @@
    "en": "dejected",
    "note": "low in spirits because things have gone badly"
   },
+  "delight": {
+   "ar": "بهجة",
+   "emoji": "",
+   "en": "delight",
+   "note": ""
+  },
+  "desire": {
+   "ar": "رغبة",
+   "emoji": "",
+   "en": "desire",
+   "note": ""
+  },
+  "despair": {
+   "ar": "يأس",
+   "emoji": "",
+   "en": "despair",
+   "note": ""
+  },
   "despondent": {
    "emoji": "",
    "en": "despondent",
@@ -10047,6 +13002,12 @@
    "emoji": "",
    "en": "disappointed",
    "note": "feeling let down"
+  },
+  "disgust": {
+   "ar": "اشمئزاز",
+   "emoji": "",
+   "en": "disgust",
+   "note": ""
   },
   "disheartened": {
    "emoji": "",
@@ -10058,10 +13019,28 @@
    "en": "disillusioned",
    "note": "disappointed by reality"
   },
+  "dislike": {
+   "ar": "كره",
+   "emoji": "",
+   "en": "dislike",
+   "note": ""
+  },
   "distraught": {
    "emoji": "",
    "en": "distraught",
    "note": "extremely upset and unable to think calmly"
+  },
+  "distress": {
+   "ar": "كرب",
+   "emoji": "",
+   "en": "distress",
+   "note": ""
+  },
+  "dread": {
+   "ar": "رعب",
+   "emoji": "",
+   "en": "dread",
+   "note": ""
   },
   "dumbfounded": {
    "emoji": "",
@@ -10088,10 +13067,22 @@
    "en": "embarrassed",
    "note": "feeling self‑conscious"
   },
+  "empathy": {
+   "ar": "تعاطف",
+   "emoji": "",
+   "en": "empathy",
+   "note": ""
+  },
   "envious": {
    "emoji": "",
    "en": "envious",
    "note": "wanting something that another person has"
+  },
+  "envy": {
+   "ar": "حسد",
+   "emoji": "",
+   "en": "envy",
+   "note": ""
   },
   "euphoric": {
    "emoji": "",
@@ -10123,15 +13114,39 @@
    "en": "forlorn",
    "note": "pitifully sad and lonely"
   },
+  "frown": {
+   "ar": "عبس",
+   "emoji": "",
+   "en": "frown",
+   "note": ""
+  },
   "frustrated": {
    "emoji": "",
    "en": "frustrated",
    "note": "feeling blocked or annoyed"
   },
+  "fury": {
+   "ar": "غضب شديد",
+   "emoji": "",
+   "en": "fury",
+   "note": ""
+  },
+  "giggle": {
+   "ar": "قهقه",
+   "emoji": "",
+   "en": "giggle",
+   "note": ""
+  },
   "gleeful": {
    "emoji": "",
    "en": "gleeful",
    "note": "cheerfully excited and delighted"
+  },
+  "gloom": {
+   "ar": "كآبة",
+   "emoji": "",
+   "en": "gloom",
+   "note": ""
   },
   "gloomy": {
    "emoji": "",
@@ -10148,10 +13163,34 @@
    "en": "gratified",
    "note": "pleased because something you worked for went well"
   },
+  "grief": {
+   "ar": "حزن عميق",
+   "emoji": "",
+   "en": "grief",
+   "note": ""
+  },
+  "grin": {
+   "ar": "ابتسامة عريضة",
+   "emoji": "",
+   "en": "grin",
+   "note": ""
+  },
+  "groan": {
+   "ar": "أنّ",
+   "emoji": "",
+   "en": "groan",
+   "note": ""
+  },
   "guarded": {
    "emoji": "",
    "en": "guarded",
    "note": "cautious and reserved"
+  },
+  "guilt": {
+   "ar": "ذنب",
+   "emoji": "",
+   "en": "guilt",
+   "note": ""
   },
   "guilty": {
    "emoji": "",
@@ -10229,6 +13268,18 @@
    "en": "jealous",
    "note": "feeling envy of others"
   },
+  "jealousy": {
+   "ar": "غيرة",
+   "emoji": "",
+   "en": "jealousy",
+   "note": ""
+  },
+  "joy": {
+   "ar": "فرح",
+   "emoji": "",
+   "en": "joy",
+   "note": ""
+  },
   "jubilant": {
    "emoji": "",
    "en": "jubilant",
@@ -10239,20 +13290,56 @@
    "en": "languid",
    "note": "slow and relaxed"
   },
+  "laughter": {
+   "ar": "ضحك",
+   "emoji": "",
+   "en": "laughter",
+   "note": ""
+  },
   "livid": {
    "emoji": "",
    "en": "livid",
    "note": "extremely angry"
+  },
+  "loneliness": {
+   "ar": "وحدة",
+   "emoji": "",
+   "en": "loneliness",
+   "note": ""
   },
   "lonely": {
    "emoji": "",
    "en": "lonely",
    "note": "feeling alone or isolated"
   },
+  "longing": {
+   "ar": "شوق",
+   "emoji": "",
+   "en": "longing",
+   "note": ""
+  },
   "melancholic": {
    "emoji": "",
    "en": "melancholic",
    "note": "deep, lingering sadness"
+  },
+  "mercy": {
+   "ar": "رحمة",
+   "emoji": "",
+   "en": "mercy",
+   "note": ""
+  },
+  "moan": {
+   "ar": "أنين",
+   "emoji": "",
+   "en": "moan",
+   "note": ""
+  },
+  "mood": {
+   "ar": "مزاج",
+   "emoji": "",
+   "en": "mood",
+   "note": ""
   },
   "morose": {
    "emoji": "",
@@ -10268,6 +13355,12 @@
    "emoji": "",
    "en": "nonplussed",
    "note": "bewildered"
+  },
+  "nostalgia": {
+   "ar": "حنين",
+   "emoji": "",
+   "en": "nostalgia",
+   "note": ""
   },
   "nostalgic": {
    "emoji": "",
@@ -10289,6 +13382,18 @@
    "en": "overwhelmed",
    "note": "feeling unable to cope"
   },
+  "panic": {
+   "ar": "ذعر",
+   "emoji": "",
+   "en": "panic",
+   "note": ""
+  },
+  "patience": {
+   "ar": "صبر",
+   "emoji": "",
+   "en": "patience",
+   "note": ""
+  },
   "peaceful": {
    "emoji": "",
    "en": "peaceful",
@@ -10309,6 +13414,12 @@
    "en": "petrified",
    "note": "so frightened that you cannot move or think"
   },
+  "pity": {
+   "ar": "شفقة",
+   "emoji": "",
+   "en": "pity",
+   "note": ""
+  },
   "placid": {
    "emoji": "",
    "en": "placid",
@@ -10319,10 +13430,28 @@
    "en": "proud",
    "note": "feeling satisfaction in achievement"
   },
+  "rage": {
+   "ar": "غيظ",
+   "emoji": "",
+   "en": "rage",
+   "note": ""
+  },
+  "relief": {
+   "ar": "ارتياح",
+   "emoji": "",
+   "en": "relief",
+   "note": ""
+  },
   "relieved": {
    "emoji": "",
    "en": "relieved",
    "note": "feeling reassurance after stress"
+  },
+  "remorse": {
+   "ar": "ندم",
+   "emoji": "",
+   "en": "remorse",
+   "note": ""
   },
   "remorseful": {
    "emoji": "",
@@ -10359,15 +13488,39 @@
    "en": "scared",
    "note": "feeling fear"
   },
+  "scowl": {
+   "ar": "عبوس",
+   "emoji": "",
+   "en": "scowl",
+   "note": ""
+  },
   "serene": {
    "emoji": "",
    "en": "serene",
    "note": "calm, peaceful, and untroubled"
   },
+  "shame": {
+   "ar": "خجل",
+   "emoji": "",
+   "en": "shame",
+   "note": ""
+  },
   "shy": {
    "emoji": "",
    "en": "shy",
    "note": "feeling timid around others"
+  },
+  "sob": {
+   "ar": "نحب",
+   "emoji": "",
+   "en": "sob",
+   "note": ""
+  },
+  "sorrow": {
+   "ar": "أسى",
+   "emoji": "",
+   "en": "sorrow",
+   "note": ""
   },
   "stressed": {
    "emoji": "",
@@ -10379,15 +13532,45 @@
    "en": "subdued",
    "note": "quiet and restrained"
   },
+  "sulk": {
+   "ar": "تجهم",
+   "emoji": "",
+   "en": "sulk",
+   "note": ""
+  },
   "surprised": {
    "emoji": "",
    "en": "surprised",
    "note": "feeling unexpected wonder"
   },
+  "suspicion": {
+   "ar": "شك",
+   "emoji": "",
+   "en": "suspicion",
+   "note": ""
+  },
+  "sympathy": {
+   "ar": "",
+   "emoji": "",
+   "en": "sympathy",
+   "note": ""
+  },
+  "temper": {
+   "ar": "مزاج حاد",
+   "emoji": "",
+   "en": "temper",
+   "note": ""
+  },
   "tense": {
    "emoji": "",
    "en": "tense",
    "note": "nervous and strained"
+  },
+  "thrill": {
+   "ar": "إثارة",
+   "emoji": "",
+   "en": "thrill",
+   "note": ""
   },
   "tired": {
    "emoji": "",
@@ -10419,6 +13602,12 @@
    "en": "vexed",
    "note": "annoyed and frustrated"
   },
+  "wince": {
+   "ar": "تقلص من الألم",
+   "emoji": "",
+   "en": "wince",
+   "note": ""
+  },
   "wistful": {
    "emoji": "",
    "en": "wistful",
@@ -10433,6 +13622,12 @@
    "emoji": "",
    "en": "yearning",
    "note": "intense longing"
+  },
+  "zeal": {
+   "ar": "حماس",
+   "emoji": "",
+   "en": "zeal",
+   "note": ""
   },
   "zealous": {
    "emoji": "",
@@ -10521,6 +13716,18 @@
    "en": "broth",
    "note": ""
   },
+  "burger": {
+   "ar": "برغر",
+   "emoji": "",
+   "en": "burger",
+   "note": ""
+  },
+  "burrito": {
+   "ar": "بوريتو",
+   "emoji": "",
+   "en": "burrito",
+   "note": ""
+  },
   "butter": {
    "ar": "زبدة",
    "emoji": "",
@@ -10585,6 +13792,12 @@
    "emoji": "🍬",
    "en": "confection",
    "note": "a sweet food item, often decorated"
+  },
+  "cornflakes": {
+   "ar": "رقائق الذرة",
+   "emoji": "",
+   "en": "cornflakes",
+   "note": ""
   },
   "cucumber": {
    "emoji": "🥒",
@@ -10690,10 +13903,34 @@
    "en": "ginger",
    "note": "a spicy root used fresh or dried in cooking"
   },
+  "gravy": {
+   "ar": "مرق اللحم",
+   "emoji": "",
+   "en": "gravy",
+   "note": ""
+  },
   "honey": {
    "ar": "عسل",
    "emoji": "",
    "en": "honey",
+   "note": ""
+  },
+  "honeycomb": {
+   "ar": "قرص عسل",
+   "emoji": "",
+   "en": "honeycomb",
+   "note": ""
+  },
+  "hotdog": {
+   "ar": "هوت دوغ",
+   "emoji": "",
+   "en": "hotdog",
+   "note": ""
+  },
+  "hummus": {
+   "ar": "حمص بطحينة",
+   "emoji": "",
+   "en": "hummus",
    "note": ""
   },
   "ice_cream": {
@@ -10730,6 +13967,12 @@
    "en": "lamb",
    "note": ""
   },
+  "lasagna": {
+   "ar": "لازانيا",
+   "emoji": "",
+   "en": "lasagna",
+   "note": ""
+  },
   "lemon": {
    "emoji": "🍋",
    "en": "lemon",
@@ -10757,6 +14000,12 @@
    "en": "morsel",
    "note": "a small piece or bite of food"
   },
+  "noodles": {
+   "ar": "نودلز",
+   "emoji": "",
+   "en": "noodles",
+   "note": ""
+  },
   "nourishment": {
    "emoji": "",
    "en": "nourishment",
@@ -10771,6 +14020,12 @@
    "emoji": "",
    "en": "nutrition",
    "note": "process of getting the food needed for health and growth"
+  },
+  "oatmeal": {
+   "ar": "عصيدة الشوفان",
+   "emoji": "",
+   "en": "oatmeal",
+   "note": ""
   },
   "olive": {
    "emoji": "🫒",
@@ -10819,6 +14074,12 @@
    "en": "pineapple",
    "note": "a tropical fruit with rough skin and sweet yellow flesh"
   },
+  "porridge": {
+   "ar": "عصيدة",
+   "emoji": "",
+   "en": "porridge",
+   "note": ""
+  },
   "preserve": {
    "emoji": "",
    "en": "preserve",
@@ -10839,6 +14100,12 @@
    "en": "relish",
    "note": "a chopped pickled condiment; also, hearty enjoyment"
   },
+  "risotto": {
+   "ar": "ريزوتو",
+   "emoji": "",
+   "en": "risotto",
+   "note": ""
+  },
   "salad": {
    "ar": "سلطة",
    "emoji": "",
@@ -10849,6 +14116,12 @@
    "ar": "شطيرة",
    "emoji": "",
    "en": "sandwich",
+   "note": ""
+  },
+  "sauce": {
+   "ar": "صلصة",
+   "emoji": "",
+   "en": "sauce",
    "note": ""
   },
   "savor": {
@@ -10888,6 +14161,12 @@
    "en": "sour",
    "note": "having an acidic, sharp taste like lemon"
   },
+  "spaghetti": {
+   "ar": "سباغيتي",
+   "emoji": "",
+   "en": "spaghetti",
+   "note": ""
+  },
   "spicy": {
    "emoji": "🌶️",
    "en": "spicy",
@@ -10913,6 +14192,12 @@
    "en": "succulent",
    "note": "juicy, tender, and pleasant to eat"
   },
+  "sushi": {
+   "ar": "سوشي",
+   "emoji": "",
+   "en": "sushi",
+   "note": ""
+  },
   "sustenance": {
    "emoji": "",
    "en": "sustenance",
@@ -10933,6 +14218,12 @@
    "emoji": "",
    "en": "texture",
    "note": "how food feels in the mouth, such as crunchy or smooth"
+  },
+  "tofu": {
+   "ar": "توفو",
+   "emoji": "",
+   "en": "tofu",
+   "note": ""
   },
   "vegetarian": {
    "emoji": "",
@@ -11487,6 +14778,12 @@
    "en": "baking",
    "note": ""
   },
+  "ballet": {
+   "ar": "باليه",
+   "emoji": "",
+   "en": "ballet",
+   "note": ""
+  },
   "bird_watching": {
    "ar": "مراقبة الطيور",
    "emoji": "",
@@ -11529,6 +14826,18 @@
    "en": "chess",
    "note": ""
   },
+  "circus": {
+   "ar": "سيرك",
+   "emoji": "",
+   "en": "circus",
+   "note": ""
+  },
+  "clown": {
+   "ar": "مهرج",
+   "emoji": "",
+   "en": "clown",
+   "note": ""
+  },
   "coin_collecting": {
    "ar": "جمع العملات",
    "emoji": "",
@@ -11565,6 +14874,12 @@
    "en": "drawing",
    "note": ""
   },
+  "easel": {
+   "ar": "حامل لوحة",
+   "emoji": "",
+   "en": "easel",
+   "note": ""
+  },
   "embroidery": {
    "ar": "تطريز",
    "emoji": "",
@@ -11575,6 +14890,12 @@
    "ar": "استكشاف",
    "emoji": "",
    "en": "exploring",
+   "note": ""
+  },
+  "firework": {
+   "ar": "ألعاب نارية",
+   "emoji": "",
+   "en": "firework",
    "note": ""
   },
   "fishing": {
@@ -11679,6 +15000,12 @@
    "en": "painting pictures",
    "note": ""
   },
+  "parade": {
+   "ar": "موكب",
+   "emoji": "",
+   "en": "parade",
+   "note": ""
+  },
   "photography": {
    "ar": "تصوير",
    "emoji": "",
@@ -11715,10 +15042,22 @@
    "en": "reading books",
    "note": ""
   },
+  "rehearsal": {
+   "ar": "بروفة",
+   "emoji": "",
+   "en": "rehearsal",
+   "note": ""
+  },
   "rock_climbing": {
    "ar": "تسلق الصخور",
    "emoji": "",
    "en": "rock climbing",
+   "note": ""
+  },
+  "scoreboard": {
+   "ar": "لوحة النتائج",
+   "emoji": "",
+   "en": "scoreboard",
    "note": ""
   },
   "sewing": {
@@ -11737,6 +15076,12 @@
    "ar": "حل الألغاز",
    "emoji": "",
    "en": "solving puzzles",
+   "note": ""
+  },
+  "spotlight": {
+   "ar": "كشاف ضوئي",
+   "emoji": "",
+   "en": "spotlight",
    "note": ""
   },
   "stamp_collecting": {
@@ -11831,6 +15176,12 @@
    "en": "building blocks",
    "note": ""
   },
+  "carousel": {
+   "ar": "دوامة ملاهي",
+   "emoji": "",
+   "en": "carousel",
+   "note": ""
+  },
   "cartoon": {
    "ar": "رسوم متحركة",
    "emoji": "",
@@ -11849,10 +15200,22 @@
    "en": "coloring pencils",
    "note": ""
   },
+  "cradle": {
+   "ar": "مهد",
+   "emoji": "",
+   "en": "cradle",
+   "note": ""
+  },
   "crayon": {
    "ar": "قلم تلوين",
    "emoji": "",
    "en": "crayon",
+   "note": ""
+  },
+  "fishbowl": {
+   "ar": "جرة سمك",
+   "emoji": "",
+   "en": "fishbowl",
    "note": ""
   },
   "game": {
@@ -11951,6 +15314,12 @@
    "en": "sandbox",
    "note": ""
   },
+  "sandcastle": {
+   "ar": "قلعة رملية",
+   "emoji": "",
+   "en": "sandcastle",
+   "note": ""
+  },
   "see_saw": {
    "ar": "أرجوحة متوازنة",
    "emoji": "",
@@ -11961,6 +15330,12 @@
    "ar": "زحليقة",
    "emoji": "",
    "en": "slide",
+   "note": ""
+  },
+  "snowman": {
+   "ar": "رجل ثلج",
+   "emoji": "",
+   "en": "snowman",
    "note": ""
   },
   "spinning_top": {
@@ -12211,6 +15586,12 @@
    "en": "meatball",
    "note": ""
   },
+  "meatloaf": {
+   "ar": "رغيف لحم",
+   "emoji": "",
+   "en": "meatloaf",
+   "note": ""
+  },
   "minced_meat": {
    "ar": "لحم مفروم",
    "emoji": "",
@@ -12327,6 +15708,12 @@
    "en": "checkup",
    "note": ""
   },
+  "clot": {
+   "ar": "جلطة",
+   "emoji": "",
+   "en": "clot",
+   "note": ""
+  },
   "cold": {
    "ar": "زكام",
    "emoji": "",
@@ -12343,6 +15730,12 @@
    "ar": "شراب سعال",
    "emoji": "",
    "en": "cough syrup",
+   "note": ""
+  },
+  "crutch": {
+   "ar": "عكاز",
+   "emoji": "",
+   "en": "crutch",
    "note": ""
   },
   "crutches": {
@@ -12439,6 +15832,12 @@
    "ar": "دواء عشبي",
    "emoji": "",
    "en": "herbal medicine",
+   "note": ""
+  },
+  "illness": {
+   "ar": "مرض",
+   "emoji": "",
+   "en": "illness",
    "note": ""
   },
   "injection": {
@@ -12985,6 +16384,12 @@
    "en": "brave",
    "note": ""
   },
+  "bravery": {
+   "ar": "شجاعة",
+   "emoji": "",
+   "en": "bravery",
+   "note": ""
+  },
   "calm": {
    "ar": "هادئ",
    "emoji": "",
@@ -13013,6 +16418,12 @@
    "ar": "مبدع",
    "emoji": "",
    "en": "creative",
+   "note": ""
+  },
+  "cruelty": {
+   "ar": "قسوة",
+   "emoji": "",
+   "en": "cruelty",
    "note": ""
   },
   "curious": {
@@ -13063,6 +16474,12 @@
    "en": "funny",
    "note": ""
   },
+  "generosity": {
+   "ar": "كرم",
+   "emoji": "",
+   "en": "generosity",
+   "note": ""
+  },
   "generous": {
    "ar": "كريم",
    "emoji": "",
@@ -13087,6 +16504,12 @@
    "en": "honest",
    "note": ""
   },
+  "humility": {
+   "ar": "تواضع",
+   "emoji": "",
+   "en": "humility",
+   "note": ""
+  },
   "impatient": {
    "ar": "قليل الصبر",
    "emoji": "",
@@ -13103,6 +16526,12 @@
    "ar": "لطيف",
    "emoji": "",
    "en": "kind",
+   "note": ""
+  },
+  "laziness": {
+   "ar": "كسل",
+   "emoji": "",
+   "en": "laziness",
    "note": ""
   },
   "lazy": {
@@ -13177,6 +16606,12 @@
    "en": "selfish",
    "note": ""
   },
+  "selfishness": {
+   "ar": "أنانية",
+   "emoji": "",
+   "en": "selfishness",
+   "note": ""
+  },
   "sensitive": {
    "ar": "حساس",
    "emoji": "",
@@ -13201,10 +16636,22 @@
    "en": "smart",
    "note": ""
   },
+  "stingy": {
+   "ar": "بخيل",
+   "emoji": "",
+   "en": "stingy",
+   "note": ""
+  },
   "stubborn": {
    "ar": "عنيد",
    "emoji": "",
    "en": "stubborn",
+   "note": ""
+  },
+  "stubbornness": {
+   "ar": "عناد",
+   "emoji": "",
+   "en": "stubbornness",
    "note": ""
   },
   "talkative": {
@@ -13281,6 +16728,12 @@
    "ar": "فلفل حلو",
    "emoji": "",
    "en": "bell pepper",
+   "note": ""
+  },
+  "berry": {
+   "ar": "توت",
+   "emoji": "",
+   "en": "berry",
    "note": ""
   },
   "bitter_gourd": {
@@ -13491,6 +16944,12 @@
    "en": "kale",
    "note": "dark, leafy green cabbage variety"
   },
+  "kernel": {
+   "ar": "نواة",
+   "emoji": "",
+   "en": "kernel",
+   "note": ""
+  },
   "kiwi": {
    "ar": "كيوي",
    "emoji": "",
@@ -13637,6 +17096,12 @@
    "ar": "برقوق",
    "emoji": "",
    "en": "plum",
+   "note": ""
+  },
+  "pod": {
+   "ar": "قرن البازلاء",
+   "emoji": "",
+   "en": "pod",
    "note": ""
   },
   "pomegranate": {
@@ -15196,6 +18661,12 @@
    "en": "affordable",
    "note": "reasonably priced and within one's budget"
   },
+  "aisle": {
+   "ar": "ممر",
+   "emoji": "",
+   "en": "aisle",
+   "note": ""
+  },
   "authenticity": {
    "emoji": "",
    "en": "authenticity",
@@ -15205,6 +18676,12 @@
    "ar": "كيس",
    "emoji": "",
    "en": "bag",
+   "note": ""
+  },
+  "barcode": {
+   "ar": "رمز شريطي",
+   "emoji": "",
+   "en": "barcode",
    "note": ""
   },
   "bargain": {
@@ -15273,6 +18750,12 @@
    "ar": "أمين صندوق",
    "emoji": "",
    "en": "cashier",
+   "note": ""
+  },
+  "catalog": {
+   "ar": "كتالوج",
+   "emoji": "",
+   "en": "catalog",
    "note": ""
   },
   "change": {
@@ -15600,6 +19083,12 @@
    "en": "retail",
    "note": ""
   },
+  "retailer": {
+   "ar": "بائع تجزئة",
+   "emoji": "",
+   "en": "retailer",
+   "note": ""
+  },
   "return": {
    "ar": "يرجع",
    "emoji": "",
@@ -15894,6 +19383,12 @@
    "en": "chickpeas",
    "note": ""
   },
+  "chili": {
+   "ar": "فلفل حار",
+   "emoji": "",
+   "en": "chili",
+   "note": ""
+  },
   "cinnamon": {
    "ar": "قرفة",
    "emoji": "",
@@ -15949,6 +19444,12 @@
    "emoji": "🌿",
    "en": "curry leaf",
    "note": "aromatic leaf used in South Asian cooking"
+  },
+  "dill": {
+   "ar": "شبت",
+   "emoji": "",
+   "en": "dill",
+   "note": ""
   },
   "dill_seeds": {
    "emoji": "🌱",
@@ -16012,10 +19513,22 @@
    "en": "ginger root",
    "note": ""
   },
+  "grain": {
+   "ar": "حبة",
+   "emoji": "",
+   "en": "grain",
+   "note": ""
+  },
   "gram_flour": {
    "ar": "دقيق الحمص",
    "emoji": "",
    "en": "gram flour",
+   "note": ""
+  },
+  "hazelnut": {
+   "ar": "بندق",
+   "emoji": "",
+   "en": "hazelnut",
    "note": ""
   },
   "horseradish": {
@@ -16060,6 +19573,12 @@
    "emoji": "🌿",
    "en": "mace",
    "note": "lacy aril covering nutmeg seed"
+  },
+  "maize": {
+   "ar": "ذرة صفراء",
+   "emoji": "",
+   "en": "maize",
+   "note": ""
   },
   "marjoram": {
    "emoji": "🌿",
@@ -16134,6 +19653,12 @@
    "en": "pink peppercorn",
    "note": "dried berry with a mild, sweet-peppery flavor"
   },
+  "pistachio": {
+   "ar": "فستق حلبي",
+   "emoji": "",
+   "en": "pistachio",
+   "note": ""
+  },
   "poppy_seeds": {
    "ar": "بذور الخشخاش",
    "emoji": "",
@@ -16167,6 +19692,12 @@
    "emoji": "🌿",
    "en": "rosemary",
    "note": "fragrant herb with needle-like leaves"
+  },
+  "rye": {
+   "ar": "جاودار",
+   "emoji": "",
+   "en": "rye",
+   "note": ""
   },
   "saffron_spice": {
    "ar": "زعفران",
@@ -16263,6 +19794,12 @@
    "en": "turmeric",
    "note": ""
   },
+  "vanilla": {
+   "ar": "فانيليا",
+   "emoji": "",
+   "en": "vanilla",
+   "note": ""
+  },
   "vinegar": {
    "ar": "خل",
    "emoji": "",
@@ -16335,6 +19872,12 @@
    "en": "candy",
    "note": ""
   },
+  "caramel": {
+   "ar": "كراميل",
+   "emoji": "",
+   "en": "caramel",
+   "note": ""
+  },
   "cashew": {
    "ar": "كاجو",
    "emoji": "",
@@ -16381,6 +19924,12 @@
    "ar": "بسكويت مالح",
    "emoji": "",
    "en": "crackers",
+   "note": ""
+  },
+  "custard": {
+   "ar": "كاسترد",
+   "emoji": "",
+   "en": "custard",
    "note": ""
   },
   "dates": {
@@ -16437,6 +19986,12 @@
    "en": "ice cream",
    "note": ""
   },
+  "icecream": {
+   "ar": "آيس كريم",
+   "emoji": "",
+   "en": "icecream",
+   "note": ""
+  },
   "jalebi": {
    "ar": "جلابي",
    "emoji": "",
@@ -16447,6 +20002,12 @@
    "ar": "مربى",
    "emoji": "",
    "en": "jam",
+   "note": ""
+  },
+  "jelly": {
+   "ar": "هلام",
+   "emoji": "",
+   "en": "jelly",
    "note": ""
   },
   "kheer": {
@@ -16501,6 +20062,12 @@
    "ar": "فشار",
    "emoji": "",
    "en": "popcorn",
+   "note": ""
+  },
+  "popsicle": {
+   "ar": "مثلجات عصا",
+   "emoji": "",
+   "en": "popsicle",
    "note": ""
   },
   "pretzels": {
@@ -25825,6 +29392,24 @@
   }
  },
  "study.adjectives": {
+  "able": {
+   "ar": "قادر",
+   "emoji": "",
+   "en": "able",
+   "note": ""
+  },
+  "absent": {
+   "ar": "غائب",
+   "emoji": "",
+   "en": "absent",
+   "note": ""
+  },
+  "abundant": {
+   "ar": "وفير",
+   "emoji": "",
+   "en": "abundant",
+   "note": ""
+  },
   "accountable": {
    "emoji": "",
    "en": "accountable",
@@ -25845,6 +29430,12 @@
    "en": "adaptable",
    "note": "able to adjust quickly to new conditions"
   },
+  "aggressive": {
+   "ar": "عدواني",
+   "emoji": "",
+   "en": "aggressive",
+   "note": ""
+  },
   "ambitious": {
    "emoji": "",
    "en": "ambitious",
@@ -25854,6 +29445,12 @@
    "emoji": "",
    "en": "analytical",
    "note": "skilled at examining information logically"
+  },
+  "ancient": {
+   "ar": "قديم جدا",
+   "emoji": "",
+   "en": "ancient",
+   "note": ""
   },
   "articulate": {
    "emoji": "",
@@ -25865,10 +29462,34 @@
    "en": "autonomous",
    "note": "able to work independently without supervision"
   },
+  "awkward": {
+   "ar": "محرج",
+   "emoji": "",
+   "en": "awkward",
+   "note": ""
+  },
+  "barren": {
+   "ar": "قاحل",
+   "emoji": "",
+   "en": "barren",
+   "note": ""
+  },
   "beautiful": {
    "ar": "جميل",
    "emoji": "",
    "en": "beautiful",
+   "note": ""
+  },
+  "blank": {
+   "ar": "فارغ",
+   "emoji": "",
+   "en": "blank",
+   "note": ""
+  },
+  "bold": {
+   "ar": "جريء",
+   "emoji": "",
+   "en": "bold",
    "note": ""
   },
   "boring": {
@@ -25876,10 +29497,46 @@
    "en": "boring",
    "note": "not interesting"
   },
+  "brief": {
+   "ar": "موجز",
+   "emoji": "",
+   "en": "brief",
+   "note": ""
+  },
+  "brilliant": {
+   "ar": "لامع",
+   "emoji": "",
+   "en": "brilliant",
+   "note": ""
+  },
+  "brittle": {
+   "ar": "",
+   "emoji": "",
+   "en": "brittle",
+   "note": ""
+  },
+  "broad": {
+   "ar": "عريض",
+   "emoji": "",
+   "en": "broad",
+   "note": ""
+  },
   "busy": {
    "emoji": "",
    "en": "busy",
    "note": "having a lot to do"
+  },
+  "cautious": {
+   "ar": "حذر",
+   "emoji": "",
+   "en": "cautious",
+   "note": ""
+  },
+  "certain": {
+   "ar": "مؤكد",
+   "emoji": "",
+   "en": "certain",
+   "note": ""
   },
   "cheap": {
    "ar": "رخيص",
@@ -25898,6 +29555,12 @@
    "en": "clever",
    "note": ""
   },
+  "clumsy": {
+   "ar": "أخرق",
+   "emoji": "",
+   "en": "clumsy",
+   "note": ""
+  },
   "collaborative": {
    "emoji": "",
    "en": "collaborative",
@@ -25913,6 +29576,12 @@
    "emoji": "",
    "en": "competent",
    "note": "having enough skill and knowledge to do a job properly"
+  },
+  "complex": {
+   "ar": "معقد",
+   "emoji": "",
+   "en": "complex",
+   "note": ""
   },
   "confident": {
    "emoji": "",
@@ -25945,10 +29614,22 @@
    "en": "correct",
    "note": ""
   },
+  "cozy": {
+   "ar": "مريح ودافئ",
+   "emoji": "",
+   "en": "cozy",
+   "note": ""
+  },
   "creative": {
    "ar": "مبدع",
    "emoji": "",
    "en": "creative",
+   "note": ""
+  },
+  "crooked": {
+   "ar": "أعوج",
+   "emoji": "",
+   "en": "crooked",
    "note": ""
   },
   "curious": {
@@ -25957,10 +29638,22 @@
    "en": "curious",
    "note": ""
   },
+  "damp": {
+   "ar": "رطب",
+   "emoji": "",
+   "en": "damp",
+   "note": ""
+  },
   "dangerous": {
    "ar": "خطير",
    "emoji": "",
    "en": "dangerous",
+   "note": ""
+  },
+  "decent": {
+   "ar": "لائق",
+   "emoji": "",
+   "en": "decent",
    "note": ""
   },
   "decisive": {
@@ -25968,10 +29661,22 @@
    "en": "decisive",
    "note": "able to make clear, firm decisions quickly"
   },
+  "delicate": {
+   "ar": "رقيق",
+   "emoji": "",
+   "en": "delicate",
+   "note": ""
+  },
   "demanding": {
    "emoji": "",
    "en": "demanding",
    "note": "needing a lot of time, effort or attention"
+  },
+  "dense": {
+   "ar": "كثيف",
+   "emoji": "",
+   "en": "dense",
+   "note": ""
   },
   "difficult": {
    "emoji": "",
@@ -25988,6 +29693,18 @@
    "en": "disciplined",
    "note": "showing controlled, consistent behavior"
   },
+  "distant": {
+   "ar": "بعيد",
+   "emoji": "",
+   "en": "distant",
+   "note": ""
+  },
+  "eager": {
+   "ar": "متحمس",
+   "emoji": "",
+   "en": "eager",
+   "note": ""
+  },
   "early": {
    "emoji": "",
    "en": "early",
@@ -26003,15 +29720,69 @@
    "en": "efficient",
    "note": "achieving maximum productivity with minimum waste"
   },
+  "elegant": {
+   "ar": "أنيق",
+   "emoji": "",
+   "en": "elegant",
+   "note": ""
+  },
   "empty": {
    "emoji": "",
    "en": "empty",
    "note": "containing nothing"
   },
+  "enormous": {
+   "ar": "هائل",
+   "emoji": "",
+   "en": "enormous",
+   "note": ""
+  },
+  "equal": {
+   "ar": "متساو",
+   "emoji": "",
+   "en": "equal",
+   "note": ""
+  },
+  "essential": {
+   "ar": "أساسي",
+   "emoji": "",
+   "en": "essential",
+   "note": ""
+  },
+  "exact": {
+   "ar": "مضبوط",
+   "emoji": "",
+   "en": "exact",
+   "note": ""
+  },
+  "excellent": {
+   "ar": "ممتاز",
+   "emoji": "",
+   "en": "excellent",
+   "note": ""
+  },
+  "exciting": {
+   "ar": "مثير",
+   "emoji": "",
+   "en": "exciting",
+   "note": ""
+  },
   "expensive": {
    "ar": "غالي",
    "emoji": "",
    "en": "expensive",
+   "note": ""
+  },
+  "faint": {
+   "ar": "خافت",
+   "emoji": "",
+   "en": "faint",
+   "note": ""
+  },
+  "familiar": {
+   "ar": "مألوف",
+   "emoji": "",
+   "en": "familiar",
    "note": ""
   },
   "famous": {
@@ -26020,10 +29791,28 @@
    "en": "famous",
    "note": ""
   },
+  "fancy": {
+   "ar": "فاخر",
+   "emoji": "",
+   "en": "fancy",
+   "note": ""
+  },
   "fast": {
    "emoji": "",
    "en": "fast",
    "note": "moving or happening quickly"
+  },
+  "fierce": {
+   "ar": "شرس",
+   "emoji": "",
+   "en": "fierce",
+   "note": ""
+  },
+  "firm": {
+   "ar": "ثابت",
+   "emoji": "",
+   "en": "firm",
+   "note": ""
   },
   "flexible": {
    "emoji": "",
@@ -26035,6 +29824,18 @@
    "en": "focused",
    "note": "concentrating attention on a specific task"
   },
+  "fragile": {
+   "ar": "هش",
+   "emoji": "",
+   "en": "fragile",
+   "note": ""
+  },
+  "frank": {
+   "ar": "صريح",
+   "emoji": "",
+   "en": "frank",
+   "note": ""
+  },
   "free": {
    "emoji": "",
    "en": "free",
@@ -26045,15 +29846,51 @@
    "en": "full",
    "note": "containing as much as possible"
   },
+  "glad": {
+   "ar": "مسرور",
+   "emoji": "",
+   "en": "glad",
+   "note": ""
+  },
   "goal_oriented": {
    "emoji": "",
    "en": "goal-oriented",
    "note": "focused on achieving specific objectives"
   },
+  "graceful": {
+   "ar": "رشيق",
+   "emoji": "",
+   "en": "graceful",
+   "note": ""
+  },
+  "greedy": {
+   "ar": "جشع",
+   "emoji": "",
+   "en": "greedy",
+   "note": ""
+  },
+  "grumpy": {
+   "ar": "نكد",
+   "emoji": "",
+   "en": "grumpy",
+   "note": ""
+  },
+  "handy": {
+   "ar": "ماهر",
+   "emoji": "",
+   "en": "handy",
+   "note": ""
+  },
   "hard": {
    "emoji": "",
    "en": "hard",
    "note": "requiring effort"
+  },
+  "harsh": {
+   "ar": "قاس",
+   "emoji": "",
+   "en": "harsh",
+   "note": ""
   },
   "healthy": {
    "ar": "صحي",
@@ -26067,6 +29904,18 @@
    "en": "honest",
    "note": ""
   },
+  "idle": {
+   "ar": "خامل",
+   "emoji": "",
+   "en": "idle",
+   "note": ""
+  },
+  "immense": {
+   "ar": "شاسع",
+   "emoji": "",
+   "en": "immense",
+   "note": ""
+  },
   "important": {
    "emoji": "",
    "en": "important",
@@ -26076,6 +29925,12 @@
    "ar": "مستحيل",
    "emoji": "",
    "en": "impossible",
+   "note": ""
+  },
+  "innocent": {
+   "ar": "بريء",
+   "emoji": "",
+   "en": "innocent",
    "note": ""
   },
   "innovative": {
@@ -26088,10 +29943,28 @@
    "en": "insightful",
    "note": "showing deep understanding of a situation"
   },
+  "intense": {
+   "ar": "شديد",
+   "emoji": "",
+   "en": "intense",
+   "note": ""
+  },
   "interesting": {
    "emoji": "",
    "en": "interesting",
    "note": "holding attention"
+  },
+  "joyful": {
+   "ar": "مبتهج",
+   "emoji": "",
+   "en": "joyful",
+   "note": ""
+  },
+  "keen": {
+   "ar": "حاد",
+   "emoji": "",
+   "en": "keen",
+   "note": ""
   },
   "late": {
    "emoji": "",
@@ -26103,10 +29976,28 @@
    "en": "lazy",
    "note": "unwilling to work"
   },
+  "loose": {
+   "ar": "فضفاض",
+   "emoji": "",
+   "en": "loose",
+   "note": ""
+  },
   "loud": {
    "emoji": "",
    "en": "loud",
    "note": "making a lot of noise"
+  },
+  "lovely": {
+   "ar": "",
+   "emoji": "",
+   "en": "lovely",
+   "note": ""
+  },
+  "lucky": {
+   "ar": "محظوظ",
+   "emoji": "",
+   "en": "lucky",
+   "note": ""
   },
   "messy": {
    "emoji": "",
@@ -26123,10 +30014,28 @@
    "en": "meticulous",
    "note": "showing great attention to detail"
   },
+  "mighty": {
+   "ar": "جبار",
+   "emoji": "",
+   "en": "mighty",
+   "note": ""
+  },
+  "mild": {
+   "ar": "معتدل",
+   "emoji": "",
+   "en": "mild",
+   "note": ""
+  },
   "motivated": {
    "emoji": "",
    "en": "motivated",
    "note": "driven by strong internal desire to achieve"
+  },
+  "naughty": {
+   "ar": "شقي",
+   "emoji": "",
+   "en": "naughty",
+   "note": ""
   },
   "necessary": {
    "emoji": "",
@@ -26138,10 +30047,34 @@
    "en": "new",
    "note": "recently made or acquired"
   },
+  "noble": {
+   "ar": "نبيل",
+   "emoji": "",
+   "en": "noble",
+   "note": ""
+  },
+  "noisy": {
+   "ar": "صاخب",
+   "emoji": "",
+   "en": "noisy",
+   "note": ""
+  },
   "normal": {
    "ar": "عادي",
    "emoji": "",
    "en": "normal",
+   "note": ""
+  },
+  "obvious": {
+   "ar": "واضح",
+   "emoji": "",
+   "en": "obvious",
+   "note": ""
+  },
+  "odd": {
+   "ar": "",
+   "emoji": "",
+   "en": "odd",
    "note": ""
   },
   "old": {
@@ -26163,6 +30096,12 @@
    "emoji": "",
    "en": "perceptive",
    "note": "quick to notice and understand subtle details"
+  },
+  "pleasant": {
+   "ar": "لطيف",
+   "emoji": "",
+   "en": "pleasant",
+   "note": ""
   },
   "polite": {
    "ar": "مؤدب",
@@ -26188,10 +30127,22 @@
    "en": "possible",
    "note": ""
   },
+  "powerful": {
+   "ar": "قوي",
+   "emoji": "",
+   "en": "powerful",
+   "note": ""
+  },
   "pragmatic": {
    "emoji": "",
    "en": "pragmatic",
    "note": "focused on practical results rather than theory"
+  },
+  "precious": {
+   "ar": "ثمين",
+   "emoji": "",
+   "en": "precious",
+   "note": ""
   },
   "precise": {
    "emoji": "",
@@ -26228,10 +30179,22 @@
    "en": "quiet",
    "note": "making little noise"
   },
+  "rapid": {
+   "ar": "سريع",
+   "emoji": "",
+   "en": "rapid",
+   "note": ""
+  },
   "rare": {
    "ar": "نادر",
    "emoji": "",
    "en": "rare",
+   "note": ""
+  },
+  "raw": {
+   "ar": "نيء",
+   "emoji": "",
+   "en": "raw",
    "note": ""
   },
   "ready": {
@@ -26270,10 +30233,28 @@
    "en": "rich",
    "note": ""
   },
+  "rigid": {
+   "ar": "جامد",
+   "emoji": "",
+   "en": "rigid",
+   "note": ""
+  },
   "safe": {
    "ar": "آمن",
    "emoji": "",
    "en": "safe",
+   "note": ""
+  },
+  "secure": {
+   "ar": "",
+   "emoji": "",
+   "en": "secure",
+   "note": ""
+  },
+  "shiny": {
+   "ar": "",
+   "emoji": "",
+   "en": "shiny",
    "note": ""
   },
   "sick": {
@@ -26282,20 +30263,62 @@
    "en": "sick",
    "note": ""
   },
+  "silent": {
+   "ar": "صامت",
+   "emoji": "",
+   "en": "silent",
+   "note": ""
+  },
+  "silly": {
+   "ar": "سخيف",
+   "emoji": "",
+   "en": "silly",
+   "note": ""
+  },
   "simple": {
    "emoji": "",
    "en": "simple",
    "note": "easy to understand"
+  },
+  "slender": {
+   "ar": "نحيل",
+   "emoji": "",
+   "en": "slender",
+   "note": ""
   },
   "slow": {
    "emoji": "",
    "en": "slow",
    "note": "moving or happening at a low speed"
   },
+  "sneaky": {
+   "ar": "ماكر",
+   "emoji": "",
+   "en": "sneaky",
+   "note": ""
+  },
   "special": {
    "ar": "خاص",
    "emoji": "",
    "en": "special",
+   "note": ""
+  },
+  "steady": {
+   "ar": "",
+   "emoji": "",
+   "en": "steady",
+   "note": ""
+  },
+  "steep": {
+   "ar": "حاد الانحدار",
+   "emoji": "",
+   "en": "steep",
+   "note": ""
+  },
+  "stiff": {
+   "ar": "متيبس",
+   "emoji": "",
+   "en": "stiff",
    "note": ""
   },
   "strange": {
@@ -26314,6 +30337,30 @@
    "en": "stressful",
    "note": "causing worry or pressure"
   },
+  "strict": {
+   "ar": "صارم",
+   "emoji": "",
+   "en": "strict",
+   "note": ""
+  },
+  "sturdy": {
+   "ar": "متين",
+   "emoji": "",
+   "en": "sturdy",
+   "note": ""
+  },
+  "subtle": {
+   "ar": "دقيق",
+   "emoji": "",
+   "en": "subtle",
+   "note": ""
+  },
+  "sudden": {
+   "ar": "مفاجئ",
+   "emoji": "",
+   "en": "sudden",
+   "note": ""
+  },
   "sure": {
    "ar": "متأكد",
    "emoji": "",
@@ -26330,20 +30377,92 @@
    "en": "tedious",
    "note": "long, dull and repetitive"
   },
+  "tender": {
+   "ar": "حنون",
+   "emoji": "",
+   "en": "tender",
+   "note": ""
+  },
   "thorough": {
    "emoji": "",
    "en": "thorough",
    "note": "complete and detailed in execution"
+  },
+  "tight": {
+   "ar": "ضيق",
+   "emoji": "",
+   "en": "tight",
+   "note": ""
+  },
+  "tough": {
+   "ar": "صلب",
+   "emoji": "",
+   "en": "tough",
+   "note": ""
+  },
+  "tricky": {
+   "ar": "مخادع",
+   "emoji": "",
+   "en": "tricky",
+   "note": ""
+  },
+  "unique": {
+   "ar": "فريد",
+   "emoji": "",
+   "en": "unique",
+   "note": ""
   },
   "useful": {
    "emoji": "",
    "en": "useful",
    "note": "helpful or practical"
   },
+  "vague": {
+   "ar": "غامض",
+   "emoji": "",
+   "en": "vague",
+   "note": ""
+  },
+  "valuable": {
+   "ar": "قيم",
+   "emoji": "",
+   "en": "valuable",
+   "note": ""
+  },
+  "vast": {
+   "ar": "واسع",
+   "emoji": "",
+   "en": "vast",
+   "note": ""
+  },
   "versatile": {
    "emoji": "",
    "en": "versatile",
    "note": "capable of handling many different tasks"
+  },
+  "vivid": {
+   "ar": "زاهٍ",
+   "emoji": "",
+   "en": "vivid",
+   "note": ""
+  },
+  "wicked": {
+   "ar": "شرير",
+   "emoji": "",
+   "en": "wicked",
+   "note": ""
+  },
+  "witty": {
+   "ar": "بارع الفكاهة",
+   "emoji": "",
+   "en": "witty",
+   "note": ""
+  },
+  "wooden": {
+   "ar": "خشبي",
+   "emoji": "",
+   "en": "wooden",
+   "note": ""
   },
   "wrong": {
    "ar": "خاطئ",
@@ -27510,10 +31629,28 @@
    "en": "backup",
    "note": ""
   },
+  "bandwidth": {
+   "ar": "عرض النطاق",
+   "emoji": "",
+   "en": "bandwidth",
+   "note": ""
+  },
   "browser": {
    "ar": "متصفح",
    "emoji": "",
    "en": "browser",
+   "note": ""
+  },
+  "bug": {
+   "ar": "خلل برمجي",
+   "emoji": "",
+   "en": "bug",
+   "note": ""
+  },
+  "cache": {
+   "ar": "ذاكرة مؤقتة",
+   "emoji": "",
+   "en": "cache",
    "note": ""
   },
   "chat": {
@@ -27594,6 +31731,12 @@
    "en": "file",
    "note": ""
   },
+  "firewall": {
+   "ar": "جدار ناري",
+   "emoji": "",
+   "en": "firewall",
+   "note": ""
+  },
   "folder": {
    "ar": "مجلد",
    "emoji": "",
@@ -27606,10 +31749,28 @@
    "en": "hardware",
    "note": ""
   },
+  "hyperlink": {
+   "ar": "رابط تشعبي",
+   "emoji": "",
+   "en": "hyperlink",
+   "note": ""
+  },
+  "inbox": {
+   "ar": "صندوق الوارد",
+   "emoji": "",
+   "en": "inbox",
+   "note": ""
+  },
   "internet": {
    "ar": "إنترنت",
    "emoji": "",
    "en": "internet",
+   "note": ""
+  },
+  "joystick": {
+   "ar": "عصا تحكم",
+   "emoji": "",
+   "en": "joystick",
    "note": ""
   },
   "link": {
@@ -27630,10 +31791,22 @@
    "en": "logout",
    "note": ""
   },
+  "malware": {
+   "ar": "برمجية خبيثة",
+   "emoji": "",
+   "en": "malware",
+   "note": ""
+  },
   "mobile_app": {
    "ar": "تطبيق جوال",
    "emoji": "",
    "en": "mobile app",
+   "note": ""
+  },
+  "motherboard": {
+   "ar": "اللوحة الأم",
+   "emoji": "",
+   "en": "motherboard",
    "note": ""
   },
   "network": {
@@ -27658,6 +31831,12 @@
    "ar": "برنامج",
    "emoji": "",
    "en": "program",
+   "note": ""
+  },
+  "robot": {
+   "ar": "روبوت",
+   "emoji": "",
+   "en": "robot",
    "note": ""
   },
   "save": {
@@ -27708,6 +31887,12 @@
    "en": "software",
    "note": ""
   },
+  "spam": {
+   "ar": "بريد مزعج",
+   "emoji": "",
+   "en": "spam",
+   "note": ""
+  },
   "update": {
    "ar": "تحديث",
    "emoji": "",
@@ -27732,6 +31917,12 @@
    "en": "virus",
    "note": ""
   },
+  "webpage": {
+   "ar": "صفحة ويب",
+   "emoji": "",
+   "en": "webpage",
+   "note": ""
+  },
   "website": {
    "ar": "موقع إلكتروني",
    "emoji": "",
@@ -27742,6 +31933,12 @@
    "ar": "عنوان الموقع",
    "emoji": "",
    "en": "website address",
+   "note": ""
+  },
+  "widget": {
+   "ar": "أداة مصغرة",
+   "emoji": "",
+   "en": "widget",
    "note": ""
   }
  },
@@ -29939,6 +34136,12 @@
    "en": "channel",
    "note": ""
   },
+  "comedy": {
+   "ar": "كوميديا",
+   "emoji": "",
+   "en": "comedy",
+   "note": ""
+  },
   "comment": {
    "ar": "تعليق",
    "emoji": "",
@@ -30093,6 +34296,12 @@
    "ar": "مراسل",
    "emoji": "",
    "en": "reporter",
+   "note": ""
+  },
+  "sequel": {
+   "ar": "جزء ثانٍ",
+   "emoji": "",
+   "en": "sequel",
    "note": ""
   },
   "series": {
@@ -30725,6 +34934,12 @@
    "en": "binder",
    "note": ""
   },
+  "briefcase": {
+   "ar": "حقيبة أوراق",
+   "emoji": "",
+   "en": "briefcase",
+   "note": ""
+  },
   "camera": {
    "ar": "كاميرا",
    "emoji": "",
@@ -30735,6 +34950,12 @@
    "ar": "شاحن",
    "emoji": "",
    "en": "charger",
+   "note": ""
+  },
+  "clipboard": {
+   "ar": "لوح كتابة",
+   "emoji": "",
+   "en": "clipboard",
    "note": ""
   },
   "computer": {
@@ -33281,10 +37502,22 @@
   }
  },
  "study.school": {
+  "abacus": {
+   "ar": "معداد",
+   "emoji": "",
+   "en": "abacus",
+   "note": ""
+  },
   "assembly": {
    "ar": "طابور صباحي",
    "emoji": "",
    "en": "assembly",
+   "note": ""
+  },
+  "atlas": {
+   "ar": "أطلس",
+   "emoji": "",
+   "en": "atlas",
    "note": ""
   },
   "attendance": {
@@ -33297,6 +37530,12 @@
    "ar": "حقيبة ظهر",
    "emoji": "",
    "en": "backpack",
+   "note": ""
+  },
+  "ballpoint": {
+   "ar": "قلم حبر جاف",
+   "emoji": "",
+   "en": "ballpoint",
    "note": ""
   },
   "book": {
@@ -33395,6 +37634,12 @@
    "en": "high school",
    "note": ""
   },
+  "highlighter": {
+   "ar": "قلم تحديد",
+   "emoji": "",
+   "en": "highlighter",
+   "note": ""
+  },
   "homework": {
    "ar": "واجب منزلي",
    "emoji": "",
@@ -33429,6 +37674,12 @@
    "ar": "مكتبة",
    "emoji": "",
    "en": "library",
+   "note": ""
+  },
+  "locker": {
+   "ar": "خزانة صغيرة",
+   "emoji": "",
+   "en": "locker",
    "note": ""
   },
   "lunch_break": {
@@ -33471,6 +37722,12 @@
    "ar": "مدير مدرسة",
    "emoji": "",
    "en": "principal",
+   "note": ""
+  },
+  "protractor": {
+   "ar": "منقلة",
+   "emoji": "",
+   "en": "protractor",
    "note": ""
   },
   "recess": {
@@ -33739,6 +37996,12 @@
    "en": "magnet",
    "note": ""
   },
+  "magnifier": {
+   "ar": "عدسة مكبرة",
+   "emoji": "",
+   "en": "magnifier",
+   "note": ""
+  },
   "measurement": {
    "ar": "قياس",
    "emoji": "",
@@ -33785,6 +38048,12 @@
    "ar": "أكسجين",
    "emoji": "",
    "en": "oxygen",
+   "note": ""
+  },
+  "pendulum": {
+   "ar": "بندول",
+   "emoji": "",
+   "en": "pendulum",
    "note": ""
   },
   "prism": {
@@ -34127,15 +38396,267 @@
   }
  },
  "study.verbs_daily": {
+  "abandon": {
+   "ar": "يهجر",
+   "emoji": "",
+   "en": "abandon",
+   "note": ""
+  },
+  "absorb": {
+   "ar": "يمتص",
+   "emoji": "",
+   "en": "absorb",
+   "note": ""
+  },
+  "accelerate": {
+   "ar": "يسرّع",
+   "emoji": "",
+   "en": "accelerate",
+   "note": ""
+  },
+  "accuse": {
+   "ar": "اتهم",
+   "emoji": "",
+   "en": "accuse",
+   "note": ""
+  },
+  "achieve": {
+   "ar": "حقق",
+   "emoji": "",
+   "en": "achieve",
+   "note": ""
+  },
+  "adjust": {
+   "ar": "يضبط",
+   "emoji": "",
+   "en": "adjust",
+   "note": ""
+  },
+  "admit": {
+   "ar": "اعترف",
+   "emoji": "",
+   "en": "admit",
+   "note": ""
+  },
+  "adopt": {
+   "ar": "يتبنى",
+   "emoji": "",
+   "en": "adopt",
+   "note": ""
+  },
+  "adore": {
+   "ar": "عشق",
+   "emoji": "",
+   "en": "adore",
+   "note": ""
+  },
+  "advance": {
+   "ar": "يتقدم",
+   "emoji": "",
+   "en": "advance",
+   "note": ""
+  },
+  "afford": {
+   "ar": "يستطيع تحمل كلفة",
+   "emoji": "",
+   "en": "afford",
+   "note": ""
+  },
+  "aim": {
+   "ar": "يصوب",
+   "emoji": "",
+   "en": "aim",
+   "note": ""
+  },
+  "alter": {
+   "ar": "",
+   "emoji": "",
+   "en": "alter",
+   "note": ""
+  },
+  "amaze": {
+   "ar": "يذهل",
+   "emoji": "",
+   "en": "amaze",
+   "note": ""
+  },
+  "amuse": {
+   "ar": "سلّى",
+   "emoji": "",
+   "en": "amuse",
+   "note": ""
+  },
+  "announce": {
+   "ar": "أعلن",
+   "emoji": "",
+   "en": "announce",
+   "note": ""
+  },
+  "annoy": {
+   "ar": "",
+   "emoji": "",
+   "en": "annoy",
+   "note": ""
+  },
   "answer": {
    "emoji": "",
    "en": "answer",
    "note": "to reply to a question"
   },
+  "appear": {
+   "ar": "ظهر",
+   "emoji": "",
+   "en": "appear",
+   "note": ""
+  },
+  "applaud": {
+   "ar": "صفق",
+   "emoji": "",
+   "en": "applaud",
+   "note": ""
+  },
+  "approve": {
+   "ar": "يوافق",
+   "emoji": "",
+   "en": "approve",
+   "note": ""
+  },
+  "argue": {
+   "ar": "يجادل",
+   "emoji": "",
+   "en": "argue",
+   "note": ""
+  },
+  "arrange": {
+   "ar": "يرتب",
+   "emoji": "",
+   "en": "arrange",
+   "note": ""
+  },
   "ask": {
    "emoji": "",
    "en": "ask",
    "note": "to request information"
+  },
+  "assemble": {
+   "ar": "يركّب",
+   "emoji": "",
+   "en": "assemble",
+   "note": ""
+  },
+  "assist": {
+   "ar": "يساعد",
+   "emoji": "",
+   "en": "assist",
+   "note": ""
+  },
+  "assume": {
+   "ar": "يفترض",
+   "emoji": "",
+   "en": "assume",
+   "note": ""
+  },
+  "attach": {
+   "ar": "يرفق",
+   "emoji": "",
+   "en": "attach",
+   "note": ""
+  },
+  "attend": {
+   "ar": "حضر",
+   "emoji": "",
+   "en": "attend",
+   "note": ""
+  },
+  "attract": {
+   "ar": "يجذب",
+   "emoji": "",
+   "en": "attract",
+   "note": ""
+  },
+  "ban": {
+   "ar": "حظر",
+   "emoji": "",
+   "en": "ban",
+   "note": ""
+  },
+  "bathe": {
+   "ar": "استحم",
+   "emoji": "",
+   "en": "bathe",
+   "note": ""
+  },
+  "beat": {
+   "ar": "ضرب",
+   "emoji": "",
+   "en": "beat",
+   "note": ""
+  },
+  "beg": {
+   "ar": "توسل",
+   "emoji": "",
+   "en": "beg",
+   "note": ""
+  },
+  "behave": {
+   "ar": "تصرف",
+   "emoji": "",
+   "en": "behave",
+   "note": ""
+  },
+  "belong": {
+   "ar": "ينتمي",
+   "emoji": "",
+   "en": "belong",
+   "note": ""
+  },
+  "betray": {
+   "ar": "خان",
+   "emoji": "",
+   "en": "betray",
+   "note": ""
+  },
+  "bind": {
+   "ar": "يربط",
+   "emoji": "",
+   "en": "bind",
+   "note": ""
+  },
+  "bite": {
+   "ar": "عض",
+   "emoji": "",
+   "en": "bite",
+   "note": ""
+  },
+  "blame": {
+   "ar": "لام",
+   "emoji": "",
+   "en": "blame",
+   "note": ""
+  },
+  "blink": {
+   "ar": "يرمش",
+   "emoji": "",
+   "en": "blink",
+   "note": ""
+  },
+  "block": {
+   "ar": "سدّ",
+   "emoji": "",
+   "en": "block",
+   "note": ""
+  },
+  "blow": {
+   "ar": "نفخ",
+   "emoji": "",
+   "en": "blow",
+   "note": ""
+  },
+  "boast": {
+   "ar": "تباهى",
+   "emoji": "",
+   "en": "boast",
+   "note": ""
   },
   "born": {
    "ar": "يولد",
@@ -34143,10 +38664,28 @@
    "en": "born",
    "note": ""
   },
+  "bother": {
+   "ar": "أزعج",
+   "emoji": "",
+   "en": "bother",
+   "note": ""
+  },
+  "brag": {
+   "ar": "تفاخر",
+   "emoji": "",
+   "en": "brag",
+   "note": ""
+  },
   "break": {
    "ar": "يكسر",
    "emoji": "",
    "en": "break",
+   "note": ""
+  },
+  "breathe": {
+   "ar": "يتنفس",
+   "emoji": "",
+   "en": "breathe",
    "note": ""
   },
   "bring": {
@@ -34167,6 +38706,18 @@
    "en": "build",
    "note": ""
   },
+  "bump": {
+   "ar": "اصطدم",
+   "emoji": "",
+   "en": "bump",
+   "note": ""
+  },
+  "bury": {
+   "ar": "يدفن",
+   "emoji": "",
+   "en": "bury",
+   "note": ""
+  },
   "buy": {
    "ar": "يشتري",
    "emoji": "",
@@ -34184,16 +38735,94 @@
    "en": "call a friend",
    "note": ""
   },
+  "cancel": {
+   "ar": "يلغي",
+   "emoji": "",
+   "en": "cancel",
+   "note": ""
+  },
+  "capture": {
+   "ar": "يأسر",
+   "emoji": "",
+   "en": "capture",
+   "note": ""
+  },
+  "care": {
+   "ar": "اعتنى",
+   "emoji": "",
+   "en": "care",
+   "note": ""
+  },
+  "carve": {
+   "ar": "ينحت",
+   "emoji": "",
+   "en": "carve",
+   "note": ""
+  },
+  "cease": {
+   "ar": "توقف",
+   "emoji": "",
+   "en": "cease",
+   "note": ""
+  },
+  "celebrate": {
+   "ar": "يحتفل",
+   "emoji": "",
+   "en": "celebrate",
+   "note": ""
+  },
+  "challenge": {
+   "ar": "يتحدى",
+   "emoji": "",
+   "en": "challenge",
+   "note": ""
+  },
   "change": {
    "ar": "يغير",
    "emoji": "",
    "en": "change",
    "note": ""
   },
+  "cheat": {
+   "ar": "يغش",
+   "emoji": "",
+   "en": "cheat",
+   "note": ""
+  },
   "check": {
    "emoji": "",
    "en": "check",
    "note": "to examine quickly"
+  },
+  "cheer": {
+   "ar": "هتف",
+   "emoji": "",
+   "en": "cheer",
+   "note": ""
+  },
+  "chew": {
+   "ar": "يمضغ",
+   "emoji": "",
+   "en": "chew",
+   "note": ""
+  },
+  "choke": {
+   "ar": "اختنق",
+   "emoji": "",
+   "en": "choke",
+   "note": ""
+  },
+  "claim": {
+   "ar": "يدعي",
+   "emoji": "",
+   "en": "claim",
+   "note": ""
+  },
+  "clap": {
+   "ar": "",
+   "emoji": "",
+   "en": "clap",
+   "note": ""
   },
   "clean": {
    "emoji": "",
@@ -34206,10 +38835,22 @@
    "en": "clean the room",
    "note": ""
   },
+  "cling": {
+   "ar": "تشبث",
+   "emoji": "",
+   "en": "cling",
+   "note": ""
+  },
   "close": {
    "ar": "يغلق",
    "emoji": "",
    "en": "close",
+   "note": ""
+  },
+  "coax": {
+   "ar": "استمال",
+   "emoji": "",
+   "en": "coax",
    "note": ""
   },
   "collaborate": {
@@ -34217,10 +38858,106 @@
    "en": "collaborate",
    "note": "work jointly on a project"
   },
+  "collapse": {
+   "ar": "ينهار",
+   "emoji": "",
+   "en": "collapse",
+   "note": ""
+  },
+  "collect": {
+   "ar": "جمع",
+   "emoji": "",
+   "en": "collect",
+   "note": ""
+  },
+  "combine": {
+   "ar": "يدمج",
+   "emoji": "",
+   "en": "combine",
+   "note": ""
+  },
   "come_home": {
    "ar": "يعود إلى المنزل",
    "emoji": "",
    "en": "come home",
+   "note": ""
+  },
+  "command": {
+   "ar": "أمر",
+   "emoji": "",
+   "en": "command",
+   "note": ""
+  },
+  "compete": {
+   "ar": "ينافس",
+   "emoji": "",
+   "en": "compete",
+   "note": ""
+  },
+  "complain": {
+   "ar": "يشتكي",
+   "emoji": "",
+   "en": "complain",
+   "note": ""
+  },
+  "complete": {
+   "ar": "أكمل",
+   "emoji": "",
+   "en": "complete",
+   "note": ""
+  },
+  "confess": {
+   "ar": "يعترف",
+   "emoji": "",
+   "en": "confess",
+   "note": ""
+  },
+  "confirm": {
+   "ar": "يؤكد",
+   "emoji": "",
+   "en": "confirm",
+   "note": ""
+  },
+  "confuse": {
+   "ar": "يربك",
+   "emoji": "",
+   "en": "confuse",
+   "note": ""
+  },
+  "connect": {
+   "ar": "يوصل",
+   "emoji": "",
+   "en": "connect",
+   "note": ""
+  },
+  "conquer": {
+   "ar": "فتح",
+   "emoji": "",
+   "en": "conquer",
+   "note": ""
+  },
+  "consume": {
+   "ar": "يستهلك",
+   "emoji": "",
+   "en": "consume",
+   "note": ""
+  },
+  "contain": {
+   "ar": "يحتوي",
+   "emoji": "",
+   "en": "contain",
+   "note": ""
+  },
+  "control": {
+   "ar": "تحكم",
+   "emoji": "",
+   "en": "control",
+   "note": ""
+  },
+  "convince": {
+   "ar": "يقنع",
+   "emoji": "",
+   "en": "convince",
    "note": ""
   },
   "cook_meal": {
@@ -34229,10 +38966,46 @@
    "en": "cook meal",
    "note": ""
   },
+  "cooperate": {
+   "ar": "يتعاون",
+   "emoji": "",
+   "en": "cooperate",
+   "note": ""
+  },
   "count": {
    "ar": "يعد",
    "emoji": "",
    "en": "count",
+   "note": ""
+  },
+  "cover": {
+   "ar": "غطى",
+   "emoji": "",
+   "en": "cover",
+   "note": ""
+  },
+  "crash": {
+   "ar": "تحطم",
+   "emoji": "",
+   "en": "crash",
+   "note": ""
+  },
+  "create": {
+   "ar": "أبدع",
+   "emoji": "",
+   "en": "create",
+   "note": ""
+  },
+  "criticize": {
+   "ar": "انتقد",
+   "emoji": "",
+   "en": "criticize",
+   "note": ""
+  },
+  "crush": {
+   "ar": "يسحق",
+   "emoji": "",
+   "en": "crush",
    "note": ""
   },
   "cry": {
@@ -34241,16 +39014,172 @@
    "en": "cry",
    "note": ""
   },
+  "curl": {
+   "ar": "جعّد",
+   "emoji": "",
+   "en": "curl",
+   "note": ""
+  },
   "cut": {
    "ar": "يقطع",
    "emoji": "",
    "en": "cut",
    "note": ""
   },
+  "dare": {
+   "ar": "تجرأ",
+   "emoji": "",
+   "en": "dare",
+   "note": ""
+  },
+  "dazzle": {
+   "ar": "أبهر",
+   "emoji": "",
+   "en": "dazzle",
+   "note": ""
+  },
+  "decay": {
+   "ar": "يتعفن",
+   "emoji": "",
+   "en": "decay",
+   "note": ""
+  },
+  "deceive": {
+   "ar": "خدع",
+   "emoji": "",
+   "en": "deceive",
+   "note": ""
+  },
+  "declare": {
+   "ar": "",
+   "emoji": "",
+   "en": "declare",
+   "note": ""
+  },
+  "decorate": {
+   "ar": "يزين",
+   "emoji": "",
+   "en": "decorate",
+   "note": ""
+  },
+  "defend": {
+   "ar": "دافع",
+   "emoji": "",
+   "en": "defend",
+   "note": ""
+  },
+  "deliver": {
+   "ar": "",
+   "emoji": "",
+   "en": "deliver",
+   "note": ""
+  },
+  "demand": {
+   "ar": "يطالب",
+   "emoji": "",
+   "en": "demand",
+   "note": ""
+  },
+  "deny": {
+   "ar": "أنكر",
+   "emoji": "",
+   "en": "deny",
+   "note": ""
+  },
+  "depend": {
+   "ar": "",
+   "emoji": "",
+   "en": "depend",
+   "note": ""
+  },
+  "describe": {
+   "ar": "يصف",
+   "emoji": "",
+   "en": "describe",
+   "note": ""
+  },
+  "deserve": {
+   "ar": "يستحق",
+   "emoji": "",
+   "en": "deserve",
+   "note": ""
+  },
+  "destroy": {
+   "ar": "يدمر",
+   "emoji": "",
+   "en": "destroy",
+   "note": ""
+  },
+  "detect": {
+   "ar": "يكتشف",
+   "emoji": "",
+   "en": "detect",
+   "note": ""
+  },
+  "develop": {
+   "ar": "يطور",
+   "emoji": "",
+   "en": "develop",
+   "note": ""
+  },
+  "devote": {
+   "ar": "كرّس",
+   "emoji": "",
+   "en": "devote",
+   "note": ""
+  },
   "die": {
    "ar": "يموت",
    "emoji": "",
    "en": "die",
+   "note": ""
+  },
+  "digest": {
+   "ar": "هضم",
+   "emoji": "",
+   "en": "digest",
+   "note": ""
+  },
+  "dip": {
+   "ar": "غمس",
+   "emoji": "",
+   "en": "dip",
+   "note": ""
+  },
+  "disappear": {
+   "ar": "يختفي",
+   "emoji": "",
+   "en": "disappear",
+   "note": ""
+  },
+  "discuss": {
+   "ar": "ناقش",
+   "emoji": "",
+   "en": "discuss",
+   "note": ""
+  },
+  "dismiss": {
+   "ar": "يصرف",
+   "emoji": "",
+   "en": "dismiss",
+   "note": ""
+  },
+  "distribute": {
+   "ar": "يوزّع",
+   "emoji": "",
+   "en": "distribute",
+   "note": ""
+  },
+  "disturb": {
+   "ar": "",
+   "emoji": "",
+   "en": "disturb",
+   "note": ""
+  },
+  "divide": {
+   "ar": "يقسم",
+   "emoji": "",
+   "en": "divide",
    "note": ""
   },
   "do_homework": {
@@ -34265,10 +39194,34 @@
    "en": "do laundry",
    "note": ""
   },
+  "dodge": {
+   "ar": "يتفادى",
+   "emoji": "",
+   "en": "dodge",
+   "note": ""
+  },
+  "donate": {
+   "ar": "يتبرع",
+   "emoji": "",
+   "en": "donate",
+   "note": ""
+  },
+  "drag": {
+   "ar": "يسحب",
+   "emoji": "",
+   "en": "drag",
+   "note": ""
+  },
   "draw": {
    "ar": "يرسم",
    "emoji": "",
    "en": "draw",
+   "note": ""
+  },
+  "drift": {
+   "ar": "ينجرف",
+   "emoji": "",
+   "en": "drift",
    "note": ""
   },
   "drink": {
@@ -34277,10 +39230,40 @@
    "en": "drink",
    "note": ""
   },
+  "drown": {
+   "ar": "غرق",
+   "emoji": "",
+   "en": "drown",
+   "note": ""
+  },
+  "dwell": {
+   "ar": "سكن",
+   "emoji": "",
+   "en": "dwell",
+   "note": ""
+  },
+  "earn": {
+   "ar": "يكسب",
+   "emoji": "",
+   "en": "earn",
+   "note": ""
+  },
   "eat": {
    "ar": "يأكل",
    "emoji": "",
    "en": "eat",
+   "note": ""
+  },
+  "educate": {
+   "ar": "يعلّم",
+   "emoji": "",
+   "en": "educate",
+   "note": ""
+  },
+  "elect": {
+   "ar": "ينتخب",
+   "emoji": "",
+   "en": "elect",
    "note": ""
   },
   "email": {
@@ -34288,10 +39271,148 @@
    "en": "email",
    "note": "to send a message electronically"
   },
+  "embarrass": {
+   "ar": "أحرج",
+   "emoji": "",
+   "en": "embarrass",
+   "note": ""
+  },
+  "embrace": {
+   "ar": "يعانق",
+   "emoji": "",
+   "en": "embrace",
+   "note": ""
+  },
+  "emerge": {
+   "ar": "يظهر",
+   "emoji": "",
+   "en": "emerge",
+   "note": ""
+  },
+  "employ": {
+   "ar": "وظّف",
+   "emoji": "",
+   "en": "employ",
+   "note": ""
+  },
+  "enable": {
+   "ar": "يمكّن",
+   "emoji": "",
+   "en": "enable",
+   "note": ""
+  },
+  "encourage": {
+   "ar": "يشجع",
+   "emoji": "",
+   "en": "encourage",
+   "note": ""
+  },
+  "endure": {
+   "ar": "يتحمل",
+   "emoji": "",
+   "en": "endure",
+   "note": ""
+  },
+  "engage": {
+   "ar": "يشرك",
+   "emoji": "",
+   "en": "engage",
+   "note": ""
+  },
+  "enjoy": {
+   "ar": "يستمتع",
+   "emoji": "",
+   "en": "enjoy",
+   "note": ""
+  },
+  "ensure": {
+   "ar": "يضمن",
+   "emoji": "",
+   "en": "ensure",
+   "note": ""
+  },
+  "erase": {
+   "ar": "مسح",
+   "emoji": "",
+   "en": "erase",
+   "note": ""
+  },
+  "estimate": {
+   "ar": "يقدر",
+   "emoji": "",
+   "en": "estimate",
+   "note": ""
+  },
+  "examine": {
+   "ar": "يفحص",
+   "emoji": "",
+   "en": "examine",
+   "note": ""
+  },
+  "exceed": {
+   "ar": "تجاوز",
+   "emoji": "",
+   "en": "exceed",
+   "note": ""
+  },
+  "exhaust": {
+   "ar": "يُنهك",
+   "emoji": "",
+   "en": "exhaust",
+   "note": ""
+  },
+  "exist": {
+   "ar": "يوجد",
+   "emoji": "",
+   "en": "exist",
+   "note": ""
+  },
+  "expand": {
+   "ar": "يتوسع",
+   "emoji": "",
+   "en": "expand",
+   "note": ""
+  },
   "explain": {
    "emoji": "",
    "en": "explain",
    "note": "to make clear"
+  },
+  "explode": {
+   "ar": "ينفجر",
+   "emoji": "",
+   "en": "explode",
+   "note": ""
+  },
+  "explore": {
+   "ar": "يستكشف",
+   "emoji": "",
+   "en": "explore",
+   "note": ""
+  },
+  "expose": {
+   "ar": "كشف",
+   "emoji": "",
+   "en": "expose",
+   "note": ""
+  },
+  "express": {
+   "ar": "يعبر",
+   "emoji": "",
+   "en": "express",
+   "note": ""
+  },
+  "extend": {
+   "ar": "يمد",
+   "emoji": "",
+   "en": "extend",
+   "note": ""
+  },
+  "fade": {
+   "ar": "يتلاشى",
+   "emoji": "",
+   "en": "fade",
+   "note": ""
   },
   "fall_asleep": {
    "ar": "يغفو",
@@ -34303,6 +39424,18 @@
    "ar": "يصوم",
    "emoji": "",
    "en": "fast",
+   "note": ""
+  },
+  "fasten": {
+   "ar": "يشدّ",
+   "emoji": "",
+   "en": "fasten",
+   "note": ""
+  },
+  "fetch": {
+   "ar": "يجلب",
+   "emoji": "",
+   "en": "fetch",
    "note": ""
   },
   "find": {
@@ -34322,15 +39455,81 @@
    "en": "fix",
    "note": ""
   },
+  "flatter": {
+   "ar": "تملق",
+   "emoji": "",
+   "en": "flatter",
+   "note": ""
+  },
+  "flee": {
+   "ar": "يهرب",
+   "emoji": "",
+   "en": "flee",
+   "note": ""
+  },
+  "flourish": {
+   "ar": "ازدهر",
+   "emoji": "",
+   "en": "flourish",
+   "note": ""
+  },
+  "forbid": {
+   "ar": "يحظر",
+   "emoji": "",
+   "en": "forbid",
+   "note": ""
+  },
   "forget": {
    "emoji": "",
    "en": "forget",
    "note": "to lose memory of"
   },
+  "frighten": {
+   "ar": "يخيف",
+   "emoji": "",
+   "en": "frighten",
+   "note": ""
+  },
+  "gather": {
+   "ar": "يجمع",
+   "emoji": "",
+   "en": "gather",
+   "note": ""
+  },
+  "gaze": {
+   "ar": "حدق",
+   "emoji": "",
+   "en": "gaze",
+   "note": ""
+  },
+  "generate": {
+   "ar": "",
+   "emoji": "",
+   "en": "generate",
+   "note": ""
+  },
   "give": {
    "ar": "يعطي",
    "emoji": "",
    "en": "give",
+   "note": ""
+  },
+  "glance": {
+   "ar": "يلقي نظرة",
+   "emoji": "",
+   "en": "glance",
+   "note": ""
+  },
+  "glare": {
+   "ar": "رمق بغضب",
+   "emoji": "",
+   "en": "glare",
+   "note": ""
+  },
+  "glow": {
+   "ar": "توهج",
+   "emoji": "",
+   "en": "glow",
    "note": ""
   },
   "go_shopping": {
@@ -34357,10 +39556,40 @@
    "en": "go to work",
    "note": ""
   },
+  "grab": {
+   "ar": "يمسك",
+   "emoji": "",
+   "en": "grab",
+   "note": ""
+  },
   "grow_up": {
    "ar": "يكبر",
    "emoji": "",
    "en": "grow up",
+   "note": ""
+  },
+  "gulp": {
+   "ar": "جرع",
+   "emoji": "",
+   "en": "gulp",
+   "note": ""
+  },
+  "hang": {
+   "ar": "علّق",
+   "emoji": "",
+   "en": "hang",
+   "note": ""
+  },
+  "hatch": {
+   "ar": "فقس",
+   "emoji": "",
+   "en": "hatch",
+   "note": ""
+  },
+  "haunt": {
+   "ar": "طارد",
+   "emoji": "",
+   "en": "haunt",
    "note": ""
   },
   "have_breakfast": {
@@ -34369,15 +39598,195 @@
    "en": "have breakfast",
    "note": ""
   },
+  "heal": {
+   "ar": "شفي",
+   "emoji": "",
+   "en": "heal",
+   "note": ""
+  },
   "help": {
    "emoji": "",
    "en": "help",
    "note": "to assist someone"
   },
+  "hesitate": {
+   "ar": "يتردد",
+   "emoji": "",
+   "en": "hesitate",
+   "note": ""
+  },
+  "hire": {
+   "ar": "استأجر",
+   "emoji": "",
+   "en": "hire",
+   "note": ""
+  },
+  "hold": {
+   "ar": "أمسك",
+   "emoji": "",
+   "en": "hold",
+   "note": ""
+  },
+  "hug": {
+   "ar": "",
+   "emoji": "",
+   "en": "hug",
+   "note": ""
+  },
+  "hunt": {
+   "ar": "يصطاد",
+   "emoji": "",
+   "en": "hunt",
+   "note": ""
+  },
+  "hurt": {
+   "ar": "آذى",
+   "emoji": "",
+   "en": "hurt",
+   "note": ""
+  },
+  "identify": {
+   "ar": "يحدد",
+   "emoji": "",
+   "en": "identify",
+   "note": ""
+  },
+  "ignore": {
+   "ar": "يتجاهل",
+   "emoji": "",
+   "en": "ignore",
+   "note": ""
+  },
+  "illustrate": {
+   "ar": "وضّح",
+   "emoji": "",
+   "en": "illustrate",
+   "note": ""
+  },
+  "imitate": {
+   "ar": "قلد",
+   "emoji": "",
+   "en": "imitate",
+   "note": ""
+  },
+  "impress": {
+   "ar": "يبهر",
+   "emoji": "",
+   "en": "impress",
+   "note": ""
+  },
+  "include": {
+   "ar": "يتضمن",
+   "emoji": "",
+   "en": "include",
+   "note": ""
+  },
+  "indicate": {
+   "ar": "يشير",
+   "emoji": "",
+   "en": "indicate",
+   "note": ""
+  },
+  "inform": {
+   "ar": "",
+   "emoji": "",
+   "en": "inform",
+   "note": ""
+  },
+  "inherit": {
+   "ar": "ورث",
+   "emoji": "",
+   "en": "inherit",
+   "note": ""
+  },
+  "injure": {
+   "ar": "جرح",
+   "emoji": "",
+   "en": "injure",
+   "note": ""
+  },
+  "insist": {
+   "ar": "أصر",
+   "emoji": "",
+   "en": "insist",
+   "note": ""
+  },
+  "inspect": {
+   "ar": "",
+   "emoji": "",
+   "en": "inspect",
+   "note": ""
+  },
+  "inspire": {
+   "ar": "يلهم",
+   "emoji": "",
+   "en": "inspire",
+   "note": ""
+  },
+  "install": {
+   "ar": "يثبت",
+   "emoji": "",
+   "en": "install",
+   "note": ""
+  },
+  "insult": {
+   "ar": "أهان",
+   "emoji": "",
+   "en": "insult",
+   "note": ""
+  },
+  "intend": {
+   "ar": "نوى",
+   "emoji": "",
+   "en": "intend",
+   "note": ""
+  },
+  "interrupt": {
+   "ar": "يقاطع",
+   "emoji": "",
+   "en": "interrupt",
+   "note": ""
+  },
+  "invent": {
+   "ar": "يخترع",
+   "emoji": "",
+   "en": "invent",
+   "note": ""
+  },
   "invite": {
    "ar": "يدعو",
    "emoji": "",
    "en": "invite",
+   "note": ""
+  },
+  "involve": {
+   "ar": "يشمل",
+   "emoji": "",
+   "en": "involve",
+   "note": ""
+  },
+  "irritate": {
+   "ar": "استفز",
+   "emoji": "",
+   "en": "irritate",
+   "note": ""
+  },
+  "join": {
+   "ar": "انضم",
+   "emoji": "",
+   "en": "join",
+   "note": ""
+  },
+  "juggle": {
+   "ar": "لعب بالكرات",
+   "emoji": "",
+   "en": "juggle",
+   "note": ""
+  },
+  "justify": {
+   "ar": "يبرر",
+   "emoji": "",
+   "en": "justify",
    "note": ""
   },
   "keep": {
@@ -34386,10 +39795,46 @@
    "en": "keep",
    "note": ""
   },
+  "knit": {
+   "ar": "يحيك",
+   "emoji": "",
+   "en": "knit",
+   "note": ""
+  },
+  "lack": {
+   "ar": "افتقر",
+   "emoji": "",
+   "en": "lack",
+   "note": ""
+  },
+  "launch": {
+   "ar": "يطلق",
+   "emoji": "",
+   "en": "launch",
+   "note": ""
+  },
+  "lean": {
+   "ar": "يتكئ",
+   "emoji": "",
+   "en": "lean",
+   "note": ""
+  },
   "learn": {
    "emoji": "",
    "en": "learn",
    "note": "to gain knowledge"
+  },
+  "lick": {
+   "ar": "يلعق",
+   "emoji": "",
+   "en": "lick",
+   "note": ""
+  },
+  "lighten": {
+   "ar": "خفف",
+   "emoji": "",
+   "en": "lighten",
+   "note": ""
   },
   "listen": {
    "emoji": "",
@@ -34400,6 +39845,12 @@
    "ar": "يعيش",
    "emoji": "",
    "en": "live",
+   "note": ""
+  },
+  "locate": {
+   "ar": "يحدد موقع",
+   "emoji": "",
+   "en": "locate",
    "note": ""
   },
   "lose": {
@@ -34414,6 +39865,12 @@
    "en": "love",
    "note": ""
   },
+  "maintain": {
+   "ar": "يصون",
+   "emoji": "",
+   "en": "maintain",
+   "note": ""
+  },
   "make": {
    "ar": "يصنع",
    "emoji": "",
@@ -34426,10 +39883,160 @@
    "en": "make the bed",
    "note": ""
   },
+  "manage": {
+   "ar": "يدير",
+   "emoji": "",
+   "en": "manage",
+   "note": ""
+  },
+  "mark": {
+   "ar": "علّم",
+   "emoji": "",
+   "en": "mark",
+   "note": ""
+  },
+  "marry": {
+   "ar": "تزوج",
+   "emoji": "",
+   "en": "marry",
+   "note": ""
+  },
   "meet": {
    "ar": "يقابل",
    "emoji": "",
    "en": "meet",
+   "note": ""
+  },
+  "mend": {
+   "ar": "يرقّع",
+   "emoji": "",
+   "en": "mend",
+   "note": ""
+  },
+  "mention": {
+   "ar": "يذكر",
+   "emoji": "",
+   "en": "mention",
+   "note": ""
+  },
+  "merge": {
+   "ar": "اندمج",
+   "emoji": "",
+   "en": "merge",
+   "note": ""
+  },
+  "mingle": {
+   "ar": "اختلط",
+   "emoji": "",
+   "en": "mingle",
+   "note": ""
+  },
+  "mislead": {
+   "ar": "ضلل",
+   "emoji": "",
+   "en": "mislead",
+   "note": ""
+  },
+  "miss": {
+   "ar": "اشتاق",
+   "emoji": "",
+   "en": "miss",
+   "note": ""
+  },
+  "mock": {
+   "ar": "سخر",
+   "emoji": "",
+   "en": "mock",
+   "note": ""
+  },
+  "modify": {
+   "ar": "يعدل",
+   "emoji": "",
+   "en": "modify",
+   "note": ""
+  },
+  "motivate": {
+   "ar": "يحفز",
+   "emoji": "",
+   "en": "motivate",
+   "note": ""
+  },
+  "mourn": {
+   "ar": "حزن على",
+   "emoji": "",
+   "en": "mourn",
+   "note": ""
+  },
+  "mumble": {
+   "ar": "يتمتم",
+   "emoji": "",
+   "en": "mumble",
+   "note": ""
+  },
+  "murmur": {
+   "ar": "همس",
+   "emoji": "",
+   "en": "murmur",
+   "note": ""
+  },
+  "navigate": {
+   "ar": "يتنقل",
+   "emoji": "",
+   "en": "navigate",
+   "note": ""
+  },
+  "neglect": {
+   "ar": "يهمل",
+   "emoji": "",
+   "en": "neglect",
+   "note": ""
+  },
+  "nod": {
+   "ar": "يومئ",
+   "emoji": "",
+   "en": "nod",
+   "note": ""
+  },
+  "obey": {
+   "ar": "يطيع",
+   "emoji": "",
+   "en": "obey",
+   "note": ""
+  },
+  "observe": {
+   "ar": "يلاحظ",
+   "emoji": "",
+   "en": "observe",
+   "note": ""
+  },
+  "obtain": {
+   "ar": "يحصل",
+   "emoji": "",
+   "en": "obtain",
+   "note": ""
+  },
+  "occupy": {
+   "ar": "احتل",
+   "emoji": "",
+   "en": "occupy",
+   "note": ""
+  },
+  "occur": {
+   "ar": "يحدث",
+   "emoji": "",
+   "en": "occur",
+   "note": ""
+  },
+  "offend": {
+   "ar": "أساء",
+   "emoji": "",
+   "en": "offend",
+   "note": ""
+  },
+  "omit": {
+   "ar": "حذف",
+   "emoji": "",
+   "en": "omit",
    "note": ""
   },
   "open": {
@@ -34438,10 +40045,52 @@
    "en": "open",
    "note": ""
   },
+  "operate": {
+   "ar": "يشغل",
+   "emoji": "",
+   "en": "operate",
+   "note": ""
+  },
+  "oppose": {
+   "ar": "يعارض",
+   "emoji": "",
+   "en": "oppose",
+   "note": ""
+  },
   "organize": {
    "emoji": "",
    "en": "organize",
    "note": "to arrange things"
+  },
+  "overcome": {
+   "ar": "يتغلب",
+   "emoji": "",
+   "en": "overcome",
+   "note": ""
+  },
+  "pack": {
+   "ar": "حزم",
+   "emoji": "",
+   "en": "pack",
+   "note": ""
+  },
+  "participate": {
+   "ar": "يشارك",
+   "emoji": "",
+   "en": "participate",
+   "note": ""
+  },
+  "pat": {
+   "ar": "ربّت",
+   "emoji": "",
+   "en": "pat",
+   "note": ""
+  },
+  "pause": {
+   "ar": "وقفة",
+   "emoji": "",
+   "en": "pause",
+   "note": ""
   },
   "pay_for": {
    "ar": "يدفع ثمن",
@@ -34449,10 +40098,70 @@
    "en": "pay for",
    "note": ""
   },
+  "peek": {
+   "ar": "اختلس النظر",
+   "emoji": "",
+   "en": "peek",
+   "note": ""
+  },
+  "perform": {
+   "ar": "أدى",
+   "emoji": "",
+   "en": "perform",
+   "note": ""
+  },
+  "permit": {
+   "ar": "سمح",
+   "emoji": "",
+   "en": "permit",
+   "note": ""
+  },
+  "persuade": {
+   "ar": "",
+   "emoji": "",
+   "en": "persuade",
+   "note": ""
+  },
+  "pick": {
+   "ar": "التقط",
+   "emoji": "",
+   "en": "pick",
+   "note": ""
+  },
+  "pierce": {
+   "ar": "يثقب",
+   "emoji": "",
+   "en": "pierce",
+   "note": ""
+  },
+  "pinch": {
+   "ar": "يقرص",
+   "emoji": "",
+   "en": "pinch",
+   "note": ""
+  },
   "plan": {
    "emoji": "",
    "en": "plan",
    "note": "to decide future steps"
+  },
+  "pluck": {
+   "ar": "نتف",
+   "emoji": "",
+   "en": "pluck",
+   "note": ""
+  },
+  "polish": {
+   "ar": "يلمّع",
+   "emoji": "",
+   "en": "polish",
+   "note": ""
+  },
+  "ponder": {
+   "ar": "تأمل",
+   "emoji": "",
+   "en": "ponder",
+   "note": ""
   },
   "practice": {
    "emoji": "",
@@ -34463,6 +40172,90 @@
    "emoji": "",
    "en": "prepare",
    "note": "to get ready"
+  },
+  "press": {
+   "ar": "ضغط",
+   "emoji": "",
+   "en": "press",
+   "note": ""
+  },
+  "pretend": {
+   "ar": "يتظاهر",
+   "emoji": "",
+   "en": "pretend",
+   "note": ""
+  },
+  "prevent": {
+   "ar": "يمنع",
+   "emoji": "",
+   "en": "prevent",
+   "note": ""
+  },
+  "promote": {
+   "ar": "يروج",
+   "emoji": "",
+   "en": "promote",
+   "note": ""
+  },
+  "pronounce": {
+   "ar": "نطق",
+   "emoji": "",
+   "en": "pronounce",
+   "note": ""
+  },
+  "propose": {
+   "ar": "",
+   "emoji": "",
+   "en": "propose",
+   "note": ""
+  },
+  "prove": {
+   "ar": "",
+   "emoji": "",
+   "en": "prove",
+   "note": ""
+  },
+  "provide": {
+   "ar": "وفّر",
+   "emoji": "",
+   "en": "provide",
+   "note": ""
+  },
+  "punish": {
+   "ar": "يعاقب",
+   "emoji": "",
+   "en": "punish",
+   "note": ""
+  },
+  "pursue": {
+   "ar": "يلاحق",
+   "emoji": "",
+   "en": "pursue",
+   "note": ""
+  },
+  "quarrel": {
+   "ar": "تشاجر",
+   "emoji": "",
+   "en": "quarrel",
+   "note": ""
+  },
+  "quit": {
+   "ar": "ترك",
+   "emoji": "",
+   "en": "quit",
+   "note": ""
+  },
+  "reach": {
+   "ar": "يصل إلى",
+   "emoji": "",
+   "en": "reach",
+   "note": ""
+  },
+  "react": {
+   "ar": "يتفاعل",
+   "emoji": "",
+   "en": "react",
+   "note": ""
   },
   "read": {
    "emoji": "",
@@ -34475,20 +40268,134 @@
    "en": "read a book",
    "note": ""
   },
+  "reap": {
+   "ar": "حصد",
+   "emoji": "",
+   "en": "reap",
+   "note": ""
+  },
+  "rebuild": {
+   "ar": "أعاد البناء",
+   "emoji": "",
+   "en": "rebuild",
+   "note": ""
+  },
   "receive": {
    "emoji": "",
    "en": "receive",
    "note": "to get something"
+  },
+  "recognize": {
+   "ar": "يتعرف",
+   "emoji": "",
+   "en": "recognize",
+   "note": ""
+  },
+  "recover": {
+   "ar": "يتعافى",
+   "emoji": "",
+   "en": "recover",
+   "note": ""
+  },
+  "reduce": {
+   "ar": "يقلل",
+   "emoji": "",
+   "en": "reduce",
+   "note": ""
+  },
+  "reject": {
+   "ar": "يرفض",
+   "emoji": "",
+   "en": "reject",
+   "note": ""
+  },
+  "rejoice": {
+   "ar": "يبتهج",
+   "emoji": "",
+   "en": "rejoice",
+   "note": ""
+  },
+  "relax": {
+   "ar": "يسترخي",
+   "emoji": "",
+   "en": "relax",
+   "note": ""
+  },
+  "release": {
+   "ar": "يطلق سراح",
+   "emoji": "",
+   "en": "release",
+   "note": ""
+  },
+  "rely": {
+   "ar": "يعتمد",
+   "emoji": "",
+   "en": "rely",
+   "note": ""
+  },
+  "remain": {
+   "ar": "يبقى",
+   "emoji": "",
+   "en": "remain",
+   "note": ""
   },
   "remember": {
    "emoji": "",
    "en": "remember",
    "note": "to keep in mind"
   },
+  "remove": {
+   "ar": "يزيل",
+   "emoji": "",
+   "en": "remove",
+   "note": ""
+  },
+  "rent": {
+   "ar": "أجّر",
+   "emoji": "",
+   "en": "rent",
+   "note": ""
+  },
   "repeat": {
    "emoji": "",
    "en": "repeat",
    "note": "to do again"
+  },
+  "replace": {
+   "ar": "يستبدل",
+   "emoji": "",
+   "en": "replace",
+   "note": ""
+  },
+  "represent": {
+   "ar": "يمثل",
+   "emoji": "",
+   "en": "represent",
+   "note": ""
+  },
+  "request": {
+   "ar": "يطلب",
+   "emoji": "",
+   "en": "request",
+   "note": ""
+  },
+  "require": {
+   "ar": "يتطلب",
+   "emoji": "",
+   "en": "require",
+   "note": ""
+  },
+  "resemble": {
+   "ar": "شابه",
+   "emoji": "",
+   "en": "resemble",
+   "note": ""
+  },
+  "resist": {
+   "ar": "يقاوم",
+   "emoji": "",
+   "en": "resist",
+   "note": ""
   },
   "rest": {
    "ar": "يستريح",
@@ -34496,10 +40403,76 @@
    "en": "rest",
    "note": ""
   },
+  "restore": {
+   "ar": "يستعيد",
+   "emoji": "",
+   "en": "restore",
+   "note": ""
+  },
+  "retire": {
+   "ar": "تقاعد",
+   "emoji": "",
+   "en": "retire",
+   "note": ""
+  },
+  "reveal": {
+   "ar": "يكشف",
+   "emoji": "",
+   "en": "reveal",
+   "note": ""
+  },
   "review": {
    "emoji": "",
    "en": "review",
    "note": "to look over again"
+  },
+  "rinse": {
+   "ar": "يشطف",
+   "emoji": "",
+   "en": "rinse",
+   "note": ""
+  },
+  "ripen": {
+   "ar": "نضج",
+   "emoji": "",
+   "en": "ripen",
+   "note": ""
+  },
+  "roar": {
+   "ar": "يزأر",
+   "emoji": "",
+   "en": "roar",
+   "note": ""
+  },
+  "rot": {
+   "ar": "تعفن",
+   "emoji": "",
+   "en": "rot",
+   "note": ""
+  },
+  "rotate": {
+   "ar": "يدور",
+   "emoji": "",
+   "en": "rotate",
+   "note": ""
+  },
+  "rub": {
+   "ar": "يفرك",
+   "emoji": "",
+   "en": "rub",
+   "note": ""
+  },
+  "rush": {
+   "ar": "يندفع",
+   "emoji": "",
+   "en": "rush",
+   "note": ""
+  },
+  "satisfy": {
+   "ar": "أرضى",
+   "emoji": "",
+   "en": "satisfy",
+   "note": ""
   },
   "say": {
    "ar": "يقول",
@@ -34507,10 +40480,82 @@
    "en": "say",
    "note": ""
   },
+  "scare": {
+   "ar": "أخاف",
+   "emoji": "",
+   "en": "scare",
+   "note": ""
+  },
+  "scatter": {
+   "ar": "يبعثر",
+   "emoji": "",
+   "en": "scatter",
+   "note": ""
+  },
+  "scold": {
+   "ar": "وبخ",
+   "emoji": "",
+   "en": "scold",
+   "note": ""
+  },
+  "scratch": {
+   "ar": "يخدش",
+   "emoji": "",
+   "en": "scratch",
+   "note": ""
+  },
+  "scream": {
+   "ar": "صرخ",
+   "emoji": "",
+   "en": "scream",
+   "note": ""
+  },
+  "scrub": {
+   "ar": "فرك",
+   "emoji": "",
+   "en": "scrub",
+   "note": ""
+  },
+  "seize": {
+   "ar": "أمسك بقوة",
+   "emoji": "",
+   "en": "seize",
+   "note": ""
+  },
+  "select": {
+   "ar": "يختار",
+   "emoji": "",
+   "en": "select",
+   "note": ""
+  },
   "send": {
    "emoji": "",
    "en": "send",
    "note": "to dispatch something"
+  },
+  "separate": {
+   "ar": "يفصل",
+   "emoji": "",
+   "en": "separate",
+   "note": ""
+  },
+  "settle": {
+   "ar": "استقر",
+   "emoji": "",
+   "en": "settle",
+   "note": ""
+  },
+  "shave": {
+   "ar": "حلق",
+   "emoji": "",
+   "en": "shave",
+   "note": ""
+  },
+  "shiver": {
+   "ar": "يرتجف",
+   "emoji": "",
+   "en": "shiver",
+   "note": ""
   },
   "shout": {
    "ar": "يصرخ",
@@ -34524,10 +40569,40 @@
    "en": "show",
    "note": ""
   },
+  "shrink": {
+   "ar": "يتقلص",
+   "emoji": "",
+   "en": "shrink",
+   "note": ""
+  },
+  "shut": {
+   "ar": "أغلق",
+   "emoji": "",
+   "en": "shut",
+   "note": ""
+  },
+  "sigh": {
+   "ar": "يتنهد",
+   "emoji": "",
+   "en": "sigh",
+   "note": ""
+  },
   "sit": {
    "ar": "يجلس",
    "emoji": "",
    "en": "sit",
+   "note": ""
+  },
+  "sketch": {
+   "ar": "رسم تخطيطي",
+   "emoji": "",
+   "en": "sketch",
+   "note": ""
+  },
+  "slap": {
+   "ar": "صفع",
+   "emoji": "",
+   "en": "slap",
    "note": ""
   },
   "sleep": {
@@ -34536,10 +40611,40 @@
    "en": "sleep",
    "note": ""
   },
+  "smash": {
+   "ar": "حطم",
+   "emoji": "",
+   "en": "smash",
+   "note": ""
+  },
   "smile": {
    "ar": "يبتسم",
    "emoji": "",
    "en": "smile",
+   "note": ""
+  },
+  "snatch": {
+   "ar": "اختطف",
+   "emoji": "",
+   "en": "snatch",
+   "note": ""
+  },
+  "soothe": {
+   "ar": "هدّأ",
+   "emoji": "",
+   "en": "soothe",
+   "note": ""
+  },
+  "sort": {
+   "ar": "صنف",
+   "emoji": "",
+   "en": "sort",
+   "note": ""
+  },
+  "sparkle": {
+   "ar": "لمع",
+   "emoji": "",
+   "en": "sparkle",
    "note": ""
   },
   "speak": {
@@ -34547,10 +40652,52 @@
    "en": "speak",
    "note": "to say words aloud"
   },
+  "spill": {
+   "ar": "يسكب",
+   "emoji": "",
+   "en": "spill",
+   "note": ""
+  },
+  "splash": {
+   "ar": "رش",
+   "emoji": "",
+   "en": "splash",
+   "note": ""
+  },
+  "split": {
+   "ar": "يشق",
+   "emoji": "",
+   "en": "split",
+   "note": ""
+  },
+  "spoil": {
+   "ar": "أفسد",
+   "emoji": "",
+   "en": "spoil",
+   "note": ""
+  },
+  "spray": {
+   "ar": "رذاذ",
+   "emoji": "",
+   "en": "spray",
+   "note": ""
+  },
+  "squint": {
+   "ar": "حدق بعينين ضيقتين",
+   "emoji": "",
+   "en": "squint",
+   "note": ""
+  },
   "stand": {
    "ar": "يقف",
    "emoji": "",
    "en": "stand",
+   "note": ""
+  },
+  "stare": {
+   "ar": "يحدّق",
+   "emoji": "",
+   "en": "stare",
    "note": ""
   },
   "start": {
@@ -34558,20 +40705,110 @@
    "en": "start",
    "note": "to begin something"
   },
+  "steal": {
+   "ar": "يسرق",
+   "emoji": "",
+   "en": "steal",
+   "note": ""
+  },
+  "steer": {
+   "ar": "وجّه",
+   "emoji": "",
+   "en": "steer",
+   "note": ""
+  },
+  "sting": {
+   "ar": "لدغ",
+   "emoji": "",
+   "en": "sting",
+   "note": ""
+  },
   "stop": {
    "emoji": "",
    "en": "stop",
    "note": "to end an action"
+  },
+  "strike": {
+   "ar": "",
+   "emoji": "",
+   "en": "strike",
+   "note": ""
+  },
+  "struggle": {
+   "ar": "يكافح",
+   "emoji": "",
+   "en": "struggle",
+   "note": ""
   },
   "study": {
    "emoji": "",
    "en": "study",
    "note": "to spend time learning"
   },
+  "stuff": {
+   "ar": "حشا",
+   "emoji": "",
+   "en": "stuff",
+   "note": ""
+  },
+  "succeed": {
+   "ar": "ينجح",
+   "emoji": "",
+   "en": "succeed",
+   "note": ""
+  },
+  "suffer": {
+   "ar": "يعاني",
+   "emoji": "",
+   "en": "suffer",
+   "note": ""
+  },
+  "suggest": {
+   "ar": "يقترح",
+   "emoji": "",
+   "en": "suggest",
+   "note": ""
+  },
+  "supply": {
+   "ar": "",
+   "emoji": "",
+   "en": "supply",
+   "note": ""
+  },
+  "surrender": {
+   "ar": "استسلم",
+   "emoji": "",
+   "en": "surrender",
+   "note": ""
+  },
+  "surround": {
+   "ar": "يحيط",
+   "emoji": "",
+   "en": "surround",
+   "note": ""
+  },
+  "survive": {
+   "ar": "ينجو",
+   "emoji": "",
+   "en": "survive",
+   "note": ""
+  },
   "sweep": {
    "ar": "يكنس",
    "emoji": "",
    "en": "sweep",
+   "note": ""
+  },
+  "swell": {
+   "ar": "تورم",
+   "emoji": "",
+   "en": "swell",
+   "note": ""
+  },
+  "tackle": {
+   "ar": "عالج",
+   "emoji": "",
+   "en": "tackle",
    "note": ""
   },
   "take": {
@@ -34604,10 +40841,22 @@
    "en": "take out trash",
    "note": ""
   },
+  "tame": {
+   "ar": "روّض",
+   "emoji": "",
+   "en": "tame",
+   "note": ""
+  },
   "teach": {
    "ar": "يعلم",
    "emoji": "",
    "en": "teach",
+   "note": ""
+  },
+  "tease": {
+   "ar": "أغاظ مازحا",
+   "emoji": "",
+   "en": "tease",
    "note": ""
   },
   "tell": {
@@ -34616,10 +40865,94 @@
    "en": "tell",
    "note": ""
   },
+  "tempt": {
+   "ar": "أغرى",
+   "emoji": "",
+   "en": "tempt",
+   "note": ""
+  },
   "thank": {
    "ar": "يشكر",
    "emoji": "",
    "en": "thank",
+   "note": ""
+  },
+  "thaw": {
+   "ar": "ذاب الجليد",
+   "emoji": "",
+   "en": "thaw",
+   "note": ""
+  },
+  "threaten": {
+   "ar": "هدد",
+   "emoji": "",
+   "en": "threaten",
+   "note": ""
+  },
+  "throb": {
+   "ar": "نبض",
+   "emoji": "",
+   "en": "throb",
+   "note": ""
+  },
+  "tickle": {
+   "ar": "يدغدغ",
+   "emoji": "",
+   "en": "tickle",
+   "note": ""
+  },
+  "tolerate": {
+   "ar": "",
+   "emoji": "",
+   "en": "tolerate",
+   "note": ""
+  },
+  "toss": {
+   "ar": "رمى",
+   "emoji": "",
+   "en": "toss",
+   "note": ""
+  },
+  "tow": {
+   "ar": "سحب",
+   "emoji": "",
+   "en": "tow",
+   "note": ""
+  },
+  "trace": {
+   "ar": "تتبع",
+   "emoji": "",
+   "en": "trace",
+   "note": ""
+  },
+  "transfer": {
+   "ar": "نقل",
+   "emoji": "",
+   "en": "transfer",
+   "note": ""
+  },
+  "transform": {
+   "ar": "يحول",
+   "emoji": "",
+   "en": "transform",
+   "note": ""
+  },
+  "translate": {
+   "ar": "يترجم",
+   "emoji": "",
+   "en": "translate",
+   "note": ""
+  },
+  "tremble": {
+   "ar": "يرتعش",
+   "emoji": "",
+   "en": "tremble",
+   "note": ""
+  },
+  "trim": {
+   "ar": "يقصّ",
+   "emoji": "",
+   "en": "trim",
    "note": ""
   },
   "try": {
@@ -34628,10 +40961,58 @@
    "en": "try",
    "note": ""
   },
+  "tug": {
+   "ar": "جذب",
+   "emoji": "",
+   "en": "tug",
+   "note": ""
+  },
+  "twist": {
+   "ar": "يلوي",
+   "emoji": "",
+   "en": "twist",
+   "note": ""
+  },
   "understand": {
    "emoji": "",
    "en": "understand",
    "note": "to grasp meaning"
+  },
+  "unite": {
+   "ar": "يوحد",
+   "emoji": "",
+   "en": "unite",
+   "note": ""
+  },
+  "unload": {
+   "ar": "أفرغ",
+   "emoji": "",
+   "en": "unload",
+   "note": ""
+  },
+  "unlock": {
+   "ar": "فتح القفل",
+   "emoji": "",
+   "en": "unlock",
+   "note": ""
+  },
+  "untie": {
+   "ar": "حل العقدة",
+   "emoji": "",
+   "en": "untie",
+   "note": ""
+  },
+  "upset": {
+   "ar": "يزعج",
+   "emoji": "",
+   "en": "upset",
+   "note": ""
+  },
+  "urge": {
+   "ar": "يحث",
+   "emoji": "",
+   "en": "urge",
+   "note": ""
   },
   "use": {
    "ar": "يستخدم",
@@ -34639,10 +41020,28 @@
    "en": "use",
    "note": ""
   },
+  "vanish": {
+   "ar": "",
+   "emoji": "",
+   "en": "vanish",
+   "note": ""
+  },
+  "vary": {
+   "ar": "تنوع",
+   "emoji": "",
+   "en": "vary",
+   "note": ""
+  },
   "visit": {
    "ar": "يزور",
    "emoji": "",
    "en": "visit",
+   "note": ""
+  },
+  "wag": {
+   "ar": "حرك الذيل",
+   "emoji": "",
+   "en": "wag",
    "note": ""
   },
   "wait": {
@@ -34680,10 +41079,34 @@
    "en": "wear",
    "note": ""
   },
+  "weave": {
+   "ar": "ينسج",
+   "emoji": "",
+   "en": "weave",
+   "note": ""
+  },
+  "weep": {
+   "ar": "بكى بحرقة",
+   "emoji": "",
+   "en": "weep",
+   "note": ""
+  },
   "whisper": {
    "ar": "يهمس",
    "emoji": "",
    "en": "whisper",
+   "note": ""
+  },
+  "wipe": {
+   "ar": "يمسح",
+   "emoji": "",
+   "en": "wipe",
+   "note": ""
+  },
+  "witness": {
+   "ar": "يشهد",
+   "emoji": "",
+   "en": "witness",
    "note": ""
   },
   "work": {
@@ -34691,10 +41114,34 @@
    "en": "work",
    "note": "to do a job"
   },
+  "wrap": {
+   "ar": "يلفّ",
+   "emoji": "",
+   "en": "wrap",
+   "note": ""
+  },
   "write": {
    "emoji": "",
    "en": "write",
    "note": "to put words on paper"
+  },
+  "yell": {
+   "ar": "صاح",
+   "emoji": "",
+   "en": "yell",
+   "note": ""
+  },
+  "yield": {
+   "ar": "أثمر",
+   "emoji": "",
+   "en": "yield",
+   "note": ""
+  },
+  "zip": {
+   "ar": "أغلق السحاب",
+   "emoji": "",
+   "en": "zip",
+   "note": ""
   }
  },
  "study.verbs_mind": {
@@ -34934,10 +41381,22 @@
   }
  },
  "study.verbs_motion": {
+  "approach": {
+   "ar": "اقترب",
+   "emoji": "",
+   "en": "approach",
+   "note": ""
+  },
   "arrive": {
    "ar": "يصل",
    "emoji": "",
    "en": "arrive",
+   "note": ""
+  },
+  "ascend": {
+   "ar": "صعد",
+   "emoji": "",
+   "en": "ascend",
    "note": ""
   },
   "bend": {
@@ -34956,6 +41415,12 @@
    "ar": "يحمل",
    "emoji": "",
    "en": "carry",
+   "note": ""
+  },
+  "cast": {
+   "ar": "رمى",
+   "emoji": "",
+   "en": "cast",
    "note": ""
   },
   "catch": {
@@ -34988,6 +41453,30 @@
    "en": "crawl",
    "note": ""
   },
+  "creep": {
+   "ar": "زحف",
+   "emoji": "",
+   "en": "creep",
+   "note": ""
+  },
+  "cringe": {
+   "ar": "انكمش",
+   "emoji": "",
+   "en": "cringe",
+   "note": ""
+  },
+  "crouch": {
+   "ar": "جثم",
+   "emoji": "",
+   "en": "crouch",
+   "note": ""
+  },
+  "dive": {
+   "ar": "غطس",
+   "emoji": "",
+   "en": "dive",
+   "note": ""
+  },
   "drive": {
    "ar": "يقود",
    "emoji": "",
@@ -35018,6 +41507,18 @@
    "en": "fall",
    "note": ""
   },
+  "fidget": {
+   "ar": "تململ",
+   "emoji": "",
+   "en": "fidget",
+   "note": ""
+  },
+  "flinch": {
+   "ar": "ارتجف",
+   "emoji": "",
+   "en": "flinch",
+   "note": ""
+  },
   "fly": {
    "ar": "يطير",
    "emoji": "",
@@ -35028,6 +41529,12 @@
    "ar": "يتبع",
    "emoji": "",
    "en": "follow",
+   "note": ""
+  },
+  "glide": {
+   "ar": "انزلق",
+   "emoji": "",
+   "en": "glide",
    "note": ""
   },
   "go": {
@@ -35042,10 +41549,22 @@
    "en": "go across",
    "note": ""
   },
+  "hop": {
+   "ar": "قفز",
+   "emoji": "",
+   "en": "hop",
+   "note": ""
+  },
   "hurry": {
    "ar": "يسرع",
    "emoji": "",
    "en": "hurry",
+   "note": ""
+  },
+  "jog": {
+   "ar": "هرول",
+   "emoji": "",
+   "en": "jog",
    "note": ""
   },
   "jump": {
@@ -35066,6 +41585,12 @@
    "en": "kneel",
    "note": ""
   },
+  "leap": {
+   "ar": "وثب",
+   "emoji": "",
+   "en": "leap",
+   "note": ""
+  },
   "leave": {
    "ar": "يغادر",
    "emoji": "",
@@ -35076,6 +41601,12 @@
    "ar": "يرفع",
    "emoji": "",
    "en": "lift",
+   "note": ""
+  },
+  "lurk": {
+   "ar": "ترصد",
+   "emoji": "",
+   "en": "lurk",
    "note": ""
   },
   "move": {
@@ -35132,6 +41663,30 @@
    "en": "shake",
    "note": ""
   },
+  "shrug": {
+   "ar": "هز كتفيه",
+   "emoji": "",
+   "en": "shrug",
+   "note": ""
+  },
+  "shudder": {
+   "ar": "ارتعد",
+   "emoji": "",
+   "en": "shudder",
+   "note": ""
+  },
+  "skate": {
+   "ar": "تزلج",
+   "emoji": "",
+   "en": "skate",
+   "note": ""
+  },
+  "skip": {
+   "ar": "قفز بخفة",
+   "emoji": "",
+   "en": "skip",
+   "note": ""
+  },
   "slide": {
    "ar": "ينزلق",
    "emoji": "",
@@ -35144,16 +41699,64 @@
    "en": "spin",
    "note": ""
   },
+  "sprawl": {
+   "ar": "تمدد",
+   "emoji": "",
+   "en": "sprawl",
+   "note": ""
+  },
+  "sprint": {
+   "ar": "عدا بسرعة",
+   "emoji": "",
+   "en": "sprint",
+   "note": ""
+  },
+  "squat": {
+   "ar": "قرفص",
+   "emoji": "",
+   "en": "squat",
+   "note": ""
+  },
   "step": {
    "ar": "يخطو",
    "emoji": "",
    "en": "step",
    "note": ""
   },
+  "stoop": {
+   "ar": "انحنى",
+   "emoji": "",
+   "en": "stoop",
+   "note": ""
+  },
   "stop": {
    "ar": "يتوقف",
    "emoji": "",
    "en": "stop",
+   "note": ""
+  },
+  "stride": {
+   "ar": "خطوة واسعة",
+   "emoji": "",
+   "en": "stride",
+   "note": ""
+  },
+  "stroll": {
+   "ar": "تنزه",
+   "emoji": "",
+   "en": "stroll",
+   "note": ""
+  },
+  "stumble": {
+   "ar": "تعثر",
+   "emoji": "",
+   "en": "stumble",
+   "note": ""
+  },
+  "sway": {
+   "ar": "تمايل",
+   "emoji": "",
+   "en": "sway",
    "note": ""
   },
   "swim": {
@@ -35168,10 +41771,22 @@
    "en": "throw",
    "note": ""
   },
+  "tilt": {
+   "ar": "أمال",
+   "emoji": "",
+   "en": "tilt",
+   "note": ""
+  },
   "travel": {
    "ar": "يسافر",
    "emoji": "",
    "en": "travel",
+   "note": ""
+  },
+  "trudge": {
+   "ar": "مشى بتثاقل",
+   "emoji": "",
+   "en": "trudge",
    "note": ""
   },
   "turn": {
@@ -35196,6 +41811,12 @@
    "ar": "يلوح",
    "emoji": "",
    "en": "wave hand",
+   "note": ""
+  },
+  "wrestle": {
+   "ar": "صارع",
+   "emoji": "",
+   "en": "wrestle",
    "note": ""
   }
  },
@@ -35666,16 +42287,40 @@
    "en": "butterfly",
    "note": ""
   },
+  "canary": {
+   "ar": "كناري",
+   "emoji": "",
+   "en": "canary",
+   "note": ""
+  },
   "caterpillar": {
    "ar": "يرقة",
    "emoji": "",
    "en": "caterpillar",
    "note": ""
   },
+  "centipede": {
+   "ar": "ذات المئة",
+   "emoji": "",
+   "en": "centipede",
+   "note": ""
+  },
+  "cicada": {
+   "ar": "زيز",
+   "emoji": "",
+   "en": "cicada",
+   "note": ""
+  },
   "cockroach": {
    "ar": "صرصور",
    "emoji": "",
    "en": "cockroach",
+   "note": ""
+  },
+  "cocoon": {
+   "ar": "شرنقة",
+   "emoji": "",
+   "en": "cocoon",
    "note": ""
   },
   "crane_bird": {
@@ -35700,6 +42345,12 @@
    "ar": "وقواق",
    "emoji": "",
    "en": "cuckoo",
+   "note": ""
+  },
+  "dove": {
+   "ar": "يمامة",
+   "emoji": "",
+   "en": "dove",
    "note": ""
   },
   "dragonfly": {
@@ -35738,10 +42389,22 @@
    "en": "flamingo",
    "note": ""
   },
+  "flea": {
+   "ar": "برغوث",
+   "emoji": "",
+   "en": "flea",
+   "note": ""
+  },
   "fly": {
    "ar": "ذبابة",
    "emoji": "",
    "en": "fly",
+   "note": ""
+  },
+  "gnat": {
+   "ar": "بعوضة صغيرة",
+   "emoji": "",
+   "en": "gnat",
    "note": ""
   },
   "grasshopper": {
@@ -35750,10 +42413,34 @@
    "en": "grasshopper",
    "note": ""
   },
+  "heron": {
+   "ar": "مالك الحزين",
+   "emoji": "",
+   "en": "heron",
+   "note": ""
+  },
+  "hornet": {
+   "ar": "زنبور",
+   "emoji": "",
+   "en": "hornet",
+   "note": ""
+  },
   "hummingbird": {
    "ar": "طائر طنان",
    "emoji": "",
    "en": "hummingbird",
+   "note": ""
+  },
+  "insect": {
+   "ar": "حشرة",
+   "emoji": "",
+   "en": "insect",
+   "note": ""
+  },
+  "jay": {
+   "ar": "قيق",
+   "emoji": "",
+   "en": "jay",
    "note": ""
   },
   "kingfisher": {
@@ -35768,10 +42455,52 @@
    "en": "ladybug",
    "note": ""
   },
+  "lark": {
+   "ar": "قبرة",
+   "emoji": "",
+   "en": "lark",
+   "note": ""
+  },
+  "lice": {
+   "ar": "قمل",
+   "emoji": "",
+   "en": "lice",
+   "note": ""
+  },
+  "locust": {
+   "ar": "جراد",
+   "emoji": "",
+   "en": "locust",
+   "note": ""
+  },
+  "magpie": {
+   "ar": "عقعق",
+   "emoji": "",
+   "en": "magpie",
+   "note": ""
+  },
+  "mantis": {
+   "ar": "سرعوف",
+   "emoji": "",
+   "en": "mantis",
+   "note": ""
+  },
+  "mite": {
+   "ar": "عث",
+   "emoji": "",
+   "en": "mite",
+   "note": ""
+  },
   "mosquito": {
    "ar": "بعوضة",
    "emoji": "",
    "en": "mosquito",
+   "note": ""
+  },
+  "moth": {
+   "ar": "عثة",
+   "emoji": "",
+   "en": "moth",
    "note": ""
   },
   "nest": {
@@ -35804,10 +42533,40 @@
    "en": "peacock",
    "note": ""
   },
+  "pelican": {
+   "ar": "بجع",
+   "emoji": "",
+   "en": "pelican",
+   "note": ""
+  },
   "penguin": {
    "ar": "بطريق",
    "emoji": "",
    "en": "penguin",
+   "note": ""
+  },
+  "pheasant": {
+   "ar": "تدرج",
+   "emoji": "",
+   "en": "pheasant",
+   "note": ""
+  },
+  "quail": {
+   "ar": "سمان",
+   "emoji": "",
+   "en": "quail",
+   "note": ""
+  },
+  "raven": {
+   "ar": "",
+   "emoji": "",
+   "en": "raven",
+   "note": ""
+  },
+  "robin": {
+   "ar": "أبو الحناء",
+   "emoji": "",
+   "en": "robin",
    "note": ""
   },
   "scorpion": {
@@ -35822,6 +42581,12 @@
    "en": "seagull",
    "note": ""
   },
+  "slug": {
+   "ar": "بزاقة",
+   "emoji": "",
+   "en": "slug",
+   "note": ""
+  },
   "sparrow": {
    "ar": "عصفور",
    "emoji": "",
@@ -35834,10 +42599,22 @@
    "en": "spider",
    "note": ""
   },
+  "starling": {
+   "ar": "زرزور",
+   "emoji": "",
+   "en": "starling",
+   "note": ""
+  },
   "stork": {
    "ar": "لقلق",
    "emoji": "",
    "en": "stork",
+   "note": ""
+  },
+  "swallow": {
+   "ar": "سنونو",
+   "emoji": "",
+   "en": "swallow",
    "note": ""
   },
   "swan": {
@@ -35852,10 +42629,28 @@
    "en": "termite",
    "note": ""
   },
+  "thrush": {
+   "ar": "سمنة",
+   "emoji": "",
+   "en": "thrush",
+   "note": ""
+  },
+  "tick": {
+   "ar": "قرادة",
+   "emoji": "",
+   "en": "tick",
+   "note": ""
+  },
   "wasp": {
    "ar": "دبور",
    "emoji": "",
    "en": "wasp",
+   "note": ""
+  },
+  "weevil": {
+   "ar": "سوسة",
+   "emoji": "",
+   "en": "weevil",
    "note": ""
   },
   "wing": {
@@ -35874,6 +42669,12 @@
    "ar": "دودة",
    "emoji": "",
    "en": "worm",
+   "note": ""
+  },
+  "wren": {
+   "ar": "ذعرة",
+   "emoji": "",
+   "en": "wren",
    "note": ""
   }
  },
@@ -35900,6 +42701,12 @@
    "ar": "صالون تجميل",
    "emoji": "",
    "en": "beauty salon",
+   "note": ""
+  },
+  "bookstore": {
+   "ar": "مكتبة",
+   "emoji": "",
+   "en": "bookstore",
    "note": ""
   },
   "bridge": {
@@ -35944,16 +42751,34 @@
    "en": "city",
    "note": ""
   },
+  "cottage": {
+   "ar": "كوخ",
+   "emoji": "",
+   "en": "cottage",
+   "note": ""
+  },
   "court": {
    "ar": "محكمة",
    "emoji": "",
    "en": "court",
    "note": ""
   },
+  "dome": {
+   "ar": "قبة",
+   "emoji": "",
+   "en": "dome",
+   "note": ""
+  },
   "embassy": {
    "ar": "سفارة",
    "emoji": "",
    "en": "embassy",
+   "note": ""
+  },
+  "escalator": {
+   "ar": "سلم متحرك",
+   "emoji": "",
+   "en": "escalator",
    "note": ""
   },
   "factory": {
@@ -35972,6 +42797,12 @@
    "ar": "حصن",
    "emoji": "",
    "en": "fort",
+   "note": ""
+  },
+  "gallery": {
+   "ar": "معرض",
+   "emoji": "",
+   "en": "gallery",
    "note": ""
   },
   "gym_hall": {
@@ -36056,6 +42887,12 @@
    "ar": "محطة قطار",
    "emoji": "",
    "en": "railway station",
+   "note": ""
+  },
+  "ramp": {
+   "ar": "منحدر",
+   "emoji": "",
+   "en": "ramp",
    "note": ""
   },
   "school": {
@@ -36428,6 +43265,12 @@
    "en": "album",
    "note": ""
   },
+  "alloy": {
+   "ar": "سبيكة",
+   "emoji": "",
+   "en": "alloy",
+   "note": ""
+  },
   "alone": {
    "ar": "وحيد",
    "emoji": "",
@@ -36602,6 +43445,12 @@
    "en": "final",
    "note": ""
   },
+  "flint": {
+   "ar": "صوان",
+   "emoji": "",
+   "en": "flint",
+   "note": ""
+  },
   "food": {
    "ar": "طعام",
    "emoji": "",
@@ -36686,6 +43535,12 @@
    "en": "life",
    "note": ""
   },
+  "limestone": {
+   "ar": "حجر جيري",
+   "emoji": "",
+   "en": "limestone",
+   "note": ""
+  },
   "list": {
    "ar": "قائمة",
    "emoji": "",
@@ -36756,6 +43611,12 @@
    "ar": "لطيف",
    "emoji": "",
    "en": "nice",
+   "note": ""
+  },
+  "nickel": {
+   "ar": "نيكل",
+   "emoji": "",
+   "en": "nickel",
    "note": ""
   },
   "note": {
@@ -36872,6 +43733,12 @@
    "en": "quality",
    "note": ""
   },
+  "quartz": {
+   "ar": "كوارتز",
+   "emoji": "",
+   "en": "quartz",
+   "note": ""
+  },
   "quick": {
    "ar": "سريع",
    "emoji": "",
@@ -36926,10 +43793,22 @@
    "en": "role",
    "note": ""
   },
+  "rust": {
+   "ar": "صدأ",
+   "emoji": "",
+   "en": "rust",
+   "note": ""
+  },
   "same": {
    "ar": "نفس",
    "emoji": "",
    "en": "same",
+   "note": ""
+  },
+  "sapphire": {
+   "ar": "ياقوت أزرق",
+   "emoji": "",
+   "en": "sapphire",
    "note": ""
   },
   "section": {
@@ -36974,6 +43853,12 @@
    "en": "social",
    "note": ""
   },
+  "soot": {
+   "ar": "سخام",
+   "emoji": "",
+   "en": "soot",
+   "note": ""
+  },
   "specific": {
    "ar": "محدد",
    "emoji": "",
@@ -36998,6 +43883,12 @@
    "en": "style",
    "note": ""
   },
+  "tar": {
+   "ar": "قطران",
+   "emoji": "",
+   "en": "tar",
+   "note": ""
+  },
   "technology": {
    "ar": "تكنولوجيا",
    "emoji": "",
@@ -37008,6 +43899,18 @@
    "ar": "شيء",
    "emoji": "",
    "en": "thing",
+   "note": ""
+  },
+  "tin": {
+   "ar": "قصدير",
+   "emoji": "",
+   "en": "tin",
+   "note": ""
+  },
+  "topaz": {
+   "ar": "توباز",
+   "emoji": "",
+   "en": "topaz",
    "note": ""
   },
   "track": {
@@ -37022,6 +43925,12 @@
    "en": "truth",
    "note": ""
   },
+  "tungsten": {
+   "ar": "تنغستن",
+   "emoji": "",
+   "en": "tungsten",
+   "note": ""
+  },
   "value": {
    "ar": "قيمة",
    "emoji": "",
@@ -37032,6 +43941,12 @@
    "ar": "نسخة",
    "emoji": "",
    "en": "version",
+   "note": ""
+  },
+  "wax": {
+   "ar": "شمع",
+   "emoji": "",
+   "en": "wax",
    "note": ""
   },
   "western": {
@@ -37975,6 +44890,48 @@
    "en": "air pollution",
    "note": ""
   },
+  "alley": {
+   "ar": "زقاق",
+   "emoji": "",
+   "en": "alley",
+   "note": ""
+  },
+  "avalanche": {
+   "ar": "انهيار جليدي",
+   "emoji": "",
+   "en": "avalanche",
+   "note": ""
+  },
+  "avenue": {
+   "ar": "جادة",
+   "emoji": "",
+   "en": "avenue",
+   "note": ""
+  },
+  "bacteria": {
+   "ar": "بكتيريا",
+   "emoji": "",
+   "en": "bacteria",
+   "note": ""
+  },
+  "blizzard": {
+   "ar": "عاصفة ثلجية",
+   "emoji": "",
+   "en": "blizzard",
+   "note": ""
+  },
+  "boulevard": {
+   "ar": "شارع عريض",
+   "emoji": "",
+   "en": "boulevard",
+   "note": ""
+  },
+  "chip": {
+   "ar": "رقاقة",
+   "emoji": "",
+   "en": "chip",
+   "note": ""
+  },
   "clean_air": {
    "ar": "هواء نقي",
    "emoji": "",
@@ -37993,16 +44950,46 @@
    "en": "compost",
    "note": ""
   },
+  "crystal": {
+   "ar": "بلورة",
+   "emoji": "",
+   "en": "crystal",
+   "note": ""
+  },
+  "cursor": {
+   "ar": "مؤشر",
+   "emoji": "",
+   "en": "cursor",
+   "note": ""
+  },
   "deforestation": {
    "ar": "إزالة الغابات",
    "emoji": "",
    "en": "deforestation",
    "note": ""
   },
+  "detective": {
+   "ar": "محقق",
+   "emoji": "",
+   "en": "detective",
+   "note": ""
+  },
+  "dormitory": {
+   "ar": "مهجع",
+   "emoji": "",
+   "en": "dormitory",
+   "note": ""
+  },
   "drought": {
    "ar": "جفاف",
    "emoji": "",
    "en": "drought",
+   "note": ""
+  },
+  "dune": {
+   "ar": "كثيب",
+   "emoji": "",
+   "en": "dune",
    "note": ""
   },
   "earthquake": {
@@ -38015,6 +45002,12 @@
    "ar": "نظام بيئي",
    "emoji": "",
    "en": "ecosystem",
+   "note": ""
+  },
+  "electron": {
+   "ar": "إلكترون",
+   "emoji": "",
+   "en": "electron",
    "note": ""
   },
   "endangered_species": {
@@ -38035,10 +45028,28 @@
    "en": "environment",
    "note": ""
   },
+  "enzyme": {
+   "ar": "إنزيم",
+   "emoji": "",
+   "en": "enzyme",
+   "note": ""
+  },
   "flood": {
    "ar": "فيضان",
    "emoji": "",
    "en": "flood",
+   "note": ""
+  },
+  "font": {
+   "ar": "خط",
+   "emoji": "",
+   "en": "font",
+   "note": ""
+  },
+  "fossil": {
+   "ar": "حفرية",
+   "emoji": "",
+   "en": "fossil",
    "note": ""
   },
   "fossil_fuel": {
@@ -38051,6 +45062,12 @@
    "ar": "قمامة",
    "emoji": "",
    "en": "garbage",
+   "note": ""
+  },
+  "gene": {
+   "ar": "جين",
+   "emoji": "",
+   "en": "gene",
    "note": ""
   },
   "global_warming": {
@@ -38071,10 +45088,52 @@
    "en": "greenhouse effect",
    "note": ""
   },
+  "hostel": {
+   "ar": "نزل",
+   "emoji": "",
+   "en": "hostel",
+   "note": ""
+  },
+  "hurricane": {
+   "ar": "إعصار",
+   "emoji": "",
+   "en": "hurricane",
+   "note": ""
+  },
+  "iceberg": {
+   "ar": "جبل جليدي",
+   "emoji": "",
+   "en": "iceberg",
+   "note": ""
+  },
+  "icon": {
+   "ar": "أيقونة",
+   "emoji": "",
+   "en": "icon",
+   "note": ""
+  },
+  "infant": {
+   "ar": "رضيع",
+   "emoji": "",
+   "en": "infant",
+   "note": ""
+  },
+  "kiosk": {
+   "ar": "كشك",
+   "emoji": "",
+   "en": "kiosk",
+   "note": ""
+  },
   "landfill": {
    "ar": "مكب نفايات",
    "emoji": "",
    "en": "landfill",
+   "note": ""
+  },
+  "laser": {
+   "ar": "ليزر",
+   "emoji": "",
+   "en": "laser",
    "note": ""
   },
   "national_park": {
@@ -38095,16 +45154,46 @@
    "en": "nature",
    "note": ""
   },
+  "neutron": {
+   "ar": "نيوترون",
+   "emoji": "",
+   "en": "neutron",
+   "note": ""
+  },
   "noise_pollution": {
    "ar": "تلوث ضوضائي",
    "emoji": "",
    "en": "noise pollution",
    "note": ""
   },
+  "nucleus": {
+   "ar": "نواة",
+   "emoji": "",
+   "en": "nucleus",
+   "note": ""
+  },
   "ozone_layer": {
    "ar": "طبقة الأوزون",
    "emoji": "",
    "en": "ozone layer",
+   "note": ""
+  },
+  "particle": {
+   "ar": "جسيم",
+   "emoji": "",
+   "en": "particle",
+   "note": ""
+  },
+  "pavilion": {
+   "ar": "جناح",
+   "emoji": "",
+   "en": "pavilion",
+   "note": ""
+  },
+  "pixel": {
+   "ar": "بكسل",
+   "emoji": "",
+   "en": "pixel",
    "note": ""
   },
   "planet_earth": {
@@ -38119,10 +45208,28 @@
    "en": "plant a tree",
    "note": ""
   },
+  "plasma": {
+   "ar": "بلازما",
+   "emoji": "",
+   "en": "plasma",
+   "note": ""
+  },
   "plastic": {
    "ar": "بلاستيك",
    "emoji": "",
    "en": "plastic",
+   "note": ""
+  },
+  "plaza": {
+   "ar": "ساحة",
+   "emoji": "",
+   "en": "plaza",
+   "note": ""
+  },
+  "pollen": {
+   "ar": "حبوب اللقاح",
+   "emoji": "",
+   "en": "pollen",
    "note": ""
   },
   "pollution": {
@@ -38135,6 +45242,24 @@
    "ar": "يحمي",
    "emoji": "",
    "en": "protect",
+   "note": ""
+  },
+  "pupil": {
+   "ar": "تلميذ",
+   "emoji": "",
+   "en": "pupil",
+   "note": ""
+  },
+  "quarry": {
+   "ar": "محجر",
+   "emoji": "",
+   "en": "quarry",
+   "note": ""
+  },
+  "radiation": {
+   "ar": "إشعاع",
+   "emoji": "",
+   "en": "radiation",
    "note": ""
   },
   "recycling": {
@@ -38161,10 +45286,46 @@
    "en": "save water",
    "note": ""
   },
+  "sewer": {
+   "ar": "مجرى",
+   "emoji": "",
+   "en": "sewer",
+   "note": ""
+  },
+  "shed": {
+   "ar": "سقيفة",
+   "emoji": "",
+   "en": "shed",
+   "note": ""
+  },
+  "sleet": {
+   "ar": "مطر متجمد",
+   "emoji": "",
+   "en": "sleet",
+   "note": ""
+  },
+  "snowflake": {
+   "ar": "ندفة ثلج",
+   "emoji": "",
+   "en": "snowflake",
+   "note": ""
+  },
   "solar_energy": {
    "ar": "طاقة شمسية",
    "emoji": "",
    "en": "solar energy",
+   "note": ""
+  },
+  "species": {
+   "ar": "نوع",
+   "emoji": "",
+   "en": "species",
+   "note": ""
+  },
+  "spectrum": {
+   "ar": "طيف",
+   "emoji": "",
+   "en": "spectrum",
    "note": ""
   },
   "storm": {
@@ -38179,10 +45340,28 @@
    "en": "temperature rise",
    "note": ""
   },
+  "tornado": {
+   "ar": "إعصار قمعي",
+   "emoji": "",
+   "en": "tornado",
+   "note": ""
+  },
+  "touchscreen": {
+   "ar": "شاشة لمس",
+   "emoji": "",
+   "en": "touchscreen",
+   "note": ""
+  },
   "trash_can": {
    "ar": "سلة قمامة",
    "emoji": "",
    "en": "trash can",
+   "note": ""
+  },
+  "tsunami": {
+   "ar": "تسونامي",
+   "emoji": "",
+   "en": "tsunami",
    "note": ""
   },
   "waste": {
@@ -38197,6 +45376,18 @@
    "en": "water pollution",
    "note": ""
   },
+  "wavelength": {
+   "ar": "طول موجي",
+   "emoji": "",
+   "en": "wavelength",
+   "note": ""
+  },
+  "whirlwind": {
+   "ar": "دوامة هوائية",
+   "emoji": "",
+   "en": "whirlwind",
+   "note": ""
+  },
   "wildlife": {
    "ar": "حياة برية",
    "emoji": "",
@@ -38207,6 +45398,12 @@
    "ar": "طاقة الرياح",
    "emoji": "",
    "en": "wind energy",
+   "note": ""
+  },
+  "windmill": {
+   "ar": "طاحونة هواء",
+   "emoji": "",
+   "en": "windmill",
    "note": ""
   }
  },
@@ -38287,6 +45484,12 @@
    "ar": "مزارع",
    "emoji": "",
    "en": "farmer",
+   "note": ""
+  },
+  "farmhouse": {
+   "ar": "بيت مزرعة",
+   "emoji": "",
+   "en": "farmhouse",
    "note": ""
   },
   "fertilizer": {
@@ -38452,6 +45655,68 @@
    "note": ""
   }
  },
+ "world.farm_animals": {
+  "bull": {
+   "ar": "ثور",
+   "emoji": "",
+   "en": "bull",
+   "note": ""
+  },
+  "colt": {
+   "ar": "مهر",
+   "emoji": "",
+   "en": "colt",
+   "note": ""
+  },
+  "duckling": {
+   "ar": "فرخ بط",
+   "emoji": "",
+   "en": "duckling",
+   "note": ""
+  },
+  "ewe": {
+   "ar": "نعجة",
+   "emoji": "",
+   "en": "ewe",
+   "note": ""
+  },
+  "foal": {
+   "ar": "مهر صغير",
+   "emoji": "",
+   "en": "foal",
+   "note": ""
+  },
+  "hen": {
+   "ar": "دجاجة",
+   "emoji": "",
+   "en": "hen",
+   "note": ""
+  },
+  "hound": {
+   "ar": "كلب صيد",
+   "emoji": "",
+   "en": "hound",
+   "note": ""
+  },
+  "kid": {
+   "ar": "جدي",
+   "emoji": "",
+   "en": "kid",
+   "note": ""
+  },
+  "mare": {
+   "ar": "فرس",
+   "emoji": "",
+   "en": "mare",
+   "note": ""
+  },
+  "stallion": {
+   "ar": "حصان فحل",
+   "emoji": "",
+   "en": "stallion",
+   "note": ""
+  }
+ },
  "world.farm_pets": {
   "bird_cage": {
    "ar": "قفص طيور",
@@ -38597,6 +45862,12 @@
    "en": "milk the cow",
    "note": ""
   },
+  "mule": {
+   "ar": "بغل",
+   "emoji": "",
+   "en": "mule",
+   "note": ""
+  },
   "ox": {
    "ar": "ثور",
    "emoji": "",
@@ -38645,6 +45916,12 @@
    "en": "pigeon",
    "note": ""
   },
+  "pony": {
+   "ar": "مهر",
+   "emoji": "",
+   "en": "pony",
+   "note": ""
+  },
   "puppy": {
    "ar": "جرو",
    "emoji": "",
@@ -38689,10 +45966,34 @@
   }
  },
  "world.geography": {
+  "algae": {
+   "ar": "طحلب",
+   "emoji": "",
+   "en": "algae",
+   "note": ""
+  },
+  "archipelago": {
+   "ar": "أرخبيل",
+   "emoji": "",
+   "en": "archipelago",
+   "note": ""
+  },
   "beach": {
    "ar": "شاطئ",
    "emoji": "",
    "en": "beach",
+   "note": ""
+  },
+  "brook": {
+   "ar": "جدول",
+   "emoji": "",
+   "en": "brook",
+   "note": ""
+  },
+  "canal": {
+   "ar": "قناة",
+   "emoji": "",
+   "en": "canal",
    "note": ""
   },
   "canyon": {
@@ -38705,6 +46006,12 @@
    "ar": "كهف",
    "emoji": "",
    "en": "cave",
+   "note": ""
+  },
+  "cavern": {
+   "ar": "كهف كبير",
+   "emoji": "",
+   "en": "cavern",
    "note": ""
   },
   "cliff": {
@@ -38723,6 +46030,24 @@
    "ar": "قارة",
    "emoji": "",
    "en": "continent",
+   "note": ""
+  },
+  "cove": {
+   "ar": "خليج صغير",
+   "emoji": "",
+   "en": "cove",
+   "note": ""
+  },
+  "crater": {
+   "ar": "فوهة",
+   "emoji": "",
+   "en": "crater",
+   "note": ""
+  },
+  "creek": {
+   "ar": "جدول ماء",
+   "emoji": "",
+   "en": "creek",
    "note": ""
   },
   "delta": {
@@ -38749,10 +46074,22 @@
    "en": "equator",
    "note": ""
   },
+  "fjord": {
+   "ar": "فيورد",
+   "emoji": "",
+   "en": "fjord",
+   "note": ""
+  },
   "forest": {
    "ar": "غابة",
    "emoji": "",
    "en": "forest",
+   "note": ""
+  },
+  "geyser": {
+   "ar": "ينبوع حار",
+   "emoji": "",
+   "en": "geyser",
    "note": ""
   },
   "glacier": {
@@ -38767,6 +46104,18 @@
    "en": "globe",
    "note": ""
   },
+  "gorge": {
+   "ar": "مضيق جبلي",
+   "emoji": "",
+   "en": "gorge",
+   "note": ""
+  },
+  "gulf": {
+   "ar": "خليج",
+   "emoji": "",
+   "en": "gulf",
+   "note": ""
+  },
   "hemisphere": {
    "ar": "نصف الكرة",
    "emoji": "",
@@ -38779,10 +46128,22 @@
    "en": "hill",
    "note": ""
   },
+  "hillside": {
+   "ar": "سفح",
+   "emoji": "",
+   "en": "hillside",
+   "note": ""
+  },
   "island": {
    "ar": "جزيرة",
    "emoji": "",
    "en": "island",
+   "note": ""
+  },
+  "isthmus": {
+   "ar": "برزخ",
+   "emoji": "",
+   "en": "isthmus",
    "note": ""
   },
   "jungle": {
@@ -38801,6 +46162,12 @@
    "ar": "خط العرض",
    "emoji": "",
    "en": "latitude",
+   "note": ""
+  },
+  "lava": {
+   "ar": "حمم",
+   "emoji": "",
+   "en": "lava",
    "note": ""
   },
   "longitude": {
@@ -38845,6 +46212,12 @@
    "en": "ocean",
    "note": ""
   },
+  "peak": {
+   "ar": "ذروة",
+   "emoji": "",
+   "en": "peak",
+   "note": ""
+  },
   "peninsula": {
    "ar": "شبه جزيرة",
    "emoji": "",
@@ -38861,6 +46234,30 @@
    "ar": "هضبة",
    "emoji": "",
    "en": "plateau",
+   "note": ""
+  },
+  "prairie": {
+   "ar": "سهل عشبي",
+   "emoji": "",
+   "en": "prairie",
+   "note": ""
+  },
+  "puddle": {
+   "ar": "بركة صغيرة",
+   "emoji": "",
+   "en": "puddle",
+   "note": ""
+  },
+  "rapids": {
+   "ar": "منحدرات مائية",
+   "emoji": "",
+   "en": "rapids",
+   "note": ""
+  },
+  "ridge": {
+   "ar": "سلسلة جبلية",
+   "emoji": "",
+   "en": "ridge",
    "note": ""
   },
   "river": {
@@ -38881,10 +46278,22 @@
    "en": "sand dune",
    "note": ""
   },
+  "savanna": {
+   "ar": "سافانا",
+   "emoji": "",
+   "en": "savanna",
+   "note": ""
+  },
   "sea": {
    "ar": "بحر",
    "emoji": "",
    "en": "sea",
+   "note": ""
+  },
+  "slope": {
+   "ar": "منحدر",
+   "emoji": "",
+   "en": "slope",
    "note": ""
   },
   "south": {
@@ -38897,6 +46306,12 @@
    "ar": "القطب الجنوبي",
    "emoji": "",
    "en": "south pole",
+   "note": ""
+  },
+  "stalactite": {
+   "ar": "صاعدة كهفية",
+   "emoji": "",
+   "en": "stalactite",
    "note": ""
   },
   "strait": {
@@ -38915,6 +46330,18 @@
    "ar": "مستنقع",
    "emoji": "",
    "en": "swamp",
+   "note": ""
+  },
+  "trail": {
+   "ar": "مسار",
+   "emoji": "",
+   "en": "trail",
+   "note": ""
+  },
+  "tundra": {
+   "ar": "توندرا",
+   "emoji": "",
+   "en": "tundra",
    "note": ""
   },
   "valley": {
@@ -38945,6 +46372,18 @@
    "ar": "غرب",
    "emoji": "",
    "en": "west",
+   "note": ""
+  },
+  "wetland": {
+   "ar": "أرض رطبة",
+   "emoji": "",
+   "en": "wetland",
+   "note": ""
+  },
+  "wildfire": {
+   "ar": "حريق غابات",
+   "emoji": "",
+   "en": "wildfire",
    "note": ""
   }
  },
@@ -39559,6 +46998,12 @@
    "en": "fabric cloth",
    "note": ""
   },
+  "gemstone": {
+   "ar": "حجر كريم",
+   "emoji": "",
+   "en": "gemstone",
+   "note": ""
+  },
   "glass_material": {
    "ar": "مادة الزجاج",
    "emoji": "",
@@ -40001,6 +47446,12 @@
   }
  },
  "world.nature_weather": {
+  "aurora": {
+   "ar": "شفق قطبي",
+   "emoji": "",
+   "en": "aurora",
+   "note": ""
+  },
   "beach": {
    "ar": "شاطئ",
    "emoji": "",
@@ -40339,6 +47790,42 @@
    "en": "cedar",
    "note": ""
   },
+  "clover": {
+   "ar": "برسيم",
+   "emoji": "",
+   "en": "clover",
+   "note": ""
+  },
+  "daisy": {
+   "ar": "أقحوان",
+   "emoji": "",
+   "en": "daisy",
+   "note": ""
+  },
+  "dandelion": {
+   "ar": "هندباء",
+   "emoji": "",
+   "en": "dandelion",
+   "note": ""
+  },
+  "fern": {
+   "ar": "سرخس",
+   "emoji": "",
+   "en": "fern",
+   "note": ""
+  },
+  "fir": {
+   "ar": "شجرة التنوب",
+   "emoji": "",
+   "en": "fir",
+   "note": ""
+  },
+  "flax": {
+   "ar": "كتان",
+   "emoji": "",
+   "en": "flax",
+   "note": ""
+  },
   "flower": {
    "ar": "زهرة",
    "emoji": "",
@@ -40363,10 +47850,34 @@
    "en": "grass",
    "note": ""
   },
+  "grove": {
+   "ar": "بستان",
+   "emoji": "",
+   "en": "grove",
+   "note": ""
+  },
   "grow": {
    "ar": "ينمو",
    "emoji": "",
    "en": "grow",
+   "note": ""
+  },
+  "hemp": {
+   "ar": "قنب",
+   "emoji": "",
+   "en": "hemp",
+   "note": ""
+  },
+  "herb": {
+   "ar": "عشب طبي",
+   "emoji": "",
+   "en": "herb",
+   "note": ""
+  },
+  "ivy": {
+   "ar": "لبلاب",
+   "emoji": "",
+   "en": "ivy",
    "note": ""
   },
   "jasmine": {
@@ -40399,6 +47910,12 @@
    "en": "mango tree",
    "note": ""
   },
+  "maple": {
+   "ar": "قيقب",
+   "emoji": "",
+   "en": "maple",
+   "note": ""
+  },
   "marigold": {
    "ar": "قطيفة",
    "emoji": "",
@@ -40415,6 +47932,12 @@
    "ar": "شجرة النيم",
    "emoji": "",
    "en": "neem tree",
+   "note": ""
+  },
+  "nettle": {
+   "ar": "قريص",
+   "emoji": "",
+   "en": "nettle",
    "note": ""
   },
   "oak": {
@@ -40465,6 +47988,18 @@
    "en": "plant",
    "note": ""
   },
+  "poppy": {
+   "ar": "خشخاش",
+   "emoji": "",
+   "en": "poppy",
+   "note": ""
+  },
+  "reed": {
+   "ar": "قصب",
+   "emoji": "",
+   "en": "reed",
+   "note": ""
+  },
   "root": {
    "ar": "جذر",
    "emoji": "",
@@ -40475,6 +48010,12 @@
    "ar": "وردة",
    "emoji": "",
    "en": "rose",
+   "note": ""
+  },
+  "sap": {
+   "ar": "نسغ",
+   "emoji": "",
+   "en": "sap",
    "note": ""
   },
   "sapling": {
@@ -40489,10 +48030,28 @@
    "en": "seed",
    "note": ""
   },
+  "sprout": {
+   "ar": "برعم",
+   "emoji": "",
+   "en": "sprout",
+   "note": ""
+  },
+  "stalk": {
+   "ar": "ساق النبات",
+   "emoji": "",
+   "en": "stalk",
+   "note": ""
+  },
   "sunflower": {
    "ar": "دوار الشمس",
    "emoji": "",
    "en": "sunflower",
+   "note": ""
+  },
+  "thistle": {
+   "ar": "شوك",
+   "emoji": "",
+   "en": "thistle",
    "note": ""
   },
   "thorn": {
@@ -40519,6 +48078,12 @@
    "en": "tulip",
    "note": ""
   },
+  "twig": {
+   "ar": "غصن صغير",
+   "emoji": "",
+   "en": "twig",
+   "note": ""
+  },
   "vine": {
    "ar": "كرمة",
    "emoji": "",
@@ -40529,6 +48094,12 @@
    "ar": "صفصاف",
    "emoji": "",
    "en": "willow",
+   "note": ""
+  },
+  "yarrow": {
+   "ar": "ألف ورقة",
+   "emoji": "",
+   "en": "yarrow",
    "note": ""
   }
  },
@@ -40557,6 +48128,12 @@
    "en": "artist",
    "note": ""
   },
+  "astronomer": {
+   "ar": "عالم فلك",
+   "emoji": "",
+   "en": "astronomer",
+   "note": ""
+  },
   "baker": {
    "ar": "خباز",
    "emoji": "",
@@ -40567,6 +48144,24 @@
    "ar": "حلاق",
    "emoji": "",
    "en": "barber",
+   "note": ""
+  },
+  "biologist": {
+   "ar": "عالم أحياء",
+   "emoji": "",
+   "en": "biologist",
+   "note": ""
+  },
+  "blacksmith": {
+   "ar": "حداد",
+   "emoji": "",
+   "en": "blacksmith",
+   "note": ""
+  },
+  "bricklayer": {
+   "ar": "بنّاء",
+   "emoji": "",
+   "en": "bricklayer",
    "note": ""
   },
   "carpenter": {
@@ -40581,16 +48176,34 @@
    "en": "cashier job",
    "note": ""
   },
+  "chemist": {
+   "ar": "كيميائي",
+   "emoji": "",
+   "en": "chemist",
+   "note": ""
+  },
   "clerk": {
    "ar": "موظف كتابي",
    "emoji": "",
    "en": "clerk",
    "note": ""
   },
+  "cobbler": {
+   "ar": "إسكافي",
+   "emoji": "",
+   "en": "cobbler",
+   "note": ""
+  },
   "cook": {
    "ar": "طباخ",
    "emoji": "",
    "en": "cook",
+   "note": ""
+  },
+  "cyclist": {
+   "ar": "دراج",
+   "emoji": "",
+   "en": "cyclist",
    "note": ""
   },
   "dentist_doctor": {
@@ -40603,6 +48216,12 @@
    "ar": "مصمم",
    "emoji": "",
    "en": "designer",
+   "note": ""
+  },
+  "diver": {
+   "ar": "غواص",
+   "emoji": "",
+   "en": "diver",
    "note": ""
   },
   "doctor": {
@@ -40647,6 +48266,30 @@
    "en": "fisherman",
    "note": ""
   },
+  "geologist": {
+   "ar": "عالم جيولوجيا",
+   "emoji": "",
+   "en": "geologist",
+   "note": ""
+  },
+  "hairdresser": {
+   "ar": "مصفف شعر",
+   "emoji": "",
+   "en": "hairdresser",
+   "note": ""
+  },
+  "inspector": {
+   "ar": "مفتش",
+   "emoji": "",
+   "en": "inspector",
+   "note": ""
+  },
+  "janitor": {
+   "ar": "حارس نظافة",
+   "emoji": "",
+   "en": "janitor",
+   "note": ""
+  },
   "judge": {
    "ar": "قاضي",
    "emoji": "",
@@ -40663,6 +48306,18 @@
    "ar": "محامي",
    "emoji": "",
    "en": "lawyer",
+   "note": ""
+  },
+  "librarian": {
+   "ar": "أمين مكتبة",
+   "emoji": "",
+   "en": "librarian",
+   "note": ""
+  },
+  "lifeguard": {
+   "ar": "منقذ سباحة",
+   "emoji": "",
+   "en": "lifeguard",
    "note": ""
   },
   "manager_boss": {
@@ -40689,10 +48344,28 @@
    "en": "merchant",
    "note": ""
   },
+  "midwife": {
+   "ar": "قابلة",
+   "emoji": "",
+   "en": "midwife",
+   "note": ""
+  },
+  "miner": {
+   "ar": "عامل منجم",
+   "emoji": "",
+   "en": "miner",
+   "note": ""
+  },
   "nurse": {
    "ar": "ممرض",
    "emoji": "",
    "en": "nurse",
+   "note": ""
+  },
+  "optician": {
+   "ar": "اختصاصي بصريات",
+   "emoji": "",
+   "en": "optician",
    "note": ""
   },
   "painter": {
@@ -40731,6 +48404,18 @@
    "en": "police officer",
    "note": ""
   },
+  "porter": {
+   "ar": "حمال",
+   "emoji": "",
+   "en": "porter",
+   "note": ""
+  },
+  "potter": {
+   "ar": "خزّاف",
+   "emoji": "",
+   "en": "potter",
+   "note": ""
+  },
   "principal_teacher": {
    "ar": "ناظر",
    "emoji": "",
@@ -40749,16 +48434,34 @@
    "en": "programmer",
    "note": ""
   },
+  "psychologist": {
+   "ar": "عالم نفس",
+   "emoji": "",
+   "en": "psychologist",
+   "note": ""
+  },
   "scientist": {
    "ar": "عالم",
    "emoji": "",
    "en": "scientist",
    "note": ""
   },
+  "sculptor": {
+   "ar": "نحات",
+   "emoji": "",
+   "en": "sculptor",
+   "note": ""
+  },
   "secretary": {
    "ar": "سكرتير",
    "emoji": "",
    "en": "secretary",
+   "note": ""
+  },
+  "shepherd": {
+   "ar": "راعي",
+   "emoji": "",
+   "en": "shepherd",
    "note": ""
   },
   "shopkeeper": {
@@ -40791,10 +48494,28 @@
    "en": "translator",
    "note": ""
   },
+  "weaver": {
+   "ar": "نسّاج",
+   "emoji": "",
+   "en": "weaver",
+   "note": ""
+  },
+  "welder": {
+   "ar": "لحّام",
+   "emoji": "",
+   "en": "welder",
+   "note": ""
+  },
   "writer": {
    "ar": "كاتب",
    "emoji": "",
    "en": "writer",
+   "note": ""
+  },
+  "zookeeper": {
+   "ar": "حارس حديقة حيوان",
+   "emoji": "",
+   "en": "zookeeper",
    "note": ""
   }
  },
@@ -41023,10 +48744,40 @@
   }
  },
  "world.sea_life": {
+  "anchovy": {
+   "ar": "أنشوجة",
+   "emoji": "",
+   "en": "anchovy",
+   "note": ""
+  },
+  "aquarium": {
+   "ar": "حوض أسماك",
+   "emoji": "",
+   "en": "aquarium",
+   "note": ""
+  },
+  "carp": {
+   "ar": "شبوط",
+   "emoji": "",
+   "en": "carp",
+   "note": ""
+  },
+  "catfish": {
+   "ar": "قرموط",
+   "emoji": "",
+   "en": "catfish",
+   "note": ""
+  },
   "clam": {
    "ar": "محار",
    "emoji": "",
    "en": "clam",
+   "note": ""
+  },
+  "cod": {
+   "ar": "سمك القد",
+   "emoji": "",
+   "en": "cod",
    "note": ""
   },
   "coral_reef": {
@@ -41089,6 +48840,18 @@
    "en": "gills",
    "note": ""
   },
+  "halibut": {
+   "ar": "هلبوت",
+   "emoji": "",
+   "en": "halibut",
+   "note": ""
+  },
+  "herring": {
+   "ar": "رنجة",
+   "emoji": "",
+   "en": "herring",
+   "note": ""
+  },
   "jellyfish": {
    "ar": "قنديل بحر",
    "emoji": "",
@@ -41101,6 +48864,18 @@
    "en": "lobster",
    "note": ""
   },
+  "mackerel": {
+   "ar": "ماكريل",
+   "emoji": "",
+   "en": "mackerel",
+   "note": ""
+  },
+  "mussel": {
+   "ar": "بلح البحر",
+   "emoji": "",
+   "en": "mussel",
+   "note": ""
+  },
   "octopus": {
    "ar": "أخطبوط",
    "emoji": "",
@@ -41111,6 +48886,18 @@
    "ar": "محارة لؤلؤ",
    "emoji": "",
    "en": "pearl oyster",
+   "note": ""
+  },
+  "perch": {
+   "ar": "سمك الفرخ",
+   "emoji": "",
+   "en": "perch",
+   "note": ""
+  },
+  "pike": {
+   "ar": "سمك الرمح",
+   "emoji": "",
+   "en": "pike",
    "note": ""
   },
   "reef": {
@@ -41155,6 +48942,12 @@
    "en": "seal",
    "note": ""
   },
+  "seashell": {
+   "ar": "صدفة",
+   "emoji": "",
+   "en": "seashell",
+   "note": ""
+  },
   "seaweed": {
    "ar": "أعشاب بحرية",
    "emoji": "",
@@ -41189,6 +48982,12 @@
    "ar": "سمك السيف",
    "emoji": "",
    "en": "swordfish",
+   "note": ""
+  },
+  "trout": {
+   "ar": "سمك السلمون المرقط",
+   "emoji": "",
+   "en": "trout",
    "note": ""
   },
   "tuna_fish": {
@@ -41707,10 +49506,22 @@
    "en": "badminton game",
    "note": ""
   },
+  "baseball": {
+   "ar": "بيسبول",
+   "emoji": "",
+   "en": "baseball",
+   "note": ""
+  },
   "basketball": {
    "ar": "كرة سلة",
    "emoji": "",
    "en": "basketball",
+   "note": ""
+  },
+  "bowling": {
+   "ar": "بولينغ",
+   "emoji": "",
+   "en": "bowling",
    "note": ""
   },
   "boxing": {
@@ -41743,6 +49554,12 @@
    "en": "cycling sport",
    "note": ""
   },
+  "dumbbell": {
+   "ar": "دمبل",
+   "emoji": "",
+   "en": "dumbbell",
+   "note": ""
+  },
   "exercise": {
    "ar": "تمرين",
    "emoji": "",
@@ -41753,6 +49570,12 @@
    "ar": "لائق بدنياً",
    "emoji": "",
    "en": "fit",
+   "note": ""
+  },
+  "flipper": {
+   "ar": "زعنفة غوص",
+   "emoji": "",
+   "en": "flipper",
    "note": ""
   },
   "football_match": {
@@ -41773,6 +49596,12 @@
    "en": "gym",
    "note": ""
   },
+  "gymnastics": {
+   "ar": "جمباز",
+   "emoji": "",
+   "en": "gymnastics",
+   "note": ""
+  },
   "hockey": {
    "ar": "هوكي",
    "emoji": "",
@@ -41783,6 +49612,12 @@
    "ar": "هرولة",
    "emoji": "",
    "en": "jogging",
+   "note": ""
+  },
+  "judo": {
+   "ar": "جودو",
+   "emoji": "",
+   "en": "judo",
    "note": ""
   },
   "kabaddi": {
@@ -41801,6 +49636,12 @@
    "ar": "خاسر",
    "emoji": "",
    "en": "loser",
+   "note": ""
+  },
+  "marathon": {
+   "ar": "ماراثون",
+   "emoji": "",
+   "en": "marathon",
    "note": ""
   },
   "match": {
@@ -41845,10 +49686,22 @@
    "en": "sit-up",
    "note": ""
   },
+  "skates": {
+   "ar": "زلاجات",
+   "emoji": "",
+   "en": "skates",
+   "note": ""
+  },
   "skipping_rope": {
    "ar": "حبل القفز",
    "emoji": "",
    "en": "skipping rope",
+   "note": ""
+  },
+  "soccer": {
+   "ar": "كرة القدم",
+   "emoji": "",
+   "en": "soccer",
    "note": ""
   },
   "squats": {
@@ -41903,6 +49756,12 @@
    "ar": "مدرب لياقة",
    "emoji": "",
    "en": "trainer",
+   "note": ""
+  },
+  "trophy": {
+   "ar": "كأس",
+   "emoji": "",
+   "en": "trophy",
    "note": ""
   },
   "volleyball": {
@@ -42117,6 +49976,12 @@
    "en": "platform",
    "note": ""
   },
+  "railway": {
+   "ar": "سكة حديد",
+   "emoji": "",
+   "en": "railway",
+   "note": ""
+  },
   "road": {
    "ar": "طريق",
    "emoji": "",
@@ -42251,6 +50116,12 @@
    "en": "auto rickshaw",
    "note": ""
   },
+  "baggage": {
+   "ar": "أمتعة",
+   "emoji": "",
+   "en": "baggage",
+   "note": ""
+  },
   "battery_car": {
    "ar": "بطارية السيارة",
    "emoji": "",
@@ -42261,6 +50132,12 @@
    "ar": "دراجة هوائية",
    "emoji": "",
    "en": "bicycle",
+   "note": ""
+  },
+  "boarding": {
+   "ar": "صعود الطائرة",
+   "emoji": "",
+   "en": "boarding",
    "note": ""
   },
   "brake": {
@@ -42281,10 +50158,34 @@
    "en": "car",
    "note": ""
   },
+  "caravan": {
+   "ar": "قافلة",
+   "emoji": "",
+   "en": "caravan",
+   "note": ""
+  },
+  "checkpoint": {
+   "ar": "نقطة تفتيش",
+   "emoji": "",
+   "en": "checkpoint",
+   "note": ""
+  },
   "clutch": {
    "ar": "دبرياج",
    "emoji": "",
    "en": "clutch",
+   "note": ""
+  },
+  "dashboard": {
+   "ar": "لوحة القيادة",
+   "emoji": "",
+   "en": "dashboard",
+   "note": ""
+  },
+  "deck": {
+   "ar": "سطح السفينة",
+   "emoji": "",
+   "en": "deck",
    "note": ""
   },
   "electric_car": {
@@ -42323,6 +50224,12 @@
    "en": "gear",
    "note": ""
   },
+  "gondola": {
+   "ar": "جندول",
+   "emoji": "",
+   "en": "gondola",
+   "note": ""
+  },
   "headlight": {
    "ar": "مصباح أمامي",
    "emoji": "",
@@ -42353,10 +50260,22 @@
    "en": "license plate",
    "note": ""
   },
+  "mast": {
+   "ar": "صاري",
+   "emoji": "",
+   "en": "mast",
+   "note": ""
+  },
   "metro": {
    "ar": "مترو",
    "emoji": "",
    "en": "metro",
+   "note": ""
+  },
+  "minibus": {
+   "ar": "ميكروباص",
+   "emoji": "",
+   "en": "minibus",
    "note": ""
   },
   "mirror_car": {
@@ -42371,16 +50290,46 @@
    "en": "motorcycle",
    "note": ""
   },
+  "oar": {
+   "ar": "مجداف",
+   "emoji": "",
+   "en": "oar",
+   "note": ""
+  },
+  "pedal": {
+   "ar": "دواسة",
+   "emoji": "",
+   "en": "pedal",
+   "note": ""
+  },
   "police_car": {
    "ar": "سيارة شرطة",
    "emoji": "",
    "en": "police car",
    "note": ""
   },
+  "rail": {
+   "ar": "سكة",
+   "emoji": "",
+   "en": "rail",
+   "note": ""
+  },
   "rickshaw": {
    "ar": "ريكشا",
    "emoji": "",
    "en": "rickshaw",
+   "note": ""
+  },
+  "rudder": {
+   "ar": "دفة",
+   "emoji": "",
+   "en": "rudder",
+   "note": ""
+  },
+  "sailboat": {
+   "ar": "قارب شراعي",
+   "emoji": "",
+   "en": "sailboat",
    "note": ""
   },
   "scooter": {
@@ -42395,6 +50344,12 @@
    "en": "seat belt",
    "note": ""
   },
+  "sledge": {
+   "ar": "مزلقة",
+   "emoji": "",
+   "en": "sledge",
+   "note": ""
+  },
   "spare_tire": {
    "ar": "إطار احتياطي",
    "emoji": "",
@@ -42405,6 +50360,12 @@
    "ar": "مقود",
    "emoji": "",
    "en": "steering wheel",
+   "note": ""
+  },
+  "submarine": {
+   "ar": "غواصة",
+   "emoji": "",
+   "en": "submarine",
    "note": ""
   },
   "taxi": {
@@ -42455,6 +50416,18 @@
    "en": "van",
    "note": ""
   },
+  "voyage": {
+   "ar": "رحلة بحرية",
+   "emoji": "",
+   "en": "voyage",
+   "note": ""
+  },
+  "wagon": {
+   "ar": "عربة",
+   "emoji": "",
+   "en": "wagon",
+   "note": ""
+  },
   "wheel": {
    "ar": "عجلة",
    "emoji": "",
@@ -42465,6 +50438,12 @@
    "ar": "زجاج أمامي",
    "emoji": "",
    "en": "windshield",
+   "note": ""
+  },
+  "yacht": {
+   "ar": "يخت",
+   "emoji": "",
+   "en": "yacht",
    "note": ""
   }
  },
@@ -42521,6 +50500,12 @@
    "ar": "عميق",
    "emoji": "",
    "en": "deep",
+   "note": ""
+  },
+  "dock": {
+   "ar": "رصيف",
+   "emoji": "",
+   "en": "dock",
    "note": ""
   },
   "drop": {
@@ -42581,6 +50566,12 @@
    "ar": "مجداف",
    "emoji": "",
    "en": "paddle",
+   "note": ""
+  },
+  "pier": {
+   "ar": "رصيف بحري",
+   "emoji": "",
+   "en": "pier",
    "note": ""
   },
   "pond": {
@@ -42661,6 +50652,12 @@
    "en": "ship",
    "note": ""
   },
+  "shipwreck": {
+   "ar": "حطام سفينة",
+   "emoji": "",
+   "en": "shipwreck",
+   "note": ""
+  },
   "spring": {
    "ar": "عين ماء",
    "emoji": "",
@@ -42702,9 +50699,51 @@
    "emoji": "",
    "en": "well",
    "note": ""
+  },
+  "whirlpool": {
+   "ar": "دوامة ماء",
+   "emoji": "",
+   "en": "whirlpool",
+   "note": ""
   }
  },
  "world.wild_animals": {
+  "alpaca": {
+   "ar": "ألبكة",
+   "emoji": "",
+   "en": "alpaca",
+   "note": ""
+  },
+  "anteater": {
+   "ar": "آكل النمل",
+   "emoji": "",
+   "en": "anteater",
+   "note": ""
+  },
+  "antler": {
+   "ar": "قرن الغزال",
+   "emoji": "",
+   "en": "antler",
+   "note": ""
+  },
+  "armadillo": {
+   "ar": "مدرع",
+   "emoji": "",
+   "en": "armadillo",
+   "note": ""
+  },
+  "baboon": {
+   "ar": "بابون",
+   "emoji": "",
+   "en": "baboon",
+   "note": ""
+  },
+  "badger": {
+   "ar": "غرير",
+   "emoji": "",
+   "en": "badger",
+   "note": ""
+  },
   "bat": {
    "ar": "خفاش",
    "emoji": "",
@@ -42715,6 +50754,12 @@
    "ar": "دب",
    "emoji": "",
    "en": "bear",
+   "note": ""
+  },
+  "beaver": {
+   "ar": "قندس",
+   "emoji": "",
+   "en": "beaver",
    "note": ""
   },
   "bison": {
@@ -42735,10 +50780,22 @@
    "en": "camel",
    "note": ""
   },
+  "cheetah": {
+   "ar": "",
+   "emoji": "",
+   "en": "cheetah",
+   "note": ""
+  },
   "chimpanzee": {
    "ar": "شمبانزي",
    "emoji": "",
    "en": "chimpanzee",
+   "note": ""
+  },
+  "cobra": {
+   "ar": "كوبرا",
+   "emoji": "",
+   "en": "cobra",
    "note": ""
   },
   "crocodile": {
@@ -42753,10 +50810,22 @@
    "en": "deer",
    "note": ""
   },
+  "dinosaur": {
+   "ar": "ديناصور",
+   "emoji": "",
+   "en": "dinosaur",
+   "note": ""
+  },
   "elephant": {
    "ar": "فيل",
    "emoji": "",
    "en": "elephant",
+   "note": ""
+  },
+  "ferret": {
+   "ar": "",
+   "emoji": "",
+   "en": "ferret",
    "note": ""
   },
   "fox": {
@@ -42777,6 +50846,12 @@
    "en": "gazelle",
    "note": ""
   },
+  "gecko": {
+   "ar": "وزغة",
+   "emoji": "",
+   "en": "gecko",
+   "note": ""
+  },
   "giraffe": {
    "ar": "زرافة",
    "emoji": "",
@@ -42789,10 +50864,22 @@
    "en": "gorilla",
    "note": ""
   },
+  "hare": {
+   "ar": "أرنب بري",
+   "emoji": "",
+   "en": "hare",
+   "note": ""
+  },
   "hedgehog": {
    "ar": "قنفذ",
    "emoji": "",
    "en": "hedgehog",
+   "note": ""
+  },
+  "hippo": {
+   "ar": "",
+   "emoji": "",
+   "en": "hippo",
    "note": ""
   },
   "hippopotamus": {
@@ -42805,6 +50892,12 @@
    "ar": "ضبع",
    "emoji": "",
    "en": "hyena",
+   "note": ""
+  },
+  "iguana": {
+   "ar": "إغوانا",
+   "emoji": "",
+   "en": "iguana",
    "note": ""
   },
   "jackal": {
@@ -42825,6 +50918,12 @@
    "en": "koala",
    "note": ""
   },
+  "lemur": {
+   "ar": "ليمور",
+   "emoji": "",
+   "en": "lemur",
+   "note": ""
+  },
   "leopard": {
    "ar": "فهد",
    "emoji": "",
@@ -42841,6 +50940,30 @@
    "ar": "سحلية",
    "emoji": "",
    "en": "lizard",
+   "note": ""
+  },
+  "llama": {
+   "ar": "لاما",
+   "emoji": "",
+   "en": "llama",
+   "note": ""
+  },
+  "lynx": {
+   "ar": "وشق",
+   "emoji": "",
+   "en": "lynx",
+   "note": ""
+  },
+  "meerkat": {
+   "ar": "ميركات",
+   "emoji": "",
+   "en": "meerkat",
+   "note": ""
+  },
+  "mole": {
+   "ar": "خلد",
+   "emoji": "",
+   "en": "mole",
    "note": ""
   },
   "mongoose": {
@@ -42861,16 +50984,40 @@
    "en": "moose",
    "note": ""
   },
+  "newt": {
+   "ar": "سمندل",
+   "emoji": "",
+   "en": "newt",
+   "note": ""
+  },
   "orangutan": {
    "ar": "إنسان الغاب",
    "emoji": "",
    "en": "orangutan",
    "note": ""
   },
+  "otter": {
+   "ar": "قضاعة",
+   "emoji": "",
+   "en": "otter",
+   "note": ""
+  },
   "panda": {
    "ar": "باندا",
    "emoji": "",
    "en": "panda",
+   "note": ""
+  },
+  "panther": {
+   "ar": "فهد أسود",
+   "emoji": "",
+   "en": "panther",
+   "note": ""
+  },
+  "platypus": {
+   "ar": "منقار البط",
+   "emoji": "",
+   "en": "platypus",
    "note": ""
   },
   "polar_bear": {
@@ -42885,16 +51032,52 @@
    "en": "porcupine",
    "note": ""
   },
+  "python": {
+   "ar": "أصلة",
+   "emoji": "",
+   "en": "python",
+   "note": ""
+  },
   "rabbit": {
    "ar": "أرنب",
    "emoji": "",
    "en": "rabbit",
    "note": ""
   },
+  "raccoon": {
+   "ar": "راكون",
+   "emoji": "",
+   "en": "raccoon",
+   "note": ""
+  },
+  "rattlesnake": {
+   "ar": "أفعى جرسية",
+   "emoji": "",
+   "en": "rattlesnake",
+   "note": ""
+  },
+  "rhino": {
+   "ar": "",
+   "emoji": "",
+   "en": "rhino",
+   "note": ""
+  },
   "rhinoceros": {
    "ar": "وحيد القرن",
    "emoji": "",
    "en": "rhinoceros",
+   "note": ""
+  },
+  "skunk": {
+   "ar": "ظربان",
+   "emoji": "",
+   "en": "skunk",
+   "note": ""
+  },
+  "sloth": {
+   "ar": "كسلان",
+   "emoji": "",
+   "en": "sloth",
    "note": ""
   },
   "snake": {
@@ -42909,10 +51092,22 @@
    "en": "squirrel",
    "note": ""
   },
+  "tapir": {
+   "ar": "تابير",
+   "emoji": "",
+   "en": "tapir",
+   "note": ""
+  },
   "tiger": {
    "ar": "نمر",
    "emoji": "",
    "en": "tiger",
+   "note": ""
+  },
+  "toad": {
+   "ar": "علجوم",
+   "emoji": "",
+   "en": "toad",
    "note": ""
   },
   "turtle": {
@@ -42921,10 +51116,28 @@
    "en": "turtle",
    "note": ""
   },
+  "walrus": {
+   "ar": "فظ",
+   "emoji": "",
+   "en": "walrus",
+   "note": ""
+  },
+  "weasel": {
+   "ar": "ابن عرس",
+   "emoji": "",
+   "en": "weasel",
+   "note": ""
+  },
   "wolf": {
    "ar": "ذئب",
    "emoji": "",
    "en": "wolf",
+   "note": ""
+  },
+  "yak": {
+   "ar": "ياك",
+   "emoji": "",
+   "en": "yak",
    "note": ""
   },
   "zebra": {
@@ -42977,6 +51190,12 @@
    "en": "desk drawer",
    "note": ""
   },
+  "employer": {
+   "ar": "صاحب عمل",
+   "emoji": "",
+   "en": "employer",
+   "note": ""
+  },
   "eraser": {
    "ar": "ممحاة",
    "emoji": "",
@@ -43011,6 +51230,12 @@
    "ar": "خوذة",
    "emoji": "",
    "en": "helmet",
+   "note": ""
+  },
+  "internship": {
+   "ar": "تدريب عملي",
+   "emoji": "",
+   "en": "internship",
    "note": ""
   },
   "ladder_tool": {
@@ -43097,6 +51322,12 @@
    "en": "seal",
    "note": ""
   },
+  "shift": {
+   "ar": "مناوبة",
+   "emoji": "",
+   "en": "shift",
+   "note": ""
+  },
   "stamp_pad": {
    "ar": "وسادة ختم",
    "emoji": "",
@@ -43107,6 +51338,18 @@
    "ar": "دباسة",
    "emoji": "",
    "en": "stapler",
+   "note": ""
+  },
+  "supervisor": {
+   "ar": "مشرف",
+   "emoji": "",
+   "en": "supervisor",
+   "note": ""
+  },
+  "teamwork": {
+   "ar": "عمل جماعي",
+   "emoji": "",
+   "en": "teamwork",
    "note": ""
   },
   "time_card": {
