@@ -1,0 +1,327 @@
+branch,en,ar,de,it,pt,nl
+study.exams_study,essay,مقال,Aufsatz,saggio,ensaio,opstel
+study.language_learning,adjective,صفة,Adjektiv,aggettivo,adjetivo,adjectief
+study.language_learning,capital letter,حرف كبير,Großbuchstabe,maiuscola,maiúscula,hoofdletter
+study.language_learning,dialect,لهجة,Dialekt,dialetto,dialeto,dialect
+study.language_learning,flashcard,بطاقة تعليمية,Lernkarte,,,flitskaart
+study.language_learning,foreign language,لغة أجنبية,Fremdsprache,,,
+study.language_learning,listening,استماع,Hörverstehen,ascolto,audição,luisteren
+study.language_learning,masculine,مذكر,maskulin,maschile,masculino,mannelijk
+study.language_learning,mother tongue,لغة أم,Muttersprache,,,moedertaal
+study.language_learning,punctuation,علامات الترقيم,Interpunktion,punteggiatura,pontuação,interpunctie
+study.math,prime number,عدد أولي,Primzahl,,,priemgetal
+study.math,probability,احتمال,Wahrscheinlichkeit,probabilità,probabilidade,waarschijnlijkheid
+study.math,remainder,باقي,Rest,resto,resto,rest
+study.math,square root,جذر تربيعي,Quadratwurzel,radice,raiz,wortel
+study.math,statistics,إحصاء,Statistik,statistica,estatística,statistiek
+study.numbers_time,timezone,منطقة زمنية,Zeitzone,fuso,fuso,tijdzone
+study.prepositions,according to,وفقا لـ,laut,secondo,segundo,volgens
+study.prepositions,against,ضد,gegen,contro,contra,tegen
+study.prepositions,because of,بسبب,wegen,,,wegens
+study.prepositions,beyond,ما وراء,jenseits,oltre,além,voorbij
+study.prepositions,except,ما عدا,außer,eccetto,exceto,behalve
+study.prepositions,including,بما في ذلك,einschließlich,incluso,incluindo,inclusief
+study.prepositions,instead of,بدلا من,anstatt,invece,,
+study.quantities,couple,اثنان,,coppia,casal,
+study.quantities,every,كل,jeder,ogni,cada,elk
+study.quantities,extra,إضافي,extra,extra,extra,extra
+study.quantities,gallon,جالون,Gallone,gallone,galão,gallon
+study.quantities,hectare,هكتار,Hektar,ettaro,hectare,hectare
+study.quantities,inch,بوصة,Zoll,pollice,polegada,duim
+study.quantities,milliliter,ملليلتر,Milliliter,millilitro,mililitro,milliliter
+study.quantities,ounce,أونصة,Unze,oncia,onça,ons
+study.quantities,pound,رطل,Pfund,libbra,libra,pond
+study.quantities,several,عدة,mehrere,diversi,vários,verscheidene
+study.quantities,square meter,متر مربع,Quadratmeter,,,
+study.quantities,tonne,طن,Tonne,tonnellata,tonelada,ton
+study.questions_pron,another,آخر,anderer,altro,outro,ander
+study.questions_pron,anyone,أي شخص,,,,
+study.questions_pron,myself,نفسي,selbst,,,zelf
+study.questions_pron,other,آخر,sonstig,,demais,overig
+study.questions_pron,others,آخرون,übrige,altri,outros,anderen
+study.school,chalk,طباشير,Kreide,gesso,,krijt
+study.school,college,كلية,Hochschule,collegio,faculdade,hogeschool
+study.school,field trip,رحلة مدرسية,Exkursion,gita,excursão,excursie
+study.school,kindergarten,روضة,Kindergarten,asilo,,kleuterschool
+study.school,principal,مدير المدرسة,Schulleiter,preside,diretor,directeur
+study.school,recess,استراحة,Pause,ricreazione,recreio,pauze
+study.school,school bus,حافلة مدرسية,Schulbus,scuolabus,,schoolbus
+study.science_lab,acid,حمض,Säure,acido,ácido,zuur
+study.science_lab,alkali,قلوي,Lauge,alcali,álcali,loog
+study.science_lab,boiling point,درجة الغليان,Siedepunkt,,,
+study.science_lab,chemical,مادة كيميائية,Chemikalie,,,chemicalie
+study.science_lab,conclusion,استنتاج,Schlussfolgerung,conclusione,conclusão,conclusie
+study.science_lab,dissolve,يذيب,auflösen,disciogliere,dissolver,oplossen
+study.science_lab,electric current,تيار كهربائي,,corrente,corrente,stroom
+study.science_lab,evaporation,تبخر,Verdunstung,evaporazione,evaporação,verdamping
+study.science_lab,evidence,دليل,Beweis,prova,evidência,bewijs
+study.science_lab,freezing,تجمد,Gefrieren,congelamento,congelamento,bevriezing
+study.science_lab,friction,احتكاك,Reibung,attrito,fricção,wrijving
+study.science_lab,lens,عدسة,Linse,,lente,lens
+study.science_lab,melting,انصهار,Schmelzen,fusione,fusão,smelting
+study.science_lab,mixture,خليط,Mischung,miscela,mistura,mengsel
+study.science_lab,prism,منشور,Prisma,prisma,prisma,prisma
+study.science_lab,reaction,تفاعل,Reaktion,reazione,reação,reactie
+study.science_lab,sample,عينة,Probe,campione,amostra,monster
+study.science_lab,solution,محلول,Lösung,soluzione,solução,oplossing
+study.science_lab,speed,سرعة,Geschwindigkeit,velocità,velocidade,snelheid
+study.subjects,accounting,المحاسبة,Buchhaltung,contabilità,contabilidade,boekhouding
+study.subjects,algebra,الجبر,Algebra,algebra,álgebra,algebra
+study.subjects,arabic language,اللغة العربية,Arabisch,arabo,árabe,Arabisch
+study.subjects,archaeology,علم الآثار,Archäologie,archeologia,arqueologia,archeologie
+study.subjects,architecture,العمارة,Architektur,architettura,arquitetura,architectuur
+study.subjects,botany,علم النبات,Botanik,botanica,botânica,plantkunde
+study.subjects,calculus,التفاضل والتكامل,,,cálculo,
+study.subjects,commerce,التجارة,Handel,commercio,comércio,handel
+study.subjects,drama,المسرح,Schauspiel,dramma,drama,drama
+study.subjects,english language,اللغة الإنجليزية,Englisch,inglese,inglês,Engels
+study.subjects,ethics,الأخلاق,Ethik,etica,ética,ethiek
+study.subjects,geology,الجيولوجيا,Geologie,geologia,geologia,geologie
+study.subjects,geometry,الهندسة,Geometrie,geometria,geometria,meetkunde
+study.subjects,hindi language,اللغة الهندية,Hindi,hindi,hindi,Hindi
+study.subjects,journalism,الصحافة,Journalismus,giornalismo,jornalismo,journalistiek
+study.subjects,nursing,التمريض,Krankenpflege,infermieristica,enfermagem,verpleegkunde
+study.subjects,sociology,علم الاجتماع,Soziologie,sociologia,sociologia,sociologie
+study.subjects,trigonometry,حساب المثلثات,Trigonometrie,trigonometria,trigonometria,goniometrie
+study.subjects,zoology,علم الحيوان,Zoologie,zoologia,zoologia,dierkunde
+study.verbs_daily,accelerate,يسرّع,beschleunigen,accelerare,acelerar,versnellen
+study.verbs_daily,assume,يفترض,annehmen,presumere,presumir,veronderstellen
+study.verbs_daily,check,يتحقق,nachsehen,verificare,verificar,nakijken
+study.verbs_daily,fall asleep,يغفو,einschlafen,addormentarsi,adormecer,inslapen
+study.verbs_daily,flee,يهرب,fliehen,fuggire,fugir,vluchten
+study.verbs_daily,mention,يذكر,erwähnen,menzionare,mencionar,vermelden
+study.verbs_daily,press,ضغط,pressen,premere,pressionar,indrukken
+study.verbs_daily,repeat,يكرر,wiederholen,ripetere,repetir,herhalen
+study.verbs_daily,wait,ينتظر,warten,aspettare,esperar,wachten
+study.verbs_mind,admire,يعجب,bewundern,ammirare,admirar,bewonderen
+study.verbs_mind,dream,يحلم,träumen,sognare,sonhar,dromen
+study.verbs_mind,expect,يتوقع,erwarten,aspettarsi,aguardar,verwachten
+study.verbs_mind,predict,يتنبأ,vorhersagen,prevedere,prever,voorspellen
+study.verbs_mind,regret,يندم,bereuen,rimpiangere,lamentar,betreuren
+study.verbs_mind,remind,يذكر,erinnern,,,herinneren
+study.verbs_mind,solve,يحل,lösen,risolvere,resolver,oplossen
+study.verbs_mind,suppose,يفترض,vermuten,supporre,supor,vermoeden
+study.verbs_mind,surprise,يفاجئ,überraschen,sorprendere,surpreender,verrassen
+study.verbs_mind,suspect,يشك,verdächtigen,sospettare,suspeitar,verdenken
+study.verbs_mind,worry,يقلق,sorgen,preoccuparsi,preocupar,piekeren
+study.verbs_motion,bend,ينحني,biegen,curvare,,buigen
+study.verbs_motion,bounce,يرتد,abprallen,rimbalzare,quicar,stuiteren
+study.verbs_motion,catch,يلتقط,fangen,acchiappare,apanhar,vangen
+study.verbs_motion,chase,يطارد,nachjagen,rincorrere,,achternazitten
+study.verbs_motion,crawl,يزحف,krabbeln,gattonare,engatinhar,
+study.verbs_motion,escape,يهرب,entkommen,scappare,escapar,ontsnappen
+study.verbs_motion,hurry,يسرع,sputen,,,
+study.verbs_motion,kick,يركل,treten,calciare,chutar,schoppen
+study.verbs_motion,kneel,يركع,knien,inginocchiarsi,ajoelhar,knielen
+study.verbs_motion,roll,يتدحرج,rollen,rotolare,rolar,rollen
+study.verbs_motion,shake,يهز,schütteln,scuotere,sacudir,schudden
+study.verbs_motion,step,يخطو,schreiten,,,stappen
+study.verbs_motion,throw,يرمي,schleudern,scagliare,,gooien
+study.verbs_motion,wander,يتجول,wandern,vagare,vaguear,zwerven
+study.verbs_motion,wave hand,يلوح,winken,salutare,,
+world.birds_insects,centipede,ذات المئة,Hundertfüßer,,,
+world.common_01,action,فعل,Handlung,azione,ação,actie
+world.common_01,additional,إضافي,zusätzlich,aggiuntivo,adicional,aanvullend
+world.common_01,age,عمر,Alter,età,idade,leeftijd
+world.common_01,air,هواء,Luft,aria,ar,lucht
+world.common_01,album,ألبوم,Album,album,álbum,album
+world.common_01,alone,وحيد,allein,solo,sozinho,alleen
+world.common_01,attention,انتباه,Aufmerksamkeit,attenzione,atenção,aandacht
+world.common_01,available,متاح,verfügbar,disponibile,disponível,beschikbaar
+world.common_01,bad,سيء,schlecht,cattivo,mau,slecht
+world.common_01,best,الأفضل,beste,migliore,melhor,beste
+world.common_01,body,جسم,Körper,corpo,corpo,lichaam
+world.common_01,cause,سبب,Ursache,causa,causa,oorzaak
+world.common_01,children,أطفال,Kinder,bambini,crianças,kinderen
+world.common_01,construction,بناء,Bau,costruzione,construção,constructie
+world.common_01,crazy,مجنون,verrückt,pazzo,louco,gek
+world.common_01,culture,ثقافة,Kultur,cultura,cultura,cultuur
+world.common_01,decision,قرار,Entscheidung,decisione,decisão,beslissing
+world.common_01,difference,فرق,Unterschied,differenza,diferença,verschil
+world.common_01,different,مختلف,verschieden,diverso,diferente,verschillend
+world.common_01,director,مدير,Direktor,direttore,diretor,regisseur
+world.common_01,event,حدث,Ereignis,evento,evento,gebeurtenis
+world.common_01,favorite,مفضل,Liebling,preferito,favorito,favoriet
+world.common_01,female,أنثى,weiblich,femminile,feminino,vrouwelijk
+world.common_01,fight,قتال,Kampf,lotta,luta,gevecht
+world.common_01,final,نهائي,endgültig,finale,final,definitief
+world.common_01,food,طعام,Nahrung,cibo,comida,voedsel
+world.common_01,future,مستقبل,Zukunft,futuro,futuro,toekomst
+world.common_01,growth,نمو,Wachstum,crescita,crescimento,groei
+world.common_01,human,بشري,Mensch,umano,humano,mens
+world.common_01,industry,صناعة,Industrie,industria,indústria,industrie
+world.common_01,information,معلومات,Information,informazione,informação,informatie
+world.common_01,king,ملك,König,re,rei,koning
+world.common_01,large,كبير,groß,grande,grande,groot
+world.common_01,level,مستوى,Stufe,livello,nível,niveau
+world.common_01,life,حياة,Leben,vita,vida,leven
+world.common_01,list,قائمة,Liste,elenco,lista,lijst
+world.common_01,little,صغير,klein,piccolo,pequeno,klein
+world.common_01,local,محلي,örtlich,locale,local,lokaal
+world.common_01,main,رئيسي,hauptsächlich,principale,principal,voornaamste
+world.common_01,medical,طبي,medizinisch,medico,médico,medisch
+world.common_01,model,نموذج,Modell,modello,modelo,model
+world.common_01,modern,حديث,modern,moderno,moderno,modern
+world.common_01,moment,لحظة,Augenblick,momento,,moment
+world.common_01,movie,فيلم,Film,film,filme,film
+world.common_01,natural,طبيعي,natürlich,naturale,natural,natuurlijk
+world.common_01,note,ملاحظة,Notiz,appunto,nota,notitie
+world.common_01,past,ماضي,Vergangenheit,passato,passado,verleden
+world.common_01,peace,سلام,Frieden,pace,paz,vrede
+world.common_01,perfect,مثالي,perfekt,perfetto,perfeito,perfect
+world.common_01,performance,أداء,Aufführung,spettacolo,atuação,optreden
+world.common_01,personal,شخصي,persönlich,personale,pessoal,persoonlijk
+world.common_01,place,مكان,Ort,luogo,lugar,plaats
+world.common_01,point,نقطة,Punkt,punto,ponto,punt
+world.common_01,population,سكان,Bevölkerung,popolazione,população,bevolking
+world.common_01,position,موضع,Stellung,posizione,posição,positie
+world.common_01,positive,إيجابي,positiv,positivo,positivo,positief
+world.common_01,pressure,ضغط,Druck,pressione,pressão,druk
+world.common_01,private,خاص,privat,privato,privado,privé
+world.common_01,production,إنتاج,Produktion,produzione,produção,productie
+world.common_01,property,ملكية,Eigentum,proprietà,propriedade,eigendom
+world.common_01,public,عام,öffentlich,pubblico,público,openbaar
+world.common_01,range,نطاق,Bereich,gamma,alcance,bereik
+world.common_01,real,حقيقي,wirklich,reale,real,echt
+world.common_01,recent,حديث,kürzlich,recente,recente,recent
+world.common_01,region,منطقة,Region,regione,região,regio
+world.common_01,response,استجابة,Erwiderung,risposta,resposta,antwoord
+world.common_01,risk,مخاطرة,Risiko,rischio,risco,risico
+world.common_01,rock,صخرة,Fels,roccia,rocha,rots
+world.common_01,role,دور,Rolle,ruolo,papel,rol
+world.common_01,same,نفس,selbe,stesso,mesmo,dezelfde
+world.common_01,section,قسم,Abschnitt,sezione,seção,sectie
+world.common_01,sense,حاسة,Sinn,senso,sentido,zin
+world.common_01,side,جانب,Seite,lato,lado,zijde
+world.common_01,similar,مشابه,ähnlich,simile,semelhante,vergelijkbaar
+world.common_01,situation,وضع,Lage,situazione,situação,situatie
+world.common_01,specific,محدد,spezifisch,specifico,específico,specifiek
+world.common_01,technology,تكنولوجيا,Technologie,tecnologia,tecnologia,technologie
+world.common_01,thing,شيء,Ding,cosa,coisa,ding
+world.common_01,track,مسار,Spur,traccia,pista,spoor
+world.common_01,truth,حقيقة,Wahrheit,verità,verdade,waarheid
+world.common_01,value,قيمة,Wert,valore,valor,waarde
+world.common_01,version,نسخة,Fassung,versione,versão,versie
+world.common_01,western,غربي,westlich,occidentale,ocidental,westers
+world.common_01,wish,أمنية,Wunsch,augurio,voto,wens
+world.countries,afghanistan,أفغانستان,Afghanistan,Afghanistan,Afeganistão,Afghanistan
+world.countries,algeria,الجزائر,Algerien,Algeria,Argélia,Algerije
+world.countries,argentina,الأرجنتين,Argentinien,Argentina,Argentina,Argentinië
+world.countries,bhutan,بوتان,Bhutan,Bhutan,Butão,Bhutan
+world.countries,ethiopia,إثيوبيا,Äthiopien,Etiopia,Etiópia,Ethiopië
+world.countries,greece,اليونان,Griechenland,Grecia,Grécia,Griekenland
+world.countries,kenya,كينيا,Kenia,Kenya,Quénia,Kenia
+world.countries,kuwait,الكويت,Kuwait,Kuwait,Kuwait,Koeweit
+world.countries,lebanon,لبنان,Libanon,Libano,Líbano,Libanon
+world.countries,libya,ليبيا,Libyen,Libia,Líbia,Libië
+world.countries,maldives,المالديف,Malediven,Maldive,Maldivas,Maldiven
+world.countries,mexico,المكسيك,Mexiko,Messico,México,Mexico
+world.countries,nepal,نيبال,Nepal,Nepal,Nepal,Nepal
+world.countries,oman,عمان,Oman,Oman,Omã,Oman
+world.countries,palestine,فلسطين,Palästina,Palestina,Palestina,Palestina
+world.countries,philippines,الفلبين,Philippinen,Filippine,Filipinas,Filipijnen
+world.countries,portugal,البرتغال,Portugal,Portogallo,Portugal,Portugal
+world.countries,qatar,قطر,Katar,Qatar,Catar,Qatar
+world.countries,sudan,السودان,Sudan,Sudan,Sudão,Soedan
+world.countries,sweden,السويد,Schweden,Svezia,Suécia,Zweden
+world.countries,thailand,تايلاند,Thailand,Thailandia,Tailândia,Thailand
+world.countries,tunisia,تونس,Tunesien,Tunisia,Tunísia,Tunesië
+world.countries,ukraine,أوكرانيا,Ukraine,Ucraina,Ucrânia,Oekraïne
+world.countries,vietnam,فيتنام,Vietnam,Vietnam,Vietname,Vietnam
+world.countries,yemen,اليمن,Jemen,Yemen,Iémen,Jemen
+world.environment,touchscreen,شاشة لمس,Touchscreen,touchscreen,touchscreen,aanraakscherm
+world.farm,pesticide,مبيد حشري,Pestizid,pesticida,pesticida,pesticide
+world.farm,plough,محراث,,aratro,,ploeg
+world.farm,rural,ريفي,ländlich,rurale,rural,landelijk
+world.farm,sickle,منجل,Sichel,falce,foice,sikkel
+world.farm,sugarcane,قصب السكر,Zuckerrohr,canna,cana,suikerriet
+world.farm_animals,bull,ثور,Stier,toro,touro,stier
+world.farm_pets,cowshed,حظيرة بقر,Kuhstall,stalla,estábulo,koeienstal
+world.farm_pets,ox,ثور,Ochse,bue,boi,os
+world.farm_pets,stable,إسطبل,Stall,scuderia,cavalariça,paardenstal
+world.farm_pets,veterinarian,طبيب بيطري,Tierarzt,veterinario,veterinário,dierenarts
+world.geography,bog,مستنقع,Moor,torbiera,,veen
+world.geography,canyon,وادٍ عميق,Canyon,canyon,canyon,canyon
+world.geography,cliff,جرف,Klippe,scogliera,penhasco,klif
+world.geography,delta,دلتا,Delta,delta,delta,delta
+world.geography,equator,خط الاستواء,Äquator,equatore,equador,evenaar
+world.geography,glacier,نهر جليدي,Gletscher,ghiacciaio,glaciar,gletsjer
+world.geography,hemisphere,نصف الكرة,Halbkugel,emisfero,hemisfério,halfrond
+world.geography,jungle,غابة استوائية,Dschungel,giungla,selva,jungle
+world.geography,marsh,مستنقع,Sumpf,acquitrino,brejo,
+world.geography,oasis,واحة,Oase,oasi,oásis,oase
+world.geography,peninsula,شبه جزيرة,Halbinsel,penisola,península,schiereiland
+world.geography,strait,مضيق,Meerenge,stretto,estreito,zeestraat
+world.geography,summit,قمة,Spitze,vetta,cimo,top
+world.geography,swamp,مستنقع,Morast,pantano,,
+world.geography,trail,مسار,Pfad,sentiero,trilha,wandelpad
+world.jobs_sports,captain,قائد الفريق,Kapitän,capitano,capitão,kapitein
+world.jobs_sports,cleaner,عامل نظافة,Putzkraft,,limpador,schoonmaker
+world.jobs_sports,goalkeeper,حارس مرمى,Torwart,portiere,,keeper
+world.jobs_sports,interpreter,مترجم فوري,Dolmetscher,interprete,intérprete,tolk
+world.jobs_sports,photographer,مصور,Fotograf,fotografo,fotógrafo,fotograaf
+world.jobs_sports,tournament,بطولة,Turnier,torneo,torneio,toernooi
+world.materials,coal,فحم,Kohle,carbone,carvão,steenkool
+world.materials,diamond,ألماس,Diamant,diamante,diamante,diamant
+world.materials,granite,جرانيت,Granit,granito,granito,graniet
+world.materials,gravel,حصى,Kies,ghiaia,cascalho,grind
+world.materials,jute,جوت,Jute,iuta,juta,jute
+world.materials,linen,كتان,Leinen,lino,linho,linnen
+world.materials,nylon,نايلون,Nylon,nylon,nylon,nylon
+world.materials,petrol,بنزين,Benzin,benzina,gasolina,benzine
+world.materials,polyester,بوليستر,Polyester,poliestere,poliéster,polyester
+world.materials,zinc,زنك,Zink,zinco,zinco,zink
+world.materials_shop,bracelet,سوار,Armband,bracciale,pulseira,armband
+world.materials_shop,earrings,أقراط,Ohrringe,orecchini,brincos,oorbellen
+world.materials_shop,jeweler,صائغ,Juwelier,gioielliere,joalheiro,juwelier
+world.materials_shop,necklace,عقد,Halskette,collana,colar,halsketting
+world.materials_shop,packing,تغليف,Verpackung,imballaggio,embalagem,verpakking
+world.materials_shop,wholesaler,تاجر جملة,Großhändler,grossista,grossista,groothandelaar
+world.plants_trees,bark,لحاء,Rinde,corteccia,casca,schors
+world.plants_trees,flax,كتان,,,,vlas
+world.plants_trees,jasmine,ياسمين,Jasmin,gelsomino,jasmim,jasmijn
+world.plants_trees,lily,زنبق,Lilie,giglio,lírio,lelie
+world.plants_trees,lotus,لوتس,Lotus,loto,lótus,lotus
+world.plants_trees,marigold,قطيفة,Ringelblume,calendula,calêndula,goudsbloem
+world.plants_trees,orchid,أوركيد,Orchidee,orchidea,orquídea,orchidee
+world.plants_trees,shrub,شجيرة,Strauch,arbusto,,
+world.plants_trees,sunflower,دوار الشمس,Sonnenblume,girasole,girassol,zonnebloem
+world.plants_trees,tulip,توليب,Tulpe,tulipano,tulipa,tulp
+world.plants_trees,vine,كرمة,Rebe,vite,videira,wijnstok
+world.plants_trees,willow,صفصاف,Weide,salice,salgueiro,wilg
+world.professions,actor,ممثل,Schauspieler,attore,ator,acteur
+world.professions,barber,حلاق,Barbier,barbiere,barbeiro,barbier
+world.professions,bricklayer,بنّاء,Maurer,muratore,pedreiro,metselaar
+world.professions,clerk,موظف,Angestellter,impiegato,funcionário,bediende
+world.professions,designer,مصمم,Designer,designer,designer,ontwerper
+world.professions,fisherman,صياد,Fischer,pescatore,pescador,visser
+world.professions,hunter,صياد,Jäger,cacciatore,caçador,jager
+world.professions,mason,بناء,Steinmetz,scalpellino,canteiro,steenhouwer
+world.professions,merchant,تاجر,Händler,mercante,mercador,koopman
+world.professions,painter,دهان,Maler,pittore,pintor,schilder
+world.professions,poet,شاعر,Dichter,poeta,poeta,dichter
+world.professions,professor,أستاذ جامعي,Professor,professore,,professor
+world.professions,secretary,سكرتير,Sekretär,segretario,secretário,secretaris
+world.professions,surgeon,جراح,Chirurg,chirurgo,cirurgião,chirurg
+world.professions,welder,لحّام,Schweißer,saldatore,soldador,lasser
+world.safety,evacuation,إخلاء,Evakuierung,evacuazione,evacuação,evacuatie
+world.safety,rescue,إنقاذ,Rettung,salvataggio,resgate,redding
+world.shapes_sizes,bulky,ضخم,sperrig,ingombrante,volumoso,omvangrijk
+world.shapes_sizes,medium,متوسط,mittel,medio,médio,middelmatig
+world.shapes_sizes,petite,صغير الحجم,zierlich,minuta,miúdo,tenger
+world.shapes_sizes,spiral,حلزوني,Spirale,spirale,espiral,spiraal
+world.shapes_sizes,zigzag,متعرج,Zickzack,zigzag,ziguezague,zigzag
+world.space,asteroid,كويكب,Asteroid,asteroide,asteroide,asteroïde
+world.space,constellation,كوكبة,Sternbild,costellazione,constelação,sterrenbeeld
+world.space,mercury,عطارد,Merkur,Mercurio,Mercúrio,Mercurius
+world.space,meteor,شهاب,Meteor,meteora,meteoro,meteoor
+world.space,milky way,درب التبانة,Milchstraße,,,Melkweg
+world.space,neptune,نبتون,Neptun,Nettuno,Neptuno,Neptunus
+world.space,spaceship,مركبة فضائية,Raumschiff,astronave,nave,ruimteschip
+world.space,uranus,أورانوس,Uranus,Urano,Urano,Uranus
+world.space,new moon,هلال جديد,Neumond,,,
+world.space,solar system,المجموعة الشمسية,Sonnensystem,,,zonnestelsel
+world.space,space station,محطة فضائية,Raumstation,,,ruimtestation
+world.geography,north pole,القطب الشمالي,Nordpol,,,noordpool
+world.geography,south pole,القطب الجنوبي,Südpol,,,zuidpool
+world.shapes_sizes,tall building,مبنى شاهق,Hochhaus,grattacielo,,wolkenkrabber
