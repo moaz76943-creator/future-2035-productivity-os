@@ -1,0 +1,532 @@
+branch,en,ar,ps
+study.verbs_daily,plan,يخطط,پلانول
+study.verbs_daily,polish,يلمّع,ځلول
+study.verbs_daily,prepare,يحضّر,تيارول
+study.verbs_daily,prove,يثبت,ثابتول
+study.verbs_daily,pursue,يلاحق,تعقيبول
+study.verbs_daily,reach,يصل إلى,رسېدل
+study.verbs_daily,recognize,يتعرف,پېژندل
+study.verbs_daily,recover,يتعافى,روغېدل
+study.verbs_daily,reduce,يقلل,کمول
+study.verbs_daily,reject,يرفض,ردول
+study.verbs_daily,rejoice,يبتهج,خوشحالېدل
+study.verbs_daily,release,يطلق سراح,آزادول
+study.verbs_daily,remain,يبقى,پاتېدل
+study.verbs_daily,repeat,يكرر,تکرارول
+study.verbs_daily,replace,يستبدل,بدلول
+study.verbs_daily,request,يطلب,غوښتل
+study.verbs_daily,reveal,يكشف,څرګندول
+study.verbs_daily,rotate,يدور,څرخېدل
+study.verbs_daily,rub,يفرك,مږل
+study.verbs_daily,scatter,يبعثر,شيندل
+study.verbs_daily,scratch,يخدش,ګرول
+study.verbs_daily,separate,يفصل,بېلول
+study.verbs_daily,shiver,يرتجف,لړزېدل
+study.verbs_daily,speak,يتكلم,غږېدل
+study.verbs_daily,spill,يسكب,تويول
+study.verbs_daily,split,يشق,چول
+study.verbs_daily,stand,يقف,درېدل
+study.verbs_daily,suffer,يعاني,ځورېدل
+study.verbs_daily,supply,يمد,برابرول
+study.verbs_daily,surround,يحيط,چاپېرول
+study.verbs_daily,tell,يخبر,ويل
+study.verbs_daily,tickle,يدغدغ,تخنول
+study.verbs_daily,tolerate,يتحمل,زغمل
+study.verbs_daily,transform,يحول,اړول
+study.verbs_daily,translate,يترجم,ژباړل
+study.verbs_daily,trim,يقصّ,غوڅول
+study.verbs_daily,twist,يلوي,تاوول
+study.verbs_daily,upset,يزعج,ځورول
+study.verbs_daily,urge,يحث,هڅول
+study.verbs_daily,vanish,يختفي,ورکېدل
+study.verbs_daily,weave,ينسج,اوبدل
+study.verbs_daily,wipe,يمسح,پاکول
+study.verbs_daily,wrap,يلفّ,نغښتل
+study.verbs_mind,agree,يوافق,منل
+study.verbs_mind,consider,يعتبر,ګڼل
+study.verbs_mind,evaluate,يقيم,ارزول
+study.verbs_mind,guess,يخمن,اټکلول
+study.verbs_mind,realize,يدرك,
+study.verbs_mind,regret,يندم,پښېمانېدل
+study.verbs_mind,remind,يذكر,يادول
+study.verbs_mind,solve,يحل,حلول
+study.verbs_mind,suppose,يفترض,انګېرل
+study.verbs_mind,surprise,يفاجئ,حيرانول
+study.verbs_mind,wonder,يتساءل,حيرانېدل
+study.verbs_mind,worry,يقلق,پرېشانېدل
+study.verbs_motion,bend,ينحني,کږېدل
+study.verbs_motion,catch,يلتقط,نيول
+study.verbs_motion,climb,يتسلق,ختل
+study.verbs_motion,crawl,يزحف,څښېدل
+study.verbs_motion,escape,يهرب,تښتېدل
+study.verbs_motion,leave,يغادر,پرېښودل
+study.verbs_motion,move,يتحرك,خوځېدل
+study.verbs_motion,ride,يركب,سپرېدل
+study.verbs_motion,rise,يرتفع,لوړېدل
+study.verbs_motion,roll,يتدحرج,رغړېدل
+study.verbs_motion,shake,يهز,خوځول
+study.verbs_motion,throw,يرمي,غورځول
+study.verbs_motion,turn,يلتف,تاوېدل
+study.verbs_motion,wander,يتجول,ګرځېدل
+world.airport,customs,جمارك,ګمرک
+world.airport,delay,تأخير,ځنډ
+world.airport,land,يهبط,کوزېدل
+world.airport,luggage,أمتعة,سامان
+world.airport,runway,مدرج,ځغاستليکه
+world.airport,visa,تأشيرة,ويزه
+world.birds_insects,beak,منقار,مښوکه
+world.birds_insects,beetle,خنفساء,ګونګټ
+world.birds_insects,feather,ريشة,بڼکه
+world.birds_insects,grasshopper,جندب,ملخ
+world.birds_insects,moth,عثة,پتنګ
+world.birds_insects,nightingale,بلبل,بلبل
+world.birds_insects,ostrich,نعامة,شترمرغ
+world.birds_insects,owl,بومة,کونګ
+world.birds_insects,raven,غراب,کارغه
+world.birds_insects,scorpion,عقرب,لړم
+world.birds_insects,sparrow,عصفور,چڼچڼه
+world.birds_insects,spider,عنكبوت,غڼه
+world.birds_insects,stork,لقلق,لقلق
+world.birds_insects,swallow,سنونو,توتکۍ
+world.birds_insects,wasp,دبور,غومبسه
+world.birds_insects,worm,دودة,چنجی
+world.buildings_places,apartment,شقة,اپارتمان
+world.buildings_places,castle,قلعة,کلا
+world.buildings_places,cemetery,مقبرة,هديره
+world.buildings_places,cinema,سينما,سينما
+world.buildings_places,cottage,كوخ,جونګړه
+world.buildings_places,dome,قبة,ګنبد
+world.buildings_places,factory,مصنع,فابريکه
+world.buildings_places,gallery,معرض,نندارتون
+world.buildings_places,palace,قصر,ماڼۍ
+world.buildings_places,theater,مسرح,تياتر
+world.buildings_places,zoo,حديقة حيوان,ژوبڼ
+world.city_directions,highway,طريق سريع,شاهراه
+world.city_directions,lane,زقاق,کوڅه
+world.city_directions,pedestrian,مشاة,پلی
+world.city_directions,roundabout,دوار,چوک
+world.city_directions,signboard,لافتة,لوحه
+world.city_directions,town,بلدة,ښارګوټی
+world.common_01,action,فعل,کړنه
+world.common_01,additional,إضافي,اضافي
+world.common_01,age,عمر,عمر
+world.common_01,air,هواء,هوا
+world.common_01,album,ألبوم,البوم
+world.common_01,alone,وحيد,يوازې
+world.common_01,amount,كمية,مقدار
+world.common_01,attention,انتباه,پاملرنه
+world.common_01,available,متاح,موجود
+world.common_01,bad,سيء,بد
+world.common_01,best,الأفضل,غوره
+world.common_01,body,جسم,بدن
+world.common_01,case,حالة,حالت
+world.common_01,cause,سبب,لامل
+world.common_01,chance,فرصة,فرصت
+world.common_01,character,شخصية,شخصيت
+world.common_01,children,أطفال,ماشومان
+world.common_01,construction,بناء,رغونه
+world.common_01,crazy,مجنون,لېونی
+world.common_01,culture,ثقافة,کلتور
+world.common_01,decision,قرار,پرېکړه
+world.common_01,difference,فرق,توپير
+world.common_01,different,مختلف,مختلف
+world.common_01,director,مدير,مدير
+world.common_01,district,حي,ناحيه
+world.common_01,effect,تأثير,اغېز
+world.common_01,event,حدث,پېښه
+world.common_01,experience,خبرة,تجربه
+world.common_01,female,أنثى,ښځينه
+world.common_01,fight,قتال,جګړه
+world.common_01,final,نهائي,وروستی
+world.common_01,food,طعام,خواړه
+world.common_01,fun,متعة,ساتېري
+world.common_01,future,مستقبل,راتلونکی
+world.common_01,growth,نمو,وده
+world.common_01,human,بشري,انساني
+world.common_01,idea,فكرة,فکر
+world.common_01,industry,صناعة,صنعت
+world.common_01,information,معلومات,معلومات
+world.common_01,job,وظيفة,دنده
+world.common_01,king,ملك,پاچا
+world.common_01,large,كبير,لوی
+world.common_01,level,مستوى,کچه
+world.common_01,life,حياة,ژوند
+world.common_01,list,قائمة,لړليک
+world.common_01,little,صغير,کوچنی
+world.common_01,local,محلي,ځايي
+world.common_01,main,رئيسي,اصلي
+world.common_01,medical,طبي,طبي
+world.common_01,model,نموذج,بېلګه
+world.common_01,modern,حديث,عصري
+world.common_01,moment,لحظة,شېبه
+world.common_01,movement,حركة,خوځښت
+world.common_01,movie,فيلم,فلم
+world.common_01,natural,طبيعي,طبيعي
+world.common_01,note,ملاحظة,يادښت
+world.common_01,past,ماضي,تېر
+world.common_01,peace,سلام,سوله
+world.common_01,perfect,مثالي,کامل
+world.common_01,performance,أداء,اجرا
+world.common_01,personal,شخصي,شخصي
+world.common_01,picture,صورة,انځور
+world.common_01,place,مكان,ځای
+world.common_01,point,نقطة,ټکی
+world.common_01,population,سكان,نفوس
+world.common_01,position,موضع,موقعيت
+world.common_01,positive,إيجابي,مثبت
+world.common_01,pressure,ضغط,فشار
+world.common_01,private,خاص,خصوصي
+world.common_01,problem,مشكلة,ستونزه
+world.common_01,production,إنتاج,توليد
+world.common_01,property,ملكية,ملکيت
+world.common_01,public,عام,عام
+world.common_01,quick,سريع,چټک
+world.common_01,real,حقيقي,رښتينی
+world.common_01,recent,حديث,تازه
+world.common_01,region,منطقة,سيمه
+world.common_01,relationship,علاقة,اړيکه
+world.common_01,response,استجابة,غبرګون
+world.common_01,risk,مخاطرة,خطر
+world.common_01,rock,صخرة,ګټ
+world.common_01,role,دور,رول
+world.common_01,section,قسم,برخه
+world.common_01,sense,حاسة,حس
+world.common_01,side,جانب,اړخ
+world.common_01,similar,مشابه,ورته
+world.common_01,situation,وضع,وضعيت
+world.common_01,social,اجتماعي,ټولنيز
+world.common_01,specific,محدد,ځانګړی
+world.common_01,style,أسلوب,سبک
+world.common_01,technology,تكنولوجيا,ټکنالوژي
+world.common_01,thing,شيء,شی
+world.common_01,track,مسار,مسير
+world.common_01,truth,حقيقة,رښتيا
+world.common_01,value,قيمة,ارزښت
+world.common_01,version,نسخة,نسخه
+world.common_01,western,غربي,غربي
+world.common_01,wish,أمنية,هيله
+world.countries,afghanistan,أفغانستان,افغانستان
+world.countries,algeria,الجزائر,الجزاير
+world.countries,argentina,الأرجنتين,ارجنټاين
+world.countries,bangladesh,بنغلاديش,بنګلادېش
+world.countries,bhutan,بوتان,بوتان
+world.countries,brazil,البرازيل,برازيل
+world.countries,ethiopia,إثيوبيا,ايتوپيا
+world.countries,greece,اليونان,يونان
+world.countries,indonesia,إندونيسيا,اندونيزيا
+world.countries,jordan,الأردن,اردن
+world.countries,kenya,كينيا,کينيا
+world.countries,kuwait,الكويت,کوېټ
+world.countries,lebanon,لبنان,لبنان
+world.countries,libya,ليبيا,ليبيا
+world.countries,malaysia,ماليزيا,ماليزيا
+world.countries,maldives,المالديف,مالديف
+world.countries,mexico,المكسيك,مکسيکو
+world.countries,morocco,المغرب,مراکش
+world.countries,nepal,نيبال,نيپال
+world.countries,netherlands,هولندا,هالنډ
+world.countries,nigeria,نيجيريا,نايجيريا
+world.countries,oman,عمان,عمان
+world.countries,palestine,فلسطين,فلسطين
+world.countries,philippines,الفلبين,فيليپين
+world.countries,portugal,البرتغال,پرتګال
+world.countries,qatar,قطر,قطر
+world.countries,spain,إسبانيا,هسپانيه
+world.countries,sudan,السودان,سوډان
+world.countries,sweden,السويد,سويډن
+world.countries,switzerland,سويسرا,سويس
+world.countries,thailand,تايلاند,تايلنډ
+world.countries,tunisia,تونس,تونس
+world.countries,ukraine,أوكرانيا,اوکراين
+world.countries,vietnam,فيتنام,ويتنام
+world.countries,yemen,اليمن,يمن
+world.directions,adjacent,مجاور,څنګلوری
+world.directions,adjoining,متاخم,نښتی
+world.directions,ahead,أمام,وړاندې
+world.directions,flank,جناح,بغل
+world.directions,foreground,مقدمة,مخه
+world.directions,heading,اتجاه,لوری
+world.directions,horizontal,أفقي,افقي
+world.directions,intersection,تقاطع,څلورلارې
+world.directions,lateral,جانبي,جانبي
+world.directions,linear,خطي,خطي
+world.directions,margin,هامش,حاشيه
+world.directions,middle,وسط,منځ
+world.directions,opposite,مقابل,مخامخ
+world.directions,orientation,توجيه,لارښوونه
+world.directions,periphery,أطراف,څنډه
+world.directions,perpendicular,عمودي,عمودي
+world.directions,proximity,قرب,نږدېوالی
+world.directions,straight,مباشرة,مستقيم
+world.directions,vicinity,جوار,شاوخوا
+world.directions,zenith,ذروة,اوج
+world.environment,avalanche,انهيار جليدي,برفکوچ
+world.environment,avenue,جادة,جاده
+world.environment,bacteria,بكتيريا,بکتريا
+world.environment,blizzard,عاصفة ثلجية,بوران
+world.environment,crystal,بلورة,بلور
+world.environment,detective,محقق,څېړونکی
+world.environment,dormitory,مهجع,ليليه
+world.environment,drought,جفاف,وچکالي
+world.environment,electron,إلكترون,الکترون
+world.environment,fossil,حفرية,فوسيل
+world.environment,garbage,قمامة,کثافات
+world.environment,gene,جين,جين
+world.environment,green,أخضر بيئي,زرغون
+world.environment,hostel,نزل,مساپرخونه
+world.environment,hurricane,إعصار,
+world.environment,infant,رضيع,تيخور
+world.environment,kiosk,كشك,غرفه
+world.environment,laser,ليزر,ليزر
+world.environment,neutron,نيوترون,نيوترون
+world.environment,nucleus,نواة,هسته
+world.environment,particle,جسيم,ذره
+world.environment,plasma,بلازما,پلازما
+world.environment,plaza,ساحة,ميدان
+world.environment,pollution,تلوث,ککړتيا
+world.environment,protect,يحمي,ساتل
+world.environment,pupil,تلميذ,شاګرد
+world.environment,quarry,محجر,کان
+world.environment,radiation,إشعاع,وړانګه
+world.environment,shed,سقيفة,سايبان
+world.environment,species,نوع,ډول
+world.environment,spectrum,طيف,طيف
+world.environment,tsunami,تسونامي,سونامي
+world.environment,waste,نفايات,ضايعات
+world.environment,whirlwind,دوامة هوائية,بړبوکۍ
+world.farm,fertilizer,سماد,سره
+world.farm,harvest,حصاد,
+world.farm,hay,قش,بوس
+world.farm,irrigation,ري,اوبخور
+world.farm,plough,محراث,قلبه
+world.farm,rural,ريفي,کليوال
+world.farm,sickle,منجل,لور
+world.farm,sugarcane,قصب السكر,ګنی
+world.farm_pets,buffalo,جاموس,مېښه
+world.farm_pets,cowshed,حظيرة بقر,غوجل
+world.farm_pets,mule,بغل,قچر
+world.farm_pets,ox,ثور,غوايی
+world.farm_pets,pony,مهر,ټټو
+world.farm_pets,rooster,ديك,چرګ
+world.farm_pets,stable,إسطبل,طويله
+world.geography,algae,طحلب,اوبړۍ
+world.geography,canal,قناة,کانال
+world.geography,canyon,وادٍ عميق,
+world.geography,cavern,كهف كبير,
+world.geography,cliff,جرف,ګړنګ
+world.geography,coastline,ساحل,
+world.geography,continent,قارة,قاره
+world.geography,glacier,نهر جليدي,يخچال
+world.geography,gorge,مضيق جبلي,تنګی
+world.geography,gulf,خليج,خليج
+world.geography,jungle,غابة استوائية,
+world.geography,lava,حمم,لاوا
+world.geography,marsh,مستنقع,جبه
+world.geography,oasis,واحة,واحه
+world.geography,peninsula,شبه جزيرة,ټاپووزمه
+world.geography,plateau,هضبة,فلات
+world.geography,prairie,سهل عشبي,ورشو
+world.geography,puddle,بركة صغيرة,ډنډوکی
+world.geography,slope,منحدر,ځوړ
+world.geography,strait,مضيق,ابنا
+world.geography,summit,قمة,څوکه
+world.geography,volcano,بركان,اورشيندونکی
+world.hotel_tourism,brochure,كتيب,کتابچه
+world.hotel_tourism,elevator,مصعد,لفټ
+world.hotel_tourism,guide,مرشد سياحي,لارښود
+world.hotel_tourism,monument,نصب تذكاري,څلی
+world.hotel_tourism,reception,استقبال,استقبال
+world.hotel_tourism,room,غرفة فندق,کوټه
+world.hotel_tourism,ruins,آثار,کنډواله
+world.hotel_tourism,souvenir,تذكار,يادګار
+world.hotel_tourism,tour,جولة,چکر
+world.hotel_tourism,traveler,مسافر,مسافر
+world.hotel_tourism,vacation,عطلة,رخصتي
+world.hotel_tourism,view,منظر,منظره
+world.jobs_sports,captain,قائد الفريق,لوبډلمشر
+world.jobs_sports,champion,بطل,اتل
+world.jobs_sports,cleaner,عامل نظافة,صفاکار
+world.jobs_sports,interpreter,مترجم فوري,ژباړن
+world.jobs_sports,photographer,مصور,عکاس
+world.materials,brass,نحاس أصفر,پيتل
+world.materials,bronze,برونز,برونز
+world.materials,cardboard,كرتون,کارتن
+world.materials,ceramic,خزف,سراميک
+world.materials,coal,فحم,سکاره
+world.materials,concrete,خرسانة,کانکريټ
+world.materials,diamond,ألماس,الماس
+world.materials,gemstone,حجر كريم,غمی
+world.materials,gravel,حصى,جغل
+world.materials,lead,رصاص,سرب
+world.materials,linen,كتان,کتان
+world.materials,nylon,نايلون,نايلون
+world.materials,petrol,بنزين,پټرول
+world.materials,zinc,زنك,جست
+world.materials_shop,bracelet,سوار,بنګړی
+world.materials_shop,earrings,أقراط,غوږوالۍ
+world.materials_shop,jeweler,صائغ,زرګر
+world.materials_shop,necklace,عقد,غاړکۍ
+world.materials_shop,ring,خاتم,ګوتمۍ
+world.materials_shop,watch,ساعة يد,ساعت
+world.nature_weather,dew,ندى,پرخه
+world.nature_weather,forecast,توقعات,وړاندوينه
+world.nature_weather,frost,صقيع,کنګل
+world.nature_weather,hail,برد,ږلۍ
+world.nature_weather,humid,رطب,مرطوب
+world.nature_weather,mist,ضباب خفيف,لړه
+world.nature_weather,windy,عاصف,بادي
+world.plants_trees,bamboo,خيزران,بانس
+world.plants_trees,bark,لحاء,پوټکی
+world.plants_trees,bloom,يزهر,غوړېدل
+world.plants_trees,bush,شجيرة,بوټی
+world.plants_trees,cactus,صبار,کاکتوس
+world.plants_trees,grow,ينمو,لويېدل
+world.plants_trees,jasmine,ياسمين,ياسمين
+world.plants_trees,lily,زنبق,سوسن
+world.plants_trees,lotus,لوتس,نيلوفر
+world.plants_trees,oak,بلوط,څېړۍ
+world.plants_trees,petal,بتلة,ګلپاڼه
+world.plants_trees,pine,صنوبر,نښتر
+world.plants_trees,plant,يزرع,کرل
+world.plants_trees,rose,وردة,ګلاب
+world.plants_trees,sapling,شتلة,نيالګی
+world.plants_trees,sprout,برعم,غوټۍ
+world.plants_trees,sunflower,دوار الشمس,لمرګلی
+world.plants_trees,trunk,جذع,تنه
+world.plants_trees,tulip,توليب,لاله
+world.plants_trees,vine,كرمة,تاک
+world.plants_trees,willow,صفصاف,وله
+world.professions,actor,ممثل,اداکار
+world.professions,architect,مهندس معماري,معمار
+world.professions,astronomer,عالم فلك,ستورپوه
+world.professions,barber,حلاق,نايي
+world.professions,blacksmith,حداد,آهنګر
+world.professions,bricklayer,بنّاء,خټګر
+world.professions,chemist,كيميائي,کيمياپوه
+world.professions,clerk,موظف,مامور
+world.professions,cobbler,إسكافي,موچي
+world.professions,designer,مصمم,ډيزاينر
+world.professions,fisherman,صياد,ماهيګير
+world.professions,inspector,مفتش,مفتش
+world.professions,labourer,عامل,مزدور
+world.professions,merchant,تاجر,سوداګر
+world.professions,midwife,قابلة,قابله
+world.professions,painter,دهان,رنګمال
+world.professions,poet,شاعر,شاعر
+world.professions,potter,خزّاف,کلال
+world.professions,professor,أستاذ جامعي,پروفيسور
+world.professions,psychologist,عالم نفس,ارواپوه
+world.professions,secretary,سكرتير,سکرټر
+world.professions,shepherd,راعي,شپون
+world.professions,surgeon,جراح,جراح
+world.professions,weaver,نسّاج,جولا
+world.safety,careful,احذر,محتاط
+world.safety,evacuation,إخلاء,تخليه
+world.safety,lost,ضائع,ورک
+world.safety,rescue,إنقاذ,ژغورنه
+world.safety,slippery,زلق,ښوی
+world.sea_life,seashell,صدفة,صدف
+world.shapes_sizes,bulky,ضخم,
+world.shapes_sizes,curve,منحنى,منحني
+world.shapes_sizes,diagonal,قطري,قطري
+world.shapes_sizes,medium,متوسط,منځنی
+world.shapes_sizes,oval,بيضاوي,بيضوي
+world.shapes_sizes,pattern,نقش,نقش
+world.shapes_sizes,round,مستدير,ګرد
+world.shapes_sizes,size,حجم الشيء,اندازه
+world.shapes_sizes,spiral,حلزوني,مارپېچ
+world.shapes_sizes,tiny,دقيق الحجم,وړوکی
+world.space,astronaut,رائد فضاء,ستورمزلی
+world.space,eclipse,كسوف,کسوف
+world.space,galaxy,مجرة,کهکشان
+world.space,jupiter,المشتري,مشتري
+world.space,mars,المريخ,مريخ
+world.space,mercury,عطارد,عطارد
+world.space,meteor,شهاب,شهاب
+world.space,neptune,نبتون,نپتون
+world.space,orbit,مدار,مدار
+world.space,satellite,قمر صناعي,سپوږمکۍ
+world.space,saturn,زحل,زحل
+world.space,universe,كون,کاينات
+world.space,uranus,أورانوس,اورانوس
+world.space,venus,الزهرة,زهره
+world.sports_fitness,bowling,بولينغ,بولينګ
+world.sports_fitness,boxing,ملاكمة,باکسينګ
+world.sports_fitness,fit,لائق بدنياً,تکړه
+world.sports_fitness,gymnastics,جمباز,جمناستيک
+world.sports_fitness,hockey,هوكي,هاکي
+world.sports_fitness,jogging,هرولة,ځغاسته
+world.sports_fitness,judo,جودو,جوډو
+world.sports_fitness,kabaddi,كابادي,کبډي
+world.sports_fitness,lap,لفة,دور
+world.sports_fitness,loser,خاسر,بايلونکی
+world.sports_fitness,marathon,ماراثون,ماراتون
+world.sports_fitness,match,مباراة,سيالي
+world.sports_fitness,referee,حكم,لوبڅار
+world.sports_fitness,soccer,كرة القدم,فوټبال
+world.sports_fitness,stamina,قدرة التحمل,زغم
+world.sports_fitness,trainer,مدرب لياقة,
+world.sports_fitness,trophy,كأس,جام
+world.sports_fitness,walk,مشي,مزل
+world.sports_fitness,wrestling,مصارعة,پهلواني
+world.sports_fitness,yoga,يوغا,يوګا
+world.transport_travel,cargo,شحنة,بار
+world.transport_travel,journey,رحلة طويلة,سفر
+world.transport_travel,railway,سكة حديد,پټلۍ
+world.transport_travel,toll,رسوم الطريق,محصول
+world.vehicles,brake,فرامل,برېک
+world.vehicles,checkpoint,نقطة تفتيش,پاټک
+world.vehicles,clutch,دبرياج,کلچ
+world.vehicles,gear,ناقل الحركة,ګېر
+world.vehicles,helicopter,مروحية,چورلکه
+world.vehicles,horn,منبه سيارة,هارن
+world.vehicles,motorcycle,دراجة نارية,موټرسايکل
+world.vehicles,rickshaw,ريكشا,ريکشا
+world.vehicles,scooter,سكوتر,سکوټر
+world.vehicles,submarine,غواصة,اوبتل
+world.vehicles,tire,إطار سيارة,ټاير
+world.vehicles,wagon,عربة,ګاډۍ
+world.water_sea,anchor,مرساة,لنګر
+world.water_sea,current,تيار مائي,بهير
+world.water_sea,dam,سد,بند
+world.water_sea,dock,رصيف,
+world.water_sea,drop,قطرة,څاڅکی
+world.water_sea,foam,رغوة,ځګ
+world.water_sea,paddle,مجداف,چپو
+world.water_sea,pond,بركة,ډنډ
+world.water_sea,raft,طوف,جاله
+world.water_sea,sail,شراع,بادبان
+world.water_sea,stream,جدول,وياله
+world.water_sea,well,بئر,څاه
+world.water_sea,whirlpool,دوامة ماء,ګرداب
+world.wild_animals,antler,قرن الغزال,ښکر
+world.wild_animals,bat,خفاش,شاپرک
+world.wild_animals,cheetah,فهد,چيتا
+world.wild_animals,crocodile,تمساح,تمساح
+world.wild_animals,dinosaur,ديناصور,ډايناسور
+world.wild_animals,frog,ضفدع,چونګښه
+world.wild_animals,gazelle,ظبي,
+world.wild_animals,gorilla,غوريلا,ګوريلا
+world.wild_animals,hyena,ضبع,کفتار
+world.wild_animals,jackal,ابن آوى,ګيدړ
+world.wild_animals,kangaroo,كنغر,کانګرو
+world.wild_animals,koala,كوالا,کوالا
+world.wild_animals,leopard,فهد,پړانګ
+world.wild_animals,lizard,سحلية,چرمښکۍ
+world.wild_animals,panda,باندا,پانډا
+world.wild_animals,porcupine,شيهم,شکوڼ
+world.wild_animals,rhino,وحيد القرن,کرګدن
+world.wild_animals,squirrel,سنجاب,سنجاب
+world.wild_animals,tiger,نمر,ببر
+world.wild_animals,zebra,حمار وحشي,زيبرا
+world.workplace_tools,badge,شارة,نښان
+world.workplace_tools,bulldozer,جرافة,بلډوزر
+world.workplace_tools,crane,رافعة,جرثقيل
+world.workplace_tools,employer,صاحب عمل,کارفرما
+world.workplace_tools,generator,مولد كهرباء,جنراتور
+world.workplace_tools,marker,قلم تحديد,مارکر
+world.workplace_tools,seal,ختم,مهر
+world.workplace_tools,shift,مناوبة,نوبت
+world.workplace_tools,supervisor,مشرف,څارونکی
+world.workplace_tools,uniform,زي موحد,يونيفورم
+world.workplace_tools,wheelbarrow,عربة يد,کراچۍ
