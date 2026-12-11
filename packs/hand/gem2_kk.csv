@@ -1,0 +1,497 @@
+branch,en,ar,kk
+common.ideas,adventure,,шытырман оқиға
+common.ideas,appearance,,сыртқы келбет
+common.ideas,beginning,,бастама
+common.ideas,behavior,,мінез-құлық
+common.ideas,belief,,
+common.ideas,bundle,,
+common.ideas,business,,кәсіпкерлік
+common.ideas,contrast,,қарама-қарсылық
+common.ideas,creature,,тіршілік иесі
+common.ideas,defeat,,жеңіліс
+common.ideas,detail,,егжей-тегжей
+common.ideas,discovery,,ашылым
+common.ideas,favor,,жақсылық
+common.ideas,feature,,
+common.ideas,gap,,алшақтық
+common.ideas,glory,,
+common.ideas,hint,,тұспал
+common.ideas,impression,,
+common.ideas,instruction,,нұсқаулық
+common.ideas,issue,,
+common.ideas,landscape,,табиғат көрінісі
+common.ideas,loyalty,,
+common.ideas,mess,,бейберекеттік
+common.ideas,mold,,зең
+common.ideas,obstacle,,
+common.ideas,occasion,,орайлы сәт
+common.ideas,pace,,қарқын
+common.ideas,reality,,
+common.ideas,reflection,,шағылыс
+common.ideas,shortcut,,төте жол
+common.ideas,speech,,сөз сөйлеу
+common.ideas,virtue,,ізгілік
+common.objects,beacon,,шамшырақ
+common.objects,bean,,
+common.objects,bin,,
+common.objects,board,,
+common.objects,crate,,ағаш жәшік
+common.objects,dye,,бояғыш
+common.objects,flask,,құты
+common.objects,gadget,,шағын құрылғы
+common.objects,hide,,
+common.objects,load,,
+common.objects,purse,,
+common.objects,wand,,сиқырлы таяқша
+common.objects,wick,,білте
+common.people,buyer,,
+common.people,volunteer,,ерікті
+common.qualities,awake,,ояу
+common.qualities,bare,,жалаңаш
+common.qualities,chilly,,салқын
+common.qualities,crisp,,қытырлақ
+common.qualities,dusty,,шаңды
+common.qualities,elastic,,серпімді
+common.qualities,fertile,,құнарлы
+common.qualities,fluffy,,үлпілдек
+common.qualities,gritty,,түйіршікті
+common.qualities,icy,,мұзды
+common.qualities,lukewarm,,жылымық
+common.qualities,misty,,
+common.qualities,muddy,,батпақты
+common.qualities,murky,,лайлы
+common.qualities,plump,,толықша
+common.qualities,rusty,,тат басқан
+common.qualities,silky,,жібектей
+common.qualities,sleepy,,ұйқылы
+common.qualities,sloppy,,ұқыпсыз
+common.qualities,tangled,,шатасқан
+common.qualities,wrinkled,,мыжылған
+common.verbs,freeze,,мұздау
+home.appliances,air fryer,,аэрогриль
+home.appliances,ceiling fan,,төбе желдеткіші
+home.appliances,coffee maker,,кофе қайнатқыш
+home.appliances,electric oven,,электр пеші
+home.appliances,exhaust fan,,сорғыш желдеткіш
+home.appliances,extension board,,
+home.appliances,gas stove,,газ плитасы
+home.appliances,induction cooker,,индукциялық плита
+home.appliances,mixer grinder,,электр ұнтақтағыш
+home.appliances,rice cooker,,күріш пісіргіш
+home.appliances,voltage stabilizer,,кернеу тұрақтандырғыш
+home.appliances,water dispenser,,су үлестіргіш
+home.bathroom,bath mug,,шомылу ожауы
+home.bathroom,bath soap,,шомылу сабыны
+home.bathroom,bathrobe,,шомылу халаты
+home.bathroom,bathroom shelf,,жуынатын бөлме сөресі
+home.bathroom,bathroom slippers,,жуынатын бөлме тәпішкесі
+home.bathroom,dental floss,,
+home.bathroom,hand towel,,қол сүлгісі
+home.bathroom,liquid soap,,
+home.bathroom,loofah,,жөке
+home.bathroom,scrub brush,,тазалау щеткасы
+home.bathroom,shower head,,душ басы
+home.bathroom,toilet brush,,әжетхана щеткасы
+home.bathroom,toilet paper,,әжетхана қағазы
+home.bathroom,toilet seat,,әжетхана орындығы
+home.bedding_laundry,bed linen,,төсек жабдығы
+home.bedding_laundry,bleach,,ағартқыш
+home.bedding_laundry,clean sheets,,таза жаймалар
+home.bedding_laundry,comforter,,қалың көрпе
+home.bedding_laundry,dirty clothes,,кір киімдер
+home.bedding_laundry,fitted sheet,,резеңкелі жайма
+home.bedding_laundry,fold clothes,,киім бүктеу
+home.bedding_laundry,hand wash clothes,,киімді қолмен жуу
+home.bedding_laundry,hang clothes,,киім жаю
+home.bedding_laundry,iron the clothes,,киім үтіктеу
+home.bedding_laundry,laundry bag,,кір салатын қап
+home.bedding_laundry,mosquito net,,масахана
+home.bedding_laundry,neck pillow,,мойын жастығы
+home.bedding_laundry,squeeze clothes,,киім сығу
+home.bedding_laundry,washing powder,,
+home.bedroom,bed frame,,кереует жақтауы
+home.bedroom,bedroom door,,жатын бөлме есігі
+home.bedroom,bedroom slippers,,жатын бөлме тәпішкесі
+home.bedroom,bedside lamp,,
+home.bedroom,mattress cover,,матрас тысы
+home.bedroom,night dress,,ұйқы көйлегі
+home.bedroom,sleep mask,,ұйқы маскасы
+home.bedroom,sleeping bag,,ұйықтайтын қап
+home.bedroom,wall mirror,,қабырға айнасы
+home.colors,mauve,,бозғылт күлгін
+home.colors,periwinkle,,көкшіл күлгін
+home.cooking_tools,baking mold,,пісіру қалыбы
+home.cooking_tools,bottle opener,,бөтелке ашқыш
+home.cooking_tools,griddle,,жалпақ таба
+home.cooking_tools,knife sharpener,,пышақ қайрағыш
+home.cooking_tools,masher,,езгіш
+home.cooking_tools,mixing bowl,,араластыру ыдысы
+home.cooking_tools,non-stick pan,,күймейтін таба
+home.cooking_tools,pizza cutter,,пицца кескіш
+home.cooking_tools,serving spoon,,тағам салатын қасық
+home.cooking_tools,steamer,,бумен пісіргіш
+home.cooking_tools,tea strainer,,шай сүзгісі
+home.decor_light,decorative plate,,сәндік тәрелке
+home.decor_light,fairy lights,,сәндік шамдар
+home.decor_light,floor lamp,,еден шамы
+home.decor_light,flower arrangement,,гүл композициясы
+home.decor_light,mirror frame,,айна жақтауы
+home.decor_light,oil lamp,,майшам
+home.decor_light,paper lantern,,қағаз шамшырақ
+home.decor_light,tea light,,шағын балауыз шам
+home.decor_light,wall art,,қабырға суреті
+home.doors_windows,bell button,,қоңырау түймесі
+home.doors_windows,door mat,,есік төсеніші
+home.doors_windows,doormat,,есік алды кілемшесі
+home.doors_windows,doorstep,,
+home.doors_windows,exit door,,
+home.doors_windows,mosquito screen,,маса торы
+home.doors_windows,skylight,,шатыр терезесі
+home.doors_windows,sliding door,,жылжымалы есік
+home.doors_windows,window frame,,терезе жақтауы
+home.doors_windows,window glass,,терезе әйнегі
+home.doors_windows,window grill,,терезе торы
+home.electronics,charging cable,,қуаттау кабелі
+home.electronics,earbuds,,сымсыз құлаққап
+home.electronics,fitness tracker,,фитнес-білезік
+home.electronics,game controller,,ойын пульті
+home.electronics,laptop bag,,ноутбук сөмкесі
+home.electronics,phone case,,телефон қабы
+home.electronics,screen protector,,экран қорғағыш
+home.electronics,sim card,,сим-карта
+home.electronics,smart speaker,,ақылды колонка
+home.electronics,smart tv,,ақылды теледидар
+home.electronics,voice assistant,,дауыстық көмекші
+home.electronics,wireless mouse,,сымсыз тінтуір
+home.furniture,bean bag,,қап-орындық
+home.furniture,computer chair,,компьютер орындығы
+home.furniture,dining chair,,асхана орындығы
+home.furniture,floor cushion,,еден жастығы
+home.furniture,highchair,,балалар тамақтандыру орындығы
+home.furniture,sofa set,,жұмсақ жиһаз жиынтығы
+home.furniture,swing chair,,әткеншек орындық
+home.furniture,tv stand,,теледидар тұғыры
+home.furniture,wall unit,,қабырға жиһазы
+home.furniture,wooden chest,,ағаш сандық
+home.garden_clean,backyard,,артқы аула
+home.garden_clean,bird feeder,,құс жемсауыты
+home.garden_clean,birdhouse,,құс ұясы
+home.garden_clean,broom,,
+home.garden_clean,cobweb,,өрмекші торы
+home.garden_clean,floor cleaner,,еден жуғыш сұйықтық
+home.garden_clean,gardening gloves,,бақша қолғабы
+home.garden_clean,hose,,
+home.garden_clean,kennel,,ит үйшігі
+home.garden_clean,mop bucket,,еден жуу шелегі
+home.garden_clean,spray bottle,,бүріккіш бөтелке
+home.garden_clean,sprinkler,,су бүріккіш
+home.garden_clean,sweeping,,
+home.garden_clean,window cleaner,,әйнек тазартқыш
+home.house_rooms,acorn,,емен жаңғағы
+home.house_rooms,basin,,леген
+home.house_rooms,buckle,,тоға
+home.house_rooms,canvas,,кенеп
+home.house_rooms,cork,,тығын
+home.house_rooms,dressing room,,киіну бөлмесі
+home.house_rooms,first floor,,бірінші қабат
+home.house_rooms,furnace,,балқыту пеші
+home.house_rooms,ground floor,,төменгі қабат
+home.house_rooms,home office,,үй кеңсесі
+home.house_rooms,landlord,,
+home.house_rooms,lobby,,кіреберіс зал
+home.house_rooms,mailbox,,пошта жәшігі
+home.house_rooms,master bedroom,,негізгі жатын бөлме
+home.house_rooms,pail,,кішкене шелек
+home.house_rooms,playroom,,ойын бөлмесі
+home.house_rooms,rack,,металл сөре
+home.house_rooms,sitting room,,
+home.house_rooms,stairwell,,баспалдақ алаңы
+home.house_rooms,tenant,,жалға алушы
+home.house_rooms,threshold,,табалдырық
+home.house_rooms,top floor,,жоғарғы қабат
+home.kitchen,casserole dish,,пісіруге арналған ыдыс
+home.kitchen,citrus juicer,,цитрус сыққыш
+home.kitchen,coffee grinder,,кофе тартқыш
+home.kitchen,compost bin,,компост жәшігі
+home.kitchen,dish rack,,ыдыс кептіргіш
+home.kitchen,dish soap,,ыдыс жуғыш сұйықтық
+home.kitchen,dish towel,,ас үй сүлгісі
+home.kitchen,double boiler,,су моншасы
+home.kitchen,espresso machine,,эспрессо аппараты
+home.kitchen,food processor,,ас үй комбайны
+home.kitchen,garlic press,,сарымсақ езгіш
+home.kitchen,ice cube tray,,мұз қатыратын қалып
+home.kitchen,kitchen counter,,ас үй үстелшесі
+home.kitchen,kitchen shears,,ас үй қайшысы
+home.kitchen,kitchen timer,,ас үй таймері
+home.kitchen,lunch box,,түскі ас қорабы
+home.kitchen,mandoline,,көкөніс турағыш
+home.kitchen,measuring spoon,,өлшеуіш қасық
+home.kitchen,muffin tin,,кекс қалыбы
+home.kitchen,mug,,саптыаяқ
+home.kitchen,parchment paper,,пергамент қағазы
+home.kitchen,pastry brush,,қамыр жаққыш щетка
+home.kitchen,pie dish,,бәліш қалыбы
+home.kitchen,range hood,,ас үй сорғышы
+home.kitchen,roasting pan,,қақтап пісіру табасы
+home.kitchen,salt and pepper,,тұз бен бұрыш
+home.kitchen,serving dish,,тағам салатын табақ
+home.kitchen,sink,,шұңғылша
+home.kitchen,slotted spoon,,кепсер
+home.kitchen,soup bowl,,сорпа кесесі
+home.kitchen,spice box,,дәмдеуіш қорабы
+home.kitchen,spice rack,,дәмдеуіш сөресі
+home.kitchen,springform pan,,ажырамалы пісіру қалыбы
+home.kitchen,stand mixer,,қамыр илегіш миксер
+home.kitchen,storage container,,сақтау контейнері
+home.kitchen,waffle iron,,вафли пісіргіш
+home.living,air freshener,,ауа сергіткіш
+home.living,coaster,,шыныаяқ астылығы
+home.living,family photo,,отбасылық сурет
+home.living,floor mat,,еден төсеніші
+home.living,magazine rack,,журнал сөресі
+home.living,newspaper rack,,газет сөресі
+home.living,ottoman,,пуфик
+home.living,recliner,,демалыс креслосы
+home.living,sitting area,,отыру аймағы
+home.living,slipcover,,жиһаз қабы
+home.living,sofa cover,,диван жапқышы
+home.living,throw blanket,,
+home.living,throw pillow,,сәндік жастық
+home.living,upholstery,,жиһаз қаптамасы
+home.living,wall paint,,қабырға бояуы
+home.tools_repair,adhesive tape,,жабысқақ таспа
+home.tools_repair,anvil,,төс
+home.tools_repair,axle,,
+home.tools_repair,bellows,,көрік
+home.tools_repair,blade,,пышақ жүзі
+home.tools_repair,clamp,,
+home.tools_repair,cord,,
+home.tools_repair,crowbar,,сүймен
+home.tools_repair,electrical tape,,оқшаулағыш таспа
+home.tools_repair,gauge,,өлшегіш
+home.tools_repair,hacksaw,,темір ара
+home.tools_repair,hand drill,,қол бұрғысы
+home.tools_repair,keychain,,кілт салпыншағы
+home.tools_repair,knob,,
+home.tools_repair,lever,,иінтірек
+home.tools_repair,loom,,тоқыма станогы
+home.tools_repair,mallet,,ағаш балға
+home.tools_repair,metal file,,егеу
+home.tools_repair,paint can,,бояу банкісі
+home.tools_repair,pestle,,келсап
+home.tools_repair,pin,,түйреуіш
+home.tools_repair,pipe wrench,,құбыр кілті
+home.tools_repair,plaster,,сылақ
+home.tools_repair,putty knife,,шпатель
+home.tools_repair,reel,,шығыршық
+home.tools_repair,repair shop,,жөндеу шеберханасы
+home.tools_repair,rivet,,тойтарма шеге
+home.tools_repair,rod,,өзек
+home.tools_repair,safety goggles,,
+home.tools_repair,spindle,,ұршық
+home.tools_repair,spoke,,шабақ
+home.tools_repair,spool,,жіп орауыш
+home.tools_repair,strap,,қайыс
+home.tools_repair,tank,,резервуар
+home.tools_repair,thimble,,оймақ
+home.tools_repair,tong,,
+home.tools_repair,trowel,,сылақ қалағы
+home.tools_repair,vise,,қыспақ
+home.tools_repair,wall plug,,дюбель
+home.tools_repair,winch,,шығыр
+home.tools_repair,yoke,,мойынтұрық
+life.appearance,bangs,,кекіл
+life.appearance,black eyes,,қара көз
+life.appearance,blond hair,,сары шаш
+life.appearance,chubby,,томпақ
+life.appearance,dark skin,,қараторы тері
+life.appearance,dimples,,бет шұңқырлары
+life.appearance,elderly,,
+life.appearance,fair skin,,ақшыл тері
+life.appearance,gray hair,,бурыл шаш
+life.appearance,middle-aged,,орта жастағы
+life.appearance,straight hair,,түзу шаш
+life.body_health,antibiotic,,антибиотик
+life.body_health,bleed,,қанау
+life.body_health,blister,,күлдіреуік
+life.body_health,blush,,қызару
+life.body_health,body temperature,,дене қызуы
+life.body_health,callus,,күс
+life.body_health,cerebellum,,мишық
+life.body_health,concussion,,ми шайқалуы
+life.body_health,cramp,,құрысу
+life.body_health,dandruff,,қайызғақ
+life.body_health,dehydration,,сусыздану
+life.body_health,dermatitis,,дерматит
+life.body_health,dimple,,бет шұңқыры
+life.body_health,eardrum,,дабыл жарғағы
+life.body_health,earlobe,,құлақ сырғалығы
+life.body_health,healthy diet,,дұрыс тамақтану
+life.body_health,hiccup,,ықылық
+life.body_health,kneecap,,тізе тобығы
+life.body_health,knuckle,,саусақ буыны
+life.body_health,ligament,,байлам
+life.body_health,lymph,,лимфа
+life.body_health,malnutrition,,дұрыс тамақтанбау
+life.body_health,mental health,,психикалық денсаулық
+life.body_health,nostril,,танау
+life.body_health,pancreas,,ұйқы безі
+life.body_health,pant,,ентігу
+life.body_health,rehabilitation,,оңалту
+life.body_health,scalp,,бас терісі
+life.body_health,scar,,тыртық
+life.body_health,snore,,қорылдау
+life.body_health,spit,,түкіру
+life.body_health,sugar level,,қант деңгейі
+life.body_health,tonsil,,бадамша без
+life.body_health,wink,,көз қысу
+life.clothing,abaya,,абая
+life.clothing,dungarees,,
+life.clothing,kurta,,курта
+life.clothing,lace,,шілтер
+life.clothing,nightgown,,түнгі көйлек
+life.clothing,peacoat,,қысқа пальто
+life.clothing,pinafore,,сарафан
+life.clothing,saree,,сари
+life.clothing,school uniform,,мектеп формасы
+life.clothing,shoelace,,аяқ киім бауы
+life.clothing,smock,,жұмыс алжапқышы
+life.clothing,thermal top,,терможейде
+life.clothing,track pants,,спорттық шалбар
+life.clothing,utility jacket,,көп қалталы күрте
+life.cooking_methods,blend,,
+life.cooking_methods,brew,,шай демдеу
+life.cooking_methods,deep fry,,көп майда қуыру
+life.cooking_methods,defrost,,еріту
+life.cooking_methods,fill,,салма салу
+life.cooking_methods,grate,,үккіштен өткізу
+life.cooking_methods,grind,,ұнтақтау
+life.cooking_methods,pressure cook,,қысыммен пісіру
+life.cooking_methods,roll dough,,қамыр жаю
+life.cooking_methods,saute,,жеңіл қуыру
+life.cooking_methods,simmer,,баяу қайнату
+life.cooking_methods,soak,,жібіту
+life.cooking_methods,spread,,жағу
+life.cooking_methods,squeeze,,сығу
+life.cooking_methods,strain,,сүзу
+life.daily_routine,allocate,,үлестіру
+life.daily_routine,burnout,,кәсіби қажу
+life.daily_routine,dawdle,,уақыт созу
+life.daily_routine,multitask,,көп міндетті қатар орындау
+life.daily_routine,procrastinate,,кейінге қалдыру
+life.daily_routine,reset,,қайта баптау
+life.daily_routine,sanitize,,залалсыздандыру
+life.daily_routine,unplug,,желіден ажырау
+life.dairy_bakery,bread basket,,нан себеті
+life.dairy_bakery,bread roll,,
+life.dairy_bakery,brown bread,,қара нан
+life.dairy_bakery,cheddar,,чеддер
+life.dairy_bakery,cheese slice,,ірімшік тілімі
+life.dairy_bakery,condensed milk,,қойылтылған сүт
+life.dairy_bakery,cottage cheese,,
+life.dairy_bakery,cupcake,,кекс
+life.dairy_bakery,curd,,қатық
+life.dairy_bakery,fresh cream,,жаңа кілегей
+life.dairy_bakery,lassi,,ласси
+life.dairy_bakery,pita bread,,пита наны
+life.dairy_bakery,powdered milk,,құрғақ сүт
+life.dairy_bakery,sour cream,,
+life.dairy_bakery,sourdough,,ашытқы қамыр
+life.drinks,cardamom tea,,кардамон шайы
+life.drinks,cold water,,суық су
+life.drinks,drinking water,,ауыз су
+life.drinks,energy drink,,энергетикалық сусын
+life.drinks,fruit juice,,жеміс шырыны
+life.drinks,ginger tea,,зімбір шайы
+life.drinks,herbal tea,,шөп шайы
+life.drinks,iced tea,,салқын шай
+life.drinks,instant coffee,,еритін кофе
+life.drinks,lemon water,,лимонды су
+life.drinks,milk tea,,сүтті шай
+life.drinks,rose water drink,,раушан сусыны
+life.drinks,sugarcane juice,,қант қамысы шырыны
+life.drinks,tea bag,,шай қалташасы
+life.drinks,warm water,,жылы су
+life.feelings,awe,,имену
+life.feelings,chuckle,,мырс ету
+life.feelings,confusion,,абдырау
+life.feelings,dislike,,ұнатпау
+life.feelings,distress,,
+life.feelings,frown,,қабақ түю
+life.feelings,giggle,,сықылықтап күлу
+life.feelings,grin,,кең жымию
+life.feelings,guilt,,
+life.feelings,mercy,,мейірім
+life.feelings,moan,,ыңырсу
+life.feelings,mood,,көңіл-күй
+life.feelings,scowl,,түнеру
+life.feelings,sob,,өксіп жылау
+life.feelings,sulk,,бұртию
+life.feelings,temper,,қызу мінез
+life.feelings,wince,,шытыну
+life.feelings,zeal,,құлшыныс
+life.food_drink,canned,,консервіленген
+life.food_drink,cornflakes,,жүгері үлпегі
+life.food_drink,honeycomb,,кәрез
+life.food_drink,marinate,,маринадтау
+life.food_drink,oatmeal,,сұлы ботқасы
+life.food_drink,pepper,,
+life.food_drink,preserve,,
+life.greetings_manners,acknowledge,,мойындау
+life.greetings_manners,commend,,мадақтау
+life.greetings_manners,dignity,,абырой
+life.greetings_manners,diplomacy,,дипломатия
+life.greetings_manners,discreet,,ұстамды
+life.greetings_manners,esteem,,
+life.greetings_manners,farewell,,қоштасу
+life.greetings_manners,fine,,
+life.greetings_manners,formal,,ресми
+life.greetings_manners,formality,,ресмилік
+life.greetings_manners,gesture,,ишара
+life.greetings_manners,introduction,,
+life.greetings_manners,manners,,әдеп
+life.greetings_manners,mister,,
+life.greetings_manners,okay,,
+life.greetings_manners,politeness,,сыпайылық
+life.greetings_manners,praise,,мадақ
+life.hobbies,baking,,тәтті пісіру
+life.hobbies,ballet,,балет
+life.hobbies,bike riding,,
+life.hobbies,blogging,,блог жүргізу
+life.hobbies,coin collecting,,тиын жинау
+life.hobbies,horse riding,,атқа міну
+life.hobbies,kayaking,,байдаркамен есу
+life.hobbies,parade,,шеру
+life.hobbies,rehearsal,,репетиция
+life.hobbies,riddle,,
+life.hobbies,rock climbing,,жартасқа өрмелеу
+life.hobbies,scoreboard,,есеп таблосы
+life.hobbies,solving puzzles,,басқатырғыш шешу
+life.hobbies,spotlight,,прожектор
+life.hobbies,stamp collecting,,марка жинау
+life.hobbies,watching movies,,фильм көру
+life.kids_play,coloring pencils,,түрлі-түсті қарындаштар
+life.kids_play,fishbowl,,дөңгелек аквариум
+life.kids_play,play clay,,ермексаз
+life.kids_play,rattle,,сылдырмақ
+life.kids_play,rocking horse,,тербелмелі ат
+life.kids_play,sandcastle,,құм қамал
+life.kids_play,see-saw,,тербелмелі әткеншек
+life.kids_play,snowman,,аққала
+life.kids_play,spinning top,,зырылдауық
+life.kids_play,tag game,,қуаласпақ
+life.kids_play,toy box,,ойыншық жәшігі
+life.kids_play,toy train,,ойыншық пойыз
+life.meat_fish,broiler,,бройлер тауығы
+life.meat_fish,camel meat,,түйе еті
+life.meat_fish,chicken leg,,тауық сирағы
+life.meat_fish,dried fish,,кептірілген балық
+life.meat_fish,grilled fish,,грильде пісірілген балық
+life.meat_fish,meat shop,,ет дүкені
+life.meat_fish,meatloaf,,ет орамасы
+life.meat_fish,ribs,,
+life.medical,allergy medicine,,аллергия дәрісі
+life.medical,checkup,,медициналық тексеру
+life.medical,clot,,қан ұйығы
+life.medical,cure,,шипа

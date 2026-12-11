@@ -1,0 +1,501 @@
+branch,en,ar,ta
+common.ideas,gossip,,புறணி
+common.ideas,mess,,அலங்கோலம்
+common.ideas,mold,,பூஞ்சணம்
+common.ideas,rhyme,,இயைபு
+common.ideas,stress,,
+common.objects,beacon,,
+common.objects,bead,,பாசிமணி
+common.objects,bin,,
+common.objects,dye,,சாயம்
+common.objects,gadget,,சிறு கருவி
+common.objects,hide,,விலங்குத் தோல்
+common.qualities,awake,,விழித்திருக்கும்
+common.qualities,bare,,
+common.qualities,chilly,,குளிரான
+common.qualities,crisp,,மொறுமொறுப்பான
+common.qualities,dusty,,தூசி படிந்த
+common.qualities,fluffy,,பஞ்சுபோன்ற
+common.qualities,foggy,,மூடுபனியான
+common.qualities,gritty,,கரகரப்பான
+common.qualities,icy,,உறைபனியான
+common.qualities,lukewarm,,வெதுவெதுப்பான
+common.qualities,misty,,பனிப்படர்ந்த
+common.qualities,murky,,கலங்கலான
+common.qualities,silky,,பட்டுப்போன்ற
+common.qualities,sleepy,,தூக்கக் கலக்கமான
+common.qualities,sloppy,,அக்கறையற்ற
+common.qualities,stormy,,புயல் வீசும்
+common.qualities,tangled,,
+home.appliances,air fryer,,காற்றுப் பொரிப்பான்
+home.appliances,coffee maker,,காபி தயாரிப்பான்
+home.appliances,electric oven,,மின்சார ஓவன்
+home.appliances,exhaust fan,,காற்று வெளியேற்றி
+home.appliances,extension board,,மின் நீட்டிப்புப் பலகை
+home.appliances,gas stove,,எரிவாயு அடுப்பு
+home.appliances,induction cooker,,தூண்டல் அடுப்பு
+home.appliances,mixer grinder,,அரவை இயந்திரம்
+home.appliances,rice cooker,,சாதம் சமைப்பான்
+home.appliances,voltage stabilizer,,மின்னழுத்த நிலைப்படுத்தி
+home.appliances,water dispenser,,குடிநீர் வழங்கி
+home.bathroom,bath mug,,குளியல் குவளை
+home.bathroom,bath soap,,குளியல் சோப்பு
+home.bathroom,bathrobe,,
+home.bathroom,bathroom shelf,,குளியலறை அலமாரி
+home.bathroom,bathroom slippers,,குளியலறை செருப்பு
+home.bathroom,dental floss,,பல் சுத்திகரிப்பு நூல்
+home.bathroom,hand towel,,கைத் துண்டு
+home.bathroom,liquid soap,,திரவ சோப்பு
+home.bathroom,loofah,,குளியல் நார்
+home.bathroom,scrub brush,,தேய்ப்புத் தூரிகை
+home.bathroom,shower head,,ஷவர் முனை
+home.bathroom,toilet brush,,கழிப்பறைத் தூரிகை
+home.bathroom,toilet paper,,கழிப்பறைக் காகிதம்
+home.bathroom,toilet seat,,கழிப்பறை இருக்கை
+home.bedding_laundry,bed linen,,படுக்கை விரிப்புகள்
+home.bedding_laundry,clean sheets,,சுத்தமான விரிப்புகள்
+home.bedding_laundry,comforter,,கனமான போர்வை
+home.bedding_laundry,dirty clothes,,அழுக்குத் துணிகள்
+home.bedding_laundry,fitted sheet,,இறுக்கமான படுக்கை விரிப்பு
+home.bedding_laundry,fold clothes,,துணிகளை மடித்தல்
+home.bedding_laundry,hand wash clothes,,கையால் துணி துவைத்தல்
+home.bedding_laundry,hang clothes,,துணிகளைக் காயப்போடுதல்
+home.bedding_laundry,iron the clothes,,துணிகளை இஸ்திரி செய்தல்
+home.bedding_laundry,laundry bag,,சலவைத் துணிப்பை
+home.bedding_laundry,neck pillow,,கழுத்துத் தலையணை
+home.bedding_laundry,squeeze clothes,,துணிகளைப் பிழிதல்
+home.bedding_laundry,washing powder,,
+home.bedroom,bed frame,,கட்டில் சட்டகம்
+home.bedroom,bedroom door,,படுக்கையறைக் கதவு
+home.bedroom,bedroom slippers,,படுக்கையறை செருப்பு
+home.bedroom,bedside lamp,,படுக்கை விளக்கு
+home.bedroom,mattress cover,,மெத்தை உறை
+home.bedroom,night dress,,
+home.bedroom,sleep mask,,தூக்கக் கண்மூடி
+home.bedroom,sleeping bag,,தூக்கப் பை
+home.bedroom,wall mirror,,சுவர் கண்ணாடி
+home.colors,alabaster,,வெண்பளிங்கு நிறம்
+home.colors,mauve,,வெளிறிய ஊதா
+home.colors,slate,,அடர் சாம்பல் நிறம்
+home.cooking_tools,baking mold,,பேக்கிங் அச்சு
+home.cooking_tools,bottle opener,,பாட்டில் திறப்பான்
+home.cooking_tools,knife sharpener,,கத்தி தீட்டி
+home.cooking_tools,mixing bowl,,கலக்கும் கிண்ணம்
+home.cooking_tools,non-stick pan,,ஒட்டாத வாணலி
+home.cooking_tools,pizza cutter,,பிட்சா வெட்டி
+home.cooking_tools,serving spoon,,பரிமாறும் கரண்டி
+home.cooking_tools,steamer,,நீராவிப் பாத்திரம்
+home.cooking_tools,tea strainer,,தேநீர் வடிகட்டி
+home.decor_light,decorative plate,,அலங்காரத் தட்டு
+home.decor_light,fairy lights,,அலங்கார மின்விளக்குகள்
+home.decor_light,floor lamp,,தரை விளக்கு
+home.decor_light,flower arrangement,,மலர் அலங்காரம்
+home.decor_light,mirror frame,,கண்ணாடிச் சட்டகம்
+home.decor_light,oil lamp,,எண்ணெய் விளக்கு
+home.decor_light,paper lantern,,காகித விளக்கு
+home.decor_light,tea light,,சிறு மெழுகுவர்த்தி
+home.decor_light,wall art,,சுவர் ஓவியம்
+home.doors_windows,bell button,,அழைப்பு மணிப் பொத்தான்
+home.doors_windows,exit door,,வெளியேறும் கதவு
+home.doors_windows,mosquito screen,,
+home.doors_windows,skylight,,கூரைச் சாளரம்
+home.doors_windows,sliding door,,நகரும் கதவு
+home.doors_windows,window frame,,சாளரச் சட்டகம்
+home.doors_windows,window glass,,சாளரக் கண்ணாடி
+home.doors_windows,window grill,,சாளரக் கம்பி
+home.electronics,charging cable,,மின்னேற்றக் கம்பி
+home.electronics,earbuds,,காது ஒலிப்பான்
+home.electronics,fitness tracker,,உடற்பயிற்சி கண்காணிப்பி
+home.electronics,game controller,,விளையாட்டுக் கட்டுப்படுத்தி
+home.electronics,laptop bag,,மடிக்கணினிப் பை
+home.electronics,phone case,,அலைபேசி உறை
+home.electronics,screen protector,,திரைப் பாதுகாப்பு உறை
+home.electronics,sim card,,சிம் அட்டை
+home.electronics,smart speaker,,திறன் ஒலிபெருக்கி
+home.electronics,smart tv,,திறன் தொலைக்காட்சி
+home.electronics,voice assistant,,குரல் உதவியாளர்
+home.electronics,wireless mouse,,கம்பியில்லா சுட்டி
+home.furniture,bean bag,,பீன் பேக் இருக்கை
+home.furniture,computer chair,,கணினி நாற்காலி
+home.furniture,dining chair,,உணவு மேசை நாற்காலி
+home.furniture,floor cushion,,தரை மெத்தை
+home.furniture,highchair,,குழந்தை உயர நாற்காலி
+home.furniture,sofa set,,சோபா தொகுப்பு
+home.furniture,swing chair,,
+home.furniture,tv stand,,தொலைக்காட்சி மேடை
+home.furniture,wall unit,,சுவர் அலமாரி
+home.garden_clean,bird feeder,,பறவைத் தீவனப் பாத்திரம்
+home.garden_clean,broom,,
+home.garden_clean,floor cleaner,,தரை சுத்திகரிப்பான்
+home.garden_clean,gardening gloves,,தோட்டக்கலை கையுறைகள்
+home.garden_clean,hose,,
+home.garden_clean,kennel,,நாய்க் கூண்டு
+home.garden_clean,mop bucket,,தரை துடைப்பு வாளி
+home.garden_clean,spray bottle,,தெளிப்புப் பாட்டில்
+home.garden_clean,window cleaner,,கண்ணாடி சுத்திகரிப்பான்
+home.house_rooms,acorn,,ஓக் கொட்டை
+home.house_rooms,buckle,,
+home.house_rooms,canvas,,ஓவியத் துணி
+home.house_rooms,dressing room,,
+home.house_rooms,first floor,,முதல் தளம்
+home.house_rooms,ground floor,,தரைத்தளம்
+home.house_rooms,gutter,,மழைநீர் வடிகால்
+home.house_rooms,home office,,வீட்டு அலுவலகம்
+home.house_rooms,master bedroom,,முதன்மைப் படுக்கையறை
+home.house_rooms,sitting room,,
+home.house_rooms,stairwell,,படிக்கட்டுப் பகுதி
+home.house_rooms,top floor,,மேல் தளம்
+home.kitchen,casserole dish,,மூடியுள்ள சமையல் பாத்திரம்
+home.kitchen,citrus juicer,,எலுமிச்சை சாறு பிழிப்பான்
+home.kitchen,coffee grinder,,காபி அரைப்பான்
+home.kitchen,compost bin,,உரத் தொட்டி
+home.kitchen,dish rack,,பாத்திர அடுக்கு
+home.kitchen,dish soap,,பாத்திரம் கழுவும் திரவம்
+home.kitchen,dish towel,,பாத்திரம் துடைக்கும் துண்டு
+home.kitchen,dishwasher,,
+home.kitchen,double boiler,,இரட்டைக் கொதிகலன்
+home.kitchen,espresso machine,,எஸ்பிரெசோ இயந்திரம்
+home.kitchen,food processor,,உணவு தயாரிப்பு இயந்திரம்
+home.kitchen,garlic press,,பூண்டு நசுக்கி
+home.kitchen,ice cube tray,,பனிக்கட்டித் தட்டு
+home.kitchen,kitchen counter,,சமையலறை மேடை
+home.kitchen,kitchen scale,,சமையலறை தராசு
+home.kitchen,kitchen shears,,சமையலறை கத்தரிக்கோல்
+home.kitchen,kitchen timer,,சமையல் நேரங்காட்டி
+home.kitchen,lunch box,,மதிய உணவுப் பெட்டி
+home.kitchen,mandoline,,காய்கறி சீவி
+home.kitchen,measuring spoon,,அளவு கரண்டி
+home.kitchen,muffin tin,,மஃபின் அச்சு
+home.kitchen,mug,,கைப்பிடிக் குவளை
+home.kitchen,parchment paper,,சமையல் காகிதம்
+home.kitchen,pastry brush,,சமையல் தூரிகை
+home.kitchen,pie dish,,பை சுடும் தட்டு
+home.kitchen,ramekin,,சிறு பேக்கிங் கிண்ணம்
+home.kitchen,range hood,,சமையலறை புகைப்போக்கி
+home.kitchen,roasting pan,,வறுக்கும் தட்டு
+home.kitchen,salt and pepper,,உப்பும் மிளகும்
+home.kitchen,serving dish,,பரிமாறும் பாத்திரம்
+home.kitchen,sink,,பாத்திரம் கழுவும் தொட்டி
+home.kitchen,slotted spoon,,துளைக்கரண்டி
+home.kitchen,soup bowl,,சூப் கிண்ணம்
+home.kitchen,spice box,,மசாலா பெட்டி
+home.kitchen,spice rack,,மசாலா அடுக்கு
+home.kitchen,springform pan,,கழற்றக்கூடிய கேக் அச்சு
+home.kitchen,stand mixer,,மாவு கலக்கும் இயந்திரம்
+home.kitchen,storage container,,சேமிப்புக் கொள்கலன்
+home.kitchen,waffle iron,,வாஃபிள் சுடும் இயந்திரம்
+home.living,air freshener,,நறுமணத் தெளிப்பான்
+home.living,coaster,,குவளைத் தட்டு
+home.living,family photo,,குடும்பப் புகைப்படம்
+home.living,floor mat,,தரை விரிப்பு
+home.living,magazine rack,,இதழ் அடுக்கு
+home.living,newspaper rack,,செய்தித்தாள் அடுக்கு
+home.living,ottoman,,கால் வைக்கும் இருக்கை
+home.living,power outlet,,மின் இணைப்புத் துளை
+home.living,recliner,,சாய்வு நாற்காலி
+home.living,sitting area,,அமரும் பகுதி
+home.living,slipcover,,இருக்கை உறை
+home.living,sofa cover,,சோபா உறை
+home.living,throw blanket,,சோபா போர்வை
+home.living,throw pillow,,அலங்காரத் தலையணை
+home.living,upholstery,,இருக்கை மெத்தை வேலை
+home.living,wall paint,,சுவர் வண்ணப்பூச்சு
+home.tools_repair,adhesive tape,,ஒட்டுநாடா
+home.tools_repair,beam,,உத்திரம்
+home.tools_repair,bellows,,துருத்தி
+home.tools_repair,blade,,கத்தி அலகு
+home.tools_repair,electrical tape,,மின்சார ஒட்டுநாடா
+home.tools_repair,hacksaw,,இரும்பு அறுக்கும் ரம்பம்
+home.tools_repair,hand drill,,கைத் துளையிடி
+home.tools_repair,knob,,
+home.tools_repair,metal file,,அரம்
+home.tools_repair,paint can,,வண்ணப்பூச்சு டப்பா
+home.tools_repair,pin,,குண்டூசி
+home.tools_repair,pipe wrench,,குழாய்த் திருகி
+home.tools_repair,putty knife,,பட்டி தடவும் கத்தி
+home.tools_repair,reel,,சுருள் உருளை
+home.tools_repair,repair shop,,பழுதுபார்க்கும் கடை
+home.tools_repair,rivet,,கடையாணி
+home.tools_repair,safety goggles,,
+home.tools_repair,spindle,,தக்களி
+home.tools_repair,spoke,,சக்கர ஆரம்
+home.tools_repair,stake,,முளைக்குச்சி
+home.tools_repair,stitch,,
+home.tools_repair,thimble,,விரல் கவசம்
+home.tools_repair,vise,,பிடிப்பான்
+home.tools_repair,wall plug,,சுவர் ஆணி உறை
+home.tools_repair,winch,,பாரம் தூக்கி
+life.appearance,bangs,,நெற்றி முடி
+life.appearance,black eyes,,கருவிழிகள்
+life.appearance,blond hair,,பொன்னிற முடி
+life.appearance,dark skin,,கருமை நிறத் தோல்
+life.appearance,fair skin,,வெண்மை நிறத் தோல்
+life.appearance,freckles,,முகப்புள்ளிகள்
+life.appearance,gray hair,,நரை முடி
+life.appearance,straight hair,,நேர் முடி
+life.body_health,body temperature,,உடல் வெப்பநிலை
+life.body_health,bruise,,கன்றிய காயம்
+life.body_health,callus,,காய்ப்பு
+life.body_health,earlobe,,காது மடல்
+life.body_health,flu,,சளிக்காய்ச்சல்
+life.body_health,freckle,,முகப்புள்ளி
+life.body_health,healthy diet,,ஆரோக்கியமான உணவுமுறை
+life.body_health,limb,,அவயவம்
+life.body_health,mental health,,மனநலம்
+life.body_health,pant,,மூச்சிரைத்தல்
+life.body_health,physiotherapy,,இயன்முறை மருத்துவம்
+life.body_health,sugar level,,சர்க்கரை அளவு
+life.clothing,activewear,,
+life.clothing,beanie,,கம்பளித் தொப்பி
+life.clothing,coveralls,,முழு வேலை உடை
+life.clothing,dungarees,,பட்டைக் காற்சட்டை
+life.clothing,earmuffs,,காது வெப்பக் கவசம்
+life.clothing,neckerchief,,கழுத்துக் குட்டை
+life.clothing,nightgown,,இரவு அங்கி
+life.clothing,peacoat,,கம்பளி மேலங்கி
+life.clothing,pinafore,,
+life.clothing,school uniform,,பள்ளிச் சீருடை
+life.clothing,smock,,தளர்வான மேற்சட்டை
+life.clothing,suspenders,,காற்சட்டைப் பட்டை
+life.clothing,thermal top,,வெப்ப உள்சட்டை
+life.clothing,thobe,,அரபு நீளங்கி
+life.clothing,track pants,,உடற்பயிற்சி காற்சட்டை
+life.clothing,utility jacket,,பயன்பாட்டு மேற்சட்டை
+life.cooking_methods,deep fry,,எண்ணெயில் பொரித்தல்
+life.cooking_methods,pressure cook,,அழுத்தத்தில் சமைத்தல்
+life.cooking_methods,roll dough,,மாவு திரட்டுதல்
+life.daily_routine,burnout,,பணிச் சோர்வு
+life.daily_routine,dawdle,,காலந்தாழ்த்துதல்
+life.daily_routine,multitask,,பலபணி செய்தல்
+life.daily_routine,procrastinate,,தள்ளிப்போடுதல்
+life.daily_routine,sanitize,,கிருமி நீக்கம் செய்தல்
+life.daily_routine,unplug,,மின்னணுத் தொடர்பு துண்டித்தல்
+life.dairy_bakery,bread basket,,ரொட்டிக் கூடை
+life.dairy_bakery,bread roll,,சிறு ரொட்டி
+life.dairy_bakery,brown bread,,பழுப்பு ரொட்டி
+life.dairy_bakery,cheddar,,செடார் பாலாடைக்கட்டி
+life.dairy_bakery,cheese slice,,பாலாடைக்கட்டித் துண்டு
+life.dairy_bakery,condensed milk,,சுண்டிய பால்
+life.dairy_bakery,cottage cheese,,
+life.dairy_bakery,fresh cream,,
+life.dairy_bakery,pita bread,,பிட்டா ரொட்டி
+life.dairy_bakery,powdered milk,,பால் பொடி
+life.dairy_bakery,sour cream,,புளிப்புப் பாலாடை
+life.dairy_bakery,sourdough,,புளித்த மாவு ரொட்டி
+life.drinks,cardamom tea,,ஏலக்காய் தேநீர்
+life.drinks,cold water,,குளிர்ந்த நீர்
+life.drinks,drinking water,,குடிநீர்
+life.drinks,energy drink,,ஆற்றல் பானம்
+life.drinks,fruit juice,,பழச்சாறு
+life.drinks,ginger tea,,இஞ்சித் தேநீர்
+life.drinks,herbal tea,,மூலிகைத் தேநீர்
+life.drinks,iced tea,,குளிர் தேநீர்
+life.drinks,instant coffee,,உடனடி காபி
+life.drinks,lemon water,,எலுமிச்சை நீர்
+life.drinks,milk tea,,பால் தேநீர்
+life.drinks,rose water drink,,பன்னீர் பானம்
+life.drinks,sugarcane juice,,கரும்புச்சாறு
+life.drinks,tea bag,,தேநீர் பை
+life.drinks,warm water,,வெதுவெதுப்பான நீர்
+life.family_traits,filial,,பெற்றோருக்குக் கீழ்ப்படிந்த
+life.feelings,chuckle,,மெல்லச் சிரித்தல்
+life.feelings,dislike,,வெறுப்பு
+life.feelings,frown,,நெற்றி சுருக்குதல்
+life.feelings,giggle,,கிளுகிளுவெனச் சிரித்தல்
+life.feelings,grin,,அகன்ற புன்னகை
+life.feelings,groan,,முனகுதல்
+life.feelings,moan,,வேதனை முனகல்
+life.feelings,scowl,,கடுகடுத்தல்
+life.feelings,sulk,,முகம் தூக்குதல்
+life.feelings,wince,,வலியால் சுளித்தல்
+life.food_drink,hotdog,,ஹாட் டாக்
+life.greetings_manners,discreet,,
+life.hobbies,bike riding,,
+life.hobbies,blogging,,வலைப்பதிவு எழுதுதல்
+life.hobbies,coin collecting,,நாணயச் சேகரிப்பு
+life.hobbies,rock climbing,,பாறை ஏறுதல்
+life.hobbies,solving puzzles,,புதிர்களை விடுவித்தல்
+life.hobbies,stamp collecting,,அஞ்சல்தலை சேகரிப்பு
+life.hobbies,watching movies,,திரைப்படம் பார்த்தல்
+life.kids_play,coloring pencils,,வண்ணப் பென்சில்கள்
+life.kids_play,play clay,,விளையாட்டுக் களிமண்
+life.kids_play,rocking horse,,ஆடும் குதிரை
+life.kids_play,sandcastle,,மணல் கோட்டை
+life.kids_play,see-saw,,ஏற்ற இறக்கப் பலகை
+life.kids_play,spinning top,,பம்பரம்
+life.kids_play,tag game,,தொட்டுப் பிடிக்கும் விளையாட்டு
+life.kids_play,teddy bear,,பஞ்சுக் கரடி பொம்மை
+life.kids_play,toy box,,பொம்மைப் பெட்டி
+life.kids_play,toy train,,பொம்மை ரயில்
+life.meat_fish,broiler,,இறைச்சிக் கோழி
+life.meat_fish,camel meat,,ஒட்டக இறைச்சி
+life.meat_fish,chicken leg,,கோழிக்கால்
+life.meat_fish,dried fish,,கருவாடு
+life.meat_fish,grilled fish,,சுட்ட மீன்
+life.meat_fish,meat shop,,இறைச்சிக் கடை
+life.meat_fish,meatloaf,,இறைச்சி ரொட்டி
+life.medical,allergy medicine,,ஒவ்வாமை மருந்து
+life.medical,clot,,இரத்த உறைவு
+life.medical,cure,,
+life.medical,doctor appointment,,மருத்துவர் சந்திப்பு நேரம்
+life.medical,emergency room,,அவசர சிகிச்சைப் பிரிவு
+life.medical,herbal medicine,,மூலிகை மருந்து
+life.medical,operating room,,அறுவை சிகிச்சை அறை
+life.medical,sick leave,,மருத்துவ விடுப்பு
+life.personal_care,aftershave,,சவரத்திற்குப் பிந்தைய திரவம்
+life.personal_care,body lotion,,உடல் ஈரப்பதக் கிரீம்
+life.personal_care,face mask cream,,முகப்பூச்சு கிரீம்
+life.personal_care,hair clip,,தலைமுடி கவ்வி
+life.personal_care,hair gel,,தலைமுடி ஜெல்
+life.personal_care,lip balm,,உதட்டுத் தைலம்
+life.personal_care,manicure,,கைநகப் பராமரிப்பு
+life.personal_care,moisturizer,,
+life.personal_care,shaving cream,,சவரக் கிரீம்
+life.personal_care,shower gel,,குளியல் ஜெல்
+life.personal_care,sunglasses,,வெயில் கண்ணாடி
+life.personal_care,talcum powder,,முகப் பவுடர்
+life.personality,easygoing,,எளிதில் பழகும்
+life.produce,artichoke,,ஆர்டிசோக்
+life.produce,arugula,,அருகுலா கீரை
+life.produce,bitter gourd,,பாகற்காய்
+life.produce,blueberry,,அவுரிநெல்லி
+life.produce,bottle gourd,,
+life.produce,brussels sprout,,பிரஸ்ஸல்ஸ் முளைக்கோசு
+life.produce,citrus,,எலுமிச்சை இனப் பழங்கள்
+life.produce,corn on the cob,,சுட்ட மக்காச்சோளம்
+life.produce,cranberry,,குருதிநெல்லி
+life.produce,curry leaves,,கறிவேப்பிலை
+life.produce,custard apple,,சீத்தாப்பழம்
+life.produce,dragon fruit,,டிராகன் பழம்
+life.produce,fenugreek leaves,,வெந்தயக் கீரை
+life.produce,fruit basket,,பழக்கூடை
+life.produce,grapefruit,,கிரேப்ஃப்ரூட்
+life.produce,kale,,கேல் கீரை
+life.produce,leek,,லீக் வெங்காயம்
+life.produce,legume,,பயறு வகை
+life.produce,parsnip,,பார்ஸ்னிப் கிழங்கு
+life.produce,persimmon,,பெர்சிமன் பழம்
+life.produce,plantain,,வாழைக்காய்
+life.produce,raw mango,,மாங்காய்
+life.produce,rhubarb,,ருபார்ப் தண்டு
+life.produce,ridge gourd,,பீர்க்கங்காய்
+life.produce,shallot,,சின்ன வெங்காயம்
+life.produce,soursop,,முள்ளுச்சீத்தா
+life.produce,spring onion,,வெங்காயத்தாள்
+life.produce,star fruit,,நட்சத்திரப் பழம்
+life.produce,tuber,,கிழங்கு
+life.produce,watercress,,நீர்க்கீரை
+life.produce,zest,,பழத்தோல் துருவல்
+life.relationships,breadwinner,,குடும்பத்தைக் காப்பவர்
+life.relationships,fiance,,நிச்சயிக்கப்பட்ட மணமகன்
+life.relationships,stepdaughter,,கணவரின் மகள்
+life.relationships,stepson,,கணவரின் மகன்
+life.relationships,toddler,,தளர்நடைக் குழந்தை
+life.restaurant,a la carte,,தனித்தனி உணவுப் பட்டியல்
+life.restaurant,al dente,,மிதமாக வேகவைத்தது
+life.restaurant,caterer,,விருந்து ஏற்பாட்டாளர்
+life.restaurant,special dish,,
+life.senses,light weight,,
+life.senses,slippery feel,,வழுவழுப்பான
+life.senses,spicy taste,,காரமான சுவை
+life.senses,whisper sound,,கிசுகிசுப்பு
+life.shopping,cash on delivery,,பொருள் பெறும்போது பணம்
+life.shopping,cashback,,பணம் திரும்பப் பெறுதல்
+life.shopping,clearance,,இருப்புத் தீர்வு விற்பனை
+life.shopping,impulse buy,,திடீர் கொள்முதல்
+life.shopping,in stock,,இருப்பில் உள்ளது
+life.shopping,installment,,தவணை
+life.shopping,markdown,,விலை குறைப்பு
+life.shopping,new arrival,,புதிய வரவு
+life.shopping,out of stock,,இருப்பு இல்லை
+life.shopping,price tag,,விலை அட்டை
+life.shopping,reimbursement,,செலவுத் திருப்பிச் செலுத்தல்
+life.shopping,second hand,,பயன்படுத்திய பொருள்
+life.shopping,shopping bag,,கடைப் பை
+life.shopping,total price,,மொத்த விலை
+life.spices_grains,basmati rice,,பாசுமதி அரிசி
+life.spices_grains,bay leaf,,பிரியாணி இலை
+life.spices_grains,black gram,,உளுந்து
+life.spices_grains,brown rice,,பழுப்பு அரிசி
+life.spices_grains,brown sugar,,நாட்டுச் சர்க்கரை
+life.spices_grains,caraway,,சீமைச் சீரகம்
+life.spices_grains,carom seeds,,ஓமம்
+life.spices_grains,cayenne pepper,,சிவப்புக் கார மிளகாய்
+life.spices_grains,chia seed,,சியா விதை
+life.spices_grains,coriander seeds,,மல்லி விதை
+life.spices_grains,corn flour,,சோள மாவு
+life.spices_grains,couscous,,குஸ்குஸ்
+life.spices_grains,dried ginger,,சுக்கு
+life.spices_grains,galangal,,சித்தரத்தை
+life.spices_grains,garam masala,,கரம் மசாலா
+life.spices_grains,gram flour,,கடலை மாவு
+life.spices_grains,horseradish,,கார முள்ளங்கி
+life.spices_grains,kidney beans,,ராஜ்மா
+life.spices_grains,mace,,ஜாதிபத்திரி
+life.spices_grains,marjoram,,மருவு
+life.spices_grains,mung beans,,பாசிப்பயறு
+life.spices_grains,poppy seeds,,கசகசா
+life.spices_grains,red chili powder,,மிளகாய்த்தூள்
+life.spices_grains,rock salt,,இந்துப்பு
+life.spices_grains,sage,,சேஜ் இலை
+life.spices_grains,sea salt,,கடல் உப்பு
+life.spices_grains,sichuan pepper,,சிச்சுவான் மிளகு
+life.spices_grains,split lentils,,
+life.spices_grains,star anise,,அன்னாசிப்பூ
+life.spices_grains,sumac,,சுமாக் மசாலா
+life.spices_grains,tarragon,,தாரகன் இலை
+life.spices_grains,white pepper,,வெள்ளை மிளகு
+life.sweets_snacks,chewing gum,,சூயிங்கம்
+life.sweets_snacks,cotton candy,,பஞ்சு மிட்டாய்
+life.sweets_snacks,french fries,,உருளைக்கிழங்கு வறுவல்
+life.sweets_snacks,gulab jamun,,குலாப் ஜாமூன்
+life.sweets_snacks,namkeen,,காரப் பலகாரம்
+life.sweets_snacks,trail mix,,உலர்பழக் கலவை
+phrases.airport,could i have a blanket and a pillow,,போர்வையும் தலையணையும் கிடைக்குமா
+phrases.airport,"fasten your seatbelt, please",,இருக்கை வாரை அணியவும்
+phrases.airport,here is my passport and boarding pass,,இதோ என் கடவுச்சீட்டும் பயணச்சீட்டும்
+phrases.airport,how many bags are you checking,,எத்தனை பைகளைப் பதிவு செய்கிறீர்கள்
+phrases.airport,i have a connecting flight,,எனக்கு இணைப்பு விமானம் உள்ளது
+phrases.airport,i have nothing to declare,,என்னிடம் அறிவிக்க எதுவும் இல்லை
+phrases.airport,i lost my suitcase,,என் பெட்டியைத் தொலைத்துவிட்டேன்
+phrases.airport,i missed my connecting flight,,இணைப்பு விமானத்தைத் தவறவிட்டேன்
+phrases.airport,i missed my connection,,என் இணைப்புப் பயணம் தவறிவிட்டது
+phrases.airport,i need to change my flight,,என் விமானத்தை மாற்ற வேண்டும்
+phrases.airport,i need to change my seat,,என் இருக்கையை மாற்ற வேண்டும்
+phrases.airport,i prefer an aisle seat,,நடைபாதை இருக்கை வேண்டும்
+phrases.airport,"i would like a window seat, please",,ஜன்னல் இருக்கை கிடைக்குமா
+phrases.airport,is my flight on time,,என் விமானம் நேரத்திற்கு வருமா
+phrases.airport,is the flight on time,,விமானம் சரியான நேரத்திற்கு வருமா
+phrases.airport,is this the line for security,,இது பாதுகாப்புச் சோதனை வரிசையா
+phrases.airport,my bag is heavy,,என் பை கனமாக உள்ளது
+phrases.airport,my flight has been delayed,,என் விமானம் தாமதப்படுத்தப்பட்டுள்ளது
+phrases.airport,my flight is delayed,,என் விமானம் தாமதமாகியுள்ளது
+phrases.airport,my flight leaves at noon,,என் விமானம் மதியம் புறப்படும்
+phrases.airport,my flight was canceled,,என் விமானம் ரத்து செய்யப்பட்டது
+phrases.airport,my luggage is missing,,என் பயணப் பொதிகள் காணவில்லை
+phrases.airport,nothing to declare,,அறிவிக்க எதுவும் இல்லை
+phrases.airport,put your phone on airplane mode,,அலைபேசியை விமானப் பயன்முறையில் வைக்கவும்
+phrases.airport,what is the purpose of your visit,,உங்கள் பயணத்தின் நோக்கம் என்ன
+phrases.airport,what time do we land,,நாம் எத்தனை மணிக்குத் தரையிறங்குவோம்
+phrases.airport,what time does boarding start,,விமானத்தில் ஏறுதல் எப்போது தொடங்கும்
+phrases.airport,what time is boarding,,விமானத்தில் ஏறும் நேரம் என்ன
+phrases.airport,when does boarding start,,பயணிகள் ஏறுவது எப்போது தொடங்கும்
+phrases.airport,where can i find a trolley,,தள்ளுவண்டி எங்கே கிடைக்கும்
+phrases.airport,where do i check in,,எங்கே பயணப் பதிவு செய்ய வேண்டும்
+phrases.airport,where is passport control,,கடவுச்சீட்டு சோதனை எங்கே உள்ளது
+phrases.airport,where is the arrivals hall,,வருகை அரங்கம் எங்கே உள்ளது
+phrases.airport,where is the baggage claim,,பொதி பெறுமிடம் எங்கே உள்ளது
+phrases.airport,where is the check-in counter,,பயணப் பதிவு முகப்பு எங்கே உள்ளது
+phrases.airport,where is the check-in desk,,பதிவு மேசை எங்கே உள்ளது
+phrases.airport,where is the departure gate,,புறப்பாட்டு வாயில் எங்கே உள்ளது
+phrases.airport,where is the gate,,வாயில் எங்கே உள்ளது
+phrases.airport,where is the security check,,பாதுகாப்புச் சோதனை எங்கே உள்ளது
+phrases.airport,which gate does my flight leave from,,என் விமானம் எந்த வாயிலில் புறப்படும்
+phrases.call,can i confirm your phone number,,உங்கள் எண்ணை உறுதிப்படுத்தலாமா
+phrases.call,can i leave a message,,நான் ஒரு செய்தி விடலாமா
+phrases.call,can i speak to,,நான் இவருடன் பேசலாமா
+phrases.call,can i speak to the manager,,மேலாளருடன் பேசலாமா
+phrases.call,can you call me later,,பிறகு என்னை அழைக்க முடியுமா
+phrases.call,can you hear me,,என் குரல் கேட்கிறதா
+phrases.call,can you speak louder,,சற்று சத்தமாகப் பேச முடியுமா
+phrases.call,could i speak to the person in charge,,பொறுப்பாளருடன் பேச முடியுமா
