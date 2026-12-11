@@ -1,0 +1,166 @@
+branch,en,ar,eu
+common.ideas,achievement,إنجاز,lorpena
+common.ideas,activity,نشاط,jarduera
+common.ideas,appearance,مظهر,itxura
+common.ideas,argument,جدال,argudioa
+common.ideas,behavior,سلوك,jokabidea
+common.ideas,belief,اعتقاد,sinesmena
+common.ideas,comfort,راحة,erosotasuna
+common.ideas,conflict,صراع,gatazka
+common.ideas,creature,مخلوق,izakia
+common.ideas,crisis,أزمة,krisia
+common.ideas,defeat,هزيمة,
+common.ideas,disaster,كارثة,hondamendia
+common.ideas,duty,واجب,betebeharra
+common.ideas,evolution,تطور,eboluzioa
+common.ideas,expression,تعبير,adierazpena
+common.ideas,function,وظيفة,funtzioa
+common.ideas,gap,فجوة,hutsunea
+common.ideas,hint,تلميح,pista
+common.ideas,importance,أهمية,garrantzia
+common.ideas,influence,نفوذ,eragina
+common.ideas,instinct,غريزة,instintua
+common.ideas,instruction,تعليمات,argibidea
+common.ideas,issue,قضية,
+common.ideas,limit,حد أقصى,
+common.ideas,loyalty,ولاء,leialtasuna
+common.ideas,mess,فوضى,nahaspila
+common.ideas,obstacle,عقبة,oztopoa
+common.ideas,occasion,مناسبة,aukera
+common.ideas,pace,وتيرة,erritmoa
+common.ideas,possibility,إمكانية,posibilitatea
+common.ideas,responsibility,مسؤولية,erantzukizuna
+common.ideas,virtue,فضيلة,bertutea
+common.objects,crate,صندوق خشبي,kaxa
+common.objects,flask,قارورة,matraza
+common.objects,purse,محفظة,diruzorroa
+common.objects,stick,عصا,makila
+common.objects,torch,شعلة,linterna
+common.objects,vessel,وعاء,ontzia
+common.verbs,yawn,تثاؤب,aharrausi
+home.bedding_laundry,bleach,مبيض,lixiba
+home.garden_clean,sprinkler,رشاش,ihinztagailu
+home.house_rooms,basin,حوض,konketa
+home.house_rooms,bookmark,فاصل كتاب,orrimuga
+home.house_rooms,cellar,قبو,
+home.house_rooms,cork,فلين,kortxoa
+home.house_rooms,gutter,مزراب,kanalea
+home.house_rooms,hook,خطاف,kakoa
+home.house_rooms,hut,كوخ صغير,txabola
+home.house_rooms,lobby,ردهة,bestibulua
+home.house_rooms,sack,كيس كبير,zakua
+home.house_rooms,saddle,سرج,zela
+home.house_rooms,tile,بلاطة,teila
+home.tools_repair,anvil,سندان,ingudea
+home.tools_repair,axle,محور العجلة,ardatza
+home.tools_repair,beam,عارضة,habea
+home.tools_repair,crowbar,عتلة,palanka
+home.tools_repair,filter,مرشح,iragazkia
+home.tools_repair,gauge,مقياس,neurgailua
+home.tools_repair,loom,نول,ehungailua
+home.tools_repair,mallet,مطرقة خشبية,mazoa
+home.tools_repair,mortar,هاون,mortairua
+home.tools_repair,plaster,جص,igeltsua
+home.tools_repair,reel,بكرة,bobina
+home.tools_repair,rivet,مسمار برشام,errematxea
+home.tools_repair,spade,رفش,
+home.tools_repair,strap,سير,uhala
+home.tools_repair,tank,خزان,depositua
+home.tools_repair,trowel,مالج,paleta
+home.tools_repair,valve,صمام,balbula
+home.tools_repair,wedge,إسفين,ziria
+home.tools_repair,yoke,نير,uztarria
+life.appearance,bald,أصلع,burusoila
+life.appearance,elderly,مسن,
+life.body_health,artery,شريان,arteria
+life.body_health,bleed,نزف,odoljarioa
+life.body_health,callus,مسمار القدم,kailua
+life.body_health,cartilage,غضروف,kartilagoa
+life.body_health,cavity,تجويف,barrunbea
+life.body_health,clinic,عيادة,klinika
+life.body_health,dandruff,قشرة الرأس,kaspa
+life.body_health,dermatitis,التهاب الجلد,dermatitisa
+life.body_health,eardrum,طبلة الأذن,tinpanoa
+life.body_health,esophagus,مريء,hestegorria
+life.body_health,itch,حكة,azkura
+life.body_health,ligament,رباط,lotailua
+life.body_health,lymph,لمف,linfa
+life.body_health,pimple,حبة شباب,pikorra
+life.body_health,scalp,فروة الرأس,buruazala
+life.body_health,snore,شخر,zurrunga
+life.body_health,spit,بصق,
+life.body_health,urine,بول,pixa
+life.body_health,womb,رحم,umetokia
+life.clothing,cape,عباءة,kapa
+life.clothing,cardigan,كارديجان,kardigana
+life.clothing,fabric,قماش,ehuna
+life.clothing,garment,ثوب,jantzia
+life.clothing,handkerchief,منديل,musuzapia
+life.clothing,headband,عصابة رأس,buruzapia
+life.clothing,jeans,جينز,bakeroak
+life.clothing,kimono,كيمونو,kimonoa
+life.clothing,shawl,شال,xala
+life.clothing,shorts,شورت,galtzamotzak
+life.clothing,tunic,تونيك,tunika
+life.clothing,velvet,مخمل,belusa
+life.cooking_methods,defrost,يذيب الثلج,desizoztu
+life.cooking_methods,fill,يحشو,bete
+life.cooking_methods,grind,يطحن,ehotu
+life.cooking_methods,squeeze,يعصر,estutu
+life.cooking_methods,strain,يصفي,iragazi
+life.feelings,anxiety,قلق,antsietatea
+life.feelings,awe,رهبة,mirespena
+life.feelings,despair,يأس,etsipena
+life.feelings,disgust,اشمئزاز,nazka
+life.feelings,dread,رعب,beldurra
+life.feelings,fury,غضب شديد,amorrua
+life.feelings,gloom,كآبة,goibeltasuna
+life.feelings,grief,حزن عميق,atsekabea
+life.feelings,groan,أنّ,intziria
+life.feelings,guilt,ذنب,errua
+life.feelings,joy,فرح,alaitasuna
+life.feelings,panic,ذعر,izua
+life.feelings,pity,شفقة,errukia
+life.feelings,remorse,ندم,damua
+life.feelings,sorrow,أسى,tristura
+life.feelings,suspicion,شك,susmoa
+life.food_drink,canned,معلب,kontserbatua
+life.food_drink,pepper,فلفل,piperra
+life.greetings_manners,diplomacy,دبلوماسية,diplomazia
+life.greetings_manners,esteem,احترام,begirunea
+life.greetings_manners,politeness,تهذيب,adeitasuna
+life.hobbies,kayaking,تجديف بالكاياك,kaiaka
+life.hobbies,sketching,رسم تخطيطي,zirriborroa
+life.meat_fish,ribs,أضلاع,saihetsak
+life.medical,drip,محلول وريدي,tanta
+life.personal_care,manicure,مانيكير,manikura
+life.personal_care,tweezers,ملقط,pintzak
+life.personality,cruelty,قسوة,krudelkeria
+life.personality,generosity,كرم,eskuzabaltasuna
+life.personality,humility,تواضع,apaltasuna
+life.personality,laziness,كسل,alferkeria
+life.personality,selfishness,أنانية,berekoikeria
+life.personality,stubbornness,عناد,burugogortasuna
+life.produce,asparagus,هليون,zainzuria
+life.produce,rind,قشرة,azala
+life.relationships,lineage,نسب,
+life.restaurant,condiment,توابل,ongailua
+life.restaurant,hospitality,ضيافة,ostalaritza
+life.restaurant,mayonnaise,مايونيز,maionesa
+life.restaurant,palate,حاسة التذوق,ahosabaia
+life.restaurant,pickle,مخلل,ozpindua
+life.restaurant,specialty,تخصص,espezialitatea
+life.senses,cool,بارد منعش,fresko
+life.senses,shine,لمعان,distira
+life.senses,stench,رائحة كريهة,kirats
+life.senses,tasteless,بلا طعم,gozagabea
+life.shopping,inventory,مخزون,inbentarioa
+life.spices_grains,aniseed,يانسون,anisa
+life.spices_grains,basil,ريحان,albahaka
+life.spices_grains,couscous,كسكس,kuskusa
+life.spices_grains,grain,حبة,alea
+life.spices_grains,maize,ذرة صفراء,artoa
+life.spices_grains,oregano,أوريغانو,oreganoa
+life.spices_grains,rosemary,إكليل الجبل,erromeroa
+life.spices_grains,rye,جاودار,zekalea
+life.spices_grains,sage,مريمية,salbia
