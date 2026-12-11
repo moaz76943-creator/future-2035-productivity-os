@@ -1,0 +1,75 @@
+branch,en,ar,lt,lv,sl,et,gl,af,sq,mk,be,fil
+common.ideas,glory,,,,,,,,,,,
+common.ideas,liberty,,,,,,,,liria,,,
+common.ideas,rhyme,,rimas,atskaņa,rima,riim,rima,rym,rima,рима,рыфма,tugma
+common.ideas,rhythm,,ritmas,ritms,ritem,rütm,,ritme,ritmi,ритам,рытм,ritmo
+common.ideas,ruin,,,,razvalina,varemed,ruína,ruïne,rrënoja,урнатина,руіны,
+common.ideas,security,,,,,turvalisus,,sekuriteit,siguria,,,seguridad
+home.kitchen,mug,,,,lonček,,,,,,кружка,
+world.buildings_places,dome,,kupolas,kupols,kupola,kuppel,cúpula,koepel,kupola,купола,купал,
+world.buildings_places,escalator,,eskalatorius,eskalators,tekoče stopnice,eskalaator,escaleira mecánica,roltrap,shkallë lëvizëse,ескалатор,эскалатар,
+world.buildings_places,gallery,,galerija,galerija,galerija,galerii,galería,galery,galeria,галерија,галерэя,
+world.city_directions,town,,,,,,vila,,,,,
+world.common_01,album,,albumas,albums,album,,,,album,албум,альбом,
+world.common_01,children,,vaikai,bērni,otroci,lapsed,nenos,kinders,fëmijët,деца,дзеці,
+world.common_01,food,,maistas,ēdiens,hrana,toit,,kos,ushqim,храна,,
+world.common_01,body,,kūnas,ķermenis,telo,,,,trupi,тело,цела,
+world.common_01,note,,pastaba,piezīme,opomba,märkus,,nota,shënim,белешка,нататка,
+world.common_01,track,,takelis,celiņš,steza,,,baan,pista,,,
+world.common_01,model,,modelis,modelis,model,mudel,modelo,model,,модел,мадэль,
+world.common_01,perfect,,tobulas,perfekts,popoln,täiuslik,perfecto,perfek,i përsosur,совршен,дасканалы,perpekto
+world.common_01,western,,vakarų,rietumu,zahodni,lääne,occidental,westelik,perëndimor,западен,заходні,
+world.common_01,medical,,medicininis,medicīnisks,medicinski,meditsiiniline,,mediese,mjekësor,медицински,медыцынскі,
+world.common_01,construction,,statyba,būvniecība,gradnja,ehitus,construción,konstruksie,ndërtim,градба,будаўніцтва,konstruksyon
+world.common_01,final,,galutinis,gala,končni,lõplik,final,finaal,përfundimtar,конечен,канчатковы,pinal
+world.common_01,main,,pagrindinis,galvenais,glavni,peamine,principal,,kryesor,главен,галоўны,pangunahin
+world.common_01,production,,gamyba,ražošana,proizvodnja,tootmine,produción,produksie,prodhim,производство,вытворчасць,
+home.garden_clean,sprinkler,,purkštuvas,smidzinātājs,pršilnik,vihmuti,aspersor,sproeier,,прскалка,,
+home.tools_repair,thimble,,antpirštis,uzpirkstenis,naprstnik,sõrmkübar,dedal,vingerhoed,gishtëz,напрсток,напарсток,didal
+home.tools_repair,stitch,,dygsnis,dūriens,šiv,,,,,бод,шво,tahi
+home.house_rooms,veranda,,,,,,varanda,,verandë,веранда,веранда,beranda
+home.house_rooms,stairwell,,laiptinė,kāpņutelpa,,trepikoda,caixa de escaleiras,trapskag,,,лесвічная клетка,
+home.house_rooms,shelter,,prieglobstis,pajumte,zavetje,varjupaik,refuxio,skuiling,strehë,засолниште,прытулак,kanlungan
+home.house_rooms,rack,,,statīvs,,,estante,,,,стэлаж,
+home.house_rooms,dressing room,,rūbinė,ģērbtuve,garderoba,garderoob,vestiario,kleedkamer,dhomë veshjeje,соблекувална,распранальня,bihisan
+life.body_health,cerebellum,,smegenėlės,smadzenītes,mali možgani,väikeaju,cerebelo,serebellum,truri i vogël,мал мозок,мазжачак,serebelo
+life.daily_routine,burnout,,perdegimas,izdegšana,izgorelost,läbipõlemine,esgotamento,uitbranding,rraskapitje,согорување,выгаранне,
+life.daily_routine,procrastinate,,atidėlioti,,odlašati,viivitama,procrastinar,,,,адкладаць,magpaliban
+life.daily_routine,sanitize,,dezinfekuoti,dezinficēt,razkužiti,desinfitseerida,desinfectar,ontsmet,dezinfektoj,дезинфицира,дэзінфікаваць,
+life.daily_routine,unplug,,atjungti,atvienot,,lahti ühendama,desconectar,ontkoppel,shkëput,исклучи,адключыць,bunutin
+life.dairy_bakery,bread basket,,duonos krepšelis,maizes groziņš,košara za kruh,leivakorv,,broodmandjie,shporta e bukës,корпа за леб,,
+life.dairy_bakery,cheese slice,,sūrio riekelė,siera šķēle,rezina sira,juustuviil,,kaasskyfie,fetë djathi,парче сирење,лустачка сыру,
+life.food_drink,canned,,konservuotas,konservēts,konzerviran,konserveeritud,enlatado,,i konservuar,конзервиран,кансерваваны,
+life.food_drink,cornflakes,,kukurūzų dribsniai,kukurūzas pārslas,koruzni kosmiči,maisihelbed,copos de millo,,,пченкарни снегулки,кукурузныя шматкі,
+life.produce,dragon fruit,,pitahaja,pitahaja,zmajev sad,pitaia,pitaia,draakvrug,fruti i dragoit,питахаја,пітахая,
+life.produce,soursop,,gvanabana,gvanabana,gvanabana,guanabana,guanábana,,guanabana,гванабана,гуанабана,guyabano
+life.produce,fruit basket,,vaisių krepšys,augļu grozs,košara sadja,puuviljakorv,cesta de froita,vrugtemandjie,shporta e frutave,корпа со овошје,кошык з садавінай,
+life.sweets_snacks,icecream,,,,,,,,,,,
+life.hobbies,scoreboard,,rezultatų lentelė,rezultātu tablo,,,,,tabela e rezultatit,,табло,
+life.hobbies,blogging,,tinklaraščių rašymas,emuāru rakstīšana,pisanje bloga,blogimine,,,,,,
+life.hobbies,watching movies,,filmų žiūrėjimas,filmu skatīšanās,ogled filmov,filmide vaatamine,ver películas,flieks kyk,shikim filmash,гледање филмови,прагляд фільмаў,panonood ng pelikula
+life.hobbies,bike riding,,važiavimas dviračiu,braukšana ar velosipēdu,,rattasõit,ir en bicicleta,,ngasja e biçikletës,возење велосипед,,
+life.hobbies,solving puzzles,,galvosūkių sprendimas,mīklu risināšana,reševanje ugank,mõistatuste lahendamine,resolver crebacabezas,,zgjidhja e enigmave,решавање загатки,развязванне галаваломак,
+world.jobs_sports,referee whistle,,teisėjo švilpukas,tiesneša svilpe,sodniška piščalka,kohtuniku vilet,asubío do árbitro,skeidsregter se fluitjie,bilbili i gjyqtarit,судиска свирка,свісток суддзі,
+world.sea_life,sea cucumber,,jūrinis agurkas,jūras gurķis,morska kumara,merikurk,pepino de mar,seekomkommer,kastravec deti,морска краставица,марскі агурок,balatan
+world.sea_life,stingray,,erškėtraja,,,,,,,,,
+world.sea_life,tuna fish,,,,,,,,,,,
+world.sea_life,whale shark,,banginių ryklys,vaļu haizivs,kitovec,vaalhai,,walvishaai,,китска ајкула,кітавая акула,butanding
+study.phone_comm,emergency number,,pagalbos telefonas,ārkārtas tālrunis,številka za klic v sili,hädaabinumber,número de emerxencia,noodnommer,numri i urgjencës,број за итни случаи,нумар экстранай дапамогі,
+study.phone_comm,group chat,,grupės pokalbis,grupas čats,,grupivestlus,chat de grupo,groepklets,bisedë grupore,групен разговор,груповы чат,
+study.phone_comm,phone screen,,telefono ekranas,tālruņa ekrāns,,telefoni ekraan,pantalla do teléfono,foonskerm,ekrani i telefonit,екран на телефон,экран тэлефона,screen ng telepono
+study.documents,attested copy,,patvirtinta kopija,apliecināta kopija,overjena kopija,kinnitatud koopia,copia compulsada,gewaarmerkte kopie,kopje e vërtetuar,заверена копија,завераная копія,pinatunayang kopya
+study.documents,notary,,notaras,notārs,notar,notar,notario,notaris,noteri,нотар,натарыус,
+study.documents,official letter,,oficialus laiškas,oficiāla vēstule,uradno pismo,ametlik kiri,carta oficial,amptelike brief,letër zyrtare,службено писмо,афіцыйны ліст,opisyal na liham
+study.documents,application letter,,prašymas,iesniegums,,avaldus,carta de solicitude,aansoekbrief,,барање,,liham ng aplikasyon
+study.science_lab,safety rule,,saugos taisyklė,drošības noteikums,varnostno pravilo,ohutusnõue,regra de seguridade,veiligheidsreël,rregull sigurie,безбедносно правило,,tuntunin sa kaligtasan
+study.subjects,arabic language,,arabų kalba,arābu valoda,arabščina,araabia keel,lingua árabe,Arabies,gjuha arabe,арапски јазик,арабская мова,wikang Arabe
+study.subjects,english language,,anglų kalba,angļu valoda,angleščina,inglise keel,lingua inglesa,Engels,gjuha angleze,англиски јазик,англійская мова,wikang Ingles
+study.subjects,hindi language,,hindi kalba,hindi valoda,hindujščina,hindi keel,lingua hindi,Hindi,gjuha hindi,хинди јазик,мова хіндзі,wikang Hindi
+study.subjects,commerce,,,,,,,,tregtia,,,
+study.subjects,environmental science,,aplinkotyra,vides zinātne,okoljske vede,keskkonnateadus,ciencias ambientais,omgewingskunde,shkenca e mjedisit,науки за животната средина,навука аб навакольным асяроддзі,agham pangkapaligiran
+world.airport,duty free,,be muito prekės,bezmuitas,brezcarinska prodaja,tollivaba,,doeanevry,pa tatim,бесцарински,беспошліны,
+world.hotel_tourism,brochure,,brošiūra,brošūra,brošura,brošüür,folleto,brosjure,broshurë,брошура,брашура,
+world.hotel_tourism,ticket counter,,bilietų kasa,biļešu kase,blagajna za vozovnice,piletikassa,billeteira,kaartjiekantoor,biletaria,билетарница,білетная каса,bilihan ng tiket
+world.hotel_tourism,bill payment,,sąskaitos apmokėjimas,rēķina apmaksa,plačilo računa,arve tasumine,pagamento da factura,rekeningbetaling,pagesa e faturës,плаќање сметка,аплата рахунку,pagbabayad ng bill
+world.jobs_sports,cricket bat,,kriketo lazda,kriketa nūja,kriketna palica,kriketimaila,bate de cricket,krieketkolf,shkop kriketi,стап за крикет,біта для крыкета,pambato sa cricket
