@@ -87,3 +87,7 @@ Order of languages after that: pt ru tr zh ja ko hi id vi fa pl nl uk sv, then e
 5. Build with `freq_build.py fill ... --verify`, run only `python3 tool/check_data_safety.py`, then `bash tool/ship_words.sh`.
 6. Class D languages (ha yo ps om ig) are accepted without an independent check by owner decision (`policy.owner_accepts_unchecked`); say in the report that no native speaker reviewed any word.
 7. Send request files with SendUserFile and a one-line caption naming the language and the count; keep long instructions inside the file, not in chat.
+
+## PHRASE MODE (owner, 2026-12-11)
+Multi-word concepts and sentences are allowed now: translate them idiomatically (natural meaning, never word-for-word), up to 9 words / 48 characters.
+`freq_build.py fill|<rows> ... --phrases --verify --fresh`: `--phrases` lifts the one-word rule, `--fresh` skips a word the language already has anywhere (no duplicates). Delete the output csv before a rerun.

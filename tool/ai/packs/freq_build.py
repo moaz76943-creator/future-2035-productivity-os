@@ -23,6 +23,10 @@ import wordindex_reports as rep  # noqa: E402
 
 
 
+MAX_WORDS = 3          # --phrases raises it: natural multi-word translations of phrase concepts (owner 2026-12-11)
+ALLOW_SPACES = False
+FRESH = False          # --fresh: a word the language already has anywhere is not added again (no duplicate rows)
+
 REPO = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..'))
 
 
@@ -31,7 +35,7 @@ def word_ok(word, lang, root=REPO):
     w = word.strip()
     if not w:
         return 'empty'
-    if len(w.split()) > 3:
+    if len(w.split()) > MAX_WORDS:
         return 'not a short term'
     script = (rep.languages(root).get(lang) or {}).get('script')
     errs, _ = quality.word_problems(w, lang, script)
@@ -88,13 +92,18 @@ def build(rows_files, langs, branch, root=REPO, held=None, verify_words=False, t
                     hold(held, 'word', 'ar', branch, en, cells['ar'], word_ok(cells['ar'], 'ar', root))
                     continue            # the Arabic pivot is required for a shared concept
                 row = {'branch': parts[2 + len(langs)].strip() if len(parts) > 2 + len(langs) and parts[2 + len(langs)].strip() else branch, 'en': en, 'ar': cells['ar']}
+                if FRESH and db is not None and db.execute('SELECT 1 FROM words WHERE lang=? AND norm=? LIMIT 1', ('ar', wordindex.norm(cells['ar']))).fetchone():
+                    row['ar'] = ''      # --fresh: the Arabic word already exists (it only served as the pivot), no duplicate row
                 for lg in langs:
                     if cells[lg] and db is not None and db.execute('select 1 from words where lang=? and en=? limit 1', (lg, en)).fetchone():
                         cells[lg] = ''      # this language already has the concept: add only, never replace
                         rej[(lg, 'concept already in the language')] += 1
                     why = word_ok(cells[lg], lg, root) if cells[lg] else 'empty'
-                    if not why and ' ' in cells[lg]:
+                    if not why and ' ' in cells[lg] and not ALLOW_SPACES:
                         why = 'not a single word'      # owner rule: one word per cell
+                    if not why and FRESH and db is not None and db.execute(
+                            'SELECT 1 FROM words WHERE lang=? AND norm=? LIMIT 1', (lg, wordindex.norm(cells[lg]))).fetchone():
+                        why = 'word already in the language'
                     if not why and topic_clash(db, lg, row['branch'], cells[lg], en, taken):
                         why = 'same word as another concept in the topic'
                     if why:
@@ -105,7 +114,7 @@ def build(rows_files, langs, branch, root=REPO, held=None, verify_words=False, t
                         row[lg] = cells[lg]
                         added[lg] += 1
                 seen.add(hand.concept_id(en))
-                added['ar'] += 1
+                added['ar'] += bool(row['ar'])
                 out.append(row)
     if verify_words:   # independent checks: unsure words are held for review, never guessed
         kw = {'translate': translate} if translate else {}
@@ -142,7 +151,11 @@ def join_fill(plan_path, fill_files, langs, out_path):
 
 def main(argv):
     verify_on = '--verify' in argv     # independent checks (spelling, frequency, translator back-check); see verify.py
-    argv = [a for a in argv if a != '--verify']
+    global MAX_WORDS, ALLOW_SPACES, FRESH
+    if '--phrases' in argv:
+        MAX_WORDS, ALLOW_SPACES = 9, True
+    FRESH = '--fresh' in argv
+    argv = [a for a in argv if a not in ('--verify', '--phrases', '--fresh')]
     if argv[1] == 'fill':   # fill <root> <name> <langs> <plan.tsv> <fill.tsv>...
         import tempfile
         tmp = os.path.join(tempfile.mkdtemp(), 'rows.tsv')
