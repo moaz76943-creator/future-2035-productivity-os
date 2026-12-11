@@ -1,0 +1,238 @@
+branch,en,ar,ja,ko,zh,zh_Hant
+world.transport_travel,cargo,,貨物,화물,,
+world.transport_travel,destination point,,,,目的地,目的地
+world.transport_travel,driver's license,,,,,
+world.transport_travel,journey,,旅,여정,旅程,旅程
+world.transport_travel,petrol pump,,,,,
+world.transport_travel,railway,,鉄道,철도,铁路,鐵路
+world.transport_travel,timetable train,,列車の時刻表,열차 시간표,列车时刻表,列車時刻表
+world.vehicles,battery car,,,전기 자동차,,
+world.vehicles,boarding,,搭乗,탑승,登机,登機
+world.vehicles,checkpoint,,検問所,검문소,检查站,檢查站
+world.vehicles,sledge,,,,,
+world.water_sea,boat trip,,船旅,보트 여행,乘船旅行,乘船旅行
+world.water_sea,canoe,,カヌー,카누,独木舟,獨木舟
+world.water_sea,current,,海流,해류,水流,水流
+world.water_sea,drowning,,溺れること,익사,溺水,溺水
+world.water_sea,foam,,,,泡沫,泡沫
+world.water_sea,lagoon,,潟,석호,泻湖,潟湖
+world.water_sea,ocean wave,,,,海浪,海浪
+world.water_sea,paddle,,パドル,,船桨,船槳
+world.water_sea,pier,,桟橋,부두,码头,碼頭
+world.water_sea,port city,,港町,항구 도시,港口城市,港口城市
+world.water_sea,raft,,いかだ,뗏목,木筏,木筏
+world.water_sea,river mouth,,河口,강어귀,河口,河口
+world.water_sea,sea breeze,,海風,바닷바람,海风,海風
+world.water_sea,sea level,,海抜,해수면,海平面,海平面
+world.water_sea,shipwreck,,難破船,난파선,沉船,沉船
+world.water_sea,swimming sea,,海で泳ぐ,바다에서 수영하다,在海里游泳,在海裡游泳
+world.water_sea,whirlpool,,渦,소용돌이,漩涡,漩渦
+world.wild_animals,buffalo wild,,野牛,,,
+world.workplace_tools,conveyor,,コンベヤー,컨베이어,传送带,傳送帶
+world.workplace_tools,desk drawer,,机の引き出し,책상 서랍,书桌抽屉,書桌抽屜
+world.workplace_tools,employer,,雇用主,고용주,雇主,雇主
+world.workplace_tools,generator,,発電機,발전기,发电机,發電機
+world.workplace_tools,internship,,インターンシップ,인턴십,实习,實習
+world.workplace_tools,ladder tool,,,,,
+world.workplace_tools,shift,,交代勤務,교대 근무,轮班,輪班
+world.workplace_tools,stamp pad,,スタンプ台,스탬프 패드,印台,印台
+world.workplace_tools,supervisor,,監督者,감독관,主管,主管
+world.workplace_tools,teamwork,,チームワーク,팀워크,,團隊合作
+world.workplace_tools,time card,,タイムカード,출퇴근 카드,考勤卡,考勤卡
+world.workplace_tools,tool kit,,工具セット,공구 세트,工具包,工具包
+common.ideas,target,,,,,
+common.objects,vessel,,,,容器,容器
+home.appliances,water dispenser,,,,,
+home.kitchen,serving dish,,,서빙 접시,上菜盘,上菜盤
+life.body_health,hip,,,엉덩이,,
+life.cooking_methods,grate,,,강판에 갈다,,
+life.produce,curry leaves,,,커리 잎,咖喱叶,咖哩葉
+life.produce,custard apple,,,슈거애플,番荔枝,番荔枝
+life.produce,raw mango,,,덜 익은 망고,青芒果,青芒果
+life.produce,ridge gourd,,,수세미오이,丝瓜,絲瓜
+life.produce,soursop,,,사워삽,刺果番荔枝,刺果番荔枝
+life.relationships,elder brother,,,형,,
+life.relationships,elder sister,,,누나,,
+life.relationships,father-in-law,,,시아버지,,
+life.relationships,mother-in-law,,,시어머니,,
+life.restaurant,flavorful,,,풍미 있는,风味浓郁的,風味濃郁的
+life.restaurant,gourmet,,,미식가,,
+life.restaurant,succulent,,,,,
+life.spices_grains,paprika,,,파프리카,,
+life.spices_grains,sichuan pepper,,,쓰촨 후추,花椒,花椒
+study.verbs_daily,brush teeth,,,이를 닦다,,
+study.verbs_daily,make the bed,,,침대를 정리하다,,整理床鋪
+study.verbs_motion,hop,,,깡충 뛰다,单脚跳,單腳跳
+common.ideas,length,,,,长度,長度
+common.ideas,trip,,,,,
+common.objects,boot,,,,,
+common.objects,dish,,,,菜肴,菜餚
+common.objects,mud,,,,泥,泥
+common.objects,sandal,,,,,
+home.appliances,vacuum,,,,真空,真空
+home.bedroom,side table,,,,边桌,邊桌
+home.house_rooms,shoe,,,,,
+home.house_rooms,tub,,,,,
+home.kitchen,kitchen cabinet,,,,,
+home.tools_repair,coil,,,,线圈,線圈
+life.body_health,shin,,,,小腿前侧,小腿前側
+life.clothing,bandana,,,,,
+life.clothing,necktie,,,,领带,領帶
+life.clothing,poncho,,,,,
+life.clothing,sports shoes,,,,运动鞋,
+life.daily_routine,multitask,,,,同时处理多项任务,
+life.daily_routine,procrastinate,,,,拖延,拖延
+life.daily_routine,unplug,,,,,拔掉插頭
+life.food_drink,macaroni,,,,通心粉,通心粉
+life.greetings_manners,formality,,,,,
+life.hobbies,poetry,,,,诗歌,詩歌
+life.produce,arugula,,,,芝麻菜,芝麻菜
+life.produce,cranberry,,,,蔓越莓,蔓越莓
+life.produce,parsnip,,,,防风根,防風根
+life.produce,plantain,,,,大蕉,大蕉
+life.produce,shallot,,,,红葱头,紅蔥頭
+life.produce,tuber,,,,块茎,塊莖
+life.produce,yam,,,,山药,山藥
+life.produce,zest,,,,柑橘皮屑,柑橘皮屑
+life.relationships,breadwinner,,,,养家糊口的人,養家餬口的人
+life.restaurant,a la carte,,,,,
+life.restaurant,delicacy,,,,佳肴,佳餚
+life.restaurant,omnivore,,,,杂食动物,雜食動物
+life.restaurant,patron,,,,,
+life.restaurant,savor,,,,细细品味,細細品味
+life.shopping,aisle,,,,过道,走道
+life.spices_grains,aniseed,,,,茴芹籽,茴芹籽
+life.spices_grains,cayenne pepper,,,,卡宴辣椒,卡宴辣椒
+life.spices_grains,chia seed,,,,奇亚籽,奇亞籽
+life.spices_grains,chickpea,,,,,
+life.spices_grains,galangal,,,,高良姜,高良薑
+life.spices_grains,lentil,,,,,小扁豆
+life.spices_grains,mace,,,,肉豆蔻皮,肉豆蔻皮
+life.spices_grains,oat,,,,,
+life.spices_grains,red chili powder,,,,红辣椒粉,紅辣椒粉
+life.spices_grains,sumac,,,,漆树粉,漆樹粉
+study.adjectives,accurate,,,,准确的,
+study.adjectives,pleasant,,,,令人愉快的,令人愉快的
+study.adjectives,powerful,,,,,
+study.adjectives,subtle,,,,微妙的,
+study.calendar,epoch,,,,纪元,紀元
+study.documents,application letter,,,,申请信,申請信
+study.polite_phrases,best regards,,,,顺祝商祺,
+study.polite_phrases,best wishes,,,,祝您一切顺利,
+study.polite_phrases,i am at your service,,,,随时为您效劳,
+study.polite_phrases,i am happy to assist,,,,我很乐意协助,
+study.polite_phrases,i understand,,,,我明白,我明白
+study.polite_phrases,kind regards,,,,谨致问候,
+study.polite_phrases,sorry for the inconvenience,,,,给您带来不便，深表歉意,
+study.polite_phrases,that sounds good,,,,听起来不错,
+study.polite_phrases,warm regards,,,,诚挚问候,
+study.prepositions,below,,,,,
+study.school,blackboard,,,,黑板,
+study.verbs_daily,appear,,,,,
+study.verbs_daily,attempt,,,,,
+study.verbs_daily,construct,,,,,
+study.verbs_daily,detect,,,,检测,檢測
+study.verbs_daily,direct,,,,,
+study.verbs_daily,select,,,,,
+study.verbs_daily,steer,,,,,
+world.birds_insects,hawk,,,,,
+world.birds_insects,vulture,,,,秃鹫,禿鷲
+world.city_directions,city center,,,,市中心,
+world.city_directions,road junction,,,,路口,路口
+world.common_01,box,,,,盒子,盒子
+world.common_01,home,,,,家,家
+world.common_01,quality,,,,质量,品質
+world.common_01,station,,,,车站,車站
+world.common_01,store,,,,,
+world.environment,gale,,,,大风,大風
+world.farm_pets,camel animal,,,,,
+world.geography,shore,,,,,
+world.materials,sand material,,,,沙子,沙子
+world.professions,scholar,,,,学者,學者
+world.sports_fitness,cycling sport,,,,自行车运动,自行車運動
+world.transport_travel,cab,,,,,
+world.vehicles,jeep,,,,吉普车,吉普車
+world.workplace_tools,laptop work,,,,用笔记本电脑工作,用筆記型電腦工作
+common.ideas,mold,,,,,黴菌
+common.ideas,option,,,,,選項
+common.objects,surface,,,,,表面
+common.people,worker,,,,,工人
+common.qualities,stormy,,,,,暴風雨的
+home.appliances,extension board,,,,,
+home.appliances,radiator,,,,,暖氣機
+home.house_rooms,dustbin,,,,,
+life.clothing,handbag,,,,,手提包
+life.clothing,locket,,,,,項鍊墜盒
+life.feelings,ambition,,,,,抱負
+life.shopping,bill amount,,,,,帳單金額
+phrases.airport,my flight has been delayed,,,,,我的班機延誤了
+phrases.airport,what time does boarding start,,,,,幾點開始登機
+phrases.airport,where is the check-in counter,,,,,報到櫃檯在哪裡
+phrases.airport,where is the departure gate,,,,,出發登機門在哪裡
+phrases.call,"hold on a moment, please",,,,,
+phrases.eat_bill,can we have separate bills,,,,,可以分開結帳嗎
+phrases.emergency,i lost my passport,,,,,我的護照遺失了
+phrases.hello_bye,until tomorrow,,,,,
+phrases.hotel,could i have another towel,,,,,
+phrases.hotel,what time is breakfast served,,,,,早餐幾點供應
+phrases.hotel,where is the elevator,,,,,
+phrases.intro,it was a pleasure meeting you,,,,,
+phrases.meeting,let us get started,,,,,
+phrases.pain,i have a sore throat,,,,,
+phrases.pain,i have a stomachache,,,,,我肚子痛
+phrases.pain,i have a toothache,,,,,我牙痛
+phrases.pain,i need to see a doctor,,,,,
+phrases.pain,my head hurts,,,,,我頭痛
+phrases.request,would you be able to help me,,,,,您能幫我嗎
+phrases.routine_talk,i eat lunch at noon,,,,,我中午吃午餐
+phrases.shop_find,where do i find the cashier,,,,,收銀台在哪裡
+phrases.shop_price,how much does this cost,,,,,
+phrases.shop_price,how much is this one,,,,,
+phrases.shop_price,is there a cheaper option,,,,,有更便宜的選擇嗎
+phrases.shop_try,where are the fitting rooms,,,,,
+phrases.sights,can i take photos here,,,,,
+phrases.sights,is photography allowed here,,,,,這裡允許攝影嗎
+phrases.sights,is there an audio guide,,,,,
+phrases.smalltalk,i have not seen you in ages,,,,,
+phrases.smalltalk,it is a lovely day today,,,,,
+phrases.smalltalk,what a small world,,,,,
+phrases.sorry,i did not mean to do that,,,,,
+phrases.sorry,it was my fault,,,,,
+phrases.thanks,thanks for the suggestion,,,,,
+phrases.time_plans,what day is it today,,,,,
+phrases.weather,it is a beautiful day,,,,,今天天氣很好
+phrases.weather,it is very windy,,,,,
+phrases.weather,it looks like it is going to rain,,,,,看起來快要下雨了
+phrases.wishes,enjoy your vacation,,,,,祝您假期愉快
+phrases.wishes,have a wonderful holiday,,,,,祝您假期美好
+phrases.wishes,i hope you feel better soon,,,,,希望你早日康復
+phrases.wishes,wishing you all the best,,,,,祝您一切順利
+study.adjectives,keen,,,,,熱衷的
+study.numbers_time,interval,,,,,間隔
+study.school,satchel,,,,,
+study.verbs_daily,accelerate,,,,,加速
+study.verbs_daily,assist,,,,,協助
+study.verbs_daily,digest,,,,,
+study.verbs_daily,flee,,,,,逃跑
+study.verbs_daily,grab,,,,,
+study.verbs_daily,mention,,,,,提到
+study.verbs_daily,polish,,,,,擦亮
+study.verbs_daily,rotate,,,,,
+study.verbs_daily,spray,,,,,噴灑
+study.verbs_mind,recall,,,,,回想
+world.birds_insects,bumblebee,,,,,
+world.birds_insects,gull,,,,,
+world.birds_insects,maggot,,,,,蛆
+world.buildings_places,bookstore,,,,,書店
+world.buildings_places,bus stand,,,,,公車站
+world.common_01,choice,,,,,
+world.common_01,construction,,,,,建築工程
+world.common_01,director,,,,,主任
+world.common_01,movie,,,,,
+world.geography,bog,,,,,
+world.geography,marsh,,,,,
+world.plants_trees,flax,,,,,亞麻
+world.professions,bricklayer,,,,,砌磚工人
+world.professions,hunter,,,,,獵人
+world.professions,welder,,,,,焊工
+world.water_sea,dock,,,,,

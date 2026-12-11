@@ -1,0 +1,295 @@
+branch,en,ar,ja,ko,zh,zh_Hant
+common.objects,board,,板,판자,木板,木板
+common.objects,cane,,,,手杖,手杖
+common.objects,chain,,鎖,사슬,链条,鏈條
+common.objects,device,,装置,장치,装置,裝置
+common.objects,gadget,,小道具,소형 기기,小玩意,小玩意
+common.objects,hide,,獣の皮,짐승 가죽,兽皮,獸皮
+common.objects,image,,画像,이미지,图像,圖像
+common.objects,load,,,,货物,貨物
+common.objects,machine,,機械,기계,机器,機器
+common.objects,stick,,棒,막대기,棍子,棍子
+common.objects,strip,,細長い切れ,가늘고 긴 조각,长条,長條
+common.objects,wick,,灯心,심지,灯芯,燈芯
+common.people,audience,,観客,관객,观众,觀眾
+common.people,author,,著者,저자,作者,作者
+common.people,buyer,,買い手,구매자,买家,買家
+common.people,dancer,,踊り手,무용수,舞者,舞者
+common.people,gardener,,庭師,정원사,园丁,園丁
+common.people,guard,,警備員,경비원,警卫,警衛
+common.people,hero,,英雄,영웅,英雄,英雄
+common.people,inventor,,発明家,발명가,发明家,發明家
+common.people,queen,,女王,여왕,女王,女王
+common.people,sailor,,船乗り,선원,水手,水手
+common.people,volunteer,,,자원봉사자,志愿者,志願者
+common.qualities,gritty,,,까끌까끌한,粗糙的,粗糙的
+common.qualities,misty,,霧のかかった,,有薄雾的,有薄霧的
+common.qualities,murky,,濁った,탁한,浑浊的,渾濁的
+common.qualities,sloppy,,だらしない,칠칠치 못한,邋遢的,邋遢的
+common.verbs,accept,,受け入れる,받아들이다,接受,接受
+common.verbs,allow,,,,,
+common.verbs,avoid,,,,避免,避免
+common.verbs,borrow,,借りる,빌리다,借入,借入
+common.verbs,burn,,燃える,,燃烧,燃燒
+common.verbs,continue,,続ける,계속하다,继续,繼續
+common.verbs,decrease,,減る,,,
+common.verbs,dig,,掘る,파다,挖掘,挖掘
+common.verbs,float,,浮かぶ,뜨다,漂浮,漂浮
+common.verbs,fold,,折る,접다,折叠,折疊
+common.verbs,forgive,,許す,용서하다,,
+common.verbs,freeze,,凍る,얼다,,
+common.verbs,increase,,増える,늘어나다,增加,增加
+common.verbs,lend,,貸す,빌려주다,借出,借出
+common.verbs,melt,,溶ける,,,
+common.verbs,refuse,,断る,거절하다,,
+common.verbs,yawn,,あくび,하품,哈欠,哈欠
+home.appliances,mixer grinder,,,믹서기,搅拌研磨机,攪拌研磨機
+home.bathroom,bath mug,,風呂桶,목욕 바가지,洗澡水瓢,
+home.bathroom,bathrobe,,,,,
+home.bathroom,bathroom shelf,,浴室の棚,욕실 선반,浴室架子,
+home.bathroom,bubble,,泡,거품,气泡,氣泡
+home.bathroom,dental floss,,,,牙线,
+home.bathroom,scrub brush,,たわし,수세미 솔,,
+home.bedding_laundry,clean sheets,,清潔なシーツ,깨끗한 시트,干净的床单,
+home.bedding_laundry,comforter,,,두꺼운 이불,厚被子,
+home.bedding_laundry,dirty clothes,,汚れた服,더러운 옷,脏衣服,
+home.bedding_laundry,fold clothes,,,옷을 개다,,
+home.bedding_laundry,hand wash clothes,,手洗いする,손빨래하다,手洗衣服,手洗衣服
+home.bedding_laundry,hang clothes,,洗濯物を干す,빨래를 널다,晾衣服,
+home.bedding_laundry,iron the clothes,,アイロンをかける,옷을 다리다,熨衣服,
+home.bedding_laundry,squeeze clothes,,服を絞る,옷을 짜다,拧衣服,擰衣服
+home.bedroom,bedroom door,,寝室のドア,침실 문,卧室门,
+home.bedroom,lullaby,,子守歌,자장가,摇篮曲,搖籃曲
+home.colors,alabaster,,雪花石膏,설화 석고,雪花石膏,雪花石膏
+home.colors,apricot,,杏色,살구색,,
+home.colors,aquamarine,,アクアマリン,아쿠아마린,,
+home.colors,azure,,,,,
+home.colors,charcoal,,炭色,숯색,,
+home.colors,chestnut,,,,,
+home.colors,cobalt,,コバルトブルー,코발트블루,,
+home.colors,fuchsia,,フューシャ,푸크시아,,
+home.colors,khaki,,カーキ色,카키색,,
+home.colors,lilac,,ライラック色,라일락색,,
+home.colors,lime,,ライムグリーン,라임색,,
+home.colors,magenta,,マゼンタ,마젠타,,
+home.colors,mauve,,藤色,연보라색,淡紫色,
+home.colors,ochre,,黄土色,황토색,,
+home.colors,onyx,,黒瑪瑙色,검은 마노색,,
+home.colors,pearl,,真珠色,진주색,,
+home.colors,platinum,,プラチナ色,백금색,,
+home.colors,saffron,,サフラン色,사프란색,,
+home.colors,sepia,,セピア色,세피아색,,
+home.colors,slate,,スレート色,슬레이트색,石板灰,
+home.colors,tan,,薄茶色,황갈색,,
+home.cooking_tools,chopsticks,,,젓가락,,筷子
+home.cooking_tools,saucepan,,片手鍋,소스팬,小锅,小鍋
+home.decor_light,bulb,,,,,
+home.decor_light,decorative plate,,飾り皿,장식 접시,装饰盘,
+home.decor_light,flower arrangement,,生け花,꽃꽂이,插花,插花
+home.decor_light,mirror frame,,鏡の枠,거울 틀,镜框,
+home.decor_light,mosaic,,モザイク,모자이크,马赛克,馬賽克
+home.decor_light,oil lamp,,油ランプ,기름 등잔,油灯,油燈
+home.decor_light,paper lantern,,提灯,종이 등,纸灯笼,紙燈籠
+home.decor_light,ribbon,,リボン,리본,丝带,絲帶
+home.decor_light,tea light,,ティーライト,티라이트,茶蜡,茶蠟
+home.doors_windows,bell button,,呼び鈴のボタン,초인종 버튼,门铃按钮,門鈴按鈕
+home.doors_windows,exit door,,出口のドア,출구 문,出口门,
+home.doors_windows,mosquito screen,,,방충망,纱窗,
+home.doors_windows,window glass,,窓ガラス,창유리,窗玻璃,
+home.doors_windows,window grill,,窓の格子,창살,窗栅栏,
+home.electronics,sim card,,,,,
+home.electronics,smart speaker,,スマートスピーカー,스마트 스피커,智能音箱,智慧型喇叭
+home.electronics,smart tv,,スマートテレビ,,智能电视,智慧型電視
+home.electronics,voice assistant,,音声アシスタント,음성 비서,语音助手,語音助理
+home.furniture,floor cushion,,床用クッション,바닥 방석,,
+home.furniture,highchair,,ベビーチェア,아기 식탁 의자,婴儿餐椅,嬰兒餐椅
+home.furniture,swing chair,,ハンギングチェア,그네 의자,吊椅,吊椅
+home.furniture,wall unit,,壁面収納,벽면 수납장,壁柜,
+home.furniture,wooden chest,,木製の箱,나무 상자,木箱,
+home.garden_clean,backyard,,裏庭,뒷마당,后院,後院
+home.garden_clean,bird feeder,,餌台,새 모이통,喂鸟器,
+home.garden_clean,birdhouse,,巣箱,새집,鸟舍,鳥舍
+home.garden_clean,broom,,,,扫帚,
+home.garden_clean,dust,,ほこり,먼지,灰尘,
+home.garden_clean,hose,,,,水管,
+home.garden_clean,kennel,,犬小屋,개집,狗窝,狗窩
+home.garden_clean,sweeping,,掃除,청소,,
+home.house_rooms,first floor,,,,,
+home.house_rooms,mailbox,,郵便受け,우편함,邮箱,郵箱
+home.kitchen,citrus juicer,,柑橘絞り器,감귤 착즙기,柑橘榨汁器,柑橘榨汁器
+home.kitchen,double boiler,,湯煎鍋,이중 냄비,隔水炖锅,隔水燉鍋
+home.kitchen,mandoline,,スライサー,채칼,切片器,切片器
+home.kitchen,mug,,,,,
+home.kitchen,ramekin,,ココット皿,라메킨,小烤盅,小烤盅
+home.kitchen,salt and pepper,,塩とこしょう,소금과 후추,盐和胡椒,鹽和胡椒
+home.kitchen,sink,,,,,
+home.kitchen,spice box,,スパイス入れ,향신료 통,调料盒,調料盒
+home.kitchen,springform pan,,底が外れる型,분리형 케이크 틀,活底蛋糕模,活底蛋糕模
+home.living,air freshener,,消臭芳香剤,방향제,空气清新剂,空氣清新劑
+home.living,family photo,,家族写真,가족사진,全家福,全家福
+home.living,magazine rack,,マガジンラック,잡지꽂이,杂志架,雜誌架
+home.living,newspaper rack,,新聞立て,신문꽂이,报架,
+home.living,ottoman,,オットマン,오토만,脚凳,腳凳
+home.living,slipcover,,,가구 커버,家具套,家具套
+home.living,upholstery,,張り地,가구 덮개,软垫面料,軟墊面料
+home.tools_repair,bellows,,ふいご,풀무,风箱,風箱
+home.tools_repair,cord,,細い縄,가는 끈,细绳,細繩
+home.tools_repair,electrical tape,,絶縁テープ,절연 테이프,绝缘胶带,
+home.tools_repair,filter,,フィルター,필터,过滤器,過濾器
+home.tools_repair,keychain,,キーホルダー,열쇠고리,钥匙扣,鑰匙扣
+home.tools_repair,knob,,ノブ,,旋钮,旋鈕
+home.tools_repair,loom,,織機,베틀,织布机,織布機
+home.tools_repair,metal file,,金属やすり,쇠줄,锉刀,
+home.tools_repair,net,,網,그물,网,網
+home.tools_repair,pestle,,すりこぎ,절굿공이,杵,杵
+home.tools_repair,pin,,ピン,핀,别针,別針
+home.tools_repair,plank,,厚板,두꺼운 판자,厚木板,厚木板
+home.tools_repair,plaster,,漆喰,석고,石膏,石膏
+home.tools_repair,pole,,棒,장대,杆子,桿子
+home.tools_repair,putty knife,,パテナイフ,퍼티 칼,刮刀,
+home.tools_repair,reel,,リール,릴,卷轴,捲軸
+home.tools_repair,repair shop,,修理店,수리점,修理店,
+home.tools_repair,rod,,,막대,杆,桿
+home.tools_repair,spindle,,紡錘,방추,纺锤,紡錘
+home.tools_repair,stake,,杭,말뚝,木桩,木樁
+home.tools_repair,stitch,,縫い目,바느질 한 땀,针脚,針腳
+home.tools_repair,strap,,ストラップ,끈,带子,帶子
+home.tools_repair,string,,ひも,줄,细线,細線
+home.tools_repair,tank,,タンク,탱크,水箱,水箱
+home.tools_repair,tong,,,,,
+home.tools_repair,trowel,,こて,모종삽,泥铲,泥鏟
+home.tools_repair,wall plug,,壁用プラグ,벽 플러그,膨胀螺栓,
+life.appearance,elderly,,高齢の,연로한,年长的,
+life.appearance,slim,,,,苗条的,
+life.appearance,well dressed,,身なりの良い,옷을 잘 입은,衣着得体的,
+life.body_health,pant,,あえぐ,헐떡이다,喘气,喘氣
+life.clothing,abaya,,アバヤ,아바야,阿巴亚,阿巴亞
+life.clothing,anorak,,アノラック,아노락,连帽防风衣,連帽防風衣
+life.clothing,beanie,,ニット帽,비니,针织帽,針織帽
+life.clothing,beret,,ベレー帽,베레모,贝雷帽,貝雷帽
+life.clothing,blouse,,ブラウス,블라우스,女衬衫,女襯衫
+life.clothing,denim,,デニム,데님,牛仔布,牛仔布
+life.clothing,earmuffs,,耳当て,귀마개,耳罩,耳罩
+life.clothing,flipflops,,,플립플롭,,
+life.clothing,gown,,ガウン,가운,长礼服,長禮服
+life.clothing,jersey,,ジャージー,저지,运动衫,運動衫
+life.clothing,kaftan,,カフタン,카프탄,卡夫坦长袍,卡夫坦長袍
+life.clothing,kilt,,キルト,킬트,苏格兰短裙,蘇格蘭短裙
+life.clothing,lace,,レース,레이스,蕾丝,蕾絲
+life.clothing,leggings,,レギンス,레깅스,紧身裤,緊身褲
+life.clothing,loafers,,ローファー,로퍼,乐福鞋,樂福鞋
+life.clothing,mask,,,,,
+life.clothing,neckerchief,,ネッカチーフ,목수건,领巾,領巾
+life.clothing,nightgown,,,,睡袍,睡袍
+life.clothing,school uniform,,,교복,校服,校服
+life.clothing,shoelace,,靴ひも,신발끈,鞋带,鞋帶
+life.clothing,slipper,,,,拖鞋,拖鞋
+life.clothing,suspenders,,サスペンダー,멜빵,吊带,吊帶
+life.clothing,tights,,タイツ,타이츠,连裤袜,連褲襪
+life.clothing,velvet,,ベルベット,벨벳,天鹅绒,天鵝絨
+life.cooking_methods,brew,,お茶を入れる,차를 우리다,泡茶,泡茶
+life.cooking_methods,fill,,,채우다,填充,
+life.cooking_methods,pressure cook,,圧力鍋で煮る,압력솥으로 요리하다,用高压锅煮,
+life.cooking_methods,roll dough,,生地を伸ばす,반죽을 밀다,擀面团,
+life.cooking_methods,saute,,ソテーする,,炒,
+life.cooking_methods,spread,,塗る,바르다,涂抹,
+life.daily_routine,burnout,,燃え尽き症候群,번아웃,职业倦怠,
+life.daily_routine,cool-down,,クールダウン,쿨다운,放松运动,放鬆運動
+life.daily_routine,dawdle,,ぐずぐずする,꾸물거리다,磨蹭,
+life.daily_routine,doze,,うとうとする,꾸벅꾸벅 졸다,,
+life.daily_routine,drowsy,,,,,
+life.daily_routine,hydrate,,水分補給する,수분을 보충하다,,
+life.daily_routine,oversleep,,寝坊する,늦잠 자다,,
+life.daily_routine,power-nap,,仮眠,토막잠,,
+life.daily_routine,rejuvenate,,若返る,활력을 되찾다,,
+life.daily_routine,sluggish,,だるい,,,
+life.daily_routine,snooze,,スヌーズ,알람 다시 울림,,
+life.daily_routine,unwind,,,긴장을 풀다,,
+life.daily_routine,warm-up,,ウォームアップ,준비 운동,,
+life.dairy_bakery,bagel,,ベーグル,베이글,贝果,貝果
+life.dairy_bakery,bread basket,,パンかご,빵 바구니,面包篮,麵包籃
+life.dairy_bakery,brown bread,,黒パン,,黑面包,黑麵包
+life.dairy_bakery,cheese slice,,スライスチーズ,슬라이스 치즈,奶酪片,起司片
+life.dairy_bakery,cupcake,,カップケーキ,컵케이크,纸杯蛋糕,紙杯蛋糕
+life.dairy_bakery,curd,,凝乳,응유,凝乳,凝乳
+life.dairy_bakery,lassi,,ラッシー,라씨,拉西,拉西
+life.dairy_bakery,scone,,スコーン,스콘,司康,司康
+life.dairy_bakery,sourdough,,サワードウ,사워도우,酸面团,酸麵糰
+life.drinks,cardamom tea,,カルダモンティー,카르다몸 차,豆蔻茶,豆蔻茶
+life.drinks,cocoa,,ココア,코코아,可可,可可
+life.drinks,rose water drink,,ローズウォーター飲料,장미수 음료,玫瑰水饮料,玫瑰水飲料
+life.family_traits,charismatic,,カリスマ的な,카리스마 있는,,
+life.family_traits,filial,,孝行な,효성스러운,孝顺的,孝順的
+life.feelings,moan,,うめく,신음하다,,
+life.feelings,scowl,,,찡그린 얼굴,,
+life.feelings,sob,,すすり泣く,흐느끼다,抽泣,抽泣
+life.feelings,sulk,,ふくれる,토라지다,生闷气,生悶氣
+life.feelings,wince,,顔をしかめる,,,
+life.food_drink,burger,,ハンバーガー,햄버거,汉堡,漢堡
+life.food_drink,burrito,,ブリトー,부리토,墨西哥卷饼,墨西哥捲餅
+life.food_drink,cornflakes,,コーンフレーク,콘플레이크,玉米片,玉米片
+life.food_drink,gravy,,グレービーソース,그레이비,肉汁,肉汁
+life.food_drink,honeycomb,,蜂の巣,,,
+life.food_drink,hotdog,,ホットドッグ,핫도그,热狗,熱狗
+life.food_drink,hummus,,フムス,후무스,鹰嘴豆泥,鷹嘴豆泥
+life.food_drink,lasagna,,ラザニア,라자냐,千层面,千層麵
+life.food_drink,noodles,,,국수,面条,
+life.food_drink,porridge,,おかゆ,죽,粥,粥
+life.food_drink,risotto,,リゾット,리소토,意式烩饭,義式燉飯
+life.food_drink,sauce,,ソース,소스,酱汁,醬汁
+life.food_drink,spaghetti,,スパゲッティ,스파게티,意大利面,義大利麵
+life.food_drink,sushi,,寿司,초밥,寿司,壽司
+life.food_drink,tofu,,豆腐,두부,豆腐,豆腐
+life.hobbies,baking,,焼き菓子作り,제과제빵,烘焙,烘焙
+life.hobbies,ballet,,バレエ,발레,芭蕾,芭蕾
+life.hobbies,bike riding,,,,骑自行车,騎自行車
+life.hobbies,blogging,,ブログ運営,블로그 운영,写博客,寫部落格
+life.hobbies,circus,,サーカス,서커스,马戏团,馬戲團
+life.hobbies,clown,,ピエロ,광대,小丑,小丑
+life.hobbies,coin collecting,,コイン収集,동전 수집,收集硬币,收集硬幣
+life.hobbies,easel,,イーゼル,이젤,画架,畫架
+life.hobbies,firework,,花火,불꽃,烟花,煙花
+life.hobbies,fireworks,,打ち上げ花火,불꽃놀이,焰火,焰火
+life.hobbies,horse riding,,乗馬,승마,骑马,騎馬
+life.hobbies,kayaking,,カヤック,카약 타기,划皮划艇,划獨木舟
+life.hobbies,meditation,,瞑想,명상,冥想,冥想
+life.hobbies,origami,,折り紙,종이접기,折纸,摺紙
+life.hobbies,parade,,パレード,퍼레이드,游行,遊行
+life.hobbies,rehearsal,,リハーサル,리허설,排练,排練
+life.hobbies,riddle,,なぞなぞ,,谜语,謎語
+life.hobbies,rock climbing,,ロッククライミング,암벽 등반,攀岩,攀岩
+life.hobbies,scoreboard,,得点板,점수판,记分牌,記分牌
+life.hobbies,sketching,,,,,
+life.hobbies,solving puzzles,,パズルを解く,퍼즐 풀기,解谜,解謎
+life.hobbies,spotlight,,スポットライト,스포트라이트,聚光灯,聚光燈
+life.hobbies,stamp collecting,,切手収集,우표 수집,集邮,集郵
+life.hobbies,watching movies,,映画鑑賞,영화 감상,看电影,看電影
+life.kids_play,bubbles,,シャボン玉,비눗방울,泡泡,泡泡
+life.kids_play,carousel,,メリーゴーランド,회전목마,旋转木马,旋轉木馬
+life.kids_play,cartoon,,漫画,만화,卡通,卡通
+life.kids_play,coloring pencils,,色鉛筆,색연필,彩色铅笔,彩色鉛筆
+life.kids_play,cradle,,ゆりかご,요람,摇篮,搖籃
+life.kids_play,fishbowl,,金魚鉢,어항,鱼缸,魚缸
+life.kids_play,hopscotch,,けんけんぱ,사방치기,跳房子,跳房子
+life.kids_play,paper boat,,紙の舟,종이배,纸船,紙船
+life.kids_play,paper plane,,紙飛行機,종이비행기,纸飞机,紙飛機
+life.kids_play,play clay,,,찰흙,橡皮泥,
+life.kids_play,rattle,,ガラガラ,딸랑이,拨浪鼓,撥浪鼓
+life.kids_play,rocking horse,,揺れ木馬,흔들 목마,摇摇马,搖搖馬
+life.kids_play,sandcastle,,砂の城,모래성,沙堡,沙堡
+life.kids_play,see-saw,,シーソー,시소,跷跷板,蹺蹺板
+life.kids_play,snowman,,雪だるま,눈사람,雪人,雪人
+life.kids_play,spinning top,,独楽,팽이,陀螺,陀螺
+life.kids_play,tag game,,鬼ごっこ,술래잡기,捉人游戏,捉人遊戲
+life.kids_play,teddy bear,,テディベア,테디베어,泰迪熊,泰迪熊
+life.kids_play,toy box,,おもちゃ箱,장난감 상자,玩具箱,玩具箱
+life.kids_play,toy train,,おもちゃの電車,장난감 기차,玩具火车,玩具火車
+life.meat_fish,broiler,,ブロイラー,육계,肉鸡,肉雞
+life.meat_fish,camel meat,,ラクダの肉,낙타 고기,骆驼肉,駱駝肉
+life.meat_fish,duck meat,,鴨肉,오리고기,鸭肉,鴨肉
+life.meat_fish,meatloaf,,ミートローフ,미트로프,肉饼,肉餅
+life.meat_fish,rabbit meat,,ウサギの肉,토끼 고기,兔肉,兔肉
+life.meat_fish,ribs,,あばら肉,갈비,排骨,排骨
+life.medical,clot,,血の塊,핏덩이,血块,血塊
+life.medical,crutch,,松葉杖,,,拐杖
+life.medical,cure,,治癒,치유,治愈,治癒
