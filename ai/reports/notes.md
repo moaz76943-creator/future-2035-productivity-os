@@ -1,0 +1,1 @@
+- 12-11 08:15 task lib/features/goals/presentation/widgets/goal_editor_sheet.dart: patch did not apply: error: patch failed: lib/features/goals; Optional fields (target, unit, deadline) are shown in a flat block when `_advanced` is true, making the sheet harder to scan on small screens or with large text
