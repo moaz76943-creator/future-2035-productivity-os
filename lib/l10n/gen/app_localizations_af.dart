@@ -610,7 +610,7 @@ class AppLocalizationsAf extends AppLocalizations {
   String get taskSetTime => 'Stel tyd';
 
   @override
-  String get taskNoDate => 'Geen datum nie';
+  String get taskNoDate => 'Geen datum';
 
   @override
   String get taskCompleted => 'Taak voltooi';
@@ -910,10 +910,10 @@ class AppLocalizationsAf extends AppLocalizations {
   String get eventConflictsToday => 'Skeduleringskonflikte op hierdie dag';
 
   @override
-  String get calendarTaskDue => 'Taak verval';
+  String get calendarTaskDue => 'Taak vervaldag';
 
   @override
-  String get calendarDragHint => 'Druk lank en sleep ’n gebeurtenis om dit te herskeduleer';
+  String get calendarDragHint => 'Lankdruk en sleep ’n gebeurtenis om dit te herskeduleer';
 
   @override
   String get calendarRescheduled => 'Gebeurtenis geskuif';
@@ -946,10 +946,10 @@ class AppLocalizationsAf extends AppLocalizations {
   String get notesNoNotebook => 'Geen notaboek nie';
 
   @override
-  String get notesEmptyTitle => '’n Skoon blad';
+  String get notesEmptyTitle => 'Begin skryf';
 
   @override
-  String get notesEmptyMessage => 'Teken idees, vergadernotas en kennis aan.';
+  String get notesEmptyMessage => 'Vaslê idees, vergadernotas en kennis.';
 
   @override
   String get noteTitleHint => 'Titel';
@@ -1047,7 +1047,7 @@ class AppLocalizationsAf extends AppLocalizations {
       locale: localeName,
       other: '$count kaarte',
       one: '1 kaart',
-      zero: 'Geen kaarte nie',
+      zero: 'Geen kaarte',
     );
     return '$_temp0';
   }
@@ -1136,7 +1136,7 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get importCardsHint =>
-      'Plak een kaart per reël (voor- en agterkant geskei deur ’n tab of kommapunt), of kies ’n lêer: Excel (.xlsx), CSV, ’n Anki-stapel (.apkg) of ’n uitgevoerde stapel.';
+      'Plak een kaart per reël (voor- en agterkant geskei deur ’n tab of puntkomma), of kies ’n lêer: Excel (.xlsx), CSV, ’n Anki-stapel (.apkg) of ’n uitgevoerde stapel.';
 
   @override
   String importCardsResult(int count) {
@@ -1145,7 +1145,7 @@ class AppLocalizationsAf extends AppLocalizations {
       locale: localeName,
       other: '$count kaarte ingevoer',
       one: '1 kaart ingevoer',
-      zero: 'Geen kaarte ingevoer nie',
+      zero: 'Geen kaarte ingevoer',
     );
     return '$_temp0';
   }
@@ -1225,7 +1225,7 @@ class AppLocalizationsAf extends AppLocalizations {
   String get goalStatusActive => 'Aktief';
 
   @override
-  String get goalStatusPaused => 'Onderbreek';
+  String get goalStatusPaused => 'Gepouseer';
 
   @override
   String get goalStatusAchieved => 'Bereik';
@@ -1421,10 +1421,10 @@ class AppLocalizationsAf extends AppLocalizations {
   String get searchHint => 'Soek alles…';
 
   @override
-  String get searchRecent => 'Onlangse soektogte';
+  String get searchRecent => 'Onlangse soeke';
 
   @override
-  String get searchClearRecent => 'Vee onlangse soektogte uit';
+  String get searchClearRecent => 'Vee onlangse soeke uit';
 
   @override
   String searchNoResults(String query) {
@@ -1433,7 +1433,7 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get searchStartTyping =>
-      'Soek deur take, notas, kaarte, doelwitte, gebeurtenisse en meer. Soektogte bly op hierdie toestel.';
+      'Soek deur take, notas, kaarte, doelwitte, gebeurtenisse en meer. Soeke bly op hierdie toestel.';
 
   @override
   String get searchCatTask => 'Take';
@@ -1674,13 +1674,13 @@ class AppLocalizationsAf extends AppLocalizations {
   String get settingsWorkLength => 'Fokuslengte';
 
   @override
-  String get settingsShortBreak => 'Kort pouse';
+  String get settingsShortBreak => 'Kort pous';
 
   @override
-  String get settingsLongBreak => 'Lang pouse';
+  String get settingsLongBreak => 'Lang pous';
 
   @override
-  String get settingsLongBreakEvery => 'Lang pouse ná';
+  String get settingsLongBreakEvery => 'Lang pous na';
 
   @override
   String settingsCycles(int count) {
@@ -1709,7 +1709,7 @@ class AppLocalizationsAf extends AppLocalizations {
   String get settingsNotifications => 'Kennisgewings';
 
   @override
-  String get settingsNotificationsEnable => 'Laat herinneringe toe';
+  String get settingsNotificationsEnable => 'Aktiveer herinneringe';
 
   @override
   String get settingsQuietHours => 'Stil ure';
@@ -1720,17 +1720,17 @@ class AppLocalizationsAf extends AppLocalizations {
   }
 
   @override
-  String get settingsReviewReminder => 'Flitskaart hersieningsherinnering';
+  String get settingsReviewReminder => 'Flitskaarthersieningsherinnering';
 
   @override
-  String get settingsPermissionDenied => 'Kennisgewings is in stelselinstellings geblokkeer.';
+  String get settingsPermissionDenied => 'Kennisgewings is in die stelinstellings geblokkeer.';
 
   @override
   String get settingsPrivacy => 'Privaatheid en data';
 
   @override
   String get settingsPrivacyStatement =>
-      'Jou data word slegs op hierdie toestel gestoor en is geënkripteer. Daar is geen rekening, geen analise en geen dop nie.';
+      'Jou data word slegs op hierdie toestel gestoor en is geënkripteer. Daar is geen rekening, geen analise en geen volging nie.';
 
   @override
   String get settingsRestore => 'Herstel uit rugsteun';
@@ -1801,7 +1801,7 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get backupNewer =>
-      'Hierdie rugsteun is deur ’n nuwer weergawe van die app gemaak. Dateer asseblief eers op.';
+      'Hierdie rugsteun is deur ’n nuwer weergawe van die app gemaak. Werk asseblief eers op.';
 
   @override
   String get backupRestoreConfirmTitle => 'Vervang alle data?';
@@ -1842,7 +1842,7 @@ class AppLocalizationsAf extends AppLocalizations {
   String get trashEmpty => 'Asblik is leeg';
 
   @override
-  String get trashHint => 'Uitgeveede items bly hier totdat jy hulle verwyder.';
+  String get trashHint => 'Uitgevee items bly hier totdat jy hulle verwyder.';
 
   @override
   String get trashTasks => 'Take';
@@ -1862,7 +1862,7 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get onboardPrivateBody =>
-      'Alles bly op hierdie toestel, geënkripteer. Geen rekening. Geen dop. Jy is in beheer.';
+      'Alles bly op hierdie toestel, geënkripteer. Geen rekening. Geen volging. Jy is in beheer.';
 
   @override
   String get onboardLanguageTitle => 'Kies jou taal';
@@ -1907,13 +1907,13 @@ class AppLocalizationsAf extends AppLocalizations {
   }
 
   @override
-  String get notifFocusDoneTitle => 'Fokussessie voltooi';
+  String get notifFocusDoneTitle => 'Fokussessie voltooid';
 
   @override
-  String get notifFocusDoneBody => 'Uitstekende werk. Tyd vir ’n pouse.';
+  String get notifFocusDoneBody => 'Uitstekende werk. Tyd vir ’n pous.';
 
   @override
-  String get notifBreakDoneTitle => 'Pouse is verby';
+  String get notifBreakDoneTitle => 'Pous is verby';
 
   @override
   String get notifBreakDoneBody => 'Gereed vir die volgende fokussessie?';
