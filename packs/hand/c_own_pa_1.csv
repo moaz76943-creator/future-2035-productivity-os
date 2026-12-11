@@ -48,7 +48,7 @@ common.ideas,process,عملية,ਅਮਲ
 common.ideas,progress,تقدم,ਤਰੱਕੀ
 common.ideas,reality,واقع,ਹਕੀਕਤ
 common.ideas,rumor,إشاعة,ਅਫ਼ਵਾਹ
-common.ideas,shortcut,اختصار,ਛੋਟਾਰਾਹ
+common.ideas,shortcut,اختصار,
 common.ideas,standard,معيار,ਮਿਆਰ
 common.ideas,statement,بيان,ਬਿਆਨ
 common.ideas,strategy,استراتيجية,ਰਣਨੀਤੀ
@@ -73,11 +73,11 @@ common.qualities,ordinary,عادي,ਆਮ
 common.qualities,pure,نقي,ਸ਼ੁੱਧ
 common.qualities,weak,ضعيف,ਕਮਜ਼ੋਰ
 common.qualities,wild,بري,ਜੰਗਲੀ
-common.verbs,allow,يسمح,ਇਜਾਜ਼ਤਦੇਣਾ
+common.verbs,allow,يسمح,
 common.verbs,avoid,يتجنب,ਬਚਣਾ
-common.verbs,borrow,يستعير,ਉਧਾਰਲੈਣਾ
+common.verbs,borrow,يستعير,
 common.verbs,freeze,يتجمد,ਜੰਮਣਾ
-common.verbs,lend,يعير,ਉਧਾਰਦੇਣਾ
+common.verbs,lend,يعير,
 common.verbs,yawn,تثاؤب,ਜਮਾਈ
 home.bathroom,faucet,حنفية,ਟੂਟੀ
 home.bedding_laundry,bleach,مبيض,ਬਲੀਚ
@@ -115,19 +115,19 @@ life.body_health,allergy,حساسية,ਐਲਰਜੀ
 life.body_health,antibiotic,مضاد حيوي,ਐਂਟੀਬਾਇਓਟਿਕ
 life.body_health,asthma,ربو,ਦਮਾ
 life.body_health,bladder,مثانة,ਮਸਾਨਾ
-life.body_health,bleed,نزف,ਖ਼ੂਨਵਗਣਾ
+life.body_health,bleed,نزف,
 life.body_health,blister,بثرة,ਛਾਲਾ
 life.body_health,cholesterol,كوليسترول,ਕੋਲੈਸਟ੍ਰੋਲ
 life.body_health,cramp,تشنج,ਕੜਵੱਲ
 life.body_health,diabetes,سكري,ਸ਼ੂਗਰ
 life.body_health,diet,نظام غذائي,ਖ਼ੁਰਾਕ
-life.body_health,fracture,كسر,ਹੱਡੀਟੁੱਟਣਾ
+life.body_health,fracture,كسر,
 life.body_health,gland,غدة,ਗ੍ਰੰਥੀ
 life.body_health,hiccup,حازوقة,ਹਿਚਕੀ
 life.body_health,hormone,هرمون,ਹਾਰਮੋਨ
 life.body_health,infection,عدوى,ਲਾਗ
 life.body_health,inflammation,التهاب,ਸੋਜ
-life.body_health,insomnia,أرق,ਨੀਂਦਨਾਆਉਣਾ
+life.body_health,insomnia,أرق,
 life.body_health,migraine,صداع نصفي,ਮਾਈਗ੍ਰੇਨ
 life.body_health,neuron,عصبون,ਨਿਊਰੋਨ
 life.body_health,nostril,منخر,ਨਾਸ
@@ -137,11 +137,11 @@ life.body_health,snore,شخر,ਘੁਰਾੜੇ
 life.body_health,symptom,عَرَض,ਲੱਛਣ
 life.body_health,tonsil,لوزة,ਟੌਂਸਿਲ
 life.clothing,beret,قبعة بيريه,ਬੇਰੇ
-life.clothing,shoelace,رباط حذاء,ਜੁੱਤੀਡੋਰੀ
+life.clothing,shoelace,رباط حذاء,
 life.cooking_methods,fill,يحشو,ਭਰਨਾ
 life.cooking_methods,grate,يبشر,ਕੱਦੂਕਸ਼
 life.cooking_methods,grind,يطحن,ਪੀਸਣਾ
-life.cooking_methods,simmer,يغلي ببطء,ਧੀਮੇਉਬਾਲਣਾ
+life.cooking_methods,simmer,يغلي ببطء,
 life.cooking_methods,soak,ينقع,ਭਿਉਂਣਾ
 life.cooking_methods,strain,يصفي,ਛਾਣਨਾ
 life.dairy_bakery,cupcake,كعكة صغيرة,ਕੱਪਕੇਕ
@@ -159,7 +159,7 @@ life.feelings,shame,خجل,ਸ਼ਰਮ
 life.food_drink,canned,معلب,ਡੱਬਾਬੰਦ
 life.food_drink,pepper,فلفل,ਮਿਰਚ
 life.food_drink,preserve,يحفظ,ਸਾਂਭਣਾ
-life.food_drink,marinate,يتبل,ਮਸਾਲਾਲਾਉਣਾ
+life.food_drink,marinate,يتبل,
 life.greetings_manners,acknowledge,يعترف,ਮੰਨਣਾ
 life.greetings_manners,appreciate,يقدّر,ਸਲਾਹੁਣਾ
 life.greetings_manners,dignity,كرامة,ਮਾਣ
@@ -168,7 +168,7 @@ life.greetings_manners,esteem,احترام,ਆਦਰ
 life.greetings_manners,farewell,وداع,ਵਿਦਾਇਗੀ
 life.greetings_manners,formal,رسمي,ਰਸਮੀ
 life.greetings_manners,gesture,إيماءة,ਇਸ਼ਾਰਾ
-life.greetings_manners,introduction,تعريف,ਜਾਣਪਛਾਣ
+life.greetings_manners,introduction,تعريف,
 life.greetings_manners,manners,آداب,ਤਮੀਜ਼
 life.greetings_manners,offer,عرض,ਪੇਸ਼ਕਸ਼
 life.greetings_manners,politeness,تهذيب,ਨਿਮਰਤਾ
@@ -225,7 +225,7 @@ life.relationships,roommate,رفيق السكن,ਰੂਮਮੇਟ
 life.relationships,stepfather,زوج الأم,ਮਤਰੇਆਪਿਓ
 life.relationships,stepmother,زوجة الأب,ਮਤਰੇਈਮਾਂ
 life.relationships,teenager,مراهق,ਕਿਸ਼ੋਰ
-life.relationships,toddler,طفل صغير,ਨਿੱਕਾਬੱਚਾ
+life.relationships,toddler,طفل صغير,
 life.senses,blunt,غير حاد,ਖੁੰਢਾ
 life.senses,echo,صدى,ਗੂੰਜ
 life.senses,shine,لمعان,ਚਮਕ
@@ -247,7 +247,7 @@ life.shopping,merchandise,بضاعة,
 life.shopping,overpriced,باهظ الثمن,
 life.shopping,retailer,بائع تجزئة,ਪ੍ਰਚੂਨੀਆ
 life.shopping,subscription,اشتراك,ਚੰਦਾ
-life.shopping,transaction,معاملة,ਲੈਣਦੇਣ
+life.shopping,transaction,معاملة,
 life.shopping,wholesale,بالجملة,ਥੋਕ
 life.spices_grains,basil,ريحان,ਤੁਲਸੀ
 life.spices_grains,couscous,كسكس,ਕੂਸਕੂਸ

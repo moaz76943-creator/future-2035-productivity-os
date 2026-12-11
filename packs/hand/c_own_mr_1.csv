@@ -43,18 +43,18 @@ common.qualities,ordinary,عادي,सामान्य
 common.qualities,pure,نقي,शुद्ध
 common.qualities,weak,ضعيف,कमजोर
 common.qualities,wild,بري,रानटी
-common.verbs,allow,يسمح,परवानगीद्या
+common.verbs,allow,يسمح,
 common.verbs,avoid,يتجنب,टाळणे
-common.verbs,borrow,يستعير,उसनेघेणे
+common.verbs,borrow,يستعير,
 common.verbs,freeze,يتجمد,गोठणे
-common.verbs,lend,يعير,उसनेदेणे
+common.verbs,lend,يعير,
 common.verbs,yawn,تثاؤب,जांभई
 home.bathroom,faucet,حنفية,नळ
 home.bedding_laundry,bleach,مبيض,ब्लीच
 home.bedroom,lullaby,تهويدة,अंगाईगीत
 home.cooking_tools,sieve,منخل,
 home.cooking_tools,wok,مقلاة صينية,
-home.doors_windows,skylight,نافذة سقفية,छप्परखिडकी
+home.doors_windows,skylight,نافذة سقفية,
 home.electronics,earbuds,سماعات أذن,इयरबड
 home.garden_clean,backyard,فناء خلفي,परसदार
 home.garden_clean,birdhouse,بيت طيور,पक्षीघर
@@ -114,16 +114,16 @@ life.body_health,tonsil,لوزة,टॉन्सिल
 life.clothing,beret,قبعة بيريه,बेरे
 life.clothing,earmuffs,واقيات الأذن,कानटोपी
 life.clothing,lace,دانتيل,लेस
-life.clothing,shoelace,رباط حذاء,बुटाचीदोरी
+life.clothing,shoelace,رباط حذاء,
 life.cooking_methods,brew,خمّر الشاي,
 life.cooking_methods,defrost,يذيب الثلج,वितळवणे
 life.cooking_methods,fill,يحشو,भरणे
 life.cooking_methods,grate,يبشر,किसणे
 life.cooking_methods,grind,يطحن,दळणे
-life.cooking_methods,simmer,يغلي ببطء,मंदउकळणे
+life.cooking_methods,simmer,يغلي ببطء,
 life.cooking_methods,soak,ينقع,भिजवणे
 life.cooking_methods,strain,يصفي,गाळणे
-life.daily_routine,sanitize,تعقيم,निर्जंतुककरणे
+life.daily_routine,sanitize,تعقيم,
 life.dairy_bakery,cupcake,كعكة صغيرة,कपकेक
 life.dairy_bakery,curd,لبن رائب,
 life.dairy_bakery,lassi,لبن مخيض,लस्सी
@@ -142,10 +142,10 @@ life.feelings,relief,ارتياح,दिलासा
 life.feelings,shame,خجل,लाज
 life.food_drink,canned,معلب,डबाबंद
 life.food_drink,pepper,فلفل,मिरी
-life.food_drink,preserve,يحفظ,जतनकरणे
+life.food_drink,preserve,يحفظ,
 life.food_drink,marinate,يتبل,मुरवणे
-life.greetings_manners,acknowledge,يعترف,मान्यकरणे
-life.greetings_manners,appreciate,يقدّر,कौतुककरणे
+life.greetings_manners,acknowledge,يعترف,
+life.greetings_manners,appreciate,يقدّر,
 life.greetings_manners,dignity,كرامة,प्रतिष्ठा
 life.greetings_manners,diplomacy,دبلوماسية,मुत्सद्दीपणा
 life.greetings_manners,esteem,احترام,
@@ -213,8 +213,8 @@ life.relationships,kin,أقارب,आप्त
 life.relationships,lineage,نسب,वंश
 life.relationships,offspring,ذرية,संतती
 life.relationships,roommate,رفيق السكن,रूममेट
-life.relationships,stepfather,زوج الأم,सावत्रवडील
-life.relationships,stepmother,زوجة الأب,सावत्रआई
+life.relationships,stepfather,زوج الأم,
+life.relationships,stepmother,زوجة الأب,
 life.relationships,teenager,مراهق,किशोर
 life.relationships,toddler,طفل صغير,चिमुकला
 life.senses,blunt,غير حاد,बोथट

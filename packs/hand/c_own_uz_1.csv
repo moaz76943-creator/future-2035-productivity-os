@@ -1,5 +1,5 @@
 branch,en,ar,uz
-common.ideas,appearance,مظهر,tashqikoʻrinish
+common.ideas,appearance,مظهر,
 common.ideas,belief,اعتقاد,
 common.ideas,creature,مخلوق,maxluq
 common.ideas,defeat,هزيمة,magʻlubiyat
@@ -40,7 +40,7 @@ home.house_rooms,canvas,قماش الرسم,gazlama
 home.house_rooms,furnace,فرن صهر,pech
 home.house_rooms,landlord,مالك العقار,uyegasi
 home.house_rooms,lobby,ردهة,vestibyul
-home.house_rooms,mailbox,صندوق البريد,pochtaqutisi
+home.house_rooms,mailbox,صندوق البريد,
 home.house_rooms,pail,دلو صغير,chelak
 home.house_rooms,pebble,حصاة,
 home.house_rooms,playroom,غرفة ألعاب,
@@ -54,19 +54,19 @@ home.tools_repair,spool,بكرة خيط,
 home.tools_repair,strap,سير,tasma
 life.appearance,elderly,مسن,
 life.body_health,antibiotic,مضاد حيوي,antibiotik
-life.body_health,bleed,نزف,qonketmoq
+life.body_health,bleed,نزف,
 life.body_health,blister,بثرة,toshma
 life.body_health,cramp,تشنج,qaltiroq
-life.body_health,nostril,منخر,burunteshigi
+life.body_health,nostril,منخر,
 life.body_health,scar,ندبة,chandiq
 life.body_health,snore,شخر,xurrak
 life.body_health,tonsil,لوزة,murtak
-life.clothing,shoelace,رباط حذاء,poyabzalbogʻichi
+life.clothing,shoelace,رباط حذاء,
 life.cooking_methods,brew,خمّر الشاي,damlamoq
 life.cooking_methods,fill,يحشو,toʻldirmoq
 life.cooking_methods,grate,يبشر,nafisqirmoq
 life.cooking_methods,grind,يطحن,tugmoq
-life.cooking_methods,simmer,يغلي ببطء,sekinqaynamoq
+life.cooking_methods,simmer,يغلي ببطء,
 life.cooking_methods,soak,ينقع,ivitmoq
 life.cooking_methods,strain,يصفي,siqmoq
 life.dairy_bakery,cupcake,كعكة صغيرة,kapkeyk

@@ -83,16 +83,16 @@ common.qualities,weak,ضعيف,ದುರ್ಬಲ
 common.qualities,wild,بري,ಕಾಡು
 common.verbs,allow,يسمح,ಅನುಮತಿಸು
 common.verbs,avoid,يتجنب,ತಪ್ಪಿಸು
-common.verbs,borrow,يستعير,ಸಾಲಪಡೆ
+common.verbs,borrow,يستعير,
 common.verbs,freeze,يتجمد,ಹೆಪ್ಪುಗಟ್ಟು
-common.verbs,lend,يعير,ಸಾಲಕೊಡು
+common.verbs,lend,يعير,
 common.verbs,yawn,تثاؤب,ಆಕಳಿಕೆ
 home.bathroom,faucet,حنفية,ನಲ್ಲಿ
 home.bedding_laundry,bleach,مبيض,ಬ್ಲೀಚ್
 home.bedroom,lullaby,تهويدة,ಜೋಗುಳ
 home.cooking_tools,sieve,منخل,
 home.cooking_tools,wok,مقلاة صينية,
-home.doors_windows,skylight,نافذة سقفية,ಛಾವಣಿಕಿಟಕಿ
+home.doors_windows,skylight,نافذة سقفية,
 home.electronics,earbuds,سماعات أذن,ಇಯರ್‌ಬಡ್
 home.garden_clean,backyard,فناء خلفي,ಹಿತ್ತಲು
 home.garden_clean,birdhouse,بيت طيور,ಪಕ್ಷಿಗೂಡು
@@ -123,12 +123,12 @@ home.house_rooms,tenant,مستأجر,ಬಾಡಿಗೆದಾರ
 home.house_rooms,threshold,عتبة,ಹೊಸ್ತಿಲು
 home.house_rooms,veranda,شرفة مظللة,
 home.house_rooms,whistle,صفارة,ಶಿಳ್ಳೆ
-home.kitchen,dishwasher,غسالة صحون,ಪಾತ್ರೆತೊಳೆಯುವಯಂತ್ರ
+home.kitchen,dishwasher,غسالة صحون,
 home.tools_repair,anvil,سندان,ಅಡಿಗಲ್ಲು
 home.tools_repair,axle,محور العجلة,ಅಚ್ಚು
 home.tools_repair,clamp,ملزمة,ಕ್ಲಾಂಪ್
 home.tools_repair,cord,حبل رفيع,
-home.tools_repair,hacksaw,منشار معادن,ಲೋಹದಗರಗಸ
+home.tools_repair,hacksaw,منشار معادن,
 home.tools_repair,rivet,مسمار برشام,ರಿವೆಟ್
 home.tools_repair,spool,بكرة خيط,ರೀಲು
 home.tools_repair,strap,سير,ಪಟ್ಟಿ
@@ -143,7 +143,7 @@ life.body_health,bladder,مثانة,ಮೂತ್ರಕೋಶ
 life.body_health,bleed,نزف,ರಕ್ತಸ್ರಾವ
 life.body_health,blister,بثرة,ಗುಳ್ಳೆ
 life.body_health,cholesterol,كوليسترول,ಕೊಲೆಸ್ಟ್ರಾಲ್
-life.body_health,concussion,ارتجاج,ಮೆದುಳುಗಾಯ
+life.body_health,concussion,ارتجاج,
 life.body_health,cramp,تشنج,ಸೆಳೆತ
 life.body_health,dermatitis,التهاب الجلد,ಚರ್ಮರೋಗ
 life.body_health,diabetes,سكري,ಮಧುಮೇಹ
@@ -169,7 +169,7 @@ life.body_health,symptom,عَرَض,ಲಕ್ಷಣ
 life.body_health,tonsil,لوزة,ಗಂಟಲುಗ್ರಂಥಿ
 life.clothing,beret,قبعة بيريه,ಬೆರೆಟ್
 life.clothing,earmuffs,واقيات الأذن,ಕಿವಿಮುಚ್ಚು
-life.clothing,shoelace,رباط حذاء,ಶೂದಾರ
+life.clothing,shoelace,رباط حذاء,
 life.cooking_methods,brew,خمّر الشاي,ಕಾಯಿಸು
 life.cooking_methods,defrost,يذيب الثلج,ಕರಗಿಸು
 life.cooking_methods,fill,يحشو,ತುಂಬು
@@ -189,10 +189,10 @@ life.feelings,boredom,ملل,ಬೇಸರ
 life.feelings,chuckle,ضحك بخفوت,ಕುಹಕನಗೆ
 life.feelings,curiosity,فضول,ಕುತೂಹಲ
 life.feelings,envy,حسد,
-life.feelings,frown,عبس,ಹುಬ್ಬುಗಂಟು
+life.feelings,frown,عبس,
 life.feelings,giggle,قهقه,ಮುಸಿನಗೆ
-life.feelings,grin,ابتسامة عريضة,ಹಲ್ಲುಕಿರಿ
-life.feelings,guilt,ذنب,ಅಪರಾಧಿಭಾವ
+life.feelings,grin,ابتسامة عريضة,
+life.feelings,guilt,ذنب,
 life.feelings,mercy,رحمة,ಕರುಣೆ
 life.feelings,nostalgia,حنين,ಗೃಹವಿರಹ
 life.feelings,patience,صبر,ತಾಳ್ಮೆ
@@ -201,7 +201,7 @@ life.feelings,shame,خجل,ನಾಚಿಕೆಗೇಡು
 life.food_drink,canned,معلب,ಡಬ್ಬಿಯ
 life.food_drink,pepper,فلفل,ಮೆಣಸು
 life.food_drink,preserve,يحفظ,ಸಂರಕ್ಷಿಸು
-life.food_drink,marinate,يتبل,ಮಸಾಲೆಹಚ್ಚು
+life.food_drink,marinate,يتبل,
 life.greetings_manners,acknowledge,يعترف,ಒಪ್ಪಿಕೊಳ್ಳು
 life.greetings_manners,appreciate,يقدّر,ಮೆಚ್ಚು
 life.greetings_manners,dignity,كرامة,
@@ -273,7 +273,7 @@ life.relationships,offspring,ذرية,ಸಂತತಿ
 life.relationships,roommate,رفيق السكن,ಕೋಣೆಸಂಗಾತಿ
 life.relationships,stepfather,زوج الأم,ಮಲತಂದೆ
 life.relationships,teenager,مراهق,ಹದಿಹರೆಯದವ
-life.relationships,toddler,طفل صغير,ಅಂಬೆಗಾಲಿಡುವಮಗು
+life.relationships,toddler,طفل صغير,
 life.senses,blunt,غير حاد,ಮೊಂಡು
 life.senses,echo,صدى,ಪ್ರತಿಧ್ವನಿ
 life.senses,shine,لمعان,ಹೊಳಪು
