@@ -61,7 +61,7 @@ class AppLocalizationsAf extends AppLocalizations {
   String get actionCancel => 'Kanselleer';
 
   @override
-  String get actionDelete => 'Vee uit';
+  String get actionDelete => 'Verwyder';
 
   @override
   String get actionEdit => 'Wysig';
@@ -124,10 +124,10 @@ class AppLocalizationsAf extends AppLocalizations {
   String get actionShare => 'Deel';
 
   @override
-  String get actionImport => 'Voer in';
+  String get actionImport => 'Importeer';
 
   @override
-  String get actionExport => 'Voer uit';
+  String get actionExport => 'Exporteer';
 
   @override
   String get actionPause => 'Onderbreek';
@@ -145,7 +145,7 @@ class AppLocalizationsAf extends AppLocalizations {
   String get actionComplete => 'Voltooi';
 
   @override
-  String get actionDeleteForever => 'Vee permanent uit';
+  String get actionDeleteForever => 'Verwyder permanent';
 
   @override
   String get actionEmptyTrash => 'Maak asblik leeg';
@@ -199,10 +199,10 @@ class AppLocalizationsAf extends AppLocalizations {
   String get validationTooLong => 'Dit is te lank';
 
   @override
-  String get validationEndBeforeStart => 'Die einde moet ná die begin wees';
+  String get validationEndBeforeStart => 'Die einde moet na die begin wees';
 
   @override
-  String get validationStartAfterDue => 'Die begindatum moet voor die sperdatum wees';
+  String get validationStartAfterDue => 'Die begindatum moet voor die vervaldatum wees';
 
   @override
   String get validationPositiveNumber => 'Voer ’n getal groter as nul in';
@@ -410,7 +410,7 @@ class AppLocalizationsAf extends AppLocalizations {
   String get focusStartNext => 'Begin volgende fokus';
 
   @override
-  String get focusSessionComplete => 'Sessie voltooi';
+  String get focusSessionComplete => 'Sessie voltooid';
 
   @override
   String get focusSessionStopped => 'Sessie gestoor';
@@ -430,7 +430,7 @@ class AppLocalizationsAf extends AppLocalizations {
   String get focusNoHistory => 'Voltooide sessies sal hier verskyn';
 
   @override
-  String get focusOutcomeCompleted => 'Voltooi';
+  String get focusOutcomeCompleted => 'Voltooid';
 
   @override
   String get focusOutcomeInterrupted => 'Vroeg gestop';
@@ -444,11 +444,11 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get focusNotificationsOff =>
-      'Kennisgewings is af. Jy sal nie gewaarsku word wanneer ’n sessie eindig nie.';
+      'Kennisgewings is uit. Jy sal nie gewarsku word wanneer ’n sessie eindig nie.';
 
   @override
   String get focusBatteryHint =>
-      'Sommige toestelle onderbreek apps in die agtergrond. Die tydhouer bly akkuraat, maar waarskuwings kan vertraag word. Laat onbeperkte batterygebruik toe vir betroubare waarskuwings.';
+      'Sommige toestelle onderbreek apps in die agtergrond. Die tydhouer bly akkuraat, maar waarskuwings kan vertraag word. Laat onbeperkte batterijgebruik toe vir betroubare waarskuwings.';
 
   @override
   String get focusOpenSettings => 'Maak instellings oop';
@@ -502,7 +502,7 @@ class AppLocalizationsAf extends AppLocalizations {
   String get tasksViewOverdue => 'Agterstallig';
 
   @override
-  String get tasksViewCompleted => 'Voltooi';
+  String get tasksViewCompleted => 'Voltooid';
 
   @override
   String get tasksQuickAddHint => 'Voeg ’n taak by…';
@@ -553,7 +553,7 @@ class AppLocalizationsAf extends AppLocalizations {
   String get priorityUrgent => 'Dringend';
 
   @override
-  String get taskDueDate => 'Sperdatum';
+  String get taskDueDate => 'Vervaldatum';
 
   @override
   String get taskStartDate => 'Begindatum';
@@ -1483,7 +1483,7 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get assistantPlanDayDesc =>
-      'Rangskik oop take volgens dringendheid, prioriteit en skatting, en pas hulle om jou gebeurtenisse in.';
+      'Rangskik oop take volgens dringendheid, prioriteit en skatting, en pas dit rondom jou gebeurtenisse.';
 
   @override
   String get assistantExtractTasks => 'Haal take uit ’n nota';
@@ -1700,10 +1700,10 @@ class AppLocalizationsAf extends AppLocalizations {
   String get settingsSound => 'Voltooiingsklank';
 
   @override
-  String get settingsDailyFocusTarget => 'Daaglikse fokusteiken';
+  String get settingsDailyFocusTarget => 'Daaglikse fokusdoelwit';
 
   @override
-  String get settingsWeeklyFocusTarget => 'Weeklikse fokusteiken';
+  String get settingsWeeklyFocusTarget => 'Weeklikse fokusdoelwit';
 
   @override
   String get settingsNotifications => 'Kennisgewings';
@@ -1720,7 +1720,7 @@ class AppLocalizationsAf extends AppLocalizations {
   }
 
   @override
-  String get settingsReviewReminder => 'Flitskaarthersieningsherinnering';
+  String get settingsReviewReminder => 'Flitskaart hersieningsherinnering';
 
   @override
   String get settingsPermissionDenied => 'Kennisgewings is in stelselinstellings geblokkeer.';
@@ -1733,7 +1733,7 @@ class AppLocalizationsAf extends AppLocalizations {
       'Jou data word slegs op hierdie toestel gestoor en is geënkripteer. Daar is geen rekening, geen analise en geen dop nie.';
 
   @override
-  String get settingsRestore => 'Stel terug uit rugsteun';
+  String get settingsRestore => 'Herstel uit rugsteun';
 
   @override
   String get settingsRestoreDesc => 'Vervang alle data op hierdie toestel';
@@ -1811,7 +1811,7 @@ class AppLocalizationsAf extends AppLocalizations {
       'Alles wat tans op hierdie toestel is, sal deur die rugsteun vervang word. As terugstelling misluk, verander niks nie.';
 
   @override
-  String get settingsAbout => 'Meer oor';
+  String get settingsAbout => 'Aangaande';
 
   @override
   String settingsVersion(String version) {
