@@ -1,0 +1,629 @@
+branch,en,ar,ne
+common.ideas,ability,قدرة,क्षमता
+common.ideas,achievement,إنجاز,उपलब्धि
+common.ideas,activity,نشاط,गतिविधि
+common.ideas,appearance,مظهر,रूप
+common.ideas,argument,جدال,विवाद
+common.ideas,barrier,حاجز,अवरोध
+common.ideas,behavior,سلوك,व्यवहार
+common.ideas,bundle,حزمة,पोको
+common.ideas,comfort,راحة,आराम
+common.ideas,conflict,صراع,द्वन्द्व
+common.ideas,connection,اتصال,सम्पर्क
+common.ideas,creature,مخلوق,प्राणी
+common.ideas,crisis,أزمة,सङ्कट
+common.ideas,debate,نقاش,बहस
+common.ideas,defeat,هزيمة,पराजय
+common.ideas,destiny,مصير,
+common.ideas,dilemma,معضلة,दुविधा
+common.ideas,disaster,كارثة,विपत्ति
+common.ideas,diversity,تنوع,विविधता
+common.ideas,duty,واجب,कर्तव्य
+common.ideas,emergency,طوارئ,आपत्काल
+common.ideas,expression,تعبير,अभिव्यक्ति
+common.ideas,frontier,حدود,सीमान्त
+common.ideas,gap,فجوة,अन्तराल
+common.ideas,importance,أهمية,महत्त्व
+common.ideas,impression,انطباع,छाप
+common.ideas,influence,نفوذ,
+common.ideas,instruction,تعليمات,निर्देशन
+common.ideas,issue,قضية,मुद्दा
+common.ideas,judgment,حكم,फैसला
+common.ideas,legend,أسطورة,किंवदन्ती
+common.ideas,limit,حد أقصى,
+common.ideas,location,موقع,स्थान
+common.ideas,loyalty,ولاء,निष्ठा
+common.ideas,luxury,رفاهية,विलासिता
+common.ideas,manner,أسلوب,तरिका
+common.ideas,material,مادة,सामग्री
+common.ideas,method,طريقة,विधि
+common.ideas,motion,حركة,चाल
+common.ideas,mystery,لغز,
+common.ideas,necessity,ضرورة,आवश्यकता
+common.ideas,obstacle,عقبة,बाधा
+common.ideas,occasion,مناسبة,अवसर
+common.ideas,origin,أصل,उत्पत्ति
+common.ideas,pace,وتيرة,रफ्तार
+common.ideas,permission,إذن,अनुमति
+common.ideas,possibility,إمكانية,सम्भावना
+common.ideas,principle,مبدأ,
+common.ideas,priority,أولوية,प्राथमिकता
+common.ideas,process,عملية,प्रक्रिया
+common.ideas,progress,تقدم,प्रगति
+common.ideas,reality,واقع,यथार्थ
+common.ideas,relation,علاقة,सम्बन्ध
+common.ideas,reputation,سمعة,प्रतिष्ठा
+common.ideas,resource,مورد,स्रोत
+common.ideas,responsibility,مسؤولية,जिम्मेवारी
+common.ideas,rumor,إشاعة,अफवाह
+common.ideas,scene,مشهد,दृश्य
+common.ideas,standard,معيار,मापदण्ड
+common.ideas,statement,بيان,वक्तव्य
+common.ideas,strategy,استراتيجية,रणनीति
+common.ideas,stress,ضغط نفسي,तनाव
+common.ideas,suggestion,اقتراح,सुझाव
+common.ideas,support,دعم,समर्थन
+common.ideas,symbol,رمز,प्रतीक
+common.ideas,target,هدف,लक्ष्य
+common.ideas,task,مهمة,कार्य
+common.ideas,threat,تهديد,धम्की
+common.ideas,trend,اتجاه عام,प्रवृत्ति
+common.ideas,trouble,مشكلة,झन्झट
+common.ideas,virtue,فضيلة,सद्गुण
+common.ideas,vision,رؤية,दृष्टि
+common.objects,chain,سلسلة,साङ्लो
+common.objects,meal,وجبة,भोजन
+common.people,audience,جمهور,दर्शक
+common.people,author,مؤلف,लेखक
+common.people,buyer,مشتري,क्रेता
+common.people,volunteer,متطوع,स्वयंसेवक
+common.qualities,curved,منحنٍ,वक्र
+common.qualities,digital,رقمي,डिजिटल
+common.qualities,ordinary,عادي,साधारण
+common.qualities,pure,نقي,शुद्ध
+common.qualities,weak,ضعيف,कमजोर
+common.qualities,wild,بري,जङ्गली
+common.verbs,avoid,يتجنب,टार्नु
+common.verbs,freeze,يتجمد,जम्नु
+home.bathroom,faucet,حنفية,धारा
+home.bedding_laundry,comforter,لحاف سميك,
+home.bedroom,lullaby,تهويدة,लोरी
+home.cooking_tools,griddle,صاج,
+home.cooking_tools,sieve,منخل,चाल्नो
+home.cooking_tools,wok,مقلاة صينية,
+home.garden_clean,cobweb,خيط العنكبوت,जालो
+home.garden_clean,dust,غبار,धूलो
+home.garden_clean,seedling,شتلة,बेर्ना
+home.house_rooms,landlord,مالك العقار,घरबेटी
+home.house_rooms,lift,مصعد,लिफ्ट
+home.house_rooms,rooftop,سطح المنزل,
+home.house_rooms,tenant,مستأجر,डेरावाल
+home.house_rooms,threshold,عتبة,सँघार
+home.house_rooms,tile,بلاطة,टायल
+home.house_rooms,veranda,شرفة مظللة,
+home.house_rooms,whistle,صفارة,सिठी
+home.tools_repair,workshop,ورشة,कार्यशाला
+life.appearance,bald,أصلع,तालुखुइले
+life.appearance,elderly,مسن,वृद्ध
+life.appearance,middle-aged,في منتصف العمر,अधबैँसे
+life.appearance,slim,نحيف,
+life.body_health,allergy,حساسية,एलर्जी
+life.body_health,antibiotic,مضاد حيوي,एन्टिबायोटिक
+life.body_health,asthma,ربو,दम
+life.body_health,bladder,مثانة,मूत्राशय
+life.body_health,blister,بثرة,फोको
+life.body_health,bruise,كدمة,नीलडाम
+life.body_health,cholesterol,كوليسترول,कोलेस्ट्रोल
+life.body_health,diabetes,سكري,मधुमेह
+life.body_health,diet,نظام غذائي,आहार
+life.body_health,digestion,هضم,पाचन
+life.body_health,disease,مرض,रोग
+life.body_health,earlobe,شحمة الأذن,लोती
+life.body_health,flu,إنفلونزا,फ्लु
+life.body_health,gland,غدة,ग्रन्थि
+life.body_health,hiccup,حازوقة,बाडुली
+life.body_health,hormone,هرمون,हर्मोन
+life.body_health,infection,عدوى,सङ्क्रमण
+life.body_health,insomnia,أرق,अनिद्रा
+life.body_health,migraine,صداع نصفي,माइग्रेन
+life.body_health,neuron,عصبون,स्नायुकोष
+life.body_health,pneumonia,التهاب رئوي,निमोनिया
+life.body_health,scar,ندبة,खत
+life.body_health,symptom,عَرَض,लक्षण
+life.body_health,tonsil,لوزة,टन्सिल
+life.clothing,shoelace,رباط حذاء,तुना
+life.cooking_methods,blend,يخلط,
+life.cooking_methods,fill,يحشو,भर्नु
+life.cooking_methods,grind,يطحن,पिस्नु
+life.cooking_methods,saute,يقلي بسرعة,
+life.cooking_methods,soak,ينقع,भिजाउनु
+life.cooking_methods,strain,يصفي,छान्नु
+life.dairy_bakery,curd,لبن رائب,
+life.dairy_bakery,lassi,لبن مخيض,लस्सी
+life.dairy_bakery,pastry,معجنات,पेस्ट्री
+life.feelings,ambition,طموح,महत्त्वाकाङ्क्षा
+life.feelings,boredom,ملل,दिक्दारी
+life.feelings,curiosity,فضول,जिज्ञासा
+life.feelings,empathy,تعاطف,समानुभूति
+life.feelings,envy,حسد,डाह
+life.feelings,jealousy,غيرة,ईर्ष्या
+life.feelings,loneliness,وحدة,एक्लोपन
+life.feelings,mercy,رحمة,दया
+life.feelings,nostalgia,حنين,न्यास्रो
+life.feelings,patience,صبر,धैर्य
+life.feelings,relief,ارتياح,राहत
+life.feelings,shame,خجل,लाज
+life.food_drink,canned,معلب,डिब्बाबन्द
+life.food_drink,honeycomb,قرص عسل,चाका
+life.food_drink,marinate,يتبل,मोल्नु
+life.food_drink,pepper,فلفل,मरिच
+life.food_drink,preserve,يحفظ,जोगाउनु
+life.greetings_manners,acknowledge,يعترف,स्वीकार्नु
+life.greetings_manners,dignity,كرامة,गरिमा
+life.greetings_manners,esteem,احترام,
+life.greetings_manners,farewell,وداع,बिदाइ
+life.greetings_manners,fine,بخير,सञ्चै
+life.greetings_manners,formal,رسمي,औपचारिक
+life.greetings_manners,formality,رسمية,औपचारिकता
+life.greetings_manners,gesture,إيماءة,इसारा
+life.greetings_manners,introduction,تعريف,परिचय
+life.greetings_manners,manners,آداب,शिष्टाचार
+life.greetings_manners,mister,سيد,महोदय
+life.greetings_manners,offer,عرض,प्रस्ताव
+life.greetings_manners,okay,حسنًا,ठीक
+life.greetings_manners,politeness,تهذيب,विनम्रता
+life.greetings_manners,praise,مديح,प्रशंसा
+life.hobbies,meditation,تأمل,ध्यान
+life.hobbies,parade,موكب,परेड
+life.hobbies,rehearsal,بروفة,पूर्वाभ्यास
+life.kids_play,cartoon,رسوم متحركة,कार्टुन
+life.meat_fish,broiler,دجاج لحم,ब्रोइलर
+life.meat_fish,ribs,أضلاع,करङ
+life.medical,capsule,كبسولة,क्याप्सुल
+life.medical,checkup,فحص دوري,जाँच
+life.medical,sanitizer,معقم,स्यानिटाइजर
+life.personal_care,lipstick,أحمر شفاه,लाली
+life.personality,adventurous,مغامر,
+life.personality,emotional,عاطفي,भावुक
+life.personality,impatient,قليل الصبر,अधीर
+life.personality,open-minded,منفتح,
+life.personality,outgoing,اجتماعي,
+life.personality,rude,فظ,असभ्य
+life.personality,sensitive,حساس,संवेदनशील
+life.personality,serious,جاد,गम्भीर
+life.personality,talkative,ثرثار,गफाडी
+life.produce,asparagus,هليون,कुरिलो
+life.produce,fennel,شمر,सुप
+life.produce,grapefruit,جريب فروت,भोगटे
+life.produce,kiwi,كيوي,किवी
+life.produce,persimmon,كاكا,हलुवाबेद
+life.produce,raspberry,توت العليق,ऐसेँलु
+life.produce,rind,قشرة,बोक्रो
+life.produce,ripe,ناضج,पाकेको
+life.produce,unripe,غير ناضج,काँचो
+life.relationships,clan,عشيرة,कुल
+life.relationships,companion,رفيق,
+life.relationships,daughter-in-law,زوجة الابن,बुहारी
+life.relationships,engagement,خطوبة,मगनी
+life.relationships,father-in-law,حما,ससुरा
+life.relationships,firstborn,بكر,जेठो
+life.relationships,granddaughter,حفيدة,नातिनी
+life.relationships,grandson,حفيد,नाति
+life.relationships,guardian,وصي,अभिभावक
+life.relationships,kin,أقارب,आफन्त
+life.relationships,lineage,نسب,वंश
+life.relationships,mother-in-law,حماة,सासू
+life.relationships,offspring,ذرية,सन्तान
+life.relationships,sister-in-law,أخت الزوج,नन्द
+life.relationships,son-in-law,زوج الابنة,ज्वाइँ
+life.relationships,teenager,مراهق,किशोर
+life.restaurant,complimentary,مجاني,निःशुल्क
+life.senses,blunt,غير حاد,भुत्ते
+life.senses,cool,بارد منعش,शीतल
+life.senses,dull,باهت,फिक्का
+life.senses,echo,صدى,प्रतिध्वनि
+life.senses,shine,لمعان,चमक
+life.senses,stench,رائحة كريهة,दुर्गन्ध
+life.senses,sticky,لزج,च्यापच्यापे
+life.senses,tasteless,بلا طعم,खल्लो
+life.shopping,affordable,بسعر معقول,सुलभ
+life.shopping,barcode,رمز شريطي,बारकोड
+life.shopping,catalog,كتالوج,सूचीपत्र
+life.shopping,compensation,تعويض,क्षतिपूर्ति
+life.shopping,defective,معيب,त्रुटिपूर्ण
+life.shopping,durable,متين,टिकाउ
+life.shopping,exchange,استبدال,साटासाट
+life.shopping,extravagant,مسرف,खर्चालु
+life.shopping,frugal,مقتصد,मितव्ययी
+life.shopping,haggling,مساومة,मोलमोलाइ
+life.shopping,inventory,مخزون,मौज्दात
+life.shopping,merchandise,بضاعة,सामान
+life.shopping,rebate,خصم,
+life.shopping,reimbursement,سداد,शोधभर्ना
+life.shopping,subscription,اشتراك,सदस्यता
+life.shopping,transaction,معاملة,कारोबार
+life.shopping,wholesale,بالجملة,थोक
+phrases.opinion,exactly,بالضبط,ठ्याक्कै
+phrases.reply,actually,بعبارة أخرى,वास्तवमा
+phrases.reply,basically,في الأساس,मूलतः
+study.adjectives,able,قادر,सक्षम
+study.adjectives,absent,غائب,अनुपस्थित
+study.adjectives,abundant,وفير,प्रचुर
+study.adjectives,aggressive,عدواني,आक्रामक
+study.adjectives,awkward,محرج,अप्ठ्यारो
+study.adjectives,barren,قاحل,बाँझो
+study.adjectives,blank,فارغ,खाली
+study.adjectives,cautious,حذر,सतर्क
+study.adjectives,certain,مؤكد,निश्चित
+study.adjectives,cozy,مريح ودافئ,न्यानो
+study.adjectives,crooked,أعوج,बाङ्गो
+study.adjectives,decent,لائق,भद्र
+study.adjectives,delicate,رقيق,
+study.adjectives,eager,متحمس,उत्सुक
+study.adjectives,faint,خافت,मधुरो
+study.adjectives,fancy,فاخر,आलिसान
+study.adjectives,frank,صريح,स्पष्टवादी
+study.adjectives,handy,ماهر,सिपालु
+study.adjectives,immense,شاسع,
+study.adjectives,joyful,مبتهج,प्रसन्न
+study.adjectives,mighty,جبار,शक्तिशाली
+study.adjectives,noisy,صاخب,कोलाहलपूर्ण
+study.adjectives,sneaky,ماكر,धूर्त
+study.adjectives,stiff,متيبس,
+study.adjectives,sturdy,متين,बलियो
+study.adjectives,vivid,زاهٍ,जीवन्त
+study.adjectives,wicked,شرير,दुष्ट
+study.adjectives,witty,بارع الفكاهة,रसिक
+study.adverbs,later,لاحقا,पछि
+study.adverbs,really,حقا,साँच्चै
+study.business,boss,رئيس,हाकिम
+study.business,competitor,منافس,प्रतिस्पर्धी
+study.business,expense,مصروف,खर्च
+study.business,income,دخل,आम्दानी
+study.business,loss,خسارة,घाटा
+study.business,negotiation,تفاوض,वार्ता
+study.business,presentation,عرض تقديمي,प्रस्तुति
+study.business,promotion,ترقية,बढुवा
+study.business,resignation,استقالة,राजीनामा
+study.business,sales,مبيعات,बिक्री
+study.business,shareholder,مساهم,सेयरधनी
+study.business,supplier,مورد,आपूर्तिकर्ता
+study.calendar,bimonthly,كل شهرين,द्वैमासिक
+study.computing,algorithm,خوارزمية,अल्गोरिदम
+study.computing,chat,دردشة,कुराकानी
+study.computing,inbox,صندوق الوارد,इनबक्स
+study.computing,login,تسجيل الدخول,लगइन
+study.computing,logout,تسجيل الخروج,लगआउट
+study.computing,motherboard,اللوحة الأم,मदरबोर्ड
+study.computing,webpage,صفحة ويب,वेबपेज
+study.documents,notary,كاتب عدل,नोटरी
+study.documents,photocopy,نسخة مصورة,फोटोकपी
+study.exams_study,seminar,ندوة,गोष्ठी
+study.exams_study,thesis,أطروحة,शोधपत्र
+study.exams_study,tuition,دروس خصوصية,ट्युसन
+study.media_news,comedy,كوميديا,हास्य
+study.media_news,reporter,مراسل,संवाददाता
+study.media_news,series,مسلسل,शृङ्खला
+study.media_news,trailer,مقطع دعائي,ट्रेलर
+study.office_tech,scanner,ماسح ضوئي,स्क्यानर
+study.phone_comm,recharge,إعادة الشحن,रिचार्ज
+study.phone_comm,ringtone,نغمة الرنين,रिङटोन
+study.prepositions,against,ضد,विरुद्ध
+study.prepositions,beyond,ما وراء,
+study.prepositions,except,ما عدا,बाहेक
+study.prepositions,including,بما في ذلك,समेत
+study.prepositions,into,إلى داخل,
+study.prepositions,over,فوق,
+study.quantities,couple,اثنان,
+study.quantities,every,كل,हरेक
+study.quantities,extra,إضافي,अतिरिक्त
+study.quantities,gallon,جالون,ग्यालन
+study.quantities,most,معظم,अधिकांश
+study.quantities,part,جزء,भाग
+study.quantities,plenty,وفرة,प्रशस्त
+study.quantities,pound,رطل,पाउन्ड
+study.quantities,several,عدة,कैयौँ
+study.quantities,tonne,طن,टन
+study.quantities,whole,كامل,सिङ्गो
+study.questions_pron,another,آخر,अर्को
+study.questions_pron,any,أي,कुनै
+study.questions_pron,anyone,أي شخص,
+study.questions_pron,anything,أي شيء,
+study.questions_pron,both,كلاهما,दुवै
+study.questions_pron,each,كل واحد,प्रत्येक
+study.questions_pron,everybody,الجميع,सबैजना
+study.questions_pron,myself,نفسي,आफैँ
+study.questions_pron,other,آخر,अन्य
+study.questions_pron,others,آخرون,अरू
+study.questions_pron,ours,لنا,
+study.questions_pron,somewhere,مكان ما,कतै
+study.questions_pron,whose,لمن,कसको
+study.school,attendance,حضور,हाजिरी
+study.science_lab,alkali,قلوي,क्षार
+study.science_lab,conclusion,استنتاج,निष्कर्ष
+study.science_lab,dissolve,يذيب,घुलाउनु
+study.science_lab,evaporation,تبخر,वाष्पीकरण
+study.science_lab,evidence,دليل,प्रमाण
+study.science_lab,prism,منشور,प्रिज्म
+study.science_lab,reaction,تفاعل,प्रतिक्रिया
+study.science_lab,sample,عينة,नमुना
+study.science_lab,solution,محلول,घोल
+study.science_lab,speed,سرعة,गति
+study.subjects,accounting,المحاسبة,लेखा
+study.subjects,commerce,التجارة,वाणिज्य
+study.subjects,nursing,التمريض,नर्सिङ
+study.subjects,trigonometry,حساب المثلثات,त्रिकोणमिति
+study.verbs_daily,abandon,يهجر,त्याग्नु
+study.verbs_daily,absorb,يمتص,सोस्नु
+study.verbs_daily,adjust,يضبط,
+study.verbs_daily,adopt,يتبنى,अपनाउनु
+study.verbs_daily,aim,يصوب,ताक्नु
+study.verbs_daily,alter,يغير,
+study.verbs_daily,argue,يجادل,बाझ्नु
+study.verbs_daily,assemble,يركّب,
+study.verbs_daily,assume,يفترض,ठान्नु
+study.verbs_daily,attach,يرفق,टाँस्नु
+study.verbs_daily,attract,يجذب,लोभ्याउनु
+study.verbs_daily,bind,يربط,बाँध्नु
+study.verbs_daily,blink,يرمش,झिम्क्याउनु
+study.verbs_daily,bury,يدفن,गाड्नु
+study.verbs_daily,capture,يأسر,पक्रनु
+study.verbs_daily,carve,ينحت,कुँद्नु
+study.verbs_daily,cheat,يغش,ठग्नु
+study.verbs_daily,check,يتحقق,
+study.verbs_daily,chew,يمضغ,चपाउनु
+study.verbs_daily,confess,يعترف,कबुल्नु
+study.verbs_daily,confuse,يربك,अल्मल्याउनु
+study.verbs_daily,convince,يقنع,
+study.verbs_daily,crush,يسحق,किच्नु
+study.verbs_daily,decay,يتعفن,कुहिनु
+study.verbs_daily,demand,يطالب,माग्नु
+study.verbs_daily,destroy,يدمر,भत्काउनु
+study.verbs_daily,disappear,يختفي,हराउनु
+study.verbs_daily,distribute,يوزّع,बाँड्नु
+study.verbs_daily,dodge,يتفادى,छल्नु
+study.verbs_daily,drift,ينجرف,बग्नु
+study.verbs_daily,earn,يكسب,कमाउनु
+study.verbs_daily,educate,يعلّم,
+study.verbs_daily,embrace,يعانق,अँगाल्नु
+study.verbs_daily,emerge,يظهر,निस्कनु
+study.verbs_daily,encourage,يشجع,हौस्याउनु
+study.verbs_daily,endure,يتحمل,सहनु
+study.verbs_daily,enjoy,يستمتع,रमाउनु
+study.verbs_daily,exhaust,يُنهك,थकाउनु
+study.verbs_daily,expand,يتوسع,फैलनु
+study.verbs_daily,explode,ينفجر,पड्कनु
+study.verbs_daily,fade,يتلاشى,खुइलिनु
+study.verbs_daily,fasten,يشدّ,कस्नु
+study.verbs_daily,fetch,يجلب,
+study.verbs_daily,flee,يهرب,
+study.verbs_daily,frighten,يخيف,तर्साउनु
+study.verbs_daily,gather,يجمع,बटुल्नु
+study.verbs_daily,hesitate,يتردد,हिचकिचाउनु
+study.verbs_daily,include,يتضمن,समेट्नु
+study.verbs_daily,indicate,يشير,जनाउनु
+study.verbs_daily,inform,يخبر,बताउनु
+study.verbs_daily,interrupt,يقاطع,बिथोल्नु
+study.verbs_daily,knit,يحيك,बुन्नु
+study.verbs_daily,lean,يتكئ,झुक्नु
+study.verbs_daily,lick,يلعق,चाट्नु
+study.verbs_daily,manage,يدير,सम्हाल्नु
+study.verbs_daily,mend,يرقّع,टाल्नु
+study.verbs_daily,mumble,يتمتم,बर्बराउनु
+study.verbs_daily,observe,يلاحظ,नियाल्नु
+study.verbs_daily,obtain,يحصل,पाउनु
+study.verbs_daily,occur,يحدث,घट्नु
+study.verbs_daily,operate,يشغل,चलाउनु
+study.verbs_daily,persuade,يقنع,फकाउनु
+study.verbs_daily,pierce,يثقب,छेड्नु
+study.verbs_daily,pinch,يقرص,चिमोट्नु
+study.verbs_daily,polish,يلمّع,टल्काउनु
+study.verbs_daily,pursue,يلاحق,पछ्याउनु
+study.verbs_daily,reach,يصل إلى,पुग्नु
+study.verbs_daily,recognize,يتعرف,चिन्नु
+study.verbs_daily,recover,يتعافى,तङ्ग्रिनु
+study.verbs_daily,release,يطلق سراح,छोड्नु
+study.verbs_daily,remain,يبقى,रहनु
+study.verbs_daily,require,يتطلب,चाहिनु
+study.verbs_daily,rinse,يشطف,पखाल्नु
+study.verbs_daily,roar,يزأر,गर्जिनु
+study.verbs_daily,rub,يفرك,दल्नु
+study.verbs_daily,rush,يندفع,हतारिनु
+study.verbs_daily,scatter,يبعثر,छर्नु
+study.verbs_daily,scratch,يخدش,कोतर्नु
+study.verbs_daily,shiver,يرتجف,काम्नु
+study.verbs_daily,shrink,يتقلص,खुम्चिनु
+study.verbs_daily,split,يشق,चिर्नु
+study.verbs_daily,steal,يسرق,चोर्नु
+study.verbs_daily,struggle,يكافح,जुध्नु
+study.verbs_daily,suffer,يعاني,भोग्नु
+study.verbs_daily,surround,يحيط,घेर्नु
+study.verbs_daily,survive,ينجو,बाँच्नु
+study.verbs_daily,tickle,يدغدغ,कुतकुत्याउनु
+study.verbs_daily,tremble,يرتعش,थर्कनु
+study.verbs_daily,trim,يقصّ,छाँट्नु
+study.verbs_daily,twist,يلوي,बटार्नु
+study.verbs_daily,urge,يحث,घचघच्याउनु
+study.verbs_daily,wait,ينتظر,पर्खनु
+study.verbs_daily,wrap,يلفّ,बेर्नु
+study.verbs_mind,regret,يندم,पछुताउनु
+study.verbs_mind,remind,يذكر,सम्झाउनु
+study.verbs_mind,solve,يحل,सुल्झाउनु
+study.verbs_motion,escape,يهرب,उम्कनु
+world.airport,airline,شركة طيران,वायुसेवा
+world.birds_insects,caterpillar,يرقة,झुसिलकीरो
+world.birds_insects,centipede,ذات المئة,खजुरो
+world.birds_insects,kingfisher,رفراف,माटीकोरे
+world.birds_insects,stork,لقلق,सारस
+world.birds_insects,swallow,سنونو,गौँथली
+world.birds_insects,termite,نمل أبيض,धमिरो
+world.birds_insects,wasp,دبور,बारुलो
+world.birds_insects,woodpecker,نقار الخشب,लाहाँचे
+world.birds_insects,worm,دودة,कीरो
+world.buildings_places,theater,مسرح,रङ्गमञ्च
+world.city_directions,pedestrian,مشاة,पैदलयात्री
+world.city_directions,roundabout,دوار,चोक
+world.city_directions,signboard,لافتة,साइनबोर्ड
+world.city_directions,suburb,ضاحية,उपनगर
+world.city_directions,town,بلدة,नगर
+world.common_01,additional,إضافي,थप
+world.common_01,available,متاح,उपलब्ध
+world.common_01,bad,سيء,नराम्रो
+world.common_01,best,الأفضل,सर्वोत्तम
+world.common_01,cause,سبب,कारण
+world.common_01,crazy,مجنون,बौलाहा
+world.common_01,difference,فرق,फरक
+world.common_01,different,مختلف,भिन्न
+world.common_01,event,حدث,घटना
+world.common_01,experience,خبرة,अनुभव
+world.common_01,favorite,مفضل,प्रिय
+world.common_01,female,أنثى,स्त्री
+world.common_01,final,نهائي,अन्तिम
+world.common_01,food,طعام,खाना
+world.common_01,future,مستقبل,भविष्य
+world.common_01,growth,نمو,वृद्धि
+world.common_01,industry,صناعة,उद्योग
+world.common_01,information,معلومات,जानकारी
+world.common_01,large,كبير,ठूलो
+world.common_01,level,مستوى,स्तर
+world.common_01,life,حياة,जीवन
+world.common_01,list,قائمة,सूची
+world.common_01,little,صغير,सानो
+world.common_01,local,محلي,स्थानीय
+world.common_01,main,رئيسي,मुख्य
+world.common_01,model,نموذج,ढाँचा
+world.common_01,modern,حديث,आधुनिक
+world.common_01,moment,لحظة,क्षण
+world.common_01,movement,حركة,हलचल
+world.common_01,natural,طبيعي,प्राकृतिक
+world.common_01,note,ملاحظة,टिपोट
+world.common_01,past,ماضي,विगत
+world.common_01,peace,سلام,शान्ति
+world.common_01,perfect,مثالي,पूर्ण
+world.common_01,performance,أداء,प्रदर्शन
+world.common_01,personal,شخصي,व्यक्तिगत
+world.common_01,picture,صورة,तस्बिर
+world.common_01,place,مكان,ठाउँ
+world.common_01,point,نقطة,बिन्दु
+world.common_01,population,سكان,जनसङ्ख्या
+world.common_01,position,موضع,अवस्थिति
+world.common_01,positive,إيجابي,सकारात्मक
+world.common_01,pressure,ضغط,दबाव
+world.common_01,private,خاص,निजी
+world.common_01,problem,مشكلة,समस्या
+world.common_01,production,إنتاج,उत्पादन
+world.common_01,property,ملكية,सम्पत्ति
+world.common_01,public,عام,सार्वजनिक
+world.common_01,quick,سريع,छिटो
+world.common_01,range,نطاق,दायरा
+world.common_01,real,حقيقي,वास्तविक
+world.common_01,recent,حديث,नवीन
+world.common_01,region,منطقة,क्षेत्र
+world.common_01,response,استجابة,जवाफ
+world.common_01,risk,مخاطرة,जोखिम
+world.common_01,rock,صخرة,चट्टान
+world.common_01,role,دور,भूमिका
+world.common_01,section,قسم,खण्ड
+world.common_01,sense,حاسة,इन्द्रिय
+world.common_01,side,جانب,पक्ष
+world.common_01,similar,مشابه,उस्तै
+world.common_01,site,موقع,थलो
+world.common_01,situation,وضع,अवस्था
+world.common_01,social,اجتماعي,सामाजिक
+world.common_01,specific,محدد,विशिष्ट
+world.common_01,style,أسلوب,शैली
+world.common_01,technology,تكنولوجيا,प्रविधि
+world.common_01,thing,شيء,वस्तु
+world.common_01,track,مسار,मार्ग
+world.common_01,truth,حقيقة,सत्य
+world.common_01,value,قيمة,मूल्य
+world.common_01,version,نسخة,संस्करण
+world.common_01,western,غربي,पश्चिमी
+world.common_01,wish,أمنية,इच्छा
+world.countries,palestine,فلسطين,प्यालेस्टाइन
+world.countries,ukraine,أوكرانيا,युक्रेन
+world.environment,blizzard,عاصفة ثلجية,हिमआँधी
+world.environment,chip,رقاقة,चिप
+world.environment,compost,سماد عضوي,कम्पोस्ट
+world.environment,cursor,مؤشر,कर्सर
+world.environment,deforestation,إزالة الغابات,वनविनाश
+world.environment,dormitory,مهجع,
+world.environment,neutron,نيوترون,न्युट्रोन
+world.environment,nucleus,نواة,केन्द्रक
+world.environment,pavilion,جناح,मण्डप
+world.environment,plasma,بلازما,प्लाज्मा
+world.environment,pollen,حبوب اللقاح,पराग
+world.environment,sewer,مجرى,ढल
+world.environment,shed,سقيفة,टहरो
+world.environment,touchscreen,شاشة لمس,टचस्क्रिन
+world.environment,wavelength,طول موجي,तरङ्गदैर्घ्य
+world.environment,whirlwind,دوامة هوائية,भुमरी
+world.farm,pesticide,مبيد حشري,कीटनाशक
+world.farm,plough,محراث,
+world.farm,rural,ريفي,ग्रामीण
+world.farm,sickle,منجل,हँसिया
+world.farm,sugarcane,قصب السكر,उखु
+world.farm_pets,cowshed,حظيرة بقر,गोठ
+world.farm_pets,ox,ثور,गोरु
+world.farm_pets,stable,إسطبل,तबेला
+world.farm_pets,veterinarian,طبيب بيطري,पशुचिकित्सक
+world.geography,algae,طحلب,लेउ
+world.geography,coastline,ساحل,तटरेखा
+world.geography,gorge,مضيق جبلي,गल्छी
+world.geography,lava,حمم,लाभा
+world.geography,ridge,سلسلة جبلية,डाँडो
+world.geography,strait,مضيق,जलसन्धि
+world.geography,summit,قمة,शिखर
+world.geography,wildfire,حريق غابات,डढेलो
+world.hotel_tourism,ruins,آثار,भग्नावशेष
+world.hotel_tourism,traveler,مسافر,यात्री
+world.jobs_sports,cleaner,عامل نظافة,सफाइकर्मी
+world.jobs_sports,interpreter,مترجم فوري,दोभाषे
+world.jobs_sports,tournament,بطولة,प्रतियोगिता
+world.materials_shop,bracelet,سوار,बाला
+world.materials_shop,jeweler,صائغ,सुनार
+world.materials_shop,necklace,عقد,माला
+world.nature_weather,heatwave,موجة حر,लू
+world.plants_trees,marigold,قطيفة,सयपत्री
+world.plants_trees,sapling,شتلة,बिरुवा
+world.plants_trees,vine,كرمة,लहरो
+world.professions,clerk,موظف,कर्मचारी
+world.professions,cyclist,دراج,साइकलयात्री
+world.professions,designer,مصمم,डिजाइनर
+world.professions,merchant,تاجر,व्यापारी
+world.safety,rescue,إنقاذ,उद्धार
+world.sea_life,trout,سمك السلمون المرقط,ट्राउट
+world.shapes_sizes,bulky,ضخم,भद्दा
+world.shapes_sizes,medium,متوسط,मध्यम
+world.shapes_sizes,spiral,حلزوني,सर्पिल
+world.shapes_sizes,zigzag,متعرج,नागबेली
+world.space,mercury,عطارد,बुध
+world.space,neptune,نبتون,वरुण
+world.space,uranus,أورانوس,अरुण
+world.space,venus,الزهرة,शुक्र
+world.sports_fitness,kabaddi,كابادي,कबड्डी
+world.sports_fitness,lap,لفة,फन्को
+world.sports_fitness,squats,قرفصاء,उठबस
+world.sports_fitness,stamina,قدرة التحمل,सहनशक्ति
+world.sports_fitness,weightlifting,رفع الأثقال,भारोत्तोलन
+world.transport_travel,cargo,شحنة,मालसामान
+world.transport_travel,journey,رحلة طويلة,यात्रा
+world.transport_travel,platform,رصيف,मञ्च
+world.vehicles,checkpoint,نقطة تفتيش,चौकी
+world.vehicles,clutch,دبرياج,क्लच
+world.vehicles,gear,ناقل الحركة,गियर
+world.vehicles,van,شاحنة صغيرة,भ्यान
+world.water_sea,current,تيار مائي,बहाव
+world.water_sea,foam,رغوة,फिँज
+world.water_sea,paddle,مجداف,बहना
+world.wild_animals,cheetah,فهد,चिता
+world.wild_animals,hyena,ضبع,हुँडार
+world.wild_animals,mongoose,نمس,न्याउरीमुसो
+world.wild_animals,otter,قضاعة,पानीओत
+world.wild_animals,porcupine,شيهم,दुम्सी
+world.wild_animals,yak,ياك,याक
+world.workplace_tools,employer,صاحب عمل,रोजगारदाता
+world.workplace_tools,scaffold,سقالة,खट
+world.workplace_tools,shift,مناوبة,पाली
+world.workplace_tools,supervisor,مشرف,सुपरिवेक्षक
+world.workplace_tools,teamwork,عمل جماعي,सहकार्य
