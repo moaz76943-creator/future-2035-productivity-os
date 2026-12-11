@@ -1,7 +1,7 @@
 # Handoff: word expansion to each language's own cap (NOT 20,000) (written words, own-knowledge source)
 
 Source policy: words are written by Claude from its own knowledge of each language (packs/PROVENANCE.md).
-No dictionary, PanLex or Wikidata data is copied. The frequency list (wordfreq) is used only to rank English concepts.
+Provenance (accurate): words come from three sources. (1) Gemini translations of numbered request files, (2) the AI agent's own knowledge for languages it knows well (files `c_own_<lang>_<n>.csv`), and (3) the hand CSVs of earlier batches. Local dictionary and frequency lists (Hunspell, wordfreq) are used only to check spelling and to rank English concepts; no dictionary, PanLex or Wikidata entries are bulk-copied. No native speaker has reviewed any word. Words held by the filters stay in `packs/held/`.
 No native speaker has reviewed any word. Unsure words are left empty, never guessed.
 
 ## SIMPLE MODE (owner, 2026-12-10) - read this first
