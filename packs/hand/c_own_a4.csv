@@ -1,0 +1,320 @@
+branch,en,ar,fr,de,it,pt,nl
+common.verbs,fold,يطوي,plier,falten,piegare,dobrar,vouwen
+common.verbs,forgive,يسامح,pardonner,vergeben,perdonare,perdoar,vergeven
+common.verbs,freeze,يتجمد,geler,gefrieren,congelare,congelar,bevriezen
+common.verbs,increase,يزيد,augmenter,zunehmen,aumentare,aumentar,toenemen
+common.verbs,lend,يعير,prêter,verleihen,prestare,,uitlenen
+common.verbs,refuse,يرفض,refuser,ablehnen,rifiutare,recusar,weigeren
+common.verbs,yawn,تثاؤب,bâiller,gähnen,sbadigliare,bocejar,geeuwen
+home.bathroom,bubble,فقاعة,bulle,Blase,bolla,bolha,bel
+home.colors,alabaster,مرمري,albâtre,Alabaster,alabastro,alabastro,albast
+home.cooking_tools,chopsticks,عيدان الطعام,baguettes,Essstäbchen,bacchette,pauzinhos,eetstokjes
+home.cooking_tools,saucepan,قدر صغير,casserole,Kochtopf,casseruola,,steelpan
+home.decor_light,bulb,مصباح,,,,,
+home.decor_light,mosaic,فسيفساء,mosaïque,Mosaik,mosaico,mosaico,mozaïek
+home.furniture,highchair,كرسي أطفال عال,,Hochstuhl,seggiolone,cadeirão,kinderstoel
+home.garden_clean,backyard,فناء خلفي,,Hinterhof,cortile,,achtertuin
+home.garden_clean,birdhouse,بيت طيور,nichoir,Vogelhäuschen,,,vogelhuisje
+home.garden_clean,kennel,بيت كلب,chenil,Zwinger,canile,canil,hondenhok
+home.house_rooms,acorn,بلوطة,gland,Eichel,ghianda,bolota,eikel
+home.house_rooms,antenna,هوائي,antenne,Antenne,antenna,antena,antenne
+home.house_rooms,basin,حوض,bassin,Becken,bacino,bacia,bekken
+home.house_rooms,bookmark,فاصل كتاب,signet,Lesezeichen,segnalibro,marcador,bladwijzer
+home.house_rooms,buckle,إبزيم,boucle,Schnalle,fibbia,fivela,gesp
+home.house_rooms,cabin,كوخ,cabane,Kabine,cabina,cabine,hut
+home.house_rooms,canvas,قماش الرسم,toile,Leinwand,tela,tela,canvas
+home.house_rooms,cellar,قبو,cave,,cantina,,
+home.house_rooms,cork,فلين,liège,Kork,sughero,cortiça,kurk
+home.house_rooms,diary,مذكرات,journal,Tagebuch,diario,diário,dagboek
+home.house_rooms,funnel,قمع,entonnoir,Trichter,imbuto,funil,trechter
+home.house_rooms,furnace,فرن صهر,fournaise,Ofen,fornace,fornalha,oven
+home.house_rooms,gutter,مزراب,gouttière,Dachrinne,grondaia,calha,goot
+home.house_rooms,hammock,أرجوحة شبكية,hamac,Hängematte,amaca,rede,hangmat
+home.house_rooms,hook,خطاف,crochet,Haken,gancio,gancho,haak
+home.house_rooms,hut,كوخ صغير,,Hütte,capanna,,
+home.house_rooms,ink,حبر,encre,Tinte,inchiostro,tinta,inkt
+home.house_rooms,knot,عقدة,nœud,Knoten,nodo,nó,knoop
+home.house_rooms,landlord,مالك العقار,propriétaire,Vermieter,padrone,senhorio,verhuurder
+home.house_rooms,mailbox,صندوق البريد,,Briefkasten,cassetta,caixa,brievenbus
+home.house_rooms,mat,حصيرة,paillasson,Matte,stuoia,esteira,mat
+home.house_rooms,pail,دلو صغير,seau,Eimer,secchio,balde,emmer
+home.house_rooms,pebble,حصاة,caillou,Kiesel,ciottolo,seixo,kiezel
+home.house_rooms,pillar,عمود,pilier,Säule,pilastro,pilar,pilaar
+home.house_rooms,rack,رف معدني,étagère,Gestell,scaffale,prateleira,rek
+home.house_rooms,sack,كيس كبير,sac,Sack,sacco,saco,zak
+home.house_rooms,saddle,سرج,selle,Sattel,sella,sela,zadel
+home.house_rooms,shelter,مأوى,abri,Unterkunft,riparo,abrigo,schuilplaats
+home.house_rooms,tenant,مستأجر,locataire,Mieter,inquilino,inquilino,huurder
+home.house_rooms,threshold,عتبة,seuil,,soglia,,drempel
+home.house_rooms,tile,بلاطة,carreau,Fliese,piastrella,azulejo,tegel
+home.house_rooms,vault,قبو,voûte,Gewölbe,volta,abóbada,gewelf
+home.house_rooms,whistle,صفارة,sifflet,Pfeife,fischietto,apito,fluitje
+home.tools_repair,anvil,سندان,enclume,Amboss,incudine,bigorna,aambeeld
+home.tools_repair,axle,محور العجلة,essieu,Achse,assale,eixo,wielas
+home.tools_repair,beam,عارضة,poutre,Balken,trave,viga,balk
+home.tools_repair,bellows,منفاخ,soufflet,Blasebalg,soffietto,fole,blaasbalg
+home.tools_repair,blade,نصل,lame,Klinge,lama,lâmina,blad
+home.tools_repair,cord,حبل رفيع,cordon,Schnur,cordone,cordão,koord
+home.tools_repair,crowbar,عتلة,,Brecheisen,palanchino,,koevoet
+home.tools_repair,filter,مرشح,filtre,Filter,filtro,filtro,filter
+home.tools_repair,gauge,مقياس,jauge,Pegel,calibro,calibre,meter
+home.tools_repair,keychain,ميدالية مفاتيح,,Schlüsselanhänger,portachiavi,chaveiro,sleutelhanger
+home.tools_repair,knob,مقبض,bouton,Knauf,pomello,maçaneta,
+home.tools_repair,lever,رافعة,levier,Hebel,leva,alavanca,hefboom
+home.tools_repair,loom,نول,métier,Webstuhl,telaio,tear,weefgetouw
+home.tools_repair,mallet,مطرقة خشبية,maillet,Holzhammer,mazzuolo,maço,moker
+home.tools_repair,mortar,هاون,mortier,Mörser,mortaio,almofariz,vijzel
+home.tools_repair,net,شبكة,filet,Netz,rete,,net
+home.tools_repair,nozzle,فوهة,buse,Düse,ugello,bocal,mondstuk
+home.tools_repair,pestle,مدق,pilon,Stößel,pestello,pilão,stamper
+home.tools_repair,pin,دبوس,épingle,Stecknadel,spillo,alfinete,speld
+home.tools_repair,plank,لوح خشب,madrier,Planke,tavola,prancha,plank
+home.tools_repair,plaster,جص,plâtre,Gips,gesso,gesso,gips
+home.tools_repair,pole,عمود,poteau,Stange,palo,poste,paal
+home.tools_repair,pump,مضخة,pompe,Pumpe,pompa,bomba,pomp
+home.tools_repair,reel,بكرة,bobine,Rolle,rocchetto,carretel,haspel
+home.tools_repair,rivet,مسمار برشام,rivet,Niete,rivetto,rebite,klinknagel
+home.tools_repair,rod,قضيب,,Rute,verga,,staaf
+home.tools_repair,roller,أسطوانة طلاء,rouleau,Walze,rullo,rolo,rol
+home.tools_repair,spade,رفش,,Spaten,vanga,,spade
+home.tools_repair,spindle,مغزل,fuseau,Spindel,fuso,fuso,spil
+home.tools_repair,spoke,شعاع العجلة,rayon,Speiche,raggio,raio,spaak
+home.tools_repair,spool,بكرة خيط,,Spule,bobina,bobina,spoel
+home.tools_repair,stake,وتد,pieu,Pfahl,paletto,estaca,staak
+home.tools_repair,stitch,غرزة,point,Stich,punto,ponto,steek
+home.tools_repair,strap,سير,sangle,Riemen,cinghia,correia,riem
+home.tools_repair,tank,خزان,réservoir,Tank,serbatoio,tanque,tank
+home.tools_repair,thimble,كشتبان,dé,Fingerhut,ditale,dedal,vingerhoed
+home.tools_repair,tong,ملقط كبير,,,,pinça,
+home.tools_repair,trowel,مالج,truelle,Kelle,cazzuola,colher,troffel
+home.tools_repair,valve,صمام,valve,Ventil,valvola,válvula,klep
+home.tools_repair,wedge,إسفين,coin,Keil,cuneo,cunha,wig
+home.tools_repair,winch,ونش,treuil,Winde,verricello,guincho,lier
+home.tools_repair,yoke,نير,joug,Joch,giogo,jugo,juk
+life.body_health,antibiotic,مضاد حيوي,antibiotique,Antibiotikum,antibiotico,antibiótico,antibioticum
+life.body_health,artery,شريان,artère,Arterie,arteria,artéria,slagader
+life.body_health,belch,تجشأ,roter,rülpsen,ruttare,arrotar,boeren
+life.body_health,bleed,نزف,saigner,bluten,sanguinare,sangrar,bloeden
+life.body_health,blister,بثرة,cloque,Brandblase,,empola,blaar
+life.body_health,blush,احمر خجلا,rougir,erröten,arrossire,corar,blozen
+life.body_health,callus,مسمار القدم,cal,Schwiele,callo,calo,eelt
+life.body_health,cavity,تجويف,cavité,Hohlraum,cavità,cavidade,holte
+life.body_health,cramp,تشنج,crampe,Krampf,crampo,cãibra,kramp
+life.body_health,dandruff,قشرة الرأس,pellicules,Schuppen,forfora,caspa,roos
+life.body_health,dimple,غمازة,fossette,Grübchen,fossetta,covinha,kuiltje
+life.body_health,eardrum,طبلة الأذن,tympan,Trommelfell,timpano,tímpano,trommelvlies
+life.body_health,earlobe,شحمة الأذن,lobe,Ohrläppchen,lobo,lóbulo,oorlel
+life.body_health,eyelid,جفن,paupière,Augenlid,palpebra,pálpebra,ooglid
+life.body_health,footprint,أثر قدم,empreinte,Fußabdruck,impronta,pegada,voetafdruk
+life.body_health,hiccup,حازوقة,hoquet,Schluckauf,,soluço,hik
+life.body_health,itch,حكة,démangeaison,Juckreiz,prurito,coceira,jeuk
+life.body_health,jaw,فك,mâchoire,Kiefer,mascella,mandíbula,kaak
+life.body_health,kneecap,رضفة,rotule,Kniescheibe,rotula,rótula,knieschijf
+life.body_health,knuckle,مفصل الإصبع,jointure,Fingerknöchel,nocca,junta,knokkel
+life.body_health,limb,طرف,membre,Glied,arto,membro,ledemaat
+life.body_health,limp,عرج,boiter,hinken,zoppicare,coxear,
+life.body_health,nostril,منخر,narine,Nasenloch,narice,narina,neusgat
+life.body_health,pant,لهث,haleter,keuchen,ansimare,ofegar,hijgen
+life.body_health,pimple,حبة شباب,pustule,Pickel,brufolo,espinha,puist
+life.body_health,scalp,فروة الرأس,scalp,Kopfhaut,,escalpo,hoofdhuid
+life.body_health,scar,ندبة,cicatrice,Narbe,cicatrice,cicatriz,litteken
+life.body_health,snore,شخر,ronfler,schnarchen,russare,ressonar,snurken
+life.body_health,spit,بصق,cracher,spucken,sputare,cuspir,spugen
+life.body_health,stutter,تلعثم,bégayer,stottern,balbettare,gaguejar,stotteren
+life.body_health,tonsil,لوزة,amygdale,Mandel,tonsilla,amígdala,keelamandel
+life.body_health,urine,بول,urine,Urin,urina,urina,urine
+life.body_health,wink,غمز,cligner,zwinkern,ammiccare,piscar,knipogen
+life.body_health,womb,رحم,utérus,Gebärmutter,utero,útero,baarmoeder
+life.clothing,attire,زي,tenue,Kleidung,abbigliamento,,kleding
+life.clothing,beanie,قبعة صوفية,bonnet,,,,muts
+life.clothing,beret,قبعة بيريه,béret,Baskenmütze,basco,boina,baret
+life.clothing,blouse,بلوزة,chemisier,Bluse,camicetta,blusa,blouse
+life.clothing,denim,جينز قماش,,Jeansstoff,,ganga,denim
+life.clothing,earmuffs,واقيات الأذن,,Ohrenschützer,paraorecchie,,oorbeschermers
+life.clothing,flipflops,شبشب,,,,,
+life.clothing,gown,ثوب سهرة,,Gewand,abito,,japon
+life.clothing,handbag,حقيبة يد,sacoche,Handtasche,borsetta,,handtas
+life.clothing,jersey,قميص رياضي,maillot,Trikot,maglia,camisola,
+life.clothing,kilt,تنورة اسكتلندية,kilt,Kilt,kilt,kilt,kilt
+life.clothing,lace,دانتيل,dentelle,Spitze,pizzo,renda,kant
+life.clothing,leggings,ليغنز,leggings,Leggings,leggings,leggings,legging
+life.clothing,locket,قلادة,médaillon,Medaillon,medaglione,medalhão,medaillon
+life.clothing,mask,قناع,masque,Maske,maschera,máscara,masker
+life.clothing,nightgown,قميص نوم,,Nachthemd,,,nachthemd
+life.clothing,shoelace,رباط حذاء,lacet,Schnürsenkel,laccio,atacador,veter
+life.clothing,slipper,خف,pantoufle,Hausschuh,pantofola,pantufa,pantoffel
+life.clothing,suspenders,حمالات بنطال,bretelles,Hosenträger,bretelle,suspensórios,bretels
+life.clothing,tights,جوارب طويلة,collants,Strumpfhose,calzamaglia,,panty
+life.clothing,velvet,مخمل,velours,Samt,velluto,veludo,fluweel
+life.cooking_methods,brew,خمّر الشاي,brasser,brauen,,,brouwen
+life.dairy_bakery,bagel,بيغل,bagel,Bagel,bagel,bagel,bagel
+life.dairy_bakery,scone,سكون,scone,Scone,scone,scone,scone
+life.drinks,cocoa,كاكاو,cacao,Kakao,cacao,cacau,cacao
+life.feelings,ambition,طموح,ambition,Ehrgeiz,ambizione,ambição,ambitie
+life.feelings,anxiety,قلق,anxiété,Besorgnis,ansia,ansiedade,bezorgdheid
+life.feelings,awe,رهبة,émerveillement,Ehrfurcht,stupore,assombro,ontzag
+life.feelings,bliss,نعيم,félicité,Glückseligkeit,beatitudine,felicidade,gelukzaligheid
+life.feelings,boredom,ملل,ennui,Langeweile,noia,tédio,verveling
+life.feelings,chuckle,ضحك بخفوت,gloussement,Kichern,risatina,risinho,gegrinnik
+life.feelings,confusion,ارتباك,confusion,Verwirrung,confusione,confusão,verwarring
+life.feelings,curiosity,فضول,curiosité,Neugier,curiosità,curiosidade,nieuwsgierigheid
+life.feelings,delight,بهجة,délice,Entzücken,diletto,deleite,verrukking
+life.feelings,desire,رغبة,désir,Verlangen,,desejo,
+life.feelings,despair,يأس,désespoir,Verzweiflung,disperazione,desespero,wanhoop
+life.feelings,disgust,اشمئزاز,dégoût,Ekel,disgusto,nojo,walging
+life.feelings,dislike,كره,aversion,Abneigung,avversione,aversão,afkeer
+life.feelings,distress,كرب,détresse,Kummer,angoscia,aflição,nood
+life.feelings,dread,رعب,effroi,Grauen,terrore,pavor,schrik
+life.feelings,empathy,تعاطف,empathie,Empathie,empatia,empatia,empathie
+life.feelings,envy,حسد,envie,Neid,invidia,inveja,afgunst
+life.feelings,frown,عبس,froncer,stirnrunzeln,accigliarsi,franzir,fronsen
+life.feelings,fury,غضب شديد,fureur,Zorn,furia,fúria,furie
+life.feelings,giggle,قهقه,,,risolino,risadinha,giechel
+life.feelings,gloom,كآبة,morosité,Düsterkeit,mestizia,melancolia,somberheid
+life.feelings,grief,حزن عميق,chagrin,Trauer,lutto,luto,verdriet
+life.feelings,grin,ابتسامة عريضة,rictus,Grinsen,ghigno,,grijns
+life.feelings,groan,أنّ,gémir,stöhnen,gemere,gemer,kreunen
+life.feelings,guilt,ذنب,culpabilité,Schuld,colpevolezza,culpabilidade,schuldgevoel
+life.feelings,jealousy,غيرة,jalousie,Eifersucht,gelosia,ciúme,jaloezie
+life.feelings,joy,فرح,joie,Freude,gioia,alegria,vreugde
+life.feelings,laughter,ضحك,rire,Gelächter,risata,riso,gelach
+life.feelings,longing,شوق,,,brama,,hunkering
+life.feelings,mercy,رحمة,pitié,Gnade,clemenza,misericórdia,genade
+life.feelings,moan,أنين,,Jammern,lamento,lamento,gekreun
+life.feelings,mood,مزاج,humeur,Laune,umore,,stemming
+life.feelings,nostalgia,حنين,nostalgie,Nostalgie,nostalgia,nostalgia,nostalgie
+life.feelings,panic,ذعر,panique,Panik,panico,pânico,paniek
+life.feelings,patience,صبر,patience,Geduld,pazienza,paciência,geduld
+life.feelings,pity,شفقة,,Mitleid,compassione,pena,medelijden
+life.feelings,rage,غيظ,rage,Wutanfall,ira,,razernij
+life.feelings,relief,ارتياح,soulagement,Erleichterung,sollievo,alívio,opluchting
+life.feelings,remorse,ندم,remords,Reue,rimorso,remorso,wroeging
+life.feelings,scowl,عبوس,grimace,,cipiglio,carranca,frons
+life.feelings,shame,خجل,honte,Scham,vergogna,vergonha,schaamte
+life.feelings,sob,نحب,sanglot,Schluchzer,,,snik
+life.feelings,sorrow,أسى,peine,,dolore,mágoa,droefheid
+life.feelings,sulk,تجهم,bouder,schmollen,imbronciarsi,amuar,mokken
+life.feelings,suspicion,شك,soupçon,Verdacht,sospetto,suspeita,verdenking
+life.feelings,sympathy,تعاطف,sympathie,Mitgefühl,simpatia,simpatia,sympathie
+life.feelings,temper,مزاج حاد,tempérament,Gemüt,temperamento,temperamento,humeur
+life.feelings,thrill,إثارة,frisson,Nervenkitzel,brivido,emoção,sensatie
+life.feelings,zeal,حماس,zèle,Eifer,zelo,zelo,ijver
+life.food_drink,burger,برغر,hamburger,Hamburger,hamburger,hambúrguer,hamburger
+life.food_drink,burrito,بوريتو,burrito,Burrito,burrito,burrito,burrito
+life.food_drink,cornflakes,رقائق الذرة,cornflakes,Cornflakes,cornflakes,cornflakes,cornflakes
+life.food_drink,gravy,مرق اللحم,jus,Bratensoße,sugo,molho,jus
+life.food_drink,honeycomb,قرص عسل,alvéole,Honigwabe,favo,favo,honingraat
+life.food_drink,hummus,حمص بطحينة,houmous,Hummus,hummus,hummus,hummus
+life.food_drink,lasagna,لازانيا,lasagne,Lasagne,lasagne,lasanha,lasagne
+life.food_drink,noodles,نودلز,nouilles,Nudeln,tagliatelle,massa,noedels
+life.food_drink,oatmeal,عصيدة الشوفان,flocons,Haferflocken,,aveia,havermout
+life.food_drink,porridge,عصيدة,bouillie,Haferbrei,porridge,papa,pap
+life.food_drink,preserve,يحفظ,,,conserva,,conserveren
+life.food_drink,risotto,ريزوتو,risotto,Risotto,risotto,risoto,risotto
+life.food_drink,sauce,صلصة,sauce,Soße,salsa,,saus
+life.food_drink,spaghetti,سباغيتي,spaghetti,Spaghetti,spaghetti,espaguete,spaghetti
+life.food_drink,sushi,سوشي,sushi,Sushi,sushi,sushi,sushi
+life.food_drink,tofu,توفو,tofu,Tofu,tofu,tofu,tofu
+life.greetings_manners,honor,شرف,honneur,Ehre,onore,honra,eer
+life.hobbies,ballet,باليه,ballet,Ballett,balletto,balé,ballet
+life.hobbies,circus,سيرك,cirque,Zirkus,circo,circo,circus
+life.hobbies,clown,مهرج,clown,Clown,clown,palhaço,clown
+life.hobbies,easel,حامل لوحة,chevalet,Staffelei,cavalletto,cavalete,ezel
+life.hobbies,firework,ألعاب نارية,,Feuerwerk,,foguete,vuurwerk
+life.hobbies,fireworks,ألعاب نارية,,Feuerwerke,fuochi,fogos,vuurwerken
+life.hobbies,meditation,تأمل,méditation,Meditation,meditazione,,meditatie
+life.hobbies,parade,موكب,défilé,Umzug,parata,desfile,optocht
+life.hobbies,rehearsal,بروفة,répétition,Probe,prova,ensaio,repetitie
+life.hobbies,scoreboard,لوحة النتائج,,Anzeigetafel,tabellone,placar,scorebord
+life.hobbies,spotlight,كشاف ضوئي,projecteur,Scheinwerfer,riflettore,holofote,schijnwerper
+life.kids_play,carousel,دوامة ملاهي,carrousel,Karussell,giostra,carrossel,draaimolen
+life.kids_play,cradle,مهد,berceau,Wiege,culla,berço,wieg
+life.kids_play,snowman,رجل ثلج,,Schneemann,pupazzo,boneco,sneeuwpop
+life.medical,clot,جلطة,caillot,Gerinnsel,coagulo,coágulo,stolsel
+life.medical,crutch,عكاز,béquille,Krücke,stampella,muleta,kruk
+life.medical,cure,شفاء,remède,Heilmittel,cura,,geneesmiddel
+life.medical,illness,مرض,maladie,Krankheit,malattia,doença,ziekte
+life.medical,syringe,حقنة,seringue,,siringa,,spuit
+life.personal_care,lipstick,أحمر شفاه,rouge,Lippenstift,rossetto,,lippenstift
+life.personality,cruelty,قسوة,cruauté,Grausamkeit,crudeltà,crueldade,wreedheid
+life.personality,generosity,كرم,générosité,Großzügigkeit,generosità,generosidade,vrijgevigheid
+life.personality,humility,تواضع,humilité,Demut,umiltà,humildade,nederigheid
+life.personality,laziness,كسل,paresse,Faulheit,pigrizia,preguiça,luiheid
+life.personality,selfishness,أنانية,égoïsme,Egoismus,egoismo,egoísmo,egoïsme
+life.personality,stingy,بخيل,avare,geizig,avaro,avarento,gierig
+life.personality,stubbornness,عناد,entêtement,Sturheit,testardaggine,teimosia,koppigheid
+life.personality,timid,خجول,,,,,schuw
+life.produce,beet,شمندر,,,,,biet
+life.produce,berry,توت,baie,,,,bes
+life.produce,kernel,نواة,noyau,Kern,nocciolo,caroço,korrel
+life.produce,pod,قرن البازلاء,cosse,Hülse,baccello,vagem,peul
+life.relationships,anniversary,ذكرى سنوية,,,,,
+life.shopping,barcode,رمز شريطي,,Strichcode,,,streepjescode
+life.shopping,cart,عربة تسوق,,,carrello,carrinho,karretje
+life.shopping,cashback,استرداد نقدي,cashback,Cashback,cashback,cashback,cashback
+life.shopping,catalog,كتالوج,catalogue,Katalog,catalogo,catálogo,catalogus
+life.shopping,checkout,الدفع,caisse,Kasse,cassa,,kassa
+life.shopping,compensation,تعويض,compensation,Entschädigung,compenso,compensação,vergoeding
+life.shopping,rebate,خصم,remise,,,,
+life.shopping,reimbursement,سداد,,Erstattung,,,
+life.shopping,retailer,بائع تجزئة,détaillant,Einzelhändler,dettagliante,retalhista,detailhandelaar
+life.shopping,subscription,اشتراك,abonnement,Abonnement,abbonamento,assinatura,abonnement
+life.shopping,transaction,معاملة,transaction,Transaktion,transazione,transação,transactie
+life.spices_grains,buckwheat,حنطة سوداء,sarrasin,Buchweizen,saraceno,,boekweit
+life.spices_grains,chili,فلفل حار,piment,Chili,peperoncino,pimenta,chilipeper
+life.spices_grains,dill,شبت,aneth,Dill,aneto,endro,dille
+life.spices_grains,grain,حبة,céréale,Getreide,cereale,cereal,graan
+life.spices_grains,hazelnut,بندق,noisette,Haselnuss,nocciola,,hazelnoot
+life.spices_grains,maize,ذرة صفراء,maïs,Mais,mais,milho,maïs
+life.spices_grains,pistachio,فستق حلبي,pistache,Pistazie,pistacchio,pistácio,pistache
+life.spices_grains,rye,جاودار,seigle,Roggen,segale,centeio,rogge
+life.spices_grains,vanilla,فانيليا,vanille,Vanille,vaniglia,baunilha,vanille
+life.sweets_snacks,caramel,كراميل,caramel,Karamell,caramello,caramelo,karamel
+life.sweets_snacks,custard,كاسترد,crème,,crema,creme,vla
+life.sweets_snacks,jelly,هلام,gelée,Gelee,gelatina,,gelei
+life.sweets_snacks,popsicle,مثلجات عصا,,Eis,ghiacciolo,picolé,ijslolly
+study.adjectives,able,قادر,capable,fähig,capace,capaz,bekwaam
+study.adjectives,absent,غائب,absent,abwesend,assente,ausente,afwezig
+study.adjectives,abundant,وفير,abondant,reichlich,abbondante,abundante,overvloedig
+study.adjectives,aggressive,عدواني,agressif,aggressiv,aggressivo,agressivo,agressief
+study.adjectives,ancient,قديم جدا,ancien,uralt,antico,antigo,oeroud
+study.adjectives,awkward,محرج,maladroit,ungeschickt,goffo,desajeitado,onhandig
+study.adjectives,barren,قاحل,aride,unfruchtbar,arido,árido,dor
+study.adjectives,blank,فارغ,vierge,leer,vuoto,vazio,blanco
+study.adjectives,bold,جريء,audacieux,kühn,audace,ousado,gedurfd
+study.adjectives,brief,موجز,bref,kurz,breve,breve,kort
+study.adjectives,brittle,هش,cassant,spröde,fragile,quebradiço,bros
+study.adjectives,broad,عريض,large,breit,largo,largo,breed
+study.adjectives,cautious,حذر,prudent,vorsichtig,cauto,cauteloso,voorzichtig
+study.adjectives,certain,مؤكد,certain,,certo,certo,
+study.adjectives,clumsy,أخرق,,tollpatschig,impacciato,desastrado,klungelig
+study.adjectives,complex,معقد,complexe,komplex,complesso,complexo,complex
+study.adjectives,cozy,مريح ودافئ,douillet,gemütlich,accogliente,aconchegante,gezellig
+study.adjectives,crooked,أعوج,tordu,schief,storto,torto,scheef
+study.adjectives,damp,رطب,humide,feucht,umido,húmido,vochtig
+study.adjectives,decent,لائق,décent,anständig,decente,decente,fatsoenlijk
+study.adjectives,delicate,رقيق,délicat,zart,delicato,delicado,delicaat
+study.adjectives,dense,كثيف,dense,dicht,denso,denso,dicht
+study.adjectives,distant,بعيد,lointain,fern,lontano,distante,ver
+study.adjectives,eager,متحمس,impatient,eifrig,ansioso,ansioso,gretig
+study.adjectives,enormous,هائل,énorme,gewaltig,enorme,enorme,enorm
+study.adjectives,equal,متساو,égal,gleich,uguale,igual,gelijk
+study.adjectives,essential,أساسي,essentiel,wesentlich,essenziale,essencial,essentieel
+study.adjectives,exact,مضبوط,exact,genau,esatto,exato,exact
+study.adjectives,excellent,ممتاز,excellent,ausgezeichnet,eccellente,excelente,uitstekend
+study.adjectives,exciting,مثير,passionnant,aufregend,emozionante,emocionante,spannend
+study.adjectives,faint,خافت,pâle,matt,fioco,ténue,vaag
+study.adjectives,familiar,مألوف,familier,vertraut,familiare,familiar,bekend
+study.adjectives,fancy,فاخر,chic,schick,elegante,elegante,chique
+study.adjectives,fierce,شرس,féroce,grimmig,feroce,feroz,fel
+study.adjectives,firm,ثابت,ferme,fest,fermo,firme,stevig
+study.adjectives,fragile,هش,fragile,zerbrechlich,,frágil,breekbaar
+study.adjectives,frank,صريح,franc,offen,franco,franco,openhartig
+study.adjectives,glad,مسرور,content,froh,contento,contente,blij
+study.adjectives,graceful,رشيق,gracieux,anmutig,aggraziato,gracioso,sierlijk
+study.adjectives,greedy,جشع,avide,gierig,avido,ganancioso,hebzuchtig
+study.adjectives,grumpy,نكد,grincheux,mürrisch,scontroso,rabugento,knorrig
+study.adjectives,handy,ماهر,pratique,praktisch,pratico,prático,handig
+study.adjectives,idle,خامل,oisif,müßig,ozioso,ocioso,ledig
+study.adjectives,immense,شاسع,immense,riesig,immenso,imenso,onmetelijk
+study.adjectives,innocent,بريء,innocent,unschuldig,innocente,inocente,onschuldig
