@@ -1,0 +1,487 @@
+branch,en,ar,eu
+common.ideas,bundle,,
+common.ideas,grace,,liraintasun
+common.ideas,impression,,inpresio
+common.ideas,mold,,lizun
+common.ideas,trick,,trikimailu
+common.objects,beacon,,itsasargi
+common.objects,gadget,,gailu txiki
+common.objects,trap,,zepo
+common.objects,wand,,makila magiko
+common.qualities,dusty,,hautsez betea
+common.qualities,fluffy,,bigun eta harro
+common.qualities,gritty,,pikortsu
+common.qualities,icy,,izotzezko
+common.qualities,misty,,
+common.qualities,silky,,zetatsu
+common.verbs,borrow,,maileguan hartu
+common.verbs,lend,,maileguan utzi
+home.appliances,air fryer,,airezko frijigailu
+home.appliances,ceiling fan,,sabaiko haizagailu
+home.appliances,coffee maker,,kafegailu
+home.appliances,electric oven,,labe elektriko
+home.appliances,exhaust fan,,haize-erauzgailu
+home.appliances,extension board,,luzagarri elektriko
+home.appliances,gas stove,,gas-sukalde
+home.appliances,induction cooker,,indukziozko sukalde
+home.appliances,juicer,,zukugailu
+home.appliances,mixer grinder,,ehogailu elektriko
+home.appliances,rice cooker,,arroz-egosgailu
+home.appliances,voltage stabilizer,,tentsio-egonkortzaile
+home.appliances,water dispenser,,ur-banagailu
+home.bathroom,bath mug,,bainuko pitxer
+home.bathroom,bath soap,,bainuko xaboi
+home.bathroom,bathrobe,,bainu-bata
+home.bathroom,bathroom shelf,,komuneko apal
+home.bathroom,bathroom slippers,,bainuko txankletak
+home.bathroom,dental floss,,hortz-hari
+home.bathroom,hand towel,,eskuetako eskuoihal
+home.bathroom,liquid soap,,xaboi likido
+home.bathroom,loofah,,belaki begetal
+home.bathroom,scrub brush,,garbitzeko eskuila
+home.bathroom,shower head,,dutxa-buru
+home.bathroom,toilet brush,,komuneko eskuila
+home.bathroom,toilet seat,,komuneko eserleku
+home.bedding_laundry,bed linen,,oheko arropa
+home.bedding_laundry,clean sheets,,izara garbiak
+home.bedding_laundry,comforter,,
+home.bedding_laundry,dirty clothes,,arropa zikin
+home.bedding_laundry,fitted sheet,,izara doigarri
+home.bedding_laundry,fold clothes,,arropa tolestu
+home.bedding_laundry,hand wash clothes,,arropa eskuz garbitu
+home.bedding_laundry,hang clothes,,arropa eseki
+home.bedding_laundry,iron the clothes,,arropa lisatu
+home.bedding_laundry,laundry bag,,arropa zikinen poltsa
+home.bedding_laundry,mosquito net,,eltxo-sare
+home.bedding_laundry,neck pillow,,lepoko burko
+home.bedding_laundry,squeeze clothes,,arropa xukatu
+home.bedding_laundry,washing powder,,arropa garbitzeko hauts
+home.bedroom,bed frame,,ohe-egitura
+home.bedroom,bedroom door,,logelako ate
+home.bedroom,bedroom slippers,,
+home.bedroom,bedside lamp,,gau-mahaiko lanpara
+home.bedroom,mattress cover,,koltxoi-zorro
+home.bedroom,night dress,,gau-ator
+home.bedroom,sleep mask,,lo egiteko maskara
+home.bedroom,sleeping bag,,lo-zaku
+home.bedroom,wall mirror,,hormako ispilu
+home.colors,alabaster,,alabastro-kolore
+home.colors,mauve,,malba-kolore
+home.colors,periwinkle,,urdin morexka
+home.colors,slate,,arbel-gris
+home.cooking_tools,baking mold,,labe-molde
+home.cooking_tools,bottle opener,,botila-irekitzaile
+home.cooking_tools,griddle,,sukaldeko plantxa
+home.cooking_tools,knife sharpener,,labana-zorrozkailu
+home.cooking_tools,masher,,zanpagailu
+home.cooking_tools,mixing bowl,,nahasteko ontzi
+home.cooking_tools,non-stick pan,,itsasten ez den zartagin
+home.cooking_tools,pizza cutter,,pizza-mozgailu
+home.cooking_tools,serving spoon,,zerbitzatzeko koilara
+home.cooking_tools,steamer,,lurrun-egosgailu
+home.cooking_tools,tea strainer,,te-iragazki
+home.decor_light,decorative plate,,apaintzeko plater
+home.decor_light,fairy lights,,argi-girlanda
+home.decor_light,floor lamp,,zutikako lanpara
+home.decor_light,flower arrangement,,lore-konposizio
+home.decor_light,mirror frame,,ispilu-marko
+home.decor_light,oil lamp,,olio-kriseilu
+home.decor_light,paper lantern,,paperezko faroltxo
+home.decor_light,tea light,,kandela txiki
+home.decor_light,wall art,,horma-arte
+home.doors_windows,bell button,,txirrin-botoi
+home.doors_windows,doorstep,,atalase
+home.doors_windows,exit door,,irteerako ate
+home.doors_windows,mosquito screen,,leihoetako eltxo-sare
+home.doors_windows,padlock,,giltzarrapo
+home.doors_windows,skylight,,argizulo
+home.doors_windows,sliding door,,ate lerragarri
+home.doors_windows,window frame,,leiho-marko
+home.doors_windows,window glass,,leiho-beira
+home.doors_windows,window grill,,leihoetako burdin hesi
+home.electronics,charging cable,,kargatzeko kable
+home.electronics,earbuds,,belarriko entzungailuak
+home.electronics,fitness tracker,,jarduera-eskumuturreko
+home.electronics,game controller,,joko-aginte
+home.electronics,laptop bag,,ordenagailu eramangarriaren poltsa
+home.electronics,phone case,,telefono-zorro
+home.electronics,screen protector,,pantaila-babesle
+home.electronics,sim card,,SIM txartel
+home.electronics,smart speaker,,bozgorailu adimendun
+home.electronics,smart tv,,telebista adimendun
+home.electronics,voice assistant,,ahots-laguntzaile
+home.electronics,wireless mouse,,haririk gabeko sagu
+home.furniture,bean bag,,zaku-eserleku
+home.furniture,computer chair,,ordenagailuko aulki
+home.furniture,dining chair,,jangelako aulki
+home.furniture,floor cushion,,lurreko kuxin
+home.furniture,highchair,,haur-aulki altu
+home.furniture,rocking chair,,kulunka-aulki
+home.furniture,sofa set,,sofa-multzo
+home.furniture,study table,,ikasteko mahai
+home.furniture,swing chair,,aulki eseki
+home.furniture,tv stand,,telebista-altzari
+home.furniture,wall unit,,horma-altzari
+home.garden_clean,backyard,,atzeko patio
+home.garden_clean,bird feeder,,txori-jaleku
+home.garden_clean,broom,,
+home.garden_clean,cobweb,,armiarma-sare
+home.garden_clean,floor cleaner,,zoru-garbigarri
+home.garden_clean,garbage bag,,zabor-poltsa
+home.garden_clean,gardening gloves,,lorezaintzako eskularruak
+home.garden_clean,hose,,ur-mahuka
+home.garden_clean,mop bucket,,lanbas-ontzi
+home.garden_clean,seedling,,landaretxo
+home.garden_clean,spray bottle,,lainoztagailu
+home.garden_clean,sweeping,,ekortze
+home.garden_clean,window cleaner,,kristal-garbigarri
+home.house_rooms,dressing room,,aldagela
+home.house_rooms,first floor,,lehen solairu
+home.house_rooms,ground floor,,beheko solairu
+home.house_rooms,home office,,etxeko bulego
+home.house_rooms,master bedroom,,logela nagusi
+home.house_rooms,mat,,estera
+home.house_rooms,pail,,balde
+home.house_rooms,pebble,,harri koskor
+home.house_rooms,playroom,,jolasgela
+home.house_rooms,rack,,apalategi metaliko
+home.house_rooms,sitting room,,
+home.house_rooms,stairwell,,eskailera-kaxa
+home.house_rooms,top floor,,goiko solairu
+home.house_rooms,vault,,soto
+home.house_rooms,veranda,,ataripe
+home.kitchen,casserole dish,,labeko kazola
+home.kitchen,citrus juicer,,zitriko-zukugailu
+home.kitchen,coffee grinder,,kafe-ehogailu
+home.kitchen,compost bin,,konpost-ontzi
+home.kitchen,dish rack,,plater-xukategi
+home.kitchen,dish soap,,ontzi-garbigarri
+home.kitchen,dish towel,,sukaldeko trapu
+home.kitchen,double boiler,,maria bainu
+home.kitchen,espresso machine,,espreso-makina
+home.kitchen,food processor,,sukaldeko robot
+home.kitchen,garlic press,,baratxuri-zanpagailu
+home.kitchen,ice cube tray,,izotz-ontzi
+home.kitchen,kitchen counter,,sukaldeko gain
+home.kitchen,kitchen shears,,sukaldeko guraizeak
+home.kitchen,kitchen timer,,sukaldeko tenporizadore
+home.kitchen,mandoline,,barazki-xerragailu
+home.kitchen,measuring spoon,,neurtzeko koilara
+home.kitchen,muffin tin,,madalena-molde
+home.kitchen,mug,,katilu
+home.kitchen,parchment paper,,labeko paper
+home.kitchen,pastry brush,,sukaldeko pintzel
+home.kitchen,pie dish,,tarta-molde
+home.kitchen,ramekin,,labe-ontzi txiki
+home.kitchen,range hood,,ke-kanpai
+home.kitchen,roasting pan,,erretzeko erretilu
+home.kitchen,salt and pepper,,gatza eta piperbeltza
+home.kitchen,serving dish,,zerbitzatzeko erretilu
+home.kitchen,sink,,harraska
+home.kitchen,slotted spoon,,bitsadera
+home.kitchen,soup bowl,,zopa-ontzi
+home.kitchen,spice box,,espezia-kutxa
+home.kitchen,spice rack,,espezia-apal
+home.kitchen,springform pan,,molde desmuntagarri
+home.kitchen,stand mixer,,oragailu elektriko
+home.kitchen,storage container,,gordetzeko ontzi
+home.kitchen,waffle iron,,gofre-makina
+home.living,air freshener,,giro-gozagarri
+home.living,coaster,,edalontzi-azpiko
+home.living,family photo,,familia-argazki
+home.living,floor mat,,lurreko alfonbratxo
+home.living,indoor plant,,barruko landare
+home.living,magazine rack,,aldizkari-ontzi
+home.living,newspaper rack,,egunkari-euskarri
+home.living,ottoman,,puf-aulki
+home.living,recliner,,besaulki etzangarri
+home.living,sitting area,,esertzeko gune
+home.living,slipcover,,altzari-zorro
+home.living,sofa cover,,sofa-zorro
+home.living,throw blanket,,sofako manta
+home.living,throw pillow,,apaintzeko kuxin
+home.living,upholstery,,tapizeria
+home.living,wall paint,,hormako pintura
+home.tools_repair,adhesive tape,,zinta itsaskor
+home.tools_repair,bellows,,hauspo
+home.tools_repair,blade,,xafla
+home.tools_repair,clamp,,finkagailu
+home.tools_repair,electrical tape,,zinta isolatzaile
+home.tools_repair,hacksaw,,metal-zerra
+home.tools_repair,hand drill,,eskuzko zulagailu
+home.tools_repair,knob,,helduleku
+home.tools_repair,lever,,
+home.tools_repair,metal file,,karraka
+home.tools_repair,paint can,,pintura-pote
+home.tools_repair,pestle,,motrailu-esku
+home.tools_repair,pin,,burudun orratz
+home.tools_repair,pipe wrench,,hodi-giltza
+home.tools_repair,plank,,
+home.tools_repair,putty knife,,
+home.tools_repair,repair shop,,konponketa-tailer
+home.tools_repair,rod,,haga
+home.tools_repair,safety goggles,,babes-betaurrekoak
+home.tools_repair,spindle,,ardatz
+home.tools_repair,spoke,,erradio
+home.tools_repair,spool,,hari-bobina
+home.tools_repair,stake,,hesol
+home.tools_repair,thimble,,titare
+home.tools_repair,tong,,kurrika
+home.tools_repair,vise,,tornuzil
+home.tools_repair,wall plug,,hormako tako
+life.appearance,bangs,,kopeta-ile
+life.appearance,black eyes,,begi beltzak
+life.appearance,blond hair,,ile hori
+life.appearance,dark skin,,azal ilun
+life.appearance,dimples,,masaileko zulotxoak
+life.appearance,fair skin,,azal argi
+life.appearance,gray hair,,ile gris
+life.appearance,middle-aged,,adin ertaineko
+life.appearance,straight hair,,ile zuzen
+life.body_health,belch,,korrokada egin
+life.body_health,blush,,gorritu
+life.body_health,body temperature,,gorputz-tenperatura
+life.body_health,cerebellum,,zerebelo
+life.body_health,concussion,,garun-komozio
+life.body_health,healthy diet,,dieta osasungarri
+life.body_health,limb,,gorputz-adar
+life.body_health,limp,,herrenka ibili
+life.body_health,mental health,,osasun mental
+life.body_health,pant,,arnasestuka ibili
+life.body_health,rehabilitation,,errehabilitazio
+life.body_health,stutter,,totelka hitz egin
+life.body_health,sugar level,,azukre-maila
+life.body_health,wink,,begi-keinu egin
+life.clothing,activewear,,ariketa-arropa
+life.clothing,anorak,,txanodun beroki
+life.clothing,apparel,,jantziak
+life.clothing,attire,,janzkera
+life.clothing,bandana,,buruko zapi
+life.clothing,blazer,,jaka dotore
+life.clothing,bow tie,,tximeleta-begizta
+life.clothing,coveralls,,laneko buzo
+life.clothing,dungarees,,peto-praka
+life.clothing,fleece jacket,,jaka polar
+life.clothing,headwear,,buruko jantziak
+life.clothing,hoodie,,txanodun jertse
+life.clothing,joggers,,txandal-praka estuak
+life.clothing,jumpsuit,,pieza bakarreko jantzi
+life.clothing,knitwear,,puntuzko arropa
+life.clothing,neckerchief,,lepoko zapi
+life.clothing,outerwear,,kanpoko arropa
+life.clothing,overalls,,petodun praka
+life.clothing,peacoat,,marinel-beroki
+life.clothing,pinafore,,
+life.clothing,poncho,,pontxo
+life.clothing,rainwear,,euritarako arropa
+life.clothing,school uniform,,eskola-uniforme
+life.clothing,smock,,lan-bata
+life.clothing,sportswear,,kirol-arropa
+life.clothing,sweatpants,,txandal-praka
+life.clothing,t-shirt,,
+life.clothing,thermal top,,elastiko termiko
+life.clothing,track pants,,kirol-praka
+life.clothing,tracksuit,,txandal
+life.clothing,trench coat,,gabardina
+life.clothing,undershirt,,barruko elastiko
+life.clothing,utility jacket,,poltsiko anitzeko jaka
+life.clothing,vest,,txaleko
+life.clothing,windbreaker,,haize-jaka
+life.clothing,workwear,,laneko arropa
+life.cooking_methods,blend,,irabiatu
+life.cooking_methods,brew,,infusioa egin
+life.cooking_methods,deep fry,,olio ugaritan frijitu
+life.cooking_methods,grate,,
+life.cooking_methods,pressure cook,,presio-eltzean egosi
+life.cooking_methods,roll dough,,orea zabaldu
+life.cooking_methods,saute,,salteatu
+life.cooking_methods,simmer,,su motelean egosi
+life.cooking_methods,soak,,beratu
+life.cooking_methods,spread,,igurtzi
+life.daily_routine,allocate,,esleitu
+life.daily_routine,burnout,,laneko neke kroniko
+life.daily_routine,cool-down,,lasaitze
+life.daily_routine,dawdle,,luzamendutan ibili
+life.daily_routine,multitask,,hainbat lan batera egin
+life.daily_routine,power-nap,,lo-kuluxka
+life.daily_routine,procrastinate,,geroratu
+life.daily_routine,reset,,berrezarri
+life.daily_routine,sanitize,,desinfektatu
+life.daily_routine,unplug,,deskonektatu
+life.dairy_bakery,bread basket,,ogi-otarre
+life.dairy_bakery,bread roll,,ogitxo
+life.dairy_bakery,brown bread,,ogi integral
+life.dairy_bakery,cheddar,,cheddar gazta
+life.dairy_bakery,cheese slice,,gazta-xerra
+life.dairy_bakery,condensed milk,,esne kondentsatu
+life.dairy_bakery,cottage cheese,,gazta fresko pikortsu
+life.dairy_bakery,cupcake,,madalena apaindu
+life.dairy_bakery,curd,,mami
+life.dairy_bakery,fresh cream,,esne-gain fresko
+life.dairy_bakery,pita bread,,pita-ogi
+life.dairy_bakery,powdered milk,,esne-hauts
+life.dairy_bakery,sour cream,,esne-gain garratz
+life.dairy_bakery,sourdough,,ama-ore
+life.drinks,cardamom tea,,kardamomo-te
+life.drinks,cold water,,ur hotz
+life.drinks,drinking water,,edateko ur
+life.drinks,energy drink,,edari energetiko
+life.drinks,fruit juice,,fruta-zuku
+life.drinks,ginger tea,,jengibre-te
+life.drinks,herbal tea,,belar-infusio
+life.drinks,iced tea,,te hotz
+life.drinks,instant coffee,,berehalako kafe
+life.drinks,lemon water,,limoi-ur
+life.drinks,milk tea,,esnedun te
+life.drinks,rose water drink,,arrosa-ur edari
+life.drinks,sugarcane juice,,azukre-kanabera zuku
+life.drinks,tea bag,,te-poltsatxo
+life.drinks,warm water,,ur epel
+life.family_traits,devoted,,leial
+life.feelings,bliss,,dohatsutasun
+life.feelings,chuckle,,barre apala egin
+life.feelings,delight,,gozamen
+life.feelings,dislike,,ezinikusi
+life.feelings,frown,,kopeta zimurtu
+life.feelings,giggle,,irri-karkara egin
+life.feelings,grin,,irribarre zabal
+life.feelings,longing,,irrika
+life.feelings,moan,,aiene
+life.feelings,mood,,aldarte
+life.feelings,rage,,amorru
+life.feelings,scowl,,bekozko
+life.feelings,sob,,zotinka egin
+life.feelings,sulk,,muturtu
+life.feelings,temper,,jenio bizi
+life.feelings,thrill,,zirrara
+life.feelings,wince,,minez uzkurtu
+life.feelings,zeal,,suhartasun
+life.food_drink,hotdog,,saltxitxa-ogitarteko
+life.food_drink,marinate,,marinatu
+life.food_drink,preserve,,kontserbatu
+life.greetings_manners,commend,,goraipatu
+life.greetings_manners,discreet,,diskretu
+life.greetings_manners,fine,,
+life.greetings_manners,formality,,formaltasun
+life.greetings_manners,manners,,gizabide
+life.greetings_manners,mister,,jaun
+life.greetings_manners,okay,,ados
+life.hobbies,baking,,gozogintza
+life.hobbies,bike riding,,bizikletaz ibiltze
+life.hobbies,blogging,,blogintza
+life.hobbies,coin collecting,,txanpon-bildumazaletasun
+life.hobbies,firework,,suziri
+life.hobbies,fireworks,,su artifizialak
+life.hobbies,solving puzzles,,igarkizunak ebazte
+life.hobbies,stamp collecting,,zigilu-bildumazaletasun
+life.hobbies,watching movies,,filmak ikuste
+life.kids_play,cartoon,,marrazki bizidunak
+life.kids_play,coloring pencils,,margo-arkatzak
+life.kids_play,hopscotch,,txingoka
+life.kids_play,play clay,,plastilina
+life.kids_play,rattle,,txintxirrin
+life.kids_play,rocking horse,,kulunka-zaldi
+life.kids_play,see-saw,,kulunka-ohol
+life.kids_play,spinning top,,ziba
+life.kids_play,tag game,,harrapaketa-jolas
+life.kids_play,teddy bear,,peluxezko hartz
+life.kids_play,toy box,,jostailu-kutxa
+life.kids_play,toy train,,jostailuzko tren
+life.meat_fish,broiler,,haragitako oilasko
+life.meat_fish,camel meat,,gamelu-haragi
+life.meat_fish,chicken leg,,oilasko-izter
+life.meat_fish,dried fish,,arrain lehor
+life.meat_fish,grilled fish,,arrain erre
+life.meat_fish,meat shop,,harategi
+life.medical,allergy medicine,,alergiarako botika
+life.medical,checkup,,azterketa mediko
+life.medical,clot,,koagulu
+life.medical,doctor appointment,,medikuarekin hitzordu
+life.medical,emergency room,,larrialdi-gela
+life.medical,herbal medicine,,belar-sendagai
+life.medical,operating room,,ebakuntza-gela
+life.medical,sanitizer,,desinfektatzaile
+life.medical,sick leave,,gaixotasun-baja
+life.personal_care,aftershave,,bizarra moztu ondorengo lozio
+life.personal_care,body lotion,,gorputzeko lozio
+life.personal_care,face mask cream,,aurpegiko maskara
+life.personal_care,hair clip,,ile-pintza
+life.personal_care,hair gel,,ile-gel
+life.personal_care,lip balm,,ezpainetako balsamo
+life.personal_care,moisturizer,,krema hidratatzaile
+life.personal_care,shaving cream,,bizarra mozteko krema
+life.personal_care,shower gel,,dutxako gel
+life.personal_care,talcum powder,,talko-hauts
+life.personal_care,toothpick,,zotz
+life.personality,adventurous,,abenturazale
+life.personality,easygoing,,tratu errazeko
+life.personality,emotional,,sentibera
+life.personality,forgetful,,ahazkor
+life.personality,open-minded,,buru irekiko
+life.personality,outgoing,,lagunkoi
+life.produce,arugula,,errukula
+life.produce,bitter gourd,,kalabaza mingots
+life.produce,bottle gourd,,botila-kalabaza
+life.produce,brussels sprout,,Bruselako aza
+life.produce,corn on the cob,,artaburu erre
+life.produce,cranberry,,ahabi gorri
+life.produce,curry leaves,,curry-hostoak
+life.produce,custard apple,,txirimoia
+life.produce,dragon fruit,,dragoi-fruta
+life.produce,fruit basket,,fruta-otarre
+life.produce,kale,,aza kizkur
+life.produce,legume,,lekale
+life.produce,parsnip,,txiribia
+life.produce,plantain,,sukaldeko platano
+life.produce,pod,,leka
+life.produce,raw mango,,mango berde
+life.produce,shallot,,tipulatx
+life.produce,soursop,,guanabana
+life.produce,spring onion,,tipulin
+life.produce,star fruit,,karanbola
+life.produce,sweet potato,,batata
+life.produce,tuber,,tuberkulu
+life.produce,unripe,,heldugabe
+life.produce,watercress,,krexu
+life.produce,yam,,ñame
+life.produce,zest,,zitriko-azal birrindu
+life.relationships,breadwinner,,familiako mantentzaile
+life.relationships,elder brother,,anaia nagusi
+life.relationships,elder sister,,ahizpa nagusi
+life.relationships,engagement,,ezkon-hitz
+life.relationships,fiance,,senargai
+life.relationships,granddaughter,,biloba neska
+life.relationships,kin,,senideak
+life.relationships,stepdaughter,,alabaorde
+life.relationships,stepson,,semeorde
+life.relationships,toddler,,haur txiki
+life.relationships,younger brother,,anaia txiki
+life.relationships,younger sister,,ahizpa txiki
+life.restaurant,a la carte,,kartara
+life.restaurant,ambiance,,giro
+life.restaurant,bland,,geza
+life.restaurant,caterer,,janari-hornitzaile
+life.restaurant,complimentary,,doako
+life.restaurant,culinary,,sukaldaritzako
+life.restaurant,daily special,,eguneko plater
+life.restaurant,delectable,,
+life.restaurant,delicacy,,gutizia
+life.restaurant,dessert menu,,postre-karta
+life.restaurant,diner,,mahaikide
+life.restaurant,drinks menu,,edari-karta
+life.restaurant,extra spicy,,oso min
+life.restaurant,flavorful,,zaporetsu
+life.restaurant,garnish,,hornidura
+life.restaurant,gourmet,,gastronomia-zale
+life.restaurant,gratuity,,eskupeko
+life.restaurant,less salt,,gatz gutxiago
+life.restaurant,no sugar,,azukrerik gabe
+life.restaurant,omnivore,,orojale
+life.restaurant,refill,,berriz betetze
+life.restaurant,reserve a table,,mahaia erreserbatu
+life.restaurant,savor,,
+life.restaurant,scrumptious,,ezin goxoago
+life.restaurant,seasoning,,ongailu
+life.restaurant,side dish,,plater lagungarri
+life.restaurant,special dish,,plater berezi
+life.restaurant,succulent,,

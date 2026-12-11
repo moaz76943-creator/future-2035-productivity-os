@@ -1,0 +1,477 @@
+branch,en,ar,sw
+common.ideas,adventure,,matukio ya kusisimua
+common.ideas,belief,,imani
+common.ideas,dilemma,,mtanziko
+common.ideas,frontier,,
+common.ideas,function,,dhima
+common.ideas,hint,,dokezo
+common.ideas,mess,,fujo
+common.ideas,mold,,
+common.ideas,scene,,
+common.ideas,shortcut,,njia ya mkato
+common.objects,beacon,,
+common.objects,bin,,
+common.objects,board,,
+common.objects,crate,,kreti
+common.objects,dye,,rangi ya kuchovya
+common.objects,gadget,,kifaa kidogo
+common.objects,goblet,,kombe
+common.objects,hide,,ngozi ya mnyama
+common.objects,load,,
+common.objects,purse,,
+common.objects,wand,,fimbo ya uchawi
+common.people,dancer,,mcheza ngoma
+common.people,gardener,,mtunza bustani
+common.people,volunteer,,mjitoleaji
+common.qualities,awake,,aliyeamka
+common.qualities,bare,,uchi
+common.qualities,chilly,,baridi kiasi
+common.qualities,curved,,iliyopinda
+common.qualities,dusty,,yenye vumbi
+common.qualities,elastic,,nyumbufu
+common.qualities,fertile,,yenye rutuba
+common.qualities,icy,,yenye barafu
+common.qualities,lukewarm,,uvuguvugu
+common.qualities,misty,,yenye ukungu mwepesi
+common.qualities,murky,,iliyotibuka
+common.qualities,plump,,mnene kiasi
+common.qualities,rusty,,yenye kutu
+common.qualities,silky,,laini kama hariri
+common.qualities,sleepy,,
+common.qualities,sloppy,,
+common.qualities,stormy,,yenye dhoruba
+common.qualities,tangled,,iliyojisokota
+common.qualities,wild,,ya porini
+common.verbs,yawn,,kupiga miayo
+home.appliances,air fryer,,kikaangio cha hewa
+home.appliances,coffee maker,,mashine ya kahawa
+home.appliances,electric oven,,tanuri la umeme
+home.appliances,exhaust fan,,feni ya kutoa hewa
+home.appliances,extension board,,soketi ya kuongezea
+home.appliances,gas stove,,jiko la gesi
+home.appliances,juicer,,mashine ya juisi
+home.appliances,mixer grinder,,mashine ya kusagia
+home.appliances,rice cooker,,jiko la wali
+home.appliances,voltage stabilizer,,kidhibiti cha umeme
+home.appliances,water dispenser,,mashine ya maji ya kunywa
+home.bathroom,bath mug,,kopo la kuogea
+home.bathroom,bath soap,,sabuni ya kuogea
+home.bathroom,bathrobe,,vazi la bafuni
+home.bathroom,bathroom shelf,,rafu ya bafuni
+home.bathroom,bathroom slippers,,ndala za bafuni
+home.bathroom,dental floss,,
+home.bathroom,hand towel,,taulo ya mikono
+home.bathroom,liquid soap,,sabuni ya maji
+home.bathroom,loofah,,dodoki
+home.bathroom,scrub brush,,brashi ya kusugulia
+home.bathroom,shower head,,kichwa cha bafu
+home.bathroom,toilet brush,,brashi ya choo
+home.bathroom,toilet seat,,kiti cha choo
+home.bedding_laundry,bed linen,,matandiko ya kitanda
+home.bedding_laundry,bleach,,dawa ya kung'arisha nguo
+home.bedding_laundry,clean sheets,,shuka safi
+home.bedding_laundry,comforter,,blanketi zito
+home.bedding_laundry,dirty clothes,,nguo chafu
+home.bedding_laundry,fitted sheet,,shuka yenye mpira
+home.bedding_laundry,fold clothes,,kukunja nguo
+home.bedding_laundry,hand wash clothes,,kufua nguo kwa mikono
+home.bedding_laundry,hang clothes,,kuanika nguo
+home.bedding_laundry,iron the clothes,,kupiga pasi nguo
+home.bedding_laundry,laundry bag,,mfuko wa nguo chafu
+home.bedding_laundry,neck pillow,,mto wa shingo
+home.bedding_laundry,squeeze clothes,,kukamua nguo
+home.bedding_laundry,washing powder,,sabuni ya unga
+home.bedroom,bed frame,,kiunzi cha kitanda
+home.bedroom,bedroom door,,mlango wa chumba cha kulala
+home.bedroom,bedroom slippers,,viatu vya chumbani
+home.bedroom,bedside lamp,,taa ya kando ya kitanda
+home.bedroom,mattress cover,,foronya ya godoro
+home.bedroom,night dress,,gauni la kulalia
+home.bedroom,sleep mask,,kifuniko cha macho cha kulalia
+home.bedroom,sleeping bag,,mfuko wa kulalia
+home.bedroom,wall mirror,,kioo cha ukutani
+home.colors,mauve,,
+home.cooking_tools,baking mold,,kalibu ya kuokea
+home.cooking_tools,bottle opener,,kifungua chupa
+home.cooking_tools,griddle,,kikaango tambarare
+home.cooking_tools,knife sharpener,,kinoo cha visu
+home.cooking_tools,masher,,kipondeo
+home.cooking_tools,mixing bowl,,bakuli la kuchanganyia
+home.cooking_tools,non-stick pan,,kikaango kisichoshika
+home.cooking_tools,pizza cutter,,kikata piza
+home.cooking_tools,serving spoon,,kijiko cha kupakulia
+home.cooking_tools,steamer,,sufuria ya mvuke
+home.cooking_tools,tea strainer,,kichujio cha chai
+home.cooking_tools,wok,,kikaango cha Kichina
+home.decor_light,decorative plate,,sahani ya mapambo
+home.decor_light,fairy lights,,taa za mapambo
+home.decor_light,floor lamp,,taa ya kusimama
+home.decor_light,flower arrangement,,mpangilio wa maua
+home.decor_light,mirror frame,,fremu ya kioo
+home.decor_light,oil lamp,,taa ya mafuta
+home.decor_light,paper lantern,,fanusi ya karatasi
+home.decor_light,tea light,,mshumaa mdogo
+home.decor_light,wall art,,picha ya ukutani
+home.doors_windows,bell button,,kitufe cha kengele
+home.doors_windows,door mat,,zulia la mlangoni
+home.doors_windows,doormat,,mkeka wa mlangoni
+home.doors_windows,doorstep,,ngazi ya mlango
+home.doors_windows,exit door,,mlango wa kutokea
+home.doors_windows,mosquito screen,,wavu wa mbu
+home.doors_windows,skylight,,dirisha la paani
+home.doors_windows,sliding door,,mlango wa kuteleza
+home.doors_windows,window frame,,fremu ya dirisha
+home.doors_windows,window glass,,kioo cha dirisha
+home.doors_windows,window grill,,nondo za dirisha
+home.electronics,charging cable,,waya wa chaja
+home.electronics,earbuds,,visikilizio vya masikioni
+home.electronics,fitness tracker,,kifaa cha kufuatilia mazoezi
+home.electronics,game controller,,kidhibiti cha michezo
+home.electronics,laptop bag,,mkoba wa kompyuta mpakato
+home.electronics,phone case,,kasha la simu
+home.electronics,screen protector,,kilinda kioo
+home.electronics,sim card,,laini ya simu
+home.electronics,smart speaker,,spika janja
+home.electronics,smart tv,,runinga janja
+home.electronics,voice assistant,,msaidizi wa sauti
+home.electronics,wireless mouse,,kipanya kisicho na waya
+home.furniture,computer chair,,kiti cha kompyuta
+home.furniture,dining chair,,kiti cha kulia
+home.furniture,floor cushion,,mto wa sakafuni
+home.furniture,highchair,,kiti kirefu cha mtoto
+home.furniture,sofa set,,seti ya makochi
+home.furniture,swing chair,,kiti cha bembea
+home.furniture,tv stand,,meza ya runinga
+home.furniture,wall unit,,kabati la ukutani
+home.furniture,wooden chest,,sanduku la mbao
+home.garden_clean,backyard,,ua wa nyuma
+home.garden_clean,bird feeder,,chombo cha chakula cha ndege
+home.garden_clean,birdhouse,,nyumba ya ndege
+home.garden_clean,broom,,ufagio
+home.garden_clean,cobweb,,utando wa buibui
+home.garden_clean,floor cleaner,,sabuni ya sakafu
+home.garden_clean,gardening gloves,,glavu za bustani
+home.garden_clean,hose,,
+home.garden_clean,kennel,,banda la mbwa
+home.garden_clean,mop bucket,,ndoo ya kudekia
+home.garden_clean,spray bottle,,chupa ya kunyunyizia
+home.garden_clean,sprinkler,,kinyunyizio
+home.garden_clean,sweeping,,kufagia
+home.garden_clean,window cleaner,,dawa ya kusafisha vioo
+home.house_rooms,acorn,,tunda la mwaloni
+home.house_rooms,basin,,beseni
+home.house_rooms,bookmark,,alamisho la kitabu
+home.house_rooms,buckle,,kifungo cha mkanda
+home.house_rooms,canvas,,turubai
+home.house_rooms,cellar,,chumba cha chini ya ardhi
+home.house_rooms,cork,,kizibo
+home.house_rooms,dressing room,,chumba cha kubadilishia nguo
+home.house_rooms,first floor,,ghorofa ya kwanza
+home.house_rooms,furnace,,tanuri la kuyeyushia
+home.house_rooms,ground floor,,ghorofa ya chini
+home.house_rooms,home office,,ofisi ya nyumbani
+home.house_rooms,landlord,,mwenye nyumba
+home.house_rooms,lobby,,ukumbi wa mapokezi
+home.house_rooms,mailbox,,sanduku la posta
+home.house_rooms,master bedroom,,chumba kikuu cha kulala
+home.house_rooms,mat,,
+home.house_rooms,pail,,ndoo ndogo
+home.house_rooms,playroom,,chumba cha michezo
+home.house_rooms,rack,,rafu ya chuma
+home.house_rooms,sitting room,,
+home.house_rooms,stairwell,,sehemu ya ngazi
+home.house_rooms,tenant,,mpangaji
+home.house_rooms,threshold,,kizingiti
+home.house_rooms,tile,,kigae
+home.house_rooms,top floor,,ghorofa ya juu
+home.house_rooms,vault,,ghala la chini
+home.kitchen,casserole dish,,bakuli la kuokea
+home.kitchen,citrus juicer,,kikamulio cha machungwa
+home.kitchen,coffee grinder,,mashine ya kusaga kahawa
+home.kitchen,compost bin,,pipa la mbolea
+home.kitchen,dish rack,,rafu ya vyombo
+home.kitchen,dish soap,,sabuni ya vyombo
+home.kitchen,dish towel,,kitambaa cha vyombo
+home.kitchen,espresso machine,,mashine ya espreso
+home.kitchen,food processor,,mashine ya kuandaa chakula
+home.kitchen,garlic press,,kipondeo cha vitunguu saumu
+home.kitchen,ice cube tray,,trei ya barafu
+home.kitchen,kitchen counter,,kaunta ya jikoni
+home.kitchen,kitchen shears,,mkasi wa jikoni
+home.kitchen,kitchen timer,,kipima muda cha jikoni
+home.kitchen,lunch box,,kasha la chakula
+home.kitchen,mandoline,,kikata mboga
+home.kitchen,measuring spoon,,kijiko cha kipimo
+home.kitchen,muffin tin,,chombo cha kuokea keki ndogo
+home.kitchen,mug,,
+home.kitchen,parchment paper,,karatasi ya kuokea
+home.kitchen,pastry brush,,brashi ya kupikia
+home.kitchen,pie dish,,sahani ya kuokea pai
+home.kitchen,range hood,,kivuta moshi cha jikoni
+home.kitchen,roasting pan,,sinia la kuokea
+home.kitchen,salt and pepper,,chumvi na pilipili
+home.kitchen,serving dish,,sahani ya kupakulia
+home.kitchen,sink,,sinki la jikoni
+home.kitchen,slotted spoon,,kijiko chenye matundu
+home.kitchen,soup bowl,,bakuli la supu
+home.kitchen,spice box,,kasha la viungo
+home.kitchen,spice rack,,rafu ya viungo
+home.kitchen,springform pan,,chombo cha keki kinachofunguka
+home.kitchen,stand mixer,,mashine ya kukandia unga
+home.kitchen,storage container,,chombo cha kuhifadhia
+home.kitchen,thermos,,chupa ya chai
+home.living,air freshener,,marashi ya chumba
+home.living,coaster,,kitako cha kikombe
+home.living,family photo,,picha ya familia
+home.living,floor mat,,mkeka wa sakafuni
+home.living,magazine rack,,rafu ya majarida
+home.living,newspaper rack,,rafu ya magazeti
+home.living,ottoman,,kiti cha kuwekea miguu
+home.living,recliner,,kiti cha kuegemea
+home.living,sitting area,,sehemu ya kuketi
+home.living,slipcover,,kifuniko cha samani
+home.living,sofa cover,,kifuniko cha kochi
+home.living,throw blanket,,blanketi la kochi
+home.living,throw pillow,,mto wa mapambo
+home.living,upholstery,,ufunikaji wa samani
+home.living,wall paint,,rangi ya ukuta
+home.tools_repair,adhesive tape,,utepe wa gundi
+home.tools_repair,anvil,,fuawe
+home.tools_repair,axle,,mhimili wa gurudumu
+home.tools_repair,bellows,,mvuo
+home.tools_repair,blade,,bapa
+home.tools_repair,clamp,,kibanio
+home.tools_repair,cord,,kamba nyembamba
+home.tools_repair,crowbar,,mtarimbo
+home.tools_repair,electrical tape,,utepe wa umeme
+home.tools_repair,gauge,,
+home.tools_repair,hacksaw,,msumeno wa chuma
+home.tools_repair,hand drill,,kekee ya mkono
+home.tools_repair,knob,,
+home.tools_repair,lever,,
+home.tools_repair,loom,,kitanda cha kufumia
+home.tools_repair,mallet,,nyundo ya mbao
+home.tools_repair,metal file,,
+home.tools_repair,nozzle,,mdomo wa bomba
+home.tools_repair,paint can,,kopo la rangi
+home.tools_repair,pestle,,mchi
+home.tools_repair,pipe wrench,,spana ya mabomba
+home.tools_repair,plaster,,lipu
+home.tools_repair,putty knife,,kisu cha kuzibia
+home.tools_repair,reel,,kizungushio cha kamba
+home.tools_repair,repair shop,,
+home.tools_repair,rivet,,riveti
+home.tools_repair,rod,,ufito
+home.tools_repair,roller,,kibiringisho cha rangi
+home.tools_repair,safety goggles,,
+home.tools_repair,spanner,,
+home.tools_repair,spindle,,pia ya kusokotea
+home.tools_repair,spoke,,spoki
+home.tools_repair,spool,,kibiringisho cha uzi
+home.tools_repair,stake,,kigingi
+home.tools_repair,strap,,
+home.tools_repair,tank,,tangi
+home.tools_repair,thimble,,subana
+home.tools_repair,trowel,,mwiko wa ujenzi
+home.tools_repair,vise,,jiriwa
+home.tools_repair,wedge,,kabari
+home.tools_repair,winch,,winchi
+life.appearance,bangs,,nywele za paji la uso
+life.appearance,black eyes,,macho meusi
+life.appearance,blond hair,,nywele za dhahabu
+life.appearance,chubby,,kibonge
+life.appearance,dark skin,,ngozi nyeusi
+life.appearance,dimples,,vibonyeo vya mashavu
+life.appearance,elderly,,
+life.appearance,fair skin,,ngozi nyeupe
+life.appearance,gray hair,,mvi
+life.appearance,middle-aged,,mwenye umri wa makamo
+life.appearance,slim,,
+life.appearance,straight hair,,nywele zilizonyooka
+life.body_health,antibiotic,,antibiotiki
+life.body_health,arthritis,,uvimbe wa viungo
+life.body_health,belch,,kubeua
+life.body_health,bleed,,kutoka damu
+life.body_health,blister,,lengelenge
+life.body_health,blush,,kubadilika uso kwa haya
+life.body_health,body temperature,,joto la mwili
+life.body_health,bronchitis,,uvimbe wa mirija ya hewa
+life.body_health,callus,,sugu
+life.body_health,cartilage,,gegedu
+life.body_health,cavity,,uvungu
+life.body_health,cerebellum,,ubongo mdogo
+life.body_health,concussion,,mtikisiko wa ubongo
+life.body_health,cramp,,mkazo wa misuli
+life.body_health,dandruff,,mba
+life.body_health,dehydration,,upungufu wa maji mwilini
+life.body_health,dermatitis,,uvimbe wa ngozi
+life.body_health,diagnosis,,utambuzi wa ugonjwa
+life.body_health,dimple,,kibonyeo cha shavu
+life.body_health,eardrum,,kiwambo cha sikio
+life.body_health,earlobe,,ndewe
+life.body_health,eczema,,ekzima
+life.body_health,esophagus,,umio
+life.body_health,eyesight,,uoni
+life.body_health,healthy diet,,lishe bora
+life.body_health,hiccup,,kwikwi
+life.body_health,inflammation,,
+life.body_health,kneecap,,pia ya goti
+life.body_health,knuckle,,kiungo cha kidole
+life.body_health,ligament,,kano ya kiungo
+life.body_health,lymph,,limfu
+life.body_health,malnutrition,,utapiamlo
+life.body_health,mental health,,afya ya akili
+life.body_health,metabolism,,umetaboli
+life.body_health,nostril,,tundu la pua
+life.body_health,osteoporosis,,udhaifu wa mifupa
+life.body_health,pancreas,,kongosho
+life.body_health,pant,,kuhema
+life.body_health,physiotherapy,,tiba ya mazoezi
+life.body_health,rehabilitation,,urekebishaji
+life.body_health,scalp,,ngozi ya kichwa
+life.body_health,scar,,kovu
+life.body_health,snore,,kukoroma
+life.body_health,spit,,kutema mate
+life.body_health,sugar level,,kiwango cha sukari
+life.body_health,thyroid,,tezi dundumio
+life.body_health,tonsil,,findo
+life.body_health,wink,,kukonyeza
+life.body_health,womb,,mfuko wa uzazi
+life.clothing,activewear,,
+life.clothing,beanie,,kofia ya sufu
+life.clothing,beret,,bereti
+life.clothing,coveralls,,
+life.clothing,denim,,kitambaa cha jinsi
+life.clothing,earmuffs,,vifuniko vya masikio
+life.clothing,flipflops,,
+life.clothing,jersey,,jezi
+life.clothing,kilt,,sketi ya Kiskoti
+life.clothing,lace,,lesi
+life.clothing,leggings,,suruali ya kubana
+life.clothing,loafers,,viatu visivyo na kamba
+life.clothing,locket,,kidani cha picha
+life.clothing,neckerchief,,kitambaa cha shingo
+life.clothing,nightgown,,vazi la kulalia
+life.clothing,peacoat,,koti fupi la sufu
+life.clothing,school uniform,,sare ya shule
+life.clothing,shoelace,,kamba ya kiatu
+life.clothing,suspenders,,mikanda ya kushikilia suruali
+life.clothing,thermal top,,shati la joto
+life.clothing,tights,,soksi ndefu za kubana
+life.clothing,track pants,,suruali ya mazoezi
+life.clothing,utility jacket,,jaketi la kazi
+life.cooking_methods,blend,,kuchanganya
+life.cooking_methods,brew,,kuchemsha chai
+life.cooking_methods,deep fry,,kukaanga kwenye mafuta mengi
+life.cooking_methods,defrost,,kuyeyusha barafu
+life.cooking_methods,fill,,kujaza
+life.cooking_methods,grate,,kukuna
+life.cooking_methods,grind,,kusaga
+life.cooking_methods,pressure cook,,kupika kwa mvuke wa shinikizo
+life.cooking_methods,roll dough,,kusukuma unga
+life.cooking_methods,saute,,kukaanga haraka
+life.cooking_methods,simmer,,kuchemsha taratibu
+life.cooking_methods,soak,,kuloweka
+life.cooking_methods,spread,,kupaka
+life.cooking_methods,strain,,kuchuja
+life.daily_routine,allocate,,kutenga
+life.daily_routine,burnout,,uchovu mkubwa wa kazi
+life.daily_routine,dawdle,,kusuasua
+life.daily_routine,multitask,,kufanya kazi nyingi kwa pamoja
+life.daily_routine,procrastinate,,kuahirisha mambo
+life.daily_routine,reset,,kuweka upya
+life.daily_routine,sanitize,,kutakasa
+life.daily_routine,unplug,,kujitenga na vifaa
+life.dairy_bakery,bread basket,,kikapu cha mkate
+life.dairy_bakery,bread roll,,mkate mdogo
+life.dairy_bakery,brown bread,,
+life.dairy_bakery,cheese slice,,kipande cha jibini
+life.dairy_bakery,condensed milk,,maziwa mazito
+life.dairy_bakery,cottage cheese,,jibini laini
+life.dairy_bakery,cupcake,,keki ndogo
+life.dairy_bakery,curd,,maziwa mgando
+life.dairy_bakery,fresh cream,,krimu mbichi
+life.dairy_bakery,pastry,,vitafunwa vya kuoka
+life.dairy_bakery,pita bread,,mkate wa Kiarabu
+life.dairy_bakery,powdered milk,,maziwa ya unga
+life.dairy_bakery,sour cream,,krimu chachu
+life.dairy_bakery,sourdough,,unga uliochachuka
+life.drinks,buttermilk,,maziwa ya mtindi
+life.drinks,cardamom tea,,chai ya iliki
+life.drinks,cold water,,maji baridi
+life.drinks,drinking water,,maji ya kunywa
+life.drinks,energy drink,,kinywaji cha kuongeza nguvu
+life.drinks,fruit juice,,juisi ya matunda
+life.drinks,ginger tea,,chai ya tangawizi
+life.drinks,herbal tea,,chai ya mitishamba
+life.drinks,iced tea,,chai ya barafu
+life.drinks,instant coffee,,kahawa ya papo hapo
+life.drinks,lemon water,,maji ya limau
+life.drinks,milk tea,,chai ya maziwa
+life.drinks,rose water drink,,kinywaji cha maji ya waridi
+life.drinks,sugarcane juice,,juisi ya miwa
+life.drinks,tea bag,,kifuko cha chai
+life.drinks,warm water,,maji ya uvuguvugu
+life.family_traits,filial,,mwema kwa wazazi
+life.feelings,ambition,,shauku ya mafanikio
+life.feelings,awe,,kicho
+life.feelings,boredom,,uchoshi
+life.feelings,chuckle,,
+life.feelings,curiosity,,
+life.feelings,despair,,kukata tamaa
+life.feelings,dislike,,kutopenda
+life.feelings,envy,,husuda
+life.feelings,frown,,kukunja uso
+life.feelings,giggle,,kuchekacheka
+life.feelings,gloom,,
+life.feelings,grin,,tabasamu pana
+life.feelings,guilt,,
+life.feelings,jealousy,,
+life.feelings,mercy,,rehema
+life.feelings,moan,,kugumia
+life.feelings,mood,,hali ya moyo
+life.feelings,nostalgia,,hamu ya zamani
+life.feelings,patience,,subira
+life.feelings,relief,,ahueni
+life.feelings,remorse,,majuto
+life.feelings,scowl,,mkunjo wa uso
+life.feelings,shame,,
+life.feelings,temper,,hasira ya haraka
+life.feelings,thrill,,
+life.feelings,wince,,kushtuka kwa maumivu
+life.food_drink,canned,,ya kopo
+life.food_drink,gravy,,mchuzi wa nyama
+life.food_drink,honeycomb,,sega la asali
+life.food_drink,marinate,,kukoleza viungo
+life.food_drink,oatmeal,,uji wa oti
+life.food_drink,pepper,,pilipili
+life.food_drink,preserve,,kuhifadhi
+life.food_drink,spaghetti,,
+life.greetings_manners,acknowledge,,kukiri
+life.greetings_manners,commend,,kusifu
+life.greetings_manners,dignity,,hadhi
+life.greetings_manners,diplomacy,,diplomasia
+life.greetings_manners,discreet,,
+life.greetings_manners,esteem,,
+life.greetings_manners,farewell,,kwaheri
+life.greetings_manners,fine,,
+life.greetings_manners,formal,,rasmi
+life.greetings_manners,formality,,urasmi
+life.greetings_manners,gesture,,ishara ya mwili
+life.greetings_manners,introduction,,
+life.greetings_manners,manners,,adabu
+life.greetings_manners,mister,,
+life.greetings_manners,okay,,
+life.greetings_manners,politeness,,staha
+life.greetings_manners,praise,,
+life.hobbies,baking,,uokaji
+life.hobbies,ballet,,baleti
+life.hobbies,bike riding,,
+life.hobbies,blogging,,uandishi wa blogu
+life.hobbies,clown,,mchekeshaji
+life.hobbies,coin collecting,,kukusanya sarafu
+life.hobbies,easel,,kiegemeo cha ubao wa kuchorea
+life.hobbies,kayaking,,kupiga kasia kwenye mtumbwi
+life.hobbies,parade,,gwaride
+life.hobbies,rehearsal,,mazoezi ya awali
+life.hobbies,scoreboard,,ubao wa matokeo

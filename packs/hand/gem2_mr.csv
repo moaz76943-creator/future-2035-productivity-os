@@ -1,0 +1,489 @@
+branch,en,ar,mr
+common.ideas,contrast,,विरोधाभास
+common.ideas,frontier,,सरहद्द
+common.ideas,mess,,पसारा
+common.ideas,mold,,बुरशी
+common.objects,gadget,,छोटे उपकरण
+common.qualities,bare,,
+common.qualities,chilly,,थंडसर
+common.qualities,dusty,,धूळकट
+common.qualities,fluffy,,मऊसूत
+common.qualities,gritty,,खरखरीत
+common.qualities,misty,,धुकेयुक्त
+common.verbs,allow,,परवानगी देणे
+common.verbs,borrow,,उसणे घेणे
+common.verbs,continue,,सुरू ठेवणे
+common.verbs,decrease,,कमी होणे
+common.verbs,fold,,घडी घालणे
+common.verbs,forgive,,माफ करणे
+common.verbs,lend,,उसणे देणे
+home.appliances,air fryer,,एअर फ्रायर
+home.appliances,ceiling fan,,छताचा पंखा
+home.appliances,coffee maker,,कॉफी बनवण्याचे यंत्र
+home.appliances,electric oven,,विद्युत ओव्हन
+home.appliances,exhaust fan,,एक्झॉस्ट पंखा
+home.appliances,extension board,,एक्स्टेंशन बोर्ड
+home.appliances,gas stove,,गॅस शेगडी
+home.appliances,induction cooker,,इंडक्शन शेगडी
+home.appliances,juicer,,रस काढण्याचे यंत्र
+home.appliances,mixer grinder,,मिक्सर ग्राइंडर
+home.appliances,rice cooker,,भात शिजवण्याचे यंत्र
+home.appliances,sewing machine,,शिवणयंत्र
+home.appliances,voltage stabilizer,,व्होल्टेज नियंत्रक
+home.appliances,water dispenser,,पाणी वितरक यंत्र
+home.appliances,water purifier,,जलशुद्धीकरण यंत्र
+home.bathroom,bath mug,,अंघोळीचा मग
+home.bathroom,bath soap,,अंघोळीचा साबण
+home.bathroom,bathrobe,,अंघोळीचा झगा
+home.bathroom,bathroom shelf,,स्नानगृहाची फळी
+home.bathroom,bathroom slippers,,स्नानगृहाची चप्पल
+home.bathroom,dental floss,,दात स्वच्छ करायचा धागा
+home.bathroom,hand towel,,हात पुसण्याचा टॉवेल
+home.bathroom,liquid soap,,द्रव साबण
+home.bathroom,loofah,,अंघोळीची जाळी
+home.bathroom,scrub brush,,घासण्याचा ब्रश
+home.bathroom,shower head,,शॉवर हेड
+home.bathroom,toilet brush,,शौचालय स्वच्छ करायचा ब्रश
+home.bathroom,toilet paper,,टॉयलेट पेपर
+home.bathroom,toilet seat,,शौचालयाचे आसन
+home.bedding_laundry,bed linen,,पलंगाची वस्त्रे
+home.bedding_laundry,clean sheets,,स्वच्छ चादरी
+home.bedding_laundry,comforter,,जाड रजाई
+home.bedding_laundry,dirty clothes,,मळलेले कपडे
+home.bedding_laundry,fitted sheet,,घट्ट बसणारी चादर
+home.bedding_laundry,fold clothes,,कपड्यांची घडी घालणे
+home.bedding_laundry,hand wash clothes,,हाताने कपडे धुणे
+home.bedding_laundry,hang clothes,,कपडे वाळत घालणे
+home.bedding_laundry,iron the clothes,,कपड्यांना इस्त्री करणे
+home.bedding_laundry,laundry bag,,कपड्यांची पिशवी
+home.bedding_laundry,mosquito net,,मच्छरदाणी
+home.bedding_laundry,neck pillow,,मानेची उशी
+home.bedding_laundry,squeeze clothes,,कपडे पिळणे
+home.bedding_laundry,washing powder,,कपडे धुण्याची पावडर
+home.bedroom,bed frame,,पलंगाची चौकट
+home.bedroom,bedroom door,,शयनकक्षाचे दार
+home.bedroom,bedroom slippers,,शयनकक्षाची चप्पल
+home.bedroom,bedside lamp,,पलंगाजवळचा दिवा
+home.bedroom,double bed,,दुहेरी पलंग
+home.bedroom,mattress cover,,गादीचे आवरण
+home.bedroom,night dress,,रात्रीचा पोशाख
+home.bedroom,sleep mask,,झोपतानाची डोळ्यांची पट्टी
+home.bedroom,sleeping bag,,स्लीपिंग बॅग
+home.bedroom,wall mirror,,भिंतीवरील आरसा
+home.colors,alabaster,,संगमरवरी पांढरा
+home.colors,mauve,,
+home.cooking_tools,baking mold,,बेकिंगचा साचा
+home.cooking_tools,bottle opener,,बाटलीचे झाकण उघडण्याचे साधन
+home.cooking_tools,griddle,,
+home.cooking_tools,knife sharpener,,सुरीला धार लावण्याचे साधन
+home.cooking_tools,masher,,मॅशर
+home.cooking_tools,mixing bowl,,मिसळण्याचा वाडगा
+home.cooking_tools,non-stick pan,,नॉन-स्टिक कढई
+home.cooking_tools,pizza cutter,,पिझ्झा कापायचे साधन
+home.cooking_tools,serving spoon,,वाढायचा चमचा
+home.cooking_tools,steamer,,वाफेवर शिजवायचे भांडे
+home.cooking_tools,tea strainer,,चहाची गाळणी
+home.decor_light,decorative plate,,सजावटीची थाळी
+home.decor_light,fairy lights,,रोषणाईची माळ
+home.decor_light,floor lamp,,उभा दिवा
+home.decor_light,flower arrangement,,पुष्परचना
+home.decor_light,mirror frame,,आरशाची चौकट
+home.decor_light,oil lamp,,तेलाचा दिवा
+home.decor_light,paper lantern,,कागदी कंदील
+home.decor_light,photo album,,छायाचित्र संग्रह
+home.decor_light,tea light,,छोटी मेणबत्ती
+home.decor_light,wall art,,भिंतीवरील चित्रकला
+home.doors_windows,back door,,मागचे दार
+home.doors_windows,bell button,,घंटेचे बटण
+home.doors_windows,door lock,,दाराचे कुलूप
+home.doors_windows,doorstep,,उंबरा
+home.doors_windows,exit door,,बाहेर जाण्याचे दार
+home.doors_windows,front door,,पुढचे दार
+home.doors_windows,mosquito screen,,डासरोधक जाळी
+home.doors_windows,skylight,,छतावरील झरोका
+home.doors_windows,sliding door,,सरकते दार
+home.doors_windows,window frame,,
+home.doors_windows,window glass,,खिडकीची काच
+home.doors_windows,window grill,,खिडकीची जाळी
+home.electronics,charging cable,,चार्जिंग केबल
+home.electronics,fitness tracker,,तंदुरुस्ती मोजणारे घड्याळ
+home.electronics,game controller,,गेम कंट्रोलर
+home.electronics,laptop bag,,लॅपटॉपची पिशवी
+home.electronics,memory card,,मेमरी कार्ड
+home.electronics,phone case,,फोनचे आवरण
+home.electronics,screen protector,,स्क्रीन संरक्षक काच
+home.electronics,sim card,,सिम कार्ड
+home.electronics,smart speaker,,स्मार्ट स्पीकर
+home.electronics,smart tv,,स्मार्ट टीव्ही
+home.electronics,solar panel,,सौर पॅनेल
+home.electronics,video game,,व्हिडिओ गेम
+home.electronics,voice assistant,,ध्वनी सहाय्यक
+home.electronics,wireless mouse,,वायरलेस माऊस
+home.furniture,bean bag,,बीन बॅग
+home.furniture,computer chair,,संगणकाची खुर्ची
+home.furniture,dining chair,,जेवणाची खुर्ची
+home.furniture,floor cushion,,जमिनीवरची गादी
+home.furniture,highchair,,बाळाची उंच खुर्ची
+home.furniture,rocking chair,,झुलती खुर्ची
+home.furniture,sofa set,,सोफा संच
+home.furniture,study table,,
+home.furniture,swing chair,,झोक्याची खुर्ची
+home.furniture,tv stand,,टीव्हीचे टेबल
+home.furniture,wall unit,,भिंतीवरील कपाट
+home.garden_clean,bird feeder,,पक्ष्यांचे खाद्यपात्र
+home.garden_clean,broom,,
+home.garden_clean,dust,,धूळ
+home.garden_clean,floor cleaner,,फरशी स्वच्छ करण्याचे द्रव
+home.garden_clean,flower bed,,फुलांचा ताटवा
+home.garden_clean,garbage bag,,कचऱ्याची पिशवी
+home.garden_clean,gardening gloves,,बागकामाचे हातमोजे
+home.garden_clean,hose,,पाण्याची नळी
+home.garden_clean,mop bucket,,फरशी पुसण्याची बादली
+home.garden_clean,spray bottle,,फवारणीची बाटली
+home.garden_clean,sweeping,,झाडलोट
+home.garden_clean,window cleaner,,काच स्वच्छ करण्याचे द्रव
+home.house_rooms,cork,,बूच
+home.house_rooms,diary,,दैनंदिनी
+home.house_rooms,dressing room,,
+home.house_rooms,first floor,,पहिला मजला
+home.house_rooms,ground floor,,तळमजला
+home.house_rooms,gutter,,पन्हाळ
+home.house_rooms,home office,,घरगुती कार्यालय
+home.house_rooms,hut,,
+home.house_rooms,lift,,लिफ्ट
+home.house_rooms,master bedroom,,मुख्य शयनकक्ष
+home.house_rooms,rack,,धातूची मांडणी
+home.house_rooms,rooftop,,घराचे छत
+home.house_rooms,sitting room,,दिवाणखाना
+home.house_rooms,stairwell,,जिन्याची जागा
+home.house_rooms,top floor,,सर्वात वरचा मजला
+home.house_rooms,vault,,
+home.kitchen,casserole dish,,कॅसरोल भांडे
+home.kitchen,citrus juicer,,लिंबू पिळण्याचे यंत्र
+home.kitchen,coffee grinder,,कॉफी दळण्याचे यंत्र
+home.kitchen,compost bin,,खत तयार करण्याची कुंडी
+home.kitchen,dish rack,,भांड्यांची मांडणी
+home.kitchen,dish soap,,भांडी घासण्याचे द्रव
+home.kitchen,dish towel,,भांडी पुसण्याचे फडके
+home.kitchen,dishwasher,,
+home.kitchen,double boiler,,दुहेरी वाफपात्र
+home.kitchen,espresso machine,,एस्प्रेसो यंत्र
+home.kitchen,food processor,,
+home.kitchen,garlic press,,लसूण ठेचण्याचे साधन
+home.kitchen,ice cube tray,,बर्फाच्या वड्यांचा साचा
+home.kitchen,kitchen counter,,स्वयंपाकघराचा ओटा
+home.kitchen,kitchen scale,,स्वयंपाकघरातील तराजू
+home.kitchen,kitchen shears,,स्वयंपाकघरातील कात्री
+home.kitchen,kitchen timer,,स्वयंपाकाचे घड्याळ
+home.kitchen,lunch box,,जेवणाचा डबा
+home.kitchen,mandoline,,भाजी कापायची किसणी
+home.kitchen,measuring spoon,,मापाचा चमचा
+home.kitchen,muffin tin,,मफिनचा साचा
+home.kitchen,mug,,
+home.kitchen,parchment paper,,बटर पेपर
+home.kitchen,pastry brush,,पेस्ट्री ब्रश
+home.kitchen,pie dish,,पाय भाजण्याचे भांडे
+home.kitchen,range hood,,स्वयंपाकघराची चिमणी
+home.kitchen,roasting pan,,भाजणीचा ट्रे
+home.kitchen,salt and pepper,,मीठ आणि मिरी
+home.kitchen,serving dish,,वाढण्याचे भांडे
+home.kitchen,sink,,
+home.kitchen,slotted spoon,,
+home.kitchen,soup bowl,,सूपचा वाडगा
+home.kitchen,spice box,,मसाल्याचा डबा
+home.kitchen,spice rack,,मसाल्यांची मांडणी
+home.kitchen,springform pan,,केकचा सुटा साचा
+home.kitchen,stand mixer,,पीठ मळण्याचे यंत्र
+home.kitchen,storage container,,साठवणुकीचा डबा
+home.kitchen,waffle iron,,वॅफल बनवण्याचे यंत्र
+home.kitchen,water bottle,,पाण्याची बाटली
+home.kitchen,wooden spoon,,लाकडी चमचा
+home.living,air freshener,,खोली सुगंधी करणारे द्रव
+home.living,coaster,,कपाखालील तबकडी
+home.living,family photo,,कौटुंबिक छायाचित्र
+home.living,floor mat,,
+home.living,indoor plant,,घरातील रोप
+home.living,magazine rack,,मासिकांची मांडणी
+home.living,newspaper rack,,वर्तमानपत्रांची मांडणी
+home.living,ottoman,,गादीचे स्टूल
+home.living,power outlet,,विजेचा सॉकेट
+home.living,recliner,,
+home.living,sitting area,,बसण्याची जागा
+home.living,slipcover,,फर्निचरचे आवरण
+home.living,sofa cover,,सोफ्याचे आवरण
+home.living,throw blanket,,सोफ्यावरील पांघरूण
+home.living,throw pillow,,सजावटीची उशी
+home.living,upholstery,,गादीकाम
+home.living,wall paint,,भिंतीचा रंग
+home.tools_repair,adhesive tape,,चिकटपट्टी
+home.tools_repair,beam,,तुळई
+home.tools_repair,bellows,,भाता
+home.tools_repair,blade,,पाते
+home.tools_repair,crowbar,,पहार
+home.tools_repair,electrical tape,,विजेची चिकटपट्टी
+home.tools_repair,filter,,
+home.tools_repair,gauge,,मापक
+home.tools_repair,hand drill,,गिरमिट
+home.tools_repair,keychain,,किल्ल्यांची साखळी
+home.tools_repair,knob,,गोल मूठ
+home.tools_repair,lever,,तरफ
+home.tools_repair,loom,,माग
+home.tools_repair,mallet,,लाकडी हातोडा
+home.tools_repair,metal file,,कानस
+home.tools_repair,mortar,,
+home.tools_repair,paint can,,रंगाचा डबा
+home.tools_repair,pestle,,मुसळ
+home.tools_repair,pipe wrench,,पाईप पाना
+home.tools_repair,plank,,लाकडी फळी
+home.tools_repair,plaster,,गिलावा
+home.tools_repair,putty knife,,पुट्टीचा पत्रा
+home.tools_repair,reel,,
+home.tools_repair,repair shop,,दुरुस्तीचे दुकान
+home.tools_repair,rod,,सळई
+home.tools_repair,safety goggles,,सुरक्षा चष्मा
+home.tools_repair,spade,,
+home.tools_repair,spindle,,टकळी
+home.tools_repair,spoke,,चाकाची आरी
+home.tools_repair,stake,,खुंटा
+home.tools_repair,tank,,टाकी
+home.tools_repair,thimble,,अंगुस्तान
+home.tools_repair,tong,,
+home.tools_repair,trowel,,थापी
+home.tools_repair,valve,,
+home.tools_repair,wall plug,,भिंतीची प्लास्टिक खुंटी
+home.tools_repair,wedge,,पाचर
+home.tools_repair,winch,,ओढयंत्र
+home.tools_repair,yoke,,जू
+life.appearance,bangs,,कपाळावरील केस
+life.appearance,black eyes,,काळे डोळे
+life.appearance,blond hair,,सोनेरी केस
+life.appearance,dark skin,,सावळा रंग
+life.appearance,dimples,,गालावरच्या खळ्या
+life.appearance,fair skin,,गोरा रंग
+life.appearance,gray hair,,पिकलेले केस
+life.appearance,middle-aged,,मध्यमवयीन
+life.appearance,straight hair,,सरळ केस
+life.body_health,artery,,धमनी
+life.body_health,belch,,ढेकर देणे
+life.body_health,blush,,लाजून लाल होणे
+life.body_health,body temperature,,शरीराचे तापमान
+life.body_health,bruise,,मुका मार
+life.body_health,callus,,घट्टा
+life.body_health,cavity,,पोकळी
+life.body_health,clinic,,दवाखाना
+life.body_health,concussion,,मेंदूला बसलेला धक्का
+life.body_health,dandruff,,कोंडा
+life.body_health,dermatitis,,त्वचादाह
+life.body_health,diagnosis,,रोगनिदान
+life.body_health,dimple,,गालावरची खळी
+life.body_health,dose,,मात्रा
+life.body_health,eardrum,,कानाचा पडदा
+life.body_health,earlobe,,कानाची पाळी
+life.body_health,healthy diet,,सकस आहार
+life.body_health,heart attack,,हृदयविकाराचा झटका
+life.body_health,immune system,,
+life.body_health,itch,,खाज
+life.body_health,knuckle,,बोटाचा सांधा
+life.body_health,limb,,
+life.body_health,limp,,लंगडणे
+life.body_health,lymph,,लसिका
+life.body_health,malnutrition,,कुपोषण
+life.body_health,mental health,,मानसिक आरोग्य
+life.body_health,pant,,धापा टाकणे
+life.body_health,pimple,,मुरूम
+life.body_health,scalp,,डोक्याची त्वचा
+life.body_health,spinal cord,,मज्जारज्जू
+life.body_health,spit,,थुंकणे
+life.body_health,stutter,,तोतरे बोलणे
+life.body_health,sugar level,,रक्तातील साखरेची पातळी
+life.body_health,urine,,लघवी
+life.body_health,wink,,डोळा मारणे
+life.body_health,womb,,गर्भाशय
+life.clothing,activewear,,व्यायामाचे कपडे
+life.clothing,coveralls,,कामाचा संपूर्ण पोशाख
+life.clothing,dungarees,,डंगरी
+life.clothing,neckerchief,,गळ्यातील रुमाल
+life.clothing,peacoat,,छोटा लोकरी कोट
+life.clothing,school uniform,,शाळेचा गणवेश
+life.clothing,shoelace,,बुटाची लेस
+life.clothing,smock,,सैल झगा
+life.clothing,thermal top,,उबदार आतील सदरा
+life.clothing,thobe,,अरबी झगा
+life.clothing,track pants,,
+life.clothing,utility jacket,,अनेक खिशांचे जॅकेट
+life.clothing,velvet,,मखमल
+life.cooking_methods,blend,,एकजीव करणे
+life.cooking_methods,deep fry,,भरपूर तेलात तळणे
+life.cooking_methods,pressure cook,,कुकरमध्ये शिजवणे
+life.cooking_methods,roll dough,,पीठ लाटणे
+life.cooking_methods,saute,,परतून घेणे
+life.cooking_methods,simmer,,मंद आचेवर उकळणे
+life.daily_routine,allocate,,वाटप करणे
+life.daily_routine,burnout,,कामाचा अतिथकवा
+life.daily_routine,dawdle,,रेंगाळणे
+life.daily_routine,multitask,,एकाच वेळी अनेक कामे करणे
+life.daily_routine,procrastinate,,टाळाटाळ करणे
+life.daily_routine,reset,,पूर्ववत करणे
+life.daily_routine,sanitize,,निर्जंतुकीकरण करणे
+life.daily_routine,unplug,,उपकरणांपासून दूर राहणे
+life.dairy_bakery,bread basket,,पावाची टोपली
+life.dairy_bakery,bread roll,,लहान पाव
+life.dairy_bakery,brown bread,,
+life.dairy_bakery,cheddar,,चेडर चीज
+life.dairy_bakery,cheese slice,,चीजचा काप
+life.dairy_bakery,condensed milk,,घट्ट गोड दूध
+life.dairy_bakery,cottage cheese,,
+life.dairy_bakery,fresh cream,,ताजी मलई
+life.dairy_bakery,pita bread,,पिटा ब्रेड
+life.dairy_bakery,powdered milk,,दुधाची भुकटी
+life.dairy_bakery,sour cream,,आंबट मलई
+life.dairy_bakery,sourdough,,आंबवलेले पीठ
+life.drinks,cardamom tea,,वेलचीचा चहा
+life.drinks,cold water,,थंड पाणी
+life.drinks,drinking water,,पिण्याचे पाणी
+life.drinks,energy drink,,ऊर्जा पेय
+life.drinks,fruit juice,,फळांचा रस
+life.drinks,ginger tea,,आल्याचा चहा
+life.drinks,herbal tea,,वनौषधी चहा
+life.drinks,iced tea,,थंड चहा
+life.drinks,instant coffee,,झटपट कॉफी
+life.drinks,lemon water,,लिंबूपाणी
+life.drinks,milk tea,,दुधाचा चहा
+life.drinks,rose water drink,,गुलाब सरबत
+life.drinks,sugarcane juice,,उसाचा रस
+life.drinks,tea bag,,चहाची पुडी
+life.drinks,warm water,,कोमट पाणी
+life.family_traits,filial,,मातृपितृभक्त
+life.feelings,anxiety,,चिंता
+life.feelings,bliss,,परमानंद
+life.feelings,chuckle,,हलके हसणे
+life.feelings,delight,,हर्ष
+life.feelings,despair,,निराशा
+life.feelings,disgust,,किळस
+life.feelings,dread,,धास्ती
+life.feelings,empathy,,समानुभूती
+life.feelings,fury,,तीव्र क्रोध
+life.feelings,gloom,,उदासीनता
+life.feelings,grief,,तीव्र दुःख
+life.feelings,grin,,मोठे स्मितहास्य
+life.feelings,groan,,कण्हणे
+life.feelings,jealousy,,मत्सर
+life.feelings,joy,,
+life.feelings,longing,,ओढ
+life.feelings,moan,,विव्हळणे
+life.feelings,mood,,मनःस्थिती
+life.feelings,panic,,घबराट
+life.feelings,pity,,
+life.feelings,rage,,संताप
+life.feelings,remorse,,पश्चात्ताप
+life.feelings,scowl,,कपाळावरची आठी
+life.feelings,sob,,हुंदके देणे
+life.feelings,sorrow,,शोक
+life.feelings,sulk,,रुसून बसणे
+life.feelings,suspicion,,संशय
+life.feelings,sympathy,,सहानुभूती
+life.feelings,temper,,तापटपणा
+life.feelings,thrill,,थरार
+life.feelings,wince,,वेदनेने कळवळणे
+life.feelings,zeal,,उत्साह
+life.food_drink,honeycomb,,
+life.food_drink,hotdog,,हॉटडॉग
+life.food_drink,preserve,,टिकवून ठेवणे
+life.greetings_manners,acknowledge,,मान्य करणे
+life.greetings_manners,appreciate,,कौतुक करणे
+life.greetings_manners,commend,,प्रशंसा करणे
+life.greetings_manners,discreet,,संयमी
+life.greetings_manners,excuse,,सबब
+life.greetings_manners,fine,,बरे
+life.greetings_manners,formality,,औपचारिकता
+life.greetings_manners,greet,,अभिवादन करणे
+life.greetings_manners,honor,,सन्मान
+life.greetings_manners,mister,,श्रीमान
+life.greetings_manners,okay,,ठीक आहे
+life.hobbies,bike riding,,
+life.hobbies,blogging,,ब्लॉग लेखन
+life.hobbies,coin collecting,,नाणी गोळा करणे
+life.hobbies,horse riding,,घोडेस्वारी
+life.hobbies,kayaking,,कयाक नौकानयन
+life.hobbies,meditation,,ध्यानधारणा
+life.hobbies,rock climbing,,प्रस्तरारोहण
+life.hobbies,sketching,,रेखाचित्र काढणे
+life.hobbies,solving puzzles,,कोडी सोडवणे
+life.hobbies,stamp collecting,,तिकिटे गोळा करणे
+life.hobbies,watching movies,,चित्रपट पाहणे
+life.kids_play,coloring pencils,,रंगीत पेन्सिली
+life.kids_play,fishbowl,,माशांचे काचेचे पात्र
+life.kids_play,hopscotch,,ठिकरीचा खेळ
+life.kids_play,paper boat,,कागदी होडी
+life.kids_play,paper plane,,कागदी विमान
+life.kids_play,play clay,,खेळण्याची माती
+life.kids_play,rocking horse,,झुलता घोडा
+life.kids_play,sandcastle,,वाळूचा किल्ला
+life.kids_play,see-saw,,सी-सॉ
+life.kids_play,spinning top,,
+life.kids_play,tag game,,पकडापकडी
+life.kids_play,teddy bear,,टेडी बेअर
+life.kids_play,toy box,,खेळण्यांची पेटी
+life.kids_play,toy train,,खेळण्याची आगगाडी
+life.meat_fish,broiler,,ब्रॉयलर कोंबडी
+life.meat_fish,camel meat,,उंटाचे मांस
+life.meat_fish,chicken leg,,कोंबडीचा पाय
+life.meat_fish,chicken wing,,कोंबडीचा पंख
+life.meat_fish,dried fish,,सुका मासा
+life.meat_fish,duck meat,,बदकाचे मांस
+life.meat_fish,fish market,,मासळी बाजार
+life.meat_fish,fried fish,,तळलेला मासा
+life.meat_fish,grilled fish,,भाजलेला मासा
+life.meat_fish,meat shop,,मांसाचे दुकान
+life.meat_fish,rabbit meat,,सशाचे मांस
+life.medical,allergy medicine,,ॲलर्जीचे औषध
+life.medical,clot,,रक्ताची गुठळी
+life.medical,doctor appointment,,डॉक्टरांची भेट
+life.medical,dosage,,औषधाचे प्रमाण
+life.medical,emergency room,,आपत्कालीन कक्ष
+life.medical,face mask,,मुखपट्टी
+life.medical,herbal medicine,,वनौषधी
+life.medical,operating room,,शस्त्रक्रिया कक्ष
+life.medical,sanitizer,,सॅनिटायझर
+life.medical,sick leave,,आजारपणाची रजा
+life.medical,side effect,,दुष्परिणाम
+life.medical,test result,,तपासणीचा अहवाल
+life.personal_care,aftershave,,दाढीनंतरचे लोशन
+life.personal_care,body lotion,,बॉडी लोशन
+life.personal_care,face mask cream,,चेहऱ्याचा लेप
+life.personal_care,hair clip,,केसांची पिन
+life.personal_care,hair gel,,हेअर जेल
+life.personal_care,lip balm,,ओठांचा बाम
+life.personal_care,nail polish,,नेलपॉलिश
+life.personal_care,shaving cream,,दाढीचे क्रीम
+life.personal_care,shower gel,,अंघोळीचे जेल
+life.personal_care,talcum powder,,टॅल्कम पावडर
+life.personality,adventurous,,
+life.personality,cruelty,,क्रूरता
+life.personality,generosity,,उदारता
+life.personality,humility,,नम्रता
+life.personality,laziness,,आळस
+life.personality,open-minded,,मोकळ्या मनाचा
+life.personality,outgoing,,
+life.personality,selfishness,,स्वार्थीपणा
+life.personality,stubbornness,,हट्टीपणा
+life.produce,bitter gourd,,कारले
+life.produce,bottle gourd,,
+life.produce,corn on the cob,,भाजलेले कणीस
+life.produce,curry leaves,,कढीपत्ता
+life.produce,custard apple,,सीताफळ
+life.produce,dragon fruit,,ड्रॅगन फ्रूट
+life.produce,fenugreek leaves,,मेथीची भाजी
+life.produce,fruit basket,,फळांची टोपली
+life.produce,legume,,कडधान्य
+life.produce,plantain,,कच्चे केळे
+life.produce,pod,,शेंग
+life.produce,raw mango,,कैरी
+life.produce,ridge gourd,,दोडका
+life.produce,shallot,,लहान कांदा
+life.produce,soursop,,लक्ष्मणफळ
+life.produce,spring onion,,कांद्याची पात
+life.produce,star fruit,,करमळ
+life.produce,sweet potato,,रताळे
+life.produce,tuber,,कंदमूळ
+life.produce,zest,,लिंबाच्या सालीचा कीस
