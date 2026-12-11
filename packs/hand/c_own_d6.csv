@@ -1,0 +1,448 @@
+branch,en,ar,hr,bs,sr,bg,el
+life.produce,cassava,كسافا,,manioka,,маниока,μανιόκα
+life.produce,jackfruit,جاك فروت,,džekfrut,џекфрут,джакфрут,τζάκφρουτ
+life.produce,kale,كرنب أجعد,,kelj,,къдраво,
+life.produce,kernel,نواة,,zrno,зрно,ядка,κόκκος
+life.produce,lychee,ليتشي,,liči,,личи,λίτσι
+life.produce,persimmon,كاكا,,kaki,,,
+life.produce,rind,قشرة,,kora,,кора,φλούδα
+life.produce,spring onion,بصل أخضر,,mladi,,пресен,φρέσκο
+life.produce,sweet potato,بطاطا حلوة,,batat,,,
+life.produce,tamarind,تمر هندي,,tamarind,,,
+life.produce,unripe,غير ناضج,,nezreo,незрео,,
+life.relationships,clan,عشيرة,,klan,,,φυλή
+life.relationships,elder brother,أخ أكبر,,brat,,,
+life.relationships,elder sister,أخت كبرى,,sestra,,,
+life.relationships,father-in-law,حما,,tast,,,
+life.relationships,kin,أقارب,,rodbina,,,
+life.relationships,mother-in-law,حماة,,punica,,,
+life.relationships,offspring,ذرية,,potomak,,,
+life.relationships,sister-in-law,أخت الزوج,,šurjakinja,заова,,
+life.relationships,toddler,طفل صغير,,malac,мало,,
+life.relationships,younger brother,أخ أصغر,,mlađi,,,
+life.relationships,younger sister,أخت صغرى,,mlađa,,,
+life.senses,dry,جاف,,suh,,сух,ξηρός
+life.senses,echo,صدى,,jeka,ехо,ехо,ηχώ
+life.senses,heavy,ثقيل,,težak,,тежък,βαρύς
+life.senses,scent,عطر,,miris,,аромат,άρωμα
+life.senses,sharp,حاد,,oštar,,остър,αιχμηρός
+life.senses,sticky,لزج,,ljepljiv,,лепкав,κολλώδης
+life.senses,wet,مبلل,,mokar,,мокър,υγρός
+life.shopping,cart,عربة تسوق,,kolica,колица,количка,καρότσι
+life.shopping,catalog,كتالوج,,katalog,каталог,каталог,κατάλογος
+life.shopping,price tag,بطاقة السعر,,,,,
+life.shopping,retailer,بائع تجزئة,,trgovac,трговац,дребен,λιανέμπορος
+life.spices_grains,aniseed,يانسون,,anis,,,
+life.spices_grains,basil,ريحان,,bosiljak,,,
+life.spices_grains,bay leaf,ورق الغار,,lovor,,,
+life.spices_grains,brown rice,أرز بني,,smeđi,,,
+life.spices_grains,brown sugar,سكر بني,,,,,
+life.spices_grains,caraway,كراوية,,kim,,,
+life.spices_grains,corn flour,دقيق الذرة,,kukuruzno,,,
+life.spices_grains,couscous,كسكس,,kuskus,,,
+life.spices_grains,fenugreek,حلبة,,piskavica,пискавица,сминдух,τριγωνέλλα
+life.spices_grains,flaxseed,بذور الكتان,,laneno,,,
+life.spices_grains,horseradish,فجل حار,,hren,,,
+life.spices_grains,kidney beans,فاصوليا حمراء,,grah,,,
+life.spices_grains,lemongrass,عشبة الليمون,,limunska,,,
+life.spices_grains,millet,دخن,,proso,,,
+life.spices_grains,mustard seeds,بذور الخردل,,gorušica,,,
+life.spices_grains,nutmeg,جوزة الطيب,,muškatni,,,
+life.spices_grains,oregano,أوريغانو,,origano,,,
+life.spices_grains,paprika,بابريكا,,paprika,,червен,πάπρικα
+life.spices_grains,poppy seeds,بذور الخشخاش,,mak,мак,,
+life.spices_grains,rock salt,ملح صخري,,kamena,,,
+life.spices_grains,rosemary,إكليل الجبل,,ružmarin,,розмарин,δεντρολίβανο
+life.spices_grains,sage,مريمية,,kadulja,,,
+life.spices_grains,sea salt,ملح البحر,,morska,,,
+life.spices_grains,sorghum,ذرة رفيعة,,sirak,,сорго,σόργο
+life.spices_grains,star anise,يانسون نجمي,,zvjezdasti,,,αστεροειδής
+life.spices_grains,sumac,سماق,,sumak,,сумак,σουμάκ
+life.spices_grains,wheat flour,دقيق القمح,,pšenično,,,
+life.spices_grains,white pepper,فلفل أبيض,,bijeli,,,
+life.sweets_snacks,brownie,براوني,,brauni,,брауни,μπράουνι
+life.sweets_snacks,chewing gum,علكة,,žvakaća,,дъвка,τσίχλα
+life.sweets_snacks,cotton candy,غزل البنات,,šećerna,,захарен,μαλλί
+life.sweets_snacks,french fries,بطاطس مقلية,,pomfrit,,пържени,πατάτες
+life.sweets_snacks,lollipop,مصاصة,,lizalica,,близалка,γλειφιτζούρι
+study.adjectives,able,قادر,,sposoban,способан,способен,ικανός
+study.adjectives,absent,غائب,,odsutan,одсутан,отсъстващ,απών
+study.adjectives,abundant,وفير,,obilan,обилан,обилен,άφθονος
+study.adjectives,aggressive,عدواني,,agresivan,агресиван,агресивен,επιθετικός
+study.adjectives,ancient,قديم جدا,,drevan,древан,древен,αρχαίος
+study.adjectives,awkward,محرج,,nespretan,неспретан,неловък,αμήχανος
+study.adjectives,barren,قاحل,,neplodan,неплодан,безплоден,άγονος
+study.adjectives,blank,فارغ,,prazan,,празен,κενός
+study.adjectives,bold,جريء,,hrabar,храбар,смел,τολμηρός
+study.adjectives,brief,موجز,,kratak,,кратък,σύντομος
+study.adjectives,brittle,هش,,krt,крт,чуплив,εύθραυστος
+study.adjectives,broad,عريض,,širok,широк,широк,πλατύς
+study.adjectives,cautious,حذر,,oprezan,опрезан,предпазлив,προσεκτικός
+study.adjectives,certain,مؤكد,,,сигуран,,βέβαιος
+study.adjectives,clumsy,أخرق,,,невешт,непохватен,αδέξιος
+study.adjectives,complex,معقد,,složen,сложен,сложен,σύνθετος
+study.adjectives,cozy,مريح ودافئ,,udoban,удобан,уютен,άνετος
+study.adjectives,crooked,أعوج,,kriv,крив,крив,στραβός
+study.adjectives,damp,رطب,,vlažan,,влажен,νοτισμένος
+study.adjectives,decent,لائق,,,,порядъчен,ευπρεπής
+study.adjectives,delicate,رقيق,,nježan,нежан,нежен,λεπτός
+study.adjectives,dense,كثيف,,gust,густ,гъст,πυκνός
+study.adjectives,distant,بعيد,,dalek,далек,,
+study.adjectives,eager,متحمس,,željan,жељан,жаден,πρόθυμος
+study.adjectives,enormous,هائل,,golem,огроман,грамаден,πελώριος
+study.adjectives,equal,متساو,,jednak,једнак,равен,ίσος
+study.adjectives,essential,أساسي,,bitan,битан,съществен,ουσιώδης
+study.adjectives,exact,مضبوط,,tačan,тачан,точен,ακριβής
+study.adjectives,excellent,ممتاز,,odličan,одличан,отличен,εξαιρετικός
+study.adjectives,exciting,مثير,,uzbudljiv,узбудљив,вълнуващ,συναρπαστικός
+study.adjectives,faint,خافت,,blijed,блед,бледен,αμυδρός
+study.adjectives,familiar,مألوف,,,,познат,γνωστός
+study.adjectives,fancy,فاخر,,otmjen,отмен,шик,φανταχτερός
+study.adjectives,fierce,شرس,,žestok,жесток,свиреп,άγριος
+study.adjectives,firm,ثابت,,čvrst,,твърд,σταθερός
+study.adjectives,fragile,هش,,lomljiv,ломљив,крехък,ευπαθής
+study.adjectives,frank,صريح,,,,искрен,ειλικρινής
+study.adjectives,glad,مسرور,,sretan,срећан,радостен,χαρούμενος
+study.adjectives,graceful,رشيق,,graciozan,грациозан,грациозен,χαριτωμένος
+study.adjectives,greedy,جشع,,pohlepan,похлепан,алчен,άπληστος
+study.adjectives,grumpy,نكد,,mrzovoljan,мрзовољан,намусен,γκρινιάρης
+study.adjectives,handy,ماهر,,spretan,,сръчен,επιδέξιος
+study.adjectives,idle,خامل,,besposlen,,безделен,αδρανής
+study.adjectives,immense,شاسع,,nepregledan,несагледив,необятен,απέραντος
+study.adjectives,innocent,بريء,,nevin,невин,невинен,αθώος
+study.adjectives,intense,شديد,,intenzivan,интензиван,интензивен,έντονος
+study.adjectives,joyful,مبتهج,,radostan,,,
+study.adjectives,keen,حاد,,oštar,,запален,ένθερμος
+study.adjectives,loose,فضفاض,,labav,лабав,хлабав,χαλαρός
+study.adjectives,lovely,جميل,,divan,диван,прекрасен,υπέροχος
+study.adjectives,lucky,محظوظ,,,,късметлия,τυχερός
+study.adjectives,mighty,جبار,,moćan,моћан,могъщ,πανίσχυρος
+study.adjectives,mild,معتدل,,blag,благ,мек,ήπιος
+study.adjectives,moist,رطب,,,,,υγρός
+study.adjectives,naughty,شقي,,nestašan,несташан,немирен,άτακτος
+study.adjectives,noble,نبيل,,plemenit,племенит,благороден,ευγενής
+study.adjectives,noisy,صاخب,,bučan,бучан,шумен,θορυβώδης
+study.adjectives,obvious,واضح,,očit,,очевиден,προφανής
+study.adjectives,odd,غريب,,,чудан,,
+study.adjectives,precious,ثمين,,dragocjen,драгоцен,ценен,πολύτιμος
+study.adjectives,rapid,سريع,,brz,,бърз,ταχύς
+study.adjectives,raw,نيء,,sirov,сиров,суров,ωμός
+study.adjectives,rigid,جامد,,krut,крут,корав,άκαμπτος
+study.adjectives,secure,آمن,,,,,
+study.adjectives,silent,صامت,,tih,тих,тих,σιωπηλός
+study.adjectives,silly,سخيف,,glup,глуп,глупав,ανόητος
+study.adjectives,slender,نحيل,,vitak,витак,строен,λιγνός
+study.adjectives,sneaky,ماكر,,podmukao,подмукао,подъл,ύπουλος
+study.adjectives,steady,ثابت,,postojan,,постоянен,
+study.adjectives,steep,حاد الانحدار,,strm,стрм,стръмен,απότομος
+study.adjectives,stiff,متيبس,,,укочен,схванат,δύσκαμπτος
+study.adjectives,strict,صارم,,strog,строг,строг,αυστηρός
+study.adjectives,sturdy,متين,,,,як,στιβαρός
+study.adjectives,sudden,مفاجئ,,iznenadan,изненадан,внезапен,ξαφνικός
+study.adjectives,tender,حنون,,mekan,,,τρυφερός
+study.adjectives,tight,ضيق,,uzak,узак,тесен,σφιχτός
+study.adjectives,tough,صلب,,žilav,жилав,жилав,σκληρός
+study.adjectives,tricky,مخادع,,lukav,лукав,хитър,
+study.adjectives,unique,فريد,,jedinstven,јединствен,уникален,μοναδικός
+study.adjectives,vague,غامض,,nejasan,,неясен,αόριστος
+study.adjectives,valuable,قيم,,vrijedan,вредан,,
+study.adjectives,vast,واسع,,prostran,,обширен,
+study.adjectives,vivid,زاهٍ,,živ,жив,ярък,ζωηρός
+study.adjectives,wicked,شرير,,zao,зао,зъл,κακός
+study.adjectives,witty,بارع الفكاهة,,duhovit,духовит,остроумен,πνευματώδης
+study.adjectives,wooden,خشبي,,drven,дрвен,дървен,ξύλινος
+study.adverbs,anywhere,أي مكان,,bilo,,,
+study.calendar,decade,عقد,,desetljeće,,,
+study.computing,bandwidth,عرض النطاق,,propusnost,пропусност,честотна,εύρος
+study.computing,bug,خلل برمجي,,greška,грешка,грешка,σφάλμα
+study.computing,cache,ذاكرة مؤقتة,,keš,кеш,кеш,κρυφή
+study.computing,firewall,جدار ناري,,vatrozid,ватрозид,защитна,τείχος
+study.computing,hyperlink,رابط تشعبي,,hiperveza,хиперлинк,хипервръзка,υπερσύνδεσμος
+study.computing,inbox,صندوق الوارد,,sandučić,пријем,входящи,εισερχόμενα
+study.computing,malware,برمجية خبيثة,,zlonamjerni,малвер,зловреден,κακόβουλο
+study.computing,webpage,صفحة ويب,,stranica,страница,страница,ιστοσελίδα
+study.computing,widget,أداة مصغرة,,widget,виџет,джаджа,γραφικό
+study.grammar_links,subsequently,لاحقا,,naknadno,,впоследствие,
+study.media_news,comedy,كوميديا,,komedija,комедија,комедия,κωμωδία
+study.media_news,sequel,جزء ثانٍ,,nastavak,наставак,продължение,συνέχεια
+study.questions_pron,everybody,الجميع,,,,,
+study.questions_pron,nowhere,لا مكان,,nigdje,,,
+study.questions_pron,somebody,شخص ما,,,,,
+study.school,chalk,طباشير,,kreda,,,
+study.school,kindergarten,روضة,,vrtić,,,
+study.science_lab,acid,حمض,,kiselina,,киселина,οξύ
+study.science_lab,lens,عدسة,,sočivo,,леща,φακός
+study.subjects,algebra,الجبر,,algebra,алгебра,алгебра,άλγεβρα
+study.subjects,archaeology,علم الآثار,,arheologija,археологија,археология,αρχαιολογία
+study.subjects,botany,علم النبات,,botanika,ботаника,ботаника,βοτανική
+study.subjects,geology,الجيولوجيا,,geologija,геологија,геология,γεωλογία
+study.subjects,geometry,الهندسة,,geometrija,геометрија,геометрия,γεωμετρία
+study.subjects,sociology,علم الاجتماع,,sociologija,социологија,социология,κοινωνιολογία
+study.subjects,zoology,علم الحيوان,,zoologija,зоологија,зоология,ζωολογία
+study.verbs_daily,accelerate,يسرّع,,ubrzati,,ускорявам,επιταχύνω
+study.verbs_daily,adjust,يضبط,,prilagoditi,прилагодити,нагласям,προσαρμόζω
+study.verbs_daily,assemble,يركّب,,sastaviti,саставити,сглобявам,συναρμολογώ
+study.verbs_daily,assume,يفترض,,pretpostaviti,,предполагам,υποθέτω
+study.verbs_daily,bury,يدفن,,zakopati,закопати,погребвам,θάβω
+study.verbs_daily,capture,يأسر,,,,пленявам,αιχμαλωτίζω
+study.verbs_daily,carve,ينحت,,rezbariti,резбарити,дялам,σκαλίζω
+study.verbs_daily,challenge,يتحدى,,izazvati,изазвати,предизвиквам,προκαλώ
+study.verbs_daily,claim,يدعي,,tvrditi,тврдити,твърдя,ισχυρίζομαι
+study.verbs_daily,confuse,يربك,,zbuniti,збунити,обърквам,μπερδεύω
+study.verbs_daily,consume,يستهلك,,potrošiti,потрошити,консумирам,καταναλώνω
+study.verbs_daily,decay,يتعفن,,,трулити,разлагам,
+study.verbs_daily,distribute,يوزّع,,distribuirati,дистрибуирати,разпространявам,διανέμω
+study.verbs_daily,dodge,يتفادى,,izmaknuti,измакнути,избягвам,ξεγλιστρώ
+study.verbs_daily,drift,ينجرف,,lebdjeti,лебдети,дрейфувам,παρασύρομαι
+study.verbs_daily,earn,يكسب,,zaraditi,зарадити,печеля,κερδίζω
+study.verbs_daily,elect,ينتخب,,izabrati,изабрати,избирам,εκλέγω
+study.verbs_daily,engage,يشرك,,angažirati,ангажовати,ангажирам,απασχολώ
+study.verbs_daily,exhaust,يُنهك,,iscrpiti,исцрпети,изтощавам,εξαντλώ
+study.verbs_daily,explode,ينفجر,,eksplodirati,експлодирати,експлодирам,εκρήγνυμαι
+study.verbs_daily,fasten,يشدّ,,,причврстити,закрепям,στερεώνω
+study.verbs_daily,fetch,يجلب,,,,,
+study.verbs_daily,forbid,يحظر,,,,,
+study.verbs_daily,frighten,يخيف,,uplašiti,уплашити,,φοβίζω
+study.verbs_daily,hunt,يصطاد,,loviti,ловити,ловувам,κυνηγώ
+study.verbs_daily,impress,يبهر,,impresionirati,импресионирати,впечатлявам,εντυπωσιάζω
+study.verbs_daily,knit,يحيك,,plesti,плести,плета,πλέκω
+study.verbs_daily,lick,يلعق,,lizati,лизати,лижа,γλείφω
+study.verbs_daily,mend,يرقّع,,,,кърпя,επιδιορθώνω
+study.verbs_daily,mumble,يتمتم,,mrmljati,мрмљати,мънкам,μουρμουρίζω
+study.verbs_daily,nod,يومئ,,klimnuti,климнути,кимвам,γνέφω
+study.verbs_daily,pierce,يثقب,,probosti,пробости,пробивам,διατρυπώ
+study.verbs_daily,pinch,يقرص,,uštipnuti,ушчинути,щипя,
+study.verbs_daily,polish,يلمّع,,ulaštiti,,лъскам,γυαλίζω
+study.verbs_daily,punish,يعاقب,,kazniti,казнити,наказвам,τιμωρώ
+study.verbs_daily,reach,يصل إلى,,dosegnuti,достићи,достигам,φτάνω
+study.verbs_daily,roar,يزأر,,rikati,рикати,рева,βρυχώμαι
+study.verbs_daily,rush,يندفع,,žuriti,журити,бързам,βιάζομαι
+study.verbs_daily,scratch,يخدش,,češati,чешати,дращя,ξύνω
+study.verbs_daily,shiver,يرتجف,,,,,ριγώ
+study.verbs_daily,split,يشق,,cijepati,цепати,цепя,σχίζω
+study.verbs_daily,stare,يحدّق,,buljiti,буљити,зяпам,
+study.verbs_daily,steal,يسرق,,krasti,красти,крада,κλέβω
+study.verbs_daily,tickle,يدغدغ,,škakljati,шкакљати,гъделичкам,γαργαλάω
+study.verbs_daily,trim,يقصّ,,podrezati,подрезати,подрязвам,κλαδεύω
+study.verbs_daily,twist,يلوي,,uvrnuti,уврнути,извивам,στρίβω
+study.verbs_daily,wrap,يلفّ,,umotati,умотати,увивам,τυλίγω
+study.verbs_mind,suppose,يفترض,,pretpostaviti,,допускам,υποθέτω
+study.verbs_motion,hurry,يسرع,,žuriti,,бързам,βιάζω
+world.birds_insects,centipede,ذات المئة,,stonoga,,стоножка,σαρανταποδαρούσα
+world.birds_insects,heron,مالك الحزين,,čaplja,чапља,чапла,ερωδιός
+world.birds_insects,moth,عثة,,moljac,мољац,молец,σκώρος
+world.birds_insects,pelican,بجع,,pelikan,пеликан,пеликан,πελεκάνος
+world.birds_insects,raven,غراب,,gavran,гавран,гарван,κόρακας
+world.birds_insects,robin,أبو الحناء,,crvendać,црвендаћ,червеногушка,κοκκινολαίμης
+world.birds_insects,swallow,سنونو,,lasta,ласта,лястовица,χελιδόνι
+world.buildings_places,cinema,سينما,,kino,,кино,σινεμά
+world.buildings_places,fort,حصن,,tvrđava,тврђава,крепост,φρούριο
+world.buildings_places,palace,قصر,,palata,,дворец,παλάτι
+world.buildings_places,ramp,منحدر,,rampa,рампа,рампа,ράμπα
+world.buildings_places,skyscraper,ناطحة سحاب,,neboder,,небостъргач,ουρανοξύστης
+world.city_directions,lane,زقاق,,traka,трака,лента,λωρίδα
+world.common_01,action,فعل,,akcija,,,
+world.common_01,age,عمر,,starost,старост,възраст,ηλικία
+world.common_01,album,ألبوم,,album,албум,албум,άλμπουμ
+world.common_01,body,جسم,,tijelo,тело,тяло,σώμα
+world.common_01,chance,فرصة,,šansa,шанса,шанс,ευκαιρία
+world.common_01,experience,خبرة,,iskustvo,искуство,опит,
+world.common_01,quick,سريع,,brz,,бърз,γρήγορος
+world.countries,qatar,قطر,,Katar,,,
+world.environment,alley,زقاق,,uličica,уличица,алея,σοκάκι
+world.environment,avalanche,انهيار جليدي,,lavina,лавина,лавина,χιονοστιβάδα
+world.environment,avenue,جادة,,avenija,авенија,авеню,λεωφόρος
+world.environment,bacteria,بكتيريا,,bakterija,бактерија,бактерия,βακτήριο
+world.environment,blizzard,عاصفة ثلجية,,mećava,мећава,виелица,χιονοθύελλα
+world.environment,boulevard,شارع عريض,,bulevar,булевар,булевард,
+world.environment,chip,رقاقة,,čip,чип,чип,τσιπ
+world.environment,crystal,بلورة,,kristal,кристал,кристал,κρύσταλλο
+world.environment,cursor,مؤشر,,kursor,курсор,курсор,δρομέας
+world.environment,detective,محقق,,detektiv,детектив,детектив,ντετέκτιβ
+world.environment,dormitory,مهجع,,studentski,студентски,общежитие,εστία
+world.environment,dune,كثيب,,dina,дина,дюна,θίνα
+world.environment,electron,إلكترون,,elektron,електрон,електрон,ηλεκτρόνιο
+world.environment,enzyme,إنزيم,,enzim,ензим,ензим,ένζυμο
+world.environment,font,خط,,font,фонт,шрифт,γραμματοσειρά
+world.environment,fossil,حفرية,,fosil,фосил,фосил,απολίθωμα
+world.environment,gene,جين,,gen,ген,ген,γονίδιο
+world.environment,hostel,نزل,,hostel,хостел,хостел,ξενώνας
+world.environment,hurricane,إعصار,,uragan,ураган,ураган,τυφώνας
+world.environment,iceberg,جبل جليدي,,,санта,айсберг,παγόβουνο
+world.environment,icon,أيقونة,,ikona,икона,икона,εικονίδιο
+world.environment,infant,رضيع,,beba,беба,бебе,βρέφος
+world.environment,kiosk,كشك,,kiosk,киоск,павилион,περίπτερο
+world.environment,laser,ليزر,,laser,ласер,лазер,λέιζερ
+world.environment,neutron,نيوترون,,neutron,неутрон,неутрон,νετρόνιο
+world.environment,nucleus,نواة,,jezgro,језгро,ядро,πυρήνας
+world.environment,particle,جسيم,,čestica,честица,частица,σωματίδιο
+world.environment,pavilion,جناح,,paviljon,,,
+world.environment,pixel,بكسل,,piksel,пиксел,пиксел,εικονοστοιχείο
+world.environment,plasma,بلازما,,plazma,плазма,плазма,πλάσμα
+world.environment,plaza,ساحة,,trg,трг,площад,πλατεία
+world.environment,pollen,حبوب اللقاح,,polen,полен,полен,γύρη
+world.environment,pupil,تلميذ,,zjenica,зеница,зеница,κόρη
+world.environment,quarry,محجر,,kamenolom,каменолом,кариера,λατομείο
+world.environment,radiation,إشعاع,,zračenje,зрачење,радиация,ακτινοβολία
+world.environment,sewer,مجرى,,kanalizacija,канализација,канализация,υπόνομος
+world.environment,shed,سقيفة,,šupa,шупа,навес,υπόστεγο
+world.environment,sleet,مطر متجمد,,susnježica,суснежица,киша,χιονόνερο
+world.environment,snowflake,ندفة ثلج,,pahulja,пахуља,снежинка,νιφάδα
+world.environment,species,نوع,,vrsta,врста,вид,είδος
+world.environment,spectrum,طيف,,spektar,спектар,спектър,φάσμα
+world.environment,tornado,إعصار قمعي,,tornado,торнадо,торнадо,ανεμοστρόβιλος
+world.environment,touchscreen,شاشة لمس,,ekran,екран,тъчскрийн,οθόνη
+world.environment,tsunami,تسونامي,,cunami,цунами,цунами,τσουνάμι
+world.environment,wavelength,طول موجي,,valna,таласна,дължина,μήκος
+world.environment,whirlwind,دوامة هوائية,,vihor,вихор,вихър,
+world.environment,windmill,طاحونة هواء,,vjetrenjača,ветрењача,вятърна,ανεμόμυλος
+world.geography,algae,طحلب,,alga,алга,водорасли,άλγη
+world.geography,bog,مستنقع,,tresetište,,торфище,τυρφώνας
+world.geography,canyon,وادٍ عميق,,kanjon,,каньон,φαράγγι
+world.geography,cliff,جرف,,litica,,скала,γκρεμός
+world.geography,delta,دلتا,,delta,,делта,δέλτα
+world.geography,equator,خط الاستواء,,ekvator,,екватор,ισημερινός
+world.geography,glacier,نهر جليدي,,lednjak,,ледник,παγετώνας
+world.geography,gorge,مضيق جبلي,,klisura,клисура,дефиле,χαράδρα
+world.geography,jungle,غابة استوائية,,džungla,,джунгла,ζούγκλα
+world.geography,lava,حمم,,lava,лава,лава,λάβα
+world.geography,marsh,مستنقع,,,,мочурище,βάλτος
+world.geography,oasis,واحة,,oaza,,оазис,όαση
+world.geography,peninsula,شبه جزيرة,,poluotok,,полуостров,χερσόνησος
+world.geography,prairie,سهل عشبي,,prerija,прерија,прерия,πρέρι
+world.geography,puddle,بركة صغيرة,,lokva,локва,локва,λακκούβα
+world.geography,rapids,منحدرات مائية,,brzaci,брзаци,бързеи,ορμητικά
+world.geography,slope,منحدر,,nagib,нагиб,наклон,κλίση
+world.geography,stalactite,صاعدة كهفية,,stalaktit,сталактит,сталактит,σταλακτίτης
+world.geography,swamp,مستنقع,,barje,,,
+world.geography,wildfire,حريق غابات,,šumski,шумски,горски,πυρκαγιά
+world.jobs_sports,captain,قائد الفريق,,kapetan,капетан,капитан,καπετάνιος
+world.jobs_sports,photographer,مصور,,fotograf,фотограф,фотограф,φωτογράφος
+world.materials,coal,فحم,,ugalj,,въглища,κάρβουνο
+world.materials,diamond,ألماس,,dijamant,,диамант,διαμάντι
+world.materials,granite,جرانيت,,granit,,гранит,γρανίτης
+world.materials,gravel,حصى,,šljunak,,чакъл,χαλίκι
+world.materials,linen,كتان,,lan,,лен,λινό
+world.materials,nylon,نايلون,,najlon,,найлон,νάιλον
+world.materials,petrol,بنزين,,benzin,,бензин,βενζίνη
+world.materials,polyester,بوليستر,,poliester,,полиестер,πολυεστέρας
+world.materials,zinc,زنك,,cink,,цинк,ψευδάργυρος
+world.materials_shop,bracelet,سوار,,narukvica,,гривна,βραχιόλι
+world.materials_shop,necklace,عقد,,ogrlica,,колие,κολιέ
+world.nature_weather,cyclone,إعصار,,ciklon,,циклон,κυκλώνας
+world.nature_weather,dew,ندى,,rosa,,роса,δροσιά
+world.nature_weather,frost,صقيع,,mraz,,скреж,παγετός
+world.nature_weather,hail,برد,,grad,,градушка,χαλάζι
+world.nature_weather,humid,رطب,,vlažan,,влажен,υγρός
+world.plants_trees,bark,لحاء,,kora,,кора,φλοιός
+world.plants_trees,flax,كتان,,lan,,лен,λινάρι
+world.plants_trees,jasmine,ياسمين,,jasmin,,жасмин,γιασεμί
+world.plants_trees,lily,زنبق,,ljiljan,љиљан,лилия,κρίνος
+world.plants_trees,lotus,لوتس,,lotos,лотос,лотос,λωτός
+world.plants_trees,orchid,أوركيد,,orhideja,,орхидея,ορχιδέα
+world.plants_trees,shrub,شجيرة,,,грм,,
+world.plants_trees,sunflower,دوار الشمس,,suncokret,,слънчоглед,ηλιοτρόπιο
+world.plants_trees,tulip,توليب,,tulipan,,лале,τουλίπα
+world.plants_trees,willow,صفصاف,,vrba,,върба,ιτιά
+world.professions,actor,ممثل,,glumac,,актьор,ηθοποιός
+world.professions,architect,مهندس معماري,,arhitekta,,,
+world.professions,barber,حلاق,,brijač,,,
+world.professions,fisherman,صياد,,ribar,,рибар,ψαράς
+world.professions,hunter,صياد,,lovac,,ловец,κυνηγός
+world.professions,painter,دهان,,slikar,,,ζωγράφος
+world.professions,poet,شاعر,,pjesnik,,поет,ποιητής
+world.professions,professor,أستاذ جامعي,,profesor,,професор,καθηγητής
+world.professions,secretary,سكرتير,,sekretar,,секретар,γραμματέας
+world.professions,surgeon,جراح,,hirurg,,хирург,χειρουργός
+world.sea_life,anchovy,أنشوجة,,inćun,инћун,аншоа,αντζούγια
+world.sea_life,carp,شبوط,,šaran,шаран,шаран,κυπρίνος
+world.sea_life,catfish,قرموط,,som,сом,сом,γουλιανός
+world.sea_life,cod,سمك القد,,bakalar,бакалар,треска,μπακαλιάρος
+world.sea_life,halibut,هلبوت,,oslić,лист,камбала,ιππόγλωσσο
+world.sea_life,herring,رنجة,,haringa,харинга,херинга,ρέγγα
+world.sea_life,mackerel,ماكريل,,skuša,скуша,скумрия,σκουμπρί
+world.sea_life,mussel,بلح البحر,,dagnja,дагња,,
+world.sea_life,perch,سمك الفرخ,,smuđ,смуђ,костур,πέρκα
+world.sea_life,pike,سمك الرمح,,štuka,штука,щука,λούτσος
+world.sea_life,trout,سمك السلمون المرقط,,pastrmka,пастрмка,пъстърва,πέστροφα
+world.space,asteroid,كويكب,,asteroid,,астероид,αστεροειδής
+world.space,constellation,كوكبة,,sazviježđe,,съзвездие,αστερισμός
+world.space,meteor,شهاب,,meteor,,метеор,μετέωρο
+world.sports_fitness,hockey,هوكي,,hokej,хокеј,хокей,χόκεϊ
+world.transport_travel,ferry,عبارة,,trajekt,,ферибот,φέρι
+world.vehicles,boarding,صعود الطائرة,,ukrcavanje,укрцавање,качване,επιβίβαση
+world.vehicles,headlight,مصباح أمامي,,far,,фар,φανάρι
+world.vehicles,voyage,رحلة بحرية,,plovidba,пловидба,плаване,ταξίδι
+world.water_sea,canoe,قارب خفيف,,kanu,кану,кану,κανό
+world.water_sea,foam,رغوة,,pjena,пена,пяна,αφρός
+world.wild_animals,alpaca,ألبكة,,alpaka,алпака,алпака,αλπακάς
+world.wild_animals,anteater,آكل النمل,,mravojed,мравојед,мравояд,μυρμηγκοφάγος
+world.wild_animals,baboon,بابون,,pavijan,павијан,павиан,μπαμπουίνος
+world.wild_animals,badger,غرير,,jazavac,јазавац,язовец,ασβός
+world.wild_animals,beaver,قندس,,dabar,дабар,бобър,κάστορας
+world.wild_animals,hedgehog,قنفذ,,jež,,таралеж,σκαντζόχοιρος
+world.wild_animals,hyena,ضبع,,hijena,хијена,хиена,ύαινα
+world.wild_animals,lemur,ليمور,,lemur,лемур,лемур,λεμούριος
+world.wild_animals,llama,لاما,,lama,лама,лама,λάμα
+world.wild_animals,lynx,وشق,,ris,рис,рис,λύγκας
+world.wild_animals,meerkat,ميركات,,merkat,меркат,сурикат,μέρκατ
+world.wild_animals,otter,قضاعة,,vidra,видра,видра,βίδρα
+world.wild_animals,platypus,منقار البط,,kljunaš,кљунар,птицечовка,πλατύπους
+world.wild_animals,sloth,كسلان,,lijenivac,лењивац,ленивец,βραδύπους
+world.wild_animals,tapir,تابير,,tapir,тапир,тапир,τάπιρος
+world.wild_animals,yak,ياك,,jak,јак,як,γιακ
+world.workplace_tools,employer,صاحب عمل,,poslodavac,послодавац,работодател,εργοδότης
+world.workplace_tools,internship,تدريب عملي,,praksa,пракса,стаж,πρακτική
+world.workplace_tools,shift,مناوبة,,smjena,смена,смяна,βάρδια
+world.workplace_tools,supervisor,مشرف,,nadzornik,надзорник,надзирател,επιβλέπων
+common.ideas,ability,قدرة,,,способност,способност,
+common.ideas,achievement,إنجاز,,,достигнуће,постижение,επίτευγμα
+common.ideas,activity,نشاط,,,активност,дейност,δραστηριότητα
+common.ideas,adventure,مغامرة,,,авантура,приключение,περιπέτεια
+common.ideas,advice,نصيحة,,,савет,съвет,συμβουλή
+common.ideas,alliance,تحالف,,,савез,съюз,συμμαχία
+common.ideas,anger,غضب,,,љутња,гняв,θυμός
+common.ideas,appearance,مظهر,,,изглед,външност,εμφάνιση
+common.ideas,argument,جدال,,,аргумент,аргумент,επιχείρημα
+common.ideas,attitude,موقف,,,став,,στάση
+common.ideas,barrier,حاجز,,,,бариера,φραγμός
+common.ideas,basis,أساس,,,основа,основа,βάση
+common.ideas,beauty,جمال,,,лепота,красота,ομορφιά
+common.ideas,behavior,سلوك,,,понашање,поведение,συμπεριφορά
+common.ideas,belief,اعتقاد,,,веровање,вяра,πεποίθηση
+common.ideas,boundary,حد,,,,предел,όριο
+common.ideas,bundle,حزمة,,,свежањ,сноп,δέμα
+common.ideas,capacity,سعة,,,капацитет,капацитет,χωρητικότητα
+common.ideas,collection,مجموعة,,,збирка,колекция,συλλογή
+common.ideas,comfort,راحة,,,удобност,комфорт,άνεση
+common.ideas,comparison,مقارنة,,,поређење,сравнение,σύγκριση
+common.ideas,competition,منافسة,,,такмичење,състезание,διαγωνισμός
+common.ideas,condition,حالة,,,услов,условие,όρος
+common.ideas,confidence,ثقة,,,самопоуздање,увереност,αυτοπεποίθηση
+common.ideas,conflict,صراع,,,сукоб,конфликт,σύγκρουση
+common.ideas,connection,اتصال,,,веза,връзка,σύνδεση
+common.ideas,consequence,عاقبة,,,последица,последица,συνέπεια
+common.ideas,contrast,تباين,,,контраст,контраст,αντίθεση
+common.ideas,courage,شجاعة,,,храброст,смелост,θάρρος
+common.ideas,creature,مخلوق,,,створење,създание,πλάσμα
+common.ideas,crisis,أزمة,,,криза,криза,κρίση
+common.ideas,custom,عادة,,,обичај,обичай,έθιμο
+common.ideas,damage,ضرر,,,штета,щета,ζημιά
+common.ideas,debate,نقاش,,,расправа,дебат,συζήτηση
+common.ideas,defeat,هزيمة,,,пораз,поражение,ήττα
+common.ideas,depth,عمق,,,дубина,дълбочина,βάθος
+common.ideas,destiny,مصير,,,судбина,съдба,πεπρωμένο
+common.ideas,detail,تفصيل,,,детаљ,детайл,λεπτομέρεια
+common.ideas,dilemma,معضلة,,,дилема,дилема,δίλημμα
+common.ideas,disaster,كارثة,,,катастрофа,катастрофа,καταστροφή
+common.ideas,diversity,تنوع,,,разноликост,разнообразие,ποικιλία
+common.ideas,duty,واجب,,,дужност,дълг,καθήκον
+common.ideas,effort,جهد,,,напор,усилие,προσπάθεια
+common.ideas,emergency,طوارئ,,,хитност,спешност,έκτακτη
+common.ideas,emotion,عاطفة,,,емоција,емоция,συναίσθημα
+common.ideas,error,خطأ,,,грешка,грешка,σφάλμα
+common.ideas,evolution,تطور,,,еволуција,еволюция,εξέλιξη
+common.ideas,exception,استثناء,,,изузетак,изключение,εξαίρεση
+common.ideas,expression,تعبير,,,израз,израз,έκφραση
+common.ideas,failure,فشل,,,неуспех,провал,αποτυχία
+common.ideas,fashion,موضة,,,мода,мода,μόδα
