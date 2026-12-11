@@ -1,0 +1,479 @@
+branch,en,ar,si
+common.ideas,burden,,
+common.ideas,discovery,,සොයාගැනීම
+common.ideas,emergency,,හදිසි අවස්ථාව
+common.ideas,favor,,උපකාරය
+common.ideas,impression,,ඇතිවන හැඟීම
+common.ideas,instinct,,සහජ ඉව
+common.ideas,invention,,නව නිපැයුම
+common.ideas,luxury,,සුඛෝපභෝගී බව
+common.ideas,mess,,අවුල
+common.ideas,mold,,පුස්
+common.ideas,pace,,
+common.ideas,possibility,,
+common.ideas,trick,,උපක්‍රමය
+common.objects,beacon,,
+common.objects,bin,,
+common.objects,cane,,හැරමිටිය
+common.objects,crate,,ලී අසුරනය
+common.objects,flask,,කුප්පිය
+common.objects,gadget,,කුඩා උපකරණය
+common.objects,hide,,සත්ව සම
+common.objects,load,,පැටවුම
+common.objects,parcel,,පාර්සලය
+common.objects,stick,,කෝටුව
+common.objects,torch,,පන්දම
+common.objects,trap,,උගුල
+common.objects,vessel,,
+common.objects,wand,,මායා යෂ්ටිය
+common.objects,wick,,පහන් තිරය
+common.objects,wreath,,මල් වඩම
+common.people,dancer,,නර්තන ශිල්පියා
+common.people,inventor,,නව නිපැයුම්කරු
+common.qualities,awake,,අවදියෙන් සිටින
+common.qualities,bare,,නිරුවත්
+common.qualities,chilly,,මඳ සීතල
+common.qualities,crisp,,හැපෙනසුළු
+common.qualities,dusty,,දූවිලි සහිත
+common.qualities,elastic,,ඇදෙනසුළු
+common.qualities,fluffy,,මෘදු පිම්බුණු
+common.qualities,foggy,,ඝන මීදුම් සහිත
+common.qualities,gritty,,වැලි සහිත රළු
+common.qualities,icy,,අයිස් මෙන් සීතල
+common.qualities,juicy,,
+common.qualities,lukewarm,,මඳ උණුසුම්
+common.qualities,misty,,මඳ මීදුම් සහිත
+common.qualities,muddy,,මඩ සහිත
+common.qualities,rotten,,කුණු වූ
+common.qualities,rusty,,මලකඩ කෑ
+common.qualities,silky,,සිල්ක් මෙන් සිනිඳු
+common.qualities,sloppy,,අපිළිවෙළ
+common.qualities,stormy,,කුණාටු සහිත
+common.qualities,wrinkled,,රැළි වැටුණු
+common.verbs,borrow,,ණයට ගන්නවා
+common.verbs,lend,,ණයට දෙනවා
+home.appliances,air fryer,,වායු බැදුම් යන්ත්‍රය
+home.appliances,ceiling fan,,සිවිලිම් විදුලි පංකාව
+home.appliances,coffee maker,,කෝපි සාදන යන්ත්‍රය
+home.appliances,electric oven,,විදුලි උඳුන
+home.appliances,exhaust fan,,වාතාශ්‍ර විදුලි පංකාව
+home.appliances,extension board,,විදුලි දිගු පුවරුව
+home.appliances,gas stove,,ගෑස් ලිප
+home.appliances,induction cooker,,ප්‍රේරක ලිප
+home.appliances,mixer grinder,,මිශ්‍රණ ඇඹරුම් යන්ත්‍රය
+home.appliances,rice cooker,,බත් උයන යන්ත්‍රය
+home.appliances,sewing machine,,මහන මැෂිම
+home.appliances,voltage stabilizer,,වෝල්ටීයතා ස්ථායීකාරකය
+home.appliances,water dispenser,,ජල බෙදාහරිනය
+home.appliances,water purifier,,ජල පිරිපහදු යන්ත්‍රය
+home.bathroom,bath mug,,නාන කෝප්පය
+home.bathroom,bath soap,,ඇඟ ගල්වන සබන්
+home.bathroom,bathrobe,,නාන කබාය
+home.bathroom,bathroom shelf,,නාන කාමර රාක්කය
+home.bathroom,bathroom slippers,,නාන කාමර සෙරෙප්පු
+home.bathroom,dental floss,,දත් පිරිසිදු කරන නූල
+home.bathroom,hand towel,,අත් තුවාය
+home.bathroom,liquid soap,,දියර සබන්
+home.bathroom,loofah,,ඇඟ අතුල්ලන කොස්ස
+home.bathroom,scrub brush,,අතුල්ලන බුරුසුව
+home.bathroom,shower head,,වතුර මල
+home.bathroom,toilet brush,,වැසිකිළි බුරුසුව
+home.bathroom,toilet paper,,වැසිකිළි කඩදාසි
+home.bathroom,toilet seat,,වැසිකිළි අසුන
+home.bedding_laundry,bed linen,,ඇඳ ඇතිරිලි
+home.bedding_laundry,bleach,,විරංජන කාරකය
+home.bedding_laundry,clean sheets,,පිරිසිදු ඇඳ රෙදි
+home.bedding_laundry,comforter,,ඝන ඇඳ පොරෝනය
+home.bedding_laundry,dirty clothes,,කිළිටි ඇඳුම්
+home.bedding_laundry,fitted sheet,,ඇඳට තද වන ඇතිරිල්ල
+home.bedding_laundry,fold clothes,,රෙදි නවනවා
+home.bedding_laundry,hand wash clothes,,අතින් රෙදි සෝදනවා
+home.bedding_laundry,hang clothes,,රෙදි වනනවා
+home.bedding_laundry,iron the clothes,,රෙදි මදිනවා
+home.bedding_laundry,laundry bag,,කිළිටි රෙදි බෑගය
+home.bedding_laundry,mosquito net,,මදුරු දැල
+home.bedding_laundry,neck pillow,,බෙල්ලට තබන කොට්ටය
+home.bedding_laundry,squeeze clothes,,රෙදි මිරිකනවා
+home.bedding_laundry,washing powder,,රෙදි සෝදන කුඩු
+home.bedroom,bed frame,,ඇඳ රාමුව
+home.bedroom,bedroom door,,නිදන කාමර දොර
+home.bedroom,bedroom slippers,,නිදන කාමර සෙරෙප්පු
+home.bedroom,bedside lamp,,ඇඳ අසල ලාම්පුව
+home.bedroom,double bed,,
+home.bedroom,lullaby,,නැළවිලි ගීය
+home.bedroom,mattress cover,,මෙට්ට කවරය
+home.bedroom,night dress,,රාත්‍රී ඇඳුම
+home.bedroom,sleep mask,,නිදන ඇස් ආවරණය
+home.bedroom,sleeping bag,,නිදන බෑගය
+home.bedroom,wall mirror,,බිත්ති කණ්ණාඩිය
+home.colors,mauve,,ලා දම් පැහැය
+home.cooking_tools,baking mold,,බේකින් අච්චුව
+home.cooking_tools,bottle opener,,බෝතල් අරිනය
+home.cooking_tools,chopsticks,,චීන ආහාර කූරු
+home.cooking_tools,knife sharpener,,පිහි මුවහත් කරනය
+home.cooking_tools,masher,,පොඩි කරනය
+home.cooking_tools,mixing bowl,,මිශ්‍ර කරන භාජනය
+home.cooking_tools,non-stick pan,,නොඇලෙන තාච්චිය
+home.cooking_tools,pizza cutter,,පීසා කපනය
+home.cooking_tools,serving spoon,,බෙදන හැන්ද
+home.cooking_tools,steamer,,හුමාලයෙන් තම්බන බඳුන
+home.cooking_tools,tea strainer,,තේ පෙරනය
+home.decor_light,decorative plate,,අලංකාර පිඟාන
+home.decor_light,fairy lights,,විසිතුරු විදුලි බුබුළු වැල
+home.decor_light,floor lamp,,බිම තබන ලාම්පුව
+home.decor_light,flower arrangement,,මල් සැකසුම
+home.decor_light,mirror frame,,කණ්ණාඩි රාමුව
+home.decor_light,mosaic,,මොසෙයික් කලාව
+home.decor_light,oil lamp,,තෙල් පහන
+home.decor_light,paper lantern,,කඩදාසි පහන් කූඩුව
+home.decor_light,photo album,,ඡායාරූප ඇල්බමය
+home.decor_light,tea light,,කුඩා ඉටිපන්දම
+home.decor_light,wall art,,බිත්ති සිතුවම
+home.doors_windows,back door,,පිටුපස දොර
+home.doors_windows,bell button,,සීනු බොත්තම
+home.doors_windows,door lock,,දොර අගුල
+home.doors_windows,exit door,,පිටවීමේ දොර
+home.doors_windows,front door,,ඉදිරිපස දොර
+home.doors_windows,mosquito screen,,මදුරු දැල් ආවරණය
+home.doors_windows,skylight,,වහලේ ආලෝක කවුළුව
+home.doors_windows,sliding door,,ලිස්සන දොර
+home.doors_windows,window frame,,ජනෙල් රාමුව
+home.doors_windows,window glass,,ජනෙල් වීදුරුව
+home.doors_windows,window grill,,ජනෙල් යකඩ ග්‍රිල්
+home.electronics,charging cable,,ආරෝපණ රැහැන
+home.electronics,earbuds,,කනේ පළඳින ශ්‍රවණ උපාංග
+home.electronics,fitness tracker,,යෝග්‍යතා මාපකය
+home.electronics,game controller,,ක්‍රීඩා පාලකය
+home.electronics,laptop bag,,ලැප්ටොප් බෑගය
+home.electronics,memory card,,මතක කාඩ්පත
+home.electronics,phone case,,දුරකථන ආවරණය
+home.electronics,screen protector,,තිර ආරක්ෂකය
+home.electronics,sim card,,සිම් කාඩ්පත
+home.electronics,smart speaker,,ස්මාර්ට් ශබ්ද විකාශනය
+home.electronics,smart tv,,ස්මාර්ට් රූපවාහිනිය
+home.electronics,solar panel,,සූර්ය පැනලය
+home.electronics,video game,,වීඩියෝ ක්‍රීඩාව
+home.electronics,voice assistant,,හඬ සහායකයා
+home.electronics,wireless mouse,,රැහැන් රහිත මවුසය
+home.furniture,bean bag,,බීන් බෑග් අසුන
+home.furniture,computer chair,,පරිගණක පුටුව
+home.furniture,dining chair,,කෑම මේස පුටුව
+home.furniture,floor cushion,,බිම තබන කුෂන් කොට්ටය
+home.furniture,highchair,,ළදරු උස පුටුව
+home.furniture,rocking chair,,පැද්දෙන පුටුව
+home.furniture,sofa set,,සෝෆා කට්ටලය
+home.furniture,study table,,පාඩම් මේසය
+home.furniture,swing chair,,ඔන්චිල්ලා පුටුව
+home.furniture,tv stand,,රූපවාහිනී රඳවනය
+home.furniture,wall unit,,බිත්ති අල්මාරි ඒකකය
+home.furniture,wooden chest,,ලී පෙට්ටිය
+home.garden_clean,backyard,,පිටුපස මිදුල
+home.garden_clean,bird feeder,,කුරුලු ආහාර බඳුන
+home.garden_clean,birdhouse,,කුරුලු කූඩුව
+home.garden_clean,broom,,කොස්ස
+home.garden_clean,floor cleaner,,බිම පිරිසිදු කාරකය
+home.garden_clean,flower bed,,මල් පාත්තිය
+home.garden_clean,garbage bag,,කුණු බෑගය
+home.garden_clean,gardening gloves,,ගෙවතු අත්වැසුම්
+home.garden_clean,hose,,ජල නළය
+home.garden_clean,kennel,,බලු කූඩුව
+home.garden_clean,mop bucket,,මොප් බාල්දිය
+home.garden_clean,spray bottle,,ඉසින බෝතලය
+home.garden_clean,sprinkler,,ජල ඉසිනය
+home.garden_clean,window cleaner,,වීදුරු පිරිසිදු කාරකය
+home.house_rooms,acorn,,ඕක් ගෙඩිය
+home.house_rooms,basin,,බේසම
+home.house_rooms,bookmark,,පොත් සලකුණ
+home.house_rooms,cellar,,භූගත ගබඩාව
+home.house_rooms,dressing room,,ඇඳුම් මාරු කරන කාමරය
+home.house_rooms,first floor,,පළමු මහල
+home.house_rooms,ground floor,,බිම් මහල
+home.house_rooms,gutter,,වහලේ පීල්ල
+home.house_rooms,home office,,නිවසේ කාර්යාලය
+home.house_rooms,landlord,,නිවාස හිමියා
+home.house_rooms,mailbox,,තැපැල් පෙට්ටිය
+home.house_rooms,master bedroom,,ප්‍රධාන නිදන කාමරය
+home.house_rooms,pail,,පනිට්ටුව
+home.house_rooms,playroom,,ක්‍රීඩා කාමරය
+home.house_rooms,rack,,ලෝහ රාක්කය
+home.house_rooms,rooftop,,වහල මතුපිට
+home.house_rooms,shelter,,ආරක්ෂිත නවාතැන
+home.house_rooms,sitting room,,
+home.house_rooms,stairwell,,පියගැටපෙළ කුටිය
+home.house_rooms,top floor,,ඉහළම මහල
+home.house_rooms,vault,,සුරක්ෂිතාගාරය
+home.kitchen,casserole dish,,කැසරෝල් බඳුන
+home.kitchen,citrus juicer,,දෙහි දොඩම් මිරිකනය
+home.kitchen,coffee grinder,,කෝපි ඇඹරුම් යන්ත්‍රය
+home.kitchen,compost bin,,කොම්පෝස්ට් බඳුන
+home.kitchen,dish rack,,පිඟන් රාක්කය
+home.kitchen,dish soap,,පිඟන් සෝදන දියරය
+home.kitchen,dish towel,,පිඟන් පිසින තුවාය
+home.kitchen,dishwasher,,පිඟන් සෝදන යන්ත්‍රය
+home.kitchen,double boiler,,ද්විත්ව තාපන බඳුන
+home.kitchen,espresso machine,,එස්ප්‍රෙසෝ යන්ත්‍රය
+home.kitchen,food processor,,ආහාර සැකසුම් යන්ත්‍රය
+home.kitchen,garlic press,,සුදුලූනු තලනය
+home.kitchen,ice cube tray,,අයිස් කැට තැටිය
+home.kitchen,kitchen counter,,මුළුතැන්ගෙයි කවුන්ටරය
+home.kitchen,kitchen scale,,මුළුතැන්ගෙයි තරාදිය
+home.kitchen,kitchen shears,,මුළුතැන්ගෙයි කතුර
+home.kitchen,kitchen timer,,මුළුතැන්ගෙයි කාල මාපකය
+home.kitchen,lunch box,,කෑම පෙට්ටිය
+home.kitchen,mandoline,,එළවළු පෙති කපනය
+home.kitchen,measuring spoon,,මිනුම් හැන්ද
+home.kitchen,muffin tin,,මෆින් අච්චුව
+home.kitchen,mug,,අඬු කෝප්පය
+home.kitchen,parchment paper,,බේකින් කඩදාසිය
+home.kitchen,pastry brush,,පේස්ට්‍රි බුරුසුව
+home.kitchen,pie dish,,පයි තැටිය
+home.kitchen,range hood,,දුම් උරාගන්නා යන්ත්‍රය
+home.kitchen,roasting pan,,රෝස්ට් කරන තැටිය
+home.kitchen,salt and pepper,,ලුණු සහ ගම්මිරිස්
+home.kitchen,serving dish,,ආහාර බෙදන දීසිය
+home.kitchen,sink,,මුළුතැන්ගෙයි බේසම
+home.kitchen,slotted spoon,,සිදුරු හැන්ද
+home.kitchen,soup bowl,,සුප් බඳුන
+home.kitchen,spice box,,කුළුබඩු පෙට්ටිය
+home.kitchen,spice rack,,කුළුබඩු රාක්කය
+home.kitchen,stand mixer,,ස්ථාවර මිශ්‍රණ යන්ත්‍රය
+home.kitchen,storage container,,ආහාර ගබඩා බඳුන
+home.kitchen,waffle iron,,වොෆල් සාදන යන්ත්‍රය
+home.kitchen,water bottle,,වතුර බෝතලය
+home.kitchen,wooden spoon,,ලී හැන්ද
+home.living,air freshener,,වායු සුවඳ කාරකය
+home.living,coaster,,කෝප්ප ආධාරකය
+home.living,family photo,,පවුලේ ඡායාරූපය
+home.living,floor mat,,බිම් පැදුර
+home.living,indoor plant,,ගෘහස්ථ ශාකය
+home.living,magazine rack,,සඟරා රාක්කය
+home.living,newspaper rack,,පුවත්පත් රාක්කය
+home.living,power outlet,,විදුලි පේනු කෙවෙනිය
+home.living,recliner,,හාන්සි පුටුව
+home.living,sitting area,,හිඳගන්නා ප්‍රදේශය
+home.living,slipcover,,ගෘහභාණ්ඩ ආවරණය
+home.living,sofa cover,,සෝෆා ආවරණය
+home.living,throw blanket,,සැහැල්ලු පොරෝනය
+home.living,throw pillow,,අලංකාර කුෂන් කොට්ටය
+home.living,upholstery,,කුෂන් ආවරණ වැඩ
+home.living,wall paint,,බිත්ති තීන්ත
+home.tools_repair,adhesive tape,,ඇලෙන පටිය
+home.tools_repair,anvil,,කිණිහිරය
+home.tools_repair,axle,,අක්ෂ දණ්ඩ
+home.tools_repair,beam,,බාල්කය
+home.tools_repair,bellows,,මයිනහම
+home.tools_repair,blade,,තලය
+home.tools_repair,clamp,,කලම්පය
+home.tools_repair,crowbar,,අලවංගුව
+home.tools_repair,electrical tape,,විදුලි පරිවාරක පටිය
+home.tools_repair,filter,,
+home.tools_repair,gauge,,මාපකය
+home.tools_repair,hacksaw,,යකඩ කපන කියත
+home.tools_repair,hand drill,,අත් විදුම් යන්ත්‍රය
+home.tools_repair,keychain,,යතුරු රඳවනය
+home.tools_repair,knob,,කරකවන අල්ලුව
+home.tools_repair,lever,,ලීවරය
+home.tools_repair,loom,,රෙදි වියන යන්ත්‍රය
+home.tools_repair,mallet,,ලී මිටිය
+home.tools_repair,metal file,,පීර
+home.tools_repair,mortar,,
+home.tools_repair,paint can,,තීන්ත බඳුන
+home.tools_repair,pestle,,මෝල්ගහ
+home.tools_repair,pipe wrench,,පයිප්ප යතුර
+home.tools_repair,plank,,ලෑල්ල
+home.tools_repair,plaster,,බදාම
+home.tools_repair,putty knife,,පටි පිහිය
+home.tools_repair,reel,,රීලය
+home.tools_repair,repair shop,,අලුත්වැඩියා ස්ථානය
+home.tools_repair,rivet,,රිවට් ඇණය
+home.tools_repair,rod,,දණ්ඩ
+home.tools_repair,safety goggles,,ආරක්ෂිත ඇස් කණ්ණාඩි
+home.tools_repair,spade,,සවල
+home.tools_repair,spindle,,ඉද්ද
+home.tools_repair,spoke,,රෝද කූර
+home.tools_repair,spool,,නූල් බොබිනය
+home.tools_repair,stake,,
+home.tools_repair,strap,,
+home.tools_repair,tank,,ටැංකිය
+home.tools_repair,thimble,,ඇඟිලි වැස්ම
+home.tools_repair,tong,,
+home.tools_repair,trowel,,මේසන් හැන්ද
+home.tools_repair,valve,,කපාටය
+home.tools_repair,vise,,ඉස්කුරුප්පු අඬුව
+home.tools_repair,wedge,,කූඤ්ඤය
+home.tools_repair,winch,,බර ඔසවන යන්ත්‍රය
+home.tools_repair,yoke,,වියගහ
+life.appearance,bangs,,නළල වැසෙන හිසකෙස්
+life.appearance,black eyes,,කළු ඇස්
+life.appearance,blond hair,,රන්වන් හිසකෙස්
+life.appearance,dark skin,,තද පැහැති සම
+life.appearance,dimples,,කම්මුල් වළවල්
+life.appearance,fair skin,,පැහැපත් සම
+life.appearance,gray hair,,පැසුණු හිසකෙස්
+life.appearance,straight hair,,කෙළින් හිසකෙස්
+life.body_health,artery,,ධමනිය
+life.body_health,belch,,ගුඩුස් යනවා
+life.body_health,bleed,,ලේ ගලනවා
+life.body_health,blush,,ලැජ්ජාවෙන් මුහුණ රතු වෙනවා
+life.body_health,body temperature,,ශරීර උෂ්ණත්වය
+life.body_health,bronchitis,,ශ්වාසනාලිකා ප්‍රදාහය
+life.body_health,callus,,කරගැටය
+life.body_health,cavity,,කුහරය
+life.body_health,concussion,,මොළයේ කම්පනය
+life.body_health,cramp,,මස්පිඬු පෙරළීම
+life.body_health,dandruff,,හිස්හොරි
+life.body_health,dermatitis,,සමේ ප්‍රදාහය
+life.body_health,diagnosis,,රෝග විනිශ්චය
+life.body_health,diet,,ආහාර රටාව
+life.body_health,dimple,,කම්මුල් වළ
+life.body_health,eardrum,,කන් බෙරය
+life.body_health,fracture,,අස්ථි බිඳීම
+life.body_health,healthy diet,,සෞඛ්‍ය සම්පන්න ආහාර වේල
+life.body_health,heart attack,,හෘදයාබාධය
+life.body_health,immune system,,ප්‍රතිශක්තිකරණ පද්ධතිය
+life.body_health,insomnia,,නින්ද නොයාම
+life.body_health,itch,,කැසීම
+life.body_health,kneecap,,දණිස් පොල්කටුව
+life.body_health,knuckle,,ඇඟිලි පුරුක
+life.body_health,limb,,අවයවය
+life.body_health,limp,,කොර ගහනවා
+life.body_health,mental health,,මානසික සෞඛ්‍යය
+life.body_health,pant,,හති දමනවා
+life.body_health,pimple,,කුරුලෑව
+life.body_health,scalp,,හිස්කබලේ සම
+life.body_health,snore,,
+life.body_health,spinal cord,,සුෂුම්නාව
+life.body_health,spit,,කෙළ ගසනවා
+life.body_health,stutter,,ගොත ගසනවා
+life.body_health,sugar level,,සීනි මට්ටම
+life.body_health,urine,,මුත්‍රා
+life.body_health,wink,,ඇසක් ගසනවා
+life.body_health,womb,,ගර්භාෂය
+life.clothing,activewear,,
+life.clothing,beanie,,වූල් තොප්පිය
+life.clothing,coveralls,,සම්පූර්ණ වැඩ ඇඳුම
+life.clothing,earmuffs,,කන් ආවරණ
+life.clothing,loafers,,පටි රහිත සපත්තු
+life.clothing,locket,,ලොකට්ටුව
+life.clothing,neckerchief,,බෙල්ලේ ලේන්සුව
+life.clothing,nightgown,,රාත්‍රී ගවුම
+life.clothing,school uniform,,පාසල් නිල ඇඳුම
+life.clothing,shoelace,,සපත්තු ලේස් පටිය
+life.clothing,suspenders,,කලිසම් රඳවන පටි
+life.clothing,thermal top,,උණුසුම් යට ඇඳුම් කමිසය
+life.clothing,tights,,ඇඟට තද දිගු මේස්
+life.clothing,track pants,,ක්‍රීඩා කලිසම
+life.clothing,utility jacket,,බහුකාර්ය ජැකට්ටුව
+life.clothing,velvet,,වෙල්වට් රෙදි
+life.cooking_methods,blend,,මිශ්‍ර කරනවා
+life.cooking_methods,brew,,තේ තම්බනවා
+life.cooking_methods,deep fry,,ගැඹුරු තෙලේ බදිනවා
+life.cooking_methods,defrost,,අයිස් දිය කරනවා
+life.cooking_methods,pressure cook,,පීඩන උඳුනේ උයනවා
+life.cooking_methods,roll dough,,පිටි මෝලිය තුනී කරනවා
+life.cooking_methods,saute,,තෙලේ තෙම්පරාදු කරනවා
+life.cooking_methods,simmer,,මඳ ගින්නේ උයනවා
+life.daily_routine,allocate,,
+life.daily_routine,burnout,,අධික වෙහෙස
+life.daily_routine,dawdle,,කාලය නාස්ති කරනවා
+life.daily_routine,multitask,,කාර්යයන් කිහිපයක් එකවර කරනවා
+life.daily_routine,procrastinate,,කල් දමනවා
+life.daily_routine,reset,,නැවත සැකසීම
+life.daily_routine,sanitize,,විෂබීජහරණය කිරීම
+life.daily_routine,unplug,,උපකරණවලින් ඈත් වෙනවා
+life.dairy_bakery,bread basket,,පාන් කූඩය
+life.dairy_bakery,bread roll,,පාන් බනිස්
+life.dairy_bakery,brown bread,,දුඹුරු පාන්
+life.dairy_bakery,cheese slice,,චීස් පෙත්ත
+life.dairy_bakery,condensed milk,,උකු කිරි
+life.dairy_bakery,curd,,මුදවපු කිරි
+life.dairy_bakery,fresh cream,,නැවුම් ක්‍රීම්
+life.dairy_bakery,powdered milk,,පිටි කිරි
+life.dairy_bakery,sour cream,,ඇඹුල් ක්‍රීම්
+life.dairy_bakery,sourdough,,මුහුන් දැමූ පාන් පිටි
+life.drinks,cardamom tea,,එනසාල් තේ
+life.drinks,cold water,,සීතල වතුර
+life.drinks,drinking water,,පානීය ජලය
+life.drinks,energy drink,,ශක්තිජනක පානය
+life.drinks,fruit juice,,
+life.drinks,ginger tea,,ඉඟුරු තේ
+life.drinks,herbal tea,,ඖෂධීය තේ
+life.drinks,iced tea,,අයිස් තේ
+life.drinks,instant coffee,,ක්ෂණික කෝපි
+life.drinks,lemon water,,දෙහි වතුර
+life.drinks,milk tea,,කිරි තේ
+life.drinks,rose water drink,,රෝස වතුර පානය
+life.drinks,sugarcane juice,,උක් යුෂ
+life.drinks,tea bag,,තේ බෑගය
+life.drinks,warm water,,උණුසුම් වතුර
+life.family_traits,filial,,දෙමාපියන්ට භක්තිමත්
+life.feelings,anxiety,,කාංසාව
+life.feelings,awe,,ගෞරව සම්ප්‍රයුක්ත බිය
+life.feelings,bliss,,පරම ආනන්දය
+life.feelings,chuckle,,හෙමින් සිනාසෙනවා
+life.feelings,cynical,,උපහාසාත්මක
+life.feelings,delight,,ප්‍රමෝදය
+life.feelings,despair,,බලාපොරොත්තු සුන්වීම
+life.feelings,disgust,,පිළිකුල
+life.feelings,dread,,දැඩි බිය
+life.feelings,envy,,
+life.feelings,frown,,නළල රැළි කරනවා
+life.feelings,fury,,දැඩි කෝපය
+life.feelings,giggle,,කිකිණි ගා සිනාසෙනවා
+life.feelings,gloom,,මලානික බව
+life.feelings,grief,,දැඩි ශෝකය
+life.feelings,grin,,පුළුල් සිනහව
+life.feelings,groan,,කෙඳිරි ගානවා
+life.feelings,guilt,,වරදකාරී හැඟීම
+life.feelings,joy,,සතුට
+life.feelings,longing,,දැඩි ආශාව
+life.feelings,moan,,වේදනාවෙන් කෙඳිරීම
+life.feelings,mood,,මනෝභාවය
+life.feelings,panic,,තැතිගැන්ම
+life.feelings,pity,,අනුකම්පාව
+life.feelings,rage,,වියරු කෝපය
+life.feelings,remorse,,පසුතැවිල්ල
+life.feelings,scowl,,රවා බලනවා
+life.feelings,sob,,ඉකි ගසා හඬනවා
+life.feelings,sorrow,,ශෝකය
+life.feelings,sulk,,මුහුණ එල්ලා ගන්නවා
+life.feelings,suspicion,,සැකය
+life.feelings,temper,,කේන්තිය
+life.feelings,thrill,,උද්වේගය
+life.feelings,wince,,වේදනාවෙන් හැකිළෙනවා
+life.feelings,zeal,,උද්‍යෝගය
+life.food_drink,canned,,ටින් කළ
+life.food_drink,marinate,,කුළුබඩු තවරා පදම් කරනවා
+life.food_drink,oatmeal,,ඕට්ස් කැඳ
+life.greetings_manners,commend,,ප්‍රශංසා කරනවා
+life.greetings_manners,diplomacy,,රාජ්‍ය තාන්ත්‍රිකභාවය
+life.greetings_manners,discreet,,
+life.greetings_manners,formality,,විධිමත්භාවය
+life.greetings_manners,greet,,ආචාර කරනවා
+life.hobbies,baking,,බේකරි කෑම සෑදීම
+life.hobbies,bike riding,,
+life.hobbies,blogging,,බ්ලොග් ලිවීම
+life.hobbies,coin collecting,,කාසි එකතු කිරීම
+life.hobbies,easel,,චිත්‍ර පුවරු ආධාරකය
+life.hobbies,horse riding,,අශ්වයන් පැදීම
+life.hobbies,kayaking,,කයාක් ඔරු පැදීම
+life.hobbies,rock climbing,,ගල් කඳු නැගීම
+life.hobbies,scoreboard,,ලකුණු පුවරුව
+life.hobbies,sketching,,දළ සටහන් ඇඳීම
+life.hobbies,solving puzzles,,ප්‍රහේලිකා විසඳීම
+life.hobbies,spotlight,,ආලෝක ධාරාව
+life.hobbies,stamp collecting,,මුද්දර එකතු කිරීම
+life.hobbies,watching movies,,චිත්‍රපට නැරඹීම
+life.kids_play,carousel,,කැරකෙන අශ්ව රෝදය
+life.kids_play,coloring pencils,,පාට පැන්සල්
+life.kids_play,fishbowl,,මාළු බඳුන
+life.kids_play,hopscotch,,බට්ටා පැනීම
+life.kids_play,paper boat,,කඩදාසි ඔරුව
+life.kids_play,paper plane,,කඩදාසි ගුවන් යානය
+life.kids_play,play clay,,සෙල්ලම් මැටි
+life.kids_play,rattle,,ළදරු සෙල්ලම් ගිගිරිය
+life.kids_play,rocking horse,,පැද්දෙන අශ්වයා
+life.kids_play,sandcastle,,වැලි මාලිගාව
+life.kids_play,snowman,,හිම මිනිසා
+life.kids_play,spinning top,,බඹරය
+life.kids_play,tag game,,අල්ලන සෙල්ලම

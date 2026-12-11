@@ -1,0 +1,495 @@
+branch,en,ar,te
+common.ideas,dilemma,,సందిగ్ధత
+common.ideas,favor,,ఉపకారం
+common.ideas,frontier,,
+common.ideas,gossip,,చాడీలు
+common.ideas,grace,,లావణ్యం
+common.ideas,mess,,చిందరవందర
+common.ideas,mold,,బూజు
+common.ideas,trick,,మాయోపాయం
+common.objects,barrel,,పీపా
+common.objects,beacon,,
+common.objects,bin,,
+common.objects,flask,,ఫ్లాస్క్
+common.objects,gadget,,చిన్న పరికరం
+common.objects,hide,,
+common.qualities,awake,,మేల్కొని ఉన్న
+common.qualities,bare,,నగ్నమైన
+common.qualities,chilly,,కాస్త చల్లని
+common.qualities,crisp,,కరకరలాడే
+common.qualities,dusty,,దుమ్ముతో నిండిన
+common.qualities,elastic,,సాగే గుణం గల
+common.qualities,fertile,,సారవంతమైన
+common.qualities,fluffy,,దూదిలా మెత్తని
+common.qualities,foggy,,పొగమంచుతో కూడిన
+common.qualities,gritty,,గరుకైన
+common.qualities,icy,,మంచులాంటి
+common.qualities,juicy,,రసభరితమైన
+common.qualities,lukewarm,,గోరువెచ్చని
+common.qualities,misty,,పలుచని పొగమంచుగల
+common.qualities,muddy,,బురదమయమైన
+common.qualities,murky,,మడ్డిగా ఉన్న
+common.qualities,plump,,పుష్టిగా ఉన్న
+common.qualities,rotten,,కుళ్ళిపోయిన
+common.qualities,rusty,,తుప్పు పట్టిన
+common.qualities,scarce,,
+common.qualities,silky,,పట్టులాంటి
+common.qualities,sleepy,,నిద్రమత్తుగా ఉన్న
+common.qualities,sloppy,,అజాగ్రత్తగా ఉన్న
+common.qualities,tangled,,చిక్కుబడిన
+common.qualities,wrinkled,,ముడతలు పడిన
+common.verbs,allow,,అనుమతించడం
+common.verbs,avoid,,
+common.verbs,borrow,,అప్పు తీసుకోవడం
+common.verbs,freeze,,గడ్డకట్టడం
+common.verbs,lend,,అప్పు ఇవ్వడం
+common.verbs,yawn,,ఆవలించడం
+home.appliances,air fryer,,ఎయిర్ ఫ్రయర్
+home.appliances,ceiling fan,,సీలింగ్ ఫ్యాన్
+home.appliances,coffee maker,,కాఫీ తయారుచేసే యంత్రం
+home.appliances,electric oven,,విద్యుత్ ఓవెన్
+home.appliances,exhaust fan,,ఎగ్జాస్ట్ ఫ్యాన్
+home.appliances,extension board,,ఎక్స్‌టెన్షన్ బోర్డు
+home.appliances,gas stove,,గ్యాస్ పొయ్యి
+home.appliances,induction cooker,,ఇండక్షన్ కుక్కర్
+home.appliances,juicer,,రసం తీసే యంత్రం
+home.appliances,mixer grinder,,మిక్సర్ గ్రైండర్
+home.appliances,rice cooker,,రైస్ కుక్కర్
+home.appliances,sewing machine,,కుట్టు మిషన్
+home.appliances,voltage stabilizer,,వోల్టేజ్ స్టెబిలైజర్
+home.appliances,water dispenser,,నీటి డిస్పెన్సర్
+home.appliances,water purifier,,నీటి శుద్ధి యంత్రం
+home.bathroom,bath mug,,స్నానపు మగ్గు
+home.bathroom,bath soap,,స్నానపు సబ్బు
+home.bathroom,bathrobe,,స్నానపు వస్త్రం
+home.bathroom,bathroom shelf,,స్నానాల గది అర
+home.bathroom,bathroom slippers,,స్నానాల గది చెప్పులు
+home.bathroom,dental floss,,దంతాల దారం
+home.bathroom,hand towel,,చేతి తువాలు
+home.bathroom,liquid soap,,ద్రవ సబ్బు
+home.bathroom,loofah,,స్నానపు పీచు
+home.bathroom,scrub brush,,రుద్దే బ్రష్
+home.bathroom,shower head,,షవర్ తల
+home.bathroom,toilet brush,,మరుగుదొడ్డి బ్రష్
+home.bathroom,toilet paper,,టాయిలెట్ పేపర్
+home.bathroom,toilet seat,,మరుగుదొడ్డి సీటు
+home.bedding_laundry,bed linen,,పడక వస్త్రాలు
+home.bedding_laundry,bleach,,బ్లీచ్
+home.bedding_laundry,clean sheets,,శుభ్రమైన దుప్పట్లు
+home.bedding_laundry,comforter,,మందపాటి దుప్పటి
+home.bedding_laundry,dirty clothes,,మురికి బట్టలు
+home.bedding_laundry,fitted sheet,,పరుపుకు అమరే దుప్పటి
+home.bedding_laundry,fold clothes,,బట్టలు మడతపెట్టడం
+home.bedding_laundry,hand wash clothes,,బట్టలు చేతితో ఉతకడం
+home.bedding_laundry,hang clothes,,బట్టలు ఆరవేయడం
+home.bedding_laundry,iron the clothes,,బట్టలకు ఇస్త్రీ చేయడం
+home.bedding_laundry,laundry bag,,ఉతికే బట్టల సంచి
+home.bedding_laundry,mosquito net,,దోమతెర
+home.bedding_laundry,neck pillow,,మెడ దిండు
+home.bedding_laundry,squeeze clothes,,బట్టలు పిండడం
+home.bedding_laundry,washing powder,,
+home.bedroom,bed frame,,మంచం చట్రం
+home.bedroom,bedroom door,,పడకగది తలుపు
+home.bedroom,bedroom slippers,,పడకగది చెప్పులు
+home.bedroom,bedside lamp,,మంచం పక్కన దీపం
+home.bedroom,double bed,,జంట మంచం
+home.bedroom,mattress cover,,పరుపు తొడుగు
+home.bedroom,night dress,,రాత్రి దుస్తులు
+home.bedroom,sleep mask,,నిద్ర మాస్క్
+home.bedroom,sleeping bag,,స్లీపింగ్ బ్యాగ్
+home.bedroom,wall mirror,,గోడ అద్దం
+home.colors,alabaster,,పాలరాయి రంగు
+home.colors,mauve,,లేత ఊదా రంగు
+home.cooking_tools,baking mold,,బేకింగ్ అచ్చు
+home.cooking_tools,bottle opener,,సీసా మూత తీసేది
+home.cooking_tools,griddle,,
+home.cooking_tools,knife sharpener,,కత్తి పదునుపెట్టేది
+home.cooking_tools,masher,,మెదిపే సాధనం
+home.cooking_tools,mixing bowl,,కలిపే గిన్నె
+home.cooking_tools,non-stick pan,,నాన్‌స్టిక్ పెనం
+home.cooking_tools,pizza cutter,,పిజ్జా కట్టర్
+home.cooking_tools,serving spoon,,వడ్డించే గరిటె
+home.cooking_tools,sieve,,
+home.cooking_tools,steamer,,ఆవిరి పాత్ర
+home.cooking_tools,tea strainer,,టీ వడపోత
+home.cooking_tools,wok,,కడాయి
+home.decor_light,decorative plate,,అలంకరణ పళ్ళెం
+home.decor_light,fairy lights,,అలంకరణ దీపాలు
+home.decor_light,floor lamp,,నిలబెట్టే దీపం
+home.decor_light,flower arrangement,,పూల అలంకరణ
+home.decor_light,mirror frame,,అద్దం చట్రం
+home.decor_light,oil lamp,,నూనె దీపం
+home.decor_light,paper lantern,,కాగితపు లాంతరు
+home.decor_light,photo album,,ఫోటో ఆల్బమ్
+home.decor_light,tea light,,చిన్న కొవ్వొత్తి
+home.decor_light,wall art,,గోడ చిత్రకళ
+home.doors_windows,back door,,వెనుక తలుపు
+home.doors_windows,bell button,,గంట బటన్
+home.doors_windows,door lock,,తలుపు తాళం
+home.doors_windows,door mat,,గుమ్మం చాప
+home.doors_windows,doormat,,ద్వారపు చాప
+home.doors_windows,doorstep,,గుమ్మం మెట్టు
+home.doors_windows,exit door,,బయటకు వెళ్ళే తలుపు
+home.doors_windows,front door,,ముందు తలుపు
+home.doors_windows,mosquito screen,,దోమల జాలీ
+home.doors_windows,skylight,,పైకప్పు కిటికీ
+home.doors_windows,sliding door,,జారుడు తలుపు
+home.doors_windows,window frame,,కిటికీ చట్రం
+home.doors_windows,window glass,,కిటికీ అద్దం
+home.doors_windows,window grill,,కిటికీ కమ్మీలు
+home.electronics,charging cable,,ఛార్జింగ్ కేబుల్
+home.electronics,fitness tracker,,ఫిట్‌నెస్ ట్రాకర్
+home.electronics,game controller,,గేమ్ కంట్రోలర్
+home.electronics,laptop bag,,ల్యాప్‌టాప్ సంచి
+home.electronics,memory card,,మెమరీ కార్డు
+home.electronics,phone case,,ఫోన్ కవర్
+home.electronics,screen protector,,స్క్రీన్ ప్రొటెక్టర్
+home.electronics,sim card,,సిమ్ కార్డు
+home.electronics,smart speaker,,స్మార్ట్ స్పీకర్
+home.electronics,smart tv,,స్మార్ట్ టీవీ
+home.electronics,solar panel,,సౌర ఫలకం
+home.electronics,video game,,వీడియో గేమ్
+home.electronics,voice assistant,,వాయిస్ అసిస్టెంట్
+home.electronics,wireless mouse,,వైర్‌లెస్ మౌస్
+home.furniture,bean bag,,బీన్ బ్యాగ్
+home.furniture,computer chair,,కంప్యూటర్ కుర్చీ
+home.furniture,dining chair,,భోజనపు కుర్చీ
+home.furniture,floor cushion,,నేల దిండు
+home.furniture,highchair,,చిన్నపిల్లల ఎత్తైన కుర్చీ
+home.furniture,rocking chair,,ఊగే కుర్చీ
+home.furniture,sofa set,,సోఫా సెట్
+home.furniture,study table,,చదువుకునే బల్ల
+home.furniture,swing chair,,ఉయ్యాల కుర్చీ
+home.furniture,tv stand,,టీవీ స్టాండ్
+home.furniture,wall unit,,గోడ అల్మారా
+home.garden_clean,backyard,,పెరడు
+home.garden_clean,bird feeder,,పక్షుల ఆహార పాత్ర
+home.garden_clean,birdhouse,,పక్షుల గూడు
+home.garden_clean,broom,,
+home.garden_clean,floor cleaner,,నేల శుభ్రపరిచే ద్రవం
+home.garden_clean,flower bed,,పూల మడి
+home.garden_clean,garbage bag,,చెత్త సంచి
+home.garden_clean,gardening gloves,,తోటపని చేతితొడుగులు
+home.garden_clean,hose,,నీటి గొట్టం
+home.garden_clean,mop bucket,,నేల తుడిచే బకెట్
+home.garden_clean,spray bottle,,స్ప్రే సీసా
+home.garden_clean,sprinkler,,నీళ్ళు చల్లే యంత్రం
+home.garden_clean,sweeping,,ఊడవడం
+home.garden_clean,window cleaner,,అద్దాలు శుభ్రపరిచే ద్రవం
+home.house_rooms,acorn,,ఓక్ చెట్టు కాయ
+home.house_rooms,basin,,తొట్టి
+home.house_rooms,bookmark,,పుస్తక గుర్తు
+home.house_rooms,cork,,బిరడా
+home.house_rooms,diary,,డైరీ
+home.house_rooms,dressing room,,
+home.house_rooms,first floor,,మొదటి అంతస్తు
+home.house_rooms,ground floor,,నేల అంతస్తు
+home.house_rooms,gutter,,పైకప్పు నీటి కాలువ
+home.house_rooms,home office,,ఇంటి కార్యాలయం
+home.house_rooms,hut,,
+home.house_rooms,lift,,లిఫ్ట్
+home.house_rooms,lobby,,లాబీ
+home.house_rooms,master bedroom,,ప్రధాన పడకగది
+home.house_rooms,mat,,చాప
+home.house_rooms,pillar,,స్తంభం
+home.house_rooms,playroom,,ఆటల గది
+home.house_rooms,rack,,ఇనుప ర్యాక్
+home.house_rooms,rooftop,,ఇంటి పైకప్పు
+home.house_rooms,shelter,,ఆశ్రయం
+home.house_rooms,sitting room,,కూర్చునే గది
+home.house_rooms,stairwell,,మెట్ల మార్గం
+home.house_rooms,top floor,,పై అంతస్తు
+home.house_rooms,vault,,
+home.kitchen,casserole dish,,క్యాసరోల్ పాత్ర
+home.kitchen,citrus juicer,,నిమ్మరసం తీసే సాధనం
+home.kitchen,coffee grinder,,కాఫీ పొడి చేసే యంత్రం
+home.kitchen,compost bin,,కంపోస్ట్ డబ్బా
+home.kitchen,dish rack,,గిన్నెల స్టాండ్
+home.kitchen,dish soap,,గిన్నెలు కడిగే సబ్బు
+home.kitchen,dish towel,,గిన్నెల తువాలు
+home.kitchen,dishwasher,,గిన్నెలు కడిగే యంత్రం
+home.kitchen,double boiler,,డబుల్ బాయిలర్
+home.kitchen,espresso machine,,ఎస్ప్రెస్సో యంత్రం
+home.kitchen,food processor,,
+home.kitchen,garlic press,,వెల్లుల్లి నొక్కే సాధనం
+home.kitchen,ice cube tray,,మంచు గడ్డల ట్రే
+home.kitchen,kitchen counter,,వంటగది బల్ల
+home.kitchen,kitchen scale,,వంటగది తూకం యంత్రం
+home.kitchen,kitchen shears,,వంటగది కత్తెర
+home.kitchen,kitchen timer,,వంటగది టైమర్
+home.kitchen,lunch box,,భోజనపు డబ్బా
+home.kitchen,mandoline,,కూరగాయలు తరిగే పలక
+home.kitchen,measuring spoon,,కొలత చెంచా
+home.kitchen,muffin tin,,మఫిన్ అచ్చు
+home.kitchen,mug,,మగ్గు
+home.kitchen,parchment paper,,బేకింగ్ కాగితం
+home.kitchen,pastry brush,,పేస్ట్రీ బ్రష్
+home.kitchen,pie dish,,పై పాత్ర
+home.kitchen,range hood,,వంటగది చిమ్నీ
+home.kitchen,roasting pan,,వేయించే పాత్ర
+home.kitchen,salt and pepper,,ఉప్పు మరియు మిరియాలు
+home.kitchen,serving dish,,వడ్డించే గిన్నె
+home.kitchen,sink,,వంటగది సింక్
+home.kitchen,slotted spoon,,చిల్లుల గరిటె
+home.kitchen,soup bowl,,సూప్ గిన్నె
+home.kitchen,spice box,,పోపుల పెట్టె
+home.kitchen,spice rack,,మసాలా దినుసుల అర
+home.kitchen,springform pan,,విడదీయగల కేక్ అచ్చు
+home.kitchen,stand mixer,,స్టాండ్ మిక్సర్
+home.kitchen,storage container,,నిల్వ డబ్బా
+home.kitchen,waffle iron,,వాఫిల్ తయారుచేసే యంత్రం
+home.kitchen,water bottle,,నీళ్ళ సీసా
+home.kitchen,wooden spoon,,చెక్క గరిటె
+home.living,air freshener,,గది సువాసన స్ప్రే
+home.living,coaster,,కప్పు కింది పలక
+home.living,family photo,,కుటుంబ చిత్రం
+home.living,floor mat,,నేల చాప
+home.living,indoor plant,,ఇంట్లో పెంచే మొక్క
+home.living,magazine rack,,పత్రికల స్టాండ్
+home.living,newspaper rack,,వార్తాపత్రికల స్టాండ్
+home.living,ottoman,,కుషన్ స్టూల్
+home.living,power outlet,,విద్యుత్ సాకెట్
+home.living,recliner,,వెనక్కి వాలే కుర్చీ
+home.living,sitting area,,కూర్చునే ప్రదేశం
+home.living,slipcover,,ఫర్నిచర్ తొడుగు
+home.living,sofa cover,,సోఫా తొడుగు
+home.living,throw blanket,,సోఫా దుప్పటి
+home.living,throw pillow,,అలంకరణ దిండు
+home.living,upholstery,,ఫర్నిచర్ కుషన్ పని
+home.living,wall paint,,గోడ రంగు
+home.tools_repair,adhesive tape,,అంటుకునే టేపు
+home.tools_repair,anvil,,దాగలి
+home.tools_repair,axle,,ఇరుసు
+home.tools_repair,beam,,దూలం
+home.tools_repair,bellows,,కొలిమి తిత్తి
+home.tools_repair,blade,,బ్లేడు
+home.tools_repair,clamp,,బిగింపు పరికరం
+home.tools_repair,cord,,సన్నని తాడు
+home.tools_repair,crowbar,,గడ్డపార
+home.tools_repair,electrical tape,,ఇన్సులేషన్ టేపు
+home.tools_repair,filter,,వడపోత సాధనం
+home.tools_repair,gauge,,కొలమానం
+home.tools_repair,hacksaw,,లోహపు రంపం
+home.tools_repair,hand drill,,చేతి డ్రిల్
+home.tools_repair,knob,,గుబ్బ
+home.tools_repair,lever,,మీట
+home.tools_repair,loom,,మగ్గం
+home.tools_repair,mallet,,చెక్క సుత్తి
+home.tools_repair,metal file,,ఆకురాయి
+home.tools_repair,mortar,,రోలు
+home.tools_repair,net,,వల
+home.tools_repair,paint can,,రంగు డబ్బా
+home.tools_repair,pestle,,రోకలి
+home.tools_repair,pin,,గుండుసూది
+home.tools_repair,pipe wrench,,పైప్ రెంచ్
+home.tools_repair,plank,,చెక్క పలక
+home.tools_repair,plaster,,సున్నపు పూత
+home.tools_repair,pole,,గుంజ
+home.tools_repair,putty knife,,పుట్టీ కత్తి
+home.tools_repair,reel,,రీలు
+home.tools_repair,repair shop,,మరమ్మతు దుకాణం
+home.tools_repair,rivet,,రివెట్
+home.tools_repair,rod,,కడ్డీ
+home.tools_repair,safety goggles,,రక్షణ కళ్ళద్దాలు
+home.tools_repair,spade,,
+home.tools_repair,spindle,,కదురు
+home.tools_repair,spoke,,చక్రపు పుల్ల
+home.tools_repair,spool,,దారపు కండె
+home.tools_repair,stake,,గూటం
+home.tools_repair,stitch,,కుట్టు
+home.tools_repair,strap,,
+home.tools_repair,tank,,ట్యాంకు
+home.tools_repair,thimble,,సూది వేలి తొడుగు
+home.tools_repair,tong,,పట్టుకారు
+home.tools_repair,trowel,,తాపీ
+home.tools_repair,valve,,కవాటం
+home.tools_repair,vise,,బల్ల బిగింపు
+home.tools_repair,wedge,,చీల
+home.tools_repair,winch,,బరువులు ఎత్తే యంత్రం
+home.tools_repair,yoke,,కాడి
+life.appearance,bangs,,నుదుటిపై పడే జుట్టు
+life.appearance,black eyes,,నల్లని కళ్ళు
+life.appearance,blond hair,,బంగారు రంగు జుట్టు
+life.appearance,chubby,,బొద్దుగా ఉన్న
+life.appearance,dark skin,,నలుపు రంగు చర్మం
+life.appearance,dimples,,బుగ్గ సొట్టలు
+life.appearance,fair skin,,తెల్లని చర్మం
+life.appearance,gray hair,,నెరిసిన జుట్టు
+life.appearance,middle-aged,,మధ్యవయస్సు గల
+life.appearance,straight hair,,తిన్నని జుట్టు
+life.body_health,artery,,ధమని
+life.body_health,belch,,తేన్చడం
+life.body_health,blush,,సిగ్గుతో ఎర్రబడటం
+life.body_health,body temperature,,శరీర ఉష్ణోగ్రత
+life.body_health,bruise,,కమిలిన గాయం
+life.body_health,callus,,ఆనె
+life.body_health,cavity,,కుహరం
+life.body_health,cerebellum,,చిన్నమెదడు
+life.body_health,clinic,,క్లినిక్
+life.body_health,concussion,,మెదడు కదలిక గాయం
+life.body_health,dandruff,,చుండ్రు
+life.body_health,dermatitis,,చర్మపు వాపు
+life.body_health,diagnosis,,వ్యాధి నిర్ధారణ
+life.body_health,digestion,,జీర్ణక్రియ
+life.body_health,dimple,,బుగ్గ సొట్ట
+life.body_health,disease,,వ్యాధి
+life.body_health,dose,,మోతాదు
+life.body_health,eardrum,,కర్ణభేరి
+life.body_health,earlobe,,చెవి తమ్మె
+life.body_health,eyelid,,కనురెప్ప
+life.body_health,healthy diet,,ఆరోగ్యకరమైన ఆహారం
+life.body_health,heart attack,,గుండెపోటు
+life.body_health,immune system,,రోగనిరోధక వ్యవస్థ
+life.body_health,itch,,దురద
+life.body_health,jaw,,దవడ
+life.body_health,kneecap,,మోకాలి చిప్ప
+life.body_health,knuckle,,వేలి కణుపు
+life.body_health,limb,,అవయవం
+life.body_health,limp,,కుంటడం
+life.body_health,lymph,,శోషరసం
+life.body_health,malnutrition,,పోషకాహార లోపం
+life.body_health,mental health,,మానసిక ఆరోగ్యం
+life.body_health,nostril,,ముక్కు రంధ్రం
+life.body_health,pant,,రొప్పడం
+life.body_health,pimple,,మొటిమ
+life.body_health,scalp,,తల చర్మం
+life.body_health,spinal cord,,వెన్నుపాము
+life.body_health,spit,,ఉమ్మివేయడం
+life.body_health,stutter,,నత్తిగా మాట్లాడటం
+life.body_health,sugar level,,చక్కెర స్థాయి
+life.body_health,tonsil,,టాన్సిల్
+life.body_health,urine,,మూత్రం
+life.body_health,wink,,కన్ను కొట్టడం
+life.body_health,womb,,గర్భాశయం
+life.clothing,activewear,,వ్యాయామ దుస్తులు
+life.clothing,coveralls,,పూర్తి పని దుస్తులు
+life.clothing,earmuffs,,చెవి తొడుగులు
+life.clothing,neckerchief,,మెడ రుమాలు
+life.clothing,school uniform,,పాఠశాల యూనిఫామ్
+life.clothing,slipper,,చెప్పు
+life.clothing,thermal top,,థర్మల్ చొక్కా
+life.clothing,thobe,,తోబ్
+life.clothing,track pants,,
+life.clothing,utility jacket,,బహుళ జేబుల జాకెట్
+life.clothing,velvet,,మఖమల్
+life.cooking_methods,blend,,
+life.cooking_methods,deep fry,,నూనెలో వేయించడం
+life.cooking_methods,defrost,,మంచు కరిగించడం
+life.cooking_methods,pressure cook,,ప్రెషర్ కుక్కర్‌లో ఉడికించడం
+life.cooking_methods,roll dough,,పిండిని ఒత్తడం
+life.cooking_methods,saute,,తక్కువ నూనెలో వేయించడం
+life.cooking_methods,simmer,,సన్నని మంటపై ఉడికించడం
+life.daily_routine,allocate,,కేటాయించడం
+life.daily_routine,burnout,,పని వల్ల తీవ్ర అలసట
+life.daily_routine,dawdle,,కాలయాపన చేయడం
+life.daily_routine,multitask,,ఒకేసారి పలు పనులు చేయడం
+life.daily_routine,procrastinate,,వాయిదా వేయడం
+life.daily_routine,reset,,రీసెట్ చేయడం
+life.daily_routine,sanitize,,క్రిమిరహితం చేయడం
+life.daily_routine,unplug,,పరికరాల నుండి విరామం తీసుకోవడం
+life.dairy_bakery,bread basket,,రొట్టెల బుట్ట
+life.dairy_bakery,bread roll,,చిన్న రొట్టె
+life.dairy_bakery,brown bread,,గోధుమ బ్రెడ్
+life.dairy_bakery,cheddar,,చెడ్డార్ చీజ్
+life.dairy_bakery,cheese slice,,చీజ్ ముక్క
+life.dairy_bakery,condensed milk,,చిక్కని తీపి పాలు
+life.dairy_bakery,cottage cheese,,పన్నీర్
+life.dairy_bakery,cupcake,,కప్ కేక్
+life.dairy_bakery,fresh cream,,తాజా మీగడ
+life.dairy_bakery,pita bread,,పీటా రొట్టె
+life.dairy_bakery,powdered milk,,పాల పొడి
+life.dairy_bakery,sour cream,,పుల్లని మీగడ
+life.dairy_bakery,sourdough,,పులిసిన పిండి రొట్టె
+life.drinks,cardamom tea,,యాలకుల టీ
+life.drinks,cold water,,చల్లని నీరు
+life.drinks,drinking water,,తాగునీరు
+life.drinks,energy drink,,శక్తినిచ్చే పానీయం
+life.drinks,fruit juice,,పండ్ల రసం
+life.drinks,ginger tea,,అల్లం టీ
+life.drinks,herbal tea,,మూలికా టీ
+life.drinks,iced tea,,ఐస్ టీ
+life.drinks,instant coffee,,ఇన్‌స్టంట్ కాఫీ
+life.drinks,lemon water,,నిమ్మకాయ నీళ్ళు
+life.drinks,milk tea,,పాల టీ
+life.drinks,rose water drink,,గులాబీ పానీయం
+life.drinks,sugarcane juice,,చెరుకు రసం
+life.drinks,tea bag,,టీ బ్యాగ్
+life.drinks,warm water,,గోరువెచ్చని నీరు
+life.family_traits,filial,,తల్లిదండ్రుల పట్ల విధేయత గల
+life.feelings,anxiety,,
+life.feelings,bliss,,పరమానందం
+life.feelings,chuckle,,మెల్లగా నవ్వడం
+life.feelings,confusion,,గందరగోళం
+life.feelings,delight,,ఉల్లాసం
+life.feelings,desire,,
+life.feelings,despair,,నిరాశ
+life.feelings,disgust,,అసహ్యం
+life.feelings,dislike,,అయిష్టం
+life.feelings,distress,,వేదన
+life.feelings,dread,,భీతి
+life.feelings,empathy,,సహానుభూతి
+life.feelings,frown,,కనుబొమ్మలు ముడివేయడం
+life.feelings,fury,,ఆగ్రహం
+life.feelings,giggle,,కిలకిలా నవ్వడం
+life.feelings,gloom,,దిగులు
+life.feelings,grief,,శోకం
+life.feelings,grin,,విశాలమైన చిరునవ్వు
+life.feelings,groan,,మూలగడం
+life.feelings,jealousy,,
+life.feelings,joy,,
+life.feelings,laughter,,నవ్వు
+life.feelings,longing,,తపన
+life.feelings,moan,,మూలుగు
+life.feelings,mood,,మనస్థితి
+life.feelings,panic,,భయాందోళన
+life.feelings,pity,,జాలి
+life.feelings,rage,,క్రోధం
+life.feelings,remorse,,పశ్చాత్తాపం
+life.feelings,scowl,,కోపంగా ముఖం చిట్లించడం
+life.feelings,sob,,వెక్కివెక్కి ఏడవడం
+life.feelings,sorrow,,దుఃఖం
+life.feelings,sulk,,అలగడం
+life.feelings,suspicion,,అనుమానం
+life.feelings,sympathy,,సానుభూతి
+life.feelings,temper,,ముక్కోపం
+life.feelings,thrill,,రోమాంచం
+life.feelings,wince,,నొప్పితో ముఖం చిట్లించడం
+life.feelings,zeal,,ఉత్సాహం
+life.food_drink,hotdog,,హాట్ డాగ్
+life.food_drink,marinate,,మసాలా పట్టించడం
+life.greetings_manners,acknowledge,,
+life.greetings_manners,appreciate,,అభినందించడం
+life.greetings_manners,commend,,ప్రశంసించడం
+life.greetings_manners,discreet,,గోప్యత పాటించే
+life.greetings_manners,excuse,,సాకు
+life.greetings_manners,fine,,బాగుంది
+life.greetings_manners,formality,,లాంఛనం
+life.greetings_manners,honor,,
+life.greetings_manners,mister,,శ్రీమాన్
+life.greetings_manners,okay,,సరే
+life.hobbies,baking,,బేకింగ్ చేయడం
+life.hobbies,bike riding,,
+life.hobbies,blogging,,బ్లాగింగ్
+life.hobbies,coin collecting,,నాణేల సేకరణ
+life.hobbies,horse riding,,గుర్రపు స్వారీ
+life.hobbies,kayaking,,కయాకింగ్
+life.hobbies,meditation,,ధ్యానం
+life.hobbies,rock climbing,,కొండలు ఎక్కడం
+life.hobbies,sketching,,రేఖాచిత్రం గీయడం
+life.hobbies,solving puzzles,,పజిల్స్ పరిష్కరించడం
+life.hobbies,stamp collecting,,తపాలా బిళ్ళల సేకరణ
+life.hobbies,watching movies,,సినిమాలు చూడటం
+life.kids_play,coloring pencils,,రంగు పెన్సిళ్ళు
+life.kids_play,fishbowl,,చేపల గాజు గిన్నె
+life.kids_play,hopscotch,,తొక్కుడుబిళ్ళ
+life.kids_play,paper boat,,కాగితపు పడవ
+life.kids_play,paper plane,,కాగితపు విమానం
+life.kids_play,play clay,,ఆట మట్టి
+life.kids_play,rocking horse,,ఊగే చెక్క గుర్రం
+life.kids_play,sandcastle,,ఇసుక కోట
+life.kids_play,see-saw,,సీసా ఊయల
+life.kids_play,spinning top,,బొంగరం
+life.kids_play,tag game,,పట్టుకునే ఆట
+life.kids_play,teddy bear,,టెడ్డీ బేర్
+life.kids_play,toy box,,ఆటబొమ్మల పెట్టె
+life.kids_play,toy train,,బొమ్మ రైలు
