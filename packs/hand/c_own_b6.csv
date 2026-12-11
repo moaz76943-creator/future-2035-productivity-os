@@ -1,0 +1,286 @@
+branch,en,ar,ru,uk,pl,cs,sk
+world.geography,sand dune,كثيب رملي,дюна,дюна,wydma,duna,
+world.geography,savanna,سافانا,саванна,савана,sawanna,savana,savana
+world.geography,strait,مضيق,пролив,протока,cieśnina,průliv,prieliv
+world.geography,tundra,توندرا,тундра,тундра,tundra,tundra,tundra
+world.geography,wetland,أرض رطبة,,,mokradło,mokřad,mokraď
+world.geography,wildfire,حريق غابات,пожар,пожежа,pożar,požár,
+world.jobs_sports,captain,قائد الفريق,капитан,капітан,kapitan,kapitán,
+world.jobs_sports,cleaner,عامل نظافة,уборщик,прибиральник,sprzątacz,uklízeč,
+world.jobs_sports,goalkeeper,حارس مرمى,вратарь,воротар,bramkarz,brankář,
+world.jobs_sports,interpreter,مترجم فوري,переводчик,перекладач,tłumacz,tlumočník,
+world.jobs_sports,photographer,مصور,фотограф,фотограф,fotograf,fotograf,
+world.materials,brass,نحاس أصفر,латунь,латунь,mosiądz,mosaz,
+world.materials,coal,فحم,уголь,вугілля,węgiel,uhlí,
+world.materials,diamond,ألماس,алмаз,алмаз,diament,diamant,
+world.materials,gemstone,حجر كريم,самоцвет,самоцвіт,klejnot,drahokam,drahokam
+world.materials,granite,جرانيت,гранит,граніт,granit,žula,
+world.materials,gravel,حصى,гравий,гравій,żwir,štěrk,
+world.materials,jute,جوت,джут,джут,juta,juta,
+world.materials,lead,رصاص,свинец,свинець,ołów,olovo,
+world.materials,linen,كتان,лён,льон,len,len,
+world.materials,nylon,نايلون,нейлон,нейлон,nylon,nylon,
+world.materials,petrol,بنزين,бензин,бензин,benzyna,benzín,
+world.materials,polyester,بوليستر,полиэстер,поліестер,poliester,polyester,
+world.materials,zinc,زنك,цинк,цинк,cynk,zinek,
+world.materials_shop,bracelet,سوار,браслет,браслет,bransoletka,náramek,
+world.materials_shop,earrings,أقراط,серьги,сережки,kolczyki,náušnice,
+world.materials_shop,jeweler,صائغ,ювелир,ювелір,jubiler,klenotník,
+world.materials_shop,necklace,عقد,ожерелье,намисто,naszyjnik,náhrdelník,
+world.materials_shop,packing,تغليف,упаковка,пакування,pakowanie,balení,
+world.materials_shop,wholesaler,تاجر جملة,оптовик,гуртівник,hurtownik,velkoobchodník,
+world.nature_weather,aurora,شفق قطبي,аврора,аврора,zorza,polární,polárna
+world.plants_trees,bark,لحاء,кора,кора,kora,kůra,
+world.plants_trees,bud,برعم,почка,бруньки,pąk,pupen,púčik
+world.plants_trees,clover,برسيم,клевер,конюшина,koniczyna,jetel,ďatelina
+world.plants_trees,daisy,أقحوان,ромашка,ромашка,stokrotka,sedmikráska,sedmokráska
+world.plants_trees,dandelion,هندباء,одуванчик,кульбаба,mniszek,pampeliška,púpava
+world.plants_trees,fern,سرخس,папоротник,папороть,paproć,kapradina,papradie
+world.plants_trees,fir,شجرة التنوب,пихта,ялиця,jodła,jedle,jedľa
+world.plants_trees,flax,كتان,лён,льон,len,len,
+world.plants_trees,grove,بستان,роща,гай,gaj,hájek,hájik
+world.plants_trees,hemp,قنب,конопля,коноплі,konopie,konopí,konope
+world.plants_trees,herb,عشب طبي,,,ziele,bylina,bylina
+world.plants_trees,ivy,لبلاب,плющ,плющ,bluszcz,břečťan,brečtan
+world.plants_trees,jasmine,ياسمين,жасмин,жасмин,jaśmin,jasmín,
+world.plants_trees,lily,زنبق,лилия,лілія,lilia,lilie,
+world.plants_trees,lotus,لوتس,лотос,лотос,lotos,lotos,
+world.plants_trees,maple,قيقب,клён,клен,klon,javor,javor
+world.plants_trees,marigold,قطيفة,ноготки,нагідки,nagietek,měsíček,nechtík
+world.plants_trees,nettle,قريص,крапива,кропива,pokrzywa,kopřiva,žihľava
+world.plants_trees,orchid,أوركيد,орхидея,орхідея,orchidea,orchidej,
+world.plants_trees,poppy,خشخاش,мак,мак,mak,mák,mak
+world.plants_trees,reed,قصب,камыш,очерет,trzcina,rákos,trstina
+world.plants_trees,sap,نسغ,сок,сік,sok,míza,miazga
+world.plants_trees,sapling,شتلة شجرة,саженец,саджанець,sadzonka,sazenice,
+world.plants_trees,shrub,شجيرة,,,,,
+world.plants_trees,sprout,برعم,росток,паросток,kiełek,klíček,klíčok
+world.plants_trees,stalk,ساق النبات,стебель,стебло,łodyga,stonek,stonka
+world.plants_trees,stem,جذع,,,,,
+world.plants_trees,sunflower,دوار الشمس,подсолнух,соняшник,słonecznik,slunečnice,
+world.plants_trees,thistle,شوك,чертополох,будяк,oset,bodlák,bodliak
+world.plants_trees,tulip,توليب,тюльпан,тюльпан,tulipan,tulipán,
+world.plants_trees,twig,غصن صغير,веточка,гілочка,gałązka,větvička,vetvička
+world.plants_trees,vine,كرمة,лоза,лоза,winorośl,réva,
+world.plants_trees,willow,صفصاف,ива,верба,wierzba,vrba,
+world.plants_trees,yarrow,ألف ورقة,тысячелистник,деревій,krwawnik,řebříček,rebríček
+world.professions,actor,ممثل,актёр,актор,aktor,herec,
+world.professions,astronomer,عالم فلك,астроном,астроном,astronom,astronom,astronóm
+world.professions,attorney,محامي,адвокат,,adwokat,advokát,advokát
+world.professions,biologist,عالم أحياء,биолог,біолог,biolog,biolog,biológ
+world.professions,blacksmith,حداد,кузнец,коваль,kowal,kovář,kováč
+world.professions,chemist,كيميائي,химик,хімік,chemik,chemik,chemik
+world.professions,clerk,موظف,клерк,клерк,urzędnik,úředník,
+world.professions,cobbler,إسكافي,сапожник,швець,szewc,švec,obuvník
+world.professions,cyclist,دراج,велосипедист,велосипедист,rowerzysta,cyklista,cyklista
+world.professions,dentist doctor,طبيب أسنان,стоматолог,,stomatolog,,
+world.professions,designer,مصمم,дизайнер,дизайнер,projektant,designér,
+world.professions,diver,غواص,водолаз,водолаз,nurek,potápěč,potápač
+world.professions,fisherman,صياد,рыбак,рибалка,rybak,rybář,
+world.professions,geologist,عالم جيولوجيا,геолог,геолог,geolog,geolog,geológ
+world.professions,hairdresser,مصفف شعر,парикмахер,перукар,fryzjer,kadeřník,kaderník
+world.professions,hunter,صياد,охотник,мисливець,myśliwy,lovec,
+world.professions,inspector,مفتش,инспектор,інспектор,inspektor,inspektor,inšpektor
+world.professions,janitor,حارس نظافة,дворник,двірник,woźny,školník,školník
+world.professions,librarian,أمين مكتبة,библиотекарь,бібліотекар,bibliotekarz,knihovník,knihovník
+world.professions,lifeguard,منقذ سباحة,спасатель,рятувальник,ratownik,plavčík,plavčík
+world.professions,merchant,تاجر,купец,купець,kupiec,,
+world.professions,midwife,قابلة,акушерка,акушерка,położna,porodní,pôrodná
+world.professions,miner,عامل منجم,шахтёр,шахтар,górnik,horník,baník
+world.professions,optician,اختصاصي بصريات,оптик,оптик,optyk,optik,optik
+world.professions,painter,دهان,,,malarz,malíř,
+world.professions,poet,شاعر,поэт,поет,poeta,básník,
+world.professions,porter,حمال,носильщик,носій,tragarz,nosič,
+world.professions,potter,خزّاف,гончар,гончар,garncarz,hrnčíř,hrnčiar
+world.professions,professor,أستاذ جامعي,профессор,професор,profesor,profesor,
+world.professions,psychologist,عالم نفس,психолог,психолог,psycholog,psycholog,psychológ
+world.professions,scholar,عالم,учёный,,uczony,,
+world.professions,sculptor,نحات,скульптор,скульптор,rzeźbiarz,sochař,sochár
+world.professions,secretary,سكرتير,секретарь,секретар,sekretarz,sekretář,
+world.professions,shepherd,راعي,пастух,пастух,pasterz,pastýř,pastier
+world.professions,surgeon,جراح,хирург,хірург,chirurg,chirurg,
+world.professions,weaver,نسّاج,ткач,ткач,tkacz,tkadlec,tkáč
+world.professions,welder,لحّام,сварщик,зварювальник,spawacz,svářeč,
+world.professions,zookeeper,حارس حديقة حيوان,смотритель,доглядач,opiekun,ošetřovatel,ošetrovateľ
+world.safety,evacuation,إخلاء,эвакуация,евакуація,ewakuacja,evakuace,
+world.safety,rescue,إنقاذ,спасение,порятунок,ratunek,záchrana,
+world.sea_life,anchovy,أنشوجة,анчоус,анчоус,anchois,ančovička,
+world.sea_life,aquarium,حوض أسماك,аквариум,акваріум,akwarium,akvárium,akvárium
+world.sea_life,carp,شبوط,карп,короп,karp,kapr,
+world.sea_life,catfish,قرموط,сом,сом,sum,sumec,
+world.sea_life,cod,سمك القد,треска,тріска,dorsz,treska,
+world.sea_life,halibut,هلبوت,палтус,палтус,halibut,halibut,
+world.sea_life,herring,رنجة,сельдь,оселедець,śledź,sleď,
+world.sea_life,mackerel,ماكريل,скумбрия,скумбрія,makrela,makrela,
+world.sea_life,mussel,بلح البحر,мидия,мідія,,mušle,
+world.sea_life,perch,سمك الفرخ,окунь,окунь,okoń,okoun,
+world.sea_life,pike,سمك الرمح,щука,щука,szczupak,štika,
+world.sea_life,sea turtle,سلحفاة بحرية,черепаха,черепаха,żółw,želva,
+world.sea_life,seashell,صدفة,ракушка,мушля,muszla,,
+world.sea_life,trout,سمك السلمون المرقط,форель,форель,pstrąg,pstruh,
+world.shapes_sizes,bulky,ضخم,громоздкий,громіздкий,obszerny,objemný,objemný
+world.shapes_sizes,petite,صغير الحجم,миниатюрный,мініатюрний,drobny,drobný,
+world.shapes_sizes,medium,متوسط,средний,середній,średni,střední,
+world.shapes_sizes,spiral,حلزوني,спираль,спіраль,spirala,spirála,
+world.shapes_sizes,zigzag,متعرج,зигзаг,зигзаг,zygzak,zigzag,
+world.space,asteroid,كويكب,астероид,астероїд,asteroida,asteroid,
+world.space,black hole,ثقب أسود,чёрная,чорна,czarna,černá,
+world.space,constellation,كوكبة,созвездие,сузір'я,gwiazdozbiór,souhvězdí,
+world.space,mercury,عطارد,Меркурий,Меркурій,Merkury,Merkur,Merkúr
+world.space,meteor,شهاب,метеор,метеор,meteor,meteor,
+world.space,neptune,نبتون,Нептун,Нептун,Neptun,Neptun,Neptún
+world.space,uranus,أورانوس,Уран,Уран,Uran,Uran,Urán
+world.space,venus,الزهرة,Венера,Венера,Wenus,Venuše,Venuša
+world.space,spaceship,مركبة فضائية,космолёт,космоліт,statek,koráb,
+world.sports_fitness,baseball,بيسبول,бейсбол,бейсбол,baseball,baseball,bejzbal
+world.sports_fitness,bowling,بولينغ,боулинг,боулінг,kręgle,bowling,bowling
+world.sports_fitness,boxing,ملاكمة,бокс,бокс,boks,box,
+world.sports_fitness,dumbbell,دمبل,гантель,гантеля,hantla,činka,činka
+world.sports_fitness,flipper,زعنفة غوص,ласта,ласта,płetwa,ploutev,plutva
+world.sports_fitness,gymnastics,جمباز,гимнастика,гімнастика,gimnastyka,gymnastika,gymnastika
+world.sports_fitness,hockey,هوكي,хоккей,хокей,hokej,hokej,
+world.sports_fitness,judo,جودو,дзюдо,дзюдо,judo,judo,džudo
+world.sports_fitness,kabaddi,كابادي,кабадди,кабадді,kabaddi,kabaddi,kabaddi
+world.sports_fitness,lap,لفة,круг,коло,okrążenie,kolo,kolo
+world.sports_fitness,marathon,ماراثون,марафон,марафон,maraton,maraton,maratón
+world.sports_fitness,skates,زلاجات,коньки,ковзани,łyżwy,brusle,korčule
+world.sports_fitness,squats,قرفصاء,приседания,присідання,przysiady,dřepy,drepy
+world.sports_fitness,trainer,مدرب لياقة,,,,,
+world.sports_fitness,weightlifting,رفع الأثقال,тяжёлая,важка,podnoszenie,vzpírání,
+world.transport_travel,railway,سكة حديد,железная,залізниця,kolej,železnice,železnica
+world.vehicles,baggage,أمتعة,багаж,багаж,bagaż,zavazadlo,
+world.vehicles,boarding,صعود الطائرة,посадка,посадка,wejście,nástup,
+world.vehicles,caravan,قافلة,караван,караван,karawana,karavan,karavan
+world.vehicles,carriage,عربة,вагон,вагон,wagon,vagon,vagón
+world.vehicles,checkpoint,نقطة تفتيش,блокпост,блокпост,posterunek,kontrola,kontrola
+world.vehicles,dashboard,لوحة القيادة,приборная,приладова,deska,přístrojovka,prístrojovka
+world.vehicles,deck,سطح السفينة,палуба,палуба,pokład,paluba,
+world.vehicles,gondola,جندول,гондола,гондола,gondola,gondola,
+world.vehicles,mast,صاري,мачта,щогла,maszt,stožár,stožiar
+world.vehicles,minibus,ميكروباص,,,minibus,minibus,minibus
+world.vehicles,oar,مجداف,весло,весло,wiosło,veslo,
+world.vehicles,pedal,دواسة,педаль,педаль,pedał,pedál,pedál
+world.vehicles,rail,سكة,рельс,рейка,szyna,kolej,koľajnica
+world.vehicles,rudder,دفة,,стерно,ster,kormidlo,
+world.vehicles,sailboat,قارب شراعي,парусник,вітрильник,żaglówka,plachetnice,plachetnica
+world.vehicles,sled,مزلقة,санки,санки,sanki,sáňky,sánky
+world.vehicles,sledge,مزلقة,сани,сани,sanie,sáně,sane
+world.vehicles,submarine,غواصة,подлодка,підводний,okręt,ponorka,ponorka
+world.vehicles,voyage,رحلة بحرية,плавание,плавання,rejs,plavba,
+world.vehicles,wagon,عربة,повозка,віз,wóz,vůz,
+world.vehicles,yacht,يخت,яхта,яхта,jacht,jachta,jachta
+world.water_sea,dock,رصيف,док,док,dok,dok,
+world.water_sea,pier,رصيف بحري,пристань,пристань,molo,molo,mólo
+world.water_sea,shipwreck,حطام سفينة,кораблекрушение,корабельна,rozbicie,ztroskotání,stroskotanie
+world.water_sea,whirlpool,دوامة ماء,водоворот,вир,wir,vír,
+world.wild_animals,alpaca,ألبكة,альпака,альпака,alpaka,alpaka,
+world.wild_animals,anteater,آكل النمل,муравьед,мурахоїд,mrówkojad,mravenečník,
+world.wild_animals,antler,قرن الغزال,рог,ріг,róg,paroh,paroh
+world.wild_animals,armadillo,مدرع,броненосец,броненосець,pancernik,pásovec,
+world.wild_animals,baboon,بابون,павиан,павіан,pawian,pavián,
+world.wild_animals,badger,غرير,барсук,борсук,borsuk,jezevec,
+world.wild_animals,beaver,قندس,бобр,бобер,bóbr,bobr,
+world.wild_animals,cheetah,فهد,гепард,гепард,gepard,gepard,
+world.wild_animals,cobra,كوبرا,кобра,кобра,kobra,kobra,kobra
+world.wild_animals,dinosaur,ديناصور,динозавр,динозавр,dinozaur,dinosaurus,dinosaurus
+world.wild_animals,ferret,نمس,хорёк,тхір,fretka,fretka,fretka
+world.wild_animals,gecko,وزغة,геккон,геккон,gekon,gekon,gekon
+world.wild_animals,hare,أرنب بري,заяц,заєць,zając,zajíc,zajac
+world.wild_animals,hippo,فرس النهر,,,,,
+world.wild_animals,iguana,إغوانا,игуана,ігуана,iguana,leguán,leguán
+world.wild_animals,lemur,ليمور,лемур,лемур,lemur,lemur,
+world.wild_animals,llama,لاما,лама,лама,lama,lama,
+world.wild_animals,lynx,وشق,рысь,рись,ryś,rys,
+world.wild_animals,meerkat,ميركات,сурикат,,surykatka,surikata,
+world.wild_animals,mole,خلد,крот,кріт,kret,krtek,krt
+world.wild_animals,newt,سمندل,тритон,тритон,traszka,mlok,mlok
+world.wild_animals,otter,قضاعة,выдра,видра,wydra,vydra,
+world.wild_animals,panther,فهد أسود,пантера,пантера,pantera,panter,panter
+world.wild_animals,platypus,منقار البط,утконос,качконіс,dziobak,ptakopysk,vtákopysk
+world.wild_animals,python,أصلة,питон,пітон,pyton,krajta,pytón
+world.wild_animals,raccoon,راكون,енот,єнот,szop,mýval,medvedík
+world.wild_animals,rattlesnake,أفعى جرسية,гремучник,гримуча,grzechotnik,chřestýš,chrastnica
+world.wild_animals,rhino,وحيد القرن,,,,,
+world.wild_animals,skunk,ظربان,скунс,скунс,skunks,skunk,skunk
+world.wild_animals,sloth,كسلان,ленивец,лінивець,leniwiec,lenochod,
+world.wild_animals,tapir,تابير,тапир,тапір,tapir,tapír,
+world.wild_animals,toad,علجوم,жаба,,ropucha,ropucha,ropucha
+world.wild_animals,weasel,ابن عرس,ласка,ласка,łasica,lasice,lasica
+world.wild_animals,yak,ياك,як,як,jak,jak,
+world.workplace_tools,conveyor,سير ناقل,конвейер,конвеєр,przenośnik,dopravník,dopravník
+world.workplace_tools,employer,صاحب عمل,работодатель,роботодавець,pracodawca,zaměstnavatel,
+world.workplace_tools,generator,مولد كهرباء,генератор,генератор,generator,generátor,
+world.workplace_tools,internship,تدريب عملي,стажировка,стажування,staż,stáž,
+world.workplace_tools,ledger,دفتر حسابات,бухгалтерская,бухгалтерська,księga,kniha,kniha
+world.workplace_tools,scaffold,سقالة,леса,риштування,rusztowanie,lešení,
+world.workplace_tools,shift,مناوبة,смена,зміна,zmiana,směna,
+world.workplace_tools,supervisor,مشرف,надзиратель,наглядач,nadzorca,dozorce,
+world.workplace_tools,teamwork,عمل جماعي,сотрудничество,співпраця,współpraca,spolupráce,spolupráca
+world.workplace_tools,welding,لحام,сварка,зварювання,spawanie,svařování,
+common.objects,bean,فاصولياء,,квасоля,,fazole,
+common.objects,pea,بازلاء,,горох,,hrách,
+home.bathroom,faucet,حنفية,,кран,,kohoutek,
+home.decor_light,bulb,مصباح,,,,,
+life.dairy_bakery,curd,لبن رائب,,,,,tvaroh
+life.food_drink,appetite,شهية,,апетит,,,
+life.food_drink,aroma,رائحة عطرة,,аромат,,vůně,
+life.food_drink,falafel,فلافل,,фалафель,,falafel,
+life.food_drink,feast,وليمة,,бенкет,,hostina,
+life.food_drink,pepper,فلفل,,перець,,pepř,
+life.food_drink,porridge,عصيدة,,каша,,kaše,kaša
+life.food_drink,sour,حامض,,кислий,,kyselý,
+life.food_drink,spicy,حار,,гострий,,ostrý,
+life.greetings_manners,excuse,عذر,,,,,
+life.greetings_manners,mister,سيد,,пан,,pan,
+life.greetings_manners,okay,حسنًا,,гаразд,,dobře,dobre
+life.relationships,elder brother,أخ أكبر,,старший,,starší,
+life.relationships,gift,هدية,,подарунок,,dárek,
+life.relationships,invitation,دعوة,,запрошення,,pozvánka,
+life.restaurant,beverage,مشروب,,напій,,nápoj,
+life.restaurant,bland,بلا نكهة,,прісний,,nemastný,
+life.restaurant,gourmet,ذواق,,гурман,,gurmán,
+life.restaurant,hospitality,ضيافة,,гостинність,,pohostinnost,
+life.restaurant,ketchup,كاتشب,,кетчуп,,kečup,
+life.restaurant,mayonnaise,مايونيز,,майонез,,majonéza,
+life.restaurant,pickle,مخلل,,соління,,nálev,nálev
+life.restaurant,portion,حصة,,порція,,porce,
+life.restaurant,refill,إعادة تعبئة,,долив,,dolití,
+life.restaurant,seasoning,تتبيلة,,,,,
+life.restaurant,soup,شوربة,,суп,,polévka,
+life.restaurant,utensil,أداة مائدة,,начиння,,náčiní,
+life.shopping,checkout,الدفع,,каса,,pokladna,
+life.shopping,coupon,قسيمة,,купон,,kupón,
+life.shopping,exchange,استبدال,,обмін,,výměna,výmena
+life.shopping,haggling,مساومة,,торгування,,smlouvání,zjednávanie
+life.shopping,queue,طابور,,черга,,fronta,
+life.shopping,retail,تجزئة,,роздріб,,maloobchod,
+life.spices_grains,aniseed,يانسون,,аніс,,anýz,
+life.spices_grains,buckwheat,حنطة سوداء,,гречка,,pohanka,pohánka
+life.spices_grains,dill,شبت,,кріп,,kopr,kôpor
+study.adjectives,distant,بعيد,,далекий,,vzdálený,
+study.exams_study,course,دورة,,курс,,kurz,
+study.exams_study,essay,مقال,,есе,,esej,
+study.numbers_time,timezone,منطقة زمنية,,,,časové,časové
+study.quantities,couple,اثنان,,,,,
+study.questions_pron,another,آخر,,інший,,jiný,
+study.questions_pron,any,أي,,будь-який,,jakýkoli,
+study.questions_pron,anyone,أي شخص,,будь-хто,,kdokoli,
+study.questions_pron,myself,نفسي,,сам,,sám,sám
+study.questions_pron,other,آخر,,,,druhý,
+study.school,chalk,طباشير,,крейда,,křída,
+study.school,college,كلية,,коледж,,kolej,kolégium
+study.school,kindergarten,روضة,,садок,,školka,
+study.school,principal,مدير المدرسة,,директор,,ředitel,
+study.school,recess,استراحة,,перерва,,přestávka,
+study.school,satchel,حقيبة مدرسية,,ранець,,aktovka,
+study.verbs_daily,listen,يستمع,,слухати,,,
+study.verbs_daily,speak,يتكلم,,говорити,,mluvit,
+study.verbs_daily,wait,ينتظر,,чекати,,čekat,
+study.verbs_mind,evaluate,يقيم,,оцінювати,,hodnotit,
+study.verbs_mind,respect,يحترم,,повага,,úcta,
+world.jobs_sports,tournament,بطولة,,турнір,,turnaj,
+world.professions,architect,مهندس معماري,,архітектор,,architekt,
+world.professions,barber,حلاق,,цирульник,,holič,
+world.sports_fitness,soccer,كرة القدم,,футбол,,fotbal,futbal
+life.spices_grains,paprika,بابريكا,,,papryka,paprika,
+life.clothing,bow tie,ربطة عنق فراشة,,,,,motýlik
