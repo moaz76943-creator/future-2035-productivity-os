@@ -1,0 +1,356 @@
+branch,en,ar,ru,uk,pl,cs,sk
+study.language_learning,capital letter,حرف كبير,заглавная,,,,
+study.language_learning,dialect,لهجة,диалект,діалект,dialekt,dialekt,
+study.language_learning,flashcard,بطاقة تعليمية,карточка,картка,fiszka,kartička,
+study.language_learning,listening,استماع,аудирование,аудіювання,słuchanie,poslech,
+study.language_learning,masculine,مذكر,мужской,чоловічий,męski,mužský,
+study.language_learning,punctuation,علامات الترقيم,пунктуация,пунктуація,interpunkcja,interpunkce,
+study.math,probability,احتمال,вероятность,імовірність,prawdopodobieństwo,pravděpodobnost,
+study.math,remainder,باقي,остаток,залишок,reszta,zbytek,
+study.math,square root,جذر تربيعي,корень,корінь,pierwiastek,odmocnina,
+study.math,statistics,إحصاء,статистика,статистика,statystyka,statistika,
+study.media_news,comedy,كوميديا,комедия,комедія,komedia,komedie,
+study.media_news,sequel,جزء ثانٍ,продолжение,продовження,kontynuacja,pokračování,
+study.numbers_time,biannual,نصف سنوي,полугодовой,,,,
+study.numbers_time,recurrence,تكرار,рецидив,рецидив,nawrót,návrat,
+study.office_tech,briefcase,حقيبة أوراق,портфель,портфель,teczka,aktovka,aktovka
+study.prepositions,according to,وفقا لـ,согласно,згідно,według,podle,
+study.prepositions,against,ضد,против,проти,przeciw,proti,
+study.prepositions,along,على طول,вдоль,уздовж,wzdłuż,podél,
+study.prepositions,because of,بسبب,,через,wskutek,kvůli,
+study.prepositions,below,تحت,ниже,,poniżej,,
+study.prepositions,beyond,ما وراء,сверх,понад,ponad,,
+study.prepositions,except,ما عدا,кроме,крім,oprócz,kromě,
+study.prepositions,including,بما في ذلك,включая,включно,włącznie,včetně,
+study.prepositions,over,فوق,,,,,
+study.quantities,every,كل,каждый,кожний,każdy,každý,
+study.quantities,extra,إضافي,экстра,екстра,dodatkowy,extra,
+study.quantities,gallon,جالون,галлон,галон,galon,galon,
+study.quantities,hectare,هكتار,гектар,гектар,hektar,hektar,
+study.quantities,inch,بوصة,дюйм,дюйм,cal,palec,
+study.quantities,milliliter,ملليلتر,миллилитр,мілілітр,mililitr,mililitr,
+study.quantities,ounce,أونصة,унция,унція,uncja,unce,unca
+study.quantities,part,جزء,часть,частина,część,část,
+study.quantities,plenty,وفرة,изобилие,достаток,mnóstwo,spousta,
+study.quantities,pound,رطل,фунт,фунт,funt,libra,
+study.quantities,several,عدة,несколько,кілька,,několik,
+study.quantities,tonne,طن,тонна,тонна,tona,tuna,
+study.quantities,whole,كامل,целый,цілий,cały,celý,
+study.questions_pron,others,آخرون,другие,інші,inni,ostatní,
+study.school,abacus,معداد,счёты,рахівниця,liczydło,počítadlo,počítadlo
+study.school,atlas,أطلس,атлас,атлас,atlas,atlas,atlas
+study.school,highlighter,قلم تحديد,маркер,маркер,zakreślacz,zvýrazňovač,zvýrazňovač
+study.school,locker,خزانة صغيرة,шкафчик,шафка,szafka,skříňka,skrinka
+study.school,protractor,منقلة,транспортир,транспортир,kątomierz,úhloměr,uhlomer
+study.science_lab,acid,حمض,кислота,кислота,kwas,kyselina,
+study.science_lab,alkali,قلوي,щёлочь,луг,ług,zásada,
+study.science_lab,chemical,مادة كيميائية,химикат,хімікат,chemikalia,chemikálie,
+study.science_lab,conclusion,استنتاج,вывод,висновок,wniosek,závěr,
+study.science_lab,dissolve,يذيب,растворять,розчиняти,rozpuszczać,rozpouštět,
+study.science_lab,electric current,تيار كهربائي,ток,струм,prąd,proud,
+study.science_lab,evaporation,تبخر,испарение,випаровування,parowanie,odpařování,
+study.science_lab,evidence,دليل,доказательство,доказ,dowód,důkaz,
+study.science_lab,freezing,تجمد,замерзание,замерзання,zamarzanie,mrznutí,
+study.science_lab,friction,احتكاك,трение,тертя,tarcie,tření,
+study.science_lab,lens,عدسة,линза,лінза,soczewka,čočka,
+study.science_lab,magnifier,عدسة مكبرة,лупа,лупа,lupa,lupa,lupa
+study.science_lab,melting,انصهار,плавление,плавлення,topnienie,tání,
+study.science_lab,mineral,معدن,минерал,,minerał,,
+study.science_lab,mixture,خليط,смесь,суміш,mieszanka,směs,
+study.science_lab,pendulum,بندول,маятник,маятник,wahadło,kyvadlo,kyvadlo
+study.science_lab,prism,منشور,призма,призма,pryzmat,hranol,
+study.science_lab,reaction,تفاعل,реакция,реакція,reakcja,reakce,
+study.science_lab,sample,عينة,образец,зразок,próbka,vzorek,
+study.science_lab,solution,محلول,раствор,розчин,roztwór,roztok,
+study.science_lab,speed,سرعة,скорость,швидкість,prędkość,rychlost,
+study.subjects,accounting,المحاسبة,бухгалтерия,бухгалтерія,księgowość,účetnictví,účtovníctvo
+study.subjects,algebra,الجبر,алгебра,алгебра,algebra,algebra,
+study.subjects,arabic language,اللغة العربية,арабский,арабська,arabski,arabština,arabčina
+study.subjects,archaeology,علم الآثار,археология,археологія,archeologia,archeologie,
+study.subjects,architecture,العمارة,архитектура,архітектура,architektura,architektura,
+study.subjects,botany,علم النبات,ботаника,ботаніка,botanika,botanika,
+study.subjects,commerce,التجارة,торговля,торгівля,handel,obchod,obchod
+study.subjects,drama,المسرح,драма,драма,dramat,drama,
+study.subjects,english language,اللغة الإنجليزية,английский,англійська,angielski,angličtina,angličtina
+study.subjects,ethics,الأخلاق,этика,етика,etyka,etika,
+study.subjects,geology,الجيولوجيا,геология,геологія,geologia,geologie,
+study.subjects,geometry,الهندسة,геометрия,геометрія,geometria,geometrie,
+study.subjects,hindi language,اللغة الهندية,хинди,гінді,hindi,hindština,hindčina
+study.subjects,journalism,الصحافة,журналистика,журналістика,dziennikarstwo,žurnalistika,
+study.subjects,nursing,التمريض,,догляд,pielęgniarstwo,ošetřovatelství,
+study.subjects,sociology,علم الاجتماع,социология,соціологія,socjologia,sociologie,
+study.subjects,trigonometry,حساب المثلثات,тригонометрия,тригонометрія,trygonometria,trigonometrie,
+study.subjects,zoology,علم الحيوان,зоология,зоологія,zoologia,zoologie,
+study.verbs_daily,abandon,يهجر,бросать,кидати,porzucać,opustit,
+study.verbs_daily,absorb,يمتص,впитывать,вбирати,wchłaniać,absorbovat,
+study.verbs_daily,accelerate,يسرّع,ускорять,прискорювати,przyspieszać,zrychlit,
+study.verbs_daily,accuse,اتهم,обвинять,звинувачувати,oskarżać,obvinit,obviniť
+study.verbs_daily,achieve,حقق,добиваться,досягати,osiągać,dosáhnout,
+study.verbs_daily,adjust,يضبط,регулировать,регулювати,regulować,nastavit,
+study.verbs_daily,admit,اعترف,признаваться,зізнаватися,przyznawać,připustit,pripustiť
+study.verbs_daily,adopt,يتبنى,усыновлять,усиновлювати,adoptować,adoptovat,
+study.verbs_daily,adore,عشق,обожать,обожнювати,uwielbiać,zbožňovat,zbožňovať
+study.verbs_daily,advance,يتقدم,продвигаться,просуватися,postępować,postupovat,
+study.verbs_daily,aim,يصوب,целиться,цілитися,celować,mířit,
+study.verbs_daily,alter,يغير,изменять,,,,
+study.verbs_daily,amaze,يذهل,изумлять,дивувати,zdumiewać,ohromit,
+study.verbs_daily,amuse,سلّى,развлекать,розважати,bawić,bavit,baviť
+study.verbs_daily,announce,أعلن,объявлять,оголошувати,ogłaszać,oznámit,oznámiť
+study.verbs_daily,annoy,أزعج,раздражать,дратувати,irytować,dráždit,dráždiť
+study.verbs_daily,applaud,صفق,аплодировать,аплодувати,oklaskiwać,tleskat,tlieskať
+study.verbs_daily,approve,يوافق,одобрять,схвалювати,aprobować,schvalovat,
+study.verbs_daily,argue,يجادل,спорить,сперечатися,spierać,hádat,hádať
+study.verbs_daily,arrange,يرتب,устраивать,влаштовувати,urządzać,zařídit,
+study.verbs_daily,ask,يسأل,спрашивать,,pytać,,
+study.verbs_daily,assemble,يركّب,собирать,збирати,montować,sestavit,
+study.verbs_daily,assume,يفترض,предполагать,припускати,przypuszczać,předpokládat,
+study.verbs_daily,attach,يرفق,прикреплять,прикріплювати,przymocować,připevnit,
+study.verbs_daily,attend,حضر,,,uczęszczać,navštěvovat,navštevovať
+study.verbs_daily,attract,يجذب,привлекать,приваблювати,przyciągać,přitahovat,
+study.verbs_daily,ban,حظر,запрещать,забороняти,zakazywać,zakázat,
+study.verbs_daily,bathe,استحم,купать,купати,kąpać,koupat,kúpať
+study.verbs_daily,beat,ضرب,бить,бити,bić,bít,biť
+study.verbs_daily,beg,توسل,просить,просити,błagać,žebrat,žobrať
+study.verbs_daily,behave,تصرف,,поводитися,zachowywać,chovat,správať
+study.verbs_daily,belong,ينتمي,принадлежать,належати,należeć,patřit,patriť
+study.verbs_daily,betray,خان,предавать,зраджувати,zdradzać,zradit,zradiť
+study.verbs_daily,bind,يربط,связывать,зв'язувати,wiązać,vázat,
+study.verbs_daily,bite,عض,кусать,кусати,gryźć,kousat,hryzieť
+study.verbs_daily,blame,لام,винить,винити,obwiniać,vinit,viniť
+study.verbs_daily,blink,يرمش,моргать,моргати,mrugać,mrkat,
+study.verbs_daily,block,سدّ,блокировать,блокувати,blokować,blokovat,blokovať
+study.verbs_daily,blow,نفخ,дуть,дути,dmuchać,foukat,fúkať
+study.verbs_daily,boast,تباهى,хвастаться,хвалитися,przechwalać,chlubit,chváliť
+study.verbs_daily,bother,أزعج,беспокоить,турбувати,niepokoić,obtěžovat,obťažovať
+study.verbs_daily,brag,تفاخر,бахвалиться,вихвалятися,,vytahovat,vyťahovať
+study.verbs_daily,breathe,يتنفس,дышать,дихати,oddychać,dýchat,
+study.verbs_daily,bump,اصطدم,ударяться,вдаряти,uderzać,narazit,naraziť
+study.verbs_daily,bury,يدفن,хоронить,ховати,pochować,pohřbít,
+study.verbs_daily,cancel,يلغي,отменять,скасовувати,anulować,zrušit,
+study.verbs_daily,capture,يأسر,захватывать,захоплювати,pojmać,zajmout,
+study.verbs_daily,care,اعتنى,заботиться,піклуватися,troszczyć,pečovat,starať
+study.verbs_daily,carve,ينحت,вырезать,вирізати,rzeźbić,vyřezat,
+study.verbs_daily,cease,توقف,прекращать,припиняти,przestać,přestat,prestať
+study.verbs_daily,celebrate,يحتفل,праздновать,святкувати,świętować,slavit,
+study.verbs_daily,challenge,يتحدى,вызывать,,,vyzvat,
+study.verbs_daily,cheat,يغش,обманывать,обманювати,oszukiwać,podvádět,
+study.verbs_daily,check,يتحقق,проверять,перевіряти,sprawdzać,kontrolovat,kontrolovať
+study.verbs_daily,cheer,هتف,подбадривать,підбадьорювати,dopingować,povzbuzovat,povzbudzovať
+study.verbs_daily,chew,يمضغ,жевать,жувати,żuć,žvýkat,
+study.verbs_daily,choke,اختنق,душить,душити,dusić,dusit,dusiť
+study.verbs_daily,claim,يدعي,утверждать,стверджувати,twierdzić,tvrdit,
+study.verbs_daily,clap,صفق,хлопать,плескати,klaskać,,
+study.verbs_daily,cling,تشبث,цепляться,чіплятися,lgnąć,lnout,lipnúť
+study.verbs_daily,coax,استمال,уговаривать,вмовляти,namawiać,přemlouvat,presviedčať
+study.verbs_daily,collapse,ينهار,рушиться,руйнуватися,zawalić,zhroutit,zrútiť
+study.verbs_daily,collect,جمع,коллекционировать,колекціонувати,kolekcjonować,sbírat,zbierať
+study.verbs_daily,combine,يدمج,объединять,поєднувати,łączyć,spojovat,
+study.verbs_daily,command,أمر,приказывать,наказувати,rozkazywać,rozkazovat,rozkazovať
+study.verbs_daily,compete,ينافس,соревноваться,змагатися,rywalizować,soutěžit,
+study.verbs_daily,complain,يشتكي,жаловаться,скаржитися,skarżyć,stěžovat,sťažovať
+study.verbs_daily,complete,أكمل,завершать,завершувати,ukończyć,dokončit,dokončiť
+study.verbs_daily,confirm,يؤكد,подтверждать,підтверджувати,potwierdzać,potvrdit,
+study.verbs_daily,confuse,يربك,путать,плутати,mylić,plést,
+study.verbs_daily,connect,يوصل,соединять,з'єднувати,podłączać,propojit,
+study.verbs_daily,conquer,فتح,завоёвывать,завойовувати,podbijać,dobýt,dobyť
+study.verbs_daily,construct,يبني,,,,,
+study.verbs_daily,consume,يستهلك,потреблять,споживати,spożywać,spotřebovat,
+study.verbs_daily,contain,يحتوي,содержать,містити,zawierać,obsahovat,
+study.verbs_daily,control,تحكم,управлять,керувати,sterować,řídit,riadiť
+study.verbs_daily,convince,يقنع,убеждать,переконувати,przekonywać,přesvědčit,
+study.verbs_daily,cooperate,يتعاون,сотрудничать,співпрацювати,współpracować,spolupracovat,
+study.verbs_daily,cover,غطى,накрывать,накривати,przykrywać,přikrýt,prikryť
+study.verbs_daily,crash,تحطم,разбиваться,розбиватися,rozbić,zřítit,
+study.verbs_daily,create,أبدع,создавать,створювати,tworzyć,vytvořit,vytvoriť
+study.verbs_daily,criticize,انتقد,критиковать,критикувати,krytykować,kritizovat,kritizovať
+study.verbs_daily,crush,يسحق,давить,давити,miażdżyć,drtit,
+study.verbs_daily,curl,جعّد,завивать,завивати,kręcić,kudrnat,kučerať
+study.verbs_daily,dare,تجرأ,осмеливаться,наважуватися,ośmielać,odvážit,odvážiť
+study.verbs_daily,dazzle,أبهر,слепить,сліпити,olśniewać,oslnit,oslniť
+study.verbs_daily,decay,يتعفن,гнить,гнити,gnić,hnít,
+study.verbs_daily,deceive,خدع,дурачить,дурити,zwodzić,klamat,klamať
+study.verbs_daily,declare,أعلن,заявлять,заявляти,deklarować,prohlásit,vyhlásiť
+study.verbs_daily,decorate,يزين,украшать,прикрашати,dekorować,ozdobit,
+study.verbs_daily,defend,دافع,защищать,захищати,bronić,bránit,brániť
+study.verbs_daily,deliver,يوصل,доставлять,доставляти,dostarczać,doručit,
+study.verbs_daily,demand,يطالب,требовать,вимагати,żądać,požadovat,
+study.verbs_daily,deny,أنكر,отрицать,заперечувати,zaprzeczać,popřít,poprieť
+study.verbs_daily,depend,يعتمد,зависеть,залежати,zależeć,záviset,
+study.verbs_daily,describe,يصف,описывать,описувати,opisywać,popsat,
+study.verbs_daily,deserve,يستحق,заслуживать,заслуговувати,zasługiwać,zasloužit,zaslúžiť
+study.verbs_daily,destroy,يدمر,разрушать,руйнувати,niszczyć,zničit,
+study.verbs_daily,detect,يكتشف,обнаруживать,,wykrywać,,
+study.verbs_daily,develop,يطور,развивать,розвивати,rozwijać,rozvíjet,
+study.verbs_daily,devote,كرّس,посвящать,присвячувати,poświęcać,věnovat,venovať
+study.verbs_daily,digest,هضم,переваривать,перетравлювати,trawić,trávit,
+study.verbs_daily,dip,غمس,окунать,занурювати,zanurzać,ponořit,ponoriť
+study.verbs_daily,disappear,يختفي,исчезать,зникати,znikać,zmizet,
+study.verbs_daily,discuss,ناقش,обсуждать,обговорювати,omawiać,diskutovat,diskutovať
+study.verbs_daily,dismiss,يصرف,увольнять,звільняти,zwalniać,propustit,
+study.verbs_daily,distribute,يوزّع,распределять,розподіляти,rozdzielać,rozdělit,
+study.verbs_daily,disturb,أزعج,тревожить,тривожити,zakłócać,rušit,rušiť
+study.verbs_daily,divide,يقسم,делить,ділити,dzielić,dělit,
+study.verbs_daily,dodge,يتفادى,уклоняться,ухилятися,wymigać,uhnout,
+study.verbs_daily,donate,يتبرع,жертвовать,жертвувати,darować,darovat,
+study.verbs_daily,drag,يسحب,тащить,тягти,ciągnąć,táhnout,
+study.verbs_daily,drift,ينجرف,дрейфовать,дрейфувати,dryfować,unášet,
+study.verbs_daily,drown,غرق,тонуть,тонути,tonąć,topit,topiť
+study.verbs_daily,dwell,سكن,проживать,проживати,,přebývat,prebývať
+study.verbs_daily,earn,يكسب,зарабатывать,заробляти,zarabiać,vydělat,
+study.verbs_daily,educate,يعلّم,воспитывать,виховувати,wychowywać,vychovávat,
+study.verbs_daily,elect,ينتخب,избирать,обирати,wybierać,volit,
+study.verbs_daily,embarrass,أحرج,смущать,бентежити,zawstydzać,zahanbit,zahanbiť
+study.verbs_daily,embrace,يعانق,обнимать,обіймати,obejmować,objímat,
+study.verbs_daily,emerge,يظهر,появляться,з'являтися,wyłaniać,vynořit,vynoriť
+study.verbs_daily,employ,وظّف,нанимать,наймати,zatrudniać,zaměstnat,zamestnať
+study.verbs_daily,enable,يمكّن,,уможливлювати,umożliwiać,umožnit,
+study.verbs_daily,encourage,يشجع,поощрять,заохочувати,zachęcać,povzbudit,
+study.verbs_daily,endure,يتحمل,терпеть,терпіти,znosić,snášet,
+study.verbs_daily,enjoy,يستمتع,наслаждаться,насолоджуватися,cieszyć,užívat,užívať
+study.verbs_daily,ensure,يضمن,обеспечивать,забезпечувати,zapewniać,zajistit,
+study.verbs_daily,erase,مسح,стирать,стирати,ścierać,smazat,zmazať
+study.verbs_daily,estimate,يقدر,оценивать,оцінювати,oceniać,odhadnout,
+study.verbs_daily,examine,يفحص,исследовать,досліджувати,badać,zkoumat,
+study.verbs_daily,exceed,تجاوز,превышать,перевищувати,przekraczać,překročit,prekročiť
+study.verbs_daily,exhaust,يُنهك,истощать,виснажувати,wyczerpywać,vyčerpat,
+study.verbs_daily,exist,يوجد,существовать,існувати,istnieć,existovat,
+study.verbs_daily,expand,يتوسع,расширять,розширювати,rozszerzać,rozšířit,
+study.verbs_daily,explode,ينفجر,взрываться,вибухати,wybuchać,explodovat,
+study.verbs_daily,explore,يستكشف,изучать,вивчати,,,
+study.verbs_daily,expose,كشف,разоблачать,викривати,demaskować,odhalit,
+study.verbs_daily,express,يعبر,выражать,виражати,wyrażać,vyjádřit,
+study.verbs_daily,extend,يمد,продлевать,продовжувати,przedłużać,prodloužit,
+study.verbs_daily,fade,يتلاشى,увядать,в'янути,więdnąć,vadnout,
+study.verbs_daily,fall asleep,يغفو,засыпать,засинати,zasypiać,usínat,
+study.verbs_daily,fasten,يشدّ,застёгивать,застібати,zapinać,zapnout,
+study.verbs_daily,fetch,يجلب,,,przynosić,,
+study.verbs_daily,flatter,تملق,льстить,лестити,pochlebiać,lichotit,lichotiť
+study.verbs_daily,flee,يهرب,бежать,тікати,uciekać,utéct,
+study.verbs_daily,flourish,ازدهر,процветать,процвітати,kwitnąć,vzkvétat,vzkvétať
+study.verbs_daily,frighten,يخيف,пугать,лякати,straszyć,strašit,
+study.verbs_daily,gather,يجمع,собираться,збиратися,zbierać,shromáždit,
+study.verbs_daily,gaze,حدق,вглядываться,вдивлятися,wpatrywać,hledět,hľadieť
+study.verbs_daily,generate,يولد,порождать,породжувати,generować,generovat,
+study.verbs_daily,glance,يلقي نظرة,взглянуть,глянути,zerkać,,
+study.verbs_daily,glow,توهج,сиять,сяяти,jaśnieć,zářit,žiariť
+study.verbs_daily,grab,يمسك,хватать,хапати,chwytać,chňapnout,
+study.verbs_daily,gulp,جرع,глотать,ковтати,połykać,polykat,prehĺtať
+study.verbs_daily,hang,علّق,вешать,вішати,wieszać,věšet,vešať
+study.verbs_daily,hatch,فقس,вылупляться,вилуплюватися,wylęgać,líhnout,liahnuť
+study.verbs_daily,heal,شفي,исцелять,зцілювати,leczyć,léčit,liečiť
+study.verbs_daily,hesitate,يتردد,колебаться,вагатися,wahać,váhat,
+study.verbs_daily,hold,أمسك,держать,тримати,trzymać,držet,držať
+study.verbs_daily,hug,يعانق,прижимать,пригортати,tulić,tisknout,
+study.verbs_daily,hunt,يصطاد,охотиться,полювати,polować,lovit,
+study.verbs_daily,hurt,آذى,ранить,ранити,ranić,zranit,zraniť
+study.verbs_daily,identify,يحدد,опознавать,ідентифікувати,identyfikować,identifikovat,
+study.verbs_daily,ignore,يتجاهل,игнорировать,ігнорувати,ignorować,ignorovat,
+study.verbs_daily,illustrate,وضّح,иллюстрировать,ілюструвати,ilustrować,ilustrovat,ilustrovať
+study.verbs_daily,imitate,قلد,подражать,наслідувати,naśladować,napodobit,napodobniť
+study.verbs_daily,impress,يبهر,впечатлять,вражати,imponować,zapůsobit,
+study.verbs_daily,include,يتضمن,включать,включати,,zahrnout,
+study.verbs_daily,indicate,يشير,указывать,вказувати,wskazywać,naznačit,
+study.verbs_daily,inform,يخبر,информировать,інформувати,informować,informovat,
+study.verbs_daily,inherit,ورث,наследовать,успадковувати,dziedziczyć,zdědit,zdediť
+study.verbs_daily,injure,جرح,травмировать,травмувати,kontuzjować,,
+study.verbs_daily,insist,أصر,настаивать,наполягати,nalegać,trvat,trvať
+study.verbs_daily,inspect,يفحص,осматривать,оглядати,oglądać,prohlédnout,
+study.verbs_daily,inspire,يلهم,вдохновлять,надихати,inspirować,inspirovat,
+study.verbs_daily,install,يثبت,устанавливать,встановлювати,instalować,instalovat,
+study.verbs_daily,insult,أهان,оскорблять,ображати,obrażać,urazit,uraziť
+study.verbs_daily,intend,نوى,намереваться,,zamierzać,zamýšlet,zamýšľať
+study.verbs_daily,interrupt,يقاطع,прерывать,перебивати,przerywać,přerušit,
+study.verbs_daily,invent,يخترع,изобретать,винаходити,wynajdować,vynalézt,
+study.verbs_daily,involve,يشمل,вовлекать,залучати,angażować,zapojit,
+study.verbs_daily,irritate,استفز,бесить,бісити,drażnić,vytáčet,
+study.verbs_daily,join,انضم,присоединяться,приєднуватися,dołączać,připojit,
+study.verbs_daily,juggle,لعب بالكرات,жонглировать,жонглювати,żonglować,žonglovat,žonglovať
+study.verbs_daily,justify,يبرر,оправдывать,виправдовувати,usprawiedliwiać,ospravedlnit,
+study.verbs_daily,knit,يحيك,вязать,в'язати,dziergać,,
+study.verbs_daily,lack,افتقر,недоставать,бракувати,brakować,chybět,chýbať
+study.verbs_daily,launch,يطلق,запускать,запускати,uruchamiać,spustit,
+study.verbs_daily,lean,يتكئ,опираться,спиратися,opierać,opírat,
+study.verbs_daily,lick,يلعق,лизать,лизати,lizać,lízat,
+study.verbs_daily,lighten,خفف,облегчать,полегшувати,ułatwiać,ulehčit,uľahčiť
+study.verbs_daily,locate,يحدد موقع,,,znajdować,,
+study.verbs_daily,maintain,يصون,поддерживать,підтримувати,utrzymywać,udržovat,
+study.verbs_daily,manage,يدير,руководить,завідувати,zarządzać,spravovat,
+study.verbs_daily,mark,علّم,отмечать,позначати,oznaczać,označit,označiť
+study.verbs_daily,marry,تزوج,жениться,одружуватися,żenić,oženit,oženiť
+study.verbs_daily,mend,يرقّع,,,,,
+study.verbs_daily,mention,يذكر,упоминать,згадувати,wspominać,zmínit,
+study.verbs_daily,merge,اندمج,сливаться,зливатися,scalać,sloučit,zlúčiť
+study.verbs_daily,mingle,اختلط,смешиваться,змішуватися,obcować,stýkat,stýkať
+study.verbs_daily,miss,اشتاق,скучать,сумувати,tęsknić,stýskat,
+study.verbs_daily,mock,سخر,насмехаться,кепкувати,kpić,vysmívat,vysmievať
+study.verbs_daily,modify,يعدل,модифицировать,модифікувати,modyfikować,upravit,
+study.verbs_daily,motivate,يحفز,мотивировать,мотивувати,motywować,motivovat,
+study.verbs_daily,mourn,حزن على,скорбеть,оплакувати,opłakiwać,truchlit,smútiť
+study.verbs_daily,mumble,يتمتم,бормотать,бурмотіти,mamrotać,mumlat,
+study.verbs_daily,murmur,همس,журчать,,szemrać,,
+study.verbs_daily,navigate,يتنقل,ориентироваться,орієнтуватися,nawigować,navigovat,
+study.verbs_daily,neglect,يهمل,пренебрегать,нехтувати,zaniedbywać,zanedbat,
+study.verbs_daily,nod,يومئ,кивать,кивати,kiwać,kývat,
+study.verbs_daily,obey,يطيع,подчиняться,підкорятися,słuchać,poslouchat,
+study.verbs_daily,observe,يلاحظ,наблюдать,спостерігати,obserwować,pozorovat,
+study.verbs_daily,obtain,يحصل,получать,отримувати,uzyskiwać,získat,
+study.verbs_daily,occupy,احتل,занимать,займати,zajmować,zabrat,zabrať
+study.verbs_daily,occur,يحدث,происходить,відбуватися,zdarzać,,
+study.verbs_daily,offend,أساء,обижать,кривдити,urażać,dotknout,dotknúť
+study.verbs_daily,omit,حذف,пропускать,пропускати,pomijać,vynechat,vynechať
+study.verbs_daily,operate,يشغل,оперировать,оперувати,operować,operovat,
+study.verbs_daily,oppose,يعارض,противиться,протидіяти,sprzeciwiać,oponovat,
+study.verbs_daily,overcome,يتغلب,преодолевать,долати,pokonywać,překonat,
+study.verbs_daily,pack,حزم,упаковывать,пакувати,pakować,balit,baliť
+study.verbs_daily,participate,يشارك,участвовать,,uczestniczyć,účastnit,
+study.verbs_daily,pat,ربّت,похлопывать,поплескувати,klepać,poklepat,potľapkať
+study.verbs_daily,pause,وقفة,приостанавливать,призупиняти,wstrzymać,pozastavit,pozastaviť
+study.verbs_daily,peek,اختلس النظر,подглядывать,підглядати,podglądać,nakouknout,nazrieť
+study.verbs_daily,perform,أدى,исполнять,виконувати,wykonywać,provést,vykonať
+study.verbs_daily,permit,سمح,допускать,допускати,dopuszczać,povolit,povoliť
+study.verbs_daily,persuade,يقنع,склонять,схиляти,skłaniać,,
+study.verbs_daily,pick,التقط,выбирать,вибирати,,vybrat,
+study.verbs_daily,pierce,يثقب,пронзать,пронизувати,przebijać,probodnout,
+study.verbs_daily,pinch,يقرص,щипать,щипати,szczypać,štípat,
+study.verbs_daily,plead,توسل,умолять,благати,apelować,prosit,prosiť
+study.verbs_daily,pluck,نتف,срывать,зривати,zrywać,trhat,trhať
+study.verbs_daily,polish,يلمّع,полировать,полірувати,polerować,leštit,
+study.verbs_daily,press,ضغط,нажимать,натискати,naciskać,stisknout,
+study.verbs_daily,pretend,يتظاهر,притворяться,вдавати,udawać,předstírat,
+study.verbs_daily,prevent,يمنع,предотвращать,запобігати,zapobiegać,zabránit,
+study.verbs_daily,promote,يروج,продвигать,просувати,promować,propagovat,
+study.verbs_daily,pronounce,نطق,произносить,вимовляти,wymawiać,vyslovit,vysloviť
+study.verbs_daily,propose,يقترح,выдвигать,висувати,proponować,navrhnout,
+study.verbs_daily,prove,يثبت,доказывать,доводити,dowodzić,dokázat,
+study.verbs_daily,provide,وفّر,предоставлять,надавати,udzielać,poskytnout,poskytnúť
+study.verbs_daily,punish,يعاقب,наказывать,карати,karać,trestat,
+study.verbs_daily,pursue,يلاحق,гнаться,переслідувати,ścigać,pronásledovat,
+study.verbs_daily,quarrel,تشاجر,ссориться,сваритися,kłócić,škorpit,škriepiť
+study.verbs_daily,quit,ترك,увольняться,звільнятися,rezygnować,vypovědět,vypovedať
+study.verbs_daily,reach,يصل إلى,достигать,досягти,sięgać,dosahovat,
+study.verbs_daily,react,يتفاعل,реагировать,реагувати,reagować,reagovat,
+study.verbs_daily,reap,حصد,жать,жати,żąć,žnout,žať
+study.verbs_daily,rebuild,أعاد البناء,перестраивать,перебудовувати,odbudować,přestavět,prestavať
+study.verbs_daily,recognize,يتعرف,узнавать,впізнавати,rozpoznawać,poznat,
+study.verbs_daily,recover,يتعافى,поправляться,одужувати,wyzdrowieć,uzdravit,
+study.verbs_daily,reduce,يقلل,сокращать,скорочувати,redukować,redukovat,
+study.verbs_daily,rejoice,يبتهج,ликовать,тішитися,radować,radovat,radovať
+study.verbs_daily,relax,يسترخي,расслабляться,розслаблятися,,,
+study.verbs_daily,release,يطلق سراح,освобождать,випускати,uwalniać,osvobodit,
+study.verbs_daily,rely,يعتمد,полагаться,покладатися,polegać,spoléhat,
+study.verbs_daily,remain,يبقى,оставаться,залишатися,pozostawać,zůstat,
+study.verbs_daily,remove,يزيل,удалять,видаляти,usuwać,odstranit,
+study.verbs_daily,rent,أجّر,арендовать,орендувати,wynajmować,pronajmout,prenajať
+study.verbs_daily,repeat,يكرر,повторять,повторювати,powtarzać,opakovat,
+study.verbs_daily,replace,يستبدل,заменять,замінювати,zastępować,nahradit,
+study.verbs_daily,represent,يمثل,представлять,представляти,reprezentować,zastupovat,
+study.verbs_daily,request,يطلب,запрашивать,запитувати,,žádat,
+study.verbs_daily,resemble,شابه,напоминать,нагадувати,przypominać,připomínat,pripomínať
+study.verbs_daily,resist,يقاوم,сопротивляться,опиратися,,vzdorovat,
+study.verbs_daily,restore,يستعيد,восстанавливать,відновлювати,przywracać,obnovit,
+study.verbs_daily,reveal,يكشف,раскрывать,розкривати,ujawniać,prozradit,
+study.verbs_daily,rinse,يشطف,полоскать,полоскати,płukać,vypláchnout,
+study.verbs_daily,ripen,نضج,созревать,дозрівати,dojrzewać,zrát,zrieť
+study.verbs_daily,roar,يزأر,рычать,ревіти,ryczeć,řvát,
+study.verbs_daily,rot,تعفن,загнивать,,,tlít,tlieť
+study.verbs_daily,rotate,يدور,вращать,обертати,obracać,otáčet,

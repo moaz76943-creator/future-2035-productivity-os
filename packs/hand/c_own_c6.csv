@@ -1,0 +1,433 @@
+branch,en,ar,sv,da,nb,ca,ro
+world.farm_animals,bull,ثور,tjur,,,toro,taur
+world.farm_animals,colt,مهر,hingstföl,hingstføl,hingstføll,poltre,mânz
+world.farm_animals,duckling,فرخ بط,ankunge,andekylling,andunge,aneguet,boboc
+world.farm_animals,ewe,نعجة,tacka,moderfår,søye,ovella,oaie
+world.farm_animals,foal,مهر صغير,föl,føl,føll,,mânzul
+world.farm_animals,hen,دجاجة,höna,høne,høne,gallina,găină
+world.farm_animals,hound,كلب صيد,hund,jagthund,jakthund,gos,copoi
+world.farm_animals,kid,جدي,,gedekid,geitekje,cabrit,ied
+world.farm_animals,mare,فرس,sto,hoppe,hoppe,egua,iapă
+world.farm_animals,stallion,حصان فحل,hingst,hingst,hingst,semental,armăsar
+world.farm_pets,bird cage,قفص طيور,fågelbur,,,,colivie
+world.farm_pets,cowshed,حظيرة بقر,ladugård,,,,grajd
+world.farm_pets,dog bark,نباح,skällande,gø,bjeffe,lladruc,lătrat
+world.farm_pets,fish tank,حوض سمك,akvarium,,,,acvariu
+world.farm_pets,mule,بغل,mulåsna,muldyr,muldyr,mula,catâr
+world.farm_pets,ox,ثور,oxe,,,bou,bou
+world.farm_pets,pony,مهر,ponny,pony,ponni,poni,ponei
+world.farm_pets,stable,إسطبل,stall,,,,
+world.farm_pets,veterinarian,طبيب بيطري,veterinär,,,,veterinar
+world.geography,algae,طحلب,alg,,,,algă
+world.geography,archipelago,أرخبيل,skärgård,øgruppe,øygruppe,arxipèlag,arhipelag
+world.geography,bog,مستنقع,myr,,,,mlaștină
+world.geography,brook,جدول,bäck,bæk,bekk,rierol,pârâu
+world.geography,canal,قناة,kanal,kanal,kanal,canal,canal
+world.geography,canyon,وادٍ عميق,kanjon,,,,canion
+world.geography,cavern,كهف كبير,,,,,
+world.geography,cliff,جرف,klippa,,,,stâncă
+world.geography,coastline,ساحل,kustlinje,kystlinje,kystlinje,,
+world.geography,cove,خليج صغير,vik,bugt,vik,cala,golf
+world.geography,creek,جدول ماء,,å,,,
+world.geography,crest,قمة,kam,,,,creastă
+world.geography,delta,دلتا,delta,,,,deltă
+world.geography,equator,خط الاستواء,ekvator,,,,ecuator
+world.geography,fjord,فيورد,fjord,fjord,fjord,fiord,fiord
+world.geography,geyser,ينبوع حار,gejser,gejser,geysir,guèiser,gheizer
+world.geography,glacier,نهر جليدي,glaciär,,,,ghețar
+world.geography,gorge,مضيق جبلي,ravin,,,,defileu
+world.geography,gulf,خليج,,,bukt,golf,
+world.geography,hemisphere,نصف الكرة,halvklot,,,,emisferă
+world.geography,hillside,سفح,,bjergskråning,åsside,vessant,versant
+world.geography,isthmus,برزخ,näs,landtange,,istme,istm
+world.geography,jungle,غابة استوائية,djungel,,,,junglă
+world.geography,lava,حمم,lava,,,,lavă
+world.geography,marsh,مستنقع,träsk,,,,
+world.geography,oasis,واحة,oas,,,,oază
+world.geography,peak,ذروة,topp,,,,vârf
+world.geography,peninsula,شبه جزيرة,halvö,,,,peninsulă
+world.geography,prairie,سهل عشبي,prärie,,,,prerie
+world.geography,puddle,بركة صغيرة,pöl,,,,băltoacă
+world.geography,rapids,منحدرات مائية,fors,,,,repezișuri
+world.geography,ridge,سلسلة جبلية,ås,bjergryg,,carena,
+world.geography,river bank,ضفة النهر,flodbank,,,,mal
+world.geography,sand dune,كثيب رملي,sanddyn,,,duna,dună
+world.geography,savanna,سافانا,savann,savanne,savanne,sabana,savană
+world.geography,south pole,القطب الجنوبي,sydpolen,,,polsud,polul
+world.geography,stalactite,صاعدة كهفية,stalaktit,,,,stalactită
+world.geography,strait,مضيق,sund,strædet,stredet,estret,strâmtoare
+world.geography,summit,قمة,toppmöte,,,,
+world.geography,swamp,مستنقع,sumpmark,,,,
+world.geography,tundra,توندرا,tundra,tundra,tundra,tundra,tundră
+world.geography,valley floor,قاع الوادي,dalbotten,dalbund,dalbunn,fons,fundul
+world.geography,wetland,أرض رطبة,våtmark,vådområde,våtmark,aiguamoll,zonă
+world.geography,wildfire,حريق غابات,skogsbrand,,,,incendiu
+world.hotel_tourism,brochure,كتيب,broschyr,,,fullet,broșură
+world.hotel_tourism,check in,تسجيل الوصول,checka,tjekke,sjekke,registre,înregistrare
+world.hotel_tourism,city tour,جولة المدينة,stadsrundtur,,,visita,
+world.hotel_tourism,currency exchange,صرف العملات,växelkontor,vekselkontor,vekslingskontor,canvi,schimb
+world.hotel_tourism,extra bed,سرير إضافي,extrasäng,,,llit,pat
+world.hotel_tourism,hotel manager,مدير الفندق,hotelldirektör,,,,director
+world.hotel_tourism,local food,طعام محلي,lokalmat,,,cuina,bucătărie
+world.hotel_tourism,monument,نصب تذكاري,monument,,,,monument
+world.hotel_tourism,room service,خدمة الغرف,rumsservice,,,,room
+world.hotel_tourism,ruins,آثار,ruiner,,,,ruine
+world.hotel_tourism,swimming pool,مسبح,simbassäng,svømmebassin,svømmebasseng,piscina,piscină
+world.hotel_tourism,ticket counter,شباك التذاكر,biljettlucka,,,taquilla,ghișeu
+world.hotel_tourism,tour guide,مرشد سياحي,reseledare,,,,
+world.hotel_tourism,travel agency,وكالة سفر,resebyrå,,,,agenție
+world.jobs_sports,captain,قائد الفريق,kapten,,,capità,căpitan
+world.jobs_sports,cleaner,عامل نظافة,städare,,,netejador,curățitor
+world.jobs_sports,goalkeeper,حارس مرمى,målvakt,,,porter,portar
+world.jobs_sports,interpreter,مترجم فوري,tolk,,,intèrpret,interpret
+world.jobs_sports,photographer,مصور,fotograf,,,fotògraf,fotograf
+world.jobs_sports,race track,مضمار سباق,racerbana,racerbane,racerbane,circuit,circuit
+world.jobs_sports,security guard,حارس أمن,väktare,,,vigilant,paznic
+world.jobs_sports,veterinary doctor,بيطري,veterinär,dyrlæge,veterinær,veterinari,veterinar
+world.materials,bamboo material,خيزران,bambu,,,bambú,bambus
+world.materials,brass,نحاس أصفر,mässing,,,,alamă
+world.materials,coal,فحم,kol,,,,cărbune
+world.materials,diamond,ألماس,diamant,,,,diamant
+world.materials,gemstone,حجر كريم,ädelsten,ædelsten,edelstein,gemma,
+world.materials,granite,جرانيت,granit,,,,granit
+world.materials,gravel,حصى,grus,,,,pietriș
+world.materials,jute,جوت,jute,,,jute,iută
+world.materials,lead,رصاص,bly,,,,plumb
+world.materials,linen,كتان,linne,,,,in
+world.materials,natural gas,غاز طبيعي,naturgas,,,gas,gaz
+world.materials,nylon,نايلون,nylon,,,,nailon
+world.materials,oil crude,نفط,råolja,råolie,råolje,cru,petrol
+world.materials,petrol,بنزين,bensin,,,,benzină
+world.materials,polyester,بوليستر,polyester,,,,poliester
+world.materials,sand material,رمل,sand,,,,
+world.materials,zinc,زنك,zink,,,,zinc
+world.materials_shop,bargaining,مساومة,prutning,handel,prute,regateig,târguială
+world.materials_shop,bracelet,سوار,armband,,,,brățară
+world.materials_shop,earrings,أقراط,örhängen,,,,cercei
+world.materials_shop,fabric shop,محل أقمشة,tygaffär,stofbutik,stoffbutikk,teixits,magazin
+world.materials_shop,hardware shop,محل أدوات,järnaffär,,,ferreteria,fierărie
+world.materials_shop,jeweler,صائغ,juvelerare,,,,bijutier
+world.materials_shop,necklace,عقد,halsband,,,,colier
+world.materials_shop,packing,تغليف,packning,,,,ambalare
+world.materials_shop,shop owner,صاحب المحل,butiksägare,,,,comerciant
+world.materials_shop,wholesaler,تاجر جملة,grossist,,,,angrosist
+world.nature_weather,aurora,شفق قطبي,norrsken,nordlys,nordlys,aurora,aurora
+world.nature_weather,cloudy,غائم,molnig,,,,înnorat
+world.nature_weather,cold wave,موجة برد,kallfront,,,onada,val
+world.nature_weather,cyclone,إعصار حلزوني,cyklon,,,,ciclon
+world.nature_weather,dew,ندى,dagg,,,,rouă
+world.nature_weather,frost,صقيع,frost,,,,ger
+world.nature_weather,hail,برد,hagel,,,,grindină
+world.nature_weather,heatwave,موجة حر,värmebölja,,,,caniculă
+world.nature_weather,mist,ضباب خفيف,dimma,,,,ceață
+world.nature_weather,sandstorm,عاصفة رملية,sandstorm,,,,furtună
+world.nature_weather,season change,تغير الفصول,årstidsväxling,årstidsskifte,årstidsskifte,estacions,anotimp
+world.nature_weather,sunshine,ضوء الشمس,solsken,solskin,,,soare
+world.nature_weather,temperature degree,درجة حرارة,grader,grader,grader,graus,grade
+world.plants_trees,banyan,بانيان,banyan,banyan,banyan,banyan,banian
+world.plants_trees,bark,لحاء,bark,,,,scoarță
+world.plants_trees,bud,برعم,knopp,knop,knopp,gemma,mugur
+world.plants_trees,clover,برسيم,klöver,kløver,kløver,trèvol,trifoi
+world.plants_trees,daisy,أقحوان,tusensköna,tusindfryd,tusenfryd,margarida,margaretă
+world.plants_trees,dandelion,هندباء,maskros,mælkebøtte,løvetann,dent,păpădie
+world.plants_trees,fern,سرخس,ormbunke,bregne,bregne,falguera,ferigă
+world.plants_trees,fir,شجرة التنوب,gran,gran,gran,avet,brad
+world.plants_trees,flax,كتان,lin,,,,in
+world.plants_trees,forest tree,شجرة غابة,skogsträd,skovtræ,skogstre,,
+world.plants_trees,grove,بستان,lund,lund,lund,bosquet,dumbravă
+world.plants_trees,hemp,قنب,hampa,hamp,hamp,cànem,cânepă
+world.plants_trees,herb,عشب طبي,ört,urt,urt,,plantă
+world.plants_trees,ivy,لبلاب,murgröna,vedbend,eføy,heura,iederă
+world.plants_trees,jasmine,ياسمين,jasmin,,,,iasomie
+world.plants_trees,lily,زنبق,lilja,,,,crin
+world.plants_trees,lotus,لوتس,lotus,,,lotus,lotus
+world.plants_trees,maple,قيقب,lönn,løn,lønn,auró,arțar
+world.plants_trees,marigold,قطيفة,tagetes,morgenfrue,ringblomst,clavell,gălbenele
+world.plants_trees,neem tree,شجرة النيم,neem,neem,neem,neem,neem
+world.plants_trees,nettle,قريص,nässla,nælde,nesle,ortiga,urzică
+world.plants_trees,orchid,أوركيد,orkidé,,,,orhidee
+world.plants_trees,peepal,تين مقدس,peepal,peepal,peepal,peepal,peepal
+world.plants_trees,poppy,خشخاش,vallmo,valmue,valmue,rosella,mac
+world.plants_trees,reed,قصب,vass,siv,siv,canya,stuf
+world.plants_trees,sap,نسغ,sav,saft,sevje,saba,sevă
+world.plants_trees,sapling,شتلة شجرة,,,,,puiet
+world.plants_trees,shrub,شجيرة,,,,,arbust
+world.plants_trees,sprout,برعم,grodd,spire,spire,brot,germene
+world.plants_trees,stalk,ساق النبات,stjälk,stilk,stilk,tija,tulpină
+world.plants_trees,stem,جذع,,,,,
+world.plants_trees,sunflower,دوار الشمس,solros,,,,floarea
+world.plants_trees,thistle,شوك,tistel,tidsel,tistel,card,ciulin
+world.plants_trees,tulip,توليب,tulpan,,,,lalea
+world.plants_trees,twig,غصن صغير,kvist,kvist,kvist,,
+world.plants_trees,vine,كرمة,vinranka,,,,viță
+world.plants_trees,willow,صفصاف,pil,,,,salcie
+world.plants_trees,yarrow,ألف ورقة,rölleka,røllike,ryllik,milfulles,coada
+world.professions,actor,ممثل,skådespelare,skuespiller,,,actor
+world.professions,astronomer,عالم فلك,astronom,astronom,astronom,astrònom,astronom
+world.professions,attorney,محامي,,,,,
+world.professions,biologist,عالم أحياء,biolog,biolog,biolog,biòleg,biolog
+world.professions,blacksmith,حداد,smed,smed,smed,ferrer,fierar
+world.professions,cashier job,أمين صندوق,kassör,kasserer,kasserer,caixer,casier
+world.professions,chemist,كيميائي,kemist,kemiker,kjemiker,químic,chimist
+world.professions,clerk,موظف,kontorist,kontorist,,,funcționar
+world.professions,cobbler,إسكافي,skomakare,skomager,skomaker,sabater,cizmar
+world.professions,cyclist,دراج,cyklist,cyklist,syklist,ciclista,ciclist
+world.professions,dentist doctor,طبيب أسنان,tandläkare,,,,
+world.professions,designer,مصمم,formgivare,designer,,,designer
+world.professions,diver,غواص,dykare,dykker,dykker,bussejador,scafandru
+world.professions,fisherman,صياد,fiskare,fisker,,,pescar
+world.professions,geologist,عالم جيولوجيا,geolog,geolog,geolog,geòleg,geolog
+world.professions,hairdresser,مصفف شعر,frisör,frisør,,perruquer,coafor
+world.professions,hunter,صياد,jägare,jæger,,,vânător
+world.professions,inspector,مفتش,inspektör,inspektør,inspektør,inspector,inspector
+world.professions,janitor,حارس نظافة,vaktmästare,pedel,vaktmester,conserge,portar
+world.professions,librarian,أمين مكتبة,bibliotekarie,bibliotekar,bibliotekar,bibliotecari,bibliotecar
+world.professions,lifeguard,منقذ سباحة,badvakt,livredder,badevakt,socorrista,salvamar
+world.professions,merchant,تاجر,köpman,købmand,,,
+world.professions,midwife,قابلة,barnmorska,jordemoder,jordmor,llevadora,moașă
+world.professions,miner,عامل منجم,gruvarbetare,minearbejder,gruvearbeider,miner,miner
+world.professions,optician,اختصاصي بصريات,optiker,optiker,optiker,òptic,optician
+world.professions,painter,دهان,målare,maler,,,pictor
+world.professions,poet,شاعر,poet,digter,,,poet
+world.professions,porter,حمال,bärare,bærer,bærer,porter,hamal
+world.professions,potter,خزّاف,krukmakare,pottemager,pottemaker,terrissaire,olar
+world.professions,principal teacher,ناظر,rektor,rektor,rektor,director,director
+world.professions,professor,أستاذ جامعي,professor,professor,,,
+world.professions,psychologist,عالم نفس,psykolog,psykolog,psykolog,psicòleg,psiholog
+world.professions,scholar,عالم,,,,,
+world.professions,sculptor,نحات,skulptör,billedhugger,billedhugger,escultor,sculptor
+world.professions,secretary,سكرتير,sekreterare,sekretær,,,secretar
+world.professions,shepherd,راعي,herde,hyrde,gjeter,,cioban
+world.professions,surgeon,جراح,kirurg,kirurg,,,chirurg
+world.professions,weaver,نسّاج,vävare,væver,veversk,teixidor,țesător
+world.professions,welder,لحّام,svetsare,,,soldador,sudor
+world.professions,zookeeper,حارس حديقة حيوان,djurskötare,dyrepasser,dyrepasser,cuidador,îngrijitor
+world.safety,be careful,احذر,försiktighet,,,precaució,atenție
+world.safety,danger sign,علامة خطر,varningsskylt,,,,
+world.safety,electric shock,صعقة كهربائية,elchock,,,descàrrega,electrocutare
+world.safety,evacuation,إخلاء,evakuering,,,evacuació,evacuare
+world.safety,fire alarm,إنذار حريق,brandlarm,,,,
+world.safety,first aider,مسعف,livräddare,førstehjælper,førstehjelper,socorrista,salvator
+world.safety,helmet required,الخوذة إلزامية,hjälmtvång,hjelmpligt,hjelmpåbud,casc,cască
+world.safety,keep out,ممنوع الدخول,tillträdesförbud,adgang,adgang,prohibit,interzis
+world.safety,life jacket,سترة نجاة,flytväst,,,armilla,vestă
+world.safety,rescue,إنقاذ,räddning,,,rescat,salvare
+world.safety,speed bump,مطب,farthinder,,,ressalt,limitator
+world.safety,stay calm,ابق هادئا,lugn,,,calma,calm
+world.safety,wet floor,أرضية مبللة,,,,terra,pardoseală
+world.sea_life,anchovy,أنشوجة,ansjovis,,,,hamsie
+world.sea_life,aquarium,حوض أسماك,akvarium,akvarium,akvarium,aquari,acvariu
+world.sea_life,carp,شبوط,karp,,,,
+world.sea_life,catfish,قرموط,havskatt,,,,somn
+world.sea_life,cod,سمك القد,torsk,,,,cod
+world.sea_life,coral reef,شعاب مرجانية,korallrev,,,escull,recif
+world.sea_life,crab claw,كماشة,krabbklo,krabbeklo,krabbeklo,pinça,cleşte
+world.sea_life,eel,ثعبان البحر,ål,,,anguila,anghilă
+world.sea_life,fishing boat,قارب صيد,fiskebåt,,,barca,barcă
+world.sea_life,halibut,هلبوت,hälleflundra,,,hipogloss,calcan
+world.sea_life,herring,رنجة,sill,,,,hering
+world.sea_life,mackerel,ماكريل,makrill,,,,macrou
+world.sea_life,mussel,بلح البحر,,,,,
+world.sea_life,perch,سمك الفرخ,abborre,,,perca,biban
+world.sea_life,pike,سمك الرمح,gädda,,,lluç,știucă
+world.sea_life,reef,شعاب,rev,rev,rev,,
+world.sea_life,sea cucumber,خيار البحر,sjögurka,søpølse,sjøpølse,cogombre,castravete
+world.sea_life,sea turtle,سلحفاة بحرية,,,,tortuga,broască
+world.sea_life,sea urchin,قنفذ البحر,sjöborre,søpindsvin,sjøpinnsvin,eriçó,arici
+world.sea_life,seashell,صدفة,snäcka,konkylie,,cargol,
+world.sea_life,squid,حبار,,,,calamar,calmar
+world.sea_life,stingray,رعاد,rocka,rokke,skate,ratjada,pisică
+world.sea_life,swordfish,سمك السيف,svärdfisk,sværdfisk,sverdfisk,peix,
+world.sea_life,trout,سمك السلمون المرقط,forell,,,,păstrăv
+world.sea_life,tuna fish,تونة,tonfisk,,,tonyina,ton
+world.sea_life,whale shark,قرش الحوت,valhaj,hvalhaj,hvalhai,,
+world.shapes_sizes,bulky,ضخم,skrymmande,omfangsrig,klumpete,voluminós,voluminos
+world.shapes_sizes,cone shape,شكل مخروطي,kon,kegle,kjegle,con,con
+world.shapes_sizes,cube shape,شكل مكعب,kub,terning,terning,cub,cub
+world.shapes_sizes,cylinder shape,شكل أسطواني,cylinder,cylinder,sylinder,cilindre,cilindru
+world.shapes_sizes,extra large,كبير جدا,jättestor,,kjempestor,,
+world.shapes_sizes,heart shape,شكل قلب,hjärta,hjerte,hjerte,cor,inimă
+world.shapes_sizes,medium,متوسط,medelstor,,,mitjà,mediu
+world.shapes_sizes,petite,صغير الحجم,späd,,,menut,
+world.shapes_sizes,rectangle shape,شكل مستطيل,rektangel,rektangel,rektangel,rectangle,dreptunghi
+world.shapes_sizes,slim shape,رفيع,,slank,slank,prim,zvelt
+world.shapes_sizes,sphere shape,شكل كروي,sfär,kugle,kule,esfera,sferă
+world.shapes_sizes,spiral,حلزوني,spiral,,,espiral,spirală
+world.shapes_sizes,tall building,مبنى شاهق,höghus,højhus,høyhus,gratacels,clădire
+world.shapes_sizes,zigzag,متعرج,sicksack,,,ziga-zaga,zigzag
+world.space,asteroid,كويكب,asteroid,,,asteroide,asteroid
+world.space,black hole,ثقب أسود,svart,,,negre,negru
+world.space,constellation,كوكبة,stjärnbild,,,constel·lació,constelație
+world.space,gravity pull,جاذبية,gravitation,tyngdekraft,tyngdekraft,gravetat,gravitație
+world.space,mercury,عطارد,Merkurius,Merkur,Merkur,Mercuri,Mercur
+world.space,meteor,شهاب,meteor,,,meteor,meteor
+world.space,milky way,درب التبانة,vintergatan,,,via,calea
+world.space,moon landing,الهبوط على القمر,månlandning,månelanding,månelanding,allunatge,alunizare
+world.space,neptune,نبتون,Neptunus,Neptun,Neptun,Neptú,Neptun
+world.space,new moon,هلال جديد,nymåne,,,,
+world.space,solar system,المجموعة الشمسية,solsystem,,,sistema,sistem
+world.space,space station,محطة فضائية,rymdstation,,,estació,stație
+world.space,spaceship,مركبة فضائية,rymdskepp,,,nau,navă
+world.space,sunrise sky,شروق الشمس,soluppgång,solopgang,soloppgang,alba,răsărit
+world.space,uranus,أورانوس,Uranus,Uranus,Uranus,Urà,Uranus
+world.space,venus,الزهرة,Venus,Venus,Venus,Venus,Venus
+world.sports_fitness,badminton game,ريشة طائرة,badminton,badminton,badminton,bàdminton,badminton
+world.sports_fitness,baseball,بيسبول,baseboll,baseball,baseball,beisbol,baseball
+world.sports_fitness,bowling,بولينغ,bowling,bowling,bowling,bitlles,bowling
+world.sports_fitness,boxing,ملاكمة,boxning,,,boxa,box
+world.sports_fitness,cricket match,مباراة كريكيت,cricketmatch,cricketkamp,cricketkamp,cricket,cricket
+world.sports_fitness,cycling sport,ركوب الدراجات,cykelsport,,,,
+world.sports_fitness,dumbbell,دمبل,hantel,håndvægt,manual,manuelles,halteră
+world.sports_fitness,flipper,زعنفة غوص,simfena,svømmefødder,svømmeføtter,aleta,labă
+world.sports_fitness,football match,مباراة كرة قدم,fotbollsmatch,fodboldkamp,fotballkamp,,
+world.sports_fitness,gymnastics,جمباز,gymnastik,gymnastik,gymnastikk,gimnàstica,gimnastică
+world.sports_fitness,hockey,هوكي,hockey,,,hoquei,hochei
+world.sports_fitness,judo,جودو,judo,judo,judo,judo,judo
+world.sports_fitness,kabaddi,كابادي,kabaddi,kabaddi,kabaddi,kabaddi,kabaddi
+world.sports_fitness,lap,لفة,varv,omgang,runde,volta,tur
+world.sports_fitness,marathon,ماراثون,maraton,maraton,maraton,marató,maraton
+world.sports_fitness,skates,زلاجات,skridskor,skøjter,skøyter,patins,patine
+world.sports_fitness,skipping rope,حبل القفز,hopprep,sjippetov,hoppetau,corda,coardă
+world.sports_fitness,squats,قرفصاء,knäböj,squat,knebøy,sentadilles,genuflexiuni
+world.sports_fitness,stamina,قدرة التحمل,uthållighet,,,resistència,rezistență
+world.sports_fitness,table tennis,كرة الطاولة,bordtennis,,,,
+world.sports_fitness,trainer,مدرب لياقة,,,,,
+world.sports_fitness,weightlifting,رفع الأثقال,tyngdlyftning,,,halterofília,haltere
+world.transport_travel,bus ticket,تذكرة حافلة,bussbiljett,busbillet,bussbillett,bitllet,bilet
+world.transport_travel,car repair,تصليح سيارة,bilreparation,bilreparation,bilreparasjon,reparació,reparație
+world.transport_travel,cargo,شحنة,last,,,càrrega,încărcătură
+world.transport_travel,destination point,وجهة,destination,destination,destinasjon,destinació,destinație
+world.transport_travel,driver's license,رخصة السواقة,körkort,kørekort,førerkort,carnet,permis
+world.transport_travel,ferry,عبارة,färja,,,ferri,feribot
+world.transport_travel,flat tire,إطار مثقوب,punktering,punktering,punktering,punxada,pană
+world.transport_travel,journey,رحلة طويلة,resa,,,viatge,călătorie
+world.transport_travel,parking,موقف سيارات,parkering,,,,
+world.transport_travel,petrol pump,مضخة وقود,bensinstation,tankstation,bensinstasjon,gasolinera,benzinărie
+world.transport_travel,platform,رصيف,perrong,,,andana,peron
+world.transport_travel,railway,سكة حديد,järnväg,jernbane,jernbane,ferrocarril,cale
+world.transport_travel,road trip,رحلة برية,bilresa,bilferie,biltur,,excursie
+world.transport_travel,timetable train,جدول المواعيد,tidtabell,køreplan,rutetabell,horari,orar
+world.transport_travel,toll,رسوم الطريق,vägavgift,vejafgift,bompenger,peatge,taxă
+world.transport_travel,train ticket,تذكرة قطار,tågbiljett,togbillet,togbillett,,
+world.vehicles,accelerator,دواسة الوقود,gaspedal,,,accelerador,accelerator
+world.vehicles,baggage,أمتعة,bagage,,,,bagaj
+world.vehicles,battery car,بطارية السيارة,elbil,,,elèctric,electric
+world.vehicles,boarding,صعود الطائرة,ombordstigning,,,,îmbarcare
+world.vehicles,caravan,قافلة,husvagn,campingvogn,campingvogn,caravana,rulotă
+world.vehicles,carriage,عربة,vagn,vogn,vogn,vagó,vagon
+world.vehicles,checkpoint,نقطة تفتيش,kontrollpunkt,,,,punct
+world.vehicles,clutch,دبرياج,koppling,kobling,clutch,embragatge,ambreiaj
+world.vehicles,dashboard,لوحة القيادة,instrumentbräda,instrumentbræt,dashbord,tauler,bord
+world.vehicles,deck,سطح السفينة,,,,coberta,punte
+world.vehicles,electric car,سيارة كهربائية,,,,,
+world.vehicles,excavator,حفارة,grävmaskin,gravemaskine,gravemaskin,excavadora,excavator
+world.vehicles,fire truck,سيارة إطفاء,brandbil,,,bombers,pompieri
+world.vehicles,gear,ناقل الحركة,växel,gear,gir,marxa,viteză
+world.vehicles,gondola,جندول,gondol,gondol,gondol,góndola,gondolă
+world.vehicles,headlight,مصباح أمامي,strålkastare,forlygte,frontlykt,far,far
+world.vehicles,mast,صاري,mast,mast,mast,pal,catarg
+world.vehicles,minibus,ميكروباص,minibuss,minibus,minibuss,microbús,microbuz
+world.vehicles,mirror car,مرآة السيارة,backspegel,sidespejl,sidespeil,retrovisor,oglindă
+world.vehicles,oar,مجداف,åra,åre,,rem,vâslă
+world.vehicles,pedal,دواسة,pedal,pedal,pedal,pedal,pedală
+world.vehicles,police car,سيارة شرطة,polisbil,politibil,politibil,,mașina
+world.vehicles,rail,سكة,räls,skinne,skinne,carril,șină
+world.vehicles,rudder,دفة,roder,ror,ror,timó,cârmă
+world.vehicles,sailboat,قارب شراعي,segelbåt,sejlbåd,seilbåt,veler,velier
+world.vehicles,sled,مزلقة,kälke,slæde,kjelke,trineu,sanie
+world.vehicles,sledge,مزلقة,släde,,slede,,
+world.vehicles,spare tire,إطار احتياطي,reservhjul,,,,
+world.vehicles,submarine,غواصة,ubåt,ubåd,ubåt,submarí,submarin
+world.vehicles,van,شاحنة صغيرة,skåpbil,,,furgoneta,furgonetă
+world.vehicles,voyage,رحلة بحرية,sjöresa,,,,călătorie
+world.vehicles,wagon,عربة,,,,carro,căruță
+world.vehicles,windshield,زجاج أمامي,vindruta,forrude,frontrute,parabrisa,parbriz
+world.vehicles,yacht,يخت,yacht,lystyacht,lystyacht,iot,iaht
+world.water_sea,boat trip,رحلة قارب,båttur,bådtur,båttur,excursió,excursie
+world.water_sea,canoe,قارب خفيف,kanot,,,canoa,canoe
+world.water_sea,current,تيار مائي,ström,strøm,strøm,corrent,curent
+world.water_sea,dock,رصيف,docka,,,moll,doc
+world.water_sea,foam,رغوة,skum,skum,skum,escuma,spumă
+world.water_sea,lagoon,بحيرة ساحلية,lagun,,,llacuna,lagună
+world.water_sea,ocean wave,موجة محيط,havsvåg,,,,
+world.water_sea,paddle,مجداف,paddel,,,pala,pagaie
+world.water_sea,pier,رصيف بحري,brygga,mole,molo,,debarcader
+world.water_sea,port city,مدينة ساحلية,hamnstad,havneby,havneby,ciutat,oraș
+world.water_sea,raft,طوف,flotte,,,rai,plută
+world.water_sea,river mouth,مصب النهر,flodmynning,flodmunding,elvemunning,desembocadura,estuar
+world.water_sea,sea breeze,نسيم البحر,havsbris,,,brisa,briză
+world.water_sea,sea level,مستوى سطح البحر,havsnivå,,,nivell,nivelul
+world.water_sea,shipwreck,حطام سفينة,skeppsbrott,skibsvrag,skipsvrak,naufragi,naufragiu
+world.water_sea,swimming sea,سباحة بحرية,bada,bade,bade,banyar,scăldat
+world.water_sea,whirlpool,دوامة ماء,virvel,hvirvel,virvel,remolí,vârtej
+world.wild_animals,alpaca,ألبكة,alpacka,,,,alpaca
+world.wild_animals,anteater,آكل النمل,myrslok,,,,furnicar
+world.wild_animals,antler,قرن الغزال,horn,gevir,gevir,banya,corn
+world.wild_animals,armadillo,مدرع,bältdjur,,,,armadillo
+world.wild_animals,baboon,بابون,babian,,,,babuin
+world.wild_animals,badger,غرير,grävling,,,,bursuc
+world.wild_animals,bat,خفاش,fladdermus,,,ratpenat,liliac
+world.wild_animals,beaver,قندس,bäver,,,,castor
+world.wild_animals,bison,بيسون,bisonoxe,,,bisó,bizon
+world.wild_animals,buffalo wild,جاموس بري,buffel,bøffel,bøffel,búfal,bivol
+world.wild_animals,cheetah,فهد,gepard,,,guepard,ghepard
+world.wild_animals,chimpanzee,شمبانزي,schimpans,,,ximpanzé,cimpanzeu
+world.wild_animals,cobra,كوبرا,kobra,kobra,kobra,cobra,cobră
+world.wild_animals,dinosaur,ديناصور,dinosaurie,dinosaur,dinosaur,dinosaure,dinozaur
+world.wild_animals,ferret,نمس,iller,fritte,ilder,fura,dihor
+world.wild_animals,frog,ضفدع,groda,,,granota,broască
+world.wild_animals,gecko,وزغة,gecko,gekko,gekko,dragó,gecko
+world.wild_animals,gorilla,غوريلا,gorilla,,,goril·la,gorilă
+world.wild_animals,hare,أرنب بري,hare,hare,hare,llebre,
+world.wild_animals,hedgehog,قنفذ,igelkott,,,,arici
+world.wild_animals,hippo,فرس النهر,,,,,
+world.wild_animals,hyena,ضبع,hyena,,,hiena,hienă
+world.wild_animals,iguana,إغوانا,iguana,iguan,iguan,iguana,iguană
+world.wild_animals,koala,كوالا,koala,,,coala,koala
+world.wild_animals,lemur,ليمور,lemur,,,,lemur
+world.wild_animals,lizard,سحلية,ödla,,,llangardaix,șopârlă
+world.wild_animals,llama,لاما,lama,,,,lamă
+world.wild_animals,lynx,وشق,lodjur,,,,râs
+world.wild_animals,meerkat,ميركات,surikat,,,,suricată
+world.wild_animals,mole,خلد,mullvad,muldvarp,muldvarp,talp,cârtiță
+world.wild_animals,mongoose,نمس,mangust,mangust,mangust,mangosta,mangustă
+world.wild_animals,moose,أيل,älg,,,ant,elan
+world.wild_animals,newt,سمندل,vattensalamander,salamander,salamander,tritó,triton
+world.wild_animals,orangutan,إنسان الغاب,orangutang,,,orangutan,urangutan
+world.wild_animals,otter,قضاعة,utter,,,,vidră
+world.wild_animals,panther,فهد أسود,panter,panter,panter,pantera,panteră
+world.wild_animals,platypus,منقار البط,näbbdjur,,,,ornitorinc
+world.wild_animals,polar bear,دب قطبي,isbjörn,isbjørn,isbjørn,,
+world.wild_animals,porcupine,شيهم,piggsvin,,,,
+world.wild_animals,python,أصلة,pyton,pyton,pyton,pitó,piton
+world.wild_animals,raccoon,راكون,tvättbjörn,vaskebjørn,vaskebjørn,,raton
+world.wild_animals,rattlesnake,أفعى جرسية,skallerorm,klapperslange,klapperslange,cascavell,
+world.wild_animals,rhino,وحيد القرن,,,,,
+world.wild_animals,skunk,ظربان,skunk,skunk,skunk,mofeta,sconcs
+world.wild_animals,sloth,كسلان,sengångare,,,,leneș
+world.wild_animals,tapir,تابير,tapir,,,,tapir
+world.wild_animals,toad,علجوم,padda,tudse,padde,gripau,broscoi
+world.wild_animals,weasel,ابن عرس,vessla,væsel,røyskatt,mustela,nevăstuică
+world.wild_animals,yak,ياك,jak,,,,iac
+world.workplace_tools,conveyor,سير ناقل,transportband,transportbånd,transportbånd,cinta,bandă
+world.workplace_tools,desk drawer,درج المكتب,skrivbordslåda,skrivebordsskuffe,skrivebordsskuff,calaix,sertar
+world.workplace_tools,employer,صاحب عمل,arbetsgivare,,,,angajator
+world.workplace_tools,generator,مولد كهرباء,generator,,,generador,generator
+world.workplace_tools,hard hat,خوذة أمان,skyddshjälm,,,,cască
+world.workplace_tools,internship,تدريب عملي,praktik,,,,stagiu
+world.workplace_tools,ladder tool,سلم عمل,stege,,,escala,scară
+world.workplace_tools,ledger,دفتر حسابات,huvudbok,hovedbog,hovedbok,llibre,registru
+world.workplace_tools,scaffold,سقالة,byggnadsställning,,,bastida,schelă
+world.workplace_tools,shift,مناوبة,skift,,,,tură
+world.workplace_tools,stamp pad,وسادة ختم,stämpeldyna,stempelpude,stempelpute,tampó,tampon
+world.workplace_tools,supervisor,مشرف,arbetsledare,,,,supervizor
+world.workplace_tools,teamwork,عمل جماعي,teamwork,,,equip,echipă
+world.workplace_tools,time card,بطاقة دوام,stämpelkort,stempelkort,stempelkort,targeta,pontaj
+world.workplace_tools,tool kit,عدة أدوات,verktygslåda,,,caixa,trusă
+world.workplace_tools,welding,لحام,svetsning,,,soldadura,sudură
+world.workplace_tools,work boots,حذاء عمل,arbetsstövlar,,,botes,bocanci
+world.workplace_tools,work gloves,قفازات عمل,arbetshandskar,,,,
+home.cooking_tools,wok,مقلاة صينية,,wok,,,
+home.decor_light,bulb,مصباح,,,,,
+home.garden_clean,garbage bag,كيس قمامة,,affaldspose,,,
+home.kitchen,dish rack,حامل أطباق,,aftørringsstativ,,,uscător

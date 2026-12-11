@@ -17,14 +17,16 @@
    "syr"
   ],
   "verification": "Local check only (hunspell + wordfreq, no tokens). A, B, C, V accept 'ok' and 'none'; D accepts only 'ok'; any 'doubt' is HELD in packs/held (never deleted), except in noisy-dictionary languages (ko ne ta hi fil ur) where doubt is accepted. No translator key is used.",
+  "full_english_parity": "Owner decision 2026-12-11: for es fr de it pt nl ru pl uk sv da nb tr cs sk ca ro hr bs sr bg el (and ar, 6792 concepts) every English concept gets a one-word counterpart; going over the class cap (A 6000, B 5500) is allowed for these languages only. Add only, never delete or change a word. max_items and tests are unchanged. No native speaker has reviewed these words.",
   "owner_accepts_unchecked": [
    "ha",
    "yo",
    "ps",
    "om",
-   "ig"
+   "ig",
+   "ky"
   ],
-  "owner_accepts_unchecked_note": "Owner decision 2026-12-11: for these class-D languages words with no independent check are accepted when written by a dictionary-style source (doubt is still held). No native speaker reviewed them."
+  "owner_accepts_unchecked_note": "Owner decision 2026-12-11 (ky added 2026-12-12 after the words were reviewed): for these class-D languages words with no independent check are accepted when written by a dictionary-style source (doubt is still held). No native speaker reviewed them."
  },
  "ability_classes": {
   "A": {

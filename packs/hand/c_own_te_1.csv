@@ -1,0 +1,205 @@
+branch,en,ar,te
+common.ideas,ability,قدرة,సామర్థ్యం
+common.ideas,adventure,مغامرة,సాహసం
+common.ideas,alliance,تحالف,కూటమి
+common.ideas,appearance,مظهر,రూపం
+common.ideas,argument,جدال,వాదన
+common.ideas,barrier,حاجز,అడ్డంకి
+common.ideas,belief,اعتقاد,నమ్మకం
+common.ideas,connection,اتصال,సంబంధం
+common.ideas,creature,مخلوق,జీవి
+common.ideas,debate,نقاش,చర్చ
+common.ideas,defeat,هزيمة,ఓటమి
+common.ideas,destiny,مصير,
+common.ideas,discovery,اكتشاف,ఆవిష్కరణ
+common.ideas,emergency,طوارئ,అత్యవసరం
+common.ideas,instruction,تعليمات,
+common.ideas,issue,قضية,సమస్య
+common.ideas,location,موقع,స్థలం
+common.ideas,loyalty,ولاء,విశ్వాసం
+common.ideas,luxury,رفاهية,విలాసం
+common.ideas,material,مادة,పదార్థం
+common.ideas,method,طريقة,పద్ధతి
+common.ideas,mystery,لغز,
+common.ideas,obstacle,عقبة,ఆటంకం
+common.ideas,occasion,مناسبة,సందర్భం
+common.ideas,origin,أصل,మూలం
+common.ideas,pace,وتيرة,వేగం
+common.ideas,possibility,إمكانية,
+common.ideas,rumor,إشاعة,పుకారు
+common.ideas,shortcut,اختصار,దగ్గరదారి
+common.ideas,strategy,استراتيجية,వ్యూహం
+common.ideas,stress,ضغط نفسي,ఒత్తిడి
+common.ideas,virtue,فضيلة,సద్గుణం
+common.objects,chain,سلسلة,గొలుసు
+common.objects,crate,صندوق خشبي,పెట్టె
+common.objects,load,حمولة,బరువు
+common.objects,meal,وجبة,భోజనం
+common.objects,purse,محفظة,పర్సు
+common.people,audience,جمهور,ప్రేక్షకులు
+common.people,author,مؤلف,రచయిత
+common.people,buyer,مشتري,కొనుగోలుదారు
+common.people,volunteer,متطوع,స్వచ్ఛందసేవకుడు
+common.qualities,curved,منحنٍ,వంకర
+common.qualities,digital,رقمي,డిజిటల్
+common.qualities,ordinary,عادي,సాధారణ
+common.qualities,pure,نقي,స్వచ్ఛమైన
+common.qualities,weak,ضعيف,బలహీనమైన
+common.qualities,wild,بري,అడవి
+home.bathroom,faucet,حنفية,కుళాయి
+home.bedroom,lullaby,تهويدة,జోలపాట
+home.electronics,earbuds,سماعات أذن,ఇయర్‌బడ్స్
+home.garden_clean,cobweb,خيط العنكبوت,సాలెగూడు
+home.garden_clean,dust,غبار,దుమ్ము
+home.garden_clean,kennel,بيت كلب,కుక్కగూడు
+home.garden_clean,seedling,شتلة,మొలక
+home.house_rooms,buckle,إبزيم,బకిల్
+home.house_rooms,canvas,قماش الرسم,కాన్వాస్
+home.house_rooms,furnace,فرن صهر,కొలిమి
+home.house_rooms,hammock,أرجوحة شبكية,ఊయల
+home.house_rooms,landlord,مالك العقار,ఇంటియజమాని
+home.house_rooms,mailbox,صندوق البريد,తపాలాపెట్టె
+home.house_rooms,pail,دلو صغير,బకెట్
+home.house_rooms,tenant,مستأجر,అద్దెదారు
+home.house_rooms,threshold,عتبة,గడప
+home.tools_repair,workshop,ورشة,పనిశాల
+life.appearance,bald,أصلع,బట్టతల
+life.appearance,elderly,مسن,వృద్ధుడు
+life.appearance,slim,نحيف,
+life.body_health,allergy,حساسية,అలెర్జీ
+life.body_health,antibiotic,مضاد حيوي,యాంటీబయాటిక్
+life.body_health,asthma,ربو,ఆస్తమా
+life.body_health,bladder,مثانة,మూత్రాశయం
+life.body_health,bleed,نزف,రక్తస్రావం
+life.body_health,blister,بثرة,బొబ్బ
+life.body_health,cholesterol,كوليسترول,కొలెస్ట్రాల్
+life.body_health,cramp,تشنج,తిమ్మిరి
+life.body_health,diabetes,سكري,మధుమేహం
+life.body_health,diet,نظام غذائي,ఆహారక్రమం
+life.body_health,fracture,كسر,ఎముకవిరుపు
+life.body_health,gland,غدة,గ్రంథి
+life.body_health,hiccup,حازوقة,ఎక్కిళ్ళు
+life.body_health,hormone,هرمون,హార్మోన్
+life.body_health,infection,عدوى,ఇన్ఫెక్షన్
+life.body_health,inflammation,التهاب,వాపు
+life.body_health,insomnia,أرق,నిద్రలేమి
+life.body_health,migraine,صداع نصفي,మైగ్రేన్
+life.body_health,pneumonia,التهاب رئوي,న్యుమోనియా
+life.body_health,scar,ندبة,మచ్చ
+life.body_health,snore,شخر,గురక
+life.body_health,symptom,عَرَض,లక్షణం
+life.clothing,beret,قبعة بيريه,బెరెట్
+life.clothing,lace,دانتيل,లేస్
+life.cooking_methods,brew,خمّر الشاي,కాచు
+life.cooking_methods,fill,يحشو,నింపు
+life.cooking_methods,grate,يبشر,తురుము
+life.cooking_methods,grind,يطحن,రుబ్బు
+life.cooking_methods,soak,ينقع,నానబెట్టు
+life.cooking_methods,strain,يصفي,వడకట్టు
+life.dairy_bakery,curd,لبن رائب,
+life.dairy_bakery,lassi,لبن مخيض,లస్సీ
+life.feelings,ambition,طموح,ఆశయం
+life.feelings,awe,رهبة,ఆశ్చర్యం
+life.feelings,boredom,ملل,
+life.feelings,curiosity,فضول,ఆసక్తి
+life.feelings,envy,حسد,
+life.feelings,guilt,ذنب,అపరాధం
+life.feelings,mercy,رحمة,కరుణ
+life.feelings,nostalgia,حنين,జ్ఞాపకం
+life.feelings,patience,صبر,ఓర్పు
+life.feelings,relief,ارتياح,ఉపశమనం
+life.feelings,shame,خجل,సిగ్గు
+life.food_drink,canned,معلب,డబ్బాలోని
+life.food_drink,pepper,فلفل,మిరియం
+life.food_drink,preserve,يحفظ,నిల్వచేయు
+life.greetings_manners,dignity,كرامة,
+life.greetings_manners,diplomacy,دبلوماسية,దౌత్యం
+life.greetings_manners,esteem,احترام,మన్నన
+life.greetings_manners,farewell,وداع,
+life.greetings_manners,formal,رسمي,లాంఛనమైన
+life.greetings_manners,gesture,إيماءة,సంజ్ఞ
+life.greetings_manners,introduction,تعريف,పరిచయం
+life.greetings_manners,manners,آداب,మర్యాద
+life.greetings_manners,offer,عرض,ప్రతిపాదన
+life.greetings_manners,politeness,تهذيب,వినయం
+life.greetings_manners,praise,مديح,ప్రశంస
+life.hobbies,ballet,باليه,బ్యాలే
+life.hobbies,easel,حامل لوحة,ఈజిల్
+life.hobbies,origami,أوريغامي,ఒరిగామి
+life.hobbies,parade,موكب,ఊరేగింపు
+life.hobbies,rehearsal,بروفة,రిహార్సల్
+life.hobbies,riddle,لغز,పొడుపుకథ
+life.hobbies,scoreboard,لوحة النتائج,స్కోర్‌బోర్డు
+life.hobbies,spotlight,كشاف ضوئي,స్పాట్‌లైట్
+life.kids_play,bubbles,فقاعات,బుడగలు
+life.kids_play,cartoon,رسوم متحركة,కార్టూన్
+life.kids_play,rattle,خشخيشة,గిలక
+life.meat_fish,oyster,محار,ముత్యపుచిప్ప
+life.meat_fish,ribs,أضلاع,పక్కటెముకలు
+life.medical,capsule,كبسولة,క్యాప్సూల్
+life.medical,checkup,فحص دوري,పరీక్ష
+life.medical,drip,محلول وريدي,చుక్క
+life.personal_care,lipstick,أحمر شفاه,లిప్‌స్టిక్
+life.personal_care,manicure,مانيكير,మానిక్యూర్
+life.personal_care,toothpick,عود أسنان,పళ్ళుపుల్ల
+life.personal_care,tweezers,ملقط,పట్టకార్లు
+life.personality,sensitive,حساس,సున్నితమైన
+life.personality,serious,جاد,తీవ్రమైన
+life.personality,talkative,ثرثار,వాగుడుకాయ
+life.produce,beet,شمندر,
+life.produce,blackberry,عليق,నేరేడుపండు
+life.produce,cranberry,توت بري,క్రాన్‌బెర్రీ
+life.produce,fennel,شمر,సోంపు
+life.produce,kiwi,كيوي,కివి
+life.produce,raspberry,توت العليق,రాస్ప్‌బెర్రీ
+life.produce,rind,قشرة,తొక్క
+life.produce,ripe,ناضج,పండిన
+life.produce,unripe,غير ناضج,పచ్చి
+life.relationships,clan,عشيرة,వంశం
+life.relationships,companion,رفيق,సహచరుడు
+life.relationships,engagement,خطوبة,నిశ్చితార్థం
+life.relationships,granddaughter,حفيدة,మనవరాలు
+life.relationships,grandson,حفيد,మనవడు
+life.relationships,guardian,وصي,సంరక్షకుడు
+life.relationships,kin,أقارب,
+life.relationships,lineage,نسب,వంశావళి
+life.relationships,offspring,ذرية,సంతానం
+life.relationships,roommate,رفيق السكن,రూమ్‌మేట్
+life.relationships,stepfather,زوج الأم,సవతితండ్రి
+life.relationships,stepmother,زوجة الأب,సవతితల్లి
+life.relationships,teenager,مراهق,కౌమారుడు
+life.relationships,toddler,طفل صغير,పసిబిడ్డ
+life.senses,blunt,غير حاد,మొద్దు
+life.senses,echo,صدى,ప్రతిధ్వని
+life.senses,shine,لمعان,మెరుపు
+life.senses,stench,رائحة كريهة,దుర్వాసన
+life.senses,sticky,لزج,జిగట
+life.senses,tasteless,بلا طعم,చప్పగా
+life.shopping,affordable,بسعر معقول,అందుబాటు
+life.shopping,barcode,رمز شريطي,బార్‌కోడ్
+life.shopping,cart,عربة تسوق,బండి
+life.shopping,compensation,تعويض,పరిహారం
+life.shopping,defective,معيب,లోపభూయిష్టమైన
+life.shopping,durable,متين,మన్నికైన
+life.shopping,exchange,استبدال,మార్పిడి
+life.shopping,extravagant,مسرف,దుబారా
+life.shopping,frugal,مقتصد,పొదుపు
+life.shopping,haggling,مساومة,బేరం
+life.shopping,inventory,مخزون,నిల్వ
+life.shopping,merchandise,بضاعة,సరుకు
+life.shopping,overpriced,باهظ الثمن,
+life.shopping,retailer,بائع تجزئة,చిల్లరవ్యాపారి
+life.shopping,subscription,اشتراك,చందా
+life.shopping,transaction,معاملة,లావాదేవీ
+life.shopping,wholesale,بالجملة,టోకు
+life.spices_grains,basil,ريحان,తులసి
+life.spices_grains,couscous,كسكس,కౌస్కౌస్
+life.spices_grains,oregano,أوريغانو,ఓరెగానో
+life.spices_grains,paprika,بابريكا,పాప్రికా
+life.spices_grains,rosemary,إكليل الجبل,రోజ్‌మేరీ
+life.spices_grains,rye,جاودار,రై
+life.sweets_snacks,crackers,بسكويت مالح,క్రాకర్లు
+life.sweets_snacks,toffee,توفي,టాఫీ
+phrases.opinion,exactly,بالضبط,సరిగ్గా
+phrases.reply,actually,بعبارة أخرى,నిజానికి
+phrases.reply,basically,في الأساس,ప్రధానంగా

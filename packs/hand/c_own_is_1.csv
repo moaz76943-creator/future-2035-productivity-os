@@ -1,0 +1,226 @@
+branch,en,ar,is
+common.ideas,achievement,إنجاز,afrek
+common.ideas,activity,نشاط,starfsemi
+common.ideas,appearance,مظهر,útlit
+common.ideas,argument,جدال,rök
+common.ideas,behavior,سلوك,hegðun
+common.ideas,belief,اعتقاد,trú
+common.ideas,bundle,حزمة,búnt
+common.ideas,comfort,راحة,þægindi
+common.ideas,conflict,صراع,átök
+common.ideas,creature,مخلوق,skepna
+common.ideas,crisis,أزمة,kreppa
+common.ideas,defeat,هزيمة,ósigur
+common.ideas,disaster,كارثة,hörmung
+common.ideas,duty,واجب,skylda
+common.ideas,evolution,تطور,
+common.ideas,expression,تعبير,tjáning
+common.ideas,gap,فجوة,bil
+common.ideas,grace,رشاقة,náð
+common.ideas,importance,أهمية,mikilvægi
+common.ideas,impression,انطباع,
+common.ideas,instinct,غريزة,eðlisávísun
+common.ideas,instruction,تعليمات,fyrirmæli
+common.ideas,issue,قضية,mál
+common.ideas,loyalty,ولاء,tryggð
+common.ideas,mess,فوضى,óreiða
+common.ideas,mold,عفن,mót
+common.ideas,obstacle,عقبة,
+common.ideas,occasion,مناسبة,tilefni
+common.ideas,pace,وتيرة,hraði
+common.ideas,responsibility,مسؤولية,ábyrgð
+common.ideas,trick,خدعة,bragð
+common.ideas,virtue,فضيلة,dyggð
+common.objects,banner,راية,borði
+common.objects,cane,عصا,stafur
+common.objects,flask,قارورة,flaska
+common.objects,stick,عصا,prik
+common.objects,torch,شعلة,kyndill
+common.objects,trap,فخ,gildra
+common.objects,vessel,وعاء,ílát
+home.bedding_laundry,bleach,مبيض,bleikiefni
+home.doors_windows,doorstep,عتبة الباب,þrep
+home.doors_windows,padlock,قفل صغير,hengilás
+home.doors_windows,skylight,نافذة سقفية,þakgluggi
+home.electronics,earbuds,سماعات أذن,
+home.garden_clean,sprinkler,رشاش,úðari
+home.house_rooms,basin,حوض,vaskur
+home.house_rooms,buckle,إبزيم,sylgja
+home.house_rooms,cellar,قبو,
+home.house_rooms,cork,فلين,korkur
+home.house_rooms,furnace,فرن صهر,ofn
+home.house_rooms,gutter,مزراب,þakrenna
+home.house_rooms,hook,خطاف,krókur
+home.house_rooms,hut,كوخ صغير,
+home.house_rooms,lobby,ردهة,anddyri
+home.house_rooms,pail,دلو صغير,fata
+home.house_rooms,playroom,غرفة ألعاب,leikherbergi
+home.house_rooms,rack,رف معدني,grind
+home.house_rooms,sack,كيس كبير,poki
+home.house_rooms,saddle,سرج,hnakkur
+home.house_rooms,tile,بلاطة,flís
+home.house_rooms,vault,قبو,hvelfing
+home.house_rooms,whistle,صفارة,flauta
+home.kitchen,thermos,ترمس,hitabrúsi
+home.tools_repair,anvil,سندان,steðji
+home.tools_repair,axle,محور العجلة,ás
+home.tools_repair,beam,عارضة,bjálki
+home.tools_repair,blade,نصل,blað
+home.tools_repair,clamp,ملزمة,klemma
+home.tools_repair,crowbar,عتلة,kúbein
+home.tools_repair,filter,مرشح,sía
+home.tools_repair,gauge,مقياس,mælir
+home.tools_repair,hacksaw,منشار معادن,járnsög
+home.tools_repair,knob,مقبض,hnúður
+home.tools_repair,lever,رافعة,vogarstöng
+home.tools_repair,loom,نول,vefstóll
+home.tools_repair,mallet,مطرقة خشبية,tréhamar
+home.tools_repair,mortar,هاون,mortél
+home.tools_repair,plank,لوح خشب,planki
+home.tools_repair,plaster,جص,múrhúð
+home.tools_repair,reel,بكرة,hjól
+home.tools_repair,rivet,مسمار برشام,hnoð
+home.tools_repair,rod,قضيب,stöng
+home.tools_repair,spade,رفش,
+home.tools_repair,spindle,مغزل,snælda
+home.tools_repair,spoke,شعاع العجلة,teinn
+home.tools_repair,spool,بكرة خيط,spóla
+home.tools_repair,stake,وتد,staur
+home.tools_repair,strap,سير,ól
+home.tools_repair,tank,خزان,tankur
+home.tools_repair,thimble,كشتبان,fingurbjörg
+home.tools_repair,tong,ملقط كبير,
+home.tools_repair,trowel,مالج,múrskeið
+home.tools_repair,valve,صمام,loki
+home.tools_repair,wedge,إسفين,fleygur
+home.tools_repair,yoke,نير,ok
+home.tools_repair,vise,ملزمة,skrúfstykki
+home.tools_repair,winch,ونش,vinda
+life.appearance,dimples,غمازات,spékoppar
+life.appearance,elderly,مسن,aldraður
+life.body_health,artery,شريان,slagæð
+life.body_health,belch,تجشأ,ropi
+life.body_health,bleed,نزف,blæða
+life.body_health,blush,احمر خجلا,roðna
+life.body_health,cartilage,غضروف,brjósk
+life.body_health,cavity,تجويف,hola
+life.body_health,cerebellum,مخيخ,smáheili
+life.body_health,clinic,عيادة,læknastofa
+life.body_health,dandruff,قشرة الرأس,flasa
+life.body_health,dermatitis,التهاب الجلد,húðbólga
+life.body_health,eardrum,طبلة الأذن,hljóðhimna
+life.body_health,esophagus,مريء,vélinda
+life.body_health,intestine,أمعاء,þarmur
+life.body_health,itch,حكة,kláði
+life.body_health,ligament,رباط,liðband
+life.body_health,limb,طرف,útlimur
+life.body_health,limp,عرج,haltra
+life.body_health,lymph,لمف,eitlar
+life.body_health,pancreas,بنكرياس,bris
+life.body_health,pimple,حبة شباب,bóla
+life.body_health,rehabilitation,إعادة تأهيل,endurhæfing
+life.body_health,scalp,فروة الرأس,hársvörður
+life.body_health,snore,شخر,hrjóta
+life.body_health,spit,بصق,hráki
+life.body_health,stutter,تلعثم,stama
+life.body_health,urine,بول,þvag
+life.body_health,wink,غمز,blikk
+life.body_health,womb,رحم,leg
+life.clothing,dungarees,بنطال بصدرية,smekkbuxur
+life.clothing,saree,ساري,sari
+life.clothing,velvet,مخمل,flauel
+life.cooking_methods,blend,يخلط,
+life.cooking_methods,brew,خمّر الشاي,brugga
+life.cooking_methods,defrost,يذيب الثلج,afþíða
+life.cooking_methods,fill,يحشو,fylla
+life.cooking_methods,grate,يبشر,raspa
+life.cooking_methods,grind,يطحن,mala
+life.cooking_methods,simmer,يغلي ببطء,malla
+life.cooking_methods,soak,ينقع,bleyta
+life.cooking_methods,spread,يدهن,smyrja
+life.cooking_methods,squeeze,يعصر,kreista
+life.cooking_methods,strain,يصفي,sigta
+life.feelings,anxiety,قلق,kvíði
+life.feelings,awe,رهبة,lotning
+life.feelings,bliss,نعيم,alsæla
+life.feelings,delight,بهجة,unun
+life.feelings,despair,يأس,örvænting
+life.feelings,disgust,اشمئزاز,viðbjóður
+life.feelings,dread,رعب,skelfing
+life.feelings,fury,غضب شديد,heift
+life.feelings,gloom,كآبة,drungi
+life.feelings,grief,حزن عميق,sorg
+life.feelings,groan,أنّ,stuna
+life.feelings,guilt,ذنب,sekt
+life.feelings,joy,فرح,gleði
+life.feelings,longing,شوق,
+life.feelings,moan,أنين,kvein
+life.feelings,mood,مزاج,skap
+life.feelings,panic,ذعر,ofsahræðsla
+life.feelings,pity,شفقة,meðaumkun
+life.feelings,rage,غيظ,reiði
+life.feelings,remorse,ندم,iðrun
+life.feelings,sorrow,أسى,harmur
+life.feelings,suspicion,شك,grunur
+life.feelings,thrill,إثارة,spenna
+life.feelings,zeal,حماس,ákafi
+life.food_drink,canned,معلب,niðursoðinn
+life.food_drink,pepper,فلفل,pipar
+life.food_drink,marinate,يتبل,marinera
+life.food_drink,preserve,يحفظ,varðveita
+life.greetings_manners,apology,اعتذار,
+life.greetings_manners,dignity,كرامة,
+life.greetings_manners,diplomacy,دبلوماسية,diplómatía
+life.greetings_manners,esteem,احترام,álit
+life.greetings_manners,farewell,وداع,kveðja
+life.greetings_manners,formal,رسمي,formlegur
+life.greetings_manners,gesture,إيماءة,bending
+life.greetings_manners,greet,يحيي,heilsa
+life.greetings_manners,introduction,تعريف,kynning
+life.greetings_manners,manners,آداب,siðir
+life.greetings_manners,politeness,تهذيب,kurteisi
+life.greetings_manners,praise,مديح,lof
+life.hobbies,baking,خبز الحلويات,bakstur
+life.hobbies,kayaking,تجديف بالكاياك,kajak
+life.hobbies,sketching,رسم تخطيطي,skissa
+life.kids_play,rattle,خشخيشة,skrölt
+life.meat_fish,ribs,أضلاع,rif
+life.medical,checkup,فحص دوري,skoðun
+life.medical,drip,محلول وريدي,dropi
+life.personal_care,aftershave,عطر بعد الحلاقة,rakspíri
+life.personal_care,manicure,مانيكير,handsnyrting
+life.personality,cruelty,قسوة,grimmd
+life.personality,emotional,عاطفي,tilfinninganæmur
+life.personality,generosity,كرم,rausn
+life.personality,humility,تواضع,auðmýkt
+life.personality,laziness,كسل,leti
+life.personality,selfishness,أنانية,eigingirni
+life.personality,stubbornness,عناد,þrjóska
+life.produce,berry,توت,ber
+life.produce,pod,قرن البازلاء,fræbelgur
+life.produce,rind,قشرة,börkur
+life.relationships,anniversary,ذكرى سنوية,
+life.relationships,companion,رفيق,
+life.relationships,engagement,خطوبة,trúlofun
+life.relationships,fiance,خطيب,unnusti
+life.relationships,lineage,نسب,
+life.senses,blunt,غير حاد,bitlaus
+life.senses,cool,بارد منعش,svalur
+life.senses,dull,باهت,sljór
+life.senses,shine,لمعان,glans
+life.senses,stench,رائحة كريهة,fnykur
+life.senses,tasteless,بلا طعم,bragðlaus
+life.shopping,compensation,تعويض,bætur
+life.shopping,exchange,استبدال,skipti
+life.shopping,extravagant,مسرف,eyðslusamur
+life.shopping,inventory,مخزون,birgðir
+life.shopping,merchandise,بضاعة,vara
+life.shopping,subscription,اشتراك,áskrift
+life.shopping,transaction,معاملة,viðskipti
+life.spices_grains,aniseed,يانسون,anís
+life.spices_grains,chili,فلفل حار,chili
+life.spices_grains,grain,حبة,korn
+life.spices_grains,maize,ذرة صفراء,maís
+life.spices_grains,rye,جاودار,rúgur
+life.sweets_snacks,crackers,بسكويت مالح,kex
+life.sweets_snacks,toffee,توفي,

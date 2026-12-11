@@ -1,7 +1,7 @@
 # Handoff: word expansion to each language's own cap (NOT 20,000) (written words, own-knowledge source)
 
 Source policy: words are written by Claude from its own knowledge of each language (packs/PROVENANCE.md).
-No dictionary, PanLex or Wikidata data is copied. The frequency list (wordfreq) is used only to rank English concepts.
+Provenance (accurate): words come from three sources. (1) Gemini translations of numbered request files, (2) the AI agent's own knowledge for languages it knows well (files `c_own_<lang>_<n>.csv`), and (3) the hand CSVs of earlier batches. Local dictionary and frequency lists (Hunspell, wordfreq) are used only to check spelling and to rank English concepts; no dictionary, PanLex or Wikidata entries are bulk-copied. No native speaker has reviewed any word. Words held by the filters stay in `packs/held/`.
 No native speaker has reviewed any word. Unsure words are left empty, never guessed.
 
 ## SIMPLE MODE (owner, 2026-12-10) - read this first
@@ -78,3 +78,12 @@ Order of languages after that: pt ru tr zh ja ko hi id vi fa pl nl uk sv, then e
 2. Run `wordindex.py plan` for de it pt ru tr zh ja ko hi id vi fa pl nl uk sv, fill the gaps (same existing branches).
 3. Only after gaps: new frequency concepts (`freq_candidates.py`) in a new topic; wire catalog.json, alias.json, sections.json, names/*.json.
 4. Known data issues (report only, do not delete): `wordindex.py audit . si|pa|sr|kn|uz|bn` shows words outside their script.
+
+## Gemini replies: ingest checklist (mistakes seen so far, do not repeat)
+1. Map `english -> word` ONLY for concepts in that language's plan file; slice plans by line ranges, never regenerate (the plan reads content-packs and re-lists unbuilt work).
+2. Run `python3 tool/ai/packs/gem_check.py <lang> in.txt` before `fill_lines.py`: it flags wrong script, copies of the English word and one word given to several concepts.
+3. Read the flagged lines and a sample of 30 unflagged ones. Known Gemini faults: a neighbour-concept word (mule -> giraffe, padlock -> key, hard -> expensive, abroad -> office), glued multi-word verbs, a word for the Arabic gloss instead of the English concept, a second half of the file that repeats concepts the app already has.
+4. Drop wrong cells by concept name; never edit existing rows. Blank any cell with a space.
+5. Build with `freq_build.py fill ... --verify`, run only `python3 tool/check_data_safety.py`, then `bash tool/ship_words.sh`.
+6. Class D languages (ha yo ps om ig) are accepted without an independent check by owner decision (`policy.owner_accepts_unchecked`); say in the report that no native speaker reviewed any word.
+7. Send request files with SendUserFile and a one-line caption naming the language and the count; keep long instructions inside the file, not in chat.
