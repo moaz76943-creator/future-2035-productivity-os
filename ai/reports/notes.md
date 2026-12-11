@@ -8,3 +8,4 @@
 - 12-11 14:55 task lib/features/calendar/presentation/day_agenda.dart: patch did not apply: error: patch failed: lib/features/calen; DayAgenda currently renders a full card-based list (EventRowTile, milestones, tasks) which is too heavy for a compact "today's events" strip under a month grid.
 - 12-11 15:53 improve lib/features/flashcards/domain/conjugation/fr_rules.dart: no patch; Domain logic only — no UI layout, overflow, RTL, or accessibility concerns apply.
 - 12-11 16:54 task lib/features/dashboard/presentation/dashboard_screen/stats.dart: patch did not apply: error: patch failed: lib/features/dashb; _HeroBackdrop lacks a gentle gradient sky behind the mountain landscape, making the hero feel flat and less calm
+- 12-11 17:57 task lib/features/dashboard/presentation/dashboard_screen/header.dart: critic rejected: Redundant controls and layout risk: adds a ; Greeting uses headlineMedium weight (medium) instead of larger lighter weight for calm hierarchy
