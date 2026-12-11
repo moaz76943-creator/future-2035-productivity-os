@@ -92,6 +92,8 @@ def build(rows_files, langs, branch, root=REPO, held=None, verify_words=False, t
                     hold(held, 'word', 'ar', branch, en, cells['ar'], word_ok(cells['ar'], 'ar', root))
                     continue            # the Arabic pivot is required for a shared concept
                 row = {'branch': parts[2 + len(langs)].strip() if len(parts) > 2 + len(langs) and parts[2 + len(langs)].strip() else branch, 'en': en, 'ar': cells['ar']}
+                if FRESH and db is not None and db.execute('SELECT 1 FROM words WHERE lang=? AND norm=? LIMIT 1', ('ar', wordindex.norm(cells['ar']))).fetchone():
+                    row['ar'] = ''      # --fresh: the Arabic word already exists (it only served as the pivot), no duplicate row
                 for lg in langs:
                     if cells[lg] and db is not None and db.execute('select 1 from words where lang=? and en=? limit 1', (lg, en)).fetchone():
                         cells[lg] = ''      # this language already has the concept: add only, never replace
@@ -112,7 +114,7 @@ def build(rows_files, langs, branch, root=REPO, held=None, verify_words=False, t
                         row[lg] = cells[lg]
                         added[lg] += 1
                 seen.add(hand.concept_id(en))
-                added['ar'] += 1
+                added['ar'] += bool(row['ar'])
                 out.append(row)
     if verify_words:   # independent checks: unsure words are held for review, never guessed
         kw = {'translate': translate} if translate else {}
