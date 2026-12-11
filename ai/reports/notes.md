@@ -11,3 +11,4 @@
 - 12-11 17:57 task lib/features/dashboard/presentation/dashboard_screen/header.dart: critic rejected: Redundant controls and layout risk: adds a ; Greeting uses headlineMedium weight (medium) instead of larger lighter weight for calm hierarchy
 - 12-11 18:54 task lib/core/design_system/components/surfaces.dart: patch did not apply: error: patch failed: lib/core/design_sy; LuxCard uses hard-coded shadow values (blurRadius 24, offset 10, spread -12) instead of tokens, making shadows too pronounced for calm aesthetic
 - 12-11 19:53 improve lib/features/flashcards/domain/session_again_scheduler.dart: no patch; Domain logic only — no UI layout, overflow, RTL, or accessibility concerns apply.
+- 12-11 20:48 task lib/features/focus/presentation/focus_screen/countdown_choices.dart: no patch; The requested layout changes (mode chips as one rounded segmented row above the ring, and two small stat cards under the controls) belong to the parent FocusScr
