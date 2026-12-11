@@ -9,7 +9,7 @@ common.objects,banner,راية,bango
 common.objects,bead,خرزة,ushanga
 home.tools_repair,beam,عارضة,boriti
 common.ideas,beginning,بداية,mwanzo
-home.tools_repair,blade,نصل,makali
+home.tools_repair,blade,نصل,
 life.feelings,bliss,نعيم,raha
 life.clothing,blouse,بلوزة,blauzi
 home.bathroom,bubble,فقاعة,kiputo
@@ -25,14 +25,14 @@ common.ideas,ceremony,حفل,sherehe
 home.cooking_tools,chopsticks,عيدان الطعام,vijiti
 life.hobbies,circus,سيرك,sarakasi
 life.body_health,clinic,عيادة,zahanati
-life.hobbies,clown,مهرج,kichekesho
+life.hobbies,clown,مهرج,
 life.drinks,cocoa,كاكاو,kakao
 common.ideas,condition,حالة,hali
 life.feelings,confusion,ارتباك,mkanganyiko
 common.objects,crown,تاج,taji
 life.personality,cruelty,قسوة,ukatili
 life.medical,crutch,عكاز,mkongojo
-common.people,dancer,راقص,mchezaji
+common.people,dancer,راقص,
 common.ideas,darkness,ظلام,giza
 life.feelings,delight,بهجة,
 common.ideas,depth,عمق,kina
@@ -59,7 +59,7 @@ life.body_health,footprint,أثر قدم,nyayo
 common.ideas,frequency,تردد,marudio
 common.ideas,friendship,صداقة,urafiki
 life.feelings,fury,غضب شديد,
-common.people,gardener,بستاني,mkulima
+common.people,gardener,بستاني,
 common.ideas,generation,جيل,kizazi
 life.personality,generosity,كرم,ukarimu
 common.ideas,glory,مجد,utukufu
@@ -94,7 +94,7 @@ life.feelings,loneliness,وحدة,
 life.feelings,longing,شوق,
 life.spices_grains,maize,ذرة صفراء,mahindi
 life.clothing,mask,قناع,kinyago
-common.ideas,mess,فوضى,fujo
+common.ideas,mess,فوضى,
 home.tools_repair,mortar,هاون,kinu
 home.decor_light,mosaic,فسيفساء,mosaiki
 common.qualities,muddy,موحل,tope
@@ -116,7 +116,7 @@ common.ideas,poverty,فقر,umaskini
 common.ideas,privacy,خصوصية,faragha
 home.tools_repair,pump,مضخة,pampu
 life.feelings,rage,غيظ,
-home.tools_repair,reel,بكرة,kitanzi
+home.tools_repair,reel,بكرة,
 common.ideas,reflection,انعكاس,tafakari
 common.ideas,responsibility,مسؤولية,
 common.ideas,reward,مكافأة,zawadi
@@ -129,7 +129,7 @@ home.house_rooms,sack,كيس كبير,gunia
 home.house_rooms,saddle,سرج,tandiko
 life.food_drink,sauce,صلصة,mchuzi
 home.cooking_tools,saucepan,قدر صغير,
-life.body_health,scalp,فروة الرأس,utosi
+life.body_health,scalp,فروة الرأس,
 common.qualities,scarce,نادر,haba
 life.dairy_bakery,scone,سكون,skoni
 common.ideas,security,أمن,
@@ -166,7 +166,7 @@ common.objects,vessel,وعاء,chombo
 common.ideas,victory,نصر,ushindi
 common.ideas,weakness,ضعف,udhaifu
 common.ideas,wealth,ثراء,utajiri
-home.tools_repair,wedge,إسفين,kabari
+home.tools_repair,wedge,إسفين,
 common.objects,wick,فتيلة,utambi
 common.objects,wreath,إكليل,shada
 common.qualities,wrinkled,مجعد,makunyanzi
