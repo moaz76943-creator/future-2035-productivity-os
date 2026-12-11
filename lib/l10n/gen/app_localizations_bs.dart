@@ -4382,12 +4382,6 @@ class AppLocalizationsBs extends AppLocalizations {
       'Uključite do šest pravih snimaka, podesite jačinu svakog i sačuvajte mješavinu pod nazivom. Sviraju u pozadini, a tajmer za spavanje ih može zaustaviti. Muzika se ne koristi.';
 
   @override
-  String get faqReadingQ => 'Kako čitam svoje tekstove?';
-
-  @override
-  String get faqReadingA => 'Otvorite Studio za čitanje, dodajte tekst ili datoteku i čitajte na svoj način. Dodirnite rečenicu da je čujete i sačuvate kao karticu. Dok čitate mogu svirati tihi zvuci prirode.';
-
-  @override
   String get faqCalendarQ => 'Može li kalendar prikazivati datume po Hidžri?';
 
   @override
@@ -5594,4 +5588,11 @@ class AppLocalizationsBs extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Zadana slika';
+
+  @override
+  String get faqReadingQ => 'Kako čitam svoje tekstove?';
+
+  @override
+  String get faqReadingA =>
+      'Otvorite Studio za čitanje, dodajte tekst ili datoteku i čitajte na svoj način. Dodirnite rečenicu da je čujete i sačuvate kao karticu. Dok čitate mogu svirati tihi zvuci prirode.';
 }

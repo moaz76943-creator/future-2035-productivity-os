@@ -4375,12 +4375,6 @@ class AppLocalizationsCs extends AppLocalizations {
       'Zapněte až šest skutečných nahrávek, každé nastavte hlasitost a mix si uložte pod názvem. Hrají dál na pozadí a časovač usnutí je může zastavit. Žádná hudba se nepoužívá.';
 
   @override
-  String get faqReadingQ => 'Jak si přečtu vlastní texty?';
-
-  @override
-  String get faqReadingA => 'Otevřete Čtecí studio, přidejte text nebo soubor a čtěte po svém. Klepnutím na větu ji uslyšíte a uložíte jako kartu. Při čtení mohou hrát tiché zvuky přírody.';
-
-  @override
   String get faqCalendarQ => 'Umí kalendář zobrazit data podle hidžry?';
 
   @override
@@ -5585,4 +5579,11 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Výchozí obrázek';
+
+  @override
+  String get faqReadingQ => 'Jak si přečtu vlastní texty?';
+
+  @override
+  String get faqReadingA =>
+      'Otevřete Čtecí studio, přidejte text nebo soubor a čtěte po svém. Klepnutím na větu ji uslyšíte a uložíte jako kartu. Při čtení mohou hrát tiché zvuky přírody.';
 }
