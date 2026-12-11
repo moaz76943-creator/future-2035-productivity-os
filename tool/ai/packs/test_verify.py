@@ -21,9 +21,9 @@ class DecisionTest(unittest.TestCase):
         self.assertEqual(verify.decide('ta', 'ok')[0], 'accept')          # C: owner decision 2026-12-10, no key
         self.assertEqual(verify.decide('ta', 'doubt')[0], 'accept')       # ta dictionary is noisy (24% of existing words flagged)
         self.assertEqual(verify.decide('ka', 'doubt')[0], 'hold')
-        self.assertEqual(verify.decide('ky', 'none', True)[0], 'accept')  # D with no checker needs the translator
-        self.assertEqual(verify.decide('ky', 'none', False)[0], 'hold')
-        self.assertIn('unverified', verify.decide('ky', 'none')[1])
+        self.assertEqual(verify.decide('mn', 'none', True)[0], 'accept')  # D with no checker needs the translator
+        self.assertEqual(verify.decide('mn', 'none', False)[0], 'hold')
+        self.assertIn('unverified', verify.decide('mn', 'none')[1])
 
     def test_translator_agreement(self):
         self.assertTrue(vt.agrees('The table', 'table'))
@@ -41,13 +41,13 @@ class DecisionTest(unittest.TestCase):
 
 class VerifyRowsTest(unittest.TestCase):
     def test_hold_words_the_checks_cannot_accept(self):
-        rows = [{'en': 'table', 'ky': 'стол', 'es': 'mesa'}, {'en': 'chair', 'ky': 'отургуч', 'es': 'sillaa'}]
-        fake_local = {('ky', 'стол'): 'none', ('ky', 'отургуч'): 'none', ('es', 'mesa'): 'ok', ('es', 'sillaa'): 'doubt'}
+        rows = [{'en': 'table', 'mn': 'стол', 'es': 'mesa'}, {'en': 'chair', 'mn': 'отургуч', 'es': 'sillaa'}]
+        fake_local = {('mn', 'стол'): 'none', ('mn', 'отургуч'): 'none', ('es', 'mesa'): 'ok', ('es', 'sillaa'): 'doubt'}
         with mock.patch.object(verify_local, 'local_check', side_effect=lambda root, lg, w: fake_local[(lg, w)]):
-            held = verify.verify_rows(rows, ['ky', 'es'], '.', translate=lambda lg, pairs: {w: w == 'стол' for w, _ in pairs})
+            held = verify.verify_rows(rows, ['mn', 'es'], '.', translate=lambda lg, pairs: {w: w == 'стол' for w, _ in pairs})
         got = {(r['en'], lg): why for r, lg, w, why in held}
-        self.assertEqual(set(got), {('chair', 'ky'), ('chair', 'es')})
-        self.assertIn('differs', got[('chair', 'ky')])
+        self.assertEqual(set(got), {('chair', 'mn'), ('chair', 'es')})
+        self.assertIn('differs', got[('chair', 'mn')])
         self.assertIn('spelling', got[('chair', 'es')])
 
     def test_build_with_verify_leaves_cell_empty_and_holds_it(self):
