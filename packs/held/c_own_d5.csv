@@ -1,0 +1,89 @@
+kind,lang,branch,en,word,reason
+word,sr,world.shapes_sizes,petite,ситан,same word as another concept in the topic
+word,sr,world.shapes_sizes,tall building,neboder,not in Cyrl script
+word,el,world.space,milky way,Γαλαξίας,same word as another concept in the topic
+word,el,world.space,uranus,Ουρανός,same word as another concept in the topic
+word,hr,world.sports_fitness,football match,utakmica,same word as another concept in the topic
+word,bs,world.sports_fitness,football match,utakmica,same word as another concept in the topic
+word,sr,world.sports_fitness,football match,утакмица,same word as another concept in the topic
+word,bg,world.sports_fitness,football match,мач,same word as another concept in the topic
+word,el,world.sports_fitness,football match,αγώνας,same word as another concept in the topic
+word,bg,world.sports_fitness,table tennis,тенис,same word as another concept in the topic
+word,hr,world.sports_fitness,trainer,trener,same word as another concept in the topic
+word,bs,world.sports_fitness,trainer,trener,same word as another concept in the topic
+word,sr,world.sports_fitness,trainer,тренер,same word as another concept in the topic
+word,bg,world.sports_fitness,trainer,треньор,same word as another concept in the topic
+word,el,world.sports_fitness,trainer,προπονητής,same word as another concept in the topic
+word,el,world.transport_travel,journey,ταξίδι,same word as another concept in the topic
+word,hr,world.transport_travel,train ticket,karta,same word as another concept in the topic
+word,bs,world.transport_travel,train ticket,karta,same word as another concept in the topic
+word,bg,world.transport_travel,train ticket,билет,same word as another concept in the topic
+word,el,world.transport_travel,train ticket,εισιτήριο,same word as another concept in the topic
+word,ar,x,auto rickshaw,توك توك,repeated word (degenerate text)
+word,hr,world.vehicles,electric car,električni,same word as another concept in the topic
+word,bs,world.vehicles,electric car,električni,same word as another concept in the topic
+word,hr,world.water_sea,ocean wave,val,same word as another concept in the topic
+word,sr,world.water_sea,ocean wave,талас,same word as another concept in the topic
+word,bg,world.water_sea,ocean wave,вълна,same word as another concept in the topic
+word,el,world.water_sea,ocean wave,κύμα,same word as another concept in the topic
+word,el,world.water_sea,pier,αποβάθρα,same word as another concept in the topic
+word,hr,world.water_sea,port city,luka,same word as another concept in the topic
+word,bs,world.water_sea,port city,luka,same word as another concept in the topic
+word,sr,world.water_sea,port city,лука,same word as another concept in the topic
+word,bg,world.water_sea,port city,пристанище,same word as another concept in the topic
+word,el,world.water_sea,port city,λιμάνι,same word as another concept in the topic
+word,hr,world.wild_animals,buffalo wild,bizon,same word as another concept in the topic
+word,bs,world.wild_animals,buffalo wild,bizon,same word as another concept in the topic
+word,hr,world.wild_animals,hare,zec,same word as another concept in the topic
+word,bs,world.wild_animals,hare,zec,same word as another concept in the topic
+word,sr,world.wild_animals,hare,зец,same word as another concept in the topic
+word,bg,world.wild_animals,hare,заек,same word as another concept in the topic
+word,bg,world.wild_animals,hippo,хипопотам,same word as another concept in the topic
+word,el,world.wild_animals,hippo,ιπποπόταμος,same word as another concept in the topic
+word,hr,world.wild_animals,rhino,nosorog,same word as another concept in the topic
+word,bs,world.wild_animals,rhino,nosorog,same word as another concept in the topic
+word,sr,world.wild_animals,rhino,носорог,same word as another concept in the topic
+word,bg,world.wild_animals,rhino,носорог,same word as another concept in the topic
+word,el,world.wild_animals,rhino,ρινόκερος,same word as another concept in the topic
+word,hr,world.wild_animals,skunk,tvor,same word as another concept in the topic
+word,bs,world.wild_animals,skunk,tvor,same word as another concept in the topic
+word,hr,world.workplace_tools,hard hat,kaciga,same word as another concept in the topic
+word,bs,world.workplace_tools,hard hat,kaciga,same word as another concept in the topic
+word,bg,world.workplace_tools,hard hat,каска,same word as another concept in the topic
+word,el,world.workplace_tools,hard hat,κράνος,same word as another concept in the topic
+word,hr,world.workplace_tools,work gloves,rukavice,same word as another concept in the topic
+word,bs,world.workplace_tools,work gloves,rukavice,same word as another concept in the topic
+word,bg,world.workplace_tools,work gloves,ръкавици,same word as another concept in the topic
+word,el,world.workplace_tools,work gloves,γάντια,same word as another concept in the topic
+word,bs,common.ideas,frontier,granica,same word as another concept in the topic
+word,bs,common.ideas,obstacle,prepreka,same word as another concept in the topic
+word,el,common.ideas,pace,ρυθμός,same word as another concept in the topic
+word,el,common.ideas,principle,αρχή,same word as another concept in the topic
+word,el,common.ideas,reputation,φήμη,same word as another concept in the topic
+word,el,common.ideas,rumor,φήμη,same word as another concept in the topic
+word,el,common.ideas,safety,ασφάλεια,same word as another concept in the topic
+word,bg,common.ideas,trend,тенденция,same word as another concept in the topic
+word,el,common.ideas,trend,τάση,same word as another concept in the topic
+word,el,common.objects,device,συσκευή,same word as another concept in the topic
+word,bs,common.verbs,lend,posuditi,same word as another concept in the topic
+word,sr,common.verbs,lend,позајмити,same word as another concept in the topic
+word,bs,life.body_health,inflammation,upala,same word as another concept in the topic
+word,bs,life.body_health,knuckle,zglob,same word as another concept in the topic
+word,sr,life.body_health,knuckle,зглоб,same word as another concept in the topic
+word,el,life.body_health,knuckle,άρθρωση,same word as another concept in the topic
+word,bs,life.cooking_methods,blend,miješati,same word as another concept in the topic
+word,bg,life.cooking_methods,blend,смесвам,same word as another concept in the topic
+word,el,life.cooking_methods,blend,αναμειγνύω,same word as another concept in the topic
+word,el,life.cooking_methods,simmer,σιγοβράζω,same word as another concept in the topic
+word,bs,life.cooking_methods,strain,cijediti,same word as another concept in the topic
+word,bg,life.dairy_bakery,bread roll,кифла,same word as another concept in the topic
+word,el,life.dairy_bakery,bread roll,ψωμάκι,same word as another concept in the topic
+word,bs,life.dairy_bakery,sour cream,pavlaka,same word as another concept in the topic
+word,bg,life.dairy_bakery,sour cream,сметана,same word as another concept in the topic
+word,el,life.dairy_bakery,sour cream,κρέμα,same word as another concept in the topic
+word,sr,life.greetings_manners,politeness,уљудност,same word as another concept in the topic
+word,bg,life.greetings_manners,politeness,учтивост,same word as another concept in the topic
+word,el,life.greetings_manners,politeness,ευγένεια,same word as another concept in the topic
+word,bs,life.hobbies,fireworks,vatromet,same word as another concept in the topic
+word,sr,life.hobbies,fireworks,ватромет,same word as another concept in the topic
+word,el,life.personal_care,tweezers,τσιμπιδάκι,same word as another concept in the topic
