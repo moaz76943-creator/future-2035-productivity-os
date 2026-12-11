@@ -11499,6 +11499,11 @@
   }
  },
  "life.dairy_bakery": {
+  "almond_milk": {
+   "emoji": "🥛",
+   "en": "almond milk",
+   "note": "Plant-based drink made from ground almonds and water"
+  },
   "bagel": {
    "ar": "بيغل",
    "emoji": "",
@@ -11529,6 +11534,11 @@
    "en": "biscuit",
    "note": ""
   },
+  "blue_cheese": {
+   "emoji": "🧀",
+   "en": "blue cheese",
+   "note": "Cheese with blue-green mold veins and a sharp taste"
+  },
   "boiled_egg": {
    "ar": "بيض مسلوق",
    "emoji": "",
@@ -11553,6 +11563,11 @@
    "en": "bread roll",
    "note": ""
   },
+  "brie": {
+   "emoji": "🧀",
+   "en": "brie",
+   "note": "Soft cow's milk cheese with an edible white rind"
+  },
   "brown_bread": {
    "ar": "خبز أسمر",
    "emoji": "",
@@ -11571,11 +11586,31 @@
    "en": "butter",
    "note": ""
   },
+  "buttermilk": {
+   "emoji": "🥛",
+   "en": "buttermilk",
+   "note": "Tangy liquid left after churning butter, used in baking"
+  },
   "cake": {
    "ar": "كعكة",
    "emoji": "",
    "en": "cake",
    "note": ""
+  },
+  "cannoli": {
+   "emoji": "🍩",
+   "en": "cannoli",
+   "note": "Tube-shaped pastry filled with sweet cream"
+  },
+  "caramel": {
+   "emoji": "🍬",
+   "en": "caramel",
+   "note": "Heated sugar used as flavoring or coating"
+  },
+  "casein": {
+   "emoji": "🥛",
+   "en": "casein",
+   "note": "Slow-digesting protein found in milk"
   },
   "cereal": {
    "ar": "حبوب الإفطار",
@@ -11601,6 +11636,16 @@
    "en": "cheese slice",
    "note": ""
   },
+  "cheesecake": {
+   "emoji": "🍰",
+   "en": "cheesecake",
+   "note": "Baked dessert with a cream cheese base"
+  },
+  "clotted_cream": {
+   "emoji": "🥛",
+   "en": "clotted cream",
+   "note": "Thick cream formed by heating milk until a crust forms"
+  },
   "condensed_milk": {
    "ar": "حليب مكثف",
    "emoji": "",
@@ -11625,6 +11670,11 @@
    "en": "cream cheese",
    "note": ""
   },
+  "creme_fraiche": {
+   "emoji": "🥛",
+   "en": "creme fraiche",
+   "note": "Cultured heavy cream with a mild tang and thick texture"
+  },
   "croissant": {
    "ar": "كرواسان",
    "emoji": "",
@@ -11643,6 +11693,11 @@
    "en": "crust",
    "note": ""
   },
+  "cupcake": {
+   "emoji": "🧁",
+   "en": "cupcake",
+   "note": "Small individual cake baked in a cup"
+  },
   "curd": {
    "ar": "لبن رائب",
    "emoji": "",
@@ -11655,11 +11710,26 @@
    "en": "dough",
    "note": ""
   },
+  "eclair": {
+   "emoji": "🍰",
+   "en": "eclair",
+   "note": "Oblong choux pastry filled with cream"
+  },
   "egg": {
    "ar": "بيضة",
    "emoji": "",
    "en": "egg",
    "note": ""
+  },
+  "evaporated_milk": {
+   "emoji": "🥛",
+   "en": "evaporated milk",
+   "note": "Milk with about 60 percent of water removed, unsweetened"
+  },
+  "feta": {
+   "emoji": "🧀",
+   "en": "feta",
+   "note": "Brined curd cheese, crumbly and salty"
   },
   "flatbread": {
    "ar": "خبز مسطح",
@@ -11672,6 +11742,11 @@
    "emoji": "",
    "en": "flour",
    "note": ""
+  },
+  "fondant": {
+   "emoji": "🍰",
+   "en": "fondant",
+   "note": "Pliable sugar paste used to cover cakes"
   },
   "fresh_cheese": {
    "ar": "جبنة طازجة",
@@ -11691,11 +11766,46 @@
    "en": "fried egg",
    "note": ""
   },
+  "frosting": {
+   "emoji": "🍰",
+   "en": "frosting",
+   "note": "Thick sweet topping for cakes and cupcakes"
+  },
+  "fudge": {
+   "emoji": "🍬",
+   "en": "fudge",
+   "note": "Soft sugar candy made with butter and milk"
+  },
   "ghee": {
    "ar": "سمن",
    "emoji": "",
    "en": "ghee",
    "note": ""
+  },
+  "glaze": {
+   "emoji": "🍩",
+   "en": "glaze",
+   "note": "Thin shiny coating applied to pastries"
+  },
+  "goat_cheese": {
+   "emoji": "🧀",
+   "en": "goat cheese",
+   "note": "Cheese made from goat's milk, often tangy"
+  },
+  "gouda": {
+   "emoji": "🧀",
+   "en": "gouda",
+   "note": "Semi-hard Dutch cheese with a sweet, nutty flavor"
+  },
+  "icing": {
+   "emoji": "🍬",
+   "en": "icing",
+   "note": "Sweet sugar coating spread on baked goods"
+  },
+  "kefir": {
+   "emoji": "🥛",
+   "en": "kefir",
+   "note": "Fermented milk drink with live cultures"
   },
   "lassi": {
    "ar": "لبن مخيض",
@@ -11708,6 +11818,16 @@
    "emoji": "",
    "en": "loaf",
    "note": ""
+  },
+  "marzipan": {
+   "emoji": "🍬",
+   "en": "marzipan",
+   "note": "Almond and sugar paste shaped into sweets"
+  },
+  "mascarpone": {
+   "emoji": "🧀",
+   "en": "mascarpone",
+   "note": "Soft Italian cream cheese used in desserts"
   },
   "mozzarella": {
    "ar": "موزاريلا",
@@ -11727,6 +11847,11 @@
    "en": "naan",
    "note": ""
   },
+  "nougat": {
+   "emoji": "🍬",
+   "en": "nougat",
+   "note": "Chewy confection made with sugar and nuts"
+  },
   "omelette": {
    "ar": "عجة",
    "emoji": "",
@@ -11744,6 +11869,11 @@
    "emoji": "",
    "en": "paratha",
    "note": ""
+  },
+  "parmesan": {
+   "emoji": "🧀",
+   "en": "parmesan",
+   "note": "Hard granular cheese, usually grated over food"
   },
   "pastry": {
    "ar": "معجنات",
@@ -11769,11 +11899,36 @@
    "en": "pizza",
    "note": ""
   },
+  "pound_cake": {
+   "emoji": "🍰",
+   "en": "pound cake",
+   "note": "Dense cake made with equal weights of flour, butter, eggs, s"
+  },
   "powdered_milk": {
    "ar": "حليب مجفف",
    "emoji": "",
    "en": "powdered milk",
    "note": ""
+  },
+  "praline": {
+   "emoji": "🍬",
+   "en": "praline",
+   "note": "Nut and sugar confection, often crushed"
+  },
+  "profiterole": {
+   "emoji": "🍩",
+   "en": "profiterole",
+   "note": "Small choux pastry ball filled with cream"
+  },
+  "quark": {
+   "emoji": "🧀",
+   "en": "quark",
+   "note": "Fresh curd cheese, smooth and mild"
+  },
+  "ricotta": {
+   "emoji": "🧀",
+   "en": "ricotta",
+   "note": "Soft whey cheese with a slightly grainy texture"
   },
   "roti": {
    "ar": "خبز رقاق",
@@ -11792,6 +11947,11 @@
    "emoji": "",
    "en": "scone",
    "note": ""
+  },
+  "skyr": {
+   "emoji": "🥛",
+   "en": "skyr",
+   "note": "Icelandic cultured dairy product, thick like yogurt"
   },
   "sliced_bread": {
    "ar": "خبز شرائح",
@@ -11816,6 +11976,21 @@
    "emoji": "",
    "en": "toast",
    "note": ""
+  },
+  "toffee": {
+   "emoji": "🍬",
+   "en": "toffee",
+   "note": "Hard caramelized sugar candy"
+  },
+  "truffle": {
+   "emoji": "🍫",
+   "en": "truffle",
+   "note": "Chocolate confection with a cream center"
+  },
+  "whey": {
+   "emoji": "🥛",
+   "en": "whey",
+   "note": "Liquid remaining after milk is curdled and strained"
   },
   "whipped_cream": {
    "ar": "كريمة مخفوقة",
@@ -12039,6 +12214,11 @@
    "en": "herbal tea",
    "note": ""
   },
+  "horchata": {
+   "emoji": "🥛",
+   "en": "horchata",
+   "note": "Sweet rice‑based drink flavored with cinnamon"
+  },
   "hot_chocolate": {
    "ar": "شوكولاتة ساخنة",
    "emoji": "",
@@ -12153,6 +12333,16 @@
    "en": "mint tea",
    "note": ""
   },
+  "mocha": {
+   "emoji": "☕",
+   "en": "mocha",
+   "note": "Espresso with chocolate and steamed milk"
+  },
+  "oat_milk": {
+   "emoji": "🥛",
+   "en": "oat milk",
+   "note": "Plant-based milk made from oats"
+  },
   "orange_juice": {
    "ar": "عصير برتقال",
    "emoji": "",
@@ -12181,6 +12371,11 @@
    "emoji": "",
    "en": "quench thirst",
    "note": ""
+  },
+  "rice_milk": {
+   "emoji": "🥛",
+   "en": "rice milk",
+   "note": "Plant-based milk made from rice"
   },
   "rose_water_drink": {
    "ar": "شراب ماء الورد",
@@ -12228,6 +12423,11 @@
    "en": "sports drink",
    "note": "Carbohydrate‑electrolyte beverage for exercise"
   },
+  "spring_water": {
+   "emoji": "💧",
+   "en": "spring water",
+   "note": "Natural water sourced from a spring"
+  },
   "straw": {
    "ar": "ماصة",
    "emoji": "",
@@ -12270,6 +12470,11 @@
    "en": "thirsty",
    "note": ""
   },
+  "tonic_water": {
+   "emoji": "🥤",
+   "en": "tonic water",
+   "note": "Carbonated water with quinine flavor"
+  },
   "turmeric_latte": {
    "emoji": "🥛",
    "en": "turmeric latte",
@@ -12286,6 +12491,11 @@
    "emoji": "",
    "en": "water",
    "note": ""
+  },
+  "yerba_mate": {
+   "emoji": "🧉",
+   "en": "yerba mate",
+   "note": "Traditional South American caffeinated infusion"
   },
   "yogurt_drink": {
    "ar": "شراب لبن",
