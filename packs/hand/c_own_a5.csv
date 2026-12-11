@@ -1,0 +1,327 @@
+branch,en,ar,fr,de,it,pt,nl
+study.adjectives,intense,شديد,intense,intensiv,intenso,intenso,intens
+study.adjectives,joyful,مبتهج,joyeux,freudig,gioioso,alegre,vrolijk
+study.adjectives,keen,حاد,passionné,begeistert,appassionato,entusiasta,enthousiast
+study.adjectives,loose,فضفاض,lâche,locker,sciolto,solto,los
+study.adjectives,lovely,جميل,charmant,reizend,adorabile,adorável,lief
+study.adjectives,lucky,محظوظ,chanceux,glücklich,fortunato,sortudo,gelukkig
+study.adjectives,mighty,جبار,puissant,mächtig,potente,poderoso,machtig
+study.adjectives,mild,معتدل,doux,mild,mite,ameno,zacht
+study.adjectives,naughty,شقي,coquin,unartig,birichino,travesso,ondeugend
+study.adjectives,noble,نبيل,noble,edel,nobile,nobre,edel
+study.adjectives,noisy,صاخب,bruyant,laut,rumoroso,barulhento,luidruchtig
+study.adjectives,obvious,واضح,évident,offensichtlich,ovvio,óbvio,
+study.adjectives,odd,غريب,bizarre,,,,
+study.adjectives,precious,ثمين,précieux,kostbar,prezioso,precioso,kostbaar
+study.adjectives,raw,نيء,cru,roh,crudo,cru,rauw
+study.adjectives,rigid,جامد,rigide,starr,rigido,rígido,star
+study.adjectives,secure,آمن,sécurisé,gesichert,,,
+study.adjectives,silent,صامت,silencieux,lautlos,silenzioso,silencioso,stil
+study.adjectives,silly,سخيف,bête,albern,sciocco,bobo,gek
+study.adjectives,slender,نحيل,mince,schlank,snello,esbelto,slank
+study.adjectives,sneaky,ماكر,sournois,hinterhältig,subdolo,sorrateiro,sluw
+study.adjectives,steep,حاد الانحدار,raide,steil,ripido,íngreme,steil
+study.adjectives,stiff,متيبس,ankylosé,steif,irrigidito,,stijf
+study.adjectives,strict,صارم,strict,streng,severo,rigoroso,streng
+study.adjectives,sudden,مفاجئ,soudain,plötzlich,improvviso,repentino,plotseling
+study.adjectives,tender,حنون,tendre,zärtlich,tenero,terno,teder
+study.adjectives,tight,ضيق,serré,eng,stretto,apertado,strak
+study.adjectives,tough,صلب,coriace,zäh,tenace,resistente,taai
+study.adjectives,tricky,مخادع,épineux,knifflig,insidioso,complicado,lastig
+study.adjectives,unique,فريد,unique,einzigartig,unico,único,uniek
+study.adjectives,vague,غامض,vague,vage,vago,vago,
+study.adjectives,valuable,قيم,,wertvoll,pregiato,valioso,waardevol
+study.adjectives,vast,واسع,vaste,weit,vasto,vasto,uitgestrekt
+study.adjectives,vivid,زاهٍ,vif,lebhaft,vivido,vívido,levendig
+study.adjectives,wicked,شرير,méchant,boshaft,malvagio,malvado,boosaardig
+study.adjectives,witty,بارع الفكاهة,spirituel,witzig,arguto,espirituoso,gevat
+study.adjectives,wooden,خشبي,ligneux,hölzern,ligneo,,houten
+study.computing,bandwidth,عرض النطاق,débit,Bandbreite,banda,,bandbreedte
+study.computing,bug,خلل برمجي,bogue,Programmfehler,difetto,falha,bug
+study.computing,cache,ذاكرة مؤقتة,cache,Zwischenspeicher,cache,cache,cache
+study.computing,firewall,جدار ناري,,Firewall,firewall,firewall,firewall
+study.computing,hyperlink,رابط تشعبي,hyperlien,Hyperlink,,hiperligação,hyperlink
+study.computing,inbox,صندوق الوارد,,Posteingang,,caixa,inbox
+study.computing,joystick,عصا تحكم,joystick,Joystick,joystick,joystick,joystick
+study.computing,malware,برمجية خبيثة,malware,Malware,malware,malware,malware
+study.computing,motherboard,اللوحة الأم,,Hauptplatine,scheda,placa,moederbord
+study.computing,robot,روبوت,robot,Roboter,robot,robô,robot
+study.computing,spam,بريد مزعج,spam,Spam,spam,spam,spam
+study.computing,webpage,صفحة ويب,,Webseite,,página,webpagina
+study.computing,widget,أداة مصغرة,widget,Widget,widget,widget,widget
+study.exams_study,course,دورة,cours,Kurs,corso,curso,cursus
+study.grammar_links,assuming,بافتراض,supposant,angenommen,supponendo,supondo,aannemend
+study.grammar_links,granted,مسلم,accordé,gewährt,concesso,concedido,toegekend
+study.grammar_links,provided,بشرط,pourvu,vorausgesetzt,purché,,mits
+study.media_news,comedy,كوميديا,comédie,Komödie,commedia,comédia,komedie
+study.media_news,sequel,جزء ثانٍ,suite,Fortsetzung,seguito,continuação,vervolg
+study.numbers_time,biannual,نصف سنوي,semestriel,halbjährlich,semestrale,semestral,halfjaarlijks
+study.numbers_time,recurrence,تكرار,récidive,Wiederkehr,ricorrenza,recorrência,terugkeer
+study.office_tech,briefcase,حقيبة أوراق,mallette,Aktentasche,valigetta,,aktetas
+study.office_tech,clipboard,لوح كتابة,,Zwischenablage,appunti,prancheta,klembord
+study.prepositions,along,على طول,,entlang,lungo,,langs
+study.prepositions,into,إلى داخل,,,,,
+study.prepositions,over,فوق,,,,,
+study.quantities,most,معظم,plupart,meiste,,maioria,meeste
+study.quantities,part,جزء,partie,Teil,parte,parte,deel
+study.quantities,plenty,وفرة,abondance,Fülle,abbondanza,abundância,overvloed
+study.quantities,whole,كامل,entier,ganz,intero,inteiro,geheel
+study.questions_pron,any,أي,quelconque,irgendein,qualsiasi,qualquer,enig
+study.questions_pron,ours,لنا,nôtre,,,,
+study.questions_pron,theirs,لهم,,ihrer,,,hunne
+study.school,abacus,معداد,abaque,Abakus,abaco,ábaco,telraam
+study.school,atlas,أطلس,atlas,Atlas,atlante,atlas,atlas
+study.school,ballpoint,قلم حبر جاف,stylo,Kugelschreiber,biro,caneta,balpen
+study.school,highlighter,قلم تحديد,surligneur,Textmarker,evidenziatore,marcador,markeerstift
+study.school,locker,خزانة صغيرة,casier,Spind,armadietto,cacifo,kluisje
+study.school,protractor,منقلة,rapporteur,Winkelmesser,goniometro,transferidor,gradenboog
+study.science_lab,magnifier,عدسة مكبرة,loupe,Lupe,lente,lupa,vergrootglas
+study.science_lab,pendulum,بندول,pendule,Pendel,pendolo,pêndulo,slinger
+study.verbs_daily,abandon,يهجر,abandonner,aufgeben,abbandonare,abandonar,verlaten
+study.verbs_daily,absorb,يمتص,absorber,aufsaugen,assorbire,absorver,absorberen
+study.verbs_daily,accuse,اتهم,accuser,beschuldigen,accusare,acusar,beschuldigen
+study.verbs_daily,achieve,حقق,accomplir,vollbringen,conseguire,conseguir,verwezenlijken
+study.verbs_daily,adjust,يضبط,ajuster,anpassen,regolare,ajustar,aanpassen
+study.verbs_daily,admit,اعترف,admettre,zugeben,ammettere,admitir,toegeven
+study.verbs_daily,adopt,يتبنى,adopter,adoptieren,adottare,adotar,adopteren
+study.verbs_daily,adore,عشق,adorer,verehren,adorare,adorar,aanbidden
+study.verbs_daily,advance,يتقدم,avancer,vorrücken,avanzare,avançar,vorderen
+study.verbs_daily,afford,يستطيع تحمل كلفة,,leisten,permettersi,custear,veroorloven
+study.verbs_daily,aim,يصوب,viser,zielen,mirare,mirar,richten
+study.verbs_daily,alter,يغير,,,alterare,alterar,wijzigen
+study.verbs_daily,amaze,يذهل,étonner,erstaunen,stupire,espantar,verbazen
+study.verbs_daily,amuse,سلّى,amuser,belustigen,divertire,divertir,vermaken
+study.verbs_daily,announce,أعلن,annoncer,ankündigen,annunciare,anunciar,aankondigen
+study.verbs_daily,annoy,أزعج,agacer,ärgern,infastidire,irritar,ergeren
+study.verbs_daily,applaud,صفق,applaudir,applaudieren,applaudire,aplaudir,applaudisseren
+study.verbs_daily,approve,يوافق,approuver,genehmigen,approvare,aprovar,goedkeuren
+study.verbs_daily,argue,يجادل,contester,diskutieren,discutere,discutir,discussiëren
+study.verbs_daily,arrange,يرتب,arranger,anordnen,disporre,arranjar,regelen
+study.verbs_daily,assemble,يركّب,assembler,montieren,assemblare,montar,monteren
+study.verbs_daily,attach,يرفق,attacher,befestigen,allegare,anexar,bevestigen
+study.verbs_daily,attend,حضر,fréquenter,,frequentare,frequentar,bijwonen
+study.verbs_daily,attract,يجذب,attirer,,attirare,atrair,aantrekken
+study.verbs_daily,ban,حظر,interdire,verbieten,vietare,proibir,verbieden
+study.verbs_daily,bathe,استحم,baigner,baden,bagnare,banhar,baden
+study.verbs_daily,beat,ضرب,battre,schlagen,battere,bater,
+study.verbs_daily,beg,توسل,mendier,betteln,mendicare,mendigar,bedelen
+study.verbs_daily,behave,تصرف,agir,benehmen,comportarsi,,gedragen
+study.verbs_daily,belong,ينتمي,appartenir,gehören,appartenere,pertencer,toebehoren
+study.verbs_daily,betray,خان,trahir,verraten,tradire,trair,verraden
+study.verbs_daily,bind,يربط,lier,binden,legare,ligar,binden
+study.verbs_daily,bite,عض,mordre,beißen,mordere,morder,bijten
+study.verbs_daily,blame,لام,blâmer,tadeln,incolpare,culpar,verwijten
+study.verbs_daily,blink,يرمش,ciller,,,pestanejar,knipperen
+study.verbs_daily,block,سدّ,bloquer,blockieren,bloccare,bloquear,blokkeren
+study.verbs_daily,blow,نفخ,souffler,blasen,soffiare,soprar,blazen
+study.verbs_daily,boast,تباهى,vanter,prahlen,vantare,gabar,opscheppen
+study.verbs_daily,bother,أزعج,déranger,stören,disturbare,incomodar,hinderen
+study.verbs_daily,brag,تفاخر,fanfaronner,angeben,gloriarsi,ostentar,pochen
+study.verbs_daily,breathe,يتنفس,respirer,atmen,respirare,respirar,ademen
+study.verbs_daily,bump,اصطدم,heurter,stoßen,urtare,,botsen
+study.verbs_daily,bury,يدفن,enterrer,begraben,seppellire,enterrar,begraven
+study.verbs_daily,cancel,يلغي,annuler,absagen,annullare,cancelar,annuleren
+study.verbs_daily,capture,يأسر,capturer,erfassen,catturare,capturar,vangen
+study.verbs_daily,care,اعتنى,soigner,pflegen,curare,cuidar,verzorgen
+study.verbs_daily,carve,ينحت,sculpter,schnitzen,scolpire,esculpir,snijden
+study.verbs_daily,cease,توقف,cesser,aufhören,cessare,cessar,ophouden
+study.verbs_daily,celebrate,يحتفل,célébrer,feiern,celebrare,celebrar,vieren
+study.verbs_daily,challenge,يتحدى,défier,herausfordern,sfidare,desafiar,uitdagen
+study.verbs_daily,cheat,يغش,tricher,betrügen,imbrogliare,trapacear,bedriegen
+study.verbs_daily,cheer,هتف,acclamer,anfeuern,incitare,aclamar,aanmoedigen
+study.verbs_daily,chew,يمضغ,mâcher,kauen,masticare,mastigar,kauwen
+study.verbs_daily,choke,اختنق,étouffer,würgen,soffocare,sufocar,stikken
+study.verbs_daily,claim,يدعي,revendiquer,beanspruchen,rivendicare,reivindicar,opeisen
+study.verbs_daily,clap,صفق,,klatschen,,palmear,klappen
+study.verbs_daily,cling,تشبث,,klammern,aggrapparsi,,klampen
+study.verbs_daily,coax,استمال,cajoler,überreden,persuadere,persuadir,overhalen
+study.verbs_daily,collapse,ينهار,,einstürzen,crollare,desabar,instorten
+study.verbs_daily,collect,جمع,rassembler,sammeln,raccogliere,colecionar,verzamelen
+study.verbs_daily,combine,يدمج,combiner,kombinieren,combinare,combinar,combineren
+study.verbs_daily,command,أمر,commander,befehlen,comandare,comandar,bevelen
+study.verbs_daily,compete,ينافس,concourir,wetteifern,gareggiare,competir,wedijveren
+study.verbs_daily,complain,يشتكي,râler,beklagen,lamentarsi,reclamar,klagen
+study.verbs_daily,complete,أكمل,compléter,vervollständigen,completare,completar,voltooien
+study.verbs_daily,confirm,يؤكد,confirmer,bestätigen,confermare,confirmar,
+study.verbs_daily,confuse,يربك,confondre,verwirren,confondere,confundir,verwarren
+study.verbs_daily,connect,يوصل,connecter,anschließen,collegare,,aansluiten
+study.verbs_daily,conquer,فتح,conquérir,erobern,conquistare,conquistar,veroveren
+study.verbs_daily,consume,يستهلك,consommer,verbrauchen,consumare,consumir,verbruiken
+study.verbs_daily,contain,يحتوي,contenir,enthalten,contenere,conter,bevatten
+study.verbs_daily,control,تحكم,contrôler,kontrollieren,controllare,controlar,controleren
+study.verbs_daily,convince,يقنع,convaincre,überzeugen,convincere,convencer,overtuigen
+study.verbs_daily,cooperate,يتعاون,coopérer,kooperieren,cooperare,cooperar,samenwerken
+study.verbs_daily,cover,غطى,couvrir,bedecken,coprire,cobrir,bedekken
+study.verbs_daily,crash,تحطم,,abstürzen,schiantarsi,colidir,neerstorten
+study.verbs_daily,create,أبدع,créer,erschaffen,creare,criar,creëren
+study.verbs_daily,criticize,انتقد,critiquer,kritisieren,criticare,criticar,bekritiseren
+study.verbs_daily,crush,يسحق,écraser,zerquetschen,schiacciare,,pletten
+study.verbs_daily,curl,جعّد,boucler,locken,arricciare,enrolar,krullen
+study.verbs_daily,dare,تجرأ,oser,wagen,osare,ousar,durven
+study.verbs_daily,dazzle,أبهر,éblouir,blenden,abbagliare,deslumbrar,verblinden
+study.verbs_daily,decay,يتعفن,décomposer,zerfallen,decomporsi,decair,vergaan
+study.verbs_daily,deceive,خدع,tromper,täuschen,ingannare,enganar,misleiden
+study.verbs_daily,declare,أعلن,déclarer,erklären,dichiarare,declarar,verklaren
+study.verbs_daily,decorate,يزين,décorer,dekorieren,decorare,decorar,versieren
+study.verbs_daily,defend,دافع,défendre,verteidigen,difendere,defender,verdedigen
+study.verbs_daily,deliver,يوصل,livrer,liefern,consegnare,entregar,leveren
+study.verbs_daily,demand,يطالب,réclamer,fordern,pretendere,exigir,eisen
+study.verbs_daily,deny,أنكر,nier,leugnen,negare,negar,ontkennen
+study.verbs_daily,depend,يعتمد,dépendre,abhängen,dipendere,depender,afhangen
+study.verbs_daily,describe,يصف,décrire,beschreiben,descrivere,descrever,beschrijven
+study.verbs_daily,deserve,يستحق,mériter,verdienen,meritare,merecer,verdienen
+study.verbs_daily,destroy,يدمر,détruire,zerstören,distruggere,destruir,vernietigen
+study.verbs_daily,devote,كرّس,consacrer,widmen,dedicare,dedicar,wijden
+study.verbs_daily,digest,هضم,digérer,verdauen,digerire,digerir,verteren
+study.verbs_daily,dip,غمس,tremper,eintauchen,intingere,,dopen
+study.verbs_daily,disappear,يختفي,disparaître,verschwinden,scomparire,desaparecer,verdwijnen
+study.verbs_daily,discuss,ناقش,discuter,besprechen,dibattere,debater,bespreken
+study.verbs_daily,dismiss,يصرف,renvoyer,entlassen,licenziare,,ontslaan
+study.verbs_daily,distribute,يوزّع,distribuer,verteilen,distribuire,distribuir,verdelen
+study.verbs_daily,disturb,أزعج,perturber,beunruhigen,perturbare,,verstoren
+study.verbs_daily,divide,يقسم,diviser,teilen,dividere,dividir,delen
+study.verbs_daily,dodge,يتفادى,esquiver,ausweichen,schivare,esquivar,ontwijken
+study.verbs_daily,donate,يتبرع,,spenden,donare,doar,schenken
+study.verbs_daily,drag,يسحب,traîner,schleppen,trascinare,arrastar,
+study.verbs_daily,drift,ينجرف,dériver,treiben,derivare,derivar,drijven
+study.verbs_daily,drown,غرق,noyer,ertrinken,annegare,afogar,verdrinken
+study.verbs_daily,dwell,سكن,,wohnen,dimorare,habitar,
+study.verbs_daily,earn,يكسب,gagner,erwerben,guadagnare,ganhar,
+study.verbs_daily,educate,يعلّم,éduquer,erziehen,educare,educar,opvoeden
+study.verbs_daily,elect,ينتخب,élire,wählen,eleggere,eleger,
+study.verbs_daily,embarrass,أحرج,embarrasser,beschämen,imbarazzare,envergonhar,beschamen
+study.verbs_daily,embrace,يعانق,étreindre,umarmen,abbracciare,abraçar,omhelzen
+study.verbs_daily,emerge,يظهر,émerger,auftauchen,emergere,emergir,opduiken
+study.verbs_daily,employ,وظّف,employer,beschäftigen,impiegare,empregar,tewerkstellen
+study.verbs_daily,enable,يمكّن,,ermöglichen,,possibilitar,
+study.verbs_daily,encourage,يشجع,encourager,ermutigen,incoraggiare,encorajar,
+study.verbs_daily,endure,يتحمل,endurer,ertragen,sopportare,suportar,doorstaan
+study.verbs_daily,engage,يشرك,engager,verpflichten,ingaggiare,,aannemen
+study.verbs_daily,enjoy,يستمتع,apprécier,genießen,godere,apreciar,genieten
+study.verbs_daily,ensure,يضمن,garantir,sicherstellen,garantire,garantir,waarborgen
+study.verbs_daily,erase,مسح,effacer,löschen,cancellare,apagar,wissen
+study.verbs_daily,estimate,يقدر,estimer,schätzen,stimare,estimar,schatten
+study.verbs_daily,examine,يفحص,examiner,untersuchen,esaminare,examinar,onderzoeken
+study.verbs_daily,exceed,تجاوز,dépasser,übertreffen,eccedere,exceder,overschrijden
+study.verbs_daily,exhaust,يُنهك,épuiser,erschöpfen,esaurire,esgotar,uitputten
+study.verbs_daily,exist,يوجد,exister,existieren,esistere,existir,bestaan
+study.verbs_daily,expand,يتوسع,étendre,erweitern,espandere,expandir,uitbreiden
+study.verbs_daily,explode,ينفجر,exploser,explodieren,esplodere,explodir,exploderen
+study.verbs_daily,explore,يستكشف,explorer,erkunden,esplorare,explorar,verkennen
+study.verbs_daily,expose,كشف,exposer,aussetzen,esporre,expor,blootstellen
+study.verbs_daily,express,يعبر,exprimer,äußern,esprimere,exprimir,uiten
+study.verbs_daily,extend,يمد,prolonger,ausdehnen,estendere,estender,verlengen
+study.verbs_daily,fade,يتلاشى,,verblassen,sbiadire,desbotar,vervagen
+study.verbs_daily,fasten,يشدّ,fixer,festmachen,,prender,vastmaken
+study.verbs_daily,fetch,يجلب,,holen,portare,buscar,halen
+study.verbs_daily,flatter,تملق,flatter,schmeicheln,lusingare,lisonjear,vleien
+study.verbs_daily,flourish,ازدهر,prospérer,gedeihen,prosperare,prosperar,bloeien
+study.verbs_daily,forbid,يحظر,,untersagen,proibire,vedar,
+study.verbs_daily,frighten,يخيف,épouvanter,ängstigen,intimorire,amedrontar,bangmaken
+study.verbs_daily,gather,يجمع,réunir,versammeln,radunare,reunir,vergaren
+study.verbs_daily,gaze,حدق,contempler,betrachten,contemplare,contemplar,aanschouwen
+study.verbs_daily,generate,يولد,générer,erzeugen,generare,gerar,genereren
+study.verbs_daily,glance,يلقي نظرة,survoler,erblicken,occhieggiare,relancear,
+study.verbs_daily,glare,رمق بغضب,,,fulminare,fuzilar,
+study.verbs_daily,glow,توهج,rayonner,glühen,splendere,brilhar,gloeien
+study.verbs_daily,grab,يمسك,empoigner,greifen,agguantare,,pakken
+study.verbs_daily,gulp,جرع,avaler,schlucken,ingoiare,engolir,slikken
+study.verbs_daily,hang,علّق,pendre,hängen,appendere,pendurar,hangen
+study.verbs_daily,hatch,فقس,éclore,schlüpfen,schiudersi,chocar,uitkomen
+study.verbs_daily,haunt,طارد,hanter,spuken,infestare,assombrar,spoken
+study.verbs_daily,heal,شفي,guérir,heilen,,curar,genezen
+study.verbs_daily,hesitate,يتردد,hésiter,zögern,esitare,hesitar,aarzelen
+study.verbs_daily,hire,استأجر,embaucher,einstellen,assumere,contratar,
+study.verbs_daily,hold,أمسك,tenir,halten,,segurar,vasthouden
+study.verbs_daily,hug,يعانق,serrer,drücken,stringere,apertar,knuffelen
+study.verbs_daily,hunt,يصطاد,chasser,jagen,cacciare,caçar,jagen
+study.verbs_daily,hurt,آذى,,verletzen,ferire,ferir,kwetsen
+study.verbs_daily,identify,يحدد,identifier,identifizieren,identificare,identificar,identificeren
+study.verbs_daily,ignore,يتجاهل,ignorer,ignorieren,ignorare,ignorar,negeren
+study.verbs_daily,illustrate,وضّح,illustrer,illustrieren,illustrare,ilustrar,illustreren
+study.verbs_daily,imitate,قلد,imiter,nachahmen,imitare,imitar,nabootsen
+study.verbs_daily,impress,يبهر,impressionner,beeindrucken,impressionare,impressionar,imponeren
+study.verbs_daily,include,يتضمن,inclure,einschließen,includere,incluir,insluiten
+study.verbs_daily,indicate,يشير,indiquer,anzeigen,indicare,indicar,aanduiden
+study.verbs_daily,inform,يخبر,informer,informieren,informare,informar,informeren
+study.verbs_daily,inherit,ورث,hériter,erben,ereditare,herdar,erven
+study.verbs_daily,injure,جرح,meurtrir,verwunden,ledere,lesar,verwonden
+study.verbs_daily,insist,أصر,insister,beharren,insistere,insistir,aandringen
+study.verbs_daily,inspect,يفحص,inspecter,prüfen,ispezionare,inspecionar,inspecteren
+study.verbs_daily,inspire,يلهم,inspirer,inspirieren,ispirare,inspirar,inspireren
+study.verbs_daily,install,يثبت,,installieren,installare,instalar,installeren
+study.verbs_daily,insult,أهان,insulter,kränken,insultare,insultar,krenken
+study.verbs_daily,intend,نوى,,beabsichtigen,intendere,tencionar,beogen
+study.verbs_daily,interrupt,يقاطع,interrompre,unterbrechen,interrompere,interromper,onderbreken
+study.verbs_daily,invent,يخترع,inventer,erfinden,inventare,inventar,uitvinden
+study.verbs_daily,involve,يشمل,impliquer,einbeziehen,coinvolgere,,betrekken
+study.verbs_daily,irritate,استفز,irriter,reizen,irritare,,irriteren
+study.verbs_daily,join,انضم,joindre,beitreten,aderire,juntar,samenvoegen
+study.verbs_daily,juggle,لعب بالكرات,jongler,jonglieren,destreggiarsi,,jongleren
+study.verbs_daily,justify,يبرر,justifier,rechtfertigen,giustificare,justificar,rechtvaardigen
+study.verbs_daily,knit,يحيك,tricoter,stricken,,tricotar,breien
+study.verbs_daily,lack,افتقر,manquer,mangeln,mancare,faltar,ontbreken
+study.verbs_daily,launch,يطلق,lancer,starten,lanciare,lançar,lanceren
+study.verbs_daily,lean,يتكئ,,lehnen,appoggiarsi,encostar,leunen
+study.verbs_daily,lick,يلعق,lécher,lecken,leccare,lamber,likken
+study.verbs_daily,lighten,خفف,alléger,erleichtern,alleggerire,aliviar,verlichten
+study.verbs_daily,locate,يحدد موقع,localiser,lokalisieren,localizzare,localizar,lokaliseren
+study.verbs_daily,maintain,يصون,maintenir,instandhalten,mantenere,manter,onderhouden
+study.verbs_daily,manage,يدير,gérer,verwalten,gestire,gerir,beheren
+study.verbs_daily,mark,علّم,marquer,markieren,marcare,marcar,markeren
+study.verbs_daily,marry,تزوج,épouser,heiraten,sposare,casar,trouwen
+study.verbs_daily,mend,يرقّع,,flicken,rammendare,remendar,lappen
+study.verbs_daily,merge,اندمج,fusionner,verschmelzen,fondere,fundir,samensmelten
+study.verbs_daily,mingle,اختلط,côtoyer,mischen,mescolarsi,misturar,mengen
+study.verbs_daily,mislead,ضلل,,irreführen,fuorviare,iludir,
+study.verbs_daily,miss,اشتاق,regretter,vermissen,,,missen
+study.verbs_daily,mock,سخر,railler,verspotten,deridere,zombar,bespotten
+study.verbs_daily,modify,يعدل,modifier,abändern,modificare,modificar,
+study.verbs_daily,motivate,يحفز,motiver,motivieren,motivare,motivar,motiveren
+study.verbs_daily,mourn,حزن على,déplorer,trauern,compiangere,,rouwen
+study.verbs_daily,mumble,يتمتم,marmonner,murmeln,mormorare,murmurar,mompelen
+study.verbs_daily,navigate,يتنقل,naviguer,navigieren,navigare,navegar,navigeren
+study.verbs_daily,neglect,يهمل,négliger,vernachlässigen,trascurare,negligenciar,verwaarlozen
+study.verbs_daily,nod,يومئ,,nicken,annuire,acenar,knikken
+study.verbs_daily,obey,يطيع,obéir,gehorchen,obbedire,obedecer,gehoorzamen
+study.verbs_daily,observe,يلاحظ,observer,beobachten,osservare,observar,observeren
+study.verbs_daily,obtain,يحصل,obtenir,erlangen,ottenere,obter,verkrijgen
+study.verbs_daily,occupy,احتل,occuper,besetzen,occupare,ocupar,bezetten
+study.verbs_daily,persuade,يقنع,persuader,,,,overreden
+study.verbs_daily,plead,توسل,plaider,plädieren,perorare,pleitear,pleiten
+study.verbs_daily,prove,يثبت,prouver,beweisen,provare,provar,bewijzen
+study.verbs_daily,rely,يعتمد,,vertrauen,affidarsi,confiar,vertrouwen
+study.verbs_daily,strike,ضرب,frapper,,colpire,golpear,treffen
+study.verbs_daily,supply,يمد,approvisionner,versorgen,rifornire,abastecer,bevoorraden
+study.verbs_daily,tolerate,يتحمل,tolérer,dulden,tollerare,tolerar,dulden
+study.verbs_daily,vanish,يختفي,,entschwinden,svanire,sumir,
+world.professions,architect,مهندس معماري,architecte,Architekt,architetto,arquiteto,architect
+world.space,venus,الزهرة,Vénus,,Venere,Vénus,Venus
+common.ideas,condition,حالة,,Bedingung,condizione,condição,voorwaarde
+common.ideas,function,وظيفة,,Funktion,funzione,função,functie
+common.ideas,impact,تأثير,,Aufprall,impatto,impacto,impact
+common.ideas,location,موقع,,Standort,ubicazione,,locatie
+common.ideas,manner,أسلوب,,Weise,maniera,maneira,manier
+common.ideas,motion,حركة,,Bewegung,moto,movimento,beweging
+common.ideas,opportunity,فرصة,,Gelegenheit,opportunità,oportunidade,kans
+common.ideas,personality,شخصية,,Persönlichkeit,personalità,personalidade,persoonlijkheid
+common.ideas,pleasure,متعة,,Vergnügen,piacere,prazer,plezier
+common.ideas,quantity,كمية,,Menge,quantità,quantidade,hoeveelheid
+common.ideas,relation,علاقة,,Beziehung,relazione,relação,relatie
+common.ideas,thought,فكرة,,Gedanke,pensiero,pensamento,gedachte
+common.ideas,trouble,مشكلة,,Ärger,guaio,problema,moeite
+common.objects,image,صورة,,Bild,immagine,imagem,beeld
+common.people,hero,بطل,,Held,eroe,herói,held
+common.people,worker,عامل,,Arbeiter,operaio,trabalhador,arbeider
+common.qualities,alive,حي,,lebendig,vivo,vivo,levend
+common.verbs,melt,يذوب,,schmelzen,sciogliere,derreter,smelten
+life.clothing,loafers,حذاء مريح,,Slipper,mocassini,mocassins,loafers
+life.dairy_bakery,curd,لبن رائب,,Quark,cagliata,coalhada,wrongel
+life.personality,outgoing,اجتماعي,,gesellig,estroverso,extrovertido,extravert
+study.adjectives,rapid,سريع,,rasant,rapido,rápido,snel
+study.calendar,bimonthly,كل شهرين,,zweimonatlich,bimestrale,bimestral,tweemaandelijks
+study.calendar,centennial,مئوي,,hundertjährig,centenario,centenário,honderdjarig
+study.calendar,fleeting,عابر,,flüchtig,fugace,fugaz,vluchtig
+study.calendar,preceding,سابق,,vorhergehend,precedente,precedente,voorafgaand
+study.calendar,trimester,ثلث,,Trimester,trimestre,trimestre,trimester
+life.kids_play,fishbowl,جرة سمك,,Goldfischglas,,,viskom
