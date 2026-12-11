@@ -1,0 +1,488 @@
+branch,en,ar,uz
+common.ideas,appearance,,tashqi ko'rinish
+common.ideas,bundle,,
+common.ideas,gap,,
+common.ideas,impression,,taassurot
+common.ideas,influence,,
+common.ideas,mold,,mog'or
+common.ideas,shortcut,,qisqa yo'l
+common.objects,bin,,
+common.objects,gadget,,kichik qurilma
+common.objects,trap,,tuzoq
+common.qualities,gritty,,g'adir-budur
+common.qualities,misty,,
+common.qualities,sloppy,,pala-partish
+home.appliances,air fryer,,aerogril
+home.appliances,ceiling fan,,shift ventilyatori
+home.appliances,coffee maker,,qahva tayyorlagich
+home.appliances,electric oven,,elektr pech
+home.appliances,exhaust fan,,havo tortgich
+home.appliances,extension board,,
+home.appliances,gas stove,,gaz plitasi
+home.appliances,induction cooker,,induksion plita
+home.appliances,mixer grinder,,mikser-maydalagich
+home.appliances,rice cooker,,guruch pishirgich
+home.appliances,voltage stabilizer,,kuchlanish stabilizatori
+home.appliances,water dispenser,,suv dispenseri
+home.bathroom,bath mug,,hammom cho'michi
+home.bathroom,bath soap,,cho'milish sovuni
+home.bathroom,bathrobe,,hammom xalati
+home.bathroom,bathroom shelf,,hammom tokchasi
+home.bathroom,bathroom slippers,,hammom shippagi
+home.bathroom,dental floss,,
+home.bathroom,hand towel,,qo'l sochig'i
+home.bathroom,liquid soap,,suyuq sovun
+home.bathroom,loofah,,mochalka
+home.bathroom,scrub brush,,tozalash cho'tkasi
+home.bathroom,shower head,,dush kallagi
+home.bathroom,toilet brush,,hojatxona cho'tkasi
+home.bathroom,toilet seat,,unitaz o'rindig'i
+home.bedding_laundry,bed linen,,choyshab to'plami
+home.bedding_laundry,clean sheets,,toza choyshablar
+home.bedding_laundry,comforter,,qalin ko'rpa
+home.bedding_laundry,dirty clothes,,kir kiyimlar
+home.bedding_laundry,fitted sheet,,rezinali choyshab
+home.bedding_laundry,fold clothes,,kiyim taxlamoq
+home.bedding_laundry,hand wash clothes,,kiyimni qo'lda yuvmoq
+home.bedding_laundry,hang clothes,,kiyim osmoq
+home.bedding_laundry,iron the clothes,,kiyim dazmollamoq
+home.bedding_laundry,laundry bag,,kir kiyim xaltasi
+home.bedding_laundry,neck pillow,,bo'yin yostig'i
+home.bedding_laundry,squeeze clothes,,kiyim siqmoq
+home.bedding_laundry,washing powder,,kir yuvish kukuni
+home.bedroom,bed frame,,karavot ramkasi
+home.bedroom,bedroom door,,yotoqxona eshigi
+home.bedroom,bedroom slippers,,uy shippagi
+home.bedroom,bedside lamp,,
+home.bedroom,mattress cover,,matras jildi
+home.bedroom,night dress,,tungi ko'ylak
+home.bedroom,sleep mask,,uyqu niqobi
+home.bedroom,sleeping bag,,uyqu qopi
+home.bedroom,wall mirror,,devor oynasi
+home.colors,mauve,,och binafsha
+home.colors,periwinkle,,ko'k-binafsha
+home.cooking_tools,baking mold,,pishiriq qolipi
+home.cooking_tools,bottle opener,,
+home.cooking_tools,griddle,,yassi tova
+home.cooking_tools,knife sharpener,,pichoq charxlagich
+home.cooking_tools,masher,,kartoshka ezgich
+home.cooking_tools,mixing bowl,,aralashtirish kosasi
+home.cooking_tools,non-stick pan,,yopishmaydigan tova
+home.cooking_tools,pizza cutter,,pitsa kesgich
+home.cooking_tools,serving spoon,,taom suzish qoshig'i
+home.cooking_tools,steamer,,mantiqasqon
+home.cooking_tools,tea strainer,,choy suzgich
+home.decor_light,decorative plate,,bezak likopcha
+home.decor_light,fairy lights,,bezak chiroqlar
+home.decor_light,floor lamp,,torsher
+home.decor_light,flower arrangement,,guldasta bezagi
+home.decor_light,mirror frame,,oyna ramkasi
+home.decor_light,oil lamp,,moychiroq
+home.decor_light,paper lantern,,qog'oz fonus
+home.decor_light,tea light,,kichik shamcha
+home.decor_light,wall art,,devor surati
+home.doors_windows,bell button,,qo'ng'iroq tugmasi
+home.doors_windows,doorstep,,
+home.doors_windows,exit door,,
+home.doors_windows,mosquito screen,,
+home.doors_windows,sliding door,,surilma eshik
+home.doors_windows,window frame,,deraza romi
+home.doors_windows,window glass,,deraza oynasi
+home.doors_windows,window grill,,deraza panjarasi
+home.electronics,charging cable,,quvvatlash kabeli
+home.electronics,fitness tracker,,fitnes bilaguzuk
+home.electronics,game controller,,o'yin pulti
+home.electronics,laptop bag,,noutbuk sumkasi
+home.electronics,phone case,,telefon g'ilofi
+home.electronics,screen protector,,ekran himoyachisi
+home.electronics,sim card,,SIM-karta
+home.electronics,smart speaker,,aqlli karnay
+home.electronics,smart tv,,aqlli televizor
+home.electronics,voice assistant,,ovozli yordamchi
+home.electronics,wireless mouse,,simsiz sichqoncha
+home.furniture,bean bag,,yumshoq kreslo-qop
+home.furniture,computer chair,,kompyuter kreslosi
+home.furniture,dining chair,,ovqatlanish stuli
+home.furniture,floor cushion,,ko'rpacha yostiq
+home.furniture,highchair,,bolalar stulchasi
+home.furniture,sofa set,,divan to'plami
+home.furniture,swing chair,,belanchak kreslo
+home.furniture,tv stand,,televizor tumbasi
+home.furniture,wall unit,,devor shkafi
+home.garden_clean,bird feeder,,qush oxuri
+home.garden_clean,broom,,
+home.garden_clean,cobweb,,o'rgimchak to'ri
+home.garden_clean,floor cleaner,,pol tozalash vositasi
+home.garden_clean,gardening gloves,,bog' qo'lqopi
+home.garden_clean,hose,,
+home.garden_clean,mop bucket,,pol yuvish chelagi
+home.garden_clean,spray bottle,,purkagich idish
+home.garden_clean,sweeping,,supurish
+home.garden_clean,window cleaner,,oyna tozalash vositasi
+home.house_rooms,cork,,po'kak
+home.house_rooms,dressing room,,
+home.house_rooms,first floor,,birinchi qavat
+home.house_rooms,ground floor,,pastki qavat
+home.house_rooms,home office,,uy ish xonasi
+home.house_rooms,mailbox,,pochta qutisi
+home.house_rooms,master bedroom,,asosiy yotoqxona
+home.house_rooms,rack,,stellaj
+home.house_rooms,sitting room,,
+home.house_rooms,stairwell,,zinapoya maydonchasi
+home.house_rooms,top floor,,yuqori qavat
+home.kitchen,casserole dish,,duxovka tovasi
+home.kitchen,citrus juicer,,sitrus sharbat chiqargich
+home.kitchen,coffee grinder,,qahva maydalagich
+home.kitchen,compost bin,,kompost qutisi
+home.kitchen,dish rack,,idish quritgich
+home.kitchen,dish soap,,idish yuvish vositasi
+home.kitchen,dish towel,,oshxona sochig'i
+home.kitchen,double boiler,,suv hammomi idishi
+home.kitchen,espresso machine,,espresso mashinasi
+home.kitchen,food processor,,oshxona kombayni
+home.kitchen,garlic press,,sarimsoq ezgich
+home.kitchen,ice cube tray,,muz qolipi
+home.kitchen,kitchen counter,,oshxona peshtaxtasi
+home.kitchen,kitchen shears,,oshxona qaychisi
+home.kitchen,kitchen timer,,oshxona taymeri
+home.kitchen,mandoline,,sabzavot to'g'ragich
+home.kitchen,measuring spoon,,o'lchov qoshig'i
+home.kitchen,muffin tin,,keks qolipi
+home.kitchen,mug,,
+home.kitchen,parchment paper,,pergament qog'oz
+home.kitchen,pastry brush,,oshxona cho'tkasi
+home.kitchen,pie dish,,pirog qolipi
+home.kitchen,ramekin,,kichik sopol qolip
+home.kitchen,range hood,,oshxona havo tortgichi
+home.kitchen,roasting pan,,qovurish patnisi
+home.kitchen,salt and pepper,,tuz va murch
+home.kitchen,serving dish,,tortish lagani
+home.kitchen,sink,,oshxona chanog'i
+home.kitchen,slotted spoon,,chovli
+home.kitchen,soup bowl,,sho'rva kosasi
+home.kitchen,spice box,,ziravor qutisi
+home.kitchen,spice rack,,ziravor tokchasi
+home.kitchen,springform pan,,ajraladigan tort qolipi
+home.kitchen,stand mixer,,statsionar mikser
+home.kitchen,storage container,,saqlash idishi
+home.kitchen,waffle iron,,vafli pishirgich
+home.living,air freshener,,havo musaffolashtirgich
+home.living,coaster,,stakan tagligi
+home.living,family photo,,oilaviy surat
+home.living,floor mat,,pol gilamchasi
+home.living,magazine rack,,jurnal tokchasi
+home.living,newspaper rack,,gazeta tokchasi
+home.living,ottoman,,pufik
+home.living,recliner,,yotqiziladigan kreslo
+home.living,sitting area,,dam olish burchagi
+home.living,slipcover,,mebel g'ilofi
+home.living,sofa cover,,divan jildi
+home.living,throw blanket,,pled
+home.living,throw pillow,,bezak yostiqcha
+home.living,upholstery,,mebel qoplamasi
+home.living,wall paint,,devor bo'yog'i
+home.tools_repair,adhesive tape,,yopishqoq lenta
+home.tools_repair,axle,,g'ildirak o'qi
+home.tools_repair,bellows,,havo dami
+home.tools_repair,cord,,ingichka arqon
+home.tools_repair,electrical tape,,izolyatsiya lentasi
+home.tools_repair,hand drill,,qo'l parma
+home.tools_repair,knob,,dasta
+home.tools_repair,metal file,,egov
+home.tools_repair,paint can,,
+home.tools_repair,pipe wrench,,quvur kaliti
+home.tools_repair,putty knife,,shpatel
+home.tools_repair,repair shop,,ta'mirlash ustaxonasi
+home.tools_repair,safety goggles,,
+home.tools_repair,spoke,,g'ildirak simi
+home.tools_repair,tank,,bak
+home.tools_repair,thimble,,angishvona
+home.tools_repair,tong,,
+home.tools_repair,wall plug,,dyubel
+home.tools_repair,winch,,chig'ir
+life.appearance,bangs,,peshona soch
+life.appearance,black eyes,,qora ko'zlar
+life.appearance,blond hair,,sariq soch
+life.appearance,dark skin,,qoracha teri
+life.appearance,dimples,,kulgichlar
+life.appearance,fair skin,,oqish teri
+life.appearance,gray hair,,oqargan soch
+life.appearance,middle-aged,,o'rta yoshli
+life.appearance,straight hair,,tekis soch
+life.body_health,belch,,kekirmoq
+life.body_health,bleed,,qonamoq
+life.body_health,blush,,uyalib qizarmoq
+life.body_health,body temperature,,tana harorati
+life.body_health,callus,,qadoq
+life.body_health,cerebellum,,miyacha
+life.body_health,dermatitis,,dermatit
+life.body_health,dimple,,kulgich
+life.body_health,earlobe,,quloq solinchagi
+life.body_health,healthy diet,,sog'lom ovqatlanish
+life.body_health,hiccup,,hiqichoq
+life.body_health,kneecap,,tizza qopqog'i
+life.body_health,knuckle,,barmoq bo'g'imi
+life.body_health,lymph,,limfa
+life.body_health,malnutrition,,to'yib ovqatlanmaslik
+life.body_health,mental health,,ruhiy salomatlik
+life.body_health,nostril,,burun teshigi
+life.body_health,pant,,hansiramoq
+life.body_health,rehabilitation,,reabilitatsiya
+life.body_health,sugar level,,qand miqdori
+life.body_health,wink,,ko'z qismoq
+life.clothing,abaya,,aboya
+life.clothing,dungarees,,
+life.clothing,lace,,
+life.clothing,nightgown,,uyqu ko'ylagi
+life.clothing,peacoat,,kalta palto
+life.clothing,pinafore,,
+life.clothing,school uniform,,
+life.clothing,shoelace,,poyabzal bog'ichi
+life.clothing,smock,,ish xalati
+life.clothing,thermal top,,termo ko'ylak
+life.clothing,track pants,,
+life.clothing,utility jacket,,ko'p cho'ntakli kurtka
+life.cooking_methods,blend,,
+life.cooking_methods,deep fry,,ko'p yog'da qovurmoq
+life.cooking_methods,defrost,,muzdan tushirmoq
+life.cooking_methods,pressure cook,,bosimda pishirmoq
+life.cooking_methods,roll dough,,xamir yoymoq
+life.cooking_methods,saute,,tez qovurmoq
+life.cooking_methods,simmer,,past olovda qaynatmoq
+life.daily_routine,allocate,,
+life.daily_routine,burnout,,kasbiy charchoq
+life.daily_routine,dawdle,,imillamoq
+life.daily_routine,multitask,,bir vaqtda ko'p ish qilmoq
+life.daily_routine,procrastinate,,ortga surmoq
+life.daily_routine,reset,,qayta sozlamoq
+life.daily_routine,sanitize,,zararsizlantirmoq
+life.daily_routine,unplug,,qurilmalardan uzilmoq
+life.dairy_bakery,bread basket,,non savati
+life.dairy_bakery,bread roll,,
+life.dairy_bakery,brown bread,,qora non
+life.dairy_bakery,cheddar,,chedder pishlog'i
+life.dairy_bakery,cheese slice,,pishloq bo'lagi
+life.dairy_bakery,condensed milk,,quyultirilgan sut
+life.dairy_bakery,cottage cheese,,tvorog
+life.dairy_bakery,fresh cream,,yangi qaymoq
+life.dairy_bakery,pita bread,,pita noni
+life.dairy_bakery,powdered milk,,quruq sut
+life.dairy_bakery,sour cream,,smetana
+life.dairy_bakery,sourdough,,xamirturushli non
+life.drinks,cardamom tea,,hil choyi
+life.drinks,cold water,,sovuq suv
+life.drinks,drinking water,,ichimlik suvi
+life.drinks,energy drink,,energetik ichimlik
+life.drinks,fruit juice,,meva sharbati
+life.drinks,ginger tea,,zanjabil choyi
+life.drinks,herbal tea,,o'simlik choyi
+life.drinks,iced tea,,muzli choy
+life.drinks,instant coffee,,eriydigan qahva
+life.drinks,lemon water,,limonli suv
+life.drinks,milk tea,,sutli choy
+life.drinks,rose water drink,,atirgul suvli ichimlik
+life.drinks,sugarcane juice,,shakarqamish sharbati
+life.drinks,tea bag,,choy paketchasi
+life.drinks,warm water,,iliq suv
+life.feelings,chuckle,,piqirlab kulmoq
+life.feelings,grin,,keng tabassum
+life.feelings,scowl,,qosh chimirish
+life.feelings,sob,,ho'ngrab yig'lamoq
+life.feelings,wince,,og'riqdan burishmoq
+life.food_drink,cornflakes,,makkajo'xori parchalari
+life.food_drink,honeycomb,,mumkatak
+life.food_drink,oatmeal,,suli bo'tqasi
+life.greetings_manners,commend,,maqtamoq
+life.greetings_manners,discreet,,bosiq
+life.greetings_manners,fine,,
+life.greetings_manners,formality,,rasmiyatchilik
+life.greetings_manners,mister,,
+life.greetings_manners,okay,,xo'p
+life.hobbies,bike riding,,velosiped minish
+life.hobbies,blogging,,blog yuritish
+life.hobbies,coin collecting,,tanga yig'ish
+life.hobbies,kayaking,,baydarkada suzish
+life.hobbies,rock climbing,,qoyaga chiqish
+life.hobbies,solving puzzles,,boshqotirma yechish
+life.hobbies,stamp collecting,,marka yig'ish
+life.hobbies,watching movies,,film tomosha qilish
+life.kids_play,coloring pencils,,rangli qalamlar
+life.kids_play,fishbowl,,yumaloq akvarium
+life.kids_play,hopscotch,,klassiki o'yini
+life.kids_play,play clay,,plastilin
+life.kids_play,rocking horse,,tebranma otcha
+life.kids_play,sandcastle,,qum qal'asi
+life.kids_play,see-saw,,muvozanat arg'imchog'i
+life.kids_play,spinning top,,pildiroq
+life.kids_play,tag game,,quvlashmachoq
+life.kids_play,toy box,,o'yinchoq qutisi
+life.kids_play,toy train,,o'yinchoq poyezd
+life.meat_fish,broiler,,broyler tovuq
+life.meat_fish,camel meat,,tuya go'shti
+life.meat_fish,chicken leg,,tovuq oyog'i
+life.meat_fish,dried fish,,quritilgan baliq
+life.meat_fish,grilled fish,,mangalda pishgan baliq
+life.meat_fish,meat shop,,go'sht do'koni
+life.meat_fish,meatloaf,,go'shtli rulet
+life.medical,allergy medicine,,allergiya dorisi
+life.medical,clot,,tromb
+life.medical,doctor appointment,,shifokor qabuli
+life.medical,emergency room,,shoshilinch yordam bo'limi
+life.medical,herbal medicine,,giyoh dori
+life.medical,operating room,,jarrohlik xonasi
+life.medical,sanitizer,,antiseptik
+life.personal_care,aftershave,,soqoldan keyingi losyon
+life.personal_care,body lotion,,tana losyoni
+life.personal_care,face mask cream,,yuz niqobi kremi
+life.personal_care,hair clip,,soch to'g'nog'ichi
+life.personal_care,hair gel,,soch geli
+life.personal_care,lip balm,,lab balzami
+life.personal_care,shaving cream,,soqol olish kremi
+life.personal_care,shower gel,,dush geli
+life.personal_care,talcum powder,,talk kukuni
+life.personal_care,tweezers,,pinset
+life.personality,open-minded,,keng fikrli
+life.personality,outgoing,,kirishimli
+life.produce,arugula,,rukola
+life.produce,bitter gourd,,achchiq qovoq
+life.produce,blackberry,,maymunjon
+life.produce,blueberry,,chernika
+life.produce,bottle gourd,,idish qovoq
+life.produce,brussels sprout,,bryussel karami
+life.produce,corn on the cob,,so'ta makkajo'xori
+life.produce,curry leaves,,karri barglari
+life.produce,dragon fruit,,pitaxaya
+life.produce,fenugreek leaves,,shambala barglari
+life.produce,fruit basket,,meva savati
+life.produce,kale,,jingalak karam
+life.produce,leek,,porey piyozi
+life.produce,legume,,dukkakli o'simlik
+life.produce,parsnip,,pasternak
+life.produce,plantain,,pishirish banani
+life.produce,pod,,dukkak
+life.produce,raw mango,,xom mango
+life.produce,rhubarb,,rovoch
+life.produce,shallot,,shalot piyozi
+life.produce,spring onion,,ko'k piyoz
+life.produce,star fruit,,karambola
+life.produce,sweet potato,,
+life.produce,tuber,,tuganak
+life.produce,watercress,,suv kressi
+life.produce,zest,,sitrus qirindisi
+life.relationships,breadwinner,,oila boquvchisi
+life.relationships,fiance,,qalliq
+life.relationships,stepdaughter,,o'gay qiz
+life.relationships,stepson,,o'gay o'g'il
+life.restaurant,a la carte,,buyurtma bo'yicha
+life.restaurant,chutney sauce,,chatni sousi
+life.restaurant,complimentary,,bepul
+life.restaurant,special dish,,
+life.senses,cool,,
+life.senses,dull,,
+life.senses,light weight,,
+life.senses,slippery feel,,
+life.senses,spicy taste,,achchiq ta'm
+life.senses,whisper sound,,pichirlash
+life.shopping,cash on delivery,,yetkazib berganda to'lash
+life.shopping,cashback,,keshbek
+life.shopping,catalog,,katalog
+life.shopping,clearance,,tugatish savdosi
+life.shopping,impulse buy,,o'ylamay xarid qilish
+life.shopping,installment,,bo'lib to'lash
+life.shopping,markdown,,narx pasayishi
+life.shopping,new arrival,,yangi kelgan mahsulot
+life.shopping,rebate,,
+life.shopping,reimbursement,,xarajatni qoplash
+life.spices_grains,asafoetida,,kovrak
+life.spices_grains,basmati rice,,basmati guruchi
+life.spices_grains,black gram,,qora mosh
+life.spices_grains,brown rice,,jigarrang guruch
+life.spices_grains,brown sugar,,jigarrang shakar
+life.spices_grains,cayenne pepper,,kayen qalampiri
+life.spices_grains,chia seed,,chia urug'i
+life.spices_grains,coriander seeds,,kashnich urug'i
+life.spices_grains,corn flour,,makkajo'xori uni
+life.spices_grains,dried ginger,,quritilgan zanjabil
+life.spices_grains,fenugreek,,shambala
+life.spices_grains,gram flour,,no'xat uni
+life.spices_grains,horseradish,,yerqalampir
+life.spices_grains,kidney beans,,qizil loviya
+life.spices_grains,mace,,muskat guli
+life.spices_grains,marjoram,,mayoran
+life.spices_grains,mung beans,,mosh
+life.spices_grains,mustard seeds,,xantal urug'i
+life.spices_grains,poppy seeds,,ko'knori urug'i
+life.spices_grains,red chili powder,,qizil qalampir kukuni
+life.spices_grains,rock salt,,tosh tuzi
+life.spices_grains,sea salt,,dengiz tuzi
+life.spices_grains,sichuan pepper,,sichuan qalampiri
+life.spices_grains,split lentils,,yorma yasmiq
+life.spices_grains,star anise,,badyan
+life.spices_grains,sumac,,sumax
+life.spices_grains,tarragon,,tarxun
+life.spices_grains,white pepper,,oq murch
+life.sweets_snacks,brownie,,brauni
+life.sweets_snacks,cheesecake,,chizkeyk
+life.sweets_snacks,cotton candy,,paxtaqand
+life.sweets_snacks,french fries,,kartoshka fri
+life.sweets_snacks,namkeen,,sho'r gazak
+life.sweets_snacks,toffee,,iris konfeti
+life.sweets_snacks,trail mix,,aralash yong'oq va quruq meva
+phrases.airport,could i have a blanket and a pillow,,Adyol va yostiq bersangiz bo'ladimi
+phrases.airport,"fasten your seatbelt, please",,"Iltimos, xavfsizlik kamarini taqing"
+phrases.airport,here is my passport and boarding pass,,Mana pasportim va chiqish talonim
+phrases.airport,how many bags are you checking,,Nechta yuk topshiryapsiz
+phrases.airport,i have a connecting flight,,Mening ulanma reysim bor
+phrases.airport,i have nothing to declare,,Deklaratsiya qiladigan narsam yo'q
+phrases.airport,i lost my suitcase,,Chamadonimni yo'qotib qo'ydim
+phrases.airport,i missed my connecting flight,,Ulanma reysimga kechikdim
+phrases.airport,i missed my connection,,Keyingi reysimga ulgurmadim
+phrases.airport,i need to change my flight,,Reysimni o'zgartirishim kerak
+phrases.airport,i need to change my seat,,O'rindig'imni almashtirishim kerak
+phrases.airport,i prefer an aisle seat,,Yo'lak yonidagi o'rindiqni afzal ko'raman
+phrases.airport,"i would like a window seat, please",,"Iltimos, deraza yonidan o'rindiq bering"
+phrases.airport,is my flight on time,,Reysim o'z vaqtida uchadimi
+phrases.airport,is the flight on time,,Reys jadval bo'yicha uchadimi
+phrases.airport,is this the line for security,,Bu xavfsizlik tekshiruvi navbatimi
+phrases.airport,my bag is heavy,,Sumkam og'ir
+phrases.airport,my flight has been delayed,,Reysim kechiktirildi
+phrases.airport,my flight is delayed,,Reysim kechikmoqda
+phrases.airport,my flight leaves at noon,,Reysim tushda uchadi
+phrases.airport,my flight was canceled,,Reysim bekor qilindi
+phrases.airport,my luggage is missing,,Yukim yo'qolib qoldi
+phrases.airport,nothing to declare,,Deklaratsiya qilinadigan narsa yo'q
+phrases.airport,put your phone on airplane mode,,Telefoningizni parvoz rejimiga o'tkazing
+phrases.airport,what is the purpose of your visit,,Tashrifingiz maqsadi nima
+phrases.airport,what time do we land,,Soat nechada qo'namiz
+phrases.airport,what time does boarding start,,Samolyotga chiqish soat nechada boshlanadi
+phrases.airport,what time is boarding,,Chiqish vaqti soat nechada
+phrases.airport,when does boarding start,,Samolyotga chiqish qachon boshlanadi
+phrases.airport,where can i find a trolley,,Yuk aravachasini qayerdan topsam bo'ladi
+phrases.airport,where do i check in,,Qayerda ro'yxatdan o'taman
+phrases.airport,where is passport control,,Pasport nazorati qayerda
+phrases.airport,where is the arrivals hall,,Kutib olish zali qayerda
+phrases.airport,where is the baggage claim,,Yuk olish joyi qayerda
+phrases.airport,where is the check-in counter,,Ro'yxatdan o'tish peshtaxtasi qayerda
+phrases.airport,where is the check-in desk,,Ro'yxatdan o'tish stoli qayerda
+phrases.airport,where is the departure gate,,Uchish darvozasi qayerda
+phrases.airport,where is the gate,,Darvoza qayerda
+phrases.airport,where is the security check,,Xavfsizlik tekshiruvi qayerda
+phrases.airport,which gate does my flight leave from,,Reysim qaysi darvozadan uchadi
+phrases.call,can i confirm your phone number,,Telefon raqamingizni tasdiqlasam bo'ladimi
+phrases.call,can i leave a message,,Xabar qoldirsam bo'ladimi
+phrases.call,can i speak to,,Bilan gaplashsam bo'ladimi
+phrases.call,can i speak to the manager,,Menejer bilan gaplashsam bo'ladimi
+phrases.call,can you call me later,,Keyinroq qo'ng'iroq qila olasizmi
+phrases.call,can you hear me,,Meni eshityapsizmi
+phrases.call,can you speak louder,,Balandroq gapira olasizmi
+phrases.call,could i speak to the person in charge,,Mas'ul shaxs bilan gaplashsam bo'ladimi
+phrases.call,could you call me back,,Menga qayta qo'ng'iroq qila olasizmi
+phrases.call,could you call me back later,,Keyinroq qayta qo'ng'iroq qila olasizmi
+phrases.call,could you tell him i called,,Unga qo'ng'iroq qilganimni ayta olasizmi
+phrases.call,hello who is this,,"Alo, kim bu"
+phrases.call,"hold on a moment, please",,"Iltimos, bir lahza kuting"
+phrases.call,i am calling about,,Shu masala bo'yicha qo'ng'iroq qilyapman
+phrases.call,i am calling about my booking,,Bronim bo'yicha qo'ng'iroq qilyapman
+phrases.call,i can barely hear you,,Sizni zo'rg'a eshityapman
+phrases.call,i cannot hear you well,,Sizni yaxshi eshitmayapman
+phrases.call,i cannot talk right now,,Hozir gaplasha olmayman

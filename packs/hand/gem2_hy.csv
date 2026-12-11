@@ -1,0 +1,464 @@
+branch,en,ar,hy
+common.ideas,gap,,
+common.ideas,location,,տեղադրություն
+common.objects,gadget,,գաջեթ
+common.qualities,chilly,,ցրտոտ
+home.appliances,air fryer,,աերոգրիլ
+home.appliances,ceiling fan,,առաստաղի օդափոխիչ
+home.appliances,coffee maker,,սրճեփ
+home.appliances,electric oven,,էլեկտրական ջեռոց
+home.appliances,exhaust fan,,արտածծող օդափոխիչ
+home.appliances,extension board,,
+home.appliances,gas stove,,գազօջախ
+home.appliances,induction cooker,,ինդուկցիոն սալօջախ
+home.appliances,rice cooker,,բրնձեփ
+home.appliances,sewing machine,,կարի մեքենա
+home.appliances,voltage stabilizer,,լարման կայունարար
+home.appliances,water dispenser,,ջրի դիսպենսեր
+home.appliances,water purifier,,ջրի զտիչ
+home.bathroom,bath soap,,լոգանքի օճառ
+home.bathroom,bathrobe,,լոգանքի խալաթ
+home.bathroom,bathroom shelf,,լոգարանի դարակ
+home.bathroom,bathroom slippers,,լոգարանի հողաթափեր
+home.bathroom,dental floss,,
+home.bathroom,hand towel,,ձեռքի սրբիչ
+home.bathroom,liquid soap,,հեղուկ օճառ
+home.bathroom,loofah,,լոգանքի սպունգ
+home.bathroom,scrub brush,,մաքրող խոզանակ
+home.bathroom,shower head,,ցնցուղի գլխիկ
+home.bathroom,toilet brush,,զուգարանի խոզանակ
+home.bathroom,toilet paper,,զուգարանի թուղթ
+home.bathroom,toilet seat,,զուգարանակոնքի նստատեղ
+home.bedding_laundry,bed linen,,անկողնային սպիտակեղեն
+home.bedding_laundry,clean sheets,,մաքուր սավաններ
+home.bedding_laundry,comforter,,
+home.bedding_laundry,dirty clothes,,կեղտոտ հագուստ
+home.bedding_laundry,fitted sheet,,ռետինով սավան
+home.bedding_laundry,fold clothes,,ծալել հագուստը
+home.bedding_laundry,hand wash clothes,,ձեռքով լվանալ հագուստը
+home.bedding_laundry,hang clothes,,փռել լվացքը
+home.bedding_laundry,iron the clothes,,արդուկել հագուստը
+home.bedding_laundry,laundry bag,,լվացքի պարկ
+home.bedding_laundry,mosquito net,,մոծակի ցանց
+home.bedding_laundry,neck pillow,,վզի բարձ
+home.bedding_laundry,squeeze clothes,,քամել լվացքը
+home.bedding_laundry,washing powder,,
+home.bedroom,bed frame,,մահճակալի շրջանակ
+home.bedroom,bedroom door,,ննջասենյակի դուռ
+home.bedroom,bedroom slippers,,ննջասենյակի հողաթափեր
+home.bedroom,bedside lamp,,մահճակալի լամպ
+home.bedroom,double bed,,երկտեղանոց մահճակալ
+home.bedroom,mattress cover,,ներքնակի ծածկոց
+home.bedroom,night dress,,
+home.bedroom,sleep mask,,քնի դիմակ
+home.bedroom,sleeping bag,,քնապարկ
+home.bedroom,wall mirror,,պատի հայելի
+home.colors,mauve,,բաց մանուշակագույն
+home.colors,periwinkle,,կապտամանուշակագույն
+home.cooking_tools,baking mold,,թխման կաղապար
+home.cooking_tools,bottle opener,,շշի բացիչ
+home.cooking_tools,griddle,,սաջ
+home.cooking_tools,knife sharpener,,դանակի սրիչ
+home.cooking_tools,masher,,ճզմիչ
+home.cooking_tools,mixing bowl,,խառնելու թաս
+home.cooking_tools,non-stick pan,,չկպչող թավա
+home.cooking_tools,pizza cutter,,պիցցայի դանակ
+home.cooking_tools,serving spoon,,մատուցման գդալ
+home.cooking_tools,steamer,,գոլորշեփ
+home.cooking_tools,tea strainer,,թեյի քամիչ
+home.decor_light,decorative plate,,դեկորատիվ ափսե
+home.decor_light,fairy lights,,լուսային շղթա
+home.decor_light,floor lamp,,հատակի լամպ
+home.decor_light,flower arrangement,,ծաղկային կոմպոզիցիա
+home.decor_light,mirror frame,,հայելու շրջանակ
+home.decor_light,oil lamp,,ձեթի ճրագ
+home.decor_light,paper lantern,,թղթե լապտեր
+home.decor_light,photo album,,լուսանկարների ալբոմ
+home.decor_light,tea light,,փոքր մոմ
+home.decor_light,wall art,,պատի նկար
+home.doors_windows,back door,,ետևի դուռ
+home.doors_windows,bell button,,զանգի կոճակ
+home.doors_windows,door lock,,դռան կողպեք
+home.doors_windows,door mat,,դռան գորգիկ
+home.doors_windows,doormat,,մուտքի գորգիկ
+home.doors_windows,exit door,,ելքի դուռ
+home.doors_windows,front door,,մուտքի դուռ
+home.doors_windows,mosquito screen,,հակամոծակային ցանց
+home.doors_windows,sliding door,,սահող դուռ
+home.doors_windows,window frame,,պատուհանի շրջանակ
+home.doors_windows,window glass,,պատուհանի ապակի
+home.doors_windows,window grill,,պատուհանի ճաղավանդակ
+home.electronics,charging cable,,լիցքավորման մալուխ
+home.electronics,fitness tracker,,ֆիթնես թրեքեր
+home.electronics,game controller,,խաղային վահանակ
+home.electronics,laptop bag,,նոութբուքի պայուսակ
+home.electronics,memory card,,հիշողության քարտ
+home.electronics,phone case,,հեռախոսի պատյան
+home.electronics,screen protector,,էկրանի պաշտպանիչ
+home.electronics,sim card,,սիմ քարտ
+home.electronics,smart speaker,,խելացի բարձրախոս
+home.electronics,smart tv,,խելացի հեռուստացույց
+home.electronics,solar panel,,արևային վահանակ
+home.electronics,video game,,տեսախաղ
+home.electronics,voice assistant,,ձայնային օգնական
+home.electronics,wireless mouse,,անլար մկնիկ
+home.furniture,bean bag,,պարկ-աթոռ
+home.furniture,computer chair,,համակարգչային աթոռ
+home.furniture,dining chair,,ճաշասենյակի աթոռ
+home.furniture,floor cushion,,հատակի բարձ
+home.furniture,rocking chair,,ճոճաթոռ
+home.furniture,sofa set,,բազմոցների հավաքածու
+home.furniture,study table,,
+home.furniture,swing chair,,կախովի ճոճաթոռ
+home.furniture,tv stand,,հեռուստացույցի տակդիր
+home.furniture,wall unit,,պատի պահարան
+home.garden_clean,bird feeder,,թռչունների կերաման
+home.garden_clean,broom,,
+home.garden_clean,floor cleaner,,հատակի մաքրող միջոց
+home.garden_clean,flower bed,,ծաղկանոց
+home.garden_clean,garbage bag,,աղբի տոպրակ
+home.garden_clean,gardening gloves,,այգեգործական ձեռնոցներ
+home.garden_clean,hose,,
+home.garden_clean,mop bucket,,հատակ լվանալու դույլ
+home.garden_clean,spray bottle,,ցողիչ շիշ
+home.garden_clean,window cleaner,,ապակու մաքրող միջոց
+home.house_rooms,dressing room,,հանդերձարան
+home.house_rooms,first floor,,
+home.house_rooms,ground floor,,գետնահարկ
+home.house_rooms,home office,,տնային գրասենյակ
+home.house_rooms,master bedroom,,գլխավոր ննջասենյակ
+home.house_rooms,rooftop,,
+home.house_rooms,sitting room,,
+home.house_rooms,top floor,,
+home.kitchen,casserole dish,,ջեռոցի կաթսա
+home.kitchen,citrus juicer,,ցիտրուսի հյութաքամիչ
+home.kitchen,coffee grinder,,սրճաղաց
+home.kitchen,compost bin,,կոմպոստի աղբաման
+home.kitchen,dish rack,,ամանեղենի չորանոց
+home.kitchen,dish soap,,աման լվանալու հեղուկ
+home.kitchen,dish towel,,խոհանոցային սրբիչ
+home.kitchen,dishwasher,,
+home.kitchen,double boiler,,ջրային բաղնիք
+home.kitchen,espresso machine,,էսպրեսոյի սարք
+home.kitchen,food processor,,խոհանոցային կոմբայն
+home.kitchen,garlic press,,սխտորի ճզմիչ
+home.kitchen,ice cube tray,,սառույցի կաղապար
+home.kitchen,kitchen counter,,խոհանոցային սեղանատախտակ
+home.kitchen,kitchen scale,,խոհանոցային կշեռք
+home.kitchen,kitchen shears,,խոհանոցային մկրատ
+home.kitchen,kitchen timer,,խոհանոցային ժամաչափ
+home.kitchen,lunch box,,սննդի տուփ
+home.kitchen,mandoline,,բանջարեղենի կտրիչ
+home.kitchen,measuring spoon,,չափիչ գդալ
+home.kitchen,muffin tin,,կեքսի կաղապար
+home.kitchen,mug,,
+home.kitchen,parchment paper,,յուղաթուղթ
+home.kitchen,pastry brush,,խոհարարական վրձին
+home.kitchen,pie dish,,կարկանդակի կաղապար
+home.kitchen,range hood,,խոհանոցային օդաքարշ
+home.kitchen,roasting pan,,
+home.kitchen,salt and pepper,,աղ և պղպեղ
+home.kitchen,serving dish,,մատուցման ափսե
+home.kitchen,sink,,
+home.kitchen,slotted spoon,,քափքիր
+home.kitchen,soup bowl,,ապուրի թաս
+home.kitchen,spice box,,համեմունքների տուփ
+home.kitchen,spice rack,,համեմունքների դարակ
+home.kitchen,springform pan,,բացվող կաղապար
+home.kitchen,stand mixer,,ստացիոնար հարիչ
+home.kitchen,storage container,,պահպանման տարա
+home.kitchen,waffle iron,,վաֆլի թխելու սարք
+home.kitchen,water bottle,,ջրի շիշ
+home.kitchen,wooden spoon,,փայտե գդալ
+home.living,air freshener,,օդի թարմացուցիչ
+home.living,coaster,,բաժակի տակդիր
+home.living,family photo,,ընտանեկան լուսանկար
+home.living,floor mat,,հատակի գորգիկ
+home.living,indoor plant,,սենյակային բույս
+home.living,magazine rack,,ամսագրերի դարակ
+home.living,newspaper rack,,թերթերի դարակ
+home.living,ottoman,,պուֆիկ
+home.living,power outlet,,
+home.living,recliner,,հանգստի բազկաթոռ
+home.living,sitting area,,նստելու գոտի
+home.living,slipcover,,կահույքի ծածկոց
+home.living,sofa cover,,բազմոցի ծածկոց
+home.living,throw blanket,,պլեդ
+home.living,throw pillow,,
+home.living,upholstery,,պաստառապատում
+home.living,wall paint,,պատի ներկ
+home.tools_repair,adhesive tape,,կպչուն ժապավեն
+home.tools_repair,electrical tape,,մեկուսիչ ժապավեն
+home.tools_repair,hacksaw,,մետաղի սղոց
+home.tools_repair,hand drill,,ձեռքի գայլիկոնիչ
+home.tools_repair,metal file,,խարտոց
+home.tools_repair,paint can,,ներկի տարա
+home.tools_repair,pipe wrench,,խողովակի բանալի
+home.tools_repair,putty knife,,մածկիչ
+home.tools_repair,repair shop,,վերանորոգման արհեստանոց
+home.tools_repair,safety goggles,,
+home.tools_repair,wall plug,,դյուբել
+life.appearance,black eyes,,սև աչքեր
+life.appearance,blond hair,,շեկ մազեր
+life.appearance,dark skin,,թուխ մաշկ
+life.appearance,fair skin,,բաց մաշկ
+life.appearance,gray hair,,ալեհեր մազեր
+life.appearance,middle-aged,,միջին տարիքի
+life.appearance,straight hair,,ուղիղ մազեր
+life.body_health,belch,,բղկալ
+life.body_health,body temperature,,մարմնի ջերմաստիճան
+life.body_health,earlobe,,ականջի բլթակ
+life.body_health,freckle,,պեպեն
+life.body_health,healthy diet,,առողջ սննդակարգ
+life.body_health,heart attack,,սրտի կաթված
+life.body_health,hiccup,,զկռտոց
+life.body_health,immune system,,իմունային համակարգ
+life.body_health,knuckle,,մատի հոդ
+life.body_health,mental health,,հոգեկան առողջություն
+life.body_health,pancreas,,ենթաստամոքսային գեղձ
+life.body_health,spinal cord,,ողնուղեղ
+life.body_health,sugar level,,շաքարի մակարդակ
+life.clothing,dungarees,,
+life.clothing,peacoat,,կարճ վերարկու
+life.clothing,school uniform,,
+life.clothing,thermal top,,ջերմային շապիկ
+life.clothing,track pants,,
+life.cooking_methods,blend,,
+life.cooking_methods,deep fry,,առատ յուղով տապակել
+life.cooking_methods,defrost,,հալեցնել
+life.cooking_methods,fill,,
+life.cooking_methods,grate,,
+life.cooking_methods,pressure cook,,ճնշումով եփել
+life.cooking_methods,roll dough,,գրտնակել խմորը
+life.cooking_methods,saute,,թեթև տապակել
+life.cooking_methods,simmer,,մարմանդ կրակով եփել
+life.cooking_methods,spread,,
+life.daily_routine,allocate,,հատկացնել
+life.daily_routine,burnout,,մասնագիտական այրում
+life.daily_routine,dawdle,,հապաղել
+life.daily_routine,multitask,,միաժամանակ մի քանի գործ անել
+life.daily_routine,procrastinate,,հետաձգել
+life.daily_routine,reset,,վերակայել
+life.daily_routine,unplug,,անջատվել սարքերից
+life.dairy_bakery,bread basket,,հացաման
+life.dairy_bakery,bread roll,,հացիկ
+life.dairy_bakery,brown bread,,սև հաց
+life.dairy_bakery,cheese slice,,պանրի կտոր
+life.dairy_bakery,condensed milk,,խտացրած կաթ
+life.dairy_bakery,cottage cheese,,կաթնաշոռ
+life.dairy_bakery,fresh cream,,թարմ սերուցք
+life.dairy_bakery,pita bread,,պիտա հաց
+life.dairy_bakery,powdered milk,,կաթի փոշի
+life.dairy_bakery,sour cream,,թթվասեր
+life.dairy_bakery,sourdough,,թթխմոր
+life.drinks,cardamom tea,,հիլով թեյ
+life.drinks,cold water,,սառը ջուր
+life.drinks,drinking water,,խմելու ջուր
+life.drinks,energy drink,,էներգետիկ ըմպելիք
+life.drinks,fruit juice,,մրգային հյութ
+life.drinks,ginger tea,,կոճապղպեղով թեյ
+life.drinks,herbal tea,,բուսական թեյ
+life.drinks,iced tea,,սառը թեյ
+life.drinks,instant coffee,,լուծվող սուրճ
+life.drinks,lemon water,,կիտրոնով ջուր
+life.drinks,milk tea,,կաթով թեյ
+life.drinks,rose water drink,,վարդաջրով ըմպելիք
+life.drinks,sugarcane juice,,շաքարեղեգի հյութ
+life.drinks,tea bag,,թեյի փաթեթիկ
+life.drinks,warm water,,գոլ ջուր
+life.feelings,scowl,,խոժոռություն
+life.feelings,temper,,բռնկուն բնավորություն
+life.feelings,wince,,կծկվել ցավից
+life.greetings_manners,commend,,գովաբանել
+life.greetings_manners,fine,,
+life.greetings_manners,okay,,եղավ
+life.greetings_manners,politeness,,քաղաքավարություն
+life.hobbies,baking,,թխում
+life.hobbies,bike riding,,
+life.hobbies,coin collecting,,մետաղադրամների հավաքում
+life.hobbies,horse riding,,ձիավարություն
+life.hobbies,kayaking,,կայակինգ
+life.hobbies,rock climbing,,ժայռամագլցում
+life.hobbies,solving puzzles,,գլուխկոտրուկներ լուծել
+life.hobbies,stamp collecting,,նամականիշների հավաքում
+life.hobbies,watching movies,,ֆիլմեր դիտել
+life.kids_play,coloring pencils,,գունավոր մատիտներ
+life.kids_play,paper boat,,թղթե նավակ
+life.kids_play,paper plane,,թղթե ինքնաթիռ
+life.kids_play,play clay,,պլաստիլին
+life.kids_play,rocking horse,,ճոճվող ձիուկ
+life.kids_play,sandcastle,,ավազե ամրոց
+life.kids_play,see-saw,,տախտակե ճոճանակ
+life.kids_play,spinning top,,հոլ
+life.kids_play,tag game,,բռնոցի
+life.kids_play,teddy bear,,փափուկ արջուկ
+life.kids_play,toy box,,խաղալիքների տուփ
+life.kids_play,toy train,,խաղալիք գնացք
+life.meat_fish,broiler,,բրոյլեր
+life.meat_fish,camel meat,,ուղտի միս
+life.meat_fish,chicken leg,,հավի բուդ
+life.meat_fish,chicken wing,,հավի թևիկ
+life.meat_fish,dried fish,,չորացրած ձուկ
+life.meat_fish,duck meat,,բադի միս
+life.meat_fish,fish market,,ձկան շուկա
+life.meat_fish,fried fish,,տապակած ձուկ
+life.meat_fish,grilled fish,,խորոված ձուկ
+life.meat_fish,meat shop,,մսի խանութ
+life.meat_fish,meatloaf,,մսային ռուլետ
+life.meat_fish,rabbit meat,,ճագարի միս
+life.medical,allergy medicine,,ալերգիայի դեղ
+life.medical,checkup,,բուժզննում
+life.medical,doctor appointment,,բժշկի ընդունելություն
+life.medical,drip,,կաթիլային
+life.medical,emergency room,,շտապօգնության բաժանմունք
+life.medical,face mask,,բժշկական դիմակ
+life.medical,herbal medicine,,բուսական դեղամիջոց
+life.medical,operating room,,վիրահատարան
+life.medical,sanitizer,,ախտահանիչ
+life.medical,sick leave,,հիվանդության արձակուրդ
+life.medical,side effect,,կողմնակի ազդեցություն
+life.medical,test result,,հետազոտության արդյունք
+life.personal_care,aftershave,,սափրվելուց հետո լոսյոն
+life.personal_care,body lotion,,մարմնի լոսյոն
+life.personal_care,face mask cream,,դեմքի դիմակ
+life.personal_care,hair clip,,մազակալ
+life.personal_care,hair gel,,մազի գել
+life.personal_care,lip balm,,շուրթերի բալզամ
+life.personal_care,moisturizer,,խոնավեցնող քսուք
+life.personal_care,nail polish,,եղունգների լաք
+life.personal_care,shaving cream,,սափրվելու կրեմ
+life.personal_care,shower gel,,լոգանքի գել
+life.personal_care,sunglasses,,արևային ակնոց
+life.personal_care,talcum powder,,տալկ
+life.personality,adventurous,,արկածախնդիր
+life.personality,easygoing,,հեշտ բնավորությամբ
+life.personality,forgetful,,մոռացկոտ
+life.personality,impatient,,
+life.personality,open-minded,,լայնախոհ
+life.personality,outgoing,,շփվող
+life.personality,rude,,
+life.produce,arugula,,ռուկոլա
+life.produce,brussels sprout,,բրյուսելյան կաղամբ
+life.produce,corn on the cob,,եգիպտացորենի կողր
+life.produce,curry leaves,,կարիի տերևներ
+life.produce,dragon fruit,,պիտահայա
+life.produce,fennel,,հոռոմ-սամիթ
+life.produce,fenugreek leaves,,հացհամեմի տերևներ
+life.produce,fruit basket,,մրգի զամբյուղ
+life.produce,kale,,գանգուր կաղամբ
+life.produce,legume,,լոբազգի
+life.produce,parsnip,,պաստեռնակ
+life.produce,raw mango,,կանաչ մանգո
+life.produce,rhubarb,,խավարծիլ
+life.produce,shallot,,շալոտ սոխ
+life.produce,spring onion,,կանաչ սոխ
+life.produce,star fruit,,կարամբոլա
+life.produce,sweet potato,,բատատ
+life.produce,tuber,,պալար
+life.produce,watercress,,ջրկոտեմ
+life.produce,zest,,ցիտրուսի քերած կեղև
+life.relationships,best friend,,լավագույն ընկեր
+life.relationships,breadwinner,,ընտանիքի կերակրող
+life.relationships,daughter-in-law,,հարս
+life.relationships,elder brother,,ավագ եղբայր
+life.relationships,elder sister,,ավագ քույր
+life.relationships,father-in-law,,սկեսրայր
+life.relationships,firstborn,,առաջնեկ
+life.relationships,granddaughter,,թոռնուհի
+life.relationships,grandson,,թոռ
+life.relationships,lineage,,տոհմ
+life.relationships,mother-in-law,,սկեսուր
+life.relationships,roommate,,սենյակակից
+life.relationships,sister-in-law,,
+life.relationships,son-in-law,,
+life.relationships,stepdaughter,,խորթ աղջիկ
+life.relationships,stepmother,,խորթ մայր
+life.relationships,stepson,,խորթ տղա
+life.relationships,toddler,,մանուկ
+life.relationships,younger brother,,կրտսեր եղբայր
+life.relationships,younger sister,,կրտսեր քույր
+life.restaurant,a la carte,,ըստ պատվերի
+life.restaurant,al dente,,ալ դենտե
+life.restaurant,complimentary,,անվճար
+life.restaurant,special dish,,հատուկ ուտեստ
+life.senses,cool,,զով
+life.senses,dull,,խամրած
+life.senses,light weight,,
+life.senses,slippery feel,,
+life.senses,spicy taste,,կծու համ
+life.shopping,affordable,,մատչելի
+life.shopping,cart,,
+life.shopping,cash on delivery,,վճարում առաքման պահին
+life.shopping,cashback,,քեշբեք
+life.shopping,clearance,,սպառավաճառք
+life.shopping,extravagant,,շռայլ
+life.shopping,frugal,,խնայող
+life.shopping,impulse buy,,չպլանավորված գնում
+life.shopping,in stock,,առկա է
+life.shopping,installment,,ապառիկ
+life.shopping,markdown,,գնիջեցում
+life.shopping,new arrival,,նոր տեսականի
+life.shopping,out of stock,,առկա չէ
+life.shopping,overpriced,,չափազանց թանկ
+life.shopping,price tag,,գնապիտակ
+life.shopping,rebate,,
+life.shopping,reimbursement,,
+life.shopping,retailer,,մանրածախ վաճառող
+life.shopping,second hand,,օգտագործված
+life.shopping,shopping bag,,գնումների տոպրակ
+life.shopping,total price,,ընդհանուր գին
+life.shopping,wholesale,,մեծածախ
+life.spices_grains,basmati rice,,բասմաթի բրինձ
+life.spices_grains,bay leaf,,դափնու տերև
+life.spices_grains,brown rice,,գորշ բրինձ
+life.spices_grains,brown sugar,,շագանակագույն շաքար
+life.spices_grains,caraway,,քիմիոն
+life.spices_grains,cayenne pepper,,կայենյան պղպեղ
+life.spices_grains,chia seed,,չիայի սերմեր
+life.spices_grains,chili,,կծու պղպեղ
+life.spices_grains,coriander seeds,,համեմի սերմեր
+life.spices_grains,corn flour,,եգիպտացորենի ալյուր
+life.spices_grains,dried ginger,,չորացրած կոճապղպեղ
+life.spices_grains,fenugreek,,հացհամեմ
+life.spices_grains,flaxseed,,կտավատի սերմ
+life.spices_grains,gram flour,,սիսեռի ալյուր
+life.spices_grains,horseradish,,ծովաբողկ
+life.spices_grains,kidney beans,,կարմիր լոբի
+life.spices_grains,lemongrass,,կիտրոնախոտ
+life.spices_grains,marjoram,,սուսամբար
+life.spices_grains,mustard seeds,,մանանեխի սերմեր
+life.spices_grains,oregano,,խնկածաղիկ
+life.spices_grains,poppy seeds,,կակաչի սերմեր
+life.spices_grains,red chili powder,,կարմիր պղպեղի փոշի
+life.spices_grains,rock salt,,քարաղ
+life.spices_grains,sage,,եղեսպակ
+life.spices_grains,sea salt,,ծովի աղ
+life.spices_grains,sichuan pepper,,սիչուանյան պղպեղ
+life.spices_grains,star anise,,բադիան
+life.spices_grains,tarragon,,թարխուն
+life.spices_grains,wheat flour,,ցորենի ալյուր
+life.spices_grains,white pepper,,սպիտակ պղպեղ
+life.sweets_snacks,chewing gum,,մաստակ
+life.sweets_snacks,cotton candy,,քաղցր բամբակ
+life.sweets_snacks,french fries,,կարտոֆիլ ֆրի
+life.sweets_snacks,halwa,,հալվա
+life.sweets_snacks,lollipop,,փայտիկով կոնֆետ
+life.sweets_snacks,popsicle,,փայտիկով պաղպաղակ
+life.sweets_snacks,trail mix,,ընդեղենի և չրերի խառնուրդ
+phrases.airport,could i have a blanket and a pillow,,Կարող եմ վերմակ և բարձ խնդրել
+phrases.airport,"fasten your seatbelt, please",,Խնդրում եմ կապեք ամրագոտին
+phrases.airport,here is my passport and boarding pass,,Ահա իմ անձնագիրը և նստեցման կտրոնը
+phrases.airport,how many bags are you checking,,Քանի պայուսակ եք հանձնում
+phrases.airport,i have a connecting flight,,Ես տրանզիտային թռիչք ունեմ
+phrases.airport,i have nothing to declare,,Ես հայտարարագրելու ոչինչ չունեմ
+phrases.airport,i lost my suitcase,,Ես կորցրել եմ իմ ճամպրուկը
+phrases.airport,i missed my connecting flight,,Ես ուշացել եմ տրանզիտային թռիչքից
+phrases.airport,i missed my connection,,Ես բաց թողեցի հաջորդ թռիչքս
+phrases.airport,i need to change my flight,,Պետք է փոխեմ իմ թռիչքը
+phrases.airport,i need to change my seat,,Պետք է փոխեմ իմ նստատեղը
+phrases.airport,i prefer an aisle seat,,Նախընտրում եմ միջանցքի մոտ նստատեղ
+phrases.airport,"i would like a window seat, please",,Կցանկանայի պատուհանի մոտ նստատեղ
+phrases.airport,is my flight on time,,Իմ թռիչքը ժամանակին է
+phrases.airport,is the flight on time,,Թռիչքը ժամանակին է
+phrases.airport,is this the line for security,,Սա անվտանգության ստուգման հերթն է
+phrases.airport,my bag is heavy,,Իմ պայուսակը ծանր է

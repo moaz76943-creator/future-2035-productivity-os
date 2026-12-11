@@ -1,0 +1,494 @@
+branch,en,ar,ka
+common.ideas,burden,,
+common.ideas,fame,,
+common.ideas,fault,,ნაკლი
+common.ideas,favor,,წყალობა
+common.ideas,gap,,ხარვეზი
+common.ideas,judgment,,განსჯა
+common.ideas,leisure,,თავისუფალი დრო
+common.ideas,privacy,,კონფიდენციალურობა
+common.ideas,protection,,
+common.ideas,shortcut,,მოკლე გზა
+common.ideas,skill,,
+common.objects,bin,,სანაგვე ურნა
+common.objects,meal,,კვება
+common.objects,vehicle,,სატრანსპორტო საშუალება
+common.objects,wand,,ჯადოსნური ჯოხი
+common.objects,wreath,,
+common.qualities,gritty,,ხორკლიანი
+common.qualities,pure,,
+common.verbs,allow,,ნების დართვა
+common.verbs,avoid,,თავიდან აცილება
+common.verbs,borrow,,სესხება
+common.verbs,burn,,წვა
+common.verbs,lend,,გასესხება
+common.verbs,refuse,,უარის თქმა
+home.appliances,air fryer,,აეროგრილი
+home.appliances,ceiling fan,,ჭერის ვენტილატორი
+home.appliances,coffee maker,,ყავის აპარატი
+home.appliances,electric oven,,ელექტრო ღუმელი
+home.appliances,exhaust fan,,გამწოვი ვენტილატორი
+home.appliances,extension board,,
+home.appliances,gas stove,,გაზქურა
+home.appliances,induction cooker,,ინდუქციური ქურა
+home.appliances,juicer,,წვენსაწური
+home.appliances,mixer grinder,,ელექტრო საფქვავი
+home.appliances,rice cooker,,ბრინჯის სახარში
+home.appliances,sewing machine,,საკერავი მანქანა
+home.appliances,voltage stabilizer,,ძაბვის სტაბილიზატორი
+home.appliances,water dispenser,,წყლის დისპენსერი
+home.appliances,water purifier,,წყლის გამწმენდი
+home.bathroom,bath mug,,აბაზანის ტოლჩა
+home.bathroom,bath soap,,აბაზანის საპონი
+home.bathroom,bathrobe,,აბაზანის ხალათი
+home.bathroom,bathroom shelf,,აბაზანის თარო
+home.bathroom,bathroom slippers,,აბაზანის ჩუსტები
+home.bathroom,dental floss,,
+home.bathroom,hand towel,,ხელის პირსახოცი
+home.bathroom,liquid soap,,თხევადი საპონი
+home.bathroom,loofah,,სახეხი ღრუბელი
+home.bathroom,scrub brush,,სახეხი ჯაგრისი
+home.bathroom,shower head,,შხაპის თავაკი
+home.bathroom,toilet brush,,უნიტაზის ჯაგრისი
+home.bathroom,toilet paper,,ტუალეტის ქაღალდი
+home.bathroom,toilet seat,,უნიტაზის დასაჯდომი
+home.bedding_laundry,bed linen,,საწოლის თეთრეული
+home.bedding_laundry,bleach,,მათეთრებელი
+home.bedding_laundry,clean sheets,,სუფთა ზეწრები
+home.bedding_laundry,comforter,,სქელი საბანი
+home.bedding_laundry,dirty clothes,,ჭუჭყიანი ტანსაცმელი
+home.bedding_laundry,fitted sheet,,რეზინიანი ზეწარი
+home.bedding_laundry,fold clothes,,ტანსაცმლის დაკეცვა
+home.bedding_laundry,hand wash clothes,,ტანსაცმლის ხელით რეცხვა
+home.bedding_laundry,hang clothes,,სარეცხის გაფენა
+home.bedding_laundry,iron the clothes,,ტანსაცმლის დაუთოება
+home.bedding_laundry,laundry bag,,სარეცხის ტომარა
+home.bedding_laundry,mosquito net,,კოღოს ბადე
+home.bedding_laundry,neck pillow,,კისრის ბალიში
+home.bedding_laundry,squeeze clothes,,სარეცხის გაწურვა
+home.bedding_laundry,washing powder,,
+home.bedroom,bed frame,,საწოლის ჩარჩო
+home.bedroom,bedroom door,,საძინებლის კარი
+home.bedroom,bedroom slippers,,საძინებლის ჩუსტები
+home.bedroom,bedside lamp,,საწოლის სანათი
+home.bedroom,double bed,,ორადგილიანი საწოლი
+home.bedroom,lullaby,,იავნანა
+home.bedroom,mattress cover,,ლეიბის შალითა
+home.bedroom,night dress,,ღამის კაბა
+home.bedroom,sleep mask,,ძილის ნიღაბი
+home.bedroom,sleeping bag,,საძილე ტომარა
+home.bedroom,wall mirror,,კედლის სარკე
+home.colors,mauve,,ღია იასამნისფერი
+home.colors,periwinkle,,მოლურჯო-იისფერი
+home.cooking_tools,baking mold,,საცხობი ფორმა
+home.cooking_tools,bottle opener,,ბოთლის გასახსნელი
+home.cooking_tools,griddle,,ბრტყელი ტაფა
+home.cooking_tools,knife sharpener,,დანის სალესი
+home.cooking_tools,masher,,საჭყლეტი
+home.cooking_tools,mixing bowl,,ასარევი თასი
+home.cooking_tools,non-stick pan,,არაწებვადი ტაფა
+home.cooking_tools,pizza cutter,,პიცის საჭრელი
+home.cooking_tools,serving spoon,,სერვირების კოვზი
+home.cooking_tools,steamer,,ორთქლსახარში
+home.cooking_tools,tea strainer,,ჩაის საწური
+home.decor_light,decorative plate,,დეკორატიული თეფში
+home.decor_light,fairy lights,,გირლანდა
+home.decor_light,floor lamp,,ტორშერი
+home.decor_light,flower arrangement,,ყვავილების კომპოზიცია
+home.decor_light,mirror frame,,სარკის ჩარჩო
+home.decor_light,oil lamp,,ზეთის ლამპა
+home.decor_light,paper lantern,,ქაღალდის ფარანი
+home.decor_light,photo album,,ფოტოალბომი
+home.decor_light,tea light,,ჩაის სანთელი
+home.decor_light,wall art,,კედლის ნახატი
+home.doors_windows,back door,,უკანა კარი
+home.doors_windows,bell button,,ზარის ღილაკი
+home.doors_windows,door lock,,კარის საკეტი
+home.doors_windows,door mat,,კარის საფენი
+home.doors_windows,doorstep,,
+home.doors_windows,exit door,,გასასვლელი კარი
+home.doors_windows,front door,,შესასვლელი კარი
+home.doors_windows,mosquito screen,,მწერების ბადე
+home.doors_windows,skylight,,სახურავის ფანჯარა
+home.doors_windows,sliding door,,გასაწევი კარი
+home.doors_windows,window frame,,ფანჯრის ჩარჩო
+home.doors_windows,window glass,,ფანჯრის მინა
+home.doors_windows,window grill,,ფანჯრის გისოსი
+home.electronics,charging cable,,დამტენი კაბელი
+home.electronics,earbuds,,
+home.electronics,fitness tracker,,ფიტნეს ტრეკერი
+home.electronics,game controller,,ჯოისტიკი
+home.electronics,laptop bag,,ლეპტოპის ჩანთა
+home.electronics,memory card,,მეხსიერების ბარათი
+home.electronics,phone case,,ტელეფონის ჩასადები
+home.electronics,screen protector,,ეკრანის დამცავი
+home.electronics,sim card,,სიმ-ბარათი
+home.electronics,smart speaker,,ჭკვიანი დინამიკი
+home.electronics,smart tv,,სმარტ ტელევიზორი
+home.electronics,solar panel,,მზის პანელი
+home.electronics,video game,,ვიდეოთამაში
+home.electronics,voice assistant,,ხმოვანი ასისტენტი
+home.electronics,wireless mouse,,უსადენო მაუსი
+home.furniture,bean bag,,პუფი-ტომარა
+home.furniture,computer chair,,კომპიუტერის სკამი
+home.furniture,dining chair,,სასადილო სკამი
+home.furniture,floor cushion,,იატაკის ბალიში
+home.furniture,highchair,,საბავშვო საკვები სკამი
+home.furniture,rocking chair,,სარწეველა სკამი
+home.furniture,sofa set,,რბილი ავეჯის კომპლექტი
+home.furniture,study table,,სამეცადინო მაგიდა
+home.furniture,swing chair,,საქანელა სკამი
+home.furniture,tv stand,,ტელევიზორის სადგამი
+home.furniture,wall unit,,კედლის კარადა
+home.garden_clean,backyard,,უკანა ეზო
+home.garden_clean,bird feeder,,ჩიტების საკვებური
+home.garden_clean,birdhouse,,ჩიტის სახლი
+home.garden_clean,broom,,
+home.garden_clean,cobweb,,აბლაბუდა
+home.garden_clean,floor cleaner,,
+home.garden_clean,flower bed,,ყვავილნარი
+home.garden_clean,garbage bag,,ნაგვის პარკი
+home.garden_clean,gardening gloves,,მებაღეობის ხელთათმანი
+home.garden_clean,hose,,წყლის შლანგი
+home.garden_clean,mop bucket,,საწმენდი ვედრო
+home.garden_clean,spray bottle,,სასხურებელი ბოთლი
+home.garden_clean,sprinkler,,წყლის საფრქვევი
+home.garden_clean,sweeping,,დაგვა
+home.garden_clean,window cleaner,,მინის საწმენდი
+home.house_rooms,acorn,,რკო
+home.house_rooms,dressing room,,საგარდერობო ოთახი
+home.house_rooms,first floor,,პირველი სართული
+home.house_rooms,furnace,,სადნობი ღუმელი
+home.house_rooms,ground floor,,მიწისპირა სართული
+home.house_rooms,home office,,საშინაო კაბინეტი
+home.house_rooms,landlord,,ბინის მეპატრონე
+home.house_rooms,lobby,,ფოიე
+home.house_rooms,mailbox,,საფოსტო ყუთი
+home.house_rooms,master bedroom,,მთავარი საძინებელი
+home.house_rooms,playroom,,სათამაშო ოთახი
+home.house_rooms,rooftop,,
+home.house_rooms,sitting room,,
+home.house_rooms,stairwell,,კიბის უჯრედი
+home.house_rooms,top floor,,ბოლო სართული
+home.kitchen,casserole dish,,საცხობი ჭურჭელი
+home.kitchen,citrus juicer,,ციტრუსის წვენსაწური
+home.kitchen,coffee grinder,,ყავის საფქვავი
+home.kitchen,compost bin,,კომპოსტის ურნა
+home.kitchen,dish rack,,ჭურჭლის საშრობი
+home.kitchen,dish soap,,ჭურჭლის სარეცხი სითხე
+home.kitchen,dish towel,,სამზარეულოს ტილო
+home.kitchen,dishwasher,,
+home.kitchen,double boiler,,წყლის აბაზანა
+home.kitchen,espresso machine,,ესპრესოს აპარატი
+home.kitchen,food processor,,სამზარეულოს კომბაინი
+home.kitchen,garlic press,,ნივრის საჭყლეტი
+home.kitchen,ice cube tray,,ყინულის ფორმა
+home.kitchen,kitchen counter,,სამზარეულოს ზედაპირი
+home.kitchen,kitchen scale,,სამზარეულოს სასწორი
+home.kitchen,kitchen shears,,სამზარეულოს მაკრატელი
+home.kitchen,kitchen timer,,სამზარეულოს ტაიმერი
+home.kitchen,lunch box,,სადილის კონტეინერი
+home.kitchen,mandoline,,ბოსტნეულის საჭრელი
+home.kitchen,measuring spoon,,საზომი კოვზი
+home.kitchen,muffin tin,,მაფინის ფორმა
+home.kitchen,mug,,ყურიანი ჭიქა
+home.kitchen,parchment paper,,საცხობი ქაღალდი
+home.kitchen,pastry brush,,კულინარიული ფუნჯი
+home.kitchen,pie dish,,ღვეზელის ფორმა
+home.kitchen,ramekin,,პატარა საცხობი ჯამი
+home.kitchen,range hood,,სამზარეულოს გამწოვი
+home.kitchen,roasting pan,,
+home.kitchen,salt and pepper,,მარილი და პილპილი
+home.kitchen,serving dish,,სერვირების თეფში
+home.kitchen,sink,,
+home.kitchen,slotted spoon,,ქაფქირი
+home.kitchen,soup bowl,,წვნიანის ჯამი
+home.kitchen,spice box,,სანელებლების ყუთი
+home.kitchen,spice rack,,სანელებლების თარო
+home.kitchen,springform pan,,გასახსნელი საცხობი ფორმა
+home.kitchen,stand mixer,,სტაციონარული მიქსერი
+home.kitchen,storage container,,შესანახი კონტეინერი
+home.kitchen,waffle iron,,ვაფლის აპარატი
+home.kitchen,water bottle,,წყლის ბოთლი
+home.kitchen,wooden spoon,,ხის კოვზი
+home.living,air freshener,,ჰაერის გამაგრილებელი
+home.living,coaster,,ჭიქის სადგამი
+home.living,family photo,,საოჯახო ფოტო
+home.living,floor mat,,იატაკის საფენი
+home.living,indoor plant,,ოთახის მცენარე
+home.living,magazine rack,,ჟურნალების სადგამი
+home.living,newspaper rack,,გაზეთების სადგამი
+home.living,ottoman,,ოტომანი
+home.living,power outlet,,
+home.living,recliner,,დასასვენებელი სავარძელი
+home.living,sitting area,,დასაჯდომი ზონა
+home.living,slipcover,,ავეჯის შალითა
+home.living,sofa cover,,დივნის გადასაფარებელი
+home.living,throw blanket,,პლედი
+home.living,throw pillow,,
+home.living,upholstery,,ავეჯის გადაკვრა
+home.living,wall paint,,კედლის საღებავი
+home.tools_repair,adhesive tape,,წებოვანი ლენტი
+home.tools_repair,blade,,დანის პირი
+home.tools_repair,electrical tape,,საიზოლაციო ლენტი
+home.tools_repair,hacksaw,,ლითონის ხერხი
+home.tools_repair,hand drill,,ხელის ბურღი
+home.tools_repair,loom,,საქსოვი დაზგა
+home.tools_repair,mallet,,ხის ჩაქუჩი
+home.tools_repair,metal file,,ქლიბი
+home.tools_repair,paint can,,საღებავის ქილა
+home.tools_repair,pipe wrench,,მილის გასაღები
+home.tools_repair,putty knife,,შპატელი
+home.tools_repair,reel,,
+home.tools_repair,repair shop,,
+home.tools_repair,safety goggles,,
+home.tools_repair,spoke,,ბორბლის მანა
+home.tools_repair,wall plug,,დუბელი
+life.appearance,bangs,,წინამო
+life.appearance,black eyes,,შავი თვალები
+life.appearance,blond hair,,ქერა თმა
+life.appearance,dark skin,,მუქი კანი
+life.appearance,dimples,,ლოყის ფოსოები
+life.appearance,fair skin,,ღია კანი
+life.appearance,gray hair,,ჭაღარა თმა
+life.appearance,middle-aged,,საშუალო ასაკის
+life.appearance,slim,,ტანადი
+life.appearance,straight hair,,სწორი თმა
+life.body_health,bladder,,შარდის ბუშტი
+life.body_health,body temperature,,სხეულის ტემპერატურა
+life.body_health,dimple,,ლოყის ფოსო
+life.body_health,eardrum,,დაფის აპკი
+life.body_health,earlobe,,ყურის ბიბილო
+life.body_health,healthy diet,,ჯანსაღი კვება
+life.body_health,heart attack,,გულის შეტევა
+life.body_health,immune system,,იმუნური სისტემა
+life.body_health,kneecap,,კვირისტავი
+life.body_health,knuckle,,თითის სახსარი
+life.body_health,malnutrition,,არასრულფასოვანი კვება
+life.body_health,mental health,,ფსიქიკური ჯანმრთელობა
+life.body_health,metabolism,,ნივთიერებათა ცვლა
+life.body_health,spinal cord,,ზურგის ტვინი
+life.body_health,sugar level,,შაქრის დონე
+life.body_health,thyroid,,ფარისებრი ჯირკვალი
+life.body_health,wink,,თვალის ჩაკვრა
+life.clothing,abaya,,აბაია
+life.clothing,dungarees,,
+life.clothing,kurta,,კურტა
+life.clothing,nightgown,,ღამის პერანგი
+life.clothing,peacoat,,მოკლე პალტო
+life.clothing,pinafore,,
+life.clothing,saree,,სარი
+life.clothing,school uniform,,სასკოლო ფორმა
+life.clothing,shoelace,,ფეხსაცმლის თასმა
+life.clothing,smock,,სამუშაო ხალათი
+life.clothing,thermal top,,თერმო მაისური
+life.clothing,track pants,,
+life.clothing,utility jacket,,პრაქტიკული ქურთუკი
+life.cooking_methods,blend,,
+life.cooking_methods,brew,,ჩაის დაყენება
+life.cooking_methods,deep fry,,ბევრ ზეთში შეწვა
+life.cooking_methods,defrost,,გალღობა
+life.cooking_methods,fill,,
+life.cooking_methods,grate,,გახეხვა
+life.cooking_methods,pressure cook,,წნევის ქვაბში მოხარშვა
+life.cooking_methods,roll dough,,ცომის გაბრტყელება
+life.cooking_methods,saute,,მობრაწვა
+life.cooking_methods,simmer,,ნელ ცეცხლზე ხარშვა
+life.cooking_methods,spread,,წასმა
+life.daily_routine,burnout,,პროფესიული გადაწვა
+life.daily_routine,dawdle,,ზოზინი
+life.daily_routine,multitask,,მრავალი საქმის ერთად კეთება
+life.daily_routine,procrastinate,,საქმის გადადება
+life.daily_routine,reset,,განულება
+life.daily_routine,sanitize,,დეზინფექცია
+life.daily_routine,unplug,,ტექნიკისგან დასვენება
+life.dairy_bakery,bread basket,,პურის კალათა
+life.dairy_bakery,bread roll,,ფუნთუშა
+life.dairy_bakery,brown bread,,რუხი პური
+life.dairy_bakery,cheese slice,,ყველის ნაჭერი
+life.dairy_bakery,condensed milk,,შესქელებული რძე
+life.dairy_bakery,cottage cheese,,ხაჭო
+life.dairy_bakery,fresh cream,,ახალი ნაღები
+life.dairy_bakery,lassi,,ლასი
+life.dairy_bakery,pita bread,,პიტა პური
+life.dairy_bakery,powdered milk,,რძის ფხვნილი
+life.dairy_bakery,sour cream,,არაჟანი
+life.dairy_bakery,sourdough,,პურის დედა
+life.drinks,cardamom tea,,ილის ჩაი
+life.drinks,cold water,,ცივი წყალი
+life.drinks,drinking water,,სასმელი წყალი
+life.drinks,energy drink,,ენერგეტიკული სასმელი
+life.drinks,fruit juice,,ხილის წვენი
+life.drinks,ginger tea,,ჯანჯაფილის ჩაი
+life.drinks,herbal tea,,მცენარეული ჩაი
+life.drinks,iced tea,,ცივი ჩაი
+life.drinks,instant coffee,,ხსნადი ყავა
+life.drinks,lemon water,,ლიმონიანი წყალი
+life.drinks,milk tea,,რძიანი ჩაი
+life.drinks,rose water drink,,ვარდის წყლის სასმელი
+life.drinks,sugarcane juice,,შაქრის ლერწმის წვენი
+life.drinks,tea bag,,ჩაის პაკეტი
+life.drinks,warm water,,თბილი წყალი
+life.feelings,dislike,,ანტიპათია
+life.feelings,scowl,,მოღუშვა
+life.feelings,wince,,ტკივილისგან შეკრთომა
+life.food_drink,cornflakes,,სიმინდის ფანტელები
+life.food_drink,marinate,,დამარინადება
+life.food_drink,oatmeal,,შვრიის ფაფა
+life.food_drink,pepper,,პილპილი
+life.food_drink,preserve,,დაკონსერვება
+life.greetings_manners,acknowledge,,
+life.greetings_manners,commend,,შექება
+life.greetings_manners,discreet,,თავშეკავებული
+life.greetings_manners,excuse,,საბაბი
+life.greetings_manners,fine,,
+life.greetings_manners,okay,,კარგი
+life.hobbies,baking,,ცხობა
+life.hobbies,bike riding,,
+life.hobbies,coin collecting,,მონეტების შეგროვება
+life.hobbies,horse riding,,ცხენოსნობა
+life.hobbies,kayaking,,კაიაკინგი
+life.hobbies,rock climbing,,კლდეზე ცოცვა
+life.hobbies,solving puzzles,,თავსატეხების ამოხსნა
+life.hobbies,stamp collecting,,მარკების შეგროვება
+life.hobbies,watching movies,,ფილმების ყურება
+life.kids_play,coloring pencils,,ფერადი ფანქრები
+life.kids_play,fishbowl,,მრგვალი აკვარიუმი
+life.kids_play,hopscotch,,კლასობანა
+life.kids_play,paper boat,,ქაღალდის ნავი
+life.kids_play,paper plane,,ქაღალდის თვითმფრინავი
+life.kids_play,play clay,,პლასტილინი
+life.kids_play,rocking horse,,სარწეველა ცხენი
+life.kids_play,sandcastle,,ქვიშის ციხესიმაგრე
+life.kids_play,see-saw,,აწონ-დაწონა
+life.kids_play,snowman,,თოვლის კაცი
+life.kids_play,spinning top,,ბზრიალა
+life.kids_play,tag game,,დაჭერობანა
+life.kids_play,teddy bear,,პლუშის დათვი
+life.kids_play,toy box,,სათამაშოების ყუთი
+life.kids_play,toy train,,სათამაშო მატარებელი
+life.meat_fish,broiler,,ბროილერის ქათამი
+life.meat_fish,camel meat,,აქლემის ხორცი
+life.meat_fish,chicken leg,,ქათმის ბარკალი
+life.meat_fish,chicken wing,,ქათმის ფრთა
+life.meat_fish,dried fish,,გამომშრალი თევზი
+life.meat_fish,duck meat,,იხვის ხორცი
+life.meat_fish,fish market,,თევზის ბაზარი
+life.meat_fish,fried fish,,შემწვარი თევზი
+life.meat_fish,grilled fish,,გრილზე შემწვარი თევზი
+life.meat_fish,meat shop,,ხორცის მაღაზია
+life.meat_fish,meatloaf,,ხორცის რულეტი
+life.meat_fish,rabbit meat,,კურდღლის ხორცი
+life.medical,allergy medicine,,ალერგიის წამალი
+life.medical,checkup,,სამედიცინო შემოწმება
+life.medical,doctor appointment,,ექიმთან ვიზიტი
+life.medical,drip,,გადასხმა
+life.medical,emergency room,,გადაუდებელი დახმარების განყოფილება
+life.medical,face mask,,პირბადე
+life.medical,herbal medicine,,მცენარეული წამალი
+life.medical,operating room,,საოპერაციო ოთახი
+life.medical,sanitizer,,ანტისეპტიკი
+life.medical,sick leave,,ავადმყოფობის შვებულება
+life.medical,side effect,,გვერდითი მოვლენა
+life.medical,test result,,ანალიზის პასუხი
+life.personal_care,aftershave,,გაპარსვის შემდგომი ლოსიონი
+life.personal_care,body lotion,,ტანის ლოსიონი
+life.personal_care,face mask cream,,სახის ნიღაბი
+life.personal_care,hair clip,,თმის სამაგრი
+life.personal_care,hair gel,,თმის გელი
+life.personal_care,lip balm,,ტუჩის ბალზამი
+life.personal_care,moisturizer,,დამატენიანებელი კრემი
+life.personal_care,nail polish,,ფრჩხილის ლაქი
+life.personal_care,shaving cream,,საპარსი კრემი
+life.personal_care,shower gel,,შხაპის გელი
+life.personal_care,sunglasses,,მზის სათვალე
+life.personal_care,talcum powder,,ტალკი
+life.personality,adventurous,,თავგადასავლების მოყვარული
+life.personality,easygoing,,მსუბუქი ხასიათის
+life.personality,forgetful,,გულმავიწყი
+life.personality,impatient,,
+life.personality,open-minded,,ფართო აზროვნების
+life.personality,outgoing,,კომუნიკაბელური
+life.personality,rude,,
+life.personality,talkative,,ყბედი
+life.produce,arugula,,რუკოლა
+life.produce,bitter gourd,,მწარე გოგრა
+life.produce,bottle gourd,,აყირო
+life.produce,brussels sprout,,ბრიუსელის კომბოსტო
+life.produce,corn on the cob,,ტაროიანი სიმინდი
+life.produce,cranberry,,შტოში
+life.produce,curry leaves,,კარის ფოთლები
+life.produce,dragon fruit,,დრაკონის ხილი
+life.produce,fennel,,ცერეცო
+life.produce,fenugreek leaves,,ულუმბოს ფოთლები
+life.produce,fruit basket,,ხილის კალათა
+life.produce,kale,,ხუჭუჭა კომბოსტო
+life.produce,legume,,პარკოსნები
+life.produce,parsnip,,ძირთეთრა
+life.produce,raw mango,,მწვანე მანგო
+life.produce,shallot,,შალოტი
+life.produce,spring onion,,მწვანე ხახვი
+life.produce,star fruit,,კარამბოლა
+life.produce,sweet potato,,ბატატი
+life.produce,tuber,,გორგლი
+life.produce,watercress,,წყლის წიწმატი
+life.produce,yam,,იამსი
+life.produce,zest,,ცედრა
+life.relationships,best friend,,საუკეთესო მეგობარი
+life.relationships,breadwinner,,ოჯახის მარჩენალი
+life.relationships,daughter-in-law,,რძალი
+life.relationships,elder brother,,უფროსი ძმა
+life.relationships,elder sister,,უფროსი და
+life.relationships,father-in-law,,მამამთილი
+life.relationships,firstborn,,პირმშო
+life.relationships,granddaughter,,შვილიშვილი გოგო
+life.relationships,grandson,,შვილიშვილი ბიჭი
+life.relationships,lineage,,საგვარეულო
+life.relationships,mother-in-law,,დედამთილი
+life.relationships,roommate,,ოთახის მეზობელი
+life.relationships,sister-in-law,,მული
+life.relationships,son-in-law,,
+life.relationships,stepdaughter,,გერი გოგო
+life.relationships,stepfather,,მამინაცვალი
+life.relationships,stepmother,,დედინაცვალი
+life.relationships,stepson,,გერი ბიჭი
+life.relationships,toddler,,პატარა ბავშვი
+life.relationships,younger brother,,უმცროსი ძმა
+life.relationships,younger sister,,უმცროსი და
+life.restaurant,a la carte,,მენიუდან შეკვეთით
+life.restaurant,al dente,,ალ დენტე
+life.restaurant,complimentary,,უფასო
+life.restaurant,palate,,გემოს შეგრძნება
+life.restaurant,special dish,,საფირმო კერძი
+life.senses,blunt,,ბლაგვი
+life.senses,cool,,
+life.senses,dull,,მქრქალი
+life.senses,light weight,,
+life.senses,slippery feel,,
+life.senses,spicy taste,,ცხარე გემო
+life.senses,whisper sound,,
+life.shopping,affordable,,
+life.shopping,cart,,საყიდლების ურიკა
+life.shopping,cash on delivery,,ადგილზე გადახდა
+life.shopping,cashback,,ქეშბექი
+life.shopping,clearance,,სალიკვიდაციო გაყიდვა
+life.shopping,extravagant,,მფლანგველი
+life.shopping,frugal,,მომჭირნე
+life.shopping,impulse buy,,იმპულსური შენაძენი
+life.shopping,in stock,,მარაგშია
+life.shopping,installment,,განვადება
+life.shopping,markdown,,ფასის დაკლება
+life.shopping,new arrival,,ახალი შემოსული
+life.shopping,out of stock,,მარაგი ამოიწურა
+life.shopping,overpriced,,გადაჭარბებულად ძვირი
+life.shopping,price tag,,ფასის იარლიყი
+life.shopping,rebate,,
+life.shopping,reimbursement,,ანაზღაურება
+life.shopping,retailer,,საცალო მოვაჭრე
+life.shopping,second hand,,მეორადი
+life.shopping,shopping bag,,საყიდლების ჩანთა
+life.shopping,total price,,საერთო ფასი
+life.shopping,wholesale,,საბითუმო
+life.spices_grains,asafoetida,,ასაფეტიდა
+life.spices_grains,basmati rice,,ბასმათის ბრინჯი
+life.spices_grains,bay leaf,,დაფნის ფოთოლი
