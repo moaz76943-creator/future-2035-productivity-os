@@ -1,0 +1,302 @@
+branch,en,ar,tr
+world.environment,font,خط,
+world.environment,fossil,حفرية,fosil
+world.environment,gene,جين,gen
+world.environment,hostel,نزل,pansiyon
+world.environment,hurricane,إعصار,kasırga
+world.environment,iceberg,جبل جليدي,buzdağı
+world.environment,icon,أيقونة,simge
+world.environment,infant,رضيع,bebek
+world.environment,kiosk,كشك,büfe
+world.environment,laser,ليزر,lazer
+world.environment,neutron,نيوترون,nötron
+world.environment,particle,جسيم,parçacık
+world.environment,pavilion,جناح,köşk
+world.environment,pixel,بكسل,piksel
+world.environment,plasma,بلازما,plazma
+world.environment,plaza,ساحة,meydan
+world.environment,pollen,حبوب اللقاح,polen
+world.environment,pupil,تلميذ,gözbebeği
+world.environment,quarry,محجر,taşocağı
+world.environment,radiation,إشعاع,ışınım
+world.environment,sewer,مجرى,kanalizasyon
+world.environment,shed,سقيفة,baraka
+world.environment,sleet,مطر متجمد,
+world.environment,snowflake,ندفة ثلج,
+world.environment,species,نوع,tür
+world.environment,spectrum,طيف,tayf
+world.environment,tornado,إعصار قمعي,hortum
+world.environment,touchscreen,شاشة لمس,dokunmatik
+world.environment,tsunami,تسونامي,tsunami
+world.environment,wavelength,طول موجي,
+world.environment,whirlwind,دوامة هوائية,
+world.environment,windmill,طاحونة هواء,yeldeğirmeni
+world.farm,pesticide,مبيد حشري,ilaç
+world.farm,plough,محراث,
+world.farm,rural,ريفي,kırsal
+world.farm,sickle,منجل,orak
+world.farm,sugarcane,قصب السكر,şekerkamışı
+world.farm_animals,bull,ثور,boğa
+world.farm_animals,colt,مهر,tay
+world.farm_animals,duckling,فرخ بط,
+world.farm_animals,ewe,نعجة,koyun
+world.farm_animals,foal,مهر صغير,
+world.farm_animals,hen,دجاجة,tavuk
+world.farm_animals,hound,كلب صيد,tazı
+world.farm_animals,kid,جدي,oğlak
+world.farm_animals,mare,فرس,kısrak
+world.farm_animals,stallion,حصان فحل,aygır
+world.farm_pets,cowshed,حظيرة بقر,ahır
+world.farm_pets,mule,بغل,katır
+world.farm_pets,ox,ثور,öküz
+world.farm_pets,pony,مهر,midilli
+world.farm_pets,stable,إسطبل,
+world.farm_pets,veterinarian,طبيب بيطري,veteriner
+world.geography,algae,طحلب,yosun
+world.geography,archipelago,أرخبيل,takımada
+world.geography,bog,مستنقع,turbalık
+world.geography,brook,جدول,dere
+world.geography,canal,قناة,kanal
+world.geography,canyon,وادٍ عميق,kanyon
+world.geography,cavern,كهف كبير,
+world.geography,cliff,جرف,uçurum
+world.geography,coastline,ساحل,
+world.geography,cove,خليج صغير,koy
+world.geography,creek,جدول ماء,çay
+world.geography,crest,قمة,
+world.geography,delta,دلتا,delta
+world.geography,equator,خط الاستواء,ekvator
+world.geography,fjord,فيورد,fiyord
+world.geography,geyser,ينبوع حار,gayzer
+world.geography,glacier,نهر جليدي,buzul
+world.geography,gorge,مضيق جبلي,geçit
+world.geography,gulf,خليج,körfez
+world.geography,hemisphere,نصف الكرة,yarımküre
+world.geography,hillside,سفح,yamaç
+world.geography,isthmus,برزخ,berzah
+world.geography,jungle,غابة استوائية,
+world.geography,lava,حمم,lav
+world.geography,marsh,مستنقع,bataklık
+world.geography,oasis,واحة,vaha
+world.geography,peak,ذروة,zirve
+world.geography,peninsula,شبه جزيرة,yarımada
+world.geography,prairie,سهل عشبي,bozkır
+world.geography,puddle,بركة صغيرة,su
+world.geography,rapids,منحدرات مائية,çağlayan
+world.geography,ridge,سلسلة جبلية,sırt
+world.geography,savanna,سافانا,savan
+world.geography,stalactite,صاعدة كهفية,sarkıt
+world.geography,strait,مضيق,boğaz
+world.geography,summit,قمة,doruk
+world.geography,swamp,مستنقع,
+world.geography,tundra,توندرا,tundra
+world.geography,wetland,أرض رطبة,sulak
+world.geography,wildfire,حريق غابات,yangın
+world.jobs_sports,captain,قائد الفريق,kaptan
+world.jobs_sports,cleaner,عامل نظافة,temizlikçi
+world.jobs_sports,goalkeeper,حارس مرمى,kaleci
+world.jobs_sports,interpreter,مترجم فوري,tercüman
+world.jobs_sports,photographer,مصور,fotoğrafçı
+world.materials,brass,نحاس أصفر,pirinç
+world.materials,coal,فحم,kömür
+world.materials,diamond,ألماس,elmas
+world.materials,gemstone,حجر كريم,mücevher
+world.materials,granite,جرانيت,granit
+world.materials,gravel,حصى,çakıl
+world.materials,jute,جوت,jüt
+world.materials,lead,رصاص,kurşun
+world.materials,linen,كتان,keten
+world.materials,nylon,نايلون,naylon
+world.materials,petrol,بنزين,benzin
+world.materials,polyester,بوليستر,polyester
+world.materials,zinc,زنك,çinko
+world.materials_shop,bracelet,سوار,bilezik
+world.materials_shop,earrings,أقراط,küpe
+world.materials_shop,jeweler,صائغ,kuyumcu
+world.materials_shop,necklace,عقد,kolye
+world.materials_shop,packing,تغليف,ambalaj
+world.materials_shop,wholesaler,تاجر جملة,toptancı
+world.nature_weather,aurora,شفق قطبي,aurora
+world.plants_trees,banyan,بانيان,banyan
+world.plants_trees,bark,لحاء,kabuk
+world.plants_trees,bud,برعم,tomurcuk
+world.plants_trees,clover,برسيم,yonca
+world.plants_trees,daisy,أقحوان,papatya
+world.plants_trees,dandelion,هندباء,karahindiba
+world.plants_trees,fern,سرخس,eğrelti
+world.plants_trees,fir,شجرة التنوب,ladin
+world.plants_trees,flax,كتان,keten
+world.plants_trees,grove,بستان,koru
+world.plants_trees,hemp,قنب,kenevir
+world.plants_trees,herb,عشب طبي,ot
+world.plants_trees,ivy,لبلاب,sarmaşık
+world.plants_trees,jasmine,ياسمين,yasemin
+world.plants_trees,lily,زنبق,zambak
+world.plants_trees,lotus,لوتس,nilüfer
+world.plants_trees,maple,قيقب,akçaağaç
+world.plants_trees,marigold,قطيفة,kadife
+world.plants_trees,nettle,قريص,ısırgan
+world.plants_trees,orchid,أوركيد,orkide
+world.plants_trees,poppy,خشخاش,gelincik
+world.plants_trees,reed,قصب,kamış
+world.plants_trees,sap,نسغ,özsu
+world.plants_trees,sapling,شتلة شجرة,fidan
+world.plants_trees,shrub,شجيرة,
+world.plants_trees,sprout,برعم,filiz
+world.plants_trees,stalk,ساق النبات,sap
+world.plants_trees,stem,جذع,
+world.plants_trees,sunflower,دوار الشمس,ayçiçeği
+world.plants_trees,thistle,شوك,devedikeni
+world.plants_trees,tulip,توليب,lale
+world.plants_trees,twig,غصن صغير,
+world.plants_trees,vine,كرمة,asma
+world.plants_trees,willow,صفصاف,söğüt
+world.plants_trees,yarrow,ألف ورقة,civanperçemi
+world.professions,actor,ممثل,aktör
+world.professions,astronomer,عالم فلك,astronom
+world.professions,attorney,محامي,
+world.professions,biologist,عالم أحياء,biyolog
+world.professions,blacksmith,حداد,demirci
+world.professions,bricklayer,بنّاء,duvarcı
+world.professions,chemist,كيميائي,kimyager
+world.professions,clerk,موظف,memur
+world.professions,cobbler,إسكافي,ayakkabıcı
+world.professions,cyclist,دراج,bisikletçi
+world.professions,designer,مصمم,tasarımcı
+world.professions,diver,غواص,dalgıç
+world.professions,fisherman,صياد,balıkçı
+world.professions,geologist,عالم جيولوجيا,jeolog
+world.professions,hairdresser,مصفف شعر,kuaför
+world.professions,hunter,صياد,avcı
+world.professions,inspector,مفتش,müfettiş
+world.professions,janitor,حارس نظافة,kapıcı
+world.professions,librarian,أمين مكتبة,kütüphaneci
+world.professions,lifeguard,منقذ سباحة,cankurtaran
+world.professions,mason,بناء,taşçı
+world.professions,merchant,تاجر,tüccar
+world.professions,midwife,قابلة,ebe
+world.professions,miner,عامل منجم,madenci
+world.professions,optician,اختصاصي بصريات,gözlükçü
+world.professions,painter,دهان,ressam
+world.professions,poet,شاعر,şair
+world.professions,porter,حمال,hamal
+world.professions,potter,خزّاف,çömlekçi
+world.professions,professor,أستاذ جامعي,profesör
+world.professions,psychologist,عالم نفس,psikolog
+world.professions,scholar,عالم,bilgin
+world.professions,sculptor,نحات,heykeltıraş
+world.professions,secretary,سكرتير,sekreter
+world.professions,shepherd,راعي,çoban
+world.professions,surgeon,جراح,cerrah
+world.professions,weaver,نسّاج,dokumacı
+world.professions,welder,لحّام,kaynakçı
+world.professions,zookeeper,حارس حديقة حيوان,bakıcı
+world.safety,evacuation,إخلاء,tahliye
+world.safety,rescue,إنقاذ,kurtarma
+world.sea_life,anchovy,أنشوجة,hamsi
+world.sea_life,aquarium,حوض أسماك,akvaryum
+world.sea_life,carp,شبوط,sazan
+world.sea_life,catfish,قرموط,yayın
+world.sea_life,cod,سمك القد,morina
+world.sea_life,halibut,هلبوت,pisi
+world.sea_life,herring,رنجة,ringa
+world.sea_life,mackerel,ماكريل,uskumru
+world.sea_life,mussel,بلح البحر,
+world.sea_life,perch,سمك الفرخ,levrek
+world.sea_life,pike,سمك الرمح,turnabalığı
+world.sea_life,seashell,صدفة,deniz
+world.sea_life,trout,سمك السلمون المرقط,alabalık
+world.shapes_sizes,bulky,ضخم,hantal
+world.shapes_sizes,medium,متوسط,orta
+world.shapes_sizes,petite,صغير الحجم,minyon
+world.shapes_sizes,spiral,حلزوني,sarmal
+world.shapes_sizes,zigzag,متعرج,zikzak
+world.space,asteroid,كويكب,asteroit
+world.space,constellation,كوكبة,takımyıldız
+world.space,mercury,عطارد,merkür
+world.space,meteor,شهاب,meteor
+world.space,neptune,نبتون,neptün
+world.space,uranus,أورانوس,uranüs
+world.space,venus,الزهرة,venüs
+world.sports_fitness,baseball,بيسبول,beyzbol
+world.sports_fitness,bowling,بولينغ,bovling
+world.sports_fitness,boxing,ملاكمة,boks
+world.sports_fitness,dumbbell,دمبل,dambıl
+world.sports_fitness,flipper,زعنفة غوص,palet
+world.sports_fitness,gymnastics,جمباز,jimnastik
+world.sports_fitness,hockey,هوكي,hokey
+world.sports_fitness,judo,جودو,judo
+world.sports_fitness,lap,لفة,tur
+world.sports_fitness,marathon,ماراثون,maraton
+world.sports_fitness,skates,زلاجات,patenler
+world.sports_fitness,weightlifting,رفع الأثقال,halter
+world.transport_travel,railway,سكة حديد,demiryolu
+world.vehicles,baggage,أمتعة,
+world.vehicles,boarding,صعود الطائرة,biniş
+world.vehicles,caravan,قافلة,karavan
+world.vehicles,carriage,عربة,vagon
+world.vehicles,checkpoint,نقطة تفتيش,
+world.vehicles,dashboard,لوحة القيادة,gösterge
+world.vehicles,deck,سطح السفينة,güverte
+world.vehicles,gondola,جندول,gondol
+world.vehicles,mast,صاري,direk
+world.vehicles,minibus,ميكروباص,
+world.vehicles,oar,مجداف,kürek
+world.vehicles,pedal,دواسة,pedal
+world.vehicles,rail,سكة,ray
+world.vehicles,rudder,دفة,dümen
+world.vehicles,sailboat,قارب شراعي,yelkenli
+world.vehicles,sled,مزلقة,kızak
+world.vehicles,sledge,مزلقة,
+world.vehicles,submarine,غواصة,denizaltı
+world.vehicles,voyage,رحلة بحرية,yolculuk
+world.vehicles,wagon,عربة,
+world.vehicles,yacht,يخت,yat
+world.water_sea,dock,رصيف,rıhtım
+world.water_sea,pier,رصيف بحري,iskele
+world.water_sea,shipwreck,حطام سفينة,enkaz
+world.water_sea,whirlpool,دوامة ماء,girdap
+world.wild_animals,alpaca,ألبكة,alpaka
+world.wild_animals,anteater,آكل النمل,karıncayiyen
+world.wild_animals,antler,قرن الغزال,boynuz
+world.wild_animals,armadillo,مدرع,armadillo
+world.wild_animals,baboon,بابون,babun
+world.wild_animals,badger,غرير,porsuk
+world.wild_animals,beaver,قندس,kunduz
+world.wild_animals,cheetah,فهد,çita
+world.wild_animals,cobra,كوبرا,kobra
+world.wild_animals,dinosaur,ديناصور,dinozor
+world.wild_animals,ferret,نمس,gelincik
+world.wild_animals,gecko,وزغة,gekko
+world.wild_animals,hare,أرنب بري,
+world.wild_animals,hippo,فرس النهر,
+world.wild_animals,iguana,إغوانا,iguana
+world.wild_animals,lemur,ليمور,lemur
+world.wild_animals,llama,لاما,lama
+world.wild_animals,lynx,وشق,vaşak
+world.wild_animals,meerkat,ميركات,mirket
+world.wild_animals,mole,خلد,köstebek
+world.wild_animals,newt,سمندل,semender
+world.wild_animals,otter,قضاعة,su
+world.wild_animals,panther,فهد أسود,panter
+world.wild_animals,platypus,منقار البط,ornitorenk
+world.wild_animals,python,أصلة,piton
+world.wild_animals,raccoon,راكون,rakun
+world.wild_animals,rattlesnake,أفعى جرسية,
+world.wild_animals,rhino,وحيد القرن,
+world.wild_animals,skunk,ظربان,kokarca
+world.wild_animals,sloth,كسلان,
+world.wild_animals,tapir,تابير,tapir
+world.wild_animals,toad,علجوم,
+world.wild_animals,weasel,ابن عرس,sansar
+world.wild_animals,yak,ياك,yak
+world.workplace_tools,conveyor,سير ناقل,konveyör
+world.workplace_tools,employer,صاحب عمل,işveren
+world.workplace_tools,generator,مولد كهرباء,jeneratör
+world.workplace_tools,internship,تدريب عملي,staj
+world.workplace_tools,ledger,دفتر حسابات,defter
+world.workplace_tools,scaffold,سقالة,iskele
+world.workplace_tools,shift,مناوبة,vardiya
+world.workplace_tools,supervisor,مشرف,amir
+world.workplace_tools,teamwork,عمل جماعي,
+world.workplace_tools,welding,لحام,kaynak
