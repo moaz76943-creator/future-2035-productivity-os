@@ -1,0 +1,108 @@
+branch,en,ar,lt,lv,et,sl,gl,af,sq,mk,is,eu,be,az,sw,fil
+life.produce,arugula,,,,,,,roket,rukola,рукола,,,руккола,,,arugula
+life.produce,beet,,,,,pesa,,,,,,,,,bitiruti,remolatsa
+life.produce,berry,,uoga,oga,mari,,baga,bessie,,,,baia,ягада,giləmeyvə,beri,berry
+life.produce,brussels sprout,,briuselio kopūstas,Briseles kāposti,,brstični ohrovt,col de Bruxelas,brusselspruite,lakër Brukseli,,,,брусельская капуста,,,
+life.produce,cassava,,,,maniokk,,,kassawe,manjok,маниока,,,,,,
+life.produce,citrus,,citrusiniai,citrusaugļi,,,,,,,,,цытрусавыя,,machungwa,sitrus
+life.produce,fennel,,pankolis,fenhelis,,,fiúncho,,,,,,фенхель,,,
+life.produce,jackfruit,,,,jakkfrukt,,jaca,jakvrug,xhekfrut,,,,,,,
+life.produce,kale,,garbanotasis kopūstas,lapu kāposti,,ohrovt,col rizada,,lakër jeshile,кељ,,,кейл,,,
+life.produce,legume,,ankštinis augalas,pākšaugs,kaunvili,,legume,peulgewas,bishtajore,мешунка,,,бабовыя,,kunde,
+life.produce,lychee,,,,,,,,liçi,личи,,,,,,
+life.produce,mulberry,,šilkmedis,zīdkoks,,,amoreira,moerbei,more,,,,,,,
+life.produce,persimmon,,persimonas,hurma,,,,persimmon,hurme,,,,хурма,,persimmon,
+life.produce,plantain,,bananas kepimui,,kokabanaan,kuhalni banana,plátano macho,kookbanaan,banane për gatim,банана за готвење,,,кулінарны банан,,,saging na saba
+life.produce,pod,,ankštis,pāksts,kaun,strok,vaina,peul,bishtaje,,,,стручок,,,
+life.produce,rind,,žievelė,,,lupina,,,,,,,шалупінне,,,
+life.produce,shallot,,,,,,,sjalot,qepë e vogël,,,,шалот,,,shallot
+life.produce,spring onion,,svogūnų laiškai,loki,,,,lenteui,qepë e njomë,млад кромид,,,зялёная цыбуля,,kitunguu kijani,sibuyas na mura
+life.produce,star fruit,,,,karambool,,carambola,karambool,karambola,,,,карамбола,,,
+life.produce,tamarind,,,,tamarind,,tamarindo,tamarinde,tamarind,тамаринд,,,,tamarind,,
+life.produce,turnip,,,rācenis,,,,,,,,,,,,
+life.produce,cranberry,,,,,brusnica,,bosbessie,,брусница,,,,,kranberi,cranberry
+life.produce,sweet potato,,,,,,pataca doce,patat,,,,,,,,kamote
+life.produce,kernel,,,,,,gran,pit,bërthamë,јадро,,,зерне,dən,punje,
+life.produce,leek,,,,,,,,,,,,пор,,,leek
+life.produce,artichoke,,,,,,,,,,,,,,atishoki,
+life.produce,asparagus,,,,,,,,,,,,,,,
+life.produce,ripe,,,,,,,,,,,,,,-livu,
+life.produce,blackberry,,,,,,,,,,,,,,,blackberry
+life.produce,rhubarb,,,,,,,,,,,,,,,rhubarb
+life.produce,blueberry,,,,,,,,,,,,,,blueberi,
+life.produce,grapefruit,,,,,,,,,,,,,,,
+life.produce,raspberry,,,,,,,,,,,,,,raspberi,
+world.sea_life,aquarium,,,akvārijs,akvaarium,,acuario,akwarium,akuarium,аквариум,,,акварыум,,hifadhi ya samaki,
+world.sea_life,coral reef,,koralų rifas,koraļļu rifs,korallrahu,koralni greben,arrecife de coral,koraalrif,shkëmb koralor,корален гребен,kóralrif,koral-arrezifea,каралавы рыф,mərcan rifi,miamba ya matumbawe,bahura
+world.sea_life,eel,,ungurys,zutis,angerjas,jegulja,anguía,paling,ngjalë,јагула,,,вугор,ilanbalığı,,
+world.sea_life,fishing boat,,žvejybos laivas,zvejas laiva,kalapaat,ribiška ladja,barco pesqueiro,vissersboot,varkë peshkimi,рибарски брод,fiskibátur,arrantza-ontzia,рыбацкая лодка,balıqçı gəmisi,mashua ya uvuvi,bangkang pangisda
+world.sea_life,reef,,rifas,rifs,riff,greben,arrecife,rif,shkëmb nënujor,гребен,,arrezife,рыф,,,
+world.sea_life,sea turtle,,,,,,,,,,,,,,kobe wa baharini,
+world.sea_life,sea urchin,,jūrų ežys,jūras ezis,merisiil,morski ježek,ourizo de mar,see-egel,iriq deti,морски еж,ígulker,itsas triku,марскі вожык,dəniz kirpisi,,tuyom
+world.sea_life,seashell,,,,meekarp,,,seeskulp,guaskë deti,,,,,,,
+world.sea_life,squid,,kalmaras,kalmārs,kalmaar,lignji,lura,pylinkvis,kallamar,лигња,,txibia,кальмар,,,pusit
+world.sea_life,stingray,,,raja,raisk,raža,raia,pylstert,raja,раја,skata,arraia,скат,skat,,pagi
+world.sea_life,swordfish,,kardžuvė,zobenzivs,mõõkkala,mečarica,peixe espada,swaardvis,peshk shpatë,,,ezpata-arraina,рыба-меч,qılınc balığı,,malasugi
+world.sea_life,halibut,,,,,,,,halibut,,lúða,,палтус,paltus,,
+world.sea_life,perch,,,,,,perca,baars,perka,гргеч,,,акунь,,,perch
+world.sea_life,catfish,,,,,,,baber,mustak,сом,,,сом,,,hito
+world.sea_life,anchovy,,,,,,,,acuge,,,,анчоўс,,,dilis
+world.sea_life,carp,,,,,,,,krap,крап,,,карп,,,karpa
+world.sea_life,cod,,,,,,,,merluc,,,,траска,,,bakalaw
+world.sea_life,herring,,,,,,,,harengë,харинга,,,селядзец,,hering,herring
+world.sea_life,mackerel,,,,,,,,skumbri,скуша,,,скумбрыя,,,alumahan
+world.sea_life,mussel,,,mīdija,,,,,midhje,,,,мідыя,midiya,,tahong
+world.sea_life,pike,,,,,,,,çiklit,штука,gedda,,шчупак,,,pike
+world.sea_life,trout,,,,,,,,troftë,пастрмка,,,фарэль,,trauti,trout
+world.sea_life,jellyfish,,,,,,,,,,,,,,jellyfish,
+world.farm_pets,mule,,mulas,mūlis,muul,mula,mulo,muil,mushkë,мазга,,,мул,,nyumbu,
+world.farm_pets,ox,,jautis,vērsis,härg,vol,boi,os,ka,вол,uxi,idi,вол,,ng'ombe dume,
+world.farm_pets,pony,,ponis,ponijs,poni,poni,poni,ponie,poni,пони,,,поні,,punda mdogo,
+world.farm_pets,cowshed,,karvidė,,laut,,cortello,koeistal,stallë lopësh,,fjós,behitegia,кароўнік,mal tövləsi,zizi,kulungan ng baka
+world.farm_pets,stable,,arklidė,stallis,talli,,cuadra,stal,stallë,,hesthús,,стайня,,,
+world.farm_pets,veterinarian,,,veterinārārsts,loomaarst,,veterinario,veearts,veteriner,ветеринар,,,ветэрынар,,daktari wa mifugo,
+world.farm_pets,pet shop,,,,,,,,,,,,заатавар,heyvan mağazası,duka la wanyama,tindahan ng alagang hayop
+world.geography,archipelago,,salynas,arhipelāgs,saarestik,otočje,arquipélago,argipel,arkipelag,архипелаг,,,архіпелаг,,funguvisiwa,
+world.geography,brook,,,,,,,,,,,,,,,
+world.geography,canal,,,,,,,,,,,,,,,
+world.geography,cavern,,,pazemes ala,koopasaal,,caverna,,,,,leizea,,,,
+world.geography,coastline,,,krasta līnija,rannajoon,,,kuslyn,vijë bregdetare,крајбрежје,,kostaldea,ўзбярэжжа,sahil xətti,,
+world.geography,cove,,,,,,enseada,,gji i vogël,,,,бухта,,ghuba ndogo,
+world.geography,crater,,krateris,krāteris,kraater,krater,cráter,krater,krater,кратер,,,кратэр,,kasoko,
+world.geography,fjord,,fiordas,fjords,fjord,fjord,fiorde,fjord,fjord,фјорд,,,фіёрд,,fyordi,
+world.geography,geyser,,geizeris,geizers,geiser,gejzir,géiser,geiser,gejzer,гејзир,,,гейзер,,geyser,
+world.geography,gulf,,,,,,golfo,,,,,,,,,
+world.geography,hillside,,,nogāze,,,ladeira,heuwelhelling,shpat kodre,падина,,magala,схіл,,mteremko,gilid ng burol
+world.geography,isthmus,,sąsmauka,zemesšaurums,maakitsus,,istmo,landengte,istëm,превлака,,,пярэсмык,,shingo cha nchi,
+world.geography,north pole,,šiaurės ašigalis,Ziemeļpols,põhjapoolus,severni tečaj,Polo Norte,Noordpool,Poli Verior,Северен пол,norðurpóllinn,Ipar Poloa,Паўночны полюс,Şimal qütbü,Ncha ya Kaskazini,
+world.geography,south pole,,pietų ašigalis,Dienvidpols,lõunapoolus,južni tečaj,Polo Sur,Suidpool,Poli Jugor,Јужен пол,suðurpóllinn,Hego Poloa,Паўднёвы полюс,Cənub qütbü,Ncha ya Kusini,
+world.geography,peak,,,,tipp,,cume,piek,majë,,tindur,gailurra,вяршыня,,,
+world.geography,ridge,,kalnagūbris,grēda,seljak,greben,,bergrug,kreshtë,гребен,,,хрыбет,,mgongo wa mlima,
+world.geography,river bank,,upės krantas,upes krasts,jõekallas,rečni breg,beira do río,rivieroewer,breg lumi,брег на река,árbakki,ibai-bazterra,бераг ракі,çay sahili,ukingo wa mto,
+world.geography,savanna,,savana,savanna,savann,savana,,savanne,savanë,савана,,,саванна,,savana,
+world.geography,strait,,sąsiauris,jūras šaurums,väin,ožina,,seestraat,ngushticë,теснец,,,праліў,,mlango bahari,kipot
+world.geography,trail,,takas,taka,rada,,sendeiro,,shteg,патека,,,сцежка,,,landas
+world.geography,tundra,,tundra,tundra,tundra,tundra,tundra,tundra,tundër,тундра,,,тундра,,tundra,
+world.geography,wetland,,,mitrājs,märgala,mokrišče,,vleiland,zonë e lagësht,мочуриште,,,забалочаная мясцовасць,,ardhioevu,
+world.geography,algae,,,aļģes,,,,,,,,,вадарасці,,,
+world.geography,gorge,,,aiza,,,,,gryka,клисура,,,цясніна,,,
+world.geography,lava,,,lava,,,,,llavë,лава,,,,,lava,
+world.geography,prairie,,,prērija,,,,,prerie,прерија,,,прэрыя,,,
+world.geography,puddle,,,peļķe,,,,,,локва,,,лужына,,dimbwi,
+world.geography,rapids,,,krāces,,,,,ujëvara,брзаци,,,парогі,dərələr,maporomoko,
+world.geography,slope,,,,,,,,shpat,,,,,,,
+world.geography,stalactite,,,stalaktīts,,,,,stalaktit,сталактит,,,сталактыт,stalaktit,stalaktaiti,
+world.geography,wildfire,,,meža ugunsgrēks,,,,,zjarr pylli,шумски пожар,,,лясны пажар,meşə yanğını,moto wa porini,
+world.geography,cliff,,,,kalju,pečina,,,shkëmb,карпа,,,,,,
+world.geography,summit,,,,,,,spits,kulm,,,,,,,
+world.geography,canyon,,,,,,,canyon,kanion,кањон,,,,,,
+world.geography,bog,,raistas,,raba,barje,turbeira,,moçal,,,,,,,
+world.geography,delta,,,,,,,,deltë,делта,,delta,,,,
+world.geography,equator,,,ekvators,,ekvator,,,ekuator,екватор,,,экватар,,,
+world.geography,glacier,,,,,,,,akullnajë,глечер,,,,,,glasyer
+world.geography,jungle,,,,,džungla,,,xhungël,џунгла,,,,,,
+world.geography,marsh,,,purvājs,,,marisma,,kënetë,мочур,,,,,,
+world.geography,oasis,,,,,,,,oaz,оаза,,,,,,oasis
+world.geography,peninsula,,,,,,,,gadishull,полуостров,,,,,,
+world.geography,swamp,,,,,,,,,,,,,,,
+world.geography,sand dune,,,,,,,,,,,,,qum təpəsi,kilima cha mchanga,burol ng buhangin
