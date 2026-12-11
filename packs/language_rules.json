@@ -16,7 +16,15 @@
    "iw",
    "syr"
   ],
-  "verification": "Local check only (hunspell + wordfreq, no tokens). A, B, C, V accept 'ok' and 'none'; D accepts only 'ok'; any 'doubt' is HELD in packs/held (never deleted), except in noisy-dictionary languages (ko ne ta hi fil ur) where doubt is accepted. No translator key is used."
+  "verification": "Local check only (hunspell + wordfreq, no tokens). A, B, C, V accept 'ok' and 'none'; D accepts only 'ok'; any 'doubt' is HELD in packs/held (never deleted), except in noisy-dictionary languages (ko ne ta hi fil ur) where doubt is accepted. No translator key is used.",
+  "owner_accepts_unchecked": [
+   "ha",
+   "yo",
+   "ps",
+   "om",
+   "ig"
+  ],
+  "owner_accepts_unchecked_note": "Owner decision 2026-12-11: for these class-D languages words with no independent check are accepted when written by a dictionary-style source (doubt is still held). No native speaker reviewed them."
  },
  "ability_classes": {
   "A": {

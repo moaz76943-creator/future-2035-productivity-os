@@ -29,7 +29,18 @@ POLICY = {
 NOISY = {'ko', 'ne', 'ta', 'hi', 'fil', 'ur'}
 
 
+def _owner_unchecked():
+    try:
+        import json
+        rules = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', 'packs', 'language_rules.json'), encoding='utf-8'))
+        return set(rules.get('policy', {}).get('owner_accepts_unchecked', []))
+    except (OSError, ValueError):
+        return set()
+
+
 def _need(lang, local):
+    if local == 'none' and lang in _owner_unchecked():
+        return 'accept'     # owner decision: accept these class-D languages without an independent check
     if local == 'doubt' and lang in NOISY:
         return 'accept'     # the dictionary flags >10% of the words already in the app: its doubt carries no information
     return POLICY.get(levels.lang_class(lang), POLICY['D'])[local]
