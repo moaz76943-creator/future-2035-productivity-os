@@ -9,6 +9,8 @@ import unicodedata
 PATTERNS = ('packs/hand/*.csv', 'packs/built/*.json', 'packs/seed/*.csv', 'packs/candidates/*.csv')
 ARTICLES = re.compile(r"^(der|die|das|ein|eine|el|la|los|las|un|una|le|les|l'|il|lo|gli|i|o|a|os|as|the|to|de|het|een|en|et)[ ']\s*", re.I)
 SKIP_COLS = {'branch', 'en', 'ar', 'note', 'lang', 'id', 'lvl', 'pos', 'main', 'sub', 'target', 'pron'}
+# hand CSVs use 'id' as the Indonesian language column (only the lang/id/lvl format uses it as a row id)
+HAND_SKIP = SKIP_COLS - {'id'}
 _MAP = str.maketrans({'ß': 'ss', 'æ': 'ae', 'œ': 'oe', 'ø': 'o', 'đ': 'd', 'ł': 'l', 'ı': 'i', 'þ': 'th'})
 _BASES = ('LATIN', 'GREEK', 'CYRILLIC')
 
@@ -59,7 +61,7 @@ def _hand(path, src, codes=frozenset()):
                 yield _row('ar', ar, en, ar, branch, src)
             yield _row('en', en, en, ar, branch, src)
             for k, v in r.items():
-                if k and k not in SKIP_COLS and (not codes or k in codes) and v and v.strip():
+                if k and k not in HAND_SKIP and (not codes or k in codes) and v and v.strip():
                     yield _row(k, v, en, ar, branch, src)
 
 
