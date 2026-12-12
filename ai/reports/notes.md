@@ -6,3 +6,4 @@
 - 12-12 12:25 task lib/features/calendar/presentation/event_editor_screen.dart: no patch; Hardcoded `eventReminderOptions` constant with magic numbers instead of design tokens or configuration
 - 12-12 13:24 task lib/features/notes/presentation/note_editor_screen.dart: no patch; Toolbar implementation not visible in provided file snippet (likely in part files: note_editor_actions.dart, directional_field.dart, or main build method not sh
 - 12-12 14:17 task lib/core/design_system/components/surfaces.dart: patch did not apply: error: patch failed: lib/core/design_sy; LuxCard uses a relatively sharp shadow (blurRadius 24, offset 10, spread -12) that feels elevated rather than calm and soft.
+- 12-12 15:15 improve lib/features/flashcards/presentation/deck_screen/deck_cards.dart: patch did not apply: error: patch failed: lib/features/flash; Hardcoded `height: 56` in filters ListView violates design token rule and clips content when large text scaling is enabled.
