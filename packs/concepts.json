@@ -11950,6 +11950,11 @@
    "en": "kefir",
    "note": "Fermented milk drink with live cultures"
   },
+  "labneh": {
+   "emoji": "🧀",
+   "en": "labneh",
+   "note": "strained yogurt cheese, thick and tangy"
+  },
   "lassi": {
    "ar": "لبن مخيض",
    "emoji": "",
@@ -12542,6 +12547,11 @@
    "emoji": "",
    "en": "pomegranate juice",
    "note": ""
+  },
+  "pour_over": {
+   "emoji": "☕",
+   "en": "pour-over",
+   "note": "Coffee brewed by pouring water over grounds in a filter"
   },
   "pour_water": {
    "ar": "يصب الماء",
@@ -15877,11 +15887,21 @@
    "en": "butcher",
    "note": ""
   },
+  "calamari": {
+   "emoji": "",
+   "en": "calamari",
+   "note": "squid prepared and cooked as food"
+  },
   "camel_meat": {
    "ar": "لحم جمل",
    "emoji": "",
    "en": "camel meat",
    "note": ""
+  },
+  "catfish": {
+   "emoji": "",
+   "en": "catfish",
+   "note": "a freshwater fish with whisker-like barbels"
   },
   "caviar": {
    "emoji": "",
@@ -15912,16 +15932,31 @@
    "en": "chicken wing",
    "note": ""
   },
+  "clam": {
+   "emoji": "",
+   "en": "clam",
+   "note": "an edible bivalve shellfish"
+  },
   "cod": {
    "emoji": "",
    "en": "cod",
    "note": "a mild-flavored white ocean fish"
+  },
+  "corned_beef": {
+   "emoji": "🥩",
+   "en": "corned beef",
+   "note": "beef cured in a salt brine"
   },
   "crab": {
    "ar": "سلطعون",
    "emoji": "",
    "en": "crab",
    "note": ""
+  },
+  "crustacean": {
+   "emoji": "",
+   "en": "crustacean",
+   "note": "a shellfish with a hard shell like crab or shrimp"
   },
   "cutlet": {
    "emoji": "🥩",
@@ -15945,6 +15980,11 @@
    "emoji": "",
    "en": "egg",
    "note": ""
+  },
+  "escalope": {
+   "emoji": "🥩",
+   "en": "escalope",
+   "note": "a thin, boneless slice of meat"
   },
   "fish": {
    "ar": "سمك",
@@ -16011,6 +16051,11 @@
    "en": "frozen meat",
    "note": ""
   },
+  "gamey": {
+   "emoji": "",
+   "en": "gamey",
+   "note": "having the strong flavor of wild meat"
+  },
   "giblets": {
    "emoji": "",
    "en": "giblets",
@@ -16049,6 +16094,11 @@
    "en": "halibut",
    "note": "a large flatfish with firm white flesh"
   },
+  "jerky": {
+   "emoji": "🥩",
+   "en": "jerky",
+   "note": "thin strips of meat dried to preserve them"
+  },
   "kebab": {
    "ar": "كباب",
    "emoji": "",
@@ -16071,6 +16121,11 @@
    "emoji": "",
    "en": "lobster",
    "note": "a large marine crustacean prized as food"
+  },
+  "loin": {
+   "emoji": "🥩",
+   "en": "loin",
+   "note": "a tender cut of meat from the back"
   },
   "mackerel": {
    "emoji": "",
@@ -16100,11 +16155,21 @@
    "en": "meatloaf",
    "note": ""
   },
+  "medallion": {
+   "emoji": "🥩",
+   "en": "medallion",
+   "note": "a small, round, boneless cut of meat"
+  },
   "minced_meat": {
    "ar": "لحم مفروم",
    "emoji": "",
    "en": "minced meat",
    "note": ""
+  },
+  "mollusk": {
+   "emoji": "",
+   "en": "mollusk",
+   "note": "a soft-bodied shellfish like an oyster or mussel"
   },
   "mussel": {
    "emoji": "",
@@ -16133,10 +16198,20 @@
    "en": "oyster",
    "note": ""
   },
+  "pheasant": {
+   "emoji": "",
+   "en": "pheasant",
+   "note": "a long-tailed game bird"
+  },
   "prawn": {
    "emoji": "",
    "en": "prawn",
    "note": "a large shrimp-like crustacean"
+  },
+  "quail": {
+   "emoji": "",
+   "en": "quail",
+   "note": "a small game bird eaten as a delicacy"
   },
   "rabbit_meat": {
    "ar": "لحم أرنب",
@@ -16171,6 +16246,11 @@
    "emoji": "",
    "en": "roe",
    "note": "fish eggs used as food"
+  },
+  "rump": {
+   "emoji": "🥩",
+   "en": "rump",
+   "note": "a cut of beef from the hindquarter"
   },
   "salmon": {
    "ar": "سلمون",
@@ -16216,6 +16296,11 @@
    "en": "sirloin",
    "note": "a prime cut of beef from the lower back"
   },
+  "snapper": {
+   "emoji": "",
+   "en": "snapper",
+   "note": "a popular marine fish with firm white flesh"
+  },
   "squid": {
    "emoji": "",
    "en": "squid",
@@ -16226,6 +16311,11 @@
    "emoji": "",
    "en": "steak",
    "note": ""
+  },
+  "swordfish": {
+   "emoji": "",
+   "en": "swordfish",
+   "note": "a large sea fish often cooked as steaks"
   },
   "tenderloin": {
    "emoji": "🥩",
