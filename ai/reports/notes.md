@@ -1,1 +1,2 @@
 - 12-12 02:34 task lib/features/dashboard/presentation/dashboard_screen/stats.dart: no patch; lib/features/dashboard/presentation/dashboard_screen/stats.dart only contains _HeroBackdrop; the stat tiles and Space/context.lux definitions are not present in
+- 12-12 08:24 task lib/core/design_system/components/states.dart: patch did not apply: error: patch failed: lib/core/design_sy; _OrbitPainter uses hardcoded magic numbers (0.36, 0.49, 4, 3, -6) instead of design tokens, making the orbit illustration feel mechanical rather than calm.
