@@ -1,0 +1,170 @@
+PART 5 of 18
+
+# Task: write vocabulary translations (CSV file)
+
+Below is a CSV. Columns: `english`, `arabic`, `topic`, then one column per language code:
+- `pa` = Punjabi (Gurmukhi script, India)
+- `te` = Telugu
+- `mr` = Marathi
+- `ta` = Tamil
+- `kn` = Kannada
+- `gu` = Gujarati
+- `ml` = Malayalam
+- `uz` = Uzbek (Latin)
+- `kk` = Kazakh (Cyrillic)
+- `ne` = Nepali
+- `hy` = Armenian (Eastern)
+- `ka` = Georgian
+- `mn` = Mongolian (Cyrillic, Khalkha)
+
+The ENGLISH text is the source of truth. The `arabic` column is only a hint; if it disagrees with the English, ignore it and translate the English. `topic` tells you the domain (e.g. study.business, phrases.shop_price).
+
+## How to translate (important)
+- Do NOT translate word by word. Give the natural, correct word or expression a native speaker would really use for that meaning in that topic. Respect each language's own grammar, idioms, politeness level, word order, and natural collocations (e.g. a phrase like "i would like a return ticket" must sound like what a native says at a ticket counter).
+- Pick the right sense using `topic` (a "bank" in study.geography is a river bank, "bat" in sports is not the animal).
+- Use the everyday, common, modern standard word. Avoid rare, literary, dialectal, or machine-sounding forms. Established loanwords are fine when that is what native speakers really say.
+- If you are not sure the word or phrase is correct and natural, LEAVE THE CELL EMPTY. Never guess and never fill a similar but different meaning. An empty cell is better than a wrong one.
+
+## Rules (strict)
+0. Never give two different English words the same translation unless they are true synonyms; if only one fits, leave the other empty. Never use a question mark of any kind (including the Armenian mark ՞). Use only each language's own script: no Hebrew, Telugu, Latin letters inside other scripts.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+
+## OUTPUT FORMAT
+Return the completed table as a downloadable **CSV file** (UTF-8) named `gemini_r5_05_of_18_completed.csv`. If you cannot attach a file, output only one CSV code block.
+
+## The CSV to complete
+
+english,arabic,topic,pa,te,mr,ta,kn,gu,ml,uz,kk,ne,hy,ka,mn
+are there any side effects,هل هناك آثار جانبية,phrases.pharmacy,,,,,,,,,,,,,
+do i need a prescription for this,هل أحتاج إلى وصفة طبية لهذا,phrases.pharmacy,,,,,,,,,,,,,
+how long have you had these symptoms,منذ متى لديك هذه الأعراض,phrases.pharmacy,,,,,,,,,,,,,
+i would like to book an appointment,أود حجز موعد,phrases.pharmacy,,,,,,,,,,,,,
+above all,قبل كل شيء,phrases.reply,,,,,,,,,,,,,
+at the same time,في الوقت نفسه,phrases.reply,,,,,,,,,,,,,
+in conclusion,في الختام,phrases.reply,,,,,,,,,,,,,
+in the long run,على المدى البعيد,phrases.reply,,,,,,,,,,,,,
+to be clear,للتوضيح,phrases.reply,,,,,,,,,,,,,
+could i speak to the manager,هل يمكنني التحدث إلى المدير,phrases.request,,,,,,,,,,,,,
+could you replace this for me,هل يمكنك استبدال هذا لي,phrases.request,,,,,,,,,,,,,
+how soon can this be resolved,متى يمكن حل هذا,phrases.request,,,,,,,,,,,,,
+i will look into it right away,سأنظر في الأمر فورا,phrases.request,,,,,,,,,,,,,
+let us figure this out together,لنكتشف الحل معا,phrases.request,,,,,,,,,,,,,
+let us keep it simple,لنجعلها بسيطة,phrases.request,,,,,,,,,,,,,
+please check my order status,يرجى التحقق من حالة طلبي,phrases.request,,,,,,,,,,,,,
+shall we get started,هل نبدأ,phrases.request,,,,,,,,,,,,,
+there seems to be a problem here,يبدو أن هناك مشكلة هنا,phrases.request,,,,,,,,,,,,,
+this is not what i paid for,هذا ليس ما دفعت ثمنه,phrases.request,,,,,,,,,,,,,
+this is not working properly,هذا لا يعمل كما ينبغي,phrases.request,,,,,,,,,,,,,
+this item arrived damaged,وصل هذا المنتج تالفًا,phrases.request,,,,,,,,,,,,,
+what do you suggest we do,ماذا تقترح أن نفعل,phrases.request,,,,,,,,,,,,,
+would you be able to help me,لنكتشف الحل معا,phrases.request,,,,,,,,,,,,,
+can you recommend a good book,هل يمكنك أن تنصحني بكتاب جيد,phrases.routine_talk,,,,,,,,,,,,,
+do you like outdoor activities,هل تحب الأنشطة الخارجية,phrases.routine_talk,,,,,,,,,,,,,
+do you work out regularly,هل تمارس الرياضة بانتظام,phrases.routine_talk,,,,,,,,,,,,,
+i go jogging every morning,أركض كل صباح,phrases.routine_talk,,,,,,,,,,,,,
+i need to make my bed,يجب أن أرتب سريري,phrases.routine_talk,,,,,,,,,,,,,
+my muscles are really sore,عضلاتي تؤلمني كثيرًا,phrases.routine_talk,,,,,,,,,,,,,
+stay hydrated during your workout,حافظ على ترطيب جسمك أثناء التمرين,phrases.routine_talk,,,,,,,,,,,,,
+swimming is great for your back,السباحة ممتازة لظهرك,phrases.routine_talk,,,,,,,,,,,,,
+that documentary was very informative,كان الفيلم الوثائقي مفيدًا جدًا,phrases.routine_talk,,,,,,,,,,,,,
+that movie was worth watching,كان الفيلم يستحق المشاهدة,phrases.routine_talk,,,,,,,,,,,,,
+what are you watching these days,ماذا تشاهد هذه الأيام,phrases.routine_talk,,,,,,,,,,,,,
+what is your favorite hobby,ما هوايتك المفضلة,phrases.routine_talk,,,,,,,,,,,,,
+what is your favorite sport,ما رياضتك المفضلة,phrases.routine_talk,,,,,,,,,,,,,
+what kind of movies do you like,ما نوع الأفلام التي تحبها,phrases.routine_talk,,,,,,,,,,,,,
+what was the final score,ما النتيجة النهائية,phrases.routine_talk,,,,,,,,,,,,,
+"i am just looking, thank you",أنا أتجول فقط شكرًا,phrases.shop_find,,,,,,,,,,,,,
+is this fruit fresh,هل هذه الفاكهة طازجة,phrases.shop_find,,,,,,,,,,,,,
+it needs a little more salt,يحتاج إلى مزيد من الملح,phrases.shop_find,,,,,,,,,,,,,
+let us make a grocery list,لنعدّ قائمة بالمشتريات,phrases.shop_find,,,,,,,,,,,,,
+this is out of stock,هذا غير متوفر,phrases.shop_find,,,,,,,,,,,,,
+can i exchange this for another size,هل يمكنني استبدال هذا بمقاس آخر,phrases.shop_price,,,,,,,,,,,,,
+can i renew the contract,هل يمكنني تجديد العقد,phrases.shop_price,,,,,,,,,,,,,
+can we agree on a timeline,هل يمكننا الاتفاق على جدول زمني,phrases.shop_price,,,,,,,,,,,,,
+can we find a middle ground,هل يمكننا إيجاد حل وسط,phrases.shop_price,,,,,,,,,,,,,
+can we work out a deal,هل يمكننا الوصول إلى اتفاق,phrases.shop_price,,,,,,,,,,,,,
+could you meet me halfway,هل يمكننا الالتقاء في المنتصف,phrases.shop_price,,,,,,,,,,,,,
+does this come with a warranty,هل يأتي هذا مع ضمان,phrases.shop_price,,,,,,,,,,,,,
+is that your final offer,هل هذا عرضك الأخير,phrases.shop_price,,,,,,,,,,,,,
+is there any discount,هل هناك خصم,phrases.shop_price,,,,,,,,,,,,,
+let us finalize the agreement today,لننهِ الاتفاق اليوم,phrases.shop_price,,,,,,,,,,,,,
+that sounds fair to me,يبدو ذلك عادلًا,phrases.shop_price,,,,,,,,,,,,,
+that works for me,هذا مناسب لي,phrases.shop_price,,,,,,,,,,,,,
+think about the long-term benefits,فكر في الفوائد بعيدة المدى,phrases.shop_price,,,,,,,,,,,,,
+what is your return policy,ما سياسة الإرجاع لديكم,phrases.shop_price,,,,,,,,,,,,,
+do you have this in cotton,هل لديكم هذا من القطن,phrases.shop_try,,,,,,,,,,,,,
+everything is neat and clean,كل شيء مرتب ونظيف,phrases.shop_try,,,,,,,,,,,,,
+i need to change my clothes,يجب أن أغيّر ملابسي,phrases.shop_try,,,,,,,,,,,,,
+it is a bit too tight around the waist,هو ضيق قليلا عند الخصر,phrases.shop_try,,,,,,,,,,,,,
+it matches your shirt nicely,يتناسب مع قميصك تمامًا,phrases.shop_try,,,,,,,,,,,,,
+roll up your sleeves,شمّر عن ساعديك,phrases.shop_try,,,,,,,,,,,,,
+that color really suits you,هذا اللون يناسبك كثيرًا,phrases.shop_try,,,,,,,,,,,,,
+that jacket looks great on you,هذه السترة تناسبك كثيرًا,phrases.shop_try,,,,,,,,,,,,,
+these shoes are very comfortable,هذا الحذاء مريح جدًا,phrases.shop_try,,,,,,,,,,,,,
+this fabric feels very soft,هذا القماش ناعم جدًا,phrases.shop_try,,,,,,,,,,,,,
+this shirt needs ironing,هذا القميص يحتاج إلى كي,phrases.shop_try,,,,,,,,,,,,,
+where did you get those shoes,من أين اشتريت هذا الحذاء,phrases.shop_try,,,,,,,,,,,,,
+you look really sharp today,مظهرك أنيق اليوم,phrases.shop_try,,,,,,,,,,,,,
+are audio guides available,هل تتوفر أدلة صوتية,phrases.sights,,,,,,,,,,,,,
+could you take a photo of us,هل يمكنك التقاط صورة لنا,phrases.sights,,,,,,,,,,,,,
+do you have a map of the city,هل لديكم خريطة للمدينة,phrases.sights,,,,,,,,,,,,,
+how much is the entrance fee,كم رسم الدخول,phrases.sights,,,,,,,,,,,,,
+is there a discount for students,هل يوجد خصم للطلاب,phrases.sights,,,,,,,,,,,,,
+is this area safe to walk around,هل المشي في هذه المنطقة آمن,phrases.sights,,,,,,,,,,,,,
+this view is breathtaking,هذه الإطلالة تخطف الأنفاس,phrases.sights,,,,,,,,,,,,,
+we are visiting for three days,نزورها لمدة ثلاثة أيام,phrases.sights,,,,,,,,,,,,,
+what are the must-see places here,ما الأماكن التي لا ينبغي تفويتها هنا,phrases.sights,,,,,,,,,,,,,
+where is the nearest rest area,أين أقرب منطقة استراحة,phrases.sights,,,,,,,,,,,,,
+where is the tourist information center,أين مركز المعلومات السياحية,phrases.sights,,,,,,,,,,,,,
+any plans for the weekend,هل لديك خطط لعطلة نهاية الأسبوع,phrases.smalltalk,,,,,,,,,,,,,
+by the way,بالمناسبة,phrases.smalltalk,,,,,,,,,,,,,
+do you live nearby,هل تسكن قريبًا,phrases.smalltalk,,,,,,,,,,,,,
+have you been here before,هل زرت هذا المكان من قبل,phrases.smalltalk,,,,,,,,,,,,,
+how is the family,كيف حال العائلة,phrases.smalltalk,,,,,,,,,,,,,
+"nothing much, just working",لا شيء كثير، فقط عمل,phrases.smalltalk,,,,,,,,,,,,,
+what a small world,ما أصغر هذا العالم,phrases.smalltalk,,,,,,,,,,,,,
+i did not mean to do that,لم أقصد فعل ذلك,phrases.sorry,,,,,,,,,,,,,
+can you send me the link,هل يمكنك إرسال الرابط لي,phrases.tech,,,,,,,,,,,,,
+click on the download button,اضغط على زر التنزيل,phrases.tech,,,,,,,,,,,,,
+have you tried restarting it,هل جربت إعادة التشغيل,phrases.tech,,,,,,,,,,,,,
+i received a notification,وصلني إشعار,phrases.tech,,,,,,,,,,,,,
+log in to your account,سجّل الدخول إلى حسابك,phrases.tech,,,,,,,,,,,,,
+my storage is almost full,مساحة التخزين لديّ شبه ممتلئة,phrases.tech,,,,,,,,,,,,,
+please share the file with me,من فضلك شارك الملف معي,phrases.tech,,,,,,,,,,,,,
+remember to log out,تذكر تسجيل الخروج,phrases.tech,,,,,,,,,,,,,
+the screen is too bright,الشاشة شديدة السطوع,phrases.tech,,,,,,,,,,,,,
+use a strong password,استخدم كلمة مرور قوية,phrases.tech,,,,,,,,,,,,,
+"could you repeat that, please",هل يمكنك أن تكرر ذلك من فضلك,phrases.thanks,,,,,,,,,,,,,
+no problem at all,لا مشكلة إطلاقًا,phrases.thanks,,,,,,,,,,,,,
+thank you for resolving this so quickly,شكرًا على حل هذا بسرعة,phrases.thanks,,,,,,,,,,,,,
+thanks for the suggestion,شكرًا على الاقتراح,phrases.thanks,,,,,,,,,,,,,
+a few days ago,قبل بضعة أيام,phrases.time_plans,,,,,,,,,,,,,
+are you free tomorrow,هل لديك وقت غدًا,phrases.time_plans,,,,,,,,,,,,,
+i will be there on time,سأكون هناك في الموعد,phrases.time_plans,,,,,,,,,,,,,
+it is half past three,الساعة الثالثة والنصف,phrases.time_plans,,,,,,,,,,,,,
+it takes about twenty minutes,يستغرق نحو عشرين دقيقة,phrases.time_plans,,,,,,,,,,,,,
+let us reschedule for next week,لنؤجل إلى الأسبوع القادم,phrases.time_plans,,,,,,,,,,,,,
+the day after tomorrow,بعد غد,phrases.time_plans,,,,,,,,,,,,,
+what time does it open,متى يفتح,phrases.time_plans,,,,,,,,,,,,,
+does this bus go to the airport,هل تذهب هذه الحافلة إلى المطار,phrases.transport,,,,,,,,,,,,,
+is it an automatic or manual car,هل السيارة أوتوماتيكية أم يدوية,phrases.transport,,,,,,,,,,,,,
+is parking free here,هل الموقف مجاني هنا,phrases.transport,,,,,,,,,,,,,
+is there a parking space included,هل موقف السيارة مشمول,phrases.transport,,,,,,,,,,,,,
+"one ticket to the city center, please",تذكرة واحدة إلى وسط المدينة من فضلك,phrases.transport,,,,,,,,,,,,,
+there is road construction ahead,هناك أعمال طرق في الأمام,phrases.transport,,,,,,,,,,,,,
+we are stuck in traffic,نحن عالقون في الزحام,phrases.transport,,,,,,,,,,,,,
+what time does the next train arrive,متى يصل القطار التالي,phrases.transport,,,,,,,,,,,,,
+where can i buy a metro card,أين يمكنني شراء بطاقة المترو,phrases.transport,,,,,,,,,,,,,

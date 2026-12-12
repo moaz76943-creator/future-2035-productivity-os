@@ -1,0 +1,170 @@
+PART 1 of 18
+
+# Task: write vocabulary translations (CSV file)
+
+Below is a CSV. Columns: `english`, `arabic`, `topic`, then one column per language code:
+- `pa` = Punjabi (Gurmukhi script, India)
+- `te` = Telugu
+- `mr` = Marathi
+- `ta` = Tamil
+- `kn` = Kannada
+- `gu` = Gujarati
+- `ml` = Malayalam
+- `uz` = Uzbek (Latin)
+- `kk` = Kazakh (Cyrillic)
+- `ne` = Nepali
+- `hy` = Armenian (Eastern)
+- `ka` = Georgian
+- `mn` = Mongolian (Cyrillic, Khalkha)
+
+The ENGLISH text is the source of truth. The `arabic` column is only a hint; if it disagrees with the English, ignore it and translate the English. `topic` tells you the domain (e.g. study.business, phrases.shop_price).
+
+## How to translate (important)
+- Do NOT translate word by word. Give the natural, correct word or expression a native speaker would really use for that meaning in that topic. Respect each language's own grammar, idioms, politeness level, word order, and natural collocations (e.g. a phrase like "i would like a return ticket" must sound like what a native says at a ticket counter).
+- Pick the right sense using `topic` (a "bank" in study.geography is a river bank, "bat" in sports is not the animal).
+- Use the everyday, common, modern standard word. Avoid rare, literary, dialectal, or machine-sounding forms. Established loanwords are fine when that is what native speakers really say.
+- If you are not sure the word or phrase is correct and natural, LEAVE THE CELL EMPTY. Never guess and never fill a similar but different meaning. An empty cell is better than a wrong one.
+
+## Rules (strict)
+0. Never give two different English words the same translation unless they are true synonyms; if only one fits, leave the other empty. Never use a question mark of any kind (including the Armenian mark ՞). Use only each language's own script: no Hebrew, Telugu, Latin letters inside other scripts.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+
+## OUTPUT FORMAT
+Return the completed table as a downloadable **CSV file** (UTF-8) named `gemini_r5_01_of_18_completed.csv`. If you cannot attach a file, output only one CSV code block.
+
+## The CSV to complete
+
+english,arabic,topic,pa,te,mr,ta,kn,gu,ml,uz,kk,ne,hy,ka,mn
+"hello, who is this",مرحبًا، من المتحدث,phrases.call,,,,,,,,,,,,,
+"sorry, we got disconnected",عذرًا، انقطع الاتصال بنا,phrases.call,,,,,,,,,,,,,
+"sorry, you are breaking up",عذرًا، الصوت متقطع,phrases.call,,,,,,,,,,,,,
+"speaking, how can i help you",معك، كيف يمكنني مساعدتك,phrases.call,,,,,,,,,,,,,
+could i have some water,هل يمكنني الحصول على ماء,phrases.eat_order,,,,,,,,,,,,,
+could i see the menu again,هل يمكنني رؤية القائمة مرة أخرى,phrases.eat_order,,,,,,,,,,,,,
+"could i see the menu, please",هل يمكنني رؤية قائمة الطعام من فضلك,phrases.eat_order,,,,,,,,,,,,,
+could we get some more bread,هل يمكننا الحصول على المزيد من الخبز,phrases.eat_order,,,,,,,,,,,,,
+could we get some water,هل يمكن أن نحصل على بعض الماء,phrases.eat_order,,,,,,,,,,,,,
+could we have some more bread please,هل يمكننا الحصول على المزيد من الخبز من فضلك,phrases.eat_order,,,,,,,,,,,,,
+could we order now,هل يمكننا الطلب الآن,phrases.eat_order,,,,,,,,,,,,,
+do you have a children menu,هل لديكم قائمة للأطفال,phrases.eat_order,,,,,,,,,,,,,
+everything was delicious,كان كل شيء لذيذًا,phrases.eat_order,,,,,,,,,,,,,
+i will have the grilled chicken,سآخذ الدجاج المشوي,phrases.eat_order,,,,,,,,,,,,,
+i will have the same,سآخذ نفس الشيء,phrases.eat_order,,,,,,,,,,,,,
+i will have the soup,سآخذ الحساء,phrases.eat_order,,,,,,,,,,,,,
+i would like a coffee to go,أريد قهوة للأخذ,phrases.eat_order,,,,,,,,,,,,,
+i would like a glass of water,أريد كوب ماء,phrases.eat_order,,,,,,,,,,,,,
+i would like a small portion,أريد حصة صغيرة,phrases.eat_order,,,,,,,,,,,,,
+i would like coffee,أريد قهوة,phrases.eat_order,,,,,,,,,,,,,
+i would like fruit juice,أريد عصير فواكه,phrases.eat_order,,,,,,,,,,,,,
+i would like it without onions,أريده بدون بصل,phrases.eat_order,,,,,,,,,,,,,
+i would like some bread,أريد بعض الخبز,phrases.eat_order,,,,,,,,,,,,,
+i would like tea,أريد شايًا,phrases.eat_order,,,,,,,,,,,,,
+"i would like the fish, please",أود السمك من فضلك,phrases.eat_order,,,,,,,,,,,,,
+i would like the soup,أريد الحساء,phrases.eat_order,,,,,,,,,,,,,
+i would like to order for the table,أود أن أطلب للطاولة,phrases.eat_order,,,,,,,,,,,,,
+is it served with rice,هل يقدم مع الأرز,phrases.eat_order,,,,,,,,,,,,,
+is this dish spicy,هل هذا الطبق حار,phrases.eat_order,,,,,,,,,,,,,
+"that is all, thank you",هذا كل شيء شكرا,phrases.eat_order,,,,,,,,,,,,,
+we are ready to order,نحن جاهزون للطلب,phrases.eat_order,,,,,,,,,,,,,
+we need a few more minutes,نحتاج إلى بضع دقائق أخرى,phrases.eat_order,,,,,,,,,,,,,
+what do you recommend,ماذا تقترح,phrases.eat_order,,,,,,,,,,,,,
+what is in this dish,ما مكونات هذا الطبق,phrases.eat_order,,,,,,,,,,,,,
+what is the dish of the day,ما طبق اليوم,phrases.eat_order,,,,,,,,,,,,,
+what is today's special,ما طبق اليوم,phrases.eat_order,,,,,,,,,,,,,
+a table for four please,طاولة لأربعة أشخاص من فضلك,phrases.eat_table,,,,,,,,,,,,,
+"a table for two, please",طاولة لشخصين من فضلكم,phrases.eat_table,,,,,,,,,,,,,
+a table please,طاولة من فضلك,phrases.eat_table,,,,,,,,,,,,,
+are these vegetables organic,هل هذه الخضروات عضوية,phrases.eat_table,,,,,,,,,,,,,
+can i see the menu,هل يمكنني رؤية القائمة,phrases.eat_table,,,,,,,,,,,,,
+can we move to another table,هل يمكننا الانتقال إلى طاولة أخرى,phrases.eat_table,,,,,,,,,,,,,
+can we sit by the window,هل يمكننا الجلوس قرب النافذة,phrases.eat_table,,,,,,,,,,,,,
+can we sit outside,هل يمكننا الجلوس في الخارج,phrases.eat_table,,,,,,,,,,,,,
+could we have a quieter table,هل يمكن أن نحصل على طاولة أهدأ,phrases.eat_table,,,,,,,,,,,,,
+could we move to another table,هل يمكننا الانتقال إلى طاولة أخرى,phrases.eat_table,,,,,,,,,,,,,
+could we sit by the window,هل يمكننا الجلوس قرب النافذة,phrases.eat_table,,,,,,,,,,,,,
+do you have a free table,هل لديكم طاولة شاغرة,phrases.eat_table,,,,,,,,,,,,,
+how long is the wait,كم مدة الانتظار,phrases.eat_table,,,,,,,,,,,,,
+i have a reservation,لدي حجز,phrases.eat_table,,,,,,,,,,,,,
+i have a reservation under the name,لديّ حجز باسم,phrases.eat_table,,,,,,,,,,,,,
+i would like to book a table tonight,أود حجز طاولة الليلة,phrases.eat_table,,,,,,,,,,,,,
+is there a table for four,هل توجد طاولة لأربعة,phrases.eat_table,,,,,,,,,,,,,
+is this seat taken,هل هذا المقعد محجوز,phrases.eat_table,,,,,,,,,,,,,
+is this table free,هل هذه الطاولة فارغة,phrases.eat_table,,,,,,,,,,,,,
+please close the window,أغلق النافذة من فضلك,phrases.eat_table,,,,,,,,,,,,,
+please set the table,جهزوا المائدة من فضلكم,phrases.eat_table,,,,,,,,,,,,,
+we are a group of five,نحن خمسة أشخاص,phrases.eat_table,,,,,,,,,,,,,
+we have a reservation,لدينا حجز,phrases.eat_table,,,,,,,,,,,,,
+we have been waiting for over an hour,ننتظر منذ أكثر من ساعة,phrases.eat_table,,,,,,,,,,,,,
+we would like a quiet table,نود طاولة هادئة,phrases.eat_table,,,,,,,,,,,,,
+we would like a table near the window,نريد طاولة قرب النافذة,phrases.eat_table,,,,,,,,,,,,,
+we would like a table outside,نريد طاولة في الخارج,phrases.eat_table,,,,,,,,,,,,,
+call a doctor,اتصلوا بطبيب,phrases.emergency,,,,,,,,,,,,,
+call for help,اطلبوا المساعدة,phrases.emergency,,,,,,,,,,,,,
+do you have a first-aid kit,هل لديكم حقيبة إسعافات أولية,phrases.emergency,,,,,,,,,,,,,
+i have been in an accident,تعرضت لحادث,phrases.emergency,,,,,,,,,,,,,
+i have lost my passport,لقد أضعت جواز سفري,phrases.emergency,,,,,,,,,,,,,
+i have lost my wallet,فقدت محفظتي,phrases.emergency,,,,,,,,,,,,,
+i lost my passport,فقدت جواز سفري,phrases.emergency,,,,,,,,,,,,,
+i need a doctor immediately,أحتاج إلى طبيب فورا,phrases.emergency,,,,,,,,,,,,,
+i need help,أحتاج إلى مساعدة,phrases.emergency,,,,,,,,,,,,,
+i need help now,أحتاج إلى مساعدة الآن,phrases.emergency,,,,,,,,,,,,,
+i need to report an accident,أحتاج إلى الإبلاغ عن حادث,phrases.emergency,,,,,,,,,,,,,
+i need urgent assistance,أحتاج إلى مساعدة عاجلة,phrases.emergency,,,,,,,,,,,,,
+is everyone okay,هل الجميع بخير,phrases.emergency,,,,,,,,,,,,,
+it is urgent,الأمر عاجل,phrases.emergency,,,,,,,,,,,,,
+my bag was stolen,سُرقت حقيبتي,phrases.emergency,,,,,,,,,,,,,
+my phone was stolen,سُرق هاتفي,phrases.emergency,,,,,,,,,,,,,
+my wallet was stolen,سُرقت محفظتي,phrases.emergency,,,,,,,,,,,,,
+please call an ambulance,اتصلوا بالإسعاف من فضلكم,phrases.emergency,,,,,,,,,,,,,
+please call the fire department,اتصل بالإطفاء من فضلك,phrases.emergency,,,,,,,,,,,,,
+please call the police,من فضلك اتصل بالشرطة,phrases.emergency,,,,,,,,,,,,,
+please come quickly,تعال بسرعة من فضلك,phrases.emergency,,,,,,,,,,,,,
+please evacuate the building,يرجى إخلاء المبنى,phrases.emergency,,,,,,,,,,,,,
+please keep a safe distance,يرجى الحفاظ على مسافة آمنة,phrases.emergency,,,,,,,,,,,,,
+someone fainted here,أغمي على شخص هنا,phrases.emergency,,,,,,,,,,,,,
+someone is hurt,هناك شخص مصاب,phrases.emergency,,,,,,,,,,,,,
+someone is injured,هناك شخص مصاب,phrases.emergency,,,,,,,,,,,,,
+someone needs medical help,شخص ما يحتاج إلى مساعدة طبية,phrases.emergency,,,,,,,,,,,,,
+there has been an accident,وقع حادث,phrases.emergency,,,,,,,,,,,,,
+watch your step,انتبه لخطواتك,phrases.emergency,,,,,,,,,,,,,
+where is the emergency exit,أين مخرج الطوارئ,phrases.emergency,,,,,,,,,,,,,
+where is the nearest police station,أين أقرب مركز شرطة,phrases.emergency,,,,,,,,,,,,,
+i am a bit nervous,أنا متوتر قليلًا,phrases.feel,,,,,,,,,,,,,
+i am a bit stressed out,أشعر ببعض التوتر,phrases.feel,,,,,,,,,,,,,
+i am a little nervous,أشعر بقليل من التوتر,phrases.feel,,,,,,,,,,,,,
+i am a little worried about it,هذا يقلقني قليلا,phrases.feel,,,,,,,,,,,,,
+i am angry,أنا غاضب,phrases.feel,,,,,,,,,,,,,
+i am bored,أنا أشعر بالملل,phrases.feel,,,,,,,,,,,,,
+i am excited about,أنا متحمس بشأن,phrases.feel,,,,,,,,,,,,,
+i am exhausted today,أشعر بإرهاق شديد اليوم,phrases.feel,,,,,,,,,,,,,
+i am feeling a bit down,أشعر ببعض الحزن,phrases.feel,,,,,,,,,,,,,
+i am glad to hear that,يسعدني سماع ذلك,phrases.feel,,,,,,,,,,,,,
+i am happy,أنا سعيد,phrases.feel,,,,,,,,,,,,,
+i am hungry,أنا جائع,phrases.feel,,,,,,,,,,,,,
+i am looking forward to it,أتطلع إليه بشوق,phrases.feel,,,,,,,,,,,,,
+i am proud of you,أفتخر بك,phrases.feel,,,,,,,,,,,,,
+i am really excited,أشعر بحماس كبير,phrases.feel,,,,,,,,,,,,,
+i am really excited about this,أشعر بحماس كبير تجاه هذا,phrases.feel,,,,,,,,,,,,,
+i am really grateful for this,شكرا جزيلا على هذا,phrases.feel,,,,,,,,,,,,,
+i am really looking forward to it,أتطلع إلى ذلك كثيرا,phrases.feel,,,,,,,,,,,,,
+i am so tired,لا أملك أي طاقة,phrases.feel,,,,,,,,,,,,,
+i am thirsty,أنا عطشان,phrases.feel,,,,,,,,,,,,,
+i am tired,أنا متعب,phrases.feel,,,,,,,,,,,,,
+i am very surprised,هذا يفاجئني كثيرا,phrases.feel,,,,,,,,,,,,,
+i am worried,أنا قلق,phrases.feel,,,,,,,,,,,,,
+i feel a bit lonely,أشعر بقليل من الوحدة,phrases.feel,,,,,,,,,,,,,
+i feel better today,أشعر بتحسن اليوم,phrases.feel,,,,,,,,,,,,,
+i feel calm,أشعر بالهدوء,phrases.feel,,,,,,,,,,,,,

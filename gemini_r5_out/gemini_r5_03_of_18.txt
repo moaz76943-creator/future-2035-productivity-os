@@ -1,0 +1,170 @@
+PART 3 of 18
+
+# Task: write vocabulary translations (CSV file)
+
+Below is a CSV. Columns: `english`, `arabic`, `topic`, then one column per language code:
+- `pa` = Punjabi (Gurmukhi script, India)
+- `te` = Telugu
+- `mr` = Marathi
+- `ta` = Tamil
+- `kn` = Kannada
+- `gu` = Gujarati
+- `ml` = Malayalam
+- `uz` = Uzbek (Latin)
+- `kk` = Kazakh (Cyrillic)
+- `ne` = Nepali
+- `hy` = Armenian (Eastern)
+- `ka` = Georgian
+- `mn` = Mongolian (Cyrillic, Khalkha)
+
+The ENGLISH text is the source of truth. The `arabic` column is only a hint; if it disagrees with the English, ignore it and translate the English. `topic` tells you the domain (e.g. study.business, phrases.shop_price).
+
+## How to translate (important)
+- Do NOT translate word by word. Give the natural, correct word or expression a native speaker would really use for that meaning in that topic. Respect each language's own grammar, idioms, politeness level, word order, and natural collocations (e.g. a phrase like "i would like a return ticket" must sound like what a native says at a ticket counter).
+- Pick the right sense using `topic` (a "bank" in study.geography is a river bank, "bat" in sports is not the animal).
+- Use the everyday, common, modern standard word. Avoid rare, literary, dialectal, or machine-sounding forms. Established loanwords are fine when that is what native speakers really say.
+- If you are not sure the word or phrase is correct and natural, LEAVE THE CELL EMPTY. Never guess and never fill a similar but different meaning. An empty cell is better than a wrong one.
+
+## Rules (strict)
+0. Never give two different English words the same translation unless they are true synonyms; if only one fits, leave the other empty. Never use a question mark of any kind (including the Armenian mark ՞). Use only each language's own script: no Hebrew, Telugu, Latin letters inside other scripts.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+
+## OUTPUT FORMAT
+Return the completed table as a downloadable **CSV file** (UTF-8) named `gemini_r5_03_of_18_completed.csv`. If you cannot attach a file, output only one CSV code block.
+
+## The CSV to complete
+
+english,arabic,topic,pa,te,mr,ta,kn,gu,ml,uz,kk,ne,hy,ka,mn
+can you repeat that more slowly,هل يمكنك تكرار ذلك ببطء أكثر,phrases.language_help,,,,,,,,,,,,,
+can you write it for me,هل يمكنك كتابته لي,phrases.language_help,,,,,,,,,,,,,
+could you say that again,هل يمكنك قول ذلك مرة أخرى,phrases.language_help,,,,,,,,,,,,,
+could you write it down,هل يمكنك كتابته,phrases.language_help,,,,,,,,,,,,,
+how do you say thank you here,كيف تقول شكرا هنا,phrases.language_help,,,,,,,,,,,,,
+how do you say thanks in your language,كيف تقول شكرًا بلغتك,phrases.language_help,,,,,,,,,,,,,
+i am learning,أنا أتعلم,phrases.language_help,,,,,,,,,,,,,
+i am still learning,ما زلت أتعلم,phrases.language_help,,,,,,,,,,,,,
+i do not know this word,لا أعرف هذه الكلمة,phrases.language_help,,,,,,,,,,,,,
+i do not speak much,لا أتحدث كثيرًا,phrases.language_help,,,,,,,,,,,,,
+i understand a little,أفهم قليلًا,phrases.language_help,,,,,,,,,,,,,
+is there someone who speaks my language,هل هناك من يتحدث لغتي,phrases.language_help,,,,,,,,,,,,,
+please correct me if i make a mistake,صحّح لي إن أخطأت,phrases.language_help,,,,,,,,,,,,,
+please speak slowly,تحدّث ببطء من فضلك,phrases.language_help,,,,,,,,,,,,,
+sorry my pronunciation is not good yet,عذرًا، نطقي ليس جيدًا بعد,phrases.language_help,,,,,,,,,,,,,
+what does that mean,ماذا يعني ذلك,phrases.language_help,,,,,,,,,,,,,
+as you can see on this chart,كما ترى في هذا المخطط,phrases.meeting,,,,,,,,,,,,,
+can everyone hear me,هل يسمعني الجميع,phrases.meeting,,,,,,,,,,,,,
+can everyone hear me clearly,هل يسمعني الجميع بوضوح,phrases.meeting,,,,,,,,,,,,,
+can everyone see my screen,هل يرى الجميع شاشتي,phrases.meeting,,,,,,,,,,,,,
+could you clarify that point,هل يمكنك توضيح هذه النقطة,phrases.meeting,,,,,,,,,,,,,
+could you repeat the question,هل يمكنك إعادة السؤال,phrases.meeting,,,,,,,,,,,,,
+could you share your screen,هل يمكنك مشاركة شاشتك,phrases.meeting,,,,,,,,,,,,,
+does anyone have any questions,هل لدى أحد أسئلة,phrases.meeting,,,,,,,,,,,,,
+i agree with this plan,أوافق على هذه الخطة,phrases.meeting,,,,,,,,,,,,,
+i have a question,لدي سؤال,phrases.meeting,,,,,,,,,,,,,
+i will send the meeting notes shortly,سأرسل ملاحظات الاجتماع قريبا,phrases.meeting,,,,,,,,,,,,,
+i will take notes,سأدوّن الملاحظات,phrases.meeting,,,,,,,,,,,,,
+i will take notes today,سأدوّن الملاحظات اليوم,phrases.meeting,,,,,,,,,,,,,
+i would like to add something,أود أن أضيف شيئًا,phrases.meeting,,,,,,,,,,,,,
+i would like to draw your attention to,أود أن ألفت انتباهكم إلى,phrases.meeting,,,,,,,,,,,,,
+i would welcome your feedback,يسعدني سماع ملاحظاتك,phrases.meeting,,,,,,,,,,,,,
+let me summarize the main points,دعني ألخّص النقاط الرئيسية,phrases.meeting,,,,,,,,,,,,,
+let us assign action items,لنوزع مهام المتابعة,phrases.meeting,,,,,,,,,,,,,
+let us begin,لنبدأ,phrases.meeting,,,,,,,,,,,,,
+let us get started,لنبدأ,phrases.meeting,,,,,,,,,,,,,
+let us hear everyone's ideas,لنسمع أفكار الجميع,phrases.meeting,,,,,,,,,,,,,
+let us look at the numbers,لننظر إلى الأرقام,phrases.meeting,,,,,,,,,,,,,
+let us move on to the next point,لننتقل إلى النقطة التالية,phrases.meeting,,,,,,,,,,,,,
+let us review today's agenda,لنراجع جدول أعمال اليوم,phrases.meeting,,,,,,,,,,,,,
+let us schedule a follow-up meeting,لنحدد موعدا لاجتماع متابعة,phrases.meeting,,,,,,,,,,,,,
+let us schedule the next meeting,لنحدد موعد الاجتماع القادم,phrases.meeting,,,,,,,,,,,,,
+let us set the next steps,لنحدد الخطوات التالية,phrases.meeting,,,,,,,,,,,,,
+let us start the meeting,لنبدأ الاجتماع,phrases.meeting,,,,,,,,,,,,,
+let us start with the agenda,لنبدأ بجدول الأعمال,phrases.meeting,,,,,,,,,,,,,
+let us stay on topic,لنبقَ في صلب الموضوع,phrases.meeting,,,,,,,,,,,,,
+let us take a short break,لنأخذ استراحة قصيرة,phrases.meeting,,,,,,,,,,,,,
+let us wrap up the meeting,لننه الاجتماع,phrases.meeting,,,,,,,,,,,,,
+please find the report attached,تجدون التقرير مرفقًا,phrases.meeting,,,,,,,,,,,,,
+thank you for joining us,شكرًا لانضمامكم إلينا,phrases.meeting,,,,,,,,,,,,,
+thank you for your valuable input,شكرا على مساهمتك القيمة,phrases.meeting,,,,,,,,,,,,,
+thanks everyone for joining,شكرا للجميع على الانضمام,phrases.meeting,,,,,,,,,,,,,
+that is all from my side,هذا كل ما لدي,phrases.meeting,,,,,,,,,,,,,
+to sum up,باختصار,phrases.meeting,,,,,,,,,,,,,
+what are our next steps,ما خطواتنا التالية,phrases.meeting,,,,,,,,,,,,,
+you are on mute,الميكروفون مكتوم عندك,phrases.meeting,,,,,,,,,,,,,
+as discussed earlier,كما ناقشنا سابقًا,phrases.message,,,,,,,,,,,,,
+can you send me your location,هل يمكنك إرسال موقعك,phrases.message,,,,,,,,,,,,,
+check your email,تحقق من بريدك الإلكتروني,phrases.message,,,,,,,,,,,,,
+did you get my message,هل وصلتك رسالتي,phrases.message,,,,,,,,,,,,,
+feel free to reach out anytime,لا تتردد في التواصل في أي وقت,phrases.message,,,,,,,,,,,,,
+for your information,للعلم,phrases.message,,,,,,,,,,,,,
+i am on my way,أنا في الطريق,phrases.message,,,,,,,,,,,,,
+"i am running late, please wait",سأتأخر، من فضلك انتظر,phrases.message,,,,,,,,,,,,,
+i have copied my colleague on this email,وضعت زميلي في نسخة هذه الرسالة,phrases.message,,,,,,,,,,,,,
+i hope this email finds you well,أتمنى أن تصلك رسالتي وأنت بخير,phrases.message,,,,,,,,,,,,,
+i just saw your message,رأيت رسالتك للتو,phrases.message,,,,,,,,,,,,,
+i will be there in ten minutes,سأكون هناك خلال عشر دقائق,phrases.message,,,,,,,,,,,,,
+i will call you later,سأتصل بك لاحقًا,phrases.message,,,,,,,,,,,,,
+i will get back to you by tomorrow,سأعود إليك قبل نهاية الغد,phrases.message,,,,,,,,,,,,,
+i will let you know,سأخبرك,phrases.message,,,,,,,,,,,,,
+i will let you know by message,سأخبرك برسالة,phrases.message,,,,,,,,,,,,,
+i will message you tonight,سأراسلك الليلة,phrases.message,,,,,,,,,,,,,
+i will send it now,سأرسله الآن,phrases.message,,,,,,,,,,,,,
+i will send you a photo,سأرسل لك صورة,phrases.message,,,,,,,,,,,,,
+i will text you,سأرسل لك رسالة,phrases.message,,,,,,,,,,,,,
+i will text you later,سأراسلك لاحقا,phrases.message,,,,,,,,,,,,,
+i will write to you later,سأكتب إليك لاحقًا,phrases.message,,,,,,,,,,,,,
+just a quick reminder,مجرد تذكير سريع,phrases.message,,,,,,,,,,,,,
+let me know if you need anything else,أخبرني إن احتجت إلى أي شيء آخر,phrases.message,,,,,,,,,,,,,
+let me know when you are home,أخبرني عندما تصل إلى البيت,phrases.message,,,,,,,,,,,,,
+let us keep in touch,لنبقَ على تواصل,phrases.message,,,,,,,,,,,,,
+let us keep this thread updated,لنبقِ هذه المحادثة محدثة,phrases.message,,,,,,,,,,,,,
+looking forward to hearing from you,أتطلع إلى سماع ردك,phrases.message,,,,,,,,,,,,,
+please call me,اتصل بي من فضلك,phrases.message,,,,,,,,,,,,,
+please confirm receipt of this email,يرجى تأكيد استلام هذه الرسالة,phrases.message,,,,,,,,,,,,,
+please find the file attached,تجد الملف مرفقًا,phrases.message,,,,,,,,,,,,,
+please let me know what works for you,أخبرني من فضلك بما يناسبك,phrases.message,,,,,,,,,,,,,
+please reply,من فضلك أجب,phrases.message,,,,,,,,,,,,,
+please reply when you can,من فضلك رد عندما تستطيع,phrases.message,,,,,,,,,,,,,
+please review the document below,يرجى مراجعة المستند أدناه,phrases.message,,,,,,,,,,,,,
+see you there,نلتقي هناك,phrases.message,,,,,,,,,,,,,
+send me a message,أرسل لي رسالة,phrases.message,,,,,,,,,,,,,
+send me a message when you arrive,أرسل لي رسالة عندما تصل,phrases.message,,,,,,,,,,,,,
+send me the address,أرسل لي العنوان,phrases.message,,,,,,,,,,,,,
+sorry for the late reply,أعتذر عن الرد المتأخر,phrases.message,,,,,,,,,,,,,
+sorry for the late response,أعتذر عن تأخر الرد,phrases.message,,,,,,,,,,,,,
+sorry i missed your call,عذرًا لأنني لم أرد على مكالمتك,phrases.message,,,,,,,,,,,,,
+thank you for reaching out,شكرًا على تواصلك,phrases.message,,,,,,,,,,,,,
+thanks for your message,شكرًا على رسالتك,phrases.message,,,,,,,,,,,,,
+thanks for your quick reply,شكرًا على ردك السريع,phrases.message,,,,,,,,,,,,,
+can we talk later,هل يمكننا التحدث لاحقًا,phrases.office,,,,,,,,,,,,,
+can you handle this task,هل يمكنك تولي هذه المهمة,phrases.office,,,,,,,,,,,,,
+can you review my draft,هل يمكنك مراجعة مسودتي,phrases.office,,,,,,,,,,,,,
+could we move the meeting,هل يمكننا تأجيل الاجتماع,phrases.office,,,,,,,,,,,,,
+could you give me an update,هل يمكنك إخباري بآخر المستجدات,phrases.office,,,,,,,,,,,,,
+could you send me the file,هل يمكنك إرسال الملف إليّ,phrases.office,,,,,,,,,,,,,
+do you have any questions for us,هل لديك أي أسئلة لنا,phrases.office,,,,,,,,,,,,,
+great job on the project,عمل رائع في المشروع,phrases.office,,,,,,,,,,,,,
+how do you handle pressure,كيف تتعامل مع الضغط,phrases.office,,,,,,,,,,,,,
+how soon will i hear back,متى سأسمع منكم,phrases.office,,,,,,,,,,,,,
+i am a fast learner and a team player,أتعلم بسرعة وأعمل جيدا ضمن فريق,phrases.office,,,,,,,,,,,,,
+i am at work,أنا في العمل,phrases.office,,,,,,,,,,,,,
+i am available to start next month,يمكنني البدء الشهر القادم,phrases.office,,,,,,,,,,,,,
+i am busy right now,أنا مشغول الآن,phrases.office,,,,,,,,,,,,,
+i am in a meeting right now,أنا في اجتماع الآن,phrases.office,,,,,,,,,,,,,
+i am very detail-oriented,أهتم بالتفاصيل كثيرًا,phrases.office,,,,,,,,,,,,,
+i am working from home,أعمل من المنزل,phrases.office,,,,,,,,,,,,,
+i am working from home today,أعمل من المنزل اليوم,phrases.office,,,,,,,,,,,,,
+i am working on it now,أعمل عليه الآن,phrases.office,,,,,,,,,,,,,
