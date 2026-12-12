@@ -1,0 +1,27 @@
+PART {part} of {total}
+
+# Task: write vocabulary translations (CSV file)
+
+Below is a CSV. Columns: `english`, `arabic`, `topic`, `ky` = Kyrgyz (Кыргызча), Cyrillic script with ң ө ү.
+
+The ENGLISH text is the source of truth. The `arabic` column is only a hint; if it disagrees with the English, ignore it and translate the English. `topic` tells you the domain (e.g. study.business, phrases.shop_price).
+
+## How to translate (important)
+- Do NOT translate word by word. Give the natural, correct word or expression a native speaker would really use for that meaning in that topic. Respect Kyrgyz grammar, idioms, politeness level, word order and natural collocations (a phrase like "i would like a return ticket" must sound like what a native says at a ticket counter).
+- Pick the right sense using `topic` (a "bank" in study.geography is a river bank, "bat" in sports is not the animal).
+- Use the everyday, common, modern standard word. Avoid rare, literary, dialectal, machine-sounding forms. Established loanwords are fine when that is what native speakers really say.
+- If you are not sure the word or phrase is correct and natural, LEAVE THE CELL EMPTY. Never guess and never fill a similar but different meaning. An empty cell is better than a wrong one.
+- Do not give the same translation to two different English words unless they truly mean the same in that language.
+
+## Rules (strict)
+1. Fill every EMPTY `ky` cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Language notes: Standard literary Kyrgyz as spoken in Kyrgyzstan. Use the Kyrgyz letters ң, ө, ү correctly (never replace them with н, о, у). It must be Kyrgyz, NOT Russian and NOT Kazakh: where a real Kyrgyz word exists use it (e.g. китеп, мектеп); established Russian loanwords that Kyrgyz speakers really say (компьютер, телефон, автобус) are fine. Verbs: the dictionary form ending in -уу/-үү/-оо/-өө as in the existing app data (баруу, жазуу, жеүү). Adjectives and nouns in the base form without case or possessive endings. Common mistakes to avoid: Kazakh spellings (e.g. қ, ғ, ұ), Russian words used when Kyrgyz has its own, and word-for-word calques of English phrases.
+4. Script and spelling: only the standard script of the language; no transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+
+## OUTPUT FORMAT
+Return the completed table as a downloadable **CSV file** (UTF-8) named `{pre}_{part:02d}_of_{total:02d}_completed.csv`. If you cannot attach a file, output only one CSV code block.
+
