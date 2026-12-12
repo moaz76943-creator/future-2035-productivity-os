@@ -1,105 +1,11 @@
 kind,lang,branch,en,word,reason
-word,id,study.verbs_motion,travel,bepergian,word already in the language
-word,id,world.sea_life,turtle sea,penyu,word already in the language
-word,id,world.sports_fitness,coach,pelatih,word already in the language
-word,id,home.doors_windows,door mat,keset,word already in the language
+word,id,study.adverbs,throughout,sepanjang,word already in the language
 word,id,world.common_02,dad,ayah,word already in the language
-word,id,phrases.thanks,do not mention it,sama-sama,word already in the language
-word,id,study.verbs_daily,go to bed,tidur,word already in the language
-word,id,world.hotel_tourism,room,kamar,word already in the language
-word,id,world.buildings_places,university,universitas,word already in the language
-word,id,study.verbs_motion,leave,pergi,word already in the language
-word,id,study.polite_phrases,kind regards,salam hangat,same word as another concept in the topic
-word,id,life.sweets_snacks,ice cream,es krim,word already in the language
-word,id,study.business,market,pasar,word already in the language
-word,id,phrases.thanks,thanks a lot,terima kasih banyak,word already in the language
-word,id,study.polite_phrases,i would be most grateful,saya akan sangat berterima kasih,same word as another concept in the topic
-word,id,phrases.emergency,do you have a first-aid kit,apakah ada kotak p3k,digits
-word,id,phrases.feel,i am a little nervous,saya sedikit gugup,same word as another concept in the topic
-word,id,phrases.meeting,to sum up,singkatnya,blocked by content rules
-word,id,phrases.intro,pleased to meet you,senang bertemu Anda,word already in the language
+word,id,study.adverbs,else,lagi,word already in the language
+word,id,world.common_02,hit,memukul,word already in the language
+word,id,world.common_02,deal,kesepakatan,word already in the language
 word,ar,x,think about the long-term benefits,فكر في الفوائد بعيدة المدى,blocked (Arabic rules)
-word,id,phrases.weather,it looks like it is going to rain,sepertinya akan turun hujan,same word as another concept in the topic
-word,id,phrases.hello_bye,it was great seeing you,senang bertemu Anda,word already in the language
-word,id,phrases.hello_bye,enjoy the rest of your day,semoga hari Anda menyenangkan,word already in the language
-word,id,study.polite_phrases,i am at your service,saya siap membantu Anda,same word as another concept in the topic
-word,id,phrases.request,could you do me a favor,bisakah Anda membantu saya,word already in the language
-word,id,study.polite_phrases,best regards,salam hangat,same word as another concept in the topic
-word,id,study.phone_comm,text message,pesan singkat,blocked by content rules
-word,id,phrases.reply,actually,sebenarnya,same word as another concept in the topic
-word,id,study.verbs_motion,run,berlari,word already in the language
-word,id,home.furniture,coffee table,meja kopi,word already in the language
-word,id,study.phone_comm,speaker phone,pengeras suara,word already in the language
-word,id,phrases.hello_bye,good to see you,senang bertemu Anda,word already in the language
-word,id,phrases.hello_bye,it was nice to see you,senang bertemu Anda,word already in the language
-word,id,phrases.wishes,you have got this,Anda pasti bisa,same word as another concept in the topic
-word,id,phrases.time_plans,what time is it now,pukul berapa sekarang,same word as another concept in the topic
-word,id,phrases.shop_price,how much is it,berapa harganya,same word as another concept in the topic
-word,id,phrases.wishes,i wish you all the best,semoga sukses selalu,same word as another concept in the topic
-word,id,phrases.hello_bye,how have you been,apa kabar,word already in the language
-word,id,phrases.invite,do you want to come,apakah Anda ingin ikut,same word as another concept in the topic
-word,id,phrases.hotel,"i would like to check in, please",saya ingin mendaftar masuk,same word as another concept in the topic
-word,id,phrases.hello_bye,it was nice talking to you,senang mengobrol dengan Anda,same word as another concept in the topic
-word,id,phrases.request,would you be able to help me,bisakah Anda membantu saya,word already in the language
-word,id,phrases.hello_bye,how are you doing,apa kabar,word already in the language
-word,id,phrases.smalltalk,how was your day,bagaimana hari Anda,same word as another concept in the topic
-word,id,study.quantities,some,beberapa,same word as another concept in the topic
-word,id,phrases.reply,sure thing,tentu saja,word already in the language
-word,id,phrases.thanks,many thanks,terima kasih banyak,word already in the language
-word,id,phrases.eat_bill,could we pay separately,bisakah kami bayar terpisah,same word as another concept in the topic
-word,id,world.safety,no entry,dilarang masuk,same word as another concept in the topic
-word,id,world.buildings_places,market place,pasar,word already in the language
-word,id,study.polite_phrases,with kind regards,salam hangat,same word as another concept in the topic
-word,id,world.environment,trash can,tempat sampah,word already in the language
-word,id,study.quantities,many,banyak,same word as another concept in the topic
-word,id,study.polite_phrases,i would be pleased to help,saya senang membantu,same word as another concept in the topic
-word,id,phrases.opinion,in my opinion,menurut saya,same word as another concept in the topic
-word,id,phrases.language_help,how do you say thanks in your language,bagaimana cara bilang terima kasih,same word as another concept in the topic
-word,id,life.relationships,boy,anak laki-laki,word already in the language
-word,id,world.materials,gold,emas,word already in the language
-word,id,life.hobbies,reading,membaca,word already in the language
-word,id,study.verbs_daily,stand,berdiri,word already in the language
-word,id,study.opposites,fast,cepat,word already in the language
-word,id,world.shapes_sizes,size,ukuran,word already in the language
-word,id,life.restaurant,cup,cangkir,word already in the language
-word,id,home.furniture,dressing table,meja rias,word already in the language
-word,id,common.verbs,increase,meningkatkan,word already in the language
-word,id,study.quantities,few,sedikit,same word as another concept in the topic
-word,id,world.safety,first aid kit,kotak P3K,digits
-word,id,phrases.reply,however,namun,word already in the language
-word,id,study.questions_pron,anything,apa saja,same word as another concept in the topic
-word,id,phrases.weather,it is freezing outside,di luar dingin sekali,same word as another concept in the topic
-word,id,phrases.meeting,let us get started,mari kita mulai,same word as another concept in the topic
-word,id,phrases.airport,i missed my connection,saya ketinggalan penerbangan lanjutan,same word as another concept in the topic
-word,id,life.hobbies,writing,menulis,word already in the language
-word,id,study.business,goal,tujuan,word already in the language
-word,id,world.common_01,rock,batu,word already in the language
-word,id,home.bedding_laundry,washing machine,mesin cuci,word already in the language
-word,id,home.living,power outlet,stopkontak,word already in the language
-word,id,study.calendar,summer,musim panas,word already in the language
-word,id,life.appearance,strong,kuat,word already in the language
-word,id,study.prepositions,above,di atas,word already in the language
-word,id,world.common_01,private,pribadi,same word as another concept in the topic
-word,id,world.space,star,bintang,word already in the language
-word,id,study.calendar,hour,jam,word already in the language
-word,id,phrases.call,please hold on,mohon tunggu sebentar,same word as another concept in the topic
-word,id,phrases.routine_talk,i read before bed,saya membaca sebelum tidur,same word as another concept in the topic
-word,id,study.polite_phrases,i would be most appreciative,saya akan sangat berterima kasih,same word as another concept in the topic
-word,id,phrases.shop_try,i try to walk ten thousand steps a day,saya berusaha berjalan 10.000 langkah sehari,digits
-word,id,phrases.hello_bye,until next time,sampai jumpa lagi,same word as another concept in the topic
-word,id,phrases.transport,watch out,hati-hati,word already in the language
-word,id,phrases.routine_talk,i have lunch at noon,saya makan siang pada tengah hari,same word as another concept in the topic
-word,id,phrases.wishes,happy new year,selamat tahun baru,same word as another concept in the topic
-word,id,study.prepositions,through,melalui,same word as another concept in the topic
-word,id,home.house_rooms,living room,ruang tamu,word already in the language
-word,id,phrases.wishes,enjoy your vacation,selamat berlibur,same word as another concept in the topic
-word,id,world.shapes_sizes,long,panjang,word already in the language
-word,id,phrases.wishes,wishing you a speedy recovery,semoga lekas sembuh,same word as another concept in the topic
-word,id,study.verbs_daily,find,menemukan,word already in the language
-word,id,world.safety,help,tolong,word already in the language
-word,id,study.questions_pron,another,yang lain,same word as another concept in the topic
-word,id,phrases.wishes,wishing you continued success,semoga sukses selalu,same word as another concept in the topic
-word,id,phrases.weather,bring an umbrella,bawa payung,same word as another concept in the topic
-word,id,study.prepositions,during,selama,word already in the language
-word,id,world.buildings_places,house,rumah,word already in the language
-word,id,study.adverbs,again,lagi,same word as another concept in the topic
+word,id,world.common_02,mind,pikiran,word already in the language
+word,id,world.common_02,figure,angka,word already in the language
+word,id,world.common_02,record,catatan,word already in the language
+word,id,world.common_02,last,terakhir,word already in the language
