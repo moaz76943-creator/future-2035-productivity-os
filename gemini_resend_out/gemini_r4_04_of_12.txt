@@ -1,0 +1,173 @@
+PART 4 of 12
+
+# Task: write vocabulary translations (CSV file)
+
+Below is a CSV. Columns: `english`, `arabic`, `topic`, then one column per language code:
+- `pa` = Punjabi (Gurmukhi script, India)
+- `te` = Telugu
+- `mr` = Marathi
+- `ta` = Tamil
+- `kn` = Kannada
+- `gu` = Gujarati
+- `ml` = Malayalam
+- `uz` = Uzbek (Latin)
+- `kk` = Kazakh (Cyrillic)
+- `ne` = Nepali
+- `hy` = Armenian (Eastern)
+- `ka` = Georgian
+- `mn` = Mongolian (Cyrillic, Khalkha)
+
+The ENGLISH text is the source of truth. The `arabic` column is only a hint; if it disagrees with the English, ignore it and translate the English. `topic` tells you the domain (e.g. study.business, phrases.shop_price).
+
+## How to translate (important)
+- Do NOT translate word by word. Give the natural, correct word or expression a native speaker would really use for that meaning in that topic. Respect each language's own grammar, idioms, politeness level, word order, and natural collocations (e.g. a phrase like "i would like a return ticket" must sound like what a native says at a ticket counter).
+- Pick the right sense using `topic` (a "bank" in study.geography is a river bank, "bat" in sports is not the animal).
+- Use the everyday, common, modern standard word. Avoid rare, literary, dialectal, or machine-sounding forms. Established loanwords are fine when that is what native speakers really say.
+- If you are not sure the word or phrase is correct and natural, LEAVE THE CELL EMPTY. Never guess and never fill a similar but different meaning. An empty cell is better than a wrong one.
+
+## Quality requirements for this round (read carefully, accuracy matters more than speed)
+- The target is 100% correct, natural translations. Translate the MEANING, never word by word and never by sound. Think about how a native speaker of that language would really say it in everyday speech, and respect the language's own grammar, register and politeness level.
+- If an English word has several meanings, use the most common everyday meaning (the `topic` column gives the part of speech: study.verbs_daily = verb, study.adjectives = adjective, study.adverbs = adverb, world.common_02 = noun or general word).
+- One concept = one natural word whenever the language has one. Give a short phrase (max 3 words) only when the language truly has no single word. Never write an explanation or definition in a cell.
+- LEAVE THE CELL EMPTY (do not guess) for: personal names, place names, company or brand names, abbreviations, internet slang, English-only interjections, swear words and insults, sexual content, graphic violence, religious terms, and any word you are not 100% sure about in that language. An empty cell is always better than a wrong one.
+- Do not transliterate the English word into the local script unless that transliteration is really the normal everyday word native speakers use (for example computer, radio, taxi). If a native word exists, use the native word.
+- Two different English words must not get the same translation unless they are real synonyms.
+- Each cell uses only that language's own script (Uzbek: Latin letters with the plain apostrophe ' for oʻ gʻ; Kazakh and Mongolian: Cyrillic; Armenian, Georgian, Gurmukhi, Telugu, Devanagari (mr, ne), Tamil, Kannada, Gujarati, Malayalam: their own scripts). No mixing of scripts inside one cell.
+- Kazakh: Kazakh Cyrillic letters (ә ғ қ ң ө ұ ү һ і). Mongolian: Khalkha Cyrillic (ө ү). Nepali and Marathi are different languages: do not copy one into the other. Telugu, Kannada, Tamil and Malayalam are different: do not copy between them.
+
+## Rules (strict)
+0. Never give two different English words the same translation unless they are true synonyms; if only one fits, leave the other empty. Never use a question mark of any kind (including the Armenian mark ՞). Use only each language's own script: no Hebrew, Telugu, Latin letters inside other scripts.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+
+## OUTPUT FORMAT
+Return the completed table as a downloadable **CSV file** (UTF-8) named `gemini_r4_04_of_12_completed.csv`. If you cannot attach a file, output only one CSV code block.
+
+## The CSV to complete
+
+english,arabic,topic,pa,te,mr,ta,kn,gu,ml,uz,kk,ne,hy,ka,mn
+we have a deal,اتفقنا,phrases.shop_price,,,,,,,,,,,,,
+what if we try it this way,ماذا لو جربنا بهذه الطريقة,phrases.shop_price,,,,,,,,,,,,,
+what is the final price,ما السعر النهائي,phrases.shop_price,,,,,,,,,,,,,
+what is the price,كم السعر,phrases.shop_price,,,,,,,,,,,,,
+what is the total price,ما السعر الإجمالي,phrases.shop_price,,,,,,,,,,,,,
+can i try it on,هل يمكنني تجربته,phrases.shop_try,,,,,,,,,,,,,
+can i try this on,هل يمكنني تجربة هذا,phrases.shop_try,,,,,,,,,,,,,
+consistency is the key to fitness,الاستمرارية مفتاح اللياقة,phrases.shop_try,,,,,,,,,,,,,
+could i return it,هل يمكنني إرجاعه,phrases.shop_try,,,,,,,,,,,,,
+do you have a smaller size,هل لديكم مقاس أصغر,phrases.shop_try,,,,,,,,,,,,,
+do you have it in another color,هل لديكم لون آخر,phrases.shop_try,,,,,,,,,,,,,
+do you have it in black,هل لديكم منه باللون الأسود,phrases.shop_try,,,,,,,,,,,,,
+i am trying to eat healthier,أحاول تناول طعام أكثر صحة,phrases.shop_try,,,,,,,,,,,,,
+i am trying to stay in shape,أحاول المحافظة على لياقتي,phrases.shop_try,,,,,,,,,,,,,
+i like the color,يعجبني اللون,phrases.shop_try,,,,,,,,,,,,,
+i need a different size,أحتاج إلى مقاس آخر,phrases.shop_try,,,,,,,,,,,,,
+i need a warm winter coat,أحتاج إلى معطف شتوي دافئ,phrases.shop_try,,,,,,,,,,,,,
+i prefer casual clothes,أفضل الملابس غير الرسمية,phrases.shop_try,,,,,,,,,,,,,
+i try to walk ten thousand steps a day,أحاول أن أمشي عشرة آلاف خطوة يوميا,phrases.shop_try,,,,,,,,,,,,,
+i will think about it,سأفكر في الأمر,phrases.shop_try,,,,,,,,,,,,,
+i would like to exchange this,أود استبدال هذا,phrases.shop_try,,,,,,,,,,,,,
+is it machine washable,هل يمكن غسله بالغسالة,phrases.shop_try,,,,,,,,,,,,,
+is there a dress code,هل هناك زي محدد,phrases.shop_try,,,,,,,,,,,,,
+it does not fit,لا يناسب مقاسي,phrases.shop_try,,,,,,,,,,,,,
+it does not suit me,هذا لا يناسبني,phrases.shop_try,,,,,,,,,,,,,
+it fits perfectly,يناسبني تمامًا,phrases.shop_try,,,,,,,,,,,,,
+it fits well,مقاسه مناسب,phrases.shop_try,,,,,,,,,,,,,
+it is a little short,إنه قصير قليلا,phrases.shop_try,,,,,,,,,,,,,
+it is just right,إنه مناسب تماما,phrases.shop_try,,,,,,,,,,,,,
+it is too loose,إنه واسع جدا,phrases.shop_try,,,,,,,,,,,,,
+it looks nice,يبدو جميلًا,phrases.shop_try,,,,,,,,,,,,,
+let us try something new,لنجرب شيئًا جديدًا,phrases.shop_try,,,,,,,,,,,,,
+put on your jacket,ارتدِ سترتك,phrases.shop_try,,,,,,,,,,,,,
+the color is too bright,اللون ساطع جدًا,phrases.shop_try,,,,,,,,,,,,,
+what should i wear tonight,ماذا أرتدي الليلة,phrases.shop_try,,,,,,,,,,,,,
+where are the fitting rooms,أين غرف القياس,phrases.shop_try,,,,,,,,,,,,,
+where can i try this on,أين يمكنني تجربة هذا,phrases.shop_try,,,,,,,,,,,,,
+zip up your coat,أغلق سحاب معطفك,phrases.shop_try,,,,,,,,,,,,,
+are there tickets left,هل بقيت تذاكر,phrases.sights,,,,,,,,,,,,,
+can i take photos here,هل يمكنني التقاط صور هنا,phrases.sights,,,,,,,,,,,,,
+can i take pictures here,هل يمكنني التقاط صور هنا,phrases.sights,,,,,,,,,,,,,
+can we take a photo here,هل يمكننا التصوير هنا,phrases.sights,,,,,,,,,,,,,
+how long does the tour take,كم تستغرق الجولة,phrases.sights,,,,,,,,,,,,,
+how long is the tour,كم تستغرق الجولة,phrases.sights,,,,,,,,,,,,,
+how old is this place,كم عمر هذا المكان,phrases.sights,,,,,,,,,,,,,
+i really enjoyed visiting this city,استمتعت كثيرا بزيارة هذه المدينة,phrases.sights,,,,,,,,,,,,,
+is it open on sundays,هل هو مفتوح أيام الأحد,phrases.sights,,,,,,,,,,,,,
+is it open today,هل هو مفتوح اليوم,phrases.sights,,,,,,,,,,,,,
+is photography allowed here,هل التصوير مسموح هنا,phrases.sights,,,,,,,,,,,,,
+is the guided tour worth it,هل الجولة المصحوبة بمرشد تستحق,phrases.sights,,,,,,,,,,,,,
+is there a map,هل توجد خريطة,phrases.sights,,,,,,,,,,,,,
+is there an audio guide,هل يوجد مرشد صوتي,phrases.sights,,,,,,,,,,,,,
+is there an entrance fee,هل هناك رسوم دخول,phrases.sights,,,,,,,,,,,,,
+is this a good place for photos,هل هذا مكان جيد للتصوير,phrases.sights,,,,,,,,,,,,,
+what is that building called,ما اسم ذلك المبنى,phrases.sights,,,,,,,,,,,,,
+what is the best way to get there,ما أفضل طريقة للوصول إلى هناك,phrases.sights,,,,,,,,,,,,,
+what is the history of this place,ما تاريخ هذا المكان,phrases.sights,,,,,,,,,,,,,
+what is this place famous for,بماذا يشتهر هذا المكان,phrases.sights,,,,,,,,,,,,,
+what time does the museum open,متى يفتح المتحف,phrases.sights,,,,,,,,,,,,,
+where can i buy souvenirs,أين يمكنني شراء الهدايا التذكارية,phrases.sights,,,,,,,,,,,,,
+where can i buy tickets,أين يمكنني شراء التذاكر,phrases.sights,,,,,,,,,,,,,
+where is the best view,أين أفضل إطلالة,phrases.sights,,,,,,,,,,,,,
+where is the best viewpoint,أين أفضل نقطة للمشاهدة,phrases.sights,,,,,,,,,,,,,
+where is the park,أين الحديقة,phrases.sights,,,,,,,,,,,,,
+are you from here,هل أنت من هنا,phrases.smalltalk,,,,,,,,,,,,,
+did you sleep well,هل نمت جيدًا,phrases.smalltalk,,,,,,,,,,,,,
+do you come here often,هل تأتي إلى هنا كثيرًا,phrases.smalltalk,,,,,,,,,,,,,
+do you like it here,هل يعجبك المكان هنا,phrases.smalltalk,,,,,,,,,,,,,
+have you been to this area before,هل زرت هذه المنطقة من قبل,phrases.smalltalk,,,,,,,,,,,,,
+how have things been with you lately,كيف كانت أمورك مؤخرًا,phrases.smalltalk,,,,,,,,,,,,,
+how is work going,كيف يسير العمل,phrases.smalltalk,,,,,,,,,,,,,
+how is your day going,كيف يسير يومك,phrases.smalltalk,,,,,,,,,,,,,
+how is your family,كيف حال عائلتك,phrases.smalltalk,,,,,,,,,,,,,
+how is your family doing,كيف حال عائلتك,phrases.smalltalk,,,,,,,,,,,,,
+how was the traffic today,كيف كان الزحام اليوم,phrases.smalltalk,,,,,,,,,,,,,
+how was your day,كيف كان يومك,phrases.smalltalk,,,,,,,,,,,,,
+how was your trip,كيف كانت رحلتك,phrases.smalltalk,,,,,,,,,,,,,
+i have not seen you in ages,لم أرك منذ زمن طويل,phrases.smalltalk,,,,,,,,,,,,,
+i hope you are doing well,أتمنى أن تكون بخير,phrases.smalltalk,,,,,,,,,,,,,
+i know what you mean,أفهم ما تقصد,phrases.smalltalk,,,,,,,,,,,,,
+it is a lovely day today,إنه يوم جميل اليوم,phrases.smalltalk,,,,,,,,,,,,,
+it is a small world,العالم صغير,phrases.smalltalk,,,,,,,,,,,,,
+it is nice here,المكان جميل هنا,phrases.smalltalk,,,,,,,,,,,,,
+speaking of which,بمناسبة هذا الموضوع,phrases.smalltalk,,,,,,,,,,,,,
+tell me more,أخبرني المزيد,phrases.smalltalk,,,,,,,,,,,,,
+that makes sense,هذا منطقي,phrases.smalltalk,,,,,,,,,,,,,
+what a beautiful day,يا له من يوم جميل,phrases.smalltalk,,,,,,,,,,,,,
+what a coincidence,يا لها من مصادفة,phrases.smalltalk,,,,,,,,,,,,,
+what are your plans for today,ما خططك لهذا اليوم,phrases.smalltalk,,,,,,,,,,,,,
+what brings you here,ما الذي جاء بك إلى هنا,phrases.smalltalk,,,,,,,,,,,,,
+what do you do for fun,ماذا تفعل للتسلية,phrases.smalltalk,,,,,,,,,,,,,
+what do you do in your free time,ماذا تفعل في وقت فراغك,phrases.smalltalk,,,,,,,,,,,,,
+what do you do on weekends,ماذا تفعل في عطلات نهاية الأسبوع,phrases.smalltalk,,,,,,,,,,,,,
+what do you like to do,ماذا تحب أن تفعل,phrases.smalltalk,,,,,,,,,,,,,
+what do you think of this city,ما رأيك في هذه المدينة,phrases.smalltalk,,,,,,,,,,,,,
+what have you been up to,ماذا كنت تفعل مؤخرًا,phrases.smalltalk,,,,,,,,,,,,,
+excuse me for a moment,اعذرني لحظة,phrases.sorry,,,,,,,,,,,,,
+i am so sorry,أعتذر بشدة,phrases.sorry,,,,,,,,,,,,,
+i am sorry about yesterday,أعتذر عن أمس,phrases.sorry,,,,,,,,,,,,,
+i apologize for the misunderstanding,أعتذر عن سوء الفهم,phrases.sorry,,,,,,,,,,,,,
+i did not hear you properly,لم أسمعك جيدا,phrases.sorry,,,,,,,,,,,,,
+i made a mistake,لقد أخطأت,phrases.sorry,,,,,,,,,,,,,
+i owe you an apology,أدين لك باعتذار,phrases.sorry,,,,,,,,,,,,,
+it was my fault,كان ذلك خطأي,phrases.sorry,,,,,,,,,,,,,
+it was my mistake,كان ذلك خطئي,phrases.sorry,,,,,,,,,,,,,
+my apologies for the mix-up,أعتذر عن الخلط,phrases.sorry,,,,,,,,,,,,,
+please forgive me,أرجو أن تسامحني,phrases.sorry,,,,,,,,,,,,,
+sorry for the noise,آسف على الضجة,phrases.sorry,,,,,,,,,,,,,
+sorry i am late,أعتذر عن التأخر,phrases.sorry,,,,,,,,,,,,,
+sorry to bother you,أعتذر عن الإزعاج,phrases.sorry,,,,,,,,,,,,,
+sorry to keep you waiting,أعتذر عن الانتظار,phrases.sorry,,,,,,,,,,,,,
+"sorry, i made a mistake",أعتذر، لقد أخطأت,phrases.sorry,,,,,,,,,,,,,
+that was not my intention,لم يكن هذا قصدي,phrases.sorry,,,,,,,,,,,,,
+can you help me with this app,هل يمكنك مساعدتي في هذا التطبيق,phrases.tech,,,,,,,,,,,,,
+can you restart the computer,هل يمكنك إعادة تشغيل الحاسوب,phrases.tech,,,,,,,,,,,,,
+could you help me connect to the wifi,هل يمكنك مساعدتي في الاتصال بالواي فاي,phrases.tech,,,,,,,,,,,,,
+do you have a charger i can borrow,هل لديك شاحن يمكنني استخدامه,phrases.tech,,,,,,,,,,,,,
+how do i connect to the printer,كيف أتصل بالطابعة,phrases.tech,,,,,,,,,,,,,
+how do i connect to the wi-fi,كيف أتصل بشبكة الواي فاي,phrases.tech,,,,,,,,,,,,,
+how do i reset the password,كيف أعيد تعيين كلمة المرور,phrases.tech,,,,,,,,,,,,,
