@@ -73,13 +73,13 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | my | 1073 | 1 | 3 | pron: written pronunciation is not allowed |
 | th | 8697 | 0 | 103 | home.appliances.th_0049_a1: duplicate of home.appliances.television |
 | ti | 784 | 1 | 3 | pron: written pronunciation is not allowed |
-| en | 10535 | 1 | 2 | home.appliances.three_d_printer: digits |
+| en | 10536 | 1 | 2 | home.appliances.three_d_printer: digits |
 | eo | 732 | 1 | 2 | pron: written pronunciation is not allowed |
 | ja | 7941 | 0 | 40 | home.appliances.ja_0050: duplicate of home.appliances.fan |
 | af | 7414 | 0 | 20 | advanced_topics.society_and_tech.af_1: longer than 48 characters |
 | ca | 7813 | 0 | 20 | advanced_topics.society_and_tech.ca_1: longer than 48 characters |
 | az | 7363 | 0 | 19 | advanced_topics.society_and_tech.az_1: punctuation at the edge |
-| hi | 8486 | 0 | 17 | home.colors.maroon: duplicate of home.colors.crimson |
+| hi | 8479 | 0 | 17 | home.colors.maroon: duplicate of home.colors.crimson |
 | be | 7380 | 0 | 16 | advanced_topics.society_and_tech.be_1: punctuation at the edge |
 | bs | 7799 | 0 | 15 | advanced_topics.society_and_tech.bs_1: punctuation at the edge |
 | id | 10519 | 0 | 14 | home.kitchen.teapot: duplicate of home.kitchen.pitcher |

@@ -1,4 +1,8 @@
 {
+ "home.appliances.hi_0112_a2": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "बालसुखानेकीमशीन"
+ },
  "home.bedding_laundry.prayer_mat": "जानमाज़",
  "home.electronics.power_bank": "पावर बैंक",
  "home.house_rooms.prayer_room": "नमाज़ का कमरा",
@@ -15,10 +19,22 @@
  "life.shopping.tax": "कर",
  "phrases.dir_ask.cross_the_street": "सड़क पार कीजिए",
  "phrases.intro.how_do_you_spell_your_name": "आपके नाम की वर्तनी क्या है",
+ "phrases.intro.i_am_a_student_here": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "यहाँ पढ़ाई चल रही है"
+ },
  "phrases.language_help.can_you_spell_that_for_me": "क्या इसकी वर्तनी बताई जा सकती है",
+ "phrases.office.i_will_get_back_to_you_on_that": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "इस बारे में बता दिया जाएगा"
+ },
  "phrases.shop_find.check_the_expiration_date": "समाप्ति तिथि देख लीजिए",
  "phrases.time_plans.what_is_today_s_date": "आज कौन सी तारीख़ है",
  "study.business.bank_account": "बैंक खाता",
+ "study.business.business_card": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "व्यापार कार्ड"
+ },
  "study.business.investment": "निवेश",
  "study.business.loan": "ऋण",
  "study.business.tax_payment": "कर",
@@ -27,6 +43,10 @@
  "study.calendar.eid_al_fitr": "ईद-उल-फ़ित्र",
  "study.calendar.ramadan": "रमज़ान",
  "study.computing.online_banking": "ऑनलाइन बैंकिंग",
+ "study.core_verbs.hi_0458_a2": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "नियोजनकरना"
+ },
  "study.documents.bank_statement": "बैंक विवरण",
  "study.documents.tax_form": "कर फ़ॉर्म",
  "study.subjects.politics": "राजनीति",
