@@ -1646,6 +1646,12 @@
    "en": "snail",
    "note": ""
   },
+  "stick": {
+   "ar": "",
+   "emoji": "",
+   "en": "stick",
+   "note": ""
+  },
   "strip": {
    "ar": "شريط",
    "emoji": "",
@@ -2462,6 +2468,12 @@
    "en": "projector",
    "note": "device that shows images or video on a wall or screen"
   },
+  "radiator": {
+   "ar": "",
+   "emoji": "",
+   "en": "radiator",
+   "note": ""
+  },
   "refrigerator": {
    "ar": "ثلاجة",
    "emoji": "",
@@ -2579,6 +2591,12 @@
    "emoji": "🗑️",
    "en": "trash compactor",
    "note": "Machine that compresses household rubbish into a smaller vol"
+  },
+  "vacuum": {
+   "ar": "",
+   "emoji": "",
+   "en": "vacuum",
+   "note": ""
   },
   "vacuum_cleaner": {
    "ar": "مكنسة كهربائية",
@@ -3239,6 +3257,12 @@
    "en": "clothesline",
    "note": ""
   },
+  "comforter": {
+   "ar": "",
+   "emoji": "",
+   "en": "comforter",
+   "note": ""
+  },
   "detergent": {
    "ar": "منظف غسيل",
    "emoji": "",
@@ -3803,6 +3827,12 @@
    "emoji": "👟",
    "en": "shoe rack",
    "note": "frame for storing shoes"
+  },
+  "side_table": {
+   "ar": "",
+   "emoji": "",
+   "en": "side table",
+   "note": ""
   },
   "skylight": {
    "emoji": "🪟",
@@ -4695,6 +4725,12 @@
    "en": "bright",
    "note": ""
   },
+  "bulb": {
+   "ar": "",
+   "emoji": "",
+   "en": "bulb",
+   "note": ""
+  },
   "candle": {
    "ar": "شمعة",
    "emoji": "",
@@ -4929,6 +4965,12 @@
    "ar": "جرس الباب",
    "emoji": "",
    "en": "doorbell",
+   "note": ""
+  },
+  "doormat": {
+   "ar": "",
+   "emoji": "",
+   "en": "doormat",
    "note": ""
   },
   "doorstep": {
@@ -7191,6 +7233,12 @@
    "en": "utility room",
    "note": "a room for household appliances like boilers and washers"
   },
+  "vault": {
+   "ar": "",
+   "emoji": "",
+   "en": "vault",
+   "note": ""
+  },
   "veranda": {
    "ar": "شرفة مظللة",
    "emoji": "",
@@ -7436,6 +7484,12 @@
    "ar": "مطبخ",
    "emoji": "",
    "en": "kitchen",
+   "note": ""
+  },
+  "kitchen_cabinet": {
+   "ar": "",
+   "emoji": "",
+   "en": "kitchen cabinet",
    "note": ""
   },
   "kitchen_counter": {
@@ -8969,6 +9023,12 @@
    "en": "dimples",
    "note": ""
   },
+  "elderly": {
+   "ar": "",
+   "emoji": "",
+   "en": "elderly",
+   "note": ""
+  },
   "face": {
    "ar": "وجه",
    "emoji": "",
@@ -9065,6 +9125,12 @@
    "en": "short",
    "note": ""
   },
+  "slim": {
+   "ar": "",
+   "emoji": "",
+   "en": "slim",
+   "note": ""
+  },
   "smile": {
    "ar": "ابتسامة",
    "emoji": "",
@@ -9105,6 +9171,12 @@
    "ar": "وزن",
    "emoji": "",
    "en": "weight",
+   "note": ""
+  },
+  "well_dressed": {
+   "ar": "",
+   "emoji": "",
+   "en": "well dressed",
    "note": ""
   },
   "wrinkle": {
@@ -9887,6 +9959,12 @@
    "en": "scar",
    "note": ""
   },
+  "shin": {
+   "ar": "",
+   "emoji": "",
+   "en": "shin",
+   "note": ""
+  },
   "shoulder": {
    "ar": "كتف",
    "emoji": "",
@@ -10257,6 +10335,12 @@
    "en": "flip flops",
    "note": ""
   },
+  "flipflops": {
+   "ar": "",
+   "emoji": "",
+   "en": "flipflops",
+   "note": ""
+  },
   "garment": {
    "emoji": "",
    "en": "garment",
@@ -10420,6 +10504,12 @@
    "en": "neckerchief",
    "note": "square cloth worn around neck"
   },
+  "necktie": {
+   "ar": "",
+   "emoji": "",
+   "en": "necktie",
+   "note": ""
+  },
   "nightgown": {
    "ar": "قميص نوم",
    "emoji": "",
@@ -10513,6 +10603,12 @@
    "en": "scarf",
    "note": ""
   },
+  "school_uniform": {
+   "ar": "",
+   "emoji": "",
+   "en": "school uniform",
+   "note": ""
+  },
   "shawl": {
    "ar": "شال",
    "emoji": "",
@@ -10588,6 +10684,12 @@
    "ar": "جوارب",
    "emoji": "",
    "en": "socks",
+   "note": ""
+  },
+  "sports_shoes": {
+   "ar": "",
+   "emoji": "",
+   "en": "sports shoes",
    "note": ""
   },
   "sportswear": {
@@ -10861,6 +10963,12 @@
    "ar": "يعجن",
    "emoji": "",
    "en": "knead",
+   "note": ""
+  },
+  "marinate": {
+   "ar": "",
+   "emoji": "",
+   "en": "marinate",
    "note": ""
   },
   "mix": {
@@ -11568,6 +11676,11 @@
    "en": "brie",
    "note": "Soft cow's milk cheese with an edible white rind"
   },
+  "brioche": {
+   "emoji": "🍞",
+   "en": "brioche",
+   "note": "rich, slightly sweet French bread made with butter and eggs"
+  },
   "brown_bread": {
    "ar": "خبز أسمر",
    "emoji": "",
@@ -11596,6 +11709,11 @@
    "emoji": "",
    "en": "cake",
    "note": ""
+  },
+  "camembert": {
+   "emoji": "🧀",
+   "en": "camembert",
+   "note": "soft, creamy French cheese with a white edible rind"
   },
   "cannoli": {
    "emoji": "🍩",
@@ -11640,6 +11758,11 @@
    "emoji": "🍰",
    "en": "cheesecake",
    "note": "Baked dessert with a cream cheese base"
+  },
+  "ciabatta": {
+   "emoji": "🥖",
+   "en": "ciabatta",
+   "note": "Italian white bread with a crisp crust and airy interior"
   },
   "clotted_cream": {
    "emoji": "🥛",
@@ -11743,6 +11866,11 @@
    "en": "flour",
    "note": ""
   },
+  "focaccia": {
+   "emoji": "🫓",
+   "en": "focaccia",
+   "note": "flat Italian oven-baked bread topped with olive oil and herb"
+  },
   "fondant": {
    "emoji": "🍰",
    "en": "fondant",
@@ -11796,6 +11924,11 @@
    "emoji": "🧀",
    "en": "gouda",
    "note": "Semi-hard Dutch cheese with a sweet, nutty flavor"
+  },
+  "halloumi": {
+   "emoji": "🧀",
+   "en": "halloumi",
+   "note": "firm, salty cheese that holds its shape when grilled or frie"
   },
   "icing": {
    "emoji": "🍬",
@@ -12012,6 +12145,11 @@
   }
  },
  "life.drinks": {
+  "affogato": {
+   "emoji": "☕",
+   "en": "affogato",
+   "note": "hot espresso poured over a scoop of vanilla ice cream"
+  },
   "almond_milk": {
    "emoji": "🌰",
    "en": "almond milk",
@@ -12032,6 +12170,16 @@
    "emoji": "🥛",
    "en": "ayran",
    "note": "Salty yogurt drink diluted with water"
+  },
+  "barley_water": {
+   "emoji": "🥤",
+   "en": "barley water",
+   "note": "mild, soothing drink made by simmering barley"
+  },
+  "beverage": {
+   "emoji": "🥤",
+   "en": "beverage",
+   "note": "formal term for any drinkable liquid"
   },
   "black_tea": {
    "ar": "شاي أسود",
@@ -12062,6 +12210,11 @@
    "en": "cappuccino",
    "note": "Espresso with steamed milk and foam"
   },
+  "carafe": {
+   "emoji": "🫙",
+   "en": "carafe",
+   "note": "open-topped glass vessel for serving drinks"
+  },
   "cardamom_tea": {
    "ar": "شاي بالهيل",
    "emoji": "",
@@ -12078,6 +12231,11 @@
    "emoji": "🥜",
    "en": "cashew milk",
    "note": "Plant milk made from cashew nuts"
+  },
+  "chamomile_tea": {
+   "emoji": "🫖",
+   "en": "chamomile tea",
+   "note": "calming herbal infusion made from dried flowers"
   },
   "cocoa": {
    "ar": "كاكاو",
@@ -12118,6 +12276,11 @@
    "emoji": "",
    "en": "cold water",
    "note": ""
+  },
+  "cortado": {
+   "emoji": "☕",
+   "en": "cortado",
+   "note": "espresso balanced with an equal amount of warm milk"
   },
   "cucumber_water": {
    "emoji": "🥒",
@@ -12213,6 +12376,11 @@
    "emoji": "",
    "en": "herbal tea",
    "note": ""
+  },
+  "hibiscus_tea": {
+   "emoji": "🫖",
+   "en": "hibiscus tea",
+   "note": "tart, ruby-red herbal drink served hot or cold"
   },
   "horchata": {
    "emoji": "🥛",
@@ -12343,6 +12511,11 @@
    "en": "oat milk",
    "note": "Plant-based milk made from oats"
   },
+  "oolong_tea": {
+   "emoji": "🫖",
+   "en": "oolong tea",
+   "note": "traditional semi-oxidized tea between green and black"
+  },
   "orange_juice": {
    "ar": "عصير برتقال",
    "emoji": "",
@@ -12376,6 +12549,11 @@
    "emoji": "🥛",
    "en": "rice milk",
    "note": "Plant-based milk made from rice"
+  },
+  "ristretto": {
+   "emoji": "☕",
+   "en": "ristretto",
+   "note": "concentrated, short shot of espresso"
   },
   "rose_water_drink": {
    "ar": "شراب ماء الورد",
@@ -12451,6 +12629,11 @@
    "emoji": "",
    "en": "sweet drink",
    "note": ""
+  },
+  "tamarind_juice": {
+   "emoji": "🥤",
+   "en": "tamarind juice",
+   "note": "tangy, sweet drink made from tamarind pulp"
   },
   "tea": {
    "ar": "شاي",
@@ -14199,6 +14382,12 @@
    "en": "lunch",
    "note": ""
   },
+  "macaroni": {
+   "ar": "",
+   "emoji": "",
+   "en": "macaroni",
+   "note": ""
+  },
   "marinate": {
    "emoji": "",
    "en": "marinate",
@@ -14999,6 +15188,12 @@
    "en": "ballet",
    "note": ""
   },
+  "bike_riding": {
+   "ar": "",
+   "emoji": "",
+   "en": "bike riding",
+   "note": ""
+  },
   "bird_watching": {
    "ar": "مراقبة الطيور",
    "emoji": "",
@@ -15111,6 +15306,12 @@
    "ar": "ألعاب نارية",
    "emoji": "",
    "en": "firework",
+   "note": ""
+  },
+  "fireworks": {
+   "ar": "",
+   "emoji": "",
+   "en": "fireworks",
    "note": ""
   },
   "fishing": {
@@ -15261,6 +15462,12 @@
    "ar": "بروفة",
    "emoji": "",
    "en": "rehearsal",
+   "note": ""
+  },
+  "riddle": {
+   "ar": "",
+   "emoji": "",
+   "en": "riddle",
    "note": ""
   },
   "rock_climbing": {
@@ -15481,6 +15688,12 @@
    "en": "paper boat",
    "note": ""
   },
+  "paper_plane": {
+   "ar": "",
+   "emoji": "",
+   "en": "paper plane",
+   "note": ""
+  },
   "play": {
    "ar": "يلعب",
    "emoji": "",
@@ -15615,6 +15828,11 @@
   }
  },
  "life.meat_fish": {
+  "anchovy": {
+   "emoji": "",
+   "en": "anchovy",
+   "note": "a very small, salty fish used for flavoring"
+  },
   "beef": {
    "ar": "لحم بقري",
    "emoji": "",
@@ -15626,6 +15844,11 @@
    "emoji": "",
    "en": "bone broth",
    "note": ""
+  },
+  "brisket": {
+   "emoji": "🥩",
+   "en": "brisket",
+   "note": "a cut of beef from the breast or lower chest"
   },
   "broiler": {
    "ar": "دجاج لحم",
@@ -15644,6 +15867,11 @@
    "emoji": "",
    "en": "camel meat",
    "note": ""
+  },
+  "caviar": {
+   "emoji": "",
+   "en": "caviar",
+   "note": "salted roe from sturgeon, considered a delicacy"
   },
   "chicken": {
    "ar": "دجاج",
@@ -15669,11 +15897,21 @@
    "en": "chicken wing",
    "note": ""
   },
+  "cod": {
+   "emoji": "",
+   "en": "cod",
+   "note": "a mild-flavored white ocean fish"
+  },
   "crab": {
    "ar": "سلطعون",
    "emoji": "",
    "en": "crab",
    "note": ""
+  },
+  "cutlet": {
+   "emoji": "🥩",
+   "en": "cutlet",
+   "note": "a thin slice of meat, often breaded and fried"
   },
   "dried_fish": {
    "ar": "سمك مجفف",
@@ -15729,6 +15967,11 @@
    "en": "fishing net",
    "note": ""
   },
+  "flank": {
+   "emoji": "🥩",
+   "en": "flank",
+   "note": "a lean cut of beef from the abdominal muscles"
+  },
   "fresh_fish": {
    "ar": "سمك طازج",
    "emoji": "",
@@ -15753,6 +15996,11 @@
    "en": "frozen meat",
    "note": ""
   },
+  "giblets": {
+   "emoji": "",
+   "en": "giblets",
+   "note": "the edible internal organs of poultry"
+  },
   "goat_meat": {
    "ar": "لحم ماعز",
    "emoji": "",
@@ -15771,6 +16019,21 @@
    "en": "grilled fish",
    "note": ""
   },
+  "gristle": {
+   "emoji": "",
+   "en": "gristle",
+   "note": "tough, chewy cartilage found in meat"
+  },
+  "haddock": {
+   "emoji": "",
+   "en": "haddock",
+   "note": "a white saltwater fish similar to cod"
+  },
+  "halibut": {
+   "emoji": "",
+   "en": "halibut",
+   "note": "a large flatfish with firm white flesh"
+  },
   "kebab": {
    "ar": "كباب",
    "emoji": "",
@@ -15788,6 +16051,21 @@
    "emoji": "",
    "en": "liver",
    "note": ""
+  },
+  "lobster": {
+   "emoji": "",
+   "en": "lobster",
+   "note": "a large marine crustacean prized as food"
+  },
+  "mackerel": {
+   "emoji": "",
+   "en": "mackerel",
+   "note": "an oily ocean fish rich in omega-3"
+  },
+  "marrow": {
+   "emoji": "",
+   "en": "marrow",
+   "note": "the rich, soft tissue inside animal bones"
   },
   "meat_shop": {
    "ar": "محل لحوم",
@@ -15813,11 +16091,26 @@
    "en": "minced meat",
    "note": ""
   },
+  "mussel": {
+   "emoji": "",
+   "en": "mussel",
+   "note": "a dark-shelled edible bivalve"
+  },
   "mutton": {
    "ar": "لحم غنم",
    "emoji": "",
    "en": "mutton",
    "note": ""
+  },
+  "octopus": {
+   "emoji": "",
+   "en": "octopus",
+   "note": "an eight-armed sea creature eaten in many cuisines"
+  },
+  "offal": {
+   "emoji": "",
+   "en": "offal",
+   "note": "the internal organs of an animal used as food"
   },
   "oyster": {
    "ar": "محار",
@@ -15825,11 +16118,21 @@
    "en": "oyster",
    "note": ""
   },
+  "prawn": {
+   "emoji": "",
+   "en": "prawn",
+   "note": "a large shrimp-like crustacean"
+  },
   "rabbit_meat": {
    "ar": "لحم أرنب",
    "emoji": "",
    "en": "rabbit meat",
    "note": ""
+  },
+  "ribeye": {
+   "emoji": "🥩",
+   "en": "ribeye",
+   "note": "a rich, marbled beef steak from the rib section"
   },
   "ribs": {
    "ar": "أضلاع",
@@ -15849,6 +16152,11 @@
    "en": "roast",
    "note": ""
   },
+  "roe": {
+   "emoji": "",
+   "en": "roe",
+   "note": "fish eggs used as food"
+  },
   "salmon": {
    "ar": "سلمون",
    "emoji": "",
@@ -15867,17 +16175,57 @@
    "en": "sausage",
    "note": ""
   },
+  "scallop": {
+   "emoji": "",
+   "en": "scallop",
+   "note": "an edible shellfish with a fan-shaped shell"
+  },
+  "sea_bass": {
+   "emoji": "",
+   "en": "sea bass",
+   "note": "a popular white fish with delicate flesh"
+  },
+  "shellfish": {
+   "emoji": "",
+   "en": "shellfish",
+   "note": "aquatic animals with shells eaten as food"
+  },
   "shrimp": {
    "ar": "روبيان",
    "emoji": "",
    "en": "shrimp",
    "note": ""
   },
+  "sirloin": {
+   "emoji": "🥩",
+   "en": "sirloin",
+   "note": "a prime cut of beef from the lower back"
+  },
+  "squid": {
+   "emoji": "",
+   "en": "squid",
+   "note": "an edible sea creature with ten arms"
+  },
   "steak": {
    "ar": "ستيك",
    "emoji": "",
    "en": "steak",
    "note": ""
+  },
+  "tenderloin": {
+   "emoji": "🥩",
+   "en": "tenderloin",
+   "note": "a very tender cut of beef from the loin"
+  },
+  "tilapia": {
+   "emoji": "",
+   "en": "tilapia",
+   "note": "a mild, widely farmed freshwater fish"
+  },
+  "trout": {
+   "emoji": "",
+   "en": "trout",
+   "note": "a freshwater fish related to salmon"
   },
   "tuna": {
    "ar": "تونة",
@@ -15890,6 +16238,16 @@
    "emoji": "",
    "en": "turkey",
    "note": ""
+  },
+  "veal": {
+   "emoji": "🥩",
+   "en": "veal",
+   "note": "meat from a young calf"
+  },
+  "venison": {
+   "emoji": "🥩",
+   "en": "venison",
+   "note": "meat from a deer"
   }
  },
  "life.medical": {
@@ -15957,6 +16315,12 @@
    "ar": "عكازات",
    "emoji": "",
    "en": "crutches",
+   "note": ""
+  },
+  "cure": {
+   "ar": "",
+   "emoji": "",
+   "en": "cure",
    "note": ""
   },
   "dentist": {
@@ -16197,6 +16561,12 @@
    "ar": "تورم",
    "emoji": "",
    "en": "swelling",
+   "note": ""
+  },
+  "syringe": {
+   "ar": "",
+   "emoji": "",
+   "en": "syringe",
    "note": ""
   },
   "syrup": {
@@ -16445,6 +16815,12 @@
    "ar": "سواك",
    "emoji": "",
    "en": "miswak",
+   "note": ""
+  },
+  "moisturizer": {
+   "ar": "",
+   "emoji": "",
+   "en": "moisturizer",
    "note": ""
   },
   "mouthwash": {
@@ -16875,6 +17251,12 @@
    "en": "talkative",
    "note": ""
   },
+  "timid": {
+   "ar": "",
+   "emoji": "",
+   "en": "timid",
+   "note": ""
+  },
   "trustworthy": {
    "ar": "أمين",
    "emoji": "",
@@ -16931,6 +17313,12 @@
    "ar": "فاصولياء",
    "emoji": "",
    "en": "beans",
+   "note": ""
+  },
+  "beet": {
+   "ar": "",
+   "emoji": "",
+   "en": "beet",
    "note": ""
   },
   "beetroot": {
@@ -18944,6 +19332,12 @@
    "en": "buyer remorse",
    "note": "feeling regret after making a purchase"
   },
+  "cart": {
+   "ar": "",
+   "emoji": "",
+   "en": "cart",
+   "note": ""
+  },
   "cash": {
    "ar": "نقد",
    "emoji": "",
@@ -19592,6 +19986,12 @@
    "en": "chia seed",
    "note": "tiny edible seed rich in fiber"
   },
+  "chickpea": {
+   "ar": "",
+   "emoji": "",
+   "en": "chickpea",
+   "note": ""
+  },
   "chickpeas": {
    "ar": "حمص",
    "emoji": "",
@@ -19773,6 +20173,12 @@
    "en": "lemongrass",
    "note": "fragrant stalk used in cooking"
   },
+  "lentil": {
+   "ar": "",
+   "emoji": "",
+   "en": "lentil",
+   "note": ""
+  },
   "lentils": {
    "ar": "عدس",
    "emoji": "",
@@ -19833,6 +20239,12 @@
    "ar": "جوزة الطيب",
    "emoji": "",
    "en": "nutmeg",
+   "note": ""
+  },
+  "oat": {
+   "ar": "",
+   "emoji": "",
+   "en": "oat",
    "note": ""
   },
   "oats": {
@@ -20189,6 +20601,12 @@
    "en": "gulab jamun",
    "note": ""
   },
+  "halwa": {
+   "ar": "",
+   "emoji": "",
+   "en": "halwa",
+   "note": ""
+  },
   "honey": {
    "ar": "عسل",
    "emoji": "",
@@ -20509,6 +20927,12 @@
    "en": "what time do we land",
    "note": ""
   },
+  "what_time_does_boarding_start": {
+   "ar": "",
+   "emoji": "",
+   "en": "what time does boarding start",
+   "note": ""
+  },
   "what_time_is_boarding": {
    "ar": "متى موعد الصعود إلى الطائرة",
    "emoji": "",
@@ -20549,6 +20973,12 @@
    "ar": "أين استلام الأمتعة",
    "emoji": "",
    "en": "where is the baggage claim",
+   "note": ""
+  },
+  "where_is_the_check_in_counter": {
+   "ar": "",
+   "emoji": "",
+   "en": "where is the check-in counter",
    "note": ""
   },
   "where_is_the_check_in_desk": {
@@ -20605,6 +21035,12 @@
    "ar": "هل يمكنني التحدث إلى المدير",
    "emoji": "",
    "en": "can I speak to the manager",
+   "note": ""
+  },
+  "can_you_call_me_later": {
+   "ar": "",
+   "emoji": "",
+   "en": "can you call me later",
    "note": ""
   },
   "can_you_hear_me": {
@@ -20745,6 +21181,12 @@
    "en": "please hold on a moment",
    "note": ""
   },
+  "please_hold_the_line": {
+   "ar": "",
+   "emoji": "",
+   "en": "please hold the line",
+   "note": ""
+  },
   "please_transfer_me_to_customer": {
    "ar": "من فضلك حولني إلى خدمة العملاء",
    "emoji": "",
@@ -20811,6 +21253,12 @@
    "ar": "هل يمكنك مراجعة إجابتي",
    "emoji": "",
    "en": "can you check my answer",
+   "note": ""
+  },
+  "can_you_explain_it_again": {
+   "ar": "",
+   "emoji": "",
+   "en": "can you explain it again",
    "note": ""
   },
   "can_you_give_me_an_example": {
@@ -21303,6 +21751,12 @@
    "en": "is service included",
    "note": ""
   },
+  "is_the_service_included": {
+   "ar": "",
+   "emoji": "",
+   "en": "is the service included",
+   "note": ""
+  },
   "it_was_very_tasty": {
    "ar": "كان لذيذًا جدًا",
    "emoji": "",
@@ -21732,6 +22186,12 @@
    "emoji": "",
    "en": "what is the dish of the day",
    "note": ""
+  },
+  "what_is_today_s_special": {
+   "ar": "",
+   "emoji": "",
+   "en": "what is today's special",
+   "note": ""
   }
  },
  "phrases.eat_table": {
@@ -21765,6 +22225,12 @@
    "en": "can I see the menu",
    "note": ""
   },
+  "can_we_move_to_another_table": {
+   "ar": "",
+   "emoji": "",
+   "en": "can we move to another table",
+   "note": ""
+  },
   "can_we_sit_by_the_window": {
    "ar": "هل يمكننا الجلوس قرب النافذة",
    "emoji": "",
@@ -21787,6 +22253,12 @@
    "ar": "هل يمكننا الانتقال إلى طاولة أخرى",
    "emoji": "",
    "en": "could we move to another table",
+   "note": ""
+  },
+  "could_we_sit_by_the_window": {
+   "ar": "",
+   "emoji": "",
+   "en": "could we sit by the window",
    "note": ""
   },
   "do_you_have_a_free_table": {
@@ -22053,6 +22525,12 @@
    "ar": "هناك شخص مصاب",
    "emoji": "",
    "en": "someone is hurt",
+   "note": ""
+  },
+  "someone_is_injured": {
+   "ar": "",
+   "emoji": "",
+   "en": "someone is injured",
    "note": ""
   },
   "someone_needs_medical_help": {
@@ -22771,6 +23249,12 @@
    "en": "keep in touch",
    "note": ""
   },
+  "nice_talking_with_you": {
+   "ar": "",
+   "emoji": "",
+   "en": "nice talking with you",
+   "note": ""
+  },
   "please_say_hello_to_your_famil": {
    "ar": "سلّم لي على أسرتك",
    "emoji": "",
@@ -23321,6 +23805,12 @@
    "en": "what time is breakfast",
    "note": ""
   },
+  "what_time_is_breakfast_served": {
+   "ar": "",
+   "emoji": "",
+   "en": "what time is breakfast served",
+   "note": ""
+  },
   "when_can_i_move_in": {
    "ar": "متى يمكنني الانتقال",
    "emoji": "",
@@ -23331,6 +23821,12 @@
    "ar": "أين غرفة الفطور",
    "emoji": "",
    "en": "where is the breakfast room",
+   "note": ""
+  },
+  "where_is_the_elevator": {
+   "ar": "",
+   "emoji": "",
+   "en": "where is the elevator",
    "note": ""
   },
   "where_is_the_lift": {
@@ -23981,6 +24477,12 @@
    "ar": "لنبدأ",
    "emoji": "",
    "en": "let us begin",
+   "note": ""
+  },
+  "let_us_get_started": {
+   "ar": "",
+   "emoji": "",
+   "en": "let us get started",
    "note": ""
   },
   "let_us_hear_everyone_s_ideas": {
@@ -25941,6 +26443,12 @@
    "en": "why do not we grab some lunch",
    "note": ""
   },
+  "would_you_be_able_to_help_me": {
+   "ar": "",
+   "emoji": "",
+   "en": "would you be able to help me",
+   "note": ""
+  },
   "would_you_mind_opening_the_win": {
    "ar": "هل تمانع في فتح النافذة",
    "emoji": "",
@@ -26057,6 +26565,12 @@
    "en": "I drink water all day",
    "note": ""
   },
+  "i_eat_lunch_at_noon": {
+   "ar": "",
+   "emoji": "",
+   "en": "i eat lunch at noon",
+   "note": ""
+  },
   "i_enjoy_reading_history_books": {
    "ar": "أستمتع بقراءة كتب التاريخ",
    "emoji": "",
@@ -26157,6 +26671,12 @@
    "ar": "أقرأ قبل النوم",
    "emoji": "",
    "en": "I read before bed",
+   "note": ""
+  },
+  "i_read_before_going_to_sleep": {
+   "ar": "",
+   "emoji": "",
+   "en": "i read before going to sleep",
    "note": ""
   },
   "i_spend_my_weekends_with_famil": {
@@ -26393,6 +26913,12 @@
    "ar": "هل لديكم سلة",
    "emoji": "",
    "en": "do you have a basket",
+   "note": ""
+  },
+  "do_you_have_a_bigger_one": {
+   "ar": "",
+   "emoji": "",
+   "en": "do you have a bigger one",
    "note": ""
   },
   "do_you_have_a_bigger_size": {
@@ -27405,6 +27931,12 @@
    "en": "are there tickets left",
    "note": ""
   },
+  "can_i_take_photos_here": {
+   "ar": "",
+   "emoji": "",
+   "en": "can i take photos here",
+   "note": ""
+  },
   "can_i_take_pictures_here": {
    "ar": "هل يمكنني التقاط صور هنا",
    "emoji": "",
@@ -27433,6 +27965,12 @@
    "ar": "كم تستغرق الجولة",
    "emoji": "",
    "en": "how long does the tour take",
+   "note": ""
+  },
+  "how_long_is_the_tour": {
+   "ar": "",
+   "emoji": "",
+   "en": "how long is the tour",
    "note": ""
   },
   "how_much_is_the_entrance_fee": {
@@ -27693,6 +28231,12 @@
    "ar": "كيف حال عائلتك",
    "emoji": "",
    "en": "how is your family",
+   "note": ""
+  },
+  "how_is_your_family_doing": {
+   "ar": "",
+   "emoji": "",
+   "en": "how is your family doing",
    "note": ""
   },
   "how_was_the_traffic_today": {
@@ -28225,6 +28769,12 @@
    "ar": "استخدم كلمة مرور قوية",
    "emoji": "",
    "en": "use a strong password",
+   "note": ""
+  },
+  "what_is_the_wi_fi_password": {
+   "ar": "",
+   "emoji": "",
+   "en": "what is the wi-fi password",
    "note": ""
   },
   "what_is_the_wifi_password": {
@@ -29359,6 +29909,12 @@
    "en": "enjoy your trip",
    "note": ""
   },
+  "enjoy_your_vacation": {
+   "ar": "",
+   "emoji": "",
+   "en": "enjoy your vacation",
+   "note": ""
+  },
   "every_small_step_counts": {
    "ar": "كل خطوة صغيرة لها قيمتها",
    "emoji": "",
@@ -30239,6 +30795,12 @@
    "ar": "معتدل",
    "emoji": "",
    "en": "mild",
+   "note": ""
+  },
+  "moist": {
+   "ar": "",
+   "emoji": "",
+   "en": "moist",
    "note": ""
   },
   "motivated": {
@@ -33783,6 +34345,12 @@
    "en": "correct",
    "note": ""
   },
+  "dialect": {
+   "ar": "",
+   "emoji": "",
+   "en": "dialect",
+   "note": ""
+  },
   "dictionary": {
    "ar": "قاموس",
    "emoji": "",
@@ -36785,6 +37353,12 @@
    "en": "behind",
    "note": ""
   },
+  "below": {
+   "ar": "",
+   "emoji": "",
+   "en": "below",
+   "note": ""
+  },
   "between": {
    "ar": "بين",
    "emoji": "",
@@ -36899,6 +37473,12 @@
    "en": "outside",
    "note": ""
   },
+  "over": {
+   "ar": "",
+   "emoji": "",
+   "en": "over",
+   "note": ""
+  },
   "since": {
    "ar": "منذ",
    "emoji": "",
@@ -37001,6 +37581,12 @@
    "ar": "كافٍ",
    "emoji": "",
    "en": "enough",
+   "note": ""
+  },
+  "every": {
+   "ar": "",
+   "emoji": "",
+   "en": "every",
    "note": ""
   },
   "extra": {
@@ -37753,6 +38339,12 @@
    "en": "ballpoint",
    "note": ""
   },
+  "blackboard": {
+   "ar": "",
+   "emoji": "",
+   "en": "blackboard",
+   "note": ""
+  },
   "book": {
    "ar": "كتاب",
    "emoji": "",
@@ -37961,6 +38553,12 @@
    "ar": "مسطرة",
    "emoji": "",
    "en": "ruler",
+   "note": ""
+  },
+  "satchel": {
+   "ar": "",
+   "emoji": "",
+   "en": "satchel",
    "note": ""
   },
   "school": {
@@ -38777,6 +39375,12 @@
    "en": "attach",
    "note": ""
   },
+  "attempt": {
+   "ar": "",
+   "emoji": "",
+   "en": "attempt",
+   "note": ""
+  },
   "attend": {
    "ar": "حضر",
    "emoji": "",
@@ -39151,6 +39755,12 @@
    "en": "conquer",
    "note": ""
   },
+  "construct": {
+   "ar": "",
+   "emoji": "",
+   "en": "construct",
+   "note": ""
+  },
   "consume": {
    "ar": "يستهلك",
    "emoji": "",
@@ -39359,6 +39969,12 @@
    "ar": "غمس",
    "emoji": "",
    "en": "dip",
+   "note": ""
+  },
+  "direct": {
+   "ar": "",
+   "emoji": "",
+   "en": "direct",
    "note": ""
   },
   "disappear": {
@@ -39721,6 +40337,12 @@
    "ar": "",
    "emoji": "",
    "en": "generate",
+   "note": ""
+  },
+  "get_dressed": {
+   "ar": "",
+   "emoji": "",
+   "en": "get dressed",
    "note": ""
   },
   "give": {
@@ -40359,6 +40981,12 @@
    "emoji": "",
    "en": "plan",
    "note": "to decide future steps"
+  },
+  "plead": {
+   "ar": "",
+   "emoji": "",
+   "en": "plead",
+   "note": ""
   },
   "pluck": {
    "ar": "نتف",
@@ -41516,6 +42144,12 @@
    "en": "reason",
    "note": ""
   },
+  "recall": {
+   "ar": "",
+   "emoji": "",
+   "en": "recall",
+   "note": ""
+  },
   "regret": {
    "ar": "يندم",
    "emoji": "",
@@ -41556,6 +42190,12 @@
    "ar": "يفاجئ",
    "emoji": "",
    "en": "surprise",
+   "note": ""
+  },
+  "suspect": {
+   "ar": "",
+   "emoji": "",
+   "en": "suspect",
    "note": ""
   },
   "think": {
@@ -41830,6 +42470,12 @@
    "en": "move",
    "note": ""
   },
+  "plunge": {
+   "ar": "",
+   "emoji": "",
+   "en": "plunge",
+   "note": ""
+  },
   "pull": {
    "ar": "يسحب",
    "emoji": "",
@@ -42064,6 +42710,12 @@
    "ar": "استلام الأمتعة",
    "emoji": "",
    "en": "baggage claim",
+   "note": ""
+  },
+  "boarding_gate": {
+   "ar": "",
+   "emoji": "",
+   "en": "boarding gate",
    "note": ""
   },
   "boarding_pass": {
@@ -42496,6 +43148,12 @@
    "en": "bird",
    "note": ""
   },
+  "bumblebee": {
+   "ar": "",
+   "emoji": "",
+   "en": "bumblebee",
+   "note": ""
+  },
   "butterfly": {
    "ar": "فراشة",
    "emoji": "",
@@ -42628,6 +43286,18 @@
    "en": "grasshopper",
    "note": ""
   },
+  "gull": {
+   "ar": "",
+   "emoji": "",
+   "en": "gull",
+   "note": ""
+  },
+  "hawk": {
+   "ar": "",
+   "emoji": "",
+   "en": "hawk",
+   "note": ""
+  },
   "heron": {
    "ar": "مالك الحزين",
    "emoji": "",
@@ -42686,6 +43356,12 @@
    "ar": "جراد",
    "emoji": "",
    "en": "locust",
+   "note": ""
+  },
+  "maggot": {
+   "ar": "",
+   "emoji": "",
+   "en": "maggot",
    "note": ""
   },
   "magpie": {
@@ -42854,6 +43530,12 @@
    "ar": "قرادة",
    "emoji": "",
    "en": "tick",
+   "note": ""
+  },
+  "vulture": {
+   "ar": "",
+   "emoji": "",
+   "en": "vulture",
    "note": ""
   },
   "wasp": {
@@ -43214,6 +43896,12 @@
    "en": "city",
    "note": ""
   },
+  "city_center": {
+   "ar": "",
+   "emoji": "",
+   "en": "city center",
+   "note": ""
+  },
   "crosswalk": {
    "ar": "ممر مشاة",
    "emoji": "",
@@ -43350,6 +44038,12 @@
    "ar": "يمين",
    "emoji": "",
    "en": "right",
+   "note": ""
+  },
+  "road_junction": {
+   "ar": "",
+   "emoji": "",
+   "en": "road junction",
    "note": ""
   },
   "roundabout": {
@@ -43970,6 +44664,12 @@
    "ar": "حقيقي",
    "emoji": "",
    "en": "real",
+   "note": ""
+  },
+  "recent": {
+   "ar": "",
+   "emoji": "",
+   "en": "recent",
    "note": ""
   },
   "region": {
@@ -45273,6 +45973,12 @@
    "en": "fossil fuel",
    "note": ""
   },
+  "gale": {
+   "ar": "",
+   "emoji": "",
+   "en": "gale",
+   "note": ""
+  },
   "garbage": {
    "ar": "قمامة",
    "emoji": "",
@@ -45767,6 +46473,12 @@
    "en": "pesticide",
    "note": ""
   },
+  "plough": {
+   "ar": "",
+   "emoji": "",
+   "en": "plough",
+   "note": ""
+  },
   "plow": {
    "ar": "محراث",
    "emoji": "",
@@ -46199,6 +46911,12 @@
    "en": "beach",
    "note": ""
   },
+  "bog": {
+   "ar": "",
+   "emoji": "",
+   "en": "bog",
+   "note": ""
+  },
   "brook": {
    "ar": "جدول",
    "emoji": "",
@@ -46241,6 +46959,12 @@
    "en": "coast",
    "note": ""
   },
+  "coastline": {
+   "ar": "",
+   "emoji": "",
+   "en": "coastline",
+   "note": ""
+  },
   "continent": {
    "ar": "قارة",
    "emoji": "",
@@ -46263,6 +46987,12 @@
    "ar": "جدول ماء",
    "emoji": "",
    "en": "creek",
+   "note": ""
+  },
+  "crest": {
+   "ar": "",
+   "emoji": "",
+   "en": "crest",
    "note": ""
   },
   "delta": {
@@ -46397,6 +47127,12 @@
    "en": "map",
    "note": ""
   },
+  "marsh": {
+   "ar": "",
+   "emoji": "",
+   "en": "marsh",
+   "note": ""
+  },
   "mountain": {
    "ar": "جبل",
    "emoji": "",
@@ -46503,6 +47239,12 @@
    "ar": "بحر",
    "emoji": "",
    "en": "sea",
+   "note": ""
+  },
+  "shore": {
+   "ar": "",
+   "emoji": "",
+   "en": "shore",
    "note": ""
   },
   "slope": {
@@ -46793,6 +47535,12 @@
    "ar": "جولة",
    "emoji": "",
    "en": "tour",
+   "note": ""
+  },
+  "tour_guide": {
+   "ar": "",
+   "emoji": "",
+   "en": "tour guide",
    "note": ""
   },
   "tourist": {
@@ -47987,6 +48735,12 @@
    "en": "branch",
    "note": ""
   },
+  "bud": {
+   "ar": "",
+   "emoji": "",
+   "en": "bud",
+   "note": ""
+  },
   "bush": {
    "ar": "شجيرة",
    "emoji": "",
@@ -48245,6 +48999,12 @@
    "en": "seed",
    "note": ""
   },
+  "shrub": {
+   "ar": "",
+   "emoji": "",
+   "en": "shrub",
+   "note": ""
+  },
   "sprout": {
    "ar": "برعم",
    "emoji": "",
@@ -48255,6 +49015,12 @@
    "ar": "ساق النبات",
    "emoji": "",
    "en": "stalk",
+   "note": ""
+  },
+  "stem": {
+   "ar": "",
+   "emoji": "",
+   "en": "stem",
    "note": ""
   },
   "sunflower": {
@@ -48347,6 +49113,12 @@
    "ar": "عالم فلك",
    "emoji": "",
    "en": "astronomer",
+   "note": ""
+  },
+  "attorney": {
+   "ar": "",
+   "emoji": "",
+   "en": "attorney",
    "note": ""
   },
   "baker": {
@@ -48491,6 +49263,12 @@
    "ar": "مصفف شعر",
    "emoji": "",
    "en": "hairdresser",
+   "note": ""
+  },
+  "hunter": {
+   "ar": "",
+   "emoji": "",
+   "en": "hunter",
    "note": ""
   },
   "inspector": {
@@ -48655,6 +49433,12 @@
    "en": "psychologist",
    "note": ""
   },
+  "scholar": {
+   "ar": "",
+   "emoji": "",
+   "en": "scholar",
+   "note": ""
+  },
   "scientist": {
    "ar": "عالم",
    "emoji": "",
@@ -48745,6 +49529,12 @@
    "ar": "إنذار",
    "emoji": "",
    "en": "alarm",
+   "note": ""
+  },
+  "be_careful": {
+   "ar": "",
+   "emoji": "",
+   "en": "be careful",
    "note": ""
   },
   "careful": {
@@ -48859,6 +49649,12 @@
    "ar": "النجدة",
    "emoji": "",
    "en": "help",
+   "note": ""
+  },
+  "keep_out": {
+   "ar": "",
+   "emoji": "",
+   "en": "keep out",
    "note": ""
   },
   "life_jacket": {
@@ -49139,6 +49935,12 @@
    "en": "sea cucumber",
    "note": ""
   },
+  "sea_turtle": {
+   "ar": "",
+   "emoji": "",
+   "en": "sea turtle",
+   "note": ""
+  },
   "sea_urchin": {
    "ar": "قنفذ البحر",
    "emoji": "",
@@ -49235,6 +50037,12 @@
    "ar": "كبير",
    "emoji": "",
    "en": "big",
+   "note": ""
+  },
+  "bulky": {
+   "ar": "",
+   "emoji": "",
+   "en": "bulky",
    "note": ""
   },
   "cone_shape": {
@@ -50065,6 +50873,12 @@
    "en": "bus ticket",
    "note": ""
   },
+  "cab": {
+   "ar": "",
+   "emoji": "",
+   "en": "cab",
+   "note": ""
+  },
   "car": {
    "ar": "سيارة",
    "emoji": "",
@@ -50379,6 +51193,12 @@
    "en": "caravan",
    "note": ""
   },
+  "carriage": {
+   "ar": "",
+   "emoji": "",
+   "en": "carriage",
+   "note": ""
+  },
   "checkpoint": {
    "ar": "نقطة تفتيش",
    "emoji": "",
@@ -50557,6 +51377,12 @@
    "ar": "حزام أمان",
    "emoji": "",
    "en": "seat belt",
+   "note": ""
+  },
+  "sled": {
+   "ar": "",
+   "emoji": "",
+   "en": "sled",
    "note": ""
   },
   "sledge": {
