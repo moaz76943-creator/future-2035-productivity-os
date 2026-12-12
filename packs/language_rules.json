@@ -1313,5 +1313,6 @@
   "checks": "A data-only batch runs only check_data_safety. Full tests run only when code/tools change.",
   "never": "No app build, no APK CI, no workflow_dispatch. Never touch main, release/play-store or android-release.yml. Merge every finished batch into claude-dev.",
   "per_language": "Reject a word whose script is not the language's own. Hold untranslated English loan spellings in Indic languages for review. Languages without a local dictionary rely on these rules."
- }
+ },
+ "growth_goal": "See packs/language_goals.json (owner goal 2026-12-12): important weak languages are raised to ~7,300 of 7,357 concepts; the class caps are ceilings for agent packs only for those languages."
 }

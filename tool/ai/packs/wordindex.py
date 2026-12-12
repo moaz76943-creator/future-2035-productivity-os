@@ -121,10 +121,18 @@ def held_concepts(root, lang):
 
 
 def plan(db, lang, n=100, skip=frozenset()):
-    q = ("SELECT en, MIN(word), branch FROM words WHERE lang='ar' AND en!='' "
+    # The Arabic shown for a concept is its MOST COMMON Arabic word (ties: the smaller word). MIN(word) alone could pick a
+    # misaligned old row, so writers/Gemini saw an Arabic gloss that did not match the English (Dec 2026 lesson).
+    q = ("SELECT en, word, MIN(branch), COUNT(*) FROM words WHERE lang='ar' AND en!='' "
          "AND en NOT IN (SELECT en FROM words WHERE lang=?1 AND en!='') "
-         "AND norm NOT IN (SELECT pivot FROM words WHERE lang=?1 AND pivot!='') GROUP BY en ORDER BY branch, en")
-    return [r for r in db.execute(q, (lang,)) if r[0] not in skip][:n]
+         "AND norm NOT IN (SELECT pivot FROM words WHERE lang=?1 AND pivot!='') GROUP BY en, word")
+    best = {}
+    for en, word, branch, cnt in db.execute(q, (lang,)):
+        cur = best.get(en)
+        if cur is None or cnt > cur[3] or (cnt == cur[3] and word < cur[1]):
+            best[en] = (en, word, branch, cnt)
+    rows = sorted(best.values(), key=lambda r: (r[2], r[0]))
+    return [r[:3] for r in rows if r[0] not in skip][:n]
 
 
 def main(argv):
