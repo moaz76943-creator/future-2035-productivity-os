@@ -149,7 +149,10 @@ class _HabitEditorSheetState extends ConsumerState<HabitEditorSheet> {
               const SizedBox(height: Space.md),
               Text(l10n.habitsColor, style: context.text.labelLarge),
               const SizedBox(height: Space.xs),
-              ColorSwatchPicker(value: _color, onChanged: (c) => setState(() => _color = c)),
+              SingleChildScrollView(
+                scrollDirection: Axis.horizontal,
+                child: ColorSwatchPicker(value: _color, onChanged: (c) => setState(() => _color = c)),
+              ),
               const SizedBox(height: Space.md),
               Row(
                 children: [
@@ -205,57 +208,64 @@ class _HabitEditorSheetState extends ConsumerState<HabitEditorSheet> {
                   ),
                 ),
               const SizedBox(height: Space.md),
-              Row(
-                children: [
-                  Expanded(child: Text(l10n.habitTargetPerDay, style: context.text.labelLarge)),
-                  IconButton(
-                    tooltip: l10n.a11yDecrease,
-                    onPressed: _target > 1 ? () => setState(() => _target--) : null,
-                    icon: const Icon(Icons.remove_rounded),
-                  ),
-                  Semantics(
-                    label: l10n.habitTargetPerDay,
-                    value: context.fmt.number(_target),
-                    excludeSemantics: true,
-                    child: SizedBox(
-                      width: 36,
-                      child: Text(
-                        context.fmt.number(_target),
-                        key: const ValueKey('habit-target'),
-                        textAlign: TextAlign.center,
-                        style: context.text.titleMedium,
-                      ),
+              LuxCard(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Row(
+                      children: [
+                        Expanded(child: Text(l10n.habitTargetPerDay, style: context.text.labelLarge)),
+                        IconButton(
+                          tooltip: l10n.a11yDecrease,
+                          onPressed: _target > 1 ? () => setState(() => _target--) : null,
+                          icon: const Icon(Icons.remove_rounded),
+                        ),
+                        Semantics(
+                          label: l10n.habitTargetPerDay,
+                          value: context.fmt.number(_target),
+                          excludeSemantics: true,
+                          child: SizedBox(
+                            width: 36,
+                            child: Text(
+                              context.fmt.number(_target),
+                              key: const ValueKey('habit-target'),
+                              textAlign: TextAlign.center,
+                              style: context.text.titleMedium,
+                            ),
+                          ),
+                        ),
+                        IconButton(
+                          tooltip: l10n.a11yIncrease,
+                          onPressed: _target < 99 ? () => setState(() => _target++) : null,
+                          icon: const Icon(Icons.add_rounded),
+                        ),
+                      ],
                     ),
-                  ),
-                  IconButton(
-                    tooltip: l10n.a11yIncrease,
-                    onPressed: _target < 99 ? () => setState(() => _target++) : null,
-                    icon: const Icon(Icons.add_rounded),
-                  ),
-                ],
-              ),
-              const SizedBox(height: Space.xs),
-              ListTile(
-                contentPadding: EdgeInsets.zero,
-                leading: const Icon(Icons.notifications_none_rounded),
-                title: Text(l10n.habitReminder),
-                subtitle: Text(
-                  _reminder == null
-                      ? l10n.reminderNone
-                      : l10n.habitsReminderAt(reminderLabel(context, _reminder!)),
-                ),
-                onTap: _pickReminder,
-                trailing: _reminder == null
-                    ? TextButton(onPressed: _pickReminder, child: Text(l10n.habitsSetReminder))
-                    : IconButton(
-                        tooltip: l10n.habitsRemoveReminder,
-                        icon: const Icon(Icons.close_rounded),
-                        onPressed: () => setState(() => _reminder = null),
+                    const SizedBox(height: Space.xs),
+                    ListTile(
+                      contentPadding: EdgeInsets.zero,
+                      leading: const Icon(Icons.notifications_none_rounded),
+                      title: Text(l10n.habitReminder),
+                      subtitle: Text(
+                        _reminder == null
+                            ? l10n.reminderNone
+                            : l10n.habitsReminderAt(reminderLabel(context, _reminder!)),
                       ),
-              ),
-              Text(
-                l10n.habitsReminderNote,
-                style: context.text.bodySmall?.copyWith(color: context.lux.ink3),
+                      onTap: _pickReminder,
+                      trailing: _reminder == null
+                          ? TextButton(onPressed: _pickReminder, child: Text(l10n.habitsSetReminder))
+                          : IconButton(
+                              tooltip: l10n.habitsRemoveReminder,
+                              icon: const Icon(Icons.close_rounded),
+                              onPressed: () => setState(() => _reminder = null),
+                            ),
+                    ),
+                    Text(
+                      l10n.habitsReminderNote,
+                      style: context.text.bodySmall?.copyWith(color: context.lux.ink3),
+                    ),
+                  ],
+                ),
               ),
               const SizedBox(height: Space.lg),
               FilledButton(
