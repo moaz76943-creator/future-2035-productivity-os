@@ -1,0 +1,136 @@
+PART 2 of 2
+
+# Task: write vocabulary translations (CSV file)
+
+Below is a CSV. Columns: `english`, `arabic`, `topic`, then one column per language code:
+- `pa` = Punjabi (Gurmukhi script, India)
+- `te` = Telugu
+- `mr` = Marathi
+- `ta` = Tamil
+- `kn` = Kannada
+- `gu` = Gujarati
+- `ml` = Malayalam
+- `uz` = Uzbek (Latin)
+- `kk` = Kazakh (Cyrillic)
+- `ne` = Nepali
+- `hy` = Armenian (Eastern)
+- `ka` = Georgian
+- `mn` = Mongolian (Cyrillic, Khalkha)
+
+The ENGLISH text is the source of truth. The `arabic` column is only a hint; if it disagrees with the English, ignore it and translate the English. `topic` tells you the domain (e.g. study.business, phrases.shop_price).
+
+## How to translate (important)
+- Do NOT translate word by word. Give the natural, correct word or expression a native speaker would really use for that meaning in that topic. Respect each language's own grammar, idioms, politeness level, word order, and natural collocations (e.g. a phrase like "i would like a return ticket" must sound like what a native says at a ticket counter).
+- Pick the right sense using `topic` (a "bank" in study.geography is a river bank, "bat" in sports is not the animal).
+- Use the everyday, common, modern standard word. Avoid rare, literary, dialectal, or machine-sounding forms. Established loanwords are fine when that is what native speakers really say.
+- If you are not sure the word or phrase is correct and natural, LEAVE THE CELL EMPTY. Never guess and never fill a similar but different meaning. An empty cell is better than a wrong one.
+
+## Rules (strict)
+0. Never give two different English words the same translation unless they are true synonyms; if only one fits, leave the other empty. Never use a question mark of any kind (including the Armenian mark ՞). Use only each language's own script: no Hebrew, Telugu, Latin letters inside other scripts.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+
+## OUTPUT FORMAT
+Return the completed table as a downloadable **CSV file** (UTF-8) named `gemini_r6_02_of_02_completed.csv`. If you cannot attach a file, output only one CSV code block.
+
+## The CSV to complete
+
+english,arabic,topic,pa,te,mr,ta,kn,gu,ml,uz,kk,ne,hy,ka,mn
+spinal cord,حبل شوكي,life.body_health,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+earmuffs,واقيات الأذن,life.clothing,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+neckerchief,وشاح عنق,life.clothing,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+lassi,لبن مخيض,life.dairy_bakery,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,
+nostalgia,حنين,life.feelings,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+kayaking,تجديف بالكاياك,life.hobbies,,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+fishbowl,جرة سمك,life.kids_play,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+curry leaves,أوراق الكاري,life.produce,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,
+fenugreek leaves,أوراق الحلبة,life.produce,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,
+raw mango,مانجو أخضر,life.produce,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,
+star fruit,فاكهة النجمة,life.produce,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,
+fenugreek,حلبة,life.spices_grains,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,
+popsicle,مثلجات عصا,life.sweets_snacks,,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+pretzels,بريتزل,life.sweets_snacks,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+trail mix,مكسرات مشكلة,life.sweets_snacks,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,,SKIP,SKIP,SKIP
+i would like to book a table tonight,أود حجز طاولة الليلة,phrases.eat_table,SKIP,SKIP,SKIP,,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+preposition word,حرف جر,study.language_learning,SKIP,,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+satchel,حقيبة مدرسية,study.school,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+miss,اشتاق,study.verbs_daily,SKIP,,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+vary,تنوع,study.verbs_daily,,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+plunge,غطس,study.verbs_motion,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+gnat,بعوضة صغيرة,world.birds_insects,SKIP,,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+maggot,يرقة,world.birds_insects,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+nettle,قريص,world.plants_trees,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+squid,حبار,world.sea_life,SKIP,SKIP,SKIP,SKIP,SKIP,,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+swordfish,سمك السيف,world.sea_life,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+baboon,بابون,world.wild_animals,SKIP,SKIP,SKIP,SKIP,SKIP,,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+mixer grinder,مطحنة كهربائية,home.appliances,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP
+bath mug,إبريق استحمام,home.bathroom,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP
+abaya,عباءة,life.clothing,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+lace,دانتيل,life.clothing,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+scone,سكون,life.dairy_bakery,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+rose water drink,شراب ماء الورد,life.drinks,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+scowl,عبوس,life.feelings,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+falafel,فلافل,life.food_drink,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+hummus,حمص بطحينة,life.food_drink,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+hopscotch,حجلة,life.kids_play,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+cassava,كسافا,life.produce,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+jackfruit,جاك فروت,life.produce,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+shallot,بصل الشالوت,life.produce,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+tamarind,تمر هندي,life.produce,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+caterer,متعهد حفلات,life.restaurant,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+condiment,توابل,life.restaurant,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+scrumptious,شهي,life.restaurant,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+caraway,كراوية,life.spices_grains,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+gram flour,دقيق الحمص,life.spices_grains,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+mung beans,فول المونج,life.spices_grains,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+rosemary,إكليل الجبل,life.spices_grains,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+samosa,سمبوسة,life.sweets_snacks,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+"sorry, you are breaking up",عذرًا، الصوت متقطع,phrases.call,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+could we have some more bread please,هل يمكننا الحصول على المزيد من الخبز من فضلك,phrases.eat_order,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+we have been waiting for over an hour,ننتظر منذ أكثر من ساعة,phrases.eat_table,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+watch your step,انتبه لخطواتك,phrases.emergency,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+meanwhile,كيف تسير الأمور,phrases.reply,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP
+probably,على الأرجح,study.adverbs,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+attend,حضر,study.verbs_daily,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+belong,ينتمي,study.verbs_daily,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP
+coax,استمال,study.verbs_daily,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+engage,يشرك,study.verbs_daily,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP
+glare,رمق بغضب,study.verbs_daily,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP
+haunt,طارد,study.verbs_daily,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+illustrate,وضّح,study.verbs_daily,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP
+omit,حذف,study.verbs_daily,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+quit,ترك,study.verbs_daily,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+repeat,يكرر,study.verbs_daily,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+satisfy,أرضى,study.verbs_daily,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+threaten,هدد,study.verbs_daily,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP
+toss,رمى,study.verbs_daily,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+untie,حل العقدة,study.verbs_daily,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+cast,رمى,study.verbs_motion,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+fidget,تململ,study.verbs_motion,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+skip,قفز بخفة,study.verbs_motion,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+sprawl,تمدد,study.verbs_motion,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+sprint,عدا بسرعة,study.verbs_motion,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+squat,قرفص,study.verbs_motion,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+dragonfly,يعسوب,world.birds_insects,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+quail,سمان,world.birds_insects,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+swallow,سنونو,world.birds_insects,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+limestone,حجر جيري,world.common_01,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+duckling,فرخ بط,world.farm_animals,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+stallion,حصان فحل,world.farm_animals,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+marsh,مستنقع,world.geography,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+jute,جوت,world.materials,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+poppy,خشخاش,world.plants_trees,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+catfish,قرموط,world.sea_life,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+mackerel,ماكريل,world.sea_life,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+mussel,بلح البحر,world.sea_life,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+deck,سطح السفينة,world.vehicles,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+lagoon,بحيرة ساحلية,world.water_sea,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+pier,رصيف بحري,world.water_sea,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+anteater,آكل النمل,world.wild_animals,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+armadillo,مدرع,world.wild_animals,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+bison,بيسون,world.wild_animals,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
