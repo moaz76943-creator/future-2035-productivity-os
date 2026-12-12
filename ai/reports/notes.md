@@ -3,3 +3,4 @@
 - 12-12 09:23 task lib/features/projects/presentation/projects_screen.dart: patch did not apply: error: patch failed: lib/features/proje; GlowRing (52x52) with percentage text inside can clip or overflow when large text scaling is enabled.
 - 12-12 10:24 task lib/features/habits/presentation/habit_detail_screen.dart: no patch; lib/features/habits/presentation/habit_detail_screen.dart delegates the habit detail body and history grid to part files (habit_detail_screen/habit_body.dart an
 - 12-12 11:22 improve lib/features/flashcards/presentation/card_search_screen.dart: patch did not apply: error: patch failed: lib/features/flash; Hardcoded `maxWidth: 120` in `ConstrainedBox` for deck name pill violates design token rule and may clip on small screens or large text.
+- 12-12 12:25 task lib/features/calendar/presentation/event_editor_screen.dart: no patch; Hardcoded `eventReminderOptions` constant with magic numbers instead of design tokens or configuration
