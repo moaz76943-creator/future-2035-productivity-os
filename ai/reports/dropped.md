@@ -5,3 +5,4 @@ Try `flutter pub outdated` for more information.
 Analyzing future-2035-productivity-os...                        
 
   error • The getter 'goalAdvanced' isn'
+- 18:17 tests dropped by gates: not allowed for agents: lib/features/habits/presentation/widgets/habit_editor_sheet.dart
