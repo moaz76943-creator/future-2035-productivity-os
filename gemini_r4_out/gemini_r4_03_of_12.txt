@@ -1,0 +1,163 @@
+PART 3 of 12
+
+# Task: write vocabulary translations (CSV file)
+
+Below is a CSV. Columns: `english`, `arabic`, `topic`, then one column per language code:
+- `pa` = Punjabi (Gurmukhi script, India)
+- `te` = Telugu
+- `mr` = Marathi
+- `ta` = Tamil
+- `kn` = Kannada
+- `gu` = Gujarati
+- `ml` = Malayalam
+- `uz` = Uzbek (Latin)
+- `kk` = Kazakh (Cyrillic)
+- `ne` = Nepali
+- `hy` = Armenian (Eastern)
+- `ka` = Georgian
+- `mn` = Mongolian (Cyrillic, Khalkha)
+
+The ENGLISH text is the source of truth. The `arabic` column is only a hint; if it disagrees with the English, ignore it and translate the English. `topic` tells you the domain (e.g. study.business, phrases.shop_price).
+
+## How to translate (important)
+- Do NOT translate word by word. Give the natural, correct word or expression a native speaker would really use for that meaning in that topic. Respect each language's own grammar, idioms, politeness level, word order, and natural collocations (e.g. a phrase like "i would like a return ticket" must sound like what a native says at a ticket counter).
+- Pick the right sense using `topic` (a "bank" in study.geography is a river bank, "bat" in sports is not the animal).
+- Use the everyday, common, modern standard word. Avoid rare, literary, dialectal, or machine-sounding forms. Established loanwords are fine when that is what native speakers really say.
+- If you are not sure the word or phrase is correct and natural, LEAVE THE CELL EMPTY. Never guess and never fill a similar but different meaning. An empty cell is better than a wrong one.
+
+## Rules (strict)
+0. Never give two different English words the same translation unless they are true synonyms; if only one fits, leave the other empty. Never use a question mark of any kind (including the Armenian mark ՞). Use only each language's own script: no Hebrew, Telugu, Latin letters inside other scripts.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+
+## OUTPUT FORMAT
+Return the completed table as a downloadable **CSV file** (UTF-8) named `gemini_r4_03_of_12_completed.csv`. If you cannot attach a file, output only one CSV code block.
+
+## The CSV to complete
+
+english,arabic,topic,pa,te,mr,ta,kn,gu,ml,uz,kk,ne,hy,ka,mn
+i like solving puzzles,أحب حل الألغاز,phrases.routine_talk,,,,,,,,,,,,,
+i like to plan my day the night before,أحب أن أخطط ليومي في الليلة السابقة,phrases.routine_talk,,,,,,,,,,,,,
+i love listening to podcasts,أحب الاستماع إلى البودكاست,phrases.routine_talk,,,,,,,,,,,,,
+i read before bed,أقرأ قبل النوم,phrases.routine_talk,,,,,,,,,,,,,
+i read before going to sleep,أقرأ قبل النوم,phrases.routine_talk,,,,,,,,,,,,,
+i spend my weekends with family,أقضي عطلات نهاية الأسبوع مع العائلة,phrases.routine_talk,,,,,,,,,,,,,
+i take a shower every morning,أستحم كل صباح,phrases.routine_talk,,,,,,,,,,,,,
+i take a shower in the morning,أستحم في الصباح,phrases.routine_talk,,,,,,,,,,,,,
+i tidy my desk every day,أرتب مكتبي كل يوم,phrases.routine_talk,,,,,,,,,,,,,
+i try to exercise every day,أحاول ممارسة الرياضة كل يوم,phrases.routine_talk,,,,,,,,,,,,,
+i turn off the lights at night,أطفئ الأضواء في الليل,phrases.routine_talk,,,,,,,,,,,,,
+i usually cook at home,عادةً أطبخ في المنزل,phrases.routine_talk,,,,,,,,,,,,,
+i usually get home around six,أصل إلى البيت عادةً نحو السادسة,phrases.routine_talk,,,,,,,,,,,,,
+i usually go to bed early,عادة أنام مبكرا,phrases.routine_talk,,,,,,,,,,,,,
+i usually wake up early,أستيقظ عادة مبكرا,phrases.routine_talk,,,,,,,,,,,,,
+i wake up at seven,أستيقظ في السابعة,phrases.routine_talk,,,,,,,,,,,,,
+i wake up at seven every morning,أستيقظ في السابعة كل صباح,phrases.routine_talk,,,,,,,,,,,,,
+i walk to work,أمشي إلى العمل,phrases.routine_talk,,,,,,,,,,,,,
+i wash my face every morning,أغسل وجهي كل صباح,phrases.routine_talk,,,,,,,,,,,,,
+let us go for a picnic in the park,لنذهب في نزهة في الحديقة,phrases.routine_talk,,,,,,,,,,,,,
+let us go hiking this weekend,لنذهب للتنزه سيرا في عطلة هذا الأسبوع,phrases.routine_talk,,,,,,,,,,,,,
+let us go to the cinema tonight,لنذهب إلى السينما الليلة,phrases.routine_talk,,,,,,,,,,,,,
+let us play a game of football,لنلعب مباراة كرة قدم,phrases.routine_talk,,,,,,,,,,,,,
+"no spoilers, please",من فضلك دون كشف الأحداث,phrases.routine_talk,,,,,,,,,,,,,
+remember to stretch after exercising,تذكر أن تتمدد بعد التمرين,phrases.routine_talk,,,,,,,,,,,,,
+set the alarm for six o'clock,اضبط المنبه على السادسة,phrases.routine_talk,,,,,,,,,,,,,
+take a short rest between sets,خذ استراحة قصيرة بين المجموعات,phrases.routine_talk,,,,,,,,,,,,,
+the match ended in a draw,انتهت المباراة بالتعادل,phrases.routine_talk,,,,,,,,,,,,,
+who won the match last night,من فاز بالمباراة الليلة الماضية,phrases.routine_talk,,,,,,,,,,,,,
+can you help me find this,هل يمكنك مساعدتي في إيجاد هذا,phrases.shop_find,,,,,,,,,,,,,
+can you show me,هل يمكنك أن تريني,phrases.shop_find,,,,,,,,,,,,,
+could you check if you have it in stock,هل يمكنك التأكد من توفره,phrases.shop_find,,,,,,,,,,,,,
+do you have a basket,هل لديكم سلة,phrases.shop_find,,,,,,,,,,,,,
+do you have a bigger one,هل لديكم مقاس أكبر,phrases.shop_find,,,,,,,,,,,,,
+do you have a bigger size,هل لديكم مقاس أكبر,phrases.shop_find,,,,,,,,,,,,,
+do you have anything similar,هل لديكم شيء مشابه,phrases.shop_find,,,,,,,,,,,,,
+do you have this in another color,هل لديكم هذا بلون آخر,phrases.shop_find,,,,,,,,,,,,,
+do you have this in blue,هل لديكم هذا باللون الأزرق,phrases.shop_find,,,,,,,,,,,,,
+do you sell phone cases,هل تبيعون أغطية الهواتف,phrases.shop_find,,,,,,,,,,,,,
+do you sell umbrellas,هل تبيعون المظلات,phrases.shop_find,,,,,,,,,,,,,
+do you sell water,هل تبيعون الماء,phrases.shop_find,,,,,,,,,,,,,
+i am just looking,أنظر فقط,phrases.shop_find,,,,,,,,,,,,,
+i am looking for,أبحث عن,phrases.shop_find,,,,,,,,,,,,,
+i am looking for a gift,أبحث عن هدية,phrases.shop_find,,,,,,,,,,,,,
+i need a charger,أحتاج إلى شاحن,phrases.shop_find,,,,,,,,,,,,,
+i need a kilo of tomatoes,أحتاج إلى كيلوغرام من الطماطم,phrases.shop_find,,,,,,,,,,,,,
+is there a market nearby,هل يوجد سوق قريب,phrases.shop_find,,,,,,,,,,,,,
+is there a pharmacy nearby,هل توجد صيدلية قريبة,phrases.shop_find,,,,,,,,,,,,,
+is this item in stock,هل هذا الصنف متوفر,phrases.shop_find,,,,,,,,,,,,,
+is this on sale,هل هذا في التخفيضات,phrases.shop_find,,,,,,,,,,,,,
+it smells amazing,رائحته رائعة,phrases.shop_find,,,,,,,,,,,,,
+wash the fruit before eating,اغسل الفاكهة قبل الأكل,phrases.shop_find,,,,,,,,,,,,,
+we are out of milk and bread,نفد الحليب والخبز,phrases.shop_find,,,,,,,,,,,,,
+when does the shop open,متى يفتح المحل,phrases.shop_find,,,,,,,,,,,,,
+where are the fruits,أين الفواكه,phrases.shop_find,,,,,,,,,,,,,
+where are the shopping bags,أين أكياس التسوق,phrases.shop_find,,,,,,,,,,,,,
+where can i find,أين يمكنني أن أجد,phrases.shop_find,,,,,,,,,,,,,
+where can i find shoes,أين أجد الأحذية,phrases.shop_find,,,,,,,,,,,,,
+where can i find the batteries,أين أجد البطاريات,phrases.shop_find,,,,,,,,,,,,,
+where can i find the dairy products,أين أجد منتجات الألبان,phrases.shop_find,,,,,,,,,,,,,
+where do i find the cashier,أين أجد أمين الصندوق,phrases.shop_find,,,,,,,,,,,,,
+where is the bakery section,أين قسم المخبوزات,phrases.shop_find,,,,,,,,,,,,,
+where is the checkout,أين الدفع,phrases.shop_find,,,,,,,,,,,,,
+where is the dairy aisle,أين قسم الألبان,phrases.shop_find,,,,,,,,,,,,,
+where is the fitting room,أين غرفة القياس,phrases.shop_find,,,,,,,,,,,,,
+which aisle has the rice,في أي ممر الأرز,phrases.shop_find,,,,,,,,,,,,,
+can i get a bag for this,هل أستطيع الحصول على كيس لهذا,phrases.shop_pay,,,,,,,,,,,,,
+can i get a gift receipt,هل يمكنني الحصول على إيصال هدية,phrases.shop_pay,,,,,,,,,,,,,
+can i have a bag,هل يمكنني الحصول على كيس,phrases.shop_pay,,,,,,,,,,,,,
+can i have a receipt,هل يمكنني الحصول على إيصال,phrases.shop_pay,,,,,,,,,,,,,
+can i pay at the counter,هل يمكنني الدفع عند الصندوق,phrases.shop_pay,,,,,,,,,,,,,
+can you wrap it as a gift,هل يمكنك تغليفه كهدية,phrases.shop_pay,,,,,,,,,,,,,
+could i see the receipt again,هل يمكنني رؤية الإيصال مرة أخرى,phrases.shop_pay,,,,,,,,,,,,,
+could you deliver it to my address,هل يمكنك توصيله إلى عنواني,phrases.shop_pay,,,,,,,,,,,,,
+could you wrap it as a gift,هل يمكنكم تغليفه كهدية,phrases.shop_pay,,,,,,,,,,,,,
+do you accept cash,هل تقبلون الدفع نقدًا,phrases.shop_pay,,,,,,,,,,,,,
+do you have a bag,هل لديكم كيس,phrases.shop_pay,,,,,,,,,,,,,
+do you have a bag for this,هل لديكم كيس لهذا,phrases.shop_pay,,,,,,,,,,,,,
+i will pay in cash,سأدفع نقدًا,phrases.shop_pay,,,,,,,,,,,,,
+i will pay now,سأدفع الآن,phrases.shop_pay,,,,,,,,,,,,,
+i will take these two,سآخذ هذين,phrases.shop_pay,,,,,,,,,,,,,
+"i would like a bag, please",أود حقيبة من فضلك,phrases.shop_pay,,,,,,,,,,,,,
+keep the change,احتفظ بالباقي,phrases.shop_pay,,,,,,,,,,,,,
+please keep the change,احتفظ بالباقي من فضلك,phrases.shop_pay,,,,,,,,,,,,,
+please put it in a bag,ضعه في كيس من فضلك,phrases.shop_pay,,,,,,,,,,,,,
+there seems to be a mistake in the bill,يبدو أن هناك خطأ في الفاتورة,phrases.shop_pay,,,,,,,,,,,,,
+where do i pay,أين أدفع,phrases.shop_pay,,,,,,,,,,,,,
+can i have a discount,هل يمكنني الحصول على خصم,phrases.shop_price,,,,,,,,,,,,,
+can i pay by card,هل يمكنني الدفع بالبطاقة,phrases.shop_price,,,,,,,,,,,,,
+can i pay in cash,هل يمكنني الدفع نقدًا,phrases.shop_price,,,,,,,,,,,,,
+could you give me a better price,هل يمكنك تقديم سعر أفضل,phrases.shop_price,,,,,,,,,,,,,
+do you have a student discount,هل لديكم خصم للطلاب,phrases.shop_price,,,,,,,,,,,,,
+do you have anything cheaper,هل لديكم شيء أرخص,phrases.shop_price,,,,,,,,,,,,,
+does it include delivery,هل يشمل التوصيل,phrases.shop_price,,,,,,,,,,,,,
+how much does this cost,كم يكلف هذا,phrases.shop_price,,,,,,,,,,,,,
+how much for all of it,بكم كل هذا,phrases.shop_price,,,,,,,,,,,,,
+how much for two of them,كم سعر اثنين منهما,phrases.shop_price,,,,,,,,,,,,,
+how much is this,كم سعر هذا,phrases.shop_price,,,,,,,,,,,,,
+how much is this one,بكم هذا,phrases.shop_price,,,,,,,,,,,,,
+i am open to suggestions,أرحب بالاقتراحات,phrases.shop_price,,,,,,,,,,,,,
+i would like a full refund,أريد استرداد كامل المبلغ,phrases.shop_price,,,,,,,,,,,,,
+i would like to return this item,أريد إرجاع هذه القطعة,phrases.shop_price,,,,,,,,,,,,,
+is delivery included,هل التوصيل مشمول,phrases.shop_price,,,,,,,,,,,,,
+is that the best price,هل هذا أفضل سعر,phrases.shop_price,,,,,,,,,,,,,
+is there a cheaper option,هل هناك خيار أرخص,phrases.shop_price,,,,,,,,,,,,,
+is there a discount for two,هل هناك خصم على اثنين,phrases.shop_price,,,,,,,,,,,,,
+is there a discount today,هل يوجد خصم اليوم,phrases.shop_price,,,,,,,,,,,,,
+is there any flexibility on the price,هل هناك مرونة في السعر,phrases.shop_price,,,,,,,,,,,,,
+is this price final,هل هذا السعر نهائي,phrases.shop_price,,,,,,,,,,,,,
+it is a win-win situation,إنه وضع مربح للجميع,phrases.shop_price,,,,,,,,,,,,,
+let us discuss the terms clearly,لنناقش الشروط بوضوح,phrases.shop_price,,,,,,,,,,,,,
+let us make sure both sides are happy,لنتأكد من رضا الطرفين,phrases.shop_price,,,,,,,,,,,,,
+let us put it in writing,لنكتب ذلك رسميًا,phrases.shop_price,,,,,,,,,,,,,
+let us read the contract carefully,لنقرأ العقد بعناية,phrases.shop_price,,,,,,,,,,,,,
+let us review the details before signing,لنراجع التفاصيل قبل التوقيع,phrases.shop_price,,,,,,,,,,,,,
+that is a bit expensive,هذا غالٍ قليلا,phrases.shop_price,,,,,,,,,,,,,
+that is a fair price,هذا سعر عادل,phrases.shop_price,,,,,,,,,,,,,
+that is a good price,هذا سعر جيد,phrases.shop_price,,,,,,,,,,,,,
+that is more than i expected,هذا أكثر مما توقعت,phrases.shop_price,,,,,,,,,,,,,
+that is too much,هذا كثير جدًا,phrases.shop_price,,,,,,,,,,,,,
