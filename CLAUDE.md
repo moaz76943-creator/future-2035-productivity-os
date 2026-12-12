@@ -44,6 +44,13 @@ Mandatory for every agent (Claude, Gemini flash, opencode, api_runner via OpenRo
    the language's cap in `packs/language_rules.json`; run only `python3 tool/check_data_safety.py`, then
    `bash tool/ship_words.sh "title"` (merges into `claude-dev`). Big batches (400-600 words, many languages), merge each one.
 
+7. **Growth goal (owner, 2026-12-12)**: raise the important weak languages (list and targets in `packs/language_goals.json`, progress with
+   `python3 tool/ai/packs/goal_status.py`) to numbers very close to the strong languages (~7,300 of 7,357 concepts). For these languages the
+   class cap in `language_rules.json` is a ceiling for agent packs only; hand/Gemini CSV batches may go past it. Writers are Gemini or native
+   speakers through CSV; never guess, never write si ky jv am km my ps ig om yo ha or Hebrew. Before importing a Gemini CSV, check every row:
+   the translation must follow the ENGLISH text (the Arabic hint can be wrong). Every report must say no native speaker has reviewed the words.
+- **Gemini rounds**: follow `docs/GEMINI_WORDS_WORKFLOW.md` (request files via `tool/ai/packs/make_gemini_requests.py`, import via `import_gemini.py`); check numbering and the known Gemini mistakes listed there before importing.
+
 ## 6. User Data Safety (an update must NEVER cost the user data)
 - Read `docs/DATA_SAFETY.md` before touching `lib/core/database`, backup/restore, word packs or `android/app/build.gradle.kts`.
 - Schema change = raise `AppDatabase.currentSchemaVersion` + guarded additive `if (from < N)` step + a migration test + `python3 tool/check_data_safety.py --update`.
