@@ -51,6 +51,7 @@ Mandatory for every agent (Claude, Gemini flash, opencode, api_runner via OpenRo
    class cap in `language_rules.json` is a ceiling for agent packs only; hand/Gemini CSV batches may go past it. Writers are Gemini or native
    speakers through CSV; never guess, never write si ky jv am km my ps ig om yo ha or Hebrew. Before importing a Gemini CSV, check every row:
    the translation must follow the ENGLISH text (the Arabic hint can be wrong). Every report must say no native speaker has reviewed the words.
+- **Gemini rounds**: follow `docs/GEMINI_WORDS_WORKFLOW.md` (request files via `tool/ai/packs/make_gemini_requests.py`, import via `import_gemini.py`); check numbering and the known Gemini mistakes listed there before importing.
 
 ## 6. User Data Safety (an update must NEVER cost the user data)
 - Read `docs/DATA_SAFETY.md` before touching `lib/core/database`, backup/restore, word packs or `android/app/build.gradle.kts`.
