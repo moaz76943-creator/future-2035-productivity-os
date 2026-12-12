@@ -410,6 +410,7 @@
   "life.clothing.hi_0278_a2": "معطف مطر",
   "life.clothing.hi_0333_b1": "مقاس الملابس",
   "life.clothing.hi_0334_b1": "قماش قطني",
+  "life.clothing.hi_0335_b1": "سلسلة",
   "life.clothing.hi_0336_b1": "معطف شتوي",
   "life.clothing.hi_0337_b1": "مريح",
   "life.clothing.hi_0338_b1": "دافئ",
@@ -747,6 +748,18 @@
   "study.numbers_time.hi_0443_a2": "ستة",
   "study.numbers_time.hi_0444_a2": "سبعة",
   "study.numbers_time.hi_0445_a2": "ثمانية",
+  "study.numbers_time.hi_0446_a2": "تسعة",
+  "study.numbers_time.hi_0448_a2": "أمس",
+  "study.numbers_time.hi_0451_a2": "سنة",
+  "study.numbers_time.hi_0452_a2": "جدول زمني",
+  "study.numbers_time.hi_0503_b1": "ألف",
+  "study.numbers_time.hi_0504_b1": "عشرة آلاف",
+  "study.numbers_time.hi_0505_b1": "جدول",
+  "study.numbers_time.hi_0506_b1": "إدارة الوقت",
+  "study.numbers_time.hi_0507_b1": "في الوقت المحدد",
+  "study.numbers_time.hi_0508_b1": "ببطء",
+  "study.numbers_time.hi_0509_b1": "استغلال الوقت",
+  "study.numbers_time.hi_0510_b1": "الالتزام بالموعد",
   "study.numbers_time.hour": "ساعة زمنية",
   "study.numbers_time.hundred": "مئة",
   "study.numbers_time.midnight": "منتصف الليل",
@@ -782,6 +795,29 @@
   "study.office_tech.folder": "مجلد",
   "study.office_tech.hardware": "عتاد حاسوب",
   "study.office_tech.headphones": "سماعات رأس",
+  "study.office_tech.hi_0374_a1": "هاتف",
+  "study.office_tech.hi_0375_a1": "شاشة",
+  "study.office_tech.hi_0376_a1": "لوحة مفاتيح",
+  "study.office_tech.hi_0378_a1": "طابعة",
+  "study.office_tech.hi_0379_a1": "ملف",
+  "study.office_tech.hi_0381_a1": "مكتب",
+  "study.office_tech.hi_0382_a1": "ورق",
+  "study.office_tech.hi_0434_a2": "كلمة المرور",
+  "study.office_tech.hi_0435_a2": "تطبيق",
+  "study.office_tech.hi_0436_a2": "مجلد",
+  "study.office_tech.hi_0437_a2": "اجتماع",
+  "study.office_tech.hi_0438_a2": "تقرير",
+  "study.office_tech.hi_0439_a2": "خطة",
+  "study.office_tech.hi_0441_a2": "تحديث",
+  "study.office_tech.hi_0442_a2": "لاسلكي",
+  "study.office_tech.hi_0493_b1": "قاعدة بيانات",
+  "study.office_tech.hi_0494_b1": "كفاءة",
+  "study.office_tech.hi_0495_b1": "تكوين النظام",
+  "study.office_tech.hi_0496_b1": "واجهة المستخدم",
+  "study.office_tech.hi_0497_b1": "تنظيم الملفات",
+  "study.office_tech.hi_0498_b1": "التحقق من البيانات",
+  "study.office_tech.hi_0499_b1": "سريع الاستجابة",
+  "study.office_tech.hi_0500_b1": "موثوق",
   "study.office_tech.internet": "إنترنت",
   "study.office_tech.keyboard": "لوحة مفاتيح",
   "study.office_tech.laptop": "حاسوب محمول",
@@ -807,6 +843,23 @@
   "study.polite_phrases.goodbye": "إلى اللقاء",
   "study.polite_phrases.have_a_nice_day": "يوم سعيد لك",
   "study.polite_phrases.hello": "مرحباً",
+  "study.polite_phrases.hi_0415_a1": "أهلا وسهلا",
+  "study.polite_phrases.hi_0417_a1": "عفوا",
+  "study.polite_phrases.hi_0418_a1": "لا مشكلة",
+  "study.polite_phrases.hi_0419_a1": "أراك لاحقا",
+  "study.polite_phrases.hi_0421_a1": "تصبح على خير",
+  "study.polite_phrases.hi_0422_a1": "حسنا",
+  "study.polite_phrases.hi_0473_a2": "تفضل بالدخول",
+  "study.polite_phrases.hi_0474_a2": "على الرحب والسعة",
+  "study.polite_phrases.hi_0475_a2": "هل يمكنك المساعدة",
+  "study.polite_phrases.hi_0476_a2": "تحدث ببطء",
+  "study.polite_phrases.hi_0477_a2": "أراك غدا",
+  "study.polite_phrases.hi_0478_a2": "عمل رائع",
+  "study.polite_phrases.hi_0479_a2": "أطيب التمنيات",
+  "study.polite_phrases.hi_0480_a2": "نعتذر عن الإزعاج",
+  "study.polite_phrases.hi_0481_a2": "أنا موافق",
+  "study.polite_phrases.hi_0482_a2": "شكرا على المساعدة",
+  "study.polite_phrases.hi_0542_b1": "أراك قريبا",
   "study.polite_phrases.how_are_you": "كيف حالك",
   "study.polite_phrases.i_am_fine": "أنا بخير",
   "study.polite_phrases.i_am_sorry": "أنا آسف",
@@ -834,6 +887,23 @@
   "study.school.glue": "صمغ",
   "study.school.grade": "درجة علمية",
   "study.school.graduation": "تخرج",
+  "study.school.hi_0363_a1": "مدرسة",
+  "study.school.hi_0367_a1": "كتاب",
+  "study.school.hi_0368_a1": "دفتر",
+  "study.school.hi_0371_a1": "ممحاة",
+  "study.school.hi_0372_a1": "حقيبة مدرسية",
+  "study.school.hi_0428_a2": "سبورة",
+  "study.school.hi_0431_a2": "فصل دراسي",
+  "study.school.hi_0432_a2": "زميل الدراسة",
+  "study.school.hi_0484_b1": "القدرة على التعلم",
+  "study.school.hi_0485_b1": "ملاحظات الدراسة",
+  "study.school.hi_0486_b1": "ملخص الدرس",
+  "study.school.hi_0487_b1": "تدوين الملاحظات",
+  "study.school.hi_0488_b1": "تلخيص النقاط الرئيسية",
+  "study.school.hi_0489_b1": "منظم",
+  "study.school.hi_0490_b1": "واضح ومفهوم",
+  "study.school.hi_0491_b1": "المراجعة تقوي الذاكرة",
+  "study.school.hi_0492_b1": "أنهيت قراءة الفصل",
   "study.school.homework": "واجب منزلي",
   "study.school.laboratory": "مختبر",
   "study.school.lecture": "محاضرة",
@@ -852,6 +922,9 @@
   "study.school.teacher": "معلم",
   "study.school.university": "جامعة",
   "study.school.whiteboard": "سبورة",
+  "study.subjects.politics": "السياسة",
+  "study.subjects.religion": "الدين",
+  "study.verbs_daily.pray": "يصلي",
   "study_and_work.career_and_travel.hi_1": "مقابلة",
   "study_and_work.career_and_travel.hi_2": "مؤهل",
   "study_and_work.career_and_travel.hi_3": "تقاعد",
@@ -875,6 +948,22 @@
   "world.animals_plants.elephant": "فيل",
   "world.animals_plants.falcon": "صقر",
   "world.animals_plants.giraffe": "زرافة",
+  "world.animals_plants.hi_0556_a1": "حصان",
+  "world.animals_plants.hi_0557_a1": "خروف",
+  "world.animals_plants.hi_0559_a1": "شجرة",
+  "world.animals_plants.hi_0614_a2": "نمر",
+  "world.animals_plants.hi_0619_a2": "غصن",
+  "world.animals_plants.hi_0620_a2": "جذر",
+  "world.animals_plants.hi_0622_a2": "نخلة",
+  "world.animals_plants.hi_0674_b1": "بومة",
+  "world.animals_plants.hi_0675_b1": "نباتات خضراء",
+  "world.animals_plants.hi_0676_b1": "غابة مطيرة",
+  "world.animals_plants.hi_0677_b1": "الحياة البرية",
+  "world.animals_plants.hi_0678_b1": "زراعة الأشجار",
+  "world.animals_plants.hi_0679_b1": "رعاية الحيوانات",
+  "world.animals_plants.hi_0680_b1": "نادر",
+  "world.animals_plants.hi_0681_b1": "الأشجار تنقي الهواء",
+  "world.animals_plants.hi_0682_b1": "الطيور تغرد صباحا",
   "world.animals_plants.horse": "حصان",
   "world.animals_plants.leaf": "ورقة شجر",
   "world.animals_plants.lion": "أسد",
@@ -894,6 +983,27 @@
   "world.city_directions.city": "مدينة",
   "world.city_directions.crosswalk": "ممر مشاة",
   "world.city_directions.east": "شرق",
+  "world.city_directions.hi_0574_a1": "طريق",
+  "world.city_directions.hi_0575_a1": "شارع",
+  "world.city_directions.hi_0577_a1": "حديقة",
+  "world.city_directions.hi_0578_a1": "يسار",
+  "world.city_directions.hi_0579_a1": "يمين",
+  "world.city_directions.hi_0580_a1": "أمام",
+  "world.city_directions.hi_0581_a1": "خلف",
+  "world.city_directions.hi_0582_a1": "خريطة",
+  "world.city_directions.hi_0638_a2": "إشارة المرور",
+  "world.city_directions.hi_0639_a2": "مبنى",
+  "world.city_directions.hi_0642_a2": "عنوان",
+  "world.city_directions.hi_0693_b1": "وسط المدينة",
+  "world.city_directions.hi_0694_b1": "رصيف المشاة",
+  "world.city_directions.hi_0695_b1": "موقف الحافلات",
+  "world.city_directions.hi_0696_b1": "مسافة",
+  "world.city_directions.hi_0697_b1": "امش مستقيما",
+  "world.city_directions.hi_0698_b1": "انعطف يسارا",
+  "world.city_directions.hi_0699_b1": "قريب",
+  "world.city_directions.hi_0700_b1": "بعيد",
+  "world.city_directions.hi_0701_b1": "سر ثم يمينا",
+  "world.city_directions.hi_0702_b1": "المكتبة قرب الحديقة",
   "world.city_directions.hospital": "مستشفى",
   "world.city_directions.house": "منزل",
   "world.city_directions.intersection": "تقاطع طرق",
@@ -916,6 +1026,7 @@
   "world.city_directions.tunnel": "نفق",
   "world.city_directions.village": "قرية",
   "world.city_directions.west": "غرب",
+  "world.countries.flag": "علم",
   "world.jobs_sports.archery": "رماية بالقوس",
   "world.jobs_sports.architect": "معماري",
   "world.jobs_sports.basketball": "كرة سلة",
@@ -929,6 +1040,27 @@
   "world.jobs_sports.engineer": "مهندس",
   "world.jobs_sports.farmer": "مزارع",
   "world.jobs_sports.football": "كرة قدم",
+  "world.jobs_sports.hi_0583_a1": "طبيب",
+  "world.jobs_sports.hi_0584_a1": "ممرضة",
+  "world.jobs_sports.hi_0585_a1": "مهندس",
+  "world.jobs_sports.hi_0587_a1": "سائق",
+  "world.jobs_sports.hi_0591_a1": "ركض",
+  "world.jobs_sports.hi_0592_a1": "رياضة",
+  "world.jobs_sports.hi_0646_a2": "صحفي",
+  "world.jobs_sports.hi_0648_a2": "تنس الطاولة",
+  "world.jobs_sports.hi_0650_a2": "تسلق الجبال",
+  "world.jobs_sports.hi_0651_a2": "مسابقة",
+  "world.jobs_sports.hi_0652_a2": "فريق",
+  "world.jobs_sports.hi_0703_b1": "مهنة",
+  "world.jobs_sports.hi_0704_b1": "خبرة عملية",
+  "world.jobs_sports.hi_0705_b1": "لياقة بدنية",
+  "world.jobs_sports.hi_0706_b1": "روح رياضية",
+  "world.jobs_sports.hi_0707_b1": "تدريب منتظم",
+  "world.jobs_sports.hi_0708_b1": "عمل جماعي",
+  "world.jobs_sports.hi_0709_b1": "محترف",
+  "world.jobs_sports.hi_0710_b1": "نشيط",
+  "world.jobs_sports.hi_0711_b1": "العمل الجماعي أسرع",
+  "world.jobs_sports.hi_0712_b1": "الرياضة تقوي الجسم",
   "world.jobs_sports.hiking": "تسلق الجبال",
   "world.jobs_sports.medal": "ميدالية",
   "world.jobs_sports.nurse": "ممرض",
@@ -938,6 +1070,7 @@
   "world.jobs_sports.programmer": "مبرمج",
   "world.jobs_sports.running": "جري",
   "world.jobs_sports.scientist": "عالم",
+  "world.jobs_sports.soldier": "جندي",
   "world.jobs_sports.sport": "رياضة",
   "world.jobs_sports.stadium": "ملعب",
   "world.jobs_sports.swimming": "سباحة",
@@ -952,6 +1085,21 @@
   "world.materials_shop.cotton": "قطن",
   "world.materials_shop.customer": "زبون",
   "world.materials_shop.discount": "خصم سعر",
+  "world.materials_shop.hi_0594_a1": "سوق",
+  "world.materials_shop.hi_0597_a1": "خشب",
+  "world.materials_shop.hi_0599_a1": "زجاج",
+  "world.materials_shop.hi_0653_a2": "سوبرماركت",
+  "world.materials_shop.hi_0654_a2": "صيدلية",
+  "world.materials_shop.hi_0660_a2": "جلد",
+  "world.materials_shop.hi_0661_a2": "فخار",
+  "world.materials_shop.hi_0662_a2": "كرتون",
+  "world.materials_shop.hi_0713_b1": "جودة عالية",
+  "world.materials_shop.hi_0714_b1": "مادة صديقة للبيئة",
+  "world.materials_shop.hi_0716_b1": "خدمة العملاء",
+  "world.materials_shop.hi_0717_b1": "التسوق",
+  "world.materials_shop.hi_0718_b1": "يدفع",
+  "world.materials_shop.hi_0719_b1": "متين",
+  "world.materials_shop.hi_0720_b1": "سعر معقول",
   "world.materials_shop.invoice": "فاتورة",
   "world.materials_shop.kilogram": "كيلوغرام",
   "world.materials_shop.leather": "جلد طبيعي",
@@ -981,6 +1129,19 @@
   "world.nature_weather.desert": "صحراء",
   "world.nature_weather.fog": "ضباب",
   "world.nature_weather.forest": "غابة",
+  "world.nature_weather.hi_0543_a1": "شمس",
+  "world.nature_weather.hi_0545_a1": "سماء",
+  "world.nature_weather.hi_0547_a1": "مطر",
+  "world.nature_weather.hi_0604_a2": "درجة الحرارة",
+  "world.nature_weather.hi_0608_a2": "صحراء",
+  "world.nature_weather.hi_0611_a2": "مشمس",
+  "world.nature_weather.hi_0612_a2": "غائم",
+  "world.nature_weather.hi_0664_b1": "توقعات الطقس",
+  "world.nature_weather.hi_0666_b1": "رطوبة",
+  "world.nature_weather.hi_0667_b1": "معتدل",
+  "world.nature_weather.hi_0668_b1": "رطب",
+  "world.nature_weather.hi_0669_b1": "شروق الشمس",
+  "world.nature_weather.hi_0670_b1": "تمطر",
   "world.nature_weather.horizon": "أفق",
   "world.nature_weather.humidity": "رطوبة",
   "world.nature_weather.island": "جزيرة",
@@ -1016,6 +1177,23 @@
   "world.transport_travel.driver": "سائق",
   "world.transport_travel.fuel": "وقود",
   "world.transport_travel.harbor": "ميناء",
+  "world.transport_travel.hi_0566_a1": "طائرة",
+  "world.transport_travel.hi_0568_a1": "سفينة",
+  "world.transport_travel.hi_0569_a1": "مطار",
+  "world.transport_travel.hi_0570_a1": "محطة قطار",
+  "world.transport_travel.hi_0572_a1": "حقيبة سفر",
+  "world.transport_travel.hi_0623_a2": "مترو",
+  "world.transport_travel.hi_0625_a2": "جواز سفر",
+  "world.transport_travel.hi_0628_a2": "سائح",
+  "world.transport_travel.hi_0631_a2": "يغادر",
+  "world.transport_travel.hi_0632_a2": "يصل",
+  "world.transport_travel.hi_0683_b1": "نقل عام",
+  "world.transport_travel.hi_0684_b1": "قطار سريع",
+  "world.transport_travel.hi_0685_b1": "حجز تذكرة",
+  "world.transport_travel.hi_0687_b1": "تبديل المواصلات",
+  "world.transport_travel.hi_0688_b1": "يستكشف",
+  "world.transport_travel.hi_0689_b1": "سريع ومريح",
+  "world.transport_travel.hi_0690_b1": "آمن",
   "world.transport_travel.hotel": "فندق",
   "world.transport_travel.map": "خريطة",
   "world.transport_travel.passenger": "راكب",
@@ -1800,6 +1978,10 @@
    "ar": "قماش قطني",
    "en": "cotton fabric"
   },
+  "life.clothing.hi_0335_b1": {
+   "ar": "سلسلة",
+   "en": "chain"
+  },
   "life.clothing.hi_0336_b1": {
    "ar": "معطف شتوي",
    "en": "winter coat"
@@ -2323,6 +2505,738 @@
   "study.numbers_time.hi_0445_a2": {
    "ar": "ثمانية",
    "en": "eight"
+  },
+  "study.numbers_time.hi_0446_a2": {
+   "ar": "تسعة",
+   "en": "nine"
+  },
+  "study.numbers_time.hi_0448_a2": {
+   "ar": "أمس",
+   "en": "yesterday"
+  },
+  "study.numbers_time.hi_0451_a2": {
+   "ar": "سنة",
+   "en": "year"
+  },
+  "study.numbers_time.hi_0452_a2": {
+   "ar": "جدول زمني",
+   "en": "timetable"
+  },
+  "study.numbers_time.hi_0503_b1": {
+   "ar": "ألف",
+   "en": "thousand"
+  },
+  "study.numbers_time.hi_0504_b1": {
+   "ar": "عشرة آلاف",
+   "en": "ten thousand"
+  },
+  "study.numbers_time.hi_0505_b1": {
+   "ar": "جدول",
+   "en": "schedule"
+  },
+  "study.numbers_time.hi_0506_b1": {
+   "ar": "إدارة الوقت",
+   "en": "time management"
+  },
+  "study.numbers_time.hi_0507_b1": {
+   "ar": "في الوقت المحدد",
+   "en": "on time"
+  },
+  "study.numbers_time.hi_0508_b1": {
+   "ar": "ببطء",
+   "en": "slowly"
+  },
+  "study.numbers_time.hi_0509_b1": {
+   "ar": "استغلال الوقت",
+   "en": "use time wisely"
+  },
+  "study.numbers_time.hi_0510_b1": {
+   "ar": "الالتزام بالموعد",
+   "en": "meet deadline"
+  },
+  "study.office_tech.hi_0374_a1": {
+   "ar": "هاتف",
+   "en": "phone"
+  },
+  "study.office_tech.hi_0375_a1": {
+   "ar": "شاشة",
+   "en": "screen"
+  },
+  "study.office_tech.hi_0376_a1": {
+   "ar": "لوحة مفاتيح",
+   "en": "keyboard"
+  },
+  "study.office_tech.hi_0378_a1": {
+   "ar": "طابعة",
+   "en": "printer"
+  },
+  "study.office_tech.hi_0379_a1": {
+   "ar": "ملف",
+   "en": "file"
+  },
+  "study.office_tech.hi_0381_a1": {
+   "ar": "مكتب",
+   "en": "office"
+  },
+  "study.office_tech.hi_0382_a1": {
+   "ar": "ورق",
+   "en": "paper"
+  },
+  "study.office_tech.hi_0434_a2": {
+   "ar": "كلمة المرور",
+   "en": "password"
+  },
+  "study.office_tech.hi_0435_a2": {
+   "ar": "تطبيق",
+   "en": "application"
+  },
+  "study.office_tech.hi_0436_a2": {
+   "ar": "مجلد",
+   "en": "folder"
+  },
+  "study.office_tech.hi_0437_a2": {
+   "ar": "اجتماع",
+   "en": "meeting"
+  },
+  "study.office_tech.hi_0438_a2": {
+   "ar": "تقرير",
+   "en": "report"
+  },
+  "study.office_tech.hi_0439_a2": {
+   "ar": "خطة",
+   "en": "plan"
+  },
+  "study.office_tech.hi_0441_a2": {
+   "ar": "تحديث",
+   "en": "update"
+  },
+  "study.office_tech.hi_0442_a2": {
+   "ar": "لاسلكي",
+   "en": "wireless"
+  },
+  "study.office_tech.hi_0493_b1": {
+   "ar": "قاعدة بيانات",
+   "en": "database"
+  },
+  "study.office_tech.hi_0494_b1": {
+   "ar": "كفاءة",
+   "en": "efficiency"
+  },
+  "study.office_tech.hi_0495_b1": {
+   "ar": "تكوين النظام",
+   "en": "system configuration"
+  },
+  "study.office_tech.hi_0496_b1": {
+   "ar": "واجهة المستخدم",
+   "en": "user interface"
+  },
+  "study.office_tech.hi_0497_b1": {
+   "ar": "تنظيم الملفات",
+   "en": "organize files"
+  },
+  "study.office_tech.hi_0498_b1": {
+   "ar": "التحقق من البيانات",
+   "en": "verify data"
+  },
+  "study.office_tech.hi_0499_b1": {
+   "ar": "سريع الاستجابة",
+   "en": "responsive"
+  },
+  "study.office_tech.hi_0500_b1": {
+   "ar": "موثوق",
+   "en": "reliable"
+  },
+  "study.polite_phrases.hi_0415_a1": {
+   "ar": "أهلا وسهلا",
+   "en": "welcome"
+  },
+  "study.polite_phrases.hi_0417_a1": {
+   "ar": "عفوا",
+   "en": "excuse me"
+  },
+  "study.polite_phrases.hi_0418_a1": {
+   "ar": "لا مشكلة",
+   "en": "no problem"
+  },
+  "study.polite_phrases.hi_0419_a1": {
+   "ar": "أراك لاحقا",
+   "en": "see you later"
+  },
+  "study.polite_phrases.hi_0421_a1": {
+   "ar": "تصبح على خير",
+   "en": "good night"
+  },
+  "study.polite_phrases.hi_0422_a1": {
+   "ar": "حسنا",
+   "en": "okay"
+  },
+  "study.polite_phrases.hi_0473_a2": {
+   "ar": "تفضل بالدخول",
+   "en": "please come in"
+  },
+  "study.polite_phrases.hi_0474_a2": {
+   "ar": "على الرحب والسعة",
+   "en": "you are welcome"
+  },
+  "study.polite_phrases.hi_0475_a2": {
+   "ar": "هل يمكنك المساعدة",
+   "en": "can you help"
+  },
+  "study.polite_phrases.hi_0476_a2": {
+   "ar": "تحدث ببطء",
+   "en": "please speak slowly"
+  },
+  "study.polite_phrases.hi_0477_a2": {
+   "ar": "أراك غدا",
+   "en": "see you tomorrow"
+  },
+  "study.polite_phrases.hi_0478_a2": {
+   "ar": "عمل رائع",
+   "en": "great job"
+  },
+  "study.polite_phrases.hi_0479_a2": {
+   "ar": "أطيب التمنيات",
+   "en": "best wishes"
+  },
+  "study.polite_phrases.hi_0480_a2": {
+   "ar": "نعتذر عن الإزعاج",
+   "en": "sorry for inconvenience"
+  },
+  "study.polite_phrases.hi_0481_a2": {
+   "ar": "أنا موافق",
+   "en": "i agree"
+  },
+  "study.polite_phrases.hi_0482_a2": {
+   "ar": "شكرا على المساعدة",
+   "en": "thanks for help"
+  },
+  "study.polite_phrases.hi_0542_b1": {
+   "ar": "أراك قريبا",
+   "en": "see you soon"
+  },
+  "study.school.hi_0363_a1": {
+   "ar": "مدرسة",
+   "en": "school"
+  },
+  "study.school.hi_0367_a1": {
+   "ar": "كتاب",
+   "en": "book"
+  },
+  "study.school.hi_0368_a1": {
+   "ar": "دفتر",
+   "en": "notebook"
+  },
+  "study.school.hi_0371_a1": {
+   "ar": "ممحاة",
+   "en": "eraser"
+  },
+  "study.school.hi_0372_a1": {
+   "ar": "حقيبة مدرسية",
+   "en": "school bag"
+  },
+  "study.school.hi_0428_a2": {
+   "ar": "سبورة",
+   "en": "blackboard"
+  },
+  "study.school.hi_0431_a2": {
+   "ar": "فصل دراسي",
+   "en": "term"
+  },
+  "study.school.hi_0432_a2": {
+   "ar": "زميل الدراسة",
+   "en": "classmate"
+  },
+  "study.school.hi_0484_b1": {
+   "ar": "القدرة على التعلم",
+   "en": "learning ability"
+  },
+  "study.school.hi_0485_b1": {
+   "ar": "ملاحظات الدراسة",
+   "en": "study notes"
+  },
+  "study.school.hi_0486_b1": {
+   "ar": "ملخص الدرس",
+   "en": "lesson summary"
+  },
+  "study.school.hi_0487_b1": {
+   "ar": "تدوين الملاحظات",
+   "en": "take notes"
+  },
+  "study.school.hi_0488_b1": {
+   "ar": "تلخيص النقاط الرئيسية",
+   "en": "summarize main points"
+  },
+  "study.school.hi_0489_b1": {
+   "ar": "منظم",
+   "en": "organized"
+  },
+  "study.school.hi_0490_b1": {
+   "ar": "واضح ومفهوم",
+   "en": "clear and understandable"
+  },
+  "study.school.hi_0491_b1": {
+   "ar": "المراجعة تقوي الذاكرة",
+   "en": "review boosts memory"
+  },
+  "study.school.hi_0492_b1": {
+   "ar": "أنهيت قراءة الفصل",
+   "en": "finished reading chapter"
+  },
+  "study.subjects.politics": {
+   "ar": "السياسة",
+   "en": "politics"
+  },
+  "study.subjects.religion": {
+   "ar": "الدين",
+   "en": "religion"
+  },
+  "study.verbs_daily.pray": {
+   "ar": "يصلي",
+   "en": "pray"
+  },
+  "study_and_work.career_and_travel.hi_1": {
+   "ar": "مقابلة",
+   "en": "interview"
+  },
+  "study_and_work.career_and_travel.hi_2": {
+   "ar": "مؤهل",
+   "en": "qualification"
+  },
+  "study_and_work.career_and_travel.hi_3": {
+   "ar": "تقاعد",
+   "en": "retirement"
+  },
+  "study_and_work.career_and_travel.hi_4": {
+   "ar": "ميزانية",
+   "en": "budget"
+  },
+  "study_and_work.career_and_travel.hi_6": {
+   "ar": "الجمارك",
+   "en": "customs duty"
+  },
+  "study_and_work.career_and_travel.hi_7": {
+   "ar": "برنامج الرحلة",
+   "en": "travel itinerary"
+  },
+  "world.animals_plants.hi_0556_a1": {
+   "ar": "حصان",
+   "en": "horse"
+  },
+  "world.animals_plants.hi_0557_a1": {
+   "ar": "خروف",
+   "en": "sheep"
+  },
+  "world.animals_plants.hi_0559_a1": {
+   "ar": "شجرة",
+   "en": "tree"
+  },
+  "world.animals_plants.hi_0614_a2": {
+   "ar": "نمر",
+   "en": "tiger"
+  },
+  "world.animals_plants.hi_0619_a2": {
+   "ar": "غصن",
+   "en": "branch"
+  },
+  "world.animals_plants.hi_0620_a2": {
+   "ar": "جذر",
+   "en": "root"
+  },
+  "world.animals_plants.hi_0622_a2": {
+   "ar": "نخلة",
+   "en": "palm tree"
+  },
+  "world.animals_plants.hi_0674_b1": {
+   "ar": "بومة",
+   "en": "owl"
+  },
+  "world.animals_plants.hi_0675_b1": {
+   "ar": "نباتات خضراء",
+   "en": "green plants"
+  },
+  "world.animals_plants.hi_0676_b1": {
+   "ar": "غابة مطيرة",
+   "en": "rainforest"
+  },
+  "world.animals_plants.hi_0677_b1": {
+   "ar": "الحياة البرية",
+   "en": "wildlife"
+  },
+  "world.animals_plants.hi_0678_b1": {
+   "ar": "زراعة الأشجار",
+   "en": "plant trees"
+  },
+  "world.animals_plants.hi_0679_b1": {
+   "ar": "رعاية الحيوانات",
+   "en": "care for animals"
+  },
+  "world.animals_plants.hi_0680_b1": {
+   "ar": "نادر",
+   "en": "rare"
+  },
+  "world.animals_plants.hi_0681_b1": {
+   "ar": "الأشجار تنقي الهواء",
+   "en": "trees purify air"
+  },
+  "world.animals_plants.hi_0682_b1": {
+   "ar": "الطيور تغرد صباحا",
+   "en": "birds chirp morning"
+  },
+  "world.city_directions.hi_0574_a1": {
+   "ar": "طريق",
+   "en": "path"
+  },
+  "world.city_directions.hi_0575_a1": {
+   "ar": "شارع",
+   "en": "road"
+  },
+  "world.city_directions.hi_0577_a1": {
+   "ar": "حديقة",
+   "en": "park"
+  },
+  "world.city_directions.hi_0578_a1": {
+   "ar": "يسار",
+   "en": "left"
+  },
+  "world.city_directions.hi_0579_a1": {
+   "ar": "يمين",
+   "en": "right"
+  },
+  "world.city_directions.hi_0580_a1": {
+   "ar": "أمام",
+   "en": "in front"
+  },
+  "world.city_directions.hi_0581_a1": {
+   "ar": "خلف",
+   "en": "behind"
+  },
+  "world.city_directions.hi_0582_a1": {
+   "ar": "خريطة",
+   "en": "map"
+  },
+  "world.city_directions.hi_0638_a2": {
+   "ar": "إشارة المرور",
+   "en": "traffic light"
+  },
+  "world.city_directions.hi_0639_a2": {
+   "ar": "مبنى",
+   "en": "building"
+  },
+  "world.city_directions.hi_0642_a2": {
+   "ar": "عنوان",
+   "en": "address"
+  },
+  "world.city_directions.hi_0693_b1": {
+   "ar": "وسط المدينة",
+   "en": "city center"
+  },
+  "world.city_directions.hi_0694_b1": {
+   "ar": "رصيف المشاة",
+   "en": "sidewalk"
+  },
+  "world.city_directions.hi_0695_b1": {
+   "ar": "موقف الحافلات",
+   "en": "bus stop"
+  },
+  "world.city_directions.hi_0696_b1": {
+   "ar": "مسافة",
+   "en": "distance"
+  },
+  "world.city_directions.hi_0697_b1": {
+   "ar": "امش مستقيما",
+   "en": "walk straight"
+  },
+  "world.city_directions.hi_0698_b1": {
+   "ar": "انعطف يسارا",
+   "en": "turn left"
+  },
+  "world.city_directions.hi_0699_b1": {
+   "ar": "قريب",
+   "en": "nearby"
+  },
+  "world.city_directions.hi_0700_b1": {
+   "ar": "بعيد",
+   "en": "distant"
+  },
+  "world.city_directions.hi_0701_b1": {
+   "ar": "سر ثم يمينا",
+   "en": "go straight right"
+  },
+  "world.city_directions.hi_0702_b1": {
+   "ar": "المكتبة قرب الحديقة",
+   "en": "library near park"
+  },
+  "world.countries.flag": {
+   "ar": "علم",
+   "en": "flag"
+  },
+  "world.jobs_sports.hi_0583_a1": {
+   "ar": "طبيب",
+   "en": "doctor"
+  },
+  "world.jobs_sports.hi_0584_a1": {
+   "ar": "ممرضة",
+   "en": "nurse"
+  },
+  "world.jobs_sports.hi_0585_a1": {
+   "ar": "مهندس",
+   "en": "engineer"
+  },
+  "world.jobs_sports.hi_0587_a1": {
+   "ar": "سائق",
+   "en": "driver"
+  },
+  "world.jobs_sports.hi_0591_a1": {
+   "ar": "ركض",
+   "en": "run"
+  },
+  "world.jobs_sports.hi_0592_a1": {
+   "ar": "رياضة",
+   "en": "sports"
+  },
+  "world.jobs_sports.hi_0646_a2": {
+   "ar": "صحفي",
+   "en": "journalist"
+  },
+  "world.jobs_sports.hi_0648_a2": {
+   "ar": "تنس الطاولة",
+   "en": "table tennis"
+  },
+  "world.jobs_sports.hi_0650_a2": {
+   "ar": "تسلق الجبال",
+   "en": "mountain climbing"
+  },
+  "world.jobs_sports.hi_0651_a2": {
+   "ar": "مسابقة",
+   "en": "competition"
+  },
+  "world.jobs_sports.hi_0652_a2": {
+   "ar": "فريق",
+   "en": "team"
+  },
+  "world.jobs_sports.hi_0703_b1": {
+   "ar": "مهنة",
+   "en": "profession"
+  },
+  "world.jobs_sports.hi_0704_b1": {
+   "ar": "خبرة عملية",
+   "en": "practical experience"
+  },
+  "world.jobs_sports.hi_0705_b1": {
+   "ar": "لياقة بدنية",
+   "en": "physical fitness"
+  },
+  "world.jobs_sports.hi_0706_b1": {
+   "ar": "روح رياضية",
+   "en": "sportsmanship"
+  },
+  "world.jobs_sports.hi_0707_b1": {
+   "ar": "تدريب منتظم",
+   "en": "regular training"
+  },
+  "world.jobs_sports.hi_0708_b1": {
+   "ar": "عمل جماعي",
+   "en": "teamwork"
+  },
+  "world.jobs_sports.hi_0709_b1": {
+   "ar": "محترف",
+   "en": "professional"
+  },
+  "world.jobs_sports.hi_0710_b1": {
+   "ar": "نشيط",
+   "en": "energetic"
+  },
+  "world.jobs_sports.hi_0711_b1": {
+   "ar": "العمل الجماعي أسرع",
+   "en": "teamwork finishes faster"
+  },
+  "world.jobs_sports.hi_0712_b1": {
+   "ar": "الرياضة تقوي الجسم",
+   "en": "sports strengthen body"
+  },
+  "world.jobs_sports.soldier": {
+   "ar": "جندي",
+   "en": "soldier"
+  },
+  "world.materials_shop.hi_0594_a1": {
+   "ar": "سوق",
+   "en": "market"
+  },
+  "world.materials_shop.hi_0597_a1": {
+   "ar": "خشب",
+   "en": "wood"
+  },
+  "world.materials_shop.hi_0599_a1": {
+   "ar": "زجاج",
+   "en": "glass"
+  },
+  "world.materials_shop.hi_0653_a2": {
+   "ar": "سوبرماركت",
+   "en": "supermarket"
+  },
+  "world.materials_shop.hi_0654_a2": {
+   "ar": "صيدلية",
+   "en": "pharmacy"
+  },
+  "world.materials_shop.hi_0660_a2": {
+   "ar": "جلد",
+   "en": "leather"
+  },
+  "world.materials_shop.hi_0661_a2": {
+   "ar": "فخار",
+   "en": "pottery"
+  },
+  "world.materials_shop.hi_0662_a2": {
+   "ar": "كرتون",
+   "en": "cardboard"
+  },
+  "world.materials_shop.hi_0713_b1": {
+   "ar": "جودة عالية",
+   "en": "high quality"
+  },
+  "world.materials_shop.hi_0714_b1": {
+   "ar": "مادة صديقة للبيئة",
+   "en": "eco friendly material"
+  },
+  "world.materials_shop.hi_0716_b1": {
+   "ar": "خدمة العملاء",
+   "en": "customer service"
+  },
+  "world.materials_shop.hi_0717_b1": {
+   "ar": "التسوق",
+   "en": "shopping"
+  },
+  "world.materials_shop.hi_0718_b1": {
+   "ar": "يدفع",
+   "en": "pay"
+  },
+  "world.materials_shop.hi_0719_b1": {
+   "ar": "متين",
+   "en": "durable"
+  },
+  "world.materials_shop.hi_0720_b1": {
+   "ar": "سعر معقول",
+   "en": "reasonable price"
+  },
+  "world.nature_weather.hi_0543_a1": {
+   "ar": "شمس",
+   "en": "sun"
+  },
+  "world.nature_weather.hi_0545_a1": {
+   "ar": "سماء",
+   "en": "sky"
+  },
+  "world.nature_weather.hi_0547_a1": {
+   "ar": "مطر",
+   "en": "rain"
+  },
+  "world.nature_weather.hi_0604_a2": {
+   "ar": "درجة الحرارة",
+   "en": "temperature"
+  },
+  "world.nature_weather.hi_0608_a2": {
+   "ar": "صحراء",
+   "en": "desert"
+  },
+  "world.nature_weather.hi_0611_a2": {
+   "ar": "مشمس",
+   "en": "sunny"
+  },
+  "world.nature_weather.hi_0612_a2": {
+   "ar": "غائم",
+   "en": "cloudy"
+  },
+  "world.nature_weather.hi_0664_b1": {
+   "ar": "توقعات الطقس",
+   "en": "weather forecast"
+  },
+  "world.nature_weather.hi_0666_b1": {
+   "ar": "رطوبة",
+   "en": "humidity"
+  },
+  "world.nature_weather.hi_0667_b1": {
+   "ar": "معتدل",
+   "en": "temperate"
+  },
+  "world.nature_weather.hi_0668_b1": {
+   "ar": "رطب",
+   "en": "humid"
+  },
+  "world.nature_weather.hi_0669_b1": {
+   "ar": "شروق الشمس",
+   "en": "sunrise"
+  },
+  "world.nature_weather.hi_0670_b1": {
+   "ar": "تمطر",
+   "en": "to rain"
+  },
+  "world.transport_travel.hi_0566_a1": {
+   "ar": "طائرة",
+   "en": "airplane"
+  },
+  "world.transport_travel.hi_0568_a1": {
+   "ar": "سفينة",
+   "en": "ship"
+  },
+  "world.transport_travel.hi_0569_a1": {
+   "ar": "مطار",
+   "en": "airport"
+  },
+  "world.transport_travel.hi_0570_a1": {
+   "ar": "محطة قطار",
+   "en": "train station"
+  },
+  "world.transport_travel.hi_0572_a1": {
+   "ar": "حقيبة سفر",
+   "en": "travel bag"
+  },
+  "world.transport_travel.hi_0623_a2": {
+   "ar": "مترو",
+   "en": "metro train"
+  },
+  "world.transport_travel.hi_0625_a2": {
+   "ar": "جواز سفر",
+   "en": "passport"
+  },
+  "world.transport_travel.hi_0628_a2": {
+   "ar": "سائح",
+   "en": "tourist"
+  },
+  "world.transport_travel.hi_0631_a2": {
+   "ar": "يغادر",
+   "en": "to depart"
+  },
+  "world.transport_travel.hi_0632_a2": {
+   "ar": "يصل",
+   "en": "to arrive"
+  },
+  "world.transport_travel.hi_0683_b1": {
+   "ar": "نقل عام",
+   "en": "public transport"
+  },
+  "world.transport_travel.hi_0684_b1": {
+   "ar": "قطار سريع",
+   "en": "high speed train"
+  },
+  "world.transport_travel.hi_0685_b1": {
+   "ar": "حجز تذكرة",
+   "en": "book a ticket"
+  },
+  "world.transport_travel.hi_0687_b1": {
+   "ar": "تبديل المواصلات",
+   "en": "transfer"
+  },
+  "world.transport_travel.hi_0688_b1": {
+   "ar": "يستكشف",
+   "en": "to explore"
+  },
+  "world.transport_travel.hi_0689_b1": {
+   "ar": "سريع ومريح",
+   "en": "fast and comfortable"
+  },
+  "world.transport_travel.hi_0690_b1": {
+   "ar": "آمن",
+   "en": "safe"
   }
  },
  "items": {

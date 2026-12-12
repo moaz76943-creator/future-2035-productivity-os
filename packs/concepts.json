@@ -15898,6 +15898,11 @@
    "en": "camel meat",
    "note": ""
   },
+  "carp": {
+   "emoji": "",
+   "en": "carp",
+   "note": "freshwater fish often farmed"
+  },
   "catfish": {
    "emoji": "",
    "en": "catfish",
@@ -16032,6 +16037,11 @@
    "en": "flank",
    "note": "a lean cut of beef from the abdominal muscles"
   },
+  "flounder": {
+   "emoji": "",
+   "en": "flounder",
+   "note": "flatfish with both eyes on one side"
+  },
   "fresh_fish": {
    "ar": "سمك طازج",
    "emoji": "",
@@ -16088,6 +16098,11 @@
    "emoji": "",
    "en": "gristle",
    "note": "tough, chewy cartilage found in meat"
+  },
+  "grouper": {
+   "emoji": "",
+   "en": "grouper",
+   "note": "large reef-dwelling fish"
   },
   "haddock": {
    "emoji": "",
@@ -16203,10 +16218,20 @@
    "en": "oyster",
    "note": ""
   },
+  "perch": {
+   "emoji": "",
+   "en": "perch",
+   "note": "small freshwater fish"
+  },
   "pheasant": {
    "emoji": "",
    "en": "pheasant",
    "note": "a long-tailed game bird"
+  },
+  "pollock": {
+   "emoji": "",
+   "en": "pollock",
+   "note": "whitefish used in processed products"
   },
   "prawn": {
    "emoji": "",
@@ -16285,6 +16310,11 @@
    "en": "sea bass",
    "note": "a popular white fish with delicate flesh"
   },
+  "shank": {
+   "emoji": "🥩",
+   "en": "shank",
+   "note": "lower leg cut of meat, tough but flavorful"
+  },
   "shellfish": {
    "emoji": "",
    "en": "shellfish",
@@ -16305,6 +16335,11 @@
    "emoji": "",
    "en": "snapper",
    "note": "a popular marine fish with firm white flesh"
+  },
+  "sole": {
+   "emoji": "",
+   "en": "sole",
+   "note": "flatfish prized for delicate flesh"
   },
   "squid": {
    "emoji": "",
@@ -20942,6 +20977,16 @@
    "en": "barfi",
    "note": ""
   },
+  "beignet": {
+   "emoji": "🍩",
+   "en": "beignet",
+   "note": "Square fried dough puff dusted with icing sugar"
+  },
+  "blondie": {
+   "emoji": "🍫",
+   "en": "blondie",
+   "note": "Vanilla-based brownie with brown sugar"
+  },
   "brittle": {
    "emoji": "🍬",
    "en": "brittle",
@@ -20958,6 +21003,11 @@
    "emoji": "",
    "en": "candy",
    "note": ""
+  },
+  "cannoli": {
+   "emoji": "🥧",
+   "en": "cannoli",
+   "note": "Crisp fried pastry tube filled with sweet ricotta"
   },
   "caramel": {
    "ar": "كراميل",
@@ -20983,6 +21033,11 @@
    "en": "chewing gum",
    "note": ""
   },
+  "chikki": {
+   "emoji": "🍬",
+   "en": "chikki",
+   "note": "Brittle made with nuts and jaggery"
+  },
   "chips": {
    "ar": "رقائق البطاطس",
    "emoji": "",
@@ -20994,6 +21049,11 @@
    "emoji": "",
    "en": "chocolate",
    "note": ""
+  },
+  "churro": {
+   "emoji": "🍩",
+   "en": "churro",
+   "note": "Ridged fried dough dusted with cinnamon sugar"
   },
   "cookie": {
    "ar": "كوكيز",
@@ -21012,6 +21072,11 @@
    "emoji": "",
    "en": "crackers",
    "note": ""
+  },
+  "creme_brulee": {
+   "emoji": "🍮",
+   "en": "creme brulee",
+   "note": "Rich custard topped with caramelised sugar crust"
   },
   "crepe": {
    "emoji": "🥞",
@@ -21053,6 +21118,16 @@
    "en": "dried fruit",
    "note": ""
   },
+  "eclair": {
+   "emoji": "🥧",
+   "en": "eclair",
+   "note": "Oblong choux pastry filled with cream and iced"
+  },
+  "flan": {
+   "emoji": "🍮",
+   "en": "flan",
+   "note": "Baked caramel custard pudding"
+  },
   "french_fries": {
    "ar": "بطاطس مقلية",
    "emoji": "",
@@ -21063,6 +21138,11 @@
    "emoji": "🍫",
    "en": "fudge",
    "note": "soft, rich sugar-and-butter confection"
+  },
+  "gajak": {
+   "emoji": "🍬",
+   "en": "gajak",
+   "note": "Sesame seed brittle sweetened with jaggery"
   },
   "ganache": {
    "emoji": "🍫",
@@ -21114,6 +21194,11 @@
    "en": "ice cream",
    "note": ""
   },
+  "ice_cream_sandwich": {
+   "emoji": "🍦",
+   "en": "ice cream sandwich",
+   "note": "Ice cream pressed between two biscuits or wafers"
+  },
   "icecream": {
    "ar": "آيس كريم",
    "emoji": "",
@@ -21144,6 +21229,11 @@
    "en": "kheer",
    "note": ""
   },
+  "kulfi": {
+   "emoji": "🍦",
+   "en": "kulfi",
+   "note": "Dense traditional Indian ice cream on a stick"
+  },
   "laddu": {
    "ar": "لادو",
    "emoji": "",
@@ -21156,15 +21246,35 @@
    "en": "lollipop",
    "note": ""
   },
+  "madeleine": {
+   "emoji": "🍰",
+   "en": "madeleine",
+   "note": "Small shell-shaped sponge cake"
+  },
   "marzipan": {
    "emoji": "🍬",
    "en": "marzipan",
    "note": "sweet almond paste used in confections"
   },
+  "mille_feuille": {
+   "emoji": "🥧",
+   "en": "mille-feuille",
+   "note": "Layered puff pastry with pastry cream"
+  },
+  "mousse": {
+   "emoji": "🍮",
+   "en": "mousse",
+   "note": "Light airy dessert made with whipped cream and egg whites"
+  },
   "muffin": {
    "emoji": "🧁",
    "en": "muffin",
    "note": "small, dome-shaped baked cake"
+  },
+  "mysore_pak": {
+   "emoji": "🍬",
+   "en": "mysore pak",
+   "note": "Gram flour fudge made with ghee and sugar"
   },
   "namkeen": {
    "ar": "وجبة خفيفة مالحة",
@@ -21195,6 +21305,16 @@
    "en": "pancake",
    "note": ""
   },
+  "panna_cotta": {
+   "emoji": "🍮",
+   "en": "panna cotta",
+   "note": "Set cream dessert flavoured with vanilla"
+  },
+  "pavlova": {
+   "emoji": "🍰",
+   "en": "pavlova",
+   "note": "Meringue shell topped with cream and fruit"
+  },
   "peanut": {
    "ar": "فول سوداني",
    "emoji": "",
@@ -21205,6 +21325,11 @@
    "emoji": "🥜",
    "en": "pecan",
    "note": "sweet, buttery nut used in pies and snacks"
+  },
+  "pinni": {
+   "emoji": "🍡",
+   "en": "pinni",
+   "note": "Punjabi sweet made with wheat flour, gond and nuts"
   },
   "pistachio": {
    "emoji": "🥜",
@@ -21239,6 +21364,11 @@
    "en": "pretzels",
    "note": ""
   },
+  "profiterole": {
+   "emoji": "🥧",
+   "en": "profiterole",
+   "note": "Small choux pastry ball filled with cream"
+  },
   "pudding": {
    "ar": "بودينغ",
    "emoji": "",
@@ -21251,6 +21381,21 @@
    "en": "raisin",
    "note": ""
   },
+  "rasgulla": {
+   "emoji": "🍡",
+   "en": "rasgulla",
+   "note": "Spongy cheese balls soaked in sugar syrup"
+  },
+  "rasmalai": {
+   "emoji": "🍡",
+   "en": "rasmalai",
+   "note": "Flat cheese discs soaked in thick sweetened milk"
+  },
+  "rewri": {
+   "emoji": "🍬",
+   "en": "rewri",
+   "note": "Sesame seed candy coated in sugar"
+  },
   "rice_cake": {
    "emoji": "🍘",
    "en": "rice cake",
@@ -21262,11 +21407,26 @@
    "en": "samosa",
    "note": ""
   },
+  "sandesh": {
+   "emoji": "🍡",
+   "en": "sandesh",
+   "note": "Bengali milk fudge flavoured with cardamom"
+  },
+  "scone": {
+   "emoji": "🍞",
+   "en": "scone",
+   "note": "Quick bread often with dried fruit"
+  },
   "snack": {
    "ar": "وجبة خفيفة",
    "emoji": "",
    "en": "snack",
    "note": ""
+  },
+  "soan_papdi": {
+   "emoji": "🍬",
+   "en": "soan papdi",
+   "note": "Flaky layered sweet made from gram flour and sugar"
   },
   "sorbet": {
    "emoji": "🍨",
