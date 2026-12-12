@@ -1,26 +1,53 @@
 {
-  "version": 1,
-  "set_by_owner_utc": "2026-12-12",
-  "goal_ar": "هدف المالك: رفع عدد كلمات اللغات الضعيفة ذات الأهمية الكبيرة إلى أرقام عالية قريبة جدا من اللغات القوية (نحو 7,350 من 7,357 مفهوما).",
-  "goal_en": "Raise the concept coverage of the important weak languages to numbers very close to the strong languages (about 7,350 of 7,357 concepts).",
-  "total_concepts": 7357,
-  "targets": {
-    "milestone_concepts": 6500,
-    "target_concepts": 7000,
-    "final_concepts": 7300
-  },
-  "priority_order": [
-    "pa", "te", "mr", "ta", "kn", "gu", "ml", "sw", "uz", "kk", "ne",
-    "hy", "ka", "is", "eu", "az", "mn"
-  ],
-  "advanced_finish": ["lt", "lv", "sl", "et", "gl", "af", "sq", "mk", "be", "fil"],
-  "rules": [
-    "The class cap in language_rules.json is a ceiling for agent packs only. For the languages in this file, hand / Gemini CSV batches may go past it until the final target is reached.",
-    "Never guess: a cell that is not certain stays empty and the concept goes to packs/held. Never fill a cell with a different meaning.",
-    "Writers for priority_order languages are Gemini or native speakers through CSV files; Claude writes them only when the owner asks in that message.",
-    "Before importing a Gemini CSV, check every row: the translation must follow the ENGLISH text. Reject rows whose Arabic hint disagrees with the English (the Arabic hint can be wrong; see wordindex.py plan).",
-    "Never written, goal or not: Hebrew (he) and the weak languages jv am km my ps ig om yo ha si ky (owner rule). They are not part of this goal unless the owner lifts the rule.",
-    "No native speaker has reviewed these words: every report must say so."
-  ],
-  "report_command": "python3 tool/ai/packs/goal_status.py"
+ "version": 1,
+ "set_by_owner_utc": "2026-12-12",
+ "goal_ar": "هدف المالك: رفع عدد كلمات اللغات الضعيفة ذات الأهمية الكبيرة إلى أرقام عالية قريبة جدا من اللغات القوية (نحو 7,350 من 7,357 مفهوما).",
+ "goal_en": "Raise the concept coverage of the important weak languages to numbers very close to the strong languages (about 7,350 of 7,357 concepts).",
+ "total_concepts": 7357,
+ "targets": {
+  "milestone_concepts": 6500,
+  "target_concepts": 7000,
+  "final_concepts": 7300
+ },
+ "priority_order": [
+  "id",
+  "pa",
+  "te",
+  "mr",
+  "ta",
+  "kn",
+  "gu",
+  "ml",
+  "sw",
+  "uz",
+  "kk",
+  "ne",
+  "hy",
+  "ka",
+  "is",
+  "eu",
+  "az",
+  "mn"
+ ],
+ "advanced_finish": [
+  "lt",
+  "lv",
+  "sl",
+  "et",
+  "gl",
+  "af",
+  "sq",
+  "mk",
+  "be",
+  "fil"
+ ],
+ "rules": [
+  "The class cap in language_rules.json is a ceiling for agent packs only. For the languages in this file, hand / Gemini CSV batches may go past it until the final target is reached.",
+  "Never guess: a cell that is not certain stays empty and the concept goes to packs/held. Never fill a cell with a different meaning.",
+  "Writers for priority_order languages are Gemini or native speakers through CSV files; Claude writes them only when the owner asks in that message.",
+  "Before importing a Gemini CSV, check every row: the translation must follow the ENGLISH text. Reject rows whose Arabic hint disagrees with the English (the Arabic hint can be wrong; see wordindex.py plan).",
+  "Never written, goal or not: Hebrew (he) and the weak languages jv am km my ps ig om yo ha si ky (owner rule). They are not part of this goal unless the owner lifts the rule.",
+  "No native speaker has reviewed these words: every report must say so."
+ ],
+ "report_command": "python3 tool/ai/packs/goal_status.py"
 }
