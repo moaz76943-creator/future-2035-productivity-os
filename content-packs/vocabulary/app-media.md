@@ -7,7 +7,11 @@ eligible only when both displayed labels resolve to the same unique literal pair
 in their selected packs. Loose translation fallbacks are deliberately not linked.
 
 **App index:** `app_media_index.json` maps each vetted source key to one image
-ID. Genuine synonyms may point to the same image, regardless of language.
+ID, and an image can belong to exactly one canonical source key (one word or
+one sentence). That entry shares its image across all its available
+translations. A distinct word, synonym or sentence needs different artwork.
+A duplicate copy of the same item in another category does not get a second
+mapping. Verify that all manifest image IDs are unique across source keys.
 Archive entries describe byte ranges of the verified WebP member in the exact
 ZIP, compression method 0 (stored) or 8 (deflate), and decoded byte length.
 The five original approved ZIPs are referenced by their verified immutable
