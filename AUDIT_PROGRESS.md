@@ -252,3 +252,11 @@ The 56 edits clarify unpinning, flashcard review, habit streaks and the next
 session. Duration labels avoid singular counts paired with plural units.
 Rechecked the affected Portuguese overrides and verified the ARB structure and all 71 effective locales.
 Meaning review covers 83 of 888 ARB chunks. Machine checks remain separate.
+
+## Batch 28 · focus modes and review prompts
+
+Reviewed chunk 1 for ar, fil, id, ja, ko, ms, th, vi, zh and zh_Hant.
+The 59 changes distinguish open-ended timers from opening an item, clarify
+circular task dependencies and restore guidance for one overdue task in
+Filipino and Traditional Chinese. Checked all 71 locales and verified that
+only intended string values changed. ARB meaning review is at 93 of 888.
