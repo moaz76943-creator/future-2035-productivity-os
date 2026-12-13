@@ -151,14 +151,14 @@ def read_csv_text(text: str, store: dict):
         if lang.split("-")[0] in EXCLUDED_LANGS:
             continue
         _, wid, lvl, pos, main, sub, ar, target, pron = [x.strip() for x in r]
-        if not (ar and target and pron):
+        if not (ar and target):
             continue
         if lang != "en":
             ok, _ = validate_item(lang, target, pron)
             if not ok:
                 continue
         key = (main.lower(), sub.lower(), ar)
-        store[lang][key] = [lang, wid, lvl, pos, main, sub, ar, target, pron]
+        store[lang][key] = [lang, wid, lvl, pos, main, sub, ar, target, ""]
         count += 1
     return count
 
@@ -201,7 +201,7 @@ def save_master(store: dict, master_path: str):
             rows = sorted(store[lang].values(), key=lambda r: (r[4].lower(), r[5].lower(), r[1]))
             for idx, r in enumerate(rows, 1):
                 wid = r[1] if r[1] else f"{lang.replace('-', '_')}_{idx:04d}"
-                w.writerow([lang, wid, r[2], r[3], r[4], r[5], r[6], r[7], r[8]])
+                w.writerow([lang, wid, r[2], r[3], r[4], r[5], r[6], r[7], ""])
                 total += 1
     os.replace(tmp, master_path)
     return total
@@ -209,20 +209,18 @@ def save_master(store: dict, master_path: str):
 
 def validate_item(lang: str, target: str, pron: str):
     t = re.sub(r"\s+", " ", (target or "").strip())
-    p = re.sub(r"\s+", " ", (pron or "").strip())
-    if not t or not p:
-        return False, "empty target or pron"
+    # Accept legacy rows, but never carry their written pronunciations forward.
+    if not t:
+        return False, "empty target"
     if any(ch in t for ch in "/():*\n") or len(t) > 45:
         return False, "junk chars or too long"
-    if p.lower() == t.lower() or len(p) < 2:
-        return False, "pron equals target or too short"
     low = lang.lower()
     base = low.split("-")[0]
     if base not in ARABIC_SCRIPT_LANGS and AR_RE.search(t):
         return False, "Arabic script leaked into target"
     if (low in NON_LATIN_LANGS or base in NON_LATIN_LANGS) and ASCII_ONLY_RE.match(t):
         return False, "Latin-only target in non-Latin language"
-    return True, (t, p)
+    return True, (t, "")
 
 
 def call_gemini(ring: KeyRing, model: str, prompt: str):
@@ -274,14 +272,10 @@ def call_gemini(ring: KeyRing, model: str, prompt: str):
 
 
 def build_prompt(lang: str, native_name: str, items: list, retry_notes=None):
-    base = lang.lower().split("-")[0]
-    if base in ("zh", "ja", "ko"):
-        pron_rule = "Use standard Pinyin with tone marks for Chinese, Romaji for Japanese, or Revised Romanization for Korean."
-    else:
-        pron_rule = "Use clear IPA (e.g. /.../) or simple Arabic phonetic pronunciation; never leave pron empty."
+    pron_rule = "Leave pron empty. Never include phonetic spellings or IPA."
     extra = f"\nPrevious errors to FIX strictly:\n{retry_notes}\n" if retry_notes else ""
     compact = [{"i": idx, "pos": r[3], "topic": f"{r[4]}/{r[5]}", "ar": r[6], "en": r[7]} for idx, r in items]
-    fmt_example = '[{"i": 1, "target": "<word>", "pron": "<pronunciation>"}]'
+    fmt_example = '[{"i": 1, "target": "<word>", "pron": ""}]'
     return (
         f"You are an expert lexicographer building a verified vocabulary database for language code '{lang}' ({native_name}).\n"
         f"Translate EVERY item below accurately into natural, everyday '{lang}' ({native_name}) matching its part of speech (pos), topic, Arabic meaning (ar), and English reference (en).\n"
@@ -391,15 +385,13 @@ def sync_content_packs(repo_root: str, master_path: str, store: dict, push: bool
             ppath = os.path.join(wt, "packs", f"{pcode}.json")
             pobj = json.load(open(ppath, encoding="utf-8")) if os.path.isfile(ppath) else {"lang": pcode, "names": dict(en_pack.get("names", {})), "items": {}, "pron": {}}
             items = dict(pobj.get("items", {}))
-            pron = dict(pobj.get("pron", {}))
             for k3, r in rows.items():
                 ckey = ar_to_key.get(k3)
                 if ckey:
                     items[ckey] = r[7]
-                    pron[ckey] = r[8]
             pobj["lang"] = pcode
             pobj["items"] = dict(sorted(items.items()))
-            pobj["pron"] = dict(sorted(pron.items()))
+            pobj["pron"] = {}
             json.dump(pobj, open(ppath, "w", encoding="utf-8"), ensure_ascii=False, indent=2, sort_keys=True)
             updated.append(pcode)
 
