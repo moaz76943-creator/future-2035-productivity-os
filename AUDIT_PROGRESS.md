@@ -194,3 +194,14 @@ inputs, the temporary export accepted 94,917 of 97,978 rows and produced
 86,622 distinct entries across 122 codes. No source changed. All manually
 written Dart, Kotlin, Java and Python files now have fewer than 400 lines.
 No new vocabulary is marked meaning-reviewed.
+
+## Category label reviews
+
+Each listed locale was compared with all 142 English category names and the
+section topics. Both chunks per file were checked. No native speaker has
+reviewed these words. Tests cover the 67 JSON files, original keys and order,
+and byte-for-byte regeneration.
+
+| Batch | Locales | Labels changed | Examples |
+| --- | --- | ---: | --- |
+| 14 | ru, uk, be, pl, cs, sk | 239 | Baked goods, professions, asking for a table and expressions of time |
