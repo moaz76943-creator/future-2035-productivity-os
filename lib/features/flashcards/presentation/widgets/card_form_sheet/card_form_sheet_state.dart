@@ -15,7 +15,12 @@ class _CardFormSheetState extends ConsumerState<_CardFormSheet> {
   };
   late bool _showExtra = !_initialExtras.isEmpty;
 
-  CardExtras get _extras => CardExtras({for (final e in _extra.entries) e.key: e.value.text});
+  CardExtras get _extras => CardExtras(
+    {for (final e in _extra.entries) e.key: e.value.text},
+    _front.text.trim() == widget.initial?.front && _back.text.trim() == widget.initial?.back
+        ? _initialExtras.conceptKey
+        : null,
+  );
 
   /// Custom field controllers keyed by field id (created from the deck layout).
   final Map<String, TextEditingController> _custom = {};

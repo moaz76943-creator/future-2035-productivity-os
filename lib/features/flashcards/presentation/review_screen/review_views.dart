@@ -39,6 +39,22 @@ extension _ReviewViews on _ReviewScreenState {
     final question = _question(card);
     final layout = ref.watch(cardLayoutProvider(widget.deckId)).value ?? const CardLayout();
     final media = ref.watch(cardMediaProvider(card.id)).value ?? const <CardMediaRow>[];
+    final extras = CardExtras.decode(card.extra);
+    final uploadedAnswerImage = _image(media, question: false, card: card);
+    var conceptKey = extras.conceptKey;
+    if (_flipped && uploadedAnswerImage == null && conceptKey == null &&
+        card.tags.split(RegExp(r'[,;\s]+')).any((tag) => tag.startsWith('sec_'))) {
+      final deck = ref.watch(deckProvider(widget.deckId)).value;
+      if (deck != null && deck.frontLang.isNotEmpty && deck.backLang.isNotEmpty) {
+        conceptKey = ref
+            .watch(legacyPackPicturesProvider((deck.frontLang, deck.backLang)))
+            .value
+            ?.exactConcept(card.front, card.back);
+      }
+    }
+    final packAnswerImage = _flipped && uploadedAnswerImage == null && conceptKey != null
+        ? ref.watch(curatedWordPictureProvider(conceptKey)).value
+        : null;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -81,7 +97,7 @@ extension _ReviewViews on _ReviewScreenState {
                 key: ValueKey('card-$_index'),
                 front: question,
                 back: _answer(card),
-                extras: CardExtras.decode(card.extra),
+                extras: extras,
                 flipped: _flipped,
                 hideFront: !_questionShown && !_flipped,
                 onRevealFront: () => _update(() => _questionShown = true),
@@ -93,7 +109,7 @@ extension _ReviewViews on _ReviewScreenState {
                 items: _answerItems(card, layout),
                 questionItems: _sideItems(card, layout, question: true),
                 questionImage: _image(media, question: true, card: card),
-                answerImage: _image(media, question: false, card: card),
+                answerImage: uploadedAnswerImage ?? packAnswerImage,
                 onPlayQuestionAudio: _audioOf(media, question: true, card: card),
                 onPlayAnswerAudio: _audioOf(media, question: false, card: card),
                 lapses: card.lapses,
