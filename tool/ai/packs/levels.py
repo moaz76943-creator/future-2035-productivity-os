@@ -25,6 +25,10 @@ def _entry(code):
     return langs.get(code) or langs.get(code.replace('-', '_')) or langs.get(code.split('-')[0].split('_')[0]) or {}
 
 
+def lang_script(code):
+    return _entry(code).get('script')
+
+
 def lang_class(code):
     """Ability class letter of a language (A very natural ... D hard, V variant); unknown codes get the default class."""
     return _entry(code).get('ability') or cfg().get('default_rule_for_other_languages', {}).get('ability', 'D')

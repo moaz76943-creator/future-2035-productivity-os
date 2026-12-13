@@ -107,3 +107,13 @@ mother-of-pearl, and Arabic hints for the new moon, mosquito screens and corn
 on the cob. Verified original row identifiers, per-row delimiters, quotes and
 line endings including mixed endings. Total reviewed chunks now 101.
 No native speaker has reviewed these words.
+
+## Batch 8 · seed and legacy export validation
+
+Added shared script checks for Ethiopic, Khmer and Myanmar text. Kept the seed
+tuple format with its reserved field empty. Tested exports of all 85 legacy
+JSON files in a temporary directory. The filter excluded 725 suspect entries
+(715 Khmer, seven Amharic, two Kyrgyz, one Burmese) and left every original
+file intact. These hints remain visible in the raw-source audit. New imports
+check scripts before accepting rows. No downloaded packs or user data changed.
+No native speaker has reviewed these words.
