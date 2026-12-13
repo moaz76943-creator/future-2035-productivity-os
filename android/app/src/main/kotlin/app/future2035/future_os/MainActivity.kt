@@ -11,6 +11,7 @@ import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
 import app.future2035.future_os.sound.SoundscapeChannel
+import app.future2035.future_os.sound.MusicTrack
 import app.future2035.future_os.speech.TtsBridge
 
 /**
@@ -160,12 +161,12 @@ class MainActivity : FlutterActivity() {
         if (requestCode == MUSIC_REQUEST) {
             val r = pendingMusic ?: return
             pendingMusic = null
-            val uri = if (resultCode == RESULT_OK) data?.data else null
+            val uri = if (resultCode == RESULT_OK) data?.data?.takeIf(MusicTrack::accepts) else null
             if (uri != null) {
                 try {
                     contentResolver.takePersistableUriPermission(uri, android.content.Intent.FLAG_GRANT_READ_URI_PERMISSION)
                 } catch (_: SecurityException) {}
-                app.future2035.future_os.sound.MusicTrack.choose(uri)
+                MusicTrack.choose(uri)
             }
             r.success(uri != null)
             return
@@ -173,9 +174,13 @@ class MainActivity : FlutterActivity() {
         if (requestCode != SPEECH_REQUEST) return
         val r = pendingSpeech ?: return
         pendingSpeech = null
-        val text = if (resultCode == RESULT_OK) {
-            data?.getStringArrayListExtra(android.speech.RecognizerIntent.EXTRA_RESULTS)?.firstOrNull()
-        } else null
+        val text = try {
+            if (resultCode == RESULT_OK) {
+                data?.getStringArrayListExtra(android.speech.RecognizerIntent.EXTRA_RESULTS)?.firstOrNull()
+            } else null
+        } catch (_: RuntimeException) {
+            null
+        }
         r.success(text)
     }
 

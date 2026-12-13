@@ -62,7 +62,12 @@ class IncomingFile(private val activity: Activity, messenger: BinaryMessenger) {
     // Never let an external intent select a file in the app's private storage.
     @Suppress("DEPRECATION")
     private fun checkedUri(uri: Uri): Uri? = when (uri.scheme) {
-        "content" -> uri.takeIf { !it.authority.isNullOrBlank() && it.userInfo == null }
+        "content" -> uri.takeIf {
+            val authority = it.authority.orEmpty()
+            authority.isNotBlank() && it.userInfo == null &&
+                !authority.equals(activity.packageName, ignoreCase = true) &&
+                !authority.startsWith(activity.packageName + ".", ignoreCase = true)
+        }
         "file" -> {
             val file = java.io.File(uri.path.orEmpty()).canonicalFile
             val public = listOf(Environment.DIRECTORY_DOWNLOADS, Environment.DIRECTORY_DOCUMENTS)
@@ -94,6 +99,7 @@ class IncomingFile(private val activity: Activity, messenger: BinaryMessenger) {
                     if (Thread.currentThread().isInterrupted) return null
                     val n = stream.read(buffer)
                     if (n < 0) break
+                    if (n == 0) return null
                     total += n
                     if (total > MAX_BYTES) return null
                     out.write(buffer, 0, n)

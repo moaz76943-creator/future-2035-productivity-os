@@ -16,7 +16,7 @@ class FocusTileService : TileService() {
         super.onClick()
         val intent = Intent(this, MainActivity::class.java)
             .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_REORDER_TO_FRONT)
-            .putExtra(ShortcutsBridge.EXTRA_ROUTE, "/focus?start=1")
+            .also { ShortcutsBridge.attachTileLaunch(it) }
         if (Build.VERSION.SDK_INT >= 34) {
             val pi = PendingIntent.getActivity(
                 this, 7, intent, PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,

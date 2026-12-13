@@ -38,16 +38,20 @@ object MusicTrack {
         if (app != null) return
         app = context.applicationContext
         val p = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
-        uri = p.getString("uri", null)
+        uri = p.getString("uri", null)?.takeIf { accepts(Uri.parse(it)) }
         name = p.getString("name", "").orEmpty()
         volume = p.getFloat("volume", 0.8f)
     }
+
+    fun accepts(value: Uri): Boolean =
+        value.scheme == "content" && !value.authority.isNullOrBlank() && value.userInfo == null
 
     fun has(): Boolean = uri != null
     fun isPlaying(): Boolean = try { player?.isPlaying == true } catch (_: Exception) { false }
 
     /** Remembers a newly picked file (the caller already took the persisted permission). */
     fun choose(value: Uri) {
+        if (!accepts(value)) return
         release()
         uri = value.toString()
         name = displayName(value)

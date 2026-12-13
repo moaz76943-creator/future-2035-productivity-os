@@ -60,6 +60,15 @@ abstract final class AssistantEndpoint {
           'secret',
           'clientsecret',
           'sig',
+          'signature',
+          'xamzsignature',
+          'xamzcredential',
+          'xamzsecuritytoken',
+          'subscriptionkey',
+          'ocpapimsubscriptionkey',
+          'refreshtoken',
+          'idtoken',
+          'bearer',
         }.contains(field)) {
           return null;
         }

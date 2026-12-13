@@ -34,6 +34,9 @@ void main() {
         'javascript:alert(1)',
         'https://example.org?api_key=private',
         'https://example.org?access%5Ftoken=private',
+        'https://example.org?X-Amz-Signature=private',
+        'https://example.org?subscription-key=private',
+        'https://example.org?refresh_token=private',
         'https://example.org#private',
         'https://example.org:99999',
       ]) {

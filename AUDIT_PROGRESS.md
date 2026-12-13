@@ -49,3 +49,16 @@ rejects concurrent recording and picker requests, separates clip files and
 releases callbacks and channels on detach. Added reader race, missing-document,
 resume-position and narrow-layout tests. Static checks run locally. Flutter
 tests and rendered RTL/LTR previews still require an SDK.
+
+## Batch 3 · input, credentials and transport
+
+Restricted launcher extras to widget and shortcut destinations. Only a fresh,
+one-use request from the Quick Settings tile starts focus automatically. After
+process loss or a 30-second delay it opens Focus without starting. Audio choices
+must use content URIs. Deck imports reject app-owned authority names and
+non-progressing reads. Added assistant URL credential checks. The apparent
+database and backup credentials were secure-storage identifiers.
+
+Provider tools refuse redirects, constrain context and output paths, and limit
+error logging. Offline HTTP and path tests use no live credentials. Android and
+Flutter behavior still needs device or SDK verification.

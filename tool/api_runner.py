@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 import json, os, pathlib, re, sys, urllib.error, urllib.request
 
+from ai.provider_http import open_provider
+from runner_paths import project_file
+
 BANNED_MODELS = ("lite", "2.5", "2.0", "1.5", "argon", "exp")
 FREE_FALLBACKS = ("gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash")
 
@@ -32,8 +35,8 @@ if ctx_file.exists():
     for line in ctx_file.read_text(encoding="utf-8").splitlines():
         if line.startswith("- TARGET: "):
             fp = line.replace("- TARGET: ", "").strip()
-            p = pathlib.Path(fp)
-            if p.exists() and p.is_file():
+            p = project_file(fp)
+            if p is not None and p.is_file():
                 content = p.read_text(encoding="utf-8", errors="ignore")[:14000]
                 files_blob.append(f"=== CURRENT FILE: {fp} ===\n{content}\n=== END FILE ===")
 
@@ -64,7 +67,7 @@ def call_openai_compat(url, api_key, model_name, text):
         "temperature": 0.1,
     }).encode("utf-8")
     req = urllib.request.Request(url, data=payload, headers=headers, method="POST")
-    with urllib.request.urlopen(req, timeout=120) as resp:
+    with open_provider(req, timeout=120) as resp:
         data = json.loads(resp.read().decode("utf-8"))
     return data["choices"][0]["message"]["content"]
 
@@ -79,7 +82,6 @@ def call_gemini_rest(primary_model, text):
         if m and m not in candidates and not any(b in m for b in BANNED_MODELS):
             candidates.append(m)
 
-    last_err = None
     for m in candidates:
         for idx, k in enumerate(keys, 1):
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
@@ -90,11 +92,10 @@ def call_gemini_rest(primary_model, text):
             req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"}, method="POST")
             req.add_unredirected_header("x-goog-api-key", k)
             try:
-                with urllib.request.urlopen(req, timeout=120) as resp:
+                with open_provider(req, timeout=120) as resp:
                     data = json.loads(resp.read().decode("utf-8"))
                 return data["candidates"][0]["content"]["parts"][0]["text"]
             except urllib.error.HTTPError as e:
-                last_err = e
                 if e.code in (403, 429, 503):
                     if idx < len(keys):
                         print(f"[!] {m} key#{idx} -> HTTP {e.code}, rotating key...")
@@ -103,10 +104,9 @@ def call_gemini_rest(primary_model, text):
                     break
                 raise
             except Exception as ex:
-                last_err = ex
-                print(f"[!] {m} key#{idx} error: {ex}")
+                print(f"[!] {m} key#{idx} error: {type(ex).__name__}")
                 break
-    raise last_err or RuntimeError("All Gemini models and keys failed")
+    raise RuntimeError("All Gemini models and keys failed") from None
 
 endpoints = {
     "openrouter": ("https://openrouter.ai/api/v1/chat/completions", os.environ.get("OPENROUTER_API_KEY", "")),
@@ -133,14 +133,13 @@ if not blocks:
     print("API_RUNNER_WARNING: No <<<FILE:...>>> blocks returned.")
     sys.exit(1)
 
-allowed_prefixes = ("lib/", "test/", "docs/", "tool/", "assets/")
 written = 0
 for raw_path, code in blocks:
-    rel = raw_path.strip().lstrip("./")
-    if ".." in rel or not rel.startswith(allowed_prefixes):
+    rel = raw_path.strip()
+    out_p = project_file(rel)
+    if out_p is None:
         print(f"BLOCKED_UNSAFE_PATH: {rel}")
         continue
-    out_p = pathlib.Path(rel)
     out_p.parent.mkdir(parents=True, exist_ok=True)
     out_p.write_text(code.rstrip() + "\n", encoding="utf-8")
     print(f"API_WROTE: {rel}")

@@ -60,8 +60,37 @@ class ShortcutsBridge(private val activity: Activity, messenger: BinaryMessenger
     companion object {
         const val EXTRA_ROUTE = "app.future2035.route"
 
-        fun isAppRoute(r: String) = r.length < 300 && r.startsWith("/") && !r.startsWith("//") && !r.contains("://")
+        // MainActivity is exported. Ordinary shortcuts may navigate, never start a session.
+        private val destinations = setOf("/", "/task/new", "/note/new", "/focus", "/flashcards", "/sounds")
+        private const val TILE_TOKEN = "app.future2035.tileToken"
+        private var pendingTile: String? = null
+        private var expiresAt = 0L
 
-        fun routeOf(intent: Intent?): String? = intent?.getStringExtra(EXTRA_ROUTE)?.takeIf(::isAppRoute)
+        fun isAppRoute(r: String) = r in destinations
+
+        // Only the system-bound tile service can issue this one-use, in-memory request.
+        fun attachTileLaunch(intent: Intent) {
+            val token = java.util.UUID.randomUUID().toString()
+            pendingTile = token
+            expiresAt = android.os.SystemClock.elapsedRealtime() + 30000L
+            intent.putExtra(EXTRA_ROUTE, "/focus")
+            intent.putExtra(TILE_TOKEN, token)
+        }
+
+        fun routeOf(intent: Intent?): String? {
+            if (intent == null || intent.data != null) return null
+            return try {
+                val route = intent.getStringExtra(EXTRA_ROUTE)?.takeIf(::isAppRoute) ?: return null
+                val token = pendingTile
+                if (route == "/focus" && token != null && token == intent.getStringExtra(TILE_TOKEN)) {
+                    pendingTile = null
+                    intent.removeExtra(TILE_TOKEN)
+                    if (android.os.SystemClock.elapsedRealtime() <= expiresAt) return "/focus?start=1"
+                }
+                route
+            } catch (_: RuntimeException) {
+                null // Unreadable extras from an external app.
+            }
+        }
     }
 }

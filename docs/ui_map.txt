@@ -95,7 +95,7 @@
     36 lib/features/analytics/presentation/analytics_screen.dart  [AnalyticsScreen]
     60 lib/features/analytics/presentation/weekly_recap_card.dart  [WeeklyRecapCard]
    123 lib/features/assistant/application/assistant_providers.dart  [TodayPlan]
-   250 lib/features/assistant/data/remote_assistant.dart  [AssistantNotConfigured,AssistantConsentDeclined,AssistantUnavailable]
+   259 lib/features/assistant/data/remote_assistant.dart  [AssistantNotConfigured,AssistantConsentDeclined,AssistantUnavailable]
    199 lib/features/assistant/domain/day_planner.dart  [PlanTask,TimeSpan,PlannedBlock]
    205 lib/features/assistant/domain/note_extractors.dart  [TaskExtractor,CardDraft,CardExtractor]
    101 lib/features/assistant/domain/workload.dart  [WorkloadDay,WorkloadOverview,WorkloadCalculator]
