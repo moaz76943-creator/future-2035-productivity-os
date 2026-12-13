@@ -433,3 +433,9 @@ Verified all 71 locales. ARB meaning review is at 241 of 888.
 Reviewed chunk 3 for be, pl, ru, uk. Clarified which notes link to the current note and how
 to record habits. Fixed ambiguous Russian daily frequency wording.
 Verified all 71 locales. ARB meaning review is at 245 of 888.
+
+## Batch 53 · Correct reversed Croatian note links and improve prompts in six locales
+
+Reviewed chunk 3 for bs, cs, hr, sk, sl, sr. Corrected the direction of Croatian links and removed gender
+assumptions from review results. Clarified favorite actions and first goals.
+Verified all 71 locales. ARB meaning review is at 251 of 888.
