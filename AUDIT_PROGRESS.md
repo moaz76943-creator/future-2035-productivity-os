@@ -491,3 +491,9 @@ Verified all 71 locales. ARB meaning review is at 288 of 888.
 Reviewed chunk 4 for da, is, nb, sv. Fixed repeated Danish wording for quiet hours and clarified
 which data gets replaced when restoring the app.
 Verified all 71 locales. ARB meaning review is at 292 of 888.
+
+## Batch 62 · Unify focus terminology and clarify on-device planning and data warnings
+
+Reviewed chunk 4 for et, fi, lt, lv. Corrected wording for estimated task time, provider permissions,
+quiet hours and app data replacement.
+Verified all 71 locales. ARB meaning review is at 296 of 888.
