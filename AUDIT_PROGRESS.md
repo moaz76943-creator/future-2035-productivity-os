@@ -212,3 +212,4 @@ and byte-for-byte regeneration.
 | 19 | tr, az, uz, kk, ky, mn | 275 | Time, jobs, household items and shopping |
 | 20 | et, lv, lt, fi, hu | 242 | Numbers, expressions of contrast, dining and shopping |
 | 21 | hy, ka, fa, ur, sw | 256 | Good wishes, household words, prepositions and shopping |
+| 22 | id, ms, fil, hi, bn, ne | 314 | Word classes, food, clothing and restaurants |
