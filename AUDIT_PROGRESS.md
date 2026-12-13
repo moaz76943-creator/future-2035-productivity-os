@@ -81,3 +81,18 @@ files cover the same titles. The refresh script now retains phrase categories
 and existing translations. Verified byte-for-byte regeneration of all 67 JSON
 files in a temporary directory. Eight taxonomy tests pass. Total reviewed
 chunks now 79. No native speaker has reviewed these words.
+
+## Batch 6 · mixed scripts in source CSVs
+
+Matched all 1,263 cells moved from xbranch.csv to held/audit_xbranch.csv
+against their original branch, English anchor, language and text. This includes
+366 non-Khmer entries under Khmer and 240 doubtful entries under Hausa. The
+originals remain available for qualified review. No guessed replacements.
+Corrected a mixed-script Vietnamese entry and four stray spaces in three
+other files. Verified unchanged headers, delimiters, quotes, record order and
+CRLF bytes. No snapshot, seed or user data was edited.
+
+The scanner now recognizes the registry's Ethiopic, Myanmar and Khmer scripts
+and catches isolated Greek or Cyrillic letters inside longer Latin words.
+These were targeted checks. The affected chunks still need full meaning review.
+No native speaker has reviewed these words.

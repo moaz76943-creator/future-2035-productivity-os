@@ -19,6 +19,12 @@ class AuditTest(TestCase):
         self.assertEqual(result['count'], 2)
         self.assertFalse(result['findings'])
 
+    def test_script_rules_include_pack_only_scripts_and_sparse_rows(self):
+        raw = 'branch,en,km,am,my,vi\na,garden,example,example,example,φongtranslation\n'
+        result = self.check('hand/sample.csv', raw)
+        self.assertEqual({x[1] for x in result['findings'] if x[-1] == 'script'},
+                         {'km', 'am', 'my', 'vi'})
+
     def test_invalid_format(self):
         for name, raw in [('test.csv', 'branch,en,id\na,"unfinished'),
                           ('test.json', '{"x":1,"x":2}'),

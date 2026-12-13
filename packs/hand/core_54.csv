@@ -79,7 +79,7 @@ life.body_health,intestine,Darm,intestin,intestino,intestino,intestino,darm
 life.body_health,gland,Drüse,glande,glándula,ghiandola,glândula,klier
 life.body_health,eyesight,Sehkraft,vue,vista,vista,visão,gezichtsvermogen
 life.relationships,newborn,Neugeborenes,nouveau-né,recién nacido,neonato,recém-nascido,pasgeborene
-life.relationships,toddler,Kleinkind,bambin,,,, peuter
+life.relationships,toddler,Kleinkind,bambin,,,,peuter
 life.relationships,wedding,Hochzeit,mariage,boda,matrimonio,casamento,bruiloft
 life.relationships,teenager,Teenager,adolescent,adolescente,adolescente,adolescente,tiener
 life.relationships,birthday,Geburtstag,anniversaire,cumpleaños,compleanno,aniversário,verjaardag
@@ -102,7 +102,7 @@ life.relationships,bride,Braut,mariée,novia,sposa,noiva,bruid
 life.relationships,groom,Bräutigam,marié,novio,sposo,noivo,bruidegom
 life.relationships,guardian,Vormund,tuteur,tutor,tutore,tutor,voogd
 life.relationships,clan,Clan,clan,clan,clan,clã,clan
-life.relationships,household,Haushalt,ménage,hogar,,, huishouden
+life.relationships,household,Haushalt,ménage,hogar,,,huishouden
 home.kitchen,oven,Backofen,four,horno,forno,forno,oven
 home.cooking_tools,sieve,Sieb,tamis,colador,setaccio,peneira,zeef
 home.cooking_tools,blender,Mixer,mixeur,licuadora,frullatore,,blender

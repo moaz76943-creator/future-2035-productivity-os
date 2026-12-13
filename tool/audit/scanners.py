@@ -34,6 +34,8 @@ PATTERNS = [(group, rule, re.compile(rx)) for group, checks in
 BAD = re.compile(r'\ufffd|[\x00-\x08\x0b\x0c\x0e-\x1f]|[\u202a-\u202e]')
 PHON = re.compile(r'(?i)^(?:pron|pronunciation|phonetic|ipa|transliteration)$')
 TRANSCRIPTION = re.compile(r'[\[／/][^\]\n/]{0,50}[\u0250-\u02afˈˌː][^\]\n/]{0,50}[\]／/]')
+SCRIPT_NAMES = {**rules.SCRIPTS, 'Ethi': ('ETHIOPIC',), 'Mymr': ('MYANMAR',),
+                'Khmr': ('KHMER',)}
 MASTER = 'lang id lvl pos main sub ar target'.split()
 
 
@@ -127,10 +129,13 @@ class Content:
             issue('family-review')
         if lang != 'en' and en and en.casefold() == value.casefold():
             issue('english-copy')
-        want = rules.SCRIPTS.get(self.scripts.get(lang))
+        want = SCRIPT_NAMES.get(self.scripts.get(lang))
         if want:
-            letters = [c for c in value if c.isalpha()]
-            if letters and sum(unicodedata.name(c, '').startswith(want) for c in letters) < .9 * len(letters):
+            letters = [c for c in value if c.isalpha() and unicodedata.category(c) != 'Lm']
+            foreign = [c for c in letters if not unicodedata.name(c, '').startswith(want)]
+            if foreign and (len(foreign) > len(letters) / 10 or any(
+                    unicodedata.name(c, '').startswith(('GREEK', 'CYRILLIC', 'HEBREW'))
+                    for c in foreign)):
                 issue('script')
 
     def table(self, text, flag):
