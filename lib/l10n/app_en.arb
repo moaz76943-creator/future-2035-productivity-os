@@ -1242,7 +1242,7 @@
   "@notesEmptyTitle": {
     "description": "Empty state"
   },
-  "notesEmptyMessage": "Capture ideas, meeting notes and knowledge.",
+  "notesEmptyMessage": "Jot down ideas, take meeting notes and save what you learn.",
   "@notesEmptyMessage": {
     "description": "Empty state"
   },
@@ -1332,7 +1332,7 @@
   "@flashEmptyTitle": {
     "description": "Empty state"
   },
-  "flashEmptyMessage": "Spaced repetition shows each card right before you would forget it.",
+  "flashEmptyMessage": "Spaced repetition brings cards back for review before you forget the answers.",
   "@flashEmptyMessage": {
     "description": "Empty state"
   },
@@ -1521,11 +1521,11 @@
   "@goalsTitle": {
     "description": "Screen title"
   },
-  "goalsEmptyTitle": "Aim for something",
+  "goalsEmptyTitle": "Set your first goal",
   "@goalsEmptyTitle": {
     "description": "Empty state"
   },
-  "goalsEmptyMessage": "Set daily, weekly, monthly or long-term goals and track real progress.",
+  "goalsEmptyMessage": "Set daily, weekly, monthly or long-term goals and track your progress.",
   "@goalsEmptyMessage": {
     "description": "Empty state"
   },

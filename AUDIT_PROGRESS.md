@@ -387,3 +387,11 @@ times, prerequisite controls, custom intervals and project summaries
 against the English source. All 71 locales passed structural checks.
 All full translations now have contextual review through key 255.
 ARB meaning review is at 208 of 888. The next section starts at eventKind.
+
+## Batch 46 · notes, cards, goals and habits
+
+Reviewed English chunks 5–6 and chunk 3 for de, es, fr, it, nl and pt.
+Rechecked the affected European Portuguese overrides. Replaced literal
+empty-state messages with actions. Clarified how spaced repetition works
+and preserved the supported file types and separators in card import help.
+Verified all 71 locales. ARB meaning review is at 216 of 888.

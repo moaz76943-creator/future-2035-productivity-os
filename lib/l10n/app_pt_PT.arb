@@ -42,7 +42,7 @@
   "cardAddAnother": "Guardar e adicionar outro",
   "reviewFinishedMessage": "{count, plural, one{Reviu {count} cartão.} other{Reviu {count} cartões.}}",
   "importCardsHint": "Cole um cartão por linha, com a frente e o verso separados por uma tabulação ou um ponto e vírgula. Também pode escolher um ficheiro Excel (.xlsx) ou CSV, um baralho do Anki (.apkg) ou um baralho exportado.",
-  "goalsEmptyMessage": "Defina metas diárias, semanais, mensais ou de longo prazo e acompanhe o seu progresso real.",
+  "goalsEmptyMessage": "Defina metas diárias, semanais, mensais ou de longo prazo e acompanhe o seu progresso.",
   "goalTitleHint": "O que quer alcançar?",
   "goalNoHistory": "O progresso que registar aparecerá aqui",
   "assistantIntro": "O assistente ajuda a planear o dia no próprio dispositivo. Para criar resumos e gerar conteúdos, pode ligar um fornecedor de IA à sua escolha.",
