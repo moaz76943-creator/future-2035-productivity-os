@@ -307,3 +307,12 @@ Zero overdue tasks no longer prompts the user to start the most important
 one in Gujarati or Punjabi. Hindi and Urdu distinguish cards scheduled for
 review from payment deadlines. Structural checks passed for all 71 locales.
 ARB meaning review is at 135 of 888.
+
+## Batch 35 · first dashboard review complete
+
+Reviewed chunk 1 for kn, ml, si, ta and te. Corrected the Tamil import
+action, Sinhala analytics label, required-field prompts and zero-count
+guidance. Checked the layout of every changed ARB and all 71 effective
+locales. All full translations now have a contextual review of keys 1–127.
+The ledger records 140 of 888 ARB chunks. The next group begins with
+focusSessionSummary and continues into task and project controls.
