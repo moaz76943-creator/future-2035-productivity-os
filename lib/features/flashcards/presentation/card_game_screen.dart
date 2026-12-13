@@ -121,7 +121,7 @@ class _CardGameScreenState extends ConsumerState<CardGameScreen> {
     try {
       var all = widget.deckId == null
           ? await _repo.activeCardsAllDecks()
-          : await _repo.practiceCards(widget.deckId!);
+          : await _repo.practiceCards(widget.deckId!, random: _random);
       final level = widget.level;
       if (level != null) {
         all = [
