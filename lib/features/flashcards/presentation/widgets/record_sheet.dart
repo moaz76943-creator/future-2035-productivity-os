@@ -80,8 +80,8 @@ class _RecordSheetState extends State<_RecordSheet> {
       onPopInvokedWithResult: (didPop, _) {
         if (!didPop) unawaited(_cancel());
       },
-      child: Padding(
-        padding: const EdgeInsets.fromLTRB(Space.page, Space.lg, Space.page, Space.lg),
+      child: SingleChildScrollView(
+        padding: const EdgeInsets.symmetric(horizontal: Space.page, vertical: Space.lg),
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [

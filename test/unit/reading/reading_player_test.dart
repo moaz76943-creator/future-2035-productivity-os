@@ -63,6 +63,41 @@ void main() {
     expect(row!.furthest, row.body.length);
   });
 
+  test('an explicit pause supersedes a pending tap to speak', () async {
+    final id = await doc('First part. Next part.');
+    final player = c.listen(readingPlayerProvider, (_, _) {});
+    final n = c.read(readingPlayerProvider.notifier);
+    await n.open(id);
+    final tap = n.seekOffset(player.read().text.indexOf('Next'));
+    await n.pause();
+    await tap;
+    expect(player.read().playing, isFalse);
+    expect(speaker.said, isEmpty);
+  });
+
+  test('finishing cancels the delayed save of the last sentence', () async {
+    final id = await doc('First part. Next part.');
+    c.listen(readingPlayerProvider, (_, _) {});
+    final n = c.read(readingPlayerProvider.notifier);
+    await n.open(id);
+    await n.play();
+    await settle();
+    await Future<void>.delayed(const Duration(milliseconds: 2100));
+    final row = await c.read(readingRepositoryProvider).get(id);
+    expect(row!.position, 0);
+    expect(row.furthest, row.body.length);
+  });
+
+  test('missing document leaves loading state and cannot start speech', () async {
+    final player = c.listen(readingPlayerProvider, (_, _) {});
+    final n = c.read(readingPlayerProvider.notifier);
+    await n.open('missing');
+    await n.play();
+    expect(player.read().loading, isFalse);
+    expect(player.read().ready, isFalse);
+    expect(speaker.said, isEmpty);
+  });
+
   test('mode switch keeps the place; tap seeks; A-B loop wraps', () async {
     final id = await doc('One two. Three four. Five six. Seven eight.');
     final n = c.read(readingPlayerProvider.notifier);

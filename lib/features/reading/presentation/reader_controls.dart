@@ -88,7 +88,6 @@ class ReaderControls extends StatelessWidget {
         ),
         const SizedBox(width: 8),
         Flexible(
-          flex: 0,
           child: Text(
             '${fmt.number(state.index + 1)} / ${fmt.number(n)} · ${l10n.readingTimeLeft(fmt.duration(left))}',
             maxLines: 1,
@@ -110,86 +109,92 @@ class ReaderControls extends StatelessWidget {
       elevation: 0,
       child: DecoratedBox(
         decoration: BoxDecoration(border: Border(top: BorderSide(color: ink.withValues(alpha: 0.08)))),
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(12, 4, 12, 6),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              GestureDetector(
-                onTap: onToggleOpen,
-                behavior: HitTestBehavior.opaque,
-                child: Icon(open ? Icons.keyboard_arrow_down_rounded : Icons.keyboard_arrow_up_rounded, color: soft, size: 22),
-              ),
-              if (!open)
-                Row(children: [playButton, const SizedBox(width: 8), Expanded(child: progress)])
-              else ...[
-                progress,
-                _ModeSwitch(style: style, mode: prefs.mode, words: prefs.wordsPerChunk, onMode: onMode, onWords: onWords),
-                const SizedBox(height: 4),
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    _Letter('A', on: state.loopA != null, style: style, onTap: onLoopA, onLong: onLoopOff),
-                    _Letter('B', on: state.loopB != null, style: style, onTap: onLoopB, onLong: onLoopOff),
-                    IconButton(color: ink, onPressed: onPrev, icon: const Icon(Icons.skip_previous_rounded)),
-                    IconButton(color: ink, onPressed: onReplay, icon: const Icon(Icons.replay_rounded)),
-                    playButton,
-                    IconButton(color: ink, onPressed: onNext, icon: const Icon(Icons.skip_next_rounded)),
-                    IconButton(
-                      color: ink,
-                      tooltip: l10n.readingBookmarks,
-                      onPressed: onBookmark,
-                      icon: Icon(
-                        state.bookmarks.contains(state.start) ? Icons.bookmark_rounded : Icons.bookmark_border_rounded,
-                      ),
-                    ),
-                  ],
+        child: ConstrainedBox(
+          constraints: BoxConstraints(
+            maxHeight: (MediaQuery.sizeOf(context).height * 0.6).clamp(0.0, 288.0).toDouble(),
+          ),
+          child: SingleChildScrollView(
+            padding: const EdgeInsetsDirectional.fromSTEB(12, 4, 12, 6),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                GestureDetector(
+                  onTap: onToggleOpen,
+                  behavior: HitTestBehavior.opaque,
+                  child: Icon(open ? Icons.keyboard_arrow_down_rounded : Icons.keyboard_arrow_up_rounded, color: soft, size: 22),
                 ),
-                Row(
-                  children: [
-                    IconButton(
-                      color: ink,
-                      visualDensity: VisualDensity.compact,
-                      onPressed: () => onRate(prefs.rate - 0.05),
-                      icon: const Icon(Icons.remove_rounded),
-                    ),
-                    Expanded(
-                      child: SliderTheme(
-                        data: SliderTheme.of(context).copyWith(
-                          trackHeight: 3,
-                          activeTrackColor: ink,
-                          inactiveTrackColor: ink.withValues(alpha: 0.15),
-                          thumbColor: ink,
-                          overlayShape: SliderComponentShape.noOverlay,
-                        ),
-                        child: Slider(
-                          value: prefs.rate.clamp(ReadingPrefs.minRate, ReadingPrefs.maxRate),
-                          min: ReadingPrefs.minRate,
-                          max: ReadingPrefs.maxRate,
-                          divisions: 32,
-                          semanticFormatterCallback: (v) => '${v.toStringAsFixed(2)}x',
-                          onChanged: onRate,
+                if (!open)
+                  Row(children: [playButton, const SizedBox(width: 8), Expanded(child: progress)])
+                else ...[
+                  progress,
+                  _ModeSwitch(style: style, mode: prefs.mode, words: prefs.wordsPerChunk, onMode: onMode, onWords: onWords),
+                  const SizedBox(height: 4),
+                  Wrap(
+                    alignment: WrapAlignment.spaceBetween,
+                    crossAxisAlignment: WrapCrossAlignment.center,
+                    children: [
+                      _Letter('A', on: state.loopA != null, style: style, onTap: onLoopA, onLong: onLoopOff),
+                      _Letter('B', on: state.loopB != null, style: style, onTap: onLoopB, onLong: onLoopOff),
+                      IconButton(color: ink, onPressed: onPrev, icon: const Icon(Icons.skip_previous_rounded)),
+                      IconButton(color: ink, onPressed: onReplay, icon: const Icon(Icons.replay_rounded)),
+                      playButton,
+                      IconButton(color: ink, onPressed: onNext, icon: const Icon(Icons.skip_next_rounded)),
+                      IconButton(
+                        color: ink,
+                        tooltip: l10n.readingBookmarks,
+                        onPressed: onBookmark,
+                        icon: Icon(
+                          state.bookmarks.contains(state.start) ? Icons.bookmark_rounded : Icons.bookmark_border_rounded,
                         ),
                       ),
-                    ),
-                    IconButton(
-                      color: ink,
-                      visualDensity: VisualDensity.compact,
-                      onPressed: () => onRate(prefs.rate + 0.05),
-                      icon: const Icon(Icons.add_rounded),
-                    ),
-                    SizedBox(
-                      width: 52,
-                      child: Text(
-                        '${prefs.rate.toStringAsFixed(2)}x',
-                        textAlign: TextAlign.center,
-                        style: TextStyle(color: ink, fontWeight: FontWeight.w600),
+                    ],
+                  ),
+                  Row(
+                    children: [
+                      IconButton(
+                        color: ink,
+                        visualDensity: VisualDensity.compact,
+                        onPressed: () => onRate(prefs.rate - 0.05),
+                        icon: const Icon(Icons.remove_rounded),
                       ),
-                    ),
-                  ],
-                ),
+                      Expanded(
+                        child: SliderTheme(
+                          data: SliderTheme.of(context).copyWith(
+                            trackHeight: 3,
+                            activeTrackColor: ink,
+                            inactiveTrackColor: ink.withValues(alpha: 0.15),
+                            thumbColor: ink,
+                            overlayShape: SliderComponentShape.noOverlay,
+                          ),
+                          child: Slider(
+                            value: prefs.rate.clamp(ReadingPrefs.minRate, ReadingPrefs.maxRate),
+                            min: ReadingPrefs.minRate,
+                            max: ReadingPrefs.maxRate,
+                            divisions: 32,
+                            semanticFormatterCallback: (v) => '${v.toStringAsFixed(2)}x',
+                            onChanged: onRate,
+                          ),
+                        ),
+                      ),
+                      IconButton(
+                        color: ink,
+                        visualDensity: VisualDensity.compact,
+                        onPressed: () => onRate(prefs.rate + 0.05),
+                        icon: const Icon(Icons.add_rounded),
+                      ),
+                      SizedBox(
+                        width: 52,
+                        child: Text(
+                          '${prefs.rate.toStringAsFixed(2)}x',
+                          textAlign: TextAlign.center,
+                          style: TextStyle(color: ink, fontWeight: FontWeight.w600),
+                        ),
+                      ),
+                    ],
+                  ),
+                ],
               ],
-            ],
+            ),
           ),
         ),
       ),
@@ -295,8 +300,8 @@ class _Letter extends StatelessWidget {
     onLongPress: onLong,
     radius: 22,
     child: Container(
-      width: 34,
-      height: 34,
+      width: 48,
+      height: 48,
       alignment: Alignment.center,
       decoration: BoxDecoration(
         shape: BoxShape.circle,

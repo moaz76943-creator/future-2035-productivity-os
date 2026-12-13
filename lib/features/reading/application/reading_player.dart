@@ -22,6 +22,8 @@ final readingPlayerProvider = NotifierProvider.autoDispose<ReadingPlayer, Reader
 class ReadingPlayer extends Notifier<ReaderState> {
   int _gen = 0; // bumped by every stop / seek so old loops end
   Timer? _saveTimer;
+  Timer? _restTimer;
+  int _opening = 0;
   Completer<void>? _rest;
   StreamSubscription<Object?>? _rangeSub;
   int _spokenBase = 0;
@@ -71,15 +73,28 @@ class ReadingPlayer extends Notifier<ReaderState> {
   // ------------------------------------------------------------------ open
 
   Future<void> open(String id) async {
+    final request = ++_opening;
+    if (state.ready) await pause();
+    if (!ref.mounted || request != _opening) return;
     final row = await _repo.get(id);
-    if (row == null || !ref.mounted) return;
+    if (!ref.mounted || request != _opening) return;
+    if (row == null) {
+      _snapshot = null;
+      _saveTimer?.cancel();
+      state = const ReaderState(loading: false);
+      return;
+    }
     var lang = row.language;
     if (lang.isEmpty) {
       lang = detectReadingLanguage(row.body);
       unawaited(_repo.setLanguage(id, lang));
     }
     final prepared = await _prepare(row.body, lang);
-    if (!ref.mounted) return;
+    if (!ref.mounted || request != _opening) return;
+    if (state.playing) await pause();
+    if (!ref.mounted || request != _opening) return;
+    _gen++;
+    _saveTimer?.cancel();
     final prefs = _prefs;
     final chunks = prepared.chunks(prefs.mode, wordsPerChunk: prefs.wordsPerChunk);
     final loop = ReadingRepository.decodeLoop(row.loop);
@@ -115,14 +130,22 @@ class ReadingPlayer extends Notifier<ReaderState> {
   Future<void> setLanguage(String tag) async {
     if (!state.ready) return;
     final wasPlaying = state.playing;
-    await pause();
-    await _repo.setLanguage(state.docId, tag);
+    final pauseDone = pause();
+    final run = _gen;
+    await pauseDone;
+    if (!_current(run)) return;
     final offset = state.start;
     final prepared = await _prepare(state.text, tag);
-    if (!ref.mounted) return;
+    if (!_current(run)) return;
     final chunks = prepared.chunks(_prefs.mode, wordsPerChunk: _prefs.wordsPerChunk);
-    state = state.copyWith(language: tag, prepared: prepared, chunks: chunks, index: chunks.indexAt(offset));
-    if (wasPlaying) await play();
+    state = state.copyWith(
+      language: tag,
+      prepared: prepared,
+      chunks: chunks,
+      index: chunks.isEmpty ? 0 : chunks.indexAt(offset),
+    );
+    await _repo.setLanguage(state.docId, tag);
+    if (_current(run) && wasPlaying) await play();
   }
 
   // -------------------------------------------------------------- transport
@@ -138,43 +161,39 @@ class ReadingPlayer extends Notifier<ReaderState> {
   }
 
   Future<void> pause() async {
-    _gen++;
+    final run = ++_gen;
     _wake();
     unawaited(ref.read(focusToolsProvider).keepAwake(false));
     unawaited(ref.read(readingAmbientProvider).setLevel(_prefs.natureVolume));
     if (ref.mounted) state = state.copyWith(playing: false, resting: false, word: null);
     await ref.read(readingSpeakerProvider).stop();
-    await _savePosition();
+    if (_current(run)) await _savePosition();
   }
 
   /// Moves to unit [i]; keeps playing when it was playing.
-  Future<void> seek(int i) async {
+  Future<void> seek(int i) => _seek(i, start: state.playing);
+
+  Future<void> _seek(int i, {required bool start}) async {
     if (!state.ready) return;
     final target = i.clamp(0, state.count - 1);
-    final wasPlaying = state.playing;
-    _gen++;
+    final run = ++_gen;
     _wake();
     await ref.read(readingSpeakerProvider).stop();
-    if (!ref.mounted) return;
+    if (!_current(run)) return;
     state = state.copyWith(index: target, pass: 0, resting: false, word: null, playing: false);
     _scheduleSave();
-    if (wasPlaying) await play();
+    if (start) await play();
   }
 
   /// Tap on the text: jump to the unit at [offset] and start speaking it.
   Future<void> seekOffset(int offset, {bool play = true}) async {
     if (!state.ready) return;
-    await seek(state.chunks!.indexAt(offset));
-    if (play && !state.playing) await this.play();
+    await _seek(state.chunks!.indexAt(offset), start: play || state.playing);
   }
 
   Future<void> next() => seek(state.index + 1);
   Future<void> previous() => seek(state.index - 1);
-  Future<void> replay() async {
-    final was = state.playing;
-    await seek(state.index);
-    if (!was) await play();
-  }
+  Future<void> replay() => _seek(state.index, start: true);
 
   Future<void> _restartUnit() async {
     final i = state.index;
@@ -191,10 +210,10 @@ class ReadingPlayer extends Notifier<ReaderState> {
     ref.read(readingPrefsProvider.notifier).set(_prefs.copyWith(mode: mode, wordsPerChunk: n));
     final offset = state.start;
     final wasPlaying = state.playing;
-    _gen++;
+    final run = ++_gen;
     _wake();
     await ref.read(readingSpeakerProvider).stop();
-    if (!ref.mounted) return;
+    if (!_current(run)) return;
     final chunks = prepared.chunks(mode, wordsPerChunk: n);
     state = state.copyWith(
       chunks: chunks,
@@ -238,7 +257,8 @@ class ReadingPlayer extends Notifier<ReaderState> {
 
   // ------------------------------------------------------------- the loop
 
-  bool _active(int run) => ref.mounted && run == _gen && state.playing;
+  bool _current(int run) => ref.mounted && run == _gen;
+  bool _active(int run) => _current(run) && state.playing;
 
   Future<void> _loop(int run) async {
     final speaker = ref.read(readingSpeakerProvider);
@@ -303,6 +323,8 @@ class ReadingPlayer extends Notifier<ReaderState> {
       if (to < text.length) {
         final space = text.lastIndexOf(RegExp(r'\s'), to);
         if (space > from) to = space;
+        // Do not split a UTF-16 surrogate pair in long unspaced passages.
+        if ((text.codeUnitAt(to) & 0xfc00) == 0xdc00) to--;
       }
       _spokenBase = base + from;
       final r = await speaker.say(
@@ -319,15 +341,16 @@ class ReadingPlayer extends Notifier<ReaderState> {
   }
 
   void _wake() {
+    _restTimer?.cancel();
+    _restTimer = null;
     final c = _rest;
+    _rest = null;
     if (c != null && !c.isCompleted) c.complete();
   }
 
   Future<void> _wait(int ms) {
     final c = _rest = Completer<void>();
-    Timer(Duration(milliseconds: ms), () {
-      if (!c.isCompleted) c.complete();
-    });
+    _restTimer = Timer(Duration(milliseconds: ms), _wake);
     return c.future;
   }
 
@@ -340,7 +363,8 @@ class ReadingPlayer extends Notifier<ReaderState> {
   }
 
   Future<void> _savePosition({bool finished = false}) async {
-    if (state.docId.isEmpty || !state.ready) return;
+    _saveTimer?.cancel();
+    if (!ref.mounted || state.docId.isEmpty || !state.ready) return;
     final at = finished ? 0 : state.start;
     _snapshot = (state.docId, at);
     if (state.end > _furthest) _furthest = state.end;

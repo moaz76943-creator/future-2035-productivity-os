@@ -39,3 +39,13 @@ immutable packs/backup snapshots. No populated pronunciation columns found in
 live CSVs. Keep those snapshots out of live imports. Existing oversized Python
 sources include historical data modules. All new audit files are under 400 lines.
 Flutter and Dart are unavailable locally.
+
+## Batch 2 · reader and recording lifecycle
+
+Guarded stale playback operations and document loads, released rest and save
+timers, handled missing texts and protected split Unicode characters. Reader
+controls and the recording sheet now adapt to short or narrow screens. Android
+rejects concurrent recording and picker requests, separates clip files and
+releases callbacks and channels on detach. Added reader race, missing-document,
+resume-position and narrow-layout tests. Static checks run locally. Flutter
+tests and rendered RTL/LTR previews still require an SDK.

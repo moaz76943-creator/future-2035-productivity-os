@@ -48,6 +48,10 @@ void main() {
     await tester.pump();
     expect(speaker.said.first.text, 'First sentence here.');
     expect(speaker.said.first.rate, 0.85);
+    tester.view.physicalSize = const Size(300, 580) * tester.view.devicePixelRatio;
+    await tester.pumpAndSettle();
+    expect(tester.takeException(), isNull);
+    expect(find.byIcon(Icons.skip_next_rounded), findsOneWidget);
     await tester.pumpWidget(const SizedBox());
     await tester.pump(const Duration(seconds: 3));
   });
