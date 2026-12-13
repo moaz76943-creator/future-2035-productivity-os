@@ -485,3 +485,9 @@ Verified all 71 locales. ARB meaning review is at 284 of 888.
 Reviewed chunk 4 for af, ca, gl, ro. Separated estimated task duration from measured focus time.
 Corrected literal free-time messages and specified what a summary sends.
 Verified all 71 locales. ARB meaning review is at 288 of 888.
+
+## Batch 61 · Clarify Nordic reminders, planning estimates and summary permissions
+
+Reviewed chunk 4 for da, is, nb, sv. Fixed repeated Danish wording for quiet hours and clarified
+which data gets replaced when restoring the app.
+Verified all 71 locales. ARB meaning review is at 292 of 888.
