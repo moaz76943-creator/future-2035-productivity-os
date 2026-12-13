@@ -62,3 +62,13 @@ database and backup credentials were secure-storage identifiers.
 Provider tools refuse redirects, constrain context and output paths, and limit
 error logging. Offline HTTP and path tests use no live credentials. Android and
 Flutter behavior still needs device or SDK verification.
+
+## Batch 4 · reading help and focus backgrounds
+
+Checked the final seven messages of each full locale against the current
+reader, recording 67 complete final chunks in reviewed.tsv. A tap plays text.
+A long press opens the card menu. Corrected the FAQ and its destination name
+in all 67 base files, plus 10 label or question improvements. The four regional
+variants inherit the answer. All 71 ARBs retain their original key order and
+metadata. Localization validation covers 1,542 messages per effective locale.
+All earlier chunks remain pending unless specifically recorded.
