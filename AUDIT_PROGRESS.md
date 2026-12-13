@@ -206,3 +206,4 @@ and byte-for-byte regeneration.
 | --- | --- | ---: | --- |
 | 14 | ru, uk, be, pl, cs, sk | 239 | Baked goods, professions, asking for a table and expressions of time |
 | 15 | hr, bs, sr, sl, bg, mk | 261 | Jobs, restaurant requests, polite speech and feeling unwell |
+| 16 | nl, af, da, nb, sv, is | 319 | Food categories, shopping, introductions and getting directions |
