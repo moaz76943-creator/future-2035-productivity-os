@@ -372,3 +372,10 @@ Reviewed chunk 2 for az, el, eu, hu, kk, ky, sq, tr and uz. Clarified
 session discard actions, estimated versus recorded time, task completion
 announcements and recurrence dates. Verified all 71 locales. ARB meaning
 review is at 191 of 888.
+
+## Batch 44 · session discard and recurrence
+
+Reviewed chunk 2 for fa, hi, hy, ka, mn, ne, pa, sw and ur. Replaced
+ambiguous cancellation actions with explicit discard wording, clarified
+prior tasks, and kept the actual Hindi counts in timer and reminder
+messages. Verified all 71 locales. ARB meaning review is at 200 of 888.
