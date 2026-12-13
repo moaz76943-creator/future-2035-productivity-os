@@ -210,3 +210,4 @@ and byte-for-byte regeneration.
 | 17 | ca, gl, ro, eu, sq, el | 279 | Everyday objects, clothing and directions |
 | 18 | ja, ko, zh, zh_Hant, vi, th | 169 | Greetings, occupations, ordering food and asking for language help |
 | 19 | tr, az, uz, kk, ky, mn | 275 | Time, jobs, household items and shopping |
+| 20 | et, lv, lt, fi, hu | 242 | Numbers, expressions of contrast, dining and shopping |
