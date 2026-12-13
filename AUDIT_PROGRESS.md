@@ -277,3 +277,10 @@ message again so that the same grammatical form can display counts such as
 21. Kept the actual count in every affected plural branch. Corrected undo,
 time limits and preview labels among 46 edits. The localization check passed
 for 71 locales. ARB meaning review is at 104 of 888.
+
+## Batch 31 · session controls and study reminders
+
+Reviewed chunk 1 for bs, cs, hr, pl, sk, sl and sr. Verified 53 edits to
+session labels, reminders and time validation. The reminders refer to
+remembering the material on the cards. All 71 locales passed structural
+checks. ARB meaning review is at 111 of 888.
