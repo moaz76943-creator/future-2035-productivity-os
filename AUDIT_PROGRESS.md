@@ -351,3 +351,10 @@ review is at 165 of 888.
 Reviewed chunk 2 for fil, id, ms, th and vi. Clarified when reminders fire,
 which tasks come first and what the archive filter shows. Verified edited
 values and all 71 effective locales. ARB meaning review is at 170 of 888.
+
+## Batch 41 · task completion and custom recurrence
+
+Reviewed chunk 2 for be, bg, mk, ru and uk. Clarified timer announcements,
+duration estimates, project totals and prerequisite actions. Updated Russian
+interval units and Macedonian checkbox descriptions. Verified all 71
+locales. ARB meaning review is at 175 of 888.
