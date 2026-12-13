@@ -395,3 +395,10 @@ Rechecked the affected European Portuguese overrides. Replaced literal
 empty-state messages with actions. Clarified how spaced repetition works
 and preserved the supported file types and separators in card import help.
 Verified all 71 locales. ARB meaning review is at 216 of 888.
+
+## Batch 47 · study terminology and note actions
+
+Reviewed chunk 3 for af, ca, da, gl, nb, ro and sv. Changed the Afrikaans
+card statistic from expiry to cards awaiting review. Replaced an English
+study term in Danish and clarified how to add a favorite. Verified all
+71 locales. ARB meaning review is at 223 of 888.
