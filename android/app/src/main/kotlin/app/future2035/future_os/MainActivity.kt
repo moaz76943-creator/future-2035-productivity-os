@@ -201,19 +201,19 @@ class MainActivity : FlutterActivity() {
     /** Plays a card's audio clip from the app cache. One clip at a time. */
     private fun playAudio(path: String?, result: MethodChannel.Result) {
         stopAudio()
-        val file = path?.let { java.io.File(it) }
-        // Only files the app itself wrote to its cache directory are played.
-        if (file == null || !file.exists() || !file.canonicalPath.startsWith(cacheDir.canonicalPath)) {
-            result.success("unavailable"); return
-        }
         try {
+            val file = path?.let { java.io.File(it).canonicalFile }
+            val root = cacheDir.canonicalPath + java.io.File.separator
+            if (file == null || !file.path.startsWith(root) || !file.isFile) {
+                result.success("unavailable"); return
+            }
             val p = MediaPlayer()
+            player = p
             p.setDataSource(file.path)
             p.setOnCompletionListener { it.release(); if (player === it) player = null }
             p.setOnErrorListener { mp, _, _ -> mp.release(); if (player === mp) player = null; true }
             p.prepare()
             p.start()
-            player = p
             result.success("ok")
         } catch (e: Exception) {
             stopAudio()
@@ -227,12 +227,18 @@ class MainActivity : FlutterActivity() {
         val id = if (name != null && Regex("^alarm_[a-z]{1,20}$").matches(name)) {
             resources.getIdentifier(name, "raw", packageName)
         } else 0
-        val p = if (id != 0) MediaPlayer.create(this, id) else null
-        if (p == null) { result.success("unavailable"); return }
-        p.setOnCompletionListener { it.release(); if (player === it) player = null }
-        p.start()
-        player = p
-        result.success("ok")
+        try {
+            val p = if (id != 0) MediaPlayer.create(this, id) else null
+            if (p == null) { result.success("unavailable"); return }
+            player = p
+            p.setOnCompletionListener { it.release(); if (player === it) player = null }
+            p.setOnErrorListener { mp, _, _ -> mp.release(); if (player === mp) player = null; true }
+            p.start()
+            result.success("ok")
+        } catch (_: Exception) {
+            stopAudio()
+            result.success("unavailable")
+        }
     }
 
     private fun stopAudio() {
@@ -270,6 +276,8 @@ class MainActivity : FlutterActivity() {
         val file = java.io.File(cacheDir, "card_recording.m4a")
         return try {
             val r = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) MediaRecorder(this) else @Suppress("DEPRECATION") MediaRecorder()
+            recorder = r
+            recordFile = file
             r.setAudioSource(MediaRecorder.AudioSource.MIC)
             r.setOutputFormat(MediaRecorder.OutputFormat.MPEG_4)
             r.setAudioEncoder(MediaRecorder.AudioEncoder.AAC)
@@ -279,8 +287,6 @@ class MainActivity : FlutterActivity() {
             r.setOutputFile(file.path)
             r.prepare()
             r.start()
-            recorder = r
-            recordFile = file
             "ok"
         } catch (e: Exception) {
             recordStop(keep = false)

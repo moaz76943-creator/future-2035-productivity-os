@@ -103,7 +103,7 @@ class TtsBridge(private val activity: Activity, messenger: BinaryMessenger) {
                 // Fallback within the same language only (es-MX -> es); never another language.
                 if ((lang == TextToSpeech.LANG_MISSING_DATA || lang == TextToSpeech.LANG_NOT_SUPPORTED) &&
                     wanted.country.isNotEmpty()) {
-                    lang = engine.setLanguage(Locale(wanted.language))
+                    lang = engine.setLanguage(Locale.forLanguageTag(wanted.language))
                 }
                 if (lang == TextToSpeech.LANG_MISSING_DATA || lang == TextToSpeech.LANG_NOT_SUPPORTED) {
                     result.success("language_unavailable"); return@withEngine

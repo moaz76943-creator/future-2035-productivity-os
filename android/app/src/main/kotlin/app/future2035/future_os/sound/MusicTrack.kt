@@ -117,6 +117,8 @@ object MusicTrack {
         val u = uri ?: return null
         return try {
             MediaPlayer().also { p ->
+                player = p
+                prepared = false
                 p.setAudioAttributes(
                     AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA)
                         .setContentType(AudioAttributes.CONTENT_TYPE_MUSIC).build()
@@ -124,19 +126,22 @@ object MusicTrack {
                 p.isLooping = true
                 p.setDataSource(ctx, Uri.parse(u))
                 p.setOnPreparedListener {
+                    if (player !== it) return@setOnPreparedListener
                     prepared = true
                     apply()
                     if (wantPlay) it.start()
                     onChange()
                 }
-                p.setOnErrorListener { _, _, _ -> main.post { clear() }; true }
-                player = p
-                prepared = false
+                p.setOnErrorListener { failed, _, _ ->
+                    main.post { if (player === failed) clear() }
+                    true
+                }
                 p.prepareAsync()
             }
         } catch (e: Exception) {
             // Moved, deleted or permission gone: forget it instead of failing every time.
-            main.post { clear() }
+            release()
+            main.post { if (player == null && uri == u) clear() }
             null
         }
     }

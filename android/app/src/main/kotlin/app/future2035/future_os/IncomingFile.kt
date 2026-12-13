@@ -4,6 +4,10 @@ import android.app.Activity
 import android.content.Intent
 import android.net.Uri
 import android.os.Build
+import android.os.Environment
+import android.os.Handler
+import android.os.Looper
+import java.util.concurrent.Executors
 import io.flutter.plugin.common.BinaryMessenger
 import io.flutter.plugin.common.MethodChannel
 
@@ -13,17 +17,20 @@ import io.flutter.plugin.common.MethodChannel
  */
 class IncomingFile(private val activity: Activity, messenger: BinaryMessenger) {
     private val channel = MethodChannel(messenger, "future_os/incoming")
-    private var pending: String? = read(activity.intent)
+    private val worker = Executors.newSingleThreadExecutor()
+    private val main = Handler(Looper.getMainLooper())
+    private var pending = activity.intent
+    private var disposed = false
 
     init {
         channel.setMethodCallHandler { call, result ->
             when (call.method) {
                 "take" -> {
-                    result.success(pending)
-                    if (pending != null) {
-                        pending = null
-                        // So that recreating the activity does not read the same file again.
-                        activity.intent = Intent()
+                    val launch = pending
+                    pending = null
+                    load(launch) { text ->
+                        if (text != null && activity.intent === launch) activity.intent = Intent()
+                        result.success(text)
                     }
                 }
                 else -> result.notImplemented()
@@ -33,10 +40,39 @@ class IncomingFile(private val activity: Activity, messenger: BinaryMessenger) {
 
     /** A file received while the app is already open. */
     fun onNewIntent(intent: Intent) {
-        read(intent)?.let { channel.invokeMethod("opened", it) }
+        load(intent) { text -> if (text != null) channel.invokeMethod("opened", text) }
     }
 
-    fun dispose() = channel.setMethodCallHandler(null)
+    private fun load(intent: Intent?, deliver: (String?) -> Unit) {
+        if (disposed) return
+        worker.execute {
+            val text = read(intent)
+            main.post { if (!disposed) deliver(text) }
+        }
+    }
+
+    fun dispose() {
+        disposed = true
+        pending = null
+        channel.setMethodCallHandler(null)
+        worker.shutdownNow()
+    }
+
+    // Legacy file managers can still open public downloads and documents.
+    // Never let an external intent select a file in the app's private storage.
+    @Suppress("DEPRECATION")
+    private fun checkedUri(uri: Uri): Uri? = when (uri.scheme) {
+        "content" -> uri.takeIf { !it.authority.isNullOrBlank() && it.userInfo == null }
+        "file" -> {
+            val file = java.io.File(uri.path.orEmpty()).canonicalFile
+            val public = listOf(Environment.DIRECTORY_DOWNLOADS, Environment.DIRECTORY_DOCUMENTS)
+            if (public.any {
+                val root = Environment.getExternalStoragePublicDirectory(it).canonicalPath
+                file.path.startsWith(root + java.io.File.separator)
+            } && file.isFile) Uri.fromFile(file) else null
+        }
+        else -> null
+    }
 
     @Suppress("DEPRECATION")
     private fun uriOf(intent: Intent): Uri? = when (intent.action) {
@@ -48,13 +84,14 @@ class IncomingFile(private val activity: Activity, messenger: BinaryMessenger) {
     }
 
     private fun read(intent: Intent?): String? {
-        val uri = intent?.let { uriOf(it) } ?: return null
         return try {
+            val uri = intent?.let { uriOf(it) }?.let { checkedUri(it) } ?: return null
             activity.contentResolver.openInputStream(uri)?.use { stream ->
                 val out = java.io.ByteArrayOutputStream()
                 val buffer = ByteArray(8192)
                 var total = 0
                 while (true) {
+                    if (Thread.currentThread().isInterrupted) return null
                     val n = stream.read(buffer)
                     if (n < 0) break
                     total += n

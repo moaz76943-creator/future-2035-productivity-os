@@ -27,7 +27,7 @@ object SoundEngine {
 
     @Volatile private var samples: AssetSamples? = null
     private val mixer = Mixer(SampleVoice.Source { id -> samples?.load(id) })
-    private val lock = Object()
+    private val lock = Any()
     private val main = Handler(Looper.getMainLooper())
     private val listeners = CopyOnWriteArrayList<() -> Unit>()
 
