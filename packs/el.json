@@ -95,12 +95,14 @@
   "home.bathroom.el_0747_a1": "أنبوب معجون الأسنان",
   "home.bathroom.el_0748_a1": "زجاجة الشامبو",
   "home.bathroom.el_0750_a1": "حوض غسيل",
+  "home.bathroom.el_0751_a1": "صنبور ماء بارد",
   "home.bathroom.el_0752_a1": "رأس الدش",
   "home.bathroom.el_0811_a2": "مشط الشعر",
   "home.bathroom.el_0812_a2": "إسفنجة حمام",
   "home.bathroom.el_0813_a2": "حوض استحمام واسع",
   "home.bathroom.el_0814_a2": "لفة ورق تواليت",
   "home.bathroom.el_0815_a2": "منشفة حمام كبيرة",
+  "home.bathroom.el_0816_a2": "موزع صابون",
   "home.bathroom.el_0817_a2": "حصيرة حمام",
   "home.bathroom.el_0818_a2": "حقيبة الغسيل",
   "home.bathroom.el_0819_a2": "كريم اليدين",
@@ -132,6 +134,7 @@
   "home.bedroom.el_0159": "قيلولة",
   "home.bedroom.el_0160": "يرتب السرير",
   "home.bedroom.el_0161": "يستيقظ مبكراً",
+  "home.bedroom.el_0753_a1": "غرفة نوم هادئة",
   "home.bedroom.el_0755_a1": "وسادة ناعمة",
   "home.bedroom.el_0756_a1": "بطانية صوف",
   "home.bedroom.el_0757_a1": "ملاءة قطنية",
@@ -154,6 +157,7 @@
   "home.bedroom.el_5809_a1": "مصباح ليلي هادئ",
   "home.bedroom.el_5810_a1": "منبه رقمي",
   "home.bedroom.el_5887_a2": "سرير أطفال آمن",
+  "home.bedroom.el_5888_a2": "لحاف شتوي دافئ",
   "home.bedroom.hanger": "علاقة ملابس",
   "home.bedroom.headboard": "لوح رأس السرير",
   "home.bedroom.pillow": "وسادة",
@@ -187,6 +191,15 @@
   "home.colors.el_0798_a2": "درجة نحاسية",
   "home.colors.el_0799_a2": "بريق معدني",
   "home.colors.el_0800_a2": "متناسق",
+  "home.colors.el_1531_a2": "لون أخضر زيتوني",
+  "home.colors.el_2320_a1": "لون ليلكي فاتح",
+  "home.colors.el_5774_a1": "لون أبيض ناصع",
+  "home.colors.el_5775_a1": "لون أسود داكن",
+  "home.colors.el_5779_a1": "درجة طلاء جدار",
+  "home.colors.el_5780_a1": "لون بنفسجي فاتح",
+  "home.colors.el_5847_a2": "لون رمادي داكن",
+  "home.colors.el_5853_a2": "لون معدني",
+  "home.colors.el_5854_a2": "تناسق ألوان",
   "home.colors.gold": "ذهبي",
   "home.colors.gray": "رمادي",
   "home.colors.green": "أخضر",
@@ -223,6 +236,28 @@
   "home.garden_clean.el_0180": "منظف الزجاج",
   "home.garden_clean.el_0181": "ينفض الغبار",
   "home.garden_clean.el_0182": "يسقي الزهور",
+  "home.garden_clean.el_0783_a1": "حديقة منزلية",
+  "home.garden_clean.el_0785_a1": "دلو بلاستيكي",
+  "home.garden_clean.el_0786_a1": "سلة مهملات صغيرة",
+  "home.garden_clean.el_0787_a1": "ممسحة أرضية",
+  "home.garden_clean.el_0789_a1": "مسحوق غسيل",
+  "home.garden_clean.el_0790_a1": "أصيص فخاري",
+  "home.garden_clean.el_0791_a1": "خرطوم مياه",
+  "home.garden_clean.el_0847_a2": "مجرفة قمامة",
+  "home.garden_clean.el_0848_a2": "كيس قمامة كبير",
+  "home.garden_clean.el_0850_a2": "مرشة نباتات",
+  "home.garden_clean.el_0851_a2": "مجرفة حفر",
+  "home.garden_clean.el_0852_a2": "مجرفة يدوية",
+  "home.garden_clean.el_0853_a2": "عشب أخضر",
+  "home.garden_clean.el_0854_a2": "سياج خشبي",
+  "home.garden_clean.el_0855_a2": "قفازات مطاطية",
+  "home.garden_clean.el_1521_a1": "شجرة مثمرة",
+  "home.garden_clean.el_1597_a2": "عشب أخضر مقصوص",
+  "home.garden_clean.el_1598_a2": "نبات زينة داخلي",
+  "home.garden_clean.el_5844_a1": "خرطوم حديقة مرن",
+  "home.garden_clean.el_5918_a2": "مجرفة يد صغيرة",
+  "home.garden_clean.el_5920_a2": "سياج حديقة خشبي",
+  "home.garden_clean.el_5923_a2": "نبات زينة بأصيص",
   "home.garden_clean.garden": "حديقة",
   "home.garden_clean.hose": "خرطوم ماء",
   "home.garden_clean.rake": "مشط حديقة",
@@ -242,6 +277,26 @@
   "home.kitchen.el_0145": "سطح العمل في المطبخ",
   "home.kitchen.el_0146": "أواني المطبخ",
   "home.kitchen.el_0147": "يطهو الطعام",
+  "home.kitchen.el_0733_a1": "ركن مطبخ",
+  "home.kitchen.el_0735_a1": "كوب زجاجي",
+  "home.kitchen.el_0736_a1": "ملعقة صغيرة",
+  "home.kitchen.el_0737_a1": "ملعقة كبيرة",
+  "home.kitchen.el_0738_a1": "سكين خبز",
+  "home.kitchen.el_0739_a1": "قدر طبخ",
+  "home.kitchen.el_0741_a1": "فنجان قهوة",
+  "home.kitchen.el_0742_a1": "طاولة إفطار",
+  "home.kitchen.el_0802_a2": "إبريق ماء",
+  "home.kitchen.el_0803_a2": "وعاء سلطة",
+  "home.kitchen.el_0804_a2": "صينية فرن",
+  "home.kitchen.el_0805_a2": "صينية تقديم",
+  "home.kitchen.el_0806_a2": "مصفاة شاي",
+  "home.kitchen.el_0807_a2": "مبشرة جبن",
+  "home.kitchen.el_0808_a2": "مغرفة حساء",
+  "home.kitchen.el_0809_a2": "مفرش طاولة",
+  "home.kitchen.el_0810_a2": "علبة طعام",
+  "home.kitchen.el_1466_a1": "كأس ماء",
+  "home.kitchen.el_1543_a2": "قالب كيك",
+  "home.kitchen.el_5866_a2": "علبة طعام محكمة",
   "home.kitchen.fork": "شوكة",
   "home.kitchen.grater": "مبشرة",
   "home.kitchen.kitchen": "مطبخ",
@@ -274,6 +329,25 @@
   "home.living.el_0166": "ممسحة الأرجل",
   "home.living.el_0167": "عتبة النافذة",
   "home.living.el_0168": "أهلاً بكم في بيتنا",
+  "home.living.el_0764_a1": "أريكة طويلة",
+  "home.living.el_0765_a1": "كرسي خشبي",
+  "home.living.el_0766_a1": "طاولة مستديرة",
+  "home.living.el_0767_a1": "سجادة غرفة",
+  "home.living.el_0769_a1": "باب المدخل",
+  "home.living.el_0770_a1": "جدار أبيض",
+  "home.living.el_0771_a1": "مصباح أرضي",
+  "home.living.el_0831_a2": "رف خشبي",
+  "home.living.el_0832_a2": "لوحة فنية",
+  "home.living.el_0833_a2": "مزهرية زجاجية",
+  "home.living.el_0834_a2": "ساعة حائط",
+  "home.living.el_0835_a2": "سقف عال",
+  "home.living.el_0836_a2": "أرضية خشبية",
+  "home.living.el_0837_a2": "قطع أثاث",
+  "home.living.el_1499_a1": "سجادة استقبال كبيرة",
+  "home.living.el_1575_a2": "وسادة أريكة مزخرفة",
+  "home.living.el_1576_a2": "ستارة صالة خفيفة",
+  "home.living.el_5894_a2": "لوحة جدارية مؤطرة",
+  "home.living.el_6765_a2": "وسادة أريكة مزخرفة",
   "home.living.sofa": "أريكة",
   "home.living.table": "طاولة",
   "home.living.wall_clock": "ساعة حائط",
@@ -289,6 +363,43 @@
   "life.body_health.el_0351": "وصفة طبية",
   "life.body_health.el_0352": "مرفق",
   "life.body_health.el_0353": "سليم معافى",
+  "life.body_health.el_0950_a1": "عين يمنى",
+  "life.body_health.el_0951_a1": "أذن يسرى",
+  "life.body_health.el_0952_a1": "طرف الأنف",
+  "life.body_health.el_0953_a1": "تجويف الفم",
+  "life.body_health.el_0954_a1": "راحة اليد",
+  "life.body_health.el_0955_a1": "باطن القدم",
+  "life.body_health.el_0956_a1": "نبض القلب",
+  "life.body_health.el_0957_a1": "سن أمامي",
+  "life.body_health.el_0958_a1": "خصلة شعر",
+  "life.body_health.el_0959_a1": "حالة صحية",
+  "life.body_health.el_1011_a2": "ملامح الوجه",
+  "life.body_health.el_1012_a2": "عضلة الرقبة",
+  "life.body_health.el_1014_a2": "إصبع السبابة",
+  "life.body_health.el_1015_a2": "ربلة الساق",
+  "life.body_health.el_1017_a2": "أسفل الظهر",
+  "life.body_health.el_1018_a2": "الجهاز الهضمي",
+  "life.body_health.el_1019_a2": "حبة دواء",
+  "life.body_health.el_1020_a2": "طبيب عام",
+  "life.body_health.el_2591_a1": "نبض طبيعي هادئ",
+  "life.body_health.el_6040_a1": "عين يمنى سليمة",
+  "life.body_health.el_6041_a1": "أذن يسرى سليمة",
+  "life.body_health.el_6043_a1": "داخل الفم",
+  "life.body_health.el_6044_a1": "راحة يد مفتوحة",
+  "life.body_health.el_6045_a1": "باطن القدم",
+  "life.body_health.el_6047_a1": "سن أمامي سليم",
+  "life.body_health.el_6048_a1": "خصلة شعر كثيفة",
+  "life.body_health.el_6049_a1": "حالة صحية عامة",
+  "life.body_health.el_6050_a1": "يد قوية سليمة",
+  "life.body_health.el_6113_a2": "ملامح وجه معبرة",
+  "life.body_health.el_6114_a2": "عضلة رقبة قوية",
+  "life.body_health.el_6116_a2": "إصبع السبابة",
+  "life.body_health.el_6119_a2": "أسفل الظهر",
+  "life.body_health.el_6120_a2": "جهاز هضمي سليم",
+  "life.body_health.el_6121_a2": "حبة دواء",
+  "life.body_health.el_6122_a2": "طبيب عام خبير",
+  "life.body_health.el_6124_a2": "صحة بدنية جيدة",
+  "life.body_health.el_6986_a2": "قرص دواء",
   "life.body_health.eye": "عين",
   "life.body_health.face": "وجه",
   "life.body_health.fever": "حمى",
@@ -325,6 +436,53 @@
   "life.clothing.el_0342": "حجاب",
   "life.clothing.el_0343": "مقاس الملابس",
   "life.clothing.el_0344": "يرتدي الملابس",
+  "life.clothing.el_0938_a1": "قميص رسمي",
+  "life.clothing.el_0939_a1": "بنطال طويل",
+  "life.clothing.el_0940_a1": "حذاء جلدي",
+  "life.clothing.el_0941_a1": "جورب قطني",
+  "life.clothing.el_0942_a1": "معطف شتوي",
+  "life.clothing.el_0943_a1": "سترة خفيفة",
+  "life.clothing.el_0944_a1": "قبعة دافئة",
+  "life.clothing.el_0945_a1": "فستان صيفي",
+  "life.clothing.el_0946_a1": "تنورة قصيرة",
+  "life.clothing.el_1001_a2": "سترة دافئة",
+  "life.clothing.el_1002_a2": "وشاح صوفي",
+  "life.clothing.el_1003_a2": "قفاز شتوي",
+  "life.clothing.el_1004_a2": "حزام جلدي",
+  "life.clothing.el_1005_a2": "حقيبة كتف",
+  "life.clothing.el_1006_a2": "نظارات شمسية",
+  "life.clothing.el_1007_a2": "شبشب قطني",
+  "life.clothing.el_1009_a2": "بيجاما مريحة",
+  "life.clothing.el_1010_a2": "ربطة عنق حريرية",
+  "life.clothing.el_2577_a1": "سترة دافئة ناعمة",
+  "life.clothing.el_2578_a1": "قميص خفيف بارد",
+  "life.clothing.el_2651_a2": "أحذية جري خفيفة",
+  "life.clothing.el_6026_a1": "قميص أبيض رسمي",
+  "life.clothing.el_6027_a1": "بنطلون طويل مريح",
+  "life.clothing.el_6029_a1": "جورب قطني ناعم",
+  "life.clothing.el_6030_a1": "معطف شتوي دافئ",
+  "life.clothing.el_6031_a1": "سترة خفيفة",
+  "life.clothing.el_6032_a1": "قبعة صوفية دافئة",
+  "life.clothing.el_6033_a1": "فستان صيفي خفيف",
+  "life.clothing.el_6037_a1": "سترة دافئة ناعمة",
+  "life.clothing.el_6038_a1": "قميص خفيف فضفاض",
+  "life.clothing.el_6101_a2": "سترة صوفية سميكة",
+  "life.clothing.el_6102_a2": "وشاح صوفي ناعم",
+  "life.clothing.el_6103_a2": "قفازات شتوية دافئة",
+  "life.clothing.el_6104_a2": "حزام خصر جلدي",
+  "life.clothing.el_6105_a2": "حقيبة كتف عملية",
+  "life.clothing.el_6106_a2": "نظارات شمسية داكنة",
+  "life.clothing.el_6107_a2": "شبشب منزلي قطني",
+  "life.clothing.el_6109_a2": "بيجاما منزلية فضفاضة",
+  "life.clothing.el_6110_a2": "ربطة عنق حريرية",
+  "life.clothing.el_6112_a2": "سترة جلدية كلاسيكية",
+  "life.clothing.el_6892_a1": "بنطلون طويل مريح",
+  "life.clothing.el_6897_a1": "قبعة صوفية دافئة",
+  "life.clothing.el_6903_a1": "قميص خفيف مريح",
+  "life.clothing.el_6970_a2": "حقيبة كتف عملية",
+  "life.clothing.el_6972_a2": "شبشب منزلي قطني",
+  "life.clothing.el_6974_a2": "بيجاما منزلية مريحة",
+  "life.clothing.el_6975_a2": "ربطة عنق حريرية",
   "life.clothing.hat": "قبعة",
   "life.clothing.jacket": "سترة",
   "life.clothing.pajamas": "ملابس نوم",
@@ -349,6 +507,41 @@
   "life.family_traits.el_0307": "حفيد",
   "life.family_traits.el_0308": "طيب القلب",
   "life.family_traits.el_0360": "ودود",
+  "life.family_traits.el_0960_a1": "عائلة صغيرة",
+  "life.family_traits.el_0961_a1": "أم محبة",
+  "life.family_traits.el_0962_a1": "أب كريم",
+  "life.family_traits.el_0963_a1": "أخ أكبر",
+  "life.family_traits.el_0964_a1": "أخت صغرى",
+  "life.family_traits.el_0965_a1": "ابن وحيد",
+  "life.family_traits.el_0966_a1": "ابنة صغيرة",
+  "life.family_traits.el_0967_a1": "جد طيب",
+  "life.family_traits.el_0968_a1": "جدة لطيفة",
+  "life.family_traits.el_0969_a1": "طفل صغير",
+  "life.family_traits.el_0970_a1": "صديق مقرب",
+  "life.family_traits.el_1024_a2": "جار قريب",
+  "life.family_traits.el_1025_a2": "سعيد جدا",
+  "life.family_traits.el_1027_a2": "ذكي جدا",
+  "life.family_traits.el_1028_a2": "مجتهد جدا",
+  "life.family_traits.el_1029_a2": "حفيد صغير",
+  "life.family_traits.el_1030_a2": "طيب",
+  "life.family_traits.el_2603_a1": "عائلة كبيرة سعيدة",
+  "life.family_traits.el_6052_a1": "عائلة صغيرة متماسكة",
+  "life.family_traits.el_6053_a1": "أم طيبة محبة",
+  "life.family_traits.el_6054_a1": "أب كريم حكيم",
+  "life.family_traits.el_6055_a1": "أخ أكبر محبوب",
+  "life.family_traits.el_6056_a1": "أخت صغرى محبوبة",
+  "life.family_traits.el_6057_a1": "ابن وحيد محبوب",
+  "life.family_traits.el_6058_a1": "ابنة صغيرة محبوبة",
+  "life.family_traits.el_6059_a1": "جد طيب لطيف",
+  "life.family_traits.el_6060_a1": "جدة حنونة محبوبة",
+  "life.family_traits.el_6061_a1": "طفل صغير سعيد",
+  "life.family_traits.el_6062_a1": "صديق مقرب مخلص",
+  "life.family_traits.el_6063_a1": "عائلة كبيرة سعيدة",
+  "life.family_traits.el_6064_a1": "صديقة مخلصة طيبة",
+  "life.family_traits.el_6128_a2": "جار قريب طيب",
+  "life.family_traits.el_6133_a2": "حفيد صغير محبوب",
+  "life.family_traits.el_6135_a2": "حفيدة صغيرة محبوبة",
+  "life.family_traits.el_6136_a2": "جارة طيبة لطيفة",
   "life.family_traits.family": "عائلة",
   "life.family_traits.father": "أب",
   "life.family_traits.friend": "صديق",
@@ -386,6 +579,14 @@
   "life.food_drink.el_0324": "شوكولاتة",
   "life.food_drink.el_0325": "زيت زيتون",
   "life.food_drink.el_0326": "لذيذ",
+  "life.food_drink.el_0916_a1": "مياه معدنية",
+  "life.food_drink.el_0917_a1": "خبز طازج",
+  "life.food_drink.el_0918_a1": "حليب كامل الدسم",
+  "life.food_drink.el_0919_a1": "جبن طري",
+  "life.food_drink.el_0920_a1": "بيضة مسلوقة",
+  "life.food_drink.el_0921_a1": "شاي ساخن",
+  "life.food_drink.el_0922_a1": "قهوة سوداء",
+  "life.food_drink.el_0923_a1": "لحم مشوي",
   "life.food_drink.fish": "سمك",
   "life.food_drink.honey": "عسل",
   "life.food_drink.ice_cream": "مثلجات",
@@ -1142,6 +1343,16 @@
    "en": "bathrobe",
    "hi": "बाथरोब"
   },
+  "home.bathroom.el_0094": {
+   "ar": "صابون سائل",
+   "en": "liquid soap",
+   "hi": "तरल साबुन"
+  },
+  "home.bathroom.el_0095": {
+   "ar": "سجادة حمام",
+   "en": "bath mat",
+   "hi": "बाथरूम चटाई"
+  },
   "home.bathroom.el_0096": {
    "ar": "سلة الغسيل",
    "en": "laundry basket",
@@ -1156,6 +1367,11 @@
    "ar": "منعم الشعر",
    "en": "hair conditioner",
    "hi": "हेयर कंडीशनर"
+  },
+  "home.bathroom.el_0149": {
+   "ar": "خيط أسنان",
+   "en": "dental floss",
+   "hi": "दंत धागा"
   },
   "home.bathroom.el_0150": {
    "ar": "قصافة أظافر",
@@ -1212,6 +1428,11 @@
    "en": "washbasin",
    "hi": "वाशबेसिन"
   },
+  "home.bathroom.el_0751_a1": {
+   "ar": "صنبور ماء بارد",
+   "en": "cold water tap",
+   "hi": "ठंडे पानी नल"
+  },
   "home.bathroom.el_0752_a1": {
    "ar": "رأس الدش",
    "en": "shower head",
@@ -1241,6 +1462,11 @@
    "ar": "منشفة حمام كبيرة",
    "en": "bath towel",
    "hi": "बड़ा तौलिया"
+  },
+  "home.bathroom.el_0816_a2": {
+   "ar": "موزع صابون",
+   "en": "soap dispenser",
+   "hi": "साबुन डिस्पेंसर"
   },
   "home.bathroom.el_0817_a2": {
    "ar": "حصيرة حمام",
@@ -1307,6 +1533,16 @@
    "en": "bedspread",
    "hi": "चादर"
   },
+  "home.bedroom.el_0155": {
+   "ar": "مفروشات السرير",
+   "en": "bed linen",
+   "hi": "बिस्तर की चादर"
+  },
+  "home.bedroom.el_0157": {
+   "ar": "وسادة طبية",
+   "en": "orthopedic pillow",
+   "hi": "आरामदायक तकिया"
+  },
   "home.bedroom.el_0159": {
    "ar": "قيلولة",
    "en": "nap",
@@ -1321,6 +1557,11 @@
    "ar": "الاستيقاظ مبكرا",
    "en": "wake up early",
    "hi": "जल्दी उठना"
+  },
+  "home.bedroom.el_0753_a1": {
+   "ar": "غرفة نوم هادئة",
+   "en": "quiet bedroom",
+   "hi": "शांत शयनकक्ष"
   },
   "home.bedroom.el_0755_a1": {
    "ar": "وسادة ناعمة",
@@ -1431,6 +1672,11 @@
    "ar": "سرير أطفال آمن",
    "en": "safe crib",
    "hi": "सुरक्षित शिशु पालना"
+  },
+  "home.bedroom.el_5888_a2": {
+   "ar": "لحاف شتوي دافئ",
+   "en": "warm winter duvet",
+   "hi": "गर्म रजाई"
   },
   "home.colors.el_0010": {
    "ar": "لون",
@@ -1551,6 +1797,1348 @@
    "ar": "متناسق",
    "en": "harmonious",
    "hi": "सुसंगत"
+  },
+  "home.colors.el_1531_a2": {
+   "ar": "لون أخضر زيتوني",
+   "en": "olive green shade",
+   "hi": "जैतून हरा रंग"
+  },
+  "home.colors.el_2320_a1": {
+   "ar": "لون ليلكي فاتح",
+   "en": "light lilac shade",
+   "hi": "हल्का बैंगनी रंग"
+  },
+  "home.colors.el_5774_a1": {
+   "ar": "لون أبيض ناصع",
+   "en": "pure white shade",
+   "hi": "चमकदार सफेद रंग"
+  },
+  "home.colors.el_5775_a1": {
+   "ar": "لون أسود داكن",
+   "en": "pitch black shade",
+   "hi": "गहरा काला रंग"
+  },
+  "home.colors.el_5779_a1": {
+   "ar": "درجة طلاء جدار",
+   "en": "wall paint tone",
+   "hi": "दीवार पेंट रंग"
+  },
+  "home.colors.el_5780_a1": {
+   "ar": "لون بنفسجي فاتح",
+   "en": "light purple tone",
+   "hi": "हल्का जामुनी रंग"
+  },
+  "home.colors.el_5847_a2": {
+   "ar": "لون رمادي داكن",
+   "en": "dark gray tone",
+   "hi": "गहरा स्लेटी रंग"
+  },
+  "home.colors.el_5853_a2": {
+   "ar": "لون معدني",
+   "en": "metallic shade",
+   "hi": "धातु जैसा रंग"
+  },
+  "home.colors.el_5854_a2": {
+   "ar": "تناسق ألوان",
+   "en": "harmonious color combination",
+   "hi": "सुंदर रंग मेल"
+  },
+  "home.garden_clean.el_0064": {
+   "ar": "سلة مهملات",
+   "en": "trash bin",
+   "hi": "कूड़ेदान"
+  },
+  "home.garden_clean.el_0065": {
+   "ar": "ممسحة",
+   "en": "mop",
+   "hi": "पोंछा"
+  },
+  "home.garden_clean.el_0066": {
+   "ar": "قماش تنظيف",
+   "en": "cleaning cloth",
+   "hi": "सफाई का कपड़ा"
+  },
+  "home.garden_clean.el_0067": {
+   "ar": "منظف",
+   "en": "detergent",
+   "hi": "डिटर्जेंट"
+  },
+  "home.garden_clean.el_0068": {
+   "ar": "أصيص زهور",
+   "en": "flower pot",
+   "hi": "गमला"
+  },
+  "home.garden_clean.el_0070": {
+   "ar": "نظيف",
+   "en": "clean",
+   "hi": "साफ"
+  },
+  "home.garden_clean.el_0126": {
+   "ar": "كيس قمامة",
+   "en": "trash bag",
+   "hi": "कचरा थैली"
+  },
+  "home.garden_clean.el_0127": {
+   "ar": "إسفنجة أطباق",
+   "en": "dish sponge",
+   "hi": "बर्तन स्पंज"
+  },
+  "home.garden_clean.el_0129": {
+   "ar": "مجرفة",
+   "en": "shovel",
+   "hi": "फावड़ा"
+  },
+  "home.garden_clean.el_0131": {
+   "ar": "عشب",
+   "en": "lawn",
+   "hi": "घास का मैदान"
+  },
+  "home.garden_clean.el_0132": {
+   "ar": "سياج",
+   "en": "fence",
+   "hi": "बाड़"
+  },
+  "home.garden_clean.el_0133": {
+   "ar": "قفازات تنظيف",
+   "en": "cleaning gloves",
+   "hi": "सफाई के दस्ताने"
+  },
+  "home.garden_clean.el_0176": {
+   "ar": "جزازة عشب",
+   "en": "lawn mower",
+   "hi": "घास काटने मशीन"
+  },
+  "home.garden_clean.el_0177": {
+   "ar": "مقص تقليم",
+   "en": "pruning shears",
+   "hi": "कटाई की कैंची"
+  },
+  "home.garden_clean.el_0178": {
+   "ar": "عربة حديقة",
+   "en": "wheelbarrow",
+   "hi": "ठेला गाड़ी"
+  },
+  "home.garden_clean.el_0180": {
+   "ar": "منظف زجاج",
+   "en": "glass cleaner",
+   "hi": "कांच साफ करने"
+  },
+  "home.garden_clean.el_0181": {
+   "ar": "ينفض الغبار",
+   "en": "to dust",
+   "hi": "धूल झाड़ना"
+  },
+  "home.garden_clean.el_0182": {
+   "ar": "يسقي الزهور",
+   "en": "water the flowers",
+   "hi": "फूलों को पानी"
+  },
+  "home.garden_clean.el_0783_a1": {
+   "ar": "حديقة منزلية",
+   "en": "home garden",
+   "hi": "घर का बगीचा"
+  },
+  "home.garden_clean.el_0785_a1": {
+   "ar": "دلو بلاستيكي",
+   "en": "plastic bucket",
+   "hi": "प्लास्टिक बाल्टी"
+  },
+  "home.garden_clean.el_0786_a1": {
+   "ar": "سلة مهملات صغيرة",
+   "en": "small trash bin",
+   "hi": "छोटा कूड़ेदान"
+  },
+  "home.garden_clean.el_0787_a1": {
+   "ar": "ممسحة أرضية",
+   "en": "floor mop",
+   "hi": "फर्श का पोंछा"
+  },
+  "home.garden_clean.el_0789_a1": {
+   "ar": "مسحوق غسيل",
+   "en": "laundry detergent",
+   "hi": "कपड़े धोने साबुन"
+  },
+  "home.garden_clean.el_0790_a1": {
+   "ar": "أصيص فخاري",
+   "en": "clay pot",
+   "hi": "मिट्टी का गमला"
+  },
+  "home.garden_clean.el_0791_a1": {
+   "ar": "خرطوم مياه",
+   "en": "garden hose",
+   "hi": "बगीचे का पाइप"
+  },
+  "home.garden_clean.el_0847_a2": {
+   "ar": "مجرفة قمامة",
+   "en": "dustpan",
+   "hi": "कचरा उठाने पट्टी"
+  },
+  "home.garden_clean.el_0848_a2": {
+   "ar": "كيس قمامة كبير",
+   "en": "large trash bag",
+   "hi": "बड़ा कचरा बैग"
+  },
+  "home.garden_clean.el_0850_a2": {
+   "ar": "مرشة نباتات",
+   "en": "plant watering can",
+   "hi": "पौधों का फव्वारा"
+  },
+  "home.garden_clean.el_0851_a2": {
+   "ar": "مجرفة حفر",
+   "en": "digging shovel",
+   "hi": "खुदाई का फावड़ा"
+  },
+  "home.garden_clean.el_0852_a2": {
+   "ar": "مجرفة يدوية",
+   "en": "hand trowel",
+   "hi": "छोटा फावड़ा"
+  },
+  "home.garden_clean.el_0853_a2": {
+   "ar": "عشب أخضر",
+   "en": "green lawn",
+   "hi": "हरी घास"
+  },
+  "home.garden_clean.el_0854_a2": {
+   "ar": "سياج خشبي",
+   "en": "wooden fence",
+   "hi": "लकड़ी की बाड़"
+  },
+  "home.garden_clean.el_0855_a2": {
+   "ar": "قفازات مطاطية",
+   "en": "rubber gloves",
+   "hi": "रबड़ के दस्ताने"
+  },
+  "home.garden_clean.el_1521_a1": {
+   "ar": "شجرة مثمرة",
+   "en": "fruit tree",
+   "hi": "फलदार पेड़"
+  },
+  "home.garden_clean.el_1597_a2": {
+   "ar": "عشب أخضر مقصوص",
+   "en": "cut green grass",
+   "hi": "कटी हरी घास"
+  },
+  "home.garden_clean.el_1598_a2": {
+   "ar": "نبات زينة داخلي",
+   "en": "indoor ornamental plant",
+   "hi": "सजावटी पौधा"
+  },
+  "home.garden_clean.el_5844_a1": {
+   "ar": "خرطوم حديقة مرن",
+   "en": "flexible garden hose",
+   "hi": "लचीला बगीचा पाइप"
+  },
+  "home.garden_clean.el_5918_a2": {
+   "ar": "مجرفة يد صغيرة",
+   "en": "small hand trowel",
+   "hi": "छोटी खुरपी"
+  },
+  "home.garden_clean.el_5920_a2": {
+   "ar": "سياج حديقة خشبي",
+   "en": "wooden garden fence",
+   "hi": "बगीचे की बाड़"
+  },
+  "home.garden_clean.el_5923_a2": {
+   "ar": "نبات زينة بأصيص",
+   "en": "potted ornamental plant",
+   "hi": "गमले का पौधा"
+  },
+  "home.kitchen.el_0016": {
+   "ar": "سكين",
+   "en": "knife",
+   "hi": "चाकू"
+  },
+  "home.kitchen.el_0017": {
+   "ar": "قدر",
+   "en": "cooking pot",
+   "hi": "पतेला"
+  },
+  "home.kitchen.el_0019": {
+   "ar": "كوب",
+   "en": "cup",
+   "hi": "कप"
+  },
+  "home.kitchen.el_0020": {
+   "ar": "غرفة طعام",
+   "en": "dining room",
+   "hi": "भोजन कक्ष"
+  },
+  "home.kitchen.el_0083": {
+   "ar": "لوح تقطيع",
+   "en": "cutting board",
+   "hi": "चॉपिंग बोर्ड"
+  },
+  "home.kitchen.el_0087": {
+   "ar": "منديل ورقي",
+   "en": "paper napkin",
+   "hi": "कागज का नैपकिन"
+  },
+  "home.kitchen.el_0088": {
+   "ar": "مرطبان",
+   "en": "jar",
+   "hi": "मर्तबान"
+  },
+  "home.kitchen.el_0141": {
+   "ar": "مصفاة",
+   "en": "sieve",
+   "hi": "छलनी"
+  },
+  "home.kitchen.el_0142": {
+   "ar": "شوبك",
+   "en": "rolling pin",
+   "hi": "बेलन"
+  },
+  "home.kitchen.el_0143": {
+   "ar": "مريلة مطبخ",
+   "en": "kitchen apron",
+   "hi": "रसोई एप्रन"
+  },
+  "home.kitchen.el_0144": {
+   "ar": "خزانة مطبخ",
+   "en": "kitchen cabinet",
+   "hi": "रसोई की अलमारी"
+  },
+  "home.kitchen.el_0145": {
+   "ar": "منضدة مطبخ",
+   "en": "kitchen counter",
+   "hi": "रसोई काउंटर"
+  },
+  "home.kitchen.el_0146": {
+   "ar": "أدوات مطبخ",
+   "en": "kitchenware",
+   "hi": "रसोई के बर्तन"
+  },
+  "home.kitchen.el_0147": {
+   "ar": "يطبخ الطعام",
+   "en": "cook food",
+   "hi": "खाना पकाना"
+  },
+  "home.kitchen.el_0733_a1": {
+   "ar": "ركن مطبخ",
+   "en": "kitchen corner",
+   "hi": "रसोई का कोना"
+  },
+  "home.kitchen.el_0735_a1": {
+   "ar": "كوب زجاجي",
+   "en": "glass cup",
+   "hi": "कांच का गिलास"
+  },
+  "home.kitchen.el_0736_a1": {
+   "ar": "ملعقة صغيرة",
+   "en": "small spoon",
+   "hi": "छोटा चम्मच"
+  },
+  "home.kitchen.el_0737_a1": {
+   "ar": "ملعقة كبيرة",
+   "en": "big spoon",
+   "hi": "बड़ा चम्मच"
+  },
+  "home.kitchen.el_0738_a1": {
+   "ar": "سكين خبز",
+   "en": "bread knife",
+   "hi": "ब्रेड चाकू"
+  },
+  "home.kitchen.el_0739_a1": {
+   "ar": "قدر طبخ",
+   "en": "cooking pot",
+   "hi": "खाना पकाने बर्तन"
+  },
+  "home.kitchen.el_0741_a1": {
+   "ar": "فنجان قهوة",
+   "en": "coffee cup",
+   "hi": "कॉफी का कप"
+  },
+  "home.kitchen.el_0742_a1": {
+   "ar": "طاولة إفطار",
+   "en": "breakfast table",
+   "hi": "नाश्ते की मेज"
+  },
+  "home.kitchen.el_0802_a2": {
+   "ar": "إبريق ماء",
+   "en": "water pitcher",
+   "hi": "पानी का जग"
+  },
+  "home.kitchen.el_0803_a2": {
+   "ar": "وعاء سلطة",
+   "en": "salad bowl",
+   "hi": "सलाद का कटोरा"
+  },
+  "home.kitchen.el_0804_a2": {
+   "ar": "صينية فرن",
+   "en": "baking tray",
+   "hi": "बेकिंग ट्रे"
+  },
+  "home.kitchen.el_0805_a2": {
+   "ar": "صينية تقديم",
+   "en": "serving tray",
+   "hi": "परोसने की ट्रे"
+  },
+  "home.kitchen.el_0806_a2": {
+   "ar": "مصفاة شاي",
+   "en": "tea strainer",
+   "hi": "चाय की छलनी"
+  },
+  "home.kitchen.el_0807_a2": {
+   "ar": "مبشرة جبن",
+   "en": "cheese grater",
+   "hi": "कद्दूकस"
+  },
+  "home.kitchen.el_0808_a2": {
+   "ar": "مغرفة حساء",
+   "en": "soup ladle",
+   "hi": "सूप करछुल"
+  },
+  "home.kitchen.el_0809_a2": {
+   "ar": "مفرش طاولة",
+   "en": "tablecloth",
+   "hi": "मेज़पोश"
+  },
+  "home.kitchen.el_0810_a2": {
+   "ar": "علبة طعام",
+   "en": "food container",
+   "hi": "खाना रखने डिब्बा"
+  },
+  "home.kitchen.el_1466_a1": {
+   "ar": "كأس ماء",
+   "en": "water glass",
+   "hi": "पानी का गिलास"
+  },
+  "home.kitchen.el_1543_a2": {
+   "ar": "قالب كيك",
+   "en": "cake pan",
+   "hi": "केक का सांचा"
+  },
+  "home.kitchen.el_5866_a2": {
+   "ar": "علبة طعام محكمة",
+   "en": "airtight food container",
+   "hi": "एयरटाइट डिब्बा"
+  },
+  "home.living.el_0041": {
+   "ar": "غرفة معيشة",
+   "en": "living room",
+   "hi": "बैठक"
+  },
+  "home.living.el_0048": {
+   "ar": "حائط",
+   "en": "wall",
+   "hi": "दीवार"
+  },
+  "home.living.el_0049": {
+   "ar": "مصباح",
+   "en": "lamp",
+   "hi": "लैंप"
+  },
+  "home.living.el_0050": {
+   "ar": "كرسي بذراعين",
+   "en": "armchair",
+   "hi": "आरामकुर्सी"
+  },
+  "home.living.el_0107": {
+   "ar": "طاولة قهوة",
+   "en": "coffee table",
+   "hi": "कॉफी टेबल"
+  },
+  "home.living.el_0108": {
+   "ar": "خزانة كتب",
+   "en": "bookcase",
+   "hi": "किताबों की अलमारी"
+  },
+  "home.living.el_0109": {
+   "ar": "رف حائط",
+   "en": "wall shelf",
+   "hi": "दीवार की शेल्फ"
+  },
+  "home.living.el_0110": {
+   "ar": "إطار صورة",
+   "en": "picture frame",
+   "hi": "फोटो फ्रेम"
+  },
+  "home.living.el_0111": {
+   "ar": "مزهرية",
+   "en": "vase",
+   "hi": "फूलदान"
+  },
+  "home.living.el_0113": {
+   "ar": "سقف",
+   "en": "ceiling",
+   "hi": "छत"
+  },
+  "home.living.el_0114": {
+   "ar": "أرضية",
+   "en": "floor",
+   "hi": "फर्श"
+  },
+  "home.living.el_0115": {
+   "ar": "أثاث",
+   "en": "furniture",
+   "hi": "फर्नीचर"
+  },
+  "home.living.el_0162": {
+   "ar": "ثريا",
+   "en": "chandelier",
+   "hi": "झूमर"
+  },
+  "home.living.el_0165": {
+   "ar": "ممر",
+   "en": "hallway",
+   "hi": "गलियारा"
+  },
+  "home.living.el_0167": {
+   "ar": "حافة النافذة",
+   "en": "windowsill",
+   "hi": "खिड़की की चौखट"
+  },
+  "home.living.el_0764_a1": {
+   "ar": "أريكة طويلة",
+   "en": "long sofa",
+   "hi": "लंबा सोफा"
+  },
+  "home.living.el_0765_a1": {
+   "ar": "كرسي خشبي",
+   "en": "wooden chair",
+   "hi": "लकड़ी की कुर्सी"
+  },
+  "home.living.el_0766_a1": {
+   "ar": "طاولة مستديرة",
+   "en": "round table",
+   "hi": "गोल मेज"
+  },
+  "home.living.el_0767_a1": {
+   "ar": "سجادة غرفة",
+   "en": "room rug",
+   "hi": "कमरे का कालीन"
+  },
+  "home.living.el_0769_a1": {
+   "ar": "باب المدخل",
+   "en": "front door",
+   "hi": "मुख्य दरवाजा"
+  },
+  "home.living.el_0770_a1": {
+   "ar": "جدار أبيض",
+   "en": "white wall",
+   "hi": "सफेद दीवार"
+  },
+  "home.living.el_0771_a1": {
+   "ar": "مصباح أرضي",
+   "en": "floor lamp",
+   "hi": "फ्लोर लैंप"
+  },
+  "home.living.el_0831_a2": {
+   "ar": "رف خشبي",
+   "en": "wooden shelf",
+   "hi": "लकड़ी की शेल्फ"
+  },
+  "home.living.el_0832_a2": {
+   "ar": "لوحة فنية",
+   "en": "painting",
+   "hi": "चित्रकारी"
+  },
+  "home.living.el_0833_a2": {
+   "ar": "مزهرية زجاجية",
+   "en": "glass vase",
+   "hi": "कांच का फूलदान"
+  },
+  "home.living.el_0834_a2": {
+   "ar": "ساعة حائط",
+   "en": "wall clock",
+   "hi": "दीवार घड़ी"
+  },
+  "home.living.el_0835_a2": {
+   "ar": "سقف عال",
+   "en": "high ceiling",
+   "hi": "ऊंची छत"
+  },
+  "home.living.el_0836_a2": {
+   "ar": "أرضية خشبية",
+   "en": "wooden floor",
+   "hi": "लकड़ी का फर्श"
+  },
+  "home.living.el_0837_a2": {
+   "ar": "قطع أثاث",
+   "en": "furniture pieces",
+   "hi": "फर्नीचर के टुकड़े"
+  },
+  "home.living.el_1499_a1": {
+   "ar": "سجادة استقبال كبيرة",
+   "en": "large welcome rug",
+   "hi": "बड़ा स्वागत कालीन"
+  },
+  "home.living.el_1575_a2": {
+   "ar": "وسادة أريكة مزخرفة",
+   "en": "decorative sofa cushion",
+   "hi": "सजावटी सोफा कुशन"
+  },
+  "home.living.el_1576_a2": {
+   "ar": "ستارة صالة خفيفة",
+   "en": "light living curtain",
+   "hi": "हल्का बैठक पर्दा"
+  },
+  "home.living.el_5894_a2": {
+   "ar": "لوحة جدارية مؤطرة",
+   "en": "framed wall painting",
+   "hi": "फ्रेम की पेंटिंग"
+  },
+  "home.living.el_6765_a2": {
+   "ar": "وسادة أريكة مزخرفة",
+   "en": "decorative sofa cushion",
+   "hi": "सजावटी सोफा कुशन"
+  },
+  "life.body_health.el_0298": {
+   "ar": "طبيب",
+   "en": "doctor",
+   "hi": "डॉक्टर"
+  },
+  "life.body_health.el_0348": {
+   "ar": "نزلة برد",
+   "en": "common cold",
+   "hi": "जुकाम"
+  },
+  "life.body_health.el_0349": {
+   "ar": "مستشفى",
+   "en": "hospital",
+   "hi": "अस्पताल"
+  },
+  "life.body_health.el_0350": {
+   "ar": "صيدلية",
+   "en": "pharmacy",
+   "hi": "दवाखाना"
+  },
+  "life.body_health.el_0351": {
+   "ar": "وصفة طبية",
+   "en": "medical prescription",
+   "hi": "डॉक्टर का पर्चा"
+  },
+  "life.body_health.el_0352": {
+   "ar": "مرفق",
+   "en": "elbow",
+   "hi": "कोहनी"
+  },
+  "life.body_health.el_0353": {
+   "ar": "صحي",
+   "en": "healthy",
+   "hi": "स्वस्थ"
+  },
+  "life.body_health.el_0950_a1": {
+   "ar": "عين يمنى",
+   "en": "right eye",
+   "hi": "दाहिनी आंख"
+  },
+  "life.body_health.el_0951_a1": {
+   "ar": "أذن يسرى",
+   "en": "left ear",
+   "hi": "बायां कान"
+  },
+  "life.body_health.el_0952_a1": {
+   "ar": "طرف الأنف",
+   "en": "tip of nose",
+   "hi": "नाक की नोक"
+  },
+  "life.body_health.el_0953_a1": {
+   "ar": "تجويف الفم",
+   "en": "oral cavity",
+   "hi": "मुंह के अंदर"
+  },
+  "life.body_health.el_0954_a1": {
+   "ar": "راحة اليد",
+   "en": "palm of hand",
+   "hi": "हथेली"
+  },
+  "life.body_health.el_0955_a1": {
+   "ar": "باطن القدم",
+   "en": "sole of foot",
+   "hi": "तलवा"
+  },
+  "life.body_health.el_0956_a1": {
+   "ar": "نبض القلب",
+   "en": "heartbeat",
+   "hi": "दिल की धड़कन"
+  },
+  "life.body_health.el_0957_a1": {
+   "ar": "سن أمامي",
+   "en": "front tooth",
+   "hi": "आगे का दांत"
+  },
+  "life.body_health.el_0958_a1": {
+   "ar": "خصلة شعر",
+   "en": "lock of hair",
+   "hi": "बालों की लट"
+  },
+  "life.body_health.el_0959_a1": {
+   "ar": "حالة صحية",
+   "en": "health condition",
+   "hi": "सेहत की हालत"
+  },
+  "life.body_health.el_1011_a2": {
+   "ar": "ملامح الوجه",
+   "en": "facial features",
+   "hi": "चेहरे के नक्श"
+  },
+  "life.body_health.el_1012_a2": {
+   "ar": "عضلة الرقبة",
+   "en": "neck muscle",
+   "hi": "गर्दन की मांसपेशी"
+  },
+  "life.body_health.el_1014_a2": {
+   "ar": "إصبع السبابة",
+   "en": "index finger",
+   "hi": "तर्जनी उंगली"
+  },
+  "life.body_health.el_1015_a2": {
+   "ar": "ربلة الساق",
+   "en": "calf of leg",
+   "hi": "पिंडली"
+  },
+  "life.body_health.el_1017_a2": {
+   "ar": "أسفل الظهر",
+   "en": "lower back",
+   "hi": "कमर"
+  },
+  "life.body_health.el_1018_a2": {
+   "ar": "الجهاز الهضمي",
+   "en": "digestive system",
+   "hi": "पाचन तंत्र"
+  },
+  "life.body_health.el_1019_a2": {
+   "ar": "حبة دواء",
+   "en": "medicine pill",
+   "hi": "दवा की गोली"
+  },
+  "life.body_health.el_1020_a2": {
+   "ar": "طبيب عام",
+   "en": "general practitioner",
+   "hi": "सामान्य डॉक्टर"
+  },
+  "life.body_health.el_2591_a1": {
+   "ar": "نبض طبيعي هادئ",
+   "en": "calm normal pulse",
+   "hi": "शांत सामान्य धड़कन"
+  },
+  "life.body_health.el_6040_a1": {
+   "ar": "عين يمنى سليمة",
+   "en": "healthy right eye",
+   "hi": "स्वस्थ दाहिनी आंख"
+  },
+  "life.body_health.el_6041_a1": {
+   "ar": "أذن يسرى سليمة",
+   "en": "healthy left ear",
+   "hi": "स्वस्थ बायां कान"
+  },
+  "life.body_health.el_6043_a1": {
+   "ar": "داخل الفم",
+   "en": "inside of mouth",
+   "hi": "मुंह के अंदर"
+  },
+  "life.body_health.el_6044_a1": {
+   "ar": "راحة يد مفتوحة",
+   "en": "open hand palm",
+   "hi": "खुली हथेली"
+  },
+  "life.body_health.el_6045_a1": {
+   "ar": "باطن القدم",
+   "en": "bottom of foot",
+   "hi": "पैर का तलवा"
+  },
+  "life.body_health.el_6047_a1": {
+   "ar": "سن أمامي سليم",
+   "en": "healthy front tooth"
+  },
+  "life.body_health.el_6048_a1": {
+   "ar": "خصلة شعر كثيفة",
+   "en": "thick hair lock"
+  },
+  "life.body_health.el_6049_a1": {
+   "ar": "حالة صحية عامة",
+   "en": "general health condition",
+   "hi": "सामान्य सेहत"
+  },
+  "life.body_health.el_6050_a1": {
+   "ar": "يد قوية سليمة",
+   "en": "strong healthy hand",
+   "hi": "मजबूत स्वस्थ हाथ"
+  },
+  "life.body_health.el_6113_a2": {
+   "ar": "ملامح وجه معبرة",
+   "en": "expressive facial features"
+  },
+  "life.body_health.el_6114_a2": {
+   "ar": "عضلة رقبة قوية",
+   "en": "strong neck muscle"
+  },
+  "life.body_health.el_6116_a2": {
+   "ar": "إصبع السبابة",
+   "en": "index finger",
+   "hi": "तर्जनी उंगली"
+  },
+  "life.body_health.el_6119_a2": {
+   "ar": "أسفل الظهر",
+   "en": "lower back"
+  },
+  "life.body_health.el_6120_a2": {
+   "ar": "جهاز هضمي سليم",
+   "en": "healthy digestive system",
+   "hi": "स्वस्थ पाचन तंत्र"
+  },
+  "life.body_health.el_6121_a2": {
+   "ar": "حبة دواء",
+   "en": "medicine pill",
+   "hi": "दवा की गोली"
+  },
+  "life.body_health.el_6122_a2": {
+   "ar": "طبيب عام خبير",
+   "en": "experienced general doctor",
+   "hi": "अनुभवी सामान्य डॉक्टर"
+  },
+  "life.body_health.el_6124_a2": {
+   "ar": "صحة بدنية جيدة",
+   "en": "good physical health",
+   "hi": "अच्छा शारीरिक स्वास्थ्य"
+  },
+  "life.body_health.el_6986_a2": {
+   "ar": "قرص دواء",
+   "en": "medicine tablet",
+   "hi": "दवा की गोली"
+  },
+  "life.clothing.el_0226": {
+   "ar": "ملابس",
+   "en": "clothes",
+   "hi": "कपड़े"
+  },
+  "life.clothing.el_0281": {
+   "ar": "قفاز",
+   "en": "glove",
+   "hi": "दस्ताना"
+  },
+  "life.clothing.el_0284": {
+   "ar": "نظارة",
+   "en": "glasses",
+   "hi": "चश्मा"
+  },
+  "life.clothing.el_0336": {
+   "ar": "معطف مطر",
+   "en": "raincoat",
+   "hi": "बरसाती कोट"
+  },
+  "life.clothing.el_0337": {
+   "ar": "بدلة رياضية",
+   "en": "tracksuit",
+   "hi": "ट्रैकसूट"
+  },
+  "life.clothing.el_0338": {
+   "ar": "زر",
+   "en": "button",
+   "hi": "बटन"
+  },
+  "life.clothing.el_0339": {
+   "ar": "سحاب",
+   "en": "zipper",
+   "hi": "जिपर"
+  },
+  "life.clothing.el_0343": {
+   "ar": "مقاس الملابس",
+   "en": "clothing size",
+   "hi": "कपड़ों का नाप"
+  },
+  "life.clothing.el_0344": {
+   "ar": "يرتدي ملابسه",
+   "en": "get dressed",
+   "hi": "कपड़े पहनना"
+  },
+  "life.clothing.el_0938_a1": {
+   "ar": "قميص رسمي",
+   "en": "formal shirt",
+   "hi": "औपचारिक कमीज"
+  },
+  "life.clothing.el_0939_a1": {
+   "ar": "بنطال طويل",
+   "en": "long trousers",
+   "hi": "लंबी पैंट"
+  },
+  "life.clothing.el_0940_a1": {
+   "ar": "حذاء جلدي",
+   "en": "leather shoe",
+   "hi": "चमड़े का जूता"
+  },
+  "life.clothing.el_0941_a1": {
+   "ar": "جورب قطني",
+   "en": "cotton sock",
+   "hi": "सूती मोजा"
+  },
+  "life.clothing.el_0942_a1": {
+   "ar": "معطف شتوي",
+   "en": "winter coat",
+   "hi": "सर्दियों का कोट"
+  },
+  "life.clothing.el_0943_a1": {
+   "ar": "سترة خفيفة",
+   "en": "light jacket",
+   "hi": "हल्की जैकेट"
+  },
+  "life.clothing.el_0944_a1": {
+   "ar": "قبعة دافئة",
+   "en": "warm beanie",
+   "hi": "गर्म टोपी"
+  },
+  "life.clothing.el_0945_a1": {
+   "ar": "فستان صيفي",
+   "en": "summer dress",
+   "hi": "गर्मी की पोशाक"
+  },
+  "life.clothing.el_0946_a1": {
+   "ar": "تنورة قصيرة",
+   "en": "short skirt",
+   "hi": "छोटी स्कर्ट"
+  },
+  "life.clothing.el_1001_a2": {
+   "ar": "سترة دافئة",
+   "en": "warm sweater",
+   "hi": "गर्म स्वेटर"
+  },
+  "life.clothing.el_1002_a2": {
+   "ar": "وشاح صوفي",
+   "en": "wool scarf",
+   "hi": "ऊनी मफलर"
+  },
+  "life.clothing.el_1003_a2": {
+   "ar": "قفاز شتوي",
+   "en": "winter glove",
+   "hi": "सर्दियों का दस्ताना"
+  },
+  "life.clothing.el_1004_a2": {
+   "ar": "حزام جلدي",
+   "en": "leather belt",
+   "hi": "चमड़े की बेल्ट"
+  },
+  "life.clothing.el_1005_a2": {
+   "ar": "حقيبة كتف",
+   "en": "shoulder bag",
+   "hi": "कंधे का बैग"
+  },
+  "life.clothing.el_1006_a2": {
+   "ar": "نظارات شمسية",
+   "en": "sunglasses",
+   "hi": "धूप का चश्मा"
+  },
+  "life.clothing.el_1007_a2": {
+   "ar": "شبشب قطني",
+   "en": "cotton slipper",
+   "hi": "सूती चप्पल"
+  },
+  "life.clothing.el_1009_a2": {
+   "ar": "بيجاما مريحة",
+   "en": "comfortable pajamas",
+   "hi": "आरामदायक पाजामा"
+  },
+  "life.clothing.el_1010_a2": {
+   "ar": "ربطة عنق حريرية",
+   "en": "silk tie",
+   "hi": "रेशमी टाई"
+  },
+  "life.clothing.el_2577_a1": {
+   "ar": "سترة دافئة ناعمة",
+   "en": "warm soft sweater",
+   "hi": "गर्म मुलायम स्वेटर"
+  },
+  "life.clothing.el_2578_a1": {
+   "ar": "قميص خفيف بارد",
+   "en": "light cool shirt",
+   "hi": "हल्की ठंडी कमीज़"
+  },
+  "life.clothing.el_2651_a2": {
+   "ar": "أحذية جري خفيفة",
+   "en": "light running shoes"
+  },
+  "life.clothing.el_6026_a1": {
+   "ar": "قميص أبيض رسمي",
+   "en": "formal white shirt",
+   "hi": "औपचारिक सफेद कमीज़"
+  },
+  "life.clothing.el_6027_a1": {
+   "ar": "بنطلون طويل مريح",
+   "en": "long comfortable pants",
+   "hi": "लंबी आरामदायक पैंट"
+  },
+  "life.clothing.el_6029_a1": {
+   "ar": "جورب قطني ناعم",
+   "en": "soft cotton sock",
+   "hi": "मुलायम सूती मोज़ा"
+  },
+  "life.clothing.el_6030_a1": {
+   "ar": "معطف شتوي دافئ",
+   "en": "warm winter coat"
+  },
+  "life.clothing.el_6031_a1": {
+   "ar": "سترة خفيفة",
+   "en": "light transitional jacket",
+   "hi": "हल्की जैकेट"
+  },
+  "life.clothing.el_6032_a1": {
+   "ar": "قبعة صوفية دافئة",
+   "en": "warm knitted beanie",
+   "hi": "गर्म बुनी टोपी"
+  },
+  "life.clothing.el_6033_a1": {
+   "ar": "فستان صيفي خفيف",
+   "en": "light summer dress"
+  },
+  "life.clothing.el_6037_a1": {
+   "ar": "سترة دافئة ناعمة",
+   "en": "warm soft sweater",
+   "hi": "गर्म मुलायम स्वेटर"
+  },
+  "life.clothing.el_6038_a1": {
+   "ar": "قميص خفيف فضفاض",
+   "en": "light loose shirt",
+   "hi": "हल्की ढीली कमीज़"
+  },
+  "life.clothing.el_6101_a2": {
+   "ar": "سترة صوفية سميكة",
+   "en": "thick wool sweater",
+   "hi": "मोटा ऊनी स्वेटर"
+  },
+  "life.clothing.el_6102_a2": {
+   "ar": "وشاح صوفي ناعم",
+   "en": "soft wool scarf",
+   "hi": "मुलायम ऊनी मफलर"
+  },
+  "life.clothing.el_6103_a2": {
+   "ar": "قفازات شتوية دافئة",
+   "en": "warm winter gloves"
+  },
+  "life.clothing.el_6104_a2": {
+   "ar": "حزام خصر جلدي",
+   "en": "leather waist belt"
+  },
+  "life.clothing.el_6105_a2": {
+   "ar": "حقيبة كتف عملية",
+   "en": "practical shoulder bag"
+  },
+  "life.clothing.el_6106_a2": {
+   "ar": "نظارات شمسية داكنة",
+   "en": "dark sunglasses"
+  },
+  "life.clothing.el_6107_a2": {
+   "ar": "شبشب منزلي قطني",
+   "en": "cotton house slippers"
+  },
+  "life.clothing.el_6109_a2": {
+   "ar": "بيجاما منزلية فضفاضة",
+   "en": "loose house pajamas"
+  },
+  "life.clothing.el_6110_a2": {
+   "ar": "ربطة عنق حريرية",
+   "en": "formal silk tie",
+   "hi": "औपचारिक रेशमी टाई"
+  },
+  "life.clothing.el_6112_a2": {
+   "ar": "سترة جلدية كلاسيكية",
+   "en": "classic leather jacket"
+  },
+  "life.clothing.el_6892_a1": {
+   "ar": "بنطلون طويل مريح",
+   "en": "long comfortable pants",
+   "hi": "लंबी आरामदायक पैंट"
+  },
+  "life.clothing.el_6897_a1": {
+   "ar": "قبعة صوفية دافئة",
+   "en": "warm knitted beanie",
+   "hi": "गर्म बुनी टोपी"
+  },
+  "life.clothing.el_6903_a1": {
+   "ar": "قميص خفيف مريح",
+   "en": "light comfortable shirt",
+   "hi": "हल्की आरामदायक कमीज़"
+  },
+  "life.clothing.el_6970_a2": {
+   "ar": "حقيبة كتف عملية",
+   "en": "practical shoulder bag"
+  },
+  "life.clothing.el_6972_a2": {
+   "ar": "شبشب منزلي قطني",
+   "en": "cotton house slippers"
+  },
+  "life.clothing.el_6974_a2": {
+   "ar": "بيجاما منزلية مريحة",
+   "en": "comfortable house pajamas"
+  },
+  "life.clothing.el_6975_a2": {
+   "ar": "ربطة عنق حريرية",
+   "en": "formal silk tie",
+   "hi": "औपचारिक रेशमी टाई"
+  },
+  "life.family_traits.el_0306": {
+   "ar": "مجتهد",
+   "en": "hardworking",
+   "hi": "मेहनती"
+  },
+  "life.family_traits.el_0307": {
+   "ar": "الحفيد",
+   "en": "grandson",
+   "hi": "पोता"
+  },
+  "life.family_traits.el_0308": {
+   "ar": "طيب القلب",
+   "en": "kindhearted",
+   "hi": "दयालु"
+  },
+  "life.family_traits.el_0360": {
+   "ar": "ودود",
+   "en": "friendly",
+   "hi": "मित्रवत"
+  },
+  "life.family_traits.el_0960_a1": {
+   "ar": "عائلة صغيرة",
+   "en": "small family",
+   "hi": "छोटा परिवार"
+  },
+  "life.family_traits.el_0961_a1": {
+   "ar": "أم محبة",
+   "en": "loving mother",
+   "hi": "प्यारी माँ"
+  },
+  "life.family_traits.el_0962_a1": {
+   "ar": "أب كريم",
+   "en": "generous father",
+   "hi": "उदार पिता"
+  },
+  "life.family_traits.el_0963_a1": {
+   "ar": "أخ أكبر",
+   "en": "older brother",
+   "hi": "बड़ा भाई"
+  },
+  "life.family_traits.el_0964_a1": {
+   "ar": "أخت صغرى",
+   "en": "younger sister",
+   "hi": "छोटी बहन"
+  },
+  "life.family_traits.el_0965_a1": {
+   "ar": "ابن وحيد",
+   "en": "only son",
+   "hi": "इकलौता बेटा"
+  },
+  "life.family_traits.el_0966_a1": {
+   "ar": "ابنة صغيرة",
+   "en": "little daughter",
+   "hi": "छोटी बेटी"
+  },
+  "life.family_traits.el_0967_a1": {
+   "ar": "جد طيب",
+   "en": "good grandfather",
+   "hi": "अच्छे दादाजी"
+  },
+  "life.family_traits.el_0968_a1": {
+   "ar": "جدة لطيفة",
+   "en": "sweet grandmother",
+   "hi": "प्यारी दादीजी"
+  },
+  "life.family_traits.el_0969_a1": {
+   "ar": "طفل صغير",
+   "en": "small child",
+   "hi": "छोटा बच्चा"
+  },
+  "life.family_traits.el_0970_a1": {
+   "ar": "صديق مقرب",
+   "en": "close friend",
+   "hi": "करीबी दोस्त"
+  },
+  "life.family_traits.el_1024_a2": {
+   "ar": "جار قريب",
+   "en": "close neighbor",
+   "hi": "करीबी पड़ोसी"
+  },
+  "life.family_traits.el_1025_a2": {
+   "ar": "سعيد جدا",
+   "en": "very happy",
+   "hi": "बहुत खुश"
+  },
+  "life.family_traits.el_1027_a2": {
+   "ar": "ذكي جدا",
+   "en": "very smart",
+   "hi": "बहुत होशियार"
+  },
+  "life.family_traits.el_1028_a2": {
+   "ar": "مجتهد جدا",
+   "en": "very hardworking",
+   "hi": "बहुत मेहनती"
+  },
+  "life.family_traits.el_1029_a2": {
+   "ar": "حفيد صغير",
+   "en": "little grandson",
+   "hi": "छोटा पोता"
+  },
+  "life.family_traits.el_1030_a2": {
+   "ar": "طيب",
+   "en": "kind",
+   "hi": "दयालु"
+  },
+  "life.family_traits.el_2603_a1": {
+   "ar": "عائلة كبيرة سعيدة",
+   "en": "big happy family",
+   "hi": "बड़ा खुशहाल परिवार"
+  },
+  "life.family_traits.el_6052_a1": {
+   "ar": "عائلة صغيرة متماسكة",
+   "en": "close small family",
+   "hi": "करीबी छोटा परिवार"
+  },
+  "life.family_traits.el_6053_a1": {
+   "ar": "أم طيبة محبة",
+   "en": "good loving mother",
+   "hi": "अच्छी प्यारी माँ"
+  },
+  "life.family_traits.el_6054_a1": {
+   "ar": "أب كريم حكيم",
+   "en": "generous wise father",
+   "hi": "उदार बुद्धिमान पिता"
+  },
+  "life.family_traits.el_6055_a1": {
+   "ar": "أخ أكبر محبوب",
+   "en": "beloved older brother",
+   "hi": "प्यारा बड़ा भाई"
+  },
+  "life.family_traits.el_6056_a1": {
+   "ar": "أخت صغرى محبوبة",
+   "en": "beloved younger sister",
+   "hi": "प्यारी छोटी बहन"
+  },
+  "life.family_traits.el_6057_a1": {
+   "ar": "ابن وحيد محبوب",
+   "en": "beloved only son",
+   "hi": "प्यारा इकलौता बेटा"
+  },
+  "life.family_traits.el_6058_a1": {
+   "ar": "ابنة صغيرة محبوبة",
+   "en": "beloved little daughter",
+   "hi": "प्यारी छोटी बेटी"
+  },
+  "life.family_traits.el_6059_a1": {
+   "ar": "جد طيب لطيف",
+   "en": "good gentle grandfather",
+   "hi": "अच्छे विनम्र दादाजी"
+  },
+  "life.family_traits.el_6060_a1": {
+   "ar": "جدة حنونة محبوبة",
+   "en": "tender beloved grandmother",
+   "hi": "प्यारी स्नेही दादीजी"
+  },
+  "life.family_traits.el_6061_a1": {
+   "ar": "طفل صغير سعيد",
+   "en": "happy little child",
+   "hi": "खुश छोटा बच्चा"
+  },
+  "life.family_traits.el_6062_a1": {
+   "ar": "صديق مقرب مخلص",
+   "en": "loyal close friend",
+   "hi": "वफादार करीबी दोस्त"
+  },
+  "life.family_traits.el_6063_a1": {
+   "ar": "عائلة كبيرة سعيدة",
+   "en": "big happy family",
+   "hi": "बड़ा खुशहाल परिवार"
+  },
+  "life.family_traits.el_6064_a1": {
+   "ar": "صديقة مخلصة طيبة",
+   "en": "good loyal friend",
+   "hi": "अच्छी वफादार दोस्त"
+  },
+  "life.family_traits.el_6128_a2": {
+   "ar": "جار قريب طيب",
+   "en": "good close neighbor",
+   "hi": "अच्छा करीबी पड़ोसी"
+  },
+  "life.family_traits.el_6133_a2": {
+   "ar": "حفيد صغير محبوب",
+   "en": "beloved little grandson",
+   "hi": "प्यारा छोटा पोता"
+  },
+  "life.family_traits.el_6135_a2": {
+   "ar": "حفيدة صغيرة محبوبة",
+   "en": "beloved little granddaughter",
+   "hi": "प्यारी छोटी पोती"
+  },
+  "life.family_traits.el_6136_a2": {
+   "ar": "جارة طيبة لطيفة",
+   "en": "good kind neighbor",
+   "hi": "अच्छी दयालु पड़ोसन"
+  },
+  "life.food_drink.el_0198": {
+   "ar": "البيضة",
+   "en": "egg",
+   "hi": "अंडा"
+  },
+  "life.food_drink.el_0201": {
+   "ar": "اللحم",
+   "en": "meat",
+   "hi": "मांस"
+  },
+  "life.food_drink.el_0260": {
+   "ar": "الزبادي",
+   "en": "yogurt",
+   "hi": "दही"
+  },
+  "life.food_drink.el_0263": {
+   "ar": "الزيتونة",
+   "en": "olive",
+   "hi": "जैतून"
+  },
+  "life.food_drink.el_0266": {
+   "ar": "عصير الفاكهة",
+   "en": "fruit juice",
+   "hi": "फलों का रस"
+  },
+  "life.food_drink.el_0324": {
+   "ar": "الشوكولاتة",
+   "en": "chocolate",
+   "hi": "चॉकलेट"
+  },
+  "life.food_drink.el_0325": {
+   "ar": "زيت الزيتون",
+   "en": "olive oil",
+   "hi": "जैतून का तेल"
+  },
+  "life.food_drink.el_0326": {
+   "ar": "لذيذ",
+   "en": "delicious",
+   "hi": "स्वादिष्ट"
+  },
+  "life.food_drink.el_0916_a1": {
+   "ar": "مياه معدنية",
+   "en": "mineral water",
+   "hi": "मिनरल वाटर"
+  },
+  "life.food_drink.el_0917_a1": {
+   "ar": "خبز طازج",
+   "en": "fresh bread",
+   "hi": "ताज़ा ब्रेड"
+  },
+  "life.food_drink.el_0918_a1": {
+   "ar": "حليب كامل الدسم",
+   "en": "whole milk",
+   "hi": "फुल क्रीम दूध"
+  },
+  "life.food_drink.el_0919_a1": {
+   "ar": "جبن طري",
+   "en": "soft cheese",
+   "hi": "नरम पनीर"
+  },
+  "life.food_drink.el_0920_a1": {
+   "ar": "بيضة مسلوقة",
+   "en": "boiled egg",
+   "hi": "उबला अंडा"
+  },
+  "life.food_drink.el_0921_a1": {
+   "ar": "شاي ساخن",
+   "en": "hot tea",
+   "hi": "गर्म चाय"
+  },
+  "life.food_drink.el_0922_a1": {
+   "ar": "قهوة سوداء",
+   "en": "black coffee",
+   "hi": "काली कॉफी"
+  },
+  "life.food_drink.el_0923_a1": {
+   "ar": "لحم مشوي",
+   "en": "roasted meat",
+   "hi": "भुना हुआ मांस"
   }
  },
  "items": {
