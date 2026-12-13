@@ -260,3 +260,12 @@ The 59 changes distinguish open-ended timers from opening an item, clarify
 circular task dependencies and restore guidance for one overdue task in
 Filipino and Traditional Chinese. Checked all 71 locales and verified that
 only intended string values changed. ARB meaning review is at 93 of 888.
+
+## Batch 29 · concentration and focus time
+
+Reviewed chunk 1 for af, da, fi, is, nb and sv. Corrected Finnish terms for
+concentration across the timer, reports, notification settings and help.
+Other fixes include unsaved changes in Afrikaans and the singular overdue
+prompt in Icelandic. Verified 83 changed values and all 71 locales.
+Additional Finnish keys outside chunk 1 do not confer full chunk approval.
+ARB meaning review is at 99 of 888.
