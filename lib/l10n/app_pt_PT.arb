@@ -18,7 +18,7 @@
   "dashCustomizeTitle": "Secções do ecrã inicial",
   "dashCustomizeHint": "Escolha o que aparece no seu ecrã principal.",
   "insightOverdue": "{count, plural, one{Tem {count} tarefa em atraso. Comece por reagendá-la ou concluí-la.} other{Tem {count} tarefas em atraso. Comece pela mais importante.}}",
-  "insightFocusGap": "Faltam {minutes} minutos para a sua meta diária de foco.",
+  "insightFocusGap": "Tempo que falta para atingir a sua meta diária de foco: {minutes} min.",
   "insightCardsDue": "Reveja agora os cartões pendentes, enquanto ainda se lembra deles.",
   "insightAllClear": "Está tudo em dia. Planeie o dia de amanhã ou aproveite para fazer uma pausa.",
   "insightHabitStreak": "Mantenha a sua sequência. Ainda falta cumprir o hábito «{habit}» hoje.",

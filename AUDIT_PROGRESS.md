@@ -243,3 +243,12 @@ generator round trips and the CSV layout. The 47 corrections across 19 files
 include 18 in file 33, Macedonian script repairs and a seat-belt expression.
 Only file 33 gains meaning review, bringing the total to 244 chunks.
 No native speaker has reviewed these changes.
+
+## Batch 27 · navigation, actions, dashboard and focus
+
+Compared English chunks 1–2 and chunk 1 of ca, de, es, fr, gl, it, nl, pt
+and ro against the UI descriptions, including the plural and duration fields.
+The 56 edits clarify unpinning, flashcard review, habit streaks and the next
+session. Duration labels avoid singular counts paired with plural units.
+Rechecked the affected Portuguese overrides and verified the ARB structure and all 71 effective locales.
+Meaning review covers 83 of 888 ARB chunks. Machine checks remain separate.

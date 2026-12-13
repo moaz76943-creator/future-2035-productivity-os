@@ -430,7 +430,7 @@
       }
     }
   },
-  "insightFocusGap": "You are {minutes} minutes away from your daily focus target.",
+  "insightFocusGap": "Time left to reach your daily focus goal: {minutes} min.",
   "@insightFocusGap": {
     "description": "Rule-based suggestion",
     "placeholders": {
@@ -439,7 +439,7 @@
       }
     }
   },
-  "insightCardsDue": "Review your due flashcards now while they are fresh.",
+  "insightCardsDue": "Review your due flashcards while the material is still fresh in your mind.",
   "@insightCardsDue": {
     "description": "Rule-based suggestion"
   },
@@ -447,7 +447,7 @@
   "@insightAllClear": {
     "description": "Rule-based suggestion"
   },
-  "insightHabitStreak": "Keep your streak: {habit} is still open today.",
+  "insightHabitStreak": "Keep your streak going. You still have time for {habit} today.",
   "@insightHabitStreak": {
     "description": "Rule-based suggestion",
     "placeholders": {
