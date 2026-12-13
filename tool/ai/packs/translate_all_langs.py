@@ -73,10 +73,11 @@ def pack_code(tag: str) -> str:
     return n.split("-")[0]
 
 
-def http_json(url: str, payload=None, timeout=150):
+def http_json(url: str, payload=None, timeout=150, *, api_key):
     data = json.dumps(payload).encode("utf-8") if payload is not None else None
     headers = {"Content-Type": "application/json"} if data is not None else {}
     req = urllib.request.Request(url, data=data, headers=headers)
+    req.add_unredirected_header("x-goog-api-key", api_key)
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
@@ -84,9 +85,9 @@ def http_json(url: str, payload=None, timeout=150):
 def discover_models(ring: KeyRing):
     last_err = None
     for _ in range(len(ring.keys)):
-        url = f"https://generativelanguage.googleapis.com/v1beta/models?key={ring.current()}&pageSize=200"
+        url = "https://generativelanguage.googleapis.com/v1beta/models?pageSize=200"
         try:
-            res = http_json(url, timeout=30)
+            res = http_json(url, timeout=30, api_key=ring.current())
             candidates = []
             for m in res.get("models", []):
                 short = m.get("name", "").replace("models/", "")
@@ -237,33 +238,33 @@ def call_gemini(ring: KeyRing, model: str, prompt: str):
     max_attempts = max(8, len(ring.keys) * 2)
 
     for attempt in range(max_attempts):
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={ring.current()}"
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         try:
-            res = http_json(url, payload=payload, timeout=150)
+            res = http_json(url, payload=payload, timeout=150, api_key=ring.current())
             cands = res.get("candidates") or []
             if not cands:
-                raise RuntimeError(f"No candidates: {str(res)[:200]}")
+                raise RuntimeError("No candidates")
             parts = cands[0].get("content", {}).get("parts", [])
             texts = [p.get("text", "") for p in parts if isinstance(p, dict) and not p.get("thought") and p.get("text")]
             raw = "\n".join(texts).strip()
             raw = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw, flags=re.I | re.S).strip()
             m = re.search(r"(\[.*\])", raw, flags=re.S)
             if not m:
-                raise ValueError(f"No JSON array: {raw[:200]}")
+                raise ValueError("No JSON array")
             return json.loads(m.group(1))
         except urllib.error.HTTPError as e:
-            body = e.read().decode("utf-8", errors="replace")[:200]
+            e.close()
             if e.code in (429, 403):
                 if rotated_count < len(ring.keys) - 1 and ring.rotate():
                     rotated_count += 1
                     time.sleep(0.3)
                     continue
-                raise RuntimeError(f"HTTP {e.code} on {model} (all keys): {body}")
+                raise RuntimeError(f"HTTP {e.code} on {model} (all keys)")
             if e.code in (500, 502, 503, 504) and attempt < 3:
                 time.sleep(min(backoff, 10))
                 backoff = min(backoff * 2, 10)
                 continue
-            raise RuntimeError(f"HTTP {e.code} on {model}: {body}")
+            raise RuntimeError(f"HTTP {e.code} on {model}")
         except Exception:
             if attempt < 2:
                 time.sleep(3)

@@ -17,7 +17,8 @@ class FreqBuildTest(unittest.TestCase):
 
     def test_build_skips_dupes_and_never_fills_other_language(self):
         p = tempfile.mkdtemp() + '/r.tsv'
-        open(p, 'w', encoding='utf-8').write('quuxriver\tنهر\trío\trivière\nquuxriver\tنهر\trío\trivière\nquuxcloud\tسحابة\tnube\tcloud-x1\nquuxlamp\tمصباح\t\tlampe\n')
+        with open(p, 'w', encoding='utf-8') as stream:
+            stream.write('quuxriver\tنهر\trío\trivière\nquuxriver\tنهر\trío\trivière\nquuxcloud\tسحابة\tnube\tcloud-x1\nquuxlamp\tمصباح\t\tlampe\n')
         rows, added, rej = fb.build([p], ['es', 'fr'], 'world.common_01')
         self.assertEqual([r['en'] for r in rows], ['quuxriver', 'quuxcloud', 'quuxlamp'])
         self.assertEqual(rows[1]['fr'], '')

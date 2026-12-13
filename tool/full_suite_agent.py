@@ -48,9 +48,10 @@ def get_supported_languages() -> list:
 
 def detect_model(api_key: str) -> str:
     try:
-        raw = urllib.request.urlopen(
-            f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}", timeout=25
-        ).read().decode("utf-8")
+        req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models")
+        req.add_unredirected_header("x-goog-api-key", api_key)
+        with urllib.request.urlopen(req, timeout=25) as response:
+            raw = response.read().decode("utf-8")
         data = json.loads(raw)
         cands = [
             m["name"].replace("models/", "")
@@ -63,10 +64,11 @@ def detect_model(api_key: str) -> str:
         payload = json.dumps({"contents": [{"parts": [{"text": "Reply OK"}]}]}).encode("utf-8")
         for m in cands[:10]:
             req = urllib.request.Request(
-                f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent?key={api_key}",
+                f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
                 data=payload,
                 headers={"Content-Type": "application/json"},
             )
+            req.add_unredirected_header("x-goog-api-key", api_key)
             try:
                 with urllib.request.urlopen(req, timeout=20) as r:
                     if r.status == 200:
@@ -80,13 +82,14 @@ def detect_model(api_key: str) -> str:
 import urllib.error as _ue
 
 def call_gemini(api_key: str, model: str, prompt: str) -> str:
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     payload = json.dumps({
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": 0.45, "maxOutputTokens": 8192},
     }).encode("utf-8")
     for attempt in range(5):
         req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"})
+        req.add_unredirected_header("x-goog-api-key", api_key)
         try:
             with urllib.request.urlopen(req, timeout=90) as resp:
                 body = json.loads(resp.read().decode("utf-8"))

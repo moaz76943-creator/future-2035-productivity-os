@@ -32,7 +32,8 @@ NOISY = {'ko', 'ne', 'ta', 'hi', 'fil', 'ur'}
 def _owner_unchecked():
     try:
         import json
-        rules = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', 'packs', 'language_rules.json'), encoding='utf-8'))
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', 'packs', 'language_rules.json'), encoding='utf-8') as stream:
+            rules = json.load(stream)
         return set(rules.get('policy', {}).get('owner_accepts_unchecked', []))
     except (OSError, ValueError):
         return set()

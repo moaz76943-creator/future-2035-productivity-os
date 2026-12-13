@@ -11,7 +11,8 @@ class FreqCandidatesTest(unittest.TestCase):
     def test_skips_known_function_and_bad_words(self):
         src = tempfile.mkdtemp()
         os.makedirs(src + '/packs/hand')
-        open(src + '/packs/hand/a.csv', 'w', encoding='utf-8').write('branch,en,ar\nhome.x,table,طاولة\n')
+        with open(src + '/packs/hand/a.csv', 'w', encoding='utf-8') as stream:
+            stream.write('branch,en,ar\nhome.x,table,طاولة\n')
         ranked = ['the', 'table', 'chair', 'x1', 'Chair', 'window', 'chair']
         words, rej = fc.pick(src, 5, ranked=ranked)
         self.assertEqual(words, ['chair', 'window'])

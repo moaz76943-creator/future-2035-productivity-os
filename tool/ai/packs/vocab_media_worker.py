@@ -140,14 +140,16 @@ def generate_raw_image(concept, keys):
     prompt = tpl.replace("{concept}", concept)
     def _call(m, k):
         if "imagen" in m:
-            url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:predict?key={k}"
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:predict"
             body = json.dumps({"instances": [{"prompt": prompt}], "parameters": {"sampleCount": 1, "aspectRatio": "1:1"}}).encode()
             req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"}, method="POST")
+            req.add_unredirected_header("x-goog-api-key", k)
             with urllib.request.urlopen(req, timeout=60) as r:
                 return base64.b64decode(json.loads(r.read())["predictions"][0]["bytesBase64Encoded"])
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent?key={k}"
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
         body = json.dumps({"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseModalities": ["IMAGE"]}}).encode()
         req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"}, method="POST")
+        req.add_unredirected_header("x-goog-api-key", k)
         with urllib.request.urlopen(req, timeout=60) as r:
             for part in json.loads(r.read())["candidates"][0]["content"]["parts"]:
                 if "inlineData" in part and "data" in part["inlineData"]:
@@ -162,9 +164,10 @@ def vision_sharia_audit(webp_bytes, concept, keys):
         "FAIL immediately if you see ANY human, face, body part, animal, bird, fish, insect, living creature, statue, religious symbol, dark black background, or embedded text."
     )
     def _audit(m, k):
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent?key={k}"
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
         body = json.dumps({"contents": [{"parts": [{"text": q}, {"inlineData": {"mimeType": "image/webp", "data": b64}}]}]}).encode()
         req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"}, method="POST")
+        req.add_unredirected_header("x-goog-api-key", k)
         with urllib.request.urlopen(req, timeout=35) as r:
             return json.loads(r.read())["candidates"][0]["content"]["parts"][0]["text"].strip()
     verdict, _, _ = rotate_models_then_keys(VISION_TIER, keys, _audit)

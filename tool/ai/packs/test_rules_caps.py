@@ -22,7 +22,8 @@ class CapsTest(unittest.TestCase):
 
     def test_one_rules_file_has_every_app_language_with_specifics(self):
         import json
-        codes = {l['code'] for l in json.load(open(os.path.join(levels.HERE, '..', '..', '..', 'lib', 'l10n', 'languages.json'), encoding='utf-8'))}
+        with open(os.path.join(levels.HERE, '..', '..', '..', 'lib', 'l10n', 'languages.json'), encoding='utf-8') as stream:
+            codes = {l['code'] for l in json.load(stream)}
         langs = levels.cfg()['languages']
         self.assertEqual(codes - set(langs), set())
         for code, e in langs.items():

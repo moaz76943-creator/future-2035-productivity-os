@@ -11,7 +11,8 @@ class PickTest(unittest.TestCase):
     def test_hand_keys_and_order(self):
         src = tempfile.mkdtemp()
         os.makedirs(src + '/packs/hand')
-        open(src + '/packs/hand/core_9.csv', 'w', encoding='utf-8').write('branch,en,pl\nhome.x,good morning,dzień dobry\nhome.x,hi,\n')
+        with open(src + '/packs/hand/core_9.csv', 'w', encoding='utf-8') as stream:
+            stream.write('branch,en,pl\nhome.x,good morning,dzień dobry\nhome.x,hi,\n')
         self.assertEqual(pick.hand_keys(src, 'pl'), {'home.x.good_morning'})
         self.assertEqual(pick.hand_keys(src, 'de'), set())
         concepts = {'home.x': {'good_morning': {'en': 'good morning'}, 'cup': {'en': 'cup'},

@@ -82,12 +82,13 @@ def call_gemini_rest(primary_model, text):
     last_err = None
     for m in candidates:
         for idx, k in enumerate(keys, 1):
-            url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent?key={k}"
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
             body = {"contents": [{"parts": [{"text": text}]}]}
             if system_prompt:
                 body["systemInstruction"] = {"parts": [{"text": system_prompt}]}
             payload = json.dumps(body).encode("utf-8")
             req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"}, method="POST")
+            req.add_unredirected_header("x-goog-api-key", k)
             try:
                 with urllib.request.urlopen(req, timeout=120) as resp:
                     data = json.loads(resp.read().decode("utf-8"))

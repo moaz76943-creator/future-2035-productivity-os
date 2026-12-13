@@ -32,3 +32,21 @@ class MasterCsvTest(unittest.TestCase):
         self.assertEqual(translator.validate_item("fr", "fleur", "legacy"), (True, ("fleur", "")))
         self.assertFalse(translator.validate_item("ja", "flower", "")[0])
         self.assertFalse(translator.validate_item("fr", "", "")[0])
+
+
+class RequestPrivacyTest(unittest.TestCase):
+    def test_key_stays_out_of_url_and_redirects(self):
+        from unittest.mock import patch
+        from urllib.request import HTTPRedirectHandler
+
+        for body in (None, {"text": "test"}):
+            with patch("urllib.request.urlopen") as send:
+                send.return_value.__enter__.return_value.read.return_value = b'{}'
+                translator.http_json("https://generativelanguage.googleapis.com/v1beta/models",
+                                     payload=body, api_key="sample")
+                request = send.call_args.args[0]
+                self.assertNotIn("sample", request.full_url)
+                self.assertEqual(request.get_header("X-goog-api-key"), "sample")
+                redirect = HTTPRedirectHandler().redirect_request(
+                    request, None, 302, "Found", {}, "https://example.org/")
+                self.assertFalse(redirect.has_header("X-goog-api-key"))
