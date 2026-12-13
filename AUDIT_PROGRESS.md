@@ -358,3 +358,10 @@ Reviewed chunk 2 for be, bg, mk, ru and uk. Clarified timer announcements,
 duration estimates, project totals and prerequisite actions. Updated Russian
 interval units and Macedonian checkbox descriptions. Verified all 71
 locales. ARB meaning review is at 175 of 888.
+
+## Batch 42 · custom repetition and accessible status
+
+Reviewed chunk 2 for bs, cs, hr, pl, sk, sl and sr. Checked the units
+beside the interval selector, task state announcements and project totals.
+Clarified completion actions and removed gender assumptions from duration
+summaries. Verified all 71 locales. ARB meaning review is at 182 of 888.
