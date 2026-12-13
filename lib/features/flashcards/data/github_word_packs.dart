@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
+import 'dart:typed_data';
 
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:http/http.dart' as http;
@@ -26,6 +27,7 @@ class GithubWordPacks implements WordPackSource {
       'https://raw.githubusercontent.com/moaz76943-creator/future-2035-productivity-os/content-packs/packs';
   final http.Client _client;
   final Future<Directory> Function() _storage;
+
   /// Loads the section tree; when set, every pack is regrouped into it.
   final Future<Taxonomy> Function()? taxonomy;
 
@@ -35,13 +37,45 @@ class GithubWordPacks implements WordPackSource {
   final _cache = <String, WordPack>{};
   final _pending = <String, Future<WordPack>>{};
 
+  static const _maxBytes = 16 * 1024 * 1024;
+  static const _timeout = Duration(seconds: 20);
+
+  void close() => _client.close();
+
+  static void _validate(String code) {
+    if (code.length > 40 || !RegExp(r'^[a-zA-Z]{2,8}(?:[-_][a-zA-Z0-9]{1,8})*$').hasMatch(code)) {
+      throw const FormatException('Invalid pack code');
+    }
+  }
+
+  Future<String?> _fetch(String code) async {
+    final request = http.Request('GET', Uri.parse('$_base/$code.json'))..followRedirects = false;
+    final response = await _client.send(request).timeout(_timeout);
+    final status = response.statusCode;
+    if (status != 200 || (response.contentLength ?? 0) > _maxBytes) {
+      await response.stream.listen(null).cancel();
+      if (status == 404) return null;
+      throw http.ClientException(status == 200 ? 'Pack too large' : 'HTTP $status');
+    }
+    final bytes = BytesBuilder(copy: false);
+    await for (final chunk in response.stream.timeout(_timeout)) {
+      if (bytes.length + chunk.length > _maxBytes) throw http.ClientException('Pack too large');
+      bytes.add(chunk);
+    }
+    return utf8.decode(bytes.takeBytes());
+  }
+
   @override
   Future<WordPack> load(String code) async {
+    _validate(code);
     if (_cache[code] case final p?) return p;
     final saved = await _readSaved(code);
     if (saved != null) {
       try {
-        final pack = _cache[code] = await _parse(saved, code);
+        final parsed = await _parse(saved, code);
+        if (parsed.items.isEmpty) throw const FormatException('Empty saved pack');
+        if (_cache[code] case final newer?) return newer;
+        final pack = _cache[code] = parsed;
         unawaited(refresh(code).then((_) {}, onError: (Object _) {}));
         return pack;
       } on Object {
@@ -60,13 +94,13 @@ class GithubWordPacks implements WordPackSource {
       });
 
   Future<WordPack> _download(String code) async {
-    final r = await _client
-        .get(Uri.parse('$_base/$code.json'))
-        .timeout(const Duration(seconds: 20));
-    if (r.statusCode == 404) return const WordPack(names: {}, items: {});
-    if (r.statusCode != 200) throw http.ClientException('HTTP ${r.statusCode}');
-    final body = utf8.decode(r.bodyBytes);
-    final pack = _cache[code] = await _parse(body, code);
+    _validate(code);
+    final body = await _fetch(code);
+    if (body == null) return const WordPack(names: {}, items: {});
+    final pack = await _parse(body, code);
+    // An empty or malformed refresh must never replace a usable offline copy.
+    if (pack.items.isEmpty) return _cache[code] ?? pack;
+    _cache[code] = pack;
     await _save(code, body);
     return pack;
   }
@@ -111,9 +145,9 @@ class GithubWordPacks implements WordPackSource {
   Future<Map<String, String>> loadLevels() async {
     if (_levels case final l?) return l;
     try {
-      final r = await _client.get(Uri.parse('$_base/levels.json')).timeout(const Duration(seconds: 20));
-      if (r.statusCode != 200) return const {};
-      final j = jsonDecode(utf8.decode(r.bodyBytes));
+      final body = await _fetch('levels');
+      if (body == null) return const {};
+      final j = jsonDecode(body);
       if (j is! Map || j['levels'] is! Map) return const {};
       Taxonomy? t;
       try {
@@ -156,7 +190,8 @@ class GithubWordPacks implements WordPackSource {
   Future<String?> _readSaved(String code) async {
     try {
       final f = await _file(code);
-      return await f.exists() ? await f.readAsString() : null;
+      if (!await f.exists() || await f.length() > _maxBytes) return null;
+      return await f.readAsString();
     } on Object {
       return null;
     }

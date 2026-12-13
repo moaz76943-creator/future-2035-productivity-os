@@ -15,6 +15,48 @@ void main() {
 
   GithubWordPacks packs(http.Client c) => GithubWordPacks(client: c, storage: () async => dir);
 
+  test('rejects paths before reading storage or sending a request', () async {
+    final source = GithubWordPacks(
+      client: MockClient((_) async => fail('unexpected request')),
+      storage: () async => fail('unexpected file access'),
+    );
+    addTearDown(source.close);
+    for (final code in ['../other', 'en/extra', 'en%2Fextra', 'en?x', 'en#x', '']) {
+      await expectLater(source.load(code), throwsFormatException);
+      await expectLater(source.refresh(code), throwsFormatException);
+    }
+  });
+
+  test('an empty refresh leaves the previous offline version intact', () async {
+    var body = _v1;
+    final source = packs(
+      MockClient((request) async {
+        expect(request.followRedirects, isFalse);
+        return http.Response(body, 200);
+      }),
+    );
+    addTearDown(source.close);
+    await source.load('zh_Hant');
+    body = '{}';
+    expect((await source.refresh('zh_Hant')).items['a.b.x'], 'one');
+    expect(File('${dir.path}/word_packs/zh_Hant.json').readAsStringSync(), _v1);
+  });
+
+  test('rejects oversized declared lengths before caching the response', () async {
+    final source = packs(
+      MockClient.streaming((request, _) async {
+        return http.StreamedResponse(
+          Stream.value(_v1.codeUnits),
+          200,
+          contentLength: 17 * 1024 * 1024,
+        );
+      }),
+    );
+    addTearDown(source.close);
+    await expectLater(source.load('es'), throwsA(isA<http.ClientException>()));
+    expect(File('${dir.path}/word_packs/es.json').existsSync(), isFalse);
+  });
+
   test('the first download is saved and opens later without internet', () async {
     final online = packs(MockClient((_) async => http.Response(_v1, 200)));
     expect((await online.load('de')).items['a.b.x'], 'one');

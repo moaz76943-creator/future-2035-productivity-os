@@ -25,9 +25,11 @@ import 'word_pack_topics.dart';
 part 'word_packs_sheet/packs_body.dart';
 part 'word_packs_sheet/packs_add.dart';
 
-final wordPackSourceProvider = Provider<WordPackSource>(
-  (_) => GithubWordPacks(taxonomy: Taxonomy.fromAssets, sectionNames: loadSectionNames),
-);
+final wordPackSourceProvider = Provider<WordPackSource>((ref) {
+  final source = GithubWordPacks(taxonomy: Taxonomy.fromAssets, sectionNames: loadSectionNames);
+  ref.onDispose(source.close);
+  return source;
+});
 
 /// Topic tree of downloadable words for one language to learn. Each branch becomes
 /// an ordinary deck (rename, reorder, edit or delete it like any other).
@@ -219,6 +221,7 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
         final shared = await source.loadLevels();
         data = (data.$1.withSharedLevels(shared), data.$2, data.$3);
       }
+      if (!mounted || id != _loadId) return;
       if (source is GithubWordPacks) {
         unawaited(source.prune({packCode(tag), mineCode, 'en'}));
       }
