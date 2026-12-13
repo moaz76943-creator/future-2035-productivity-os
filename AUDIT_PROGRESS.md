@@ -117,3 +117,13 @@ JSON files in a temporary directory. The filter excluded 725 suspect entries
 file intact. These hints remain visible in the raw-source audit. New imports
 check scripts before accepting rows. No downloaded packs or user data changed.
 No native speaker has reviewed these words.
+
+## Batch 9 · regional language overrides
+
+Reviewed all 398 regional messages in British English, Latin American Spanish,
+Canadian French and European Portuguese. Corrected 155 messages, including
+actual button labels, practice scheduling, the project goal prompt, backup
+instructions and regional terms. Verified exact bytes outside the revised
+string values. All 71 effective locales pass the 1,542-key check. These five
+chunks bring the total to 106. Inherited messages retain their base status.
+No native speaker has reviewed these words.
