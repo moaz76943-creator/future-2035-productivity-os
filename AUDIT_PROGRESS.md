@@ -497,3 +497,9 @@ Verified all 71 locales. ARB meaning review is at 292 of 888.
 Reviewed chunk 4 for et, fi, lt, lv. Corrected wording for estimated task time, provider permissions,
 quiet hours and app data replacement.
 Verified all 71 locales. ARB meaning review is at 296 of 888.
+
+## Batch 63 · Clarify note titles, summaries and estimated time in East Asian locales
+
+Reviewed chunk 4 for ja, ko, zh, zh_Hant. Included the note title in the sharing prompt, distinguished
+estimated duration from measured time and scoped deletion to the app.
+Verified all 71 locales. ARB meaning review is at 300 of 888.
