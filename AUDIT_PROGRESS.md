@@ -324,3 +324,10 @@ Verified 52 edits including two regional overlays. Weekday recurrence
 explicitly covers Monday to Friday. Timer accessibility labels avoid
 assuming the formatted duration is plural. All 71 locales passed the
 localization check. ARB meaning review is at 148 of 888.
+
+## Batch 37 · tracked time, due dates and project labels
+
+Reviewed chunk 2 for af, ca, da, gl, nb, ro and sv. Clarified which
+duration is recorded, what discarding a session does, and the recurrence
+and reminder controls. Verified the 71-locale check. ARB meaning review
+is at 155 of 888.
