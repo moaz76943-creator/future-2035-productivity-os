@@ -22,6 +22,8 @@ accessibility and the design language stay consistent.
 - New strings go into `tool/strings/<feature>.json`
   (`{"key": {"text": "...", "desc": "context for translators", "placeholders": {"count": "int"}}}`),
   then run `python3 tool/en_strings.py && flutter gen-l10n`.
+  The generator appends new English keys and preserves existing messages and metadata.
+  Use `tool/l10n_add_keys.py` for coordinated changes to existing translations.
   Prefix keys with the feature name. Use ICU plurals for counts.
 - Dates, times, durations, percentages and numbers only via `context.fmt`
   (`AppFormat`), which guarantees Western digits 0-9 in all locales.

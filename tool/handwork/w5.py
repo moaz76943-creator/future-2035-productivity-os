@@ -3,12 +3,14 @@ import hashlib
 import json
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
-_L = {'A1': 0, 'A2': 1, 'B1': 2, 'B2': 3}
-_d = json.loads((HERE / 'w5_seeds.json').read_text(encoding='utf-8'))
-ALL = sorted([(section, item.split('|', 1)[1], item.split('|', 1)[0])
-              for section, values in _d.items() for item in values],
-             key=lambda row: _L[row[2]])
+if __package__:
+    from .phrase_seed_io import ordered_seeds
+else:
+    from phrase_seed_io import ordered_seeds
+
+_d = json.loads(Path(__file__).with_name('w5_seeds.json').read_text(encoding='utf-8'))
+ALL = ordered_seeds('w5', _d)
+
 
 # Batches 42–97 used the 592 seeds that remained after excluding existing
 # vocabulary. Batches 131–138 used all 598. Never derive historical positions

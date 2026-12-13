@@ -3,7 +3,11 @@
 Same idea as the word sections: a few main groups, a few clear sections under each, no crowding.
 
 ## Done (PR 1, no UI)
-- `tool/taxonomy/phrase_spec.py`: source of truth, English only. 10 groups, 40 sections, each phrase has one section and one CEFR level (A1-C2).
+- `tool/taxonomy/phrase_spec.py` defines 10 groups and 40 sections. Its English rows live in
+  `tool/taxonomy/phrase_rows.json`. Each phrase has one section and one CEFR level (A1-C2).
+- Run `python3 -m unittest discover -s tool/handwork -p test_phrase_catalog.py` to compare the
+  source modules with the published CSVs, including their section, English keys and hint alignment.
+  Preserve published row order. The two historical wave 5 layouts have different starting points.
   Groups: greet, polite, shop, eat, travel, work, health, phone, feelings, daily.
 - `tool/taxonomy/phrase_build.py [PACKS_DIR]`: checks the rules (8-12 groups, 3-6 sections per group, one section per phrase, levels, owner screen
   `rules.screen`) and writes `tool/taxonomy/phrase_sections.json`. With a content-packs checkout it links the 180 existing phrase concepts

@@ -165,3 +165,17 @@ Run `python3 -m unittest discover -s tool/handwork -p test_phrase_catalog.py`
 after a phrase change. Keep its keyed source and CSV in sync. Generation
 checks verify alignment and formatting. Meaning review remains at 107 chunks.
 No native speaker has reviewed these words.
+
+## Batch 12 · template and seed integrity
+
+Replaced the obsolete 882-message rebuild with an additive English generator.
+Its previous output would have omitted 711 current messages and restored 51
+retired ones. Running it now preserves the current 1,542 messages byte for
+byte. Corrected stale feature metadata about the theme and backup name.
+
+Extracted 1,688 English seed rows into phrase_rows.json and split the wave 6
+source. Compared both source structures and the complete generated taxonomy
+with their pre-edit versions. Preserved all records and ordering. Added
+failure and retry tests for appending seeds, retaining existing metadata,
+and avoiding shifts when inserting beginner material. All 144 CSVs still
+match. No new meaning approvals were inferred from these generation tests.

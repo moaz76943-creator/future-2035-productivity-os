@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Turn w5_import_src.SRC into spec rows and append them to tool/taxonomy/phrase_spec.py (python3 w5_import.py [--write]).
+"""Append new wave 6 seeds to the phrase catalog with --write.
 Normalises like the existing seeds (expanded contractions, lower case except I, no end punctuation, no digits, <=48),
 drops fragments and anything on the owner's never list, removes duplicates of existing seeds (exact or >=0.9 similar).
 CEFR is a HEURISTIC from length (<=3 words A1, <=5 A2, <=7 B1, else B2): not validated against any corpus."""
@@ -8,6 +8,9 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
+
+from phrase_seed_io import append_rows
 
 from w6_src import ROWS
 
@@ -54,7 +57,7 @@ def level(t):
 
 
 def main(write):
-    tree = json.load(open(R + '/tool/taxonomy/phrase_sections.json', encoding='utf-8'))
+    tree = json.loads((Path(R) / 'tool/taxonomy/phrase_sections.json').read_text(encoding='utf-8'))
     have = [norm(p['en']) for g in tree['groups'] for s in g['sections'] for p in s['phrases']]
     seen, rows, drop = list(have), {}, {'never': 0, 'fragment/len/digit': 0, 'duplicate': 0}
     for sec, block in ROWS.items():
@@ -76,15 +79,7 @@ def main(write):
     total = sum(len(v) for v in rows.values())
     print('new seeds', total, 'dropped', drop, 'by level', {l: sum(1 for v in rows.values() for x in v if x.startswith(l)) for l in ('A1', 'A2', 'B1', 'B2')})
     if write:
-        f = R + '/tool/taxonomy/phrase_spec.py'
-        s = open(f, encoding='utf-8').read()
-        for sec, rs in rows.items():
-            m = re.search(r"\('%s',[^\n]*?\"\"\"(.*?)\"\"\"\)" % sec, s, re.S)
-            end = m.end(1)
-            body = m.group(1)
-            s = s[:end] + ('' if body.endswith('\n') else '\n') + '\n'.join(rs) + s[end:]
-        open(f, 'w', encoding='utf-8').write(s)
-        json.dump(rows, open(R + '/tool/handwork/w6_seeds.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+        append_rows(R, 'w6', rows)
 
 
 if __name__ == '__main__':
