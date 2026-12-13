@@ -214,3 +214,16 @@ and byte-for-byte regeneration.
 | 21 | hy, ka, fa, ur, sw | 256 | Good wishes, household words, prepositions and shopping |
 | 22 | id, ms, fil, hi, bn, ne | 314 | Word classes, food, clothing and restaurants |
 | 23 | gu, mr, pa, kn, ml, ta, te, si | 392 | Restaurant seating, greetings, time and grammatical terms |
+
+## Phrase CSV reviews
+
+Each number refers to a complete `packs/hand/phrases_NN.csv`. I compared the
+translations with the English prompts, including contextual Arabic hints. I
+kept existing empty fields and revised the corresponding generator sources.
+Each run checks the original headers, anchors, quoting and line endings, then
+reproduces all 144 files. The counts below refer to rows reviewed and cells
+changed. Native speakers have not reviewed these words.
+
+| Batch | Files | Rows | Edits | Examples |
+| --- | --- | ---: | ---: | --- |
+| 24 | 77, 78, 79, 80, 81, 82, 83, 136 | 640 | 642 | Hotels, travel, work experience and appointment requests |
