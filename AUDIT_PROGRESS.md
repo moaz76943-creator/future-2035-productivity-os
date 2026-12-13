@@ -331,3 +331,10 @@ Reviewed chunk 2 for af, ca, da, gl, nb, ro and sv. Clarified which
 duration is recorded, what discarding a session does, and the recurrence
 and reminder controls. Verified the 71-locale check. ARB meaning review
 is at 155 of 888.
+
+## Batch 38 · prerequisite tasks
+
+Reviewed chunk 2 for et, fi, is, lt and lv. Corrected labels that implied
+the current task blocks another task when it actually depends on it.
+Aligned concentration terms and scheduled reminder text. Verified all
+71 locales. ARB meaning review is at 160 of 888.
