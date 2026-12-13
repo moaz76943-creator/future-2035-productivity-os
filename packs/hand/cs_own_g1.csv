@@ -39,7 +39,7 @@ life.relationships,mother-in-law,حماة,tchyně
 life.relationships,sister-in-law,أخت الزوج,švagrová
 life.restaurant,chutney sauce,صلصة,čatní
 life.restaurant,side dish,طبق جانبي,příloha
-life.restaurant,succulent,طري,sukulent
+life.restaurant,succulent,طري,šťavnatý
 life.senses,whisper sound,همس,šepot
 life.shopping,new arrival,وصل حديثا,novinka
 life.shopping,overpriced,باهظ الثمن,předražený
@@ -60,8 +60,8 @@ study.verbs_daily,take a nap,يقيل,zdřímnout
 world.farm,cut crops,يحصد المحصول,žnout
 world.farm,farmhouse,بيت مزرعة,statek
 world.farm,poultry farm,مزرعة دواجن,drůbežárna
-world.farm_pets,cat meow,مواء,mňoukat
-world.farm_pets,dog bark,نباح,štěkat
+world.farm_pets,cat meow,مواء,mňoukání
+world.farm_pets,dog bark,نباح,štěkot
 world.farm_pets,milk the cow,يحلب البقرة,dojit
 world.farm_pets,pet shop,محل حيوانات أليفة,zverimex
 world.geography,river bank,ضفة النهر,břeh
@@ -69,7 +69,7 @@ world.hotel_tourism,tour guide,مرشد سياحي,
 world.jobs_sports,architect designer,مصمم معماري,architekt
 world.jobs_sports,race track,مضمار سباق,závodiště
 world.jobs_sports,referee whistle,صافرة,píšťalka
-world.jobs_sports,security guard,حارس أمن,ostraha
+world.jobs_sports,security guard,حارس أمن,strážný
 world.jobs_sports,veterinary doctor,بيطري,veterinář
 world.jobs_sports,waiter job,نادل,číšník
 world.materials,bamboo material,خيزران,bambus
@@ -90,7 +90,7 @@ world.shapes_sizes,rectangle shape,شكل مستطيل,obdélník
 world.shapes_sizes,sphere shape,شكل كروي,koule
 world.shapes_sizes,tall building,مبنى شاهق,mrakodrap
 world.space,gravity pull,جاذبية,gravitace
-world.space,new moon,هلال جديد,novoluní
+world.space,new moon,المحاق,novoluní
 world.sports_fitness,badminton game,ريشة طائرة,badminton
 world.sports_fitness,skipping rope,حبل القفز,švihadlo
 world.workplace_tools,desk drawer,درج المكتب,zásuvka

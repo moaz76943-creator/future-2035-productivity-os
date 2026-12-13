@@ -2,7 +2,7 @@ branch,en,ar,tr
 home.bedding_laundry,iron the clothes,كي الملابس,ütülemek
 life.clothing,track pants,بنطال رياضي,eşofman
 life.daily_routine,rejuvenate,تجديد النشاط,gençleşmek
-life.daily_routine,warm-up,إحماء,ısınmak
+life.daily_routine,warm-up,إحماء,ısınma
 life.dairy_bakery,cottage cheese,جبن قريش,lor
 life.dairy_bakery,fresh cream,قشدة طازجة,
 life.dairy_bakery,pita bread,خبز عربي,
@@ -48,10 +48,10 @@ world.environment,enzyme,إنزيم,enzim
 world.farm,cut crops,يحصد المحصول,biçmek
 world.farm,farm land,أرض زراعية,
 world.farm,farmhouse,بيت مزرعة,
-world.farm,village farmer,مزارع قروي,köylü
+world.farm,village farmer,مزارع قروي,çiftçi
 world.farm_pets,bird cage,قفص طيور,
-world.farm_pets,cat meow,مواء,miyavlamak
-world.farm_pets,dog bark,نباح,havlamak
+world.farm_pets,cat meow,مواء,miyavlama
+world.farm_pets,dog bark,نباح,havlama
 world.farm_pets,milk the cow,يحلب البقرة,sağmak
 world.geography,river bank,ضفة النهر,
 world.geography,sand dune,كثيب رملي,kumul
@@ -80,8 +80,8 @@ world.shapes_sizes,rectangle shape,شكل مستطيل,dikdörtgen
 world.shapes_sizes,sphere shape,شكل كروي,küre
 world.space,black hole,ثقب أسود,karadelik
 world.space,gravity pull,جاذبية,yerçekimi
-world.space,milky way,درب التبانة,samanyolu
-world.space,new moon,هلال جديد,yeniay
+world.space,milky way,درب التبانة,Samanyolu
+world.space,new moon,المحاق,yeniay
 world.sports_fitness,badminton game,ريشة طائرة,badminton
 world.sports_fitness,football match,مباراة كرة قدم,
 world.sports_fitness,kabaddi,كابادي,kabaddi

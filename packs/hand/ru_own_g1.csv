@@ -16,7 +16,7 @@ life.meat_fish,camel meat,لحم جمل,верблюжатина
 life.meat_fish,duck meat,لحم بط,утятина
 life.meat_fish,rabbit meat,لحم أرنب,крольчатина
 life.personal_care,body lotion,لوشن الجسم,
-life.restaurant,succulent,طري,суккулент
+life.restaurant,succulent,طري,сочный
 life.sweets_snacks,french fries,بطاطس مقلية,фри
 study.office_tech,projector device,جهاز عرض,проектор
 study.prepositions,by means of,بواسطة,посредством
@@ -25,8 +25,8 @@ study.subjects,calculus,التفاضل والتكامل,исчисление
 world.farm,cut crops,يحصد المحصول,жать
 world.farm,farmhouse,بيت مزرعة,усадьба
 world.farm,poultry farm,مزرعة دواجن,птицеферма
-world.farm_pets,cat meow,مواء,мяукать
-world.farm_pets,dog bark,نباح,лаять
+world.farm_pets,cat meow,مواء,мяуканье
+world.farm_pets,dog bark,نباح,лай
 world.farm_pets,milk the cow,يحلب البقرة,доить
 world.geography,river bank,ضفة النهر,берег
 world.hotel_tourism,tour guide,مرشد سياحي,
@@ -44,7 +44,7 @@ world.materials_shop,bargaining,مساومة,торг
 world.materials_shop,shop owner,صاحب المحل,лавочник
 world.professions,cashier job,أمين صندوق,кассир
 world.professions,principal teacher,ناظر,директор
-world.safety,life jacket,سترة نجاة,жилет
+world.safety,life jacket,سترة نجاة,спасжилет
 world.sea_life,fisherman net,شبكة صياد,сеть
 world.shapes_sizes,cone shape,شكل مخروطي,конус
 world.shapes_sizes,cube shape,شكل مكعب,куб
@@ -53,7 +53,7 @@ world.shapes_sizes,rectangle shape,شكل مستطيل,прямоугольни�
 world.shapes_sizes,sphere shape,شكل كروي,сфера
 world.shapes_sizes,tall building,مبنى شاهق,небоскрёб
 world.space,gravity pull,جاذبية,гравитация
-world.space,new moon,هلال جديد,новолуние
+world.space,new moon,المحاق,новолуние
 world.sports_fitness,badminton game,ريشة طائرة,бадминтон
 world.sports_fitness,football match,مباراة كرة قدم,
 world.sports_fitness,skipping rope,حبل القفز,скакалка

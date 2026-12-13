@@ -11,7 +11,7 @@ world.farm_animals,mare,فرس,sto,hoppe,hoppe,egua,iapă
 world.farm_animals,stallion,حصان فحل,hingst,hingst,hingst,semental,armăsar
 world.farm_pets,bird cage,قفص طيور,fågelbur,,,,colivie
 world.farm_pets,cowshed,حظيرة بقر,ladugård,,,,grajd
-world.farm_pets,dog bark,نباح,skällande,gø,bjeffe,lladruc,lătrat
+world.farm_pets,dog bark,نباح,skällande,gøen,bjeffing,lladruc,lătrat
 world.farm_pets,fish tank,حوض سمك,akvarium,,,,acvariu
 world.farm_pets,mule,بغل,mulåsna,muldyr,muldyr,mula,catâr
 world.farm_pets,ox,ثور,oxe,,,bou,bou
@@ -264,7 +264,7 @@ world.space,meteor,شهاب,meteor,,,meteor,meteor
 world.space,milky way,درب التبانة,vintergatan,,,via,calea
 world.space,moon landing,الهبوط على القمر,månlandning,månelanding,månelanding,allunatge,alunizare
 world.space,neptune,نبتون,Neptunus,Neptun,Neptun,Neptú,Neptun
-world.space,new moon,هلال جديد,nymåne,,,,
+world.space,new moon,المحاق,nymåne,,,,
 world.space,solar system,المجموعة الشمسية,solsystem,,,sistema,sistem
 world.space,space station,محطة فضائية,rymdstation,,,estació,stație
 world.space,spaceship,مركبة فضائية,rymdskepp,,,nau,navă

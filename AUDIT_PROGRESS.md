@@ -96,3 +96,14 @@ The scanner now recognizes the registry's Ethiopic, Myanmar and Khmer scripts
 and catches isolated Greek or Cyrillic letters inside longer Latin words.
 These were targeted checks. The affected chunks still need full meaning review.
 No native speaker has reviewed these words.
+
+## Batch 7 · word senses and Arabic hints
+
+Reviewed all 906 rows of the 22 *_own_g1.csv files, including sparse entries.
+Recorded their 22 chunks independently of machine hints. Across 41 source
+files, corrected 92 cells in 20 languages. Examples include the food sense
+of succulent, the color sense of fawn, the difference between pearl and
+mother-of-pearl, and Arabic hints for the new moon, mosquito screens and corn
+on the cob. Verified original row identifiers, per-row delimiters, quotes and
+line endings including mixed endings. Total reviewed chunks now 101.
+No native speaker has reviewed these words.
