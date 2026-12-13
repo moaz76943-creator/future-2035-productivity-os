@@ -463,3 +463,10 @@ Verified all 71 locales. ARB meaning review is at 265 of 888.
 Reviewed chunk 3 for bn, gu, hi, mr, ne, pa. Removed hardcoded singular values where zero could display as one.
 Replaced payment and age terminology with study actions and learned status.
 Verified all 71 locales. ARB meaning review is at 271 of 888.
+
+## Batch 58 · Correct Tamil flashcard deck terminology and finish the third translation section
+
+Reviewed chunk 3 for kn, ml, si, ta, te. Replaced literal deck terminology in Tamil, including related
+references in later chunks. Those chunks remain pending. Checked all
+66 full translations for scheduling, notes, study, goals and habits.
+Verified all 71 locales. ARB meaning review is at 276 of 888.
