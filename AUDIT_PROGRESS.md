@@ -445,3 +445,9 @@ Verified all 71 locales. ARB meaning review is at 251 of 888.
 Reviewed chunk 3 for bg, el, eu, hu, mk, sq. Fixed reversed links in Bulgarian and clarified which
 side of the card to edit in Albanian. Checked the Greek import separators.
 Verified all 71 locales. ARB meaning review is at 257 of 888.
+
+## Batch 55 · Correct Turkish task deadlines and clarify daily review goals
+
+Reviewed chunk 3 for az, kk, ky, tr, uz. Changed a Turkish label that said a due task was complete.
+Clarified numeric targets in Kazakh and Kyrgyz.
+Verified all 71 locales. ARB meaning review is at 262 of 888.
