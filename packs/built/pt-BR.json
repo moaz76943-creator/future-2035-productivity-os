@@ -172,7 +172,7 @@
       "main": "home",
       "sub": "food_and_drink",
       "ar": "الخضروات",
-      "target": "Legume"
+      "target": "Legumes"
     },
     {
       "id": "02_t1_136",
@@ -685,7 +685,7 @@
       "main": "travel",
       "sub": "hotel_and_airport",
       "ar": "بوابة المغادرة",
-      "target": "o portão"
+      "target": "o portão de embarque"
     },
     {
       "id": "t3_124",
@@ -1054,7 +1054,7 @@
       "main": "life",
       "sub": "hobbies_and_sports",
       "ar": "الرسم الزيتي",
-      "target": "a pintura"
+      "target": "a pintura a óleo"
     },
     {
       "id": "10_4_108",
