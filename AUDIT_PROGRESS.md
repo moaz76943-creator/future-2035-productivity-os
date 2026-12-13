@@ -409,3 +409,9 @@ Reviewed chunk 3 for et, fi, is, lt and lv. Fixed an incomplete Estonian
 drag instruction and an Icelandic payment label on cards awaiting review.
 Clarified card sides, note actions and goal values across these locales.
 Verified all 71 locales. ARB meaning review is at 228 of 888.
+
+## Batch 49 · Clarify how to start notes and track study progress in East Asian locales
+
+Reviewed chunk 3 for ja, ko, zh, zh_Hant. Replaced blank-page metaphors with writing prompts.
+Clarified which cards need review and how linked tasks affect progress.
+Verified all 71 locales. ARB meaning review is at 232 of 888.
