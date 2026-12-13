@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
-import 'package:material_ui/material_ui.dart' show GlobalMaterialLocalizations;
+import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:intl/intl.dart' as intl;
 
 import 'app_localizations_af.dart';
@@ -140,13 +140,19 @@ abstract class AppLocalizations {
   /// delegates.
   ///
   /// Returns a list of localizations delegates containing this delegate along with
-  /// GlobalMaterialLocalizations.delegates.
+  /// GlobalMaterialLocalizations.delegate, GlobalCupertinoLocalizations.delegate,
+  /// and GlobalWidgetsLocalizations.delegate.
   ///
   /// Additional delegates can be added by appending to this list in
   /// MaterialApp. This list does not have to be used at all if a custom list
   /// of delegates is preferred or required.
   static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
-      <LocalizationsDelegate<dynamic>>[delegate, ...GlobalMaterialLocalizations.delegates];
+      <LocalizationsDelegate<dynamic>>[
+        delegate,
+        GlobalMaterialLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+      ];
 
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[
@@ -7354,18 +7360,6 @@ abstract class AppLocalizations {
   /// FAQ question
   ///
   /// In en, this message translates to:
-  /// **'How do I read my own texts?'**
-  String get faqReadingQ;
-
-  /// FAQ answer
-  ///
-  /// In en, this message translates to:
-  /// **'Open Reading practice, add a text or a file and read it your way. Tap a sentence to hear it and save it as a flashcard. Quiet nature sounds can play while you read.'**
-  String get faqReadingA;
-
-  /// FAQ question
-  ///
-  /// In en, this message translates to:
   /// **'Can the calendar show Hijri dates?'**
   String get faqCalendarQ;
 
@@ -9474,6 +9468,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Default picture'**
   String get focusBgDefault;
+
+  /// FAQ question
+  ///
+  /// In en, this message translates to:
+  /// **'How do I read my own texts?'**
+  String get faqReadingQ;
+
+  /// FAQ answer
+  ///
+  /// In en, this message translates to:
+  /// **'Open Reading practice, add a text or a file and read it your way. Tap a sentence to hear it and save it as a flashcard. Quiet nature sounds can play while you read.'**
+  String get faqReadingA;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

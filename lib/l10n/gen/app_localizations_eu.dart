@@ -4336,12 +4336,6 @@ class AppLocalizationsEu extends AppLocalizations {
       'Aktibatu benetako sei grabazio arte, ezarri bakoitzaren bolumena eta gorde nahasketa izen batekin. Atzeko planoan entzuten jarraitzen dute, eta lo-tenporizadore batek geldi ditzake. Ez da musikarik erabiltzen.';
 
   @override
-  String get faqReadingQ => 'Nola irakurri ditzaket nire testuak?';
-
-  @override
-  String get faqReadingA => 'Ireki Irakurketa estudioa, gehitu testu edo fitxategi bat eta irakurri zure erara. Ukitu esaldi bat entzuteko eta txartel gisa gordetzeko. Irakurtzean natur soinu lasaiak entzun daitezke.';
-
-  @override
   String get faqCalendarQ => 'Egutegiak hegirako datak erakuts ditzake?';
 
   @override
@@ -5545,4 +5539,11 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Irudi lehenetsia';
+
+  @override
+  String get faqReadingQ => 'Nola irakurri ditzaket nire testuak?';
+
+  @override
+  String get faqReadingA =>
+      'Ireki Irakurketa estudioa, gehitu testu edo fitxategi bat eta irakurri zure erara. Ukitu esaldi bat entzuteko eta txartel gisa gordetzeko. Irakurtzean natur soinu lasaiak entzun daitezke.';
 }

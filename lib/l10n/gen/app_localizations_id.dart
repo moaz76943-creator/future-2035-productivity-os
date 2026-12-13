@@ -947,7 +947,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get notesNoNotebook => 'Tanpa buku catatan';
 
   @override
-  String get notesEmptyTitle => 'Kanvas kosong';
+  String get notesEmptyTitle => 'Mulai menulis';
 
   @override
   String get notesEmptyMessage => 'Tuangkan ide, catatan rapat, dan pengetahuan.';
@@ -1165,7 +1165,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get goalsTitle => 'Target';
 
   @override
-  String get goalsEmptyTitle => 'Tetapkan sesuatu';
+  String get goalsEmptyTitle => 'Tetapkan target';
 
   @override
   String get goalsEmptyMessage =>
@@ -1603,7 +1603,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get assistantUnavailable => 'Penyedia AI tidak dapat dihubungi. Coba lagi nanti.';
 
   @override
-  String get assistantDisabledTitle => 'Asisten mati';
+  String get assistantDisabledTitle => 'Asisten nonaktif';
 
   @override
   String get assistantDisabledMessage =>
@@ -4225,12 +4225,6 @@ class AppLocalizationsId extends AppLocalizations {
       'Nyalakan hingga enam rekaman asli, atur volume masing-masing, lalu simpan campurannya dengan nama. Suara terus diputar di latar belakang, dan timer tidur bisa menghentikannya. Tidak ada musik.';
 
   @override
-  String get faqReadingQ => 'Bagaimana cara membaca teks saya sendiri?';
-
-  @override
-  String get faqReadingA => 'Buka Studio Baca, tambahkan teks atau berkas, lalu baca dengan cara Anda. Ketuk kalimat untuk mendengarnya dan menyimpannya sebagai kartu. Suara alam yang tenang dapat diputar saat Anda membaca.';
-
-  @override
   String get faqCalendarQ => 'Bisakah kalender menampilkan tanggal Hijriah?';
 
   @override
@@ -4964,7 +4958,7 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get gameDailyTitle => 'Ronde harian';
+  String get gameDailyTitle => 'Babak harian';
 
   @override
   String get gameDailyHint => '10 kartu tersulit Anda dari setiap dek.';
@@ -5430,4 +5424,11 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Gambar bawaan';
+
+  @override
+  String get faqReadingQ => 'Bagaimana cara membaca teks saya sendiri?';
+
+  @override
+  String get faqReadingA =>
+      'Buka Latihan membaca, tambahkan teks atau berkas, lalu baca dengan cara Anda. Ketuk kalimat untuk mendengarnya dan menyimpannya sebagai kartu. Suara alam yang tenang dapat diputar saat Anda membaca.';
 }

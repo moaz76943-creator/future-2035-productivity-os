@@ -4306,12 +4306,6 @@ class AppLocalizationsAz extends AppLocalizations {
       'Altıya qədər real yazını aktiv edin, hər birinin səs səviyyəsini təyin edin və qarışığı adla saxlayın. Onlar arxa planda oxunmağa davam edir və yuxu taymeri onları dayandıra bilər. Musiqi istifadə olunmur.';
 
   @override
-  String get faqReadingQ => 'Öz mətnlərimi necə oxuyum?';
-
-  @override
-  String get faqReadingA => 'Oxu studiyasını açın, mətn və ya fayl əlavə edin və öz üsulunuzla oxuyun. Cümləyə toxunub dinləyin və kart kimi saxlayın. Oxuyarkən sakit təbiət səsləri çala bilər.';
-
-  @override
   String get faqCalendarQ => 'Təqvim hicri tarixləri göstərə bilərmi?';
 
   @override
@@ -5513,4 +5507,11 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Defolt şəkil';
+
+  @override
+  String get faqReadingQ => 'Öz mətnlərimi necə oxuyum?';
+
+  @override
+  String get faqReadingA =>
+      'Oxu studiyasını açın, mətn və ya fayl əlavə edin və öz üsulunuzla oxuyun. Cümləyə toxunub dinləyin və kart kimi saxlayın. Oxuyarkən sakit təbiət səsləri çala bilər.';
 }

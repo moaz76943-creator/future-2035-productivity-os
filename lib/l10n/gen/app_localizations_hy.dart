@@ -31,7 +31,7 @@ class AppLocalizationsHy extends AppLocalizations {
   String get moduleNotes => 'Նշումներ';
 
   @override
-  String get moduleFlashcards => 'Քարտեր';
+  String get moduleFlashcards => 'Ֆլեշքարտեր';
 
   @override
   String get moduleGoals => 'Նպատակներ';
@@ -82,7 +82,7 @@ class AppLocalizationsHy extends AppLocalizations {
   String get actionBack => 'Հետ';
 
   @override
-  String get actionUndo => 'Հետարկել';
+  String get actionUndo => 'Հետանել';
 
   @override
   String get actionRestore => 'Վերականգնել';
@@ -130,7 +130,7 @@ class AppLocalizationsHy extends AppLocalizations {
   String get actionExport => 'Արտահանել';
 
   @override
-  String get actionPause => 'Դադար';
+  String get actionPause => 'Դադարեցնել';
 
   @override
   String get actionResume => 'Շարունակել';
@@ -332,7 +332,7 @@ class AppLocalizationsHy extends AppLocalizations {
       count,
       locale: localeName,
       other: 'Ունեք $count ժամկետանց առաջադրանք։ Սկսեք ամենակարևորից։',
-      one: 'Ունեք $count ժամկետանց առաջադրանք։ Սկսեք ամենակարևորից։',
+      one: 'Ունեք 1 ժամկետանց առաջադրանք։ Վերապլանավորեք կամ ավարտեք այն նախ։',
     );
     return '$_temp0';
   }
@@ -351,7 +351,7 @@ class AppLocalizationsHy extends AppLocalizations {
 
   @override
   String insightHabitStreak(String habit) {
-    return 'Պահպանեք շարքը. $habit-ն այսօր դեռ բաց է։';
+    return 'Պահպանեք հաջորդականությունը. «$habit»-ն այսօր դեռ կատարված չէ։';
   }
 
   @override
@@ -454,7 +454,7 @@ class AppLocalizationsHy extends AppLocalizations {
   String get focusOpenSettings => 'Բացել կարգավորումները';
 
   @override
-  String get focusStopConfirmTitle => 'Կանգնեցնե՞լ այս սեանսը';
+  String get focusStopConfirmTitle => 'Դադարեցնե՞լ այս սեանսը։';
 
   @override
   String get focusStopConfirmMessage => 'Մինչ այժմ կենտրոնացած ժամանակը կպահվի։';
@@ -577,7 +577,7 @@ class AppLocalizationsHy extends AppLocalizations {
   String get taskEstimateMinutes => 'Գնահատում (րոպե)';
 
   @override
-  String get taskTracked => 'Հետևվող կենտրոնացում';
+  String get taskTracked => 'Գրանցված կենտրոնացում';
 
   @override
   String get taskLabels => 'Պիտակներ';
@@ -947,7 +947,7 @@ class AppLocalizationsHy extends AppLocalizations {
   String get notesNoNotebook => 'Առանց տետրի';
 
   @override
-  String get notesEmptyTitle => 'Մաքուր կտավ';
+  String get notesEmptyTitle => 'Սկսեք գրել';
 
   @override
   String get notesEmptyMessage => 'Գրանցեք գաղափարներ, հանդիպումների նշումներ և գիտելիքներ։';
@@ -1054,7 +1054,7 @@ class AppLocalizationsHy extends AppLocalizations {
   }
 
   @override
-  String get deckDue => 'Ժամկետով';
+  String get deckDue => 'Կրկնելի';
 
   @override
   String get deckNewCards => 'Նոր';
@@ -1196,7 +1196,7 @@ class AppLocalizationsHy extends AppLocalizations {
   String get goalEdit => 'Խմբագրել նպատակը';
 
   @override
-  String get goalTitleHint => 'Ի՞նչ եք ուզում հասնել';
+  String get goalTitleHint => 'Ինչի՞ եք ցանկանում հասնել։';
 
   @override
   String get goalPeriod => 'Ժամանակաշրջան';
@@ -1295,15 +1295,15 @@ class AppLocalizationsHy extends AppLocalizations {
   String get habitTargetPerDay => 'Օրական քանի անգամ';
 
   @override
-  String get habitReminder => 'Օրական հիշեցում';
+  String get habitReminder => 'Ամենօրյա հիշեցում';
 
   @override
   String habitStreak(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count օրվա շարք',
-      one: '$count օրվա շարք',
+      other: '$count-օրյա շարք',
+      one: '$count-օրյա շարք',
       zero: 'Շարք չկա',
     );
     return '$_temp0';
@@ -1379,7 +1379,7 @@ class AppLocalizationsHy extends AppLocalizations {
   String get statHabitConsistency => 'Սովորությունների կայունություն';
 
   @override
-  String get statRetention => 'Քարտերի հիշողություն';
+  String get statRetention => 'Քարտերի յուրացում';
 
   @override
   String get statReviews => 'Կրկնություններ';
@@ -1606,7 +1606,7 @@ class AppLocalizationsHy extends AppLocalizations {
   String get assistantHttpsOnly => 'Թույլատրվում են միայն HTTPS վերջնակետեր';
 
   @override
-  String get assistantConsentTitle => 'Ուղարկե՞լ այս բովանդակությունը ձեր ԱԲ մատակարարին';
+  String get assistantConsentTitle => 'Ուղարկե՞լ այս բովանդակությունը ձեր ԱԲ մատակարարին։';
 
   @override
   String assistantConsentBody(String host) {
@@ -2108,7 +2108,7 @@ class AppLocalizationsHy extends AppLocalizations {
 
   @override
   String get assistantExtractHint =>
-      'Ճանաչվում են՝ չնշված «- [ ]» վանդակներ և TODO: կամ To do: սկսվող տողեր';
+      'Ճանաչվում են՝ չնշված «- [ ]» վանդակներ և TODO:-ով կամ To do:-ով սկսվող տողեր';
 
   @override
   String get assistantCardsHint =>
@@ -2441,7 +2441,7 @@ class AppLocalizationsHy extends AppLocalizations {
   }
 
   @override
-  String get goalsReached => 'Թիրախը հասված է';
+  String get goalsReached => 'Թիրախը կատարված է';
 
   @override
   String get goalsLogged => 'Առաջընթացը գրանցվեց';
@@ -2637,7 +2637,7 @@ class AppLocalizationsHy extends AppLocalizations {
   String get notesArchivedSnack => 'Նշումն արխիվացվեց';
 
   @override
-  String get notesUnarchivedSnack => 'Նշումը վերադարձվեց ձեր նշումներ';
+  String get notesUnarchivedSnack => 'Նշումը վերադարձվեց ձեր նշումներին';
 
   @override
   String notesChecklistProgress(int done, int total) {
@@ -2692,7 +2692,7 @@ class AppLocalizationsHy extends AppLocalizations {
   String get notesTaskDone => 'Ավարտված';
 
   @override
-  String get notifTimerDoneBody => 'Ձեր սահմանած ժամն անցել է։';
+  String get notifTimerDoneBody => 'Ձեր սահմանած ժամանակն անցել է։';
 
   @override
   String get onboardingPrivatePointDevice => 'Պահվում է միայն այս սարքում՝ գաղտնագրված';
@@ -3273,7 +3273,7 @@ class AppLocalizationsHy extends AppLocalizations {
       'Օգտագործում է այս սարքում տեղադրված ձայներն առանց ինտերնետի։ Եթե լեզուն ձայն չունի, ձեզ կտեղեկացվի, և դրա փոխարեն ուրիշ ոչինչ չի օգտագործվի։';
 
   @override
-  String get studyHowTitle => 'Ինչպե՞ս եք ուզում սովորել';
+  String get studyHowTitle => 'Ինչպե՞ս եք ցանկանում սովորել։';
 
   @override
   String studyDueCount(int count) {
@@ -3447,7 +3447,7 @@ class AppLocalizationsHy extends AppLocalizations {
 
   @override
   String flashcardsDuplicateMessage(String front, String back) {
-    return 'Այս կապուկն արդեն ունի «$front» → «$back»։ Այնուամենայնիվ պահե՞լ';
+    return 'Այս կապուկն արդեն ունի «$front» → «$back»։ Այնուամենայնիվ պահե՞լ։';
   }
 
   @override
@@ -3502,7 +3502,7 @@ class AppLocalizationsHy extends AppLocalizations {
 
   @override
   String flashcardsSpeakField(String field) {
-    return 'Կարդալ բարձրաձայն $field';
+    return 'Բարձրաձայն կարդալ «$field» դաշտը';
   }
 
   @override
@@ -3678,7 +3678,7 @@ class AppLocalizationsHy extends AppLocalizations {
 
   @override
   String flashcardsGroupLine(int decks, int cards, int mature, int due, String correct) {
-    return '$decks կապուկ · $cards քարտ · $mature հասուն · $due ժամկետով · $correct ճիշտ (30 օր)';
+    return '$decks կապուկ · $cards քարտ · $mature յուրացված · $due կրկնելու · $correct ճիշտ (30 օր)';
   }
 
   @override
@@ -3856,7 +3856,7 @@ class AppLocalizationsHy extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Պատասխանվել է $count քարտի',
+      other: 'Պատասխանվել է $count քարտերի',
       one: 'Պատասխանվել է $count քարտի',
       zero: 'Պատասխանված քարտեր չկան',
     );
@@ -4204,7 +4204,7 @@ class AppLocalizationsHy extends AppLocalizations {
 
   @override
   String get prayerAccuracyNote =>
-      'Հաշվարկված ժամերը կարող են մի քանի րոպեով տարբերվել ձեր տեղական մզկիթից։';
+      'Հաշվարկված ժամերը կարող են մի քանի րոպեով տարբերվել տեղական մզկիթի ժամերից։';
 
   @override
   String prayerNext(String name, String time) {
@@ -4314,12 +4314,6 @@ class AppLocalizationsHy extends AppLocalizations {
   @override
   String get faqSoundsA =>
       'Միացրեք մինչև վեց իրական ձայնագրություն, կարգավորեք յուրաքանչյուրի ուժգնությունը և պահեք խառնուրդը անունով։ Դրանք շարունակում են հնչել ֆոնում, իսկ քնի ժամաչափը կարող է դրանք կանգնեցնել։ Երաժշտություն չի օգտագործվում։';
-
-  @override
-  String get faqReadingQ => 'Ինչպե՞ս կարդալ իմ սեփական տեքստերը։';
-
-  @override
-  String get faqReadingA => 'Բացեք Ընթերցման ստուդիան, ավելացրեք տեքստ կամ ֆայլ և կարդացեք ձեր ձևով։ Հպեք նախադասությանը՝ լսելու և քարտ պահելու համար։ Կարդալիս կարող են հնչել հանգիստ բնության ձայներ։';
 
   @override
   String get faqCalendarQ => 'Կարո՞ղ է օրացույցը ցույց տալ Հիջրայի ամսաթվերը';
@@ -4897,7 +4891,7 @@ class AppLocalizationsHy extends AppLocalizations {
 
   @override
   String focusFlowBreakOffer(String m) {
-    return 'Լավ հոսք էր։ Հանգստանա՞լ $m ր';
+    return 'Լավ հոսք էր։ Հանգստանա՞լ $m ր։';
   }
 
   @override
@@ -5525,4 +5519,11 @@ class AppLocalizationsHy extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Լռելյայն պատկեր';
+
+  @override
+  String get faqReadingQ => 'Ինչպե՞ս կարդալ իմ սեփական տեքստերը։';
+
+  @override
+  String get faqReadingA =>
+      'Բացեք Ընթերցման ստուդիան, ավելացրեք տեքստ կամ ֆայլ և կարդացեք ձեր ձևով։ Հպեք նախադասությանը՝ լսելու և քարտ պահելու համար։ Կարդալիս կարող են հնչել հանգիստ բնության ձայներ։';
 }

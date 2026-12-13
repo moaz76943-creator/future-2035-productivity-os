@@ -4383,12 +4383,6 @@ class AppLocalizationsRo extends AppLocalizations {
       'Pornește până la șase înregistrări reale, setează volumul fiecăreia și salvează mixul cu un nume. Ele continuă în fundal, iar un temporizator de somn le poate opri. Nu se folosește muzică.';
 
   @override
-  String get faqReadingQ => 'Cum îmi citesc propriile texte?';
-
-  @override
-  String get faqReadingA => 'Deschide Studioul de citit, adaugă un text sau un fișier și citește în felul tău. Atinge o propoziție ca să o asculți și să o salvezi ca fișă. În timp ce citești pot rula sunete liniștite ale naturii.';
-
-  @override
   String get faqCalendarQ => 'Poate calendarul să arate date hegiriene?';
 
   @override
@@ -5597,4 +5591,11 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Imagine implicită';
+
+  @override
+  String get faqReadingQ => 'Cum îmi citesc propriile texte?';
+
+  @override
+  String get faqReadingA =>
+      'Deschide Studioul de citit, adaugă un text sau un fișier și citește în felul tău. Atinge o propoziție ca să o asculți și să o salvezi ca fișă. În timp ce citești pot rula sunete liniștite ale naturii.';
 }

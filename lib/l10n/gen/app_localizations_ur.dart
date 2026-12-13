@@ -4298,12 +4298,6 @@ class AppLocalizationsUr extends AppLocalizations {
       'چھ تک اصل ریکارڈنگز آن کریں، ہر ایک کی آواز سیٹ کریں اور آمیزے کو نام سے محفوظ کریں۔ یہ پس منظر میں چلتی رہتی ہیں، اور نیند ٹائمر انہیں روک سکتا ہے۔ موسیقی استعمال نہیں ہوتی۔';
 
   @override
-  String get faqReadingQ => 'میں اپنی تحریریں کیسے پڑھوں؟';
-
-  @override
-  String get faqReadingA => 'ریڈنگ اسٹوڈیو کھولیں، کوئی تحریر یا فائل شامل کریں اور اپنے انداز میں پڑھیں۔ کسی جملے پر ٹیپ کر کے سنیں اور فلیش کارڈ کے طور پر محفوظ کریں۔ پڑھتے وقت پرسکون قدرتی آوازیں چلائی جا سکتی ہیں۔';
-
-  @override
   String get faqCalendarQ => 'کیا کیلنڈر ہجری تاریخیں دکھا سکتا ہے؟';
 
   @override
@@ -5502,4 +5496,11 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'ڈیفالٹ تصویر';
+
+  @override
+  String get faqReadingQ => 'میں اپنی تحریریں کیسے پڑھوں؟';
+
+  @override
+  String get faqReadingA =>
+      'ریڈنگ اسٹوڈیو کھولیں، کوئی تحریر یا فائل شامل کریں اور اپنے انداز میں پڑھیں۔ کسی جملے پر ٹیپ کر کے سنیں اور فلیش کارڈ کے طور پر محفوظ کریں۔ پڑھتے وقت پرسکون قدرتی آوازیں چلائی جا سکتی ہیں۔';
 }

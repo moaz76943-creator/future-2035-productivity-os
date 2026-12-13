@@ -4306,12 +4306,6 @@ class AppLocalizationsSv extends AppLocalizations {
       'Slå på upp till sex riktiga inspelningar, ställ in volymen för var och en och spara mixen med ett namn. De fortsätter spela i bakgrunden, och en insomningstimer kan stänga av dem. Ingen musik används.';
 
   @override
-  String get faqReadingQ => 'Hur läser jag mina egna texter?';
-
-  @override
-  String get faqReadingA => 'Öppna Lässtudion, lägg till en text eller fil och läs på ditt sätt. Tryck på en mening för att höra den och spara den som kort. Lugna naturljud kan spelas medan du läser.';
-
-  @override
   String get faqCalendarQ => 'Kan kalendern visa islamiska datum?';
 
   @override
@@ -5512,4 +5506,11 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Standardbild';
+
+  @override
+  String get faqReadingQ => 'Hur läser jag mina egna texter?';
+
+  @override
+  String get faqReadingA =>
+      'Öppna Lässtudion, lägg till en text eller fil och läs på ditt sätt. Tryck på en mening för att höra den och spara den som kort. Lugna naturljud kan spelas medan du läser.';
 }
