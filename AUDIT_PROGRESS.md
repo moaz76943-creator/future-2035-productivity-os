@@ -402,3 +402,10 @@ Reviewed chunk 3 for af, ca, da, gl, nb, ro and sv. Changed the Afrikaans
 card statistic from expiry to cards awaiting review. Replaced an English
 study term in Danish and clarified how to add a favorite. Verified all
 71 locales. ARB meaning review is at 223 of 888.
+
+## Batch 48 · scheduling, review cards and goals
+
+Reviewed chunk 3 for et, fi, is, lt and lv. Fixed an incomplete Estonian
+drag instruction and an Icelandic payment label on cards awaiting review.
+Clarified card sides, note actions and goal values across these locales.
+Verified all 71 locales. ARB meaning review is at 228 of 888.
