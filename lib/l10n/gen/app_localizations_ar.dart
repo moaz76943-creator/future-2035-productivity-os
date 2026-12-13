@@ -1675,7 +1675,7 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get assistantEndpoint => 'نقطة نهاية API (HTTPS)';
+  String get assistantEndpoint => 'عنوان واجهة API ‏(HTTPS)';
 
   @override
   String get assistantModel => 'النموذج';
@@ -1687,7 +1687,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get assistantApiKeyStored => 'مخزَّن بأمان على هذا الجهاز';
 
   @override
-  String get assistantHttpsOnly => 'يُسمح بنقاط نهاية HTTPS فقط';
+  String get assistantHttpsOnly => 'استخدم عنوان HTTPS من دون مفاتيح أو كلمات مرور';
 
   @override
   String get assistantConsentTitle => 'إرسال هذا المحتوى إلى مزوّد الذكاء الاصطناعي؟';
@@ -3322,7 +3322,7 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get focusPlanRounds => 'عدد الجلسات';
+  String get focusPlanRounds => 'عدد جلسات التركيز';
 
   @override
   String get focusPlanUnlimited => '∞';
@@ -3337,7 +3337,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get focusPlanAutoBreaks => 'بدء الراحة تلقائيًا';
 
   @override
-  String get focusPlanAutoFocus => 'بدء التركيز تلقائيًا بعد الراحة';
+  String get focusPlanAutoFocus => 'بدء جلسة تركيز تلقائيًا بعد الاستراحة';
 
   @override
   String get focusPlanSave => 'حفظ الخطة';
@@ -4057,10 +4057,11 @@ class AppLocalizationsAr extends AppLocalizations {
   String get errorLogClear => 'مسح';
 
   @override
-  String get soundsWithFocus => 'التشغيل مع جلسات التركيز';
+  String get soundsWithFocus => 'تشغيل الأصوات أثناء جلسات التركيز';
 
   @override
-  String get soundsWithFocusHint => 'يبدأ المزيج مع جلسة التركيز ويتوقف في الاستراحة.';
+  String get soundsWithFocusHint =>
+      'يبدأ تشغيل الأصوات مع جلسة التركيز ويتوقف مؤقتًا أثناء الاستراحة.';
 
   @override
   String get soundsSavedMixes => 'المزيجات المحفوظة';

@@ -3900,7 +3900,7 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get soundsWithFocusHint =>
-      'Qarışığınız fokus sessiyası ilə başlayır və fasilələrdə dayanır.';
+      'Seçilmiş səslər fokus sessiyası başlayanda səslənir, fasilələrdə isə dayanır.';
 
   @override
   String get soundsSavedMixes => 'Saxlanmış qarışıqlar';

@@ -3906,7 +3906,7 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get soundsWithFocusHint =>
-      'आपका मिक्स फ़ोकस सत्र के साथ शुरू होता है और ब्रेक में रुकता है।';
+      'फ़ोकस सत्र शुरू होते ही आपकी चुनी हुई आवाज़ें चलने लगती हैं और ब्रेक के दौरान रुक जाती हैं।';
 
   @override
   String get soundsSavedMixes => 'सहेजे गए मिक्स';

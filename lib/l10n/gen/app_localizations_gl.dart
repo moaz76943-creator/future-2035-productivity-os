@@ -3910,7 +3910,7 @@ class AppLocalizationsGl extends AppLocalizations {
 
   @override
   String get soundsWithFocusHint =>
-      'A túa mestura comeza cunha sesión de concentración e ponse en pausa nas pausas.';
+      'Os sons que escolliches comezan a soar coa sesión de concentración e detéñense durante os descansos.';
 
   @override
   String get soundsSavedMixes => 'Mesturas gardadas';

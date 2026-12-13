@@ -1074,7 +1074,7 @@
   "errorLogEmpty": "Nincs rögzített hiba.",
   "errorLogClear": "Törlés",
   "soundsWithFocus": "Lejátszás fókusz-munkamenetek alatt",
-  "soundsWithFocusHint": "A keveréked a fókusz-munkamenettel indul, és szünetekben megáll.",
+  "soundsWithFocusHint": "A kiválasztott hangok a fókuszidő elején indulnak el, a szünetekben pedig elhallgatnak.",
   "soundsSavedMixes": "Mentett keverékek",
   "soundsSaveMix": "Keverék mentése",
   "soundsMixNameHint": "Név, pl. Esős könyvtár",

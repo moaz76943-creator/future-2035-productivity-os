@@ -891,7 +891,7 @@ class AppLocalizationsFil extends AppLocalizations {
   String get eventKindEvent => 'Event';
 
   @override
-  String get eventKindTimeBlock => 'Time block';
+  String get eventKindTimeBlock => 'Nakalaang oras';
 
   @override
   String get eventKindFocus => 'Session ng focus';
@@ -1676,7 +1676,7 @@ class AppLocalizationsFil extends AppLocalizations {
   String get settingsReduceMotionDesc => 'Bawasan ang mga animation at gumagalaw na background';
 
   @override
-  String get settingsFocus => 'Focus timer';
+  String get settingsFocus => 'Timer sa pagtuon';
 
   @override
   String get settingsWorkLength => 'Tagal ng focus';
@@ -1898,7 +1898,7 @@ class AppLocalizationsFil extends AppLocalizations {
   String get notifChannelRemindersDesc => 'Mga paalala sa gawain, event, gawi at layunin';
 
   @override
-  String get notifChannelFocus => 'Focus timer';
+  String get notifChannelFocus => 'Timer sa pagtuon';
 
   @override
   String get notifChannelFocusDesc => 'Mga alerto kapag natapos ang session ng focus o pahinga';
@@ -3912,7 +3912,7 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get soundsWithFocusHint =>
-      'Nagsisimula ang iyong halo sa isang session ng focus at humihinto sa mga pahinga.';
+      'Tutunog ang mga pinili mong tunog kapag nagsimula ang session at hihinto muna habang nagpapahinga ka.';
 
   @override
   String get soundsSavedMixes => 'Mga naka-save na halo';
@@ -4908,7 +4908,7 @@ class AppLocalizationsFil extends AppLocalizations {
   String get focusCalmPacingHint => 'Buong minuto at ang ring lang, walang tumitiktak na segundo';
 
   @override
-  String get focusImmersive => 'Immersive mode';
+  String get focusImmersive => 'Mode na walang abala';
 
   @override
   String notesMovedToNotebook(String name) {

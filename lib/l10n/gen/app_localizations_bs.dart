@@ -3971,7 +3971,7 @@ class AppLocalizationsBs extends AppLocalizations {
 
   @override
   String get soundsWithFocusHint =>
-      'Vaša mješavina počinje sa sesijom fokusa i pauzira se tokom pauza.';
+      'Odabrani zvukovi se uključuju na početku sesije i utišavaju tokom pauza.';
 
   @override
   String get soundsSavedMixes => 'Sačuvane mješavine';

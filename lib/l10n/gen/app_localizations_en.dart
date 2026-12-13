@@ -3889,7 +3889,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get soundsWithFocus => 'Play with focus sessions';
 
   @override
-  String get soundsWithFocusHint => 'Your mix starts with a focus session and pauses at breaks.';
+  String get soundsWithFocusHint =>
+      'Your sound mix starts when you focus and pauses during breaks.';
 
   @override
   String get soundsSavedMixes => 'Saved mixes';

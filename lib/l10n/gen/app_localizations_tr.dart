@@ -3891,7 +3891,8 @@ class AppLocalizationsTr extends AppLocalizations {
   String get soundsWithFocus => 'Odak oturumlarıyla çal';
 
   @override
-  String get soundsWithFocusHint => 'Karışımın bir odak oturumuyla başlar ve molalarda duraklar.';
+  String get soundsWithFocusHint =>
+      'Seçtiğin sesler odak oturumu başladığında çalar ve molalarda durur.';
 
   @override
   String get soundsSavedMixes => 'Kayıtlı karışımlar';

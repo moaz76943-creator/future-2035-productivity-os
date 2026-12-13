@@ -3304,7 +3304,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get studyModeTyped => 'Skriv svaret';
 
   @override
-  String get studyModeChoice => 'Multiple choice';
+  String get studyModeChoice => 'Flere svarmuligheder';
 
   @override
   String get studyModeListening => 'Lytning';
@@ -3902,7 +3902,7 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get soundsWithFocusHint =>
-      'Dit mix starter med en fokussession og holder pause i pauserne.';
+      'Lydene starter sammen med din fokussession og stopper, mens du holder pause.';
 
   @override
   String get soundsSavedMixes => 'Gemte mix';

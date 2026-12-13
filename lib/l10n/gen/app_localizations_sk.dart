@@ -3968,7 +3968,7 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get soundsWithFocusHint =>
-      'Váš mix sa spustí so sedením sústredenia a cez prestávky sa pozastaví.';
+      'Vybrané zvuky sa spustia na začiatku sústredenia a počas prestávok stíchnu.';
 
   @override
   String get soundsSavedMixes => 'Uložené mixy';

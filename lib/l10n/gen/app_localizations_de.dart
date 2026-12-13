@@ -1605,7 +1605,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get assistantApiKeyStored => 'Sicher auf diesem Gerät gespeichert';
 
   @override
-  String get assistantHttpsOnly => 'Nur HTTPS-Endpunkte sind erlaubt';
+  String get assistantHttpsOnly => 'Verwende eine HTTPS-Adresse ohne Schlüssel oder Passwort';
 
   @override
   String get assistantConsentTitle => 'Diesen Inhalt an deinen KI-Anbieter senden?';
@@ -3910,11 +3910,11 @@ class AppLocalizationsDe extends AppLocalizations {
   String get errorLogClear => 'Leeren';
 
   @override
-  String get soundsWithFocus => 'Mit Fokussitzungen abspielen';
+  String get soundsWithFocus => 'Während der Fokuszeit abspielen';
 
   @override
   String get soundsWithFocusHint =>
-      'Deine Mischung startet mit einer Fokussitzung und pausiert in den Pausen.';
+      'Dein Soundmix startet mit der Fokuszeit und verstummt in den Pausen.';
 
   @override
   String get soundsSavedMixes => 'Gespeicherte Mischungen';

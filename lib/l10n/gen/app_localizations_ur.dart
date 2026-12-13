@@ -3893,7 +3893,7 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get soundsWithFocusHint =>
-      'آپ کا آمیزہ فوکس سیشن کے ساتھ شروع ہوتا ہے اور وقفوں میں رک جاتا ہے۔';
+      'توجہ کا دورانیہ شروع ہوتے ہی آپ کی منتخب کردہ آوازیں چلنے لگتی ہیں اور وقفے کے دوران رک جاتی ہیں۔';
 
   @override
   String get soundsSavedMixes => 'محفوظ آمیزے';

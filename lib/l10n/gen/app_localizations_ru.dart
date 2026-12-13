@@ -1670,7 +1670,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get assistantApiKeyStored => 'Надёжно хранится на этом устройстве';
 
   @override
-  String get assistantHttpsOnly => 'Допускаются только адреса HTTPS';
+  String get assistantHttpsOnly => 'Укажите адрес HTTPS без ключей и паролей';
 
   @override
   String get assistantConsentTitle => 'Отправить это ИИ-провайдеру?';
@@ -3293,7 +3293,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get focusPlanAutoBreaks => 'Начинать перерывы автоматически';
 
   @override
-  String get focusPlanAutoFocus => 'Начинать фокус после перерыва';
+  String get focusPlanAutoFocus => 'Автоматически начинать сеанс после перерыва';
 
   @override
   String get focusPlanSave => 'Сохранить план';
@@ -4012,10 +4012,11 @@ class AppLocalizationsRu extends AppLocalizations {
   String get errorLogClear => 'Очистить';
 
   @override
-  String get soundsWithFocus => 'Включать во время фокус-сессий';
+  String get soundsWithFocus => 'Включать звуки во время сеанса';
 
   @override
-  String get soundsWithFocusHint => 'Микс запускается с сессией и замолкает на перерывах.';
+  String get soundsWithFocusHint =>
+      'Выбранные звуки включаются в начале сеанса и затихают на время перерывов.';
 
   @override
   String get soundsSavedMixes => 'Сохранённые миксы';

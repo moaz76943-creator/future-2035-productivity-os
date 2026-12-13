@@ -3807,7 +3807,8 @@ class AppLocalizationsBn extends AppLocalizations {
   String get soundsWithFocus => 'ফোকাস সেশনের সাথে চালান';
 
   @override
-  String get soundsWithFocusHint => 'ফোকাস সেশন শুরু হলে আপনার মিশ্রণ চলে এবং বিরতিতে থেমে যায়।';
+  String get soundsWithFocusHint =>
+      'ফোকাস সেশন শুরু হলে আপনার বেছে নেওয়া শব্দগুলো বাজে আর বিরতির সময় থেমে যায়।';
 
   @override
   String get soundsSavedMixes => 'সংরক্ষিত মিশ্রণ';

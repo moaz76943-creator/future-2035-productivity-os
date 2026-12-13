@@ -3906,7 +3906,8 @@ class AppLocalizationsNl extends AppLocalizations {
   String get soundsWithFocus => 'Afspelen bij focussessies';
 
   @override
-  String get soundsWithFocusHint => 'Je mix start met een focussessie en pauzeert tijdens pauzes.';
+  String get soundsWithFocusHint =>
+      'Je geluidsmix begint zodra je focussessie start en valt stil tijdens de pauzes.';
 
   @override
   String get soundsSavedMixes => 'Opgeslagen mixen';

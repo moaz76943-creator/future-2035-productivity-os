@@ -3914,7 +3914,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get soundsWithFocusHint =>
-      'La barreja comença amb una sessió de concentració i es posa en pausa a les pauses.';
+      'Els sons que has triat comencen a sonar amb la sessió de concentració i s’aturen durant els descansos.';
 
   @override
   String get soundsSavedMixes => 'Barreges desades';

@@ -1615,7 +1615,7 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String get assistantEndpoint => 'Endpoint da API (HTTPS)';
+  String get assistantEndpoint => 'Endereço da API (HTTPS)';
 
   @override
   String get assistantModel => 'Modelo';
@@ -1627,7 +1627,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get assistantApiKeyStored => 'Armazenada com segurança neste aparelho';
 
   @override
-  String get assistantHttpsOnly => 'Só são permitidos endpoints HTTPS';
+  String get assistantHttpsOnly => 'Use um endereço HTTPS sem chaves nem senhas';
 
   @override
   String get assistantConsentTitle => 'Enviar este conteúdo ao seu provedor de IA?';
@@ -3214,7 +3214,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get focusPlanAutoBreaks => 'Iniciar pausas automaticamente';
 
   @override
-  String get focusPlanAutoFocus => 'Iniciar o foco após a pausa';
+  String get focusPlanAutoFocus => 'Iniciar outra sessão automaticamente após a pausa';
 
   @override
   String get focusPlanSave => 'Salvar plano';
@@ -3935,7 +3935,8 @@ class AppLocalizationsPt extends AppLocalizations {
   String get soundsWithFocus => 'Tocar nas sessões de foco';
 
   @override
-  String get soundsWithFocusHint => 'Sua mistura começa com a sessão e pausa nos intervalos.';
+  String get soundsWithFocusHint =>
+      'Os sons escolhidos começam a tocar no início da sessão de foco e param durante os intervalos.';
 
   @override
   String get soundsSavedMixes => 'Misturas salvas';
@@ -6149,7 +6150,8 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
   String get errorLogEmpty => 'Nenhum erro registado.';
 
   @override
-  String get soundsWithFocusHint => 'A sua mistura começa com a sessão e pausa nos intervalos.';
+  String get soundsWithFocusHint =>
+      'Os sons que escolheu começam a tocar no início da sessão de concentração e param durante os intervalos.';
 
   @override
   String get soundsSavedMixes => 'Misturas guardadas';

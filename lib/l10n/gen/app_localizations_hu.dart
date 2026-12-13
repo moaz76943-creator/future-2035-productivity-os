@@ -3902,7 +3902,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get soundsWithFocusHint =>
-      'A keveréked a fókusz-munkamenettel indul, és szünetekben megáll.';
+      'A kiválasztott hangok a fókuszidő elején indulnak el, a szünetekben pedig elhallgatnak.';
 
   @override
   String get soundsSavedMixes => 'Mentett keverékek';

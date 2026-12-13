@@ -3827,7 +3827,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get soundsWithFocusHint =>
-      'Campuran Anda mulai bersama sesi fokus dan berhenti saat istirahat.';
+      'Suara yang Anda pilih mulai diputar saat sesi fokus dimulai dan berhenti sementara saat istirahat.';
 
   @override
   String get soundsSavedMixes => 'Campuran tersimpan';

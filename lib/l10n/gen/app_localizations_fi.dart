@@ -3914,7 +3914,7 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get soundsWithFocusHint =>
-      'Miksaus alkaa keskitysistunnon kanssa ja tauottuu taukojen ajaksi.';
+      'Valitsemasi äänet alkavat soida keskittymisjakson alussa ja hiljenevät taukojen ajaksi.';
 
   @override
   String get soundsSavedMixes => 'Tallennetut miksaukset';

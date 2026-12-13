@@ -3899,7 +3899,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get soundsWithFocusHint =>
-      'Din mix startar med en fokussession och pausas under pauserna.';
+      'Ljuden startar när fokuspasset börjar och tystnar under pauserna.';
 
   @override
   String get soundsSavedMixes => 'Sparade mixar';

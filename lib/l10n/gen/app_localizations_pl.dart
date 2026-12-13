@@ -3989,7 +3989,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get soundsWithFocusHint =>
-      'Twój miks startuje z sesją skupienia i zatrzymuje się w przerwach.';
+      'Wybrane dźwięki włączają się na początku sesji skupienia i milkną na czas przerw.';
 
   @override
   String get soundsSavedMixes => 'Zapisane miksy';

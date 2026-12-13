@@ -4012,7 +4012,7 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get soundsWithFocusHint =>
-      'Ваш мікс вмикається із сеансом фокусу й ставиться на паузу під час перерв.';
+      'Вибрані звуки вмикаються на початку сеансу й стихають на час перерв.';
 
   @override
   String get soundsSavedMixes => 'Збережені мікси';

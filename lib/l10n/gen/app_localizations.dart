@@ -6670,7 +6670,7 @@ abstract class AppLocalizations {
   /// Explains the focus link
   ///
   /// In en, this message translates to:
-  /// **'Your mix starts with a focus session and pauses at breaks.'**
+  /// **'Your sound mix starts when you focus and pauses during breaks.'**
   String get soundsWithFocusHint;
 
   /// Section title: saved sound mixes

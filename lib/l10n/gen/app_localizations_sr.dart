@@ -3963,7 +3963,8 @@ class AppLocalizationsSr extends AppLocalizations {
   String get soundsWithFocus => 'Пуштај током сесија фокуса';
 
   @override
-  String get soundsWithFocusHint => 'Ваш микс почиње са сесијом фокуса и паузира се током пауза.';
+  String get soundsWithFocusHint =>
+      'Изабрани звуци се укључују на почетку сесије и утихну током пауза.';
 
   @override
   String get soundsSavedMixes => 'Сачувани миксеви';

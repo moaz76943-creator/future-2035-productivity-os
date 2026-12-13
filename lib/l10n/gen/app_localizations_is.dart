@@ -3913,7 +3913,8 @@ class AppLocalizationsIs extends AppLocalizations {
   String get soundsWithFocus => 'Spila í einbeitingarlotum';
 
   @override
-  String get soundsWithFocusHint => 'Blandan þín byrjar með einbeitingarlotu og gerir hlé í hléum.';
+  String get soundsWithFocusHint =>
+      'Hljóðin sem þú valdir fara í gang þegar lotan hefst og þagna í hléum.';
 
   @override
   String get soundsSavedMixes => 'Vistaðar blöndur';

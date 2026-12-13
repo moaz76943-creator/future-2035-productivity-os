@@ -3810,7 +3810,7 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get soundsWithFocusHint =>
-      'Campuran anda bermula dengan sesi fokus dan dijeda semasa rehat.';
+      'Bunyi yang dipilih mula dimainkan apabila sesi fokus bermula dan dijeda semasa rehat.';
 
   @override
   String get soundsSavedMixes => 'Campuran disimpan';

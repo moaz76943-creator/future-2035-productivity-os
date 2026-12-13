@@ -1601,7 +1601,7 @@ class AppLocalizationsIt extends AppLocalizations {
   }
 
   @override
-  String get assistantEndpoint => 'Endpoint API (HTTPS)';
+  String get assistantEndpoint => 'Indirizzo API (HTTPS)';
 
   @override
   String get assistantModel => 'Modello';
@@ -1613,7 +1613,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get assistantApiKeyStored => 'Conservata in modo sicuro su questo dispositivo';
 
   @override
-  String get assistantHttpsOnly => 'Sono ammessi solo endpoint HTTPS';
+  String get assistantHttpsOnly => 'Usa un indirizzo HTTPS senza chiavi o password';
 
   @override
   String get assistantConsentTitle => 'Inviare questo contenuto al tuo fornitore di IA?';
@@ -3912,11 +3912,11 @@ class AppLocalizationsIt extends AppLocalizations {
   String get errorLogClear => 'Cancella';
 
   @override
-  String get soundsWithFocus => 'Riproduci con le sessioni di focus';
+  String get soundsWithFocus => 'Riproduci durante le sessioni di concentrazione';
 
   @override
   String get soundsWithFocusHint =>
-      'Il tuo mix parte con una sessione di focus e si mette in pausa durante le pause.';
+      'I suoni scelti partono all’inizio della sessione e si interrompono durante le pause.';
 
   @override
   String get soundsSavedMixes => 'Mix salvati';

@@ -5228,7 +5228,7 @@
   "@soundsWithFocus": {
     "description": "Switch: play sounds during focus sessions"
   },
-  "soundsWithFocusHint": "Your mix starts with a focus session and pauses at breaks.",
+  "soundsWithFocusHint": "Your sound mix starts when you focus and pauses during breaks.",
   "@soundsWithFocusHint": {
     "description": "Explains the focus link"
   },

@@ -3899,8 +3899,7 @@ class AppLocalizationsNb extends AppLocalizations {
   String get soundsWithFocus => 'Spill av med fokusøkter';
 
   @override
-  String get soundsWithFocusHint =>
-      'Miksen din starter med en fokusøkt og settes på pause i pausene.';
+  String get soundsWithFocusHint => 'Lydene starter når fokusøkten begynner, og stilner i pausene.';
 
   @override
   String get soundsSavedMixes => 'Lagrede mikser';

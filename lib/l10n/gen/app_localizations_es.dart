@@ -1596,7 +1596,7 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get assistantEndpoint => 'Endpoint de la API (HTTPS)';
+  String get assistantEndpoint => 'Dirección de la API (HTTPS)';
 
   @override
   String get assistantModel => 'Modelo';
@@ -1608,7 +1608,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get assistantApiKeyStored => 'Guardada de forma segura en este dispositivo';
 
   @override
-  String get assistantHttpsOnly => 'Solo se permiten endpoints HTTPS';
+  String get assistantHttpsOnly => 'Usa una dirección HTTPS sin claves ni contraseñas';
 
   @override
   String get assistantConsentTitle => '¿Enviar este contenido a tu proveedor de IA?';
@@ -3175,7 +3175,7 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get focusPlanRounds => 'Sesiones de enfoque';
+  String get focusPlanRounds => 'Sesiones de concentración';
 
   @override
   String get focusPlanUnlimited => '∞';
@@ -3190,7 +3190,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get focusPlanAutoBreaks => 'Iniciar descansos automáticamente';
 
   @override
-  String get focusPlanAutoFocus => 'Iniciar el enfoque tras el descanso';
+  String get focusPlanAutoFocus => 'Iniciar otra sesión automáticamente tras el descanso';
 
   @override
   String get focusPlanSave => 'Guardar plan';
@@ -3203,7 +3203,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String focusPlanPresetA11y(String name, int work, int rest) {
-    return '$name: $work min de enfoque, $rest min de descanso';
+    return '$name: $work min de concentración, $rest min de descanso';
   }
 
   @override
@@ -3905,10 +3905,11 @@ class AppLocalizationsEs extends AppLocalizations {
   String get errorLogClear => 'Borrar';
 
   @override
-  String get soundsWithFocus => 'Sonar con las sesiones de enfoque';
+  String get soundsWithFocus => 'Reproducir durante las sesiones de concentración';
 
   @override
-  String get soundsWithFocusHint => 'Tu mezcla empieza con la sesión y se pausa en los descansos.';
+  String get soundsWithFocusHint =>
+      'Los sonidos que elegiste se reproducen al iniciar la sesión y se detienen durante los descansos.';
 
   @override
   String get soundsSavedMixes => 'Mezclas guardadas';
@@ -3931,7 +3932,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get settingsReviewTime => 'Hora del recordatorio';
 
   @override
-  String get shortcutFocus => 'Enfoque';
+  String get shortcutFocus => 'Concentración';
 
   @override
   String get shortcutNewTask => 'Nueva tarea';
@@ -3981,7 +3982,7 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get myDayBeginFocus => 'Empezar con una sesión de enfoque';
+  String get myDayBeginFocus => 'Empezar con una sesión de concentración';
 
   @override
   String get hijriMonth1 => 'Muharram';
@@ -4066,7 +4067,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String studyWeekFocus(String duration) {
-    return '$duration de enfoque en 7 días';
+    return '$duration de concentración en 7 días';
   }
 
   @override
@@ -4081,7 +4082,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get studyGoalOff => 'No';
 
   @override
-  String get focusDndTitle => 'No molestar durante el enfoque';
+  String get focusDndTitle => 'No molestar durante la concentración';
 
   @override
   String get focusDndHint => 'Se activa en cada sesión y se desactiva en el descanso';
@@ -4192,7 +4193,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get prayerReminders => 'Avisar en cada oración';
 
   @override
-  String get prayerPauseFocus => 'Pausar el enfoque al orar';
+  String get prayerPauseFocus => 'Pausar la sesión a la hora de la oración';
 
   @override
   String get prayerPauseFocusHint => 'La sesión se pausa; continúa después';
@@ -4278,7 +4279,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String widgetFocusUntil(String time) {
-    return 'Enfoque hasta las $time';
+    return 'Concentración hasta las $time';
   }
 
   @override
@@ -4289,7 +4290,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get faqMyDayA =>
-      'Aparece una vez al día en Inicio: ves las tareas de hoy, el próximo evento, los hábitos pendientes y las tarjetas por repasar, y empiezas una sesión de enfoque con un toque. Mantén pulsado el icono de la app para accesos rápidos o añade el widget a tu pantalla.';
+      'Aparece una vez al día en Inicio: ves las tareas de hoy, el próximo evento, los hábitos pendientes y las tarjetas por repasar, y empiezas una sesión de concentración con un toque. Mantén pulsado el icono de la app para accesos rápidos o añade el widget a tu pantalla.';
 
   @override
   String get faqTasksQ => '¿Cómo añado una tarea con recordatorio?';
@@ -4299,11 +4300,11 @@ class AppLocalizationsEs extends AppLocalizations {
       'Toca Nueva tarea en Inicio o + en Tareas. Escribe el título o díctalo con el micrófono y elige fecha, hora y recordatorio. Las tareas atrasadas aparecen primero.';
 
   @override
-  String get faqFocusQ => '¿Cómo funciona el temporizador de enfoque?';
+  String get faqFocusQ => '¿Cómo funciona el temporizador de concentración?';
 
   @override
   String get faqFocusA =>
-      'Elige Pomodoro, cuenta atrás o tiempo libre y pulsa Empezar; los descansos pueden seguir solos. En la pantalla de enfoque, bajo el plan de sesiones, eliges el sonido final y los sonidos naturales de cada sesión. No molestar durante el enfoque se activa en Ajustes.';
+      'Elige Pomodoro, cuenta atrás o tiempo libre y pulsa Empezar. Los descansos pueden comenzar automáticamente. En Concentración, debajo del plan de sesiones, puedes elegir el sonido de fin de sesión y los sonidos de la naturaleza que quieres escuchar. En Ajustes puedes activar No molestar durante la concentración.';
 
   @override
   String get faqSoundsQ => '¿Puedo mezclar sonidos naturales?';
@@ -4366,7 +4367,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get faqInsightsA =>
-      'Tu tiempo de enfoque, tareas terminadas y estudio por días y semanas, con sugerencias amables. Todo se calcula en tu teléfono.';
+      'Consulta cuánto tiempo dedicas a concentrarte y estudiar y cuántas tareas completas cada día y cada semana. También encontrarás sugerencias para mejorar. Todo se calcula en tu teléfono.';
 
   @override
   String get faqSpacesQ => '¿Dónde están todas las secciones?';
@@ -4387,7 +4388,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get faqPrayerA =>
-      'Elige tu ciudad en Ajustes → Horarios de oración. Se calculan en el teléfono con el método de ese lugar, y puedes cambiar el método y la escuela del Asr. Puedes recibir un aviso en cada oración y la sesión de enfoque se pausa.';
+      'Elige tu ciudad en Ajustes → Horarios de oración. Se calculan en el teléfono con el método de ese lugar, y puedes cambiar el método y la escuela del Asr. Puedes recibir un aviso en cada oración y la sesión de concentración se pausa.';
 
   @override
   String get faqPrivacyQ => '¿Dónde se guardan mis datos?';
@@ -4618,7 +4619,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get reportTitle => 'Informe mensual';
 
   @override
-  String get reportFocus => 'Tiempo de enfoque';
+  String get reportFocus => 'Tiempo de concentración';
 
   @override
   String reportSessions(int count) {
@@ -5206,7 +5207,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String engageShareAchievement(int minutes) {
-    return 'Acabo de completar una sesión de enfoque de $minutes minutos sin distracciones en Deep Focus 🎯\nTemporizador de estudio, tarjetas inteligentes y planificador sin conexión:';
+    return 'Acabo de completar una sesión de concentración de $minutes minutos sin distracciones en Deep Focus 🎯\nTemporizador de estudio, tarjetas inteligentes y planificador sin conexión:';
   }
 
   @override
@@ -5224,7 +5225,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get engageShareChallenge =>
-      'Reto de estudio de hoy: ¿cuántos minutos de enfoque puedes lograr? ⏱️🚀\nÚnete a mí en Deep Focus (temporizador y tarjetas gratis, sin conexión):';
+      'Reto de estudio de hoy: ¿cuántos minutos puedes concentrarte? ⏱️🚀\nÚnete a mí en Deep Focus (temporizador y tarjetas gratis, sin conexión):';
 
   @override
   String engageShareBadge(String badge) {
@@ -5237,7 +5238,7 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get engageBadgeFocus => '5 horas de enfoque';
+  String get engageBadgeFocus => '5 horas de concentración';
 
   @override
   String get engageBadgeCards => '100 tarjetas repasadas';
