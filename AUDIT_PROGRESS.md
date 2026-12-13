@@ -228,3 +228,18 @@ changed. Native speakers have not reviewed these words.
 | --- | --- | ---: | ---: | --- |
 | 24 | 77, 78, 79, 80, 81, 82, 83, 136 | 640 | 642 | Hotels, travel, work experience and appointment requests |
 | 25 | 42, 43, 44, 45, 46, 47, 48, 131 | 598 | 496 | Everyday greetings, polite disagreement, invitations and encouragement |
+| 26 | 33 | 29 | 18 | Hotel rooms, phone calls and meeting times |
+
+## Batch 26 · importer checks across all phrases
+
+Restored all 44 artificially shortened sentences before committing. Import and
+quality checks use the existing 120-character phrase limit for phrase topics.
+Individual terms retain their 48-character limit. Added a long-sentence import
+test and preserved natural Vietnamese repetitions and French reflexive forms.
+
+All 83,661 nonempty translations and Arabic hints in 144 phrase files passed
+individual text checks. Duplicate and concept checks still apply. Verified
+generator round trips and the CSV layout. The 47 corrections across 19 files
+include 18 in file 33, Macedonian script repairs and a seat-belt expression.
+Only file 33 gains meaning review, bringing the total to 244 chunks.
+No native speaker has reviewed these changes.

@@ -216,6 +216,10 @@ class AuditTests(unittest.TestCase):
     def test_reduplication_is_allowed_only_in_reduplicating_languages(self):
         self.assertEqual(quality.word_problems('chuồn chuồn', 'vi', 'Latn')[0], [])
         self.assertEqual(quality.word_problems('luôn luôn', 'vi', 'Latn')[0], [])
+        for phrase in ('Tôi có năm năm kinh nghiệm', 'Cứ từ từ'):
+            self.assertEqual(quality.word_problems(phrase, 'vi', 'Latn')[0], [])
+        for phrase in ('Tôi có năm năm năm kinh nghiệm', 'Cứ từ từ đi đi'):
+            self.assertTrue(quality.word_problems(phrase, 'vi', 'Latn')[0])
         self.assertIn('repeated word (degenerate text)', quality.word_problems('chuồn chuồn chuồn', 'vi', 'Latn')[0])
         self.assertIn('repeated word (degenerate text)', quality.word_problems('новый новый', 'ru', 'Cyrl')[0])
 

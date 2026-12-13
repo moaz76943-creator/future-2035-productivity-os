@@ -1,15 +1,70 @@
 """Offline round trips for the published phrase batches."""
 import csv
 import io
+import sys
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import Mock
 from unittest.mock import patch
 
 import w5
 from phrase_catalog import ROOT, catalog, modules, render, rows_for
 from phrase_columns import anchored
 
+sys.path.insert(0, str(ROOT / 'tool/ai/packs'))
+import hand
+import quality
+import rules
+
 
 class PhraseCatalogTests(unittest.TestCase):
+    def test_phrase_limits_do_not_relax_words_or_hide_unsafe_suffixes(self):
+        sentence = 'We are planning a picnic in the park tomorrow afternoon'
+        self.assertTrue(rules.term_problem(sentence, 'Latn'))
+        self.assertTrue(quality.word_problems(sentence, 'en', 'Latn')[0])
+        self.assertFalse(rules.term_problem(sentence, 'Latn', phrase=True))
+        self.assertFalse(quality.word_problems(sentence, 'en', 'Latn', phrase=True)[0])
+        for invalid in (sentence + '<', 'x' * 121):
+            self.assertTrue(rules.term_problem(invalid, 'Latn', phrase=True))
+            self.assertTrue(quality.word_problems(invalid, 'en', 'Latn', phrase=True)[0])
+        pack = {'items': {'phrases.home.example': sentence, 'home.room.example': sentence}}
+        errors = quality.audit_pack(pack, 'en', 'Latn', set(pack['items']))['errors']
+        self.assertEqual([key for key, _ in errors], ['home.room.example'])
+
+    def test_hand_import_preserves_long_sentences_only_for_phrases(self):
+        en = 'We are planning a picnic in the park tomorrow afternoon'
+        fr = 'Nous prévoyons un pique-nique au parc demain après-midi'
+        with TemporaryDirectory() as root:
+            folder = Path(root) / 'packs/hand'
+            folder.mkdir(parents=True)
+            with (folder / 'phrases_test.csv').open('w', encoding='utf8', newline='') as f:
+                writer = csv.writer(f)
+                writer.writerow(['branch', 'en', 'ar', 'fr'])
+                for topic in ('phrases.home', 'home.room'):
+                    writer.writerow([topic, en, 'نخطط لنزهة في الحديقة غدا بعد الظهر', fr])
+            agent = Mock(src=root, concepts={})
+            pack = {'items': {}}
+            agent.load_pack.return_value = pack
+            self.assertEqual(hand.import_concepts(agent), 1)
+            self.assertEqual(agent.concepts['phrases.home'][hand.concept_id(en)]['en'], en)
+            self.assertEqual(hand.run(agent, {'code': 'fr'}), 1)
+            self.assertEqual(pack['items'], {'phrases.home.' + hand.concept_id(en): fr})
+
+    def test_nonempty_hand_cells_pass_import_validation(self):
+        index = catalog()
+        for module in modules():
+            scripts = {'ar': 'Arab', **module.SCRIPT}
+            for i, row in enumerate(rows_for(module, index), 2):
+                for code, text in zip(['ar', *module.CODES], row[2:]):
+                    if not text:
+                        continue
+                    script = scripts[code]
+                    word = quality.normalize(text, code, script)
+                    reason = (rules.term_problem(word, script, phrase=True)
+                              or quality.word_problems(word, code, script, phrase=True)[0])
+                    self.assertFalse(reason, f'{module.__name__}:{i} {code} {reason}')
+
     def test_all_sources_match_csv_and_regenerate(self):
         index = catalog()
         found = set()

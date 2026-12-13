@@ -89,11 +89,14 @@ def emoji_ok(e):
     return True
 
 
-def concept_problem(cid, c, screened=True):
+PHRASE_LIMIT = 120
+
+
+def concept_problem(cid, c, screened=True, *, phrase=False):
     if not ID.match(cid):
         return 'bad id'
     en = str(c.get('en', '')).strip()
-    if not en or len(en) > 40 or '\n' in en:
+    if not en or len(en) > (PHRASE_LIMIT if phrase else 40) or '\n' in en:
         return 'bad English'
     if BANNED.search(en) or BANNED.search(str(c.get('note', ''))) or (screened and (screen(en) or screen(c.get('note', '')))):
         return 'not allowed'
@@ -102,9 +105,9 @@ def concept_problem(cid, c, screened=True):
     return None
 
 
-def term_problem(term, script, en=''):
+def term_problem(term, script, en='', *, phrase=False):
     t = str(term or '').strip()
-    if not t or len(t) > 48 or '\n' in t or '<' in t or '{' in t:
+    if not t or len(t) > (PHRASE_LIMIT if phrase else 48) or '\n' in t or '<' in t or '{' in t:
         return 'bad text'
     if script != 'Latn' and en and t.lower() == en.lower():
         return 'left in English'
@@ -297,7 +300,7 @@ def phrase_problem(text, script='Latn', en=''):
     """A phrase/sentence cell: -> reason or None. Stricter than term_problem (no brackets, digits, ellipsis,
     mixed scripts, explanatory tails); never raises, the caller quarantines."""
     t = str(text or '').strip()
-    if not t or len(t) > 120 or '\n' in t or '<' in t or '{' in t:
+    if not t or len(t) > PHRASE_LIMIT or '\n' in t or '<' in t or '{' in t:
         return 'bad text'
     if re.search(r'[()\[\]]|\.\.\.|…', t):
         return 'brackets or ellipsis'

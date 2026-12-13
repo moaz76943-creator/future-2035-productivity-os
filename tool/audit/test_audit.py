@@ -25,6 +25,14 @@ class AuditTest(TestCase):
         self.assertEqual({x[1] for x in result['findings'] if x[-1] == 'script'},
                          {'km', 'am', 'my', 'vi'})
 
+    def test_latin_lookalike_in_a_long_cyrillic_phrase(self):
+        raw = ('branch,en,mk\n'
+               'a,I do not know yet,Сè уште не знам\n'
+               'a,I do not know yet,Сѐ уште не знам\n'
+               'a,SIM card,SIM картичка\n')
+        self.assertEqual(self.check('hand/sample.csv', raw)['findings'],
+                         [[2, 'mk', 'vocabulary', 'script']])
+
     def test_invalid_format(self):
         for name, raw in [('test.csv', 'branch,en,id\na,"unfinished'),
                           ('test.json', '{"x":1,"x":2}'),

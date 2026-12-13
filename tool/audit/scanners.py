@@ -145,13 +145,14 @@ class Content:
             issue('family-review')
         if lang != 'en' and en and en.casefold() == value.casefold():
             issue('english-copy')
-        want = rules.SCRIPTS.get(self.scripts.get(lang))
+        script = self.scripts.get(lang)
+        want = rules.SCRIPTS.get(script)
         if want:
             letters = [c for c in value if c.isalpha() and unicodedata.category(c) != 'Lm']
             foreign = [c for c in letters if not unicodedata.name(c, '').startswith(want)]
             if 0 < len(foreign) < len(letters) and all('A' <= c <= 'Z' for c in foreign):
                 return
-            if foreign and (len(foreign) > len(letters) / 10 or any(
+            if foreign and (script == 'Cyrl' or len(foreign) > len(letters) / 10 or any(
                     unicodedata.name(c, '').startswith(('GREEK', 'CYRILLIC', 'HEBREW'))
                     for c in foreign)):
                 issue('script')

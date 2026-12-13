@@ -99,7 +99,7 @@ REDUPLICATING = {'vi', 'id', 'ms', 'fil', 'tl', 'sw', 'th', 'km', 'my', 'lo', 'j
                  'pa', 'gu', 'mr', 'ne', 'ta', 'te', 'kn', 'ml', 'si', 'fa', 'tr', 'ja', 'ko', 'zh', 'zh_Hant'}
 
 
-def word_problems(word, code, script, trusted=False):
+def word_problems(word, code, script, trusted=False, *, phrase=False):
     """(errors, warnings) for one word. Errors are certain defects (the word is quarantined and
     redone); warnings are only reported. `trusted` = the user's own list word (long phrases and
     Latin letters only warn); `script` None = a language the app has no script table for."""
@@ -113,13 +113,20 @@ def word_problems(word, code, script, trusted=False):
     # reduplication is a normal word-building device in many languages (vi chuồn chuồn, id laba-laba as
     # 'laba laba', hi धीरे धीरे, ...): exactly two identical tokens pass there; anything longer is degenerate
     redup_ok = code in REDUPLICATING and len(tokens) == 2 and tokens[0] == tokens[1]
-    if not redup_ok and any(a == b and len(a) > 1 for a, b in zip(tokens, tokens[1:])) \
-            or any(tokens.count(t) >= 3 for t in set(tokens)):
+    # In Vietnamese "năm năm" means five years and "từ từ" means slowly.
+    # Both can occur inside a sentence. Still reject triples and other repeats.
+    pairs = {a for a, b in zip(tokens, tokens[1:]) if a == b and len(a) > 1}
+    if code == 'vi':
+        pairs.difference_update({'năm', 'từ'})
+    if phrase and code == 'fr' and len(tokens) > 2:
+        pairs.difference_update({'nous', 'vous'})
+    if (pairs and not redup_ok) or any(tokens.count(t) >= 3 for t in set(tokens)):
         errors.append('repeated word (degenerate text)')
-    if len(w) > 48:
-        (warns if trusted else errors).append('longer than 48 characters')
+    limit = rules.PHRASE_LIMIT if phrase else 48
+    if len(w) > limit:
+        (warns if trusted else errors).append(f'longer than {limit} characters')
     if script:
-        problem = rules.term_problem(w[:48], script)
+        problem = rules.term_problem(w[:limit], script, phrase=phrase)
         if problem and problem != 'bad text':
             errors.append(problem)
         if script != 'Latn' and _LATIN.search(w):
@@ -136,7 +143,8 @@ def audit_pack(pack, code, script, concept_keys):
     out = {'errors': [], 'warnings': []}
     seen = {}
     for key, word in pack.get('items', {}).items():
-        errs, warns = word_problems(word, code, script, trusted=key not in concept_keys)
+        errs, warns = word_problems(word, code, script, trusted=key not in concept_keys,
+                                    phrase=key.startswith('phrases.'))
         out['errors'] += [(key, e) for e in errs]
         out['warnings'] += [(key, w) for w in warns]
         branch = '.'.join(key.split('.')[:2])

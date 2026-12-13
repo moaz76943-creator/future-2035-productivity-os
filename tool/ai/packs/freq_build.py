@@ -30,15 +30,15 @@ FRESH = False          # --fresh: a word the language already has anywhere is no
 REPO = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..'))
 
 
-def word_ok(word, lang, root=REPO):
+def word_ok(word, lang, root=REPO, *, phrase=False):
     """None when fine, else the reason. Uses the project's own checks and the script from languages.json."""
     w = word.strip()
     if not w:
         return 'empty'
-    if len(w.split()) > MAX_WORDS:
+    if len(w.split()) > (14 if phrase else MAX_WORDS):
         return 'not a short term'
     script = (rep.languages(root).get(lang) or {}).get('script')
-    errs, _ = quality.word_problems(w, lang, script)
+    errs, _ = quality.word_problems(w, lang, script, phrase=phrase)
     if errs:
         return errs[0]
     if lang == 'ar' and rules.BANNED_AR.search(w):
@@ -82,24 +82,28 @@ def build(rows_files, langs, branch, root=REPO, held=None, verify_words=False, t
                 if hand.concept_id(en) in seen:
                     rej[('-', 'duplicate in topic')] += 1
                     continue
-                if freq_candidates.TOPIC.match(en) or rules.concept_problem(hand.concept_id(en), {'en': en}):
+                topic = parts[2 + len(langs)].strip() if len(parts) > 2 + len(langs) else ''
+                topic = topic or branch
+                phrase = topic.startswith('phrases.')
+                if freq_candidates.TOPIC.match(en) or rules.concept_problem(hand.concept_id(en), {'en': en}, phrase=phrase):
                     rej[('-', 'English concept blocked')] += 1
-                    hold(held, 'concept', '-', parts[2 + len(langs)].strip() if len(parts) > 2 + len(langs) else branch, en, en,
+                    hold(held, 'concept', '-', topic, en, en,
                          'screen: ' + (rules.screen(en) or 'content rules'))
                     continue
-                if word_ok(cells['ar'], 'ar', root):
-                    rej[('ar', word_ok(cells['ar'], 'ar', root))] += 1
-                    hold(held, 'word', 'ar', branch, en, cells['ar'], word_ok(cells['ar'], 'ar', root))
+                why = word_ok(cells['ar'], 'ar', root, phrase=phrase)
+                if why:
+                    rej[('ar', why)] += 1
+                    hold(held, 'word', 'ar', topic, en, cells['ar'], why)
                     continue            # the Arabic pivot is required for a shared concept
-                row = {'branch': parts[2 + len(langs)].strip() if len(parts) > 2 + len(langs) and parts[2 + len(langs)].strip() else branch, 'en': en, 'ar': cells['ar']}
+                row = {'branch': topic, 'en': en, 'ar': cells['ar']}
                 if FRESH and db is not None and db.execute('SELECT 1 FROM words WHERE lang=? AND norm=? LIMIT 1', ('ar', wordindex.norm(cells['ar']))).fetchone():
                     row['ar'] = ''      # --fresh: the Arabic word already exists (it only served as the pivot), no duplicate row
                 for lg in langs:
                     if cells[lg] and db is not None and db.execute('select 1 from words where lang=? and en=? limit 1', (lg, en)).fetchone():
                         cells[lg] = ''      # this language already has the concept: add only, never replace
                         rej[(lg, 'concept already in the language')] += 1
-                    why = word_ok(cells[lg], lg, root) if cells[lg] else 'empty'
-                    if not why and ' ' in cells[lg] and not ALLOW_SPACES:
+                    why = word_ok(cells[lg], lg, root, phrase=phrase) if cells[lg] else 'empty'
+                    if not why and ' ' in cells[lg] and not (phrase or ALLOW_SPACES):
                         why = 'not a single word'      # owner rule: one word per cell
                     if not why and FRESH and db is not None and db.execute(
                             'SELECT 1 FROM words WHERE lang=? AND norm=? LIMIT 1', (lg, wordindex.norm(cells[lg]))).fetchone():

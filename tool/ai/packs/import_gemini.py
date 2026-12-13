@@ -5,8 +5,9 @@ blank.txt lines: lang|english   (cells I judged doubtful; they are skipped and m
 Writes OUT_DIR/in.txt + OUT_DIR/plan.tsv, then run (ONCE per NAME, rebuild the index first):
   python3 tool/ai/packs/fill_lines.py LANGS OUT_DIR/plan.tsv OUT_DIR/in.txt OUT_DIR
   python3 tool/ai/packs/freq_build.py fill . NAME LANGS OUT_DIR/plan_new.tsv OUT_DIR/fill_new.tsv --phrases --fresh
-Checks: row length, 48 chars, no '?', no brackets, script of each language."""
+Checks: row length, 48 chars for words or 120 for phrase topics, no '?', no brackets, script of each language."""
 import csv, glob, os, re, sys, unicodedata, collections
+import rules
 name, pat, out = sys.argv[1:4]
 bl = set(tuple(l.strip().split('|', 1)) for l in open(sys.argv[4], encoding='utf-8')) if len(sys.argv) > 4 else set()
 os.makedirs(out, exist_ok=True)
@@ -22,7 +23,8 @@ for p in sorted(glob.glob(pat)):
             v = v.strip()
             if not v or v == 'SKIP' or (l, en) in bl: continue
             why = None
-            if len(v) > 48 or '?' in v or '؟' in v or re.search(r'[()\[\]/]', v): why = 'format'
+            limit = rules.PHRASE_LIMIT if r[2].strip().startswith('phrases.') else 48
+            if len(v) > limit or '?' in v or '؟' in v or re.search(r'[()\[\]/]', v): why = 'format'
             elif l in RNG and any(c.isalpha() and not RNG[l][0] <= ord(c) <= RNG[l][1] for c in v): why = 'script'
             if why: bad.append((l, en, v, why)); continue
             by[en][l] = v.replace(';', ',').replace('=', '-')

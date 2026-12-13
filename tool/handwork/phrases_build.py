@@ -54,7 +54,9 @@ for code in ['ar'] + m.CODES:
         k = f"{r[0]}.{hand.concept_id(r[1])}"
         cell = r[2] if code == 'ar' else r[3 + m.CODES.index(code)]
         if cell and k not in got:
-            why = rules.term_problem(quality.normalize(cell, code, script), script) or quality.word_problems(cell, code, script)[0] or 'duplicate/filter'
+            word = quality.normalize(cell, code, script)
+            why = (rules.term_problem(word, script, phrase=True)
+                   or quality.word_problems(word, code, script, phrase=True)[0] or 'duplicate/filter')
             print('  REJ', code, r[1], '->', cell, why)
         words = len(cell.split())
         if cell and script in ('Latn', 'Cyrl', 'Grek') and words > 7:

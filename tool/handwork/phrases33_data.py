@@ -14,17 +14,17 @@ Kiek tai kainuoja
 Staliuką dviem, prašau
 Mes turime rezervaciją
 Ar jame yra pieno
-Kaip toli tai
+Ar tai toli
 Vieną bilietą, prašau
-Kada pusryčiai
-Kambarys per triukšmingas
+Kelintą valandą pusryčiai
+Kambaryje per daug triukšmo
 Kalbėkite lėčiau, prašau
 Man negera
 Nuo vakar karščiuoju
 Iškvieskite gydytoją
 Iškvieskite greitąją pagalbą, prašau
 Kažkas sužeistas
-Alio, kas čia
+Alio, kas skambina
 Luktelėkite, prašau
 Ačiū už žinutę
 Pasimatysime ten
@@ -46,14 +46,14 @@ Vai tajā ir piens
 Cik tālu tas ir
 Vienu biļeti, lūdzu
 Cikos ir brokastis
-Istaba ir pārāk skaļa
+Istabā ir pārāk trokšņaini
 Runājiet lēnāk, lūdzu
 Es jūtos slikti
 Kopš vakardienas man ir drudzis
 Izsauciet ārstu
 Izsauciet ātro palīdzību, lūdzu
 Kāds ir ievainots
-Hallo, kas tur ir
+Hallo, kas zvana
 Lūdzu, uzgaidiet brīdi
 Paldies par ziņu
 Tiksimies tur
@@ -75,10 +75,10 @@ Kas selles on piima
 Kui kaugel see on
 Üks pilet, palun
 Mis kell on hommikusöök
-Tuba on liiga lärmakas
+Toas on liiga lärmakas
 Rääkige palun aeglasemalt
 Mul pole hea olla
-Mul on olnud eile saati palavik
+Mul on eilsest saadik palavik
 Kutsuge arst
 Kutsuge palun kiirabi
 Keegi on viga saanud
@@ -98,13 +98,13 @@ Ek weet nog nie
 Goeiemôre almal
 Dankie dat julle gekom het
 Hoeveel kos dit
-Een tafel vir twee, asseblief
+'n Tafel vir twee, asseblief
 Ons het 'n bespreking
 Bevat dit melk
 Hoe ver is dit
 Een kaartjie, asseblief
 Hoe laat is ontbyt
-Die kamer is te raserig
+Daar is te veel geraas in die kamer
 Praat asseblief stadiger
 Ek voel nie goed nie
 Ek het sedert gister koors
@@ -116,7 +116,7 @@ Wag asseblief 'n oomblik
 Dankie vir jou boodskap
 Sien jou daar
 Dankie vir die uitnodiging
-Kom ons ontmoet om ses
+Kom ons ontmoet mekaar om sesuur
 Dit is warm vandag
 Dit gaan reën
 Die weer verander""",
@@ -162,7 +162,7 @@ Sadrži li mlijeko
 Koliko je daleko
 Jednu kartu, molim
 U koliko sati je doručak
-Soba je preglasna
+U sobi je previše buke
 Govorite sporo, molim
 Ne osjećam se dobro
 Imam temperaturu od jučer
@@ -191,7 +191,7 @@ A përmban qumësht
 Sa larg është
 Një biletë, ju lutem
 Në çfarë ore është mëngjesi
-Dhoma është shumë e zhurmshme
+Ka shumë zhurmë në dhomë
 Flisni ngadalë, ju lutem
 Nuk ndihem mirë
 Kam ethe që nga dje
@@ -210,7 +210,7 @@ Moti po ndryshon""",
 'mk': """Тука е убаво
 Ви благодарам за чекањето
 Во ред е
-Сè уште не знам
+Сѐ уште не знам
 Добро утро на сите
 Ви благодарам што дојдовте
 Колку чини ова
@@ -243,13 +243,13 @@ Moti po ndryshon""",
 Добрай раніцы ўсім
 Дзякуй, што прыйшлі
 Колькі гэта каштуе
-Столік на двух, калі ласка
+Столік на дваіх, калі ласка
 У нас ёсць браніраванне
 Ці ёсць у гэтым малако
-Як далёка гэта
+Ці далёка да гэтага месца
 Адзін квіток, калі ласка
-Калі сняданак
-Пакой занадта шумны
+А якой гадзіне сняданак
+У нумары занадта шумна
 Размаўляйце павольней, калі ласка
 Мне дрэнна
 У мяне тэмпература з учорашняга дня
