@@ -11,3 +11,6 @@
 ## English
 Standalone, review-only supplement. Existing live packs and application code are not modified.
 Each language file is keyed by exact app concept IDs: proposed reviewed additions in `verified_additions`, raw exact-key gaps requiring more review in `unknown_or_pending`. A raw key gap may already be expressed under another key. The seed prioritizes practical everyday terms, not measured corpus frequency. Only native-language review should authorize ingestion. Keep exact-key and normalized-lexeme duplicate checks when extending the supplement.
+
+## حزم المفردات المستخدمة في التطبيق
+إعدادات هذه النسخة تعرض 71 خيارًا للغات، وتعتمد 67 ملف مفردات مختلفًا. يلخّص `app-pack-coverage.tsv` ملفات التطبيق الفعلية بدل عدّ كل ملفات المصدر. الصفر لا يعني اكتمال اللغة؛ ومفاتيح الانتظار ليست وحدها دليلًا على نقص الترجمة. لا تُدمج هذه الإضافات تلقائيًا.
