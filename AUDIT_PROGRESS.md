@@ -316,3 +316,11 @@ guidance. Checked the layout of every changed ARB and all 71 effective
 locales. All full translations now have a contextual review of keys 1–127.
 The ledger records 140 of 888 ARB chunks. The next group begins with
 focusSessionSummary and continues into task and project controls.
+
+## Batch 36 · tasks, recurrence and calendar
+
+Compared English chunks 3–4 and chunk 2 for de, es, fr, it, nl and pt.
+Verified 52 edits including two regional overlays. Weekday recurrence
+explicitly covers Monday to Friday. Timer accessibility labels avoid
+assuming the formatted duration is plural. All 71 locales passed the
+localization check. ARB meaning review is at 148 of 888.
