@@ -479,3 +479,9 @@ note selection and time estimates with
 their implementations. Consent can be remembered for a provider. Scoped
 restore and deletion warnings to Deep Focus data on the device.
 Verified all 71 locales. ARB meaning review is at 284 of 888.
+
+## Batch 60 · Clarify estimate labels, note sharing and deletion in four translations
+
+Reviewed chunk 4 for af, ca, gl, ro. Separated estimated task duration from measured focus time.
+Corrected literal free-time messages and specified what a summary sends.
+Verified all 71 locales. ARB meaning review is at 288 of 888.
