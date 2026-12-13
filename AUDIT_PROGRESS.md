@@ -365,3 +365,10 @@ Reviewed chunk 2 for bs, cs, hr, pl, sk, sl and sr. Checked the units
 beside the interval selector, task state announcements and project totals.
 Clarified completion actions and removed gender assumptions from duration
 summaries. Verified all 71 locales. ARB meaning review is at 182 of 888.
+
+## Batch 43 · dates and recorded time
+
+Reviewed chunk 2 for az, el, eu, hu, kk, ky, sq, tr and uz. Clarified
+session discard actions, estimated versus recorded time, task completion
+announcements and recurrence dates. Verified all 71 locales. ARB meaning
+review is at 191 of 888.
