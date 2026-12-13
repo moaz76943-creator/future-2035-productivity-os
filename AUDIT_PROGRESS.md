@@ -1,0 +1,41 @@
+# Deep Focus audit on claude-dev
+
+No native speaker has reviewed the words in this audit. Meaning review below means
+a contextual comparison by the agent. Machine checks alone cannot verify accuracy.
+
+## Reproduce and resume
+
+Run `python3 tool/audit/run.py` from the project root. Use `--full` to rebuild the
+local cache or `--strict` to exit nonzero for any review hint. The default exits
+nonzero on unreadable formats or stale review entries. Run the regression cases
+with `python3 -m unittest discover -s tool/audit`. Only Python's standard library
+and the project's own offline rules are required.
+
+Each completed file gets an atomic checkpoint under ignored `.audit/cache/`.
+Restarting verifies content and scanner dependencies before reusing it. The
+ignored `.audit/progress.csv` lists file totals, machine status and meaning status.
+`.audit/pending_review.csv` lists coordinates and rule names. CSV positions count
+logical records including the header. JSON positions count top-level entries or
+built pack items. Source positions are line numbers. A hint calls for inspection,
+including legitimate loanwords, intentional spacing and guarded nullable values.
+
+For a fully meaning-reviewed chunk only, add its path, 1-based chunk number and
+12-character SHA-256 prefix from progress.csv to `tool/audit/reviewed.tsv`
+(tab-separated, no header). Chunks cover 128 logical records, excluding the CSV
+header. The digest includes the header or corresponding English ARB source.
+Changed chunks revert to pending. Never promote a whole file after a spot check.
+Keep the large reports local.
+
+## Batch 1 · baseline
+
+Started from 45e70b39. Scanned app, tests, Android sources, tooling, locale
+resources and vocabulary, excluding generated Dart. The full scan followed by
+the test-file rescan covered 2,779 files, 685,858 CSV records and 7,879 data
+chunks. 1,698 files passed without hints. 1,081 need triage. No format failures.
+No chunks meaning-reviewed yet.
+
+Of 225,265 hints, 210,438 concern legacy pronunciation fields exclusively in
+immutable packs/backup snapshots. No populated pronunciation columns found in
+live CSVs. Keep those snapshots out of live imports. Existing oversized Python
+sources include historical data modules. All new audit files are under 400 lines.
+Flutter and Dart are unavailable locally.
