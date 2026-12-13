@@ -291,3 +291,11 @@ Reviewed chunk 1 for el, et, eu, hu, lt, lv and sq. Verified 60 edits,
 including the Estonian data safety message, Lithuanian concentration labels
 and Albanian unpin action. All 71 locales passed structural checks.
 ARB meaning review is at 118 of 888.
+
+## Batch 33 · deadlines and timers
+
+Reviewed chunk 1 for az, hy, ka, kk, ky, mn, sw, tr and uz. Verified
+97 changes, including the incomplete Mongolian required-field message,
+the Turkish study reminder and the difference between a Swahili countdown
+and stopwatch. All 71 locales passed structural checks. ARB meaning review
+is at 127 of 888.
