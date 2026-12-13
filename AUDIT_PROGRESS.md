@@ -299,3 +299,11 @@ Reviewed chunk 1 for az, hy, ka, kk, ky, mn, sw, tr and uz. Verified
 the Turkish study reminder and the difference between a Swahili countdown
 and stopwatch. All 71 locales passed structural checks. ARB meaning review
 is at 127 of 888.
+
+## Batch 34 · overdue dates and card review
+
+Reviewed chunk 1 for bn, fa, gu, hi, mr, ne, pa and ur. Verified 82 edits.
+Zero overdue tasks no longer prompts the user to start the most important
+one in Gujarati or Punjabi. Hindi and Urdu distinguish cards scheduled for
+review from payment deadlines. Structural checks passed for all 71 locales.
+ARB meaning review is at 135 of 888.
