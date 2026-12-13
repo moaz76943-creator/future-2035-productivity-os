@@ -205,3 +205,4 @@ and byte-for-byte regeneration.
 | Batch | Locales | Labels changed | Examples |
 | --- | --- | ---: | --- |
 | 14 | ru, uk, be, pl, cs, sk | 239 | Baked goods, professions, asking for a table and expressions of time |
+| 15 | hr, bs, sr, sl, bg, mk | 261 | Jobs, restaurant requests, polite speech and feeling unwell |
