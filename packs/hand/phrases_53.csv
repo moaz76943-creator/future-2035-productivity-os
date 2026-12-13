@@ -2,7 +2,7 @@ branch,en,ar,id,ms,vi,ca,hr,sk
 phrases.smalltalk,how is work going,كيف يسير العمل,Bagaimana pekerjaannya,Bagaimana kerja,Công việc thế nào,Com va la feina,Kako ide posao,Ako ide práca
 phrases.smalltalk,how is the family,كيف حال العائلة,Bagaimana kabar keluarga,Apa khabar keluarga,Gia đình bạn thế nào,Com està la família,Kako je obitelj,Ako sa má rodina
 phrases.smalltalk,do you live nearby,هل تسكن قريبًا,Apakah kamu tinggal di dekat sini,Adakah anda tinggal berdekatan,Bạn sống gần đây à,Vius a prop,Živiš li u blizini,Bývaš nablízku
-phrases.smalltalk,how was the traffic today,كيف كان الزحام اليوم,Bagaimana lalu lintas hari ini,Bagaimana lalu lintas hari ini,Hôm nay giao thông thế nào,Com estava el trànsit avui,Kakav je bio promet danas,Aká bola dnes premávka
+phrases.smalltalk,how was the traffic today,كيف كانت حركة المرور اليوم,Bagaimana lalu lintas hari ini,Bagaimana lalu lintas hari ini,Hôm nay giao thông thế nào,Com estava el trànsit avui,Kakav je bio promet danas,Aká bola dnes premávka
 phrases.smalltalk,have you been here before,هل زرت هذا المكان من قبل,Apakah kamu pernah ke sini sebelumnya,Pernahkah anda ke sini sebelum ini,Bạn đã từng đến đây chưa,Has vingut mai aquí,,
 phrases.smalltalk,I know what you mean,أفهم ما تقصد,Saya mengerti maksudmu,Saya faham maksud anda,Tôi hiểu ý bạn,Entenc què vols dir,Razumijem što misliš,"Chápem, čo tým myslíš"
 phrases.time_plans,what is today's date,ما تاريخ اليوم,Tanggal berapa hari ini,Tarikh berapa hari ini,Hôm nay là ngày mấy,Quina data és avui,Koji je danas datum,Koľkého je dnes
@@ -10,7 +10,7 @@ phrases.time_plans,I will be right back,سأعود حالًا,Saya segera kembal
 phrases.time_plans,how long will it take,كم سيستغرق ذلك,Berapa lama waktu yang dibutuhkan,Berapa lama ia akan mengambil masa,Sẽ mất bao lâu,Quant de temps tardarà,Koliko će to trajati,Ako dlho to bude trvať
 phrases.time_plans,are you free tomorrow,هل لديك وقت غدًا,Apakah kamu senggang besok,Adakah anda lapang esok,Ngày mai bạn rảnh không,Tens temps demà,Imaš li vremena sutra,Máš zajtra čas
 phrases.time_plans,as soon as possible,في أقرب وقت ممكن,Secepat mungkin,Secepat mungkin,Càng sớm càng tốt,Tan aviat com sigui possible,Što prije,Čo najskôr
-phrases.time_plans,what day is it today,أي يوم اليوم,Hari apa sekarang,Hari apakah hari ini,Hôm nay là thứ mấy,Quin dia és avui,Koji je danas dan,Aký je dnes deň
+phrases.time_plans,what day is it today,أي يوم من الأسبوع اليوم,Hari apa sekarang,Hari apakah hari ini,Hôm nay là thứ mấy,Quin dia és avui,Koji je danas dan,Aký je dnes deň
 phrases.time_plans,it is half past three,الساعة الثالثة والنصف,Sekarang pukul setengah empat,Sekarang pukul tiga setengah,Bây giờ là ba giờ rưỡi,Són dos quarts de quatre,Pola četiri je,Je pol štvrtej
 phrases.time_plans,it takes about twenty minutes,يستغرق نحو عشرين دقيقة,Butuh sekitar dua puluh menit,Ia mengambil masa kira-kira dua puluh minit,Mất khoảng hai mươi phút,Triga uns vint minuts,Traje oko dvadeset minuta,Trvá to asi dvadsať minút
 phrases.time_plans,what time does it open,متى يفتح,Jam berapa buka,Pukul berapa ia dibuka,Mấy giờ mở cửa,A quina hora obre,U koliko sati otvara,O koľkej to otvára
@@ -38,7 +38,7 @@ phrases.eat_table,please close the window,أغلق النافذة من فضلك,
 phrases.eat_table,are these vegetables organic,هل هذه الخضروات عضوية,Apakah sayuran ini organik,Adakah sayur ini organik,Rau này có phải hữu cơ không,Aquestes verdures són ecològiques,Je li ovo povrće organsko,Je táto zelenina bio
 phrases.eat_table,please set the table,جهزوا المائدة من فضلكم,Tolong siapkan meja,Tolong sediakan meja,Làm ơn dọn bàn ăn,"Posa la taula, si us plau","Postavi stol, molim","Prestri stôl, prosím"
 phrases.eat_diet,do you have vegetarian options,هل لديكم خيارات نباتية,Apakah ada pilihan vegetarian,Adakah ada pilihan vegetarian,Có món chay không,Teniu opcions vegetarianes,Imate li vegetarijanskih jela,Máte vegetariánske jedlá
-phrases.shop_find,this is out of stock,هذا غير متوفر,Ini sudah habis,Ini sudah habis,Món này hết hàng rồi,Això està esgotat,Ovo je rasprodano,Toto nie je na sklade
+phrases.shop_find,this is out of stock,نفدت الكمية من هذا المنتج,Ini sudah habis,Ini sudah habis,Món này hết hàng rồi,Això està esgotat,Ovo je rasprodano,Toto nie je na sklade
 phrases.shop_find,where is the dairy aisle,أين قسم الألبان,Di mana bagian produk susu,Di mana bahagian produk tenusu,Quầy sữa ở đâu,On és la secció de làctics,Gdje je odjel mliječnih proizvoda,Kde je oddelenie mliečnych výrobkov
 phrases.shop_find,check the expiration date,تحقق من تاريخ الصلاحية,Periksa tanggal kedaluwarsa,Semak tarikh luput,Hãy kiểm tra hạn sử dụng,Comprova la data de caducitat,Provjeri rok trajanja,Skontroluj dátum spotreby
 phrases.shop_find,is this fruit fresh,هل هذه الفاكهة طازجة,Apakah buah ini segar,Adakah buah ini segar,Trái cây này có tươi không,Aquesta fruita és fresca,Je li ovo voće svježe,Je toto ovocie čerstvé
@@ -50,11 +50,11 @@ phrases.shop_price,can I pay in cash,هل يمكنني الدفع نقدًا,Bol
 phrases.shop_price,what is your return policy,ما سياسة الإرجاع لديكم,Bagaimana kebijakan pengembalian Anda,Apakah dasar pemulangan anda,Chính sách đổi trả của bạn thế nào,Quina és la vostra política de devolucions,Kakva je vaša politika povrata,Aké sú vaše podmienky vrátenia
 phrases.shop_price,can I renew the contract,هل يمكنني تجديد العقد,Bisakah saya memperpanjang kontrak,Boleh saya perbaharui kontrak,Tôi có thể gia hạn hợp đồng không,Puc renovar el contracte,Mogu li produljiti ugovor,Môžem predĺžiť zmluvu
 phrases.shop_price,is that your final offer,هل هذا عرضك الأخير,Apakah itu penawaran terakhir Anda,Adakah itu tawaran terakhir anda,Đó có phải là đề nghị cuối cùng không,És aquesta la vostra última oferta,Je li to vaša konačna ponuda,Je to vaša posledná ponuka
-phrases.shop_price,could you meet me halfway,هل يمكننا الالتقاء في المنتصف,Bisakah kita bertemu di tengah,Bolehkah kita bertemu di tengah,Chúng ta gặp nhau ở giữa được không,Ens podem trobar a mig camí,Možemo li se naći na pola puta,Mohli by sme sa stretnúť na pol ceste
-phrases.shop_price,think about the long-term benefits,فكر في الفوائد بعيدة المدى,Pikirkan manfaat jangka panjang,Fikirkan faedah jangka panjang,Hãy nghĩ đến lợi ích lâu dài,Pensa en els beneficis a llarg termini,Razmisli o dugoročnim prednostima,Mysli na dlhodobé výhody
+phrases.shop_price,could you meet me halfway,هل يمكنك التنازل قليلًا لنتفق,Bisakah kita bertemu di tengah,Bolehkah kita bertemu di tengah,Chúng ta gặp nhau ở giữa được không,Ens podem trobar a mig camí,Možemo li se naći na pola puta,Mohli by sme sa stretnúť na pol ceste
+phrases.shop_price,think about the long-term benefits,فكّر في المزايا على المدى البعيد,Pikirkan manfaat jangka panjang,Fikirkan faedah jangka panjang,Hãy nghĩ đến lợi ích lâu dài,Pensa en els beneficis a llarg termini,Razmisli o dugoročnim prednostima,Mysli na dlhodobé výhody
 phrases.shop_price,that sounds fair to me,يبدو ذلك عادلًا,Kedengarannya adil,Kedengaran adil,Nghe có vẻ công bằng,Em sembla just,Zvuči pošteno,Znie to spravodlivo
 phrases.shop_price,we have a deal,اتفقنا,Sepakat,Setuju,Chốt nhé,Tracte fet,Dogovoreno,Platí
-phrases.shop_price,it is a win-win situation,إنه وضع مربح للجميع,Ini situasi yang menguntungkan semua pihak,Ini keadaan yang menguntungkan kedua-dua pihak,Đây là tình huống đôi bên cùng có lợi,És una situació on tothom guanya,To je situacija u kojoj svi dobivaju,Je to výhodné pre obe strany
+phrases.shop_price,it is a win-win situation,هذا في مصلحة الطرفين,Ini situasi yang menguntungkan semua pihak,Ini keadaan yang menguntungkan kedua-dua pihak,Đây là tình huống đôi bên cùng có lợi,És una situació on tothom guanya,To je situacija u kojoj svi dobivaju,Je to výhodné pre obe strany
 phrases.shop_price,I am open to suggestions,أرحب بالاقتراحات,Saya terbuka untuk saran,Saya terbuka kepada cadangan,Tôi sẵn sàng nghe góp ý,Accepto suggeriments,Prihvaćam prijedloge,Prijímam návrhy
 phrases.shop_price,that works for me,هذا مناسب لي,Itu cocok untuk saya,Itu sesuai dengan saya,Cách đó ổn với tôi,Em va bé,To mi odgovara,Vyhovuje mi to
 phrases.shop_try,where are the fitting rooms,أين غرف القياس,Di mana ruang ganti,Di mana bilik persalinan,Phòng thử đồ ở đâu,On són els emprovadors,Gdje su kabine za probu,Kde sú skúšobné kabíny

@@ -2,7 +2,7 @@ branch,en,ar,pl,tr,uk,cs,sv
 phrases.smalltalk,how is work going,كيف يسير العمل,Jak idzie praca,İşler nasıl gidiyor,Як іде робота,Jak jde práce,Hur går jobbet
 phrases.smalltalk,how is the family,كيف حال العائلة,Jak się miewa rodzina,Ailen nasıl,Як родина,Jak se má rodina,Hur mår familjen
 phrases.smalltalk,do you live nearby,هل تسكن قريبًا,Mieszkasz w pobliżu,Yakınlarda mı yaşıyorsun,Ти живеш поблизу,Bydlíš poblíž,Bor du i närheten
-phrases.smalltalk,how was the traffic today,كيف كان الزحام اليوم,Jak dziś były korki,Bugün trafik nasıldı,Які сьогодні затори,Jaký byl dnes provoz,Hur var trafiken i dag
+phrases.smalltalk,how was the traffic today,كيف كانت حركة المرور اليوم,Jak dziś były korki,Bugün trafik nasıldı,Які сьогодні затори,Jaký byl dnes provoz,Hur var trafiken i dag
 phrases.smalltalk,have you been here before,هل زرت هذا المكان من قبل,,Daha önce buraya geldin mi,,,Har du varit här förut
 phrases.smalltalk,I know what you mean,أفهم ما تقصد,"Rozumiem, co masz na myśli",Ne demek istediğini anlıyorum,"Я розумію, що ти маєш на увазі","Chápu, co tím myslíš",Jag förstår vad du menar
 phrases.time_plans,what is today's date,ما تاريخ اليوم,Jaka dziś data,Bugün ayın kaçı,Яке сьогодні число,Kolikátého je dnes,Vilket datum är det i dag
@@ -10,7 +10,7 @@ phrases.time_plans,I will be right back,سأعود حالًا,Zaraz wracam,Hemen
 phrases.time_plans,how long will it take,كم سيستغرق ذلك,Ile to potrwa,Ne kadar sürer,Скільки це займе,Jak dlouho to bude trvat,Hur lång tid tar det
 phrases.time_plans,are you free tomorrow,هل لديك وقت غدًا,Masz jutro czas,Yarın müsait misin,Маєш час завтра,Máš zítra čas,Har du tid i morgon
 phrases.time_plans,as soon as possible,في أقرب وقت ممكن,Jak najszybciej,En kısa zamanda,Якнайшвидше,Co nejdřív,Så snart som möjligt
-phrases.time_plans,what day is it today,أي يوم اليوم,Jaki dziś dzień,Bugün günlerden ne,Який сьогодні день,Jaký je dnes den,Vilken dag är det i dag
+phrases.time_plans,what day is it today,أي يوم من الأسبوع اليوم,Jaki dziś dzień,Bugün günlerden ne,Який сьогодні день,Jaký je dnes den,Vilken dag är det i dag
 phrases.time_plans,it is half past three,الساعة الثالثة والنصف,Jest wpół do czwartej,Saat üç buçuk,Пів на четверту,Je půl čtvrté,Klockan är halv fyra
 phrases.time_plans,it takes about twenty minutes,يستغرق نحو عشرين دقيقة,To trwa około dwudziestu minut,Yaklaşık yirmi dakika sürer,Це займає близько двадцяти хвилин,Trvá to asi dvacet minut,Det tar ungefär tjugo minuter
 phrases.time_plans,what time does it open,متى يفتح,O której to otwierają,Ne zaman açılıyor,О котрій це відкривається,V kolik to otevírá,När öppnar det
@@ -38,7 +38,7 @@ phrases.eat_table,please close the window,أغلق النافذة من فضلك,
 phrases.eat_table,are these vegetables organic,هل هذه الخضروات عضوية,Czy te warzywa są ekologiczne,Bu sebzeler organik mi,Ці овочі органічні,Je tato zelenina bio,Är de här grönsakerna ekologiska
 phrases.eat_table,please set the table,جهزوا المائدة من فضلكم,Proszę nakryj do stołu,Lütfen sofrayı kur,"Накрий на стіл, будь ласка",Prosím prostři stůl,"Duka bordet, tack"
 phrases.eat_diet,do you have vegetarian options,هل لديكم خيارات نباتية,Czy macie dania wegetariańskie,Vejetaryen seçenekleriniz var mı,У вас є вегетаріанські страви,Máte vegetariánská jídla,Har ni vegetariska alternativ
-phrases.shop_find,this is out of stock,هذا غير متوفر,Tego nie ma w magazynie,Bu ürün tükendi,Цього немає в наявності,Tohle není skladem,Den här är slut i lager
+phrases.shop_find,this is out of stock,نفدت الكمية من هذا المنتج,Tego nie ma w magazynie,Bu ürün tükendi,Цього немає в наявності,Tohle není skladem,Den här är slut i lager
 phrases.shop_find,where is the dairy aisle,أين قسم الألبان,Gdzie jest dział nabiałowy,Süt ürünleri reyonu nerede,Де відділ молочних продуктів,Kde je oddělení mléčných výrobků,Var finns mejeriavdelningen
 phrases.shop_find,check the expiration date,تحقق من تاريخ الصلاحية,Sprawdź datę ważności,Son kullanma tarihine bak,Перевір термін придатності,Zkontroluj datum spotřeby,Kolla bäst före-datumet
 phrases.shop_find,is this fruit fresh,هل هذه الفاكهة طازجة,Czy te owoce są świeże,Bu meyve taze mi,Ці фрукти свіжі,Je tohle ovoce čerstvé,Är den här frukten färsk
@@ -50,11 +50,11 @@ phrases.shop_price,can I pay in cash,هل يمكنني الدفع نقدًا,Czy
 phrases.shop_price,what is your return policy,ما سياسة الإرجاع لديكم,Jaka jest wasza polityka zwrotów,İade politikanız nedir,Які ваші умови повернення,Jaké jsou vaše podmínky vrácení,Hur ser er returpolicy ut
 phrases.shop_price,can I renew the contract,هل يمكنني تجديد العقد,Czy mogę przedłużyć umowę,Sözleşmeyi yenileyebilir miyim,Чи можна продовжити договір,Mohu prodloužit smlouvu,Kan jag förnya avtalet
 phrases.shop_price,is that your final offer,هل هذا عرضك الأخير,Czy to wasza ostateczna oferta,Son teklifiniz bu mu,Це ваша остання пропозиція,Je to vaše poslední nabídka,Är det ert slutgiltiga erbjudande
-phrases.shop_price,could you meet me halfway,هل يمكننا الالتقاء في المنتصف,Czy możemy się spotkać w połowie drogi,Ortada buluşabilir miyiz,Давайте знайдемо компроміс,Mohli bychom se potkat na půl cesty,Kan vi mötas på halva vägen
-phrases.shop_price,think about the long-term benefits,فكر في الفوائد بعيدة المدى,Pomyśl o korzyściach długoterminowych,Uzun vadeli yararları düşün,Подумай про довгострокові переваги,Mysli na dlouhodobé výhody,Tänk på fördelarna på lång sikt
+phrases.shop_price,could you meet me halfway,هل يمكنك التنازل قليلًا لنتفق,Czy możemy się spotkać w połowie drogi,Ortada buluşabilir miyiz,Давайте знайдемо компроміс,Mohli bychom se potkat na půl cesty,Kan vi mötas på halva vägen
+phrases.shop_price,think about the long-term benefits,فكّر في المزايا على المدى البعيد,Pomyśl o korzyściach długoterminowych,Uzun vadeli yararları düşün,Подумай про довгострокові переваги,Mysli na dlouhodobé výhody,Tänk på fördelarna på lång sikt
 phrases.shop_price,that sounds fair to me,يبدو ذلك عادلًا,Brzmi to uczciwie,Bu adil görünüyor,Це звучить справедливо,Zní to spravedlivě,Det låter rättvist
 phrases.shop_price,we have a deal,اتفقنا,Umowa stoi,Anlaştık,Домовилися,Platí,Då har vi en överenskommelse
-phrases.shop_price,it is a win-win situation,إنه وضع مربح للجميع,To sytuacja korzystna dla obu stron,Bu herkesin kazandığı bir durum,Це вигідно для обох сторін,Je to výhodné pro obě strany,Det är en win-win-situation
+phrases.shop_price,it is a win-win situation,هذا في مصلحة الطرفين,To sytuacja korzystna dla obu stron,Bu herkesin kazandığı bir durum,Це вигідно для обох сторін,Je to výhodné pro obě strany,Det är en win-win-situation
 phrases.shop_price,I am open to suggestions,أرحب بالاقتراحات,Przyjmuję propozycje,Önerilere açığım,Приймаю пропозиції,Přijímám návrhy,Jag är öppen för förslag
 phrases.shop_price,that works for me,هذا مناسب لي,To mi odpowiada,Bana uyar,Мені це підходить,To mi vyhovuje,Det passar mig
 phrases.shop_try,where are the fitting rooms,أين غرف القياس,Gdzie są przymierzalnie,Soyunma odaları nerede,Де примірочні,Kde jsou zkušební kabinky,Var är provhytterna

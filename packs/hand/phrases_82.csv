@@ -1,10 +1,10 @@
 branch,en,ar,sr,sl,nb,fil
-phrases.hotel,my key card is not working,بطاقة المفتاح لا تعمل,Моја кључ-картица не ради,Moja ključna kartica ne deluje,Nøkkelkortet mitt fungerer ikke,Hindi gumagana ang key card ko
+phrases.hotel,my key card is not working,بطاقة فتح غرفتي لا تعمل,Моја кључ-картица не ради,Moja ključna kartica ne deluje,Nøkkelkortet mitt fungerer ikke,Hindi gumagana ang key card ko
 phrases.hotel,do you have any vacant rooms,هل لديكم غرف شاغرة,Имате ли слободних соба,Imate proste sobe,Har dere ledige rom,May bakante ba kayong kuwarto
 phrases.hotel,how much is a room per night,كم سعر الغرفة لليلة الواحدة,Колико кошта соба за ноћ,Koliko stane soba na noč,Hva koster et rom per natt,Magkano ang kuwarto kada gabi
-phrases.hotel,can I get an extra key card,هل يمكنني الحصول على بطاقة مفتاح إضافية,Могу ли да добијем додатну кључ-картицу,Lahko dobim dodatno ključno kartico,Kan jeg få et ekstra nøkkelkort,Maaari ba akong humingi ng dagdag na key card
+phrases.hotel,can I get an extra key card,هل يمكنني الحصول على بطاقة إضافية للغرفة,Могу ли да добијем додатну кључ-картицу,Lahko dobim dodatno ključno kartico,Kan jeg få et ekstra nøkkelkort,Maaari ba akong humingi ng dagdag na key card
 phrases.hotel,"could you clean the room, please",هل يمكنك تنظيف الغرفة من فضلك,"Можете ли да очистите собу, молим","Bi lahko počistili sobo, prosim","Kan dere rydde rommet, takk",Maaari bang linisin ang kuwarto
-phrases.hotel,can I request a late check-out,هل يمكنني طلب تسجيل خروج متأخر,Могу ли да затражим касније одјављивање,Lahko prosim za poznejšo odjavo,Kan jeg be om sen utsjekking,Maaari ba akong humiling ng huling check-out
+phrases.hotel,can I request a late check-out,هل يمكنني تأخير موعد المغادرة,Могу ли да затражим касније одјављивање,Lahko prosim za poznejšo odjavo,Kan jeg be om sen utsjekking,Maaari ba akong humiling ng huling check-out
 phrases.hotel,how much is the monthly rent,كم الإيجار الشهري,Колико износи месечна кирија,Koliko je mesečna najemnina,Hva er månedsleien,Magkano ang buwanang upa
 phrases.hotel,who do I contact for maintenance,بمن أتصل للصيانة,Кога да контактирам за одржавање,Koga kontaktiram za vzdrževanje,Hvem kontakter jeg for vedlikehold,Sino ang dapat kontakin para sa pag-aayos
 phrases.hotel,does the building have an elevator,هل في المبنى مصعد,Има ли зграда лифт,Ima stavba dvigalo,Har bygningen heis,May elevator ba ang gusali
@@ -18,29 +18,29 @@ phrases.dir_ask,it is right across from the park,إنه مقابل الحديق�
 phrases.dir_ask,can I walk there from here,هل يمكنني الوصول إليه سيرا من هنا,Могу ли одавде пешице,Lahko od tukaj pridem peš,Kan jeg gå dit herfra,Maaari bang lakarin mula rito
 phrases.dir_ask,keep going until you see the bridge,استمر حتى ترى الجسر,Идите даље док не видите мост,"Pojdite naprej, dokler ne vidite mostu",Fortsett til du ser broen,Magpatuloy hanggang makita ang tulay
 phrases.transport,"one ticket to the city center, please",تذكرة واحدة إلى وسط المدينة من فضلك,"Једну карту до центра, молим","Eno vozovnico do središča, prosim","En billett til sentrum, takk",Isang tiket papuntang sentro ng lungsod
-phrases.transport,how many stops until the station,كم محطة حتى المحطة,Колико је станица до станице,Koliko postaj je do postaje,Hvor mange stopp er det til stasjonen,Ilang hintuan pa bago ang estasyon
+phrases.transport,how many stops until the station,كم مرة سنتوقف قبل الوصول إلى المحطة,Колико је станица до станице,Koliko postaj je do postaje,Hvor mange stopp er det til stasjonen,Ilang hintuan pa bago ang estasyon
 phrases.transport,does this bus go to the airport,هل تذهب هذه الحافلة إلى المطار,Иде ли овај аутобус до аеродрома,Ali ta avtobus vozi na letališče,Går denne bussen til flyplassen,Pupunta ba ang bus na ito sa paliparan
 phrases.transport,where can I buy a metro card,أين يمكنني شراء بطاقة المترو,Где могу да купим карту за метро,Kje lahko kupim kartico za metro,Hvor kan jeg kjøpe et metrokort,Saan ako makakabili ng metro card
 phrases.transport,what time does the next train arrive,متى يصل القطار التالي,У колико сати стиже следећи воз,Ob kateri uri pride naslednji vlak,Når kommer neste tog,Anong oras darating ang susunod na tren
 phrases.transport,where can I get a shopping cart,أين أجد عربة تسوق,Где могу да узмем колица за куповину,Kje dobim nakupovalni voziček,Hvor finner jeg en handlevogn,Saan ako kukuha ng cart pamilihan
 phrases.transport,I am training for a marathon,أتدرب على سباق الماراثون,Тренирам за маратон,Treniram za maraton,Jeg trener til et maraton,Nagsasanay ako para sa isang marathon
-phrases.transport,is it an automatic or manual car,هل السيارة أوتوماتيكية أم يدوية,Да ли је ауто аутоматик или ручни,Je avto avtomatik ali ročni,Er det en automat eller manuell bil,Awtomatiko ba o manwal ang sasakyan
+phrases.transport,is it an automatic or manual car,هل ناقل الحركة آلي أم يدوي,Да ли је ауто аутоматик или ручни,Je avto avtomatik ali ročni,Er det en automat eller manuell bil,Awtomatiko ba o manwal ang sasakyan
 phrases.transport,"slow down, there is a speed bump",خفف السرعة، هناك مطب,"Успори, испред је лежећи полицајац","Upočasni, tukaj je ležeči policaj","Sakk farten, det er en fartshump","Bagalan mo, may speed bump"
 phrases.transport,where is the nearest gas station,أين أقرب محطة وقود,Где је најближа бензинска пумпа,Kje je najbližja bencinska črpalka,Hvor er nærmeste bensinstasjon,Nasaan ang pinakamalapit na gasolinahan
-phrases.transport,keep your eyes on the road,أبق عينيك على الطريق,Држи поглед на путу,Glej na cesto,Hold øynene på veien,Tumingin ka sa daan
+phrases.transport,keep your eyes on the road,ركّز نظرك على الطريق,Држи поглед на путу,Glej na cesto,Hold øynene på veien,Tumingin ka sa daan
 phrases.transport,is there a parking space included,هل موقف السيارة مشمول,Да ли је паркинг место укључено,Je parkirno mesto všteto,Er parkeringsplass inkludert,Kasama ba ang puwesto sa paradahan
 phrases.opinion,what do you think about this,ما رأيك في هذا,Шта мислиш о овоме,Kaj misliš o tem,Hva synes du om dette,Ano ang palagay mo rito
-phrases.opinion,I am not so sure about that,لدي بعض التردد في هذا,Имам извесне сумње у вези с тим,O tem imam nekaj dvomov,Jeg har mine tvil om det,May alinlangan ako rito
+phrases.opinion,I am not so sure about that,لست متأكدًا من ذلك,Имам извесне сумње у вези с тим,O tem imam nekaj dvomov,Jeg har mine tvil om det,May alinlangan ako rito
 phrases.opinion,that is a very fair point,هذه نقطة وجيهة جدا,То је веома поштена примедба,To je zelo poštena pripomba,Det er et veldig rimelig poeng,Napakatamang punto niyan
 phrases.opinion,I am with you on that,أنا معك في ذلك,У томе се слажем с тобом,V tem se strinjam s tabo,Det er jeg enig med deg i,Sang-ayon ako sa iyo diyan
 phrases.opinion,that makes a lot of sense,هذا منطقي جدا,То има пуно смисла,To ima veliko smisla,Det gir mye mening,Napakalogiko niyan
-phrases.opinion,I am afraid I do not agree,لا أتفق مع هذا,"Нажалост, не слажем се",Žal se ne strinjam,Dessverre er jeg uenig,"Sa kasamaang palad, hindi ako sang-ayon"
+phrases.opinion,I am afraid I do not agree,يؤسفني أنني لا أتفق معك,"Нажалост, не слажем се",Žal se ne strinjam,Dessverre er jeg uenig,"Sa kasamaang palad, hindi ako sang-ayon"
 phrases.opinion,I see it a bit differently,أرى الأمر بشكل مختلف قليلا,Ја то видим мало другачије,Jaz to vidim malo drugače,Jeg ser det litt annerledes,Iba nang kaunti ang tingin ko
 phrases.opinion,let us look at both sides,لننظر إلى الجانبين,Погледајмо обе стране,Poglejmo obe strani,La oss se på begge sider,Tingnan natin ang magkabilang panig
 phrases.sights,what are the must-see places here,ما الأماكن التي لا ينبغي تفويتها هنا,Која су места која се овде морају видети,Kateri kraji so tukaj nujni,Hvilke steder må man se her,Ano ang mga dapat puntahan dito
 phrases.sights,what time does the museum open,متى يفتح المتحف,У колико сати се отвара музеј,Ob kateri uri se odpre muzej,Når åpner museet,Anong oras bubukas ang museo
 phrases.sights,could you take a photo of us,هل يمكنك التقاط صورة لنا,Можете ли да нас фотографишете,Bi nas lahko slikali,Kan du ta et bilde av oss,Maaari mo ba kaming kuhanan ng litrato
-phrases.sights,how much is the entrance fee,كم رسم الدخول,Колико кошта улазница,Koliko stane vstopnina,Hva koster inngangen,Magkano ang bayad sa pagpasok
+phrases.sights,how much is the entrance fee,كم تبلغ رسوم الدخول,Колико кошта улазница,Koliko stane vstopnina,Hva koster inngangen,Magkano ang bayad sa pagpasok
 phrases.sights,where is the tourist information center,أين مركز المعلومات السياحية,Где је туристички информативни центар,Kje je turistični informacijski center,Hvor er turistinformasjonen,Nasaan ang sentro ng impormasyon ng turista
 phrases.sights,is there a discount for students,هل يوجد خصم للطلاب,Има ли попуста за студенте,Je popust za študente,Er det rabatt for studenter,May diskuwento ba para sa mga estudyante
 phrases.sights,where is the nearest rest area,أين أقرب منطقة استراحة,Где је најближе одмориште,Kje je najbližje počivališče,Hvor er nærmeste rasteplass,Nasaan ang pinakamalapit na pahingahan
@@ -70,12 +70,12 @@ phrases.office,why do you want to work here,لماذا تريد العمل هن�
 phrases.office,I have five years of experience,لدي خبرة خمس سنوات,Имам пет година искуства,Imam petletne izkušnje,Jeg har fem års erfaring,May limang taon akong karanasan
 phrases.office,do you have any questions for us,هل لديك أي أسئلة لنا,Имате ли питања за нас,Imate vprašanja za nas,Har du spørsmål til oss,May mga tanong ka ba sa amin
 phrases.office,why did you leave your last job,لماذا تركت عملك السابق,Зашто сте напустили претходни посао,Zakaj ste zapustili prejšnjo službo,Hvorfor sluttet du i forrige jobb,Bakit ka umalis sa dati mong trabaho
-phrases.office,how soon will I hear back,متى سأسمع منكم,Када ћу добити одговор,Kdaj bom slišal od vas,Når hører jeg fra dere,Kailan ako makakarinig mula sa inyo
+phrases.office,how soon will I hear back,متى أتوقع ردكم,Када ћу добити одговор,Kdaj bom slišal od vas,Når hører jeg fra dere,Kailan ako makakarinig mula sa inyo
 phrases.office,I am available to start next month,يمكنني البدء الشهر القادم,Могу да почнем следећег месеца,Začnem lahko naslednji mesec,Jeg kan begynne neste måned,Makakasimula ako sa susunod na buwan
 phrases.meeting,let us schedule a follow-up meeting,لنحدد موعدا لاجتماع متابعة,Договоримо састанак за праћење,Dogovorimo se za nadaljnji sestanek,La oss avtale et oppfølgingsmøte,Mag-iskedyul tayo ng follow-up na pulong
 phrases.meeting,I will send the meeting notes shortly,سأرسل ملاحظات الاجتماع قريبا,Ускоро ћу послати белешке са састанка,Zapiske sestanka bom kmalu poslal,Jeg sender møtenotatene snart,Ipapadala ko agad ang tala ng pulong
 phrases.meeting,let us look at the numbers,لننظر إلى الأرقام,Погледајмо бројке,Poglejmo številke,La oss se på tallene,Tingnan natin ang mga numero
 phrases.meeting,as you can see on this chart,كما ترى في هذا المخطط,Као што видите на овом графикону,Kot vidite na tem grafikonu,Som du ser i dette diagrammet,Gaya ng makikita sa tsart na ito
-phrases.meeting,let us wrap up the meeting,لننه الاجتماع,Завршимо састанак,Zaključimo sestanek,La oss avslutte møtet,Tapusin na natin ang pulong
+phrases.meeting,let us wrap up the meeting,لنختتم الاجتماع,Завршимо састанак,Zaključimo sestanek,La oss avslutte møtet,Tapusin na natin ang pulong
 phrases.meeting,thank you for your valuable input,شكرا على مساهمتك القيمة,Хвала на вашем вредном доприносу,Hvala za vaš dragocen prispevek,Takk for ditt verdifulle bidrag,Salamat sa mahalaga mong ambag
 phrases.call,I think you have the wrong number,أظن أن الرقم خاطئ,Мислим да сте погрешили број,"Mislim, da ste izbrali napačno številko",Jeg tror du har ringt feil nummer,Sa tingin ko mali ang tinawagan mong numero

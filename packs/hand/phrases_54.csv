@@ -2,7 +2,7 @@ branch,en,ar,sr,sl,nb,fil
 phrases.smalltalk,how is work going,كيف يسير العمل,Како иде посао,Kako gre delo,Hvordan går det på jobb,Kumusta ang trabaho
 phrases.smalltalk,how is the family,كيف حال العائلة,Како је породица,Kako je družina,Hvordan har familien det,Kumusta ang pamilya
 phrases.smalltalk,do you live nearby,هل تسكن قريبًا,Живиш ли у близини,Živiš v bližini,Bor du i nærheten,Nakatira ka ba sa malapit
-phrases.smalltalk,how was the traffic today,كيف كان الزحام اليوم,Каква је била гужва данас,Kakšen je bil danes promet,Hvordan var trafikken i dag,Kumusta ang trapiko ngayon
+phrases.smalltalk,how was the traffic today,كيف كانت حركة المرور اليوم,Каква је била гужва данас,Kakšen je bil danes promet,Hvordan var trafikken i dag,Kumusta ang trapiko ngayon
 phrases.smalltalk,have you been here before,هل زرت هذا المكان من قبل,,,Har du vært her før,Nakarating ka na ba rito
 phrases.smalltalk,I know what you mean,أفهم ما تقصد,Разумем шта мислиш,"Razumem, kaj misliš",Jeg forstår hva du mener,Naiintindihan ko ang ibig mong sabihin
 phrases.time_plans,what is today's date,ما تاريخ اليوم,Који је данас датум,Kateri datum je danes,Hvilken dato er det i dag,Anong petsa ngayon
@@ -10,7 +10,7 @@ phrases.time_plans,I will be right back,سأعود حالًا,Одмах се в
 phrases.time_plans,how long will it take,كم سيستغرق ذلك,Колико ће то трајати,Koliko časa bo trajalo,Hvor lang tid tar det,Gaano ito katagal
 phrases.time_plans,are you free tomorrow,هل لديك وقت غدًا,Имаш ли времена сутра,Imaš jutri čas,Har du tid i morgen,Libre ka ba bukas
 phrases.time_plans,as soon as possible,في أقرب وقت ممكن,Што пре,Čim prej,Så snart som mulig,Sa lalong madaling panahon
-phrases.time_plans,what day is it today,أي يوم اليوم,Који је данас дан,Kateri dan je danes,Hvilken dag er det i dag,Anong araw ngayon
+phrases.time_plans,what day is it today,أي يوم من الأسبوع اليوم,Који је данас дан,Kateri dan je danes,Hvilken dag er det i dag,Anong araw ngayon
 phrases.time_plans,it is half past three,الساعة الثالثة والنصف,Пола четири је,Pol štirih je,Klokken er halv fire,Alas-tres y medya
 phrases.time_plans,it takes about twenty minutes,يستغرق نحو عشرين دقيقة,Траје око двадесет минута,Traja približno dvajset minut,Det tar omtrent tjue minutter,Tumatagal ito ng mga dalawampung minuto
 phrases.time_plans,what time does it open,متى يفتح,У колико сати отвара,Ob kateri uri odpre,Når åpner det,Anong oras ito nagbubukas
@@ -38,7 +38,7 @@ phrases.eat_table,please close the window,أغلق النافذة من فضلك,
 phrases.eat_table,are these vegetables organic,هل هذه الخضروات عضوية,Да ли је ово поврће органско,Je ta zelenjava ekološka,Er disse grønnsakene økologiske,Organiko ba ang mga gulay na ito
 phrases.eat_table,please set the table,جهزوا المائدة من فضلكم,"Постави сто, молим те","Pogrni mizo, prosim","Dekk bordet, takk",Pakihanda ang mesa
 phrases.eat_diet,do you have vegetarian options,هل لديكم خيارات نباتية,Имате ли вегетаријанских јела,Imate vegetarijanske jedi,Har dere vegetariske retter,May pagkaing vegetarian ba kayo
-phrases.shop_find,this is out of stock,هذا غير متوفر,Ово је распродато,To je razprodano,Denne er utsolgt,Ubos na ito
+phrases.shop_find,this is out of stock,نفدت الكمية من هذا المنتج,Ово је распродато,To je razprodano,Denne er utsolgt,Ubos na ito
 phrases.shop_find,where is the dairy aisle,أين قسم الألبان,Где је одељење млечних производа,Kje je oddelek z mlečnimi izdelki,Hvor er meieriavdelingen,Nasaan ang seksyon ng gatas at keso
 phrases.shop_find,check the expiration date,تحقق من تاريخ الصلاحية,Провери рок трајања,Preveri rok uporabnosti,Sjekk utløpsdatoen,Tingnan ang petsa ng pagkapaso
 phrases.shop_find,is this fruit fresh,هل هذه الفاكهة طازجة,Да ли је ово воће свеже,Je to sadje sveže,Er denne frukten fersk,Sariwa ba ang prutas na ito
@@ -50,11 +50,11 @@ phrases.shop_price,can I pay in cash,هل يمكنني الدفع نقدًا,М�
 phrases.shop_price,what is your return policy,ما سياسة الإرجاع لديكم,Каква је ваша политика повраћаја,Kakšna je vaša politika vračil,Hva er returpolitikken deres,Ano ang patakaran ninyo sa pagbabalik
 phrases.shop_price,can I renew the contract,هل يمكنني تجديد العقد,Могу ли продужити уговор,Lahko podaljšam pogodbo,Kan jeg fornye kontrakten,Maaari ko bang i-renew ang kontrata
 phrases.shop_price,is that your final offer,هل هذا عرضك الأخير,Да ли је то ваша коначна понуда,Je to vaša zadnja ponudba,Er det deres endelige tilbud,Iyan na ba ang huling alok ninyo
-phrases.shop_price,could you meet me halfway,هل يمكننا الالتقاء في المنتصف,Можемо ли се наћи на пола пута,Se lahko dobiva na pol poti,Kan vi møtes på midten,Maaari ba tayong magkita sa gitna
-phrases.shop_price,think about the long-term benefits,فكر في الفوائد بعيدة المدى,Размисли о дугорочним предностима,Razmisli o dolgoročnih koristih,Tenk på fordelene på lang sikt,Isipin ang pangmatagalang benepisyo
+phrases.shop_price,could you meet me halfway,هل يمكنك التنازل قليلًا لنتفق,Можемо ли се наћи на пола пута,Se lahko dobiva na pol poti,Kan vi møtes på midten,Maaari ba tayong magkita sa gitna
+phrases.shop_price,think about the long-term benefits,فكّر في المزايا على المدى البعيد,Размисли о дугорочним предностима,Razmisli o dolgoročnih koristih,Tenk på fordelene på lang sikt,Isipin ang pangmatagalang benepisyo
 phrases.shop_price,that sounds fair to me,يبدو ذلك عادلًا,Звучи поштено,Sliši se pošteno,Det høres rettferdig ut,Mukhang makatarungan
 phrases.shop_price,we have a deal,اتفقنا,Договорено,Dogovorjeno,Da er det avtalt,Sang-ayon
-phrases.shop_price,it is a win-win situation,إنه وضع مربح للجميع,То је ситуација у којој сви добијају,"To je situacija, kjer vsi pridobijo",Det er en vinn-vinn-situasjon,Panalo ito para sa magkabilang panig
+phrases.shop_price,it is a win-win situation,هذا في مصلحة الطرفين,То је ситуација у којој сви добијају,"To je situacija, kjer vsi pridobijo",Det er en vinn-vinn-situasjon,Panalo ito para sa magkabilang panig
 phrases.shop_price,I am open to suggestions,أرحب بالاقتراحات,Прихватам предлоге,Sprejemam predloge,Jeg tar imot forslag,Bukas ako sa mga mungkahi
 phrases.shop_price,that works for me,هذا مناسب لي,То ми одговара,To mi ustreza,Det passer meg,Puwede iyan sa akin
 phrases.shop_try,where are the fitting rooms,أين غرف القياس,Где су кабине за пробу,Kje so kabine za pomerjanje,Hvor er prøverommene,Nasaan ang fitting room

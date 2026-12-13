@@ -2,7 +2,7 @@ branch,en,ar,ro,hu,fi,el,bg,da
 phrases.smalltalk,how is work going,كيف يسير العمل,Cum merge munca,Hogy megy a munka,Miten työt sujuvat,Πώς πάει η δουλειά,Как върви работата,Hvordan går det på arbejde
 phrases.smalltalk,how is the family,كيف حال العائلة,Ce mai face familia,Hogy van a család,Mitä perheelle kuuluu,Πώς είναι η οικογένεια,Как е семейството,Hvordan har familien det
 phrases.smalltalk,do you live nearby,هل تسكن قريبًا,Locuiești în apropiere,Itt laksz a közelben,Asutko lähellä,Μένεις κοντά,Живееш ли наблизо,Bor du i nærheden
-phrases.smalltalk,how was the traffic today,كيف كان الزحام اليوم,Cum a fost traficul azi,Milyen volt ma a forgalom,Millainen liikenne oli tänään,Πώς ήταν η κίνηση σήμερα,Как беше трафикът днес,Hvordan var trafikken i dag
+phrases.smalltalk,how was the traffic today,كيف كانت حركة المرور اليوم,Cum a fost traficul azi,Milyen volt ma a forgalom,Millainen liikenne oli tänään,Πώς ήταν η κίνηση σήμερα,Как беше трафикът днес,Hvordan var trafikken i dag
 phrases.smalltalk,have you been here before,هل زرت هذا المكان من قبل,Ai mai fost pe aici,Jártál már itt korábban,Oletko käynyt täällä ennen,Έχεις ξαναέρθει εδώ,Идвал ли си тук преди,Har du været her før
 phrases.smalltalk,I know what you mean,أفهم ما تقصد,Înțeleg ce vrei să spui,"Értem, mire gondolsz","Ymmärrän, mitä tarkoitat",Καταλαβαίνω τι εννοείς,Разбирам какво имаш предвид,"Jeg forstår, hvad du mener"
 phrases.time_plans,what is today's date,ما تاريخ اليوم,Ce dată este azi,Hányadika van ma,Monesko päivä tänään on,Τι ημερομηνία είναι σήμερα,Коя дата е днес,Hvilken dato er det i dag
@@ -10,7 +10,7 @@ phrases.time_plans,I will be right back,سأعود حالًا,Mă întorc imedia
 phrases.time_plans,how long will it take,كم سيستغرق ذلك,Cât va dura,Mennyi ideig fog tartani,Kuinka kauan se kestää,Πόσο θα πάρει,Колко време ще отнеме,Hvor lang tid tager det
 phrases.time_plans,are you free tomorrow,هل لديك وقت غدًا,Ai timp mâine,Ráérsz holnap,Onko sinulla aikaa huomenna,Έχεις χρόνο αύριο,Свободен ли си утре,Har du tid i morgen
 phrases.time_plans,as soon as possible,في أقرب وقت ممكن,Cât mai curând posibil,Amint lehetséges,Mahdollisimman pian,Το συντομότερο δυνατό,Възможно най-скоро,Så hurtigt som muligt
-phrases.time_plans,what day is it today,أي يوم اليوم,Ce zi este azi,Milyen nap van ma,Mikä päivä tänään on,Τι μέρα είναι σήμερα,Какъв ден е днес,Hvilken dag er det i dag
+phrases.time_plans,what day is it today,أي يوم من الأسبوع اليوم,Ce zi este azi,Milyen nap van ma,Mikä päivä tänään on,Τι μέρα είναι σήμερα,Какъв ден е днес,Hvilken dag er det i dag
 phrases.time_plans,it is half past three,الساعة الثالثة والنصف,Este trei și jumătate,Fél négy van,Kello on puoli neljä,Είναι τρεις και μισή,Три и половина е,Klokken er halv fire
 phrases.time_plans,it takes about twenty minutes,يستغرق نحو عشرين دقيقة,Durează aproximativ douăzeci de minute,Körülbelül húsz percig tart,Se kestää noin kaksikymmentä minuuttia,Παίρνει περίπου είκοσι λεπτά,Отнема около двадесет минути,Det tager cirka tyve minutter
 phrases.time_plans,what time does it open,متى يفتح,La ce oră se deschide,Mikor nyit ki,Mihin aikaan se avataan,Τι ώρα ανοίγει,Кога отваря,Hvornår åbner det
@@ -38,7 +38,7 @@ phrases.eat_table,please close the window,أغلق النافذة من فضلك,
 phrases.eat_table,are these vegetables organic,هل هذه الخضروات عضوية,Sunt aceste legume bio,Bio ez a zöldség,Ovatko nämä vihannekset luomua,Αυτά τα λαχανικά είναι βιολογικά,Тези зеленчуци биологични ли са,Er disse grøntsager økologiske
 phrases.eat_table,please set the table,جهزوا المائدة من فضلكم,"Pune masa, te rog","Kérlek, terítsd meg az asztalt","Kata pöytä, kiitos","Στρώσε το τραπέζι, παρακαλώ","Наредете масата, моля","Dæk bord, tak"
 phrases.eat_diet,do you have vegetarian options,هل لديكم خيارات نباتية,Aveți opțiuni vegetariene,Vannak vegetáriánus ételeik,Onko teillä kasvisvaihtoehtoja,Έχετε χορτοφαγικές επιλογές,Имате ли вегетариански ястия,Har I vegetariske retter
-phrases.shop_find,this is out of stock,هذا غير متوفر,Acesta nu este în stoc,Ez elfogyott,Tämä on loppu,Αυτό έχει εξαντληθεί,Това е изчерпано,Det er udsolgt
+phrases.shop_find,this is out of stock,نفدت الكمية من هذا المنتج,Acesta nu este în stoc,Ez elfogyott,Tämä on loppu,Αυτό έχει εξαντληθεί,Това е изчерпано,Det er udsolgt
 phrases.shop_find,where is the dairy aisle,أين قسم الألبان,Unde este raionul de lactate,Hol van a tejtermék részleg,Missä on maitotuoteosasto,Πού είναι το τμήμα γαλακτοκομικών,Къде е щандът за млечни продукти,Hvor er mejeriafdelingen
 phrases.shop_find,check the expiration date,تحقق من تاريخ الصلاحية,Verifică data de expirare,Ellenőrizd a lejárati dátumot,Tarkista viimeinen käyttöpäivä,Έλεγξε την ημερομηνία λήξης,Провери срока на годност,Tjek holdbarhedsdatoen
 phrases.shop_find,is this fruit fresh,هل هذه الفاكهة طازجة,Sunt proaspete aceste fructe,Friss ez a gyümölcs,Onko tämä hedelmä tuoretta,Είναι φρέσκο αυτό το φρούτο,Пресни ли са тези плодове,Er denne frugt frisk
@@ -50,11 +50,11 @@ phrases.shop_price,can I pay in cash,هل يمكنني الدفع نقدًا,Pot
 phrases.shop_price,what is your return policy,ما سياسة الإرجاع لديكم,Care este politica voastră de returnare,Mi a visszaváltási szabályuk,Mikä on palautuskäytäntönne,Ποια είναι η πολιτική επιστροφών σας,Каква е политиката ви за връщане,Hvad er jeres returpolitik
 phrases.shop_price,can I renew the contract,هل يمكنني تجديد العقد,Pot prelungi contractul,Meghosszabbíthatom a szerződést,Voinko uusia sopimuksen,Μπορώ να ανανεώσω το συμβόλαιο,Мога ли да подновя договора,Kan jeg forny kontrakten
 phrases.shop_price,is that your final offer,هل هذا عرضك الأخير,Aceasta este oferta voastră finală,Ez az utolsó ajánlatuk,Onko tämä lopullinen tarjouksenne,Είναι αυτή η τελική σας προσφορά,Това ли е последното ви предложение,Er det jeres endelige tilbud
-phrases.shop_price,could you meet me halfway,هل يمكننا الالتقاء في المنتصف,Ne putem întâlni la mijloc,Találkozhatunk félúton,Voisimmeko tavata puolivälissä,Μπορούμε να βρεθούμε στη μέση,Можем ли да се срещнем по средата,Kan vi mødes på midten
-phrases.shop_price,think about the long-term benefits,فكر في الفوائد بعيدة المدى,Gândește-te la beneficiile pe termen lung,Gondolj a hosszú távú előnyökre,Ajattele pitkän aikavälin hyötyjä,Σκέψου τα μακροπρόθεσμα οφέλη,Помисли за дългосрочните ползи,Tænk på fordelene på lang sigt
+phrases.shop_price,could you meet me halfway,هل يمكنك التنازل قليلًا لنتفق,Ne putem întâlni la mijloc,Találkozhatunk félúton,Voisimmeko tavata puolivälissä,Μπορούμε να βρεθούμε στη μέση,Можем ли да се срещнем по средата,Kan vi mødes på midten
+phrases.shop_price,think about the long-term benefits,فكّر في المزايا على المدى البعيد,Gândește-te la beneficiile pe termen lung,Gondolj a hosszú távú előnyökre,Ajattele pitkän aikavälin hyötyjä,Σκέψου τα μακροπρόθεσμα οφέλη,Помисли за дългосрочните ползи,Tænk på fordelene på lang sigt
 phrases.shop_price,that sounds fair to me,يبدو ذلك عادلًا,Sună corect,Ez tisztességesnek hangzik,Kuulostaa reilulta,Ακούγεται δίκαιο,Звучи справедливо,Det lyder rimeligt
 phrases.shop_price,we have a deal,اتفقنا,Am căzut la învoială,Áll az alku,Sovittu,Σύμφωνοι,Уговорихме се,Så er det aftalt
-phrases.shop_price,it is a win-win situation,إنه وضع مربح للجميع,Este o situație avantajoasă pentru ambele părți,Ez mindkét félnek előnyös helyzet,Se on kaikille hyvä tilanne,Είναι μια κατάσταση όπου κερδίζουν όλοι,Това е изгодно и за двете страни,Det er en win-win-situation
+phrases.shop_price,it is a win-win situation,هذا في مصلحة الطرفين,Este o situație avantajoasă pentru ambele părți,Ez mindkét félnek előnyös helyzet,Se on kaikille hyvä tilanne,Είναι μια κατάσταση όπου κερδίζουν όλοι,Това е изгодно и за двете страни,Det er en win-win-situation
 phrases.shop_price,I am open to suggestions,أرحب بالاقتراحات,Primesc cu plăcere sugestii,Szívesen fogadok javaslatokat,Otan mielelläni vastaan ehdotuksia,Δέχομαι προτάσεις,Приемам предложения,Jeg tager imod forslag
 phrases.shop_price,that works for me,هذا مناسب لي,Îmi convine,Ez nekem megfelel,Se sopii minulle,Μου ταιριάζει,Това ми подхожда,Det passer mig
 phrases.shop_try,where are the fitting rooms,أين غرف القياس,Unde sunt cabinele de probă,Hol vannak a próbafülkék,Missä ovat sovituskopit,Πού είναι τα δοκιμαστήρια,Къде са пробните,Hvor er prøverummene

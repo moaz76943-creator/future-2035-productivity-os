@@ -127,3 +127,18 @@ instructions and regional terms. Verified exact bytes outside the revised
 string values. All 71 effective locales pass the 1,542-key check. These five
 chunks bring the total to 106. Inherited messages retain their base status.
 No native speaker has reviewed these words.
+
+## Batch 10 · misaligned phrase hints
+
+Checked the English and Arabic pairings in phrases_131 through phrases_138.
+Dozens of consecutive rows pointed to a different sentence in each of the
+first seven files. Restored the intended pairings using the category and
+English phrase, correcting shared errors such as “meanwhile” and the idiomatic
+sense of “meet me halfway”. Rechecked the 1,580 distinct phrase keys with
+populated Arabic hints across hand CSVs. None has conflicting hints.
+
+The 77 files contain 1,123 Arabic corrections and seven further corrections
+in five languages in phrases_138.csv. Row keys, delimiters, quoting, line
+endings and intentional blanks were preserved. Only phrases_138 was checked
+in every column, bringing complete chunks to 107.
+No native speaker has reviewed these words.
