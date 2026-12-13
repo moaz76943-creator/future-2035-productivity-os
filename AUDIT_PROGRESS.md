@@ -72,3 +72,12 @@ in all 67 base files, plus 10 label or question improvements. The four regional
 variants inherit the answer. All 71 ARBs retain their original key order and
 metadata. Localization validation covers 1,542 messages per effective locale.
 All earlier chunks remain pending unless specifically recorded.
+
+## Batch 5 · category names
+
+Meaning-reviewed 142 titles each in Arabic, German, Spanish, French, Italian
+and Portuguese. Corrected 63 labels across 852 entries. All 66 non-English
+files cover the same titles. The refresh script now retains phrase categories
+and existing translations. Verified byte-for-byte regeneration of all 67 JSON
+files in a temporary directory. Eight taxonomy tests pass. Total reviewed
+chunks now 79. No native speaker has reviewed these words.

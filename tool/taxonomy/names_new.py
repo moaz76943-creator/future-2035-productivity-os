@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Adds the section titles that appeared when leaves were merged (flat 2-level tree) to every
-assets/taxonomy/names/<code>.json and drops titles no longer in sections.json.
+assets/taxonomy/names/<code>.json and drops titles no longer in either taxonomy.
 Order per language: Bedroom & bathroom | Shades | Sports & play | Thinking & motion verbs | Opposites"""
+from pathlib import Path
 import json, os, glob
 HERE = os.path.dirname(os.path.abspath(__file__))
 KEYS = ['Bedroom & bathroom', 'Shades', 'Sports & play', 'Thinking & motion verbs', 'Opposites']
@@ -18,7 +19,7 @@ T = {
  'da': 'Soveværelse og badeværelse|Nuancer|Sport og leg|Tanke- og bevægelsesverber|Modsætninger',
  'de': 'Schlafzimmer & Bad|Farbtöne|Sport & Spiel|Denk- & Bewegungsverben|Gegensätze',
  'el': 'Υπνοδωμάτιο και μπάνιο|Αποχρώσεις|Αθλήματα και παιχνίδι|Ρήματα σκέψης και κίνησης|Αντίθετα',
- 'es': 'Dormitorio y baño|Tonos|Deporte y juego|Verbos de pensar y moverse|Opuestos',
+ 'es': 'Dormitorio y baño|Tonos|Deporte y juego|Verbos de pensamiento y movimiento|Opuestos',
  'et': 'Magamistuba ja vannituba|Varjundid|Sport ja mäng|Mõtlemise ja liikumise tegusõnad|Vastandid',
  'eu': 'Logela eta bainugela|Tonuak|Kirola eta jolasa|Pentsatzeko eta mugitzeko aditzak|Aurkakoak',
  'fa': 'اتاق خواب و حمام|طیف رنگ‌ها|ورزش و بازی|فعل‌های فکر و حرکت|متضادها',
@@ -52,7 +53,7 @@ T = {
  'nl': 'Slaapkamer en badkamer|Tinten|Sport en spel|Denk- en bewegingswerkwoorden|Tegenstellingen',
  'pa': 'ਬੈੱਡਰੂਮ ਅਤੇ ਬਾਥਰੂਮ|ਰੰਗਾਂ ਦੇ ਸ਼ੇਡ|ਖੇਡਾਂ ਅਤੇ ਖੇਡ|ਸੋਚ ਅਤੇ ਹਰਕਤ ਦੀਆਂ ਕਿਰਿਆਵਾਂ|ਵਿਰੋਧੀ ਸ਼ਬਦ',
  'pl': 'Sypialnia i łazienka|Odcienie|Sport i zabawa|Czasowniki myślenia i ruchu|Przeciwieństwa',
- 'pt': 'Quarto e banheiro|Tons|Esporte e brincadeiras|Verbos de pensar e mover-se|Opostos',
+ 'pt': 'Quarto e banheiro|Tons|Esporte e brincadeiras|Verbos de pensamento e movimento|Opostos',
  'ro': 'Dormitor și baie|Nuanțe|Sport și joacă|Verbe de gândire și mișcare|Contrarii',
  'ru': 'Спальня и ванная|Оттенки|Спорт и игры|Глаголы мышления и движения|Противоположности',
  'si': 'නිදන කාමරය සහ නානකාමරය|වර්ණ සෙවනැලි|ක්‍රීඩා සහ සෙල්ලම්|සිතීමේ සහ චලනයේ ක්‍රියාපද|ප්‍රතිවිරුද්ධ පද',
@@ -76,18 +77,24 @@ T = {
 
 
 def main():
-    tree = json.load(open(f'{HERE}/sections.json', encoding='utf-8'))
+    tree = json.loads(Path(f'{HERE}/sections.json').read_text(encoding='utf-8'))
     titles = [g['en'] for g in tree['groups']] + [s['en'] for g in tree['groups'] for s in g['sections']]
+    # Phrase labels share the same file with the vocabulary sections.
+    phrases = json.loads(Path(f'{HERE}/../../assets/taxonomy/phrases.json').read_text(encoding='utf-8'))
     keep = set(titles)
+    for group in phrases['groups']:
+        keep.add(group['en'])
+        keep.update(section['en'] for section in group['sections'])
     for path in sorted(glob.glob(f'{HERE}/../../assets/taxonomy/names/*.json')):
         code = os.path.basename(path)[:-5]
         if code == 'en':
             continue
-        names = json.load(open(path, encoding='utf-8'))
+        names = json.loads(Path(path).read_text(encoding='utf-8'))
         if code in T:
             vals = T[code].split('|')
             assert len(vals) == len(KEYS), code
-            names.update(dict(zip(KEYS, vals)))
+            for key, value in zip(KEYS, vals):
+                names.setdefault(key, value)
         names = {k: v for k, v in names.items() if k in keep}
         miss = keep - set(names)
         if miss and code != 'en':
@@ -95,7 +102,7 @@ def main():
         if code == 'en':
             continue
         body = ',\n'.join(f'{json.dumps(k, ensure_ascii=False)}: {json.dumps(v, ensure_ascii=False)}' for k, v in names.items())
-        open(path, 'w', encoding='utf-8').write('{\n' + body + '\n}\n')
+        Path(path).write_text('{\n' + body + '\n}\n', encoding='utf-8')
 
 
 if __name__ == '__main__':
