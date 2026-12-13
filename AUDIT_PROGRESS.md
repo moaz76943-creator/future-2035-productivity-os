@@ -457,3 +457,9 @@ Verified all 71 locales. ARB meaning review is at 262 of 888.
 Reviewed chunk 3 for hy, ka, mn. Clarified the Tab separator and learned-card label in Armenian.
 Fixed the Mongolian import error and the direction of Georgian note links.
 Verified all 71 locales. ARB meaning review is at 265 of 888.
+
+## Batch 57 · Preserve Hindi counts and clarify review status in six South Asian locales
+
+Reviewed chunk 3 for bn, gu, hi, mr, ne, pa. Removed hardcoded singular values where zero could display as one.
+Replaced payment and age terminology with study actions and learned status.
+Verified all 71 locales. ARB meaning review is at 271 of 888.
