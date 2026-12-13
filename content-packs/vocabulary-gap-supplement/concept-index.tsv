@@ -1,0 +1,506 @@
+key	en	ar_reference	app_level_hint	family	language_files_already_present
+home.bedroom.bed	bed	سرير	A2	home.bedroom	126
+home.garden_clean.broom	broom	مكنسة يدوية	A2	home.garden_clean	126
+home.garden_clean.bucket	bucket	دلو	A2	home.garden_clean	126
+life.clothing.belt	belt	حزام	A2	life.clothing	126
+life.food_drink.bread	bread	خبز	A1	life.food_drink	126
+life.food_drink.breakfast	breakfast	فطور	A2	life.food_drink	126
+life.food_drink.cheese	cheese	جبن	A2	life.food_drink	126
+study.polite_phrases.hello	hello	مرحباً	A2	study.polite_phrases	126
+life.family_traits.calm	calm	هادئ	A1	life.family_traits	125
+life.family_traits.child	child	طفل	A2	life.family_traits	125
+life.food_drink.butter	butter	زبدة	A2	life.food_drink	125
+study.core_verbs.build	build	يبني	A2	study.core_verbs	125
+study.core_verbs.choose	choose	يختار	A2	study.core_verbs	125
+study.numbers_time.calendar	calendar	تقويم	A1	study.numbers_time	125
+study.numbers_time.day	day	يوم	A2	study.numbers_time	125
+home.kitchen.apron	apron	مئزر مطبخ	A2	home.kitchen	124
+life.clothing.bag	bag	حقيبة	A2	life.clothing	123
+life.family_traits.brother	brother	أخ	A1	life.family_traits	123
+home.bedroom.bedroom	bedroom	غرفة نوم	A2	home.bedroom	121
+home.bathroom.bathroom	bathroom	حمام	A2	home.bathroom	120
+home.kitchen.bowl	bowl	وعاء عميق	A2	home.kitchen	120
+life.food_drink.beef	beef	لحم بقر	A1	life.food_drink	119
+life.produce.apple	apple	تفاحة	A2	life.produce	119
+life.produce.banana	banana	موزة	A2	life.produce	119
+life.body_health.arm	arm	ذراع	A1	life.body_health	118
+study.core_verbs.answer	answer	يجيب	A1	study.core_verbs	118
+study.core_verbs.ask	ask	يسأل	A1	study.core_verbs	118
+study.numbers_time.afternoon	afternoon	ظهيرة	A1	study.numbers_time	118
+study.numbers_time.autumn	autumn	فصل الخريف	A1	study.numbers_time	118
+home.garden_clean.bench	bench	مقعد حديقة	A2	home.garden_clean	114
+life.drinks.bottle	bottle	زجاجة	A2	life.drinks	67
+life.meat_fish.chicken	chicken	دجاج	A2	life.meat_fish	67
+life.relationships.boy	boy	ولد	A1	life.relationships	67
+life.shopping.basket	basket	سلة	A1	life.shopping	67
+study.prepositions.above	above	فوق	A2	study.prepositions	67
+study.verbs_motion.arrive	arrive	يصل	A2	study.verbs_motion	67
+study.verbs_motion.carry	carry	يحمل	A2	study.verbs_motion	67
+study.verbs_motion.climb	climb	يتسلق	A2	study.verbs_motion	67
+world.buildings_places.apartment	apartment	شقة	A2	world.buildings_places	67
+world.geography.cave	cave	كهف	A2	world.geography	67
+world.geography.coast	coast	ساحل	A2	world.geography	67
+world.geography.cliff	cliff	جرف	A2	world.geography	65
+life.dairy_bakery.bread_roll	bread roll	رغيف صغير	A2	life.dairy_bakery	31
+home.appliances.oven	oven	فرن	C1	home.appliances	126
+home.appliances.refrigerator	refrigerator	ثلاجة	C1	home.appliances	126
+home.appliances.toaster	toaster	محمصة خبز	C1	home.appliances	126
+home.bathroom.comb	comb	مشط	B1	home.bathroom	126
+home.bathroom.mirror	mirror	مرآة	C1	home.bathroom	126
+home.bathroom.shampoo	shampoo	شامبو	C1	home.bathroom	126
+home.bathroom.soap	soap	صابون	C1	home.bathroom	126
+home.bathroom.toothbrush	toothbrush	فرشاة أسنان	C1	home.bathroom	126
+home.bathroom.toothpaste	toothpaste	معجون أسنان	C1	home.bathroom	126
+home.bathroom.towel	towel	منشفة	C1	home.bathroom	126
+home.bedroom.blanket	blanket	بطانية	B1	home.bedroom	126
+home.bedroom.drawer	drawer	درج	C1	home.bedroom	126
+home.bedroom.hanger	hanger	علاقة ملابس	C1	home.bedroom	126
+home.bedroom.wardrobe	wardrobe	خزانة ملابس	C1	home.bedroom	126
+home.garden_clean.garden	garden	حديقة	C1	home.garden_clean	126
+home.garden_clean.soil	soil	تربة	C1	home.garden_clean	126
+home.kitchen.fork	fork	شوكة	B2	home.kitchen	126
+home.kitchen.kitchen	kitchen	مطبخ	C1	home.kitchen	126
+home.kitchen.pan	pan	مقلاة	C1	home.kitchen	126
+home.kitchen.spoon	spoon	ملعقة	C1	home.kitchen	126
+home.living.carpet	carpet	سجادة	B1	home.living	126
+home.living.chair	chair	كرسي	B1	home.living	126
+home.living.door	door	باب	B2	home.living	126
+home.living.sofa	sofa	أريكة	C1	home.living	126
+home.living.table	table	طاولة	C1	home.living	126
+life.body_health.ear	ear	أذن	B2	life.body_health	126
+life.body_health.foot	foot	قدم	B2	life.body_health	126
+life.body_health.hair	hair	شعر	B2	life.body_health	126
+life.body_health.head	head	رأس	B2	life.body_health	126
+life.body_health.heart	heart	قلب	B2	life.body_health	126
+life.body_health.knee	knee	ركبة	B2	life.body_health	126
+life.body_health.nose	nose	أنف	B2	life.body_health	126
+life.clothing.coat	coat	معطف	B1	life.clothing	126
+life.clothing.dress	dress	فستان	B2	life.clothing	126
+life.clothing.scarf	scarf	وشاح	C1	life.clothing	126
+life.clothing.shirt	shirt	قميص	C1	life.clothing	126
+life.clothing.shoes	shoes	حذاء	C1	life.clothing	126
+life.family_traits.family	family	عائلة	B2	life.family_traits	126
+life.family_traits.friend	friend	صديق	B2	life.family_traits	126
+life.family_traits.grandfather	grandfather	جد	B2	life.family_traits	126
+life.food_drink.coffee	coffee	قهوة	B1	life.food_drink	126
+life.food_drink.dinner	dinner	عشاء	B2	life.food_drink	126
+life.food_drink.honey	honey	عسل	B2	life.food_drink	126
+life.food_drink.milk	milk	حليب	B2	life.food_drink	126
+life.food_drink.pasta	pasta	معكرونة	B2	life.food_drink	126
+life.food_drink.tea	tea	شاي	B2	life.food_drink	126
+life.produce.cabbage	cabbage	ملفوف	B1	life.produce	126
+life.produce.cucumber	cucumber	خيار	B2	life.produce	126
+life.produce.fig	fig	تين	C1	life.produce	126
+life.produce.onion	onion	بصل	C1	life.produce	126
+life.produce.peach	peach	خوخ	C1	life.produce	126
+life.produce.pear	pear	كمثرى	C1	life.produce	126
+life.produce.strawberry	strawberry	فراولة	C1	life.produce	126
+life.produce.tomato	tomato	طماطم	C1	life.produce	126
+life.spices_grains.salt	salt	ملح	C1	life.spices_grains	126
+life.spices_grains.sugar	sugar	سكر	C1	life.spices_grains	126
+study.core_verbs.explain	explain	يشرح	B2	study.core_verbs	126
+study.numbers_time.hour	hour	ساعة زمنية	B1	study.numbers_time	126
+study.numbers_time.minute	minute	دقيقة	B2	study.numbers_time	126
+study.numbers_time.month	month	شهر	B2	study.numbers_time	126
+study.numbers_time.today	today	اليوم	B2	study.numbers_time	126
+study.numbers_time.tomorrow	tomorrow	غداً	B2	study.numbers_time	126
+study.numbers_time.week	week	أسبوع	B2	study.numbers_time	126
+study.numbers_time.year	year	سنة	B2	study.numbers_time	126
+study.numbers_time.yesterday	yesterday	أمس	B2	study.numbers_time	126
+study.office_tech.computer	computer	حاسوب	B1	study.office_tech	126
+study.office_tech.desk	desk	مكتب	B1	study.office_tech	126
+study.office_tech.keyboard	keyboard	لوحة مفاتيح	B2	study.office_tech	126
+study.office_tech.printer	printer	طابعة	C1	study.office_tech	126
+study.polite_phrases.please	please	من فضلك	B2	study.polite_phrases	126
+study.school.book	book	كتاب	B1	study.school	126
+study.school.dictionary	dictionary	قاموس	B2	study.school	126
+study.school.eraser	eraser	ممحاة	B2	study.school	126
+study.school.homework	homework	واجب منزلي	C1	study.school	126
+study.school.lesson	lesson	درس	C1	study.school	126
+study.school.notebook	notebook	دفتر	C1	study.school	126
+study.school.pencil	pencil	قلم رصاص	C1	study.school	126
+study.school.ruler	ruler	مسطرة	C2	study.school	126
+study.school.school	school	مدرسة	C2	study.school	126
+study.school.student	student	طالب	C2	study.school	126
+study.school.teacher	teacher	معلم	C2	study.school	126
+world.animals_plants.leaf	leaf	ورقة شجر	B2	world.animals_plants	126
+world.animals_plants.seed	seed	بذرة	C1	world.animals_plants	126
+world.city_directions.bridge	bridge	جسر	B1	world.city_directions	126
+world.city_directions.museum	museum	متحف	B2	world.city_directions	126
+world.city_directions.street	street	شارع	C2	world.city_directions	126
+world.city_directions.traffic_light	traffic light	إشارة مرور	C2	world.city_directions	126
+world.jobs_sports.engineer	engineer	مهندس	B2	world.jobs_sports	126
+world.jobs_sports.farmer	farmer	مزارع	B2	world.jobs_sports	126
+world.materials_shop.cotton	cotton	قطن	B1	world.materials_shop	126
+world.materials_shop.metal	metal	معدن	B2	world.materials_shop	126
+world.materials_shop.plastic	plastic	بلاستيك	C1	world.materials_shop	126
+world.materials_shop.stone	stone	حجر	C2	world.materials_shop	126
+world.materials_shop.wood	wood	خشب	C2	world.materials_shop	126
+world.materials_shop.wool	wool	صوف	C2	world.materials_shop	126
+world.nature_weather.cloud	cloud	سحابة	B1	world.nature_weather	126
+world.nature_weather.fog	fog	ضباب	B1	world.nature_weather	126
+world.nature_weather.forest	forest	غابة	B2	world.nature_weather	126
+world.nature_weather.island	island	جزيرة	B2	world.nature_weather	126
+world.nature_weather.lake	lake	بحيرة	B2	world.nature_weather	126
+world.nature_weather.moon	moon	قمر	C1	world.nature_weather	126
+world.nature_weather.mountain	mountain	جبل	C1	world.nature_weather	126
+world.nature_weather.rain	rain	مطر	C1	world.nature_weather	126
+world.nature_weather.river	river	نهر	C1	world.nature_weather	126
+world.nature_weather.sea	sea	بحر	C1	world.nature_weather	126
+world.nature_weather.sky	sky	سماء	C1	world.nature_weather	126
+world.nature_weather.snow	snow	ثلج	C2	world.nature_weather	126
+world.nature_weather.sun	sun	شمس	C2	world.nature_weather	126
+world.nature_weather.wind	wind	رياح	C2	world.nature_weather	126
+world.transport_travel.airplane	airplane	طائرة	B1	world.transport_travel	126
+world.transport_travel.airport	airport	مطار	B1	world.transport_travel	126
+world.transport_travel.bicycle	bicycle	دراجة هوائية	B1	world.transport_travel	126
+world.transport_travel.bus	bus	حافلة	B1	world.transport_travel	126
+world.transport_travel.car	car	سيارة	B1	world.transport_travel	126
+world.transport_travel.suitcase	suitcase	حقيبة سفر	C1	world.transport_travel	126
+world.transport_travel.taxi	taxi	سيارة أجرة	C2	world.transport_travel	126
+world.transport_travel.ticket	ticket	تذكرة	C2	world.transport_travel	126
+world.transport_travel.train	train	قطار	C2	world.transport_travel	126
+home.appliances.fan	fan	مروحة	B2	home.appliances	125
+home.appliances.washing_machine	washing machine	غسالة ملابس	C1	home.appliances	125
+home.bedroom.lamp	lamp	مصباح طاولة	C1	home.bedroom	125
+home.garden_clean.flower	flower	زهرة	C1	home.garden_clean	125
+home.garden_clean.grass	grass	عشب	C1	home.garden_clean	125
+home.garden_clean.tree	tree	شجرة	C1	home.garden_clean	125
+home.kitchen.cup	cup	كوب	B1	home.kitchen	125
+home.kitchen.lid	lid	غطاء القدر	C1	home.kitchen	125
+home.living.shelf	shelf	رف	C1	home.living	125
+home.living.window	window	نافذة	C1	home.living	125
+life.body_health.cough	cough	سعال	B1	life.body_health	125
+life.body_health.eye	eye	عين	B2	life.body_health	125
+life.body_health.face	face	وجه	B2	life.body_health	125
+life.body_health.hand	hand	يد	B2	life.body_health	125
+life.body_health.mouth	mouth	فم	B2	life.body_health	125
+life.body_health.neck	neck	رقبة	B2	life.body_health	125
+life.clothing.boots	boots	حذاء طويل	B1	life.clothing	125
+life.clothing.pocket	pocket	جيب	C1	life.clothing	125
+life.clothing.sweater	sweater	كنزة صوفية	C1	life.clothing	125
+life.clothing.umbrella	umbrella	مظلة مطر	C1	life.clothing	125
+life.food_drink.lunch	lunch	غداء	B2	life.food_drink	125
+life.food_drink.salad	salad	سلطة	B2	life.food_drink	125
+life.food_drink.snack	snack	وجبة خفيفة	B2	life.food_drink	125
+life.food_drink.soup	soup	حساء	B2	life.food_drink	125
+life.produce.carrot	carrot	جزر	B1	life.produce	125
+life.produce.lettuce	lettuce	خس	C1	life.produce	125
+life.produce.potato	potato	بطاطس	C1	life.produce	125
+life.spices_grains.flour	flour	دقيق	C1	life.spices_grains	125
+life.spices_grains.lentils	lentils	عدس	C1	life.spices_grains	125
+life.spices_grains.rice	rice	أرز	C1	life.spices_grains	125
+study.core_verbs.forget	forget	ينسى	B2	study.core_verbs	125
+study.core_verbs.learn	learn	يتعلم	B2	study.core_verbs	125
+study.core_verbs.open	open	يفتح	B2	study.core_verbs	125
+study.core_verbs.play	play	يلعب	B2	study.core_verbs	125
+study.core_verbs.remember	remember	يتذكر	B2	study.core_verbs	125
+study.core_verbs.see	see	يرى	B2	study.core_verbs	125
+study.core_verbs.sleep	sleep	ينام	B2	study.core_verbs	125
+study.core_verbs.try	try	يحاول	B2	study.core_verbs	125
+study.core_verbs.write	write	يكتب	B2	study.core_verbs	125
+study.numbers_time.evening	evening	مساء	B1	study.numbers_time	125
+study.numbers_time.morning	morning	صباح	B2	study.numbers_time	125
+study.numbers_time.night	night	ليل	B2	study.numbers_time	125
+study.numbers_time.second	second	ثانية	B2	study.numbers_time	125
+study.office_tech.camera	camera	كاميرا	B1	study.office_tech	125
+study.office_tech.charger	charger	شاحن	B1	study.office_tech	125
+study.office_tech.laptop	laptop	حاسوب محمول	B2	study.office_tech	125
+study.office_tech.phone	phone	هاتف	C1	study.office_tech	125
+study.office_tech.screen	screen	شاشة	C2	study.office_tech	125
+study.school.glue	glue	صمغ	B2	study.school	125
+world.animals_plants.branch	branch	غصن	B1	world.animals_plants	125
+world.city_directions.market	market	سوق	B2	world.city_directions	125
+world.city_directions.post_office	post office	مكتب بريد	C1	world.city_directions	125
+world.city_directions.restaurant	restaurant	مطعم	C1	world.city_directions	125
+world.jobs_sports.carpenter	carpenter	نجار	B1	world.jobs_sports	125
+world.jobs_sports.electrician	electrician	كهربائي	B2	world.jobs_sports	125
+world.jobs_sports.plumber	plumber	سباك	C1	world.jobs_sports	125
+world.nature_weather.beach	beach	شاطئ	B1	world.nature_weather	125
+world.nature_weather.ocean	ocean	محيط	C1	world.nature_weather	125
+world.nature_weather.storm	storm	عاصفة	C2	world.nature_weather	125
+world.nature_weather.waterfall	waterfall	شلال	C2	world.nature_weather	125
+world.transport_travel.boat	boat	قارب	B1	world.transport_travel	125
+world.transport_travel.driver	driver	سائق	B2	world.transport_travel	125
+world.transport_travel.hotel	hotel	فندق	B2	world.transport_travel	125
+world.transport_travel.map	map	خريطة	B2	world.transport_travel	125
+home.bathroom.sponge	sponge	إسفنجة	C1	home.bathroom	124
+home.bedroom.bedsheet	bedsheet	ملاءة سرير	B1	home.bedroom	124
+home.bedroom.pillow	pillow	وسادة	C1	home.bedroom	124
+life.body_health.shoulder	shoulder	كتف	B2	life.body_health	124
+life.food_drink.juice	juice	عصير	B2	life.food_drink	124
+life.produce.corn	corn	ذرة	B2	life.produce	124
+study.core_verbs.read	read	يقرأ	B2	study.core_verbs	124
+study.core_verbs.speak	speak	يتحدث	B2	study.core_verbs	124
+study.core_verbs.study	study	يدرس	B2	study.core_verbs	124
+study.numbers_time.winter	winter	فصل الشتاء	B2	study.numbers_time	124
+study.school.scissors	scissors	مقص ورق	C2	study.school	124
+study.school.university	university	جامعة	C2	study.school	124
+world.materials_shop.sand	sand	رمل	C1	world.materials_shop	124
+home.appliances.light_bulb	light bulb	مصباح كهربائي	C1	home.appliances	123
+home.kitchen.cupboard	cupboard	خزانة مطبخ	B1	home.kitchen	123
+life.body_health.finger	finger	إصبع	B2	life.body_health	123
+life.body_health.tooth	tooth	سن	B2	life.body_health	123
+life.clothing.jacket	jacket	سترة	C1	life.clothing	123
+life.family_traits.kind	kind	لطيف	B2	life.family_traits	123
+life.food_drink.ice_cream	ice cream	مثلجات	B2	life.food_drink	123
+life.produce.garlic	garlic	ثوم	C1	life.produce	123
+life.produce.lemon	lemon	ليمون	C1	life.produce	123
+study.core_verbs.finish	finish	ينهي	B2	study.core_verbs	123
+study.core_verbs.help	help	يساعد	B2	study.core_verbs	123
+study.core_verbs.listen	listen	يسمع	B2	study.core_verbs	123
+study.core_verbs.start	start	يبدأ	B2	study.core_verbs	123
+study.office_tech.tablet	tablet	جهاز لوحي	C2	study.office_tech	123
+study.school.backpack	backpack	حقيبة ظهر	B1	study.school	123
+world.transport_travel.travel	travel	سفر	C2	world.transport_travel	123
+home.kitchen.cutting_board	cutting board	لوح تقطيع	B1	home.kitchen	122
+world.city_directions.house	house	منزل	B2	world.city_directions	122
+world.nature_weather.thunder	thunder	رعد	C2	world.nature_weather	122
+world.transport_travel.road	road	طريق	C1	world.transport_travel	122
+home.kitchen.plate	plate	طبق	C1	home.kitchen	121
+life.body_health.leg	leg	ساق	B2	life.body_health	121
+life.family_traits.happy	happy	سعيد	B2	life.family_traits	121
+study.school.classroom	classroom	فصل دراسي	B1	study.school	121
+study.school.library	library	مكتبة	C1	study.school	121
+study.school.pen	pen	قلم حبر	C1	study.school	121
+study.school.sharpener	sharpener	مبراة	C2	study.school	121
+world.nature_weather.valley	valley	وادي	C2	world.nature_weather	121
+home.living.wall	wall	جدار	C1	home.living	120
+life.family_traits.cousin	cousin	ابن العم	B1	life.family_traits	120
+life.food_drink.yogurt	yogurt	زبادي	B2	life.food_drink	120
+world.animals_plants.root	root	جذر	C1	world.animals_plants	120
+life.clothing.button	button	زر	B1	life.clothing	119
+life.clothing.zipper	zipper	سحاب	C1	life.clothing	119
+life.family_traits.uncle	uncle	عم أو خال	B2	life.family_traits	119
+life.food_drink.egg	egg	بيضة	B2	life.food_drink	119
+study.office_tech.stapler	stapler	دباسة	C2	study.office_tech	119
+home.appliances.kettle	kettle	غلاية كهربائية	C1	home.appliances	118
+home.kitchen.pot	pot	قدر طبخ	C1	home.kitchen	118
+home.living.ceiling	ceiling	سقف	B1	home.living	118
+home.kitchen.glass	glass	كأس زجاجي	B2	home.kitchen	117
+study.numbers_time.summer	summer	فصل الصيف	B2	study.numbers_time	116
+home.colors.dark	dark	داكن	B1	home.colors	115
+home.living.living_room	living room	غرفة معيشة	C1	home.living	115
+home.living.stairs	stairs	درج المنزل	C1	home.living	115
+life.spices_grains.beans	beans	فاصوليا	B1	life.spices_grains	115
+study.office_tech.paperclip	paperclip	مشبك ورق	C1	study.office_tech	115
+world.nature_weather.star	star	نجم	C2	world.nature_weather	115
+world.transport_travel.station	station	محطة	C1	world.transport_travel	115
+home.appliances.freezer	freezer	مجمد	B2	home.appliances	114
+life.family_traits.strong	strong	قوي	B2	life.family_traits	114
+life.produce.pineapple	pineapple	أناناس	C1	life.produce	114
+world.city_directions.crosswalk	crosswalk	ممر مشاة	B1	world.city_directions	114
+world.materials_shop.box	box	صندوق	B1	world.materials_shop	114
+world.transport_travel.traffic	traffic	حركة المرور	C2	world.transport_travel	114
+life.body_health.elbow	elbow	كوع	B2	life.body_health	113
+world.city_directions.square	square	ميدان عام	C2	world.city_directions	113
+world.city_directions.tunnel	tunnel	نفق	C2	world.city_directions	111
+home.bedding_laundry.bed_sheet	bed sheet	شرشف	B1	home.bedding_laundry	67
+home.decor_light.clock	clock	ساعة حائط	B1	home.decor_light	67
+home.doors_windows.doorbell	doorbell	جرس الباب	B1	home.doors_windows	67
+home.doors_windows.key	key	مفتاح	B2	home.doors_windows	67
+home.electronics.turn_off	turn off	يطفئ	C2	home.electronics	67
+home.electronics.turn_on	turn on	يشغل	C2	home.electronics	67
+home.furniture.dining_table	dining table	طاولة طعام	B2	home.furniture	67
+home.house_rooms.dining_room	dining room	غرفة طعام	B2	home.house_rooms	67
+home.house_rooms.floor	floor	أرضية	C1	home.house_rooms	67
+home.tools_repair.ladder	ladder	سلم	C1	home.tools_repair	67
+home.tools_repair.repair	repair	إصلاح	C2	home.tools_repair	67
+home.tools_repair.rope	rope	حبل	C2	home.tools_repair	67
+life.appearance.old	old	مسن	C1	life.appearance	67
+life.appearance.tall	tall	طويل	C1	life.appearance	67
+life.appearance.thin	thin	نحيف	C1	life.appearance	67
+life.appearance.young	young	شاب	C2	life.appearance	67
+life.body_health.skin	skin	جلد	B2	life.body_health	67
+life.cooking_methods.bake	bake	يخبز	B1	life.cooking_methods	67
+life.cooking_methods.boil	boil	يغلي	B1	life.cooking_methods	67
+life.cooking_methods.chop	chop	يقطع	B1	life.cooking_methods	67
+life.cooking_methods.cook	cook	يطبخ	B1	life.cooking_methods	67
+life.cooking_methods.mix	mix	يخلط	B2	life.cooking_methods	67
+life.cooking_methods.peel	peel	يقشر	B2	life.cooking_methods	67
+life.cooking_methods.pour	pour	يصب	B2	life.cooking_methods	67
+life.cooking_methods.serve	serve	يقدم	C1	life.cooking_methods	67
+life.cooking_methods.taste	taste	يتذوق	C2	life.cooking_methods	67
+life.cooking_methods.wash_vegetables	wash vegetables	يغسل الخضار	C2	life.cooking_methods	67
+life.drinks.ice	ice	ثلج	C1	life.drinks	67
+life.drinks.orange_juice	orange juice	عصير برتقال	C1	life.drinks	67
+life.drinks.water	water	ماء	C1	life.drinks	67
+life.hobbies.drawing	drawing	رسم	B2	life.hobbies	67
+life.kids_play.ball	ball	كرة	B1	life.kids_play	67
+life.kids_play.playground	playground	ملعب أطفال	B2	life.kids_play	67
+life.meat_fish.fish	fish	سمك	B2	life.meat_fish	67
+life.medical.sneeze	sneeze	يعطس	C1	life.medical	67
+life.produce.coconut	coconut	جوز الهند	B2	life.produce	67
+life.produce.peas	peas	بازلاء	C1	life.produce	67
+life.restaurant.full	full	شبعان	B1	life.restaurant	67
+life.senses.color	color	لون	B1	life.senses	67
+life.senses.hear	hear	يسمع	B2	life.senses	67
+life.senses.hot	hot	ساخن	B2	life.senses	67
+life.senses.soft	soft	ناعم	C1	life.senses	67
+life.senses.touch	touch	لمس	C2	life.senses	67
+life.senses.wet	wet	مبلل	C2	life.senses	67
+life.shopping.shop	shop	متجر	B2	life.shopping	67
+study.adjectives.safe	safe	آمن	B2	study.adjectives	67
+study.business.goal	goal	هدف	B2	study.business	67
+study.calendar.spring	spring	ربيع	B2	study.calendar	67
+study.calendar.weekend	weekend	عطلة نهاية الأسبوع	B2	study.calendar	67
+study.computing.save	save	يحفظ	C2	study.computing	67
+study.computing.search	search	بحث	C2	study.computing	67
+study.documents.address	address	عنوان	B1	study.documents	67
+study.documents.envelope	envelope	ظرف	B1	study.documents	67
+study.documents.name	name	اسم	B2	study.documents	67
+study.language_learning.sentence	sentence	جملة	C2	study.language_learning	67
+study.opposites.front	front	أمام	B2	study.opposites	67
+study.opposites.high	high	مرتفع	B2	study.opposites	67
+study.opposites.inside	inside	داخل	B2	study.opposites	67
+study.opposites.outside	outside	خارج	B2	study.opposites	67
+study.opposites.thick	thick	سميك	B2	study.opposites	67
+study.phone_comm.receive	receive	يستقبل	C1	study.phone_comm	67
+study.phone_comm.send	send	يرسل	C1	study.phone_comm	67
+study.prepositions.near	near	قرب	B2	study.prepositions	67
+study.subjects.language	language	لغة	C1	study.subjects	67
+study.verbs_daily.bring	bring	يحضر	B2	study.verbs_daily	67
+study.verbs_daily.change	change	يغير	B2	study.verbs_daily	67
+study.verbs_daily.count	count	يعد	B2	study.verbs_daily	67
+study.verbs_daily.cut	cut	يقطع	B2	study.verbs_daily	67
+study.verbs_daily.find	find	يجد	B2	study.verbs_daily	67
+study.verbs_daily.lose	lose	يفقد	B2	study.verbs_daily	67
+study.verbs_daily.rest	rest	يستريح	B2	study.verbs_daily	67
+study.verbs_daily.say	say	يقول	B2	study.verbs_daily	67
+study.verbs_daily.sit	sit	يجلس	B2	study.verbs_daily	67
+study.verbs_daily.smile	smile	يبتسم	B2	study.verbs_daily	67
+study.verbs_daily.stand	stand	يقف	B2	study.verbs_daily	67
+study.verbs_daily.take	take	يأخذ	B2	study.verbs_daily	67
+study.verbs_daily.teach	teach	يعلم	B2	study.verbs_daily	67
+study.verbs_daily.use	use	يستخدم	B2	study.verbs_daily	67
+study.verbs_daily.wake_up	wake up	يستيقظ	B2	study.verbs_daily	67
+study.verbs_daily.wash	wash	يغسل	B2	study.verbs_daily	67
+study.verbs_daily.wear	wear	يلبس	B2	study.verbs_daily	67
+study.verbs_mind.need	need	يحتاج	B1	study.verbs_mind	67
+study.verbs_mind.want	want	يريد	C1	study.verbs_mind	67
+study.verbs_motion.drive	drive	يقود	B1	study.verbs_motion	67
+study.verbs_motion.enter	enter	يدخل	B1	study.verbs_motion	67
+study.verbs_motion.fly	fly	يطير	B1	study.verbs_motion	67
+study.verbs_motion.jump	jump	يقفز	B2	study.verbs_motion	67
+study.verbs_motion.leave	leave	يغادر	B2	study.verbs_motion	67
+study.verbs_motion.move	move	يتحرك	C1	study.verbs_motion	67
+study.verbs_motion.pull	pull	يسحب	C1	study.verbs_motion	67
+study.verbs_motion.push	push	يدفع	C1	study.verbs_motion	67
+study.verbs_motion.return	return	يعود	C1	study.verbs_motion	67
+study.verbs_motion.run	run	يركض	C1	study.verbs_motion	67
+study.verbs_motion.stop	stop	يتوقف	C1	study.verbs_motion	67
+study.verbs_motion.swim	swim	يسبح	C1	study.verbs_motion	67
+study.verbs_motion.walk	walk	يمشي	C1	study.verbs_motion	67
+world.airport.luggage	luggage	أمتعة	C1	world.airport	67
+world.buildings_places.park	park	حديقة عامة	B2	world.buildings_places	67
+world.directions.far	far	بعيد	B1	world.directions	67
+world.directions.route	route	مسار	B2	world.directions	67
+world.environment.recycling	recycling	إعادة تدوير	C2	world.environment	67
+world.geography.hill	hill	تلة	B2	world.geography	67
+world.hotel_tourism.room	room	غرفة فندق	B2	world.hotel_tourism	67
+world.jobs_sports.baker	baker	خباز	B1	world.jobs_sports	67
+world.plants_trees.plant	plant	يزرع	C2	world.plants_trees	67
+world.professions.mechanic	mechanic	ميكانيكي	C1	world.professions	67
+world.shapes_sizes.big	big	كبير	B1	world.shapes_sizes	67
+world.shapes_sizes.long	long	طويل المدى	B2	world.shapes_sizes	67
+world.shapes_sizes.round	round	مستدير	B2	world.shapes_sizes	67
+world.shapes_sizes.small	small	صغير	C1	world.shapes_sizes	67
+world.sports_fitness.stretch	stretch	تمدد	C2	world.sports_fitness	67
+world.vehicles.seat_belt	seat belt	حزام أمان	C1	world.vehicles	67
+world.vehicles.tram	tram	ترام	C1	world.vehicles	67
+world.water_sea.wave	wave	موجة	C2	world.water_sea	67
+common.people.gardener	gardener	بستاني		common.people	66
+common.verbs.fold	fold	يطوي		common.verbs	66
+home.doors_windows.frame	frame	إطار	B2	home.doors_windows	66
+home.doors_windows.front_door	front door	الباب الأمامي	B2	home.doors_windows	66
+home.electronics.headset	headset	سماعة رأس	B2	home.electronics	66
+home.house_rooms.bookmark	bookmark	فاصل كتاب	B1	home.house_rooms	66
+home.house_rooms.roof	roof	سقف المنزل	C1	home.house_rooms	66
+home.kitchen.garlic_press	garlic press	عصارة الثوم	B2	home.kitchen	66
+home.kitchen.ice_cube_tray	ice cube tray	صينية مكعبات الثلج	B2	home.kitchen	66
+life.cooking_methods.stir	stir	يحرك	C2	life.cooking_methods	66
+life.daily_routine.tidy	tidy		B2	life.daily_routine	66
+life.spices_grains.oil	oil	زيت	C1	life.spices_grains	66
+study.adjectives.early	early		B2	study.adjectives	66
+study.adjectives.late	late		B2	study.adjectives	66
+study.calendar.sunset	sunset	غروب	B2	study.calendar	66
+study.opposites.dirty	dirty		B1	study.opposites	66
+study.verbs_daily.wash_dishes	wash dishes	يغسل الأواني	B2	study.verbs_daily	66
+study.verbs_motion.ride	ride	يركب	C1	study.verbs_motion	66
+world.farm.field	field	حقل	B2	world.farm	66
+world.space.solar_system	solar system	المجموعة الشمسية	C1	world.space	66
+basics.greetings.sorry	sorry			basics.greetings	65
+home.kitchen.water_bottle	water bottle	زجاجة ماء	C1	home.kitchen	65
+life.feelings.sad	sad		B2	life.feelings	65
+study.opposites.low	low	منخفض	B2	study.opposites	65
+study.school.school_bus	school bus	حافلة مدرسية	C2	study.school	65
+basics.greetings.thanks	thanks			basics.greetings	64
+common.qualities.weak	weak	ضعيف		common.qualities	64
+life.food_drink.pepper	pepper	فلفل	B2	life.food_drink	64
+life.senses.heavy	heavy	ثقيل	B2	life.senses	64
+study.calendar.sunrise	sunrise	شروق	B2	study.calendar	64
+study.school.college	college	كلية	B2	study.school	64
+world.common_01.age	age	عمر		world.common_01	64
+common.objects.fountain	fountain	نافورة		common.objects	63
+home.kitchen.dish_rack	dish rack	حامل أطباق	B1	home.kitchen	63
+study.opposites.empty	empty	فارغ	B1	study.opposites	63
+study.opposites.fast	fast	سريع	B2	study.opposites	63
+study.opposites.hard	hard	صعب	B2	study.opposites	63
+study.opposites.new	new	جديد	B2	study.opposites	63
+study.opposites.slow	slow	بطيء	B2	study.opposites	63
+study.verbs_daily.breathe	breathe	يتنفس	B2	study.verbs_daily	63
+home.bedding_laundry.hang_clothes	hang clothes	نشر الملابس	B2	home.bedding_laundry	62
+study.media_news.share	share	مشاركة	C1	study.media_news	62
+study.opposites.quiet	quiet	هادئ	B2	study.opposites	62
+world.city_directions.bus_stop	bus stop	موقف حافلة	B1	world.city_directions	62
+world.materials.linen	linen	كتان	C1	world.materials	62
+home.bedding_laundry.fold_clothes	fold clothes	طي الملابس	B2	home.bedding_laundry	61
+study.verbs_daily.enjoy	enjoy	يستمتع	B2	study.verbs_daily	61
+world.transport_travel.bus_ticket	bus ticket	تذكرة حافلة	B1	world.transport_travel	61
+common.verbs.accept	accept	يقبل		common.verbs	60
+life.cooking_methods.grate	grate	يبشر	B2	life.cooking_methods	59
+life.produce.plum	plum	برقوق	C1	life.produce	59
+study.verbs_daily.blink	blink	يرمش	B2	study.verbs_daily	59
+study.verbs_daily.read_a_book	read a book	يقرأ كتابا	B2	study.verbs_daily	59
+world.transport_travel.train_ticket	train ticket	تذكرة قطار	C2	world.transport_travel	59
+study.verbs_daily.make_the_bed	make the bed	يرتب السرير	B2	study.verbs_daily	58
+common.verbs.refuse	refuse	يرفض		common.verbs	57
+home.appliances.coffee_maker	coffee maker	آلة صنع القهوة	B1	home.appliances	57
+study.verbs_daily.wait	wait	ينتظر	B2	study.verbs_daily	57
+world.professions.painter	painter	دهان	C1	world.professions	57
+common.objects.parcel	parcel	طرد		common.objects	56
+life.clothing.raincoat	raincoat	معطف مطر	C1	life.clothing	56
+life.cooking_methods.fill	fill	يحشو	B1	life.cooking_methods	56
+study.school.locker	locker	خزانة صغيرة	C1	study.school	56
+study.grammar_links.first	first	أولا	B1	study.grammar_links	55
+study.verbs_daily.check	check	يتحقق	B2	study.verbs_daily	55
+world.workplace_tools.work_gloves	work gloves	قفازات عمل	C2	world.workplace_tools	53
+home.house_rooms.lift	lift	مصعد	C1	home.house_rooms	52
+study.opposites.loud	loud	عالٍ	B2	study.opposites	52
+study.office_tech.desk_lamp	desk lamp	مصباح مكتب	B2	study.office_tech	51
+life.produce.orange	orange	برتقال	C1	life.produce	50
+study.verbs_motion.step	step	يخطو	C1	study.verbs_motion	50
+common.people.worker	worker	عامل		common.people	49
+study.school.ballpoint	ballpoint	قلم حبر جاف	B1	study.school	44
+study.verbs_daily.hold	hold	أمسك	B2	study.verbs_daily	44
+study.verbs_daily.take_a_walk	take a walk	يتمشى	B2	study.verbs_daily	44
+life.clothing.socks	socks	جوارب	C1	life.clothing	42
+study.verbs_daily.brush_teeth	brush teeth	ينظف أسنانه	B2	study.verbs_daily	42
+common.objects.bin	bin	صندوق نفايات		common.objects	37
+world.common_01.picture	picture	صورة		world.common_01	37
+home.tools_repair.string	string	خيط	C2	home.tools_repair	34
+study.school.school_bag	school bag	حقيبة مدرسية	C2	study.school	31
+study.verbs_daily.hug	hug		B2	study.verbs_daily	27
+home.decor_light.table_lamp	table lamp	مصباح طاولة	C1	home.decor_light	26
+life.senses.warm	warm	دافئ	C2	life.senses	22
+study.verbs_daily.work	work	يعمل	B2	study.verbs_daily	22
+world.common_02.last	last	أخير		world.common_02	19
+life.clothing.trousers	trousers		C1	life.clothing	17
+world.plants_trees.stem	stem		C2	world.plants_trees	17
+life.produce.grape	grape		C1	life.produce	15
+study.science_lab.light	light	ضوء	C1	study.science_lab	10
+life.daily_routine.wake_up	wake		B2	life.daily_routine	9
+world.common_01.quick	quick	سريع		world.common_01	9
+world.common_02.mail	mail	رسالة بريدية		world.common_02	8
+study.prepositions.below	below		B1	study.prepositions	5
+world.common_02.look	look			world.common_02	2
