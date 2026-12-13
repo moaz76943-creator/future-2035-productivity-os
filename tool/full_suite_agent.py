@@ -5,7 +5,7 @@ from datetime import datetime, timezone
 PACK_TOOLS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ai", "packs")
 sys.path.insert(0, PACK_TOOLS)
 from seed_input import stage_list, wrong_script
-from ai.provider_http import open_provider
+from ai.provider_http import APPROVED_MODELS, open_provider
 
 LOG_DIR = "packs/auto_batches"
 
@@ -44,9 +44,6 @@ def get_supported_languages() -> list:
     with open("lib/l10n/languages.json", encoding="utf-8") as stream:
         return [row["code"] for row in json.load(stream)
                 if not row.get("base") and row["code"].lower() not in EXCLUDED]
-
-APPROVED_MODELS = ("gemini-4-hydrogen", "gemini-4-neon", "gemini-4-carbon",
-                   "gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash")
 
 def detect_model(api_key: str) -> str:
     try:

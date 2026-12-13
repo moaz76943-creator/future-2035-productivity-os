@@ -3,6 +3,10 @@ import urllib.request
 from urllib.parse import urlsplit
 
 
+APPROVED_MODELS = ("gemini-4-hydrogen", "gemini-4-neon", "gemini-4-carbon",
+                   "gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash")
+
+
 class _NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         return None

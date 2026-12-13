@@ -179,3 +179,18 @@ with their pre-edit versions. Preserved all records and ordering. Added
 failure and retry tests for appending seeds, retaining existing metadata,
 and avoiding shifts when inserting beginner material. All 144 CSVs still
 match. No new meaning approvals were inferred from these generation tests.
+
+## Batch 13 · legacy candidate translator
+
+Separated CSV, provider and temporary checkout handling. Restricted selection
+to approved models and requests to the intended HTTPS endpoint, redacted
+provider errors, and rejected duplicate or malformed answer indices. Legacy
+imports skip backup snapshots and keep the ninth CSV field empty. The optional
+publisher preserves existing pack entries, uses a private detached checkout
+and leaves repository identity settings unchanged. It was not invoked.
+
+51 focused offline tests passed. With the four local seed files as read-only
+inputs, the temporary export accepted 94,917 of 97,978 rows and produced
+86,622 distinct entries across 122 codes. No source changed. All manually
+written Dart, Kotlin, Java and Python files now have fewer than 400 lines.
+No new vocabulary is marked meaning-reviewed.
