@@ -25,6 +25,10 @@ import '../widget_helpers.dart';
 void main() {
   test('only in-app paths are followed', () {
     expect(isAppRoute('/flashcards'), isTrue);
+    expect(isAppRoute('/focus?start=1'), isTrue);
+    for (final bad in [r'/\host', '/%2Fhost', '/%00', '/%FF', '/focus?q=%', '/%2E%2E/x']) {
+      expect(isAppRoute(bad), isFalse, reason: bad);
+    }
     expect(isAppRoute('https://example.com'), isFalse);
     expect(isAppRoute('//example.com/x'), isFalse);
     expect(isAppRoute('intent://x'), isFalse);

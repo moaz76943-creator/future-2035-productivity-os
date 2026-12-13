@@ -26,17 +26,21 @@ abstract class AppShortcutsPlatform {
   /// Routes of shortcuts used while the app is running.
   Stream<String> get opened;
 
+  void dispose();
+
   static AppShortcutsPlatform create() =>
       Platform.isAndroid ? ChannelAppShortcuts() : MemoryAppShortcuts();
 }
 
 class ChannelAppShortcuts implements AppShortcutsPlatform {
   ChannelAppShortcuts() {
+    _owner = this;
     _channel.setMethodCallHandler((call) async {
       if (call.method == 'open' && call.arguments is String) _opened.add(call.arguments as String);
     });
   }
 
+  static ChannelAppShortcuts? _owner;
   static const _channel = MethodChannel('future_os/shortcuts');
   final _opened = StreamController<String>.broadcast();
 
@@ -60,6 +64,15 @@ class ChannelAppShortcuts implements AppShortcutsPlatform {
 
   @override
   Stream<String> get opened => _opened.stream;
+
+  @override
+  void dispose() {
+    if (identical(_owner, this)) {
+      _channel.setMethodCallHandler(null);
+      _owner = null;
+    }
+    unawaited(_opened.close());
+  }
 }
 
 /// Tests and desktop.
@@ -82,4 +95,9 @@ class MemoryAppShortcuts implements AppShortcutsPlatform {
 
   @override
   Stream<String> get opened => _opened.stream;
+
+  @override
+  void dispose() {
+    unawaited(_opened.close());
+  }
 }

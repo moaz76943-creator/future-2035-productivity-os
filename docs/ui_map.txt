@@ -7,7 +7,7 @@
    123 lib/app/localization/app_locales.dart  [SupportedLanguage,AppLocales]
     58 lib/app/localization/fallback_localizations.dart  [FallbackLocalizationsDelegate,FallbackWidgetsLocalizationsDelegate,_RtlWidgetsLocalizations]
    171 lib/app/routing/app_router.dart
-    92 lib/app/routing/deep_links.dart
+   104 lib/app/routing/deep_links.dart
     22 lib/app/routing/navigation.dart
     45 lib/app/routing/routes.dart  [Routes]
    149 lib/app/shell/app_shell.dart  [AppShell,_AppShellState,ShellScope]
@@ -41,9 +41,9 @@
     81 lib/core/files/zip_reader.dart  [ZipReader,_Entry]
     87 lib/core/files/zip_writer.dart  [ZipWriter]
      6 lib/core/ids.dart
-    85 lib/core/platform/app_shortcuts.dart  [AppShortcut,AppShortcutsPlatform,ChannelAppShortcuts]
+   103 lib/core/platform/app_shortcuts.dart  [AppShortcut,AppShortcutsPlatform,ChannelAppShortcuts]
     34 lib/core/platform/focus_tools.dart  [ChannelFocusTools,MemoryFocusTools]
-    60 lib/core/platform/incoming_file.dart  [IncomingFilePlatform,ChannelIncomingFile,MemoryIncomingFile]
+    78 lib/core/platform/incoming_file.dart  [IncomingFilePlatform,ChannelIncomingFile,MemoryIncomingFile]
     34 lib/core/platform/media_picker.dart  [PickedMedia,PlatformMediaPicker]
    100 lib/core/platform/phone_care.dart  [PhoneInfo,PhoneCare,ChannelPhoneCare]
     64 lib/core/platform/speech_input.dart  [SpeechResult,SpeechText,SpeechCancelled]
@@ -168,7 +168,7 @@
     51 lib/features/flashcards/application/deck_order.dart  [DeckOrderNotifier]
    100 lib/features/flashcards/application/deck_view_prefs.dart  [DeckSort,DeckViewPrefs,DeckViewPrefsController]
     52 lib/features/flashcards/application/flashcards_providers.dart
-    62 lib/features/flashcards/application/incoming_deck.dart
+    66 lib/features/flashcards/application/incoming_deck.dart
     14 lib/features/flashcards/application/language_names.dart
    187 lib/features/flashcards/application/listen_controller.dart  [ListenMode,ListenState,ListenController]
     67 lib/features/flashcards/application/review_resume.dart  [ReviewResume,ReviewResumeStore]

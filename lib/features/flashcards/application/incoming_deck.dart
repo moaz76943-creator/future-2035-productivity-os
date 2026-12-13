@@ -13,9 +13,11 @@ import '../data/flashcards_repository.dart';
 import '../domain/deck_file.dart';
 import 'flashcards_providers.dart';
 
-final incomingFilePlatformProvider = Provider<IncomingFilePlatform>(
-  (ref) => IncomingFilePlatform.create(),
-);
+final incomingFilePlatformProvider = Provider<IncomingFilePlatform>((ref) {
+  final platform = IncomingFilePlatform.create();
+  ref.onDispose(platform.dispose);
+  return platform;
+});
 
 /// A deck file sent to the app (opened from a chat or the file manager): it is
 /// imported as a new deck and opened. Only this app's own deck format is
@@ -24,7 +26,7 @@ final incomingDeckProvider = Provider<void>((ref) {
   final platform = ref.read(incomingFilePlatformProvider);
 
   Future<void> handle(String? text) async {
-    if (text == null || text.trim().isEmpty) return;
+    if (!ref.mounted || text == null || text.trim().isEmpty) return;
     final context = rootNavigatorKey.currentContext;
     String? deckId;
     var added = 0;
@@ -45,7 +47,7 @@ final incomingDeckProvider = Provider<void>((ref) {
     } on Object {
       deckId = null;
     }
-    if (context == null || !context.mounted) return;
+    if (!ref.mounted || context == null || !context.mounted) return;
     final l10n = AppLocalizations.of(context);
     if (deckId == null) {
       showMessage(context, l10n.importFailed);
@@ -58,5 +60,7 @@ final incomingDeckProvider = Provider<void>((ref) {
   final sub = platform.opened.listen((t) => unawaited(handle(t)));
   ref.onDispose(() => unawaited(sub.cancel()));
   // After the first frame, so the router is ready.
-  WidgetsBinding.instance.addPostFrameCallback((_) async => handle(await platform.take()));
+  WidgetsBinding.instance.addPostFrameCallback((_) async {
+    if (ref.mounted) await handle(await platform.take());
+  });
 });

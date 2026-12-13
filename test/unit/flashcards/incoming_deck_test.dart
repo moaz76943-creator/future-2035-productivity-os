@@ -11,6 +11,25 @@ import '../../helpers.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
+  testWidgets('disposing before the first frame leaves the launch file pending', (tester) async {
+    final file = MemoryIncomingFile()..launch = 'pending';
+    addTearDown(file.dispose);
+    final container = ProviderContainer(
+      overrides: [incomingFilePlatformProvider.overrideWithValue(file)],
+    );
+    container.read(incomingDeckProvider);
+    container.dispose();
+    await tester.pump();
+    expect(file.launch, 'pending');
+  });
+
+  test('the provider closes its file stream on disposal', () async {
+    final container = ProviderContainer();
+    final done = container.read(incomingFilePlatformProvider).opened.drain<void>();
+    container.dispose();
+    await done;
+  });
+
   test('a deck file sent to the app becomes a new deck; other text is ignored', () async {
     final env = TestEnv();
     addTearDown(env.dispose);
