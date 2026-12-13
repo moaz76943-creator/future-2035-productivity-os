@@ -959,7 +959,6 @@
   "world.animals_plants.hi_0676_b1": "غابة مطيرة",
   "world.animals_plants.hi_0677_b1": "الحياة البرية",
   "world.animals_plants.hi_0678_b1": "زراعة الأشجار",
-  "world.animals_plants.hi_0679_b1": "رعاية الحيوانات",
   "world.animals_plants.hi_0680_b1": "نادر",
   "world.animals_plants.hi_0681_b1": "الأشجار تنقي الهواء",
   "world.animals_plants.hi_0682_b1": "الطيور تغرد صباحا",
@@ -997,7 +996,6 @@
   "world.city_directions.hi_0694_b1": "رصيف المشاة",
   "world.city_directions.hi_0695_b1": "موقف الحافلات",
   "world.city_directions.hi_0696_b1": "مسافة",
-  "world.city_directions.hi_0697_b1": "امش مستقيما",
   "world.city_directions.hi_0698_b1": "انعطف يسارا",
   "world.city_directions.hi_0699_b1": "قريب",
   "world.city_directions.hi_0700_b1": "بعيد",
@@ -2866,10 +2864,6 @@
    "ar": "زراعة الأشجار",
    "en": "plant trees"
   },
-  "world.animals_plants.hi_0679_b1": {
-   "ar": "رعاية الحيوانات",
-   "en": "care for animals"
-  },
   "world.animals_plants.hi_0680_b1": {
    "ar": "نادر",
    "en": "rare"
@@ -2941,10 +2935,6 @@
   "world.city_directions.hi_0696_b1": {
    "ar": "مسافة",
    "en": "distance"
-  },
-  "world.city_directions.hi_0697_b1": {
-   "ar": "امش مستقيما",
-   "en": "walk straight"
   },
   "world.city_directions.hi_0698_b1": {
    "ar": "انعطف يسارا",
@@ -4747,6 +4737,7 @@
   "life.clothing.dress": "पोशाक",
   "life.clothing.duffel_coat": "डफल कोट",
   "life.clothing.dungarees": "डंगरी",
+  "life.clothing.earmuffs": "कान ढकने वाला",
   "life.clothing.fabric": "कपड़ा",
   "life.clothing.fleece_jacket": "फ्लीस जैकेट",
   "life.clothing.flip_flops": "हवाई चप्पल",
@@ -6906,6 +6897,7 @@
   "phrases.hello_bye.see_you_tomorrow": "कल मिलते हैं",
   "phrases.hello_bye.talk_to_you_later": "बाद में बात करेंगे",
   "phrases.hello_bye.until_next_time": "अगली बार तक",
+  "phrases.hello_bye.until_tomorrow": "कल तक",
   "phrases.hello_bye.welcome_back": "फिर से स्वागत है",
   "phrases.home_talk.can_you_give_me_the_recipe": "क्या आप मुझे नुस्खा दे सकते हैं",
   "phrases.home_talk.can_you_help_me_with_the_cooki": "क्या आप खाना बनाने में मदद कर सकते हैं",
@@ -7119,6 +7111,7 @@
   "phrases.meeting.you_are_on_mute": "आपका माइक म्यूट है",
   "phrases.message.as_discussed_earlier": "जैसा पहले चर्चा हुई थी",
   "phrases.message.can_you_send_me_your_location": "क्या आप अपना स्थान भेज सकते हैं",
+  "phrases.message.check_your_email": "अपना ईमेल देखना",
   "phrases.message.did_you_get_my_message": "क्या मेरा संदेश मिला",
   "phrases.message.feel_free_to_reach_out_anytime": "कभी भी संपर्क करने में संकोच न करें",
   "phrases.message.for_your_information": "आपकी जानकारी के लिए",
@@ -10189,7 +10182,6 @@
   "world.animals_plants.hi_0676_b1": "वर्षावन",
   "world.animals_plants.hi_0677_b1": "वन्यजीव",
   "world.animals_plants.hi_0678_b1": "वृक्षारोपणकरना",
-  "world.animals_plants.hi_0679_b1": "पशुओंकीदेखभालकरना",
   "world.animals_plants.hi_0680_b1": "दुर्लभ",
   "world.animals_plants.hi_0681_b1": "पेडहवाकोशुद्धकरतेऔरशहरकोसुंदरबनातेहैं",
   "world.animals_plants.hi_0682_b1": "सुबहपक्षीडालोंपरचहचहातेहैं",
@@ -10342,7 +10334,6 @@
   "world.city_directions.hi_0694_b1": "पैदलपथ",
   "world.city_directions.hi_0695_b1": "बसस्टॉप",
   "world.city_directions.hi_0696_b1": "दूरी",
-  "world.city_directions.hi_0697_b1": "सीधेचलना",
   "world.city_directions.hi_0698_b1": "बाईंओरमुडना",
   "world.city_directions.hi_0699_b1": "निकटवर्ती",
   "world.city_directions.hi_0700_b1": "दूरस्थ",
@@ -13231,6 +13222,7 @@
   "life.clothing.dress": "A1",
   "life.clothing.duffel_coat": "C1",
   "life.clothing.dungarees": "C1",
+  "life.clothing.earmuffs": "C1",
   "life.clothing.fabric": "C1",
   "life.clothing.fleece_jacket": "C1",
   "life.clothing.flip_flops": "C1",
@@ -15390,6 +15382,7 @@
   "phrases.hello_bye.see_you_tomorrow": "B1",
   "phrases.hello_bye.talk_to_you_later": "B2",
   "phrases.hello_bye.until_next_time": "B1",
+  "phrases.hello_bye.until_tomorrow": "C1",
   "phrases.hello_bye.welcome_back": "B1",
   "phrases.home_talk.can_you_give_me_the_recipe": "C1",
   "phrases.home_talk.can_you_help_me_with_the_cooki": "B1",
@@ -15603,6 +15596,7 @@
   "phrases.meeting.you_are_on_mute": "C1",
   "phrases.message.as_discussed_earlier": "B2",
   "phrases.message.can_you_send_me_your_location": "B1",
+  "phrases.message.check_your_email": "C2",
   "phrases.message.did_you_get_my_message": "C1",
   "phrases.message.feel_free_to_reach_out_anytime": "C1",
   "phrases.message.for_your_information": "B2",
@@ -18673,7 +18667,6 @@
   "world.animals_plants.hi_0676_b1": "C1",
   "world.animals_plants.hi_0677_b1": "C1",
   "world.animals_plants.hi_0678_b1": "C1",
-  "world.animals_plants.hi_0679_b1": "C1",
   "world.animals_plants.hi_0680_b1": "C1",
   "world.animals_plants.hi_0681_b1": "C1",
   "world.animals_plants.hi_0682_b1": "C1",
@@ -18826,7 +18819,6 @@
   "world.city_directions.hi_0694_b1": "B2",
   "world.city_directions.hi_0695_b1": "B2",
   "world.city_directions.hi_0696_b1": "B2",
-  "world.city_directions.hi_0697_b1": "B2",
   "world.city_directions.hi_0698_b1": "B2",
   "world.city_directions.hi_0699_b1": "C1",
   "world.city_directions.hi_0700_b1": "C1",
@@ -20331,8 +20323,8 @@
   "world.workplace_tools": "कार्यस्थल और उपकरण"
  },
  "qa": {
-  "checked": 120,
-  "flagged": 8
+  "checked": 160,
+  "flagged": 10
  },
  "scale": "CEFR",
  "tier": 1

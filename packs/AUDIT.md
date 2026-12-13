@@ -79,7 +79,7 @@ Certain defects (errors) are quarantined and redone; warnings are only listed.
 | af | 7414 | 0 | 20 | advanced_topics.society_and_tech.af_1: longer than 48 characters |
 | ca | 7813 | 0 | 20 | advanced_topics.society_and_tech.ca_1: longer than 48 characters |
 | az | 7363 | 0 | 19 | advanced_topics.society_and_tech.az_1: punctuation at the edge |
-| hi | 8481 | 0 | 17 | home.colors.maroon: duplicate of home.colors.crimson |
+| hi | 8482 | 0 | 17 | home.colors.maroon: duplicate of home.colors.crimson |
 | be | 7380 | 0 | 16 | advanced_topics.society_and_tech.be_1: punctuation at the edge |
 | bs | 7799 | 0 | 15 | advanced_topics.society_and_tech.bs_1: punctuation at the edge |
 | id | 10519 | 0 | 14 | home.kitchen.teapot: duplicate of home.kitchen.pitcher |
