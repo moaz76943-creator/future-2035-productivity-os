@@ -227,3 +227,4 @@ changed. Native speakers have not reviewed these words.
 | Batch | Files | Rows | Edits | Examples |
 | --- | --- | ---: | ---: | --- |
 | 24 | 77, 78, 79, 80, 81, 82, 83, 136 | 640 | 642 | Hotels, travel, work experience and appointment requests |
+| 25 | 42, 43, 44, 45, 46, 47, 48, 131 | 598 | 496 | Everyday greetings, polite disagreement, invitations and encouragement |
