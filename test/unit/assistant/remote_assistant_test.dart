@@ -32,6 +32,10 @@ void main() {
         'https://',
         'https://user:pass@api.example.com',
         'javascript:alert(1)',
+        'https://example.org?api_key=private',
+        'https://example.org?access%5Ftoken=private',
+        'https://example.org#private',
+        'https://example.org:99999',
       ]) {
         expect(AssistantEndpoint.isValid(bad), isFalse, reason: bad);
       }
@@ -70,6 +74,34 @@ void main() {
         ],
       });
       await secrets.write(SecretKeys.assistantApiKey, 'sk-test');
+    });
+
+    test('saved credentials cannot follow another provider or port', () async {
+      final remote = build();
+      await remote.saveKey('example-key', endpoint: configured.assistantEndpoint);
+      expect(await remote.hasKey(endpoint: 'https://api.example.com:443/v1?api-version=1'), isTrue);
+      for (final endpoint in ['https://other.example.com', 'https://api.example.com:8443']) {
+        final changed = configured.copyWith(
+          assistantEndpoint: endpoint,
+          assistantRemoteConsent: true,
+        );
+        expect(await remote.isConfigured(changed), isFalse);
+        await expectLater(
+          remote.summarize(
+            text: 'private',
+            settings: changed,
+            askConsent: (_) async => ConsentDecision.once,
+          ),
+          throwsA(isA<AssistantNotConfigured>()),
+        );
+      }
+      expect(requests, isEmpty);
+      await remote.summarize(
+        text: 'note',
+        settings: configured,
+        askConsent: (_) async => ConsentDecision.once,
+      );
+      expect(requests.single.headers['Authorization'], 'Bearer example-key');
     });
 
     test('declined consent sends no request', () async {

@@ -41,7 +41,32 @@ abstract final class AssistantEndpoint {
     if (v.isEmpty) return null;
     final u = Uri.tryParse(v);
     if (u == null || u.scheme.toLowerCase() != 'https' || u.host.isEmpty) return null;
-    if (u.userInfo.isNotEmpty) return null;
+    if (u.userInfo.isNotEmpty || u.hasFragment || u.port < 1 || u.port > 65535) return null;
+    // The endpoint is persisted in ordinary settings. Credentials belong only
+    // in the separate secure key field. Preserve provider API-version options.
+    try {
+      for (final name in u.queryParameters.keys) {
+        final field = name.toLowerCase().replaceAll(RegExp('[^a-z0-9]'), '');
+        if (const {
+          'key',
+          'apikey',
+          'xapikey',
+          'xgoogapikey',
+          'token',
+          'accesstoken',
+          'auth',
+          'authorization',
+          'password',
+          'secret',
+          'clientsecret',
+          'sig',
+        }.contains(field)) {
+          return null;
+        }
+      }
+    } on FormatException {
+      return null;
+    }
     var path = u.path;
     while (path.endsWith('/')) {
       path = path.substring(0, path.length - 1);
@@ -59,6 +84,8 @@ abstract final class AssistantEndpoint {
   }
 
   static bool isValid(String raw) => chatCompletionsUrl(raw) != null;
+
+  static String? origin(String raw) => chatCompletionsUrl(raw)?.origin;
 
   static String? host(String raw) => chatCompletionsUrl(raw)?.host;
 }
@@ -86,18 +113,38 @@ class RemoteAssistant {
 
   static const maxInputChars = 16000;
 
-  Future<bool> hasKey() async {
-    final k = await secrets.read(SecretKeys.assistantApiKey);
-    return k != null && k.trim().isNotEmpty;
+  // Keep the destination and key in one atomic secure-storage value.
+  // A restored settings file must not redirect a saved credential.
+  Future<String?> _readKey(Uri? url) async {
+    final stored = await secrets.read(SecretKeys.assistantApiKey);
+    if (stored == null || stored.trim().isEmpty) return null;
+    final split = stored.indexOf('\n');
+    if (split < 0) return stored; // Existing installations stored just the key.
+    if (url != null && stored.substring(0, split) != url.origin) return null;
+    return stored.substring(split + 1);
   }
 
-  Future<void> saveKey(String key) => secrets.write(SecretKeys.assistantApiKey, key.trim());
+  Future<bool> hasKey({String? endpoint}) async {
+    final url = endpoint == null ? null : AssistantEndpoint.chatCompletionsUrl(endpoint);
+    if (endpoint != null && url == null) return false;
+    return await _readKey(url) != null;
+  }
+
+  Future<void> saveKey(String key, {String? endpoint}) async {
+    final value = key.trim();
+    final origin = endpoint == null ? null : AssistantEndpoint.origin(endpoint);
+    if ((endpoint != null && origin == null) ||
+        value.isEmpty ||
+        value.contains(RegExp(r'[\r\n]'))) {
+      throw const AssistantNotConfigured();
+    }
+    await secrets.write(SecretKeys.assistantApiKey, origin == null ? value : '$origin\n$value');
+  }
 
   Future<void> deleteKey() => secrets.delete(SecretKeys.assistantApiKey);
 
   /// Whether a provider is fully configured (endpoint + key).
-  Future<bool> isConfigured(AppSettings s) async =>
-      AssistantEndpoint.isValid(s.assistantEndpoint) && await hasKey();
+  Future<bool> isConfigured(AppSettings s) async => await hasKey(endpoint: s.assistantEndpoint);
 
   /// Summarizes [text]. [askConsent] is called unless the user already
   /// chose "do not ask again" for the configured provider. Returns the
@@ -109,7 +156,7 @@ class RemoteAssistant {
   }) async {
     final url = AssistantEndpoint.chatCompletionsUrl(settings.assistantEndpoint);
     if (url == null) throw const AssistantNotConfigured();
-    final key = await secrets.read(SecretKeys.assistantApiKey);
+    final key = await _readKey(url);
     if (key == null || key.trim().isEmpty) throw const AssistantNotConfigured();
 
     ConsentDecision? decision;

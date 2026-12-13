@@ -26,12 +26,17 @@ class _SummarizeSheetState extends ConsumerState<SummarizeSheet> {
           .summarize(
             text: text,
             settings: settings,
-            askConsent: (host) => showConsentDialog(context, host),
+            askConsent: (host) async => mounted ? showConsentDialog(context, host) : null,
           );
+      if (!mounted) return;
       if (decision == ConsentDecision.always) {
         await ref
             .read(settingsProvider.notifier)
-            .update((s) => s.copyWith(assistantRemoteConsent: true));
+            .update(
+              (s) => s.assistantEndpoint == settings.assistantEndpoint
+                  ? s.copyWith(assistantRemoteConsent: true)
+                  : s,
+            );
       }
       if (mounted) setState(() => _summary = summary);
     } on AssistantConsentDeclined {
