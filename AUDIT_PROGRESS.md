@@ -211,3 +211,4 @@ and byte-for-byte regeneration.
 | 18 | ja, ko, zh, zh_Hant, vi, th | 169 | Greetings, occupations, ordering food and asking for language help |
 | 19 | tr, az, uz, kk, ky, mn | 275 | Time, jobs, household items and shopping |
 | 20 | et, lv, lt, fi, hu | 242 | Numbers, expressions of contrast, dining and shopping |
+| 21 | hy, ka, fa, ur, sw | 256 | Good wishes, household words, prepositions and shopping |
