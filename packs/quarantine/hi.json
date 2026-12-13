@@ -58,5 +58,9 @@
  "world.countries.flag": "झंडा",
  "world.hotel_tourism.travel_insurance": "यात्रा बीमा",
  "world.jobs_sports.soldier": "सैनिक",
- "world.professions.banker": "बैंककर्मी"
+ "world.professions.banker": "बैंककर्मी",
+ "world.vehicles.mirror_car": {
+  "reason": "spot-check: reviewer flagged it",
+  "word": "पीछे देखने का शीशा"
+ }
 }

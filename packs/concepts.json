@@ -17100,6 +17100,11 @@
    "en": "disinfectant",
    "note": "a chemical liquid that destroys bacteria on surfaces"
   },
+  "dry_shampoo": {
+   "emoji": "🧴",
+   "en": "dry shampoo",
+   "note": "powder or spray that absorbs oil between washes"
+  },
   "emery_board": {
    "emoji": "",
    "en": "emery board",
@@ -17178,6 +17183,11 @@
    "en": "hand wash",
    "note": ""
   },
+  "heat_protectant": {
+   "emoji": "🧴",
+   "en": "heat protectant",
+   "note": "spray or cream shielding hair from styling heat"
+  },
   "henna": {
    "ar": "حناء",
    "emoji": "",
@@ -17205,6 +17215,11 @@
    "emoji": "",
    "en": "kohl",
    "note": ""
+  },
+  "konjac_sponge": {
+   "emoji": "🧽",
+   "en": "konjac sponge",
+   "note": "soft natural sponge for facial cleansing"
   },
   "lip_balm": {
    "ar": "مرطب شفاه",
@@ -17234,6 +17249,11 @@
    "emoji": "",
    "en": "manicure",
    "note": ""
+  },
+  "micellar_water": {
+   "emoji": "💧",
+   "en": "micellar water",
+   "note": "gentle cleansing water with tiny oil molecules"
   },
   "mirror": {
    "ar": "مرآة",
@@ -17449,6 +17469,11 @@
    "emoji": "",
    "en": "washing hair",
    "note": ""
+  },
+  "water_flosser": {
+   "emoji": "💧",
+   "en": "water flosser",
+   "note": "device that jets water between teeth and gums"
   }
  },
  "life.personality": {
@@ -21003,6 +21028,11 @@
    "en": "brownie",
    "note": ""
   },
+  "butterscotch": {
+   "emoji": "🍬",
+   "en": "butterscotch",
+   "note": "hard candy or sauce made from brown sugar and butter"
+  },
   "candy": {
    "ar": "حلوى",
    "emoji": "",
@@ -21314,6 +21344,11 @@
    "emoji": "🍮",
    "en": "panna cotta",
    "note": "Set cream dessert flavoured with vanilla"
+  },
+  "parfait": {
+   "emoji": "🍨",
+   "en": "parfait",
+   "note": "layered dessert of yogurt or cream, fruit, and granola"
   },
   "pavlova": {
    "emoji": "🍰",
@@ -26698,10 +26733,28 @@
    "en": "basically",
    "note": ""
   },
+  "first_of_all": {
+   "ar": "أولًا وقبل كل شيء",
+   "emoji": "",
+   "en": "first of all",
+   "note": ""
+  },
+  "for_example": {
+   "ar": "على سبيل المثال",
+   "emoji": "",
+   "en": "for example",
+   "note": ""
+  },
   "for_instance": {
    "ar": "مثلًا",
    "emoji": "",
    "en": "for instance",
+   "note": ""
+  },
+  "furthermore": {
+   "ar": "علاوة على ذلك",
+   "emoji": "",
+   "en": "furthermore",
    "note": ""
   },
   "however": {
