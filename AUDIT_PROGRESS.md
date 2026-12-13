@@ -269,3 +269,11 @@ Other fixes include unsaved changes in Afrikaans and the singular overdue
 prompt in Icelandic. Verified 83 changed values and all 71 locales.
 Additional Finnish keys outside chunk 1 do not confer full chunk approval.
 ARB meaning review is at 99 of 888.
+
+## Batch 30 · task actions and count-sensitive prompts
+
+Reviewed chunk 1 for be, bg, mk, ru and uk. Checked the Icelandic overdue
+message again so that the same grammatical form can display counts such as
+21. Kept the actual count in every affected plural branch. Corrected undo,
+time limits and preview labels among 46 edits. The localization check passed
+for 71 locales. ARB meaning review is at 104 of 888.

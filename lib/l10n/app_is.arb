@@ -102,7 +102,7 @@
   "quickAddNote": "Ný glósa",
   "quickAddEvent": "Nýr viðburður",
   "quickStartFocus": "Einbeiting",
-  "insightOverdue": "{count, plural, =1{Skilafrestur eins verkefnis er liðinn. Breyttu skiladeginum eða ljúktu verkefninu fyrst.} other{Skilafrestur er liðinn hjá {count} verkefnum. Byrjaðu á því mikilvægasta.}}",
+  "insightOverdue": "{count, plural, one{Skilafrestur er liðinn hjá {count} verkefni. Breyttu skiladeginum eða byrjaðu á því mikilvægasta.} other{Skilafrestur er liðinn hjá {count} verkefnum. Byrjaðu á því mikilvægasta.}}",
   "insightFocusGap": "Það vantar {minutes} mín. til að ná einbeitingarmarkmiði dagsins.",
   "insightCardsDue": "Rifjaðu upp spjöld dagsins á meðan efnið er enn í fersku minni.",
   "insightAllClear": "Allt er á áætlun. Skipuleggðu morgundaginn eða taktu þér stutt hlé.",
