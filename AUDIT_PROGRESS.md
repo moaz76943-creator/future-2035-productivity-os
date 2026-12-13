@@ -421,3 +421,9 @@ Verified all 71 locales. ARB meaning review is at 232 of 888.
 Reviewed chunk 3 for id, ms, fil, vi, th, sw. Corrected literal card statuses, note prompts and task deadlines.
 Separated Vietnamese labels for tags and study cards.
 Verified all 71 locales. ARB meaning review is at 238 of 888.
+
+## Batch 51 · Clarify review timing and linked task progress in Arabic, Persian and Urdu
+
+Reviewed chunk 3 for ar, fa, ur. Reworded the prompt to set a first goal and explained the effect
+of completing each linked task. Preserved plural forms and placeholders.
+Verified all 71 locales. ARB meaning review is at 241 of 888.
