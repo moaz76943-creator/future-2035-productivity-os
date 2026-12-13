@@ -1803,11 +1803,11 @@
   "@statActiveGoals": {
     "description": "Stat label"
   },
-  "statEstimated": "Estimated work completed",
+  "statEstimated": "Estimated time for completed tasks",
   "@statEstimated": {
     "description": "Stat label for sum of estimates"
   },
-  "statEstimatedNote": "Based on your estimates, not measured time",
+  "statEstimatedNote": "Based on the time you estimated for each task",
   "@statEstimatedNote": {
     "description": "Caption distinguishing estimates from measurements"
   },
@@ -1923,7 +1923,7 @@
   "@assistantTitle": {
     "description": "Screen title"
   },
-  "assistantIntro": "Planning help that works on your device. Optionally connect an AI provider you choose for summaries and generation.",
+  "assistantIntro": "Plan your day on this device. For note summaries, you can connect an AI provider of your choice.",
   "@assistantIntro": {
     "description": "Intro text"
   },
@@ -1939,7 +1939,7 @@
   "@assistantPlanDay": {
     "description": "Action"
   },
-  "assistantPlanDayDesc": "Orders open tasks by urgency, priority and estimate, and fits them around your events.",
+  "assistantPlanDayDesc": "Schedules open tasks around your events using urgency, priority and estimated duration.",
   "@assistantPlanDayDesc": {
     "description": "Action description"
   },
@@ -1947,7 +1947,7 @@
   "@assistantExtractTasks": {
     "description": "Action"
   },
-  "assistantExtractTasksDesc": "Finds checklist items and action lines in a note and turns them into tasks.",
+  "assistantExtractTasksDesc": "Turns unchecked items and to-do lines in a note into tasks.",
   "@assistantExtractTasksDesc": {
     "description": "Action description"
   },
@@ -1963,7 +1963,7 @@
   "@assistantSummarize": {
     "description": "Action"
   },
-  "assistantSummarizeDesc": "Requires an AI provider. The note is sent only after you confirm.",
+  "assistantSummarizeDesc": "Sends the selected note to your AI provider with your permission.",
   "@assistantSummarizeDesc": {
     "description": "Action description"
   },
@@ -1971,11 +1971,11 @@
   "@assistantWorkload": {
     "description": "Action"
   },
-  "assistantWorkloadDesc": "Compares estimated work with your free time this week.",
+  "assistantWorkloadDesc": "Compares the time you expect tasks to take with your free time this week.",
   "@assistantWorkloadDesc": {
     "description": "Action description"
   },
-  "assistantPlanEmpty": "No open tasks to plan. Enjoy the space.",
+  "assistantPlanEmpty": "You have no open tasks to schedule. Enjoy your free time.",
   "@assistantPlanEmpty": {
     "description": "Result when nothing to plan"
   },
@@ -2080,7 +2080,7 @@
   "@assistantApiKeyStored": {
     "description": "Help text"
   },
-  "assistantHttpsOnly": "Only HTTPS endpoints are allowed",
+  "assistantHttpsOnly": "Use an HTTPS address without a key or password",
   "@assistantHttpsOnly": {
     "description": "Validation"
   },
@@ -2088,7 +2088,7 @@
   "@assistantConsentTitle": {
     "description": "Consent dialog title"
   },
-  "assistantConsentBody": "The selected note text will leave this device and be processed by {host}. Nothing else is sent.",
+  "assistantConsentBody": "This device will send the selected note’s title and text to {host} for a summary.",
   "@assistantConsentBody": {
     "description": "Consent dialog body",
     "placeholders": {
@@ -2113,7 +2113,7 @@
   "@assistantDisabledTitle": {
     "description": "Empty state"
   },
-  "assistantDisabledMessage": "Turn it on to use planning tools. No data leaves your device unless you connect a provider and confirm each request.",
+  "assistantDisabledMessage": "Turn on the assistant to plan on this device. Sending a note for a summary requires your permission.",
   "@assistantDisabledMessage": {
     "description": "Empty state"
   },
@@ -2258,7 +2258,7 @@
   "@settingsRestore": {
     "description": "Setting"
   },
-  "settingsRestoreDesc": "Replaces all data on this device",
+  "settingsRestoreDesc": "Replaces your Deep Focus data on this device",
   "@settingsRestoreDesc": {
     "description": "Setting description"
   },
@@ -2266,7 +2266,7 @@
   "@settingsErase": {
     "description": "Setting"
   },
-  "settingsEraseDesc": "Permanently delete everything on this device",
+  "settingsEraseDesc": "Permanently deletes your Deep Focus data from this device",
   "@settingsEraseDesc": {
     "description": "Setting description"
   },

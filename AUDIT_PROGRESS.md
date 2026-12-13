@@ -470,3 +470,12 @@ Reviewed chunk 3 for kn, ml, si, ta, te. Replaced literal deck terminology in Ta
 references in later chunks. Those chunks remain pending. Checked all
 66 full translations for scheduling, notes, study, goals and habits.
 Verified all 71 locales. ARB meaning review is at 276 of 888.
+
+## Batch 59 · Align summary consent and app data warnings with actual behavior
+
+Reviewed English chunks 7–8 and chunk 4 for de, es, fr, it, nl and pt.
+Rechecked the European Portuguese overrides. Compared assistant consent,
+note selection and time estimates with
+their implementations. Consent can be remembered for a provider. Scoped
+restore and deletion warnings to Deep Focus data on the device.
+Verified all 71 locales. ARB meaning review is at 284 of 888.
