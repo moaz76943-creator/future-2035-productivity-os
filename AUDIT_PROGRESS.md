@@ -451,3 +451,9 @@ Verified all 71 locales. ARB meaning review is at 257 of 888.
 Reviewed chunk 3 for az, kk, ky, tr, uz. Changed a Turkish label that said a due task was complete.
 Clarified numeric targets in Kazakh and Kyrgyz.
 Verified all 71 locales. ARB meaning review is at 262 of 888.
+
+## Batch 56 · Clarify card imports, note references and scheduling in three locales
+
+Reviewed chunk 3 for hy, ka, mn. Clarified the Tab separator and learned-card label in Armenian.
+Fixed the Mongolian import error and the direction of Georgian note links.
+Verified all 71 locales. ARB meaning review is at 265 of 888.
