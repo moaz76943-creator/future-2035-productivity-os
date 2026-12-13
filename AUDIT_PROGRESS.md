@@ -415,3 +415,9 @@ Verified all 71 locales. ARB meaning review is at 228 of 888.
 Reviewed chunk 3 for ja, ko, zh, zh_Hant. Replaced blank-page metaphors with writing prompts.
 Clarified which cards need review and how linked tasks affect progress.
 Verified all 71 locales. ARB meaning review is at 232 of 888.
+
+## Batch 50 · Distinguish mastered cards from cards due for review in six locales
+
+Reviewed chunk 3 for id, ms, fil, vi, th, sw. Corrected literal card statuses, note prompts and task deadlines.
+Separated Vietnamese labels for tags and study cards.
+Verified all 71 locales. ARB meaning review is at 238 of 888.
