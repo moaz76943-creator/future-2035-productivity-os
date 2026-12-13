@@ -7,6 +7,7 @@ class _SummarizeSheetState extends ConsumerState<SummarizeSheet> {
   String? _error;
 
   Future<void> _run(NoteRow n) async {
+    if (_busy) return;
     final l10n = context.l10n;
     setState(() {
       _note = n;
@@ -72,7 +73,7 @@ class _SummarizeSheetState extends ConsumerState<SummarizeSheet> {
               label: Text(l10n.assistantCopy),
             ),
       children: [
-        _NoteHeader(note: _note!, onChange: () => setState(() => _note = null)),
+        _NoteHeader(note: _note!, onChange: _busy ? null : () => setState(() => _note = null)),
         if (_busy) LoadingState(label: l10n.assistantSummarizing, rows: 2),
         if (_error != null)
           ErrorState(

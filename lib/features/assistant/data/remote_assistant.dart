@@ -115,13 +115,25 @@ class RemoteAssistant {
 
   // Keep the destination and key in one atomic secure-storage value.
   // A restored settings file must not redirect a saved credential.
-  Future<String?> _readKey(Uri? url) async {
+  // Serialize migration with replacement and deletion, including across
+  // provider rebuilds. Never hold the queue while waiting for user input.
+  static Future<void> _pending = Future<void>.value();
+
+  Future<void> _editKey(Future<void> Function() edit) {
+    final result = _pending.then((_) => edit());
+    _pending = result.catchError((Object _) {});
+    return result;
+  }
+
+  Future<({String key, bool bound})?> _readKey(Uri? url) async {
     final stored = await secrets.read(SecretKeys.assistantApiKey);
     if (stored == null || stored.trim().isEmpty) return null;
     final split = stored.indexOf('\n');
-    if (split < 0) return stored; // Existing installations stored just the key.
+    if (split < 0) return (key: stored, bound: false);
     if (url != null && stored.substring(0, split) != url.origin) return null;
-    return stored.substring(split + 1);
+    final key = stored.substring(split + 1);
+    if (key.trim().isEmpty || key.contains(RegExp(r'[\r\n]'))) return null;
+    return (key: key, bound: true);
   }
 
   Future<bool> hasKey({String? endpoint}) async {
@@ -138,10 +150,12 @@ class RemoteAssistant {
         value.contains(RegExp(r'[\r\n]'))) {
       throw const AssistantNotConfigured();
     }
-    await secrets.write(SecretKeys.assistantApiKey, origin == null ? value : '$origin\n$value');
+    await _editKey(
+      () => secrets.write(SecretKeys.assistantApiKey, origin == null ? value : '$origin\n$value'),
+    );
   }
 
-  Future<void> deleteKey() => secrets.delete(SecretKeys.assistantApiKey);
+  Future<void> deleteKey() => _editKey(() => secrets.delete(SecretKeys.assistantApiKey));
 
   /// Whether a provider is fully configured (endpoint + key).
   Future<bool> isConfigured(AppSettings s) async => await hasKey(endpoint: s.assistantEndpoint);
@@ -156,14 +170,25 @@ class RemoteAssistant {
   }) async {
     final url = AssistantEndpoint.chatCompletionsUrl(settings.assistantEndpoint);
     if (url == null) throw const AssistantNotConfigured();
-    final key = await _readKey(url);
-    if (key == null || key.trim().isEmpty) throw const AssistantNotConfigured();
+    final credential = await _readKey(url);
+    if (credential == null) throw const AssistantNotConfigured();
 
     ConsentDecision? decision;
-    if (!settings.assistantRemoteConsent) {
-      decision = await askConsent(url.host);
+    // A legacy key has no trusted destination. A consent flag restored
+    // from settings alone cannot authorize its first use.
+    if (!credential.bound || !settings.assistantRemoteConsent) {
+      decision = await askConsent(url.authority);
       if (decision == null) throw const AssistantConsentDeclined();
+      await _editKey(() async {
+        if (await _readKey(url) != credential) throw const AssistantNotConfigured();
+        // One-time consent must never activate an old "always" preference.
+        if (!credential.bound &&
+            (!settings.assistantRemoteConsent || decision == ConsentDecision.always)) {
+          await secrets.write(SecretKeys.assistantApiKey, '${url.origin}\n${credential.key}');
+        }
+      });
     }
+    final key = credential.key;
 
     final input = text.length > maxInputChars ? text.substring(0, maxInputChars) : text;
     final body = jsonEncode({

@@ -313,7 +313,7 @@ class _ExtractTasksSheetState extends ConsumerState<ExtractTasksSheet> {
 class _NoteHeader extends StatelessWidget {
   const _NoteHeader({required this.note, required this.onChange});
   final NoteRow note;
-  final VoidCallback onChange;
+  final VoidCallback? onChange;
 
   @override
   Widget build(BuildContext context) {
