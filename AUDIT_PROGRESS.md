@@ -379,3 +379,11 @@ Reviewed chunk 2 for fa, hi, hy, ka, mn, ne, pa, sw and ur. Replaced
 ambiguous cancellation actions with explicit discard wording, clarified
 prior tasks, and kept the actual Hindi counts in timer and reminder
 messages. Verified all 71 locales. ARB meaning review is at 200 of 888.
+
+## Batch 45 · second section complete
+
+Reviewed chunk 2 for bn, gu, kn, ml, mr, si, ta and te. Checked session
+times, prerequisite controls, custom intervals and project summaries
+against the English source. All 71 locales passed structural checks.
+All full translations now have contextual review through key 255.
+ARB meaning review is at 208 of 888. The next section starts at eventKind.
