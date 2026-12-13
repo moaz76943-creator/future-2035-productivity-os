@@ -345,3 +345,9 @@ Reviewed chunk 2 for ar, ja, ko, zh and zh_Hant. Clarified alerts, the
 difference between discarding a session and deleting an existing one,
 and which task must finish first. Verified all 71 locales. ARB meaning
 review is at 165 of 888.
+
+## Batch 40 · reminders, task prerequisites and archives
+
+Reviewed chunk 2 for fil, id, ms, th and vi. Clarified when reminders fire,
+which tasks come first and what the archive filter shows. Verified edited
+values and all 71 effective locales. ARB meaning review is at 170 of 888.
