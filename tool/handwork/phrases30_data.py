@@ -1,631 +1,112 @@
 """Phrases batch 30 (wave 3): id ms vi ca hr sk. One translation per line in the order of phrases25_data; gender-neutral wording; blank line = unsure."""
+from phrase_columns import anchored
 from w3 import build
 CODES = ['id', 'ms', 'vi', 'ca', 'hr', 'sk']
 SCRIPT = {c: 'Latn' for c in CODES}
-LANG = {
-'id': """Senang bertemu denganmu
-Semoga malammu menyenangkan
-Sampaikan salamku untuk keluargamu
-Saya senang berada di sini
-Saya baru di sini
-Saya punya dua saudara laki-laki
-Saya sudah tinggal di sini setahun
-Di sini nyaman
-Apakah kamu orang sini
-Apakah kamu sering ke sini
-Apa yang membawamu ke sini
-Semoga sukses ujiannya
-Semoga semuanya lancar
-Terima kasih sudah menunggu
-Maaf mengganggu
-Saya membuat kesalahan
-Bisakah Anda membuka jendela
-Tidak apa-apa
-Saya belum tahu
-Biar saya pikirkan dulu
-Selamat pagi semuanya
-Terima kasih sudah datang
-Senang berkenalan dengan Anda
-Di mana saya bisa menemukan sepatu
-Apakah ada yang warna biru
-Saya sedang mencari hadiah
-Berapa harga ini
-Bolehkah saya mencoba ini
-Apakah ada warna lain
-Saya ambil dua ini
-Apakah ada kantong
-Bisakah dibungkus sebagai hadiah
-Meja untuk dua orang, tolong
-Bolehkah kami duduk dekat jendela
-Kami sudah memesan tempat
-Saya mau sup
-Apakah hidangan ini pedas
-Bisakah tanpa bawang
-Saya alergi kacang
-Apakah mengandung susu
-Saya tidak boleh makan apa pun yang berisi telur
-Bisakah kami membayar terpisah
-Apakah biaya layanan sudah termasuk
-Seberapa jauh itu
-Satu tiket, tolong
-Kapan kereta berikutnya berangkat
-Berangkat dari peron berapa
-Berapa pemberhentian lagi
-Di mana konter check-in
-Saya ketinggalan penerbangan lanjutan
-Saya ingin check-in
-Jam berapa sarapan
-Kamarnya terlalu bising
-Bolehkah saya minta handuk tambahan
-Bolehkah kami berfoto di sini
-Bagaimana sejarah tempat ini
-Di mana pemandangan terbaik
-Saya akan mengirim laporannya kepada Anda
-Saya akan menghubungi Anda hari ini
-Tolong kirim sebelum besok
-Apakah semua bisa melihat layar saya
-Saya ingin menambahkan sesuatu
-Itu saja dari saya
-Bisakah Anda menjelaskan lagi
-Bagaimana cara mengatakan kata ini
-Apa pekerjaan rumahnya
-Tolong bicara pelan-pelan
-Saya merasa tidak enak badan
-Saya demam sejak kemarin
-Saya butuh obat sakit kepala
-Apakah diminum bersama makanan
-Tolong panggil dokter
-Tolong panggil ambulans
-Ada orang yang terluka
-Halo, ini siapa
-Bolehkah saya bicara dengan manajer
-Mohon tunggu sebentar
-Bisakah Anda menelepon saya kembali
-Nanti saya telepon
-Terima kasih atas pesanmu
-Sampai ketemu di sana
-Wi-Fi tidak berfungsi
-Apa kata sandi Wi-Fi-nya
-Bisakah Anda membantu saya dengan aplikasi ini
-Saya agak gugup
-Saya juga berpikir begitu
-Saya melihatnya berbeda
-Bagaimana akhir pekanmu
-Senang bertemu lagi
-Ayo mengobrol lagi segera
-Mau ikut
-Terima kasih atas undangannya
-Saya ingin, tapi saya ada acara
-Besok kamu ngapain
-Ayo bertemu jam enam
-Hari ini panas
-Sebentar lagi hujan
-Cuacanya berubah
-Tolong lepas sepatumu
-Bisakah kamu menyalakan lampu
-Saya yang mencuci piring
-Saya mencuci muka setiap pagi
-Saya berangkat dari rumah jam delapan
-Biasanya saya memasak di rumah""",
-'ms': """Seronok bertemu awak
-Semoga malam anda menyenangkan
-Kirim salam kepada keluarga awak
-Saya gembira berada di sini
-Saya baru di sini
-Saya ada dua saudara lelaki
-Saya sudah tinggal di sini setahun
-Di sini selesa
-Adakah awak orang sini
-Adakah awak sering datang ke sini
-Apa yang membawa awak ke sini
-Semoga berjaya dalam peperiksaan
-Semoga semuanya berjalan lancar
-Terima kasih kerana menunggu
-Maaf mengganggu
-Saya telah melakukan kesilapan
-Boleh tolong buka tingkap
-Tidak mengapa
-Saya belum tahu
-Biar saya fikirkan dahulu
-Selamat pagi semua
-Terima kasih kerana datang
-Gembira berkenalan dengan anda
-Di mana saya boleh jumpa kasut
-Adakah ada yang berwarna biru
-Saya sedang mencari hadiah
-Berapa harga ini
-Boleh saya cuba ini
-Adakah ada warna lain
-Saya ambil dua ini
-Adakah ada beg plastik
-Boleh tolong bungkuskan sebagai hadiah
-Meja untuk dua orang, tolong
-Boleh kami duduk dekat tingkap
-Kami sudah menempah tempat
-Saya mahu sup
-Adakah hidangan ini pedas
-Boleh tanpa bawang
-Saya alah kepada kacang
-Adakah ini mengandungi susu
-Saya tidak boleh makan apa-apa yang ada telur
-Boleh kami bayar berasingan
-Adakah caj perkhidmatan sudah termasuk
-Berapa jauh tempat itu
-Satu tiket, tolong
-Bilakah tren seterusnya bertolak
-Bertolak dari platform mana
-Berapa banyak perhentian lagi
-Di mana kaunter daftar masuk
-Saya terlepas penerbangan sambungan
-Saya mahu mendaftar masuk
-Pukul berapa sarapan
-Bilik ini terlalu bising
-Boleh saya minta tuala tambahan
-Boleh kami bergambar di sini
-Apakah sejarah tempat ini
-Di mana pemandangan paling indah
-Saya akan hantar laporan kepada anda
-Saya akan hubungi anda hari ini
-Sila hantar sebelum esok
-Adakah semua orang nampak skrin saya
-Saya ingin menambah sesuatu
-Itu sahaja daripada saya
-Boleh tolong terangkan sekali lagi
-Bagaimana hendak sebut perkataan ini
-Apakah kerja rumahnya
-Sila cakap perlahan-lahan
-Saya rasa tidak sihat
-Saya demam sejak semalam
-Saya perlukan ubat sakit kepala
-Adakah perlu diambil bersama makanan
-Tolong panggil doktor
-Tolong panggil ambulans
-Ada orang cedera
-Helo, siapa ini
-Boleh saya bercakap dengan pengurus
-Sila tunggu sebentar
-Boleh tolong telefon saya semula
-Nanti saya telefon awak
-Terima kasih atas mesej awak
-Jumpa di sana
-Wi-Fi tidak berfungsi
-Apakah kata laluan Wi-Fi
-Boleh tolong saya dengan aplikasi ini
-Saya agak gementar
-Saya pun fikir begitu
-Saya nampak dengan cara lain
-Bagaimana hujung minggu awak
-Seronok jumpa awak lagi
-Jom bersembang lagi nanti
-Nak ikut tak
-Terima kasih atas jemputan
-Saya mahu, tetapi saya ada urusan
-Awak buat apa esok
-Jom jumpa pukul enam
-Hari ini panas
-Sekejap lagi hujan
-Cuaca sedang berubah
-Tolong tanggalkan kasut
-Boleh tolong pasang lampu
-Saya yang basuh pinggan
-Saya basuh muka setiap pagi
-Saya keluar rumah pukul lapan
-Biasanya saya masak di rumah""",
-'vi': """Rất vui được gặp bạn
-Chúc bạn buổi tối vui vẻ
-Cho tôi gửi lời hỏi thăm gia đình bạn
-Tôi rất vui khi ở đây
-Tôi mới đến đây
-Tôi có hai người anh em trai
-Tôi sống ở đây được một năm
-Ở đây thật dễ chịu
-Bạn là người ở đây à
-Bạn có hay đến đây không
-Điều gì đưa bạn đến đây
-Chúc bạn thi tốt
-Hy vọng mọi việc suôn sẻ
-Cảm ơn đã chờ
-Xin lỗi đã làm phiền
-Tôi đã nhầm
-Bạn có thể mở cửa sổ giúp tôi không
-Không sao đâu
-Tôi chưa biết
-Để tôi suy nghĩ thêm
-Chào buổi sáng mọi người
-Cảm ơn đã đến
-Rất hân hạnh được gặp bạn
-Tôi có thể tìm giày ở đâu
-Cái này có màu xanh không
-Tôi đang tìm một món quà
-Cái này giá bao nhiêu
-Tôi thử cái này được không
-Có màu khác không
-Tôi lấy hai cái này
-Bạn có túi không
-Bạn gói giúp làm quà được không
-Cho một bàn hai người
-Chúng tôi ngồi cạnh cửa sổ được không
-Chúng tôi đã đặt bàn
-Cho tôi món súp
-Món này có cay không
-Cho tôi món này không hành được không
-Tôi bị dị ứng các loại hạt
-Món này có sữa không
-Tôi không ăn được món có trứng
-Chúng tôi trả riêng được không
-Đã gồm phí phục vụ chưa
-Chỗ đó xa không
-Cho tôi một vé
-Chuyến tàu tiếp theo khi nào khởi hành
-Tàu khởi hành từ sân ga nào
-Có bao nhiêu trạm
-Quầy làm thủ tục ở đâu
-Tôi lỡ chuyến bay nối chuyến
-Tôi muốn nhận phòng
-Bữa sáng lúc mấy giờ
-Phòng quá ồn
-Cho tôi thêm một cái khăn tắm được không
-Chúng tôi chụp ảnh ở đây được không
-Nơi này có lịch sử thế nào
-Chỗ nào ngắm cảnh đẹp nhất
-Tôi sẽ gửi báo cáo cho bạn
-Hôm nay tôi sẽ trả lời bạn
-Vui lòng gửi trước ngày mai
-Mọi người thấy màn hình của tôi không
-Tôi muốn bổ sung một điều
-Phần của tôi đến đây là hết
-Bạn giải thích lại được không
-Từ này nói thế nào
-Bài tập về nhà là gì
-Vui lòng nói chậm thôi
-Tôi thấy không khỏe
-Tôi bị sốt từ hôm qua
-Tôi cần thuốc đau đầu
-Tôi có nên uống cùng bữa ăn không
-Hãy gọi bác sĩ
-Hãy gọi xe cấp cứu
-Có người bị thương
-A lô, ai đấy
-Tôi nói chuyện với quản lý được không
-Vui lòng chờ một lát
-Bạn gọi lại cho tôi được không
-Lát nữa tôi gọi bạn
-Cảm ơn tin nhắn của bạn
-Hẹn gặp ở đó
-Wi-Fi không hoạt động
-Mật khẩu Wi-Fi là gì
-Bạn giúp tôi dùng ứng dụng này được không
-Tôi hơi hồi hộp
-Tôi cũng nghĩ vậy
-Tôi nhìn nhận khác
-Cuối tuần của bạn thế nào
-Rất vui được gặp lại bạn
-Sớm trò chuyện nhé
-Bạn muốn đi cùng không
-Cảm ơn lời mời
-Tôi muốn đi nhưng tôi có việc
-Ngày mai bạn làm gì
-Gặp nhau lúc sáu giờ nhé
-Hôm nay trời nóng
-Trời sắp mưa
-Thời tiết đang thay đổi
-Làm ơn cởi giày ra
-Bạn bật đèn giúp được không
-Tôi sẽ rửa bát
-Sáng nào tôi cũng rửa mặt
-Tôi ra khỏi nhà lúc tám giờ
-Tôi thường nấu ăn ở nhà""",
-'ca': """M'alegra de veure't
-Que passis una bona vetllada
-Dona records a la teva família
-M'alegra ser aquí
-Acabo d'arribar aquí
-Tinc dos germans
-Visc aquí des de fa un any
-Aquí s'està bé
-Ets d'aquí
-Véns sovint per aquí
-Què et porta per aquí
-Molta sort amb l'examen
-Espero que tot vagi bé
-Gràcies per esperar
-Perdoneu la molèstia
-He comès un error
-Podríeu obrir la finestra
-No passa res
-Encara no ho sé
-Deixa'm pensar-hi
-Bon dia a tothom
-Gràcies per venir
-És un plaer conèixer-vos
-On puc trobar sabates
-El teniu en blau
-Busco un regal
-Quant costa això
-Puc provar-m'ho
-El teniu en un altre color
-Em quedo aquests dos
-Teniu una bossa
-Ho podeu embolicar per a regal
-Una taula per a dos, si us plau
-Podem seure vora la finestra
-Tenim una reserva
-Voldria la sopa
-Aquest plat és picant
-El puc tenir sense ceba
-Tinc al·lèrgia als fruits secs
-Conté llet
-No puc menjar res amb ous
-Podem pagar per separat
-El servei està inclòs
-A quina distància és
-Un bitllet, si us plau
-Quan surt el proper tren
-De quina andana surt
-Quantes parades hi ha
-On és el taulell de facturació
-He perdut la connexió
-Voldria fer el registre d'entrada
-A quina hora és l'esmorzar
-L'habitació és massa sorollosa
-Puc tenir una tovallola més
-Podem fer una foto aquí
-Quina és la història d'aquest lloc
-On hi ha la millor vista
-Us enviaré l'informe
-Us respondré avui
-Envieu-ho abans de demà, si us plau
-Tothom veu la meva pantalla
-Voldria afegir una cosa
-Per part meva, això és tot
-Ho podeu explicar una altra vegada
-Com es diu aquesta paraula
-Quins són els deures
-Parleu a poc a poc, si us plau
-No em trobo bé
-Tinc febre des d'ahir
-Necessito alguna cosa per al mal de cap
-L'he de prendre amb menjar
-Truqueu a un metge
-Truqueu una ambulància, si us plau
-Algú està ferit
-Hola, qui és
-Puc parlar amb el responsable
-Espereu un moment, si us plau
-Em podeu tornar a trucar
-Et truco més tard
-Gràcies pel teu missatge
-Ens veiem allà
-El wifi no funciona
-Quina és la contrasenya del wifi
-Em podeu ajudar amb aquesta aplicació
-Tinc una mica de nervis
-Jo també ho penso
-Jo ho veig diferent
-Com ha anat el cap de setmana
-És bo tornar-te a veure
-Posem-nos al dia aviat
-Vols venir
-Gràcies per la invitació
-M'agradaria, però tinc feina
-Què fas demà
-Quedem a les sis
-Avui fa calor
-Anirà a ploure
-El temps està canviant
-Treu-te les sabates, si us plau
-Pots encendre el llum
-Rentaré els plats jo
-Em rento la cara cada matí
-Surto de casa a les vuit
-Normalment cuino a casa""",
-'hr': """Lijepo te je vidjeti
-Ugodnu večer
-Pozdravi svoju obitelj
-Drago mi je što sam ovdje
-Ovdje sam odnedavno
-Imam dva brata
-Ovdje živim godinu dana
-Ovdje je lijepo
-Jesi li odavde
-Dolaziš li često ovamo
-Što te dovodi ovamo
-Sretno na ispitu
-Nadam se da će sve proći dobro
-Hvala što ste pričekali
-Oprostite na smetnji
-To je moja pogreška
-Možete li otvoriti prozor
-U redu je
-Još ne znam
-Pusti me da razmislim
-Dobro jutro svima
-Hvala što ste došli
-Drago mi je što smo se upoznali
-Gdje mogu naći cipele
-Imate li ovo u plavoj boji
-Tražim poklon
-Koliko ovo košta
-Mogu li ovo probati
-Imate li drugu boju
-Uzimam ova dva
-Imate li vrećicu
-Možete li to zamotati kao poklon
-Stol za dvoje, molim
-Možemo li sjesti kraj prozora
-Imamo rezervaciju
-Molim juhu
-Je li ovo jelo ljuto
-Može li bez luka
-Imam alergiju na orašaste plodove
-Sadrži li mlijeko
-Ne smijem jesti ništa s jajima
-Možemo li platiti odvojeno
-Je li usluga uključena
-Koliko je daleko
-Jednu kartu, molim
-Kada polazi sljedeći vlak
-S kojeg perona polazi
-Koliko je stanica
-Gdje je šalter za prijavu
-Propao mi je spoj
-Želim se prijaviti
-U koliko sati je doručak
-Soba je preglasna
-Mogu li dobiti još jedan ručnik
-Smijemo li ovdje fotografirati
-Kakva je povijest ovog mjesta
-Gdje je najljepši pogled
-Poslat ću vam izvješće
-Javit ću vam se danas
-Pošaljite to do sutra, molim
-Vide li svi moj zaslon
-Želim nešto dodati
-S moje strane to je sve
-Možete li to objasniti ponovno
-Kako se kaže ova riječ
-Što je za zadaću
-Govorite sporo, molim
-Ne osjećam se dobro
-Imam temperaturu od jučer
-Trebam nešto za glavobolju
-Trebam li to uzeti uz hranu
-Pozovite liječnika
-Pozovite hitnu pomoć, molim
-Netko je ozlijeđen
-Halo, tko je
-Mogu li razgovarati s voditeljem
-Pričekajte trenutak, molim
-Možete li me nazvati natrag
-Nazvat ću te kasnije
-Hvala na poruci
-Vidimo se tamo
-Wi-Fi ne radi
-Koja je lozinka za Wi-Fi
-Možete li mi pomoći s ovom aplikacijom
-Malo me hvata trema
-I ja tako mislim
-Ja to vidim drukčije
-Kako je prošao vikend
-Lijepo te je opet vidjeti
-Čujmo se uskoro
-Želiš li doći
-Hvala na pozivu
-Rado bih, ali imam obveze
-Što radiš sutra
-Nađimo se u šest
-Danas je vruće
-Past će kiša
-Vrijeme se mijenja
-Izuj cipele, molim te
-Možeš li upaliti svjetlo
-Ja ću oprati suđe
-Svako jutro perem lice
-Iz kuće odlazim u osam
-Obično kuham kod kuće""",
-'sk': """Je dobré ťa vidieť
-Príjemný večer
-Pozdravuj odo mňa rodinu
-Teší ma, že som tu
-Som tu prvýkrát
-Mám dvoch bratov
-Bývam tu už rok
-Je tu príjemne
-Si odtiaľto
-Chodíš sem často
-Čo ťa sem privádza
-Veľa šťastia pri skúške
-Dúfam, že všetko dopadne dobre
-Ďakujem za čakanie
-Ospravedlňujem sa za rušenie
-Stala sa mi chyba
-Mohli by ste otvoriť okno
-To je v poriadku
-Ešte neviem
-Nechaj ma o tom premýšľať
-Dobré ráno všetkým
-Ďakujem, že ste prišli
-Teší ma
-Kde nájdem topánky
-Máte toto v modrej
-Hľadám darček
-Koľko to stojí
-Môžem si to vyskúšať
-Máte to v inej farbe
-Zoberiem si tieto dva
-Máte tašku
-Môžete to zabaliť ako darček
-Stôl pre dvoch, prosím
-Môžeme sedieť pri okne
-Máme rezerváciu
-Poprosím polievku
-Je toto jedlo ostré
-Môže byť bez cibule
-Mám alergiu na orechy
-Obsahuje to mlieko
-Nesmiem nič s vajcami
-Môžeme platiť osobitne
-Je obsluha v cene
-Ako je to ďaleko
-Jeden lístok, prosím
-Kedy odchádza ďalší vlak
-Z ktorého nástupišťa odchádza
-Koľko je to zastávok
-Kde je odbavenie
-Nadväzujúci spoj mi ušiel
-Chcem sa ubytovať
-O koľkej je raňajky
-Izba je príliš hlučná
-Môžem dostať ešte uterák
-Môžeme tu fotiť
-Aká je história tohto miesta
-Kde je najlepší výhľad
-Pošlem vám správu
-Dnes sa vám ozvem
-Pošlite to, prosím, do zajtra
-Vidia všetci moju obrazovku
-Chcem ešte niečo dodať
-Z mojej strany je to všetko
-Môžete to vysvetliť znova
-Ako sa hovorí toto slovo
-Čo je za domácu úlohu
-Hovorte pomaly, prosím
-Necítim sa dobre
-Mám horúčku od včera
-Potrebujem niečo na bolesť hlavy
-Mám to užívať s jedlom
-Zavolajte lekára
-Zavolajte záchranku, prosím
-Niekto je zranený
-Haló, kto volá
-Môžem hovoriť s vedúcim
-Chvíľu počkajte, prosím
-Môžete mi zavolať späť
-Zavolám ti neskôr
-Ďakujem za správu
-Uvidíme sa tam
-Wi-Fi nefunguje
-Aké je heslo na Wi-Fi
-Môžete mi pomôcť s touto aplikáciou
-Mám trochu trému
-Aj ja si to myslím
-Ja to vidím inak
-Aký bol tvoj víkend
-Je dobré ťa zase vidieť
-Čoskoro sa porozprávame
-Chceš ísť s nami
-Ďakujem za pozvanie
-S radosťou, ale mám iné plány
-Čo robíš zajtra
-Stretnime sa o šiestej
-Dnes je horúco
-Bude pršať
-Počasie sa mení
-Vyzuj si topánky, prosím
-Môžeš rozsvietiť svetlo
-Ja umyjem riad
-Každé ráno si umývam tvár
-Z domu odchádzam o ôsmej
-Zvyčajne varím doma""",
-}
-T = build(LANG)
+
+LANG, T = anchored(CODES, """
+good to see you=Senang bertemu denganmu|Seronok bertemu awak|Rất vui được gặp bạn|M'alegra de veure't|Lijepo te je vidjeti|Je dobré ťa vidieť
+have a good evening=Semoga malammu menyenangkan|Semoga malam anda menyenangkan|Chúc bạn buổi tối vui vẻ|Que passis una bona vetllada|Ugodnu večer|Príjemný večer
+please say hello to your family=Sampaikan salamku untuk keluargamu|Kirim salam kepada keluarga awak|Cho tôi gửi lời hỏi thăm gia đình bạn|Dona records a la teva família|Pozdravi svoju obitelj|Pozdravuj odo mňa rodinu
+I am happy to be here=Saya senang berada di sini|Saya gembira berada di sini|Tôi rất vui khi ở đây|M'alegra ser aquí|Drago mi je što sam ovdje|Teší ma, že som tu
+I am new here=Saya baru di sini|Saya baru di sini|Tôi mới đến đây|Acabo d'arribar aquí|Ovdje sam odnedavno|Som tu prvýkrát
+I have two brothers=Saya punya dua saudara laki-laki|Saya ada dua saudara lelaki|Tôi có hai người anh em trai|Tinc dos germans|Imam dva brata|Mám dvoch bratov
+I have been living here for a year=Saya sudah tinggal di sini setahun|Saya sudah tinggal di sini setahun|Tôi sống ở đây được một năm|Visc aquí des de fa un any|Ovdje živim godinu dana|Bývam tu už rok
+it is nice here=Di sini nyaman|Di sini selesa|Ở đây thật dễ chịu|Aquí s'està bé|Ovdje je lijepo|Je tu príjemne
+are you from here=Apakah kamu orang sini|Adakah awak orang sini|Bạn là người ở đây à|Ets d'aquí|Jesi li odavde|Si odtiaľto
+do you come here often=Apakah kamu sering ke sini|Adakah awak sering datang ke sini|Bạn có hay đến đây không|Véns sovint per aquí|Dolaziš li često ovamo|Chodíš sem často
+what brings you here=Apa yang membawamu ke sini|Apa yang membawa awak ke sini|Điều gì đưa bạn đến đây|Què et porta per aquí|Što te dovodi ovamo|Čo ťa sem privádza
+good luck with your exam=Semoga sukses ujiannya|Semoga berjaya dalam peperiksaan|Chúc bạn thi tốt|Molta sort amb l'examen|Sretno na ispitu|Veľa šťastia pri skúške
+I hope everything goes well=Semoga semuanya lancar|Semoga semuanya berjalan lancar|Hy vọng mọi việc suôn sẻ|Espero que tot vagi bé|Nadam se da će sve proći dobro|Dúfam, že všetko dopadne dobre
+thanks for waiting=Terima kasih sudah menunggu|Terima kasih kerana menunggu|Cảm ơn đã chờ|Gràcies per esperar|Hvala što ste pričekali|Ďakujem za čakanie
+sorry to bother you=Maaf mengganggu|Maaf mengganggu|Xin lỗi đã làm phiền|Perdoneu la molèstia|Oprostite na smetnji|Ospravedlňujem sa za rušenie
+I made a mistake=Saya membuat kesalahan|Saya telah melakukan kesilapan|Tôi đã nhầm|He comès un error|To je moja pogreška|Stala sa mi chyba
+would you mind opening the window=Bisakah Anda membuka jendela|Boleh tolong buka tingkap|Bạn có thể mở cửa sổ giúp tôi không|Podríeu obrir la finestra|Možete li otvoriti prozor|Mohli by ste otvoriť okno
+that is fine=Tidak apa-apa|Tidak mengapa|Không sao đâu|No passa res|U redu je|To je v poriadku
+I do not know yet=Saya belum tahu|Saya belum tahu|Tôi chưa biết|Encara no ho sé|Još ne znam|Ešte neviem
+let me think about it=Biar saya pikirkan dulu|Biar saya fikirkan dahulu|Để tôi suy nghĩ thêm|Deixa'm pensar-hi|Pusti me da razmislim|Nechaj ma o tom premýšľať
+good morning, everyone=Selamat pagi semuanya|Selamat pagi semua|Chào buổi sáng mọi người|Bon dia a tothom|Dobro jutro svima|Dobré ráno všetkým
+thank you for coming=Terima kasih sudah datang|Terima kasih kerana datang|Cảm ơn đã đến|Gràcies per venir|Hvala što ste došli|Ďakujem, že ste prišli
+it is a pleasure to meet you=Senang berkenalan dengan Anda|Gembira berkenalan dengan anda|Rất hân hạnh được gặp bạn|És un plaer conèixer-vos|Drago mi je što smo se upoznali|Teší ma
+where can I find shoes=Di mana saya bisa menemukan sepatu|Di mana saya boleh jumpa kasut|Tôi có thể tìm giày ở đâu|On puc trobar sabates|Gdje mogu naći cipele|Kde nájdem topánky
+do you have this in blue=Apakah ada yang warna biru|Adakah ada yang berwarna biru|Cái này có màu xanh không|El teniu en blau|Imate li ovo u plavoj boji|Máte toto v modrej
+I am looking for a gift=Saya sedang mencari hadiah|Saya sedang mencari hadiah|Tôi đang tìm một món quà|Busco un regal|Tražim poklon|Hľadám darček
+how much is this=Berapa harga ini|Berapa harga ini|Cái này giá bao nhiêu|Quant costa això|Koliko ovo košta|Koľko to stojí
+can I try this on=Bolehkah saya mencoba ini|Boleh saya cuba ini|Tôi thử cái này được không|Puc provar-m'ho|Mogu li ovo probati|Môžem si to vyskúšať
+do you have it in another color=Apakah ada warna lain|Adakah ada warna lain|Có màu khác không|El teniu en un altre color|Imate li drugu boju|Máte to v inej farbe
+I will take these two=Saya ambil dua ini|Saya ambil dua ini|Tôi lấy hai cái này|Em quedo aquests dos|Uzimam ova dva|Zoberiem si tieto dva
+do you have a bag=Apakah ada kantong|Adakah ada beg plastik|Bạn có túi không|Teniu una bossa|Imate li vrećicu|Máte tašku
+could you wrap it as a gift=Bisakah dibungkus sebagai hadiah|Boleh tolong bungkuskan sebagai hadiah|Bạn gói giúp làm quà được không|Ho podeu embolicar per a regal|Možete li to zamotati kao poklon|Môžete to zabaliť ako darček
+a table for two, please=Meja untuk dua orang, tolong|Meja untuk dua orang, tolong|Cho một bàn hai người|Una taula per a dos, si us plau|Stol za dvoje, molim|Stôl pre dvoch, prosím
+could we sit by the window=Bolehkah kami duduk dekat jendela|Boleh kami duduk dekat tingkap|Chúng tôi ngồi cạnh cửa sổ được không|Podem seure vora la finestra|Možemo li sjesti kraj prozora|Môžeme sedieť pri okne
+we have a reservation=Kami sudah memesan tempat|Kami sudah menempah tempat|Chúng tôi đã đặt bàn|Tenim una reserva|Imamo rezervaciju|Máme rezerváciu
+I would like the soup=Saya mau sup|Saya mahu sup|Cho tôi món súp|Voldria la sopa|Molim juhu|Poprosím polievku
+is this dish spicy=Apakah hidangan ini pedas|Adakah hidangan ini pedas|Món này có cay không|Aquest plat és picant|Je li ovo jelo ljuto|Je toto jedlo ostré
+could I have it without onions=Bisakah tanpa bawang|Boleh tanpa bawang|Cho tôi món này không hành được không|El puc tenir sense ceba|Može li bez luka|Môže byť bez cibule
+I am allergic to nuts=Saya alergi kacang|Saya alah kepada kacang|Tôi bị dị ứng các loại hạt|Tinc al·lèrgia als fruits secs|Imam alergiju na orašaste plodove|Mám alergiu na orechy
+does it contain milk=Apakah mengandung susu|Adakah ini mengandungi susu|Món này có sữa không|Conté llet|Sadrži li mlijeko|Obsahuje to mlieko
+I cannot eat anything with eggs=Saya tidak boleh makan apa pun yang berisi telur|Saya tidak boleh makan apa-apa yang ada telur|Tôi không ăn được món có trứng|No puc menjar res amb ous|Ne smijem jesti ništa s jajima|Nesmiem nič s vajcami
+could we pay separately=Bisakah kami membayar terpisah|Boleh kami bayar berasingan|Chúng tôi trả riêng được không|Podem pagar per separat|Možemo li platiti odvojeno|Môžeme platiť osobitne
+is the service included=Apakah biaya layanan sudah termasuk|Adakah caj perkhidmatan sudah termasuk|Đã gồm phí phục vụ chưa|El servei està inclòs|Je li usluga uključena|Je obsluha v cene
+how far is it=Seberapa jauh itu|Berapa jauh tempat itu|Chỗ đó xa không|A quina distància és|Koliko je daleko|Ako je to ďaleko
+one ticket, please=Satu tiket, tolong|Satu tiket, tolong|Cho tôi một vé|Un bitllet, si us plau|Jednu kartu, molim|Jeden lístok, prosím
+when does the next train leave=Kapan kereta berikutnya berangkat|Bilakah tren seterusnya bertolak|Chuyến tàu tiếp theo khi nào khởi hành|Quan surt el proper tren|Kada polazi sljedeći vlak|Kedy odchádza ďalší vlak
+which platform does it leave from=Berangkat dari peron berapa|Bertolak dari platform mana|Tàu khởi hành từ sân ga nào|De quina andana surt|S kojeg perona polazi|Z ktorého nástupišťa odchádza
+how many stops is it=Berapa pemberhentian lagi|Berapa banyak perhentian lagi|Có bao nhiêu trạm|Quantes parades hi ha|Koliko je stanica|Koľko je to zastávok
+where is the check-in desk=Di mana konter check-in|Di mana kaunter daftar masuk|Quầy làm thủ tục ở đâu|On és el taulell de facturació|Gdje je šalter za prijavu|Kde je odbavenie
+I missed my connection=Saya ketinggalan penerbangan lanjutan|Saya terlepas penerbangan sambungan|Tôi lỡ chuyến bay nối chuyến|He perdut la connexió|Propao mi je spoj|Nadväzujúci spoj mi ušiel
+I would like to check in=Saya ingin check-in|Saya mahu mendaftar masuk|Tôi muốn nhận phòng|Voldria fer el registre d'entrada|Želim se prijaviti|Chcem sa ubytovať
+what time is breakfast=Jam berapa sarapan|Pukul berapa sarapan|Bữa sáng lúc mấy giờ|A quina hora és l'esmorzar|U koliko sati je doručak|O koľkej je raňajky
+the room is too noisy=Kamarnya terlalu bising|Bilik ini terlalu bising|Phòng quá ồn|L'habitació és massa sorollosa|Soba je preglasna|Izba je príliš hlučná
+could I have an extra towel=Bolehkah saya minta handuk tambahan|Boleh saya minta tuala tambahan|Cho tôi thêm một cái khăn tắm được không|Puc tenir una tovallola més|Mogu li dobiti još jedan ručnik|Môžem dostať ešte uterák
+can we take a photo here=Bolehkah kami berfoto di sini|Boleh kami bergambar di sini|Chúng tôi chụp ảnh ở đây được không|Podem fer una foto aquí|Smijemo li ovdje fotografirati|Môžeme tu fotiť
+what is the history of this place=Bagaimana sejarah tempat ini|Apakah sejarah tempat ini|Nơi này có lịch sử thế nào|Quina és la història d'aquest lloc|Kakva je povijest ovog mjesta|Aká je história tohto miesta
+where is the best view=Di mana pemandangan terbaik|Di mana pemandangan paling indah|Chỗ nào ngắm cảnh đẹp nhất|On hi ha la millor vista|Gdje je najljepši pogled|Kde je najlepší výhľad
+I will send you the report=Saya akan mengirim laporannya kepada Anda|Saya akan hantar laporan kepada anda|Tôi sẽ gửi báo cáo cho bạn|Us enviaré l'informe|Poslat ću vam izvješće|Pošlem vám správu
+I will get back to you today=Saya akan menghubungi Anda hari ini|Saya akan hubungi anda hari ini|Hôm nay tôi sẽ trả lời bạn|Us respondré avui|Javit ću vam se danas|Dnes sa vám ozvem
+please send it by tomorrow=Tolong kirim sebelum besok|Sila hantar sebelum esok|Vui lòng gửi trước ngày mai|Envieu-ho abans de demà, si us plau|Pošaljite to do sutra, molim|Pošlite to, prosím, do zajtra
+can everyone see my screen=Apakah semua bisa melihat layar saya|Adakah semua orang nampak skrin saya|Mọi người thấy màn hình của tôi không|Tothom veu la meva pantalla|Vide li svi moj zaslon|Vidia všetci moju obrazovku
+I would like to add something=Saya ingin menambahkan sesuatu|Saya ingin menambah sesuatu|Tôi muốn bổ sung một điều|Voldria afegir una cosa|Želim nešto dodati|Chcem ešte niečo dodať
+that is all from my side=Itu saja dari saya|Itu sahaja daripada saya|Phần của tôi đến đây là hết|Per part meva, això és tot|S moje strane to je sve|Z mojej strany je to všetko
+can you explain it again=Bisakah Anda menjelaskan lagi|Boleh tolong terangkan sekali lagi|Bạn giải thích lại được không|Ho podeu explicar una altra vegada|Možete li to objasniti ponovno|Môžete to vysvetliť znova
+how do you say this word=Bagaimana cara mengatakan kata ini|Bagaimana hendak sebut perkataan ini|Từ này nói thế nào|Com es diu aquesta paraula|Kako se kaže ova riječ|Ako sa hovorí toto slovo
+what is the homework=Apa pekerjaan rumahnya|Apakah kerja rumahnya|Bài tập về nhà là gì|Quins són els deures|Što je za zadaću|Čo je za domácu úlohu
+please speak slowly=Tolong bicara pelan-pelan|Sila cakap perlahan-lahan|Vui lòng nói chậm thôi|Parleu a poc a poc, si us plau|Govorite sporo, molim|Hovorte pomaly, prosím
+I do not feel well=Saya merasa tidak enak badan|Saya rasa tidak sihat|Tôi thấy không khỏe|No em trobo bé|Ne osjećam se dobro|Necítim sa dobre
+I have had a fever since yesterday=Saya demam sejak kemarin|Saya demam sejak semalam|Tôi bị sốt từ hôm qua|Tinc febre des d'ahir|Imam temperaturu od jučer|Mám horúčku od včera
+I need something for a headache=Saya butuh obat sakit kepala|Saya perlukan ubat sakit kepala|Tôi cần thuốc đau đầu|Necessito alguna cosa per al mal de cap|Trebam nešto za glavobolju|Potrebujem niečo na bolesť hlavy
+should I take it with food=Apakah diminum bersama makanan|Adakah perlu diambil bersama makanan|Tôi có nên uống cùng bữa ăn không|L'he de prendre amb menjar|Trebam li to uzeti uz hranu|Mám to užívať s jedlom
+call a doctor=Tolong panggil dokter|Tolong panggil doktor|Hãy gọi bác sĩ|Truqueu a un metge|Pozovite liječnika|Zavolajte lekára
+please call an ambulance=Tolong panggil ambulans|Tolong panggil ambulans|Hãy gọi xe cấp cứu|Truqueu una ambulància, si us plau|Pozovite hitnu pomoć, molim|Zavolajte záchranku, prosím
+someone is hurt=Ada orang yang terluka|Ada orang cedera|Có người bị thương|Algú està ferit|Netko je ozlijeđen|Niekto je zranený
+hello, who is this=Halo, ini siapa|Helo, siapa ini|A lô, ai đấy|Hola, qui és|Halo, tko je|Haló, kto volá
+can I speak to the manager=Bolehkah saya bicara dengan manajer|Boleh saya bercakap dengan pengurus|Tôi nói chuyện với quản lý được không|Puc parlar amb el responsable|Mogu li razgovarati s voditeljem|Môžem hovoriť s vedúcim
+please hold on a moment=Mohon tunggu sebentar|Sila tunggu sebentar|Vui lòng chờ một lát|Espereu un moment, si us plau|Pričekajte trenutak, molim|Chvíľu počkajte, prosím
+could you call me back=Bisakah Anda menelepon saya kembali|Boleh tolong telefon saya semula|Bạn gọi lại cho tôi được không|Em podeu tornar a trucar|Možete li me nazvati natrag|Môžete mi zavolať späť
+I will call you later=Nanti saya telepon|Nanti saya telefon awak|Lát nữa tôi gọi bạn|Et truco més tard|Nazvat ću te kasnije|Zavolám ti neskôr
+thanks for your message=Terima kasih atas pesanmu|Terima kasih atas mesej awak|Cảm ơn tin nhắn của bạn|Gràcies pel teu missatge|Hvala na poruci|Ďakujem za správu
+see you there=Sampai ketemu di sana|Jumpa di sana|Hẹn gặp ở đó|Ens veiem allà|Vidimo se tamo|Uvidíme sa tam
+the wi-fi is not working=Wi-Fi tidak berfungsi|Wi-Fi tidak berfungsi|Wi-Fi không hoạt động|El wifi no funciona|Wi-Fi ne radi|Wi-Fi nefunguje
+what is the wi-fi password=Apa kata sandi Wi-Fi-nya|Apakah kata laluan Wi-Fi|Mật khẩu Wi-Fi là gì|Quina és la contrasenya del wifi|Koja je lozinka za Wi-Fi|Aké je heslo na Wi-Fi
+can you help me with this app=Bisakah Anda membantu saya dengan aplikasi ini|Boleh tolong saya dengan aplikasi ini|Bạn giúp tôi dùng ứng dụng này được không|Em podeu ajudar amb aquesta aplicació|Možete li mi pomoći s ovom aplikacijom|Môžete mi pomôcť s touto aplikáciou
+I am a little nervous=Saya agak gugup|Saya agak gementar|Tôi hơi hồi hộp|Tinc una mica de nervis|Malo me hvata trema|Mám trochu trému
+I think so too=Saya juga berpikir begitu|Saya pun fikir begitu|Tôi cũng nghĩ vậy|Jo també ho penso|I ja tako mislim|Aj ja si to myslím
+I see it differently=Saya melihatnya berbeda|Saya nampak dengan cara lain|Tôi nhìn nhận khác|Jo ho veig diferent|Ja to vidim drukčije|Ja to vidím inak
+how was your weekend=Bagaimana akhir pekanmu|Bagaimana hujung minggu awak|Cuối tuần của bạn thế nào|Com ha anat el cap de setmana|Kako je prošao vikend|Aký bol tvoj víkend
+it is good to see you again=Senang bertemu lagi|Seronok jumpa awak lagi|Rất vui được gặp lại bạn|És bo tornar-te a veure|Lijepo te je opet vidjeti|Je dobré ťa zase vidieť
+let us catch up soon=Ayo mengobrol lagi segera|Jom bersembang lagi nanti|Sớm trò chuyện nhé|Posem-nos al dia aviat|Čujmo se uskoro|Čoskoro sa porozprávame
+do you want to come=Mau ikut|Nak ikut tak|Bạn muốn đi cùng không|Vols venir|Želiš li doći|Chceš ísť s nami
+thank you for the invitation=Terima kasih atas undangannya|Terima kasih atas jemputan|Cảm ơn lời mời|Gràcies per la invitació|Hvala na pozivu|Ďakujem za pozvanie
+I would love to, but I am busy=Saya ingin, tapi saya ada acara|Saya mahu, tetapi saya ada urusan|Tôi muốn đi nhưng tôi có việc|M'agradaria, però tinc feina|Rado bih, ali imam obveze|S radosťou, ale mám iné plány
+what are you doing tomorrow=Besok kamu ngapain|Awak buat apa esok|Ngày mai bạn làm gì|Què fas demà|Što radiš sutra|Čo robíš zajtra
+let us meet at six=Ayo bertemu jam enam|Jom jumpa pukul enam|Gặp nhau lúc sáu giờ nhé|Quedem a les sis|Nađimo se u šest|Stretnime sa o šiestej
+it is hot today=Hari ini panas|Hari ini panas|Hôm nay trời nóng|Avui fa calor|Danas je vruće|Dnes je horúco
+it is going to rain=Sebentar lagi hujan|Sekejap lagi hujan|Trời sắp mưa|Anirà a ploure|Past će kiša|Bude pršať
+the weather is changing=Cuacanya berubah|Cuaca sedang berubah|Thời tiết đang thay đổi|El temps està canviant|Vrijeme se mijenja|Počasie sa mení
+please take off your shoes=Tolong lepas sepatumu|Tolong tanggalkan kasut|Làm ơn cởi giày ra|Treu-te les sabates, si us plau|Izuj cipele, molim te|Vyzuj si topánky, prosím
+could you turn on the light=Bisakah kamu menyalakan lampu|Boleh tolong pasang lampu|Bạn bật đèn giúp được không|Pots encendre el llum|Možeš li upaliti svjetlo|Môžeš rozsvietiť svetlo
+I will wash the dishes=Saya yang mencuci piring|Saya yang basuh pinggan|Tôi sẽ rửa bát|Rentaré els plats jo|Ja ću oprati suđe|Ja umyjem riad
+I wash my face every morning=Saya mencuci muka setiap pagi|Saya basuh muka setiap pagi|Sáng nào tôi cũng rửa mặt|Em rento la cara cada matí|Svako jutro perem lice|Každé ráno si umývam tvár
+I leave home at eight=Saya berangkat dari rumah jam delapan|Saya keluar rumah pukul lapan|Tôi ra khỏi nhà lúc tám giờ|Surto de casa a les vuit|Iz kuće odlazim u osam|Z domu odchádzam o ôsmej
+I usually cook at home=Biasanya saya memasak di rumah|Biasanya saya masak di rumah|Tôi thường nấu ăn ở nhà|Normalment cuino a casa|Obično kuham kod kuće|Zvyčajne varím doma
+""", build, numbered=False)

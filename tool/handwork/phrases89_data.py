@@ -1,327 +1,89 @@
-"""Phrases batch 89 (wave 5, slice 474:554): sr sl nb fil. Index-checked; gender-neutral wording; blank = unsure."""
+"""Phrases batch 89 (wave 5, slice 474:554): sr sl nb fil. Keyed by English; gender-neutral wording; blank = unsure."""
+from phrase_columns import anchored
 from w5 import build
 A, B = 474, 554
 CODES = ['sr', 'sl', 'nb', 'fil']
 SCRIPT = {'sr': 'Cyrl', 'sl': 'Latn', 'nb': 'Latn', 'fil': 'Latn'}
-LANG = {}
-LANG['sr'] = """001 Слушам, како вам могу помоћи
-002 Молим вас, повежите ме са корисничком службом
-003 Могу ли да потврдим ваш број телефона
-004 Надам се да вас ова порука затиче добро
-005 Радујем се вашем одговору
-006 Слободно ме контактирајте било када
-007 Молим потврдите пријем ове поруке
-008 Одржавајмо ову преписку ажурном
-009 Припремам се за испите
-010 Овај део ми није јасан
-011 Учимо заједно у библиотеци
-012 Морам да завршим истраживачки рад
-013 Поновимо последње поглавље
-014 Могу ли да поставим питање после часа
-015 Пријатељи смо годинама
-016 Увек можеш да рачунаш на мене
-017 Важи ли још план за вечерас
-018 Хвала што си увек уз мене
-019 Поздрави све у моје име
-020 Имам два брата и једну сестру
-021 Имамо породично окупљање
-022 Посетимо их овог викенда
-023 Драго ми је да смо остали у контакту
-024 Позовимо их на вечеру
-025 Ово ме заиста радује
-026 Осећам мало стреса
-027 Мени је свеједно
-028 Хвала на овоме од срца
-029 То ме мало брине
-030 Драго ми је то чути
-031 Сада се осећам много сигурније
-032 Могу ли да ти поставим кратко питање
-033 Хајде да ручамо заједно
-034 Шта кажеш на шетњу
-035 Можеш ли да ми додаш ту књигу
-036 Можеш ли да ми помогнеш
-037 Шта предлажеш да урадимо
-038 Изгледа да овде постоји проблем
-039 Ова услуга ме не задовољава
-040 Ово није оно за шта је плаћено
-041 Могу ли да разговарам са руководиоцем
-042 Решимо ово заједно
-043 Одмах ћу то проверити
-044 Желим да поднесем притужбу
-045 Можете ли да ми замените ово
-046 Колико брзо се ово може решити
-047 Будим се у седам сваког јутра
-048 Припремам се за посао
-049 Идем сада на спавање
-050 Морам да намести кревет
-051 Подеси аларм на шест
-052 Идем у теретану
-053 Не заборави да се прво загрејеш
-054 Ко је победио на утакмици синоћ
-055 Играјмо фудбал
-056 Утакмица је завршена нерешено
-057 Пливање је одлично за леђа
-058 Одмори се кратко између серија
-059 Какве филмове волиш
-060 Можеш ли да препоручиш добру књигу
-061 Шта гледаш ових дана
-062 Идемо вечерас у биоскоп
-063 Волим да путујем и истражујем нова места
-064 Идемо на планинарење овог викенда
-065 Учим нови језик
-066 Викенде проводим са породицом
-067 Тражим двособан стан
-068 Јесу ли улазна врата закључана
-069 Морам да оперем веш
-070 Можеш ли да изнесеш смеће
-071 Средимо дневну собу
-072 Помести ћу под
-073 Морам да испеглам одећу
-074 Можеш ли да ми даш рецепт
-075 Стави намирнице у фрижидер
-076 Пусти да се крчка десет минута
-077 Интернет је данас веома спор
-078 Можеш ли да ми пошаљеш везу
-079 Обавезно направи резервну копију датотека
-080 Како да се повежем на бежичну мрежу"""
-LANG['sl'] = """001 Poslušam, kako lahko pomagam
-002 Prosim, poveži me s službo za stranke
-003 Lahko potrdim vašo telefonsko številko
-004 Upam, da vas to sporočilo najde dobro
-005 Veselim se vašega odgovora
-006 Kadar koli me lahko kontaktirate
-007 Prosim, potrdite prejem tega sporočila
-008 Ohranimo to korespondenco ažurno
-009 Pripravljam se na izpite
-010 Ta del mi ni bil jasen
-011 Učimo se skupaj v knjižnici
-012 Dokončati moram raziskovalno nalogo
-013 Ponovimo zadnje poglavje
-014 Lahko po uri zastavim vprašanje
-015 Prijatelji smo že leta
-016 Vedno lahko računaš name
-017 Ali še velja načrt za nocoj
-018 Hvala, da si vedno ob meni
-019 Pozdravi vse v mojem imenu
-020 Imam dva brata in eno sestro
-021 Imamo družinsko srečanje
-022 Obiščimo jih ta vikend
-023 Veseli me, da smo ostali v stiku
-024 Povabimo jih na večerjo
-025 To me res veseli
-026 Čutim malo stresa
-027 Meni je vseeno
-028 Za to se resnično zahvaljujem
-029 To me malo skrbi
-030 Lepo je to slišati
-031 Zdaj se počutim veliko bolj samozavestno
-032 Ti lahko zastavim hitro vprašanje
-033 Gremo skupaj na kosilo
-034 Kaj praviš na sprehod
-035 Mi lahko podaš tisto knjigo
-036 Mi lahko pomagaš
-037 Kaj predlagaš, da naredimo
-038 Zdi se, da je tu težava
-039 Ta storitev me ne zadovoljuje
-040
-041 Lahko govorim z vodjo
-042 Rešimo to skupaj
-043 Takoj preverim
-044 Želim vložiti pritožbo
-045 Bi mi lahko to zamenjali
-046 Kako hitro se da to rešiti
-047 Vsako jutro vstanem ob sedmih
-048 Pripravljam se na delo
-049 Zdaj grem spat
-050 Postaviti moram posteljo
-051 Nastavi budilko na šesto
-052 Grem v fitnes
-053 Ne pozabi se najprej ogreti
-054 Kdo je sinoči zmagal na tekmi
-055 Igrajmo nogomet
-056 Tekma se je končala neodločeno
-057 Plavanje je odlično za hrbet
-058 Med serijami si kratko odpočij
-059 Kakšni filmi so ti všeč
-060 Mi lahko priporočiš dobro knjigo
-061 Kaj gledaš v zadnjem času
-062 Gremo nocoj v kino
-063 Potovanje in raziskovanje novih krajev me veseli
-064 Gremo ta vikend na pohod
-065 Učim se nov jezik
-066 Vikende preživljam z družino
-067 Iščem dvosobno stanovanje
-068 So vhodna vrata zaklenjena
-069 Oprati moram perilo
-070 Mi lahko odneseš smeti
-071 Pospravimo dnevno sobo
-072 Pometel bom tla
-073 Likati moram oblačila
-074 Mi lahko daš recept
-075 Daj nakup v hladilnik
-076 Pusti, da se deset minut počasi kuha
-077 Internet je danes res počasen
-078 Mi lahko pošlješ povezavo
-079 Ne pozabi varnostno kopirati datotek
-080 Kako se povežem v brezžično omrežje"""
-LANG['nb'] = """001 Jeg lytter, hvordan kan jeg hjelpe
-002 Kan du sette meg over til kundeservice
-003 Kan jeg bekrefte telefonnummeret ditt
-004 Jeg håper denne e-posten finner deg vel
-005 Jeg ser frem til svaret ditt
-006 Ta gjerne kontakt når som helst
-007 Bekreft gjerne mottaket av denne e-posten
-008 La oss holde denne tråden oppdatert
-009 Jeg forbereder meg til eksamen
-010 Jeg forsto ikke denne delen
-011 La oss studere sammen på biblioteket
-012 Jeg må bli ferdig med forskningsoppgaven
-013 La oss gå gjennom siste kapittel
-014 Kan jeg stille et spørsmål etter timen
-015 Vi har vært venner i årevis
-016 Du kan alltid stole på meg
-017 Gjelder det fortsatt i kveld
-018 Takk for at du alltid er der for meg
-019 Hils alle fra meg
-020 Jeg har to brødre og en søster
-021 Vi har en familiesammenkomst
-022 La oss besøke dem i helgen
-023 Fint at vi har holdt kontakten
-024 La oss invitere dem på middag
-025 Jeg gleder meg virkelig til dette
-026 Jeg føler meg litt stresset
-027 Det er det samme for meg
-028 Jeg er virkelig takknemlig for dette
-029 Det bekymrer meg litt
-030 Det var godt å høre
-031 Nå føler jeg meg mye tryggere
-032 Kan jeg stille deg et raskt spørsmål
-033 Skal vi spise lunsj sammen
-034 Hva med en tur
-035 Kan du rekke meg den boken
-036 Kan du hjelpe meg
-037 Hva foreslår du at vi gjør
-038 Det ser ut til å være et problem her
-039 Jeg er ikke fornøyd med denne tjenesten
-040 Dette er ikke det jeg betalte for
-041 Kan jeg få snakke med lederen
-042 La oss løse dette sammen
-043 Jeg ser på det med en gang
-044 Jeg vil gjerne klage
-045 Kan dere bytte dette for meg
-046 Hvor raskt kan dette løses
-047 Jeg står opp klokken sju hver morgen
-048 Jeg gjør meg klar til jobb
-049 Jeg legger meg nå
-050 Jeg må re opp sengen
-051 Still vekkerklokken på seks
-052 Jeg skal på treningssenteret
-053 Ikke glem å varme opp først
-054 Hvem vant kampen i går kveld
-055 La oss spille fotball
-056 Kampen endte uavgjort
-057 Svømming er bra for ryggen
-058 Ta en kort pause mellom settene
-059 Hva slags filmer liker du
-060 Kan du anbefale en god bok
-061 Hva ser du på for tiden
-062 La oss gå på kino i kveld
-063 Jeg elsker å reise og utforske nye steder
-064 La oss dra på fottur i helgen
-065 Jeg lærer et nytt språk
-066 Jeg tilbringer helgene med familien
-067 Jeg leter etter en toromsleilighet
-068 Har du låst ytterdøren
-069 Jeg må vaske klær
-070 Kan du ta ut søpla
-071 La oss rydde stuen
-072 Jeg skal feie gulvet
-073 Jeg må stryke klærne mine
-074 Kan du gi meg oppskriften
-075 Legg varene i kjøleskapet
-076 La det småkoke i ti minutter
-077 Internett er veldig tregt i dag
-078 Kan du sende meg lenken
-079 Husk å ta sikkerhetskopi av filene dine
-080 Hvordan kobler jeg til det trådløse nettverket"""
-LANG['fil'] = """001 Nakikinig ako, paano kita matutulungan
-002 Pakilipat ako sa serbisyo sa kustomer
-003 Maaari ko bang kumpirmahin ang numero mo
-004 Sana ay maayos ka sa pagbasa nito
-005 Inaabangan ko ang sagot mo
-006 Makipag-ugnayan ka sa akin anumang oras
-007 Pakikumpirma ang pagtanggap ng mensaheng ito
-008 Panatilihin nating napapanahon ang usapang ito
-009 Naghahanda ako para sa mga pagsusulit
-010 Hindi ko naintindihan ang bahaging ito
-011 Mag-aral tayo nang sabay sa aklatan
-012 Kailangan kong tapusin ang aking pananaliksik
-013 Balikan natin ang huling kabanata
-014 Maaari ba akong magtanong pagkatapos ng klase
-015 Magkaibigan na tayo sa loob ng maraming taon
-016 Maaasahan mo ako palagi
-017 Matutuloy pa ba tayo ngayong gabi
-018 Salamat sa palaging pagdamay mo sa akin
-019 Pakisabi sa lahat ang pangungumusta ko
-020
-021 Mayroon kaming pagtitipon ng pamilya
-022 Dalawin natin sila ngayong katapusan ng linggo
-023 Masaya akong nanatili tayong magkaugnay
-024 Anyayahan natin sila sa hapunan
-025 Sabik na sabik ako rito
-026 Medyo nai-stress ako
-027 Pareho lang sa akin
-028 Lubos akong nagpapasalamat dito
-029 Medyo nag-aalala ako rito
-030 Natutuwa akong marinig iyan
-031 Mas kumpiyansa na ako ngayon
-032 Maaari ba kitang tanungin nang mabilis
-033 Kumain tayo ng tanghalian nang magkasama
-034 Ano kaya kung maglakad-lakad tayo
-035 Maaari mo bang iabot sa akin ang librong iyon
-036 Matutulungan mo ba ako
-037 Ano ang mungkahi mong gawin natin
-038 Mukhang may problema rito
-039 Hindi ako nasisiyahan sa serbisyong ito
-040 Hindi ito ang binayaran ko
-041 Maaari ko bang makausap ang tagapamahala
-042 Lutasin natin ito nang magkasama
-043 Titingnan ko ito kaagad
-044 Gusto kong magsampa ng reklamo
-045 Maaari bang palitan ninyo ito para sa akin
-046 Gaano kabilis ito malulutas
-047 Gumigising ako nang alas-siyete tuwing umaga
-048 Naghahanda ako para sa trabaho
-049 Matutulog na ako ngayon
-050 Kailangan kong ayusin ang kama
-051 Itakda ang alarma sa alas-sais
-052 Pupunta ako sa gym
-053 Huwag kalimutang mag-warm up muna
-054 Sino ang nanalo sa laban kagabi
-055 Maglaro tayo ng football
-056 Tabla ang resulta ng laro
-057 Mainam ang paglangoy para sa likod
-058 Magpahinga sandali sa pagitan ng mga set
-059 Anong uri ng pelikula ang gusto mo
-060 Maaari ka bang magrekomenda ng magandang libro
-061 Ano ang pinapanood mo ngayon
-062 Manood tayo ng sine ngayong gabi
-063 Mahilig akong maglakbay at mag-explore
-064 Mag-hiking tayo ngayong katapusan ng linggo
-065 Nag-aaral ako ng bagong wika
-066 Kasama ko ang pamilya tuwing weekend
-067 Naghahanap ako ng two-bedroom na apartment
-068 Nai-lock mo ba ang pintuan sa harap
-069 Kailangan kong maglaba
-070 Maaari mo bang ilabas ang basura
-071 Ayusin natin ang sala
-072 Magwawalis ako ng sahig
-073 Kailangan kong magplantsa ng damit
-074 Maaari mo bang ibigay sa akin ang resipe
-075 Ilagay ang pinamili sa ref
-076 Hayaang kumulo nang sampung minuto
-077 Napakabagal ng internet ngayon
-078 Maaari mo bang ipadala sa akin ang link
-079 Tiyaking may backup ang iyong mga file
-080 Paano ako kokonekta sa wireless na network"""
-T = build(LANG, A, B)
+
+LANG, T = anchored(CODES, """
+speaking, how can I help you=Слушам, како вам могу помоћи|Poslušam, kako lahko pomagam|Jeg lytter, hvordan kan jeg hjelpe|Nakikinig ako, paano kita matutulungan
+please transfer me to customer service=Молим вас, повежите ме са корисничком службом|Prosim, poveži me s službo za stranke|Kan du sette meg over til kundeservice|Pakilipat ako sa serbisyo sa kustomer
+can I confirm your phone number=Могу ли да потврдим ваш број телефона|Lahko potrdim vašo telefonsko številko|Kan jeg bekrefte telefonnummeret ditt|Maaari ko bang kumpirmahin ang numero mo
+I hope this email finds you well=Надам се да вас ова порука затиче добро|Upam, da vas to sporočilo najde dobro|Jeg håper denne e-posten finner deg vel|Sana ay maayos ka sa pagbasa nito
+looking forward to hearing from you=Радујем се вашем одговору|Veselim se vašega odgovora|Jeg ser frem til svaret ditt|Inaabangan ko ang sagot mo
+feel free to reach out anytime=Слободно ме контактирајте било када|Kadar koli me lahko kontaktirate|Ta gjerne kontakt når som helst|Makipag-ugnayan ka sa akin anumang oras
+please confirm receipt of this email=Молим потврдите пријем ове поруке|Prosim, potrdite prejem tega sporočila|Bekreft gjerne mottaket av denne e-posten|Pakikumpirma ang pagtanggap ng mensaheng ito
+let us keep this thread updated=Одржавајмо ову преписку ажурном|Ohranimo to korespondenco ažurno|La oss holde denne tråden oppdatert|Panatilihin nating napapanahon ang usapang ito
+I am preparing for my exams=Припремам се за испите|Pripravljam se na izpite|Jeg forbereder meg til eksamen|Naghahanda ako para sa mga pagsusulit
+I did not understand this part=Овај део ми није јасан|Ta del mi ni bil jasen|Jeg forsto ikke denne delen|Hindi ko naintindihan ang bahaging ito
+let us study together at the library=Учимо заједно у библиотеци|Učimo se skupaj v knjižnici|La oss studere sammen på biblioteket|Mag-aral tayo nang sabay sa aklatan
+I need to finish my research paper=Морам да завршим истраживачки рад|Dokončati moram raziskovalno nalogo|Jeg må bli ferdig med forskningsoppgaven|Kailangan kong tapusin ang aking pananaliksik
+let us review the last chapter=Поновимо последње поглавље|Ponovimo zadnje poglavje|La oss gå gjennom siste kapittel|Balikan natin ang huling kabanata
+can I ask a question after class=Могу ли да поставим питање после часа|Lahko po uri zastavim vprašanje|Kan jeg stille et spørsmål etter timen|Maaari ba akong magtanong pagkatapos ng klase
+we have been friends for years=Пријатељи смо годинама|Prijatelji smo že leta|Vi har vært venner i årevis|Magkaibigan na tayo sa loob ng maraming taon
+you can always count on me=Увек можеш да рачунаш на мене|Vedno lahko računaš name|Du kan alltid stole på meg|Maaasahan mo ako palagi
+are we still on for tonight=Важи ли још план за вечерас|Ali še velja načrt za nocoj|Gjelder det fortsatt i kveld|Matutuloy pa ba tayo ngayong gabi
+thanks for always being there for me=Хвала што си увек уз мене|Hvala, da si vedno ob meni|Takk for at du alltid er der for meg|Salamat sa palaging pagdamay mo sa akin
+say hello to everyone for me=Поздрави све у моје име|Pozdravi vse v mojem imenu|Hils alle fra meg|Pakisabi sa lahat ang pangungumusta ko
+I have two brothers and one sister=Имам два брата и једну сестру|Imam dva brata in eno sestro|Jeg har to brødre og en søster|May dalawang kuya at isang ate ako
+we are having a family gathering=Имамо породично окупљање|Imamo družinsko srečanje|Vi har en familiesammenkomst|Mayroon kaming pagtitipon ng pamilya
+let us visit them this weekend=Посетимо их овог викенда|Obiščimo jih ta vikend|La oss besøke dem i helgen|Dalawin natin sila ngayong katapusan ng linggo
+I am glad we stayed in touch=Драго ми је да смо остали у контакту|Veseli me, da smo ostali v stiku|Fint at vi har holdt kontakten|Masaya akong nanatili tayong magkaugnay
+let us invite them over for dinner=Позовимо их на вечеру|Povabimo jih na večerjo|La oss invitere dem på middag|Anyayahan natin sila sa hapunan
+I am really excited about this=Ово ме заиста радује|To me res veseli|Jeg gleder meg virkelig til dette|Sabik na sabik ako rito
+I am a bit stressed out=Осећам мало стреса|Čutim malo stresa|Jeg føler meg litt stresset|Medyo nai-stress ako
+it does not matter to me=Мени је свеједно|Meni je vseeno|Det er det samme for meg|Pareho lang sa akin
+I am really grateful for this=Хвала на овоме од срца|Za to se resnično zahvaljujem|Jeg er virkelig takknemlig for dette|Lubos akong nagpapasalamat dito
+I am a little worried about it=То ме мало брине|To me malo skrbi|Det bekymrer meg litt|Medyo nag-aalala ako rito
+I am glad to hear that=Драго ми је то чути|Lepo je to slišati|Det var godt å høre|Natutuwa akong marinig iyan
+I feel much more confident now=Сада се осећам много сигурније|Zdaj se počutim veliko bolj samozavestno|Nå føler jeg meg mye tryggere|Mas kumpiyansa na ako ngayon
+can I ask you a quick question=Могу ли да ти поставим кратко питање|Ti lahko zastavim hitro vprašanje|Kan jeg stille deg et raskt spørsmål|Maaari ba kitang tanungin nang mabilis
+why do not we grab some lunch=Хајде да ручамо заједно|Gremo skupaj na kosilo|Skal vi spise lunsj sammen|Kumain tayo ng tanghalian nang magkasama
+how about going for a walk=Шта кажеш на шетњу|Kaj praviš na sprehod|Hva med en tur|Ano kaya kung maglakad-lakad tayo
+could you pass me that book=Можеш ли да ми додаш ту књигу|Mi lahko podaš tisto knjigo|Kan du rekke meg den boken|Maaari mo bang iabot sa akin ang librong iyon
+would you be able to help me=Можеш ли да ми помогнеш|Mi lahko pomagaš|Kan du hjelpe meg|Matutulungan mo ba ako
+what do you suggest we do=Шта предлажеш да урадимо|Kaj predlagaš, da naredimo|Hva foreslår du at vi gjør|Ano ang mungkahi mong gawin natin
+there seems to be a problem here=Изгледа да овде постоји проблем|Zdi se, da je tu težava|Det ser ut til å være et problem her|Mukhang may problema rito
+I am not satisfied with this service=Ова услуга ме не задовољава|Ta storitev me ne zadovoljuje|Jeg er ikke fornøyd med denne tjenesten|Hindi ako nasisiyahan sa serbisyong ito
+this is not what I paid for=Ово није оно за шта је плаћено||Dette er ikke det jeg betalte for|Hindi ito ang binayaran ko
+could I speak to the manager=Могу ли да разговарам са руководиоцем|Lahko govorim z vodjo|Kan jeg få snakke med lederen|Maaari ko bang makausap ang tagapamahala
+let us figure this out together=Решимо ово заједно|Rešimo to skupaj|La oss løse dette sammen|Lutasin natin ito nang magkasama
+I will look into it right away=Одмах ћу то проверити|Takoj preverim|Jeg ser på det med en gang|Titingnan ko ito kaagad
+I would like to file a complaint=Желим да поднесем притужбу|Želim vložiti pritožbo|Jeg vil gjerne klage|Gusto kong magsampa ng reklamo
+could you replace this for me=Можете ли да ми замените ово|Bi mi lahko to zamenjali|Kan dere bytte dette for meg|Maaari bang palitan ninyo ito para sa akin
+how soon can this be resolved=Колико брзо се ово може решити|Kako hitro se da to rešiti|Hvor raskt kan dette løses|Gaano kabilis ito malulutas
+I wake up at seven every morning=Будим се у седам сваког јутра|Vsako jutro vstanem ob sedmih|Jeg står opp klokken sju hver morgen|Gumigising ako nang alas-siyete tuwing umaga
+I am getting ready for work=Припремам се за посао|Pripravljam se na delo|Jeg gjør meg klar til jobb|Naghahanda ako para sa trabaho
+I am heading to bed now=Идем сада на спавање|Zdaj grem spat|Jeg legger meg nå|Matutulog na ako ngayon
+I need to make my bed=Морам да намести кревет|Postaviti moram posteljo|Jeg må re opp sengen|Kailangan kong ayusin ang kama
+set the alarm for six o'clock=Подеси аларм на шест|Nastavi budilko na šesto|Still vekkerklokken på seks|Itakda ang alarma sa alas-sais
+I am going to the gym=Идем у теретану|Grem v fitnes|Jeg skal på treningssenteret|Pupunta ako sa gym
+do not forget to warm up first=Не заборави да се прво загрејеш|Ne pozabi se najprej ogreti|Ikke glem å varme opp først|Huwag kalimutang mag-warm up muna
+who won the match last night=Ко је победио на утакмици синоћ|Kdo je sinoči zmagal na tekmi|Hvem vant kampen i går kveld|Sino ang nanalo sa laban kagabi
+let us play a game of football=Играјмо фудбал|Igrajmo nogomet|La oss spille fotball|Maglaro tayo ng football
+the match ended in a draw=Утакмица је завршена нерешено|Tekma se je končala neodločeno|Kampen endte uavgjort|Tabla ang resulta ng laro
+swimming is great for your back=Пливање је одлично за леђа|Plavanje je odlično za hrbet|Svømming er bra for ryggen|Mainam ang paglangoy para sa likod
+take a short rest between sets=Одмори се кратко између серија|Med serijami si kratko odpočij|Ta en kort pause mellom settene|Magpahinga sandali sa pagitan ng mga set
+what kind of movies do you like=Какве филмове волиш|Kakšni filmi so ti všeč|Hva slags filmer liker du|Anong uri ng pelikula ang gusto mo
+can you recommend a good book=Можеш ли да препоручиш добру књигу|Mi lahko priporočiš dobro knjigo|Kan du anbefale en god bok|Maaari ka bang magrekomenda ng magandang libro
+what are you watching these days=Шта гледаш ових дана|Kaj gledaš v zadnjem času|Hva ser du på for tiden|Ano ang pinapanood mo ngayon
+let us go to the cinema tonight=Идемо вечерас у биоскоп|Gremo nocoj v kino|La oss gå på kino i kveld|Manood tayo ng sine ngayong gabi
+I enjoy traveling and exploring new places=Волим да путујем и истражујем нова места|Potovanje in raziskovanje novih krajev me veseli|Jeg elsker å reise og utforske nye steder|Mahilig akong maglakbay at mag-explore
+let us go hiking this weekend=Идемо на планинарење овог викенда|Gremo ta vikend na pohod|La oss dra på fottur i helgen|Mag-hiking tayo ngayong katapusan ng linggo
+I am learning a new language=Учим нови језик|Učim se nov jezik|Jeg lærer et nytt språk|Nag-aaral ako ng bagong wika
+I spend my weekends with family=Викенде проводим са породицом|Vikende preživljam z družino|Jeg tilbringer helgene med familien|Kasama ko ang pamilya tuwing weekend
+I am looking for a two-bedroom apartment=Тражим двособан стан|Iščem dvosobno stanovanje|Jeg leter etter en toromsleilighet|Naghahanap ako ng two-bedroom na apartment
+did you lock the front door=Јесу ли улазна врата закључана|So vhodna vrata zaklenjena|Har du låst ytterdøren|Nai-lock mo ba ang pintuan sa harap
+I need to do the laundry=Морам да оперем веш|Oprati moram perilo|Jeg må vaske klær|Kailangan kong maglaba
+could you take out the trash=Можеш ли да изнесеш смеће|Mi lahko odneseš smeti|Kan du ta ut søpla|Maaari mo bang ilabas ang basura
+let us tidy up the living room=Средимо дневну собу|Pospravimo dnevno sobo|La oss rydde stuen|Ayusin natin ang sala
+I am going to sweep the floor=Помести ћу под|Pometel bom tla|Jeg skal feie gulvet|Magwawalis ako ng sahig
+I need to iron my clothes=Морам да испеглам одећу|Likati moram oblačila|Jeg må stryke klærne mine|Kailangan kong magplantsa ng damit
+can you give me the recipe=Можеш ли да ми даш рецепт|Mi lahko daš recept|Kan du gi meg oppskriften|Maaari mo bang ibigay sa akin ang resipe
+put the groceries in the fridge=Стави намирнице у фрижидер|Daj nakup v hladilnik|Legg varene i kjøleskapet|Ilagay ang pinamili sa ref
+let it simmer for ten minutes=Пусти да се крчка десет минута|Pusti, da se deset minut počasi kuha|La det småkoke i ti minutter|Hayaang kumulo nang sampung minuto
+the internet is really slow today=Интернет је данас веома спор|Internet je danes res počasen|Internett er veldig tregt i dag|Napakabagal ng internet ngayon
+can you send me the link=Можеш ли да ми пошаљеш везу|Mi lahko pošlješ povezavo|Kan du sende meg lenken|Maaari mo bang ipadala sa akin ang link
+make sure to back up your files=Обавезно направи резервну копију датотека|Ne pozabi varnostno kopirati datotek|Husk å ta sikkerhetskopi av filene dine|Tiyaking may backup ang iyong mga file
+how do I connect to the wi-fi=Како да се повежем на бежичну мрежу|Kako se povežem v brezžično omrežje|Hvordan kobler jeg til det trådløse nettverket|Paano ako kokonekta sa wireless na network
+""", build, A, B)

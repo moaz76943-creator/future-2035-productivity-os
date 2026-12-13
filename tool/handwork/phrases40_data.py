@@ -1,494 +1,130 @@
 """Phrases batch 40 (wave 4): sr sl nb fil for the 122 seeds of phrases35 (Arabic column reused). sr Cyrillic ekavian; gender-neutral rewrites for sr/sl."""
+from phrase_columns import anchored
 from w4 import build
 CODES = ['sr', 'sl', 'nb', 'fil']
 SCRIPT = {'sr': 'Cyrl', 'sl': 'Latn', 'nb': 'Latn', 'fil': 'Latn'}
-LANG = {}
-LANG['sr'] = """001 Видимо се следеће недеље
-002 Леп дан
-003 Добро дошли назад
-004 Долазим из малог града
-005 Говорим два језика
-006 Овде сам због посла
-007 Да ли вам се лепо спавало
-008 Како је прошло путовање
-009 Какав леп дан
-010 Леп викенд
-011 Пријатан одмор
-012 Желим вам све најбоље
-013 Хвала на савету
-014 Хвала на свему
-015 Хвала на разумевању
-016 Извините на кашњењу
-017 Молим вас опростите ми
-018 То није била намера
-019 Можете ли да отворите врата
-020 Можете ли да говорите гласније
-021 Имате ли тренутак за мене
-022 Наравно да не
-023 Још не
-024 Не смета ми
-025 То је истина
-026 Надам се да сте добро
-027 Извините на касном одговору
-028 Ценим ваше разумевање
-029 Где је воће
-030 Има ли у близини пијаца
-031 Имате ли корпу
-032 То је превише
-033 Колика је цена
-034 Колико кошта све
-035 Изгледа лепо
-036 Треба ми друга величина
-037 Боја је превише јарка
-038 Плаћам сада
-039 Ставите то у кесу молим
-040 Примате ли готовину
-041 Сто молим
-042 Да ли је овај сто слободан
-043 Молимо сто напољу
-044 Чај молим
-045 Кафу молим
-046 Мало хлеба молим
-047 Воћни сок молим
-048 Не једем слаткише
-049 Без лука молим
-050 Више волим лаку храну
-051 Супа је била добра
-052 Све је било дивно
-053 Можемо ли добити рачун
-054 Вратите се
-055 Пређите улицу
-056 Скрените у прву улицу
-057 Где је благајна за карте
-058 Да ли је ово прави аутобус
-059 Куда иде овај воз
-060 Где је пасошка контрола
-061 Моја торба је тешка
-062 Када почиње укрцавање
-063 Треба ми мирна соба
-064 Где је сала за доручак
-065 Можете ли да ме пробудите у седам
-066 Где је парк
-067 Има ли мапе
-068 Смем ли овде да сликам
-069 Радим од куће
-070 Треба ми кратка пауза
-071 Позовите ме касније молим
-072 Почнимо
-073 Слажем се са овим планом
-074 Направимо кратку паузу
-075 Отворите књиге молим
-076 Смем ли да поставим питање
-077 Слушајте пажљиво молим
-078 Разумем мало
-079 Не знам ову реч
-080 Како се каже хвала на вашем језику
-081 Боли ме глава
-082 Боли ме рука
-083 Боли ме зуб
-084 Треба ми завој
-085 Како се то користи
-086 Имате ли сируп за кашаљ
-087 Зовите у помоћ
-088 То је хитно
-089 Дођите брзо молим
-090 Можете ли да ме позовете касније
-091 Ко зове
-092 Сада не могу да говорим
-093 Позовите ме молим
-094 Писаћу вам касније
-095 Извините на закаснелом одговору
-096 Мој телефон не ради
-097 Звук је преслаб
-098 Ажурирајте апликацију молим
-099 Треба ми мало сна
-100 Осећам мир
-101 Осећам се опуштено
-102 Звучи занимљиво
-103 На вама је одлука
-104 Немам преференцију
-105 Имам блиског пријатеља
-106 Суседи смо
-107 Виђамо се сваке недеље
-108 Уђите
-109 Придружите нам се молим
-110 Идемо заједно
-111 Који је данас дан
-112 Сутра имам времена
-113 Имамо пуно времена
-114 Данас је топло
-115 Небо је ведро
-116 Веома је влажно
-117 Оперите руке молим
-118 Где је пешкир
-119 Обришите сто молим
-120 Рано устајем
-121 Перем зубе
-122 Ручам у подне"""
-LANG['sl'] = """001 Se vidimo naslednji teden
-002 Lep dan
-003 Dobrodošli nazaj
-004 Prihajam iz majhnega mesta
-005 Govorim dva jezika
-006 Tukaj sem zaradi dela
-007 Ali ste imeli mirno noč
-008 Kako je bilo potovanje
-009 Kako lep dan
-010 Lep vikend
-011 Prijetne počitnice
-012 Želim vam vse najboljše
-013 Hvala za nasvet
-014 Hvala za vse
-015 Hvala za razumevanje
-016 Oprostite za zamudo
-017 Prosim, oprostite mi
-018 To ni bil moj namen
-019 Bi lahko odprli vrata
-020 Bi lahko govorili glasneje
-021 Imate trenutek za mene
-022 Seveda ne
-023 Še ne
-024 Ne moti me
-025 To je res
-026 Upam, da ste dobro
-027 Oprostite za pozen odgovor
-028 Cenim vaše razumevanje
-029 Kje je sadje
-030 Ali je v bližini tržnica
-031 Imate košaro
-032 To je preveč
-033 Kakšna je cena
-034 Koliko stane vse skupaj
-035 Videti je lepo
-036 Potrebujem drugo velikost
-037 Barva je preveč živa
-038 Zdaj plačam
-039 Dajte to v vrečko prosim
-040 Sprejemate gotovino
-041 Mizo prosim
-042 Je ta miza prosta
-043 Prosimo za mizo zunaj
-044 Čaj prosim
-045 Kavo prosim
-046 Malo kruha prosim
-047 Sadni sok prosim
-048 Ne jem sladkarij
-049 Brez čebule prosim
-050 Raje imam lahko hrano
-051 Juha je bila dobra
-052 Vse je bilo čudovito
-053 Lahko dobimo račun
-054 Vrnite se
-055 Prečkajte cesto
-056 Zavijte v prvo ulico
-057 Kje je blagajna za vozovnice
-058 Je to pravi avtobus
-059 Kam gre ta vlak
-060 Kje je nadzor potnih listov
-061 Moja torba je težka
-062 Kdaj se začne vkrcavanje
-063 Potrebujem mirno sobo
-064 Kje je jedilnica za zajtrk
-065 Me lahko zbudite ob sedmih
-066 Kje je park
-067 Ali je zemljevid
-068 Lahko tukaj fotografiram
-069 Delam od doma
-070 Potrebujem kratek odmor
-071 Pokličite me kasneje prosim
-072 Začnimo
-073 Strinjam se s tem načrtom
-074 Naredimo kratek odmor
-075 Odprite knjige prosim
-076 Lahko postavim vprašanje
-077 Poslušajte pozorno prosim
-078 Malo razumem
-079 Te besede ne poznam
-080 Kako se reče hvala v vašem jeziku
-081 Boli me glava
-082 Boli me roka
-083 Boli me zob
-084 Potrebujem povoj
-085 Kako se to uporablja
-086 Imate sirup proti kašlju
-087 Pokličite na pomoč
-088 To je nujno
-089 Pridite hitro prosim
-090 Me lahko pokličete kasneje
-091 Kdo kliče
-092 Zdaj ne morem govoriti
-093 Pokličite me prosim
-094 Javim se vam pozneje
-095 Oprostite za zakasnel odgovor
-096 Moj telefon ne deluje
-097 Zvok je prešibek
-098 Posodobite aplikacijo prosim
-099 Potrebujem spanje
-100 Čutim mir
-101 Počutim se sproščeno
-102 Zveni zanimivo
-103 Odločitev je vaša
-104 Nimam posebne želje
-105 Imam tesnega prijatelja
-106 Smo sosedje
-107 Srečamo se vsak teden
-108 Vstopite
-109 Pridružite se nam prosim
-110 Pojdimo skupaj
-111 Kateri dan je danes
-112 Jutri imam čas
-113 Imamo veliko časa
-114 Danes je toplo
-115 Nebo je jasno
-116 Zelo je vlažno
-117 Umijte si roke prosim
-118 Kje je brisača
-119 Obrišite mizo prosim
-120 Zgodaj vstajam
-121 Umivam si zobe
-122 Kosilo imam opoldne"""
-LANG['nb'] = """001 Vi ses neste uke
-002 Ha en fin dag
-003 Velkommen tilbake
-004 Jeg kommer fra en liten by
-005 Jeg snakker to språk
-006 Jeg er her på grunn av jobb
-007 Sov du godt
-008 Hvordan var turen
-009 For en fin dag
-010 God helg
-011 God ferie
-012 Jeg ønsker deg alt godt
-013 Takk for rådet
-014 Takk for alt
-015 Takk for forståelsen
-016 Beklager at jeg er sen
-017 Tilgi meg
-018 Det var ikke meningen
-019 Kan du åpne døren
-020 Kan du snakke høyere
-021 Har du et øyeblikk
-022 Selvfølgelig ikke
-023 Ikke ennå
-024 Det gjør meg ikke noe
-025 Det er sant
-026 Jeg håper dere har det bra
-027 Beklager det sene svaret
-028 Jeg setter pris på forståelsen deres
-029 Hvor er frukten
-030 Er det et marked i nærheten
-031 Har dere en kurv
-032 Det er for mye
-033 Hva er prisen
-034 Hva koster alt sammen
-035 Det ser pent ut
-036 Jeg trenger en annen størrelse
-037 Fargen er for sterk
-038 Jeg betaler nå
-039 Legg det i en pose takk
-040 Tar dere imot kontanter
-041 Et bord takk
-042 Er dette bordet ledig
-043 Vi vil gjerne ha et bord ute
-044 Jeg vil gjerne ha te
-045 Jeg vil gjerne ha kaffe
-046 Jeg vil gjerne ha litt brød
-047 Jeg vil gjerne ha fruktjuice
-048 Jeg spiser ikke søtsaker
-049 Uten løk takk
-050 Jeg foretrekker lett mat
-051 Suppen var god
-052 Alt var nydelig
-053 Kan vi få en kvittering
-054 Gå tilbake
-055 Kryss gaten
-056 Ta den første gaten
-057 Hvor er billettkontoret
-058 Er dette riktig buss
-059 Hvor går dette toget
-060 Hvor er passkontrollen
-061 Vesken min er tung
-062 Når starter påstigningen
-063 Jeg trenger et stille rom
-064 Hvor er frokostsalen
-065 Kan dere vekke meg klokken sju
-066 Hvor er parken
-067 Finnes det et kart
-068 Kan jeg ta bilder her
-069 Jeg jobber hjemmefra
-070 Jeg trenger en kort pause
-071 Ring meg senere takk
-072 La oss begynne
-073 Jeg er enig i denne planen
-074 La oss ta en kort pause
-075 Åpne bøkene deres takk
-076 Kan jeg stille et spørsmål
-077 Lytt nøye takk
-078 Jeg forstår litt
-079 Jeg kjenner ikke dette ordet
-080 Hvordan sier man takk på språket ditt
-081 Jeg har vondt i hodet
-082 Jeg har vondt i armen
-083 Jeg har vondt i tannen
-084 Jeg trenger en bandasje
-085 Hvordan bruker jeg det
-086 Har dere hostesaft
-087 Rop om hjelp
-088 Det haster
-089 Kom raskt takk
-090 Kan du ringe meg senere
-091 Hvem ringer
-092 Jeg kan ikke snakke nå
-093 Ring meg gjerne
-094 Jeg skriver til deg senere
-095 Beklager at svaret tok tid
-096 Telefonen min virker ikke
-097 Lyden er for lav
-098 Oppdater appen takk
-099 Jeg trenger søvn
-100 Jeg føler meg rolig
-101 Jeg føler meg avslappet
-102 Det høres interessant ut
-103 Det er opp til deg
-104 Jeg har ingen preferanse
-105 Jeg har en nær venn
-106 Vi er naboer
-107 Vi møtes hver uke
-108 Kom inn
-109 Bli gjerne med oss
-110 La oss gå sammen
-111 Hvilken dag er det
-112 I morgen har jeg tid
-113 Vi har god tid
-114 Det er varmt i dag
-115 Himmelen er klar
-116 Det er veldig fuktig
-117 Vask hendene dine takk
-118 Hvor er håndkleet
-119 Tørk av bordet takk
-120 Jeg står opp tidlig
-121 Jeg pusser tennene
-122 Jeg spiser lunsj ved tolvtiden"""
-LANG['fil'] = """001 Magkita tayo sa susunod na linggo
-002 Magandang araw sa iyo
-003 Maligayang pagbabalik
-004 Mula ako sa isang maliit na bayan
-005 Nagsasalita ako ng dalawang wika
-006 Narito ako para sa trabaho
-007 Maayos ba ang tulog mo
-008 Kumusta ang biyahe mo
-009 Ang ganda ng araw
-010 Masayang katapusan ng linggo
-011 Masayang bakasyon
-012 Nawa maging maayos ang lahat para sa iyo
-013 Salamat sa payo
-014 Salamat sa lahat
-015 Salamat sa pag-unawa
-016 Pasensya na at huli ako
-017 Pakipatawad ako
-018 Hindi iyon ang intensyon ko
-019 Maaari mo bang buksan ang pinto
-020 Maaari ka bang magsalita nang mas malakas
-021 May oras ka ba sandali
-022 Siyempre hindi
-023 Hindi pa
-024 Wala akong tutol
-025 Totoo iyan
-026 Sana ay maayos kayo
-027 Pasensya na sa huling sagot
-028 Pinahahalagahan ko ang inyong pag-unawa
-029 Nasaan ang mga prutas
-030 May palengke ba malapit dito
-031 Mayroon ba kayong basket
-032 Sobra iyan
-033 Magkano ang presyo
-034 Magkano lahat
-035 Mukhang maganda
-036 Kailangan ko ng ibang sukat
-037 Masyadong matingkad ang kulay
-038 Magbabayad ako ngayon
-039 Pakilagay sa supot
-040 Tumatanggap ba kayo ng cash
-041 Isang mesa pakiusap
-042 Bakante ba ang mesang ito
-043 Gusto namin ng mesa sa labas
-044 Gusto ko ng tsaa
-045 Gusto ko ng kape
-046 Gusto ko ng kaunting tinapay
-047 Gusto ko ng katas ng prutas
-048 Hindi ako kumakain ng matamis
-049 Walang sibuyas pakiusap
-050 Mas gusto ko ang magaang pagkain
-051 Masarap ang sabaw
-052 Napakaganda ng lahat
-053 Maaari bang humingi ng resibo
-054 Bumalik ka
-055 Tumawid ka sa kalsada
-056 Pumasok sa unang kalye
-057 Nasaan ang tanggapan ng tiket
-058 Ito ba ang tamang bus
-059 Saan pupunta ang tren na ito
-060 Nasaan ang pagsusuri ng pasaporte
-061 Mabigat ang bag ko
-062 Kailan magsisimula ang sakay
-063 Kailangan ko ng tahimik na silid
-064 Nasaan ang lugar ng almusal
-065 Maaari mo ba akong gisingin nang alas siyete
-066 Nasaan ang parke
-067 May mapa ba
-068 Puwede bang kumuha ng larawan dito
-069 Nagtatrabaho ako sa bahay
-070 Kailangan ko ng maikling pahinga
-071 Pakitawagan ako mamaya
-072 Simulan na natin
-073 Pumapayag ako sa planong ito
-074 Magpahinga tayo sandali
-075 Buksan ninyo ang inyong mga aklat
-076 Puwede ba akong magtanong
-077 Makinig kayo nang mabuti
-078 Kaunti lang ang naiintindihan ko
-079 Hindi ko alam ang salitang ito
-080 Paano sabihin ang salamat sa wika mo
-081 Masakit ang ulo ko
-082 Masakit ang braso ko
-083 Masakit ang ngipin ko
-084 Kailangan ko ng benda
-085 Paano ito gamitin
-086 Mayroon ba kayong syrup sa ubo
-087 Humingi kayo ng tulong
-088 Madalian ito
-089 Pakiusap pumunta kayo agad
-090 Maaari mo ba akong tawagan mamaya
-091 Sino ang tumatawag
-092 Hindi ako makapagsalita ngayon
-093 Tawagan mo ako pakiusap
-094 Susulatan kita mamaya
-095 Pasensya na sa matagal na tugon
-096 Hindi gumagana ang telepono ko
-097 Masyadong mahina ang tunog
-098 Pakiupdate ang app
-099 Kailangan ko ng tulog
-100 Payapa ang pakiramdam ko
-101 Relaks ang pakiramdam ko
-102 Mukhang nakakawili
-103 Ikaw ang bahala
-104 Wala akong partikular na gusto
-105 Mayroon akong malapit na kaibigan
-106 Magkapitbahay kami
-107 Nagkikita kami tuwing linggo
-108 Pasok ka
-109 Sumama ka sa amin
-110 Sabay tayong pumunta
-111 Anong araw ngayon
-112 Bukas may oras ako
-113 Marami tayong oras
-114 Banayad na init ngayon
-115 Maaliwalas ang langit
-116 Mahalumigmig ang hangin
-117 Maghugas ka ng kamay
-118 Nasaan ang tuwalya
-119 Punasan mo ang mesa
-120 Maaga akong gumigising
-121 Nagsisipilyo ako ng ngipin
-122 Kumakain ako ng tanghalian nang alas dose"""
-T = build(LANG)
+
+LANG, T = anchored(CODES, """
+see you next week=Видимо се следеће недеље|Se vidimo naslednji teden|Vi ses neste uke|Magkita tayo sa susunod na linggo
+have a lovely day=Леп дан|Lep dan|Ha en fin dag|Magandang araw sa iyo
+welcome back=Добро дошли назад|Dobrodošli nazaj|Velkommen tilbake|Maligayang pagbabalik
+I am from a small town=Долазим из малог града|Prihajam iz majhnega mesta|Jeg kommer fra en liten by|Mula ako sa isang maliit na bayan
+I speak two languages=Говорим два језика|Govorim dva jezika|Jeg snakker to språk|Nagsasalita ako ng dalawang wika
+I am here for work=Овде сам због посла|Tukaj sem zaradi dela|Jeg er her på grunn av jobb|Narito ako para sa trabaho
+did you sleep well=Да ли вам се лепо спавало|Ali ste imeli mirno noč|Sov du godt|Maayos ba ang tulog mo
+how was your trip=Како је прошло путовање|Kako je bilo potovanje|Hvordan var turen|Kumusta ang biyahe mo
+what a beautiful day=Какав леп дан|Kako lep dan|For en fin dag|Ang ganda ng araw
+have a nice weekend=Леп викенд|Lep vikend|God helg|Masayang katapusan ng linggo
+enjoy your holiday=Пријатан одмор|Prijetne počitnice|God ferie|Masayang bakasyon
+I wish you all the best=Желим вам све најбоље|Želim vam vse najboljše|Jeg ønsker deg alt godt|Nawa maging maayos ang lahat para sa iyo
+thanks for your advice=Хвала на савету|Hvala za nasvet|Takk for rådet|Salamat sa payo
+thank you for everything=Хвала на свему|Hvala za vse|Takk for alt|Salamat sa lahat
+thank you for your understanding=Хвала на разумевању|Hvala za razumevanje|Takk for forståelsen|Salamat sa pag-unawa
+sorry I am late=Извините на кашњењу|Oprostite za zamudo|Beklager at jeg er sen|Pasensya na at huli ako
+please forgive me=Молим вас опростите ми|Prosim, oprostite mi|Tilgi meg|Pakipatawad ako
+that was not my intention=То није била намера|To ni bil moj namen|Det var ikke meningen|Hindi iyon ang intensyon ko
+could you open the door=Можете ли да отворите врата|Bi lahko odprli vrata|Kan du åpne døren|Maaari mo bang buksan ang pinto
+could you speak louder=Можете ли да говорите гласније|Bi lahko govorili glasneje|Kan du snakke høyere|Maaari ka bang magsalita nang mas malakas
+could you give me a moment=Имате ли тренутак за мене|Imate trenutek za mene|Har du et øyeblikk|May oras ka ba sandali
+of course not=Наравно да не|Seveda ne|Selvfølgelig ikke|Siyempre hindi
+not yet=Још не|Še ne|Ikke ennå|Hindi pa
+I do not mind=Не смета ми|Ne moti me|Det gjør meg ikke noe|Wala akong tutol
+that is true=То је истина|To je res|Det er sant|Totoo iyan
+I hope this finds you well=Надам се да сте добро|Upam, da ste dobro|Jeg håper dere har det bra|Sana ay maayos kayo
+please excuse the late reply=Извините на касном одговору|Oprostite za pozen odgovor|Beklager det sene svaret|Pasensya na sa huling sagot
+I appreciate your understanding=Ценим ваше разумевање|Cenim vaše razumevanje|Jeg setter pris på forståelsen deres|Pinahahalagahan ko ang inyong pag-unawa
+where are the fruits=Где је воће|Kje je sadje|Hvor er frukten|Nasaan ang mga prutas
+is there a market nearby=Има ли у близини пијаца|Ali je v bližini tržnica|Er det et marked i nærheten|May palengke ba malapit dito
+do you have a basket=Имате ли корпу|Imate košaro|Har dere en kurv|Mayroon ba kayong basket
+that is too much=То је превише|To je preveč|Det er for mye|Sobra iyan
+what is the price=Колика је цена|Kakšna je cena|Hva er prisen|Magkano ang presyo
+how much for all of it=Колико кошта све|Koliko stane vse skupaj|Hva koster alt sammen|Magkano lahat
+it looks nice=Изгледа лепо|Videti je lepo|Det ser pent ut|Mukhang maganda
+I need a different size=Треба ми друга величина|Potrebujem drugo velikost|Jeg trenger en annen størrelse|Kailangan ko ng ibang sukat
+the color is too bright=Боја је превише јарка|Barva je preveč živa|Fargen er for sterk|Masyadong matingkad ang kulay
+I will pay now=Плаћам сада|Zdaj plačam|Jeg betaler nå|Magbabayad ako ngayon
+please put it in a bag=Ставите то у кесу молим|Dajte to v vrečko prosim|Legg det i en pose takk|Pakilagay sa supot
+do you accept cash=Примате ли готовину|Sprejemate gotovino|Tar dere imot kontanter|Tumatanggap ba kayo ng cash
+a table please=Сто молим|Mizo prosim|Et bord takk|Isang mesa pakiusap
+is this table free=Да ли је овај сто слободан|Je ta miza prosta|Er dette bordet ledig|Bakante ba ang mesang ito
+we would like a table outside=Молимо сто напољу|Prosimo za mizo zunaj|Vi vil gjerne ha et bord ute|Gusto namin ng mesa sa labas
+I would like tea=Чај молим|Čaj prosim|Jeg vil gjerne ha te|Gusto ko ng tsaa
+I would like coffee=Кафу молим|Kavo prosim|Jeg vil gjerne ha kaffe|Gusto ko ng kape
+I would like some bread=Мало хлеба молим|Malo kruha prosim|Jeg vil gjerne ha litt brød|Gusto ko ng kaunting tinapay
+I would like fruit juice=Воћни сок молим|Sadni sok prosim|Jeg vil gjerne ha fruktjuice|Gusto ko ng katas ng prutas
+I do not eat sweets=Не једем слаткише|Ne jem sladkarij|Jeg spiser ikke søtsaker|Hindi ako kumakain ng matamis
+no onions please=Без лука молим|Brez čebule prosim|Uten løk takk|Walang sibuyas pakiusap
+I prefer light food=Више волим лаку храну|Raje imam lahko hrano|Jeg foretrekker lett mat|Mas gusto ko ang magaang pagkain
+the soup was good=Супа је била добра|Juha je bila dobra|Suppen var god|Masarap ang sabaw
+everything was lovely=Све је било дивно|Vse je bilo čudovito|Alt var nydelig|Napakaganda ng lahat
+could we have a receipt=Можемо ли добити рачун|Lahko dobimo račun|Kan vi få en kvittering|Maaari bang humingi ng resibo
+go back=Вратите се|Vrnite se|Gå tilbake|Bumalik ka
+cross the street=Пређите улицу|Prečkajte cesto|Kryss gaten|Tumawid ka sa kalsada
+take the first street=Скрените у прву улицу|Zavijte v prvo ulico|Ta den første gaten|Pumasok sa unang kalye
+where is the ticket office=Где је благајна за карте|Kje je blagajna za vozovnice|Hvor er billettkontoret|Nasaan ang tanggapan ng tiket
+is this the right bus=Да ли је ово прави аутобус|Je to pravi avtobus|Er dette riktig buss|Ito ba ang tamang bus
+where does this train go=Куда иде овај воз|Kam gre ta vlak|Hvor går dette toget|Saan pupunta ang tren na ito
+where is passport control=Где је пасошка контрола|Kje je nadzor potnih listov|Hvor er passkontrollen|Nasaan ang pagsusuri ng pasaporte
+my bag is heavy=Моја торба је тешка|Moja torba je težka|Vesken min er tung|Mabigat ang bag ko
+when does boarding start=Када почиње укрцавање|Kdaj se začne vkrcavanje|Når starter påstigningen|Kailan magsisimula ang sakay
+I need a quiet room=Треба ми мирна соба|Potrebujem mirno sobo|Jeg trenger et stille rom|Kailangan ko ng tahimik na silid
+where is the breakfast room=Где је сала за доручак|Kje je jedilnica za zajtrk|Hvor er frokostsalen|Nasaan ang lugar ng almusal
+could you wake me up at seven=Можете ли да ме пробудите у седам|Me lahko zbudite ob sedmih|Kan dere vekke meg klokken sju|Maaari mo ba akong gisingin nang alas siyete
+where is the park=Где је парк|Kje je park|Hvor er parken|Nasaan ang parke
+is there a map=Има ли мапе|Ali je zemljevid|Finnes det et kart|May mapa ba
+can I take pictures here=Смем ли овде да сликам|Lahko tukaj fotografiram|Kan jeg ta bilder her|Puwede bang kumuha ng larawan dito
+I am working from home=Радим од куће|Delam od doma|Jeg jobber hjemmefra|Nagtatrabaho ako sa bahay
+I need a short break=Треба ми кратка пауза|Potrebujem kratek odmor|Jeg trenger en kort pause|Kailangan ko ng maikling pahinga
+please call me back later=Позовите ме касније молим|Pokličite me kasneje prosim|Ring meg senere takk|Pakitawagan ako mamaya
+let us begin=Почнимо|Začnimo|La oss begynne|Simulan na natin
+I agree with this plan=Слажем се са овим планом|Strinjam se s tem načrtom|Jeg er enig i denne planen|Pumapayag ako sa planong ito
+let us take a short break=Направимо кратку паузу|Naredimo kratek odmor|La oss ta en kort pause|Magpahinga tayo sandali
+please open your books=Отворите књиге молим|Odprite knjige prosim|Åpne bøkene deres takk|Buksan ninyo ang inyong mga aklat
+can I ask a question=Смем ли да поставим питање|Lahko postavim vprašanje|Kan jeg stille et spørsmål|Puwede ba akong magtanong
+please listen carefully=Слушајте пажљиво молим|Poslušajte pozorno prosim|Lytt nøye takk|Makinig kayo nang mabuti
+I understand a little=Разумем мало|Malo razumem|Jeg forstår litt|Kaunti lang ang naiintindihan ko
+I do not know this word=Не знам ову реч|Te besede ne poznam|Jeg kjenner ikke dette ordet|Hindi ko alam ang salitang ito
+how do you say thanks in your language=Како се каже хвала на вашем језику|Kako se reče hvala v vašem jeziku|Hvordan sier man takk på språket ditt|Paano sabihin ang salamat sa wika mo
+my head hurts=Боли ме глава|Boli me glava|Jeg har vondt i hodet|Masakit ang ulo ko
+my arm hurts=Боли ме рука|Boli me roka|Jeg har vondt i armen|Masakit ang braso ko
+my tooth hurts=Боли ме зуб|Boli me zob|Jeg har vondt i tannen|Masakit ang ngipin ko
+I need a bandage=Треба ми завој|Potrebujem povoj|Jeg trenger en bandasje|Kailangan ko ng benda
+how should I use it=Како се то користи|Kako se to uporablja|Hvordan bruker jeg det|Paano ito gamitin
+do you have cough syrup=Имате ли сируп за кашаљ|Imate sirup proti kašlju|Har dere hostesaft|Mayroon ba kayong syrup sa ubo
+call for help=Зовите у помоћ|Pokličite na pomoč|Rop om hjelp|Humingi kayo ng tulong
+it is urgent=То је хитно|To je nujno|Det haster|Madalian ito
+please come quickly=Дођите брзо молим|Pridite hitro prosim|Kom raskt takk|Pakiusap pumunta kayo agad
+can you call me later=Можете ли да ме позовете касније|Me lahko pokličete kasneje|Kan du ringe meg senere|Maaari mo ba akong tawagan mamaya
+who is calling=Ко зове|Kdo kliče|Hvem ringer|Sino ang tumatawag
+I cannot talk right now=Сада не могу да говорим|Zdaj ne morem govoriti|Jeg kan ikke snakke nå|Hindi ako makapagsalita ngayon
+please call me=Позовите ме молим|Pokličite me prosim|Ring meg gjerne|Tawagan mo ako pakiusap
+I will write to you later=Писаћу вам касније|Javim se vam pozneje|Jeg skriver til deg senere|Susulatan kita mamaya
+sorry for the late reply=Извините на закаснелом одговору|Oprostite za zakasnel odgovor|Beklager at svaret tok tid|Pasensya na sa matagal na tugon
+my phone is not working=Мој телефон не ради|Moj telefon ne deluje|Telefonen min virker ikke|Hindi gumagana ang telepono ko
+the sound is too low=Звук је преслаб|Zvok je prešibek|Lyden er for lav|Masyadong mahina ang tunog
+please update the app=Ажурирајте апликацију молим|Posodobite aplikacijo prosim|Oppdater appen takk|Pakiupdate ang app
+I need some sleep=Треба ми мало сна|Potrebujem spanje|Jeg trenger søvn|Kailangan ko ng tulog
+I feel calm=Осећам мир|Čutim mir|Jeg føler meg rolig|Payapa ang pakiramdam ko
+I feel relaxed=Осећам се опуштено|Počutim se sproščeno|Jeg føler meg avslappet|Relaks ang pakiramdam ko
+that sounds interesting=Звучи занимљиво|Zveni zanimivo|Det høres interessant ut|Mukhang nakakawili
+it is up to you=На вама је одлука|Odločitev je vaša|Det er opp til deg|Ikaw ang bahala
+I have no preference=Немам преференцију|Nimam posebne želje|Jeg har ingen preferanse|Wala akong partikular na gusto
+I have a close friend=Имам блиског пријатеља|Imam tesnega prijatelja|Jeg har en nær venn|Mayroon akong malapit na kaibigan
+we are neighbors=Суседи смо|Smo sosedje|Vi er naboer|Magkapitbahay kami
+we meet every week=Виђамо се сваке недеље|Srečamo se vsak teden|Vi møtes hver uke|Nagkikita kami tuwing linggo
+come in=Уђите|Vstopite|Kom inn|Pasok ka
+please join us=Придружите нам се молим|Pridružite se nam prosim|Bli gjerne med oss|Sumama ka sa amin
+let us go together=Идемо заједно|Pojdimo skupaj|La oss gå sammen|Sabay tayong pumunta
+what day is it=Који је данас дан|Kateri dan je danes|Hvilken dag er det|Anong araw ngayon
+I am free tomorrow=Сутра имам времена|Jutri imam čas|I morgen har jeg tid|Bukas may oras ako
+we have plenty of time=Имамо пуно времена|Imamo veliko časa|Vi har god tid|Marami tayong oras
+it is warm today=Данас је топло|Danes je toplo|Det er varmt i dag|Banayad na init ngayon
+the sky is clear=Небо је ведро|Nebo je jasno|Himmelen er klar|Maaliwalas ang langit
+it is very humid=Веома је влажно|Zelo je vlažno|Det er veldig fuktig|Mahalumigmig ang hangin
+please wash your hands=Оперите руке молим|Umijte si roke prosim|Vask hendene dine takk|Maghugas ka ng kamay
+where is the towel=Где је пешкир|Kje je brisača|Hvor er håndkleet|Nasaan ang tuwalya
+please clean the table=Обришите сто молим|Obrišite mizo prosim|Tørk av bordet takk|Punasan mo ang mesa
+I get up early=Рано устајем|Zgodaj vstajam|Jeg står opp tidlig|Maaga akong gumigising
+I brush my teeth=Перем зубе|Umivam si zobe|Jeg pusser tennene|Nagsisipilyo ako ng ngipin
+I have lunch at noon=Ручам у подне|Kosilo imam opoldne|Jeg spiser lunsj ved tolvtiden|Kumakain ako ng tanghalian nang alas dose
+""", build)

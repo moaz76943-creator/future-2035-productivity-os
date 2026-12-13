@@ -6,10 +6,14 @@ import hashlib
 import io
 import json
 import os
+import sys
 from collections import Counter
 from pathlib import Path
 
-from scanners import Content, ROOT, source
+# Use a qualified name to avoid importing the optional coverage package.
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from tool.audit.coverage import Coverage, phrase_conflicts
+from tool.audit.scanners import Content, ROOT, source
 
 OUT = ROOT / '.audit'
 REVIEWS = ROOT / 'tool/audit/reviewed.tsv'
@@ -90,6 +94,29 @@ def save(path, result):
     os.replace(temp, path)
 
 
+def valid_cache(value, signature):
+    """Recover from an interrupted or damaged local checkpoint."""
+    if not isinstance(value, dict) or value.get('signature') != signature:
+        return False
+    if type(value.get('count')) is not int or value['count'] < 0:
+        return False
+    hashes, issues = value.get('hashes'), value.get('findings')
+    if not isinstance(hashes, list) or not isinstance(issues, list):
+        return False
+    if any(not valid_digest(h) for h in hashes):
+        return False
+    if Path(signature[0]).suffix in ('.arb', '.json', '.csv'):
+        if len(hashes) != (value['count'] + SIZE - 1) // SIZE:
+            return False
+    return all(isinstance(row, list) and len(row) == 4 and type(row[0]) is int
+               and all(isinstance(f, str) for f in row[1:]) for row in issues)
+
+
+def valid_digest(token):
+    return (isinstance(token, str) and len(token) == 12
+            and all(c in '0123456789abcdef' for c in token))
+
+
 def cached(path, content, version, full):
     raw = path.read_bytes()
     name = path.relative_to(ROOT).as_posix()
@@ -98,7 +125,7 @@ def cached(path, content, version, full):
     if not full and cache.exists():
         try:
             value = json.loads(cache.read_bytes())
-            if value['signature'] == signature:
+            if valid_cache(value, signature):
                 return value, True
         except (KeyError, ValueError, TypeError):
             pass
@@ -110,10 +137,17 @@ def cached(path, content, version, full):
 
 def report(content, version, full):
     reviewed = set()
+    coordinates = set()
     if REVIEWS.exists():
         with REVIEWS.open(encoding='utf8', newline='') as f:
             for name, number, token in csv.reader(f, delimiter='\t'):
-                reviewed.add((name, int(number), token))
+                key = (name, int(number))
+                if key[1] < 1 or key in coordinates or not valid_digest(token):
+                    raise ValueError(f'Invalid or duplicate review at {name} chunk {number}')
+                coordinates.add(key)
+                reviewed.add((*key, token))
+    coverage = Coverage()
+    conflicts = phrase_conflicts(ROOT)
     totals = Counter()
     rules = Counter()
     with (OUT / 'pending.tmp').open('w', newline='', encoding='utf8') as f, (
@@ -128,7 +162,9 @@ def report(content, version, full):
             totals['reused'] += reused
             totals[path.suffix] += value['count']
             issues = set()
-            for row, key, group, rule in value['findings']:
+            findings = value['findings'] + conflicts.get(path, [])
+            coverage.file(name, findings)
+            for row, key, group, rule in findings:
                 pending.writerow([name, row, key, group, rule])
                 rules[group + '/' + rule] += 1
                 index = row - (2 if path.suffix == '.csv' else 1)
@@ -144,15 +180,19 @@ def report(content, version, full):
                         meaning = 'reviewed'
                         totals['meaning_reviewed'] += 1
                         reviewed.remove(key)
+                    coverage.chunk(name, machine, meaning)
                 progress.writerow([name, value['count'], i, token, machine, meaning])
     os.replace(OUT / 'pending.tmp', OUT / 'pending_review.csv')
     os.replace(OUT / 'progress.tmp', OUT / 'progress.csv')
+    coverage.write(OUT)
     totals['stale_reviews'] = len(reviewed)
     totals['findings'] = sum(rules.values())
     save(OUT / 'summary.json', dict(totals=totals, rules=rules))
     print(dict(totals))
     print(rules.most_common(12))
-    return bool(rules['format/invalid-encoding-or-schema'] or reviewed)
+    blocking = ('format/invalid-encoding-or-schema', 'vocabulary/phrase-hint-conflict',
+                'vocabulary/header', 'vocabulary/width', 'language/plural-fallback')
+    return bool(reviewed or any(rules[rule] for rule in blocking))
 
 
 def main():
@@ -161,7 +201,8 @@ def main():
     parser.add_argument('--strict', action='store_true', help='fail on any review hint')
     args = parser.parse_args()
     (OUT / 'cache').mkdir(parents=True, exist_ok=True)
-    deps = [Path(__file__), Path(__file__).with_name('scanners.py'), ROOT / 'tool/ai/packs/rules.py']
+    deps = [Path(__file__), Path(__file__).with_name('scanners.py'), ROOT / 'tool/ai/packs/rules.py',
+            ROOT / 'tool/data/l10n_support.json']
     deps.extend(ROOT / name for name in ('tool/check_l10n.py', 'tool/l10n_common.py',
                                          'packs/language_rules.json'))
     deps.extend(ROOT / 'lib/l10n' / name for name in

@@ -1,647 +1,89 @@
-"""Phrases batch 49 (wave 5, slice 74:154): ar de fr es it nl ru pt. Index-checked; neutral wording where gender shows; blank = unsure."""
+"""Phrases batch 49 (wave 5, slice 74:154): ar de fr es it nl ru pt. Keyed by English; neutral wording where gender shows; blank = unsure."""
+from phrase_columns import anchored
 from w5 import build
 A, B = 74, 154
 CODES = ['de', 'fr', 'es', 'it', 'nl', 'ru', 'pt']
 SCRIPT = {'de': 'Latn', 'fr': 'Latn', 'es': 'Latn', 'it': 'Latn', 'nl': 'Latn', 'ru': 'Cyrl', 'pt': 'Latn'}
-LANG = {}
-LANG['ar'] = """001 كيف يسير العمل
-002 كيف حال العائلة
-003 هل تسكن قريبًا
-004 كيف كان الزحام اليوم
-005 هل زرت هذا المكان من قبل
-006 أفهم ما تقصد
-007 ما تاريخ اليوم
-008 سأعود حالًا
-009 كم سيستغرق ذلك
-010 هل لديك وقت غدًا
-011 في أقرب وقت ممكن
-012 أي يوم اليوم
-013 الساعة الثالثة والنصف
-014 يستغرق نحو عشرين دقيقة
-015 متى يفتح
-016 بعد غد
-017 قبل بضعة أيام
-018 بعد ساعتين تقريبًا
-019 إنه يوم جميل
-020 الحر شديد اليوم
-021 البرد قارس في الخارج
-022 المطر غزير في الخارج
-023 الرياح قوية اليوم
-024 لا تنس مظلتك
-025 الجو مشمس ودافئ
-026 الجو بارد قليلًا
-027 الجو غائم اليوم
-028 الرطوبة عالية اليوم
-029 ضباب كثيف في الخارج
-030 الثلج يتساقط بغزارة
-031 عاصفة قادمة
-032 لنبقَ في الداخل اليوم
-033 هل يمكن أن نحصل على بعض الماء
-034 هل أنتم مستعدون للطلب
-035 هل يمكننا تقسيم الحساب
-036 أغلق النافذة من فضلك
-037 هل هذه الخضروات عضوية
-038 جهزوا المائدة من فضلكم
-039 هل لديكم خيارات نباتية
-040 هذا غير متوفر
-041 أين قسم الألبان
-042 تحقق من تاريخ الصلاحية
-043 هل هذه الفاكهة طازجة
-044 أين قسم المخبوزات
-045 اغسل الفاكهة قبل الأكل
-046 كم يكلف هذا
-047 هل هناك خصم
-048 هل يمكنني الدفع نقدًا
-049 ما سياسة الإرجاع لديكم
-050 هل يمكنني تجديد العقد
-051 هل هذا عرضك الأخير
-052 هل يمكننا الالتقاء في المنتصف
-053 فكر في الفوائد بعيدة المدى
-054 يبدو ذلك عادلًا
-055 اتفقنا
-056 إنه وضع مربح للجميع
-057 أرحب بالاقتراحات
-058 هذا مناسب لي
-059 أين غرف القياس
-060 لنجرب شيئًا جديدًا
-061 ماذا أرتدي الليلة
-062 هل هناك زي محدد
-063 أفضل الملابس غير الرسمية
-064 هذا القميص يحتاج إلى كي
-065 هذا اللون يناسبك كثيرًا
-066 مظهرك أنيق اليوم
-067 هذا القماش ناعم جدًا
-068 هل يمكن غسله بالغسالة
-069 هذا الحذاء مريح جدًا
-070 ارتدِ سترتك
-071 شمّر عن ساعديك
-072 أغلق سحاب معطفك
-073 كل شيء مرتب ونظيف
-074 يتناسب مع قميصك تمامًا
-075 أين مكتب تسجيل الوصول
-076 هل الرحلة في موعدها
-077 تأخرت رحلتي
-078 اربط حزام الأمان من فضلك
-079 أمتعتي مفقودة
-080 أفضل مقعدًا بجانب الممر"""
-LANG['de'] = """001 Wie läuft die Arbeit
-002 Wie geht es der Familie
-003 Wohnst du in der Nähe
-004 Wie war der Verkehr heute
-005 Warst du schon einmal hier
-006 Ich weiß, was du meinst
-007 Welches Datum ist heute
-008 Ich bin gleich zurück
-009 Wie lange dauert es
-010 Hast du morgen Zeit
-011 So bald wie möglich
-012 Welcher Tag ist heute
-013 Es ist halb vier
-014 Es dauert etwa zwanzig Minuten
-015 Wann öffnet es
-016 Übermorgen
-017 Vor ein paar Tagen
-018 In ein paar Stunden
-019 Es ist ein schöner Tag
-020 Heute ist es glühend heiß
-021 Draußen ist es eiskalt
-022 Draußen regnet es in Strömen
-023 Heute ist es sehr windig
-024 Vergiss deinen Regenschirm nicht
-025 Es ist sonnig und warm
-026 Es ist etwas kühl
-027 Heute ist es bewölkt
-028 Heute ist es richtig schwül
-029 Draußen ist dichter Nebel
-030 Es schneit stark
-031 Ein Sturm zieht auf
-032 Bleiben wir heute drinnen
-033 Könnten wir etwas Wasser bekommen
-034 Sind Sie bereit zu bestellen
-035 Können wir getrennt zahlen
-036 Bitte schließ das Fenster
-037 Ist dieses Gemüse bio
-038 Bitte deck den Tisch
-039 Haben Sie vegetarische Gerichte
-040 Das ist nicht vorrätig
-041 Wo ist die Molkereiabteilung
-042 Prüf das Verfallsdatum
-043 Ist dieses Obst frisch
-044 Wo ist die Bäckerei
-045 Wasch das Obst vor dem Essen
-046 Wie viel kostet das
-047 Gibt es einen Rabatt
-048 Kann ich bar bezahlen
-049 Wie ist Ihre Rückgaberegelung
-050 Kann ich den Vertrag verlängern
-051 Ist das Ihr letztes Angebot
-052 Könnten wir uns in der Mitte treffen
-053 Denk an die langfristigen Vorteile
-054 Das klingt fair
-055 Abgemacht
-056 Das ist eine Win-win-Situation
-057 Ich bin offen für Vorschläge
-058 Das passt mir
-059 Wo sind die Umkleidekabinen
-060 Probieren wir etwas Neues
-061 Was soll ich heute Abend anziehen
-062 Gibt es einen Dresscode
-063 Ich mag lockere Kleidung
-064 Dieses Hemd muss gebügelt werden
-065 Die Farbe steht dir wirklich gut
-066 Du siehst heute richtig schick aus
-067 Dieser Stoff fühlt sich sehr weich an
-068 Ist es maschinenwaschbar
-069 Diese Schuhe sind sehr bequem
-070 Zieh deine Jacke an
-071 Krempel die Ärmel hoch
-072 Mach den Reißverschluss deines Mantels zu
-073 Alles ist ordentlich und sauber
-074 Es passt gut zu deinem Hemd
-075 Wo ist der Check-in-Schalter
-076 Ist der Flug pünktlich
-077 Mein Flug hat Verspätung
-078 Bitte anschnallen
-079 Mein Gepäck ist verschwunden
-080 Ich bevorzuge einen Gangplatz"""
-LANG['fr'] = """001 Comment va le travail
-002 Comment va la famille
-003 Tu habites près d'ici
-004 Comment était la circulation aujourd'hui
-005 Tu connais déjà cet endroit
-006 Je vois ce que tu veux dire
-007 Quelle est la date aujourd'hui
-008 Je reviens tout de suite
-009 Combien de temps ça va prendre
-010 Tu es libre demain
-011 Dès que possible
-012 Quel jour sommes-nous
-013 Il est trois heures et demie
-014 Cela prend environ vingt minutes
-015 À quelle heure ça ouvre
-016 Après-demain
-017 Il y a quelques jours
-018 Dans quelques heures
-019 C'est une belle journée
-020 Il fait une chaleur torride aujourd'hui
-021 Il fait un froid glacial dehors
-022 Il pleut à verse dehors
-023 Il y a beaucoup de vent aujourd'hui
-024 N'oublie pas ton parapluie
-025 Il fait beau et chaud
-026 Il fait un peu frais
-027 Le ciel est nuageux aujourd'hui
-028 Il fait très humide aujourd'hui
-029 Il y a un épais brouillard dehors
-030 Il neige abondamment
-031 Un orage approche
-032 Restons à l'intérieur aujourd'hui
-033 Pourrions-nous avoir de l'eau
-034 Vous êtes prêts à commander
-035 On peut partager l'addition
-036 Ferme la fenêtre, s'il te plaît
-037 Ces légumes sont-ils bio
-038 Mets la table, s'il te plaît
-039 Avez-vous des plats végétariens
-040 C'est en rupture de stock
-041 Où est le rayon produits laitiers
-042 Vérifie la date de péremption
-043 Ce fruit est-il frais
-044 Où est le rayon boulangerie
-045 Lave les fruits avant de les manger
-046 Combien ça coûte
-047 Y a-t-il une réduction
-048 Puis-je payer en espèces
-049 Quelle est votre politique de retour
-050 Puis-je renouveler le contrat
-051 Est-ce votre dernière offre
-052 Pourriez-vous faire la moitié du chemin
-053 Pense aux avantages à long terme
-054 Ça me semble juste
-055 Marché conclu
-056 C'est une situation gagnant-gagnant
-057 Les suggestions sont les bienvenues
-058 Ça me convient
-059 Où sont les cabines d'essayage
-060 Essayons quelque chose de nouveau
-061 Que dois-je porter ce soir
-062 Y a-t-il un code vestimentaire
-063 Je préfère les vêtements décontractés
-064 Cette chemise a besoin d'être repassée
-065 Cette couleur te va vraiment bien
-066 Tu as vraiment belle allure aujourd'hui
-067 Ce tissu est très doux
-068 Est-ce lavable en machine
-069 Ces chaussures sont très confortables
-070 Mets ta veste
-071 Retrousse tes manches
-072 Ferme la fermeture de ton manteau
-073 Tout est propre et bien rangé
-074 Ça va bien avec ta chemise
-075 Où est le comptoir d'enregistrement
-076 Le vol est-il à l'heure
-077 Mon vol est retardé
-078 Attachez votre ceinture, s'il vous plaît
-079 Mes bagages sont perdus
-080 Je préfère une place côté couloir"""
-LANG['es'] = """001 Cómo va el trabajo
-002 Cómo está la familia
-003 Vives cerca
-004 Cómo estuvo el tráfico hoy
-005 Has estado aquí antes
-006 Entiendo lo que quieres decir
-007 Qué fecha es hoy
-008 Vuelvo enseguida
-009 Cuánto tiempo tardará
-010 Estás libre mañana
-011 Lo antes posible
-012 Qué día es hoy
-013 Son las tres y media
-014 Tarda unos veinte minutos
-015 A qué hora abre
-016 Pasado mañana
-017 Hace unos días
-018 En un par de horas
-019 Es un día precioso
-020 Hoy hace un calor abrasador
-021 Fuera hace un frío helador
-022 Fuera llueve a cántaros
-023 Hoy hace mucho viento
-024 No olvides tu paraguas
-025 Hace sol y calor
-026 Hace un poco de fresco
-027 Hoy está nublado
-028 Hoy hay mucha humedad
-029 Hay mucha niebla afuera
-030 Está nevando mucho
-031 Se acerca una tormenta
-032 Quedémonos en casa hoy
-033 Podríamos tomar un poco de agua
-034 Están listos para pedir
-035 Podemos dividir la cuenta
-036 Cierra la ventana, por favor
-037 Estas verduras son orgánicas
-038 Pon la mesa, por favor
-039 Tienen opciones vegetarianas
-040 Esto está agotado
-041 Dónde está la sección de lácteos
-042 Revisa la fecha de caducidad
-043 Está fresca esta fruta
-044 Dónde está la panadería
-045 Lava la fruta antes de comer
-046 Cuánto cuesta esto
-047 Hay algún descuento
-048 Puedo pagar en efectivo
-049 Cuál es su política de devoluciones
-050 Puedo renovar el contrato
-051 Es esa su última oferta
-052 Podríamos encontrar un punto medio
-053 Piensa en los beneficios a largo plazo
-054 Me parece justo
-055 Trato hecho
-056 Es una situación en la que todos ganan
-057 Acepto sugerencias
-058 Me viene bien
-059 Dónde están los probadores
-060 Probemos algo nuevo
-061 Qué me pongo esta noche
-062 Hay código de vestimenta
-063 Prefiero la ropa informal
-064 Esta camisa necesita plancha
-065 Ese color te sienta muy bien
-066 Hoy te ves muy elegante
-067 Esta tela es muy suave
-068 Se puede lavar a máquina
-069 Estos zapatos son muy cómodos
-070 Ponte la chaqueta
-071 Arremángate
-072 Sube la cremallera del abrigo
-073 Todo está ordenado y limpio
-074 Combina muy bien con tu camisa
-075 Dónde está el mostrador de facturación
-076 El vuelo va a tiempo
-077 Mi vuelo se ha retrasado
-078 Abróchese el cinturón, por favor
-079 Mi equipaje se ha perdido
-080 Prefiero un asiento de pasillo"""
-LANG['it'] = """001 Come va il lavoro
-002 Come sta la famiglia
-003 Abiti qui vicino
-004 Com'era il traffico oggi
-005
-006 So cosa intendi
-007 Che data è oggi
-008 Torno subito
-009 Quanto tempo ci vorrà
-010 Sei libero domani
-011 Il prima possibile
-012 Che giorno è oggi
-013 Sono le tre e mezza
-014 Ci vogliono circa venti minuti
-015 A che ora apre
-016 Dopodomani
-017 Qualche giorno fa
-018 Fra un paio d'ore
-019 È una bella giornata
-020 Oggi fa un caldo torrido
-021 Fuori fa un freddo gelido
-022 Fuori piove a dirotto
-023 Oggi tira molto vento
-024 Non dimenticare l'ombrello
-025 È soleggiato e caldo
-026 Fa un po' fresco
-027 Oggi è nuvoloso
-028 Oggi c'è molta umidità
-029 Fuori c'è una fitta nebbia
-030 Nevica molto forte
-031 Sta arrivando un temporale
-032 Restiamo in casa oggi
-033 Potremmo avere un po' d'acqua
-034 Siete pronti per ordinare
-035 Possiamo dividere il conto
-036 Chiudi la finestra, per favore
-037 Queste verdure sono biologiche
-038 Apparecchia la tavola, per favore
-039 Avete opzioni vegetariane
-040 È esaurito
-041 Dov'è il reparto latticini
-042 Controlla la data di scadenza
-043 Questa frutta è fresca
-044 Dov'è il reparto panetteria
-045 Lava la frutta prima di mangiarla
-046 Quanto costa questo
-047 C'è qualche sconto
-048 Posso pagare in contanti
-049 Qual è la vostra politica di reso
-050 Posso rinnovare il contratto
-051 È la vostra ultima offerta
-052 Potremmo incontrarci a metà strada
-053 Pensa ai vantaggi a lungo termine
-054 Mi sembra giusto
-055 Affare fatto
-056 È una situazione vantaggiosa per tutti
-057 Accetto volentieri suggerimenti
-058 Per me va bene
-059 Dove sono i camerini
-060 Proviamo qualcosa di nuovo
-061 Cosa mi metto stasera
-062 C'è un codice di abbigliamento
-063 Preferisco i vestiti casual
-064 Questa camicia va stirata
-065 Quel colore ti sta proprio bene
-066 Oggi sei davvero elegante
-067 Questo tessuto è molto morbido
-068 È lavabile in lavatrice
-069 Queste scarpe sono molto comode
-070 Mettiti la giacca
-071 Rimboccati le maniche
-072 Chiudi la cerniera del cappotto
-073 Tutto è in ordine e pulito
-074 Si abbina bene alla tua camicia
-075 Dov'è il banco del check-in
-076 Il volo è in orario
-077 Il mio volo è in ritardo
-078 Allacciate le cinture, per favore
-079 Il mio bagaglio è sparito
-080 Preferisco un posto lato corridoio"""
-LANG['nl'] = """001 Hoe gaat het op werk
-002 Hoe gaat het met de familie
-003 Woon je in de buurt
-004 Hoe was het verkeer vandaag
-005 Ben je hier eerder geweest
-006 Ik begrijp wat je bedoelt
-007 Welke datum is het vandaag
-008 Ik ben zo terug
-009 Hoe lang duurt het
-010 Heb je morgen tijd
-011 Zo snel mogelijk
-012 Welke dag is het vandaag
-013 Het is half vier
-014 Het duurt ongeveer twintig minuten
-015 Hoe laat gaat het open
-016 Overmorgen
-017 Een paar dagen geleden
-018 Over een paar uur
-019 Het is een mooie dag
-020 Het is vandaag snikheet
-021 Buiten is het ijskoud
-022 Buiten regent het pijpenstelen
-023 Het is vandaag erg winderig
-024 Vergeet je paraplu niet
-025 Het is zonnig en warm
-026 Het is een beetje fris
-027 Het is vandaag bewolkt
-028 Het is vandaag erg vochtig
-029 Buiten hangt dichte mist
-030 Het sneeuwt hard
-031 Er komt een storm aan
-032 Laten we vandaag binnen blijven
-033 Kunnen we wat water krijgen
-034 Bent u klaar om te bestellen
-035 Kunnen we de rekening delen
-036 Doe het raam dicht, alsjeblieft
-037 Zijn deze groenten biologisch
-038 Dek de tafel, alsjeblieft
-039 Hebt u vegetarische gerechten
-040 Dit is uitverkocht
-041 Waar is de zuivelafdeling
-042 Controleer de houdbaarheidsdatum
-043 Is dit fruit vers
-044 Waar is de bakkerij
-045 Was het fruit voor het eten
-046 Hoeveel kost dit
-047 Is er korting
-048 Kan ik contant betalen
-049 Wat is uw retourbeleid
-050 Kan ik het contract verlengen
-051 Is dat uw laatste bod
-052 Kunnen we elkaar halverwege ontmoeten
-053 Denk aan de voordelen op lange termijn
-054 Dat klinkt eerlijk
-055 Afgesproken
-056 Het is een win-winsituatie
-057 Ik sta open voor suggesties
-058 Dat komt mij goed uit
-059 Waar zijn de paskamers
-060 Laten we iets nieuws proberen
-061 Wat moet ik vanavond aandoen
-062 Is er een dresscode
-063 Ik heb liever casual kleding
-064 Dit overhemd moet gestreken worden
-065 Die kleur staat je echt goed
-066 Je ziet er vandaag stijlvol uit
-067 Deze stof voelt heel zacht
-068 Kan het in de wasmachine
-069 Deze schoenen zijn erg comfortabel
-070 Trek je jas aan
-071 Stroop je mouwen op
-072 Rits je jas dicht
-073 Alles is netjes en schoon
-074 Het past mooi bij je overhemd
-075 Waar is de incheckbalie
-076 Is de vlucht op tijd
-077 Mijn vlucht is vertraagd
-078 Gordel om, alstublieft
-079 Mijn bagage is zoek
-080 Ik zit liever aan het gangpad"""
-LANG['ru'] = """001 Как идёт работа
-002 Как семья
-003 Ты живёшь неподалёку
-004 Как сегодня были пробки
-005 Ты бывал здесь раньше
-006 Я понимаю, о чём ты
-007 Какое сегодня число
-008 Я сейчас вернусь
-009 Сколько это займёт
-010 Ты свободен завтра
-011 Как можно скорее
-012 Какой сегодня день
-013 Половина четвёртого
-014 Это займёт около двадцати минут
-015 Во сколько это открывается
-016 Послезавтра
-017 Несколько дней назад
-018 Через пару часов
-019 Прекрасный день
-020 Сегодня очень жарко
-021 На улице страшный холод
-022 На улице льёт как из ведра
-023 Сегодня очень ветрено
-024 Не забудь зонт
-025 Солнечно и тепло
-026 Немного прохладно
-027 Сегодня облачно
-028 Сегодня очень влажно
-029 На улице густой туман
-030 Идёт сильный снег
-031 Надвигается буря
-032 Давай сегодня останемся дома
-033 Можно нам немного воды
-034 Вы готовы сделать заказ
-035 Можно рассчитаться раздельно
-036 Закрой окно, пожалуйста
-037 Эти овощи органические
-038 Накрой на стол, пожалуйста
-039 У вас есть вегетарианские блюда
-040 Этого нет в наличии
-041 Где молочный отдел
-042 Проверь срок годности
-043 Эти фрукты свежие
-044 Где отдел выпечки
-045 Мой фрукты перед едой
-046 Сколько это стоит
-047 Есть ли скидка
-048 Можно заплатить наличными
-049 Каковы ваши условия возврата
-050 Можно продлить договор
-051 Это ваше последнее предложение
-052 Давайте найдём компромисс
-053 Подумай о долгосрочных выгодах
-054 Это звучит справедливо
-055 Договорились
-056 Это выгодно для обеих сторон
-057 Я открыт для предложений
-058 Мне это подходит
-059 Где примерочные
-060 Давай попробуем что-нибудь новое
-061 Что надеть сегодня вечером
-062 Есть ли дресс-код
-063 Я предпочитаю повседневную одежду
-064 Эту рубашку нужно погладить
-065 Этот цвет тебе очень идёт
-066 Сегодня ты выглядишь очень стильно
-067 Эта ткань очень мягкая
-068 Можно стирать в машине
-069 Эти туфли очень удобные
-070 Надень куртку
-071 Закатай рукава
-072 Застегни молнию на пальто
-073 Всё аккуратно и чисто
-074 Это отлично сочетается с твоей рубашкой
-075 Где стойка регистрации
-076 Рейс вовремя
-077 Мой рейс задержан
-078 Пристегните ремни, пожалуйста
-079 Мой багаж пропал
-080 Я предпочитаю место у прохода"""
-LANG['pt'] = """001 Como vai o trabalho
-002 Como vai a família
-003 Você mora por perto
-004 Como estava o trânsito hoje
-005 Você já esteve aqui antes
-006 Entendo o que você quer dizer
-007 Qual é a data de hoje
-008 Já volto
-009 Quanto tempo vai demorar
-010 Você está livre amanhã
-011 O mais rápido possível
-012 Que dia é hoje
-013 São três e meia
-014 Leva cerca de vinte minutos
-015 A que horas abre
-016 Depois de amanhã
-017 Há alguns dias
-018 Em algumas horas
-019 É um dia lindo
-020 Hoje está um calor escaldante
-021 Lá fora está um frio gelado
-022 Lá fora está chovendo muito
-023 Hoje está ventando muito
-024 Não esqueça seu guarda-chuva
-025 Está ensolarado e quente
-026 Está um pouco frio
-027 Hoje está nublado
-028 Hoje está muito úmido
-029 Há muita neblina lá fora
-030 Está nevando forte
-031 Uma tempestade está chegando
-032 Vamos ficar em casa hoje
-033 Poderíamos pedir um pouco de água
-034 Vocês estão prontos para pedir
-035 Podemos dividir a conta
-036 Feche a janela, por favor
-037 Estes legumes são orgânicos
-038 Ponha a mesa, por favor
-039 Vocês têm opções vegetarianas
-040 Isto está esgotado
-041 Onde fica a seção de laticínios
-042 Verifique a data de validade
-043 Esta fruta está fresca
-044 Onde fica a padaria
-045 Lave a fruta antes de comer
-046 Quanto custa isto
-047 Há algum desconto
-048 Posso pagar em dinheiro
-049 Qual é a política de devolução
-050 Posso renovar o contrato
-051 Essa é a oferta final
-052 Podemos chegar a um meio-termo
-053 Pense nos benefícios a longo prazo
-054 Isso me parece justo
-055 Negócio fechado
-056 É uma situação boa para todos
-057 Aceito sugestões
-058 Isso funciona para mim
-059 Onde ficam os provadores
-060 Vamos experimentar algo novo
-061 O que devo vestir esta noite
-062 Há código de vestimenta
-063 Prefiro roupas casuais
-064 Esta camisa precisa ser passada
-065 Essa cor combina muito com você
-066 Você está muito elegante hoje
-067 Este tecido é muito macio
-068 Pode lavar na máquina
-069 Estes sapatos são muito confortáveis
-070 Vista a sua jaqueta
-071 Arregace as mangas
-072 Feche o zíper do casaco
-073 Tudo está limpo e arrumado
-074 Combina muito bem com a sua camisa
-075 Onde fica o balcão de check-in
-076 O voo está no horário
-077 Meu voo atrasou
-078 Apertem os cintos, por favor
-079 Minha bagagem sumiu
-080 Prefiro um assento no corredor"""
-T = build(LANG, A, B)
+
+LANG, T = anchored(['ar', *CODES], """
+how is work going=كيف يسير العمل|Wie läuft die Arbeit|Comment va le travail|Cómo va el trabajo|Come va il lavoro|Hoe gaat het op werk|Как идёт работа|Como vai o trabalho
+how is the family=كيف حال العائلة|Wie geht es der Familie|Comment va la famille|Cómo está la familia|Come sta la famiglia|Hoe gaat het met de familie|Как семья|Como vai a família
+do you live nearby=هل تسكن قريبًا|Wohnst du in der Nähe|Tu habites près d'ici|Vives cerca|Abiti qui vicino|Woon je in de buurt|Ты живёшь неподалёку|Você mora por perto
+how was the traffic today=كيف كانت حركة المرور اليوم|Wie war der Verkehr heute|Comment était la circulation aujourd'hui|Cómo estuvo el tráfico hoy|Com'era il traffico oggi|Hoe was het verkeer vandaag|Как сегодня были пробки|Como estava o trânsito hoje
+have you been here before=هل زرت هذا المكان من قبل|Warst du schon einmal hier|Tu connais déjà cet endroit|Has estado aquí antes||Ben je hier eerder geweest|Ты бывал здесь раньше|Você já esteve aqui antes
+I know what you mean=أفهم ما تقصد|Ich weiß, was du meinst|Je vois ce que tu veux dire|Entiendo lo que quieres decir|So cosa intendi|Ik begrijp wat je bedoelt|Я понимаю, о чём ты|Entendo o que você quer dizer
+what is today's date=ما تاريخ اليوم|Welches Datum ist heute|Quelle est la date aujourd'hui|Qué fecha es hoy|Che data è oggi|Welke datum is het vandaag|Какое сегодня число|Qual é a data de hoje
+I will be right back=سأعود حالًا|Ich bin gleich zurück|Je reviens tout de suite|Vuelvo enseguida|Torno subito|Ik ben zo terug|Я сейчас вернусь|Já volto
+how long will it take=كم سيستغرق ذلك|Wie lange dauert es|Combien de temps ça va prendre|Cuánto tiempo tardará|Quanto tempo ci vorrà|Hoe lang duurt het|Сколько это займёт|Quanto tempo vai demorar
+are you free tomorrow=هل لديك وقت غدًا|Hast du morgen Zeit|Tu es libre demain|Estás libre mañana|Sei libero domani|Heb je morgen tijd|Ты свободен завтра|Você está livre amanhã
+as soon as possible=في أقرب وقت ممكن|So bald wie möglich|Dès que possible|Lo antes posible|Il prima possibile|Zo snel mogelijk|Как можно скорее|O mais rápido possível
+what day is it today=أي يوم من الأسبوع اليوم|Welcher Tag ist heute|Quel jour sommes-nous|Qué día es hoy|Che giorno è oggi|Welke dag is het vandaag|Какой сегодня день|Que dia é hoje
+it is half past three=الساعة الثالثة والنصف|Es ist halb vier|Il est trois heures et demie|Son las tres y media|Sono le tre e mezza|Het is half vier|Половина четвёртого|São três e meia
+it takes about twenty minutes=يستغرق نحو عشرين دقيقة|Es dauert etwa zwanzig Minuten|Cela prend environ vingt minutes|Tarda unos veinte minutos|Ci vogliono circa venti minuti|Het duurt ongeveer twintig minuten|Это займёт около двадцати минут|Leva cerca de vinte minutos
+what time does it open=متى يفتح|Wann öffnet es|À quelle heure ça ouvre|A qué hora abre|A che ora apre|Hoe laat gaat het open|Во сколько это открывается|A que horas abre
+the day after tomorrow=بعد غد|Übermorgen|Après-demain|Pasado mañana|Dopodomani|Overmorgen|Послезавтра|Depois de amanhã
+a few days ago=قبل بضعة أيام|Vor ein paar Tagen|Il y a quelques jours|Hace unos días|Qualche giorno fa|Een paar dagen geleden|Несколько дней назад|Há alguns dias
+in a couple of hours=بعد ساعتين تقريبًا|In ein paar Stunden|Dans quelques heures|En un par de horas|Fra un paio d'ore|Over een paar uur|Через пару часов|Em algumas horas
+it is a beautiful day=إنه يوم جميل|Es ist ein schöner Tag|C'est une belle journée|Es un día precioso|È una bella giornata|Het is een mooie dag|Прекрасный день|É um dia lindo
+it is boiling hot today=الحر شديد اليوم|Heute ist es glühend heiß|Il fait une chaleur torride aujourd'hui|Hoy hace un calor abrasador|Oggi fa un caldo torrido|Het is vandaag snikheet|Сегодня очень жарко|Hoje está um calor escaldante
+it is freezing cold outside=البرد قارس في الخارج|Draußen ist es eiskalt|Il fait un froid glacial dehors|Fuera hace un frío helador|Fuori fa un freddo gelido|Buiten is het ijskoud|На улице страшный холод|Lá fora está um frio gelado
+it is pouring outside=المطر غزير في الخارج|Draußen regnet es in Strömen|Il pleut à verse dehors|Fuera llueve a cántaros|Fuori piove a dirotto|Buiten regent het pijpenstelen|На улице льёт как из ведра|Lá fora está chovendo muito
+it is very windy today=الرياح قوية اليوم|Heute ist es sehr windig|Il y a beaucoup de vent aujourd'hui|Hoy hace mucho viento|Oggi tira molto vento|Het is vandaag erg winderig|Сегодня очень ветрено|Hoje está ventando muito
+do not forget your umbrella=لا تنس مظلتك|Vergiss deinen Regenschirm nicht|N'oublie pas ton parapluie|No olvides tu paraguas|Non dimenticare l'ombrello|Vergeet je paraplu niet|Не забудь зонт|Não esqueça seu guarda-chuva
+it is sunny and warm=الجو مشمس ودافئ|Es ist sonnig und warm|Il fait beau et chaud|Hace sol y calor|È soleggiato e caldo|Het is zonnig en warm|Солнечно и тепло|Está ensolarado e quente
+it is a bit chilly=الجو بارد قليلًا|Es ist etwas kühl|Il fait un peu frais|Hace un poco de fresco|Fa un po' fresco|Het is een beetje fris|Немного прохладно|Está um pouco frio
+it is cloudy today=الجو غائم اليوم|Heute ist es bewölkt|Le ciel est nuageux aujourd'hui|Hoy está nublado|Oggi è nuvoloso|Het is vandaag bewolkt|Сегодня облачно|Hoje está nublado
+it is really humid today=الرطوبة عالية اليوم|Heute ist es richtig schwül|Il fait très humide aujourd'hui|Hoy hay mucha humedad|Oggi c'è molta umidità|Het is vandaag erg vochtig|Сегодня очень влажно|Hoje está muito úmido
+there is thick fog outside=ضباب كثيف في الخارج|Draußen ist dichter Nebel|Il y a un épais brouillard dehors|Hay mucha niebla afuera|Fuori c'è una fitta nebbia|Buiten hangt dichte mist|На улице густой туман|Há muita neblina lá fora
+it is snowing heavily=الثلج يتساقط بغزارة|Es schneit stark|Il neige abondamment|Está nevando mucho|Nevica molto forte|Het sneeuwt hard|Идёт сильный снег|Está nevando forte
+there is a storm coming=عاصفة قادمة|Ein Sturm zieht auf|Un orage approche|Se acerca una tormenta|Sta arrivando un temporale|Er komt een storm aan|Надвигается буря|Uma tempestade está chegando
+let us stay indoors today=لنبقَ في الداخل اليوم|Bleiben wir heute drinnen|Restons à l'intérieur aujourd'hui|Quedémonos en casa hoy|Restiamo in casa oggi|Laten we vandaag binnen blijven|Давай сегодня останемся дома|Vamos ficar em casa hoje
+could we get some water=هل يمكن أن نحصل على بعض الماء|Könnten wir etwas Wasser bekommen|Pourrions-nous avoir de l'eau|Podríamos tomar un poco de agua|Potremmo avere un po' d'acqua|Kunnen we wat water krijgen|Можно нам немного воды|Poderíamos pedir um pouco de água
+are you ready to order=هل أنتم مستعدون للطلب|Sind Sie bereit zu bestellen|Vous êtes prêts à commander|Están listos para pedir|Siete pronti per ordinare|Bent u klaar om te bestellen|Вы готовы сделать заказ|Vocês estão prontos para pedir
+can we split the bill=هل يمكننا تقسيم الحساب|Können wir getrennt zahlen|On peut partager l'addition|Podemos dividir la cuenta|Possiamo dividere il conto|Kunnen we de rekening delen|Можно рассчитаться раздельно|Podemos dividir a conta
+please close the window=أغلق النافذة من فضلك|Bitte schließ das Fenster|Ferme la fenêtre, s'il te plaît|Cierra la ventana, por favor|Chiudi la finestra, per favore|Doe het raam dicht, alsjeblieft|Закрой окно, пожалуйста|Feche a janela, por favor
+are these vegetables organic=هل هذه الخضروات عضوية|Ist dieses Gemüse bio|Ces légumes sont-ils bio|Estas verduras son orgánicas|Queste verdure sono biologiche|Zijn deze groenten biologisch|Эти овощи органические|Estes legumes são orgânicos
+please set the table=جهزوا المائدة من فضلكم|Bitte deck den Tisch|Mets la table, s'il te plaît|Pon la mesa, por favor|Apparecchia la tavola, per favore|Dek de tafel, alsjeblieft|Накрой на стол, пожалуйста|Ponha a mesa, por favor
+do you have vegetarian options=هل لديكم خيارات نباتية|Haben Sie vegetarische Gerichte|Avez-vous des plats végétariens|Tienen opciones vegetarianas|Avete opzioni vegetariane|Hebt u vegetarische gerechten|У вас есть вегетарианские блюда|Vocês têm opções vegetarianas
+this is out of stock=نفدت الكمية من هذا المنتج|Das ist nicht vorrätig|C'est en rupture de stock|Esto está agotado|È esaurito|Dit is uitverkocht|Этого нет в наличии|Isto está esgotado
+where is the dairy aisle=أين قسم الألبان|Wo ist die Molkereiabteilung|Où est le rayon produits laitiers|Dónde está la sección de lácteos|Dov'è il reparto latticini|Waar is de zuivelafdeling|Где молочный отдел|Onde fica a seção de laticínios
+check the expiration date=تحقق من تاريخ الصلاحية|Prüf das Verfallsdatum|Vérifie la date de péremption|Revisa la fecha de caducidad|Controlla la data di scadenza|Controleer de houdbaarheidsdatum|Проверь срок годности|Verifique a data de validade
+is this fruit fresh=هل هذه الفاكهة طازجة|Ist dieses Obst frisch|Ce fruit est-il frais|Está fresca esta fruta|Questa frutta è fresca|Is dit fruit vers|Эти фрукты свежие|Esta fruta está fresca
+where is the bakery section=أين قسم المخبوزات|Wo ist die Bäckerei|Où est le rayon boulangerie|Dónde está la panadería|Dov'è il reparto panetteria|Waar is de bakkerij|Где отдел выпечки|Onde fica a padaria
+wash the fruit before eating=اغسل الفاكهة قبل الأكل|Wasch das Obst vor dem Essen|Lave les fruits avant de les manger|Lava la fruta antes de comer|Lava la frutta prima di mangiarla|Was het fruit voor het eten|Мой фрукты перед едой|Lave a fruta antes de comer
+how much does this cost=كم يكلف هذا|Wie viel kostet das|Combien ça coûte|Cuánto cuesta esto|Quanto costa questo|Hoeveel kost dit|Сколько это стоит|Quanto custa isto
+is there any discount=هل هناك خصم|Gibt es einen Rabatt|Y a-t-il une réduction|Hay algún descuento|C'è qualche sconto|Is er korting|Есть ли скидка|Há algum desconto
+can I pay in cash=هل يمكنني الدفع نقدًا|Kann ich bar bezahlen|Puis-je payer en espèces|Puedo pagar en efectivo|Posso pagare in contanti|Kan ik contant betalen|Можно заплатить наличными|Posso pagar em dinheiro
+what is your return policy=ما سياسة الإرجاع لديكم|Wie ist Ihre Rückgaberegelung|Quelle est votre politique de retour|Cuál es su política de devoluciones|Qual è la vostra politica di reso|Wat is uw retourbeleid|Каковы ваши условия возврата|Qual é a política de devolução
+can I renew the contract=هل يمكنني تجديد العقد|Kann ich den Vertrag verlängern|Puis-je renouveler le contrat|Puedo renovar el contrato|Posso rinnovare il contratto|Kan ik het contract verlengen|Можно продлить договор|Posso renovar o contrato
+is that your final offer=هل هذا عرضك الأخير|Ist das Ihr letztes Angebot|Est-ce votre dernière offre|Es esa su última oferta|È la vostra ultima offerta|Is dat uw laatste bod|Это ваше последнее предложение|Essa é a oferta final
+could you meet me halfway=هل يمكنك التنازل قليلًا لنتفق|Könnten wir uns in der Mitte treffen|Pourriez-vous faire la moitié du chemin|Podríamos encontrar un punto medio|Potremmo incontrarci a metà strada|Kunnen we elkaar halverwege ontmoeten|Давайте найдём компромисс|Podemos chegar a um meio-termo
+think about the long-term benefits=فكّر في المزايا على المدى البعيد|Denk an die langfristigen Vorteile|Pense aux avantages à long terme|Piensa en los beneficios a largo plazo|Pensa ai vantaggi a lungo termine|Denk aan de voordelen op lange termijn|Подумай о долгосрочных выгодах|Pense nos benefícios a longo prazo
+that sounds fair to me=يبدو ذلك عادلًا|Das klingt fair|Ça me semble juste|Me parece justo|Mi sembra giusto|Dat klinkt eerlijk|Это звучит справедливо|Isso me parece justo
+we have a deal=اتفقنا|Abgemacht|Marché conclu|Trato hecho|Affare fatto|Afgesproken|Договорились|Negócio fechado
+it is a win-win situation=هذا في مصلحة الطرفين|Das ist eine Win-win-Situation|C'est une situation gagnant-gagnant|Es una situación en la que todos ganan|È una situazione vantaggiosa per tutti|Het is een win-winsituatie|Это выгодно для обеих сторон|É uma situação boa para todos
+I am open to suggestions=أرحب بالاقتراحات|Ich bin offen für Vorschläge|Les suggestions sont les bienvenues|Acepto sugerencias|Accetto volentieri suggerimenti|Ik sta open voor suggesties|Я открыт для предложений|Aceito sugestões
+that works for me=هذا مناسب لي|Das passt mir|Ça me convient|Me viene bien|Per me va bene|Dat komt mij goed uit|Мне это подходит|Isso funciona para mim
+where are the fitting rooms=أين غرف القياس|Wo sind die Umkleidekabinen|Où sont les cabines d'essayage|Dónde están los probadores|Dove sono i camerini|Waar zijn de paskamers|Где примерочные|Onde ficam os provadores
+let us try something new=لنجرب شيئًا جديدًا|Probieren wir etwas Neues|Essayons quelque chose de nouveau|Probemos algo nuevo|Proviamo qualcosa di nuovo|Laten we iets nieuws proberen|Давай попробуем что-нибудь новое|Vamos experimentar algo novo
+what should I wear tonight=ماذا أرتدي الليلة|Was soll ich heute Abend anziehen|Que dois-je porter ce soir|Qué me pongo esta noche|Cosa mi metto stasera|Wat moet ik vanavond aandoen|Что надеть сегодня вечером|O que devo vestir esta noite
+is there a dress code=هل هناك زي محدد|Gibt es einen Dresscode|Y a-t-il un code vestimentaire|Hay código de vestimenta|C'è un codice di abbigliamento|Is er een dresscode|Есть ли дресс-код|Há código de vestimenta
+I prefer casual clothes=أفضل الملابس غير الرسمية|Ich mag lockere Kleidung|Je préfère les vêtements décontractés|Prefiero la ropa informal|Preferisco i vestiti casual|Ik heb liever casual kleding|Я предпочитаю повседневную одежду|Prefiro roupas casuais
+this shirt needs ironing=هذا القميص يحتاج إلى كي|Dieses Hemd muss gebügelt werden|Cette chemise a besoin d'être repassée|Esta camisa necesita plancha|Questa camicia va stirata|Dit overhemd moet gestreken worden|Эту рубашку нужно погладить|Esta camisa precisa ser passada
+that color really suits you=هذا اللون يناسبك كثيرًا|Die Farbe steht dir wirklich gut|Cette couleur te va vraiment bien|Ese color te sienta muy bien|Quel colore ti sta proprio bene|Die kleur staat je echt goed|Этот цвет тебе очень идёт|Essa cor combina muito com você
+you look really sharp today=مظهرك أنيق اليوم|Du siehst heute richtig schick aus|Tu as vraiment belle allure aujourd'hui|Hoy te ves muy elegante|Oggi sei davvero elegante|Je ziet er vandaag stijlvol uit|Сегодня ты выглядишь очень стильно|Você está muito elegante hoje
+this fabric feels very soft=هذا القماش ناعم جدًا|Dieser Stoff fühlt sich sehr weich an|Ce tissu est très doux|Esta tela es muy suave|Questo tessuto è molto morbido|Deze stof voelt heel zacht|Эта ткань очень мягкая|Este tecido é muito macio
+is it machine washable=هل يمكن غسله بالغسالة|Ist es maschinenwaschbar|Est-ce lavable en machine|Se puede lavar a máquina|È lavabile in lavatrice|Kan het in de wasmachine|Можно стирать в машине|Pode lavar na máquina
+these shoes are very comfortable=هذا الحذاء مريح جدًا|Diese Schuhe sind sehr bequem|Ces chaussures sont très confortables|Estos zapatos son muy cómodos|Queste scarpe sono molto comode|Deze schoenen zijn erg comfortabel|Эти туфли очень удобные|Estes sapatos são muito confortáveis
+put on your jacket=ارتدِ سترتك|Zieh deine Jacke an|Mets ta veste|Ponte la chaqueta|Mettiti la giacca|Trek je jas aan|Надень куртку|Vista a sua jaqueta
+roll up your sleeves=شمّر عن ساعديك|Krempel die Ärmel hoch|Retrousse tes manches|Arremángate|Rimboccati le maniche|Stroop je mouwen op|Закатай рукава|Arregace as mangas
+zip up your coat=أغلق سحاب معطفك|Mach den Reißverschluss deines Mantels zu|Ferme la fermeture de ton manteau|Sube la cremallera del abrigo|Chiudi la cerniera del cappotto|Rits je jas dicht|Застегни молнию на пальто|Feche o zíper do casaco
+everything is neat and clean=كل شيء مرتب ونظيف|Alles ist ordentlich und sauber|Tout est propre et bien rangé|Todo está ordenado y limpio|Tutto è in ordine e pulito|Alles is netjes en schoon|Всё аккуратно и чисто|Tudo está limpo e arrumado
+it matches your shirt nicely=يتناسب مع قميصك تمامًا|Es passt gut zu deinem Hemd|Ça va bien avec ta chemise|Combina muy bien con tu camisa|Si abbina bene alla tua camicia|Het past mooi bij je overhemd|Это отлично сочетается с твоей рубашкой|Combina muito bem com a sua camisa
+where is the check-in counter=أين مكتب تسجيل الوصول|Wo ist der Check-in-Schalter|Où est le comptoir d'enregistrement|Dónde está el mostrador de facturación|Dov'è il banco del check-in|Waar is de incheckbalie|Где стойка регистрации|Onde fica o balcão de check-in
+is the flight on time=هل الرحلة في موعدها|Ist der Flug pünktlich|Le vol est-il à l'heure|El vuelo va a tiempo|Il volo è in orario|Is de vlucht op tijd|Рейс вовремя|O voo está no horário
+my flight has been delayed=تأخرت رحلتي|Mein Flug hat Verspätung|Mon vol est retardé|Mi vuelo se ha retrasado|Il mio volo è in ritardo|Mijn vlucht is vertraagd|Мой рейс задержан|Meu voo atrasou
+fasten your seatbelt, please=اربط حزام الأمان من فضلك|Bitte anschnallen|Attachez votre ceinture, s'il vous plaît|Abróchese el cinturón, por favor|Allacciate le cinture, per favore|Gordel om, alstublieft|Пристегните ремни, пожалуйста|Apertem os cintos, por favor
+my luggage is missing=أمتعتي مفقودة|Mein Gepäck ist verschwunden|Mes bagages sont perdus|Mi equipaje se ha perdido|Il mio bagaglio è sparito|Mijn bagage is zoek|Мой багаж пропал|Minha bagagem sumiu
+I prefer an aisle seat=أفضل مقعدًا بجانب الممر|Ich bevorzuge einen Gangplatz|Je préfère une place côté couloir|Prefiero un asiento de pasillo|Preferisco un posto lato corridoio|Ik zit liever aan het gangpad|Я предпочитаю место у прохода|Prefiro um assento no corredor
+""", build, A, B)

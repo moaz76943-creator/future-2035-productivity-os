@@ -1,631 +1,112 @@
 """Phrases batch 29 (wave 3): ro hu fi el bg da. One translation per line in the order of phrases25_data; gender-neutral wording; blank line = unsure."""
+from phrase_columns import anchored
 from w3 import build
 CODES = ['ro', 'hu', 'fi', 'el', 'bg', 'da']
 SCRIPT = {'ro': 'Latn', 'hu': 'Latn', 'fi': 'Latn', 'el': 'Grek', 'bg': 'Cyrl', 'da': 'Latn'}
-LANG = {
-'ro': """Mă bucur să te văd
-Seară plăcută
-Transmite-le salutări familiei tale
-Mă bucur că sunt aici
-Am ajuns de curând aici
-Am doi frați
-Locuiesc aici de un an
-E frumos aici
-Ești de aici
-Vii des pe aici
-Ce te aduce aici
-Succes la examen
-Sper ca totul să meargă bine
-Mulțumesc pentru așteptare
-Scuzați deranjul
-Am făcut o greșeală
-Ați putea deschide fereastra
-E în regulă
-Încă nu știu
-Lasă-mă să mă gândesc
-Bună dimineața tuturor
-Vă mulțumesc că ați venit
-Îmi pare bine să vă cunosc
-Unde găsesc pantofi
-Aveți asta în albastru
-Caut un cadou
-Cât costă asta
-Pot să probez asta
-Aveți și altă culoare
-Le iau pe astea două
-Aveți o pungă
-Puteți să o împachetați cadou
-O masă pentru doi, vă rog
-Putem sta lângă fereastră
-Avem o rezervare
-Aș dori supa
-E picant acest fel de mâncare
-Se poate fără ceapă
-Am alergie la nuci
-Conține lapte
-Nu pot mânca nimic cu ouă
-Putem plăti separat
-Serviciul este inclus
-Cât de departe e
-Un bilet, vă rog
-Când pleacă următorul tren
-De la ce peron pleacă
-Câte stații sunt
-Unde este biroul de check-in
-Am pierdut legătura
-Aș dori să fac check-in
-La ce oră este micul dejun
-Camera este prea zgomotoasă
-Pot primi încă un prosop
-Putem face o poză aici
-Care este istoria acestui loc
-Unde este cea mai frumoasă priveliște
-Vă trimit raportul
-Vă răspund astăzi
-Trimiteți-l, vă rog, până mâine
-Vede toată lumea ecranul meu
-Aș vrea să adaug ceva
-Asta e tot din partea mea
-Puteți explica din nou
-Cum se spune acest cuvânt
-Care este tema pentru acasă
-Vorbiți rar, vă rog
-Nu mă simt bine
-Am febră de ieri
-Am nevoie de ceva pentru durere de cap
-Să-l iau în timpul mesei
-Chemați un medic
-Chemați o ambulanță, vă rog
-Cineva este rănit
-Alo, cine este
-Pot vorbi cu managerul
-Vă rog să așteptați un moment
-Puteți să mă sunați înapoi
-Te sun mai târziu
-Mulțumesc pentru mesaj
-Ne vedem acolo
-Wi-Fi-ul nu funcționează
-Care este parola de Wi-Fi
-Puteți să mă ajutați cu această aplicație
-Am puțin trac
-Cred și eu
-Eu văd altfel
-Cum a fost weekendul
-Mă bucur să te revăd
-Hai să ne vedem curând
-Vrei să vii
-Mulțumesc pentru invitație
-Aș veni cu plăcere, dar am treabă
-Ce faci mâine
-Ne vedem la șase
-Azi e cald
-O să plouă
-Vremea se schimbă
-Scoate-ți pantofii, te rog
-Poți aprinde lumina
-Eu spăl vasele
-Mă spăl pe față în fiecare dimineață
-Plec de acasă la opt
-De obicei gătesc acasă""",
-'hu': """Jó látni téged
-Kellemes estét
-Add át üdvözletem a családodnak
-Örülök, hogy itt vagyok
-Új vagyok itt
-Két fivérem van
-Egy éve élek itt
-Szép itt
-Innen származol
-Gyakran jössz ide
-Mi hozott ide
-Sok sikert a vizsgához
-Remélem, minden jól megy
-Köszönöm a várakozást
-Elnézést a zavarásért
-Hibáztam
-Kinyitná az ablakot
-Rendben van
-Még nem tudom
-Hadd gondolkodjam rajta
-Jó reggelt mindenkinek
-Köszönöm, hogy eljöttek
-Örülök, hogy megismerhetem
-Hol találok cipőt
-Megvan ez kék színben
-Ajándékot keresek
-Mennyibe kerül ez
-Felpróbálhatom ezt
-Van másik színben is
-Ezt a kettőt kérem
-Van szatyruk
-Becsomagolná ajándéknak
-Egy asztalt kérnék két főre
-Leülhetünk az ablaknál
-Van foglalásunk
-A levest kérem
-Csípős ez az étel
-Lehet hagyma nélkül
-Allergiás vagyok a diófélékre
-Van benne tej
-Nem ehetek tojásos ételt
-Fizethetünk külön
-A kiszolgálás benne van
-Milyen messze van
-Egy jegyet kérek
-Mikor indul a következő vonat
-Melyik vágányról indul
-Hány megálló van odáig
-Hol van a bejelentkezési pult
-Lekéstem a csatlakozást
-Szeretnék bejelentkezni
-Hánykor van a reggeli
-A szoba túl zajos
-Kaphatok még egy törölközőt
-Fényképezhetünk itt
-Mi ennek a helynek a története
-Hol a legszebb a kilátás
-Elküldöm a jelentést
-Ma visszajelzek
-Kérem, holnapig küldje el
-Mindenki látja a képernyőmet
-Szeretnék hozzátenni valamit
-Részemről ennyi
-Elmagyarázná újra
-Hogyan mondják ezt a szót
-Mi a házi feladat
-Kérem, beszéljen lassan
-Nem érzem jól magam
-Tegnap óta lázam van
-Fejfájásra kérnék valamit
-Étellel együtt kell bevenni
-Hívjon orvost
-Kérem, hívjon mentőt
-Valaki megsérült
-Halló, ki az
-Beszélhetek a vezetővel
-Kérem, várjon egy pillanatot
-Visszahívna
-Később hívlak
-Köszönöm az üzenetet
-Ott találkozunk
-Nem működik a wifi
-Mi a wifi jelszava
-Segítene ezzel az alkalmazással
-Kicsit izgulok
-Én is így gondolom
-Én másként látom
-Milyen volt a hétvégéd
-Jó újra látni téged
-Beszéljünk hamarosan
-Eljössz velünk
-Köszönöm a meghívást
-Szívesen jönnék, de dolgom van
-Mit csinálsz holnap
-Hatkor találkozzunk
-Ma meleg van
-Esni fog az eső
-Változik az idő
-Vedd le a cipődet
-Felkapcsolnád a lámpát
-Én elmosogatok
-Minden reggel megmosom az arcom
-Nyolckor indulok otthonról
-Általában otthon főzök""",
-'fi': """Mukava nähdä sinua
-Mukavaa iltaa
-Terveisiä perheellesi
-Olen iloinen, että olen täällä
-Olen uusi täällä
-Minulla on kaksi veljeä
-Olen asunut täällä vuoden
-Täällä on mukavaa
-Oletko täältä
-Käytkö täällä usein
-Mikä sinut toi tänne
-Onnea kokeeseen
-Toivottavasti kaikki menee hyvin
-Kiitos odottamisesta
-Anteeksi häiriö
-Tein virheen
-Voisitteko avata ikkunan
-Se on okei
-En vielä tiedä
-Anna minun miettiä
-Hyvää huomenta kaikille
-Kiitos, kun tulitte
-Hauska tutustua
-Mistä löydän kenkiä
-Onko tätä sinisenä
-Etsin lahjaa
-Paljonko tämä maksaa
-Voinko sovittaa tätä
-Onko tätä toisena värinä
-Otan nämä kaksi
-Onko teillä kassia
-Voisitteko paketoida tämän lahjaksi
-Pöytä kahdelle, kiitos
-Voisimmeko istua ikkunan vieressä
-Meillä on pöytävaraus
-Haluaisin keiton
-Onko tämä ruoka tulista
-Voisinko saada sen ilman sipulia
-Olen allerginen pähkinöille
-Sisältääkö tämä maitoa
-En voi syödä mitään, missä on kananmunaa
-Voimmeko maksaa erikseen
-Onko palvelu mukana hinnassa
-Kuinka kaukana se on
-Yksi lippu, kiitos
-Milloin seuraava juna lähtee
-Miltä laiturilta se lähtee
-Montako pysäkkiä sinne on
-Missä on lähtöselvitys
-Myöhästyin jatkoyhteydestä
-Haluaisin kirjautua sisään
-Mihin aikaan on aamiainen
-Huone on liian meluisa
-Saisinko ylimääräisen pyyhkeen
-Saako täällä ottaa kuvia
-Mikä on tämän paikan historia
-Missä on paras näkymä
-Lähetän teille raportin
-Palaan asiaan tänään
-Lähettäkää se huomiseen mennessä
-Näkevätkö kaikki näyttöni
-Haluaisin lisätä jotain
-Siinä kaikki minun osaltani
-Voisitteko selittää sen uudelleen
-Miten tämä sana sanotaan
-Mikä on kotitehtävä
-Puhukaa hitaasti, kiitos
-En voi hyvin
-Minulla on ollut kuumetta eilisestä asti
-Tarvitsen jotain päänsärkyyn
-Pitääkö se ottaa ruoan kanssa
-Kutsukaa lääkäri
-Soittakaa ambulanssi, kiitos
-Joku on loukkaantunut
-Haloo, kuka siellä on
-Saisinko puhua esimiehelle
-Odottakaa hetki, kiitos
-Voisitteko soittaa takaisin
-Soitan sinulle myöhemmin
-Kiitos viestistäsi
-Nähdään siellä
-Wifi ei toimi
-Mikä on wifin salasana
-Voisitko auttaa minua tämän sovelluksen kanssa
-Jännittää vähän
-Minäkin ajattelen niin
-Minä näen sen toisin
-Millainen viikonloppu oli
-On hyvä nähdä sinua taas
-Jutellaan pian
-Tuletko mukaan
-Kiitos kutsusta
-Tulisin mielelläni, mutta minulla on menoa
-Mitä teet huomenna
-Tavataan kuudelta
-Tänään on kuuma
-Alkaa sataa
-Sää on muuttumassa
-Ota kengät pois, kiitos
-Voisitko laittaa valon päälle
-Minä tiskaan
-Pesen kasvoni joka aamu
-Lähden kotoa kahdeksalta
-Yleensä laitan ruokaa kotona""",
-'el': """Χαίρομαι που σε βλέπω
-Καλό βράδυ
-Στείλε χαιρετίσματα στην οικογένειά σου
-Χαίρομαι που είμαι εδώ
-Μόλις ήρθα εδώ
-Έχω δύο αδελφούς
-Μένω εδώ έναν χρόνο
-Είναι ωραία εδώ
-Είσαι από εδώ
-Έρχεσαι συχνά εδώ
-Τι σε φέρνει εδώ
-Καλή επιτυχία στις εξετάσεις
-Ελπίζω να πάνε όλα καλά
-Ευχαριστώ για την αναμονή
-Συγγνώμη για την ενόχληση
-Έκανα λάθος
-Θα μπορούσατε να ανοίξετε το παράθυρο
-Είναι εντάξει
-Δεν ξέρω ακόμα
-Άσε με να το σκεφτώ
-Καλημέρα σε όλους
-Ευχαριστούμε που ήρθατε
-Χαίρω πολύ
-Πού μπορώ να βρω παπούτσια
-Το έχετε σε μπλε
-Ψάχνω ένα δώρο
-Πόσο κάνει αυτό
-Μπορώ να το δοκιμάσω
-Το έχετε σε άλλο χρώμα
-Θα πάρω αυτά τα δύο
-Έχετε σακούλα
-Μπορείτε να το τυλίξετε για δώρο
-Ένα τραπέζι για δύο, παρακαλώ
-Μπορούμε να καθίσουμε δίπλα στο παράθυρο
-Έχουμε κράτηση
-Θα ήθελα τη σούπα
-Είναι πικάντικο αυτό το πιάτο
-Μπορώ να το έχω χωρίς κρεμμύδι
-Έχω αλλεργία στους ξηρούς καρπούς
-Περιέχει γάλα
-Δεν μπορώ να φάω τίποτα με αυγά
-Μπορούμε να πληρώσουμε ξεχωριστά
-Περιλαμβάνεται το σέρβις
-Πόσο μακριά είναι
-Ένα εισιτήριο, παρακαλώ
-Πότε φεύγει το επόμενο τρένο
-Από ποια αποβάθρα φεύγει
-Πόσες στάσεις είναι
-Πού είναι η έκδοση καρτών επιβίβασης
-Έχασα τη σύνδεση
-Θα ήθελα να δηλώσω άφιξη
-Τι ώρα είναι το πρωινό
-Το δωμάτιο έχει πολύ θόρυβο
-Μπορώ να έχω μια επιπλέον πετσέτα
-Μπορούμε να βγάλουμε φωτογραφία εδώ
-Ποια είναι η ιστορία αυτού του τόπου
-Πού είναι η καλύτερη θέα
-Θα σας στείλω την αναφορά
-Θα επικοινωνήσω μαζί σας σήμερα
-Στείλτε το, παρακαλώ, μέχρι αύριο
-Βλέπουν όλοι την οθόνη μου
-Θα ήθελα να προσθέσω κάτι
-Αυτά από μέρους μου
-Μπορείτε να το εξηγήσετε ξανά
-Πώς λέγεται αυτή η λέξη
-Ποια είναι η εργασία για το σπίτι
-Μιλήστε αργά, παρακαλώ
-Δεν νιώθω καλά
-Έχω πυρετό από χθες
-Χρειάζομαι κάτι για πονοκέφαλο
-Να το πάρω με φαγητό
-Καλέστε γιατρό
-Καλέστε ασθενοφόρο, παρακαλώ
-Κάποιος τραυματίστηκε
-Εμπρός, ποιος είναι
-Μπορώ να μιλήσω με τον διευθυντή
-Περιμένετε μια στιγμή, παρακαλώ
-Μπορείτε να με καλέσετε πίσω
-Θα σε πάρω αργότερα
-Ευχαριστώ για το μήνυμά σου
-Τα λέμε εκεί
-Το ασύρματο δίκτυο δεν λειτουργεί
-Ποιος είναι ο κωδικός του ασύρματου δικτύου
-Μπορείτε να με βοηθήσετε με αυτή την εφαρμογή
-Έχω λίγο άγχος
-Το ίδιο πιστεύω κι εγώ
-Εγώ το βλέπω διαφορετικά
-Πώς πέρασε το Σαββατοκύριακό σου
-Χαίρομαι που σε ξαναβλέπω
-Να τα πούμε σύντομα
-Θέλεις να έρθεις
-Ευχαριστώ για την πρόσκληση
-Θα ήθελα πολύ, αλλά έχω δουλειές
-Τι κάνεις αύριο
-Θα βρεθούμε στις έξι
-Σήμερα έχει ζέστη
-Θα βρέξει
-Ο καιρός αλλάζει
-Βγάλε τα παπούτσια σου, σε παρακαλώ
-Μπορείς να ανάψεις το φως
-Εγώ θα πλύνω τα πιάτα
-Πλένω το πρόσωπό μου κάθε πρωί
-Φεύγω από το σπίτι στις οκτώ
-Συνήθως μαγειρεύω στο σπίτι""",
-'bg': """Радвам се да те видя
-Приятна вечер
-Предай поздрави на семейството си
-Радвам се, че съм тук
-Скоро дойдох тук
-Имам двама братя
-Живея тук от една година
-Хубаво е тук
-Ти от тук ли си
-Често ли идваш тук
-Какво те води тук
-Успех на изпита
-Надявам се всичко да мине добре
-Благодаря за изчакването
-Извинете за безпокойството
-Допуснах грешка
-Бихте ли отворили прозореца
-Всичко е наред
-Още не знам
-Нека си помисля
-Добро утро на всички
-Благодаря, че дойдохте
-Приятно ми е да се запознаем
-Къде мога да намеря обувки
-Имате ли това в синьо
-Търся подарък
-Колко струва това
-Мога ли да пробвам това
-Имате ли го в друг цвят
-Ще взема тези две
-Имате ли торбичка
-Можете ли да го опаковате като подарък
-Маса за двама, моля
-Можем ли да седнем до прозореца
-Имаме резервация
-Моля, супата
-Лютива ли е тази храна
-Може ли без лук
-Имам алергия към ядки
-Съдържа ли мляко
-Не мога да ям нищо с яйца
-Можем ли да платим поотделно
-Включено ли е обслужването
-Колко е далеч
-Един билет, моля
-Кога тръгва следващият влак
-От кой перон тръгва
-Колко спирки са
-Къде е гишето за регистрация
-Изпуснах връзката си
-Искам да се регистрирам
-В колко часа е закуската
-Стаята е твърде шумна
-Може ли още една кърпа
-Може ли да снимаме тук
-Каква е историята на това място
-Къде е най-хубавата гледка
-Ще ви изпратя доклада
-Ще ви отговоря днес
-Моля, изпратете го до утре
-Всички ли виждат екрана ми
-Искам да добавя нещо
-Това е всичко от моя страна
-Можете ли да обясните отново
-Как се казва тази дума
-Каква е домашната работа
-Говорете бавно, моля
-Не се чувствам добре
-Имам температура от вчера
-Трябва ми нещо за главоболие
-Да го приема ли с храна
-Извикайте лекар
-Извикайте линейка, моля
-Някой е ранен
-Ало, кой е
-Мога ли да говоря с управителя
-Моля, изчакайте за момент
-Можете ли да ми се обадите обратно
-Ще ти се обадя по-късно
-Благодаря за съобщението
-Ще се видим там
-Безжичната мрежа не работи
-Каква е паролата за безжичната мрежа
-Можете ли да ми помогнете с това приложение
-Малко се вълнувам
-И аз така мисля
-Аз го виждам по друг начин
-Как мина уикендът ти
-Радвам се да те видя пак
-Да се чуем скоро
-Искаш ли да дойдеш
-Благодаря за поканата
-С удоволствие, но имам ангажимент
-Какво правиш утре
-Да се видим в шест
-Днес е горещо
-Ще вали дъжд
-Времето се променя
-Събуй обувките си, моля
-Можеш ли да включиш лампата
-Аз ще измия чиниите
-Мия лицето си всяка сутрин
-Тръгвам от вкъщи в осем
-Обикновено готвя вкъщи""",
-'da': """Dejligt at se dig
-Rigtig god aften
-Hils din familie fra mig
-Jeg er glad for at være her
-Jeg er ny her
-Jeg har to brødre
-Jeg har boet her i et år
-Her er dejligt
-Er du herfra
-Kommer du ofte her
-Hvad bringer dig hertil
-Held og lykke med eksamen
-Jeg håber, alt går godt
-Tak fordi I ventede
-Undskyld forstyrrelsen
-Jeg lavede en fejl
-Kunne I åbne vinduet
-Det er i orden
-Jeg ved det ikke endnu
-Lad mig tænke over det
-God morgen allesammen
-Tak, fordi I kom
-Det er dejligt at møde jer
-Hvor kan jeg finde sko
-Har I den her i blå
-Jeg leder efter en gave
-Hvad koster den her
-Må jeg prøve den her
-Har I den i en anden farve
-Jeg tager de to her
-Har I en pose
-Kan I pakke den ind som gave
-Et bord til to, tak
-Kan vi sidde ved vinduet
-Vi har en reservation
-Jeg vil gerne have suppen
-Er retten stærk
-Kan jeg få den uden løg
-Jeg er allergisk over for nødder
-Indeholder den mælk
-Jeg må ikke spise noget med æg
-Kan vi betale hver for sig
-Er service inkluderet
-Hvor langt er der
-En billet, tak
-Hvornår går næste tog
-Fra hvilket spor går det
-Hvor mange stop er der
-Hvor er check-in-skranken
-Jeg missede min forbindelse
-Jeg vil gerne checke ind
-Hvornår er der morgenmad
-Værelset er for støjende
-Kan jeg få et ekstra håndklæde
-Må vi tage billeder her
-Hvad er stedets historie
-Hvor er den bedste udsigt
-Jeg sender jer rapporten
-Jeg vender tilbage i dag
-Send den senest i morgen, tak
-Kan alle se min skærm
-Jeg vil gerne tilføje noget
-Det var alt fra min side
-Kan I forklare det igen
-Hvordan siger man det her ord
-Hvad er lektien
-Tal langsomt, tak
-Jeg har det ikke godt
-Jeg har haft feber siden i går
-Jeg har brug for noget mod hovedpine
-Skal jeg tage den med mad
-Ring efter en læge
-Ring efter en ambulance, tak
-Nogen er kommet til skade
-Hallo, hvem er det
-Må jeg tale med lederen
-Vent et øjeblik, tak
-Kan I ringe tilbage
-Jeg ringer til dig senere
-Tak for din besked
-Vi ses der
-Wifi virker ikke
-Hvad er adgangskoden til wifi
-Kan I hjælpe mig med den her app
-Jeg er lidt nervøs
-Det synes jeg også
-Jeg ser det anderledes
-Hvordan var din weekend
-Godt at se dig igen
-Lad os snart snakke sammen
-Vil du med
-Tak for invitationen
-Det vil jeg gerne, men jeg har noget andet
-Hvad skal du i morgen
-Vi ses klokken seks
-Det er varmt i dag
-Det kommer til at regne
-Vejret er ved at skifte
-Tag dine sko af, tak
-Kan du tænde lyset
-Jeg vasker op
-Jeg vasker mit ansigt hver morgen
-Jeg går hjemmefra klokken otte
-Normalt laver jeg mad hjemme""",
-}
-T = build(LANG)
+
+LANG, T = anchored(CODES, """
+good to see you=Mă bucur să te văd|Jó látni téged|Mukava nähdä sinua|Χαίρομαι που σε βλέπω|Радвам се да те видя|Dejligt at se dig
+have a good evening=Seară plăcută|Kellemes estét|Mukavaa iltaa|Καλό βράδυ|Приятна вечер|Rigtig god aften
+please say hello to your family=Transmite-le salutări familiei tale|Add át üdvözletem a családodnak|Terveisiä perheellesi|Στείλε χαιρετίσματα στην οικογένειά σου|Предай поздрави на семейството си|Hils din familie fra mig
+I am happy to be here=Mă bucur că sunt aici|Örülök, hogy itt vagyok|Olen iloinen, että olen täällä|Χαίρομαι που είμαι εδώ|Радвам се, че съм тук|Jeg er glad for at være her
+I am new here=Am ajuns de curând aici|Új vagyok itt|Olen uusi täällä|Μόλις ήρθα εδώ|Скоро дойдох тук|Jeg er ny her
+I have two brothers=Am doi frați|Két fivérem van|Minulla on kaksi veljeä|Έχω δύο αδελφούς|Имам двама братя|Jeg har to brødre
+I have been living here for a year=Locuiesc aici de un an|Egy éve élek itt|Olen asunut täällä vuoden|Μένω εδώ έναν χρόνο|Живея тук от една година|Jeg har boet her i et år
+it is nice here=E frumos aici|Szép itt|Täällä on mukavaa|Είναι ωραία εδώ|Хубаво е тук|Her er dejligt
+are you from here=Ești de aici|Innen származol|Oletko täältä|Είσαι από εδώ|Ти от тук ли си|Er du herfra
+do you come here often=Vii des pe aici|Gyakran jössz ide|Käytkö täällä usein|Έρχεσαι συχνά εδώ|Често ли идваш тук|Kommer du ofte her
+what brings you here=Ce te aduce aici|Mi hozott ide|Mikä sinut toi tänne|Τι σε φέρνει εδώ|Какво те води тук|Hvad bringer dig hertil
+good luck with your exam=Succes la examen|Sok sikert a vizsgához|Onnea kokeeseen|Καλή επιτυχία στις εξετάσεις|Успех на изпита|Held og lykke med eksamen
+I hope everything goes well=Sper ca totul să meargă bine|Remélem, minden jól megy|Toivottavasti kaikki menee hyvin|Ελπίζω να πάνε όλα καλά|Надявам се всичко да мине добре|Jeg håber, alt går godt
+thanks for waiting=Mulțumesc pentru așteptare|Köszönöm a várakozást|Kiitos odottamisesta|Ευχαριστώ για την αναμονή|Благодаря за изчакването|Tak fordi I ventede
+sorry to bother you=Scuzați deranjul|Elnézést a zavarásért|Anteeksi häiriö|Συγγνώμη για την ενόχληση|Извинете за безпокойството|Undskyld forstyrrelsen
+I made a mistake=Am făcut o greșeală|Hibáztam|Tein virheen|Έκανα λάθος|Допуснах грешка|Jeg lavede en fejl
+would you mind opening the window=Ați putea deschide fereastra|Kinyitná az ablakot|Voisitteko avata ikkunan|Θα μπορούσατε να ανοίξετε το παράθυρο|Бихте ли отворили прозореца|Kunne I åbne vinduet
+that is fine=E în regulă|Rendben van|Se on okei|Είναι εντάξει|Всичко е наред|Det er i orden
+I do not know yet=Încă nu știu|Még nem tudom|En vielä tiedä|Δεν ξέρω ακόμα|Още не знам|Jeg ved det ikke endnu
+let me think about it=Lasă-mă să mă gândesc|Hadd gondolkodjam rajta|Anna minun miettiä|Άσε με να το σκεφτώ|Нека си помисля|Lad mig tænke over det
+good morning, everyone=Bună dimineața tuturor|Jó reggelt mindenkinek|Hyvää huomenta kaikille|Καλημέρα σε όλους|Добро утро на всички|God morgen allesammen
+thank you for coming=Vă mulțumesc că ați venit|Köszönöm, hogy eljöttek|Kiitos, kun tulitte|Ευχαριστούμε που ήρθατε|Благодаря, че дойдохте|Tak, fordi I kom
+it is a pleasure to meet you=Îmi pare bine să vă cunosc|Örülök, hogy megismerhetem|Hauska tutustua|Χαίρω πολύ|Приятно ми е да се запознаем|Det er dejligt at møde jer
+where can I find shoes=Unde găsesc pantofi|Hol találok cipőt|Mistä löydän kenkiä|Πού μπορώ να βρω παπούτσια|Къде мога да намеря обувки|Hvor kan jeg finde sko
+do you have this in blue=Aveți asta în albastru|Megvan ez kék színben|Onko tätä sinisenä|Το έχετε σε μπλε|Имате ли това в синьо|Har I den her i blå
+I am looking for a gift=Caut un cadou|Ajándékot keresek|Etsin lahjaa|Ψάχνω ένα δώρο|Търся подарък|Jeg leder efter en gave
+how much is this=Cât costă asta|Mennyibe kerül ez|Paljonko tämä maksaa|Πόσο κάνει αυτό|Колко струва това|Hvad koster den her
+can I try this on=Pot să probez asta|Felpróbálhatom ezt|Voinko sovittaa tätä|Μπορώ να το δοκιμάσω|Мога ли да пробвам това|Må jeg prøve den her
+do you have it in another color=Aveți și altă culoare|Van másik színben is|Onko tätä toisena värinä|Το έχετε σε άλλο χρώμα|Имате ли го в друг цвят|Har I den i en anden farve
+I will take these two=Le iau pe astea două|Ezt a kettőt kérem|Otan nämä kaksi|Θα πάρω αυτά τα δύο|Ще взема тези две|Jeg tager de to her
+do you have a bag=Aveți o pungă|Van szatyruk|Onko teillä kassia|Έχετε σακούλα|Имате ли торбичка|Har I en pose
+could you wrap it as a gift=Puteți să o împachetați cadou|Becsomagolná ajándéknak|Voisitteko paketoida tämän lahjaksi|Μπορείτε να το τυλίξετε για δώρο|Можете ли да го опаковате като подарък|Kan I pakke den ind som gave
+a table for two, please=O masă pentru doi, vă rog|Egy asztalt kérnék két főre|Pöytä kahdelle, kiitos|Ένα τραπέζι για δύο, παρακαλώ|Маса за двама, моля|Et bord til to, tak
+could we sit by the window=Putem sta lângă fereastră|Leülhetünk az ablaknál|Voisimmeko istua ikkunan vieressä|Μπορούμε να καθίσουμε δίπλα στο παράθυρο|Можем ли да седнем до прозореца|Kan vi sidde ved vinduet
+we have a reservation=Avem o rezervare|Van foglalásunk|Meillä on pöytävaraus|Έχουμε κράτηση|Имаме резервация|Vi har en reservation
+I would like the soup=Aș dori supa|A levest kérem|Haluaisin keiton|Θα ήθελα τη σούπα|Моля, супата|Jeg vil gerne have suppen
+is this dish spicy=E picant acest fel de mâncare|Csípős ez az étel|Onko tämä ruoka tulista|Είναι πικάντικο αυτό το πιάτο|Лютива ли е тази храна|Er retten stærk
+could I have it without onions=Se poate fără ceapă|Lehet hagyma nélkül|Voisinko saada sen ilman sipulia|Μπορώ να το έχω χωρίς κρεμμύδι|Може ли без лук|Kan jeg få den uden løg
+I am allergic to nuts=Am alergie la nuci|Allergiás vagyok a diófélékre|Olen allerginen pähkinöille|Έχω αλλεργία στους ξηρούς καρπούς|Имам алергия към ядки|Jeg er allergisk over for nødder
+does it contain milk=Conține lapte|Van benne tej|Sisältääkö tämä maitoa|Περιέχει γάλα|Съдържа ли мляко|Indeholder den mælk
+I cannot eat anything with eggs=Nu pot mânca nimic cu ouă|Nem ehetek tojásos ételt|En voi syödä mitään, missä on kananmunaa|Δεν μπορώ να φάω τίποτα με αυγά|Не мога да ям нищо с яйца|Jeg må ikke spise noget med æg
+could we pay separately=Putem plăti separat|Fizethetünk külön|Voimmeko maksaa erikseen|Μπορούμε να πληρώσουμε ξεχωριστά|Можем ли да платим поотделно|Kan vi betale hver for sig
+is the service included=Serviciul este inclus|A kiszolgálás benne van|Onko palvelu mukana hinnassa|Περιλαμβάνεται το σέρβις|Включено ли е обслужването|Er service inkluderet
+how far is it=Cât de departe e|Milyen messze van|Kuinka kaukana se on|Πόσο μακριά είναι|Колко е далеч|Hvor langt er der
+one ticket, please=Un bilet, vă rog|Egy jegyet kérek|Yksi lippu, kiitos|Ένα εισιτήριο, παρακαλώ|Един билет, моля|En billet, tak
+when does the next train leave=Când pleacă următorul tren|Mikor indul a következő vonat|Milloin seuraava juna lähtee|Πότε φεύγει το επόμενο τρένο|Кога тръгва следващият влак|Hvornår går næste tog
+which platform does it leave from=De la ce peron pleacă|Melyik vágányról indul|Miltä laiturilta se lähtee|Από ποια αποβάθρα φεύγει|От кой перон тръгва|Fra hvilket spor går det
+how many stops is it=Câte stații sunt|Hány megálló van odáig|Montako pysäkkiä sinne on|Πόσες στάσεις είναι|Колко спирки са|Hvor mange stop er der
+where is the check-in desk=Unde este biroul de check-in|Hol van a bejelentkezési pult|Missä on lähtöselvitys|Πού είναι η έκδοση καρτών επιβίβασης|Къде е гишето за регистрация|Hvor er check-in-skranken
+I missed my connection=Am pierdut legătura|Lekéstem a csatlakozást|Myöhästyin jatkoyhteydestä|Έχασα τη σύνδεση|Изпуснах връзката си|Jeg missede min forbindelse
+I would like to check in=Aș dori să fac check-in|Szeretnék bejelentkezni|Haluaisin kirjautua sisään|Θα ήθελα να δηλώσω άφιξη|Искам да се регистрирам|Jeg vil gerne checke ind
+what time is breakfast=La ce oră este micul dejun|Hánykor van a reggeli|Mihin aikaan on aamiainen|Τι ώρα είναι το πρωινό|В колко часа е закуската|Hvornår er der morgenmad
+the room is too noisy=Camera este prea zgomotoasă|A szoba túl zajos|Huone on liian meluisa|Το δωμάτιο έχει πολύ θόρυβο|Стаята е твърде шумна|Værelset er for støjende
+could I have an extra towel=Pot primi încă un prosop|Kaphatok még egy törölközőt|Saisinko ylimääräisen pyyhkeen|Μπορώ να έχω μια επιπλέον πετσέτα|Може ли още една кърпа|Kan jeg få et ekstra håndklæde
+can we take a photo here=Putem face o poză aici|Fényképezhetünk itt|Saako täällä ottaa kuvia|Μπορούμε να βγάλουμε φωτογραφία εδώ|Може ли да снимаме тук|Må vi tage billeder her
+what is the history of this place=Care este istoria acestui loc|Mi ennek a helynek a története|Mikä on tämän paikan historia|Ποια είναι η ιστορία αυτού του τόπου|Каква е историята на това място|Hvad er stedets historie
+where is the best view=Unde este cea mai frumoasă priveliște|Hol a legszebb a kilátás|Missä on paras näkymä|Πού είναι η καλύτερη θέα|Къде е най-хубавата гледка|Hvor er den bedste udsigt
+I will send you the report=Vă trimit raportul|Elküldöm a jelentést|Lähetän teille raportin|Θα σας στείλω την αναφορά|Ще ви изпратя доклада|Jeg sender jer rapporten
+I will get back to you today=Vă răspund astăzi|Ma visszajelzek|Palaan asiaan tänään|Θα επικοινωνήσω μαζί σας σήμερα|Ще ви отговоря днес|Jeg vender tilbage i dag
+please send it by tomorrow=Trimiteți-l, vă rog, până mâine|Kérem, holnapig küldje el|Lähettäkää se huomiseen mennessä|Στείλτε το, παρακαλώ, μέχρι αύριο|Моля, изпратете го до утре|Send den senest i morgen, tak
+can everyone see my screen=Vede toată lumea ecranul meu|Mindenki látja a képernyőmet|Näkevätkö kaikki näyttöni|Βλέπουν όλοι την οθόνη μου|Всички ли виждат екрана ми|Kan alle se min skærm
+I would like to add something=Aș vrea să adaug ceva|Szeretnék hozzátenni valamit|Haluaisin lisätä jotain|Θα ήθελα να προσθέσω κάτι|Искам да добавя нещо|Jeg vil gerne tilføje noget
+that is all from my side=Asta e tot din partea mea|Részemről ennyi|Siinä kaikki minun osaltani|Αυτά από μέρους μου|Това е всичко от моя страна|Det var alt fra min side
+can you explain it again=Puteți explica din nou|Elmagyarázná újra|Voisitteko selittää sen uudelleen|Μπορείτε να το εξηγήσετε ξανά|Можете ли да обясните отново|Kan I forklare det igen
+how do you say this word=Cum se spune acest cuvânt|Hogyan mondják ezt a szót|Miten tämä sana sanotaan|Πώς λέγεται αυτή η λέξη|Как се казва тази дума|Hvordan siger man det her ord
+what is the homework=Care este tema pentru acasă|Mi a házi feladat|Mikä on kotitehtävä|Ποια είναι η εργασία για το σπίτι|Каква е домашната работа|Hvad er lektien
+please speak slowly=Vorbiți rar, vă rog|Kérem, beszéljen lassan|Puhukaa hitaasti, kiitos|Μιλήστε αργά, παρακαλώ|Говорете бавно, моля|Tal langsomt, tak
+I do not feel well=Nu mă simt bine|Nem érzem jól magam|En voi hyvin|Δεν νιώθω καλά|Не се чувствам добре|Jeg har det ikke godt
+I have had a fever since yesterday=Am febră de ieri|Tegnap óta lázam van|Minulla on ollut kuumetta eilisestä asti|Έχω πυρετό από χθες|Имам температура от вчера|Jeg har haft feber siden i går
+I need something for a headache=Am nevoie de ceva pentru durere de cap|Fejfájásra kérnék valamit|Tarvitsen jotain päänsärkyyn|Χρειάζομαι κάτι για πονοκέφαλο|Трябва ми нещо за главоболие|Jeg har brug for noget mod hovedpine
+should I take it with food=Să-l iau în timpul mesei|Étellel együtt kell bevenni|Pitääkö se ottaa ruoan kanssa|Να το πάρω με φαγητό|Да го приема ли с храна|Skal jeg tage den med mad
+call a doctor=Chemați un medic|Hívjon orvost|Kutsukaa lääkäri|Καλέστε γιατρό|Извикайте лекар|Ring efter en læge
+please call an ambulance=Chemați o ambulanță, vă rog|Kérem, hívjon mentőt|Soittakaa ambulanssi, kiitos|Καλέστε ασθενοφόρο, παρακαλώ|Извикайте линейка, моля|Ring efter en ambulance, tak
+someone is hurt=Cineva este rănit|Valaki megsérült|Joku on loukkaantunut|Κάποιος τραυματίστηκε|Някой е ранен|Nogen er kommet til skade
+hello, who is this=Alo, cine este|Halló, ki az|Haloo, kuka siellä on|Εμπρός, ποιος είναι|Ало, кой е|Hallo, hvem er det
+can I speak to the manager=Pot vorbi cu managerul|Beszélhetek a vezetővel|Saisinko puhua esimiehelle|Μπορώ να μιλήσω με τον διευθυντή|Мога ли да говоря с управителя|Må jeg tale med lederen
+please hold on a moment=Vă rog să așteptați un moment|Kérem, várjon egy pillanatot|Odottakaa hetki, kiitos|Περιμένετε μια στιγμή, παρακαλώ|Моля, изчакайте за момент|Vent et øjeblik, tak
+could you call me back=Puteți să mă sunați înapoi|Visszahívna|Voisitteko soittaa takaisin|Μπορείτε να με καλέσετε πίσω|Можете ли да ми се обадите обратно|Kan I ringe tilbage
+I will call you later=Te sun mai târziu|Később hívlak|Soitan sinulle myöhemmin|Θα σε πάρω αργότερα|Ще ти се обадя по-късно|Jeg ringer til dig senere
+thanks for your message=Mulțumesc pentru mesaj|Köszönöm az üzenetet|Kiitos viestistäsi|Ευχαριστώ για το μήνυμά σου|Благодаря за съобщението|Tak for din besked
+see you there=Ne vedem acolo|Ott találkozunk|Nähdään siellä|Τα λέμε εκεί|Ще се видим там|Vi ses der
+the wi-fi is not working=Wi-Fi-ul nu funcționează|Nem működik a wifi|Wifi ei toimi|Το ασύρματο δίκτυο δεν λειτουργεί|Безжичната мрежа не работи|Wifi virker ikke
+what is the wi-fi password=Care este parola de Wi-Fi|Mi a wifi jelszava|Mikä on wifin salasana|Ποιος είναι ο κωδικός του ασύρματου δικτύου|Каква е паролата за безжичната мрежа|Hvad er adgangskoden til wifi
+can you help me with this app=Puteți să mă ajutați cu această aplicație|Segítene ezzel az alkalmazással|Voisitko auttaa minua tämän sovelluksen kanssa|Μπορείτε να με βοηθήσετε με αυτή την εφαρμογή|Можете ли да ми помогнете с това приложение|Kan I hjælpe mig med den her app
+I am a little nervous=Am puțin trac|Kicsit izgulok|Jännittää vähän|Έχω λίγο άγχος|Малко се вълнувам|Jeg er lidt nervøs
+I think so too=Cred și eu|Én is így gondolom|Minäkin ajattelen niin|Το ίδιο πιστεύω κι εγώ|И аз така мисля|Det synes jeg også
+I see it differently=Eu văd altfel|Én másként látom|Minä näen sen toisin|Εγώ το βλέπω διαφορετικά|Аз го виждам по друг начин|Jeg ser det anderledes
+how was your weekend=Cum a fost weekendul|Milyen volt a hétvégéd|Millainen viikonloppu oli|Πώς πέρασε το Σαββατοκύριακό σου|Как мина уикендът ти|Hvordan var din weekend
+it is good to see you again=Mă bucur să te revăd|Jó újra látni téged|On hyvä nähdä sinua taas|Χαίρομαι που σε ξαναβλέπω|Радвам се да те видя пак|Godt at se dig igen
+let us catch up soon=Hai să ne vedem curând|Beszéljünk hamarosan|Jutellaan pian|Να τα πούμε σύντομα|Да се чуем скоро|Lad os snart snakke sammen
+do you want to come=Vrei să vii|Eljössz velünk|Tuletko mukaan|Θέλεις να έρθεις|Искаш ли да дойдеш|Vil du med
+thank you for the invitation=Mulțumesc pentru invitație|Köszönöm a meghívást|Kiitos kutsusta|Ευχαριστώ για την πρόσκληση|Благодаря за поканата|Tak for invitationen
+I would love to, but I am busy=Aș veni cu plăcere, dar am treabă|Szívesen jönnék, de dolgom van|Tulisin mielelläni, mutta minulla on menoa|Θα ήθελα πολύ, αλλά έχω δουλειές|С удоволствие, но имам ангажимент|Det vil jeg gerne, men jeg har noget andet
+what are you doing tomorrow=Ce faci mâine|Mit csinálsz holnap|Mitä teet huomenna|Τι κάνεις αύριο|Какво правиш утре|Hvad skal du i morgen
+let us meet at six=Ne vedem la șase|Hatkor találkozzunk|Tavataan kuudelta|Θα βρεθούμε στις έξι|Да се видим в шест|Vi ses klokken seks
+it is hot today=Azi e cald|Ma meleg van|Tänään on kuuma|Σήμερα έχει ζέστη|Днес е горещо|Det er varmt i dag
+it is going to rain=O să plouă|Esni fog az eső|Alkaa sataa|Θα βρέξει|Ще вали дъжд|Det kommer til at regne
+the weather is changing=Vremea se schimbă|Változik az idő|Sää on muuttumassa|Ο καιρός αλλάζει|Времето се променя|Vejret er ved at skifte
+please take off your shoes=Scoate-ți pantofii, te rog|Vedd le a cipődet|Ota kengät pois, kiitos|Βγάλε τα παπούτσια σου, σε παρακαλώ|Събуй обувките си, моля|Tag dine sko af, tak
+could you turn on the light=Poți aprinde lumina|Felkapcsolnád a lámpát|Voisitko laittaa valon päälle|Μπορείς να ανάψεις το φως|Можеш ли да включиш лампата|Kan du tænde lyset
+I will wash the dishes=Eu spăl vasele|Én elmosogatok|Minä tiskaan|Εγώ θα πλύνω τα πιάτα|Аз ще измия чиниите|Jeg vasker op
+I wash my face every morning=Mă spăl pe față în fiecare dimineață|Minden reggel megmosom az arcom|Pesen kasvoni joka aamu|Πλένω το πρόσωπό μου κάθε πρωί|Мия лицето си всяка сутрин|Jeg vasker mit ansigt hver morgen
+I leave home at eight=Plec de acasă la opt|Nyolckor indulok otthonról|Lähden kotoa kahdeksalta|Φεύγω από το σπίτι στις οκτώ|Тръгвам от вкъщи в осем|Jeg går hjemmefra klokken otte
+I usually cook at home=De obicei gătesc acasă|Általában otthon főzök|Yleensä laitan ruokaa kotona|Συνήθως μαγειρεύω στο σπίτι|Обикновено готвя вкъщи|Normalt laver jeg mad hjemme
+""", build, numbered=False)

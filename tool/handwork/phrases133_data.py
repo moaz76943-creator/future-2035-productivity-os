@@ -1,727 +1,89 @@
-"""Phrases batch 133 (wave 5, slice 160:240): lt lv et af gl bs sq mk be. Index-checked; gender-neutral wording; blank = unsure."""
+"""Phrases batch 133 (wave 5, slice 160:240): lt lv et af gl bs sq mk be. Keyed by English; gender-neutral wording; blank = unsure."""
+from phrase_columns import anchored
 from w5 import build
 A, B = 160, 240
 CODES = ['lt', 'lv', 'et', 'af', 'gl', 'bs', 'sq', 'mk', 'be']
 SCRIPT = {'lt': 'Latn', 'lv': 'Latn', 'et': 'Latn', 'af': 'Latn', 'gl': 'Latn', 'bs': 'Latn', 'sq': 'Latn', 'mk': 'Cyrl', 'be': 'Cyrl'}
-LANG = {}
-LANG['lt'] = """001 Kur saugumo patikra
-002 Mano skrydis atšauktas
-003 Praleidau persėdimo skrydį
-004 Kelintą valandą nusileidžiame
-005 Ar galėtume gauti šviežių rankšluosčių
-006 Kelintą valandą patiekiami pusryčiai
-007 Kur liftas
-008 Ar butas apstatytas baldais
-009 Ar galiu susitarti dėl apžiūros
-010 Kiek laiko trunka nuoma
-011 Kada galiu įsikelti
-012 Kriauklė laša
-013 Šildytuvą reikia remontuoti
-014 Apylinkė labai tinkama šeimoms
-015 Viskas pasiekiama pėsčiomis
-016 Ar tai toli nuo čia
-017 Tai dešinėje
-018 Pasuk į antrą išvažiavimą
-019 Kuris traukinys važiuoja į centrą
-020 Prašau pripilti pilną
-021 Kur čia galima pastatyti automobilį
-022 Stovime kamštyje
-023 Man sprogo padanga
-024 Mano automobilis sugedo
-025 Įjunk priekinius žibintus
-026 Prieš sukdamas pažiūrėk į veidrodžius
-027 Ar čia nemokama stovėjimo vieta
-028 Sek navigacijos nurodymus
-029 Važiuokime greitkeliu
-030 Priekyje vyksta kelio darbai
-031 Atrodo, pasiklydau
-032 Mano požiūriu
-033 Jei manęs klausi
-034 Tu visiškai teisus
-035 Tai netiesa
-036 Sutikime nesutarti
-037 Priklauso nuo situacijos
-038 Visiškai sutinku
-039 Tai verta apsvarstyti
-040 Ar čia galima fotografuoti
-041 Šis vaizdas užgniaužia kvapą
-042 Kur galiu nusipirkti suvenyrų
-043 Ar yra audiogidų
-044 Pamečiau pasą
-045 Mano piniginę pavogė
-046 Įvyko avarija
-047 Kur avarinis išėjimas
-048 Prašau iškviesti ugniagesius
-049 Man skubiai reikia pagalbos
-050 Mano telefoną pavogė
-051 Prašau evakuotis iš pastato
-052 Prašau laikytis saugaus atstumo
-053 Skauda gerklę
-054 Skauda dantį
-055 Prašau giliai įkvėpti
-056 Gerk daug vandens
-057 Kur artimiausia vaistinė
-058 Turiu labai griežtą terminą
-059 Leisk patikrinti savo tvarkaraštį
-060 Susisiekime vėliau
-061 Ar gali atlikti šią užduotį
-062 Puikiai padirbėta su projektu
-063 Pasidalinkime užduotis
-064 Esame priekyje grafiko
-065 Dar kartą patikrinkime detales
-066 Kokios tavo didžiausios stiprybės
-067 Kaip elgiesi esant spaudimui
-068 Kada gali pradėti
-069 Ačiū už galimybę
-070 Papasakok apie savo gyvenimo aprašymą
-071 Kokie tavo karjeros tikslai
-072 Koks tavo didžiausias pasiekimas
-073 Esu labai kruopštus
-074 Man patinka spręsti sudėtingas problemas
-075 Pradėkime
-076 Peržiūrėkime šiandienos darbotvarkę
-077 Tavo mikrofonas išjungtas
-078 Ar kas nors turi klausimų
-079 Ar visi mane gerai girdi
-080 Laikykimės temos"""
-LANG['lv'] = """001 Kur ir drošības pārbaude
-002 Mans lidojums atcelts
-003 Nokavēju savienojuma lidojumu
-004 Cikos mēs nolaižamies
-005 Vai varam saņemt svaigus dvieļus
-006 Cikos pasniedz brokastis
-007 Kur ir lifts
-008 Vai dzīvoklis ir mēbelēts
-009 Vai varu pieteikt apskati
-010 Cik ilgs ir nomas līgums
-011 Kad varu ievākties
-012 Izlietne tek
-013 Sildītājs jāremontē
-014 Apkaime ir ļoti piemērota ģimenēm
-015 Viss ir sasniedzams kājām
-016 Vai tas ir tālu no šejienes
-017 Tas ir pa labi
-018 Nogriezies pie otrā izbrauciena
-019 Kurš vilciens iet uz centru
-020 Lūdzu, piepildiet pilnu
-021 Kur šeit var novietot auto
-022 Esam iestrēguši sastrēgumā
-023 Man ir pārdurta riepa
-024 Mana mašīna ir salūzusi
-025 Ieslēdz priekšējos lukturus
-026 Pirms pagrieziena pārbaudi spoguļus
-027 Vai šeit stāvvieta ir bezmaksas
-028 Seko navigācijas norādēm
-029 Brauksim pa šoseju
-030 Priekšā notiek ceļa darbi
-031 Šķiet, esmu apmaldījies
-032 No mana viedokļa
-033 Ja tu mani jautā
-034 Tev ir pilnīga taisnība
-035 Tā nav taisnība
-036 Piekrītam nepiekrist
-037 Tas atkarīgs no situācijas
-038 Pilnībā piekrītu
-039 To ir vērts apsvērt
-040 Vai šeit drīkst fotografēt
-041 Šis skats aizrauj elpu
-042 Kur varu nopirkt suvenīrus
-043 Vai ir audiogidi
-044 Pazaudēju pasi
-045 Man nozaga maku
-046 Notikusi avārija
-047 Kur ir avārijas izeja
-048 Lūdzu, izsauciet ugunsdzēsējus
-049 Man steidzami vajag palīdzību
-050 Man nozaga telefonu
-051 Lūdzu, evakuējieties no ēkas
-052 Lūdzu, ievērojiet drošu attālumu
-053 Man sāp kakls
-054 Man sāp zobs
-055 Lūdzu, ieelpojiet dziļi
-056 Dzer daudz ūdens
-057 Kur ir tuvākā aptieka
-058 Man ir ļoti cieši termiņi
-059 Ļauj pārbaudīt manu grafiku
-060 Sazināsimies vēlāk
-061 Vai vari veikt šo uzdevumu
-062 Lielisks darbs ar projektu
-063 Sadalīsim uzdevumus
-064 Esam priekšā grafikam
-065 Vēlreiz pārbaudīsim detaļas
-066 Kādas ir tavas lielākās stiprās puses
-067 Kā tu tiec galā ar spiedienu
-068 Kad vari sākt
-069 Paldies par iespēju
-070 Izstāsti par savu dzīvesgājumu
-071 Kādi ir tavi karjeras mērķi
-072 Kāds ir tavs lielākais sasniegums
-073 Es pievēršu uzmanību detaļām
-074 Man patīk risināt sarežģītas problēmas
-075 Sāksim
-076 Pārskatīsim šīs dienas darba kārtību
-077 Tev ir izslēgts mikrofons
-078 Vai kādam ir jautājumi
-079 Vai visi mani labi dzird
-080 Turēsimies pie tēmas"""
-LANG['et'] = """001 Kus on turvakontroll
-002 Mu lend tühistati
-003 Jäin ülesõidulennust maha
-004 Mis kell me maanduma
-005 Kas saaksime värskeid rätikuid
-006 Mis kell hommikusööki serveeritakse
-007 Kus on lift
-008 Kas korter on möbleeritud
-009 Kas saan vaatamise kokku leppida
-010 Kui pikk on rendileping
-011 Millal saan sisse kolida
-012 Kraanikauss laseb läbi
-013 Kütteseade vajab remonti
-014 Naabruskond on väga peresõbralik
-015 Kõik on jalutuskäigu kaugusel
-016 Kas see on siit kaugel
-017 See on paremat kätt
-018 Võta teine ristmik
-019 Mis rong läheb kesklinna
-020 Palun täitke täis
-021 Kus siin parkida saab
-022 Oleme ummikus
-023 Mul on rehv tühi
-024 Mu auto läks katki
-025 Lülita esituled sisse
-026 Kontrolli enne pööret peegleid
-027 Kas siin on parkimine tasuta
-028 Järgi navigatsiooni juhiseid
-029 Sõidame mööda maanteed
-030 Ees on teetööd
-031 Ma arvan, et olen eksinud
-032 Minu arvates
-033 Kui sa minu käest küsid
-034 Sul on täiesti õigus
-035 See pole tõsi
-036 Jäägem eriarvamusele
-037 See oleneb olukorrast
-038 Nõustun täielikult
-039 Seda tasub kaaluda
-040 Kas siin tohib pildistada
-041 See vaade võtab hinge kinni
-042 Kust ma suveniire osta saan
-043 Kas on audiogiide
-044 Kaotasin passi
-045 Mu rahakott varastati
-046 Juhtus õnnetus
-047 Kus on avariiväljapääs
-048 Palun kutsuge tuletõrje
-049 Mul on kiiresti abi vaja
-050 Mu telefon varastati
-051 Palun evakueeruge hoonest
-052 Palun hoidke ohutut vahemaad
-053 Mul on kurk valus
-054 Mul on hammas valus
-055 Palun hingake sügavalt sisse
-056 Joo palju vett
-057 Kus on lähim apteek
-058 Mul on väga kitsas tähtaeg
-059 Lase mul oma ajakava vaadata
-060 Võtame hiljem ühendust
-061 Kas saad selle ülesandega hakkama
-062 Suurepärane töö projektiga
-063 Jagame ülesanded
-064 Oleme graafikust ees
-065 Kontrollime üksikasjad üle
-066 Millised on su suurimad tugevused
-067 Kuidas sa survega toime tuled
-068 Millal sa alustada saad
-069 Aitäh võimaluse eest
-070 Räägi mulle oma elulookirjeldusest
-071 Millised on su karjäärieesmärgid
-072 Mis on sinu suurim saavutus
-073 Olen väga detailitäpne
-074 Mulle meeldib keerulisi probleeme lahendada
-075 Alustame
-076 Vaatame täna päevakorra üle
-077 Su mikrofon on vaigistatud
-078 Kas kellelgi on küsimusi
-079 Kas kõik kuulevad mind selgelt
-080 Püsime teema juures"""
-LANG['af'] = """001 Waar is die sekuriteitskontrole
-002 My vlug is gekanselleer
-003 Ek het my aansluitingsvlug gemis
-004 Hoe laat land ons
-005 Kan ons vars handdoeke kry
-006 Hoe laat word ontbyt bedien
-007 Waar is die hysbak
-008 Is die woonstel gemeubileer
-009 Kan ek 'n besigtiging reël
-010 Hoe lank is die huurkontrak
-011 Wanneer kan ek intrek
-012 Die wasbak lek
-013 Die verwarmer moet herstel word
-014 Die buurt is baie gesinsvriendelik
-015 Alles is op loopafstand
-016 Is dit ver van hier
-017 Dit is aan jou regterkant
-018 Neem die tweede afrit
-019 Watter trein gaan na die middestad
-020 Maak dit asseblief vol
-021 Waar kan ek hier parkeer
-022 Ons sit vas in verkeer
-023 Ek het 'n pap band
-024 My kar het gebreek
-025 Skakel die ligte aan
-026 Kyk jou spieëls voor jy draai
-027 Is parkering hier gratis
-028 Volg die navigasie-aanwysings
-029 Kom ons neem die snelweg
-030 Daar is padwerke voor
-031 Ek dink ek is verdwaal
-032 Volgens my
-033 As jy my vra
-034 Jy is absoluut reg
-035 Dit is nie waar nie
-036 Kom ons stem saam om te verskil
-037 Dit hang van die situasie af
-038 Ek stem heeltemal saam
-039 Dit is werd om te oorweeg
-040 Is fotografie hier toegelaat
-041 Hierdie uitsig is asemrowend
-042 Waar kan ek soewenirs koop
-043 Is oudiogidse beskikbaar
-044 Ek het my paspoort verloor
-045 My beursie is gesteel
-046 Daar was 'n ongeluk
-047 Waar is die nooduitgang
-048 Bel asseblief die brandweer
-049 Ek het dringend hulp nodig
-050 My foon is gesteel
-051 Ontruim asseblief die gebou
-052 Hou asseblief 'n veilige afstand
-053 My keel is seer
-054 My tand maak seer
-055 Haal asseblief diep asem
-056 Drink baie water
-057 Waar is die naaste apteek
-058 Ek het 'n baie streng sperdatum
-059 Laat ek my skedule nagaan
-060 Kom ons kontak mekaar later
-061 Kan jy hierdie taak hanteer
-062 Puik werk met die projek
-063 Kom ons verdeel die take
-064 Ons is voor skedule
-065 Kom ons gaan die besonderhede weer na
-066 Wat is jou grootste sterk punte
-067 Hoe hanteer jy druk
-068 Wanneer kan jy begin
-069 Dankie vir die geleentheid
-070 Gee my 'n oorsig van jou loopbaan
-071 Wat is jou loopbaandoelwitte
-072 Wat is jou grootste prestasie
-073 Ek let baie op detail
-074 Ek los graag komplekse probleme op
-075 Kom ons begin
-076 Kom ons gaan vandag se agenda deur
-077 Jou mikrofoon is gedemp
-078 Het enigiemand vrae
-079 Kan almal my duidelik hoor
-080 Kom ons bly by die onderwerp"""
-LANG['gl'] = """001 Onde está o control de seguridade
-002 O meu voo foi cancelado
-003 Perdín o voo de conexión
-004 A que hora aterramos
-005 Podemos ter toallas limpas
-006 A que hora se serve o almorzo
-007 Onde está o ascensor
-008 Está amoblado o apartamento
-009 Podo programar unha visita
-010 Canto dura o contrato de aluguer
-011 Cando podo mudarme
-012 A pía ten unha fuga
-013 O calefactor precisa reparación
-014 O barrio é moi axeitado para familias
-015 Todo está a distancia a pé
-016 Está lonxe de aquí
-017 Está á túa dereita
-018 Toma a segunda saída
-019 Que tren vai ao centro
-020 Énchao, por favor
-021 Onde podo aparcar aquí
-022 Estamos atascados no tráfico
-023 Teño un pinchazo
-024 O meu coche avariou
-025 Acende as luces
-026 Mira os espellos antes de xirar
-027 Aquí o aparcamento é gratuíto
-028 Segue as indicacións do GPS
-029 Collamos a autoestrada
-030 Hai obras na estrada máis adiante
-031 Creo que me perdín
-032 Desde o meu punto de vista
-033 Se me preguntas
-034 Tes toda a razón
-035 Iso non é verdade
-036 Aceptemos non estar de acordo
-037 Depende da situación
-038 Estou totalmente de acordo
-039 Paga a pena consideralo
-040 Está permitido fotografar aquí
-041 Esta vista é impresionante
-042 Onde podo mercar lembranzas
-043 Hai audioguías
-044 Perdín o pasaporte
-045 Roubáronme a carteira
-046 Houbo un accidente
-047 Onde está a saída de emerxencia
-048 Chame aos bombeiros, por favor
-049 Necesito axuda urxente
-050 Roubáronme o teléfono
-051 Evacúe o edificio, por favor
-052 Manteña unha distancia segura
-053 Dóeme a gorxa
-054 Dóeme unha moa
-055 Respire fondo, por favor
-056 Bebe moita auga
-057 Onde está a farmacia máis próxima
-058 Teño un prazo moi axustado
-059 Déixame mirar a miña axenda
-060 Falamos máis tarde
-061 Podes encargarte desta tarefa
-062 Bo traballo co proxecto
-063 Repartamos as tarefas
-064 Imos adiantados
-065 Revisemos os detalles outra vez
-066 Cales son os teus maiores puntos fortes
-067 Como xestionas a presión
-068 Cando podes comezar
-069 Grazas pola oportunidade
-070 Explícame o teu currículo
-071 Cales son os teus obxectivos profesionais
-072 Cal é o teu maior logro
-073 Son moi detallista
-074 Gústame resolver problemas complexos
-075 Comecemos
-076 Revisemos a orde do día de hoxe
-077 Tes o micrófono silenciado
-078 Alguén ten preguntas
-079 Todos me escoitan ben
-080 Mantémonos no tema"""
-LANG['bs'] = """001 Gdje je sigurnosna kontrola
-002 Moj let je otkazan
-003 Povezni let je propušten
-004 U koliko sati slijećemo
-005 Možemo li dobiti svježe peškire
-006 U koliko sati se služi doručak
-007 Gdje je lift
-008 Je li stan namješten
-009 Mogu li zakazati razgledanje
-010 Koliko traje zakup
-011 Kada se mogu useliti
-012 Sudoper curi
-013 Grijalicu treba popraviti
-014 Naselje je veoma pogodno za porodice
-015 Sve je na pješačkoj udaljenosti
-016 Je li daleko odavde
-017 Na desnoj je strani
-018 Uzmi drugi izlaz
-019 Koji voz ide u centar
-020 Napuni do vrha, molim
-021 Gdje se ovdje može parkirati
-022 Zaglavili smo u saobraćaju
-023 Probušena mi je guma
-024 Moj auto se pokvario
-025 Upali farove
-026 Provjeri retrovizore prije skretanja
-027 Je li parking ovdje besplatan
-028 Prati GPS upute
-029 Idemo autoputem
-030 Ispred su radovi na putu
-031 Čini mi se da sam skrenuo pogrešno
-032 Iz moje perspektive
-033 Ako mene pitaš
-034 Potpuno si u pravu
-035 To nije istina
-036 Složimo se da se ne slažemo
-037 Zavisi od situacije
-038 Potpuno se slažem
-039 Vrijedi razmisliti o tome
-040 Je li fotografiranje ovdje dozvoljeno
-041 Pogled oduzima dah
-042 Gdje mogu kupiti suvenire
-043 Ima li audio vodiča
-044 Nestao mi je pasoš
-045 Ukraden mi je novčanik
-046 Desila se nesreća
-047 Gdje je izlaz u slučaju nužde
-048 Molim pozovite vatrogasce
-049 Treba mi hitna pomoć
-050 Ukraden mi je telefon
-051 Molim napustite zgradu
-052 Molim održavajte sigurnu udaljenost
-053 Boli me grlo
-054 Boli me zub
-055 Molim udahnite duboko
-056 Pij mnogo vode
-057 Gdje je najbliža apoteka
-058 Imam vrlo kratak rok
-059 Da provjerim svoj raspored
-060 Javimo se kasnije
-061 Možeš li preuzeti ovaj zadatak
-062 Odličan posao na projektu
-063 Podijelimo zadatke
-064 Ispred smo rasporeda
-065 Još jednom provjerimo detalje
-066 Koje su tvoje najveće snage
-067 Kako se nosiš s pritiskom
-068 Kada možeš početi
-069 Hvala na prilici
-070 Provedi me kroz svoj životopis
-071 Koji su tvoji karijerni ciljevi
-072 Koje je tvoje najveće postignuće
-073 Obraćam pažnju na detalje
-074 Uživam u rješavanju složenih problema
-075 Počnimo
-076 Pregledajmo današnji dnevni red
-077 Isključen ti je mikrofon
-078 Ima li neko pitanja
-079 Čuju li me svi jasno
-080 Ostanimo na temi"""
-LANG['sq'] = """001 Ku është kontrolli i sigurisë
-002 Fluturimi im u anulua
-003 Humba fluturimin lidhës
-004 Në ç'orë ulemi
-005 A mund të kemi peshqirë të pastër
-006 Në ç'orë shërbehet mëngjesi
-007 Ku është ashensori
-008 A është apartamenti i mobiluar
-009 A mund të caktoj një vizitë
-010 Sa zgjat qiraja
-011 Kur mund të zhvendosem
-012 Lavamani rrjedh
-013 Ngrohësi ka nevojë për riparim
-014 Lagjja është shumë e përshtatshme për familje
-015 Gjithçka është në distancë këmbësore
-016 A është larg nga këtu
-017 Është në të djathtë
-018 Merr daljen e dytë
-019 Cili tren shkon në qendër
-020 Mbushe plot, ju lutem
-021 Ku mund të parkoj këtu
-022 Jemi bllokuar në trafik
-023 Më është çarë goma
-024 Makina ime u prish
-025 Ndiz dritat e para
-026 Kontrollo pasqyrat para se të kthehesh
-027 A është parkimi falas këtu
-028 Ndiq udhëzimet e navigatorit
-029 Të marrim autostradën
-030 Përpara ka punime rrugore
-031 Mendoj se kam humbur rrugën
-032 Sipas këndvështrimit tim
-033 Nëse më pyet mua
-034 Ke plotësisht të drejtë
-035 Kjo nuk është e vërtetë
-036 Të biem dakord të mos biem dakord
-037 Varet nga situata
-038 Jam plotësisht dakord
-039 Ia vlen ta shqyrtojmë
-040 A lejohet fotografimi këtu
-041 Kjo pamje të merr frymën
-042 Ku mund të blej suvenire
-043 A ka audioguida
-044 Humba pasaportën
-045 Më vodhën portofolin
-046 Ka ndodhur një aksident
-047 Ku është dalja e emergjencës
-048 Ju lutem, thirrni zjarrfikësit
-049 Kam nevojë për ndihmë urgjente
-050 Më vodhën telefonin
-051 Ju lutem, evakuoni ndërtesën
-052 Ju lutem, mbani distancë të sigurt
-053 Më dhemb fyti
-054 Më dhemb dhëmbi
-055 Ju lutem, merrni frymë thellë
-056 Pi shumë ujë
-057 Ku është farmacia më e afërt
-058 Kam një afat shumë të ngushtë
-059 Më lër të shoh orarin tim
-060 Të bisedojmë më vonë
-061 A mund ta kryesh këtë detyrë
-062 Punë e shkëlqyer me projektin
-063 Të ndajmë detyrat
-064 Jemi para orarit
-065 Të kontrollojmë detajet edhe një herë
-066 Cilat janë pikat e tua të forta
-067 Si e përballon presionin
-068 Kur mund të fillosh
-069 Faleminderit për mundësinë
-070 Më trego për biografinë tënde
-071 Cilat janë qëllimet e tua të karrierës
-072 Cili është arritja jote më e madhe
-073 Jap rëndësi detajeve
-074 Më pëlqen të zgjidh probleme komplekse
-075 Të fillojmë
-076 Të shqyrtojmë axhendën e sotme
-077 Mikrofoni yt është i heshtur
-078 A ka dikush pyetje
-079 A më dëgjojnë të gjithë qartë
-080 Të qëndrojmë te tema"""
-LANG['mk'] = """001 Каде е безбедносната контрола
-002 Мојот лет е откажан
-003 Го пропуштив поврзувачкиот лет
-004 Во колку часот слетуваме
-005 Можеме ли да добиеме свежи пешкири
-006 Во колку часот се служи појадок
-007 Каде е лифтот
-008 Дали станот е опремен
-009 Можам ли да закажам разгледување
-010 Колку трае закупот
-011 Кога можам да се вселам
-012 Мијалникот протекува
-013 Грејачот треба да се поправи
-014 Соседството е многу погодно за семејства
-015 Сѐ е на пешачко растојание
-016 Дали е далеку од овде
-017 На десно е
-018 Земи го вториот излез
-019 Кој воз оди до центарот
-020 Наполни до врв, ве молам
-021 Каде може да се паркира тука
-022 Заглавивме во сообраќај
-023 Ми се издува гумата
-024 Мојот автомобил се расипа
-025 Вклучи ги предните светла
-026 Провери ги огледалата пред свртување
-027 Дали паркирањето тука е бесплатно
-028 Следи ја навигацијата
-029 Да земеме автопат
-030 Напред има градежни работи
-031 Мислам дека се изгубив
-032 Од моја гледна точка
-033 Ако ме прашуваш мене
-034 Апсолутно си во право
-035 Тоа не е точно
-036 Да се согласиме дека не се согласуваме
-037 Зависи од ситуацијата
-038 Сосема се согласувам
-039 Вреди да се размисли
-040 Дали е дозволено фотографирање тука
-041 Овој поглед одзема здив
-042 Каде можам да купам сувенири
-043 Има ли аудио водичи
-044 Го изгубив пасошот
-045 Ми го украдоа паричникот
-046 Се случи несреќа
-047 Каде е излезот за итни случаи
-048 Ве молам, повикајте пожарникари
-049 Ми треба итна помош
-050 Ми го украдоа телефонот
-051 Ве молам, напуштете ја зградата
-052 Ве молам, држете безбедно растојание
-053 Ме боли грлото
-054 Ме боли заб
-055 Ве молам, здивнете длабоко
-056 Пиј многу вода
-057 Каде е најблиската аптека
-058 Имам многу тесен рок
-059 Дозволи да го проверам распоредот
-060 Да се слушнеме подоцна
-061 Можеш ли да ја завршиш задачава
-062 Одлична работа на проектот
-063 Да ги поделиме задачите
-064 Сме пред распоредот
-065 Да ги проверим деталите уште еднаш
-066 Кои се твоите најголеми силни страни
-067 Како се справуваш со притисок
-068 Кога можеш да започнеш
-069 Благодарам за можноста
-070 Прочитај ми за твојата биографија
-071 Кои се твоите кариерни цели
-072 Кое е твоето најголемо достигнување
-073 Многу внимавам на детали
-074 Уживам во решавање сложени проблеми
-075 Да започнеме
-076 Да ја прегледаме денешната агенда
-077 Микрофонот ти е исклучен
-078 Има ли некој прашања
-079 Дали сите ме слушаат јасно
-080 Да останеме на темата"""
-LANG['be'] = """001 Дзе праверка бяспекі
-002 Мой рэйс адменены
-003 Перасадачны рэйс быў прапушчаны
-004 Калі мы прызямляемся
-005 Ці можна свежыя ручнікі
-006 Калі падаецца сняданак
-007 Дзе ліфт
-008 Ці мэбліравана кватэра
-009 Ці можна запісацца на прагляд
-010 Колькі доўжыцца арэнда
-011 Калі можна засяліцца
-012 Ракавіна працячэ
-013 Награвальнік патрабуе рамонту
-014 Раён вельмі прыязны для сем'яў
-015 Усё ў пешай даступнасці
-016 Ці гэта далёка адсюль
-017 Гэта справа
-018 Выязджай на другі з'езд
-019 Які цягнік ідзе ў цэнтр
-020 Калі ласка, поўны бак
-021 Дзе тут можна прыпаркавацца
-022 Мы ў заторы
-023 У мяне прабіта шына
-024 Мая машына зламалася
-025 Уключы фары
-026 Правер люстэркі перад паваротам
-027 Ці бясплатная тут стаянка
-028 Выконвай указанні навігатара
-029 Паедзем па шашы
-030 Наперадзе дарожныя працы
-031 Здаецца, я не ведаю, дзе я
-032 З майго пункту гледжання
-033 Калі спытаеш мяне
-034 Ты абсалютна маеш рацыю
-035 Гэта няпраўда
-036 Давай пагодзімся не пагаджацца
-037 Гэта залежыць ад сітуацыі
-038 Цалкам з гэтым згодна
-039 Гэта варта разгледзець
-040 Ці дазволена тут фатаграфаваць
-041 Гэты від захоплівае дух
-042 Дзе купіць сувеніры
-043 Ці ёсць аўдыягіды
-044 Я згубіў пашпарт
-045 Мой кашалёк скралі
-046 Здарылася аварыя
-047 Дзе аварыйны выхад
-048 Калі ласка, выклічце пажарных
-049 Мне тэрмінова патрэбна дапамога
-050 Мой тэлефон скралі
-051 Калі ласка, пакіньце будынак
-052 Калі ласка, захоўвайце бяспечную дыстанцыю
-053 У мяне баліць горла
-054 У мяне баліць зуб
-055 Калі ласка, глыбока ўдыхніце
-056 Піце шмат вады
-057 Дзе бліжэйшая аптэка
-058 У мяне вельмі сціслы тэрмін
-059 Дай я праверу свой расклад
-060 Звяжамся пазней
-061 Ці можаш справіцца з гэтай задачай
-062 Выдатная праца над праектам
-063 Давай падзелім заданні
-064 Мы апярэджваем графік
-065 Яшчэ раз праверым дэталі
-066 Якія твае моцныя бакі
-067 Як ты спраўляешся з ціскам
-068 Калі ты можаш пачаць
-069 Дзякуй за магчымасць
-070 Раскажы пра сваё рэзюмэ
-071 Якія твае кар'ерныя мэты
-072 Якое тваё найбольшае дасягненне
-073 Я звяртаю ўвагу на дэталі
-074 Мне падабаецца вырашаць складаныя праблемы
-075 Пачнем
-076 Давай разгледзім сённяшні парадак дня
-077 У цябе выключаны мікрафон
-078 Ці ёсць у каго пытанні
-079 Ці ўсе мяне добра чуюць
-080 Давай трымацца тэмы"""
-T = build(LANG, A, B)
+
+LANG, T = anchored(CODES, """
+where is the security check=Kur saugumo patikra|Kur ir drošības pārbaude|Kus on turvakontroll|Waar is die sekuriteitskontrole|Onde está o control de seguridade|Gdje je sigurnosna kontrola|Ku është kontrolli i sigurisë|Каде е безбедносната контрола|Дзе праверка бяспекі
+my flight was canceled=Mano skrydis atšauktas|Mans lidojums atcelts|Mu lend tühistati|My vlug is gekanselleer|O meu voo foi cancelado|Moj let je otkazan|Fluturimi im u anulua|Мојот лет е откажан|Мой рэйс адменены
+I missed my connecting flight=Praleidau persėdimo skrydį|Nokavēju savienojuma lidojumu|Jäin ülesõidulennust maha|Ek het my aansluitingsvlug gemis|Perdín o voo de conexión|Povezni let je propušten|Humba fluturimin lidhës|Го пропуштив поврзувачкиот лет|Перасадачны рэйс быў прапушчаны
+what time do we land=Kelintą valandą nusileidžiame|Cikos mēs nolaižamies|Mis kell me maanduma|Hoe laat land ons|A que hora aterramos|U koliko sati slijećemo|Në ç'orë ulemi|Во колку часот слетуваме|Калі мы прызямляемся
+could we get fresh towels=Ar galėtume gauti šviežių rankšluosčių|Vai varam saņemt svaigus dvieļus|Kas saaksime värskeid rätikuid|Kan ons vars handdoeke kry|Podemos ter toallas limpas|Možemo li dobiti svježe peškire|A mund të kemi peshqirë të pastër|Можеме ли да добиеме свежи пешкири|Ці можна свежыя ручнікі
+what time is breakfast served=Kelintą valandą patiekiami pusryčiai|Cikos pasniedz brokastis|Mis kell hommikusööki serveeritakse|Hoe laat word ontbyt bedien|A que hora se serve o almorzo|U koliko sati se služi doručak|Në ç'orë shërbehet mëngjesi|Во колку часот се служи појадок|Калі падаецца сняданак
+where is the elevator=Kur liftas|Kur ir lifts|Kus on lift|Waar is die hysbak|Onde está o ascensor|Gdje je lift|Ku është ashensori|Каде е лифтот|Дзе ліфт
+is the apartment furnished=Ar butas apstatytas baldais|Vai dzīvoklis ir mēbelēts|Kas korter on möbleeritud|Is die woonstel gemeubileer|Está amoblado o apartamento|Je li stan namješten|A është apartamenti i mobiluar|Дали станот е опремен|Ці мэбліравана кватэра
+can I schedule a viewing=Ar galiu susitarti dėl apžiūros|Vai varu pieteikt apskati|Kas saan vaatamise kokku leppida|Kan ek 'n besigtiging reël|Podo programar unha visita|Mogu li zakazati razgledanje|A mund të caktoj një vizitë|Можам ли да закажам разгледување|Ці можна запісацца на прагляд
+how long is the lease=Kiek laiko trunka nuoma|Cik ilgs ir nomas līgums|Kui pikk on rendileping|Hoe lank is die huurkontrak|Canto dura o contrato de aluguer|Koliko traje zakup|Sa zgjat qiraja|Колку трае закупот|Колькі доўжыцца арэнда
+when can I move in=Kada galiu įsikelti|Kad varu ievākties|Millal saan sisse kolida|Wanneer kan ek intrek|Cando podo mudarme|Kada se mogu useliti|Kur mund të zhvendosem|Кога можам да се вселам|Калі можна засяліцца
+the sink is leaking=Kriauklė laša|Izlietne tek|Kraanikauss laseb läbi|Die wasbak lek|A pía ten unha fuga|Sudoper curi|Lavamani rrjedh|Мијалникот протекува|Ракавіна працячэ
+the heater needs repairing=Šildytuvą reikia remontuoti|Sildītājs jāremontē|Kütteseade vajab remonti|Die verwarmer moet herstel word|O calefactor precisa reparación|Grijalicu treba popraviti|Ngrohësi ka nevojë për riparim|Грејачот треба да се поправи|Награвальнік патрабуе рамонту
+the neighborhood is very family-friendly=Apylinkė labai tinkama šeimoms|Apkaime ir ļoti piemērota ģimenēm|Naabruskond on väga peresõbralik|Die buurt is baie gesinsvriendelik|O barrio é moi axeitado para familias|Naselje je veoma pogodno za porodice|Lagjja është shumë e përshtatshme për familje|Соседството е многу погодно за семејства|Раён вельмі прыязны для сем'яў
+everything is within walking distance=Viskas pasiekiama pėsčiomis|Viss ir sasniedzams kājām|Kõik on jalutuskäigu kaugusel|Alles is op loopafstand|Todo está a distancia a pé|Sve je na pješačkoj udaljenosti|Gjithçka është në distancë këmbësore|Сѐ е на пешачко растојание|Усё ў пешай даступнасці
+is it far from here=Ar tai toli nuo čia|Vai tas ir tālu no šejienes|Kas see on siit kaugel|Is dit ver van hier|Está lonxe de aquí|Je li daleko odavde|A është larg nga këtu|Дали е далеку од овде|Ці гэта далёка адсюль
+it is on your right=Tai dešinėje|Tas ir pa labi|See on paremat kätt|Dit is aan jou regterkant|Está á túa dereita|Na desnoj je strani|Është në të djathtë|На десно е|Гэта справа
+take the second exit=Pasuk į antrą išvažiavimą|Nogriezies pie otrā izbrauciena|Võta teine ristmik|Neem die tweede afrit|Toma a segunda saída|Uzmi drugi izlaz|Merr daljen e dytë|Земи го вториот излез|Выязджай на другі з'езд
+which train goes to downtown=Kuris traukinys važiuoja į centrą|Kurš vilciens iet uz centru|Mis rong läheb kesklinna|Watter trein gaan na die middestad|Que tren vai ao centro|Koji voz ide u centar|Cili tren shkon në qendër|Кој воз оди до центарот|Які цягнік ідзе ў цэнтр
+fill it up, please=Prašau pripilti pilną|Lūdzu, piepildiet pilnu|Palun täitke täis|Maak dit asseblief vol|Énchao, por favor|Napuni do vrha, molim|Mbushe plot, ju lutem|Наполни до врв, ве молам|Калі ласка, поўны бак
+where can I park here=Kur čia galima pastatyti automobilį|Kur šeit var novietot auto|Kus siin parkida saab|Waar kan ek hier parkeer|Onde podo aparcar aquí|Gdje se ovdje može parkirati|Ku mund të parkoj këtu|Каде може да се паркира тука|Дзе тут можна прыпаркавацца
+we are stuck in traffic=Stovime kamštyje|Esam iestrēguši sastrēgumā|Oleme ummikus|Ons sit vas in verkeer|Estamos atascados no tráfico|Zaglavili smo u saobraćaju|Jemi bllokuar në trafik|Заглавивме во сообраќај|Мы ў заторы
+I have a flat tire=Man sprogo padanga|Man ir pārdurta riepa|Mul on rehv tühi|Ek het 'n pap band|Teño un pinchazo|Probušena mi je guma|Më është çarë goma|Ми се издува гумата|У мяне прабіта шына
+my car broke down=Mano automobilis sugedo|Mana mašīna ir salūzusi|Mu auto läks katki|My kar het gebreek|O meu coche avariou|Moj auto se pokvario|Makina ime u prish|Мојот автомобил се расипа|Мая машына зламалася
+turn on the headlights=Įjunk priekinius žibintus|Ieslēdz priekšējos lukturus|Lülita esituled sisse|Skakel die ligte aan|Acende as luces|Upali farove|Ndiz dritat e para|Вклучи ги предните светла|Уключы фары
+check your mirrors before turning=Prieš sukdamas pažiūrėk į veidrodžius|Pirms pagrieziena pārbaudi spoguļus|Kontrolli enne pööret peegleid|Kyk jou spieëls voor jy draai|Mira os espellos antes de xirar|Provjeri retrovizore prije skretanja|Kontrollo pasqyrat para se të kthehesh|Провери ги огледалата пред свртување|Правер люстэркі перад паваротам
+is parking free here=Ar čia nemokama stovėjimo vieta|Vai šeit stāvvieta ir bezmaksas|Kas siin on parkimine tasuta|Is parkering hier gratis|Aquí o aparcamento é gratuíto|Je li parking ovdje besplatan|A është parkimi falas këtu|Дали паркирањето тука е бесплатно|Ці бясплатная тут стаянка
+follow the GPS directions=Sek navigacijos nurodymus|Seko navigācijas norādēm|Järgi navigatsiooni juhiseid|Volg die navigasie-aanwysings|Segue as indicacións do GPS|Prati GPS upute|Ndiq udhëzimet e navigatorit|Следи ја навигацијата|Выконвай указанні навігатара
+let us take the highway=Važiuokime greitkeliu|Brauksim pa šoseju|Sõidame mööda maanteed|Kom ons neem die snelweg|Collamos a autoestrada|Idemo autoputem|Të marrim autostradën|Да земеме автопат|Паедзем па шашы
+there is road construction ahead=Priekyje vyksta kelio darbai|Priekšā notiek ceļa darbi|Ees on teetööd|Daar is padwerke voor|Hai obras na estrada máis adiante|Ispred su radovi na putu|Përpara ka punime rrugore|Напред има градежни работи|Наперадзе дарожныя працы
+I think I am lost=Atrodo, pasiklydau|Šķiet, esmu apmaldījies|Ma arvan, et olen eksinud|Ek dink ek is verdwaal|Creo que me perdín|Čini mi se da sam skrenuo pogrešno|Mendoj se kam humbur rrugën|Мислам дека се изгубив|Здаецца, я не ведаю, дзе я
+from my point of view=Mano požiūriu|No mana viedokļa|Minu arvates|Volgens my|Desde o meu punto de vista|Iz moje perspektive|Sipas këndvështrimit tim|Од моја гледна точка|З майго пункту гледжання
+if you ask me=Jei manęs klausi|Ja tu mani jautā|Kui sa minu käest küsid|As jy my vra|Se me preguntas|Ako mene pitaš|Nëse më pyet mua|Ако ме прашуваш мене|Калі спытаеш мяне
+you are absolutely right=Tu visiškai teisus|Tev ir pilnīga taisnība|Sul on täiesti õigus|Jy is absoluut reg|Tes toda a razón|Potpuno si u pravu|Ke plotësisht të drejtë|Апсолутно си во право|Ты абсалютна маеш рацыю
+that is not true=Tai netiesa|Tā nav taisnība|See pole tõsi|Dit is nie waar nie|Iso non é verdade|To nije istina|Kjo nuk është e vërtetë|Тоа не е точно|Гэта няпраўда
+let us agree to disagree=Sutikime nesutarti|Piekrītam nepiekrist|Jäägem eriarvamusele|Kom ons stem saam om te verskil|Aceptemos non estar de acordo|Složimo se da se ne slažemo|Të biem dakord të mos biem dakord|Да се согласиме дека не се согласуваме|Давай пагодзімся не пагаджацца
+it depends on the situation=Priklauso nuo situacijos|Tas atkarīgs no situācijas|See oleneb olukorrast|Dit hang van die situasie af|Depende da situación|Zavisi od situacije|Varet nga situata|Зависи од ситуацијата|Гэта залежыць ад сітуацыі
+I could not agree more=Visiškai sutinku|Pilnībā piekrītu|Nõustun täielikult|Ek stem heeltemal saam|Estou totalmente de acordo|Potpuno se slažem|Jam plotësisht dakord|Сосема се согласувам|Цалкам з гэтым згодна
+that is worth considering=Tai verta apsvarstyti|To ir vērts apsvērt|Seda tasub kaaluda|Dit is werd om te oorweeg|Paga a pena consideralo|Vrijedi razmisliti o tome|Ia vlen ta shqyrtojmë|Вреди да се размисли|Гэта варта разгледзець
+is photography allowed here=Ar čia galima fotografuoti|Vai šeit drīkst fotografēt|Kas siin tohib pildistada|Is fotografie hier toegelaat|Está permitido fotografar aquí|Je li fotografiranje ovdje dozvoljeno|A lejohet fotografimi këtu|Дали е дозволено фотографирање тука|Ці дазволена тут фатаграфаваць
+this view is breathtaking=Šis vaizdas užgniaužia kvapą|Šis skats aizrauj elpu|See vaade võtab hinge kinni|Hierdie uitsig is asemrowend|Esta vista é impresionante|Pogled oduzima dah|Kjo pamje të merr frymën|Овој поглед одзема здив|Гэты від захоплівае дух
+where can I buy souvenirs=Kur galiu nusipirkti suvenyrų|Kur varu nopirkt suvenīrus|Kust ma suveniire osta saan|Waar kan ek soewenirs koop|Onde podo mercar lembranzas|Gdje mogu kupiti suvenire|Ku mund të blej suvenire|Каде можам да купам сувенири|Дзе купіць сувеніры
+are audio guides available=Ar yra audiogidų|Vai ir audiogidi|Kas on audiogiide|Is oudiogidse beskikbaar|Hai audioguías|Ima li audio vodiča|A ka audioguida|Има ли аудио водичи|Ці ёсць аўдыягіды
+I lost my passport=Pamečiau pasą|Pazaudēju pasi|Kaotasin passi|Ek het my paspoort verloor|Perdín o pasaporte|Nestao mi je pasoš|Humba pasaportën|Го изгубив пасошот|Я згубіў пашпарт
+my wallet was stolen=Mano piniginę pavogė|Man nozaga maku|Mu rahakott varastati|My beursie is gesteel|Roubáronme a carteira|Ukraden mi je novčanik|Më vodhën portofolin|Ми го украдоа паричникот|Мой кашалёк скралі
+there has been an accident=Įvyko avarija|Notikusi avārija|Juhtus õnnetus|Daar was 'n ongeluk|Houbo un accidente|Desila se nesreća|Ka ndodhur një aksident|Се случи несреќа|Здарылася аварыя
+where is the emergency exit=Kur avarinis išėjimas|Kur ir avārijas izeja|Kus on avariiväljapääs|Waar is die nooduitgang|Onde está a saída de emerxencia|Gdje je izlaz u slučaju nužde|Ku është dalja e emergjencës|Каде е излезот за итни случаи|Дзе аварыйны выхад
+please call the fire department=Prašau iškviesti ugniagesius|Lūdzu, izsauciet ugunsdzēsējus|Palun kutsuge tuletõrje|Bel asseblief die brandweer|Chame aos bombeiros, por favor|Molim pozovite vatrogasce|Ju lutem, thirrni zjarrfikësit|Ве молам, повикајте пожарникари|Калі ласка, выклічце пажарных
+I need urgent assistance=Man skubiai reikia pagalbos|Man steidzami vajag palīdzību|Mul on kiiresti abi vaja|Ek het dringend hulp nodig|Necesito axuda urxente|Treba mi hitna pomoć|Kam nevojë për ndihmë urgjente|Ми треба итна помош|Мне тэрмінова патрэбна дапамога
+my phone was stolen=Mano telefoną pavogė|Man nozaga telefonu|Mu telefon varastati|My foon is gesteel|Roubáronme o teléfono|Ukraden mi je telefon|Më vodhën telefonin|Ми го украдоа телефонот|Мой тэлефон скралі
+please evacuate the building=Prašau evakuotis iš pastato|Lūdzu, evakuējieties no ēkas|Palun evakueeruge hoonest|Ontruim asseblief die gebou|Evacúe o edificio, por favor|Molim napustite zgradu|Ju lutem, evakuoni ndërtesën|Ве молам, напуштете ја зградата|Калі ласка, пакіньце будынак
+please keep a safe distance=Prašau laikytis saugaus atstumo|Lūdzu, ievērojiet drošu attālumu|Palun hoidke ohutut vahemaad|Hou asseblief 'n veilige afstand|Manteña unha distancia segura|Molim održavajte sigurnu udaljenost|Ju lutem, mbani distancë të sigurt|Ве молам, држете безбедно растојание|Калі ласка, захоўвайце бяспечную дыстанцыю
+I have a sore throat=Skauda gerklę|Man sāp kakls|Mul on kurk valus|My keel is seer|Dóeme a gorxa|Boli me grlo|Më dhemb fyti|Ме боли грлото|У мяне баліць горла
+I have a toothache=Skauda dantį|Man sāp zobs|Mul on hammas valus|My tand maak seer|Dóeme unha moa|Boli me zub|Më dhemb dhëmbi|Ме боли заб|У мяне баліць зуб
+please take a deep breath=Prašau giliai įkvėpti|Lūdzu, ieelpojiet dziļi|Palun hingake sügavalt sisse|Haal asseblief diep asem|Respire fondo, por favor|Molim udahnite duboko|Ju lutem, merrni frymë thellë|Ве молам, здивнете длабоко|Калі ласка, глыбока ўдыхніце
+drink plenty of water=Gerk daug vandens|Dzer daudz ūdens|Joo palju vett|Drink baie water|Bebe moita auga|Pij mnogo vode|Pi shumë ujë|Пиј многу вода|Піце шмат вады
+where is the nearest pharmacy=Kur artimiausia vaistinė|Kur ir tuvākā aptieka|Kus on lähim apteek|Waar is die naaste apteek|Onde está a farmacia máis próxima|Gdje je najbliža apoteka|Ku është farmacia më e afërt|Каде е најблиската аптека|Дзе бліжэйшая аптэка
+I have a tight deadline=Turiu labai griežtą terminą|Man ir ļoti cieši termiņi|Mul on väga kitsas tähtaeg|Ek het 'n baie streng sperdatum|Teño un prazo moi axustado|Imam vrlo kratak rok|Kam një afat shumë të ngushtë|Имам многу тесен рок|У мяне вельмі сціслы тэрмін
+let me check my schedule=Leisk patikrinti savo tvarkaraštį|Ļauj pārbaudīt manu grafiku|Lase mul oma ajakava vaadata|Laat ek my skedule nagaan|Déixame mirar a miña axenda|Da provjerim svoj raspored|Më lër të shoh orarin tim|Дозволи да го проверам распоредот|Дай я праверу свой расклад
+let us touch base later=Susisiekime vėliau|Sazināsimies vēlāk|Võtame hiljem ühendust|Kom ons kontak mekaar later|Falamos máis tarde|Javimo se kasnije|Të bisedojmë më vonë|Да се слушнеме подоцна|Звяжамся пазней
+can you handle this task=Ar gali atlikti šią užduotį|Vai vari veikt šo uzdevumu|Kas saad selle ülesandega hakkama|Kan jy hierdie taak hanteer|Podes encargarte desta tarefa|Možeš li preuzeti ovaj zadatak|A mund ta kryesh këtë detyrë|Можеш ли да ја завршиш задачава|Ці можаш справіцца з гэтай задачай
+great job on the project=Puikiai padirbėta su projektu|Lielisks darbs ar projektu|Suurepärane töö projektiga|Puik werk met die projek|Bo traballo co proxecto|Odličan posao na projektu|Punë e shkëlqyer me projektin|Одлична работа на проектот|Выдатная праца над праектам
+let us divide the tasks=Pasidalinkime užduotis|Sadalīsim uzdevumus|Jagame ülesanded|Kom ons verdeel die take|Repartamos as tarefas|Podijelimo zadatke|Të ndajmë detyrat|Да ги поделиме задачите|Давай падзелім заданні
+we are ahead of schedule=Esame priekyje grafiko|Esam priekšā grafikam|Oleme graafikust ees|Ons is voor skedule|Imos adiantados|Ispred smo rasporeda|Jemi para orarit|Сме пред распоредот|Мы апярэджваем графік
+let us double-check the details=Dar kartą patikrinkime detales|Vēlreiz pārbaudīsim detaļas|Kontrollime üksikasjad üle|Kom ons gaan die besonderhede weer na|Revisemos os detalles outra vez|Još jednom provjerimo detalje|Të kontrollojmë detajet edhe një herë|Да ги проверим деталите уште еднаш|Яшчэ раз праверым дэталі
+what are your greatest strengths=Kokios tavo didžiausios stiprybės|Kādas ir tavas lielākās stiprās puses|Millised on su suurimad tugevused|Wat is jou grootste sterk punte|Cales son os teus maiores puntos fortes|Koje su tvoje najveće snage|Cilat janë pikat e tua të forta|Кои се твоите најголеми силни страни|Якія твае моцныя бакі
+how do you handle pressure=Kaip elgiesi esant spaudimui|Kā tu tiec galā ar spiedienu|Kuidas sa survega toime tuled|Hoe hanteer jy druk|Como xestionas a presión|Kako se nosiš s pritiskom|Si e përballon presionin|Како се справуваш со притисок|Як ты спраўляешся з ціскам
+when can you start=Kada gali pradėti|Kad vari sākt|Millal sa alustada saad|Wanneer kan jy begin|Cando podes comezar|Kada možeš početi|Kur mund të fillosh|Кога можеш да започнеш|Калі ты можаш пачаць
+thank you for the opportunity=Ačiū už galimybę|Paldies par iespēju|Aitäh võimaluse eest|Dankie vir die geleentheid|Grazas pola oportunidade|Hvala na prilici|Faleminderit për mundësinë|Благодарам за можноста|Дзякуй за магчымасць
+walk me through your resume=Papasakok apie savo gyvenimo aprašymą|Izstāsti par savu dzīvesgājumu|Räägi mulle oma elulookirjeldusest|Gee my 'n oorsig van jou loopbaan|Explícame o teu currículo|Provedi me kroz svoj životopis|Më trego për biografinë tënde|Прочитај ми за твојата биографија|Раскажы пра сваё рэзюмэ
+what are your career goals=Kokie tavo karjeros tikslai|Kādi ir tavi karjeras mērķi|Millised on su karjäärieesmärgid|Wat is jou loopbaandoelwitte|Cales son os teus obxectivos profesionais|Koji su tvoji karijerni ciljevi|Cilat janë qëllimet e tua të karrierës|Кои се твоите кариерни цели|Якія твае кар'ерныя мэты
+what is your biggest achievement=Koks tavo didžiausias pasiekimas|Kāds ir tavs lielākais sasniegums|Mis on sinu suurim saavutus|Wat is jou grootste prestasie|Cal é o teu maior logro|Koje je tvoje najveće postignuće|Cili është arritja jote më e madhe|Кое е твоето најголемо достигнување|Якое тваё найбольшае дасягненне
+I am very detail-oriented=Esu labai kruopštus|Es pievēršu uzmanību detaļām|Olen väga detailitäpne|Ek let baie op detail|Son moi detallista|Obraćam pažnju na detalje|Jap rëndësi detajeve|Многу внимавам на детали|Я звяртаю ўвагу на дэталі
+I enjoy solving complex problems=Man patinka spręsti sudėtingas problemas|Man patīk risināt sarežģītas problēmas|Mulle meeldib keerulisi probleeme lahendada|Ek los graag komplekse probleme op|Gústame resolver problemas complexos|Uživam u rješavanju složenih problema|Më pëlqen të zgjidh probleme komplekse|Уживам во решавање сложени проблеми|Мне падабаецца вырашаць складаныя праблемы
+let us get started=Pradėkime|Sāksim|Alustame|Kom ons begin|Comecemos|Počnimo|Të fillojmë|Да започнеме|Пачнем
+let us review today's agenda=Peržiūrėkime šiandienos darbotvarkę|Pārskatīsim šīs dienas darba kārtību|Vaatame täna päevakorra üle|Kom ons gaan vandag se agenda deur|Revisemos a orde do día de hoxe|Pregledajmo današnji dnevni red|Të shqyrtojmë axhendën e sotme|Да ја прегледаме денешната агенда|Давай разгледзім сённяшні парадак дня
+you are on mute=Tavo mikrofonas išjungtas|Tev ir izslēgts mikrofons|Su mikrofon on vaigistatud|Jou mikrofoon is gedemp|Tes o micrófono silenciado|Isključen ti je mikrofon|Mikrofoni yt është i heshtur|Микрофонот ти е исклучен|У цябе выключаны мікрафон
+does anyone have any questions=Ar kas nors turi klausimų|Vai kādam ir jautājumi|Kas kellelgi on küsimusi|Het enigiemand vrae|Alguén ten preguntas|Ima li neko pitanja|A ka dikush pyetje|Има ли некој прашања|Ці ёсць у каго пытанні
+can everyone hear me clearly=Ar visi mane gerai girdi|Vai visi mani labi dzird|Kas kõik kuulevad mind selgelt|Kan almal my duidelik hoor|Todos me escoitan ben|Čuju li me svi jasno|A më dëgjojnë të gjithë qartë|Дали сите ме слушаат јасно|Ці ўсе мяне добра чуюць
+let us stay on topic=Laikykimės temos|Turēsimies pie tēmas|Püsime teema juures|Kom ons bly by die onderwerp|Mantémonos no tema|Ostanimo na temi|Të qëndrojmë te tema|Да останеме на темата|Давай трымацца тэмы
+""", build, A, B)

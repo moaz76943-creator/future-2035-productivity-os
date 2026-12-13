@@ -1,487 +1,89 @@
-"""Phrases batch 74 (wave 5, slice 314:394): id ms vi ca hr sk. Index-checked; gender-neutral wording; blank = unsure."""
+"""Phrases batch 74 (wave 5, slice 314:394): id ms vi ca hr sk. Keyed by English; gender-neutral wording; blank = unsure."""
+from phrase_columns import anchored
 from w5 import build
 A, B = 314, 394
 CODES = ['id', 'ms', 'vi', 'ca', 'hr', 'sk']
 SCRIPT = {c: 'Latn' for c in CODES}
-LANG = {}
-LANG['id'] = """001 Selamat atas pekerjaan barumu
-002 Kerja bagus atas pencapaianmu
-003 Semoga sukses terus
-004 Kamu pasti bisa
-005 Jangan menyerah
-006 Teruskan kerja bagusnya
-007 Semuanya akan baik-baik saja
-008 Saya percaya padamu
-009 Kamu pasti bisa melakukannya
-010 Tetap fokus pada tujuanmu
-011 Kerja keras selalu membuahkan hasil
-012 Setiap langkah kecil berarti
-013 Kamu membuat kemajuan besar
-014 Tetaplah positif dan sabar
-015 Kesalahan membantumu berkembang
-016 Kamu menanganinya dengan sangat baik
-017 Selain itu
-018 Di sisi lain
-019 Pada saat yang sama
-020 Dalam jangka panjang
-021 Apa pekerjaanmu
-022 Maaf, saya tidak menangkap namamu
-023 Bagaimana mengeja namamu
-024 Sudah berapa lama kamu di sini
-025 Senang bertemu denganmu
-026 Terima kasih sudah menyelesaikannya dengan cepat
-027 Saya tidak bermaksud begitu
-028 Mohon maaf atas ketidaknyamanannya
-029 Saya akan tiba tepat waktu
-030 Saya akan sedikit terlambat
-031 Mari jadwalkan ulang ke minggu depan
-032 Waktu kita hampir habis
-033 Bagaimana cuaca hari ini
-034 Berapa suhu sekarang
-035 Semoga segera cerah
-036 Bagaimana prakiraan untuk besok
-037 Pakai baju hangat, di luar dingin
-038 Bolehkah saya melihat menunya
-039 Saya pesan ayam panggang
-040 Saya mau kopi untuk dibawa pulang
-041 Kami butuh beberapa menit lagi
-042 Bolehkah saya minta kotak untuk dibawa pulang
-043 Bolehkah saya minta struknya
-044 Saya punya reservasi atas nama
-045 Apakah kamu alergi terhadap obat tertentu
-046 Saya hanya melihat-lihat, terima kasih
-047 Bisakah kamu membantu saya mencari ini
-048 Susu dan roti kami habis
-049 Perlu sedikit garam lagi
-050 Mari buat daftar belanja
-051 Saya butuh satu kilo tomat
-052 Saya ingin mengembalikan barang ini
-053 Bisakah saya menukar ini dengan ukuran lain
-054 Apakah ini bergaransi
-055 Mari baca kontraknya dengan cermat
-056 Saya ingin pengembalian dana penuh
-057 Bisakah kita mencapai kesepakatan
-058 Bagaimana kalau kita coba cara ini
-059 Mari tuliskan hal ini
-060 Mari bahas ketentuannya dengan jelas
-061 Bisakah kita menemukan jalan tengah
-062 Apakah harganya bisa ditawar
-063 Mari tinjau detailnya sebelum menandatangani
-064 Bisakah kita sepakati jadwalnya
-065 Mari selesaikan kesepakatan hari ini
-066 Jaket itu sangat cocok untukmu
-067 Di mana kamu membeli sepatu itu
-068 Saya perlu berganti pakaian
-069 Apakah ada yang berbahan katun
-070 Saya butuh mantel musim dingin yang hangat
-071 Saya berusaha menjaga kebugaran
-072 Saya berusaha makan lebih sehat
-073 Konsistensi adalah kunci kebugaran
-074 Ini paspor dan boarding pass saya
-075 Saya ingin kursi dekat jendela
-076 Penerbangan saya berangkat dari gerbang mana
-077 Berapa tas yang akan Anda daftarkan
-078 Ubah ponselmu ke mode pesawat
-079 Apa tujuan kunjungan Anda
-080 Saya ingin check-in"""
-LANG['ms'] = """001 Tahniah atas pekerjaan baharu anda
-002 Syabas atas pencapaian anda
-003 Semoga terus berjaya
-004 Anda pasti boleh
-005 Jangan berputus asa
-006 Teruskan usaha yang baik
-007 Semuanya akan baik-baik sahaja
-008 Saya percaya pada anda
-009 Anda pasti boleh melakukannya
-010 Kekal fokus pada matlamat anda
-011 Kerja keras sentiasa membuahkan hasil
-012 Setiap langkah kecil bermakna
-013 Anda mencapai kemajuan besar
-014 Kekal positif dan sabar
-015 Kesilapan membantu anda berkembang
-016 Anda menanganinya dengan sangat baik
-017 Selain itu
-018 Dari sudut lain
-019 Pada masa yang sama
-020 Dalam jangka panjang
-021 Apakah pekerjaan anda
-022 Maaf, saya tidak dengar nama anda
-023 Bagaimana mengeja nama anda
-024 Sudah berapa lama anda di sini
-025 Gembira bertemu anda
-026 Terima kasih kerana cepat selesaikannya
-027 Saya tidak berniat begitu
-028 Kami mohon maaf atas kesulitan ini
-029 Saya akan tiba tepat pada masanya
-030 Saya akan lewat sedikit
-031 Mari jadualkan semula ke minggu depan
-032 Masa kita hampir habis
-033 Bagaimana cuaca hari ini
-034 Berapakah suhu sekarang
-035 Semoga cuaca cerah tidak lama lagi
-036 Bagaimana ramalan untuk esok
-037 Pakai pakaian tebal, di luar sejuk
-038 Boleh saya lihat menu
-039 Saya pesan ayam panggang
-040 Saya mahu kopi bungkus
-041 Kami perlukan beberapa minit lagi
-042 Boleh saya dapat kotak bungkus
-043 Boleh saya dapat resit
-044 Saya ada tempahan atas nama
-045 Adakah anda alah terhadap sebarang ubat
-046 Saya hanya melihat-lihat, terima kasih
-047 Bolehkah anda bantu saya cari ini
-048 Susu dan roti kami sudah habis
-049 Perlu garam sedikit lagi
-050 Mari buat senarai membeli-belah
-051 Saya perlukan sekilo tomato
-052 Saya mahu memulangkan barang ini
-053 Boleh saya tukar kepada saiz lain
-054 Adakah ini ada jaminan
-055 Mari baca kontrak dengan teliti
-056 Saya mahu bayaran balik penuh
-057 Bolehkah kita capai persetujuan
-058 Bagaimana kalau kita cuba cara ini
-059 Mari tuliskan perkara ini
-060 Mari bincang syaratnya dengan jelas
-061 Bolehkah kita cari jalan tengah
-062 Adakah harga boleh dirunding
-063 Mari semak butirannya sebelum menandatangani
-064 Bolehkah kita bersetuju tentang jadual
-065 Mari muktamadkan perjanjian hari ini
-066 Jaket itu sangat sesuai dengan anda
-067 Di mana anda beli kasut itu
-068 Saya perlu menukar pakaian
-069 Adakah ada yang diperbuat daripada kapas
-070 Saya perlukan kot musim sejuk yang hangat
-071 Saya cuba kekal cergas
-072 Saya cuba makan dengan lebih sihat
-073 Konsistensi ialah kunci kecergasan
-074 Ini pasport dan pas masuk pesawat saya
-075 Saya mahu tempat duduk tepi tingkap
-076 Penerbangan saya berlepas dari pintu mana
-077 Berapa beg yang anda daftarkan
-078 Tukar telefon anda ke mod pesawat
-079 Apakah tujuan lawatan anda
-080 Saya mahu mendaftar masuk"""
-LANG['vi'] = """001 Chúc mừng công việc mới
-002 Làm tốt lắm với thành tích của bạn
-003 Chúc bạn tiếp tục thành công
-004 Bạn làm được mà
-005 Đừng bỏ cuộc
-006 Cứ tiếp tục như vậy
-007 Mọi chuyện sẽ ổn thôi
-008 Tôi tin ở bạn
-009 Bạn sẽ làm được
-010 Hãy tập trung vào mục tiêu
-011 Chăm chỉ luôn được đền đáp
-012 Mỗi bước nhỏ đều có ý nghĩa
-013 Bạn đang tiến bộ rất nhiều
-014 Hãy lạc quan và kiên nhẫn
-015 Sai lầm giúp bạn trưởng thành
-016 Bạn đã xử lý việc đó rất tốt
-017 Ngoài ra
-018 Mặt khác
-019 Đồng thời
-020 Về lâu dài
-021 Bạn làm nghề gì
-022 Xin lỗi, tôi chưa nghe rõ tên bạn
-023 Tên bạn đánh vần thế nào
-024 Bạn ở đây được bao lâu rồi
-025 Rất vui được gặp bạn
-026 Cảm ơn bạn đã giải quyết nhanh như vậy
-027 Tôi không cố ý làm vậy
-028 Chúng tôi chân thành xin lỗi vì sự bất tiện
-029 Tôi sẽ có mặt đúng giờ
-030 Tôi sẽ đến muộn một chút
-031 Hãy dời sang tuần sau
-032 Chúng ta sắp hết thời gian
-033 Hôm nay thời tiết thế nào
-034 Bây giờ nhiệt độ bao nhiêu
-035 Hy vọng trời sớm quang đãng
-036 Dự báo ngày mai thế nào
-037 Hãy mặc ấm, bên ngoài lạnh
-038 Cho tôi xem thực đơn được không
-039 Tôi gọi gà nướng
-040 Tôi muốn một ly cà phê mang đi
-041 Chúng tôi cần thêm vài phút
-042 Cho tôi hộp mang về được không
-043 Cho tôi hóa đơn được không
-044 Tôi đã đặt chỗ với tên
-045 Bạn có dị ứng thuốc nào không
-046 Tôi chỉ xem thôi, cảm ơn
-047 Bạn giúp tôi tìm cái này được không
-048 Hết sữa và bánh mì rồi
-049 Cần thêm một chút muối
-050 Hãy lập danh sách mua sắm
-051 Tôi cần một ký cà chua
-052 Tôi muốn trả lại món này
-053 Tôi đổi sang cỡ khác được không
-054 Cái này có bảo hành không
-055 Hãy đọc kỹ hợp đồng
-056 Tôi muốn được hoàn lại toàn bộ
-057 Chúng ta thỏa thuận được không
-058 Nếu thử cách này thì sao
-059 Hãy ghi lại bằng văn bản
-060 Hãy bàn rõ các điều khoản
-061 Chúng ta tìm giải pháp trung gian được không
-062 Giá có thương lượng được không
-063 Hãy xem lại chi tiết trước khi ký
-064 Chúng ta thống nhất mốc thời gian được không
-065 Hãy hoàn tất thỏa thuận hôm nay
-066 Chiếc áo khoác đó rất hợp với bạn
-067 Bạn mua đôi giày đó ở đâu
-068 Tôi cần thay quần áo
-069 Cái này có loại cotton không
-070 Tôi cần một chiếc áo khoác mùa đông ấm
-071 Tôi đang cố giữ dáng
-072 Tôi đang cố ăn uống lành mạnh hơn
-073 Kiên trì là chìa khóa của sức khỏe
-074 Đây là hộ chiếu và thẻ lên máy bay của tôi
-075 Tôi muốn ghế gần cửa sổ
-076 Chuyến bay của tôi khởi hành từ cổng nào
-077 Bạn ký gửi mấy túi
-078 Hãy bật chế độ máy bay trên điện thoại
-079 Mục đích chuyến thăm của bạn là gì
-080 Tôi muốn làm thủ tục lên máy bay"""
-LANG['ca'] = """001 Felicitats per la teva nova feina
-002 Bona feina pel teu èxit
-003 Et desitjo èxit continuat
-004 Ho pots fer
-005 No t'hi rendeixis
-006 Continua així
-007 Tot anirà bé
-008 Crec en tu
-009 Ho aconseguiràs
-010 Tingues present la teva meta
-011 La feina dura sempre dona fruits
-012 Cada petit pas compta
-013 Estàs fent grans progressos
-014 Mantén una actitud positiva i pacient
-015 Els errors ajuden a créixer
-016 T'has sortit molt bé
-017 A més d'això
-018 D'altra banda
-019 Alhora
-020 A llarg termini
-021 A què et dediques
-022 Perdona, no he entès el teu nom
-023 Com s'escriu el teu nom
-024 Quant de temps fa que ets aquí
-025 Ha estat un plaer conèixer-te
-026 Gràcies per resoldre-ho tan ràpid
-027 No volia fer això
-028 Demanem disculpes sinceres per les molèsties
-029 Hi seré a temps
-030 Arribaré una mica tard
-031 Ajornem-ho per a la setmana vinent
-032 Se'ns acaba el temps
-033 Quin temps fa avui
-034 Quina temperatura fa ara
-035 Esperem que aclareixi aviat
-036 Quina és la previsió per demà
-037 Abriga't bé, fa fred fora
-038 Podria veure la carta, si us plau
-039 Prendré el pollastre a la graella
-040 Voldria un cafè per emportar
-041 Necessitem uns minuts més
-042 Puc tenir una caixa per emportar
-043 Podria tenir un rebut, si us plau
-044 Tinc una reserva a nom de
-045 Tens al·lèrgia a algun medicament
-046 Només miro, gràcies
-047 Em pots ajudar a trobar això
-048 Se'ns ha acabat la llet i el pa
-049 Cal una mica més de sal
-050 Fem una llista de la compra
-051 Necessito un quilo de tomàquets
-052 Voldria tornar aquest article
-053 Puc canviar-ho per una altra talla
-054 Això té garantia
-055 Llegim el contracte amb atenció
-056 Voldria un reemborsament complet
-057 Podem arribar a un acord
-058 I si ho provem així
-059 Posem-ho per escrit
-060 Parlem clarament de les condicions
-061 Podem trobar un punt mig
-062 Hi ha flexibilitat en el preu
-063 Revisem els detalls abans de signar
-064 Podem acordar un calendari
-065 Tanquem l'acord avui
-066 Aquesta jaqueta et queda molt bé
-067 On vas comprar aquestes sabates
-068 He de canviar-me de roba
-069 Teniu això en cotó
-070 Necessito un abric d'hivern càlid
-071 Intento mantenir-me en forma
-072 Intento menjar més sa
-073 La constància és clau per estar en forma
-074 Aquí tens el passaport i la targeta
-075 Voldria un seient de finestra, si us plau
-076 De quina porta surt el meu vol
-077 Quantes maletes factura
-078 Posa el telèfon en mode avió
-079 Quin és el motiu de la seva visita
-080 Voldria fer el check-in, si us plau"""
-LANG['hr'] = """001 Čestitam na novom poslu
-002 Bravo za tvoje postignuće
-003 Želim ti daljnji uspjeh
-004 Možeš ti to
-005 Ne odustaj
-006 Samo tako nastavi
-007 Sve će biti dobro
-008 Vjerujem u tebe
-009 Uspjet ćeš
-010 Drži cilj na umu
-011 Naporan rad se uvijek isplati
-012 Svaki mali korak se računa
-013 Napreduješ sjajno
-014 Zadrži pozitivan stav i strpljenje
-015 Pogreške pomažu da rasteš
-016 To je prošlo vrlo dobro
-017 Osim toga
-018 S druge strane
-019 U isto vrijeme
-020 Dugoročno
-021 Čime se baviš
-022 Oprosti, kako glasi tvoje ime
-023 Kako se piše tvoje ime
-024 Koliko dugo si ovdje
-025 Bilo je lijepo upoznati te
-026 Hvala što je ovo riješeno tako brzo
-027 Nije bila moja namjera
-028 Iskreno se ispričavamo zbog neugodnosti
-029 Bit ću tamo na vrijeme
-030 Malo ću zakasniti
-031 Odgodimo za sljedeći tjedan
-032 Ponestaje nam vremena
-033 Kakvo je vrijeme danas
-034 Koja je temperatura sada
-035 Nadajmo se da će se uskoro razvedriti
-036 Kakva je prognoza za sutra
-037 Obuci se toplo, vani je hladno
-038 Mogu li vidjeti jelovnik, molim
-039 Uzet ću piletinu s roštilja
-040 Kava za van, molim
-041 Treba nam još nekoliko minuta
-042 Mogu li dobiti kutiju za van
-043 Mogu li dobiti račun, molim
-044 Imam rezervaciju na ime
-045 Imaš li alergiju na neki lijek
-046 Samo razgledam, hvala
-047 Možeš li mi pomoći naći ovo
-048 Nestalo nam je mlijeka i kruha
-049 Treba još malo soli
-050 Napravimo popis za kupnju
-051 Treba mi kilogram rajčica
-052 Želim vratiti ovaj artikl
-053 Mogu li ovo zamijeniti za drugu veličinu
-054 Ima li ovo jamstvo
-055 Pažljivo pročitajmo ugovor
-056 Želim puni povrat
-057 Možemo li se dogovoriti
-058 Što ako probamo ovako
-059 Stavimo to na papir
-060 Jasno raspravimo uvjete
-061 Možemo li naći kompromis
-062 Ima li fleksibilnosti u cijeni
-063 Pregledajmo detalje prije potpisivanja
-064 Možemo li dogovoriti vremenski plan
-065 Završimo dogovor danas
-066 Ta jakna ti jako dobro stoji
-067 Gdje su kupljene te cipele
-068 Moram se presvući
-069 Imate li ovo u pamuku
-070 Treba mi topli zimski kaput
-071 Trudim se ostati u formi
-072 Trudim se zdravije jesti
-073 Dosljednost je ključ kondicije
-074 Evo moje putovnice i ukrcajne karte
-075 Želim sjedalo do prozora
-076 S kojih vrata polijeće moj let
-077 Koliko torbi prijavljujete
-078 Prebaci telefon u način rada u zrakoplovu
-079 Koja je svrha vašeg posjeta
-080 Želim se prijaviti"""
-LANG['sk'] = """001 Gratulujem k novej práci
-002 Skvelá práca
-003 Prajem ti ďalšie úspechy
-004 Dokážeš to
-005 Nevzdávaj sa
-006 Pokračuj tak ďalej
-007 Všetko dobre dopadne
-008 Verím ti
-009 Zvládneš to
-010 Maj na pamäti svoj cieľ
-011 Tvrdá práca sa vždy vyplatí
-012 Každý malý krok sa počíta
-013 Robíš veľké pokroky
-014 Zachovaj pozitívny postoj a trpezlivosť
-015 Chyby pomáhajú rásť
-016 Šlo ti to veľmi dobre
-017 Okrem toho
-018 Na druhej strane
-019 Zároveň
-020 Z dlhodobého hľadiska
-021 Čím sa živíš
-022 Prepáč, ako znie tvoje meno
-023 Ako sa píše tvoje meno
-024 Ako dlho tu si
-025 Bolo mi potešením ťa spoznať
-026 Ďakujem, že sa to vyriešilo tak rýchlo
-027 Nebolo to úmyselné
-028 Úprimne sa ospravedlňujeme za nepríjemnosti
-029 Budem tam načas
-030 Trochu sa oneskorím
-031 Presuňme to na budúci týždeň
-032 Dochádza nám čas
-033 Aké je dnes počasie
-034 Aká je teraz teplota
-035 Dúfam, že sa čoskoro vyjasní
-036 Aká je predpoveď na zajtra
-037 Obleč sa teplo, vonku je zima
-038 Môžem vidieť jedálny lístok
-039 Dám si grilované kura
-040 Kávu so sebou, prosím
-041 Potrebujeme ešte pár minút
-042 Môžem dostať krabicu so sebou
-043 Môžem dostať účtenku
-044 Mám rezerváciu na meno
-045 Máš alergiu na nejaké lieky
-046 Len sa pozerám, ďakujem
-047 Môžeš mi pomôcť nájsť toto
-048 Minulo sa nám mlieko a chlieb
-049 Treba ešte trochu soli
-050 Spíšme nákupný zoznam
-051 Potrebujem kilo paradajok
-052 Chcem vrátiť tento tovar
-053 Môžem to vymeniť za inú veľkosť
-054 Má to záruku
-055 Prečítajme si zmluvu pozorne
-056 Chcem plnú náhradu
-057 Môžeme sa dohodnúť
-058 Čo keby sme to skúsili takto
-059 Dajme to písomne
-060 Prejdime podmienky jasne
-061 Môžeme nájsť kompromis
-062 Je v cene nejaká flexibilita
-063 Skontrolujme detaily pred podpisom
-064 Môžeme sa dohodnúť na harmonograme
-065 Dokončime dohodu dnes
-066 Tá bunda ti veľmi pristane
-067
-068 Musím sa prezliecť
-069 Máte to z bavlny
-070 Potrebujem teplý zimný kabát
-071 Snažím sa udržať kondíciu
-072 Snažím sa jesť zdravšie
-073 Pravidelnosť je kľúčom ku kondícii
-074 Tu je môj pas a palubná vstupenka
-075 Poprosím miesto pri okne
-076 Z ktorej brány odlieta môj let
-077 Koľko batožín odbavujete
-078 Prepni telefón do režimu v lietadle
-079 Aký je účel vašej návštevy
-080 Poprosím odbavenie"""
-T = build(LANG, A, B)
+
+LANG, T = anchored(CODES, """
+congratulations on your new job=Selamat atas pekerjaan barumu|Tahniah atas pekerjaan baharu anda|Chúc mừng công việc mới|Felicitats per la teva nova feina|Čestitam na novom poslu|Gratulujem k novej práci
+well done on your achievement=Kerja bagus atas pencapaianmu|Syabas atas pencapaian anda|Làm tốt lắm với thành tích của bạn|Bona feina pel teu èxit|Bravo za tvoje postignuće|Skvelá práca
+wishing you continued success=Semoga sukses terus|Semoga terus berjaya|Chúc bạn tiếp tục thành công|Et desitjo èxit continuat|Želim ti daljnji uspjeh|Prajem ti ďalšie úspechy
+you can do it=Kamu pasti bisa|Anda pasti boleh|Bạn làm được mà|Ho pots fer|Možeš ti to|Dokážeš to
+do not give up=Jangan menyerah|Jangan berputus asa|Đừng bỏ cuộc|No t'hi rendeixis|Ne odustaj|Nevzdávaj sa
+keep up the good work=Teruskan kerja bagusnya|Teruskan usaha yang baik|Cứ tiếp tục như vậy|Continua així|Samo tako nastavi|Pokračuj tak ďalej
+everything will be alright=Semuanya akan baik-baik saja|Semuanya akan baik-baik sahaja|Mọi chuyện sẽ ổn thôi|Tot anirà bé|Sve će biti dobro|Všetko dobre dopadne
+I believe in you=Saya percaya padamu|Saya percaya pada anda|Tôi tin ở bạn|Crec en tu|Vjerujem u tebe|Verím ti
+you have got this=Kamu pasti bisa melakukannya|Anda pasti boleh melakukannya|Bạn sẽ làm được|Ho aconseguiràs|Uspjet ćeš|Zvládneš to
+stay focused on your goal=Tetap fokus pada tujuanmu|Kekal fokus pada matlamat anda|Hãy tập trung vào mục tiêu|Tingues present la teva meta|Drži cilj na umu|Maj na pamäti svoj cieľ
+hard work always pays off=Kerja keras selalu membuahkan hasil|Kerja keras sentiasa membuahkan hasil|Chăm chỉ luôn được đền đáp|La feina dura sempre dona fruits|Naporan rad se uvijek isplati|Tvrdá práca sa vždy vyplatí
+every small step counts=Setiap langkah kecil berarti|Setiap langkah kecil bermakna|Mỗi bước nhỏ đều có ý nghĩa|Cada petit pas compta|Svaki mali korak se računa|Každý malý krok sa počíta
+you are making great progress=Kamu membuat kemajuan besar|Anda mencapai kemajuan besar|Bạn đang tiến bộ rất nhiều|Estàs fent grans progressos|Napreduješ sjajno|Robíš veľké pokroky
+stay positive and patient=Tetaplah positif dan sabar|Kekal positif dan sabar|Hãy lạc quan và kiên nhẫn|Mantén una actitud positiva i pacient|Zadrži pozitivan stav i strpljenje|Zachovaj pozitívny postoj a trpezlivosť
+mistakes help you grow=Kesalahan membantumu berkembang|Kesilapan membantu anda berkembang|Sai lầm giúp bạn trưởng thành|Els errors ajuden a créixer|Pogreške pomažu da rasteš|Chyby pomáhajú rásť
+you handled that really well=Kamu menanganinya dengan sangat baik|Anda menanganinya dengan sangat baik|Bạn đã xử lý việc đó rất tốt|T'has sortit molt bé|To je prošlo vrlo dobro|Šlo ti to veľmi dobre
+in addition to that=Selain itu|Selain itu|Ngoài ra|A més d'això|Osim toga|Okrem toho
+on the other hand=Di sisi lain|Dari sudut lain|Mặt khác|D'altra banda|S druge strane|Na druhej strane
+at the same time=Pada saat yang sama|Pada masa yang sama|Đồng thời|Alhora|U isto vrijeme|Zároveň
+in the long run=Dalam jangka panjang|Dalam jangka panjang|Về lâu dài|A llarg termini|Dugoročno|Z dlhodobého hľadiska
+what do you do for a living=Apa pekerjaanmu|Apakah pekerjaan anda|Bạn làm nghề gì|A què et dediques|Čime se baviš|Čím sa živíš
+sorry, I did not catch your name=Maaf, saya tidak menangkap namamu|Maaf, saya tidak dengar nama anda|Xin lỗi, tôi chưa nghe rõ tên bạn|Perdona, no he entès el teu nom|Oprosti, kako glasi tvoje ime|Prepáč, ako znie tvoje meno
+how do you spell your name=Bagaimana mengeja namamu|Bagaimana mengeja nama anda|Tên bạn đánh vần thế nào|Com s'escriu el teu nom|Kako se piše tvoje ime|Ako sa píše tvoje meno
+how long have you been here=Sudah berapa lama kamu di sini|Sudah berapa lama anda di sini|Bạn ở đây được bao lâu rồi|Quant de temps fa que ets aquí|Koliko dugo si ovdje|Ako dlho tu si
+it was a pleasure meeting you=Senang bertemu denganmu|Gembira bertemu anda|Rất vui được gặp bạn|Ha estat un plaer conèixer-te|Bilo je lijepo upoznati te|Bolo mi potešením ťa spoznať
+thank you for resolving this so quickly=Terima kasih sudah menyelesaikannya dengan cepat|Terima kasih kerana cepat selesaikannya|Cảm ơn bạn đã giải quyết nhanh như vậy|Gràcies per resoldre-ho tan ràpid|Hvala što je ovo riješeno tako brzo|Ďakujem, že sa to vyriešilo tak rýchlo
+I did not mean to do that=Saya tidak bermaksud begitu|Saya tidak berniat begitu|Tôi không cố ý làm vậy|No volia fer això|Nije bila moja namjera|Nebolo to úmyselné
+we sincerely apologize for the inconvenience=Mohon maaf atas ketidaknyamanannya|Kami mohon maaf atas kesulitan ini|Chúng tôi chân thành xin lỗi vì sự bất tiện|Demanem disculpes sinceres per les molèsties|Iskreno se ispričavamo zbog neugodnosti|Úprimne sa ospravedlňujeme za nepríjemnosti
+I will be there on time=Saya akan tiba tepat waktu|Saya akan tiba tepat pada masanya|Tôi sẽ có mặt đúng giờ|Hi seré a temps|Bit ću tamo na vrijeme|Budem tam načas
+I am running a bit late=Saya akan sedikit terlambat|Saya akan lewat sedikit|Tôi sẽ đến muộn một chút|Arribaré una mica tard|Malo ću zakasniti|Trochu sa oneskorím
+let us reschedule for next week=Mari jadwalkan ulang ke minggu depan|Mari jadualkan semula ke minggu depan|Hãy dời sang tuần sau|Ajornem-ho per a la setmana vinent|Odgodimo za sljedeći tjedan|Presuňme to na budúci týždeň
+we are running out of time=Waktu kita hampir habis|Masa kita hampir habis|Chúng ta sắp hết thời gian|Se'ns acaba el temps|Ponestaje nam vremena|Dochádza nám čas
+what is the weather like today=Bagaimana cuaca hari ini|Bagaimana cuaca hari ini|Hôm nay thời tiết thế nào|Quin temps fa avui|Kakvo je vrijeme danas|Aké je dnes počasie
+what is the temperature right now=Berapa suhu sekarang|Berapakah suhu sekarang|Bây giờ nhiệt độ bao nhiêu|Quina temperatura fa ara|Koja je temperatura sada|Aká je teraz teplota
+hopefully, it will clear up soon=Semoga segera cerah|Semoga cuaca cerah tidak lama lagi|Hy vọng trời sớm quang đãng|Esperem que aclareixi aviat|Nadajmo se da će se uskoro razvedriti|Dúfam, že sa čoskoro vyjasní
+what is the forecast for tomorrow=Bagaimana prakiraan untuk besok|Bagaimana ramalan untuk esok|Dự báo ngày mai thế nào|Quina és la previsió per demà|Kakva je prognoza za sutra|Aká je predpoveď na zajtra
+dress warmly, it is cold outside=Pakai baju hangat, di luar dingin|Pakai pakaian tebal, di luar sejuk|Hãy mặc ấm, bên ngoài lạnh|Abriga't bé, fa fred fora|Obuci se toplo, vani je hladno|Obleč sa teplo, vonku je zima
+could I see the menu, please=Bolehkah saya melihat menunya|Boleh saya lihat menu|Cho tôi xem thực đơn được không|Podria veure la carta, si us plau|Mogu li vidjeti jelovnik, molim|Môžem vidieť jedálny lístok
+I will have the grilled chicken=Saya pesan ayam panggang|Saya pesan ayam panggang|Tôi gọi gà nướng|Prendré el pollastre a la graella|Uzet ću piletinu s roštilja|Dám si grilované kura
+I would like a coffee to go=Saya mau kopi untuk dibawa pulang|Saya mahu kopi bungkus|Tôi muốn một ly cà phê mang đi|Voldria un cafè per emportar|Kava za van, molim|Kávu so sebou, prosím
+we need a few more minutes=Kami butuh beberapa menit lagi|Kami perlukan beberapa minit lagi|Chúng tôi cần thêm vài phút|Necessitem uns minuts més|Treba nam još nekoliko minuta|Potrebujeme ešte pár minút
+can I get a takeaway box=Bolehkah saya minta kotak untuk dibawa pulang|Boleh saya dapat kotak bungkus|Cho tôi hộp mang về được không|Puc tenir una caixa per emportar|Mogu li dobiti kutiju za van|Môžem dostať krabicu so sebou
+could I have a receipt, please=Bolehkah saya minta struknya|Boleh saya dapat resit|Cho tôi hóa đơn được không|Podria tenir un rebut, si us plau|Mogu li dobiti račun, molim|Môžem dostať účtenku
+I have a reservation under the name=Saya punya reservasi atas nama|Saya ada tempahan atas nama|Tôi đã đặt chỗ với tên|Tinc una reserva a nom de|Imam rezervaciju na ime|Mám rezerváciu na meno
+are you allergic to any medication=Apakah kamu alergi terhadap obat tertentu|Adakah anda alah terhadap sebarang ubat|Bạn có dị ứng thuốc nào không|Tens al·lèrgia a algun medicament|Imaš li alergiju na neki lijek|Máš alergiu na nejaké lieky
+I am just looking, thank you=Saya hanya melihat-lihat, terima kasih|Saya hanya melihat-lihat, terima kasih|Tôi chỉ xem thôi, cảm ơn|Només miro, gràcies|Samo razgledam, hvala|Len sa pozerám, ďakujem
+can you help me find this=Bisakah kamu membantu saya mencari ini|Bolehkah anda bantu saya cari ini|Bạn giúp tôi tìm cái này được không|Em pots ajudar a trobar això|Možeš li mi pomoći naći ovo|Môžeš mi pomôcť nájsť toto
+we are out of milk and bread=Susu dan roti kami habis|Susu dan roti kami sudah habis|Hết sữa và bánh mì rồi|Se'ns ha acabat la llet i el pa|Nestalo nam je mlijeka i kruha|Minulo sa nám mlieko a chlieb
+it needs a little more salt=Perlu sedikit garam lagi|Perlu garam sedikit lagi|Cần thêm một chút muối|Cal una mica més de sal|Treba još malo soli|Treba ešte trochu soli
+let us make a grocery list=Mari buat daftar belanja|Mari buat senarai membeli-belah|Hãy lập danh sách mua sắm|Fem una llista de la compra|Napravimo popis za kupnju|Spíšme nákupný zoznam
+I need a kilo of tomatoes=Saya butuh satu kilo tomat|Saya perlukan sekilo tomato|Tôi cần một ký cà chua|Necessito un quilo de tomàquets|Treba mi kilogram rajčica|Potrebujem kilo paradajok
+I would like to return this item=Saya ingin mengembalikan barang ini|Saya mahu memulangkan barang ini|Tôi muốn trả lại món này|Voldria tornar aquest article|Želim vratiti ovaj artikl|Chcem vrátiť tento tovar
+can I exchange this for another size=Bisakah saya menukar ini dengan ukuran lain|Boleh saya tukar kepada saiz lain|Tôi đổi sang cỡ khác được không|Puc canviar-ho per una altra talla|Mogu li ovo zamijeniti za drugu veličinu|Môžem to vymeniť za inú veľkosť
+does this come with a warranty=Apakah ini bergaransi|Adakah ini ada jaminan|Cái này có bảo hành không|Això té garantia|Ima li ovo jamstvo|Má to záruku
+let us read the contract carefully=Mari baca kontraknya dengan cermat|Mari baca kontrak dengan teliti|Hãy đọc kỹ hợp đồng|Llegim el contracte amb atenció|Pažljivo pročitajmo ugovor|Prečítajme si zmluvu pozorne
+I would like a full refund=Saya ingin pengembalian dana penuh|Saya mahu bayaran balik penuh|Tôi muốn được hoàn lại toàn bộ|Voldria un reemborsament complet|Želim puni povrat|Chcem plnú náhradu
+can we work out a deal=Bisakah kita mencapai kesepakatan|Bolehkah kita capai persetujuan|Chúng ta thỏa thuận được không|Podem arribar a un acord|Možemo li se dogovoriti|Môžeme sa dohodnúť
+what if we try it this way=Bagaimana kalau kita coba cara ini|Bagaimana kalau kita cuba cara ini|Nếu thử cách này thì sao|I si ho provem així|Što ako probamo ovako|Čo keby sme to skúsili takto
+let us put it in writing=Mari tuliskan hal ini|Mari tuliskan perkara ini|Hãy ghi lại bằng văn bản|Posem-ho per escrit|Stavimo to na papir|Dajme to písomne
+let us discuss the terms clearly=Mari bahas ketentuannya dengan jelas|Mari bincang syaratnya dengan jelas|Hãy bàn rõ các điều khoản|Parlem clarament de les condicions|Jasno raspravimo uvjete|Prejdime podmienky jasne
+can we find a middle ground=Bisakah kita menemukan jalan tengah|Bolehkah kita cari jalan tengah|Chúng ta tìm giải pháp trung gian được không|Podem trobar un punt mig|Možemo li naći kompromis|Môžeme nájsť kompromis
+is there any flexibility on the price=Apakah harganya bisa ditawar|Adakah harga boleh dirunding|Giá có thương lượng được không|Hi ha flexibilitat en el preu|Ima li fleksibilnosti u cijeni|Je v cene nejaká flexibilita
+let us review the details before signing=Mari tinjau detailnya sebelum menandatangani|Mari semak butirannya sebelum menandatangani|Hãy xem lại chi tiết trước khi ký|Revisem els detalls abans de signar|Pregledajmo detalje prije potpisivanja|Skontrolujme detaily pred podpisom
+can we agree on a timeline=Bisakah kita sepakati jadwalnya|Bolehkah kita bersetuju tentang jadual|Chúng ta thống nhất mốc thời gian được không|Podem acordar un calendari|Možemo li dogovoriti vremenski plan|Môžeme sa dohodnúť na harmonograme
+let us finalize the agreement today=Mari selesaikan kesepakatan hari ini|Mari muktamadkan perjanjian hari ini|Hãy hoàn tất thỏa thuận hôm nay|Tanquem l'acord avui|Završimo dogovor danas|Dokončime dohodu dnes
+that jacket looks great on you=Jaket itu sangat cocok untukmu|Jaket itu sangat sesuai dengan anda|Chiếc áo khoác đó rất hợp với bạn|Aquesta jaqueta et queda molt bé|Ta jakna ti jako dobro stoji|Tá bunda ti veľmi pristane
+where did you get those shoes=Di mana kamu membeli sepatu itu|Di mana anda beli kasut itu|Bạn mua đôi giày đó ở đâu|On vas comprar aquestes sabates|Gdje su kupljene te cipele|
+I need to change my clothes=Saya perlu berganti pakaian|Saya perlu menukar pakaian|Tôi cần thay quần áo|He de canviar-me de roba|Moram se presvući|Musím sa prezliecť
+do you have this in cotton=Apakah ada yang berbahan katun|Adakah ada yang diperbuat daripada kapas|Cái này có loại cotton không|Teniu això en cotó|Imate li ovo u pamuku|Máte to z bavlny
+I need a warm winter coat=Saya butuh mantel musim dingin yang hangat|Saya perlukan kot musim sejuk yang hangat|Tôi cần một chiếc áo khoác mùa đông ấm|Necessito un abric d'hivern càlid|Treba mi topli zimski kaput|Potrebujem teplý zimný kabát
+I am trying to stay in shape=Saya berusaha menjaga kebugaran|Saya cuba kekal cergas|Tôi đang cố giữ dáng|Intento mantenir-me en forma|Trudim se ostati u formi|Snažím sa udržať kondíciu
+I am trying to eat healthier=Saya berusaha makan lebih sehat|Saya cuba makan dengan lebih sihat|Tôi đang cố ăn uống lành mạnh hơn|Intento menjar més sa|Trudim se zdravije jesti|Snažím sa jesť zdravšie
+consistency is the key to fitness=Konsistensi adalah kunci kebugaran|Konsistensi ialah kunci kecergasan|Kiên trì là chìa khóa của sức khỏe|La constància és clau per estar en forma|Dosljednost je ključ kondicije|Pravidelnosť je kľúčom ku kondícii
+here is my passport and boarding pass=Ini paspor dan boarding pass saya|Ini pasport dan pas masuk pesawat saya|Đây là hộ chiếu và thẻ lên máy bay của tôi|Aquí tens el passaport i la targeta|Evo moje putovnice i ukrcajne karte|Tu je môj pas a palubná vstupenka
+I would like a window seat, please=Saya ingin kursi dekat jendela|Saya mahu tempat duduk tepi tingkap|Tôi muốn ghế gần cửa sổ|Voldria un seient de finestra, si us plau|Želim sjedalo do prozora|Poprosím miesto pri okne
+which gate does my flight leave from=Penerbangan saya berangkat dari gerbang mana|Penerbangan saya berlepas dari pintu mana|Chuyến bay của tôi khởi hành từ cổng nào|De quina porta surt el meu vol|S kojih vrata polijeće moj let|Z ktorej brány odlieta môj let
+how many bags are you checking=Berapa tas yang akan Anda daftarkan|Berapa beg yang anda daftarkan|Bạn ký gửi mấy túi|Quantes maletes factura|Koliko torbi prijavljujete|Koľko batožín odbavujete
+put your phone on airplane mode=Ubah ponselmu ke mode pesawat|Tukar telefon anda ke mod pesawat|Hãy bật chế độ máy bay trên điện thoại|Posa el telèfon en mode avió|Prebaci telefon u način rada u zrakoplovu|Prepni telefón do režimu v lietadle
+what is the purpose of your visit=Apa tujuan kunjungan Anda|Apakah tujuan lawatan anda|Mục đích chuyến thăm của bạn là gì|Quin és el motiu de la seva visita|Koja je svrha vašeg posjeta|Aký je účel vašej návštevy
+I would like to check in, please=Saya ingin check-in|Saya mahu mendaftar masuk|Tôi muốn làm thủ tục lên máy bay|Voldria fer el check-in, si us plau|Želim se prijaviti|Poprosím odbavenie
+""", build, A, B)

@@ -1,727 +1,89 @@
-"""Phrases batch 140 (wave 7 catch-up, slice 80:160): lt lv et af gl bs sq mk be. Index-checked; gender-neutral wording; blank = unsure."""
+"""Phrases batch 140 (wave 7 catch-up, slice 80:160): lt lv et af gl bs sq mk be. Keyed by English; gender-neutral wording; blank = unsure."""
+from phrase_columns import anchored
 from w7 import build
 A, B = 80, 160
 CODES = ['lt', 'lv', 'et', 'af', 'gl', 'bs', 'sq', 'mk', 'be']
 SCRIPT = {'lt': 'Latn', 'lv': 'Latn', 'et': 'Latn', 'af': 'Latn', 'gl': 'Latn', 'bs': 'Latn', 'sq': 'Latn', 'mk': 'Cyrl', 'be': 'Cyrl'}
-LANG = {}
-LANG['lt'] = """001 Negaliu valgyti pieno produktų
-002 Ar galite paruošti be aliejaus
-003 Aš to neužsakiau
-004 Ar aptarnavimas įskaičiuotas
-005 Ar galime mokėti atskirai
-006 Maistas buvo šaltas
-007 Perduokite komplimentus šefui
-008 Aš pasiklydau
-009 Ar gali parodyti žemėlapyje
-010 Ar tai pasiekiama pėsčiomis
-011 Kuria kryptimi centras
-012 Ar galite nurodyti kelią į
-013 Ar ši vieta laisva
-014 Kuris autobusas važiuoja į
-015 Prašau nuvežti šiuo adresu
-016 Kelintą valandą išvyksta traukinys
-017 Ar šis traukinys sustoja
-018 Norėčiau bilieto į abi puses
-019 Praleidome persėdimą
-020 Ar galėtumėte pranešti, kai atvyksime
-021 Kur išlaipinimo vartai
-022 Mano skrydis vėluoja
-023 Neturiu ką deklaruoti
-024 Kur bagažo atsiėmimas
-025 Kelintą valandą įlaipinimas
-026 Turiu jungiamąjį skrydį
-027 Turiu pakeisti skrydį
-028 Esu darbe
-029 Ar galime pasikalbėti vėliau
-030 Turiu susitikimą
-031 Dabar turiu daug darbo
-032 Terminas rytoj
-033 Ar galite atsiųsti failą
-034 Atsiųsiu laišką
-035 Suplanuokime susitikimą
-036 Man reikia daugiau laiko
-037 Netrukus jums atsakysiu
-038 Ar visi mane girdi
-039 Turiu klausimą
-040 Pradėkime susitikimą
-041 Prašau, žiūrėkite pridėtą ataskaitą
-042 Ačiū, kad prisijungėte
-043 Leiskite apibendrinti pagrindinius punktus
-044 Mielai išgirsiu jūsų nuomonę
-045 Norėčiau atkreipti dėmesį į
-046 Pereikime prie kito punkto
-047 Kaip tai rašoma
-048 Kaip tai pasakyti angliškai
-049 Ar galite paaiškinti dar kartą
-050 Turiu klausimą dėl namų darbų
-051 Ar galiu išeiti iš kambario
-052 Ar galite pateikti pavyzdį
-053 Aš mokausi
-054 Nedaug kalbu
-055 Ar galite tai užrašyti
-056 Ar kas nors kalba mano kalba
-057 Pataisykite mane, jei suklysiu
-058 Atsiprašau, mano tarimas dar nėra geras
-059 Svaigsta galva
-060 Kosiu
-061 Tai trunka jau dvi dienas
-062 Pastaruoju metu jaučiu nuovargį
-063 Ar galite duoti kažko nuo skausmo
-064 Turiu vizitą
-065 Man reikia vaistų
-066 Kur vaistinė
-067 Kaip dažnai vartoti
-068 Ar turėčiau ilsėtis
-069 Ar yra šalutinių poveikių
-070 Ar reikia recepto
-071 Ar galite paaiškinti gydymą
-072 Kiek užtruks pasveikti
-073 Mano krepšį pavogė
-074 Pamečiau pasą
-075 Kažkam reikia medicininės pagalbos
-076 Turiu pranešti apie avariją
-077 Labas, kas čia
-078 Prašau palaukti
-079 Ar galiu kalbėti su
-080 Ar galite kalbėti garsiau"""
-LANG['lv'] = """001 Es nevaru ēst piena produktus
-002 Vai varat pagatavot bez eļļas
-003 Tas nav tas, ko pasūtīju
-004 Vai apkalpošana ir iekļauta
-005 Vai varam maksāt atsevišķi
-006 Ēdiens bija auksts
-007 Lūdzu, nododiet komplimentus šefpavāram
-008 Es esmu apmaldījies
-009 Vai vari parādīt kartē
-010 Vai tas ir sasniedzams kājām
-011 Kurā virzienā ir centrs
-012 Vai varat pateikt ceļu uz
-013 Vai šī vieta ir brīva
-014 Kurš autobuss iet uz
-015 Lūdzu, aizvediet mani uz šo adresi
-016 Cikos atiet vilciens
-017 Vai šis vilciens apstājas
-018 Vēlos biļeti turp un atpakaļ
-019 Nokavējām pārsēšanos
-020 Vai varētu pateikt, kad ieradīsimies
-021 Kur ir izeja uz lidmašīnu
-022 Mans lidojums ir aizkavēts
-023 Man nav ko deklarēt
-024 Kur ir bagāžas izdošana
-025 Cikos sākas iekāpšana
-026 Man ir savienojuma lidojums
-027 Man jāmaina lidojums
-028 Esmu darbā
-029 Vai varam parunāt vēlāk
-030 Man ir sanāksme
-031 Šobrīd man ir daudz darāmā
-032 Termiņš ir rīt
-033 Vai varat atsūtīt failu
-034 Atsūtīšu e-pastu
-035 Ieplānosim sanāksmi
-036 Man vajag vairāk laika
-037 Drīz jums atbildēšu
-038 Vai visi mani dzird
-039 Man ir jautājums
-040 Sāksim sanāksmi
-041 Lūdzu, skatiet pievienoto atskaiti
-042 Paldies, ka pievienojāties
-043 Ļaujiet apkopot galvenos punktus
-044 Priecāšos par jūsu atsauksmēm
-045 Vēlos vērst uzmanību uz
-046 Pāriesim pie nākamā punkta
-047 Kā to raksta
-048 Kā to pateikt angliski
-049 Vai varat paskaidrot vēlreiz
-050 Man ir jautājums par mājasdarbu
-051 Vai drīkstu iziet no telpas
-052 Vai varat dot piemēru
-053 Es mācos
-054 Nerunāju daudz
-055 Vai varat to pierakstīt
-056 Vai ir kāds, kas runā manā valodā
-057 Lūdzu, izlabojiet mani, ja kļūdos
-058 Atvainojiet, mana izruna vēl nav laba
-059 Man reibst galva
-060 Man ir klepus
-061 Tas ir jau divas dienas
-062 Pēdējā laikā jūtu nogurumu
-063 Vai varat iedot kaut ko pret sāpēm
-064 Man ir pieraksts
-065 Man vajag zāles
-066 Kur ir aptieka
-067 Cik bieži jālieto
-068 Vai man jāatpūšas
-069 Vai ir blakusefekti
-070 Vai vajag recepti
-071 Vai varat paskaidrot ārstēšanu
-072 Cik ilgi jāatveseļojas
-073 Man nozaga somu
-074 Pazaudēju pasi
-075 Kādam vajag medicīnisku palīdzību
-076 Man jāziņo par avāriju
-077 Sveiki, kas tur
-078 Lūdzu, uzgaidiet
-079 Vai varu runāt ar
-080 Vai varat runāt skaļāk"""
-LANG['et'] = """001 Ma ei saa piimatooteid süüa
-002 Kas saate selle ilma õlita valmistada
-003 See pole see, mida ma tellisin
-004 Kas teenindus on hinna sees
-005 Kas saame eraldi maksta
-006 Toit oli külm
-007 Palun andke minu komplimendid kokale
-008 Olen eksinud
-009 Kas näitad kaardil
-010 Kas see on jalutuskäigu kaugusel
-011 Mis suunas kesklinn on
-012 Kas saate mulle teed juhatada
-013 Kas see koht on vaba
-014 Mis buss sõidab
-015 Palun viige mind sellele aadressile
-016 Mis kell rong väljub
-017 Kas see rong peatub
-018 Soovin edasi-tagasi piletit
-019 Jäime ülesõidust maha
-020 Kas annate teada, kui kohale jõuame
-021 Kus on väljumisvärav
-022 Mu lend hilineb
-023 Mul pole midagi deklareerida
-024 Kus on pagasi väljastus
-025 Mis kell algab pardalemineks
-026 Mul on ühendav lend
-027 Pean oma lendu muutma
-028 Olen tööl
-029 Kas räägime hiljem
-030 Mul on koosolek
-031 Olen praegu hõivatud
-032 Tähtaeg on homme
-033 Kas saadate mulle faili
-034 Saadan teile e-kirja
-035 Paneme koosoleku paika
-036 Vajan selle lõpetamiseks rohkem aega
-037 Vastan teile peagi
-038 Kas kõik kuulevad mind
-039 Mul on küsimus
-040 Alustame koosolekut
-041 Palun vaadake lisatud aruannet
-042 Aitäh, et meiega liitusite
-043 Võtan peamised punktid kokku
-044 Ootan hea meelega teie tagasisidet
-045 Juhin teie tähelepanu
-046 Liigume järgmise punkti juurde
-047 Kuidas seda kirjutatakse
-048 Kuidas seda inglise keeles öelda
-049 Kas selgitaksite uuesti
-050 Mul on küsimus kodutöö kohta
-051 Kas tohin toast välja minna
-052 Kas annate näite
-053 Ma õpin
-054 Räägin vähe
-055 Kas kirjutaksite selle üles
-056 Kas on kedagi, kes räägib minu keelt
-057 Palun parandage mind, kui eksin
-058 Vabandust, mu hääldus pole veel hea
-059 Mul on pea ringi
-060 Mul on köha
-061 See on kestnud kaks päeva
-062 Viimasel ajal olen väsinud
-063 Kas saate midagi valu vastu anda
-064 Mul on aeg broneeritud
-065 Mul on ravimeid vaja
-066 Kus on apteek
-067 Kui tihti seda võtta
-068 Kas ma peaksin puhkama
-069 Kas on kõrvaltoimeid
-070 Kas on retsepti vaja
-071 Kas selgitaksite ravi
-072 Kui kaua paranemine aega võtab
-073 Mu kott varastati
-074 Kaotasin passi
-075 Kellelgi on meditsiinilist abi vaja
-076 Pean teatama õnnetusest
-077 Tere, kes seal on
-078 Palun oodake
-079 Kas ma saaksin rääkida
-080 Kas räägiksite valjemini"""
-LANG['af'] = """001 Ek kan nie suiwel eet nie
-002 Kan jy dit sonder olie voorberei
-003 Dit is nie wat bestel is nie
-004 Is diens ingesluit
-005 Kan ons apart betaal
-006 Die maaltyd was koud
-007 Gee asseblief my komplimente aan die sjef
-008 Ek het my pad verloor
-009 Kan jy my op die kaart wys
-010 Is dit op loopafstand
-011 Watter kant is die middestad
-012 Kan jy my die pad na wys
-013 Is hierdie sitplek vry
-014 Watter bus gaan na
-015 Neem my asseblief na hierdie adres
-016 Hoe laat vertrek die trein
-017 Stop hierdie trein by
-018 Ek wil 'n retoerkaartjie hê
-019 Ons het ons aansluiting gemis
-020 Laat weet my as ons aankom
-021 Waar is die hek
-022 My vlug is vertraag
-023 Ek het niks om te verklaar nie
-024 Waar is die bagasie-opeising
-025 Hoe laat begin boarding
-026 Ek het 'n aansluitingsvlug
-027 Ek moet my vlug verander
-028 Ek is by die werk
-029 Kan ons later praat
-030 Ek het 'n vergadering
-031 Ek het nou baie werk
-032 Die sperdatum is môre
-033 Kan jy die lêer vir my stuur
-034 Ek sal vir jou 'n e-pos stuur
-035 Kom ons skeduleer 'n vergadering
-036 Ek het meer tyd nodig
-037 Ek kom gou by jou terug
-038 Kan almal my hoor
-039 Ek het 'n vraag
-040 Kom ons begin die vergadering
-041 Sien asseblief die verslag aangeheg
-042 Dankie dat julle by ons aangesluit het
-043 Laat ek die hoofpunte opsom
-044 Ek sal jou terugvoer verwelkom
-045 Ek wil jou aandag vestig op
-046 Kom ons gaan na die volgende punt
-047 Hoe skryf jy dit
-048 Hoe sê jy dit in Engels
-049 Kan jy dit weer verduidelik
-050 Ek het 'n vraag oor die huiswerk
-051 Mag ek die kamer verlaat
-052 Kan jy vir my 'n voorbeeld gee
-053 Ek leer
-054 Ek praat nie veel nie
-055 Kan jy dit neerskryf
-056 Is daar iemand wat my taal praat
-057 Verbeter my as ek foute maak
-058 Jammer, my uitspraak is nog swak
-059 Ek voel duiselig
-060 Ek het 'n hoes
-061 Dit is al twee dae so
-062 Ek voel onlangs moeg
-063 Het jy iets vir pyn
-064 Ek het 'n afspraak
-065 Ek het medisyne nodig
-066 Waar is die apteek
-067 Hoe dikwels moet ek dit neem
-068 Moet ek rus
-069 Is daar newe-effekte
-070 Het ek 'n voorskrif nodig
-071 Kan jy die behandeling verduidelik
-072 Hoe lank sal herstel neem
-073 My sak is gesteel
-074 Ek het my paspoort verloor
-075 Iemand het mediese hulp nodig
-076 Ek moet 'n ongeluk rapporteer
-077 Hallo, wie is dit
-078 Wag asseblief
-079 Kan ek met ... praat
-080 Kan jy harder praat"""
-LANG['gl'] = """001 Non podo comer lácteos
-002 Podería prepararo sen aceite
-003 Isto non é o que pedín
-004 O servizo está incluído
-005 Podemos pagar por separado
-006 A comida estaba fría
-007 Dea os meus parabéns ao cociñeiro
-008 Perdín o rumbo
-009 Podes amosarmo no mapa
-010 Está a distancia a pé
-011 Cara a onde está o centro
-012 Podería dicirme como chegar a
-013 Está libre este asento
-014 Que autobús vai a
-015 Lévame a este enderezo, por favor
-016 A que hora sae o tren
-017 Para este tren en
-018 Quero un billete de ida e volta
-019 Perdemos a conexión
-020 Poderíame avisar cando cheguemos
-021 Onde está a porta de embarque
-022 O meu voo está atrasado
-023 Non teño nada que declarar
-024 Onde está a recollida de equipaxe
-025 A que hora é o embarque
-026 Teño un voo de conexión
-027 Necesito cambiar o meu voo
-028 Estou no traballo
-029 Falamos máis tarde
-030 Teño unha reunión
-031 Agora teño moito traballo
-032 O prazo é mañá
-033 Podería enviarme o ficheiro
-034 Enviareille un correo
-035 Programemos unha reunión
-036 Necesito máis tempo para rematar isto
-037 Respondereille en breve
-038 Todos me escoitan
-039 Teño unha pregunta
-040 Comecemos a reunión
-041 Consulte o informe adxunto
-042 Grazas por unirvos a nós
-043 Resumo os puntos principais
-044 Agradeceríame a súa opinión
-045 Chamo a súa atención sobre
-046 Pasemos ao seguinte punto
-047 Como se escribe
-048 Como se di isto en inglés
-049 Podería explicalo de novo
-050 Teño unha pregunta sobre os deberes
-051 Podo saír da sala
-052 Podería poñer un exemplo
-053 Estou en aprendizaxe
-054 Falo pouco
-055 Podería escribilo
-056 Hai alguén que fale o meu idioma
-057 Corríxame se me equivoco
-058 Perdón, a pronuncia aínda non é boa
-059 Teño mareos
-060 Teño tose
-061 Levo así dous días
-062 Últimamente síntome canso
-063 Podería darme algo para a dor
-064 Teño unha cita
-065 Necesito medicamento
-066 Onde está a farmacia
-067 Con que frecuencia debo tomalo
-068 Debo descansar
-069 Hai efectos secundarios
-070 Necesito receita
-071 Podería explicar o tratamento
-072 Canto tardará a recuperación
-073 Roubáronme a bolsa
-074 Perdín o pasaporte
-075 Alguén necesita axuda médica
-076 Teño que informar dun accidente
-077 Ola, quen é
-078 Agarde, por favor
-079 Podo falar con
-080 Podería falar máis alto"""
-LANG['bs'] = """001 Ne mogu jesti mliječne proizvode
-002 Možete li pripremiti bez ulja
-003 Ovo nije naručeno
-004 Je li usluga uključena
-005 Možemo li platiti odvojeno
-006 Obrok je bio hladan
-007 Prenesite komplimente kuharu
-008 Izgubila mi se orijentacija
-009 Možeš li mi pokazati na karti
-010 Je li na pješačkoj udaljenosti
-011 Gdje je centar
-012 Možete li mi reći put do
-013 Je li ovo mjesto slobodno
-014 Koji autobus ide do
-015 Molim odvezite me na ovu adresu
-016 U koliko sati polazi voz
-017 Staje li ovaj voz u
-018 Želim povratnu kartu
-019 Propustili smo vezu
-020 Možete li mi javiti kad stignemo
-021 Gdje je izlaz
-022 Moj let kasni
-023 Nemam šta prijaviti
-024 Gdje je preuzimanje prtljaga
-025 U koliko sati je ukrcavanje
-026 Imam povezani let
-027 Moram promijeniti let
-028 Na poslu sam
-029 Možemo li razgovarati kasnije
-030 Imam sastanak
-031 Trenutno imam puno posla
-032 Rok je sutra
-033 Možete li mi poslati datoteku
-034 Poslat ću vam mejl
-035 Zakažimo sastanak
-036 Treba mi više vremena
-037 Uskoro ću vam se javiti
-038 Čuju li me svi
-039 Imam pitanje
-040 Počnimo sastanak
-041 Molim pogledajte priloženi izvještaj
-042 Hvala što ste nam se pridružili
-043 Dozvolite da sumiram glavne tačke
-044 Rado ću čuti vaše povratne informacije
-045 Želim skrenuti pažnju na
-046 Pređimo na sljedeću tačku
-047 Kako se to piše
-048 Kako se ovo kaže na engleskom
-049 Možete li objasniti ponovo
-050 Imam pitanje o zadaći
-051 Mogu li napustiti prostoriju
-052 Možete li dati primjer
-053 Učim
-054 Ne govorim mnogo
-055 Možete li to zapisati
-056 Ima li neko ko govori moj jezik
-057 Ispravite me ako pogriješim
-058 Izvinite, moj izgovor još nije dobar
-059 Vrti mi se u glavi
-060 Kašljem
-061 Ovako je već dva dana
-062 U posljednje vrijeme osjećam umor
-063 Možete li mi dati nešto protiv bolova
-064 Imam termin
-065 Trebaju mi lijekovi
-066 Gdje je apoteka
-067 Koliko često to uzimati
-068 Trebam li se odmarati
-069 Ima li nuspojava
-070 Treba li mi recept
-071 Možete li objasniti liječenje
-072 Koliko će trajati oporavak
-073 Ukrali su mi torbu
-074 Izgubio sam pasoš
-075 Nekome treba medicinska pomoć
-076 Moram prijaviti nesreću
-077 Halo, ko je to
-078 Molim sačekajte
-079 Mogu li govoriti sa
-080 Možete li govoriti glasnije"""
-LANG['sq'] = """001 Nuk mund të ha qumësht
-002 A mund ta përgatitni pa vaj
-003 Kjo nuk është ajo që porosita
-004 A është shërbimi i përfshirë
-005 A mund të paguajmë veç e veç
-006 Ushqimi ishte i ftohtë
-007 Ju lutem, jepini komplimentet kuzhinierit
-008 Kam humbur rrugën
-009 A mund të më tregosh në hartë
-010 A është në distancë këmbësore
-011 Nga është qendra
-012 A mund të më drejtoni te
-013 A është i lirë ky vend
-014 Cili autobus shkon te
-015 Ju lutem, më çoni në këtë adresë
-016 Në ç'orë niset treni
-017 A ndalon ky tren te
-018 Dua një biletë vajtje-ardhje
-019 E humbëm lidhjen
-020 Më njoftoni kur të mbërrijmë
-021 Ku është porta
-022 Fluturimi im ka vonuar
-023 Nuk kam gjë për të deklaruar
-024 Ku është marrja e bagazheve
-025 Në ç'orë është hipja
-026 Kam një fluturim lidhës
-027 Duhet ta ndryshoj fluturimin
-028 Jam në punë
-029 A mund të flasim më vonë
-030 Kam një takim
-031 Tani kam shumë punë
-032 Afati është nesër
-033 A mund të më dërgoni skedarin
-034 Do t'ju dërgoj një email
-035 Të caktojmë një takim
-036 Më duhet më shumë kohë
-037 Do t'ju përgjigjem së shpejti
-038 A më dëgjon kushdo
-039 Kam një pyetje
-040 Të fillojmë takimin
-041 Ju lutem, shihni raportin bashkëngjitur
-042 Faleminderit që u bashkuat
-043 Më lejoni të përmbledh pikat kryesore
-044 Do të dëshiroja komentet tuaja
-045 Dua të tërheq vëmendjen te
-046 Të kalojmë te pika tjetër
-047 Si shkruhet
-048 Si thuhet kjo në anglisht
-049 A mund ta shpjegoni përsëri
-050 Kam një pyetje për detyrat
-051 A mund të dal nga dhoma
-052 A mund të jepni një shembull
-053 Po mësoj
-054 Nuk flas shumë
-055 A mund ta shkruani
-056 A ka dikush që flet gjuhën time
-057 Më korrigjoni nëse gaboj
-058 Më falni, shqiptimi nuk është i mirë
-059 Më merren mendtë
-060 Kam kollë
-061 Është kështu prej dy ditësh
-062 Kohët e fundit ndiej lodhje
-063 A keni diçka për dhimbjen
-064 Kam një takim
-065 Më duhen ilaçe
-066 Ku është farmacia
-067 Sa shpesh ta marr
-068 A duhet të pushoj
-069 A ka efekte anësore
-070 A më duhet recetë
-071 A mund ta shpjegoni trajtimin
-072 Sa do të zgjasë shërimi
-073 Më vodhën çantën
-074 Kam humbur pasaportën
-075 Dikush ka nevojë për ndihmë mjekësore
-076 Duhet të raportoj një aksident
-077 Alo, kush është
-078 Ju lutem, prisni
-079 A mund të flas me
-080 A mund të flisni më fort"""
-LANG['mk'] = """001 Не можам да јадам млечни производи
-002 Можете ли да го подготвите без масло
-003 Ова не е она што го нарачав
-004 Дали услугата е вклучена
-005 Можеме ли да платиме одделно
-006 Оброкот беше студен
-007 Ве молам, пренесете комплименти на готвачот
-008 Ми се изгуби ориентацијата
-009 Можеш ли да ми покажеш на картата
-010 Дали е на пешачко растојание
-011 Во која насока е центарот
-012 Можете ли да ме упатите до
-013 Дали е ова место слободно
-014 Кој автобус оди до
-015 Ве молам, однесете ме на оваа адреса
-016 Во колку часот тргнува возот
-017 Дали овој воз запира во
-018 Сакам повратна карта
-019 Ја пропуштивме врската
-020 Кажете ми кога ќе пристигнеме
-021 Каде е излезот
-022 Мојот лет доцни
-023 Немам што да пријавам
-024 Каде е подигнувањето багаж
-025 Во колку часот е качувањето
-026 Имам поврзувачки лет
-027 Морам да го сменам летот
-028 Сум на работа
-029 Можеме ли да разговараме подоцна
-030 Имам состанок
-031 Сега имам многу работа
-032 Рокот е утре
-033 Можете ли да ми ја испратите датотеката
-034 Ќе ви испратам е-пошта
-035 Да закажеме состанок
-036 Ми треба повеќе време
-037 Наскоро ќе ви одговорам
-038 Дали сите ме слушаат
-039 Имам прашање
-040 Да го започнеме состанокот
-041 Погледнете го приложениот извештај
-042 Благодарам што ни се придруживте
-043 Дозволете да ги сумирам главните точки
-044 Вашите повратни информации се добредојдени
-045 Сакам да ви го свртам вниманието на
-046 Да преминеме на следната точка
-047 Како се пишува
-048 Како се вели ова на англиски
-049 Можете ли да објасните повторно
-050 Имам прашање за домашната задача
-051 Можам ли да ја напуштам просторијата
-052 Можете ли да дадете пример
-053 Учам
-054 Не зборувам многу
-055 Можете ли да го запишете
-056 Има ли некој со мојот јазик
-057 Поправете ме ако згрешам
-058 Извинете, изговорот не ми е добар
-059 Ми се врти во глава
-060 Кашлам
-061 Вака е веќе два дена
-062 Во последно време чувствувам замор
-063 Имате ли нешто за болка
-064 Имам термин
-065 Ми требаат лекови
-066 Каде е аптеката
-067 Колку често да го земам
-068 Дали да се одморам
-069 Има ли несакани ефекти
-070 Дали ми треба рецепт
-071 Можете ли да го објасните третманот
-072 Колку ќе трае закрепнувањето
-073 Ми ја украдоа торбата
-074 Го изгубив пасошот
-075 На некого му треба медицинска помош
-076 Морам да пријавам несреќа
-077 Ало, кој е
-078 Ве молам, почекајте
-079 Можам ли да зборувам со
-080 Можете ли да зборувате погласно"""
-LANG['be'] = """001 Не магу ёсці малочнае
-002 Ці можаце прыгатаваць без алею
-003 Гэта не тое, што замоўлена
-004 Ці ўключана абслугоўванне
-005 Ці можам плаціць асобна
-006 Ежа была халоднай
-007 Перадайце камплімент шэф-кухару
-008 Мне патрэбна дапамога з дарогай
-009 Ці можаш паказаць на карце
-010 Ці гэта ў пешай даступнасці
-011 Дзе цэнтр
-012 Ці можаце падказаць дарогу да
-013 Ці вольнае гэта месца
-014 Які аўтобус ідзе да
-015 Калі ласка, завязіце мяне па гэтым адрасе
-016 Калі адпраўляецца цягнік
-017 Ці спыняецца гэты цягнік у
-018 Хачу білет туды і назад
-019 Мы прапусцілі перасадку
-020 Ці можаце паведаміць, калі прыедзем
-021 Дзе выхад на пасадку
-022 Мой рэйс затрымліваецца
-023 Мне няма чаго дэкларыраць
-024 Дзе атрыманне багажу
-025 Калі пасадка
-026 У мяне перасадачны рэйс
-027 Мне трэба змяніць рэйс
-028 Я на працы
-029 Ці можам пагаварыць пазней
-030 У мяне нарада
-031 Зараз у мяне шмат спраў
-032 Тэрмін заўтра
-033 Ці можаце даслаць файл
-034 Дашлю вам ліст
-035 Давайце прызначым сустрэчу
-036 Мне трэба больш часу
-037 Хутка вам адкажу
-038 Ці ўсе мяне чуюць
-039 У мяне пытанне
-040 Пачнём сустрэчу
-041 Калі ласка, гл. далучаную справаздачу
-042 Дзякуй, што далучыліся
-043 Дазвольце абагульніць галоўныя пункты
-044 Буду рады вашым водгукам
-045 Звяртаю вашу ўвагу на
-046 Перайдзем да наступнага пункта
-047 Як гэта пішацца
-048 Як сказаць гэта па-ангельску
-049 Ці можаце растлумачыць яшчэ раз
-050 У мяне пытанне наконт хатняга задання
-051 Ці можна выйсці з пакоя
-052 Ці можаце прывесці прыклад
-053 Я вучуся
-054 Я мала размаўляю
-055 Ці можаце гэта запісаць
-056 Ці ёсць хто-небудзь з маёй мовай
-057 Папраўце мяне, калі памылюся
-058 Прабачце, вымаўленне пакуль нявыразнае
-059 У мяне круціцца галава
-060 У мяне кашаль
-061 Так ужо два дні
-062 Апошнім часам адчуваю стому
-063 Ці можаце даць нешта ад болю
-064 У мяне запіс
-065 Мне патрэбныя лекі
-066 Дзе аптэка
-067 Як часта прымаць
-068 Ці трэба адпачываць
-069 Ці ёсць пабочныя эфекты
-070 Ці патрэбен рэцэпт
-071 Ці можаце растлумачыць лячэнне
-072 Колькі доўжыцца аднаўленне
-073 У мяне скралі сумку
-074 Мой пашпарт прапаў
-075 Каму-небудзь патрэбна медыцынская дапамога
-076 Мне трэба паведаміць пра аварыю
-077 Алё, хто гэта
-078 Калі ласка, пачакайце
-079 Ці можна пагаварыць з
-080 Ці можаце гаварыць гучней"""
-T = build(LANG, A, B)
+
+LANG, T = anchored(CODES, """
+I cannot eat dairy=Negaliu valgyti pieno produktų|Es nevaru ēst piena produktus|Ma ei saa piimatooteid süüa|Ek kan nie suiwel eet nie|Non podo comer lácteos|Ne mogu jesti mliječne proizvode|Nuk mund të ha qumësht|Не можам да јадам млечни производи|Не магу ёсці малочнае
+could you prepare it without oil=Ar galite paruošti be aliejaus|Vai varat pagatavot bez eļļas|Kas saate selle ilma õlita valmistada|Kan jy dit sonder olie voorberei|Podería prepararo sen aceite|Možete li pripremiti bez ulja|A mund ta përgatitni pa vaj|Можете ли да го подготвите без масло|Ці можаце прыгатаваць без алею
+this is not what I ordered=Aš to neužsakiau|Tas nav tas, ko pasūtīju|See pole see, mida ma tellisin|Dit is nie wat bestel is nie|Isto non é o que pedín|Ovo nije naručeno|Kjo nuk është ajo që porosita|Ова не е она што го нарачав|Гэта не тое, што замоўлена
+is service included=Ar aptarnavimas įskaičiuotas|Vai apkalpošana ir iekļauta|Kas teenindus on hinna sees|Is diens ingesluit|O servizo está incluído|Je li usluga uključena|A është shërbimi i përfshirë|Дали услугата е вклучена|Ці ўключана абслугоўванне
+can we pay separately=Ar galime mokėti atskirai|Vai varam maksāt atsevišķi|Kas saame eraldi maksta|Kan ons apart betaal|Podemos pagar por separado|Možemo li platiti odvojeno|A mund të paguajmë veç e veç|Можеме ли да платиме одделно|Ці можам плаціць асобна
+the meal was cold=Maistas buvo šaltas|Ēdiens bija auksts|Toit oli külm|Die maaltyd was koud|A comida estaba fría|Obrok je bio hladan|Ushqimi ishte i ftohtë|Оброкот беше студен|Ежа была халоднай
+please pass my compliments to the chef=Perduokite komplimentus šefui|Lūdzu, nododiet komplimentus šefpavāram|Palun andke minu komplimendid kokale|Gee asseblief my komplimente aan die sjef|Dea os meus parabéns ao cociñeiro|Prenesite komplimente kuharu|Ju lutem, jepini komplimentet kuzhinierit|Ве молам, пренесете комплименти на готвачот|Перадайце камплімент шэф-кухару
+I am lost=Aš pasiklydau|Es esmu apmaldījies|Olen eksinud|Ek het my pad verloor|Perdín o rumbo|Izgubila mi se orijentacija|Kam humbur rrugën|Ми се изгуби ориентацијата|Мне патрэбна дапамога з дарогай
+can you show me on the map=Ar gali parodyti žemėlapyje|Vai vari parādīt kartē|Kas näitad kaardil|Kan jy my op die kaart wys|Podes amosarmo no mapa|Možeš li mi pokazati na karti|A mund të më tregosh në hartë|Можеш ли да ми покажеш на картата|Ці можаш паказаць на карце
+is it within walking distance=Ar tai pasiekiama pėsčiomis|Vai tas ir sasniedzams kājām|Kas see on jalutuskäigu kaugusel|Is dit op loopafstand|Está a distancia a pé|Je li na pješačkoj udaljenosti|A është në distancë këmbësore|Дали е на пешачко растојание|Ці гэта ў пешай даступнасці
+which way is the city center=Kuria kryptimi centras|Kurā virzienā ir centrs|Mis suunas kesklinn on|Watter kant is die middestad|Cara a onde está o centro|Gdje je centar|Nga është qendra|Во која насока е центарот|Дзе цэнтр
+could you tell me the way to=Ar galite nurodyti kelią į|Vai varat pateikt ceļu uz|Kas saate mulle teed juhatada|Kan jy my die pad na wys|Podería dicirme como chegar a|Možete li mi reći put do|A mund të më drejtoni te|Можете ли да ме упатите до|Ці можаце падказаць дарогу да
+is this seat free=Ar ši vieta laisva|Vai šī vieta ir brīva|Kas see koht on vaba|Is hierdie sitplek vry|Está libre este asento|Je li ovo mjesto slobodno|A është i lirë ky vend|Дали е ова место слободно|Ці вольнае гэта месца
+which bus goes to=Kuris autobusas važiuoja į|Kurš autobuss iet uz|Mis buss sõidab|Watter bus gaan na|Que autobús vai a|Koji autobus ide do|Cili autobus shkon te|Кој автобус оди до|Які аўтобус ідзе да
+please take me to this address=Prašau nuvežti šiuo adresu|Lūdzu, aizvediet mani uz šo adresi|Palun viige mind sellele aadressile|Neem my asseblief na hierdie adres|Lévame a este enderezo, por favor|Molim odvezite me na ovu adresu|Ju lutem, më çoni në këtë adresë|Ве молам, однесете ме на оваа адреса|Калі ласка, завязіце мяне па гэтым адрасе
+what time does the train leave=Kelintą valandą išvyksta traukinys|Cikos atiet vilciens|Mis kell rong väljub|Hoe laat vertrek die trein|A que hora sae o tren|U koliko sati polazi voz|Në ç'orë niset treni|Во колку часот тргнува возот|Калі адпраўляецца цягнік
+does this train stop at=Ar šis traukinys sustoja|Vai šis vilciens apstājas|Kas see rong peatub|Stop hierdie trein by|Para este tren en|Staje li ovaj voz u|A ndalon ky tren te|Дали овој воз запира во|Ці спыняецца гэты цягнік у
+I would like a return ticket=Norėčiau bilieto į abi puses|Vēlos biļeti turp un atpakaļ|Soovin edasi-tagasi piletit|Ek wil 'n retoerkaartjie hê|Quero un billete de ida e volta|Želim povratnu kartu|Dua një biletë vajtje-ardhje|Сакам повратна карта|Хачу білет туды і назад
+we missed our connection=Praleidome persėdimą|Nokavējām pārsēšanos|Jäime ülesõidust maha|Ons het ons aansluiting gemis|Perdemos a conexión|Propustili smo vezu|E humbëm lidhjen|Ја пропуштивме врската|Мы прапусцілі перасадку
+could you let me know when we arrive=Ar galėtumėte pranešti, kai atvyksime|Vai varētu pateikt, kad ieradīsimies|Kas annate teada, kui kohale jõuame|Laat weet my as ons aankom|Poderíame avisar cando cheguemos|Možete li mi javiti kad stignemo|Më njoftoni kur të mbërrijmë|Кажете ми кога ќе пристигнеме|Ці можаце паведаміць, калі прыедзем
+where is the gate=Kur išlaipinimo vartai|Kur ir izeja uz lidmašīnu|Kus on väljumisvärav|Waar is die hek|Onde está a porta de embarque|Gdje je izlaz|Ku është porta|Каде е излезот|Дзе выхад на пасадку
+my flight is delayed=Mano skrydis vėluoja|Mans lidojums ir aizkavēts|Mu lend hilineb|My vlug is vertraag|O meu voo está atrasado|Moj let kasni|Fluturimi im ka vonuar|Мојот лет доцни|Мой рэйс затрымліваецца
+I have nothing to declare=Neturiu ką deklaruoti|Man nav ko deklarēt|Mul pole midagi deklareerida|Ek het niks om te verklaar nie|Non teño nada que declarar|Nemam šta prijaviti|Nuk kam gjë për të deklaruar|Немам што да пријавам|Мне няма чаго дэкларыраць
+where is the baggage claim=Kur bagažo atsiėmimas|Kur ir bagāžas izdošana|Kus on pagasi väljastus|Waar is die bagasie-opeising|Onde está a recollida de equipaxe|Gdje je preuzimanje prtljaga|Ku është marrja e bagazheve|Каде е подигнувањето багаж|Дзе атрыманне багажу
+what time is boarding=Kelintą valandą įlaipinimas|Cikos sākas iekāpšana|Mis kell algab pardalemineks|Hoe laat begin boarding|A que hora é o embarque|U koliko sati je ukrcavanje|Në ç'orë është hipja|Во колку часот е качувањето|Калі пасадка
+I have a connecting flight=Turiu jungiamąjį skrydį|Man ir savienojuma lidojums|Mul on ühendav lend|Ek het 'n aansluitingsvlug|Teño un voo de conexión|Imam povezani let|Kam një fluturim lidhës|Имам поврзувачки лет|У мяне перасадачны рэйс
+I need to change my flight=Turiu pakeisti skrydį|Man jāmaina lidojums|Pean oma lendu muutma|Ek moet my vlug verander|Necesito cambiar o meu voo|Moram promijeniti let|Duhet ta ndryshoj fluturimin|Морам да го сменам летот|Мне трэба змяніць рэйс
+I am at work=Esu darbe|Esmu darbā|Olen tööl|Ek is by die werk|Estou no traballo|Na poslu sam|Jam në punë|Сум на работа|Я на працы
+can we talk later=Ar galime pasikalbėti vėliau|Vai varam parunāt vēlāk|Kas räägime hiljem|Kan ons later praat|Falamos máis tarde|Možemo li razgovarati kasnije|A mund të flasim më vonë|Можеме ли да разговараме подоцна|Ці можам пагаварыць пазней
+I have a meeting=Turiu susitikimą|Man ir sanāksme|Mul on koosolek|Ek het 'n vergadering|Teño unha reunión|Imam sastanak|Kam një takim|Имам состанок|У мяне нарада
+I am busy right now=Dabar turiu daug darbo|Šobrīd man ir daudz darāmā|Olen praegu hõivatud|Ek het nou baie werk|Agora teño moito traballo|Trenutno imam puno posla|Tani kam shumë punë|Сега имам многу работа|Зараз у мяне шмат спраў
+the deadline is tomorrow=Terminas rytoj|Termiņš ir rīt|Tähtaeg on homme|Die sperdatum is môre|O prazo é mañá|Rok je sutra|Afati është nesër|Рокот е утре|Тэрмін заўтра
+could you send me the file=Ar galite atsiųsti failą|Vai varat atsūtīt failu|Kas saadate mulle faili|Kan jy die lêer vir my stuur|Podería enviarme o ficheiro|Možete li mi poslati datoteku|A mund të më dërgoni skedarin|Можете ли да ми ја испратите датотеката|Ці можаце даслаць файл
+I will send you an email=Atsiųsiu laišką|Atsūtīšu e-pastu|Saadan teile e-kirja|Ek sal vir jou 'n e-pos stuur|Enviareille un correo|Poslat ću vam mejl|Do t'ju dërgoj një email|Ќе ви испратам е-пошта|Дашлю вам ліст
+let us schedule a meeting=Suplanuokime susitikimą|Ieplānosim sanāksmi|Paneme koosoleku paika|Kom ons skeduleer 'n vergadering|Programemos unha reunión|Zakažimo sastanak|Të caktojmë një takim|Да закажеме состанок|Давайце прызначым сустрэчу
+I need more time to finish this=Man reikia daugiau laiko|Man vajag vairāk laika|Vajan selle lõpetamiseks rohkem aega|Ek het meer tyd nodig|Necesito máis tempo para rematar isto|Treba mi više vremena|Më duhet më shumë kohë|Ми треба повеќе време|Мне трэба больш часу
+I will get back to you soon=Netrukus jums atsakysiu|Drīz jums atbildēšu|Vastan teile peagi|Ek kom gou by jou terug|Respondereille en breve|Uskoro ću vam se javiti|Do t'ju përgjigjem së shpejti|Наскоро ќе ви одговорам|Хутка вам адкажу
+can everyone hear me=Ar visi mane girdi|Vai visi mani dzird|Kas kõik kuulevad mind|Kan almal my hoor|Todos me escoitan|Čuju li me svi|A më dëgjon kushdo|Дали сите ме слушаат|Ці ўсе мяне чуюць
+I have a question=Turiu klausimą|Man ir jautājums|Mul on küsimus|Ek het 'n vraag|Teño unha pregunta|Imam pitanje|Kam një pyetje|Имам прашање|У мяне пытанне
+let us start the meeting=Pradėkime susitikimą|Sāksim sanāksmi|Alustame koosolekut|Kom ons begin die vergadering|Comecemos a reunión|Počnimo sastanak|Të fillojmë takimin|Да го започнеме состанокот|Пачнём сустрэчу
+please find the report attached=Prašau, žiūrėkite pridėtą ataskaitą|Lūdzu, skatiet pievienoto atskaiti|Palun vaadake lisatud aruannet|Sien asseblief die verslag aangeheg|Consulte o informe adxunto|Molim pogledajte priloženi izvještaj|Ju lutem, shihni raportin bashkëngjitur|Погледнете го приложениот извештај|Калі ласка, гл. далучаную справаздачу
+thank you for joining us=Ačiū, kad prisijungėte|Paldies, ka pievienojāties|Aitäh, et meiega liitusite|Dankie dat julle by ons aangesluit het|Grazas por unirvos a nós|Hvala što ste nam se pridružili|Faleminderit që u bashkuat|Благодарам што ни се придруживте|Дзякуй, што далучыліся
+let me summarize the main points=Leiskite apibendrinti pagrindinius punktus|Ļaujiet apkopot galvenos punktus|Võtan peamised punktid kokku|Laat ek die hoofpunte opsom|Resumo os puntos principais|Dozvolite da sumiram glavne tačke|Më lejoni të përmbledh pikat kryesore|Дозволете да ги сумирам главните точки|Дазвольце абагульніць галоўныя пункты
+I would welcome your feedback=Mielai išgirsiu jūsų nuomonę|Priecāšos par jūsu atsauksmēm|Ootan hea meelega teie tagasisidet|Ek sal jou terugvoer verwelkom|Agradeceríame a súa opinión|Rado ću čuti vaše povratne informacije|Do të dëshiroja komentet tuaja|Вашите повратни информации се добредојдени|Буду рады вашым водгукам
+I would like to draw your attention to=Norėčiau atkreipti dėmesį į|Vēlos vērst uzmanību uz|Juhin teie tähelepanu|Ek wil jou aandag vestig op|Chamo a súa atención sobre|Želim skrenuti pažnju na|Dua të tërheq vëmendjen te|Сакам да ви го свртам вниманието на|Звяртаю вашу ўвагу на
+let us move on to the next point=Pereikime prie kito punkto|Pāriesim pie nākamā punkta|Liigume järgmise punkti juurde|Kom ons gaan na die volgende punt|Pasemos ao seguinte punto|Pređimo na sljedeću tačku|Të kalojmë te pika tjetër|Да преминеме на следната точка|Перайдзем да наступнага пункта
+how do you write it=Kaip tai rašoma|Kā to raksta|Kuidas seda kirjutatakse|Hoe skryf jy dit|Como se escribe|Kako se to piše|Si shkruhet|Како се пишува|Як гэта пішацца
+how do you say this in English=Kaip tai pasakyti angliškai|Kā to pateikt angliski|Kuidas seda inglise keeles öelda|Hoe sê jy dit in Engels|Como se di isto en inglés|Kako se ovo kaže na engleskom|Si thuhet kjo në anglisht|Како се вели ова на англиски|Як сказаць гэта па-ангельску
+could you explain it again=Ar galite paaiškinti dar kartą|Vai varat paskaidrot vēlreiz|Kas selgitaksite uuesti|Kan jy dit weer verduidelik|Podería explicalo de novo|Možete li objasniti ponovo|A mund ta shpjegoni përsëri|Можете ли да објасните повторно|Ці можаце растлумачыць яшчэ раз
+I have a question about the homework=Turiu klausimą dėl namų darbų|Man ir jautājums par mājasdarbu|Mul on küsimus kodutöö kohta|Ek het 'n vraag oor die huiswerk|Teño unha pregunta sobre os deberes|Imam pitanje o zadaći|Kam një pyetje për detyrat|Имам прашање за домашната задача|У мяне пытанне наконт хатняга задання
+may I leave the room=Ar galiu išeiti iš kambario|Vai drīkstu iziet no telpas|Kas tohin toast välja minna|Mag ek die kamer verlaat|Podo saír da sala|Mogu li napustiti prostoriju|A mund të dal nga dhoma|Можам ли да ја напуштам просторијата|Ці можна выйсці з пакоя
+could you give me an example=Ar galite pateikti pavyzdį|Vai varat dot piemēru|Kas annate näite|Kan jy vir my 'n voorbeeld gee|Podería poñer un exemplo|Možete li dati primjer|A mund të jepni një shembull|Можете ли да дадете пример|Ці можаце прывесці прыклад
+I am learning=Aš mokausi|Es mācos|Ma õpin|Ek leer|Estou en aprendizaxe|Učim|Po mësoj|Учам|Я вучуся
+I do not speak much=Nedaug kalbu|Nerunāju daudz|Räägin vähe|Ek praat nie veel nie|Falo pouco|Ne govorim mnogo|Nuk flas shumë|Не зборувам многу|Я мала размаўляю
+could you write it down=Ar galite tai užrašyti|Vai varat to pierakstīt|Kas kirjutaksite selle üles|Kan jy dit neerskryf|Podería escribilo|Možete li to zapisati|A mund ta shkruani|Можете ли да го запишете|Ці можаце гэта запісаць
+is there someone who speaks my language=Ar kas nors kalba mano kalba|Vai ir kāds, kas runā manā valodā|Kas on kedagi, kes räägib minu keelt|Is daar iemand wat my taal praat|Hai alguén que fale o meu idioma|Ima li neko ko govori moj jezik|A ka dikush që flet gjuhën time|Има ли некој со мојот јазик|Ці ёсць хто-небудзь з маёй мовай
+please correct me if I make a mistake=Pataisykite mane, jei suklysiu|Lūdzu, izlabojiet mani, ja kļūdos|Palun parandage mind, kui eksin|Verbeter my as ek foute maak|Corríxame se me equivoco|Ispravite me ako pogriješim|Më korrigjoni nëse gaboj|Поправете ме ако згрешам|Папраўце мяне, калі памылюся
+sorry my pronunciation is not good yet=Atsiprašau, mano tarimas dar nėra geras|Atvainojiet, mana izruna vēl nav laba|Vabandust, mu hääldus pole veel hea|Jammer, my uitspraak is nog swak|Perdón, a pronuncia aínda non é boa|Izvinite, moj izgovor još nije dobar|Më falni, shqiptimi nuk është i mirë|Извинете, изговорот не ми е добар|Прабачце, вымаўленне пакуль нявыразнае
+I feel dizzy=Svaigsta galva|Man reibst galva|Mul on pea ringi|Ek voel duiselig|Teño mareos|Vrti mi se u glavi|Më merren mendtë|Ми се врти во глава|У мяне круціцца галава
+I have a cough=Kosiu|Man ir klepus|Mul on köha|Ek het 'n hoes|Teño tose|Kašljem|Kam kollë|Кашлам|У мяне кашаль
+I have had this for two days=Tai trunka jau dvi dienas|Tas ir jau divas dienas|See on kestnud kaks päeva|Dit is al twee dae so|Levo así dous días|Ovako je već dva dana|Është kështu prej dy ditësh|Вака е веќе два дена|Так ужо два дні
+I have been feeling tired lately=Pastaruoju metu jaučiu nuovargį|Pēdējā laikā jūtu nogurumu|Viimasel ajal olen väsinud|Ek voel onlangs moeg|Últimamente síntome canso|U posljednje vrijeme osjećam umor|Kohët e fundit ndiej lodhje|Во последно време чувствувам замор|Апошнім часам адчуваю стому
+could you give me something for the pain=Ar galite duoti kažko nuo skausmo|Vai varat iedot kaut ko pret sāpēm|Kas saate midagi valu vastu anda|Het jy iets vir pyn|Podería darme algo para a dor|Možete li mi dati nešto protiv bolova|A keni diçka për dhimbjen|Имате ли нешто за болка|Ці можаце даць нешта ад болю
+I have an appointment=Turiu vizitą|Man ir pieraksts|Mul on aeg broneeritud|Ek het 'n afspraak|Teño unha cita|Imam termin|Kam një takim|Имам термин|У мяне запіс
+I need some medicine=Man reikia vaistų|Man vajag zāles|Mul on ravimeid vaja|Ek het medisyne nodig|Necesito medicamento|Trebaju mi lijekovi|Më duhen ilaçe|Ми требаат лекови|Мне патрэбныя лекі
+where is the pharmacy=Kur vaistinė|Kur ir aptieka|Kus on apteek|Waar is die apteek|Onde está a farmacia|Gdje je apoteka|Ku është farmacia|Каде е аптеката|Дзе аптэка
+how often should I take it=Kaip dažnai vartoti|Cik bieži jālieto|Kui tihti seda võtta|Hoe dikwels moet ek dit neem|Con que frecuencia debo tomalo|Koliko često to uzimati|Sa shpesh ta marr|Колку често да го земам|Як часта прымаць
+should I rest=Ar turėčiau ilsėtis|Vai man jāatpūšas|Kas ma peaksin puhkama|Moet ek rus|Debo descansar|Trebam li se odmarati|A duhet të pushoj|Дали да се одморам|Ці трэба адпачываць
+are there any side effects=Ar yra šalutinių poveikių|Vai ir blakusefekti|Kas on kõrvaltoimeid|Is daar newe-effekte|Hai efectos secundarios|Ima li nuspojava|A ka efekte anësore|Има ли несакани ефекти|Ці ёсць пабочныя эфекты
+do I need a prescription=Ar reikia recepto|Vai vajag recepti|Kas on retsepti vaja|Het ek 'n voorskrif nodig|Necesito receita|Treba li mi recept|A më duhet recetë|Дали ми треба рецепт|Ці патрэбен рэцэпт
+could you explain the treatment=Ar galite paaiškinti gydymą|Vai varat paskaidrot ārstēšanu|Kas selgitaksite ravi|Kan jy die behandeling verduidelik|Podería explicar o tratamento|Možete li objasniti liječenje|A mund ta shpjegoni trajtimin|Можете ли да го објасните третманот|Ці можаце растлумачыць лячэнне
+how long will it take to recover=Kiek užtruks pasveikti|Cik ilgi jāatveseļojas|Kui kaua paranemine aega võtab|Hoe lank sal herstel neem|Canto tardará a recuperación|Koliko će trajati oporavak|Sa do të zgjasë shërimi|Колку ќе трае закрепнувањето|Колькі доўжыцца аднаўленне
+my bag was stolen=Mano krepšį pavogė|Man nozaga somu|Mu kott varastati|My sak is gesteel|Roubáronme a bolsa|Ukrali su mi torbu|Më vodhën çantën|Ми ја украдоа торбата|У мяне скралі сумку
+I have lost my passport=Pamečiau pasą|Pazaudēju pasi|Kaotasin passi|Ek het my paspoort verloor|Perdín o pasaporte|Izgubio sam pasoš|Kam humbur pasaportën|Го изгубив пасошот|Мой пашпарт прапаў
+someone needs medical help=Kažkam reikia medicininės pagalbos|Kādam vajag medicīnisku palīdzību|Kellelgi on meditsiinilist abi vaja|Iemand het mediese hulp nodig|Alguén necesita axuda médica|Nekome treba medicinska pomoć|Dikush ka nevojë për ndihmë mjekësore|На некого му треба медицинска помош|Каму-небудзь патрэбна медыцынская дапамога
+I need to report an accident=Turiu pranešti apie avariją|Man jāziņo par avāriju|Pean teatama õnnetusest|Ek moet 'n ongeluk rapporteer|Teño que informar dun accidente|Moram prijaviti nesreću|Duhet të raportoj një aksident|Морам да пријавам несреќа|Мне трэба паведаміць пра аварыю
+hello who is this=Labas, kas čia|Sveiki, kas tur|Tere, kes seal on|Hallo, wie is dit|Ola, quen é|Halo, ko je to|Alo, kush është|Ало, кој е|Алё, хто гэта
+please hold on=Prašau palaukti|Lūdzu, uzgaidiet|Palun oodake|Wag asseblief|Agarde, por favor|Molim sačekajte|Ju lutem, prisni|Ве молам, почекајте|Калі ласка, пачакайце
+can I speak to=Ar galiu kalbėti su|Vai varu runāt ar|Kas ma saaksin rääkida|Kan ek met ... praat|Podo falar con|Mogu li govoriti sa|A mund të flas me|Можам ли да зборувам со|Ці можна пагаварыць з
+can you speak louder=Ar galite kalbėti garsiau|Vai varat runāt skaļāk|Kas räägiksite valjemini|Kan jy harder praat|Podería falar máis alto|Možete li govoriti glasnije|A mund të flisni më fort|Можете ли да зборувате погласно|Ці можаце гаварыць гучней
+""", build, A, B)

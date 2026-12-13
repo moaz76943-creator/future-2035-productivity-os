@@ -1,727 +1,89 @@
-"""Phrases batch 136 (wave 5, slice 400:480): lt lv et af gl bs sq mk be. Index-checked; gender-neutral wording; blank = unsure."""
+"""Phrases batch 136 (wave 5, slice 400:480): lt lv et af gl bs sq mk be. Keyed by English; gender-neutral wording; blank = unsure."""
+from phrase_columns import anchored
 from w5 import build
 A, B = 400, 480
 CODES = ['lt', 'lv', 'et', 'af', 'gl', 'bs', 'sq', 'mk', 'be']
 SCRIPT = {'lt': 'Latn', 'lv': 'Latn', 'et': 'Latn', 'af': 'Latn', 'gl': 'Latn', 'bs': 'Latn', 'sq': 'Latn', 'mk': 'Cyrl', 'be': 'Cyrl'}
-LANG = {}
-LANG['lt'] = """001 Mano kambario kortelė neveikia
-002 Ar turite laisvų kambarių
-003 Kiek kainuoja kambarys per naktį
-004 Ar galiu gauti papildomą kortelę
-005 Ar galėtumėte sutvarkyti kambarį
-006 Ar galiu paprašyti vėlesnio išsiregistravimo
-007 Kiek kainuoja nuoma per mėnesį
-008 Su kuo susisiekti dėl remonto
-009 Ar pastate yra liftas
-010 Ar tai ramus rajonas
-011 Kuriame aukšte butas
-012 Atsiprašau, kaip nueiti į
-013 Prie šviesoforo sukite į kairę
-014 Ar galite mane čia išleisti
-015 Kitame kampe sukite į dešinę
-016 Tai tiesiai priešais parką
-017 Ar galiu ten nueiti pėsčiomis
-018 Eikite, kol pamatysite tiltą
-019 Vieną bilietą į centrą, prašau
-020 Kiek stotelių iki stoties
-021 Ar šis autobusas važiuoja į oro uostą
-022 Kur galiu nusipirkti metro kortelę
-023 Kelintą valandą atvyksta kitas traukinys
-024 Kur galiu gauti pirkinių vežimėlį
-025 Ruošiuosi maratonui
-026 Ar automobilis automatinis, ar mechaninis
-027 Lėčiau, čia greičio slenkstis
-028 Kur artimiausia degalinė
-029 Žiūrėk į kelią
-030 Ar stovėjimo vieta įskaičiuota
-031 Ką apie tai manai
-032 Dėl to dar abejoju
-033 Tai labai teisingas pastebėjimas
-034 Čia sutinku su tavimi
-035 Tai labai logiška
-036 Deja, nesutinku
-037 Aš tai matau kiek kitaip
-038 Pažiūrėkime į abi puses
-039 Kokios čia vietos būtinos aplankyti
-040 Kelintą valandą atsidaro muziejus
-041 Ar galėtumėte mus nufotografuoti
-042 Kiek kainuoja įėjimas
-043 Kur turizmo informacijos centras
-044 Ar yra nuolaida studentams
-045 Kur artimiausia poilsio vieta
-046 Ar šis rajonas saugus pasivaikščioti
-047 Lankomės tris dienas
-048 Man labai patiko šis miestas
-049 Kur artimiausias policijos komisariatas
-050 Ar turite pirmosios pagalbos vaistinėlę
-051 Man reikia pas gydytoją
-052 Turiu karščiavimą ir kosulį
-053 Vartok du kartus per dieną po valgio
-054 Tau reikia daug ilsėtis
-055 Ar tam reikia recepto
-056 Kaip dažnai vartoti šį vaistą
-057 Norėčiau užsiregistruoti vizitui
-058 Kiek laiko jau turi šiuos simptomus
-059 Šiandien dirbu iš namų
-060 Ar galėtumėte pateikti naujienas
-061 Man reikia laisvos dienos
-062 Kas šiandien svarbiausia
-063 Dirbu prie ataskaitos
-064 Prašau atsiųsti galutinę versiją
-065 Kas atsakingas už šį projektą
-066 Ačiū už sunkų darbą
-067 Papasakok šiek tiek apie save
-068 Kodėl nori čia dirbti
-069 Turiu penkerių metų patirtį
-070 Ar turi mums klausimų
-071 Kodėl išėjai iš ankstesnio darbo
-072 Kada sulauksiu atsakymo
-073 Galiu pradėti kitą mėnesį
-074 Suplanuokime tolesnį susitikimą
-075 Netrukus atsiųsiu susitikimo užrašus
-076 Pažiūrėkime į skaičius
-077 Kaip matote šioje diagramoje
-078 Užbaikime susitikimą
-079 Ačiū už vertingą indėlį
-080 Manau, apsirikote numeriu"""
-LANG['lv'] = """001 Mana atslēgas karte nedarbojas
-002 Vai jums ir brīvas istabas
-003 Cik maksā istaba par nakti
-004 Vai varu saņemt papildu atslēgas karti
-005 Vai varētu satīrīt istabu
-006 Vai varu lūgt vēlāku izrakstīšanos
-007 Cik maksā mēneša noma
-008 Ar ko sazināties par remontu
-009 Vai ēkā ir lifts
-010 Vai tā ir kluša apkaime
-011 Kurā stāvā ir dzīvoklis
-012 Atvainojiet, kā nokļūt līdz
-013 Pie luksofora pagriezieties pa kreisi
-014 Vai varat mani šeit izlaist
-015 Nākamajā stūrī pagriezieties pa labi
-016 Tas atrodas tieši pretī parkam
-017 Vai varu turp aiziet kājām
-018 Ejiet, līdz ieraugāt tiltu
-019 Vienu biļeti uz centru, lūdzu
-020 Cik pieturas līdz stacijai
-021 Vai šis autobuss brauc uz lidostu
-022 Kur varu nopirkt metro karti
-023 Cikos pienāk nākamais vilciens
-024 Kur varu dabūt iepirkumu ratiņus
-025 Gatavojos maratonam
-026 Vai auto ir automātiskais vai manuālais
-027 Lēnāk, šeit ir ātruma slieksnis
-028 Kur ir tuvākā degvielas uzpildes stacija
-029 Skaties uz ceļu
-030 Vai stāvvieta ir iekļauta
-031 Ko tu par to domā
-032 Man nav pārliecības par to
-033 Tas ir ļoti taisnīgs apgalvojums
-034 Šajā jautājumā esmu ar tevi
-035 Tam ir liela jēga
-036 Diemžēl nepiekrītu
-037 Es to redzu mazliet citādi
-038 Aplūkosim abas puses
-039 Kādas vietas šeit noteikti jāredz
-040 Cikos atveras muzejs
-041 Vai varat mūs nofotografēt
-042 Cik maksā ieeja
-043 Kur ir tūrisma informācijas centrs
-044 Vai ir atlaide studentiem
-045 Kur ir tuvākā atpūtas vieta
-046 Vai šajā apkaimē ir droši staigāt
-047 Esam šeit trīs dienas
-048 Man ļoti patika šī pilsēta
-049 Kur ir tuvākā policijas iecirknis
-050 Vai jums ir pirmās palīdzības komplekts
-051 Man jāiet pie ārsta
-052 Man ir drudzis un klepus
-053 Lieto divreiz dienā pēc ēšanas
-054 Tev jāatpūšas pietiekami
-055 Vai tam vajag recepti
-056 Cik bieži lietot šīs zāles
-057 Vēlos pierakstīties vizītei
-058 Cik ilgi tev ir šie simptomi
-059 Šodien strādāju no mājām
-060 Vai varat dot jaunumus
-061 Man jāņem brīvdiena
-062 Kas šodien ir svarīgākais
-063 Strādāju pie ziņojuma
-064 Lūdzu, atsūti galīgo versiju
-065 Kas atbild par šo projektu
-066 Paldies par smago darbu
-067 Pastāsti nedaudz par sevi
-068 Kāpēc vēlies šeit strādāt
-069 Man ir pieci gadi pieredzes
-070 Vai tev ir jautājumi mums
-071 Kāpēc aizgāji no iepriekšējā darba
-072 Cik drīz saņemšu atbildi
-073 Varu sākt nākamajā mēnesī
-074 Ieplānosim sekojošu sanāksmi
-075 Drīz atsūtīšu sapulces piezīmes
-076 Aplūkosim skaitļus
-077 Kā redzat šajā diagrammā
-078 Noslēgsim sanāksmi
-079 Paldies par vērtīgo ieguldījumu
-080 Domāju, jūs esat sazvanījuši nepareizi"""
-LANG['et'] = """001 Mu võtmekaart ei tööta
-002 Kas teil on vabu tube
-003 Kui palju tuba öö eest maksab
-004 Kas saan lisavõtmekaardi
-005 Kas saaksite toa koristada
-006 Kas saan hilisemat väljaregistreerimist
-007 Kui suur on kuurent
-008 Kellega ühendust võtta hoolduse jaoks
-009 Kas majas on lift
-010 Kas see on vaikne naabruskond
-011 Mitmendal korrusel korter on
-012 Vabandust, kuidas jõuda
-013 Pöörake foori juures vasakule
-014 Kas jätate mu siin maha
-015 Pöörake järgmisel nurgal paremale
-016 See on otse pargi vastas
-017 Kas ma saan sinna jala minna
-018 Minge, kuni näete silda
-019 Üks pilet kesklinna, palun
-020 Mitu peatust on jaamani
-021 Kas see buss sõidab lennujaama
-022 Kust saan metrookaardi osta
-023 Mis kell järgmine rong saabub
-024 Kust saan ostukäru
-025 Valmistun maratoniks
-026 Kas auto on automaat või manuaal
-027 Sõida aeglasemalt, siin on lõhkumine
-028 Kus on lähim tankla
-029 Hoia silmad teel
-030 Kas parkimiskoht on hinna sees
-031 Mis sa sellest arvad
-032 Selles ei ole ma kuigi kindel
-033 See on väga õiglane märkus
-034 Selles olen sinuga nõus
-035 See on väga mõistlik
-036 Kahjuks ma ei nõustu
-037 Ma näen seda veidi teisiti
-038 Vaatame mõlemat poolt
-039 Mis kohad siin kindlasti vaatamist väärivad
-040 Mis kell muuseum avatakse
-041 Kas saaksite meid pildistada
-042 Kui palju sissepääs maksab
-043 Kus on turismiinfokeskus
-044 Kas üliõpilastel on soodustus
-045 Kus on lähim puhkekoht
-046 Kas siin piirkonnas on ohutu ringi jalutada
-047 Oleme siin kolm päeva
-048 Mulle meeldis see linn väga
-049 Kus on lähim politseijaoskond
-050 Kas teil on esmaabikomplekt
-051 Pean arsti juurde minema
-052 Mul on palavik ja köha
-053 Võta kaks korda päevas pärast sööki
-054 Sa pead palju puhkama
-055 Kas selleks on retsepti vaja
-056 Kui tihti seda ravimit võtta
-057 Soovin aega broneerida
-058 Kui kaua sul need sümptomid on olnud
-059 Täna töötan kodust
-060 Kas annaksite uuendust
-061 Pean võtma vaba päeva
-062 Mis on täna kõige tähtsam
-063 Töötan aruande kallal
-064 Palun saada lõplik versioon
-065 Kes selle projekti eest vastutab
-066 Aitäh raske töö eest
-067 Räägi endast veidi
-068 Miks sa siin töötada tahad
-069 Mul on viis aastat kogemust
-070 Kas sul on meile küsimusi
-071 Miks sa eelmisest töökohast lahkusid
-072 Kui varsti vastus tuleb
-073 Saan alustada järgmisel kuul
-074 Panen paika järgmise kohtumise
-075 Saadan koosoleku märkmed peagi
-076 Vaatame numbreid
-077 Nagu sellel diagrammil näha
-078 Lõpetame koosoleku
-079 Aitäh väärtusliku panuse eest
-080 Arvan, et valisite vale numbri"""
-LANG['af'] = """001 My sleutelkaart werk nie
-002 Het julle enige leë kamers
-003 Hoeveel kos 'n kamer per nag
-004 Kan ek 'n ekstra sleutelkaart kry
-005 Kan jy die kamer skoonmaak asseblief
-006 Kan ek laat uitteken versoek
-007 Hoeveel is die maandelikse huur
-008 Wie kontak ek vir instandhouding
-009 Het die gebou 'n hysbak
-010 Is dit in 'n rustige buurt
-011 Op watter verdieping is die woonstel
-012 Verskoon my, hoe kom ek by
-013 Draai links by die verkeersligte
-014 Kan jy my hier aflaai
-015 Draai regs by die volgende hoek
-016 Dit is reg oorkant die park
-017 Kan ek van hier af soontoe loop
-018 Gaan aan tot jy die brug sien
-019 Een kaartjie na die middestad asseblief
-020 Hoeveel haltes tot by die stasie
-021 Gaan hierdie bus lughawe toe
-022 Waar kan ek 'n metrokaart koop
-023 Hoe laat kom die volgende trein aan
-024 Waar kry ek 'n inkopiemandjie
-025 Ek oefen vir 'n marathon
-026 Is dit 'n outomatiese of handrat kar
-027 Ry stadiger, daar is 'n spoedwal
-028 Waar is die naaste vulstasie
-029 Hou jou oë op die pad
-030 Is parkering ingesluit
-031 Wat dink jy hiervan
-032 Ek is nie so seker daaroor nie
-033 Dit is 'n baie billike punt
-034 Ek stem daarmee saam
-035 Dit maak baie sin
-036 Ek vrees ek stem nie saam nie
-037 Ek sien dit 'n bietjie anders
-038 Kom ons kyk na albei kante
-039 Watter plekke moet ek hier sien
-040 Hoe laat maak die museum oop
-041 Kan jy 'n foto van ons neem
-042 Hoeveel kos die ingang
-043 Waar is die toeristeinligtingsentrum
-044 Is daar 'n afslag vir studente
-045 Waar is die naaste rusplek
-046 Is dit hier veilig om te stap
-047 Ons kuier drie dae
-048 Ek het die stad baie geniet
-049 Waar is die naaste polisiestasie
-050 Het julle 'n noodhulpkissie
-051 Ek moet 'n dokter sien
-052 Ek het koors en 'n hoes
-053 Neem dit twee keer per dag
-054 Jy moet baie rus kry
-055 Het ek 'n voorskrif hiervoor nodig
-056 Hoe dikwels moet ek dit neem
-057 Ek wil graag 'n afspraak maak
-058 Hoe lank het jy hierdie simptome
-059 Ek werk vandag van die huis af
-060 Kan jy my 'n opdatering gee
-061 Ek moet 'n dag af neem
-062 Wat is ons topprioriteit vandag
-063 Ek werk aan die verslag
-064 Stuur asseblief die finale weergawe
-065 Wie is in beheer van hierdie projek
-066 Dankie vir jou harde werk
-067 Vertel my 'n bietjie van jouself
-068 Hoekom wil jy hier werk
-069 Ek het vyf jaar ondervinding
-070 Het jy vrae vir ons
-071 Hoekom het jy jou laaste werk verlaat
-072 Hoe gou sal ek terughoor
-073 Ek kan volgende maand begin
-074 Kom ons skeduleer 'n opvolgvergadering
-075 Ek sal die notule binnekort stuur
-076 Kom ons kyk na die syfers
-077 Soos jy op hierdie grafiek kan sien
-078 Kom ons rond die vergadering af
-079 Dankie vir jou waardevolle insette
-080 Ek dink jy het die verkeerde nommer"""
-LANG['gl'] = """001 A miña tarxeta chave non funciona
-002 Tedes habitacións libres
-003 Canto custa unha habitación por noite
-004 Podo ter unha tarxeta chave extra
-005 Podería limpar a habitación
-006 Podo pedir un check-out tardío
-007 Canto é o aluguer mensual
-008 A quen contacto para mantemento
-009 Ten ascensor o edificio
-010 Está nun barrio tranquilo
-011 En que piso está o apartamento
-012 Perdón, como chego a
-013 Xira á esquerda no semáforo
-014 Podes deixarme aquí
-015 Xira á dereita na próxima esquina
-016 Está xusto enfronte do parque
-017 Podo ir andando desde aquí
-018 Segue ata ver a ponte
-019 Un billete ao centro, por favor
-020 Cantas paradas hai ata a estación
-021 Vai este autobús ao aeroporto
-022 Onde podo mercar unha tarxeta de metro
-023 A que hora chega o seguinte tren
-024 Onde podo coller un carriño
-025 Estou adestrando para unha maratón
-026 É un coche automático ou manual
-027 Vai máis amodo, hai un lombo
-028 Onde está a gasolineira máis próxima
-029 Mantén os ollos na estrada
-030 Inclúe praza de aparcamento
-031 Que opinas diso
-032 Non teño unha opinión firme
-033 É un punto moi xusto
-034 Nisto estou contigo
-035 Ten moito sentido
-036 Temo que non estou de acordo
-037 Vexo o asunto un pouco distinto
-038 Miremos ambos lados
-039 Que lugares hai que ver aquí
-040 A que hora abre o museo
-041 Podería sacarnos unha foto
-042 Canto custa a entrada
-043 Onde está a oficina de turismo
-044 Hai desconto para estudantes
-045 Onde está a zona de descanso
-046 É seguro pasear por esta zona
-047 Estamos de visita tres días
-048 Gustoume moito visitar esta cidade
-049 Onde está a comisaría máis próxima
-050 Tedes un botiquín
-051 Necesito ver un médico
-052 Teño febre e tose
-053 Tómao dúas veces ao día
-054 Tes que descansar moito
-055 Necesito receita para isto
-056 Con que frecuencia debo tomar este medicamento
-057 Quero reservar unha cita
-058 Canto tempo levas con estes síntomas
-059 Hoxe traballo desde casa
-060 Podería darme unha actualización
-061 Necesito coller un día libre
-062 Cal é a nosa prioridade hoxe
-063 Estou traballando no informe
-064 Envíame a versión final, por favor
-065 Quen está a cargo deste proxecto
-066 Grazas polo teu traballo duro
-067 Cóntame algo de ti
-068 Por que queres traballar aquí
-069 Teño cinco anos de experiencia
-070 Tes preguntas para nós
-071 Por que deixaches o teu último traballo
-072 Canto tardarei en recibir resposta
-073 Podo comezar o mes que vén
-074 Programemos unha reunión de seguimento
-075 Enviarei as notas da reunión en breve
-076 Miremos os números
-077 Como podes ver neste gráfico
-078 Rematemos a reunión
-079 Grazas pola túa valiosa achega
-080 Creo que marcou o número equivocado"""
-LANG['bs'] = """001 Moja ključ kartica ne radi
-002 Imate li slobodnih soba
-003 Koliko košta soba po noći
-004 Mogu li dobiti dodatnu ključ karticu
-005 Možete li očistiti sobu
-006 Mogu li zatražiti kasniju odjavu
-007 Koliko je mjesečna kirija
-008 Koga kontaktirati za održavanje
-009 Ima li zgrada lift
-010 Je li u mirnom kraju
-011 Na kojem je spratu stan
-012 Izvinite, kako doći do
-013 Skrenite lijevo na semaforu
-014 Možete li me ovdje ostaviti
-015 Skrenite desno na sljedećem uglu
-016 To je tačno preko puta parka
-017 Mogu li odavde doći pješice
-018 Idite dok ne ugledate most
-019 Jednu kartu za centar, molim
-020 Koliko je stanica do stanice
-021 Ide li ovaj autobus na aerodrom
-022 Gdje mogu kupiti metro karticu
-023 U koliko sati stiže sljedeći voz
-024 Gdje mogu uzeti kolica za kupovinu
-025 Pripremam se za maraton
-026 Je li auto automatik ili ručni
-027 Uspori, ima ležeći policajac
-028 Gdje je najbliža benzinska pumpa
-029 Drži pogled na putu
-030 Je li parking uključen
-031 Šta misliš o ovome
-032 Nemam čvrst stav o tome
-033 To je vrlo opravdana primjedba
-034 U tome se slažem s tobom
-035 To ima mnogo smisla
-036 Bojim se da se ne slažem
-037 Ja to vidim malo drugačije
-038 Pogledajmo obje strane
-039 Koja mjesta ovdje treba vidjeti
-040 U koliko sati se otvara muzej
-041 Možete li nas slikati
-042 Koliko košta ulaz
-043 Gdje je turistički info centar
-044 Ima li popusta za studente
-045 Gdje je najbliže odmorište
-046 Je li ovdje sigurno šetati
-047 Posjećujemo tri dana
-048 Veoma mi se svidio ovaj grad
-049 Gdje je najbliža policijska stanica
-050 Imate li komplet prve pomoći
-051 Moram kod doktora
-052 Imam temperaturu i kašalj
-053 Uzimaj dva puta dnevno poslije jela
-054 Moraš se dosta odmarati
-055 Treba li mi recept za ovo
-056 Koliko često uzimati ovaj lijek
-057 Želim zakazati termin
-058 Koliko dugo imaš ove simptome
-059 Danas radim od kuće
-060 Možete li mi dati novosti
-061 Moram uzeti slobodan dan
-062 Šta nam je danas najvažnije
-063 Radim na izvještaju
-064 Molim pošalji mi konačnu verziju
-065 Ko je zadužen za ovaj projekat
-066 Hvala na trudu
-067 Reci mi nešto o sebi
-068 Zašto želiš raditi ovdje
-069 Imam pet godina iskustva
-070 Imaš li pitanja za nas
-071 Zašto si napustio prethodni posao
-072 Koliko brzo ću dobiti odgovor
-073 Mogu početi sljedećeg mjeseca
-074 Zakažimo naknadni sastanak
-075 Uskoro ću poslati bilješke sa sastanka
-076 Pogledajmo brojke
-077 Kao što vidite na ovom grafikonu
-078 Završimo sastanak
-079 Hvala na vrijednom doprinosu
-080 Mislim da ste pogriješili broj"""
-LANG['sq'] = """001 Karta ime e çelësit nuk funksionon
-002 A keni dhoma të lira
-003 Sa kushton një dhomë për natë
-004 A mund të marr një kartë shtesë
-005 A mund ta pastroni dhomën
-006 A mund të dal më vonë
-007 Sa është qiraja mujore
-008 Kë të kontaktoj për mirëmbajtje
-009 A ka ashensor ndërtesa
-010 A është në një lagje të qetë
-011 Në cilin kat është apartamenti
-012 Më falni, si të shkoj te
-013 Kthehu majtas te semafori
-014 A mund të më lini këtu
-015 Kthehu djathtas në qoshen tjetër
-016 Është pikërisht përballë parkut
-017 A mund të shkoj atje në këmbë
-018 Vazhdo derisa të shohësh urën
-019 Një biletë për qendrën, ju lutem
-020 Sa stacione ka deri te stacioni
-021 A shkon ky autobus në aeroport
-022 Ku mund të blej një kartë metroje
-023 Në ç'orë arrin treni tjetër
-024 Ku mund të marr një karrocë
-025 Po stërvitem për një maratonë
-026 A është makinë automatike apo manuale
-027 Ngadalëso, ka një pengesë shpejtësie
-028 Ku është pompa e benzinës
-029 Mbaji sytë te rruga
-030 A përfshihet vendi i parkimit
-031 Çfarë mendon për këtë
-032 Nuk kam siguri për këtë
-033 Është një pikë shumë e drejtë
-034 Këtu jam me ty
-035 Ka shumë kuptim
-036 Kam frikë se nuk pajtohem
-037 Unë e shoh pak ndryshe
-038 Të shohim të dyja anët
-039 Cilat janë vendet që duhen parë këtu
-040 Në ç'orë hapet muzeu
-041 A mund të na bëni një foto
-042 Sa kushton hyrja
-043 Ku është qendra e informacionit turistik
-044 A ka zbritje për studentë
-045 Ku është vendi i pushimit
-046 A është e sigurt kjo zonë
-047 Po vizitojmë për tri ditë
-048 Më pëlqeu shumë ky qytet
-049 Ku është policia më afër
-050 A keni kuti të ndihmës së parë
-051 Duhet të shoh një mjek
-052 Kam ethe dhe kollë
-053 Merre dy herë në ditë pas ushqimit
-054 Duhet të pushosh shumë
-055 A më duhet recetë për këtë
-056 Sa shpesh ta marr këtë ilaç
-057 Dua të caktoj një takim
-058 Sa kohë i ke këto simptoma
-059 Sot punoj nga shtëpia
-060 A mund të më jepni një përditësim
-061 Më duhet të marr një ditë pushimi
-062 Cila është prioriteti ynë sot
-063 Po punoj te raporti
-064 Ju lutem, më dërgoni versionin përfundimtar
-065 Kush është përgjegjës për këtë projekt
-066 Faleminderit për punën e palodhur
-067 Më trego pak për veten
-068 Pse dëshiron të punosh këtu
-069 Kam pesë vjet përvojë
-070 A ke pyetje për ne
-071 Pse e le punën e fundit
-072 Sa shpejt do të marr përgjigje
-073 Mund të filloj muajin e ardhshëm
-074 Të caktojmë një takim vijues
-075 Do të dërgoj shënimet së shpejti
-076 Të shohim shifrat
-077 Siç shihni në këtë grafik
-078 Ta përfundojmë takimin
-079 Faleminderit për kontributin e çmuar
-080 Mendoj se keni zgjedhur numrin e gabuar"""
-LANG['mk'] = """001 Мојата клуч картичка не работи
-002 Имате ли слободни соби
-003 Колку чини соба за ноќ
-004 Можам ли да добијам дополнителна картичка
-005 Можете ли да ја исчистите собата
-006 Можам ли да побарам подоцнежно одјавување
-007 Колку е месечниот кирија
-008 Кого да го контактирам за одржување
-009 Дали зградата има лифт
-010 Дали е во тивко соседство
-011 На кој кат е станот
-012 Извинете, како да стигнам до
-013 Свртете лево на семафорот
-014 Можете ли да ме спуштите тука
-015 Свртете десно на следниот агол
-016 Тоа е точно спроти паркот
-017 Можам ли оттука да одам пешки
-018 Продолжете додека не го видите мостот
-019 Една карта до центарот, ве молам
-020 Колку станици има до станицата
-021 Дали овој автобус оди до аеродромот
-022 Каде можам да купам метро картичка
-023 Во колку часот пристигнува следниот воз
-024 Каде можам да земам количка
-025 Се подготвувам за маратон
-026 Дали колата е автоматик или мануел
-027 Забави, има ограничувач на брзина
-028 Каде е најблиската бензинска пумпа
-029 Држи го погледот на патот
-030 Дали паркингот е вклучен
-031 Што мислиш за ова
-032 Немам цврст став за тоа
-033 Тоа е многу праведна забелешка
-034 Во тоа се согласувам со тебе
-035 Има многу смисла
-036 Се плашам дека не се согласувам
-037 Јас го гледам малку поинаку
-038 Да ги погледнеме двете страни
-039 Кои места тука мора да се видат
-040 Во колку часот се отвора музејот
-041 Можете ли да нè фотографирате
-042 Колку чини влезот
-043 Каде е туристичкиот информативен центар
-044 Има ли попуст за студенти
-045 Каде е најблиското одморалиште
-046 Дали е безбедно да се шета тука
-047 Посетуваме три дена
-048 Многу ми се допадна овој град
-049 Каде е најблиската полициска станица
-050 Имате ли комплет за прва помош
-051 Треба да одам на лекар
-052 Имам температура и кашлица
-053 Земај два пати дневно по јадење
-054 Треба многу да се одмараш
-055 Дали ми треба рецепт за ова
-056 Колку често да го земам лекот
-057 Сакам да закажам термин
-058 Колку долго ги имаш овие симптоми
-059 Денес работам од дома
-060 Можете ли да ми дадете новости
-061 Треба да земам слободен ден
-062 Кој е нашиот приоритет денес
-063 Работам на извештајот
-064 Те молам, испрати ја конечната верзија
-065 Кој е одговорен за овој проект
-066 Благодарам за напорната работа
-067 Кажи ми нешто за себе
-068 Зошто сакаш да работиш тука
-069 Имам пет години искуство
-070 Имаш ли прашања за нас
-071 Зошто го напушти претходниот работа
-072 Колку брзо ќе добијам одговор
-073 Можам да започнам следниот месец
-074 Да закажеме последователен состанок
-075 Наскоро ќе ги испратам белешките
-076 Да ги погледнеме бројките
-077 Како што гледате на овој графикон
-078 Да го завршиме состанокот
-079 Благодарам за вредниот придонес
-080 Мислам дека го погрешивте бројот"""
-LANG['be'] = """001 Мая картка-ключ не працуе
-002 Ці ёсць у вас вольныя нумары
-003 Колькі каштуе нумар за ноч
-004 Ці можна атрымаць дадатковую картку
-005 Ці можаце прыбраць нумар
-006 Ці можна больш познае выселенне
-007 Колькі каштуе арэнда ў месяц
-008 Да каго звяртацца па рамонт
-009 Ці ёсць у будынку ліфт
-010 Ці ціхі гэта раён
-011 На якім паверсе кватэра
-012 Прабачце, як дайсці да
-013 На святлафоры павярніце налева
-014 Ці можаце высадзіць мяне тут
-015 На наступным рагу павярніце направа
-016 Гэта якраз насупраць парку
-017 Ці магу дайсці туды пешшу
-018 Ідзіце, пакуль не ўбачыце мост
-019 Адзін білет у цэнтр, калі ласка
-020 Колькі прыпынкаў да вакзала
-021 Ці едзе гэты аўтобус у аэрапорт
-022 Дзе купіць картку метро
-023 Калі прыбывае наступны цягнік
-024 Дзе ўзяць каляску для пакупак
-025 Я рыхтуюся да марафона
-026 Гэта аўтамат ці механіка
-027 Едзь павольней, тут лежачы паліцэйскі
-028 Дзе бліжэйшая запраўка
-029 Глядзі на дарогу
-030 Ці ўключана месца для парковкі
-031 Што ты пра гэта думаеш
-032 У мяне няма цвёрдай думкі
-033 Гэта вельмі справядлівае заўвагі
-034 Тут я з табой
-035 У гэтым ёсць вялікі сэнс
-036 На жаль, не пагаджуся
-037 Я бачу гэта крыху па-іншаму
-038 Паглядзім на абодва бакі
-039 Якія месцы тут абавязкова агледзець
-040 Калі адчыняецца музей
-041 Ці можаце нас сфатаграфаваць
-042 Колькі каштуе ўваход
-043 Дзе турыстычны інфармацыйны цэнтр
-044 Ці ёсць зніжка для студэнтаў
-045 Дзе бліжэйшае месца адпачынку
-046 Ці бяспечна тут гуляць
-047 Мы тут тры дні
-048 Мне вельмі спадабаўся гэты горад
-049 Дзе бліжэйшы пастарунак
-050 Ці ёсць у вас аптэчка
-051 Мне трэба да ўрача
-052 У мяне тэмпература і кашаль
-053 Прымай двойчы на дзень пасля ежы
-054 Табе трэба шмат адпачываць
-055 Ці патрэбен рэцэпт на гэта
-056 Як часта прымаць гэта лякарства
-057 Хачу запісацца на прыём
-058 Як даўно ў цябе гэтыя сімптомы
-059 Сёння працую з дома
-060 Ці можаце расказаць навіны
-061 Мне трэба ўзяць выхадны
-062 Што сёння галоўнае
-063 Я працую над справаздачай
-064 Калі ласка, дашлі канчатковую версію
-065 Хто адказвае за гэты праект
-066 Дзякуй за цяжкую працу
-067 Раскажы крыху пра сябе
-068 Чаму ты хочаш тут працаваць
-069 У мяне пяць гадоў вопыту
-070 Ці ёсць у цябе пытанні да нас
-071 Чаму ты пакінуў папярэднюю працу
-072 Як хутка я атрымаю адказ
-073 Магу пачаць у наступным месяцы
-074 Давай прызначым наступную сустрэчу
-075 Хутка дашлю нататкі сустрэчы
-076 Паглядзім на лічбы
-077 Як відаць на гэтай дыяграме
-078 Давайце завершым сустрэчу
-079 Дзякуй за каштоўны ўклад
-080 Здаецца, вы набралі няправільны нумар"""
-T = build(LANG, A, B)
+
+LANG, T = anchored(CODES, """
+my key card is not working=Mano kambario kortelė neveikia|Mana atslēgas karte nedarbojas|Mu võtmekaart ei tööta|My sleutelkaart werk nie|A miña tarxeta chave non funciona|Moja ključ kartica ne radi|Karta ime e çelësit nuk funksionon|Мојата клуч картичка не работи|Мая картка-ключ не працуе
+do you have any vacant rooms=Ar turite laisvų kambarių|Vai jums ir brīvas istabas|Kas teil on vabu tube|Het julle enige leë kamers|Tedes habitacións libres|Imate li slobodnih soba|A keni dhoma të lira|Имате ли слободни соби|Ці ёсць у вас вольныя нумары
+how much is a room per night=Kiek kainuoja kambarys per naktį|Cik maksā istaba par nakti|Kui palju tuba öö eest maksab|Hoeveel kos 'n kamer per nag|Canto custa unha habitación por noite|Koliko košta soba po noći|Sa kushton një dhomë për natë|Колку чини соба за ноќ|Колькі каштуе нумар за ноч
+can I get an extra key card=Ar galiu gauti papildomą kortelę|Vai varu saņemt papildu atslēgas karti|Kas saan lisavõtmekaardi|Kan ek 'n ekstra sleutelkaart kry|Podo ter unha tarxeta chave extra|Mogu li dobiti dodatnu ključ karticu|A mund të marr një kartë shtesë|Можам ли да добијам дополнителна картичка|Ці можна атрымаць дадатковую картку
+could you clean the room, please=Ar galėtumėte sutvarkyti kambarį|Vai varētu satīrīt istabu|Kas saaksite toa koristada|Kan jy die kamer skoonmaak asseblief|Podería limpar a habitación|Možete li očistiti sobu|A mund ta pastroni dhomën|Можете ли да ја исчистите собата|Ці можаце прыбраць нумар
+can I request a late check-out=Ar galiu paprašyti vėlesnio išsiregistravimo|Vai varu lūgt vēlāku izrakstīšanos|Kas saan hilisemat väljaregistreerimist|Kan ek laat uitteken versoek|Podo pedir un check-out tardío|Mogu li zatražiti kasniju odjavu|A mund të dal më vonë|Можам ли да побарам подоцнежно одјавување|Ці можна больш познае выселенне
+how much is the monthly rent=Kiek kainuoja nuoma per mėnesį|Cik maksā mēneša noma|Kui suur on kuurent|Hoeveel is die maandelikse huur|Canto é o aluguer mensual|Koliko je mjesečna kirija|Sa është qiraja mujore|Колку е месечниот кирија|Колькі каштуе арэнда ў месяц
+who do I contact for maintenance=Su kuo susisiekti dėl remonto|Ar ko sazināties par remontu|Kellega ühendust võtta hoolduse jaoks|Wie kontak ek vir instandhouding|A quen contacto para mantemento|Koga kontaktirati za održavanje|Kë të kontaktoj për mirëmbajtje|Кого да го контактирам за одржување|Да каго звяртацца па рамонт
+does the building have an elevator=Ar pastate yra liftas|Vai ēkā ir lifts|Kas majas on lift|Het die gebou 'n hysbak|Ten ascensor o edificio|Ima li zgrada lift|A ka ashensor ndërtesa|Дали зградата има лифт|Ці ёсць у будынку ліфт
+is it in a quiet neighborhood=Ar tai ramus rajonas|Vai tā ir kluša apkaime|Kas see on vaikne naabruskond|Is dit in 'n rustige buurt|Está nun barrio tranquilo|Je li u mirnom kraju|A është në një lagje të qetë|Дали е во тивко соседство|Ці ціхі гэта раён
+what floor is the apartment on=Kuriame aukšte butas|Kurā stāvā ir dzīvoklis|Mitmendal korrusel korter on|Op watter verdieping is die woonstel|En que piso está o apartamento|Na kojem je spratu stan|Në cilin kat është apartamenti|На кој кат е станот|На якім паверсе кватэра
+excuse me, how do I get to=Atsiprašau, kaip nueiti į|Atvainojiet, kā nokļūt līdz|Vabandust, kuidas jõuda|Verskoon my, hoe kom ek by|Perdón, como chego a|Izvinite, kako doći do|Më falni, si të shkoj te|Извинете, како да стигнам до|Прабачце, як дайсці да
+turn left at the traffic light=Prie šviesoforo sukite į kairę|Pie luksofora pagriezieties pa kreisi|Pöörake foori juures vasakule|Draai links by die verkeersligte|Xira á esquerda no semáforo|Skrenite lijevo na semaforu|Kthehu majtas te semafori|Свртете лево на семафорот|На святлафоры павярніце налева
+can you drop me off here=Ar galite mane čia išleisti|Vai varat mani šeit izlaist|Kas jätate mu siin maha|Kan jy my hier aflaai|Podes deixarme aquí|Možete li me ovdje ostaviti|A mund të më lini këtu|Можете ли да ме спуштите тука|Ці можаце высадзіць мяне тут
+turn right at the next corner=Kitame kampe sukite į dešinę|Nākamajā stūrī pagriezieties pa labi|Pöörake järgmisel nurgal paremale|Draai regs by die volgende hoek|Xira á dereita na próxima esquina|Skrenite desno na sljedećem uglu|Kthehu djathtas në qoshen tjetër|Свртете десно на следниот агол|На наступным рагу павярніце направа
+it is right across from the park=Tai tiesiai priešais parką|Tas atrodas tieši pretī parkam|See on otse pargi vastas|Dit is reg oorkant die park|Está xusto enfronte do parque|To je tačno preko puta parka|Është pikërisht përballë parkut|Тоа е точно спроти паркот|Гэта якраз насупраць парку
+can I walk there from here=Ar galiu ten nueiti pėsčiomis|Vai varu turp aiziet kājām|Kas ma saan sinna jala minna|Kan ek van hier af soontoe loop|Podo ir andando desde aquí|Mogu li odavde doći pješice|A mund të shkoj atje në këmbë|Можам ли оттука да одам пешки|Ці магу дайсці туды пешшу
+keep going until you see the bridge=Eikite, kol pamatysite tiltą|Ejiet, līdz ieraugāt tiltu|Minge, kuni näete silda|Gaan aan tot jy die brug sien|Segue ata ver a ponte|Idite dok ne ugledate most|Vazhdo derisa të shohësh urën|Продолжете додека не го видите мостот|Ідзіце, пакуль не ўбачыце мост
+one ticket to the city center, please=Vieną bilietą į centrą, prašau|Vienu biļeti uz centru, lūdzu|Üks pilet kesklinna, palun|Een kaartjie na die middestad asseblief|Un billete ao centro, por favor|Jednu kartu za centar, molim|Një biletë për qendrën, ju lutem|Една карта до центарот, ве молам|Адзін білет у цэнтр, калі ласка
+how many stops until the station=Kiek stotelių iki stoties|Cik pieturas līdz stacijai|Mitu peatust on jaamani|Hoeveel haltes tot by die stasie|Cantas paradas hai ata a estación|Koliko je stanica do stanice|Sa stacione ka deri te stacioni|Колку станици има до станицата|Колькі прыпынкаў да вакзала
+does this bus go to the airport=Ar šis autobusas važiuoja į oro uostą|Vai šis autobuss brauc uz lidostu|Kas see buss sõidab lennujaama|Gaan hierdie bus lughawe toe|Vai este autobús ao aeroporto|Ide li ovaj autobus na aerodrom|A shkon ky autobus në aeroport|Дали овој автобус оди до аеродромот|Ці едзе гэты аўтобус у аэрапорт
+where can I buy a metro card=Kur galiu nusipirkti metro kortelę|Kur varu nopirkt metro karti|Kust saan metrookaardi osta|Waar kan ek 'n metrokaart koop|Onde podo mercar unha tarxeta de metro|Gdje mogu kupiti metro karticu|Ku mund të blej një kartë metroje|Каде можам да купам метро картичка|Дзе купіць картку метро
+what time does the next train arrive=Kelintą valandą atvyksta kitas traukinys|Cikos pienāk nākamais vilciens|Mis kell järgmine rong saabub|Hoe laat kom die volgende trein aan|A que hora chega o seguinte tren|U koliko sati stiže sljedeći voz|Në ç'orë arrin treni tjetër|Во колку часот пристигнува следниот воз|Калі прыбывае наступны цягнік
+where can I get a shopping cart=Kur galiu gauti pirkinių vežimėlį|Kur varu dabūt iepirkumu ratiņus|Kust saan ostukäru|Waar kry ek 'n inkopiemandjie|Onde podo coller un carriño|Gdje mogu uzeti kolica za kupovinu|Ku mund të marr një karrocë|Каде можам да земам количка|Дзе ўзяць каляску для пакупак
+I am training for a marathon=Ruošiuosi maratonui|Gatavojos maratonam|Valmistun maratoniks|Ek oefen vir 'n marathon|Estou adestrando para unha maratón|Pripremam se za maraton|Po stërvitem për një maratonë|Се подготвувам за маратон|Я рыхтуюся да марафона
+is it an automatic or manual car=Ar automobilis automatinis, ar mechaninis|Vai auto ir automātiskais vai manuālais|Kas auto on automaat või manuaal|Is dit 'n outomatiese of handrat kar|É un coche automático ou manual|Je li auto automatik ili ručni|A është makinë automatike apo manuale|Дали колата е автоматик или мануел|Гэта аўтамат ці механіка
+slow down, there is a speed bump=Lėčiau, čia greičio slenkstis|Lēnāk, šeit ir ātruma slieksnis|Sõida aeglasemalt, siin on lõhkumine|Ry stadiger, daar is 'n spoedwal|Vai máis amodo, hai un lombo|Uspori, ima ležeći policajac|Ngadalëso, ka një pengesë shpejtësie|Забави, има ограничувач на брзина|Едзь павольней, тут лежачы паліцэйскі
+where is the nearest gas station=Kur artimiausia degalinė|Kur ir tuvākā degvielas uzpildes stacija|Kus on lähim tankla|Waar is die naaste vulstasie|Onde está a gasolineira máis próxima|Gdje je najbliža benzinska pumpa|Ku është pompa e benzinës|Каде е најблиската бензинска пумпа|Дзе бліжэйшая запраўка
+keep your eyes on the road=Žiūrėk į kelią|Skaties uz ceļu|Hoia silmad teel|Hou jou oë op die pad|Mantén os ollos na estrada|Drži pogled na putu|Mbaji sytë te rruga|Држи го погледот на патот|Глядзі на дарогу
+is there a parking space included=Ar stovėjimo vieta įskaičiuota|Vai stāvvieta ir iekļauta|Kas parkimiskoht on hinna sees|Is parkering ingesluit|Inclúe praza de aparcamento|Je li parking uključen|A përfshihet vendi i parkimit|Дали паркингот е вклучен|Ці ўключана месца для парковкі
+what do you think about this=Ką apie tai manai|Ko tu par to domā|Mis sa sellest arvad|Wat dink jy hiervan|Que opinas diso|Šta misliš o ovome|Çfarë mendon për këtë|Што мислиш за ова|Што ты пра гэта думаеш
+I am not so sure about that=Dėl to dar abejoju|Man nav pārliecības par to|Selles ei ole ma kuigi kindel|Ek is nie so seker daaroor nie|Non teño unha opinión firme|Nemam čvrst stav o tome|Nuk kam siguri për këtë|Немам цврст став за тоа|У мяне няма цвёрдай думкі
+that is a very fair point=Tai labai teisingas pastebėjimas|Tas ir ļoti taisnīgs apgalvojums|See on väga õiglane märkus|Dit is 'n baie billike punt|É un punto moi xusto|To je vrlo opravdana primjedba|Është një pikë shumë e drejtë|Тоа е многу праведна забелешка|Гэта вельмі справядлівае заўвагі
+I am with you on that=Čia sutinku su tavimi|Šajā jautājumā esmu ar tevi|Selles olen sinuga nõus|Ek stem daarmee saam|Nisto estou contigo|U tome se slažem s tobom|Këtu jam me ty|Во тоа се согласувам со тебе|Тут я з табой
+that makes a lot of sense=Tai labai logiška|Tam ir liela jēga|See on väga mõistlik|Dit maak baie sin|Ten moito sentido|To ima mnogo smisla|Ka shumë kuptim|Има многу смисла|У гэтым ёсць вялікі сэнс
+I am afraid I do not agree=Deja, nesutinku|Diemžēl nepiekrītu|Kahjuks ma ei nõustu|Ek vrees ek stem nie saam nie|Temo que non estou de acordo|Bojim se da se ne slažem|Kam frikë se nuk pajtohem|Се плашам дека не се согласувам|На жаль, не пагаджуся
+I see it a bit differently=Aš tai matau kiek kitaip|Es to redzu mazliet citādi|Ma näen seda veidi teisiti|Ek sien dit 'n bietjie anders|Vexo o asunto un pouco distinto|Ja to vidim malo drugačije|Unë e shoh pak ndryshe|Јас го гледам малку поинаку|Я бачу гэта крыху па-іншаму
+let us look at both sides=Pažiūrėkime į abi puses|Aplūkosim abas puses|Vaatame mõlemat poolt|Kom ons kyk na albei kante|Miremos ambos lados|Pogledajmo obje strane|Të shohim të dyja anët|Да ги погледнеме двете страни|Паглядзім на абодва бакі
+what are the must-see places here=Kokios čia vietos būtinos aplankyti|Kādas vietas šeit noteikti jāredz|Mis kohad siin kindlasti vaatamist väärivad|Watter plekke moet ek hier sien|Que lugares hai que ver aquí|Koja mjesta ovdje treba vidjeti|Cilat janë vendet që duhen parë këtu|Кои места тука мора да се видат|Якія месцы тут абавязкова агледзець
+what time does the museum open=Kelintą valandą atsidaro muziejus|Cikos atveras muzejs|Mis kell muuseum avatakse|Hoe laat maak die museum oop|A que hora abre o museo|U koliko sati se otvara muzej|Në ç'orë hapet muzeu|Во колку часот се отвора музејот|Калі адчыняецца музей
+could you take a photo of us=Ar galėtumėte mus nufotografuoti|Vai varat mūs nofotografēt|Kas saaksite meid pildistada|Kan jy 'n foto van ons neem|Podería sacarnos unha foto|Možete li nas slikati|A mund të na bëni një foto|Можете ли да нè фотографирате|Ці можаце нас сфатаграфаваць
+how much is the entrance fee=Kiek kainuoja įėjimas|Cik maksā ieeja|Kui palju sissepääs maksab|Hoeveel kos die ingang|Canto custa a entrada|Koliko košta ulaz|Sa kushton hyrja|Колку чини влезот|Колькі каштуе ўваход
+where is the tourist information center=Kur turizmo informacijos centras|Kur ir tūrisma informācijas centrs|Kus on turismiinfokeskus|Waar is die toeristeinligtingsentrum|Onde está a oficina de turismo|Gdje je turistički info centar|Ku është qendra e informacionit turistik|Каде е туристичкиот информативен центар|Дзе турыстычны інфармацыйны цэнтр
+is there a discount for students=Ar yra nuolaida studentams|Vai ir atlaide studentiem|Kas üliõpilastel on soodustus|Is daar 'n afslag vir studente|Hai desconto para estudantes|Ima li popusta za studente|A ka zbritje për studentë|Има ли попуст за студенти|Ці ёсць зніжка для студэнтаў
+where is the nearest rest area=Kur artimiausia poilsio vieta|Kur ir tuvākā atpūtas vieta|Kus on lähim puhkekoht|Waar is die naaste rusplek|Onde está a zona de descanso|Gdje je najbliže odmorište|Ku është vendi i pushimit|Каде е најблиското одморалиште|Дзе бліжэйшае месца адпачынку
+is this area safe to walk around=Ar šis rajonas saugus pasivaikščioti|Vai šajā apkaimē ir droši staigāt|Kas siin piirkonnas on ohutu ringi jalutada|Is dit hier veilig om te stap|É seguro pasear por esta zona|Je li ovdje sigurno šetati|A është e sigurt kjo zonë|Дали е безбедно да се шета тука|Ці бяспечна тут гуляць
+we are visiting for three days=Lankomės tris dienas|Esam šeit trīs dienas|Oleme siin kolm päeva|Ons kuier drie dae|Estamos de visita tres días|Posjećujemo tri dana|Po vizitojmë për tri ditë|Посетуваме три дена|Мы тут тры дні
+I really enjoyed visiting this city=Man labai patiko šis miestas|Man ļoti patika šī pilsēta|Mulle meeldis see linn väga|Ek het die stad baie geniet|Gustoume moito visitar esta cidade|Veoma mi se svidio ovaj grad|Më pëlqeu shumë ky qytet|Многу ми се допадна овој град|Мне вельмі спадабаўся гэты горад
+where is the nearest police station=Kur artimiausias policijos komisariatas|Kur ir tuvākā policijas iecirknis|Kus on lähim politseijaoskond|Waar is die naaste polisiestasie|Onde está a comisaría máis próxima|Gdje je najbliža policijska stanica|Ku është policia më afër|Каде е најблиската полициска станица|Дзе бліжэйшы пастарунак
+do you have a first-aid kit=Ar turite pirmosios pagalbos vaistinėlę|Vai jums ir pirmās palīdzības komplekts|Kas teil on esmaabikomplekt|Het julle 'n noodhulpkissie|Tedes un botiquín|Imate li komplet prve pomoći|A keni kuti të ndihmës së parë|Имате ли комплет за прва помош|Ці ёсць у вас аптэчка
+I need to see a doctor=Man reikia pas gydytoją|Man jāiet pie ārsta|Pean arsti juurde minema|Ek moet 'n dokter sien|Necesito ver un médico|Moram kod doktora|Duhet të shoh një mjek|Треба да одам на лекар|Мне трэба да ўрача
+I have a fever and a cough=Turiu karščiavimą ir kosulį|Man ir drudzis un klepus|Mul on palavik ja köha|Ek het koors en 'n hoes|Teño febre e tose|Imam temperaturu i kašalj|Kam ethe dhe kollë|Имам температура и кашлица|У мяне тэмпература і кашаль
+take it twice a day after meals=Vartok du kartus per dieną po valgio|Lieto divreiz dienā pēc ēšanas|Võta kaks korda päevas pärast sööki|Neem dit twee keer per dag|Tómao dúas veces ao día|Uzimaj dva puta dnevno poslije jela|Merre dy herë në ditë pas ushqimit|Земај два пати дневно по јадење|Прымай двойчы на дзень пасля ежы
+you need to get plenty of rest=Tau reikia daug ilsėtis|Tev jāatpūšas pietiekami|Sa pead palju puhkama|Jy moet baie rus kry|Tes que descansar moito|Moraš se dosta odmarati|Duhet të pushosh shumë|Треба многу да се одмараш|Табе трэба шмат адпачываць
+do I need a prescription for this=Ar tam reikia recepto|Vai tam vajag recepti|Kas selleks on retsepti vaja|Het ek 'n voorskrif hiervoor nodig|Necesito receita para isto|Treba li mi recept za ovo|A më duhet recetë për këtë|Дали ми треба рецепт за ова|Ці патрэбен рэцэпт на гэта
+how often should I take this medicine=Kaip dažnai vartoti šį vaistą|Cik bieži lietot šīs zāles|Kui tihti seda ravimit võtta|Hoe dikwels moet ek dit neem|Con que frecuencia debo tomar este medicamento|Koliko često uzimati ovaj lijek|Sa shpesh ta marr këtë ilaç|Колку често да го земам лекот|Як часта прымаць гэта лякарства
+I would like to book an appointment=Norėčiau užsiregistruoti vizitui|Vēlos pierakstīties vizītei|Soovin aega broneerida|Ek wil graag 'n afspraak maak|Quero reservar unha cita|Želim zakazati termin|Dua të caktoj një takim|Сакам да закажам термин|Хачу запісацца на прыём
+how long have you had these symptoms=Kiek laiko jau turi šiuos simptomus|Cik ilgi tev ir šie simptomi|Kui kaua sul need sümptomid on olnud|Hoe lank het jy hierdie simptome|Canto tempo levas con estes síntomas|Koliko dugo imaš ove simptome|Sa kohë i ke këto simptoma|Колку долго ги имаш овие симптоми|Як даўно ў цябе гэтыя сімптомы
+I am working from home today=Šiandien dirbu iš namų|Šodien strādāju no mājām|Täna töötan kodust|Ek werk vandag van die huis af|Hoxe traballo desde casa|Danas radim od kuće|Sot punoj nga shtëpia|Денес работам од дома|Сёння працую з дома
+could you give me an update=Ar galėtumėte pateikti naujienas|Vai varat dot jaunumus|Kas annaksite uuendust|Kan jy my 'n opdatering gee|Podería darme unha actualización|Možete li mi dati novosti|A mund të më jepni një përditësim|Можете ли да ми дадете новости|Ці можаце расказаць навіны
+I need to take a day off=Man reikia laisvos dienos|Man jāņem brīvdiena|Pean võtma vaba päeva|Ek moet 'n dag af neem|Necesito coller un día libre|Moram uzeti slobodan dan|Më duhet të marr një ditë pushimi|Треба да земам слободен ден|Мне трэба ўзяць выхадны
+what is our top priority today=Kas šiandien svarbiausia|Kas šodien ir svarīgākais|Mis on täna kõige tähtsam|Wat is ons topprioriteit vandag|Cal é a nosa prioridade hoxe|Šta nam je danas najvažnije|Cila është prioriteti ynë sot|Кој е нашиот приоритет денес|Што сёння галоўнае
+I am working on the report=Dirbu prie ataskaitos|Strādāju pie ziņojuma|Töötan aruande kallal|Ek werk aan die verslag|Estou traballando no informe|Radim na izvještaju|Po punoj te raporti|Работам на извештајот|Я працую над справаздачай
+please send me the final version=Prašau atsiųsti galutinę versiją|Lūdzu, atsūti galīgo versiju|Palun saada lõplik versioon|Stuur asseblief die finale weergawe|Envíame a versión final, por favor|Molim pošalji mi konačnu verziju|Ju lutem, më dërgoni versionin përfundimtar|Те молам, испрати ја конечната верзија|Калі ласка, дашлі канчатковую версію
+who is in charge of this project=Kas atsakingas už šį projektą|Kas atbild par šo projektu|Kes selle projekti eest vastutab|Wie is in beheer van hierdie projek|Quen está a cargo deste proxecto|Ko je zadužen za ovaj projekat|Kush është përgjegjës për këtë projekt|Кој е одговорен за овој проект|Хто адказвае за гэты праект
+thank you for your hard work=Ačiū už sunkų darbą|Paldies par smago darbu|Aitäh raske töö eest|Dankie vir jou harde werk|Grazas polo teu traballo duro|Hvala na trudu|Faleminderit për punën e palodhur|Благодарам за напорната работа|Дзякуй за цяжкую працу
+tell me a little about yourself=Papasakok šiek tiek apie save|Pastāsti nedaudz par sevi|Räägi endast veidi|Vertel my 'n bietjie van jouself|Cóntame algo de ti|Reci mi nešto o sebi|Më trego pak për veten|Кажи ми нешто за себе|Раскажы крыху пра сябе
+why do you want to work here=Kodėl nori čia dirbti|Kāpēc vēlies šeit strādāt|Miks sa siin töötada tahad|Hoekom wil jy hier werk|Por que queres traballar aquí|Zašto želiš raditi ovdje|Pse dëshiron të punosh këtu|Зошто сакаш да работиш тука|Чаму ты хочаш тут працаваць
+I have five years of experience=Turiu penkerių metų patirtį|Man ir pieci gadi pieredzes|Mul on viis aastat kogemust|Ek het vyf jaar ondervinding|Teño cinco anos de experiencia|Imam pet godina iskustva|Kam pesë vjet përvojë|Имам пет години искуство|У мяне пяць гадоў вопыту
+do you have any questions for us=Ar turi mums klausimų|Vai tev ir jautājumi mums|Kas sul on meile küsimusi|Het jy vrae vir ons|Tes preguntas para nós|Imaš li pitanja za nas|A ke pyetje për ne|Имаш ли прашања за нас|Ці ёсць у цябе пытанні да нас
+why did you leave your last job=Kodėl išėjai iš ankstesnio darbo|Kāpēc aizgāji no iepriekšējā darba|Miks sa eelmisest töökohast lahkusid|Hoekom het jy jou laaste werk verlaat|Por que deixaches o teu último traballo|Zašto si napustio prethodni posao|Pse e le punën e fundit|Зошто го напушти претходниот работа|Чаму ты пакінуў папярэднюю працу
+how soon will I hear back=Kada sulauksiu atsakymo|Cik drīz saņemšu atbildi|Kui varsti vastus tuleb|Hoe gou sal ek terughoor|Canto tardarei en recibir resposta|Koliko brzo ću dobiti odgovor|Sa shpejt do të marr përgjigje|Колку брзо ќе добијам одговор|Як хутка я атрымаю адказ
+I am available to start next month=Galiu pradėti kitą mėnesį|Varu sākt nākamajā mēnesī|Saan alustada järgmisel kuul|Ek kan volgende maand begin|Podo comezar o mes que vén|Mogu početi sljedećeg mjeseca|Mund të filloj muajin e ardhshëm|Можам да започнам следниот месец|Магу пачаць у наступным месяцы
+let us schedule a follow-up meeting=Suplanuokime tolesnį susitikimą|Ieplānosim sekojošu sanāksmi|Panen paika järgmise kohtumise|Kom ons skeduleer 'n opvolgvergadering|Programemos unha reunión de seguimento|Zakažimo naknadni sastanak|Të caktojmë një takim vijues|Да закажеме последователен состанок|Давай прызначым наступную сустрэчу
+I will send the meeting notes shortly=Netrukus atsiųsiu susitikimo užrašus|Drīz atsūtīšu sapulces piezīmes|Saadan koosoleku märkmed peagi|Ek sal die notule binnekort stuur|Enviarei as notas da reunión en breve|Uskoro ću poslati bilješke sa sastanka|Do të dërgoj shënimet së shpejti|Наскоро ќе ги испратам белешките|Хутка дашлю нататкі сустрэчы
+let us look at the numbers=Pažiūrėkime į skaičius|Aplūkosim skaitļus|Vaatame numbreid|Kom ons kyk na die syfers|Miremos os números|Pogledajmo brojke|Të shohim shifrat|Да ги погледнеме бројките|Паглядзім на лічбы
+as you can see on this chart=Kaip matote šioje diagramoje|Kā redzat šajā diagrammā|Nagu sellel diagrammil näha|Soos jy op hierdie grafiek kan sien|Como podes ver neste gráfico|Kao što vidite na ovom grafikonu|Siç shihni në këtë grafik|Како што гледате на овој графикон|Як відаць на гэтай дыяграме
+let us wrap up the meeting=Užbaikime susitikimą|Noslēgsim sanāksmi|Lõpetame koosoleku|Kom ons rond die vergadering af|Rematemos a reunión|Završimo sastanak|Ta përfundojmë takimin|Да го завршиме состанокот|Давайце завершым сустрэчу
+thank you for your valuable input=Ačiū už vertingą indėlį|Paldies par vērtīgo ieguldījumu|Aitäh väärtusliku panuse eest|Dankie vir jou waardevolle insette|Grazas pola túa valiosa achega|Hvala na vrijednom doprinosu|Faleminderit për kontributin e çmuar|Благодарам за вредниот придонес|Дзякуй за каштоўны ўклад
+I think you have the wrong number=Manau, apsirikote numeriu|Domāju, jūs esat sazvanījuši nepareizi|Arvan, et valisite vale numbri|Ek dink jy het die verkeerde nommer|Creo que marcou o número equivocado|Mislim da ste pogriješili broj|Mendoj se keni zgjedhur numrin e gabuar|Мислам дека го погрешивте бројот|Здаецца, вы набралі няправільны нумар
+""", build, A, B)

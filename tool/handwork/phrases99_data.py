@@ -1,407 +1,89 @@
-"""Phrases batch 99 (wave 6, slice 0:80): pl tr uk cs sv. Index-checked; gender-neutral wording; blank = unsure."""
+"""Phrases batch 99 (wave 6, slice 0:80): pl tr uk cs sv. Keyed by English; gender-neutral wording; blank = unsure."""
+from phrase_columns import anchored
 from w6 import build
 A, B = 0, 80
 CODES = ['pl', 'tr', 'uk', 'cs', 'sv']
 SCRIPT = {'pl': 'Latn', 'tr': 'Latn', 'uk': 'Cyrl', 'cs': 'Latn', 'sv': 'Latn'}
-LANG = {}
-LANG['pl'] = """001 Do zobaczenia w poniedziałek
-002 Do jutra
-003 To jest mój kolega z pracy
-004 Jasne
-005 Świetnie było cię zobaczyć
-006 Pozdrów ode mnie rodzinę
-007 Muszę już iść
-008 Miło się z tobą rozmawiało
-009 Do zobaczenia
-010 Szczęśliwej drogi do domu
-011 Miło było cię widzieć
-012 Miło było cię poznać
-013 Miłej reszty dnia
-014 Pracuję jako nauczyciel lub nauczycielka
-015 Jestem tu po raz pierwszy
-016 Jakie języki znasz
-017 Mnie również miło
-018 Jestem tu na wakacjach
-019 Studiuję tutaj
-020 Mieszkam blisko centrum miasta
-021 Uczę się angielskiego
-022 Jakie masz plany na dziś
-023 Dziś jest piękny dzień
-024 Co lubisz robić
-025 Co robisz w weekendy
-026 Szybkiego powrotu do zdrowia
-027 Udanego lotu
-028 Wszystkiego najlepszego z okazji urodzin
-029 Udanych wakacji
-030 Wszystkiego dobrego w nowym roku
-031 Miłej podróży
-032 Dobrej zabawy na imprezie
-033 Dziękuję za podwiezienie
-034 Wielkie dzięki za kolację
-035 To było bardzo miłe z twojej strony
-036 Dzięki za pomoc
-037 Przepraszam za zamieszanie
-038 Słabo cię słyszę
-039 Przepraszam, to moja pomyłka
-040 Przepraszam na chwilę
-041 Przepraszam za hałas
-042 Przepraszam za wczoraj
-043 Czy możesz mi z tym pomóc
-044 Czy możesz mówić wolniej
-045 Czy możesz mi to zapisać
-046 Czy możesz otworzyć okno
-047 Czy możesz chwilę poczekać
-048 Ścisz to, proszę
-049 Czy możesz mi pokazać, jak to działa
-050 Czy mogę cię o coś zapytać
-051 Czy możesz podać mi sól
-052 Pomóż mi, proszę
-053 Czy możesz popilnować mojej torby
-054 Czy możesz to potrzymać
-055 Oczywiście, nie ma problemu
-056 Chętnie
-057 Brzmi dobrze
-058 Obawiam się, że nie mogę
-059 Sprawdzę to dla ciebie
-060 Na razie nie
-061 Zrobię, co w mojej mocy
-062 Jeszcze nie wiem
-063 Czy sprzedajecie etui na telefon
-064 W której alejce jest ryż
-065 Czy ten produkt jest dostępny
-066 Gdzie znajdę nabiał
-067 Czy w pobliżu jest apteka
-068 Gdzie jest kasa
-069 Czy macie większy
-070 Gdzie są torby na zakupy
-071 Gdzie znajdę baterie
-072 Czy sprzedajecie parasole
-073 To trochę drogo
-074 Czy jest tańsza opcja
-075 Czy dostawa jest wliczona
-076 Jaka jest cena końcowa
-077 Ile kosztują dwa
-078 Czy dziś jest zniżka
-079 To uczciwa cena
-080 Czy to najlepsza cena"""
-LANG['tr'] = """001 Pazartesi görüşürüz
-002 Yarına kadar
-003 Bu benim iş arkadaşım
-004 Tabii ki
-005 Seni görmek harikaydı
-006 Ailene benden selam söyle
-007 Şimdi gitmem gerekiyor
-008 Seninle konuşmak güzeldi
-009 Yine görüşürüz
-010 Eve güvenli yolculuklar
-011 Seni görmek güzeldi
-012 Tanıştığımıza memnun oldum
-013 Günün geri kalanının tadını çıkar
-014 Öğretmen olarak çalışıyorum
-015 Buraya ilk kez geliyorum
-016 Hangi dilleri konuşuyorsun
-017 Bana da memnun oldum
-018 Burada tatildeyim
-019 Burada okuyorum
-020 Şehir merkezine yakın oturuyorum
-021 İngilizce öğreniyorum
-022 Bugün için planların neler
-023 Bugün güzel bir gün
-024 Ne yapmayı seversin
-025 Hafta sonları ne yaparsın
-026 Geçmiş olsun
-027 İyi uçuşlar
-028 Doğum günün kutlu olsun
-029 İyi tatiller
-030 Yeni yıl için en iyi dileklerimle
-031 Yolculuğun tadını çıkar
-032 Partide iyi eğlenceler
-033 Beni bıraktığın için teşekkürler
-034 Akşam yemeği için çok teşekkürler
-035 Bu senin çok düşünceli bir davranışıydı
-036 Bana yardım ettiğin için teşekkürler
-037 Karışıklık için özür dilerim
-038 Seni iyi duyamadım
-039 Özür dilerim, hata yaptım
-040 Bir dakika izin verir misin
-041 Gürültü için özür dilerim
-042 Dün için üzgünüm
-043 Bu konuda bana yardım eder misin
-044 Daha yavaş konuşabilir misin
-045 Bunu benim için yazar mısın
-046 Pencereyi açar mısın
-047 Bir dakika beklemenin sakıncası var mı
-048 Lütfen sesi kıs
-049 Bunun nasıl çalıştığını gösterir misin
-050 Sana bir şey sorabilir miyim
-051 Tuzu uzatır mısın
-052 Lütfen bana yardım et
-053 Çantama göz kulak olur musun
-054 Şunu tutar mısın
-055 Tabii, sorun değil
-056 Memnuniyetle
-057 Bana iyi geliyor
-058 Maalesef yapamam
-059 Senin için kontrol edeyim
-060 Şu an olmaz
-061 Elimden geleni yapacağım
-062 Henüz emin değilim
-063 Telefon kılıfı satıyor musunuz
-064 Pirinç hangi rafta
-065 Bu ürün stokta var mı
-066 Süt ürünlerini nerede bulabilirim
-067 Yakınlarda eczane var mı
-068 Kasa nerede
-069 Bunun daha büyüğü var mı
-070 Alışveriş poşetleri nerede
-071 Pilleri nerede bulabilirim
-072 Şemsiye satıyor musunuz
-073 Bu biraz pahalı
-074 Daha ucuz bir seçenek var mı
-075 Teslimat dahil mi
-076 Son fiyat nedir
-077 İkisi kaç para
-078 Bugün indirim var mı
-079 Bu adil bir fiyat
-080 En iyi fiyat bu mu"""
-LANG['uk'] = """001 До зустрічі в понеділок
-002 До завтра
-003 Це мій колега
-004 Звісно
-005 Було чудово тебе побачити
-006 Передай вітання своїй родині
-007 Мені вже треба йти
-008 Було приємно з тобою поговорити
-009 Ще побачимося
-010 Щасливої дороги додому
-011 Було приємно тебе бачити
-012 Було приємно познайомитися
-013 Гарного тобі решти дня
-014 Я викладаю
-015 Я тут уперше
-016 Якими мовами ти розмовляєш
-017 Мені теж приємно
-018 Я тут у відпустці
-019 Я тут навчаюся
-020 Я живу неподалік від центру міста
-021 Я вивчаю англійську
-022 Які в тебе плани на сьогодні
-023 Сьогодні чудовий день
-024 Що ти любиш робити
-025 Чим ти займаєшся на вихідних
-026 Швидкого одужання
-027 Приємного польоту
-028 З днем народження
-029 Гарних канікул
-030 Найкращі побажання на новий рік
-031 Приємної тобі подорожі
-032 Гарно розважся на вечірці
-033 Дякую за підвезення
-034 Щиро дякую за вечерю
-035 Це було дуже турботливо з твого боку
-036 Дякую за допомогу
-037 Вибач за плутанину
-038 Мені було погано чути
-039 Вибач, це моя помилка
-040 Вибач, на хвилинку
-041 Вибач за шум
-042 Мені шкода через учорашнє
-043 Чи не міг би ти мені з цим допомогти
-044 Чи не міг би ти говорити повільніше
-045 Чи не міг би ти це записати для мене
-046 Чи не міг би ти відчинити вікно
-047 Ти не проти зачекати хвилинку
-048 Будь ласка, зроби тихіше
-049 Покажи мені, як це працює
-050 Можна тебе дещо запитати
-051 Чи не міг би ти подати сіль
-052 Будь ласка, допоможи мені
-053 Чи не міг би ти приглянути за моєю сумкою
-054 Чи не міг би ти потримати це
-055 Звісно, без проблем
-056 З приємністю
-057 Мені це підходить
-058 На жаль, не можу
-059 Зараз перевірю
-060 Поки що ні
-061 Зроблю все, що зможу
-062 Поки не знаю
-063 Чи продаєте ви чохли для телефонів
-064 У якому ряду рис
-065 Цей товар є в наявності
-066 Де знайти молочні продукти
-067 Поруч є аптека
-068 Де знайти касу
-069 Чи є більший
-070 Де пакети для покупок
-071 Де знайти батарейки
-072 Чи продаєте ви парасольки
-073 Це трохи дорого
-074 Чи є варіант дешевший
-075 Доставка включена
-076 Яка остаточна ціна
-077 Скільки коштують два
-078 Сьогодні є знижка
-079 Це справедлива ціна
-080 Це найкраща ціна"""
-LANG['cs'] = """001 Uvidíme se v pondělí
-002 Do zítřka
-003 To je můj kolega
-004 Jistě
-005 Bylo skvělé tě vidět
-006 Pozdravuj ode mě rodinu
-007 Už musím jít
-008 Bylo příjemné si s tebou popovídat
-009 Zase na viděnou
-010 Šťastnou cestu domů
-011 Bylo fajn tě vidět
-012 Bylo mi potěšením tě poznat
-013 Užij si zbytek dne
-014 Vyučuji
-015 Jsem tu poprvé
-016 Jakými jazyky mluvíš
-017 Také mě těší
-018 Jsem tu na dovolené
-019 Studuji tady
-020 Bydlím blízko centra města
-021 Učím se anglicky
-022 Jaké máš plány na dnešek
-023 Dnes je krásný den
-024 Co rád děláš
-025 Co děláš o víkendech
-026 Brzy se uzdrav
-027 Šťastný let
-028 Všechno nejlepší k narozeninám
-029 Hezké prázdniny
-030 Nejlepší přání do nového roku
-031 Užij si cestu
-032 Pěkně se bav na večírku
-033 Děkuji za odvoz
-034 Moc děkuji za večeři
-035 To bylo od tebe velmi ohleduplné
-036 Děkuji za pomoc
-037 Omlouvám se za zmatek
-038 Špatně tě slyším
-039 Promiň, stala se chyba
-040 Promiň na chvilku
-041 Promiň za ten hluk
-042 Mrzí mě to kvůli včerejšku
-043 Mohl bys mi s tím pomoct
-044 Mohl bys mluvit pomaleji
-045 Mohl bys mi to napsat
-046 Mohl bys otevřít okno
-047 Nevadí ti chvilku počkat
-048 Ztlum to prosím
-049 Mohl bys mi ukázat, jak to funguje
-050 Mohu se tě na něco zeptat
-051 Mohl bys mi podat sůl
-052 Pomoz mi prosím
-053 Mohl bys pohlídat moji tašku
-054 Mohl bys to podržet
-055 Samozřejmě, žádný problém
-056 Rádo se stane
-057 To mi zní dobře
-058 Obávám se, že nemohu
-059 Zkontroluji to pro tebe
-060 Teď ne
-061 Udělám, co budu moct
-062 Ještě to nevím
-063 Prodáváte obaly na telefon
-064 V které uličce je rýže
-065 Je tohle zboží skladem
-066 Kde najdu mléčné výrobky
-067 Je tu poblíž lékárna
-068 Kde najdu pokladnu
-069 Máte větší
-070 Kde jsou nákupní tašky
-071 Kde najdu baterie
-072 Prodáváte deštníky
-073 To je trochu drahé
-074 Je tu levnější varianta
-075 Je doprava v ceně
-076 Jaká je konečná cena
-077 Kolik stojí dva
-078 Je dnes sleva
-079 To je spravedlivá cena
-080 Je to nejlepší cena"""
-LANG['sv'] = """001 Vi ses på måndag
-002 Till i morgon
-003 Det här är min kollega
-004 Absolut
-005 Det var kul att se dig
-006 Hälsa din familj från mig
-007 Jag måste gå nu
-008 Det var trevligt att prata med dig
-009 Vi ses
-010 Trevlig hemresa
-011 Det var roligt att se dig
-012 Det var trevligt att träffa dig
-013 Njut av resten av dagen
-014 Jag arbetar som lärare
-015 Det här är första gången jag är här
-016 Vilka språk talar du
-017 Detsamma, trevligt att träffas
-018 Jag är här på semester
-019 Jag studerar här
-020 Jag bor nära stadens centrum
-021 Jag lär mig engelska
-022 Vad har du för planer i dag
-023 Det är en härlig dag i dag
-024 Vad gillar du att göra
-025 Vad gör du på helgerna
-026 Krya på dig
-027 Trevlig flygning
-028 Grattis på födelsedagen
-029 Trevlig semester
-030 Allt gott inför det nya året
-031 Njut av resan
-032 Ha så kul på festen
-033 Tack för skjutsen
-034 Tack så mycket för middagen
-035 Det var mycket omtänksamt av dig
-036 Tack för hjälpen
-037 Ursäkta förväxlingen
-038 Jag hörde dig inte riktigt
-039 Förlåt, jag gjorde ett misstag
-040 Ursäkta mig en stund
-041 Förlåt för oväsendet
-042 Jag är ledsen för i går
-043 Kan du hjälpa mig med det här
-044 Kan du prata långsammare
-045 Kan du skriva ner det åt mig
-046 Kan du öppna fönstret
-047 Har du något emot att vänta en stund
-048 Sänk ljudet, tack
-049 Kan du visa mig hur det fungerar
-050 Får jag fråga dig något
-051 Kan du skicka saltet
-052 Hjälp mig, tack
-053 Kan du hålla ett öga på min väska
-054 Kan du hålla i det här
-055 Självklart, inga problem
-056 Gärna
-057 Det låter bra för mig
-058 Jag kan tyvärr inte
-059 Jag kollar åt dig
-060 Inte just nu
-061 Jag gör mitt bästa
-062 Jag är inte säker än
-063 Säljer ni mobilskal
-064 I vilken gång finns riset
-065 Finns den här varan i lager
-066 Var hittar jag mejeriprodukterna
-067 Finns det ett apotek i närheten
-068 Var hittar jag kassan
-069 Har ni en större
-070 Var finns varukassarna
-071 Var hittar jag batterierna
-072 Säljer ni paraplyer
-073 Det är lite dyrt
-074 Finns det ett billigare alternativ
-075 Ingår leveransen
-076 Vad är slutpriset
-077 Vad kostar två av dem
-078 Finns det rabatt i dag
-079 Det är ett rimligt pris
-080 Är det lägsta priset"""
-T = build(LANG, A, B)
+
+LANG, T = anchored(CODES, """
+see you on monday=Do zobaczenia w poniedziałek|Pazartesi görüşürüz|До зустрічі в понеділок|Uvidíme se v pondělí|Vi ses på måndag
+until tomorrow=Do jutra|Yarına kadar|До завтра|Do zítřka|Till i morgon
+this is my colleague=To jest mój kolega z pracy|Bu benim iş arkadaşım|Це мій колега|To je můj kolega|Det här är min kollega
+sure thing=Jasne|Tabii ki|Звісно|Jistě|Absolut
+it was great seeing you=Świetnie było cię zobaczyć|Seni görmek harikaydı|Було чудово тебе побачити|Bylo skvělé tě vidět|Det var kul att se dig
+say hi to your family for me=Pozdrów ode mnie rodzinę|Ailene benden selam söyle|Передай вітання своїй родині|Pozdravuj ode mě rodinu|Hälsa din familj från mig
+I have to go now=Muszę już iść|Şimdi gitmem gerekiyor|Мені вже треба йти|Už musím jít|Jag måste gå nu
+nice talking with you=Miło się z tobą rozmawiało|Seninle konuşmak güzeldi|Було приємно з тобою поговорити|Bylo příjemné si s tebou popovídat|Det var trevligt att prata med dig
+I will see you around=Do zobaczenia|Yine görüşürüz|Ще побачимося|Zase na viděnou|Vi ses
+have a safe trip home=Szczęśliwej drogi do domu|Eve güvenli yolculuklar|Щасливої дороги додому|Šťastnou cestu domů|Trevlig hemresa
+it was nice to see you=Miło było cię widzieć|Seni görmek güzeldi|Було приємно тебе бачити|Bylo fajn tě vidět|Det var roligt att se dig
+it was lovely to meet you=Miło było cię poznać|Tanıştığımıza memnun oldum|Було приємно познайомитися|Bylo mi potěšením tě poznat|Det var trevligt att träffa dig
+enjoy the rest of your day=Miłej reszty dnia|Günün geri kalanının tadını çıkar|Гарного тобі решти дня|Užij si zbytek dne|Njut av resten av dagen
+I work as a teacher=Pracuję jako nauczyciel lub nauczycielka|Öğretmen olarak çalışıyorum|Я викладаю|Vyučuji|Jag arbetar som lärare
+this is my first time here=Jestem tu po raz pierwszy|Buraya ilk kez geliyorum|Я тут уперше|Jsem tu poprvé|Det här är första gången jag är här
+what languages do you speak=Jakie języki znasz|Hangi dilleri konuşuyorsun|Якими мовами ти розмовляєш|Jakými jazyky mluvíš|Vilka språk talar du
+nice to meet you too=Mnie również miło|Bana da memnun oldum|Мені теж приємно|Také mě těší|Detsamma, trevligt att träffas
+I am here on holiday=Jestem tu na wakacjach|Burada tatildeyim|Я тут у відпустці|Jsem tu na dovolené|Jag är här på semester
+I am a student here=Studiuję tutaj|Burada okuyorum|Я тут навчаюся|Studuji tady|Jag studerar här
+I live near the city center=Mieszkam blisko centrum miasta|Şehir merkezine yakın oturuyorum|Я живу неподалік від центру міста|Bydlím blízko centra města|Jag bor nära stadens centrum
+I am learning english=Uczę się angielskiego|İngilizce öğreniyorum|Я вивчаю англійську|Učím se anglicky|Jag lär mig engelska
+what are your plans for today=Jakie masz plany na dziś|Bugün için planların neler|Які в тебе плани на сьогодні|Jaké máš plány na dnešek|Vad har du för planer i dag
+it is a lovely day today=Dziś jest piękny dzień|Bugün güzel bir gün|Сьогодні чудовий день|Dnes je krásný den|Det är en härlig dag i dag
+what do you like to do=Co lubisz robić|Ne yapmayı seversin|Що ти любиш робити|Co rád děláš|Vad gillar du att göra
+what do you do on weekends=Co robisz w weekendy|Hafta sonları ne yaparsın|Чим ти займаєшся на вихідних|Co děláš o víkendech|Vad gör du på helgerna
+I hope you feel better soon=Szybkiego powrotu do zdrowia|Geçmiş olsun|Швидкого одужання|Brzy se uzdrav|Krya på dig
+have a safe flight=Udanego lotu|İyi uçuşlar|Приємного польоту|Šťastný let|Trevlig flygning
+happy birthday to you=Wszystkiego najlepszego z okazji urodzin|Doğum günün kutlu olsun|З днем народження|Všechno nejlepší k narozeninám|Grattis på födelsedagen
+have a wonderful holiday=Udanych wakacji|İyi tatiller|Гарних канікул|Hezké prázdniny|Trevlig semester
+best wishes for the new year=Wszystkiego dobrego w nowym roku|Yeni yıl için en iyi dileklerimle|Найкращі побажання на новий рік|Nejlepší přání do nového roku|Allt gott inför det nya året
+enjoy your trip=Miłej podróży|Yolculuğun tadını çıkar|Приємної тобі подорожі|Užij si cestu|Njut av resan
+have fun at the party=Dobrej zabawy na imprezie|Partide iyi eğlenceler|Гарно розважся на вечірці|Pěkně se bav na večírku|Ha så kul på festen
+thanks for the lift=Dziękuję za podwiezienie|Beni bıraktığın için teşekkürler|Дякую за підвезення|Děkuji za odvoz|Tack för skjutsen
+thanks a lot for dinner=Wielkie dzięki za kolację|Akşam yemeği için çok teşekkürler|Щиро дякую за вечерю|Moc děkuji za večeři|Tack så mycket för middagen
+that was very thoughtful of you=To było bardzo miłe z twojej strony|Bu senin çok düşünceli bir davranışıydı|Це було дуже турботливо з твого боку|To bylo od tebe velmi ohleduplné|Det var mycket omtänksamt av dig
+thanks for helping me out=Dzięki za pomoc|Bana yardım ettiğin için teşekkürler|Дякую за допомогу|Děkuji za pomoc|Tack för hjälpen
+my apologies for the mix-up=Przepraszam za zamieszanie|Karışıklık için özür dilerim|Вибач за плутанину|Omlouvám se za zmatek|Ursäkta förväxlingen
+I did not hear you properly=Słabo cię słyszę|Seni iyi duyamadım|Мені було погано чути|Špatně tě slyším|Jag hörde dig inte riktigt
+sorry, I made a mistake=Przepraszam, to moja pomyłka|Özür dilerim, hata yaptım|Вибач, це моя помилка|Promiň, stala se chyba|Förlåt, jag gjorde ett misstag
+excuse me for a moment=Przepraszam na chwilę|Bir dakika izin verir misin|Вибач, на хвилинку|Promiň na chvilku|Ursäkta mig en stund
+sorry for the noise=Przepraszam za hałas|Gürültü için özür dilerim|Вибач за шум|Promiň za ten hluk|Förlåt för oväsendet
+I am sorry about yesterday=Przepraszam za wczoraj|Dün için üzgünüm|Мені шкода через учорашнє|Mrzí mě to kvůli včerejšku|Jag är ledsen för i går
+could you help me with this=Czy możesz mi z tym pomóc|Bu konuda bana yardım eder misin|Чи не міг би ти мені з цим допомогти|Mohl bys mi s tím pomoct|Kan du hjälpa mig med det här
+could you speak more slowly=Czy możesz mówić wolniej|Daha yavaş konuşabilir misin|Чи не міг би ти говорити повільніше|Mohl bys mluvit pomaleji|Kan du prata långsammare
+could you write it down for me=Czy możesz mi to zapisać|Bunu benim için yazar mısın|Чи не міг би ти це записати для мене|Mohl bys mi to napsat|Kan du skriva ner det åt mig
+could you open the window=Czy możesz otworzyć okno|Pencereyi açar mısın|Чи не міг би ти відчинити вікно|Mohl bys otevřít okno|Kan du öppna fönstret
+would you mind waiting a moment=Czy możesz chwilę poczekać|Bir dakika beklemenin sakıncası var mı|Ти не проти зачекати хвилинку|Nevadí ti chvilku počkat|Har du något emot att vänta en stund
+please turn down the volume=Ścisz to, proszę|Lütfen sesi kıs|Будь ласка, зроби тихіше|Ztlum to prosím|Sänk ljudet, tack
+can you show me how it works=Czy możesz mi pokazać, jak to działa|Bunun nasıl çalıştığını gösterir misin|Покажи мені, як це працює|Mohl bys mi ukázat, jak to funguje|Kan du visa mig hur det fungerar
+could I ask you something=Czy mogę cię o coś zapytać|Sana bir şey sorabilir miyim|Можна тебе дещо запитати|Mohu se tě na něco zeptat|Får jag fråga dig något
+could you pass the salt=Czy możesz podać mi sól|Tuzu uzatır mısın|Чи не міг би ти подати сіль|Mohl bys mi podat sůl|Kan du skicka saltet
+please give me a hand=Pomóż mi, proszę|Lütfen bana yardım et|Будь ласка, допоможи мені|Pomoz mi prosím|Hjälp mig, tack
+could you keep an eye on my bag=Czy możesz popilnować mojej torby|Çantama göz kulak olur musun|Чи не міг би ти приглянути за моєю сумкою|Mohl bys pohlídat moji tašku|Kan du hålla ett öga på min väska
+could you hold this for me=Czy możesz to potrzymać|Şunu tutar mısın|Чи не міг би ти потримати це|Mohl bys to podržet|Kan du hålla i det här
+of course, no problem=Oczywiście, nie ma problemu|Tabii, sorun değil|Звісно, без проблем|Samozřejmě, žádný problém|Självklart, inga problem
+I would be happy to=Chętnie|Memnuniyetle|З приємністю|Rádo se stane|Gärna
+that sounds good to me=Brzmi dobrze|Bana iyi geliyor|Мені це підходить|To mi zní dobře|Det låter bra för mig
+I am afraid I cannot=Obawiam się, że nie mogę|Maalesef yapamam|На жаль, не можу|Obávám se, že nemohu|Jag kan tyvärr inte
+let me check for you=Sprawdzę to dla ciebie|Senin için kontrol edeyim|Зараз перевірю|Zkontroluji to pro tebe|Jag kollar åt dig
+not at the moment=Na razie nie|Şu an olmaz|Поки що ні|Teď ne|Inte just nu
+I will do my best=Zrobię, co w mojej mocy|Elimden geleni yapacağım|Зроблю все, що зможу|Udělám, co budu moct|Jag gör mitt bästa
+I am not sure yet=Jeszcze nie wiem|Henüz emin değilim|Поки не знаю|Ještě to nevím|Jag är inte säker än
+do you sell phone cases=Czy sprzedajecie etui na telefon|Telefon kılıfı satıyor musunuz|Чи продаєте ви чохли для телефонів|Prodáváte obaly na telefon|Säljer ni mobilskal
+which aisle has the rice=W której alejce jest ryż|Pirinç hangi rafta|У якому ряду рис|V které uličce je rýže|I vilken gång finns riset
+is this item in stock=Czy ten produkt jest dostępny|Bu ürün stokta var mı|Цей товар є в наявності|Je tohle zboží skladem|Finns den här varan i lager
+where can I find the dairy products=Gdzie znajdę nabiał|Süt ürünlerini nerede bulabilirim|Де знайти молочні продукти|Kde najdu mléčné výrobky|Var hittar jag mejeriprodukterna
+is there a pharmacy nearby=Czy w pobliżu jest apteka|Yakınlarda eczane var mı|Поруч є аптека|Je tu poblíž lékárna|Finns det ett apotek i närheten
+where do I find the cashier=Gdzie jest kasa|Kasa nerede|Де знайти касу|Kde najdu pokladnu|Var hittar jag kassan
+do you have a bigger one=Czy macie większy|Bunun daha büyüğü var mı|Чи є більший|Máte větší|Har ni en större
+where are the shopping bags=Gdzie są torby na zakupy|Alışveriş poşetleri nerede|Де пакети для покупок|Kde jsou nákupní tašky|Var finns varukassarna
+where can I find the batteries=Gdzie znajdę baterie|Pilleri nerede bulabilirim|Де знайти батарейки|Kde najdu baterie|Var hittar jag batterierna
+do you sell umbrellas=Czy sprzedajecie parasole|Şemsiye satıyor musunuz|Чи продаєте ви парасольки|Prodáváte deštníky|Säljer ni paraplyer
+that is a bit expensive=To trochę drogo|Bu biraz pahalı|Це трохи дорого|To je trochu drahé|Det är lite dyrt
+is there a cheaper option=Czy jest tańsza opcja|Daha ucuz bir seçenek var mı|Чи є варіант дешевший|Je tu levnější varianta|Finns det ett billigare alternativ
+does it include delivery=Czy dostawa jest wliczona|Teslimat dahil mi|Доставка включена|Je doprava v ceně|Ingår leveransen
+what is the final price=Jaka jest cena końcowa|Son fiyat nedir|Яка остаточна ціна|Jaká je konečná cena|Vad är slutpriset
+how much for two of them=Ile kosztują dwa|İkisi kaç para|Скільки коштують два|Kolik stojí dva|Vad kostar två av dem
+is there a discount today=Czy dziś jest zniżka|Bugün indirim var mı|Сьогодні є знижка|Je dnes sleva|Finns det rabatt i dag
+that is a fair price=To uczciwa cena|Bu adil bir fiyat|Це справедлива ціна|To je spravedlivá cena|Det är ett rimligt pris
+is that the best price=Czy to najlepsza cena|En iyi fiyat bu mu|Це найкраща ціна|Je to nejlepší cena|Är det lägsta priset
+""", build, A, B)

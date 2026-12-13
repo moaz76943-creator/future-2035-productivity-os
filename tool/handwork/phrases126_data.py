@@ -1,727 +1,89 @@
-"""Phrases batch 126 (wave 6, slice 0:80): lt lv et af gl bs sq mk be. Index-checked; gender-neutral wording; blank = unsure."""
+"""Phrases batch 126 (wave 6, slice 0:80): lt lv et af gl bs sq mk be. Keyed by English; gender-neutral wording; blank = unsure."""
+from phrase_columns import anchored
 from w6 import build
 A, B = 0, 80
 CODES = ['lt', 'lv', 'et', 'af', 'gl', 'bs', 'sq', 'mk', 'be']
 SCRIPT = {'lt': 'Latn', 'lv': 'Latn', 'et': 'Latn', 'af': 'Latn', 'gl': 'Latn', 'bs': 'Latn', 'sq': 'Latn', 'mk': 'Cyrl', 'be': 'Cyrl'}
-LANG = {}
-LANG['lt'] = """001 Iki pirmadienio
-002 Iki rytojaus
-003 Čia mano kolega
-004 Žinoma
-005 Buvo puiku tave pamatyti
-006 Perduok linkėjimus šeimai
-007 Dabar turiu eiti
-008 Malonu su tavimi pasikalbėti
-009 Dar pasimatysime
-010 Saugios kelionės namo
-011 Malonu buvo tave matyti
-012 Buvo malonu susipažinti
-013 Gražios likusios dienos
-014 Dirbu mokymo srityje
-015 Esu čia pirmą kartą
-016 Kokiomis kalbomis kalbi
-017 Man taip pat malonu
-018 Esu čia atostogų
-019 Čia studijuoju
-020 Gyvenu netoli miesto centro
-021 Mokausi anglų kalbos
-022 Kokie tavo planai šiandien
-023 Šiandien graži diena
-024 Ką mėgsti veikti
-025 Ką veiki savaitgaliais
-026 Greitai pasveik
-027 Saugaus skrydžio
-028 Su gimtadieniu
-029 Puikių atostogų
-030 Laimingų Naujųjų metų
-031 Gerų kelionių
-032 Smagaus vakarėlio
-033 Ačiū, kad pavežei
-034 Labai ačiū už vakarienę
-035 Labai gražu iš tavo pusės
-036 Ačiū, kad padėjai
-037 Atsiprašau už painiavą
-038 Gerai tavęs neišgirdau
-039 Atsiprašau, suklydau
-040 Atsiprašau, minutėlę
-041 Atsiprašau už triukšmą
-042 Atsiprašau dėl vakar
-043 Ar gali man su tuo padėti
-044 Ar gali kalbėti lėčiau
-045 Ar gali tai užrašyti
-046 Ar gali atidaryti langą
-047 Ar gali šiek tiek palaukti
-048 Prašau patildyti garsą
-049 Ar gali parodyti, kaip tai veikia
-050 Ar galėčiau tavęs kai ko paklausti
-051 Ar gali paduoti druskos
-052 Prašau, padėk man
-053 Ar gali pažiūrėti mano krepšį
-054 Ar gali tai palaikyti
-055 Žinoma, jokių problemų
-056 Mielai
-057 Man tai tinka
-058 Deja, negaliu
-059 Leisk man patikrinti
-060 Šiuo metu ne
-061 Padarysiu, ką galiu
-062 Dar nežinau tikrai
-063 Ar parduodate telefono dėklus
-064 Kur rasti ryžių
-065 Ar ši prekė yra sandėlyje
-066 Kur rasti pieno produktų
-067 Ar netoliese yra vaistinė
-068 Kur kasa
-069 Ar turite didesnį
-070 Kur pirkinių maišeliai
-071 Kur rasti baterijų
-072 Ar parduodate skėčių
-073 Tai šiek tiek brangu
-074 Ar yra pigesnis variantas
-075 Ar kaina apima pristatymą
-076 Kokia galutinė kaina
-077 Kiek kainuoja du
-078 Ar šiandien yra nuolaida
-079 Tai teisinga kaina
-080 Ar tai geriausia kaina"""
-LANG['lv'] = """001 Uz redzēšanos pirmdien
-002 Līdz rītdienai
-003 Šis ir mans kolēģis
-004 Protams
-005 Bija prieks tevi redzēt
-006 Pasveicini savu ģimeni
-007 Man tagad jāiet
-008 Bija patīkami aprunāties
-009 Vēl tiksimies
-010 Drošu ceļu mājup
-011 Patīkami bija tevi redzēt
-012 Bija prieks iepazīties
-013 Jauku atlikušo dienu
-014 Strādāju izglītības jomā
-015 Esmu šeit pirmo reizi
-016 Kādās valodās tu runā
-017 Man arī prieks iepazīties
-018 Esmu šeit atvaļinājumā
-019 Šeit studēju
-020 Dzīvoju netālu no centra
-021 Mācos angļu valodu
-022 Kādi ir tavi plāni šodien
-023 Šodien ir jauka diena
-024 Ko tev patīk darīt
-025 Ko tu dari brīvdienās
-026 Ceru, ka drīz atveseļosies
-027 Veiksmīgu lidojumu
-028 Daudz laimes dzimšanas dienā
-029 Jauku atvaļinājumu
-030 Laimīgu Jauno gadu
-031 Jauku ceļojumu
-032 Jauki pavadi laiku ballītē
-033 Paldies par aizvešanu
-034 Liels paldies par vakariņām
-035 Tas bija ļoti uzmanīgi no tevis
-036 Paldies, ka palīdzēji
-037 Atvainojos par neskaidrību
-038 Es tevi labi nedzirdēju
-039 Atvaino, es kļūdījos
-040 Atvainojiet uz brīdi
-041 Atvainojos par troksni
-042 Atvainojos par vakardienu
-043 Vai vari man ar šo palīdzēt
-044 Vai vari runāt lēnāk
-045 Vai vari to man uzrakstīt
-046 Vai vari atvērt logu
-047 Vai vari mazliet pagaidīt
-048 Lūdzu, pieskaņo klusāk
-049 Vai vari parādīt, kā tas darbojas
-050 Vai drīkstu tev ko pajautāt
-051 Vai vari pasniegt sāli
-052 Lūdzu, palīdzi man
-053 Vai vari pieskatīt manu somu
-054 Vai vari to man pieturēt
-055 Protams, nav problēmu
-056 Ar prieku
-057 Man tas der
-058 Diemžēl nevaru
-059 Ļauj, es pārbaudīšu
-060 Pašlaik nē
-061 Darīšu, ko varu
-062 Vēl nezinu droši
-063 Vai pārdodat telefona maciņus
-064 Kur ir rīsi
-065 Vai šī prece ir noliktavā
-066 Kur atrodami piena produkti
-067 Vai tuvumā ir aptieka
-068 Kur ir kase
-069 Vai ir lielāks
-070 Kur ir iepirkumu maisiņi
-071 Kur atrodamas baterijas
-072 Vai pārdodat lietussargus
-073 Tas ir mazliet dārgi
-074 Vai ir lētāks variants
-075 Vai cenā ir iekļauta piegāde
-076 Kāda ir galīgā cena
-077 Cik maksā divi
-078 Vai šodien ir atlaide
-079 Tā ir godīga cena
-080 Vai tā ir labākā cena"""
-LANG['et'] = """001 Näeme esmaspäeval
-002 Homseni
-003 See on minu kolleeg
-004 Muidugi
-005 Oli tore sind näha
-006 Tervita oma peret minu poolt
-007 Mul on nüüd vaja minna
-008 Oli tore sinuga rääkida
-009 Näeme veel
-010 Turvalist kojusõitu
-011 Oli hea sind näha
-012 Oli tore tutvuda
-013 Ilusat ülejäänud päeva
-014 Töötan õpetajana
-015 Olen siin esimest korda
-016 Mis keeli sa räägid
-017 Mul on sinuga samuti hea meel
-018 Olen siin puhkusel
-019 Õpin siin
-020 Elan kesklinna lähedal
-021 Õpin inglise keelt
-022 Mis plaanid sul täna on
-023 Täna on ilus päev
-024 Mida sulle meeldib teha
-025 Mida sa nädalavahetustel teed
-026 Loodan, et saad varsti terveks
-027 Head lendu
-028 Palju õnne sünnipäevaks
-029 Ilusat puhkust
-030 Head uut aastat
-031 Head reisi
-032 Tee peol tore aeg
-033 Aitäh küüdi eest
-034 Suur tänu õhtusöögi eest
-035 See oli väga mõtlik sinu poolt
-036 Aitäh, et aitasid
-037 Vabandan segaduse pärast
-038 Ma ei kuulnud sind hästi
-039 Vabandust, tegin vea
-040 Vabandust, üks hetk
-041 Vabandust müra pärast
-042 Vabandust eilse pärast
-043 Kas saad mind selles aidata
-044 Kas saad rääkida aeglasemalt
-045 Kas saad selle mulle üles kirjutada
-046 Kas saad akna lahti teha
-047 Kas saad hetke oodata
-048 Palun keera heli vaiksemaks
-049 Kas näitad, kuidas see töötab
-050 Kas tohin sult midagi küsida
-051 Kas ulatad soola
-052 Palun aita mind
-053 Kas paned mu kotile silma peale
-054 Kas hoiad seda mulle
-055 Muidugi, pole probleemi
-056 Hea meelega
-057 See sobib mulle
-058 Kahjuks ei saa
-059 Las ma vaatan järele
-060 Praegu mitte
-061 Teen oma parima
-062 Pole veel kindel
-063 Kas müüte telefoniümbriseid
-064 Kus on riis
-065 Kas see toode on laos
-066 Kust leian piimatooted
-067 Kas läheduses on apteek
-068 Kus on kassa
-069 Kas teil on suuremat
-070 Kus on ostukotid
-071 Kust leian patareisid
-072 Kas müüte vihmavarje
-073 See on veidi kallis
-074 Kas on odavamat varianti
-075 Kas hind sisaldab kohaletoimetamist
-076 Mis on lõpphind
-077 Kui palju maksab kaks
-078 Kas täna on allahindlust
-079 See on aus hind
-080 Kas see on parim hind"""
-LANG['af'] = """001 Sien jou Maandag
-002 Tot môre
-003 Dit is my kollega
-004 Seker
-005 Dit was lekker om jou te sien
-006 Groet jou gesin vir my
-007 Ek moet nou gaan
-008 Lekker gesels met jou
-009 Ek sien jou weer
-010 Veilige reis huis toe
-011 Dit was goed om jou te sien
-012 Dit was lekker om jou te ontmoet
-013 Geniet die res van jou dag
-014 Ek werk as onderwyser
-015 Dit is my eerste keer hier
-016 Watter tale praat jy
-017 Aangename kennis, ook
-018 Ek is hier met vakansie
-019 Ek studeer hier
-020 Ek woon naby die middestad
-021 Ek leer Engels
-022 Wat is jou planne vir vandag
-023 Dit is 'n mooi dag vandag
-024 Wat hou jy daarvan om te doen
-025 Wat doen jy oor naweke
-026 Ek hoop jy voel gou beter
-027 Veilige vlug
-028 Gelukkige verjaarsdag
-029 Lekker vakansie
-030 Beste wense vir die nuwe jaar
-031 Geniet jou reis
-032 Geniet die partytjie
-033 Dankie vir die rit
-034 Baie dankie vir ete
-035 Dit was baie bedagsaam van jou
-036 Dankie dat jy my gehelp het
-037 My verskoning vir die deurmekaarspul
-038 Ek het jou nie mooi gehoor nie
-039 Jammer, ek het 'n fout gemaak
-040 Verskoon my vir 'n oomblik
-041 Jammer oor die geraas
-042 Jammer oor gister
-043 Kan jy my hiermee help
-044 Kan jy stadiger praat
-045 Kan jy dit vir my neerskryf
-046 Kan jy die venster oopmaak
-047 Wil jy 'n oomblik wag
-048 Draai asseblief die volume sagter
-049 Kan jy wys hoe dit werk
-050 Kan ek jou iets vra
-051 Kan jy die sout aangee
-052 Help my asseblief
-053 Kan jy my sak dophou
-054 Kan jy dit vir my hou
-055 Natuurlik, geen probleem
-056 Met plesier
-057 Dit klink goed vir my
-058 Ek is bang ek kan nie
-059 Laat ek vir jou kyk
-060 Nie op die oomblik nie
-061 Ek sal my bes doen
-062 Ek is nog nie seker nie
-063 Verkoop julle foondeksels
-064 Watter gang het die rys
-065 Is hierdie item in voorraad
-066 Waar kry ek die suiwelprodukte
-067 Is daar 'n apteek naby
-068 Waar is die kassier
-069 Het julle 'n groter een
-070 Waar is die inkopiesakke
-071 Waar kry ek die batterye
-072 Verkoop julle sambrele
-073 Dit is bietjie duur
-074 Is daar 'n goedkoper opsie
-075 Sluit dit aflewering in
-076 Wat is die finale prys
-077 Hoeveel vir twee daarvan
-078 Is daar 'n afslag vandag
-079 Dit is 'n redelike prys
-080 Is dit die beste prys"""
-LANG['gl'] = """001 Vémonos o luns
-002 Ata mañá
-003 Este é o meu colega
-004 Claro
-005 Foi un pracer verte
-006 Dálle recordos á túa familia
-007 Teño que marchar agora
-008 Foi un pracer falar contigo
-009 Vémonos por aí
-010 Boa viaxe de regreso
-011 Foi bo verte
-012 Encantou coñecerte
-013 Que goces o resto do día
-014 Traballo no ensino
-015 É a miña primeira vez aquí
-016 Que idiomas falas
-017 Encantou coñecerte tamén
-018 Estou aquí de vacacións
-019 Estudo aquí
-020 Vivo preto do centro da cidade
-021 Estou aprendendo inglés
-022 Que plans tes para hoxe
-023 Hoxe fai un día bonito
-024 Que che gusta facer
-025 Que fas os fins de semana
-026 Espero que te poñas ben logo
-027 Bo voo
-028 Feliz aniversario
-029 Boas vacacións
-030 Feliz ano novo
-031 Goza da viaxe
-032 Pásao ben na festa
-033 Grazas por levarme
-034 Moitas grazas pola cea
-035 Foi moi amable da túa parte
-036 Grazas por axudarme
-037 Desculpa pola confusión
-038 Non te oín ben
-039 Desculpa, cometín un erro
-040 Desculpa un momento
-041 Desculpa polo ruído
-042 Desculpa polo de onte
-043 Podes axudarme con isto
-044 Podes falar máis despacio
-045 Podes escribilo para min
-046 Podes abrir a fiestra
-047 Podes esperar un momento
-048 Baixa o volume, por favor
-049 Podes amosarme como funciona
-050 Podo preguntarche algo
-051 Podes pasarme o sal
-052 Axúdame, por favor
-053 Podes vixiar a miña bolsa
-054 Podes sostelo por min
-055 Por suposto, non hai problema
-056 Encantaríame
-057 Paréceme ben
-058 Temo que non podo
-059 Déixame comprobalo
-060 Agora mesmo non
-061 Farei o que poida
-062 Aínda non o sei seguro
-063 Vendedes fundas de teléfono
-064 En que corredor está o arroz
-065 Hai existencias deste artigo
-066 Onde atopo os lácteos
-067 Hai unha farmacia preto
-068 Onde está a caixa
-069 Tedes un máis grande
-070 Onde están as bolsas
-071 Onde atopo as pilas
-072 Vendedes paraugas
-073 É un pouco caro
-074 Hai unha opción máis barata
-075 Inclúe o envío
-076 Cal é o prezo final
-077 Canto custan dous
-078 Hoxe hai desconto
-079 É un prezo xusto
-080 É ese o mellor prezo"""
-LANG['bs'] = """001 Vidimo se u ponedjeljak
-002 Do sutra
-003 Ovo je moj kolega
-004 Naravno
-005 Bilo je lijepo vidjeti te
-006 Pozdravi porodicu od mene
-007 Moram sada ići
-008 Lijepo je bilo razgovarati s tobom
-009 Vidimo se
-010 Sretan put kući
-011 Drago mi je što smo se vidjeli
-012 Drago mi je što smo se upoznali
-013 Uživaj u ostatku dana
-014 Radim u školstvu
-015 Ovdje sam prvi put
-016 Kojim jezicima govoriš
-017 I meni je drago
-018 Ovdje sam na odmoru
-019 Ovdje studiram
-020 Živim blizu centra grada
-021 Učim engleski
-022 Kakvi su ti planovi za danas
-023 Danas je lijep dan
-024 Šta voliš raditi
-025 Šta radiš vikendom
-026 Nadam se da ćeš brzo ozdraviti
-027 Sretan let
-028 Sretan rođendan
-029 Ugodan odmor
-030 Sretna nova godina
-031 Uživaj na putovanju
-032 Zabavi se na žurci
-033 Hvala na prijevozu
-034 Hvala puno na večeri
-035 To je bilo vrlo pažljivo od tebe
-036 Hvala na pomoći
-037 Izvini zbog zabune
-038 Slabo te čujem
-039 Izvini, desila se greška
-040 Izvini na trenutak
-041 Izvini zbog buke
-042 Izvini zbog jučer
-043 Možeš li mi pomoći s ovim
-044 Možeš li govoriti sporije
-045 Možeš li mi to zapisati
-046 Možeš li otvoriti prozor
-047 Možeš li malo pričekati
-048 Molim te, stišaj zvuk
-049 Možeš li mi pokazati kako radi
-050 Mogu li te nešto pitati
-051 Možeš li dodati sol
-052 Molim te, pomozi mi
-053 Možeš li pripaziti na moju torbu
-054 Možeš li ovo držati za mene
-055 Naravno, nema problema
-056 Rado
-057 To mi odgovara
-058 Nažalost, ne mogu
-059 Da provjerim za tebe
-060 Trenutno ne
-061 Dat ću sve od sebe
-062 Još ne znam sigurno
-063 Prodajete li futrole za telefon
-064 U kojem je redu riža
-065 Je li ovaj artikal na stanju
-066 Gdje mogu naći mliječne proizvode
-067 Ima li apoteka u blizini
-068 Gdje je kasa
-069 Imate li veći
-070 Gdje su vrećice za kupovinu
-071 Gdje mogu naći baterije
-072 Prodajete li kišobrane
-073 To je malo skupo
-074 Ima li jeftinija opcija
-075 Uključuje li cijena dostavu
-076 Koja je konačna cijena
-077 Koliko koštaju dva
-078 Ima li danas popusta
-079 To je poštena cijena
-080 Je li to najbolja cijena"""
-LANG['sq'] = """001 Shihemi të hënën
-002 Deri nesër
-003 Ky është kolegu im
-004 Sigurisht
-005 Ishte shumë mirë që të pashë
-006 Përshëndet familjen nga unë
-007 Duhet të iki tani
-008 Ishte mirë të flisja me ty
-009 Do të shihemi
-010 Udhëtim të mbarë për në shtëpi
-011 Më erdhi mirë që të pashë
-012 Më vjen mirë që u njohëm
-013 Gëzoje pjesën tjetër të ditës
-014 Punoj në arsim
-015 Jam këtu për herë të parë
-016 Cilat gjuhë flet
-017 Edhe mua më vjen mirë
-018 Jam këtu me pushime
-019 Studioj këtu
-020 Jetoj pranë qendrës së qytetit
-021 Po mësoj anglisht
-022 Çfarë planesh ke për sot
-023 Sot është një ditë e bukur
-024 Çfarë të pëlqen të bësh
-025 Çfarë bën në fundjavë
-026 Shpresoj të shërohesh shpejt
-027 Fluturim të mbarë
-028 Gëzuar ditëlindjen
-029 Pushime të këndshme
-030 Gëzuar Vitin e Ri
-031 Shijoje udhëtimin
-032 Kalofsh mirë në festë
-033 Faleminderit për udhëtimin
-034 Faleminderit shumë për darkën
-035 
-036 Faleminderit që më ndihmove
-037 Më vjen keq për ngatërresën
-038 Nuk të dëgjova mirë
-039 Më fal, bëra një gabim
-040 Më fal për një moment
-041 Më vjen keq për zhurmën
-042 Më vjen keq për dje
-043 A mund të më ndihmosh me këtë
-044 A mund të flasësh më ngadalë
-045 A mund ta shkruash për mua
-046 A mund ta hapësh dritaren
-047 A mund të presësh pak
-048 Të lutem, ule zërin
-049 A mund të më tregosh si funksionon
-050 Mund të pyes diçka
-051 A mund të ma japësh kripën
-052 Të lutem, më ndihmo
-053 A mund të ruash çantën time
-054 A mund ta mbash këtë për mua
-055 Sigurisht, pa problem
-056 Me kënaqësi
-057 Më duket mirë
-058 Më vjen keq, nuk mundem
-059 Më lër ta kontrolloj
-060 Tani për tani jo
-061 Do të bëj më të mirën
-062 Ende nuk e di me siguri
-063 A shisni mbulesa telefoni
-064 Në cilën korsi është orizi
-065 A ka këtë artikull në stok
-066 Ku i gjej produktet e qumështit
-067 A ka farmaci këtu pranë
-068 Ku është arka
-069 A keni një më të madh
-070 Ku janë qeset e blerjes
-071 Ku i gjej bateritë
-072 A shisni çadra
-073 Është pak shtrenjtë
-074 A ka një opsion më të lirë
-075 A përfshin dërgesën
-076 Sa është çmimi përfundimtar
-077 Sa kushtojnë dy prej tyre
-078 A ka ulje çmimi sot
-079 Është një çmim i drejtë
-080 A është ky çmimi më i mirë"""
-LANG['mk'] = """001 Се гледаме во понеделник
-002 До утре
-003 Ова е мојот колега
-004 Секако
-005 Беше убаво да те видам
-006 Поздрави го семејството од мене
-007 Сега морам да одам
-008 Беше убаво да разговарам со тебе
-009 Ќе се гледаме
-010 Среќен пат до дома
-011 Драго ми е што се видовме
-012 Драго ми е што се запознавме
-013 Уживај во остатокот од денот
-014 Работам во образованието
-015 Овде сум за прв пат
-016 На кои јазици зборуваш
-017 И мене ми е драго
-018 Овде сум на одмор
-019 Овде студирам
-020 Живеам близу до центарот
-021 Учам англиски
-022 Какви планови имаш за денес
-023 Денес е убав ден
-024 Што сакаш да правиш
-025 Што правиш за викенд
-026 Се надевам дека наскоро ќе оздравиш
-027 Среќен лет
-028 Среќен роденден
-029 Убав одмор
-030 Среќна нова година
-031 Уживај на патувањето
-032 Забавувај се на забавата
-033 Благодарам за превозот
-034 Многу благодарам за вечерата
-035 Тоа беше многу внимателно од тебе
-036 Благодарам што ми помогна
-037 Извини за забуната
-038 Не те слушам добро
-039 Извини, настана грешка
-040 Извини за момент
-041 Извини за бучавата
-042 Извини за вчера
-043 Можеш ли да ми помогнеш со ова
-044 Можеш ли да зборуваш побавно
-045 Можеш ли да ми го запишеш тоа
-046 Можеш ли да го отвориш прозорецот
-047 Можеш ли малку да почекаш
-048 Те молам, намали го звукот
-049 Можеш ли да ми покажеш како работи
-050 Можам ли нешто да те прашам
-051 Можеш ли да ми ја подадеш солта
-052 Те молам, помогни ми
-053 Можеш ли да ја пазиш мојата торба
-054 Можеш ли ова да го држиш
-055 Се разбира, нема проблем
-056 Со задоволство
-057 Ми звучи добро
-058 За жал, не можам
-059 Дозволи да проверам
-060 Моментално не
-061 Ќе дадам сѐ од себе
-062 Сѐ уште не знам сигурно
-063 Дали продавате футроли за телефон
-064 Во кој ред е оризот
-065 Дали овој артикл е на залиха
-066 Каде да ги најдам млечните производи
-067 Дали има аптека во близина
-068 Каде е касата
-069 Имате ли поголем
-070 Каде се кесите за купување
-071 Каде да ги најдам батериите
-072 Дали продавате чадори
-073 Малку е скапо
-074 Има ли поевтина опција
-075 Дали е вклучена достава
-076 Која е конечната цена
-077 Колку чинат два од нив
-078 Има ли попуст денес
-079 Тоа е фер цена
-080 Дали тоа е најдобрата цена"""
-LANG['be'] = """001 Ўбачымся ў панядзелак
-002 Да заўтра
-003 Гэта мой калега
-004 Вядома
-005 Было прыемна цябе ўбачыць
-006 Перадай прывітанне блізкім
-007 Мне трэба ісці
-008 Было прыемна пагаварыць з табой
-009 Яшчэ ўбачымся
-010 Шчаслівай дарогі дадому
-011 Добра было цябе бачыць
-012 Было прыемна пазнаёміцца
-013 Прыемнага астатку дня
-014 Працую ў сферы адукацыі
-015 Я тут упершыню
-016 На якіх мовах ты размаўляеш
-017 Мне таксама прыемна
-018 Я тут у адпачынку
-019 Тут я вучуся
-020 Жыву недалёка ад цэнтра
-021 Вучу англійскую мову
-022 Якія ў цябе планы на сёння
-023 Сёння цудоўны дзень
-024 Што ты любіш рабіць
-025 Што ты робіш на выходных
-026 Хутчэй папраўляйся
-027 Шчаслівага палёту
-028 З днём нараджэння
-029 Цудоўнага адпачынку
-030 З Новым годам
-031 Прыемнай паездкі
-032 Весялей правядзі час на вечарыне
-033 Дзякуй за падвозку
-034 Вялікі дзякуй за вячэру
-035 Гэта было вельмі ўважліва з твайго боку
-036 Дзякуй за дапамогу
-037 Прабач за блытаніну
-038 Я цябе дрэнна чую
-039 Прабач, адбылася памылка
-040 Прабач, адну хвіліну
-041 Прабач за шум
-042 Прабач за ўчорашняе
-043 Ці можаш мне з гэтым дапамагчы
-044 Ці можаш гаварыць павольней
-045 Ці можаш гэта запісаць для мяне
-046 Ці можаш адчыніць акно
-047 Ці можаш крыху пачакаць
-048 Калі ласка, зрабі цішэй
-049 Пакажы, як гэта працуе
-050 Можна цябе пра нешта спытаць
-051 Падай, калі ласка, соль
-052 Калі ласка, дапамажы мне
-053 Прыгледзь за маёй сумкай
-054 Патрымай гэта для мяне
-055 Вядома, няма праблем
-056 З задавальненнем
-057 Мне гэта падыходзіць
-058 На жаль, не магу
-059 Дай я праверу
-060 Зараз не
-061 Зраблю ўсё, што магу
-062 Пакуль не ведаю дакладна
-063 Ці прадаяце чахлы для тэлефонаў
-064 Дзе ляжыць рыс
-065 Ці ёсць гэты тавар у наяўнасці
-066 Дзе знайсці малочныя прадукты
-067 Ці ёсць паблізу аптэка
-068 Дзе знаходзіцца каса
-069 Ці ёсць большы
-070 Дзе пакеты для пакупак
-071 Дзе знайсці батарэйкі
-072 Ці прадаяце парасоны
-073 Крыху дорага
-074 Ці ёсць танейшы варыянт
-075 Ці ўключана дастаўка
-076 Якая канчатковая цана
-077 Колькі каштуюць два
-078 Ці ёсць сёння зніжка
-079 Гэта справядлівая цана
-080 Ці гэта найлепшая цана"""
-T = build(LANG, A, B)
+
+LANG, T = anchored(CODES, """
+see you on monday=Iki pirmadienio|Uz redzēšanos pirmdien|Näeme esmaspäeval|Sien jou Maandag|Vémonos o luns|Vidimo se u ponedjeljak|Shihemi të hënën|Се гледаме во понеделник|Ўбачымся ў панядзелак
+until tomorrow=Iki rytojaus|Līdz rītdienai|Homseni|Tot môre|Ata mañá|Do sutra|Deri nesër|До утре|Да заўтра
+this is my colleague=Čia mano kolega|Šis ir mans kolēģis|See on minu kolleeg|Dit is my kollega|Este é o meu colega|Ovo je moj kolega|Ky është kolegu im|Ова е мојот колега|Гэта мой калега
+sure thing=Žinoma|Protams|Muidugi|Seker|Claro|Naravno|Sigurisht|Секако|Вядома
+it was great seeing you=Buvo puiku tave pamatyti|Bija prieks tevi redzēt|Oli tore sind näha|Dit was lekker om jou te sien|Foi un pracer verte|Bilo je lijepo vidjeti te|Ishte shumë mirë që të pashë|Беше убаво да те видам|Было прыемна цябе ўбачыць
+say hi to your family for me=Perduok linkėjimus šeimai|Pasveicini savu ģimeni|Tervita oma peret minu poolt|Groet jou gesin vir my|Dálle recordos á túa familia|Pozdravi porodicu od mene|Përshëndet familjen nga unë|Поздрави го семејството од мене|Перадай прывітанне блізкім
+I have to go now=Dabar turiu eiti|Man tagad jāiet|Mul on nüüd vaja minna|Ek moet nou gaan|Teño que marchar agora|Moram sada ići|Duhet të iki tani|Сега морам да одам|Мне трэба ісці
+nice talking with you=Malonu su tavimi pasikalbėti|Bija patīkami aprunāties|Oli tore sinuga rääkida|Lekker gesels met jou|Foi un pracer falar contigo|Lijepo je bilo razgovarati s tobom|Ishte mirë të flisja me ty|Беше убаво да разговарам со тебе|Было прыемна пагаварыць з табой
+I will see you around=Dar pasimatysime|Vēl tiksimies|Näeme veel|Ek sien jou weer|Vémonos por aí|Vidimo se|Do të shihemi|Ќе се гледаме|Яшчэ ўбачымся
+have a safe trip home=Saugios kelionės namo|Drošu ceļu mājup|Turvalist kojusõitu|Veilige reis huis toe|Boa viaxe de regreso|Sretan put kući|Udhëtim të mbarë për në shtëpi|Среќен пат до дома|Шчаслівай дарогі дадому
+it was nice to see you=Malonu buvo tave matyti|Patīkami bija tevi redzēt|Oli hea sind näha|Dit was goed om jou te sien|Foi bo verte|Drago mi je što smo se vidjeli|Më erdhi mirë që të pashë|Драго ми е што се видовме|Добра было цябе бачыць
+it was lovely to meet you=Buvo malonu susipažinti|Bija prieks iepazīties|Oli tore tutvuda|Dit was lekker om jou te ontmoet|Encantou coñecerte|Drago mi je što smo se upoznali|Më vjen mirë që u njohëm|Драго ми е што се запознавме|Было прыемна пазнаёміцца
+enjoy the rest of your day=Gražios likusios dienos|Jauku atlikušo dienu|Ilusat ülejäänud päeva|Geniet die res van jou dag|Que goces o resto do día|Uživaj u ostatku dana|Gëzoje pjesën tjetër të ditës|Уживај во остатокот од денот|Прыемнага астатку дня
+I work as a teacher=Dirbu mokymo srityje|Strādāju izglītības jomā|Töötan õpetajana|Ek werk as onderwyser|Traballo no ensino|Radim u školstvu|Punoj në arsim|Работам во образованието|Працую ў сферы адукацыі
+this is my first time here=Esu čia pirmą kartą|Esmu šeit pirmo reizi|Olen siin esimest korda|Dit is my eerste keer hier|É a miña primeira vez aquí|Ovdje sam prvi put|Jam këtu për herë të parë|Овде сум за прв пат|Я тут упершыню
+what languages do you speak=Kokiomis kalbomis kalbi|Kādās valodās tu runā|Mis keeli sa räägid|Watter tale praat jy|Que idiomas falas|Kojim jezicima govoriš|Cilat gjuhë flet|На кои јазици зборуваш|На якіх мовах ты размаўляеш
+nice to meet you too=Man taip pat malonu|Man arī prieks iepazīties|Mul on sinuga samuti hea meel|Aangename kennis, ook|Encantou coñecerte tamén|I meni je drago|Edhe mua më vjen mirë|И мене ми е драго|Мне таксама прыемна
+I am here on holiday=Esu čia atostogų|Esmu šeit atvaļinājumā|Olen siin puhkusel|Ek is hier met vakansie|Estou aquí de vacacións|Ovdje sam na odmoru|Jam këtu me pushime|Овде сум на одмор|Я тут у адпачынку
+I am a student here=Čia studijuoju|Šeit studēju|Õpin siin|Ek studeer hier|Estudo aquí|Ovdje studiram|Studioj këtu|Овде студирам|Тут я вучуся
+I live near the city center=Gyvenu netoli miesto centro|Dzīvoju netālu no centra|Elan kesklinna lähedal|Ek woon naby die middestad|Vivo preto do centro da cidade|Živim blizu centra grada|Jetoj pranë qendrës së qytetit|Живеам близу до центарот|Жыву недалёка ад цэнтра
+I am learning english=Mokausi anglų kalbos|Mācos angļu valodu|Õpin inglise keelt|Ek leer Engels|Estou aprendendo inglés|Učim engleski|Po mësoj anglisht|Учам англиски|Вучу англійскую мову
+what are your plans for today=Kokie tavo planai šiandien|Kādi ir tavi plāni šodien|Mis plaanid sul täna on|Wat is jou planne vir vandag|Que plans tes para hoxe|Kakvi su ti planovi za danas|Çfarë planesh ke për sot|Какви планови имаш за денес|Якія ў цябе планы на сёння
+it is a lovely day today=Šiandien graži diena|Šodien ir jauka diena|Täna on ilus päev|Dit is 'n mooi dag vandag|Hoxe fai un día bonito|Danas je lijep dan|Sot është një ditë e bukur|Денес е убав ден|Сёння цудоўны дзень
+what do you like to do=Ką mėgsti veikti|Ko tev patīk darīt|Mida sulle meeldib teha|Wat hou jy daarvan om te doen|Que che gusta facer|Šta voliš raditi|Çfarë të pëlqen të bësh|Што сакаш да правиш|Што ты любіш рабіць
+what do you do on weekends=Ką veiki savaitgaliais|Ko tu dari brīvdienās|Mida sa nädalavahetustel teed|Wat doen jy oor naweke|Que fas os fins de semana|Šta radiš vikendom|Çfarë bën në fundjavë|Што правиш за викенд|Што ты робіш на выходных
+I hope you feel better soon=Greitai pasveik|Ceru, ka drīz atveseļosies|Loodan, et saad varsti terveks|Ek hoop jy voel gou beter|Espero que te poñas ben logo|Nadam se da ćeš brzo ozdraviti|Shpresoj të shërohesh shpejt|Се надевам дека наскоро ќе оздравиш|Хутчэй папраўляйся
+have a safe flight=Saugaus skrydžio|Veiksmīgu lidojumu|Head lendu|Veilige vlug|Bo voo|Sretan let|Fluturim të mbarë|Среќен лет|Шчаслівага палёту
+happy birthday to you=Su gimtadieniu|Daudz laimes dzimšanas dienā|Palju õnne sünnipäevaks|Gelukkige verjaarsdag|Feliz aniversario|Sretan rođendan|Gëzuar ditëlindjen|Среќен роденден|З днём нараджэння
+have a wonderful holiday=Puikių atostogų|Jauku atvaļinājumu|Ilusat puhkust|Lekker vakansie|Boas vacacións|Ugodan odmor|Pushime të këndshme|Убав одмор|Цудоўнага адпачынку
+best wishes for the new year=Laimingų Naujųjų metų|Laimīgu Jauno gadu|Head uut aastat|Beste wense vir die nuwe jaar|Feliz ano novo|Sretna nova godina|Gëzuar Vitin e Ri|Среќна нова година|З Новым годам
+enjoy your trip=Gerų kelionių|Jauku ceļojumu|Head reisi|Geniet jou reis|Goza da viaxe|Uživaj na putovanju|Shijoje udhëtimin|Уживај на патувањето|Прыемнай паездкі
+have fun at the party=Smagaus vakarėlio|Jauki pavadi laiku ballītē|Tee peol tore aeg|Geniet die partytjie|Pásao ben na festa|Zabavi se na žurci|Kalofsh mirë në festë|Забавувај се на забавата|Весялей правядзі час на вечарыне
+thanks for the lift=Ačiū, kad pavežei|Paldies par aizvešanu|Aitäh küüdi eest|Dankie vir die rit|Grazas por levarme|Hvala na prijevozu|Faleminderit për udhëtimin|Благодарам за превозот|Дзякуй за падвозку
+thanks a lot for dinner=Labai ačiū už vakarienę|Liels paldies par vakariņām|Suur tänu õhtusöögi eest|Baie dankie vir ete|Moitas grazas pola cea|Hvala puno na večeri|Faleminderit shumë për darkën|Многу благодарам за вечерата|Вялікі дзякуй за вячэру
+that was very thoughtful of you=Labai gražu iš tavo pusės|Tas bija ļoti uzmanīgi no tevis|See oli väga mõtlik sinu poolt|Dit was baie bedagsaam van jou|Foi moi amable da túa parte|To je bilo vrlo pažljivo od tebe||Тоа беше многу внимателно од тебе|Гэта было вельмі ўважліва з твайго боку
+thanks for helping me out=Ačiū, kad padėjai|Paldies, ka palīdzēji|Aitäh, et aitasid|Dankie dat jy my gehelp het|Grazas por axudarme|Hvala na pomoći|Faleminderit që më ndihmove|Благодарам што ми помогна|Дзякуй за дапамогу
+my apologies for the mix-up=Atsiprašau už painiavą|Atvainojos par neskaidrību|Vabandan segaduse pärast|My verskoning vir die deurmekaarspul|Desculpa pola confusión|Izvini zbog zabune|Më vjen keq për ngatërresën|Извини за забуната|Прабач за блытаніну
+I did not hear you properly=Gerai tavęs neišgirdau|Es tevi labi nedzirdēju|Ma ei kuulnud sind hästi|Ek het jou nie mooi gehoor nie|Non te oín ben|Slabo te čujem|Nuk të dëgjova mirë|Не те слушам добро|Я цябе дрэнна чую
+sorry, I made a mistake=Atsiprašau, suklydau|Atvaino, es kļūdījos|Vabandust, tegin vea|Jammer, ek het 'n fout gemaak|Desculpa, cometín un erro|Izvini, desila se greška|Më fal, bëra një gabim|Извини, настана грешка|Прабач, адбылася памылка
+excuse me for a moment=Atsiprašau, minutėlę|Atvainojiet uz brīdi|Vabandust, üks hetk|Verskoon my vir 'n oomblik|Desculpa un momento|Izvini na trenutak|Më fal për një moment|Извини за момент|Прабач, адну хвіліну
+sorry for the noise=Atsiprašau už triukšmą|Atvainojos par troksni|Vabandust müra pärast|Jammer oor die geraas|Desculpa polo ruído|Izvini zbog buke|Më vjen keq për zhurmën|Извини за бучавата|Прабач за шум
+I am sorry about yesterday=Atsiprašau dėl vakar|Atvainojos par vakardienu|Vabandust eilse pärast|Jammer oor gister|Desculpa polo de onte|Izvini zbog jučer|Më vjen keq për dje|Извини за вчера|Прабач за ўчорашняе
+could you help me with this=Ar gali man su tuo padėti|Vai vari man ar šo palīdzēt|Kas saad mind selles aidata|Kan jy my hiermee help|Podes axudarme con isto|Možeš li mi pomoći s ovim|A mund të më ndihmosh me këtë|Можеш ли да ми помогнеш со ова|Ці можаш мне з гэтым дапамагчы
+could you speak more slowly=Ar gali kalbėti lėčiau|Vai vari runāt lēnāk|Kas saad rääkida aeglasemalt|Kan jy stadiger praat|Podes falar máis despacio|Možeš li govoriti sporije|A mund të flasësh më ngadalë|Можеш ли да зборуваш побавно|Ці можаш гаварыць павольней
+could you write it down for me=Ar gali tai užrašyti|Vai vari to man uzrakstīt|Kas saad selle mulle üles kirjutada|Kan jy dit vir my neerskryf|Podes escribilo para min|Možeš li mi to zapisati|A mund ta shkruash për mua|Можеш ли да ми го запишеш тоа|Ці можаш гэта запісаць для мяне
+could you open the window=Ar gali atidaryti langą|Vai vari atvērt logu|Kas saad akna lahti teha|Kan jy die venster oopmaak|Podes abrir a fiestra|Možeš li otvoriti prozor|A mund ta hapësh dritaren|Можеш ли да го отвориш прозорецот|Ці можаш адчыніць акно
+would you mind waiting a moment=Ar gali šiek tiek palaukti|Vai vari mazliet pagaidīt|Kas saad hetke oodata|Wil jy 'n oomblik wag|Podes esperar un momento|Možeš li malo pričekati|A mund të presësh pak|Можеш ли малку да почекаш|Ці можаш крыху пачакаць
+please turn down the volume=Prašau patildyti garsą|Lūdzu, pieskaņo klusāk|Palun keera heli vaiksemaks|Draai asseblief die volume sagter|Baixa o volume, por favor|Molim te, stišaj zvuk|Të lutem, ule zërin|Те молам, намали го звукот|Калі ласка, зрабі цішэй
+can you show me how it works=Ar gali parodyti, kaip tai veikia|Vai vari parādīt, kā tas darbojas|Kas näitad, kuidas see töötab|Kan jy wys hoe dit werk|Podes amosarme como funciona|Možeš li mi pokazati kako radi|A mund të më tregosh si funksionon|Можеш ли да ми покажеш како работи|Пакажы, як гэта працуе
+could I ask you something=Ar galėčiau tavęs kai ko paklausti|Vai drīkstu tev ko pajautāt|Kas tohin sult midagi küsida|Kan ek jou iets vra|Podo preguntarche algo|Mogu li te nešto pitati|Mund të pyes diçka|Можам ли нешто да те прашам|Можна цябе пра нешта спытаць
+could you pass the salt=Ar gali paduoti druskos|Vai vari pasniegt sāli|Kas ulatad soola|Kan jy die sout aangee|Podes pasarme o sal|Možeš li dodati sol|A mund të ma japësh kripën|Можеш ли да ми ја подадеш солта|Падай, калі ласка, соль
+please give me a hand=Prašau, padėk man|Lūdzu, palīdzi man|Palun aita mind|Help my asseblief|Axúdame, por favor|Molim te, pomozi mi|Të lutem, më ndihmo|Те молам, помогни ми|Калі ласка, дапамажы мне
+could you keep an eye on my bag=Ar gali pažiūrėti mano krepšį|Vai vari pieskatīt manu somu|Kas paned mu kotile silma peale|Kan jy my sak dophou|Podes vixiar a miña bolsa|Možeš li pripaziti na moju torbu|A mund të ruash çantën time|Можеш ли да ја пазиш мојата торба|Прыгледзь за маёй сумкай
+could you hold this for me=Ar gali tai palaikyti|Vai vari to man pieturēt|Kas hoiad seda mulle|Kan jy dit vir my hou|Podes sostelo por min|Možeš li ovo držati za mene|A mund ta mbash këtë për mua|Можеш ли ова да го држиш|Патрымай гэта для мяне
+of course, no problem=Žinoma, jokių problemų|Protams, nav problēmu|Muidugi, pole probleemi|Natuurlik, geen probleem|Por suposto, non hai problema|Naravno, nema problema|Sigurisht, pa problem|Се разбира, нема проблем|Вядома, няма праблем
+I would be happy to=Mielai|Ar prieku|Hea meelega|Met plesier|Encantaríame|Rado|Me kënaqësi|Со задоволство|З задавальненнем
+that sounds good to me=Man tai tinka|Man tas der|See sobib mulle|Dit klink goed vir my|Paréceme ben|To mi odgovara|Më duket mirë|Ми звучи добро|Мне гэта падыходзіць
+I am afraid I cannot=Deja, negaliu|Diemžēl nevaru|Kahjuks ei saa|Ek is bang ek kan nie|Temo que non podo|Nažalost, ne mogu|Më vjen keq, nuk mundem|За жал, не можам|На жаль, не магу
+let me check for you=Leisk man patikrinti|Ļauj, es pārbaudīšu|Las ma vaatan järele|Laat ek vir jou kyk|Déixame comprobalo|Da provjerim za tebe|Më lër ta kontrolloj|Дозволи да проверам|Дай я праверу
+not at the moment=Šiuo metu ne|Pašlaik nē|Praegu mitte|Nie op die oomblik nie|Agora mesmo non|Trenutno ne|Tani për tani jo|Моментално не|Зараз не
+I will do my best=Padarysiu, ką galiu|Darīšu, ko varu|Teen oma parima|Ek sal my bes doen|Farei o que poida|Dat ću sve od sebe|Do të bëj më të mirën|Ќе дадам сѐ од себе|Зраблю ўсё, што магу
+I am not sure yet=Dar nežinau tikrai|Vēl nezinu droši|Pole veel kindel|Ek is nog nie seker nie|Aínda non o sei seguro|Još ne znam sigurno|Ende nuk e di me siguri|Сѐ уште не знам сигурно|Пакуль не ведаю дакладна
+do you sell phone cases=Ar parduodate telefono dėklus|Vai pārdodat telefona maciņus|Kas müüte telefoniümbriseid|Verkoop julle foondeksels|Vendedes fundas de teléfono|Prodajete li futrole za telefon|A shisni mbulesa telefoni|Дали продавате футроли за телефон|Ці прадаяце чахлы для тэлефонаў
+which aisle has the rice=Kur rasti ryžių|Kur ir rīsi|Kus on riis|Watter gang het die rys|En que corredor está o arroz|U kojem je redu riža|Në cilën korsi është orizi|Во кој ред е оризот|Дзе ляжыць рыс
+is this item in stock=Ar ši prekė yra sandėlyje|Vai šī prece ir noliktavā|Kas see toode on laos|Is hierdie item in voorraad|Hai existencias deste artigo|Je li ovaj artikal na stanju|A ka këtë artikull në stok|Дали овој артикл е на залиха|Ці ёсць гэты тавар у наяўнасці
+where can I find the dairy products=Kur rasti pieno produktų|Kur atrodami piena produkti|Kust leian piimatooted|Waar kry ek die suiwelprodukte|Onde atopo os lácteos|Gdje mogu naći mliječne proizvode|Ku i gjej produktet e qumështit|Каде да ги најдам млечните производи|Дзе знайсці малочныя прадукты
+is there a pharmacy nearby=Ar netoliese yra vaistinė|Vai tuvumā ir aptieka|Kas läheduses on apteek|Is daar 'n apteek naby|Hai unha farmacia preto|Ima li apoteka u blizini|A ka farmaci këtu pranë|Дали има аптека во близина|Ці ёсць паблізу аптэка
+where do I find the cashier=Kur kasa|Kur ir kase|Kus on kassa|Waar is die kassier|Onde está a caixa|Gdje je kasa|Ku është arka|Каде е касата|Дзе знаходзіцца каса
+do you have a bigger one=Ar turite didesnį|Vai ir lielāks|Kas teil on suuremat|Het julle 'n groter een|Tedes un máis grande|Imate li veći|A keni një më të madh|Имате ли поголем|Ці ёсць большы
+where are the shopping bags=Kur pirkinių maišeliai|Kur ir iepirkumu maisiņi|Kus on ostukotid|Waar is die inkopiesakke|Onde están as bolsas|Gdje su vrećice za kupovinu|Ku janë qeset e blerjes|Каде се кесите за купување|Дзе пакеты для пакупак
+where can I find the batteries=Kur rasti baterijų|Kur atrodamas baterijas|Kust leian patareisid|Waar kry ek die batterye|Onde atopo as pilas|Gdje mogu naći baterije|Ku i gjej bateritë|Каде да ги најдам батериите|Дзе знайсці батарэйкі
+do you sell umbrellas=Ar parduodate skėčių|Vai pārdodat lietussargus|Kas müüte vihmavarje|Verkoop julle sambrele|Vendedes paraugas|Prodajete li kišobrane|A shisni çadra|Дали продавате чадори|Ці прадаяце парасоны
+that is a bit expensive=Tai šiek tiek brangu|Tas ir mazliet dārgi|See on veidi kallis|Dit is bietjie duur|É un pouco caro|To je malo skupo|Është pak shtrenjtë|Малку е скапо|Крыху дорага
+is there a cheaper option=Ar yra pigesnis variantas|Vai ir lētāks variants|Kas on odavamat varianti|Is daar 'n goedkoper opsie|Hai unha opción máis barata|Ima li jeftinija opcija|A ka një opsion më të lirë|Има ли поевтина опција|Ці ёсць танейшы варыянт
+does it include delivery=Ar kaina apima pristatymą|Vai cenā ir iekļauta piegāde|Kas hind sisaldab kohaletoimetamist|Sluit dit aflewering in|Inclúe o envío|Uključuje li cijena dostavu|A përfshin dërgesën|Дали е вклучена достава|Ці ўключана дастаўка
+what is the final price=Kokia galutinė kaina|Kāda ir galīgā cena|Mis on lõpphind|Wat is die finale prys|Cal é o prezo final|Koja je konačna cijena|Sa është çmimi përfundimtar|Која е конечната цена|Якая канчатковая цана
+how much for two of them=Kiek kainuoja du|Cik maksā divi|Kui palju maksab kaks|Hoeveel vir twee daarvan|Canto custan dous|Koliko koštaju dva|Sa kushtojnë dy prej tyre|Колку чинат два од нив|Колькі каштуюць два
+is there a discount today=Ar šiandien yra nuolaida|Vai šodien ir atlaide|Kas täna on allahindlust|Is daar 'n afslag vandag|Hoxe hai desconto|Ima li danas popusta|A ka ulje çmimi sot|Има ли попуст денес|Ці ёсць сёння зніжка
+that is a fair price=Tai teisinga kaina|Tā ir godīga cena|See on aus hind|Dit is 'n redelike prys|É un prezo xusto|To je poštena cijena|Është një çmim i drejtë|Тоа е фер цена|Гэта справядлівая цана
+is that the best price=Ar tai geriausia kaina|Vai tā ir labākā cena|Kas see on parim hind|Is dit die beste prys|É ese o mellor prezo|Je li to najbolja cijena|A është ky çmimi më i mirë|Дали тоа е најдобрата цена|Ці гэта найлепшая цана
+""", build, A, B)

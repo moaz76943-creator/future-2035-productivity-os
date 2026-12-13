@@ -7,7 +7,8 @@ a contextual comparison by the agent. Machine checks alone cannot verify accurac
 
 Run `python3 tool/audit/run.py` from the project root. Use `--full` to rebuild the
 local cache or `--strict` to exit nonzero for any review hint. The default exits
-nonzero on unreadable formats or stale review entries. Run the regression cases
+nonzero on unreadable formats, invalid CSV structure, conflicting phrase
+hints, missing plural fallbacks or stale review entries. Run the regression cases
 with `python3 -m unittest discover -s tool/audit`. Only Python's standard library
 and the project's own offline rules are required.
 
@@ -24,7 +25,10 @@ For a fully meaning-reviewed chunk only, add its path, 1-based chunk number and
 (tab-separated, no header). Chunks cover 128 logical records, excluding the CSV
 header. The digest includes the header or corresponding English ARB source.
 Changed chunks revert to pending. Never promote a whole file after a spot check.
-Keep the large reports local.
+Keep the large reports local. Run `python3 tool/audit/coverage.py` to see the
+latest per-source counts from ignored `.audit/coverage.csv`. Each scope
+reports machine passes and meaning review separately. Archive findings
+remain visible independently of the hand sources and the built packs.
 
 ## Batch 1 · baseline
 
@@ -141,4 +145,23 @@ The 77 files contain 1,123 Arabic corrections and seven further corrections
 in five languages in phrases_138.csv. Row keys, delimiters, quoting, line
 endings and intentional blanks were preserved. Only phrases_138 was checked
 in every column, bringing complete chunks to 107.
+No native speaker has reviewed these words.
+
+## Batch 11 · coverage and reproducible phrase generation
+
+Added a check that re-evaluates matching English phrases in each category
+even when their CSVs are cached. Invalid checkpoints are rebuilt. Scoped
+counts separate active translations from backups, held rows and indices.
+
+Reproduced the six-seed difference between the 592- and 598-phrase layouts.
+Preserved both historical orders and added checks against shifting English
+keys. Converted 76 phrase modules to keyed rows, preserving their existing
+interfaces. The generator checks all languages before replacing a file.
+Regenerated all 144 CSVs (12,657 rows) in memory with no byte changes.
+Ran five representative dry runs with local fixture packs. Regression tests
+cover both layouts, conflicts, stale reviews, quoting and mixed line endings.
+
+Run `python3 -m unittest discover -s tool/handwork -p test_phrase_catalog.py`
+after a phrase change. Keep its keyed source and CSV in sync. Generation
+checks verify alignment and formatting. Meaning review remains at 107 chunks.
 No native speaker has reviewed these words.

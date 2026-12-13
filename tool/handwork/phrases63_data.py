@@ -1,647 +1,89 @@
-"""Phrases batch 63 (wave 5, slice 234:314): ar de fr es it nl ru pt. Index-checked; neutral wording where gender shows; blank = unsure."""
+"""Phrases batch 63 (wave 5, slice 234:314): ar de fr es it nl ru pt. Keyed by English; neutral wording where gender shows; blank = unsure."""
+from phrase_columns import anchored
 from w5 import build
 A, B = 234, 314
 CODES = ['de', 'fr', 'es', 'it', 'nl', 'ru', 'pt']
 SCRIPT = {'de': 'Latn', 'fr': 'Latn', 'es': 'Latn', 'it': 'Latn', 'nl': 'Latn', 'ru': 'Cyrl', 'pt': 'Latn'}
-LANG = {}
-LANG['ar'] = """001 هل يمكنك توضيح هذه النقطة
-002 ما خطواتنا التالية
-003 لنوزع مهام المتابعة
-004 لحظة من فضلك
-005 هل يمكنني ترك رسالة
-006 عذرًا، الصوت متقطع
-007 بالكاد أسمعك
-008 عذرًا، انقطع الاتصال بنا
-009 شكرًا على اتصالك
-010 فاتتني مكالمتك سابقًا
-011 تجد الملف مرفقًا
-012 شكرًا على ردك السريع
-013 أعتذر عن تأخر الرد
-014 مجرد تذكير سريع
-015 شكرًا على تواصلك
-016 يرجى مراجعة المستند أدناه
-017 ما تخصصك
-018 متى موعد تسليم الواجب
-019 هل يمكنني استعارة ملاحظاتك
-020 نجحت في الامتحان
-021 كيف تُنطق هذه الكلمة
-022 سأتخرج هذا العام
-023 ما المقررات التي تدرسها
-024 أين قاعة المحاضرات
-025 هل لديك إخوة
-026
-027 اشتقت إليك كثيرًا
-028 والداي يعيشان قريبًا
-029 العائلة تأتي أولًا دائمًا
-030 أشعر بإرهاق شديد اليوم
-031 يا له من ارتياح كبير
-032 كانت مفاجأة حقيقية
-033 هذا يسعدني كثيرًا
-034 هل يمكنني استعارة قلمك
-035 لنخطط مسبقًا
-036 أنصح بالبدء مبكرًا
-037 لنجعلها بسيطة
-038 هل نبدأ
-039 كيف يمكننا إصلاح هذا
-040 وصل هذا المنتج تالفًا
-041 هذا لا يعمل كما ينبغي
-042 يرجى التحقق من حالة طلبي
-043 أقدّر صبرك
-044 أتمنى لك نومًا هانئًا
-045 هل تمارس الرياضة بانتظام
-046 أركض كل صباح
-047 ما رياضتك المفضلة
-048 ما النتيجة النهائية
-049 عضلاتي تؤلمني كثيرًا
-050 تذكر أن تتمدد بعد التمرين
-051 حافظ على ترطيب جسمك أثناء التمرين
-052 أحب التصوير كثيرًا
-053 أحب الاستماع إلى البودكاست
-054 كان الفيلم يستحق المشاهدة
-055 أستمتع بقراءة كتب التاريخ
-056 هل تحب الأنشطة الخارجية
-057 البستنة تساعدني على الاسترخاء
-058 أحب حل الألغاز
-059 ما هوايتك المفضلة
-060 كان الفيلم الوثائقي مفيدًا جدًا
-061 هل يمكنك سقي النباتات
-062 نسيت مفاتيحي بالداخل
-063 لنرتب الخزانة
-064 ما العشاء الليلة
-065 قطّع البصل ناعمًا
-066 أطفئ الموقد
-067 بطارية هاتفي فارغة
-068 انقطع اتصال الواي فاي
-069 هل جربت إعادة التشغيل
-070 التطبيق يحتاج إلى تحديث
-071 مساحة التخزين لديّ شبه ممتلئة
-072 اضغط على زر التنزيل
-073 الشاشة شديدة السطوع
-074 وصلني إشعار
-075 سجّل الدخول إلى حسابك
-076 تذكر تسجيل الخروج
-077 استخدم كلمة مرور قوية
-078 أطيب التمنيات لكما
-079 أتمنى لك كل التوفيق
-080 تهانينا بمناسبة التخرج"""
-LANG['de'] = """001 Könntest du diesen Punkt klären
-002 Was sind unsere nächsten Schritte
-003 Verteilen wir die Aufgaben
-004 Einen Moment, bitte
-005 Kann ich eine Nachricht hinterlassen
-006 Entschuldigung, die Verbindung ist schlecht
-007 Ich kann dich kaum hören
-008 Entschuldigung, die Verbindung wurde getrennt
-009 Danke für deinen Anruf
-010 Ich habe deinen Anruf vorhin verpasst
-011 Die Datei ist angehängt
-012 Danke für die schnelle Antwort
-013 Entschuldige die späte Antwort
-014 Nur eine kurze Erinnerung
-015 Danke, dass du dich gemeldet hast
-016 Bitte lies das Dokument unten
-017 Was studierst du
-018 Wann ist die Abgabe
-019 Kann ich deine Notizen ausleihen
-020 Ich habe die Prüfung bestanden
-021 Wie spricht man das aus
-022 Ich mache dieses Jahr meinen Abschluss
-023 Welche Kurse belegst du
-024 Wo ist der Hörsaal
-025 Hast du Geschwister
-026 Ich bin ein Einzelkind
-027 Ich vermisse dich sehr
-028 Meine Eltern wohnen in der Nähe
-029 Die Familie kommt immer zuerst
-030 Ich bin heute total erschöpft
-031 Was für eine Erleichterung
-032 Ich war wirklich überrascht
-033 Das macht mich sehr glücklich
-034 Darf ich deinen Stift ausleihen
-035 Planen wir im Voraus
-036 Ich empfehle, früh anzufangen
-037 Halten wir es einfach
-038 Wollen wir anfangen
-039 Wie können wir das beheben
-040 Dieser Artikel kam beschädigt an
-041 Das funktioniert nicht richtig
-042 Bitte prüfen Sie den Status meiner Bestellung
-043 Ich danke Ihnen für Ihre Geduld
-044 Schlaf gut
-045 Treibst du regelmäßig Sport
-046 Ich gehe jeden Morgen joggen
-047 Was ist dein Lieblingssport
-048 Wie war das Endergebnis
-049 Meine Muskeln schmerzen sehr
-050 Denk daran, dich nach dem Sport zu dehnen
-051 Trink genug beim Training
-052 Ich interessiere mich sehr für Fotografie
-053 Ich höre gern Podcasts
-054 Der Film war sehenswert
-055 Ich lese gern Geschichtsbücher
-056 Magst du Aktivitäten im Freien
-057 Gartenarbeit hilft mir beim Entspannen
-058 Ich löse gern Rätsel
-059 Was ist dein Lieblingshobby
-060 Die Dokumentation war sehr informativ
-061 Könntest du die Pflanzen gießen
-062 Ich habe meine Schlüssel drinnen vergessen
-063 Räumen wir den Schrank auf
-064 Was gibt es heute zum Abendessen
-065 Hack die Zwiebeln fein
-066 Schalte den Herd aus
-067 Mein Handyakku ist leer
-068 Meine WLAN-Verbindung ist weg
-069 Hast du es mit einem Neustart versucht
-070 Die App braucht ein Update
-071 Mein Speicher ist fast voll
-072 Klicke auf den Download-Button
-073 Der Bildschirm ist zu hell
-074 Ich habe eine Benachrichtigung erhalten
-075 Melde dich in deinem Konto an
-076 Denk daran, dich abzumelden
-077 Verwende ein starkes Passwort
-078 Alles Gute für euch beide
-079 Ich wünsche dir alles Gute
-080 Herzlichen Glückwunsch zum Abschluss"""
-LANG['fr'] = """001 Pourrais-tu clarifier ce point
-002 Quelles sont nos prochaines étapes
-003 Attribuons les actions à mener
-004 Un instant, s'il vous plaît
-005 Puis-je laisser un message
-006 Désolé, ça coupe
-007 Je t'entends à peine
-008 Désolé, nous avons été coupés
-009 Merci de votre appel
-010 J'ai manqué ton appel tout à l'heure
-011 Veuillez trouver le fichier en pièce jointe
-012 Merci pour ta réponse rapide
-013 Excuse-moi pour cette réponse tardive
-014 Juste un petit rappel
-015 Merci de m'avoir contacté
-016 Veuillez consulter le document ci-dessous
-017 Quelle est ta filière
-018 Quand faut-il rendre le devoir
-019 Puis-je emprunter tes notes
-020 J'ai réussi l'examen
-021 Comment prononce-t-on ceci
-022 J'obtiens mon diplôme cette année
-023 Quels cours suis-tu
-024 Où est l'amphithéâtre
-025 As-tu des frères et sœurs
-026 Je suis enfant unique
-027 Tu me manques beaucoup
-028 Mes parents habitent à proximité
-029 La famille passe toujours en premier
-030 Je suis sans forces aujourd'hui
-031 Quel grand soulagement
-032 La surprise a été vraie
-033 Cela me réjouit beaucoup
-034 Puis-je emprunter ton stylo
-035 Planifions à l'avance
-036 Je recommande de commencer tôt
-037 Restons simples
-038 On commence
-039 Comment pouvons-nous régler cela
-040 Cet article est arrivé endommagé
-041 Cela ne fonctionne pas correctement
-042 Veuillez vérifier l'état de ma commande
-043 Je vous remercie de votre patience
-044 Dors bien
-045 Fais-tu du sport régulièrement
-046 Je fais du jogging tous les matins
-047 Quel est ton sport préféré
-048 Quel était le score final
-049 J'ai les muscles très courbaturés
-050 N'oublie pas de t'étirer après l'effort
-051 Pense à bien boire pendant l'entraînement
-052 La photographie me passionne
-053 J'adore écouter des podcasts
-054 Ce film valait le coup
-055 Les livres d'histoire me plaisent
-056 Aimes-tu les activités de plein air
-057 Le jardinage m'aide à me détendre
-058 J'aime résoudre des énigmes
-059 Quel est ton passe-temps préféré
-060 Ce documentaire était très instructif
-061 Pourrais-tu arroser les plantes
-062 J'ai oublié mes clés à l'intérieur
-063 Rangeons le placard
-064 Qu'est-ce qu'on mange ce soir
-065 Hache finement les oignons
-066 Éteins la cuisinière
-067 Mon téléphone n'a plus de batterie
-068 J'ai perdu la connexion wifi
-069 As-tu essayé de redémarrer
-070 L'application a besoin d'une mise à jour
-071 Mon stockage est presque plein
-072 Clique sur le bouton de téléchargement
-073 L'écran est trop lumineux
-074 J'ai reçu une notification
-075 Connecte-toi à ton compte
-076 N'oublie pas de te déconnecter
-077 Utilise un mot de passe fort
-078 Tous mes vœux à vous deux
-079 Je te souhaite le meilleur
-080 Félicitations pour ton diplôme"""
-LANG['es'] = """001 Podrías aclarar ese punto
-002 Cuáles son nuestros próximos pasos
-003 Asignemos las tareas pendientes
-004 Un momento, por favor
-005 Puedo dejar un mensaje
-006 Perdón, se corta
-007 Apenas te oigo
-008 Perdón, se cortó la llamada
-009 Gracias por llamar
-010 Perdí tu llamada hace un rato
-011 Adjunto el archivo
-012 Gracias por tu pronta respuesta
-013 Perdona la demora en responder
-014 Solo un recordatorio rápido
-015 Gracias por ponerte en contacto
-016 Por favor, revisa el documento de abajo
-017 Qué carrera estudias
-018 Cuándo es la entrega del trabajo
-019 Puedo tomar prestados tus apuntes
-020 Aprobé el examen
-021 Cómo se pronuncia esto
-022 Me gradúo este año
-023 Qué asignaturas cursas
-024 Dónde está el aula magna
-025 Tienes hermanos
-026
-027 Te extraño mucho
-028 Mis padres viven cerca
-029 La familia siempre es lo primero
-030 Hoy estoy sin fuerzas
-031 Qué gran alivio
-032 Me llevé una gran sorpresa
-033 Eso me hace muy feliz
-034 Puedo tomar prestado tu bolígrafo
-035 Planifiquemos con antelación
-036 Recomiendo empezar temprano
-037 Mantengámoslo sencillo
-038 Empezamos
-039 Cómo podemos arreglar esto
-040 Este artículo llegó dañado
-041 Esto no funciona bien
-042 Por favor, comprueba el estado de mi pedido
-043 Agradezco su paciencia
-044 Que descanses
-045 Haces ejercicio con regularidad
-046 Salgo a correr todas las mañanas
-047 Cuál es tu deporte favorito
-048 Cuál fue el resultado final
-049 Tengo los músculos muy doloridos
-050 Recuerda estirar después de hacer ejercicio
-051 Hidrátate bien durante el entrenamiento
-052 Me apasiona la fotografía
-053 Me encanta escuchar pódcasts
-054 Esa película valió la pena
-055 Disfruto leyendo libros de historia
-056 Te gustan las actividades al aire libre
-057 La jardinería me ayuda a relajarme
-058 Me gusta resolver acertijos
-059 Cuál es tu pasatiempo favorito
-060 Ese documental fue muy instructivo
-061 Podrías regar las plantas
-062 Olvidé mis llaves dentro
-063 Ordenemos el armario
-064 Qué hay de cena esta noche
-065 Pica la cebolla muy fina
-066 Apaga la cocina
-067 Mi móvil se quedó sin batería
-068 Perdí la conexión wifi
-069 Has probado a reiniciarlo
-070 La aplicación necesita una actualización
-071 Mi almacenamiento está casi lleno
-072 Haz clic en el botón de descarga
-073 La pantalla tiene demasiado brillo
-074 Recibí una notificación
-075 Inicia sesión en tu cuenta
-076 Recuerda cerrar sesión
-077 Usa una contraseña segura
-078 Mis mejores deseos para los dos
-079 Te deseo lo mejor
-080 Felicidades por tu graduación"""
-LANG['it'] = """001 Potresti chiarire questo punto
-002 Quali sono i nostri prossimi passi
-003 Assegniamo le azioni da svolgere
-004 Un attimo, per favore
-005 Posso lasciare un messaggio
-006 Scusa, la linea è disturbata
-007 Ti sento a malapena
-008 Scusa, siamo stati disconnessi
-009 Grazie per la chiamata
-010 Ho perso la tua chiamata prima
-011 In allegato trovi il file
-012 Grazie per la risposta rapida
-013 Scusa per il ritardo nella risposta
-014 Solo un breve promemoria
-015 Grazie per averci contattato
-016 Controlla il documento qui sotto
-017 Che facoltà frequenti
-018 Quando è la scadenza del compito
-019 Posso usare i tuoi appunti
-020 Ho superato l'esame
-021 Come si pronuncia questo
-022 Mi laureo quest'anno
-023 Quali corsi segui
-024 Dov'è l'aula magna
-025 Hai fratelli o sorelle
-026
-027 Mi manchi molto
-028 I miei genitori abitano vicino
-029 La famiglia viene sempre prima
-030 Oggi non ho più forze
-031 Che grande sollievo
-032 Ho avuto una vera sorpresa
-033 Mi rende molto felice
-034 Posso usare la tua penna
-035 Pianifichiamo in anticipo
-036 Consiglio di iniziare presto
-037 Manteniamolo semplice
-038 Iniziamo
-039 Come possiamo risolvere questo
-040 Questo articolo è arrivato danneggiato
-041 Questo non funziona correttamente
-042 Controlla lo stato del mio ordine, per favore
-043 Apprezzo la vostra pazienza
-044 Dormi bene
-045 Fai esercizio regolarmente
-046 Faccio jogging ogni mattina
-047 Qual è il tuo sport preferito
-048 Qual è stato il punteggio finale
-049 Ho i muscoli molto indolenziti
-050 Ricorda di fare stretching dopo l'allenamento
-051 Bevi a sufficienza durante l'allenamento
-052 La fotografia mi appassiona molto
-053 Adoro ascoltare podcast
-054 Quel film valeva la pena
-055 Mi piace leggere libri di storia
-056 Ti piacciono le attività all'aperto
-057 Il giardinaggio mi aiuta a rilassarmi
-058 Mi piace risolvere enigmi
-059 Qual è il tuo hobby preferito
-060 Quel documentario era molto istruttivo
-061 Potresti annaffiare le piante
-062 Ho dimenticato le chiavi dentro
-063 Riordiniamo l'armadio
-064 Cosa c'è per cena stasera
-065 Trita finemente le cipolle
-066 Spegni i fornelli
-067 La batteria del mio telefono è scarica
-068 Ho perso la connessione wi-fi
-069 Hai provato a riavviare
-070 L'app ha bisogno di un aggiornamento
-071 La mia memoria è quasi piena
-072 Clicca sul pulsante di download
-073 Lo schermo è troppo luminoso
-074 Ho ricevuto una notifica
-075 Accedi al tuo account
-076 Ricorda di disconnetterti
-077 Usa una password sicura
-078 I migliori auguri a entrambi
-079 Ti auguro il meglio
-080 Congratulazioni per la laurea"""
-LANG['nl'] = """001 Kun je dat punt verduidelijken
-002 Wat zijn onze volgende stappen
-003 Laten we de actiepunten verdelen
-004 Een ogenblik, alstublieft
-005 Kan ik een bericht achterlaten
-006 Sorry, je valt weg
-007 Ik kan je amper horen
-008 Sorry, we zijn verbroken
-009 Bedankt voor je telefoontje
-010 Ik heb je gesprek eerder gemist
-011 In de bijlage vind je het bestand
-012 Bedankt voor je snelle reactie
-013 Sorry voor de late reactie
-014 Even een korte herinnering
-015 Bedankt dat je contact opnam
-016 Bekijk het document hieronder
-017 Wat is je studierichting
-018 Wanneer moet de opdracht af zijn
-019 Mag ik je aantekeningen lenen
-020 Ik ben geslaagd voor het examen
-021 Hoe spreek je dit uit
-022 Ik studeer dit jaar af
-023 Welke vakken volg je
-024 Waar is de collegezaal
-025 Heb je broers of zussen
-026 Ik ben enig kind
-027 Ik mis je echt
-028 Mijn ouders wonen in de buurt
-029 Familie komt altijd op de eerste plaats
-030 Ik ben vandaag doodmoe
-031 Wat een enorme opluchting
-032 Ik was echt verrast
-033 Dat maakt me heel blij
-034 Mag ik je pen lenen
-035 Laten we vooruit plannen
-036 Ik raad aan om vroeg te beginnen
-037 Laten we het eenvoudig houden
-038 Zullen we beginnen
-039 Hoe kunnen we dit oplossen
-040 Dit artikel kwam beschadigd aan
-041 Dit werkt niet goed
-042 Controleer de status van mijn bestelling
-043 Bedankt voor uw geduld
-044 Slaap lekker
-045 Sport je regelmatig
-046 Ik ga elke ochtend joggen
-047 Wat is je favoriete sport
-048 Wat was de eindstand
-049 Mijn spieren zijn erg stijf
-050 Vergeet niet te rekken na het sporten
-051 Blijf goed drinken tijdens het trainen
-052 Ik ben echt dol op fotografie
-053 Ik luister graag naar podcasts
-054 Die film was de moeite waard
-055 Ik lees graag geschiedenisboeken
-056 Hou je van buitenactiviteiten
-057 Tuinieren helpt me te ontspannen
-058 Ik los graag puzzels op
-059 Wat is je favoriete hobby
-060 Die documentaire was erg leerzaam
-061 Kun je de planten water geven
-062 Ik ben mijn sleutels binnen vergeten
-063 Laten we de kast opruimen
-064 Wat eten we vanavond
-065 Snijd de uien fijn
-066 Zet het fornuis uit
-067 De batterij van mijn telefoon is leeg
-068 Ik ben mijn wifi-verbinding kwijt
-069 Heb je geprobeerd opnieuw op te starten
-070 De app heeft een update nodig
-071 Mijn opslag is bijna vol
-072 Klik op de downloadknop
-073 Het scherm is te fel
-074 Ik heb een melding ontvangen
-075 Log in op je account
-076 Vergeet niet uit te loggen
-077 Gebruik een sterk wachtwoord
-078 De beste wensen voor jullie beiden
-079 Ik wens je het allerbeste
-080 Gefeliciteerd met je diploma"""
-LANG['ru'] = """001 Не мог бы ты пояснить этот момент
-002 Каковы наши следующие шаги
-003 Давайте распределим задачи
-004 Минуточку, пожалуйста
-005 Можно оставить сообщение
-006 Извините, вас плохо слышно
-007 Я тебя едва слышу
-008 Извини, нас разъединили
-009 Спасибо за звонок
-010 Я пропустил твой звонок
-011 Файл прикреплён к письму
-012 Спасибо за быстрый ответ
-013 Извини за поздний ответ
-014 Небольшое напоминание
-015 Спасибо, что обратились
-016 Пожалуйста, ознакомьтесь с документом ниже
-017 Какая у тебя специальность
-018 Когда срок сдачи задания
-019 Можно взять твои конспекты
-020 Я сдал экзамен
-021 Как это произносится
-022 В этом году я заканчиваю учёбу
-023 Какие курсы ты проходишь
-024 Где лекционный зал
-025 У тебя есть братья или сёстры
-026 Я единственный ребёнок в семье
-027 Я очень по тебе скучаю
-028 Мои родители живут неподалёку
-029 Семья всегда на первом месте
-030 Сегодня у меня нет сил
-031 Какое огромное облегчение
-032 Я был очень удивлён
-033 Это делает меня очень счастливым
-034 Можно взять твою ручку
-035 Давай планировать заранее
-036 Рекомендую начать пораньше
-037 Давайте не будем усложнять
-038 Начнём
-039 Как нам это исправить
-040 Товар прибыл повреждённым
-041 Это работает неправильно
-042 Пожалуйста, проверьте статус моего заказа
-043 Благодарю за терпение
-044 Спокойного сна
-045 Ты регулярно занимаешься спортом
-046 Я бегаю каждое утро
-047 Какой твой любимый вид спорта
-048 Каков был итоговый счёт
-049 У меня очень болят мышцы
-050 Не забудь растянуться после тренировки
-051 Пей воду во время тренировки
-052 Я очень увлечён фотографией
-053 Я люблю слушать подкасты
-054 Этот фильм стоил просмотра
-055 Мне нравится читать книги по истории
-056 Ты любишь занятия на свежем воздухе
-057 Садоводство помогает мне расслабиться
-058 Мне нравится разгадывать головоломки
-059 Какое у тебя любимое хобби
-060 Этот фильм был очень познавательным
-061 Не мог бы ты полить цветы
-062 Я забыл ключи внутри
-063 Давай разберём шкаф
-064 Что на ужин сегодня вечером
-065 Мелко нарежь лук
-066 Выключи плиту
-067 Мой телефон разрядился
-068 Пропало соединение с вайфаем
-069 Ты пробовал перезагрузить
-070 Приложению нужно обновление
-071 Память почти заполнена
-072 Нажми на кнопку загрузки
-073 Экран слишком яркий
-074 Я получил уведомление
-075 Войди в свою учётную запись
-076 Не забудь выйти из аккаунта
-077 Используй надёжный пароль
-078 Наилучшие пожелания вам обоим
-079 Желаю тебе всего наилучшего
-080 Поздравляю с окончанием учёбы"""
-LANG['pt'] = """001 Poderia esclarecer esse ponto
-002 Quais são os nossos próximos passos
-003 Vamos atribuir as tarefas
-004 Um momento, por favor
-005 Posso deixar um recado
-006 Desculpe, a ligação está falhando
-007 Mal consigo ouvir você
-008 Desculpe, a ligação caiu
-009 Agradeço a ligação
-010 Perdi sua ligação mais cedo
-011 Segue o arquivo em anexo
-012 Agradeço a resposta rápida
-013 Desculpe pela demora em responder
-014 Apenas um lembrete rápido
-015 Agradeço o contato
-016 Por favor, revise o documento abaixo
-017 Qual é o seu curso
-018 Quando é o prazo da tarefa
-019 Posso pegar suas anotações emprestadas
-020 Passei na prova
-021 Como se pronuncia isto
-022 Eu me formo este ano
-023 Quais disciplinas você está cursando
-024 Onde fica o auditório
-025 Você tem irmãos
-026
-027 Sinto muito a sua falta
-028 Meus pais moram perto
-029 A família vem sempre em primeiro lugar
-030 Hoje estou sem energia
-031 Que grande alívio
-032 Foi uma grande surpresa
-033 Isso me deixa muito feliz
-034 Posso pegar sua caneta emprestada
-035 Vamos planejar com antecedência
-036 Recomendo começar cedo
-037 Vamos manter simples
-038 Vamos começar
-039 Como podemos resolver isto
-040 Este item chegou danificado
-041 Isto não está funcionando direito
-042 Por favor, verifique o status do meu pedido
-043 Agradeço a sua paciência
-044 Tenha um sono tranquilo
-045 Você se exercita regularmente
-046 Corro todas as manhãs
-047 Qual é o seu esporte favorito
-048 Qual foi o placar final
-049 Meus músculos estão muito doloridos
-050 Lembre-se de se alongar depois do exercício
-051 Hidrate-se bem durante o treino
-052 A fotografia me apaixona
-053 Adoro ouvir podcasts
-054 Aquele filme valeu a pena
-055 Gosto de ler livros de história
-056 Você gosta de atividades ao ar livre
-057 A jardinagem me ajuda a relaxar
-058 Gosto de resolver quebra-cabeças
-059 Qual é o seu passatempo favorito
-060 Aquele documentário foi muito informativo
-061 Você poderia regar as plantas
-062 Esqueci minhas chaves lá dentro
-063 Vamos organizar o armário
-064 O que tem para o jantar hoje
-065 Pique as cebolas bem fininhas
-066 Desligue o fogão
-067 A bateria do meu celular acabou
-068 Perdi a conexão de wi-fi
-069 Você já tentou reiniciar
-070 O aplicativo precisa de atualização
-071 Meu armazenamento está quase cheio
-072 Clique no botão de download
-073 A tela está muito clara
-074 Recebi uma notificação
-075 Entre na sua conta
-076 Lembre-se de sair da conta
-077 Use uma senha forte
-078 Os melhores votos para vocês dois
-079 Desejo tudo de bom para você
-080 Parabéns pela formatura"""
-T = build(LANG, A, B)
+
+LANG, T = anchored(['ar', *CODES], """
+could you clarify that point=هل يمكنك توضيح هذه النقطة|Könntest du diesen Punkt klären|Pourrais-tu clarifier ce point|Podrías aclarar ese punto|Potresti chiarire questo punto|Kun je dat punt verduidelijken|Не мог бы ты пояснить этот момент|Poderia esclarecer esse ponto
+what are our next steps=ما خطواتنا التالية|Was sind unsere nächsten Schritte|Quelles sont nos prochaines étapes|Cuáles son nuestros próximos pasos|Quali sono i nostri prossimi passi|Wat zijn onze volgende stappen|Каковы наши следующие шаги|Quais são os nossos próximos passos
+let us assign action items=لنوزع مهام المتابعة|Verteilen wir die Aufgaben|Attribuons les actions à mener|Asignemos las tareas pendientes|Assegniamo le azioni da svolgere|Laten we de actiepunten verdelen|Давайте распределим задачи|Vamos atribuir as tarefas
+hold on a moment, please=لحظة من فضلك|Einen Moment, bitte|Un instant, s'il vous plaît|Un momento, por favor|Un attimo, per favore|Een ogenblik, alstublieft|Минуточку, пожалуйста|Um momento, por favor
+can I leave a message=هل يمكنني ترك رسالة|Kann ich eine Nachricht hinterlassen|Puis-je laisser un message|Puedo dejar un mensaje|Posso lasciare un messaggio|Kan ik een bericht achterlaten|Можно оставить сообщение|Posso deixar um recado
+sorry, you are breaking up=عذرًا، الصوت متقطع|Entschuldigung, die Verbindung ist schlecht|Désolé, ça coupe|Perdón, se corta|Scusa, la linea è disturbata|Sorry, je valt weg|Извините, вас плохо слышно|Desculpe, a ligação está falhando
+I can barely hear you=بالكاد أسمعك|Ich kann dich kaum hören|Je t'entends à peine|Apenas te oigo|Ti sento a malapena|Ik kan je amper horen|Я тебя едва слышу|Mal consigo ouvir você
+sorry, we got disconnected=عذرًا، انقطع الاتصال بنا|Entschuldigung, die Verbindung wurde getrennt|Désolé, nous avons été coupés|Perdón, se cortó la llamada|Scusa, siamo stati disconnessi|Sorry, we zijn verbroken|Извини, нас разъединили|Desculpe, a ligação caiu
+thank you for calling=شكرًا على اتصالك|Danke für deinen Anruf|Merci de votre appel|Gracias por llamar|Grazie per la chiamata|Bedankt voor je telefoontje|Спасибо за звонок|Agradeço a ligação
+I missed your call earlier=فاتتني مكالمتك سابقًا|Ich habe deinen Anruf vorhin verpasst|J'ai manqué ton appel tout à l'heure|Perdí tu llamada hace un rato|Ho perso la tua chiamata prima|Ik heb je gesprek eerder gemist|Я пропустил твой звонок|Perdi sua ligação mais cedo
+please find the file attached=تجد الملف مرفقًا|Die Datei ist angehängt|Veuillez trouver le fichier en pièce jointe|Adjunto el archivo|In allegato trovi il file|In de bijlage vind je het bestand|Файл прикреплён к письму|Segue o arquivo em anexo
+thanks for your quick reply=شكرًا على ردك السريع|Danke für die schnelle Antwort|Merci pour ta réponse rapide|Gracias por tu pronta respuesta|Grazie per la risposta rapida|Bedankt voor je snelle reactie|Спасибо за быстрый ответ|Agradeço a resposta rápida
+sorry for the late response=أعتذر عن تأخر الرد|Entschuldige die späte Antwort|Excuse-moi pour cette réponse tardive|Perdona la demora en responder|Scusa per il ritardo nella risposta|Sorry voor de late reactie|Извини за поздний ответ|Desculpe pela demora em responder
+just a quick reminder=مجرد تذكير سريع|Nur eine kurze Erinnerung|Juste un petit rappel|Solo un recordatorio rápido|Solo un breve promemoria|Even een korte herinnering|Небольшое напоминание|Apenas um lembrete rápido
+thank you for reaching out=شكرًا على تواصلك|Danke, dass du dich gemeldet hast|Merci de m'avoir contacté|Gracias por ponerte en contacto|Grazie per averci contattato|Bedankt dat je contact opnam|Спасибо, что обратились|Agradeço o contato
+please review the document below=يرجى مراجعة المستند أدناه|Bitte lies das Dokument unten|Veuillez consulter le document ci-dessous|Por favor, revisa el documento de abajo|Controlla il documento qui sotto|Bekijk het document hieronder|Пожалуйста, ознакомьтесь с документом ниже|Por favor, revise o documento abaixo
+what is your major=ما تخصصك|Was studierst du|Quelle est ta filière|Qué carrera estudias|Che facoltà frequenti|Wat is je studierichting|Какая у тебя специальность|Qual é o seu curso
+when is the assignment due=متى موعد تسليم الواجب|Wann ist die Abgabe|Quand faut-il rendre le devoir|Cuándo es la entrega del trabajo|Quando è la scadenza del compito|Wanneer moet de opdracht af zijn|Когда срок сдачи задания|Quando é o prazo da tarefa
+can I borrow your notes=هل يمكنني استعارة ملاحظاتك|Kann ich deine Notizen ausleihen|Puis-je emprunter tes notes|Puedo tomar prestados tus apuntes|Posso usare i tuoi appunti|Mag ik je aantekeningen lenen|Можно взять твои конспекты|Posso pegar suas anotações emprestadas
+I passed the exam=نجحت في الامتحان|Ich habe die Prüfung bestanden|J'ai réussi l'examen|Aprobé el examen|Ho superato l'esame|Ik ben geslaagd voor het examen|Я сдал экзамен|Passei na prova
+how do you pronounce this=كيف تُنطق هذه الكلمة|Wie spricht man das aus|Comment prononce-t-on ceci|Cómo se pronuncia esto|Come si pronuncia questo|Hoe spreek je dit uit|Как это произносится|Como se pronuncia isto
+I am graduating this year=سأتخرج هذا العام|Ich mache dieses Jahr meinen Abschluss|J'obtiens mon diplôme cette année|Me gradúo este año|Mi laureo quest'anno|Ik studeer dit jaar af|В этом году я заканчиваю учёбу|Eu me formo este ano
+which courses are you taking=ما المقررات التي تدرسها|Welche Kurse belegst du|Quels cours suis-tu|Qué asignaturas cursas|Quali corsi segui|Welke vakken volg je|Какие курсы ты проходишь|Quais disciplinas você está cursando
+where is the lecture hall=أين قاعة المحاضرات|Wo ist der Hörsaal|Où est l'amphithéâtre|Dónde está el aula magna|Dov'è l'aula magna|Waar is de collegezaal|Где лекционный зал|Onde fica o auditório
+do you have any siblings=هل لديك إخوة أو أخوات|Hast du Geschwister|As-tu des frères et sœurs|Tienes hermanos|Hai fratelli o sorelle|Heb je broers of zussen|У тебя есть братья или сёстры|Você tem irmãos
+I am an only child=|Ich bin ein Einzelkind|Je suis enfant unique|||Ik ben enig kind|Я единственный ребёнок в семье|
+I really miss you=اشتقت إليك كثيرًا|Ich vermisse dich sehr|Tu me manques beaucoup|Te extraño mucho|Mi manchi molto|Ik mis je echt|Я очень по тебе скучаю|Sinto muito a sua falta
+my parents live nearby=والداي يعيشان قريبًا|Meine Eltern wohnen in der Nähe|Mes parents habitent à proximité|Mis padres viven cerca|I miei genitori abitano vicino|Mijn ouders wonen in de buurt|Мои родители живут неподалёку|Meus pais moram perto
+family always comes first=العائلة تأتي أولًا دائمًا|Die Familie kommt immer zuerst|La famille passe toujours en premier|La familia siempre es lo primero|La famiglia viene sempre prima|Familie komt altijd op de eerste plaats|Семья всегда на первом месте|A família vem sempre em primeiro lugar
+I am exhausted today=أشعر بإرهاق شديد اليوم|Ich bin heute total erschöpft|Je suis sans forces aujourd'hui|Hoy estoy sin fuerzas|Oggi non ho più forze|Ik ben vandaag doodmoe|Сегодня у меня нет сил|Hoje estou sem energia
+that is a huge relief=كم أشعر بالارتياح الآن|Was für eine Erleichterung|Quel grand soulagement|Qué gran alivio|Che grande sollievo|Wat een enorme opluchting|Какое огромное облегчение|Que grande alívio
+I was really surprised=فوجئت حقًا|Ich war wirklich überrascht|La surprise a été vraie|Me llevé una gran sorpresa|Ho avuto una vera sorpresa|Ik was echt verrast|Я был очень удивлён|Foi uma grande surpresa
+it makes me very happy=هذا يسعدني كثيرًا|Das macht mich sehr glücklich|Cela me réjouit beaucoup|Eso me hace muy feliz|Mi rende molto felice|Dat maakt me heel blij|Это делает меня очень счастливым|Isso me deixa muito feliz
+may I borrow your pen=هل يمكنني استعارة قلمك|Darf ich deinen Stift ausleihen|Puis-je emprunter ton stylo|Puedo tomar prestado tu bolígrafo|Posso usare la tua penna|Mag ik je pen lenen|Можно взять твою ручку|Posso pegar sua caneta emprestada
+let us plan ahead=لنخطط مسبقًا|Planen wir im Voraus|Planifions à l'avance|Planifiquemos con antelación|Pianifichiamo in anticipo|Laten we vooruit plannen|Давай планировать заранее|Vamos planejar com antecedência
+I recommend starting early=أنصح بالبدء مبكرًا|Ich empfehle, früh anzufangen|Je recommande de commencer tôt|Recomiendo empezar temprano|Consiglio di iniziare presto|Ik raad aan om vroeg te beginnen|Рекомендую начать пораньше|Recomendo começar cedo
+let us keep it simple=لنبسّط الأمور|Halten wir es einfach|Restons simples|Mantengámoslo sencillo|Manteniamolo semplice|Laten we het eenvoudig houden|Давайте не будем усложнять|Vamos manter simples
+shall we get started=هل نبدأ|Wollen wir anfangen|On commence|Empezamos|Iniziamo|Zullen we beginnen|Начнём|Vamos começar
+how can we fix this=كيف يمكننا إصلاح هذا|Wie können wir das beheben|Comment pouvons-nous régler cela|Cómo podemos arreglar esto|Come possiamo risolvere questo|Hoe kunnen we dit oplossen|Как нам это исправить|Como podemos resolver isto
+this item arrived damaged=وصل هذا المنتج تالفًا|Dieser Artikel kam beschädigt an|Cet article est arrivé endommagé|Este artículo llegó dañado|Questo articolo è arrivato danneggiato|Dit artikel kwam beschadigd aan|Товар прибыл повреждённым|Este item chegou danificado
+this is not working properly=هذا لا يعمل كما ينبغي|Das funktioniert nicht richtig|Cela ne fonctionne pas correctement|Esto no funciona bien|Questo non funziona correttamente|Dit werkt niet goed|Это работает неправильно|Isto não está funcionando direito
+please check my order status=يرجى التحقق من حالة طلبي|Bitte prüfen Sie den Status meiner Bestellung|Veuillez vérifier l'état de ma commande|Por favor, comprueba el estado de mi pedido|Controlla lo stato del mio ordine, per favore|Controleer de status van mijn bestelling|Пожалуйста, проверьте статус моего заказа|Por favor, verifique o status do meu pedido
+I appreciate your patience=أقدّر صبرك|Ich danke Ihnen für Ihre Geduld|Je vous remercie de votre patience|Agradezco su paciencia|Apprezzo la vostra pazienza|Bedankt voor uw geduld|Благодарю за терпение|Agradeço a sua paciência
+have a restful sleep=أتمنى لك نومًا هانئًا|Schlaf gut|Dors bien|Que descanses|Dormi bene|Slaap lekker|Спокойного сна|Tenha um sono tranquilo
+do you work out regularly=هل تمارس الرياضة بانتظام|Treibst du regelmäßig Sport|Fais-tu du sport régulièrement|Haces ejercicio con regularidad|Fai esercizio regolarmente|Sport je regelmatig|Ты регулярно занимаешься спортом|Você se exercita regularmente
+I go jogging every morning=أركض كل صباح|Ich gehe jeden Morgen joggen|Je fais du jogging tous les matins|Salgo a correr todas las mañanas|Faccio jogging ogni mattina|Ik ga elke ochtend joggen|Я бегаю каждое утро|Corro todas as manhãs
+what is your favorite sport=ما رياضتك المفضلة|Was ist dein Lieblingssport|Quel est ton sport préféré|Cuál es tu deporte favorito|Qual è il tuo sport preferito|Wat is je favoriete sport|Какой твой любимый вид спорта|Qual é o seu esporte favorito
+what was the final score=ما النتيجة النهائية|Wie war das Endergebnis|Quel était le score final|Cuál fue el resultado final|Qual è stato il punteggio finale|Wat was de eindstand|Каков был итоговый счёт|Qual foi o placar final
+my muscles are really sore=عضلاتي تؤلمني كثيرًا|Meine Muskeln schmerzen sehr|J'ai les muscles très courbaturés|Tengo los músculos muy doloridos|Ho i muscoli molto indolenziti|Mijn spieren zijn erg stijf|У меня очень болят мышцы|Meus músculos estão muito doloridos
+remember to stretch after exercising=تذكّر أن تمارس تمارين الإطالة بعد الرياضة|Denk daran, dich nach dem Sport zu dehnen|N'oublie pas de t'étirer après l'effort|Recuerda estirar después de hacer ejercicio|Ricorda di fare stretching dopo l'allenamento|Vergeet niet te rekken na het sporten|Не забудь растянуться после тренировки|Lembre-se de se alongar depois do exercício
+stay hydrated during your workout=احرص على شرب الماء أثناء التمرين|Trink genug beim Training|Pense à bien boire pendant l'entraînement|Hidrátate bien durante el entrenamiento|Bevi a sufficienza durante l'allenamento|Blijf goed drinken tijdens het trainen|Пей воду во время тренировки|Hidrate-se bem durante o treino
+I am really into photography=أحب التصوير كثيرًا|Ich interessiere mich sehr für Fotografie|La photographie me passionne|Me apasiona la fotografía|La fotografia mi appassiona molto|Ik ben echt dol op fotografie|Я очень увлечён фотографией|A fotografia me apaixona
+I love listening to podcasts=أحب الاستماع إلى البودكاست|Ich höre gern Podcasts|J'adore écouter des podcasts|Me encanta escuchar pódcasts|Adoro ascoltare podcast|Ik luister graag naar podcasts|Я люблю слушать подкасты|Adoro ouvir podcasts
+that movie was worth watching=كان الفيلم يستحق المشاهدة|Der Film war sehenswert|Ce film valait le coup|Esa película valió la pena|Quel film valeva la pena|Die film was de moeite waard|Этот фильм стоил просмотра|Aquele filme valeu a pena
+I enjoy reading history books=أستمتع بقراءة كتب التاريخ|Ich lese gern Geschichtsbücher|Les livres d'histoire me plaisent|Disfruto leyendo libros de historia|Mi piace leggere libri di storia|Ik lees graag geschiedenisboeken|Мне нравится читать книги по истории|Gosto de ler livros de história
+do you like outdoor activities=هل تحب الأنشطة الخارجية|Magst du Aktivitäten im Freien|Aimes-tu les activités de plein air|Te gustan las actividades al aire libre|Ti piacciono le attività all'aperto|Hou je van buitenactiviteiten|Ты любишь занятия на свежем воздухе|Você gosta de atividades ao ar livre
+gardening helps me relax=البستنة تساعدني على الاسترخاء|Gartenarbeit hilft mir beim Entspannen|Le jardinage m'aide à me détendre|La jardinería me ayuda a relajarme|Il giardinaggio mi aiuta a rilassarmi|Tuinieren helpt me te ontspannen|Садоводство помогает мне расслабиться|A jardinagem me ajuda a relaxar
+I like solving puzzles=أحب حل الألغاز|Ich löse gern Rätsel|J'aime résoudre des énigmes|Me gusta resolver acertijos|Mi piace risolvere enigmi|Ik los graag puzzels op|Мне нравится разгадывать головоломки|Gosto de resolver quebra-cabeças
+what is your favorite hobby=ما هوايتك المفضلة|Was ist dein Lieblingshobby|Quel est ton passe-temps préféré|Cuál es tu pasatiempo favorito|Qual è il tuo hobby preferito|Wat is je favoriete hobby|Какое у тебя любимое хобби|Qual é o seu passatempo favorito
+that documentary was very informative=كان الفيلم الوثائقي مفيدًا جدًا|Die Dokumentation war sehr informativ|Ce documentaire était très instructif|Ese documental fue muy instructivo|Quel documentario era molto istruttivo|Die documentaire was erg leerzaam|Этот фильм был очень познавательным|Aquele documentário foi muito informativo
+could you water the plants=هل يمكنك سقي النباتات|Könntest du die Pflanzen gießen|Pourrais-tu arroser les plantes|Podrías regar las plantas|Potresti annaffiare le piante|Kun je de planten water geven|Не мог бы ты полить цветы|Você poderia regar as plantas
+I forgot my keys inside=نسيت مفاتيحي بالداخل|Ich habe meine Schlüssel drinnen vergessen|J'ai oublié mes clés à l'intérieur|Olvidé mis llaves dentro|Ho dimenticato le chiavi dentro|Ik ben mijn sleutels binnen vergeten|Я забыл ключи внутри|Esqueci minhas chaves lá dentro
+let us organize the closet=لنرتب الخزانة|Räumen wir den Schrank auf|Rangeons le placard|Ordenemos el armario|Riordiniamo l'armadio|Laten we de kast opruimen|Давай разберём шкаф|Vamos organizar o armário
+what is for dinner tonight=ماذا سنتناول على العشاء الليلة|Was gibt es heute zum Abendessen|Qu'est-ce qu'on mange ce soir|Qué hay de cena esta noche|Cosa c'è per cena stasera|Wat eten we vanavond|Что на ужин сегодня вечером|O que tem para o jantar hoje
+chop the onions finely=قطّع البصل ناعمًا|Hack die Zwiebeln fein|Hache finement les oignons|Pica la cebolla muy fina|Trita finemente le cipolle|Snijd de uien fijn|Мелко нарежь лук|Pique as cebolas bem fininhas
+turn off the stove=أطفئ الموقد|Schalte den Herd aus|Éteins la cuisinière|Apaga la cocina|Spegni i fornelli|Zet het fornuis uit|Выключи плиту|Desligue o fogão
+my phone battery is dead=نفدت شحنة بطارية هاتفي|Mein Handyakku ist leer|Mon téléphone n'a plus de batterie|Mi móvil se quedó sin batería|La batteria del mio telefono è scarica|De batterij van mijn telefoon is leeg|Мой телефон разрядился|A bateria do meu celular acabou
+I lost my wi-fi connection=انقطع اتصال الواي فاي|Meine WLAN-Verbindung ist weg|J'ai perdu la connexion wifi|Perdí la conexión wifi|Ho perso la connessione wi-fi|Ik ben mijn wifi-verbinding kwijt|Пропало соединение с вайфаем|Perdi a conexão de wi-fi
+have you tried restarting it=هل جربت إعادة التشغيل|Hast du es mit einem Neustart versucht|As-tu essayé de redémarrer|Has probado a reiniciarlo|Hai provato a riavviare|Heb je geprobeerd opnieuw op te starten|Ты пробовал перезагрузить|Você já tentou reiniciar
+the app needs an update=التطبيق يحتاج إلى تحديث|Die App braucht ein Update|L'application a besoin d'une mise à jour|La aplicación necesita una actualización|L'app ha bisogno di un aggiornamento|De app heeft een update nodig|Приложению нужно обновление|O aplicativo precisa de atualização
+my storage is almost full=مساحة التخزين لديّ شبه ممتلئة|Mein Speicher ist fast voll|Mon stockage est presque plein|Mi almacenamiento está casi lleno|La mia memoria è quasi piena|Mijn opslag is bijna vol|Память почти заполнена|Meu armazenamento está quase cheio
+click on the download button=اضغط على زر التنزيل|Klicke auf den Download-Button|Clique sur le bouton de téléchargement|Haz clic en el botón de descarga|Clicca sul pulsante di download|Klik op de downloadknop|Нажми на кнопку загрузки|Clique no botão de download
+the screen is too bright=الشاشة شديدة السطوع|Der Bildschirm ist zu hell|L'écran est trop lumineux|La pantalla tiene demasiado brillo|Lo schermo è troppo luminoso|Het scherm is te fel|Экран слишком яркий|A tela está muito clara
+I received a notification=وصلني إشعار|Ich habe eine Benachrichtigung erhalten|J'ai reçu une notification|Recibí una notificación|Ho ricevuto una notifica|Ik heb een melding ontvangen|Я получил уведомление|Recebi uma notificação
+log in to your account=سجّل الدخول إلى حسابك|Melde dich in deinem Konto an|Connecte-toi à ton compte|Inicia sesión en tu cuenta|Accedi al tuo account|Log in op je account|Войди в свою учётную запись|Entre na sua conta
+remember to log out=تذكر تسجيل الخروج|Denk daran, dich abzumelden|N'oublie pas de te déconnecter|Recuerda cerrar sesión|Ricorda di disconnetterti|Vergeet niet uit te loggen|Не забудь выйти из аккаунта|Lembre-se de sair da conta
+use a strong password=استخدم كلمة مرور قوية|Verwende ein starkes Passwort|Utilise un mot de passe fort|Usa una contraseña segura|Usa una password sicura|Gebruik een sterk wachtwoord|Используй надёжный пароль|Use uma senha forte
+best wishes to you both=أطيب التمنيات لكما|Alles Gute für euch beide|Tous mes vœux à vous deux|Mis mejores deseos para los dos|I migliori auguri a entrambi|De beste wensen voor jullie beiden|Наилучшие пожелания вам обоим|Os melhores votos para vocês dois
+wishing you all the best=أتمنى لك كل التوفيق|Ich wünsche dir alles Gute|Je te souhaite le meilleur|Te deseo lo mejor|Ti auguro il meglio|Ik wens je het allerbeste|Желаю тебе всего наилучшего|Desejo tudo de bom para você
+congratulations on your graduation=تهانينا بمناسبة التخرج|Herzlichen Glückwunsch zum Abschluss|Félicitations pour ton diplôme|Felicidades por tu graduación|Congratulazioni per la laurea|Gefeliciteerd met je diploma|Поздравляю с окончанием учёбы|Parabéns pela formatura
+""", build, A, B)

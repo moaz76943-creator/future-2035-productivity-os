@@ -1,487 +1,89 @@
-"""Phrases batch 123 (wave 6, slice 240:320): id ms vi ca hr sk. Index-checked; gender-neutral wording; blank = unsure."""
+"""Phrases batch 123 (wave 6, slice 240:320): id ms vi ca hr sk. Keyed by English; gender-neutral wording; blank = unsure."""
+from phrase_columns import anchored
 from w6 import build
 A, B = 240, 320
 CODES = ['id', 'ms', 'vi', 'ca', 'hr', 'sk']
 SCRIPT = {'id': 'Latn', 'ms': 'Latn', 'vi': 'Latn', 'ca': 'Latn', 'hr': 'Latn', 'sk': 'Latn'}
-LANG = {}
-LANG['id'] = """001 Itu membuat saya senang
-002 Saya sangat terkejut
-003 Saya merasa agak kesepian
-004 Saya sangat menantikannya
-005 Saya merasa tenang dan santai
-006 Saya merasa agak murung
-007 Saya sangat bersemangat
-008 Saya lebih suka teh daripada kopi
-009 Kita harus bertemu segera
-010 Kamu teman yang hebat
-011 Saya merindukanmu
-012 Saya sangat bersenang-senang
-013 Teman-temanmu seperti apa
-014 Saya akan memperkenalkanmu ke teman-teman saya
-015 Mari tetap berhubungan
-016 Terima kasih sudah menjadi temanku
-017 Saya percaya padamu
-018 Kita sudah saling kenal bertahun-tahun
-019 Mari melakukan sesuatu yang seru bersama
-020 Maukah kamu bergabung dengan kami
-021 Apakah kamu luang hari Sabtu
-022 Mari makan malam bersama
-023 Saya senang sekali bisa datang
-024 Terima kasih, tapi saya tidak bisa datang
-025 Jam berapa saya harus datang
-026 Bolehkah saya membawa sesuatu
-027 Mampirlah untuk minum kopi
-028 Kamu boleh bergabung
-029 Saya akan senang hati datang
-030 Maukah kamu makan siang bersamaku
-031 Saya ingin mengundangmu
-032 Jam berapa sekarang
-033 Saya akan ada di sana saat siang
-034 Saya luang setelah makan siang
-035 Kamu mau apa malam ini
-036 Sampai jumpa di jam biasa
-037 Saya luang besok pagi
-038 Mari bertemu minggu depan
-039 Saya akan tiba sedikit lebih awal
-040 Anginnya sangat kencang
-041 Besok mungkin turun salju
-042 Bawalah payung
-043 Cuacanya hangat dan lembap
-044 Langit cerah malam ini
-045 Di luar sangat dingin
-046 Langit mulai mendung
-047 Hujan sudah berhenti
-048 Rasanya seperti musim gugur
-049 Hari ini agak sejuk
-050 Saya perlu memasak makan malam
-051 Bisakah kamu menutup pintu
-052 Mari cuci piring
-053 Tolong lap mejanya
-054 Siapa yang memasak malam ini
-055 Saya akan menyiram tanaman
-056 Mari merapikan bersama
-057 Bisakah kamu menyalakan pemanas
-058 Saya biasanya bangun pagi
-059 Saya mandi setiap pagi
-060 Saya menyikat gigi dua kali sehari
-061 Saya pergi kerja naik bus
-062 Saya makan siang saat tengah hari
-063 Saya jalan-jalan setelah makan malam
-064 Saya membaca sebelum tidur
-065 Saya merapikan meja setiap hari
-066 Saya minum air sepanjang hari
-067 Saya mematikan lampu pada malam hari
-068 Saya biasanya tidur lebih awal
-069 Saya sarapan setiap pagi
-070 Lama sekali kita tidak bertemu
-071 Bagaimana kabar keluargamu
-072 Apakah kamu pernah ke daerah ini
-073 Saya menghargai kata-kata baikmu
-074 Terima kasih sudah meluangkan waktu
-075 Saya berterima kasih atas dukungan Anda
-076 Itu kesalahan saya
-077 Terima kasih atas balasan cepat Anda
-078 Saya menulis untuk menanyakan hal ini
-079 Terlampir dokumennya
-080 Saya siap kapan pun Anda nyaman"""
-LANG['ms'] = """001 Itu menggembirakan saya
-002 Saya amat terkejut
-003 Saya berasa agak sunyi
-004 Saya sangat menantikannya
-005 Saya berasa tenang dan santai
-006 Saya berasa agak sedih
-007 Saya sangat teruja
-008 Saya lebih suka teh daripada kopi
-009 Kita patut berjumpa tidak lama lagi
-010 Anda kawan yang hebat
-011 Saya rindukan anda
-012 Saya sangat seronok
-013 Bagaimana kawan-kawan anda
-014 Saya akan memperkenalkan anda kepada kawan saya
-015 Mari terus berhubung
-016 Terima kasih kerana menjadi kawan saya
-017 Saya percayakan anda
-018 Kita sudah kenal bertahun-tahun
-019 Mari buat sesuatu yang seronok bersama
-020 Mahukah anda menyertai kami
-021 Adakah anda lapang pada hari Sabtu
-022 Mari makan malam bersama
-023 Saya sangat suka untuk datang
-024 Terima kasih, tetapi saya tidak dapat hadir
-025 Pukul berapa saya patut datang
-026 Bolehkah saya bawa sesuatu
-027 Singgahlah untuk minum kopi
-028 Anda dialu-alukan untuk menyertai
-029 Saya gembira untuk datang
-030 Mahukah anda makan tengah hari dengan saya
-031 Saya ingin menjemput anda
-032 Pukul berapa sekarang
-033 Saya akan tiba pada tengah hari
-034 Saya lapang selepas makan tengah hari
-035 Apa rancangan anda malam ini
-036 Jumpa pada waktu biasa
-037 Saya lapang esok pagi
-038 Mari berjumpa minggu depan
-039 Saya akan tiba sedikit awal
-040 Angin sangat kuat
-041 Esok mungkin turun salji
-042 Bawa payung
-043 Cuaca panas dan lembap
-044 Langit cerah malam ini
-045 Di luar sangat sejuk beku
-046 Langit semakin mendung
-047 Hujan sudah berhenti
-048 Rasanya seperti musim luruh
-049 Hari ini agak sejuk
-050 Saya perlu memasak makan malam
-051 Bolehkah anda tutup pintu
-052 Mari basuh pinggan
-053 Tolong lap meja
-054 Siapa memasak malam ini
-055 Saya akan menyiram tumbuhan
-056 Mari kemas bersama
-057 Bolehkah anda hidupkan pemanas
-058 Saya biasanya bangun awal
-059 Saya mandi setiap pagi
-060 Saya memberus gigi dua kali sehari
-061 Saya pergi kerja dengan bas
-062 Saya makan pada pukul dua belas
-063 Saya berjalan selepas makan malam
-064 Saya membaca sebelum tidur
-065 Saya mengemas meja setiap hari
-066 Saya minum air sepanjang hari
-067 Saya matikan lampu pada waktu malam
-068 Saya biasanya tidur awal
-069 Saya bersarapan setiap pagi
-070 Lama kita tidak berjumpa
-071 Bagaimana keluarga anda
-072 Pernahkah anda ke kawasan ini
-073 Saya menghargai kata-kata baik anda
-074 Terima kasih kerana meluangkan masa
-075 Saya berterima kasih atas sokongan anda
-076 Itu kesilapan saya
-077 Terima kasih atas jawapan pantas anda
-078 Saya menulis untuk bertanya tentang ini
-079 Dokumen dilampirkan
-080 Saya sedia bila-bila masa yang sesuai"""
-LANG['vi'] = """001 Điều đó làm tôi vui
-002 Tôi rất ngạc nhiên
-003 Tôi cảm thấy hơi cô đơn
-004 Tôi rất mong chờ điều đó
-005 Tôi thấy bình tĩnh và thư giãn
-006 Tôi thấy hơi buồn
-007 Tôi thực sự rất háo hức
-008 Tôi thích trà hơn cà phê
-009 Chúng ta nên gặp nhau sớm
-010 Bạn là người bạn tuyệt vời
-011 Tôi nhớ bạn
-012 Tôi đã rất vui
-013 Bạn bè của bạn thế nào
-014 Tôi giới thiệu bạn với bạn bè
-015 Hãy giữ liên lạc
-016 Cảm ơn vì là bạn của tôi
-017 Tôi tin bạn
-018 Chúng ta quen nhau nhiều năm rồi
-019 Hãy cùng làm điều gì vui
-020 Bạn muốn tham gia cùng không
-021 Thứ Bảy bạn rảnh không
-022 Chúng ta cùng ăn tối nhé
-023 Tôi rất muốn đến
-024 Cảm ơn, nhưng tôi không đến được
-025 Tôi nên đến lúc mấy giờ
-026 Tôi mang theo thứ gì được không
-027 Ghé qua uống cà phê nhé
-028 Mời bạn tham gia cùng
-029 Tôi sẵn lòng đến
-030 Bạn ăn trưa với tôi nhé
-031 Tôi muốn mời bạn
-032 Bây giờ là mấy giờ
-033 Tôi sẽ có mặt vào buổi trưa
-034 Sau bữa trưa tôi rảnh
-035 Tối nay bạn làm gì
-036 Hẹn gặp vào giờ quen thuộc
-037 Sáng mai tôi rảnh
-038 Hẹn gặp tuần sau
-039 Tôi sẽ đến sớm một chút
-040 Gió rất lớn
-041 Ngày mai có thể có tuyết
-042 Hãy mang theo ô
-043 Trời ấm và ẩm
-044 Tối nay bầu trời quang đãng
-045 Ngoài trời lạnh cóng
-046 Trời đang nhiều mây
-047 Mưa đã tạnh
-048 Cảm giác như mùa thu
-049 Hôm nay hơi se lạnh
-050 Tôi cần nấu bữa tối
-051 Bạn đóng cửa giúp tôi nhé
-052 Cùng rửa bát nhé
-053 Làm ơn lau bàn
-054 Tối nay ai nấu ăn
-055 Tôi sẽ tưới cây
-056 Cùng dọn dẹp nhé
-057 Bạn bật máy sưởi nhé
-058 Tôi thường dậy sớm
-059 Tôi tắm mỗi sáng
-060 Tôi đánh răng hai lần mỗi ngày
-061 Tôi đi làm bằng xe buýt
-062 Tôi ăn trưa lúc mười hai giờ
-063 Tôi đi dạo sau bữa tối
-064 Tôi đọc sách trước khi ngủ
-065 Tôi dọn bàn làm việc mỗi ngày
-066 Tôi uống nước cả ngày
-067 Tôi tắt đèn vào ban đêm
-068 Tôi thường đi ngủ sớm
-069 Tôi ăn sáng mỗi ngày
-070 Lâu lắm rồi tôi chưa gặp bạn
-071 Gia đình bạn thế nào
-072 Bạn đã từng đến khu này chưa
-073 Tôi trân trọng lời tốt của bạn
-074 Cảm ơn vì đã dành thời gian
-075 Cảm ơn sự giúp đỡ của bạn
-076 Đó là lỗi của tôi
-077 Cảm ơn bạn đã trả lời nhanh
-078 Tôi viết để hỏi về việc này
-079 Vui lòng xem tài liệu đính kèm
-080 Tôi sẵn sàng khi bạn tiện"""
-LANG['ca'] = """001 Això m'alegra
-002 Això em sorprèn molt
-003 Sento una mica de solitud
-004 Tinc moltes ganes
-005 Sento calma i relaxació
-006 Sento una mica de tristesa
-007 Sento molta emoció
-008 Prefereixo el te al cafè
-009 Hauríem de veure'ns aviat
-010 La teva amistat és genial
-011 Et trobo a faltar
-012 Ho he passat molt bé
-013 Com són els teus amics
-014 Et presentaré els meus amics
-015 Mantinguem el contacte
-016 Gràcies per la teva amistat
-017 Confio en tu
-018 Ens coneixem des de fa anys
-019 Fem alguna cosa divertida junts
-020 Vols unir-te a nosaltres
-021 Tens temps dissabte
-022 Sopem junts
-023 M'agradaria molt venir
-024 Gràcies, però no puc venir
-025 A quina hora he de venir
-026 Puc portar alguna cosa
-027 Vine a prendre un cafè
-028 Uneix-te a nosaltres quan vulguis
-029 Vindré amb molt de gust
-030 Vols dinar amb mi
-031 Voldria convidar-te
-032 Quina hora és ara
-033 Hi seré al migdia
-034 Tinc temps després de dinar
-035 Què fas aquesta nit
-036 Ens veiem a l'hora de sempre
-037 Demà al matí tinc temps
-038 Quedem la setmana que ve
-039 Arribaré una mica abans
-040 Fa molt de vent
-041 Demà pot nevar
-042 Porta un paraigua
-043 Fa calor i humitat
-044 El cel està serè aquesta nit
-045 Fora fa un fred glaçador
-046 S'està ennuvolant
-047 Ha parat de ploure
-048 Sembla tardor
-049 Avui fa una mica de fresca
-050 He de cuinar el sopar
-051 Pots tancar la porta
-052 Rentem els plats
-053 Eixuga la taula, si us plau
-054 Qui cuina aquesta nit
-055 Regaré les plantes
-056 Ordenem junts
-057 Pots encendre la calefacció
-058 Normalment em llevo d'hora
-059 Em dutxo cada matí
-060 Em rento les dents dues vegades
-061 Vaig a la feina en autobús
-062 Dino al migdia
-063 Passejo després de sopar
-064 Llegeixo abans de dormir
-065 Ordeno l'escriptori cada dia
-066 Bec aigua tot el dia
-067 Apago els llums a la nit
-068 Normalment vaig a dormir d'hora
-069 Esmorzo cada matí
-070 Fa molt que no ens veiem
-071 Com està la teva família
-072 Ja coneixes aquesta zona
-073 Agraeixo les teves paraules amables
-074 Gràcies per dedicar-me temps
-075 Agraeixo molt el seu suport
-076 Va ser culpa meva
-077 Gràcies per la seva resposta ràpida
-078 Escric per consultar sobre això
-079 Adjunto el document
-080 Estic disponible quan us convingui"""
-LANG['hr'] = """001 To me veseli
-002 To me jako iznenađuje
-003 Osjećam se pomalo usamljeno
-004 Jedva čekam
-005 Osjećam smirenost i opuštenost
-006 Raspoloženje mi je malo loše
-007 Osjećam veliko uzbuđenje
-008 Više volim čaj nego kavu
-009 Trebali bismo se uskoro vidjeti
-010 Tvoje je prijateljstvo divno
-011 Nedostaješ mi
-012 Bilo je jako zabavno
-013 Kakvi su tvoji prijatelji
-014 Upoznat ću te sa svojim prijateljima
-015 Ostanimo u kontaktu
-016 Hvala na tvom prijateljstvu
-017 Vjerujem ti
-018 Poznajemo se godinama
-019 Učinimo nešto zabavno zajedno
-020 Želiš li nam se pridružiti
-021 Imaš li vremena u subotu
-022 Večerajmo zajedno
-023 Rado ću doći
-024 Hvala, ali ne mogu doći
-025 U koliko sati trebam doći
-026 Mogu li nešto donijeti
-027 Navrati na kavu
-028 Slobodno nam se pridruži
-029 Doći ću s veseljem
-030 Želiš li ručati sa mnom
-031 Želim te pozvati
-032 Koliko je sati
-033 Bit ću tamo u podne
-034 Nakon ručka imam vremena
-035 Što radiš večeras
-036 Vidimo se u uobičajeno vrijeme
-037 Sutra ujutro imam vremena
-038 Nađimo se sljedeći tjedan
-039 Doći ću malo ranije
-040 Jako puše vjetar
-041 Sutra bi moglo sniježiti
-042 Ponesi kišobran
-043 Toplo je i vlažno
-044 Večeras je nebo vedro
-045 Vani je ledeno
-046 Naoblačuje se
-047 Kiša je prestala
-048 Osjeća se jesen
-049 Danas je malo svježe
-050 Moram skuhati večeru
-051 Možeš li zatvoriti vrata
-052 Operimo suđe
-053 Obriši stol, molim te
-054 Tko kuha večeras
-055 Zalit ću biljke
-056 Pospremimo zajedno
-057 Možeš li uključiti grijanje
-058 Obično se budim rano
-059 Tuširam se svako jutro
-060 Perem zube dvaput dnevno
-061 Na posao idem autobusom
-062 Ručam u podne
-063 Nakon večere šetam
-064 Čitam prije spavanja
-065 Svaki dan pospremam stol
-066 Pijem vodu cijeli dan
-067 Noću gasim svjetla
-068 Obično rano liježem
-069 Doručkujem svako jutro
-070 Dugo se nismo vidjeli
-071 Kako je tvoja obitelj
-072 Poznaješ li već ovo područje
-073 Cijenim tvoje ljubazne riječi
-074 Hvala što ste odvojili vrijeme
-075 Zahvaljujem na vašoj podršci
-076 To je bila moja greška
-077 Hvala na brzom odgovoru
-078 Pišem radi upita o ovome
-079 U privitku je dokument
-080 Na raspolaganju sam kad vam odgovara"""
-LANG['sk'] = """001 To ma teší
-002 To ma veľmi prekvapuje
-003 Cítim sa trochu osamelo
-004 Veľmi sa na to teším
-005 Cítim pokoj a uvoľnenie
-006 Mám trochu zlú náladu
-007 Cítim veľké nadšenie
-008 Mám radšej čaj než kávu
-009 Mali by sme sa čoskoro stretnúť
-010 Tvoje priateľstvo je skvelé
-011 Chýbaš mi
-012 Bolo to veľmi zábavné
-013 Akí sú tvoji priatelia
-014 Predstavím ťa svojim priateľom
-015 Zostaňme v kontakte
-016 Ďakujem za tvoje priateľstvo
-017 Verím ti
-018 Poznáme sa už roky
-019 Urobme spolu niečo zábavné
-020 Chceš sa k nám pridať
-021 V sobotu máš čas
-022 Poďme spolu na večeru
-023 Prísť by bolo skvelé
-024 Ďakujem, ale nemôžem prísť
-025 O koľkej mám prísť
-026 Môžem niečo priniesť
-027 Príď na kávu
-028 Pokojne sa k nám pridaj
-029 Prídem s radosťou
-030 Dáš si so mnou obed
-031 Chcem ťa pozvať
-032 Koľko je teraz hodín
-033 Budem tam napoludnie
-034 Po obede mám čas
-035 Čo robíš dnes večer
-036 Uvidíme sa v obvyklom čase
-037 Zajtra ráno mám čas
-038 Stretnime sa budúci týždeň
-039 Prídem trochu skôr
-040 Veľmi fúka
-041 Zajtra môže snežiť
-042 Vezmi si dáždnik
-043 Je teplo a vlhko
-044 Dnes v noci je jasno
-045 Vonku mrzne
-046 Zaťahuje sa
-047 Prestalo pršať
-048 Cíti sa jeseň
-049 Dnes je trochu chladno
-050 Musím uvariť večeru
-051 Zavrieš dvere
-052 Umyme riad
-053 Utri prosím stôl
-054 Kto varí dnes večer
-055 Polejem rastliny
-056 Upracme spolu
-057 Zapneš kúrenie
-058 Zvyčajne vstávam skoro
-059 Každé ráno sa sprchujem
-060 Čistím si zuby dvakrát denne
-061 Do práce chodím autobusom
-062 Na poludnie obedujem
-063 Po večeri chodím na prechádzku
-064 Pred spaním čítam
-065 Každý deň si upratujem stôl
-066 Celý deň pijem vodu
-067 V noci zhasínam svetlá
-068 Zvyčajne chodím spať skoro
-069 Každé ráno raňajkujem
-070 Dlho sme sa nevideli
-071 Ako sa má tvoja rodina
-072 Poznáš už túto oblasť
-073 Vážim si tvoje milé slová
-074 Ďakujem, že ste si urobili čas
-075 Ďakujem za vašu podporu
-076 Bola to moja chyba
-077 Ďakujem za rýchlu odpoveď
-078 Píšem kvôli otázke k tomu
-079 V prílohe nájdete dokument
-080 Som k dispozícii, kedykoľvek vám to vyhovuje"""
-T = build(LANG, A, B)
+
+LANG, T = anchored(CODES, """
+that makes me happy=Itu membuat saya senang|Itu menggembirakan saya|Điều đó làm tôi vui|Això m'alegra|To me veseli|To ma teší
+I am very surprised=Saya sangat terkejut|Saya amat terkejut|Tôi rất ngạc nhiên|Això em sorprèn molt|To me jako iznenađuje|To ma veľmi prekvapuje
+I feel a bit lonely=Saya merasa agak kesepian|Saya berasa agak sunyi|Tôi cảm thấy hơi cô đơn|Sento una mica de solitud|Osjećam se pomalo usamljeno|Cítim sa trochu osamelo
+I am really looking forward to it=Saya sangat menantikannya|Saya sangat menantikannya|Tôi rất mong chờ điều đó|Tinc moltes ganes|Jedva čekam|Veľmi sa na to teším
+I feel calm and relaxed=Saya merasa tenang dan santai|Saya berasa tenang dan santai|Tôi thấy bình tĩnh và thư giãn|Sento calma i relaxació|Osjećam smirenost i opuštenost|Cítim pokoj a uvoľnenie
+I am feeling a bit down=Saya merasa agak murung|Saya berasa agak sedih|Tôi thấy hơi buồn|Sento una mica de tristesa|Raspoloženje mi je malo loše|Mám trochu zlú náladu
+I am really excited=Saya sangat bersemangat|Saya sangat teruja|Tôi thực sự rất háo hức|Sento molta emoció|Osjećam veliko uzbuđenje|Cítim veľké nadšenie
+I prefer tea to coffee=Saya lebih suka teh daripada kopi|Saya lebih suka teh daripada kopi|Tôi thích trà hơn cà phê|Prefereixo el te al cafè|Više volim čaj nego kavu|Mám radšej čaj než kávu
+we should meet up soon=Kita harus bertemu segera|Kita patut berjumpa tidak lama lagi|Chúng ta nên gặp nhau sớm|Hauríem de veure'ns aviat|Trebali bismo se uskoro vidjeti|Mali by sme sa čoskoro stretnúť
+you are a great friend=Kamu teman yang hebat|Anda kawan yang hebat|Bạn là người bạn tuyệt vời|La teva amistat és genial|Tvoje je prijateljstvo divno|Tvoje priateľstvo je skvelé
+I miss you=Saya merindukanmu|Saya rindukan anda|Tôi nhớ bạn|Et trobo a faltar|Nedostaješ mi|Chýbaš mi
+I had a lot of fun=Saya sangat bersenang-senang|Saya sangat seronok|Tôi đã rất vui|Ho he passat molt bé|Bilo je jako zabavno|Bolo to veľmi zábavné
+what are your friends like=Teman-temanmu seperti apa|Bagaimana kawan-kawan anda|Bạn bè của bạn thế nào|Com són els teus amics|Kakvi su tvoji prijatelji|Akí sú tvoji priatelia
+I will introduce you to my friends=Saya akan memperkenalkanmu ke teman-teman saya|Saya akan memperkenalkan anda kepada kawan saya|Tôi giới thiệu bạn với bạn bè|Et presentaré els meus amics|Upoznat ću te sa svojim prijateljima|Predstavím ťa svojim priateľom
+let us stay in touch=Mari tetap berhubungan|Mari terus berhubung|Hãy giữ liên lạc|Mantinguem el contacte|Ostanimo u kontaktu|Zostaňme v kontakte
+thanks for being my friend=Terima kasih sudah menjadi temanku|Terima kasih kerana menjadi kawan saya|Cảm ơn vì là bạn của tôi|Gràcies per la teva amistat|Hvala na tvom prijateljstvu|Ďakujem za tvoje priateľstvo
+I trust you=Saya percaya padamu|Saya percayakan anda|Tôi tin bạn|Confio en tu|Vjerujem ti|Verím ti
+we have known each other for years=Kita sudah saling kenal bertahun-tahun|Kita sudah kenal bertahun-tahun|Chúng ta quen nhau nhiều năm rồi|Ens coneixem des de fa anys|Poznajemo se godinama|Poznáme sa už roky
+let us do something fun together=Mari melakukan sesuatu yang seru bersama|Mari buat sesuatu yang seronok bersama|Hãy cùng làm điều gì vui|Fem alguna cosa divertida junts|Učinimo nešto zabavno zajedno|Urobme spolu niečo zábavné
+would you like to join us=Maukah kamu bergabung dengan kami|Mahukah anda menyertai kami|Bạn muốn tham gia cùng không|Vols unir-te a nosaltres|Želiš li nam se pridružiti|Chceš sa k nám pridať
+are you free on saturday=Apakah kamu luang hari Sabtu|Adakah anda lapang pada hari Sabtu|Thứ Bảy bạn rảnh không|Tens temps dissabte|Imaš li vremena u subotu|V sobotu máš čas
+let us have dinner together=Mari makan malam bersama|Mari makan malam bersama|Chúng ta cùng ăn tối nhé|Sopem junts|Večerajmo zajedno|Poďme spolu na večeru
+I would love to come=Saya senang sekali bisa datang|Saya sangat suka untuk datang|Tôi rất muốn đến|M'agradaria molt venir|Rado ću doći|Prísť by bolo skvelé
+thank you, but I cannot make it=Terima kasih, tapi saya tidak bisa datang|Terima kasih, tetapi saya tidak dapat hadir|Cảm ơn, nhưng tôi không đến được|Gràcies, però no puc venir|Hvala, ali ne mogu doći|Ďakujem, ale nemôžem prísť
+what time should I come=Jam berapa saya harus datang|Pukul berapa saya patut datang|Tôi nên đến lúc mấy giờ|A quina hora he de venir|U koliko sati trebam doći|O koľkej mám prísť
+can I bring something=Bolehkah saya membawa sesuatu|Bolehkah saya bawa sesuatu|Tôi mang theo thứ gì được không|Puc portar alguna cosa|Mogu li nešto donijeti|Môžem niečo priniesť
+come over for coffee=Mampirlah untuk minum kopi|Singgahlah untuk minum kopi|Ghé qua uống cà phê nhé|Vine a prendre un cafè|Navrati na kavu|Príď na kávu
+you are welcome to join=Kamu boleh bergabung|Anda dialu-alukan untuk menyertai|Mời bạn tham gia cùng|Uneix-te a nosaltres quan vulguis|Slobodno nam se pridruži|Pokojne sa k nám pridaj
+I will be happy to come=Saya akan senang hati datang|Saya gembira untuk datang|Tôi sẵn lòng đến|Vindré amb molt de gust|Doći ću s veseljem|Prídem s radosťou
+would you like to have lunch with me=Maukah kamu makan siang bersamaku|Mahukah anda makan tengah hari dengan saya|Bạn ăn trưa với tôi nhé|Vols dinar amb mi|Želiš li ručati sa mnom|Dáš si so mnou obed
+I would like to invite you=Saya ingin mengundangmu|Saya ingin menjemput anda|Tôi muốn mời bạn|Voldria convidar-te|Želim te pozvati|Chcem ťa pozvať
+what time is it now=Jam berapa sekarang|Pukul berapa sekarang|Bây giờ là mấy giờ|Quina hora és ara|Koliko je sati|Koľko je teraz hodín
+I will be there at noon=Saya akan ada di sana saat siang|Saya akan tiba pada tengah hari|Tôi sẽ có mặt vào buổi trưa|Hi seré al migdia|Bit ću tamo u podne|Budem tam napoludnie
+I am free after lunch=Saya luang setelah makan siang|Saya lapang selepas makan tengah hari|Sau bữa trưa tôi rảnh|Tinc temps després de dinar|Nakon ručka imam vremena|Po obede mám čas
+what are you doing tonight=Kamu mau apa malam ini|Apa rancangan anda malam ini|Tối nay bạn làm gì|Què fas aquesta nit|Što radiš večeras|Čo robíš dnes večer
+see you at the usual time=Sampai jumpa di jam biasa|Jumpa pada waktu biasa|Hẹn gặp vào giờ quen thuộc|Ens veiem a l'hora de sempre|Vidimo se u uobičajeno vrijeme|Uvidíme sa v obvyklom čase
+I am free tomorrow morning=Saya luang besok pagi|Saya lapang esok pagi|Sáng mai tôi rảnh|Demà al matí tinc temps|Sutra ujutro imam vremena|Zajtra ráno mám čas
+let us meet next week=Mari bertemu minggu depan|Mari berjumpa minggu depan|Hẹn gặp tuần sau|Quedem la setmana que ve|Nađimo se sljedeći tjedan|Stretnime sa budúci týždeň
+I will arrive a little early=Saya akan tiba sedikit lebih awal|Saya akan tiba sedikit awal|Tôi sẽ đến sớm một chút|Arribaré una mica abans|Doći ću malo ranije|Prídem trochu skôr
+it is very windy=Anginnya sangat kencang|Angin sangat kuat|Gió rất lớn|Fa molt de vent|Jako puše vjetar|Veľmi fúka
+it might snow tomorrow=Besok mungkin turun salju|Esok mungkin turun salji|Ngày mai có thể có tuyết|Demà pot nevar|Sutra bi moglo sniježiti|Zajtra môže snežiť
+bring an umbrella=Bawalah payung|Bawa payung|Hãy mang theo ô|Porta un paraigua|Ponesi kišobran|Vezmi si dáždnik
+it is warm and humid=Cuacanya hangat dan lembap|Cuaca panas dan lembap|Trời ấm và ẩm|Fa calor i humitat|Toplo je i vlažno|Je teplo a vlhko
+the sky is clear tonight=Langit cerah malam ini|Langit cerah malam ini|Tối nay bầu trời quang đãng|El cel està serè aquesta nit|Večeras je nebo vedro|Dnes v noci je jasno
+it is freezing outside=Di luar sangat dingin|Di luar sangat sejuk beku|Ngoài trời lạnh cóng|Fora fa un fred glaçador|Vani je ledeno|Vonku mrzne
+it is getting cloudy=Langit mulai mendung|Langit semakin mendung|Trời đang nhiều mây|S'està ennuvolant|Naoblačuje se|Zaťahuje sa
+the rain has stopped=Hujan sudah berhenti|Hujan sudah berhenti|Mưa đã tạnh|Ha parat de ploure|Kiša je prestala|Prestalo pršať
+it feels like autumn=Rasanya seperti musim gugur|Rasanya seperti musim luruh|Cảm giác như mùa thu|Sembla tardor|Osjeća se jesen|Cíti sa jeseň
+it is a bit chilly today=Hari ini agak sejuk|Hari ini agak sejuk|Hôm nay hơi se lạnh|Avui fa una mica de fresca|Danas je malo svježe|Dnes je trochu chladno
+I need to cook dinner=Saya perlu memasak makan malam|Saya perlu memasak makan malam|Tôi cần nấu bữa tối|He de cuinar el sopar|Moram skuhati večeru|Musím uvariť večeru
+could you close the door=Bisakah kamu menutup pintu|Bolehkah anda tutup pintu|Bạn đóng cửa giúp tôi nhé|Pots tancar la porta|Možeš li zatvoriti vrata|Zavrieš dvere
+let us do the dishes=Mari cuci piring|Mari basuh pinggan|Cùng rửa bát nhé|Rentem els plats|Operimo suđe|Umyme riad
+please wipe the table=Tolong lap mejanya|Tolong lap meja|Làm ơn lau bàn|Eixuga la taula, si us plau|Obriši stol, molim te|Utri prosím stôl
+who is cooking tonight=Siapa yang memasak malam ini|Siapa memasak malam ini|Tối nay ai nấu ăn|Qui cuina aquesta nit|Tko kuha večeras|Kto varí dnes večer
+I will water the plants=Saya akan menyiram tanaman|Saya akan menyiram tumbuhan|Tôi sẽ tưới cây|Regaré les plantes|Zalit ću biljke|Polejem rastliny
+let us tidy up together=Mari merapikan bersama|Mari kemas bersama|Cùng dọn dẹp nhé|Ordenem junts|Pospremimo zajedno|Upracme spolu
+could you turn on the heating=Bisakah kamu menyalakan pemanas|Bolehkah anda hidupkan pemanas|Bạn bật máy sưởi nhé|Pots encendre la calefacció|Možeš li uključiti grijanje|Zapneš kúrenie
+I usually wake up early=Saya biasanya bangun pagi|Saya biasanya bangun awal|Tôi thường dậy sớm|Normalment em llevo d'hora|Obično se budim rano|Zvyčajne vstávam skoro
+I take a shower every morning=Saya mandi setiap pagi|Saya mandi setiap pagi|Tôi tắm mỗi sáng|Em dutxo cada matí|Tuširam se svako jutro|Každé ráno sa sprchujem
+I brush my teeth twice a day=Saya menyikat gigi dua kali sehari|Saya memberus gigi dua kali sehari|Tôi đánh răng hai lần mỗi ngày|Em rento les dents dues vegades|Perem zube dvaput dnevno|Čistím si zuby dvakrát denne
+I go to work by bus=Saya pergi kerja naik bus|Saya pergi kerja dengan bas|Tôi đi làm bằng xe buýt|Vaig a la feina en autobús|Na posao idem autobusom|Do práce chodím autobusom
+I eat lunch at noon=Saya makan siang saat tengah hari|Saya makan pada pukul dua belas|Tôi ăn trưa lúc mười hai giờ|Dino al migdia|Ručam u podne|Na poludnie obedujem
+I go for a walk after dinner=Saya jalan-jalan setelah makan malam|Saya berjalan selepas makan malam|Tôi đi dạo sau bữa tối|Passejo després de sopar|Nakon večere šetam|Po večeri chodím na prechádzku
+I read before going to sleep=Saya membaca sebelum tidur|Saya membaca sebelum tidur|Tôi đọc sách trước khi ngủ|Llegeixo abans de dormir|Čitam prije spavanja|Pred spaním čítam
+I tidy my desk every day=Saya merapikan meja setiap hari|Saya mengemas meja setiap hari|Tôi dọn bàn làm việc mỗi ngày|Ordeno l'escriptori cada dia|Svaki dan pospremam stol|Každý deň si upratujem stôl
+I drink water all day=Saya minum air sepanjang hari|Saya minum air sepanjang hari|Tôi uống nước cả ngày|Bec aigua tot el dia|Pijem vodu cijeli dan|Celý deň pijem vodu
+I turn off the lights at night=Saya mematikan lampu pada malam hari|Saya matikan lampu pada waktu malam|Tôi tắt đèn vào ban đêm|Apago els llums a la nit|Noću gasim svjetla|V noci zhasínam svetlá
+I usually go to bed early=Saya biasanya tidur lebih awal|Saya biasanya tidur awal|Tôi thường đi ngủ sớm|Normalment vaig a dormir d'hora|Obično rano liježem|Zvyčajne chodím spať skoro
+I have breakfast every morning=Saya sarapan setiap pagi|Saya bersarapan setiap pagi|Tôi ăn sáng mỗi ngày|Esmorzo cada matí|Doručkujem svako jutro|Každé ráno raňajkujem
+I have not seen you in ages=Lama sekali kita tidak bertemu|Lama kita tidak berjumpa|Lâu lắm rồi tôi chưa gặp bạn|Fa molt que no ens veiem|Dugo se nismo vidjeli|Dlho sme sa nevideli
+how is your family doing=Bagaimana kabar keluargamu|Bagaimana keluarga anda|Gia đình bạn thế nào|Com està la teva família|Kako je tvoja obitelj|Ako sa má tvoja rodina
+have you been to this area before=Apakah kamu pernah ke daerah ini|Pernahkah anda ke kawasan ini|Bạn đã từng đến khu này chưa|Ja coneixes aquesta zona|Poznaješ li već ovo područje|Poznáš už túto oblasť
+I appreciate your kind words=Saya menghargai kata-kata baikmu|Saya menghargai kata-kata baik anda|Tôi trân trọng lời tốt của bạn|Agraeixo les teves paraules amables|Cijenim tvoje ljubazne riječi|Vážim si tvoje milé slová
+thank you for taking the time=Terima kasih sudah meluangkan waktu|Terima kasih kerana meluangkan masa|Cảm ơn vì đã dành thời gian|Gràcies per dedicar-me temps|Hvala što ste odvojili vrijeme|Ďakujem, že ste si urobili čas
+I am thankful for your support=Saya berterima kasih atas dukungan Anda|Saya berterima kasih atas sokongan anda|Cảm ơn sự giúp đỡ của bạn|Agraeixo molt el seu suport|Zahvaljujem na vašoj podršci|Ďakujem za vašu podporu
+it was my fault=Itu kesalahan saya|Itu kesilapan saya|Đó là lỗi của tôi|Va ser culpa meva|To je bila moja greška|Bola to moja chyba
+thank you for your prompt reply=Terima kasih atas balasan cepat Anda|Terima kasih atas jawapan pantas anda|Cảm ơn bạn đã trả lời nhanh|Gràcies per la seva resposta ràpida|Hvala na brzom odgovoru|Ďakujem za rýchlu odpoveď
+I am writing to inquire about this=Saya menulis untuk menanyakan hal ini|Saya menulis untuk bertanya tentang ini|Tôi viết để hỏi về việc này|Escric per consultar sobre això|Pišem radi upita o ovome|Píšem kvôli otázke k tomu
+please find the attached document=Terlampir dokumennya|Dokumen dilampirkan|Vui lòng xem tài liệu đính kèm|Adjunto el document|U privitku je dokument|V prílohe nájdete dokument
+I am available at your convenience=Saya siap kapan pun Anda nyaman|Saya sedia bila-bila masa yang sesuai|Tôi sẵn sàng khi bạn tiện|Estic disponible quan us convingui|Na raspolaganju sam kad vam odgovara|Som k dispozícii, kedykoľvek vám to vyhovuje
+""", build, A, B)

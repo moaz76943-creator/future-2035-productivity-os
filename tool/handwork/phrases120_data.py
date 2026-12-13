@@ -1,407 +1,89 @@
-"""Phrases batch 120 (wave 6, slice 240:320): pl tr uk cs sv. Index-checked; gender-neutral wording; blank = unsure."""
+"""Phrases batch 120 (wave 6, slice 240:320): pl tr uk cs sv. Keyed by English; gender-neutral wording; blank = unsure."""
+from phrase_columns import anchored
 from w6 import build
 A, B = 240, 320
 CODES = ['pl', 'tr', 'uk', 'cs', 'sv']
 SCRIPT = {'pl': 'Latn', 'tr': 'Latn', 'uk': 'Cyrl', 'cs': 'Latn', 'sv': 'Latn'}
-LANG = {}
-LANG['pl'] = """001 To mnie cieszy
-002 To mnie bardzo zaskakuje
-003 Czuję się trochę samotnie
-004 Naprawdę nie mogę się doczekać
-005 Czuję spokój i odprężenie
-006 Mam gorszy nastrój
-007 Czuję wielkie podekscytowanie
-008 Wolę herbatę od kawy
-009 Powinniśmy się wkrótce spotkać
-010 Twoja przyjaźń jest wspaniała
-011 Tęsknię za tobą
-012 Było bardzo wesoło
-013 Jacy są twoi przyjaciele
-014 Przedstawię cię moim przyjaciołom
-015 Zostańmy w kontakcie
-016 Dziękuję za twoją przyjaźń
-017 Ufam ci
-018 Znamy się od lat
-019 Zróbmy razem coś fajnego
-020 Chcesz do nas dołączyć
-021 Masz czas w sobotę
-022 Zjedzmy razem kolację
-023 Bardzo chętnie przyjdę
-024 Dziękuję, ale nie dam rady przyjść
-025 O której mam przyjść
-026 Czy mogę coś przynieść
-027 Wpadnij na kawę
-028 Dołącz do nas śmiało
-029 Z przyjemnością przyjdę
-030 Zjesz ze mną obiad
-031 Chcę cię zaprosić
-032 Która jest teraz godzina
-033 Będę tam w południe
-034 Po obiedzie mam czas
-035 Co robisz dziś wieczorem
-036 Do zobaczenia o zwykłej porze
-037 Jutro rano mam czas
-038 Spotkajmy się w przyszłym tygodniu
-039 Będę trochę wcześniej
-040 Jest bardzo wietrznie
-041 Jutro może spaść śnieg
-042 Weź parasol
-043 Jest ciepło i wilgotno
-044 Dziś w nocy niebo jest bezchmurne
-045 Na dworze jest mróz
-046 Robi się pochmurno
-047 Deszcz przestał padać
-048 Czuć jesień
-049 Dziś jest trochę chłodno
-050 Muszę ugotować kolację
-051 Zamkniesz drzwi
-052 Pozmywajmy naczynia
-053 Przetrzyj stół, proszę
-054 Kto gotuje dziś wieczorem
-055 Podleję rośliny
-056 Posprzątajmy razem
-057 Włączysz ogrzewanie
-058 Zwykle wstaję wcześnie
-059 Codziennie rano biorę prysznic
-060 Myję zęby dwa razy dziennie
-061 Do pracy jeżdżę autobusem
-062 Obiad jem w południe
-063 Po kolacji idę na spacer
-064 Czytam przed snem
-065 Codziennie porządkuję biurko
-066 Piję wodę przez cały dzień
-067 Nocą gaszę światła
-068 Zwykle kładę się wcześnie
-069 Jem śniadanie każdego ranka
-070 Dawno się nie widzieliśmy
-071 Jak się ma twoja rodzina
-072 Znasz już tę okolicę
-073 Doceniam twoje miłe słowa
-074 Dziękuję za poświęcony czas
-075 Dziękuję za wsparcie
-076 To była moja wina
-077 Dziękuję za szybką odpowiedź
-078 Piszę, aby o to zapytać
-079 W załączeniu przesyłam dokument
-080 Jestem do dyspozycji o dowolnej porze"""
-LANG['tr'] = """001 Bu beni mutlu ediyor
-002 Çok şaşırdım
-003 Kendimi biraz yalnız hissediyorum
-004 Gerçekten sabırsızlıkla bekliyorum
-005 Sakin ve rahat hissediyorum
-006 Biraz keyifsizim
-007 Çok heyecanlıyım
-008 Çayı kahveye tercih ederim
-009 Yakında buluşmalıyız
-010 Harika bir arkadaşsın
-011 Seni özledim
-012 Çok eğlendim
-013 Arkadaşların nasıl biri
-014 Seni arkadaşlarımla tanıştıracağım
-015 İletişimde kalalım
-016 Arkadaşım olduğun için teşekkürler
-017 Sana güveniyorum
-018 Yıllardır birbirimizi tanıyoruz
-019 Birlikte eğlenceli bir şey yapalım
-020 Bize katılmak ister misin
-021 Cumartesi boş musun
-022 Birlikte akşam yemeği yiyelim
-023 Gelmeyi çok isterim
-024 Teşekkürler ama gelemem
-025 Saat kaçta gelmeliyim
-026 Bir şey getirebilir miyim
-027 Kahve içmeye gel
-028 Katılmana memnun oluruz
-029 Gelmekten memnuniyet duyarım
-030 Benimle öğle yemeği yemek ister misin
-031 Seni davet etmek istiyorum
-032 Şimdi saat kaç
-033 Öğlen orada olacağım
-034 Öğle yemeğinden sonra boşum
-035 Bu akşam ne yapıyorsun
-036 Her zamanki saatte görüşürüz
-037 Yarın sabah boşum
-038 Haftaya buluşalım
-039 Biraz erken geleceğim
-040 Hava çok rüzgârlı
-041 Yarın kar yağabilir
-042 Şemsiye getir
-043 Hava sıcak ve nemli
-044 Bu gece gökyüzü açık
-045 Dışarısı dondurucu
-046 Hava bulutlanıyor
-047 Yağmur durdu
-048 Sonbahar gibi hissettiriyor
-049 Bugün biraz serin
-050 Akşam yemeğini pişirmem gerekiyor
-051 Kapıyı kapatır mısın
-052 Bulaşıkları yıkayalım
-053 Lütfen masayı sil
-054 Bu akşam kim yemek yapıyor
-055 Bitkileri sulayacağım
-056 Birlikte toplayalım
-057 Isıtmayı açar mısın
-058 Genellikle erken kalkarım
-059 Her sabah duş alırım
-060 Günde iki kez dişlerimi fırçalarım
-061 İşe otobüsle giderim
-062 Öğlen yemek yerim
-063 Akşam yemeğinden sonra yürüyüşe çıkarım
-064 Uyumadan önce okurum
-065 Her gün masamı toplarım
-066 Gün boyu su içerim
-067 Geceleri ışıkları kapatırım
-068 Genellikle erken yatarım
-069 Her sabah kahvaltı ederim
-070 Seni uzun zamandır görmedim
-071 Ailen nasıl
-072 Daha önce bu bölgeye geldin mi
-073 Güzel sözlerini takdir ediyorum
-074 Zaman ayırdığınız için teşekkürler
-075 Desteğiniz için minnettarım
-076 Benim hatamdı
-077 Hızlı yanıtınız için teşekkürler
-078 Bu konuda bilgi almak için yazıyorum
-079 Ekteki belgeyi bulabilirsiniz
-080 Size uygun olduğunda müsaitim"""
-LANG['uk'] = """001 Це мене тішить
-002 Це мене дуже дивує
-003 Мені трохи самотньо
-004 Я дуже на це чекаю
-005 Мені спокійно й легко
-006 Мені трохи сумно
-007 Мене переповнює хвилювання
-008 Чай мені подобається більше за каву
-009 Нам варто скоро зустрітися
-010 Твоя дружба чудова
-011 Мені тебе бракує
-012 Було дуже весело
-013 Які в тебе друзі
-014 Я познайомлю тебе зі своїми друзями
-015 Давай залишатися на зв'язку
-016 Дякую за твою дружбу
-017 Я тобі довіряю
-018 Ми знайомі вже багато років
-019 Давай зробимо щось веселе разом
-020 Хочеш приєднатися до нас
-021 У суботу в тебе є час
-022 Давай повечеряємо разом
-023 Мені дуже хотілося б прийти
-024 Дякую, але прийти не вийде
-025 О котрій мені прийти
-026 Можна щось принести
-027 Заходь на каву
-028 Приєднуйся до нас
-029 Мені буде приємно прийти
-030 Хочеш пообідати зі мною
-031 Хочу запросити тебе
-032 Котра зараз година
-033 Я буду там опівдні
-034 Після обіду в мене є час
-035 Що ти робиш сьогодні ввечері
-036 Побачимося в звичний час
-037 Завтра вранці в мене є час
-038 Давай зустрінемося наступного тижня
-039 Я прийду трохи раніше
-040 Дуже вітряно
-041 Завтра може піти сніг
-042 Візьми парасолю
-043 Тепло й волого
-044 Сьогодні вночі небо ясне
-045 На вулиці морозно
-046 Стає хмарно
-047 Дощ припинився
-048 Наче осінь
-049 Сьогодні трохи прохолодно
-050 Мені потрібно приготувати вечерю
-051 Зачини, будь ласка, двері
-052 Давай помиємо посуд
-053 Протри, будь ласка, стіл
-054 Хто готує сьогодні ввечері
-055 Я полию рослини
-056 Давай разом приберемо
-057 Увімкни, будь ласка, опалення
-058 Зазвичай я прокидаюся рано
-059 Я приймаю душ щоранку
-060 Я чищу зуби двічі на день
-061 Я їжджу на роботу автобусом
-062 Я обідаю опівдні
-063 Після вечері я гуляю
-064 Я читаю перед сном
-065 Я щодня прибираю на столі
-066 Я п'ю воду цілий день
-067 Уночі я вимикаю світло
-068 Зазвичай я лягаю спати рано
-069 Я снідаю щоранку
-070 Ми так давно не бачилися
-071 Як поживає твоя родина
-072 Тобі знайомий цей район
-073 Я ціную твої добрі слова
-074 Дякую, що знайшли час
-075 Дякую за вашу підтримку
-076 Це була моя помилка
-077 Дякую за швидку відповідь
-078 Пишу, щоб дізнатися про це
-079 Документ додається
-080 Я на зв'язку в зручний час"""
-LANG['cs'] = """001 To mě těší
-002 To mě velmi překvapuje
-003 Cítím se trochu osaměle
-004 Moc se na to těším
-005 Cítím klid a uvolnění
-006 Mám trochu špatnou náladu
-007 Cítím velké nadšení
-008 Mám raději čaj než kávu
-009 Měli bychom se brzy sejít
-010 Tvé přátelství je skvělé
-011 Chybíš mi
-012 Bylo to velmi zábavné
-013 Jací jsou tvoji přátelé
-014 Představím tě svým přátelům
-015 Zůstaňme v kontaktu
-016 Děkuji za tvé přátelství
-017 Věřím ti
-018 Známe se už roky
-019 Udělejme spolu něco zábavného
-020 Chceš se k nám přidat
-021 V sobotu máš čas
-022 Dejme si spolu večeři
-023 Přijít by bylo skvělé
-024 Děkuji, ale nemůžu přijít
-025 V kolik mám přijít
-026 Mohu něco přinést
-027 Přijď na kávu
-028 Klidně se k nám přidej
-029 Přijdu s radostí
-030 Dáš si se mnou oběd
-031 Chci tě pozvat
-032 Kolik je teď hodin
-033 Budu tam v poledne
-034 Po obědě mám čas
-035 Co děláš dnes večer
-036 Uvidíme se v obvyklou dobu
-037 Zítra ráno mám čas
-038 Sejděme se příští týden
-039 Přijdu trochu dřív
-040 Je velmi větrno
-041 Zítra může sněžit
-042 Vezmi si deštník
-043 Je teplo a vlhko
-044 Dnes v noci je jasno
-045 Venku mrzne
-046 Zatahuje se
-047 Přestalo pršet
-048 Cítí se podzim
-049 Dnes je trochu chladno
-050 Musím uvařit večeři
-051 Zavřeš dveře
-052 Umyjme nádobí
-053 Utři prosím stůl
-054 Kdo vaří dnes večer
-055 Zaliji rostliny
-056 Uklidme spolu
-057 Zapneš topení
-058 Obvykle vstávám brzy
-059 Každé ráno se sprchuji
-060 Čistím si zuby dvakrát denně
-061 Do práce jezdím autobusem
-062 V poledne obědvám
-063 Po večeři chodím na procházku
-064 Před spaním čtu
-065 Každý den si uklízím stůl
-066 Celý den piji vodu
-067 V noci zhasínám světla
-068 Obvykle chodím spát brzy
-069 Každé ráno snídám
-070 Dlouho jsme se neviděli
-071 Jak se má tvoje rodina
-072 Znáš už tuto oblast
-073 Vážím si tvých milých slov
-074 Děkuji, že jste si udělali čas
-075 Děkuji za vaši podporu
-076 Byla to moje chyba
-077 Děkuji za rychlou odpověď
-078 Píšu kvůli dotazu k tomu
-079 V příloze najdete dokument
-080 Jsem k dispozici, kdykoli vám to vyhovuje"""
-LANG['sv'] = """001 Det gör mig glad
-002 Jag är mycket förvånad
-003 Jag känner mig lite ensam
-004 Jag ser verkligen fram emot det
-005 Jag känner mig lugn och avslappnad
-006 Jag känner mig lite nere
-007 Jag är verkligen upprymd
-008 Jag föredrar te framför kaffe
-009 Vi borde ses snart
-010 Du är en fantastisk vän
-011 Jag saknar dig
-012 Jag hade jättekul
-013 Hur är dina vänner
-014 Jag ska presentera dig för mina vänner
-015 Låt oss hålla kontakten
-016 Tack för att du är min vän
-017 Jag litar på dig
-018 Vi har känt varandra i många år
-019 Låt oss göra något roligt tillsammans
-020 Vill du hänga med oss
-021 Har du tid på lördag
-022 Låt oss äta middag tillsammans
-023 Jag skulle gärna komma
-024 Tack, men jag kan inte komma
-025 Vilken tid ska jag komma
-026 Kan jag ta med något
-027 Kom förbi på en kaffe
-028 Du är välkommen att hänga med
-029 Jag kommer gärna
-030 Vill du äta lunch med mig
-031 Jag vill gärna bjuda in dig
-032 Vad är klockan nu
-033 Jag är där vid lunchtid
-034 Jag har tid efter lunch
-035 Vad gör du i kväll
-036 Vi ses på den vanliga tiden
-037 Jag har tid i morgon förmiddag
-038 Låt oss ses nästa vecka
-039 Jag kommer lite tidigare
-040 Det blåser mycket
-041 Det kan snöa i morgon
-042 Ta med ett paraply
-043 Det är varmt och fuktigt
-044 Himlen är klar i natt
-045 Det är iskallt ute
-046 Det håller på att mulna
-047 Regnet har slutat
-048 Det känns som höst
-049 Det är lite kyligt i dag
-050 Jag måste laga middag
-051 Kan du stänga dörren
-052 Låt oss diska
-053 Torka av bordet, tack
-054 Vem lagar mat i kväll
-055 Jag vattnar blommorna
-056 Låt oss städa tillsammans
-057 Kan du sätta på värmen
-058 Jag brukar vakna tidigt
-059 Jag duschar varje morgon
-060 Jag borstar tänderna två gånger dagligen
-061 Jag åker buss till jobbet
-062 Jag äter lunch vid tolv
-063 Jag tar en promenad efter middagen
-064 Jag läser före sömnen
-065 Jag ordnar mitt skrivbord varje dag
-066 Jag dricker vatten hela dagen
-067 Jag släcker lamporna på natten
-068 Jag brukar lägga mig tidigt
-069 Jag äter frukost varje morgon
-070 Jag har inte sett dig på evigheter
-071 Hur mår din familj
-072 Har du varit i området förut
-073 Jag uppskattar dina vänliga ord
-074 Tack för att du tog dig tid
-075 Jag är tacksam för ditt stöd
-076 Det var mitt fel
-077 Tack för ditt snabba svar
-078 Jag skriver för att fråga om detta
-079 Här bifogas dokumentet
-080 Jag är tillgänglig när det passar dig"""
-T = build(LANG, A, B)
+
+LANG, T = anchored(CODES, """
+that makes me happy=To mnie cieszy|Bu beni mutlu ediyor|Це мене тішить|To mě těší|Det gör mig glad
+I am very surprised=To mnie bardzo zaskakuje|Çok şaşırdım|Це мене дуже дивує|To mě velmi překvapuje|Jag är mycket förvånad
+I feel a bit lonely=Czuję się trochę samotnie|Kendimi biraz yalnız hissediyorum|Мені трохи самотньо|Cítím se trochu osaměle|Jag känner mig lite ensam
+I am really looking forward to it=Naprawdę nie mogę się doczekać|Gerçekten sabırsızlıkla bekliyorum|Я дуже на це чекаю|Moc se na to těším|Jag ser verkligen fram emot det
+I feel calm and relaxed=Czuję spokój i odprężenie|Sakin ve rahat hissediyorum|Мені спокійно й легко|Cítím klid a uvolnění|Jag känner mig lugn och avslappnad
+I am feeling a bit down=Mam gorszy nastrój|Biraz keyifsizim|Мені трохи сумно|Mám trochu špatnou náladu|Jag känner mig lite nere
+I am really excited=Czuję wielkie podekscytowanie|Çok heyecanlıyım|Мене переповнює хвилювання|Cítím velké nadšení|Jag är verkligen upprymd
+I prefer tea to coffee=Wolę herbatę od kawy|Çayı kahveye tercih ederim|Чай мені подобається більше за каву|Mám raději čaj než kávu|Jag föredrar te framför kaffe
+we should meet up soon=Powinniśmy się wkrótce spotkać|Yakında buluşmalıyız|Нам варто скоро зустрітися|Měli bychom se brzy sejít|Vi borde ses snart
+you are a great friend=Twoja przyjaźń jest wspaniała|Harika bir arkadaşsın|Твоя дружба чудова|Tvé přátelství je skvělé|Du är en fantastisk vän
+I miss you=Tęsknię za tobą|Seni özledim|Мені тебе бракує|Chybíš mi|Jag saknar dig
+I had a lot of fun=Było bardzo wesoło|Çok eğlendim|Було дуже весело|Bylo to velmi zábavné|Jag hade jättekul
+what are your friends like=Jacy są twoi przyjaciele|Arkadaşların nasıl biri|Які в тебе друзі|Jací jsou tvoji přátelé|Hur är dina vänner
+I will introduce you to my friends=Przedstawię cię moim przyjaciołom|Seni arkadaşlarımla tanıştıracağım|Я познайомлю тебе зі своїми друзями|Představím tě svým přátelům|Jag ska presentera dig för mina vänner
+let us stay in touch=Zostańmy w kontakcie|İletişimde kalalım|Давай залишатися на зв'язку|Zůstaňme v kontaktu|Låt oss hålla kontakten
+thanks for being my friend=Dziękuję za twoją przyjaźń|Arkadaşım olduğun için teşekkürler|Дякую за твою дружбу|Děkuji za tvé přátelství|Tack för att du är min vän
+I trust you=Ufam ci|Sana güveniyorum|Я тобі довіряю|Věřím ti|Jag litar på dig
+we have known each other for years=Znamy się od lat|Yıllardır birbirimizi tanıyoruz|Ми знайомі вже багато років|Známe se už roky|Vi har känt varandra i många år
+let us do something fun together=Zróbmy razem coś fajnego|Birlikte eğlenceli bir şey yapalım|Давай зробимо щось веселе разом|Udělejme spolu něco zábavného|Låt oss göra något roligt tillsammans
+would you like to join us=Chcesz do nas dołączyć|Bize katılmak ister misin|Хочеш приєднатися до нас|Chceš se k nám přidat|Vill du hänga med oss
+are you free on saturday=Masz czas w sobotę|Cumartesi boş musun|У суботу в тебе є час|V sobotu máš čas|Har du tid på lördag
+let us have dinner together=Zjedzmy razem kolację|Birlikte akşam yemeği yiyelim|Давай повечеряємо разом|Dejme si spolu večeři|Låt oss äta middag tillsammans
+I would love to come=Bardzo chętnie przyjdę|Gelmeyi çok isterim|Мені дуже хотілося б прийти|Přijít by bylo skvělé|Jag skulle gärna komma
+thank you, but I cannot make it=Dziękuję, ale nie dam rady przyjść|Teşekkürler ama gelemem|Дякую, але прийти не вийде|Děkuji, ale nemůžu přijít|Tack, men jag kan inte komma
+what time should I come=O której mam przyjść|Saat kaçta gelmeliyim|О котрій мені прийти|V kolik mám přijít|Vilken tid ska jag komma
+can I bring something=Czy mogę coś przynieść|Bir şey getirebilir miyim|Можна щось принести|Mohu něco přinést|Kan jag ta med något
+come over for coffee=Wpadnij na kawę|Kahve içmeye gel|Заходь на каву|Přijď na kávu|Kom förbi på en kaffe
+you are welcome to join=Dołącz do nas śmiało|Katılmana memnun oluruz|Приєднуйся до нас|Klidně se k nám přidej|Du är välkommen att hänga med
+I will be happy to come=Z przyjemnością przyjdę|Gelmekten memnuniyet duyarım|Мені буде приємно прийти|Přijdu s radostí|Jag kommer gärna
+would you like to have lunch with me=Zjesz ze mną obiad|Benimle öğle yemeği yemek ister misin|Хочеш пообідати зі мною|Dáš si se mnou oběd|Vill du äta lunch med mig
+I would like to invite you=Chcę cię zaprosić|Seni davet etmek istiyorum|Хочу запросити тебе|Chci tě pozvat|Jag vill gärna bjuda in dig
+what time is it now=Która jest teraz godzina|Şimdi saat kaç|Котра зараз година|Kolik je teď hodin|Vad är klockan nu
+I will be there at noon=Będę tam w południe|Öğlen orada olacağım|Я буду там опівдні|Budu tam v poledne|Jag är där vid lunchtid
+I am free after lunch=Po obiedzie mam czas|Öğle yemeğinden sonra boşum|Після обіду в мене є час|Po obědě mám čas|Jag har tid efter lunch
+what are you doing tonight=Co robisz dziś wieczorem|Bu akşam ne yapıyorsun|Що ти робиш сьогодні ввечері|Co děláš dnes večer|Vad gör du i kväll
+see you at the usual time=Do zobaczenia o zwykłej porze|Her zamanki saatte görüşürüz|Побачимося в звичний час|Uvidíme se v obvyklou dobu|Vi ses på den vanliga tiden
+I am free tomorrow morning=Jutro rano mam czas|Yarın sabah boşum|Завтра вранці в мене є час|Zítra ráno mám čas|Jag har tid i morgon förmiddag
+let us meet next week=Spotkajmy się w przyszłym tygodniu|Haftaya buluşalım|Давай зустрінемося наступного тижня|Sejděme se příští týden|Låt oss ses nästa vecka
+I will arrive a little early=Będę trochę wcześniej|Biraz erken geleceğim|Я прийду трохи раніше|Přijdu trochu dřív|Jag kommer lite tidigare
+it is very windy=Jest bardzo wietrznie|Hava çok rüzgârlı|Дуже вітряно|Je velmi větrno|Det blåser mycket
+it might snow tomorrow=Jutro może spaść śnieg|Yarın kar yağabilir|Завтра може піти сніг|Zítra může sněžit|Det kan snöa i morgon
+bring an umbrella=Weź parasol|Şemsiye getir|Візьми парасолю|Vezmi si deštník|Ta med ett paraply
+it is warm and humid=Jest ciepło i wilgotno|Hava sıcak ve nemli|Тепло й волого|Je teplo a vlhko|Det är varmt och fuktigt
+the sky is clear tonight=Dziś w nocy niebo jest bezchmurne|Bu gece gökyüzü açık|Сьогодні вночі небо ясне|Dnes v noci je jasno|Himlen är klar i natt
+it is freezing outside=Na dworze jest mróz|Dışarısı dondurucu|На вулиці морозно|Venku mrzne|Det är iskallt ute
+it is getting cloudy=Robi się pochmurno|Hava bulutlanıyor|Стає хмарно|Zatahuje se|Det håller på att mulna
+the rain has stopped=Deszcz przestał padać|Yağmur durdu|Дощ припинився|Přestalo pršet|Regnet har slutat
+it feels like autumn=Czuć jesień|Sonbahar gibi hissettiriyor|Наче осінь|Cítí se podzim|Det känns som höst
+it is a bit chilly today=Dziś jest trochę chłodno|Bugün biraz serin|Сьогодні трохи прохолодно|Dnes je trochu chladno|Det är lite kyligt i dag
+I need to cook dinner=Muszę ugotować kolację|Akşam yemeğini pişirmem gerekiyor|Мені потрібно приготувати вечерю|Musím uvařit večeři|Jag måste laga middag
+could you close the door=Zamkniesz drzwi|Kapıyı kapatır mısın|Зачини, будь ласка, двері|Zavřeš dveře|Kan du stänga dörren
+let us do the dishes=Pozmywajmy naczynia|Bulaşıkları yıkayalım|Давай помиємо посуд|Umyjme nádobí|Låt oss diska
+please wipe the table=Przetrzyj stół, proszę|Lütfen masayı sil|Протри, будь ласка, стіл|Utři prosím stůl|Torka av bordet, tack
+who is cooking tonight=Kto gotuje dziś wieczorem|Bu akşam kim yemek yapıyor|Хто готує сьогодні ввечері|Kdo vaří dnes večer|Vem lagar mat i kväll
+I will water the plants=Podleję rośliny|Bitkileri sulayacağım|Я полию рослини|Zaliji rostliny|Jag vattnar blommorna
+let us tidy up together=Posprzątajmy razem|Birlikte toplayalım|Давай разом приберемо|Uklidme spolu|Låt oss städa tillsammans
+could you turn on the heating=Włączysz ogrzewanie|Isıtmayı açar mısın|Увімкни, будь ласка, опалення|Zapneš topení|Kan du sätta på värmen
+I usually wake up early=Zwykle wstaję wcześnie|Genellikle erken kalkarım|Зазвичай я прокидаюся рано|Obvykle vstávám brzy|Jag brukar vakna tidigt
+I take a shower every morning=Codziennie rano biorę prysznic|Her sabah duş alırım|Я приймаю душ щоранку|Každé ráno se sprchuji|Jag duschar varje morgon
+I brush my teeth twice a day=Myję zęby dwa razy dziennie|Günde iki kez dişlerimi fırçalarım|Я чищу зуби двічі на день|Čistím si zuby dvakrát denně|Jag borstar tänderna två gånger dagligen
+I go to work by bus=Do pracy jeżdżę autobusem|İşe otobüsle giderim|Я їжджу на роботу автобусом|Do práce jezdím autobusem|Jag åker buss till jobbet
+I eat lunch at noon=Obiad jem w południe|Öğlen yemek yerim|Я обідаю опівдні|V poledne obědvám|Jag äter lunch vid tolv
+I go for a walk after dinner=Po kolacji idę na spacer|Akşam yemeğinden sonra yürüyüşe çıkarım|Після вечері я гуляю|Po večeři chodím na procházku|Jag tar en promenad efter middagen
+I read before going to sleep=Czytam przed snem|Uyumadan önce okurum|Я читаю перед сном|Před spaním čtu|Jag läser före sömnen
+I tidy my desk every day=Codziennie porządkuję biurko|Her gün masamı toplarım|Я щодня прибираю на столі|Každý den si uklízím stůl|Jag ordnar mitt skrivbord varje dag
+I drink water all day=Piję wodę przez cały dzień|Gün boyu su içerim|Я п'ю воду цілий день|Celý den piji vodu|Jag dricker vatten hela dagen
+I turn off the lights at night=Nocą gaszę światła|Geceleri ışıkları kapatırım|Уночі я вимикаю світло|V noci zhasínám světla|Jag släcker lamporna på natten
+I usually go to bed early=Zwykle kładę się wcześnie|Genellikle erken yatarım|Зазвичай я лягаю спати рано|Obvykle chodím spát brzy|Jag brukar lägga mig tidigt
+I have breakfast every morning=Jem śniadanie każdego ranka|Her sabah kahvaltı ederim|Я снідаю щоранку|Každé ráno snídám|Jag äter frukost varje morgon
+I have not seen you in ages=Dawno się nie widzieliśmy|Seni uzun zamandır görmedim|Ми так давно не бачилися|Dlouho jsme se neviděli|Jag har inte sett dig på evigheter
+how is your family doing=Jak się ma twoja rodzina|Ailen nasıl|Як поживає твоя родина|Jak se má tvoje rodina|Hur mår din familj
+have you been to this area before=Znasz już tę okolicę|Daha önce bu bölgeye geldin mi|Тобі знайомий цей район|Znáš už tuto oblast|Har du varit i området förut
+I appreciate your kind words=Doceniam twoje miłe słowa|Güzel sözlerini takdir ediyorum|Я ціную твої добрі слова|Vážím si tvých milých slov|Jag uppskattar dina vänliga ord
+thank you for taking the time=Dziękuję za poświęcony czas|Zaman ayırdığınız için teşekkürler|Дякую, що знайшли час|Děkuji, že jste si udělali čas|Tack för att du tog dig tid
+I am thankful for your support=Dziękuję za wsparcie|Desteğiniz için minnettarım|Дякую за вашу підтримку|Děkuji za vaši podporu|Jag är tacksam för ditt stöd
+it was my fault=To była moja wina|Benim hatamdı|Це була моя помилка|Byla to moje chyba|Det var mitt fel
+thank you for your prompt reply=Dziękuję za szybką odpowiedź|Hızlı yanıtınız için teşekkürler|Дякую за швидку відповідь|Děkuji za rychlou odpověď|Tack för ditt snabba svar
+I am writing to inquire about this=Piszę, aby o to zapytać|Bu konuda bilgi almak için yazıyorum|Пишу, щоб дізнатися про це|Píšu kvůli dotazu k tomu|Jag skriver för att fråga om detta
+please find the attached document=W załączeniu przesyłam dokument|Ekteki belgeyi bulabilirsiniz|Документ додається|V příloze najdete dokument|Här bifogas dokumentet
+I am available at your convenience=Jestem do dyspozycji o dowolnej porze|Size uygun olduğunda müsaitim|Я на зв'язку в зручний час|Jsem k dispozici, kdykoli vám to vyhovuje|Jag är tillgänglig när det passar dig
+""", build, A, B)

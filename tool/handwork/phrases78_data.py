@@ -1,407 +1,89 @@
-"""Phrases batch 78 (wave 5, slice 394:474): pl tr uk cs sv. Index-checked; gender-neutral wording; blank = unsure."""
+"""Phrases batch 78 (wave 5, slice 394:474): pl tr uk cs sv. Keyed by English; gender-neutral wording; blank = unsure."""
+from phrase_columns import anchored
 from w5 import build
 A, B = 394, 474
 CODES = ['pl', 'tr', 'uk', 'cs', 'sv']
 SCRIPT = {'pl': 'Latn', 'tr': 'Latn', 'uk': 'Cyrl', 'cs': 'Latn', 'sv': 'Latn'}
-LANG = {}
-LANG['pl'] = """001 Moja karta do pokoju nie działa
-002 Czy macie wolne pokoje
-003 Ile kosztuje pokój za noc
-004 Czy mogę dostać dodatkową kartę do pokoju
-005 Proszę posprzątać pokój
-006 Czy mogę poprosić o późne wymeldowanie
-007 Ile wynosi miesięczny czynsz
-008 Do kogo zgłosić awarię
-009 Czy w budynku jest winda
-010 Czy to cicha okolica
-011 Na którym piętrze jest mieszkanie
-012 Przepraszam, jak dojść do
-013 Skręć w lewo na światłach
-014 Czy możesz mnie tu wysadzić
-015 Skręć w prawo na następnym rogu
-016 To tuż naprzeciwko parku
-017 Czy mogę stąd dojść pieszo
-018 Idź prosto, aż zobaczysz most
-019 Poproszę bilet do centrum
-020 Ile przystanków do dworca
-021 Czy ten autobus jedzie na lotnisko
-022 Gdzie kupię kartę do metra
-023 O której przyjedzie następny pociąg
-024 Gdzie dostanę wózek na zakupy
-025 Trenuję do maratonu
-026 Czy to auto z automatyczną skrzynią czy manualną
-027 Zwolnij, tu jest próg zwalniający
-028 Gdzie jest najbliższa stacja benzynowa
-029 Patrz na drogę
-030 Czy miejsce parkingowe jest w cenie
-031 Co o tym sądzisz
-032 Mam co do tego wątpliwości
-033 To bardzo słuszna uwaga
-034 Zgadzam się z tobą
-035 To ma duży sens
-036 Niestety się nie zgadzam
-037 Widzę to trochę inaczej
-038 Spójrzmy na obie strony
-039 Jakie miejsca warto tu zobaczyć
-040 O której otwiera się muzeum
-041 Czy mógłby Pan zrobić nam zdjęcie
-042 Ile kosztuje wstęp
-043 Gdzie jest informacja turystyczna
-044 Czy są zniżki dla studentów
-045 Gdzie jest najbliższe miejsce odpoczynku
-046 Czy w tej okolicy można bezpiecznie spacerować
-047 Zwiedzamy przez trzy dni
-048 Bardzo podobało mi się zwiedzanie tego miasta
-049 Gdzie jest najbliższy komisariat
-050 Czy macie apteczkę
-051 Muszę iść do lekarza
-052 Mam gorączkę i kaszel
-053 Proszę brać dwa razy dziennie po posiłkach
-054 Musi Pan dużo odpoczywać
-055 Czy potrzebuję na to recepty
-056 Jak często mam brać ten lek
-057 Proszę o umówienie wizyty
-058 Od jak dawna ma Pan te objawy
-059 Dziś pracuję z domu
-060 Czy mógłby mnie Pan poinformować o postępach
-061 Potrzebuję dnia wolnego
-062 Jaki jest dziś nasz priorytet
-063 Pracuję nad raportem
-064 Proszę przesłać mi wersję ostateczną
-065 Kto kieruje tym projektem
-066 Dziękuję za ciężką pracę
-067 Proszę opowiedzieć coś o sobie
-068 Dlaczego chce Pan tu pracować
-069 Mam pięcioletnie doświadczenie
-070 Czy ma Pan do nas pytania
-071 Dlaczego zmienił Pan pracę
-072 Kiedy dostanę odpowiedź
-073 Mogę zacząć w przyszłym miesiącu
-074 Umówmy się na spotkanie kontrolne
-075 Wkrótce wyślę notatki ze spotkania
-076 Spójrzmy na liczby
-077 Jak widać na tym wykresie
-078 Zakończmy spotkanie
-079 Dziękuję za cenny wkład
-080 Chyba pomylił Pan numer"""
-LANG['tr'] = """001 Anahtar kartım çalışmıyor
-002 Boş odanız var mı
-003 Bir odanın gecelik fiyatı nedir
-004 Fazladan bir anahtar kart alabilir miyim
-005 Odayı temizler misiniz lütfen
-006 Geç çıkış talep edebilir miyim
-007 Aylık kira ne kadar
-008 Bakım için kime başvurmalıyım
-009 Binada asansör var mı
-010 Sakin bir mahallede mi
-011 Daire kaçıncı katta
-012 Affedersiniz, şuraya nasıl giderim
-013 Trafik ışığında sola dönün
-014 Beni burada bırakabilir misiniz
-015 Sonraki köşeden sağa dönün
-016 Tam parkın karşısında
-017 Buradan yürüyerek gidebilir miyim
-018 Köprüyü görene kadar düz gidin
-019 Şehir merkezine bir bilet lütfen
-020 İstasyona kadar kaç durak var
-021 Bu otobüs havalimanına gider mi
-022 Metro kartını nereden alabilirim
-023 Sonraki tren saat kaçta gelir
-024 Alışveriş arabasını nereden alabilirim
-025 Bir maraton için antrenman yapıyorum
-026 Araba otomatik mi manuel mi
-027 Yavaşla, önümüzde hız kesici var
-028 En yakın benzin istasyonu nerede
-029 Gözlerini yolda tut
-030 Otopark yeri dahil mi
-031 Bu konuda ne düşünüyorsun
-032 Bu konuda biraz tereddütlerim var
-033 Bu çok haklı bir nokta
-034 Bu konuda seninleyim
-035 Bu çok mantıklı
-036 Maalesef aynı fikirde değilim
-037 Ben biraz farklı görüyorum
-038 İki tarafa da bakalım
-039 Burada mutlaka görülmesi gereken yerler neler
-040 Müze saat kaçta açılıyor
-041 Bizim fotoğrafımızı çeker misiniz
-042 Giriş ücreti ne kadar
-043 Turizm bilgi merkezi nerede
-044 Öğrenciler için indirim var mı
-045 En yakın dinlenme alanı nerede
-046 Bu bölgede yürümek güvenli mi
-047 Üç gün boyunca ziyaret ediyoruz
-048 Bu şehri gezmekten çok keyif aldım
-049 En yakın karakol nerede
-050 İlk yardım çantanız var mı
-051 Bir doktora görünmem gerekiyor
-052 Ateşim ve öksürüğüm var
-053 Günde iki kez yemeklerden sonra alın
-054 Çok dinlenmeniz gerekiyor
-055 Bunun için reçete gerekir mi
-056 Bu ilacı ne sıklıkla almalıyım
-057 Randevu almak istiyorum
-058 Bu belirtiler ne zamandır var
-059 Bugün evden çalışıyorum
-060 Bana bir güncelleme verebilir misiniz
-061 Bir gün izin almam gerekiyor
-062 Bugün öncelik nedir
-063 Rapor üzerinde çalışıyorum
-064 Lütfen son sürümü bana gönderin
-065 Bu projeden kim sorumlu
-066 Emekleriniz için teşekkürler
-067 Bana kendinizden biraz bahseder misiniz
-068 Neden burada çalışmak istiyorsunuz
-069 Beş yıllık deneyimim var
-070 Bize sormak istediğiniz bir şey var mı
-071 Son işinizden neden ayrıldınız
-072 Ne zaman haber alırım
-073 Gelecek ay başlayabilirim
-074 Bir takip toplantısı planlayalım
-075 Toplantı notlarını kısa sürede göndereceğim
-076 Rakamlara bakalım
-077 Bu grafikte de görebileceğiniz gibi
-078 Toplantıyı bitirelim
-079 Değerli katkınız için teşekkürler
-080 Sanırım yanlış numara çevirdiniz"""
-LANG['uk'] = """001 Моя картка-ключ не працює
-002 У вас є вільні номери
-003 Скільки коштує номер за ніч
-004 Чи можна отримати ще одну картку-ключ
-005 Чи не могли б ви прибрати номер
-006 Чи можна попросити пізній виїзд
-007 Яка щомісячна орендна плата
-008 До кого звертатися щодо ремонту
-009 У будівлі є ліфт
-010 Це тихий район
-011 На якому поверсі квартира
-012 Вибачте, як пройти до
-013 Поверніть ліворуч на світлофорі
-014 Чи можете висадити мене тут
-015 Поверніть праворуч на наступному розі
-016 Це просто навпроти парку
-017 Чи можна дійти туди пішки звідси
-018 Йдіть, доки не побачите міст
-019 Один квиток до центру, будь ласка
-020 Скільки зупинок до вокзалу
-021 Цей автобус їде в аеропорт
-022 Де купити картку метро
-023 О котрій прибуває наступний поїзд
-024 Де взяти візок для покупок
-025 Я готуюся до марафону
-026 Це автомат чи механіка
-027 Пригальмуй, попереду лежачий поліцейський
-028 Де найближча заправка
-029 Дивись на дорогу
-030 Паркомісце входить у вартість
-031 Що ти про це думаєш
-032 У мене є сумніви щодо цього
-033 Це дуже слушне зауваження
-034 Я на твоєму боці
-035 Це має великий сенс
-036 На жаль, у мене інша думка
-037 Я бачу це трохи інакше
-038 Розгляньмо обидва боки
-039 Які місця тут варто побачити
-040 О котрій відкривається музей
-041 Чи не могли б ви нас сфотографувати
-042 Скільки коштує вхід
-043 Де туристичний інформаційний центр
-044 Чи є знижка для студентів
-045 Де найближча зона відпочинку
-046 Чи безпечно тут гуляти
-047 Ми тут на три дні
-048 Мені дуже сподобалося в цьому місті
-049 Де найближче відділення поліції
-050 У вас є аптечка
-051 Мені потрібно до лікаря
-052 У мене температура і кашель
-053 Приймайте двічі на день після їжі
-054 Вам потрібно багато відпочивати
-055 Чи потрібен для цього рецепт
-056 Як часто приймати ці ліки
-057 Хочу записатися на прийом
-058 Як давно у вас ці симптоми
-059 Сьогодні я працюю вдома
-060 Чи не могли б ви розповісти, як справи
-061 Мені потрібен вихідний
-062 Що в нас сьогодні в пріоритеті
-063 Я працюю над звітом
-064 Надішліть мені остаточну версію, будь ласка
-065 Хто керує цим проєктом
-066 Дякую за вашу працю
-067 Розкажіть трохи про себе
-068 Чому ви хочете працювати у нас
-069 У мене п'ять років досвіду
-070 Чи є у вас запитання до нас
-071 Чому ви пішли з минулої роботи
-072 Коли я отримаю відповідь
-073 Можу почати наступного місяця
-074 Призначмо повторну зустріч
-075 Незабаром надішлю нотатки зустрічі
-076 Подивімося на цифри
-077 Як ви бачите на цьому графіку
-078 Завершімо зустріч
-079 Дякую за ваш цінний внесок
-080 Здається, ви помилилися номером"""
-LANG['cs'] = """001 Moje klíčová karta nefunguje
-002 Máte volné pokoje
-003 Kolik stojí pokoj na noc
-004 Mohu dostat další klíčovou kartu
-005 Mohli byste prosím uklidit pokoj
-006 Mohu požádat o pozdní odhlášení
-007 Kolik je měsíční nájem
-008 Na koho se obrátit kvůli údržbě
-009 Má budova výtah
-010 Je to v klidné čtvrti
-011 V kterém patře je byt
-012 Promiňte, jak se dostanu k
-013 Na semaforu odbočte doleva
-014 Můžete mě tady vysadit
-015 Na příštím rohu odbočte doprava
-016 Je to přímo naproti parku
-017 Dojdu tam odsud pěšky
-018 Jděte rovně, dokud neuvidíte most
-019 Jednu jízdenku do centra, prosím
-020 Kolik zastávek je do nádraží
-021 Jede tento autobus na letiště
-022 Kde mohu koupit kartu na metro
-023 V kolik přijede další vlak
-024 Kde seženu nákupní vozík
-025 Trénuji na maraton
-026 Je to automat nebo manuál
-027 Zpomal, je tu zpomalovací práh
-028 Kde je nejbližší čerpací stanice
-029 Dívej se na silnici
-030 Je parkovací místo v ceně
-031 Co si o tom myslíš
-032 Mám k tomu své pochybnosti
-033 To je velmi spravedlivý postřeh
-034 V tom s tebou souhlasím
-035 To dává velký smysl
-036 Bohužel nesouhlasím
-037 Vidím to trochu jinak
-038 Podívejme se na obě strany
-039 Která místa tu stojí za vidění
-040 V kolik otevírá muzeum
-041 Mohli byste nás vyfotit
-042 Kolik stojí vstupné
-043 Kde je turistické informační centrum
-044 Je tu sleva pro studenty
-045 Kde je nejbližší odpočívadlo
-046 Je bezpečné se tady procházet
-047 Navštěvujeme město tři dny
-048 Návštěva tohoto města se mi moc líbila
-049 Kde je nejbližší policejní stanice
-050 Máte lékárničku
-051 Potřebuji k lékaři
-052 Mám horečku a kašel
-053 Užívejte dvakrát denně po jídle
-054 Musíte hodně odpočívat
-055 Potřebuji na to recept
-056 Jak často mám tento lék užívat
-057 Potřebuji se objednat
-058 Jak dlouho máte tyto příznaky
-059 Dnes pracuji z domova
-060 Mohli byste mě informovat o stavu
-061 Potřebuji den volna
-062 Co je dnes naší prioritou
-063 Pracuji na zprávě
-064 Pošlete mi prosím konečnou verzi
-065 Kdo vede tento projekt
-066 Děkuji za vaši práci
-067 Řekněte mi něco o sobě
-068 Proč chcete pracovat u nás
-069 Mám pětiletou praxi
-070 Máte na nás nějaké otázky
-071 Proč skončilo vaše poslední zaměstnání
-072 Kdy se mi ozvete
-073 Mohu nastoupit příští měsíc
-074 Naplánujme navazující schůzku
-075 Zápis ze schůzky pošlu brzy
-076 Podívejme se na čísla
-077 Jak vidíte na tomto grafu
-078 Ukončeme schůzku
-079 Děkuji za váš cenný příspěvek
-080 Máte špatné číslo"""
-LANG['sv'] = """001 Mitt nyckelkort fungerar inte
-002 Har ni lediga rum
-003 Vad kostar ett rum per natt
-004 Kan jag få ett extra nyckelkort
-005 Kan ni städa rummet, tack
-006 Kan jag be om sen utcheckning
-007 Hur mycket är månadshyran
-008 Vem kontaktar jag för underhåll
-009 Finns det hiss i huset
-010 Är det ett lugnt område
-011 Vilken våning ligger lägenheten på
-012 Ursäkta, hur kommer jag till
-013 Sväng vänster vid trafikljuset
-014 Kan du släppa av mig här
-015 Sväng höger vid nästa hörn
-016 Det ligger mitt emot parken
-017 Kan jag gå dit härifrån
-018 Fortsätt tills du ser bron
-019 En biljett till centrum, tack
-020 Hur många hållplatser till stationen
-021 Går den här bussen till flygplatsen
-022 Var kan jag köpa ett tunnelbanekort
-023 När kommer nästa tåg
-024 Var hittar jag en kundvagn
-025 Jag tränar inför ett maraton
-026 Är det en automatisk eller manuell bil
-027 Sakta ner, det finns en farthinder
-028 Var ligger närmaste bensinstation
-029 Håll blicken på vägen
-030 Ingår en parkeringsplats
-031 Vad tycker du om det här
-032 Jag har mina tvivel om det
-033 Det är en mycket rimlig poäng
-034 Jag håller med dig
-035 Det låter mycket logiskt
-036 Tyvärr håller jag inte med
-037 Jag ser det lite annorlunda
-038 Låt oss se på båda sidor
-039 Vilka platser är ett måste här
-040 När öppnar museet
-041 Kan du ta ett foto av oss
-042 Hur mycket kostar inträdet
-043 Var finns turistinformationen
-044 Finns det rabatt för studenter
-045 Var ligger närmaste rastplats
-046 Är det säkert att gå runt här
-047 Vi besöker staden i tre dagar
-048 Jag gillade verkligen att besöka den här staden
-049 Var ligger närmaste polisstation
-050 Har ni en förbandslåda
-051 Jag behöver träffa en läkare
-052 Jag har feber och hosta
-053 Ta det två gånger om dagen efter måltid
-054 Du behöver vila mycket
-055 Behöver jag recept för detta
-056 Hur ofta ska jag ta den här medicinen
-057 Jag vill gärna boka en tid
-058 Hur länge har du haft de här symtomen
-059 Jag jobbar hemifrån idag
-060 Kan du ge mig en lägesuppdatering
-061 Jag behöver ta en ledig dag
-062 Vad är vår högsta prioritet idag
-063 Jag arbetar med rapporten
-064 Skicka mig slutversionen, tack
-065 Vem leder det här projektet
-066 Tack för ditt hårda arbete
-067 Berätta lite om dig själv
-068 Varför vill du jobba här
-069 Jag har fem års erfarenhet
-070 Har du några frågor till oss
-071 Varför lämnade du ditt förra jobb
-072 Hur snart får jag svar
-073 Jag kan börja nästa månad
-074 Låt oss boka ett uppföljningsmöte
-075 Jag skickar mötesanteckningarna snart
-076 Låt oss titta på siffrorna
-077 Som du ser i det här diagrammet
-078 Låt oss avsluta mötet
-079 Tack för ditt värdefulla bidrag
-080 Jag tror att du har ringt fel nummer"""
-T = build(LANG, A, B)
+
+LANG, T = anchored(CODES, """
+my key card is not working=Moja karta do pokoju nie działa|Anahtar kartım çalışmıyor|Моя картка-ключ не працює|Moje klíčová karta nefunguje|Mitt nyckelkort fungerar inte
+do you have any vacant rooms=Czy macie wolne pokoje|Boş odanız var mı|У вас є вільні номери|Máte volné pokoje|Har ni lediga rum
+how much is a room per night=Ile kosztuje pokój za noc|Bir odanın gecelik fiyatı nedir|Скільки коштує номер за ніч|Kolik stojí pokoj na noc|Vad kostar ett rum per natt
+can I get an extra key card=Czy mogę dostać dodatkową kartę do pokoju|Fazladan bir anahtar kart alabilir miyim|Чи можна отримати ще одну картку-ключ|Mohu dostat další klíčovou kartu|Kan jag få ett extra nyckelkort
+could you clean the room, please=Proszę posprzątać pokój|Odayı temizler misiniz lütfen|Чи не могли б ви прибрати номер|Mohli byste prosím uklidit pokoj|Kan ni städa rummet, tack
+can I request a late check-out=Czy mogę poprosić o późne wymeldowanie|Geç çıkış talep edebilir miyim|Чи можна попросити пізній виїзд|Mohu požádat o pozdní odhlášení|Kan jag be om sen utcheckning
+how much is the monthly rent=Ile wynosi miesięczny czynsz|Aylık kira ne kadar|Яка щомісячна орендна плата|Kolik je měsíční nájem|Hur mycket är månadshyran
+who do I contact for maintenance=Do kogo zgłosić awarię|Bakım için kime başvurmalıyım|До кого звертатися щодо ремонту|Na koho se obrátit kvůli údržbě|Vem kontaktar jag för underhåll
+does the building have an elevator=Czy w budynku jest winda|Binada asansör var mı|У будівлі є ліфт|Má budova výtah|Finns det hiss i huset
+is it in a quiet neighborhood=Czy to cicha okolica|Sakin bir mahallede mi|Це тихий район|Je to v klidné čtvrti|Är det ett lugnt område
+what floor is the apartment on=Na którym piętrze jest mieszkanie|Daire kaçıncı katta|На якому поверсі квартира|V kterém patře je byt|Vilken våning ligger lägenheten på
+excuse me, how do I get to=Przepraszam, jak dojść do|Affedersiniz, şuraya nasıl giderim|Вибачте, як пройти до|Promiňte, jak se dostanu k|Ursäkta, hur kommer jag till
+turn left at the traffic light=Skręć w lewo na światłach|Trafik ışığında sola dönün|Поверніть ліворуч на світлофорі|Na semaforu odbočte doleva|Sväng vänster vid trafikljuset
+can you drop me off here=Czy możesz mnie tu wysadzić|Beni burada bırakabilir misiniz|Чи можете висадити мене тут|Můžete mě tady vysadit|Kan du släppa av mig här
+turn right at the next corner=Skręć w prawo na następnym rogu|Sonraki köşeden sağa dönün|Поверніть праворуч на наступному розі|Na příštím rohu odbočte doprava|Sväng höger vid nästa hörn
+it is right across from the park=To tuż naprzeciwko parku|Tam parkın karşısında|Це просто навпроти парку|Je to přímo naproti parku|Det ligger mitt emot parken
+can I walk there from here=Czy mogę stąd dojść pieszo|Buradan yürüyerek gidebilir miyim|Чи можна дійти туди пішки звідси|Dojdu tam odsud pěšky|Kan jag gå dit härifrån
+keep going until you see the bridge=Idź prosto, aż zobaczysz most|Köprüyü görene kadar düz gidin|Йдіть, доки не побачите міст|Jděte rovně, dokud neuvidíte most|Fortsätt tills du ser bron
+one ticket to the city center, please=Poproszę bilet do centrum|Şehir merkezine bir bilet lütfen|Один квиток до центру, будь ласка|Jednu jízdenku do centra, prosím|En biljett till centrum, tack
+how many stops until the station=Ile przystanków do dworca|İstasyona kadar kaç durak var|Скільки зупинок до вокзалу|Kolik zastávek je do nádraží|Hur många hållplatser till stationen
+does this bus go to the airport=Czy ten autobus jedzie na lotnisko|Bu otobüs havalimanına gider mi|Цей автобус їде в аеропорт|Jede tento autobus na letiště|Går den här bussen till flygplatsen
+where can I buy a metro card=Gdzie kupię kartę do metra|Metro kartını nereden alabilirim|Де купити картку метро|Kde mohu koupit kartu na metro|Var kan jag köpa ett tunnelbanekort
+what time does the next train arrive=O której przyjedzie następny pociąg|Sonraki tren saat kaçta gelir|О котрій прибуває наступний поїзд|V kolik přijede další vlak|När kommer nästa tåg
+where can I get a shopping cart=Gdzie dostanę wózek na zakupy|Alışveriş arabasını nereden alabilirim|Де взяти візок для покупок|Kde seženu nákupní vozík|Var hittar jag en kundvagn
+I am training for a marathon=Trenuję do maratonu|Bir maraton için antrenman yapıyorum|Я готуюся до марафону|Trénuji na maraton|Jag tränar inför ett maraton
+is it an automatic or manual car=Czy to auto z automatyczną skrzynią czy manualną|Araba otomatik mi manuel mi|Це автомат чи механіка|Je to automat nebo manuál|Är det en automatisk eller manuell bil
+slow down, there is a speed bump=Zwolnij, tu jest próg zwalniający|Yavaşla, önümüzde hız kesici var|Пригальмуй, попереду лежачий поліцейський|Zpomal, je tu zpomalovací práh|Sakta ner, det finns en farthinder
+where is the nearest gas station=Gdzie jest najbliższa stacja benzynowa|En yakın benzin istasyonu nerede|Де найближча заправка|Kde je nejbližší čerpací stanice|Var ligger närmaste bensinstation
+keep your eyes on the road=Patrz na drogę|Gözlerini yolda tut|Дивись на дорогу|Dívej se na silnici|Håll blicken på vägen
+is there a parking space included=Czy miejsce parkingowe jest w cenie|Otopark yeri dahil mi|Паркомісце входить у вартість|Je parkovací místo v ceně|Ingår en parkeringsplats
+what do you think about this=Co o tym sądzisz|Bu konuda ne düşünüyorsun|Що ти про це думаєш|Co si o tom myslíš|Vad tycker du om det här
+I am not so sure about that=Mam co do tego wątpliwości|Bu konuda biraz tereddütlerim var|У мене є сумніви щодо цього|Mám k tomu své pochybnosti|Jag har mina tvivel om det
+that is a very fair point=To bardzo słuszna uwaga|Bu çok haklı bir nokta|Це дуже слушне зауваження|To je velmi spravedlivý postřeh|Det är en mycket rimlig poäng
+I am with you on that=Zgadzam się z tobą|Bu konuda seninleyim|Я на твоєму боці|V tom s tebou souhlasím|Jag håller med dig
+that makes a lot of sense=To ma duży sens|Bu çok mantıklı|Це має великий сенс|To dává velký smysl|Det låter mycket logiskt
+I am afraid I do not agree=Niestety się nie zgadzam|Maalesef aynı fikirde değilim|На жаль, у мене інша думка|Bohužel nesouhlasím|Tyvärr håller jag inte med
+I see it a bit differently=Widzę to trochę inaczej|Ben biraz farklı görüyorum|Я бачу це трохи інакше|Vidím to trochu jinak|Jag ser det lite annorlunda
+let us look at both sides=Spójrzmy na obie strony|İki tarafa da bakalım|Розгляньмо обидва боки|Podívejme se na obě strany|Låt oss se på båda sidor
+what are the must-see places here=Jakie miejsca warto tu zobaczyć|Burada mutlaka görülmesi gereken yerler neler|Які місця тут варто побачити|Která místa tu stojí za vidění|Vilka platser är ett måste här
+what time does the museum open=O której otwiera się muzeum|Müze saat kaçta açılıyor|О котрій відкривається музей|V kolik otevírá muzeum|När öppnar museet
+could you take a photo of us=Czy mógłby Pan zrobić nam zdjęcie|Bizim fotoğrafımızı çeker misiniz|Чи не могли б ви нас сфотографувати|Mohli byste nás vyfotit|Kan du ta ett foto av oss
+how much is the entrance fee=Ile kosztuje wstęp|Giriş ücreti ne kadar|Скільки коштує вхід|Kolik stojí vstupné|Hur mycket kostar inträdet
+where is the tourist information center=Gdzie jest informacja turystyczna|Turizm bilgi merkezi nerede|Де туристичний інформаційний центр|Kde je turistické informační centrum|Var finns turistinformationen
+is there a discount for students=Czy są zniżki dla studentów|Öğrenciler için indirim var mı|Чи є знижка для студентів|Je tu sleva pro studenty|Finns det rabatt för studenter
+where is the nearest rest area=Gdzie jest najbliższe miejsce odpoczynku|En yakın dinlenme alanı nerede|Де найближча зона відпочинку|Kde je nejbližší odpočívadlo|Var ligger närmaste rastplats
+is this area safe to walk around=Czy w tej okolicy można bezpiecznie spacerować|Bu bölgede yürümek güvenli mi|Чи безпечно тут гуляти|Je bezpečné se tady procházet|Är det säkert att gå runt här
+we are visiting for three days=Zwiedzamy przez trzy dni|Üç gün boyunca ziyaret ediyoruz|Ми тут на три дні|Navštěvujeme město tři dny|Vi besöker staden i tre dagar
+I really enjoyed visiting this city=Bardzo podobało mi się zwiedzanie tego miasta|Bu şehri gezmekten çok keyif aldım|Мені дуже сподобалося в цьому місті|Návštěva tohoto města se mi moc líbila|Jag gillade verkligen att besöka den här staden
+where is the nearest police station=Gdzie jest najbliższy komisariat|En yakın karakol nerede|Де найближче відділення поліції|Kde je nejbližší policejní stanice|Var ligger närmaste polisstation
+do you have a first-aid kit=Czy macie apteczkę|İlk yardım çantanız var mı|У вас є аптечка|Máte lékárničku|Har ni en förbandslåda
+I need to see a doctor=Muszę iść do lekarza|Bir doktora görünmem gerekiyor|Мені потрібно до лікаря|Potřebuji k lékaři|Jag behöver träffa en läkare
+I have a fever and a cough=Mam gorączkę i kaszel|Ateşim ve öksürüğüm var|У мене температура і кашель|Mám horečku a kašel|Jag har feber och hosta
+take it twice a day after meals=Proszę brać dwa razy dziennie po posiłkach|Günde iki kez yemeklerden sonra alın|Приймайте двічі на день після їжі|Užívejte dvakrát denně po jídle|Ta det två gånger om dagen efter måltid
+you need to get plenty of rest=Musi Pan dużo odpoczywać|Çok dinlenmeniz gerekiyor|Вам потрібно багато відпочивати|Musíte hodně odpočívat|Du behöver vila mycket
+do I need a prescription for this=Czy potrzebuję na to recepty|Bunun için reçete gerekir mi|Чи потрібен для цього рецепт|Potřebuji na to recept|Behöver jag recept för detta
+how often should I take this medicine=Jak często mam brać ten lek|Bu ilacı ne sıklıkla almalıyım|Як часто приймати ці ліки|Jak často mám tento lék užívat|Hur ofta ska jag ta den här medicinen
+I would like to book an appointment=Proszę o umówienie wizyty|Randevu almak istiyorum|Хочу записатися на прийом|Potřebuji se objednat|Jag vill gärna boka en tid
+how long have you had these symptoms=Od jak dawna ma Pan te objawy|Bu belirtiler ne zamandır var|Як давно у вас ці симптоми|Jak dlouho máte tyto příznaky|Hur länge har du haft de här symtomen
+I am working from home today=Dziś pracuję z domu|Bugün evden çalışıyorum|Сьогодні я працюю вдома|Dnes pracuji z domova|Jag jobbar hemifrån idag
+could you give me an update=Czy mógłby mnie Pan poinformować o postępach|Bana bir güncelleme verebilir misiniz|Чи не могли б ви розповісти, як справи|Mohli byste mě informovat o stavu|Kan du ge mig en lägesuppdatering
+I need to take a day off=Potrzebuję dnia wolnego|Bir gün izin almam gerekiyor|Мені потрібен вихідний|Potřebuji den volna|Jag behöver ta en ledig dag
+what is our top priority today=Jaki jest dziś nasz priorytet|Bugün öncelik nedir|Що в нас сьогодні в пріоритеті|Co je dnes naší prioritou|Vad är vår högsta prioritet idag
+I am working on the report=Pracuję nad raportem|Rapor üzerinde çalışıyorum|Я працюю над звітом|Pracuji na zprávě|Jag arbetar med rapporten
+please send me the final version=Proszę przesłać mi wersję ostateczną|Lütfen son sürümü bana gönderin|Надішліть мені остаточну версію, будь ласка|Pošlete mi prosím konečnou verzi|Skicka mig slutversionen, tack
+who is in charge of this project=Kto kieruje tym projektem|Bu projeden kim sorumlu|Хто керує цим проєктом|Kdo vede tento projekt|Vem leder det här projektet
+thank you for your hard work=Dziękuję za ciężką pracę|Emekleriniz için teşekkürler|Дякую за вашу працю|Děkuji za vaši práci|Tack för ditt hårda arbete
+tell me a little about yourself=Proszę opowiedzieć coś o sobie|Bana kendinizden biraz bahseder misiniz|Розкажіть трохи про себе|Řekněte mi něco o sobě|Berätta lite om dig själv
+why do you want to work here=Dlaczego chce Pan tu pracować|Neden burada çalışmak istiyorsunuz|Чому ви хочете працювати у нас|Proč chcete pracovat u nás|Varför vill du jobba här
+I have five years of experience=Mam pięcioletnie doświadczenie|Beş yıllık deneyimim var|У мене п'ять років досвіду|Mám pětiletou praxi|Jag har fem års erfarenhet
+do you have any questions for us=Czy ma Pan do nas pytania|Bize sormak istediğiniz bir şey var mı|Чи є у вас запитання до нас|Máte na nás nějaké otázky|Har du några frågor till oss
+why did you leave your last job=Dlaczego zmienił Pan pracę|Son işinizden neden ayrıldınız|Чому ви пішли з минулої роботи|Proč skončilo vaše poslední zaměstnání|Varför lämnade du ditt förra jobb
+how soon will I hear back=Kiedy dostanę odpowiedź|Ne zaman haber alırım|Коли я отримаю відповідь|Kdy se mi ozvete|Hur snart får jag svar
+I am available to start next month=Mogę zacząć w przyszłym miesiącu|Gelecek ay başlayabilirim|Можу почати наступного місяця|Mohu nastoupit příští měsíc|Jag kan börja nästa månad
+let us schedule a follow-up meeting=Umówmy się na spotkanie kontrolne|Bir takip toplantısı planlayalım|Призначмо повторну зустріч|Naplánujme navazující schůzku|Låt oss boka ett uppföljningsmöte
+I will send the meeting notes shortly=Wkrótce wyślę notatki ze spotkania|Toplantı notlarını kısa sürede göndereceğim|Незабаром надішлю нотатки зустрічі|Zápis ze schůzky pošlu brzy|Jag skickar mötesanteckningarna snart
+let us look at the numbers=Spójrzmy na liczby|Rakamlara bakalım|Подивімося на цифри|Podívejme se na čísla|Låt oss titta på siffrorna
+as you can see on this chart=Jak widać na tym wykresie|Bu grafikte de görebileceğiniz gibi|Як ви бачите на цьому графіку|Jak vidíte na tomto grafu|Som du ser i det här diagrammet
+let us wrap up the meeting=Zakończmy spotkanie|Toplantıyı bitirelim|Завершімо зустріч|Ukončeme schůzku|Låt oss avsluta mötet
+thank you for your valuable input=Dziękuję za cenny wkład|Değerli katkınız için teşekkürler|Дякую за ваш цінний внесок|Děkuji za váš cenný příspěvek|Tack för ditt värdefulla bidrag
+I think you have the wrong number=Chyba pomylił Pan numer|Sanırım yanlış numara çevirdiniz|Здається, ви помилилися номером|Máte špatné číslo|Jag tror att du har ringt fel nummer
+""", build, A, B)

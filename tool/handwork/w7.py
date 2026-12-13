@@ -1,10 +1,11 @@
 """Wave-7 helper (Tier B catch-up): the 523 English seeds of waves 1-4 that had no Tier B cell yet (w7_seeds.json, file order).
 A batch is a slice [a:b]; LANG blocks hold one line per seed, 'NNN translation' (NNN = 1-based index inside the slice, checked);
 an index-only line (or '-' via mk.py) is a blank cell."""
-import json, os
-_h = os.path.dirname(os.path.abspath(__file__))
-_s = json.load(open(os.path.join(_h, 'w7_seeds.json'), encoding='utf-8'))
-_t = json.load(open(os.path.join(_h, '..', 'taxonomy', 'phrase_sections.json'), encoding='utf-8'))
+import json
+from pathlib import Path
+_h = Path(__file__).resolve().parent
+_s = json.loads((_h / 'w7_seeds.json').read_text(encoding='utf-8'))
+_t = json.loads((_h.parent / 'taxonomy/phrase_sections.json').read_text(encoding='utf-8'))
 _sec = {p['en']: s['id'] for g in _t['groups'] for s in g['sections'] for p in s['phrases']}
 ALL = [(_sec[e], e, '') for e in _s if e in _sec]
 def listing(a, b):

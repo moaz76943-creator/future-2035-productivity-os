@@ -1,487 +1,89 @@
-"""Phrases batch 53 (wave 5, slice 74:154): id ms vi ca hr sk. Index-checked; gender-neutral wording; blank = unsure."""
+"""Phrases batch 53 (wave 5, slice 74:154): id ms vi ca hr sk. Keyed by English; gender-neutral wording; blank = unsure."""
+from phrase_columns import anchored
 from w5 import build
 A, B = 74, 154
 CODES = ['id', 'ms', 'vi', 'ca', 'hr', 'sk']
 SCRIPT = {c: 'Latn' for c in CODES}
-LANG = {}
-LANG['id'] = """001 Bagaimana pekerjaannya
-002 Bagaimana kabar keluarga
-003 Apakah kamu tinggal di dekat sini
-004 Bagaimana lalu lintas hari ini
-005 Apakah kamu pernah ke sini sebelumnya
-006 Saya mengerti maksudmu
-007 Tanggal berapa hari ini
-008 Saya segera kembali
-009 Berapa lama waktu yang dibutuhkan
-010 Apakah kamu senggang besok
-011 Secepat mungkin
-012 Hari apa sekarang
-013 Sekarang pukul setengah empat
-014 Butuh sekitar dua puluh menit
-015 Jam berapa buka
-016 Lusa
-017 Beberapa hari yang lalu
-018 Dalam beberapa jam
-019 Hari yang indah
-020 Hari ini panas sekali
-021 Di luar dingin sekali
-022 Di luar hujan deras
-023 Hari ini sangat berangin
-024 Jangan lupa payungmu
-025 Cerah dan hangat
-026 Agak sejuk
-027 Hari ini berawan
-028 Hari ini sangat lembap
-029 Di luar berkabut tebal
-030 Salju turun lebat
-031 Badai akan datang
-032 Ayo tinggal di dalam hari ini
-033 Bolehkah kami minta air
-034 Apakah Anda siap memesan
-035 Bisakah kita bayar terpisah
-036 Tolong tutup jendelanya
-037 Apakah sayuran ini organik
-038 Tolong siapkan meja
-039 Apakah ada pilihan vegetarian
-040 Ini sudah habis
-041 Di mana bagian produk susu
-042 Periksa tanggal kedaluwarsa
-043 Apakah buah ini segar
-044 Di mana bagian roti
-045 Cuci buah sebelum dimakan
-046 Berapa harga ini
-047 Apakah ada diskon
-048 Bolehkah saya bayar tunai
-049 Bagaimana kebijakan pengembalian Anda
-050 Bisakah saya memperpanjang kontrak
-051 Apakah itu penawaran terakhir Anda
-052 Bisakah kita bertemu di tengah
-053 Pikirkan manfaat jangka panjang
-054 Kedengarannya adil
-055 Sepakat
-056 Ini situasi yang menguntungkan semua pihak
-057 Saya terbuka untuk saran
-058 Itu cocok untuk saya
-059 Di mana ruang ganti
-060 Mari coba sesuatu yang baru
-061 Apa yang sebaiknya dipakai malam ini
-062 Apakah ada aturan berpakaian
-063 Saya lebih suka pakaian santai
-064 Kemeja ini perlu disetrika
-065 Warna itu sangat cocok untukmu
-066 Hari ini kamu tampak rapi sekali
-067 Kain ini terasa sangat lembut
-068 Apakah bisa dicuci dengan mesin
-069 Sepatu ini sangat nyaman
-070 Pakai jaketmu
-071 Gulung lengan bajumu
-072 Tutup ritsleting mantelmu
-073 Semuanya rapi dan bersih
-074 Cocok sekali dengan kemejamu
-075 Di mana meja check-in
-076 Apakah penerbangan tepat waktu
-077 Penerbangan saya tertunda
-078 Tolong kencangkan sabuk pengaman
-079 Bagasi saya hilang
-080 Saya lebih suka kursi dekat lorong"""
-LANG['ms'] = """001 Bagaimana kerja
-002 Apa khabar keluarga
-003 Adakah anda tinggal berdekatan
-004 Bagaimana lalu lintas hari ini
-005 Pernahkah anda ke sini sebelum ini
-006 Saya faham maksud anda
-007 Tarikh berapa hari ini
-008 Saya akan kembali sebentar lagi
-009 Berapa lama ia akan mengambil masa
-010 Adakah anda lapang esok
-011 Secepat mungkin
-012 Hari apakah hari ini
-013 Sekarang pukul tiga setengah
-014 Ia mengambil masa kira-kira dua puluh minit
-015 Pukul berapa ia dibuka
-016 Lusa
-017 Beberapa hari lalu
-018 Dalam beberapa jam
-019 Hari yang indah
-020 Hari ini sangat panas
-021 Di luar sangat sejuk
-022 Di luar hujan lebat
-023 Hari ini sangat berangin
-024 Jangan lupa payung anda
-025 Cerah dan hangat
-026 Agak dingin
-027 Hari ini mendung
-028 Hari ini sangat lembap
-029 Di luar berkabus tebal
-030 Salji turun dengan lebat
-031 Ribut akan datang
-032 Mari kita berada di dalam hari ini
-033 Boleh kami minta air
-034 Adakah anda sudah bersedia untuk memesan
-035 Bolehkah kita bayar berasingan
-036 Tolong tutup tingkap
-037 Adakah sayur ini organik
-038 Tolong sediakan meja
-039 Adakah ada pilihan vegetarian
-040 Ini sudah habis
-041 Di mana bahagian produk tenusu
-042 Semak tarikh luput
-043 Adakah buah ini segar
-044 Di mana bahagian roti
-045 Cuci buah sebelum makan
-046 Berapakah harga ini
-047 Adakah ada diskaun
-048 Boleh saya bayar tunai
-049 Apakah dasar pemulangan anda
-050 Boleh saya perbaharui kontrak
-051 Adakah itu tawaran terakhir anda
-052 Bolehkah kita bertemu di tengah
-053 Fikirkan faedah jangka panjang
-054 Kedengaran adil
-055 Setuju
-056 Ini keadaan yang menguntungkan kedua-dua pihak
-057 Saya terbuka kepada cadangan
-058 Itu sesuai dengan saya
-059 Di mana bilik persalinan
-060 Mari cuba sesuatu yang baharu
-061 Apa yang patut dipakai malam ini
-062 Adakah ada kod pakaian
-063 Saya lebih suka pakaian santai
-064 Baju ini perlu digosok
-065 Warna itu sangat sesuai dengan anda
-066 Hari ini anda nampak kemas
-067 Kain ini terasa sangat lembut
-068 Bolehkah dibasuh dengan mesin
-069 Kasut ini sangat selesa
-070 Pakai jaket anda
-071 Gulung lengan baju anda
-072 Tarik zip kot anda
-073 Semuanya kemas dan bersih
-074 Sesuai sekali dengan baju anda
-075 Di mana kaunter daftar masuk
-076 Adakah penerbangan tepat pada masanya
-077 Penerbangan saya tertunda
-078 Sila pakai tali pinggang keselamatan
-079 Bagasi saya hilang
-080 Saya lebih suka tempat duduk tepi lorong"""
-LANG['vi'] = """001 Công việc thế nào
-002 Gia đình bạn thế nào
-003 Bạn sống gần đây à
-004 Hôm nay giao thông thế nào
-005 Bạn đã từng đến đây chưa
-006 Tôi hiểu ý bạn
-007 Hôm nay là ngày mấy
-008 Tôi quay lại ngay
-009 Sẽ mất bao lâu
-010 Ngày mai bạn rảnh không
-011 Càng sớm càng tốt
-012 Hôm nay là thứ mấy
-013 Bây giờ là ba giờ rưỡi
-014 Mất khoảng hai mươi phút
-015 Mấy giờ mở cửa
-016 Ngày kia
-017 Vài ngày trước
-018 Trong vài giờ nữa
-019 Một ngày đẹp trời
-020 Hôm nay nóng như thiêu
-021 Bên ngoài lạnh buốt
-022 Bên ngoài mưa như trút
-023 Hôm nay gió rất to
-024 Đừng quên ô nhé
-025 Trời nắng và ấm
-026 Hơi se lạnh
-027 Hôm nay nhiều mây
-028 Hôm nay rất ẩm
-029 Bên ngoài sương mù dày đặc
-030 Tuyết rơi dày
-031 Bão sắp đến
-032 Hôm nay ở nhà nhé
-033 Cho chúng tôi xin ít nước
-034 Quý khách sẵn sàng gọi món chưa
-035 Chúng tôi trả riêng được không
-036 Làm ơn đóng cửa sổ
-037 Rau này có phải hữu cơ không
-038 Làm ơn dọn bàn ăn
-039 Có món chay không
-040 Món này hết hàng rồi
-041 Quầy sữa ở đâu
-042 Hãy kiểm tra hạn sử dụng
-043 Trái cây này có tươi không
-044 Quầy bánh mì ở đâu
-045 Rửa trái cây trước khi ăn
-046 Cái này giá bao nhiêu
-047 Có giảm giá không
-048 Tôi trả tiền mặt được không
-049 Chính sách đổi trả của bạn thế nào
-050 Tôi có thể gia hạn hợp đồng không
-051 Đó có phải là đề nghị cuối cùng không
-052 Chúng ta gặp nhau ở giữa được không
-053 Hãy nghĩ đến lợi ích lâu dài
-054 Nghe có vẻ công bằng
-055 Chốt nhé
-056 Đây là tình huống đôi bên cùng có lợi
-057 Tôi sẵn sàng nghe góp ý
-058 Cách đó ổn với tôi
-059 Phòng thử đồ ở đâu
-060 Hãy thử điều gì đó mới
-061 Tối nay nên mặc gì
-062 Có quy định trang phục không
-063 Tôi thích quần áo thoải mái
-064 Chiếc áo này cần ủi
-065 Màu đó rất hợp với bạn
-066 Hôm nay bạn trông rất lịch sự
-067 Loại vải này rất mềm
-068 Có giặt máy được không
-069 Đôi giày này rất êm
-070 Mặc áo khoác vào
-071 Xắn tay áo lên
-072 Kéo khóa áo khoác lên
-073 Mọi thứ đều gọn gàng và sạch sẽ
-074 Rất hợp với áo sơ mi của bạn
-075 Quầy làm thủ tục ở đâu
-076 Chuyến bay có đúng giờ không
-077 Chuyến bay của tôi bị hoãn
-078 Xin hãy thắt dây an toàn
-079 Hành lý của tôi bị thất lạc
-080 Tôi thích ghế gần lối đi"""
-LANG['ca'] = """001 Com va la feina
-002 Com està la família
-003 Vius a prop
-004 Com estava el trànsit avui
-005 Has vingut mai aquí
-006 Entenc què vols dir
-007 Quina data és avui
-008 Torno de seguida
-009 Quant de temps tardarà
-010 Tens temps demà
-011 Tan aviat com sigui possible
-012 Quin dia és avui
-013 Són dos quarts de quatre
-014 Triga uns vint minuts
-015 A quina hora obre
-016 Demà passat
-017 Fa uns dies
-018 D'aquí a un parell d'hores
-019 Fa un dia preciós
-020 Avui fa una calor abrasadora
-021 Fora fa un fred glaçat
-022 Fora plou a bots i barrals
-023 Avui fa molt de vent
-024 No oblidis el paraigua
-025 Fa sol i calor
-026 Fa una mica de fresca
-027 Avui està ennuvolat
-028 Avui hi ha molta humitat
-029 Fora hi ha una boira espessa
-030 Neva molt
-031 S'acosta una tempesta
-032 Quedem-nos a casa avui
-033 Podríem tenir una mica d'aigua
-034 Esteu a punt per demanar
-035 Podem dividir el compte
-036 Tanca la finestra, si us plau
-037 Aquestes verdures són ecològiques
-038 Posa la taula, si us plau
-039 Teniu opcions vegetarianes
-040 Això està esgotat
-041 On és la secció de làctics
-042 Comprova la data de caducitat
-043 Aquesta fruita és fresca
-044 On és la secció de pa
-045 Renta la fruita abans de menjar-la
-046 Quant costa això
-047 Hi ha algun descompte
-048 Puc pagar en efectiu
-049 Quina és la vostra política de devolucions
-050 Puc renovar el contracte
-051 És aquesta la vostra última oferta
-052 Ens podem trobar a mig camí
-053 Pensa en els beneficis a llarg termini
-054 Em sembla just
-055 Tracte fet
-056 És una situació on tothom guanya
-057 Accepto suggeriments
-058 Em va bé
-059 On són els emprovadors
-060 Provem alguna cosa nova
-061 Què em poso aquesta nit
-062 Hi ha codi de vestimenta
-063 Prefereixo la roba informal
-064 Aquesta camisa necessita planxa
-065 Aquest color et queda molt bé
-066 Avui et veig molt elegant
-067 Aquesta tela és molt suau
-068 Es pot rentar a màquina
-069 Aquestes sabates són molt còmodes
-070 Posa't la jaqueta
-071 Arremanga't
-072 Puja la cremallera de l'abric
-073 Tot està ordenat i net
-074 Combina molt bé amb la teva camisa
-075 On és el taulell de facturació
-076 El vol va a l'hora
-077 El meu vol s'ha endarrerit
-078 Cinturó posat, si us plau
-079 El meu equipatge s'ha perdut
-080 Prefereixo un seient de passadís"""
-LANG['hr'] = """001 Kako ide posao
-002 Kako je obitelj
-003 Živiš li u blizini
-004 Kakav je bio promet danas
-005
-006 Razumijem što misliš
-007 Koji je danas datum
-008 Odmah se vraćam
-009 Koliko će to trajati
-010 Imaš li vremena sutra
-011 Što prije
-012 Koji je danas dan
-013 Pola četiri je
-014 Traje oko dvadeset minuta
-015 U koliko sati otvara
-016 Prekosutra
-017 Prije nekoliko dana
-018 Za par sati
-019 Lijep je dan
-020 Danas je vruće
-021 Vani je ledeno hladno
-022 Vani pljušti kiša
-023 Danas je jako vjetrovito
-024 Ne zaboravi kišobran
-025 Sunčano je i toplo
-026 Malo je svježe
-027 Danas je oblačno
-028 Danas je jako vlažno
-029 Vani je gusta magla
-030 Jako snijeg pada
-031 Stiže oluja
-032 Ostanimo danas unutra
-033 Možemo li dobiti vode
-034 Jeste li spremni naručiti
-035 Možemo li platiti odvojeno
-036 Zatvori prozor, molim
-037 Je li ovo povrće organsko
-038 Postavi stol, molim
-039 Imate li vegetarijanskih jela
-040 Ovo je rasprodano
-041 Gdje je odjel mliječnih proizvoda
-042 Provjeri rok trajanja
-043 Je li ovo voće svježe
-044 Gdje je odjel pekarnice
-045 Operi voće prije jela
-046 Koliko ovo košta
-047 Ima li popusta
-048 Mogu li platiti gotovinom
-049 Kakva je vaša politika povrata
-050 Mogu li produljiti ugovor
-051 Je li to vaša konačna ponuda
-052 Možemo li se naći na pola puta
-053 Razmisli o dugoročnim prednostima
-054 Zvuči pošteno
-055 Dogovoreno
-056 To je situacija u kojoj svi dobivaju
-057 Prihvaćam prijedloge
-058 To mi odgovara
-059 Gdje su kabine za probu
-060 Probajmo nešto novo
-061 Što da obučem večeras
-062 Postoji li dress code
-063 Više volim ležernu odjeću
-064 Ova košulja treba glačanje
-065 Ta boja ti stvarno pristaje
-066 Danas izgledaš vrlo elegantno
-067 Ova tkanina je vrlo mekana
-068 Može li se prati u stroju
-069 Ove cipele su vrlo udobne
-070 Obuci jaknu
-071 Zasuči rukave
-072 Zakopčaj patentni zatvarač kaputa
-073 Sve je uredno i čisto
-074 Lijepo ide uz tvoju košulju
-075 Gdje je šalter za prijavu
-076 Je li let na vrijeme
-077 Moj let kasni
-078 Molim vas, vežite pojaseve
-079 Moja prtljaga je nestala
-080 Više volim sjedalo do prolaza"""
-LANG['sk'] = """001 Ako ide práca
-002 Ako sa má rodina
-003 Bývaš nablízku
-004 Aká bola dnes premávka
-005
-006 Chápem, čo tým myslíš
-007 Koľkého je dnes
-008 Hneď som späť
-009 Ako dlho to bude trvať
-010 Máš zajtra čas
-011 Čo najskôr
-012 Aký je dnes deň
-013 Je pol štvrtej
-014 Trvá to asi dvadsať minút
-015 O koľkej to otvára
-016 Pozajtra
-017 Pred niekoľkými dňami
-018 O pár hodín
-019 Je krásny deň
-020 Dnes je horúco na zalknutie
-021 Vonku je ľadová zima
-022 Vonku leje ako z krhly
-023 Dnes veľmi fúka
-024 Nezabudni dáždnik
-025 Je slnečno a teplo
-026 Je trochu chladno
-027 Dnes je zamračené
-028 Dnes je veľká vlhkosť
-029 Vonku je hustá hmla
-030 Husto sneží
-031 Blíži sa búrka
-032 Ostaňme dnes doma
-033 Mohli by sme dostať vodu
-034 Ste pripravení objednať
-035 Môžeme platiť osobitne
-036 Zatvor okno, prosím
-037 Je táto zelenina bio
-038 Prestri stôl, prosím
-039 Máte vegetariánske jedlá
-040 Toto nie je na sklade
-041 Kde je oddelenie mliečnych výrobkov
-042 Skontroluj dátum spotreby
-043 Je toto ovocie čerstvé
-044 Kde je pekáreň
-045 Umy ovocie pred jedlom
-046 Koľko to stojí
-047 Je nejaká zľava
-048 Môžem zaplatiť v hotovosti
-049 Aké sú vaše podmienky vrátenia
-050 Môžem predĺžiť zmluvu
-051 Je to vaša posledná ponuka
-052 Mohli by sme sa stretnúť na pol ceste
-053 Mysli na dlhodobé výhody
-054 Znie to spravodlivo
-055 Platí
-056 Je to výhodné pre obe strany
-057 Prijímam návrhy
-058 Vyhovuje mi to
-059 Kde sú skúšobné kabíny
-060 Skúsme niečo nové
-061 Čo si mám dnes večer obliecť
-062 Je tu dress code
-063 Uprednostňujem voľnejšie oblečenie
-064 Túto košeľu treba vyžehliť
-065 Tá farba ti naozaj pristane
-066 Dnes vyzeráš veľmi elegantne
-067 Táto látka je veľmi mäkká
-068 Dá sa prať v práčke
-069 Tieto topánky sú veľmi pohodlné
-070 Obleč si bundu
-071 Vyhrň si rukávy
-072 Zapni zips na kabáte
-073 Všetko je upravené a čisté
-074 Pekne ladí s tvojou košeľou
-075 Kde je prepážka odbavenia
-076 Je let načas
-077 Môj let mešká
-078 Pripútajte sa, prosím
-079 Moja batožina sa stratila
-080 Uprednostňujem miesto pri uličke"""
-T = build(LANG, A, B)
+
+LANG, T = anchored(CODES, """
+how is work going=Bagaimana pekerjaannya|Bagaimana kerja|Công việc thế nào|Com va la feina|Kako ide posao|Ako ide práca
+how is the family=Bagaimana kabar keluarga|Apa khabar keluarga|Gia đình bạn thế nào|Com està la família|Kako je obitelj|Ako sa má rodina
+do you live nearby=Apakah kamu tinggal di dekat sini|Adakah anda tinggal berdekatan|Bạn sống gần đây à|Vius a prop|Živiš li u blizini|Bývaš nablízku
+how was the traffic today=Bagaimana lalu lintas hari ini|Bagaimana lalu lintas hari ini|Hôm nay giao thông thế nào|Com estava el trànsit avui|Kakav je bio promet danas|Aká bola dnes premávka
+have you been here before=Apakah kamu pernah ke sini sebelumnya|Pernahkah anda ke sini sebelum ini|Bạn đã từng đến đây chưa|Has vingut mai aquí||
+I know what you mean=Saya mengerti maksudmu|Saya faham maksud anda|Tôi hiểu ý bạn|Entenc què vols dir|Razumijem što misliš|Chápem, čo tým myslíš
+what is today's date=Tanggal berapa hari ini|Tarikh berapa hari ini|Hôm nay là ngày mấy|Quina data és avui|Koji je danas datum|Koľkého je dnes
+I will be right back=Saya segera kembali|Saya akan kembali sebentar lagi|Tôi quay lại ngay|Torno de seguida|Odmah se vraćam|Hneď som späť
+how long will it take=Berapa lama waktu yang dibutuhkan|Berapa lama ia akan mengambil masa|Sẽ mất bao lâu|Quant de temps tardarà|Koliko će to trajati|Ako dlho to bude trvať
+are you free tomorrow=Apakah kamu senggang besok|Adakah anda lapang esok|Ngày mai bạn rảnh không|Tens temps demà|Imaš li vremena sutra|Máš zajtra čas
+as soon as possible=Secepat mungkin|Secepat mungkin|Càng sớm càng tốt|Tan aviat com sigui possible|Što prije|Čo najskôr
+what day is it today=Hari apa sekarang|Hari apakah hari ini|Hôm nay là thứ mấy|Quin dia és avui|Koji je danas dan|Aký je dnes deň
+it is half past three=Sekarang pukul setengah empat|Sekarang pukul tiga setengah|Bây giờ là ba giờ rưỡi|Són dos quarts de quatre|Pola četiri je|Je pol štvrtej
+it takes about twenty minutes=Butuh sekitar dua puluh menit|Ia mengambil masa kira-kira dua puluh minit|Mất khoảng hai mươi phút|Triga uns vint minuts|Traje oko dvadeset minuta|Trvá to asi dvadsať minút
+what time does it open=Jam berapa buka|Pukul berapa ia dibuka|Mấy giờ mở cửa|A quina hora obre|U koliko sati otvara|O koľkej to otvára
+the day after tomorrow=Lusa|Lusa|Ngày kia|Demà passat|Prekosutra|Pozajtra
+a few days ago=Beberapa hari yang lalu|Beberapa hari lalu|Vài ngày trước|Fa uns dies|Prije nekoliko dana|Pred niekoľkými dňami
+in a couple of hours=Dalam beberapa jam|Dalam beberapa jam|Trong vài giờ nữa|D'aquí a un parell d'hores|Za par sati|O pár hodín
+it is a beautiful day=Hari yang indah|Hari yang indah|Một ngày đẹp trời|Fa un dia preciós|Lijep je dan|Je krásny deň
+it is boiling hot today=Hari ini panas sekali|Hari ini sangat panas|Hôm nay nóng như thiêu|Avui fa una calor abrasadora|Danas je vruće|Dnes je horúco na zalknutie
+it is freezing cold outside=Di luar dingin sekali|Di luar sangat sejuk|Bên ngoài lạnh buốt|Fora fa un fred glaçat|Vani je ledeno hladno|Vonku je ľadová zima
+it is pouring outside=Di luar hujan deras|Di luar hujan lebat|Bên ngoài mưa như trút|Fora plou a bots i barrals|Vani pljušti kiša|Vonku leje ako z krhly
+it is very windy today=Hari ini sangat berangin|Hari ini sangat berangin|Hôm nay gió rất to|Avui fa molt de vent|Danas je jako vjetrovito|Dnes veľmi fúka
+do not forget your umbrella=Jangan lupa payungmu|Jangan lupa payung anda|Đừng quên ô nhé|No oblidis el paraigua|Ne zaboravi kišobran|Nezabudni dáždnik
+it is sunny and warm=Cerah dan hangat|Cerah dan hangat|Trời nắng và ấm|Fa sol i calor|Sunčano je i toplo|Je slnečno a teplo
+it is a bit chilly=Agak sejuk|Agak dingin|Hơi se lạnh|Fa una mica de fresca|Malo je svježe|Je trochu chladno
+it is cloudy today=Hari ini berawan|Hari ini mendung|Hôm nay nhiều mây|Avui està ennuvolat|Danas je oblačno|Dnes je zamračené
+it is really humid today=Hari ini sangat lembap|Hari ini sangat lembap|Hôm nay rất ẩm|Avui hi ha molta humitat|Danas je jako vlažno|Dnes je veľká vlhkosť
+there is thick fog outside=Di luar berkabut tebal|Di luar berkabus tebal|Bên ngoài sương mù dày đặc|Fora hi ha una boira espessa|Vani je gusta magla|Vonku je hustá hmla
+it is snowing heavily=Salju turun lebat|Salji turun dengan lebat|Tuyết rơi dày|Neva molt|Jako snijeg pada|Husto sneží
+there is a storm coming=Badai akan datang|Ribut akan datang|Bão sắp đến|S'acosta una tempesta|Stiže oluja|Blíži sa búrka
+let us stay indoors today=Ayo tinggal di dalam hari ini|Mari kita berada di dalam hari ini|Hôm nay ở nhà nhé|Quedem-nos a casa avui|Ostanimo danas unutra|Ostaňme dnes doma
+could we get some water=Bolehkah kami minta air|Boleh kami minta air|Cho chúng tôi xin ít nước|Podríem tenir una mica d'aigua|Možemo li dobiti vode|Mohli by sme dostať vodu
+are you ready to order=Apakah Anda siap memesan|Adakah anda sudah bersedia untuk memesan|Quý khách sẵn sàng gọi món chưa|Esteu a punt per demanar|Jeste li spremni naručiti|Ste pripravení objednať
+can we split the bill=Bisakah kita bayar terpisah|Bolehkah kita bayar berasingan|Chúng tôi trả riêng được không|Podem dividir el compte|Možemo li platiti odvojeno|Môžeme platiť osobitne
+please close the window=Tolong tutup jendelanya|Tolong tutup tingkap|Làm ơn đóng cửa sổ|Tanca la finestra, si us plau|Zatvori prozor, molim|Zatvor okno, prosím
+are these vegetables organic=Apakah sayuran ini organik|Adakah sayur ini organik|Rau này có phải hữu cơ không|Aquestes verdures són ecològiques|Je li ovo povrće organsko|Je táto zelenina bio
+please set the table=Tolong siapkan meja|Tolong sediakan meja|Làm ơn dọn bàn ăn|Posa la taula, si us plau|Postavi stol, molim|Prestri stôl, prosím
+do you have vegetarian options=Apakah ada pilihan vegetarian|Adakah ada pilihan vegetarian|Có món chay không|Teniu opcions vegetarianes|Imate li vegetarijanskih jela|Máte vegetariánske jedlá
+this is out of stock=Ini sudah habis|Ini sudah habis|Món này hết hàng rồi|Això està esgotat|Ovo je rasprodano|Toto nie je na sklade
+where is the dairy aisle=Di mana bagian produk susu|Di mana bahagian produk tenusu|Quầy sữa ở đâu|On és la secció de làctics|Gdje je odjel mliječnih proizvoda|Kde je oddelenie mliečnych výrobkov
+check the expiration date=Periksa tanggal kedaluwarsa|Semak tarikh luput|Hãy kiểm tra hạn sử dụng|Comprova la data de caducitat|Provjeri rok trajanja|Skontroluj dátum spotreby
+is this fruit fresh=Apakah buah ini segar|Adakah buah ini segar|Trái cây này có tươi không|Aquesta fruita és fresca|Je li ovo voće svježe|Je toto ovocie čerstvé
+where is the bakery section=Di mana bagian roti|Di mana bahagian roti|Quầy bánh mì ở đâu|On és la secció de pa|Gdje je odjel pekarnice|Kde je pekáreň
+wash the fruit before eating=Cuci buah sebelum dimakan|Cuci buah sebelum makan|Rửa trái cây trước khi ăn|Renta la fruita abans de menjar-la|Operi voće prije jela|Umy ovocie pred jedlom
+how much does this cost=Berapa harga ini|Berapakah harga ini|Cái này giá bao nhiêu|Quant costa això|Koliko ovo košta|Koľko to stojí
+is there any discount=Apakah ada diskon|Adakah ada diskaun|Có giảm giá không|Hi ha algun descompte|Ima li popusta|Je nejaká zľava
+can I pay in cash=Bolehkah saya bayar tunai|Boleh saya bayar tunai|Tôi trả tiền mặt được không|Puc pagar en efectiu|Mogu li platiti gotovinom|Môžem zaplatiť v hotovosti
+what is your return policy=Bagaimana kebijakan pengembalian Anda|Apakah dasar pemulangan anda|Chính sách đổi trả của bạn thế nào|Quina és la vostra política de devolucions|Kakva je vaša politika povrata|Aké sú vaše podmienky vrátenia
+can I renew the contract=Bisakah saya memperpanjang kontrak|Boleh saya perbaharui kontrak|Tôi có thể gia hạn hợp đồng không|Puc renovar el contracte|Mogu li produljiti ugovor|Môžem predĺžiť zmluvu
+is that your final offer=Apakah itu penawaran terakhir Anda|Adakah itu tawaran terakhir anda|Đó có phải là đề nghị cuối cùng không|És aquesta la vostra última oferta|Je li to vaša konačna ponuda|Je to vaša posledná ponuka
+could you meet me halfway=Bisakah kita bertemu di tengah|Bolehkah kita bertemu di tengah|Chúng ta gặp nhau ở giữa được không|Ens podem trobar a mig camí|Možemo li se naći na pola puta|Mohli by sme sa stretnúť na pol ceste
+think about the long-term benefits=Pikirkan manfaat jangka panjang|Fikirkan faedah jangka panjang|Hãy nghĩ đến lợi ích lâu dài|Pensa en els beneficis a llarg termini|Razmisli o dugoročnim prednostima|Mysli na dlhodobé výhody
+that sounds fair to me=Kedengarannya adil|Kedengaran adil|Nghe có vẻ công bằng|Em sembla just|Zvuči pošteno|Znie to spravodlivo
+we have a deal=Sepakat|Setuju|Chốt nhé|Tracte fet|Dogovoreno|Platí
+it is a win-win situation=Ini situasi yang menguntungkan semua pihak|Ini keadaan yang menguntungkan kedua-dua pihak|Đây là tình huống đôi bên cùng có lợi|És una situació on tothom guanya|To je situacija u kojoj svi dobivaju|Je to výhodné pre obe strany
+I am open to suggestions=Saya terbuka untuk saran|Saya terbuka kepada cadangan|Tôi sẵn sàng nghe góp ý|Accepto suggeriments|Prihvaćam prijedloge|Prijímam návrhy
+that works for me=Itu cocok untuk saya|Itu sesuai dengan saya|Cách đó ổn với tôi|Em va bé|To mi odgovara|Vyhovuje mi to
+where are the fitting rooms=Di mana ruang ganti|Di mana bilik persalinan|Phòng thử đồ ở đâu|On són els emprovadors|Gdje su kabine za probu|Kde sú skúšobné kabíny
+let us try something new=Mari coba sesuatu yang baru|Mari cuba sesuatu yang baharu|Hãy thử điều gì đó mới|Provem alguna cosa nova|Probajmo nešto novo|Skúsme niečo nové
+what should I wear tonight=Apa yang sebaiknya dipakai malam ini|Apa yang patut dipakai malam ini|Tối nay nên mặc gì|Què em poso aquesta nit|Što da obučem večeras|Čo si mám dnes večer obliecť
+is there a dress code=Apakah ada aturan berpakaian|Adakah ada kod pakaian|Có quy định trang phục không|Hi ha codi de vestimenta|Postoji li dress code|Je tu dress code
+I prefer casual clothes=Saya lebih suka pakaian santai|Saya lebih suka pakaian santai|Tôi thích quần áo thoải mái|Prefereixo la roba informal|Više volim ležernu odjeću|Uprednostňujem voľnejšie oblečenie
+this shirt needs ironing=Kemeja ini perlu disetrika|Baju ini perlu digosok|Chiếc áo này cần ủi|Aquesta camisa necessita planxa|Ova košulja treba glačanje|Túto košeľu treba vyžehliť
+that color really suits you=Warna itu sangat cocok untukmu|Warna itu sangat sesuai dengan anda|Màu đó rất hợp với bạn|Aquest color et queda molt bé|Ta boja ti stvarno pristaje|Tá farba ti naozaj pristane
+you look really sharp today=Hari ini kamu tampak rapi sekali|Hari ini anda nampak kemas|Hôm nay bạn trông rất lịch sự|Avui et veig molt elegant|Danas izgledaš vrlo elegantno|Dnes vyzeráš veľmi elegantne
+this fabric feels very soft=Kain ini terasa sangat lembut|Kain ini terasa sangat lembut|Loại vải này rất mềm|Aquesta tela és molt suau|Ova tkanina je vrlo mekana|Táto látka je veľmi mäkká
+is it machine washable=Apakah bisa dicuci dengan mesin|Bolehkah dibasuh dengan mesin|Có giặt máy được không|Es pot rentar a màquina|Može li se prati u stroju|Dá sa prať v práčke
+these shoes are very comfortable=Sepatu ini sangat nyaman|Kasut ini sangat selesa|Đôi giày này rất êm|Aquestes sabates són molt còmodes|Ove cipele su vrlo udobne|Tieto topánky sú veľmi pohodlné
+put on your jacket=Pakai jaketmu|Pakai jaket anda|Mặc áo khoác vào|Posa't la jaqueta|Obuci jaknu|Obleč si bundu
+roll up your sleeves=Gulung lengan bajumu|Gulung lengan baju anda|Xắn tay áo lên|Arremanga't|Zasuči rukave|Vyhrň si rukávy
+zip up your coat=Tutup ritsleting mantelmu|Tarik zip kot anda|Kéo khóa áo khoác lên|Puja la cremallera de l'abric|Zakopčaj patentni zatvarač kaputa|Zapni zips na kabáte
+everything is neat and clean=Semuanya rapi dan bersih|Semuanya kemas dan bersih|Mọi thứ đều gọn gàng và sạch sẽ|Tot està ordenat i net|Sve je uredno i čisto|Všetko je upravené a čisté
+it matches your shirt nicely=Cocok sekali dengan kemejamu|Sesuai sekali dengan baju anda|Rất hợp với áo sơ mi của bạn|Combina molt bé amb la teva camisa|Lijepo ide uz tvoju košulju|Pekne ladí s tvojou košeľou
+where is the check-in counter=Di mana meja check-in|Di mana kaunter daftar masuk|Quầy làm thủ tục ở đâu|On és el taulell de facturació|Gdje je šalter za prijavu|Kde je prepážka odbavenia
+is the flight on time=Apakah penerbangan tepat waktu|Adakah penerbangan tepat pada masanya|Chuyến bay có đúng giờ không|El vol va a l'hora|Je li let na vrijeme|Je let načas
+my flight has been delayed=Penerbangan saya tertunda|Penerbangan saya tertunda|Chuyến bay của tôi bị hoãn|El meu vol s'ha endarrerit|Moj let kasni|Môj let mešká
+fasten your seatbelt, please=Tolong kencangkan sabuk pengaman|Sila pakai tali pinggang keselamatan|Xin hãy thắt dây an toàn|Cinturó posat, si us plau|Molim vas, vežite pojaseve|Pripútajte sa, prosím
+my luggage is missing=Bagasi saya hilang|Bagasi saya hilang|Hành lý của tôi bị thất lạc|El meu equipatge s'ha perdut|Moja prtljaga je nestala|Moja batožina sa stratila
+I prefer an aisle seat=Saya lebih suka kursi dekat lorong|Saya lebih suka tempat duduk tepi lorong|Tôi thích ghế gần lối đi|Prefereixo un seient de passadís|Više volim sjedalo do prolaza|Uprednostňujem miesto pri uličke
+""", build, A, B)

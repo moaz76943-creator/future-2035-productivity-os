@@ -1,727 +1,89 @@
-"""Phrases batch 132 (wave 5, slice 80:160): lt lv et af gl bs sq mk be. Index-checked; gender-neutral wording; blank = unsure."""
+"""Phrases batch 132 (wave 5, slice 80:160): lt lv et af gl bs sq mk be. Keyed by English; gender-neutral wording; blank = unsure."""
+from phrase_columns import anchored
 from w5 import build
 A, B = 80, 160
 CODES = ['lt', 'lv', 'et', 'af', 'gl', 'bs', 'sq', 'mk', 'be']
 SCRIPT = {'lt': 'Latn', 'lv': 'Latn', 'et': 'Latn', 'af': 'Latn', 'gl': 'Latn', 'bs': 'Latn', 'sq': 'Latn', 'mk': 'Cyrl', 'be': 'Cyrl'}
-LANG = {}
-LANG['lt'] = """001 Kaip sekasi darbe
-002 Kaip šeima
-003 Ar gyveni netoli
-004 Koks šiandien buvo eismas
-005 Ar esi čia buvęs anksčiau
-006 Suprantu, ką turi omenyje
-007 Kokia šiandien data
-008 Tuoj grįšiu
-009 Kiek tai užtruks
-010 Ar rytoj laisvas
-011 Kuo greičiau
-012 Kokia šiandien diena
-013 Pusė ketvirtos
-014 Tai užtrunka apie dvidešimt minučių
-015 Kada atidaroma
-016 Poryt
-017 Prieš kelias dienas
-018 Po poros valandų
-019 Graži diena
-020 Šiandien tvyro karštis
-021 Lauke labai šalta
-022 Lauke lyja kaip iš kibiro
-023 Šiandien labai vėjuota
-024 Nepamiršk skėčio
-025 Saulėta ir šilta
-026 Kiek vėsu
-027 Šiandien debesuota
-028 Šiandien labai drėgna
-029 Lauke tirštas rūkas
-030 Smarkiai sninga
-031 Artėja audra
-032 Pabūkime šiandien namie
-033 Ar galėtume gauti vandens
-034 Ar pasiruošę užsakyti
-035 Ar galime pasidalyti sąskaitą
-036 Prašau uždaryti langą
-037 Ar šios daržovės ekologiškos
-038 Prašau padengti stalą
-039 Ar turite vegetariškų patiekalų
-040 Šios prekės nebėra
-041 Kur pieno produktų skyrius
-042 Patikrink galiojimo laiką
-043 Ar šie vaisiai šviežūs
-044 Kur kepyklos skyrius
-045 Nuplauk vaisius prieš valgydamas
-046 Kiek tai kainuoja
-047 Ar yra nuolaida
-048 Ar galiu sumokėti grynaisiais
-049 Kokia jūsų grąžinimo tvarka
-050 Ar galiu pratęsti sutartį
-051 Ar tai jūsų galutinis pasiūlymas
-052 Ar galėtumėte nusileisti
-053 Pagalvok apie ilgalaikę naudą
-054 Man tai atrodo teisinga
-055 Susitarėme
-056 Tai abiem naudinga
-057 Esu atviras pasiūlymams
-058 Man tai tinka
-059 Kur matavimosi kabinos
-060 Išbandykime ką nors naujo
-061 Ką rengtis šį vakarą
-062 Ar yra aprangos kodas
-063 Man patinka laisvi drabužiai
-064 Šiuos marškinius reikia lyginti
-065 Ši spalva tau labai tinka
-066 Šiandien atrodai labai elegantiškai
-067 Šis audinys labai minkštas
-068 Ar galima skalbti mašinoje
-069 Šie batai labai patogūs
-070 Apsivilk švarką
-071 Atsiraitok rankoves
-072 Užsegk paltą
-073 Viskas tvarkinga ir švaru
-074 Tai gražiai dera prie marškinių
-075 Kur registracijos stalas
-076 Ar skrydis laiku
-077 Mano skrydis vėluoja
-078 Prašau užsisegti saugos diržą
-079 Dingo mano bagažas
-080 Man labiau patinka vieta prie praėjimo"""
-LANG['lv'] = """001 Kā klājas darbā
-002 Kā klājas ģimenei
-003 Vai dzīvo tuvu
-004 Kāda šodien bija satiksme
-005 Vai esi šeit bijis
-006 Es saprotu, ko tu domā
-007 Kāds šodien datums
-008 Drīz būšu atpakaļ
-009 Cik ilgs laiks nepieciešams
-010 Vai rīt esi brīvs
-011 Cik ātri vien iespējams
-012 Kāda šodien diena
-013 Ir pusčetri
-014 Tas aizņem apmēram divdesmit minūtes
-015 Cikos atver
-016 Parīt
-017 Pirms dažām dienām
-018 Pēc pāris stundām
-019 Skaista diena
-020 Šodien ir pārlieku karsts
-021 Ārā ir ļoti auksts
-022 Ārā līst kā ar spaiņiem
-023 Šodien ir ļoti vējains
-024 Neaizmirsti lietussargu
-025 Ir saulaini un silti
-026 Mazliet vēsi
-027 Šodien ir mākoņains
-028 Šodien ir ļoti mitrs
-029 Ārā ir bieza migla
-030 Spēcīgi snieg
-031 Tuvojas vētra
-032 Palieksim šodien mājās
-033 Vai varam saņemt ūdeni
-034 Vai esat gatavi pasūtīt
-035 Vai varam sadalīt rēķinu
-036 Lūdzu, aizver logu
-037 Vai šie dārzeņi ir bioloģiski
-038 Lūdzu, uzklāj galdu
-039 Vai ir veģetāri ēdieni
-040 Tā vairs nav pieejama
-041 Kur ir piena produktu nodaļa
-042 Pārbaudi derīguma termiņu
-043 Vai šie augļi ir svaigi
-044 Kur ir maizes nodaļa
-045 Nomazgā augļus pirms ēšanas
-046 Cik tas maksā
-047 Vai ir atlaide
-048 Vai varu maksāt skaidrā naudā
-049 Kāda ir jūsu atgriešanas kārtība
-050 Vai varu pagarināt līgumu
-051 Vai tas ir jūsu galīgais piedāvājums
-052 Vai varat mums pietuvoties
-053 Padomā par ilgtermiņa ieguvumiem
-054 Man tas šķiet godīgi
-055 Vienojāmies
-056 Tā ir abpusēji izdevīga situācija
-057 Esmu atvērts ieteikumiem
-058 Man tas der
-059 Kur ir pielaikošanas kabīnes
-060 Izmēģināsim ko jaunu
-061 Ko šovakar vilkt
-062 Vai ir apģērba prasības
-063 Man patīk ikdienišķas drēbes
-064 Šis krekls jāizgludina
-065 Šī krāsa tev ļoti piestāv
-066 Šodien izskaties ļoti elegants
-067 Šis audums ir ļoti mīksts
-068 Vai to var mazgāt veļasmašīnā
-069 Šie apavi ir ļoti ērti
-070 Uzvelc jaku
-071 Uzrullē piedurknes
-072 Aizvelc mēteļa rāvējslēdzēju
-073 Viss ir tīrs un kārtīgs
-074 Tas jauki saderas ar kreklu
-075 Kur ir reģistrācijas lete
-076 Vai lidojums ir laikā
-077 Mans lidojums ir aizkavēts
-078 Lūdzu, piesprādzējies
-079 Mana bagāža ir pazudusi
-080 Es labāk izvēlos vietu pie ejas"""
-LANG['et'] = """001 Kuidas tööl läheb
-002 Kuidas perel läheb
-003 Kas elad lähedal
-004 Milline oli täna liiklus
-005 Kas oled siin varem käinud
-006 Saan aru, mida sa mõtled
-007 Mis kuupäev täna on
-008 Tulen kohe tagasi
-009 Kui kaua see aega võtab
-010 Kas oled homme vaba
-011 Nii kiiresti kui võimalik
-012 Mis päev täna on
-013 Pool neli
-014 See võtab umbes kakskümmend minutit
-015 Mis kell see avatakse
-016 Ülehomme
-017 Mõni päev tagasi
-018 Paari tunni pärast
-019 Ilus päev
-020 Täna on lõõmavalt kuum
-021 Väljas on väga külm
-022 Väljas sajab kallab
-023 Täna on väga tuuline
-024 Ära unusta vihmavarju
-025 On päikeseline ja soe
-026 On veidi jahe
-027 Täna on pilvine
-028 Täna on väga niiske
-029 Väljas on paks udu
-030 Sajab tugevasti lund
-031 Tormi on tulemas
-032 Jääme täna sisse
-033 Kas saaksime vett
-034 Kas olete valmis tellima
-035 Kas saame arve pooleks jagada
-036 Palun sule aken
-037 Kas need köögiviljad on mahe
-038 Palun kata laud
-039 Kas teil on taimetoite
-040 See on otsas
-041 Kus on piimatoodete riiul
-042 Kontrolli kõlblikkusaega
-043 Kas see puuvili on värske
-044 Kus on pagariosakond
-045 Pese puuvili enne söömist ära
-046 Kui palju see maksab
-047 Kas on allahindlust
-048 Kas saan sularahas maksta
-049 Mis on teie tagastuspoliitika
-050 Kas saan lepingut pikendada
-051 Kas see on teie lõplik pakkumine
-052 Kas tuleksite meile vastu
-053 Mõtle pikaajalistele hüvedele
-054 See tundub mulle õiglane
-055 Meil on kokkulepe
-056 See on kahepoolselt kasulik
-057 Olen ettepanekutele avatud
-058 See sobib mulle
-059 Kus on proovikabiinid
-060 Proovime midagi uut
-061 Mida täna õhtul selga panna
-062 Kas on riietuskoodi
-063 Eelistan vabaaja riideid
-064 See särk vajab triikimist
-065 See värv sobib sulle väga
-066 Täna näed väga elegantne välja
-067 See kangas on väga pehme
-068 Kas seda võib masinas pesta
-069 Need kingad on väga mugavad
-070 Pane jope selga
-071 Keera varrukad üles
-072 Tõmba mantel kinni
-073 Kõik on korras ja puhas
-074 See sobib su särgiga kenasti
-075 Kus on registreerimisleti
-076 Kas lend on ajas
-077 Mu lend on hilinenud
-078 Palun kinnita turvavöö
-079 Mu pagas on kadunud
-080 Eelistan istet vahekäigu ääres"""
-LANG['af'] = """001 Hoe gaan dit by die werk
-002 Hoe is die gesin
-003 Woon jy naby
-004 Hoe was die verkeer vandag
-005 Was jy al hier
-006 Ek weet wat jy bedoel
-007 Wat is vandag se datum
-008 Ek is dadelik terug
-009 Hoe lank sal dit neem
-010 Is jy môre vry
-011 So gou as moontlik
-012 Watter dag is dit vandag
-013 Dit is halfvier
-014 Dit neem omtrent twintig minute
-015 Hoe laat maak dit oop
-016 Oormôre
-017 'n Paar dae gelede
-018 Oor 'n paar uur
-019 Dit is 'n pragtige dag
-020 Dit is vandag kokend warm
-021 Dit is yskoud buite
-022 Dit stort buite
-023 Dit is vandag baie winderig
-024 Moenie jou sambreel vergeet nie
-025 Dit is sonnig en warm
-026 Dit is 'n bietjie koel
-027 Dit is vandag bewolk
-028 Dit is vandag baie vogtig
-029 Daar is dik mis buite
-030 Dit sneeu swaar
-031 Daar kom 'n storm
-032 Kom ons bly vandag binne
-033 Kan ons water kry
-034 Is julle gereed om te bestel
-035 Kan ons die rekening verdeel
-036 Maak asseblief die venster toe
-037 Is hierdie groente organies
-038 Dek asseblief die tafel
-039 Het julle vegetariese opsies
-040 Dit is uit voorraad
-041 Waar is die suiwelgang
-042 Kyk na die vervaldatum
-043 Is hierdie vrugte vars
-044 Waar is die bakkery-afdeling
-045 Was die vrugte voor jy eet
-046 Hoeveel kos dit
-047 Is daar enige afslag
-048 Kan ek kontant betaal
-049 Wat is julle terugbetalingsbeleid
-050 Kan ek die kontrak hernu
-051 Is dit julle finale aanbod
-052 Kan julle ons halfpad ontmoet
-053 Dink aan die langtermynvoordele
-054 Dit klink vir my billik
-055 Ons het 'n ooreenkoms
-056 Dit is 'n wen-wen-situasie
-057 Ek is oop vir voorstelle
-058 Dit werk vir my
-059 Waar is die pasmaats
-060 Kom ons probeer iets nuuts
-061 Wat moet ek vanaand dra
-062 Is daar 'n kleredrag
-063 Ek verkies informele klere
-064 Hierdie hemp moet gestryk word
-065 Daardie kleur pas jou regtig
-066 Jy lyk vandag baie netjies
-067 Hierdie stof voel baie sag
-068 Kan dit in die wasmasjien gewas word
-069 Hierdie skoene is baie gemaklik
-070 Trek jou baadjie aan
-071 Rol jou moue op
-072 Trek jou jas se ritssluiter toe
-073 Alles is netjies en skoon
-074 Dit pas mooi by jou hemp
-075 Waar is die inklokkantoor
-076 Is die vlug betyds
-077 My vlug is vertraag
-078 Maak asseblief jou veiligheidsgordel vas
-079 My bagasie is weg
-080 Ek verkies 'n gangsitplek"""
-LANG['gl'] = """001 Como vai o traballo
-002 Como está a familia
-003 Vives preto
-004 Como estivo o tráfico hoxe
-005 Estiveches aquí antes
-006 Sei o que queres dicir
-007 Que data é hoxe
-008 Volvo agora mesmo
-009 Canto vai levar
-010 Estás libre mañá
-011 O antes posible
-012 Que día é hoxe
-013 Son as tres e media
-014 Leva uns vinte minutos
-015 A que hora abre
-016 Pasadomañá
-017 Hai uns días
-018 Dentro de un par de horas
-019 Fai un día precioso
-020 Hoxe fai unha calor abrasadora
-021 Fai un frío xeado fóra
-022 Está a chover a cántaros
-023 Hoxe fai moito vento
-024 Non esquezas o paraugas
-025 Fai sol e calor
-026 Fai un pouco de fresco
-027 Hoxe está nubrado
-028 Hoxe hai moita humidade
-029 Hai unha néboa espesa fóra
-030 Neva con forza
-031 Vén unha tormenta
-032 Quedemos hoxe na casa
-033 Poderiamos ter auga
-034 Estades listos para pedir
-035 Podemos dividir a conta
-036 Pecha a fiestra, por favor
-037 Son orgánicas estas verduras
-038 Pon a mesa, por favor
-039 Tedes opcións vexetarianas
-040 Está esgotado
-041 Onde está o corredor dos lácteos
-042 Comproba a data de caducidade
-043 Está fresca esta froita
-044 Onde está a sección da panadaría
-045 Lava a froita antes de comer
-046 Canto custa isto
-047 Hai algún desconto
-048 Podo pagar en efectivo
-049 Cal é a vosa política de devolucións
-050 Podo renovar o contrato
-051 É esa a vosa oferta final
-052 Poderiades achegarvos a nós
-053 Pensa nos beneficios a longo prazo
-054 Paréceme xusto
-055 Temos un trato
-056 É unha situación vantaxosa para todos
-057 Estou aberto a suxestións
-058 Iso convén
-059 Onde están os probadores
-060 Probemos algo novo
-061 Que me poño esta noite
-062 Hai código de vestimenta
-063 Prefiro a roupa informal
-064 Esta camisa precisa planchado
-065 Esa cor che queda moi ben
-066 Hoxe estás moi elegante
-067 Este tecido é moi suave
-068 Pódese lavar na lavadora
-069 Estes zapatos son moi cómodos
-070 Ponte a chaqueta
-071 Arremanga as mangas
-072 Pecha a cremalleira do abrigo
-073 Todo está ordenado e limpo
-074 Combina moi ben coa túa camisa
-075 Onde está o mostrador de facturación
-076 Vai o voo a tempo
-077 O meu voo sufriu un atraso
-078 Abróchate o cinto, por favor
-079 A miña equipaxe desapareceu
-080 Prefiro un asento de corredor"""
-LANG['bs'] = """001 Kako ide posao
-002 Kako je porodica
-003 Živiš li u blizini
-004 Kakav je bio saobraćaj danas
-005 Jesi li već bio ovdje
-006 Znam šta misliš
-007 Koji je danas datum
-008 Odmah se vraćam
-009 Koliko će trajati
-010 Jesi li slobodan sutra
-011 Što prije
-012 Koji je danas dan
-013 Pola četiri je
-014 Traje otprilike dvadeset minuta
-015 U koliko sati otvara
-016 Prekosutra
-017 Prije nekoliko dana
-018 Za nekoliko sati
-019 Lijep je dan
-020 Danas je užasno vruće
-021 Vani je ledeno
-022 Vani lije kao iz kabla
-023 Danas je veoma vjetrovito
-024 Ne zaboravi kišobran
-025 Sunčano je i toplo
-026 Malo je hladno
-027 Danas je oblačno
-028 Danas je veoma vlažno
-029 Vani je gusta magla
-030 Jako sniježi
-031 Dolazi oluja
-032 Ostanimo danas unutra
-033 Možemo li dobiti vode
-034 Jeste li spremni naručiti
-035 Možemo li podijeliti račun
-036 Molim zatvori prozor
-037 Je li ovo povrće organsko
-038 Molim postavi sto
-039 Imate li vegetarijanskih opcija
-040 Ovog nema na zalihama
-041 Gdje je odjel mliječnih proizvoda
-042 Provjeri rok trajanja
-043 Je li ovo voće svježe
-044 Gdje je odjel pekare
-045 Operi voće prije jela
-046 Koliko ovo košta
-047 Ima li popusta
-048 Mogu li platiti gotovinom
-049 Kakva je vaša politika povrata
-050 Mogu li produžiti ugovor
-051 Je li to vaša konačna ponuda
-052 Možete li nam izaći ususret
-053 Razmisli o dugoročnim koristima
-054 To mi zvuči pošteno
-055 Imamo dogovor
-056 To je situacija u kojoj svi dobivaju
-057 Otvoren sam za prijedloge
-058 To mi odgovara
-059 Gdje su kabine za presvlačenje
-060 Probajmo nešto novo
-061 Šta obući večeras
-062 Ima li dress code
-063 Više volim opuštenu odjeću
-064 Ova košulja treba peglanje
-065 Ta boja ti zaista pristaje
-066 Danas izgledaš veoma elegantno
-067 Ova tkanina je veoma mekana
-068 Može li se prati u mašini
-069 Ove cipele su veoma udobne
-070 Obuci jaknu
-071 Zavrni rukave
-072 Zakopčaj kaput
-073 Sve je uredno i čisto
-074 Lijepo ide uz tvoju košulju
-075 Gdje je šalter za prijavu
-076 Je li let na vrijeme
-077 Moj let kasni
-078 Molim zakopčaj sigurnosni pojas
-079 Moj prtljag je nestao
-080 Više volim sjedište do prolaza"""
-LANG['sq'] = """001 Si po shkon puna
-002 Si është familja
-003 A banon afër
-004 Si ishte trafiku sot
-005 A ke qenë këtu më parë
-006 E di çfarë dëshiron të thuash
-007 Cila është data e sotme
-008 Kthehem menjëherë
-009 Sa do të zgjasë
-010 A je i lirë nesër
-011 Sa më shpejt të jetë e mundur
-012 Çfarë dite është sot
-013 Është tre e gjysmë
-014 Zgjat rreth njëzet minuta
-015 Në ç'orë hapet
-016 Pasnesër
-017 Para disa ditësh
-018 Pas disa orësh
-019 Është një ditë e bukur
-020 Sot është nxehtë përvëluese
-021 Jashtë është ftohtë akull
-022 Jashtë po bie shi me shtëllunga
-023 Sot ka shumë erë
-024 Mos harro çadrën
-025 Është diell dhe ngrohtë
-026 Është pak freskët
-027 Sot është me re
-028 Sot është shumë lagësht
-029 Jashtë ka mjegull të dendur
-030 Po bie borë e dendur
-031 Po vjen një stuhi
-032 Të qëndrojmë brenda sot
-033 A mund të kemi ujë
-034 A jeni gati të porosisni
-035 A mund ta ndajmë faturën
-036 Ju lutem, mbyll dritaren
-037 A janë organike këto perime
-038 Ju lutem, shtro tavolinën
-039 A keni opsione vegjetariane
-040 Kjo ka mbaruar
-041 Ku është korsia e qumështit
-042 Kontrollo datën e skadimit
-043 A janë të freskëta këto fruta
-044 Ku është seksioni i furrës
-045 Lani frutat para se t'i hani
-046 Sa kushton kjo
-047 A ka ulje çmimi
-048 A mund të paguaj me kesh
-049 Cila është politika juaj e kthimit
-050 A mund ta rinovoj kontratën
-051 A është ky oferta juaj përfundimtare
-052 A mund të na dilni përpara
-053 Mendo për përfitimet afatgjata
-054 Kjo më duket e drejtë
-055 Kemi një marrëveshje
-056 Është situatë ku fitojmë të gjithë
-057 Jam i hapur ndaj sugjerimeve
-058 Kjo më përshtatet
-059 Ku janë kabinat e provës
-060 Të provojmë diçka të re
-061 Çfarë të vishem sonte
-062 A ka kod veshjeje
-063 Preferoj rrobat e rastit
-064 Kjo këmishë duhet hekurosur
-065 Ajo ngjyrë të shkon shumë
-066 Sot dukesh shumë elegant
-067 Ky stof është shumë i butë
-068 A lahet në lavatriçe
-069 Këto këpucë janë shumë të rehatshme
-070 Vish xhaketën
-071 Mblidh mëngët
-072 Mbylle zinxhirin e palltos
-073 Gjithçka është e rregullt dhe e pastër
-074 Shkon bukur me këmishën tënde
-075 Ku është banaka e regjistrimit
-076 A është fluturimi në kohë
-077 Fluturimi im ka vonuar
-078 Ju lutem, lidhni rripin e sigurisë
-079 Bagazhi im ka humbur
-080 Preferoj një vend pranë korridorit"""
-LANG['mk'] = """001 Како оди работата
-002 Како е семејството
-003 Дали живееш блиску
-004 Каков беше сообраќајот денес
-005 Дали си веќе бил овде
-006 Знам што мислиш
-007 Кој датум е денес
-008 Веднаш се враќам
-009 Колку ќе трае
-010 Дали си слободен утре
-011 Што поскоро
-012 Кој ден е денес
-013 Три и половина е
-014 Трае околу дваесет минути
-015 Во колку часот отвора
-016 Задутре
-017 Пред неколку дена
-018 За неколку часа
-019 Убав ден
-020 Денес е врело
-021 Надвор е ледено
-022 Надвор врне како из кофа
-023 Денес многу дува ветер
-024 Не го заборавај чадорот
-025 Сончево е и топло
-026 Малку е ладно
-027 Денес е облачно
-028 Денес е многу влажно
-029 Надвор има густа магла
-030 Силно врне снег
-031 Доаѓа бура
-032 Да останеме внатре денес
-033 Можеме ли да добиеме вода
-034 Дали сте подготвени да нарачате
-035 Можеме ли да ја поделиме сметката
-036 Те молам, затвори го прозорецот
-037 Дали овие зеленчуци се органски
-038 Те молам, постави ја масата
-039 Имате ли вегетаријански опции
-040 Ова го нема на залиха
-041 Каде е делот за млечни производи
-042 Провери го рокот на траење
-043 Дали ова овошје е свежо
-044 Каде е пекарата
-045 Измиј го овошјето пред јадење
-046 Колку чини ова
-047 Има ли попуст
-048 Можам ли да платам во готово
-049 Каква е вашата политика за враќање
-050 Можам ли да го обновам договорот
-051 Дали ова е вашата конечна понуда
-052 Можете ли да ни излезете во пресрет
-053 Размисли за долгорочните придобивки
-054 Ми звучи праведно
-055 Имаме договор
-056 Тоа е ситуација во која сите добиваат
-057 Отворен сум за предлози
-058 Ми одговара
-059 Каде се кабините за пробување
-060 Да пробаме нешто ново
-061 Што да облечам вечерва
-062 Има ли кодекс за облекување
-063 Претпочитам неформална облека
-064 Оваа кошула треба да се пегла
-065 Таа боја навистина ти пристојува
-066 Денес изгледаш многу елегантно
-067 Оваа ткаенина е многу мека
-068 Може ли да се пере во машина
-069 Овие чевли се многу удобни
-070 Облечи ја јакната
-071 Засучи ги ракавите
-072 Затвори го палтото
-073 Сѐ е уредно и чисто
-074 Убаво се комбинира со твојата кошула
-075 Каде е шалтерот за пријавување
-076 Дали летот е на време
-077 Мојот лет доцни
-078 Те молам, врзи го појасот
-079 Мојот багаж исчезна
-080 Претпочитам седиште до премин"""
-LANG['be'] = """001 Як ідзе праца
-002 Як сям'я
-003 Ці жывеш побач
-004 Якім быў сёння рух
-005 Ці быў ты тут раней
-006 Я ведаю, што ты маеш на ўвазе
-007 Якое сёння чысло
-008 Хутка вярнуся
-009 Колькі гэта зойме
-010 Ці вольны ты заўтра
-011 Як мага хутчэй
-012 Які сёння дзень
-013 Палова чацвёртай
-014 Гэта займае каля дваццаці хвілін
-015 Калі адчыняецца
-016 Паслязаўтра
-017 Некалькі дзён таму
-018 Праз пару гадзін
-019 Цудоўны дзень
-020 Сёння вельмі горача
-021 На вуліцы вельмі холадна
-022 На вуліцы льё як з вядра
-023 Сёння вельмі ветрана
-024 Не забудзь парасон
-025 Сонечна і цёпла
-026 Крыху прахалодна
-027 Сёння воблачна
-028 Сёння вельмі вільготна
-029 На вуліцы густы туман
-030 Моцна ідзе снег
-031 Набліжаецца навальніца
-032 Давай застанемся дома
-033 Ці можна вады
-034 Ці гатовыя вы зрабіць заказ
-035 Ці можна падзяліць рахунак
-036 Калі ласка, зачыні акно
-037 Ці арганічная гэтая гародніна
-038 Калі ласка, накрый стол
-039 Ці ёсць вегетарыянскія стравы
-040 Гэтага няма ў наяўнасці
-041 Дзе аддзел малочных прадуктаў
-042 Праверы тэрмін прыдатнасці
-043 Ці свежая гэтая садавіна
-044 Дзе аддзел пякарні
-045 Вымый садавіну перад ядой
-046 Колькі гэта каштуе
-047 Ці ёсць зніжка
-048 Ці магу заплаціць наяўнымі
-049 Якая ваша палітыка вяртання
-050 Ці магу прадоўжыць дагавор
-051 Ці гэта ваша канчатковая прапанова
-052 Ці можаце пайсці нам насустрач
-053 Падумай пра доўгатэрміновую карысць
-054 Гэта здаецца справядлівым
-055 Мы дамовіліся
-056 Гэта выгадная сітуацыя для ўсіх
-057 Я адкрыты для прапаноў
-058 Мне гэта падыходзіць
-059 Дзе кабіны для прымеркі
-060 Паспрабуем нешта новае
-061 Што апрануць сёння ўвечары
-062 Ці ёсць дрэс-код
-063 Я аддаю перавагу штодзённай вопратцы
-064 Гэтую кашулю трэба прасаваць
-065 Гэты колер вельмі табе пасуе
-066 Сёння ты выглядаеш вельмі элегантна
-067 Гэтая тканіна вельмі мяккая
-068 Ці можна мыць у машыне
-069 Гэтыя чаравікі вельмі зручныя
-070 Апрані куртку
-071 Засучы рукавы
-072 Зашпілі паліто
-073 Усё ахайна і чыста
-074 Гэта прыгожа пасуе да тваёй кашулі
-075 Дзе стойка рэгістрацыі
-076 Ці рэйс па раскладзе
-077 Мой рэйс затрымліваецца
-078 Калі ласка, прышпіліся
-079 Мой багаж прапаў
-080 Я аддаю перавагу месца каля праходу"""
-T = build(LANG, A, B)
+
+LANG, T = anchored(CODES, """
+how is work going=Kaip sekasi darbe|Kā klājas darbā|Kuidas tööl läheb|Hoe gaan dit by die werk|Como vai o traballo|Kako ide posao|Si po shkon puna|Како оди работата|Як ідзе праца
+how is the family=Kaip šeima|Kā klājas ģimenei|Kuidas perel läheb|Hoe is die gesin|Como está a familia|Kako je porodica|Si është familja|Како е семејството|Як сям'я
+do you live nearby=Ar gyveni netoli|Vai dzīvo tuvu|Kas elad lähedal|Woon jy naby|Vives preto|Živiš li u blizini|A banon afër|Дали живееш блиску|Ці жывеш побач
+how was the traffic today=Koks šiandien buvo eismas|Kāda šodien bija satiksme|Milline oli täna liiklus|Hoe was die verkeer vandag|Como estivo o tráfico hoxe|Kakav je bio saobraćaj danas|Si ishte trafiku sot|Каков беше сообраќајот денес|Якім быў сёння рух
+have you been here before=Ar esi čia buvęs anksčiau|Vai esi šeit bijis|Kas oled siin varem käinud|Was jy al hier|Estiveches aquí antes|Jesi li već bio ovdje|A ke qenë këtu më parë|Дали си веќе бил овде|Ці быў ты тут раней
+I know what you mean=Suprantu, ką turi omenyje|Es saprotu, ko tu domā|Saan aru, mida sa mõtled|Ek weet wat jy bedoel|Sei o que queres dicir|Znam šta misliš|E di çfarë dëshiron të thuash|Знам што мислиш|Я ведаю, што ты маеш на ўвазе
+what is today's date=Kokia šiandien data|Kāds šodien datums|Mis kuupäev täna on|Wat is vandag se datum|Que data é hoxe|Koji je danas datum|Cila është data e sotme|Кој датум е денес|Якое сёння чысло
+I will be right back=Tuoj grįšiu|Drīz būšu atpakaļ|Tulen kohe tagasi|Ek is dadelik terug|Volvo agora mesmo|Odmah se vraćam|Kthehem menjëherë|Веднаш се враќам|Хутка вярнуся
+how long will it take=Kiek tai užtruks|Cik ilgs laiks nepieciešams|Kui kaua see aega võtab|Hoe lank sal dit neem|Canto vai levar|Koliko će trajati|Sa do të zgjasë|Колку ќе трае|Колькі гэта зойме
+are you free tomorrow=Ar rytoj laisvas|Vai rīt esi brīvs|Kas oled homme vaba|Is jy môre vry|Estás libre mañá|Jesi li slobodan sutra|A je i lirë nesër|Дали си слободен утре|Ці вольны ты заўтра
+as soon as possible=Kuo greičiau|Cik ātri vien iespējams|Nii kiiresti kui võimalik|So gou as moontlik|O antes posible|Što prije|Sa më shpejt të jetë e mundur|Што поскоро|Як мага хутчэй
+what day is it today=Kokia šiandien diena|Kāda šodien diena|Mis päev täna on|Watter dag is dit vandag|Que día é hoxe|Koji je danas dan|Çfarë dite është sot|Кој ден е денес|Які сёння дзень
+it is half past three=Pusė ketvirtos|Ir pusčetri|Pool neli|Dit is halfvier|Son as tres e media|Pola četiri je|Është tre e gjysmë|Три и половина е|Палова чацвёртай
+it takes about twenty minutes=Tai užtrunka apie dvidešimt minučių|Tas aizņem apmēram divdesmit minūtes|See võtab umbes kakskümmend minutit|Dit neem omtrent twintig minute|Leva uns vinte minutos|Traje otprilike dvadeset minuta|Zgjat rreth njëzet minuta|Трае околу дваесет минути|Гэта займае каля дваццаці хвілін
+what time does it open=Kada atidaroma|Cikos atver|Mis kell see avatakse|Hoe laat maak dit oop|A que hora abre|U koliko sati otvara|Në ç'orë hapet|Во колку часот отвора|Калі адчыняецца
+the day after tomorrow=Poryt|Parīt|Ülehomme|Oormôre|Pasadomañá|Prekosutra|Pasnesër|Задутре|Паслязаўтра
+a few days ago=Prieš kelias dienas|Pirms dažām dienām|Mõni päev tagasi|'n Paar dae gelede|Hai uns días|Prije nekoliko dana|Para disa ditësh|Пред неколку дена|Некалькі дзён таму
+in a couple of hours=Po poros valandų|Pēc pāris stundām|Paari tunni pärast|Oor 'n paar uur|Dentro de un par de horas|Za nekoliko sati|Pas disa orësh|За неколку часа|Праз пару гадзін
+it is a beautiful day=Graži diena|Skaista diena|Ilus päev|Dit is 'n pragtige dag|Fai un día precioso|Lijep je dan|Është një ditë e bukur|Убав ден|Цудоўны дзень
+it is boiling hot today=Šiandien tvyro karštis|Šodien ir pārlieku karsts|Täna on lõõmavalt kuum|Dit is vandag kokend warm|Hoxe fai unha calor abrasadora|Danas je užasno vruće|Sot është nxehtë përvëluese|Денес е врело|Сёння вельмі горача
+it is freezing cold outside=Lauke labai šalta|Ārā ir ļoti auksts|Väljas on väga külm|Dit is yskoud buite|Fai un frío xeado fóra|Vani je ledeno|Jashtë është ftohtë akull|Надвор е ледено|На вуліцы вельмі холадна
+it is pouring outside=Lauke lyja kaip iš kibiro|Ārā līst kā ar spaiņiem|Väljas sajab kallab|Dit stort buite|Está a chover a cántaros|Vani lije kao iz kabla|Jashtë po bie shi me shtëllunga|Надвор врне како из кофа|На вуліцы льё як з вядра
+it is very windy today=Šiandien labai vėjuota|Šodien ir ļoti vējains|Täna on väga tuuline|Dit is vandag baie winderig|Hoxe fai moito vento|Danas je veoma vjetrovito|Sot ka shumë erë|Денес многу дува ветер|Сёння вельмі ветрана
+do not forget your umbrella=Nepamiršk skėčio|Neaizmirsti lietussargu|Ära unusta vihmavarju|Moenie jou sambreel vergeet nie|Non esquezas o paraugas|Ne zaboravi kišobran|Mos harro çadrën|Не го заборавај чадорот|Не забудзь парасон
+it is sunny and warm=Saulėta ir šilta|Ir saulaini un silti|On päikeseline ja soe|Dit is sonnig en warm|Fai sol e calor|Sunčano je i toplo|Është diell dhe ngrohtë|Сончево е и топло|Сонечна і цёпла
+it is a bit chilly=Kiek vėsu|Mazliet vēsi|On veidi jahe|Dit is 'n bietjie koel|Fai un pouco de fresco|Malo je hladno|Është pak freskët|Малку е ладно|Крыху прахалодна
+it is cloudy today=Šiandien debesuota|Šodien ir mākoņains|Täna on pilvine|Dit is vandag bewolk|Hoxe está nubrado|Danas je oblačno|Sot është me re|Денес е облачно|Сёння воблачна
+it is really humid today=Šiandien labai drėgna|Šodien ir ļoti mitrs|Täna on väga niiske|Dit is vandag baie vogtig|Hoxe hai moita humidade|Danas je veoma vlažno|Sot është shumë lagësht|Денес е многу влажно|Сёння вельмі вільготна
+there is thick fog outside=Lauke tirštas rūkas|Ārā ir bieza migla|Väljas on paks udu|Daar is dik mis buite|Hai unha néboa espesa fóra|Vani je gusta magla|Jashtë ka mjegull të dendur|Надвор има густа магла|На вуліцы густы туман
+it is snowing heavily=Smarkiai sninga|Spēcīgi snieg|Sajab tugevasti lund|Dit sneeu swaar|Neva con forza|Jako sniježi|Po bie borë e dendur|Силно врне снег|Моцна ідзе снег
+there is a storm coming=Artėja audra|Tuvojas vētra|Tormi on tulemas|Daar kom 'n storm|Vén unha tormenta|Dolazi oluja|Po vjen një stuhi|Доаѓа бура|Набліжаецца навальніца
+let us stay indoors today=Pabūkime šiandien namie|Palieksim šodien mājās|Jääme täna sisse|Kom ons bly vandag binne|Quedemos hoxe na casa|Ostanimo danas unutra|Të qëndrojmë brenda sot|Да останеме внатре денес|Давай застанемся дома
+could we get some water=Ar galėtume gauti vandens|Vai varam saņemt ūdeni|Kas saaksime vett|Kan ons water kry|Poderiamos ter auga|Možemo li dobiti vode|A mund të kemi ujë|Можеме ли да добиеме вода|Ці можна вады
+are you ready to order=Ar pasiruošę užsakyti|Vai esat gatavi pasūtīt|Kas olete valmis tellima|Is julle gereed om te bestel|Estades listos para pedir|Jeste li spremni naručiti|A jeni gati të porosisni|Дали сте подготвени да нарачате|Ці гатовыя вы зрабіць заказ
+can we split the bill=Ar galime pasidalyti sąskaitą|Vai varam sadalīt rēķinu|Kas saame arve pooleks jagada|Kan ons die rekening verdeel|Podemos dividir a conta|Možemo li podijeliti račun|A mund ta ndajmë faturën|Можеме ли да ја поделиме сметката|Ці можна падзяліць рахунак
+please close the window=Prašau uždaryti langą|Lūdzu, aizver logu|Palun sule aken|Maak asseblief die venster toe|Pecha a fiestra, por favor|Molim zatvori prozor|Ju lutem, mbyll dritaren|Те молам, затвори го прозорецот|Калі ласка, зачыні акно
+are these vegetables organic=Ar šios daržovės ekologiškos|Vai šie dārzeņi ir bioloģiski|Kas need köögiviljad on mahe|Is hierdie groente organies|Son orgánicas estas verduras|Je li ovo povrće organsko|A janë organike këto perime|Дали овие зеленчуци се органски|Ці арганічная гэтая гародніна
+please set the table=Prašau padengti stalą|Lūdzu, uzklāj galdu|Palun kata laud|Dek asseblief die tafel|Pon a mesa, por favor|Molim postavi sto|Ju lutem, shtro tavolinën|Те молам, постави ја масата|Калі ласка, накрый стол
+do you have vegetarian options=Ar turite vegetariškų patiekalų|Vai ir veģetāri ēdieni|Kas teil on taimetoite|Het julle vegetariese opsies|Tedes opcións vexetarianas|Imate li vegetarijanskih opcija|A keni opsione vegjetariane|Имате ли вегетаријански опции|Ці ёсць вегетарыянскія стравы
+this is out of stock=Šios prekės nebėra|Tā vairs nav pieejama|See on otsas|Dit is uit voorraad|Está esgotado|Ovog nema na zalihama|Kjo ka mbaruar|Ова го нема на залиха|Гэтага няма ў наяўнасці
+where is the dairy aisle=Kur pieno produktų skyrius|Kur ir piena produktu nodaļa|Kus on piimatoodete riiul|Waar is die suiwelgang|Onde está o corredor dos lácteos|Gdje je odjel mliječnih proizvoda|Ku është korsia e qumështit|Каде е делот за млечни производи|Дзе аддзел малочных прадуктаў
+check the expiration date=Patikrink galiojimo laiką|Pārbaudi derīguma termiņu|Kontrolli kõlblikkusaega|Kyk na die vervaldatum|Comproba a data de caducidade|Provjeri rok trajanja|Kontrollo datën e skadimit|Провери го рокот на траење|Праверы тэрмін прыдатнасці
+is this fruit fresh=Ar šie vaisiai šviežūs|Vai šie augļi ir svaigi|Kas see puuvili on värske|Is hierdie vrugte vars|Está fresca esta froita|Je li ovo voće svježe|A janë të freskëta këto fruta|Дали ова овошје е свежо|Ці свежая гэтая садавіна
+where is the bakery section=Kur kepyklos skyrius|Kur ir maizes nodaļa|Kus on pagariosakond|Waar is die bakkery-afdeling|Onde está a sección da panadaría|Gdje je odjel pekare|Ku është seksioni i furrës|Каде е пекарата|Дзе аддзел пякарні
+wash the fruit before eating=Nuplauk vaisius prieš valgydamas|Nomazgā augļus pirms ēšanas|Pese puuvili enne söömist ära|Was die vrugte voor jy eet|Lava a froita antes de comer|Operi voće prije jela|Lani frutat para se t'i hani|Измиј го овошјето пред јадење|Вымый садавіну перад ядой
+how much does this cost=Kiek tai kainuoja|Cik tas maksā|Kui palju see maksab|Hoeveel kos dit|Canto custa isto|Koliko ovo košta|Sa kushton kjo|Колку чини ова|Колькі гэта каштуе
+is there any discount=Ar yra nuolaida|Vai ir atlaide|Kas on allahindlust|Is daar enige afslag|Hai algún desconto|Ima li popusta|A ka ulje çmimi|Има ли попуст|Ці ёсць зніжка
+can I pay in cash=Ar galiu sumokėti grynaisiais|Vai varu maksāt skaidrā naudā|Kas saan sularahas maksta|Kan ek kontant betaal|Podo pagar en efectivo|Mogu li platiti gotovinom|A mund të paguaj me kesh|Можам ли да платам во готово|Ці магу заплаціць наяўнымі
+what is your return policy=Kokia jūsų grąžinimo tvarka|Kāda ir jūsu atgriešanas kārtība|Mis on teie tagastuspoliitika|Wat is julle terugbetalingsbeleid|Cal é a vosa política de devolucións|Kakva je vaša politika povrata|Cila është politika juaj e kthimit|Каква е вашата политика за враќање|Якая ваша палітыка вяртання
+can I renew the contract=Ar galiu pratęsti sutartį|Vai varu pagarināt līgumu|Kas saan lepingut pikendada|Kan ek die kontrak hernu|Podo renovar o contrato|Mogu li produžiti ugovor|A mund ta rinovoj kontratën|Можам ли да го обновам договорот|Ці магу прадоўжыць дагавор
+is that your final offer=Ar tai jūsų galutinis pasiūlymas|Vai tas ir jūsu galīgais piedāvājums|Kas see on teie lõplik pakkumine|Is dit julle finale aanbod|É esa a vosa oferta final|Je li to vaša konačna ponuda|A është ky oferta juaj përfundimtare|Дали ова е вашата конечна понуда|Ці гэта ваша канчатковая прапанова
+could you meet me halfway=Ar galėtumėte nusileisti|Vai varat mums pietuvoties|Kas tuleksite meile vastu|Kan julle ons halfpad ontmoet|Poderiades achegarvos a nós|Možete li nam izaći ususret|A mund të na dilni përpara|Можете ли да ни излезете во пресрет|Ці можаце пайсці нам насустрач
+think about the long-term benefits=Pagalvok apie ilgalaikę naudą|Padomā par ilgtermiņa ieguvumiem|Mõtle pikaajalistele hüvedele|Dink aan die langtermynvoordele|Pensa nos beneficios a longo prazo|Razmisli o dugoročnim koristima|Mendo për përfitimet afatgjata|Размисли за долгорочните придобивки|Падумай пра доўгатэрміновую карысць
+that sounds fair to me=Man tai atrodo teisinga|Man tas šķiet godīgi|See tundub mulle õiglane|Dit klink vir my billik|Paréceme xusto|To mi zvuči pošteno|Kjo më duket e drejtë|Ми звучи праведно|Гэта здаецца справядлівым
+we have a deal=Susitarėme|Vienojāmies|Meil on kokkulepe|Ons het 'n ooreenkoms|Temos un trato|Imamo dogovor|Kemi një marrëveshje|Имаме договор|Мы дамовіліся
+it is a win-win situation=Tai abiem naudinga|Tā ir abpusēji izdevīga situācija|See on kahepoolselt kasulik|Dit is 'n wen-wen-situasie|É unha situación vantaxosa para todos|To je situacija u kojoj svi dobivaju|Është situatë ku fitojmë të gjithë|Тоа е ситуација во која сите добиваат|Гэта выгадная сітуацыя для ўсіх
+I am open to suggestions=Esu atviras pasiūlymams|Esmu atvērts ieteikumiem|Olen ettepanekutele avatud|Ek is oop vir voorstelle|Estou aberto a suxestións|Otvoren sam za prijedloge|Jam i hapur ndaj sugjerimeve|Отворен сум за предлози|Я адкрыты для прапаноў
+that works for me=Man tai tinka|Man tas der|See sobib mulle|Dit werk vir my|Iso convén|To mi odgovara|Kjo më përshtatet|Ми одговара|Мне гэта падыходзіць
+where are the fitting rooms=Kur matavimosi kabinos|Kur ir pielaikošanas kabīnes|Kus on proovikabiinid|Waar is die pasmaats|Onde están os probadores|Gdje su kabine za presvlačenje|Ku janë kabinat e provës|Каде се кабините за пробување|Дзе кабіны для прымеркі
+let us try something new=Išbandykime ką nors naujo|Izmēģināsim ko jaunu|Proovime midagi uut|Kom ons probeer iets nuuts|Probemos algo novo|Probajmo nešto novo|Të provojmë diçka të re|Да пробаме нешто ново|Паспрабуем нешта новае
+what should I wear tonight=Ką rengtis šį vakarą|Ko šovakar vilkt|Mida täna õhtul selga panna|Wat moet ek vanaand dra|Que me poño esta noite|Šta obući večeras|Çfarë të vishem sonte|Што да облечам вечерва|Што апрануць сёння ўвечары
+is there a dress code=Ar yra aprangos kodas|Vai ir apģērba prasības|Kas on riietuskoodi|Is daar 'n kleredrag|Hai código de vestimenta|Ima li dress code|A ka kod veshjeje|Има ли кодекс за облекување|Ці ёсць дрэс-код
+I prefer casual clothes=Man patinka laisvi drabužiai|Man patīk ikdienišķas drēbes|Eelistan vabaaja riideid|Ek verkies informele klere|Prefiro a roupa informal|Više volim opuštenu odjeću|Preferoj rrobat e rastit|Претпочитам неформална облека|Я аддаю перавагу штодзённай вопратцы
+this shirt needs ironing=Šiuos marškinius reikia lyginti|Šis krekls jāizgludina|See särk vajab triikimist|Hierdie hemp moet gestryk word|Esta camisa precisa planchado|Ova košulja treba peglanje|Kjo këmishë duhet hekurosur|Оваа кошула треба да се пегла|Гэтую кашулю трэба прасаваць
+that color really suits you=Ši spalva tau labai tinka|Šī krāsa tev ļoti piestāv|See värv sobib sulle väga|Daardie kleur pas jou regtig|Esa cor che queda moi ben|Ta boja ti zaista pristaje|Ajo ngjyrë të shkon shumë|Таа боја навистина ти пристојува|Гэты колер вельмі табе пасуе
+you look really sharp today=Šiandien atrodai labai elegantiškai|Šodien izskaties ļoti elegants|Täna näed väga elegantne välja|Jy lyk vandag baie netjies|Hoxe estás moi elegante|Danas izgledaš veoma elegantno|Sot dukesh shumë elegant|Денес изгледаш многу елегантно|Сёння ты выглядаеш вельмі элегантна
+this fabric feels very soft=Šis audinys labai minkštas|Šis audums ir ļoti mīksts|See kangas on väga pehme|Hierdie stof voel baie sag|Este tecido é moi suave|Ova tkanina je veoma mekana|Ky stof është shumë i butë|Оваа ткаенина е многу мека|Гэтая тканіна вельмі мяккая
+is it machine washable=Ar galima skalbti mašinoje|Vai to var mazgāt veļasmašīnā|Kas seda võib masinas pesta|Kan dit in die wasmasjien gewas word|Pódese lavar na lavadora|Može li se prati u mašini|A lahet në lavatriçe|Може ли да се пере во машина|Ці можна мыць у машыне
+these shoes are very comfortable=Šie batai labai patogūs|Šie apavi ir ļoti ērti|Need kingad on väga mugavad|Hierdie skoene is baie gemaklik|Estes zapatos son moi cómodos|Ove cipele su veoma udobne|Këto këpucë janë shumë të rehatshme|Овие чевли се многу удобни|Гэтыя чаравікі вельмі зручныя
+put on your jacket=Apsivilk švarką|Uzvelc jaku|Pane jope selga|Trek jou baadjie aan|Ponte a chaqueta|Obuci jaknu|Vish xhaketën|Облечи ја јакната|Апрані куртку
+roll up your sleeves=Atsiraitok rankoves|Uzrullē piedurknes|Keera varrukad üles|Rol jou moue op|Arremanga as mangas|Zavrni rukave|Mblidh mëngët|Засучи ги ракавите|Засучы рукавы
+zip up your coat=Užsegk paltą|Aizvelc mēteļa rāvējslēdzēju|Tõmba mantel kinni|Trek jou jas se ritssluiter toe|Pecha a cremalleira do abrigo|Zakopčaj kaput|Mbylle zinxhirin e palltos|Затвори го палтото|Зашпілі паліто
+everything is neat and clean=Viskas tvarkinga ir švaru|Viss ir tīrs un kārtīgs|Kõik on korras ja puhas|Alles is netjies en skoon|Todo está ordenado e limpo|Sve je uredno i čisto|Gjithçka është e rregullt dhe e pastër|Сѐ е уредно и чисто|Усё ахайна і чыста
+it matches your shirt nicely=Tai gražiai dera prie marškinių|Tas jauki saderas ar kreklu|See sobib su särgiga kenasti|Dit pas mooi by jou hemp|Combina moi ben coa túa camisa|Lijepo ide uz tvoju košulju|Shkon bukur me këmishën tënde|Убаво се комбинира со твојата кошула|Гэта прыгожа пасуе да тваёй кашулі
+where is the check-in counter=Kur registracijos stalas|Kur ir reģistrācijas lete|Kus on registreerimisleti|Waar is die inklokkantoor|Onde está o mostrador de facturación|Gdje je šalter za prijavu|Ku është banaka e regjistrimit|Каде е шалтерот за пријавување|Дзе стойка рэгістрацыі
+is the flight on time=Ar skrydis laiku|Vai lidojums ir laikā|Kas lend on ajas|Is die vlug betyds|Vai o voo a tempo|Je li let na vrijeme|A është fluturimi në kohë|Дали летот е на време|Ці рэйс па раскладзе
+my flight has been delayed=Mano skrydis vėluoja|Mans lidojums ir aizkavēts|Mu lend on hilinenud|My vlug is vertraag|O meu voo sufriu un atraso|Moj let kasni|Fluturimi im ka vonuar|Мојот лет доцни|Мой рэйс затрымліваецца
+fasten your seatbelt, please=Prašau užsisegti saugos diržą|Lūdzu, piesprādzējies|Palun kinnita turvavöö|Maak asseblief jou veiligheidsgordel vas|Abróchate o cinto, por favor|Molim zakopčaj sigurnosni pojas|Ju lutem, lidhni rripin e sigurisë|Те молам, врзи го појасот|Калі ласка, прышпіліся
+my luggage is missing=Dingo mano bagažas|Mana bagāža ir pazudusi|Mu pagas on kadunud|My bagasie is weg|A miña equipaxe desapareceu|Moj prtljag je nestao|Bagazhi im ka humbur|Мојот багаж исчезна|Мой багаж прапаў
+I prefer an aisle seat=Man labiau patinka vieta prie praėjimo|Es labāk izvēlos vietu pie ejas|Eelistan istet vahekäigu ääres|Ek verkies 'n gangsitplek|Prefiro un asento de corredor|Više volim sjedište do prolaza|Preferoj një vend pranë korridorit|Претпочитам седиште до премин|Я аддаю перавагу месца каля праходу
+""", build, A, B)

@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'tool/ai/packs'))
 sys.path.insert(0, str(ROOT / "tool"))
-from check_l10n import SAME_OK, OVERLAYS, placeholders, balanced
+from check_l10n import SAME_OK, OVERLAYS, placeholders, balanced, plural_cats
 import rules  # shared, standard-library-only content filters
 
 CODE = {
@@ -54,6 +54,10 @@ def source(path, text, flag):
     return len(lines)
 
 
+def invalid_number(value):
+    raise ValueError('non-finite JSON number')
+
+
 def unique(pairs):
     obj = dict(pairs)
     if len(obj) != len(pairs):
@@ -62,7 +66,7 @@ def unique(pairs):
 
 
 def load(path):
-    return json.loads(path.read_text(encoding='utf-8-sig'), object_pairs_hook=unique)
+    return json.loads(path.read_text(encoding='utf-8-sig'), object_pairs_hook=unique, parse_constant=invalid_number)
 
 
 def defects(text):
@@ -72,6 +76,15 @@ def defects(text):
         yield 'possible-transcription'
     if text != text.strip():
         yield 'outer-space'
+
+
+def intended_space(key, value, base):
+    if key == 'habitsListSeparator':
+        return value == value.lstrip() and value.endswith(' ') and not value.endswith('  ')
+    if key.startswith('tpl') and key.endswith('Body'):
+        return (value == value.lstrip() and value[len(value.rstrip()):]
+                == base[len(base.rstrip()):])
+    return False
 
 
 class Content:
@@ -100,14 +113,19 @@ class Content:
                 issue('extra')
                 continue
             for rule in defects(value):
+                if rule == 'outer-space' and intended_space(key, value, base):
+                    continue
                 issue(rule)
             if not balanced(value) or placeholders(value) != placeholders(base):
                 issue('placeholders')
+            if 'plural' in base and 'other' not in plural_cats(value):
+                issue('plural-fallback')
             if code.split('_')[0] != 'en' and value == base and key not in allowed and re.search('[a-zA-Z]{3}', value):
                 issue('english-copy')
             if re.search(r'[^\x00-\x7f]', ''.join(c for c in value if c.isdecimal())):
                 issue('digits')
-            if rules.cell_screen(value):
+            concern = rules.cell_screen(value)
+            if concern and not (concern == 'religious' and 'prayer' in base.casefold()):
                 issue('family-review')
         for key in self.en.keys() - data.keys():
             if code not in OVERLAYS and not key.startswith('@'):
@@ -131,6 +149,8 @@ class Content:
         if want:
             letters = [c for c in value if c.isalpha() and unicodedata.category(c) != 'Lm']
             foreign = [c for c in letters if not unicodedata.name(c, '').startswith(want)]
+            if 0 < len(foreign) < len(letters) and all('A' <= c <= 'Z' for c in foreign):
+                return
             if foreign and (len(foreign) > len(letters) / 10 or any(
                     unicodedata.name(c, '').startswith(('GREEK', 'CYRILLIC', 'HEBREW'))
                     for c in foreign)):
@@ -171,12 +191,16 @@ class Content:
         return count
 
     def document(self, path, text, flag):
-        data = json.loads(text, object_pairs_hook=unique)
+        data = json.loads(text, object_pairs_hook=unique, parse_constant=invalid_number)
         if path.suffix == '.arb':
             return self.arb(path, data, flag)
         if path.parent.name == 'built':
             items = data.get('items') if isinstance(data, dict) else None
-            if not isinstance(items, list) or data.get('count') != len(items):
+            if (not isinstance(items, list) or data.get('count') != len(items)
+                    or not isinstance(data.get('lang'), str) or data['lang'] != path.stem):
+                raise ValueError('pack-shape')
+            if any(not isinstance(item, dict) or not isinstance(item.get('ar', ''), str)
+                   for item in items):
                 raise ValueError('pack-shape')
             for i, item in enumerate(items, 1):
                 if not isinstance(item, dict) or not isinstance(item.get('target'), str) or not item['target'].strip():

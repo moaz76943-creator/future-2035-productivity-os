@@ -1,738 +1,130 @@
 """Phrases batch 39 (wave 4): id ms vi ca hr sk for the 122 seeds of phrases35 (Arabic column reused). Gendered hr/sk/ca forms reworded neutrally."""
+from phrase_columns import anchored
 from w4 import build
 CODES = ['id', 'ms', 'vi', 'ca', 'hr', 'sk']
 SCRIPT = {c: 'Latn' for c in CODES}
-LANG = {}
-LANG['id'] = """001 Sampai jumpa minggu depan
-002 Semoga harimu menyenangkan
-003 Selamat datang kembali
-004 Saya berasal dari kota kecil
-005 Saya berbicara dua bahasa
-006 Saya di sini untuk bekerja
-007 Apakah tidurmu nyenyak
-008 Bagaimana perjalananmu
-009 Hari yang indah sekali
-010 Selamat berakhir pekan
-011 Selamat berlibur
-012 Semoga semuanya baik untukmu
-013 Terima kasih atas sarannya
-014 Terima kasih untuk semuanya
-015 Terima kasih atas pengertiannya
-016 Maaf saya terlambat
-017 Tolong maafkan saya
-018 Itu bukan maksud saya
-019 Bisakah kamu membuka pintu
-020 Bisakah kamu bicara lebih keras
-021 Bisakah kamu memberi saya waktu sebentar
-022 Tentu saja tidak
-023 Belum
-024 Saya tidak keberatan
-025 Itu benar
-026 Semoga Anda sehat selalu
-027 Maaf atas balasan yang terlambat
-028 Saya menghargai pengertian Anda
-029 Di mana letak buah
-030 Apakah ada pasar di dekat sini
-031 Apakah Anda punya keranjang
-032 Itu terlalu banyak
-033 Berapa harganya
-034 Berapa harga semuanya
-035 Kelihatannya bagus
-036 Saya perlu ukuran lain
-037 Warnanya terlalu terang
-038 Saya bayar sekarang
-039 Tolong masukkan ke dalam kantong
-040 Apakah Anda menerima uang tunai
-041 Satu meja tolong
-042 Apakah meja ini kosong
-043 Kami ingin meja di luar
-044 Saya mau teh
-045 Saya mau kopi
-046 Saya mau sedikit roti
-047 Saya mau jus buah
-048 Saya tidak makan makanan manis
-049 Tanpa bawang tolong
-050 Saya lebih suka makanan ringan
-051 Supnya enak
-052 Semuanya luar biasa
-053 Bolehkah kami minta struk
-054 Kembali ke belakang
-055 Seberangi jalan
-056 Ambil jalan pertama
-057 Di mana loket tiket
-058 Apakah ini bus yang benar
-059 Ke mana kereta ini pergi
-060 Di mana pemeriksaan paspor
-061 Tas saya berat
-062 Kapan naik pesawat dimulai
-063 Saya butuh kamar yang tenang
-064 Di mana ruang sarapan
-065 Bisakah Anda membangunkan saya jam tujuh
-066 Di mana taman
-067 Apakah ada peta
-068 Bolehkah saya mengambil foto di sini
-069 Saya bekerja dari rumah
-070 Saya butuh istirahat sebentar
-071 Tolong telepon saya nanti
-072 Mari kita mulai
-073 Saya setuju dengan rencana ini
-074 Mari istirahat sebentar
-075 Silakan buka buku Anda
-076 Bolehkah saya bertanya
-077 Dengarkan dengan saksama
-078 Saya mengerti sedikit
-079 Saya tidak tahu kata ini
-080 Bagaimana mengatakan terima kasih dalam bahasamu
-081 Kepala saya sakit
-082 Lengan saya sakit
-083 Gigi saya sakit
-084 Saya butuh perban
-085 Bagaimana cara memakainya
-086 Apakah Anda punya sirup batuk
-087 Panggil bantuan
-088 Ini mendesak
-089 Tolong datang cepat
-090 Bisakah kamu menelepon saya nanti
-091 Siapa yang menelepon
-092 Saya tidak bisa bicara sekarang
-093 Tolong telepon saya
-094 Saya akan menulis kepadamu nanti
-095 Maaf atas keterlambatan balasan
-096 Ponsel saya tidak berfungsi
-097 Suaranya terlalu kecil
-098 Tolong perbarui aplikasinya
-099 Saya butuh tidur
-100 Saya merasa tenang
-101 Saya merasa santai
-102 Kedengarannya menarik
-103 Terserah kamu
-104 Saya tidak punya pilihan khusus
-105 Saya punya teman dekat
-106 Kami bertetangga
-107 Kami bertemu setiap minggu
-108 Silakan masuk
-109 Silakan bergabung dengan kami
-110 Ayo pergi bersama
-111 Hari ini hari apa
-112 Besok saya ada waktu
-113 Kita punya banyak waktu
-114 Hari ini hangat
-115 Langit cerah
-116 Udaranya sangat lembap
-117 Tolong cuci tangan
-118 Di mana handuk
-119 Tolong lap mejanya
-120 Saya bangun pagi
-121 Saya menyikat gigi
-122 Saya makan siang saat tengah hari"""
-LANG['ms'] = """001 Jumpa lagi minggu depan
-002 Semoga hari anda indah
-003 Selamat kembali
-004 Saya berasal dari bandar kecil
-005 Saya bertutur dalam dua bahasa
-006 Saya di sini kerana kerja
-007 Adakah tidur anda nyenyak
-008 Bagaimana perjalanan anda
-009 Cantiknya hari ini
-010 Selamat menikmati hujung minggu
-011 Selamat bercuti
-012 Semoga semuanya baik untuk anda
-013 Terima kasih atas nasihat itu
-014 Terima kasih untuk segalanya
-015 Terima kasih atas pengertian anda
-016 Maaf saya lewat
-017 Tolong maafkan saya
-018 Itu bukan niat saya
-019 Boleh buka pintu
-020 Boleh cakap lebih kuat
-021 Boleh beri saya masa sebentar
-022 Sudah tentu tidak
-023 Belum lagi
-024 Saya tidak kisah
-025 Itu betul
-026 Semoga anda sihat selalu
-027 Maaf atas balasan yang lambat
-028 Saya menghargai pengertian anda
-029 Di mana letaknya buah
-030 Adakah pasar berdekatan
-031 Adakah anda ada bakul
-032 Itu terlalu banyak
-033 Berapakah harganya
-034 Berapa harga semuanya
-035 Nampak cantik
-036 Saya perlukan saiz lain
-037 Warnanya terlalu terang
-038 Saya bayar sekarang
-039 Tolong masukkan dalam beg
-040 Adakah anda terima wang tunai
-041 Satu meja sila
-042 Adakah meja ini kosong
-043 Kami mahu meja di luar
-044 Saya mahu teh
-045 Saya mahu kopi
-046 Saya mahu sedikit roti
-047 Saya mahu jus buah
-048 Saya tidak makan makanan manis
-049 Tanpa bawang sila
-050 Saya lebih suka makanan ringan
-051 Sup itu sedap
-052 Semuanya menakjubkan
-053 Boleh kami minta resit
-054 Kembali ke belakang
-055 Seberangi jalan
-056 Ambil jalan pertama
-057 Di mana kaunter tiket
-058 Adakah ini bas yang betul
-059 Ke mana tren ini pergi
-060 Di mana pemeriksaan pasport
-061 Beg saya berat
-062 Bilakah menaiki pesawat bermula
-063 Saya perlukan bilik yang tenang
-064 Di mana bilik sarapan
-065 Boleh kejutkan saya pada pukul tujuh
-066 Di mana taman
-067 Ada peta
-068 Bolehkah saya ambil gambar di sini
-069 Saya bekerja dari rumah
-070 Saya perlukan rehat sebentar
-071 Tolong telefon saya nanti
-072 Mari kita mulakan
-073 Saya setuju dengan rancangan ini
-074 Mari berehat sebentar
-075 Sila buka buku anda
-076 Bolehkah saya bertanya
-077 Sila dengar dengan teliti
-078 Saya faham sedikit
-079 Saya tidak tahu perkataan ini
-080 Bagaimana sebut terima kasih dalam bahasa anda
-081 Kepala saya sakit
-082 Lengan saya sakit
-083 Gigi saya sakit
-084 Saya perlukan pembalut
-085 Bagaimana cara menggunakannya
-086 Adakah anda ada sirap batuk
-087 Panggil bantuan
-088 Ini mendesak
-089 Sila datang cepat
-090 Boleh telefon saya nanti
-091 Siapa yang menelefon
-092 Saya tidak boleh bercakap sekarang
-093 Sila telefon saya
-094 Saya akan tulis kepada anda nanti
-095 Maaf atas kelewatan balasan
-096 Telefon saya tidak berfungsi
-097 Bunyinya terlalu perlahan
-098 Sila kemas kini aplikasi
-099 Saya perlukan tidur
-100 Saya berasa tenang
-101 Saya berasa santai
-102 Bunyinya menarik
-103 Terpulang kepada anda
-104 Saya tidak ada pilihan khusus
-105 Saya ada kawan rapat
-106 Kami berjiran
-107 Kami berjumpa setiap minggu
-108 Sila masuk
-109 Sila sertai kami
-110 Mari pergi bersama
-111 Hari ini hari apa
-112 Esok saya ada masa
-113 Kita ada banyak masa
-114 Hari ini hangat
-115 Langit cerah
-116 Cuaca sangat lembap
-117 Sila basuh tangan
-118 Di mana tuala
-119 Sila lap meja
-120 Saya bangun awal
-121 Saya memberus gigi
-122 Saya makan tengah hari pada pukul dua belas"""
-LANG['vi'] = """001 Hẹn gặp lại tuần sau
-002 Chúc một ngày tốt lành
-003 Chào mừng trở lại
-004 Tôi đến từ một thị trấn nhỏ
-005 Tôi nói được hai ngôn ngữ
-006 Tôi ở đây vì công việc
-007 Bạn ngủ ngon không
-008 Chuyến đi của bạn thế nào
-009 Hôm nay thật đẹp
-010 Chúc cuối tuần vui vẻ
-011 Chúc kỳ nghỉ vui vẻ
-012 Chúc bạn mọi điều tốt đẹp
-013 Cảm ơn lời khuyên của bạn
-014 Cảm ơn vì tất cả
-015 Cảm ơn sự thông cảm của bạn
-016 Xin lỗi tôi đến muộn
-017 Xin hãy tha thứ cho tôi
-018 Tôi không cố ý
-019 Bạn mở cửa giúp được không
-020 Bạn nói to hơn được không
-021 Bạn cho tôi một chút thời gian được không
-022 Tất nhiên là không
-023 Chưa
-024 Tôi không phiền
-025 Đúng vậy
-026 Mong bạn vẫn khỏe
-027 Xin lỗi vì trả lời muộn
-028 Tôi trân trọng sự thông cảm của bạn
-029 Trái cây ở đâu
-030 Gần đây có chợ không
-031 Bạn có giỏ không
-032 Thế là quá nhiều
-033 Giá bao nhiêu
-034 Tất cả bao nhiêu
-035 Trông đẹp đấy
-036 Tôi cần cỡ khác
-037 Màu này quá sáng
-038 Tôi trả tiền bây giờ
-039 Làm ơn cho vào túi
-040 Bạn có nhận tiền mặt không
-041 Cho một cái bàn
-042 Bàn này còn trống không
-043 Chúng tôi muốn bàn ngoài trời
-044 Tôi muốn một ly trà
-045 Tôi muốn một ly cà phê
-046 Tôi muốn một ít bánh mì
-047 Tôi muốn một ly nước ép trái cây
-048 Tôi không ăn đồ ngọt
-049 Làm ơn không hành
-050 Tôi thích món ăn nhẹ
-051 Món súp rất ngon
-052 Mọi thứ đều tuyệt vời
-053 Cho chúng tôi xin hóa đơn
-054 Quay lại
-055 Băng qua đường
-056 Rẽ vào đường đầu tiên
-057 Quầy vé ở đâu
-058 Đây có phải xe buýt đúng không
-059 Tàu này đi đâu
-060 Kiểm tra hộ chiếu ở đâu
-061 Túi của tôi nặng
-062 Khi nào bắt đầu lên máy bay
-063 Tôi cần một phòng yên tĩnh
-064 Phòng ăn sáng ở đâu
-065 Bạn gọi tôi dậy lúc bảy giờ được không
-066 Công viên ở đâu
-067 Có bản đồ không
-068 Tôi chụp ảnh ở đây được không
-069 Tôi làm việc ở nhà
-070 Tôi cần nghỉ một lát
-071 Làm ơn gọi lại cho tôi sau
-072 Chúng ta bắt đầu thôi
-073 Tôi đồng ý với kế hoạch này
-074 Chúng ta nghỉ một lát nhé
-075 Làm ơn mở sách ra
-076 Tôi hỏi một câu được không
-077 Làm ơn nghe cẩn thận
-078 Tôi hiểu một chút
-079 Tôi không biết từ này
-080 Trong ngôn ngữ của bạn cảm ơn nói thế nào
-081 Tôi bị đau đầu
-082 Tôi bị đau tay
-083 Tôi bị đau răng
-084 Tôi cần băng gạc
-085 Dùng cái này thế nào
-086 Bạn có siro ho không
-087 Hãy kêu cứu
-088 Việc này gấp
-089 Làm ơn đến nhanh
-090 Bạn gọi cho tôi sau được không
-091 Ai đang gọi
-092 Bây giờ tôi không nói chuyện được
-093 Làm ơn gọi cho tôi
-094 Tôi sẽ viết cho bạn sau
-095 Xin lỗi vì phản hồi chậm
-096 Điện thoại của tôi không hoạt động
-097 Âm thanh quá nhỏ
-098 Làm ơn cập nhật ứng dụng
-099 Tôi cần ngủ một chút
-100 Tôi cảm thấy bình yên
-101 Tôi cảm thấy thư giãn
-102 Nghe thú vị đấy
-103 Tùy bạn
-104 Tôi không có sở thích đặc biệt
-105 Tôi có một người bạn thân
-106 Chúng tôi là hàng xóm
-107 Chúng tôi gặp nhau mỗi tuần
-108 Mời vào
-109 Mời bạn tham gia cùng chúng tôi
-110 Chúng ta cùng đi nhé
-111 Hôm nay là thứ mấy
-112 Ngày mai tôi rảnh
-113 Chúng ta có nhiều thời gian
-114 Hôm nay trời ấm
-115 Bầu trời quang đãng
-116 Trời rất ẩm
-117 Làm ơn rửa tay
-118 Khăn tắm ở đâu
-119 Làm ơn lau bàn
-120 Tôi dậy sớm
-121 Tôi đánh răng
-122 Tôi ăn trưa lúc mười hai giờ"""
-LANG['ca'] = """001 Fins a la setmana vinent
-002 Que tinguis un bon dia
-003 Quin gust tornar-te a veure
-004 Sóc d'una ciutat petita
-005 Parlo dues llengües
-006 Sóc aquí per feina
-007 Has dormit bé
-008 Com ha anat el viatge
-009 Quin dia més bonic
-010 Bon cap de setmana
-011 Bones vacances
-012 Et desitjo el millor
-013 Gràcies pel consell
-014 Gràcies per tot
-015 Gràcies per la comprensió
-016 Perdó pel retard
-017 Perdona'm si us plau
-018 No era la meva intenció
-019 Pots obrir la porta
-020 Pots parlar més fort
-021 Tens un moment
-022 És clar que no
-023 Encara no
-024 A mi m'és igual
-025 És veritat
-026 Espero que estigui bé
-027 Perdoni la resposta tardana
-028 Agraeixo la seva comprensió
-029 On és la fruita
-030 Hi ha un mercat a prop
-031 Teniu una cistella
-032 És massa
-033 Quin és el preu
-034 Quant costa tot
-035 Té bon aspecte
-036 Necessito una altra talla
-037 El color és massa viu
-038 Pago ara
-039 Posi-ho en una bossa si us plau
-040 Accepteu efectiu
-041 Una taula si us plau
-042 Aquesta taula és lliure
-043 Voldríem una taula a fora
-044 Voldria un te
-045 Voldria un cafè
-046 Voldria una mica de pa
-047 Voldria un suc de fruita
-048 No menjo dolços
-049 Sense ceba si us plau
-050 Prefereixo el menjar lleuger
-051 La sopa estava bona
-052 Tot ha estat meravellós
-053 Podem tenir un rebut
-054 Torna enrere
-055 Creua el carrer
-056 Pren el primer carrer
-057 On és la taquilla
-058 Aquest és l'autobús correcte
-059 On va aquest tren
-060 On és el control de passaports
-061 La meva bossa pesa molt
-062 Quan comença l'embarcament
-063 Necessito una habitació tranquil·la
-064 On és la sala d'esmorzar
-065 Em podeu despertar a les set
-066 On és el parc
-067 Hi ha un mapa
-068 Puc fer fotos aquí
-069 Treballo des de casa
-070 Necessito una pausa curta
-071 Truqueu-me més tard si us plau
-072 Comencem
-073 Estic d'acord amb aquest pla
-074 Fem una pausa curta
-075 Obriu els llibres si us plau
-076 Puc fer una pregunta
-077 Escolteu amb atenció si us plau
-078 Entenc una mica
-079 No conec aquesta paraula
-080 Com es diu gràcies en la teva llengua
-081 Em fa mal el cap
-082 Em fa mal el braç
-083 Em fa mal la dent
-084 Necessito una bena
-085 Com s'utilitza
-086 Teniu xarop per a la tos
-087 Demaneu ajuda
-088 És urgent
-089 Vingui de pressa si us plau
-090 Em pots trucar més tard
-091 Qui truca
-092 Ara no puc parlar
-093 Truca'm si us plau
-094 T'escriuré més tard
-095 Disculpa el retard en respondre
-096 El meu telèfon no funciona
-097 El so és massa baix
-098 Actualitza l'aplicació si us plau
-099 Necessito dormir una mica
-100 Sento calma
-101 Em sento a gust
-102 Sona interessant
-103 Tu decideixes
-104 No tinc cap preferència
-105 Tinc un amic íntim
-106 Som veïns
-107 Ens veiem cada setmana
-108 Entra
-109 Uneix-te a nosaltres si us plau
-110 Anem junts
-111 Quin dia és avui
-112 Demà tinc temps
-113 Tenim molt de temps
-114 Avui fa una temperatura agradable
-115 El cel està serè
-116 Hi ha molta humitat
-117 Renta't les mans si us plau
-118 On és la tovallola
-119 Neteja la taula si us plau
-120 Em llevo d'hora
-121 Em raspallo les dents
-122 Dino al migdia"""
-LANG['hr'] = """001 Vidimo se sljedeći tjedan
-002 Ugodan dan
-003 Dobrodošli natrag
-004 Dolazim iz malog grada
-005 Govorim dva jezika
-006 Ovdje sam zbog posla
-007 Je li vam se dobro spavalo
-008 Kako je prošlo putovanje
-009 Kakav lijep dan
-010 Ugodan vikend
-011 Ugodan odmor
-012 Želim vam sve najbolje
-013 Hvala na savjetu
-014 Hvala na svemu
-015 Hvala na razumijevanju
-016 Oprostite na kašnjenju
-017 Molim vas oprostite mi
-018 To nije bila namjera
-019 Možete li otvoriti vrata
-020 Možete li govoriti glasnije
-021 Imate li trenutak za mene
-022 Naravno da ne
-023 Još ne
-024 Ne smeta mi
-025 To je istina
-026 Nadam se da ste dobro
-027 Oprostite na kasnom odgovoru
-028 Cijenim vaše razumijevanje
-029 Gdje je voće
-030 Ima li u blizini tržnica
-031 Imate li košaru
-032 To je previše
-033 Koja je cijena
-034 Koliko košta sve
-035 Izgleda lijepo
-036 Trebam drugu veličinu
-037 Boja je presvijetla
-038 Plaćam sada
-039 Stavite to u vrećicu molim
-040 Primate li gotovinu
-041 Stol molim
-042 Je li ovaj stol slobodan
-043 Molimo stol vani
-044 Čaj molim
-045 Kavu molim
-046 Malo kruha molim
-047 Voćni sok molim
-048 Ne jedem slatkiše
-049 Bez luka molim
-050 Više volim laganu hranu
-051 Juha je bila dobra
-052 Sve je bilo divno
-053 Možemo li dobiti račun
-054 Vratite se
-055 Prijeđite ulicu
-056 Skrenite u prvu ulicu
-057 Gdje je blagajna za karte
-058 Je li ovo pravi autobus
-059 Kamo ide ovaj vlak
-060 Gdje je pasoška kontrola
-061 Moja torba je teška
-062 Kada počinje ukrcaj
-063 Trebam mirnu sobu
-064 Gdje je blagovaonica za doručak
-065 Možete li me probuditi u sedam
-066 Gdje je park
-067 Ima li karte
-068 Smijem li ovdje slikati
-069 Radim od kuće
-070 Trebam kratku stanku
-071 Nazovite me kasnije molim
-072 Počnimo
-073 Slažem se s ovim planom
-074 Napravimo kratku stanku
-075 Otvorite knjige molim
-076 Smijem li postaviti pitanje
-077 Slušajte pažljivo molim
-078 Razumijem malo
-079 Ne znam ovu riječ
-080 Kako se kaže hvala na vašem jeziku
-081 Boli me glava
-082 Boli me ruka
-083 Boli me zub
-084 Trebam zavoj
-085 Kako se to koristi
-086 Imate li sirup za kašalj
-087 Zovite pomoć
-088 To je hitno
-089 Dođite brzo molim
-090 Možete li me nazvati kasnije
-091 Tko zove
-092 Sada ne mogu govoriti
-093 Nazovite me molim
-094 Pisat ću vam kasnije
-095 Oprostite na zakašnjelom odgovoru
-096 Moj telefon ne radi
-097 Zvuk je preslab
-098 Ažurirajte aplikaciju molim
-099 Trebam malo sna
-100 Osjećam mir
-101 Osjećam se opušteno
-102 Zvuči zanimljivo
-103 Na vama je odluka
-104 Nemam preferenciju
-105 Imam bliskog prijatelja
-106 Susjedi smo
-107 Viđamo se svaki tjedan
-108 Uđite
-109 Pridružite nam se molim
-110 Idemo zajedno
-111 Koji je danas dan
-112 Sutra imam vremena
-113 Imamo puno vremena
-114 Danas je toplo
-115 Nebo je vedro
-116 Vrlo je vlažno
-117 Operite ruke molim
-118 Gdje je ručnik
-119 Obrišite stol molim
-120 Rano ustajem
-121 Perem zube
-122 Ručam u podne"""
-LANG['sk'] = """001 Uvidíme sa budúci týždeň
-002 Pekný deň
-003 Vitajte späť
-004 Pochádzam z malého mesta
-005 Hovorím dvoma jazykmi
-006 Som tu kvôli práci
-007 Dobre sa vám spalo
-008 Aká bola cesta
-009 Aký krásny deň
-010 Pekný víkend
-011 Príjemnú dovolenku
-012 Prajem vám všetko najlepšie
-013 Ďakujem za radu
-014 Ďakujem za všetko
-015 Ďakujem za pochopenie
-016 Ospravedlňujem sa za meškanie
-017 Prosím, odpusťte mi
-018 To nebol môj úmysel
-019 Mohli by ste otvoriť dvere
-020 Mohli by ste hovoriť hlasnejšie
-021 Máte chvíľku
-022 Samozrejme, že nie
-023 Ešte nie
-024 Nevadí mi to
-025 To je pravda
-026 Dúfam, že sa vám darí
-027 Ospravedlňujem sa za neskorú odpoveď
-028 Vážim si vaše pochopenie
-029 Kde je ovocie
-030 Je tu blízko trh
-031 Máte košík
-032 To je príliš
-033 Aká je cena
-034 Koľko stojí všetko
-035 Vyzerá to pekne
-036 Potrebujem inú veľkosť
-037 Farba je príliš jasná
-038 Platím teraz
-039 Dajte to prosím do tašky
-040 Prijímate hotovosť
-041 Stôl prosím
-042 Je tento stôl voľný
-043 Prosíme o stôl vonku
-044 Dám si čaj
-045 Dám si kávu
-046 Dám si trochu chleba
-047 Dám si ovocnú šťavu
-048 Sladkosti nejem
-049 Bez cibule prosím
-050 Mám radšej ľahké jedlá
-051 Polievka bola dobrá
-052 Všetko bolo skvelé
-053 Môžeme dostať doklad
-054 Vráťte sa
-055 Prejdite cez cestu
-056 Odbočte na prvú ulicu
-057 Kde je pokladňa
-058 Je to správny autobus
-059 Kam ide tento vlak
-060 Kde je pasová kontrola
-061 Moja taška je ťažká
-062 Kedy začína nástup
-063 Potrebujem tichú izbu
-064 Kde je raňajková sála
-065 Mohli by ste ma zobudiť o siedmej
-066 Kde je park
-067 Je tu mapa
-068 Smiem tu fotiť
-069 Pracujem z domu
-070 Potrebujem krátku prestávku
-071 Zavolajte mi prosím neskôr
-072 Začnime
-073 S týmto plánom súhlasím
-074 Urobme krátku prestávku
-075 Otvorte si prosím knihy
-076 Môžem sa opýtať
-077 Počúvajte prosím pozorne
-078 Trochu rozumiem
-079 Toto slovo nepoznám
-080 Ako sa povie ďakujem vo vašom jazyku
-081 Bolí ma hlava
-082 Bolí ma ruka
-083 Bolí ma zub
-084 Potrebujem obväz
-085 Ako sa to používa
-086 Máte sirup na kašeľ
-087 Volajte o pomoc
-088 Je to naliehavé
-089 Príďte prosím rýchlo
-090 Môžete mi zavolať neskôr
-091 Kto volá
-092 Teraz nemôžem hovoriť
-093 Zavolaj mi prosím
-094 Napíšem vám neskôr
-095 Ospravedlňujem sa za oneskorenú odpoveď
-096 Môj telefón nefunguje
-097 Zvuk je príliš tichý
-098 Aktualizujte prosím aplikáciu
-099 Potrebujem sa vyspať
-100 Cítim pokoj
-101 Cítim sa uvoľnene
-102 Znie to zaujímavo
-103 Je to na vás
-104 Nemám žiadnu preferenciu
-105 Mám blízkeho priateľa
-106 Sme susedia
-107 Stretávame sa každý týždeň
-108 Poďte ďalej
-109 Pridajte sa k nám prosím
-110 Poďme spolu
-111 Aký je dnes deň
-112 Zajtra mám čas
-113 Máme veľa času
-114 Dnes je teplo
-115 Obloha je jasná
-116 Je veľmi vlhko
-117 Umyte si prosím ruky
-118 Kde je uterák
-119 Utrite prosím stôl
-120 Vstávam skoro
-121 Čistím si zuby
-122 Obedujem napoludnie"""
-T = build(LANG)
+
+LANG, T = anchored(CODES, """
+see you next week=Sampai jumpa minggu depan|Jumpa lagi minggu depan|Hẹn gặp lại tuần sau|Fins a la setmana vinent|Vidimo se sljedeći tjedan|Uvidíme sa budúci týždeň
+have a lovely day=Semoga harimu menyenangkan|Semoga hari anda indah|Chúc một ngày tốt lành|Que tinguis un bon dia|Ugodan dan|Pekný deň
+welcome back=Selamat datang kembali|Selamat kembali|Chào mừng trở lại|Quin gust tornar-te a veure|Dobrodošli natrag|Vitajte späť
+I am from a small town=Saya berasal dari kota kecil|Saya berasal dari bandar kecil|Tôi đến từ một thị trấn nhỏ|Sóc d'una ciutat petita|Dolazim iz malog grada|Pochádzam z malého mesta
+I speak two languages=Saya berbicara dua bahasa|Saya bertutur dalam dua bahasa|Tôi nói được hai ngôn ngữ|Parlo dues llengües|Govorim dva jezika|Hovorím dvoma jazykmi
+I am here for work=Saya di sini untuk bekerja|Saya di sini kerana kerja|Tôi ở đây vì công việc|Sóc aquí per feina|Ovdje sam zbog posla|Som tu kvôli práci
+did you sleep well=Apakah tidurmu nyenyak|Adakah tidur anda nyenyak|Bạn ngủ ngon không|Has dormit bé|Je li vam se dobro spavalo|Dobre sa vám spalo
+how was your trip=Bagaimana perjalananmu|Bagaimana perjalanan anda|Chuyến đi của bạn thế nào|Com ha anat el viatge|Kako je prošlo putovanje|Aká bola cesta
+what a beautiful day=Hari yang indah sekali|Cantiknya hari ini|Hôm nay thật đẹp|Quin dia més bonic|Kakav lijep dan|Aký krásny deň
+have a nice weekend=Selamat berakhir pekan|Selamat menikmati hujung minggu|Chúc cuối tuần vui vẻ|Bon cap de setmana|Ugodan vikend|Pekný víkend
+enjoy your holiday=Selamat berlibur|Selamat bercuti|Chúc kỳ nghỉ vui vẻ|Bones vacances|Ugodan odmor|Príjemnú dovolenku
+I wish you all the best=Semoga semuanya baik untukmu|Semoga semuanya baik untuk anda|Chúc bạn mọi điều tốt đẹp|Et desitjo el millor|Želim vam sve najbolje|Prajem vám všetko najlepšie
+thanks for your advice=Terima kasih atas sarannya|Terima kasih atas nasihat itu|Cảm ơn lời khuyên của bạn|Gràcies pel consell|Hvala na savjetu|Ďakujem za radu
+thank you for everything=Terima kasih untuk semuanya|Terima kasih untuk segalanya|Cảm ơn vì tất cả|Gràcies per tot|Hvala na svemu|Ďakujem za všetko
+thank you for your understanding=Terima kasih atas pengertiannya|Terima kasih atas pengertian anda|Cảm ơn sự thông cảm của bạn|Gràcies per la comprensió|Hvala na razumijevanju|Ďakujem za pochopenie
+sorry I am late=Maaf saya terlambat|Maaf saya lewat|Xin lỗi tôi đến muộn|Perdó pel retard|Oprostite na kašnjenju|Ospravedlňujem sa za meškanie
+please forgive me=Tolong maafkan saya|Tolong maafkan saya|Xin hãy tha thứ cho tôi|Perdona'm si us plau|Molim vas oprostite mi|Prosím, odpusťte mi
+that was not my intention=Itu bukan maksud saya|Itu bukan niat saya|Tôi không cố ý|No era la meva intenció|To nije bila namjera|To nebol môj úmysel
+could you open the door=Bisakah kamu membuka pintu|Boleh buka pintu|Bạn mở cửa giúp được không|Pots obrir la porta|Možete li otvoriti vrata|Mohli by ste otvoriť dvere
+could you speak louder=Bisakah kamu bicara lebih keras|Boleh cakap lebih kuat|Bạn nói to hơn được không|Pots parlar més fort|Možete li govoriti glasnije|Mohli by ste hovoriť hlasnejšie
+could you give me a moment=Bisakah kamu memberi saya waktu sebentar|Boleh beri saya masa sebentar|Bạn cho tôi một chút thời gian được không|Tens un moment|Imate li trenutak za mene|Máte chvíľku
+of course not=Tentu saja tidak|Sudah tentu tidak|Tất nhiên là không|És clar que no|Naravno da ne|Samozrejme, že nie
+not yet=Belum|Belum lagi|Chưa|Encara no|Još ne|Ešte nie
+I do not mind=Saya tidak keberatan|Saya tidak kisah|Tôi không phiền|A mi m'és igual|Ne smeta mi|Nevadí mi to
+that is true=Itu benar|Itu betul|Đúng vậy|És veritat|To je istina|To je pravda
+I hope this finds you well=Semoga Anda sehat selalu|Semoga anda sihat selalu|Mong bạn vẫn khỏe|Espero que estigui bé|Nadam se da ste dobro|Dúfam, že sa vám darí
+please excuse the late reply=Maaf atas balasan yang terlambat|Maaf atas balasan yang lambat|Xin lỗi vì trả lời muộn|Perdoni la resposta tardana|Oprostite na kasnom odgovoru|Ospravedlňujem sa za neskorú odpoveď
+I appreciate your understanding=Saya menghargai pengertian Anda|Saya menghargai pengertian anda|Tôi trân trọng sự thông cảm của bạn|Agraeixo la seva comprensió|Cijenim vaše razumijevanje|Vážim si vaše pochopenie
+where are the fruits=Di mana letak buah|Di mana letaknya buah|Trái cây ở đâu|On és la fruita|Gdje je voće|Kde je ovocie
+is there a market nearby=Apakah ada pasar di dekat sini|Adakah pasar berdekatan|Gần đây có chợ không|Hi ha un mercat a prop|Ima li u blizini tržnica|Je tu blízko trh
+do you have a basket=Apakah Anda punya keranjang|Adakah anda ada bakul|Bạn có giỏ không|Teniu una cistella|Imate li košaru|Máte košík
+that is too much=Itu terlalu banyak|Itu terlalu banyak|Thế là quá nhiều|És massa|To je previše|To je príliš
+what is the price=Berapa harganya|Berapakah harganya|Giá bao nhiêu|Quin és el preu|Koja je cijena|Aká je cena
+how much for all of it=Berapa harga semuanya|Berapa harga semuanya|Tất cả bao nhiêu|Quant costa tot|Koliko košta sve|Koľko stojí všetko
+it looks nice=Kelihatannya bagus|Nampak cantik|Trông đẹp đấy|Té bon aspecte|Izgleda lijepo|Vyzerá to pekne
+I need a different size=Saya perlu ukuran lain|Saya perlukan saiz lain|Tôi cần cỡ khác|Necessito una altra talla|Trebam drugu veličinu|Potrebujem inú veľkosť
+the color is too bright=Warnanya terlalu terang|Warnanya terlalu terang|Màu này quá sáng|El color és massa viu|Boja je presvijetla|Farba je príliš jasná
+I will pay now=Saya bayar sekarang|Saya bayar sekarang|Tôi trả tiền bây giờ|Pago ara|Plaćam sada|Platím teraz
+please put it in a bag=Tolong masukkan ke dalam kantong|Tolong masukkan dalam beg|Làm ơn cho vào túi|Posi-ho en una bossa si us plau|Stavite to u vrećicu molim|Dajte to prosím do tašky
+do you accept cash=Apakah Anda menerima uang tunai|Adakah anda terima wang tunai|Bạn có nhận tiền mặt không|Accepteu efectiu|Primate li gotovinu|Prijímate hotovosť
+a table please=Satu meja tolong|Satu meja sila|Cho một cái bàn|Una taula si us plau|Stol molim|Stôl prosím
+is this table free=Apakah meja ini kosong|Adakah meja ini kosong|Bàn này còn trống không|Aquesta taula és lliure|Je li ovaj stol slobodan|Je tento stôl voľný
+we would like a table outside=Kami ingin meja di luar|Kami mahu meja di luar|Chúng tôi muốn bàn ngoài trời|Voldríem una taula a fora|Molimo stol vani|Prosíme o stôl vonku
+I would like tea=Saya mau teh|Saya mahu teh|Tôi muốn một ly trà|Voldria un te|Čaj molim|Dám si čaj
+I would like coffee=Saya mau kopi|Saya mahu kopi|Tôi muốn một ly cà phê|Voldria un cafè|Kavu molim|Dám si kávu
+I would like some bread=Saya mau sedikit roti|Saya mahu sedikit roti|Tôi muốn một ít bánh mì|Voldria una mica de pa|Malo kruha molim|Dám si trochu chleba
+I would like fruit juice=Saya mau jus buah|Saya mahu jus buah|Tôi muốn một ly nước ép trái cây|Voldria un suc de fruita|Voćni sok molim|Dám si ovocnú šťavu
+I do not eat sweets=Saya tidak makan makanan manis|Saya tidak makan makanan manis|Tôi không ăn đồ ngọt|No menjo dolços|Ne jedem slatkiše|Sladkosti nejem
+no onions please=Tanpa bawang tolong|Tanpa bawang sila|Làm ơn không hành|Sense ceba si us plau|Bez luka molim|Bez cibule prosím
+I prefer light food=Saya lebih suka makanan ringan|Saya lebih suka makanan ringan|Tôi thích món ăn nhẹ|Prefereixo el menjar lleuger|Više volim laganu hranu|Mám radšej ľahké jedlá
+the soup was good=Supnya enak|Sup itu sedap|Món súp rất ngon|La sopa estava bona|Juha je bila dobra|Polievka bola dobrá
+everything was lovely=Semuanya luar biasa|Semuanya menakjubkan|Mọi thứ đều tuyệt vời|Tot ha estat meravellós|Sve je bilo divno|Všetko bolo skvelé
+could we have a receipt=Bolehkah kami minta struk|Boleh kami minta resit|Cho chúng tôi xin hóa đơn|Podem tenir un rebut|Možemo li dobiti račun|Môžeme dostať doklad
+go back=Kembali ke belakang|Kembali ke belakang|Quay lại|Torna enrere|Vratite se|Vráťte sa
+cross the street=Seberangi jalan|Seberangi jalan|Băng qua đường|Creua el carrer|Prijeđite ulicu|Prejdite cez cestu
+take the first street=Ambil jalan pertama|Ambil jalan pertama|Rẽ vào đường đầu tiên|Pren el primer carrer|Skrenite u prvu ulicu|Odbočte na prvú ulicu
+where is the ticket office=Di mana loket tiket|Di mana kaunter tiket|Quầy vé ở đâu|On és la taquilla|Gdje je blagajna za karte|Kde je pokladňa
+is this the right bus=Apakah ini bus yang benar|Adakah ini bas yang betul|Đây có phải xe buýt đúng không|Aquest és l'autobús correcte|Je li ovo pravi autobus|Je to správny autobus
+where does this train go=Ke mana kereta ini pergi|Ke mana tren ini pergi|Tàu này đi đâu|On va aquest tren|Kamo ide ovaj vlak|Kam ide tento vlak
+where is passport control=Di mana pemeriksaan paspor|Di mana pemeriksaan pasport|Kiểm tra hộ chiếu ở đâu|On és el control de passaports|Gdje je pasoška kontrola|Kde je pasová kontrola
+my bag is heavy=Tas saya berat|Beg saya berat|Túi của tôi nặng|La meva bossa pesa molt|Moja torba je teška|Moja taška je ťažká
+when does boarding start=Kapan naik pesawat dimulai|Bilakah menaiki pesawat bermula|Khi nào bắt đầu lên máy bay|Quan comença l'embarcament|Kada počinje ukrcaj|Kedy začína nástup
+I need a quiet room=Saya butuh kamar yang tenang|Saya perlukan bilik yang tenang|Tôi cần một phòng yên tĩnh|Necessito una habitació tranquil·la|Trebam mirnu sobu|Potrebujem tichú izbu
+where is the breakfast room=Di mana ruang sarapan|Di mana bilik sarapan|Phòng ăn sáng ở đâu|On és la sala d'esmorzar|Gdje je blagovaonica za doručak|Kde je raňajková sála
+could you wake me up at seven=Bisakah Anda membangunkan saya jam tujuh|Boleh kejutkan saya pada pukul tujuh|Bạn gọi tôi dậy lúc bảy giờ được không|Em podeu despertar a les set|Možete li me probuditi u sedam|Mohli by ste ma zobudiť o siedmej
+where is the park=Di mana taman|Di mana taman|Công viên ở đâu|On és el parc|Gdje je park|Kde je park
+is there a map=Apakah ada peta|Ada peta|Có bản đồ không|Hi ha un mapa|Ima li karte|Je tu mapa
+can I take pictures here=Bolehkah saya mengambil foto di sini|Bolehkah saya ambil gambar di sini|Tôi chụp ảnh ở đây được không|Puc fer fotos aquí|Smijem li ovdje slikati|Smiem tu fotiť
+I am working from home=Saya bekerja dari rumah|Saya bekerja dari rumah|Tôi làm việc ở nhà|Treballo des de casa|Radim od kuće|Pracujem z domu
+I need a short break=Saya butuh istirahat sebentar|Saya perlukan rehat sebentar|Tôi cần nghỉ một lát|Necessito una pausa curta|Trebam kratku stanku|Potrebujem krátku prestávku
+please call me back later=Tolong telepon saya nanti|Tolong telefon saya nanti|Làm ơn gọi lại cho tôi sau|Truqueu-me més tard si us plau|Nazovite me kasnije molim|Zavolajte mi prosím neskôr
+let us begin=Mari kita mulai|Mari kita mulakan|Chúng ta bắt đầu thôi|Comencem|Počnimo|Začnime
+I agree with this plan=Saya setuju dengan rencana ini|Saya setuju dengan rancangan ini|Tôi đồng ý với kế hoạch này|Estic d'acord amb aquest pla|Slažem se s ovim planom|S týmto plánom súhlasím
+let us take a short break=Mari istirahat sebentar|Mari berehat sebentar|Chúng ta nghỉ một lát nhé|Fem una pausa curta|Napravimo kratku stanku|Urobme krátku prestávku
+please open your books=Silakan buka buku Anda|Sila buka buku anda|Làm ơn mở sách ra|Obriu els llibres si us plau|Otvorite knjige molim|Otvorte si prosím knihy
+can I ask a question=Bolehkah saya bertanya|Bolehkah saya bertanya|Tôi hỏi một câu được không|Puc fer una pregunta|Smijem li postaviti pitanje|Môžem sa opýtať
+please listen carefully=Dengarkan dengan saksama|Sila dengar dengan teliti|Làm ơn nghe cẩn thận|Escolteu amb atenció si us plau|Slušajte pažljivo molim|Počúvajte prosím pozorne
+I understand a little=Saya mengerti sedikit|Saya faham sedikit|Tôi hiểu một chút|Entenc una mica|Razumijem malo|Trochu rozumiem
+I do not know this word=Saya tidak tahu kata ini|Saya tidak tahu perkataan ini|Tôi không biết từ này|No conec aquesta paraula|Ne znam ovu riječ|Toto slovo nepoznám
+how do you say thanks in your language=Bagaimana mengatakan terima kasih dalam bahasamu|Bagaimana sebut terima kasih dalam bahasa anda|Trong ngôn ngữ của bạn cảm ơn nói thế nào|Com es diu gràcies en la teva llengua|Kako se kaže hvala na vašem jeziku|Ako sa povie ďakujem vo vašom jazyku
+my head hurts=Kepala saya sakit|Kepala saya sakit|Tôi bị đau đầu|Em fa mal el cap|Boli me glava|Bolí ma hlava
+my arm hurts=Lengan saya sakit|Lengan saya sakit|Tôi bị đau tay|Em fa mal el braç|Boli me ruka|Bolí ma ruka
+my tooth hurts=Gigi saya sakit|Gigi saya sakit|Tôi bị đau răng|Em fa mal la dent|Boli me zub|Bolí ma zub
+I need a bandage=Saya butuh perban|Saya perlukan pembalut|Tôi cần băng gạc|Necessito una bena|Trebam zavoj|Potrebujem obväz
+how should I use it=Bagaimana cara memakainya|Bagaimana cara menggunakannya|Dùng cái này thế nào|Com s'utilitza|Kako se to koristi|Ako sa to používa
+do you have cough syrup=Apakah Anda punya sirup batuk|Adakah anda ada sirap batuk|Bạn có siro ho không|Teniu xarop per a la tos|Imate li sirup za kašalj|Máte sirup na kašeľ
+call for help=Panggil bantuan|Panggil bantuan|Hãy kêu cứu|Demaneu ajuda|Zovite pomoć|Volajte o pomoc
+it is urgent=Ini mendesak|Ini mendesak|Việc này gấp|És urgent|To je hitno|Je to naliehavé
+please come quickly=Tolong datang cepat|Sila datang cepat|Làm ơn đến nhanh|Vingui de pressa si us plau|Dođite brzo molim|Príďte prosím rýchlo
+can you call me later=Bisakah kamu menelepon saya nanti|Boleh telefon saya nanti|Bạn gọi cho tôi sau được không|Em pots trucar més tard|Možete li me nazvati kasnije|Môžete mi zavolať neskôr
+who is calling=Siapa yang menelepon|Siapa yang menelefon|Ai đang gọi|Qui truca|Tko zove|Kto volá
+I cannot talk right now=Saya tidak bisa bicara sekarang|Saya tidak boleh bercakap sekarang|Bây giờ tôi không nói chuyện được|Ara no puc parlar|Sada ne mogu govoriti|Teraz nemôžem hovoriť
+please call me=Tolong telepon saya|Sila telefon saya|Làm ơn gọi cho tôi|Truca'm si us plau|Nazovite me molim|Zavolaj mi prosím
+I will write to you later=Saya akan menulis kepadamu nanti|Saya akan tulis kepada anda nanti|Tôi sẽ viết cho bạn sau|T'escriuré més tard|Pisat ću vam kasnije|Napíšem vám neskôr
+sorry for the late reply=Maaf atas keterlambatan balasan|Maaf atas kelewatan balasan|Xin lỗi vì phản hồi chậm|Disculpa el retard en respondre|Oprostite na zakašnjelom odgovoru|Ospravedlňujem sa za oneskorenú odpoveď
+my phone is not working=Ponsel saya tidak berfungsi|Telefon saya tidak berfungsi|Điện thoại của tôi không hoạt động|El meu telèfon no funciona|Moj telefon ne radi|Môj telefón nefunguje
+the sound is too low=Suaranya terlalu kecil|Bunyinya terlalu perlahan|Âm thanh quá nhỏ|El so és massa baix|Zvuk je preslab|Zvuk je príliš tichý
+please update the app=Tolong perbarui aplikasinya|Sila kemas kini aplikasi|Làm ơn cập nhật ứng dụng|Actualitza l'aplicació si us plau|Ažurirajte aplikaciju molim|Aktualizujte prosím aplikáciu
+I need some sleep=Saya butuh tidur|Saya perlukan tidur|Tôi cần ngủ một chút|Necessito dormir una mica|Trebam malo sna|Potrebujem sa vyspať
+I feel calm=Saya merasa tenang|Saya berasa tenang|Tôi cảm thấy bình yên|Sento calma|Osjećam mir|Cítim pokoj
+I feel relaxed=Saya merasa santai|Saya berasa santai|Tôi cảm thấy thư giãn|Em sento a gust|Osjećam se opušteno|Cítim sa uvoľnene
+that sounds interesting=Kedengarannya menarik|Bunyinya menarik|Nghe thú vị đấy|Sona interessant|Zvuči zanimljivo|Znie to zaujímavo
+it is up to you=Terserah kamu|Terpulang kepada anda|Tùy bạn|Tu decideixes|Na vama je odluka|Je to na vás
+I have no preference=Saya tidak punya pilihan khusus|Saya tidak ada pilihan khusus|Tôi không có sở thích đặc biệt|No tinc cap preferència|Nemam preferenciju|Nemám žiadnu preferenciu
+I have a close friend=Saya punya teman dekat|Saya ada kawan rapat|Tôi có một người bạn thân|Tinc un amic íntim|Imam bliskog prijatelja|Mám blízkeho priateľa
+we are neighbors=Kami bertetangga|Kami berjiran|Chúng tôi là hàng xóm|Som veïns|Susjedi smo|Sme susedia
+we meet every week=Kami bertemu setiap minggu|Kami berjumpa setiap minggu|Chúng tôi gặp nhau mỗi tuần|Ens veiem cada setmana|Viđamo se svaki tjedan|Stretávame sa každý týždeň
+come in=Silakan masuk|Sila masuk|Mời vào|Entra|Uđite|Poďte ďalej
+please join us=Silakan bergabung dengan kami|Sila sertai kami|Mời bạn tham gia cùng chúng tôi|Uneix-te a nosaltres si us plau|Pridružite nam se molim|Pridajte sa k nám prosím
+let us go together=Ayo pergi bersama|Mari pergi bersama|Chúng ta cùng đi nhé|Anem junts|Idemo zajedno|Poďme spolu
+what day is it=Hari ini hari apa|Hari ini hari apa|Hôm nay là thứ mấy|Quin dia és avui|Koji je danas dan|Aký je dnes deň
+I am free tomorrow=Besok saya ada waktu|Esok saya ada masa|Ngày mai tôi rảnh|Demà tinc temps|Sutra imam vremena|Zajtra mám čas
+we have plenty of time=Kita punya banyak waktu|Kita ada banyak masa|Chúng ta có nhiều thời gian|Tenim molt de temps|Imamo puno vremena|Máme veľa času
+it is warm today=Hari ini hangat|Hari ini hangat|Hôm nay trời ấm|Avui fa una temperatura agradable|Danas je toplo|Dnes je teplo
+the sky is clear=Langit cerah|Langit cerah|Bầu trời quang đãng|El cel està serè|Nebo je vedro|Obloha je jasná
+it is very humid=Udaranya sangat lembap|Cuaca sangat lembap|Trời rất ẩm|Hi ha molta humitat|Vrlo je vlažno|Je veľmi vlhko
+please wash your hands=Tolong cuci tangan|Sila basuh tangan|Làm ơn rửa tay|Renta't les mans si us plau|Operite ruke molim|Umyte si prosím ruky
+where is the towel=Di mana handuk|Di mana tuala|Khăn tắm ở đâu|On és la tovallola|Gdje je ručnik|Kde je uterák
+please clean the table=Tolong lap mejanya|Sila lap meja|Làm ơn lau bàn|Neteja la taula si us plau|Obrišite stol molim|Utrite prosím stôl
+I get up early=Saya bangun pagi|Saya bangun awal|Tôi dậy sớm|Em llevo d'hora|Rano ustajem|Vstávam skoro
+I brush my teeth=Saya menyikat gigi|Saya memberus gigi|Tôi đánh răng|Em raspallo les dents|Perem zube|Čistím si zuby
+I have lunch at noon=Saya makan siang saat tengah hari|Saya makan tengah hari pada pukul dua belas|Tôi ăn trưa lúc mười hai giờ|Dino al migdia|Ručam u podne|Obedujem napoludnie
+""", build)

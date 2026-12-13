@@ -1,451 +1,83 @@
-"""Phrases batch 46 (wave 5, slice 0:74): id ms vi ca hr sk. Index-checked; gender-neutral wording; blank = unsure."""
+"""Phrases batch 46 (wave 5, slice 0:74): id ms vi ca hr sk. Keyed by English; gender-neutral wording; blank = unsure."""
+from phrase_columns import anchored
 from w5 import build
 A, B = 0, 74
 CODES = ['id', 'ms', 'vi', 'ca', 'hr', 'sk']
 SCRIPT = {c: 'Latn' for c in CODES}
-LANG = {}
-LANG['id'] = """001 Tetap berhubungan
-002 Selamat jalan
-003 Semoga sampai rumah dengan selamat
-004 Dengan senang hati
-005 Silakan ambil sendiri
-006 Masuk akal
-007 Omong-omong
-008 Kebetulan sekali
-009 Ngomong-ngomong soal itu
-010 Santai saja
-011 Sebentar
-012 Semuanya enak
-013 Baunya harum sekali
-014 Pas sekali
-015 Tidak ada yang perlu dilaporkan
-016 Jalan lurus saja
-017 Hati-hati
-018 Berkendaralah dengan hati-hati
-019 Semuanya, pasang sabuk pengaman
-020 Tepat sekali
-021 Poin yang bagus
-022 Dengan hormat, saya berbeda pendapat
-023 Justru sebaliknya
-024 Ada yang terluka
-025 Apakah semua baik-baik saja
-026 Awas langkahmu
-027 Singkatnya
-028 Seperti yang dibahas tadi
-029 Sekadar informasi
-030 Apakah kehadiran wajib
-031 Mungkin lain kali
-032 Saya ikut
-033 Tolong jangan bocorkan alurnya
-034 Laptop saya hang
-035 Selamat berlibur
-036 Kamu pantas mendapatkannya
-037 Selamat datang di rumah
-038 Percayalah pada dirimu
-039 Latihan membuat sempurna
-040 Bertahanlah
-041 Jangan pernah berhenti belajar
-042 Teruslah maju
-043 Akibatnya
-044 Sebenarnya
-045 Pada dasarnya
-046 Dengan kata lain
-047 Bagaimanapun juga
-048 Pokoknya
-049 Misalnya
-050 Faktanya
-051 Terutama
-052 Agar jelas
-053 Kesimpulannya
-054 Apa kabar
-055 Bagaimana kabarnya
-056 Bagaimana kabarmu belakangan ini
-057 Selamat berakhir pekan
-058 Nanti kita bicara lagi
-059 Kamu tinggal di mana
-060 Saya bisa bicara sedikit bahasa Inggris
-061 Senang bertemu denganmu
-062 Apakah kamu baru di sini
-063 Tidak masalah sama sekali
-064 Bisa tolong ulangi
-065 Jangan khawatir soal itu
-066 Sama-sama
-067 Terima kasih atas sarannya
-068 Saya sangat menyesal
-069 Itu kesalahan saya
-070 Maaf sudah membuat menunggu
-071 Ada rencana untuk akhir pekan
-072 Tidak banyak, hanya bekerja
-073 Ceritakan lebih banyak
-074 Dunia ini sempit sekali"""
-LANG['ms'] = """001 Kekal berhubung
-002 Selamat jalan
-003 Semoga selamat sampai ke rumah
-004 Dengan senang hati
-005 Silakan ambil sendiri
-006 Masuk akal
-007 Ngomong-ngomong
-008 Kebetulan sungguh
-009 Bercakap tentang itu
-010 Ambil masa anda
-011 Sebentar
-012 Semuanya sedap
-013 Baunya harum sekali
-014 Muat betul
-015 Tiada apa untuk diisytiharkan
-016 Jalan terus
-017 Berhati-hati
-018 Pandu dengan berhati-hati
-019 Semua orang, pakai tali pinggang keselamatan
-020 Tepat sekali
-021 Pandangan yang baik
-022 Dengan hormat, saya tidak setuju
-023 Sebaliknya
-024 Ada orang yang cedera
-025 Adakah semua orang baik-baik sahaja
-026 Awas langkah anda
-027 Ringkasnya
-028 Seperti yang dibincangkan tadi
-029 Sekadar makluman
-030 Adakah kehadiran wajib
-031 Mungkin lain kali
-032 Saya turut serta
-033 Tolong jangan dedahkan cerita
-034 Komputer riba saya terhenti
-035 Selamat bercuti
-036 Anda layak mendapatkannya
-037 Selamat pulang
-038 Percayalah pada diri sendiri
-039 Latihan menjadikan sempurna
-040 Bertahanlah
-041 Jangan berhenti belajar
-042 Teruskan melangkah
-043 Akibatnya
-044 Sebenarnya
-045 Pada dasarnya
-046 Dengan kata lain
-047 Lagipun
-048 Walau apa pun
-049 Contohnya
-050 Hakikatnya
-051 Yang paling penting
-052 Supaya jelas
-053 Kesimpulannya
-054 Apa khabar
-055 Bagaimana keadaan
-056 Bagaimana anda kebelakangan ini
-057 Selamat hujung minggu
-058 Kita bercakap nanti
-059 Anda tinggal di mana
-060 Saya boleh bertutur sedikit bahasa Inggeris
-061 Gembira berkenalan dengan anda
-062 Adakah ini kali pertama anda di sini
-063 Tiada masalah langsung
-064 Boleh ulangi
-065 Jangan risau tentang itu
-066 Sama-sama
-067 Terima kasih atas cadangan itu
-068 Saya amat kesal
-069 Itu kesilapan saya
-070 Maaf kerana membuat anda menunggu
-071 Ada rancangan untuk hujung minggu
-072 Tidak banyak, hanya bekerja
-073 Ceritakan lebih lanjut
-074 Dunia ini kecil sekali"""
-LANG['vi'] = """001 Giữ liên lạc nhé
-002 Chúc thượng lộ bình an
-003 Về nhà an toàn nhé
-004 Rất sẵn lòng
-005 Mời bạn tự nhiên
-006 Nghe có lý
-007 Nhân tiện
-008 Trùng hợp thật
-009 Nói đến chuyện này
-010 Cứ thong thả
-011 Chờ một chút
-012 Món nào cũng ngon
-013 Mùi thơm quá
-014 Vừa vặn hoàn hảo
-015 Không có gì phải khai báo
-016 Đi thẳng
-017 Cẩn thận
-018 Lái xe cẩn thận nhé
-019 Mọi người thắt dây an toàn
-020 Chính xác
-021 Ý hay đấy
-022 Xin phép có ý kiến khác
-023 Ngược lại
-024 Có người bị thương
-025 Mọi người ổn chứ
-026 Chú ý bước chân
-027 Tóm lại
-028 Như đã bàn lúc trước
-029 Xin lưu ý
-030 Có bắt buộc tham dự không
-031 Có lẽ để lần khác
-032 Tính tôi vào
-033 Xin đừng tiết lộ nội dung
-034 Máy tính xách tay của tôi bị treo
-035 Chúc kỳ nghỉ vui vẻ
-036 Bạn xứng đáng nhận điều đó
-037 Chào mừng về nhà
-038 Hãy tin vào bản thân
-039 Có công mài sắt có ngày nên kim
-040 Cố lên
-041 Đừng bao giờ ngừng học hỏi
-042 Hãy tiếp tục tiến lên
-043 Kết quả là
-044 Thật ra
-045 Về cơ bản
-046 Nói cách khác
-047 Suy cho cùng
-048 Dù sao đi nữa
-049 Ví dụ
-050 Trên thực tế
-051 Trên hết
-052 Nói cho rõ
-053 Tóm lại là
-054 Bạn khỏe không
-055 Mọi việc thế nào
-056 Dạo này bạn thế nào
-057 Cuối tuần vui vẻ
-058 Lát nữa nói chuyện nhé
-059 Bạn sống ở đâu
-060 Tôi nói được một chút tiếng Anh
-061 Rất vui được gặp bạn
-062 Bạn mới đến đây à
-063 Không vấn đề gì cả
-064 Bạn nhắc lại giúp được không
-065 Đừng lo về chuyện đó
-066 Không có gì
-067 Cảm ơn bạn đã góp ý
-068 Tôi thành thật xin lỗi
-069 Đó là lỗi của tôi
-070 Xin lỗi đã để bạn chờ
-071 Cuối tuần bạn có kế hoạch gì không
-072 Không có gì nhiều, chỉ làm việc
-073 Kể thêm cho tôi nghe
-074 Thế giới thật nhỏ bé"""
-LANG['ca'] = """001 Mantén el contacte
-002 Bon viatge
-003 Arriba bé a casa
-004 Amb molt de gust
-005 Serveix-te, si us plau
-006 Té sentit
-007 Per cert
-008 Quina casualitat
-009 Parlant d'això
-010 Pren-te el teu temps
-011 Un moment
-012 Tot estava deliciós
-013 Fa una olor magnífica
-014 Em va perfecte
-015 Res a declarar
-016 Segueix recte
-017 Ves amb compte
-018 Condueix amb precaució
-019 Tothom, cinturó posat
-020 Exacte
-021 Bona observació
-022 Amb respecte, tinc una altra opinió
-023 Al contrari
-024 Hi ha algú ferit
-025 Està tothom bé
-026 Vigila per on trepitges
-027 En resum
-028 Com hem parlat abans
-029 Per a la teva informació
-030 L'assistència és obligatòria
-031 Potser un altre dia
-032 Compta amb mi
-033 Sense espòilers, si us plau
-034 El meu portàtil s'ha penjat
-035 Bones vacances
-036 Ho mereixes
-037 Quin goig tenir-te a casa
-038 Creu en tu
-039 La pràctica fa el mestre
-040 Aguanta
-041 No deixis mai d'aprendre
-042 Continua avançant
-043 Com a resultat
-044 En realitat
-045 Bàsicament
-046 En altres paraules
-047 Al cap i a la fi
-048 De totes maneres
-049 Per exemple
-050 De fet
-051 Sobretot
-052 Per ser clars
-053 En conclusió
-054 Com estàs
-055 Com va tot
-056 Com t'ha anat últimament
-057 Bon cap de setmana
-058 Parlem més tard
-059 On vius
-060 Parlo una mica d'anglès
-061 Un plaer conèixer-te
-062 És la teva primera vegada aquí
-063 Cap problema
-064 Pots repetir-ho, si us plau
-065 No et preocupis per això
-066 No hi ha de què
-067 Gràcies pel suggeriment
-068 Ho sento molt
-069 Va ser culpa meva
-070 Perdona l'espera
-071 Tens plans per al cap de setmana
-072 Gran cosa, només treballo
-073 Explica'm més
-074 Que petit que és el món"""
-LANG['hr'] = """001 Ostanimo u kontaktu
-002 Sretan put
-003 Sretno stigni kući
-004 Drago mi je
-005 Posluži se
-006 Ima smisla
-007 Usput
-008 Kakva slučajnost
-009 Kad već o tome govorimo
-010 Ne žuri
-011 Samo trenutak
-012 Sve je bilo ukusno
-013 Divno miriše
-014 Savršeno pristaje
-015 Nemam što prijaviti
-016 Idi ravno
-017 Pazi
-018 Vozi oprezno
-019 Svi se vežite
-020 Upravo tako
-021 Dobra primjedba
-022 S poštovanjem imam drugačije mišljenje
-023 Naprotiv
-024 Netko je ozlijeđen
-025 Je li sve u redu
-026 Pazi kako hodaš
-027 Ukratko
-028 Kako smo ranije razgovarali
-029 Za tvoju informaciju
-030 Je li prisutnost obavezna
-031 Možda drugi put
-032 Računajte na mene
-033 Molim bez spojlera
-034 Moje prijenosno računalo se zamrznulo
-035 Ugodan odmor
-036 To zaslužuješ
-037 Lijepo je što si kod kuće
-038 Vjeruj u sebe
-039 Vježba čini majstora
-040 Izdrži
-041 Nikad ne prestani učiti
-042 Nastavi naprijed
-043 Kao rezultat
-044 Zapravo
-045 U osnovi
-046 Drugim riječima
-047 Na kraju krajeva
-048 U svakom slučaju
-049 Na primjer
-050 U stvari
-051 Prije svega
-052 Da bude jasno
-053 Zaključno
-054 Kako si
-055 Kako ide
-056 Kako ti je bilo u posljednje vrijeme
-057 Ugodan vikend
-058 Čujemo se kasnije
-059 Gdje živiš
-060 Govorim malo engleski
-061 Drago mi je što smo se upoznali
-062 Je li ti ovo prvi put ovdje
-063 Nikakav problem
-064 Možeš li to ponoviti
-065 Ne brini zbog toga
-066 Nema na čemu
-067 Hvala na prijedlogu
-068 Jako mi je žao
-069 To je bila moja greška
-070 Oprosti na čekanju
-071 Imaš li planove za vikend
-072 Ništa posebno, samo radim
-073 Reci mi više
-074 Kako je svijet malen"""
-LANG['sk'] = """001 Zostaň v kontakte
-002 Šťastnú cestu
-003 Dostaň sa v poriadku domov
-004 Rado sa stalo
-005 Posluž si
-006 Dáva to zmysel
-007 Mimochodom
-008 Aká náhoda
-009 Keď už o tom hovoríme
-010 Neponáhľaj sa
-011 Chvíľku
-012 Všetko bolo výborné
-013 Vonia to skvele
-014 Padne to dokonale
-015 Nie je čo preclievať
-016 Choď rovno
-017 Pozor
-018 Jazdi opatrne
-019 Všetci sa pripútajte
-020 Presne
-021 Dobrý postreh
-022 S úctou nesúhlasím
-023 Naopak
-024 Niekto je zranený
-025 Sú všetci v poriadku
-026 Dávaj pozor na kroky
-027 Zhrnuté
-028 Ako sme sa už zhovárali
-029 Pre tvoju informáciu
-030 Je účasť povinná
-031 Možno niekedy inokedy
-032 Rátajte so mnou
-033 Prosím bez spoilerov
-034 Môj notebook sa zasekol
-035 Príjemnú dovolenku
-036 Zaslúžiš si to
-037 Vitaj doma
-038 Ver si
-039 Cvičenie robí majstra
-040 Vydrž
-041 Nikdy neprestávaj sa učiť
-042 Pokračuj ďalej
-043 V dôsledku toho
-044 Vlastne
-045 V podstate
-046 Inými slovami
-047 Koniec koncov
-048 Každopádne
-049 Napríklad
-050 V skutočnosti
-051 Predovšetkým
-052 Aby to bolo jasné
-053 Na záver
-054 Ako sa máš
-055 Ako to ide
-056 Ako sa ti darilo
-057 Pekný víkend
-058 Porozprávame sa neskôr
-059 Kde bývaš
-060 Hovorím trochu po anglicky
-061 Teší ma
-062 Si tu prvýkrát
-063 Žiadny problém
-064 Môžeš to zopakovať
-065 Nerob si s tým starosti
-066 Nie je za čo
-067 Ďakujem za návrh
-068 Veľmi sa ospravedlňujem
-069 Bola to moja chyba
-070 Ospravedlňujem sa za čakanie
-071 Máš plány na víkend
-072 Nič moc, len pracujem
-073 Povedz mi viac
-074 Aký malý je svet"""
-T = build(LANG, A, B)
+
+LANG, T = anchored(CODES, """
+keep in touch=Tetap berhubungan|Kekal berhubung|Giữ liên lạc nhé|Mantén el contacte|Ostanimo u kontaktu|Zostaň v kontakte
+safe travels=Selamat jalan|Selamat jalan|Chúc thượng lộ bình an|Bon viatge|Sretan put|Šťastnú cestu
+get home safely=Semoga sampai rumah dengan selamat|Semoga selamat sampai ke rumah|Về nhà an toàn nhé|Arriba bé a casa|Sretno stigni kući|Dostaň sa v poriadku domov
+my pleasure=Dengan senang hati|Dengan senang hati|Rất sẵn lòng|Amb molt de gust|Drago mi je|Rado sa stalo
+please help yourself=Silakan ambil sendiri|Silakan ambil sendiri|Mời bạn tự nhiên|Serveix-te, si us plau|Posluži se|Posluž si
+that makes sense=Masuk akal|Masuk akal|Nghe có lý|Té sentit|Ima smisla|Dáva to zmysel
+by the way=Omong-omong|Ngomong-ngomong|Nhân tiện|Per cert|Usput|Mimochodom
+what a coincidence=Kebetulan sekali|Kebetulan sungguh|Trùng hợp thật|Quina casualitat|Kakva slučajnost|Aká náhoda
+speaking of which=Ngomong-ngomong soal itu|Bercakap tentang itu|Nói đến chuyện này|Parlant d'això|Kad već o tome govorimo|Keď už o tom hovoríme
+take your time=Santai saja|Ambil masa anda|Cứ từ từ|Pren-te el teu temps|Ne žuri|Neponáhľaj sa
+just a second=Sebentar|Sebentar|Chờ một chút|Un moment|Samo trenutak|Chvíľku
+everything was delicious=Semuanya enak|Semuanya sedap|Món nào cũng ngon|Tot estava deliciós|Sve je bilo ukusno|Všetko bolo výborné
+it smells amazing=Baunya harum sekali|Baunya harum sekali|Mùi thơm quá|Fa una olor magnífica|Divno miriše|Vonia to skvele
+it fits perfectly=Pas sekali|Muat betul|Vừa vặn hoàn hảo|Em va perfecte|Savršeno pristaje|Padne to dokonale
+nothing to declare=Tidak ada yang perlu dilaporkan|Tiada apa untuk diisytiharkan|Không có gì phải khai báo|Res a declarar|Nemam što prijaviti|Nie je čo preclievať
+go straight ahead=Jalan lurus saja|Jalan terus|Đi thẳng|Segueix recte|Idi ravno|Choď rovno
+watch out=Hati-hati|Berhati-hati|Cẩn thận|Ves amb compte|Pazi|Pozor
+drive safely=Berkendaralah dengan hati-hati|Pandu dengan berhati-hati|Lái xe cẩn thận nhé|Condueix amb precaució|Vozi oprezno|Jazdi opatrne
+buckle up, everyone=Semuanya, pasang sabuk pengaman|Semua orang, pakai tali pinggang keselamatan|Mọi người thắt dây an toàn|Tothom, cinturó posat|Svi se vežite|Všetci sa pripútajte
+exactly=Tepat sekali|Tepat sekali|Chính xác|Exacte|Upravo tako|Presne
+good point=Poin yang bagus|Pandangan yang baik|Ý hay đấy|Bona observació|Dobra primjedba|Dobrý postreh
+I respectfully disagree=Dengan hormat, saya berbeda pendapat|Dengan hormat, saya tidak setuju|Xin phép có ý kiến khác|Amb respecte, tinc una altra opinió|S poštovanjem imam drugačije mišljenje|S úctou nesúhlasím
+on the contrary=Justru sebaliknya|Sebaliknya|Ngược lại|Al contrari|Naprotiv|Naopak
+someone is injured=Ada yang terluka|Ada orang yang cedera|Có người bị thương|Hi ha algú ferit|Netko je ozlijeđen|Niekto je zranený
+is everyone okay=Apakah semua baik-baik saja|Adakah semua orang baik-baik sahaja|Mọi người ổn chứ|Està tothom bé|Je li sve u redu|Sú všetci v poriadku
+watch your step=Awas langkahmu|Awas langkah anda|Chú ý bước chân|Vigila per on trepitges|Pazi kako hodaš|Dávaj pozor na kroky
+to sum up=Singkatnya|Ringkasnya|Tóm lại|En resum|Ukratko|Zhrnuté
+as discussed earlier=Seperti yang dibahas tadi|Seperti yang dibincangkan tadi|Như đã bàn lúc trước|Com hem parlat abans|Kako smo ranije razgovarali|Ako sme sa už zhovárali
+for your information=Sekadar informasi|Sekadar makluman|Xin lưu ý|Per a la teva informació|Za tvoju informaciju|Pre tvoju informáciu
+is attendance mandatory=Apakah kehadiran wajib|Adakah kehadiran wajib|Có bắt buộc tham dự không|L'assistència és obligatòria|Je li prisutnost obavezna|Je účasť povinná
+maybe another time=Mungkin lain kali|Mungkin lain kali|Có lẽ để lần khác|Potser un altre dia|Možda drugi put|Možno niekedy inokedy
+count me in=Saya ikut|Saya turut serta|Tính tôi vào|Compta amb mi|Računajte na mene|Rátajte so mnou
+no spoilers, please=Tolong jangan bocorkan alurnya|Tolong jangan dedahkan cerita|Xin đừng tiết lộ nội dung|Sense espòilers, si us plau|Molim bez spojlera|Prosím bez spoilerov
+my laptop froze=Laptop saya hang|Komputer riba saya terhenti|Máy tính xách tay của tôi bị treo|El meu portàtil s'ha penjat|Moje prijenosno računalo se zamrznulo|Môj notebook sa zasekol
+enjoy your vacation=Selamat berlibur|Selamat bercuti|Chúc kỳ nghỉ vui vẻ|Bones vacances|Ugodan odmor|Príjemnú dovolenku
+you deserve it=Kamu pantas mendapatkannya|Anda layak mendapatkannya|Bạn xứng đáng nhận điều đó|Ho mereixes|To zaslužuješ|Zaslúžiš si to
+welcome home=Selamat datang di rumah|Selamat pulang|Chào mừng về nhà|Una abraçada de benvinguda a casa|Dobrodošlica kući|Vitaj doma
+believe in yourself=Percayalah pada dirimu|Percayalah pada diri sendiri|Hãy tin vào bản thân|Creu en tu|Vjeruj u sebe|Ver si
+practice makes perfect=Latihan membuat sempurna|Latihan menjadikan sempurna|Có công mài sắt có ngày nên kim|La pràctica fa el mestre|Vježba čini majstora|Cvičenie robí majstra
+hang in there=Bertahanlah|Bertahanlah|Cố lên|Aguanta|Izdrži|Vydrž
+never stop learning=Jangan pernah berhenti belajar|Jangan berhenti belajar|Đừng bao giờ ngừng học hỏi|No deixis mai d'aprendre|Nikad ne prestani učiti|Nikdy neprestávaj sa učiť
+keep pushing forward=Teruslah maju|Teruskan melangkah|Hãy tiếp tục tiến lên|Continua avançant|Nastavi naprijed|Pokračuj ďalej
+as a result=Akibatnya|Akibatnya|Kết quả là|Com a resultat|Kao rezultat|V dôsledku toho
+actually=Sebenarnya|Sebenarnya|Thật ra|En realitat|Zapravo|Vlastne
+basically=Pada dasarnya|Pada dasarnya|Về cơ bản|Bàsicament|U osnovi|V podstate
+in other words=Dengan kata lain|Dengan kata lain|Nói cách khác|En altres paraules|Drugim riječima|Inými slovami
+after all=Bagaimanapun juga|Lagipun|Suy cho cùng|Al cap i a la fi|Na kraju krajeva|Koniec koncov
+anyway=Pokoknya|Walau apa pun|Dù sao đi nữa|De totes maneres|U svakom slučaju|Každopádne
+for instance=Misalnya|Contohnya|Ví dụ|Per exemple|Na primjer|Napríklad
+in fact=Faktanya|Hakikatnya|Trên thực tế|De fet|U stvari|V skutočnosti
+above all=Terutama|Yang paling penting|Trên hết|Sobretot|Prije svega|Predovšetkým
+to be clear=Agar jelas|Supaya jelas|Nói cho rõ|Per ser clars|Da bude jasno|Aby to bolo jasné
+in conclusion=Kesimpulannya|Kesimpulannya|Tóm lại là|En conclusió|Zaključno|Na záver
+how are you doing=Apa kabar|Apa khabar|Bạn khỏe không|Com estàs|Kako si|Ako sa máš
+how is it going=Bagaimana kabarnya|Bagaimana keadaan|Mọi việc thế nào|Com va tot|Kako ide|Ako to ide
+how have you been=Bagaimana kabarmu belakangan ini|Bagaimana anda kebelakangan ini|Dạo này bạn thế nào|Com t'ha anat últimament|Kako ti je bilo u posljednje vrijeme|Ako sa ti darilo
+have a great weekend=Selamat berakhir pekan|Selamat hujung minggu|Cuối tuần vui vẻ|Bon cap de setmana|Ugodan vikend|Pekný víkend
+talk to you later=Nanti kita bicara lagi|Kita bercakap nanti|Lát nữa nói chuyện nhé|Parlem més tard|Čujemo se kasnije|Porozprávame sa neskôr
+where do you live=Kamu tinggal di mana|Anda tinggal di mana|Bạn sống ở đâu|On vius|Gdje živiš|Kde bývaš
+I speak a little English=Saya bisa bicara sedikit bahasa Inggris|Saya boleh bertutur sedikit bahasa Inggeris|Tôi nói được một chút tiếng Anh|Parlo una mica d'anglès|Govorim malo engleski|Hovorím trochu po anglicky
+pleased to meet you=Senang bertemu denganmu|Gembira berkenalan dengan anda|Rất vui được gặp bạn|Un plaer conèixer-te|Drago mi je što smo se upoznali|Teší ma
+are you new here=Apakah kamu baru di sini|Adakah ini kali pertama anda di sini|Bạn mới đến đây à|És la teva primera vegada aquí|Je li ti ovo prvi put ovdje|Si tu prvýkrát
+no problem at all=Tidak masalah sama sekali|Tiada masalah langsung|Không vấn đề gì cả|Cap problema|Nikakav problem|Žiadny problém
+could you repeat that, please=Bisa tolong ulangi|Boleh ulangi|Bạn nhắc lại giúp được không|Pots repetir-ho, si us plau|Možeš li to ponoviti|Môžeš to zopakovať
+do not worry about it=Jangan khawatir soal itu|Jangan risau tentang itu|Đừng lo về chuyện đó|No et preocupis per això|Ne brini zbog toga|Nerob si s tým starosti
+do not mention it=Sama-sama|Sama-sama|Không có gì|No hi ha de què|Nema na čemu|Nie je za čo
+thanks for the suggestion=Terima kasih atas sarannya|Terima kasih atas cadangan itu|Cảm ơn bạn đã góp ý|Gràcies pel suggeriment|Hvala na prijedlogu|Ďakujem za návrh
+I am so sorry=Saya sangat menyesal|Saya amat kesal|Tôi thành thật xin lỗi|Ho sento molt|Jako mi je žao|Veľmi sa ospravedlňujem
+it was my mistake=Itu kesalahan saya|Itu kesilapan saya|Đó là lỗi của tôi|Va ser culpa meva|To je bila moja greška|Bola to moja chyba
+sorry to keep you waiting=Maaf sudah membuat menunggu|Maaf kerana membuat anda menunggu|Xin lỗi đã để bạn chờ|Perdona l'espera|Oprosti na čekanju|Ospravedlňujem sa za čakanie
+any plans for the weekend=Ada rencana untuk akhir pekan|Ada rancangan untuk hujung minggu|Cuối tuần bạn có kế hoạch gì không|Tens plans per al cap de setmana|Imaš li planove za vikend|Máš plány na víkend
+nothing much, just working=Tidak banyak, hanya bekerja|Tidak banyak, hanya bekerja|Không có gì nhiều, chỉ làm việc|Gran cosa, només treballo|Ništa posebno, samo radim|Nič moc, len pracujem
+tell me more=Ceritakan lebih banyak|Ceritakan lebih lanjut|Kể thêm cho tôi nghe|Explica'm més|Reci mi više|Povedz mi viac
+what a small world=Dunia ini sempit sekali|Dunia ini kecil sekali|Thế giới thật nhỏ bé|Que petit que és el món|Kako je svijet malen|Aký malý je svet
+""", build, A, B)

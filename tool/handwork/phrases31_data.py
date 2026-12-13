@@ -1,423 +1,112 @@
 """Phrases batch 31 (wave 3): sr sl nb fil. One translation per line in the order of phrases25_data; gender-neutral wording; blank line = unsure."""
+from phrase_columns import anchored
 from w3 import build
 CODES = ['sr', 'sl', 'nb', 'fil']
 SCRIPT = {'sr': 'Cyrl', 'sl': 'Latn', 'nb': 'Latn', 'fil': 'Latn'}
-LANG = {
-'sr': """Лепо је видети те
-Пријатно вече
-Поздрави своју породицу
-Драго ми је што сам овде
-Овде сам тек недавно
-Имам два брата
-Овде живим већ годину дана
-Овде је лепо
-Јеси ли одавде
-Долазиш ли често овамо
-Шта те доводи овамо
-Срећно на испиту
-Надам се да ће све проћи добро
-Хвала што сте причекали
-Извините на сметњи
-То је моја грешка
-Можете ли да отворите прозор
-У реду је
-Још не знам
-Пусти ме да размислим
-Добро јутро свима
-Хвала што сте дошли
-Драго ми је што смо се упознали
-Где могу да нађем ципеле
-Имате ли ово у плавој боји
-Тражим поклон
-Колико ово кошта
-Могу ли ово да пробам
-Имате ли другу боју
-Узимам ова два
-Имате ли кесу
-Можете ли то да упакујете као поклон
-Сто за двоје, молим
-Можемо ли да седнемо поред прозора
-Имамо резервацију
-Молим супу
-Да ли је ово јело љуто
-Може ли без лука
-Имам алергију на орашасте плодове
-Да ли садржи млеко
-Не смем да једем ништа с јајима
-Можемо ли да платимо одвојено
-Да ли је услуга урачуната
-Колико је далеко
-Једну карту, молим
-Када полази следећи воз
-Са ког перона полази
-Колико је станица
-Где је шалтер за пријаву
-Пропао ми је прикључни лет
-Желим да се пријавим
-У колико сати је доручак
-Соба је превише бучна
-Могу ли да добијем још један пешкир
-Смемо ли овде да фотографишемо
-Каква је историја овог места
-Где је најлепши поглед
-Послаћу вам извештај
-Јавићу вам се данас
-Пошаљите то до сутра, молим
-Да ли сви виде мој екран
-Желим нешто да додам
-С моје стране то је све
-Можете ли то поново да објасните
-Како се каже ова реч
-Шта је за домаћи
-Говорите споро, молим
-Не осећам се добро
-Имам температуру од јуче
-Треба ми нешто за главобољу
-Да ли да га узмем уз храну
-Позовите лекара
-Позовите хитну помоћ, молим
-Неко је повређен
-Хало, ко је
-Могу ли да разговарам с управником
-Сачекајте тренутак, молим
-Можете ли да ме позовете назад
-Позваћу те касније
-Хвала на поруци
-Видимо се тамо
-Вај-фај не ради
-Која је лозинка за вај-фај
-Можете ли да ми помогнете са овом апликацијом
-Помало ме хвата трема
-И ја тако мислим
-Ја то видим другачије
-Како је прошао викенд
-Лепо је опет те видети
-Чујмо се ускоро
-Хоћеш ли да дођеш
-Хвала на позиву
-Радо бих, али имам обавезе
-Шта радиш сутра
-Нађимо се у шест
-Данас је вруће
-Пашће киша
-Време се мења
-Изуј ципеле, молим те
-Можеш ли да упалиш светло
-Ја ћу да оперем судове
-Сваког јутра перем лице
-Из куће одлазим у осам
-Обично кувам код куће""",
-'sl': """Lepo te je videti
-Prijeten večer
-Pozdravi svojo družino
-Veseli me, da sem tukaj
-Tu sem šele nedavno
-Imam dva brata
-Tu živim že eno leto
-Tukaj je lepo
-Si od tod
-Pogosto prihajaš sem
-Kaj te pripelje sem
-Srečno pri izpitu
-Upam, da bo vse dobro
-Hvala, ker ste počakali
-Oprostite za motnjo
-To je moja napaka
-Bi lahko odprli okno
-V redu je
-Še ne vem
-Naj premislim
-Dobro jutro vsem
-Hvala, da ste prišli
-Veseli me, da vas spoznam
-Kje najdem čevlje
-Imate to v modri barvi
-Iščem darilo
-Koliko to stane
-Lahko to pomerim
-Imate to v drugi barvi
-Vzamem ta dva
-Imate vrečko
-Lahko to zapakirate kot darilo
-Mizo za dva, prosim
-Lahko sedimo ob oknu
-Imamo rezervacijo
-Juho, prosim
-Je ta jed pekoča
-Lahko brez čebule
-Imam alergijo na oreščke
-Ali vsebuje mleko
-Ne smem jesti ničesar z jajci
-Lahko plačamo ločeno
-Je postrežba všteta
-Kako daleč je
-Eno vozovnico, prosim
-Kdaj odpelje naslednji vlak
-Iz katerega perona odpelje
-Koliko postaj je
-Kje je okence za prijavo
-Povezava mi je ušla
-Želim se prijaviti
-Ob kateri uri je zajtrk
-Soba je preglasna
-Lahko dobim še eno brisačo
-Smemo tukaj fotografirati
-Kakšna je zgodovina tega kraja
-Kje je najlepši razgled
-Poročilo vam pošljem
-Danes se vam oglasim
-Pošljite to do jutri, prosim
-Ali vsi vidijo moj zaslon
-Želim nekaj dodati
-Z moje strani je to vse
-Lahko to razložite še enkrat
-Kako se reče ta beseda
-Kaj je za domačo nalogo
-Govorite počasi, prosim
-Ne počutim se dobro
-Od včeraj imam vročino
-Potrebujem nekaj proti glavobolu
-Ali naj to vzamem s hrano
-Pokličite zdravnika
-Pokličite reševalce, prosim
-Nekdo je poškodovan
-Halo, kdo je
-Lahko govorim z vodjo
-Počakajte trenutek, prosim
-Lahko me pokličete nazaj
-Pokličem te pozneje
-Hvala za sporočilo
-Se vidimo tam
-Wi-Fi ne deluje
-Kakšno je geslo za Wi-Fi
-Mi lahko pomagate s to aplikacijo
-Imam malo treme
-Tudi jaz tako mislim
-Jaz to vidim drugače
-Kakšen je bil vikend
-Lepo te je spet videti
-Kmalu se spet slišimo
-Ali greš zraven
-Hvala za povabilo
-Z veseljem, a imam obveznosti
-Kaj počneš jutri
-Dobimo se ob šestih
-Danes je vroče
-Deževalo bo
-Vreme se spreminja
-Sezuj čevlje, prosim
-Lahko prižgeš luč
-Jaz bom pomil posodo
-Vsako jutro si umijem obraz
-Od doma odidem ob osmih
-Običajno kuham doma""",
-'nb': """Hyggelig å se deg
-Ha en fin kveld
-Hils familien din fra meg
-Jeg er glad for å være her
-Jeg er ny her
-Jeg har to brødre
-Jeg har bodd her i ett år
-Det er fint her
-Er du herfra
-Kommer du ofte hit
-Hva bringer deg hit
-Lykke til med eksamen
-Jeg håper alt går bra
-Takk for at dere ventet
-Beklager at jeg forstyrrer
-Jeg gjorde en feil
-Kan dere åpne vinduet
-Det går bra
-Jeg vet ikke ennå
-La meg tenke på det
-God morgen alle sammen
-Takk for at dere kom
-Hyggelig å møte dere
-Hvor finner jeg sko
-Har dere denne i blått
-Jeg leter etter en gave
-Hvor mye koster denne
-Kan jeg prøve denne
-Har dere den i en annen farge
-Jeg tar disse to
-Har dere en pose
-Kan dere pakke den inn som gave
-Et bord for to, takk
-Kan vi sitte ved vinduet
-Vi har en reservasjon
-Jeg vil gjerne ha suppen
-Er denne retten sterk
-Kan jeg få den uten løk
-Jeg er allergisk mot nøtter
-Inneholder den melk
-Jeg kan ikke spise noe med egg
-Kan vi betale hver for oss
-Er service inkludert
-Hvor langt er det
-En billett, takk
-Når går neste tog
-Fra hvilket spor går det
-Hvor mange stopp er det
-Hvor er innsjekkingsskranken
-Jeg rakk ikke tilkoblingen
-Jeg vil gjerne sjekke inn
-Når er det frokost
-Rommet er for bråkete
-Kan jeg få et ekstra håndkle
-Kan vi ta bilder her
-Hva er historien til dette stedet
-Hvor er den beste utsikten
-Jeg sender dere rapporten
-Jeg kommer tilbake til dere i dag
-Send den innen i morgen, takk
-Kan alle se skjermen min
-Jeg vil gjerne legge til noe
-Det var alt fra min side
-Kan dere forklare det en gang til
-Hvordan sier man dette ordet
-Hva er leksa
-Snakk sakte, takk
-Jeg føler meg ikke bra
-Jeg har hatt feber siden i går
-Jeg trenger noe mot hodepine
-Skal jeg ta den sammen med mat
-Ring en lege
-Ring en ambulanse, takk
-Noen er skadd
-Hallo, hvem er det
-Kan jeg snakke med lederen
-Vent et øyeblikk, takk
-Kan dere ringe meg tilbake
-Jeg ringer deg senere
-Takk for meldingen din
-Vi sees der
-Wifi fungerer ikke
-Hva er passordet til wifi
-Kan dere hjelpe meg med denne appen
-Jeg er litt nervøs
-Det synes jeg også
-Jeg ser det annerledes
-Hvordan var helgen din
-Hyggelig å se deg igjen
-La oss snakke sammen snart
-Vil du være med
-Takk for invitasjonen
-Gjerne, men jeg har andre planer
-Hva gjør du i morgen
-La oss møtes klokken seks
-Det er varmt i dag
-Det kommer til å regne
-Været er i endring
-Ta av deg skoene, takk
-Kan du skru på lyset
-Jeg tar oppvasken
-Jeg vasker ansiktet hver morgen
-Jeg drar hjemmefra klokken åtte
-Vanligvis lager jeg mat hjemme""",
-'fil': """Masaya akong makita ka
-Magandang gabi
-Pakikumusta mo ako sa pamilya mo
-Masaya akong narito
-Bago ako rito
-May dalawa akong kapatid na lalaki
-Isang taon na akong nakatira rito
-Maganda rito
-Taga-rito ka ba
-Madalas ka ba rito
-Ano ang dahilan ng pagpunta mo rito
-Good luck sa pagsusulit mo
-Sana maging maayos ang lahat
-Salamat sa paghihintay
-Pasensya na sa abala
-Nagkamali ako
-Maaari po bang buksan ang bintana
-Okay lang
-Hindi ko pa alam
-Pag-iisipan ko muna
-Magandang umaga sa lahat
-Salamat po sa pagdating
-Ikinagagalak kong makilala po kayo
-Saan ako makakahanap ng sapatos
-May kulay asul ba nito
-Naghahanap ako ng regalo
-Magkano ito
-Maaari ko bang isukat ito
-May ibang kulay ba nito
-Kukunin ko ang dalawang ito
-May supot po ba kayo
-Maaari po bang ibalot ito bilang regalo
-Mesa para sa dalawa po
-Maaari po ba kaming umupo sa tabi ng bintana
-May reserbasyon kami
-Gusto ko po ng sabaw
-Maanghang ba ang pagkaing ito
-Maaari po bang walang sibuyas
-Allergic ako sa mani
-May gatas ba ito
-Hindi ako puwedeng kumain ng may itlog
-Maaari ba kaming magbayad nang hiwalay
-Kasama na ba ang serbisyo
-Gaano kalayo iyon
-Isang tiket po
-Kailan aalis ang susunod na tren
-Saang platform ito aalis
-Ilang hintuan pa
-Nasaan ang check-in counter
-Hindi ko naabutan ang konektadong biyahe
-Gusto kong mag-check in
-Anong oras ang almusal
-Masyadong maingay ang kuwarto
-Maaari po bang humingi ng dagdag na tuwalya
-Maaari bang kumuha ng litrato rito
-Ano ang kasaysayan ng lugar na ito
-Saan ang pinakamagandang tanawin
-Ipapadala ko po sa inyo ang ulat
-Babalikan ko po kayo ngayong araw
-Pakipadala po ito bago bukas
-Nakikita ba ng lahat ang screen ko
-May gusto po akong idagdag
-Iyon na po ang lahat mula sa akin
-Maaari po bang ipaliwanag muli
-Paano sinasabi ang salitang ito
-Ano ang takdang-aralin
-Pakibagalan po ang pananalita
-Masama ang pakiramdam ko
-May lagnat ako mula kahapon
-Kailangan ko ng gamot sa sakit ng ulo
-Iinumin ko ba ito kasabay ng pagkain
-Tumawag kayo ng doktor
-Pakitawag po ang ambulansya
-May nasaktan
-Hello, sino ito
-Maaari ko bang makausap ang manager
-Sandali lang po
-Maaari po ba ninyo akong tawagan pabalik
-Tatawagan kita mamaya
-Salamat sa mensahe mo
-Magkita tayo roon
-Hindi gumagana ang Wi-Fi
-Ano ang password ng Wi-Fi
-Maaari po ba ninyo akong tulungan sa app na ito
-Medyo kinakabahan ako
-Ganoon din ang akala ko
-Iba ang tingin ko rito
-Kumusta ang weekend mo
-Masaya akong makita ka ulit
-Mag-usap tayo ulit sa lalong madaling panahon
-Gusto mo bang sumama
-Salamat sa imbitasyon
-Gusto ko sana, pero may lakad ako
-Ano ang gagawin mo bukas
-Magkita tayo nang alas-seis
-Mainit ngayon
-Uulan na
-Nagbabago ang panahon
-Pakihubad ang sapatos mo
-Maaari mo bang buksan ang ilaw
-Ako ang maghuhugas ng pinggan
-Naghihilamos ako tuwing umaga
-Umaalis ako ng bahay nang alas-otso
-Karaniwang nagluluto ako sa bahay""",
-}
-T = build(LANG)
+
+LANG, T = anchored(CODES, """
+good to see you=Лепо је видети те|Lepo te je videti|Hyggelig å se deg|Masaya akong makita ka
+have a good evening=Пријатно вече|Prijeten večer|Ha en fin kveld|Magandang gabi
+please say hello to your family=Поздрави своју породицу|Pozdravi svojo družino|Hils familien din fra meg|Pakikumusta mo ako sa pamilya mo
+I am happy to be here=Драго ми је што сам овде|Veseli me, da sem tukaj|Jeg er glad for å være her|Masaya akong narito
+I am new here=Овде сам тек недавно|Tu sem šele nedavno|Jeg er ny her|Bago ako rito
+I have two brothers=Имам два брата|Imam dva brata|Jeg har to brødre|May dalawa akong kapatid na lalaki
+I have been living here for a year=Овде живим већ годину дана|Tu živim že eno leto|Jeg har bodd her i ett år|Isang taon na akong nakatira rito
+it is nice here=Овде је лепо|Tukaj je lepo|Det er fint her|Maganda rito
+are you from here=Јеси ли одавде|Si od tod|Er du herfra|Taga-rito ka ba
+do you come here often=Долазиш ли често овамо|Pogosto prihajaš sem|Kommer du ofte hit|Madalas ka ba rito
+what brings you here=Шта те доводи овамо|Kaj te pripelje sem|Hva bringer deg hit|Ano ang dahilan ng pagpunta mo rito
+good luck with your exam=Срећно на испиту|Srečno pri izpitu|Lykke til med eksamen|Good luck sa pagsusulit mo
+I hope everything goes well=Надам се да ће све проћи добро|Upam, da bo vse dobro|Jeg håper alt går bra|Sana maging maayos ang lahat
+thanks for waiting=Хвала што сте причекали|Hvala, ker ste počakali|Takk for at dere ventet|Salamat sa paghihintay
+sorry to bother you=Извините на сметњи|Oprostite za motnjo|Beklager at jeg forstyrrer|Pasensya na sa abala
+I made a mistake=То је моја грешка|To je moja napaka|Jeg gjorde en feil|Nagkamali ako
+would you mind opening the window=Можете ли да отворите прозор|Bi lahko odprli okno|Kan dere åpne vinduet|Maaari po bang buksan ang bintana
+that is fine=У реду је|V redu je|Det går bra|Okay lang
+I do not know yet=Још не знам|Še ne vem|Jeg vet ikke ennå|Hindi ko pa alam
+let me think about it=Пусти ме да размислим|Naj premislim|La meg tenke på det|Pag-iisipan ko muna
+good morning, everyone=Добро јутро свима|Dobro jutro vsem|God morgen alle sammen|Magandang umaga sa lahat
+thank you for coming=Хвала што сте дошли|Hvala, da ste prišli|Takk for at dere kom|Salamat po sa pagdating
+it is a pleasure to meet you=Драго ми је што смо се упознали|Veseli me, da vas spoznam|Hyggelig å møte dere|Ikinagagalak kong makilala po kayo
+where can I find shoes=Где могу да нађем ципеле|Kje najdem čevlje|Hvor finner jeg sko|Saan ako makakahanap ng sapatos
+do you have this in blue=Имате ли ово у плавој боји|Imate to v modri barvi|Har dere denne i blått|May kulay asul ba nito
+I am looking for a gift=Тражим поклон|Iščem darilo|Jeg leter etter en gave|Naghahanap ako ng regalo
+how much is this=Колико ово кошта|Koliko to stane|Hvor mye koster denne|Magkano ito
+can I try this on=Могу ли ово да пробам|Lahko to pomerim|Kan jeg prøve denne|Maaari ko bang isukat ito
+do you have it in another color=Имате ли другу боју|Imate to v drugi barvi|Har dere den i en annen farge|May ibang kulay ba nito
+I will take these two=Узимам ова два|Vzamem ta dva|Jeg tar disse to|Kukunin ko ang dalawang ito
+do you have a bag=Имате ли кесу|Imate vrečko|Har dere en pose|May supot po ba kayo
+could you wrap it as a gift=Можете ли то да упакујете као поклон|Lahko to zapakirate kot darilo|Kan dere pakke den inn som gave|Maaari po bang ibalot ito bilang regalo
+a table for two, please=Сто за двоје, молим|Mizo za dva, prosim|Et bord for to, takk|Mesa para sa dalawa po
+could we sit by the window=Можемо ли да седнемо поред прозора|Lahko sedimo ob oknu|Kan vi sitte ved vinduet|Maaari po ba kaming umupo sa tabi ng bintana
+we have a reservation=Имамо резервацију|Imamo rezervacijo|Vi har en reservasjon|May reserbasyon kami
+I would like the soup=Молим супу|Juho, prosim|Jeg vil gjerne ha suppen|Gusto ko po ng sabaw
+is this dish spicy=Да ли је ово јело љуто|Je ta jed pekoča|Er denne retten sterk|Maanghang ba ang pagkaing ito
+could I have it without onions=Може ли без лука|Lahko brez čebule|Kan jeg få den uten løk|Maaari po bang walang sibuyas
+I am allergic to nuts=Имам алергију на орашасте плодове|Imam alergijo na oreščke|Jeg er allergisk mot nøtter|Allergic ako sa mani
+does it contain milk=Да ли садржи млеко|Ali vsebuje mleko|Inneholder den melk|May gatas ba ito
+I cannot eat anything with eggs=Не смем да једем ништа с јајима|Ne smem jesti ničesar z jajci|Jeg kan ikke spise noe med egg|Hindi ako puwedeng kumain ng may itlog
+could we pay separately=Можемо ли да платимо одвојено|Lahko plačamo ločeno|Kan vi betale hver for oss|Maaari ba kaming magbayad nang hiwalay
+is the service included=Да ли је услуга урачуната|Je postrežba všteta|Er service inkludert|Kasama na ba ang serbisyo
+how far is it=Колико је далеко|Kako daleč je|Hvor langt er det|Gaano kalayo iyon
+one ticket, please=Једну карту, молим|Eno vozovnico, prosim|En billett, takk|Isang tiket po
+when does the next train leave=Када полази следећи воз|Kdaj odpelje naslednji vlak|Når går neste tog|Kailan aalis ang susunod na tren
+which platform does it leave from=Са ког перона полази|Iz katerega perona odpelje|Fra hvilket spor går det|Saang platform ito aalis
+how many stops is it=Колико је станица|Koliko postaj je|Hvor mange stopp er det|Ilang hintuan pa
+where is the check-in desk=Где је шалтер за пријаву|Kje je okence za prijavo|Hvor er innsjekkingsskranken|Nasaan ang check-in counter
+I missed my connection=Пропао ми је прикључни лет|Povezava mi je ušla|Jeg rakk ikke tilkoblingen|Hindi ko naabutan ang konektadong biyahe
+I would like to check in=Желим да се пријавим|Želim se prijaviti|Jeg vil gjerne sjekke inn|Gusto kong mag-check in
+what time is breakfast=У колико сати је доручак|Ob kateri uri je zajtrk|Når er det frokost|Anong oras ang almusal
+the room is too noisy=Соба је превише бучна|Soba je preglasna|Rommet er for bråkete|Masyadong maingay ang kuwarto
+could I have an extra towel=Могу ли да добијем још један пешкир|Lahko dobim še eno brisačo|Kan jeg få et ekstra håndkle|Maaari po bang humingi ng dagdag na tuwalya
+can we take a photo here=Смемо ли овде да фотографишемо|Smemo tukaj fotografirati|Kan vi ta bilder her|Maaari bang kumuha ng litrato rito
+what is the history of this place=Каква је историја овог места|Kakšna je zgodovina tega kraja|Hva er historien til dette stedet|Ano ang kasaysayan ng lugar na ito
+where is the best view=Где је најлепши поглед|Kje je najlepši razgled|Hvor er den beste utsikten|Saan ang pinakamagandang tanawin
+I will send you the report=Послаћу вам извештај|Poročilo vam pošljem|Jeg sender dere rapporten|Ipapadala ko po sa inyo ang ulat
+I will get back to you today=Јавићу вам се данас|Danes se vam oglasim|Jeg kommer tilbake til dere i dag|Babalikan ko po kayo ngayong araw
+please send it by tomorrow=Пошаљите то до сутра, молим|Pošljite to do jutri, prosim|Send den innen i morgen, takk|Pakipadala po ito bago bukas
+can everyone see my screen=Да ли сви виде мој екран|Ali vsi vidijo moj zaslon|Kan alle se skjermen min|Nakikita ba ng lahat ang screen ko
+I would like to add something=Желим нешто да додам|Želim nekaj dodati|Jeg vil gjerne legge til noe|May gusto po akong idagdag
+that is all from my side=С моје стране то је све|Z moje strani je to vse|Det var alt fra min side|Iyon na po ang lahat mula sa akin
+can you explain it again=Можете ли то поново да објасните|Lahko to razložite še enkrat|Kan dere forklare det en gang til|Maaari po bang ipaliwanag muli
+how do you say this word=Како се каже ова реч|Kako se reče ta beseda|Hvordan sier man dette ordet|Paano sinasabi ang salitang ito
+what is the homework=Шта је за домаћи|Kaj je za domačo nalogo|Hva er leksa|Ano ang takdang-aralin
+please speak slowly=Говорите споро, молим|Govorite počasi, prosim|Snakk sakte, takk|Pakibagalan po ang pananalita
+I do not feel well=Не осећам се добро|Ne počutim se dobro|Jeg føler meg ikke bra|Masama ang pakiramdam ko
+I have had a fever since yesterday=Имам температуру од јуче|Od včeraj imam vročino|Jeg har hatt feber siden i går|May lagnat ako mula kahapon
+I need something for a headache=Треба ми нешто за главобољу|Potrebujem nekaj proti glavobolu|Jeg trenger noe mot hodepine|Kailangan ko ng gamot sa sakit ng ulo
+should I take it with food=Да ли да га узмем уз храну|Ali naj to vzamem s hrano|Skal jeg ta den sammen med mat|Iinumin ko ba ito kasabay ng pagkain
+call a doctor=Позовите лекара|Pokličite zdravnika|Ring en lege|Tumawag kayo ng doktor
+please call an ambulance=Позовите хитну помоћ, молим|Pokličite reševalce, prosim|Ring en ambulanse, takk|Pakitawag po ang ambulansya
+someone is hurt=Неко је повређен|Nekdo je poškodovan|Noen er skadd|May nasaktan
+hello, who is this=Хало, ко је|Halo, kdo je|Hallo, hvem er det|Hello, sino ito
+can I speak to the manager=Могу ли да разговарам с управником|Lahko govorim z vodjo|Kan jeg snakke med lederen|Maaari ko bang makausap ang manager
+please hold on a moment=Сачекајте тренутак, молим|Počakajte trenutek, prosim|Vent et øyeblikk, takk|Sandali lang po
+could you call me back=Можете ли да ме позовете назад|Lahko me pokličete nazaj|Kan dere ringe meg tilbake|Maaari po ba ninyo akong tawagan pabalik
+I will call you later=Позваћу те касније|Pokličem te pozneje|Jeg ringer deg senere|Tatawagan kita mamaya
+thanks for your message=Хвала на поруци|Hvala za sporočilo|Takk for meldingen din|Salamat sa mensahe mo
+see you there=Видимо се тамо|Se vidimo tam|Vi sees der|Magkita tayo roon
+the wi-fi is not working=Вај-фај не ради|Wi-Fi ne deluje|Wifi fungerer ikke|Hindi gumagana ang Wi-Fi
+what is the wi-fi password=Која је лозинка за вај-фај|Kakšno je geslo za Wi-Fi|Hva er passordet til wifi|Ano ang password ng Wi-Fi
+can you help me with this app=Можете ли да ми помогнете са овом апликацијом|Mi lahko pomagate s to aplikacijo|Kan dere hjelpe meg med denne appen|Maaari po ba ninyo akong tulungan sa app na ito
+I am a little nervous=Помало ме хвата трема|Imam malo treme|Jeg er litt nervøs|Medyo kinakabahan ako
+I think so too=И ја тако мислим|Tudi jaz tako mislim|Det synes jeg også|Ganoon din ang akala ko
+I see it differently=Ја то видим другачије|Jaz to vidim drugače|Jeg ser det annerledes|Iba ang tingin ko rito
+how was your weekend=Како је прошао викенд|Kakšen je bil vikend|Hvordan var helgen din|Kumusta ang weekend mo
+it is good to see you again=Лепо је опет те видети|Lepo te je spet videti|Hyggelig å se deg igjen|Masaya akong makita ka ulit
+let us catch up soon=Чујмо се ускоро|Kmalu se spet slišimo|La oss snakke sammen snart|Mag-usap tayo ulit sa lalong madaling panahon
+do you want to come=Хоћеш ли да дођеш|Ali greš zraven|Vil du være med|Gusto mo bang sumama
+thank you for the invitation=Хвала на позиву|Hvala za povabilo|Takk for invitasjonen|Salamat sa imbitasyon
+I would love to, but I am busy=Радо бих, али имам обавезе|Z veseljem, a imam obveznosti|Gjerne, men jeg har andre planer|Gusto ko sana, pero may lakad ako
+what are you doing tomorrow=Шта радиш сутра|Kaj počneš jutri|Hva gjør du i morgen|Ano ang gagawin mo bukas
+let us meet at six=Нађимо се у шест|Dobimo se ob šestih|La oss møtes klokken seks|Magkita tayo nang alas-seis
+it is hot today=Данас је вруће|Danes je vroče|Det er varmt i dag|Mainit ngayon
+it is going to rain=Пашће киша|Deževalo bo|Det kommer til å regne|Uulan na
+the weather is changing=Време се мења|Vreme se spreminja|Været er i endring|Nagbabago ang panahon
+please take off your shoes=Изуј ципеле, молим те|Sezuj čevlje, prosim|Ta av deg skoene, takk|Pakihubad ang sapatos mo
+could you turn on the light=Можеш ли да упалиш светло|Lahko prižgeš luč|Kan du skru på lyset|Maaari mo bang buksan ang ilaw
+I will wash the dishes=Ја ћу да оперем судове|Jaz bom pomil posodo|Jeg tar oppvasken|Ako ang maghuhugas ng pinggan
+I wash my face every morning=Сваког јутра перем лице|Vsako jutro si umijem obraz|Jeg vasker ansiktet hver morgen|Naghihilamos ako tuwing umaga
+I leave home at eight=Из куће одлазим у осам|Od doma odidem ob osmih|Jeg drar hjemmefra klokken åtte|Umaalis ako ng bahay nang alas-otso
+I usually cook at home=Обично кувам код куће|Običajno kuham doma|Vanligvis lager jeg mat hjemme|Karaniwang nagluluto ako sa bahay
+""", build, numbered=False)

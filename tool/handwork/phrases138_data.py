@@ -1,67 +1,15 @@
-"""Phrases batch 138 (wave 5, slice 592:598): ar lt lv et af gl bs sq mk be. Index-checked; gender-neutral wording; blank = unsure."""
+"""Phrases batch 138 (wave 5, slice 592:598): ar lt lv et af gl bs sq mk be. Keyed by English; gender-neutral wording; blank = unsure."""
+from phrase_columns import anchored
 from w5 import build
 A, B = 592, 598
 CODES = ['lt', 'lv', 'et', 'af', 'gl', 'bs', 'sq', 'mk', 'be']
 SCRIPT = {'lt': 'Latn', 'lv': 'Latn', 'et': 'Latn', 'af': 'Latn', 'gl': 'Latn', 'bs': 'Latn', 'sq': 'Latn', 'mk': 'Cyrl', 'be': 'Cyrl'}
-LANG = {}
-LANG['ar'] = """001 سأعود إليك بحلول الغد
-002 يرجى رفع اليد إن كان لديك سؤال
-003 حصلت على درجة عالية في الاختبار
-004 سآخذ قيلولة قصيرة
-005 لنذهب في نزهة في الحديقة
-006 هل لديك شاحن يمكنني استعارته"""
-LANG['lt'] = """001 Atsakysiu iki rytojaus
-002 Pakelkite ranką, jei turite klausimą
-003 Testą parašiau aukštu pažymiu
-004 Trumpam numigsiu
-005 Eikime į iškylą parke
-006 Ar turi įkroviklį, kurį galėčiau pasiskolinti"""
-LANG['lv'] = """001 Atbildēšu līdz rītdienai
-002 Paceliet roku, ja ir jautājums
-003 Testā saņēmu augstu atzīmi
-004 Īsi nosnauzīšos
-005 Dosimies pikniku parkā
-006 Vai tev ir lādētājs, ko varu aizņemties"""
-LANG['et'] = """001 Vastan homseks
-002 Tõstke käsi, kui teil on küsimus
-003 Sain testist kõrge hinde
-004 Võtan kiire uinaku
-005 Lähme pargis piknikule
-006 Kas sul on laadija, mida laenata"""
-LANG['af'] = """001 Ek sal teen môre terugkom
-002 Steek jou hand op vir vrae
-003 Ek het 'n hoë punt gekry
-004 Ek gaan vinnig 'n slapie doen
-005 Kom ons gaan piekniek in die park
-006 Het jy 'n laaier om te leen"""
-LANG['gl'] = """001 Respondereiche para mañá
-002 Levante a man se ten unha pregunta
-003 Saquei boa nota no exame
-004 Vou botar unha sesta rápida
-005 Imos de picnic ao parque
-006 Tes un cargador que me poidas deixar"""
-LANG['bs'] = """001 Javit ću se do sutra
-002 Podignite ruku ako imate pitanje
-003 Na testu je ocjena visoka
-004 Odspavat ću malo
-005 Idemo na piknik u park
-006 Imaš li punjač koji mogu posuditi"""
-LANG['sq'] = """001 Do të përgjigjem deri nesër
-002 Ngrini dorën nëse keni pyetje
-003 Mora notë të lartë në test
-004 Do të bëj një sy gjumë
-005 Të shkojmë për piknik në park
-006 A ke karikues për hua"""
-LANG['mk'] = """001 Ќе одговорам до утре
-002 Кревете рака ако имате прашање
-003 Добив висока оценка на тестот
-004 Ќе дремнам малку
-005 Да одиме на пикник во паркот
-006 Имаш ли полнач за позајмување"""
-LANG['be'] = """001 Адкажу да заўтра
-002 Падніміце руку, калі ёсць пытанне
-003 У тэсце высокая адзнака
-004 Крыху ўздрамну
-005 Пойдзем на пікнік у парк
-006 Ці ёсць зарадка, каб пазычыць"""
-T = build(LANG, A, B)
+
+LANG, T = anchored(['ar', *CODES], """
+I will get back to you by tomorrow=سأردّ عليك غدًا على أبعد تقدير|Atsakysiu iki rytojaus|Atbildēšu līdz rītdienai|Vastan homseks|Ek sal jou teen môre antwoord|Respondereiche para mañá|Javit ću se do sutra|Do të përgjigjem deri nesër|Ќе одговорам до утре|Адкажу да заўтра
+please raise your hand if you have a question=يرجى رفع يدك إن كان لديك سؤال|Pakelkite ranką, jei turite klausimą|Paceliet roku, ja ir jautājums|Tõstke käsi, kui teil on küsimus|Steek jou hand op as jy 'n vraag het|Levante a man se ten unha pregunta|Podignite ruku ako imate pitanje|Ngrini dorën nëse keni pyetje|Кревете рака ако имате прашање|Падніміце руку, калі ёсць пытанне
+I got a high grade on the test=حصلت على درجة عالية في الاختبار|Už testą gavau aukštą pažymį|Testā saņēmu augstu vērtējumu|Sain testist kõrge hinde|Ek het 'n hoë punt vir die toets gekry|Saquei boa nota no exame|Dobio sam visoku ocjenu na testu|Mora notë të lartë në test|Добив висока оценка на тестот|Я атрымаў высокую адзнаку за тэст
+I am going to take a quick nap=سآخذ غفوة قصيرة|Trumpam numigsiu|Īsi nosnauzīšos|Võtan kiire uinaku|Ek gaan vinnig 'n slapie doen|Vou botar unha sesta rápida|Odspavat ću malo|Do të bëj një sy gjumë|Ќе дремнам малку|Крыху ўздрамну
+let us go for a picnic in the park=لنذهب في نزهة في الحديقة|Eikime į iškylą parke|Dosimies pikniku parkā|Lähme pargis piknikule|Kom ons gaan piekniek in die park|Imos de picnic ao parque|Idemo na piknik u park|Të shkojmë për piknik në park|Да одиме на пикник во паркот|Пойдзем на пікнік у парк
+do you have a charger I can borrow=هل لديك شاحن يمكنني استعارته|Ar turi įkroviklį, kurį galėčiau pasiskolinti|Vai tev ir lādētājs, ko varu aizņemties|Kas sul on laadija, mida laenata|Het jy 'n laaier om te leen|Tes un cargador que me poidas deixar|Imaš li punjač koji mogu posuditi|A ke karikues për hua|Имаш ли полнач за позајмување|Ці ёсць зарадка, каб пазычыць
+""", build, A, B)
