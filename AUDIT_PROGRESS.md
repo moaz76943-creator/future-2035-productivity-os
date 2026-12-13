@@ -208,3 +208,4 @@ and byte-for-byte regeneration.
 | 15 | hr, bs, sr, sl, bg, mk | 261 | Jobs, restaurant requests, polite speech and feeling unwell |
 | 16 | nl, af, da, nb, sv, is | 319 | Food categories, shopping, introductions and getting directions |
 | 17 | ca, gl, ro, eu, sq, el | 279 | Everyday objects, clothing and directions |
+| 18 | ja, ko, zh, zh_Hant, vi, th | 169 | Greetings, occupations, ordering food and asking for language help |

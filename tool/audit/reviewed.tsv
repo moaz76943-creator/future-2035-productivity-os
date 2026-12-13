@@ -32,6 +32,10 @@ assets/taxonomy/names/is.json	1	8c9333fed200
 assets/taxonomy/names/is.json	2	32631d387602
 assets/taxonomy/names/it.json	1	cf3926723be5
 assets/taxonomy/names/it.json	2	0a5746ddedcc
+assets/taxonomy/names/ja.json	1	4087fdd0940c
+assets/taxonomy/names/ja.json	2	811198ab6d86
+assets/taxonomy/names/ko.json	1	dbf7efe80ba5
+assets/taxonomy/names/ko.json	2	fe8f8d49859b
 assets/taxonomy/names/mk.json	1	73dd6cff3c4e
 assets/taxonomy/names/mk.json	2	b24269d4df18
 assets/taxonomy/names/nb.json	1	e8ab350f5bae
@@ -56,8 +60,16 @@ assets/taxonomy/names/sr.json	1	f4d321805259
 assets/taxonomy/names/sr.json	2	30b0c6690085
 assets/taxonomy/names/sv.json	1	990a2479ac00
 assets/taxonomy/names/sv.json	2	48d8f6025919
+assets/taxonomy/names/th.json	1	4c46f3183a23
+assets/taxonomy/names/th.json	2	ebc2a6620f5c
 assets/taxonomy/names/uk.json	1	4ae358e1d0d6
 assets/taxonomy/names/uk.json	2	d35693b8f162
+assets/taxonomy/names/vi.json	1	5117eb4fd723
+assets/taxonomy/names/vi.json	2	ac4779acfad8
+assets/taxonomy/names/zh.json	1	aaf40826d09c
+assets/taxonomy/names/zh.json	2	cc48553770b3
+assets/taxonomy/names/zh_Hant.json	1	4e41555caf33
+assets/taxonomy/names/zh_Hant.json	2	101d405229c0
 lib/l10n/app_af.arb	13	dcf0812858b6
 lib/l10n/app_ar.arb	13	b6744d20a6b0
 lib/l10n/app_az.arb	13	fa27e000a3e5
