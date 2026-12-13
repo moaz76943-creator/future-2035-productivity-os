@@ -284,3 +284,10 @@ Reviewed chunk 1 for bs, cs, hr, pl, sk, sl and sr. Verified 53 edits to
 session labels, reminders and time validation. The reminders refer to
 remembering the material on the cards. All 71 locales passed structural
 checks. ARB meaning review is at 111 of 888.
+
+## Batch 32 · timer terms and data messages
+
+Reviewed chunk 1 for el, et, eu, hu, lt, lv and sq. Verified 60 edits,
+including the Estonian data safety message, Lithuanian concentration labels
+and Albanian unpin action. All 71 locales passed structural checks.
+ARB meaning review is at 118 of 888.
