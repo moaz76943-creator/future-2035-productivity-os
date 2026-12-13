@@ -427,3 +427,9 @@ Verified all 71 locales. ARB meaning review is at 238 of 888.
 Reviewed chunk 3 for ar, fa, ur. Reworded the prompt to set a first goal and explained the effect
 of completing each linked task. Preserved plural forms and placeholders.
 Verified all 71 locales. ARB meaning review is at 241 of 888.
+
+## Batch 52 · Clarify note links and goal tracking in four Slavic locales
+
+Reviewed chunk 3 for be, pl, ru, uk. Clarified which notes link to the current note and how
+to record habits. Fixed ambiguous Russian daily frequency wording.
+Verified all 71 locales. ARB meaning review is at 245 of 888.
