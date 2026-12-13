@@ -156,7 +156,7 @@ class SettingsScreen extends ConsumerWidget {
                             ),
                             ButtonSegment(
                               value: ThemePreference.dark,
-                              icon: const Icon(Icons.dark_mode_rounded),
+                              icon: const Icon(Icons.spa_outlined),
                               label: Text(l10n.themeDark),
                             ),
                             ButtonSegment(

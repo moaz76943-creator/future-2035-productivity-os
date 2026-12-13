@@ -60,7 +60,7 @@ class LuminousChoiceChip extends StatelessWidget {
       onSelected: onSelected,
       showCheckmark: showCheckmark,
       checkmarkColor: fg,
-      labelStyle: TextStyle(
+      labelStyle: Theme.of(context).textTheme.labelLarge!.copyWith(
         color: fg,
         fontWeight: selected ? FontWeight.w700 : FontWeight.w600,
         // Same soft text shadow as the Review cards keeps white readable on the light green.

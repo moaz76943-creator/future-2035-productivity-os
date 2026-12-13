@@ -1660,7 +1660,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get themeLight => 'Hell';
 
   @override
-  String get themeDark => 'Dunkel';
+  String get themeDark => 'Sanft';
 
   @override
   String get themeSystem => 'System';
@@ -2782,7 +2782,7 @@ class AppLocalizationsDe extends AppLocalizations {
       'Wähle die Sprache für die ganze App. Die Namen stehen in ihrer eigenen Sprache.';
 
   @override
-  String get settingsThemeHint => 'Hell, dunkel oder wie das System';
+  String get settingsThemeHint => 'Wähle ein Design';
 
   @override
   String settingsDecrease(String setting) {
@@ -4322,12 +4322,6 @@ class AppLocalizationsDe extends AppLocalizations {
       'Schalte bis zu sechs echte Aufnahmen ein, stelle jede Lautstärke ein und speichere die Mischung unter einem Namen. Sie laufen im Hintergrund weiter, und ein Schlaftimer kann sie stoppen. Musik wird nicht verwendet.';
 
   @override
-  String get faqReadingQ => 'Wie lese ich meine eigenen Texte?';
-
-  @override
-  String get faqReadingA => 'Öffne das Lesestudio, füge einen Text oder eine Datei hinzu und lies auf deine Art. Tippe auf einen Satz, um ihn zu hören und als Lernkarte zu speichern. Beim Lesen können leise Naturklänge laufen.';
-
-  @override
   String get faqCalendarQ => 'Kann der Kalender Hidschri-Daten anzeigen?';
 
   @override
@@ -5529,4 +5523,11 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Standardbild';
+
+  @override
+  String get faqReadingQ => 'Wie lese ich meine eigenen Texte?';
+
+  @override
+  String get faqReadingA =>
+      'Öffne das Lesestudio, füge einen Text oder eine Datei hinzu und lies auf deine Art. Tippe auf einen Satz, um ihn zu hören und als Lernkarte zu speichern. Beim Lesen können leise Naturklänge laufen.';
 }

@@ -55,23 +55,26 @@ class LuxColors extends ThemeExtension<LuxColors> {
     isDark: false,
   );
 
-  static const dark = LuxColors(
-    background: Palette.abyss,
-    surface: Palette.midnight,
-    surfaceRaised: Palette.dusk,
-    recessed: Color(0xFF060609),
-    hairline: Palette.twilight,
-    ink: Palette.moon,
-    ink2: Palette.moon2,
-    ink3: Palette.moon3,
-    glass: Color(0x99121219),
-    glassBorder: Color(0x33FFFFFF),
-    shadow: Color(0x66000000),
-    success: Color(0xFF34D399),
-    warning: Color(0xFFFBBF24),
-    danger: Color(0xFFFF6B7A),
-    isDark: true,
+  // Lower glare with pale mint surfaces while retaining light-mode contrast.
+  static const soft = LuxColors(
+    background: Color(0xFFE2F1EC),
+    surface: Color(0xFFF3FBF8),
+    surfaceRaised: Palette.white,
+    recessed: Color(0xFFD9EBE6),
+    hairline: Color(0xFFC2DAD3),
+    ink: Color(0xFF1E3B46),
+    ink2: Palette.ink2,
+    ink3: Palette.ink3,
+    glass: Color(0xB8FFFFFF),
+    glassBorder: Color(0xCCFFFFFF),
+    shadow: Color(0x1A0D7A7E),
+    success: Color(0xFF0E9F6E),
+    warning: Color(0xFFB7791F),
+    danger: Color(0xFFDC3545),
+    isDark: false,
   );
+
+  static const dark = soft;
 
   @override
   LuxColors copyWith() => this;
@@ -156,8 +159,4 @@ abstract final class AppFonts {
     'Latn' || 'Cyrl' || 'Grek' => true,
     _ => false,
   };
-}
-
-extension on LuxColors {
-  Color silverOr(Brightness b) => b == Brightness.dark ? Palette.twilight : Palette.silver;
 }

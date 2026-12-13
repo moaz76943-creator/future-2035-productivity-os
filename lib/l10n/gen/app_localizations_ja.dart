@@ -1585,7 +1585,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get themeLight => 'ライト';
 
   @override
-  String get themeDark => 'ダーク';
+  String get themeDark => 'やわらか';
 
   @override
   String get themeSystem => 'システム';
@@ -2633,7 +2633,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get settingsLanguageHint => 'アプリ全体の言語を選びます。言語名はその言語で表示されます。';
 
   @override
-  String get settingsThemeHint => 'ライト、ダーク、またはシステムに合わせる';
+  String get settingsThemeHint => 'テーマを選択';
 
   @override
   String settingsDecrease(String setting) {
@@ -4103,12 +4103,6 @@ class AppLocalizationsJa extends AppLocalizations {
       '本物の録音を最大6つオンにし、それぞれ音量を調整して、名前を付けてミックスを保存できます。バックグラウンドでも再生が続き、スリープタイマーで止められます。音楽は使いません。';
 
   @override
-  String get faqReadingQ => '自分のテキストを読むには？';
-
-  @override
-  String get faqReadingA => '読書スタジオを開き、テキストやファイルを追加して、自分のスタイルで読みます。文をタップすると音声を聞けて、カードとして保存できます。読みながら静かな自然の音を流せます。';
-
-  @override
   String get faqCalendarQ => 'カレンダーにヒジュラ暦を表示できますか？';
 
   @override
@@ -5275,4 +5269,11 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get focusBgDefault => '標準の画像';
+
+  @override
+  String get faqReadingQ => '自分のテキストを読むには？';
+
+  @override
+  String get faqReadingA =>
+      '読書スタジオを開き、テキストやファイルを追加して、自分のスタイルで読みます。文をタップすると音声を聞けて、カードとして保存できます。読みながら静かな自然の音を流せます。';
 }

@@ -1,4 +1,4 @@
-    93 lib/app/app.dart  [FutureOsApp]
+    90 lib/app/app.dart  [FutureOsApp]
    108 lib/app/bootstrap/bootstrap.dart
     19 lib/app/bootstrap/font_licenses.dart
     61 lib/app/bootstrap/startup_error_app.dart  [StartupFailure,StartupErrorApp]
@@ -26,8 +26,8 @@
     38 lib/core/database/tables/reading.dart  [ReadingTexts]
     20 lib/core/database/tables.dart  [Timestamps]
     96 lib/core/database/upgrade_snapshot.dart  [UpgradeSnapshot]
-   163 lib/core/design_system/app_theme/lux_colors.dart  [LuxColors,LuxThemeX,AppFonts]
-   313 lib/core/design_system/app_theme.dart  [AppTheme]
+   162 lib/core/design_system/app_theme/lux_colors.dart  [LuxColors,LuxThemeX,AppFonts]
+   305 lib/core/design_system/app_theme.dart  [AppTheme]
     82 lib/core/design_system/components/app_sheet.dart  [SheetBottomGuard]
    306 lib/core/design_system/components/charts.dart  [ChartPoint,GlowBarChart,_BarPainter]
    282 lib/core/design_system/components/indicators.dart  [GlowRing,_RingPainter,GlowBar]
@@ -91,7 +91,7 @@
     33 lib/features/analytics/domain/weekly_recap.dart  [WeeklyRecap]
    189 lib/features/analytics/presentation/analytics_screen/analytics_cards.dart  [_TwoColumn,_EstimatedCard,_DayChartCard]
    195 lib/features/analytics/presentation/analytics_screen/analytics_screen_state.dart  [_AnalyticsScreenState,_Body]
-   115 lib/features/analytics/presentation/analytics_screen/horizontal_bar.dart  [_HorizontalBar,_ProjectProgressCard]
+   117 lib/features/analytics/presentation/analytics_screen/horizontal_bar.dart  [_HorizontalBar,_ProjectProgressCard]
     36 lib/features/analytics/presentation/analytics_screen.dart  [AnalyticsScreen]
     60 lib/features/analytics/presentation/weekly_recap_card.dart  [WeeklyRecapCard]
    122 lib/features/assistant/application/assistant_providers.dart  [TodayPlan]
@@ -163,7 +163,7 @@
    135 lib/features/engagement/presentation/engagement_card.dart  [EngagementCard,_EngagementCardState]
     68 lib/features/engagement/presentation/engagement_share.dart
     86 lib/features/engagement/presentation/milestone_card.dart  [MilestoneCard]
-    96 lib/features/engagement/presentation/pride_card_image.dart  [PrideCardImage]
+   103 lib/features/engagement/presentation/pride_card_image.dart  [PrideCardImage]
     27 lib/features/engagement/presentation/share_action.dart  [ShareAction]
     51 lib/features/flashcards/application/deck_order.dart  [DeckOrderNotifier]
    100 lib/features/flashcards/application/deck_view_prefs.dart  [DeckSort,DeckViewPrefs,DeckViewPrefsController]
@@ -243,7 +243,7 @@
    183 lib/features/flashcards/presentation/decks_screen/deck_tiles.dart  [_DeckTile,_DeckPicture,_DeckRing]
    112 lib/features/flashcards/presentation/decks_screen.dart  [DecksScreen]
     38 lib/features/flashcards/presentation/game_meta.dart
-   110 lib/features/flashcards/presentation/game_share_card.dart  [GameShareCard]
+   127 lib/features/flashcards/presentation/game_share_card.dart  [GameShareCard]
    367 lib/features/flashcards/presentation/review_screen/flip_card.dart  [_FlipCard,_RatingBar]
     64 lib/features/flashcards/presentation/review_screen/memory_hint.dart  [_MemoryHint]
     67 lib/features/flashcards/presentation/review_screen/rating_button.dart  [_RatingButton,FieldItem]
@@ -254,7 +254,7 @@
    193 lib/features/flashcards/presentation/review_screen/review_views.dart  [_ReviewViews]
    106 lib/features/flashcards/presentation/review_screen.dart  [ReviewScreen]
    276 lib/features/flashcards/presentation/study_sheets/layout_sheet_state.dart  [_LayoutSheetState]
-   291 lib/features/flashcards/presentation/study_sheets/speech_sheet.dart  [_SpeechSheet,_SpeechSheetState,_SliderRow]
+   296 lib/features/flashcards/presentation/study_sheets/speech_sheet.dart  [_SpeechSheet,_SpeechSheetState,_SliderRow]
    177 lib/features/flashcards/presentation/study_sheets/study_sheet.dart  [_StudySheet,_LayoutSheet]
     83 lib/features/flashcards/presentation/study_sheets.dart
    300 lib/features/flashcards/presentation/widgets/card_form_sheet/card_form_sheet_state.dart  [_CardFormSheetState]
@@ -316,7 +316,7 @@
    200 lib/features/focus/presentation/focus_screen/timer_background.dart  [FocusBg,DefaultBg,ColorBg]
    101 lib/features/focus/presentation/focus_screen/timer_style.dart  [_TimerFace,_ModeSelector]
     92 lib/features/focus/presentation/focus_screen.dart  [_StopChoice,FocusScreen]
-   300 lib/features/focus/presentation/focus_time_sheet.dart  [FocusPreset,_FocusTimeSheet,_FocusTimeSheetState]
+   302 lib/features/focus/presentation/focus_time_sheet.dart  [FocusPreset,_FocusTimeSheet,_FocusTimeSheetState]
    279 lib/features/focus/presentation/immersive_focus_screen.dart  [ImmersiveFocusScreen,_ImmersiveFocusScreenState,_Controls]
    358 lib/features/focus/presentation/session_plan.dart  [SessionPlanCard,_PresetRow,_PlanSwitch]
     62 lib/features/goals/application/goals_providers.dart
@@ -339,7 +339,7 @@
    132 lib/features/habits/presentation/widgets/habit_visuals.dart  [HabitCheckInButton,StreakLabel]
    211 lib/features/help/domain/feature_guide.dart  [GuideEntry]
     78 lib/features/help/presentation/help_screen.dart  [HelpScreen]
-   135 lib/features/help/presentation/tour_sheet.dart  [TourLauncher,_TourLauncherState,_Tour]
+   140 lib/features/help/presentation/tour_sheet.dart  [TourLauncher,_TourLauncherState,_Tour]
    349 lib/features/notes/application/note_text.dart  [NoteLineKind,NoteText,NoteListFormatter]
     42 lib/features/notes/application/notes_providers.dart
    149 lib/features/notes/data/note_images.dart  [NoteImageRefs,NoteImageLayout,ImageShrinker]
@@ -375,7 +375,7 @@
    168 lib/features/prayer/domain/prayer_cities.dart  [PrayerCity]
     47 lib/features/prayer/presentation/next_prayer_chip.dart  [NextPrayerChip]
     27 lib/features/prayer/presentation/prayer_labels.dart
-   213 lib/features/prayer/presentation/prayer_sheet.dart  [_PrayerSheet,_CityPicker,_CityPickerState]
+   212 lib/features/prayer/presentation/prayer_sheet.dart  [_PrayerSheet,_CityPicker,_CityPickerState]
     30 lib/features/projects/application/projects_providers.dart
     95 lib/features/projects/data/milestones_repository.dart  [MilestonesRepository]
    125 lib/features/projects/data/projects_repository.dart  [ProjectProgress,ProjectDraft,ProjectsRepository]

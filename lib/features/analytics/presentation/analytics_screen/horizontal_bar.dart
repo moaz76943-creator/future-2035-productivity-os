@@ -30,7 +30,7 @@ class _HorizontalBar extends StatelessWidget {
               ),
             ),
             const SizedBox(width: Space.xs),
-            Text(value, style: context.text.labelMedium),
+            Flexible(child: Text(value, style: context.text.labelMedium)),
           ],
         ),
         const SizedBox(height: Space.xxs),
@@ -95,9 +95,11 @@ class _ProjectProgressCard extends StatelessWidget {
                         ),
                       ),
                       const SizedBox(width: Space.xs),
-                      Text(
-                        p.total == 0 ? l10n.analyticsNoData : fmt.percent(p.ratio),
-                        style: context.text.labelMedium,
+                      Flexible(
+                        child: Text(
+                          p.total == 0 ? l10n.analyticsNoData : fmt.percent(p.ratio),
+                          style: context.text.labelMedium,
+                        ),
                       ),
                     ],
                   ),

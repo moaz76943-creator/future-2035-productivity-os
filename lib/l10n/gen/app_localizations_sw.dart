@@ -1656,7 +1656,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get themeLight => 'Mwanga';
 
   @override
-  String get themeDark => 'Giza';
+  String get themeDark => 'Laini';
 
   @override
   String get themeSystem => 'Mfumo';
@@ -2773,7 +2773,7 @@ class AppLocalizationsSw extends AppLocalizations {
       'Chagua lugha ya programu nzima. Majina yanaonyeshwa katika lugha zao wenyewe.';
 
   @override
-  String get settingsThemeHint => 'Mwanga, giza au fuata mfumo';
+  String get settingsThemeHint => 'Chagua mandhari';
 
   @override
   String settingsDecrease(String setting) {
@@ -4305,12 +4305,6 @@ class AppLocalizationsSw extends AppLocalizations {
       'Washa hadi rekodi sita halisi, weka sauti ya kila moja na uhifadhi mchanganyiko kwa jina. Zinaendelea kucheza chinichini, na kipima muda cha usingizi kinaweza kuzisimamisha. Hakuna muziki unaotumika.';
 
   @override
-  String get faqReadingQ => 'Ninawezaje kusoma maandishi yangu mwenyewe?';
-
-  @override
-  String get faqReadingA => 'Fungua Studio ya Kusoma, ongeza maandishi au faili na usome kwa njia yako. Gusa sentensi ili kuisikiliza na kuihifadhi kama kadi. Sauti tulivu za asili zinaweza kuchezwa unaposoma.';
-
-  @override
   String get faqCalendarQ => 'Je, kalenda inaweza kuonyesha tarehe za Hijria?';
 
   @override
@@ -5514,4 +5508,11 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Picha chaguomsingi';
+
+  @override
+  String get faqReadingQ => 'Ninawezaje kusoma maandishi yangu mwenyewe?';
+
+  @override
+  String get faqReadingA =>
+      'Fungua Studio ya Kusoma, ongeza maandishi au faili na usome kwa njia yako. Gusa sentensi ili kuisikiliza na kuihifadhi kama kadi. Sauti tulivu za asili zinaweza kuchezwa unaposoma.';
 }

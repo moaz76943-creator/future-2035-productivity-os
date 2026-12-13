@@ -1741,7 +1741,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get themeLight => 'فاتح';
 
   @override
-  String get themeDark => 'داكن';
+  String get themeDark => 'هادئ';
 
   @override
   String get themeSystem => 'النظام';
@@ -2909,7 +2909,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get settingsLanguageHint => 'اختر لغة التطبيق بالكامل. تُعرض أسماء اللغات بلغتها.';
 
   @override
-  String get settingsThemeHint => 'فاتح أو داكن أو بحسب النظام';
+  String get settingsThemeHint => 'اختر مظهر التطبيق';
 
   @override
   String settingsDecrease(String setting) {
@@ -4476,12 +4476,6 @@ class AppLocalizationsAr extends AppLocalizations {
       'شغّل حتى ستة تسجيلات حقيقية، واضبط مستوى كل منها، واحفظ المزيج باسم. تستمر في الخلفية، ويمكن لمؤقت النوم إيقافها. لا تُستخدم أي موسيقى.';
 
   @override
-  String get faqReadingQ => 'كيف أقرأ نصوصي الخاصة؟';
-
-  @override
-  String get faqReadingA => 'افتح التدريب على القراءة وأضف نصاً أو ملفاً واقرأه بطريقتك. المس جملة لتسمعها وتحفظها كبطاقة. ويمكن تشغيل أصوات طبيعة هادئة أثناء القراءة.';
-
-  @override
   String get faqCalendarQ => 'هل يعرض التقويم التاريخ الهجري؟';
 
   @override
@@ -5687,4 +5681,11 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'الصورة الافتراضية';
+
+  @override
+  String get faqReadingQ => 'كيف أقرأ نصوصي الخاصة؟';
+
+  @override
+  String get faqReadingA =>
+      'افتح التدريب على القراءة وأضف نصاً أو ملفاً واقرأه بطريقتك. المس جملة لتسمعها وتحفظها كبطاقة. ويمكن تشغيل أصوات طبيعة هادئة أثناء القراءة.';
 }

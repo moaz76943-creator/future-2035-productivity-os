@@ -1693,7 +1693,7 @@ class AppLocalizationsLv extends AppLocalizations {
   String get themeLight => 'Gaišs';
 
   @override
-  String get themeDark => 'Tumšs';
+  String get themeDark => 'Maigs';
 
   @override
   String get themeSystem => 'Sistēmas';
@@ -2821,7 +2821,7 @@ class AppLocalizationsLv extends AppLocalizations {
       'Izvēlieties visas lietotnes valodu. Nosaukumi tiek rādīti to valodā.';
 
   @override
-  String get settingsThemeHint => 'Gaišs, tumšs vai atbilstoši sistēmai';
+  String get settingsThemeHint => 'Izvēlieties motīvu';
 
   @override
   String settingsDecrease(String setting) {
@@ -4361,12 +4361,6 @@ class AppLocalizationsLv extends AppLocalizations {
       'Ieslēdziet līdz sešiem īstiem ierakstiem, iestatiet katra skaļumu un saglabājiet miksu ar nosaukumu. Tie skan fonā, un miega taimeris var tos apturēt. Mūzika netiek izmantota.';
 
   @override
-  String get faqReadingQ => 'Kā lasīt savus tekstus?';
-
-  @override
-  String get faqReadingA => 'Atveriet Lasīšanas studiju, pievienojiet tekstu vai failu un lasiet pa savam. Pieskarieties teikumam, lai to dzirdētu un saglabātu kā kartīti. Lasot var skanēt mierīgas dabas skaņas.';
-
-  @override
   String get faqCalendarQ => 'Vai kalendārs var rādīt hidžras datumus?';
 
   @override
@@ -5574,4 +5568,11 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Noklusējuma attēls';
+
+  @override
+  String get faqReadingQ => 'Kā lasīt savus tekstus?';
+
+  @override
+  String get faqReadingA =>
+      'Atveriet Lasīšanas studiju, pievienojiet tekstu vai failu un lasiet pa savam. Pieskarieties teikumam, lai to dzirdētu un saglabātu kā kartīti. Lasot var skanēt mierīgas dabas skaņas.';
 }

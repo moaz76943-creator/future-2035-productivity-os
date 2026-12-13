@@ -1664,7 +1664,7 @@ class AppLocalizationsFil extends AppLocalizations {
   String get themeLight => 'Maliwanag';
 
   @override
-  String get themeDark => 'Madilim';
+  String get themeDark => 'Banayad';
 
   @override
   String get themeSystem => 'Sistema';
@@ -2784,7 +2784,7 @@ class AppLocalizationsFil extends AppLocalizations {
       'Piliin ang wika para sa buong app. Ipinapakita ang mga pangalan sa sarili nilang wika.';
 
   @override
-  String get settingsThemeHint => 'Maliwanag, madilim o sundin ang system';
+  String get settingsThemeHint => 'Pumili ng tema';
 
   @override
   String settingsDecrease(String setting) {
@@ -4319,12 +4319,6 @@ class AppLocalizationsFil extends AppLocalizations {
       'Mag-on ng hanggang anim na totoong recording, itakda ang lakas ng bawat isa at i-save ang halo ayon sa pangalan. Patuloy silang tumutugtog sa background, at mapapahinto sila ng sleep timer. Walang musikang ginagamit.';
 
   @override
-  String get faqReadingQ => 'Paano ko babasahin ang sarili kong mga teksto?';
-
-  @override
-  String get faqReadingA => 'Buksan ang Reading Studio, magdagdag ng teksto o file at basahin ito sa iyong paraan. I-tap ang pangungusap para marinig ito at i-save bilang flashcard. Puwedeng tumugtog ang mahinahong tunog ng kalikasan habang nagbabasa.';
-
-  @override
   String get faqCalendarQ => 'Kaya bang ipakita ng kalendaryo ang mga petsang Hijri?';
 
   @override
@@ -5531,4 +5525,11 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Default na larawan';
+
+  @override
+  String get faqReadingQ => 'Paano ko babasahin ang sarili kong mga teksto?';
+
+  @override
+  String get faqReadingA =>
+      'Buksan ang Reading Studio, magdagdag ng teksto o file at basahin ito sa iyong paraan. I-tap ang pangungusap para marinig ito at i-save bilang flashcard. Puwedeng tumugtog ang mahinahong tunog ng kalikasan habang nagbabasa.';
 }

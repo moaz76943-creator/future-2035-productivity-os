@@ -3070,12 +3070,6 @@ class _CustomL10n extends AppLocalizations {
   String get faqSoundsA => _o['faqSoundsA'] ?? _b.faqSoundsA;
 
   @override
-  String get faqReadingQ => _o['faqReadingQ'] ?? _b.faqReadingQ;
-
-  @override
-  String get faqReadingA => _o['faqReadingA'] ?? _b.faqReadingA;
-
-  @override
   String get faqCalendarQ => _o['faqCalendarQ'] ?? _b.faqCalendarQ;
 
   @override
@@ -4028,6 +4022,12 @@ class _CustomL10n extends AppLocalizations {
 
   @override
   String get focusBgDefault => _o['focusBgDefault'] ?? _b.focusBgDefault;
+
+  @override
+  String get faqReadingQ => _o['faqReadingQ'] ?? _b.faqReadingQ;
+
+  @override
+  String get faqReadingA => _o['faqReadingA'] ?? _b.faqReadingA;
 
   @override
   String dashFocusOfTarget(String done, String target) => _b.dashFocusOfTarget(done, target);

@@ -1610,7 +1610,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get themeLight => 'Sáng';
 
   @override
-  String get themeDark => 'Tối';
+  String get themeDark => 'Dịu nhẹ';
 
   @override
   String get themeSystem => 'Hệ thống';
@@ -2689,7 +2689,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'Chọn ngôn ngữ cho toàn bộ ứng dụng. Tên được hiển thị bằng chính ngôn ngữ đó.';
 
   @override
-  String get settingsThemeHint => 'Sáng, tối hoặc theo hệ thống';
+  String get settingsThemeHint => 'Chọn giao diện';
 
   @override
   String settingsDecrease(String setting) {
@@ -4187,12 +4187,6 @@ class AppLocalizationsVi extends AppLocalizations {
       'Bật tối đa sáu bản ghi thật, chỉnh âm lượng từng bản và lưu bản phối theo tên. Chúng tiếp tục phát khi chạy nền, và hẹn giờ ngủ có thể dừng chúng. Không dùng nhạc.';
 
   @override
-  String get faqReadingQ => 'Làm sao để đọc văn bản của riêng tôi?';
-
-  @override
-  String get faqReadingA => 'Mở Studio đọc, thêm một văn bản hoặc tệp và đọc theo cách của bạn. Chạm vào một câu để nghe và lưu thành thẻ. Âm thanh thiên nhiên nhẹ nhàng có thể phát khi bạn đọc.';
-
-  @override
   String get faqCalendarQ => 'Lịch có hiển thị ngày Hồi lịch không?';
 
   @override
@@ -5390,4 +5384,11 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Hình mặc định';
+
+  @override
+  String get faqReadingQ => 'Làm sao để đọc văn bản của riêng tôi?';
+
+  @override
+  String get faqReadingA =>
+      'Mở Studio đọc, thêm một văn bản hoặc tệp và đọc theo cách của bạn. Chạm vào một câu để nghe và lưu thành thẻ. Âm thanh thiên nhiên nhẹ nhàng có thể phát khi bạn đọc.';
 }

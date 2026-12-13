@@ -1658,7 +1658,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get themeLight => 'Világos';
 
   @override
-  String get themeDark => 'Sötét';
+  String get themeDark => 'Lágy';
 
   @override
   String get themeSystem => 'Rendszer szerint';
@@ -2775,7 +2775,7 @@ class AppLocalizationsHu extends AppLocalizations {
       'Válaszd ki az egész alkalmazás nyelvét. A nevek a saját nyelvükön jelennek meg.';
 
   @override
-  String get settingsThemeHint => 'Világos, sötét vagy a rendszer szerint';
+  String get settingsThemeHint => 'Válassz témát';
 
   @override
   String settingsDecrease(String setting) {
@@ -4309,12 +4309,6 @@ class AppLocalizationsHu extends AppLocalizations {
       'Kapcsolj be legfeljebb hat valódi felvételt, állítsd be mindegyik hangerejét, és mentsd el a keveréket egy névvel. A háttérben szólnak tovább, és egy elalvási időzítő leállíthatja őket. Zenét nem használunk.';
 
   @override
-  String get faqReadingQ => 'Hogyan olvasom a saját szövegeimet?';
-
-  @override
-  String get faqReadingA => 'Nyisd meg az Olvasóstúdiót, adj hozzá egy szöveget vagy fájlt, és olvasd a saját módodon. Érints meg egy mondatot, hogy meghallgasd és kártyaként elmentsd. Olvasás közben halk természeti hangok szólhatnak.';
-
-  @override
   String get faqCalendarQ => 'Meg tudja jeleníteni a naptár a hidzsra szerinti dátumokat?';
 
   @override
@@ -5520,4 +5514,11 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Alapértelmezett kép';
+
+  @override
+  String get faqReadingQ => 'Hogyan olvasom a saját szövegeimet?';
+
+  @override
+  String get faqReadingA =>
+      'Nyisd meg az Olvasóstúdiót, adj hozzá egy szöveget vagy fájlt, és olvasd a saját módodon. Érints meg egy mondatot, hogy meghallgasd és kártyaként elmentsd. Olvasás közben halk természeti hangok szólhatnak.';
 }

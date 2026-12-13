@@ -1666,7 +1666,7 @@ class AppLocalizationsMk extends AppLocalizations {
   String get themeLight => 'Светла';
 
   @override
-  String get themeDark => 'Темна';
+  String get themeDark => 'Нежна';
 
   @override
   String get themeSystem => 'Системска';
@@ -2785,7 +2785,7 @@ class AppLocalizationsMk extends AppLocalizations {
       'Изберете јазик за целата апликација. Имињата се прикажуваат на сопствениот јазик.';
 
   @override
-  String get settingsThemeHint => 'Светла, темна или според системот';
+  String get settingsThemeHint => 'Изберете тема';
 
   @override
   String settingsDecrease(String setting) {
@@ -4320,12 +4320,6 @@ class AppLocalizationsMk extends AppLocalizations {
       'Вклучете до шест вистински снимки, поставете ја јачината на секоја и зачувајте ја мешавината со име. Тие продолжуваат да свират во позадина, а тајмерот за спиење може да ги запре. Не се користи музика.';
 
   @override
-  String get faqReadingQ => 'Како да ги читам моите текстови?';
-
-  @override
-  String get faqReadingA => 'Отворете го Студиото за читање, додајте текст или датотека и читајте на свој начин. Допрете реченица за да ја слушнете и да ја зачувате како картичка. Додека читате може да свират тивки звуци од природата.';
-
-  @override
   String get faqCalendarQ => 'Може ли календарот да прикажува датуми по Хиџра?';
 
   @override
@@ -5530,4 +5524,11 @@ class AppLocalizationsMk extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Стандардна слика';
+
+  @override
+  String get faqReadingQ => 'Како да ги читам моите текстови?';
+
+  @override
+  String get faqReadingA =>
+      'Отворете го Студиото за читање, додајте текст или датотека и читајте на свој начин. Допрете реченица за да ја слушнете и да ја зачувате како картичка. Додека читате може да свират тивки звуци од природата.';
 }

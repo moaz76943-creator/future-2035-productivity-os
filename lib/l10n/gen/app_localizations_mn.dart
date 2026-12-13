@@ -1662,7 +1662,7 @@ class AppLocalizationsMn extends AppLocalizations {
   String get themeLight => 'Цайвар';
 
   @override
-  String get themeDark => 'Бараан';
+  String get themeDark => 'Зөөлөн';
 
   @override
   String get themeSystem => 'Систем';
@@ -2779,7 +2779,7 @@ class AppLocalizationsMn extends AppLocalizations {
       'Бүх аппын хэлийг сонгоно уу. Нэрсийг өөрийн хэлээр нь харуулна.';
 
   @override
-  String get settingsThemeHint => 'Цайвар, бараан эсвэл системийг дагах';
+  String get settingsThemeHint => 'Загвараа сонгоно уу';
 
   @override
   String settingsDecrease(String setting) {
@@ -4311,12 +4311,6 @@ class AppLocalizationsMn extends AppLocalizations {
       'Зургаа хүртэлх бодит бичлэгийг асааж, тус бүрийн дууны хэмжээг тохируулж, холимгийг нэрээр нь хадгална уу. Тэд арын горимд тоглосоор байх ба унтах таймер зогсоож чадна. Хөгжим ашигладаггүй.';
 
   @override
-  String get faqReadingQ => 'Өөрийн бичвэрээ хэрхэн унших вэ?';
-
-  @override
-  String get faqReadingA => 'Унших студиог нээж, бичвэр эсвэл файл нэмээд өөрийнхөөрөө уншаарай. Өгүүлбэр дээр дарж сонсоод картаар хадгална. Уншиж байхад намуухан байгалийн дуу тоглуулж болно.';
-
-  @override
   String get faqCalendarQ => 'Хуанли хижра огноог харуулж чадах уу?';
 
   @override
@@ -5520,4 +5514,11 @@ class AppLocalizationsMn extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Үндсэн зураг';
+
+  @override
+  String get faqReadingQ => 'Өөрийн бичвэрээ хэрхэн унших вэ?';
+
+  @override
+  String get faqReadingA =>
+      'Унших студиог нээж, бичвэр эсвэл файл нэмээд өөрийнхөөрөө уншаарай. Өгүүлбэр дээр дарж сонсоод картаар хадгална. Уншиж байхад намуухан байгалийн дуу тоглуулж болно.';
 }

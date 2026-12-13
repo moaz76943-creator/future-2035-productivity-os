@@ -79,7 +79,7 @@ class _PrayerSheet extends ConsumerWidget {
                           : context.text.titleSmall,
                     ),
                   ),
-                  Text(fmt.time(times![p]!), style: context.text.titleSmall),
+                  Flexible(child: Text(fmt.time(times![p]!), style: context.text.titleSmall)),
                 ],
               ),
             ),
@@ -154,13 +154,12 @@ class _PrayerSheet extends ConsumerWidget {
   }
 }
 
-Future<PrayerCity?> _pickCity(BuildContext context, String lang) =>
-    showAppSheet<PrayerCity>(
-      context: context,
-      showDragHandle: true,
-      isScrollControlled: true,
-      builder: (_) => _CityPicker(lang: lang),
-    );
+Future<PrayerCity?> _pickCity(BuildContext context, String lang) => showAppSheet<PrayerCity>(
+  context: context,
+  showDragHandle: true,
+  isScrollControlled: true,
+  builder: (_) => _CityPicker(lang: lang),
+);
 
 class _CityPicker extends StatefulWidget {
   const _CityPicker({required this.lang});

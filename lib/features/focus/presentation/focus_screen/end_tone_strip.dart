@@ -22,7 +22,7 @@ class EndToneStrip extends ConsumerWidget {
     Future<void> pick(EndTone t) async {
       await ref.read(settingsProvider.notifier).update((s) => s.copyWith(focusEndTone: t.name));
       final res = t.resource;
-      if (res != null) await ref.read(audioClipPlayerProvider).playTone(res);
+      if (context.mounted && res != null) await ref.read(audioClipPlayerProvider).playTone(res);
     }
 
     return Column(

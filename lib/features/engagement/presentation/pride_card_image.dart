@@ -12,7 +12,7 @@ import 'package:share_plus/share_plus.dart';
 /// app language so right-to-left texts read correctly.
 abstract final class PrideCardImage {
   static const side = 1080.0;
-  static const _ink = Color(0xFF1F2D3D);
+  static const _ink = Color(0xFF284B58);
 
   static TextPainter _text(String s, double size, Color color, FontWeight w, TextDirection d) =>
       TextPainter(
@@ -38,29 +38,33 @@ abstract final class PrideCardImage {
     c.drawRect(
       const Rect.fromLTWH(0, 0, side, side),
       Paint()
-        ..shader = ui.Gradient.linear(
-          Offset.zero,
-          const Offset(side, side),
-          [
-            const Color(0xFFFFFFFF),
-            Color.lerp(const Color(0xFFFFFFFF), accent, 0.22)!,
-          ],
-        ),
+        ..shader = ui.Gradient.linear(Offset.zero, const Offset(side, side), [
+          const Color(0xFFFFFFFF),
+          Color.lerp(const Color(0xFFFFFFFF), accent, 0.22)!,
+        ]),
     );
     const mid = Offset(side / 2, side / 2 - 40);
     c.drawCircle(mid, 400, Paint()..color = accent.withValues(alpha: 0.10));
     c.drawCircle(mid, 300, Paint()..color = accent.withValues(alpha: 0.12));
     final big = _text(value, value.length > 10 ? 120 : 170, _ink, FontWeight.w700, direction);
     big.paint(c, Offset((side - big.width) / 2, mid.dy - big.height / 2));
+    big.dispose();
     final name = _text(appName, 52, accent, FontWeight.w600, TextDirection.ltr);
     name.paint(c, Offset((side - name.width) / 2, side - 140));
+    name.dispose();
 
-    final img = await rec.endRecording().toImage(side.toInt(), side.toInt());
+    final picture = rec.endRecording();
     try {
-      final data = await img.toByteData(format: ui.ImageByteFormat.png);
-      return data!.buffer.asUint8List();
+      final img = await picture.toImage(side.toInt(), side.toInt());
+      try {
+        final data = await img.toByteData(format: ui.ImageByteFormat.png);
+        if (data == null) throw StateError('PNG encoding failed');
+        return data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes);
+      } finally {
+        img.dispose();
+      }
     } finally {
-      img.dispose();
+      picture.dispose();
     }
   }
 
@@ -80,7 +84,10 @@ abstract final class PrideCardImage {
       file = File('${dir.path}/deep_focus_pride.png');
       await file.writeAsBytes(bytes, flush: true);
       await SharePlus.instance.share(
-        ShareParams(files: [XFile(file.path, mimeType: 'image/png')], text: text),
+        ShareParams(
+          files: [XFile(file.path, mimeType: 'image/png')],
+          text: text,
+        ),
       );
       return true;
     } on Object {

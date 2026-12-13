@@ -1658,7 +1658,7 @@ class AppLocalizationsKa extends AppLocalizations {
   String get themeLight => 'ღია';
 
   @override
-  String get themeDark => 'მუქი';
+  String get themeDark => 'რბილი';
 
   @override
   String get themeSystem => 'სისტემური';
@@ -2775,7 +2775,7 @@ class AppLocalizationsKa extends AppLocalizations {
       'აირჩიეთ ენა მთელი აპისთვის. სახელები ნაჩვენებია საკუთარ ენაზე.';
 
   @override
-  String get settingsThemeHint => 'ღია, მუქი ან სისტემის მიხედვით';
+  String get settingsThemeHint => 'აირჩიეთ თემა';
 
   @override
   String settingsDecrease(String setting) {
@@ -4308,12 +4308,6 @@ class AppLocalizationsKa extends AppLocalizations {
       'ჩართეთ ექვსამდე ნამდვილი ჩანაწერი, დააყენეთ თითოეულის ხმის სიმაღლე და შეინახეთ მიქსი სახელით. ისინი ფონზე აგრძელებენ ჟღერადობას, ხოლო ძილის ტაიმერს შეუძლია მათი გაჩერება. მუსიკა არ გამოიყენება.';
 
   @override
-  String get faqReadingQ => 'როგორ ვიკითხო საკუთარი ტექსტები?';
-
-  @override
-  String get faqReadingA => 'გახსენით კითხვის სტუდია, დაამატეთ ტექსტი ან ფაილი და იკითხეთ თქვენებურად. შეეხეთ წინადადებას მოსასმენად და ბარათად შესანახად. კითხვისას შეიძლება მშვიდი ბუნების ხმები ჟღერდეს.';
-
-  @override
   String get faqCalendarQ => 'შეუძლია კალენდარს ჰიჯრის თარიღების ჩვენება?';
 
   @override
@@ -5515,4 +5509,11 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'ნაგულისხმევი სურათი';
+
+  @override
+  String get faqReadingQ => 'როგორ ვიკითხო საკუთარი ტექსტები?';
+
+  @override
+  String get faqReadingA =>
+      'გახსენით კითხვის სტუდია, დაამატეთ ტექსტი ან ფაილი და იკითხეთ თქვენებურად. შეეხეთ წინადადებას მოსასმენად და ბარათად შესანახად. კითხვისას შეიძლება მშვიდი ბუნების ხმები ჟღერდეს.';
 }

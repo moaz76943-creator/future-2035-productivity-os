@@ -1714,7 +1714,7 @@ class AppLocalizationsPl extends AppLocalizations {
   String get themeLight => 'Jasny';
 
   @override
-  String get themeDark => 'Ciemny';
+  String get themeDark => 'Łagodny';
 
   @override
   String get themeSystem => 'Systemowy';
@@ -2854,7 +2854,7 @@ class AppLocalizationsPl extends AppLocalizations {
       'Wybierz język całej aplikacji. Nazwy są pokazane w ich własnym języku.';
 
   @override
-  String get settingsThemeHint => 'Jasny, ciemny lub jak w systemie';
+  String get settingsThemeHint => 'Wybierz motyw';
 
   @override
   String settingsDecrease(String setting) {
@@ -4400,12 +4400,6 @@ class AppLocalizationsPl extends AppLocalizations {
       'Włącz do sześciu prawdziwych nagrań, ustaw każdą głośność i zapisz miks pod nazwą. Grają dalej w tle, a wyłącznik czasowy może je zatrzymać. Nie używamy muzyki.';
 
   @override
-  String get faqReadingQ => 'Jak czytać własne teksty?';
-
-  @override
-  String get faqReadingA => 'Otwórz Studio czytania, dodaj tekst lub plik i czytaj po swojemu. Stuknij zdanie, aby je usłyszeć i zapisać jako fiszkę. Podczas czytania mogą grać ciche dźwięki natury.';
-
-  @override
   String get faqCalendarQ => 'Czy kalendarz może pokazywać daty hidżry?';
 
   @override
@@ -5608,4 +5602,11 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Obraz domyślny';
+
+  @override
+  String get faqReadingQ => 'Jak czytać własne teksty?';
+
+  @override
+  String get faqReadingA =>
+      'Otwórz Studio czytania, dodaj tekst lub plik i czytaj po swojemu. Stuknij zdanie, aby je usłyszeć i zapisać jako fiszkę. Podczas czytania mogą grać ciche dźwięki natury.';
 }

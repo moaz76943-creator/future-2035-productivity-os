@@ -4,20 +4,20 @@ void _rain(Canvas c, Size s, {required bool storm}) {
   _sky(
     c,
     s,
-    storm ? const Color(0xFF3B4266) : const Color(0xFF7D9CCB),
-    storm ? const Color(0xFF181B30) : const Color(0xFF34497A),
+    storm ? const Color(0xFFBDCEE3) : const Color(0xFF7D9CCB),
+    storm ? const Color(0xFF89ABCE) : const Color(0xFF34497A),
   );
   _cloud(
     c,
     Offset(s.width * 0.42, s.height * 0.22),
     s.width * 0.62,
-    storm ? const Color(0xFF545B80) : const Color(0xFFE6EEFA),
+    storm ? const Color(0xFFE2EAF6) : const Color(0xFFE6EEFA),
   );
   _cloud(
     c,
     Offset(s.width * 0.8, s.height * 0.14),
     s.width * 0.4,
-    storm ? const Color(0xFF474D70) : const Color(0xFFCAD8EF),
+    storm ? const Color(0xFFC8D9EA) : const Color(0xFFCAD8EF),
   );
   if (storm) {
     final bolt = Path()
@@ -135,7 +135,7 @@ void _ocean(Canvas c, Size s) {
 }
 
 void _fire(Canvas c, Size s) {
-  _sky(c, s, const Color(0xFF34213F), const Color(0xFF110A18));
+  _sky(c, s, const Color(0xFFF6E6DD), const Color(0xFFFFCBA0));
   final glow = Offset(s.width * 0.5, s.height * 0.7);
   c.drawCircle(
     glow,
@@ -251,7 +251,7 @@ void _forest(Canvas c, Size s, {bool raining = false}) {
 }
 
 void _night(Canvas c, Size s) {
-  _sky(c, s, const Color(0xFF1B2450), const Color(0xFF080C1F));
+  _sky(c, s, const Color(0xFF819AD1), const Color(0xFFC3D6F8));
   final moonCenter = Offset(s.width * 0.7, s.height * 0.28);
   final moon = Path.combine(
     PathOperation.difference,
@@ -273,10 +273,10 @@ void _night(Canvas c, Size s) {
       star,
     );
   }
-  final grass = Paint()..color = const Color(0xFF0F1A2E);
+  final grass = Paint()..color = const Color(0xFF478B86);
   c.drawPath(_hill(s, s.height * 0.82, s.height * 0.03, 1.2), grass);
   final blade = Paint()
-    ..color = const Color(0xFF0F1A2E)
+    ..color = const Color(0xFF478B86)
     ..strokeWidth = math.max(1.2, s.width * 0.012)
     ..strokeCap = StrokeCap.round;
   for (var i = 0; i < 14; i++) {

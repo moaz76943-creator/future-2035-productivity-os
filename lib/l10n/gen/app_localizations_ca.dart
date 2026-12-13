@@ -1663,7 +1663,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get themeLight => 'Clar';
 
   @override
-  String get themeDark => 'Fosc';
+  String get themeDark => 'Suau';
 
   @override
   String get themeSystem => 'Sistema';
@@ -2785,7 +2785,7 @@ class AppLocalizationsCa extends AppLocalizations {
       'Tria l’idioma de tota l’aplicació. Els noms es mostren en el seu propi idioma.';
 
   @override
-  String get settingsThemeHint => 'Clar, fosc o segons el sistema';
+  String get settingsThemeHint => 'Tria un tema';
 
   @override
   String settingsDecrease(String setting) {
@@ -4322,12 +4322,6 @@ class AppLocalizationsCa extends AppLocalizations {
       'Activa fins a sis enregistraments reals, ajusta el volum de cadascun i desa la barreja amb un nom. Continuen sonant en segon pla i un temporitzador de son els pot aturar. No s’hi fa servir música.';
 
   @override
-  String get faqReadingQ => 'Com llegeixo els meus propis textos?';
-
-  @override
-  String get faqReadingA => 'Obre l\'Estudi de lectura, afegeix un text o un fitxer i llegeix-lo a la teva manera. Toca una frase per escoltar-la i desar-la com a targeta. Mentre llegeixes poden sonar sons de la natura suaus.';
-
-  @override
   String get faqCalendarQ => 'El calendari pot mostrar dates de l’hègira?';
 
   @override
@@ -5531,4 +5525,11 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Imatge per defecte';
+
+  @override
+  String get faqReadingQ => 'Com llegeixo els meus propis textos?';
+
+  @override
+  String get faqReadingA =>
+      'Obre l\'Estudi de lectura, afegeix un text o un fitxer i llegeix-lo a la teva manera. Toca una frase per escoltar-la i desar-la com a targeta. Mentre llegeixes poden sonar sons de la natura suaus.';
 }

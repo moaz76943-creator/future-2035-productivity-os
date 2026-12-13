@@ -61,7 +61,7 @@ class NoteTemplatesRow extends StatelessWidget {
                       children: [
                         Icon(t.icon, size: 20),
                         const SizedBox(width: Space.sm),
-                        Text(t.name(l10n)),
+                        Flexible(child: Text(t.name(l10n))),
                       ],
                     ),
                   ),

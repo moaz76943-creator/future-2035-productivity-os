@@ -2153,7 +2153,7 @@
   "@themeLight": {
     "description": "Theme option"
   },
-  "themeDark": "Dark",
+  "themeDark": "Soft",
   "@themeDark": {
     "description": "Theme option"
   },
@@ -3726,7 +3726,7 @@
   "@settingsLanguageHint": {
     "description": "Help text in the language picker sheet"
   },
-  "settingsThemeHint": "Light, dark or follow the system",
+  "settingsThemeHint": "Choose an app theme",
   "@settingsThemeHint": {
     "description": "Subtitle of the theme setting"
   },

@@ -1661,7 +1661,7 @@ class AppLocalizationsNb extends AppLocalizations {
   String get themeLight => 'Lyst';
 
   @override
-  String get themeDark => 'Mørkt';
+  String get themeDark => 'Mykt';
 
   @override
   String get themeSystem => 'System';
@@ -2775,7 +2775,7 @@ class AppLocalizationsNb extends AppLocalizations {
   String get settingsLanguageHint => 'Velg språk for hele appen. Navnene vises på sitt eget språk.';
 
   @override
-  String get settingsThemeHint => 'Lyst, mørkt eller som systemet';
+  String get settingsThemeHint => 'Velg et tema';
 
   @override
   String settingsDecrease(String setting) {
@@ -4305,12 +4305,6 @@ class AppLocalizationsNb extends AppLocalizations {
       'Slå på opptil seks ekte opptak, still inn volumet for hvert og lagre miksen med et navn. De fortsetter å spille i bakgrunnen, og en søvntidtaker kan stoppe dem. Ingen musikk brukes.';
 
   @override
-  String get faqReadingQ => 'Hvordan leser jeg mine egne tekster?';
-
-  @override
-  String get faqReadingA => 'Åpne Lesestudio, legg til en tekst eller fil, og les på din måte. Trykk på en setning for å høre den og lagre den som kort. Rolige naturlyder kan spille mens du leser.';
-
-  @override
   String get faqCalendarQ => 'Kan kalenderen vise islamske datoer?';
 
   @override
@@ -5511,4 +5505,11 @@ class AppLocalizationsNb extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Standardbilde';
+
+  @override
+  String get faqReadingQ => 'Hvordan leser jeg mine egne tekster?';
+
+  @override
+  String get faqReadingA =>
+      'Åpne Lesestudio, legg til en tekst eller fil, og les på din måte. Trykk på en setning for å høre den og lagre den som kort. Rolige naturlyder kan spille mens du leser.';
 }

@@ -1722,7 +1722,7 @@ class AppLocalizationsUk extends AppLocalizations {
   String get themeLight => 'Світла';
 
   @override
-  String get themeDark => 'Темна';
+  String get themeDark => 'М’яка';
 
   @override
   String get themeSystem => 'Системна';
@@ -2866,7 +2866,7 @@ class AppLocalizationsUk extends AppLocalizations {
       'Виберіть мову для всього застосунку. Назви показано їхньою мовою.';
 
   @override
-  String get settingsThemeHint => 'Світла, темна або як у системі';
+  String get settingsThemeHint => 'Виберіть тему';
 
   @override
   String settingsDecrease(String setting) {
@@ -4427,12 +4427,6 @@ class AppLocalizationsUk extends AppLocalizations {
       'Увімкніть до шести справжніх записів, налаштуйте гучність кожного й збережіть мікс під назвою. Вони грають у фоні, а таймер сну може їх зупинити. Музика не використовується.';
 
   @override
-  String get faqReadingQ => 'Як читати власні тексти?';
-
-  @override
-  String get faqReadingA => 'Відкрийте студію читання, додайте текст або файл і читайте по-своєму. Торкніться речення, щоб почути його й зберегти як картку. Під час читання можуть звучати тихі звуки природи.';
-
-  @override
   String get faqCalendarQ => 'Чи може календар показувати дати за хіджрою?';
 
   @override
@@ -5642,4 +5636,11 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Типове зображення';
+
+  @override
+  String get faqReadingQ => 'Як читати власні тексти?';
+
+  @override
+  String get faqReadingA =>
+      'Відкрийте студію читання, додайте текст або файл і читайте по-своєму. Торкніться речення, щоб почути його й зберегти як картку. Під час читання можуть звучати тихі звуки природи.';
 }

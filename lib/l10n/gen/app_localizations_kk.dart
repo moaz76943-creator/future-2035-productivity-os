@@ -1659,7 +1659,7 @@ class AppLocalizationsKk extends AppLocalizations {
   String get themeLight => 'Ашық';
 
   @override
-  String get themeDark => 'Қараңғы';
+  String get themeDark => 'Жұмсақ';
 
   @override
   String get themeSystem => 'Жүйелік';
@@ -2775,7 +2775,7 @@ class AppLocalizationsKk extends AppLocalizations {
       'Бүкіл қолданбаның тілін таңдаңыз. Атаулар өз тілінде көрсетіледі.';
 
   @override
-  String get settingsThemeHint => 'Ашық, қараңғы немесе жүйеге сай';
+  String get settingsThemeHint => 'Тақырыпты таңдаңыз';
 
   @override
   String settingsDecrease(String setting) {
@@ -4306,12 +4306,6 @@ class AppLocalizationsKk extends AppLocalizations {
       'Алтыға дейін нақты жазбаны қосып, әрқайсысының дыбыс деңгейін реттеп, миксті атымен сақтаңыз. Олар фонда ойнай береді, ал ұйқы таймері оларды тоқтата алады. Музыка пайдаланылмайды.';
 
   @override
-  String get faqReadingQ => 'Өз мәтіндерімді қалай оқимын?';
-
-  @override
-  String get faqReadingA => 'Оқу студиясын ашыңыз, мәтін немесе файл қосып, өзіңізше оқыңыз. Сөйлемді түртіп, тыңдап, карточка ретінде сақтаңыз. Оқу кезінде тыныш табиғат дыбыстары ойнай алады.';
-
-  @override
   String get faqCalendarQ => 'Күнтізбе һижри күндерін көрсете ала ма?';
 
   @override
@@ -5513,4 +5507,11 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Әдепкі сурет';
+
+  @override
+  String get faqReadingQ => 'Өз мәтіндерімді қалай оқимын?';
+
+  @override
+  String get faqReadingA =>
+      'Оқу студиясын ашыңыз, мәтін немесе файл қосып, өзіңізше оқыңыз. Сөйлемді түртіп, тыңдап, карточка ретінде сақтаңыз. Оқу кезінде тыныш табиғат дыбыстары ойнай алады.';
 }

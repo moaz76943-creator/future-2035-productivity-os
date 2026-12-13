@@ -1660,7 +1660,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get themeLight => 'Licht';
 
   @override
-  String get themeDark => 'Donker';
+  String get themeDark => 'Zacht';
 
   @override
   String get themeSystem => 'Systeem';
@@ -2779,7 +2779,7 @@ class AppLocalizationsNl extends AppLocalizations {
       'Kies de taal voor de hele app. De namen staan in hun eigen taal.';
 
   @override
-  String get settingsThemeHint => 'Licht, donker of zoals het systeem';
+  String get settingsThemeHint => 'Kies een thema';
 
   @override
   String settingsDecrease(String setting) {
@@ -4314,12 +4314,6 @@ class AppLocalizationsNl extends AppLocalizations {
       'Zet tot zes echte opnames aan, stel elk volume in en sla de mix op met een naam. Ze spelen door op de achtergrond, en een slaaptimer kan ze stoppen. Er wordt geen muziek gebruikt.';
 
   @override
-  String get faqReadingQ => 'Hoe lees ik mijn eigen teksten?';
-
-  @override
-  String get faqReadingA => 'Open de Leesstudio, voeg een tekst of bestand toe en lees op jouw manier. Tik op een zin om hem te horen en op te slaan als kaart. Tijdens het lezen kunnen rustige natuurgeluiden klinken.';
-
-  @override
   String get faqCalendarQ => 'Kan de agenda islamitische data tonen?';
 
   @override
@@ -5524,4 +5518,11 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Standaardafbeelding';
+
+  @override
+  String get faqReadingQ => 'Hoe lees ik mijn eigen teksten?';
+
+  @override
+  String get faqReadingA =>
+      'Open de Leesstudio, voeg een tekst of bestand toe en lees op jouw manier. Tik op een zin om hem te horen en op te slaan als kaart. Tijdens het lezen kunnen rustige natuurgeluiden klinken.';
 }

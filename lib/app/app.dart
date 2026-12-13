@@ -62,20 +62,17 @@ class FutureOsApp extends ConsumerWidget {
       supportedLocales: AppLocales.locales,
       localizationsDelegates: AppLocales.delegatesWith(words),
       theme: AppTheme.build(
+        // Older installs retain their saved choice. Both palettes stay light.
         brightness: Brightness.light,
+        soft: switch (settings.theme) {
+          ThemePreference.light => false,
+          ThemePreference.system => MediaQuery.platformBrightnessOf(context) != Brightness.light,
+          ThemePreference.dark => true,
+        },
         locale: locale,
         accent: AppAccents.of(settings.accent),
       ),
-      darkTheme: AppTheme.build(
-        brightness: Brightness.dark,
-        locale: locale,
-        accent: AppAccents.of(settings.accent),
-      ),
-      themeMode: switch (settings.theme) {
-        ThemePreference.light => ThemeMode.light,
-        ThemePreference.dark => ThemeMode.dark,
-        ThemePreference.system => ThemeMode.system,
-      },
+      themeMode: ThemeMode.light,
       builder: (context, child) {
         final mq = MediaQuery.of(context);
         return MediaQuery(

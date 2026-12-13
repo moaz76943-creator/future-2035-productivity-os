@@ -1597,7 +1597,7 @@ class AppLocalizationsTh extends AppLocalizations {
   String get themeLight => 'สว่าง';
 
   @override
-  String get themeDark => 'มืด';
+  String get themeDark => 'นุ่มนวล';
 
   @override
   String get themeSystem => 'ตามระบบ';
@@ -2678,7 +2678,7 @@ class AppLocalizationsTh extends AppLocalizations {
   String get settingsLanguageHint => 'เลือกภาษาสำหรับทั้งแอป ชื่อภาษาแสดงเป็นภาษานั้น ๆ';
 
   @override
-  String get settingsThemeHint => 'สว่าง มืด หรือตามระบบ';
+  String get settingsThemeHint => 'เลือกธีม';
 
   @override
   String settingsDecrease(String setting) {
@@ -4168,12 +4168,6 @@ class AppLocalizationsTh extends AppLocalizations {
       'เปิดเสียงที่บันทึกจากธรรมชาติจริงได้สูงสุดหกเสียง ปรับระดับเสียงแต่ละอัน แล้วบันทึกมิกซ์ตามชื่อ เสียงยังเล่นต่อในเบื้องหลัง และตั้งเวลาปิดได้ ไม่มีเพลง';
 
   @override
-  String get faqReadingQ => 'จะอ่านข้อความของตัวเองได้อย่างไร';
-
-  @override
-  String get faqReadingA => 'เปิดสตูดิโออ่าน เพิ่มข้อความหรือไฟล์ แล้วอ่านในแบบของคุณ แตะประโยคเพื่อฟังและบันทึกเป็นการ์ด ระหว่างอ่านเปิดเสียงธรรมชาติเบา ๆ ได้';
-
-  @override
   String get faqCalendarQ => 'ปฏิทินแสดงวันที่ฮิจเราะห์ได้ไหม';
 
   @override
@@ -5364,4 +5358,11 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'ภาพเริ่มต้น';
+
+  @override
+  String get faqReadingQ => 'จะอ่านข้อความของตัวเองได้อย่างไร';
+
+  @override
+  String get faqReadingA =>
+      'เปิดสตูดิโออ่าน เพิ่มข้อความหรือไฟล์ แล้วอ่านในแบบของคุณ แตะประโยคเพื่อฟังและบันทึกเป็นการ์ด ระหว่างอ่านเปิดเสียงธรรมชาติเบา ๆ ได้';
 }
