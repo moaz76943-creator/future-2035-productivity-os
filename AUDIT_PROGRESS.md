@@ -439,3 +439,9 @@ Verified all 71 locales. ARB meaning review is at 245 of 888.
 Reviewed chunk 3 for bs, cs, hr, sk, sl, sr. Corrected the direction of Croatian links and removed gender
 assumptions from review results. Clarified favorite actions and first goals.
 Verified all 71 locales. ARB meaning review is at 251 of 888.
+
+## Batch 54 · Correct incoming note links, task deadlines and study prompts
+
+Reviewed chunk 3 for bg, el, eu, hu, mk, sq. Fixed reversed links in Bulgarian and clarified which
+side of the card to edit in Albanian. Checked the Greek import separators.
+Verified all 71 locales. ARB meaning review is at 257 of 888.
