@@ -338,3 +338,10 @@ Reviewed chunk 2 for et, fi, is, lt and lv. Corrected labels that implied
 the current task blocks another task when it actually depends on it.
 Aligned concentration terms and scheduled reminder text. Verified all
 71 locales. ARB meaning review is at 160 of 888.
+
+## Batch 39 · session recovery and task dependencies
+
+Reviewed chunk 2 for ar, ja, ko, zh and zh_Hant. Clarified alerts, the
+difference between discarding a session and deleting an existing one,
+and which task must finish first. Verified all 71 locales. ARB meaning
+review is at 165 of 888.
