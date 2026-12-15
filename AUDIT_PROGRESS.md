@@ -549,3 +549,9 @@ Reviewed chunk 5 for tr, uk, ur, uz, vi, zh and zh_Hant, and chunk 6 for af,
 ar, az, be, bg, bn, bs, ca, cs, da, de, el, es, et, eu, fa, fi and fil.
 Corrected 41 strings. Verified all 71 locales. ARB meaning review is at 428
 of 888.
+
+## Batch 70 · Correct backlink direction and ICU agreement in chunk 6
+
+Reviewed chunk 6 for fr, gl, gu, hi, hr, hu, hy, id, is, it, ja, ka, kk, kn,
+ko, ky, lt, lv, mk, ml, mn, mr, ms, nb and ne. Corrected 38 strings.
+Verified all 71 locales. ARB meaning review is at 453 of 888.

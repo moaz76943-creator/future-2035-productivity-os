@@ -730,7 +730,7 @@
   "notesFormatting": "फ़ॉर्मैटिंग",
   "notesWrite": "लिखें",
   "notesPreviewEmpty": "अभी प्रीव्यू के लिए कुछ नहीं है।",
-  "notesBacklinksEmpty": "अभी कोई अन्य नोट यहाँ लिंक नहीं करता। इस नोट को [[{title}]] से लिंक करें।",
+  "notesBacklinksEmpty": "अभी कोई अन्य नोट यहाँ लिंक नहीं करता। इस नोट से [[{title}]] द्वारा लिंक करें।",
   "notesBacklinksNeedTitle": "इस नोट को शीर्षक दें ताकि अन्य नोट इससे लिंक कर सकें।",
   "notesLinkedTasksEmpty": "इस नोट से कोई कार्य लिंक नहीं है।",
   "notesLinkMissing": "\"{title}\" शीर्षक वाला कोई नोट अभी नहीं है।",
