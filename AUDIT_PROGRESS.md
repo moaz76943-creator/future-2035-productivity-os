@@ -812,3 +812,7 @@ Reviewed 35 packs/hand chunks and corrected 153 strings. The 15 lang_pt.csv chun
 ## Batch 129 · Review next 50 packs/hand chunks
 
 Reviewed 50 more packs/hand chunks (5,956 rows) and corrected 176 strings. pt was reviewed strictly as Brazilian Portuguese per lib/l10n/languages.json. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 130 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 50 strings. Language definitions were checked in lib/l10n/languages.json first; sn/so dialect and register remain UNKNOWN and were reviewed conservatively. Verified all 71 locales. No native speaker has reviewed these words.
