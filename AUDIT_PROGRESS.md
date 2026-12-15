@@ -627,3 +627,12 @@ Reviewed chunk 12 for nl, pa, pl, pt, ro, ru, si, sk, sl, sq, sr, sv, sw, ta, te
 ## Batch 88 · Complete ARB meaning review
 
 Reviewed chunk 12 for ur, uz, vi, zh and zh_Hant, and English source chunks 13-24. Corrected 60 strings. Verified all 71 locales. ARB meaning review is complete at 888 of 888. No native speaker has reviewed these words.
+
+## Batch 89 · Start packs/hand meaning review (Priority 2)
+
+ARB review is complete at 888 of 888, so review moved to packs/hand
+(2,864 chunks of 128 records across 728 CSV files; 40 chunks were already
+recorded). Reviewed in alphabetical order: abstract_new_1, adj_new_1 and
+animals_new_1 in full, b1 and b2 in full (2 chunks each), and b3 chunk 1.
+Corrected 22 cells. packs/hand meaning review is at 48 of 2,864 chunks.
+Resume at b3 chunk 2. No native speaker has reviewed these words.

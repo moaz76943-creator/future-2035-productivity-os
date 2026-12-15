@@ -6,7 +6,7 @@ study.adjectives,necessary,ضروري,nødvendig,necessari,potrebný,nødvendig,
 study.adjectives,normal,عادي,normal,normal,normálny,normal,normāls,normalen,normalus,normal,normal
 study.adjectives,popular,شعبي,populær,popular,populárny,populær,populārs,popularen,populiarus,popular,populer
 study.adjectives,possible,ممكن,mulig,possible,možný,mulig,iespējams,možen,galimas,posible,mungkin
-study.adjectives,rare,نادر,sjelden,rar,vzácny,sjælden,reti,redek,retas,bihira,langka
+study.adjectives,rare,نادر,sjelden,rar,vzácny,sjælden,rets,redek,retas,bihira,langka
 study.adjectives,special,خاص,spesiell,especial,špeciálny,speciel,īpašs,poseben,ypatingas,espesyal,khusus
 study.adjectives,strange,غريب,rar,estrany,čudný,mærkelig,dīvains,čuden,keistas,kakaiba,aneh
 study.adjectives,sure,متأكد,sikker,,istý,,pārliecināts,prepričan,įsitikinęs,sigurado,yakin
@@ -35,7 +35,7 @@ study.adverbs,later,لاحقا,senere,més tard,neskôr,senere,vēlāk,kasneje,v
 study.adverbs,maybe,ربما,kanskje,potser,možno,måske,varbūt,morda,galbūt,siguro,barangkali
 study.adverbs,nearby,بالقرب,i nærheten,a prop,blízko,i nærheden,tuvumā,v bližini,netoliese,malapit,dekat
 study.adverbs,nowadays,في هذه الأيام,nå for tiden,actualment,,nu om dage,mūsdienās,dandanes,šiais laikais,,
-study.adverbs,probably,على الأرجح,sannsynligvis,probablement,pravdepodobne,sandsynligvis,droši vien,verjetno,tikriausiai,marahil,kemungkinan
+study.adverbs,probably,على الأرجح,sannsynligvis,probablement,pravdepodobne,sandsynligvis,droši vien,verjetno,tikriausiai,marahil,kemungkinan besar
 study.adverbs,quite,إلى حد ما,ganske,bastant,dosť,ganske,diezgan,precej,gana,medyo,cukup
 study.adverbs,really,حقا,virkelig,realment,naozaj,virkelig,patiešām,res,tikrai,talaga,sungguh
 study.adverbs,recently,مؤخرا,nylig,recentment,nedávno,for nylig,nesen,pred kratkim,neseniai,kamakailan,baru-baru ini
@@ -91,7 +91,7 @@ study.language_learning,plural,جمع,flertall,plural,,flertal,,množina,daugisk
 study.language_learning,pronoun,ضمير,pronomen,pronom,,,,zaimek,,panghalip,kata ganti
 study.language_learning,proverb,مثل,ordtak,proverbi,príslovie,ordsprog,,pregovor,patarlė,salawikain,peribahasa
 study.language_learning,punctuation,علامات الترقيم,tegnsetting,puntuació,,,,ločila,,bantas,tanda baca
-study.language_learning,idiom,تعبير اصطلاحي,idiom,idioma,,,,,,idyoma,idiom
+study.language_learning,idiom,تعبير اصطلاحي,idiom,modisme,,,,,,idyoma,idiom
 study.language_learning,tense,زمن,tid,temps,čas,tid,laiks,čas,laikas,panahunan,kala
 study.language_learning,mother tongue,لغة أم,morsmål,llengua materna,materinský jazyk,modersmål,dzimtā valoda,materni jezik,gimtoji kalba,katutubong wika,bahasa ibu
 study.language_learning,foreign language,لغة أجنبية,fremmedspråk,llengua estrangera,cudzí jazyk,fremmedsprog,svešvaloda,tuji jezik,užsienio kalba,wikang banyaga,bahasa asing
@@ -128,7 +128,7 @@ study.media_news,breaking news,خبر عاجل,siste nytt,última hora,aktuálne
 study.prepositions,despite,رغم,til tross for,malgrat,napriek,på trods af,neskatoties uz,kljub,nepaisant,,meskipun
 study.prepositions,except,ما عدا,unntatt,excepte,okrem,undtagen,izņemot,razen,išskyrus,maliban,kecuali
 study.prepositions,including,بما في ذلك,inkludert,inclòs,vrátane,inklusive,ieskaitot,vključno,įskaitant,kabilang,termasuk
-study.prepositions,instead of,بدلا من,i stedet for,en comptes de,namiesto,i stedet for,nevis,namesto,vietoj,sa halip na,alih-alih
+study.prepositions,instead of,بدلا من,i stedet for,en comptes de,namiesto,i stedet for,tā vietā,namesto,vietoj,sa halip na,alih-alih
 study.prepositions,since,منذ,siden,,od,siden,kopš,od,nuo,mula,sejak
 study.prepositions,into,إلى داخل,inn i,,,ind i,,,,,ke dalam
 study.prepositions,along,على طول,langs,al llarg de,pozdĺž,langs,gar,vzdolž,išilgai,,sepanjang
@@ -147,7 +147,7 @@ study.quantities,most,معظم,mest,la majoria,väčšina,mest,vairums,večina,d
 study.questions_pron,other,آخر,,,,,,,,iba,
 study.quantities,hectare,هكتار,hektar,hectàrea,,hektar,,hektar,,ektarya,
 study.quantities,inch,بوصة,tomme,polzada,palec,tomme,,palec,,pulgada,
-study.quantities,mile,ميل,mil,milla,míľa,mil,jūdze,milja,mylia,milya,
+study.quantities,mile,ميل,engelsk mil,milla,míľa,engelsk mil,jūdze,milja,mylia,milya,
 study.quantities,milliliter,ملليلتر,milliliter,mil·lilitre,,,,,,,
 study.quantities,pound,رطل,pund,lliura,libra,pund,mārciņa,funt,svaras,libra,
 study.quantities,tonne,طن,tonn,tona,,ton,,tona,tona,tonelada,

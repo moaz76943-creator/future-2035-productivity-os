@@ -27,7 +27,7 @@ world.buildings_places,skyscraper,ناطحة سحاب,skyskraper,gratacels,mrako
 world.buildings_places,theater,مسرح,teater,teatre,divadlo,teater,teātris,gledališče,teatras,teatro
 world.buildings_places,town hall,دار البلدية,rådhus,ajuntament,radnica,rådhus,rātsnams,mestna hiša,rotušė,
 world.buildings_places,zoo,حديقة حيوان,dyrehage,zoològic,zoo,zoologisk have,zooloģiskais dārzs,živalski vrt,zoologijos sodas,zoo
-world.city_directions,bus stop,موقف حافلات,bussholdeplass,parada d'autobús,zastávka,,autobusa pietura,avtobusna postaja,autobusų stotelė,hintuan ng bus
+world.city_directions,bus stop,موقف حافلات,bussholdeplass,parada d'autobús,zastávka,,autobusa pietura,avtobusno postajališče,autobusų stotelė,hintuan ng bus
 world.city_directions,highway,طريق سريع,motorvei,autopista,diaľnica,motorvej,,avtocesta,greitkelis,
 world.city_directions,roundabout,دوار,rundkjøring,rotonda,,rundkørsel,apļa krustojums,krožišče,žiedinė sankryža,
 world.city_directions,suburb,ضاحية,forstad,suburbi,predmestie,forstad,priekšpilsēta,predmestje,,
@@ -42,8 +42,8 @@ world.geography,swamp,مستنقع,sump,pantà,močiar,sump,purvs,močvirje,pelk
 world.geography,summit,قمة,topp,cim,vrchol,top,virsotne,vrh,viršūnė,tuktok
 world.geography,equator,خط الاستواء,ekvator,equador,,ækvator,,,,ekwador
 world.geography,delta,دلتا,delta,delta,delta,delta,delta,delta,delta,delta
-world.geography,latitude,خط العرض,breddegrad,latitud,,breddegrad,ģeogrāfiskais platums,geografska širina,platuma,
-world.geography,longitude,خط الطول,lengdegrad,longitud,,,ģeogrāfiskais garums,geografska dolžina,ilguma,
+world.geography,latitude,خط العرض,breddegrad,latitud,,breddegrad,ģeogrāfiskais platums,geografska širina,geografinė platuma,
+world.geography,longitude,خط الطول,lengdegrad,longitud,,,ģeogrāfiskais garums,geografska dolžina,geografinė ilguma,
 world.geography,hemisphere,نصف الكرة,halvkule,hemisferi,,halvkugle,puslode,,pusrutulis,
 world.nature_weather,cloudy,غائم,skyet,ennuvolat,,,mākoņains,oblačno,,maulap
 world.nature_weather,drizzle,رذاذ,yr,plugim,,,smalks lietus,,,ambon
