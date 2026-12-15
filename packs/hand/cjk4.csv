@@ -35,11 +35,11 @@ common.ideas,contrast,,対比,대조,对比,對比
 common.ideas,courage,,勇気,용기,勇气,勇氣
 common.ideas,creature,,生き物,생물,,
 common.ideas,crisis,,危機,위기,危机,危機
-common.ideas,custom,,習慣,관습,习俗,習俗
+common.ideas,custom,,慣習,관습,习俗,習俗
 common.ideas,damage,,損害,손해,损害,損害
 common.ideas,darkness,,暗闇,어둠,,
 common.ideas,debate,,討論,토론,辩论,辯論
-common.ideas,defeat,,敗北,패배,失败,失敗
+common.ideas,defeat,,敗北,패배,战败,戰敗
 common.ideas,depth,,深さ,깊이,深度,深度
 common.ideas,destiny,,運命,운명,命运,命運
 common.ideas,detail,,詳細,세부 사항,细节,細節
@@ -48,7 +48,7 @@ common.ideas,direction,,方向,,,
 common.ideas,disaster,,災害,재난,灾难,災難
 common.ideas,discovery,,発見,발견,,
 common.ideas,diversity,,多様性,다양성,多样性,多樣性
-common.ideas,duty,,義務,의무,责任,責任
+common.ideas,duty,,義務,의무,职责,職責
 common.ideas,education,,教育,교육,,
 common.ideas,effort,,努力,노력,努力,努力
 common.ideas,emergency,,緊急事態,비상,紧急情况,緊急情況
@@ -64,10 +64,10 @@ common.ideas,failure,,失敗,실패,,
 common.ideas,fame,,名声,명성,名声,名聲
 common.ideas,fashion,,流行,패션,时尚,時尚
 common.ideas,fault,,欠点,결함,缺陷,缺陷
-common.ideas,favor,,親切,호의,恩惠,恩惠
+common.ideas,favor,,好意,호의,恩惠,恩惠
 common.ideas,fear,,,공포,,
 common.ideas,feature,,特徴,특징,特征,特徵
-common.ideas,feeling,,感覚,느낌,,
+common.ideas,feeling,,気持ち,느낌,,
 common.ideas,flow,,流れ,흐름,流动,流動
 common.ideas,foundation,,土台,토대,地基,地基
 common.ideas,fragment,,破片,파편,碎片,碎片
@@ -93,7 +93,7 @@ common.ideas,impact,,影響,영향,冲击,衝擊
 common.ideas,importance,,重要性,중요성,重要性,重要性
 common.ideas,impression,,印象,인상,印象,印象
 common.ideas,influence,,影響力,영향력,影响,影響
-common.ideas,injury,,けが,부상,受伤,受傷
+common.ideas,injury,,けが,부상,伤,傷
 common.ideas,instinct,,本能,본능,本能,本能
 common.ideas,instruction,,指示,지시,指示,指示
 common.ideas,invention,,発明,발명,,
@@ -105,7 +105,7 @@ common.ideas,kindness,,親切さ,친절,,
 common.ideas,landscape,,風景,풍경,,
 common.ideas,legend,,伝説,전설,传说,傳說
 common.ideas,leisure,,余暇,여가,休闲,休閒
-common.ideas,liberty,,自由権,자유권,自主,自主
+common.ideas,liberty,,自由権,자유권,自由,自由
 common.ideas,limit,,限界,한계,限度,限度
 common.ideas,location,,場所,위치,位置,位置
 common.ideas,loyalty,,忠誠,충성,,
@@ -122,7 +122,7 @@ common.ideas,mystery,,謎,수수께끼,谜,謎
 common.ideas,necessity,,必要性,필요성,必要,
 common.ideas,noise,,騒音,소음,,
 common.ideas,obstacle,,障害,장애물,障碍物,障礙物
-common.ideas,occasion,,機会,경우,场合,場合
+common.ideas,occasion,,場合,경우,场合,場合
 common.ideas,opportunity,,好機,기회,机会,機會
 common.ideas,origin,,起源,,起源,起源
 common.ideas,pace,,ペース,,步伐,步伐
@@ -145,9 +145,9 @@ common.ideas,reflection,,反射,반사,反射,反射
 common.ideas,relation,,関係,관계,关系,關係
 common.ideas,reputation,,評判,평판,名誉,名譽
 common.ideas,resource,,資源,자원,资源,資源
-common.ideas,responsibility,,責任,책임,责任感,責任感
+common.ideas,responsibility,,責任,책임,责任,責任
 common.ideas,reward,,報酬,,奖励,獎勵
-common.ideas,rhyme,,韻,운율,韵,韻
+common.ideas,rhyme,,韻,각운,韵,韻
 common.ideas,rhythm,,リズム,리듬,节奏,節奏
 common.ideas,ruin,,廃墟,폐허,,
 common.ideas,rule,,規則,규칙,规则,規則
@@ -155,7 +155,7 @@ common.ideas,rumor,,うわさ,소문,谣言,謠言
 common.ideas,safety,,安全,안전,,
 common.ideas,scene,,場面,장면,场景,場景
 common.ideas,secret,,秘密,비밀,秘密,秘密
-common.ideas,security,,防犯,보안,保安,
+common.ideas,security,,警備,보안,安保,
 common.ideas,shortcut,,近道,지름길,捷径,捷徑
 common.ideas,skill,,技能,기술,技能,技能
 common.ideas,speech,,演説,연설,演讲,演講
@@ -182,9 +182,9 @@ common.ideas,tradition,,伝統,전통,传统,傳統
 common.ideas,tragedy,,悲劇,비극,悲剧,悲劇
 common.ideas,treasure,,宝物,보물,宝藏,寶藏
 common.ideas,trend,,,추세,趋势,趨勢
-common.ideas,trick,,いたずら,속임수,诡计,詭計
+common.ideas,trick,,トリック,속임수,诡计,詭計
 common.ideas,trouble,,困難,곤란,麻烦,麻煩
-common.ideas,unity,,統一,통일,团结一致,團結一致
+common.ideas,unity,,団結,단결,团结一致,團結一致
 common.ideas,variety,,種類,종류,种类,種類
 common.ideas,victory,,勝利,승리,胜利,勝利
 common.ideas,virtue,,美徳,미덕,美德,美德
