@@ -18,7 +18,7 @@ home.furniture,carpet,o tapete
 home.furniture,curtain,a cortina
 home.furniture,cushion,a almofada
 home.furniture,bench,o banco
-home.furniture,cupboard,o armário de cozinha
+home.furniture,cupboard,o armário
 home.furniture,crib,o berço
 home.furniture,hanger,o cabide
 home.furniture,shoe rack,a sapateira
@@ -63,7 +63,7 @@ home.tools_repair,tape measure,a fita métrica
 home.tools_repair,glue,a cola
 home.tools_repair,paintbrush,o pincel
 home.tools_repair,sandpaper,a lixa
-home.tools_repair,spirit level,o nível
+home.tools_repair,spirit level,o nível de bolha
 home.tools_repair,flashlight,a lanterna
 home.tools_repair,extension cord,a extensão elétrica
 home.tools_repair,spanner,a chave de boca
@@ -102,7 +102,7 @@ home.bedding_laundry,mattress,o colchão
 home.bedding_laundry,quilt,o edredom
 home.bedding_laundry,pillowcase,a fronha
 home.bedding_laundry,duvet,a coberta
-home.bedding_laundry,detergent,o sabão em pó
+home.bedding_laundry,detergent,o detergente
 home.bedding_laundry,washing machine,a máquina de lavar
 home.bedding_laundry,clothesline,o varal
 home.bedding_laundry,clothes peg,o prendedor de roupa
@@ -117,7 +117,7 @@ home.bedding_laundry,bed cover,a colcha
 home.bedding_laundry,prayer mat,o tapete de oração
 home.cooking_tools,pot,a panela
 home.cooking_tools,pan,a frigideira
-home.cooking_tools,frying pan,a frigideira funda
+home.cooking_tools,frying pan,a frigideira
 home.cooking_tools,kettle,a chaleira
 home.cooking_tools,ladle,a concha
 home.cooking_tools,spatula,a espátula
@@ -156,7 +156,7 @@ home.doors_windows,blinds,a persiana
 home.doors_windows,peephole,o olho mágico
 home.doors_windows,latch,o trinco
 home.doors_windows,knock,a batida na porta
-home.decor_light,lamp,a lâmpada de mesa
+home.decor_light,lamp,a luminária
 home.decor_light,light bulb,a lâmpada
 home.decor_light,chandelier,o lustre
 home.decor_light,candle,a vela
@@ -168,7 +168,7 @@ home.decor_light,clock,o relógio de parede
 home.decor_light,rug,o tapete pequeno
 home.decor_light,flower pot,o vaso de flores
 home.decor_light,night light,a luz noturna
-home.decor_light,lantern,a lanterna a gás
+home.decor_light,lantern,a lanterna
 home.decor_light,shade,o quebra-luz
 home.decor_light,ornament,o enfeite
 home.decor_light,sunlight,a luz do sol
@@ -216,7 +216,7 @@ life.dairy_bakery,bakery,a padaria
 life.dairy_bakery,pie,a torta
 life.dairy_bakery,muffin,o muffin
 life.dairy_bakery,baguette,a baguete
-life.dairy_bakery,flatbread,o pão sírio
+life.dairy_bakery,flatbread,o pão achatado
 life.dairy_bakery,fresh cheese,o queijo fresco
 life.dairy_bakery,ghee,a manteiga clarificada
 life.dairy_bakery,cream cheese,o cream cheese
@@ -234,7 +234,7 @@ life.meat_fish,tuna,o atum
 life.meat_fish,salmon,o salmão
 life.meat_fish,minced meat,a carne moída
 life.meat_fish,meatball,a almôndega
-life.meat_fish,kebab,o quibe
+life.meat_fish,kebab,o espetinho
 life.meat_fish,grilled chicken,o frango grelhado
 life.meat_fish,roast,o assado
 life.meat_fish,steak,o bife
@@ -254,7 +254,7 @@ life.sweets_snacks,ice cream,o sorvete
 life.sweets_snacks,cookie,o biscoito doce
 life.sweets_snacks,chips,as batatas fritas
 life.sweets_snacks,popcorn,a pipoca
-life.sweets_snacks,nuts,as nozes
+life.sweets_snacks,nuts,as castanhas
 life.sweets_snacks,almond,a amêndoa
 life.sweets_snacks,peanut,o amendoim
 life.sweets_snacks,cashew,a castanha-de-caju
@@ -264,7 +264,7 @@ life.sweets_snacks,honey,o mel
 life.sweets_snacks,jam,a geleia
 life.sweets_snacks,pudding,o pudim
 life.sweets_snacks,sweet,a guloseima
-life.sweets_snacks,baklava,o baklava
+life.sweets_snacks,baklava,a baklava
 life.sweets_snacks,donut,o sonho
 life.sweets_snacks,dried fruit,a fruta seca
 life.sweets_snacks,granola,a granola
@@ -293,7 +293,7 @@ life.cooking_methods,heat,aquecer
 life.cooking_methods,cool down,esfriar
 life.cooking_methods,taste,provar
 life.cooking_methods,serve,servir
-life.cooking_methods,stew,refogar
+life.cooking_methods,stew,ensopar
 life.cooking_methods,sprinkle,polvilhar
 life.cooking_methods,cut into cubes,cortar em cubos
 life.cooking_methods,cooked,cozido
@@ -346,7 +346,7 @@ life.personal_care,haircut,o corte de cabelo
 life.personal_care,beard,a barba
 life.personal_care,clean hands,as mãos limpas
 life.personal_care,hygiene,a higiene
-life.personal_care,mirror,o espelho do banheiro
+life.personal_care,mirror,o espelho
 life.medical,medicine,o remédio
 life.medical,tablet,o comprimido
 life.medical,syrup,o xarope
@@ -364,7 +364,7 @@ life.medical,wound,a ferida
 life.medical,first aid,os primeiros socorros
 life.medical,ambulance,a ambulância
 life.medical,pharmacy,a farmácia
-life.medical,nurse,a enfermeira
+life.medical,nurse,o enfermeiro
 life.medical,dentist,o dentista
 life.medical,patient,o paciente
 life.medical,prescription,a receita médica
@@ -552,7 +552,7 @@ study.subjects,literature,a literatura
 study.subjects,grammar,a gramática
 study.subjects,art,a arte
 study.subjects,physical education,a educação física
-study.subjects,computer science,a informática
+study.subjects,computer science,a ciência da computação
 study.subjects,economics,a economia
 study.subjects,philosophy,a filosofia
 study.subjects,psychology,a psicologia
@@ -561,7 +561,7 @@ study.subjects,engineering,a engenharia
 study.subjects,law,o direito
 study.subjects,astronomy,a astronomia
 study.subjects,handwriting,a caligrafia à mão
-study.subjects,reading,a leitura em aula
+study.subjects,reading,a leitura
 study.subjects,spelling,a ortografia
 study.subjects,subject,a disciplina
 study.math,number,o número

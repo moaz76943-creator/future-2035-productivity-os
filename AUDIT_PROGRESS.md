@@ -800,3 +800,7 @@ Reviewed 50 more packs/hand chunks (5,956 rows) and corrected 142 strings. Verif
 ## Independent re-review of mr/ms/mt/my chunks
 
 Re-reviewed 50 packs/hand chunks (6,067 rows) independently and corrected 4 strings the parallel batch missed. No native speaker has reviewed these words.
+
+## Batch 127 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 177 strings. Verified all 71 locales. No native speaker has reviewed these words.
