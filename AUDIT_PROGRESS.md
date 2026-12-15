@@ -720,3 +720,7 @@ Reviewed 50 more packs/hand chunks (5,959 rows) and corrected 321 strings. Verif
 ## Batch 107 · Review next 50 packs/hand chunks
 
 Reviewed 50 more packs/hand chunks (5,716 rows) and corrected 153 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 108 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,956 rows) and corrected 200 strings. Verified all 71 locales. No native speaker has reviewed these words.
