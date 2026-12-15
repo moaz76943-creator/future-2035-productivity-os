@@ -34,7 +34,7 @@ home.house_rooms,garage,ગેરેજ
 home.house_rooms,attic,અટારી
 home.house_rooms,basement,ભોંયરું
 home.house_rooms,roof,છત
-home.house_rooms,corridor,ઓસરી
+home.house_rooms,corridor,પરસાળ
 home.house_rooms,staircase,દાદર
 home.house_rooms,yard,આંગણું
 home.house_rooms,garden,બગીચો
@@ -117,12 +117,12 @@ home.bedding_laundry,bed cover,પલંગની ચાદર
 home.bedding_laundry,prayer mat,જાનમાઝ
 home.cooking_tools,pot,તપેલું
 home.cooking_tools,pan,તવો
-home.cooking_tools,frying pan,કડાઈ
+home.cooking_tools,frying pan,તવી
 home.cooking_tools,kettle,કીટલી
 home.cooking_tools,ladle,કડછી
-home.cooking_tools,spatula,ઝારો
-home.cooking_tools,whisk,વલોણી
-home.cooking_tools,grater,છીણી ખોરાક
+home.cooking_tools,spatula,તવેથો
+home.cooking_tools,whisk,ફેંટવાનું સાધન
+home.cooking_tools,grater,ખમણી
 home.cooking_tools,colander,ચાળણી
 home.cooking_tools,cutting board,પાટલી
 home.cooking_tools,rolling pin,વેલણ
@@ -133,7 +133,7 @@ home.cooking_tools,tongs,ચીપિયો
 home.cooking_tools,peeler,છાલ ઉતારવાનું સાધન
 home.cooking_tools,baking tray,બેકિંગ ટ્રે
 home.cooking_tools,lid,ઢાંકણ
-home.cooking_tools,mortar and pestle,ખાંડણી
+home.cooking_tools,mortar and pestle,ખાંડણી-દસ્તો
 home.cooking_tools,oven mitt,ઓવનના મોજા
 home.cooking_tools,blender,બ્લેન્ડર
 home.cooking_tools,strainer,ગળણી
@@ -148,13 +148,13 @@ home.doors_windows,hinge,મિજાગરું
 home.doors_windows,gate,ફાટક
 home.doors_windows,glass,કાચ
 home.doors_windows,curtain rod,પડદાની લાકડી
-home.doors_windows,shutter,બારણાં
+home.doors_windows,shutter,શટર
 home.doors_windows,doorway,દરવાજાનો ખુલ્લો ભાગ
 home.doors_windows,frame,ફ્રેમ
 home.doors_windows,screen door,જાળીવાળો દરવાજો
 home.doors_windows,blinds,બ્લાઇન્ડ
 home.doors_windows,peephole,દરવાજાનું કાણું
-home.doors_windows,latch,સાંકળ
+home.doors_windows,latch,આગળિયો
 home.doors_windows,knock,ટકોરો
 home.decor_light,lamp,દીવો
 home.decor_light,light bulb,બલ્બ
@@ -184,8 +184,8 @@ life.drinks,lemonade,લીંબુ શરબત
 life.drinks,orange juice,નારંગીનો રસ
 life.drinks,apple juice,સફરજનનો રસ
 life.drinks,mineral water,ખનિજ પાણી
-life.drinks,sparkling water,સોડા
-life.drinks,soda,ઠંડું પીણું
+life.drinks,sparkling water,સોડા વોટર
+life.drinks,soda,સોડા
 life.drinks,smoothie,સ્મૂધી
 life.drinks,milkshake,મિલ્કશેક
 life.drinks,green tea,લીલી ચા
@@ -197,10 +197,10 @@ life.drinks,coconut water,નારિયેળ પાણી
 life.drinks,pomegranate juice,દાડમનો રસ
 life.drinks,carrot juice,ગાજરનો રસ
 life.drinks,ice,બરફ
-life.drinks,cold drink,ઠંડું પીણું પીવાનું
+life.drinks,cold drink,ઠંડું પીણું
 life.drinks,hot drink,ગરમ પીણું
 life.drinks,thirsty,તરસ્યું
-life.dairy_bakery,bread,રોટલી
+life.dairy_bakery,bread,બ્રેડ
 life.dairy_bakery,butter,માખણ
 life.dairy_bakery,cheese,ચીઝ
 life.dairy_bakery,yogurt,દહીં
@@ -224,7 +224,7 @@ life.dairy_bakery,sliced bread,કાપેલો પાંઉ
 life.dairy_bakery,whole wheat bread,ઘઉંનો પાંઉ
 life.dairy_bakery,egg,ઈંડું
 life.dairy_bakery,baked,શેકેલું
-life.meat_fish,chicken,મરઘી
+life.meat_fish,chicken,મરઘીનું માંસ
 life.meat_fish,beef,ગોમાંસ
 life.meat_fish,lamb,ઘેટાનું માંસ
 life.meat_fish,mutton,બકરાનું માંસ
@@ -249,7 +249,7 @@ life.meat_fish,fresh fish,તાજી માછલી
 life.meat_fish,frozen meat,થીજેલું માંસ
 life.meat_fish,butcher,કસાઈ
 life.sweets_snacks,chocolate,ચોકલેટ
-life.sweets_snacks,candy,ગોળી
+life.sweets_snacks,candy,કેન્ડી
 life.sweets_snacks,ice cream,આઈસ્ક્રીમ
 life.sweets_snacks,cookie,મીઠી બિસ્કિટ
 life.sweets_snacks,chips,વેફર
@@ -278,7 +278,7 @@ life.cooking_methods,fry,તળવું
 life.cooking_methods,bake,શેકવું
 life.cooking_methods,grill,ગ્રિલ કરવું
 life.cooking_methods,steam,બાફવું
-life.cooking_methods,roast,વઘારવું
+life.cooking_methods,roast,ભૂંજવું
 life.cooking_methods,stir,હલાવવું
 life.cooking_methods,chop,સમારવું
 life.cooking_methods,slice,ચીરી કરવી
@@ -561,7 +561,7 @@ study.subjects,engineering,ઇજનેરી
 study.subjects,law,કાયદો
 study.subjects,astronomy,ખગોળશાસ્ત્ર
 study.subjects,handwriting,હસ્તાક્ષર
-study.subjects,reading,વાંચનનો વર્ગ
+study.subjects,reading,વાંચન
 study.subjects,spelling,જોડણી
 study.subjects,subject,વિષય
 study.math,number,સંખ્યા
@@ -589,7 +589,7 @@ study.math,odd number,એકી સંખ્યા
 study.math,total,કુલ
 study.math,calculate,ગણતરી કરવી
 study.science_lab,experiment,પ્રયોગ
-study.science_lab,microscope,સૂક્ષ્મદર્શક
+study.science_lab,microscope,સૂક્ષ્મદર્શક યંત્ર
 study.science_lab,test tube,કસનળી
 study.science_lab,beaker,બીકર
 study.science_lab,magnet,ચુંબક
@@ -602,7 +602,7 @@ study.science_lab,electricity,વીજળી
 study.science_lab,circuit,વિદ્યુત પરિપથ
 study.science_lab,temperature,તાપમાન
 study.science_lab,measurement,માપન
-study.science_lab,scale,કાંટો તોલ
+study.science_lab,scale,તોલકાંટો
 study.science_lab,result,પરિણામ
 study.science_lab,hypothesis,પૂર્વધારણા
 study.science_lab,observation,નિરીક્ષણ
@@ -647,7 +647,7 @@ study.phone_comm,video call,વિડિયો કૉલ
 study.phone_comm,ring,વાગવું
 study.phone_comm,answer the phone,ફોન ઉપાડવો
 study.phone_comm,hang up,ફોન મૂકવો
-study.phone_comm,busy line,વ્યસ્ત
+study.phone_comm,busy line,વ્યસ્ત લાઇન
 study.phone_comm,wrong number,ખોટો નંબર
 study.phone_comm,speak slowly,ધીમેથી બોલો
 study.phone_comm,repeat please,ફરીથી કહો
@@ -707,7 +707,7 @@ study.prepositions,before,પહેલાં
 study.prepositions,after,પછી
 study.prepositions,during,દરમ્યાન
 study.prepositions,until,સુધી
-study.prepositions,across,સામે પાર
+study.prepositions,across,પેલે પાર
 study.prepositions,through,થઈને
 study.prepositions,towards,તરફ જતાં
 study.prepositions,around,આસપાસ
@@ -768,7 +768,7 @@ study.business,contract,કરાર
 study.business,customer service,ગ્રાહક સેવા
 study.business,profit,નફો
 study.business,price list,ભાવપત્રક
-study.business,invoice,બિલ ચલણ
+study.business,invoice,ભરતિયું
 study.business,meeting room,બેઠક ખંડ
 study.business,project,પ્રકલ્પ
 study.business,deadline,અંતિમ તારીખ
@@ -785,7 +785,7 @@ study.business,interview,મુલાકાત
 study.business,resume,બાયોડેટા
 study.business,trade,વેપાર
 study.documents,document,દસ્તાવેજ
-study.documents,form,અરજીપત્ર
+study.documents,form,ફોર્મ
 study.documents,signature,સહી
 study.documents,passport,પાસપોર્ટ
 study.documents,identity card,ઓળખપત્ર
@@ -795,7 +795,7 @@ study.documents,envelope,પરબીડિયું
 study.documents,stamp,મહોર
 study.documents,copy,નકલ
 study.documents,original,મૂળ પ્રત
-study.documents,application form,અરજી
+study.documents,application form,અરજીપત્ર
 study.documents,address,સરનામું
 study.documents,year of birth,જન્મ વર્ષ
 study.documents,name,નામ
@@ -807,7 +807,7 @@ study.documents,print,છાપવું
 study.documents,scan,સ્કેન કરવું
 study.documents,fill in,ભરવું
 study.documents,sign,સહી કરવી
-study.documents,file,નોંધણી કરવી
+study.documents,file,ફાઇલ કરવી
 study.media_news,news,સમાચાર
 study.media_news,newspaper,અખબાર
 study.media_news,magazine,સામયિક
@@ -828,7 +828,7 @@ study.media_news,channel,ચેનલ
 study.media_news,podcast,પોડકાસ્ટ
 study.media_news,video,વિડિયો
 study.media_news,photo,ફોટો
-study.media_news,subscribe,સભ્યપદ લેવું
+study.media_news,subscribe,સબ્સ્ક્રાઇબ કરવું
 study.media_news,publish,પ્રકાશિત કરવું
 study.media_news,read the news,સમાચાર વાંચવા
 study.media_news,watch,જોવું
@@ -836,7 +836,7 @@ study.media_news,broadcast,પ્રસારણ
 study.language_learning,word,શબ્દ
 study.language_learning,sentence,વાક્ય
 study.language_learning,letter,અક્ષર
-study.language_learning,alphabet,મૂળાક્ષર
+study.language_learning,alphabet,વર્ણમાળા
 study.language_learning,pronunciation,ઉચ્ચાર
 study.language_learning,meaning,અર્થ
 study.language_learning,translation,અનુવાદ
@@ -854,7 +854,7 @@ study.language_learning,accent,બોલીનો લહેકો
 study.language_learning,native speaker,માતૃભાષી
 study.language_learning,fluent,અસ્ખલિત
 study.language_learning,beginner,નવશિખિયો
-study.language_learning,advanced,ઉન્નત
+study.language_learning,advanced,ઉચ્ચ સ્તરનું
 study.language_learning,memorize,મોઢે કરવું
 study.language_learning,review,પુનરાવર્તન કરવું
 study.exams_study,exam,પરીક્ષા
@@ -880,7 +880,7 @@ study.exams_study,university,વિશ્વવિદ્યાલય
 study.exams_study,school,શાળા
 study.exams_study,research,સંશોધન
 study.exams_study,knowledge,જ્ઞાન
-study.exams_study,concentrate,એકાગ્રતા
+study.exams_study,concentrate,એકાગ્ર થવું
 study.quantities,a lot,ઘણું
 study.quantities,a little,થોડું
 study.quantities,many,ઘણા
@@ -939,7 +939,7 @@ study.calendar,winter,શિયાળો
 study.calendar,hour,કલાક
 study.calendar,minute,મિનિટ
 study.calendar,second,સેકન્ડ
-study.calendar,noon,બપોર
+study.calendar,noon,મધ્યાહ્ન
 study.calendar,midnight,મધ્યરાત્રિ
 study.calendar,calendar,કેલેન્ડર
 study.calendar,day of the month,તારીખ
@@ -969,7 +969,7 @@ world.geography,north,ઉત્તર
 world.geography,south,દક્ષિણ
 world.geography,east,પૂર્વ
 world.geography,west,પશ્ચિમ
-world.geography,globe,ગોળો પૃથ્વીનો
+world.geography,globe,પૃથ્વીનો ગોળો
 world.water_sea,wave,મોજું
 world.water_sea,tide,ભરતી-ઓટ
 world.water_sea,salt water,ખારું પાણી
@@ -1039,10 +1039,10 @@ world.plants_trees,bush,ઝાંખરું
 world.plants_trees,palm tree,તાડનું ઝાડ
 world.plants_trees,olive tree,જૈતૂનનું ઝાડ
 world.plants_trees,oak,ઓકનું ઝાડ
-world.plants_trees,pine,દેવદારનું ઝાડ
+world.plants_trees,pine,પાઈનનું ઝાડ
 world.plants_trees,bamboo,વાંસ
 world.plants_trees,cactus,થોર
-world.plants_trees,moss,લીલ
+world.plants_trees,moss,શેવાળ
 world.plants_trees,petal,પાંખડી
 world.plants_trees,fruit tree,ફળનું ઝાડ
 world.plants_trees,mango tree,આંબો
@@ -1073,7 +1073,7 @@ world.farm,hay,સૂકું ઘાસ
 world.farm,sheep,ઘેટું
 world.farm,cow,ગાય
 world.farm,goat,બકરી
-world.farm,chicken,મરઘી
+world.farm,chicken,મરઘીનું માંસ
 world.space,sun,સૂર્ય
 world.space,moon,ચંદ્ર
 world.space,star,તારો
@@ -1082,7 +1082,7 @@ world.space,earth,પૃથ્વી
 world.space,Mars,મંગળ
 world.space,Jupiter,ગુરુ
 world.space,Saturn,શનિ
-world.space,galaxy,આકાશગંગા
+world.space,galaxy,તારાવિશ્વ
 world.space,sky,આકાશ
 world.space,cloud,વાદળ
 world.space,comet,ધૂમકેતુ
@@ -1101,10 +1101,10 @@ world.space,night sky,રાતનું આકાશ
 world.environment,nature,પ્રકૃતિ
 world.environment,environment,પર્યાવરણ
 world.environment,pollution,પ્રદૂષણ
-world.environment,recycling,પુનઃપ્રક્રિયા
+world.environment,recycling,પુનઃચક્રણ
 world.environment,waste,કચરો
 world.environment,climate,આબોહવા
-world.environment,energy saving,ઊર્જા બચાવ
+world.environment,energy saving,ઊર્જાની બચત
 world.environment,solar energy,સૌર ઊર્જા
 world.environment,wind energy,પવન ઊર્જા
 world.environment,clean air,શુદ્ધ હવા
@@ -1177,7 +1177,7 @@ world.airport,boarding pass,બોર્ડિંગ પાસ
 world.airport,luggage,સામાન
 world.airport,suitcase,સૂટકેસ
 world.airport,passport control,પાસપોર્ટ તપાસ
-world.airport,customs,જકાત
+world.airport,customs,કસ્ટમ્સ
 world.airport,gate,પ્રવેશદ્વાર
 world.airport,runway,ઉડાન પટ્ટી
 world.airport,pilot,વિમાનચાલક
@@ -1205,7 +1205,7 @@ world.hotel_tourism,guide,માર્ગદર્શક
 world.hotel_tourism,tour,પ્રવાસ સહેલ
 world.hotel_tourism,souvenir,યાદગીરી
 world.hotel_tourism,postcard,પોસ્ટકાર્ડ
-world.hotel_tourism,sightseeing,જોવાલાયક સ્થળો
+world.hotel_tourism,sightseeing,સ્થળદર્શન
 world.hotel_tourism,camera,પ્રવાસનો કેમેરા
 world.hotel_tourism,map,શહેરનો નકશો
 world.hotel_tourism,vacation,રજાનો પ્રવાસ
@@ -1241,18 +1241,18 @@ world.sports_fitness,archery,તીરંદાજી
 world.sports_fitness,jogging,ધીમી દોડ
 world.sports_fitness,sweat,પરસેવો
 world.sports_fitness,warm up,શરીર ગરમ કરવું
-world.sports_fitness,fit,તંદુરસ્ત શરીર
+world.sports_fitness,fit,તંદુરસ્ત
 world.professions,doctor,ડૉક્ટર
 world.professions,teacher,અધ્યાપક
 world.professions,engineer,ઇજનેર
 world.professions,farmer,ખેડૂત
 world.professions,driver,ચાલક
 world.professions,pilot,વિમાનચાલક
-world.professions,nurse,સારવાર સેવક
+world.professions,nurse,નર્સ
 world.professions,lawyer,વકીલ
 world.professions,judge,ન્યાયાધીશ
 world.professions,police officer,પોલીસ
-world.professions,firefighter,અગ્નિશામક
+world.professions,firefighter,અગ્નિશામક જવાન
 world.professions,baker,બેકરીવાળો
 world.professions,tailor,દરજી
 world.professions,carpenter,સુથાર
@@ -1319,8 +1319,8 @@ world.directions,right,જમણું
 world.directions,straight,સીધું
 world.directions,up,ઉપરની તરફ
 world.directions,down,નીચેની તરફ
-world.directions,here,આ તરફ
-world.directions,there,પેલી તરફ
+world.directions,here,અહીં
+world.directions,there,ત્યાં
 world.directions,far,દૂર
 world.directions,near,નજીકમાં
 world.directions,corner,ખૂણો
@@ -1385,7 +1385,7 @@ world.materials,cement,સિમેન્ટ
 world.materials,clay,ચીકણી માટી
 world.materials,concrete,કોંક્રીટ
 world.materials,marble,આરસ
-world.materials,ceramic,માટીકામ
+world.materials,ceramic,સિરામિક
 world.wild_animals,lion,સિંહ
 world.wild_animals,tiger,વાઘ
 world.wild_animals,elephant,હાથી
@@ -1405,7 +1405,7 @@ world.wild_animals,snake,સાપ
 world.wild_animals,turtle,કાચબો
 world.wild_animals,rabbit,સસલું
 world.wild_animals,squirrel,ખિસકોલી
-world.wild_animals,jackal,જંગલી કૂતરો
+world.wild_animals,jackal,શિયાળવું
 world.wild_animals,kangaroo,કાંગારૂ
 world.wild_animals,panda,પાંડા
 world.wild_animals,gazelle,ચિંકારા
@@ -1638,7 +1638,7 @@ life.clothing,cap,કૅપ
 life.clothing,raincoat,વરસાદી કોટ
 life.clothing,gloves clothing,શિયાળુ હાથમોજાં
 life.clothing,umbrella,છત્રી
-life.clothing,uniform clothing,કામના કપડાં
+life.clothing,uniform clothing,ગણવેશ
 home.furniture,sofa bed,સોફા પલંગ
 home.furniture,bunk bed,બે માળનો પલંગ
 home.furniture,dressing table,શણગારનું મેજ
@@ -1692,7 +1692,7 @@ home.electronics,turn off,બંધ કરવું
 home.electronics,charge,ચાર્જ કરવું
 home.electronics,plug in,પ્લગ લગાવવો
 life.drinks,cup of tea,એક કપ ચા
-life.drinks,cup of water,એક ગ્લાસ પાણી
+life.drinks,cup of water,એક કપ પાણી
 life.drinks,glass,ગ્લાસ
 life.drinks,bottle,બાટલી
 life.drinks,jug,જગ
@@ -1762,7 +1762,7 @@ life.medical,sneeze,છીંક આવવી
 life.medical,dizzy,ચક્કર આવવા
 life.medical,vomit,ઊલટી કરવી
 life.medical,diarrhea,ઝાડા
-life.medical,rash,ફોડલી
+life.medical,rash,ચકામાં
 life.medical,swelling,સોજો
 life.medical,X-ray,એક્સ-રે
 life.medical,vaccination,રસીકરણ
@@ -1771,7 +1771,7 @@ life.medical,cough syrup,ખાંસીની દવા
 life.medical,painkiller,દુખાવાની દવા
 life.medical,ointment,મલમ
 life.medical,wheelchair,પૈડાવાળી ખુરશી
-life.medical,crutches,ટેકણ લાકડી
+life.medical,crutches,કાખઘોડી
 life.medical,health,સ્વાસ્થ્ય
 life.medical,rest,આરામ
 life.shopping,bargain,ભાવતાલ કરવો
