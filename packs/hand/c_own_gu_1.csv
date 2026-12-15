@@ -19,7 +19,7 @@ common.ideas,destiny,مصير,
 common.ideas,dilemma,معضلة,અસમંજસ
 common.ideas,disaster,كارثة,આપત્તિ
 common.ideas,duty,واجب,ફરજ
-common.ideas,emergency,طوارئ,તાત્કાલિક
+common.ideas,emergency,طوارئ,કટોકટી
 common.ideas,evolution,تطور,ઉત્ક્રાંતિ
 common.ideas,expression,تعبير,અભિવ્યક્તિ
 common.ideas,importance,أهمية,મહત્વ
@@ -89,10 +89,10 @@ home.doors_windows,skylight,نافذة سقفية,
 home.electronics,earbuds,سماعات أذن,ઇયરબડ
 home.garden_clean,backyard,فناء خلفي,વાડો
 home.garden_clean,birdhouse,بيت طيور,પક્ષીઘર
-home.garden_clean,cobweb,خيط العنكبوت,
+home.garden_clean,cobweb,نسيج العنكبوت,
 home.garden_clean,kennel,بيت كلب,શ્વાનઘર
 home.garden_clean,seedling,شتلة,રોપો
-home.garden_clean,sprinkler,رشاش,ફુવારો
+home.garden_clean,sprinkler,مرشة ماء,ફુવારો
 home.house_rooms,acorn,بلوطة,ઓકફળ
 home.house_rooms,antenna,هوائي,એન્ટેના
 home.house_rooms,basin,حوض,કુંડી
@@ -146,7 +146,7 @@ life.clothing,beret,قبعة بيريه,બેરેટ
 life.clothing,earmuffs,واقيات الأذن,કાનઢાંકણ
 life.clothing,lace,دانتيل,લેસ
 life.clothing,shoelace,رباط حذاء,
-life.cooking_methods,brew,خمّر الشاي,
+life.cooking_methods,brew,يحضّر الشاي,
 life.cooking_methods,defrost,يذيب الثلج,પીગળાવવું
 life.cooking_methods,fill,يحشو,ભરવું
 life.cooking_methods,grate,يبشر,છીણવું

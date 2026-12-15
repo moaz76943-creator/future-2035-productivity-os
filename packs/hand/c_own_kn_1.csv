@@ -107,7 +107,7 @@ home.house_rooms,basin,حوض,ತೊಟ್ಟಿ
 home.house_rooms,bookmark,فاصل كتاب,ಬುಕ್‌ಮಾರ್ಕ್
 home.house_rooms,buckle,إبزيم,ಬಕಲ್
 home.house_rooms,canvas,قماش الرسم,ಕ್ಯಾನ್ವಾಸ್
-home.house_rooms,funnel,قمع,ಕೊಳವೆ
+home.house_rooms,funnel,قمع,ಲಾಳಿಕೆ
 home.house_rooms,furnace,فرن صهر,ಕುಲುಮೆ
 home.house_rooms,hammock,أرجوحة شبكية,ಜೋಲಿ
 home.house_rooms,ink,حبر,ಶಾಯಿ
@@ -135,7 +135,7 @@ home.tools_repair,strap,سير,ಪಟ್ಟಿ
 home.tools_repair,workshop,ورشة,ಕಾರ್ಯಾಗಾರ
 life.appearance,bald,أصلع,ಬೋಳು
 life.appearance,elderly,مسن,
-life.appearance,slim,نحيف,ಸಣ್ಣ
+life.appearance,slim,نحيف,ತೆಳ್ಳಗಿನ
 life.body_health,allergy,حساسية,ಅಲರ್ಜಿ
 life.body_health,antibiotic,مضاد حيوي,ಪ್ರತಿಜೀವಕ
 life.body_health,asthma,ربو,ಅಸ್ತಮಾ
@@ -148,7 +148,7 @@ life.body_health,cramp,تشنج,ಸೆಳೆತ
 life.body_health,dermatitis,التهاب الجلد,ಚರ್ಮರೋಗ
 life.body_health,diabetes,سكري,ಮಧುಮೇಹ
 life.body_health,diet,نظام غذائي,ಆಹಾರಕ್ರಮ
-life.body_health,flu,إنفلونزا,ಜ್ವರ
+life.body_health,flu,إنفلونزا,ಇನ್ಫ್ಲುಯೆಂಜಾ
 life.body_health,fracture,كسر,ಮೂಳೆಮುರಿತ
 life.body_health,gland,غدة,ಗ್ರಂಥಿ
 life.body_health,hiccup,حازوقة,ಬಿಕ್ಕಳಿಕೆ
@@ -197,7 +197,7 @@ life.feelings,mercy,رحمة,ಕರುಣೆ
 life.feelings,nostalgia,حنين,ಗೃಹವಿರಹ
 life.feelings,patience,صبر,ತಾಳ್ಮೆ
 life.feelings,relief,ارتياح,
-life.feelings,shame,خجل,ನಾಚಿಕೆಗೇಡು
+life.feelings,shame,خجل,ನಾಚಿಕೆ
 life.food_drink,canned,معلب,ಡಬ್ಬಿಯ
 life.food_drink,pepper,فلفل,ಮೆಣಸು
 life.food_drink,preserve,يحفظ,ಸಂರಕ್ಷಿಸು
@@ -248,10 +248,10 @@ life.personality,rude,فظ,ಅಸಭ್ಯ
 life.personality,sensitive,حساس,ಸಂವೇದನಾಶೀಲ
 life.personality,serious,جاد,ಗಂಭೀರ
 life.personality,talkative,ثرثار,ವಾಚಾಳಿ
-life.personality,timid,خجول,ಹೇಡಿ
+life.personality,timid,خجول,ಅಂಜುಬುರುಕ
 life.produce,asparagus,هليون,ಶತಾವರಿ
 life.produce,beet,شمندر,
-life.produce,blackberry,عليق,ನೇರಳೆಹಣ್ಣು
+life.produce,blackberry,عليق,ಬ್ಲ್ಯಾಕ್‌ಬೆರಿ
 life.produce,blueberry,توت أزرق,ಬ್ಲೂಬೆರಿ
 life.produce,citrus,حمضيات,ಹುಳಿಹಣ್ಣು
 life.produce,cranberry,توت بري,ಕ್ರಾನ್‌ಬೆರಿ
@@ -299,7 +299,7 @@ life.shopping,transaction,معاملة,ವ್ಯವಹಾರ
 life.shopping,wholesale,بالجملة,ಸಗಟು
 life.spices_grains,basil,ريحان,ತುಳಸಿ
 life.spices_grains,couscous,كسكس,ಕೂಸ್ಕೂಸ್
-life.spices_grains,horseradish,فجل حار,ಮುಲ್ಲಂಗಿ
+life.spices_grains,horseradish,فجل حار,ಹಾರ್ಸ್‌ರಾಡಿಶ್
 life.spices_grains,oregano,أوريغانو,ಓರೆಗಾನೊ
 life.spices_grains,paprika,بابريكا,ಪಪ್ರಿಕಾ
 life.spices_grains,rosemary,إكليل الجبل,ರೋಸ್ಮೆರಿ

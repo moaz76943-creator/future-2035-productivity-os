@@ -1,6 +1,6 @@
 branch,en,ar,ka
 study.adjectives,able,قادر,უნარიანი
-study.adjectives,absent,غائب,არყოფნა
+study.adjectives,absent,غائب,არმყოფი
 study.adjectives,abundant,وفير,უხვი
 study.adjectives,aggressive,عدواني,აგრესიული
 study.adjectives,awkward,محرج,უხერხული
@@ -10,7 +10,7 @@ study.adjectives,clumsy,أخرق,მოუქნელი
 study.adjectives,cozy,مريح ودافئ,მყუდრო
 study.adjectives,crooked,أعوج,მრუდე
 study.adjectives,delicate,رقيق,
-study.adjectives,eager,متحمس,მოუთმენელი
+study.adjectives,eager,متحمس,მონდომებული
 study.adjectives,faint,خافت,სუსტი
 study.adjectives,frank,صريح,გულწრფელი
 study.adjectives,graceful,رشيق,მოხდენილი
@@ -31,7 +31,7 @@ study.verbs_daily,assemble,يركّب,აწყობა
 study.verbs_daily,bind,يربط,შეკვრა
 study.verbs_daily,bury,يدفن,დამარხვა
 study.verbs_daily,carve,ينحت,გამოკვეთა
-study.verbs_daily,clap,صفق,ტაში
+study.verbs_daily,clap,صفق,ტაშის დაკვრა
 study.verbs_daily,confuse,يربك,დაბნევა
 study.verbs_daily,decay,يتعفن,
 study.verbs_daily,disappear,يختفي,გაქრობა
@@ -48,12 +48,12 @@ study.verbs_daily,generate,يولد,გენერირება
 study.verbs_daily,glance,يلقي نظرة,შეხედვა
 study.verbs_daily,hunt,يصطاد,ნადირობა
 study.verbs_daily,identify,يحدد,იდენტიფიცირება
-study.verbs_daily,inherit,ورث,მემკვიდრეობა
+study.verbs_daily,inherit,ورث,მემკვიდრეობით მიღება
 study.verbs_daily,knit,يحيك,ქსოვა
 study.verbs_daily,launch,يطلق,გაშვება
 study.verbs_daily,lean,يتكئ,მიყრდნობა
 study.verbs_daily,lick,يلعق,ლოკვა
-study.verbs_daily,locate,يحدد موقع,განლაგება
+study.verbs_daily,locate,يحدد موقع,ადგილმდებარეობის დადგენა
 study.verbs_daily,maintain,يصون,
 study.verbs_daily,mend,يرقّع,შეკეთება
 study.verbs_daily,mention,يذكر,ხსენება
@@ -64,7 +64,7 @@ study.verbs_daily,occupy,احتل,დაკავება
 study.verbs_daily,operate,يشغل,ოპერირება
 study.verbs_daily,oppose,يعارض,წინააღმდეგობა
 study.verbs_daily,participate,يشارك,მონაწილეობა
-study.verbs_daily,permit,سمح,ნებართვა
+study.verbs_daily,permit,سمح,ნებართვის მიცემა
 study.verbs_daily,pierce,يثقب,განგმირვა
 study.verbs_daily,pinch,يقرص,მოჩქმეტა
 study.verbs_daily,polish,يلمّع,გაპრიალება
@@ -82,7 +82,7 @@ study.verbs_daily,remain,يبقى,დარჩენა
 study.verbs_daily,resemble,شابه,მსგავსება
 study.verbs_daily,resist,يقاوم,
 study.verbs_daily,restore,يستعيد,
-study.verbs_daily,retire,تقاعد,პენსია
+study.verbs_daily,retire,تقاعد,პენსიაზე გასვლა
 study.verbs_daily,reveal,يكشف,გამჟღავნება
 study.verbs_daily,rinse,يشطف,გავლება
 study.verbs_daily,roar,يزأر,ღრიალი
@@ -96,7 +96,7 @@ study.verbs_daily,split,يشق,
 study.verbs_daily,stare,يحدّق,მიშტერება
 study.verbs_daily,steal,يسرق,მოპარვა
 study.verbs_daily,struggle,يكافح,ბრძოლა
-study.verbs_daily,succeed,ينجح,წარმატება
+study.verbs_daily,succeed,ينجح,წარმატების მიღწევა
 study.verbs_daily,suffer,يعاني,ტანჯვა
 study.verbs_daily,surround,يحيط,გარშემორტყმა
 study.verbs_daily,survive,ينجو,გადარჩენა
