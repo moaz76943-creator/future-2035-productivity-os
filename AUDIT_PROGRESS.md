@@ -623,3 +623,7 @@ Reviewed chunk 12 for fr, gl, gu, hi, hr, hu, hy, id, is, it, ja, ka, kk, kn, ko
 ## Batch 87 · Correct phrase and advanced wording in chunk 12
 
 Reviewed chunk 12 for nl, pa, pl, pt, ro, ru, si, sk, sl, sq, sr, sv, sw, ta, te, th, tr and uk. Corrected 72 strings. Verified all 71 locales. ARB meaning review is at 871 of 888.
+
+## Batch 88 · Complete ARB meaning review
+
+Reviewed chunk 12 for ur, uz, vi, zh and zh_Hant, and English source chunks 13-24. Corrected 60 strings. Verified all 71 locales. ARB meaning review is complete at 888 of 888. No native speaker has reviewed these words.
