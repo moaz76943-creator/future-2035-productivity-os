@@ -1032,7 +1032,7 @@
   "soundsMixFull": "Enintään {count} ääntä voi soida yhtä aikaa.",
   "soundsHint": "Aloita napauttamalla ääntä. Yhdistele useita ja säädä jokaisen äänenvoimakkuus.",
   "soundsMixer": "Miksaus",
-  "soundsVolumeOf": "Äänen {name} voimakkuus",
+  "soundsVolumeOf": "{name}: äänenvoimakkuus",
   "soundsChannel": "Luonnon äänet",
   "settingsEndTone": "Ajastimen loppuääni",
   "toneGentle": "Pehmeät piippaukset",
