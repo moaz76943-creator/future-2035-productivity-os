@@ -129,7 +129,7 @@ home.cooking_tools,rolling pin,brödkavel
 home.cooking_tools,measuring cup,måttkopp
 home.cooking_tools,pressure cooker,tryckkokare
 home.cooking_tools,teapot,tekanna
-home.cooking_tools,tongs,grillkniptång
+home.cooking_tools,tongs,kökstång
 home.cooking_tools,peeler,potatisskalare
 home.cooking_tools,baking tray,bakplåt
 home.cooking_tools,lid,lock
@@ -267,7 +267,7 @@ life.sweets_snacks,sweet,sötsak
 life.sweets_snacks,baklava,baklava
 life.sweets_snacks,donut,munk
 life.sweets_snacks,dried fruit,torkad frukt
-life.sweets_snacks,granola,müsli
+life.sweets_snacks,granola,granola
 life.sweets_snacks,pancake,pannkaka
 life.sweets_snacks,snack,mellanmål
 life.sweets_snacks,sugar,socker
@@ -456,7 +456,7 @@ life.hobbies,cycling,cykling
 life.hobbies,swimming,simning
 life.hobbies,chess,schack
 life.hobbies,puzzle,pussel
-life.hobbies,collecting,samla
+life.hobbies,collecting,samlande
 life.hobbies,knitting,stickning
 life.hobbies,sewing,sömnad
 life.hobbies,writing,skrivande
@@ -478,7 +478,7 @@ life.kids_play,swing,gunga
 life.kids_play,playground,lekplats
 life.kids_play,kite,drake
 life.kids_play,balloon,ballong
-life.kids_play,crayon,vaxkritor
+life.kids_play,crayon,vaxkrita
 life.kids_play,coloring book,målarbok
 life.kids_play,story,saga
 life.kids_play,hide and seek,kurragömma
@@ -552,7 +552,7 @@ study.subjects,literature,litteratur
 study.subjects,grammar,grammatik
 study.subjects,art,konst
 study.subjects,physical education,idrott
-study.subjects,computer science,datakunskap
+study.subjects,computer science,datavetenskap
 study.subjects,economics,ekonomi
 study.subjects,philosophy,filosofi
 study.subjects,psychology,psykologi
@@ -561,10 +561,10 @@ study.subjects,engineering,ingenjörsvetenskap
 study.subjects,law,juridik
 study.subjects,astronomy,astronomi
 study.subjects,handwriting,handstil
-study.subjects,reading,läsförmåga
+study.subjects,reading,läsning
 study.subjects,spelling,stavning
 study.subjects,subject,ämne
-study.math,number,nummer
+study.math,number,tal
 study.math,addition,addition
 study.math,subtraction,subtraktion
 study.math,multiplication,multiplikation
@@ -705,7 +705,7 @@ study.prepositions,for,för
 study.prepositions,about,om
 study.prepositions,before,före
 study.prepositions,after,efter
-study.prepositions,during,under tiden
+study.prepositions,during,under
 study.prepositions,until,tills
 study.prepositions,across,tvärs över
 study.prepositions,through,genom
@@ -1097,7 +1097,7 @@ world.space,space,rymden
 world.space,light year,ljusår
 world.space,crescent moon,månskäran
 world.space,full moon,fullmåne
-world.space,night sky,nattsky
+world.space,night sky,natthimmel
 world.environment,nature,natur
 world.environment,environment,miljö
 world.environment,pollution,förorening
@@ -1319,8 +1319,8 @@ world.directions,right,höger
 world.directions,straight,rakt
 world.directions,up,upp
 world.directions,down,ner
-world.directions,here,härifrån
-world.directions,there,därifrån
+world.directions,here,här
+world.directions,there,där
 world.directions,far,långt
 world.directions,near,i närheten
 world.directions,corner,hörn
@@ -1359,7 +1359,7 @@ world.shapes_sizes,deep hole,djupt hål
 world.shapes_sizes,pattern,mönster
 world.shapes_sizes,striped,randig
 world.shapes_sizes,dotted,prickig
-world.shapes_sizes,size,dimension
+world.shapes_sizes,size,storlek
 world.shapes_sizes,shape,form
 world.shapes_sizes,corner point,hörnpunkt
 world.materials,wood,trä
@@ -1413,10 +1413,10 @@ world.farm_pets,cat,katt
 world.farm_pets,dog,hund
 world.farm_pets,horse,häst
 world.farm_pets,donkey,åsna
-world.farm_pets,cow farm,mjölkko
+world.farm_pets,cow farm,ko
 world.farm_pets,buffalo,buffel
-world.farm_pets,goat farm,killing
-world.farm_pets,sheep farm,bagge
+world.farm_pets,goat farm,get
+world.farm_pets,sheep farm,får
 world.farm_pets,rooster,tupp
 world.farm_pets,duck,anka
 world.farm_pets,goose,gås
@@ -1638,7 +1638,7 @@ life.clothing,cap,keps
 life.clothing,raincoat,regnjacka
 life.clothing,gloves clothing,vantar
 life.clothing,umbrella,paraply
-life.clothing,uniform clothing,skoluniform
+life.clothing,uniform clothing,uniform
 home.furniture,sofa bed,bäddsoffa
 home.furniture,bunk bed,våningssäng
 home.furniture,dressing table,sminkbord
@@ -1654,7 +1654,7 @@ home.house_rooms,terrace,terrass
 home.house_rooms,porch,veranda
 home.house_rooms,courtyard,innergård
 home.house_rooms,pantry,skafferi
-home.house_rooms,stairs,trappsteg
+home.house_rooms,stairs,trappa
 home.house_rooms,chimney,skorsten
 home.house_rooms,fence,staket
 home.tools_repair,paint,färg

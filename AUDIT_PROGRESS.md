@@ -820,3 +820,7 @@ Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 50 strings. Langua
 ## Batch 131 · Review next 50 packs/hand chunks
 
 Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 59 strings. Language definitions were checked first; so/su dialect and register remain UNKNOWN and were reviewed conservatively. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 132 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,956 rows) and corrected 233 strings. Language definitions were checked first and web sources were cross-checked where needed; su dialect/register remain UNKNOWN. Verified all 71 locales. No native speaker has reviewed these words.
