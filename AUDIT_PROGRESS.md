@@ -567,3 +567,7 @@ Reviewed chunk 7 for az, be, bg, bn, bs, ca, cs, da, de, el, es, et, eu, fa, fi,
 ## Batch 73 · Fix ICU repeat summaries in chunk 7 locales
 
 Reviewed chunk 7 for it, ja, ka, kk, kn, ko, ky, lt, lv, mk, ml, mn, mr, ms, nb, ne, nl, pa, pl, pt, ro, ru, si, sk and sl. Corrected 55 strings. Verified all 71 locales. ARB meaning review is at 528 of 888.
+
+## Batch 74 · Finish chunk 7 and start chunk 8
+
+Reviewed chunk 7 for sq, sr, sv, sw, ta, te, th, tr, uk, ur, uz, vi, zh and zh_Hant, and chunk 8 for af, ar, az, be, bg, bn, bs, ca, cs, da and de. Corrected 52 strings. Verified all 71 locales. ARB meaning review is at 553 of 888.
