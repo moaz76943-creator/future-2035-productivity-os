@@ -19,7 +19,7 @@ home.furniture,curtain,der Vorhang
 home.furniture,cushion,das Kissen
 home.furniture,bench,die Bank
 home.furniture,cupboard,der Küchenschrank
-home.furniture,crib,das Kinderbett
+home.furniture,crib,das Gitterbett
 home.furniture,hanger,der Kleiderbügel
 home.furniture,shoe rack,das Schuhregal
 home.furniture,nightstand,der Nachttisch
@@ -123,7 +123,7 @@ home.cooking_tools,ladle,die Schöpfkelle
 home.cooking_tools,spatula,der Pfannenwender
 home.cooking_tools,whisk,der Schneebesen
 home.cooking_tools,grater,die Reibe
-home.cooking_tools,colander,das Sieb
+home.cooking_tools,colander,das Abtropfsieb
 home.cooking_tools,cutting board,das Schneidebrett
 home.cooking_tools,rolling pin,das Nudelholz
 home.cooking_tools,measuring cup,der Messbecher
@@ -133,10 +133,10 @@ home.cooking_tools,tongs,die Küchenzange
 home.cooking_tools,peeler,der Schäler
 home.cooking_tools,baking tray,das Backblech
 home.cooking_tools,lid,der Deckel
-home.cooking_tools,mortar and pestle,der Mörser
+home.cooking_tools,mortar and pestle,der Mörser und der Stößel
 home.cooking_tools,oven mitt,der Topfhandschuh
 home.cooking_tools,blender,der Mixer
-home.cooking_tools,strainer,das kleine Sieb
+home.cooking_tools,strainer,das Sieb
 home.cooking_tools,apron,die Schürze
 home.doors_windows,door,die Tür
 home.doors_windows,window,das Fenster
@@ -164,8 +164,8 @@ home.decor_light,vase,die Vase
 home.decor_light,picture frame,der Bilderrahmen
 home.decor_light,painting,das Gemälde
 home.decor_light,wallpaper,die Tapete
-home.decor_light,clock,die Wanduhr
-home.decor_light,rug,der Läufer
+home.decor_light,clock,die Uhr
+home.decor_light,rug,der Teppich
 home.decor_light,flower pot,der Blumentopf
 home.decor_light,night light,das Nachtlicht
 home.decor_light,lantern,die Laterne
@@ -189,7 +189,7 @@ life.drinks,soda,die Brause
 life.drinks,smoothie,der Smoothie
 life.drinks,milkshake,der Milchshake
 life.drinks,green tea,der grüne Tee
-life.drinks,mint tea,der Pfefferminztee
+life.drinks,mint tea,der Minztee
 life.drinks,hot chocolate,die heiße Schokolade
 life.drinks,buttermilk,die Buttermilch
 life.drinks,yogurt drink,das Joghurtgetränk
@@ -221,7 +221,7 @@ life.dairy_bakery,fresh cheese,der Frischkäse
 life.dairy_bakery,ghee,das Butterschmalz
 life.dairy_bakery,cream cheese,der Doppelrahmfrischkäse
 life.dairy_bakery,sliced bread,das Scheibenbrot
-life.dairy_bakery,whole wheat bread,das Vollkornbrot
+life.dairy_bakery,whole wheat bread,das Vollkornweizenbrot
 life.dairy_bakery,egg,das Ei
 life.dairy_bakery,baked,gebacken
 life.meat_fish,chicken,das Hähnchen
@@ -233,7 +233,7 @@ life.meat_fish,shrimp,die Garnele
 life.meat_fish,tuna,der Thunfisch
 life.meat_fish,salmon,der Lachs
 life.meat_fish,minced meat,das Hackfleisch
-life.meat_fish,meatball,die Fleischbällchen
+life.meat_fish,meatball,das Fleischbällchen
 life.meat_fish,kebab,der Kebab
 life.meat_fish,grilled chicken,das Grillhähnchen
 life.meat_fish,roast,der Braten
@@ -250,8 +250,8 @@ life.meat_fish,frozen meat,das Tiefkühlfleisch
 life.meat_fish,butcher,der Metzger
 life.sweets_snacks,chocolate,die Schokolade
 life.sweets_snacks,candy,das Bonbon
-life.sweets_snacks,ice cream,das Eis am Stiel
-life.sweets_snacks,cookie,der Keks süß
+life.sweets_snacks,ice cream,das Eis
+life.sweets_snacks,cookie,der Keks
 life.sweets_snacks,chips,die Chips
 life.sweets_snacks,popcorn,das Popcorn
 life.sweets_snacks,nuts,die Nüsse
@@ -265,7 +265,7 @@ life.sweets_snacks,jam,die Marmelade
 life.sweets_snacks,pudding,der Pudding
 life.sweets_snacks,sweet,die Süßigkeit
 life.sweets_snacks,baklava,das Baklava
-life.sweets_snacks,donut,der Berliner
+life.sweets_snacks,donut,der Donut
 life.sweets_snacks,dried fruit,das Trockenobst
 life.sweets_snacks,granola,das Granola
 life.sweets_snacks,pancake,der Pfannkuchen
@@ -339,20 +339,20 @@ life.personal_care,hair oil,das Haaröl
 life.personal_care,cotton,die Watte
 life.personal_care,mouthwash,die Mundspülung
 life.personal_care,miswak,der Miswak
-life.personal_care,face wash,das Gesichtswasser
+life.personal_care,face wash,das Gesichtsreinigungsmittel
 life.personal_care,hand wash,die Handseife
 life.personal_care,bath,das Bad
 life.personal_care,haircut,der Haarschnitt
 life.personal_care,beard,der Bart
 life.personal_care,clean hands,saubere Hände
 life.personal_care,hygiene,die Hygiene
-life.personal_care,mirror,der Badezimmerspiegel
+life.personal_care,mirror,der Spiegel
 life.medical,medicine,das Medikament
 life.medical,tablet,die Tablette
 life.medical,syrup,der Sirup
 life.medical,injection,die Spritze
 life.medical,bandage,der Verband
-life.medical,thermometer,das Fieberthermometer
+life.medical,thermometer,das Thermometer
 life.medical,fever,das Fieber
 life.medical,cough,der Husten
 life.medical,cold,die Erkältung
@@ -536,7 +536,7 @@ life.senses,smooth,glatt
 life.senses,hot,heiß
 life.senses,cold,kalt
 life.senses,fragrant,duftend
-life.senses,bright light,grelles Licht
+life.senses,bright light,helles Licht
 life.senses,sound,der Klang
 life.senses,color,die Farbe
 life.senses,blurry,verschwommen
@@ -638,7 +638,7 @@ study.computing,save,speichern
 study.computing,delete,löschen
 study.phone_comm,phone call,der Anruf
 study.phone_comm,message,die Nachricht
-study.phone_comm,text message,die SMS
+study.phone_comm,text message,die Textnachricht
 study.phone_comm,contact,der Kontakt
 study.phone_comm,phone number,die Telefonnummer
 study.phone_comm,signal,das Signal
@@ -1205,7 +1205,7 @@ world.hotel_tourism,guide,der Reiseführer
 world.hotel_tourism,tour,die Rundfahrt
 world.hotel_tourism,souvenir,das Souvenir
 world.hotel_tourism,postcard,die Postkarte
-world.hotel_tourism,sightseeing,die Sehenswürdigkeiten
+world.hotel_tourism,sightseeing,das Sightseeing
 world.hotel_tourism,camera,die Reisekamera
 world.hotel_tourism,map,der Stadtplan
 world.hotel_tourism,vacation,der Urlaub
@@ -1460,7 +1460,7 @@ world.sea_life,fish,der Fisch
 world.sea_life,whale,der Wal
 world.sea_life,dolphin,der Delfin
 world.sea_life,shark,der Hai
-world.sea_life,octopus,der Tintenfisch
+world.sea_life,octopus,der Oktopus
 world.sea_life,jellyfish,die Qualle
 world.sea_life,starfish,der Seestern
 world.sea_life,seahorse,das Seepferdchen
@@ -1468,7 +1468,7 @@ world.sea_life,crab animal,die Krabbe
 world.sea_life,lobster,der Hummer
 world.sea_life,seal,die Robbe
 world.sea_life,turtle sea,die Meeresschildkröte
-world.sea_life,clam,die Auster
+world.sea_life,clam,die Muschel
 world.sea_life,seaweed,der Seetang
 world.sea_life,fin,die Flosse
 world.sea_life,scales,die Schuppen
@@ -1541,7 +1541,7 @@ study.verbs_daily,eat,essen
 study.verbs_daily,drink,trinken
 study.verbs_daily,sleep,schlafen
 study.verbs_daily,wake up,aufwachen
-study.verbs_daily,wear,anziehen
+study.verbs_daily,wear,tragen
 study.verbs_daily,open,öffnen
 study.verbs_daily,close,schließen
 study.verbs_daily,buy,einkaufen
@@ -1684,7 +1684,7 @@ home.electronics,refrigerator,der Kühlschrank
 home.electronics,microwave,die Mikrowelle
 home.electronics,vacuum cleaner,der Staubsauger
 home.electronics,water heater,der Boiler
-home.electronics,electric kettle,der Elektrokocher
+home.electronics,electric kettle,der Wasserkocher
 home.electronics,remote battery,die Batterie der Fernbedienung
 home.electronics,power cut,der Stromausfall
 home.electronics,turn on,einschalten
@@ -1692,7 +1692,7 @@ home.electronics,turn off,ausschalten
 home.electronics,charge,aufladen
 home.electronics,plug in,einstecken
 life.drinks,cup of tea,die Tasse Tee
-life.drinks,cup of water,das Glas Wasser
+life.drinks,cup of water,die Tasse Wasser
 life.drinks,glass,das Trinkglas
 life.drinks,bottle,die Flasche
 life.drinks,jug,der Krug

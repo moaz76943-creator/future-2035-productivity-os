@@ -702,7 +702,7 @@ study.prepositions,without,sense
 study.prepositions,from,des de
 study.prepositions,to,a
 study.prepositions,for,per a
-study.prepositions,about,
+study.prepositions,about,sobre
 study.prepositions,before,abans
 study.prepositions,after,després
 study.prepositions,during,durant
@@ -758,7 +758,7 @@ study.verbs_mind,agree,estar d'acord
 study.verbs_mind,disagree,no estar d'acord
 study.verbs_mind,focus,concentrar-se
 study.verbs_mind,notice,adonar-se
-study.verbs_mind,realize,comprendre
+study.verbs_mind,realize,adonar-se
 study.verbs_mind,consider,considerar
 study.business,company,empresa
 study.business,manager,gerent
@@ -1305,8 +1305,8 @@ world.safety,seat belt safety,cordeu-vos el cinturó
 world.safety,helmet safety,poseu-vos el casc
 world.safety,crosswalk,pas de vianants
 world.safety,traffic light,semàfor
-world.safety,red light,llum vermell
-world.safety,green light,llum verd
+world.safety,red light,llum vermella
+world.safety,green light,llum verda
 world.safety,speed limit,límit de velocitat
 world.safety,accident,accident
 world.safety,lost,perdut
@@ -1593,7 +1593,7 @@ life.produce,lettuce,enciam
 life.produce,coriander,coriandre
 life.produce,parsley,julivert
 life.produce,mint,menta
-life.produce,green chili,chili verd
+life.produce,green chili,xili verd
 life.spices_grains,oil,oli
 life.spices_grains,salt,sal
 life.spices_grains,black pepper,pebre negre
@@ -1646,7 +1646,7 @@ home.furniture,wall shelf,prestatge de paret
 home.furniture,office chair,cadira d'oficina
 home.furniture,folding chair,cadira plegable
 home.furniture,chest,bagul
-home.furniture,screen divider,biombo
+home.furniture,screen divider,paravent
 home.house_rooms,dining room,menjador
 home.house_rooms,children's room,habitació dels nens
 home.house_rooms,prayer room,sala de pregària
@@ -1702,7 +1702,7 @@ life.drinks,black tea,te negre
 life.drinks,spiced tea,te amb espècies
 life.drinks,sweet drink,beguda dolça
 life.drinks,sip,fer un glop
-life.drinks,quench thirst,saciar la set
+life.drinks,quench thirst,sadollar la set
 life.drinks,pour water,abocar aigua
 life.drinks,boiled water,aigua bullida
 life.dairy_bakery,paneer,paneer

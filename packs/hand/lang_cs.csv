@@ -338,7 +338,7 @@ life.personal_care,deodorant,deodorant
 life.personal_care,hair oil,vlasový olej
 life.personal_care,cotton,vata
 life.personal_care,mouthwash,ústní voda
-life.personal_care,miswak,
+life.personal_care,miswak,miswak
 life.personal_care,face wash,mycí gel na obličej
 life.personal_care,hand wash,tekuté mýdlo na ruce
 life.personal_care,bath,koupel
@@ -1292,7 +1292,7 @@ world.workplace_tools,wheelbarrow,kolečko
 world.workplace_tools,workbench,pracovní stůl
 world.safety,danger,nebezpečí
 world.safety,safe,bezpečný
-world.safety,careful,opatrně
+world.safety,careful,opatrný
 world.safety,fire,oheň
 world.safety,fire extinguisher,hasicí přístroj
 world.safety,emergency exit,nouzový východ
@@ -1355,7 +1355,7 @@ world.shapes_sizes,long,dlouhý
 world.shapes_sizes,thick,tlustý
 world.shapes_sizes,thin layer,tenká vrstva
 world.shapes_sizes,flat,plochý
-world.shapes_sizes,deep hole,hluboká jáma
+world.shapes_sizes,deep hole,hluboká díra
 world.shapes_sizes,pattern,vzor
 world.shapes_sizes,striped,pruhovaný
 world.shapes_sizes,dotted,puntíkovaný
@@ -1372,7 +1372,7 @@ world.materials,copper,měď
 world.materials,aluminum,hliník
 world.materials,glass material,skleněný materiál
 world.materials,plastic material,umělá hmota
-world.materials,rubber,kaučuk
+world.materials,rubber,pryž
 world.materials,leather,kůže
 world.materials,cotton fabric,bavlněná látka
 world.materials,wool,vlna
@@ -1413,22 +1413,22 @@ world.farm_pets,cat,kočka
 world.farm_pets,dog,pes
 world.farm_pets,horse,kůň
 world.farm_pets,donkey,osel
-world.farm_pets,cow farm,dojnice
+world.farm_pets,cow farm,kráva
 world.farm_pets,buffalo,buvol
-world.farm_pets,goat farm,kozel
-world.farm_pets,sheep farm,beran
+world.farm_pets,goat farm,koza
+world.farm_pets,sheep farm,ovce
 world.farm_pets,rooster,kohout
 world.farm_pets,duck,kachna
 world.farm_pets,goose,husa
 world.farm_pets,pigeon,holub
 world.farm_pets,parrot,papoušek
-world.farm_pets,fish pet,akvarijní rybka
+world.farm_pets,fish pet,domácí ryba
 world.farm_pets,hamster,křeček
 world.farm_pets,kitten,koťátko
 world.farm_pets,puppy,štěně
 world.farm_pets,calf,tele
 world.farm_pets,lamb animal,jehně
-world.farm_pets,pet food,krmivo pro zvířata
+world.farm_pets,pet food,krmivo pro domácí mazlíčky
 world.farm_pets,pet,domácí mazlíček
 world.farm_pets,cage,klec
 world.farm_pets,leash,vodítko
@@ -1501,7 +1501,7 @@ life.relationships,girl,dívka
 life.relationships,baby,miminko
 life.relationships,child,dítě
 life.relationships,adult,dospělý
-life.relationships,elder,stařec
+life.relationships,elder,starší člověk
 life.relationships,people,lidé
 life.relationships,person,osoba
 life.relationships,family,rodina
@@ -1518,10 +1518,10 @@ study.verbs_daily,give,dát
 study.verbs_daily,take,vzít
 study.verbs_daily,make,udělat
 study.verbs_daily,say,říct
-study.verbs_daily,tell,vyprávět
+study.verbs_daily,tell,povědět
 study.verbs_daily,sit,sedět
 study.verbs_daily,stand,stát
-study.verbs_daily,live,bydlet
+study.verbs_daily,live,žít
 study.verbs_daily,find,najít
 study.verbs_daily,lose,ztratit
 study.verbs_daily,keep,ponechat
@@ -1568,7 +1568,7 @@ life.produce,grape,hrozen
 life.produce,apple,jablko
 life.produce,banana,banán
 life.produce,mango,mango
-life.produce,watermelon,meloun
+life.produce,watermelon,vodní meloun
 life.produce,melon,cukrový meloun
 life.produce,pear,hruška
 life.produce,peach,broskev
@@ -1593,11 +1593,11 @@ life.produce,lettuce,salát
 life.produce,coriander,koriandr
 life.produce,parsley,petržel
 life.produce,mint,máta
-life.produce,green chili,zelená chilli papička
+life.produce,green chili,zelená chilli paprička
 life.spices_grains,oil,olej
 life.spices_grains,salt,sůl
 life.spices_grains,black pepper,černý pepř
-life.spices_grains,cumin,kmín
+life.spices_grains,cumin,římský kmín
 life.spices_grains,turmeric,kurkuma
 life.spices_grains,cinnamon,skořice
 life.spices_grains,cardamom,kardamom
@@ -1605,15 +1605,15 @@ life.spices_grains,clove,hřebíček
 life.spices_grains,vinegar,ocet
 life.spices_grains,lentils,čočka
 life.spices_grains,chickpeas,cizrna
-life.spices_grains,oats,ovesné vločky
+life.spices_grains,oats,oves
 life.spices_grains,semolina,krupice
 life.spices_grains,yeast,droždí
 life.spices_grains,baking powder,prášek do pečiva
 life.spices_grains,sesame,sezam
 life.spices_grains,saffron spice,šafrán
 life.spices_grains,ginger root,zázvor
-life.spices_grains,garlic clove,česnek
-life.spices_grains,cooking oil,jedlý olej
+life.spices_grains,garlic clove,stroužek česneku
+life.spices_grains,cooking oil,olej na vaření
 life.clothing,shirt,košile
 life.clothing,trousers,kalhoty
 life.clothing,dress,šaty
@@ -1624,7 +1624,7 @@ life.clothing,belt,opasek
 life.clothing,socks,ponožky
 life.clothing,shoes,boty
 life.clothing,sandals,sandály
-life.clothing,boots,holínky
+life.clothing,boots,vysoké boty
 life.clothing,pocket,kapsa
 life.clothing,button,knoflík
 life.clothing,zipper,zip
@@ -1632,13 +1632,13 @@ life.clothing,sleeve,rukáv
 life.clothing,collar,límec
 life.clothing,pajamas,pyžamo
 life.clothing,traditional dress,lidový kroj
-life.clothing,headscarf,šátek
+life.clothing,headscarf,šátek na hlavu
 life.clothing,turban,turban
 life.clothing,cap,čepice
 life.clothing,raincoat,pláštěnka
-life.clothing,gloves clothing,palčáky
+life.clothing,gloves clothing,rukavice
 life.clothing,umbrella,deštník
-life.clothing,uniform clothing,školní uniforma
+life.clothing,uniform clothing,uniforma
 home.furniture,sofa bed,rozkládací pohovka
 home.furniture,bunk bed,patrová postel
 home.furniture,dressing table,toaletní stolek
@@ -1679,7 +1679,7 @@ home.electronics,bluetooth,bluetooth
 home.electronics,touch screen,dotykový displej
 home.electronics,fan,ventilátor
 home.electronics,air conditioner,klimatizace
-home.electronics,heater,topení
+home.electronics,heater,topidlo
 home.electronics,refrigerator,lednička
 home.electronics,microwave,mikrovlnka
 home.electronics,vacuum cleaner,vysavač
@@ -1692,7 +1692,7 @@ home.electronics,turn off,vypnout
 home.electronics,charge,nabíjet
 home.electronics,plug in,zapojit
 life.drinks,cup of tea,šálek čaje
-life.drinks,cup of water,sklenice vody
+life.drinks,cup of water,hrnek vody
 life.drinks,glass,sklenice
 life.drinks,bottle,láhev
 life.drinks,jug,džbán
@@ -1713,7 +1713,7 @@ life.dairy_bakery,sandwich,sendvič
 life.dairy_bakery,pizza,pizza
 life.dairy_bakery,cereal,cereálie
 life.dairy_bakery,omelette,omeleta
-life.dairy_bakery,boiled egg,vejce natvrdo
+life.dairy_bakery,boiled egg,vařené vejce
 life.dairy_bakery,fried egg,sázené vejce
 life.dairy_bakery,whipped cream,šlehačka
 life.dairy_bakery,loaf,bochník
@@ -1753,7 +1753,7 @@ life.personal_care,bath towel,osuška
 life.personal_care,hair dryer,fén
 life.personal_care,cream,krém
 life.personal_care,henna,henna
-life.personal_care,kohl,oční linka
+life.personal_care,kohl,kajal
 life.personal_care,oil massage,olejová masáž
 life.medical,sick,nemocný
 life.medical,sore throat,bolest v krku
@@ -1773,7 +1773,7 @@ life.medical,ointment,mast
 life.medical,wheelchair,invalidní vozík
 life.medical,crutches,berle
 life.medical,health,zdraví
-life.medical,rest,klid
+life.medical,rest,odpočinek
 life.shopping,bargain,smlouvat
 life.shopping,sale,výprodej
 life.shopping,brand,značka
