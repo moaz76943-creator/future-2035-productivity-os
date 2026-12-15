@@ -1284,7 +1284,7 @@ world.workplace_tools,helmet,veiligheidshelm
 world.workplace_tools,gloves,werkhandschoenen
 world.workplace_tools,safety glasses,veiligheidsbril
 world.workplace_tools,uniform,uniform
-world.workplace_tools,badge,naambordje
+world.workplace_tools,badge,badge
 world.workplace_tools,forklift,vorkheftruck
 world.workplace_tools,crane,hijskraan
 world.workplace_tools,bulldozer,bulldozer
@@ -1292,7 +1292,7 @@ world.workplace_tools,wheelbarrow,kruiwagen
 world.workplace_tools,workbench,werkbank
 world.safety,danger,gevaar
 world.safety,safe,veilig
-world.safety,careful,voorzichtig zijn
+world.safety,careful,voorzichtig
 world.safety,fire,vuur
 world.safety,fire extinguisher,brandblusser
 world.safety,emergency exit,nooduitgang
@@ -1329,11 +1329,11 @@ world.directions,turn left,sla linksaf
 world.directions,turn right,sla rechtsaf
 world.directions,go straight,ga rechtdoor
 world.directions,opposite,tegenover
-world.directions,beside,naast elkaar
+world.directions,beside,naast
 world.directions,middle,in het midden
 world.directions,where is,waar is
 world.directions,distance,afstand
-world.directions,address,ligging
+world.directions,address,adres
 world.directions,road sign,verkeersbord
 world.directions,map reading,een kaart lezen
 world.directions,lost way,de weg kwijtraken
@@ -1344,7 +1344,7 @@ world.shapes_sizes,triangle shape,driehoekige vorm
 world.shapes_sizes,oval,ovaal
 world.shapes_sizes,star shape,stervorm
 world.shapes_sizes,straight line,rechte lijn
-world.shapes_sizes,curve,bocht
+world.shapes_sizes,curve,gebogen lijn
 world.shapes_sizes,big,groot
 world.shapes_sizes,small,klein
 world.shapes_sizes,huge,enorm
@@ -1431,7 +1431,7 @@ world.farm_pets,lamb animal,lammetje
 world.farm_pets,pet food,huisdiervoer
 world.farm_pets,pet,huisdier
 world.farm_pets,cage,kooi
-world.farm_pets,leash,riem
+world.farm_pets,leash,hondenriem
 world.birds_insects,bird,vogel
 world.birds_insects,eagle,arend
 world.birds_insects,owl,uil
@@ -1456,7 +1456,7 @@ world.birds_insects,wing,vleugel
 world.birds_insects,nest,nest
 world.birds_insects,feather,veer
 world.birds_insects,beehive,bijenkorf
-world.sea_life,fish,vissoort
+world.sea_life,fish,vis
 world.sea_life,whale,walvis
 world.sea_life,dolphin,dolfijn
 world.sea_life,shark,haai
@@ -1534,17 +1534,17 @@ study.verbs_daily,change,veranderen
 study.verbs_daily,build,bouwen
 study.verbs_daily,break,breken
 study.verbs_daily,fix,repareren
-study.verbs_daily,cut,knippen
+study.verbs_daily,cut,snijden
 study.verbs_daily,wash,wassen
 study.verbs_daily,cook meal,een maaltijd koken
 study.verbs_daily,eat,eten
 study.verbs_daily,drink,drinken
 study.verbs_daily,sleep,slapen
 study.verbs_daily,wake up,wakker worden
-study.verbs_daily,wear,dragen van kleding
+study.verbs_daily,wear,dragen
 study.verbs_daily,open,openen
 study.verbs_daily,close,sluiten
-study.verbs_daily,buy,inkopen doen
+study.verbs_daily,buy,kopen
 study.verbs_daily,pay for,afrekenen
 study.verbs_daily,meet,ontmoeten
 study.verbs_daily,visit,op bezoek gaan
@@ -1557,7 +1557,7 @@ study.verbs_daily,shout,schreeuwen
 study.verbs_daily,whisper,fluisteren
 study.verbs_daily,teach,lesgeven
 study.verbs_daily,count,tellen
-study.verbs_daily,draw,tekening maken
+study.verbs_daily,draw,tekenen
 study.verbs_daily,sweep,vegen
 study.verbs_daily,pray,bidden
 study.verbs_daily,rest,uitrusten
@@ -1593,7 +1593,7 @@ life.produce,lettuce,sla
 life.produce,coriander,koriander
 life.produce,parsley,peterselie
 life.produce,mint,munt
-life.produce,green chili,groene peper
+life.produce,green chili,groene chilipeper
 life.spices_grains,oil,olie
 life.spices_grains,salt,zout
 life.spices_grains,black pepper,zwarte peper
@@ -1605,7 +1605,7 @@ life.spices_grains,clove,kruidnagel
 life.spices_grains,vinegar,azijn
 life.spices_grains,lentils,linzen
 life.spices_grains,chickpeas,kikkererwten
-life.spices_grains,oats,havermout
+life.spices_grains,oats,haver
 life.spices_grains,semolina,griesmeel
 life.spices_grains,yeast,gist
 life.spices_grains,baking powder,bakpoeder
@@ -1636,7 +1636,7 @@ life.clothing,headscarf,hoofddoek
 life.clothing,turban,tulband
 life.clothing,cap,pet
 life.clothing,raincoat,regenjas
-life.clothing,gloves clothing,winterhandschoenen
+life.clothing,gloves clothing,handschoenen
 life.clothing,umbrella,paraplu
 life.clothing,uniform clothing,werkuniform
 home.furniture,sofa bed,slaapbank
@@ -1650,22 +1650,22 @@ home.furniture,screen divider,kamerscherm
 home.house_rooms,dining room,eetkamer
 home.house_rooms,children's room,kinderkamer
 home.house_rooms,prayer room,gebedsruimte
-home.house_rooms,terrace,dakterras
+home.house_rooms,terrace,terras
 home.house_rooms,porch,veranda
-home.house_rooms,courtyard,voortuin
+home.house_rooms,courtyard,binnenplaats
 home.house_rooms,pantry,provisiekast
-home.house_rooms,stairs,treden
+home.house_rooms,stairs,trap
 home.house_rooms,chimney,schoorsteen
 home.house_rooms,fence,hek
 home.tools_repair,paint,verf
 home.tools_repair,paint roller,verfroller
-home.tools_repair,wire,elektriciteitsdraad
+home.tools_repair,wire,draad
 home.tools_repair,pipe,buis
 home.tools_repair,tap,kraan
 home.tools_repair,leak,lek
 home.tools_repair,crack,scheur
 home.tools_repair,hole,gat
-home.tools_repair,tool,hulpmiddel
+home.tools_repair,tool,gereedschap
 home.tools_repair,measure,opmeten
 home.tools_repair,tighten,aanspannen
 home.tools_repair,loosen,losdraaien
@@ -1679,7 +1679,7 @@ home.electronics,bluetooth,bluetooth
 home.electronics,touch screen,aanraakscherm
 home.electronics,fan,ventilator
 home.electronics,air conditioner,airconditioning
-home.electronics,heater,verwarming
+home.electronics,heater,verwarmingstoestel
 home.electronics,refrigerator,koelkast
 home.electronics,microwave,magnetron
 home.electronics,vacuum cleaner,stofzuiger
@@ -1692,14 +1692,14 @@ home.electronics,turn off,uitzetten
 home.electronics,charge,opladen
 home.electronics,plug in,de stekker insteken
 life.drinks,cup of tea,een kopje thee
-life.drinks,cup of water,een glas water
+life.drinks,cup of water,een kop water
 life.drinks,glass,drinkglas
 life.drinks,bottle,fles
 life.drinks,jug,kan
 life.drinks,straw,rietje
 life.drinks,sugar in tea,suiker in de thee
 life.drinks,black tea,zwarte thee
-life.drinks,spiced tea,kruidenthee met melk
+life.drinks,spiced tea,gekruide thee
 life.drinks,sweet drink,zoet drankje
 life.drinks,sip,slokje
 life.drinks,quench thirst,de dorst lessen
@@ -1722,7 +1722,7 @@ life.dairy_bakery,crust,korst
 life.meat_fish,rice and chicken,rijst met kip
 life.meat_fish,fish curry,viscurry
 life.meat_fish,chicken breast,kipfilet
-life.meat_fish,goat meat,geitenstoofpot
+life.meat_fish,goat meat,geitenvlees
 life.meat_fish,sausage,worst
 life.meat_fish,fresh meat,vers vlees
 life.meat_fish,fishing net,visnet
@@ -1748,7 +1748,7 @@ life.personal_care,washing hair,haren wassen
 life.personal_care,trimming nails,nagels knippen
 life.personal_care,combing hair,haren kammen
 life.personal_care,ablution,wassing voor het gebed
-life.personal_care,bathroom mirror,klein spiegeltje
+life.personal_care,bathroom mirror,badkamerspiegel
 life.personal_care,bath towel,badhanddoek
 life.personal_care,hair dryer,föhn
 life.personal_care,cream,crème
@@ -1773,12 +1773,12 @@ life.medical,ointment,zalf
 life.medical,wheelchair,rolstoel
 life.medical,crutches,krukken
 life.medical,health,gezondheid
-life.medical,rest,pauze
+life.medical,rest,rust
 life.shopping,bargain,afdingen
 life.shopping,sale,uitverkoop
 life.shopping,brand,merk
 life.shopping,label,etiket
-life.shopping,fresh,gloednieuw
+life.shopping,fresh,vers
 life.shopping,packet,pakje
 life.shopping,weigh,wegen
 life.shopping,scale shop,winkelweegschaal
@@ -1806,5 +1806,5 @@ life.hobbies,pottery,pottenbakken
 life.hobbies,woodwork,houtbewerking
 life.hobbies,storytelling,verhalen vertellen
 life.hobbies,learning languages,talen leren
-life.hobbies,memorizing,woorden stampen
+life.hobbies,memorizing,uit het hoofd leren
 life.hobbies,exploring,ontdekken
