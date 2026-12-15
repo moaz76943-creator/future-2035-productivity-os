@@ -8,11 +8,11 @@ home.furniture,bookshelf,رف كتب,किताबों की अलमा�
 home.furniture,desk,مكتب,लिखने की मेज़
 home.furniture,drawer,درج,दराज़
 home.furniture,stool,مقعد بلا ظهر,स्टूल
-home.furniture,armchair,كرسي مريح,आरामकुर्सी
+home.furniture,armchair,كرسي بمسندين,आरामकुर्सी
 home.furniture,cabinet,خزانة,कैबिनेट
 home.furniture,shelf,رف,शेल्फ़
 home.furniture,dining table,طاولة طعام,खाने की मेज़
-home.furniture,coffee table,طاولة صغيرة,छोटी मेज़
+home.furniture,coffee table,طاولة قهوة,कॉफ़ी टेबल
 home.furniture,mirror,مرآة,आईना
 home.furniture,carpet,سجادة,कालीन
 home.furniture,curtain,ستارة,पर्दा
@@ -102,7 +102,7 @@ home.bedding_laundry,mattress,فراش,गद्दा
 home.bedding_laundry,quilt,لحاف,रज़ाई
 home.bedding_laundry,pillowcase,غطاء وسادة,तकिये का ग़िलाफ़
 home.bedding_laundry,duvet,لحاف سميك,मोटी रज़ाई
-home.bedding_laundry,detergent,منظف غسيل,कपड़े धोने का साबुन
+home.bedding_laundry,detergent,منظف غسيل,डिटर्जेंट
 home.bedding_laundry,washing machine,غسالة,वॉशिंग मशीन
 home.bedding_laundry,clothesline,حبل غسيل,कपड़े सुखाने की रस्सी
 home.bedding_laundry,clothes peg,مشبك غسيل,कपड़े का क्लिप
@@ -133,7 +133,7 @@ home.cooking_tools,tongs,ملقط,चिमटा
 home.cooking_tools,peeler,مقشرة,छीलने का औज़ार
 home.cooking_tools,baking tray,صينية خبز,बेकिंग ट्रे
 home.cooking_tools,lid,غطاء,ढक्कन
-home.cooking_tools,mortar and pestle,هاون,ओखली और मूसल
+home.cooking_tools,mortar and pestle,هاون ومدقة,ओखली और मूसल
 home.cooking_tools,oven mitt,قفاز فرن,ओवन के दस्ताने
 home.cooking_tools,blender,خلاط,ब्लेंडर
 home.cooking_tools,strainer,مصفاة صغيرة,चलनी
@@ -152,7 +152,7 @@ home.doors_windows,shutter,مصراع,खिड़की का पल्ला
 home.doors_windows,doorway,مدخل الباب,चौखट
 home.doors_windows,frame,إطار,चौखट
 home.doors_windows,screen door,باب شبكي,जाली का दरवाज़ा
-home.doors_windows,blinds,ستائر معدنية,ब्लाइंड्स
+home.doors_windows,blinds,ستائر شرائحية,ब्लाइंड्स
 home.doors_windows,peephole,عين سحرية,दरवाज़े की आँख
 home.doors_windows,latch,مزلاج,कुंडी
 home.doors_windows,knock,طرق,दस्तक
@@ -202,7 +202,7 @@ life.drinks,hot drink,مشروب ساخن,गरम पेय
 life.drinks,thirsty,عطشان,प्यासा
 life.dairy_bakery,bread,خبز,रोटी
 life.dairy_bakery,butter,زبدة,मक्खन
-life.dairy_bakery,cheese,جبن,पनीर
+life.dairy_bakery,cheese,جبن,चीज़
 life.dairy_bakery,yogurt,زبادي,दही
 life.dairy_bakery,cream,قشدة,मलाई
 life.dairy_bakery,cake,كعكة,केक

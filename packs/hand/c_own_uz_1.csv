@@ -7,7 +7,7 @@ common.ideas,instruction,تعليمات,
 common.ideas,issue,قضية,masala
 common.ideas,loyalty,ولاء,sadoqat
 common.ideas,obstacle,عقبة,
-common.ideas,occasion,مناسبة,munosabat
+common.ideas,occasion,مناسبة,tadbir
 common.ideas,pace,وتيرة,sur'at
 common.ideas,support,دعم,qoʻllabquvvatlash
 common.ideas,virtue,فضيلة,fazilat
@@ -25,16 +25,16 @@ common.ideas,trick,خدعة,hiyla
 common.ideas,vision,رؤية,
 common.objects,barrel,برميل,bochka
 common.objects,crate,صندوق خشبي,yashik
-common.objects,wand,عصا سحرية,tayoqcha
+common.objects,wand,عصا سحرية,sehrli tayoqcha
 home.bedding_laundry,bleach,مبيض,oqartirgich
 home.doors_windows,skylight,نافذة سقفية,tomdarcha
 home.electronics,earbuds,سماعات أذن,
-home.garden_clean,backyard,فناء خلفي,hovli
-home.garden_clean,birdhouse,بيت طيور,uyacha
+home.garden_clean,backyard,فناء خلفي,orqa hovli
+home.garden_clean,birdhouse,بيت طيور,qush uyasi
 home.garden_clean,kennel,بيت كلب,itxona
 home.garden_clean,sprinkler,رشاش,purkagich
 home.house_rooms,acorn,بلوطة,emanmevasi
-home.house_rooms,basin,حوض,lagan
+home.house_rooms,basin,حوض,togʻora
 home.house_rooms,buckle,إبزيم,toka
 home.house_rooms,canvas,قماش الرسم,gazlama
 home.house_rooms,furnace,فرن صهر,pech
@@ -48,15 +48,15 @@ home.house_rooms,tenant,مستأجر,ijarachi
 home.house_rooms,threshold,عتبة,ostona
 home.tools_repair,anvil,سندان,sandon
 home.tools_repair,clamp,ملزمة,qisqich
-home.tools_repair,hacksaw,منشار معادن,taʼmirarra
+home.tools_repair,hacksaw,منشار معادن,temir arra
 home.tools_repair,rivet,مسمار برشام,parchin
 home.tools_repair,spool,بكرة خيط,
 home.tools_repair,strap,سير,tasma
 life.appearance,elderly,مسن,
 life.body_health,antibiotic,مضاد حيوي,antibiotik
 life.body_health,bleed,نزف,
-life.body_health,blister,بثرة,toshma
-life.body_health,cramp,تشنج,qaltiroq
+life.body_health,blister,بثرة,pufakcha
+life.body_health,cramp,تشنج,mushak tortishishi
 life.body_health,nostril,منخر,
 life.body_health,scar,ندبة,chandiq
 life.body_health,snore,شخر,xurrak
@@ -64,18 +64,18 @@ life.body_health,tonsil,لوزة,murtak
 life.clothing,shoelace,رباط حذاء,
 life.cooking_methods,brew,خمّر الشاي,damlamoq
 life.cooking_methods,fill,يحشو,toʻldirmoq
-life.cooking_methods,grate,يبشر,nafisqirmoq
-life.cooking_methods,grind,يطحن,tugmoq
+life.cooking_methods,grate,يبشر,qirmoq
+life.cooking_methods,grind,يطحن,yanchmoq
 life.cooking_methods,simmer,يغلي ببطء,
 life.cooking_methods,soak,ينقع,ivitmoq
-life.cooking_methods,strain,يصفي,siqmoq
+life.cooking_methods,strain,يصفي,suzmoq
 life.dairy_bakery,cupcake,كعكة صغيرة,kapkeyk
 life.dairy_bakery,curd,لبن رائب,qatiq
 life.dairy_bakery,lassi,لبن مخيض,lassi
 life.dairy_bakery,pastry,معجنات,pirojniy
 life.feelings,awe,رهبة,hayrat
-life.feelings,frown,عبس,qovoq
-life.feelings,giggle,قهقه,
+life.feelings,frown,عبس,qovoq solmoq
+life.feelings,giggle,ضحك خفيف,
 life.feelings,guilt,ذنب,aybdorlik
 life.feelings,mercy,رحمة,rahm
 life.food_drink,canned,معلب,konservalangan
@@ -100,7 +100,7 @@ life.meat_fish,ribs,أضلاع,qovurgʻalar
 life.medical,checkup,فحص دوري,
 life.medical,drip,محلول وريدي,tomchi
 life.personal_care,manicure,مانيكير,manikyur
-life.personality,easygoing,سهل التعامل,sodda
+life.personality,easygoing,سهل التعامل,xushmuomala
 life.personality,emotional,عاطفي,hissiyotli
 life.produce,asparagus,هليون,sparja
 life.produce,cranberry,توت بري,klyukva
@@ -120,7 +120,7 @@ life.shopping,extravagant,مسرف,isrofgar
 life.shopping,haggling,مساومة,
 life.shopping,inventory,مخزون,zaxira
 life.shopping,overpriced,باهظ الثمن,
-life.shopping,retailer,بائع تجزئة,chakana
+life.shopping,retailer,بائع تجزئة,chakana savdogar
 life.spices_grains,couscous,كسكس,kuskus
 life.spices_grains,rye,جاودار,javdar
 life.sweets_snacks,crackers,بسكويت مالح,krekerlar
@@ -129,10 +129,10 @@ common.objects,banner,راية,bayroq
 common.objects,flask,قارورة,kolba
 common.objects,meadow,مرج,
 common.objects,stick,عصا,tayoq
-common.objects,torch,شعلة,mash'al
+common.objects,torch,مشعل,mash'al
 common.objects,vessel,وعاء,idish
 home.appliances,juicer,عصارة,sharbatchiqargich
-home.doors_windows,doormat,ممسحة الباب,ostonaqolin
+home.doors_windows,doormat,ممسحة الباب,oyoq artgich
 home.house_rooms,cellar,قبو,
 home.house_rooms,gutter,مزراب,tarnov
 home.house_rooms,hook,خطاف,ilmoq
@@ -147,7 +147,7 @@ home.tools_repair,filter,مرشح,filtr
 home.tools_repair,gauge,مقياس,oʻlchagich
 home.tools_repair,keychain,ميدالية مفاتيح,kalitdon
 home.tools_repair,lever,رافعة,richag
-home.tools_repair,loom,نول,dastgoh
+home.tools_repair,loom,نول,toʻquv dastgohi
 home.tools_repair,mallet,مطرقة خشبية,bolga
 home.tools_repair,mortar,هاون,havoncha
 home.tools_repair,pestle,مدق,damanak
@@ -155,12 +155,12 @@ home.tools_repair,plank,لوح خشب,taxta
 home.tools_repair,plaster,جص,gips
 home.tools_repair,reel,بكرة,
 home.tools_repair,rod,قضيب,tayoqcha
-home.tools_repair,spade,رفش,bel
+home.tools_repair,spade,رفش,belkurak
 home.tools_repair,spindle,مغزل,urchuq
 home.tools_repair,stake,وتد,qoziq
 home.tools_repair,trowel,مالج,mala
 home.tools_repair,valve,صمام,klapan
-home.tools_repair,wedge,إسفين,xanjar
+home.tools_repair,wedge,إسفين,pona
 home.tools_repair,yoke,نير,bo'yinturuq
 life.body_health,artery,شريان,arteriya
 life.body_health,cartilage,غضروف,
@@ -185,7 +185,7 @@ life.body_health,womb,رحم,bachadon
 life.clothing,denim,جينز قماش,jinsmato
 life.clothing,velvet,مخمل,baxmal
 life.clothing,saree,ساري,sari
-life.cooking_methods,spread,يدهن,surtma
+life.cooking_methods,spread,يدهن,surtmoq
 life.cooking_methods,squeeze,يعصر,
 life.feelings,anxiety,قلق,xavotir
 life.feelings,bliss,نعيم,saodat
@@ -218,16 +218,16 @@ life.personality,humility,تواضع,kamtarlik
 life.personality,laziness,كسل,dangasalik
 life.personality,selfishness,أنانية,xudbinlik
 life.personality,stubbornness,عناد,qaysarlik
-life.produce,yam,يام,batat
+life.produce,yam,يام,yam
 life.spices_grains,grain,حبة,don
-life.spices_grains,jaggery,دبس السكر,jagari
+life.spices_grains,jaggery,سكر قصب غير مكرر,jagari
 life.spices_grains,lemongrass,عشبة الليمون,
 life.spices_grains,maize,ذرة صفراء,makkajoʻxori
 life.spices_grains,nutmeg,جوزة الطيب,
 life.spices_grains,sorghum,ذرة رفيعة,
-life.sweets_snacks,halwa,حلوى,halva
+life.sweets_snacks,halwa,حلاوة,halva
 life.sweets_snacks,jalebi,جلابي,jalebi
 life.sweets_snacks,laddu,لادو,laddu
-life.sweets_snacks,lollipop,مصاصة,chupachups
+life.sweets_snacks,lollipop,مصاصة,lolipop
 life.sweets_snacks,pakora,باكورا,pakora
 life.sweets_snacks,samosa,سمبوسة,somsa
