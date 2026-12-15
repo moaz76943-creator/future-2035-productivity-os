@@ -1,5 +1,5 @@
 branch,en,ar,ru,uk,pl,cs,sk
-common.ideas,emergency,طوارئ,авария,аварія,awaria,,
+common.ideas,emergency,طوارئ,чрезвычайная ситуация,надзвичайна ситуація,nagły wypadek,,
 common.ideas,possibility,إمكانية,,,,,
 common.qualities,awake,مستيقظ,бодрствующий,,rozbudzony,vzhůru,hore
 common.qualities,muddy,موحل,грязный,брудний,,,
@@ -9,10 +9,10 @@ home.bedding_laundry,mosquito net,ناموسية,,,,,
 home.bedroom,bed frame,إطار السرير,,,,,
 home.colors,ivory,عاجي,,,,,
 home.doors_windows,padlock,قفل,,,kłódka,,
-home.furniture,highchair,كرسي أطفال عال,стульчик,стільчик,krzesełko,židlička,
-home.house_rooms,mailbox,صندوق البريد,,,,schránka,schránka
+home.furniture,highchair,كرسي أطفال عال,стульчик для кормления,стільчик для годування,krzesełko do karmienia,jídelní židlička,
+home.house_rooms,mailbox,صندوق البريد,,,,poštovní schránka,poštová schránka
 home.house_rooms,rooftop,سطح المنزل,,,,,
-home.house_rooms,stairwell,بيت الدرج,,,klatka,,
+home.house_rooms,stairwell,بيت الدرج,,,klatka schodowa,,
 life.body_health,eardrum,طبلة الأذن,,,bębenek,bubínek,bubienok
 life.body_health,hip,ورك,бедро,стегно,biodro,bok,bedro
 life.body_health,pancreas,بنكرياس,,,,,
@@ -20,33 +20,33 @@ life.clothing,abaya,عباءة,абайя,абая,abaja,abája,abája
 life.clothing,dungarees,بنطال بصدرية,,,,,
 life.clothing,kurta,كورتا,курта,курта,kurta,kurta,kurta
 life.dairy_bakery,lassi,لبن مخيض,ласси,ласі,lassi,lassi,lassi
-life.feelings,wince,تقلص من الألم,поморщиться,скривитися,skrzywić,ušklíbnout,zašklbiť
+life.feelings,wince,تقلص من الألم,поморщиться,скривитися,skrzywić,zašklebit se,zašklbiť
 life.food_drink,hotdog,هوت دوغ,хот-дог,хот-дог,hot-dog,hotdog,hotdog
 life.kids_play,fishbowl,جرة سمك,аквариум,акваріум,akwarium,akvárium,akvárium
 life.meat_fish,broiler,دجاج لحم,бройлер,бройлер,brojler,brojler,brojler
 life.personal_care,aftershave,عطر بعد الحلاقة,одеколон,одеколон,,,
 life.personal_care,miswak,سواك,мисвак,,miswak,misvák,misvák
 life.personal_care,moisturizer,مرطب,,зволожувач,,hydratant,
-life.personal_care,sunglasses,نظارة شمسية,,окуляри,okulary,brýle,
+life.personal_care,sunglasses,نظارة شمسية,,сонцезахисні окуляри,okulary przeciwsłoneczne,sluneční brýle,
 life.personality,easygoing,سهل التعامل,покладистый,поступливий,ugodowy,povolný,
-life.spices_grains,hazelnut,بندق,фундук,фундук,orzech,,
-life.spices_grains,jaggery,دبس السكر,джаггери,джаггері,jaggery,džaggerí,džaggerí
-life.sweets_snacks,custard,كاسترد,заварной,заварний,,,
+life.spices_grains,hazelnut,بندق,фундук,фундук,orzech laskowy,,
+life.spices_grains,jaggery,سكر قصب غير مكرر,джаггери,джаггері,jaggery,džaggerí,džaggerí
+life.sweets_snacks,custard,كاسترد,заварной крем,заварний крем,,,
 life.spices_grains,asafoetida,حلتيت,асафетида,асафетида,asafetyda,asafoetida,asafoetida
 life.sweets_snacks,halwa,حلوى,халва,халва,chałwa,chalva,chalva
 study.computing,bandwidth,عرض النطاق,,,przepustowość,propustnost,priepustnosť
 study.computing,malware,برمجية خبيثة,,,malware,malware,
 study.computing,motherboard,اللوحة الأم,,,,,
-study.computing,webpage,صفحة ويب,,вебсторінка,witryna,webovka,
-study.language_learning,adjective,صفة,прилагательное,прикметник,przymiotnik,přídavné,
+study.computing,webpage,صفحة ويب,,вебсторінка,strona internetowa,webovka,
+study.language_learning,adjective,صفة,прилагательное,прикметник,przymiotnik,přídavné jméno,
 study.office_tech,clipboard,لوح كتابة,,планшет,podkładka,podložka,podložka
 study.prepositions,into,إلى داخل,,в,,do,
 study.questions_pron,ourselves,أنفسنا,,себе,siebie,sebe,
-study.verbs_daily,afford,يستطيع تحمل كلفة,позволить,дозволити,pozwolić,dovolit,dovoliť
+study.verbs_daily,afford,يستطيع تحمل كلفة,позволить себе,дозволити собі,móc sobie pozwolić,dovolit si,dovoliť si
 study.verbs_daily,behave,تصرف,,,,,
 study.verbs_daily,engage,يشرك,,,,,
 study.verbs_daily,forbid,يحظر,,,zabraniać,,
-study.verbs_daily,glare,رمق بغضب,,зиркати,łypać,,
+study.verbs_daily,glare,رمق بغضب,,гнівно дивитися,łypać,,
 study.verbs_daily,hire,استأجر,,,,najmout,najať
 study.verbs_daily,mislead,ضلل,,,,,
 study.verbs_daily,require,يتطلب,,,wymagać,vyžadovat,
@@ -56,13 +56,13 @@ study.verbs_daily,succeed,ينجح,преуспевать,,,,
 study.verbs_daily,translate,يترجم,,,,,
 study.verbs_daily,zip,أغلق السحاب,застегивать,,,,
 study.verbs_motion,squat,قرفص,,,,dřepovat,
-study.verbs_motion,wrestle,صارع,бороться,боротися,zapaśnik,zápasit,zápasiť
+study.verbs_motion,wrestle,صارع,бороться,боротися,zmagać się,zápasit,zápasiť
 world.birds_insects,tick,قرادة,,,,,
-world.birds_insects,wren,ذعرة,крапивник,волошка,,,
-world.buildings_places,bookstore,مكتبة,книжный,,księgarnia,,
+world.birds_insects,wren,نمنمة,крапивник,волове очко,,,
+world.buildings_places,bookstore,مكتبة,книжный магазин,,księgarnia,,
 world.common_01,performance,أداء,выступление,виступ,występ,vystoupení,
 world.environment,sleet,مطر متجمد,,,,plískanice,
-world.environment,wavelength,طول موجي,,,długość,,
+world.environment,wavelength,طول موجي,,,długość fali,,
 world.farm,rural,ريفي,сельский,сільський,wiejski,venkovský,vidiecky
 world.farm_animals,colt,مهر,жеребёнок,лоша,źrebak,hříbě,žriebä
 world.farm_animals,duckling,فرخ بط,утёнок,каченя,kaczątko,káčátko,káčatko
@@ -89,7 +89,7 @@ world.geography,hillside,سفح,склон,схил,zbocze,svah,
 world.geography,isthmus,برزخ,перешеек,перешийок,przesmyk,šíje,šija
 world.geography,peak,ذروة,пик,пік,szczyt,vrchol,
 world.geography,ridge,سلسلة جبلية,хребет,хребет,grzbiet,hřbet,hrebeň
-world.geography,stalactite,صاعدة كهفية,сталактит,сталактит,stalaktyt,krápník,
+world.geography,stalactite,هابطة كهفية,сталактит,сталактит,stalaktyt,krápník,
 world.plants_trees,banyan,بانيان,баньян,баньян,banian,banyán,banyán
 world.plants_trees,peepal,تين مقدس,пипал,піпал,pipal,pípal,pípal
 world.farm,sugarcane,قصب السكر,,,,,
@@ -122,7 +122,7 @@ life.body_health,earlobe,شحمة الأذن,,,,,
 life.body_health,footprint,أثر قدم,,,,,stopa
 study.verbs_daily,irritate,استفز,,,,,
 study.verbs_daily,miss,اشتاق,,,,,
-study.verbs_daily,splash,رش,,,,,striekať
+study.verbs_daily,splash,رش,,,,,špliechať
 study.verbs_daily,yell,صاح,,,,,
 world.farm_animals,bull,ثور,,,,,býk
 world.professions,porter,حمال,,,,,nosič
@@ -140,17 +140,17 @@ study.adjectives,powerful,قوي,,,,,
 study.adjectives,stiff,متيبس,,,,,
 study.computing,cache,ذاكرة مؤقتة,,,,cache,cache
 study.computing,inbox,صندوق الوارد,,,,,
-study.verbs_daily,brag,تفاخر,,,chwalić,,
+study.verbs_daily,brag,تفاخر,,,chwalić się,,
 study.verbs_daily,explore,يستكشف,,,,,
-study.verbs_daily,request,يطلب,,,prośba,,
+study.verbs_daily,request,يطلب,,,prosić,,
 study.verbs_daily,resist,يقاوم,,,,,
-world.birds_insects,slug,بزاقة,,,ślimak,,
+world.birds_insects,slug,بزاقة,,,ślimak nagi,,
 world.environment,iceberg,جبل جليدي,,,,,
 world.environment,touchscreen,شاشة لمس,,,,,
 home.tools_repair,plank,لوح خشب,,,,prkno,doska
 home.tools_repair,mallet,مطرقة خشبية,,,,,
 home.house_rooms,playroom,غرفة ألعاب,,,,,
-home.house_rooms,dustbin,سلة مهملات,,,kosz,,
+home.house_rooms,dustbin,سلة مهملات,,,kosz na śmieci,,
 study.computing,bug,خلل برمجي,,,błąd,,
 home.doors_windows,skylight,نافذة سقفية,,,,,
 home.furniture,bean bag,مقعد كيس,,,,,
@@ -158,12 +158,12 @@ home.tools_repair,pestle,مدق,,,,,
 life.body_health,knuckle,مفصل الإصبع,,,,,
 life.clothing,earmuffs,واقيات الأذن,,,,,
 life.clothing,nightgown,قميص نوم,,,,,
-life.cooking_methods,brew,خمّر الشاي,,,,,
+life.cooking_methods,brew,يحضّر الشاي,,,,,
 life.food_drink,oatmeal,عصيدة الشوفان,,,,,
 life.food_drink,sauce,صلصة,,,,,
 life.kids_play,cartoon,رسوم متحركة,,,,,
 study.adjectives,tricky,مخادع,,,,,
-study.verbs_daily,glance,يلقي نظرة,,,,pohled,
+study.verbs_daily,glance,يلقي نظرة,,,,pohlédnout,
 study.verbs_daily,injure,جرح,,,,,
 study.verbs_daily,knit,يحيك,,,,,
 life.sweets_snacks,cheesecake,تشيز كيك,,,,cheesecake,
@@ -173,10 +173,10 @@ life.body_health,kneecap,رضفة,,,,,
 study.adjectives,sturdy,متين,,міцний,,,
 study.verbs_daily,intend,نوى,,,,,
 study.verbs_daily,participate,يشارك,,,,,
-study.verbs_daily,challenge,يتحدى,,виклик,wyzwanie,,
+study.verbs_daily,challenge,يتحدى,,кидати виклик,rzucać wyzwanie,,
 study.verbs_daily,rot,تعفن,,,,,
 study.verbs_motion,kneel,يركع,,,,,
 study.verbs_motion,shudder,ارتعد,,,drżeć,,
-study.verbs_motion,stride,خطوة واسعة,,,,,
+study.verbs_motion,stride,يخطو بخطوات واسعة,,,,,
 common.ideas,security,أمن,,,,,
 life.clothing,rainwear,ملابس المطر,,,,,

@@ -147,7 +147,7 @@ study.adjectives,unique,فريد,,jedinstven,јединствен,уникале
 study.adjectives,vague,غامض,,nejasan,,неясен,αόριστος
 study.adjectives,valuable,قيم,,vrijedan,вредан,,
 study.adjectives,vast,واسع,,prostran,,обширен,
-study.adjectives,vivid,زاهٍ,,živ,жив,ярък,ζωηρός
+study.adjectives,vivid,زاهٍ,,živopisan,живописан,ярък,ζωηρός
 study.adjectives,wicked,شرير,,zao,зао,зъл,κακός
 study.adjectives,witty,بارع الفكاهة,,duhovit,духовит,остроумен,πνευματώδης
 study.adjectives,wooden,خشبي,,drven,дрвен,дървен,ξύλινος
@@ -227,7 +227,7 @@ study.verbs_daily,trim,يقصّ,,podrezati,подрезати,подрязвам
 study.verbs_daily,twist,يلوي,,uvrnuti,уврнути,извивам,στρίβω
 study.verbs_daily,wrap,يلفّ,,umotati,умотати,увивам,τυλίγω
 study.verbs_mind,suppose,يفترض,,pretpostaviti,,допускам,υποθέτω
-study.verbs_motion,hurry,يسرع,,žuriti,,бързам,βιάζω
+study.verbs_motion,hurry,يسرع,,žuriti,,бързам,βιάζομαι
 world.birds_insects,centipede,ذات المئة,,stonoga,,стоножка,σαρανταποδαρούσα
 world.birds_insects,heron,مالك الحزين,,čaplja,чапља,чапла,ερωδιός
 world.birds_insects,moth,عثة,,moljac,мољац,молец,σκώρος
@@ -240,7 +240,7 @@ world.buildings_places,fort,حصن,,tvrđava,тврђава,крепост,φρ�
 world.buildings_places,palace,قصر,,palata,,дворец,παλάτι
 world.buildings_places,ramp,منحدر,,rampa,рампа,рампа,ράμπα
 world.buildings_places,skyscraper,ناطحة سحاب,,neboder,,небостъргач,ουρανοξύστης
-world.city_directions,lane,زقاق,,traka,трака,лента,λωρίδα
+world.city_directions,lane,حارة,,traka,трака,лента,λωρίδα
 world.common_01,action,فعل,,akcija,,,
 world.common_01,age,عمر,,starost,старост,възраст,ηλικία
 world.common_01,album,ألبوم,,album,албум,албум,άλμπουμ
@@ -313,7 +313,7 @@ world.geography,prairie,سهل عشبي,,prerija,прерија,прерия,π�
 world.geography,puddle,بركة صغيرة,,lokva,локва,локва,λακκούβα
 world.geography,rapids,منحدرات مائية,,brzaci,брзаци,бързеи,ορμητικά
 world.geography,slope,منحدر,,nagib,нагиб,наклон,κλίση
-world.geography,stalactite,صاعدة كهفية,,stalaktit,сталактит,сталактит,σταλακτίτης
+world.geography,stalactite,هابطة كهفية,,stalaktit,сталактит,сталактит,σταλακτίτης
 world.geography,swamp,مستنقع,,barje,,,
 world.geography,wildfire,حريق غابات,,šumski,шумски,горски,πυρκαγιά
 world.jobs_sports,captain,قائد الفريق,,kapetan,капетан,капитан,καπετάνιος
@@ -358,11 +358,11 @@ world.sea_life,anchovy,أنشوجة,,inćun,инћун,аншоа,αντζούγ
 world.sea_life,carp,شبوط,,šaran,шаран,шаран,κυπρίνος
 world.sea_life,catfish,قرموط,,som,сом,сом,γουλιανός
 world.sea_life,cod,سمك القد,,bakalar,бакалар,треска,μπακαλιάρος
-world.sea_life,halibut,هلبوت,,oslić,лист,камбала,ιππόγλωσσο
+world.sea_life,halibut,هلبوت,,iverak,лист,камбала,ιππόγλωσσο
 world.sea_life,herring,رنجة,,haringa,харинга,херинга,ρέγγα
 world.sea_life,mackerel,ماكريل,,skuša,скуша,скумрия,σκουμπρί
 world.sea_life,mussel,بلح البحر,,dagnja,дагња,,
-world.sea_life,perch,سمك الفرخ,,smuđ,смуђ,костур,πέρκα
+world.sea_life,perch,سمك الفرخ,,grgeč,гргеч,костур,πέρκα
 world.sea_life,pike,سمك الرمح,,štuka,штука,щука,λούτσος
 world.sea_life,trout,سمك السلمون المرقط,,pastrmka,пастрмка,пъстърва,πέστροφα
 world.space,asteroid,كويكب,,asteroid,,астероид,αστεροειδής

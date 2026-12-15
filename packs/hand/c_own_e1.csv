@@ -78,7 +78,7 @@ common.ideas,frontier,حدود,
 common.ideas,function,وظيفة,işlev
 common.ideas,gap,فجوة,boşluk
 common.ideas,generation,جيل,nesil
-common.ideas,glory,مجد,zafer
+common.ideas,glory,مجد,şan
 common.ideas,gossip,نميمة,dedikodu
 common.ideas,grace,رشاقة,zarafet
 common.ideas,habit,عادة,alışkanlık
@@ -104,7 +104,7 @@ common.ideas,justice,عدل,adalet
 common.ideas,kindness,لطف,nezaket
 common.ideas,landscape,منظر طبيعي,manzara
 common.ideas,legend,أسطورة,efsane
-common.ideas,leisure,فراغ,boşzaman
+common.ideas,leisure,فراغ,boş zaman
 common.ideas,length,طول,uzunluk
 common.ideas,liberty,حرية,hürriyet
 common.ideas,limit,حد أقصى,sınırlama
@@ -123,7 +123,7 @@ common.ideas,motion,حركة,hareket
 common.ideas,mystery,لغز,gizem
 common.ideas,necessity,ضرورة,zorunluluk
 common.ideas,noise,ضوضاء,gürültü
-common.ideas,obstacle,عقبة,engelleme
+common.ideas,obstacle,عقبة,engel
 common.ideas,occasion,مناسبة,vesile
 common.ideas,opportunity,فرصة,fırsat
 common.ideas,origin,أصل,köken
@@ -167,13 +167,13 @@ common.ideas,strategy,استراتيجية,strateji
 common.ideas,strength,قوة,güç
 common.ideas,stress,ضغط نفسي,stres
 common.ideas,structure,بنية,yapı
-common.ideas,success,نجاح,başarım
+common.ideas,success,نجاح,başarı
 common.ideas,suggestion,اقتراح,öneri
 common.ideas,support,دعم,destek
 common.ideas,symbol,رمز,simge
-common.ideas,talent,موهبة,yetenekli
+common.ideas,talent,موهبة,yetenek
 common.ideas,target,هدف,hedef
-common.ideas,task,مهمة,görevlendirme
+common.ideas,task,مهمة,görev
 common.ideas,technique,تقنية,teknik
 common.ideas,tendency,ميل,eğilim
 common.ideas,tension,توتر,gerginlik
@@ -223,7 +223,7 @@ common.objects,goblet,كأس,kadeh
 common.objects,hide,جلد الحيوان,deri
 common.objects,image,صورة,görüntü
 common.objects,jar,مرطبان,kavanoz
-common.objects,load,حمولة,yükleme
+common.objects,load,حمولة,yük
 common.objects,machine,آلة,makine
 common.objects,meadow,مرج,çayır
 common.objects,meal,وجبة,öğün
@@ -260,7 +260,7 @@ common.people,volunteer,متطوع,gönüllü
 common.people,worker,عامل,işçi
 common.qualities,alive,حي,canlı
 common.qualities,awake,مستيقظ,uyanık
-common.qualities,bare,عار,çıplak
+common.qualities,bare,عارٍ,çıplak
 common.qualities,chilly,بارد قليلا,serin
 common.qualities,crisp,مقرمش,gevrek
 common.qualities,cruel,قاسٍ,zalim
@@ -309,7 +309,7 @@ common.verbs,increase,يزيد,artmak
 common.verbs,lend,يعير,vermek
 common.verbs,melt,يذوب,erimek
 common.verbs,refuse,يرفض,reddetmek
-common.verbs,yawn,تثاؤب,esnemek
+common.verbs,yawn,يتثاءب,esnemek
 home.appliances,radiator,مدفأة,kalorifer
 home.bathroom,bath mug,إبريق استحمام,tas
 home.bathroom,bath soap,صابون استحمام,sabun
@@ -343,8 +343,8 @@ home.bedroom,night dress,ثوب نوم,gecelik
 home.bedroom,side table,طاولة جانبية,
 home.bedroom,sleeping bag,كيس نوم,uyku
 home.bedroom,wall mirror,مرآة جدارية,ayna
-home.colors,alabaster,مرمري,pualtaş
-home.colors,ivory,عاجي,fildişi
+home.colors,alabaster,مرمر,kaymaktaşı
+home.colors,ivory,عاج,fildişi
 home.cooking_tools,chopsticks,عيدان الطعام,çubuk
 home.cooking_tools,saucepan,قدر صغير,
 home.cooking_tools,steamer,قدر بخار,buharlı
@@ -384,18 +384,18 @@ home.furniture,wooden chest,صندوق خشبي,
 home.garden_clean,backyard,فناء خلفي,arka
 home.garden_clean,bird feeder,مغذي طيور,yemlik
 home.garden_clean,birdhouse,بيت طيور,kuşevi
-home.garden_clean,cobweb,خيط العنكبوت,örümcek
+home.garden_clean,cobweb,نسيج العنكبوت,örümcek ağı
 home.garden_clean,dust,غبار,toz
-home.garden_clean,floor cleaner,منظف أرضيات,temizleyici
-home.garden_clean,flower bed,حوض زهور,tarhı
-home.garden_clean,gardening gloves,قفازات البستنة,eldiveni
+home.garden_clean,floor cleaner,منظف أرضيات,yer temizleyicisi
+home.garden_clean,flower bed,حوض زهور,çiçek tarhı
+home.garden_clean,gardening gloves,قفازات البستنة,bahçe eldiveni
 home.garden_clean,kennel,بيت كلب,kulübe
-home.garden_clean,mop bucket,دلو مسح,kova
+home.garden_clean,mop bucket,دلو مسح,paspas kovası
 home.garden_clean,seedling,شتلة,fide
-home.garden_clean,spray bottle,زجاجة رش,sprey
+home.garden_clean,spray bottle,زجاجة رش,sprey şişesi
 home.garden_clean,sprinkler,رشاش,fıskiye
 home.garden_clean,sweeping,كنس,süpürme
-home.garden_clean,window cleaner,منظف زجاج,cam
+home.garden_clean,window cleaner,منظف زجاج,cam temizleyicisi
 home.house_rooms,acorn,بلوطة,palamut
 home.house_rooms,antenna,هوائي,anten
 home.house_rooms,basin,حوض,lavabo
@@ -406,46 +406,46 @@ home.house_rooms,canvas,قماش الرسم,tuval
 home.house_rooms,cellar,قبو,
 home.house_rooms,cork,فلين,mantar
 home.house_rooms,diary,مذكرات,günlük
-home.house_rooms,dressing room,غرفة الملابس,soyunma
-home.house_rooms,dustbin,سلة مهملات,çöp
-home.house_rooms,first floor,الطابق الأول,birinci
+home.house_rooms,dressing room,غرفة الملابس,soyunma odası
+home.house_rooms,dustbin,سلة مهملات,çöp kutusu
+home.house_rooms,first floor,الطابق الأول,birinci kat
 home.house_rooms,funnel,قمع,huni
-home.house_rooms,furnace,فرن صهر,fırın
+home.house_rooms,furnace,موقد تدفئة,fırın
 home.house_rooms,ground floor,الطابق الأرضي,
 home.house_rooms,gutter,مزراب,oluk
 home.house_rooms,hammock,أرجوحة شبكية,hamak
-home.house_rooms,home office,مكتب منزلي,ofis
+home.house_rooms,home office,مكتب منزلي,ev ofisi
 home.house_rooms,hook,خطاف,kanca
 home.house_rooms,hut,كوخ صغير,kulübe
 home.house_rooms,ink,حبر,mürekkep
 home.house_rooms,knot,عقدة,düğüm
-home.house_rooms,landlord,مالك العقار,ev
+home.house_rooms,landlord,مالك العقار,ev sahibi
 home.house_rooms,lift,مصعد,asansör
 home.house_rooms,lobby,ردهة,lobi
-home.house_rooms,mailbox,صندوق البريد,posta
-home.house_rooms,master bedroom,غرفة النوم الرئيسية,yatak
+home.house_rooms,mailbox,صندوق البريد,posta kutusu
+home.house_rooms,master bedroom,غرفة النوم الرئيسية,ana yatak odası
 home.house_rooms,mat,حصيرة,hasır
 home.house_rooms,pail,دلو صغير,kova
 home.house_rooms,pebble,حصاة,çakıl
 home.house_rooms,pillar,عمود,sütun
-home.house_rooms,playroom,غرفة ألعاب,oyun
+home.house_rooms,playroom,غرفة ألعاب,oyun odası
 home.house_rooms,rack,رف معدني,askılık
 home.house_rooms,rooftop,سطح,
 home.house_rooms,sack,كيس كبير,çuval
 home.house_rooms,saddle,سرج,eyer
 home.house_rooms,shelter,مأوى,barınak
-home.house_rooms,sitting room,غرفة جلوس,oturma
+home.house_rooms,sitting room,غرفة جلوس,oturma odası
 home.house_rooms,stairwell,بيت الدرج,
 home.house_rooms,tenant,مستأجر,kiracı
 home.house_rooms,threshold,عتبة,eşik
 home.house_rooms,tile,بلاطة,fayans
-home.house_rooms,top floor,الطابق العلوي,üst
+home.house_rooms,top floor,الطابق العلوي,en üst kat
 home.house_rooms,tub,حوض استحمام,küvet
 home.house_rooms,vault,قبو,kasa
 home.house_rooms,veranda,شرفة مظللة,veranda
 home.house_rooms,whistle,صفارة,düdük
 home.kitchen,kitchen cabinet,خزانة مطبخ,
-home.kitchen,storage container,وعاء تخزين,saklama
+home.kitchen,storage container,وعاء تخزين,saklama kabı
 home.living,newspaper rack,حامل جرائد,gazetelik
 home.tools_repair,adhesive tape,شريط لاصق,bant
 home.tools_repair,anvil,سندان,örs
@@ -457,7 +457,7 @@ home.tools_repair,clamp,ملزمة,kelepçe
 home.tools_repair,coil,ملف,bobin
 home.tools_repair,cord,حبل رفيع,kordon
 home.tools_repair,crowbar,عتلة,levye
-home.tools_repair,electrical tape,شريط عازل,izole
+home.tools_repair,electrical tape,شريط عازل,izole bant
 home.tools_repair,filter,مرشح,filtre
 home.tools_repair,gauge,مقياس,gösterge
 home.tools_repair,hacksaw,منشار معادن,
@@ -465,15 +465,15 @@ home.tools_repair,hand drill,مثقاب يدوي,
 home.tools_repair,keychain,ميدالية مفاتيح,anahtarlık
 home.tools_repair,knob,مقبض,topuz
 home.tools_repair,lever,رافعة,kol
-home.tools_repair,loom,نول,dokuma
+home.tools_repair,loom,نول,dokuma tezgâhı
 home.tools_repair,mallet,مطرقة خشبية,tokmak
 home.tools_repair,metal file,مبرد,eğe
 home.tools_repair,mortar,هاون,harç
 home.tools_repair,net,شبكة,ağ
 home.tools_repair,nozzle,فوهة,meme
-home.tools_repair,paint can,علبة دهان,teneke
+home.tools_repair,paint can,علبة دهان,boya tenekesi
 home.tools_repair,pestle,مدق,havaneli
-home.tools_repair,pin,دبوس,toplu
+home.tools_repair,pin,دبوس,toplu iğne
 home.tools_repair,pipe wrench,مفتاح أنابيب,
 home.tools_repair,plank,لوح خشب,kalas
 home.tools_repair,plaster,جص,sıva
@@ -484,11 +484,11 @@ home.tools_repair,reel,بكرة,makara
 home.tools_repair,repair shop,محل تصليح,tamirhane
 home.tools_repair,rivet,مسمار برشام,perçin
 home.tools_repair,rod,قضيب,çubuk
-home.tools_repair,roller,أسطوانة طلاء,silindir
-home.tools_repair,safety goggles,نظارات واقية,gözlük
+home.tools_repair,roller,أسطوانة طلاء,boya rulosu
+home.tools_repair,safety goggles,نظارات واقية,koruyucu gözlük
 home.tools_repair,spade,رفش,
 home.tools_repair,spindle,مغزل,mil
-home.tools_repair,spoke,شعاع العجلة,jant
+home.tools_repair,spoke,شعاع العجلة,jant teli
 home.tools_repair,spool,بكرة خيط,
 home.tools_repair,stake,وتد,kazık
 home.tools_repair,stitch,غرزة,dikiş
@@ -500,26 +500,26 @@ home.tools_repair,tong,ملقط كبير,maşa
 home.tools_repair,trowel,مالج,mala
 home.tools_repair,valve,صمام,vana
 home.tools_repair,vise,ملزمة,mengene
-home.tools_repair,wall plug,رولبلوج,dübel
+home.tools_repair,wall plug,سدادة جدارية,dübel
 home.tools_repair,wedge,إسفين,kama
 home.tools_repair,winch,ونش,vinç
 home.tools_repair,workshop,ورشة,atölye
 home.tools_repair,yoke,نير,boyunduruk
 life.appearance,bald,أصلع,kel
 life.appearance,bangs,غرة,kâkül
-life.appearance,black eyes,عيون سوداء,kara
+life.appearance,black eyes,عيون سوداء,kara gözler
 life.appearance,blond hair,شعر أشقر,sarışın
-life.appearance,chubby,ممتلئ,balık
+life.appearance,chubby,ممتلئ,balık etli
 life.appearance,dark skin,بشرة داكنة,esmer
 life.appearance,dimples,غمازات,gamze
 life.appearance,elderly,مسن,
-life.appearance,fair skin,بشرة فاتحة,beyaz
+life.appearance,fair skin,بشرة فاتحة,açık ten
 life.appearance,freckles,نمش,çil
-life.appearance,gray hair,شعر رمادي,kır
-life.appearance,middle-aged,في منتصف العمر,orta
+life.appearance,gray hair,شعر رمادي,kır saç
+life.appearance,middle-aged,في منتصف العمر,orta yaşlı
 life.appearance,mustache,شارب,bıyık
 life.appearance,slim,نحيف,ince
-life.appearance,straight hair,شعر مستقيم,düz
+life.appearance,straight hair,شعر مستقيم,düz saç
 life.appearance,well dressed,أنيق,şık
 life.body_health,abdomen,بطن,karın
 life.body_health,antibiotic,مضاد حيوي,antibiyotik
@@ -536,29 +536,29 @@ life.body_health,cramp,تشنج,kramp
 life.body_health,dandruff,قشرة الرأس,kepek
 life.body_health,dermatitis,التهاب الجلد,dermatit
 life.body_health,dimple,غمازة,gamze
-life.body_health,eardrum,طبلة الأذن,kulak
+life.body_health,eardrum,طبلة الأذن,kulak zarı
 life.body_health,earlobe,شحمة الأذن,kulakmemesi
-life.body_health,esophagus,مريء,yemek
-life.body_health,eyelid,جفن,göz
-life.body_health,footprint,أثر قدم,ayak
+life.body_health,esophagus,مريء,yemek borusu
+life.body_health,eyelid,جفن,göz kapağı
+life.body_health,footprint,أثر قدم,ayak izi
 life.body_health,freckle,نمش,çil
 life.body_health,hiccup,حازوقة,hıçkırık
 life.body_health,hip,ورك,kalça
 life.body_health,itch,حكة,kaşıntı
 life.body_health,jaw,فك,
-life.body_health,kneecap,رضفة,diz
+life.body_health,kneecap,رضفة,diz kapağı
 life.body_health,knuckle,مفصل الإصبع,boğum
 life.body_health,ligament,رباط,bağ
 life.body_health,limb,طرف,uzuv
 life.body_health,limp,عرج,topallamak
 life.body_health,lymph,لمف,lenf
-life.body_health,malnutrition,سوء التغذية,yetersiz
+life.body_health,malnutrition,سوء التغذية,yetersiz beslenme
 life.body_health,neuron,عصبون,nöron
-life.body_health,nostril,منخر,burun
+life.body_health,nostril,منخر,burun deliği
 life.body_health,pancreas,بنكرياس,pankreas
 life.body_health,pant,لهث,soluklanmak
 life.body_health,pimple,حبة شباب,sivilce
-life.body_health,scalp,فروة الرأس,kafa
+life.body_health,scalp,فروة الرأس,kafa derisi
 life.body_health,scar,ندبة,iz
 life.body_health,snore,شخر,horlamak
 life.body_health,spit,بصق,tükürmek
@@ -568,7 +568,7 @@ life.body_health,urine,بول,idrar
 life.body_health,wink,غمز,
 life.body_health,womb,رحم,rahim
 life.clothing,abaya,عباءة,abaya
-life.clothing,activewear,ملابس رياضية,spor
+life.clothing,activewear,ملابس رياضية,spor giyim
 life.clothing,attire,زي,kıyafet
 life.clothing,beanie,قبعة صوفية,bere
 life.clothing,beret,قبعة بيريه,
@@ -576,10 +576,10 @@ life.clothing,blouse,بلوزة,bluz
 life.clothing,coveralls,بدلة عمل,
 life.clothing,denim,جينز قماش,kot
 life.clothing,dungarees,بنطال بصدرية,salopet
-life.clothing,earmuffs,واقيات الأذن,kulaklık
-life.clothing,flipflops,شبشب,terlik
+life.clothing,earmuffs,واقيات الأذن,kulak ısıtıcısı
+life.clothing,flipflops,شبشب,parmak arası terlik
 life.clothing,gown,ثوب سهرة,
-life.clothing,handbag,حقيبة يد,çanta
+life.clothing,handbag,حقيبة يد,el çantası
 life.clothing,headwear,أغطية الرأس,başlık
 life.clothing,jersey,قميص رياضي,forma
 life.clothing,kilt,تنورة اسكتلندية,
@@ -588,13 +588,13 @@ life.clothing,kurta,كورتا,kurta
 life.clothing,lace,دانتيل,dantel
 life.clothing,leggings,ليغنز,tayt
 life.clothing,loafers,حذاء مريح,makosen
-life.clothing,locket,قلادة,madalyon
+life.clothing,locket,دلاية تفتح,madalyon
 life.clothing,mask,قناع,maske
 life.clothing,nightgown,قميص نوم,gecelik
 life.clothing,pinafore,مريلة,önlük
 life.clothing,rainwear,ملابس المطر,
 life.clothing,saree,ساري,sari
-life.clothing,school uniform,زي مدرسي,üniforma
+life.clothing,school uniform,زي مدرسي,okul üniforması
 life.clothing,shoelace,رباط حذاء,bağcık
 life.clothing,slipper,خف,
 life.clothing,sports shoes,حذاء رياضي,
