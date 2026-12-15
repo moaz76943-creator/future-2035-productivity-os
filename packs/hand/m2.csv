@@ -4,7 +4,7 @@ common.objects,axe,,kirvis,cirvis,,sekira,,,sëpatë,секира,,,сякера
 common.objects,banner,,,,,,,vaandel,,,,,,,,bandila
 common.objects,barrel,,statinė,muca,,sod,,,fuçi,буре,,,бочка,,,
 common.objects,beacon,,,,majakas,,,baken,,,,,,,,
-common.objects,bead,,karolis,krelle,helmes,,,kraal,rruaza,мониста,,aleak,пацерка,,,butil
+common.objects,bead,,karolis,krelle,helmes,,,kraal,rruazë,монисто,,ale,пацерка,,,abaloryo
 common.objects,bean,,pupa,pupa,,,,,groshë,,,,,,,
 common.objects,bin,,šiukšlių dėžė,,,,cubo do lixo,,kosh,канта,,,сметніца,,,
 common.objects,cane,,lazda,spieķis,kepp,palica,bastón,kierie,shkop,стап,,,кіёк,,,tungkod
@@ -57,7 +57,7 @@ common.people,queen,,karalienė,karaliene,,kraljica,,,mbretëreshë,кралиц
 common.people,sailor,,jūreivis,jūrnieks,,mornar,,,marinar,морнар,,,марак,,,
 common.people,volunteer,,savanoris,brīvprātīgais,,prostovoljec,,,vullnetar,волонтер,,,добраахвотнік,,,
 common.people,worker,,,,,delavec,,,,работник,,,работнік,,,
-common.qualities,awake,,budrus,nomodā,ärkvel,,esperto,wakker,,буден,,,няспячы,,,gising
+common.qualities,awake,,pabudęs,nomodā,ärkvel,,esperto,wakker,,буден,,,няспячы,,,gising
 common.qualities,bare,,,kails,paljas,,espido,,lakuriq,,,,голы,,,hubad
 common.qualities,chilly,,vėsus,vēss,jahe,,,koel,,,,,,,,
 common.qualities,curved,,išlenktas,izliekts,,ukrivljen,,,i lakuar,свиткан,,,выгнуты,,,
@@ -66,10 +66,10 @@ common.qualities,dusty,,dulkėtas,putekļains,tolmune,prašen,poeirento,stowweri
 common.qualities,elastic,,elastingas,,elastne,elastičen,elástico,elasties,elastik,еластичен,,,эластычны,,,nababanat
 common.qualities,fertile,,derlingas,auglīgs,viljakas,rodoviten,fértil,vrugbaar,pjellor,,,,ураджайны,,,mataba
 common.qualities,fluffy,,pūkuotas,pūkains,kohev,puhast,esponxoso,donsig,,,,,пушысты,,,
-common.qualities,foggy,,miglotas,miglains,udune,megleno,,mistig,me mjegull,магловит,,,туманны,,,maambon
+common.qualities,foggy,,miglotas,miglains,udune,meglen,,mistig,me mjegull,магловит,,,туманны,,,mahamog
 common.qualities,icy,,apledėjęs,apledojis,jäine,poledenel,,ysig,i akullt,мразен,,,ледзяны,,,nagyeyelo
 common.qualities,juicy,,,,,,suculento,,,,,,,,,makatas
-common.qualities,lukewarm,,drungnas,remdens,leige,mlačen,morno,louwarm,i vakët,млак,,,цёплы,,,maligamgam
+common.qualities,lukewarm,,drungnas,remdens,leige,mlačen,morno,louwarm,i vakët,млак,,,цеплаваты,,,maligamgam
 common.qualities,misty,,rūkuotas,,,meglen,brumoso,newelagtig,,замаглен,,,імглісты,,,mahamog
 common.qualities,muddy,,purvinas,dubļains,,blaten,lamacento,modderig,me baltë,кален,,,гразкі,,,maputik
 common.qualities,murky,,,duļķains,,kalen,turbio,troebel,,матен,,,каламутны,,,
@@ -78,9 +78,9 @@ common.qualities,pure,,grynas,,,,,,,,,,,,,
 common.qualities,rotten,,supuvęs,sapuvis,roiskunud,gnil,podre,vrot,i kalbur,гнил,,,гнілы,,,bulok
 common.qualities,rusty,,surūdijęs,sarūsējis,roostes,zarjavel,oxidado,verroes,i ndryshkur,,,,іржавы,,,kinakalawang
 common.qualities,silky,,šilkinis,zīdains,siidine,svilnat,sedoso,sydagtig,i mëndafshtë,свиленкаст,,,шаўкавісты,,,malasutla
-common.qualities,sleepy,,,,unine,,durmido,slaperig,,,,,,,,
+common.qualities,sleepy,,,,unine,,somnolento,slaperig,,,,,,,,
 common.qualities,stormy,,audringas,vētrains,tormine,nevihten,tormentoso,stormagtig,me stuhi,бурен,,,бурны,,,maunos
-common.qualities,tangled,,susipainiojęs,sapinies,sassi,zamotan,enredado,,i ngatërruar,заплеткан,,,заблытаны,,,gusot
+common.qualities,tangled,,susipainiojęs,sapinies,sassis,zamotan,enredado,,i ngatërruar,заплеткан,,,заблытаны,,,gusot
 common.qualities,weak,,,vājš,,šibek,,,i dobët,,,,слабы,,,
 common.qualities,wild,,laukinis,savvaļas,,,,,i egër,див,,,дзікі,,,
 common.qualities,wrinkled,,susiraukšlėjęs,saburzīts,kortsus,zmečkan,engurrado,gekreukel,i rrudhur,збрчкан,,,маршчыністы,,,
@@ -95,7 +95,7 @@ common.verbs,dig,,kasti,rakt,,kopati,,,gërmoj,копам,,,капаць,,,
 common.verbs,float,,plūduriuoti,,,,,,,лебдам,,,,,,
 common.verbs,fold,,lankstyti,locīt,,zložiti,,,palos,превиткувам,,,складваць,,,
 common.verbs,forgive,,atleisti,piedot,,odpustiti,,,fal,простувам,,,дараваць,,,
-common.verbs,freeze,,užšalti,sasalt,,zmrzniti,,,ngrij,замрзнувам,,,замярзаць,,,mag-freeze
+common.verbs,freeze,,užšalti,sasalt,,zmrzniti,,,ngrij,замрзнувам,,,замярзаць,,,magyelo
 common.verbs,increase,,didėti,palielināties,,povečati se,,,,се зголемува,,,павялічвацца,,,
 common.verbs,lend,,skolinti,aizdot,,posoditi,,,jap hua,,,,,,,
 common.verbs,melt,,tirpti,kust,,taliti se,,,shkrij,се топам,,,таяць,,,
