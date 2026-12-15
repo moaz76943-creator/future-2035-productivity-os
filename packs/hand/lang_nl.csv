@@ -99,9 +99,9 @@ home.bedding_laundry,pillow,hoofdkussen
 home.bedding_laundry,blanket,deken
 home.bedding_laundry,bed sheet,laken
 home.bedding_laundry,mattress,matras
-home.bedding_laundry,quilt,dekbed
+home.bedding_laundry,quilt,gewatteerde deken
 home.bedding_laundry,pillowcase,kussensloop
-home.bedding_laundry,duvet,dun dekbed
+home.bedding_laundry,duvet,dekbed
 home.bedding_laundry,detergent,wasmiddel
 home.bedding_laundry,washing machine,wasmachine
 home.bedding_laundry,clothesline,waslijn
@@ -116,7 +116,7 @@ home.bedding_laundry,folded clothes,gevouwen kleren
 home.bedding_laundry,bed cover,sprei
 home.bedding_laundry,prayer mat,gebedskleed
 home.cooking_tools,pot,kookpan
-home.cooking_tools,pan,koekenpan
+home.cooking_tools,pan,pan
 home.cooking_tools,frying pan,braadpan
 home.cooking_tools,kettle,waterkoker
 home.cooking_tools,ladle,soeplepel
@@ -133,7 +133,7 @@ home.cooking_tools,tongs,keukentang
 home.cooking_tools,peeler,dunschiller
 home.cooking_tools,baking tray,bakplaat
 home.cooking_tools,lid,deksel
-home.cooking_tools,mortar and pestle,vijzel
+home.cooking_tools,mortar and pestle,vijzel met stamper
 home.cooking_tools,oven mitt,ovenhandschoen
 home.cooking_tools,blender,blender
 home.cooking_tools,strainer,zeef
@@ -149,7 +149,7 @@ home.doors_windows,gate,poort
 home.doors_windows,glass,glas
 home.doors_windows,curtain rod,gordijnroede
 home.doors_windows,shutter,raamluik
-home.doors_windows,doorway,drempel
+home.doors_windows,doorway,deuropening
 home.doors_windows,frame,kozijn
 home.doors_windows,screen door,hordeur
 home.doors_windows,blinds,jaloezie
@@ -278,7 +278,7 @@ life.cooking_methods,fry,bakken in de pan
 life.cooking_methods,bake,bakken in de oven
 life.cooking_methods,grill,grillen
 life.cooking_methods,steam,stomen
-life.cooking_methods,roast,aanbraden
+life.cooking_methods,roast,braden
 life.cooking_methods,stir,roeren
 life.cooking_methods,chop,hakken
 life.cooking_methods,slice,snijden in plakjes
@@ -349,7 +349,7 @@ life.personal_care,hygiene,hygiëne
 life.personal_care,mirror,badkamerspiegel
 life.medical,medicine,medicijn
 life.medical,tablet,tablet geneesmiddel
-life.medical,syrup,hoestdrank
+life.medical,syrup,siroop
 life.medical,injection,injectie
 life.medical,bandage,verband
 life.medical,thermometer,thermometer
@@ -364,7 +364,7 @@ life.medical,wound,wond
 life.medical,first aid,eerste hulp
 life.medical,ambulance,ambulance
 life.medical,pharmacy,apotheek
-life.medical,nurse,verpleegster
+life.medical,nurse,verpleegkundige
 life.medical,dentist,tandarts
 life.medical,patient,patiënt
 life.medical,prescription,recept
@@ -388,7 +388,7 @@ life.personality,careful,voorzichtig
 life.personality,creative,creatief
 life.personality,modest,bescheiden
 life.personality,trustworthy,betrouwbaar
-life.personality,friendly,gezellig
+life.personality,friendly,vriendelijk
 life.personality,determined,vastberaden
 life.personality,grateful,dankbaar
 life.personality,stubborn,koppig
@@ -410,7 +410,7 @@ life.relationships,grandfather,opa
 life.relationships,grandmother,oma
 life.relationships,nephew,neefje
 life.relationships,niece,nichtje
-life.relationships,twin,tweeling
+life.relationships,twin,een van een tweeling
 life.relationships,husband,echtgenoot
 life.relationships,wife,echtgenote
 life.relationships,in-laws,schoonfamilie
@@ -427,9 +427,9 @@ life.shopping,price,prijs
 life.shopping,discount,korting
 life.shopping,cash,contant geld
 life.shopping,receipt,kassabon
-life.shopping,basket,mandje
+life.shopping,basket,winkelmandje
 life.shopping,shopping cart,winkelwagen
-life.shopping,cashier,kassière
+life.shopping,cashier,kassamedewerker
 life.shopping,customer,klant
 life.shopping,seller,verkoper
 life.shopping,buy,kopen
@@ -489,7 +489,7 @@ life.kids_play,sandbox,zandbak
 life.kids_play,bicycle,fiets
 life.kids_play,play,spelen
 life.kids_play,laugh,lachen
-life.kids_play,race,hardloopwedstrijd
+life.kids_play,race,wedstrijd
 life.kids_play,game,spel
 life.kids_play,team,team
 life.appearance,tall,lang
@@ -561,7 +561,7 @@ study.subjects,engineering,techniek
 study.subjects,law,rechtsgeleerdheid
 study.subjects,astronomy,sterrenkunde
 study.subjects,handwriting,handschrift
-study.subjects,reading,leesles
+study.subjects,reading,lezen
 study.subjects,spelling,spelling
 study.subjects,subject,vak
 study.math,number,getal
@@ -623,15 +623,15 @@ study.computing,website,website
 study.computing,email,e-mail
 study.computing,download,downloaden
 study.computing,upload,uploaden
-study.computing,search,zoekopdracht
+study.computing,search,zoeken
 study.computing,click,klikken
 study.computing,data,gegevens
 study.computing,code,code
-study.computing,application,toepassing
+study.computing,application,applicatie
 study.computing,network,netwerk
 study.computing,virus,virus
 study.computing,backup,back-up
-study.computing,update,bijwerking van software
+study.computing,update,software-update
 study.computing,account,account
 study.computing,link,koppeling
 study.computing,save,opslaan
@@ -701,13 +701,13 @@ study.prepositions,with,met
 study.prepositions,without,zonder
 study.prepositions,from,van
 study.prepositions,to,naar
-study.prepositions,for,voor iemand
+study.prepositions,for,voor
 study.prepositions,about,over
 study.prepositions,before,vóór
 study.prepositions,after,na
 study.prepositions,during,tijdens
 study.prepositions,until,tot
-study.prepositions,across,aan de overkant
+study.prepositions,across,dwars over
 study.prepositions,through,door
 study.prepositions,towards,richting
 study.prepositions,around,rondom
@@ -744,7 +744,7 @@ study.verbs_mind,forget,vergeten
 study.verbs_mind,believe,geloven
 study.verbs_mind,decide,beslissen
 study.verbs_mind,imagine,zich voorstellen
-study.verbs_mind,learn,leren van
+study.verbs_mind,learn,leren
 study.verbs_mind,wonder,zich afvragen
 study.verbs_mind,guess,raden
 study.verbs_mind,doubt,twijfelen
@@ -764,7 +764,7 @@ study.business,company,bedrijf
 study.business,manager,manager
 study.business,employee,werknemer
 study.business,salary,salaris
-study.business,contract,arbeidscontract
+study.business,contract,contract
 study.business,customer service,klantenservice
 study.business,profit,winst
 study.business,price list,prijslijst
@@ -795,7 +795,7 @@ study.documents,envelope,envelop
 study.documents,stamp,postzegel
 study.documents,copy,kopie
 study.documents,original,origineel
-study.documents,application form,aanmeldformulier
+study.documents,application form,aanvraagformulier
 study.documents,address,adres
 study.documents,year of birth,geboortejaar
 study.documents,name,naam
@@ -867,7 +867,7 @@ study.exams_study,notebook,schrift
 study.exams_study,textbook,studieboek
 study.exams_study,timetable,lesrooster
 study.exams_study,schedule,planning
-study.exams_study,revision,repetitie
+study.exams_study,revision,herhaling van de leerstof
 study.exams_study,score,score
 study.exams_study,diploma,diploma
 study.exams_study,degree,graad
@@ -880,10 +880,10 @@ study.exams_study,university,universiteit
 study.exams_study,school,school
 study.exams_study,research,onderzoek
 study.exams_study,knowledge,kennis
-study.exams_study,concentrate,concentratie
+study.exams_study,concentrate,zich concentreren
 study.quantities,a lot,veel
 study.quantities,a little,een beetje
-study.quantities,many,talrijk
+study.quantities,many,vele
 study.quantities,few,weinig
 study.quantities,some,enkele
 study.quantities,all,alle
@@ -903,7 +903,7 @@ study.quantities,meter,meter
 study.quantities,kilometer,kilometer
 study.quantities,centimeter,centimeter
 study.quantities,piece,stuk
-study.quantities,bunch,tros
+study.quantities,bunch,bundel
 study.quantities,enough,genoeg
 study.quantities,more,meer
 study.quantities,less,minder
@@ -942,7 +942,7 @@ study.calendar,second,seconde
 study.calendar,noon,middag
 study.calendar,midnight,middernacht
 study.calendar,calendar,kalender
-study.calendar,day of the month,datum
+study.calendar,day of the month,dag van de maand
 study.calendar,holiday,feestdag
 study.calendar,Ramadan,ramadan
 study.calendar,Eid,Eid
@@ -1053,7 +1053,7 @@ world.plants_trees,plant,plant
 world.farm,farm,boerderij
 world.farm,farmer,boer
 world.farm,field,akker
-world.farm,crop,oogst als gewas
+world.farm,crop,gewas
 world.farm,harvest,oogsten
 world.farm,plow,ploegen
 world.farm,tractor,trekker
@@ -1065,7 +1065,7 @@ world.farm,corn,maïs
 world.farm,barley,gerst
 world.farm,orchard,boomgaard
 world.farm,greenhouse,kas
-world.farm,fertilizer,mest
+world.farm,fertilizer,meststof
 world.farm,soil,grond
 world.farm,scarecrow,vogelverschrikker
 world.farm,well water,putwater
@@ -1090,7 +1090,7 @@ world.space,rocket,raket
 world.space,astronaut,astronaut
 world.space,telescope,telescoop
 world.space,orbit,baan
-world.space,eclipse,verduistering
+world.space,eclipse,eclips
 world.space,universe,heelal
 world.space,satellite,satelliet
 world.space,space,ruimte
@@ -1117,11 +1117,11 @@ world.environment,plastic,plastic
 world.environment,trash can,vuilnisbak
 world.environment,reuse,hergebruiken
 world.environment,green,groen
-world.environment,wildlife,wilde dieren
+world.environment,wildlife,wilde natuur
 world.environment,natural resources,natuurlijke hulpbronnen
 world.environment,planet earth,planeet aarde
-world.environment,temperature rise,stijgende temperatuur
-world.environment,garbage,rommel
+world.environment,temperature rise,temperatuurstijging
+world.environment,garbage,vuilnis
 world.buildings_places,house,huis
 world.buildings_places,apartment,appartement
 world.buildings_places,building,gebouw
@@ -1139,7 +1139,7 @@ world.buildings_places,stadium,stadion
 world.buildings_places,factory,fabriek
 world.buildings_places,bakery,bakkerswinkel
 world.buildings_places,pharmacy,apotheek
-world.buildings_places,university,universiteitscampus
+world.buildings_places,university,universiteitsgebouw
 world.buildings_places,bridge,brug
 world.buildings_places,tower,toren
 world.buildings_places,castle,kasteel
@@ -1178,7 +1178,7 @@ world.airport,luggage,bagage
 world.airport,suitcase,koffer
 world.airport,passport control,paspoortcontrole
 world.airport,customs,douane
-world.airport,gate,uitgang naar het vliegtuig
+world.airport,gate,gate
 world.airport,runway,landingsbaan
 world.airport,pilot,piloot
 world.airport,passenger,passagier
@@ -1189,10 +1189,10 @@ world.airport,check-in,inchecken
 world.airport,window seat,stoel bij het raam
 world.airport,security check,veiligheidscontrole
 world.airport,visa,visum
-world.airport,baggage claim,bagageband
+world.airport,baggage claim,bagageafhaalruimte
 world.airport,take off,opstijgen
 world.airport,land,landen
-world.airport,round trip,retourticket
+world.airport,round trip,heen-en-terugreis
 world.airport,terminal,terminal
 world.hotel_tourism,hotel,hotel
 world.hotel_tourism,room,kamer
@@ -1215,14 +1215,14 @@ world.hotel_tourism,double room,tweepersoonskamer
 world.hotel_tourism,towel service,handdoekservice
 world.hotel_tourism,elevator,lift
 world.hotel_tourism,view,uitzicht
-world.hotel_tourism,ancient site,oude vindplaats
+world.hotel_tourism,ancient site,archeologische vindplaats
 world.hotel_tourism,travel bag,reistas
 world.sports_fitness,exercise,lichaamsbeweging
-world.sports_fitness,run,joggen
+world.sports_fitness,run,hardlopen
 world.sports_fitness,walk,wandeling
 world.sports_fitness,stretch,rekken
 world.sports_fitness,push-up,opdrukken
-world.sports_fitness,sit-up,buikspieroefening
+world.sports_fitness,sit-up,sit-up
 world.sports_fitness,yoga,yoga
 world.sports_fitness,gym,sportschool
 world.sports_fitness,coach,trainer
@@ -1238,17 +1238,17 @@ world.sports_fitness,basketball,basketbal
 world.sports_fitness,volleyball,volleybal
 world.sports_fitness,wrestling,worstelen
 world.sports_fitness,archery,boogschieten
-world.sports_fitness,jogging,een rustig looprondje
+world.sports_fitness,jogging,joggen
 world.sports_fitness,sweat,zweet
 world.sports_fitness,warm up,opwarmen voor sport
 world.sports_fitness,fit,fit
 world.professions,doctor,dokter
-world.professions,teacher,beroep van leraar
+world.professions,teacher,docent
 world.professions,engineer,ingenieur
 world.professions,farmer,landbouwer
 world.professions,driver,chauffeur
 world.professions,pilot,vlieger
-world.professions,nurse,beroep van verpleegkundige
+world.professions,nurse,verpleegkundige
 world.professions,lawyer,advocaat
 world.professions,judge,rechter
 world.professions,police officer,politieagent
@@ -1259,7 +1259,7 @@ world.professions,carpenter,timmerman
 world.professions,plumber,loodgieter
 world.professions,electrician,elektricien
 world.professions,mechanic,monteur
-world.professions,cook,kokkin
+world.professions,cook,kok
 world.professions,shopkeeper,winkelier
 world.professions,accountant,boekhouder
 world.professions,programmer,programmeur
