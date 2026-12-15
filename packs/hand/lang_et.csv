@@ -133,7 +133,7 @@ home.cooking_tools,tongs,köögitangid
 home.cooking_tools,peeler,koorija
 home.cooking_tools,baking tray,ahjuplaat
 home.cooking_tools,lid,kaas
-home.cooking_tools,mortar and pestle,uhmer
+home.cooking_tools,mortar and pestle,uhmer ja nui
 home.cooking_tools,oven mitt,pajakinnas
 home.cooking_tools,blender,blender
 home.cooking_tools,strainer,sõel
@@ -215,7 +215,7 @@ life.dairy_bakery,dough,tainas
 life.dairy_bakery,bakery,pagaritöökoda
 life.dairy_bakery,pie,pirukas
 life.dairy_bakery,muffin,muffin
-life.dairy_bakery,baguette,bageti
+life.dairy_bakery,baguette,bagett
 life.dairy_bakery,flatbread,lame leib
 life.dairy_bakery,fresh cheese,värske juust
 life.dairy_bakery,ghee,ghee
@@ -249,7 +249,7 @@ life.meat_fish,fresh fish,värske kala
 life.meat_fish,frozen meat,külmutatud liha
 life.meat_fish,butcher,lihunik
 life.sweets_snacks,chocolate,šokolaad
-life.sweets_snacks,candy,kommi
+life.sweets_snacks,candy,komm
 life.sweets_snacks,ice cream,jäätis
 life.sweets_snacks,cookie,väike küpsis
 life.sweets_snacks,chips,krõpsud
@@ -258,7 +258,7 @@ life.sweets_snacks,nuts,pähklid
 life.sweets_snacks,almond,mandel
 life.sweets_snacks,peanut,maapähkel
 life.sweets_snacks,cashew,india pähkel
-life.sweets_snacks,raisin,rosinad
+life.sweets_snacks,raisin,rosin
 life.sweets_snacks,dates,datlid
 life.sweets_snacks,honey,mesi
 life.sweets_snacks,jam,moos
@@ -293,7 +293,7 @@ life.cooking_methods,heat,kuumutama
 life.cooking_methods,cool down,jahutama
 life.cooking_methods,taste,maitsma
 life.cooking_methods,serve,serveerima
-life.cooking_methods,stew,hautis
+life.cooking_methods,stew,hautama
 life.cooking_methods,sprinkle,puistama
 life.cooking_methods,cut into cubes,kuubikuteks lõikama
 life.cooking_methods,cooked,keedetud
@@ -412,7 +412,7 @@ life.relationships,nephew,vennapoeg
 life.relationships,niece,vennatütar
 life.relationships,twin,kaksik
 life.relationships,husband,mees
-life.relationships,wife,abikaasa
+life.relationships,wife,naine
 life.relationships,in-laws,ämm ja äi
 life.relationships,stranger,võõras
 life.relationships,community,kogukond
@@ -472,7 +472,7 @@ life.kids_play,toy,mänguasi
 life.kids_play,ball,pall
 life.kids_play,doll,nukk
 life.kids_play,puzzle piece,pusletükk
-life.kids_play,building blocks,ehituskloss
+life.kids_play,building blocks,ehitusklossid
 life.kids_play,slide,liumägi
 life.kids_play,swing,kiik
 life.kids_play,playground,mänguväljak
@@ -512,7 +512,7 @@ life.appearance,scarf,sall
 life.appearance,clean clothes,puhtad riided
 life.appearance,pale,kahvatu
 life.appearance,tanned,päevitunud
-life.appearance,wrinkle,kortsud
+life.appearance,wrinkle,korts
 life.appearance,face,nägu
 life.appearance,height,pikkus
 life.appearance,weight,kaal
@@ -561,7 +561,7 @@ study.subjects,engineering,inseneritöö
 study.subjects,law,õigus
 study.subjects,astronomy,astronoomia
 study.subjects,handwriting,käekiri
-study.subjects,reading,valjusti lugemine
+study.subjects,reading,lugemine
 study.subjects,spelling,õigekiri
 study.subjects,subject,õppeaine
 study.math,number,arv
