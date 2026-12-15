@@ -41,7 +41,7 @@ common.ideas,darkness,ظلام,mörker,mørke,,foscor,întuneric
 common.ideas,debate,نقاش,debatt,,,,dezbatere
 common.ideas,defeat,هزيمة,nederlag,,,,înfrângere
 common.ideas,depth,عمق,djup,,,,adâncime
-common.ideas,destiny,مصير,ödet,,,,destin
+common.ideas,destiny,مصير,öde,,,,destin
 common.ideas,detail,تفصيل,detalj,,,,detaliu
 common.ideas,dilemma,معضلة,dilemma,,,,dilemă
 common.ideas,direction,اتجاه,riktning,,,,direcție
@@ -93,7 +93,7 @@ common.ideas,impact,تأثير,inverkan,,,,impact
 common.ideas,importance,أهمية,betydelse,,,,importanță
 common.ideas,impression,انطباع,intryck,,,,impresie
 common.ideas,influence,نفوذ,inflytande,,,,influență
-common.ideas,injury,إصابة,,,,,rană
+common.ideas,injury,إصابة,,,,,leziune
 common.ideas,instinct,غريزة,instinkt,,,,instinct
 common.ideas,instruction,تعليمات,instruktion,,,,instrucțiune
 common.ideas,invention,اختراع,uppfinning,opfindelse,,invent,invenție
@@ -202,8 +202,8 @@ common.objects,axe,فأس,yxa,,,,topor
 common.objects,banner,راية,banderoll,banner,banner,bandera,stindard
 common.objects,barrel,برميل,tunna,,,,butoi
 common.objects,beacon,منارة,fyr,fyrtårn,fyrtårn,far,far
-common.objects,bead,خرزة,pärla,perle,,comptes,mărgea
-common.objects,bin,صندوق نفايات,soptunna,skraldespand,søppelkasse,paperera,coș
+common.objects,bead,خرزة,pärla,perle,,gra,mărgea
+common.objects,bin,صندوق نفايات,soptunna,skraldespand,søppelkasse,paperera,coș de gunoi
 common.objects,board,لوح,skiva,bræt,brett,tauler,scândură
 common.objects,cane,عصا,käpp,stok,,bastó,baston
 common.objects,chain,سلسلة,kedja,,,,lanț
@@ -241,8 +241,8 @@ common.objects,thread,خيط,tråd,,,,fir
 common.objects,torch,شعلة,fackla,fakkel,,torxa,torță
 common.objects,trap,فخ,fälla,fælde,felle,trampa,capcană
 common.objects,vehicle,مركبة,fordon,,,,vehicul
-common.objects,vessel,وعاء,kärl,kar,,vaixell,vas
-common.objects,wand,عصا سحرية,trollspö,tryllestav,tryllestav,vareta,baghetă
+common.objects,vessel,وعاء,kärl,kar,,recipient,vas
+common.objects,wand,عصا سحرية,trollspö,tryllestav,tryllestav,vareta màgica,baghetă
 common.objects,wick,فتيلة,veke,væge,,metxa,fitil
 common.objects,wreath,إكليل,krans,krans,,,coroniță
 common.people,audience,جمهور,publik,,,,public
@@ -265,23 +265,23 @@ common.qualities,crisp,مقرمش,knaprig,sprød,sprø,cruixent,crocant
 common.qualities,cruel,قاسٍ,grym,,,,crud
 common.qualities,curved,منحنٍ,böjd,,,,curbat
 common.qualities,digital,رقمي,digital,,,,digital
-common.qualities,dusty,مغبر,dammig,støvet,,pols,prăfuit
+common.qualities,dusty,مغبر,dammig,støvet,,polsegós,prăfuit
 common.qualities,elastic,مرن,elastisk,elastisk,,elàstic,elastic
 common.qualities,fertile,خصب,fruktbar,frugtbar,fruktbar,fèrtil,fertil
 common.qualities,fluffy,رقيق الوبر,fluffig,luftig,luftig,tou,pufos
-common.qualities,foggy,ضبابي,dimmig,tåget,,boirós,ceață
+common.qualities,foggy,ضبابي,dimmig,tåget,,boirós,cețos
 common.qualities,glossy,لامع,glansig,,,,lucios
 common.qualities,gritty,خشن الحبيبات,sandig,sandet,sandete,arenós,nisipos
 common.qualities,icy,جليدي,isig,isnende,,gelat,înghețat
 common.qualities,juicy,عصيري,saftig,saftig,,suculent,suculent
 common.qualities,lukewarm,فاتر,ljummen,lunken,lunken,tebi,călduț
-common.qualities,misty,ضبابي خفيف,disig,disig,disig,boirina,
+common.qualities,misty,ضبابي خفيف,disig,disig,disig,emboirat,
 common.qualities,muddy,موحل,lerig,mudret,,fangós,noroios
 common.qualities,murky,عكر,grumlig,uklar,uklar,tèrbol,tulbure
 common.qualities,ordinary,عادي,vanlig,,,,obișnuit
 common.qualities,plump,ممتلئ,knubbig,buttet,,rodanxó,durduliu
 common.qualities,pure,نقي,ren,,,,pur
-common.qualities,rotten,فاسد,ruttet,rådden,,podrit,putred
+common.qualities,rotten,فاسد,rutten,rådden,,podrit,putred
 common.qualities,rusty,صدئ,rostig,rusten,,rovellat,ruginit
 common.qualities,scarce,نادر,knapp,,,,rar
 common.qualities,silky,حريري,silkeslen,silkeblød,,sedós,mătăsos
@@ -308,24 +308,24 @@ common.verbs,increase,يزيد,öka,,,,crește
 common.verbs,lend,يعير,,,,,
 common.verbs,melt,يذوب,smälta,,,,topi
 common.verbs,refuse,يرفض,vägra,,,,refuza
-common.verbs,yawn,تثاؤب,gäspa,,,,căsca
+common.verbs,yawn,يتثاءب,gäspa,,,,căsca
 home.appliances,juicer,عصارة,juicepress,,,,storcător
 home.appliances,radiator,مدفأة,element,,,,
-home.appliances,sewing machine,ماكينة خياطة,symaskin,,,,mașină
+home.appliances,sewing machine,ماكينة خياطة,symaskin,,,,mașină de cusut
 home.bathroom,bubble,فقاعة,bubbla,boble,,bombolla,bulă
-home.bathroom,loofah,ليفة,luffa,,,,burete
+home.bathroom,loofah,ليفة,luffa,,,,burete de lufă
 home.bedding_laundry,bleach,مبيض,blekmedel,,,,înălbitor
 home.bedding_laundry,comforter,لحاف سميك,,,,,
-home.bedroom,lullaby,تهويدة,vaggvisa,vuggevise,,bressolada,cântec
+home.bedroom,lullaby,تهويدة,vaggvisa,vuggevise,,bressolada,cântec de leagăn
 home.decor_light,mosaic,فسيفساء,mosaik,mosaik,,mosaic,mozaic
 home.decor_light,ribbon,شريط,band,bånd,,cinta,panglică
 home.doors_windows,padlock,قفل,hänglås,hængelås,,,lacăt
 home.doors_windows,skylight,نافذة سقفية,takfönster,ovenlys,,,luminator
 home.colors,alabaster,مرمري,alabaster,alabast,alabast,alabastre,alabastru
 home.colors,ivory,عاجي,elfenben,,,,
-home.cooking_tools,chopsticks,عيدان الطعام,ätpinnar,spisepinde,spisepinner,escuradents,bețișoare
+home.cooking_tools,chopsticks,عيدان الطعام,ätpinnar,spisepinde,spisepinner,bastonets,bețișoare
 home.cooking_tools,griddle,صاج,stekplatta,,,planxa,plită
 home.cooking_tools,masher,مهراس,mosare,,,trinxador,pisător
 home.cooking_tools,saucepan,قدر صغير,,kasserolle,,cassola,
 home.cooking_tools,steamer,قدر بخار,ångkokare,dampkoger,,,aburitor
-home.doors_windows,doormat,ممسحة الباب,dörrmatta,dørmåtte,,estora,pres
+home.doors_windows,doormat,ممسحة الباب,dörrmatta,dørmåtte,,estora,preș
