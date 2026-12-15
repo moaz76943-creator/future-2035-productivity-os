@@ -14,7 +14,7 @@ home.furniture,shelf,
 home.furniture,dining table,
 home.furniture,coffee table,
 home.furniture,mirror,aýna
-home.furniture,carpet,halyl
+home.furniture,carpet,haly
 home.furniture,curtain,perde
 home.furniture,cushion,
 home.furniture,bench,
@@ -37,7 +37,7 @@ home.house_rooms,roof,üçek
 home.house_rooms,corridor,
 home.house_rooms,staircase,
 home.house_rooms,yard,
-home.house_rooms,garden,bagy
+home.house_rooms,garden,bag
 home.house_rooms,guest room,
 home.house_rooms,study room,
 home.house_rooms,storeroom,
@@ -303,7 +303,7 @@ life.restaurant,waiter,
 life.restaurant,bill,
 life.restaurant,table for two,
 life.restaurant,order,
-life.restaurant,breakfast,ertir naharyň
+life.restaurant,breakfast,ertirlik
 life.restaurant,lunch,günortanlyk
 life.restaurant,dinner,agşamlyk
 life.restaurant,starter,
@@ -380,7 +380,7 @@ life.personality,generous,jomart
 life.personality,funny,
 life.personality,smart,akylly
 life.personality,shy,
-life.personality,lazy,ýaltanyş
+life.personality,lazy,ýalta
 life.personality,hardworking,
 life.personality,calm,rahat
 life.personality,curious,
@@ -411,15 +411,15 @@ life.relationships,grandmother,
 life.relationships,nephew,
 life.relationships,niece,
 life.relationships,twin,
-life.relationships,husband,äri
-life.relationships,wife,aýaly
+life.relationships,husband,är
+life.relationships,wife,aýal
 life.relationships,in-laws,
 life.relationships,stranger,nätanyş
 life.relationships,community,
 life.relationships,trust,
 life.relationships,help,kömek
 life.relationships,visit,
-life.relationships,promise,söz
+life.relationships,promise,wada
 life.shopping,shop,dükan
 life.shopping,market,bazar
 life.shopping,supermarket,
@@ -454,7 +454,7 @@ life.hobbies,fishing,
 life.hobbies,hiking,
 life.hobbies,cycling,
 life.hobbies,swimming,ýüzmek
-life.hobbies,chess,şaşka
+life.hobbies,chess,küşt
 life.hobbies,puzzle,
 life.hobbies,collecting,
 life.hobbies,knitting,
@@ -574,7 +574,7 @@ study.math,decimal,
 study.math,percentage,
 study.math,equation,
 study.math,angle,
-study.math,triangle,üçburç
+study.math,triangle,üçburçluk
 study.math,square,
 study.math,circle,tegelek
 study.math,rectangle,
