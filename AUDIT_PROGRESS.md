@@ -688,3 +688,11 @@ Reviewed 50 more packs/hand chunks (4,908 rows) and corrected 208 strings. Verif
 ## Batch 101 · Review next 50 packs/hand chunks
 
 Reviewed 50 more packs/hand chunks (4,295 rows) and corrected 241 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 102 · Normalize reviewed.tsv to run.py format
+
+Rewrote packs/hand review marks as the 3-column path/chunk/sha256_12 format tool/audit/run.py parses (the previous 4-column marks crashed it), with fingerprints recomputed over current reviewed content. No strings changed. No native speaker has reviewed these words.
+
+## Batch 103 · Re-review stale fr ARB chunks 6 and 10
+
+Meaning re-reviewed both chunks against app_en.arb after their fingerprints went stale; no clear errors found, fingerprints refreshed. No native speaker has reviewed these words.
