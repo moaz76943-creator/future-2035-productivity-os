@@ -509,3 +509,12 @@ Verified all 71 locales. ARB meaning review is at 300 of 888.
 Reviewed chunk 4 for ar, fa, ur. Replaced literal time comparisons and explained which parts of the
 selected note go to the provider. Corrected Arabic password agreement.
 Verified all 71 locales. ARB meaning review is at 303 of 888.
+
+## Batch 65 · Correct assistant consent and data-scope wording in 25 locales
+
+Reviewed chunk 4 for az, be, bg, bn, bs, cs, el, eu, fil, gu, hi, hr, hu, hy,
+id, ka, kk, kn, ky, mk, ml, mn, mr, ms and ne. Corrected 143 strings, mostly
+shared meaning drift: restored the note title in the assistant consent text,
+the no-key-or-password promise, the unchecked-task qualifier, and Deep Focus
+scope in restore/erase descriptions. Verified all 71 locales with
+tool/check_l10n.py. ARB meaning review is at 328 of 888.

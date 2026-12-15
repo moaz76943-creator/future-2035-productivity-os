@@ -480,7 +480,7 @@
   "settingsShortBreak": "Krátká přestávka",
   "settingsLongBreak": "Dlouhá přestávka",
   "settingsLongBreakEvery": "Dlouhá přestávka po",
-  "settingsCycles": "{count, plural, =1{1 sezení} few{{count} sezeních} other{{count} sezeních}}",
+  "settingsCycles": "{count, plural, =1{1 sezení} few{{count} sezení} other{{count} sezení}}",
   "settingsAutoBreaks": "Spouštět přestávky automaticky",
   "settingsSound": "Zvuk při dokončení",
   "settingsDailyFocusTarget": "Denní cíl soustředění",
