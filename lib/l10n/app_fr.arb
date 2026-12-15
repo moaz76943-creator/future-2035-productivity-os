@@ -877,7 +877,7 @@
   "importCardsResultDetail": "{added} importées · {duplicates} doublons ignorés · {invalid} lignes incomplètes",
   "flashcardsSuspend": "Suspendre la carte",
   "flashcardsResume": "Reprendre la carte",
-  "flashcardsSuspended": "Carte suspendue : elle ne sera plus planifiée",
+  "flashcardsSuspended": "Carte suspendue : elle ne sera pas planifiée",
   "flashcardsResumed": "Carte reprise",
   "flashcardsSuspendedFilter": "Suspendues",
   "flashcardsShownOf": "{shown} cartes sur {total}",
