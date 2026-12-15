@@ -79,7 +79,7 @@ study.calendar,decade,ਦਹਾਕਾ,दशक,දශකය,muongo,dekade,déca
 study.calendar,afternoon,ਦੁਪਹਿਰ ਬਾਅਦ,दिउँसो,පස්වරු,alasiri,middag,tarde
 study.calendar,New Year,ਨਵਾਂ ਸਾਲ,नयाँ वर्ष,අලුත් අවුරුද්ද,mwaka mpya,nuwejaar,ano novo
 study.calendar,last week,ਪਿਛਲਾ ਹਫ਼ਤਾ,गत हप्ता,පසුගිය සතිය,wiki iliyopita,verlede week,a semana pasada
-study.calendar,leap year,ਲੀਪ ਸਾਲ,अधिवर्ष,අධික අවුරුද්ද,,skrikkeljaar,ano bisesto
+study.calendar,leap year,ਲੀਪ ਸਾਲ,अधिवर्ष,අධික අවුරුද්ද,mwaka wa siku 366,skrikkeljaar,ano bisesto
 study.calendar,next week,ਅਗਲਾ ਹਫ਼ਤਾ,अर्को हप्ता,ඊළඟ සතිය,wiki ijayo,volgende week,a semana que vén
 study.calendar,Eid al-Fitr,ਈਦ-ਉਲ-ਫ਼ਿਤਰ,इद-उल-फित्र,ඊද් අල් ෆිත්ර්,Idd el-Fitr,Eid al-Fitr,Eid al-Fitr
 study.calendar,Eid al-Adha,ਈਦ-ਉਲ-ਅਜ਼ਹਾ,इद-उल-अजहा,ඊද් අල් අද්හා,Idd el-Hajj,Eid al-Adha,Eid al-Adha
@@ -123,7 +123,7 @@ life.restaurant,cuisine,ਪਕਵਾਨ,खाना पकाउने शै�
 life.restaurant,garnish,ਸਜਾਵਟ,सजावट,අලංකාරය,pambo la chakula,garnering,guarnición
 life.restaurant,gourmet,ਖਾਣ-ਪੀਣ ਦਾ ਸ਼ੌਕੀਨ,स्वादिलो खानाप्रेमी,රසවත් ආහාර ප්‍රියයා,mpenda vyakula,fynproewer,gurmé
 life.restaurant,ambiance,ਮਾਹੌਲ,वातावरण,පරිසරය,mazingira,atmosfeer,ambiente
-life.restaurant,culinary,ਰਸੋਈ ਸੰਬੰਧੀ,पाककला सम्बन्धी,පාකික,ya upishi,,culinario
+life.restaurant,culinary,ਰਸੋਈ ਸੰਬੰਧੀ,पाककला सम्बन्धी,පාකික,ya upishi,kulinêr,culinario
 life.restaurant,delicacy,ਸੁਆਦੀ ਪਕਵਾਨ,मीठो परिकार,රසවත් ආහාරයක්,kitoweo adimu,lekkerny,delicia
 life.restaurant,gratuity,ਟਿਪ,टिप,ටිප්ස්,bakshishi,fooitjie,propina
 life.restaurant,omnivore,ਸਰਬਭੋਜੀ,सर्वभक्षी,සර්වභක්ෂක,mlaji wa kila kitu,omnivoor,omnívoro
@@ -168,7 +168,7 @@ study.math,parallel,ਸਮਾਨੰਤਰ,समानान्तर,සමා�
 study.math,remainder,ਬਾਕੀ,बाँकी,ඉතිරිය,baki,res,resto
 study.math,statistics,ਅੰਕੜਾ ਵਿਗਿਆਨ,तथ्याङ्कशास्त्र,සංඛ්‍යාලේඛන,takwimu,statistiek,estatística
 study.math,probability,ਸੰਭਾਵਨਾ,सम्भाव्यता,සම්භාවිතාව,uwezekano,waarskynlikheid,probabilidade
-study.math,perpendicular,ਲੰਬ,लम्ब,ලම්බක,wima,loodreg,perpendicular
+study.math,perpendicular,ਲੰਬ,लम्ब,ලම්බක,inayokutana kwa pembe ya kulia,loodreg,perpendicular
 study.math,less than,ਤੋਂ ਘੱਟ,भन्दा कम,ට වඩා අඩු,chini ya,minder as,menor que
 study.math,square root,ਵਰਗ ਮੂਲ,वर्गमूल,වර්ගමූලය,mzizi wa mraba,vierkantswortel,raíz cadrada
 study.math,greater than,ਤੋਂ ਵੱਧ,भन्दा बढी,ට වඩා වැඩි,zaidi ya,meer as,maior que

@@ -7,7 +7,7 @@ home.appliances,exhaust fan,مروحة شفط,,extractor,,
 home.appliances,gas stove,موقد غاز,gasskomfyr,cuina de gas,plynový sporák,kalan na gas
 home.appliances,induction cooker,موقد حثي,induksjonstopp,placa d'inducció,,induction cooker
 home.appliances,juicer,عصارة,juicepresse,espremedora,,
-home.appliances,rice cooker,طباخ أرز,riskoker,olla d'arròs,,rice cooker
+home.appliances,rice cooker,جهاز طبخ الأرز,riskoker,olla elèctrica per coure arròs,,rice cooker
 home.appliances,sewing machine,ماكينة خياطة,symaskin,màquina de cosir,šijací stroj,
 home.appliances,water dispenser,موزع مياه,,dispensador d'aigua,,
 home.appliances,water purifier,جهاز تنقية المياه,vannrenser,depuradora d'aigua,,
@@ -18,11 +18,11 @@ home.bathroom,faucet,حنفية,vannkran,aixeta,,gripo
 home.bathroom,hand towel,منشفة يد,håndkle,tovallola de mans,uterák na ruky,
 home.bathroom,liquid soap,صابون سائل,flytende såpe,sabó líquid,tekuté mydlo,likidong sabon
 home.bathroom,loofah,ليفة,,,,
-home.bathroom,scrub brush,فرشاة تنظيف,skrubb,raspall de fregar,,
+home.bathroom,scrub brush,فرشاة تنظيف,skrubbørste,raspall de fregar,,
 home.bathroom,shower head,رأس الدش,dusjhode,cap de dutxa,,shower head
 home.bathroom,toilet brush,فرشاة المرحاض,toalettbørste,escombreta del vàter,,
 home.bathroom,toilet paper,ورق تواليت,toalettpapir,paper higiènic,toaletný papier,tisyu sa banyo
-home.bathroom,toilet seat,مقعد المرحاض,toalettsete,tapa del vàter,WC doska,
+home.bathroom,toilet seat,مقعد المرحاض,toalettsete,seient del vàter,WC doska,
 home.bedding_laundry,bed linen,مفروشات السرير,sengetøy,roba de llit,,
 home.bedding_laundry,bleach,مبيض,blekemiddel,lleixiu,,
 home.bedding_laundry,comforter,لحاف سميك,,,,
@@ -31,7 +31,7 @@ home.bedding_laundry,fitted sheet,ملاءة مطاطية,,llençol ajustable,,
 home.bedding_laundry,fold clothes,طي الملابس,brette klær,plegar la roba,skladať oblečenie,
 home.bedding_laundry,hang clothes,نشر الملابس,henge opp klær,estendre la roba,vešať oblečenie,
 home.bedding_laundry,iron the clothes,كي الملابس,stryke klær,planxar la roba,,
-home.bedding_laundry,laundry bag,كيس غسيل,vaskepose,,vrece na bielizeň,bag ng labahan
+home.bedding_laundry,laundry bag,كيس غسيل,skittentøypose,,vrece na bielizeň,bag ng labahan
 home.bedding_laundry,mosquito net,ناموسية,myggnett,mosquitera,,kulambo
 home.bedding_laundry,neck pillow,وسادة رقبة,nakkepute,coixí cervical,vankúš na krk,unan sa leeg
 home.bedding_laundry,washing powder,مسحوق غسيل,vaskepulver,detergent en pols,prací prášok,
@@ -62,17 +62,17 @@ home.doors_windows,back door,الباب الخلفي,bakdør,porta del darrere,z
 home.doors_windows,door lock,قفل الباب,dørlås,,zámok dverí,kandado ng pinto
 home.doors_windows,door mat,ممسحة الباب,dørmatte,,,tapakan sa pinto
 home.doors_windows,doorstep,عتبة,dørterskel,llindar,prah,hagdan sa pinto
-home.doors_windows,exit door,باب الخروج,utgangsdør,porta de sortida,východ,pintuan palabas
+home.doors_windows,exit door,باب الخروج,utgangsdør,porta de sortida,východové dvere,pintuan palabas
 home.doors_windows,front door,الباب الأمامي,inngangsdør,porta d'entrada,vchodové dvere,pangunahing pinto
 home.doors_windows,mosquito screen,شبكة البعوض,myggnett i vindu,mosquitera de finestra,sieť proti hmyzu,screen na bintana
-home.doors_windows,padlock,قفل صغير,hengelås,cadenat,,
+home.doors_windows,padlock,قفل معلق,hengelås,cadenat,,
 home.doors_windows,skylight,نافذة سقفية,takvindu,claraboia,strešné okno,bintana sa bubong
 home.doors_windows,sliding door,باب منزلق,skyvedør,porta corredera,posuvné dvere,
 home.doors_windows,window frame,إطار النافذة,vindusramme,marc de finestra,,balangkas ng bintana
 home.doors_windows,window glass,زجاج النافذة,vindusglass,vidre de finestra,okenné sklo,salamin ng bintana
 home.doors_windows,window grill,شباك حديدي,,reixa de finestra,,rehas ng bintana
 home.electronics,charging cable,كابل شحن,ladekabel,cable de càrrega,,kable ng charger
-home.electronics,earbuds,سماعات أذن,øreplugger,,slúchadlá do uší,
+home.electronics,earbuds,سماعات أذن,ørepropper,,slúchadlá do uší,
 home.electronics,fitness tracker,متتبع اللياقة,treningsklokke,polsera d'activitat,fitness náramok,fitness tracker
 home.electronics,game controller,ذراع ألعاب,spillkontroller,comandament de joc,herný ovládač,game controller
 home.electronics,laptop bag,حقيبة لابتوب,,bossa de portàtil,taška na notebook,bag ng laptop
@@ -95,19 +95,19 @@ home.furniture,study table,طاولة دراسة,,taula d'estudi,,mesa sa pag-aa
 home.furniture,tv stand,حامل تلفاز,tv-benk,moble de televisor,TV stolík,lalagyan ng TV
 home.furniture,wooden chest,صندوق خشبي,trekiste,bagul de fusta,drevená truhlica,kahong kahoy
 home.garden_clean,bird feeder,مغذي طيور,fuglebrett,menjadora d'ocells,,
-home.garden_clean,cobweb,خيط العنكبوت,spindelvev,teranyina,,sapot ng gagamba
+home.garden_clean,cobweb,شبكة العنكبوت,spindelvev,teranyina,,sapot ng gagamba
 home.garden_clean,dust,غبار,støv,pols,prach,alikabok
 home.garden_clean,floor cleaner,منظف أرضيات,,netejador de terres,čistič podláh,panlinis ng sahig
 home.garden_clean,flower bed,حوض زهور,blomsterbed,parterre,,taniman ng bulaklak
 home.garden_clean,garbage bag,كيس قمامة,søppelpose,bossa d'escombraries,vrece na odpad,supot ng basura
 home.garden_clean,gardening gloves,قفازات البستنة,hagehansker,guants de jardiner,,guwantes sa paghahalaman
 home.garden_clean,mop bucket,دلو مسح,mopp-bøtte,galleda de fregar,vedro na mop,balde ng mop
-home.garden_clean,seedling,شتلة,frøplante,planter,,punla
+home.garden_clean,seedling,شتلة,frøplante,plantó,,punla
 home.garden_clean,spray bottle,زجاجة رش,sprayflaske,,,bote ng spray
-home.garden_clean,sprinkler,رشاش,vanningsanlegg,,,
+home.garden_clean,sprinkler,رشاش,vannspreder,,,
 home.garden_clean,sweeping,كنس,feiing,escombrar,,
 home.garden_clean,window cleaner,منظف زجاج,,,čistič okien,panlinis ng bintana
-home.house_rooms,dressing room,غرفة الملابس,garderobe,vestidor,šatňa,
+home.house_rooms,dressing room,غرفة الملابس,omkledningsrom,vestidor,šatňa,
 home.house_rooms,first floor,الطابق الأول,første etasje,primer pis,prvé poschodie,unang palapag
 home.house_rooms,ground floor,الطابق الأرضي,,planta baixa,prízemie,ibabang palapag
 home.house_rooms,home office,مكتب منزلي,hjemmekontor,despatx a casa,domáca kancelária,opisina sa bahay
@@ -124,18 +124,18 @@ home.kitchen,casserole dish,طبق كاسرول,ildfast form,greixonera,,
 home.kitchen,compost bin,حاوية سماد,,compostador,,
 home.kitchen,dish rack,حامل أطباق,,escorredor de plats,,lalagyan ng pinggan
 home.kitchen,espresso machine,آلة إسبريسو,espressomaskin,cafetera exprés,espresso kávovar,
-home.kitchen,kitchen counter,رخامية المطبخ,kjøkkenbenk,taulell de cuina,kuchynská linka,
+home.kitchen,kitchen counter,سطح عمل المطبخ,kjøkkenbenk,taulell de cuina,kuchynská linka,
 home.kitchen,kitchen timer,مؤقت المطبخ,,temporitzador de cuina,,timer sa kusina
 home.kitchen,measuring spoon,ملعقة قياس,,,,panukat na kutsara
 home.kitchen,muffin tin,قالب مافن,,motllo de magdalenes,forma na muffiny,
 home.kitchen,parchment paper,ورق زبدة,bakepapir,paper de forn,papier na pečenie,papel pang-hurno
 home.kitchen,pastry brush,فرشاة معجنات,,pinzell de cuina,,
 home.kitchen,pie dish,طبق فطيرة,pai-form,motlle de pastís,forma na koláč,
-home.kitchen,range hood,شفاط المطبخ,kjøkkenvifte,campana extractora,,hood sa kusina
-home.kitchen,roasting pan,صينية تحميص,steikepanne,safata de forn,,
+home.kitchen,range hood,شفاط المطبخ,kjøkkenhette,campana extractora,,hood sa kusina
+home.kitchen,roasting pan,صينية تحميص,langpanne,safata de forn,,
 home.kitchen,serving dish,طبق تقديم,serveringsfat,plat de servir,,
 home.kitchen,slotted spoon,ملعقة مثقبة,,cullera foradada,,
-home.kitchen,soup bowl,وعاء الحساء,,bol de sopa,tanier na polievku,mangkok ng sopas
+home.kitchen,soup bowl,وعاء الحساء,,bol de sopa,miska na polievku,mangkok ng sopas
 home.kitchen,spice rack,رف التوابل,krydderhylle,prestatge d'espècies,,lalagyan ng pampalasa
 home.kitchen,stand mixer,عجان كهربائي,,batedora de peu,,
 home.kitchen,storage container,وعاء تخزين,oppbevaringsboks,recipient d'emmagatzematge,,lalagyan
@@ -150,7 +150,7 @@ home.living,power outlet,مقبس كهربائي,stikkontakt,endoll,elektrická 
 home.living,recliner,كرسي استرخاء,hvilestol,,,
 home.living,sofa cover,غطاء أريكة,,funda de sofà,poťah na pohovku,takip ng sopa
 home.colors,lemon,ليموني,sitron,llimona,citrón,lemon
-home.colors,lilac,ليلكي,lilla,lila,lila,
+home.colors,lilac,ليلكي,syrinlilla,lila,lila,
 home.colors,magenta,أرجواني,magenta,magenta,,
 home.colors,khaki,كاكي,kaki,caqui,,
 home.colors,fuchsia,فوشيا,fuksia,fúcsia,,

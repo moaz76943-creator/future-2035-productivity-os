@@ -5,7 +5,7 @@ life.feelings,gloomy,ਉਦਾਸ,उदास,අඳුරු,huzuni,somber,som
 life.feelings,serene,ਸ਼ਾਂਤ,शान्त,ශාන්ත,tulivu,rustig,sereno
 life.feelings,uneasy,ਬੇਚੈਨ,अस्वस्थ,නොසන්සුන්,bila raha,ongemaklik,inquedo
 life.feelings,content,ਸੰਤੁਸ਼ਟ,सन्तुष्ट,සතුටුවූ,ridhika,tevrede,contento
-life.feelings,cynical,ਸ਼ੱਕੀ,शंकालु,,mwenye shaka,siniese,cínico
+life.feelings,cynical,ਸ਼ੱਕੀ,शंकालु,සැක සහිත,mwenye shaka,siniese,cínico
 life.feelings,envious,ਈਰਖਾਲੂ,ईर्ष्यालु,ඊර්ෂ්‍යා කරන,mwenye wivu,afgunstig,envexoso
 life.feelings,hopeful,ਆਸਵਾਨ,आशावादी,බලාපොරොත්තු සහිත,mwenye matumaini,hoopvol,esperanzado
 life.feelings,worried,ਚਿੰਤਤ,चिन्तित,කනස්සල්ලෙන් සිටින,mwenye wasiwasi,bekommerd,preocupado
@@ -17,7 +17,7 @@ life.feelings,relieved,ਰਾਹਤ ਮਿਲੀ,ढुक्क,සහනයට
 life.feelings,restless,ਬੇਚੈਨ,बेचैन,නොසන්සුන්,asiyetulia,rusteloos,inquieto
 life.feelings,tranquil,ਸ਼ਾਂਤ,शान्त,නිසල,tulivu,kalm,tranquilo
 life.feelings,irritable,ਚਿੜਚਿੜਾ,चिडचिडा,කෝපශීලී,mwenye hasira za haraka,prikkelbaar,irritable
-life.feelings,nostalgic,ਪੁਰਾਣੀਆਂ ਯਾਦਾਂ ਵਾਲਾ,नोस्टाल्जिक,,mwenye kumbukumbu za kale,nostalgies,nostálxico
+life.feelings,nostalgic,ਪੁਰਾਣੀਆਂ ਯਾਦਾਂ ਵਾਲਾ,नोस्टाल्जिक,අතීතය සිහිපත් කරන,mwenye kumbukumbu za kale,nostalgies,nostálxico
 life.feelings,overjoyed,ਬਹੁਤ ਖੁਸ਼,अति आनन्दित,අති සතුටින් සිටින,mwenye furaha kuu,dolgelukkig,moi feliz
 life.feelings,resentful,ਨਾਰਾਜ਼,रिसाएको,අමනාප,mwenye chuki,wrokkig,resentido
 life.feelings,bewildered,ਹੈਰਾਨ-ਪ੍ਰੇਸ਼ਾਨ,भ्रमित,ව්‍යාකූල,mwenye kuchanganyikiwa,verbaas,desconcertado
@@ -77,7 +77,7 @@ study.opposites,mandatory,ਲਾਜ਼ਮੀ,अनिवार्य,අනි�
 study.opposites,negligent,ਲਾਪਰਵਾਹ,लापरवाह,නොසැලකිලිමත්,mzembe,nalatig,neglixente
 study.opposites,objective,ਨਿਰਪੱਖ,वस्तुनिष्ठ,වාස්තවික,usioegemea upande,objektief,obxectivo
 study.opposites,permanent,ਸਥਾਈ,स्थायी,ස්ථිර,ya kudumu,permanent,permanente
-study.opposites,practical,ਵਿਹਾਰਕ,व्यावहारिक,ප්‍රායෝගික,vitendo,prakties,práctico
+study.opposites,practical,ਵਿਹਾਰਕ,व्यावहारिक,ප්‍රායෝගික,ya vitendo,prakties,práctico
 study.opposites,temporary,ਆਰਜ਼ੀ,अस्थायी,තාවකාලික,ya muda,tydelik,temporal
 study.opposites,autonomous,ਖੁਦਮੁਖਤਿਆਰ,स्वायत्त,ස්වාධීන,huru,outonoom,autónomo
 study.opposites,innovative,ਨਵੀਨਤਮ,अभिनव,නව්‍ය,bunifu,innoverend,innovador
@@ -193,7 +193,7 @@ life.family_traits,loyal,ਵਫ਼ਾਦਾਰ,निष्ठावान,ප�
 life.family_traits,gentle,ਕੋਮਲ,नम्र,මෘදු,mpole,sag,amábel
 life.family_traits,mature,ਪਰਿਪੱਕ,परिपक्व,පරිණත,aliyekomaa,volwasse,maduro
 life.family_traits,modest,ਨਿਮਰ,विनयशील,නිහතමානී,mnyenyekevu,beskeie,modesto
-life.family_traits,caring,ਦੇਖਭਾਲ ਕਰਨ ਵਾਲਾ,हेरचाह गर्ने,සැලකිලිමත්,mwenye kujali,omgee,coidadoso
+life.family_traits,caring,ਦੇਖਭਾਲ ਕਰਨ ਵਾਲਾ,हेरचाह गर्ने,සැලකිලිමත්,mwenye kujali,versorgend,coidadoso
 life.family_traits,reliable,ਭਰੋਸੇਯੋਗ,भरपर्दो,විශ්වාසදායක,wa kutegemewa,betroubaar,fiable
 life.family_traits,committed,ਪ੍ਰਤੀਬੱਧ,प्रतिबद्ध,කැපවුණු,aliyejitolea,toegewyd,comprometido
 life.family_traits,equitable,ਨਿਆਂਸੰਗਤ,समतामूलक,සාධාරණ,wa usawa,billik,equitativo

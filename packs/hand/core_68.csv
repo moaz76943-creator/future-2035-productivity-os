@@ -28,8 +28,8 @@ life.senses,heavy,berat,nặng,무거운,重い,ভারী,ثقيل,سنگین
 life.senses,warm,hangat,ấm,따뜻한,暖かい,উষ্ণ,دافئ,گرم,گرم,温暖的,อุ่น,топао
 life.senses,cool,sejuk,mát,시원한,涼しい,শীতল,بارد منعش,خنک,ٹھنڈا,凉爽的,เย็นสบาย,хладан
 life.senses,scent,bau harum,mùi hương,향기,香り,সুবাস,عطر,بوی خوش,خوشبو,香味,กลิ่นหอม,мирис
-life.senses,stench,bau busuk,mùi hôi thối,악취,悪臭,দুর্গন্ধ,عفن,بوی بد,بدبو,恶臭,กลิ่นเหม็น,смрад
-life.senses,tasteless,tawar,nhạt nhẽo,맛없는,味気ない,বিস্বাদ,بلا طعم,بی‌مزه,بے ذائقہ,无味的,จืดชืด,бљутав
+life.senses,stench,bau busuk,mùi hôi thối,악취,悪臭,দুর্গন্ধ,رائحة كريهة,بوی بد,بدبو,恶臭,กลิ่นเหม็น,смрад
+life.senses,tasteless,tawar,nhạt nhẽo,맛없는,味のない,বিস্বাদ,بلا طعم,بی‌مزه,بے ذائقہ,无味的,จืดชืด,бљутав
 life.senses,dull,kusam,xỉn,칙칙한,くすんだ,নিস্তেজ,باهت,کدر,پھیکا,暗淡的,หมองคล้ำ,пригушен
 life.senses,shine,berkilau,tỏa sáng,빛나다,輝く,জ্বলজ্বল করা,يلمع,درخشیدن,چمکنا,发光,ส่องแสง,сијати
 life.senses,light weight,ringan,nhẹ,가벼운,軽い,হালকা,خفيف,سبک,ہلکا,轻的,เบา,лаган
@@ -38,8 +38,8 @@ life.clothing,cloak,jubah,áo choàng,망토,マント,আলখাল্লা,
 life.clothing,coveralls,pakaian seragam kerja,quần áo bảo hộ,작업복,つなぎ,কভারঅল,بدلة عمل,لباس کار,کام کا لباس,连体工作服,ชุดช่าง,комбинезон
 life.clothing,dungarees,baju terusan denim,quần yếm,멜빵바지,オーバーオール,ডাঙ্গারি,بنطال بصدرية,لباس سرهمی,ڈنگری,背带裤,ชุดเอี๊ยม,панталоне на трегере
 life.clothing,overalls,pakaian kerja,quần yếm,작업용 멜빵바지,作業着,ওভারঅল,أفرول,سرهمی,اوور آل,工装裤,ชุดเอี๊ยม,радно одело
-life.clothing,headwear,pakaian kepala,đồ đội đầu,모자류,帽子類,মাথার পোশাক,أغطية الرأس,پوشش سر,سر کا لباس,头饰,เครื่องสวมศีรษะ,покривала за главу
-life.clothing,joggers,seluar jogger,quần jogger,조거 팬츠,ジョガーパンツ,জগার প্যান্ট,بنطال جوجر,شلوار جاگر,جوگر پتلون,束脚裤,กางเกงโจ๊กเกอร์,џогер панталоне
+life.clothing,headwear,pakaian kepala,đồ đội đầu,모자류,帽子類,মাথার পোশাক,أغطية الرأس,پوشش سر,سر کا لباس,头戴用品,เครื่องสวมศีรษะ,покривала за главу
+life.clothing,joggers,seluar jogger,quần jogger,조거 팬츠,ジョガーパンツ,জগার প্যান্ট,بنطال جوجر,شلوار جاگر,جوگر پتلون,束脚裤,กางเกงวอร์มขาจั๊ม,џогер панталоне
 life.clothing,kurta,kurta,áo kurta,쿠르타,クルタ,কুর্তা,كورتا,کورتا,کرتا,库尔塔,เสื้อกุรตา,курта
 life.clothing,saree,sari,áo sari,사리,サリー,শাড়ি,ساري,ساری,ساڑھی,纱丽,ส่าหรี,сари
 life.clothing,sarong,sarung,xà rông,사롱,サロン,লুঙ্গি,سارونج,ساررونگ,سارونگ,纱笼,ผ้าซิ่น,саронг
@@ -47,7 +47,7 @@ life.clothing,knitwear,pakaian rajut,đồ len đan,니트웨어,ニットウェ
 life.clothing,outerwear,pakaian luar,áo khoác ngoài,겉옷,アウター,বাইরের পোশাক,ملابس خارجية,لباس رویی,بیرونی لباس,外套,เสื้อผ้าชั้นนอก,горња одећа
 life.clothing,peacoat,kot pendek,áo khoác dạ ngắn,피코트,ピーコート,পি কোট,معطف قصير,پیکوت,پی کوٹ,海军呢大衣,เสื้อโค้ทสั้น,кратак капут
 life.clothing,pinafore,pinafor,váy yếm,핀아포어,ピナフォア,পিনাফোর,مريلة,پیش‌بند لباس,پناپھور,围裙裙,ชุดเอี๊ยมกระโปรง,прегача хаљина
-life.clothing,smock,baju kurung longgar,áo choàng rộng,스목,スモック,ঢিলা জামা,مريول,روپوش,سمک,罩衫,เสื้อคลุมหลวม,кецеља
+life.clothing,smock,pakaian longgar,áo choàng rộng,스목,スモック,ঢিলা জামা,مريول,روپوش,سمک,罩衫,เสื้อคลุมหลวม,кецеља
 life.clothing,stole,selendang,khăn choàng,숄,ストール,স্টোল,وشاح,شال,اسٹول,披肩,ผ้าพันคอยาว,штола
 life.clothing,track pants,seluar track,quần thể thao,트레이닝 바지,ジャージのズボン,ট্র্যাক প্যান্ট,بنطال رياضي,شلوار ورزشی,ٹریک پینٹ,运动裤,กางเกงวอร์ม,доњи део тренерке
 life.clothing,undershirt,baju dalam,áo lót,속옷 셔츠,アンダーシャツ,গেঞ্জি,فانيلة,زیرپوش,بنیان,背心,เสื้อกล้ามใน,поткошуља

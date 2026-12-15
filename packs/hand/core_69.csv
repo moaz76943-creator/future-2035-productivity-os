@@ -49,7 +49,7 @@ world.vehicles,jeep,Geländewagen,jeep,todoterreno,fuoristrada,jipe,terreinwagen
 world.transport_travel,journey,Reise,voyage,viaje,viaggio,viagem,reis,путешествие,podróż,yolculuk,подорож,cesta
 world.transport_travel,parking,Parkplatz,parking,aparcamiento,parcheggio,estacionamento,parkeerplaats,парковка,parking,otopark,парковка,parkoviště
 world.transport_travel,petrol pump,Zapfsäule,pompe à essence,surtidor,pompa di benzina,bomba de gasolina,benzinepomp,бензоколонка,dystrybutor paliwa,benzin pompası,бензоколонка,čerpadlo
-world.transport_travel,platform,Bahnsteig,quai,andén,binario,plataforma,perron,платформа,peron,peron,платформа,nástupiště
+world.transport_travel,platform,Bahnsteig,quai,andén,banchina,plataforma,perron,платформа,peron,peron,платформа,nástupiště
 world.vehicles,police car,Polizeiauto,voiture de police,coche de policía,auto della polizia,viatura policial,politieauto,полицейская машина,radiowóz,polis arabası,поліцейська машина,policejní auto
 world.transport_travel,road trip,Autoreise,road trip,viaje por carretera,viaggio in auto,viagem de carro,roadtrip,поездка на машине,wycieczka samochodowa,araba yolculuğu,подорож автомобілем,výlet autem
 world.vehicles,spare tire,Ersatzreifen,roue de secours,rueda de repuesto,ruota di scorta,pneu sobressalente,reservewiel,запасное колесо,koło zapasowe,stepne,запасне колесо,rezervní kolo
@@ -83,7 +83,7 @@ life.body_health,fatigue,Müdigkeit,fatigue,fatiga,affaticamento,fadiga,vermoeid
 life.body_health,flu,Grippe,grippe,gripe,influenza,gripe,griep,грипп,grypa,grip,грип,chřipka
 life.body_health,fracture,Knochenbruch,fracture,fractura,frattura,fratura,breuk,перелом,złamanie,kırık,перелом,zlomenina
 life.body_health,heart attack,Herzinfarkt,crise cardiaque,infarto,infarto,ataque cardíaco,hartaanval,инфаркт,zawał serca,kalp krizi,інфаркт,srdeční infarkt
-life.medical,herbal medicine,Heilkräuter,phytothérapie,medicina herbal,fitoterapia,fitoterapia,kruidengeneeskunde,фитотерапия,ziołolecznictwo,bitkisel tedavi,фітотерапія,bylinná léčba
+life.medical,herbal medicine,pflanzliche Medizin,phytothérapie,medicina herbal,fitoterapia,fitoterapia,kruidengeneeskunde,фитотерапия,ziołolecznictwo,bitkisel tedavi,фітотерапія,bylinná léčba
 life.body_health,infection,Infektion,infection,infección,infezione,infecção,infectie,инфекция,infekcja,enfeksiyon,інфекція,infekce
 life.body_health,inflammation,Entzündung,inflammation,inflamación,infiammazione,inflamação,ontsteking,воспаление,stan zapalny,iltihap,запалення,zánět
 life.body_health,insomnia,Schlaflosigkeit,insomnie,insomnio,insonnia,insônia,slapeloosheid,бессонница,bezsenność,uykusuzluk,безсоння,nespavost

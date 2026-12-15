@@ -9,7 +9,7 @@ world.city_directions,highway,lebuh raya,đường cao tốc,고속도로,高速
 world.buildings_places,cemetery,tanah perkuburan,nghĩa trang,묘지,墓地,কবরস্থান,مقبرة,قبرستان,قبرستان,墓地,สุสาน,гробље
 world.buildings_places,warehouse,gudang,nhà kho,창고,倉庫,গুদাম,مستودع,انبار,گودام,仓库,โกดัง,магацин
 world.buildings_places,skyscraper,pencakar langit,nhà chọc trời,고층 빌딩,高層ビル,আকাশচুম্বী ভবন,ناطحة سحاب,آسمان‌خراش,فلک بوس عمارت,摩天大楼,ตึกระฟ้า,облакодер
-world.city_directions,roundabout,bulatan,bùng binh,로터리,ロータリー,গোলচত্বর,دوار,میدان,چکر,环岛,วงเวียน,кружни ток
+world.city_directions,roundabout,bulatan,bùng binh,로터리,ロータリー,গোলচত্বর,دوار,میدان,گول چکر,环岛,วงเวียน,кружни ток
 world.city_directions,bus stop,perhentian bas,trạm xe buýt,버스 정류장,バス停,বাস স্টপ,موقف حافلات,ایستگاه اتوبوس,بس اسٹاپ,公交车站,ป้ายรถเมล์,аутобуско стајалиште
 world.buildings_places,town hall,dewan bandar raya,tòa thị chính,시청,市役所,টাউন হল,مبنى البلدية,شهرداری,ٹاؤن ہال,市政厅,ศาลากลาง,градска већница
 world.city_directions,main road,jalan utama,đường chính,큰길,大通り,প্রধান সড়ক,الطريق الرئيسي,جاده اصلی,مرکزی سڑک,主干道,ถนนสายหลัก,главна улица
@@ -35,7 +35,7 @@ world.vehicles,fire truck,trak bomba,xe cứu hỏa,소방차,消防車,ফা�
 world.vehicles,police car,kereta polis,xe cảnh sát,경찰차,パトカー,পুলিশের গাড়ি,سيارة شرطة,ماشین پلیس,پولیس کی گاڑی,警车,รถตำรวจ,полицијски аутомобил
 world.vehicles,spare tire,tayar ganti,lốp dự phòng,스페어타이어,スペアタイヤ,অতিরিক্ত টায়ার,إطار احتياطي,لاستیک زاپاس,فالتو ٹائر,备胎,ยางอะไหล่,резервна гума
 world.transport_travel,traffic jam,kesesakan lalu lintas,tắc đường,교통 체증,渋滞,যানজট,ازدحام مروري,ترافیک,ٹریفک جام,交通堵塞,รถติด,саобраћајна гужва
-world.vehicles,electric car,kereta elektrik,xe điện,전기차,電気自動車,বৈদ্যুতিক গাড়ি,سيارة كهربائية,خودروی برقی,برقی گاڑی,电动汽车,รถยนต์ไฟฟ้า,електрични аутомобил
+world.vehicles,electric car,kereta elektrik,xe ô tô điện,전기차,電気自動車,বৈদ্যুতিক গাড়ি,سيارة كهربائية,خودروی برقی,برقی گاڑی,电动汽车,รถยนต์ไฟฟ้า,електрични аутомобил
 world.vehicles,excavator,jengkaut,máy xúc,굴착기,ショベルカー,এক্সক্যাভেটর,حفارة,بیل مکانیکی,کھدائی مشین,挖掘机,รถขุด,багер
 world.nature_weather,dew,embun,sương,이슬,露,শিশির,ندى,شبنم,اوس,露水,น้ำค้าง,роса
 world.nature_weather,hail,hujan batu,mưa đá,우박,雹,শিলাবৃষ্টি,برد,تگرگ,اولے,冰雹,ลูกเห็บ,град
@@ -49,7 +49,7 @@ world.nature_weather,heatwave,gelombang haba,đợt nắng nóng,폭염,熱波,�
 world.nature_weather,forecast,ramalan cuaca,dự báo thời tiết,일기예보,天気予報,আবহাওয়ার পূর্বাভাস,توقعات الطقس,پیش‌بینی هوا,موسم کی پیشگوئی,天气预报,พยากรณ์อากาศ,временска прогноза
 world.nature_weather,sandstorm,ribut pasir,bão cát,모래폭풍,砂嵐,বালুঝড়,عاصفة رملية,طوفان شن,ریت کا طوفان,沙尘暴,พายุทราย,пешчана олуја
 world.environment,air pollution,pencemaran udara,ô nhiễm không khí,대기오염,大気汚染,বায়ুদূষণ,تلوث الهواء,آلودگی هوا,فضائی آلودگی,空气污染,มลพิษทางอากาศ,загађење ваздуха
-world.environment,global warming,pemanasan global,nóng lên toàn cầu,지구 온난화,地球温暖化,বৈশ্বিক উষ্ণতা,الاحتباس الحراري,گرمایش جهانی,عالمی حدت,全球变暖,ภาวะโลกร้อน,глобално загревање
+world.environment,global warming,pemanasan global,nóng lên toàn cầu,지구 온난화,地球温暖化,বৈশ্বিক উষ্ণায়ন,الاحتباس الحراري,گرمایش جهانی,عالمی حدت,全球变暖,ภาวะโลกร้อน,глобално загревање
 world.environment,renewable energy,tenaga boleh baharu,năng lượng tái tạo,재생 에너지,再生可能エネルギー,নবায়নযোগ্য শক্তি,طاقة متجددة,انرژی تجدیدپذیر,قابل تجدید توانائی,可再生能源,พลังงานหมุนเวียน,обновљива енергија
 world.environment,national park,taman negara,vườn quốc gia,국립공원,国立公園,জাতীয় উদ্যান,حديقة وطنية,پارک ملی,قومی پارک,国家公园,อุทยานแห่งชาติ,национални парк
 world.environment,noise pollution,pencemaran bunyi,ô nhiễm tiếng ồn,소음 공해,騒音公害,শব্দদূষণ,تلوث ضوضائي,آلودگی صوتی,شور کی آلودگی,噪音污染,มลพิษทางเสียง,загађење буком

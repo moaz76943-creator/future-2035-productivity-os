@@ -17,7 +17,7 @@ common.objects,sandal,صندل,sandala,szandál,sandaal,sandalia,sandaal,sandaly
 common.objects,jar,مرطبان,staklenka,befőttesüveg,purk,tarro,pot,garapon,krukke,pohár,poto,krukka,,,банка,
 common.objects,barrel,برميل,bačva,hordó,vaat,barril,vat,bariles,tønne,sud,upela,tunna,çəllək,,бөшке,pipa
 common.objects,axe,فأس,sjekira,fejsze,kirves,machada,byl,palakol,øks,sekera,aizkora,öxi,balta,bolta,балта,shoka
-common.objects,tent,خيمة,šator,sátor,telk,tenda,tent,tolda,telt,stan,denda,tjald,çadır,chodir,шатыр,hema
+common.objects,tent,خيمة,šator,sátor,telk,tenda,tent,tolda,telt,stan,kanpadenda,tjald,çadır,chodir,шатыр,hema
 common.objects,picnic,نزهة,piknik,piknik,piknik,picnic,piekniek,piknik,piknik,piknik,piknik,lautarferð,piknik,piknik,пикник,pikniki
 common.objects,festival,مهرجان,festival,fesztivál,festival,festival,fees,pista,festival,festival,jaialdia,hátíð,festival,festival,фестиваль,tamasha
 common.objects,fountain,نافورة,fontana,szökőkút,purskkaev,fonte,fontein,bukal,fontene,fontána,iturria,gosbrunnur,fəvvarə,favvora,субұрқақ,chemchemi
@@ -25,9 +25,9 @@ common.objects,ash,رماد,pepeo,hamu,tuhk,cinza,as,abo,aske,popol,errauts,aska
 common.objects,mud,طين,blato,sár,muda,lama,modder,putik,gjørme,blato,lokatza,leðja,palçıq,loy,лай,matope
 common.objects,meadow,مرج,livada,rét,aas,prado,weiland,parang,eng,lúka,belardia,engi,çəmən,,шалғын,malisho
 common.objects,bean,فاصولياء,grah,bab,uba,faba,boontjie,bitsuwelas,bønne,fazuľa,baba,baun,lobya,loviya,,maharagwe
-common.objects,pea,بازلاء,grašak,borsó,hernes,chícharo,ertjie,gisantes,ert,hrach,ilarra,,noxud,no'xat,ноқат,njegere
+common.objects,pea,بازلاء,grašak,borsó,hernes,chícharo,ertjie,gisantes,ert,hrach,ilarra,,yaşıl noxud,ko'k no'xat,бұршақ,njegere
 common.objects,snail,حلزون,puž,csiga,tigu,caracol,slak,suso,snegle,slimák,barraskiloa,snigill,ilbiz,shilliqurt,ұлу,konokono
-common.verbs,yawn,تثاؤب,zijevati,ásít,haigutama,bocexar,gaap,humikab,gjespe,zívať,,geispa,əsnəmək,esnamoq,есінеу,
+common.verbs,yawn,يتثاءب,zijevati,ásít,haigutama,bocexar,gaap,humikab,gjespe,zívať,,geispa,əsnəmək,esnamoq,есінеу,
 common.verbs,fold,يطوي,saviti,hajtogat,voltima,dobrar,vou,tiklupin,brette,skladať,tolestatu,,qatlamaq,buklamoq,бүктеу,kunja
 common.verbs,dig,يحفر,kopati,ás,kaevama,cavar,grawe,maghukay,,kopať,zulatu,grafa,qazmaq,qazimoq,қазу,chimba
 common.verbs,borrow,يستعير,posuditi,kölcsönvesz,laenama,,leen,manghiram,låne,požičať si,,,borc almaq,qarz olmoq,қарызға алу,kuazima
@@ -35,14 +35,14 @@ common.verbs,lend,يعير,,kölcsönad,laenutama,emprestar,uitleen,magpahiram,l
 common.ideas,fear,خوف,strah,félelem,hirm,medo,vrees,takot,frykt,strach,beldurra,ótti,qorxu,qo'rquv,қорқыныш,hofu
 common.verbs,forgive,يسامح,oprostiti,megbocsát,andestama,perdoar,vergewe,magpatawad,tilgi,odpustiť,barkatu,fyrirgefa,bağışlamaq,kechirmoq,кешіру,samehe
 common.verbs,refuse,يرفض,odbiti,visszautasít,keelduma,rexeitar,weier,tumanggi,nekte,odmietnuť,ukatu,neita,imtina etmək,rad etmoq,бас тарту,kataa
-common.verbs,accept,يقبل,prihvatiti,elfogad,nõustuma,aceptar,aanvaar,tumanggap,akseptere,prijať,onartu,samþykkja,qəbul etmək,qabul qilmoq,қабылдау,kubali
+common.verbs,accept,يقبل,prihvatiti,elfogad,vastu võtma,aceptar,aanvaar,tumanggap,akseptere,prijať,onartu,samþykkja,qəbul etmək,qabul qilmoq,қабылдау,kubali
 common.verbs,allow,يسمح,dopustiti,megenged,lubama,permitir,toelaat,payagan,tillate,dovoliť,baimendu,leyfa,icazə vermək,ruxsat bermoq,рұқсат беру,ruhusu
 common.verbs,increase,يزيد,povećati,növel,suurendama,aumentar,vermeerder,dagdagan,øke,zvýšiť,handitu,auka,artırmaq,oshirmoq,арттыру,ongeza
 common.verbs,decrease,ينقص,smanjiti,csökkent,vähendama,diminuír,verminder,bawasan,redusere,znížiť,murriztu,minnka,azaltmaq,kamaytirmoq,азайту,punguza
 common.verbs,burn,يحترق,gorjeti,ég,põlema,arder,brand,masunog,brenne,horieť,erre,brenna,yanmaq,yonmoq,жану,ungua
-common.verbs,melt,يذوب,topiti se,olvad,sulama,derreterse,smelt,matunaw,smelte,topiť sa,urtu,bráðna,əriməq,erimoq,еру,yeyuka
+common.verbs,melt,يذوب,topiti se,olvad,sulama,derreterse,smelt,matunaw,smelte,topiť sa,urtu,bráðna,ərimək,erimoq,еру,yeyuka
 common.verbs,freeze,يتجمد,smrznuti se,megfagy,külmuma,conxelarse,vries,,fryse,zamrznúť,izoztu,frjósa,donmaq,muzlamoq,,ganda
-common.verbs,float,يطفو,plutati,úszik,ujuma,flotar,dryf,lumutang,flyte,plávať,flotatu,fljóta,üzmək,suzmoq,жүзу,elea
+common.verbs,float,يطفو,plutati,lebeg,vee peal püsima,flotar,dryf,lumutang,flyte,vznášať sa,flotatu,fljóta,suyun üzündə qalmaq,qalqimoq,қалқу,elea
 common.verbs,continue,يستمر,nastaviti,folytat,jätkama,continuar,voortgaan,magpatuloy,fortsette,pokračovať,jarraitu,halda áfram,davam etmək,davom etmoq,жалғастыру,endelea
 common.qualities,cruel,قاسٍ,okrutan,kegyetlen,julm,,wreed,malupit,grusom,krutý,krudela,grimmur,qəddar,shafqatsiz,қатыгез,katili
 common.qualities,weak,ضعيف,slab,gyenge,nõrk,débil,swak,mahina,svak,slabý,ahula,veikur,zəif,zaif,әлсіз,dhaifu

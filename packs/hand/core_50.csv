@@ -5,7 +5,7 @@ life.feelings,gloomy,goibeltsua,阴郁的,sumoran,гунигтай,кабаты�
 life.feelings,serene,lasaia,宁静的,spokojan,тайван,токтоо,payapa
 life.feelings,uneasy,ezinegona,不安的,nelagodan,эвгүй,тынчсыз,di mapakali
 life.feelings,content,kontent,满足的,zadovoljan,сэтгэл хангалуун,ыраазы,kuntento
-life.feelings,cynical,zinikoa,愤世嫉俗的,ciničan,,шектүү,mapangutya
+life.feelings,cynical,zinikoa,愤世嫉俗的,ciničan,үл итгэсэн,шектүү,mapangutya
 life.feelings,envious,inbiditsua,嫉妒的,zavidan,атаа хорсолтой,кызгангыч,naiinggit
 life.feelings,hopeful,itxaropentsua,充满希望的,nadan,найдвартай,үмүттүү,umaasa
 life.feelings,worried,kezkatua,担心的,zabrinut,санаа зовсон,тынчсызданган,nag-aalala
@@ -68,7 +68,7 @@ study.opposites,explicit,esplizitua,明确的,izričit,тодорхой,ачык
 study.opposites,flexible,malgua,灵活的,fleksibilan,уян хатан,ийкемдүү,nababaluktot
 study.opposites,optional,aukerakoa,可选的,neobavezan,сонголттой,милдеттүү эмес,opsyonal
 study.opposites,thorough,sakona,彻底的,temeljit,нарийвчлалтай,терең,masinsinan
-study.opposites,ambiguous,anbiguoa,含糊的,dvosmislen,,эки маанилүү,malabo
+study.opposites,ambiguous,anbiguoa,含糊的,dvosmislen,хоёр утгатай,эки маанилүү,malabo
 study.opposites,authentic,benetakoa,真实的,autentičan,жинхэнэ,чыныгы,tunay
 study.opposites,competent,gaitua,称职的,kompetentan,чадварлаг,компетенттүү,may kakayahan
 study.opposites,dependent,mendekoa,依赖的,zavisan,хараат,көз каранды,umaasa
@@ -109,7 +109,7 @@ study.opposites,light,arina,轻的,lagan,хөнгөн,жеңил,magaan
 study.opposites,quiet,isila,安静的,tih,чимээгүй,тынч,tahimik
 study.opposites,sweet,gozoa,甜的,sladak,чихэрлэг,таттуу,matamis
 study.opposites,young,gaztea,年轻的,mlad,залуу,жаш,bata
-study.adjectives,free,librea,免费的,besplatan,үнэгүй,акысыз,libre
+study.adjectives,free,doakoa,免费的,besplatan,үнэгүй,акысыз,libre
 study.adjectives,clear,argia,清楚的,jasan,тодорхой,ачык,malinaw
 study.adjectives,messy,nahasia,凌乱的,neuredan,замбараагүй,баш-аламан,magulo
 study.adjectives,active,aktiboa,活跃的,aktivan,идэвхтэй,активдүү,aktibo
@@ -133,7 +133,7 @@ study.adjectives,common,ohikoa,常见的,uobičajen,нийтлэг,кеңири 
 study.adjectives,normal,normala,正常的,normalan,хэвийн,кадимки,normal
 study.adjectives,popular,ezaguna,受欢迎的,popularan,алдартай,популярдуу,sikat
 study.adjectives,special,berezia,特别的,poseban,онцгой,өзгөчө,espesyal
-study.adjectives,strange,bitxia,奇怪的,čudan,хачин,,kakaiba
+study.adjectives,strange,bitxia,奇怪的,čudan,хачин,таң калыштуу,kakaiba
 study.adjectives,possible,posiblea,可能的,moguć,боломжтой,мүмкүн,posible
 study.adjectives,adaptable,egokitzailea,适应性强的,prilagodljiv,дасан зохицох,ыңгайлашуучу,madaling umangkop
 study.adjectives,accountable,erantzulea,负责的,odgovoran,хариуцлагатай,жооптуу,may pananagutan
@@ -145,7 +145,7 @@ study.adjectives,resilient,erresistentea,有韧性的,otporan,тэсвэр ха�
 study.adjectives,collaborative,lankidetzakoa,协作的,kolaborativan,хамтарсан,кызматташтыкчыл,mapagtulungan
 study.adjectives,conscientious,kontzientzia handikoa,认真负责的,savjestan,шударга,абийирдүү,masinop
 life.family_traits,candid,zintzoa,坦率的,iskren,шулуун,ачык,prangka
-life.family_traits,devoted,,忠诚的,posvećen,чин үнэнч,берилген,tapat
+life.family_traits,devoted,eskainia,忠诚的,posvećen,чин үнэнч,берилген,tapat
 life.family_traits,dutiful,betebeharrekoa,尽职的,savjestan,үүргээ ухамсарласан,милдетин сезген,masunurin
 life.family_traits,earnest,zintzoa,认真的,ozbiljan,чин сэтгэлтэй,олуттуу,taimtim
 life.family_traits,sincere,zintzoa,真诚的,iskren,чин сэтгэлийн,чын жүрөктөн,taos-puso
