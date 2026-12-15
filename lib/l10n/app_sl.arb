@@ -785,7 +785,7 @@
   "backupReadFailed": "Izbrane datoteke ni bilo mogoče prebrati.",
   "backupRestoreFailed": "Obnovitev ni uspela. Nič ni bilo spremenjeno.",
   "backupShareSubject": "Šifrirana varnostna kopija Deep Focus",
-  "repeatSummaryEveryN": "{unit, select, day{{count, plural, =1{Vsak dan} one{Vsakih {count} dni} two{Vsaka {count} dneva} few{Vsake {count} dni} other{Vsakih {count} dni}}} week{{count, plural, =1{Vsak teden} one{Vsakih {count} tednov} two{Vsaka {count} tedna} few{Vsake {count} tedne} other{Vsakih {count} tednov}}} month{{count, plural, =1{Vsak mesec} one{Vsakih {count} mesecev} two{Vsaka {count} meseca} few{Vsake {count} mesece} other{Vsakih {count} mesecev}}} other{{count, plural, =1{Vsako leto} one{Vsakih {count} let} two{Vsaki {count} leti} few{Vsaka {count} leta} other{Vsakih {count} let}}}}",
+  "repeatSummaryEveryN": "{unit, select, day{{count, plural, one{Vsakih {count} dni} two{Vsaka {count} dneva} few{Vsake {count} dni} other{Vsakih {count} dni}}} week{{count, plural, one{Vsakih {count} tednov} two{Vsaka {count} tedna} few{Vsake {count} tedne} other{Vsakih {count} tednov}}} month{{count, plural, one{Vsakih {count} mesecev} two{Vsaka {count} meseca} few{Vsake {count} mesece} other{Vsakih {count} mesecev}}} other{{count, plural, one{Vsakih {count} let} two{Vsaki {count} leti} few{Vsaka {count} leta} other{Vsakih {count} let}}}}",
   "repeatOnWeekdays": "ob {days}",
   "repeatEndsLabel": "Konec",
   "repeatEndsAfter": "Po določenem številu ponovitev",

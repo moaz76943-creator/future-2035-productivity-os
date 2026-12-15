@@ -785,7 +785,7 @@
   "backupReadFailed": "Не удалось прочитать выбранный файл.",
   "backupRestoreFailed": "Не удалось восстановить. Ничего не изменилось.",
   "backupShareSubject": "Зашифрованная резервная копия Deep Focus",
-  "repeatSummaryEveryN": "{unit, select, day{{count, plural, =1{Каждый день} one{Каждые {count} день} few{Каждые {count} дня} many{Каждые {count} дней} other{Каждые {count} дня}}} week{{count, plural, =1{Каждую неделю} one{Каждые {count} неделю} few{Каждые {count} недели} many{Каждые {count} недель} other{Каждые {count} недели}}} month{{count, plural, =1{Каждый месяц} one{Каждые {count} месяц} few{Каждые {count} месяца} many{Каждые {count} месяцев} other{Каждые {count} месяца}}} other{{count, plural, =1{Каждый год} one{Каждые {count} год} few{Каждые {count} года} many{Каждые {count} лет} other{Каждые {count} года}}}}",
+  "repeatSummaryEveryN": "{unit, select, day{{count, plural, one{Каждые {count} день} few{Каждые {count} дня} many{Каждые {count} дней} other{Каждые {count} дня}}} week{{count, plural, one{Каждые {count} неделю} few{Каждые {count} недели} many{Каждые {count} недель} other{Каждые {count} недели}}} month{{count, plural, one{Каждые {count} месяц} few{Каждые {count} месяца} many{Каждые {count} месяцев} other{Каждые {count} месяца}}} other{{count, plural, one{Каждые {count} год} few{Каждые {count} года} many{Каждые {count} лет} other{Каждые {count} года}}}}",
   "repeatOnWeekdays": "по дням: {days}",
   "repeatEndsLabel": "Окончание",
   "repeatEndsAfter": "После заданного числа повторов",
