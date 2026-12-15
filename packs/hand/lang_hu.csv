@@ -1413,7 +1413,7 @@ world.farm_pets,cat,macska
 world.farm_pets,dog,kutya
 world.farm_pets,horse,ló
 world.farm_pets,donkey,szamár
-world.farm_pets,cow farm,szarvasmarha
+world.farm_pets,cow farm,tehén
 world.farm_pets,buffalo,bivaly
 world.farm_pets,goat farm,házi kecske
 world.farm_pets,sheep farm,birka
@@ -1436,7 +1436,7 @@ world.birds_insects,bird,madár
 world.birds_insects,eagle,sas
 world.birds_insects,owl,bagoly
 world.birds_insects,sparrow,veréb
-world.birds_insects,crow,holló
+world.birds_insects,crow,varjú
 world.birds_insects,falcon,sólyom
 world.birds_insects,peacock,páva
 world.birds_insects,swan,hattyú
@@ -1456,7 +1456,7 @@ world.birds_insects,wing,szárny
 world.birds_insects,nest,fészek
 world.birds_insects,feather,toll
 world.birds_insects,beehive,méhkas
-world.sea_life,fish,halfaj
+world.sea_life,fish,hal
 world.sea_life,whale,bálna
 world.sea_life,dolphin,delfin
 world.sea_life,shark,cápa
@@ -1597,7 +1597,7 @@ life.produce,green chili,zöld chili
 life.spices_grains,oil,olaj
 life.spices_grains,salt,só
 life.spices_grains,black pepper,fekete bors
-life.spices_grains,cumin,kömény
+life.spices_grains,cumin,római kömény
 life.spices_grains,turmeric,kurkuma
 life.spices_grains,cinnamon,fahéj
 life.spices_grains,cardamom,kardamom
@@ -1730,7 +1730,7 @@ life.meat_fish,fishbone,halszálka
 life.meat_fish,egg,tyúktojás
 life.restaurant,waitress,pincérnő
 life.restaurant,buffet,svédasztal
-life.restaurant,fast food,gyorsétterem
+life.restaurant,fast food,gyorsétel
 life.restaurant,café,kávézó
 life.restaurant,canteen,menza
 life.restaurant,sweet dish,édes étel
