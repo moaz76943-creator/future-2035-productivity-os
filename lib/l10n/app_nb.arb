@@ -1086,7 +1086,7 @@
   "shortcutReview": "Repeter kort",
   "shortcutSounds": "Naturlyder",
   "myDayTitle": "Start dagen min",
-  "myDayHint": "Dagen din på et blunk, så fokus med ett trykk",
+  "myDayHint": "Dagen din med ett blikk, så fokus med ett trykk",
   "myDayTasks": "{count, plural, =0{Ingen oppgaver i dag} =1{1 oppgave i dag} other{{count} oppgaver i dag}}",
   "myDayNoEvents": "Ingen flere hendelser i dag",
   "myDayNextEvent": "Neste: {title} kl. {time}",

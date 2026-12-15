@@ -1113,7 +1113,7 @@
   "studyWeekTitle": "A túa semana",
   "studyWeekCards": "{count, plural, =0{Ningunha tarxeta respondida en 7 días} =1{1 tarxeta respondida en 7 días} other{{count} tarxetas respondidas en 7 días}}",
   "studyWeekFocus": "{duration} de concentración en 7 días",
-  "studyStreakLine": "Racha: {current} · Mellor: {best}",
+  "studyStreakLine": "Serie: {current} · Mellor: {best}",
   "studyGoalTitle": "Obxectivo diario (tarxetas)",
   "studyGoalOff": "Desactivado",
   "focusDndTitle": "Non molestar mentres te concentras",
