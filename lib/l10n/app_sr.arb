@@ -684,7 +684,7 @@
   "goalsTaskOpen": "Још није завршено",
   "goalsTaskLinked": "Задатак је повезан",
   "goalsTaskUnlinked": "Веза са задатком је раскинута",
-  "goalsFromTasks": "Укључује {count, plural, one{{count} завршени повезани задатак} few{{count} завршена повезана задатка} other{{count} завршених повезаних задатака}} у овом периоду",
+  "goalsFromTasks": "Укључује {count, plural, one{{count} завршен повезани задатак} few{{count} завршена повезана задатка} other{{count} завршених повезаних задатака}} у овом периоду",
   "goalsHistoryAllTime": "Уноси из ранијих периода остају овде, али се рачунају само за свој период.",
   "habitsTodaySummary": "Данас обављено {done} од {total}",
   "habitsNothingToday": "За данас нема заказаних навика",

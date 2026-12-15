@@ -728,7 +728,7 @@
   "notesChecklistProgress": "Выполнено: {done} из {total}",
   "notesUpdatedAt": "{day} · {time}",
   "notesFormatting": "Форматирование",
-  "notesWrite": "Текст",
+  "notesWrite": "Писать",
   "notesPreviewEmpty": "Пока нечего просматривать.",
   "notesBacklinksEmpty": "Другие заметки пока не ссылаются на эту. Ссылайтесь на неё так: [[{title}]].",
   "notesBacklinksNeedTitle": "Дайте заметке название, чтобы другие заметки могли на неё ссылаться.",
