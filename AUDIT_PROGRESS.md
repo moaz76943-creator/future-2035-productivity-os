@@ -640,3 +640,7 @@ Resume at b3 chunk 2. No native speaker has reviewed these words.
 ## Batch 89 · Start packs/hand meaning review
 
 Reviewed the first 50 pending packs/hand chunks (4,896 rows) and corrected 66 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 90 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,249 rows) and corrected 40 strings. Verified all 71 locales. No native speaker has reviewed these words.
