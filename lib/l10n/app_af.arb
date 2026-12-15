@@ -829,7 +829,7 @@
   "trashEmptyBody": "{count, plural, =1{1 item sal permanent uitgevee word.} other{{count} items sal permanent uitgevee word.}}",
   "trashRestored": "Teruggestel",
   "trashPurged": "Permanent uitgevee",
-  "trashDeletedOn": "Uitgevee {date}",
+  "trashDeletedOn": "Uitgevee op {date}",
   "trashCount": "{count, plural, =1{1 item} other{{count} items}}",
   "flashcardsReadAloud": "Lees hardop",
   "flashcardsTtsUnavailable": "Teks-na-spraak is nie op hierdie toestel beskikbaar nie.",

@@ -648,7 +648,7 @@
   "flashcardsReadyCount": "{count, plural, =0{没有可学习的卡片} other{{count} 张卡片可学习}}",
   "flashcardsByRating": "按评分",
   "flashcardsDeckNotFound": "此卡组已不可用。",
-  "focusSessionDeleted": "记录已删除",
+  "focusSessionDeleted": "专注记录已删除",
   "focusDeleteConfirm": "从历史记录中删除此次专注？其时长将不再计入你的目标。",
   "focusUnlinkTask": "移除关联任务",
   "focusNoteHint": "你做了什么？",

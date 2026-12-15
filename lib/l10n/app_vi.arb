@@ -730,7 +730,7 @@
   "notesFormatting": "Định dạng",
   "notesWrite": "Viết",
   "notesPreviewEmpty": "Chưa có gì để xem trước.",
-  "notesBacklinksEmpty": "Chưa có ghi chú nào liên kết đến đây. Liên kết đến ghi chú này bằng [[{title}]].",
+  "notesBacklinksEmpty": "Chưa có ghi chú nào khác liên kết đến đây. Liên kết đến ghi chú này bằng [[{title}]].",
   "notesBacklinksNeedTitle": "Đặt tiêu đề cho ghi chú này để các ghi chú khác có thể liên kết đến.",
   "notesLinkedTasksEmpty": "Chưa có việc nào liên kết với ghi chú này.",
   "notesLinkMissing": "Chưa có ghi chú nào tên \"{title}\".",
