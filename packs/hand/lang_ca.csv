@@ -795,7 +795,7 @@ study.documents,envelope,sobre
 study.documents,stamp,segell
 study.documents,copy,còpia
 study.documents,original,original
-study.documents,application form,sol·licitud
+study.documents,application form,formulari de sol·licitud
 study.documents,address,adreça
 study.documents,year of birth,any de naixement
 study.documents,name,nom
@@ -942,7 +942,7 @@ study.calendar,second,segon
 study.calendar,noon,migdia
 study.calendar,midnight,mitjanit
 study.calendar,calendar,calendari
-study.calendar,day of the month,data
+study.calendar,day of the month,dia del mes
 study.calendar,holiday,festiu
 study.calendar,Ramadan,Ramadà
 study.calendar,Eid,Eid
@@ -1276,7 +1276,7 @@ world.workplace_tools,eraser,goma d'esborrar
 world.workplace_tools,marker,retolador
 world.workplace_tools,notepad,bloc de notes
 world.workplace_tools,calculator,calculadora
-world.workplace_tools,whiteboard,pissarra
+world.workplace_tools,whiteboard,pissarra blanca
 world.workplace_tools,projector,projector
 world.workplace_tools,photocopier,fotocopiadora
 world.workplace_tools,paper clip,clip
@@ -1287,7 +1287,7 @@ world.workplace_tools,uniform,uniforme
 world.workplace_tools,badge,insígnia
 world.workplace_tools,forklift,carretó elevador
 world.workplace_tools,crane,grua
-world.workplace_tools,bulldozer,excavadora
+world.workplace_tools,bulldozer,buldòzer
 world.workplace_tools,wheelbarrow,carretó
 world.workplace_tools,workbench,banc de treball
 world.safety,danger,perill
@@ -1413,7 +1413,7 @@ world.farm_pets,cat,gat
 world.farm_pets,dog,gos
 world.farm_pets,horse,cavall
 world.farm_pets,donkey,ase
-world.farm_pets,cow farm,bestiar boví
+world.farm_pets,cow farm,vaca domèstica
 world.farm_pets,buffalo,búfal
 world.farm_pets,goat farm,cabra domèstica
 world.farm_pets,sheep farm,ovella domèstica
@@ -1456,7 +1456,7 @@ world.birds_insects,wing,ala
 world.birds_insects,nest,niu
 world.birds_insects,feather,ploma
 world.birds_insects,beehive,rusc
-world.sea_life,fish,espècie de peix
+world.sea_life,fish,peix
 world.sea_life,whale,balena
 world.sea_life,dolphin,dofí
 world.sea_life,shark,tauró
@@ -1464,11 +1464,11 @@ world.sea_life,octopus,pop
 world.sea_life,jellyfish,medusa
 world.sea_life,starfish,estrella de mar
 world.sea_life,seahorse,cavallet de mar
-world.sea_life,crab animal,crustaci
+world.sea_life,crab animal,cranc
 world.sea_life,lobster,llamàntol
 world.sea_life,seal,foca
 world.sea_life,turtle sea,tortuga marina
-world.sea_life,clam,musclo
+world.sea_life,clam,cloïssa
 world.sea_life,seaweed,alga
 world.sea_life,fin,aleta
 world.sea_life,scales,escates
@@ -1501,7 +1501,7 @@ life.relationships,girl,noia
 life.relationships,baby,nadó
 life.relationships,child,infant
 life.relationships,adult,adult
-life.relationships,elder,gran
+life.relationships,elder,persona gran
 life.relationships,people,gent
 life.relationships,person,persona
 life.relationships,family,família
@@ -1638,7 +1638,7 @@ life.clothing,cap,gorra
 life.clothing,raincoat,impermeable
 life.clothing,gloves clothing,guants d'hivern
 life.clothing,umbrella,paraigua
-life.clothing,uniform clothing,roba de treball
+life.clothing,uniform clothing,uniforme
 home.furniture,sofa bed,sofà llit
 home.furniture,bunk bed,llitera
 home.furniture,dressing table,tocador
@@ -1654,7 +1654,7 @@ home.house_rooms,terrace,terrassa
 home.house_rooms,porch,porxo
 home.house_rooms,courtyard,pati interior
 home.house_rooms,pantry,rebost
-home.house_rooms,stairs,esglaons
+home.house_rooms,stairs,escales
 home.house_rooms,chimney,xemeneia
 home.house_rooms,fence,tanca
 home.tools_repair,paint,pintura
@@ -1759,7 +1759,7 @@ life.medical,sick,malalt
 life.medical,sore throat,mal de coll
 life.medical,runny nose,mucositat
 life.medical,sneeze,esternut
-life.medical,dizzy,mareig
+life.medical,dizzy,marejat
 life.medical,vomit,vòmit
 life.medical,diarrhea,diarrea
 life.medical,rash,erupció
