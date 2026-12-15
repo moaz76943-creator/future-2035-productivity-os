@@ -53,7 +53,7 @@ home.tools_repair,wrench,
 home.tools_repair,pliers,
 home.tools_repair,saw,
 home.tools_repair,drill,
-home.tools_repair,nail,uzipho
+home.tools_repair,nail,isikhonkwane
 home.tools_repair,screw,
 home.tools_repair,bolt,
 home.tools_repair,nut,
@@ -410,7 +410,7 @@ life.relationships,grandfather,utatomkhulu
 life.relationships,grandmother,umakhulu
 life.relationships,nephew,
 life.relationships,niece,
-life.relationships,twin,amawele
+life.relationships,twin,iwele
 life.relationships,husband,
 life.relationships,wife,
 life.relationships,in-laws,
@@ -470,7 +470,7 @@ life.hobbies,volunteering,
 life.hobbies,learning,
 life.kids_play,toy,
 life.kids_play,ball,
-life.kids_play,doll,idoli
+life.kids_play,doll,unopopi
 life.kids_play,puzzle piece,
 life.kids_play,building blocks,
 life.kids_play,slide,
@@ -1056,7 +1056,7 @@ world.farm,field,
 world.farm,crop,
 world.farm,harvest,
 world.farm,plow,
-world.farm,tractor,iterakta
+world.farm,tractor,itrektari
 world.farm,barn,
 world.farm,irrigation,
 world.farm,wheat,ingqolowa
@@ -1382,7 +1382,7 @@ world.materials,cardboard,
 world.materials,stone,ilitye
 world.materials,brick,
 world.materials,cement,
-world.materials,clay,ubumba
+world.materials,clay,udongwe
 world.materials,concrete,
 world.materials,marble,
 world.materials,ceramic,
@@ -1403,7 +1403,7 @@ world.wild_animals,hippopotamus,
 world.wild_animals,crocodile,
 world.wild_animals,snake,inyoka
 world.wild_animals,turtle,
-world.wild_animals,rabbit,unogwaja
+world.wild_animals,rabbit,umvundla
 world.wild_animals,squirrel,
 world.wild_animals,jackal,
 world.wild_animals,kangaroo,
@@ -1446,7 +1446,7 @@ world.birds_insects,bee,inyosi
 world.birds_insects,butterfly,
 world.birds_insects,ant,
 world.birds_insects,fly,impukane
-world.birds_insects,mosquito,umiyane
+world.birds_insects,mosquito,ingcongconi
 world.birds_insects,spider,
 world.birds_insects,beetle,
 world.birds_insects,grasshopper,
@@ -1474,14 +1474,14 @@ world.sea_life,fin,
 world.sea_life,scales,
 world.sea_life,gills,
 world.sea_life,school of fish,
-life.body_health,skin,ulusu
-life.body_health,lip,udebe
+life.body_health,skin,isikhumba
+life.body_health,lip,umlebe
 life.body_health,forehead,
 life.body_health,eyebrow,
 life.body_health,eyelash,
 life.body_health,palm,
 life.body_health,fist,
-life.body_health,thumb,ithupha
+life.body_health,thumb,ubhontsi
 life.body_health,nail,
 life.body_health,wrist,
 life.body_health,ankle,
@@ -1579,7 +1579,7 @@ life.produce,strawberry,
 life.produce,guava,
 life.produce,papaya,
 life.produce,tomato,itumato
-life.produce,potato,iitapile
+life.produce,potato,itapile
 life.produce,eggplant,
 life.produce,cauliflower,
 life.produce,cabbage,
