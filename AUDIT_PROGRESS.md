@@ -832,3 +832,7 @@ Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 111 strings. Langu
 ## Batch 134 · Review next 50 packs/hand chunks
 
 Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 139 strings. Language definitions were checked first; tk/tl/tt identities and scripts were verified from multiple sources and dialect/register remain UNKNOWN. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 135 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,955 rows) and corrected 74 strings. Language definitions were checked first; tt/ug identities and scripts were verified from multiple sources and dialect/register remain UNKNOWN. Verified all 71 locales. No native speaker has reviewed these words.

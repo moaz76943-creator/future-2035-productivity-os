@@ -43,7 +43,7 @@ home.house_rooms,study room,مطالعے کا کمرہ
 home.house_rooms,storeroom,گودام
 home.house_rooms,laundry room,کپڑے دھونے کا کمرہ
 home.house_rooms,entrance,داخلی دروازہ
-home.house_rooms,ceiling,چھت اندرونی
+home.house_rooms,ceiling,اندرونی چھت
 home.house_rooms,floor,فرش
 home.house_rooms,wall,دیوار
 home.house_rooms,window sill,کھڑکی کی چوکھٹ
@@ -119,22 +119,22 @@ home.cooking_tools,pot,دیگچی
 home.cooking_tools,pan,کڑاہی
 home.cooking_tools,frying pan,توا
 home.cooking_tools,kettle,کیتلی
-home.cooking_tools,ladle,کفگیر
+home.cooking_tools,ladle,چمچہ
 home.cooking_tools,spatula,پلٹا
 home.cooking_tools,whisk,پھینٹنے کا آلہ
 home.cooking_tools,grater,کدوکش
 home.cooking_tools,colander,چھلنی
-home.cooking_tools,cutting board,تختہ کاٹنے کا
+home.cooking_tools,cutting board,کاٹنے کا تختہ
 home.cooking_tools,rolling pin,بیلن
 home.cooking_tools,measuring cup,ناپنے کا پیالہ
 home.cooking_tools,pressure cooker,پریشر کوکر
 home.cooking_tools,teapot,چائے دانی
 home.cooking_tools,tongs,چمٹا
-home.cooking_tools,peeler,چھلنی چھیلنے والا
+home.cooking_tools,peeler,چھیلنے کا آلہ
 home.cooking_tools,baking tray,بیکنگ ٹرے
 home.cooking_tools,lid,ڈھکن
-home.cooking_tools,mortar and pestle,کھرل
-home.cooking_tools,oven mitt,اوون کے دستانے
+home.cooking_tools,mortar and pestle,کھرل اور دستہ
+home.cooking_tools,oven mitt,اوون کا دستانہ
 home.cooking_tools,blender,بلینڈر
 home.cooking_tools,strainer,چھوٹی چھلنی
 home.cooking_tools,apron,ایپرن
@@ -164,7 +164,7 @@ home.decor_light,vase,پھول دان
 home.decor_light,picture frame,تصویر کا فریم
 home.decor_light,painting,تصویر
 home.decor_light,wallpaper,دیواری کاغذ
-home.decor_light,clock,دیوار گھڑی
+home.decor_light,clock,دیوار کی گھڑی
 home.decor_light,rug,دری
 home.decor_light,flower pot,گملا
 home.decor_light,night light,رات کی بتی
@@ -197,7 +197,7 @@ life.drinks,coconut water,ناریل کا پانی
 life.drinks,pomegranate juice,انار کا رس
 life.drinks,carrot juice,گاجر کا رس
 life.drinks,ice,برف
-life.drinks,cold drink,ٹھنڈا پینے کی چیز
+life.drinks,cold drink,ٹھنڈی پینے کی چیز
 life.drinks,hot drink,گرم پینے کی چیز
 life.drinks,thirsty,پیاسا
 life.dairy_bakery,bread,روٹی
@@ -269,7 +269,7 @@ life.sweets_snacks,donut,ڈونٹ
 life.sweets_snacks,dried fruit,خشک میوہ
 life.sweets_snacks,granola,گرینولا
 life.sweets_snacks,pancake,پین کیک
-life.sweets_snacks,snack,ناشتہ ہلکا
+life.sweets_snacks,snack,ہلکا ناشتہ
 life.sweets_snacks,sugar,چینی
 life.sweets_snacks,sweetness,مٹھاس
 life.sweets_snacks,dessert,میٹھا
@@ -278,7 +278,7 @@ life.cooking_methods,fry,تلنا
 life.cooking_methods,bake,سینکنا
 life.cooking_methods,grill,بھوننا
 life.cooking_methods,steam,بھاپ میں پکانا
-life.cooking_methods,roast,بھوننا خشک
+life.cooking_methods,roast,خشک بھوننا
 life.cooking_methods,stir,ہلانا
 life.cooking_methods,chop,کاٹنا
 life.cooking_methods,slice,قتلے کرنا
@@ -332,7 +332,7 @@ life.personal_care,razor,استرا
 life.personal_care,perfume,عطر
 life.personal_care,lotion,لوشن
 life.personal_care,sunscreen,سن اسکرین
-life.personal_care,nail clipper,ناخن کاٹنے والا
+life.personal_care,nail clipper,ناخن تراش
 life.personal_care,tissue,ٹشو
 life.personal_care,deodorant,ڈیوڈورنٹ
 life.personal_care,hair oil,بالوں کا تیل
@@ -346,7 +346,7 @@ life.personal_care,haircut,بال کٹوانا
 life.personal_care,beard,داڑھی
 life.personal_care,clean hands,صاف ہاتھ
 life.personal_care,hygiene,صفائی
-life.personal_care,mirror,غسل خانے کا آئینہ
+life.personal_care,mirror,آئینہ
 life.medical,medicine,دوا
 life.medical,tablet,گولی
 life.medical,syrup,شربت
@@ -446,10 +446,10 @@ life.shopping,open,کھلا
 life.shopping,closed,بند
 life.hobbies,reading,مطالعہ
 life.hobbies,drawing,ڈرائنگ
-life.hobbies,painting,رنگ سازی
+life.hobbies,painting,مصوری
 life.hobbies,photography,فوٹوگرافی
 life.hobbies,gardening,باغبانی
-life.hobbies,cooking,کھانا پکانا شوق
+life.hobbies,cooking,کھانا پکانے کا شوق
 life.hobbies,fishing,ماہی گیری
 life.hobbies,hiking,پہاڑوں میں سیر
 life.hobbies,cycling,سائیکل چلانا
@@ -473,7 +473,7 @@ life.kids_play,ball,گیند
 life.kids_play,doll,گڑیا
 life.kids_play,puzzle piece,پہیلی کا ٹکڑا
 life.kids_play,building blocks,بلاکس
-life.kids_play,slide,پھسلن
+life.kids_play,slide,سلائیڈ
 life.kids_play,swing,جھولا
 life.kids_play,playground,کھیل کا میدان
 life.kids_play,kite,پتنگ
@@ -599,7 +599,7 @@ study.science_lab,energy,توانائی
 study.science_lab,force,قوت
 study.science_lab,gravity,کششِ ثقل
 study.science_lab,electricity,بجلی
-study.science_lab,circuit,برقی دور
+study.science_lab,circuit,برقی سرکٹ
 study.science_lab,temperature,درجۂ حرارت
 study.science_lab,measurement,پیمائش
 study.science_lab,scale,ترازو
@@ -692,7 +692,7 @@ study.prepositions,above,کے اوپر
 study.prepositions,between,کے درمیان
 study.prepositions,behind,کے پیچھے
 study.prepositions,in front of,کے سامنے
-study.prepositions,next to,کے ساتھ والا
+study.prepositions,next to,کے بغل میں
 study.prepositions,near,کے قریب
 study.prepositions,inside,اندر
 study.prepositions,outside,باہر
@@ -758,16 +758,16 @@ study.verbs_mind,disagree,اختلاف کرنا
 study.verbs_mind,focus,توجہ مرکوز کرنا
 study.verbs_mind,notice,غور کرنا
 study.verbs_mind,realize,احساس ہونا
-study.verbs_mind,consider,سمجھنا غور کے بعد
+study.verbs_mind,consider,غور کے بعد سمجھنا
 study.business,company,کمپنی
 study.business,manager,منیجر
 study.business,employee,ملازم
 study.business,salary,تنخواہ
 study.business,contract,معاہدہ
-study.business,customer service,صارف خدمت
+study.business,customer service,گاہکوں کی خدمت
 study.business,profit,منافع
 study.business,price list,نرخ نامہ
-study.business,invoice,رسید تجارتی
+study.business,invoice,تجارتی رسید
 study.business,meeting room,اجلاس کا کمرہ
 study.business,project,منصوبہ
 study.business,deadline,آخری تاریخ
@@ -816,7 +816,7 @@ study.media_news,headline,سرخی
 study.media_news,article,مضمون
 study.media_news,report,خبر
 study.media_news,journalist,صحافی
-study.media_news,interview,انٹرویو صحافتی
+study.media_news,interview,صحافتی انٹرویو
 study.media_news,documentary,دستاویزی فلم
 study.media_news,weather forecast,موسم کی پیش گوئی
 study.media_news,advertisement,اشتہار
@@ -854,7 +854,7 @@ study.language_learning,native speaker,مادری زبان بولنے والا
 study.language_learning,fluent,فصیح
 study.language_learning,beginner,مبتدی
 study.language_learning,advanced,اعلیٰ درجے کا
-study.language_learning,memorize,یاد کرنا رٹ کر
+study.language_learning,memorize,رٹ کر یاد کرنا
 study.language_learning,review,دہرانا
 study.exams_study,exam,امتحان
 study.exams_study,test,جانچ
@@ -864,7 +864,7 @@ study.exams_study,fail,ناکام ہونا
 study.exams_study,homework,گھر کا کام
 study.exams_study,notebook,کاپی
 study.exams_study,textbook,نصابی کتاب
-study.exams_study,timetable,اوقاتِ کار
+study.exams_study,timetable,نظام اوقات
 study.exams_study,schedule,جدول
 study.exams_study,revision,دہرائی
 study.exams_study,score,نمبر
@@ -930,7 +930,7 @@ study.calendar,September,ستمبر
 study.calendar,October,اکتوبر
 study.calendar,November,نومبر
 study.calendar,December,دسمبر
-study.calendar,season,موسم کا دور
+study.calendar,season,موسم
 study.calendar,spring,بہار
 study.calendar,summer,گرمی
 study.calendar,autumn,خزاں
@@ -986,7 +986,7 @@ world.water_sea,boat,کشتی
 world.water_sea,ship,جہاز
 world.water_sea,sail,بادبان
 world.water_sea,anchor,لنگر
-world.water_sea,lighthouse,روشنی مینار
+world.water_sea,lighthouse,روشنی کا مینار
 world.water_sea,shell,سیپی
 world.water_sea,coral,مرجان
 world.water_sea,sand,ریت
@@ -1049,7 +1049,7 @@ world.plants_trees,banana tree,کیلے کا درخت
 world.plants_trees,bloom,کھلنا
 world.plants_trees,grow,اگنا
 world.plants_trees,plant,پودا لگانا
-world.farm,farm,کھیت باڑی
+world.farm,farm,کھیتی باڑی
 world.farm,farmer,کسان
 world.farm,field,کھیت
 world.farm,crop,فصل
@@ -1062,11 +1062,11 @@ world.farm,wheat,گندم
 world.farm,rice,چاول
 world.farm,corn,مکئی
 world.farm,barley,جو
-world.farm,orchard,باغ پھلوں کا
+world.farm,orchard,پھلوں کا باغ
 world.farm,greenhouse,گرین ہاؤس
 world.farm,fertilizer,کھاد
 world.farm,soil,مٹی
-world.farm,scarecrow,ڈرانا
+world.farm,scarecrow,بجوکا
 world.farm,well water,کنویں کا پانی
 world.farm,hay,بھوسا
 world.farm,sheep,بھیڑ
@@ -1107,7 +1107,7 @@ world.environment,energy saving,توانائی کی بچت
 world.environment,solar energy,شمسی توانائی
 world.environment,wind energy,ہوا سے توانائی
 world.environment,clean air,صاف ہوا
-world.environment,drought,قحط
+world.environment,drought,خشک سالی
 world.environment,earthquake,زلزلہ
 world.environment,storm,طوفان
 world.environment,protect,حفاظت کرنا
@@ -1137,8 +1137,8 @@ world.buildings_places,museum,عجائب گھر
 world.buildings_places,stadium,اسٹیڈیم
 world.buildings_places,factory,کارخانہ
 world.buildings_places,bakery,بیکری کی دکان
-world.buildings_places,pharmacy,محلے کی دوا خانہ
-world.buildings_places,university,جامعہ کا احاطہ
+world.buildings_places,pharmacy,محلے کا دوا خانہ
+world.buildings_places,university,جامعہ
 world.buildings_places,bridge,پل
 world.buildings_places,tower,مینار
 world.buildings_places,castle,قلعہ
@@ -1269,7 +1269,7 @@ world.professions,pharmacist,دوا ساز
 world.workplace_tools,computer desk,کمپیوٹر کی میز
 world.workplace_tools,stapler,اسٹیپلر
 world.workplace_tools,scissors,قینچی
-world.workplace_tools,ruler,پٹھی
+world.workplace_tools,ruler,اسکیل
 world.workplace_tools,pencil,پنسل
 world.workplace_tools,eraser,ربڑ
 world.workplace_tools,marker,مارکر
@@ -1352,7 +1352,7 @@ world.shapes_sizes,wide,چوڑا
 world.shapes_sizes,narrow,تنگ
 world.shapes_sizes,long,لمبا فاصلہ
 world.shapes_sizes,thick,موٹا
-world.shapes_sizes,thin layer,پتلا تہہ
+world.shapes_sizes,thin layer,پتلی تہہ
 world.shapes_sizes,flat,ہموار
 world.shapes_sizes,deep hole,گہرا گڑھا
 world.shapes_sizes,pattern,نمونہ
@@ -1415,10 +1415,10 @@ world.farm_pets,donkey,گدھا
 world.farm_pets,cow farm,دودھ دینے والی گائے
 world.farm_pets,buffalo,بھینس
 world.farm_pets,goat farm,بکری فارم
-world.farm_pets,sheep farm,میمنا فارم
+world.farm_pets,sheep farm,بھیڑ فارم
 world.farm_pets,rooster,مرغا
 world.farm_pets,duck,بطخ
-world.farm_pets,goose,راج ہنس
+world.farm_pets,goose,قاز
 world.farm_pets,pigeon,کبوتر
 world.farm_pets,parrot,طوطا
 world.farm_pets,fish pet,سجاوٹی مچھلی
@@ -1438,7 +1438,7 @@ world.birds_insects,sparrow,چڑیا
 world.birds_insects,crow,کوا
 world.birds_insects,falcon,باز
 world.birds_insects,peacock,مور
-world.birds_insects,swan,ہنس
+world.birds_insects,swan,راج ہنس
 world.birds_insects,ostrich,شتر مرغ
 world.birds_insects,penguin,پینگوئن
 world.birds_insects,bee,شہد کی مکھی
@@ -1455,7 +1455,7 @@ world.birds_insects,wing,پر
 world.birds_insects,nest,گھونسلا
 world.birds_insects,feather,پنکھ
 world.birds_insects,beehive,شہد کا چھتا
-world.sea_life,fish,مچھلی سمندری
+world.sea_life,fish,سمندری مچھلی
 world.sea_life,whale,وہیل
 world.sea_life,dolphin,ڈولفن
 world.sea_life,shark,شارک
@@ -1464,8 +1464,8 @@ world.sea_life,jellyfish,جیلی فش
 world.sea_life,starfish,تارا مچھلی
 world.sea_life,seahorse,سمندری گھوڑا
 world.sea_life,crab animal,سمندری کیکڑا
-world.sea_life,lobster,جھینگا مچھلی
-world.sea_life,seal,سمندری شیر
+world.sea_life,lobster,لابسٹر
+world.sea_life,seal,سیل
 world.sea_life,turtle sea,سمندری کچھوا
 world.sea_life,clam,سیپ
 world.sea_life,seaweed,سمندری گھاس
@@ -1658,7 +1658,7 @@ home.house_rooms,chimney,چمنی
 home.house_rooms,fence,باڑ
 home.tools_repair,paint,رنگ روغن
 home.tools_repair,paint roller,پینٹ رولر
-home.tools_repair,wire,تار دھات کا
+home.tools_repair,wire,دھات کا تار
 home.tools_repair,pipe,پائپ
 home.tools_repair,tap,نل
 home.tools_repair,leak,رساؤ
@@ -1687,7 +1687,7 @@ home.electronics,electric kettle,برقی کیتلی
 home.electronics,remote battery,ریموٹ کا سیل
 home.electronics,power cut,بجلی جانا
 home.electronics,turn on,چالو کرنا
-home.electronics,turn off,بند کرنا بجلی
+home.electronics,turn off,بجلی بند کرنا
 home.electronics,charge,چارج کرنا
 home.electronics,plug in,پلگ لگانا
 life.drinks,cup of tea,ایک پیالی چائے
@@ -1704,9 +1704,9 @@ life.drinks,sip,چسکی لینا
 life.drinks,quench thirst,پیاس بجھانا
 life.drinks,pour water,پانی ڈالنا
 life.drinks,boiled water,ابلا ہوا پانی
-life.dairy_bakery,paneer,پنیر دیسی
+life.dairy_bakery,paneer,دیسی پنیر
 life.dairy_bakery,naan,نان
-life.dairy_bakery,roti,روٹی توے کی
+life.dairy_bakery,roti,توے کی روٹی
 life.dairy_bakery,paratha,پراٹھا
 life.dairy_bakery,sandwich,سینڈوچ
 life.dairy_bakery,pizza,پیزا
@@ -1726,7 +1726,7 @@ life.meat_fish,sausage,ساسیج
 life.meat_fish,fresh meat,تازہ گوشت
 life.meat_fish,fishing net,مچھلی کا جال
 life.meat_fish,fishbone,مچھلی کا کانٹا
-life.meat_fish,egg,انڈے
+life.meat_fish,egg,انڈا
 life.restaurant,waitress,بیرا عورت
 life.restaurant,buffet,بوفے
 life.restaurant,fast food,فاسٹ فوڈ
