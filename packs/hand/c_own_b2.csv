@@ -15,7 +15,7 @@ home.decor_light,mosaic,فسيفساء,мозаика,мозаїка,mozaika,moz
 home.doors_windows,door lock,قفل الباب,,,,,
 home.doors_windows,doormat,ممسحة الباب,коврик,килимок,wycieraczka,rohožka,rohožka
 home.doors_windows,doorstep,عتبة,порог,поріг,próg,práh,
-home.doors_windows,skylight,نافذة سقفية,люк,люк,świetlik,,
+home.doors_windows,skylight,نافذة سقفية,мансардное окно,мансардне вікно,świetlik,,
 home.doors_windows,window frame,إطار النافذة,,,,,
 home.doors_windows,window glass,زجاج النافذة,,,,,
 home.doors_windows,window grill,شباك حديدي,решётка,ґрати,krata,mříž,
@@ -25,7 +25,7 @@ home.furniture,wall unit,وحدة جدارية,стенка,стінка,mebloś
 home.garden_clean,backyard,فناء خلفي,задворки,подвір'я,podwórko,dvorek,dvorček
 home.garden_clean,bird feeder,مغذي طيور,кормушка,годівниця,karmnik,krmítko,
 home.garden_clean,birdhouse,بيت طيور,скворечник,шпаківня,budka,budka,búdka
-home.garden_clean,cobweb,خيط العنكبوت,паутина,павутиння,pajęczyna,pavučina,
+home.garden_clean,cobweb,نسيج العنكبوت,паутина,павутиння,pajęczyna,pavučina,
 home.garden_clean,dust,غبار,пыль,пил,kurz,prach,
 home.garden_clean,flower bed,حوض زهور,клумба,клумба,klomb,záhon,
 home.garden_clean,kennel,بيت كلب,конура,буда,buda,bouda,búda
@@ -45,7 +45,7 @@ home.house_rooms,diary,مذكرات,дневник,щоденник,pamiętnik,d
 home.house_rooms,dressing room,غرفة الملابس,гардеробная,гардеробна,garderoba,šatna,
 home.house_rooms,dustbin,سلة مهملات,урна,,,,
 home.house_rooms,funnel,قمع,воронка,лійка,lejek,trychtýř,
-home.house_rooms,furnace,فرن صهر,печь,піч,piec,pec,
+home.house_rooms,furnace,موقد تدفئة,печь,піч,piec,pec,
 home.house_rooms,gutter,مزراب,желоб,ринва,rynna,okap,odkvap
 home.house_rooms,hammock,أرجوحة شبكية,гамак,гамак,hamak,hamaka,hamaka
 home.house_rooms,hook,خطاف,крючок,гачок,haczyk,háček,
@@ -96,7 +96,7 @@ home.tools_repair,net,شبكة,сеть,сітка,sieć,síť,sieť
 home.tools_repair,nozzle,فوهة,сопло,сопло,dysza,tryska,dýza
 home.tools_repair,pestle,مدق,пестик,товкач,tłuczek,,tĺk
 home.tools_repair,pin,دبوس,булавка,шпилька,szpilka,špendlík,špendlík
-home.tools_repair,plank,لوح خشب,брус,брус,,,
+home.tools_repair,plank,لوح خشب,доска,дошка,,,
 home.tools_repair,plaster,جص,штукатурка,штукатурка,tynk,omítka,omietka
 home.tools_repair,pole,عمود,шест,жердина,drąg,tyč,tyč
 home.tools_repair,pump,مضخة,насос,насос,pompa,pumpa,pumpa
@@ -117,7 +117,7 @@ home.tools_repair,tong,ملقط كبير,щипцы,щипці,,,
 home.tools_repair,trowel,مالج,мастерок,кельма,kielnia,,
 home.tools_repair,valve,صمام,клапан,клапан,zawór,ventil,ventil
 home.tools_repair,vise,ملزمة,тиски,лещата,imadło,svěrák,
-home.tools_repair,wall plug,رولبلوج,дюбель,дюбель,kołek,hmoždinka,hmoždinka
+home.tools_repair,wall plug,سدادة جدارية,дюбель,дюбель,kołek,hmoždinka,hmoždinka
 home.tools_repair,wedge,إسفين,клин,клин,klin,klín,klin
 home.tools_repair,winch,ونش,лебёдка,лебідка,wciągarka,naviják,navijak
 home.tools_repair,workshop,ورشة,мастерская,майстерня,warsztat,dílna,
@@ -143,13 +143,13 @@ life.body_health,cavity,تجويف,полость,порожнина,jama,dutina
 life.body_health,cerebellum,مخيخ,мозжечок,мозочок,móżdżek,mozeček,
 life.body_health,cramp,تشنج,судорога,судома,skurcz,křeč,
 life.body_health,dandruff,قشرة الرأس,перхоть,лупа,łupież,lupy,lupiny
-life.body_health,dermatitis,التهاب الجلد,дерматит,дерматит,wyprysk,dermatitida,
+life.body_health,dermatitis,التهاب الجلد,дерматит,дерматит,zapalenie skóry,dermatitida,
 life.body_health,dimple,غمازة,ямочка,ямочка,dołek,důlek,
 life.body_health,earlobe,شحمة الأذن,мочка,мочка,płatek,lalůček,
 life.body_health,esophagus,مريء,пищевод,стравохід,przełyk,jícen,
 life.body_health,eyelid,جفن,веко,повіка,powieka,víčko,viečko
 life.body_health,footprint,أثر قدم,след,слід,ślad,šlépěj,
-life.body_health,freckle,نمش,веснушка,ластовиня,pieg,peha,
+life.body_health,freckle,نمش,веснушка,ластовинка,pieg,peha,
 life.body_health,hiccup,حازوقة,икота,гикавка,czkawka,škytavka,
 life.body_health,itch,حكة,зуд,свербіж,swędzenie,svědění,svrbenie
 life.body_health,jaw,فك,челюсть,щелепа,szczęka,čelist,čeľusť
@@ -163,7 +163,7 @@ life.body_health,malnutrition,سوء التغذية,недоедание,нед�
 life.body_health,neuron,عصبون,нейрон,нейрон,neuron,neuron,
 life.body_health,nostril,منخر,ноздря,ніздря,nozdrze,nozdra,
 life.body_health,pancreas,بنكرياس,,,trzustka,slinivka,
-life.body_health,pant,لهث,пыхтеть,задихатися,dyszeć,lapat,lapať
+life.body_health,pant,لهث,пыхтеть,задихатися,dyszeć,lapat po dechu,lapať po dychu
 life.body_health,pimple,حبة شباب,прыщ,прищ,pryszcz,pupínek,pupienok
 life.body_health,scalp,فروة الرأس,скальп,скальп,skalp,skalp,skalp
 life.body_health,scar,ندبة,шрам,шрам,blizna,jizva,
@@ -190,7 +190,7 @@ life.clothing,knitwear,ملابس صوفية,трикотаж,трикотаж,d
 life.clothing,lace,دانتيل,кружево,мереживо,koronka,krajka,čipka
 life.clothing,leggings,ليغنز,легинсы,легінси,legginsy,legíny,legíny
 life.clothing,loafers,حذاء مريح,лоферы,лофери,mokasyny,mokasíny,mokasíny
-life.clothing,locket,قلادة,медальон,медальйон,medalion,medailon,
+life.clothing,locket,قلادة بصورة,медальон,медальйон,medalion,medailon,
 life.clothing,mask,قناع,маска,маска,maska,maska,maska
 life.clothing,nightgown,قميص نوم,сорочка,,,,
 life.clothing,pinafore,مريلة,сарафан,сарафан,fartuszek,,

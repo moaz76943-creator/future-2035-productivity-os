@@ -35,7 +35,7 @@ study.adjectives,vast,واسع,vaste,weit,vasto,vasto,uitgestrekt
 study.adjectives,vivid,زاهٍ,vif,lebhaft,vivido,vívido,levendig
 study.adjectives,wicked,شرير,méchant,boshaft,malvagio,malvado,boosaardig
 study.adjectives,witty,بارع الفكاهة,spirituel,witzig,arguto,espirituoso,gevat
-study.adjectives,wooden,خشبي,ligneux,hölzern,ligneo,,houten
+study.adjectives,wooden,خشبي,en bois,hölzern,di legno,,houten
 study.computing,bandwidth,عرض النطاق,débit,Bandbreite,banda,,bandbreedte
 study.computing,bug,خلل برمجي,bogue,Programmfehler,difetto,falha,bug
 study.computing,cache,ذاكرة مؤقتة,cache,Zwischenspeicher,cache,cache,cache
@@ -58,7 +58,7 @@ study.media_news,sequel,جزء ثانٍ,suite,Fortsetzung,seguito,continuação,
 study.numbers_time,biannual,نصف سنوي,semestriel,halbjährlich,semestrale,semestral,halfjaarlijks
 study.numbers_time,recurrence,تكرار,récidive,Wiederkehr,ricorrenza,recorrência,terugkeer
 study.office_tech,briefcase,حقيبة أوراق,mallette,Aktentasche,valigetta,,aktetas
-study.office_tech,clipboard,لوح كتابة,,Zwischenablage,appunti,prancheta,klembord
+study.office_tech,clipboard,لوح كتابة,,Zwischenablage,portablocco,prancheta,klembord
 study.prepositions,along,على طول,,entlang,lungo,,langs
 study.prepositions,into,إلى داخل,,,,,
 study.prepositions,over,فوق,,,,,
@@ -105,7 +105,7 @@ study.verbs_daily,ban,حظر,interdire,verbieten,vietare,proibir,verbieden
 study.verbs_daily,bathe,استحم,baigner,baden,bagnare,banhar,baden
 study.verbs_daily,beat,ضرب,battre,schlagen,battere,bater,
 study.verbs_daily,beg,توسل,mendier,betteln,mendicare,mendigar,bedelen
-study.verbs_daily,behave,تصرف,agir,benehmen,comportarsi,,gedragen
+study.verbs_daily,behave,تصرف,se comporter,benehmen,comportarsi,,gedragen
 study.verbs_daily,belong,ينتمي,appartenir,gehören,appartenere,pertencer,toebehoren
 study.verbs_daily,betray,خان,trahir,verraten,tradire,trair,verraden
 study.verbs_daily,bind,يربط,lier,binden,legare,ligar,binden
@@ -114,7 +114,7 @@ study.verbs_daily,blame,لام,blâmer,tadeln,incolpare,culpar,verwijten
 study.verbs_daily,blink,يرمش,ciller,,,pestanejar,knipperen
 study.verbs_daily,block,سدّ,bloquer,blockieren,bloccare,bloquear,blokkeren
 study.verbs_daily,blow,نفخ,souffler,blasen,soffiare,soprar,blazen
-study.verbs_daily,boast,تباهى,vanter,prahlen,vantare,gabar,opscheppen
+study.verbs_daily,boast,تباهى,se vanter,prahlen,vantare,gabar-se,opscheppen
 study.verbs_daily,bother,أزعج,déranger,stören,disturbare,incomodar,hinderen
 study.verbs_daily,brag,تفاخر,fanfaronner,angeben,gloriarsi,ostentar,pochen
 study.verbs_daily,breathe,يتنفس,respirer,atmen,respirare,respirar,ademen
@@ -221,8 +221,8 @@ study.verbs_daily,frighten,يخيف,épouvanter,ängstigen,intimorire,amedrontar
 study.verbs_daily,gather,يجمع,réunir,versammeln,radunare,reunir,vergaren
 study.verbs_daily,gaze,حدق,contempler,betrachten,contemplare,contemplar,aanschouwen
 study.verbs_daily,generate,يولد,générer,erzeugen,generare,gerar,genereren
-study.verbs_daily,glance,يلقي نظرة,survoler,erblicken,occhieggiare,relancear,
-study.verbs_daily,glare,رمق بغضب,,,fulminare,fuzilar,
+study.verbs_daily,glance,يلقي نظرة,jeter un coup d'œil,erblicken,occhieggiare,relancear,
+study.verbs_daily,glare,رمق بغضب,,,fulminare con lo sguardo,fuzilar com os olhos,
 study.verbs_daily,glow,توهج,rayonner,glühen,splendere,brilhar,gloeien
 study.verbs_daily,grab,يمسك,empoigner,greifen,agguantare,,pakken
 study.verbs_daily,gulp,جرع,avaler,schlucken,ingoiare,engolir,slikken
@@ -278,11 +278,11 @@ study.verbs_daily,miss,اشتاق,regretter,vermissen,,,missen
 study.verbs_daily,mock,سخر,railler,verspotten,deridere,zombar,bespotten
 study.verbs_daily,modify,يعدل,modifier,abändern,modificare,modificar,
 study.verbs_daily,motivate,يحفز,motiver,motivieren,motivare,motivar,motiveren
-study.verbs_daily,mourn,حزن على,déplorer,trauern,compiangere,,rouwen
+study.verbs_daily,mourn,حزن على,déplorer,trauern,essere in lutto,,rouwen
 study.verbs_daily,mumble,يتمتم,marmonner,murmeln,mormorare,murmurar,mompelen
 study.verbs_daily,navigate,يتنقل,naviguer,navigieren,navigare,navegar,navigeren
 study.verbs_daily,neglect,يهمل,négliger,vernachlässigen,trascurare,negligenciar,verwaarlozen
-study.verbs_daily,nod,يومئ,,nicken,annuire,acenar,knikken
+study.verbs_daily,nod,يومئ,,nicken,annuire,acenar com a cabeça,knikken
 study.verbs_daily,obey,يطيع,obéir,gehorchen,obbedire,obedecer,gehoorzamen
 study.verbs_daily,observe,يلاحظ,observer,beobachten,osservare,observar,observeren
 study.verbs_daily,obtain,يحصل,obtenir,erlangen,ottenere,obter,verkrijgen
@@ -323,5 +323,5 @@ study.calendar,bimonthly,كل شهرين,,zweimonatlich,bimestrale,bimestral,twe
 study.calendar,centennial,مئوي,,hundertjährig,centenario,centenário,honderdjarig
 study.calendar,fleeting,عابر,,flüchtig,fugace,fugaz,vluchtig
 study.calendar,preceding,سابق,,vorhergehend,precedente,precedente,voorafgaand
-study.calendar,trimester,ثلث,,Trimester,trimestre,trimestre,trimester
+study.calendar,trimester,ثلاثة أشهر,,Trimester,trimestre,trimestre,trimester
 life.kids_play,fishbowl,جرة سمك,,Goldfischglas,,,viskom

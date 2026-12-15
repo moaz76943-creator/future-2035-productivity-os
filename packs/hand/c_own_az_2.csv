@@ -46,7 +46,7 @@ study.verbs_daily,conquer,فتح,
 study.verbs_daily,control,تحكم,
 study.verbs_daily,crash,تحطم,toqquşmaq
 study.verbs_daily,curl,جعّد,qıvrılmaq
-study.verbs_daily,dare,تجرأ,cəsarət
+study.verbs_daily,dare,تجرأ,cəsarət etmək
 study.verbs_daily,decay,يتعفن,
 study.verbs_daily,declare,أعلن,
 study.verbs_daily,disappear,يختفي,itmək
@@ -59,7 +59,7 @@ study.verbs_daily,explode,ينفجر,partlamaq
 study.verbs_daily,fasten,يشدّ,bərkitmək
 study.verbs_daily,fetch,يجلب,
 study.verbs_daily,frighten,يخيف,qorxutmaq
-study.verbs_daily,hatch,فقس,çıxmaq
+study.verbs_daily,hatch,فقس,yumurtadan çıxmaq
 study.verbs_daily,heal,شفي,
 study.verbs_daily,imitate,قلد,
 study.verbs_daily,inherit,ورث,
@@ -70,7 +70,7 @@ study.verbs_daily,miss,اشتاق,darıxmaq
 study.verbs_daily,mumble,يتمتم,mızıldamaq
 study.verbs_daily,occupy,احتل,
 study.verbs_daily,offend,أساء,
-study.verbs_daily,oppose,يعارض,qarşıdurmaq
+study.verbs_daily,oppose,يعارض,qarşı durmaq
 study.verbs_daily,permit,سمح,
 study.verbs_daily,pierce,يثقب,deşmək
 study.verbs_daily,pinch,يقرص,çimdikləmək
@@ -84,7 +84,7 @@ study.verbs_daily,rush,يندفع,tələsmək
 study.verbs_daily,scratch,يخدش,cızmaq
 study.verbs_daily,shiver,يرتجف,titrəmək
 study.verbs_daily,split,يشق,
-study.verbs_daily,stare,يحدّق,baxmaq
+study.verbs_daily,stare,يحدّق,diqqətlə baxmaq
 study.verbs_daily,steal,يسرق,oğurlamaq
 study.verbs_daily,tickle,يدغدغ,qıdıqlamaq
 study.verbs_daily,trace,تتبع,izləmək
@@ -98,10 +98,10 @@ study.verbs_mind,remind,يذكر,xatırlatmaq
 study.verbs_mind,solve,يحل,
 study.verbs_motion,sprint,عدا بسرعة,
 world.birds_insects,raven,غراب,
-world.birds_insects,slug,بزاقة,sürünən
+world.birds_insects,slug,بزاقة,çılpaq ilbiz
 world.birds_insects,swallow,سنونو,qaranquş
 world.city_directions,pedestrian,مشاة,piyada
-world.city_directions,suburb,ضاحية,ətraf
+world.city_directions,suburb,ضاحية,şəhərətrafı
 world.common_01,available,متاح,mövcud
 world.common_01,different,مختلف,fərqli
 world.common_01,food,طعام,yemək
@@ -114,7 +114,7 @@ world.common_01,public,عام,ictimai
 world.common_01,real,حقيقي,həqiqi
 world.common_01,similar,مشابه,oxşar
 world.common_01,social,اجتماعي,sosial
-world.common_01,western,غربي,qərb
+world.common_01,western,غربي,qərbi
 world.environment,compost,سماد عضوي,kompost
 world.farm,rural,ريفي,kənd
 world.farm_pets,stable,إسطبل,tövlə
@@ -136,4 +136,4 @@ world.water_sea,foam,رغوة,köpük
 world.workplace_tools,employer,صاحب عمل,işəgötürən
 world.workplace_tools,shift,مناوبة,növbə
 world.workplace_tools,supervisor,مشرف,nəzarətçi
-world.workplace_tools,teamwork,عمل جماعي,komanda
+world.workplace_tools,teamwork,عمل جماعي,komanda işi
