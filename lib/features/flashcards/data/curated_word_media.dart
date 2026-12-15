@@ -71,15 +71,47 @@ class CuratedWordMedia {
     return _archives[uri] = bytes;
   }
 
+  // The catalogue uses BCP 47 pack tags (some callers use underscores).
+  static String _localeTag(String? tag) => (tag ?? '').trim().replaceAll('_', '-').toLowerCase();
+
+  bool _isHeld(Object? policy, String key, String? front, String? back) {
+    if (policy == null) return false; // Legacy format-1 index.
+    if (policy is! Map) return true;
+    final holds = <String>{};
+    for (final entry in policy.entries) {
+      final locale = entry.key;
+      final keys = entry.value;
+      if (locale is! String || keys is! List || keys.any((e) => e is! String)) {
+        return true; // Invalid safety policy: hide optional media.
+      }
+      final tag = _localeTag(locale);
+      if (tag.isEmpty) return true;
+      if (keys.contains(key)) holds.add(tag);
+    }
+    if (holds.isEmpty) return false;
+
+    for (final locale in [_localeTag(front), _localeTag(back)]) {
+      // A missing language cannot establish that a known hold is inapplicable.
+      if (locale.isEmpty) return true;
+      if (holds.contains(locale) || holds.contains(locale.split('-').first)) {
+        return true;
+      }
+    }
+    return false;
+  }
+
   /// The vetted catalog records exact ZIP member data ranges. No archive name,
   /// raw URL, directory path or arbitrary file type is accepted from a card.
-  Future<Uint8List?> imageFor(String key) async {
+  Future<Uint8List?> imageFor(String key, {String? frontLocale, String? backLocale}) async {
     try {
       final manifest =
           _indexJson ??
           await (_indexLoading ??= _readIndex().whenComplete(() {
             _indexLoading = null;
           }));
+      if (_isHeld(manifest?['locale_holds'], key, frontLocale, backLocale)) {
+        return null;
+      }
       final entries = manifest?['items'];
       final files = manifest?['files'];
       final archives = manifest?['archives'];
@@ -137,6 +169,8 @@ final curatedWordMediaProvider = Provider<CuratedWordMedia>((ref) {
 });
 
 final curatedWordPictureProvider = FutureProvider.autoDispose
-    .family<Uint8List?, String>(
-      (ref, key) => ref.watch(curatedWordMediaProvider).imageFor(key),
+    .family<Uint8List?, ({String key, String? front, String? back})>(
+      (ref, request) => ref
+          .watch(curatedWordMediaProvider)
+          .imageFor(request.key, frontLocale: request.front, backLocale: request.back),
     );

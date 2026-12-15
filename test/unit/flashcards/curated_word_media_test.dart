@@ -116,4 +116,61 @@ void main() {
     );
     expect(requests.length, 2);
   });
+
+  test('held words never load a picture on either side of a locale pair', () async {
+    const tr = [
+      'home.garden_clean.cobweb',
+      'study.verbs_daily.sigh',
+      'study.verbs_daily.breathe',
+      'study.verbs_daily.rebuild',
+    ];
+    const id = ['world.wild_animals.badger'];
+    const screenBytes = 'RIFF0000WEBP';
+    final zip = Uint8List.fromList([...List.filled(30, 0), ...ascii.encode(screenBytes)]);
+    var archiveRequests = 0;
+    final client = MockClient((r) async {
+      if (r.url.path.endsWith('app_media_index.json')) {
+        return http.Response(
+          jsonEncode({
+            'format': 1,
+            'locale_holds': {'tr': tr, 'id': id},
+            'items': {
+              for (final key in [...tr, ...id]) key: 'fixture',
+            },
+            'files': {
+              'fixture': {'archive': 'p1', 'offset': 30, 'length': 12, 'size': 12, 'method': 0},
+            },
+            'archives': {
+              'p1': {
+                'ref': 'claude-dev',
+                'name': 'deep-focus-vocabulary-webp-fixture.zip',
+                'bytes': zip.length,
+              },
+            },
+          }),
+          200,
+        );
+      }
+      archiveRequests++;
+      return http.Response.bytes(zip, 200);
+    });
+    final media = CuratedWordMedia(client);
+    for (final (locale, keys) in [('TR_tr', tr), ('id', id)]) {
+      for (final key in keys) {
+        expect(await media.imageFor(key, frontLocale: locale, backLocale: 'en'), isNull);
+        expect(await media.imageFor(key, frontLocale: 'en', backLocale: locale), isNull);
+        expect(await media.imageFor(key, frontLocale: 'en'), isNull);
+      }
+    }
+    expect(archiveRequests, 0);
+    for (final key in [...tr, ...id]) {
+      expect(
+        await media.imageFor(key, frontLocale: 'ar', backLocale: 'en'),
+        ascii.encode(screenBytes),
+      );
+    }
+    expect(archiveRequests, 1);
+    expect(await media.imageFor(tr.first, frontLocale: 'en', backLocale: 'tr'), isNull);
+    expect(archiveRequests, 1);
+  });
 }

@@ -41,10 +41,13 @@ extension _ReviewViews on _ReviewScreenState {
     final media = ref.watch(cardMediaProvider(card.id)).value ?? const <CardMediaRow>[];
     final extras = CardExtras.decode(card.extra);
     final uploadedAnswerImage = _image(media, question: false, card: card);
+    final shouldUsePackAnswer = _flipped && uploadedAnswerImage == null;
+    final deck = shouldUsePackAnswer
+        ? ref.watch(deckProvider(widget.deckId)).value
+        : null;
     var conceptKey = extras.conceptKey;
-    if (_flipped && uploadedAnswerImage == null && conceptKey == null &&
+    if (shouldUsePackAnswer && conceptKey == null &&
         card.tags.split(RegExp(r'[,;\s]+')).any((tag) => tag.startsWith('sec_'))) {
-      final deck = ref.watch(deckProvider(widget.deckId)).value;
       if (deck != null && deck.frontLang.isNotEmpty && deck.backLang.isNotEmpty) {
         conceptKey = ref
             .watch(legacyPackPicturesProvider((deck.frontLang, deck.backLang)))
@@ -52,8 +55,12 @@ extension _ReviewViews on _ReviewScreenState {
             ?.exactConcept(card.front, card.back);
       }
     }
-    final packAnswerImage = _flipped && uploadedAnswerImage == null && conceptKey != null
-        ? ref.watch(curatedWordPictureProvider(conceptKey)).value
+    final packAnswerImage = shouldUsePackAnswer && conceptKey != null
+        ? ref.watch(curatedWordPictureProvider((
+            key: conceptKey,
+            front: deck?.frontLang,
+            back: deck?.backLang,
+          ))).value
         : null;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
