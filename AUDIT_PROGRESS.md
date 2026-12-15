@@ -676,3 +676,7 @@ Reviewed 50 more packs/hand chunks and corrected 187 strings. Verified all 71 lo
 ## Batch 98 · Review next 50 packs/hand chunks
 
 Reviewed 50 more packs/hand chunks (5,558 rows) and corrected 184 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 99 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (4,259 rows) and corrected 530 strings. Verified all 71 locales. No native speaker has reviewed these words.

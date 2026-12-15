@@ -1,5 +1,5 @@
 branch,en,ja,ko,it,pt,id,vi,th,nl,uk,ro,cs,hu
-basics.greetings,bye,バイバイ,잘 가,ci vediamo,tchau,dadah,chào nhé,บ๊ายบาย,doei,бувай,pa,čau,viszlát
+basics.greetings,bye,バイバイ,잘 가,ciao,tchau,dadah,chào nhé,บ๊ายบาย,doei,бувай,pa,čau,viszlát
 basics.greetings,excuse me,すみません,실례합니다,scusi,com licença,permisi,xin phép,ขออภัย,pardon,перепрошую,scuzați-mă,s dovolením,elnézést
 basics.greetings,good afternoon,よい午後を,좋은 오후,buon pomeriggio,boa tarde,selamat siang,chào buổi chiều,สวัสดียามบ่าย,goedemiddag,добрий день,bună ziua,hezké odpoledne,jó napot
 basics.greetings,good evening,こんばんは,좋은 저녁,buonasera,boa noite,selamat sore,chào buổi tối,สวัสดียามเย็น,goedenavond,добрий вечір,bună seara,dobrý večer,jó estét
@@ -14,13 +14,13 @@ basics.greetings,nice to meet you,はじめまして,만나서 반갑습니다,p
 basics.greetings,please,お願いします,제발,per favore,por favor,tolong,làm ơn,กรุณา,alsjeblieft,будь ласка,vă rog,prosím,kérem
 basics.greetings,see you later,また後で,나중에 봐요,a più tardi,até logo,sampai jumpa nanti,hẹn gặp lại,ไว้เจอกัน,tot later,до зустрічі,ne vedem mai târziu,uvidíme se později,később találkozunk
 basics.greetings,sorry,ごめんなさい,미안해요,mi dispiace,desculpe,maaf,xin lỗi,ขอโทษ,sorry,вибачте,îmi pare rău,promiňte,bocsánat
-basics.greetings,take care,お大事に,몸조심하세요,abbi cura di te,cuide-se,jaga diri,bảo trọng,ดูแลตัวเองด้วย,pas goed op jezelf,бережи себе,ai grijă de tine,opatruj se,vigyázz magadra
+basics.greetings,take care,気をつけて,몸조심하세요,abbi cura di te,cuide-se,jaga diri,bảo trọng,ดูแลตัวเองด้วย,pas goed op jezelf,бережи себе,ai grijă de tine,opatruj se,vigyázz magadra
 basics.greetings,thank you,ありがとうございます,감사합니다,grazie,obrigado,terima kasih,cảm ơn bạn,ขอบคุณ,dank je,дякую,mulțumesc,děkuji,köszönöm
 basics.greetings,thanks,ありがとう,고마워,grazie mille,muito obrigado,makasih,cảm ơn,ขอบใจ,bedankt,красно дякую,mersi,díky,kösz
 basics.greetings,welcome,ようこそ,환영합니다,benvenuto,bem-vindo,selamat datang,chào mừng,ยินดีต้อนรับ,welkom,ласкаво просимо,bine ai venit,vítejte,üdvözöllek
 basics.greetings,you are welcome,どういたしまして,천만에요,prego,de nada,sama-sama,không có gì,ไม่เป็นไร,graag gedaan,нема за що,cu plăcere,není zač,szívesen
 life.greetings_manners,apologize,謝る,사과하다,scusarsi,pedir desculpas,meminta maaf,tạ lỗi,กล่าวขอโทษ,zich verontschuldigen,перепрошувати,a-și cere scuze,omluvit se,bocsánatot kér
-life.greetings_manners,bye,バイバイ,잘 가,ci vediamo,tchau,dadah,chào nhé,บ๊ายบาย,doei,бувай,pa,čau,viszlát
+life.greetings_manners,bye,バイバイ,잘 가,ciao,tchau,dadah,chào nhé,บ๊ายบาย,doei,бувай,pa,čau,viszlát
 life.greetings_manners,dear,親愛なる,친애하는,caro,querido,yang terhormat,thân mến,ที่รัก,lieve,дорогий,dragă,drahý,kedves
 life.greetings_manners,goodbye,さようなら,안녕히 가세요,arrivederci,adeus,selamat tinggal,tạm biệt,ลาก่อน,tot ziens,до побачення,la revedere,na shledanou,isten veled
 life.greetings_manners,hello,こんにちは,안녕하세요,salve,olá,halo,xin chào,สวัสดี,hallo,вітаю,bună,dobrý den,helló
@@ -33,14 +33,14 @@ life.greetings_manners,thanks,ありがとう,고마워,grazie mille,muito obrig
 life.greetings_manners,welcome,ようこそ,환영합니다,benvenuto,bem-vindo,selamat datang,chào mừng,ยินดีต้อนรับ,welkom,ласкаво просимо,bine ai venit,vítejte,üdvözöllek
 life.feelings,angry,怒った,화난,arrabbiato,zangado,marah,giận,โกรธ,boos,сердитий,furios,naštvaný,dühös
 life.feelings,anxious,不安な,불안한,ansioso,ansioso,cemas,lo lắng,กังวล,angstig,тривожний,anxios,úzkostný,szorongó
-life.feelings,bored,退屈した,지루한,annoiato,entediado,bosan,chán,เบื่อ,verveeld,знуджений,plictisit,znuděný,unatkozó
+life.feelings,bored,退屈した,심심한,annoiato,entediado,bosan,chán,เบื่อ,verveeld,знуджений,plictisit,znuděný,unatkozó
 life.feelings,calm,穏やかな,차분한,calmo,calmo,tenang,bình tĩnh,สงบ,kalm,спокійний,calm,klidný,nyugodt
 life.feelings,confident,自信がある,자신 있는,sicuro di sé,confiante,percaya diri,tự tin,มั่นใจ,zelfverzekerd,впевнений,încrezător,sebevědomý,magabiztos
 life.feelings,confused,混乱した,혼란스러운,confuso,confuso,bingung,bối rối,สับสน,verward,розгублений,confuz,zmatený,zavarodott
 life.feelings,curious,好奇心がある,호기심 많은,curioso,curioso,penasaran,tò mò,อยากรู้,nieuwsgierig,допитливий,curios,zvědavý,kíváncsi
 life.feelings,embarrassed,恥ずかしい,당황한,imbarazzato,envergonhado,malu,xấu hổ,อาย,beschaamd,збентежений,stânjenit,rozpačitý,zavarban lévő
 life.feelings,excited,わくわくした,신나는,emozionato,animado,bersemangat,hào hứng,ตื่นเต้น,opgewonden,схвильований,entuziasmat,nadšený,izgatott
-life.feelings,grateful,感謝している,감사하는,grato,grato,bersyukur,biết ơn,ซาบซึ้ง,dankbaar,вдячний,recunoscător,vděčný,hálás
+life.feelings,grateful,感謝している,감사하는,grato,grato,bersyukur,biết ơn,รู้สึกขอบคุณ,dankbaar,вдячний,recunoscător,vděčný,hálás
 life.feelings,guilty,罪悪感のある,죄책감이 드는,colpevole,culpado,bersalah,có lỗi,รู้สึกผิด,schuldig,винний,vinovat,provinilý,bűntudatos
 life.feelings,happy,幸せな,행복한,felice,feliz,bahagia,vui,มีความสุข,blij,щасливий,fericit,šťastný,boldog
 life.feelings,homesick,ホームシックの,향수병에 걸린,nostalgico,saudoso,rindu rumah,nhớ nhà,คิดถึงบ้าน,heimwee hebbend,тужливий за домом,dor de casă,stýskající se po domově,honvágyas
@@ -88,7 +88,7 @@ study.opposites,dark,暗い,어두운,buio,escuro,gelap,tối,มืด,donker,�
 study.opposites,day,昼,낮,giorno,dia,hari,ngày,กลางวัน,dag,день,zi,den,nap
 study.opposites,dirty,汚い,더러운,sporco,sujo,kotor,bẩn,สกปรก,vies,брудний,murdar,špinavý,piszkos
 study.opposites,down,下,아래,giù,para baixo,bawah,xuống,ลง,omlaag,вниз,jos,dolů,le
-study.opposites,end,終わる,끝나다,finire,terminar,berakhir,kết thúc,จบ,eindigen,закінчувати,a termina,skončit,vége
+study.opposites,end,終わる,끝나다,finire,terminar,berakhir,kết thúc,จบ,eindigen,закінчувати,a termina,skončit,végződik
 study.opposites,false,偽り,거짓,falso,falso,salah,sai,เท็จ,onwaar,неправда,fals,nepravda,hamis
 study.opposites,far,遠い,먼,lontano,longe,jauh,xa,ไกล,ver,далеко,departe,daleko,messze
 study.opposites,front,前,앞,davanti,frente,depan,trước,ด้านหน้า,voor,спереду,în față,vpředu,elöl
@@ -96,7 +96,7 @@ study.opposites,high,高い,높은,alto,alto,tinggi,cao,สูง,hoog,висо�
 study.opposites,hot,熱い,뜨거운,caldo,quente,panas,nóng,ร้อน,heet,гарячий,fierbinte,horký,forró
 study.opposites,inside,中,안,dentro,dentro,dalam,trong,ข้างใน,binnen,всередині,înăuntru,uvnitř,bent
 study.opposites,lose,負ける,지다,perdere,perder,kalah,thua,แพ้,verliezen,програвати,a pierde,prohrát,veszít
-study.opposites,low,低い,낮은,basso,baixo,rendah,thấp,ต่ำ,laag,низький,scund,nízký,alacsony
+study.opposites,low,低い,낮은,basso,baixo,rendah,thấp,ต่ำ,laag,низький,scăzut,nízký,alacsony
 study.opposites,near,近い,가까운,vicino,perto,dekat,gần,ใกล้,dichtbij,близько,aproape,blízko,közel
 study.opposites,never,決して,절대,mai,nunca,tidak pernah,không bao giờ,ไม่เคย,nooit,ніколи,niciodată,nikdy,soha
 study.opposites,night,夜,밤,notte,noite,malam,đêm,กลางคืน,nacht,ніч,noapte,noc,éjszaka
@@ -113,7 +113,7 @@ life.daily_routine,chore,家事,집안일,faccenda domestica,tarefa doméstica,t
 life.daily_routine,commute,通勤,출퇴근,tragitto casa-lavoro,trajeto para o trabalho,perjalanan ke kantor,đi làm,การเดินทางไปทำงาน,woon-werkverkeer,дорога на роботу,drum spre serviciu,dojíždění,ingázás
 life.daily_routine,deadline,締め切り,마감일,scadenza,prazo,tenggat waktu,hạn chót,กำหนดส่ง,uiterste termijn,кінцевий термін,termen limită,termín,határidő
 life.daily_routine,errand,用事,심부름,commissione,recado,urusan,việc vặt,ธุระ,boodschap,доручення,comision,pochůzka,elintéznivaló
-life.daily_routine,evening,夕方,저녁,sera,noite,malam,buổi tối,ตอนเย็น,avond,вечір,seară,večer,este
+life.daily_routine,evening,夕方,저녁,sera,noite,petang,buổi tối,ตอนเย็น,avond,вечір,seară,večer,este
 life.daily_routine,groceries,食料品,장보기,spesa alimentare,compras de mercado,belanja bahan makanan,đồ tạp hóa,ซื้อของชำ,boodschappen,продукти,cumpărături alimentare,potraviny,élelmiszerbevásárlás
 life.daily_routine,meeting,会議,회의,riunione,reunião,rapat,cuộc họp,การประชุม,vergadering,зустріч,ședință,schůzka,értekezlet
 life.daily_routine,morning,朝,아침,mattina,manhã,pagi,buổi sáng,ตอนเช้า,ochtend,ранок,dimineață,ráno,reggel
@@ -145,6 +145,6 @@ life.daily_routine,shower,シャワー,샤워,doccia,chuveiro,mandi,vòi sen,ฝ
 life.daily_routine,sleep,眠る,자다,dormire,dormir,tidur,ngủ,นอนหลับ,slapen,спати,a dormi,spát,alszik
 life.daily_routine,socks,靴下,양말,calzini,meias,kaus kaki,tất,ถุงเท้า,sokken,шкарпетки,șosete,ponožky,zokni
 life.daily_routine,towel,タオル,수건,asciugamano,toalha,handuk,khăn tắm,ผ้าเช็ดตัว,handdoek,рушник,prosop,ručník,törölköző
-life.daily_routine,traffic,交通,교통,traffico,trânsito,lalu lintas,giao thông,การจราจร,verkeer,затори,trafic,doprava,forgalom
+life.daily_routine,traffic,交通,교통,traffico,trânsito,lalu lintas,giao thông,การจราจร,verkeer,дорожній рух,trafic,doprava,forgalom
 life.daily_routine,wallet,財布,지갑,portafoglio,carteira,dompet,ví,กระเป๋าสตางค์,portemonnee,гаманець,portofel,peněženka,pénztárca
 life.daily_routine,water,水,물,acqua,água,air,nước,น้ำ,water,вода,apă,voda,víz

@@ -10,7 +10,7 @@ life.family_traits,modest,bescheiden,modeste,modesto,modesto,modesto,bescheiden
 life.family_traits,content,zufrieden,content,contento,contento,contente,tevreden
 life.family_traits,devoted,ergeben,dévoué,devoto,devoto,dedicado,toegewijd
 life.family_traits,dutiful,pflichtbewusst,consciencieux,cumplidor,ligio al dovere,cumpridor,plichtsgetrouw
-life.family_traits,earnest,ernsthaft,sérieux,serio,serio,sério,oprecht
+life.family_traits,earnest,ernsthaft,sérieux,serio,serio,sério,ernstig
 life.family_traits,hopeful,hoffnungsvoll,plein d'espoir,esperanzado,speranzoso,esperançoso,hoopvol
 life.family_traits,sincere,aufrichtig,sincère,sincero,sincero,sincero,oprecht
 life.family_traits,tactful,taktvoll,plein de tact,diplomático,delicato,diplomático,tactvol
@@ -18,7 +18,7 @@ life.family_traits,balanced,ausgeglichen,équilibré,equilibrado,equilibrato,equ
 life.family_traits,diligent,fleißig,diligent,diligente,diligente,diligente,ijverig
 life.family_traits,faithful,treu,fidèle,fiel,fedele,fiel,trouw
 life.family_traits,flexible,flexibel,flexible,flexible,flessibile,flexível,flexibel
-life.family_traits,gracious,liebenswürdig,gracieux,amable,garbato,gracioso,vriendelijk
+life.family_traits,gracious,liebenswürdig,bienveillant,amable,garbato,gentil,vriendelijk
 life.family_traits,obedient,gehorsam,obéissant,obediente,obbediente,obediente,gehoorzaam
 life.family_traits,punctual,pünktlich,ponctuel,puntual,puntuale,pontual,punctueel
 life.family_traits,reliable,zuverlässig,fiable,fiable,affidabile,fiável,betrouwbaar
@@ -39,7 +39,7 @@ life.family_traits,altruistic,selbstlos,altruiste,altruista,altruista,altruísta
 life.family_traits,benevolent,wohlwollend,bienveillant,benévolo,benevolo,benevolente,welwillend
 life.family_traits,consistent,beständig,constant,constante,coerente,consistente,consequent
 life.family_traits,dependable,verlässlich,fiable,confiable,affidabile,confiável,betrouwbaar
-life.family_traits,diplomatic,diplomatisch,diplomate,diplomático,diplomatico,diplomático,diplomatiek
+life.family_traits,diplomatic,diplomatisch,diplomatique,diplomático,diplomatico,diplomático,diplomatiek
 life.family_traits,discerning,urteilsfähig,perspicace,perspicaz,perspicace,perspicaz,schrander
 life.family_traits,empathetic,einfühlsam,empathique,empático,empatico,empático,empathisch
 life.family_traits,harmonious,harmonisch,harmonieux,armonioso,armonioso,harmonioso,harmonieus
@@ -87,8 +87,8 @@ home.colors,mauve,Malve,mauve,malva,malva,malva,mauve
 home.colors,ochre,Ocker,ocre,ocre,ocra,ocre,oker
 home.colors,sepia,Sepia,sépia,sepia,seppia,sépia,sepia
 home.colors,slate,Schiefergrau,ardoise,pizarra,ardesia,ardósia,leigrijs
-home.colors,taupe,Taupe,taupe,taupe,talpa,toupeira,taupe
-home.colors,umber,Umbra,terre d'ombre,sombra,terra d'ombra,terra de sombra,omber
+home.colors,taupe,Taupe,taupe,taupe,grigio talpa,taupe,taupe
+home.colors,umber,Umbra,terre d'ombre,tierra de sombra,terra d'ombra,terra de sombra,omber
 home.colors,wheat,Weizengelb,blé,trigo,grano,trigo,korengeel
 home.colors,auburn,kastanienbraun,auburn,castaño rojizo,ramato,castanho-avermelhado,kastanjebruin
 home.colors,cobalt,Kobaltblau,bleu cobalt,azul cobalto,blu cobalto,azul-cobalto,kobaltblauw
@@ -106,10 +106,10 @@ home.colors,cinnamon,Zimtbraun,cannelle,canela,cannella,canela,kaneelbruin
 home.colors,vermilion,Zinnoberrot,vermillon,bermellón,vermiglione,vermelhão,vermiljoen
 home.colors,aquamarine,Aquamarin,aigue-marine,aguamarina,acquamarina,água-marinha,aquamarijn
 home.colors,chartreuse,Gelbgrün,chartreuse,chartreuse,chartreuse,chartreuse,chartreuse
-home.colors,periwinkle,Immergrünblau,pervenche,lavanda,pervinca,pervinca,maagdenpalmblauw
+home.colors,periwinkle,Immergrünblau,pervenche,azul pervinca,pervinca,pervinca,maagdenpalmblauw
 home.colors,ultramarine,Ultramarin,outremer,ultramar,oltremare,ultramarino,ultramarijn
 study.grammar_links,lest,damit nicht,de peur que,no sea que,affinché non,para que não,opdat niet
-study.grammar_links,hence,daher,d'où,por lo tanto,quindi,portanto,vandaar
+study.grammar_links,hence,daher,donc,por lo tanto,quindi,portanto,vandaar
 study.grammar_links,albeit,wenngleich,bien que,aunque,sebbene,embora,hoewel
 study.grammar_links,namely,nämlich,à savoir,a saber,cioè,nomeadamente,namelijk
 study.grammar_links,despite,trotz,malgré,a pesar de,nonostante,apesar de,ondanks
@@ -145,7 +145,7 @@ study.grammar_links,firstly,erstens,premièrement,en primer lugar,in primo luogo
 study.grammar_links,further,weiter,en outre,además,inoltre,além disso,verder
 study.grammar_links,formerly,früher,autrefois,antes,un tempo,antigamente,voorheen
 study.grammar_links,whenever,wann immer,chaque fois que,siempre que,ogni volta che,sempre que,wanneer ook
-study.grammar_links,eventually,schließlich,finalement,con el tiempo,alla fine,eventualmente,uiteindelijk
+study.grammar_links,eventually,schließlich,finalement,con el tiempo,alla fine,finalmente,uiteindelijk
 study.grammar_links,previously,zuvor,précédemment,anteriormente,in precedenza,anteriormente,eerder
 study.grammar_links,thereafter,danach,par la suite,después,in seguito,depois disso,daarna
 study.grammar_links,ultimately,letztlich,en fin de compte,en última instancia,in definitiva,em última análise,uiteindelijk
@@ -186,7 +186,7 @@ study.language_learning,idiom,Redewendung,expression idiomatique,modismo,modo di
 study.language_learning,tense,Zeitform,temps,tiempo verbal,tempo verbale,tempo verbal,werkwoordstijd
 study.language_learning,adverb,Adverb,adverbe,adverbio,avverbio,advérbio,bijwoord
 study.language_learning,plural,Plural,pluriel,plural,plurale,plural,meervoud
-study.language_learning,antonym,Antonym,antonyme,antónimo,contrario,antónimo,antoniem
+study.language_learning,antonym,Antonym,antonyme,antónimo,antonimo,antónimo,antoniem
 study.language_learning,pronoun,Pronomen,pronom,pronombre,pronome,pronome,voornaamwoord
 study.language_learning,proverb,Sprichwort,proverbe,proverbio,proverbio,provérbio,spreekwoord
 study.language_learning,synonym,Synonym,synonyme,sinónimo,sinonimo,sinónimo,synoniem

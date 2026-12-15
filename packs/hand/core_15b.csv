@@ -1,11 +1,11 @@
 branch,en,ml,pa,ne,si,az,kk,uz,ka,hy,mn,ky,sq,bs,mk,be,is,eu,gl,sw,af
-life.feelings,angry,ദേഷ്യം,ਗੁੱਸੇ,रिसाएको,කෝපයෙන්,əsəbi,ашулы,jahldor,გაბრაზებული,զայրացած,ууртай,ачуулуу,i zemëruar,ljut,лут,злы,reiður,haserre,enfadado,hasira,kwaad
+life.feelings,angry,ദേഷ്യം,ਗੁੱਸੇ,रिसाएको,කෝපයෙන්,qəzəbli,ашулы,jahldor,გაბრაზებული,զայրացած,ууртай,ачуулуу,i zemëruar,ljut,лут,злы,reiður,haserre,enfadado,hasira,kwaad
 life.feelings,anxious,ആശങ്ക,ਚਿੰਤਤ,चिन्तित,කනස්සල්ලෙන්,narahat,мазасыз,xavotirli,შეშფოთებული,անհանգիստ,сэтгэл түгшсэн,тынчсызданган,i shqetësuar,zabrinut,загрижен,трывожны,kvíðinn,urduri,ansioso,wasiwasi,angstig
-life.feelings,bored,മടുപ്പ്,ਅੱਕਿਆ ਹੋਇਆ,बोर,කම්මැලි,cansıxıcı,жалыққан,zerikkan,მოწყენილი,ձանձրացած,уйдсан,тажаган,i mërzitur,dosadno,досаден,сумны,leiður,aspertuta,aburrido,kuchoka,verveeld
+life.feelings,bored,മടുപ്പ്,ਅੱਕਿਆ ਹੋਇਆ,बोर,කම්මැලි,darıxan,жалыққан,zerikkan,მოწყენილი,ձանձրացած,уйдсан,тажаган,i mërzitur,dosađuje se,му е досадно,сумны,leiður,aspertuta,aburrido,kuchoshwa,verveeld
 life.feelings,calm,ശാന്തം,ਸ਼ਾਂਤ,शान्त,සන්සුන්,sakit,тыныш,xotirjam,მშვიდი,հանգիստ,тайван,тынч,i qetë,miran,мирен,спакойны,rólegur,lasai,tranquilo,utulivu,kalm
 life.feelings,confident,ആത്മവിശ്വാസം,ਭਰੋਸੇਮੰਦ,आत्मविश्वासी,ආත්මවිශ්වාසයෙන්,inamlı,сенімді,ishonchli,თავდაჯერებული,ինքնավստահ,өөртөө итгэлтэй,ишенимдүү,i sigurt,samouvjeren,самоуверен,упэўнены,sjálfsöruggur,konfiantzaz,seguro de si,kujiamini,selfversekerd
 life.feelings,confused,ആശയക്കുഴപ്പം,ਉਲਝਿਆ,अन्योलमा,ව්‍යාකූල,çaşqın,абдыраған,sarosimada,დაბნეული,շփոթված,төөрөлдсөн,башаламан,i hutuar,zbunjen,збунет,збянтэжаны,ruglaður,nahasita,confuso,kuchanganyikiwa,verward
-life.feelings,curious,ജിജ്ഞാസ,ਉਤਸੁਕ,जिज्ञासु,කුතුහලයෙන්,maraqlı,қызығушы,qiziquvchan,ცნობისმოყვარე,հետաքրքրասեր,сониуч,кызыкчыл,kurioz,radoznao,љубопитен,цікаўны,forvitinn,jakin-min,curioso,udadisi,nuuskierig
+life.feelings,curious,ജിജ്ഞാസ,ਉਤਸੁਕ,जिज्ञासु,කුතුහලයෙන්,maraqlanan,қызығушы,qiziquvchan,ცნობისმოყვარე,հետաքրքրասեր,сониуч,кызыкчыл,kurioz,radoznao,љубопитен,цікаўны,forvitinn,jakin-min,curioso,udadisi,nuuskierig
 life.feelings,embarrassed,ലജ്ജ,ਸ਼ਰਮਿੰਦਾ,लज्जित,ලජ්ජාවෙන්,utanmış,ұялған,uyalgan,შერცხვენილი,ամաչած,ичсэн,уялган,i turpëruar,posramljen,засрамен,сарамлівы,vandræðalegur,lotsatuta,avergoñado,aibu,verleë
 life.feelings,excited,ആവേശം,ਉਤਸ਼ਾਹਿਤ,उत्साहित,උද්යෝගයෙන්,həyəcanlı,қуанышты,hayajonli,აღფრთოვანებული,հուզված,догдолсон,толкунданган,i emocionuar,uzbuđen,возбуден,усхваляваны,spenntur,ilusioz,emocionado,msisimko,opgewonde
 life.feelings,grateful,നന്ദി,ਸ਼ੁਕਰਗੁਜ਼ਾਰ,कृतज्ञ,කෘතඥ,minnətdar,ризашылықты,minnatdor,მადლიერი,երախտապարտ,талархсан,ыраазы,mirënjohës,zahvalan,благодарен,удзячны,þakklátur,esker oneko,agradecido,shukrani,dankbaar
@@ -35,10 +35,10 @@ study.adjectives,easy,എളുപ്പം,ਸੌਖਾ,सजिलो,පහ�
 study.adjectives,expensive,വില കൂടിയ,ਮਹਿੰਗਾ,महँगो,මිල අධික,bahalı,қымбат,qimmat,ძვირი,թանկ,үнэтэй,кымбат,i shtrenjtë,skup,скап,дарагі,dýr,garestia,caro,ghali,duur
 study.adjectives,famous,പ്രശസ്തം,ਮਸ਼ਹੂਰ,प्रसिद्ध,ප්‍රසිද්ධ,məşhur,атақты,mashhur,ცნობილი,հայտնի,алдартай,белгилүү,i famshëm,poznat,познат,вядомы,frægur,famatua,famoso,maarufu,bekend
 study.adjectives,healthy,ആരോഗ്യമുള്ള,ਤੰਦਰੁਸਤ,स्वस्थ,සෞඛ්‍ය සම්පන්න,sağlam,сау,sog'lom,ჯანმრთელი,առողջ,эрүүл,ден соолуктагы,i shëndetshëm,zdrav,здрав,здаровы,heilbrigður,osasuntsua,san,yenye afya,gesond
-study.adjectives,honest,സത്യസന്ധൻ,ਇਮਾਨਦਾਰ,इमानदार,අවංක,dürüst,адал,halol,პატიოსანი,ազնիվ,шударга,чынчыл,i ndershëm,pošten,искрен,сумленны,heiðarlegur,zintzoa,honesto,mwaminifu,eerlik
-study.adjectives,important,പ്രധാനം,ਜ਼ਰੂਰੀ,महत्त्वपूर्ण,වැදගත්,vacib,маңызды,muhim,მნიშვნელოვანი,կարևոր,чухал,маанилүү,i rëndësishëm,važan,важен,важны,mikilvægur,garrantzitsua,importante,muhimu,belangrik
+study.adjectives,honest,സത്യസന്ധൻ,ਇਮਾਨਦਾਰ,इमानदार,අවංක,dürüst,адал,halol,პატიოსანი,ազնիվ,шударга,чынчыл,i ndershëm,pošten,чесен,сумленны,heiðarlegur,zintzoa,honesto,mwaminifu,eerlik
+study.adjectives,important,പ്രധാനം,ਮਹੱਤਵਪੂਰਨ,महत्त्वपूर्ण,වැදගත්,vacib,маңызды,muhim,მნიშვნელოვანი,կարևոր,чухал,маанилүү,i rëndësishëm,važan,важен,важны,mikilvægur,garrantzitsua,importante,muhimu,belangrik
 study.adjectives,interesting,രസകരം,ਦਿਲਚਸਪ,रोचक,සිත්ගන්නා,maraqlı,қызықты,qiziqarli,საინტერესო,հետաքրքիր,сонирхолтой,кызыктуу,interesant,zanimljiv,интересен,цікавы,áhugaverður,interesgarria,interesante,ya kuvutia,interessant
-study.adjectives,late,വൈകിയ,ਦੇਰ,ढिलो,පරක්කු,gec,кеш,kech,გვიან,ուշ,оройтсон,кеч,vonë,kasno,доцна,позна,seinn,berandu,tarde,marehemu,laat
+study.adjectives,late,വൈകിയ,ਦੇਰ,ढिलो,පරක්කු,gec,кеш,kech,გვიან,ուշ,оройтсон,кеч,vonë,kasno,доцна,позна,seinn,berandu,tarde,kuchelewa,laat
 study.adjectives,lazy,മടിയൻ,ਆਲਸੀ,अल्छी,,tənbəl,жалқау,dangasa,ზარმაცი,ծույլ,залхуу,жалкоо,dembel,lijen,мрзлив,лянівы,latur,alferra,preguiceiro,mvivu,lui
 study.adjectives,polite,മര്യാദയുള്ള,ਨਿਮਰ,विनम्र,ආචාරශීලී,nəzakətli,сыпайы,xushmuomala,თავაზიანი,քաղաքավարի,эелдэг,сылык,i sjellshëm,pristojan,љубезен,ветлівы,kurteis,adeitsua,educado,mstaarabu,beleefd
 study.adjectives,ready,തയ്യാർ,ਤਿਆਰ,तयार,සූදානම්,hazır,дайын,tayyor,მზად,պատրաստ,бэлэн,даяр,gati,spreman,подготвен,гатовы,tilbúinn,prest,preparado,tayari,gereed
@@ -63,7 +63,7 @@ study.opposites,front,മുൻവശം,ਅੱਗੇ,अगाडि,ඉදි�
 study.opposites,high,ഉയരം,ਉੱਚਾ,अग्लो,උස,hündür,биік,baland,მაღალი,բարձր,өндөр,бийик,i lartë,visok,висок,высокі,hár,altu,alto,juu,hoog
 study.opposites,hot,ചൂട്,ਗਰਮ,तातो,උණුසුම්,isti,ыстық,issiq,ცხელი,տաք,халуун,ысык,i nxehtë,vruć,топол,гарачы,heitur,bero,quente,moto,warm
 study.opposites,inside,അകത്ത്,ਅੰਦਰ,भित्र,ඇතුළත,içəridə,іште,ichkarida,შიგნით,ներսում,дотор,ичинде,brenda,unutra,внатре,унутры,inni,barruan,dentro,ndani,binne
-study.opposites,lose,തോൽക്കുക,ਹਾਰਨਾ,हार्नु,පරාජය,uduzmaq,ұту,yutqazmoq,წაგება,պարտվել,ялагдах,утулуу,humb,izgubiti,загуба,прайграваць,tapa,galdu,perder,kushindwa,verloor
+study.opposites,lose,തോൽക്കുക,ਹਾਰਨਾ,हार्नु,පරාජය,uduzmaq,ұтылу,yutqazmoq,წაგება,պարտվել,ялагдах,утулуу,humb,izgubiti,загуба,прайграваць,tapa,galdu,perder,kushindwa,verloor
 study.opposites,low,താഴ്ന്ന,ਨੀਵਾਂ,होचो,පහළ,alçaq,аласа,past,დაბალი,ցածր,намхан,аласа,i ulët,nizak,низок,нізкі,lágur,baxu,baixo,chini,laag
 study.opposites,near,അടുത്ത്,ਨੇੜੇ,नजिक,ළඟ,yaxın,жақын,yaqin,ახლოს,մոտ,ойрхон,жакын,afër,blizu,близу,блізка,nálægt,gertu,preto,karibu,naby
 study.opposites,never,ഒരിക്കലുമില്ല,ਕਦੇ ਨਹੀਂ,कहिल्यै होइन,කවදාවත් නැත,heç vaxt,ешқашан,hech qachon,არასოდეს,երբեք,хэзээ ч үгүй,эч качан,kurrë,nikad,никогаш,ніколі,aldrei,inoiz ez,nunca,kamwe,nooit
@@ -78,18 +78,18 @@ study.opposites,win,ജയിക്കുക,ਜਿੱਤਣਾ,जित्न�
 life.daily_routine,alarm,അലാറം,ਅਲਾਰਮ,अलार्म,අනතුරු ඇඟවීම,zəngli saat,оятқыш,budilnik,მაღვიძარა,զարթուցիչ,сэрүүлэг,ойготкуч,alarm,budilica,будилник,будзільнік,vekjaraklukka,esnatzailea,espertador,kengele,wekker
 life.daily_routine,bedtime,ഉറങ്ങാനുള്ള സമയം,ਸੌਣ ਦਾ ਸਮਾਂ,सुत्ने समय,නිදා ගන්නා වේලාව,yatmaq vaxtı,ұйықтау уақыты,uxlash vaqti,დასაძინებელი დრო,քնելու ժամ,унтах цаг,уктоочу убакыт,ora e gjumit,vrijeme za spavanje,време за спиење,час сну,háttatími,lotara joateko ordua,hora de durmir,wakati wa kulala,slaaptyd
 life.daily_routine,chore,വീട്ടുജോലി,ਘਰ ਦਾ ਕੰਮ,घरको काम,ගෙදර වැඩ,ev işi,үй жұмысы,uy ishi,საოჯახო საქმე,տնային գործ,гэрийн ажил,үй иши,puna e shtëpisë,kućni posao,домашна работа,хатняя праца,heimilisverk,etxeko lana,tarefa doméstica,kazi za nyumbani,huistaak
-life.daily_routine,commute,യാത്ര,ਆਉਣ-ਜਾਣ,आवतजावत,ගමන් බිමන්,işə gediş,жұмысқа бару,ishga qatnash,სამსახურში სვლა,աշխատանքի գնալ,ажилдаа явах,жумушка баруу,udhëtimi në punë,putovanje na posao,патување до работа,дарога на працу,ferð í vinnu,lanerako bidea,desprazamento,safari ya kazini,pendel
+life.daily_routine,commute,ജോലിക്കുള്ള യാത്ര,ਆਉਣ-ਜਾਣ,आवतजावत,ගමන් බිමන්,işə gediş,жұмысқа бару,ishga qatnash,სამსახურში სვლა,աշխատանքի գնալ,ажилдаа явах,жумушка баруу,udhëtimi në punë,putovanje na posao,патување до работа,дарога на працу,ferð í vinnu,lanerako bidea,desprazamento,safari ya kazini,pendel
 life.daily_routine,deadline,അവസാന തീയതി,ਆਖ਼ਰੀ ਤਾਰੀਖ਼,म्याद,අවසාන දිනය,son tarix,мерзім,muddat,ბოლო ვადა,վերջնաժամկետ,эцсийн хугацаа,мөөнөт,afati,rok,рок,тэрмін,skilafrestur,epe-muga,prazo,tarehe ya mwisho,sperdatum
 life.daily_routine,errand,ചെറിയ ജോലി,ਛੋਟਾ ਕੰਮ,सानो काम,කුඩා වැඩ,xırda iş,ұсақ жұмыс,mayda ish,წვრილმანი საქმე,մանր գործ,жижиг ажил,майда иш,punë e vogël,obaveza,задача,дробная справа,erindi,egitekoa,recado,shughuli ndogo,boodskap
 life.daily_routine,evening,വൈകുന്നേരം,ਸ਼ਾਮ,साँझ,සවස,axşam,кеш,kechqurun,საღამო,երեկո,орой,кеч,mbrëmje,večer,вечер,вечар,kvöld,arratsaldea,serán,jioni,aand
-life.daily_routine,groceries,പലചരക്ക്,ਕਰਿਆਨਾ,किराना,සිල්ලර බඩු,ərzaq,азық-түлік,oziq-ovqat,სურსათი,մթերք,хүнсний бараа,азык-түлүк,ushqime,namirnice,намирници,прадукты,matvörur,janaria,compra,mboga,kruideniersware
+life.daily_routine,groceries,പലചരക്ക്,ਕਰਿਆਨਾ,किराना,සිල්ලර බඩු,ərzaq,азық-түлік,oziq-ovqat,სურსათი,մթերք,хүнсний бараа,азык-түлүк,ushqime,namirnice,намирници,прадукты,matvörur,janaria,compra,vyakula,kruideniersware
 life.daily_routine,meeting,യോഗം,ਮੀਟਿੰਗ,बैठक,රැස්වීම,görüş,жиналыс,uchrashuv,შეხვედრა,հանդիպում,хурал,жыйын,takim,sastanak,средба,сустрэча,fundur,bilera,reunión,mkutano,vergadering
 life.daily_routine,morning,രാവിലെ,ਸਵੇਰ,बिहान,උදේ,səhər,таң,ertalab,დილა,առավոտ,өглөө,эртең менен,mëngjes,jutro,утро,раніца,morgunn,goiza,mañá,asubuhi,oggend
 life.daily_routine,plan,പദ്ധതി,ਯੋਜਨਾ,योजना,සැලසුම,plan,жоспар,reja,გეგმა,ծրագիր,төлөвлөгөө,план,plan,plan,план,план,áætlun,plana,plan,mpango,plan
 life.daily_routine,prepare,ഒരുക്കുക,ਤਿਆਰ ਕਰਨਾ,तयार पार्नु,සූදානම් කිරීම,hazırlamaq,дайындау,tayyorlamoq,მომზადება,պատրաստել,бэлтгэх,даярдоо,përgatit,pripremiti,подготвува,рыхтаваць,undirbúa,prestatu,preparar,kuandaa,voorberei
 life.daily_routine,routine,ദിനചര്യ,ਰੋਜ਼ਾਨਾ ਕੰਮ,दिनचर्या,දෛනික පිළිවෙත,gündəlik rejim,күн тәртібі,kun tartibi,რუტინა,օրակարգ,өдөр тутмын дэглэм,күн тартиби,rutinë,rutina,рутина,распарадак,venja,errutina,rutina,ratiba ya kila siku,roetine
 life.daily_routine,schedule,സമയക്രമം,ਸਮਾਂ-ਸਾਰਣੀ,तालिका,කාලසටහන,cədvəl,кесте,jadval,განრიგი,ժամանակացույց,хуваарь,график,orar,raspored,распоред,расклад,stundaskrá,ordutegia,horario,ratiba,rooster
-life.daily_routine,snack,ലഘുഭക്ഷണം,ਹਲਕਾ ਖਾਣਾ,खाजा,කෙටි ආහාරය,qəlyanaltı,жеңіл тамақ,yengil ovqat,სწრაფი საჭმელი,նախուտեստ,хөнгөн зууш,жеңил тамак,ushqim i lehtë,užina,ужинка,перакус,snarl,mokadua,merenda,vitafunio,peuselhappie
+life.daily_routine,snack,ലഘുഭക്ഷണം,ਹਲਕਾ ਖਾਣਾ,खाजा,කෙටි ආහාරය,qəlyanaltı,жеңіл тамақ,yengil ovqat,სწრაფი საჭმელი,թեթև ուտեստ,хөнгөн зууш,жеңил тамак,ushqim i lehtë,užina,ужинка,перакус,snarl,mokadua,merenda,vitafunio,peuselhappie
 life.daily_routine,study,പഠിക്കുക,ਪੜ੍ਹਾਈ,अध्ययन,ඉගෙනීම,dərs oxumaq,сабақ оқу,dars qilmoq,სწავლა,սովորել,хичээллэх,сабак окуу,studioj,učiti,учи,вучыцца,læra,ikasi,estudar,kujifunza,studeer
 life.daily_routine,tidy,ക്രമീകരിക്കുക,ਸਲੀਕੇ ਨਾਲ ਰੱਖਣਾ,मिलाउनु,පිළිවෙළ කිරීම,səliqəyə salmaq,жинау,tartibga solmoq,დალაგება,կարգի բերել,цэвэрлэх,тартипке келтирүү,rregulloj,pospremiti,средува,прыбіраць,taka til,txukundu,ordenar,kupanga,opruim
 life.daily_routine,walk,നടക്കുക,ਸੈਰ,हिँड्नु,ඇවිදීම,gəzmək,серуендеу,sayr qilmoq,სეირნობა,զբոսնել,алхах,сейилдөө,shëtis,šetnja,шета,прагулка,ganga,ibili,pasear,kutembea,stap
@@ -104,7 +104,7 @@ life.daily_routine,comb,ചീപ്പ്,ਕੰਘੀ,कोइरो,පන�
 life.daily_routine,exercise,വ്യായാമം,ਕਸਰਤ,व्यायाम,ව්‍යායාම,idman,жаттығу,mashq,ვარჯიში,մարզանք,дасгал,көнүгүү,stërvitje,vježba,вежбање,практыкаванне,æfing,ariketa,exercicio,mazoezi,oefening
 life.daily_routine,jacket,ജാക്കറ്റ്,ਜੈਕਟ,ज्याकेट,ජැකට්,gödəkçə,күртеше,kurtka,ქურთუკი,բաճկոն,хүрэм,куртка,xhaketë,jakna,јакна,куртка,jakki,jaka,chaqueta,koti,baadjie
 life.daily_routine,keys,താക്കോലുകൾ,ਚਾਬੀਆਂ,साँचो,යතුරු,açarlar,кілттер,kalitlar,გასაღებები,բանալիներ,түлхүүр,ачкычтар,çelësa,ključevi,клучеви,ключы,lyklar,giltzak,chaves,funguo,sleutels
-life.daily_routine,laundry,അലക്ക്,ਕੱਪੜੇ ਧੋਣੇ,लुगा धुनु,රෙදි සෝදීම,camaşır,кір жуу,kir yuvish,სარეცხი,լվացք,угаалга,кир жуу,rroba për larje,veš,алишта,бялізна для мыцця,þvottur,garbikia,colada,nguo za kufua,wasgoed
+life.daily_routine,laundry,അലക്ക്,ਕੱਪੜੇ ਧੋਣੇ,लुगा धुनु,රෙදි සෝදීම,camaşır,кір жуу,kir yuvish,სარეცხი,լվացք,угаалга,кир жуу,rroba për larje,veš,перење алишта,бялізна для мыцця,þvottur,garbikia,colada,nguo za kufua,wasgoed
 life.daily_routine,nap,ഉച്ചമയക്കം,ਝਪਕੀ,छोटो निद्रा,කෙටි නින්ද,yatmaq,дәм алу,mudrash,წასვენება,քնած,богино нойр,эс алуу,dremitje,dremka,дремка,дрымота,lúr,siesta,sesta,usingizi mfupi,slapie
 life.daily_routine,office,ഓഫീസ്,ਦਫ਼ਤਰ,कार्यालय,කාර්යාලය,ofis,кеңсе,ofis,ოფისი,գրասենյակ,оффис,кеңсе,zyrë,ured,канцеларија,офіс,skrifstofa,bulegoa,oficina,ofisi,kantoor
 life.daily_routine,phone,ഫോൺ,ਫ਼ੋਨ,फोन,දුරකථනය,telefon,телефон,telefon,ტელეფონი,հեռախոս,утас,телефон,telefon,telefon,телефон,тэлефон,sími,telefonoa,teléfono,simu,foon
@@ -113,6 +113,6 @@ life.daily_routine,shower,കുളി,ਇਸ਼ਨਾਨ,नुहाइ,නා
 life.daily_routine,sleep,ഉറക്കം,ਨੀਂਦ,निद्रा,නින්ද,yuxu,ұйқы,uyqu,ძილი,քուն,нойр,уйку,fle,spavati,спие,сон,sofa,lo egin,durmir,kulala,slaap
 life.daily_routine,socks,സോക്സ്,ਜੁਰਾਬਾਂ,मोजा,මේස්,corab,шұлық,paypoq,წინდები,գուլպաներ,оймс,байпак,çorape,čarape,чорапи,шкарпэткі,sokkar,galtzerdiak,calcetíns,soksi,sokkies
 life.daily_routine,towel,തോർത്ത്,ਤੌਲੀਆ,तौलिया,තුවාය,dəsmal,орамал,sochiq,პირსახოცი,սրբիչ,алчуур,сүлгү,peshqir,peškir,пешкир,ручнік,handklæði,eskuoihala,toalla,taulo,handdoek
-life.daily_routine,traffic,ഗതാഗതം,ਆਵਾਜਾਈ,ट्राफिक,ගමනාගමනය,nəqliyyat,көлік қозғалысы,tirbandlik,მოძრაობა,երթևեկություն,түгжрэл,жол кыймылы,trafik,saobraćaj,сообраќај,рух транспарту,umferð,trafikoa,tráfico,msongamano,verkeer
+life.daily_routine,traffic,ഗതാഗതം,ਆਵਾਜਾਈ,ट्राफिक,ගමනාගමනය,nəqliyyat,көлік қозғалысы,yo'l harakati,მოძრაობა,երթևեկություն,замын хөдөлгөөн,жол кыймылы,trafik,saobraćaj,сообраќај,рух транспарту,umferð,trafikoa,tráfico,trafiki,verkeer
 life.daily_routine,wallet,പേഴ്സ്,ਬਟੂਆ,पर्स,පසුම්බිය,pul kisəsi,әмиян,hamyon,საფულე,դրամապանակ,түрийвч,капчык,kuletë,novčanik,паричник,кашалёк,veski,zorroa,carteira,pochi,beursie
 life.daily_routine,water,വെള്ളം,ਪਾਣੀ,पानी,වතුර,su,су,suv,წყალი,ջուր,ус,суу,ujë,voda,вода,вада,vatn,ura,auga,maji,water

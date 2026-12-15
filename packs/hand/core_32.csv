@@ -5,7 +5,7 @@ life.feelings,livid,livid de furie,tajtékzó,raivoissaan,έξαλλος,бес�
 life.feelings,tense,încordat,feszült,jännittynyt,τεταμένος,напрегнат,anspændt
 life.feelings,vexed,iritat,bosszús,ärtynyt,ενοχλημένος,раздразнен,irriteret
 life.feelings,bereft,lipsit de,megfosztott,menettänyt,στερημένος,лишен,berøvet
-life.feelings,elated,exaltat,boldog,haltioitunut,αγαλλιασμένος,въодушевен,løftet
+life.feelings,elated,exaltat,elragadtatott,haltioitunut,αγαλλιασμένος,въодушевен,løftet
 life.feelings,gloomy,posomorât,komor,synkkä,μελαγχολικός,мрачен,dyster
 life.feelings,hollow,gol pe dinăuntru,üres,tyhjä,άδειος,празен,tom
 life.feelings,morose,mohorât,mogorva,happamen,κατηφής,мрачен,gnaven
@@ -21,7 +21,7 @@ life.feelings,guarded,rezervat,óvatos,varovainen,επιφυλακτικός,п�
 life.feelings,hopeful,plin de speranță,reménykedő,toiveikas,αισιόδοξος,изпълнен с надежда,håbefuld
 life.feelings,pensive,gânditor,elgondolkodó,mietteliäs,σκεπτικός,замислен,eftertænksom
 life.feelings,wistful,nostalgic,vágyakozó,kaihoisa,νοσταλγικός,тъжно мечтателен,vemodig
-life.feelings,zealous,zelos,buzgó,innokas,ζηλωτής,ревностен,nidkær
+life.feelings,zealous,zelos,buzgó,innokas,ένθερμος,ревностен,nidkær
 life.feelings,agitated,agitat,izgatott,kiihtynyt,ταραγμένος,развълнуван,oprevet
 life.feelings,blissful,fericit,boldog,autuaallinen,μακάριος,блажен,salig
 life.feelings,dejected,abătut,csüggedt,masentunut,αποθαρρυμένος,унил,nedtrykt
@@ -32,7 +32,7 @@ life.feelings,jubilant,jubilant,ujjongó,riemuitseva,θριαμβευτικός,
 life.feelings,peaceful,pașnic,békés,rauhallinen,ειρηνικός,мирен,fredelig
 life.feelings,relieved,ușurat,megkönnyebbült,helpottunut,ανακουφισμένος,облекчен,lettet
 life.feelings,resigned,resemnat,beletörődött,alistunut,παραιτημένος,примирен,resigneret
-life.feelings,restless,neliniștit,nyugtalan,levoton,eκνευρισμένος,неспокоен,rastløs
+life.feelings,restless,neliniștit,nyugtalan,levoton,ανήσυχος,неспокоен,rastløs
 life.feelings,tranquil,liniștit,csendes,rauhallinen,ήρεμος,спокоен,rolig
 life.feelings,apathetic,apatic,apatikus,välinpitämätön,απαθής,апатичен,apatisk
 life.feelings,flustered,zăpăcit,zavarba jött,hämmentynyt,ταραγμένος,объркан,forvirret
@@ -49,10 +49,10 @@ life.feelings,distraught,deznădăjduit,kétségbeesett,järkyttynyt,ταραγ�
 life.feelings,frustrated,frustrat,frusztrált,turhautunut,απογοητευμένος,разочарован,frustreret
 life.feelings,optimistic,optimist,optimista,optimistinen,αισιόδοξος,оптимистичен,optimistisk
 life.feelings,remorseful,plin de remușcări,bűnbánó,katuvainen,μετανιωμένος,разкайващ се,angerfuld
-life.feelings,triumphant,triumfător,diadalmas,voitokas,θριαμβευτής,тържествуващ,triumferende
+life.feelings,triumphant,triumfător,diadalmas,voitokas,θριαμβευτικός,тържествуващ,triumferende
 life.feelings,dumbfounded,uluit,megdöbbent,mykistynyt,εμβρόντητος,онемял от изумление,målløs
-life.feelings,exasperated,exasperat,ingerült,kimeriä,εξοργισμένος,ожесточен,oprevet
-life.feelings,heartbroken,cu inima frântă,megtört szívű,sydän särkynyt,με ραγισμένη καρδιά,със сломено сърце,knust
+life.feelings,exasperated,exasperat,ingerült,kimeriä,εξοργισμένος,силно раздразнен,oprevet
+life.feelings,heartbroken,cu inima frântă,megtört szívű,sydän särkynyt,με ραγισμένη καρδιά,със сломено сърце,med knust hjerte
 life.feelings,incredulous,neîncrezător,hitetlen,epäuskoinen,δύσπιστος,недоверчив,vantro
 life.feelings,indifferent,indiferent,közömbös,välinpitämätön,αδιάφορος,безразличен,ligeglad
 life.feelings,melancholic,melancolic,melankolikus,melankolinen,μελαγχολικός,меланхоличен,melankolsk
@@ -93,7 +93,7 @@ study.opposites,flexible,flexibil,rugalmas,joustava,ευέλικτος,гъвк�
 study.opposites,optional,opțional,választható,valinnainen,προαιρετικός,по избор,valgfri
 study.opposites,reactive,reactiv,reaktív,reaktiivinen,αντιδραστικός,реактивен,reaktiv
 study.opposites,rigorous,riguros,szigorú,tiukka,αυστηρός,строг,stringent
-study.opposites,thorough,amănunțit,alapos,perusteellinen,διεξοδικός,основен,grundig
+study.opposites,thorough,amănunțit,alapos,perusteellinen,διεξοδικός,задълбочен,grundig
 study.opposites,ambiguous,ambiguu,kétértelmű,monitulkintainen,διφορούμενος,двусмислен,tvetydig
 study.opposites,authentic,autentic,hiteles,aito,αυθεντικός,автентичен,ægte
 study.opposites,competent,competent,hozzáértő,pätevä,ικανός,компетентен,kompetent
@@ -127,7 +127,7 @@ study.adjectives,sick,bolnav,beteg,sairas,άρρωστος,болен,syg
 study.adjectives,sure,sigur,biztos,varma,σίγουρος,сигурен,sikker
 study.adjectives,clear,clar,világos,selvä,καθαρός,ясен,klar
 study.adjectives,messy,dezordonat,rendetlen,sotkuinen,ακατάστατος,разхвърлян,rodet
-study.adjectives,wrong,greșit,helytelen,väärä,λάθος,грешен,forkert
+study.adjectives,wrong,greșit,helytelen,väärä,λανθασμένος,грешен,forkert
 study.adjectives,active,activ,aktív,aktiivinen,ενεργός,активен,aktiv
 study.adjectives,common,comun,gyakori,yleinen,συνηθισμένος,обикновен,almindelig
 study.adjectives,normal,normal,normális,normaali,κανονικός,нормален,normal
@@ -138,12 +138,12 @@ study.adjectives,strange,ciudat,furcsa,outo,παράξενος,странен,m�
 study.adjectives,tedious,plictisitor,unalmas,puuduttava,κουραστικός,скучен,kedelig
 study.adjectives,possible,posibil,lehetséges,mahdollinen,δυνατός,възможен,mulig
 study.adjectives,confident,încrezător,magabiztos,itsevarma,σίγουρος για τον εαυτό του,уверен,selvsikker
-study.adjectives,confusing,confuz,zavaros,hämmentävä,μπερδεμένος,объркващ,forvirrende
+study.adjectives,confusing,confuz,zavaros,hämmentävä,που μπερδεύει,объркващ,forvirrende
 study.adjectives,demanding,exigent,igényes,vaativa,απαιτητικός,взискателен,krævende
 study.adjectives,necessary,necesar,szükséges,tarpeellinen,απαραίτητος,необходим,nødvendig
-study.adjectives,rewarding,satisfăcător,kifizetődő,palkitseva,ικανοποιητικός,задоволителен,givende
+study.adjectives,rewarding,satisfăcător,kielégítő,palkitseva,ικανοποιητικός,задоволителен,givende
 study.adjectives,stressful,stresant,stresszes,stressaava,αγχωτικός,стресиращ,stressende
-study.adjectives,versatile,versatil,sokoldalú,monipuolinen,πολυμορφικός,многостранен,alsidig
+study.adjectives,versatile,versatil,sokoldalú,monipuolinen,πολύπλευρος,многостранен,alsidig
 study.adjectives,articulate,elocvent,ékesszóló,sujuvasanainen,εύγλωττος,красноречив,veltalende
 study.adjectives,impossible,imposibil,lehetetlen,mahdoton,αδύνατος,невъзможен,umulig
 study.adjectives,insightful,pătrunzător,éleslátású,oivaltava,οξυδερκής,проницателен,indsigtsfuld
@@ -154,8 +154,8 @@ study.adjectives,resourceful,ingenios,találékony,kekseliäs,εφευρετικ
 life.family_traits,fair,corect,igazságos,reilu,δίκαιος,справедлив,retfærdig
 life.family_traits,loyal,loial,hűséges,uskollinen,πιστός,лоялен,loyal
 life.family_traits,candid,sincer,őszinte,avoin,ειλικρινής,откровен,ærlig
-life.family_traits,caring,grijuliu,gondoskodó,huolehtiva,φροντισμένος,грижовен,omsorgsfuld
-life.family_traits,gentle,blând,szelíd,lempeä,ευγενικός,нежен,blid
+life.family_traits,caring,grijuliu,gondoskodó,huolehtiva,φροντιστικός,грижовен,omsorgsfuld
+life.family_traits,gentle,blând,szelíd,lempeä,ήπιος,нежен,blid
 life.family_traits,mature,matur,érett,kypsä,ώριμος,зрял,moden
 life.family_traits,modest,modest,szerény,vaatimaton,μετριόφρων,скромен,beskeden
 life.family_traits,devoted,devotat,odaadó,omistautunut,αφοσιωμένος,предан,hengiven
@@ -173,36 +173,36 @@ life.family_traits,ambitious,ambițios,ambiciózus,kunnianhimoinen,φιλόδο�
 life.family_traits,attentive,atent,figyelmes,tarkkaavainen,προσεκτικός,внимателен,opmærksom
 life.family_traits,committed,dedicat,elkötelezett,sitoutunut,αφοσιωμένος,отдаден,dedikeret
 life.family_traits,courteous,curtenitor,udvarias,kohtelias,ευγενικός,учтив,høflig
-life.family_traits,forgiving,îngăduitor,megbocsátó,anteeksiantava,επιεικής,снизходителен,tilgivende
+life.family_traits,forgiving,îngăduitor,megbocsátó,anteeksiantava,συγχωρητικός,прощаващ,tilgivende
 life.family_traits,impartial,imparțial,pártatlan,puolueeton,αμερόληπτος,безпристрастен,upartisk
-life.family_traits,nurturing,grijuliu,gondozó,hoivaava,φροντιστικός,отглеждащ,omsorgsfuld
+life.family_traits,nurturing,grijuliu,gondozó,hoivaava,φροντιστικός,грижовен,omsorgsfuld
 life.family_traits,resilient,rezistent,ellenálló,sitkeä,ανθεκτικός,устойчив,modstandsdygtig
 life.family_traits,steadfast,ferm,állhatatos,vankkumaton,ακλόνητος,непоколебим,standhaftig
-life.family_traits,altruistic,altruist,önzetlen,epäitsekäs,αλτρουιστής,алтруистичен,altruistisk
+life.family_traits,altruistic,altruist,önzetlen,epäitsekäs,αλτρουιστικός,алтруистичен,altruistisk
 life.family_traits,benevolent,binevoitor,jóindulatú,hyväntahtoinen,καλοπροαίρετος,благосклонен,velvillig
 life.family_traits,consistent,consecvent,következetes,johdonmukainen,συνεπής,последователен,konsekvent
 life.family_traits,dependable,de nădejde,megbízható,luotettava,αξιόπιστος,надежден,pålidelig
-life.family_traits,diplomatic,diplomat,diplomatikus,diplomaattinen,διπλωματικός,дипломатичен,diplomatisk
+life.family_traits,diplomatic,diplomatic,diplomatikus,diplomaattinen,διπλωματικός,дипломатичен,diplomatisk
 life.family_traits,empathetic,empatic,empatikus,empaattinen,ενσυναισθητικός,емпатичен,empatisk
 life.family_traits,harmonious,armonios,harmonikus,sopusointuinen,αρμονικός,хармоничен,harmonisk
 life.family_traits,hospitable,ospitalier,vendégszerető,vieraanvarainen,φιλόξενος,гостоприемен,gæstfri
-life.family_traits,idealistic,idealist,idealista,idealistinen,ιδεαλιστής,идеалистичен,idealistisk
+life.family_traits,idealistic,idealist,idealista,idealistinen,ιδεαλιστικός,идеалистичен,idealistisk
 life.family_traits,optimistic,optimist,optimista,optimistinen,αισιόδοξος,оптимистичен,optimistisk
 life.family_traits,principled,de principiu,elvhű,periaatteellinen,με αρχές,принципен,principfast
 life.family_traits,respectful,respectuos,tiszteletteljes,kunnioittava,σεβαστικός,уважителен,respektfuld
 life.family_traits,supportive,de sprijin,támogató,tukeva,υποστηρικτικός,подкрепящ,støttende
 life.family_traits,thoughtful,grijuliu,megfontolt,huomaavainen,στοχαστικός,внимателен,omtænksom
 life.family_traits,charismatic,carismatic,karizmatikus,karismaattinen,χαρισματικός,харизматичен,karismatisk
-life.family_traits,considerate,binevoitor,figyelmes,huomaavainen,ευγενικός,съобразителен,hensynsfuld
+life.family_traits,considerate,plin de considerație,figyelmes,huomaavainen,ευγενικός,съобразителен,hensynsfuld
 life.family_traits,cooperative,cooperant,együttműködő,yhteistyökykyinen,συνεργάσιμος,сговорчив,samarbejdsvillig
 life.family_traits,disciplined,disciplinat,fegyelmezett,kurinalainen,πειθαρχημένος,дисциплиниран,disciplineret
 life.family_traits,encouraging,încurajator,bátorító,rohkaiseva,ενθαρρυντικός,насърчаващ,opmuntrende
 life.family_traits,hardworking,muncitor,szorgalmas,ahkera,εργατικός,трудолюбив,hårdtarbejdende
-life.family_traits,imaginative,imaginativ,fantáziadús,mielikuvituksellinen,ευφάνταστος,въображателен,fantasifuld
+life.family_traits,imaginative,imaginativ,fantáziadús,mielikuvituksellinen,ευφάνταστος,с богато въображение,fantasifuld
 life.family_traits,independent,independent,független,riippumaton,ανεξάρτητος,независим,uafhængig
 life.family_traits,industrious,harnic,szorgos,ahkera,φιλόπονος,работлив,flittig
 life.family_traits,trustworthy,de încredere,megbízható,luotettava,άξιος εμπιστοσύνης,достоен за доверие,troværdig
 life.family_traits,affectionate,afectuos,szeretetteljes,hellä,στοργικός,привързан,kærlig
-life.family_traits,collaborative,colaborativ,együttműködő,yhteistyöhön perustuva,συνεργατικός,съвместен,samarbejdende
+life.family_traits,collaborative,colaborativ,együttműködő,yhteistyöhön perustuva,συνεργατικός,основан на сътрудничество,samarbejdende
 life.family_traits,compassionate,compasiv,együttérző,myötätuntoinen,συμπονετικός,състрадателен,medfølende
 life.family_traits,conscientious,conștiincios,lelkiismeretes,tunnollinen,ευσυνείδητος,съвестен,samvittighedsfuld
