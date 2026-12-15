@@ -587,3 +587,7 @@ Reviewed chunk 8 for ur, uz, vi, zh and zh_Hant, and chunk 9 for af, ar, az, be,
 ## Batch 78 · Correct answered-card wording in chunk 9
 
 Reviewed chunk 9 for gl, gu, hi, hr, hu, hy, id, is, it, ja, ka, kk, kn, ko, ky, lt, lv, mk, ml, mn, mr, ms, nb, ne and nl. Corrected 21 strings. Verified all 71 locales. ARB meaning review is at 653 of 888.
+
+## Batch 79 · Finish chunk 9 and start chunk 10
+
+Reviewed chunk 9 for pa, pl, pt, ro, ru, si, sk, sl, sq, sr, sv, sw, ta, te, th, tr, uk, ur, uz, vi, zh and zh_Hant, and chunk 10 for af, ar and az. Corrected 39 strings. Verified all 71 locales. ARB meaning review is at 678 of 888.
