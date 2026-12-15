@@ -731,7 +731,7 @@ study.verbs_motion,move,liikuma
 study.verbs_motion,travel,reisima
 study.verbs_motion,fly,lendama
 study.verbs_motion,swim,ujuma
-study.verbs_motion,ride,ratsutama
+study.verbs_motion,ride,sõitma
 study.verbs_motion,drive,juhtima
 study.verbs_motion,carry,kandma
 study.verbs_motion,push,lükkama
@@ -739,7 +739,7 @@ study.verbs_motion,pull,tõmbama
 study.verbs_mind,think,mõtlema
 study.verbs_mind,know,teadma
 study.verbs_mind,understand,mõistma
-study.verbs_mind,remember,meenutama
+study.verbs_mind,remember,mäletama
 study.verbs_mind,forget,unustama
 study.verbs_mind,believe,uskuma
 study.verbs_mind,decide,otsustama
@@ -768,7 +768,7 @@ study.business,contract,leping
 study.business,customer service,klienditugi
 study.business,profit,kasum
 study.business,price list,hinnakiri
-study.business,invoice,müügiarve
+study.business,invoice,arve
 study.business,meeting room,koosolekuruum
 study.business,project,projekt
 study.business,deadline,tähtaeg
@@ -1053,7 +1053,7 @@ world.plants_trees,plant,taim
 world.farm,farm,talu
 world.farm,farmer,põllumees
 world.farm,field,põld
-world.farm,crop,saak
+world.farm,crop,põllukultuur
 world.farm,harvest,lõikus
 world.farm,plow,kündma
 world.farm,tractor,traktor
@@ -1117,7 +1117,7 @@ world.environment,plastic,plast
 world.environment,trash can,prügikast
 world.environment,reuse,taaskasutama
 world.environment,green,roheline
-world.environment,wildlife,metsloomad
+world.environment,wildlife,elusloodus
 world.environment,natural resources,loodusvarad
 world.environment,planet earth,planeet Maa
 world.environment,temperature rise,temperatuuri tõus
@@ -1131,7 +1131,7 @@ world.buildings_places,mosque,mošee
 world.buildings_places,library,raamatukogu
 world.buildings_places,post office,postkontor
 world.buildings_places,police station,politseijaoskond
-world.buildings_places,fire station,päästekomando
+world.buildings_places,fire station,päästedepoo
 world.buildings_places,market place,turuplats
 world.buildings_places,park,park
 world.buildings_places,museum,muuseum
@@ -1227,7 +1227,7 @@ world.sports_fitness,yoga,jooga
 world.sports_fitness,gym,jõusaal
 world.sports_fitness,coach,treener
 world.sports_fitness,team sport,meeskonnaspordiala
-world.sports_fitness,match,võistlus
+world.sports_fitness,match,matš
 world.sports_fitness,goal,värav
 world.sports_fitness,referee,kohtunik
 world.sports_fitness,winner,võitja
@@ -1260,7 +1260,7 @@ world.professions,plumber,torulukksepp
 world.professions,electrician,elektrik
 world.professions,mechanic,mehaanik
 world.professions,cook,kokk
-world.professions,shopkeeper,poeomanik
+world.professions,shopkeeper,poepidaja
 world.professions,accountant,raamatupidaja
 world.professions,programmer,programmeerija
 world.professions,writer,kirjanik
@@ -1288,7 +1288,7 @@ world.workplace_tools,badge,märk
 world.workplace_tools,forklift,kahveltõstuk
 world.workplace_tools,crane,kraana
 world.workplace_tools,bulldozer,buldooser
-world.workplace_tools,wheelbarrow,käru
+world.workplace_tools,wheelbarrow,aiakäru
 world.workplace_tools,workbench,töölaud
 world.safety,danger,oht
 world.safety,safe,turvaline
@@ -1312,7 +1312,7 @@ world.safety,accident,õnnetus
 world.safety,lost,eksinud
 world.safety,slippery,libe
 world.safety,do not touch,mitte puutuda
-world.safety,no entry,sissesõit keelatud
+world.safety,no entry,sisenemine keelatud
 world.safety,careful driving,sõitke ettevaatlikult
 world.directions,left,vasak
 world.directions,right,parem
@@ -1456,7 +1456,7 @@ world.birds_insects,wing,tiib
 world.birds_insects,nest,pesa
 world.birds_insects,feather,sulg
 world.birds_insects,beehive,mesilastaru
-world.sea_life,fish,kalaliik
+world.sea_life,fish,kala
 world.sea_life,whale,vaal
 world.sea_life,dolphin,delfiin
 world.sea_life,shark,hai
@@ -1468,7 +1468,7 @@ world.sea_life,crab animal,merekrabi
 world.sea_life,lobster,homaar
 world.sea_life,seal,hüljes
 world.sea_life,turtle sea,merikilpkonn
-world.sea_life,clam,rannakarp
+world.sea_life,clam,karp
 world.sea_life,seaweed,vetikas
 world.sea_life,fin,uim
 world.sea_life,scales,soomused
@@ -1488,7 +1488,7 @@ life.body_health,ankle,pahkluu
 life.body_health,toe,varvas
 life.body_health,waist,piht
 life.body_health,throat,kurk
-life.body_health,lung,kopsud
+life.body_health,lung,kops
 life.body_health,kidney,neer
 life.body_health,spine,selgroog
 life.body_health,vein,veen
@@ -1541,7 +1541,7 @@ study.verbs_daily,eat,sööma
 study.verbs_daily,drink,jooma
 study.verbs_daily,sleep,magama
 study.verbs_daily,wake up,ärkama
-study.verbs_daily,wear,selga panema
+study.verbs_daily,wear,kandma
 study.verbs_daily,open,avama
 study.verbs_daily,close,sulgema
 study.verbs_daily,buy,ostma
@@ -1564,7 +1564,7 @@ study.verbs_daily,rest,puhkama
 study.verbs_daily,born,sündima
 study.verbs_daily,grow up,suureks kasvama
 study.verbs_daily,die,surema
-life.produce,grape,viinamarjad
+life.produce,grape,viinamari
 life.produce,apple,õun
 life.produce,banana,banaan
 life.produce,mango,mango
@@ -1605,7 +1605,7 @@ life.spices_grains,clove,nelk
 life.spices_grains,vinegar,äädikas
 life.spices_grains,lentils,läätsed
 life.spices_grains,chickpeas,kikerherned
-life.spices_grains,oats,kaerahelbed
+life.spices_grains,oats,kaer
 life.spices_grains,semolina,manna
 life.spices_grains,yeast,pärm
 life.spices_grains,baking powder,küpsetuspulber
@@ -1634,11 +1634,11 @@ life.clothing,pajamas,pidžaama
 life.clothing,traditional dress,rahvarõivas
 life.clothing,headscarf,pearätik
 life.clothing,turban,turban
-life.clothing,cap,nokkmüts
+life.clothing,cap,müts
 life.clothing,raincoat,vihmamantel
-life.clothing,gloves clothing,talvekindad
+life.clothing,gloves clothing,kindad
 life.clothing,umbrella,vihmavari
-life.clothing,uniform clothing,töörõivad
+life.clothing,uniform clothing,vormiriietus
 home.furniture,sofa bed,diivanvoodi
 home.furniture,bunk bed,narivoodi
 home.furniture,dressing table,meigilaud
@@ -1646,15 +1646,15 @@ home.furniture,wall shelf,seinariiul
 home.furniture,office chair,kontoritool
 home.furniture,folding chair,kokkupandav tool
 home.furniture,chest,kirst
-home.furniture,screen divider,vahesein
-home.house_rooms,dining room,sööginurk
+home.furniture,screen divider,sirm
+home.house_rooms,dining room,söögituba
 home.house_rooms,children's room,lastetuba
 home.house_rooms,prayer room,palveruum
 home.house_rooms,terrace,terrass
 home.house_rooms,porch,veranda
 home.house_rooms,courtyard,siseõu
 home.house_rooms,pantry,sahver
-home.house_rooms,stairs,trepiastmed
+home.house_rooms,stairs,trepp
 home.house_rooms,chimney,korsten
 home.house_rooms,fence,tara
 home.tools_repair,paint,värv
@@ -1692,12 +1692,12 @@ home.electronics,turn off,välja lülitama
 home.electronics,charge,laadima
 home.electronics,plug in,ühendama
 life.drinks,cup of tea,tass teed
-life.drinks,cup of water,klaas vett
+life.drinks,cup of water,tass vett
 life.drinks,glass,joogiklaas
 life.drinks,bottle,pudel
 life.drinks,jug,kann
 life.drinks,straw,kõrs
-life.drinks,sugar in tea,suhkur teega
+life.drinks,sugar in tea,suhkur tees
 life.drinks,black tea,must tee
 life.drinks,spiced tea,vürtsitee
 life.drinks,sweet drink,magus jook
@@ -1717,7 +1717,7 @@ life.dairy_bakery,boiled egg,keedumuna
 life.dairy_bakery,fried egg,praemuna
 life.dairy_bakery,whipped cream,vahukoor
 life.dairy_bakery,loaf,leivapäts
-life.dairy_bakery,crumb,raasuke
+life.dairy_bakery,crumb,puru
 life.dairy_bakery,crust,koorik
 life.meat_fish,rice and chicken,riis kanaga
 life.meat_fish,fish curry,kalakarri
@@ -1727,12 +1727,12 @@ life.meat_fish,sausage,vorst
 life.meat_fish,fresh meat,värske liha
 life.meat_fish,fishing net,kalavõrk
 life.meat_fish,fishbone,kalaluu
-life.meat_fish,egg,kanamuna
+life.meat_fish,egg,muna
 life.restaurant,waitress,ettekandjanna
 life.restaurant,buffet,rootsi laud
 life.restaurant,fast food,kiirtoit
 life.restaurant,café,kohvik
-life.restaurant,canteen,sööklas
+life.restaurant,canteen,söökla
 life.restaurant,sweet dish,magus roog
 life.restaurant,spicy food,vürtsikas toit
 life.restaurant,not spicy,mitte vürtsikas
@@ -1759,7 +1759,7 @@ life.medical,sick,haige
 life.medical,sore throat,kurguvalu
 life.medical,runny nose,nohu
 life.medical,sneeze,aevastamine
-life.medical,dizzy,pearinglus
+life.medical,dizzy,uimane
 life.medical,vomit,oksendamine
 life.medical,diarrhea,kõhulahtisus
 life.medical,rash,lööve
