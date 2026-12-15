@@ -293,7 +293,7 @@ life.cooking_methods,heat,lämmittää
 life.cooking_methods,cool down,jäähdyttää
 life.cooking_methods,taste,maistaa
 life.cooking_methods,serve,tarjoilla
-life.cooking_methods,stew,muhennos
+life.cooking_methods,stew,hauduttaa
 life.cooking_methods,sprinkle,ripotella
 life.cooking_methods,cut into cubes,pilkkoa kuutioiksi
 life.cooking_methods,cooked,keitetty
@@ -478,10 +478,10 @@ life.kids_play,swing,keinu
 life.kids_play,playground,leikkipuisto
 life.kids_play,kite,leija
 life.kids_play,balloon,ilmapallo
-life.kids_play,crayon,värikynät
+life.kids_play,crayon,värikynä
 life.kids_play,coloring book,värityskirja
 life.kids_play,story,tarina
-life.kids_play,hide and seek,piilosta
+life.kids_play,hide and seek,piiloleikki
 life.kids_play,jump rope,hyppynaru
 life.kids_play,marbles,marmorikuulat
 life.kids_play,toy car,leluauto
@@ -561,7 +561,7 @@ study.subjects,engineering,tekniikka
 study.subjects,law,oikeustiede
 study.subjects,astronomy,tähtitiede
 study.subjects,handwriting,käsiala
-study.subjects,reading,ääneen lukeminen
+study.subjects,reading,lukeminen
 study.subjects,spelling,oikeinkirjoitus
 study.subjects,subject,oppiaine
 study.math,number,luku
@@ -850,7 +850,7 @@ study.language_learning,mistake,virhe
 study.language_learning,correct,korjata
 study.language_learning,practice,harjoitus
 study.language_learning,lesson,oppitunti
-study.language_learning,accent,korostus
+study.language_learning,accent,aksentti
 study.language_learning,native speaker,äidinkielenpuhuja
 study.language_learning,fluent,sujuva
 study.language_learning,beginner,aloittelija
@@ -942,7 +942,7 @@ study.calendar,second,sekunti
 study.calendar,noon,keskipäivä
 study.calendar,midnight,keskiyö
 study.calendar,calendar,kalenteri
-study.calendar,day of the month,päivämäärä
+study.calendar,day of the month,kuukauden päivä
 study.calendar,holiday,pyhäpäivä
 study.calendar,Ramadan,ramadan
 study.calendar,Eid,id
@@ -1053,7 +1053,7 @@ world.plants_trees,plant,kasvi
 world.farm,farm,maatila
 world.farm,farmer,maanviljelijä
 world.farm,field,pelto
-world.farm,crop,sato
+world.farm,crop,viljelykasvi
 world.farm,harvest,sadonkorjuu
 world.farm,plow,kyntää
 world.farm,tractor,traktori
@@ -1095,12 +1095,12 @@ world.space,universe,maailmankaikkeus
 world.space,satellite,satelliitti
 world.space,space,avaruus
 world.space,light year,valovuosi
-world.space,crescent moon,uusikuu
+world.space,crescent moon,kuunsirppi
 world.space,full moon,täysikuu
 world.space,night sky,yötaivas
 world.environment,nature,luonto
 world.environment,environment,ympäristö
-world.environment,pollution,saaste
+world.environment,pollution,saastuminen
 world.environment,recycling,kierrätys
 world.environment,waste,jäte
 world.environment,climate,ilmasto
@@ -1119,7 +1119,7 @@ world.environment,reuse,käyttää uudelleen
 world.environment,green,vihreä
 world.environment,wildlife,villieläimet
 world.environment,natural resources,luonnonvarat
-world.environment,planet earth,maapallomme
+world.environment,planet earth,maapallo
 world.environment,temperature rise,lämpötilan nousu
 world.environment,garbage,roskat
 world.buildings_places,house,talo
@@ -1266,7 +1266,7 @@ world.professions,programmer,ohjelmoija
 world.professions,writer,kirjailija
 world.professions,artist,taiteilija
 world.professions,scientist,tiedemies
-world.professions,pharmacist,proviisori
+world.professions,pharmacist,farmaseutti
 world.workplace_tools,computer desk,tietokonepöytä
 world.workplace_tools,stapler,nitoja
 world.workplace_tools,scissors,sakset
