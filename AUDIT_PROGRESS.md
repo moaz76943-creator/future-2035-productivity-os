@@ -615,3 +615,7 @@ Reviewed chunk 11 for lv, mk, ml, mn, mr, ms, nb, ne, nl, pa, pl, pt, ro, ru, si
 ## Batch 85 · Finish chunk 11 and start chunk 12
 
 Reviewed chunk 11 for uk, ur, uz, vi, zh and zh_Hant, and chunk 12 for af, ar, az, be, bg, bn, bs, ca, cs, da, de, el, en, es, et, eu, fa, fi and fil. Corrected 126 strings. Verified all 71 locales. ARB meaning review is at 828 of 888.
+
+## Batch 86 · Correct sharing and phrase wording in chunk 12
+
+Reviewed chunk 12 for fr, gl, gu, hi, hr, hu, hy, id, is, it, ja, ka, kk, kn, ko, ky, lt, lv, mk, ml, mn, mr, ms, nb and ne. Corrected 94 strings. Verified all 71 locales. ARB meaning review is at 853 of 888.
