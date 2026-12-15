@@ -786,7 +786,7 @@ study.business,resume,
 study.business,trade,söwda
 study.documents,document,resminama
 study.documents,form,
-study.documents,signature,goluň
+study.documents,signature,gol
 study.documents,passport,pasport
 study.documents,identity card,
 study.documents,certificate,
@@ -1103,7 +1103,7 @@ world.environment,environment,daşky gurşaw
 world.environment,pollution,
 world.environment,recycling,
 world.environment,waste,
-world.environment,climate,howa
+world.environment,climate,klimat
 world.environment,energy saving,
 world.environment,solar energy,
 world.environment,wind energy,
@@ -1251,7 +1251,7 @@ world.professions,pilot,
 world.professions,nurse,
 world.professions,lawyer,ýurist
 world.professions,judge,kazy
-world.professions,police officer,polisiýa
+world.professions,police officer,polisiýa işgäri
 world.professions,firefighter,
 world.professions,baker,çörekçi
 world.professions,tailor,tikinçi
@@ -1299,7 +1299,7 @@ world.safety,emergency exit,
 world.safety,help,
 world.safety,police,
 world.safety,warning,duýduryş
-world.safety,alarm,aladaly
+world.safety,alarm,howsala
 world.safety,first aid kit,
 world.safety,seat belt safety,
 world.safety,helmet safety,
@@ -1446,7 +1446,7 @@ world.birds_insects,bee,
 world.birds_insects,butterfly,
 world.birds_insects,ant,garynja
 world.birds_insects,fly,
-world.birds_insects,mosquito,ysmaz
+world.birds_insects,mosquito,çybyn
 world.birds_insects,spider,möý
 world.birds_insects,beetle,
 world.birds_insects,grasshopper,
@@ -1486,7 +1486,7 @@ life.body_health,nail,
 life.body_health,wrist,
 life.body_health,ankle,
 life.body_health,toe,
-life.body_health,waist,bel
+life.body_health,waist,bil
 life.body_health,throat,bogaz
 life.body_health,lung,öýken
 life.body_health,kidney,böwrek
@@ -1572,7 +1572,7 @@ life.produce,watermelon,garpyz
 life.produce,melon,gawun
 life.produce,pear,armyt
 life.produce,peach,şetdaly
-life.produce,plum,erik
+life.produce,plum,garaly
 life.produce,fig,injir
 life.produce,pomegranate,nar
 life.produce,strawberry,
@@ -1588,11 +1588,11 @@ life.produce,beans,noýba
 life.produce,okra,
 life.produce,radish,turp
 life.produce,beetroot,
-life.produce,pumpkin,gabak
+life.produce,pumpkin,kädi
 life.produce,lettuce,salat
 life.produce,coriander,kişnişi
 life.produce,parsley,petruşka
-life.produce,mint,ýalpyz
+life.produce,mint,narpyz
 life.produce,green chili,
 life.spices_grains,oil,
 life.spices_grains,salt,duz
@@ -1616,7 +1616,7 @@ life.spices_grains,garlic clove,
 life.spices_grains,cooking oil,
 life.clothing,shirt,köýnek
 life.clothing,trousers,balak
-life.clothing,dress,eşik
+life.clothing,dress,köýnek
 life.clothing,skirt,ýubka
 life.clothing,coat,palto
 life.clothing,sweater,sviter
@@ -1637,7 +1637,7 @@ life.clothing,turban,
 life.clothing,cap,tahýa
 life.clothing,raincoat,
 life.clothing,gloves clothing,
-life.clothing,umbrella,jetir
+life.clothing,umbrella,saýawan
 life.clothing,uniform clothing,
 home.furniture,sofa bed,
 home.furniture,bunk bed,
