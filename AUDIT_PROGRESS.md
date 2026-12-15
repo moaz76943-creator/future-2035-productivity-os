@@ -575,3 +575,7 @@ Reviewed chunk 7 for sq, sr, sv, sw, ta, te, th, tr, uk, ur, uz, vi, zh and zh_H
 ## Batch 75 · Correct recall and mature terminology in chunk 8
 
 Reviewed chunk 8 for el, es, et, eu, fa, fi, fil, fr, gl, gu, hi, hr, hu, hy, id, is, it, ja, ka, kk, kn, ko, ky, lt and lv. Corrected 89 strings. Verified all 71 locales. ARB meaning review is at 578 of 888.
+
+## Batch 76 · Correct duplicate and save wording in chunk 8
+
+Reviewed chunk 8 for mk, ml, mn, mr, ms, nb, ne, nl, pa, pl, pt, ro, ru, si, sk, sl, sq, sr, sv, sw, ta, te, th, tr and uk. Corrected 133 strings. Verified all 71 locales. ARB meaning review is at 603 of 888.
