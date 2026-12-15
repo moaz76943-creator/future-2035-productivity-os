@@ -16,9 +16,9 @@ home.furniture,coffee table,kafijas galdiņš
 home.furniture,mirror,spogulis
 home.furniture,carpet,paklājs
 home.furniture,curtain,aizkars
-home.furniture,cushion,dīvāna spilvens
+home.furniture,cushion,spilvens
 home.furniture,bench,sols
-home.furniture,cupboard,trauku skapis
+home.furniture,cupboard,skapis
 home.furniture,crib,bērnu gultiņa
 home.furniture,hanger,pakaramais
 home.furniture,shoe rack,apavu plaukts
@@ -40,7 +40,7 @@ home.house_rooms,yard,pagalms
 home.house_rooms,garden,dārzs
 home.house_rooms,guest room,viesu istaba
 home.house_rooms,study room,kabinets
-home.house_rooms,storeroom,pieliekamais
+home.house_rooms,storeroom,noliktavas telpa
 home.house_rooms,laundry room,veļas mazgātava
 home.house_rooms,entrance,ieeja
 home.house_rooms,ceiling,griesti
@@ -66,7 +66,7 @@ home.tools_repair,sandpaper,smilšpapīrs
 home.tools_repair,spirit level,līmeņrādis
 home.tools_repair,flashlight,kabatas lukturis
 home.tools_repair,extension cord,pagarinātājs
-home.tools_repair,spanner,dakšatslēga
+home.tools_repair,spanner,uzgriežņu atslēga
 home.tools_repair,chisel,kalts
 home.tools_repair,shovel,lāpsta
 home.tools_repair,rope,virve
@@ -81,7 +81,7 @@ home.electronics,charger,lādētājs
 home.electronics,battery,baterija
 home.electronics,headset,austiņas ar mikrofonu
 home.electronics,keyboard,tastatūra
-home.electronics,computer mouse,pele
+home.electronics,computer mouse,datorpele
 home.electronics,monitor,monitors
 home.electronics,printer,printeris
 home.electronics,camera,fotoaparāts
@@ -99,9 +99,9 @@ home.bedding_laundry,pillow,spilvens
 home.bedding_laundry,blanket,sega
 home.bedding_laundry,bed sheet,palags
 home.bedding_laundry,mattress,matracis
-home.bedding_laundry,quilt,dūnu sega
+home.bedding_laundry,quilt,vatēta sega
 home.bedding_laundry,pillowcase,spilvendrāna
-home.bedding_laundry,duvet,vatēta sega
+home.bedding_laundry,duvet,dūnu sega
 home.bedding_laundry,detergent,mazgāšanas līdzeklis
 home.bedding_laundry,washing machine,veļas mazgājamā mašīna
 home.bedding_laundry,clothesline,veļas aukla
@@ -130,10 +130,10 @@ home.cooking_tools,measuring cup,mērtrauks
 home.cooking_tools,pressure cooker,spiedkatls
 home.cooking_tools,teapot,tējas kanniņa
 home.cooking_tools,tongs,virtuves knaibles
-home.cooking_tools,peeler,nazis kartupeļu mizošanai
-home.cooking_tools,baking tray,cepešpanna
+home.cooking_tools,peeler,mizotājs
+home.cooking_tools,baking tray,cepamā plātne
 home.cooking_tools,lid,vāks
-home.cooking_tools,mortar and pestle,piesta
+home.cooking_tools,mortar and pestle,piesta ar piestalu
 home.cooking_tools,oven mitt,virtuves cimds
 home.cooking_tools,blender,blenderis
 home.cooking_tools,strainer,siets
@@ -149,11 +149,11 @@ home.doors_windows,gate,vārti
 home.doors_windows,glass,stikls
 home.doors_windows,curtain rod,aizkaru stienis
 home.doors_windows,shutter,slēģi
-home.doors_windows,doorway,durvju ailē
+home.doors_windows,doorway,durvju aila
 home.doors_windows,frame,ietvars
-home.doors_windows,screen door,sietiņa durvis
+home.doors_windows,screen door,sieta durvis
 home.doors_windows,blinds,žalūzijas
-home.doors_windows,peephole,actiņa durvīs
+home.doors_windows,peephole,durvju actiņa
 home.doors_windows,latch,aizbīdnis
 home.doors_windows,knock,klauvēšana
 home.decor_light,lamp,lampa
@@ -165,7 +165,7 @@ home.decor_light,picture frame,bilžu rāmis
 home.decor_light,painting,gleznojums
 home.decor_light,wallpaper,tapetes
 home.decor_light,clock,pulkstenis
-home.decor_light,rug,nelielais paklājs
+home.decor_light,rug,paklājs
 home.decor_light,flower pot,puķu pods
 home.decor_light,night light,naktslampiņa
 home.decor_light,lantern,laterna
@@ -185,7 +185,7 @@ life.drinks,orange juice,apelsīnu sula
 life.drinks,apple juice,ābolu sula
 life.drinks,mineral water,minerālūdens
 life.drinks,sparkling water,gāzēts ūdens
-life.drinks,soda,bezalkoholiskais dzēriens
+life.drinks,soda,gāzēts bezalkoholiskais dzēriens
 life.drinks,smoothie,smūtijs
 life.drinks,milkshake,piena kokteilis
 life.drinks,green tea,zaļā tēja
@@ -218,9 +218,9 @@ life.dairy_bakery,muffin,mafins
 life.dairy_bakery,baguette,bagete
 life.dairy_bakery,flatbread,plāna maize
 life.dairy_bakery,fresh cheese,svaigs siers
-life.dairy_bakery,ghee,attaukots sviests
+life.dairy_bakery,ghee,dzidrināts sviests
 life.dairy_bakery,cream cheese,krēmsiers
-life.dairy_bakery,sliced bread,šķēlēta maize
+life.dairy_bakery,sliced bread,šķēlēs sagriezta maize
 life.dairy_bakery,whole wheat bread,pilngraudu maize
 life.dairy_bakery,egg,ola
 life.dairy_bakery,baked,cepts
@@ -233,7 +233,7 @@ life.meat_fish,shrimp,garnele
 life.meat_fish,tuna,tuncis
 life.meat_fish,salmon,lasis
 life.meat_fish,minced meat,malta gaļa
-life.meat_fish,meatball,kotlete
+life.meat_fish,meatball,frikadele
 life.meat_fish,kebab,kebabs
 life.meat_fish,grilled chicken,grilēta vista
 life.meat_fish,roast,cepetis
@@ -258,7 +258,7 @@ life.sweets_snacks,nuts,rieksti
 life.sweets_snacks,almond,mandele
 life.sweets_snacks,peanut,zemesrieksts
 life.sweets_snacks,cashew,indijas rieksts
-life.sweets_snacks,raisin,rozīnes
+life.sweets_snacks,raisin,rozīne
 life.sweets_snacks,dates,datoles
 life.sweets_snacks,honey,medus
 life.sweets_snacks,jam,ievārījums
@@ -280,23 +280,23 @@ life.cooking_methods,grill,cept uz restēm
 life.cooking_methods,steam,tvaicēt
 life.cooking_methods,roast,
 life.cooking_methods,stir,maisīt
-life.cooking_methods,chop,sasmalcināt
+life.cooking_methods,chop,sakapāt
 life.cooking_methods,slice,sagriezt šķēlēs
 life.cooking_methods,peel,mizot
 life.cooking_methods,mix,samaisīt
 life.cooking_methods,knead,mīcīt
 life.cooking_methods,pour,liet
-life.cooking_methods,season,garšot ar garšvielām
+life.cooking_methods,season,pievienot garšvielas
 life.cooking_methods,wash vegetables,nomazgāt dārzeņus
 life.cooking_methods,cook,gatavot
 life.cooking_methods,heat,sasildīt
 life.cooking_methods,cool down,atdzesēt
 life.cooking_methods,taste,nogaršot
 life.cooking_methods,serve,pasniegt
-life.cooking_methods,stew,sautējums
+life.cooking_methods,stew,sautēt
 life.cooking_methods,sprinkle,apbērt
 life.cooking_methods,cut into cubes,sagriezt kubiņos
-life.cooking_methods,cooked,vārīts
+life.cooking_methods,cooked,pagatavots
 life.restaurant,restaurant,restorāns
 life.restaurant,menu,ēdienkarte
 life.restaurant,waiter,viesmīlis
@@ -328,11 +328,11 @@ life.personal_care,toothbrush,zobu suka
 life.personal_care,toothpaste,zobu pasta
 life.personal_care,towel,dvielis
 life.personal_care,comb,ķemme
-life.personal_care,razor,bārdas nazis
+life.personal_care,razor,skuveklis
 life.personal_care,perfume,smaržas
 life.personal_care,lotion,losjons
 life.personal_care,sunscreen,saules aizsargkrēms
-life.personal_care,nail clipper,nagu šķērītes
+life.personal_care,nail clipper,nagu knaiblītes
 life.personal_care,tissue,papīra salvete
 life.personal_care,deodorant,dezodorants
 life.personal_care,hair oil,matu eļļa
@@ -341,7 +341,7 @@ life.personal_care,mouthwash,mutes skalojamais
 life.personal_care,miswak,
 life.personal_care,face wash,sejas mazgāšanas līdzeklis
 life.personal_care,hand wash,roku ziepes
-life.personal_care,bath,peldēšanās
+life.personal_care,bath,mazgāšanās vannā
 life.personal_care,haircut,matu griešana
 life.personal_care,beard,bārda
 life.personal_care,clean hands,tīras rokas
@@ -403,17 +403,17 @@ life.relationships,teacher,skolotājs
 life.relationships,guest,viesis
 life.relationships,host,saimnieks
 life.relationships,relative,radinieks
-life.relationships,cousin,brālēns
+life.relationships,cousin,brālēns vai māsīca
 life.relationships,uncle,tēvocis
-life.relationships,aunt,krustmāte
+life.relationships,aunt,tante
 life.relationships,grandfather,vectēvs
 life.relationships,grandmother,vecmāmiņa
-life.relationships,nephew,brāļadēls
-life.relationships,niece,brāļameita
+life.relationships,nephew,brāļa vai māsas dēls
+life.relationships,niece,brāļa vai māsas meita
 life.relationships,twin,dvīnis
 life.relationships,husband,vīrs
 life.relationships,wife,sieva
-life.relationships,in-laws,sievasvecāki
+life.relationships,in-laws,laulātā radinieki
 life.relationships,stranger,svešinieks
 life.relationships,community,kopiena
 life.relationships,trust,uzticēšanās
@@ -450,7 +450,7 @@ life.hobbies,painting,gleznošana
 life.hobbies,photography,fotografēšana
 life.hobbies,gardening,dārzkopība
 life.hobbies,cooking,ēdiena gatavošana
-life.hobbies,fishing,zvejošana
+life.hobbies,fishing,makšķerēšana
 life.hobbies,hiking,pārgājieni
 life.hobbies,cycling,riteņbraukšana
 life.hobbies,swimming,peldēšana
@@ -478,22 +478,22 @@ life.kids_play,swing,šūpoles
 life.kids_play,playground,rotaļu laukums
 life.kids_play,kite,pūķis
 life.kids_play,balloon,balons
-life.kids_play,crayon,krāsainie zīmuļi
+life.kids_play,crayon,vaska krītiņš
 life.kids_play,coloring book,krāsojamā grāmata
 life.kids_play,story,stāsts
 life.kids_play,hide and seek,paslēpes
 life.kids_play,jump rope,lecamaukla
-life.kids_play,marbles,bumbiņas
+life.kids_play,marbles,stikla bumbiņas
 life.kids_play,toy car,rotaļu automašīna
 life.kids_play,sandbox,smilšu kaste
 life.kids_play,bicycle,velosipēds
 life.kids_play,play,spēlēt
 life.kids_play,laugh,smieties
-life.kids_play,race,skriešanās sacīkstes
+life.kids_play,race,sacīkstes
 life.kids_play,game,spēle
 life.kids_play,team,komanda
 life.appearance,tall,garš
-life.appearance,short,zems
+life.appearance,short,maza auguma
 life.appearance,thin,tievs
 life.appearance,strong,stiprs
 life.appearance,young,jauns
@@ -511,7 +511,7 @@ life.appearance,hat,cepure
 life.appearance,scarf,šalle
 life.appearance,clean clothes,tīras drēbes
 life.appearance,pale,bāls
-life.appearance,tanned,iedeguši
+life.appearance,tanned,iedegis
 life.appearance,wrinkle,grumba
 life.appearance,face,seja
 life.appearance,height,augums
@@ -541,7 +541,7 @@ life.senses,sound,skaņa
 life.senses,color,krāsa
 life.senses,blurry,izplūdis
 study.subjects,mathematics,matemātika
-study.subjects,science,dabaszinātnes
+study.subjects,science,zinātne
 study.subjects,physics,fizika
 study.subjects,chemistry,ķīmija
 study.subjects,biology,bioloģija
@@ -561,7 +561,7 @@ study.subjects,engineering,inženierzinātne
 study.subjects,law,tiesības
 study.subjects,astronomy,astronomija
 study.subjects,handwriting,rokraksts
-study.subjects,reading,lasīšana skaļi
+study.subjects,reading,lasīšana
 study.subjects,spelling,pareizrakstība
 study.subjects,subject,mācību priekšmets
 study.math,number,skaitlis
@@ -591,7 +591,7 @@ study.math,calculate,aprēķināt
 study.science_lab,experiment,eksperiments
 study.science_lab,microscope,mikroskops
 study.science_lab,test tube,mēģene
-study.science_lab,beaker,glāze
+study.science_lab,beaker,vārglāze
 study.science_lab,magnet,magnēts
 study.science_lab,atom,atoms
 study.science_lab,molecule,molekula
@@ -726,12 +726,12 @@ study.verbs_motion,stop,apstāties
 study.verbs_motion,follow,sekot
 study.verbs_motion,go across,šķērsot
 study.verbs_motion,fall,krist
-study.verbs_motion,rise,celties
+study.verbs_motion,rise,pacelties
 study.verbs_motion,move,pārvietoties
 study.verbs_motion,travel,ceļot
 study.verbs_motion,fly,lidot
 study.verbs_motion,swim,peldēt
-study.verbs_motion,ride,jāt
+study.verbs_motion,ride,braukt
 study.verbs_motion,drive,vadīt
 study.verbs_motion,carry,nest
 study.verbs_motion,push,stumt
@@ -745,7 +745,7 @@ study.verbs_mind,believe,ticēt
 study.verbs_mind,decide,izlemt
 study.verbs_mind,imagine,iedomāties
 study.verbs_mind,learn,mācīties
-study.verbs_mind,wonder,brīnīties
+study.verbs_mind,wonder,prātot
 study.verbs_mind,guess,minēt
 study.verbs_mind,doubt,šaubīties
 study.verbs_mind,hope,cerēt
@@ -768,7 +768,7 @@ study.business,contract,līgums
 study.business,customer service,klientu apkalpošana
 study.business,profit,peļņa
 study.business,price list,cenrādis
-study.business,invoice,rēķins par pakalpojumiem
+study.business,invoice,rēķins
 study.business,meeting room,sanāksmju telpa
 study.business,project,projekts
 study.business,deadline,termiņš
@@ -848,13 +848,13 @@ study.language_learning,answer,atbilde
 study.language_learning,example,piemērs
 study.language_learning,mistake,kļūda
 study.language_learning,correct,labot
-study.language_learning,practice,vingrinājums
+study.language_learning,practice,vingrināšanās
 study.language_learning,lesson,stunda
 study.language_learning,accent,akcents
 study.language_learning,native speaker,dzimtās valodas runātājs
-study.language_learning,fluent,plūstošs
+study.language_learning,fluent,brīvi runājošs
 study.language_learning,beginner,iesācējs
-study.language_learning,advanced,pieredzējis
+study.language_learning,advanced,augstākā līmeņa
 study.language_learning,memorize,iemācīties no galvas
 study.language_learning,review,atkārtot
 study.exams_study,exam,eksāmens
@@ -943,7 +943,7 @@ study.calendar,noon,pusdienlaiks
 study.calendar,midnight,pusnakts
 study.calendar,calendar,kalendārs
 study.calendar,day of the month,datums
-study.calendar,holiday,svētki
+study.calendar,holiday,svētku diena
 study.calendar,Ramadan,ramadāns
 study.calendar,Eid,īds
 world.geography,mountain,kalns
@@ -989,7 +989,7 @@ world.water_sea,sail,bura
 world.water_sea,anchor,enkurs
 world.water_sea,lighthouse,bāka
 world.water_sea,shell,gliemežvāks
-world.water_sea,coral,koraļļi
+world.water_sea,coral,korallis
 world.water_sea,sand,smiltis
 world.water_sea,deep,dziļš
 world.water_sea,shallow,sekls
@@ -1095,7 +1095,7 @@ world.space,universe,visums
 world.space,satellite,pavadonis
 world.space,space,kosmoss
 world.space,light year,gaismas gads
-world.space,crescent moon,jauns mēness
+world.space,crescent moon,mēness sirpis
 world.space,full moon,pilns mēness
 world.space,night sky,nakts debesis
 world.environment,nature,daba
@@ -1238,7 +1238,7 @@ world.sports_fitness,basketball,basketbols
 world.sports_fitness,volleyball,volejbols
 world.sports_fitness,wrestling,cīņa
 world.sports_fitness,archery,loka šaušana
-world.sports_fitness,jogging,skrējiens
+world.sports_fitness,jogging,lēna skriešana
 world.sports_fitness,sweat,sviedri
 world.sports_fitness,warm up,iesildīšanās
 world.sports_fitness,fit,labā formā
@@ -1254,7 +1254,7 @@ world.professions,judge,tiesnesis
 world.professions,police officer,policists
 world.professions,firefighter,ugunsdzēsējs
 world.professions,baker,maiznieks
-world.professions,tailor,šuvējs
+world.professions,tailor,drēbnieks
 world.professions,carpenter,galdnieks
 world.professions,plumber,santehniķis
 world.professions,electrician,elektriķis
@@ -1276,7 +1276,7 @@ world.workplace_tools,eraser,dzēšgumija
 world.workplace_tools,marker,marķieris
 world.workplace_tools,notepad,piezīmju bloks
 world.workplace_tools,calculator,kalkulators
-world.workplace_tools,whiteboard,tāfele
+world.workplace_tools,whiteboard,baltā tāfele
 world.workplace_tools,projector,projektors
 world.workplace_tools,photocopier,kopētājs
 world.workplace_tools,paper clip,saspraude
@@ -1285,7 +1285,7 @@ world.workplace_tools,gloves,cimdi
 world.workplace_tools,safety glasses,aizsargbrilles
 world.workplace_tools,uniform,formas tērps
 world.workplace_tools,badge,nozīmīte
-world.workplace_tools,forklift,iekrāvējs
+world.workplace_tools,forklift,dakšu iekrāvējs
 world.workplace_tools,crane,celtnis
 world.workplace_tools,bulldozer,buldozers
 world.workplace_tools,wheelbarrow,ķerra
@@ -1301,8 +1301,8 @@ world.safety,police,policija
 world.safety,warning,brīdinājums
 world.safety,alarm,signalizācija
 world.safety,first aid kit,pirmās palīdzības komplekts
-world.safety,seat belt safety,piesprādzējiet drošības jostu
-world.safety,helmet safety,uzlieciet ķiveri
+world.safety,seat belt safety,drošības jostas drošība
+world.safety,helmet safety,ķiveres drošība
 world.safety,crosswalk,gājēju pāreja
 world.safety,traffic light,luksofors
 world.safety,red light,sarkanā gaisma
@@ -1313,7 +1313,7 @@ world.safety,lost,apmaldījies
 world.safety,slippery,slidens
 world.safety,do not touch,nepieskarties
 world.safety,no entry,ieeja aizliegta
-world.safety,careful driving,braucat uzmanīgi
+world.safety,careful driving,uzmanīga braukšana
 world.directions,left,pa kreisi
 world.directions,right,pa labi
 world.directions,straight,taisni
@@ -1361,7 +1361,7 @@ world.shapes_sizes,striped,svītrains
 world.shapes_sizes,dotted,punktots
 world.shapes_sizes,size,izmērs
 world.shapes_sizes,shape,forma
-world.shapes_sizes,corner point,leņķa virsotne
+world.shapes_sizes,corner point,stūra punkts
 world.materials,wood,koksne
 world.materials,metal,metāls
 world.materials,iron metal,dzelzs
@@ -1374,7 +1374,7 @@ world.materials,glass material,stikls
 world.materials,plastic material,plastmasa
 world.materials,rubber,gumija
 world.materials,leather,āda
-world.materials,cotton fabric,kokvilna
+world.materials,cotton fabric,kokvilnas audums
 world.materials,wool,vilna
 world.materials,silk,zīds
 world.materials,paper material,papīrs
@@ -1388,7 +1388,7 @@ world.materials,marble,marmors
 world.materials,ceramic,keramika
 world.wild_animals,lion,lauva
 world.wild_animals,tiger,tīģeris
-world.wild_animals,elephant,ziloņs
+world.wild_animals,elephant,zilonis
 world.wild_animals,bear,lācis
 world.wild_animals,wolf,vilks
 world.wild_animals,fox,lapsa
@@ -1413,7 +1413,7 @@ world.farm_pets,cat,kaķis
 world.farm_pets,dog,suns
 world.farm_pets,horse,zirgs
 world.farm_pets,donkey,ēzelis
-world.farm_pets,cow farm,liellops
+world.farm_pets,cow farm,govs
 world.farm_pets,buffalo,bifelis
 world.farm_pets,goat farm,mājas kaza
 world.farm_pets,sheep farm,mājas aita
@@ -1428,7 +1428,7 @@ world.farm_pets,kitten,kaķēns
 world.farm_pets,puppy,kucēns
 world.farm_pets,calf,teļš
 world.farm_pets,lamb animal,jērs
-world.farm_pets,pet food,dzīvnieku barība
+world.farm_pets,pet food,mājdzīvnieku barība
 world.farm_pets,pet,mājdzīvnieks
 world.farm_pets,cage,būris
 world.farm_pets,leash,pavada
@@ -1456,7 +1456,7 @@ world.birds_insects,wing,spārns
 world.birds_insects,nest,ligzda
 world.birds_insects,feather,spalva
 world.birds_insects,beehive,strops
-world.sea_life,fish,zivju suga
+world.sea_life,fish,zivs
 world.sea_life,whale,valis
 world.sea_life,dolphin,delfīns
 world.sea_life,shark,haizivs
@@ -1501,7 +1501,7 @@ life.relationships,girl,meitene
 life.relationships,baby,zīdainis
 life.relationships,child,bērns
 life.relationships,adult,pieaugušais
-life.relationships,elder,sirmgalvis
+life.relationships,elder,seniors
 life.relationships,people,cilvēki
 life.relationships,person,persona
 life.relationships,family,ģimene
@@ -1513,7 +1513,7 @@ life.relationships,leader,līderis
 life.relationships,member,biedrs
 life.relationships,group,grupa
 life.relationships,crowd,pūlis
-life.relationships,pair of friends,draugi
+life.relationships,pair of friends,draugu pāris
 study.verbs_daily,give,dot
 study.verbs_daily,take,ņemt
 study.verbs_daily,make,taisīt
@@ -1592,12 +1592,12 @@ life.produce,pumpkin,ķirbis
 life.produce,lettuce,salāti
 life.produce,coriander,koriandrs
 life.produce,parsley,pētersīļi
-life.produce,mint,piparmētra
+life.produce,mint,mētra
 life.produce,green chili,zaļais čili
 life.spices_grains,oil,eļļa
 life.spices_grains,salt,sāls
 life.spices_grains,black pepper,melnie pipari
-life.spices_grains,cumin,ķimenes
+life.spices_grains,cumin,kumīns
 life.spices_grains,turmeric,kurkuma
 life.spices_grains,cinnamon,kanēlis
 life.spices_grains,cardamom,kardamons
@@ -1636,9 +1636,9 @@ life.clothing,headscarf,lakats
 life.clothing,turban,turbāns
 life.clothing,cap,cepurīte
 life.clothing,raincoat,lietusmētelis
-life.clothing,gloves clothing,ziemas cimdi
+life.clothing,gloves clothing,cimdi
 life.clothing,umbrella,lietussargs
-life.clothing,uniform clothing,darba apģērbs
+life.clothing,uniform clothing,formas tērps
 home.furniture,sofa bed,dīvāngulta
 home.furniture,bunk bed,divstāvu gulta
 home.furniture,dressing table,tualetes galdiņš
@@ -1652,9 +1652,9 @@ home.house_rooms,children's room,bērnu istaba
 home.house_rooms,prayer room,lūgšanu telpa
 home.house_rooms,terrace,terase
 home.house_rooms,porch,veranda
-home.house_rooms,courtyard,iekšējais pagalms
+home.house_rooms,courtyard,pagalms
 home.house_rooms,pantry,pārtikas pieliekamais
-home.house_rooms,stairs,pakāpieni
+home.house_rooms,stairs,kāpnes
 home.house_rooms,chimney,skurstenis
 home.house_rooms,fence,žogs
 home.tools_repair,paint,krāsa
@@ -1668,7 +1668,7 @@ home.tools_repair,hole,caurums
 home.tools_repair,tool,darbarīks
 home.tools_repair,measure,mērīt
 home.tools_repair,tighten,pievilkt
-home.tools_repair,loosen,atskrūvēt
+home.tools_repair,loosen,palaist vaļīgāk
 home.tools_repair,paint wall,nokrāsot sienu
 home.electronics,earphones,austiņas
 home.electronics,microphone,mikrofons
@@ -1692,16 +1692,16 @@ home.electronics,turn off,izslēgt
 home.electronics,charge,uzlādēt
 home.electronics,plug in,pieslēgt
 life.drinks,cup of tea,tējas tasīte
-life.drinks,cup of water,glāze ūdens
+life.drinks,cup of water,ūdens tasīte
 life.drinks,glass,glāze
 life.drinks,bottle,pudele
-life.drinks,jug,krūze
+life.drinks,jug,krūka
 life.drinks,straw,salmiņš
 life.drinks,sugar in tea,cukurs tējā
 life.drinks,black tea,melnā tēja
 life.drinks,spiced tea,garšvielu tēja
 life.drinks,sweet drink,salds dzēriens
-life.drinks,sip,ieturēt malku
+life.drinks,sip,iedzert malku
 life.drinks,quench thirst,remdēt slāpes
 life.drinks,pour water,liet ūdeni
 life.drinks,boiled water,vārīts ūdens
@@ -1727,15 +1727,15 @@ life.meat_fish,sausage,desa
 life.meat_fish,fresh meat,svaiga gaļa
 life.meat_fish,fishing net,zvejas tīkls
 life.meat_fish,fishbone,zivju kauls
-life.meat_fish,egg,vistas ola
+life.meat_fish,egg,ola
 life.restaurant,waitress,viesmīle
 life.restaurant,buffet,zviedru galds
-life.restaurant,fast food,ātrā ēdināšana
+life.restaurant,fast food,ātrās ēdināšanas ēdiens
 life.restaurant,café,kafejnīca
 life.restaurant,canteen,ēdnīca
 life.restaurant,sweet dish,salds ēdiens
 life.restaurant,spicy food,ass ēdiens
-life.restaurant,not spicy,neass ēdiens
+life.restaurant,not spicy,neass
 life.restaurant,water please,lūdzu ūdeni
 life.restaurant,the bill please,lūdzu rēķinu
 life.restaurant,enjoy your meal,labu apetīti
@@ -1759,7 +1759,7 @@ life.medical,sick,slims
 life.medical,sore throat,kakla sāpes
 life.medical,runny nose,iesnas
 life.medical,sneeze,šķaudīšana
-life.medical,dizzy,reibonis
+life.medical,dizzy,apreibis
 life.medical,vomit,vemšana
 life.medical,diarrhea,caureja
 life.medical,rash,izsitumi
@@ -1776,13 +1776,13 @@ life.medical,health,veselība
 life.medical,rest,atpūta
 life.shopping,bargain,kaulēties
 life.shopping,sale,izpārdošana
-life.shopping,brand,preču zīme
+life.shopping,brand,zīmols
 life.shopping,label,etiķete
 life.shopping,fresh,svaigs
-life.shopping,packet,iepakojums
+life.shopping,packet,paciņa
 life.shopping,weigh,svērt
 life.shopping,scale shop,veikala svari
-life.shopping,try on,pielaikot drēbes
+life.shopping,try on,pielaikot
 life.shopping,fitting room,pielaikošanas kabīne
 life.shopping,return,atgriezt
 life.shopping,refund,naudas atmaksa
@@ -1802,7 +1802,7 @@ life.hobbies,carrom,karoms
 life.hobbies,ludo,ludo
 life.hobbies,jigsaw,puzle
 life.hobbies,embroidery,izšūšana
-life.hobbies,pottery,keramika
+life.hobbies,pottery,podniecība
 life.hobbies,woodwork,kokapstrāde
 life.hobbies,storytelling,stāstu stāstīšana
 life.hobbies,learning languages,valodu mācīšanās
