@@ -939,7 +939,7 @@ study.calendar,winter,
 study.calendar,hour,wákàtí
 study.calendar,minute,ìṣẹ́jú
 study.calendar,second,
-study.calendar,noon,ọ̀sán
+study.calendar,noon,ọ̀sán gangan
 study.calendar,midnight,ọ̀gànjọ́
 study.calendar,calendar,kàlẹ́ńdà
 study.calendar,day of the month,
@@ -998,7 +998,7 @@ world.countries,country,orílẹ̀-èdè
 world.countries,capital,olú-ìlú
 world.countries,flag,àsìá
 world.countries,border,ààlà
-world.countries,citizen,ọmọ ìlú
+world.countries,citizen,ọmọ orílẹ̀-èdè
 world.countries,nationality,
 world.countries,Saudi Arabia,
 world.countries,Egypt,Íjíbítì
@@ -1146,7 +1146,7 @@ world.buildings_places,castle,
 world.buildings_places,village,abúlé
 world.buildings_places,city,ìlú
 world.buildings_places,street,òpópónà
-world.vehicles,car,ọkọ̀
+world.vehicles,car,ọkọ̀ ayọ́kẹ́lẹ́
 world.vehicles,bus,bọ́ọ̀sì
 world.vehicles,train,ọkọ̀ ojú irin
 world.vehicles,airplane,ọkọ̀ òfurufú
@@ -1175,7 +1175,7 @@ world.airport,flight,
 world.airport,ticket,tíkẹ́ẹ̀tì
 world.airport,boarding pass,
 world.airport,luggage,
-world.airport,suitcase,àpótí
+world.airport,suitcase,àpótí aṣọ
 world.airport,passport control,
 world.airport,customs,
 world.airport,gate,
@@ -1374,7 +1374,7 @@ world.materials,glass material,
 world.materials,plastic material,
 world.materials,rubber,
 world.materials,leather,
-world.materials,cotton fabric,òwú
+world.materials,cotton fabric,aṣọ òwú
 world.materials,wool,
 world.materials,silk,síìkì
 world.materials,paper material,
@@ -1404,7 +1404,7 @@ world.wild_animals,crocodile,ọ̀nì
 world.wild_animals,snake,ejò
 world.wild_animals,turtle,ìjàpá
 world.wild_animals,rabbit,ehoro
-world.wild_animals,squirrel,okere
+world.wild_animals,squirrel,ọ̀kẹ́rẹ́
 world.wild_animals,jackal,
 world.wild_animals,kangaroo,
 world.wild_animals,panda,
@@ -1412,7 +1412,7 @@ world.wild_animals,gazelle,
 world.farm_pets,cat,ológbò
 world.farm_pets,dog,ajá
 world.farm_pets,horse,ẹṣin
-world.farm_pets,donkey,kẹ̀tẹ̀
+world.farm_pets,donkey,kẹ́tẹ́kẹ́tẹ́
 world.farm_pets,cow farm,
 world.farm_pets,buffalo,
 world.farm_pets,goat farm,
@@ -1433,7 +1433,7 @@ world.farm_pets,pet,
 world.farm_pets,cage,
 world.farm_pets,leash,
 world.birds_insects,bird,ẹyẹ
-world.birds_insects,eagle,àṣá
+world.birds_insects,eagle,idì
 world.birds_insects,owl,òwìwí
 world.birds_insects,sparrow,
 world.birds_insects,crow,

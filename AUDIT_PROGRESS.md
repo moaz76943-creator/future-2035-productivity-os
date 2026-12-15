@@ -840,3 +840,7 @@ Reviewed 50 more packs/hand chunks (5,955 rows) and corrected 74 strings. Langua
 ## Batch 136 · Review next 50 packs/hand chunks
 
 Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 118 strings. Language definitions were checked first; xh/yo identities and scripts were verified from multiple sources and dialect/register remain UNKNOWN. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 137 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 151 strings. Language definitions were checked first; yue project dialect/script/register remain UNKNOWN and were reviewed conservatively. Verified all 71 locales. No native speaker has reviewed these words.

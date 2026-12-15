@@ -61,12 +61,12 @@ home.tools_repair,ladder,梯子
 home.tools_repair,toolbox,工具箱
 home.tools_repair,tape measure,卷尺
 home.tools_repair,glue,胶水
-home.tools_repair,paintbrush,画笔
+home.tools_repair,paintbrush,油漆刷
 home.tools_repair,sandpaper,砂纸
 home.tools_repair,spirit level,水平仪
 home.tools_repair,flashlight,手电筒
 home.tools_repair,extension cord,延长线
-home.tools_repair,spanner,呆扳手
+home.tools_repair,spanner,扳手
 home.tools_repair,chisel,凿子
 home.tools_repair,shovel,铲子
 home.tools_repair,rope,绳子
@@ -86,7 +86,7 @@ home.electronics,monitor,显示器
 home.electronics,printer,打印机
 home.electronics,camera,相机
 home.electronics,router,路由器
-home.electronics,cable,电线
+home.electronics,cable,线缆
 home.electronics,plug,插头
 home.electronics,socket,插座
 home.electronics,switch,开关
@@ -123,7 +123,7 @@ home.cooking_tools,ladle,汤勺
 home.cooking_tools,spatula,锅铲
 home.cooking_tools,whisk,打蛋器
 home.cooking_tools,grater,擦菜板
-home.cooking_tools,colander,滤网
+home.cooking_tools,colander,沥水篮
 home.cooking_tools,cutting board,菜板
 home.cooking_tools,rolling pin,擀面杖
 home.cooking_tools,measuring cup,量杯
@@ -133,10 +133,10 @@ home.cooking_tools,tongs,食品夹
 home.cooking_tools,peeler,削皮器
 home.cooking_tools,baking tray,烤盘
 home.cooking_tools,lid,锅盖
-home.cooking_tools,mortar and pestle,研钵
+home.cooking_tools,mortar and pestle,研钵和研杵
 home.cooking_tools,oven mitt,烤箱手套
 home.cooking_tools,blender,搅拌机
-home.cooking_tools,strainer,小筛子
+home.cooking_tools,strainer,筛子
 home.cooking_tools,apron,围裙
 home.doors_windows,door,门
 home.doors_windows,window,窗户
@@ -148,15 +148,15 @@ home.doors_windows,hinge,合页
 home.doors_windows,gate,大门
 home.doors_windows,glass,玻璃
 home.doors_windows,curtain rod,窗帘杆
-home.doors_windows,shutter,百叶窗板
-home.doors_windows,doorway,门洞
-home.doors_windows,frame,框架
+home.doors_windows,shutter,百叶窗
+home.doors_windows,doorway,门口
+home.doors_windows,frame,门窗框
 home.doors_windows,screen door,纱门
 home.doors_windows,blinds,百叶帘
 home.doors_windows,peephole,猫眼
 home.doors_windows,latch,门闩
 home.doors_windows,knock,敲门声
-home.decor_light,lamp,台灯
+home.decor_light,lamp,灯
 home.decor_light,light bulb,灯泡
 home.decor_light,chandelier,吊灯
 home.decor_light,candle,蜡烛
@@ -164,7 +164,7 @@ home.decor_light,vase,花瓶
 home.decor_light,picture frame,相框
 home.decor_light,painting,油画
 home.decor_light,wallpaper,壁纸
-home.decor_light,clock,挂钟
+home.decor_light,clock,时钟
 home.decor_light,rug,小地毯
 home.decor_light,flower pot,花盆
 home.decor_light,night light,夜灯
@@ -216,7 +216,7 @@ life.dairy_bakery,bakery,面包店
 life.dairy_bakery,pie,派
 life.dairy_bakery,muffin,玛芬
 life.dairy_bakery,baguette,法棍
-life.dairy_bakery,flatbread,馕饼
+life.dairy_bakery,flatbread,扁面包
 life.dairy_bakery,fresh cheese,新鲜奶酪
 life.dairy_bakery,ghee,酥油
 life.dairy_bakery,cream cheese,奶油奶酪
@@ -278,7 +278,7 @@ life.cooking_methods,fry,炸
 life.cooking_methods,bake,烤
 life.cooking_methods,grill,烧烤
 life.cooking_methods,steam,蒸
-life.cooking_methods,roast,炒熟
+life.cooking_methods,roast,烘烤
 life.cooking_methods,stir,搅拌
 life.cooking_methods,chop,剁碎
 life.cooking_methods,slice,切片
@@ -321,7 +321,7 @@ life.restaurant,delicious,美味
 life.restaurant,hungry,饿
 life.restaurant,full,饱
 life.restaurant,takeaway,外卖
-life.restaurant,chef,厨师长
+life.restaurant,chef,厨师
 life.personal_care,soap,肥皂
 life.personal_care,shampoo,洗发水
 life.personal_care,toothbrush,牙刷
@@ -449,7 +449,7 @@ life.hobbies,drawing,绘画
 life.hobbies,painting,画画
 life.hobbies,photography,摄影
 life.hobbies,gardening,园艺
-life.hobbies,cooking,烹饪爱好
+life.hobbies,cooking,烹饪
 life.hobbies,fishing,钓鱼
 life.hobbies,hiking,徒步
 life.hobbies,cycling,骑行
@@ -489,7 +489,7 @@ life.kids_play,sandbox,沙坑
 life.kids_play,bicycle,自行车
 life.kids_play,play,玩耍
 life.kids_play,laugh,笑
-life.kids_play,race,比赛跑
+life.kids_play,race,赛跑
 life.kids_play,game,游戏
 life.kids_play,team,团队
 life.appearance,tall,高
@@ -526,7 +526,7 @@ life.senses,hear,听
 life.senses,feel,感觉
 life.senses,loud noise,噪音
 life.senses,silence,寂静
-life.senses,sweet taste,甜味道
+life.senses,sweet taste,甜味
 life.senses,bitter,苦
 life.senses,salty,咸
 life.senses,sour taste,酸味
@@ -561,7 +561,7 @@ study.subjects,engineering,工程
 study.subjects,law,法律
 study.subjects,astronomy,天文学
 study.subjects,handwriting,书写
-study.subjects,reading,阅读课
+study.subjects,reading,阅读
 study.subjects,spelling,拼写
 study.subjects,subject,学科
 study.math,number,数字
@@ -745,7 +745,7 @@ study.verbs_mind,believe,相信
 study.verbs_mind,decide,决定
 study.verbs_mind,imagine,想象
 study.verbs_mind,learn,学
-study.verbs_mind,wonder,好奇
+study.verbs_mind,wonder,想知道
 study.verbs_mind,guess,猜
 study.verbs_mind,doubt,怀疑
 study.verbs_mind,hope,希望
@@ -775,7 +775,7 @@ study.business,deadline,截止日期
 study.business,budget,预算
 study.business,client,客户
 study.business,partner,合伙人
-study.business,market,贸易市场
+study.business,market,市场
 study.business,product,产品
 study.business,service,服务
 study.business,report,报告
@@ -813,7 +813,7 @@ study.media_news,newspaper,报纸
 study.media_news,magazine,杂志
 study.media_news,radio,广播
 study.media_news,television channel,电视频道
-study.media_news,headline,头条
+study.media_news,headline,标题
 study.media_news,article,文章
 study.media_news,report,报道
 study.media_news,journalist,记者
@@ -855,7 +855,7 @@ study.language_learning,native speaker,母语者
 study.language_learning,fluent,流利
 study.language_learning,beginner,初学者
 study.language_learning,advanced,高级
-study.language_learning,memorize,背诵
+study.language_learning,memorize,记住
 study.language_learning,review,复习
 study.exams_study,exam,考试
 study.exams_study,test,测验
@@ -868,7 +868,7 @@ study.exams_study,textbook,课本
 study.exams_study,timetable,课程表
 study.exams_study,schedule,日程表
 study.exams_study,revision,温习
-study.exams_study,score,分数线
+study.exams_study,score,得分
 study.exams_study,diploma,文凭
 study.exams_study,degree,学位
 study.exams_study,scholarship,奖学金
@@ -1071,7 +1071,7 @@ world.farm,scarecrow,稻草人
 world.farm,well water,井水
 world.farm,hay,干草
 world.farm,sheep,绵羊
-world.farm,cow,奶牛
+world.farm,cow,母牛
 world.farm,goat,山羊
 world.farm,chicken,母鸡
 world.space,sun,太阳
@@ -1125,10 +1125,10 @@ world.environment,garbage,垃圾
 world.buildings_places,house,房子
 world.buildings_places,apartment,公寓
 world.buildings_places,building,大楼
-world.buildings_places,school,小学
+world.buildings_places,school,学校
 world.buildings_places,hospital,医院
 world.buildings_places,mosque,清真寺
-world.buildings_places,library,公共图书馆
+world.buildings_places,library,图书馆
 world.buildings_places,post office,邮局
 world.buildings_places,police station,派出所
 world.buildings_places,fire station,消防站
@@ -1137,9 +1137,9 @@ world.buildings_places,park,公园
 world.buildings_places,museum,博物馆
 world.buildings_places,stadium,体育场
 world.buildings_places,factory,工厂
-world.buildings_places,bakery,街角面包店
-world.buildings_places,pharmacy,社区药房
-world.buildings_places,university,大学校园
+world.buildings_places,bakery,面包店
+world.buildings_places,pharmacy,药店
+world.buildings_places,university,大学
 world.buildings_places,bridge,桥
 world.buildings_places,tower,塔
 world.buildings_places,castle,城堡
@@ -1157,8 +1157,8 @@ world.vehicles,taxi,出租车
 world.vehicles,tram,有轨电车
 world.vehicles,metro,地铁
 world.vehicles,helicopter,直升机
-world.vehicles,ambulance car,救护车辆
-world.vehicles,tractor,农用拖拉机
+world.vehicles,ambulance car,救护车
+world.vehicles,tractor,拖拉机
 world.vehicles,scooter,滑板车
 world.vehicles,rickshaw,人力车
 world.vehicles,wheel,车轮
@@ -1183,7 +1183,7 @@ world.airport,runway,跑道
 world.airport,pilot,飞行员
 world.airport,passenger,乘客
 world.airport,departure,出发
-world.airport,arrival,到达时间
+world.airport,arrival,到达
 world.airport,delay,延误
 world.airport,check-in,办理登机
 world.airport,window seat,靠窗座位
@@ -1202,12 +1202,12 @@ world.hotel_tourism,key card,房卡
 world.hotel_tourism,breakfast included,含早餐
 world.hotel_tourism,tourist,游客
 world.hotel_tourism,guide,导游
-world.hotel_tourism,tour,旅行团
+world.hotel_tourism,tour,旅游
 world.hotel_tourism,souvenir,纪念品
 world.hotel_tourism,postcard,明信片
-world.hotel_tourism,sightseeing,名胜古迹
-world.hotel_tourism,camera,旅行相机
-world.hotel_tourism,map,城市地图
+world.hotel_tourism,sightseeing,观光
+world.hotel_tourism,camera,相机
+world.hotel_tourism,map,地图
 world.hotel_tourism,vacation,假期
 world.hotel_tourism,check out,退房
 world.hotel_tourism,room for one,单人房
@@ -1247,8 +1247,8 @@ world.professions,teacher,教师
 world.professions,engineer,工程师
 world.professions,farmer,农夫
 world.professions,driver,司机
-world.professions,pilot,飞行员职业
-world.professions,nurse,护理员
+world.professions,pilot,飞行员
+world.professions,nurse,护士
 world.professions,lawyer,律师
 world.professions,judge,法官
 world.professions,police officer,警察

@@ -123,7 +123,7 @@ home.cooking_tools,ladle,湯勺
 home.cooking_tools,spatula,鑊鏟
 home.cooking_tools,whisk,打蛋器
 home.cooking_tools,grater,刨絲器
-home.cooking_tools,colander,濾網
+home.cooking_tools,colander,濾盆
 home.cooking_tools,cutting board,砧板
 home.cooking_tools,rolling pin,麵棍
 home.cooking_tools,measuring cup,量杯
@@ -133,7 +133,7 @@ home.cooking_tools,tongs,食物夾
 home.cooking_tools,peeler,刨皮刀
 home.cooking_tools,baking tray,焗盤
 home.cooking_tools,lid,煲蓋
-home.cooking_tools,mortar and pestle,研缽
+home.cooking_tools,mortar and pestle,研缽和研杵
 home.cooking_tools,oven mitt,焗爐手套
 home.cooking_tools,blender,攪拌機
 home.cooking_tools,strainer,小篩
@@ -278,7 +278,7 @@ life.cooking_methods,fry,炸
 life.cooking_methods,bake,焗
 life.cooking_methods,grill,燒烤
 life.cooking_methods,steam,蒸
-life.cooking_methods,roast,炒熟
+life.cooking_methods,roast,烤
 life.cooking_methods,stir,攪
 life.cooking_methods,chop,剁碎
 life.cooking_methods,slice,切片
@@ -340,7 +340,7 @@ life.personal_care,cotton,棉花
 life.personal_care,mouthwash,漱口水
 life.personal_care,miswak,木牙刷
 life.personal_care,face wash,洗面奶
-life.personal_care,hand wash,搓手液
+life.personal_care,hand wash,洗手液
 life.personal_care,bath,沖涼
 life.personal_care,haircut,剪髮
 life.personal_care,beard,鬍鬚
@@ -471,7 +471,7 @@ life.hobbies,learning,學習
 life.kids_play,toy,玩具
 life.kids_play,ball,波
 life.kids_play,doll,公仔
-life.kids_play,puzzle piece,砌圖
+life.kids_play,puzzle piece,一塊砌圖
 life.kids_play,building blocks,積木
 life.kids_play,slide,滑梯
 life.kids_play,swing,鞦韆
@@ -755,7 +755,7 @@ study.verbs_mind,like,鍾意
 study.verbs_mind,prefer,寧願
 study.verbs_mind,choose,揀
 study.verbs_mind,agree,同意
-study.verbs_mind,disagree,反對
+study.verbs_mind,disagree,唔同意
 study.verbs_mind,focus,專注
 study.verbs_mind,notice,留意到
 study.verbs_mind,realize,意識到
@@ -775,7 +775,7 @@ study.business,deadline,截止日期
 study.business,budget,預算
 study.business,client,客戶
 study.business,partner,合夥人
-study.business,market,貿易市場
+study.business,market,市場
 study.business,product,產品
 study.business,service,服務
 study.business,report,報告
@@ -868,7 +868,7 @@ study.exams_study,textbook,課本
 study.exams_study,timetable,時間表
 study.exams_study,schedule,日程
 study.exams_study,revision,重溫
-study.exams_study,score,及格線
+study.exams_study,score,分數
 study.exams_study,diploma,文憑
 study.exams_study,degree,學位
 study.exams_study,scholarship,獎學金
@@ -1071,9 +1071,9 @@ world.farm,scarecrow,稻草人
 world.farm,well water,井水
 world.farm,hay,乾草
 world.farm,sheep,綿羊
-world.farm,cow,乳牛
+world.farm,cow,牛
 world.farm,goat,山羊
-world.farm,chicken,雞乸
+world.farm,chicken,雞
 world.space,sun,太陽
 world.space,moon,月亮
 world.space,star,星
@@ -1090,7 +1090,7 @@ world.space,rocket,火箭
 world.space,astronaut,太空人
 world.space,telescope,望遠鏡
 world.space,orbit,軌道
-world.space,eclipse,日蝕
+world.space,eclipse,日月蝕
 world.space,universe,宇宙
 world.space,satellite,衛星
 world.space,space,太空
@@ -1125,10 +1125,10 @@ world.environment,garbage,垃圾
 world.buildings_places,house,屋
 world.buildings_places,apartment,公寓
 world.buildings_places,building,大廈
-world.buildings_places,school,小學
+world.buildings_places,school,學校
 world.buildings_places,hospital,醫院
 world.buildings_places,mosque,清真寺
-world.buildings_places,library,公共圖書館
+world.buildings_places,library,圖書館
 world.buildings_places,post office,郵局
 world.buildings_places,police station,警署
 world.buildings_places,fire station,消防局
@@ -1137,9 +1137,9 @@ world.buildings_places,park,公園
 world.buildings_places,museum,博物館
 world.buildings_places,stadium,體育場
 world.buildings_places,factory,工廠
-world.buildings_places,bakery,街角麵包店
-world.buildings_places,pharmacy,社區藥房
-world.buildings_places,university,大學校園
+world.buildings_places,bakery,麵包店
+world.buildings_places,pharmacy,藥房
+world.buildings_places,university,大學
 world.buildings_places,bridge,橋
 world.buildings_places,tower,塔
 world.buildings_places,castle,城堡
@@ -1183,7 +1183,7 @@ world.airport,runway,跑道
 world.airport,pilot,機師
 world.airport,passenger,乘客
 world.airport,departure,出發
-world.airport,arrival,抵埗時間
+world.airport,arrival,到達
 world.airport,delay,延誤
 world.airport,check-in,辦理登機
 world.airport,window seat,窗口座位
@@ -1202,12 +1202,12 @@ world.hotel_tourism,key card,房卡
 world.hotel_tourism,breakfast included,包早餐
 world.hotel_tourism,tourist,遊客
 world.hotel_tourism,guide,導遊
-world.hotel_tourism,tour,旅行團
+world.hotel_tourism,tour,觀光旅程
 world.hotel_tourism,souvenir,紀念品
 world.hotel_tourism,postcard,明信片
-world.hotel_tourism,sightseeing,名勝古蹟
-world.hotel_tourism,camera,旅行相機
-world.hotel_tourism,map,城市地圖
+world.hotel_tourism,sightseeing,觀光
+world.hotel_tourism,camera,相機
+world.hotel_tourism,map,地圖
 world.hotel_tourism,vacation,假期
 world.hotel_tourism,check out,退房
 world.hotel_tourism,room for one,單人房
@@ -1248,7 +1248,7 @@ world.professions,engineer,工程師
 world.professions,farmer,農夫
 world.professions,driver,司機
 world.professions,pilot,機師
-world.professions,nurse,護理員
+world.professions,nurse,護士
 world.professions,lawyer,律師
 world.professions,judge,法官
 world.professions,police officer,警察
@@ -1333,7 +1333,7 @@ world.directions,beside,隔籬嘅
 world.directions,middle,中間
 world.directions,where is,邊度
 world.directions,distance,距離
-world.directions,address,家庭地址
+world.directions,address,地址
 world.directions,road sign,路牌
 world.directions,map reading,睇地圖
 world.directions,lost way,迷路
@@ -1359,7 +1359,7 @@ world.shapes_sizes,deep hole,深坑
 world.shapes_sizes,pattern,圖案
 world.shapes_sizes,striped,條紋嘅
 world.shapes_sizes,dotted,點點嘅
-world.shapes_sizes,size,物件尺寸
+world.shapes_sizes,size,尺寸
 world.shapes_sizes,shape,形狀
 world.shapes_sizes,corner point,頂點
 world.materials,wood,木
@@ -1493,7 +1493,7 @@ life.body_health,kidney,腎
 life.body_health,spine,脊椎
 life.body_health,vein,靜脈
 life.body_health,tear,眼淚
-life.body_health,voice,聲線
+life.body_health,voice,聲音
 life.relationships,man,男人
 life.relationships,woman,女人
 life.relationships,boy,男仔
@@ -1612,7 +1612,7 @@ life.spices_grains,baking powder,泡打粉
 life.spices_grains,sesame,芝麻
 life.spices_grains,saffron spice,藏紅花
 life.spices_grains,ginger root,薑
-life.spices_grains,garlic clove,蒜頭
+life.spices_grains,garlic clove,蒜瓣
 life.spices_grains,cooking oil,食用油
 life.clothing,shirt,恤衫
 life.clothing,trousers,褲
@@ -1654,7 +1654,7 @@ home.house_rooms,terrace,平台
 home.house_rooms,porch,門廊
 home.house_rooms,courtyard,天井
 home.house_rooms,pantry,食物儲藏室
-home.house_rooms,stairs,梯級
+home.house_rooms,stairs,樓梯
 home.house_rooms,chimney,煙囪
 home.house_rooms,fence,圍欄
 home.tools_repair,paint,油漆
@@ -1679,7 +1679,7 @@ home.electronics,bluetooth,藍牙
 home.electronics,touch screen,觸控屏
 home.electronics,fan,風扇
 home.electronics,air conditioner,冷氣機
-home.electronics,heater,暖氣
+home.electronics,heater,暖爐
 home.electronics,refrigerator,雪櫃
 home.electronics,microwave,微波爐
 home.electronics,vacuum cleaner,吸塵機
@@ -1764,7 +1764,7 @@ life.medical,vomit,嘔吐
 life.medical,diarrhea,肚瀉
 life.medical,rash,出疹
 life.medical,swelling,腫脹
-life.medical,X-ray,射線檢查
+life.medical,X-ray,X光檢查
 life.medical,vaccination,打疫苗
 life.medical,eye drops,眼藥水
 life.medical,cough syrup,止咳糖漿
@@ -1779,9 +1779,9 @@ life.shopping,sale,大減價
 life.shopping,brand,品牌
 life.shopping,label,標籤
 life.shopping,fresh,新鮮
-life.shopping,packet,包裝
+life.shopping,packet,一包
 life.shopping,weigh,秤重
-life.shopping,scale shop,店舖磅
+life.shopping,scale shop,磅
 life.shopping,try on,試穿
 life.shopping,fitting room,試身室
 life.shopping,return,退回
@@ -1792,7 +1792,7 @@ life.shopping,order online,網上落單
 life.shopping,shopping mall,商場
 life.shopping,grocery store,雜貨店
 life.hobbies,reading books,讀書
-life.hobbies,painting pictures,畫作
+life.hobbies,painting pictures,畫畫
 life.hobbies,taking photos,影相
 life.hobbies,growing plants,種植物
 life.hobbies,bird watching,睇雀
