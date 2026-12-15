@@ -1064,7 +1064,7 @@ world.farm,rice,برنج
 world.farm,corn,گەنمەشامی
 world.farm,barley,جۆ
 world.farm,orchard,باخ
-world.farm,greenhouse,ماڵی شووشە
+world.farm,greenhouse,گەرمخانە
 world.farm,fertilizer,پەین
 world.farm,soil,خاک
 world.farm,scarecrow,
@@ -1141,7 +1141,7 @@ world.buildings_places,bakery,
 world.buildings_places,pharmacy,
 world.buildings_places,university,
 world.buildings_places,bridge,پرد
-world.buildings_places,tower,قوللە
+world.buildings_places,tower,قوڵە
 world.buildings_places,castle,قەڵا
 world.buildings_places,village,گوند
 world.buildings_places,city,شار
@@ -1236,7 +1236,7 @@ world.sports_fitness,medal,مێدالیا
 world.sports_fitness,tennis,تێنس
 world.sports_fitness,basketball,باسکێتبۆڵ
 world.sports_fitness,volleyball,ڤۆڵیبۆڵ
-world.sports_fitness,wrestling,کوشتی
+world.sports_fitness,wrestling,زۆرانبازی
 world.sports_fitness,archery,تیرهاویشتن
 world.sports_fitness,jogging,
 world.sports_fitness,sweat,ئارەق
@@ -1316,7 +1316,7 @@ world.safety,no entry,
 world.safety,careful driving,
 world.directions,left,چەپ
 world.directions,right,ڕاست
-world.directions,straight,ڕاستەوخۆ
+world.directions,straight,ڕاستەوڕاست
 world.directions,up,سەرەوە
 world.directions,down,خوارەوە
 world.directions,here,
@@ -1338,7 +1338,7 @@ world.directions,road sign,
 world.directions,map reading,
 world.directions,lost way,
 world.directions,route,ڕێگا
-world.shapes_sizes,round,خړ
+world.shapes_sizes,round,خڕ
 world.shapes_sizes,square shape,
 world.shapes_sizes,triangle shape,
 world.shapes_sizes,oval,هێلکەیی
@@ -1404,7 +1404,7 @@ world.wild_animals,crocodile,تیمساح
 world.wild_animals,snake,مار
 world.wild_animals,turtle,کیسەڵ
 world.wild_animals,rabbit,کەروێشک
-world.wild_animals,squirrel,سنجاب
+world.wild_animals,squirrel,سمۆرە
 world.wild_animals,jackal,چەقەڵ
 world.wild_animals,kangaroo,کانگارۆ
 world.wild_animals,panda,پاندا
@@ -1430,7 +1430,7 @@ world.farm_pets,calf,
 world.farm_pets,lamb animal,بەرخ
 world.farm_pets,pet food,
 world.farm_pets,pet,
-world.farm_pets,cage,قەفەز
+world.farm_pets,cage,قەفەس
 world.farm_pets,leash,
 world.birds_insects,bird,باڵندە
 world.birds_insects,eagle,هەڵۆ
@@ -1471,7 +1471,7 @@ world.sea_life,turtle sea,
 world.sea_life,clam,
 world.sea_life,seaweed,
 world.sea_life,fin,باڵی ماسی
-world.sea_life,scales,فلس
+world.sea_life,scales,پولەکەی ماسی
 world.sea_life,gills,
 world.sea_life,school of fish,
 life.body_health,skin,پێست
@@ -1618,7 +1618,7 @@ life.clothing,shirt,کراس
 life.clothing,trousers,پانتۆڵ
 life.clothing,dress,فستان
 life.clothing,skirt,تەنوورە
-life.clothing,coat,کوت
+life.clothing,coat,کۆت
 life.clothing,sweater,
 life.clothing,belt,پشتێن
 life.clothing,socks,گۆرەوی
@@ -1751,9 +1751,9 @@ life.personal_care,ablution,دەستنوێژ
 life.personal_care,bathroom mirror,
 life.personal_care,bath towel,
 life.personal_care,hair dryer,
-life.personal_care,cream,کریم
+life.personal_care,cream,کرێم
 life.personal_care,henna,حەنا
-life.personal_care,kohl,کوحڵ
+life.personal_care,kohl,کل
 life.personal_care,oil massage,
 life.medical,sick,نەساغ
 life.medical,sore throat,
@@ -1764,7 +1764,7 @@ life.medical,vomit,ڕشانەوە
 life.medical,diarrhea,سکچوون
 life.medical,rash,
 life.medical,swelling,هەڵئاوسان
-life.medical,X-ray,تیشک
+life.medical,X-ray,تیشکی ئێکس
 life.medical,vaccination,کوتان
 life.medical,eye drops,
 life.medical,cough syrup,
