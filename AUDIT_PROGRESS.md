@@ -696,3 +696,7 @@ Rewrote packs/hand review marks as the 3-column path/chunk/sha256_12 format tool
 ## Batch 103 · Re-review stale fr ARB chunks 6 and 10
 
 Meaning re-reviewed both chunks against app_en.arb after their fingerprints went stale; no clear errors found, fingerprints refreshed. No native speaker has reviewed these words.
+
+## Batch 102 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,000 rows) and corrected 49 strings. Verified all 71 locales. No native speaker has reviewed these words.

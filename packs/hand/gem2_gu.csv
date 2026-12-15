@@ -8,7 +8,7 @@ common.ideas,influence,,પ્રભાવ
 common.ideas,scene,,દ્રશ્ય
 common.ideas,shortcut,,ટૂંકો રસ્તો
 common.ideas,variety,,વૈવિધ્ય
-common.objects,bean,,ફણસી
+common.objects,bean,,કઠોળનો દાણો
 common.objects,crate,,લાકડાનું ખોખું
 common.objects,dye,,રંગદ્રવ્ય
 common.objects,gadget,,નાનું ઉપકરણ
@@ -42,7 +42,7 @@ home.appliances,water purifier,,પાણી શુદ્ધ કરવાનુ�
 home.bathroom,bath mug,,નહાવાનો ટમ્બલર
 home.bathroom,bath soap,,નહાવાનો સાબુ
 home.bathroom,bathrobe,,નહાવાનો ઝભ્ભો
-home.bathroom,bathroom shelf,,બાથરૂમનું ખાનું
+home.bathroom,bathroom shelf,,બાથરૂમની છાજલી
 home.bathroom,bathroom slippers,,બાથરૂમનાં ચંપલ
 home.bathroom,dental floss,,દાંત સાફ કરવાનો દોરો
 home.bathroom,hand towel,,હાથ લૂછવાનો ટુવાલ
@@ -60,7 +60,7 @@ home.bedding_laundry,dirty clothes,,મેલાં કપડાં
 home.bedding_laundry,fitted sheet,,ઇલાસ્ટિકવાળી ચાદર
 home.bedding_laundry,fold clothes,,કપડાંની ગડી વાળવી
 home.bedding_laundry,hand wash clothes,,હાથે કપડાં ધોવાં
-home.bedding_laundry,hang clothes,,કપડાં સૂકવવાં
+home.bedding_laundry,hang clothes,,કપડાં લટકાવવાં
 home.bedding_laundry,iron the clothes,,કપડાંને ઇસ્ત્રી કરવી
 home.bedding_laundry,laundry bag,,મેલાં કપડાંની થેલી
 home.bedding_laundry,mosquito net,,મચ્છરદાની
@@ -215,7 +215,7 @@ home.living,recliner,,આરામખુરશી
 home.living,sitting area,,બેસવાની જગ્યા
 home.living,slipcover,,ફર્નિચરનું કવર
 home.living,sofa cover,,સોફાનું કવર
-home.living,throw blanket,,સોફાની ચાદર
+home.living,throw blanket,,હળવો નાનો ધાબળો
 home.living,throw pillow,,સજાવટનું ઓશીકું
 home.living,upholstery,,ગાદીકામ
 home.living,wall paint,,દીવાલનો રંગ
@@ -332,7 +332,7 @@ life.feelings,temper,,
 life.feelings,wince,,પીડાથી સંકોચાવું
 life.food_drink,hotdog,,હોટડોગ
 life.food_drink,marinate,,મસાલો ચઢાવવો
-life.greetings_manners,appreciate,,પ્રશંસા કરવી
+life.greetings_manners,appreciate,,કદર કરવી
 life.greetings_manners,commend,,બિરદાવવું
 life.greetings_manners,discreet,,વિવેકી
 life.greetings_manners,fine,,મજામાં
@@ -346,7 +346,7 @@ life.hobbies,coin collecting,,સિક્કાનો સંગ્રહ
 life.hobbies,horse riding,,ઘોડેસવારી
 life.hobbies,kayaking,,કયાકિંગ
 life.hobbies,meditation,,
-life.hobbies,rock climbing,,પર્વતારોહણ
+life.hobbies,rock climbing,,ખડક ચઢાણ
 life.hobbies,sketching,,રેખાચિત્ર દોરવું
 life.hobbies,solving puzzles,,કોયડા ઉકેલવા
 life.hobbies,stamp collecting,,ટપાલ ટિકિટોનો સંગ્રહ
@@ -366,7 +366,7 @@ life.kids_play,spinning top,,ભમરડો
 life.kids_play,tag game,,પકડાપકડી
 life.kids_play,teddy bear,,ટેડી બેર
 life.kids_play,toy box,,રમકડાંની પેટી
-life.kids_play,toy train,,રમકડાની ગાડી
+life.kids_play,toy train,,રમકડાની રેલગાડી
 life.meat_fish,broiler,,બ્રોઇલર મરઘી
 life.meat_fish,camel meat,,ઊંટનું માંસ
 life.meat_fish,chicken leg,,મરઘીનો પગ
@@ -406,7 +406,7 @@ life.produce,artichoke,,આર્ટિચોક
 life.produce,bitter gourd,,કારેલું
 life.produce,blackberry,,બ્લેકબેરી
 life.produce,bottle gourd,,
-life.produce,corn on the cob,,શેકેલો મકાઈનો ડોડો
+life.produce,corn on the cob,,મકાઈનો ડોડો
 life.produce,curry leaves,,મીઠો લીમડો
 life.produce,custard apple,,સીતાફળ
 life.produce,dragon fruit,,ડ્રેગન ફ્રૂટ
@@ -447,7 +447,7 @@ life.senses,dull,,
 life.senses,light weight,,હલકું
 life.senses,slippery feel,,
 life.senses,spicy taste,,તીખો સ્વાદ
-life.senses,whisper sound,,ગણગણાટ
+life.senses,whisper sound,,ફુસફુસાહટ
 life.shopping,cash on delivery,,ડિલિવરી વખતે રોકડ ચુકવણી
 life.shopping,cashback,,રોકડ વળતર
 life.shopping,catalog,,કેટલોગ
