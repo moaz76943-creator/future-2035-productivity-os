@@ -892,7 +892,7 @@
   "studyDueCount": "{count, plural, =1{Përsërit 1 kartë} other{Përsërit {count} karta}}",
   "studyPracticeAll": "Praktiko të gjitha kartat (orari nuk ndryshon)",
   "studyPracticeMistakes": "Praktiko gabimet e fundit",
-  "studyPracticeHint": "Raundet e praktikës nuk e ndryshojnë kurrë kur duhen përsëritur kartat. Përsëritja e përditëson orarin.",
+  "studyPracticeHint": "Raundet e praktikës nuk ndryshojnë kurrë kur duhen përsëritur kartat. Përsëritja e përditëson orarin.",
   "studyModeClassic": "Klasik",
   "studyModeReverse": "E kundërt",
   "studyModeMixed": "Në të dy drejtimet",
