@@ -503,3 +503,9 @@ Verified all 71 locales. ARB meaning review is at 296 of 888.
 Reviewed chunk 4 for ja, ko, zh, zh_Hant. Included the note title in the sharing prompt, distinguished
 estimated duration from measured time and scoped deletion to the app.
 Verified all 71 locales. ARB meaning review is at 300 of 888.
+
+## Batch 64 · Clarify summary permission and workload estimates in right-to-left locales
+
+Reviewed chunk 4 for ar, fa, ur. Replaced literal time comparisons and explained which parts of the
+selected note go to the provider. Corrected Arabic password agreement.
+Verified all 71 locales. ARB meaning review is at 303 of 888.
