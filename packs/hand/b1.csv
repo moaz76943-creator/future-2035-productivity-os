@@ -31,7 +31,7 @@ life.cooking_methods,squeeze,يعصر,presse,esprémer,,presse,spiest,stisniti,s
 life.drinks,herbal tea,شاي أعشاب,urtete,infusió,bylinkový čaj,,zāļu tēja,zeliščni čaj,žolelių arbata,,teh herbal
 life.drinks,drinking water,ماء الشرب,drikkevann,aigua potable,pitná voda,drikkevand,dzeramais ūdens,pitna voda,geriamas vanduo,inuming tubig,air minum
 life.drinks,cold water,ماء بارد,kaldt vann,aigua freda,studená voda,koldt vand,auksts ūdens,hladna voda,šaltas vanduo,malamig na tubig,air dingin
-life.drinks,warm water,ماء دافئ,varmt vann,aigua calenta,teplá voda,varmt vand,silts ūdens,topla voda,šiltas vanduo,maligamgam na tubig,air hangat
+life.drinks,warm water,ماء دافئ,varmt vann,aigua tèbia,teplá voda,varmt vand,silts ūdens,topla voda,šiltas vanduo,maligamgam na tubig,air hangat
 life.drinks,fruit juice,عصير فواكه,fruktjuice,suc de fruita,ovocný džús,,augļu sula,sadni sok,vaisių sultys,,jus buah
 life.family_traits,ambitious,طموح,ambisiøs,ambiciós,ambiciózny,ambitiøs,ambiciozs,ambiciozen,ambicingas,ambisyoso,ambisius
 life.family_traits,diplomatic,دبلوماسي,diplomatisk,diplomàtic,diplomatický,diplomatisk,,diplomatski,,,
@@ -75,7 +75,7 @@ life.meat_fish,fried fish,سمك مقلي,stekt fisk,peix fregit,,stegt fisk,cep
 life.meat_fish,chicken wing,جناح دجاج,,ala de pollastre,kuracie krídlo,,vistas spārns,,,pakpak ng manok,sayap ayam
 life.meat_fish,chicken leg,ساق دجاج,kyllinglår,cuixa de pollastre,kuracie stehno,,,piščančje stegno,,hita ng manok,paha ayam
 life.medical,capsule,كبسولة,kapsel,càpsula,kapsula,kapsel,kapsula,kapsula,kapsulė,kapsula,kapsul
-life.medical,syringe,حقنة,,xeringa,striekačka,sprøjte,,,,,suntik
+life.medical,syringe,حقنة,,xeringa,striekačka,sprøjte,,,,,alat suntik
 life.medical,stethoscope,سماعة طبية,stetoskop,estetoscopi,,,,,,,
 life.medical,checkup,فحص دوري,helsesjekk,,,,,,,,
 life.medical,emergency room,غرفة الطوارئ,akuttmottak,urgències,pohotovosť,skadestue,,,,,unit gawat darurat
