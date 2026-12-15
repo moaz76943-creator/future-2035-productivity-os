@@ -585,7 +585,7 @@
   "assistantNoteEmpty": "Šī piezīme ir tukša.",
   "assistantTasksCreated": "{count, plural, zero{Izveidoti {count} uzdevumi} one{Izveidots {count} uzdevums} other{Izveidoti {count} uzdevumi}}",
   "assistantCardsCreated": "{count, plural, zero{Izveidotas {count} kartītes} one{Izveidota {count} kartīte} other{Izveidotas {count} kartītes}}",
-  "assistantCreateSelected": "{count, plural, zero{Izveidot {count}} one{Izveidot {count}} other{Izveidot {count}}}",
+  "assistantCreateSelected": "{count, plural, zero{Nekas nav atlasīts} one{Izveidot {count}} other{Izveidot {count}}}",
   "assistantExtractHint": "Tiek atpazītas: neatzīmētas izvēles rūtiņas “- [ ]” un rindas, kas sākas ar TODO: vai To do:",
   "assistantCardsHint": "Tiek atpazīti: “termins: definīcija”, “termins — definīcija” un Q:/A: rindu pāri",
   "assistantProviderHint": "Izmantojiet jebkuru ar OpenAI saderīgu pakalpojumu. Atslēga paliek šīs ierīces drošajā krātuvē un nekad netiek iekļauta dublējumos.",

@@ -534,3 +534,11 @@ hu, hy, id, is, it, ja, ka, kk, kn, ko and ky. Corrected 14 strings: due
 wording in Spanish, Hindi and Persian, created-versus-completed in Filipino,
 workdays in Japanese, and the Q:/A: card pattern in Spanish. Verified all 71
 locales. ARB meaning review is at 378 of 888.
+
+## Batch 68 · Fix future-workspace and tracking wording in chunk 5 locales
+
+Reviewed chunk 5 for lt, lv, mk, ml, mn, mr, ms, nb, ne, nl, pa, pl, pt, ro,
+ru, si, sk, sl, sq, sr, sv, sw, ta, te and th. Corrected 19 strings: future
+workspace rendered as new workspace in nine locales, without-tracking rendered
+as without-control in Mongolian, and the Latvian zero branch. Verified all 71
+locales. ARB meaning review is at 403 of 888.
