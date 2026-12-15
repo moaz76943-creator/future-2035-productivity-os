@@ -788,7 +788,7 @@
   "repeatSummaryEveryN": "{unit, select, day{{count, plural, =1{हरेक दिन} other{हरेक {count} दिनमा}}} week{{count, plural, =1{हरेक हप्ता} other{हरेक {count} हप्तामा}}} month{{count, plural, =1{हरेक महिना} other{हरेक {count} महिनामा}}} other{{count, plural, =1{हरेक वर्ष} other{हरेक {count} वर्षमा}}}}",
   "repeatOnWeekdays": "{days} मा",
   "repeatEndsLabel": "अन्त्य",
-  "repeatEndsAfter": "केही पटकपछि",
+  "repeatEndsAfter": "तोकिएको पटकपछि",
   "repeatCountLabel": "पटकहरू",
   "reminderNone": "रिमाइन्डर छैन",
   "reminderCustomTime": "निश्चित समयमा",

@@ -788,7 +788,7 @@
   "repeatSummaryEveryN": "{unit, select, day{{count, plural, =1{Setiap hari} other{Setiap {count} hari}}} week{{count, plural, =1{Setiap minggu} other{Setiap {count} minggu}}} month{{count, plural, =1{Setiap bulan} other{Setiap {count} bulan}}} other{{count, plural, =1{Setiap tahun} other{Setiap {count} tahun}}}}",
   "repeatOnWeekdays": "pada {days}",
   "repeatEndsLabel": "Tamat",
-  "repeatEndsAfter": "Selepas beberapa kali",
+  "repeatEndsAfter": "Selepas bilangan kali tertentu",
   "repeatCountLabel": "Kejadian",
   "reminderNone": "Tiada peringatan",
   "reminderCustomTime": "Pada masa tertentu",

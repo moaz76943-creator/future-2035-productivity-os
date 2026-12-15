@@ -563,3 +563,11 @@ Reviewed chunk 6 for nl, pa, pl, pt, ro, ru, si, sk, sl, sq, sr, sv, sw, ta, te,
 ## Batch 72 · Correct provider and blocked-task wording in chunk 7
 
 Reviewed chunk 7 for az, be, bg, bn, bs, ca, cs, da, de, el, es, et, eu, fa, fi, fil, fr, gl, gu, hi, hr, hu, hy, id and is. Corrected 56 strings. Verified all 71 locales. ARB meaning review is at 503 of 888.
+
+## Batch 73 · Fix ICU repeat summaries in chunk 7 locales
+
+Reviewed chunk 7 for it, ja, ka, kk, kn, ko, ky, lt, lv, mk, ml, mn, mr, ms, nb, ne, nl, pa, pl, pt, ro, ru, si, sk and sl. Corrected 55 strings. Verified all 71 locales. ARB meaning review is at 528 of 888.
+
+## Batch 74 · Finish chunk 7 and start chunk 8
+
+Reviewed chunk 7 for sq, sr, sv, sw, ta, te, th, tr, uk, ur, uz, vi, zh and zh_Hant, and chunk 8 for af, ar, az, be, bg, bn, bs, ca, cs, da and de. Corrected 52 strings. Verified all 71 locales. ARB meaning review is at 553 of 888.

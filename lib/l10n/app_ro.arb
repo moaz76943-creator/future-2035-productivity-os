@@ -892,7 +892,7 @@
   "studyDueCount": "{count, plural, =1{Recapitulează 1 cartonaș} few{Recapitulează {count} cartonașe} other{Recapitulează {count} de cartonașe}}",
   "studyPracticeAll": "Exersează toate cartonașele (programul nu se schimbă)",
   "studyPracticeMistakes": "Exersează greșelile recente",
-  "studyPracticeHint": "Rundele de exersare nu schimbă niciodată când sunt programate cartonașele. Recapitularea actualizează programul.",
+  "studyPracticeHint": "Rundele de exersare nu modifică niciodată termenele cartonașelor. Recapitularea actualizează programul.",
   "studyModeClassic": "Clasic",
   "studyModeReverse": "Invers",
   "studyModeMixed": "În ambele sensuri",
