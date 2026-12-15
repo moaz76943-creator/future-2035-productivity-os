@@ -509,3 +509,36 @@ Verified all 71 locales. ARB meaning review is at 300 of 888.
 Reviewed chunk 4 for ar, fa, ur. Replaced literal time comparisons and explained which parts of the
 selected note go to the provider. Corrected Arabic password agreement.
 Verified all 71 locales. ARB meaning review is at 303 of 888.
+
+## Batch 65 · Correct assistant consent and data-scope wording in 25 locales
+
+Reviewed chunk 4 for az, be, bg, bn, bs, cs, el, eu, fil, gu, hi, hr, hu, hy,
+id, ka, kk, kn, ky, mk, ml, mn, mr, ms and ne. Corrected 143 strings, mostly
+shared meaning drift: restored the note title in the assistant consent text,
+the no-key-or-password promise, the unchecked-task qualifier, and Deep Focus
+scope in restore/erase descriptions. Verified all 71 locales with
+tool/check_l10n.py. ARB meaning review is at 328 of 888.
+
+## Batch 66 · Finish chunk 4 and start chunk 5 across 25 locales
+
+Reviewed chunk 4 for pa, pl, ru, si, sk, sl, sq, sr, sw, ta, te, th, tr, uk,
+uz and vi, and chunk 5 for af, ar, az, be, bg, bn, bs, ca and cs. Corrected
+159 strings, including the same consent and data-scope drift as batch 65 and
+mature-card and future-workspace mistranslations. Verified all 71 locales.
+ARB meaning review is at 353 of 888.
+
+## Batch 67 · Clarify due dates and card creation in chunk 5 locales
+
+Reviewed chunk 5 for da, de, el, es, et, eu, fa, fi, fil, fr, gl, gu, hi, hr,
+hu, hy, id, is, it, ja, ka, kk, kn, ko and ky. Corrected 14 strings: due
+wording in Spanish, Hindi and Persian, created-versus-completed in Filipino,
+workdays in Japanese, and the Q:/A: card pattern in Spanish. Verified all 71
+locales. ARB meaning review is at 378 of 888.
+
+## Batch 68 · Fix future-workspace and tracking wording in chunk 5 locales
+
+Reviewed chunk 5 for lt, lv, mk, ml, mn, mr, ms, nb, ne, nl, pa, pl, pt, ro,
+ru, si, sk, sl, sq, sr, sv, sw, ta, te and th. Corrected 19 strings: future
+workspace rendered as new workspace in nine locales, without-tracking rendered
+as without-control in Mongolian, and the Latvian zero branch. Verified all 71
+locales. ARB meaning review is at 403 of 888.
