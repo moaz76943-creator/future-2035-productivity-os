@@ -136,7 +136,7 @@ life.restaurant,cuisine,virtuvė,virtuve,köök,matargerð,kuzhinë,кујна
 life.restaurant,garnish,garnyras,garnējums,kaunistus,skraut,zbukurim,украс
 life.restaurant,gourmet,gurmanas,gurmāns,gurmaan,sælkeri,gurmand,гурман
 life.restaurant,ambiance,atmosfera,atmosfēra,õhkkond,andrúmsloft,atmosferë,амбиент
-life.restaurant,culinary,kulinarinis,kulinārs,kulinaarne,,kulinar,кулинарски
+life.restaurant,culinary,kulinarinis,kulinārs,kulinaarne,matargerðartengdur,kulinar,кулинарски
 life.restaurant,delicacy,skanėstas,delikatese,delikatess,lostæti,delikatesë,деликатес
 life.restaurant,gratuity,arbatpinigiai,dzeramnauda,jootraha,þjórfé,bakshish,бакшиш
 life.restaurant,omnivore,visaėdis,visēdājs,kõigesööja,alæta,gjithëngrënës,сештојад
@@ -181,7 +181,7 @@ study.math,parallel,lygiagretus,paralēls,paralleelne,samsíða,paralel,пара
 study.math,remainder,liekana,atlikums,jääk,afgangur,mbetje,остаток
 study.math,statistics,statistika,statistika,statistika,tölfræði,statistikë,статистика
 study.math,probability,tikimybė,varbūtība,tõenäosus,líkur,probabilitet,веројатност
-study.math,perpendicular,statmenas,perpendikulārs,ristuv,hornréttur,pingul,нормален
+study.math,perpendicular,statmenas,perpendikulārs,perpendikulaarne,hornréttur,pingul,нормален
 study.math,less than,mažiau nei,mazāk nekā,vähem kui,minna en,më pak se,помалку од
 study.math,square root,kvadratinė šaknis,kvadrātsakne,ruutjuur,kvaðratrót,rrënjë katrore,квадратен корен
 study.math,greater than,daugiau nei,vairāk nekā,rohkem kui,meira en,më shumë se,повеќе од
@@ -200,7 +200,7 @@ life.daily_routine,stretch,tempimas,stiepšanās,venitus,teygja,shtrirje,ист�
 life.daily_routine,warm-up,apšilimas,iesildīšanās,soojendus,upphitun,ngrohje,загревање
 life.daily_routine,sluggish,vangus,gauss,loid,slappur,i ngadaltë,млитав
 life.daily_routine,cool-down,atvėsimas,atvēsināšanās,jahtumine,niðurkæling,ftohje,ладење
-life.daily_routine,oversleep,pramiegoti,nogulēties,magama jääma,sofa yfir sig,fle tepër,да преспие
+life.daily_routine,oversleep,pramiegoti,nogulēties,sisse magama,sofa yfir sig,fle tepër,да преспие
 life.daily_routine,power-nap,trumpas miegelis,īss miegs,lühike uinak,stuttur lúr,sy gjumë i shkurtër,кратка дремка
 life.daily_routine,rejuvenate,atjauninti,atjaunot,noorendama,yngja,rinoj,подмладува
 study.language_learning,noun,daiktavardis,lietvārds,nimisõna,nafnorð,emër,именка
@@ -223,5 +223,5 @@ study.language_learning,masculine,vyriškoji giminė,vīriešu dzimte,meessugu,k
 study.language_learning,punctuation,skyryba,pieturzīmes,kirjavahemärgid,greinarmerki,pikësim,интерпункција
 study.language_learning,grammar rule,gramatikos taisyklė,gramatikas noteikums,grammatikareegel,málfræðiregla,rregull gramatikor,граматичко правило
 study.language_learning,mother tongue,gimtoji kalba,dzimtā valoda,emakeel,móðurmál,gjuhë amë,мајчин јазик
-study.language_learning,capital letter,didžioji raidė,lielais burts,suurtäht,há stafur,shkronjë e madhe,голема буква
+study.language_learning,capital letter,didžioji raidė,lielais burts,suurtäht,hástafur,shkronjë e madhe,голема буква
 study.language_learning,foreign language,užsienio kalba,svešvaloda,võõrkeel,erlent tungumál,gjuhë e huaj,странски јазик

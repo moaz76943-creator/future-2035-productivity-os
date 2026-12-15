@@ -10,7 +10,7 @@ study.school,principal,pengetua,hiệu trưởng,교장,校長,প্রধা�
 study.school,attendance,kehadiran,,출석,出席,উপস্থিতি,حضور,حضور,حاضری,出勤,การเข้าเรียน,присуство
 study.school,kindergarten,tadika,trường mẫu giáo,유치원,幼稚園,কিন্ডারগার্টেন,روضة,مهدکودک,کنڈرگارٹن,幼儿园,โรงเรียนอนุบาล,вртић
 study.exams_study,exam hall,dewan peperiksaan,phòng thi,시험장,試験会場,পরীক্ষা কক্ষ,قاعة امتحان,سالن امتحان,امتحانی ہال,考场,ห้องสอบ,сала за испит
-study.exams_study,mock test,ujian percubaan,bài thi thử,모의고사,模擬試験,মডেল টেস্ট,اختبار تجريبي,آزمون آزمایشی,مشق امتحان,模拟考试,ข้อสอบจำลอง,пробни тест
+study.exams_study,mock test,ujian percubaan,bài thi thử,모의고사,模擬試験,মডেল টেস্ট,اختبار تجريبي,آزمون آزمایشی,مشقی امتحان,模拟考试,ข้อสอบจำลอง,пробни тест
 study.exams_study,oral exam,peperiksaan lisan,thi vấn đáp,구술시험,口頭試験,মৌখিক পরীক্ষা,امتحان شفهي,آزمون شفاهی,زبانی امتحان,口试,สอบปากเปล่า,усмени испит
 study.exams_study,pass mark,markah lulus,điểm đạt,합격점,合格点,পাস নম্বর,درجة النجاح,نمره قبولی,پاسنگ نمبر,及格分,คะแนนผ่าน,прелазна оцена
 study.exams_study,full marks,markah penuh,điểm tối đa,만점,満点,পূর্ণ নম্বর,العلامة الكاملة,نمره کامل,پورے نمبر,满分,คะแนนเต็ม,максималан број бодова
@@ -90,7 +90,7 @@ study.phone_comm,phone screen,skrin telefon,màn hình điện thoại,휴대폰
 study.office_tech,ink cartridge,kartrij dakwat,hộp mực,잉크 카트리지,インクカートリッジ,কালির কার্টিজ,خرطوشة حبر,کارتریج جوهر,انک کارٹریج,墨盒,ตลับหมึก,кертриџ са мастилом
 study.phone_comm,voice message,mesej suara,tin nhắn thoại,음성 메시지,ボイスメッセージ,ভয়েস মেসেজ,رسالة صوتية,پیام صوتی,صوتی پیغام,语音消息,ข้อความเสียง,говорна порука
 study.office_tech,conference call,panggilan sidang,cuộc gọi hội nghị,전화 회의,電話会議,কনফারেন্স কল,مكالمة جماعية,کنفرانس تلفنی,کانفرنس کال,电话会议,การประชุมทางโทรศัพท์,конференцијски позив
-study.office_tech,desk calculator,kalkulator,máy tính,계산기,電卓,ক্যালকুলেটর,آلة حاسبة,ماشین حساب,کیلکولیٹر,计算器,เครื่องคิดเลข,калкулатор
+study.office_tech,desk calculator,kalkulator,máy tính để bàn,계산기,電卓,ক্যালকুলেটর,آلة حاسبة,ماشین حساب,کیلکولیٹر,计算器,เครื่องคิดเลข,калкулатор
 study.office_tech,projector device,projektor,máy chiếu,프로젝터,プロジェクター,প্রজেক্টর,جهاز عرض,پروژکتور,پروجیکٹر,投影仪,เครื่องฉายภาพ,пројектор
 study.office_tech,video conference,sidang video,họp trực tuyến,화상 회의,ビデオ会議,ভিডিও কনফারেন্স,مؤتمر مرئي,ویدیو کنفرانس,ویڈیو کانفرنس,视频会议,ประชุมทางวิดีโอ,видео конференција
 study.office_tech,whiteboard marker,pen penanda papan putih,bút lông bảng,화이트보드 마커,ホワイトボードマーカー,হোয়াইটবোর্ড মার্কার,قلم سبورة,ماژیک وایت‌برد,وائٹ بورڈ مارکر,白板笔,ปากกาไวท์บอร์ด,маркер за таблу
@@ -104,7 +104,7 @@ study.science_lab,speed,kelajuan,tốc độ,속도,速度,গতি,سرعة,س
 study.science_lab,alkali,alkali,kiềm,알칼리,アルカリ,ক্ষার,قلوي,قلیا,الکلی,碱,ด่าง,алкалија
 study.science_lab,sample,sampel,mẫu,표본,サンプル,নমুনা,عينة,نمونه,نمونہ,样本,ตัวอย่าง,узорак
 world.space,meteor,meteor,sao băng,유성,流星,উল্কা,شهاب,شهاب,شہاب ثاقب,流星,ดาวตก,метеор
-study.science_lab,melting,peleburan,sự tan chảy,녹음,融解,গলন,انصهار,ذوب,پگھلنا,融化,การละลาย,топљење
+study.science_lab,melting,peleburan,sự tan chảy,융해,融解,গলন,انصهار,ذوب,پگھلنا,融化,การละลาย,топљење
 study.science_lab,mineral,mineral,khoáng chất,광물,鉱物,খনিজ,معدن,کانی,معدنیات,矿物,แร่,минерал
 study.science_lab,mixture,campuran,hỗn hợp,혼합물,混合物,মিশ্রণ,خليط,مخلوط,آمیزہ,混合物,ส่วนผสม,смеша
 study.science_lab,chemical,bahan kimia,hóa chất,화학 물질,化学物質,রাসায়নিক পদার্থ,مادة كيميائية,ماده شیمیایی,کیمیائی مادہ,化学品,สารเคมี,хемикалија
@@ -119,7 +119,7 @@ world.space,spaceship,kapal angkasa,tàu vũ trụ,우주선,宇宙船,মহা
 study.science_lab,conclusion,kesimpulan,kết luận,결론,結論,উপসংহার,استنتاج,نتیجه‌گیری,نتیجہ,结论,ข้อสรุป,закључак
 study.science_lab,evaporation,penyejatan,sự bay hơi,증발,蒸発,বাষ্পীভবন,تبخر,تبخیر,بخارات بننا,蒸发,การระเหย,испаравање
 world.space,constellation,buruj,chòm sao,별자리,星座,নক্ষত্রপুঞ্জ,كوكبة,صورت فلکی,مجمع النجوم,星座,กลุ่มดาว,сазвежђе
-world.space,milky way,galaksi bima sakti,dải Ngân Hà,은하수,天の川,ছায়াপথ,درب التبانة,راه شیری,کہکشاں,银河,ทางช้างเผือก,Млечни пут
+world.space,milky way,galaksi bima sakti,dải Ngân Hà,은하수,天の川,ছায়াপথ,درب التبانة,راه شیری,آکاش گنگا,银河,ทางช้างเผือก,Млечни пут
 study.science_lab,sound wave,gelombang bunyi,sóng âm,음파,音波,শব্দতরঙ্গ,موجة صوتية,موج صوتی,صوتی لہر,声波,คลื่นเสียง,звучни талас
 world.space,black hole,lubang hitam,hố đen,블랙홀,ブラックホール,কৃষ্ণ গহ্বর,ثقب أسود,سیاهچاله,بلیک ہول,黑洞,หลุมดำ,црна рупа
 study.science_lab,data points,titik data,điểm dữ liệu,데이터 포인트,データポイント,ডেটা পয়েন্ট,نقاط بيانات,نقاط داده,ڈیٹا پوائنٹس,数据点,จุดข้อมูล,тачке података

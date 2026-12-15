@@ -48,10 +48,10 @@ study.calendar,eve,напярэдадні,նախօրեին,წინა დღ�
 study.calendar,epoch,эпоха,դարաշրջան,ეპოქა,epoxa,дәуір,davr
 study.calendar,annual,штогадовы,տարեկան,წლიური,illik,жылдық,yillik
 study.calendar,midday,поўдзень,կեսօր,შუადღე,günorta,түс,tush payti
-study.calendar,equinox,раўнадзенства,գիշերահավասար,ბუნიობა,bərabərlik günü,күн-түн теңелуі,tengkunlik
-study.calendar,monsoon,мусон,մուսսոն,მუსონი,mussonlar,муссон,musson
+study.calendar,equinox,раўнадзенства,գիշերահավասար,ბუნიობა,gecə-gündüz bərabərliyi,күн-түн теңелуі,tengkunlik
+study.calendar,monsoon,мусон,մուսսոն,მუსონი,musson,муссон,musson
 study.calendar,overdue,пратэрмінаваны,ժամկետանց,ვადაგადაცილებული,gecikmiş,мерзімі өткен,muddati o'tgan
-study.calendar,quarter,квартал,եռամսյակ,მეოთხედი,rüb,тоқсан,chorak
+study.calendar,quarter,квартал,եռամսյակ,კვარტალი,rüb,тоқсан,chorak
 study.calendar,biweekly,раз у два тыдні,երկու շաբաթը մեկ,ორ კვირაში ერთხელ,iki həftədən bir,екі аптада бір,ikki haftada bir
 study.calendar,daybreak,світанак,արշալույս,განთიადი,dan yeri,таң атар,tong
 study.calendar,duration,працягласць,տևողություն,ხანგრძლივობა,müddət,ұзақтығы,davomiylik
@@ -93,18 +93,18 @@ study.numbers_time,annual,штогадовы,տարեկան,წლიური,i
 study.numbers_time,period,перыяд,ժամանակաշրջան,პერიოდი,dövr,кезең,davr
 study.numbers_time,latency,затрымка,ուշացում,შეყოვნება,gecikmə,кідіріс,kechikish
 study.numbers_time,overdue,пратэрмінаваны,ժամկետանց,ვადაგადაცილებული,gecikmiş,мерзімі өткен,muddati o'tgan
-study.numbers_time,quarter,квартал,եռամսյակ,მეოთხედი,rüb,тоқсан,chorak
+study.numbers_time,quarter,квартал,եռամսյակ,კვარტალი,rüb,тоқсан,chorak
 study.numbers_time,biannual,двойчы на год,տարին երկու անգամ,წელიწადში ორჯერ,ildə iki dəfə,жылына екі рет,yiliga ikki marta
 study.numbers_time,duration,працягласць,տևողություն,ხანგრძლივობა,müddət,ұзақтығы,davomiylik
 study.numbers_time,forecast,прагноз,կանխատեսում,პროგნოზი,proqnoz,болжам,bashorat
 study.numbers_time,imminent,які набліжаецца,մոտալուտ,უახლოესი,yaxınlaşan,жақындап қалған,yaqinlashayotgan
 study.numbers_time,interval,інтэрвал,ընդմիջում,ინტერვალი,interval,аралық,interval
-study.numbers_time,punctual,пунктуальны,ճշտապահ,ზუსტი,dəqiq,уақытылы,vaqtida keladigan
+study.numbers_time,punctual,пунктуальны,ճշտապահ,პუნქტუალური,dəqiq,уақытылы,vaqtida keladigan
 study.numbers_time,semester,семестр,կիսամյակ,სემესტრი,semestr,семестр,semestr
 study.numbers_time,sporadic,спарадычны,հազվադեպ,ეპიზოდური,təsadüfi,кездейсоқ,vaqti-vaqti bilan
 study.numbers_time,timeless,вечны,հավերժական,ჟამთა მიღმა,zamansız,мәңгілік,abadiy
 study.numbers_time,timeline,храналагічная шкала,ժամանակագիծ,ქრონოლოგია,zaman xətti,уақыт сызығы,vaqt chizig'i
-study.numbers_time,timezone,гадзінны пояс,ժամային գոտի,დროის სარტყელი,saat qurşağı,уақыт белдеуі,vaqt mintaqasi
+study.numbers_time,timezone,часавы пояс,ժամային գոտի,დროის სარტყელი,saat qurşağı,уақыт белдеуі,vaqt mintaqasi
 study.numbers_time,milestone,вяха,ամենակարևոր փուլ,მნიშვნელოვანი ეტაპი,mərhələ,басты кезең,muhim bosqich
 study.numbers_time,quarterly,штоквартальны,եռամսյակային,კვარტალური,rüblük,тоқсан сайынғы,choraklik
 study.numbers_time,tentative,папярэдні,նախնական,წინასწარი,ilkin,алдын ала,dastlabki
@@ -126,7 +126,7 @@ study.numbers_time,era,эра,դարաշրջան,ერა,era,дәуір,davr
 life.restaurant,bland,прэсны,անհամ,უგემური,dadsız,дәмсіз,mazasiz
 life.restaurant,diner,наведвальнік,այցելու,სტუმარი,qonaq,қонақ,mehmon
 life.restaurant,savor,смакаваць,վայելել,გემოს გაგება,ləzzət almaq,дәмін алу,maza qilish
-life.restaurant,palate,смак,ճաշակ,,damaq,таңдай,did
+life.restaurant,palate,смак,ճաշակ,სასა,damaq,таңдай,did
 life.restaurant,patron,кліент,հաճախորդ,კლიენტი,müştəri,тұтынушы,mijoz
 life.restaurant,pickle,салёны агурок,թթու,მწნილი,turşu,тұздалған қияр,tuzlangan bodring
 life.restaurant,refill,даліўка,լրացում,შევსება,yenidən doldurma,толтыру,to'ldirish
@@ -136,7 +136,7 @@ life.restaurant,garnish,гарнір,զարդարանք,გარნირი,b�
 life.restaurant,gourmet,гурман,գուրման,გურმანი,qurman,гурман,gurman
 life.restaurant,ambiance,атмасфера,մթնոլորտ,ატმოსფერო,atmosfer,атмосфера,atmosfera
 life.restaurant,culinary,кулінарны,խոհարարական,კულინარიული,kulinariya,аспаздық,oshpazlik
-life.restaurant,delicacy,далікатэс,դելիկատես,დელიკატესი,nemət,дәмді тағам,nozik taom
+life.restaurant,delicacy,далікатэс,դելիկատես,დელიკატესი,delikates,дәмді тағам,nozik taom
 life.restaurant,gratuity,чаявыя,թեյավճար,ჩაის ფული,çay pulu,шайпұл,choy puli
 life.restaurant,omnivore,усёедны,ամենակեր,ყოვლისმჭამელი,hər şeyi yeyən,барлық жегіш,hamma narsa yeydigan
 life.restaurant,condiment,прыправа,համեմունք,საწებელი,ədviyyat,татымдық,ziravor
@@ -164,7 +164,7 @@ study.math,cube,куб,խորանարդ,კუბი,kub,куб,kub
 study.math,plus,плюс,գումարած,პლუსი,üstəgəl,плюс,plyus
 study.math,chart,дыяграма,դիագրամ,დიაგრამა,diaqram,диаграмма,diagramma
 study.math,graph,графік,գրաֆիկ,გრაფიკი,qrafik,график,grafik
-study.math,minus,мінус,հանած,მინუსი,çıxmaq,минус,minus
+study.math,minus,мінус,հանած,მინუსი,çıx,минус,minus
 study.math,power,ступень,աստիճան,ხარისხი,qüvvət,дәреже,daraja
 study.math,ratio,суадносіны,հարաբերություն,შეფარდება,nisbət,қатынас,nisbat
 study.math,equals,роўна,հավասար է,ტოლია,bərabərdir,тең,teng
@@ -181,10 +181,10 @@ study.math,remainder,астатак,մնացորդ,ნაშთი,qalıq,қал
 study.math,statistics,статыстыка,վիճակագրություն,სტატისტიკა,statistika,статистика,statistika
 study.math,probability,імавернасць,հավանականություն,ალბათობა,ehtimal,ықтималдық,ehtimollik
 study.math,perpendicular,перпендыкулярны,ուղղահայաց,პერპენდიკულარული,perpendikulyar,перпендикуляр,perpendikulyar
-study.math,less than,менш за,փոքր է,ნაკლებია,-dən az,кем,dan kam
+study.math,less than,менш за,փոքր է,ნაკლებია,-dən az,кем,-dan kam
 study.math,square root,квадратны корань,քառակուսի արմատ,კვადრატული ფესვი,kvadrat kök,квадрат түбір,kvadrat ildiz
-study.math,greater than,больш за,մեծ է,მეტია,-dən çox,артық,dan katta
-study.math,prime number,простая лічба,պարզ թիվ,მარტივი რიცხვი,sadə ədəd,жай сан,tub son
+study.math,greater than,больш за,մեծ է,მეტია,-dən çox,артық,-dan katta
+study.math,prime number,просты лік,պարզ թիվ,მარტივი რიცხვი,sadə ədəd,жай сан,tub son
 study.math,whole number,цэлы лік,ամբողջ թիվ,მთელი რიცხვი,tam ədəd,бүтін сан,butun son
 study.math,negative number,адмоўны лік,բացասական թիվ,უარყოფითი რიცხვი,mənfi ədəd,теріс сан,manfiy son
 study.math,positive number,дадатны лік,դրական թիվ,დადებითი რიცხვი,müsbət ədəd,оң сан,musbat son
@@ -197,11 +197,11 @@ life.daily_routine,hydrate,піць дастаткова вады,բավական
 life.daily_routine,shampoo,шампунь,շամպուն,შამპუნი,şampun,шампунь,shampun
 life.daily_routine,stretch,расцяжка,ձգվել,გაჭიმვა,dartınma,созылу,cho'zilish
 life.daily_routine,warm-up,размінка,տաքացում,გახურება,qızınma,жаттығу алды,isinish
-life.daily_routine,sluggish,млявы,դանդաղկոտ,,ətalətli,баяу,sust
+life.daily_routine,sluggish,млявы,դանդաղկոտ,ზანტი,ətalətli,баяу,sust
 life.daily_routine,cool-down,астыванне,հանդարտեցում,გაციება,soyuma,баяулату,sovish
 life.daily_routine,oversleep,праспаць,քնած մնալ,გადაძინება,yuxuda qalmaq,ұйықтап қалу,uxlab qolmoq
 life.daily_routine,power-nap,кароткі сон,կարճ քուն,მოკლე ძილი,qısa yuxu,қысқа ұйқы,qisqa uyqu
-life.daily_routine,rejuvenate,аднавіць сілы,թարմացնել,გახალისება,gücləndirmək,жаңғырту,yangilamoq
+life.daily_routine,rejuvenate,аднавіць сілы,թարմացնել,გახალისება,cavanlaşdırmaq,жаңғырту,yangilamoq
 study.language_learning,noun,назоўнік,գոյական,არსებითი სახელი,isim,зат есім,ot
 study.language_learning,verb,дзеяслоў,բայ,ზმნა,fel,етістік,fe'l
 study.language_learning,idiom,ідыёма,դարձվածք,იდიომა,idiom,тұрақты тіркес,ibora

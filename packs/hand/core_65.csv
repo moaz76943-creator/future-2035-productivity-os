@@ -7,7 +7,7 @@ life.food_drink,onion,bawang besar,hành tây,양파,玉ねぎ,পেঁয়�
 life.food_drink,carrot,lobak merah,cà rốt,당근,にんじん,গাজর,جزر,هویج,گاجر,胡萝卜,แครอท,шаргарепа
 life.food_drink,garlic,bawang putih,tỏi,마늘,にんにく,রসুন,ثوم,سیر,لہسن,大蒜,กระเทียม,бели лук
 life.food_drink,ginger,halia,gừng,생강,しょうが,আদা,زنجبيل,زنجبیل,ادرک,姜,ขิง,ђумбир
-life.food_drink,pepper,lada,tiêu,후추,コショウ,গোলমরিচ,فلفل,فلفل,مرچ,胡椒,พริกไทย,бибер
+life.food_drink,pepper,lada,tiêu,후추,コショウ,গোলমরিচ,فلفل,فلفل,کالی مرچ,胡椒,พริกไทย,бибер
 life.food_drink,waffle,wafel,bánh waffle,와플,ワッフル,ওয়াফল,وافل,وافل,ویفل,华夫饼,วาฟเฟิล,вафл
 life.food_drink,falafel,falafel,falafel,팔라펠,ファラフェル,ফালাফেল,فلافل,فلافل,فلافل,炸豆丸子,ฟาลาเฟล,фалафел
 life.food_drink,protein,protein,chất đạm,단백질,タンパク質,প্রোটিন,بروتين,پروتئین,پروٹین,蛋白质,โปรตีน,протеин
@@ -61,7 +61,7 @@ life.dairy_bakery,pastry,pastri,bánh ngọt,페이스트리,ペストリー,প
 life.dairy_bakery,cheddar,cheddar,phô mai cheddar,체더치즈,チェダーチーズ,চেডার,شيدر,چدار,چیڈر,切达干酪,เชดดาร์,чедар
 life.dairy_bakery,mozzarella,mozzarella,mozzarella,모차렐라,モッツァレラ,মোজারেলা,موزاريلا,موزارلا,موزاریلا,马苏里拉,มอสซาเรลลา,моцарела
 life.dairy_bakery,sour cream,krim masam,kem chua,사워크림,サワークリーム,সাওয়ার ক্রিম,قشدة حامضة,خامه ترش,کھٹی کریم,酸奶油,ซาวครีม,павлака
-life.dairy_bakery,pita bread,roti pita,bánh mì pita,피타 빵,ピタパン,পিটা রুটি,خبز عربي,نان پیتا,پیٹا بریڈ,皮塔饼,ขนมปังพิต้า,пита
+life.dairy_bakery,pita bread,roti pita,bánh mì pita,피타 빵,ピタパン,পিটা রুটি,خبز عربي,نان پیتا,پیٹا بریڈ,皮塔饼,ขนมปังพิต้า,пита хлеб
 life.dairy_bakery,bread roll,,bánh mì cuộn,롤빵,ロールパン,,خبز صغير,,بن,小面包,ขนมปังก้อน,земичка
 life.dairy_bakery,powdered milk,susu serbuk,sữa bột,분말 우유,粉末ミルク,গুঁড়ো দুধ,حليب مجفف,شیر خشک,پاؤڈر دودھ,奶粉,นมผง,млеко у праху
 life.dairy_bakery,condensed milk,susu pekat,sữa đặc,연유,練乳,কনডেন্সড মিল্ক,حليب مكثف,شیر تغلیظ‌شده,گاڑھا دودھ,炼乳,นมข้นหวาน,згуснуто млеко
@@ -74,7 +74,7 @@ life.drinks,milk tea,teh susu,trà sữa,밀크티,ミルクティー,দুধ 
 life.drinks,cold water,air sejuk,nước lạnh,찬물,冷たい水,ঠান্ডা পানি,ماء بارد,آب سرد,ٹھنڈا پانی,冷水,น้ำเย็น,хладна вода
 life.drinks,ginger tea,teh halia,trà gừng,생강차,しょうが茶,আদা চা,شاي بالزنجبيل,چای زنجبیل,ادرک کی چائے,姜茶,ชาขิง,чај од ђумбира
 life.drinks,herbal tea,teh herba,trà thảo mộc,허브차,ハーブティー,হারবাল চা,شاي أعشاب,دمنوش,ہربل چائے,花草茶,ชาสมุนไพร,биљни чај
-life.drinks,warm water,air suam,nước ấm,따뜻한 물,ぬるま湯,কুসুম গরম পানি,ماء دافئ,آب گرم,گرم پانی,温水,น้ำอุ่น,топла вода
+life.drinks,warm water,air suam,nước ấm,따뜻한 물,ぬるま湯,কুসুম গরম পানি,ماء دافئ,آب ولرم,گرم پانی,温水,น้ำอุ่น,топла вода
 life.drinks,fruit juice,jus buah,nước ép trái cây,과일 주스,フルーツジュース,ফলের রস,عصير فواكه,آبمیوه,پھلوں کا جوس,果汁,น้ำผลไม้,воћни сок
 life.drinks,lemon water,air lemon,nước chanh,레몬수,レモン水,লেবুর পানি,ماء بالليمون,آب لیمو,لیموں پانی,柠檬水,น้ำเลมอน,вода са лимуном
 life.drinks,energy drink,minuman tenaga,nước tăng lực,에너지 드링크,エナジードリンク,এনার্জি ড্রিংক,مشروب طاقة,نوشیدنی انرژی‌زا,انرجی ڈرنک,能量饮料,เครื่องดื่มชูกำลัง,енергетско пиће
@@ -159,7 +159,7 @@ home.house_rooms,stairwell,lorong tangga,cầu thang bộ,계단실,階段室,�
 home.house_rooms,lift,lif,thang máy,엘리베이터,エレベーター,লিফট,مصعد,آسانسور,لفٹ,电梯,ลิฟต์,лифт
 home.doors_windows,window frame,bingkai tingkap,khung cửa sổ,창틀,窓枠,জানালার ফ্রেম,إطار النافذة,قاب پنجره,کھڑکی کا فریم,窗框,กรอบหน้าต่าง,оквир прозора
 home.doors_windows,door mat,pelapik pintu,thảm chùi chân,현관 매트,玄関マット,দরজার পাপোশ,ممسحة الباب,پادری,پائیدان,门垫,พรมเช็ดเท้า,отирач
-home.tools_repair,hacksaw,gergaji besi,cưa sắt,쇠톱,金のこ,হ্যাকস,منشار معادن,اره آهن‌بر,ہیکسا,钢锯,เลื่อยเหล็ก,тестера за метал
+home.tools_repair,hacksaw,gergaji besi,cưa sắt,쇠톱,金のこ,হ্যাকসো করাত,منشار معادن,اره آهن‌بر,ہیکسا,钢锯,เลื่อยเหล็ก,тестера за метал
 home.garden_clean,seedling,anak benih,cây giống,모종,苗,চারা,شتلة,نهال,پنیری,幼苗,,
 home.garden_clean,sprinkler,penyiram,vòi tưới,스프링클러,スプリンクラー,স্প্রিংকলার,رشاش,آبپاش,سپرنکلر,洒水器,ที่รดน้ำ,прскалица
 home.garden_clean,flower bed,batas bunga,luống hoa,화단,花壇,ফুলের বাগান,حوض زهور,باغچه گل,پھولوں کی کیاری,花坛,แปลงดอกไม้,цветна леја
@@ -173,6 +173,6 @@ home.tools_repair,safety goggles,cermin mata keselamatan,kính bảo hộ,보안
 home.garden_clean,gardening gloves,sarung tangan berkebun,găng tay làm vườn,원예 장갑,園芸用手袋,বাগানের গ্লাভস,قفازات البستنة,دستکش باغبانی,باغبانی کے دستانے,园艺手套,ถุงมือทำสวน,баштенске рукавице
 home.tools_repair,workshop,bengkel,xưởng,작업장,作業場,কর্মশালা,ورشة,کارگاه,ورکشاپ,车间,เวิร์กชอป,радионица
 home.tools_repair,adhesive tape,pita pelekat,băng dính,접착테이프,粘着テープ,আঠালো টেপ,شريط لاصق,چسب نواری,چپکنے والی ٹیپ,胶带,เทปกาว,лепљива трака
-home.garden_clean,mop bucket,baldi mop,xô lau nhà,걸레 양동이,モップバケツ,মপ বালতি,دلو مسح,سطل طی,پوچھا بالٹی,拖把桶,ถังถูพื้น,кофа за брисање
-home.garden_clean,cobweb,sarang labah-labah,mạng nhện,거미줄,クモの巣,মাকড়সার জাল,خيط العنكبوت,تار عنکبوت,مکڑی کا جالا,蜘蛛网,ใยแมงมุม,паучина
+home.garden_clean,mop bucket,baldi mop,xô lau nhà,걸레 양동이,モップバケツ,মপ বালতি,دلو مسح,سطل تی,پوچھا بالٹی,拖把桶,ถังถูพื้น,кофа за брисање
+home.garden_clean,cobweb,sarang labah-labah,mạng nhện,거미줄,クモの巣,মাকড়সার জাল,شبكة العنكبوت,تار عنکبوت,مکڑی کا جالا,蜘蛛网,ใยแมงมุม,паучина
 home.tools_repair,paint can,tin cat,thùng sơn,페인트 통,ペイント缶,রঙের ক্যান,علبة طلاء,قوطی رنگ,پینٹ کا ڈبہ,油漆桶,กระป๋องสี,лименка боје

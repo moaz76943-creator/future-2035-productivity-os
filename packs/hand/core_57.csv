@@ -8,7 +8,7 @@ life.produce,zest,,,제스트,ゼスト,
 life.produce,olive,zaitun,ô liu,올리브,オリーブ,জলপাই
 life.produce,tuber,ubi,củ,덩이줄기,塊茎,কন্দ
 life.produce,citrus,sitrus,cam quýt,감귤류,柑橘類,লেবুজাতীয় ফল
-life.produce,fennel,jintan manis,tiểu hồi,펜넬,フェンネル,মৌরি
+life.produce,fennel,adas manis,tiểu hồi,펜넬,フェンネル,মৌরি
 life.produce,lychee,laici,vải,리치,ライチ,লিচু
 life.produce,orange,oren,cam,오렌지,オレンジ,কমলা
 life.produce,turnip,,củ cải,순무,カブ,শালগম
@@ -33,7 +33,7 @@ life.produce,jackfruit,nangka,mít,잭프루트,ジャックフルーツ,কা�
 life.produce,persimmon,kesemek,hồng,감,柿,
 life.produce,raspberry,raspberi,mâm xôi,라즈베리,ラズベリー,রাস্পবেরি
 life.produce,blackberry,beri hitam,,블랙베리,ブラックベリー,ব্ল্যাকবেরি
-life.produce,grapefruit,limau gedang,bưởi chùm,자몽,グレープフルーツ,জাম্বুরা
+life.produce,grapefruit,limau gedang,bưởi chùm,자몽,グレープフルーツ,গ্রেপফ্রুট
 life.produce,watercress,selada air,cải xoong,물냉이,クレソン,
 life.produce,raw mango,mangga muda,xoài xanh,,青マンゴー,কাঁচা আম
 life.produce,star fruit,belimbing,khế,스타프루트,スターフルーツ,কামরাঙা
@@ -138,7 +138,7 @@ life.relationships,toddler,,,유아,幼児,
 life.relationships,wedding,perkahwinan,đám cưới,결혼식,結婚式,বিয়ে
 life.relationships,ancestor,nenek moyang,tổ tiên,조상,祖先,পূর্বপুরুষ
 life.relationships,birthday,hari jadi,sinh nhật,생일,誕生日,জন্মদিন
-life.relationships,grandson,cucu lelaki,,손자,孫,নাতি
+life.relationships,grandson,cucu lelaki,,손자,孫息子,নাতি
 life.relationships,guardian,penjaga,người giám hộ,보호자,保護者,অভিভাবক
 life.relationships,roommate,rakan sebilik,bạn cùng phòng,룸메이트,ルームメイト,রুমমেট
 life.relationships,teenager,remaja,thiếu niên,십대,ティーンエイジャー,কিশোর
@@ -179,7 +179,7 @@ home.kitchen,dish soap,sabun pinggan,nước rửa chén,주방 세제,食器用
 home.kitchen,lunch box,,hộp cơm,도시락,弁当箱,টিফিন বক্স
 home.cooking_tools,oven mitt,sarung tangan ketuhar,găng tay lò nướng,오븐 장갑,オーブンミット,
 home.kitchen,oven mitt,sarung tangan ketuhar,găng tay lò nướng,오븐 장갑,オーブンミット,
-home.kitchen,soup bowl,mangkuk sup,bát súp,국그릇,スープ皿,স্যুপের বাটি
+home.kitchen,soup bowl,mangkuk sup,bát súp,국그릇,スープボウル,স্যুপের বাটি
 home.kitchen,spice rack,rak rempah,kệ gia vị,향신료 선반,スパイスラック,মসলার তাক
 home.cooking_tools,mixing bowl,mangkuk adunan,tô trộn,믹싱볼,ミキシングボウル,
 home.cooking_tools,pizza cutter,pemotong piza,dao cắt pizza,피자 커터,ピザカッター,
@@ -187,7 +187,7 @@ home.cooking_tools,tea strainer,penapis teh,cái lọc trà,차 거름망,茶こ
 home.kitchen,garlic press,penghancur bawang putih,dụng cụ ép tỏi,마늘 압착기,ガーリックプレス,
 home.kitchen,serving dish,pinggan hidangan,đĩa phục vụ,,大皿,
 home.kitchen,water bottle,botol air,chai nước,물병,水筒,পানির বোতল
-home.kitchen,wooden spoon,sudu kayu,thìa gỗ,나무 숟가락,木べら,কাঠের চামচ
+home.kitchen,wooden spoon,sudu kayu,thìa gỗ,나무 숟가락,木のスプーン,কাঠের চামচ
 home.cooking_tools,bottle opener,pembuka botol,đồ khui chai,병따개,栓抜き,
 home.kitchen,kitchen scale,penimbang dapur,cân nhà bếp,주방 저울,キッチンスケール,
 home.kitchen,kitchen timer,pemasa dapur,,주방 타이머,キッチンタイマー,
@@ -332,7 +332,7 @@ life.greetings_manners,regards,,,,,শুভেচ্ছা
 life.greetings_manners,courtesy,budi bahasa,,예의,礼儀,সৌজন্য
 life.greetings_manners,discreet,berhemah,kín đáo,신중한,慎重な,বিচক্ষণ
 life.greetings_manners,farewell,selamat tinggal,lời tạm biệt,작별,別れ,বিদায়
-life.greetings_manners,afternoon,tengah hari,buổi chiều,오후,午後,বিকেল
+life.greetings_manners,afternoon,petang,buổi chiều,오후,午後,বিকেল
 life.greetings_manners,diplomacy,diplomasi,ngoại giao,외교,外交,কূটনীতি
 life.greetings_manners,formality,formaliti,,격식,形式,আনুষ্ঠানিকতা
 life.greetings_manners,greetings,,lời chào,인사,挨拶,অভিবাদন

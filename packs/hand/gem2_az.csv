@@ -15,7 +15,7 @@ common.qualities,crisp,,xırtıldayan
 common.qualities,fluffy,,yumşaq tüklü
 common.qualities,gritty,,dənəvər
 common.qualities,silky,,ipək kimi
-home.appliances,air fryer,,aeroqril
+home.appliances,air fryer,,hava fritozu
 home.appliances,ceiling fan,,tavan sərinkeşi
 home.appliances,coffee maker,,qəhvəbişirən
 home.appliances,electric oven,,elektrik sobası
@@ -23,9 +23,9 @@ home.appliances,exhaust fan,,havaçəkən sərinkeş
 home.appliances,extension board,,
 home.appliances,gas stove,,qaz plitəsi
 home.appliances,induction cooker,,induksiya plitəsi
-home.appliances,mixer grinder,,elektrik üyüdücü
+home.appliances,mixer grinder,,qarışdırıcı-üyüdücü
 home.appliances,rice cooker,,düyübişirən
-home.appliances,voltage stabilizer,,gərginlik tənzimləyicisi
+home.appliances,voltage stabilizer,,gərginlik stabilizatoru
 home.appliances,water dispenser,,su paylayıcısı
 home.bathroom,bath mug,,hamam dolçası
 home.bathroom,bath soap,,hamam sabunu
@@ -49,7 +49,7 @@ home.bedding_laundry,fold clothes,,paltar qatlamaq
 home.bedding_laundry,hand wash clothes,,paltarı əldə yumaq
 home.bedding_laundry,hang clothes,,paltar asmaq
 home.bedding_laundry,iron the clothes,,paltar ütüləmək
-home.bedding_laundry,laundry bag,,çamaşır torbası
+home.bedding_laundry,laundry bag,,paltar torbası
 home.bedding_laundry,neck pillow,,boyun yastığı
 home.bedding_laundry,squeeze clothes,,paltar sıxmaq
 home.bedding_laundry,washing powder,,
@@ -100,7 +100,7 @@ home.electronics,laptop bag,,noutbuk çantası
 home.electronics,phone case,,telefon qabı
 home.electronics,screen protector,,ekran qoruyucusu
 home.electronics,sim card,,SİM kart
-home.electronics,smart speaker,,ağıllı səsgücləndirici
+home.electronics,smart speaker,,ağıllı dinamik
 home.electronics,smart tv,,ağıllı televizor
 home.electronics,voice assistant,,səsli köməkçi
 home.electronics,wireless mouse,,simsiz siçan
@@ -128,7 +128,7 @@ home.garden_clean,sweeping,,süpürmə
 home.garden_clean,window cleaner,,şüşə təmizləyicisi
 home.house_rooms,cork,,mantar
 home.house_rooms,dressing room,,geyinmə otağı
-home.house_rooms,first floor,,birinci mərtəbə
+home.house_rooms,first floor,,ikinci mərtəbə
 home.house_rooms,ground floor,,zəmin mərtəbə
 home.house_rooms,home office,,ev ofisi
 home.house_rooms,landlord,,
@@ -172,7 +172,7 @@ home.kitchen,soup bowl,,şorba kasası
 home.kitchen,spice box,,ədviyyat qutusu
 home.kitchen,spice rack,,ədviyyat rəfi
 home.kitchen,springform pan,,açılan tort qəlibi
-home.kitchen,stand mixer,,xəmiryoğuran
+home.kitchen,stand mixer,,stasionar mikser
 home.kitchen,storage container,,saxlama qabı
 home.kitchen,waffle iron,,vafli bişirən
 home.living,air freshener,,hava təravətləndiricisi
@@ -227,7 +227,7 @@ life.body_health,blush,,qızarmaq
 life.body_health,body temperature,,bədən hərarəti
 life.body_health,callus,,döyənək
 life.body_health,cerebellum,,beyincik
-life.body_health,cramp,,qıcolma
+life.body_health,cramp,,əzələ qıcolması
 life.body_health,dermatitis,,dermatit
 life.body_health,dimple,,qəmzə
 life.body_health,eardrum,,qulaq pərdəsi
@@ -317,7 +317,7 @@ life.food_drink,cornflakes,,qarğıdalı lopaları
 life.food_drink,honeycomb,,bal şanı
 life.greetings_manners,acknowledge,,etiraf etmək
 life.greetings_manners,commend,,tərifləmək
-life.greetings_manners,discreet,,təmkinli
+life.greetings_manners,discreet,,ehtiyatlı
 life.greetings_manners,fine,,
 life.greetings_manners,formality,,rəsmilik
 life.greetings_manners,mister,,
@@ -359,7 +359,7 @@ life.medical,sanitizer,,dezinfeksiyaedici
 life.personal_care,aftershave,,təraşdan sonra losyon
 life.personal_care,body lotion,,bədən losyonu
 life.personal_care,face mask cream,,
-life.personal_care,hair clip,,saç sancağı
+life.personal_care,hair clip,,saç qısqacı
 life.personal_care,hair gel,,saç geli
 life.personal_care,lip balm,,dodaq balzamı
 life.personal_care,shaving cream,,təraş kremi
@@ -467,9 +467,9 @@ phrases.airport,i need to change my flight,,Uçuşumu dəyişməliyəm
 phrases.airport,i need to change my seat,,Yerimi dəyişməliyəm
 phrases.airport,i prefer an aisle seat,,Keçid tərəfdə oturmağa üstünlük verirəm
 phrases.airport,"i would like a window seat, please",,"Pəncərə kənarında yer istəyirəm, zəhmət olmasa"
-phrases.airport,is my flight on time,,Uçuşum vaxtındadır
-phrases.airport,is the flight on time,,Uçuş vaxtında olacaq
-phrases.airport,is this the line for security,,Bu təhlükəsizlik yoxlaması növbəsidir
+phrases.airport,is my flight on time,,Uçuşum vaxtındadırmı
+phrases.airport,is the flight on time,,Uçuş vaxtında olacaqmı
+phrases.airport,is this the line for security,,Bu təhlükəsizlik yoxlaması növbəsidirmi
 phrases.airport,my bag is heavy,,Çantam ağırdır
 phrases.airport,my flight has been delayed,,Uçuşum gecikdirilib
 phrases.airport,my flight is delayed,,Uçuşum gecikir

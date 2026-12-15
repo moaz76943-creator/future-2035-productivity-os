@@ -18,7 +18,7 @@ world.directions,foreground,lehen planoa,前景,prvi plan,урд хэсэг,ал
 world.directions,horizontal,horizontala,水平的,vodoravan,хэвтээ,жаткан,pahalang
 world.directions,coordinates,koordenatuak,坐标,koordinate,координат,координаттар,mga koordinado
 world.directions,orientation,orientazioa,方位,orijentacija,чиг баримжаа,багыт,oryentasyon
-world.directions,perpendicular,perpendikularra,垂直的,okomit,перпендикуляр,перпендикуляр,patayo
+world.directions,perpendicular,perpendikularra,垂直的,okomit,перпендикуляр,перпендикуляр,perpendikular
 world.directions,northeast,ipar-ekialdea,东北,sjeveroistok,зүүн хойд,түндүк-чыгыш,hilagang-silangan
 world.directions,southwest,hego-mendebaldea,西南,jugozapad,баруун өмнөд,түштүк-батыш,timog-kanluran
 world.directions,how far,zenbat urrun,多远,koliko daleko,хэр хол,кандай алыс,gaano kalayo
@@ -50,7 +50,7 @@ home.colors,platinum,platino-kolorea,铂金色,platinasta,цагаан алт,п
 home.colors,ivory,boli-kolorea,象牙色,boja slonovače,заан соёо өнгө,пил сөөгү түс,kulay garing
 home.colors,lime,lima-kolorea,青柠色,limeta,нимбэгний ногоон,лайм,berdeng lime
 home.colors,onyx,oniza,黑玛瑙色,oniks,оникс,оникс,onyx
-home.colors,jade,jada,翡翠色,žad,хүрэн ногоон,нефрит,jade
+home.colors,jade,jada,翡翠色,žad,хаш ногоон,нефрит,jade
 home.colors,moss,goroldio-kolorea,苔绿色,mahovinasta,хөвд ногоон,мөк түс,berdeng lumot
 home.colors,azure,urdin-zerua,天蓝色,azurna,тэнгэр цэнхэр,көк,bughaw na parang langit
 home.colors,coral,koral-kolorea,珊瑚色,koralna,шүр өнгө,маржан түс,kulay koral
@@ -81,7 +81,7 @@ study.math,plus,gehi,加,plus,нэмэх,плюс,dagdag
 study.math,chart,diagrama,图表,dijagram,диаграмм,диаграмма,tsart
 study.math,graph,grafikoa,图,graf,график,график,grap
 study.math,minus,ken,减,minus,хасах,минус,bawas
-study.math,power,berretura,幂,potencija,зэрэг,даража,bilang na kapangyarihan
+study.math,power,berretura,幂,potencija,зэрэг,даража,eksponente
 study.math,ratio,erlazioa,比率,omjer,харьцаа,катыш,ratio
 study.math,equals,berdin,等于,jednako,тэнцүү,барабар,katumbas ng
 study.math,factor,faktorea,因数,faktor,үржигдэхүүн,көбөйтүүчү,salik
@@ -99,13 +99,13 @@ study.math,probability,probabilitatea,概率,vjerovatnoća,магадлал,ык
 study.math,less than,baino gutxiago,小于,manje od,-аас бага,кем,mas mababa sa
 study.math,square root,erro karratua,平方根,kvadratni korijen,квадрат язгуур,квадрат тамыр,parisukat na ugat
 study.math,greater than,baino gehiago,大于,veće od,-аас их,чоң,mas mataas sa
-study.math,prime number,zenbaki lehena,质数,prost broj,анхны тоо,жөнөкөй сан,
+study.math,prime number,zenbaki lehena,质数,prost broj,анхны тоо,жөнөкөй сан,pangunahing bilang
 study.math,whole number,zenbaki osoa,整数,cijeli broj,бүхэл тоо,бүтүн сан,buong bilang
 study.math,negative number,zenbaki negatiboa,负数,negativan broj,сөрөг тоо,терс сан,negatibong bilang
 study.math,positive number,zenbaki positiboa,正数,pozitivan broj,эерэг тоо,оң сан,positibong bilang
-life.daily_routine,doze,lo-kuluxka egin,打盹,dremuckati,,көз ирмөө,umidlip
+life.daily_routine,doze,lo-kuluxka egin,打盹,dremuckati,дугхийх,көз ирмөө,umidlip
 life.daily_routine,drowsy,logura,昏昏欲睡的,pospan,нойрмог,уйкучул,inaantok
-life.daily_routine,snooze,siesta labur,小睡,dremež,жаахан унтах,,saglit na tulog
+life.daily_routine,snooze,siesta labur,小睡,dremež,жаахан унтах,кыска уйку,saglit na tulog
 life.daily_routine,unwind,lasaitu,放松,opustiti se,тайвшрах,эс алуу,magpahinga
 life.daily_routine,fatigue,nekea,疲劳,umor,ядаргаа,чарчоо,pagod
 life.daily_routine,hydrate,ura edan,补水,hidrirati,ус уух,суу ичүү,uminom ng tubig
@@ -113,11 +113,11 @@ life.daily_routine,shampoo,xanpua,洗发水,šampon,шампунь,шампун�
 life.daily_routine,stretch,luzatu,伸展,istezanje,сунгах,чоюлуу,mag-unat
 life.daily_routine,warm-up,berotzea,热身,zagrijavanje,халаалт,жылытуу,pampainit
 life.daily_routine,sluggish,astuna,迟钝的,troma,удаан,жай,matamlay
-life.daily_routine,oversleep,lo gehiegi egin,睡过头,prespavati,хэтрүүлэн унтах,уктап калуу,
+life.daily_routine,oversleep,lo gehiegi egin,睡过头,prespavati,хэтрүүлэн унтах,уктап калуу,napasobra ang tulog
 life.daily_routine,rejuvenate,berpiztu,恢复活力,pomladiti,сэргээх,жаңыртуу,magpabata
 study.language_learning,noun,izena,名词,imenica,нэр үг,зат атооч,pangngalan
 study.language_learning,verb,aditza,动词,glagol,үйл үг,этиш,pandiwa
-study.language_learning,idiom,idiomatikoa,习语,idiom,хэлц үг,идиома,idyoma
+study.language_learning,idiom,esapidea,习语,idiom,хэлц үг,идиома,idyoma
 study.language_learning,tense,aldia,时态,vrijeme,цаг,чак,panahunan
 study.language_learning,adverb,adberbioa,副词,prilog,үйл үгийн тодотгол,тактооч,pang-abay
 study.language_learning,plural,plurala,复数,množina,олон тоо,көптүк,maramihan

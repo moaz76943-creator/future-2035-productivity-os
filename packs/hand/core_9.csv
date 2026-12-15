@@ -1,10 +1,10 @@
 branch,en,zh,ur,bg,sv,el,pl,ru,tr
 life.family_traits,active,积极,فعال,активен,aktiv,δραστήριος,aktywny,активный,aktif
-life.family_traits,ambitious,有抱负,پرعزم,амбициозен,ambitiös,φιλόδοξος,ambitny,амбициозный,hırslı
+life.family_traits,ambitious,有抱负,بلند حوصلہ,амбициозен,ambitiös,φιλόδοξος,ambitny,амбициозный,hırslı
 life.family_traits,attentive,专心,توجہ دینے والا,внимателен,uppmärksam,προσεκτικός,uważny,внимательный,dikkatli
-life.family_traits,caring,关怀,فکر مند,грижовен,omtänksam,φροντιστικός,troskliwy,заботливый,ilgili
+life.family_traits,caring,关怀,خیال رکھنے والا,грижовен,omtänksam,φροντιστικός,troskliwy,заботливый,ilgili
 life.family_traits,cheerful,开朗,خوش مزاج,весел,glad,εύθυμος,pogodny,жизнерадостный,neşeli
-life.family_traits,committed,投入,پرعزم وابستہ,всеотдаен,engagerad,αφοσιωμένος,zaangażowany,преданный делу,kararlı
+life.family_traits,committed,投入,پرعزم وابستہ,всеотдаен,engagerad,αφοσιωμένος,zaangażowany,преданный делу,bağlı
 life.family_traits,compassionate,有同情心,ہمدرد,състрадателен,medkännande,συμπονετικός,współczujący,сострадательный,şefkatli
 life.family_traits,considerate,体贴,لحاظ کرنے والا,отзивчив,hänsynsfull,διακριτικός,taktowny,тактичный,düşünceli
 life.family_traits,courteous,有礼貌,مہذب,учтив,artig,ευγενικός,uprzejmy,вежливый,nazik
@@ -16,7 +16,7 @@ life.family_traits,disciplined,自律,باضابطہ,дисциплиниран,
 life.family_traits,fair,公平,منصف,справедлив,rättvis,δίκαιος,sprawiedliwy,справедливый,adil
 life.family_traits,faithful,忠实,وفادار,верен,trogen,πιστός,wierny,верный,sadık
 life.family_traits,flexible,灵活,لچکدار,гъвкав,flexibel,ευέλικτος,elastyczny,гибкий,esnek
-life.family_traits,forgiving,宽容,معاف کرنے والا,благодарен на прошка,förlåtande,επιεικής,wyrozumiały,великодушный,bağışlayıcı
+life.family_traits,forgiving,宽容,معاف کرنے والا,прощаващ,förlåtande,επιεικής,wyrozumiały,великодушный,bağışlayıcı
 life.family_traits,gentle,温柔,نرم مزاج,нежен,mild,ευγενής,łagodny,мягкий,
 life.family_traits,grateful,感恩,شکر گزار,благодарен,tacksam,ευγνώμων,wdzięczny,благодарный,minnettar
 life.family_traits,hardworking,勤奋,محنت کش,трудолюбив,arbetsam,εργατικός,pracowity,трудолюбивый,
@@ -28,14 +28,14 @@ life.family_traits,modest,谦虚,منکسر المزاج,скромен,blygsam,
 life.family_traits,obedient,听话,فرمانبردار,послушен,lydig,υπάκουος,posłuszny,послушный,itaatkar
 life.family_traits,optimistic,乐观,رجائیت پسند,оптимистичен,optimistisk,αισιόδοξος,optymistyczny,оптимистичный,iyimser
 life.family_traits,punctual,守时,وقت کا پابند,точен,punktlig,ακριβής στην ώρα,punktualny,пунктуальный,dakik
-life.family_traits,reliable,值得信赖,بھروسے مند,сигурен,tillförlitlig,έμπιστος,rzetelny,,
+life.family_traits,reliable,值得信赖,بھروسے مند,надежден,tillförlitlig,έμπιστος,rzetelny,,
 life.family_traits,cooperative,合作,تعاون کرنے والا,сговорчив,samarbetsvillig,συνεργάσιμος,chętny do współpracy,отзывчивый к сотрудничеству,işbirlikçi
 life.feelings,agitated,焦躁,بے چین,развълнуван,upprörd,ταραγμένος,poruszony,взволнованный,huzursuz
 life.feelings,apathetic,冷漠,بے حس,апатичен,apatisk,απαθής,apatyczny,апатичный,ilgisiz
 life.feelings,apprehensive,忧虑,فکرمند,загрижен,bekymrad,ανήσυχος,zaniepokojony,встревоженный,tedirgin
 life.feelings,bewildered,困惑,حیران پریشان,объркан,förvirrad,σαστισμένος,oszołomiony,растерянный,şaşkın
 life.feelings,blissful,幸福无比,خوشی سے سرشار,блажен,salig,μακάριος,błogi,блаженный,mutlu mesut
-life.feelings,cynical,愤世嫉俗,بدگمان,цинично настроен,cynisk,κυνικός,cyniczny,циничный,alaycı
+life.feelings,cynical,愤世嫉俗,بدگمان,цинично настроен,cynisk,κυνικός,cyniczny,циничный,sinik
 life.feelings,disappointed,失望,مایوس,разочарован,besviken,απογοητευμένος,rozczarowany,разочарованный,hayal kırıklığına uğramış
 life.feelings,ecstatic,欣喜若狂,بہت خوش,във възторг,hänförd,εκστασιασμένος,zachwycony,в экстазе,coşkulu
 life.feelings,elated,兴高采烈,شادمان,ликуващ,upprymd,ενθουσιασμένος,uradowany,в приподнятом настроении,sevinçli
@@ -45,7 +45,7 @@ life.feelings,frustrated,沮丧,جھنجھلایا ہوا,разочарован
 life.feelings,gloomy,阴郁,اداس,мрачен,dyster,σκυθρωπός,ponury,мрачный,kasvetli
 life.feelings,heartbroken,心碎,دل شکستہ,съкрушен,krossad,ραγισμένος,załamany,убитый горем,kalbi kırık
 life.feelings,indifferent,漠不关心,لاتعلق,безразличен,likgiltig,αδιάφορος,obojętny,равнодушный,kayıtsız
-life.feelings,insecure,缺乏安全感,غیر محفوظ,несигурен,osäker,ανασφαλής,niepewny,неуверенный,güvensiz
+life.feelings,insecure,缺乏安全感,عدم تحفظ کا شکار,несигурен,osäker,ανασφαλής,niepewny,неуверенный,güvensiz
 life.feelings,irritable,易怒,چڑچڑا,раздразнителен,lättretlig,ευερέθιστος,drażliwy,раздражительный,alıngan
 life.feelings,jubilant,欢欣,خوشی منانے والا,тържествуващ,jublande,θριαμβευτικός,rozradowany,ликующий,sevinç dolu
 life.feelings,melancholic,忧郁,غمگین مزاج,меланхоличен,melankolisk,μελαγχολικός,melancholijny,меланхоличный,hüzünlü
@@ -56,9 +56,9 @@ life.feelings,peaceful,平和,پر سکون,мирен,fridfull,ειρηνικό
 life.feelings,pensive,沉思,متفکر,замислен,fundersam,σκεπτικός,zamyślony,задумчивый,dalgın
 life.feelings,pessimistic,悲观,قنوطی,песимистичен,pessimistisk,απαισιόδοξος,pesymistyczny,пессимистичный,kötümser
 life.feelings,relieved,如释重负,سکون پایا ہوا,облекчен,lättad,ανακουφισμένος,odczuwający ulgę,почувствовавший облегчение,rahatlamış
-life.feelings,optimistic,乐观向上,امید افزا,жизнерадостен,framåtblickande,,pogodny duchem,бодрый,ümitvar
+life.feelings,optimistic,乐观向上,پرامید,оптимистичен,framåtblickande,,optymistyczny,оптимистичный,ümitvar
 life.feelings,content,满足,مطمئن,удовлетворен,nöjd,ικανοποιημένος,zadowolony,довольный,memnun
-life.feelings,hopeful,满怀希望,پرامید رہنے والا,с надежда,full av hopp,γεμάτος ελπίδα,ufny,надеющийся,umut dolu
+life.feelings,hopeful,满怀希望,پرامید رہنے والا,с надежда,full av hopp,γεμάτος ελπίδα,pełen nadziei,надеющийся,umut dolu
 world.directions,ahead,前方,آگے,напред,framåt,μπροστά,naprzód,впереди,ileride
 world.directions,adjacent,相邻,ملحقہ,съседен,angränsande,παρακείμενος,przylegający,смежный,bitişik
 world.directions,compass,指南针,قطب نما,компас,kompass,πυξίδα,kompas,компас,pusula
