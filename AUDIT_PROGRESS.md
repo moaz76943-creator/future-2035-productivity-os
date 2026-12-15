@@ -603,3 +603,7 @@ Reviewed chunk 10 for it, ja, ka, kk, kn, ko, ky, lt, lv, mk, ml, mn, mr, ms, nb
 ## Batch 82 · Finish chunk 10 and start chunk 11
 
 Reviewed chunk 10 for sq, sr, sv, sw, ta, te, th, tr, uk, ur, uz, vi, zh and zh_Hant, and chunk 11 for af, ar, az, be, bg, bn, bs, ca, cs, da and de. Corrected 68 strings. Verified all 71 locales. ARB meaning review is at 753 of 888.
+
+## Batch 83 · Correct free-space and deck terminology in chunk 11
+
+Reviewed chunk 11 for el, en, es, et, eu, fa, fi, fil, fr, gl, gu, hi, hr, hu, hy, id, is, it, ja, ka, kk, kn, ko, ky and lt. Corrected 156 strings. Verified all 71 locales. ARB meaning review is at 778 of 888.
