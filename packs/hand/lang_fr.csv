@@ -39,7 +39,7 @@ home.house_rooms,staircase,escalier
 home.house_rooms,yard,cour
 home.house_rooms,garden,jardin
 home.house_rooms,guest room,chambre d'amis
-home.house_rooms,study room,bureau de travail
+home.house_rooms,study room,salle d'étude
 home.house_rooms,storeroom,débarras
 home.house_rooms,laundry room,buanderie
 home.house_rooms,entrance,entrée
@@ -133,7 +133,7 @@ home.cooking_tools,tongs,pinces de cuisine
 home.cooking_tools,peeler,éplucheur
 home.cooking_tools,baking tray,plaque de four
 home.cooking_tools,lid,couvercle
-home.cooking_tools,mortar and pestle,mortier
+home.cooking_tools,mortar and pestle,mortier et pilon
 home.cooking_tools,oven mitt,gant de four
 home.cooking_tools,blender,mixeur
 home.cooking_tools,strainer,petite passoire
@@ -149,7 +149,7 @@ home.doors_windows,gate,portail
 home.doors_windows,glass,verre de fenêtre
 home.doors_windows,curtain rod,tringle à rideaux
 home.doors_windows,shutter,volet
-home.doors_windows,doorway,seuil
+home.doors_windows,doorway,embrasure de porte
 home.doors_windows,frame,cadre de porte
 home.doors_windows,screen door,porte moustiquaire
 home.doors_windows,blinds,store
@@ -164,7 +164,7 @@ home.decor_light,vase,vase
 home.decor_light,picture frame,cadre photo
 home.decor_light,painting,tableau
 home.decor_light,wallpaper,papier peint
-home.decor_light,clock,horloge murale
+home.decor_light,clock,horloge
 home.decor_light,rug,petit tapis
 home.decor_light,flower pot,pot de fleurs
 home.decor_light,night light,veilleuse
@@ -174,7 +174,7 @@ home.decor_light,ornament,décoration
 home.decor_light,sunlight,lumière du soleil
 home.decor_light,shadow,ombre
 home.decor_light,bright,lumineux
-home.decor_light,dim,faible
+home.decor_light,dim,peu lumineux
 life.drinks,water,eau
 life.drinks,juice,jus
 life.drinks,tea,thé
@@ -402,7 +402,7 @@ life.relationships,classmate,camarade de classe
 life.relationships,teacher,enseignant
 life.relationships,guest,invité
 life.relationships,host,hôte
-life.relationships,relative,parent éloigné
+life.relationships,relative,parent
 life.relationships,cousin,cousin
 life.relationships,uncle,oncle
 life.relationships,aunt,tante
@@ -472,7 +472,7 @@ life.kids_play,toy,jouet
 life.kids_play,ball,ballon
 life.kids_play,doll,poupée
 life.kids_play,puzzle piece,pièce de puzzle
-life.kids_play,building blocks,jeu de construction
+life.kids_play,building blocks,cubes de construction
 life.kids_play,slide,toboggan
 life.kids_play,swing,balançoire
 life.kids_play,playground,aire de jeux
@@ -669,7 +669,7 @@ study.adverbs,rarely,rarement
 study.adverbs,now,maintenant
 study.adverbs,soon,bientôt
 study.adverbs,already,déjà
-study.adverbs,yet,encore
+study.adverbs,yet,pas encore
 study.adverbs,again,de nouveau
 study.adverbs,together,ensemble
 study.adverbs,quickly,rapidement
@@ -792,10 +792,10 @@ study.documents,identity card,carte d'identité
 study.documents,certificate,certificat
 study.documents,letter,lettre postale
 study.documents,envelope,enveloppe
-study.documents,stamp,tampon
+study.documents,stamp,timbre-poste
 study.documents,copy,copie
 study.documents,original,original
-study.documents,application form,demande
+study.documents,application form,formulaire de demande
 study.documents,address,adresse
 study.documents,year of birth,année de naissance
 study.documents,name,nom
@@ -866,11 +866,11 @@ study.exams_study,homework,devoirs
 study.exams_study,notebook,cahier
 study.exams_study,textbook,manuel scolaire
 study.exams_study,timetable,emploi du temps
-study.exams_study,schedule,calendrier de travail
+study.exams_study,schedule,planning
 study.exams_study,revision,révision
 study.exams_study,score,score
 study.exams_study,diploma,diplôme
-study.exams_study,degree,licence universitaire
+study.exams_study,degree,diplôme universitaire
 study.exams_study,scholarship,bourse d'études
 study.exams_study,semester,semestre
 study.exams_study,lecture,cours magistral
@@ -1125,21 +1125,21 @@ world.environment,garbage,ordures
 world.buildings_places,house,maison
 world.buildings_places,apartment,appartement
 world.buildings_places,building,bâtiment
-world.buildings_places,school,école primaire
+world.buildings_places,school,école
 world.buildings_places,hospital,hôpital
 world.buildings_places,mosque,mosquée
-world.buildings_places,library,bibliothèque municipale
+world.buildings_places,library,bibliothèque
 world.buildings_places,post office,bureau de poste
 world.buildings_places,police station,commissariat
 world.buildings_places,fire station,caserne de pompiers
-world.buildings_places,market place,marché de quartier
+world.buildings_places,market place,marché
 world.buildings_places,park,parc
 world.buildings_places,museum,musée
 world.buildings_places,stadium,stade
 world.buildings_places,factory,usine
-world.buildings_places,bakery,boulangerie du coin
-world.buildings_places,pharmacy,pharmacie de quartier
-world.buildings_places,university,campus universitaire
+world.buildings_places,bakery,boulangerie
+world.buildings_places,pharmacy,pharmacie
+world.buildings_places,university,université
 world.buildings_places,bridge,pont
 world.buildings_places,tower,tour
 world.buildings_places,castle,château
@@ -1205,10 +1205,10 @@ world.hotel_tourism,guide,guide touristique
 world.hotel_tourism,tour,visite guidée
 world.hotel_tourism,souvenir,souvenir de voyage
 world.hotel_tourism,postcard,carte postale
-world.hotel_tourism,sightseeing,tourisme
-world.hotel_tourism,camera,appareil photo de voyage
+world.hotel_tourism,sightseeing,visites touristiques
+world.hotel_tourism,camera,appareil photo
 world.hotel_tourism,map,plan touristique
-world.hotel_tourism,vacation,vacances de voyage
+world.hotel_tourism,vacation,vacances
 world.hotel_tourism,check out,quitter l'hôtel
 world.hotel_tourism,room for one,chambre simple
 world.hotel_tourism,double room,chambre double
@@ -1222,7 +1222,7 @@ world.sports_fitness,run,course à pied
 world.sports_fitness,walk,promenade
 world.sports_fitness,stretch,étirement
 world.sports_fitness,push-up,pompe
-world.sports_fitness,sit-up,abdominaux
+world.sports_fitness,sit-up,relevé de buste
 world.sports_fitness,yoga,yoga
 world.sports_fitness,gym,salle de sport
 world.sports_fitness,coach,entraîneur
@@ -1292,7 +1292,7 @@ world.workplace_tools,wheelbarrow,brouette
 world.workplace_tools,workbench,établi
 world.safety,danger,danger
 world.safety,safe,sûr
-world.safety,careful,attention
+world.safety,careful,prudent
 world.safety,fire,incendie
 world.safety,fire extinguisher,extincteur
 world.safety,emergency exit,sortie de secours
@@ -1333,7 +1333,7 @@ world.directions,beside,à côté
 world.directions,middle,au milieu
 world.directions,where is,où est
 world.directions,distance,distance
-world.directions,address,emplacement
+world.directions,address,adresse
 world.directions,road sign,panneau routier
 world.directions,map reading,lire la carte
 world.directions,lost way,se perdre
@@ -1353,7 +1353,7 @@ world.shapes_sizes,wide,large
 world.shapes_sizes,narrow,étroit
 world.shapes_sizes,long,long
 world.shapes_sizes,thick,épais
-world.shapes_sizes,thin layer,mince couche
+world.shapes_sizes,thin layer,couche mince
 world.shapes_sizes,flat,plat
 world.shapes_sizes,deep hole,trou profond
 world.shapes_sizes,pattern,motif
@@ -1370,14 +1370,14 @@ world.materials,gold,or
 world.materials,silver,argent
 world.materials,copper,cuivre
 world.materials,aluminum,aluminium
-world.materials,glass material,verre matériau
-world.materials,plastic material,plastique matériau
+world.materials,glass material,matériau en verre
+world.materials,plastic material,matériau en plastique
 world.materials,rubber,caoutchouc
 world.materials,leather,cuir
 world.materials,cotton fabric,tissu de coton
 world.materials,wool,laine
 world.materials,silk,soie
-world.materials,paper material,papier matériau
+world.materials,paper material,matériau en papier
 world.materials,cardboard,carton
 world.materials,stone,pierre
 world.materials,brick,brique
@@ -1413,7 +1413,7 @@ world.farm_pets,cat,chat
 world.farm_pets,dog,chien
 world.farm_pets,horse,cheval
 world.farm_pets,donkey,âne
-world.farm_pets,cow farm,vache laitière
+world.farm_pets,cow farm,vache
 world.farm_pets,buffalo,buffle
 world.farm_pets,goat farm,chèvre de ferme
 world.farm_pets,sheep farm,mouton de ferme
@@ -1486,7 +1486,7 @@ life.body_health,nail,ongle
 life.body_health,wrist,poignet
 life.body_health,ankle,cheville
 life.body_health,toe,orteil
-life.body_health,waist,taille ceinture
+life.body_health,waist,taille
 life.body_health,throat,gorge
 life.body_health,lung,poumon
 life.body_health,kidney,rein
@@ -1501,7 +1501,7 @@ life.relationships,girl,fille
 life.relationships,baby,bébé
 life.relationships,child,enfant
 life.relationships,adult,adulte
-life.relationships,elder,aîné
+life.relationships,elder,personne âgée
 life.relationships,people,gens
 life.relationships,person,personne
 life.relationships,family,famille
@@ -1516,7 +1516,7 @@ life.relationships,crowd,foule
 life.relationships,pair of friends,deux amis
 study.verbs_daily,give,donner
 study.verbs_daily,take,prendre
-study.verbs_daily,make,fabriquer
+study.verbs_daily,make,faire
 study.verbs_daily,say,dire
 study.verbs_daily,tell,raconter
 study.verbs_daily,sit,s'asseoir
@@ -1544,7 +1544,7 @@ study.verbs_daily,wake up,se réveiller
 study.verbs_daily,wear,porter un vêtement
 study.verbs_daily,open,ouvrir
 study.verbs_daily,close,fermer
-study.verbs_daily,buy,acheter en magasin
+study.verbs_daily,buy,acheter
 study.verbs_daily,pay for,payer un achat
 study.verbs_daily,meet,rencontrer
 study.verbs_daily,visit,rendre visite
@@ -1620,7 +1620,7 @@ life.clothing,dress,robe
 life.clothing,skirt,jupe
 life.clothing,coat,manteau
 life.clothing,sweater,pull
-life.clothing,belt,ceinture de pantalon
+life.clothing,belt,ceinture
 life.clothing,socks,chaussettes
 life.clothing,shoes,chaussures
 life.clothing,sandals,sandales
@@ -1636,9 +1636,9 @@ life.clothing,headscarf,foulard
 life.clothing,turban,turban
 life.clothing,cap,casquette
 life.clothing,raincoat,imperméable
-life.clothing,gloves clothing,gants d'hiver
+life.clothing,gloves clothing,gants
 life.clothing,umbrella,parapluie
-life.clothing,uniform clothing,uniforme scolaire
+life.clothing,uniform clothing,uniforme
 home.furniture,sofa bed,canapé-lit
 home.furniture,bunk bed,lits superposés
 home.furniture,dressing table,coiffeuse
@@ -1651,10 +1651,10 @@ home.house_rooms,dining room,salle à manger
 home.house_rooms,children's room,chambre d'enfants
 home.house_rooms,prayer room,salle de prière
 home.house_rooms,terrace,terrasse
-home.house_rooms,porch,véranda
-home.house_rooms,courtyard,cour intérieure
+home.house_rooms,porch,porche
+home.house_rooms,courtyard,cour
 home.house_rooms,pantry,garde-manger
-home.house_rooms,stairs,marches
+home.house_rooms,stairs,escalier
 home.house_rooms,chimney,cheminée
 home.house_rooms,fence,clôture
 home.tools_repair,paint,peinture
@@ -1727,7 +1727,7 @@ life.meat_fish,sausage,saucisse
 life.meat_fish,fresh meat,viande fraîche
 life.meat_fish,fishing net,filet de pêche
 life.meat_fish,fishbone,arête de poisson
-life.meat_fish,egg,œufs
+life.meat_fish,egg,œuf
 life.restaurant,waitress,serveuse
 life.restaurant,buffet,buffet
 life.restaurant,fast food,restauration rapide
@@ -1774,7 +1774,7 @@ life.medical,wheelchair,fauteuil roulant
 life.medical,crutches,béquilles
 life.medical,health,santé
 life.medical,rest,repos
-life.shopping,bargain,marchandage
+life.shopping,bargain,bonne affaire
 life.shopping,sale,soldes
 life.shopping,brand,marque
 life.shopping,label,étiquette
