@@ -715,7 +715,7 @@ study.verbs_motion,go,tafi
 study.verbs_motion,come,zo
 study.verbs_motion,walk,
 study.verbs_motion,run,gudu
-study.verbs_motion,jump,tsalle
+study.verbs_motion,jump,yi tsalle
 study.verbs_motion,climb,hau
 study.verbs_motion,enter,shiga
 study.verbs_motion,leave,
@@ -748,7 +748,7 @@ study.verbs_mind,learn,koyi
 study.verbs_mind,wonder,
 study.verbs_mind,guess,
 study.verbs_mind,doubt,
-study.verbs_mind,hope,fata
+study.verbs_mind,hope,yi fata
 study.verbs_mind,want,
 study.verbs_mind,need,
 study.verbs_mind,like,
@@ -984,14 +984,14 @@ world.water_sea,dam,madatsar ruwa
 world.water_sea,bay,
 world.water_sea,harbor,
 world.water_sea,boat,jirgin ruwa
-world.water_sea,ship,jirgi
+world.water_sea,ship,babban jirgin ruwa
 world.water_sea,sail,
 world.water_sea,anchor,
 world.water_sea,lighthouse,
 world.water_sea,shell,
 world.water_sea,coral,
 world.water_sea,sand,yashi
-world.water_sea,deep,zurfi
+world.water_sea,deep,mai zurfi
 world.water_sea,shallow,
 world.water_sea,drop,
 world.countries,country,ƙasa
@@ -1374,7 +1374,7 @@ world.materials,glass material,gilashi
 world.materials,plastic material,
 world.materials,rubber,roba
 world.materials,leather,
-world.materials,cotton fabric,auduga
+world.materials,cotton fabric,yadin auduga
 world.materials,wool,ulu
 world.materials,silk,siliki
 world.materials,paper material,
@@ -1404,7 +1404,7 @@ world.wild_animals,crocodile,kada
 world.wild_animals,snake,maciji
 world.wild_animals,turtle,kunkuru
 world.wild_animals,rabbit,zomo
-world.wild_animals,squirrel,gafiya
+world.wild_animals,squirrel,kurege
 world.wild_animals,jackal,
 world.wild_animals,kangaroo,
 world.wild_animals,panda,
@@ -1539,7 +1539,7 @@ study.verbs_daily,wash,wanke
 study.verbs_daily,cook meal,
 study.verbs_daily,eat,ci
 study.verbs_daily,drink,sha
-study.verbs_daily,sleep,barci
+study.verbs_daily,sleep,yi barci
 study.verbs_daily,wake up,
 study.verbs_daily,wear,
 study.verbs_daily,open,buɗe
@@ -1550,17 +1550,17 @@ study.verbs_daily,meet,
 study.verbs_daily,visit,
 study.verbs_daily,invite,
 study.verbs_daily,thank,
-study.verbs_daily,love,ƙauna
+study.verbs_daily,love,yi ƙauna
 study.verbs_daily,smile,
-study.verbs_daily,cry,kuka
-study.verbs_daily,shout,ihu
+study.verbs_daily,cry,yi kuka
+study.verbs_daily,shout,yi ihu
 study.verbs_daily,whisper,
 study.verbs_daily,teach,koyar
 study.verbs_daily,count,ƙidaya
 study.verbs_daily,draw,
 study.verbs_daily,sweep,
 study.verbs_daily,pray,
-study.verbs_daily,rest,hutu
+study.verbs_daily,rest,huta
 study.verbs_daily,born,
 study.verbs_daily,grow up,
 study.verbs_daily,die,

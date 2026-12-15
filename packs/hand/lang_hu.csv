@@ -133,7 +133,7 @@ home.cooking_tools,tongs,konyhai fogó
 home.cooking_tools,peeler,hámozó
 home.cooking_tools,baking tray,tepsi
 home.cooking_tools,lid,fedő
-home.cooking_tools,mortar and pestle,mozsár
+home.cooking_tools,mortar and pestle,mozsár és mozsártörő
 home.cooking_tools,oven mitt,edényfogó kesztyű
 home.cooking_tools,blender,turmixgép
 home.cooking_tools,strainer,szita
@@ -151,7 +151,7 @@ home.doors_windows,curtain rod,karnis
 home.doors_windows,shutter,redőny
 home.doors_windows,doorway,ajtónyílás
 home.doors_windows,frame,keret
-home.doors_windows,screen door,szúnyogháló
+home.doors_windows,screen door,szúnyoghálós ajtó
 home.doors_windows,blinds,reluxa
 home.doors_windows,peephole,kukucskáló
 home.doors_windows,latch,retesz
@@ -293,7 +293,7 @@ life.cooking_methods,heat,melegít
 life.cooking_methods,cool down,lehűl
 life.cooking_methods,taste,megkóstol
 life.cooking_methods,serve,felszolgál
-life.cooking_methods,stew,pörkölt
+life.cooking_methods,stew,párol
 life.cooking_methods,sprinkle,megszór
 life.cooking_methods,cut into cubes,kockára vág
 life.cooking_methods,cooked,főtt
@@ -703,7 +703,7 @@ study.prepositions,from,-tól/-től
 study.prepositions,to,-hoz/-hez/-höz
 study.prepositions,for,számára
 study.prepositions,about,-ról/-ről
-study.prepositions,before,azelőtt
+study.prepositions,before,előtt
 study.prepositions,after,után
 study.prepositions,during,során
 study.prepositions,until,-ig
@@ -942,7 +942,7 @@ study.calendar,second,másodperc
 study.calendar,noon,dél
 study.calendar,midnight,éjfél
 study.calendar,calendar,naptár
-study.calendar,day of the month,dátum
+study.calendar,day of the month,hónap napja
 study.calendar,holiday,ünnep
 study.calendar,Ramadan,ramadán
 study.calendar,Eid,bajram
@@ -971,7 +971,7 @@ world.geography,east,kelet
 world.geography,west,nyugat
 world.geography,globe,földgömb
 world.water_sea,wave,hullám
-world.water_sea,tide,dagály
+world.water_sea,tide,árapály
 world.water_sea,salt water,sós víz
 world.water_sea,fresh water,édesvíz
 world.water_sea,spring,forrás
@@ -1090,7 +1090,7 @@ world.space,rocket,rakéta
 world.space,astronaut,űrhajós
 world.space,telescope,távcső
 world.space,orbit,pálya
-world.space,eclipse,napfogyatkozás
+world.space,eclipse,fogyatkozás
 world.space,universe,világegyetem
 world.space,satellite,műhold
 world.space,space,világűr
@@ -1112,14 +1112,14 @@ world.environment,drought,aszály
 world.environment,earthquake,földrengés
 world.environment,storm,vihar
 world.environment,protect,véd
-world.environment,save water,vízmegtakarítás
+world.environment,save water,vizet takarít meg
 world.environment,plastic,műanyag
 world.environment,trash can,szemetes
 world.environment,reuse,újrahasznál
 world.environment,green,zöld
 world.environment,wildlife,vadvilág
 world.environment,natural resources,természeti erőforrások
-world.environment,planet earth,bolygónk
+world.environment,planet earth,Föld bolygó
 world.environment,temperature rise,hőmérséklet-emelkedés
 world.environment,garbage,szemét
 world.buildings_places,house,ház
@@ -1142,7 +1142,7 @@ world.buildings_places,pharmacy,gyógyszertár
 world.buildings_places,university,egyetem
 world.buildings_places,bridge,híd
 world.buildings_places,tower,torony
-world.buildings_places,castle,kastély
+world.buildings_places,castle,vár
 world.buildings_places,village,falu
 world.buildings_places,city,város
 world.buildings_places,street,utca
