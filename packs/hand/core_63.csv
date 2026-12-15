@@ -19,7 +19,7 @@ world.buildings_places,petrol station,stesen minyak,trạm xăng,주유소,ガ�
 world.buildings_places,railway station,stesen kereta api,ga tàu,기차역,駅,রেলস্টেশন,محطة قطار,ایستگاه راه‌آهن,ریلوے اسٹیشن,火车站,สถานีรถไฟ,железничка станица
 world.buildings_places,shopping centre,pusat membeli-belah,trung tâm mua sắm,쇼핑센터,ショッピングセンター,শপিং সেন্টার,مركز تسوق,مرکز خرید,شاپنگ سینٹر,购物中心,ศูนย์การค้า,тржни центар
 world.city_directions,pedestrian,pejalan kaki,người đi bộ,보행자,歩行者,পথচারী,,عابر پیاده,پیدل چلنے والا,行人,คนเดินถนน,пешак
-world.city_directions,flyover,jejantas,cầu vượt,고가도로,高架道路,ফ্লাইওভার,جسر علوي,روگذر,فلائی اوور,立交桥,,надвожњак
+world.city_directions,flyover,jejambat,cầu vượt,고가도로,高架道路,ফ্লাইওভার,جسر علوي,روگذر,فلائی اوور,立交桥,,надвожњак
 world.vehicles,van,van,xe van,밴,バン,ভ্যান,فان,ون,وین,面包车,รถตู้,комби
 world.transport_travel,toll,tol,phí cầu đường,통행료,通行料,টোল,رسوم الطريق,عوارض,ٹول,过路费,ค่าทางด่วน,путарина
 world.transport_travel,ferry,feri,phà,여객선,フェリー,ফেরি,عبارة,کشتی,فیری,渡轮,เรือเฟอร์รี่,трајект
@@ -41,9 +41,9 @@ world.nature_weather,dew,embun,sương,이슬,露,শিশির,ندى,شبن�
 world.nature_weather,hail,hujan batu,mưa đá,우박,雹,শিলাবৃষ্টি,برد,تگرگ,اولے,冰雹,ลูกเห็บ,град
 world.nature_weather,frost,fros,sương giá,서리,霜,,صقيع,یخبندان,پالا,霜,น้ำค้างแข็ง,мраз
 world.nature_weather,humid,lembap,ẩm ướt,습한,湿気の多い,আর্দ্র,رطب,مرطوب,,潮湿的,ชื้น,влажан
-world.nature_weather,windy,berangin,có gió,바람이 많이 부는,風の強い,,عاصف,بادخیز,ہوا دار,多风的,ลมแรง,ветровит
+world.nature_weather,windy,berangin,có gió,바람이 많이 부는,風の強い,,عاصف,بادخیز,تیز ہوا والا,多风的,ลมแรง,ветровит
 world.nature_weather,cloudy,berawan,nhiều mây,흐린,曇りの,মেঘলা,غائم,ابری,ابر آلود,多云的,มีเมฆมาก,облачан
-world.nature_weather,cyclone,siklon,lốc xoáy,사이클론,サイクロン,ঘূর্ণিঝড়,إعصار حلزوني,گردباد,طوفان,气旋,พายุไซโคลน,циклон
+world.nature_weather,cyclone,siklon,xoáy thuận,사이클론,サイクロン,ঘূর্ণিঝড়,إعصار حلزوني,چرخند,طوفان,气旋,พายุไซโคลน,циклон
 world.nature_weather,drizzle,hujan renyai,mưa phùn,이슬비,霧雨,গুঁড়িগুঁড়ি বৃষ্টি,رذاذ,نم‌نم باران,پھوار,毛毛雨,ฝนปรอย,ситна киша
 world.nature_weather,heatwave,gelombang haba,đợt nắng nóng,폭염,熱波,তাপপ্রবাহ,موجة حر,موج گرما,گرمی کی لہر,热浪,คลื่นความร้อน,топлотни талас
 world.nature_weather,forecast,ramalan cuaca,dự báo thời tiết,일기예보,天気予報,আবহাওয়ার পূর্বাভাস,توقعات الطقس,پیش‌بینی هوا,موسم کی پیشگوئی,天气预报,พยากรณ์อากาศ,временска прогноза

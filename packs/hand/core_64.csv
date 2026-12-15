@@ -39,7 +39,7 @@ study.computing,logout,log keluar,đăng xuất,로그아웃,ログアウト,ল
 study.computing,paste,tampal,dán,붙여넣기,貼り付け,পেস্ট,لصق,چسباندن,پیسٹ,粘贴,วาง,налепи
 study.media_news,share,kongsi,chia sẻ,공유,共有,শেয়ার,مشاركة,اشتراک‌گذاری,شیئر,分享,แชร์,подели
 study.computing,server,pelayan,máy chủ,서버,サーバー,সার্ভার,خادم,سرور,سرور,服务器,เซิร์ฟเวอร์,сервер
-study.media_news,editor,editor,trình biên tập,편집기,エディター,এডিটর,محرر,ویرایشگر,ایڈیٹر,编辑器,ตัวแก้ไข,уређивач
+study.media_news,editor,editor,biên tập viên,편집자,エディター,এডিটর,محرر,ویرایشگر,ایڈیٹر,编辑,บรรณาธิการ,уређивач
 study.media_news,follow,ikut,theo dõi,팔로우,フォロー,ফলো,متابعة,دنبال کردن,فالو,关注,ติดตาม,прати
 study.media_news,series,siri,loạt phim,시리즈,シリーズ,সিরিজ,مسلسل,سریال,سیریز,系列,ซีรีส์,серија
 study.computing,browser,pelayar,trình duyệt,브라우저,ブラウザ,ব্রাউজার,متصفح,مرورگر,براؤزر,浏览器,เบราว์เซอร์,претраживач
@@ -69,7 +69,7 @@ study.media_news,newspaper stand,gerai surat khabar,sạp báo,신문 가판대,
 study.media_news,sports news,berita sukan,tin thể thao,스포츠 뉴스,スポーツニュース,খেলার খবর,أخبار رياضية,اخبار ورزشی,کھیلوں کی خبریں,体育新闻,ข่าวกีฬา,спортске вести
 study.phone_comm,dial,mendail,quay số,전화를 걸다,ダイヤルする,ডায়াল করা,يطلب الرقم,شماره‌گیری,ڈائل کرنا,拨号,หมุนโทรศัพท์,бирати
 study.phone_comm,mute,senyap,tắt tiếng,음소거,ミュート,মিউট,كتم الصوت,بی‌صدا,خاموش,静音,ปิดเสียง,искључи звук
-study.phone_comm,emoji,emoji,biểu tượng cảm xúc,이모티콘,絵文字,ইমোজি,رمز تعبيري,ایموجی,ایموجی,表情符号,อีโมจิ,емоџи
+study.phone_comm,emoji,emoji,biểu tượng cảm xúc,이모지,絵文字,ইমোজি,رمز تعبيري,ایموجی,ایموجی,表情符号,อีโมจิ,емоџи
 study.office_tech,binder,fail pengikat,bìa còng,바인더,バインダー,বাইন্ডার,ملف حلقات,زونکن,بائنڈر,文件夹,แฟ้มห่วง,регистратор
 study.phone_comm,volume,kelantangan,âm lượng,볼륨,音量,ভলিউম,مستوى الصوت,میزان صدا,آواز کی سطح,音量,ระดับเสียง,јачина звука
 study.office_tech,scanner,pengimbas,máy quét,스캐너,スキャナー,স্ক্যানার,ماسح ضوئي,اسکنر,اسکینر,扫描仪,เครื่องสแกน,скенер
@@ -103,7 +103,7 @@ study.science_lab,prism,prisma,lăng kính,프리즘,プリズム,প্রি�
 study.science_lab,speed,kelajuan,tốc độ,속도,速度,গতি,سرعة,سرعت,رفتار,速度,ความเร็ว,брзина
 study.science_lab,alkali,alkali,kiềm,알칼리,アルカリ,ক্ষার,قلوي,قلیا,الکلی,碱,ด่าง,алкалија
 study.science_lab,sample,sampel,mẫu,표본,サンプル,নমুনা,عينة,نمونه,نمونہ,样本,ตัวอย่าง,узорак
-world.space,meteor,meteor,sao băng,유성,流星,উল্কা,شهاب,شهاب‌سنگ,شہاب ثاقب,流星,ดาวตก,метеор
+world.space,meteor,meteor,sao băng,유성,流星,উল্কা,شهاب,شهاب,شہاب ثاقب,流星,ดาวตก,метеор
 study.science_lab,melting,peleburan,sự tan chảy,녹음,融解,গলন,انصهار,ذوب,پگھلنا,融化,การละลาย,топљење
 study.science_lab,mineral,mineral,khoáng chất,광물,鉱物,খনিজ,معدن,کانی,معدنیات,矿物,แร่,минерал
 study.science_lab,mixture,campuran,hỗn hợp,혼합물,混合物,মিশ্রণ,خليط,مخلوط,آمیزہ,混合物,ส่วนผสม,смеша
@@ -118,12 +118,12 @@ world.space,asteroid,asteroid,tiểu hành tinh,소행성,小惑星,গ্রহ
 world.space,spaceship,kapal angkasa,tàu vũ trụ,우주선,宇宙船,মহাকাশযান,مركبة فضائية,فضاپیما,خلائی جہاز,宇宙飞船,ยานอวกาศ,свемирски брод
 study.science_lab,conclusion,kesimpulan,kết luận,결론,結論,উপসংহার,استنتاج,نتیجه‌گیری,نتیجہ,结论,ข้อสรุป,закључак
 study.science_lab,evaporation,penyejatan,sự bay hơi,증발,蒸発,বাষ্পীভবন,تبخر,تبخیر,بخارات بننا,蒸发,การระเหย,испаравање
-world.space,constellation,buruj,chòm sao,별자리,星座,নক্ষত্রপুঞ্জ,كوكبة,صورت فلکی,جھرمٹ,星座,กลุ่มดาว,сазвежђе
+world.space,constellation,buruj,chòm sao,별자리,星座,নক্ষত্রপুঞ্জ,كوكبة,صورت فلکی,مجمع النجوم,星座,กลุ่มดาว,сазвежђе
 world.space,milky way,galaksi bima sakti,dải Ngân Hà,은하수,天の川,ছায়াপথ,درب التبانة,راه شیری,کہکشاں,银河,ทางช้างเผือก,Млечни пут
 study.science_lab,sound wave,gelombang bunyi,sóng âm,음파,音波,শব্দতরঙ্গ,موجة صوتية,موج صوتی,صوتی لہر,声波,คลื่นเสียง,звучни талас
 world.space,black hole,lubang hitam,hố đen,블랙홀,ブラックホール,কৃষ্ণ গহ্বর,ثقب أسود,سیاهچاله,بلیک ہول,黑洞,หลุมดำ,црна рупа
 study.science_lab,data points,titik data,điểm dữ liệu,데이터 포인트,データポイント,ডেটা পয়েন্ট,نقاط بيانات,نقاط داده,ڈیٹا پوائنٹس,数据点,จุดข้อมูล,тачке података
-study.science_lab,safety rule,peraturan keselamatan,quy tắc an toàn,안전 수칙,安全規則,নিরাপত্তা বিধি,قاعدة السلامة,قانون ایمنی,حفاظتی اصول,安全规则,กฎความปลอดภัย,безбедносно правило
+study.science_lab,safety rule,peraturan keselamatan,quy tắc an toàn,안전 수칙,安全規則,নিরাপত্তা বিধি,قاعدة السلامة,قاعده ایمنی,حفاظتی اصول,安全规则,กฎความปลอดภัย,безбедносно правило
 world.space,gravity pull,tarikan graviti,lực hấp dẫn,중력,重力,মহাকর্ষ বল,جاذبية,گرانش,کششِ ثقل,引力,แรงโน้มถ่วง,гравитација
 world.space,moon landing,pendaratan di bulan,cuộc đổ bộ lên Mặt Trăng,달 착륙,月面着陸,চাঁদে অবতরণ,الهبوط على القمر,فرود بر ماه,چاند پر اترنا,登月,การลงจอดบนดวงจันทร์,слетање на Месец
 world.space,solar system,sistem suria,hệ Mặt Trời,태양계,太陽系,সৌরজগৎ,المجموعة الشمسية,منظومه شمسی,نظامِ شمسی,太阳系,ระบบสุริยะ,Сунчев систем
