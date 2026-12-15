@@ -1113,7 +1113,7 @@
   "studyWeekTitle": "तपाईंको हप्ता",
   "studyWeekCards": "{count, plural, =0{7 दिनमा कुनै कार्डको उत्तर दिइएन} =1{7 दिनमा 1 कार्डको उत्तर दिइयो} other{7 दिनमा {count} कार्डको उत्तर दिइयो}}",
   "studyWeekFocus": "7 दिनमा {duration} ध्यान",
-  "studyStreakLine": "लहर: {current} · उत्कृष्ट: {best}",
+  "studyStreakLine": "लगातार: {current} · उत्कृष्ट: {best}",
   "studyGoalTitle": "दैनिक लक्ष्य (कार्ड)",
   "studyGoalOff": "बन्द",
   "focusDndTitle": "ध्यान दिँदा बाधा नपुर्याउनुहोस्",
