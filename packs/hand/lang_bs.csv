@@ -74,7 +74,7 @@ home.tools_repair,repair,popravak
 home.electronics,television,televizor
 home.electronics,remote control,daljinski upravljač
 home.electronics,computer,računar
-home.electronics,laptop,prijenosno računar
+home.electronics,laptop,prijenosni računar
 home.electronics,tablet,tablet
 home.electronics,mobile phone,mobitel
 home.electronics,charger,punjač
@@ -101,7 +101,7 @@ home.bedding_laundry,bed sheet,čaršav
 home.bedding_laundry,mattress,madrac
 home.bedding_laundry,quilt,poplun
 home.bedding_laundry,pillowcase,jastučnica
-home.bedding_laundry,duvet,prekrivač
+home.bedding_laundry,duvet,jorgan
 home.bedding_laundry,detergent,deterdžent
 home.bedding_laundry,washing machine,perilica rublja
 home.bedding_laundry,clothesline,konop za rublje
@@ -119,7 +119,7 @@ home.cooking_tools,pot,lonac
 home.cooking_tools,pan,tiganj
 home.cooking_tools,frying pan,tiganj za prženje
 home.cooking_tools,kettle,kuhalo za vodu
-home.cooking_tools,ladle,činija za juhu
+home.cooking_tools,ladle,kutlača
 home.cooking_tools,spatula,obrtalica
 home.cooking_tools,whisk,žica za tučenje
 home.cooking_tools,grater,ribež
@@ -191,8 +191,8 @@ life.drinks,milkshake,milkshake
 life.drinks,green tea,zeleni čaj
 life.drinks,mint tea,čaj od metvice
 life.drinks,hot chocolate,topla čokolada
-life.drinks,buttermilk,mliječni napitak
-life.drinks,yogurt drink,jogurt napitak
+life.drinks,buttermilk,mlaćenica
+life.drinks,yogurt drink,napitak od jogurta
 life.drinks,coconut water,kokosova voda
 life.drinks,pomegranate juice,sok od nara
 life.drinks,carrot juice,sok od mrkve
@@ -234,8 +234,8 @@ life.meat_fish,tuna,tuna
 life.meat_fish,salmon,losos
 life.meat_fish,minced meat,mljeveno meso
 life.meat_fish,meatball,ćufta
-life.meat_fish,kebab,ćevap
-life.meat_fish,grilled chicken,pileće na žaru
+life.meat_fish,kebab,kebab
+life.meat_fish,grilled chicken,piletina na žaru
 life.meat_fish,roast,pečenje
 life.meat_fish,steak,odrezak
 life.meat_fish,liver,jetra
@@ -293,7 +293,7 @@ life.cooking_methods,heat,zagrijati
 life.cooking_methods,cool down,ohladiti
 life.cooking_methods,taste,kušati
 life.cooking_methods,serve,poslužiti
-life.cooking_methods,stew,gulaš
+life.cooking_methods,stew,dinstati
 life.cooking_methods,sprinkle,posuti
 life.cooking_methods,cut into cubes,izrezati na kockice
 life.cooking_methods,cooked,kuhano
@@ -332,7 +332,7 @@ life.personal_care,razor,brijač
 life.personal_care,perfume,parfem
 life.personal_care,lotion,losion
 life.personal_care,sunscreen,krema za sunčanje
-life.personal_care,nail clipper,škarice za nokte
+life.personal_care,nail clipper,grickalica za nokte
 life.personal_care,tissue,papirnata maramica
 life.personal_care,deodorant,dezodorans
 life.personal_care,hair oil,ulje za kosu
@@ -435,7 +435,7 @@ life.shopping,seller,prodavač
 life.shopping,buy,kupiti
 life.shopping,sell,prodati
 life.shopping,pay,platiti
-life.shopping,change,ostatak novca
+life.shopping,change,kusur
 life.shopping,expensive,skup
 life.shopping,cheap,jeftin
 life.shopping,size,veličina
@@ -561,7 +561,7 @@ study.subjects,engineering,inženjerstvo
 study.subjects,law,pravo
 study.subjects,astronomy,astronomija
 study.subjects,handwriting,rukopis
-study.subjects,reading,čitanje naglas
+study.subjects,reading,čitanje
 study.subjects,spelling,pravopis
 study.subjects,subject,predmet
 study.math,number,broj
@@ -731,7 +731,7 @@ study.verbs_motion,move,micati se
 study.verbs_motion,travel,putovati
 study.verbs_motion,fly,letjeti
 study.verbs_motion,swim,plivati
-study.verbs_motion,ride,jahati
+study.verbs_motion,ride,voziti se
 study.verbs_motion,drive,voziti
 study.verbs_motion,carry,nositi
 study.verbs_motion,push,gurati
@@ -802,7 +802,7 @@ study.documents,name,ime
 study.documents,page,stranica
 study.documents,folder,folder
 study.documents,paper,papir
-study.documents,pen,olovka
+study.documents,pen,hemijska olovka
 study.documents,print,ispisati
 study.documents,scan,skenirati
 study.documents,fill in,ispuniti
@@ -815,7 +815,7 @@ study.media_news,radio,radio
 study.media_news,television channel,televizijski kanal
 study.media_news,headline,naslov
 study.media_news,article,članak
-study.media_news,report,reportaža
+study.media_news,report,izvještaj
 study.media_news,journalist,novinar
 study.media_news,interview,intervju
 study.media_news,documentary,dokumentarac
@@ -942,7 +942,7 @@ study.calendar,second,sekunda
 study.calendar,noon,podne
 study.calendar,midnight,ponoć
 study.calendar,calendar,kalendar
-study.calendar,day of the month,datum
+study.calendar,day of the month,dan u mjesecu
 study.calendar,holiday,praznik
 study.calendar,Ramadan,ramazan
 study.calendar,Eid,bajram
@@ -971,12 +971,12 @@ world.geography,east,istok
 world.geography,west,zapad
 world.geography,globe,globus
 world.water_sea,wave,val
-world.water_sea,tide,plima
+world.water_sea,tide,plima i oseka
 world.water_sea,salt water,slana voda
 world.water_sea,fresh water,slatka voda
 world.water_sea,spring,izvor
 world.water_sea,well,bunar
-world.water_sea,pond,ribnjak
+world.water_sea,pond,bara
 world.water_sea,stream,potok
 world.water_sea,rain,kiša
 world.water_sea,flood,poplava
@@ -1215,7 +1215,7 @@ world.hotel_tourism,double room,dvokrevetna soba
 world.hotel_tourism,towel service,usluga ručnika
 world.hotel_tourism,elevator,dizalo
 world.hotel_tourism,view,pogled
-world.hotel_tourism,ancient site,antičko nalazište
+world.hotel_tourism,ancient site,drevno nalazište
 world.hotel_tourism,travel bag,putna torba
 world.sports_fitness,exercise,tjelovježba
 world.sports_fitness,run,trčanje
@@ -1258,7 +1258,7 @@ world.professions,tailor,krojač
 world.professions,carpenter,stolar
 world.professions,plumber,vodoinstalater
 world.professions,electrician,električar
-world.professions,mechanic,automehaničar
+world.professions,mechanic,mehaničar
 world.professions,cook,kuhar
 world.professions,shopkeeper,trgovac
 world.professions,accountant,računovođa
@@ -1276,7 +1276,7 @@ world.workplace_tools,eraser,gumica
 world.workplace_tools,marker,flomaster
 world.workplace_tools,notepad,bilježnica
 world.workplace_tools,calculator,kalkulator
-world.workplace_tools,whiteboard,ploča
+world.workplace_tools,whiteboard,bijela ploča
 world.workplace_tools,projector,projektor
 world.workplace_tools,photocopier,fotokopirni stroj
 world.workplace_tools,paper clip,spajalica
@@ -1288,7 +1288,7 @@ world.workplace_tools,badge,značka
 world.workplace_tools,forklift,viličar
 world.workplace_tools,crane,dizalica
 world.workplace_tools,bulldozer,buldožer
-world.workplace_tools,wheelbarrow,kolica
+world.workplace_tools,wheelbarrow,tačke
 world.workplace_tools,workbench,radni sto
 world.safety,danger,opasnost
 world.safety,safe,siguran
@@ -1448,7 +1448,7 @@ world.birds_insects,ant,mrav
 world.birds_insects,fly,muha
 world.birds_insects,mosquito,komarac
 world.birds_insects,spider,pauk
-world.birds_insects,beetle,kukac
+world.birds_insects,beetle,buba
 world.birds_insects,grasshopper,skakavac
 world.birds_insects,dragonfly,vilin konjic
 world.birds_insects,ladybug,bubamara
@@ -1456,7 +1456,7 @@ world.birds_insects,wing,krilo
 world.birds_insects,nest,gnijezdo
 world.birds_insects,feather,pero
 world.birds_insects,beehive,košnica
-world.sea_life,fish,vrsta ribe
+world.sea_life,fish,riba
 world.sea_life,whale,kit
 world.sea_life,dolphin,dupin
 world.sea_life,shark,morski pas
@@ -1468,7 +1468,7 @@ world.sea_life,crab animal,rak
 world.sea_life,lobster,jastog
 world.sea_life,seal,tuljan
 world.sea_life,turtle sea,morska kornjača
-world.sea_life,clam,školjkaš
+world.sea_life,clam,školjka
 world.sea_life,seaweed,alge
 world.sea_life,fin,peraja
 world.sea_life,scales,ljuske
@@ -1513,7 +1513,7 @@ life.relationships,leader,vođa
 life.relationships,member,član
 life.relationships,group,skupina
 life.relationships,crowd,gužva
-life.relationships,pair of friends,prijatelji
+life.relationships,pair of friends,par prijatelja
 study.verbs_daily,give,dati
 study.verbs_daily,take,uzeti
 study.verbs_daily,make,napraviti
@@ -1636,9 +1636,9 @@ life.clothing,headscarf,marama
 life.clothing,turban,turban
 life.clothing,cap,kapa
 life.clothing,raincoat,kabanica
-life.clothing,gloves clothing,zimske rukavice
+life.clothing,gloves clothing,rukavice
 life.clothing,umbrella,kišobran
-life.clothing,uniform clothing,radna odjeća
+life.clothing,uniform clothing,uniforma
 home.furniture,sofa bed,sofa na razvlačenje
 home.furniture,bunk bed,krevet na kat
 home.furniture,dressing table,toaletni stolić
@@ -1806,5 +1806,5 @@ life.hobbies,pottery,lončarstvo
 life.hobbies,woodwork,stolarija
 life.hobbies,storytelling,pripovijedanje
 life.hobbies,learning languages,učenje jezika
-life.hobbies,memorizing,pamćenje
+life.hobbies,memorizing,učenje napamet
 life.hobbies,exploring,istraživanje

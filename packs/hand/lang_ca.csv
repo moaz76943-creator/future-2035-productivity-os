@@ -9,7 +9,7 @@ home.furniture,desk,escriptori
 home.furniture,drawer,calaix
 home.furniture,stool,tamboret
 home.furniture,armchair,butaca
-home.furniture,cabinet,moble
+home.furniture,cabinet,armari
 home.furniture,shelf,prestatge
 home.furniture,dining table,taula del menjador
 home.furniture,coffee table,taula de cafè
@@ -21,7 +21,7 @@ home.furniture,bench,banc
 home.furniture,cupboard,aparador
 home.furniture,crib,bressol
 home.furniture,hanger,penjador
-home.furniture,shoe rack,calaixera de sabates
+home.furniture,shoe rack,sabater
 home.furniture,nightstand,tauleta de nit
 home.house_rooms,living room,sala d'estar
 home.house_rooms,bedroom,dormitori
@@ -40,7 +40,7 @@ home.house_rooms,yard,pati
 home.house_rooms,garden,jardí
 home.house_rooms,guest room,habitació d'hostes
 home.house_rooms,study room,despatx
-home.house_rooms,storeroom,trastero
+home.house_rooms,storeroom,traster
 home.house_rooms,laundry room,bugaderia
 home.house_rooms,entrance,entrada
 home.house_rooms,ceiling,sostre
@@ -119,7 +119,7 @@ home.cooking_tools,pot,olla
 home.cooking_tools,pan,paella
 home.cooking_tools,frying pan,paella per fregir
 home.cooking_tools,kettle,bullidor
-home.cooking_tools,ladle,cullera de cuinar
+home.cooking_tools,ladle,cullerot
 home.cooking_tools,spatula,espàtula
 home.cooking_tools,whisk,batedor
 home.cooking_tools,grater,ratllador
@@ -168,7 +168,7 @@ home.decor_light,clock,rellotge
 home.decor_light,rug,catifa petita
 home.decor_light,flower pot,test de flors
 home.decor_light,night light,llum de nit
-home.decor_light,lantern,llanterna de fanal
+home.decor_light,lantern,fanal
 home.decor_light,shade,pantalla de llum
 home.decor_light,ornament,adorn
 home.decor_light,sunlight,llum del sol
@@ -191,7 +191,7 @@ life.drinks,milkshake,batut de llet
 life.drinks,green tea,te verd
 life.drinks,mint tea,te de menta
 life.drinks,hot chocolate,xocolata calenta
-life.drinks,buttermilk,llet batuda
+life.drinks,buttermilk,llet de mantega
 life.drinks,yogurt drink,beguda de iogurt
 life.drinks,coconut water,aigua de coco
 life.drinks,pomegranate juice,suc de magrana
@@ -227,7 +227,7 @@ life.dairy_bakery,baked,al forn
 life.meat_fish,chicken,pollastre
 life.meat_fish,beef,vedella
 life.meat_fish,lamb,xai
-life.meat_fish,mutton,carn de be
+life.meat_fish,mutton,carn de moltó
 life.meat_fish,fish,peix
 life.meat_fish,shrimp,gamba
 life.meat_fish,tuna,tonyina
@@ -456,8 +456,8 @@ life.hobbies,cycling,ciclisme
 life.hobbies,swimming,natació
 life.hobbies,chess,escacs
 life.hobbies,puzzle,trencaclosques
-life.hobbies,collecting,col·lecció
-life.hobbies,knitting,ganxet
+life.hobbies,collecting,col·leccionisme
+life.hobbies,knitting,fer mitja
 life.hobbies,sewing,costura
 life.hobbies,writing,escriptura
 life.hobbies,calligraphy,cal·ligrafia
@@ -478,7 +478,7 @@ life.kids_play,swing,gronxador
 life.kids_play,playground,parc infantil
 life.kids_play,kite,estel
 life.kids_play,balloon,globus
-life.kids_play,crayon,llapis de colors
+life.kids_play,crayon,llapis de cera
 life.kids_play,coloring book,llibre per pintar
 life.kids_play,story,conte
 life.kids_play,hide and seek,jugar a amagar
@@ -561,7 +561,7 @@ study.subjects,engineering,enginyeria
 study.subjects,law,dret
 study.subjects,astronomy,astronomia
 study.subjects,handwriting,lletra manuscrita
-study.subjects,reading,lectura en veu alta
+study.subjects,reading,lectura
 study.subjects,spelling,ortografia
 study.subjects,subject,assignatura
 study.math,number,nombre
@@ -602,7 +602,7 @@ study.science_lab,electricity,electricitat
 study.science_lab,circuit,circuit
 study.science_lab,temperature,temperatura
 study.science_lab,measurement,mesura
-study.science_lab,scale,escala
+study.science_lab,scale,balança
 study.science_lab,result,resultat
 study.science_lab,hypothesis,hipòtesi
 study.science_lab,observation,observació
