@@ -286,7 +286,7 @@ life.cooking_methods,peel,
 life.cooking_methods,mix,
 life.cooking_methods,knead,
 life.cooking_methods,pour,
-life.cooking_methods,season,demsal
+life.cooking_methods,season,biharat lêkirin
 life.cooking_methods,wash vegetables,
 life.cooking_methods,cook,
 life.cooking_methods,heat,
@@ -310,7 +310,7 @@ life.restaurant,starter,
 life.restaurant,main course,
 life.restaurant,tip,
 life.restaurant,napkin,
-life.restaurant,plate,teyr
+life.restaurant,plate,firaq
 life.restaurant,fork,
 life.restaurant,spoon,kevçî
 life.restaurant,knife,kêr
@@ -347,7 +347,7 @@ life.personal_care,beard,
 life.personal_care,clean hands,
 life.personal_care,hygiene,
 life.personal_care,mirror,
-life.medical,medicine,bijîşkî
+life.medical,medicine,derman
 life.medical,tablet,
 life.medical,syrup,
 life.medical,injection,
@@ -615,7 +615,7 @@ study.science_lab,laboratory,laboratûwar
 study.computing,program,
 study.computing,software,
 study.computing,hardware,
-study.computing,file,pelgeh
+study.computing,file,pel
 study.computing,folder,
 study.computing,password,şîfre
 study.computing,internet,înternet
@@ -714,7 +714,7 @@ study.prepositions,around,
 study.verbs_motion,go,çûn
 study.verbs_motion,come,hatin
 study.verbs_motion,walk,meşîn
-study.verbs_motion,run,revîn
+study.verbs_motion,run,bezîn
 study.verbs_motion,jump,bazdan
 study.verbs_motion,climb,
 study.verbs_motion,enter,ketin
@@ -839,7 +839,7 @@ study.language_learning,letter,
 study.language_learning,alphabet,alfabe
 study.language_learning,pronunciation,
 study.language_learning,meaning,wate
-study.language_learning,translation,wergêr
+study.language_learning,translation,werger
 study.language_learning,dictionary,ferheng
 study.language_learning,vocabulary,
 study.language_learning,conversation,
@@ -1434,7 +1434,7 @@ world.farm_pets,cage,
 world.farm_pets,leash,
 world.birds_insects,bird,çûk
 world.birds_insects,eagle,
-world.birds_insects,owl,bûk
+world.birds_insects,owl,kund
 world.birds_insects,sparrow,
 world.birds_insects,crow,
 world.birds_insects,falcon,
@@ -1614,7 +1614,7 @@ life.spices_grains,saffron spice,
 life.spices_grains,ginger root,
 life.spices_grains,garlic clove,
 life.spices_grains,cooking oil,
-life.clothing,shirt,kinc
+life.clothing,shirt,kiras
 life.clothing,trousers,pantol
 life.clothing,dress,cil
 life.clothing,skirt,etek

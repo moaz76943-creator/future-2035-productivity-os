@@ -278,7 +278,7 @@ life.cooking_methods,fry,튀기다
 life.cooking_methods,bake,굽다
 life.cooking_methods,grill,석쇠에 굽다
 life.cooking_methods,steam,찌다
-life.cooking_methods,roast,볶다
+life.cooking_methods,roast,오븐에 굽다
 life.cooking_methods,stir,젓다
 life.cooking_methods,chop,다지다
 life.cooking_methods,slice,얇게 썰다
@@ -334,7 +334,7 @@ life.personal_care,lotion,로션
 life.personal_care,sunscreen,자외선 차단제
 life.personal_care,nail clipper,손톱깎이
 life.personal_care,tissue,휴지
-life.personal_care,deodorant,탈취제
+life.personal_care,deodorant,데오도란트
 life.personal_care,hair oil,헤어 오일
 life.personal_care,cotton,탈지면
 life.personal_care,mouthwash,구강 청결제
@@ -485,7 +485,7 @@ life.kids_play,hide and seek,숨바꼭질
 life.kids_play,jump rope,줄넘기
 life.kids_play,marbles,구슬
 life.kids_play,toy car,장난감 자동차
-life.kids_play,sandbox,모래밭
+life.kids_play,sandbox,모래놀이터
 life.kids_play,bicycle,자전거
 life.kids_play,play,놀다
 life.kids_play,laugh,웃다
@@ -777,7 +777,7 @@ study.business,client,거래처
 study.business,partner,동업자
 study.business,market,거래 시장
 study.business,product,제품
-study.business,service,서비스업
+study.business,service,서비스
 study.business,report,보고서
 study.business,goal,목표
 study.business,team leader,팀장
@@ -880,14 +880,14 @@ study.exams_study,university,대학교
 study.exams_study,school,학교
 study.exams_study,research,연구
 study.exams_study,knowledge,지식
-study.exams_study,concentrate,집중력
+study.exams_study,concentrate,집중하다
 study.quantities,a lot,많이
 study.quantities,a little,조금
 study.quantities,many,많은
 study.quantities,few,적은
 study.quantities,some,몇몇
 study.quantities,all,모두
-study.quantities,none,아무도
+study.quantities,none,아무것도
 study.quantities,half,절반
 study.quantities,quarter,사분의 일
 study.quantities,double,두 배
@@ -1090,7 +1090,7 @@ world.space,rocket,로켓
 world.space,astronaut,우주비행사
 world.space,telescope,망원경
 world.space,orbit,궤도
-world.space,eclipse,일식
+world.space,eclipse,식
 world.space,universe,우주
 world.space,satellite,인공위성
 world.space,space,우주 공간
@@ -1125,7 +1125,7 @@ world.environment,garbage,쓰레기
 world.buildings_places,house,집
 world.buildings_places,apartment,아파트
 world.buildings_places,building,건물
-world.buildings_places,school,초등학교
+world.buildings_places,school,학교
 world.buildings_places,hospital,병원
 world.buildings_places,mosque,모스크
 world.buildings_places,library,공공 도서관
@@ -1137,9 +1137,9 @@ world.buildings_places,park,공원
 world.buildings_places,museum,박물관
 world.buildings_places,stadium,경기장
 world.buildings_places,factory,공장
-world.buildings_places,bakery,모퉁이 빵집
+world.buildings_places,bakery,빵집
 world.buildings_places,pharmacy,동네 약국
-world.buildings_places,university,대학 캠퍼스
+world.buildings_places,university,대학교
 world.buildings_places,bridge,다리
 world.buildings_places,tower,탑
 world.buildings_places,castle,성
@@ -1205,7 +1205,7 @@ world.hotel_tourism,guide,안내인
 world.hotel_tourism,tour,관광 여행
 world.hotel_tourism,souvenir,기념품
 world.hotel_tourism,postcard,엽서
-world.hotel_tourism,sightseeing,관광 명소
+world.hotel_tourism,sightseeing,관광
 world.hotel_tourism,camera,여행용 카메라
 world.hotel_tourism,map,시내 지도
 world.hotel_tourism,vacation,휴가
@@ -1241,7 +1241,7 @@ world.sports_fitness,archery,양궁
 world.sports_fitness,jogging,조깅
 world.sports_fitness,sweat,땀
 world.sports_fitness,warm up,준비 운동하다
-world.sports_fitness,fit,건강한 체력
+world.sports_fitness,fit,체력이 좋은
 world.professions,doctor,의사
 world.professions,teacher,교사
 world.professions,engineer,기술자
@@ -1284,7 +1284,7 @@ world.workplace_tools,helmet,헬멧
 world.workplace_tools,gloves,장갑
 world.workplace_tools,safety glasses,보호 안경
 world.workplace_tools,uniform,제복
-world.workplace_tools,badge,이름표
+world.workplace_tools,badge,배지
 world.workplace_tools,forklift,지게차
 world.workplace_tools,crane,기중기
 world.workplace_tools,bulldozer,불도저
@@ -1292,7 +1292,7 @@ world.workplace_tools,wheelbarrow,손수레
 world.workplace_tools,workbench,작업대
 world.safety,danger,위험
 world.safety,safe,안전한
-world.safety,careful,조심하다
+world.safety,careful,조심스러운
 world.safety,fire,불
 world.safety,fire extinguisher,소화기
 world.safety,emergency exit,비상구
@@ -1332,7 +1332,7 @@ world.directions,opposite,맞은편
 world.directions,beside,곁
 world.directions,middle,가운데
 world.directions,where is,어디에 있어요
-world.directions,distance,거리감
+world.directions,distance,거리
 world.directions,address,집 주소
 world.directions,road sign,도로 표지판
 world.directions,map reading,지도 보기
@@ -1511,11 +1511,11 @@ life.relationships,orphan,고아
 life.relationships,widow,과부
 life.relationships,leader,지도자
 life.relationships,member,구성원
-life.relationships,group,모임
+life.relationships,group,집단
 life.relationships,crowd,군중
 life.relationships,pair of friends,친구 한 쌍
 study.verbs_daily,give,주다
-study.verbs_daily,take,가지다
+study.verbs_daily,take,가져가다
 study.verbs_daily,make,만들다
 study.verbs_daily,say,말하다
 study.verbs_daily,tell,이야기하다
@@ -1544,7 +1544,7 @@ study.verbs_daily,wake up,일어나다
 study.verbs_daily,wear,입다
 study.verbs_daily,open,열다
 study.verbs_daily,close,닫다
-study.verbs_daily,buy,쇼핑하다
+study.verbs_daily,buy,사다
 study.verbs_daily,pay for,값을 치르다
 study.verbs_daily,meet,만나다
 study.verbs_daily,visit,방문하다
@@ -1638,7 +1638,7 @@ life.clothing,cap,야구 모자
 life.clothing,raincoat,비옷
 life.clothing,gloves clothing,겨울 장갑
 life.clothing,umbrella,우산
-life.clothing,uniform clothing,작업복
+life.clothing,uniform clothing,제복
 home.furniture,sofa bed,소파 침대
 home.furniture,bunk bed,이층 침대
 home.furniture,dressing table,화장대
@@ -1654,7 +1654,7 @@ home.house_rooms,terrace,테라스 공간
 home.house_rooms,porch,현관 앞
 home.house_rooms,courtyard,안뜰
 home.house_rooms,pantry,식품 저장실
-home.house_rooms,stairs,계단 턱
+home.house_rooms,stairs,계단
 home.house_rooms,chimney,굴뚝
 home.house_rooms,fence,울타리
 home.tools_repair,paint,페인트
@@ -1724,7 +1724,7 @@ life.meat_fish,fish curry,생선 카레
 life.meat_fish,chicken breast,닭 가슴살
 life.meat_fish,goat meat,염소 고기
 life.meat_fish,sausage,소시지
-life.meat_fish,fresh meat,생고기
+life.meat_fish,fresh meat,신선한 고기
 life.meat_fish,fishing net,어망
 life.meat_fish,fishbone,생선 가시
 life.meat_fish,egg,재료로 쓰는 달걀
