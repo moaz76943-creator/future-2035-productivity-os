@@ -1111,7 +1111,7 @@
   "studyGoalProgress": "{done} sur {goal} cartes aujourd’hui",
   "studyGoalReached": "Objectif du jour atteint. Bravo !",
   "studyWeekTitle": "Votre semaine",
-  "studyWeekCards": "{count, plural, =0{Aucune carte en 7 jours} one{{count} carte en 7 jours} other{{count} cartes en 7 jours}}",
+  "studyWeekCards": "{count, plural, =0{Aucune carte répondue en 7 jours} one{{count} carte répondue en 7 jours} other{{count} cartes répondues en 7 jours}}",
   "studyWeekFocus": "{duration} de concentration en 7 jours",
   "studyStreakLine": "Série : {current} · Record : {best}",
   "studyGoalTitle": "Objectif quotidien (cartes)",

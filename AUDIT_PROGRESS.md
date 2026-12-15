@@ -579,3 +579,7 @@ Reviewed chunk 8 for el, es, et, eu, fa, fi, fil, fr, gl, gu, hi, hr, hu, hy, id
 ## Batch 76 · Correct duplicate and save wording in chunk 8
 
 Reviewed chunk 8 for mk, ml, mn, mr, ms, nb, ne, nl, pa, pl, pt, ro, ru, si, sk, sl, sq, sr, sv, sw, ta, te, th, tr and uk. Corrected 133 strings. Verified all 71 locales. ARB meaning review is at 603 of 888.
+
+## Batch 77 · Finish chunk 8 and start chunk 9
+
+Reviewed chunk 8 for ur, uz, vi, zh and zh_Hant, and chunk 9 for af, ar, az, be, bg, bn, bs, ca, cs, da, de, el, en, es, et, eu, fa, fi, fil and fr. Corrected 71 strings. Verified all 71 locales. ARB meaning review is at 628 of 888.
