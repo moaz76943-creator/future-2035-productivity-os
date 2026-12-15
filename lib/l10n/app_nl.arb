@@ -829,7 +829,7 @@
   "trashEmptyBody": "{count, plural, =1{1 item wordt definitief verwijderd.} other{{count} items worden definitief verwijderd.}}",
   "trashRestored": "Hersteld",
   "trashPurged": "Definitief verwijderd",
-  "trashDeletedOn": "Verwijderd {date}",
+  "trashDeletedOn": "Verwijderd op {date}",
   "trashCount": "{count, plural, =1{1 item} other{{count} items}}",
   "flashcardsReadAloud": "Voorlezen",
   "flashcardsTtsUnavailable": "Tekst-naar-spraak is niet beschikbaar op dit toestel.",
