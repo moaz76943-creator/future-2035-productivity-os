@@ -21,7 +21,7 @@ life.produce,cranberry,tőzegáfonya,karpalo,κράνμπερι,червена �
 life.produce,persimmon,datolyaszilva,kaki,λωτός,райска ябълка,kaki,kesemek
 life.produce,raspberry,málna,vadelma,σμέουρο,малина,hindbær,frambos
 life.produce,blackberry,szeder,karhunvatukka,βατόμουρο,къпина,brombær,
-life.produce,grapefruit,grépfrút,greippi,γκρέιπφρουτ,грейпфрут,grapefrugt,jeruk bali
+life.produce,grapefruit,grépfrút,greippi,γκρέιπφρουτ,грейпфрут,grapefrugt,jeruk grapefruit
 life.produce,watercress,vízitorma,vesikrassi,,жеруха,vandkarse,selada air
 life.produce,sweet potato,édesburgonya,bataatti,γλυκοπατάτα,сладък картоф,sød kartoffel,ubi jalar
 life.produce,arugula,rukkola,rucola,ρόκα,рукола,rucola,
@@ -34,12 +34,12 @@ life.spices_grains,flaxseed,lenmag,pellavansiemen,λιναρόσπορος,ле�
 life.spices_grains,marjoram,majoránna,meirami,μαντζουράνα,майорана,merian,
 life.spices_grains,tamarind,tamarind,tamarindi,ταμαρίνδος,тамаринд,tamarind,asam jawa
 life.spices_grains,tarragon,tárkony,rakuuna,εστραγκόν,естрагон,estragon,
-life.spices_grains,lemongrass,citromfű,sitruunaruoho,λεμονόχορτο,лимонена трева,citrongræs,serai
+life.spices_grains,lemongrass,citromnádfű,sitruunaruoho,λεμονόχορτο,лимонена трева,citrongræs,serai
 life.spices_grains,horseradish,torma,piparjuuri,χρένο,хрян,peberrod,
 life.spices_grains,bay leaf,babérlevél,laakerinlehti,φύλλο δάφνης,дафинов лист,laurbærblad,daun salam
 life.spices_grains,sea salt,tengeri só,merisuola,θαλασσινό αλάτι,морска сол,havsalt,garam laut
 life.spices_grains,rock salt,kősó,kivisuola,ορυκτό αλάτι,каменна сол,stensalt,garam batu
-life.spices_grains,brown rice,barna rizs,täysjyväriisi,καστανό ρύζι,кафяв ориз,brune ris,beras merah
+life.spices_grains,brown rice,barna rizs,täysjyväriisi,καστανό ρύζι,кафяв ориз,brune ris,beras cokelat
 life.spices_grains,brown sugar,barna cukor,ruskea sokeri,μαύρη ζάχαρη,кафява захар,brun farin,gula merah
 life.spices_grains,corn flour,kukoricaliszt,maissijauho,καλαμποκάλευρο,царевично брашно,majsmel,tepung jagung
 life.spices_grains,wheat flour,búzaliszt,vehnäjauho,αλεύρι σίτου,пшеничено брашно,hvedemel,tepung terigu
@@ -56,7 +56,7 @@ life.body_health,calf,vádli,pohje,γάμπα,прасец,læg,betis
 life.body_health,chin,áll,leuka,πηγούνι,брадичка,hage,dagu
 life.body_health,heel,sarok,kantapää,φτέρνα,пета,hæl,tumit
 life.body_health,brain,agy,aivot,εγκέφαλος,мозък,hjerne,otak
-life.body_health,cheek,arc,poski,μάγουλο,буза,kind,pipi
+life.body_health,cheek,orca,poski,μάγουλο,буза,kind,pipi
 life.body_health,chest,mellkas,rintakehä,στήθος,гръден кош,bryst,dada
 life.body_health,liver,máj,maksa,συκώτι,черен дроб,lever,hati
 life.body_health,muscle,izom,lihas,μυς,мускул,muskel,otot
@@ -94,7 +94,7 @@ life.relationships,descendant,leszármazott,jälkeläinen,απόγονος,по�
 life.relationships,roommate,szobatárs,kämppäkaveri,συγκάτοικος,съквартирант,værelseskammerat,teman sekamar
 life.relationships,best friend,legjobb barát,paras ystävä,καλύτερος φίλος,най-добър приятел,bedste ven,sahabat
 life.relationships,acquaintance,ismerős,tuttava,γνωστός,познат,bekendt,kenalan
-life.relationships,anniversary,évforduló,vuosipäivä,επέτειος,годишнина,årsdag,peringatan
+life.relationships,anniversary,évforduló,vuosipäivä,επέτειος,годишнина,årsdag,hari jadi
 life.relationships,engagement,eljegyzés,kihlaus,αρραβώνας,годеж,forlovelse,pertunangan
 life.relationships,bride,menyasszony,morsian,νύφη,булка,brud,pengantin perempuan
 life.relationships,groom,vőlegény,sulhanen,γαμπρός,младоженец,brudgom,pengantin laki-laki
@@ -153,7 +153,7 @@ study.questions_pron,nothing,semmi,ei mitään,τίποτα,нищо,ingenting,
 study.questions_pron,nobody,senki,ei kukaan,κανείς,никой,ingen,
 study.questions_pron,somebody,valaki,joku,κάποιος,някой,nogen,seseorang
 study.questions_pron,everybody,mindenki,kaikki,όλοι,всички,alle,semua orang
-study.questions_pron,anything,bármi,mikä tahansa,οτιδήποτε,всичко,hvad som helst,apa saja
+study.questions_pron,anything,bármi,mikä tahansa,οτιδήποτε,каквото и да е,hvad som helst,apa saja
 study.questions_pron,somewhere,valahol,jossakin,κάπου,някъде,et sted,di suatu tempat
 study.questions_pron,nowhere,sehol,ei missään,πουθενά,никъде,ingen steder,
 study.questions_pron,everywhere,mindenhol,kaikkialla,παντού,навсякъде,overalt,di mana-mana

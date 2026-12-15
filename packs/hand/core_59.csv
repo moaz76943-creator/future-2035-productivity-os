@@ -36,7 +36,7 @@ life.body_health,bladder,šlapimo pūslė,urīnpūslis,põis,fshikëz,мочен
 life.body_health,hormone,hormonas,hormons,hormoon,hormon,хормон,гармон
 life.body_health,skeleton,skeletas,skelets,skelett,skelet,скелет,шкілет
 life.body_health,intestine,žarna,zarna,soolestik,zorrë,црево,кішка
-life.body_health,heartbeat,širdies plakimas,sirdspuksti,südamelöök,rrahje zemre,чукање на срцето,сардэчны ўдар
+life.body_health,heartbeat,širdies plakimas,sirdspuksti,südamelöök,rrahje zemre,чукање на срцето,сэрцабіццё
 life.body_health,eyesight,regėjimas,redze,nägemine,shikim,вид,зрок
 life.body_health,joint,sąnarys,locītava,liiges,nyje,зглоб,сустаў
 life.body_health,gland,liauka,dziedzeris,nääre,gjëndër,жлезда,залоза
@@ -75,7 +75,7 @@ home.cooking_tools,blender,trintuvas,blenderis,blender,blender,блендер,б
 home.kitchen,blender,trintuvas,blenderis,blender,blender,блендер,блэндар
 home.kitchen,toaster,skrudintuvas,tosteris,röster,toaster,тостер,тостар
 home.kitchen,dishwasher,indaplovė,trauku mazgājamā mašīna,nõudepesumasin,pjatalarëse,машина за садови,посудамыйная машына
-home.kitchen,electric kettle,elektrinis virdulys,elektriskā tējkanna,elektriline veekeetja,ujëvarëse elektrike,електричен чајник,электрычны чайнік
+home.kitchen,electric kettle,elektrinis virdulys,elektriskā tējkanna,elektriline veekeetja,çajnik elektrik,електричен чајник,электрычны чайнік
 home.cooking_tools,sieve,sietas,siets,sõel,,сито,сіта
 home.kitchen,thermos,termosas,termoss,termos,termos,термос,тэрмас
 home.kitchen,wooden spoon,medinis šaukštas,koka karote,puulusikas,lugë druri,дрвена лажица,драўляная лыжка
@@ -90,7 +90,7 @@ life.shopping,invoice,sąskaita faktūra,rēķins,arve,faturë,фактура,
 life.shopping,exchange,keitimas,apmaiņa,vahetus,këmbim,замена,абмен
 life.shopping,haggling,derėjimasis,kaulēšanās,kaubeldamine,pazarllëk,,
 life.shopping,defective,su defektu,bojāts,defektne,me defekt,дефектен,дэфектны
-life.shopping,wholesale,urmu,vairumtirdzniecība,hulgi,me shumicë,големо,гуртам
+life.shopping,wholesale,urmu,vairumtirdzniecība,hulgi,me shumicë,на големо,гуртам
 life.shopping,affordable,prieinamas,pieejams,taskukohane,i përballueshëm,прифатлив,даступны
 life.shopping,counterfeit,padirbtas,viltots,võltsitud,i falsifikuar,фалсификуван,падробны
 life.shopping,merchandise,prekės,preces,kaup,mall,стока,тавар

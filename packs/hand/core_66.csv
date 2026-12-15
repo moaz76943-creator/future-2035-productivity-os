@@ -37,7 +37,7 @@ world.hotel_tourism,brochure,brosur,tờ rơi,안내 책자,パンフレット,�
 world.airport,business class,kelas perniagaan,hạng thương gia,비즈니스석,ビジネスクラス,বিজনেস ক্লাস,درجة رجال الأعمال,کلاس تجاری,بزنس کلاس,商务舱,ชั้นธุรกิจ,бизнис класа
 world.airport,cabin crew,anak kapal kabin,phi hành đoàn,승무원,客室乗務員,কেবিন ক্রু,طاقم الطائرة,خدمه پرواز,کیبن کریو,机组人员,ลูกเรือ,кабинско особље
 world.airport,cancelled flight,penerbangan dibatalkan,chuyến bay bị hủy,취소된 항공편,欠航便,বাতিল ফ্লাইট,رحلة ملغاة,پرواز لغو شده,منسوخ پرواز,取消的航班,เที่ยวบินที่ถูกยกเลิก,отказан лет
-world.hotel_tourism,check in,daftar masuk,làm thủ tục,체크인,チェックイン,চেক ইন,تسجيل الوصول,چک این,چیک ان,办理登机手续,เช็กอิน,пријава
+world.hotel_tourism,check in,daftar masuk,làm thủ tục,체크인,チェックイン,চেক ইন,تسجيل الوصول,چک این,چیک ان,办理入住手续,เช็กอิน,пријава
 world.hotel_tourism,city tour,lawatan bandar,tham quan thành phố,시티 투어,市内観光,শহর ভ্রমণ,جولة في المدينة,گشت شهری,شہر کی سیر,市区游览,ทัวร์ในเมือง,обилазак града
 world.airport,connecting flight,penerbangan sambungan,chuyến bay nối chuyến,환승 항공편,乗り継ぎ便,কানেকটিং ফ্লাইট,رحلة ترانزيت,پرواز ترانزیت,کنیکٹنگ فلائٹ,转机航班,เที่ยวบินต่อเครื่อง,повезани лет
 world.airport,control tower,menara kawalan,tháp điều khiển,관제탑,管制塔,কন্ট্রোল টাওয়ার,برج المراقبة,برج مراقبت,کنٹرول ٹاور,控制塔,หอควบคุม,контролни торањ
@@ -46,7 +46,7 @@ world.airport,direct flight,penerbangan terus,chuyến bay thẳng,직항,直行
 world.airport,duty free,bebas cukai,miễn thuế,면세점,免税,শুল্কমুক্ত,معفى من الرسوم,بدون عوارض گمرکی,ڈیوٹی فری,免税,ปลอดภาษี,бесцаринска продавница
 world.airport,economy class,kelas ekonomi,hạng phổ thông,이코노미석,エコノミークラス,ইকোনমি ক্লাস,الدرجة السياحية,کلاس اقتصادی,اکانومی کلاس,经济舱,ชั้นประหยัด,економска класа
 world.airport,flight number,nombor penerbangan,số hiệu chuyến bay,항공편 번호,フライト番号,ফ্লাইট নম্বর,رقم الرحلة,شماره پرواز,پرواز نمبر,航班号,หมายเลขเที่ยวบิน,број лета
-world.airport,hand luggage,bagasi tangan,hành lý xách tay,기내 수하물,手荷物,হ্যান্ড লাগেজ,حقيبة يد,بار دستی,ہینڈ سامان,手提行李,สัมภาระถือขึ้นเครื่อง,ручни пртљаг
+world.airport,hand luggage,bagasi tangan,hành lý xách tay,기내 수하물,手荷物,হ্যান্ড লাগেজ,أمتعة يدوية,بار دستی,ہینڈ سامان,手提行李,สัมภาระถือขึ้นเครื่อง,ручни пртљаг
 world.airport,lost luggage,bagasi hilang,hành lý thất lạc,분실 수하물,紛失した荷物,হারানো লাগেজ,أمتعة مفقودة,بار گم‌شده,گم شدہ سامان,丢失的行李,สัมภาระสูญหาย,изгубљени пртљаг
 world.hotel_tourism,monument,monumen,tượng đài,기념물,記念碑,স্মৃতিস্তম্ভ,نصب تذكاري,بنای یادبود,یادگار,纪念碑,อนุสาวรีย์,споменик
 world.hotel_tourism,room service,layanan bilik,dịch vụ phòng,룸서비스,ルームサービス,রুম সার্ভিস,خدمة الغرف,سرویس اتاق,روم سروس,客房服务,รูมเซอร์วิส,послуживање у соби
@@ -83,7 +83,7 @@ home.living,sofa cover,sarung sofa,vỏ bọc ghế sofa,소파 커버,ソファ
 home.living,coaster,alas gelas,đế lót ly,컵받침,コースター,কোস্টার,قاعدة كوب,زیرلیوانی,کوسٹر,杯垫,ที่รองแก้ว,подметач
 home.living,bench,bangku,ghế dài,벤치,ベンチ,বেঞ্চ,مقعد طويل,نیمکت,بینچ,长凳,ม้านั่งยาว,клупа
 home.cooking_tools,griddle,kuali leper,chảo nướng phẳng,그리들,グリドル,গ্রিডল,صينية شواء مسطحة,ساج,تَوا,平底煎盘,กระทะย่าง,плоча за печење
-home.cooking_tools,masher,penumbuk,dụng cụ nghiền,매셔,マッシャー,ম্যাশার,مهراس,له‌کن,میشر,捣碎器,ที่บดอาหาร,гњечилица
+home.cooking_tools,masher,penumbuk,dụng cụ nghiền,매셔,マッシャー,ম্যাশার,هراسة,له‌کن,میشر,捣碎器,ที่บดอาหาร,гњечилица
 home.kitchen,muffin tin,acuan muffin,khuôn bánh muffin,머핀 틀,マフィン型,মাফিন ট্রে,قالب مافن,قالب مافین,مفن ٹرے,玛芬烤盘,ถาดมัฟฟิน,калуп за мафине
 home.cooking_tools,non-stick pan,kuali tidak melekat,chảo chống dính,코팅 프라이팬,フッ素樹脂加工フライパン,নন-স্টিক প্যান,مقلاة غير لاصقة,تابه نچسب,نان سٹک پین,不粘锅,กระทะเคลือบ,тигањ против пријањања
 home.kitchen,pastry brush,berus pastri,cọ phết bánh,제과용 붓,製菓用ハケ,পেস্ট্রি ব্রাশ,فرشاة معجنات,قلم‌موی شیرینی‌پزی,پیسٹری برش,糕点刷,แปรงทาขนม,четка за пециво

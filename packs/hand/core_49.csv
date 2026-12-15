@@ -18,11 +18,11 @@ study.grammar_links,nonetheless,ਫਿਰ ਵੀ,तैपनि,එසේ ව�
 study.grammar_links,additionally,ਇਸ ਤੋਂ ਇਲਾਵਾ,थप रूपमा,අමතරව,zaidi ya hayo,boonop,ademais
 study.grammar_links,consequently,ਨਤੀਜੇ ਵਜੋਂ,फलस्वरूप,ප්‍රතිඵලයක් ලෙස,kwa hiyo,gevolglik,en consecuencia
 study.grammar_links,nevertheless,ਫਿਰ ਵੀ,तथापि,කෙසේ වුවද,hata hivyo,nogtans,non obstante
-study.grammar_links,specifically,ਖਾਸ ਤੌਰ ਤੇ,विशेष रूपमा,විශේෂයෙන්,kwa hakika,spesifiek,en concreto
+study.grammar_links,specifically,ਖਾਸ ਤੌਰ ਤੇ,विशेष रूपमा,විශේෂයෙන්,hasa,spesifiek,en concreto
 study.grammar_links,alternatively,ਵਿਕਲਪ ਵਜੋਂ,वैकल्पिक रूपमा,විකල්පයක් ලෙස,vinginevyo,alternatiewelik,alternativamente
 study.grammar_links,as,ਜਦੋਂ,जब,වන විට,wakati,terwyl,mentres
 study.grammar_links,if,ਜੇ,यदि,නම්,kama,as,se
-study.grammar_links,for,ਲਈ,को लागि,සඳහා,kwa,vir,durante
+study.grammar_links,for,ਲਈ,को लागि,සඳහා,kwa,vir,para
 study.grammar_links,next,ਅਗਲਾ,अर्को,ඊළඟ,ijayo,volgende,seguinte
 study.grammar_links,when,ਜਦੋਂ,जब,කවදාද,wakati,wanneer,cando
 study.grammar_links,first,ਪਹਿਲਾਂ,पहिले,මුලින්ම,kwanza,eerste,primeiro
@@ -36,7 +36,7 @@ study.grammar_links,granted,ਮੰਨ ਲਿਆ,मानौं,ඉඩ දුන
 study.grammar_links,assuming,ਮੰਨ ਕੇ,मान्दै,උපකල්පනය කරමින්,tukidhani,veronderstel,supoñendo
 study.grammar_links,formerly,ਪਹਿਲਾਂ,पहिले,කලින්,zamani,voorheen,antes
 study.grammar_links,provided,ਇਸ ਸ਼ਰਤ ਤੇ,शर्तमा,යන කොන්දේසිය මත,mradi,mits,sempre que
-study.grammar_links,whenever,ਜਦੋਂ ਵੀ,जतिबेला पनि,ඕනෑම විටක,kila,wanneer ook al,sempre que
+study.grammar_links,whenever,ਜਦੋਂ ਵੀ,जतिबेला पनि,ඕනෑම විටක,wakati wowote,wanneer ook al,sempre que
 study.grammar_links,eventually,ਆਖ਼ਰਕਾਰ,अन्ततः,අවසානයේ,hatimaye,uiteindelik,ao final
 study.grammar_links,previously,ਪਹਿਲਾਂ,पहिले,කලින්,hapo awali,voorheen,previamente
 study.grammar_links,thereafter,ਉਸ ਤੋਂ ਬਾਅਦ,त्यसपछि,ඉන් පසු,baadaye,daarna,despois
@@ -66,7 +66,7 @@ study.calendar,nightfall,ਰਾਤ ਪੈਣਾ,रात पर्नु,රා
 study.calendar,perennial,ਬਹੁ-ਸਾਲਾ,बहुवर्षीय,බහුවාර්ෂික,ya miaka mingi,meerjarig,perenne
 study.calendar,preceding,ਪਿਛਲਾ,अघिल्लो,පෙර,iliyotangulia,voorafgaande,anterior
 study.calendar,quarterly,ਤਿਮਾਹੀ,त्रैमासिक,කාර්තුමය,kila robo mwaka,kwartaalliks,trimestral
-study.calendar,timeframe,ਸਮਾਂ-ਸੀਮਾ,समयसीमा,කාල රාමුව,muda uliowekwa,tydraamwerk,prazo
+study.calendar,timeframe,ਸਮਾਂ-ਸੀਮਾ,समयसीमा,කාල රාමුව,muda uliowekwa,tydraamwerk,marco temporal
 study.calendar,transient,ਅਸਥਾਈ,क्षणिक,තාවකාලික,ya muda mfupi,verbygaande,transitorio
 study.calendar,trimester,ਤ੍ਰੈਮਾਸਿਕ,त्रैमास,ත්‍රෛමාසය,kipindi cha miezi mitatu,trimester,trimestre
 study.calendar,centennial,ਸ਼ਤਾਬਦੀ,शताब्दी,ශත සංවත්සරය,miaka mia,eeufees,centenario
@@ -136,12 +136,12 @@ life.restaurant,wholesome,ਸਿਹਤਮੰਦ,स्वस्थकर,සෞ�
 life.restaurant,delectable,ਸੁਆਦਲਾ,स्वादिष्ट,රසවත්,kitamu sana,heerlik,delicioso
 life.restaurant,hospitality,ਮਹਿਮਾਨ-ਨਿਵਾਜ਼ੀ,आतिथ्य,ආගන්තුක සත්කාරය,ukarimu,gasvryheid,hospitalidade
 life.restaurant,scrumptious,ਬਹੁਤ ਸੁਆਦੀ,धेरै मीठो,ඉතා රසවත්,kitamu mno,baie lekker,moi saboroso
-life.restaurant,side dish,ਸਾਈਡ ਡਿਸ਼,साइड डिस,අතුරු කෑමක්,kiambatanisho,bykos,guarnición
+life.restaurant,side dish,ਸਾਈਡ ਡਿਸ਼,साइड डिस,අතුරු කෑමක්,chakula cha pembeni,bykos,guarnición
 life.restaurant,mayonnaise,ਮੇਅਨੀਜ਼,मायोनीज,මේයනේස්,mayonezi,mayonnaise,maionesa
 life.restaurant,no sugar,ਬਿਨਾਂ ਖੰਡ,चिनी नराख्नुहोस्,සීනි නැතිව,bila sukari,sonder suiker,sen azucre
 life.restaurant,less salt,ਘੱਟ ਲੂਣ,कम नुन,ලුණු අඩුවෙන්,chumvi kidogo,minder sout,menos sal
 life.restaurant,drinks menu,ਪੀਣ ਵਾਲੇ ਪਦਾਰਥਾਂ ਦਾ ਮੀਨੂ,पेय पदार्थको मेनु,පාන වර්ග මෙනුව,menyu ya vinywaji,drankkaart,carta de bebidas
-life.restaurant,extra spicy,ਬਹੁਤ ਤਿੱਖਾ,धेरै पिरो,ඉතා ඇඹුල්,kali sana,ekstra pittig,moi picante
+life.restaurant,extra spicy,ਬਹੁਤ ਤਿੱਖਾ,धेरै पिरो,ඉතා සැර,kali sana,ekstra pittig,moi picante
 life.restaurant,dessert menu,ਮਿੱਠੇ ਦਾ ਮੀਨੂ,मिठाईको मेनु,අතුරුපස මෙනුව,menyu ya vitindamlo,nagereg-kaart,carta de sobremesas
 life.restaurant,daily special,ਅੱਜ ਦਾ ਖਾਸ,आजको विशेष,අද විශේෂ,maalum ya leo,dagspesiaal,prato do día
 life.restaurant,vegetarian dish,ਸ਼ਾਕਾਹਾਰੀ ਪਕਵਾਨ,शाकाहारी परिकार,නිර්මාංශ ආහාරය,chakula cha mboga,vegetariese gereg,prato vexetariano
@@ -153,7 +153,7 @@ study.math,plus,ਜੋੜ,जोड,එකතු,jumlisha,plus,máis
 study.math,chart,ਚਾਰਟ,चार्ट,සටහන,chati,grafiek,gráfico
 study.math,graph,ਗ੍ਰਾਫ਼,ग्राफ,ප්‍රස්තාරය,grafu,grafiek,gráfica
 study.math,minus,ਘਟਾਓ,घटाउ,අඩු,toa,minus,menos
-study.math,power,ਘਾਤ,घात,බලය,nguvu,mag,potencia
+study.math,power,ਘਾਤ,घात,ඝාතය,kipeo,mag,potencia
 study.math,ratio,ਅਨੁਪਾਤ,अनुपात,අනුපාතය,uwiano,verhouding,razón
 study.math,equals,ਬਰਾਬਰ,बराबर,සමාන,sawa na,gelyk aan,igual a
 study.math,factor,ਗੁਣਨਖੰਡ,गुणनखण्ड,සාධකය,kigawo,faktor,factor
@@ -163,16 +163,16 @@ study.math,maximum,ਵੱਧ ਤੋਂ ਵੱਧ,अधिकतम,උපරි
 study.math,minimum,ਘੱਟੋ-ਘੱਟ,न्यूनतम,අවම,kiwango cha chini,minimum,mínimo
 study.math,cylinder,ਸਿਲੰਡਰ,बेलना,සිලින්ඩරය,silinda,silinder,cilindro
 study.math,diameter,ਵਿਆਸ,व्यास,විෂ්කම්භය,kipenyo,deursnee,diámetro
-study.math,multiple,ਗੁਣਜ,गुणज,ගුණාකාරය,kigawe,veelvoud,múltiplo
+study.math,multiple,ਗੁਣਜ,गुणज,ගුණිතය,kizidisho,veelvoud,múltiplo
 study.math,parallel,ਸਮਾਨੰਤਰ,समानान्तर,සමාන්තර,sambamba,parallel,paralelo
 study.math,remainder,ਬਾਕੀ,बाँकी,ඉතිරිය,baki,res,resto
 study.math,statistics,ਅੰਕੜਾ ਵਿਗਿਆਨ,तथ्याङ्कशास्त्र,සංඛ්‍යාලේඛන,takwimu,statistiek,estatística
 study.math,probability,ਸੰਭਾਵਨਾ,सम्भाव्यता,සම්භාවිතාව,uwezekano,waarskynlikheid,probabilidade
 study.math,perpendicular,ਲੰਬ,लम्ब,ලම්බක,wima,loodreg,perpendicular
 study.math,less than,ਤੋਂ ਘੱਟ,भन्दा कम,ට වඩා අඩු,chini ya,minder as,menor que
-study.math,square root,ਵਰਗ ਮੂਲ,वर्गमूल,වර්ගමූලය,kipeo cha mraba,vierkantswortel,raíz cadrada
+study.math,square root,ਵਰਗ ਮੂਲ,वर्गमूल,වර්ගමූලය,mzizi wa mraba,vierkantswortel,raíz cadrada
 study.math,greater than,ਤੋਂ ਵੱਧ,भन्दा बढी,ට වඩා වැඩි,zaidi ya,meer as,maior que
-study.math,prime number,ਅਭਾਜ ਸੰਖਿਆ,रूढ संख्या,ප්‍රථමක සංඛ්‍යාව,nambari tasa,priemgetal,número primo
+study.math,prime number,ਅਭਾਜ ਸੰਖਿਆ,रूढ संख्या,ප්‍රථමක සංඛ්‍යාව,nambari prima,priemgetal,número primo
 study.math,whole number,ਪੂਰਨ ਅੰਕ,पूर्ण सङ्ख्या,පූර්ණ සංඛ්‍යාව,nambari kamili,heelgetal,número enteiro
 study.math,negative number,ਰਿਣਾਤਮਕ ਸੰਖਿਆ,ऋणात्मक सङ्ख्या,ඍණ සංඛ්‍යාව,nambari hasi,negatiewe getal,número negativo
 study.math,positive number,ਧਨਾਤਮਕ ਸੰਖਿਆ,धनात्मक सङ्ख्या,ධන සංඛ්‍යාව,nambari chanya,positiewe getal,número positivo
@@ -198,7 +198,7 @@ study.language_learning,adverb,ਕਿਰਿਆ ਵਿਸ਼ੇਸ਼ਣ,क्�
 study.language_learning,plural,ਬਹੁਵਚਨ,बहुवचन,බහු වචනය,wingi,meervoud,plural
 study.language_learning,antonym,ਵਿਰੋਧੀ ਸ਼ਬਦ,विपरीतार्थक शब्द,ප්‍රතිවිරුද්ධ පදය,kinyume,antoniem,antónimo
 study.language_learning,pronoun,ਪੜਨਾਂਵ,सर्वनाम,සර්වනාමය,kiwakilishi,voornaamwoord,pronome
-study.language_learning,proverb,ਕਹਾਵਤ,उखान,ප්‍රස්තාව,methali,spreekwoord,proverbio
+study.language_learning,proverb,ਕਹਾਵਤ,उखान,ප්‍රස්තාව පිරුළ,methali,spreekwoord,proverbio
 study.language_learning,synonym,ਸਮਾਨਾਰਥੀ ਸ਼ਬਦ,पर्यायवाची शब्द,සමාන පදය,kisawe,sinoniem,sinónimo
 study.language_learning,feminine,ਇਸਤਰੀ ਲਿੰਗ,स्त्रीलिङ्ग,ස්ත්‍රී ලිංගය,jinsia ya kike,vroulik,feminino
 study.language_learning,speaking,ਬੋਲਣਾ,बोल्नु,කථා කිරීම,kuzungumza,praat,fala

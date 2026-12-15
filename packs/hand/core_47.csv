@@ -62,7 +62,7 @@ study.opposites,verbose,ਲੰਮਾ-ਚੌੜਾ,वाचाल,වචන බ�
 study.opposites,abstract,ਅਮੂਰਤ,अमूर्त,අමූර්ත,dhahania,abstrak,abstracto
 study.opposites,adequate,ਕਾਫ਼ੀ,पर्याप्त,ප්‍රමාණවත්,tosha,voldoende,axeitado
 study.opposites,careless,ਲਾਪਰਵਾਹ,लापरवाह,නොසැලකිලිමත්,asiyejali,onoplettend,descoidado
-study.opposites,concrete,ਠੋਸ,ठोस,සංයුක්ත,halisi,konkreet,concreto
+study.opposites,concrete,ਠੋਸ,ठोस,මූර්ත,halisi,konkreet,concreto
 study.opposites,diligent,ਮਿਹਨਤੀ,परिश्रमी,කඩිසර,mwenye bidii,vlytig,diligente
 study.opposites,explicit,ਸਪੱਸ਼ਟ,स्पष्ट,පැහැදිලි,wazi,uitdruklik,explícito
 study.opposites,flexible,ਲਚਕੀਲਾ,लचिलो,නම්‍යශීලී,badilifu,buigsaam,flexible
@@ -75,7 +75,7 @@ study.opposites,dependent,ਨਿਰਭਰ,आश्रित,යැපෙන,teg
 study.opposites,efficient,ਕੁਸ਼ਲ,कुशल,කාර්යක්ෂම,bora kiutendaji,doeltreffend,eficiente
 study.opposites,mandatory,ਲਾਜ਼ਮੀ,अनिवार्य,අනිවාර්ය,lazima,verpligtend,obrigatorio
 study.opposites,negligent,ਲਾਪਰਵਾਹ,लापरवाह,නොසැලකිලිමත්,mzembe,nalatig,neglixente
-study.opposites,objective,ਨਿਰਪੱਖ,वस्तुनिष्ठ,වාස්තවික,lengwa,objektief,obxectivo
+study.opposites,objective,ਨਿਰਪੱਖ,वस्तुनिष्ठ,වාස්තවික,usioegemea upande,objektief,obxectivo
 study.opposites,permanent,ਸਥਾਈ,स्थायी,ස්ථිර,ya kudumu,permanent,permanente
 study.opposites,practical,ਵਿਹਾਰਕ,व्यावहारिक,ප්‍රායෝගික,vitendo,prakties,práctico
 study.opposites,temporary,ਆਰਜ਼ੀ,अस्थायी,තාවකාලික,ya muda,tydelik,temporal
@@ -119,7 +119,7 @@ study.adjectives,confident,ਆਤਮ-ਵਿਸ਼ਵਾਸੀ,आत्मवि
 study.adjectives,confusing,ਉਲਝਣ ਵਾਲਾ,भ्रमपूर्ण,ව්‍යාකූල කරන,yenye kuchanganya,verwarrend,confuso
 study.adjectives,demanding,ਮੰਗ ਵਾਲਾ,माग गर्ने,ඉල්ලුම් සහිත,inayohitaji sana,veeleisend,esixente
 study.adjectives,necessary,ਜ਼ਰੂਰੀ,आवश्यक,අවශ්‍ය,muhimu,nodig,necesario
-study.adjectives,rewarding,ਲਾਭਕਾਰੀ,फलदायी,ප්‍රතිලාභදායී,yenye manufaa,vergoed,gratificante
+study.adjectives,rewarding,ਲਾਭਕਾਰੀ,फलदायी,ප්‍රතිලාභදායී,yenye manufaa,lonend,gratificante
 study.adjectives,stressful,ਤਣਾਅ ਭਰਿਆ,तनावपूर्ण,ආතතිජනක,yenye msongo,stresvol,estresante
 study.adjectives,versatile,ਬਹੁਮੁਖੀ,बहुमुखी,බහුවිධ,yenye matumizi mengi,veelsydig,versátil
 study.adjectives,reflective,ਚਿੰਤਨਸ਼ੀਲ,चिन्तनशील,කල්පනාශීලී,mwenye kutafakari,besinnend,reflexivo
@@ -184,7 +184,7 @@ life.family_traits,imaginative,ਕਲਪਨਾਸ਼ੀਲ,कल्पनाश
 life.family_traits,independent,ਆਜ਼ਾਦ,स्वतन्त्र,ස්වාධීන,huru,onafhanklik,independente
 life.family_traits,industrious,ਮਿਹਨਤੀ,उद्यमी,කඩිසර,mwenye bidii,vlytig,laborioso
 life.family_traits,trustworthy,ਭਰੋਸੇਮੰਦ,विश्वासिलो,විශ්වාසවන්ත,mwaminifu,betroubaar,de confianza
-life.family_traits,affectionate,ਪਿਆਰ ਭਰਿਆ,स्नेही,ස්නේහශීලී,mpenzi,liefdevol,afectuoso
+life.family_traits,affectionate,ਪਿਆਰ ਭਰਿਆ,स्नेही,ස්නේහශීලී,mwenye upendo,liefdevol,afectuoso
 life.family_traits,compassionate,ਦਿਆਲੂ,दयालु,දයාන්විත,mwenye huruma,meelewend,compasivo
 life.family_traits,wise,ਬੁੱਧੀਮਾਨ,बुद्धिमान,ප්‍රඥාවන්ත,mwenye hekima,wys,sabio
 life.family_traits,magnanimous,ਉਦਾਰ,उदारमना,උදාර,mkarimu,grootmoedig,xeneroso

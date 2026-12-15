@@ -127,7 +127,7 @@ study.numbers_time,era,era,laikmets,ajastu,tímabil,epokë,ера
 life.restaurant,bland,neskanus,bezgaršīgs,maitsetu,bragðdaufur,pa shije,бесвкусен
 life.restaurant,diner,lankytojas,restorāna viesis,sööja,matargestur,klient,гостин
 life.restaurant,savor,mėgautis skoniu,baudīt garšu,nautida,njóta bragðs,shijoj,ужива
-life.restaurant,palate,gomurys,aukslējas,maitsemeel,bragðlaukar,shije,непце
+life.restaurant,palate,gomurys,aukslējas,maitsemeel,bragðskyn,shije,непце
 life.restaurant,patron,klientas,klients,klient,viðskiptavinur,klient,клиент
 life.restaurant,pickle,marinuotas agurkas,marinēts gurķis,hapukurk,súrsuð gúrka,turshi,кисела краставица
 life.restaurant,refill,papildymas,papildinājums,täiendus,áfylling,mbushje,дополнување
@@ -176,7 +176,7 @@ study.math,maximum,maksimumas,maksimums,maksimum,hámark,maksimum,максиму
 study.math,minimum,minimumas,minimums,miinimum,lágmark,minimum,минимум
 study.math,cylinder,cilindras,cilindrs,silinder,sívalningur,cilindër,цилиндар
 study.math,diameter,skersmuo,diametrs,läbimõõt,þvermál,diametër,дијаметар
-study.math,multiple,kartotinis,daudzkārtnis,kordne,margfeldi,shumëfish,множител
+study.math,multiple,kartotinis,daudzkārtnis,kordne,margfeldi,shumëfish,содржател
 study.math,parallel,lygiagretus,paralēls,paralleelne,samsíða,paralel,паралелен
 study.math,remainder,liekana,atlikums,jääk,afgangur,mbetje,остаток
 study.math,statistics,statistika,statistika,statistika,tölfræði,statistikë,статистика
@@ -200,7 +200,7 @@ life.daily_routine,stretch,tempimas,stiepšanās,venitus,teygja,shtrirje,ист�
 life.daily_routine,warm-up,apšilimas,iesildīšanās,soojendus,upphitun,ngrohje,загревање
 life.daily_routine,sluggish,vangus,gauss,loid,slappur,i ngadaltë,млитав
 life.daily_routine,cool-down,atvėsimas,atvēsināšanās,jahtumine,niðurkæling,ftohje,ладење
-life.daily_routine,oversleep,pramiegoti,nogulēties,magama jääma,sofa yfir sig,fle tepër,да се успие
+life.daily_routine,oversleep,pramiegoti,nogulēties,magama jääma,sofa yfir sig,fle tepër,да преспие
 life.daily_routine,power-nap,trumpas miegelis,īss miegs,lühike uinak,stuttur lúr,sy gjumë i shkurtër,кратка дремка
 life.daily_routine,rejuvenate,atjauninti,atjaunot,noorendama,yngja,rinoj,подмладува
 study.language_learning,noun,daiktavardis,lietvārds,nimisõna,nafnorð,emër,именка
