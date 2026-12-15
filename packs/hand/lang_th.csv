@@ -38,7 +38,7 @@ home.house_rooms,corridor,ทางเดินในอาคาร
 home.house_rooms,staircase,บันได
 home.house_rooms,yard,ลานบ้าน
 home.house_rooms,garden,สวน
-home.house_rooms,guest room,ห้องรับรองแขก
+home.house_rooms,guest room,ห้องพักแขก
 home.house_rooms,study room,ห้องอ่านหนังสือ
 home.house_rooms,storeroom,ห้องเก็บของ
 home.house_rooms,laundry room,ห้องซักผ้า
@@ -149,7 +149,7 @@ home.doors_windows,gate,ประตูรั้ว
 home.doors_windows,glass,แผ่นกระจก
 home.doors_windows,curtain rod,ราวผ้าม่าน
 home.doors_windows,shutter,บานหน้าต่าง
-home.doors_windows,doorway,วงกบประตู
+home.doors_windows,doorway,ช่องประตู
 home.doors_windows,frame,กรอบ
 home.doors_windows,screen door,ประตูมุ้งลวด
 home.doors_windows,blinds,มู่ลี่
@@ -227,7 +227,7 @@ life.dairy_bakery,baked,อบสุก
 life.meat_fish,chicken,เนื้อไก่
 life.meat_fish,beef,เนื้อวัว
 life.meat_fish,lamb,เนื้อแกะอ่อน
-life.meat_fish,mutton,เนื้อแพะ
+life.meat_fish,mutton,เนื้อแกะ
 life.meat_fish,fish,ปลา
 life.meat_fish,shrimp,กุ้ง
 life.meat_fish,tuna,ปลาทูน่า
@@ -278,7 +278,7 @@ life.cooking_methods,fry,ทอด
 life.cooking_methods,bake,อบขนม
 life.cooking_methods,grill,ย่างบนตะแกรง
 life.cooking_methods,steam,นึ่ง
-life.cooking_methods,roast,ผัด
+life.cooking_methods,roast,อบ
 life.cooking_methods,stir,คน
 life.cooking_methods,chop,สับ
 life.cooking_methods,slice,หั่นเป็นชิ้นบาง
@@ -521,8 +521,8 @@ life.senses,hearing,การได้ยิน
 life.senses,smell,การได้กลิ่น
 life.senses,taste,การรับรส
 life.senses,touch,การสัมผัส
-life.senses,see,มอง
-life.senses,hear,ฟัง
+life.senses,see,เห็น
+life.senses,hear,ได้ยิน
 life.senses,feel,รู้สึก
 life.senses,loud noise,เสียงดัง
 life.senses,silence,ความเงียบ
@@ -561,7 +561,7 @@ study.subjects,engineering,วิศวกรรมศาสตร์
 study.subjects,law,นิติศาสตร์
 study.subjects,astronomy,ดาราศาสตร์
 study.subjects,handwriting,ลายมือ
-study.subjects,reading,ชั่วโมงอ่าน
+study.subjects,reading,การอ่าน
 study.subjects,spelling,การสะกดคำ
 study.subjects,subject,รายวิชา
 study.math,number,ตัวเลข
@@ -639,7 +639,7 @@ study.computing,delete,ลบ
 study.phone_comm,phone call,การโทรศัพท์
 study.phone_comm,message,ข้อความ
 study.phone_comm,text message,ข้อความสั้น
-study.phone_comm,contact,รายชื่อติดต่อ
+study.phone_comm,contact,ผู้ติดต่อ
 study.phone_comm,phone number,เบอร์โทรศัพท์
 study.phone_comm,signal,สัญญาณ
 study.phone_comm,voicemail,ข้อความเสียง
@@ -698,7 +698,7 @@ study.prepositions,near,ใกล้
 study.prepositions,inside,ด้านใน
 study.prepositions,outside,ด้านนอก
 study.prepositions,with,กับ
-study.prepositions,without,ไม่มี
+study.prepositions,without,โดยไม่มี
 study.prepositions,from,จาก
 study.prepositions,to,ไปยัง
 study.prepositions,for,สำหรับ
@@ -728,7 +728,7 @@ study.verbs_motion,go across,เดินข้าม
 study.verbs_motion,fall,ล้ม
 study.verbs_motion,rise,ลุกขึ้น
 study.verbs_motion,move,เคลื่อนที่
-study.verbs_motion,travel,เดินทางไกล
+study.verbs_motion,travel,เดินทาง
 study.verbs_motion,fly,บิน
 study.verbs_motion,swim,ว่ายน้ำ
 study.verbs_motion,ride,ขี่
@@ -764,7 +764,7 @@ study.business,company,บริษัท
 study.business,manager,ผู้จัดการ
 study.business,employee,พนักงาน
 study.business,salary,เงินเดือน
-study.business,contract,สัญญาจ้าง
+study.business,contract,สัญญา
 study.business,customer service,ฝ่ายบริการลูกค้า
 study.business,profit,กำไร
 study.business,price list,รายการราคา
@@ -773,7 +773,7 @@ study.business,meeting room,ห้องประชุม
 study.business,project,โครงการ
 study.business,deadline,กำหนดส่ง
 study.business,budget,งบประมาณ
-study.business,client,ผู้ว่าจ้าง
+study.business,client,ลูกค้า
 study.business,partner,หุ้นส่วน
 study.business,market,ตลาดการค้า
 study.business,product,สินค้า
@@ -974,7 +974,7 @@ world.water_sea,wave,คลื่น
 world.water_sea,tide,น้ำขึ้นน้ำลง
 world.water_sea,salt water,น้ำเค็ม
 world.water_sea,fresh water,น้ำจืด
-world.water_sea,spring,น้ำพุ
+world.water_sea,spring,ตาน้ำ
 world.water_sea,well,บ่อน้ำ
 world.water_sea,pond,สระน้ำ
 world.water_sea,stream,ลำธาร
@@ -1036,7 +1036,7 @@ world.plants_trees,root,ราก
 world.plants_trees,seed,เมล็ดพันธุ์
 world.plants_trees,trunk,ลำต้น
 world.plants_trees,bush,พุ่มไม้
-world.plants_trees,palm tree,ต้นอินทผลัม
+world.plants_trees,palm tree,ต้นปาล์ม
 world.plants_trees,olive tree,ต้นมะกอก
 world.plants_trees,oak,ต้นโอ๊ก
 world.plants_trees,pine,ต้นสน
@@ -1119,16 +1119,16 @@ world.environment,reuse,นำกลับมาใช้ใหม่
 world.environment,green,สีเขียว
 world.environment,wildlife,สัตว์ป่า
 world.environment,natural resources,ทรัพยากรธรรมชาติ
-world.environment,planet earth,โลกของเรา
+world.environment,planet earth,โลก
 world.environment,temperature rise,อุณหภูมิที่สูงขึ้น
 world.environment,garbage,ขยะ
 world.buildings_places,house,บ้าน
 world.buildings_places,apartment,อพาร์ตเมนต์
 world.buildings_places,building,อาคาร
-world.buildings_places,school,อาคารโรงเรียน
+world.buildings_places,school,โรงเรียน
 world.buildings_places,hospital,โรงพยาบาล
 world.buildings_places,mosque,มัสยิด
-world.buildings_places,library,ห้องสมุดสาธารณะ
+world.buildings_places,library,ห้องสมุด
 world.buildings_places,post office,ที่ทำการไปรษณีย์
 world.buildings_places,police station,สถานีตำรวจ
 world.buildings_places,fire station,สถานีดับเพลิง
@@ -1139,13 +1139,13 @@ world.buildings_places,stadium,สนามกีฬา
 world.buildings_places,factory,โรงงาน
 world.buildings_places,bakery,ร้านขนมปัง
 world.buildings_places,pharmacy,ร้านยา
-world.buildings_places,university,วิทยาเขต
+world.buildings_places,university,มหาวิทยาลัย
 world.buildings_places,bridge,สะพาน
 world.buildings_places,tower,หอคอย
 world.buildings_places,castle,ปราสาท
 world.buildings_places,village,หมู่บ้าน
 world.buildings_places,city,เมือง
-world.buildings_places,street,ถนนสายเล็ก
+world.buildings_places,street,ถนน
 world.vehicles,car,รถยนต์
 world.vehicles,bus,รถบัส
 world.vehicles,train,รถไฟ
@@ -1207,7 +1207,7 @@ world.hotel_tourism,souvenir,ของที่ระลึก
 world.hotel_tourism,postcard,โปสการ์ด
 world.hotel_tourism,sightseeing,การเที่ยวชมสถานที่
 world.hotel_tourism,camera,กล้องถ่ายภาพ
-world.hotel_tourism,map,แผนที่เมือง
+world.hotel_tourism,map,แผนที่
 world.hotel_tourism,vacation,วันหยุดพักผ่อน
 world.hotel_tourism,check out,เช็กเอาต์
 world.hotel_tourism,room for one,ห้องเดี่ยว
@@ -1259,7 +1259,7 @@ world.professions,carpenter,ช่างไม้
 world.professions,plumber,ช่างประปา
 world.professions,electrician,ช่างไฟฟ้า
 world.professions,mechanic,ช่างเครื่อง
-world.professions,cook,แม่ครัว
+world.professions,cook,คนทำอาหาร
 world.professions,shopkeeper,เจ้าของร้าน
 world.professions,accountant,นักบัญชี
 world.professions,programmer,โปรแกรมเมอร์
@@ -1333,7 +1333,7 @@ world.directions,beside,ข้างเคียง
 world.directions,middle,ตรงกลาง
 world.directions,where is,อยู่ที่ไหน
 world.directions,distance,ระยะทาง
-world.directions,address,ตำแหน่งที่ตั้ง
+world.directions,address,ที่อยู่
 world.directions,road sign,ป้ายจราจร
 world.directions,map reading,การอ่านแผนที่
 world.directions,lost way,การหลงทาง
@@ -1362,7 +1362,7 @@ world.shapes_sizes,dotted,ลายจุด
 world.shapes_sizes,size,ขนาดรูปร่าง
 world.shapes_sizes,shape,รูปทรง
 world.shapes_sizes,corner point,มุมแหลม
-world.materials,wood,ไม้เนื้อแข็ง
+world.materials,wood,ไม้
 world.materials,metal,โลหะ
 world.materials,iron metal,เหล็ก
 world.materials,steel,เหล็กกล้า
@@ -1456,11 +1456,11 @@ world.birds_insects,wing,ปีก
 world.birds_insects,nest,รังนก
 world.birds_insects,feather,ขนนก
 world.birds_insects,beehive,รังผึ้ง
-world.sea_life,fish,ปลาชนิดต่างๆ
+world.sea_life,fish,ปลา
 world.sea_life,whale,วาฬ
 world.sea_life,dolphin,โลมา
 world.sea_life,shark,ฉลาม
-world.sea_life,octopus,ปลาหมึกยักษ์
+world.sea_life,octopus,หมึกสาย
 world.sea_life,jellyfish,แมงกะพรุน
 world.sea_life,starfish,ปลาดาว
 world.sea_life,seahorse,ม้าน้ำ
@@ -1584,7 +1584,7 @@ life.produce,eggplant,มะเขือม่วง
 life.produce,cauliflower,ดอกกะหล่ำ
 life.produce,cabbage,กะหล่ำปลี
 life.produce,peas,ถั่วลันเตา
-life.produce,beans,ถั่วฝักยาว
+life.produce,beans,ถั่ว
 life.produce,okra,กระเจี๊ยบเขียว
 life.produce,radish,หัวผักกาด
 life.produce,beetroot,บีตรูท
@@ -1613,7 +1613,7 @@ life.spices_grains,sesame,งา
 life.spices_grains,saffron spice,หญ้าฝรั่น
 life.spices_grains,ginger root,ขิง
 life.spices_grains,garlic clove,กลีบกระเทียม
-life.spices_grains,cooking oil,น้ำมันบริสุทธิ์
+life.spices_grains,cooking oil,น้ำมันทำอาหาร
 life.clothing,shirt,เสื้อเชิ้ต
 life.clothing,trousers,กางเกงขายาว
 life.clothing,dress,ชุดเดรส
@@ -1636,7 +1636,7 @@ life.clothing,headscarf,ผ้าคลุมศีรษะ
 life.clothing,turban,ผ้าโพกศีรษะ
 life.clothing,cap,หมวกแก๊ป
 life.clothing,raincoat,เสื้อกันฝน
-life.clothing,gloves clothing,ถุงมือกันหนาว
+life.clothing,gloves clothing,ถุงมือ
 life.clothing,umbrella,ร่ม
 life.clothing,uniform clothing,ชุดเครื่องแบบ
 home.furniture,sofa bed,โซฟาเบด
@@ -1722,7 +1722,7 @@ life.dairy_bakery,crust,เปลือกขนมปัง
 life.meat_fish,rice and chicken,ข้าวกับไก่
 life.meat_fish,fish curry,แกงปลา
 life.meat_fish,chicken breast,อกไก่
-life.meat_fish,goat meat,แกงเนื้อแพะ
+life.meat_fish,goat meat,เนื้อแพะ
 life.meat_fish,sausage,ไส้กรอก
 life.meat_fish,fresh meat,เนื้อสด
 life.meat_fish,fishing net,อวนจับปลา
@@ -1778,7 +1778,7 @@ life.shopping,bargain,ต่อราคา
 life.shopping,sale,ลดราคา
 life.shopping,brand,แบรนด์
 life.shopping,label,ป้ายสินค้า
-life.shopping,fresh,ใหม่เอี่ยม
+life.shopping,fresh,สด
 life.shopping,packet,ห่อเล็ก
 life.shopping,weigh,ชั่งน้ำหนัก
 life.shopping,scale shop,เครื่องชั่งในร้าน
