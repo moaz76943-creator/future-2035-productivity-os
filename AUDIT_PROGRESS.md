@@ -595,3 +595,7 @@ Reviewed chunk 9 for pa, pl, pt, ro, ru, si, sk, sl, sq, sr, sv, sw, ta, te, th,
 ## Batch 80 · Restore external option names in chunk 10
 
 Reviewed chunk 10 for be, bg, bn, bs, ca, cs, da, de, el, en, es, et, eu, fa, fi, fil, fr, gl, gu, hi, hr, hu, hy, id and is. Corrected 76 strings. Verified all 71 locales. ARB meaning review is at 703 of 888.
+
+## Batch 81 · Correct highlight-color wording in chunk 10
+
+Reviewed chunk 10 for it, ja, ka, kk, kn, ko, ky, lt, lv, mk, ml, mn, mr, ms, nb, ne, nl, pa, pl, pt, ro, ru, si, sk and sl. Corrected 78 strings. Verified all 71 locales. ARB meaning review is at 728 of 888.
