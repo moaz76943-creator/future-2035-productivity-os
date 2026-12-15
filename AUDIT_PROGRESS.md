@@ -700,3 +700,7 @@ Meaning re-reviewed both chunks against app_en.arb after their fingerprints went
 ## Batch 102 · Review next 50 packs/hand chunks
 
 Reviewed 50 more packs/hand chunks (6,000 rows) and corrected 49 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 103 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,810 rows) and corrected 18 strings. Verified all 71 locales. No native speaker has reviewed these words.
