@@ -55,7 +55,7 @@ home.tools_repair,saw,a serra
 home.tools_repair,drill,a furadeira
 home.tools_repair,nail,o prego
 home.tools_repair,screw,o parafuso
-home.tools_repair,bolt,o pino roscado
+home.tools_repair,bolt,o parafuso
 home.tools_repair,nut,a porca
 home.tools_repair,ladder,a escada de mão
 home.tools_repair,toolbox,a caixa de ferramentas
@@ -63,7 +63,7 @@ home.tools_repair,tape measure,a fita métrica
 home.tools_repair,glue,a cola
 home.tools_repair,paintbrush,o pincel
 home.tools_repair,sandpaper,a lixa
-home.tools_repair,spirit level,o nível
+home.tools_repair,spirit level,o nível de bolha
 home.tools_repair,flashlight,a lanterna
 home.tools_repair,extension cord,a extensão elétrica
 home.tools_repair,spanner,a chave de boca
@@ -117,7 +117,7 @@ home.bedding_laundry,bed cover,a colcha
 home.bedding_laundry,prayer mat,o tapete de oração
 home.cooking_tools,pot,a panela
 home.cooking_tools,pan,a frigideira
-home.cooking_tools,frying pan,a frigideira funda
+home.cooking_tools,frying pan,a frigideira
 home.cooking_tools,kettle,a chaleira
 home.cooking_tools,ladle,a concha
 home.cooking_tools,spatula,a espátula
@@ -133,10 +133,10 @@ home.cooking_tools,tongs,a pinça de cozinha
 home.cooking_tools,peeler,o descascador
 home.cooking_tools,baking tray,a assadeira
 home.cooking_tools,lid,a tampa
-home.cooking_tools,mortar and pestle,o pilão
+home.cooking_tools,mortar and pestle,o pilão e o socador
 home.cooking_tools,oven mitt,a luva de forno
 home.cooking_tools,blender,o liquidificador
-home.cooking_tools,strainer,a peneira
+home.cooking_tools,strainer,o coador
 home.cooking_tools,apron,o avental
 home.doors_windows,door,a porta
 home.doors_windows,window,a janela
@@ -156,7 +156,7 @@ home.doors_windows,blinds,a persiana
 home.doors_windows,peephole,o olho mágico
 home.doors_windows,latch,o trinco
 home.doors_windows,knock,a batida na porta
-home.decor_light,lamp,a lâmpada de mesa
+home.decor_light,lamp,a luminária
 home.decor_light,light bulb,a lâmpada
 home.decor_light,chandelier,o lustre
 home.decor_light,candle,a vela
@@ -164,11 +164,11 @@ home.decor_light,vase,o vaso
 home.decor_light,picture frame,o porta-retratos
 home.decor_light,painting,o quadro
 home.decor_light,wallpaper,o papel de parede
-home.decor_light,clock,o relógio de parede
-home.decor_light,rug,o tapete pequeno
+home.decor_light,clock,o relógio
+home.decor_light,rug,o tapete
 home.decor_light,flower pot,o vaso de flores
 home.decor_light,night light,a luz noturna
-home.decor_light,lantern,a lanterna a gás
+home.decor_light,lantern,a lanterna
 home.decor_light,shade,o quebra-luz
 home.decor_light,ornament,o enfeite
 home.decor_light,sunlight,a luz do sol
@@ -234,7 +234,7 @@ life.meat_fish,tuna,o atum
 life.meat_fish,salmon,o salmão
 life.meat_fish,minced meat,a carne moída
 life.meat_fish,meatball,a almôndega
-life.meat_fish,kebab,o quibe
+life.meat_fish,kebab,o kebab
 life.meat_fish,grilled chicken,o frango grelhado
 life.meat_fish,roast,o assado
 life.meat_fish,steak,o bife
@@ -252,7 +252,7 @@ life.sweets_snacks,chocolate,o chocolate
 life.sweets_snacks,candy,o doce
 life.sweets_snacks,ice cream,o sorvete
 life.sweets_snacks,cookie,o biscoito doce
-life.sweets_snacks,chips,as batatas fritas
+life.sweets_snacks,chips,as batatas chips
 life.sweets_snacks,popcorn,a pipoca
 life.sweets_snacks,nuts,as nozes
 life.sweets_snacks,almond,a amêndoa
@@ -265,7 +265,7 @@ life.sweets_snacks,jam,a geleia
 life.sweets_snacks,pudding,o pudim
 life.sweets_snacks,sweet,a guloseima
 life.sweets_snacks,baklava,o baklava
-life.sweets_snacks,donut,o sonho
+life.sweets_snacks,donut,o donut
 life.sweets_snacks,dried fruit,a fruta seca
 life.sweets_snacks,granola,a granola
 life.sweets_snacks,pancake,a panqueca
@@ -278,7 +278,7 @@ life.cooking_methods,fry,fritar
 life.cooking_methods,bake,assar
 life.cooking_methods,grill,grelhar
 life.cooking_methods,steam,cozinhar no vapor
-life.cooking_methods,roast,tostar
+life.cooking_methods,roast,assar
 life.cooking_methods,stir,mexer
 life.cooking_methods,chop,picar
 life.cooking_methods,slice,fatiar
@@ -293,7 +293,7 @@ life.cooking_methods,heat,aquecer
 life.cooking_methods,cool down,esfriar
 life.cooking_methods,taste,provar
 life.cooking_methods,serve,servir
-life.cooking_methods,stew,refogar
+life.cooking_methods,stew,ensopar
 life.cooking_methods,sprinkle,polvilhar
 life.cooking_methods,cut into cubes,cortar em cubos
 life.cooking_methods,cooked,cozido
@@ -328,7 +328,7 @@ life.personal_care,toothbrush,a escova de dentes
 life.personal_care,toothpaste,a pasta de dente
 life.personal_care,towel,a toalha
 life.personal_care,comb,o pente
-life.personal_care,razor,o barbeador
+life.personal_care,razor,o aparelho de barbear
 life.personal_care,perfume,o perfume
 life.personal_care,lotion,a loção
 life.personal_care,sunscreen,o protetor solar
@@ -346,7 +346,7 @@ life.personal_care,haircut,o corte de cabelo
 life.personal_care,beard,a barba
 life.personal_care,clean hands,as mãos limpas
 life.personal_care,hygiene,a higiene
-life.personal_care,mirror,o espelho do banheiro
+life.personal_care,mirror,o espelho
 life.medical,medicine,o remédio
 life.medical,tablet,o comprimido
 life.medical,syrup,o xarope
@@ -440,7 +440,7 @@ life.shopping,expensive,caro
 life.shopping,cheap,barato
 life.shopping,size,o tamanho
 life.shopping,fit,servir
-life.shopping,bag,a bolsa
+life.shopping,bag,a sacola
 life.shopping,shopping list,a lista de compras
 life.shopping,open,aberto
 life.shopping,closed,fechado
@@ -451,7 +451,7 @@ life.hobbies,photography,a fotografia
 life.hobbies,gardening,a jardinagem
 life.hobbies,cooking,a culinária
 life.hobbies,fishing,a pesca
-life.hobbies,hiking,a caminhada
+life.hobbies,hiking,a caminhada em trilha
 life.hobbies,cycling,o ciclismo
 life.hobbies,swimming,a natação
 life.hobbies,chess,o xadrez
@@ -552,7 +552,7 @@ study.subjects,literature,a literatura
 study.subjects,grammar,a gramática
 study.subjects,art,a arte
 study.subjects,physical education,a educação física
-study.subjects,computer science,a informática
+study.subjects,computer science,a ciência da computação
 study.subjects,economics,a economia
 study.subjects,philosophy,a filosofia
 study.subjects,psychology,a psicologia
@@ -560,8 +560,8 @@ study.subjects,medicine,a medicina
 study.subjects,engineering,a engenharia
 study.subjects,law,o direito
 study.subjects,astronomy,a astronomia
-study.subjects,handwriting,a caligrafia à mão
-study.subjects,reading,a leitura em aula
+study.subjects,handwriting,a escrita à mão
+study.subjects,reading,a leitura
 study.subjects,spelling,a ortografia
 study.subjects,subject,a disciplina
 study.math,number,o número
@@ -622,7 +622,7 @@ study.computing,internet,a internet
 study.computing,website,o site
 study.computing,email,o e-mail
 study.computing,download,baixar
-study.computing,upload,enviar arquivo
+study.computing,upload,fazer upload
 study.computing,search,a busca
 study.computing,click,clicar
 study.computing,data,os dados
@@ -647,7 +647,7 @@ study.phone_comm,video call,a chamada de vídeo
 study.phone_comm,ring,tocar
 study.phone_comm,answer the phone,atender o telefone
 study.phone_comm,hang up,desligar
-study.phone_comm,busy line,ocupado
+study.phone_comm,busy line,a linha ocupada
 study.phone_comm,wrong number,o número errado
 study.phone_comm,speak slowly,fale devagar
 study.phone_comm,repeat please,"repita, por favor"
@@ -702,7 +702,7 @@ study.prepositions,without,sem
 study.prepositions,from,de
 study.prepositions,to,para
 study.prepositions,for,por
-study.prepositions,about,sobre um assunto
+study.prepositions,about,sobre
 study.prepositions,before,antes
 study.prepositions,after,depois
 study.prepositions,during,durante
@@ -768,20 +768,20 @@ study.business,contract,o contrato
 study.business,customer service,o atendimento ao cliente
 study.business,profit,o lucro
 study.business,price list,a lista de preços
-study.business,invoice,a nota fiscal
+study.business,invoice,a fatura
 study.business,meeting room,a sala de reuniões
 study.business,project,o projeto
 study.business,deadline,o prazo
 study.business,budget,o orçamento
-study.business,client,o cliente comercial
+study.business,client,o cliente
 study.business,partner,o sócio
-study.business,market,o mercado comercial
+study.business,market,o mercado
 study.business,product,o produto
 study.business,service,o serviço
 study.business,report,o relatório
 study.business,goal,a meta
 study.business,team leader,o líder de equipe
-study.business,interview,a entrevista de emprego
+study.business,interview,a entrevista
 study.business,resume,o currículo
 study.business,trade,o comércio
 study.documents,document,o documento
@@ -795,12 +795,12 @@ study.documents,envelope,o envelope
 study.documents,stamp,o carimbo
 study.documents,copy,a cópia
 study.documents,original,o original
-study.documents,application form,o requerimento
+study.documents,application form,o formulário de inscrição
 study.documents,address,o endereço
 study.documents,year of birth,o ano de nascimento
 study.documents,name,o nome
 study.documents,page,a página
-study.documents,folder,a pasta de documentos
+study.documents,folder,a pasta
 study.documents,paper,o papel
 study.documents,pen,a caneta
 study.documents,print,imprimir
@@ -828,7 +828,7 @@ study.media_news,channel,o canal
 study.media_news,podcast,o podcast
 study.media_news,video,o vídeo
 study.media_news,photo,a foto
-study.media_news,subscribe,assinar um canal
+study.media_news,subscribe,assinar
 study.media_news,publish,publicar
 study.media_news,read the news,ler as notícias
 study.media_news,watch,assistir
@@ -844,11 +844,11 @@ study.language_learning,dictionary,o dicionário
 study.language_learning,vocabulary,o vocabulário
 study.language_learning,conversation,a conversa
 study.language_learning,question,a pergunta
-study.language_learning,answer,a resposta a uma pergunta
+study.language_learning,answer,a resposta
 study.language_learning,example,o exemplo
 study.language_learning,mistake,o erro
 study.language_learning,correct,correto
-study.language_learning,practice,o exercício
+study.language_learning,practice,a prática
 study.language_learning,lesson,a lição
 study.language_learning,accent,o sotaque
 study.language_learning,native speaker,o falante nativo
@@ -1051,10 +1051,10 @@ world.plants_trees,bloom,florescer
 world.plants_trees,grow,crescer
 world.plants_trees,plant,plantar
 world.farm,farm,a fazenda
-world.farm,farmer,o fazendeiro
+world.farm,farmer,o agricultor
 world.farm,field,o campo
-world.farm,crop,a colheita
-world.farm,harvest,a época da colheita
+world.farm,crop,a cultura agrícola
+world.farm,harvest,a colheita
 world.farm,plow,o arado
 world.farm,tractor,o trator
 world.farm,barn,o celeiro
@@ -1121,14 +1121,14 @@ world.environment,wildlife,a vida selvagem
 world.environment,natural resources,os recursos naturais
 world.environment,planet earth,o planeta Terra
 world.environment,temperature rise,o aumento da temperatura
-world.environment,garbage,o entulho
+world.environment,garbage,o lixo
 world.buildings_places,house,a casa
 world.buildings_places,apartment,o apartamento
 world.buildings_places,building,o prédio
-world.buildings_places,school,a escola primária
+world.buildings_places,school,a escola
 world.buildings_places,hospital,o hospital
 world.buildings_places,mosque,a mesquita
-world.buildings_places,library,a biblioteca municipal
+world.buildings_places,library,a biblioteca
 world.buildings_places,post office,o correio
 world.buildings_places,police station,a delegacia
 world.buildings_places,fire station,o quartel dos bombeiros
@@ -1137,13 +1137,13 @@ world.buildings_places,park,o parque
 world.buildings_places,museum,o museu
 world.buildings_places,stadium,o estádio
 world.buildings_places,factory,a fábrica
-world.buildings_places,bakery,a padaria da esquina
-world.buildings_places,pharmacy,a farmácia do bairro
-world.buildings_places,university,o campus universitário
+world.buildings_places,bakery,a padaria
+world.buildings_places,pharmacy,a farmácia
+world.buildings_places,university,a universidade
 world.buildings_places,bridge,a ponte
 world.buildings_places,tower,a torre
 world.buildings_places,castle,o castelo
-world.buildings_places,village,a aldeia
+world.buildings_places,village,o vilarejo
 world.buildings_places,city,a cidade
 world.buildings_places,street,a rua
 world.vehicles,car,o carro
@@ -1205,9 +1205,9 @@ world.hotel_tourism,guide,o guia
 world.hotel_tourism,tour,o passeio turístico
 world.hotel_tourism,souvenir,a lembrança
 world.hotel_tourism,postcard,o cartão-postal
-world.hotel_tourism,sightseeing,os pontos turísticos
-world.hotel_tourism,camera,a câmera de viagem
-world.hotel_tourism,map,o mapa da cidade
+world.hotel_tourism,sightseeing,a visita aos pontos turísticos
+world.hotel_tourism,camera,a câmera
+world.hotel_tourism,map,o mapa
 world.hotel_tourism,vacation,as férias
 world.hotel_tourism,check out,fazer o check-out
 world.hotel_tourism,room for one,o quarto individual
@@ -1215,7 +1215,7 @@ world.hotel_tourism,double room,o quarto duplo
 world.hotel_tourism,towel service,o serviço de toalhas
 world.hotel_tourism,elevator,o elevador
 world.hotel_tourism,view,a vista
-world.hotel_tourism,ancient site,o sítio antigo
+world.hotel_tourism,ancient site,o local antigo
 world.hotel_tourism,travel bag,a mala de viagem
 world.sports_fitness,exercise,o exercício físico
 world.sports_fitness,run,correr
@@ -1237,7 +1237,7 @@ world.sports_fitness,tennis,o tênis
 world.sports_fitness,basketball,o basquete
 world.sports_fitness,volleyball,o vôlei
 world.sports_fitness,wrestling,a luta livre
-world.sports_fitness,archery,o arco e flecha
+world.sports_fitness,archery,o tiro com arco
 world.sports_fitness,jogging,a corrida leve
 world.sports_fitness,sweat,o suor
 world.sports_fitness,warm up,aquecer
@@ -1287,16 +1287,16 @@ world.workplace_tools,uniform,o uniforme
 world.workplace_tools,badge,o crachá
 world.workplace_tools,forklift,a empilhadeira
 world.workplace_tools,crane,o guindaste
-world.workplace_tools,bulldozer,a escavadeira
+world.workplace_tools,bulldozer,o buldôzer
 world.workplace_tools,wheelbarrow,o carrinho de mão
 world.workplace_tools,workbench,a bancada
 world.safety,danger,o perigo
 world.safety,safe,seguro
-world.safety,careful,ter cuidado
+world.safety,careful,cuidadoso
 world.safety,fire,o fogo
 world.safety,fire extinguisher,o extintor de incêndio
 world.safety,emergency exit,a saída de emergência
-world.safety,help,a ajuda em emergência
+world.safety,help,a ajuda
 world.safety,police,a polícia
 world.safety,warning,o aviso
 world.safety,alarm,o alarme
@@ -1359,7 +1359,7 @@ world.shapes_sizes,deep hole,o buraco fundo
 world.shapes_sizes,pattern,o padrão
 world.shapes_sizes,striped,listrado
 world.shapes_sizes,dotted,pontilhado
-world.shapes_sizes,size,o tamanho de um objeto
+world.shapes_sizes,size,o tamanho
 world.shapes_sizes,shape,a forma
 world.shapes_sizes,corner point,o vértice
 world.materials,wood,a madeira
@@ -1427,11 +1427,11 @@ world.farm_pets,hamster,o hamster
 world.farm_pets,kitten,o gatinho
 world.farm_pets,puppy,o filhote de cachorro
 world.farm_pets,calf,o bezerro
-world.farm_pets,lamb animal,o cordeirinho
+world.farm_pets,lamb animal,o cordeiro
 world.farm_pets,pet food,a ração
 world.farm_pets,pet,o animal de estimação
 world.farm_pets,cage,a gaiola
-world.farm_pets,leash,a coleira
+world.farm_pets,leash,a guia
 world.birds_insects,bird,o pássaro
 world.birds_insects,eagle,a águia
 world.birds_insects,owl,a coruja
@@ -1456,7 +1456,7 @@ world.birds_insects,wing,a asa
 world.birds_insects,nest,o ninho
 world.birds_insects,feather,a pena
 world.birds_insects,beehive,a colmeia
-world.sea_life,fish,o peixe animal
+world.sea_life,fish,o peixe
 world.sea_life,whale,a baleia
 world.sea_life,dolphin,o golfinho
 world.sea_life,shark,o tubarão
@@ -1464,7 +1464,7 @@ world.sea_life,octopus,o polvo
 world.sea_life,jellyfish,a água-viva
 world.sea_life,starfish,a estrela-do-mar
 world.sea_life,seahorse,o cavalo-marinho
-world.sea_life,crab animal,o caranguejo animal
+world.sea_life,crab animal,o caranguejo
 world.sea_life,lobster,a lagosta
 world.sea_life,seal,a foca
 world.sea_life,turtle sea,a tartaruga-marinha
@@ -1556,13 +1556,13 @@ study.verbs_daily,cry,chorar
 study.verbs_daily,shout,gritar
 study.verbs_daily,whisper,sussurrar
 study.verbs_daily,teach,ensinar
-study.verbs_daily,count,contar números
+study.verbs_daily,count,contar
 study.verbs_daily,draw,desenhar
 study.verbs_daily,sweep,varrer
 study.verbs_daily,pray,rezar
 study.verbs_daily,rest,descansar
-study.verbs_daily,born,nascido
-study.verbs_daily,grow up,crescer na infância
+study.verbs_daily,born,nascer
+study.verbs_daily,grow up,crescer
 study.verbs_daily,die,morrer
 life.produce,grape,a uva
 life.produce,apple,a maçã
@@ -1583,7 +1583,7 @@ life.produce,potato,a batata
 life.produce,eggplant,a berinjela
 life.produce,cauliflower,a couve-flor
 life.produce,cabbage,o repolho
-life.produce,peas,a ervilha
+life.produce,peas,as ervilhas
 life.produce,beans,o feijão
 life.produce,okra,o quiabo
 life.produce,radish,o rabanete
@@ -1636,9 +1636,9 @@ life.clothing,headscarf,o lenço de cabeça
 life.clothing,turban,o turbante
 life.clothing,cap,o boné
 life.clothing,raincoat,a capa de chuva
-life.clothing,gloves clothing,as luvas de inverno
+life.clothing,gloves clothing,as luvas
 life.clothing,umbrella,o guarda-chuva
-life.clothing,uniform clothing,o uniforme de trabalho
+life.clothing,uniform clothing,o uniforme
 home.furniture,sofa bed,o sofá-cama
 home.furniture,bunk bed,o beliche
 home.furniture,dressing table,a penteadeira
@@ -1651,10 +1651,10 @@ home.house_rooms,dining room,a sala de jantar
 home.house_rooms,children's room,o quarto das crianças
 home.house_rooms,prayer room,a sala de oração
 home.house_rooms,terrace,o terraço
-home.house_rooms,porch,a varanda da entrada
-home.house_rooms,courtyard,o pátio interno
+home.house_rooms,porch,a varanda
+home.house_rooms,courtyard,o pátio
 home.house_rooms,pantry,a despensa
-home.house_rooms,stairs,os degraus
+home.house_rooms,stairs,a escada
 home.house_rooms,chimney,a chaminé
 home.house_rooms,fence,a cerca
 home.tools_repair,paint,a tinta
@@ -1717,7 +1717,7 @@ life.dairy_bakery,boiled egg,o ovo cozido
 life.dairy_bakery,fried egg,o ovo frito
 life.dairy_bakery,whipped cream,o chantili
 life.dairy_bakery,loaf,o pão inteiro
-life.dairy_bakery,crumb,o miolo do pão
+life.dairy_bakery,crumb,a migalha
 life.dairy_bakery,crust,a casca do pão
 life.meat_fish,rice and chicken,o arroz com frango
 life.meat_fish,fish curry,o curry de peixe
@@ -1727,7 +1727,7 @@ life.meat_fish,sausage,a salsicha
 life.meat_fish,fresh meat,a carne fresca
 life.meat_fish,fishing net,a rede de pesca
 life.meat_fish,fishbone,a espinha de peixe
-life.meat_fish,egg,o ovo como ingrediente
+life.meat_fish,egg,o ovo
 life.restaurant,waitress,a garçonete
 life.restaurant,buffet,o bufê
 life.restaurant,fast food,o fast food
@@ -1802,7 +1802,7 @@ life.hobbies,carrom,o carrom
 life.hobbies,ludo,o ludo
 life.hobbies,jigsaw,o quebra-cabeça de peças
 life.hobbies,embroidery,o bordado
-life.hobbies,pottery,a cerâmica artesanal
+life.hobbies,pottery,a cerâmica
 life.hobbies,woodwork,a marcenaria
 life.hobbies,storytelling,a contação de histórias
 life.hobbies,learning languages,aprender idiomas

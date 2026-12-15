@@ -808,3 +808,7 @@ Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 177 strings. Verif
 ## Batch 128 · Review packs/hand chunks (pt deferred)
 
 Reviewed 35 packs/hand chunks and corrected 153 strings. The 15 lang_pt.csv chunks were deferred for re-review as Brazilian Portuguese (pt = pt-BR in lib/l10n/languages.json; pt_PT is the European variant), so no European-Portuguese conversions were applied. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 129 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,956 rows) and corrected 176 strings. pt was reviewed strictly as Brazilian Portuguese per lib/l10n/languages.json. Verified all 71 locales. No native speaker has reviewed these words.

@@ -1285,7 +1285,7 @@ world.workplace_tools,gloves,перчатки
 world.workplace_tools,safety glasses,защитные очки
 world.workplace_tools,uniform,форма
 world.workplace_tools,badge,бейдж
-world.workplace_tools,forklift,погрузчик
+world.workplace_tools,forklift,вилочный погрузчик
 world.workplace_tools,crane,кран
 world.workplace_tools,bulldozer,бульдозер
 world.workplace_tools,wheelbarrow,тачка
@@ -1415,7 +1415,7 @@ world.farm_pets,horse,лошадь
 world.farm_pets,donkey,осел
 world.farm_pets,cow farm,корова
 world.farm_pets,buffalo,буйвол
-world.farm_pets,goat farm,козел
+world.farm_pets,goat farm,коза
 world.farm_pets,sheep farm,овца
 world.farm_pets,rooster,петух
 world.farm_pets,duck,утка
@@ -1428,7 +1428,7 @@ world.farm_pets,kitten,котенок
 world.farm_pets,puppy,щенок
 world.farm_pets,calf,теленок
 world.farm_pets,lamb animal,ягненок
-world.farm_pets,pet food,корм для животных
+world.farm_pets,pet food,корм для домашних животных
 world.farm_pets,pet,домашнее животное
 world.farm_pets,cage,клетка
 world.farm_pets,leash,поводок
@@ -1597,7 +1597,7 @@ life.produce,green chili,зеленый острый перец
 life.spices_grains,oil,растительное масло
 life.spices_grains,salt,соль
 life.spices_grains,black pepper,черный перец
-life.spices_grains,cumin,тмин
+life.spices_grains,cumin,зира
 life.spices_grains,turmeric,куркума
 life.spices_grains,cinnamon,корица
 life.spices_grains,cardamom,кардамон
@@ -1654,7 +1654,7 @@ home.house_rooms,terrace,терраса
 home.house_rooms,porch,крыльцо
 home.house_rooms,courtyard,внутренний двор
 home.house_rooms,pantry,кладовка
-home.house_rooms,stairs,ступени
+home.house_rooms,stairs,лестница
 home.house_rooms,chimney,дымоход
 home.house_rooms,fence,забор
 home.tools_repair,paint,краска
