@@ -1,5 +1,5 @@
 branch,en,ar,mr
-common.ideas,contrast,,विरोधाभास
+common.ideas,contrast,,विरोध
 common.ideas,frontier,,सरहद्द
 common.ideas,mess,,पसारा
 common.ideas,mold,,बुरशी
@@ -78,7 +78,7 @@ home.cooking_tools,griddle,,
 home.cooking_tools,knife sharpener,,सुरीला धार लावण्याचे साधन
 home.cooking_tools,masher,,मॅशर
 home.cooking_tools,mixing bowl,,मिसळण्याचा वाडगा
-home.cooking_tools,non-stick pan,,नॉन-स्टिक कढई
+home.cooking_tools,non-stick pan,,नॉन-स्टिक पॅन
 home.cooking_tools,pizza cutter,,पिझ्झा कापायचे साधन
 home.cooking_tools,serving spoon,,वाढायचा चमचा
 home.cooking_tools,steamer,,वाफेवर शिजवायचे भांडे
@@ -117,7 +117,7 @@ home.electronics,smart speaker,,स्मार्ट स्पीकर
 home.electronics,smart tv,,स्मार्ट टीव्ही
 home.electronics,solar panel,,सौर पॅनेल
 home.electronics,video game,,व्हिडिओ गेम
-home.electronics,voice assistant,,ध्वनी सहाय्यक
+home.electronics,voice assistant,,आवाज सहाय्यक
 home.electronics,wireless mouse,,वायरलेस माऊस
 home.furniture,bean bag,,बीन बॅग
 home.furniture,computer chair,,संगणकाची खुर्ची
@@ -159,7 +159,7 @@ home.house_rooms,stairwell,,जिन्याची जागा
 home.house_rooms,top floor,,सर्वात वरचा मजला
 home.house_rooms,vault,,
 home.kitchen,casserole dish,,कॅसरोल भांडे
-home.kitchen,citrus juicer,,लिंबू पिळण्याचे यंत्र
+home.kitchen,citrus juicer,,लिंबूवर्गीय फळांचा रस काढण्याचे यंत्र
 home.kitchen,coffee grinder,,कॉफी दळण्याचे यंत्र
 home.kitchen,compost bin,,खत तयार करण्याची कुंडी
 home.kitchen,dish rack,,भांड्यांची मांडणी
@@ -176,7 +176,7 @@ home.kitchen,kitchen scale,,स्वयंपाकघरातील तरा
 home.kitchen,kitchen shears,,स्वयंपाकघरातील कात्री
 home.kitchen,kitchen timer,,स्वयंपाकाचे घड्याळ
 home.kitchen,lunch box,,जेवणाचा डबा
-home.kitchen,mandoline,,भाजी कापायची किसणी
+home.kitchen,mandoline,,भाजीचे काप करायचे साधन
 home.kitchen,measuring spoon,,मापाचा चमचा
 home.kitchen,muffin tin,,मफिनचा साचा
 home.kitchen,mug,,
@@ -325,7 +325,7 @@ life.daily_routine,multitask,,एकाच वेळी अनेक काम�
 life.daily_routine,procrastinate,,टाळाटाळ करणे
 life.daily_routine,reset,,पूर्ववत करणे
 life.daily_routine,sanitize,,निर्जंतुकीकरण करणे
-life.daily_routine,unplug,,उपकरणांपासून दूर राहणे
+life.daily_routine,unplug,,प्लग काढणे
 life.dairy_bakery,bread basket,,पावाची टोपली
 life.dairy_bakery,bread roll,,लहान पाव
 life.dairy_bakery,brown bread,,
@@ -337,7 +337,7 @@ life.dairy_bakery,fresh cream,,ताजी मलई
 life.dairy_bakery,pita bread,,पिटा ब्रेड
 life.dairy_bakery,powdered milk,,दुधाची भुकटी
 life.dairy_bakery,sour cream,,आंबट मलई
-life.dairy_bakery,sourdough,,आंबवलेले पीठ
+life.dairy_bakery,sourdough,,आंबवलेल्या पिठाचा पाव
 life.drinks,cardamom tea,,वेलचीचा चहा
 life.drinks,cold water,,थंड पाणी
 life.drinks,drinking water,,पिण्याचे पाणी
@@ -363,7 +363,7 @@ life.feelings,disgust,,किळस
 life.feelings,dread,,धास्ती
 life.feelings,empathy,,समानुभूती
 life.feelings,fury,,तीव्र क्रोध
-life.feelings,gloom,,उदासीनता
+life.feelings,gloom,,उदासी
 life.feelings,grief,,तीव्र दुःख
 life.feelings,grin,,मोठे स्मितहास्य
 life.feelings,groan,,कण्हणे
@@ -392,7 +392,7 @@ life.food_drink,preserve,,टिकवून ठेवणे
 life.greetings_manners,acknowledge,,मान्य करणे
 life.greetings_manners,appreciate,,कौतुक करणे
 life.greetings_manners,commend,,प्रशंसा करणे
-life.greetings_manners,discreet,,संयमी
+life.greetings_manners,discreet,,गुप्तता राखणारा
 life.greetings_manners,excuse,,सबब
 life.greetings_manners,fine,,बरे
 life.greetings_manners,formality,,औपचारिकता
@@ -447,7 +447,7 @@ life.medical,operating room,,शस्त्रक्रिया कक्ष
 life.medical,sanitizer,,सॅनिटायझर
 life.medical,sick leave,,आजारपणाची रजा
 life.medical,side effect,,दुष्परिणाम
-life.medical,test result,,तपासणीचा अहवाल
+life.medical,test result,,तपासणीचा निकाल
 life.personal_care,aftershave,,दाढीनंतरचे लोशन
 life.personal_care,body lotion,,बॉडी लोशन
 life.personal_care,face mask cream,,चेहऱ्याचा लेप
@@ -469,7 +469,7 @@ life.personality,selfishness,,स्वार्थीपणा
 life.personality,stubbornness,,हट्टीपणा
 life.produce,bitter gourd,,कारले
 life.produce,bottle gourd,,
-life.produce,corn on the cob,,भाजलेले कणीस
+life.produce,corn on the cob,,मक्याचे कणीस
 life.produce,curry leaves,,कढीपत्ता
 life.produce,custard apple,,सीताफळ
 life.produce,dragon fruit,,ड्रॅगन फ्रूट
