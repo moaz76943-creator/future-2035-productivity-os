@@ -12,14 +12,14 @@ study.grammar_links,precisely,tiksliai,precīzi,täpselt,nákvæmlega,saktësish
 study.grammar_links,similarly,panašiai,līdzīgi,sarnaselt,á svipaðan hátt,në mënyrë të ngjashme,слично
 study.grammar_links,conversely,atvirkščiai,pretēji,vastupidi,öfugt,përkundrazi,обратно
 study.grammar_links,explicitly,aiškiai,skaidri,selgesõnaliselt,beinlínis,shprehimisht,изрично
-study.grammar_links,accordingly,atitinkamai,attiecīgi,vastavalt,samkvæmt því,prandaj,според тоа
+study.grammar_links,accordingly,atitinkamai,attiecīgi,vastavalt,samkvæmt því,sipas kësaj,според тоа
 study.grammar_links,furthermore,be to,turklāt,veelgi enam,þar að auki,për më tepër,покрај тоа
 study.grammar_links,nonetheless,vis dėlto,tomēr,sellegipoolest,engu að síður,megjithatë,сепак
 study.grammar_links,additionally,papildomai,papildus,lisaks,að auki,përveç kësaj,дополнително
 study.grammar_links,consequently,todėl,līdz ar to,järelikult,þar af leiðandi,rrjedhimisht,следствено
 study.grammar_links,nevertheless,vis dėlto,tomēr,siiski,samt sem áður,megjithatë,сепак
 study.grammar_links,specifically,konkrečiai,konkrēti,täpsemalt,sérstaklega,konkretisht,конкретно
-study.grammar_links,alternatively,arba,alternatīvi,teise võimalusena,að öðrum kosti,në mënyrë alternative,алтернативно
+study.grammar_links,alternatively,kitaip,alternatīvi,teise võimalusena,að öðrum kosti,në mënyrë alternative,алтернативно
 study.grammar_links,as,kai,kamēr,kui,þegar,ndërsa,додека
 study.grammar_links,if,jei,ja,kui,ef,nëse,ако
 study.grammar_links,for,per,uz,jooksul,í,për,за
@@ -32,23 +32,23 @@ study.grammar_links,while,kol,kamēr,samal ajal kui,á meðan,ndërsa,додек
 study.grammar_links,finally,pagaliau,beidzot,lõpuks,loksins,më në fund,конечно
 study.grammar_links,firstly,pirmiausia,pirmkārt,esiteks,í fyrsta lagi,së pari,прво
 study.grammar_links,further,toliau,tālāk,edasi,ennfremur,më tej,понатаму
-study.grammar_links,granted,pripažįstama,atzīts,möönan,viðurkennt,e pranuar,признато
+study.grammar_links,granted,pripažįstama,atzīts,mööndes,viðurkennt,e pranuar,признато
 study.grammar_links,assuming,darant prielaidą,pieņemot,eeldades,að því gefnu,duke supozuar,претпоставувајќи
 study.grammar_links,formerly,anksčiau,agrāk,varem,áður fyrr,më parë,порано
 study.grammar_links,provided,su sąlyga,ar noteikumu,tingimusel,að því tilskildu,me kusht,под услов
-study.grammar_links,whenever,kad tik,kad vien,kunagi,hvenær sem,sa herë që,секогаш кога
-study.grammar_links,eventually,galiausiai,galu galā,lõpuks,að lokum,përfundimisht,евентуално
+study.grammar_links,whenever,kad tik,kad vien,millal iganes,hvenær sem,sa herë që,секогаш кога
+study.grammar_links,eventually,galiausiai,galu galā,lõpuks,að lokum,përfundimisht,на крајот
 study.grammar_links,previously,anksčiau,iepriekš,varem,áður,më parë,претходно
 study.grammar_links,thereafter,po to,pēc tam,pärast seda,eftir það,pas kësaj,потоа
 study.grammar_links,ultimately,galiausiai,galu galā,lõppkokkuvõttes,að lokum,në fund,на крајот
 study.grammar_links,incidentally,beje,starp citu,muide,í framhjáhlaupi,meqë ra fjala,патем
 study.grammar_links,subsequently,vėliau,vēlāk,seejärel,í kjölfarið,më pas,потоа
 study.calendar,era,era,laikmets,ajastu,tímabil,epokë,ера
-study.calendar,eve,išvakarės,priekšvakars,eelõhtu,aðfangadagur,natë e vigjiljes,пред ден
+study.calendar,eve,išvakarės,priekšvakars,eelõhtu,dagurinn fyrir,natë e vigjiljes,пред ден
 study.calendar,epoch,epocha,laikmets,ajastu,tímabil,epokë,епоха
 study.calendar,annual,metinis,ikgadējs,iga-aastane,árlegur,vjetor,годишен
 study.calendar,midday,vidurdienis,pusdiena,keskpäev,hádegi,mesditë,пладне
-study.calendar,equinox,lygiadienis,ekvinokcija,pööripäev,jafndægur,ekuinoks,рамноденица
+study.calendar,equinox,lygiadienis,ekvinokcija,võrdpäevsus,jafndægur,ekuinoks,рамноденица
 study.calendar,monsoon,musonas,musons,mussoon,monsún,musoni,монсун
 study.calendar,overdue,pavėluotas,nokavēts,üle tähtaja,í vanskilum,me vonesë,задоцнет
 study.calendar,quarter,ketvirtis,ceturksnis,veerand,fjórðungur,çerek,четвртина
@@ -67,7 +67,7 @@ study.calendar,nightfall,sutemos,krēslas iestāšanās,õhtu saabumine,næturfa
 study.calendar,perennial,daugiametis,daudzgadīgs,püsik,fjölær,shumëvjeçar,повеќегодишен
 study.calendar,preceding,ankstesnis,iepriekšējais,eelnev,fyrri,paraardhës,претходен
 study.calendar,quarterly,kas ketvirtį,reizi ceturksnī,kord kvartalis,ársfjórðungslega,tremujor,тримесечен
-study.calendar,timeframe,laikotarpis,laika posms,ajavahemik,tímaramma,afat kohor,временски рок
+study.calendar,timeframe,laikotarpis,laika posms,ajavahemik,tímaramma,afat kohor,временска рамка
 study.calendar,transient,laikinas,pārejošs,mööduv,skammvinnur,kalimtar,минлив
 study.calendar,trimester,trimestras,trimestris,trimester,þriðjungur,tremujor,тримесечје
 study.calendar,centennial,šimtmečio,simtgadīgs,sajandi,aldarafmæli,njëqindvjetor,стогодишен
@@ -97,13 +97,13 @@ study.numbers_time,quarter,ketvirtis,ceturksnis,veerand,fjórðungur,çerek,че
 study.numbers_time,biannual,kas pusmetį,reizi pusgadā,kaks korda aastas,tvisvar á ári,dy herë në vit,двапати годишно
 study.numbers_time,duration,trukmė,ilgums,kestus,lengd,kohëzgjatje,траење
 study.numbers_time,forecast,prognozė,prognoze,prognoos,spá,parashikim,прогноза
-study.numbers_time,imminent,neišvengiamas,nenovēršams,peatne,yfirvofandi,i afërt,неизбежен
+study.numbers_time,imminent,artėjantis,drīz gaidāms,peatne,yfirvofandi,i afërt,претстоен
 study.numbers_time,interval,intervalas,intervāls,intervall,bil,interval,интервал
 study.numbers_time,punctual,punktualus,punktuāls,täpne,stundvís,i përpiktë,точен
 study.numbers_time,semester,semestras,semestris,semester,misseri,semestër,семестар
-study.numbers_time,sporadic,atsitiktinis,sporādisks,juhuslik,stopull,sporadik,спорадичен
+study.numbers_time,sporadic,sporadiškas,sporādisks,sporaadiline,stopull,sporadik,спорадичен
 study.numbers_time,timeless,nesenstantis,mūžīgs,ajatu,tímalaus,i përjetshëm,вечен
-study.numbers_time,timeline,laiko juosta,laika līnija,ajajoon,tímalína,vijë kohore,временска линија
+study.numbers_time,timeline,laiko ašis,laika līnija,ajajoon,tímalína,vijë kohore,временска линија
 study.numbers_time,timezone,laiko juosta,laika josla,ajavöönd,tímabelti,zonë kohore,временска зона
 study.numbers_time,milestone,gairė,atskaites punkts,verstapost,áfangi,moment historik,пресвртница
 study.numbers_time,quarterly,kas ketvirtį,reizi ceturksnī,kord kvartalis,ársfjórðungslega,tremujor,тримесечен
@@ -118,10 +118,10 @@ study.numbers_time,turnaround,įvykdymo laikas,izpildes laiks,täitmisaeg,afgrei
 study.numbers_time,consecutive,iš eilės,pēc kārtas,järjestikune,samfelldur,i njëpasnjëshëm,последователен
 study.numbers_time,preliminary,preliminarus,provizorisks,esialgne,bráðabirgða,paraprak,прелиминарен
 study.numbers_time,provisional,laikinas,pagaidu,ajutine,bráðabirgða,i përkohshëm,привремен
-study.numbers_time,punctuality,punktualumas,punktualitāte,täpsus,stundvísi,përpikmëri,точност
+study.numbers_time,punctuality,punktualumas,punktualitāte,punktuaalsus,stundvísi,përpikmëri,точност
 study.numbers_time,synchronous,sinchroninis,sinhrons,sünkroonne,samstilltur,sinkron,синхрон
 study.numbers_time,asynchronous,asinchroninis,asinhrons,asünkroonne,ósamstilltur,asinkron,асинхрон
-study.numbers_time,intermittent,protarpinis,periodisks,katkendlik,með hléum,me ndërprerje,повремен
+study.numbers_time,intermittent,protarpinis,ar pārtraukumiem,katkendlik,með hléum,me ndërprerje,повремен
 study.numbers_time,epoch,epocha,laikmets,ajastu,tímabil,epokë,епоха
 study.numbers_time,era,era,laikmets,ajastu,tímabil,epokë,ера
 life.restaurant,bland,neskanus,bezgaršīgs,maitsetu,bragðdaufur,pa shije,бесвкусен
