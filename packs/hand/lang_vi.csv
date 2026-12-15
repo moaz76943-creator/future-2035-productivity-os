@@ -16,7 +16,7 @@ home.furniture,coffee table,bàn trà
 home.furniture,mirror,cái gương
 home.furniture,carpet,tấm thảm
 home.furniture,curtain,rèm cửa
-home.furniture,cushion,gối ôm
+home.furniture,cushion,gối tựa
 home.furniture,bench,ghế dài
 home.furniture,cupboard,tủ bếp
 home.furniture,crib,cái nôi
@@ -133,7 +133,7 @@ home.cooking_tools,tongs,cái kẹp gắp
 home.cooking_tools,peeler,dụng cụ gọt vỏ
 home.cooking_tools,baking tray,khay nướng
 home.cooking_tools,lid,cái nắp
-home.cooking_tools,mortar and pestle,cối giã
+home.cooking_tools,mortar and pestle,bộ cối và chày
 home.cooking_tools,oven mitt,găng tay lò nướng
 home.cooking_tools,blender,máy xay sinh tố
 home.cooking_tools,strainer,cái rây nhỏ
@@ -148,11 +148,11 @@ home.doors_windows,hinge,bản lề
 home.doors_windows,gate,cổng
 home.doors_windows,glass,kính
 home.doors_windows,curtain rod,thanh treo rèm
-home.doors_windows,shutter,cánh cửa sổ
-home.doors_windows,doorway,ngưỡng cửa
+home.doors_windows,shutter,cửa chớp
+home.doors_windows,doorway,ô cửa
 home.doors_windows,frame,khung cửa
 home.doors_windows,screen door,cửa lưới
-home.doors_windows,blinds,rèm cuốn
+home.doors_windows,blinds,rèm sáo
 home.doors_windows,peephole,mắt thần
 home.doors_windows,latch,chốt cửa
 home.doors_windows,knock,gõ cửa
@@ -208,7 +208,7 @@ life.dairy_bakery,cream,kem tươi
 life.dairy_bakery,cake,bánh ngọt
 life.dairy_bakery,biscuit,bánh quy
 life.dairy_bakery,toast,bánh mì nướng
-life.dairy_bakery,bun,bánh bao ngọt
+life.dairy_bakery,bun,bánh mì ngọt
 life.dairy_bakery,croissant,bánh sừng bò
 life.dairy_bakery,flour,bột mì
 life.dairy_bakery,dough,bột nhào
@@ -227,7 +227,7 @@ life.dairy_bakery,baked,nướng
 life.meat_fish,chicken,thịt gà
 life.meat_fish,beef,thịt bò
 life.meat_fish,lamb,thịt cừu non
-life.meat_fish,mutton,thịt dê
+life.meat_fish,mutton,thịt cừu
 life.meat_fish,fish,con cá
 life.meat_fish,shrimp,con tôm
 life.meat_fish,tuna,cá ngừ
@@ -278,7 +278,7 @@ life.cooking_methods,fry,chiên
 life.cooking_methods,bake,nướng lò
 life.cooking_methods,grill,nướng vỉ
 life.cooking_methods,steam,hấp
-life.cooking_methods,roast,xào
+life.cooking_methods,roast,quay
 life.cooking_methods,stir,khuấy
 life.cooking_methods,chop,băm
 life.cooking_methods,slice,thái lát
@@ -440,7 +440,7 @@ life.shopping,expensive,đắt
 life.shopping,cheap,rẻ
 life.shopping,size,kích cỡ
 life.shopping,fit,vừa vặn
-life.shopping,bag,túi xách
+life.shopping,bag,cái túi
 life.shopping,shopping list,danh sách mua sắm
 life.shopping,open,đang mở cửa
 life.shopping,closed,đã đóng cửa
@@ -449,7 +449,7 @@ life.hobbies,drawing,vẽ
 life.hobbies,painting,hội họa
 life.hobbies,photography,nhiếp ảnh
 life.hobbies,gardening,làm vườn
-life.hobbies,cooking,sở thích nấu ăn
+life.hobbies,cooking,nấu ăn
 life.hobbies,fishing,câu cá
 life.hobbies,hiking,đi bộ đường dài
 life.hobbies,cycling,đạp xe
@@ -526,7 +526,7 @@ life.senses,hear,nghe
 life.senses,feel,cảm nhận
 life.senses,loud noise,tiếng ồn lớn
 life.senses,silence,sự im lặng
-life.senses,sweet taste,vị ngọt đường
+life.senses,sweet taste,vị ngọt
 life.senses,bitter,đắng
 life.senses,salty,mặn
 life.senses,sour taste,vị chua
@@ -639,7 +639,7 @@ study.computing,delete,xóa bỏ
 study.phone_comm,phone call,cuộc gọi điện thoại
 study.phone_comm,message,tin nhắn
 study.phone_comm,text message,tin nhắn văn bản
-study.phone_comm,contact,danh bạ liên lạc
+study.phone_comm,contact,người liên hệ
 study.phone_comm,phone number,số điện thoại
 study.phone_comm,signal,tín hiệu
 study.phone_comm,voicemail,hộp thư thoại
@@ -712,7 +712,7 @@ study.prepositions,through,xuyên qua
 study.prepositions,towards,hướng về
 study.prepositions,around,xung quanh
 study.verbs_motion,go,đi
-study.verbs_motion,come,đến nơi
+study.verbs_motion,come,đến
 study.verbs_motion,walk,đi bộ
 study.verbs_motion,run,chạy
 study.verbs_motion,jump,nhảy
@@ -726,7 +726,7 @@ study.verbs_motion,stop,dừng lại
 study.verbs_motion,follow,đi theo
 study.verbs_motion,go across,đi ngang qua
 study.verbs_motion,fall,ngã
-study.verbs_motion,rise,nâng lên
+study.verbs_motion,rise,đi lên
 study.verbs_motion,move,di chuyển
 study.verbs_motion,travel,đi du hành
 study.verbs_motion,fly,bay
@@ -761,7 +761,7 @@ study.verbs_mind,notice,để ý
 study.verbs_mind,realize,nhận ra
 study.verbs_mind,consider,cân nhắc
 study.business,company,công ty
-study.business,manager,quản lý
+study.business,manager,người quản lý
 study.business,employee,nhân viên
 study.business,salary,tiền lương
 study.business,contract,hợp đồng
@@ -773,7 +773,7 @@ study.business,meeting room,phòng họp
 study.business,project,dự án
 study.business,deadline,hạn chót
 study.business,budget,ngân sách
-study.business,client,thân chủ
+study.business,client,khách hàng
 study.business,partner,đối tác
 study.business,market,thị trường
 study.business,product,sản phẩm
@@ -795,7 +795,7 @@ study.documents,envelope,phong bì
 study.documents,stamp,con tem
 study.documents,copy,bản sao
 study.documents,original,bản gốc
-study.documents,application form,đơn xin
+study.documents,application form,mẫu đơn đăng ký
 study.documents,address,địa chỉ
 study.documents,year of birth,năm sinh
 study.documents,name,tên
@@ -850,7 +850,7 @@ study.language_learning,mistake,lỗi sai
 study.language_learning,correct,sửa lỗi
 study.language_learning,practice,luyện tập
 study.language_learning,lesson,bài học
-study.language_learning,accent,giọng điệu
+study.language_learning,accent,giọng
 study.language_learning,native speaker,người bản ngữ
 study.language_learning,fluent,lưu loát
 study.language_learning,beginner,người mới học
@@ -869,8 +869,8 @@ study.exams_study,timetable,thời khóa biểu
 study.exams_study,schedule,lịch trình
 study.exams_study,revision,ôn lại
 study.exams_study,score,số điểm
-study.exams_study,diploma,bằng cao đẳng
-study.exams_study,degree,bằng đại học
+study.exams_study,diploma,bằng tốt nghiệp
+study.exams_study,degree,học vị
 study.exams_study,scholarship,học bổng
 study.exams_study,semester,học kỳ
 study.exams_study,lecture,bài giảng
@@ -884,7 +884,7 @@ study.exams_study,concentrate,tập trung tư tưởng
 study.quantities,a lot,rất nhiều
 study.quantities,a little,một chút
 study.quantities,many,nhiều
-study.quantities,few,vài
+study.quantities,few,ít
 study.quantities,some,một số
 study.quantities,all,tất cả
 study.quantities,none,không có gì
@@ -985,7 +985,7 @@ world.water_sea,bay,vịnh
 world.water_sea,harbor,bến cảng
 world.water_sea,boat,chiếc thuyền
 world.water_sea,ship,con tàu
-world.water_sea,sail,chèo thuyền buồm
+world.water_sea,sail,đi thuyền buồm
 world.water_sea,anchor,mỏ neo
 world.water_sea,lighthouse,ngọn hải đăng
 world.water_sea,shell,vỏ sò
@@ -1090,7 +1090,7 @@ world.space,rocket,tên lửa
 world.space,astronaut,phi hành gia
 world.space,telescope,kính viễn vọng
 world.space,orbit,quỹ đạo
-world.space,eclipse,nhật thực
+world.space,eclipse,thiên thực
 world.space,universe,vũ trụ
 world.space,satellite,vệ tinh
 world.space,space,không gian
@@ -1119,7 +1119,7 @@ world.environment,reuse,tái sử dụng
 world.environment,green,xanh
 world.environment,wildlife,động vật hoang dã
 world.environment,natural resources,tài nguyên thiên nhiên
-world.environment,planet earth,hành tinh xanh
+world.environment,planet earth,hành tinh Trái Đất
 world.environment,temperature rise,nhiệt độ tăng
 world.environment,garbage,rác thải
 world.buildings_places,house,ngôi nhà
@@ -1139,7 +1139,7 @@ world.buildings_places,stadium,sân vận động
 world.buildings_places,factory,nhà máy
 world.buildings_places,bakery,lò bánh mì
 world.buildings_places,pharmacy,nhà thuốc
-world.buildings_places,university,trường đại học lớn
+world.buildings_places,university,trường đại học
 world.buildings_places,bridge,cây cầu
 world.buildings_places,tower,tòa tháp
 world.buildings_places,castle,lâu đài
@@ -1207,7 +1207,7 @@ world.hotel_tourism,souvenir,quà lưu niệm
 world.hotel_tourism,postcard,bưu thiếp
 world.hotel_tourism,sightseeing,ngắm cảnh
 world.hotel_tourism,camera,máy chụp hình
-world.hotel_tourism,map,bản đồ thành phố
+world.hotel_tourism,map,bản đồ
 world.hotel_tourism,vacation,kỳ nghỉ
 world.hotel_tourism,check out,trả phòng
 world.hotel_tourism,room for one,phòng đơn
@@ -1243,12 +1243,12 @@ world.sports_fitness,sweat,mồ hôi
 world.sports_fitness,warm up,khởi động
 world.sports_fitness,fit,cân đối
 world.professions,doctor,bác sĩ
-world.professions,teacher,nghề giáo viên
+world.professions,teacher,giáo viên
 world.professions,engineer,kỹ sư
 world.professions,farmer,người nông dân
 world.professions,driver,tài xế
 world.professions,pilot,phi công lái máy bay
-world.professions,nurse,nghề y tá
+world.professions,nurse,y tá
 world.professions,lawyer,luật sư
 world.professions,judge,thẩm phán
 world.professions,police officer,cảnh sát viên
@@ -1333,14 +1333,14 @@ world.directions,beside,kế bên
 world.directions,middle,ở giữa
 world.directions,where is,ở đâu
 world.directions,distance,khoảng cách
-world.directions,address,vị trí
+world.directions,address,địa chỉ
 world.directions,road sign,biển báo đường
 world.directions,map reading,xem bản đồ
 world.directions,lost way,lạc đường
 world.directions,route,tuyến đường
 world.shapes_sizes,round,hình tròn
 world.shapes_sizes,square shape,hình vuông vức
-world.shapes_sizes,triangle shape,hình tam giác đều
+world.shapes_sizes,triangle shape,hình tam giác
 world.shapes_sizes,oval,hình bầu dục
 world.shapes_sizes,star shape,hình ngôi sao
 world.shapes_sizes,straight line,đường kẻ thẳng
@@ -1423,7 +1423,7 @@ world.farm_pets,goose,con ngỗng
 world.farm_pets,pigeon,chim bồ câu
 world.farm_pets,parrot,con vẹt
 world.farm_pets,fish pet,cá cảnh
-world.farm_pets,hamster,chuột đồng hamster
+world.farm_pets,hamster,chuột hamster
 world.farm_pets,kitten,mèo con
 world.farm_pets,puppy,chó con
 world.farm_pets,calf,bê con
@@ -1456,7 +1456,7 @@ world.birds_insects,wing,cánh chim
 world.birds_insects,nest,cái tổ
 world.birds_insects,feather,lông vũ
 world.birds_insects,beehive,tổ ong
-world.sea_life,fish,các loài cá
+world.sea_life,fish,cá
 world.sea_life,whale,cá voi
 world.sea_life,dolphin,cá heo
 world.sea_life,shark,cá mập
@@ -1498,7 +1498,7 @@ life.relationships,man,người đàn ông
 life.relationships,woman,người phụ nữ
 life.relationships,boy,cậu bé
 life.relationships,girl,cô bé
-life.relationships,baby,em bé sơ sinh
+life.relationships,baby,em bé
 life.relationships,child,đứa trẻ
 life.relationships,adult,người lớn
 life.relationships,elder,người cao tuổi
@@ -1517,7 +1517,7 @@ life.relationships,pair of friends,đôi bạn
 study.verbs_daily,give,cho
 study.verbs_daily,take,lấy
 study.verbs_daily,make,làm ra
-study.verbs_daily,say,nói rằng
+study.verbs_daily,say,nói
 study.verbs_daily,tell,kể
 study.verbs_daily,sit,ngồi
 study.verbs_daily,stand,đứng
@@ -1536,7 +1536,7 @@ study.verbs_daily,break,làm vỡ
 study.verbs_daily,fix,sửa
 study.verbs_daily,cut,cắt
 study.verbs_daily,wash,rửa
-study.verbs_daily,cook meal,nấu bữa
+study.verbs_daily,cook meal,nấu bữa ăn
 study.verbs_daily,eat,ăn
 study.verbs_daily,drink,uống
 study.verbs_daily,sleep,ngủ
@@ -1544,7 +1544,7 @@ study.verbs_daily,wake up,thức dậy
 study.verbs_daily,wear,mặc
 study.verbs_daily,open,mở
 study.verbs_daily,close,đóng
-study.verbs_daily,buy,mua sắm
+study.verbs_daily,buy,mua
 study.verbs_daily,pay for,trả tiền
 study.verbs_daily,meet,gặp gỡ
 study.verbs_daily,visit,thăm viếng
@@ -1584,7 +1584,7 @@ life.produce,eggplant,cà tím
 life.produce,cauliflower,súp lơ
 life.produce,cabbage,bắp cải
 life.produce,peas,đậu Hà Lan
-life.produce,beans,đậu que
+life.produce,beans,đậu
 life.produce,okra,đậu bắp
 life.produce,radish,củ cải
 life.produce,beetroot,củ dền
@@ -1606,19 +1606,19 @@ life.spices_grains,vinegar,giấm
 life.spices_grains,lentils,đậu lăng
 life.spices_grains,chickpeas,đậu gà
 life.spices_grains,oats,yến mạch
-life.spices_grains,semolina,bột báng
+life.spices_grains,semolina,bột semolina
 life.spices_grains,yeast,men nở
 life.spices_grains,baking powder,bột nở
 life.spices_grains,sesame,mè
 life.spices_grains,saffron spice,nhụy hoa nghệ tây
 life.spices_grains,ginger root,gừng
 life.spices_grains,garlic clove,tép tỏi
-life.spices_grains,cooking oil,dầu tinh luyện
+life.spices_grains,cooking oil,dầu nấu ăn
 life.clothing,shirt,áo sơ mi
 life.clothing,trousers,quần dài
 life.clothing,dress,chiếc váy liền
 life.clothing,skirt,chân váy
-life.clothing,coat,áo khoác dài
+life.clothing,coat,áo khoác
 life.clothing,sweater,áo len
 life.clothing,belt,thắt lưng
 life.clothing,socks,đôi tất
@@ -1636,9 +1636,9 @@ life.clothing,headscarf,khăn trùm đầu
 life.clothing,turban,khăn quấn đầu
 life.clothing,cap,mũ lưỡi trai
 life.clothing,raincoat,áo mưa
-life.clothing,gloves clothing,găng tay mùa đông
+life.clothing,gloves clothing,găng tay
 life.clothing,umbrella,cái ô
-life.clothing,uniform clothing,đồng phục làm việc
+life.clothing,uniform clothing,đồng phục
 home.furniture,sofa bed,ghế sofa giường
 home.furniture,bunk bed,giường tầng
 home.furniture,dressing table,bàn trang điểm
@@ -1701,7 +1701,7 @@ life.drinks,sugar in tea,đường trong trà
 life.drinks,black tea,trà đen
 life.drinks,spiced tea,trà gia vị
 life.drinks,sweet drink,đồ uống ngọt
-life.drinks,sip,ngụm nhỏ
+life.drinks,sip,ngụm
 life.drinks,quench thirst,giải khát
 life.drinks,pour water,rót nước
 life.drinks,boiled water,nước đun sôi
@@ -1712,7 +1712,7 @@ life.dairy_bakery,paratha,bánh paratha
 life.dairy_bakery,sandwich,bánh sandwich
 life.dairy_bakery,pizza,bánh pizza
 life.dairy_bakery,cereal,ngũ cốc ăn sáng
-life.dairy_bakery,omelette,trứng ốp la
+life.dairy_bakery,omelette,trứng tráng
 life.dairy_bakery,boiled egg,trứng luộc
 life.dairy_bakery,fried egg,trứng chiên
 life.dairy_bakery,whipped cream,kem đánh bông
@@ -1722,7 +1722,7 @@ life.dairy_bakery,crust,vỏ bánh mì
 life.meat_fish,rice and chicken,cơm gà
 life.meat_fish,fish curry,cá nấu cà ri
 life.meat_fish,chicken breast,ức gà
-life.meat_fish,goat meat,thịt dê hầm
+life.meat_fish,goat meat,thịt dê
 life.meat_fish,sausage,xúc xích
 life.meat_fish,fresh meat,thịt tươi sống
 life.meat_fish,fishing net,lưới đánh cá
@@ -1773,13 +1773,13 @@ life.medical,ointment,thuốc mỡ
 life.medical,wheelchair,xe lăn
 life.medical,crutches,cái nạng
 life.medical,health,sức khỏe
-life.medical,rest,thời gian nghỉ
+life.medical,rest,nghỉ ngơi
 life.shopping,bargain,mặc cả
 life.shopping,sale,đợt khuyến mãi
 life.shopping,brand,thương hiệu
 life.shopping,label,nhãn mác
-life.shopping,fresh,mới tinh
-life.shopping,packet,gói hàng nhỏ
+life.shopping,fresh,tươi mới
+life.shopping,packet,gói hàng
 life.shopping,weigh,cân đo
 life.shopping,scale shop,cái cân cửa hàng
 life.shopping,try on,mặc thử
@@ -1791,8 +1791,8 @@ life.shopping,delivery,giao hàng
 life.shopping,order online,đặt hàng trực tuyến
 life.shopping,shopping mall,trung tâm thương mại
 life.shopping,grocery store,cửa hàng tạp hóa
-life.hobbies,reading books,thú đọc sách
-life.hobbies,painting pictures,hội họa nghiệp dư
+life.hobbies,reading books,đọc sách
+life.hobbies,painting pictures,vẽ tranh
 life.hobbies,taking photos,chụp ảnh
 life.hobbies,growing plants,trồng cây
 life.hobbies,bird watching,ngắm chim
@@ -1805,6 +1805,6 @@ life.hobbies,embroidery,thêu
 life.hobbies,pottery,làm đồ gốm
 life.hobbies,woodwork,nghề mộc
 life.hobbies,storytelling,kể chuyện
-life.hobbies,learning languages,học ngoại ngữ
-life.hobbies,memorizing,luyện học thuộc
+life.hobbies,learning languages,học ngôn ngữ
+life.hobbies,memorizing,học thuộc
 life.hobbies,exploring,khám phá
