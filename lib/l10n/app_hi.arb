@@ -560,7 +560,7 @@
   "a11yColor": "रंग {index}",
   "analyticsRangeLabel": "समय अवधि",
   "analyticsRefresh": "रीफ़्रेश करें",
-  "analyticsOnTimeDetail": "समय पर पूरे हुए: {total} में से {done} कार्य",
+  "analyticsOnTimeDetail": "{total} देय कार्यों में से {done} समय पर पूरे हुए",
   "analyticsProjectTasks": "{total} में से {done} कार्य पूरे",
   "analyticsNoProjects": "कोई सक्रिय प्रोजेक्ट नहीं",
   "analyticsNoFocus": "इस अवधि में कोई फ़ोकस सेशन नहीं",

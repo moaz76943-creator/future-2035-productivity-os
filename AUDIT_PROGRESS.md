@@ -526,3 +526,11 @@ uz and vi, and chunk 5 for af, ar, az, be, bg, bn, bs, ca and cs. Corrected
 159 strings, including the same consent and data-scope drift as batch 65 and
 mature-card and future-workspace mistranslations. Verified all 71 locales.
 ARB meaning review is at 353 of 888.
+
+## Batch 67 · Clarify due dates and card creation in chunk 5 locales
+
+Reviewed chunk 5 for da, de, el, es, et, eu, fa, fi, fil, fr, gl, gu, hi, hr,
+hu, hy, id, is, it, ja, ka, kk, kn, ko and ky. Corrected 14 strings: due
+wording in Spanish, Hindi and Persian, created-versus-completed in Filipino,
+workdays in Japanese, and the Q:/A: card pattern in Spanish. Verified all 71
+locales. ARB meaning review is at 378 of 888.
