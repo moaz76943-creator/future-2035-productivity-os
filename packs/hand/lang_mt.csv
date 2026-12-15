@@ -95,7 +95,7 @@ home.electronics,speaker,
 home.electronics,display,
 home.electronics,flash drive,
 home.electronics,smart watch,
-home.bedding_laundry,pillow,whisk
+home.bedding_laundry,pillow,mħadda
 home.bedding_laundry,blanket,kutra
 home.bedding_laundry,bed sheet,
 home.bedding_laundry,mattress,
@@ -177,7 +177,7 @@ home.decor_light,bright,
 home.decor_light,dim,
 life.drinks,water,ilma
 life.drinks,juice,
-life.drinks,tea,te
+life.drinks,tea,tè
 life.drinks,coffee,kafè
 life.drinks,milk,ħalib
 life.drinks,lemonade,
@@ -224,7 +224,7 @@ life.dairy_bakery,sliced bread,
 life.dairy_bakery,whole wheat bread,
 life.dairy_bakery,egg,bajda
 life.dairy_bakery,baked,
-life.meat_fish,chicken,tiġieġa
+life.meat_fish,chicken,tiġieġ
 life.meat_fish,beef,
 life.meat_fish,lamb,
 life.meat_fish,mutton,
@@ -286,7 +286,7 @@ life.cooking_methods,peel,
 life.cooking_methods,mix,
 life.cooking_methods,knead,
 life.cooking_methods,pour,
-life.cooking_methods,season,staġun
+life.cooking_methods,season,ħawwar
 life.cooking_methods,wash vegetables,
 life.cooking_methods,cook,
 life.cooking_methods,heat,
@@ -305,14 +305,14 @@ life.restaurant,table for two,
 life.restaurant,order,
 life.restaurant,breakfast,kolazzjon
 life.restaurant,lunch,ikla ta' nofsinhar
-life.restaurant,dinner,ikla
+life.restaurant,dinner,ikla ta' filgħaxija
 life.restaurant,starter,
 life.restaurant,main course,
 life.restaurant,tip,
 life.restaurant,napkin,
 life.restaurant,plate,platt
-life.restaurant,fork,driela
-life.restaurant,spoon,lembut
+life.restaurant,fork,furketta
+life.restaurant,spoon,mgħarfa
 life.restaurant,knife,sikkina
 life.restaurant,cup,kikkra
 life.restaurant,bowl,skutella
@@ -378,7 +378,7 @@ life.personality,patient,
 life.personality,polite,edukat
 life.personality,generous,ġeneruż
 life.personality,funny,
-life.personality,smart,ħabrieki
+life.personality,smart,intelliġenti
 life.personality,shy,
 life.personality,lazy,għażżien
 life.personality,hardworking,
@@ -414,7 +414,7 @@ life.relationships,twin,
 life.relationships,husband,raġel
 life.relationships,wife,mara
 life.relationships,in-laws,
-life.relationships,stranger,barrani
+life.relationships,stranger,persuna mhux magħrufa
 life.relationships,community,
 life.relationships,trust,
 life.relationships,help,għajnuna
@@ -497,7 +497,7 @@ life.appearance,short,
 life.appearance,thin,irqiq
 life.appearance,strong,
 life.appearance,young,żagħżugħ
-life.appearance,old,xjuħ
+life.appearance,old,xiħ
 life.appearance,beautiful,sabiħ
 life.appearance,handsome,
 life.appearance,neat,
@@ -670,7 +670,7 @@ study.adverbs,now,issa
 study.adverbs,soon,dalwaqt
 study.adverbs,already,
 study.adverbs,yet,
-study.adverbs,again,terġa'
+study.adverbs,again,mill-ġdid
 study.adverbs,together,flimkien
 study.adverbs,quickly,malajr
 study.adverbs,slowly,bil-mod
@@ -722,7 +722,7 @@ study.verbs_motion,leave,
 study.verbs_motion,arrive,wasal
 study.verbs_motion,return,irritorna
 study.verbs_motion,turn,
-study.verbs_motion,stop,waqqaf
+study.verbs_motion,stop,waqaf
 study.verbs_motion,follow,
 study.verbs_motion,go across,
 study.verbs_motion,fall,waqa'
@@ -863,7 +863,7 @@ study.exams_study,grade,marka
 study.exams_study,pass,
 study.exams_study,fail,
 study.exams_study,homework,xogħol tad-dar
-study.exams_study,notebook,ktieb tal-iskola
+study.exams_study,notebook,pitazz
 study.exams_study,textbook,
 study.exams_study,timetable,
 study.exams_study,schedule,
@@ -1175,7 +1175,7 @@ world.airport,flight,titjira
 world.airport,ticket,biljett
 world.airport,boarding pass,
 world.airport,luggage,
-world.airport,suitcase,bagalja
+world.airport,suitcase,valiġġa
 world.airport,passport control,
 world.airport,customs,
 world.airport,gate,
@@ -1252,7 +1252,7 @@ world.professions,nurse,
 world.professions,lawyer,avukat
 world.professions,judge,imħallef
 world.professions,police officer,pulizija
-world.professions,firefighter,bumbardier
+world.professions,firefighter,pompier
 world.professions,baker,furnar
 world.professions,tailor,ħajjat
 world.professions,carpenter,
@@ -1381,7 +1381,7 @@ world.materials,paper material,
 world.materials,cardboard,
 world.materials,stone,ġebla
 world.materials,brick,briks
-world.materials,cement,ċimenti
+world.materials,cement,siment
 world.materials,clay,tafal
 world.materials,concrete,
 world.materials,marble,irħam
@@ -1438,7 +1438,7 @@ world.birds_insects,owl,kokka
 world.birds_insects,sparrow,
 world.birds_insects,crow,għorrab
 world.birds_insects,falcon,
-world.birds_insects,peacock,pawm
+world.birds_insects,peacock,pagun
 world.birds_insects,swan,
 world.birds_insects,ostrich,
 world.birds_insects,penguin,
@@ -1492,13 +1492,13 @@ life.body_health,lung,pulmun
 life.body_health,kidney,kilwa
 life.body_health,spine,
 life.body_health,vein,
-life.body_health,tear,dmugħ
+life.body_health,tear,demgħa
 life.body_health,voice,leħen
 life.relationships,man,
 life.relationships,woman,
 life.relationships,boy,tifel
 life.relationships,girl,tifla
-life.relationships,baby,trabi
+life.relationships,baby,tarbija
 life.relationships,child,tfal
 life.relationships,adult,
 life.relationships,elder,
@@ -1541,7 +1541,7 @@ study.verbs_daily,eat,kul
 study.verbs_daily,drink,ixrob
 study.verbs_daily,sleep,orqod
 study.verbs_daily,wake up,
-study.verbs_daily,wear,libes
+study.verbs_daily,wear,ilbes
 study.verbs_daily,open,
 study.verbs_daily,close,agħlaq
 study.verbs_daily,buy,

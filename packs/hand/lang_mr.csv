@@ -18,23 +18,23 @@ home.furniture,carpet,गालिचा
 home.furniture,curtain,पडदा
 home.furniture,cushion,उशी
 home.furniture,bench,बाक
-home.furniture,cupboard,स्वयंपाकघरातील कपाट
+home.furniture,cupboard,कपाट
 home.furniture,crib,पाळणा
-home.furniture,hanger,कपडे अडकवण्याची खुंटी
-home.furniture,shoe rack,चपलांचे स्टँड
-home.furniture,nightstand,कोपऱ्यातील टेबल
+home.furniture,hanger,कपड्यांचा हँगर
+home.furniture,shoe rack,पादत्राणांचे स्टँड
+home.furniture,nightstand,पलंगाशेजारचे टेबल
 home.house_rooms,living room,बैठकीची खोली
 home.house_rooms,bedroom,झोपण्याची खोली
 home.house_rooms,kitchen,स्वयंपाकघर
 home.house_rooms,bathroom,स्नानगृह
 home.house_rooms,toilet,शौचालय
 home.house_rooms,hall,सभागृह
-home.house_rooms,balcony,गच्ची
-home.house_rooms,garage,वाहनतळ
+home.house_rooms,balcony,सज्जा
+home.house_rooms,garage,गॅरेज
 home.house_rooms,attic,माळा
 home.house_rooms,basement,तळघर
 home.house_rooms,roof,छप्पर
-home.house_rooms,corridor,पडवी
+home.house_rooms,corridor,मार्गिका
 home.house_rooms,staircase,जिना
 home.house_rooms,yard,अंगण
 home.house_rooms,garden,बाग
@@ -46,7 +46,7 @@ home.house_rooms,entrance,प्रवेशद्वार
 home.house_rooms,ceiling,छत
 home.house_rooms,floor,जमीन
 home.house_rooms,wall,भिंत
-home.house_rooms,window sill,खिडकीची चौकट
+home.house_rooms,window sill,खिडकीचा कट्टा
 home.tools_repair,hammer,हातोडा
 home.tools_repair,screwdriver,स्क्रू ड्रायव्हर
 home.tools_repair,wrench,पाना
@@ -61,9 +61,9 @@ home.tools_repair,ladder,शिडी
 home.tools_repair,toolbox,अवजारांची पेटी
 home.tools_repair,tape measure,मोजपट्टी
 home.tools_repair,glue,डिंक
-home.tools_repair,paintbrush,ब्रश
+home.tools_repair,paintbrush,रंगाचा ब्रश
 home.tools_repair,sandpaper,सॅंडपेपर
-home.tools_repair,spirit level,पातळी
+home.tools_repair,spirit level,पाणसळ
 home.tools_repair,flashlight,बॅटरी दिवा
 home.tools_repair,extension cord,जोडणी तार
 home.tools_repair,spanner,पाना
@@ -103,7 +103,7 @@ home.bedding_laundry,quilt,रजई
 home.bedding_laundry,pillowcase,उशीचा अभ्रा
 home.bedding_laundry,duvet,पांघरूण
 home.bedding_laundry,detergent,कपडे धुण्याची पूड
-home.bedding_laundry,washing machine,कपडे धुण्याचे
+home.bedding_laundry,washing machine,कपडे धुण्याचे यंत्र
 home.bedding_laundry,clothesline,कपडे वाळत घालण्याची दोरी
 home.bedding_laundry,clothes peg,कपड्यांची चिमटी
 home.bedding_laundry,iron,इस्त्री
@@ -111,20 +111,20 @@ home.bedding_laundry,ironing board,इस्त्रीचे टेबल
 home.bedding_laundry,laundry basket,कपड्यांची टोपली
 home.bedding_laundry,fabric softener,कपडे मऊ करणारे द्रव
 home.bedding_laundry,stain,डाग
-home.bedding_laundry,dryer,कपडे वाळवण्याचे
+home.bedding_laundry,dryer,कपडे वाळवण्याचे यंत्र
 home.bedding_laundry,folded clothes,घडी केलेले कपडे
 home.bedding_laundry,bed cover,पलंगपोस
 home.bedding_laundry,prayer mat,जानमाज
 home.cooking_tools,pot,पातेले
 home.cooking_tools,pan,तवा
-home.cooking_tools,frying pan,कढई
+home.cooking_tools,frying pan,तळण्याचा तवा
 home.cooking_tools,kettle,किटली
 home.cooking_tools,ladle,पळी
-home.cooking_tools,spatula,झारा
-home.cooking_tools,whisk,रवी
+home.cooking_tools,spatula,उलथणे
+home.cooking_tools,whisk,फेटणी
 home.cooking_tools,grater,किसणी
-home.cooking_tools,colander,गाळणी
-home.cooking_tools,cutting board,पोळपाट
+home.cooking_tools,colander,चाळणी
+home.cooking_tools,cutting board,कापण्याचा फळा
 home.cooking_tools,rolling pin,लाटणे
 home.cooking_tools,measuring cup,मोजण्याचे भांडे
 home.cooking_tools,pressure cooker,प्रेशर कुकर
@@ -136,8 +136,8 @@ home.cooking_tools,lid,झाकण
 home.cooking_tools,mortar and pestle,खलबत्ता
 home.cooking_tools,oven mitt,ओव्हनचा हातमोजा
 home.cooking_tools,blender,मिक्सर
-home.cooking_tools,strainer,चाळणी
-home.cooking_tools,apron,पदर
+home.cooking_tools,strainer,गाळणी
+home.cooking_tools,apron,एप्रन
 home.doors_windows,door,दार
 home.doors_windows,window,खिडकी
 home.doors_windows,handle,मूठ
@@ -164,13 +164,13 @@ home.decor_light,vase,फुलदाणी
 home.decor_light,picture frame,छायाचित्राची चौकट
 home.decor_light,painting,चित्र
 home.decor_light,wallpaper,भिंतीचा कागद
-home.decor_light,clock,भिंतीवरचे घड्याळ
+home.decor_light,clock,घड्याळ
 home.decor_light,rug,लहान गालिचा
 home.decor_light,flower pot,फुलांची कुंडी
 home.decor_light,night light,रात्रीचा दिवा
 home.decor_light,lantern,कंदील
 home.decor_light,shade,दिव्याची छत्री
-home.decor_light,ornament,सजावट
+home.decor_light,ornament,शोभेची वस्तू
 home.decor_light,sunlight,सूर्यप्रकाश
 home.decor_light,shadow,सावली
 home.decor_light,bright,उजळ
@@ -221,10 +221,10 @@ life.dairy_bakery,fresh cheese,ताजे चीज
 life.dairy_bakery,ghee,तूप
 life.dairy_bakery,cream cheese,क्रीम चीज
 life.dairy_bakery,sliced bread,कापलेला पाव
-life.dairy_bakery,whole wheat bread,गव्हाचा पाव
+life.dairy_bakery,whole wheat bread,संपूर्ण गव्हाचा पाव
 life.dairy_bakery,egg,अंडे
 life.dairy_bakery,baked,भाजलेले
-life.meat_fish,chicken,कोंबडी
+life.meat_fish,chicken,कोंबडीचे मांस
 life.meat_fish,beef,गोमांस
 life.meat_fish,lamb,कोकराचे मांस
 life.meat_fish,mutton,बकऱ्याचे मांस
@@ -235,7 +235,7 @@ life.meat_fish,salmon,सॅल्मन
 life.meat_fish,minced meat,खिमा
 life.meat_fish,meatball,कोफ्ता
 life.meat_fish,kebab,कबाब
-life.meat_fish,grilled chicken,ग्रिल केलेली कोंबडी
+life.meat_fish,grilled chicken,ग्रिल केलेले कोंबडीचे मांस
 life.meat_fish,roast,भाजलेले मांस
 life.meat_fish,steak,स्टेक
 life.meat_fish,liver,काळीज
@@ -249,7 +249,7 @@ life.meat_fish,fresh fish,ताजा मासा
 life.meat_fish,frozen meat,गोठवलेले मांस
 life.meat_fish,butcher,खाटीक
 life.sweets_snacks,chocolate,चॉकलेट
-life.sweets_snacks,candy,गोळी
+life.sweets_snacks,candy,कँडी
 life.sweets_snacks,ice cream,आईस्क्रीम
 life.sweets_snacks,cookie,गोड बिस्किट
 life.sweets_snacks,chips,वेफर्स
@@ -272,16 +272,16 @@ life.sweets_snacks,pancake,धिरडे
 life.sweets_snacks,snack,खाऊ
 life.sweets_snacks,sugar,साखर
 life.sweets_snacks,sweetness,गोडवा
-life.sweets_snacks,dessert,गोड
+life.sweets_snacks,dessert,गोड पदार्थ
 life.cooking_methods,boil,उकळणे
 life.cooking_methods,fry,तळणे
 life.cooking_methods,bake,भाजणे
 life.cooking_methods,grill,ग्रिल करणे
 life.cooking_methods,steam,वाफवणे
-life.cooking_methods,roast,परतणे
+life.cooking_methods,roast,भाजणे
 life.cooking_methods,stir,ढवळणे
 life.cooking_methods,chop,चिरणे
-life.cooking_methods,slice,कापे करणे
+life.cooking_methods,slice,काप करणे
 life.cooking_methods,peel,सोलणे
 life.cooking_methods,mix,मिसळणे
 life.cooking_methods,knead,मळणे
@@ -306,10 +306,10 @@ life.restaurant,order,मागणी
 life.restaurant,breakfast,न्याहारी
 life.restaurant,lunch,दुपारचे जेवण
 life.restaurant,dinner,रात्रीचे जेवण
-life.restaurant,starter,सुरुवातीचा
+life.restaurant,starter,सुरुवातीचा पदार्थ
 life.restaurant,main course,मुख्य जेवण
 life.restaurant,tip,बक्षीस रक्कम
-life.restaurant,napkin,रुमाल
+life.restaurant,napkin,हात पुसण्याचा रुमाल
 life.restaurant,plate,ताट
 life.restaurant,fork,काटा
 life.restaurant,spoon,चमचा
@@ -340,15 +340,15 @@ life.personal_care,cotton,कापूस
 life.personal_care,mouthwash,तोंड धुण्याचे द्रव
 life.personal_care,miswak,मिस्वाक
 life.personal_care,face wash,चेहरा धुण्याचे द्रव
-life.personal_care,hand wash,हात धुण्याचे साबण
+life.personal_care,hand wash,हात धुण्याचा साबण
 life.personal_care,bath,अंघोळ
 life.personal_care,haircut,केस कापणे
 life.personal_care,beard,दाढी
 life.personal_care,clean hands,स्वच्छ हात
 life.personal_care,hygiene,स्वच्छता
-life.personal_care,mirror,स्नानगृहातील आरसा
+life.personal_care,mirror,आरसा
 life.medical,medicine,औषध
-life.medical,tablet,गोळी औषध
+life.medical,tablet,औषधाची गोळी
 life.medical,syrup,औषधी पाक
 life.medical,injection,इंजेक्शन
 life.medical,bandage,पट्टी
@@ -422,7 +422,7 @@ life.relationships,visit,भेट
 life.relationships,promise,वचन
 life.shopping,shop,दुकान
 life.shopping,market,बाजार
-life.shopping,supermarket,मोठे दुकान
+life.shopping,supermarket,सुपरमार्केट
 life.shopping,price,किंमत
 life.shopping,discount,सवलत
 life.shopping,cash,रोख रक्कम
@@ -439,7 +439,7 @@ life.shopping,change,उरलेले पैसे
 life.shopping,expensive,महाग
 life.shopping,cheap,स्वस्त
 life.shopping,size,मापाचा आकार
-life.shopping,fit,बसणे मापात
+life.shopping,fit,मापात बसणे
 life.shopping,bag,पिशवी
 life.shopping,shopping list,खरेदीची यादी
 life.shopping,open,उघडे
@@ -449,9 +449,9 @@ life.hobbies,drawing,रेखाटन
 life.hobbies,painting,चित्रकला
 life.hobbies,photography,छायाचित्रण
 life.hobbies,gardening,बागकाम
-life.hobbies,cooking,स्वयंपाकाचा छंद
+life.hobbies,cooking,स्वयंपाक
 life.hobbies,fishing,मासेमारी
-life.hobbies,hiking,भटकंती
+life.hobbies,hiking,पदभ्रमण
 life.hobbies,cycling,सायकल चालवणे
 life.hobbies,swimming,पोहणे
 life.hobbies,chess,बुद्धिबळ
@@ -468,7 +468,7 @@ life.hobbies,cricket,क्रिकेट
 life.hobbies,badminton,बॅडमिंटन
 life.hobbies,volunteering,स्वयंसेवा
 life.hobbies,learning,शिकणे
-life.kids_play,toy,खेळणे वस्तू
+life.kids_play,toy,खेळणी वस्तू
 life.kids_play,ball,चेंडू
 life.kids_play,doll,बाहुली
 life.kids_play,puzzle piece,कोड्याचा तुकडा
@@ -561,7 +561,7 @@ study.subjects,engineering,अभियांत्रिकी
 study.subjects,law,कायदा
 study.subjects,astronomy,खगोलशास्त्र
 study.subjects,handwriting,हस्ताक्षर
-study.subjects,reading,वाचनाचा तास
+study.subjects,reading,वाचन
 study.subjects,spelling,शुद्धलेखन
 study.subjects,subject,विषय
 study.math,number,संख्या
@@ -584,10 +584,10 @@ study.math,perimeter,परिमिती
 study.math,volume,घनफळ
 study.math,average,सरासरी
 study.math,zero,शून्य
-study.math,even number,सम
-study.math,odd number,विषम
+study.math,even number,सम संख्या
+study.math,odd number,विषम संख्या
 study.math,total,एकूण
-study.math,calculate,मोजणे
+study.math,calculate,गणना करणे
 study.science_lab,experiment,प्रयोग
 study.science_lab,microscope,सूक्ष्मदर्शक
 study.science_lab,test tube,परीक्षानळी
@@ -602,7 +602,7 @@ study.science_lab,electricity,वीज
 study.science_lab,circuit,विद्युतमंडल
 study.science_lab,temperature,तापमान
 study.science_lab,measurement,मापन
-study.science_lab,scale,काटा
+study.science_lab,scale,वजनकाटा
 study.science_lab,result,निकाल
 study.science_lab,hypothesis,गृहीतक
 study.science_lab,observation,निरीक्षण
@@ -626,7 +626,7 @@ study.computing,upload,अपलोड करणे
 study.computing,search,शोध
 study.computing,click,क्लिक करणे
 study.computing,data,माहिती संच
-study.computing,code,सांकेतिक लेखन
+study.computing,code,कोड
 study.computing,application,अॅप
 study.computing,network,जाळे
 study.computing,virus,संगणक विषाणू
@@ -636,7 +636,7 @@ study.computing,account,खाते
 study.computing,link,दुवा
 study.computing,save,जतन करणे
 study.computing,delete,पुसणे
-study.phone_comm,phone call,दूरध्वनी
+study.phone_comm,phone call,फोन कॉल
 study.phone_comm,message,संदेश
 study.phone_comm,text message,लघुसंदेश
 study.phone_comm,contact,संपर्क
@@ -647,7 +647,7 @@ study.phone_comm,video call,दृश्यसंवाद
 study.phone_comm,ring,वाजणे
 study.phone_comm,answer the phone,फोन उचलणे
 study.phone_comm,hang up,फोन ठेवणे
-study.phone_comm,busy line,व्यस्त
+study.phone_comm,busy line,व्यस्त लाइन
 study.phone_comm,wrong number,चुकीचा क्रमांक
 study.phone_comm,speak slowly,हळू बोला
 study.phone_comm,repeat please,पुन्हा सांगा
@@ -692,7 +692,7 @@ study.prepositions,under,खाली
 study.prepositions,above,वरच्या बाजूला
 study.prepositions,between,दरम्यान
 study.prepositions,behind,मागे
-study.prepositions,in front of,पुढे
+study.prepositions,in front of,समोर
 study.prepositions,next to,शेजारी
 study.prepositions,near,जवळ
 study.prepositions,inside,आत
@@ -718,7 +718,7 @@ study.verbs_motion,run,धावणे
 study.verbs_motion,jump,उडी मारणे
 study.verbs_motion,climb,चढणे
 study.verbs_motion,enter,आत जाणे
-study.verbs_motion,leave,सोडणे
+study.verbs_motion,leave,निघणे
 study.verbs_motion,arrive,पोहोचणे
 study.verbs_motion,return,परत येणे
 study.verbs_motion,turn,वळणे
@@ -769,13 +769,13 @@ study.business,customer service,ग्राहक सेवा
 study.business,profit,नफा
 study.business,price list,किंमत यादी
 study.business,invoice,बिल पावती
-study.business,meeting room,सभागृह खोली
+study.business,meeting room,बैठक खोली
 study.business,project,प्रकल्प
 study.business,deadline,अंतिम मुदत
 study.business,budget,अर्थसंकल्प
-study.business,client,व्यावसायिक ग्राहक
+study.business,client,ग्राहक
 study.business,partner,भागीदार
-study.business,market,व्यापार बाजार
+study.business,market,बाजार
 study.business,product,उत्पादन
 study.business,service,सेवा
 study.business,report,अहवाल
@@ -785,7 +785,7 @@ study.business,interview,मुलाखत
 study.business,resume,स्वपरिचय पत्र
 study.business,trade,व्यापार
 study.documents,document,कागदपत्र
-study.documents,form,अर्ज
+study.documents,form,नमुना
 study.documents,signature,सही
 study.documents,passport,पारपत्र
 study.documents,identity card,ओळखपत्र
@@ -817,7 +817,7 @@ study.media_news,headline,मथळा
 study.media_news,article,लेख
 study.media_news,report,वृत्त
 study.media_news,journalist,पत्रकार
-study.media_news,interview,मुलाखत घेणे
+study.media_news,interview,मुलाखत
 study.media_news,documentary,माहितीपट
 study.media_news,weather forecast,हवामानाचा अंदाज
 study.media_news,advertisement,जाहिरात
@@ -831,7 +831,7 @@ study.media_news,photo,छायाचित्र
 study.media_news,subscribe,वर्गणीदार होणे
 study.media_news,publish,प्रकाशित करणे
 study.media_news,read the news,बातम्या वाचणे
-study.media_news,watch,पाहणे टीव्ही
+study.media_news,watch,पाहणे
 study.media_news,broadcast,प्रसारण
 study.language_learning,word,शब्द
 study.language_learning,sentence,वाक्य
@@ -844,7 +844,7 @@ study.language_learning,dictionary,शब्दकोश
 study.language_learning,vocabulary,शब्दसंग्रह
 study.language_learning,conversation,संभाषण
 study.language_learning,question,प्रश्न
-study.language_learning,answer,उत्तर प्रश्नाचे
+study.language_learning,answer,उत्तर
 study.language_learning,example,उदाहरण
 study.language_learning,mistake,चूक
 study.language_learning,correct,बरोबर
@@ -880,7 +880,7 @@ study.exams_study,university,विद्यापीठ
 study.exams_study,school,शाळा
 study.exams_study,research,संशोधन
 study.exams_study,knowledge,ज्ञान
-study.exams_study,concentrate,एकाग्रता
+study.exams_study,concentrate,एकाग्र होणे
 study.quantities,a lot,खूप
 study.quantities,a little,थोडे
 study.quantities,many,पुष्कळ
@@ -985,7 +985,7 @@ world.water_sea,bay,आखात
 world.water_sea,harbor,बंदर
 world.water_sea,boat,होडी
 world.water_sea,ship,जहाज
-world.water_sea,sail,शिडी वल्हे
+world.water_sea,sail,शीड
 world.water_sea,anchor,नांगर
 world.water_sea,lighthouse,दीपगृह
 world.water_sea,shell,शिंपला
@@ -1050,7 +1050,7 @@ world.plants_trees,banana tree,केळीचे झाड
 world.plants_trees,bloom,फुलणे
 world.plants_trees,grow,वाढणे
 world.plants_trees,plant,लावणे
-world.farm,farm,शेत मळा
+world.farm,farm,शेतमळा
 world.farm,farmer,शेतकरी
 world.farm,field,शेत
 world.farm,crop,पीक
@@ -1073,7 +1073,7 @@ world.farm,hay,वाळलेले गवत
 world.farm,sheep,मेंढी
 world.farm,cow,गाय
 world.farm,goat,शेळी
-world.farm,chicken,कोंबडी
+world.farm,chicken,कोंबडीचे मांस
 world.space,sun,सूर्य
 world.space,moon,चंद्र
 world.space,star,तारा
@@ -1102,7 +1102,7 @@ world.environment,nature,निसर्ग
 world.environment,environment,पर्यावरण
 world.environment,pollution,प्रदूषण
 world.environment,recycling,पुनर्वापर
-world.environment,waste,कचरा टाकाऊ
+world.environment,waste,टाकाऊ कचरा
 world.environment,climate,हवामान
 world.environment,energy saving,ऊर्जा बचत
 world.environment,solar energy,सौर ऊर्जा
@@ -1112,7 +1112,7 @@ world.environment,drought,दुष्काळ
 world.environment,earthquake,भूकंप
 world.environment,storm,वादळ
 world.environment,protect,संरक्षण करणे
-world.environment,save water,पाणी बचत
+world.environment,save water,पाण्याची बचत करणे
 world.environment,plastic,प्लास्टिक
 world.environment,trash can,कचरापेटी
 world.environment,reuse,पुन्हा वापरणे
@@ -1125,21 +1125,21 @@ world.environment,garbage,कचरा
 world.buildings_places,house,घर
 world.buildings_places,apartment,सदनिका
 world.buildings_places,building,इमारत
-world.buildings_places,school,प्राथमिक शाळा
+world.buildings_places,school,शाळा
 world.buildings_places,hospital,रुग्णालय
 world.buildings_places,mosque,मशीद
-world.buildings_places,library,सार्वजनिक ग्रंथालय
+world.buildings_places,library,ग्रंथालय
 world.buildings_places,post office,टपाल कार्यालय
 world.buildings_places,police station,पोलीस ठाणे
 world.buildings_places,fire station,अग्निशमन केंद्र
-world.buildings_places,market place,आठवडी बाजार
+world.buildings_places,market place,बाजारपेठ
 world.buildings_places,park,उद्यान
 world.buildings_places,museum,संग्रहालय
 world.buildings_places,stadium,क्रीडांगण
 world.buildings_places,factory,कारखाना
-world.buildings_places,bakery,कोपऱ्यावरची बेकरी
-world.buildings_places,pharmacy,गल्लीतले औषधालय
-world.buildings_places,university,विद्यापीठ परिसर
+world.buildings_places,bakery,बेकरी
+world.buildings_places,pharmacy,औषधालय
+world.buildings_places,university,विद्यापीठ
 world.buildings_places,bridge,पूल
 world.buildings_places,tower,मनोरा
 world.buildings_places,castle,किल्ला
@@ -1150,22 +1150,22 @@ world.vehicles,car,मोटार
 world.vehicles,bus,बस
 world.vehicles,train,आगगाडी
 world.vehicles,airplane,विमान
-world.vehicles,bicycle,दुचाकी सायकल
+world.vehicles,bicycle,सायकल
 world.vehicles,motorcycle,मोटारसायकल
 world.vehicles,truck,ट्रक
 world.vehicles,taxi,टॅक्सी
 world.vehicles,tram,ट्राम
-world.vehicles,metro,भुयारी रेल्वे
+world.vehicles,metro,मेट्रो
 world.vehicles,helicopter,हेलिकॉप्टर
-world.vehicles,ambulance car,रुग्णवाहिका वाहन
-world.vehicles,tractor,शेतीचा ट्रॅक्टर
+world.vehicles,ambulance car,रुग्णवाहिका
+world.vehicles,tractor,ट्रॅक्टर
 world.vehicles,scooter,स्कूटर
 world.vehicles,rickshaw,रिक्षा
 world.vehicles,wheel,चाक
 world.vehicles,engine,इंजिन
 world.vehicles,fuel,इंधन
 world.vehicles,tire,टायर
-world.vehicles,steering wheel,सुकाणू
+world.vehicles,steering wheel,स्टीअरिंग चाक
 world.vehicles,seat belt,सुरक्षा पट्टा
 world.vehicles,brake,ब्रेक
 world.vehicles,horn,हॉर्न
@@ -1195,20 +1195,20 @@ world.airport,land,उतरणे
 world.airport,round trip,जाऊन येणे
 world.airport,terminal,टर्मिनल
 world.hotel_tourism,hotel,हॉटेल
-world.hotel_tourism,room,हॉटेलची खोली
+world.hotel_tourism,room,खोली
 world.hotel_tourism,reception,स्वागतकक्ष
-world.hotel_tourism,reservation,खोलीचे आरक्षण
-world.hotel_tourism,key card,चावी पत्ता
+world.hotel_tourism,reservation,आरक्षण
+world.hotel_tourism,key card,चावी कार्ड
 world.hotel_tourism,breakfast included,न्याहारीसह
 world.hotel_tourism,tourist,पर्यटक
 world.hotel_tourism,guide,मार्गदर्शक
 world.hotel_tourism,tour,सहल
-world.hotel_tourism,souvenir,आठवण भेट
+world.hotel_tourism,souvenir,स्मृतिचिन्ह
 world.hotel_tourism,postcard,पोस्टकार्ड
-world.hotel_tourism,sightseeing,प्रेक्षणीय स्थळे
-world.hotel_tourism,camera,प्रवासाचा कॅमेरा
-world.hotel_tourism,map,शहराचा नकाशा
-world.hotel_tourism,vacation,सुट्टीतील प्रवास
+world.hotel_tourism,sightseeing,स्थळदर्शन
+world.hotel_tourism,camera,कॅमेरा
+world.hotel_tourism,map,नकाशा
+world.hotel_tourism,vacation,सुट्टी
 world.hotel_tourism,check out,हॉटेल सोडणे
 world.hotel_tourism,room for one,एकाची खोली
 world.hotel_tourism,double room,दोघांची खोली
@@ -1219,7 +1219,7 @@ world.hotel_tourism,ancient site,प्राचीन ठिकाण
 world.hotel_tourism,travel bag,प्रवासाची पिशवी
 world.sports_fitness,exercise,व्यायाम
 world.sports_fitness,run,धावणे
-world.sports_fitness,walk,फेरफटका
+world.sports_fitness,walk,चालणे
 world.sports_fitness,stretch,अंग ताणणे
 world.sports_fitness,push-up,जोर
 world.sports_fitness,sit-up,पोटाचा व्यायाम
@@ -1240,7 +1240,7 @@ world.sports_fitness,wrestling,कुस्ती
 world.sports_fitness,archery,धनुर्विद्या
 world.sports_fitness,jogging,हळू धावणे
 world.sports_fitness,sweat,घाम
-world.sports_fitness,warm up,सराव करणे
+world.sports_fitness,warm up,वॉर्म-अप करणे
 world.sports_fitness,fit,तंदुरुस्त
 world.professions,doctor,डॉक्टर
 world.professions,teacher,शिक्षक
@@ -1258,7 +1258,7 @@ world.professions,tailor,शिंपी
 world.professions,carpenter,सुतार
 world.professions,plumber,नळकारागीर
 world.professions,electrician,वीजतंत्री
-world.professions,mechanic,यांत्रिक
+world.professions,mechanic,यंत्रकारागीर
 world.professions,cook,स्वयंपाकी
 world.professions,shopkeeper,दुकानदार
 world.professions,accountant,लेखापाल
@@ -1278,13 +1278,13 @@ world.workplace_tools,notepad,टिपणवही
 world.workplace_tools,calculator,गणकयंत्र
 world.workplace_tools,whiteboard,पांढरा फळा
 world.workplace_tools,projector,प्रक्षेपक
-world.workplace_tools,photocopier,छायाप्रत
+world.workplace_tools,photocopier,छायाप्रत यंत्र
 world.workplace_tools,paper clip,पेपर क्लिप
 world.workplace_tools,helmet,शिरस्त्राण
 world.workplace_tools,gloves,हातमोजे
 world.workplace_tools,safety glasses,संरक्षक चष्मा
 world.workplace_tools,uniform,गणवेश
-world.workplace_tools,badge,नामफलक
+world.workplace_tools,badge,बिल्ला
 world.workplace_tools,forklift,फोर्कलिफ्ट
 world.workplace_tools,crane,क्रेन
 world.workplace_tools,bulldozer,बुलडोझर
@@ -1294,16 +1294,16 @@ world.safety,danger,धोका
 world.safety,safe,सुरक्षित
 world.safety,careful,सावध राहणे
 world.safety,fire,आग
-world.safety,fire extinguisher,अग्निरोधक
-world.safety,emergency exit,आपत्कालीन मार्ग
-world.safety,help,तातडीची मदत
+world.safety,fire extinguisher,अग्निशामक यंत्र
+world.safety,emergency exit,आपत्कालीन बाहेर पडण्याचा मार्ग
+world.safety,help,मदत
 world.safety,police,पोलीस दल
 world.safety,warning,इशारा
 world.safety,alarm,धोक्याची घंटा
 world.safety,first aid kit,प्रथमोपचार पेटी
 world.safety,seat belt safety,गाडीचा सुरक्षा पट्टा
 world.safety,helmet safety,सुरक्षा शिरस्त्राण
-world.safety,crosswalk,पादचारी मार्ग
+world.safety,crosswalk,पादचारी क्रॉसिंग
 world.safety,traffic light,वाहतूक दिवा
 world.safety,red light,लाल दिवा
 world.safety,green light,हिरवा दिवा
@@ -1333,7 +1333,7 @@ world.directions,beside,बाजूला
 world.directions,middle,मध्यभाग
 world.directions,where is,कुठे आहे
 world.directions,distance,अंतर
-world.directions,address,घराचा पत्ता
+world.directions,address,पत्ता
 world.directions,road sign,रस्त्याचा फलक
 world.directions,map reading,नकाशा वाचणे
 world.directions,lost way,रस्ता चुकणे
@@ -1385,13 +1385,13 @@ world.materials,cement,सिमेंट
 world.materials,clay,चिकणमाती
 world.materials,concrete,काँक्रीट
 world.materials,marble,संगमरवर
-world.materials,ceramic,मातीची भांडी
+world.materials,ceramic,सिरॅमिक
 world.wild_animals,lion,सिंह
 world.wild_animals,tiger,वाघ
 world.wild_animals,elephant,हत्ती
 world.wild_animals,bear,अस्वल
 world.wild_animals,wolf,लांडगा
-world.wild_animals,fox,कोल्हा
+world.wild_animals,fox,खोकड
 world.wild_animals,deer,हरीण
 world.wild_animals,monkey,माकड
 world.wild_animals,giraffe,जिराफ
@@ -1405,7 +1405,7 @@ world.wild_animals,snake,साप
 world.wild_animals,turtle,कासव
 world.wild_animals,rabbit,ससा
 world.wild_animals,squirrel,खार
-world.wild_animals,jackal,तरस
+world.wild_animals,jackal,कोल्हा
 world.wild_animals,kangaroo,कांगारू
 world.wild_animals,panda,पांडा
 world.wild_animals,gazelle,चिंकारा
@@ -1419,7 +1419,7 @@ world.farm_pets,goat farm,गोठ्यातील शेळी
 world.farm_pets,sheep farm,गोठ्यातील मेंढी
 world.farm_pets,rooster,कोंबडा
 world.farm_pets,duck,बदक
-world.farm_pets,goose,राजहंस हंस
+world.farm_pets,goose,हंस
 world.farm_pets,pigeon,कबूतर
 world.farm_pets,parrot,पोपट
 world.farm_pets,fish pet,शोभेचा मासा
@@ -1429,7 +1429,7 @@ world.farm_pets,puppy,कुत्र्याचे पिल्लू
 world.farm_pets,calf,वासरू
 world.farm_pets,lamb animal,कोकरू
 world.farm_pets,pet food,प्राण्यांचे खाद्य
-world.farm_pets,pet,पाळीव
+world.farm_pets,pet,पाळीव प्राणी
 world.farm_pets,cage,पिंजरा
 world.farm_pets,leash,पट्टा
 world.birds_insects,bird,पक्षी
@@ -1439,7 +1439,7 @@ world.birds_insects,sparrow,चिमणी
 world.birds_insects,crow,कावळा
 world.birds_insects,falcon,ससाणा
 world.birds_insects,peacock,मोर
-world.birds_insects,swan,हंस
+world.birds_insects,swan,राजहंस
 world.birds_insects,ostrich,शहामृग
 world.birds_insects,penguin,पेंग्विन
 world.birds_insects,bee,मधमाशी
@@ -1449,7 +1449,7 @@ world.birds_insects,fly,माशी
 world.birds_insects,mosquito,डास
 world.birds_insects,spider,कोळी
 world.birds_insects,beetle,भुंगा
-world.birds_insects,grasshopper,टोळ
+world.birds_insects,grasshopper,नाकतोडा
 world.birds_insects,dragonfly,चतुर
 world.birds_insects,ladybug,लेडीबग
 world.birds_insects,wing,पंख
@@ -1465,11 +1465,11 @@ world.sea_life,jellyfish,जेलीफिश
 world.sea_life,starfish,तारामासा
 world.sea_life,seahorse,सागरी घोडा
 world.sea_life,crab animal,समुद्रातील खेकडा
-world.sea_life,lobster,झिंगा
+world.sea_life,lobster,शेवंड
 world.sea_life,seal,सील
 world.sea_life,turtle sea,सागरी कासव
 world.sea_life,clam,शिंपला
-world.sea_life,seaweed,शैवाल
+world.sea_life,seaweed,समुद्री शैवाल
 world.sea_life,fin,पर
 world.sea_life,scales,खवले
 world.sea_life,gills,कल्ले
@@ -1522,7 +1522,7 @@ study.verbs_daily,tell,सांगणे
 study.verbs_daily,sit,बसणे
 study.verbs_daily,stand,उभे राहणे
 study.verbs_daily,live,राहणे
-study.verbs_daily,find,शोधणे
+study.verbs_daily,find,शोधून काढणे
 study.verbs_daily,lose,गमावणे
 study.verbs_daily,keep,ठेवून घेणे
 study.verbs_daily,bring,आणणे
@@ -1544,14 +1544,14 @@ study.verbs_daily,wake up,जागे होणे
 study.verbs_daily,wear,घालणे
 study.verbs_daily,open,उघडणे
 study.verbs_daily,close,बंद करणे
-study.verbs_daily,buy,खरेदीला जाणे
+study.verbs_daily,buy,विकत घेणे
 study.verbs_daily,pay for,किंमत चुकवणे
 study.verbs_daily,meet,भेटणे
 study.verbs_daily,visit,भेट देणे
 study.verbs_daily,invite,आमंत्रण देणे
 study.verbs_daily,thank,आभार मानणे
 study.verbs_daily,love,प्रेम करणे
-study.verbs_daily,smile,हसू येणे
+study.verbs_daily,smile,हसणे
 study.verbs_daily,cry,रडणे
 study.verbs_daily,shout,ओरडणे
 study.verbs_daily,whisper,कुजबुजणे
@@ -1636,12 +1636,12 @@ life.clothing,headscarf,डोक्यावरचा स्कार्फ
 life.clothing,turban,पागोटे
 life.clothing,cap,कॅप
 life.clothing,raincoat,पावसाळी कोट
-life.clothing,gloves clothing,हिवाळी हातमोजे
+life.clothing,gloves clothing,हातमोजे
 life.clothing,umbrella,छत्री
-life.clothing,uniform clothing,कामाचा गणवेश
+life.clothing,uniform clothing,गणवेश
 home.furniture,sofa bed,सोफा-कम-बेड
 home.furniture,bunk bed,दुमजली पलंग
-home.furniture,dressing table,सजावटीचे टेबल
+home.furniture,dressing table,ड्रेसिंग टेबल
 home.furniture,wall shelf,भिंतीवरील फळी
 home.furniture,office chair,कार्यालयीन खुर्ची
 home.furniture,folding chair,घडीची खुर्ची
@@ -1665,12 +1665,12 @@ home.tools_repair,tap,नळ
 home.tools_repair,leak,गळती
 home.tools_repair,crack,भेग
 home.tools_repair,hole,छिद्र
-home.tools_repair,tool,हत्यार
+home.tools_repair,tool,अवजार
 home.tools_repair,measure,मापणे
 home.tools_repair,tighten,घट्ट करणे
 home.tools_repair,loosen,सैल करणे
 home.tools_repair,paint wall,भिंत रंगवणे
-home.electronics,earphones,कानात घालायचे हेडफोन
+home.electronics,earphones,इयरफोन
 home.electronics,microphone,ध्वनिग्राहक
 home.electronics,webcam,वेबकॅम
 home.electronics,hard drive,हार्ड डिस्क
@@ -1692,10 +1692,10 @@ home.electronics,turn off,बंद करणे
 home.electronics,charge,चार्ज करणे
 home.electronics,plug in,प्लग जोडणे
 life.drinks,cup of tea,एक कप चहा
-life.drinks,cup of water,एक ग्लास पाणी
+life.drinks,cup of water,एक कप पाणी
 life.drinks,glass,ग्लास
 life.drinks,bottle,बाटली
-life.drinks,jug,घागर
+life.drinks,jug,जग
 life.drinks,straw,स्ट्रॉ
 life.drinks,sugar in tea,चहातील साखर
 life.drinks,black tea,काळा चहा
@@ -1750,7 +1750,7 @@ life.personal_care,combing hair,केस विंचरणे
 life.personal_care,ablution,वजू
 life.personal_care,bathroom mirror,आंघोळीच्या खोलीतील आरसा
 life.personal_care,bath towel,अंघोळीचा टॉवेल
-life.personal_care,hair dryer,केस वाळवणारे
+life.personal_care,hair dryer,केस वाळवणारे यंत्र
 life.personal_care,cream,क्रीम
 life.personal_care,henna,मेंदी
 life.personal_care,kohl,काजळ
@@ -1766,8 +1766,8 @@ life.medical,rash,पुरळ
 life.medical,swelling,सूज
 life.medical,X-ray,एक्स-रे
 life.medical,vaccination,लसीकरण
-life.medical,eye drops,डोळ्यांचे थेंब
-life.medical,cough syrup,खोकल्याचे औषध
+life.medical,eye drops,डोळ्यात टाकायचे थेंब
+life.medical,cough syrup,खोकल्याचे सिरप
 life.medical,painkiller,वेदनाशामक
 life.medical,ointment,मलम
 life.medical,wheelchair,चाकाची खुर्ची
@@ -1779,7 +1779,7 @@ life.shopping,sale,विक्री सवलत
 life.shopping,brand,ब्रँड
 life.shopping,label,लेबल
 life.shopping,fresh,ताजे
-life.shopping,packet,पाकीट
+life.shopping,packet,पॅकेट
 life.shopping,weigh,वजन करणे
 life.shopping,scale shop,दुकानातील काटा
 life.shopping,try on,घालून पाहणे
