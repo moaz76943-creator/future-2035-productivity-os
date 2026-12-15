@@ -1241,7 +1241,7 @@
   "transferSaved": "Fail salvestatud",
   "transferFailed": "Faili ei õnnestunud luua. Midagi ei muudetud.",
   "transferUnsupported": "Seda faili ei saa siin lugeda. Kasutage Exceli, CSV, Wordi, Markdowni või teksti.",
-  "transferImported": "{added, plural, =0{Uut pole midagi lisada} =1{1 lisatud} other{{added} lisatud}}",
+  "transferImported": "{added, plural, =0{Pole midagi uut lisada} =1{1 lisatud} other{{added} lisatud}}",
   "transferFormatText": "Tekst",
   "transferAllNotes": "Kõik märkmed",
   "transferThisNote": "See märge",

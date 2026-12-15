@@ -1268,7 +1268,7 @@
   "examNewPerDay": "{count, plural, one{uči {count} novu karticu dnevno} few{uči {count} nove kartice dnevno} other{uči {count} novih kartica dnevno}}",
   "examAllLearnt": "sve su kartice naučene, nastavi ponavljati",
   "examRaiseLimit": "Prikaži {count} novih kartica dnevno",
-  "backupDriveHint": "Za kopiju na internetu odaberi Google disk (ili drugu aplikaciju u oblaku) na zaslonu za spremanje koji se otvori.",
+  "backupDriveHint": "Za kopiju na internetu odaberi Google Drive (ili drugu aplikaciju u oblaku) na zaslonu za spremanje koji se otvori.",
   "flashShareDeck": "Podijeli špil s prijateljem",
   "flashReorderHint": "Drži hvatište i povuci karticu da je premjestiš.",
   "flashDragHandle": "Povuci za premještanje",
