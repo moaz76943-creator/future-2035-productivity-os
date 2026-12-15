@@ -93,7 +93,7 @@ world.airport,direct flight,رحلة مباشرة,direktefly,vol directe,priamy 
 world.airport,economy class,الدرجة السياحية,økonomiklasse,classe turista,ekonomická trieda,,ekonomiskā klase,ekonomski razred,ekonominė klasė,
 world.airport,business class,درجة رجال الأعمال,businessklasse,classe business,business trieda,,biznesa klase,poslovni razred,verslo klasė,
 world.airport,flight number,رقم الرحلة,,número de vol,číslo letu,,reisa numurs,številka leta,skrydžio numeris,
-world.airport,hand luggage,حقيبة يد,håndbagasje,equipatge de mà,,,rokas bagāža,ročna prtljaga,rankinis bagažas,
+world.airport,hand luggage,أمتعة يدوية,håndbagasje,equipatge de mà,,,rokas bagāža,ročna prtljaga,rankinis bagažas,
 world.airport,lost luggage,أمتعة مفقودة,tapt bagasje,equipatge perdut,stratená batožina,mistet bagage,pazaudēta bagāža,izgubljena prtljaga,pamestas bagažas,
 world.airport,seat number,رقم المقعد,setenummer,número de seient,číslo sedadla,,sēdvietas numurs,številka sedeža,sėdimos vietos numeris,
 world.airport,turbulence,اضطراب جوي,turbulens,turbulència,,turbulens,,,,
@@ -158,7 +158,7 @@ study.science_lab,mixture,خليط,blanding,barreja,zmes,blanding,,zmes,mišinys
 study.science_lab,prism,منشور,prisme,prisma,hranol,,,prizma,,
 study.science_lab,reaction,تفاعل,reaksjon,reacció,reakcia,reaktion,,reakcija,reakcija,reaksyon
 study.science_lab,sample,عينة,prøve,mostra,vzorka,prøve,,vzorec,mėginys,sampol
-study.science_lab,solution,محلول,løsning,solució,riešenie,løsning,,rešitev,sprendimas,solusyon
+study.science_lab,solution,محلول,løsning,solució,roztok,løsning,,raztopina,tirpalas,solusyon
 study.science_lab,sound wave,موجة صوتية,lydbølge,ona sonora,zvuková vlna,,,zvočni val,garso banga,
 study.science_lab,speed,سرعة,fart,velocitat,rýchlosť,hastighed,,hitrost,greitis,bilis
 study.subjects,algebra,الجبر,algebra,àlgebra,,,,,algebra,
@@ -266,7 +266,7 @@ world.environment,noise pollution,تلوث ضوضائي,støyforurensning,contam
 world.environment,deforestation,إزالة الغابات,avskoging,desforestació,,,,krčenje gozdov,miškų kirtimas,pagkakalbo ng kagubatan
 world.environment,endangered species,أنواع مهددة,truede arter,espècie amenaçada,ohrozený druh,truede arter,,ogrožena vrsta,nykstanti rūšis,
 world.farm,plough,محراث,plog,arada,pluh,plov,,plug,plūgas,araro
-world.farm,sickle,منجل,sigd,dalla,,segl,,,,karit
+world.farm,sickle,منجل,sigd,falç,,segl,,,,karit
 world.farm,sugarcane,قصب السكر,sukkerrør,canya de sucre,,,,sladkorni trs,,tubo
 world.farm,pesticide,مبيد حشري,sprøytemiddel,pesticida,,,,,,
 world.farm_pets,stable,إسطبل,stall,estable,,stald,,hlev,,kuwadra
