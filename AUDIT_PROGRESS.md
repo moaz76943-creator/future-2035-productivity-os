@@ -636,3 +636,7 @@ recorded). Reviewed in alphabetical order: abstract_new_1, adj_new_1 and
 animals_new_1 in full, b1 and b2 in full (2 chunks each), and b3 chunk 1.
 Corrected 22 cells. packs/hand meaning review is at 48 of 2,864 chunks.
 Resume at b3 chunk 2. No native speaker has reviewed these words.
+
+## Batch 89 · Start packs/hand meaning review
+
+Reviewed the first 50 pending packs/hand chunks (4,896 rows) and corrected 66 strings. Verified all 71 locales. No native speaker has reviewed these words.

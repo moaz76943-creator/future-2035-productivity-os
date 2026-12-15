@@ -80,7 +80,7 @@ world.city_directions,taxi stand,موقف سيارات الأجرة,drosjeholdep
 world.city_directions,underpass,نفق مشاة,undergang,podchod,,
 world.city_directions,main road,الطريق الرئيسي,hovedvei,hlavná cesta,hovedvej,
 world.city_directions,one way,اتجاه واحد,enveiskjøring,jednosmerná cesta,ensrettet,
-world.city_directions,lane,زقاق,kjørefelt,jazdný pruh,,
+world.city_directions,lane,حارة,kjørefelt,jazdný pruh,,
 world.city_directions,town,بلدة,tettsted,mestečko,by,bayan
 study.subjects,nursing,التمريض,sykepleie,ošetrovateľstvo,sygepleje,
 study.adjectives,confusing,مربك,forvirrende,,forvirrende,nakalilito
@@ -95,7 +95,7 @@ study.calendar,preceding,سابق,foregående,predchádzajúci,foregående,
 study.calendar,subsequent,لاحق,påfølgende,nasledujúci,efterfølgende,
 study.calendar,timeframe,إطار زمني,tidsramme,časový rámec,,
 study.calendar,transient,عابر,forbigående,prechodný,forbigående,
-study.calendar,trimester,ثلث,trimester,,,
+study.calendar,trimester,فترة ثلاثة أشهر,trimester,,,
 study.calendar,biweekly,كل أسبوعين,annenhver uke,každé dva týždne,hver anden uge,
 study.grammar_links,alternatively,بدلا من ذلك,alternativt,alternatívne,alternativt,
 study.grammar_links,assuming,بافتراض,forutsatt at,za predpokladu,forudsat at,
@@ -127,7 +127,7 @@ study.school,class teacher,معلم الصف,kontaktlærer,triedny učiteľ,,
 study.exams_study,mock test,اختبار تجريبي,,skúšobný test,,
 study.verbs_daily,come home,يعود إلى المنزل,komme hjem,prísť domov,komme hjem,umuwi
 study.verbs_mind,admire,يعجب,beundre,obdivovať,beundre,humanga
-study.verbs_mind,reason,يستدل,grunn,dôvod,grund,dahilan
+study.verbs_mind,reason,سبب,grunn,dôvod,grund,dahilan
 study.verbs_motion,wave hand,يلوح,vinke,mávať,vinke,kumaway
 world.airport,air hostess,مضيفة طيران,flyvertinne,,,
 world.birds_insects,crane bird,كركي,trane,žeriav,trane,
@@ -147,10 +147,10 @@ world.common_01,model,نموذج,modell,model,model,modelo
 world.common_01,note,ملاحظة,notat,poznámka,note,tala
 world.common_01,production,إنتاج,produksjon,výroba,produktion,produksyon
 world.common_01,track,مسار,spor,stopa,spor,daan
-world.common_01,western,غربي,vestlig,západný,vestlig,kanluran
+world.common_01,western,غربي,vestlig,západný,vestlig,kanluranin
 world.directions,adjacent,مجاور,tilstøtende,susedný,tilstødende,
 world.directions,foreground,مقدمة,forgrunn,,,
-world.directions,heading,اتجاه,overskrift,nadpis,overskrift,pamagat
+world.directions,heading,اتجاه,kurs,smer,kurs,direksyon
 world.directions,midway,في المنتصف,midtveis,v polovici,midtvejs,
 world.directions,orientation,توجيه,orientering,orientácia,orientering,oryentasyon
 world.directions,outward,نحو الخارج,utover,smerom von,udad,
