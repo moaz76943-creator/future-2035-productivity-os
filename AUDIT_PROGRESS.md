@@ -844,3 +844,7 @@ Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 118 strings. Langu
 ## Batch 137 · Review next 50 packs/hand chunks
 
 Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 151 strings. Language definitions were checked first; yue project dialect/script/register remain UNKNOWN and were reviewed conservatively. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 138 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks and corrected 194 strings. Language definitions were checked first; zu dialect/register remain UNKNOWN. Verified all 71 locales. No native speaker has reviewed these words.

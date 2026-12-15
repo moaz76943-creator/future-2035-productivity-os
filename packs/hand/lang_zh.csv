@@ -1551,7 +1551,7 @@ study.verbs_daily,visit,参观
 study.verbs_daily,invite,邀请
 study.verbs_daily,thank,感谢
 study.verbs_daily,love,爱
-study.verbs_daily,smile,微笑着
+study.verbs_daily,smile,微笑
 study.verbs_daily,cry,哭
 study.verbs_daily,shout,喊叫
 study.verbs_daily,whisper,低语
@@ -1647,7 +1647,7 @@ home.furniture,office chair,办公椅
 home.furniture,folding chair,折叠椅
 home.furniture,chest,箱子
 home.furniture,screen divider,屏风
-home.house_rooms,dining room,餐厅房间
+home.house_rooms,dining room,餐厅
 home.house_rooms,children's room,儿童房
 home.house_rooms,prayer room,祈祷室
 home.house_rooms,terrace,露台
@@ -1695,7 +1695,7 @@ life.drinks,cup of tea,一杯茶
 life.drinks,cup of water,一杯水
 life.drinks,glass,玻璃杯
 life.drinks,bottle,瓶子
-life.drinks,jug,水壶罐
+life.drinks,jug,水罐
 life.drinks,straw,吸管
 life.drinks,sugar in tea,茶里的糖
 life.drinks,black tea,红茶
@@ -1727,7 +1727,7 @@ life.meat_fish,sausage,香肠
 life.meat_fish,fresh meat,新鲜肉
 life.meat_fish,fishing net,渔网
 life.meat_fish,fishbone,鱼刺
-life.meat_fish,egg,食材鸡蛋
+life.meat_fish,egg,鸡蛋
 life.restaurant,waitress,女服务员
 life.restaurant,buffet,自助餐
 life.restaurant,fast food,快餐
@@ -1764,7 +1764,7 @@ life.medical,vomit,呕吐
 life.medical,diarrhea,腹泻
 life.medical,rash,皮疹
 life.medical,swelling,肿胀
-life.medical,X-ray,射线检查
+life.medical,X-ray,X光检查
 life.medical,vaccination,疫苗接种
 life.medical,eye drops,滴眼液
 life.medical,cough syrup,止咳糖浆
@@ -1792,7 +1792,7 @@ life.shopping,order online,在线下单
 life.shopping,shopping mall,购物中心
 life.shopping,grocery store,杂货店
 life.hobbies,reading books,读书
-life.hobbies,painting pictures,画画作品
+life.hobbies,painting pictures,画画
 life.hobbies,taking photos,拍照
 life.hobbies,growing plants,种植植物
 life.hobbies,bird watching,观鸟
@@ -1806,5 +1806,5 @@ life.hobbies,pottery,陶艺
 life.hobbies,woodwork,木工
 life.hobbies,storytelling,讲故事
 life.hobbies,learning languages,学习语言
-life.hobbies,memorizing,背诵爱好
+life.hobbies,memorizing,背诵
 life.hobbies,exploring,探索
