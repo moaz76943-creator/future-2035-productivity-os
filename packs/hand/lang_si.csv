@@ -14,7 +14,7 @@ home.furniture,shelf,රාක්කය
 home.furniture,dining table,කෑම මේසය
 home.furniture,coffee table,තේ මේසය
 home.furniture,mirror,කැඩපත
-home.furniture,carpet,කම්බලය
+home.furniture,carpet,පලස
 home.furniture,curtain,තිර රෙද්ද
 home.furniture,cushion,සෝෆා කොට්ටය
 home.furniture,bench,බංකුව
@@ -96,7 +96,7 @@ home.electronics,display,සංදර්ශකය
 home.electronics,flash drive,ෆ්ලෑෂ් ඩ්‍රයිවය
 home.electronics,smart watch,ස්මාර්ට් ඔරලෝසුව
 home.bedding_laundry,pillow,කොට්ටය
-home.bedding_laundry,blanket,ඇඳ ඇතිරිල්ල
+home.bedding_laundry,blanket,කම්බලය
 home.bedding_laundry,bed sheet,ඇඳ රෙද්ද
 home.bedding_laundry,mattress,මෙට්ටය
 home.bedding_laundry,quilt,රෙදි පොරවනය
@@ -122,18 +122,18 @@ home.cooking_tools,kettle,කේතලය
 home.cooking_tools,ladle,ලොකු හැන්ද
 home.cooking_tools,spatula,තැටි හැන්ද
 home.cooking_tools,whisk,විස්ක් එක
-home.cooking_tools,grater,ගාන්නා
+home.cooking_tools,grater,හීරනය
 home.cooking_tools,colander,පෙරණය
 home.cooking_tools,cutting board,කපන ලෑල්ල
 home.cooking_tools,rolling pin,රෝලිං පින් එක
 home.cooking_tools,measuring cup,මිනුම් කෝප්පය
-home.cooking_tools,pressure cooker,පීඩන උදුන
+home.cooking_tools,pressure cooker,පීඩන කුකරය
 home.cooking_tools,teapot,තේ කේතලය
 home.cooking_tools,tongs,අඬුව
 home.cooking_tools,peeler,පොතු ගලවනය
 home.cooking_tools,baking tray,බේක් කරන තැටිය
 home.cooking_tools,lid,පියනය
-home.cooking_tools,mortar and pestle,වංගෙඩිය
+home.cooking_tools,mortar and pestle,වංගෙඩිය සහ මෝල්ගහ
 home.cooking_tools,oven mitt,උදුන අත්වැසුම
 home.cooking_tools,blender,බ්ලෙන්ඩරය
 home.cooking_tools,strainer,පෙරහන
@@ -148,7 +148,7 @@ home.doors_windows,hinge,දොර සන්ධිය
 home.doors_windows,gate,ගේට්ටුව
 home.doors_windows,glass,වීදුරුව
 home.doors_windows,curtain rod,තිර දණ්ඩ
-home.doors_windows,shutter,ජනේල වහනය
+home.doors_windows,shutter,ජනේල පියන
 home.doors_windows,doorway,දොරටුව
 home.doors_windows,frame,රාමුව
 home.doors_windows,screen door,දැල් දොර
@@ -211,17 +211,17 @@ life.dairy_bakery,toast,ටෝස්ට්
 life.dairy_bakery,bun,බනිස්
 life.dairy_bakery,croissant,ක්‍රොසන්ට්
 life.dairy_bakery,flour,පිටි
-life.dairy_bakery,dough,පිටි ද්‍රව්‍ය
+life.dairy_bakery,dough,පිටි මෝලිය
 life.dairy_bakery,bakery,බේකරිය
 life.dairy_bakery,pie,පයි
 life.dairy_bakery,muffin,මෆින්
 life.dairy_bakery,baguette,බැගට්
 life.dairy_bakery,flatbread,පැතලි රොටි
-life.dairy_bakery,fresh cheese,අළුත් චීස්
+life.dairy_bakery,fresh cheese,නැවුම් චීස්
 life.dairy_bakery,ghee,ගිතෙල්
 life.dairy_bakery,cream cheese,ක්‍රීම් චීස්
 life.dairy_bakery,sliced bread,පෙති කළ පාන්
-life.dairy_bakery,whole wheat bread,සම්පූර්ණ ධාන්‍ය පාන්
+life.dairy_bakery,whole wheat bread,සම්පූර්ණ තිරිඟු පාන්
 life.dairy_bakery,egg,බිත්තරය
 life.dairy_bakery,baked,බේක් කළ
 life.meat_fish,chicken,කුකුල් මස්
@@ -235,7 +235,7 @@ life.meat_fish,salmon,සැමන්
 life.meat_fish,minced meat,කුට්ටි කළ මස්
 life.meat_fish,meatball,මස් බෝල
 life.meat_fish,kebab,කබාබ්
-life.meat_fish,grilled chicken,ගිනි පුච්චූ කුකුල්
+life.meat_fish,grilled chicken,ග්‍රිල් කළ කුකුල් මස්
 life.meat_fish,roast,පුළුස්සන ලද මස්
 life.meat_fish,steak,ස්ටේක්
 life.meat_fish,liver,අක්මාව
@@ -284,7 +284,7 @@ life.cooking_methods,chop,කපන්න
 life.cooking_methods,slice,පෙති කපන්න
 life.cooking_methods,peel,ලෙලි ඉවත් කරන්න
 life.cooking_methods,mix,මිශ්‍ර කරන්න
-life.cooking_methods,knead,ගුලි කරන්න
+life.cooking_methods,knead,අනාගන්න
 life.cooking_methods,pour,වත් කරන්න
 life.cooking_methods,season,රස කරන්න
 life.cooking_methods,wash vegetables,එළවළු සෝදන්න
@@ -319,7 +319,7 @@ life.restaurant,bowl,පාත්‍රය
 life.restaurant,reservation,වෙන් කිරීම
 life.restaurant,delicious,රසවත්
 life.restaurant,hungry,බඩගිනි
-life.restaurant,full,කෑමෙන් ඇති
+life.restaurant,full,බඩ පිරී ඇත
 life.restaurant,takeaway,රැගෙන යාමට
 life.restaurant,chef,සූපවේදියා
 life.personal_care,soap,සබන්
@@ -341,14 +341,14 @@ life.personal_care,mouthwash,කට සේදීමේ දියර
 life.personal_care,miswak,
 life.personal_care,face wash,මුහුණ සේදීමේ දියර
 life.personal_care,hand wash,අත් සේදීමේ දියර
-life.personal_care,bath,නැහැවීම
+life.personal_care,bath,නෑම
 life.personal_care,haircut,කොණ්ඩය කැපීම
 life.personal_care,beard,රැවුල
 life.personal_care,clean hands,පිරිසිදු අත්
 life.personal_care,hygiene,සනීපාරක්ෂාව
 life.personal_care,mirror,දර්පණය
 life.medical,medicine,බෙහෙත්
-life.medical,tablet,පෙති
+life.medical,tablet,පෙත්ත
 life.medical,syrup,සිරප්
 life.medical,injection,එන්නත
 life.medical,bandage,වෙළුම්පට්ටිය
@@ -451,7 +451,7 @@ life.hobbies,photography,ඡායාරූප ශිල්පය
 life.hobbies,gardening,උද්‍යාන වගාව
 life.hobbies,cooking,ආහාර පිසීම
 life.hobbies,fishing,මාළු ඇල්ලීම
-life.hobbies,hiking,කඳු නැගීම
+life.hobbies,hiking,කඳුකර ඇවිදීම
 life.hobbies,cycling,බයිසිකල් පැදීම
 life.hobbies,swimming,පිහිනීම
 life.hobbies,chess,චෙස්
@@ -514,17 +514,17 @@ life.appearance,pale,සුදුමැලි
 life.appearance,tanned,තඹ පැහැ
 life.appearance,wrinkle,රැළි
 life.appearance,face,මුහුණ
-life.appearance,height,උසමිනුම
+life.appearance,height,උස
 life.appearance,weight,බර
 life.senses,sight,ඇස් පෙනීම
 life.senses,hearing,ඇසීම
 life.senses,smell,ඝ්‍රාණය
 life.senses,taste,රස විඳීම
 life.senses,touch,ස්පර්ශය
-life.senses,see,බලන්න
+life.senses,see,දකින්න
 life.senses,hear,අසන්න
 life.senses,feel,දැනෙන්න
-life.senses,loud noise,ඝෝෂාව
+life.senses,loud noise,මහත් ඝෝෂාව
 life.senses,silence,නිශ්ශබ්දතාව
 life.senses,sweet taste,පැණි රස
 life.senses,bitter,කටුක
@@ -535,7 +535,7 @@ life.senses,rough,රළු
 life.senses,smooth,සුමට
 life.senses,hot,උණුසුම්
 life.senses,cold,සීතල
-life.senses,fragrant,සුවඳ
+life.senses,fragrant,සුවඳවත්
 life.senses,bright light,දීප්තිමත් ආලෝකය
 life.senses,sound,ශබ්දය
 life.senses,color,වර්ණය
@@ -612,7 +612,7 @@ study.science_lab,gas,වායුව
 study.science_lab,oxygen,ඔක්සිජන්
 study.science_lab,cell,සෛලය
 study.science_lab,laboratory,විද්‍යාගාරය
-study.computing,program,වැඩසටහන
+study.computing,program,පරිගණක වැඩසටහන
 study.computing,software,මෘදුකාංගය
 study.computing,hardware,දෘඩාංගය
 study.computing,file,ගොනුව
@@ -749,8 +749,8 @@ study.verbs_mind,wonder,පුදුම වෙන්න
 study.verbs_mind,guess,අනුමාන කරන්න
 study.verbs_mind,doubt,සැක කරන්න
 study.verbs_mind,hope,බලාපොරොත්තු වෙන්න
-study.verbs_mind,want,අවශ්‍ය වෙන්න
-study.verbs_mind,need,ඇවැසි වෙන්න
+study.verbs_mind,want,ඕනෑ වෙන්න
+study.verbs_mind,need,අවශ්‍ය වෙන්න
 study.verbs_mind,like,කැමති වෙන්න
 study.verbs_mind,prefer,වඩා කැමති වෙන්න
 study.verbs_mind,choose,තෝරන්න
@@ -773,7 +773,7 @@ study.business,meeting room,රැස්වීම් කාමරය
 study.business,project,ව්‍යාපෘතිය
 study.business,deadline,අවසාන දිනය
 study.business,budget,අයවැය
-study.business,client,සේවාදායකයා
+study.business,client,සේවාලාභියා
 study.business,partner,හවුල්කරු
 study.business,market,වෙළඳපොළ
 study.business,product,නිෂ්පාදනය
@@ -782,7 +782,7 @@ study.business,report,වාර්තාව
 study.business,goal,ඉලක්කය
 study.business,team leader,කණ්ඩායම් නායක
 study.business,interview,සම්මුඛ පරීක්ෂණය
-study.business,resume,චරිතාපදානය
+study.business,resume,ජීව දත්ත පත්‍රය
 study.business,trade,වෙළඳාම
 study.documents,document,ලේඛනය
 study.documents,form,පෝරමය
@@ -822,7 +822,7 @@ study.media_news,documentary,වාර්තා චිත්‍රපටය
 study.media_news,weather forecast,කාලගුණ අනාවැකිය
 study.media_news,advertisement,දැන්වීම
 study.media_news,source,මූලාශ්‍රය
-study.media_news,fact,කරුණ
+study.media_news,fact,සත්‍ය කරුණ
 study.media_news,opinion,මතය
 study.media_news,channel,නාලිකාව
 study.media_news,podcast,පොඩ්කාස්ට්
@@ -867,7 +867,7 @@ study.exams_study,notebook,සටහන් පොත
 study.exams_study,textbook,පෙළ පොත
 study.exams_study,timetable,කාලසටහන
 study.exams_study,schedule,උපලේඛනය
-study.exams_study,revision,නැවත පරීක්ෂා කිරීම
+study.exams_study,revision,පුනරීක්ෂණය
 study.exams_study,score,ලකුණු
 study.exams_study,diploma,ඩිප්ලෝමාව
 study.exams_study,degree,උපාධිය
@@ -931,15 +931,15 @@ study.calendar,September,සැප්තැම්බර්
 study.calendar,October,ඔක්තෝබර්
 study.calendar,November,නොවැම්බර්
 study.calendar,December,දෙසැම්බර්
-study.calendar,season,සෘතුව
+study.calendar,season,ඍතුව
 study.calendar,spring,වසන්තය
-study.calendar,summer,ග්‍රීෂ්මය
+study.calendar,summer,ගිම්හානය
 study.calendar,autumn,සරත් සමය
 study.calendar,winter,ශීත සමය
 study.calendar,hour,පැය
 study.calendar,minute,මිනිත්තුව
 study.calendar,second,තත්පරය
-study.calendar,noon,මධ්‍යහ්නය
+study.calendar,noon,මධ්‍යාහ්නය
 study.calendar,midnight,මැදියම
 study.calendar,calendar,දින දර්ශනය
 study.calendar,day of the month,මාසයේ දිනය
@@ -988,7 +988,7 @@ world.water_sea,ship,නැව
 world.water_sea,sail,රුවල
 world.water_sea,anchor,ලංගරය
 world.water_sea,lighthouse,ප්‍රදීපාගාරය
-world.water_sea,shell,බෙල්ල
+world.water_sea,shell,සිප්පි කටුව
 world.water_sea,coral,කොරල්
 world.water_sea,sand,වැලි
 world.water_sea,deep,ගැඹුරු
@@ -1053,9 +1053,9 @@ world.plants_trees,plant,ශාකය
 world.farm,farm,ගොවිපල
 world.farm,farmer,ගොවියා
 world.farm,field,කෙත
-world.farm,crop,අස්වැන්න
+world.farm,crop,බෝගය
 world.farm,harvest,අස්වනු නෙළීම
-world.farm,plow,හීය
+world.farm,plow,නගුල
 world.farm,tractor,ට්‍රැක්ටරය
 world.farm,barn,අටුව
 world.farm,irrigation,වාරිමාර්ග
@@ -1063,11 +1063,11 @@ world.farm,wheat,තිරිඟු
 world.farm,rice,සහල්
 world.farm,corn,ඉරිඟු
 world.farm,barley,බාර්ලි
-world.farm,orchard,පලතුරු වතුය
+world.farm,orchard,පලතුරු වත්ත
 world.farm,greenhouse,හරිතාගාරය
 world.farm,fertilizer,පොහොර
 world.farm,soil,පස
-world.farm,scarecrow,කුරුලු බිය
+world.farm,scarecrow,කුරුළු පඹයා
 world.farm,well water,ළිං වතුර
 world.farm,hay,වියළි තණකොළ
 world.farm,sheep,බැටළුවා
@@ -1095,10 +1095,10 @@ world.space,universe,විශ්වය
 world.space,satellite,චන්ද්‍රිකාව
 world.space,space,අභ්‍යවකාශය
 world.space,light year,ආලෝක වර්ෂය
-world.space,crescent moon,නව සඳ
+world.space,crescent moon,අඩ සඳ
 world.space,full moon,පුර සඳ
 world.space,night sky,රාත්‍රී අහස
-world.environment,nature,ස්වාභාවික පරිසරය
+world.environment,nature,ස්වභාවධර්මය
 world.environment,environment,පරිසරය
 world.environment,pollution,දූෂණය
 world.environment,recycling,ප්‍රතිචක්‍රීකරණය
@@ -1181,7 +1181,7 @@ world.airport,customs,රේගුව
 world.airport,gate,පිවිසුම් දොරටුව
 world.airport,runway,ධාවන පථය
 world.airport,pilot,ගුවන් නියමුවා
-world.airport,passenger,ගමන්කරු
+world.airport,passenger,මගියා
 world.airport,departure,පිටත්වීම
 world.airport,arrival,පැමිණීම
 world.airport,delay,ප්‍රමාදය
@@ -1192,11 +1192,11 @@ world.airport,visa,වීසා
 world.airport,baggage claim,ගමන් බඩු ලබා ගැනීම
 world.airport,take off,ගුවන්ගත වීම
 world.airport,land,ගොඩබැසීම
-world.airport,round trip,ආපසු යන ගමන සහිත
+world.airport,round trip,යෑම සහ ඒම
 world.airport,terminal,ටර්මිනලය
 world.hotel_tourism,hotel,හෝටලය
 world.hotel_tourism,room,කාමරය
-world.hotel_tourism,reception,පිළිගැනීම
+world.hotel_tourism,reception,පිළිගැනීමේ අංශය
 world.hotel_tourism,reservation,කාමර වෙන් කිරීම
 world.hotel_tourism,key card,යතුරු කාඩ්පත
 world.hotel_tourism,breakfast included,උදේ ආහාරය ඇතුළත්
@@ -1205,10 +1205,10 @@ world.hotel_tourism,guide,මඟපෙන්වන්නා
 world.hotel_tourism,tour,චාරිකාව
 world.hotel_tourism,souvenir,සිහිවටනය
 world.hotel_tourism,postcard,තැපැල් පත
-world.hotel_tourism,sightseeing,නැරඹීම
+world.hotel_tourism,sightseeing,දර්ශන නැරඹීම
 world.hotel_tourism,camera,කැමරාව
-world.hotel_tourism,map,ගමන් සිතියම
-world.hotel_tourism,vacation,විවේක කාලය
+world.hotel_tourism,map,සිතියම
+world.hotel_tourism,vacation,නිවාඩුව
 world.hotel_tourism,check out,නික්මීම
 world.hotel_tourism,room for one,තනි කාමරය
 world.hotel_tourism,double room,ද්විත්ව කාමරය
@@ -1229,7 +1229,7 @@ world.sports_fitness,coach,පුහුණුකරු
 world.sports_fitness,team sport,කණ්ඩායම් ක්‍රීඩාව
 world.sports_fitness,match,ක්‍රීඩා තරගය
 world.sports_fitness,goal,ගෝලය
-world.sports_fitness,referee,තීරකයා
+world.sports_fitness,referee,තරග විනිසුරුවරයා
 world.sports_fitness,winner,ජයග්‍රාහකයා
 world.sports_fitness,loser,පරාජිතයා
 world.sports_fitness,medal,පදක්කම
@@ -1240,8 +1240,8 @@ world.sports_fitness,wrestling,මල්ලවපොර
 world.sports_fitness,archery,ඊතල විදීම
 world.sports_fitness,jogging,සෙමින් දිවීම
 world.sports_fitness,sweat,දහඩිය
-world.sports_fitness,warm up,උණුසුම් කිරීම
-world.sports_fitness,fit,යෝග්‍ය
+world.sports_fitness,warm up,ශරීරය උණුසුම් කිරීම
+world.sports_fitness,fit,ශාරීරිකව නිරෝගී
 world.professions,doctor,වෛද්‍යවරයා
 world.professions,teacher,ගුරුවරයා
 world.professions,engineer,ඉංජිනේරුවා
@@ -1270,11 +1270,11 @@ world.professions,pharmacist,ඖෂධවේදියා
 world.workplace_tools,computer desk,පරිගණක මේසය
 world.workplace_tools,stapler,ස්ටේප්ලරය
 world.workplace_tools,scissors,කතුර
-world.workplace_tools,ruler,කෝදුව
+world.workplace_tools,ruler,මිනුම් කෝදුව
 world.workplace_tools,pencil,පැන්සල
 world.workplace_tools,eraser,මකනය
 world.workplace_tools,marker,මාකරය
-world.workplace_tools,notepad,සටහන් පුවරුව
+world.workplace_tools,notepad,සටහන් පොත
 world.workplace_tools,calculator,ගණක යන්ත්‍රය
 world.workplace_tools,whiteboard,සුදු පුවරුව
 world.workplace_tools,projector,ප්‍රක්ෂේපකය
@@ -1284,17 +1284,17 @@ world.workplace_tools,helmet,හෙල්මට්ටුව
 world.workplace_tools,gloves,අත්වැසුම්
 world.workplace_tools,safety glasses,ආරක්ෂිත කණ්ණාඩි
 world.workplace_tools,uniform,නිල ඇඳුම
-world.workplace_tools,badge,තිලකය
+world.workplace_tools,badge,ලාංඡනය
 world.workplace_tools,forklift,ෆෝක්ලිෆ්ට් එක
 world.workplace_tools,crane,ක්‍රේන් එක
 world.workplace_tools,bulldozer,බුල්ඩෝසරය
-world.workplace_tools,wheelbarrow,අත් ට්‍රොලිය
+world.workplace_tools,wheelbarrow,අත් කරත්තය
 world.workplace_tools,workbench,වැඩ මේසය
 world.safety,danger,අනතුර
 world.safety,safe,ආරක්ෂිත
 world.safety,careful,පරෙස්සම්කාරී
 world.safety,fire,ගින්න
-world.safety,fire extinguisher,ගිනි නිවනය
+world.safety,fire extinguisher,ගිනි නිවන උපකරණය
 world.safety,emergency exit,හදිසි පිටවීමේ දොර
 world.safety,help,සහාය
 world.safety,police,පොලිසිය
@@ -1303,12 +1303,12 @@ world.safety,alarm,අනතුරු ඇඟවීම
 world.safety,first aid kit,ප්‍රථමාධාර කට්ටලය
 world.safety,seat belt safety,ආසන පටිය පැළඳීම
 world.safety,helmet safety,හෙල්මට් පැළඳීම
-world.safety,crosswalk,මාර්ග හරස් ඉරි
-world.safety,traffic light,ගමනාගමන සංඥා
+world.safety,crosswalk,පදික මාරුව
+world.safety,traffic light,ගමනාගමන සංඥා පහන
 world.safety,red light,රතු එළිය
 world.safety,green light,කොළ එළිය
 world.safety,speed limit,වේග සීමාව
-world.safety,accident,රිය අනතුර
+world.safety,accident,අනතුර
 world.safety,lost,අතරමං වූ
 world.safety,slippery,ලිස්සන
 world.safety,do not touch,අත නොතබන්න
@@ -1323,7 +1323,7 @@ world.directions,here,මෙහි
 world.directions,there,එහි
 world.directions,far,දුර
 world.directions,near,ආසන්න
-world.directions,corner,කොනිය
+world.directions,corner,කොන
 world.directions,intersection,හන්දිය
 world.directions,turn left,වමට හැරෙන්න
 world.directions,turn right,දකුණට හැරෙන්න
@@ -1348,7 +1348,7 @@ world.shapes_sizes,curve,වක්‍රය
 world.shapes_sizes,big,ලොකු
 world.shapes_sizes,small,පොඩි
 world.shapes_sizes,huge,විශාල
-world.shapes_sizes,tiny,කුඩා
+world.shapes_sizes,tiny,ඉතා කුඩා
 world.shapes_sizes,wide,පළල්
 world.shapes_sizes,narrow,පටු
 world.shapes_sizes,long,දිගු
@@ -1373,7 +1373,7 @@ world.materials,aluminum,ඇලුමිනියම්
 world.materials,glass material,වීදුරු
 world.materials,plastic material,ප්ලාස්ටික්
 world.materials,rubber,රබර්
-world.materials,leather,සම
+world.materials,leather,හම
 world.materials,cotton fabric,කපු රෙදි
 world.materials,wool,ලොම්
 world.materials,silk,සේද
@@ -1415,23 +1415,23 @@ world.farm_pets,horse,අශ්වයා
 world.farm_pets,donkey,බූරුවා
 world.farm_pets,cow farm,එළදෙන
 world.farm_pets,buffalo,මී හරකා
-world.farm_pets,goat farm,එළු දෙනා
-world.farm_pets,sheep farm,බැටළු දෙනා
+world.farm_pets,goat farm,එළුවා
+world.farm_pets,sheep farm,බැටළුවා
 world.farm_pets,rooster,පිරිමි කුකුළා
 world.farm_pets,duck,තාරාවා
 world.farm_pets,goose,ගූස් කුරුල්ලා
 world.farm_pets,pigeon,පරවියා
 world.farm_pets,parrot,ගිරවා
-world.farm_pets,fish pet,ඇක්වේරියම් මාළු
+world.farm_pets,fish pet,සුරතල් මාළුවා
 world.farm_pets,hamster,හැම්ස්ටරය
 world.farm_pets,kitten,බළල් පැටියා
-world.farm_pets,puppy,බල්ලන් පැටියා
+world.farm_pets,puppy,බලු පැටියා
 world.farm_pets,calf,වස්සා
 world.farm_pets,lamb animal,බැටළු පැටවා
 world.farm_pets,pet food,සුරතල් සත්ව ආහාර
 world.farm_pets,pet,සුරතල් සතා
 world.farm_pets,cage,කූඩුව
-world.farm_pets,leash,බල්ලු ලණුව
+world.farm_pets,leash,බල්ලාගේ ලණුව
 world.birds_insects,bird,කුරුල්ලා
 world.birds_insects,eagle,රාජාලියා
 world.birds_insects,owl,බකමූණා
@@ -1466,33 +1466,33 @@ world.sea_life,starfish,තරු මාළුවා
 world.sea_life,seahorse,මුහුදු අශ්වයා
 world.sea_life,crab animal,කකුළුවා
 world.sea_life,lobster,ලොබ්ස්ටර්
-world.sea_life,seal,මුද්‍රා සතා
+world.sea_life,seal,සීල් සතා
 world.sea_life,turtle sea,මුහුදු ඉබ්බා
 world.sea_life,clam,බෙල්ලා
 world.sea_life,seaweed,මුහුදු පාසි
-world.sea_life,fin,මත්ස්‍ය පියාපත
+world.sea_life,fin,වරල
 world.sea_life,scales,කොරපොතු
 world.sea_life,gills,කරමල්
 world.sea_life,school of fish,මාළු රංචුව
-life.body_health,skin,ඇඟ සම
+life.body_health,skin,සම
 life.body_health,lip,තොල
 life.body_health,forehead,නළල
 life.body_health,eyebrow,ඇහි බැම
-life.body_health,eyelash,ඇහි පිහාටු
+life.body_health,eyelash,ඇහි පිහාටුව
 life.body_health,palm,අත්ල
 life.body_health,fist,මිට
 life.body_health,thumb,මාපටැඟිල්ල
 life.body_health,nail,නියපොත්ත
 life.body_health,wrist,මැණික්කටුව
 life.body_health,ankle,වළලුකර
-life.body_health,toe,පාදඟිල්ල
+life.body_health,toe,පා ඇඟිල්ල
 life.body_health,waist,ඉණ
 life.body_health,throat,උගුර
-life.body_health,lung,පෙණහළු
+life.body_health,lung,පෙණහල්ල
 life.body_health,kidney,වකුගඩුව
 life.body_health,spine,කොඳු නාරටිය
 life.body_health,vein,නහරය
-life.body_health,tear,කඳුළු
+life.body_health,tear,කඳුළ
 life.body_health,voice,හඬ
 life.relationships,man,පිරිමියා
 life.relationships,woman,ස්ත්‍රිය
@@ -1586,15 +1586,15 @@ life.produce,cabbage,ගෝවා
 life.produce,peas,පීස්
 life.produce,beans,බෝංචි
 life.produce,okra,බණ්ඩක්කා
-life.produce,radish,රබු
+life.produce,radish,රාබු
 life.produce,beetroot,බීට්රූට්
 life.produce,pumpkin,වට්ටක්කා
 life.produce,lettuce,ලෙටිස්
 life.produce,coriander,කොත්තමල්ලි
 life.produce,parsley,පාස්ලි
-life.produce,mint,උදා
+life.produce,mint,මිංචි කොළ
 life.produce,green chili,අමු මිරිස්
-life.spices_grains,oil,ගස් තෙල්
+life.spices_grains,oil,තෙල්
 life.spices_grains,salt,ලුණු
 life.spices_grains,black pepper,ගම්මිරිස්
 life.spices_grains,cumin,සූදුරු
@@ -1612,14 +1612,14 @@ life.spices_grains,baking powder,බේකින් පවුඩර්
 life.spices_grains,sesame,තල
 life.spices_grains,saffron spice,කුංකුමා
 life.spices_grains,ginger root,ඉඟුරු
-life.spices_grains,garlic clove,සුදු ළූනු
+life.spices_grains,garlic clove,සුදු ළූනු බික
 life.spices_grains,cooking oil,ආහාර තෙල්
 life.clothing,shirt,කමිසය
 life.clothing,trousers,කලිසම
 life.clothing,dress,ගවුම
 life.clothing,skirt,සායක්
 life.clothing,coat,කෝට් එක
-life.clothing,sweater,සැටර් එක
+life.clothing,sweater,ස්වේටරය
 life.clothing,belt,පටිය
 life.clothing,socks,මේස්
 life.clothing,shoes,සපත්තු
@@ -1628,17 +1628,17 @@ life.clothing,boots,බූට්ස්
 life.clothing,pocket,සාක්කුව
 life.clothing,button,බොත්තම
 life.clothing,zipper,සිප් එක
-life.clothing,sleeve,අත් කොටස
+life.clothing,sleeve,ඇඳුමේ අත
 life.clothing,collar,කරපටිය
 life.clothing,pajamas,පිජාමාව
 life.clothing,traditional dress,සාම්ප්‍රදායික ඇඳුම
 life.clothing,headscarf,හිස් ආවරණය
-life.clothing,turban,රෙදි පටිය
+life.clothing,turban,තලප්පාව
 life.clothing,cap,කැප් එක
 life.clothing,raincoat,වැසි කබාය
 life.clothing,gloves clothing,අත් ආවරණ
 life.clothing,umbrella,කුඩය
-life.clothing,uniform clothing,ඒකාකාර ඇඳුම
+life.clothing,uniform clothing,නිල ඇඳුම
 home.furniture,sofa bed,සෝෆා ඇඳ
 home.furniture,bunk bed,දෙමහල් ඇඳ
 home.furniture,dressing table,සැරසිලි මේසය
@@ -1654,8 +1654,8 @@ home.house_rooms,terrace,ටෙරස් එක
 home.house_rooms,porch,ආලින්දය
 home.house_rooms,courtyard,මැද මිදුල
 home.house_rooms,pantry,ආහාර ගබඩාව
-home.house_rooms,stairs,පඩි
-home.house_rooms,chimney,දුම් කුලුණ
+home.house_rooms,stairs,පඩිපෙළ
+home.house_rooms,chimney,දුම් කුළුණ
 home.house_rooms,fence,වැට
 home.tools_repair,paint,තීන්ත
 home.tools_repair,paint roller,තීන්ත රෝලරය
@@ -1678,27 +1678,27 @@ home.electronics,wifi,වයිෆයි
 home.electronics,bluetooth,බ්ලූටූත්
 home.electronics,touch screen,ස්පර්ශ තිරය
 home.electronics,fan,පංකාව
-home.electronics,air conditioner,වායු සමනය
+home.electronics,air conditioner,වායු සමීකරණ යන්ත්‍රය
 home.electronics,heater,තාපකය
 home.electronics,refrigerator,ශීතකරණය
 home.electronics,microwave,මයික්‍රෝවේව් උදුන
-home.electronics,vacuum cleaner,රික්ත ශුද්ධකය
+home.electronics,vacuum cleaner,වැකුම් ක්ලීනරය
 home.electronics,water heater,ජල තාපකය
 home.electronics,electric kettle,විදුලි කේතලය
 home.electronics,remote battery,රිමෝට් බැටරිය
 home.electronics,power cut,විදුලිය විසන්ධි වීම
 home.electronics,turn on,ක්‍රියාත්මක කරන්න
-home.electronics,turn off,නවත්වන්න
+home.electronics,turn off,අක්‍රිය කරන්න
 home.electronics,charge,ආරෝපණය කරන්න
 home.electronics,plug in,සම්බන්ධ කරන්න
 life.drinks,cup of tea,තේ කෝප්පයක්
 life.drinks,cup of water,වතුර කෝප්පයක්
-life.drinks,glass,වීදුරු කෝප්පය
+life.drinks,glass,වීදුරුව
 life.drinks,bottle,බෝතලය
 life.drinks,jug,ජෝගුව
 life.drinks,straw,ස්ට්‍රෝ එක
 life.drinks,sugar in tea,තේ වලට සීනි
-life.drinks,black tea,සාදා තේ
+life.drinks,black tea,කළු තේ
 life.drinks,spiced tea,කුළුබඩු තේ
 life.drinks,sweet drink,පැණිරස පානය
 life.drinks,sip,උගුරක් බොන්න
@@ -1715,18 +1715,18 @@ life.dairy_bakery,cereal,ධාන්‍ය ආහාර
 life.dairy_bakery,omelette,ඔම්ලට්
 life.dairy_bakery,boiled egg,තම්බපු බිත්තරය
 life.dairy_bakery,fried egg,බැදපු බිත්තරය
-life.dairy_bakery,whipped cream,ගැස්සූ ක්‍රීම්
+life.dairy_bakery,whipped cream,විප්ඩ් ක්‍රීම්
 life.dairy_bakery,loaf,පාන් ගෙඩිය
-life.dairy_bakery,crumb,කැබිලි
+life.dairy_bakery,crumb,පාන් කුඩු
 life.dairy_bakery,crust,පාන් පොත්ත
 life.meat_fish,rice and chicken,බත් සහ කුකුළු මස්
 life.meat_fish,fish curry,මාළු කරි
-life.meat_fish,chicken breast,කුකුළු පියයුරු
+life.meat_fish,chicken breast,කුකුළු පපුව මස්
 life.meat_fish,goat meat,එළු මස්
 life.meat_fish,sausage,සොසේජස්
 life.meat_fish,fresh meat,නැවුම් මස්
 life.meat_fish,fishing net,මාළු දැල
-life.meat_fish,fishbone,මාළු ඇට
+life.meat_fish,fishbone,මාළු කටුව
 life.meat_fish,egg,බිත්තරය
 life.restaurant,waitress,වේටර් කාන්තාව
 life.restaurant,buffet,බෆේ
@@ -1734,8 +1734,8 @@ life.restaurant,fast food,ඉක්මන් ආහාර
 life.restaurant,café,කැෆේ
 life.restaurant,canteen,කැන්ටිම
 life.restaurant,sweet dish,පැණිරස ආහාරය
-life.restaurant,spicy food,කුළු බඩු ඇති ආහාර
-life.restaurant,not spicy,කුළුබඩු නැති
+life.restaurant,spicy food,සැර ආහාර
+life.restaurant,not spicy,සැර නැති
 life.restaurant,water please,කරුණාකර වතුර
 life.restaurant,the bill please,කරුණාකර බිල
 life.restaurant,enjoy your meal,සුවෙන් අනුභව කරන්න
@@ -1753,11 +1753,11 @@ life.personal_care,bath towel,නාන තුවාය
 life.personal_care,hair dryer,හිස වේළනය
 life.personal_care,cream,ක්‍රීම්
 life.personal_care,henna,මයිලාඤ්චි
-life.personal_care,kohl,කජ්ජල
+life.personal_care,kohl,අඳුන්
 life.personal_care,oil massage,තෙල් ඉලීම
 life.medical,sick,රෝගී
 life.medical,sore throat,උගුර රිදීම
-life.medical,runny nose,නාසය දියවීම
+life.medical,runny nose,නාසයෙන් දියර ගැලීම
 life.medical,sneeze,කිවිසුම
 life.medical,dizzy,කරකැවිල්ල
 life.medical,vomit,වමනය
@@ -1771,10 +1771,10 @@ life.medical,cough syrup,කැස්ස සිරප්
 life.medical,painkiller,වේදනා නාශකය
 life.medical,ointment,ආලේපනය
 life.medical,wheelchair,රෝද පුටුව
-life.medical,crutches,ආධාරක ලී
+life.medical,crutches,කිහිලි කරු
 life.medical,health,සෞඛ්‍යය
-life.medical,rest,සැහැල්ලුව
-life.shopping,bargain,මිල කතා කිරීම
+life.medical,rest,විවේකය
+life.shopping,bargain,කේවල් කිරීම
 life.shopping,sale,අලෙවිය
 life.shopping,brand,වෙළඳ නාමය
 life.shopping,label,ලේබලය
@@ -1786,7 +1786,7 @@ life.shopping,try on,ඇඳ බලන්න
 life.shopping,fitting room,ඇඳුම් මාරු කාමරය
 life.shopping,return,ආපසු දෙන්න
 life.shopping,refund,මුදල් ආපසු ගෙවීම
-life.shopping,online shopping,මාර්ගගත සාප්පු
+life.shopping,online shopping,මාර්ගගත සාප්පු සවාරිය
 life.shopping,delivery,බෙදාහැරීම
 life.shopping,order online,මාර්ගගතව ඇණවුම් කරන්න
 life.shopping,shopping mall,සාප්පු සංකීර්ණය
@@ -1801,7 +1801,7 @@ life.hobbies,board game,පුවරු ක්‍රීඩාව
 life.hobbies,carrom,කැරම්
 life.hobbies,ludo,ලූඩෝ
 life.hobbies,jigsaw,ජිග්සෝ
-life.hobbies,embroidery,කසිකම්
+life.hobbies,embroidery,එම්බ්‍රොයිඩරි
 life.hobbies,pottery,මැටි භාණ්ඩ සෑදීම
 life.hobbies,woodwork,ලී වැඩ
 life.hobbies,storytelling,කතා කීම
