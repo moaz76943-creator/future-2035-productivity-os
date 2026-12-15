@@ -629,7 +629,7 @@
   "startupErrorCipher": "این دستگاه از فضای ذخیره رمزگذاری‌شده‌ای که برنامه نیاز دارد پشتیبانی نمی‌کند. چیزی بدون رمزگذاری ذخیره نشده است.",
   "startupErrorRetry": "تلاش دوباره",
   "flashcardsDueBanner": "{count, plural, one{{count} کارت آماده مرور است} other{{count} کارت آماده مرور است}}",
-  "flashcardsDueCount": "{count} سررسید",
+  "flashcardsDueCount": "{count} آماده مرور",
   "flashcardsMatureRing": "کارت‌های تثبیت‌شده: {percent}",
   "flashcardsValidationNonNegative": "0 یا بیشتر وارد کنید",
   "flashcardsSearchCards": "جستجوی کارت‌ها",

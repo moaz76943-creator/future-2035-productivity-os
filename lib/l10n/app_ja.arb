@@ -567,7 +567,7 @@
   "analyticsHabitsNone": "進行中の習慣はありません",
   "analyticsRetentionNote": "定着カードのうち思い出せた割合",
   "analyticsBarValue": "{name}：{value}",
-  "assistantWorkloadRule": "空き時間は平日（{days}）の{start}〜{end}から時刻のある予定を除いて計算します。見積もり作業量は、今後7日以内が期限の未完了タスクの見積もりの合計です。",
+  "assistantWorkloadRule": "空き時間は勤務日（{days}）の{start}〜{end}から時刻のある予定を除いて計算します。見積もり作業量は、今後7日以内が期限の未完了タスクの見積もりの合計です。",
   "assistantWorkdaysMonFri": "月曜〜金曜",
   "assistantWorkdaysSunThu": "日曜〜木曜",
   "assistantWorkloadDayOff": "休日",
