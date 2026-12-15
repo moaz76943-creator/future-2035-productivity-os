@@ -656,3 +656,7 @@ Reviewed 50 more packs/hand chunks (5,096 rows) and corrected 16 strings. Verifi
 ## Batch 93 · Review next 50 packs/hand chunks
 
 Reviewed 50 more packs/hand chunks (3,862 rows) and corrected 229 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 94 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,420 rows) and corrected 2,217 truncated compound strings. Verified all 71 locales. No native speaker has reviewed these words.

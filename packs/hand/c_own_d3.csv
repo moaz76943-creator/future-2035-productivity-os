@@ -3,15 +3,15 @@ study.grammar_links,consequently,نتيجة لذلك,posljedično,posljedično,,
 study.grammar_links,equally,بالتساوي,jednako,jednako,,еднакво,εξίσου
 study.grammar_links,evidently,من الواضح,očito,očigledno,,очевидно,προφανώς
 study.grammar_links,explicitly,صراحة,izričito,izričito,,изрично,ρητά
-study.grammar_links,first,أولا,prvi,prvi,,,
+study.grammar_links,first,أولا,prvo,prvo,,,
 study.grammar_links,firstly,أولا,prvo,prvo,,,
 study.grammar_links,formerly,سابقا,prije,ranije,,,
 study.grammar_links,further,أبعد,dalje,dalje,,,
-study.grammar_links,furthermore,علاوة على ذلك,nadalje,,,освен,
+study.grammar_links,furthermore,علاوة على ذلك,nadalje,,,освен това,
 study.grammar_links,if,إذا,ako,ako,,,
 study.grammar_links,likewise,كذلك,,takođe,,,
 study.grammar_links,namely,أي,naime,naime,,именно,
-study.grammar_links,nevertheless,مع ذلك,ipak,ipak,,въпреки,
+study.grammar_links,nevertheless,مع ذلك,ipak,ipak,,въпреки това,
 study.grammar_links,notably,خصوصا,osobito,posebno,,особено,
 study.grammar_links,precisely,تحديدا,točno,tačno,,точно,ακριβώς
 study.grammar_links,previously,سابقا,prethodno,prethodno,,,
@@ -22,18 +22,18 @@ study.grammar_links,while,أثناء,dok,dok,,,
 study.language_learning,adjective,صفة,pridjev,,,прилагателно,επίθετο
 study.language_learning,adverb,ظرف,prilog,,,наречие,επίρρημα
 study.language_learning,antonym,ضد,antonim,,,антоним,αντώνυμο
-study.language_learning,capital letter,حرف كبير,majuskula,,,главна,κεφαλαίο
+study.language_learning,capital letter,حرف كبير,majuskula,,,главна буква,κεφαλαίο γράμμα
 study.language_learning,dialect,لهجة,dijalekt,dijalekt,дијалекат,диалект,διάλεκτος
-study.language_learning,feminine,مؤنث,ženski,,,женски,θηλυκό
-study.language_learning,flashcard,بطاقة تعليمية,kartica,,,картичка,κάρτα
-study.language_learning,foreign language,لغة أجنبية,strani,,,чужд,ξένη
-study.language_learning,grammar rule,قاعدة نحوية,gramatika,,,граматика,γραμματική
+study.language_learning,feminine,مؤنث,ženski rod,,,женски род,θηλυκό
+study.language_learning,flashcard,بطاقة تعليمية,obrazovna kartica,,,учебна картичка,εκπαιδευτική κάρτα
+study.language_learning,foreign language,لغة أجنبية,strani jezik,,,чужд език,ξένη γλώσσα
+study.language_learning,grammar rule,قاعدة نحوية,gramatičko pravilo,,,граматично правило,γραμματικός κανόνας
 study.language_learning,idiom,تعبير اصطلاحي,idiom,,,идиом,ιδίωμα
 study.language_learning,listening,استماع,slušanje,,,слушане,ακρόαση
-study.language_learning,masculine,مذكر,muški,,,мъжки,αρσενικό
-study.language_learning,mother tongue,لغة أم,materinski,,,майчин,μητρική
+study.language_learning,masculine,مذكر,muški rod,,,мъжки род,αρσενικό
+study.language_learning,mother tongue,لغة أم,materinski jezik,,,майчин език,μητρική γλώσσα
 study.language_learning,noun,اسم,imenica,,,съществително,ουσιαστικό
-study.language_learning,plural,جمع,množina,,,множествено,πληθυντικός
+study.language_learning,plural,جمع,množina,,,множествено число,πληθυντικός αριθμός
 study.language_learning,preposition word,حرف جر,prijedlog,prijedlog,предлог,предлог,πρόθεση
 study.language_learning,pronoun,ضمير,zamjenica,,,местоимение,αντωνυμία
 study.language_learning,proverb,مثل,poslovica,,,,
@@ -49,106 +49,106 @@ study.math,cylinder,أسطوانة,valjak,,,цилиндър,κύλινδρος
 study.math,diameter,قطر,promjer,,,диаметър,διάμετρος
 study.math,equals,يساوي,jednako,,,равно,ίσον
 study.math,graph,رسم بياني,graf,,,графика,γράφημα
-study.math,greater than,أكبر من,veće,,,по,μεγαλύτερο
-study.math,less than,أصغر من,manje,,,,μικρότερο
+study.math,greater than,أكبر من,veće od,,,по-голямо от,μεγαλύτερο από
+study.math,less than,أصغر من,manje od,,,,μικρότερο από
 study.math,maximum,أقصى,maksimum,,,максимум,μέγιστο
 study.math,minimum,أدنى,minimum,,,минимум,ελάχιστο
 study.math,minus,ناقص,minus,,,минус,πλην
 study.math,multiple,مضاعف,višekratnik,,,кратно,πολλαπλάσιο
-study.math,negative number,عدد سالب,negativan,,,отрицателно,αρνητικός
-study.math,positive number,عدد موجب,pozitivan,,,положително,θετικός
-study.math,prime number,عدد أولي,prost,,,просто,πρώτος
+study.math,negative number,عدد سالب,negativan broj,,,отрицателно число,αρνητικός αριθμός
+study.math,positive number,عدد موجب,pozitivan broj,,,положително число,θετικός αριθμός
+study.math,prime number,عدد أولي,prost broj,,,просто число,πρώτος αριθμός
 study.math,probability,احتمال,vjerojatnost,,,вероятност,πιθανότητα
 study.math,radius,نصف قطر,polumjer,,,радиус,ακτίνα
 study.math,ratio,نسبة,omjer,,,съотношение,λόγος
 study.math,remainder,باقي,ostatak,,,остатък,υπόλοιπο
 study.math,sphere,كرة,kugla,,,,
-study.math,square root,جذر تربيعي,korijen,,,корен,ρίζα
+study.math,square root,جذر تربيعي,kvadratni korijen,,,квадратен корен,τετραγωνική ρίζα
 study.math,statistics,إحصاء,statistika,,,статистика,στατιστική
-study.math,whole number,عدد صحيح,cijeli,,,цяло,ακέραιος
+study.math,whole number,عدد صحيح,cijeli broj,,,цяло число,ακέραιος αριθμός
 study.media_news,breaking news,خبر عاجل,,,,,
 study.media_news,comment,تعليق,komentar,komentar,,коментар,σχόλιο
 study.media_news,editor,محرر,urednik,urednik,,редактор,συντάκτης
 study.media_news,episode,حلقة,epizoda,epizoda,,епизод,επεισόδιο
-study.media_news,fake news,أخبار كاذبة,lažne,lažne,,фалшиви,ψευδείς
+study.media_news,fake news,أخبار كاذبة,lažne vijesti,lažne vijesti,,фалшиви новини,ψευδείς ειδήσεις
 study.media_news,film,فيلم,film,film,,филм,ταινία
-study.media_news,hashtag,وسم,hashtag,hashtag,,хаштаг,χάστα
-study.media_news,like button,إعجاب,sviđa,sviđa,,харесване,μου
-study.media_news,newspaper stand,كشك جرائد,kiosk,kiosk,,павилион,περίπτερο
+study.media_news,hashtag,وسم,hashtag,hashtag,,хаштаг,χάσταγκ
+study.media_news,like button,إعجاب,gumb sviđa mi se,dugme sviđa mi se,,бутон харесване,κουμπί μου αρέσει
+study.media_news,newspaper stand,كشك جرائد,kiosk s novinama,kiosk s novinama,,павилион за вестници,περίπτερο εφημερίδων
 study.media_news,reporter,مراسل,reporter,reporter,,репортер,ρεπόρτερ
 study.media_news,series,مسلسل,serija,serija,,сериал,σειρά
-study.media_news,share,مشاركة,dijeliti,dijeliti,,споделям,μοιράζομαι
-study.media_news,sports news,أخبار رياضية,sport,sport,,спорт,αθλητικά
+study.media_news,share,يشارك,dijeliti,dijeliti,,споделям,μοιράζομαι
+study.media_news,sports news,أخبار رياضية,sportske vijesti,sportske vijesti,,спортни новини,αθλητικά νέα
 study.media_news,trailer,مقطع دعائي,najava,najava,,трейлър,τρέιλερ
-study.media_news,weather report,تقرير الطقس,prognoza,prognoza,прогноза,прогноза,πρόγνωση
-study.numbers_time,agenda,جدول أعمال,dnevni,dnevni,,дневен,
+study.media_news,weather report,تقرير الطقس,vremenska prognoza,vremenska prognoza,временска прогноза,прогноза за времето,πρόγνωση καιρού
+study.numbers_time,agenda,جدول أعمال,dnevni red,dnevni red,,дневен ред,
 study.numbers_time,asynchronous,غير متزامن,asinkron,asinhron,,асинхронен,ασύγχρονος
 study.numbers_time,biannual,نصف سنوي,polugodišnji,polugodišnji,,полугодишен,εξαμηνιαίος
 study.numbers_time,chronology,تسلسل زمني,kronologija,hronologija,,,χρονολογία
-study.numbers_time,imminent,وشيك,neminovan,neminovan,,неизбежен,
+study.numbers_time,imminent,وشيك,predstojeći,predstojeći,,предстоящ,
 study.numbers_time,intermittent,متقطع,isprekidan,isprekidan,,прекъснат,
 study.numbers_time,interval,فاصل,interval,interval,,,
 study.numbers_time,lag,تأخر,kašnjenje,kašnjenje,,забавяне,καθυστέρηση
-study.numbers_time,latency,زمن الاستجابة,latencija,latencija,,латентност,λανθάνων
+study.numbers_time,latency,زمن الاستجابة,latencija,latencija,,латентност,λανθάνων χρόνος
 study.numbers_time,period,فترة,razdoblje,period,,,
 study.numbers_time,phase,مرحلة,faza,faza,,,
 study.numbers_time,preliminary,أولي,preliminaran,preliminarni,,предварителен,
-study.numbers_time,punctuality,الالتزام بالمواعيد,točnost,tačnost,,точност,
+study.numbers_time,punctuality,الالتزام بالمواعيد,točnost dolaska,tačnost dolaska,,пунктуалност,
 study.numbers_time,recurrence,تكرار,ponavljanje,ponavljanje,,повторение,επανάληψη
 study.numbers_time,sequential,متسلسل,uzastopan,uzastopan,,последователен,
 study.numbers_time,sporadic,متقطع,sporadičan,sporadičan,,спорадичен,σποραδικός
 study.numbers_time,stage,مرحلة,,etapa,,,
 study.numbers_time,synchronous,متزامن,sinkron,sinhron,,синхронен,σύγχρονος
-study.numbers_time,tentative,مبدئي,probni,probni,,пробен,δοκιμαστικός
+study.numbers_time,tentative,مبدئي,okviran,okviran,,предварителен,προσωρινός
 study.numbers_time,timeless,خالد,bezvremen,bezvremen,,вечен,διαχρονικός
-study.numbers_time,timeline,جدول زمني,vremenska,vremenska,,,
-study.numbers_time,timezone,منطقة زمنية,pojas,pojas,,,
-study.numbers_time,turnaround,مدة الإنجاز,preokret,preokret,,обрат,ανατροπή
+study.numbers_time,timeline,جدول زمني,vremenska crta,vremenska linija,,,
+study.numbers_time,timezone,منطقة زمنية,vremenska zona,vremenska zona,,,
+study.numbers_time,turnaround,مدة الإنجاز,vrijeme obrade,vrijeme obrade,,време за изпълнение,χρόνος διεκπεραίωσης
 study.office_tech,binder,مجلد حلقي,registrator,registrator,,класьор,ντοσιέ
 study.office_tech,briefcase,حقيبة أوراق,aktovka,aktovka,актовка,куфарче,χαρτοφύλακας
-study.office_tech,clipboard,لوح كتابة,podloga,podloga,подлога,подложка,πινακίδα
-study.office_tech,conference call,مكالمة جماعية,telekonferencija,telekonferencija,,конферентен,τηλεδιάσκεψη
+study.office_tech,clipboard,لوح كتابة,ploča s kopčom,ploča s kopčom,плоча са копчом,клипборд,πινακίδα με κλιπ
+study.office_tech,conference call,مكالمة جماعية,telekonferencija,telekonferencija,,конферентен разговор,τηλεδιάσκεψη
 study.office_tech,desk calculator,آلة حاسبة,kalkulator,kalkulator,,калкулатор,αριθμομηχανή
-study.office_tech,desk lamp,مصباح مكتب,lampa,lampa,,лампа,λάμπα
-study.office_tech,hole punch,خرامة,bušač,bušač,,перфоратор,διατρητής
-study.office_tech,ink cartridge,خرطوشة حبر,tinta,tinta,,патрон,κασέτα
-study.office_tech,mouse pad,لوحة الفأرة,,,,,πατάκι
-study.office_tech,paper tray,درج الورق,ladica,ladica,,тава,δίσκος
-study.office_tech,power strip,مشترك كهرباء,produžni,produžni,,разклонител,πολύπριζο
+study.office_tech,desk lamp,مصباح مكتب,stolna lampa,stolna lampa,,настолна лампа,λάμπα γραφείου
+study.office_tech,hole punch,خرامة,bušač papira,bušač papira,,перфоратор за хартия,διατρητής χαρτιού
+study.office_tech,ink cartridge,خرطوشة حبر,uložak s tintom,uložak s tintom,,патрон с мастило,κασέτα μελανιού
+study.office_tech,mouse pad,لوحة الفأرة,,,,,πατάκι ποντικιού
+study.office_tech,paper tray,درج الورق,ladica za papir,ladica za papir,,тава за хартия,δίσκος χαρτιού
+study.office_tech,power strip,مشترك كهرباء,produžni kabel s utičnicama,produžni kabl s utičnicama,,разклонител,πολύπριζο
 study.office_tech,projector device,جهاز عرض,projektor,projektor,,проектор,προτζέκτορ
 study.office_tech,scanner,ماسح ضوئي,skener,skener,,,
-study.office_tech,shredder,آلة تمزيق الورق,uništavač,uništavač,,шредер,καταστροφέας
-study.office_tech,sticky note,ورقة لاصقة,naljepnica,naljepnica,,лепенка,αυτοκόλλητο
+study.office_tech,shredder,آلة تمزيق الورق,uništavač papira,uništavač papira,,шредер,καταστροφέας εγγράφων
+study.office_tech,sticky note,ورقة لاصقة,ljepljiva bilješka,ljepljiva bilješka,,лепяща бележка,αυτοκόλλητο σημείωμα
 study.office_tech,video conference,مؤتمر فيديو,videokonferencija,videokonferencija,,видеоконференция,
-study.office_tech,whiteboard marker,قلم سبورة,marker,marker,,маркер,μαρκαδόρος
-study.phone_comm,area code,رمز المنطقة,pozivni,pozivni,,код,κωδικός
-study.phone_comm,dial,يطلب الرقم,birati,birati,,набирам,πληκτρολογώ
-study.phone_comm,emergency number,رقم الطوارئ,hitni,hitni,,спешен,έκτακτης
-study.phone_comm,emoji,رمز تعبيري,emotikon,emotikon,,емотикон,
-study.phone_comm,group chat,دردشة جماعية,grupa,grupa,,група,ομάδα
-study.phone_comm,lock screen,شاشة القفل,zaključavanje,zaključavanje,,заключване,κλείδωμα
-study.phone_comm,low battery,بطارية ضعيفة,baterija,baterija,,батерия,μπαταρία
-study.phone_comm,missed call,مكالمة فائتة,propušteni,propušteni,,пропуснато,αναπάντητη
-study.phone_comm,mobile data,بيانات الجوال,podaci,podaci,,данни,δεδομένα
-study.phone_comm,mute,كتم الصوت,utišati,utišati,,заглушавам,σίγαση
-study.phone_comm,no network,لا توجد شبكة,mreža,mreža,,мрежа,δίκτυο
-study.phone_comm,phone screen,شاشة الهاتف,zaslon,ekran,,екран,οθόνη
-study.phone_comm,recharge,إعادة الشحن,napuniti,napuniti,,зареждам,φορτίζω
-study.phone_comm,ringtone,نغمة الرنين,zvono,zvono,звоно,мелодия,ήχος
-study.phone_comm,speaker phone,مكبر الصوت,zvučnik,zvučnik,звучник,говорител,ηχείο
-study.phone_comm,voice message,رسالة صوتية,glasovna,glasovna,,гласово,φωνητικό
-study.prepositions,according to,وفقا لـ,,,,според,σύμφωνα
+study.office_tech,whiteboard marker,قلم سبورة,marker za bijelu ploču,marker za bijelu ploču,,маркер за бяла дъска,μαρκαδόρος πίνακα
+study.phone_comm,area code,رمز المنطقة,pozivni broj,pozivni broj,,телефонен код,κωδικός περιοχής
+study.phone_comm,dial,يطلب الرقم,birati broj,birati broj,,набирам,καλώ αριθμό
+study.phone_comm,emergency number,رقم الطوارئ,hitni broj,hitni broj,,спешен номер,αριθμός έκτακτης ανάγκης
+study.phone_comm,emoji,رمز تعبيري,emodži,emodži,,емоджи,
+study.phone_comm,group chat,دردشة جماعية,grupni razgovor,grupni razgovor,,групов чат,ομαδική συνομιλία
+study.phone_comm,lock screen,شاشة القفل,zaslon zaključavanja,ekran zaključavanja,,заключен екран,οθόνη κλειδώματος
+study.phone_comm,low battery,بطارية ضعيفة,slaba baterija,slaba baterija,,слаба батерия,χαμηλή μπαταρία
+study.phone_comm,missed call,مكالمة فائتة,propušteni poziv,propušteni poziv,,пропуснато повикване,αναπάντητη κλήση
+study.phone_comm,mobile data,بيانات الجوال,mobilni podaci,mobilni podaci,,мобилни данни,δεδομένα κινητής
+study.phone_comm,mute,كتم الصوت,utišati,utišati,,заглушавам,θέτω σε σίγαση
+study.phone_comm,no network,لا توجد شبكة,nema mreže,nema mreže,,няма мрежа,χωρίς δίκτυο
+study.phone_comm,phone screen,شاشة الهاتف,zaslon mobitela,ekran telefona,,екран на телефона,οθόνη τηλεφώνου
+study.phone_comm,recharge,يعيد الشحن,napuniti,napuniti,,зареждам,φορτίζω
+study.phone_comm,ringtone,نغمة الرنين,melodija zvona,melodija zvona,мелодија звона,мелодия на звънене,ήχος κλήσης
+study.phone_comm,speaker phone,مكبر الصوت,razglas,razglas,разглас,спийкърфон,ανοιχτή ακρόαση
+study.phone_comm,voice message,رسالة صوتية,glasovna poruka,glasovna poruka,,гласово съобщение,φωνητικό μήνυμα
+study.prepositions,according to,وفقا لـ,,,,според,σύμφωνα με
 study.prepositions,against,ضد,protiv,protiv,,срещу,εναντίον
-study.prepositions,along,على طول,uz,uz,уз,по,κατά
+study.prepositions,along,على طول,uz,uz,уз,по,κατά μήκος
 study.prepositions,because of,بسبب,zbog,zbog,због,заради,εξαιτίας
-study.prepositions,beyond,ما وراء,,,,отвъд,πέρα
+study.prepositions,beyond,ما وراء,,,,отвъд,πέρα από
 study.prepositions,despite,رغم,unatoč,uprkos,,въпреки,
 study.prepositions,except,ما عدا,osim,osim,осим,освен,εκτός
 study.prepositions,including,بما في ذلك,uključujući,uključujući,укључујући,включително,συμπεριλαμβανομένου
 study.prepositions,instead of,بدلا من,umjesto,umjesto,уместо,,
-study.prepositions,into,إلى داخل,,,,,μέσα
-study.prepositions,over,فوق,,,,,πάνω
-study.prepositions,since,منذ,otkad,otkad,,,
+study.prepositions,into,إلى داخل,,,,,μέσα σε
+study.prepositions,over,فوق,,,,,πάνω από
+study.prepositions,since,منذ,od,od,,,
 study.quantities,couple,اثنان,,,,,
 study.quantities,every,كل,svaki,svaki,,всеки,κάθε
 study.quantities,extra,إضافي,dodatan,dodatan,додатан,допълнителен,επιπλέον
@@ -162,76 +162,76 @@ study.quantities,part,جزء,dio,dio,део,част,μέρος
 study.quantities,plenty,وفرة,obilje,obilje,обиље,изобилие,αφθονία
 study.quantities,pound,رطل,funta,funta,фунта,паунд,λίρα
 study.quantities,several,عدة,,,,,αρκετοί
-study.quantities,square meter,متر مربع,kvadrat,kvadrat,квадрат,квадрат,τετραγωνικό
+study.quantities,square meter,متر مربع,kvadratni metar,kvadratni metar,квадратни метар,квадратен метър,τετραγωνικό μέτρο
 study.quantities,tonne,طن,tona,tona,тона,тон,τόνος
 study.quantities,whole,كامل,cijeli,cijeli,цео,цял,ολόκληρος
 study.questions_pron,another,آخر,,,,,
-study.questions_pron,any,أي,bilo,bilo,,,
+study.questions_pron,any,أي,bilo koji,bilo koji,,,
 study.questions_pron,anyone,أي شخص,itko,iko,,,
-study.questions_pron,myself,نفسي,sebe,sebe,себе,,
-study.questions_pron,other,آخر,ostali,,,,
+study.questions_pron,myself,نفسي,sam sebe,sam sebe,сам себе,,
+study.questions_pron,other,آخر,drugi,,,,
 study.questions_pron,others,آخرون,,,,другите,άλλοι
 study.questions_pron,ours,لنا,,,,,
-study.questions_pron,ourselves,أنفسنا,,,,себе,εαυτούς
+study.questions_pron,ourselves,أنفسنا,,,,себе си,τους εαυτούς μας
 study.questions_pron,theirs,لهم,,,,,
 study.questions_pron,themselves,أنفسهم,,,,,
 study.questions_pron,whenever,متى ما,kadgod,kadgod,,,
-study.questions_pron,yourself,نفسك,,,,,εαυτό
+study.questions_pron,yourself,نفسك,,,,,τον εαυτό σου
 study.school,abacus,معداد,računaljka,računaljka,рачунаљка,сметало,άβακας
-study.school,assembly,طابور صباحي,zbor,zbor,збор,събрание,συνέλευση
+study.school,assembly,طابور صباحي,jutarnji zbor,jutarnji zbor,јутарњи збор,сутрешна сбирка,πρωινή συγκέντρωση
 study.school,atlas,أطلس,atlas,atlas,атлас,атлас,άτλαντας
 study.school,attendance,حضور,prisutnost,prisutnost,,присъствие,παρουσία
-study.school,ballpoint,قلم حبر جاف,kemijska,hemijska,хемијска,,
-study.school,class teacher,معلم الصف,razrednik,razrednik,,класен,δάσκαλος
+study.school,ballpoint,قلم حبر جاف,kemijska olovka,hemijska olovka,хемијска оловка,,
+study.school,class teacher,معلم الصف,razrednik,razrednik,,класен ръководител,δάσκαλος τάξης
 study.school,college,كلية,fakultet,fakultet,,,
-study.school,compass box,علبة هندسة,šestar,šestar,шестар,пергел,διαβήτης
-study.school,field trip,رحلة مدرسية,izlet,izlet,,,
+study.school,compass box,علبة هندسة,kutija sa šestarom,kutija sa šestarom,кутија са шестаром,кутия с пергел,κασετίνα γεωμετρίας
+study.school,field trip,رحلة مدرسية,školski izlet,školski izlet,,,
 study.school,high school,مدرسة ثانوية,gimnazija,gimnazija,,гимназия,λύκειο
-study.school,highlighter,قلم تحديد,marker,marker,маркер,маркер,μαρκαδόρος
-study.school,locker,خزانة صغيرة,ormarić,ormarić,ормарић,шкафче,ντουλάπι
-study.school,lunch break,استراحة الغداء,odmor,odmor,,почивка,
-study.school,primary school,مدرسة ابتدائية,osnovna,osnovna,,основно,δημοτικό
+study.school,highlighter,قلم تحديد,marker za isticanje,marker za isticanje,маркер,маркер за подчертаване,μαρκαδόρος υπογράμμισης
+study.school,locker,خزانة صغيرة,školski ormarić,školski ormarić,школски ормарић,училищно шкафче,σχολικό ντουλάπι
+study.school,lunch break,استراحة الغداء,pauza za ručak,pauza za ručak,,почивка за обяд,
+study.school,primary school,مدرسة ابتدائية,osnovna škola,osnovna škola,,основно училище,δημοτικό σχολείο
 study.school,principal,مدير المدرسة,ravnatelj,direktor,,,
 study.school,protractor,منقلة,kutomjer,,угломер,транспортир,μοιρογνωμόνιο
 study.school,recess,استراحة,,,,,
-study.school,satchel,حقيبة مدرسية,torba,torba,,,
+study.school,satchel,حقيبة مدرسية,školska torba,školska torba,,,
 study.school,school bag,حقيبة مدرسية,ruksak,ranac,,,
-study.school,school bus,حافلة مدرسية,autobus,autobus,,,
-study.school,school desk,مقعد دراسي,klupa,klupa,,чин,θρανίο
-study.school,school fees,رسوم مدرسية,školarina,školarina,,такса,δίδακτρα
-study.school,sports day,يوم رياضي,sportski,sportski,,,
+study.school,school bus,حافلة مدرسية,školski autobus,školski autobus,,,
+study.school,school desk,مقعد دراسي,školska klupa,školska klupa,,чин,θρανίο
+study.school,school fees,رسوم مدرسية,školarina,školarina,,училищна такса,δίδακτρα
+study.school,sports day,يوم رياضي,sportski dan,sportski dan,,,
 study.science_lab,alkali,قلوي,lužina,lužina,,основа,αλκάλιο
-study.science_lab,boiling point,درجة الغليان,vrelište,tačka,,кипене,βρασμού
-study.science_lab,chemical,مادة كيميائية,kemikalija,hemikalija,,химикал,χημικό
+study.science_lab,boiling point,درجة الغليان,vrelište,tačka ključanja,,точка на кипене,σημείο βρασμού
+study.science_lab,chemical,مادة كيميائية,kemikalija,hemikalija,,химично вещество,χημικό
 study.science_lab,conclusion,استنتاج,zaključak,zaključak,,заключение,συμπέρασμα
-study.science_lab,data points,بيانات,podaci,podaci,,данни,δεδομένα
+study.science_lab,data points,بيانات,podatkovne točke,tačke podataka,,точки от данни,σημεία δεδομένων
 study.science_lab,dissolve,يذيب,otopiti,otopiti,,разтварям,διαλύω
-study.science_lab,electric current,تيار كهربائي,struja,struja,,ток,ρεύμα
+study.science_lab,electric current,تيار كهربائي,električna struja,električna struja,,електрически ток,ηλεκτρικό ρεύμα
 study.science_lab,evaporation,تبخر,isparavanje,isparavanje,,изпарение,εξάτμιση
 study.science_lab,evidence,دليل,dokaz,dokaz,,доказателство,απόδειξη
 study.science_lab,freezing,تجمد,smrzavanje,smrzavanje,,замръзване,πάγωμα
 study.science_lab,friction,احتكاك,trenje,trenje,,триене,τριβή
-study.science_lab,magnifier,عدسة مكبرة,povećalo,povećalo,лупа,лупа,μεγεθυντικός
+study.science_lab,magnifier,عدسة مكبرة,povećalo,povećalo,лупа,лупа,μεγεθυντικός φακός
 study.science_lab,melting,انصهار,taljenje,topljenje,,топене,τήξη
 study.science_lab,mixture,خليط,smjesa,smjesa,,смес,μίγμα
 study.science_lab,pendulum,بندول,njihalo,klatno,клатно,махало,εκκρεμές
 study.science_lab,prism,منشور,prizma,prizma,,призма,πρίσμα
 study.science_lab,reaction,تفاعل,reakcija,reakcija,,реакция,αντίδραση
-study.science_lab,safety rule,قاعدة السلامة,pravilo,pravilo,,правило,κανόνας
+study.science_lab,safety rule,قاعدة السلامة,sigurnosno pravilo,sigurnosno pravilo,,правило за безопасност,κανόνας ασφαλείας
 study.science_lab,sample,عينة,uzorak,uzorak,,проба,δείγμα
 study.science_lab,solution,محلول,otopina,rastvor,,разтвор,διάλυμα
-study.science_lab,sound wave,موجة صوتية,zvuk,zvuk,,звук,ήχος
+study.science_lab,sound wave,موجة صوتية,zvučni val,zvučni talas,,звукова вълна,ηχητικό κύμα
 study.science_lab,speed,سرعة,brzina,brzina,,скорост,ταχύτητα
 study.subjects,accounting,المحاسبة,računovodstvo,računovodstvo,рачуноводство,счетоводство,λογιστική
-study.subjects,arabic language,اللغة العربية,arapski,arapski,арапски,арабски,αραβικά
+study.subjects,arabic language,اللغة العربية,arapski jezik,arapski jezik,арапски језик,арабски език,αραβικά
 study.subjects,architecture,العمارة,arhitektura,arhitektura,архитектура,архитектура,αρχιτεκτονική
-study.subjects,calculus,التفاضل والتكامل,račun,račun,рачун,анализ,λογισμός
+study.subjects,calculus,التفاضل والتكامل,diferencijalni i integralni račun,diferencijalni i integralni račun,диференцијални и интегрални рачун,математически анализ,λογισμός
 study.subjects,commerce,التجارة,trgovina,trgovina,трговина,търговия,εμπόριο
 study.subjects,drama,المسرح,drama,drama,драма,драма,δράμα
-study.subjects,english language,اللغة الإنجليزية,engleski,engleski,енглески,английски,αγγλικά
-study.subjects,environmental science,علوم البيئة,ekologija,ekologija,екологија,екология,οικολογία
+study.subjects,english language,اللغة الإنجليزية,engleski jezik,engleski jezik,енглески језик,английски език,αγγλικά
+study.subjects,environmental science,علوم البيئة,znanost o okolišu,nauka o životnoj sredini,наука о животној средини,наука за околната среда,επιστήμη περιβάλλοντος
 study.subjects,ethics,الأخلاق,etika,etika,етика,етика,ηθική
-study.subjects,hindi language,اللغة الهندية,hindski,hindi,хинди,хинди,χίντι
+study.subjects,hindi language,اللغة الهندية,hindski jezik,hindi,хинди,хинди,χίντι
 study.subjects,journalism,الصحافة,novinarstvo,novinarstvo,новинарство,журналистика,δημοσιογραφία
 study.subjects,nursing,التمريض,sestrinstvo,sestrinstvo,сестринство,сестринство,νοσηλευτική
 study.subjects,trigonometry,حساب المثلثات,trigonometrija,trigonometrija,тригонометрија,тригонометрия,τριγωνομετρία
@@ -239,7 +239,7 @@ study.verbs_daily,accuse,اتهم,optužiti,optužiti,оптужити,обви�
 study.verbs_daily,achieve,حقق,postići,postići,постићи,постигам,επιτυγχάνω
 study.verbs_daily,admit,اعترف,,priznati,признати,признавам,παραδέχομαι
 study.verbs_daily,adore,عشق,obožavati,obožavati,обожавати,обожавам,λατρεύω
-study.verbs_daily,afford,يستطيع تحمل كلفة,priuštiti,priuštiti,приуштити,позволявам,αντέχω
+study.verbs_daily,afford,يستطيع تحمل كلفة,priuštiti,priuštiti,приуштити,мога да си позволя,έχω την οικονομική δυνατότητα
 study.verbs_daily,amuse,سلّى,zabavljati,zabavljati,забављати,забавлявам,διασκεδάζω
 study.verbs_daily,announce,أعلن,objaviti,objaviti,објавити,обявявам,ανακοινώνω
 study.verbs_daily,annoy,أزعج,živcirati,živcirati,нервирати,дразня,ενοχλώ
@@ -249,12 +249,12 @@ study.verbs_daily,attend,حضر,pohađati,pohađati,похађати,,παρακ
 study.verbs_daily,ban,حظر,,zabraniti,забранити,забранявам,απαγορεύω
 study.verbs_daily,bathe,استحم,kupati,kupati,купати,къпя,λούζω
 study.verbs_daily,beat,ضرب,tući,tući,тући,бия,χτυπώ
-study.verbs_daily,beg,توسل,,,молити,моля,εκλιπαρώ
-study.verbs_daily,behave,تصرف,ponašati,ponašati,понашати,държа,συμπεριφέρομαι
+study.verbs_daily,beg,توسل,,,преклињати,умолявам,εκλιπαρώ
+study.verbs_daily,behave,تصرف,ponašati,ponašati,понашати,държа се,συμπεριφέρομαι
 study.verbs_daily,belong,ينتمي,pripadati,pripadati,припадати,принадлежа,ανήκω
 study.verbs_daily,betray,خان,izdati,izdati,издати,предавам,προδίδω
 study.verbs_daily,bite,عض,gristi,gristi,гристи,ухапвам,δαγκώνω
-study.verbs_daily,blame,لام,kriviti,kriviti,кривити,,ρίχνω
+study.verbs_daily,blame,لام,kriviti,kriviti,кривити,,ρίχνω την ευθύνη
 study.verbs_daily,block,سدّ,blokirati,blokirati,блокирати,блокирам,μπλοκάρω
 study.verbs_daily,blow,نفخ,puhati,puhati,дувати,духам,φυσώ
 study.verbs_daily,boast,تباهى,hvaliti,hvaliti,хвалити,хваля,καυχιέμαι
