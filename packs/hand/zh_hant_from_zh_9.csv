@@ -6,15 +6,15 @@ life.food_drink,lemon,檸檬
 life.food_drink,onion,洋蔥
 life.food_drink,carrot,胡蘿蔔
 life.food_drink,garlic,大蒜
-life.food_drink,ginger,姜
+life.food_drink,ginger,薑
 life.food_drink,pepper,胡椒
-life.food_drink,waffle,華夫餅
+life.food_drink,waffle,格子鬆餅
 life.food_drink,falafel,炸豆丸子
 life.food_drink,protein,蛋白質
 life.food_drink,spinach,菠菜
 life.food_drink,vitamin,維生素
 life.food_drink,cucumber,黃瓜
-life.food_drink,pineapple,菠蘿
+life.food_drink,pineapple,鳳梨
 life.food_drink,appetite,食慾
 life.food_drink,vegetarian,素食者
 life.food_drink,frozen,冷凍的
@@ -25,7 +25,7 @@ life.food_drink,aroma,香氣
 life.cooking_methods,soak,浸泡
 life.cooking_methods,blend,攪拌
 life.food_drink,blend,攪拌
-life.cooking_methods,grate,擦絲
+life.cooking_methods,grate,刨絲
 life.cooking_methods,grind,研磨
 life.cooking_methods,whisk,攪打
 life.cooking_methods,simmer,燉
@@ -37,7 +37,7 @@ life.food_drink,marinate,醃製
 life.food_drink,recipe,食譜
 life.food_drink,ingredient,配料
 life.cooking_methods,deep fry,油炸
-life.food_drink,preserve,儲存
+life.food_drink,preserve,保存
 life.meat_fish,oyster,牡蠣
 life.sweets_snacks,samosa,薩莫薩
 life.sweets_snacks,toffee,太妃糖
@@ -45,7 +45,7 @@ life.sweets_snacks,brownie,布朗尼
 life.sweets_snacks,crackers,蘇打餅乾
 life.sweets_snacks,lollipop,棒棒糖
 life.sweets_snacks,pretzels,椒鹽捲餅
-life.sweets_snacks,cheesecake,芝士蛋糕
+life.sweets_snacks,cheesecake,起司蛋糕
 life.meat_fish,meat shop,肉店
 life.meat_fish,fish market,魚市
 life.meat_fish,dried fish,魚乾
@@ -57,8 +57,8 @@ life.sweets_snacks,french fries,薯條
 life.sweets_snacks,cotton candy,棉花糖
 life.sweets_snacks,chewing gum,口香糖
 life.dairy_bakery,pastry,糕點
-life.dairy_bakery,cheddar,切達乾酪
-life.dairy_bakery,mozzarella,馬蘇裡拉
+life.dairy_bakery,cheddar,切達起司
+life.dairy_bakery,mozzarella,莫札瑞拉起司
 life.dairy_bakery,sour cream,酸奶油
 life.dairy_bakery,pita bread,皮塔餅
 life.dairy_bakery,bread roll,小麵包
@@ -66,7 +66,7 @@ life.dairy_bakery,powdered milk,奶粉
 life.dairy_bakery,condensed milk,煉乳
 life.dairy_bakery,cottage cheese,農家乾酪
 life.dairy_bakery,fresh cream,鮮奶油
-life.drinks,espresso,意式濃縮咖啡
+life.drinks,espresso,義式濃縮咖啡
 life.drinks,tea bag,茶包
 life.drinks,iced tea,冰茶
 life.drinks,milk tea,奶茶
@@ -78,17 +78,17 @@ life.drinks,fruit juice,果汁
 life.drinks,lemon water,檸檬水
 life.drinks,energy drink,能量飲料
 life.drinks,drinking water,飲用水
-life.drinks,instant coffee,速溶咖啡
+life.drinks,instant coffee,即溶咖啡
 life.drinks,sugarcane juice,甘蔗汁
 home.appliances,juicer,榨汁機
 home.electronics,earbuds,耳塞式耳機
-home.appliances,air fryer,空氣炸鍋
-home.appliances,gas stove,燃氣灶
+home.appliances,air fryer,氣炸鍋
+home.appliances,gas stove,瓦斯爐
 home.appliances,ceiling fan,吊扇
 home.appliances,exhaust fan,排氣扇
-home.appliances,rice cooker,電飯鍋
-home.electronics,memory card,儲存卡
-home.electronics,solar panel,太陽能電池板
+home.appliances,rice cooker,電子鍋
+home.electronics,memory card,記憶卡
+home.electronics,solar panel,太陽能板
 home.appliances,coffee maker,咖啡機
 home.appliances,electric oven,電烤箱
 home.appliances,sewing machine,縫紉機
@@ -96,7 +96,7 @@ home.appliances,water purifier,淨水器
 home.electronics,charging cable,充電線
 home.electronics,wireless mouse,無線滑鼠
 home.appliances,water dispenser,飲水機
-home.electronics,game controller,遊戲手柄
+home.electronics,game controller,遊戲手把
 home.electronics,fitness tracker,健身手環
 home.appliances,induction cooker,電磁爐
 home.appliances,voltage stabilizer,穩壓器
@@ -117,7 +117,7 @@ home.bedding_laundry,mosquito net,蚊帳
 home.bedding_laundry,neck pillow,頸枕
 home.bedding_laundry,washing powder,洗衣粉
 home.bedding_laundry,laundry bag,洗衣袋
-home.bedding_laundry,fitted sheet,床笠
+home.bedding_laundry,fitted sheet,床包
 home.bathroom,faucet,水龍頭
 home.bathroom,loofah,絲瓜絡
 home.bathroom,bath soap,香皂
@@ -125,8 +125,8 @@ home.bedroom,bed frame,床架
 home.bathroom,hand towel,手巾
 home.bedroom,double bed,雙人床
 home.bedroom,sleep mask,眼罩
-home.bathroom,liquid soap,洗手液
-home.bathroom,shower head,花灑
+home.bathroom,liquid soap,洗手乳
+home.bathroom,shower head,蓮蓬頭
 home.bathroom,toilet seat,馬桶座圈
 home.bathroom,toilet brush,馬桶刷
 home.bathroom,toilet paper,衛生紙
@@ -137,7 +137,7 @@ home.bedroom,mattress cover,床墊套
 home.bathroom,bathroom slippers,浴室拖鞋
 home.bedroom,bedroom slippers,室內拖鞋
 home.bedroom,night dress,睡裙
-home.house_rooms,lobby,大堂
+home.house_rooms,lobby,大廳
 home.house_rooms,rooftop,屋頂
 home.house_rooms,veranda,陽臺
 home.doors_windows,doorstep,門階

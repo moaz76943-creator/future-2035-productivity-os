@@ -25,7 +25,7 @@ study.numbers_time,timezone,時區
 study.numbers_time,milestone,里程碑
 study.numbers_time,timetable,時間表
 study.numbers_time,stage,階段
-study.numbers_time,phase,階段性
+study.numbers_time,phase,階段
 study.numbers_time,semester,學期
 study.numbers_time,timer,計時器
 study.numbers_time,overdue,逾期
@@ -33,7 +33,7 @@ study.core_verbs,audit,審計
 study.core_verbs,coach,輔導
 study.core_verbs,debug,除錯
 study.core_verbs,draft,起草
-study.core_verbs,pilot,試點
+study.core_verbs,pilot,試行
 study.core_verbs,assess,評估
 study.core_verbs,mentor,指導
 study.core_verbs,refine,改進
@@ -141,7 +141,7 @@ world.directions,parallel,平行
 world.directions,perimeter,周界
 world.directions,perpendicular,垂直
 world.directions,proximity,鄰近
-world.directions,at the corner,在拐角處
+world.directions,at the corner,在轉角處
 world.directions,behind you,在你身後
 world.directions,follow the road,沿著路走
 world.directions,cardinal directions,基本方位
@@ -156,8 +156,8 @@ life.clothing,trousers,褲子
 life.restaurant,appetite,食慾
 life.restaurant,beverage,飲料
 life.restaurant,cuisine,菜系
-life.restaurant,dessert menu,甜點選單
-life.restaurant,drinks menu,飲品選單
+life.restaurant,dessert menu,甜點菜單
+life.restaurant,drinks menu,飲品菜單
 life.restaurant,ketchup,番茄醬
 life.restaurant,mayonnaise,蛋黃醬
 life.restaurant,salad,沙拉
@@ -201,7 +201,7 @@ study.calendar,twilight,黃昏
 study.calendar,Eid al-Adha,宰牲節
 study.calendar,Eid al-Fitr,開齋節
 study.calendar,Hijri calendar,伊斯蘭曆
-life.shopping,checkout,結賬
+life.shopping,checkout,結帳
 life.shopping,coupon,優惠券
 life.shopping,defective,有缺陷
 life.shopping,exchange,換貨
@@ -216,7 +216,7 @@ life.shopping,retail,零售
 life.shopping,second hand,二手
 life.shopping,shopping bag,購物袋
 life.shopping,voucher,代金券
-life.shopping,warranty,保修
+life.shopping,warranty,保固
 life.shopping,wholesale,批發
 life.shopping,total price,總價
 life.shopping,new arrival,新品
@@ -338,10 +338,10 @@ life.food_drink,spicy,辣
 life.food_drink,carrot,胡蘿蔔
 life.food_drink,frozen,冷凍
 life.food_drink,garlic,大蒜
-life.food_drink,ginger,姜
-life.food_drink,orange,橙子
+life.food_drink,ginger,薑
+life.food_drink,orange,柳橙
 life.food_drink,pepper,胡椒
-life.food_drink,avocado,牛油果
+life.food_drink,avocado,酪梨
 life.food_drink,coconut,椰子
 life.food_drink,falafel,法拉費
 home.bedroom,duvet,被子
@@ -350,7 +350,7 @@ home.bathroom,sponge,海綿
 home.bathroom,tissue,紙巾
 home.bathroom,hairbrush,髮梳
 home.bedroom,nightstand,床頭櫃
-home.bathroom,conditioner,護髮素
+home.bathroom,conditioner,潤髮乳
 home.bathroom,bath mat,浴室墊
 home.bedroom,double bed,雙人床
 home.bathroom,hand towel,擦手巾
@@ -365,12 +365,12 @@ home.cooking_tools,sieve,篩子
 home.kitchen,tongs,夾子
 home.kitchen,whisk,打蛋器
 home.kitchen,pantry,儲藏室
-home.kitchen,pitcher,水壺
+home.kitchen,pitcher,水罐
 home.kitchen,thermos,保溫瓶
 home.kitchen,colander,漏盆
 home.kitchen,cupboard,櫥櫃
 home.kitchen,dish rack,碗架
-home.kitchen,dish soap,洗潔精
+home.kitchen,dish soap,洗碗精
 home.kitchen,lunch box,飯盒
 home.kitchen,soup bowl,湯碗
 home.cooking_tools,can opener,開罐器
@@ -381,7 +381,7 @@ study.school,chalk,粉筆
 study.exams_study,essay,作文
 study.school,grade,成績
 study.exams_study,course,課程
-study.school,recess,課間休息
+study.school,recess,下課時間
 study.school,college,學院
 study.school,backpack,揹包
 study.school,scissors,剪刀
@@ -390,7 +390,7 @@ study.school,graduation,畢業
 study.school,kindergarten,幼兒園
 study.school,school bag,書包
 study.school,school bus,校車
-study.school,field trip,郊遊
+study.school,field trip,校外教學
 study.school,sports day,運動會
 life.daily_routine,punctual,守時
 study.numbers_time,millennium,千年

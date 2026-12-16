@@ -56,7 +56,7 @@ life.appearance,black eyes,黑眼睛
 life.appearance,chubby,胖乎乎的
 life.appearance,dimples,酒窩
 life.appearance,freckles,雀斑
-life.appearance,gray hair,白髮
+life.appearance,gray hair,灰髮
 life.appearance,mustache,鬍子
 life.appearance,straight hair,直髮
 life.appearance,dark skin,深色皮膚
@@ -75,7 +75,7 @@ life.personality,sensitive,敏感的
 life.personality,serious,嚴肅的
 life.personality,talkative,健談的
 life.personality,ambitious,有野心的
-life.personality,emotional,感性的
+life.personality,emotional,情緒化的
 life.personality,mature,成熟的
 life.personality,open-minded,思想開明的
 world.materials,bronze,青銅
@@ -84,7 +84,7 @@ world.materials,coal,煤
 world.materials,diamond,鑽石
 world.materials_shop,earrings,耳環
 world.materials_shop,necklace,項鍊
-world.materials_shop,bracelet,手鐲
+world.materials_shop,bracelet,手環
 world.materials_shop,ring,戒指
 world.materials,pearl material,珍珠
 world.materials,granite,花崗岩
@@ -92,7 +92,7 @@ world.materials,gravel,碎石
 world.materials,jute,黃麻
 world.materials,linen,亞麻布
 world.materials,nylon,尼龍
-world.materials,polyester,滌綸
+world.materials,polyester,聚酯纖維
 world.materials,zinc,鋅
 world.materials,lead,鉛
 world.materials,petrol,汽油
@@ -110,7 +110,7 @@ world.professions,designer,設計師
 world.professions,fisherman,漁夫
 world.professions,labourer,勞工
 world.professions,manager boss,經理
-world.professions,mason,泥瓦匠
+world.professions,mason,泥水匠
 world.professions,merchant,商人
 world.professions,painter,畫家
 world.professions,poet,詩人
@@ -122,4 +122,4 @@ world.workplace_tools,work gloves,工作手套
 world.workplace_tools,work boots,工作靴
 world.workplace_tools,welding,焊接
 world.workplace_tools,ledger,賬簿
-world.workplace_tools,scaffold,腳手架
+world.workplace_tools,scaffold,鷹架

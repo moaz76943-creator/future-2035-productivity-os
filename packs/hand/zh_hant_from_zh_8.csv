@@ -3,7 +3,7 @@ study.exams_study,essay,作文
 study.school,chalk,粉筆
 study.exams_study,course,課程
 study.exams_study,thesis,論文
-study.school,recess,課間休息
+study.school,recess,下課時間
 study.exams_study,seminar,研討會
 study.school,college,學院
 study.school,principal,校長
@@ -15,7 +15,7 @@ study.exams_study,oral exam,口試
 study.exams_study,pass mark,及格分
 study.exams_study,full marks,滿分
 study.exams_study,study plan,學習計劃
-study.school,field trip,校外考察
+study.school,field trip,校外教學
 study.school,school bag,書包
 study.school,school bus,校車
 study.school,sports day,運動會
@@ -25,9 +25,9 @@ study.school,high school,高中
 study.school,lunch break,午休
 study.school,school desk,課桌
 study.school,school fees,學費
-study.exams_study,answer sheet,答題卡
+study.exams_study,answer sheet,答案卡
 study.exams_study,entrance exam,入學考試
-study.school,class teacher,班主任
+study.school,class teacher,班導師
 study.exams_study,question paper,試卷
 study.exams_study,revision notes,複習筆記
 study.school,primary school,小學
@@ -35,17 +35,17 @@ study.exams_study,graduation ceremony,畢業典禮
 study.computing,chat,聊天
 study.media_news,film,電影
 study.computing,login,登入
-study.computing,logout,退出登入
+study.computing,logout,登出
 study.computing,paste,貼上
 study.media_news,share,分享
 study.computing,server,伺服器
-study.media_news,editor,編輯器
-study.media_news,follow,關注
+study.media_news,editor,編輯
+study.media_news,follow,追蹤
 study.media_news,series,系列
 study.computing,browser,瀏覽器
 study.media_news,comment,評論
 study.media_news,episode,一集
-study.media_news,hashtag,話題標籤
+study.media_news,hashtag,主題標籤
 study.media_news,trailer,預告片
 study.computing,username,使用者名稱
 study.media_news,reporter,記者
@@ -54,15 +54,15 @@ study.computing,encryption,加密
 study.computing,screenshot,截圖
 study.computing,copy text,複製文字
 study.media_news,fake news,假新聞
-study.computing,mobile app,手機應用
-study.media_news,like button,點贊按鈕
-study.computing,social media,社交媒體
+study.computing,mobile app,手機應用程式
+study.media_news,like button,按讚按鈕
+study.computing,social media,社群媒體
 study.computing,cloud storage,雲端儲存
 study.computing,search engine,搜尋引擎
 study.computing,cyber security,網路安全
 study.computing,website address,網址
 study.computing,artificial intelligence,人工智慧
-study.media_news,social media post,社交媒體帖子
+study.media_news,social media post,社群媒體貼文
 study.media_news,live,直播
 study.media_news,breaking news,突發新聞
 study.media_news,newspaper stand,報攤
@@ -70,31 +70,31 @@ study.media_news,sports news,體育新聞
 study.phone_comm,dial,撥號
 study.phone_comm,mute,靜音
 study.phone_comm,emoji,表情符號
-study.office_tech,binder,資料夾
+study.office_tech,binder,活頁夾
 study.phone_comm,volume,音量
 study.office_tech,scanner,掃描器
 study.office_tech,shredder,碎紙機
 study.phone_comm,recharge,充電
 study.office_tech,desk lamp,檯燈
 study.office_tech,mouse pad,滑鼠墊
-study.phone_comm,area code,區號
-study.office_tech,hole punch,打孔器
-study.office_tech,paper tray,紙盤
-study.office_tech,power strip,插線板
+study.phone_comm,area code,區碼
+study.office_tech,hole punch,打洞機
+study.office_tech,paper tray,紙匣
+study.office_tech,power strip,延長線
 study.office_tech,sticky note,便利貼
-study.phone_comm,lock screen,鎖屏
+study.phone_comm,lock screen,鎖定畫面
 study.phone_comm,low battery,電量低
 study.phone_comm,missed call,未接來電
-study.phone_comm,mobile data,移動資料
+study.phone_comm,mobile data,行動數據
 study.phone_comm,phone screen,手機螢幕
-study.office_tech,ink cartridge,墨盒
+study.office_tech,ink cartridge,墨水匣
 study.phone_comm,voice message,語音訊息
 study.office_tech,conference call,電話會議
-study.office_tech,desk calculator,計算器
-study.office_tech,projector device,投影儀
+study.office_tech,desk calculator,計算機
+study.office_tech,projector device,投影機
 study.office_tech,video conference,視訊會議
 study.office_tech,whiteboard marker,白板筆
-study.phone_comm,group chat,群聊
+study.phone_comm,group chat,群組聊天
 study.phone_comm,no network,無網路
 study.phone_comm,emergency number,緊急電話
 study.science_lab,acid,酸
@@ -115,7 +115,7 @@ study.science_lab,friction,摩擦
 study.science_lab,reaction,反應
 study.science_lab,solution,溶液
 world.space,asteroid,小行星
-world.space,spaceship,宇宙飛船
+world.space,spaceship,太空船
 study.science_lab,conclusion,結論
 study.science_lab,evaporation,蒸發
 world.space,constellation,星座
@@ -128,7 +128,7 @@ world.space,gravity pull,引力
 world.space,moon landing,登月
 world.space,solar system,太陽系
 study.science_lab,boiling point,沸點
-world.space,space station,空間站
+world.space,space station,太空站
 study.science_lab,electric current,電流
 world.space,Venus,金星
 world.space,Uranus,天王星

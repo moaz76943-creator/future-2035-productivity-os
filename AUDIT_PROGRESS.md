@@ -876,3 +876,7 @@ Reviewed 50 more packs/hand chunks and corrected 85 strings. Language definition
 ## Batch 144 · Review next 50 packs/hand chunks
 
 Reviewed 50 more packs/hand chunks and corrected 1356 strings. Language definitions were checked first and web sources were cross-checked where needed. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 145 · Review final 47 packs/hand chunks — packs/hand complete
+
+Reviewed the final 47 packs/hand chunks (zh_Hant Taiwan usage) and corrected 371 strings. packs/hand audit is now complete. Language definitions were checked first and Taiwan MOE cross-strait tables were consulted. Verified all 71 locales. No native speaker has reviewed these words.
