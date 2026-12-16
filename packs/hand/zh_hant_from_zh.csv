@@ -19,7 +19,7 @@ home.bathroom,comb,梳子
 home.bathroom,dental floss,牙線
 home.bathroom,mirror,鏡子
 home.bathroom,mouthwash,漱口水
-home.bathroom,shampoo,洗髮水
+home.bathroom,shampoo,洗髮精
 home.bathroom,shower,淋浴噴頭
 home.bathroom,soap,香皂
 home.bathroom,toothbrush,牙刷
@@ -33,7 +33,7 @@ home.bedding_laundry,clothesline,晾衣繩
 home.bedding_laundry,detergent,洗衣粉
 home.bedding_laundry,dryer,烘乾機
 home.bedding_laundry,duvet,羽絨被
-home.bedding_laundry,fabric softener,柔順劑
+home.bedding_laundry,fabric softener,柔軟精
 home.bedding_laundry,folded clothes,疊好的衣服
 home.bedding_laundry,iron,熨斗
 home.bedding_laundry,ironing board,熨衣板
@@ -101,7 +101,7 @@ home.colors,yellow,黃色
 home.cooking_tools,apron,圍裙
 home.cooking_tools,baking tray,烤盤
 home.cooking_tools,blender,攪拌機
-home.cooking_tools,colander,濾網
+home.cooking_tools,colander,濾盆
 home.cooking_tools,cutting board,菜板
 home.cooking_tools,frying pan,煎鍋
 home.cooking_tools,grater,擦菜板
@@ -139,9 +139,9 @@ home.decor_light,shade,燈罩
 home.decor_light,shadow,影子
 home.decor_light,sunlight,陽光
 home.decor_light,vase,花瓶
-home.decor_light,wallpaper,桌布
+home.decor_light,wallpaper,壁紙
 home.doors_windows,blinds,百葉簾
-home.doors_windows,curtain rod,窗簾杆
+home.doors_windows,curtain rod,窗簾桿
 home.doors_windows,door,門
 home.doors_windows,doorbell,門鈴
 home.doors_windows,doorway,門洞
@@ -171,7 +171,7 @@ home.electronics,display,顯示屏
 home.electronics,earphones,耳機
 home.electronics,electric kettle,電水壺
 home.electronics,fan,風扇
-home.electronics,flash drive,優盤
+home.electronics,flash drive,隨身碟
 home.electronics,hard drive,硬碟
 home.electronics,headset,耳麥
 home.electronics,heater,暖氣
@@ -183,7 +183,7 @@ home.electronics,mobile phone,手機
 home.electronics,monitor,顯示器
 home.electronics,plug,插頭
 home.electronics,plug in,插上
-home.electronics,power bank,充電寶
+home.electronics,power bank,行動電源
 home.electronics,power cut,停電
 home.electronics,printer,印表機
 home.electronics,refrigerator,冰箱
@@ -201,7 +201,7 @@ home.electronics,turn off,關閉電源
 home.electronics,turn on,開啟電源
 home.electronics,vacuum cleaner,吸塵器
 home.electronics,water heater,熱水器
-home.electronics,webcam,網路攝像頭
+home.electronics,webcam,網路攝影機
 home.electronics,wifi,無線網路
 home.furniture,armchair,扶手椅
 home.furniture,bed,床
@@ -254,7 +254,7 @@ home.house_rooms,children's room,兒童房
 home.house_rooms,chimney,煙囪
 home.house_rooms,corridor,走廊
 home.house_rooms,courtyard,天井
-home.house_rooms,dining room,餐廳房間
+home.house_rooms,dining room,飯廳
 home.house_rooms,entrance,入口
 home.house_rooms,fence,圍欄
 home.house_rooms,floor,地板
@@ -794,7 +794,7 @@ life.personal_care,nail clipper,指甲刀
 life.personal_care,oil massage,油按摩
 life.personal_care,perfume,香水
 life.personal_care,razor,剃鬚刀
-life.personal_care,shampoo,洗髮水
+life.personal_care,shampoo,洗髮精
 life.personal_care,shaving,剃鬚
 life.personal_care,soap,肥皂
 life.personal_care,sunscreen,防曬霜
