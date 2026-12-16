@@ -204,7 +204,7 @@ jobs:
         # The build itself is verified above; on main the APK is also published as a
         # pre-release asset. Only this upload may fail (account artifact quota).
         continue-on-error: true
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: future-2035-qa-apk
           path: build/app/outputs/flutter-apk/app-profile.apk

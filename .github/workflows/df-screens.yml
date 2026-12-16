@@ -34,7 +34,7 @@ jobs:
           flutter gen-l10n
           python3 tool/gen_l10n_custom.py && python3 tool/check_custom_l10n.py && python3 tool/gen_l10n_custom.py
           flutter test --reporter compact --dart-define=TAG=${{ matrix.tag }} test/_preview/preview_shell_test.dart
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: screens-${{ matrix.tag }}
