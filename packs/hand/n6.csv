@@ -1,5 +1,5 @@
 branch,en,ar,lt,lv,et,sl,gl,af,sq,mk,be,fil
-world.environment,bacteria,,,,,,,,bakteret,бактерии,,bakterya
+world.environment,bacteria,,,,,,,,baktere,бактерии,,bakterya
 world.environment,avenue,,,avēnija,avenüü,,,,bulevard,авенија,,abenida
 world.environment,boulevard,,,bulvāris,,,,,,булевар,бульвар,boulevard
 world.environment,cursor,,,kursors,,,,,kursor,курсор,курсор,cursor
@@ -9,30 +9,30 @@ world.environment,enzyme,,,,,,,,enzimë,ензим,фермент,enzyme
 world.environment,font,,,fonts,,,,,shkronja,фонт,шрыфт,font
 world.environment,hostel,,nakvynės namai,hostelis,,,,,hostel,хостел,хостэл,hostel
 world.environment,icon,,,ikona,,,,,ikonë,икона,,icon
-world.environment,kiosk,,,kiosks,,,,,kioskë,киоск,,kiosk
+world.environment,kiosk,,,kiosks,,,,,kiosk,киоск,,kiosk
 world.environment,neutron,,,,,,,,neutron,неутрон,нейтрон,neutron
 world.environment,nucleus,,,,,,,,,,ядро,nukleyus
 world.environment,particle,,,,,,,,grimcë,честичка,,partikulo
 world.environment,pixel,,,pikselis,,slikovna pika,,,piksel,пиксел,,pixel
 world.environment,plaza,,,,,,,,,,,plaza
-world.environment,quarry,,,karjers,,,,,guroren,каменолом,,quarry
+world.environment,quarry,,,karjers,,,,,gurore,каменолом,,quarry
 world.environment,shed,,,,,,,,,,паветка,
 world.environment,spectrum,,,spektrs,,,,,spektër,спектар,,spectrum
 world.environment,touchscreen,,,,,,,,,,,touchscreen
 world.safety,danger sign,,pavojaus ženklas,bīstamības zīme,ohumärk,znak za nevarnost,sinal de perigo,gevaarteken,shenjë rreziku,знак за опасност,знак небяспекі,babala ng panganib
-world.safety,first aider,,pirmosios pagalbos teikėjas,pirmās palīdzības sniedzējs,,prvi pomočnik,,noodhulpwerker,ndihmës i parë,давател на прва помош,медык першай дапамогі,tagapagbigay ng first aid
+world.safety,first aider,,pirmosios pagalbos teikėjas,pirmās palīdzības sniedzējs,,oseba za prvo pomoč,,noodhulpwerker,ndihmës i parë,давател на прва помош,медык першай дапамогі,tagapagbigay ng first aid
 life.drinks,cocoa,,kakava,kakao,kakao,kakav,cacao,kakao,kakao,какао,какава,
 life.drinks,cold water,,,,külm vesi,,auga fría,koue water,ujë i ftohtë,ладна вода,халодная вада,
 life.drinks,drinking water,,,,joogivesi,,auga potable,drinkwater,ujë i pijshëm,вода за пиење,пітная вада,
-life.drinks,energy drink,,,,energiajook,,bebida enerxética,energiedrankie,pije energjike,енергетско пијалак,энергетычны напой,energy drink
+life.drinks,energy drink,,,,energiajook,,bebida enerxética,energiedrankie,pije energjike,енергетски пијалак,энергетычны напой,energy drink
 life.drinks,espresso,,,espresso,,,café expreso,espresso,espreso,еспресо,,espresso
 life.drinks,fruit juice,,,,puuviljamahl,,zume de froitas,vrugtesap,lëng frutash,сок од овошје,фруктовы сок,katas ng prutas
 life.drinks,herbal tea,,,,ürditee,,infusión de herbas,kruietee,çaj bimor,билен чај,травяны гарбата,herbal tea
-life.drinks,iced tea,,ledinė arbata,,jäätee,,té xeado,ystee,çaj i ftohtë,ладен чај,халодная гарбата,iced tea
+life.drinks,iced tea,,arbata su ledu,,jäätee,,té xeado,ystee,çaj i ftohtë,ладен чај,халодная гарбата,iced tea
 life.drinks,instant coffee,,tirpioji kava,šķīstošā kafija,lahustuv kohv,,café instantáneo,kitskoffie,kafe instant,инстант кафе,растваральная кава,instant coffee
 life.drinks,lemon water,,vanduo su citrina,ūdens ar citronu,sidrunivesi,voda z limono,auga con limón,suurlemoenwater,ujë me limon,вода со лимон,вада з лімонам,tubig na may lemon
 life.drinks,tea bag,,,,,,,,,,пакецік гарбаты,tea bag
-life.drinks,warm water,,,,soe vesi,,auga morna,lou water,ujë i ngrohtë,топла вода,цёплая вада,
+life.drinks,warm water,,,,soe vesi,,auga morna,warm water,ujë i ngrohtë,топла вода,цёплая вада,
 home.living,air freshener,,,gaisa atsvaidzinātājs,õhuvärskendaja,,ambientador,lugverfrisser,freskues ajri,освежувач на воздух,асвяжальнік паветра,air freshener
 home.living,ottoman,,,,,,,ottoman,,,пуф,ottoman
 home.living,throw pillow,,,,,,,gooikussing,,,,throw pillow
@@ -46,13 +46,13 @@ life.feelings,distress,,,,,,,,,,,pighati
 life.feelings,joy,,,,,,,,,,,kagalakan
 life.feelings,laughter,,,,,,,,e qeshur,,,
 life.feelings,pity,,,,,,,jammerte,,сожалување,,
-life.feelings,sulk,,,pūsties,tõrelema,,,,ngrysem,,,
+life.feelings,sulk,,,pūsties,mossitama,,,,ngrysem,,,
 world.nature_weather,aurora,,šiaurės pašvaistė,ziemeļblāzma,virmalised,severni sij,aurora boreal,noorderlig,aurora polare,,паўночнае ззянне,
 world.nature_weather,cloudy,,,,pilves,,nubrado,bewolk,me re,облачно,,
 world.nature_weather,cyclone,,,,,ciklon,,,ciklon,циклон,цыклон,
 world.nature_weather,dew,,,,,,,,vesë,роса,,
-world.nature_weather,drizzle,,dulksna,,uduvihm,pršenje,chuvisca,motreën,shi i imët,,,
-world.nature_weather,forecast,,,,,,,,,,,taya
+world.nature_weather,drizzle,,dulksna,,uduvihm,pršec,chuvisca,motreën,shi i imët,,,
+world.nature_weather,forecast,,,,,,,,,,,taya ng panahon
 world.nature_weather,frost,,,,,,,,ngricë,,,
 world.nature_weather,hail,,,,,,,,breshër,,,graniso
 world.nature_weather,heatwave,,,,kuumalaine,,onda de calor,hittegolf,,топлотен бран,хваля спёкі,heat wave
@@ -63,7 +63,7 @@ world.nature_weather,sunshine,,,,päikesepaiste,,,sonskyn,rrezet e diellit,,,
 world.nature_weather,windy,,,,tuuline,vetrovno,ventoso,winderig,me erë,ветровито,,
 study.prepositions,according to,,,,,,,volgens,sipas,според,паводле,
 study.prepositions,against,,,,vastu,,contra,teen,kundër,против,супраць,
-study.prepositions,along,,,,mööda,,ao longo de,,përgjatë,,уздоўж,sa tabi
+study.prepositions,along,,,,mööda,,ao longo de,,përgjatë,,уздоўж,sa kahabaan ng
 study.prepositions,because of,,,,tõttu,,por mor de,weens,për shkak të,поради,з-за,
 study.prepositions,beyond,,,,tagapool,,máis aló de,anderkant,,,па той бок,
 study.prepositions,except,,,,välja arvatud,,excepto,behalwe,përveç,освен,акрамя,
@@ -89,12 +89,12 @@ study.quantities,tonne,,,tonna,tonn,,tonelada,ton,,тон,тона,
 study.quantities,whole,,,,,,,heel,i tërë,,увесь,
 life.meat_fish,broiler,,broileris,broilers,broiler,,polo de granxa,braaikuiken,,бројлер,браілер,broiler
 life.meat_fish,chicken leg,,,vistas kāja,kanakoib,,coxa de polo,hoenderboud,kofshë pule,пилешко бутче,курыная ножка,
-life.meat_fish,chicken wing,,viščiuko sparnelis,,,piščančja krilca,,,krah pule,пилешко крилце,курыны крыло,
+life.meat_fish,chicken wing,,viščiuko sparnelis,,,piščančja krilca,,,krah pule,пилешко крилце,курынае крыло,
 life.meat_fish,dried fish,,,kaltēta zivs,kuivatatud kala,posušena riba,peixe seco,gedroogde vis,peshk i tharë,сушена риба,сушаная рыба,
-life.meat_fish,duck meat,,antiena,,,račje meso,,,mish rose,,качыны мяса,
+life.meat_fish,duck meat,,antiena,,,račje meso,,,mish rose,,качынае мяса,
 life.meat_fish,fish market,,,,,,,,treg peshku,рибарница,рыбны рынак,
 life.meat_fish,fried fish,,,,,ocvrta riba,,,peshk i skuqur,пржена риба,смажаная рыба,
-life.meat_fish,grilled fish,,ant grotelių keptos žuvys,,grillitud kala,riba na žaru,peixe á grella,gegrilde vis,peshk në skarë,риба на скара,рыба на грылі,inihaw na isda
+life.meat_fish,grilled fish,,ant grotelių kepta žuvis,,grillitud kala,riba na žaru,peixe á grella,gegrilde vis,peshk në skarë,риба на скара,рыба на грылі,inihaw na isda
 life.meat_fish,meat shop,,mėsos parduotuvė,gaļas veikals,lihapood,mesnica,carnicería,slaghuis,dyqan mishi,месара,мясная крама,tindahan ng karne
 life.meat_fish,meatloaf,,mėsos kepsnys,gaļas klaips,hakklihapirukas,mesni hlebec,pan de carne,vleisbrood,rul mishi,месен леб,мясны рулет,
 life.meat_fish,mutton,,,,,,,,,,,
@@ -103,7 +103,7 @@ life.meat_fish,rabbit meat,,triušiena,,,zajčje meso,,,mish lepuri,зајачк
 life.meat_fish,ribs,,,ribiņas,ribid,rebrca,costeletas,ribbetjies,,ребра,рэбры,
 life.cooking_methods,blend,,,,,,,,,мешам,,ihalo
 life.cooking_methods,brew,,užplikyti,,,,,,,,заварваць,magtimpla
-life.cooking_methods,deep fry,,,,,cvreti v olju,,,,,,magprito
+life.cooking_methods,deep fry,,,,,cvreti v olju,,,,,,iprito nang lubog sa mantika
 life.cooking_methods,defrost,,atšildyti,atkausēt,sulatama,odmrzniti,,,,,размарожваць,
 life.cooking_methods,grate,,tarkuoti,rīvēt,riivima,ribati,,,grirë,,,kudkurin
 life.cooking_methods,grind,,,malt,jahvatama,mleti,moer,maal,bluaj,мелам,малоць,gilingin
@@ -122,26 +122,26 @@ study.school,attendance,,,,kohalolek,,asistencia,bywoning,prani,присуств
 study.school,ballpoint,,,,,,,bolpuntpen,,хемиско пенкало,шарыкавая асадка,
 study.school,class teacher,,,,,,,,,,класны кіраўнік,guro sa klase
 study.school,highlighter,,,,markeerija,označevalec,,highlighter,theksues,,,
-study.school,locker,,,,,omarica,,kluis,,,шафка,
+study.school,locker,,,,,omarica,,sluitkas,,,шафка,
 study.school,protractor,,,transportieris,nurgamõõtja,kotomer,transportador,gradeboog,raportor,,транспарцір,
 study.school,satchel,,,,,,,,,,,
-study.school,sports day,,,sporta diena,spordipäev,,día do deporte,sportdag,dita e sportit,спортски ден,дзень спорту,sports day
+study.school,sports day,,,sporta diena,spordipäev,,día do deporte,sportdag,ditë sporti,спортски ден,дзень спорту,sports day
 study.verbs_motion,cringe,,susigūžti,,,zdrzniti se,encollerse,,ngërdheshem,се тргнувам,,mangilabot
-study.verbs_motion,fidget,,nerimti,,vingerdama,vrteti se,axitarse,friemel,lëviz pa pushim,се врткам,,
+study.verbs_motion,fidget,,nerimti,,vingerdama,nemirno se premikati,axitarse,friemel,lëviz pa pushim,се врткам,,
 study.verbs_motion,flinch,,krūptelėti,,,,estremecer,terugdeins,,,,mapaigtad
 study.verbs_motion,shudder,,,nodrebēt,väriseda,zatresti se,,,,се тресам,,
 study.verbs_motion,skip,,,,hüplema,skakljati,brincar,huppel,,,,
 study.verbs_motion,squat,,,,,,,,ulem në këmbë,,прысесці,
 study.verbs_motion,stoop,,,noliekties,kummardama,pripogniti se,,buk,përkulem,се наведнувам,згорбіцца,
-study.verbs_motion,wave hand,,mojuoti ranka,māt ar roku,lehvitama,mahati z roko,saudar coa man,waai,përshëndes me dorë,мавтам со рака,махаць рукой,
-life.personal_care,aftershave,,losjonas po skutimosi,losjons pēc skūšanās,habemeajamisjärgne,vodica po britju,,skeerlosion,losion pas rruajtjes,лосион по бричење,лосьён пасля галення,aftershave
+study.verbs_motion,wave hand,,mojuoti ranka,māt ar roku,lehvitama,mahati z roko,saudar coa man,waai met die hand,përshëndes me dorë,мавтам со рака,махаць рукой,
+life.personal_care,aftershave,,losjonas po skutimosi,losjons pēc skūšanās,habemeajamisjärgne vesi,vodica po britju,,skeerlosion,losion pas rruajtjes,лосион по бричење,лосьён пасля галення,aftershave
 life.personal_care,body lotion,,kūno losjonas,ķermeņa losjons,,,loción corporal,lyfroom,locion trupi,лосион за тело,лосьён для цела,body lotion
 life.personal_care,hair clip,,segtukas,matu sprādze,juuksenõel,lasna sponka,pinza de pelo,haarknippie,kapëse floku,,заколка,hair clip
 life.personal_care,hair gel,,,matu želeja,,gel za lase,xel de pelo,haargel,xhel flokësh,гел за коса,гель для валасоў,hair gel
 life.personal_care,lip balm,,,,huulepalsam,,bálsamo labial,lipbalsem,balsam buzësh,балсам за усни,бальзам для вуснаў,lip balm
 life.personal_care,lipstick,,lūpų dažai,,,šminka za ustnice,,,buzëkuq,,памада,
 life.personal_care,manicure,,,,maniküür,,manicura,manikuur,manikyr,маникир,манікюр,manikyur
-life.personal_care,moisturizer,,,mitrinātājs,,vlažilna krema,,voginghoudende room,krem lagështues,крем за хидратација,ўвільгатняльнік,
+life.personal_care,moisturizer,,,mitrinātājs,,vlažilna krema,,bevogtiger,krem lagështues,крем за хидратација,ўвільгатняльнік,
 life.personal_care,nail polish,,,,,,,,,лак за нокти,лак для пазногцяў,nail polish
 life.personal_care,shaving cream,,,skūšanās krēms,habemeajamiskreem,,crema de afeitar,skeerroom,krem rroje,крем за бричење,крэм для галення,shaving cream
 life.personal_care,shower gel,,,dušas želeja,,gel za prhanje,xel de ducha,stortjel,xhel dushi,гел за туширање,гель для душа,shower gel
@@ -153,15 +153,15 @@ home.bathroom,faucet,,,,segisti,,,,çezmë,,,
 home.bathroom,hand towel,,,,käterätik,,toalla de mans,,peshqir duarsh,пешкир за раце,,tuwalya sa kamay
 home.bathroom,liquid soap,,,,vedelseep,,xabón líquido,vloeibare seep,sapun i lëngshëm,,,
 home.bathroom,loofah,,,,,,esponxa vexetal,loefa,lufa,,мачалка,loofah
-home.bathroom,scrub brush,,,beržamā suka,küürimisharja,ščetka za ribanje,cepillo de fregar,skropborsel,furçë pastrimi,,,panghilod na brush
-home.bathroom,shower head,,,,,,cabeza da ducha,storthoof,koka e dushit,глава на туш,лейка душа,
+home.bathroom,scrub brush,,,beržamā suka,küürimishari,ščetka za ribanje,cepillo de fregar,skropborsel,furçë pastrimi,,,panghilod na brush
+home.bathroom,shower head,,,,,,cabeza da ducha,storthoof,kokë dushi,глава на туш,лейка душа,
 home.bathroom,toilet brush,,,,,,,toiletborsel,furçë tualeti,четка за тоалет,ёршык для туалета,toilet brush
 home.bathroom,toilet paper,,,,tualettpaber,,papel hixiénico,toiletpapier,letër higjenike,тоалетна хартија,туалетная папера,
 home.bathroom,toilet seat,,,,potiiste,,asento do inodoro,toiletsitplek,ulëse tualeti,даска за тоалет,сядзенне ўнітаза,upuan ng inodoro
 home.bedroom,bed frame,,,,voodiraam,posteljno ogrodje,estrutura da cama,bedraam,skelet shtrati,рамка на кревет,каркас ложка,
 home.bedroom,bedside lamp,,,,,,lámpada de noite,bedlampie,llambë komodine,ноќна ламба,начная лямпа,lampshade sa tabi ng kama
-home.bedroom,double bed,,dvigulė lova,divguļamā gulta,kahene voodi,,cama de matrimonio,dubbelbed,shtrat dopio,брачен кревет,двухспальнае ложка,double bed
-home.bedroom,mattress cover,,čiužinio užvalkalas,matrača pārvalks,madratsikate,,funda de colchón,matrasomslag,mbulesë dyshekut,навлака за душек,чахол для матраца,takip ng kutson
+home.bedroom,double bed,,dvigulė lova,divguļamā gulta,kahene voodi,,cama de matrimonio,dubbelbed,shtrat dopio,брачен кревет,двухспальны ложак,double bed
+home.bedroom,mattress cover,,čiužinio užvalkalas,matrača pārvalks,madratsikate,,funda de colchón,matrasomslag,mbulesë dysheku,навлака за душек,чахол для матраца,takip ng kutson
 home.bedroom,night dress,,,,,,camisón,,,,начная сарочка,
 home.bedroom,sleep mask,,,,magamismask,,,slaapmasker,maskë gjumi,маска за спиење,маска для сну,
 home.bedroom,sleeping bag,,miegmaišis,guļammaiss,magamiskott,spalna vreča,saco de durmir,slaapsak,thes gjumi,вреќа за спиење,спальны мяшок,
@@ -170,15 +170,15 @@ home.cooking_tools,baking mold,,kepimo forma,cepšanas forma,küpsetusvorm,model
 home.cooking_tools,bottle opener,,,pudeļu attaisāmais,pudeliavaja,,,bottelopener,hapës shisheje,отворач за шишиња,адкрывалка,pambukas ng bote
 home.cooking_tools,chopsticks,,lazdelės,irbulīši,söögipulgad,palčke,palillos,eetstokkies,shkopinj,стапчиња за јадење,палачкі для ежы,
 home.cooking_tools,griddle,,,,,,,,,,,
-home.cooking_tools,knife sharpener,,peilių galąstuvas,nažu asinātājs,noateritaja,brusilec nožev,afiador de coitelos,messlyper,mprehëse thikash,острилка за ножеви,вострыла для нажоў,tagahasa ng kutsilyo
+home.cooking_tools,knife sharpener,,peilių galąstuvas,nažu asinātājs,noateritaja,brusilec nožev,afiador de coitelos,messlyper,mprehëse thikash,острилка за ножеви,вострыла для нажоў,panghasa ng kutsilyo
 home.cooking_tools,masher,,trintuvė,,,tlačilka,,,,толчник,,
 home.cooking_tools,mixing bowl,,,,,,,,,сад за мешање,,mangkok na panghalo
 home.cooking_tools,non-stick pan,,nepridegančioji keptuvė,nepiedegošā panna,mittenakkuv pann,ponev proti prijemanju,,nie-kleefpan,tigan antiadeziv,,патэльня з антыпрыгарным пакрыццём,
 home.cooking_tools,pizza cutter,,picos pjaustyklė,picas nazis,,rezalnik za pico,cortador de pizza,pizzasnyer,prerëse pice,,нож для піцы,pamutol ng pizza
 home.cooking_tools,serving spoon,,,,,žlica za serviranje,,,,лажица за сервирање,,sandok panghain
 home.cooking_tools,sieve,,,,,,,,,,,
-home.cooking_tools,steamer,,garintuvas,,aurutaja,,cociña ao vapor,stoomkoker,avullues,,пароварка,
-home.decor_light,fairy lights,,girlianda,virtene,,lučke,luces decorativas,feeliggies,dritat dekorative,,гірлянда,
+home.cooking_tools,steamer,,garintuvas,,aurutaja,,vaporeira,stoomkoker,avullues,,пароварка,
+home.decor_light,fairy lights,,girlianda,gaismas virtene,,lučke,luces decorativas,feeliggies,drita dekorative,,гірлянда,
 home.decor_light,tea light,,arbatinė žvakė,tējas svece,teeküünal,čajna svečka,vela de té,teelig,qiri çaji,,,
 home.decor_light,wall art,,sienos dekoras,sienas dekors,seinadekoor,stenska dekoracija,arte de parede,muurkuns,dekor muri,ѕидна декорација,насценнае аздабленне,
 world.farm,bullock cart,,jaučių vežimas,vēršu rati,härjavanker,volovska vprega,carro de bois,ossewa,karrocë me kau,запрежна кола со волови,воз,
@@ -187,12 +187,12 @@ world.farm,farm land,,,,,,,,,,сельскагаспадарчая зямля,lu
 world.farm,farmhouse,,sodyba,lauku māja,talumaja,kmečka hiša,casa de labranza,plaashuis,shtëpi fshati,селска куќа,сядзіба,
 world.farm,organic farming,,,,,,,,,,,organikong pagsasaka
 world.farm,pesticide,,pesticidas,pesticīds,pestitsiid,pesticid,,plaagdoder,pesticid,пестицид,пестыцыд,pestisidyo
-world.farm,plough,,,,,,,,lëroj,орам,араць,
+world.farm,plough,,,,,,,,parmendë,орам,араць,
 world.farm,rural,,kaimiškas,lauku,maapiirkondlik,podeželski,rural,landelik,rural,рурален,сельскі,rural
 world.farm,sickle,,pjautuvas,sirpis,sirp,srp,fouce,sekel,drapër,срп,серп,
 world.farm,sow seeds,,sėti sėklas,sēt sēklas,külvama,sejati,sementar,saai,mbjell fara,сеам семе,сеяць,
 world.farm,sugarcane,,cukranendrė,cukurniedre,suhkruroog,,cana de azucre,suikerriet,kallam sheqeri,шеќерна трска,цукровы трыснёг,
-world.farm,water the field,,laistyti lauką,laistīt lauku,põldu kastma,zalivati polje,regar o campo,die land natmaak,ujis arën,го наводнувам нивата,паліваць поле,diligan ang bukid
+world.farm,water the field,,laistyti lauką,laistīt lauku,põldu kastma,zalivati polje,regar o campo,die land natmaak,ujis arën,ја наводнувам нивата,паліваць поле,diligan ang bukid
 study.calendar,bimonthly,,,,,,,,,,,dalawang buwan
 study.calendar,biweekly,,,,,,,,,,,tuwing dalawang linggo
 study.calendar,consecutive,,,,,,,,,,,magkakasunod
@@ -209,7 +209,7 @@ study.exams_study,essay,,,,essee,,,opstel,ese,есеј,сачыненне,
 study.exams_study,exam hall,,,eksāmena zāle,eksamisaal,izpitna dvorana,sala de exames,eksamenlokaal,sallë provimi,сала за испит,экзаменацыйная зала,silid ng pagsusulit
 study.exams_study,full marks,,maksimalus balas,maksimālais punktu skaits,täispunktid,najvišje število točk,nota máxima,volpunte,nota maksimale,максимален број бодови,максімальны бал,buong marka
 study.exams_study,graduation ceremony,,,,,,,,,,цырымонія выпуску,seremonya ng pagtatapos
-study.exams_study,mock test,,bandomasis testas,izmēģinājuma tests,proovitest,poskusni test,simulacro,oefentoets,test provë,пробен тест,прабны тэст,mock test
+study.exams_study,mock test,,bandomasis testas,izmēģinājuma tests,proovitest,poskusni test,simulacro,oefentoets,test provë,пробен тест,пробны тэст,mock test
 study.exams_study,oral exam,,,mutvārdu eksāmens,suuline eksam,,exame oral,mondelinge eksamen,provim me gojë,усен испит,вусны экзамен,oral na pagsusulit
 study.exams_study,pass mark,,,,positiivne hinne,,,,,,прахадны бал,pasadong marka
 study.exams_study,question paper,,,,eksamitöö,,,,,,экзаменацыйны білет,papel ng tanong
@@ -233,9 +233,9 @@ world.materials,natural gas,,gamtinės dujos,dabasgāze,maagaas,zemeljski plin,g
 world.materials,nylon,,nailonas,neilons,,najlon,,,najlon,најлон,,
 world.materials,petrol,,,,,,,,benzinë,бензин,,
 world.materials,polyester,,,poliesters,,poliester,,,poliestër,полиестер,,polyester
-world.materials,zinc,,,,,,,,zink,цинк,,sinko
+world.materials,zinc,,,,,,,,zink,цинк,,sink
 home.doors_windows,door mat,,durų kilimėlis,durvju paklājiņš,uksematt,predpražnik,felpudo,deurmat,tapet dere,,дываночак,
-home.doors_windows,mosquito screen,,,moskītu siets,sääsevõrk,mreža proti komarjem,,muskietnet,rrjetë kundër mushkonjave,мрежа против комарци,маскітная сетка,
+home.doors_windows,mosquito screen,,,moskītu siets,sääsevõrk,mreža proti komarjem,,muskietgaas,rrjetë kundër mushkonjave,мрежа против комарци,маскітная сетка,
 home.doors_windows,window grill,,lango grotos,logu režģis,aknarest,okenska rešetka,reixa da fiestra,venstertralies,hekura dritareje,решетка на прозорец,краты на акне,
 world.geography,creek,,,,,,,,,,,
 world.geography,hemisphere,,,,poolkera,polobla,hemisferio,halfrond,hemisferë,хемисфера,паўшар'е,hemispero
@@ -245,6 +245,6 @@ world.shapes_sizes,cube shape,,kubo forma,kuba forma,kuubi kuju,oblika kocke,for
 world.shapes_sizes,cylinder shape,,cilindro forma,cilindra forma,silindri kuju,oblika valja,forma de cilindro,silindervorm,formë cilindri,форма на цилиндар,форма цыліндра,hugis silindro
 world.shapes_sizes,sphere shape,,sferos forma,sfēras forma,kera kuju,oblika krogle,forma de esfera,sfeervorm,formë sfere,форма на сфера,форма сферы,hugis globo
 world.shapes_sizes,rectangle shape,,stačiakampio forma,taisnstūra forma,ristküliku kuju,oblika pravokotnika,forma de rectángulo,reghoekvorm,formë drejtkëndëshi,форма на правоаголник,форма прамавугольніка,hugis parihaba
-world.shapes_sizes,bulky,,masyvus,apjomīgs,mahukas,obsežen,voluminoso,lywig,i rëndë,обемен,грувасткі,
+world.shapes_sizes,bulky,,masyvus,apjomīgs,mahukas,okoren,voluminoso,lywig,vëllimor,обемен,грувасткі,
 world.shapes_sizes,petite,,smulkus,,,droben,,,,,дробны,
 world.shapes_sizes,tall building,,aukštas pastatas,augsta ēka,,visoka stavba,edificio alto,hoë gebou,ndërtesë e lartë,висока зграда,высокі будынак,mataas na gusali

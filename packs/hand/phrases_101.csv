@@ -1,11 +1,11 @@
 branch,en,ar,ro,hu,fi,el,bg,da
-phrases.hello_bye,see you on monday,أراك يوم الإثنين,Ne vedem luni,Hétfőn találkozunk,Nähdään maanantaina,Τα λέμε τη Δευτέρα,Ще се видим в понеделник,Vi ses mandag
+phrases.hello_bye,see you on monday,أراك يوم الاثنين,Ne vedem luni,Hétfőn találkozunk,Nähdään maanantaina,Τα λέμε τη Δευτέρα,Ще се видим в понеделник,Vi ses mandag
 phrases.hello_bye,until tomorrow,إلى الغد,Pe mâine,Holnapig,Huomiseen,Μέχρι αύριο,До утре,Til i morgen
 phrases.hello_bye,it was great seeing you,كان من الرائع رؤيتك,Mi-a părut bine să te văd,Nagyszerű volt látni téged,Oli hienoa nähdä sinut,Ήταν υπέροχο που σε είδα,Беше чудесно да те видя,Det var dejligt at se dig
 phrases.hello_bye,say hi to your family for me,سلم لي على عائلتك,Salută-ți familia din partea mea,Add át üdvözletem a családodnak,Terveisiä perheellesi minulta,Χαιρέτα την οικογένειά σου εκ μέρους μου,Поздрави семейството си от мен,Hils din familie fra mig
 phrases.hello_bye,I have to go now,يجب أن أذهب الآن,Trebuie să plec acum,Most mennem kell,Minun täytyy mennä nyt,Πρέπει να φύγω τώρα,Трябва да тръгвам,Jeg må gå nu
 phrases.hello_bye,nice talking with you,سعدت بالحديث معك,Mi-a făcut plăcere să vorbesc cu tine,Jó volt beszélgetni veled,Oli mukava jutella kanssasi,Χάρηκα που μιλήσαμε,Беше приятно да си поговорим,Det var rart at tale med dig
-phrases.hello_bye,I will see you around,سأراك في الأرجاء,Ne mai vedem,Még találkozunk,Nähdään taas,Τα λέμε,До скоро,Vi ses
+phrases.hello_bye,I will see you around,نلتقي قريبا,Ne mai vedem,Még találkozunk,Nähdään taas,Τα λέμε,До скоро,Vi ses
 phrases.hello_bye,have a safe trip home,رحلة آمنة إلى البيت,Drum bun spre casă,Jó utat hazafelé,Hyvää kotimatkaa,Καλό ταξίδι στο σπίτι,Приятен път към дома,God tur hjem
 phrases.hello_bye,it was nice to see you,سررت برؤيتك,Mi-a făcut plăcere să te văd,Jó volt téged látni,Oli ilo nähdä sinut,Χάρηκα που σε είδα,"Радвам се, че те видях",Det var rart at se dig
 phrases.hello_bye,it was lovely to meet you,كان من الجميل لقاؤك,Mi-a făcut plăcere să te cunosc,"Örültem, hogy megismertelek",Oli ilo tavata sinut,Χάρηκα που σε γνώρισα,"Радвам се, че се запознахме",Det var hyggeligt at møde dig
@@ -29,8 +29,8 @@ phrases.reply,not at the moment,ليس في الوقت الحالي,Nu în acest
 phrases.reply,I will do my best,سأبذل قصارى جهدي,Voi face tot posibilul,"Megteszem, ami tőlem telik",Teen parhaani,"Θα κάνω ό,τι μπορώ",Ще направя всичко по силите си,Jeg gør mit bedste
 phrases.reply,I am not sure yet,لا أعلم بعد,Încă nu știu,Még nem tudom,En ole vielä varma,Δεν ξέρω ακόμα,Още не знам,Jeg ved det ikke endnu
 phrases.smalltalk,what are your plans for today,ما خططك لهذا اليوم,Ce planuri ai pentru azi,Mik a terveid mára,Mitä suunnitelmia sinulla on tälle päivälle,Τι σχέδια έχεις για σήμερα,Какви са плановете ти за днес,Hvad har du af planer i dag
-phrases.smalltalk,it is a lovely day today,إنه يوم جميل اليوم,E o zi frumoasă azi,Ma gyönyörű nap van,On ihana päivä tänään,Σήμερα έχει μια όμορφη μέρα,Днес е прекрасен ден,Det er en dejlig dag i dag
-phrases.smalltalk,what do you like to do,ماذا تحب أن تفعل,Ce îți place să faci,Mit szeretsz csinálni,Mistä pidät,Τι σου αρέσει να κάνεις,Какво обичаш да правиш,Hvad kan du lide at lave
+phrases.smalltalk,it is a lovely day today,إنه يوم جميل اليوم,E o zi frumoasă azi,Ma gyönyörű nap van,On ihana päivä tänään,Σήμερα είναι μια όμορφη μέρα,Днес е прекрасен ден,Det er en dejlig dag i dag
+phrases.smalltalk,what do you like to do,ماذا تحب أن تفعل,Ce îți place să faci,Mit szeretsz csinálni,Mitä tykkäät tehdä,Τι σου αρέσει να κάνεις,Какво обичаш да правиш,Hvad kan du lide at lave
 phrases.smalltalk,what do you do on weekends,ماذا تفعل في عطلات نهاية الأسبوع,Ce faci în weekenduri,Mit csinálsz hétvégén,Mitä teet viikonloppuisin,Τι κάνεις τα Σαββατοκύριακα,Какво правиш през почивните дни,Hvad laver du i weekenderne
 phrases.wishes,I hope you feel better soon,أتمنى أن تتحسن قريبا,Însănătoșire grabnică,Jobbulást,Pikaista paranemista,Περαστικά,Бързо оздравяване,God bedring
 phrases.wishes,have a safe flight,رحلة جوية آمنة,Zbor plăcut,Kellemes repülést,Hyvää lentoa,Καλή πτήση,Приятен полет,God flyvetur
@@ -46,23 +46,23 @@ phrases.thanks,thanks for helping me out,شكرا على مساعدتي,Mulțume
 phrases.sorry,my apologies for the mix-up,أعتذر عن الخلط,Scuze pentru încurcătură,Elnézést a félreértésért,Anteeksi sekaannus,Συγγνώμη για τη σύγχυση,Извинявай за объркването,Undskyld forvirringen
 phrases.sorry,I did not hear you properly,لم أسمعك جيدا,Nu te-am auzit bine,Nem hallottalak jól,En kuullut sinua kunnolla,Δεν σε άκουσα καλά,Не те чух добре,Jeg hørte dig ikke ordentligt
 phrases.sorry,"sorry, I made a mistake",أعتذر، لقد أخطأت,"Scuze, am greșit","Bocsánat, hibáztam","Anteeksi, tein virheen","Συγγνώμη, έγινε λάθος","Извинявай, стана грешка","Undskyld, jeg lavede en fejl"
-phrases.sorry,excuse me for a moment,اعذرني لحظة,Scuză-mă o clipă,Bocsáss meg egy pillanatra,Hetkinen,Συγγνώμη για μια στιγμή,Извинявай за момент,Undskyld mig et øjeblik
+phrases.sorry,excuse me for a moment,اعذرني لحظة,Scuză-mă o clipă,Elnézést egy pillanatra,Hetkinen,Συγγνώμη για μια στιγμή,Извинявай за момент,Undskyld mig et øjeblik
 phrases.sorry,sorry for the noise,آسف على الضجة,Scuze pentru zgomot,Bocsánat a zajért,Anteeksi melu,Συγγνώμη για τον θόρυβο,Извинявай за шума,Undskyld støjen
-phrases.sorry,I am sorry about yesterday,أعتذر عن أمس,Îmi pare rău pentru ieri,Sajnálom a tegnapit,Olen pahoillani eilisestä,Λυπάμαι για χθες,Съжалявам за вчера,Jeg er ked af det i går
+phrases.sorry,I am sorry about yesterday,أعتذر عن أمس,Îmi pare rău pentru ieri,Sajnálom a tegnapit,Olen pahoillani eilisestä,Λυπάμαι για χθες,Съжалявам за вчера,"Jeg er ked af det, der skete i går"
 phrases.request,could you help me with this,هل يمكنك مساعدتي في هذا,Ai putea să mă ajuți cu asta,Segítenél ebben,Voisitko auttaa minua tässä,Θα μπορούσες να με βοηθήσεις σε αυτό,Помогни ми с това,Kan du hjælpe mig med det her
 phrases.request,could you speak more slowly,هل يمكنك التحدث ببطء أكثر,Ai putea vorbi mai rar,Tudnál lassabban beszélni,Voisitko puhua hitaammin,Θα μπορούσες να μιλήσεις πιο αργά,"Говори по-бавно, моля",Kan du tale langsommere
 phrases.request,could you write it down for me,هل يمكنك كتابته لي,Ai putea să-mi scrii asta,Le tudnád ezt nekem írni,Voisitko kirjoittaa sen minulle,Θα μπορούσες να μου το γράψεις,"Запиши ми го, моля",Kan du skrive det ned til mig
 phrases.request,could you open the window,هل يمكنك فتح النافذة,Ai putea deschide fereastra,Kinyitnád az ablakot,Voisitko avata ikkunan,Θα μπορούσες να ανοίξεις το παράθυρο,"Отвори прозореца, моля",Kan du åbne vinduet
-phrases.request,would you mind waiting a moment,هل تمانع الانتظار لحظة,Te superi dacă aștepți o clipă,"Nem bánod, ha várunk egy percet",Voisitko odottaa hetken,Σε πειράζει να περιμένεις λίγο,Не възразяваш ли да почакаш малко,Har du noget imod at vente et øjeblik
-phrases.request,please turn down the volume,من فضلك اخفض الصوت,"Dă mai încet, te rog","Kérlek, halkítsd le","Hiljennä, kiitos","Χαμήλωσε την ένταση, παρακαλώ","Намали звука, моля","Skru ned for lyden, tak"
+phrases.request,would you mind waiting a moment,هل تمانع الانتظار لحظة,Te superi dacă aștepți o clipă,"Nem bánod, ha vársz egy percet",Voisitko odottaa hetken,Σε πειράζει να περιμένεις λίγο,Не възразяваш ли да почакаш малко,Har du noget imod at vente et øjeblik
+phrases.request,please turn down the volume,من فضلك اخفض الصوت,"Dă mai încet, te rog","Kérlek, halkítsd le","Hiljennä ääntä, kiitos","Χαμήλωσε την ένταση, παρακαλώ","Намали звука, моля","Skru ned for lyden, tak"
 phrases.request,can you show me how it works,هل يمكنك أن تريني كيف يعمل,Poți să-mi arăți cum funcționează,"Meg tudnád mutatni, hogyan működik","Voisitko näyttää, miten tämä toimii",Μπορείς να μου δείξεις πώς λειτουργεί,Покажи ми как работи,"Kan du vise mig, hvordan det virker"
 phrases.request,could I ask you something,هل يمكنني أن أسألك شيئا,Pot să te întreb ceva,Kérdezhetek valamit,Saanko kysyä jotain,Μπορώ να σε ρωτήσω κάτι,Мога ли да те попитам нещо,Må jeg spørge dig om noget
 phrases.request,could you pass the salt,هل يمكنك أن تناولني الملح,Poți să-mi dai sarea,Odaadnád a sót,Voisitko ojentaa suolan,Θα μπορούσες να μου δώσεις το αλάτι,"Подай ми солта, моля",Kan du række mig saltet
 phrases.request,please give me a hand,من فضلك ساعدني,"Ajută-mă, te rog","Kérlek, segíts","Auta minua, kiitos","Βοήθησέ με, παρακαλώ","Помогни ми, моля","Hjælp mig, tak"
-phrases.request,could you keep an eye on my bag,هل يمكنك مراقبة حقيبتي,Ai putea să te uiți la geanta mea,Vigyáznál a táskámra,Voisitko katsoa laukkuani,Θα μπορούσες να προσέχεις την τσάντα μου,"Погледни чантата ми, моля",Kan du holde øje med min taske
+phrases.request,could you keep an eye on my bag,هل يمكنك مراقبة حقيبتي,Ai putea să ai grijă de geanta mea,Vigyáznál a táskámra,Voisitko katsoa laukkuani,Θα μπορούσες να προσέχεις την τσάντα μου,"Наглеждай чантата ми, моля",Kan du holde øje med min taske
 phrases.request,could you hold this for me,هل يمكنك حمل هذا لي,Ai putea ține asta,Tartanád ezt egy kicsit,Voisitko pitää tätä hetken,Θα μπορούσες να κρατήσεις αυτό,"Дръж това, моля",Kan du holde det her
 phrases.shop_find,do you sell phone cases,هل تبيعون أغطية الهواتف,Vindeți huse pentru telefon,Árusítotok telefontokot,Myyttekö puhelinkoteloita,Πουλάτε θήκες κινητών,Продавате ли калъфи за телефони,Sælger I telefoncovers
-phrases.shop_find,which aisle has the rice,في أي ممر الأرز,În ce raion este orezul,Melyik sorban van a rizs,Missä käytävässä riisi on,Σε ποιον διάδρομο είναι το ρύζι,В коя пътека е ориза,I hvilken gang er risene
+phrases.shop_find,which aisle has the rice,في أي ممر يوجد الأرز,În ce raion este orezul,Melyik sorban van a rizs,Missä käytävässä riisi on,Σε ποιον διάδρομο είναι το ρύζι,В коя пътека е оризът,I hvilken gang er risene
 phrases.shop_find,is this item in stock,هل هذا الصنف متوفر,Acest articol este în stoc,Ez a termék raktáron van,Onko tämä tuote varastossa,Υπάρχει διαθέσιμο αυτό το προϊόν,Има ли този артикул в наличност,Er den her vare på lager
 phrases.shop_find,where can I find the dairy products,أين أجد منتجات الألبان,Unde găsesc lactatele,Hol találom a tejtermékeket,Mistä löydän maitotuotteet,Πού θα βρω τα γαλακτοκομικά,Къде мога да намеря млечните продукти,Hvor finder jeg mejeriprodukterne
 phrases.shop_find,is there a pharmacy nearby,هل توجد صيدلية قريبة,Este o farmacie în apropiere,Van a közelben gyógyszertár,Onko lähellä apteekkia,Υπάρχει φαρμακείο κοντά,Има ли аптека наблизо,Er der et apotek i nærheden

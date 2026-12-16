@@ -1,11 +1,11 @@
 branch,en,ar,sr,sl,nb,fil
-phrases.hello_bye,see you on monday,أراك يوم الإثنين,Видимо се у понедељак,Se vidimo v ponedeljek,Vi ses på mandag,Magkita tayo sa Lunes
+phrases.hello_bye,see you on monday,أراك يوم الاثنين,Видимо се у понедељак,Se vidimo v ponedeljek,Vi ses på mandag,Magkita tayo sa Lunes
 phrases.hello_bye,until tomorrow,إلى الغد,До сутра,Do jutri,Til i morgen,Hanggang bukas
 phrases.hello_bye,it was great seeing you,كان من الرائع رؤيتك,Било је сјајно видети те,Bilo je super te videti,Det var flott å se deg,Napakasaya na makita ka
-phrases.hello_bye,say hi to your family for me,سلم لي على عائلتك,Поздрави своју породицу од мене,Pozdravi svojo družino,Hils familien din fra meg,Pakikumusta ako sa pamilya mo
+phrases.hello_bye,say hi to your family for me,سلم لي على عائلتك,Поздрави своју породицу од мене,Pozdravi svojo družino v mojem imenu,Hils familien din fra meg,Pakikumusta ako sa pamilya mo
 phrases.hello_bye,I have to go now,يجب أن أذهب الآن,Морам сада да идем,Zdaj moram iti,Jeg må gå nå,Kailangan ko nang umalis
 phrases.hello_bye,nice talking with you,سعدت بالحديث معك,Било је лепо разговарати с тобом,Prijetno je bilo govoriti s tabo,Det var hyggelig å snakke med deg,Masaya akong nakipag-usap sa iyo
-phrases.hello_bye,I will see you around,سأراك في الأرجاء,Видимо се,Se vidimo,Vi ses,Hanggang sa muli
+phrases.hello_bye,I will see you around,نلتقي قريبا,Видимо се,Se vidimo,Vi ses,Hanggang sa muli
 phrases.hello_bye,have a safe trip home,رحلة آمنة إلى البيت,Срећан пут кући,Srečno pot domov,God tur hjem,Ligtas na biyahe pauwi
 phrases.hello_bye,it was nice to see you,سررت برؤيتك,Драго ми је што смо се видели,Lepo te je bilo videti,Det var fint å se deg,Natuwa akong makita ka
 phrases.hello_bye,it was lovely to meet you,كان من الجميل لقاؤك,Било ми је драго да те упознам,Bilo je lepo spoznati te,Det var hyggelig å møte deg,Natutuwa akong makilala ka
@@ -48,7 +48,7 @@ phrases.sorry,I did not hear you properly,لم أسمعك جيدا,Слабо т
 phrases.sorry,"sorry, I made a mistake",أعتذر، لقد أخطأت,"Извини, догодила се грешка","Oprosti, zgodila se je napaka","Beklager, jeg gjorde en feil","Pasensya, nagkamali ako"
 phrases.sorry,excuse me for a moment,اعذرني لحظة,Извини на тренутак,Oprosti za trenutek,Unnskyld meg et øyeblikk,Sandali lang po
 phrases.sorry,sorry for the noise,آسف على الضجة,Извини на буци,Oprosti za hrup,Beklager bråket,Pasensya sa ingay
-phrases.sorry,I am sorry about yesterday,أعتذر عن أمس,Жао ми је због јуче,Žal mi je za včeraj,Jeg beklager det i går,Humihingi ako ng tawad sa kahapon
+phrases.sorry,I am sorry about yesterday,أعتذر عن أمس,Жао ми је због јуче,Žal mi je za včeraj,Jeg beklager det som skjedde i går,Pasensya na sa nangyari kahapon
 phrases.request,could you help me with this,هل يمكنك مساعدتي في هذا,Можеш ли ми помоћи с овим,Mi lahko pomagaš pri tem,Kan du hjelpe meg med dette,Matutulungan mo ba ako rito
 phrases.request,could you speak more slowly,هل يمكنك التحدث ببطء أكثر,Можеш ли да говориш спорије,Lahko govoriš počasneje,Kan du snakke saktere,Maaari ka bang magsalita nang mas mabagal
 phrases.request,could you write it down for me,هل يمكنك كتابته لي,Можеш ли ми то записати,Mi lahko to zapišeš,Kan du skrive det ned for meg,Maaari mo bang isulat ito para sa akin
@@ -62,13 +62,13 @@ phrases.request,please give me a hand,من فضلك ساعدني,"Помози �
 phrases.request,could you keep an eye on my bag,هل يمكنك مراقبة حقيبتي,Можеш ли да припазиш на моју торбу,Lahko paziš na mojo torbo,Kan du passe på vesken min,Maaari mo bang bantayan ang bag ko
 phrases.request,could you hold this for me,هل يمكنك حمل هذا لي,Можеш ли ово да придржиш,Lahko to podržiš,Kan du holde dette,Maaari mo bang hawakan ito
 phrases.shop_find,do you sell phone cases,هل تبيعون أغطية الهواتف,Продајете ли маске за телефон,Prodajate ovitke za telefon,Selger dere mobildeksler,Nagbebenta ba kayo ng case ng telepono
-phrases.shop_find,which aisle has the rice,في أي ممر الأرز,У ком је пролазу пиринач,V katerem prehodu je riž,I hvilken gang er risen,Saang pasilyo ang bigas
+phrases.shop_find,which aisle has the rice,في أي ممر يوجد الأرز,У ком је пролазу пиринач,V katerem prehodu je riž,I hvilken gang er risen,Saang pasilyo ang bigas
 phrases.shop_find,is this item in stock,هل هذا الصنف متوفر,Да ли је овај артикал доступан,Je ta izdelek na voljo,Er denne varen på lager,May stock ba ang item na ito
-phrases.shop_find,where can I find the dairy products,أين أجد منتجات الألبان,Где могу да нађем млечне производе,Kje najdem mlečne izdelke,Hvor finner jeg meieriprodukter,Saan ko mahahanap ang gatas at keso
+phrases.shop_find,where can I find the dairy products,أين أجد منتجات الألبان,Где могу да нађем млечне производе,Kje najdem mlečne izdelke,Hvor finner jeg meieriprodukter,Saan ko mahahanap ang mga produktong gawa sa gatas
 phrases.shop_find,is there a pharmacy nearby,هل توجد صيدلية قريبة,Има ли апотеке у близини,Je v bližini lekarna,Er det et apotek i nærheten,May botika ba sa malapit
 phrases.shop_find,where do I find the cashier,أين أجد أمين الصندوق,Где је благајна,Kje je blagajna,Hvor finner jeg kassen,Nasaan ang kahera
 phrases.shop_find,do you have a bigger one,هل لديكم مقاس أكبر,Имате ли већи,Imate večjega,Har dere en større,Mayroon ba kayong mas malaki
-phrases.shop_find,where are the shopping bags,أين أكياس التسوق,Где су кесе за куповину,Kje so nakupovalne vrečke,Hvor er handleposene,Nasaan ang mga bag pamilihan
+phrases.shop_find,where are the shopping bags,أين أكياس التسوق,Где су кесе за куповину,Kje so nakupovalne vrečke,Hvor er handleposene,Nasaan ang mga supot para sa pamimili
 phrases.shop_find,where can I find the batteries,أين أجد البطاريات,Где могу да нађем батерије,Kje najdem baterije,Hvor finner jeg batteriene,Saan ko mahahanap ang mga baterya
 phrases.shop_find,do you sell umbrellas,هل تبيعون المظلات,Продајете ли кишобране,Prodajate dežnike,Selger dere paraplyer,Nagbebenta ba kayo ng payong
 phrases.shop_price,that is a bit expensive,هذا غالٍ قليلا,Мало је скупо,Malo je drago,Det er litt dyrt,Medyo mahal ito
@@ -78,4 +78,4 @@ phrases.shop_price,what is the final price,ما السعر النهائي,Кој
 phrases.shop_price,how much for two of them,كم سعر اثنين منهما,Колико коштају два,Koliko stanejo dva,Hva koster to av dem,Magkano ang dalawa nito
 phrases.shop_price,is there a discount today,هل يوجد خصم اليوم,Има ли данас попуста,Je danes popust,Er det rabatt i dag,May diskuwento ba ngayon
 phrases.shop_price,that is a fair price,هذا سعر عادل,То је поштена цена,To je poštena cena,Det er en rimelig pris,Makatarungang presyo iyan
-phrases.shop_price,is that the best price,هل هذا أفضل سعر,Да ли је то најбоља цена,Je to najboljša cena,Er det den beste prisen,Iyan ba ang pinakamagandang presyo
+phrases.shop_price,is that the best price,هل هذا أفضل سعر,Да ли је то најбоља цена,Je to najboljša cena,Er det den beste prisen,Iyan ba ang pinakamababang presyo
