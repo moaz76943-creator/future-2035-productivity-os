@@ -4,13 +4,13 @@ life.clothing,jeans,牛仔褲
 life.clothing,shawl,披肩
 life.clothing,tunic,束腰外衣
 life.clothing,blazer,西裝外套
-life.clothing,hoodie,連帽衫
+life.clothing,hoodie,連帽上衣
 life.clothing,kimono,和服
 life.clothing,shorts,短褲
 life.clothing,t-shirt,T恤
-life.clothing,cardigan,開衫
+life.clothing,cardigan,開襟衫
 life.clothing,headband,髮帶
-life.clothing,jumpsuit,連體褲
+life.clothing,jumpsuit,連身褲
 life.clothing,overcoat,大衣
 life.clothing,tracksuit,運動套裝
 life.clothing,sportswear,運動服
@@ -24,7 +24,7 @@ life.clothing,fabric,布料
 life.clothing,apparel,服裝
 life.clothing,rainwear,雨衣
 life.clothing,workwear,工作服
-life.clothing,fleece jacket,抓絨外套
+life.clothing,fleece jacket,刷毛外套
 life.clothing,attire,著裝
 study.calendar,era,時代
 study.calendar,dusk,黃昏
@@ -48,8 +48,8 @@ study.calendar,next week,下週
 study.calendar,leap year,閏年
 study.calendar,timeframe,時間範圍
 life.body_health,flu,流感
-life.medical,drip,輸液
-life.body_health,asthma,哮喘
+life.medical,drip,點滴
+life.body_health,asthma,氣喘
 life.body_health,bruise,瘀傷
 life.body_health,eczema,溼疹
 life.medical,dosage,劑量
@@ -68,7 +68,7 @@ life.body_health,infection,感染
 life.body_health,pneumonia,肺炎
 life.body_health,bronchitis,支氣管炎
 life.body_health,concussion,腦震盪
-life.body_health,dermatitis,皮炎
+life.body_health,dermatitis,皮膚炎
 life.body_health,cholesterol,膽固醇
 life.body_health,dehydration,脫水
 life.medical,stethoscope,聽診器
@@ -93,24 +93,24 @@ study.business,income,收入
 study.business,office,辦公室
 study.business,expense,開支
 study.business,meeting,會議
-study.business,startup,初創公司
+study.business,startup,新創公司
 study.business,vacancy,職位空缺
 study.business,overtime,加班
 study.business,supplier,供應商
 study.business,promotion,晉升
 study.documents,agreement,協議
-study.documents,photocopy,影印件
+study.documents,photocopy,影本
 study.business,competitor,競爭對手
 study.business,negotiation,談判
 study.business,resignation,辭職
 study.business,headquarters,總部
-study.business,presentation,演示
+study.business,presentation,簡報
 study.business,business card,名片
-study.business,work schedule,工作日程
+study.business,work schedule,工作行程
 study.business,job application,求職申請
 study.documents,passport photo,護照照片
 study.documents,birth certificate,出生證明
-study.documents,marriage certificate,結婚證
+study.documents,marriage certificate,結婚證書
 study.documents,driving licence,駕駛執照
 study.documents,residence permit,居留許可
 study.documents,visa application,簽證申請
