@@ -6,10 +6,10 @@ phrases.shop_try,I like the color,يعجبني اللون,Îmi place culoarea,Te
 phrases.shop_try,do you have it in black,هل لديكم منه باللون الأسود,Îl aveți în negru,Van fekete színben,Onko tätä mustana,Το έχετε σε μαύρο,Има ли го в черно,Har I den i sort
 phrases.shop_try,it is a little short,إنه قصير قليلا,E puțin scurt,Egy kicsit rövid,Se on vähän lyhyt,Είναι λίγο κοντό,Малко е късо,Den er lidt kort
 phrases.shop_try,where can I try this on,أين يمكنني تجربة هذا,Unde pot proba asta,Hol próbálhatom fel ezt,Missä voin sovittaa tätä,Πού μπορώ να το δοκιμάσω,Къде мога да пробвам това,Hvor kan jeg prøve den her
-phrases.shop_try,it is just right,إنه مناسب تماما,E exact potrivit,Pont jó,Se on juuri sopiva,Είναι ακριβώς σωστό,Точно е,Den passer lige
+phrases.shop_try,it is just right,إنه مناسب تماما,E exact potrivit,Pont jó,Se on juuri sopiva,Μου κάνει ακριβώς,Точно е,Den passer lige
 phrases.shop_pay,"I would like a bag, please",أود حقيبة من فضلك,"Aș dori o pungă, vă rog",Kérek egy zacskót,"Pussi, kiitos","Μια σακούλα, παρακαλώ","Една торбичка, моля",Jeg vil gerne have en pose
 phrases.shop_pay,please keep the change,احتفظ بالباقي من فضلك,Păstrați restul,A visszajáró maradhat,Pitäkää loput,Κρατήστε τα ρέστα,Задръжте рестото,Behold byttepengene
-phrases.shop_pay,can I get a gift receipt,هل يمكنني الحصول على إيصال هدية,Pot primi un bon cadou,Kaphatok ajándékszámlát,Saisinko lahjakuitin,Μπορώ να έχω απόδειξη δώρου,Може ли подаръчна бележка,Kan jeg få en gavekvittering
+phrases.shop_pay,can I get a gift receipt,هل يمكنني الحصول على إيصال هدية,Pot primi o chitanță cadou,Kaphatok ajándékszámlát,Saisinko lahjakuitin,Μπορώ να έχω απόδειξη δώρου,Може ли подаръчна бележка,Kan jeg få en gavekvittering
 phrases.shop_pay,can I pay at the counter,هل يمكنني الدفع عند الصندوق,Pot plăti la casă,Fizethetek a pultnál,Voinko maksaa kassalla,Μπορώ να πληρώσω στο ταμείο,Може ли да платя на касата,Kan jeg betale i kassen
 phrases.shop_pay,do you have a bag for this,هل لديكم كيس لهذا,Aveți o pungă pentru asta,Van zacskó ehhez,Onko teillä pussia tälle,Έχετε σακούλα για αυτό,Имате ли торбичка за това,Har I en pose til den her
 phrases.shop_pay,can I get a bag for this,هل أستطيع الحصول على كيس لهذا,Pot primi o pungă pentru asta,Kaphatok zacskót ehhez,Saisinko pussin tälle,Μπορώ να πάρω σακούλα για αυτό,Може ли торбичка за това,Kan jeg få en pose til dette
@@ -31,7 +31,7 @@ phrases.eat_order,is it served with rice,هل يقدم مع الأرز,Se serve�
 phrases.eat_order,"that is all, thank you",هذا كل شيء شكرا,"Atât, mulțumesc","Ennyi, köszönöm","Siinä kaikki, kiitos","Αυτό είναι όλο, ευχαριστώ","Това е всичко, благодаря","Det var alt, tak"
 phrases.eat_order,could I see the menu again,هل يمكنني رؤية القائمة مرة أخرى,Pot vedea din nou meniul,Megnézhetem újra az étlapot,Saisinko nähdä ruokalistan uudelleen,Μπορώ να δω ξανά τον κατάλογο,Може ли отново менюто,Må jeg se menuen igen
 phrases.eat_order,"I would like the fish, please",أود السمك من فضلك,"Aș dori peștele, vă rog",A halat kérem,"Haluaisin kalaa, kiitos","Θα ήθελα το ψάρι, παρακαλώ","Рибата, моля",Jeg vil gerne have fisken
-phrases.eat_diet,does this contain nuts,هل يحتوي هذا على مكسرات,Conține nuci,Tartalmaz diót,Sisältääkö tämä pähkinöitä,Περιέχει ξηρούς καρπούς,Съдържа ли ядки,Indeholder det her nødder
+phrases.eat_diet,does this contain nuts,هل يحتوي هذا على مكسرات,Conține nuci,Tartalmaz dióféléket,Sisältääkö tämä pähkinöitä,Περιέχει ξηρούς καρπούς,Съдържа ли ядки,Indeholder det her nødder
 phrases.eat_diet,do you have gluten-free options,هل لديكم خيارات خالية من الغلوتين,Aveți opțiuni fără gluten,Vannak gluténmentes lehetőségek,Onko teillä gluteenittomia vaihtoehtoja,Έχετε επιλογές χωρίς γλουτένη,Имате ли храна без глутен,Har I glutenfrie muligheder
 phrases.eat_diet,I am allergic to shellfish,لدي حساسية من المحار,Am alergie la fructe de mare,Allergiás vagyok a tengeri herkentyűkre,Olen allerginen äyriäisille,Έχω αλλεργία στα θαλασσινά,Имам алергия към морски дарове,Jeg er allergisk over for skaldyr
 phrases.eat_diet,please no sugar,من دون سكر من فضلك,"Fără zahăr, vă rog",Cukor nélkül kérem,"Ilman sokeria, kiitos","Χωρίς ζάχαρη, παρακαλώ","Без захар, моля","Uden sukker, tak"
@@ -71,7 +71,7 @@ phrases.airport,what time does boarding start,متى يبدأ الصعود إل�
 phrases.airport,where can I find a trolley,أين أجد عربة,Unde găsesc un cărucior,Hol találok egy kocsit,Mistä löydän kärryn,Πού θα βρω καρότσι,Къде мога да намеря количка,Hvor finder jeg en vogn
 phrases.airport,is my flight on time,هل رحلتي في موعدها,Zborul meu este la timp,Pontosan indul a járatom,Onko lentoni ajoissa,Είναι η πτήση μου στην ώρα της,Полетът ми навреме ли е,Er mit fly til tiden
 phrases.airport,where is the arrivals hall,أين صالة الوصول,Unde este sala de sosiri,Hol van az érkezési csarnok,Missä on saapuvien halli,Πού είναι η αίθουσα αφίξεων,Къде е залата за пристигащи,Hvor er ankomsthallen
-phrases.airport,where do I check in,أين أسجل الوصول,Unde mă înregistrez,Hol kell bejelentkeznem,Missä voin tarkistautua,Πού γίνεται το τσεκ-ιν,Къде се регистрирам,Hvor tjekker jeg ind
+phrases.airport,where do I check in,أين أسجل الوصول,Unde mă înregistrez,Hol kell bejelentkeznem,Missä voin tehdä lähtöselvityksen,Πού γίνεται το τσεκ-ιν,Къде се регистрирам,Hvor tjekker jeg ind
 phrases.airport,my flight leaves at noon,تقلع رحلتي عند الظهر,Zborul meu pleacă la prânz,A járatom délben indul,Lentoni lähtee keskipäivällä,Η πτήση μου φεύγει το μεσημέρι,Полетът ми излита по обяд,Mit fly letter ved middagstid
 phrases.hotel,I have a booking for tonight,لدي حجز لهذه الليلة,Am o rezervare pentru diseară,Foglalásom van mára estére,Minulla on varaus tälle illalle,Έχω κράτηση για απόψε,Имам резервация за тази вечер,Jeg har en reservation til i aften
 phrases.hotel,could I have a wake-up call,هل يمكنني الحصول على مكالمة إيقاظ,Pot primi un apel de trezire,Kérhetek ébresztést,Saisinko herätyspuhelun,Μπορώ να έχω υπηρεσία αφύπνισης,Може ли събуждане по телефона,Kan jeg få et vækkeopkald

@@ -856,3 +856,7 @@ Re-reviewed 50 packs/hand chunks (6,067 rows) independently and corrected 1 stri
 ## Batch 139 · Review next 50 packs/hand chunks
 
 Reviewed 50 more packs/hand chunks and corrected 271 strings. Language definitions were checked first and web sources were cross-checked where needed. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 140 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks and corrected 909 strings. Language definitions were checked first; pt phrases were verified as Brazilian Portuguese per languages.json. Verified all 71 locales. No native speaker has reviewed these words.

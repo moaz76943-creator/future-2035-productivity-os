@@ -3,7 +3,7 @@ phrases.office,I am at work,أنا في العمل,我在上班,อยู่ท�
 phrases.office,can we talk later,هل يمكننا التحدث لاحقًا,我们可以晚点再谈吗,คุยกันทีหลังได้ไหม,Можемо ли да разговарамо касније,Se lahko pogovorimo pozneje,Kan vi snakke senere,Maaari ba tayong mag-usap mamaya
 phrases.office,I have a meeting,لدي اجتماع,我有个会议,มีประชุม,Имам састанак,Imam sestanek,Jeg har et møte,May pulong ako
 phrases.office,I am busy right now,أنا مشغول الآن,我现在很忙,ตอนนี้ไม่ว่าง,Тренутно имам пуне руке посла,Trenutno imam polne roke dela,Jeg er opptatt akkurat nå,Abala ako ngayon
-phrases.office,the deadline is tomorrow,الموعد النهائي غدًا,截止日期是明天,ต้องส่งภายในพรุ่งนี้,Рок је сутра,Rok je jutri,Fristen er i morgen,Bukas ang huling araw
+phrases.office,the deadline is tomorrow,الموعد النهائي غدًا,截止日期是明天,กำหนดส่งคือพรุ่งนี้,Рок је сутра,Rok je jutri,Fristen er i morgen,Bukas ang huling araw
 phrases.office,could you send me the file,هل يمكنك إرسال الملف إليّ,能把文件发给我吗,ช่วยส่งไฟล์ให้หน่อยได้ไหม,Можете ли ми послати датотеку,Mi lahko pošljete datoteko,Kan du sende meg filen,Maaari mo bang ipadala ang talaksan
 phrases.office,I will send you an email,سأرسل لك بريدًا إلكترونيًا,我会给您发邮件,จะส่งอีเมลให้,Послаћу вам е-пошту,Pošljem vam e-pošto,Jeg sender deg en e-post,Padadalhan kita ng email
 phrases.office,let us schedule a meeting,لنحدد موعدًا للاجتماع,我们约个会议吧,มานัดประชุมกันเถอะ,Договоримо састанак,Dogovorimo si sestanek,La oss avtale et møte,Mag-iskedyul tayo ng pulong
@@ -16,7 +16,7 @@ phrases.meeting,please find the report attached,تجدون التقرير مرف
 phrases.meeting,thank you for joining us,شكرًا لانضمامكم إلينا,感谢您参加,ขอบคุณที่ร่วมประชุมกับเรา,Хвала што сте нам се придружили,"Hvala, da ste se nam pridružili",Takk for at du ble med,Salamat sa pagsama sa amin
 phrases.meeting,let me summarize the main points,دعني ألخّص النقاط الرئيسية,让我总结一下要点,ขอสรุปประเด็นสำคัญ,Резимирајмо главне тачке,Naj povzamem glavne točke,La meg oppsummere hovedpunktene,Ibubuod ko ang mga pangunahing punto
 phrases.meeting,I would welcome your feedback,يسعدني سماع ملاحظاتك,欢迎您提出反馈,ยินดีรับฟังความคิดเห็น,Ваше мишљење ми је важно,Veselim se vaših povratnih informacij,Jeg setter pris på tilbakemeldingen din,Malugod kong tatanggapin ang inyong puna
-phrases.meeting,I would like to draw your attention to,أود أن ألفت انتباهكم إلى,请注意…,ขอให้ความสนใจกับ …,Скрећем вам пажњу на …,Opozarjam vas na …,Jeg vil gjerne gjøre deg oppmerksom på …,Nais kong ituon ang inyong pansin sa …
+phrases.meeting,I would like to draw your attention to,أود أن ألفت انتباهكم إلى,请注意…,โปรดให้ความสนใจกับ …,Скрећем вам пажњу на …,Opozarjam vas na …,Jeg vil gjerne gjøre deg oppmerksom på …,Nais kong ituon ang inyong pansin sa …
 phrases.meeting,let us move on to the next point,لننتقل إلى النقطة التالية,我们进入下一个议题,ไปที่ประเด็นต่อไปกันเลย,Пређимо на следећу тачку,Preidimo na naslednjo točko,La oss gå videre til neste punkt,Lumipat tayo sa susunod na punto
 phrases.class,I do not understand,لا أفهم,我不明白,ไม่เข้าใจ,Не разумем,Ne razumem,Jeg forstår ikke,Hindi ko maintindihan
 phrases.class,how do you write it,كيف تُكتب,这个怎么写,เขียนอย่างไร,Како се то пише,Kako se to napiše,Hvordan skriver man det,Paano ito isusulat
@@ -29,7 +29,7 @@ phrases.class,could you give me an example,هل يمكنك أن تعطيني م�
 phrases.language_help,do you speak English,هل تتحدث الإنجليزية,你会说英语吗,คุณพูดภาษาอังกฤษได้ไหม,Говорите ли енглески,Govorite angleško,Snakker du engelsk,Marunong ka bang mag-Ingles
 phrases.language_help,I speak a little,أتحدث قليلًا,我会说一点,พูดได้นิดหน่อย,Говорим мало,Govorim malo,Jeg snakker litt,Marunong ako nang kaunti
 phrases.language_help,I am learning,أنا أتعلم,我在学习,กำลังเรียนรู้,Учим,Učim se,Jeg lærer,Nag-aaral ako
-phrases.language_help,I do not speak much,لا أتحدث كثيرًا,我说得不多,พูดไม่ค่อยได้,Не говорим много,Ne govorim veliko,Jeg snakker ikke mye,Hindi ako masyadong marunong
+phrases.language_help,I do not speak much,لا أتحدث كثيرًا,我说得不太好,พูดไม่ค่อยได้,Не говорим много,Ne govorim veliko,Jeg snakker ikke mye,Hindi ako masyadong marunong
 phrases.language_help,could you write it down,هل يمكنك كتابته,您能写下来吗,ช่วยเขียนให้หน่อยได้ไหม,Можете ли да то запишете,Ali lahko to zapišete,Kan du skrive det ned,Maaari ba ninyong isulat ito
 phrases.language_help,is there someone who speaks my language,هل هناك من يتحدث لغتي,有人会说我的语言吗,มีใครพูดภาษาของฉันได้ไหม,Има ли неко ко говори мој језик,"Je kdo, ki govori moj jezik",Er det noen som snakker språket mitt,May nakakapagsalita ba ng wika ko
 phrases.language_help,please correct me if I make a mistake,صحّح لي إن أخطأت,如果我说错了请纠正我,ถ้าผิดช่วยแก้ให้ด้วย,Исправите ме ако погрешим,"Popravite me, če se zmotim",Rett meg hvis jeg tar feil,Pakitama po ako kung magkamali ako
@@ -70,12 +70,12 @@ phrases.call,can you speak louder,هل يمكنك التحدث بصوت أعلى
 phrases.call,I will call you back,سأعاود الاتصال بك,我稍后给您回电话,จะโทรกลับ,Назваћу вас касније,Pokličem vas nazaj,Jeg ringer deg tilbake,Tatawagan kita ulit
 phrases.call,I cannot hear you well,لا أسمعك جيدًا,我听不清楚,ได้ยินไม่ชัด,Слабо вас чујем,Slabo vas slišim,Jeg hører deg dårlig,Hindi kita marinig nang malinaw
 phrases.call,I am calling about,أتصل بخصوص,我打电话是关于…,โทรมาเรื่อง …,Зовем у вези са …,Kličem zaradi …,Jeg ringer angående …,Tumatawag ako tungkol sa …
-phrases.call,could you tell him I called,هل يمكنك إخباره أنني اتصلت,能告诉他我来过电话吗,ช่วยบอกเขาด้วยว่าโทรมา,Можете ли му рећи да сам звао,"Ali mu lahko poveste, da sem klical",Kan du si at jeg ringte,Pakisabi po sa kanya na tumawag ako
-phrases.message,I will text you,سأرسل لك رسالة,我给你发消息,จะส่งข้อความหา,Послаћу ти поруку,Pošljem ti sporočilo,Jeg sender deg en melding,Magpapadala ako ng mensahe sa iyo
+phrases.call,could you tell him I called,هل يمكنك إخباره أنني اتصلت,能告诉他我来过电话吗,ช่วยบอกเขาด้วยว่าโทรมา,Можете ли му рећи да сам звао,"Ali mu lahko poveste, da sem klical",Kan du si til ham at jeg ringte,Pakisabi po sa kanya na tumawag ako
+phrases.message,I will text you,سأرسل لك رسالة,我给你发消息,จะส่งข้อความไปหา,Послаћу ти поруку,Pošljem ti sporočilo,Jeg sender deg en melding,Magpapadala ako ng mensahe sa iyo
 phrases.message,please reply,من فضلك أجب,请回复,ตอบกลับด้วยนะ,"Одговори, молим те","Odgovori, prosim","Svar meg, takk",Pakisagot
 phrases.message,send me a message,أرسل لي رسالة,给我发个消息,ส่งข้อความมาหน่อย,Пошаљи ми поруку,Pošlji mi sporočilo,Send meg en melding,Padalhan mo ako ng mensahe
 phrases.message,I am on my way,أنا في الطريق,我在路上了,กำลังไป,На путу сам,Na poti sem,Jeg er på vei,Papunta na ako
-phrases.message,I will send it now,سأرسله الآن,我现在就发,ส่งเดี๋ยวนี้,Шаљем одмах,Pošiljam takoj,Jeg sender det nå,Ipapadala ko na ngayon
+phrases.message,I will send it now,سأرسله الآن,我现在就发,จะส่งเดี๋ยวนี้,Шаљем одмах,Pošiljam takoj,Jeg sender det nå,Ipapadala ko na ngayon
 phrases.message,I will let you know,سأخبرك,我会通知你,จะแจ้งให้ทราบ,Јавићу ти,Sporočim ti,Jeg gir deg beskjed,Sasabihin ko sa iyo
 phrases.message,let us keep in touch,لنبقَ على تواصل,保持联系,ติดต่อกันนะ,Останимо у контакту,Ostanimo v stiku,La oss holde kontakten,Mag-ugnayan tayo palagi
 phrases.message,sorry I missed your call,عذرًا لأنني لم أرد على مكالمتك,抱歉没接到你的电话,ขอโทษที่ไม่ได้รับสาย,Извини због пропуштеног позива,Oprosti za zgrešeni klic,Beklager at jeg ikke tok telefonen,"Pasensya na, hindi ko nasagot ang tawag mo"
@@ -86,7 +86,7 @@ phrases.tech,the internet is not working,الإنترنت لا يعمل,网络�
 phrases.tech,what is the wifi password,ما كلمة مرور الواي فاي,无线网络密码是什么,รหัสผ่านไวไฟคืออะไร,Која је лозинка за ви-фи,Katero je geslo za brezžično omrežje,Hva er passordet til wifi,Ano ang password sa wifi
 phrases.tech,I forgot my password,نسيت كلمة المرور,我忘了密码,ลืมรหัสผ่าน,Не сећам се лозинке,Ne spomnim se gesla,Jeg har glemt passordet mitt,Nakalimutan ko ang password ko
 phrases.tech,I need to charge my phone,أحتاج إلى شحن هاتفي,我需要给手机充电,ต้องชาร์จโทรศัพท์,Морам да напуним телефон,Moram napolniti telefon,Jeg må lade telefonen,Kailangan kong i-charge ang telepono ko
-phrases.tech,the app keeps crashing,التطبيق يتوقف باستمرار,应用一直崩溃,แอปค้างตลอด,Апликација стално пада,Aplikacija se stalno sesuva,Appen krasjer hele tiden,Palaging bumabagsak ang app
+phrases.tech,the app keeps crashing,التطبيق يتوقف باستمرار,应用一直崩溃,แอปเด้งตลอด,Апликација стално пада,Aplikacija se stalno sesuva,Appen krasjer hele tiden,Palaging bumabagsak ang app
 phrases.tech,could you help me connect to the wifi,هل يمكنك مساعدتي في الاتصال بالواي فاي,能帮我连上无线网络吗,ช่วยต่อไวไฟให้หน่อยได้ไหม,Можете ли да ми помогнете да се повежем на ви-фи,Mi lahko pomagate z brezžičnim omrežjem,Kan du hjelpe meg å koble til wifi,Tulungan po ninyo akong kumonekta sa wifi
 phrases.feel,I am happy,أنا سعيد,我很开心,มีความสุข,Весело ми је,Dobre volje sem,Jeg er glad,Masaya ako
 phrases.feel,I am hungry,أنا جائع,我饿了,หิว,Гладно ми је,Lačen sem,Jeg er sulten,Gutom ako
@@ -96,10 +96,10 @@ phrases.feel,I am angry,أنا غاضب,我生气了,โกรธ,Љут сам,
 phrases.feel,I am bored,أنا أشعر بالملل,我很无聊,เบื่อ,Досадно ми је,Dolgčas mi je,Jeg kjeder meg,Naiinip ako
 phrases.feel,I am worried,أنا قلق,我很担心,กังวล,Забринут сам,Skrbi me,Jeg er bekymret,Nag-aalala ako
 phrases.feel,I am excited about,أنا متحمس بشأن,我对…很期待,ตื่นเต้นกับ …,Радујем се …,Veselim se …,Jeg gleder meg til …,Nasasabik ako sa …
-phrases.feel,I am looking forward to it,أتطلع إليه بشوق,我很期待,รอคอยอยู่,Радујем се томе,Veselim se tega,Jeg gleder meg,Inaasahan ko ito
+phrases.feel,I am looking forward to it,أتطلع إليه بشوق,我很期待,ตั้งตารออยู่,Радујем се томе,Veselim se tega,Jeg gleder meg,Inaasahan ko ito
 phrases.feel,I am a bit nervous,أنا متوتر قليلًا,我有点紧张,ตื่นเต้นนิดหน่อย,Помало сам нервозан,Malo sem nervozen,Jeg er litt nervøs,Medyo kinakabahan ako
 phrases.feel,I feel much better now,أشعر بتحسن كبير الآن,我现在感觉好多了,ตอนนี้รู้สึกดีขึ้นมาก,Сада се осећам много боље,Zdaj se počutim veliko bolje,Jeg føler meg mye bedre nå,Mas mabuti na ang pakiramdam ko ngayon
-phrases.opinion,I think so,أعتقد ذلك,我也这么认为,คิดอย่างนั้น,Мислим да јесте,"Mislim, da ja",Jeg tror det,"Sa tingin ko, oo"
+phrases.opinion,I think so,أعتقد ذلك,我觉得是这样,คิดอย่างนั้น,Мислим да јесте,"Mislim, da ja",Jeg tror det,"Sa tingin ko, oo"
 phrases.opinion,I prefer this one,أفضّل هذا,我更喜欢这个,ชอบอันนี้มากกว่า,Више волим ово,Raje imam to,Jeg foretrekker denne,Mas gusto ko ito
 phrases.opinion,what do you think,ما رأيك,你怎么看,คุณคิดว่าอย่างไร,Шта мислите,Kaj misliš,Hva synes du,Ano sa tingin mo
 phrases.opinion,I do not think so,لا أعتقد ذلك,我不这么认为,ไม่คิดอย่างนั้น,Мислим да не,"Mislim, da ne",Jeg tror ikke det,"Sa tingin ko, hindi"
@@ -129,7 +129,7 @@ phrases.invite,thank you for inviting me,شكرًا على دعوتي,谢谢你�
 phrases.invite,let us do it another time,لنفعل ذلك في وقت آخر,我们改天吧,ไว้คราวหน้านะ,Урадимо то други пут,Naredimo to kdaj drugič,La oss gjøre det en annen gang,Sa ibang pagkakataon na lang
 phrases.invite,I am afraid I already have plans,للأسف لدي خطط مسبقة,恐怕我已经有安排了,เกรงว่ามีแผนแล้ว,Бојим се да већ имам планове,"Bojim se, da že imam načrte",Jeg er redd jeg allerede har planer,"Sa kasamaang palad, may plano na ako"
 phrases.invite,would you like to join us for dinner,هل تودّ أن تنضم إلينا على العشاء,想和我们一起吃晚饭吗,อยากไปกินข้าวเย็นกับเราไหม,Желиш ли да вечераш с нама,Ali se nam pridružiš na večerji,Vil du spise middag med oss,Gusto mo bang sumama sa hapunan namin
-phrases.time_plans,it is early,الوقت مبكر,还早,ยังเช้าอยู่,Рано је,Še zgodaj je,Det er tidlig,Maaga pa
+phrases.time_plans,it is early,الوقت مبكر,还早,ยังเร็วอยู่,Рано је,Še zgodaj je,Det er tidlig,Maaga pa
 phrases.time_plans,it is late,الوقت متأخر,很晚了,ดึกแล้ว,Касно је,Pozno je,Det er sent,Gabi na
 phrases.time_plans,what time is it,كم الساعة,现在几点,กี่โมงแล้ว,Колико је сати,Koliko je ura,Hva er klokka,Anong oras na
 phrases.time_plans,I am running late,أنا متأخر,我要迟到了,กำลังจะสาย,Каснићу,Zamujam,Jeg er sent ute,Mahuhuli ako
@@ -149,9 +149,9 @@ phrases.weather,it is sunny today,الجو مشمس اليوم,今天天晴,ว�
 phrases.weather,what is the weather like,كيف حال الطقس,天气怎么样,อากาศเป็นอย่างไร,Какво је време,Kakšno je vreme,Hvordan er været,Ano ang lagay ng panahon
 phrases.weather,the weather is lovely today,الطقس جميل اليوم,今天天气真好,วันนี้อากาศดีมาก,Данас је лепо време,Danes je lepo vreme,Det er flott vær i dag,Maganda ang panahon ngayon
 phrases.weather,it looks like it will rain,يبدو أنها ستمطر,看起来要下雨了,ดูเหมือนฝนจะตก,Изгледа да ће падати киша,"Videti je, da bo deževalo",Det ser ut som det blir regn,Mukhang uulan
-phrases.weather,it is supposed to clear up later,من المتوقع أن يصفو الجو لاحقًا,据说待会儿会放晴,คาดว่าท้องฟ้าจะโปร่งในภายหลัง,Требало би да се разведри касније,Kasneje naj bi se razjasnilo,Det skal klarne opp senere,Inaasahang liliwanag ang langit mamaya
+phrases.weather,it is supposed to clear up later,من المتوقع أن يصفو الجو لاحقًا,预计待会儿会放晴,คาดว่าท้องฟ้าจะโปร่งในภายหลัง,Требало би да се разведри касније,Kasneje naj bi se razjasnilo,Det skal klarne opp senere,Inaasahang liliwanag ang langit mamaya
 phrases.home_talk,dinner is ready,العشاء جاهز,晚饭好了,อาหารเย็นพร้อมแล้ว,Вечера је готова,Večerja je pripravljena,Middagen er klar,Handa na ang hapunan
-phrases.home_talk,I am home,أنا في البيت,我回家了,กลับถึงบ้านแล้ว,Код куће сам,Doma sem,Jeg er hjemme,Nakauwi na ako
+phrases.home_talk,I am home,أنا في البيت,我回家了,กลับถึงบ้านแล้ว,Код куће сам,Doma sem,Jeg er hjemme,Nasa bahay ako
 phrases.home_talk,where are my keys,أين مفاتيحي,我的钥匙在哪里,กุญแจของฉันอยู่ไหน,Где су ми кључеви,Kje so moji ključi,Hvor er nøklene mine,Nasaan ang mga susi ko
 phrases.home_talk,can you open the window,هل يمكنك فتح النافذة,你能开一下窗户吗,ช่วยเปิดหน้าต่างหน่อยได้ไหม,Можеш ли да отвориш прозор,Lahko odpreš okno,Kan du åpne vinduet,Maaari mo bang buksan ang bintana
 phrases.home_talk,please turn off the light,من فضلك أطفئ الضوء,请把灯关掉,ช่วยปิดไฟหน่อย,"Угаси светло, молим те","Ugasni luč, prosim","Slå av lyset, takk",Pakipatay ang ilaw
@@ -168,5 +168,5 @@ phrases.routine_talk,I have breakfast at eight,أتناول الفطور في ا
 phrases.routine_talk,I take a shower in the morning,أستحم في الصباح,我早上洗澡,อาบน้ำตอนเช้า,Туширам се ујутру,Zjutraj se tuširam,Jeg dusjer om morgenen,Naliligo ako sa umaga
 phrases.routine_talk,I try to exercise every day,أحاول ممارسة الرياضة كل يوم,我尽量每天锻炼,พยายามออกกำลังกายทุกวัน,Трудим се да вежбам сваки дан,Trudim se telovaditi vsak dan,Jeg prøver å trene hver dag,Sinusubukan kong mag-ehersisyo araw-araw
 phrases.routine_talk,I usually get home around six,أصل إلى البيت عادةً نحو السادسة,我通常六点左右到家,ปกติถึงบ้านราวหกโมงเย็น,Обично стижем кући око шест,Običajno pridem domov okoli šestih,Jeg kommer vanligvis hjem rundt seks,Karaniwan akong nakakauwi nang mga alas-sais
-phrases.routine_talk,I am trying to get into a routine,أحاول بناء روتين ثابت,我在努力养成规律,พยายามสร้างกิจวัตร,Трудим се да уведем рутину,Trudim se vzpostaviti rutino,Jeg prøver å få en rutine,Sinusubukan kong magkaroon ng rutina
-phrases.routine_talk,I like to plan my day the night before,أحب أن أخطط ليومي في الليلة السابقة,我喜欢前一晚规划第二天,ชอบวางแผนวันล่วงหน้าตั้งแต่คืนก่อน,Волим да планирам дан увече пре,Rad načrtujem dan prejšnji večer,Jeg liker å planlegge dagen kvelden før,Gusto kong magplano ng araw sa gabi bago ito
+phrases.routine_talk,I am trying to get into a routine,أحاول بناء روتين ثابت,我在努力养成作息规律,พยายามสร้างกิจวัตร,Трудим се да уведем рутину,Trudim se vzpostaviti rutino,Jeg prøver å få en rutine,Sinusubukan kong magkaroon ng rutina
+phrases.routine_talk,I like to plan my day the night before,أحب أن أخطط ليومي في الليلة السابقة,我喜欢前一晚规划第二天,ชอบวางแผนของวันพรุ่งนี้ตั้งแต่คืนก่อน,Волим да планирам дан увече пре,Rad načrtujem dan prejšnji večer,Jeg liker å planlegge dagen kvelden før,Gusto kong magplano ng araw sa gabi bago ito

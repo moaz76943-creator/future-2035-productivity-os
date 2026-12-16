@@ -1,7 +1,7 @@
 branch,en,ar,pl,tr,uk,cs,sv
 phrases.shop_price,how much is this one,بكم هذا,Ile to kosztuje,Bu ne kadar,Скільки коштує це,Kolik to stojí,Hur mycket kostar den här
 phrases.shop_price,do you have a student discount,هل لديكم خصم للطلاب,Czy jest zniżka dla studentów,Öğrenci indirimi var mı,Чи є знижка для студентів,Máte studentskou slevu,Finns det studentrabatt
-phrases.shop_try,it is too loose,إنه واسع جدا,To jest za luźne,Çok bol,Це завелике,Je to příliš volné,Den är för vid
+phrases.shop_try,it is too loose,إنه واسع جدا,To jest za luźne,Çok bol,Це занадто вільне,Je to příliš volné,Den är för vid
 phrases.shop_try,I like the color,يعجبني اللون,Podoba mi się ten kolor,Rengi beğendim,Мені подобається колір,Líbí se mi ta barva,Jag gillar färgen
 phrases.shop_try,do you have it in black,هل لديكم منه باللون الأسود,Czy jest w czarnym kolorze,Siyahı var mı,Чи є це в чорному кольорі,Máte to v černé,Har ni den i svart
 phrases.shop_try,it is a little short,إنه قصير قليلا,Jest trochę za krótkie,Biraz kısa,Це трохи коротке,Je to trochu krátké,Den är lite kort
@@ -33,7 +33,7 @@ phrases.eat_order,could I see the menu again,هل يمكنني رؤية القا
 phrases.eat_order,"I would like the fish, please",أود السمك من فضلك,Poproszę rybę,Balık istiyorum lütfen,"Рибу, будь ласка","Dám si rybu, prosím",Jag vill gärna ha fisken
 phrases.eat_diet,does this contain nuts,هل يحتوي هذا على مكسرات,Czy to zawiera orzechy,Bunda kuruyemiş var mı,Тут є горіхи,Obsahuje to ořechy,Innehåller det här nötter
 phrases.eat_diet,do you have gluten-free options,هل لديكم خيارات خالية من الغلوتين,Czy macie dania bez glutenu,Glutensiz seçenekleriniz var mı,Чи є страви без глютену,Máte bezlepkové možnosti,Har ni glutenfria alternativ
-phrases.eat_diet,I am allergic to shellfish,لدي حساسية من المحار,Mam alergię na owoce morza,Deniz ürünlerine alerjim var,У мене алергія на морепродукти,Mám alergii na korýše,Jag är allergisk mot skaldjur
+phrases.eat_diet,I am allergic to shellfish,لدي حساسية من المحار,Mam alergię na owoce morza,Deniz ürünlerine alerjim var,У мене алергія на морепродукти,Mám alergii na mořské plody,Jag är allergisk mot skaldjur
 phrases.eat_diet,please no sugar,من دون سكر من فضلك,Poproszę bez cukru,Şekersiz lütfen,"Без цукру, будь ласка",Prosím bez cukru,"Utan socker, tack"
 phrases.eat_diet,is this suitable for children,هل هذا مناسب للأطفال,Czy to jest odpowiednie dla dzieci,Bu çocuklar için uygun mu,Це підходить для дітей,Je to vhodné pro děti,Är det här lämpligt för barn
 phrases.eat_diet,I prefer less salt,أفضل ملحا أقل,Wolę mniej soli,Daha az tuzlu tercih ederim,Мені потрібно менше солі,Dávám přednost méně soli,Jag föredrar mindre salt
@@ -42,7 +42,7 @@ phrases.eat_bill,let us split the bill,لنقسم الفاتورة,Podzielmy rac
 phrases.eat_bill,I will pay for this one,سأدفع ثمن هذا,Za to zapłacę ja,Bunu ben ödeyeceğim,Це оплачу я,Tohle zaplatím já,Jag betalar för den här
 phrases.eat_bill,could I get a receipt,هل يمكنني الحصول على إيصال,Czy mogę prosić o paragon,Fiş alabilir miyim,Можна чек,Mohu dostat účtenku,Kan jag få ett kvitto
 phrases.eat_bill,the meal was excellent,كانت الوجبة ممتازة,Posiłek był doskonały,Yemek mükemmeldi,Їжа була чудовою,Jídlo bylo výborné,Maten var utmärkt
-phrases.eat_bill,we would like to pay now,نريد أن ندفع الآن,Chcemy teraz zapłacić,Şimdi ödemek istiyoruz,Ми хотіли б розрахуватися,Chtěli bychom nyní platit,Vi vill gärna betala nu
+phrases.eat_bill,we would like to pay now,نريد أن ندفع الآن,Chcemy teraz zapłacić,Şimdi ödemek istiyoruz,Ми хотіли б розрахуватися,Chtěli bychom teď zaplatit,Vi vill gärna betala nu
 phrases.eat_bill,please bring the check,أحضر الفاتورة من فضلك,Proszę o rachunek,Hesabı getirir misiniz,"Принесіть рахунок, будь ласка",Přineste prosím účet,"Notan, tack"
 phrases.eat_bill,"thank you, it was lovely",شكرا كانت رائعة,"Dziękuję, było cudownie","Teşekkürler, harikaydı","Дякую, все було чудово","Děkuji, bylo to báječné","Tack, det var underbart"
 phrases.eat_bill,can we have separate bills,هل يمكننا الحصول على فواتير منفصلة,Czy możemy płacić osobno,Hesabı ayrı ödeyebilir miyiz,Можна окремі рахунки,Můžeme platit odděleně,Kan vi få separata notor
