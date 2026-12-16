@@ -10,17 +10,17 @@ phrases.sights,is it open today,هل هو مفتوح اليوم,今天開門嗎
 phrases.sights,how long does the tour take,كم تستغرق الجولة,遊覽需要多長時間
 phrases.sights,what is the best way to get there,ما أفضل طريقة للوصول إلى هناك,怎麼去那裡最好
 phrases.sights,is there an entrance fee,هل هناك رسوم دخول,要門票嗎
-phrases.transport,does this bus go to the center,هل تذهب هذه الحافلة إلى المركز,這輛公交車去市中心嗎
+phrases.transport,does this bus go to the center,هل تذهب هذه الحافلة إلى المركز,這輛公車去市中心嗎
 phrases.transport,where do I change trains,أين أغير القطار,我要在哪裡換乘火車
 phrases.transport,please stop here,أوقف هنا من فضلك,請在這裡停車
-phrases.transport,is this the right platform,هل هذا الرصيف الصحيح,這是正確的站臺嗎
+phrases.transport,is this the right platform,هل هذا الرصيف الصحيح,這是正確的月台嗎
 phrases.dir_ask,is there a toilet nearby,هل هناك مرحاض قريب,附近有廁所嗎
-phrases.dir_ask,where is the nearest bus stop,أين أقرب موقف حافلات,最近的公交站在哪裡
+phrases.dir_ask,where is the nearest bus stop,أين أقرب موقف حافلات,最近的公車站在哪裡
 phrases.dir_ask,it is on the left,إنه على اليسار,在左邊
 phrases.dir_ask,it is on the right,إنه على اليمين,在右邊
 phrases.dir_ask,it is straight ahead,إنه أمامك مباشرة,一直往前
 phrases.shop_find,I need a charger,أحتاج إلى شاحن,我需要一個充電器
-phrases.shop_find,where is the checkout,أين الدفع,收銀臺在哪裡
+phrases.shop_find,where is the checkout,أين صندوق الدفع,收銀臺在哪裡
 phrases.shop_find,do you sell water,هل تبيعون الماء,你們賣水嗎
 phrases.shop_price,is this price final,هل هذا السعر نهائي,這是最終價格嗎
 phrases.shop_price,can I pay by card,هل يمكنني الدفع بالبطاقة,可以刷卡嗎
@@ -30,7 +30,7 @@ phrases.shop_pay,could I see the receipt again,هل يمكنني رؤية الإ
 phrases.eat_order,I would like a glass of water,أريد كوب ماء,請給我一杯水
 phrases.eat_order,could we order now,هل يمكننا الطلب الآن,我們現在可以點菜嗎
 phrases.eat_order,I would like a small portion,أريد حصة صغيرة,請給我小份
-phrases.eat_order,do you have a children menu,هل لديكم قائمة للأطفال,有兒童選單嗎
+phrases.eat_order,do you have a children menu,هل لديكم قائمة للأطفال,有兒童菜單嗎
 phrases.eat_diet,I do not eat fish,لا آكل السمك,我不吃魚
 phrases.eat_diet,is it gluten free,هل هو خالٍ من الغلوتين,這個不含麩質嗎
 phrases.eat_bill,could we have the bill,هل يمكننا الحصول على الفاتورة,請給我們結賬
@@ -41,7 +41,7 @@ phrases.pharmacy,do you have something for a cold,هل لديكم شيء للز�
 phrases.pharmacy,how many times a day,كم مرة في اليوم,一天幾次
 phrases.emergency,I need help,أحتاج إلى مساعدة,我需要幫助
 phrases.emergency,I have been in an accident,تعرضت لحادث,我遇到了事故
-phrases.office,could we move the meeting,هل يمكننا تأجيل الاجتماع,我們可以改一下會議時間嗎
+phrases.office,could we move the meeting,هل يمكننا تغيير موعد الاجتماع,我們可以改一下會議時間嗎
 phrases.office,I will be on leave tomorrow,سأكون في إجازة غدًا,我明天休假
 phrases.office,please check the document,يرجى مراجعة المستند,請檢查一下檔案
 phrases.meeting,could you share your screen,هل يمكنك مشاركة شاشتك,你可以共享螢幕嗎
@@ -59,7 +59,7 @@ phrases.feel,I am proud of you,أفتخر بك,我為你感到驕傲
 phrases.feel,I feel better today,أشعر بتحسن اليوم,我今天感覺好些了
 phrases.opinion,that is a great idea,هذه فكرة رائعة,這個主意很棒
 phrases.friends,I enjoy your company,أستمتع بصحبتك,和你在一起很開心
-phrases.invite,shall we go for a walk,هل نذهب في نزهة,我們去散步吧
+phrases.invite,shall we go for a walk,هل نذهب في نزهة سيرًا على الأقدام,我們去散步吧
 phrases.invite,let us have coffee together,لنشرب القهوة معًا,我們一起喝杯咖啡吧
 phrases.time_plans,see you at noon,أراك عند الظهر,中午見
 phrases.time_plans,I am busy this afternoon,لدي ارتباط بعد الظهر,我今天下午有事

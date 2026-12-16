@@ -12,7 +12,7 @@ phrases.call,I missed your call earlier,فاتتني مكالمتك سابقًا
 phrases.message,please find the file attached,تجد الملف مرفقًا,파일을 첨부했어요,ファイルを添付しました,请查收附件,แนบไฟล์มาให้แล้ว
 phrases.message,thanks for your quick reply,شكرًا على ردك السريع,빠른 답변 감사해요,早い返信をありがとうございます,谢谢你的快速回复,ขอบคุณที่ตอบกลับเร็ว
 phrases.message,sorry for the late response,أعتذر عن تأخر الرد,답변이 늦어서 죄송해요,返信が遅くなってすみません,抱歉回复晚了,ขออภัยที่ตอบช้า
-phrases.message,just a quick reminder,مجرد تذكير سريع,간단히 다시 알려 드려요,念のためのお知らせです,只是一个快速提醒,แค่เตือนสั้น ๆ
+phrases.message,just a quick reminder,مجرد تذكير سريع,간단히 다시 알려 드려요,念のためのお知らせです,只是提醒一下,แค่เตือนสั้น ๆ
 phrases.message,thank you for reaching out,شكرًا على تواصلك,연락 주셔서 감사합니다,ご連絡ありがとうございます,谢谢你联系我,ขอบคุณที่ติดต่อมา
 phrases.message,please review the document below,يرجى مراجعة المستند أدناه,아래 문서를 검토해 주세요,下の資料をご確認ください,请查看下面的文件,กรุณาตรวจสอบเอกสารด้านล่าง
 phrases.class,what is your major,ما تخصصك,전공이 뭐예요,専攻は何ですか,你的专业是什么,เรียนสาขาอะไร
@@ -30,7 +30,7 @@ phrases.friends,my parents live nearby,والداي يعيشان قريبًا,�
 phrases.friends,family always comes first,العائلة تأتي أولًا دائمًا,가족이 항상 우선이에요,家族がいつも一番です,家人永远排在第一位,ครอบครัวสำคัญที่สุดเสมอ
 phrases.feel,I am exhausted today,أشعر بإرهاق شديد اليوم,오늘은 너무 지쳤어요,今日はとても疲れています,我今天筋疲力尽,วันนี้เหนื่อยมาก
 phrases.feel,that is a huge relief,كم أشعر بالارتياح الآن,정말 다행이에요,本当にほっとしました,真是松了一口气,โล่งใจมาก
-phrases.feel,I was really surprised,فوجئت حقًا,정말 놀랐어요,本当に驚きました,我真的很惊讶,ตกใจมาก
+phrases.feel,I was really surprised,فوجئت حقًا,정말 놀랐어요,本当に驚きました,我真的很惊讶,ประหลาดใจมาก
 phrases.feel,it makes me very happy,هذا يسعدني كثيرًا,그것 때문에 정말 행복해요,それはとても嬉しいです,这让我非常开心,เรื่องนี้ทำให้มีความสุขมาก
 phrases.request,may I borrow your pen,هل يمكنني استعارة قلمك,펜을 빌려도 될까요,ペンを借りてもいいですか,我可以借你的笔吗,ขอยืมปากกาหน่อยได้ไหม
 phrases.request,let us plan ahead,لنخطط مسبقًا,미리 계획해요,前もって計画しましょう,我们提前计划吧,วางแผนล่วงหน้ากันเถอะ
@@ -41,25 +41,25 @@ phrases.request,how can we fix this,كيف يمكننا إصلاح هذا,이걸
 phrases.request,this item arrived damaged,وصل هذا المنتج تالفًا,이 물건이 파손된 채 도착했어요,この商品は破損して届きました,这件物品到货时已损坏,สินค้านี้มาถึงในสภาพเสียหาย
 phrases.request,this is not working properly,هذا لا يعمل كما ينبغي,이건 제대로 작동하지 않아요,これは正しく動きません,这个运行不正常,อันนี้ทำงานไม่ถูกต้อง
 phrases.request,please check my order status,يرجى التحقق من حالة طلبي,제 주문 상태를 확인해 주세요,注文の状況を確認してください,请查询我的订单状态,กรุณาตรวจสอบสถานะคำสั่งซื้อ
-phrases.request,I appreciate your patience,أقدّر صبرك,기다려 주셔서 감사합니다,お待ちいただきありがとうございます,感谢您的耐心等待,ขอบคุณที่รอ
+phrases.request,I appreciate your patience,أقدّر صبرك,기다려 주셔서 감사합니다,お待ちいただきありがとうございます,感谢您的耐心等待,ขอบคุณที่อดทนรอ
 phrases.routine_talk,have a restful sleep,أتمنى لك نومًا هانئًا,푹 주무세요,ゆっくり眠ってください,睡个好觉,นอนหลับให้สบาย
 phrases.routine_talk,do you work out regularly,هل تمارس الرياضة بانتظام,규칙적으로 운동하세요,定期的に運動していますか,你经常锻炼吗,ออกกำลังกายสม่ำเสมอไหม
-phrases.routine_talk,I go jogging every morning,أركض كل صباح,저는 매일 아침 조깅해요,毎朝ジョギングをします,我每天早上慢跑,วิ่งจ๊อกกิ้งทุกเช้า
+phrases.routine_talk,I go jogging every morning,أهرول كل صباح,저는 매일 아침 조깅해요,毎朝ジョギングをします,我每天早上慢跑,วิ่งจ๊อกกิ้งทุกเช้า
 phrases.routine_talk,what is your favorite sport,ما رياضتك المفضلة,제일 좋아하는 운동이 뭐예요,好きなスポーツは何ですか,你最喜欢什么运动,กีฬาที่ชอบที่สุดคืออะไร
 phrases.routine_talk,what was the final score,ما النتيجة النهائية,최종 점수가 어떻게 됐어요,最終スコアはどうでしたか,最终比分是多少,สกอร์สุดท้ายเป็นเท่าไร
 phrases.routine_talk,my muscles are really sore,عضلاتي تؤلمني كثيرًا,근육이 너무 아파요,筋肉がとても痛いです,我的肌肉很酸痛,กล้ามเนื้อปวดมาก
 phrases.routine_talk,remember to stretch after exercising,تذكّر أن تمارس تمارين الإطالة بعد الرياضة,운동 후에 스트레칭을 잊지 마세요,運動のあとはストレッチを忘れずに,记得运动后拉伸,อย่าลืมยืดเส้นหลังออกกำลังกาย
 phrases.routine_talk,stay hydrated during your workout,احرص على شرب الماء أثناء التمرين,운동하는 동안 수분을 충분히 섭취하세요,運動中はしっかり水分をとってください,锻炼时要多喝水,ดื่มน้ำให้พอระหว่างออกกำลังกาย
-phrases.routine_talk,I am really into photography,أحب التصوير كثيرًا,사진에 푹 빠져 있어요,写真にとても夢中です,我非常迷恋摄影,หลงใหลการถ่ายภาพมาก
+phrases.routine_talk,I am really into photography,أحب التصوير كثيرًا,사진에 푹 빠져 있어요,写真にとても夢中です,我真的很喜欢摄影,หลงใหลการถ่ายภาพมาก
 phrases.routine_talk,I love listening to podcasts,أحب الاستماع إلى البودكاست,팟캐스트 듣는 걸 좋아해요,ポッドキャストを聞くのが大好きです,我喜欢听播客,ชอบฟังพอดแคสต์
 phrases.routine_talk,that movie was worth watching,كان الفيلم يستحق المشاهدة,그 영화는 볼 만했어요,その映画は見る価値がありました,那部电影值得一看,หนังเรื่องนั้นคุ้มค่าที่จะดู
 phrases.routine_talk,I enjoy reading history books,أستمتع بقراءة كتب التاريخ,역사책 읽는 걸 즐겨요,歴史の本を読むのが好きです,我喜欢读历史书,ชอบอ่านหนังสือประวัติศาสตร์
 phrases.routine_talk,do you like outdoor activities,هل تحب الأنشطة الخارجية,야외 활동을 좋아하세요,アウトドアは好きですか,你喜欢户外活动吗,ชอบกิจกรรมกลางแจ้งไหม
-phrases.routine_talk,gardening helps me relax,البستنة تساعدني على الاسترخاء,정원 가꾸기가 마음을 편하게 해요,ガーデニングはリラックスになります,园艺让我放松,การทำสวนช่วยให้ผ่อนคลาย
+phrases.routine_talk,gardening helps me relax,البستنة تساعدني على الاسترخاء,정원 가꾸기가 마음을 편하게 해요,ガーデニングをすると心が落ち着きます,园艺让我放松,การทำสวนช่วยให้ผ่อนคลาย
 phrases.routine_talk,I like solving puzzles,أحب حل الألغاز,퍼즐 푸는 걸 좋아해요,パズルを解くのが好きです,我喜欢解谜,ชอบแก้ปริศนา
 phrases.routine_talk,what is your favorite hobby,ما هوايتك المفضلة,제일 좋아하는 취미가 뭐예요,好きな趣味は何ですか,你最喜欢的爱好是什么,งานอดิเรกที่ชอบที่สุดคืออะไร
 phrases.routine_talk,that documentary was very informative,كان الفيلم الوثائقي مفيدًا جدًا,그 다큐멘터리는 정말 유익했어요,そのドキュメンタリーはとても勉強になりました,那部纪录片很有教育意义,สารคดีเรื่องนั้นให้ความรู้มาก
-phrases.home_talk,could you water the plants,هل يمكنك سقي النباتات,식물에 물을 줄 수 있어요,植物に水をやってもらえますか,你能给植物浇水吗,ช่วยรดน้ำต้นไม้ได้ไหม
+phrases.home_talk,could you water the plants,هل يمكنك سقي النباتات,식물에 물을 주실 수 있어요,植物に水をやってもらえますか,你能给植物浇水吗,ช่วยรดน้ำต้นไม้ได้ไหม
 phrases.home_talk,I forgot my keys inside,نسيت مفاتيحي بالداخل,열쇠를 안에 두고 왔어요,鍵を中に置き忘れました,我把钥匙忘在里面了,ลืมกุญแจไว้ข้างใน
 phrases.home_talk,let us organize the closet,لنرتب الخزانة,옷장을 정리해요,クローゼットを整理しましょう,我们整理一下衣柜吧,มาจัดตู้เสื้อผ้ากันเถอะ
 phrases.home_talk,what is for dinner tonight,ماذا سنتناول على العشاء الليلة,오늘 저녁은 뭐예요,今夜の夕食は何ですか,今晚晚饭吃什么,คืนนี้กินอะไรดี

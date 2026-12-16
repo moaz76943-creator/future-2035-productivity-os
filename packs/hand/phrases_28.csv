@@ -27,7 +27,7 @@ phrases.shop_find,do you have this in blue,هل لديكم هذا باللون �
 phrases.shop_find,I am looking for a gift,أبحث عن هدية,我在找禮物
 phrases.shop_price,how much is this,كم سعر هذا,這個多少錢
 phrases.shop_try,can I try this on,هل يمكنني تجربة هذا,可以試穿這個嗎
-phrases.shop_try,do you have it in another color,هل لديكم لون آخر,有別的顏色嗎
+phrases.shop_try,do you have it in another color,هل لديكم هذا بلون آخر,有別的顏色嗎
 phrases.shop_pay,I will take these two,سآخذ هذين,這兩個我都要
 phrases.shop_pay,do you have a bag,هل لديكم كيس,有袋子嗎
 phrases.shop_pay,could you wrap it as a gift,هل يمكنكم تغليفه كهدية,可以幫我包成禮物嗎
@@ -36,7 +36,7 @@ phrases.eat_table,could we sit by the window,هل يمكننا الجلوس قر
 phrases.eat_table,we have a reservation,لدينا حجز,我們已經預訂了
 phrases.eat_order,I would like the soup,أريد الحساء,我要這份湯
 phrases.eat_order,is this dish spicy,هل هذا الطبق حار,這道菜辣嗎
-phrases.eat_order,could I have it without onions,هل يمكن بدون بصل,可以不放洋蔥嗎
+phrases.eat_order,could I have it without onions,هل يمكن تقديمه بدون بصل,可以不放洋蔥嗎
 phrases.eat_diet,I am allergic to nuts,لدي حساسية من المكسرات,我對堅果過敏
 phrases.eat_diet,does it contain milk,هل يحتوي على حليب,這個含牛奶嗎
 phrases.eat_diet,I cannot eat anything with eggs,لا أستطيع تناول أي شيء فيه بيض,我不能吃含雞蛋的東西
@@ -45,9 +45,9 @@ phrases.eat_bill,is the service included,هل الخدمة مشمولة,服務�
 phrases.dir_ask,how far is it,كم المسافة إلى هناك,有多遠
 phrases.transport,"one ticket, please",تذكرة واحدة من فضلك,請給我一張票
 phrases.transport,when does the next train leave,متى يغادر القطار التالي,下一班火車什麼時候開
-phrases.transport,which platform does it leave from,من أي رصيف يغادر,從哪個站臺發車
-phrases.transport,how many stops is it,كم عدد المحطات,有幾站
-phrases.airport,where is the check-in desk,أين مكتب تسجيل الوصول,值機櫃臺在哪裡
+phrases.transport,which platform does it leave from,من أي رصيف يغادر,從哪個月台發車
+phrases.transport,how many stops is it,كم محطة متبقية,有幾站
+phrases.airport,where is the check-in desk,أين مكتب تسجيل الوصول,報到櫃檯在哪裡
 phrases.airport,I missed my connection,فاتتني رحلة الربط,我錯過了轉機
 phrases.hotel,I would like to check in,أريد تسجيل الوصول,我想辦理入住
 phrases.hotel,what time is breakfast,متى يُقدَّم الإفطار,早餐幾點
@@ -57,7 +57,7 @@ phrases.sights,can we take a photo here,هل يمكننا التصوير هنا,
 phrases.sights,what is the history of this place,ما تاريخ هذا المكان,這個地方有什麼歷史
 phrases.sights,where is the best view,أين أفضل إطلالة,哪裡的風景最好
 phrases.office,I will send you the report,سأرسل لك التقرير,我把報告發給您
-phrases.office,I will get back to you today,سأعود إليك اليوم,我今天會回覆您
+phrases.office,I will get back to you today,سأرد عليك اليوم,我今天會回覆您
 phrases.office,please send it by tomorrow,يرجى إرساله بحلول الغد,請在明天之前發給我
 phrases.meeting,can everyone see my screen,هل يرى الجميع شاشتي,大家能看到我的螢幕嗎
 phrases.meeting,I would like to add something,أود أن أضيف شيئًا,我想補充一點
@@ -67,7 +67,7 @@ phrases.class,how do you say this word,كيف تُقال هذه الكلمة,這
 phrases.class,what is the homework,ما الواجب المنزلي,作業是什麼
 phrases.language_help,please speak slowly,تحدّث ببطء من فضلك,請說慢一點
 phrases.pain,I do not feel well,لست على ما يرام,我覺得不舒服
-phrases.pain,I have had a fever since yesterday,لدي حمّى منذ أمس,我從昨天起一直髮燒
+phrases.pain,I have had a fever since yesterday,لدي حمّى منذ أمس,我從昨天起一直發燒
 phrases.pharmacy,I need something for a headache,أحتاج إلى شيء للصداع,我需要治頭痛的藥
 phrases.pharmacy,should I take it with food,هل أتناوله مع الطعام,要和食物一起吃嗎
 phrases.emergency,call a doctor,اتصلوا بطبيب,請叫醫生
@@ -76,13 +76,13 @@ phrases.emergency,someone is hurt,هناك شخص مصاب,有人受傷了
 phrases.call,"hello, who is this",مرحبًا، من المتحدث,喂，請問是哪位
 phrases.call,can I speak to the manager,هل يمكنني التحدث إلى المدير,我可以和經理說話嗎
 phrases.call,please hold on a moment,انتظر لحظة من فضلك,請稍等
-phrases.call,could you call me back,هل يمكنك الاتصال بي لاحقًا,您可以給我回電話嗎
+phrases.call,could you call me back,هل يمكنك معاودة الاتصال بي,您可以給我回電話嗎
 phrases.message,I will call you later,سأتصل بك لاحقًا,我晚點給你打電話
 phrases.message,thanks for your message,شكرًا على رسالتك,謝謝你的訊息
 phrases.message,see you there,نلتقي هناك,到時候見
 phrases.tech,the wi-fi is not working,شبكة الواي فاي لا تعمل,無線網路連不上
 phrases.tech,what is the wi-fi password,ما كلمة مرور الواي فاي,無線網路的密碼是什麼
-phrases.tech,can you help me with this app,هل يمكنك مساعدتي في هذا التطبيق,您可以幫我用這個應用嗎
+phrases.tech,can you help me with this app,هل يمكنك مساعدتي في هذا التطبيق,您可以幫我用這個應用程式嗎
 phrases.feel,I am a little nervous,أشعر بقليل من التوتر,我有點緊張
 phrases.opinion,I think so too,أظن ذلك أيضًا,我也這麼認為
 phrases.opinion,I see it differently,أرى الأمر بشكل مختلف,我的看法不太一樣
