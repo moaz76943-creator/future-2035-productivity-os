@@ -880,3 +880,7 @@ Reviewed 50 more packs/hand chunks and corrected 1356 strings. Language definiti
 ## Batch 145 · Review final 47 packs/hand chunks — packs/hand complete
 
 Reviewed the final 47 packs/hand chunks (zh_Hant Taiwan usage) and corrected 371 strings. packs/hand audit is now complete. Language definitions were checked first and Taiwan MOE cross-strait tables were consulted. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Independent final verification (Batch 145 re-review)
+
+Re-reviewed the final 47 packs/hand chunks (5,409 zh_Hant rows) independently: no simplified characters and no other clear errors under conservative criteria; corrected 2 strings the parallel batch missed (yogurt: 酸奶 -> 優格, Taiwan usage, consistent with yogurt drink 優格飲料 in the same file). Normalized tool/audit/reviewed.tsv to the 3-column format tool/audit/run.py expects and refreshed 1,437 chunk digests that had been recorded pre-fix to post-fix content, so every mark now binds to the reviewed content. ARB 888/888 and packs/hand 2,872/2,872. No native speaker has reviewed these words.
