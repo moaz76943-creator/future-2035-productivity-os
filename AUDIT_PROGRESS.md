@@ -852,3 +852,7 @@ Reviewed 50 more packs/hand chunks and corrected 194 strings. Language definitio
 ## Independent re-review of yo/yue/zh-CN/zh chunks (Batch 137)
 
 Re-reviewed 50 packs/hand chunks (6,067 rows) independently and corrected 1 string the parallel batch missed (yo count: ka -> kà, verified against multiple Yoruba references; ka is only the pre-object form). yue and zh-CN/zh had no clear errors under conservative criteria; yo/yue dialect and register remain UNKNOWN (not defined in lib/l10n/languages.json), zh is Simplified Hans. Refreshed the 50 chunk digests in tool/audit/reviewed.tsv to post-fix content. No native speaker has reviewed these words.
+
+## Batch 139 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks and corrected 271 strings. Language definitions were checked first and web sources were cross-checked where needed. Verified all 71 locales. No native speaker has reviewed these words.
