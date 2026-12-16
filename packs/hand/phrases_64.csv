@@ -8,7 +8,7 @@ phrases.call,"sorry, you are breaking up",عذرًا، الصوت متقطع,"Pr
 phrases.call,I can barely hear you,بالكاد أسمعك,Ledwo cię słyszę,Seni zar zor duyuyorum,Я ледве тебе чую,Sotva tě slyším,Jag hör dig knappt
 phrases.call,"sorry, we got disconnected",عذرًا، انقطع الاتصال بنا,"Przepraszam, połączenie zostało przerwane","Üzgünüm, bağlantımız koptu","Вибач, нас роз'єднали","Promiň, byli jsme odpojeni","Ursäkta, vi blev avbrutna"
 phrases.call,thank you for calling,شكرًا على اتصالك,Dziękuję za telefon,Aradığın için teşekkürler,Дякую за дзвінок,Děkuji za zavolání,Tack för att du ringde
-phrases.call,I missed your call earlier,فاتتني مكالمتك سابقًا,Twój telefon mnie ominął,Daha önceki aramanı kaçırdım,Мені не вдалося відповісти на твій дзвінок,Tvůj hovor mi unikl,Jag missade ditt samtal tidigare
+phrases.call,I missed your call earlier,فاتتني مكالمتك سابقًا,Nie udało mi się odebrać twojego telefonu,Daha önceki aramanı kaçırdım,Мені не вдалося відповісти на твій дзвінок,Tvůj hovor mi unikl,Jag missade ditt samtal tidigare
 phrases.message,please find the file attached,تجد الملف مرفقًا,W załączniku znajdziesz plik,Dosya ekte,Файл додано до листа,V příloze najdeš soubor,Filen finns bifogad
 phrases.message,thanks for your quick reply,شكرًا على ردك السريع,Dziękuję za szybką odpowiedź,Hızlı yanıtın için teşekkürler,Дякую за швидку відповідь,Děkuji za rychlou odpověď,Tack för ditt snabba svar
 phrases.message,sorry for the late response,أعتذر عن تأخر الرد,Przepraszam za późną odpowiedź,Geç yanıt verdiğim için özür dilerim,Вибач за пізню відповідь,Promiň za pozdní odpověď,Ursäkta det sena svaret
@@ -32,7 +32,7 @@ phrases.feel,I am exhausted today,أشعر بإرهاق شديد اليوم,Dzi�
 phrases.feel,that is a huge relief,كم أشعر بالارتياح الآن,Co za ulga,Ne büyük rahatlama,Яке величезне полегшення,Jaká úleva,Vilken enorm lättnad
 phrases.feel,I was really surprised,فوجئت حقًا,To było duże zaskoczenie,Gerçekten şaşırdım,Це була справжня несподіванка,Bylo to opravdové překvapení,Jag blev verkligen förvånad
 phrases.feel,it makes me very happy,هذا يسعدني كثيرًا,To mnie bardzo cieszy,Bu beni çok mutlu ediyor,Це мене дуже тішить,Moc mě to těší,Det gör mig väldigt glad
-phrases.request,may I borrow your pen,هل يمكنني استعارة قلمك,Czy mogę pożyczyć twój długopis,Kalemini ödünç alabilir miyim,Можна взяти твою ручку,Mohu si půjčit tvou tužku,Får jag låna din penna
+phrases.request,may I borrow your pen,هل يمكنني استعارة قلمك,Czy mogę pożyczyć twój długopis,Kalemini ödünç alabilir miyim,Можна взяти твою ручку,Mohu si půjčit tvé pero,Får jag låna din penna
 phrases.request,let us plan ahead,لنخطط مسبقًا,Zaplanujmy z wyprzedzeniem,Önceden plan yapalım,Плануймо заздалегідь,Plánujme předem,Låt oss planera i förväg
 phrases.request,I recommend starting early,أنصح بالبدء مبكرًا,Polecam zacząć wcześniej,Erken başlamanı öneririm,Раджу почати раніше,Doporučuji začít brzy,Jag rekommenderar att börja tidigt
 phrases.request,let us keep it simple,لنبسّط الأمور,Zachowajmy prostotę,Basit tutalım,Не ускладнюймо,Nekomplikujme to,Låt oss hålla det enkelt
@@ -44,7 +44,7 @@ phrases.request,please check my order status,يرجى التحقق من حالة
 phrases.request,I appreciate your patience,أقدّر صبرك,Doceniam waszą cierpliwość,Sabrınız için teşekkür ederim,Дякую за терпіння,Oceňuji vaši trpělivost,Jag uppskattar ert tålamod
 phrases.routine_talk,have a restful sleep,أتمنى لك نومًا هانئًا,Spokojnego snu,İyi uykular,Спокійного сну,Klidný spánek,Sov gott
 phrases.routine_talk,do you work out regularly,هل تمارس الرياضة بانتظام,Czy regularnie ćwiczysz,Düzenli spor yapıyor musun,Ти регулярно займаєшся спортом,Cvičíš pravidelně,Tränar du regelbundet
-phrases.routine_talk,I go jogging every morning,أركض كل صباح,Co rano chodzę pobiegać,Her sabah koşuya çıkarım,Я бігаю щоранку,Každé ráno běhám,Jag joggar varje morgon
+phrases.routine_talk,I go jogging every morning,أهرول كل صباح,Co rano chodzę pobiegać,Her sabah koşuya çıkarım,Я бігаю щоранку,Každé ráno běhám,Jag joggar varje morgon
 phrases.routine_talk,what is your favorite sport,ما رياضتك المفضلة,Jaki jest twój ulubiony sport,En sevdiğin spor ne,Який твій улюблений вид спорту,Jaký je tvůj oblíbený sport,Vilken är din favoritsport
 phrases.routine_talk,what was the final score,ما النتيجة النهائية,Jaki był końcowy wynik,Final skoru neydi,Який був підсумковий рахунок,Jaké bylo konečné skóre,Vad blev slutresultatet
 phrases.routine_talk,my muscles are really sore,عضلاتي تؤلمني كثيرًا,Strasznie bolą mnie mięśnie,Kaslarım çok ağrıyor,У мене дуже болять м'язи,Hodně mě bolí svaly,Mina muskler är riktigt ömma
@@ -59,7 +59,7 @@ phrases.routine_talk,gardening helps me relax,البستنة تساعدني عل
 phrases.routine_talk,I like solving puzzles,أحب حل الألغاز,Lubię rozwiązywać łamigłówki,Bulmaca çözmeyi severim,Мені подобається розгадувати головоломки,Luštění hádanek mě baví,Jag gillar att lösa pussel
 phrases.routine_talk,what is your favorite hobby,ما هوايتك المفضلة,Jakie jest twoje ulubione hobby,En sevdiğin hobi ne,Яке твоє улюблене хобі,Jaký je tvůj oblíbený koníček,Vad är din favorithobby
 phrases.routine_talk,that documentary was very informative,كان الفيلم الوثائقي مفيدًا جدًا,Ten film dokumentalny był bardzo pouczający,O belgesel çok bilgilendiriciydi,Цей документальний фільм був дуже пізнавальним,Ten dokument byl velmi poučný,Dokumentären var mycket lärorik
-phrases.home_talk,could you water the plants,هل يمكنك سقي النباتات,Podlej proszę rośliny,Çiçekleri sular mısın,"Полий, будь ласка, квіти",Zalij prosím rostliny,Kan du vattna växterna
+phrases.home_talk,could you water the plants,هل يمكنك سقي النباتات,Podlej proszę rośliny,Çiçekleri sular mısın,"Полий, будь ласка, рослини",Zalij prosím rostliny,Kan du vattna växterna
 phrases.home_talk,I forgot my keys inside,نسيت مفاتيحي بالداخل,Klucze zostały w środku,Anahtarlarımı içeride unuttum,Ключі залишилися всередині,Klíče zůstaly uvnitř,Jag glömde nycklarna inne
 phrases.home_talk,let us organize the closet,لنرتب الخزانة,Uporządkujmy szafę,Dolabı düzenleyelim,Давай розберемо шафу,Uklidíme skříň,Låt oss städa garderoben
 phrases.home_talk,what is for dinner tonight,ماذا سنتناول على العشاء الليلة,Co jest dziś na kolację,Bu akşam yemekte ne var,Що на вечерю сьогодні,Co bude dnes k večeři,Vad blir det till middag i kväll
@@ -67,7 +67,7 @@ phrases.home_talk,chop the onions finely,قطّع البصل ناعمًا,Drobno
 phrases.home_talk,turn off the stove,أطفئ الموقد,Wyłącz kuchenkę,Ocağı kapat,Вимкни плиту,Vypni sporák,Stäng av spisen
 phrases.tech,my phone battery is dead,نفدت شحنة بطارية هاتفي,Bateria w moim telefonie padła,Telefonumun şarjı bitti,Мій телефон розрядився,Můj telefon má vybitou baterii,Batteriet i min telefon är slut
 phrases.tech,I lost my wi-fi connection,انقطع اتصال الواي فاي,Połączenie z wi-fi zniknęło,Wi-fi bağlantım koptu,Зникло з'єднання з вайфаєм,Ztratil jsem připojení k wi-fi,Jag har tappat wifi-anslutningen
-phrases.tech,have you tried restarting it,هل جربت إعادة التشغيل,Spróbuj uruchomić ponownie,Yeniden başlatmayı denedin mi,Спробуй перезавантажити,Zkoušel jsi restart,Har du provat att starta om
+phrases.tech,have you tried restarting it,هل جربت إعادة التشغيل,Czy próbowano już uruchomić to ponownie,Yeniden başlatmayı denedin mi,Спробуй перезавантажити,Zkoušel jsi restart,Har du provat att starta om
 phrases.tech,the app needs an update,التطبيق يحتاج إلى تحديث,Aplikacja wymaga aktualizacji,Uygulamanın güncellenmesi gerekiyor,Застосунку потрібне оновлення,Aplikace potřebuje aktualizaci,Appen behöver en uppdatering
 phrases.tech,my storage is almost full,مساحة التخزين لديّ شبه ممتلئة,Moja pamięć jest prawie pełna,Depolama alanım neredeyse dolu,Пам'ять майже заповнена,Moje úložiště je skoro plné,Mitt lagringsutrymme är nästan fullt
 phrases.tech,click on the download button,اضغط على زر التنزيل,Kliknij przycisk pobierania,İndir düğmesine tıkla,Натисни кнопку завантаження,Klikni na tlačítko stáhnout,Klicka på nedladdningsknappen
