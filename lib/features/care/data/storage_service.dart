@@ -54,10 +54,12 @@ class StorageService {
   }
 }
 
-/// 1.4 MB, 820 KB, 12 B (Western digits, units are international symbols).
-String formatBytes(int bytes) {
-  if (bytes < 1024) return '$bytes B';
-  if (bytes < 1024 * 1024) return '${(bytes / 1024).round()} KB';
-  if (bytes < 1024 * 1024 * 1024) return '${(bytes / (1024 * 1024)).toStringAsFixed(1)} MB';
-  return '${(bytes / (1024 * 1024 * 1024)).toStringAsFixed(1)} GB';
+/// 1.4 MB, 820 KB, 12 B. The units are international symbols; [number]
+/// localizes the decimal separator, and defaults to a plain point for tests.
+String formatBytes(int bytes, {String Function(num value, int decimals)? number}) {
+  String n(num v, int d) => number?.call(v, d) ?? v.toStringAsFixed(d);
+  if (bytes < 1024) return '${n(bytes, 0)} B';
+  if (bytes < 1024 * 1024) return '${n((bytes / 1024).round(), 0)} KB';
+  if (bytes < 1024 * 1024 * 1024) return '${n(bytes / (1024 * 1024), 1)} MB';
+  return '${n(bytes / (1024 * 1024 * 1024), 1)} GB';
 }

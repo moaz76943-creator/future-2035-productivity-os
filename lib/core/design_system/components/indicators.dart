@@ -3,6 +3,7 @@ import 'dart:ui' as ui;
 
 import 'package:material_ui/material_ui.dart';
 
+import '../../../app/localization/app_format.dart';
 import '../app_theme.dart';
 import '../tokens.dart';
 import 'surfaces.dart';
@@ -135,7 +136,7 @@ class GlowBar extends StatelessWidget {
     final v = value.clamp(0.0, 1.0);
     return Semantics(
       label: semanticsLabel,
-      value: '${(v * 100).round()}%',
+      value: context.fmt.percent(v),
       child: Container(
         height: height,
         decoration: BoxDecoration(
