@@ -1,0 +1,354 @@
+[
+ {
+  "concept_en": "can",
+  "concept_ar": "يستطيع",
+  "classification": "verb",
+  "boundary_type": "modal",
+  "rationale_ar": "فعل ناقص يسبق الفعل الأساسي ولا يتصرف تصريف الأفعال العادية، ويُصنف فعلاً في المسح.",
+  "boundary_note_ar": "قدرة أو إمكان؛ لا صيغة مصدر ولا ماضٍ منتظم."
+ },
+ {
+  "concept_en": "could",
+  "concept_ar": "كان يستطيع / قد يستطيع",
+  "classification": "verb",
+  "boundary_type": "modal",
+  "rationale_ar": "فعل ناقص يسبق الفعل الأساسي ولا يتصرف تصريف الأفعال العادية، ويُصنف فعلاً في المسح.",
+  "boundary_note_ar": "قدرة ماضية أو احتمال شرطي أو طلب مهذب."
+ },
+ {
+  "concept_en": "may",
+  "concept_ar": "قد / يُسمح له",
+  "classification": "verb",
+  "boundary_type": "modal",
+  "rationale_ar": "فعل ناقص يسبق الفعل الأساسي ولا يتصرف تصريف الأفعال العادية، ويُصنف فعلاً في المسح.",
+  "boundary_note_ar": "احتمال أو إذن؛ يلتبس باسم الشهر في سياقات أخرى."
+ },
+ {
+  "concept_en": "might",
+  "concept_ar": "قد / ربما",
+  "classification": "verb",
+  "boundary_type": "modal",
+  "rationale_ar": "فعل ناقص يسبق الفعل الأساسي ولا يتصرف تصريف الأفعال العادية، ويُصنف فعلاً في المسح.",
+  "boundary_note_ar": "احتمال أضعف؛ فعل ناقص."
+ },
+ {
+  "concept_en": "must",
+  "concept_ar": "يجب أن",
+  "classification": "verb",
+  "boundary_type": "modal",
+  "rationale_ar": "فعل ناقص يسبق الفعل الأساسي ولا يتصرف تصريف الأفعال العادية، ويُصنف فعلاً في المسح.",
+  "boundary_note_ar": "إلزام أو استنتاج قوي؛ نفيه يغيّر المعنى جذرياً."
+ },
+ {
+  "concept_en": "shall",
+  "concept_ar": "سوف / هل أفعل",
+  "classification": "verb",
+  "boundary_type": "modal",
+  "rationale_ar": "فعل ناقص يسبق الفعل الأساسي ولا يتصرف تصريف الأفعال العادية، ويُصنف فعلاً في المسح.",
+  "boundary_note_ar": "مستقبل أو عرض في الاستعمال البريطاني؛ فعل ناقص."
+ },
+ {
+  "concept_en": "should",
+  "concept_ar": "ينبغي أن",
+  "classification": "verb",
+  "boundary_type": "modal",
+  "rationale_ar": "فعل ناقص يسبق الفعل الأساسي ولا يتصرف تصريف الأفعال العادية، ويُصنف فعلاً في المسح.",
+  "boundary_note_ar": "نصيحة أو توقع؛ فعل ناقص."
+ },
+ {
+  "concept_en": "will",
+  "concept_ar": "سوف",
+  "classification": "verb",
+  "boundary_type": "modal",
+  "rationale_ar": "فعل ناقص يسبق الفعل الأساسي ولا يتصرف تصريف الأفعال العادية، ويُصنف فعلاً في المسح.",
+  "boundary_note_ar": "مستقبل أو إرادة؛ يلتبس بالاسم بمعنى وصية أو إرادة."
+ },
+ {
+  "concept_en": "would",
+  "concept_ar": "كان سيفعل / أودّ أن",
+  "classification": "verb",
+  "boundary_type": "modal",
+  "rationale_ar": "فعل ناقص يسبق الفعل الأساسي ولا يتصرف تصريف الأفعال العادية، ويُصنف فعلاً في المسح.",
+  "boundary_note_ar": "شرط أو عادة ماضية، وبمعنى الرغبة المهذبة في تركيب الرغبة."
+ },
+ {
+  "concept_en": "ought to",
+  "concept_ar": "ينبغي أن",
+  "classification": "verb",
+  "boundary_type": "semi_modal",
+  "rationale_ar": "شبه ناقص يتصرف جزئياً كفعل عادي وجزئياً كفعل ناقص.",
+  "boundary_note_ar": "شبه ناقص يتبعه مصدر مسبوق بحرف المصدر؛ وحدة واحدة في المسح."
+ },
+ {
+  "concept_en": "be",
+  "concept_ar": "يكون",
+  "classification": "verb",
+  "boundary_type": "auxiliary",
+  "rationale_ar": "فعل مساعد يبني الأزمنة والأسئلة والنفي، وله استعمال فعل رئيس أيضاً.",
+  "boundary_note_ar": "مساعد ورابط في آن؛ تصريفه شاذ كامل."
+ },
+ {
+  "concept_en": "have",
+  "concept_ar": "يملك / عنده",
+  "classification": "verb",
+  "boundary_type": "auxiliary",
+  "rationale_ar": "فعل مساعد يبني الأزمنة والأسئلة والنفي، وله استعمال فعل رئيس أيضاً.",
+  "boundary_note_ar": "مساعد للتمام وفعل رئيس للملكية."
+ },
+ {
+  "concept_en": "do",
+  "concept_ar": "يفعل",
+  "classification": "verb",
+  "boundary_type": "auxiliary",
+  "rationale_ar": "فعل مساعد يبني الأزمنة والأسئلة والنفي، وله استعمال فعل رئيس أيضاً.",
+  "boundary_note_ar": "مساعد للسؤال والنفي والتوكيد وفعل رئيس."
+ },
+ {
+  "concept_en": "put off",
+  "concept_ar": "يؤجل",
+  "classification": "verb",
+  "boundary_type": "phrasal",
+  "rationale_ar": "فعل مركب وحدة معجمية واحدة لا يُفهم معناها من أجزائها منفصلة.",
+  "boundary_note_ar": "قابل للفصل بالمفعول؛ المعنى ليس وضعاً حرفياً."
+ },
+ {
+  "concept_en": "look after",
+  "concept_ar": "يعتني بـ",
+  "classification": "verb",
+  "boundary_type": "phrasal",
+  "rationale_ar": "فعل مركب وحدة معجمية واحدة لا يُفهم معناها من أجزائها منفصلة.",
+  "boundary_note_ar": "غير قابل للفصل؛ حرف الجر جزء من الوحدة."
+ },
+ {
+  "concept_en": "give up",
+  "concept_ar": "يستسلم / يقلع عن",
+  "classification": "verb",
+  "boundary_type": "phrasal",
+  "rationale_ar": "فعل مركب وحدة معجمية واحدة لا يُفهم معناها من أجزائها منفصلة.",
+  "boundary_note_ar": "معنى اصطلاحي لا يساوي العطاء."
+ },
+ {
+  "concept_en": "find out",
+  "concept_ar": "يكتشف",
+  "classification": "verb",
+  "boundary_type": "phrasal",
+  "rationale_ar": "فعل مركب وحدة معجمية واحدة لا يُفهم معناها من أجزائها منفصلة.",
+  "boundary_note_ar": "اكتشاف معلومة؛ وحدة واحدة."
+ },
+ {
+  "concept_en": "set up",
+  "concept_ar": "يؤسس / يجهز",
+  "classification": "verb",
+  "boundary_type": "phrasal",
+  "rationale_ar": "فعل مركب وحدة معجمية واحدة لا يُفهم معناها من أجزائها منفصلة.",
+  "boundary_note_ar": "قابل للفصل؛ معانٍ متعددة بحسب المفعول."
+ },
+ {
+  "concept_en": "carry out",
+  "concept_ar": "ينفذ",
+  "classification": "verb",
+  "boundary_type": "phrasal",
+  "rationale_ar": "فعل مركب وحدة معجمية واحدة لا يُفهم معناها من أجزائها منفصلة.",
+  "boundary_note_ar": "تنفيذ مهمة أو خطة؛ رسمي نسبياً."
+ },
+ {
+  "concept_en": "come up with",
+  "concept_ar": "يبتكر / يقترح",
+  "classification": "verb",
+  "boundary_type": "phrasal",
+  "rationale_ar": "فعل مركب وحدة معجمية واحدة لا يُفهم معناها من أجزائها منفصلة.",
+  "boundary_note_ar": "ثلاثي الأجزاء؛ غير قابل للفصل."
+ },
+ {
+  "concept_en": "look forward to",
+  "concept_ar": "يتطلع إلى",
+  "classification": "verb",
+  "boundary_type": "phrasal",
+  "rationale_ar": "فعل مركب وحدة معجمية واحدة لا يُفهم معناها من أجزائها منفصلة.",
+  "boundary_note_ar": "يتبعه اسم أو صيغة استمرار، وحرف الجر الأخير جزء من التركيب."
+ },
+ {
+  "concept_en": "get along",
+  "concept_ar": "ينسجم / يتدبر أمره",
+  "classification": "verb",
+  "boundary_type": "phrasal",
+  "rationale_ar": "فعل مركب وحدة معجمية واحدة لا يُفهم معناها من أجزائها منفصلة.",
+  "boundary_note_ar": "معنى اجتماعي أو معيشي بحسب السياق."
+ },
+ {
+  "concept_en": "take part",
+  "concept_ar": "يشارك",
+  "classification": "verb",
+  "boundary_type": "phrasal",
+  "rationale_ar": "فعل مركب وحدة معجمية واحدة لا يُفهم معناها من أجزائها منفصلة.",
+  "boundary_note_ar": "تركيب ثابت يتبعه حرف جر المشاركة؛ وحدة واحدة."
+ },
+ {
+  "concept_en": "book",
+  "concept_ar": "يحجز",
+  "classification": "verb",
+  "boundary_type": "conversion",
+  "rationale_ar": "فعل ناشئ بالتحويل من اسم، والمعنى الفعلي مستقر في الاستعمال القياسي.",
+  "boundary_note_ar": "من الاسم كتاب إلى فعل الحجز."
+ },
+ {
+  "concept_en": "water",
+  "concept_ar": "يسقي",
+  "classification": "verb",
+  "boundary_type": "conversion",
+  "rationale_ar": "فعل ناشئ بالتحويل من اسم، والمعنى الفعلي مستقر في الاستعمال القياسي.",
+  "boundary_note_ar": "سقي النبات؛ من الاسم ماء."
+ },
+ {
+  "concept_en": "bridge",
+  "concept_ar": "يربط / يجسر",
+  "classification": "verb",
+  "boundary_type": "conversion",
+  "rationale_ar": "فعل ناشئ بالتحويل من اسم، والمعنى الفعلي مستقر في الاستعمال القياسي.",
+  "boundary_note_ar": "ربط فجوة مادية أو معنوية."
+ },
+ {
+  "concept_en": "email",
+  "concept_ar": "يرسل بريداً إلكترونياً",
+  "classification": "verb",
+  "boundary_type": "conversion",
+  "rationale_ar": "فعل ناشئ بالتحويل من اسم، والمعنى الفعلي مستقر في الاستعمال القياسي.",
+  "boundary_note_ar": "تحويل حديث مستقر."
+ },
+ {
+  "concept_en": "text",
+  "concept_ar": "يرسل رسالة نصية",
+  "classification": "verb",
+  "boundary_type": "conversion",
+  "rationale_ar": "فعل ناشئ بالتحويل من اسم، والمعنى الفعلي مستقر في الاستعمال القياسي.",
+  "boundary_note_ar": "تحويل حديث؛ يلتبس بالاسم نص."
+ },
+ {
+  "concept_en": "chair",
+  "concept_ar": "يرأس اجتماعاً",
+  "classification": "verb",
+  "boundary_type": "conversion",
+  "rationale_ar": "فعل ناشئ بالتحويل من اسم، والمعنى الفعلي مستقر في الاستعمال القياسي.",
+  "boundary_note_ar": "رئاسة جلسة لا كرسي."
+ },
+ {
+  "concept_en": "table",
+  "concept_ar": "يؤجل طرح موضوع",
+  "classification": "verb",
+  "boundary_type": "conversion",
+  "rationale_ar": "فعل ناشئ بالتحويل من اسم، والمعنى الفعلي مستقر في الاستعمال القياسي.",
+  "boundary_note_ar": "في الإنجليزية الأمريكية تأجيل الطرح، وفي البريطانية طرحه للنقاش عادة؛ حد لهجي موثق."
+ },
+ {
+  "concept_en": "ship",
+  "concept_ar": "يشحن / يرسل",
+  "classification": "verb",
+  "boundary_type": "conversion",
+  "rationale_ar": "فعل ناشئ بالتحويل من اسم، والمعنى الفعلي مستقر في الاستعمال القياسي.",
+  "boundary_note_ar": "إرسال بضاعة بأي وسيلة لا بالسفينة حصراً."
+ },
+ {
+  "concept_en": "park",
+  "concept_ar": "يركن السيارة",
+  "classification": "verb",
+  "boundary_type": "conversion",
+  "rationale_ar": "فعل ناشئ بالتحويل من اسم، والمعنى الفعلي مستقر في الاستعمال القياسي.",
+  "boundary_note_ar": "من الاسم موقف أو حديقة."
+ },
+ {
+  "concept_en": "train",
+  "concept_ar": "يدرب / يتدرب",
+  "classification": "verb",
+  "boundary_type": "conversion",
+  "rationale_ar": "فعل ناشئ بالتحويل من اسم، والمعنى الفعلي مستقر في الاستعمال القياسي.",
+  "boundary_note_ar": "تدريب مهارة؛ يلتبس بالاسم قطار."
+ },
+ {
+  "concept_en": "make",
+  "concept_ar": "يصنع / يجعل",
+  "classification": "verb",
+  "boundary_type": "light_verb",
+  "rationale_ar": "فعل خفيف يحمل المعنى الأساسي الاسم المرافق له في التركيب.",
+  "boundary_note_ar": "في تراكيب مثل اتخاذ قرار؛ المعنى في الاسم."
+ },
+ {
+  "concept_en": "take",
+  "concept_ar": "يأخذ",
+  "classification": "verb",
+  "boundary_type": "light_verb",
+  "rationale_ar": "فعل خفيف يحمل المعنى الأساسي الاسم المرافق له في التركيب.",
+  "boundary_note_ar": "في تراكيب مثل أخذ استراحة أو صورة."
+ },
+ {
+  "concept_en": "give",
+  "concept_ar": "يعطي",
+  "classification": "verb",
+  "boundary_type": "light_verb",
+  "rationale_ar": "فعل خفيف يحمل المعنى الأساسي الاسم المرافق له في التركيب.",
+  "boundary_note_ar": "في تراكيب مثل إعطاء إجابة أو مثال."
+ },
+ {
+  "concept_en": "get",
+  "concept_ar": "يحصل على / يصبح",
+  "classification": "verb",
+  "boundary_type": "light_verb",
+  "rationale_ar": "فعل خفيف يحمل المعنى الأساسي الاسم المرافق له في التركيب.",
+  "boundary_note_ar": "متعدد المعاني بحسب التركيب."
+ },
+ {
+  "concept_en": "keep",
+  "concept_ar": "يحتفظ / يستمر",
+  "classification": "verb",
+  "boundary_type": "light_verb",
+  "rationale_ar": "فعل خفيف يحمل المعنى الأساسي الاسم المرافق له في التركيب.",
+  "boundary_note_ar": "استمرار أو احتفاظ بحسب ما يليه."
+ },
+ {
+  "concept_en": "hold",
+  "concept_ar": "يمسك / يعقد",
+  "classification": "verb",
+  "boundary_type": "light_verb",
+  "rationale_ar": "فعل خفيف يحمل المعنى الأساسي الاسم المرافق له في التركيب.",
+  "boundary_note_ar": "عقد اجتماع أو إمساك شيء."
+ },
+ {
+  "concept_en": "know",
+  "concept_ar": "يعرف",
+  "classification": "verb",
+  "boundary_type": "stative",
+  "rationale_ar": "فعل حالة يصف حالة لا حدثاً، ويقاوم صيغة الاستمرار عادة.",
+  "boundary_note_ar": "معرفة ثابتة؛ لا استمرار عادة."
+ },
+ {
+  "concept_en": "believe",
+  "concept_ar": "يعتقد",
+  "classification": "verb",
+  "boundary_type": "stative",
+  "rationale_ar": "فعل حالة يصف حالة لا حدثاً، ويقاوم صيغة الاستمرار عادة.",
+  "boundary_note_ar": "اعتقاد لا حدث جارٍ."
+ },
+ {
+  "concept_en": "belong",
+  "concept_ar": "ينتمي / يعود إلى",
+  "classification": "verb",
+  "boundary_type": "stative",
+  "rationale_ar": "فعل حالة يصف حالة لا حدثاً، ويقاوم صيغة الاستمرار عادة.",
+  "boundary_note_ar": "انتماء أو ملكية؛ يتبعه حرف جر الانتماء."
+ },
+ {
+  "concept_en": "consist",
+  "concept_ar": "يتكون من",
+  "classification": "verb",
+  "boundary_type": "stative",
+  "rationale_ar": "فعل حالة يصف حالة لا حدثاً، ويقاوم صيغة الاستمرار عادة.",
+  "boundary_note_ar": "يتبعه حرف جر التكوين؛ حالة تركيبية."
+ },
+ {
+  "concept_en": "contain",
+  "concept_ar": "يحتوي على",
+  "classification": "verb",
+  "boundary_type": "stative",
+  "rationale_ar": "فعل حالة يصف حالة لا حدثاً، ويقاوم صيغة الاستمرار عادة.",
+  "boundary_note_ar": "احتواء ثابت لا فعل حركي."
+ }
+]

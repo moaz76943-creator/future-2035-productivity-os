@@ -1,0 +1,2420 @@
+[
+ {
+  "id": "D0151",
+  "title_ar": "شراء تذكرة مترو",
+  "title_en": "Buying a Metro Ticket",
+  "register": "neutral",
+  "level": "A1",
+  "topic_tags": [
+   "transport",
+   "metro",
+   "tickets"
+  ],
+  "setting_ar": "شباك التذاكر في محطة المترو",
+  "setting_en": "At the ticket window in a metro station",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "مسافر",
+    "role_en": "Traveler"
+   },
+   {
+    "id": "B",
+    "role_ar": "موظف التذاكر",
+    "role_en": "Ticket clerk"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "صباح الخير، أريد تذكرة إلى وسط المدينة، من فضلك.",
+    "en": "Good morning, I'd like a ticket to the city center, please."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "بالتأكيد. هل تريد تذكرة ذهاب فقط أم ذهابًا وعودة؟",
+    "en": "Of course. Would you like a one-way ticket or a return?"
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "ذهاب فقط اليوم. كم ثمنها؟",
+    "en": "Just one way today. How much is it?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "ثمنها ديناران، ويمكنك الدفع نقدًا أو بالبطاقة.",
+    "en": "It's two dinars, and you can pay in cash or by card."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "سأدفع بالبطاقة. من أي رصيف يتحرك القطار؟",
+    "en": "I'll pay by card. Which platform does the train leave from?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "من الرصيف الثاني، بعد خمس دقائق. رحلة سعيدة!",
+    "en": "From platform two, in five minutes. Have a good trip!"
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كم مرة تستخدم المترو في الأسبوع؟",
+    "en": "How often do you use the metro each week?"
+   },
+   {
+    "ar": "هل تفضل شراء التذاكر نقدًا أم بالبطاقة؟",
+    "en": "Do you prefer buying tickets with cash or by card?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0152",
+  "title_ar": "السؤال عن موعد القطار التالي",
+  "title_en": "Asking About the Next Train",
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "transport",
+   "train",
+   "schedule"
+  ],
+  "setting_ar": "مكتب الاستعلامات في محطة القطار",
+  "setting_en": "At the information desk in a train station",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "مسافر",
+    "role_en": "Traveler"
+   },
+   {
+    "id": "B",
+    "role_ar": "موظفة الاستعلامات",
+    "role_en": "Information officer"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "عفوًا، متى يغادر القطار التالي إلى المدينة الساحلية؟",
+    "en": "Excuse me, when does the next train to the coastal city leave?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "يغادر في الساعة العاشرة والنصف من الرصيف الرابع.",
+    "en": "It leaves at ten thirty from platform four."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "وهل يصل قبل الظهر؟ عندي اجتماع في الواحدة.",
+    "en": "Will it arrive before noon? I have a meeting at one."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "نعم، يصل عادة في الثانية عشرة إلا ربعًا.",
+    "en": "Yes, it usually arrives at a quarter to twelve."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "ممتاز. هل أحتاج إلى حجز مقعد مسبقًا؟",
+    "en": "Great. Do I need to reserve a seat in advance?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "يُفضَّل ذلك في عطلة نهاية الأسبوع، أما اليوم فالمقاعد كثيرة.",
+    "en": "It's better to reserve one on weekends, but today there are plenty of seats."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تحب السفر بالقطار أم بالحافلة؟ ولماذا؟",
+    "en": "Do you like traveling by train or by bus? Why?"
+   },
+   {
+    "ar": "ما أطول رحلة قطار قمت بها؟",
+    "en": "What is the longest train journey you have taken?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0153",
+  "title_ar": "استئجار سيارة لرحلة قصيرة",
+  "title_en": "Renting a Car for a Short Trip",
+  "register": "formal",
+  "level": "B1",
+  "topic_tags": [
+   "transport",
+   "car rental",
+   "travel"
+  ],
+  "setting_ar": "مكتب تأجير سيارات قرب المطار",
+  "setting_en": "At a car rental office near the airport",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "عميل",
+    "role_en": "Customer"
+   },
+   {
+    "id": "B",
+    "role_ar": "موظف التأجير",
+    "role_en": "Rental agent"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "مساء الخير، أود استئجار سيارة صغيرة لثلاثة أيام.",
+    "en": "Good evening, I'd like to rent a small car for three days."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "أهلًا بك. هل تفضل سيارة بناقل حركة يدوي أم أوتوماتيكي؟",
+    "en": "Welcome. Would you prefer a manual or an automatic car?"
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "أوتوماتيكي، من فضلك، لأنني سأقود داخل المدينة كثيرًا.",
+    "en": "Automatic, please, since I'll be driving in the city a lot."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "لدينا سيارة مناسبة بتأمين شامل وعدد كيلومترات غير محدود.",
+    "en": "We have a suitable car with full insurance and unlimited mileage."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "وما المستندات المطلوبة لإتمام العقد؟",
+    "en": "What documents do I need to complete the contract?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "رخصة القيادة وبطاقة الهوية وبطاقة دفع للضمان.",
+    "en": "Your driving license, ID card, and a payment card for the deposit."
+   },
+   {
+    "n": 7,
+    "speaker": "A",
+    "ar": "هل يمكنني إعادة السيارة في فرع آخر؟",
+    "en": "Can I return the car to a different branch?"
+   },
+   {
+    "n": 8,
+    "speaker": "B",
+    "ar": "نعم، مقابل رسم بسيط يظهر في العقد قبل التوقيع.",
+    "en": "Yes, for a small fee that will appear in the contract before you sign."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "متى يكون استئجار سيارة أفضل من استخدام المواصلات العامة؟",
+    "en": "When is renting a car better than using public transport?"
+   },
+   {
+    "ar": "ما الذي تتحقق منه قبل استلام سيارة مستأجرة؟",
+    "en": "What do you check before picking up a rental car?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0154",
+  "title_ar": "إصلاح إطار سيارة مثقوب",
+  "title_en": "Fixing a Flat Car Tire",
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "car",
+   "repair",
+   "safety"
+  ],
+  "setting_ar": "جانب طريق هادئ قرب ورشة صغيرة",
+  "setting_en": "At the side of a quiet road near a small workshop",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "سائق",
+    "role_en": "Driver"
+   },
+   {
+    "id": "B",
+    "role_ar": "فني إطارات",
+    "role_en": "Tire technician"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "فرغ إطاري الأمامي من الهواء فجأة، ويبدو أن فيه مسمارًا. هل يمكنك مساعدتي؟",
+    "en": "My front tire went flat suddenly, and there seems to be a nail in it. Can you help me?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "بالتأكيد. أولًا نوقف السيارة في مكان آمن ونضع مثلث التحذير.",
+    "en": "Of course. First, let's park the car somewhere safe and put out the warning triangle."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "عندي إطار احتياطي في صندوق السيارة، لكنني لم أستخدمه من قبل.",
+    "en": "I have a spare tire in the trunk, but I've never used it before."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "لا بأس، سأريك الخطوات: نرفع السيارة بالرافعة ثم نفك البراغي.",
+    "en": "No problem, I'll show you the steps: we lift the car with the jack, then loosen the bolts."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "هل يمكن إصلاح الإطار المثقوب بدلًا من شراء واحد جديد؟",
+    "en": "Can the punctured tire be repaired instead of buying a new one?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "غالبًا نعم إذا كان الثقب في المداس، أما إذا كان في الجانب فيجب استبداله.",
+    "en": "Usually yes if the hole is in the tread, but if it's in the sidewall it must be replaced."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تعرف كيف تبدل إطار سيارتك بنفسك؟",
+    "en": "Do you know how to change your car tire yourself?"
+   },
+   {
+    "ar": "ما الأدوات التي يجب أن تبقى دائمًا في السيارة؟",
+    "en": "What tools should always stay in a car?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0155",
+  "title_ar": "تعبئة وقود السيارة",
+  "title_en": "Fueling the Car",
+  "register": "neutral",
+  "level": "A1",
+  "topic_tags": [
+   "car",
+   "fuel",
+   "daily life"
+  ],
+  "setting_ar": "محطة وقود على طريق رئيسي",
+  "setting_en": "At a fuel station on a main road",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "سائق",
+    "role_en": "Driver"
+   },
+   {
+    "id": "B",
+    "role_ar": "عامل المحطة",
+    "role_en": "Station attendant"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "مرحبًا، املأ الخزان من فضلك.",
+    "en": "Hello, fill the tank, please."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "حاضر. هل تريد وقودًا عاديًا أم ممتازًا؟",
+    "en": "Sure. Would you like regular or premium fuel?"
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "عاديًا، شكرًا. هل يمكنني الدفع هنا؟",
+    "en": "Regular, thanks. Can I pay here?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "نعم، بالبطاقة أو نقدًا كما تحب.",
+    "en": "Yes, by card or cash, whichever you prefer."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "كم المبلغ كاملًا؟",
+    "en": "What's the total amount?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "عشرون دينارًا. تفضل الإيصال، وقيادة آمنة!",
+    "en": "Twenty dinars. Here's your receipt, and drive safely!"
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كم مرة تعبئ وقود سيارتك عادة؟",
+    "en": "How often do you usually fuel your car?"
+   },
+   {
+    "ar": "هل تتحقق من ضغط الإطارات في المحطة؟",
+    "en": "Do you check your tire pressure at the station?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0156",
+  "title_ar": "ركن السيارة قرب السوق",
+  "title_en": "Parking Near the Market",
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "car",
+   "parking",
+   "market"
+  ],
+  "setting_ar": "موقف سيارات قرب سوق الحي",
+  "setting_en": "In a parking lot near the neighborhood market",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "سائق",
+    "role_en": "Driver"
+   },
+   {
+    "id": "B",
+    "role_ar": "حارس الموقف",
+    "role_en": "Parking attendant"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "عفوًا، هل يوجد مكان فارغ لركن السيارة قرب مدخل السوق؟",
+    "en": "Excuse me, is there an empty spot to park near the market entrance?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعم، في الصف الثاني على اليمين، قرب الشجرة الكبيرة.",
+    "en": "Yes, in the second row on the right, near the big tree."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "رائع. كم تكلفة الركن لمدة ساعتين؟",
+    "en": "Great. How much does parking cost for two hours?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "دينار واحد للساعة الأولى ونصف دينار بعدها.",
+    "en": "One dinar for the first hour and half a dinar after that."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "هل الموقف مفتوح حتى المساء؟",
+    "en": "Is the parking lot open until the evening?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "نعم، حتى العاشرة ليلًا، وهناك كاميرات مراقبة طوال الوقت.",
+    "en": "Yes, until ten at night, and there are security cameras all the time."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تجد ركن السيارة صعبًا في مدينتك؟",
+    "en": "Do you find parking difficult in your city?"
+   },
+   {
+    "ar": "ما مزايا المواقف المنظمة قرب الأسواق؟",
+    "en": "What are the advantages of organized parking near markets?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0157",
+  "title_ar": "اختيار مقعد في الطائرة",
+  "title_en": "Choosing an Airplane Seat",
+  "register": "formal",
+  "level": "A2",
+  "topic_tags": [
+   "travel",
+   "flight",
+   "seats"
+  ],
+  "setting_ar": "مكتب تسجيل الوصول في المطار",
+  "setting_en": "At the check-in desk at the airport",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "مسافر",
+    "role_en": "Passenger"
+   },
+   {
+    "id": "B",
+    "role_ar": "موظفة التسجيل",
+    "role_en": "Check-in agent"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "صباح الخير، أود اختيار مقعد بجانب النافذة إن أمكن.",
+    "en": "Good morning, I'd like to choose a window seat if possible."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "بالتأكيد. هل تفضل مقعدًا في مقدمة الطائرة أم في الخلف؟",
+    "en": "Certainly. Would you prefer a seat near the front or the back?"
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "في المقدمة، من فضلك، لأن لدي رحلة متابعة قصيرة.",
+    "en": "Near the front, please, because I have a short connection."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "وجدت مقعدًا في الصف السابع بجانب النافذة.",
+    "en": "I found a window seat in row seven."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "ممتاز. ومتى يبدأ الصعود إلى الطائرة؟",
+    "en": "Excellent. And when does boarding begin?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "يبدأ قبل الإقلاع بخمس وأربعين دقيقة عند البوابة تسعة.",
+    "en": "It begins forty-five minutes before departure at gate nine."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تفضل مقعد النافذة أم مقعد الممر؟ ولماذا؟",
+    "en": "Do you prefer a window seat or an aisle seat? Why?"
+   },
+   {
+    "ar": "ما الذي تحمله عادة في حقيبة يدك على الطائرة؟",
+    "en": "What do you usually carry in your hand luggage on a plane?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0158",
+  "title_ar": "وزن حقيبة اليد",
+  "title_en": "Weighing a Carry-On Bag",
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "travel",
+   "luggage",
+   "airport"
+  ],
+  "setting_ar": "أمام ميزان الأمتعة في المطار",
+  "setting_en": "In front of the luggage scale at the airport",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "مسافرة",
+    "role_en": "Traveler"
+   },
+   {
+    "id": "B",
+    "role_ar": "موظف المطار",
+    "role_en": "Airport staff member"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "عفوًا، هل يمكنني وزن حقيبة يدي هنا قبل التسجيل؟",
+    "en": "Excuse me, can I weigh my carry-on bag here before check-in?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعم، ضعيها على الميزان وسنرى الوزن معًا.",
+    "en": "Yes, put it on the scale and we'll see the weight together."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "يظهر الميزان تسعة كيلوغرامات. هل هذا مسموح؟",
+    "en": "The scale shows nine kilograms. Is that allowed?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "الحد المسموح سبعة كيلوغرامات، لذا تحتاجين إلى تخفيفها قليلًا.",
+    "en": "The limit is seven kilograms, so you'll need to lighten it a bit."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "سأنقل الكتاب والملابس الثقيلة إلى حقيبتي الكبيرة وأبقي الحاسوب معي.",
+    "en": "I'll move the book and the heavy clothes into my checked bag and keep the laptop with me."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "فكرة جيدة، ثم عودي للوزن مرة أخرى للتأكد.",
+    "en": "Good idea, then come back and weigh it again to be sure."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كيف ترتب حقيبتك لتكون خفيفة؟",
+    "en": "How do you pack your bag to keep it light?"
+   },
+   {
+    "ar": "ما الأشياء الثقيلة التي تحملها عادة عند السفر؟",
+    "en": "What heavy items do you usually carry when traveling?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0159",
+  "title_ar": "تأخير رحلة جوية",
+  "title_en": "A Delayed Flight",
+  "register": "formal",
+  "level": "B1",
+  "topic_tags": [
+   "travel",
+   "flight",
+   "delay"
+  ],
+  "setting_ar": "صالة المغادرة في المطار",
+  "setting_en": "In the departure lounge at the airport",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "مسافر",
+    "role_en": "Passenger"
+   },
+   {
+    "id": "B",
+    "role_ar": "موظفة شركة الطيران",
+    "role_en": "Airline agent"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "عفوًا، لاحظت أن رحلتنا إلى العاصمة تأخرت. ما السبب؟",
+    "en": "Excuse me, I noticed our flight to the capital is delayed. What's the reason?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعتذر عن التأخير؛ فالطائرة وصلت متأخرة بسبب ازدحام جوي.",
+    "en": "We apologize for the delay; the plane arrived late due to air traffic congestion."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "وكم سيستغرق الانتظار تقريبًا؟",
+    "en": "About how long will the wait be?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "نتوقع الإقلاع بعد ساعتين، وسنعلن أي تغيير فورًا.",
+    "en": "We expect departure in two hours, and we'll announce any change right away."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "لدي رحلة متابعة بعد الوصول بوقت قصير، فماذا أفعل؟",
+    "en": "I have a connecting flight shortly after arrival, so what should I do?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "سأتحقق من حجزك الآن، وإن لزم الأمر سننقلك إلى رحلة لاحقة دون رسوم.",
+    "en": "I'll check your booking now, and if needed we'll move you to a later flight at no charge."
+   },
+   {
+    "n": 7,
+    "speaker": "A",
+    "ar": "هل تقدم الشركة مشروبات أو وجبة أثناء الانتظار؟",
+    "en": "Does the airline provide drinks or a meal during the wait?"
+   },
+   {
+    "n": 8,
+    "speaker": "B",
+    "ar": "نعم، ستجد قسيمة وجبة في تطبيق الشركة، ويمكنك استخدامها في مطاعم الصالة.",
+    "en": "Yes, you'll find a meal voucher in the airline app, and you can use it at the lounge restaurants."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كيف تتصرف عادة عند تأخر رحلتك؟",
+    "en": "How do you usually handle it when your flight is delayed?"
+   },
+   {
+    "ar": "ما حقوق المسافر التي تعرفها عند التأخير الطويل؟",
+    "en": "What passenger rights do you know about during a long delay?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0160",
+  "title_ar": "غرفة فندق تطل على البحر",
+  "title_en": "A Hotel Room with a Sea View",
+  "register": "formal",
+  "level": "A2",
+  "topic_tags": [
+   "hotel",
+   "travel",
+   "sea"
+  ],
+  "setting_ar": "مكتب الاستقبال في فندق ساحلي",
+  "setting_en": "At the reception desk of a seaside hotel",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "نزيل",
+    "role_en": "Guest"
+   },
+   {
+    "id": "B",
+    "role_ar": "موظف الاستقبال",
+    "role_en": "Receptionist"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "مساء الخير، حجزت غرفة لليلتين وأتمنى أن تطل على البحر.",
+    "en": "Good evening, I booked a room for two nights and I hope it overlooks the sea."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "أهلًا بك. دعني أتحقق من الحجز باسمك أولًا.",
+    "en": "Welcome. Let me check the reservation under your name first."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل الغرفة في طابق مرتفع؟ أحب رؤية الشاطئ كاملًا.",
+    "en": "Is the room on a high floor? I'd love to see the whole beach."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "نعم، في الطابق الخامس ولها شرفة واسعة تطل على الماء مباشرة.",
+    "en": "Yes, on the fifth floor with a wide balcony facing the water directly."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "رائع. وهل يشمل الحجز وجبة الإفطار؟",
+    "en": "Wonderful. Does the booking include breakfast?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "نعم، الإفطار من السابعة حتى العاشرة في مطعم الطابق الأرضي.",
+    "en": "Yes, breakfast is from seven to ten in the ground-floor restaurant."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تفضل غرفة تطل على البحر أم على الحديقة؟",
+    "en": "Do you prefer a room overlooking the sea or the garden?"
+   },
+   {
+    "ar": "ما أهم شيء تبحث عنه في الفندق؟",
+    "en": "What is the most important thing you look for in a hotel?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0161",
+  "title_ar": "تسجيل الخروج من الفندق",
+  "title_en": "Checking Out of the Hotel",
+  "register": "formal",
+  "level": "A2",
+  "topic_tags": [
+   "hotel",
+   "checkout",
+   "travel"
+  ],
+  "setting_ar": "مكتب الاستقبال صباح المغادرة",
+  "setting_en": "At the reception desk on the morning of departure",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "نزيلة",
+    "role_en": "Guest"
+   },
+   {
+    "id": "B",
+    "role_ar": "موظفة الاستقبال",
+    "role_en": "Receptionist"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "صباح الخير، أود تسجيل الخروج من الغرفة ثلاثمئة وخمسة.",
+    "en": "Good morning, I'd like to check out of room three hundred and five."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "بكل سرور. هل كانت هناك أي خدمة إضافية أثناء إقامتك؟",
+    "en": "With pleasure. Did you use any extra services during your stay?"
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "طلبت عشاء في الغرفة مرة واحدة فقط.",
+    "en": "I ordered dinner in the room just once."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "نعم، هو مضاف إلى الفاتورة. هل تريدين نسخة مطبوعة؟",
+    "en": "Yes, it's added to the bill. Would you like a printed copy?"
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "نعم، من فضلك. وهل يمكنني ترك حقيبتي هنا حتى الظهر؟",
+    "en": "Yes, please. And can I leave my bag here until noon?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "بالتأكيد، سنحفظها في غرفة الأمتعة. نتمنى لك رحلة آمنة!",
+    "en": "Of course, we'll keep it in the luggage room. We wish you a safe trip!"
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ما الذي تتحقق منه قبل مغادرة غرفة الفندق؟",
+    "en": "What do you check before leaving a hotel room?"
+   },
+   {
+    "ar": "هل سبق أن نسيت شيئًا في فندق؟",
+    "en": "Have you ever forgotten something in a hotel?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0162",
+  "title_ar": "خريطة المدينة القديمة",
+  "title_en": "A Map of the Old Town",
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "city",
+   "map",
+   "tourism"
+  ],
+  "setting_ar": "مكتب معلومات سياحية في المدينة القديمة",
+  "setting_en": "At a tourist information office in the old town",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "زائر",
+    "role_en": "Visitor"
+   },
+   {
+    "id": "B",
+    "role_ar": "مرشدة سياحية",
+    "role_en": "Tour guide"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "مرحبًا، هل لديكم خريطة واضحة لأزقة المدينة القديمة؟",
+    "en": "Hello, do you have a clear map of the old town's alleys?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعم، هذه خريطة ورقية، وعليها علامات للمتاحف والأسواق والبوابات.",
+    "en": "Yes, this is a paper map with markers for museums, markets, and gates."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "أريد زيارة القلعة والسوق الحرفي في يوم واحد. هل يكفي الوقت؟",
+    "en": "I want to visit the castle and the craft market in one day. Is there enough time?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "يكفي إذا بدأت مبكرًا؛ فالمسافة بينهما عشر دقائق مشيًا.",
+    "en": "It's enough if you start early; they're only a ten-minute walk apart."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "وهل توجد جولة مشي منظمة بعد الظهر؟",
+    "en": "Is there an organized walking tour in the afternoon?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "نعم، تنطلق في الرابعة من الساحة الرئيسية وتستغرق ساعتين.",
+    "en": "Yes, it sets off at four from the main square and lasts two hours."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تفضل الخريطة الورقية أم تطبيق الهاتف عند السفر؟",
+    "en": "Do you prefer a paper map or a phone app when traveling?"
+   },
+   {
+    "ar": "ما أقدم مكان زرته في مدينتك؟",
+    "en": "What is the oldest place you have visited in your city?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0163",
+  "title_ar": "زيارة حديقة الحيوان",
+  "title_en": "Visiting the Zoo",
+  "register": "informal",
+  "level": "A2",
+  "topic_tags": [
+   "animals",
+   "zoo",
+   "family"
+  ],
+  "setting_ar": "مدخل حديقة الحيوان صباحًا",
+  "setting_en": "At the zoo entrance in the morning",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "صديق",
+    "role_en": "Friend"
+   },
+   {
+    "id": "B",
+    "role_ar": "صديقة",
+    "role_en": "Friend"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "وصلنا أخيرًا! من أين نبدأ الجولة؟",
+    "en": "We're finally here! Where should we start the tour?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "لنبدأ ببيت الزرافات، فهو قريب من المدخل.",
+    "en": "Let's start with the giraffe house; it's near the entrance."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "انظري، الزرافة الصغيرة تأكل أوراق الشجرة العالية.",
+    "en": "Look, the baby giraffe is eating leaves from the tall tree."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "جميلة جدًا. هل تعرف متى يطعمون الأسود؟",
+    "en": "So beautiful. Do you know when they feed the lions?"
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "الساعة الثانية بعد الظهر، ولدينا وقت لزيارة الطيور قبلها.",
+    "en": "At two in the afternoon, and we have time to visit the birds before that."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "ممتاز، وبعدها نستريح قرب البحيرة ونشرب عصيرًا باردًا.",
+    "en": "Perfect, and after that we'll rest by the lake and drink some cold juice."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ما حيوانك المفضل في حديقة الحيوان؟ ولماذا؟",
+    "en": "What is your favorite animal at the zoo? Why?"
+   },
+   {
+    "ar": "كيف يمكن لحدائق الحيوان حماية الحيوانات المهددة؟",
+    "en": "How can zoos protect endangered animals?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0164",
+  "title_ar": "جولة في السوق الشعبي",
+  "title_en": "A Walk Through the Local Market",
+  "register": "informal",
+  "level": "A2",
+  "topic_tags": [
+   "market",
+   "shopping",
+   "city"
+  ],
+  "setting_ar": "بين أكشاك السوق الشعبي",
+  "setting_en": "Among the stalls of the local market",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "زبون",
+    "role_en": "Customer"
+   },
+   {
+    "id": "B",
+    "role_ar": "بائع خضار",
+    "role_en": "Vegetable seller"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "صباح الخير! رائحة الخبز الطازج تملأ المكان. هل خبز الكشك المجاور من فرن اليوم؟",
+    "en": "Good morning! The smell of fresh bread fills the place. Is the bread at the next stall from today's oven?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعم، خرج قبل ساعة واحدة. هل تريد خضارًا طازجًا أيضًا؟",
+    "en": "Yes, it came out an hour ago. Would you like some fresh vegetables too?"
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "بالتأكيد. هل الطماطم اليوم من مزارع قريبة؟",
+    "en": "Certainly. Are today's tomatoes from nearby farms?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "نعم، وصلت فجر اليوم، والخيار والفلفل طازجان أيضًا.",
+    "en": "Yes, they arrived at dawn today, and the cucumbers and peppers are fresh too."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "أعطني كيلو طماطم ونصف كيلو خيار، من فضلك.",
+    "en": "Give me a kilo of tomatoes and half a kilo of cucumbers, please."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "حاضر. هل تريد بعض النعناع مجانًا مع الطلب؟",
+    "en": "Sure. Would you like some mint free with your order?"
+   },
+   {
+    "n": 7,
+    "speaker": "A",
+    "ar": "شكرًا، هذا لطف منك. السوق اليوم مزدحم أكثر من المعتاد، أليس كذلك؟",
+    "en": "Thank you, that's kind of you. The market is busier than usual today, isn't it?"
+   },
+   {
+    "n": 8,
+    "speaker": "B",
+    "ar": "نعم، لأن الغد عطلة، والجميع يشتري حاجات الأسبوع.",
+    "en": "Yes, because tomorrow is a holiday and everyone is buying the week's supplies."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ما الذي تحب شراءه من السوق الشعبي؟",
+    "en": "What do you like to buy from the local market?"
+   },
+   {
+    "ar": "كيف تقارن السوق الشعبي بالمتجر الكبير؟",
+    "en": "How does the local market compare with a big store?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0165",
+  "title_ar": "السؤال عن أقرب صيدلية",
+  "title_en": "Asking for the Nearest Pharmacy",
+  "register": "formal",
+  "level": "A2",
+  "topic_tags": [
+   "pharmacy",
+   "city",
+   "directions"
+  ],
+  "setting_ar": "رصيف شارع تجاري",
+  "setting_en": "On the sidewalk of a shopping street",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "عابر سبيل",
+    "role_en": "Passerby"
+   },
+   {
+    "id": "B",
+    "role_ar": "صاحب متجر",
+    "role_en": "Shop owner"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "عفوًا، هل تعرف أين تقع أقرب صيدلية من هنا؟",
+    "en": "Excuse me, do you know where the nearest pharmacy is from here?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعم، في نهاية الشارع على اليسار، بجانب المكتبة.",
+    "en": "Yes, at the end of the street on the left, next to the library."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "وهل هي مفتوحة الآن في هذا الوقت؟",
+    "en": "Is it open now at this hour?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "نعم، تعمل حتى منتصف الليل، وفيها صيدلي مناوب دائمًا.",
+    "en": "Yes, it's open until midnight, and there's always a pharmacist on duty."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "شكرًا جزيلًا. هل المسافة بعيدة مشيًا؟",
+    "en": "Thank you very much. Is it far to walk?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "لا، خمس دقائق فقط، وسترى لافتتها الخضراء بوضوح.",
+    "en": "No, just five minutes, and you'll clearly see its green sign."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كيف تجد صيدلية مفتوحة ليلًا في مدينتك؟",
+    "en": "How do you find a pharmacy open at night in your city?"
+   },
+   {
+    "ar": "ما الأشياء الأساسية التي تحتفظ بها في خزانة الإسعافات؟",
+    "en": "What basic items do you keep in a first-aid cabinet?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0166",
+  "title_ar": "عبور الشارع بأمان",
+  "title_en": "Crossing the Street Safely",
+  "register": "neutral",
+  "level": "A1",
+  "topic_tags": [
+   "safety",
+   "street",
+   "walking"
+  ],
+  "setting_ar": "عند ممر مشاة قرب مدرسة",
+  "setting_en": "At a pedestrian crossing near a school",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "معلم",
+    "role_en": "Teacher"
+   },
+   {
+    "id": "B",
+    "role_ar": "طالب",
+    "role_en": "Student"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "قف هنا أولًا، وانظر إلى اليسار ثم إلى اليمين.",
+    "en": "Stop here first, and look left, then right."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "لماذا ننظر في الاتجاهين قبل العبور؟",
+    "en": "Why do we look both ways before crossing?"
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "لأن السيارات قد تأتي من أي جهة، حتى في الشوارع الهادئة.",
+    "en": "Because cars can come from either side, even on quiet streets."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "الإشارة خضراء للمشاة الآن. هل نعبر؟",
+    "en": "The pedestrian light is green now. Shall we cross?"
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "نعم، لكن امشِ بهدوء ولا تركض، وابقَ داخل الخطوط البيضاء.",
+    "en": "Yes, but walk calmly, don't run, and stay inside the white lines."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "وصلنا. سأستخدم ممر المشاة دائمًا من اليوم.",
+    "en": "We're across. I'll always use the pedestrian crossing from now on."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تستخدم ممر المشاة دائمًا؟",
+    "en": "Do you always use the pedestrian crossing?"
+   },
+   {
+    "ar": "ما قواعد السلامة الأخرى عند المشي في الشارع؟",
+    "en": "What other safety rules are there when walking in the street?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0167",
+  "title_ar": "إشارة مرور معطلة",
+  "title_en": "A Broken Traffic Light",
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "traffic",
+   "city",
+   "safety"
+  ],
+  "setting_ar": "تقاطع مزدحم في وسط المدينة",
+  "setting_en": "At a busy intersection in the city center",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "سائقة",
+    "role_en": "Driver"
+   },
+   {
+    "id": "B",
+    "role_ar": "شرطي مرور",
+    "role_en": "Traffic officer"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "عفوًا، إشارة المرور في هذا التقاطع لا تعمل منذ الصباح.",
+    "en": "Excuse me, the traffic light at this intersection hasn't worked since morning."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعم، أبلغنا فريق الصيانة، وأنا أنظم الحركة يدويًا حتى يصل.",
+    "en": "Yes, we've notified the maintenance team, and I'm directing traffic by hand until they arrive."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل تنصحني بسلوك طريق بديل لتجنب الازدحام؟",
+    "en": "Do you advise me to take an alternative route to avoid the congestion?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "إذا كنت متجهة إلى الجامعة، فالشارع الجانبي أسرع الآن بكثير.",
+    "en": "If you're heading to the university, the side street is much faster right now."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "وماذا يفعل السائقون عند تقاطع بلا إشارة؟",
+    "en": "What should drivers do at an intersection with no signal?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "يخففون السرعة، ويعطون الأولوية لمن وصل أولًا، ويتواصلون بالإشارة اليدوية عند الحاجة.",
+    "en": "They slow down, give priority to whoever arrived first, and use hand signals when needed."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كيف تتصرف عندما ترى إشارة مرور معطلة؟",
+    "en": "How do you act when you see a broken traffic light?"
+   },
+   {
+    "ar": "ما أسباب الازدحام في مدينتك برأيك؟",
+    "en": "What do you think causes congestion in your city?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0168",
+  "title_ar": "تنظيف رصيف الحي",
+  "title_en": "Cleaning the Neighborhood Sidewalk",
+  "register": "informal",
+  "level": "A2",
+  "topic_tags": [
+   "neighborhood",
+   "cleaning",
+   "community"
+  ],
+  "setting_ar": "رصيف حي سكني صباح السبت",
+  "setting_en": "On a residential sidewalk on Saturday morning",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "جار",
+    "role_en": "Neighbor"
+   },
+   {
+    "id": "B",
+    "role_ar": "جارة",
+    "role_en": "Neighbor"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "صباح الخير! هل تنضمين إلينا لتنظيف رصيف الحي اليوم؟",
+    "en": "Good morning! Will you join us to clean the neighborhood sidewalk today?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "بكل سرور. أحضرت أكياسًا وقفازات تكفي الجميع.",
+    "en": "With pleasure. I brought bags and gloves for everyone."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "رائع. سنبدأ من عند الحديقة الصغيرة ونتجه نحو المخبز.",
+    "en": "Great. We'll start by the small park and head toward the bakery."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "هل نزرع بعض الزهور في الأحواض الفارغة أيضًا؟",
+    "en": "Shall we plant some flowers in the empty planters too?"
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "فكرة جميلة، وقد تبرع المشتل القريب بعشر شتلات.",
+    "en": "Lovely idea, and the nearby nursery donated ten seedlings."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "بعد ساعة سيبدو الرصيف مختلفًا تمامًا، وسنحتفل بعصير الليمون.",
+    "en": "In an hour the sidewalk will look completely different, and we'll celebrate with lemonade."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل شاركت يومًا في نشاط لخدمة حيك؟",
+    "en": "Have you ever taken part in an activity to serve your neighborhood?"
+   },
+   {
+    "ar": "كيف نحافظ على نظافة الأرصفة طوال العام؟",
+    "en": "How can we keep sidewalks clean all year round?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0169",
+  "title_ar": "زراعة شجرة في فناء المدرسة",
+  "title_en": "Planting a Tree in the Schoolyard",
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "school",
+   "tree",
+   "environment"
+  ],
+  "setting_ar": "فناء مدرسة في يوم مشمس",
+  "setting_en": "In a schoolyard on a sunny day",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "معلمة علوم",
+    "role_en": "Science teacher"
+   },
+   {
+    "id": "B",
+    "role_ar": "طالبة",
+    "role_en": "Student"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "اليوم سنزرع شجرة زيتون صغيرة في ركن الفناء. هل أنت مستعدة؟",
+    "en": "Today we'll plant a small olive tree in the corner of the yard. Are you ready?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعم! حفرت الحفرة مع زميلاتي، لكن كم يجب أن يكون عمقها؟",
+    "en": "Yes! I dug the hole with my classmates, but how deep should it be?"
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "أعمق من كرة الجذور بقليل، حتى تستقر الشجرة بثبات.",
+    "en": "A little deeper than the root ball, so the tree sits firmly."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "هل نضيف سمادًا طبيعيًا قبل وضع الشتلة؟",
+    "en": "Shall we add natural compost before placing the seedling?"
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "نعم، طبقة خفيفة، ثم نردم التراب ونسقيها جيدًا.",
+    "en": "Yes, a light layer, then we fill in the soil and water it well."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "سأكتب اسم صفنا على لوحة صغيرة بجانبها ونراقب نموها كل شهر.",
+    "en": "I'll write our class name on a small sign beside it, and we'll watch it grow every month."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ما الشجرة التي تحب زراعتها في مدرستك أو حديقتك؟",
+    "en": "What tree would you like to plant at your school or in your garden?"
+   },
+   {
+    "ar": "كيف تعتني بشجرة صغيرة في أسابيعها الأولى؟",
+    "en": "How do you care for a young tree in its first weeks?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0170",
+  "title_ar": "إطعام قطط الحي",
+  "title_en": "Feeding Neighborhood Cats",
+  "register": "informal",
+  "level": "A2",
+  "topic_tags": [
+   "animals",
+   "cats",
+   "neighborhood"
+  ],
+  "setting_ar": "زقاق هادئ قرب حديقة صغيرة",
+  "setting_en": "In a quiet alley near a small park",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "جار",
+    "role_en": "Neighbor"
+   },
+   {
+    "id": "B",
+    "role_ar": "جارة",
+    "role_en": "Neighbor"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "أراك تحملين علبة طعام كل مساء. هل تطعمين قطط الحي؟",
+    "en": "I see you carrying a food box every evening. Do you feed the neighborhood cats?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعم، هناك خمس قطط تعيش قرب الحديقة، وأطعمها في مكان ثابت.",
+    "en": "Yes, there are five cats living near the park, and I feed them in a fixed spot."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل تتركين لهن الماء أيضًا؟",
+    "en": "Do you leave water for them too?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "بالتأكيد، وعاء نظيف أبدل ماءه كل يوم.",
+    "en": "Of course, a clean bowl whose water I change every day."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "أود المساعدة. ما الطعام المناسب لهن؟",
+    "en": "I'd like to help. What food is suitable for them?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "طعام قطط جاف أو رطب من المتجر، وتجنب بقايا الطعام المتبلة.",
+    "en": "Dry or wet cat food from the store, and avoid seasoned food scraps."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تحب القطط؟ وهل ربيت واحدة من قبل؟",
+    "en": "Do you like cats? Have you ever kept one?"
+   },
+   {
+    "ar": "كيف يمكن للحي مساعدة الحيوانات الضالة بأمان؟",
+    "en": "How can a neighborhood help stray animals safely?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0171",
+  "title_ar": "شرب الماء أثناء المشي",
+  "title_en": "Drinking Water While Walking",
+  "register": "neutral",
+  "level": "A1",
+  "topic_tags": [
+   "health",
+   "walking",
+   "water"
+  ],
+  "setting_ar": "مسار مشي في حديقة عامة",
+  "setting_en": "On a walking path in a public park",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "صديق",
+    "role_en": "Friend"
+   },
+   {
+    "id": "B",
+    "role_ar": "صديق آخر",
+    "role_en": "Another friend"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "الجو حار اليوم. هل أحضرت ماء معك؟",
+    "en": "It's hot today. Did you bring water with you?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعم، زجاجة كبيرة في حقيبتي. هل تريد بعض الماء؟",
+    "en": "Yes, a big bottle in my bag. Would you like some water?"
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "شكرًا، شربت قبل قليل. كم نمشي اليوم؟",
+    "en": "Thanks, I drank a little while ago. How far are we walking today?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "ثلاثة كيلومترات، وسنستريح عند المقعد تحت الشجرة.",
+    "en": "Three kilometers, and we'll rest at the bench under the tree."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "أشعر بالعطش بسرعة في الشمس، لذا أشرب رشفات صغيرة كل حين.",
+    "en": "I get thirsty quickly in the sun, so I take small sips now and then."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "هذه عادة جيدة، خصوصًا قبل أن يشتد العطش.",
+    "en": "That's a good habit, especially before thirst gets strong."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كم كوب ماء تشرب في اليوم عادة؟",
+    "en": "How many glasses of water do you usually drink a day?"
+   },
+   {
+    "ar": "هل تحمل زجاجة ماء عندما تخرج للمشي؟",
+    "en": "Do you carry a water bottle when you go out walking?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0172",
+  "title_ar": "اختيار حذاء مريح للمشي",
+  "title_en": "Choosing Comfortable Walking Shoes",
+  "register": "informal",
+  "level": "A2",
+  "topic_tags": [
+   "shopping",
+   "shoes",
+   "walking"
+  ],
+  "setting_ar": "متجر أحذية رياضية",
+  "setting_en": "In a sports shoe store",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "زبونة",
+    "role_en": "Customer"
+   },
+   {
+    "id": "B",
+    "role_ar": "بائع",
+    "role_en": "Salesperson"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "أمشي ساعة كل يوم، وأبحث عن حذاء مريح وخفيف.",
+    "en": "I walk an hour every day, and I'm looking for comfortable, light shoes."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "جرّبي هذا الطراز؛ نعله مرن ويدعم قوس القدم جيدًا.",
+    "en": "Try this model; its sole is flexible and supports the arch well."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "يبدو مريحًا، لكن هل المقاس أكبر قليلًا من قدمي؟",
+    "en": "They feel comfortable, but is the size a little big for my foot?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "هناك مساحة صغيرة أمام الأصابع، وهذا مفيد في المشي الطويل.",
+    "en": "There's a small space in front of the toes, which helps on long walks."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "هل يتحمل الحذاء المشي على الطرق الحجرية؟",
+    "en": "Can these shoes handle walking on stone paths?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "نعم، النعل الخارجي متين، ومع ذلك يبقى خفيف الوزن.",
+    "en": "Yes, the outer sole is durable, yet the shoes stay lightweight."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ما الذي تبحث عنه أولًا عند شراء حذاء مشي؟",
+    "en": "What do you look for first when buying walking shoes?"
+   },
+   {
+    "ar": "كم ساعة تمشي في الأسبوع عادة؟",
+    "en": "How many hours do you usually walk each week?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0173",
+  "title_ar": "تمارين توازن خفيفة",
+  "title_en": "Gentle Balance Exercises",
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "exercise",
+   "balance",
+   "health"
+  ],
+  "setting_ar": "قاعة رياضية صغيرة في مركز الحي",
+  "setting_en": "In a small gym at the neighborhood center",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "مدربة رياضة",
+    "role_en": "Fitness trainer"
+   },
+   {
+    "id": "B",
+    "role_ar": "مشارك",
+    "role_en": "Participant"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "اليوم نمارس تمارين توازن خفيفة تناسب جميع المستويات. هل جربتها من قبل؟",
+    "en": "Today we'll do gentle balance exercises suitable for all levels. Have you tried them before?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "مرة واحدة، ووجدت الوقوف على قدم واحدة صعبًا في البداية.",
+    "en": "Once, and I found standing on one leg hard at first."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "طبيعي جدًا. ابدأ قرب كرسي ثابت وامسك ظهره عند الحاجة.",
+    "en": "That's very normal. Start near a sturdy chair and hold its back if needed."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "كم ثانية أبقى على كل قدم؟ وهل تساعد هذه التمارين في المشي اليومي أيضًا؟",
+    "en": "How many seconds should I stay on each foot? And do these exercises help with everyday walking too?"
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "ابدأ بعشر ثوانٍ وزد الوقت تدريجيًا؛ فهي تساعد كثيرًا من الناس على الشعور بثبات أكبر، خصوصاً على الأرض غير المستوية.",
+    "en": "Start with ten seconds and increase gradually; they help many people feel steadier, especially on uneven ground."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "سأتدرب عليها في البيت ثلاث مرات أسبوعيًا بجانب طاولة ثابتة.",
+    "en": "I'll practice them at home three times a week beside a sturdy table."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تمارس تمارين توازن في حياتك اليومية؟",
+    "en": "Do you practice balance exercises in your daily life?"
+   },
+   {
+    "ar": "ما الرياضة الخفيفة التي تستمتع بها أكثر؟",
+    "en": "What gentle sport do you enjoy most?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0174",
+  "title_ar": "ألم خفيف في الكتف",
+  "title_en": "Mild Shoulder Pain",
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "health",
+   "shoulder",
+   "clinic"
+  ],
+  "setting_ar": "عيادة طب عام",
+  "setting_en": "At a general practice clinic",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "مريض",
+    "role_en": "Patient"
+   },
+   {
+    "id": "B",
+    "role_ar": "طبيب عام",
+    "role_en": "General practitioner"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "منذ يومين أشعر بألم خفيف في كتفي الأيمن عند رفع ذراعي.",
+    "en": "For two days I've felt mild pain in my right shoulder when raising my arm."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "هل حدث الألم بعد جهد معين أو حمل شيء ثقيل؟",
+    "en": "Did the pain start after a particular effort or lifting something heavy?"
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "حملت صناديق كتب يوم السبت، وبدأ الألم في المساء.",
+    "en": "I carried boxes of books on Saturday, and the pain began in the evening."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "سأفحص حركة الكتف بلطف، وأخبرني إن شعرت بألم حاد.",
+    "en": "I'll gently check your shoulder's movement; tell me if you feel sharp pain."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "الحركة ممكنة، لكن الألم يزيد عند الرفع فوق الرأس. ماذا تنصحني عمومًا؟",
+    "en": "Movement is possible, but the pain increases when lifting above my head. What do you generally advise?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "عمومًا يُنصح بالراحة النسبية وتجنب الحمل الثقيل مؤقتًا، وإذا استمر الألم أو اشتد فراجع مختصًا لفحص أدق.",
+    "en": "Generally, relative rest and temporarily avoiding heavy lifting are advised, and if the pain continues or worsens, see a specialist for a closer examination."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ماذا تفعل عادة عندما تشعر بألم خفيف بعد جهد؟",
+    "en": "What do you usually do when you feel mild pain after exertion?"
+   },
+   {
+    "ar": "متى ترى أن مراجعة الطبيب تصبح ضرورية؟",
+    "en": "When do you think seeing a doctor becomes necessary?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0175",
+  "title_ar": "قياس ضغط الدم",
+  "title_en": "Measuring Blood Pressure",
+  "register": "formal",
+  "level": "B1",
+  "topic_tags": [
+   "health",
+   "blood pressure",
+   "clinic"
+  ],
+  "setting_ar": "غرفة قياس في مركز صحي",
+  "setting_en": "In a measurement room at a health center",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "زائرة",
+    "role_en": "Visitor"
+   },
+   {
+    "id": "B",
+    "role_ar": "ممرضة",
+    "role_en": "Nurse"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "صباح الخير، جئت لقياس ضغط الدم ضمن فحصي الدوري.",
+    "en": "Good morning, I came to have my blood pressure measured as part of my regular checkup."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "أهلًا بك. اجلسي وارتاحي خمس دقائق قبل القياس لنتيجة أدق.",
+    "en": "Welcome. Sit and rest for five minutes before the measurement for a more accurate result."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل يؤثر شرب القهوة قبل القياس في القراءة؟",
+    "en": "Does drinking coffee before the measurement affect the reading?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "قد يؤثر مؤقتًا عند بعض الناس، لذلك نفضل القياس في ظروف هادئة ومتشابهة كل مرة.",
+    "en": "It can affect it temporarily in some people, so we prefer measuring in calm, similar conditions each time."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "وماذا تعني الأرقام التي تظهر على الجهاز؟",
+    "en": "What do the numbers on the device mean?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "الرقم الأعلى والأدنى يصفان ضغط الدم في حالتين مختلفتين، ويفسرهما المختص ضمن حالتك العامة وتاريخك الصحي.",
+    "en": "The upper and lower numbers describe blood pressure in two different states, and a specialist interprets them within your overall condition and health history."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تقيس ضغط دمك بانتظام؟",
+    "en": "Do you measure your blood pressure regularly?"
+   },
+   {
+    "ar": "ما العادات اليومية التي تدعم صحة القلب عمومًا؟",
+    "en": "What daily habits generally support heart health?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0176",
+  "title_ar": "نظافة الأسنان اليومية",
+  "title_en": "Daily Tooth Care",
+  "register": "neutral",
+  "level": "A1",
+  "topic_tags": [
+   "health",
+   "teeth",
+   "habits"
+  ],
+  "setting_ar": "حمام منزل في الصباح",
+  "setting_en": "In a home bathroom in the morning",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "أب",
+    "role_en": "Father"
+   },
+   {
+    "id": "B",
+    "role_ar": "ابن",
+    "role_en": "Son"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "هل فرشت أسنانك قبل المدرسة؟",
+    "en": "Did you brush your teeth before school?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعم، دقيقتين كاملتين كما علمتني.",
+    "en": "Yes, for two full minutes, just as you taught me."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "أحسنت. ومتى تفرشها مرة أخرى؟",
+    "en": "Well done. And when will you brush them again?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "قبل النوم، وبعدها لا آكل شيئًا حلوًا.",
+    "en": "Before bed, and after that I won't eat anything sweet."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "وماذا عن خيط الأسنان؟",
+    "en": "What about dental floss?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "أستخدمه في المساء بين الأسنان الخلفية بلطف.",
+    "en": "I use it in the evening between my back teeth, gently."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كم مرة تفرش أسنانك في اليوم؟",
+    "en": "How many times a day do you brush your teeth?"
+   },
+   {
+    "ar": "هل تستخدم خيط الأسنان بانتظام؟",
+    "en": "Do you use dental floss regularly?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0177",
+  "title_ar": "ارتداء قبعة في الشمس",
+  "title_en": "Wearing a Hat in the Sun",
+  "register": "neutral",
+  "level": "A1",
+  "topic_tags": [
+   "sun",
+   "hat",
+   "walking"
+  ],
+  "setting_ar": "مدخل حديقة في يوم مشمس",
+  "setting_en": "At a park entrance on a sunny day",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "صديقة",
+    "role_en": "Friend"
+   },
+   {
+    "id": "B",
+    "role_ar": "صديقة أخرى",
+    "role_en": "Another friend"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "الشمس قوية اليوم. هل أحضرت قبعتك؟",
+    "en": "The sun is strong today. Did you bring your hat?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعم، قبعة واسعة تحمي وجهي ورقبتي.",
+    "en": "Yes, a wide hat that protects my face and neck."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "أنا نسيت قبعتي في البيت. هل يوجد متجر قريب؟",
+    "en": "I forgot my hat at home. Is there a shop nearby?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "نعم، كشك صغير عند البوابة يبيع قبعات خفيفة.",
+    "en": "Yes, a small kiosk at the gate sells light hats."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "سأشتري واحدة زرقاء، ثم نمشي في ظل الأشجار.",
+    "en": "I'll buy a blue one, then we'll walk in the shade of the trees."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "فكرة ممتازة، وسنشرب الماء أيضًا كل فترة.",
+    "en": "Excellent idea, and we'll drink water regularly too."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل ترتدي قبعة في الأيام المشمسة؟",
+    "en": "Do you wear a hat on sunny days?"
+   },
+   {
+    "ar": "ما لون القبعة الذي تفضله في الصيف؟",
+    "en": "What hat color do you prefer in summer?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0178",
+  "title_ar": "روتين صباحي نشيط",
+  "title_en": "An Energetic Morning Routine",
+  "register": "informal",
+  "level": "A2",
+  "topic_tags": [
+   "routine",
+   "morning",
+   "habits"
+  ],
+  "setting_ar": "مطبخ منزل في الصباح الباكر",
+  "setting_en": "In a home kitchen early in the morning",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "زوج",
+    "role_en": "Husband"
+   },
+   {
+    "id": "B",
+    "role_ar": "زوجة",
+    "role_en": "Wife"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "استيقظت اليوم قبل المنبه بنصف ساعة. ما سر نشاطك؟",
+    "en": "You woke up half an hour before the alarm today. What's the secret of your energy?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نمت مبكرًا البارحة، وفتحت النافذة فور استيقاظي.",
+    "en": "I slept early last night and opened the window as soon as I woke up."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل تمارسين الرياضة قبل الفطور أم بعده؟",
+    "en": "Do you exercise before breakfast or after it?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "تمدد خفيف قبل الفطور، ومشي قصير بعده حول الحي.",
+    "en": "Light stretching before breakfast, and a short walk around the neighborhood after it."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "وماذا تأكلين عادة في الصباح؟",
+    "en": "What do you usually eat in the morning?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "بيض وخبز أسمر وفاكهة، وكوب ماء كبير أولًا.",
+    "en": "Eggs, brown bread, and fruit, with a big glass of water first."
+   },
+   {
+    "n": 7,
+    "speaker": "A",
+    "ar": "سأجرب روتينك غدًا. هل توقظني في السادسة؟",
+    "en": "I'll try your routine tomorrow. Will you wake me at six?"
+   },
+   {
+    "n": 8,
+    "speaker": "B",
+    "ar": "بكل سرور، وسنحضر الفطور معًا على مهل.",
+    "en": "With pleasure, and we'll prepare breakfast together without rushing."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كيف يبدو روتينك الصباحي المثالي؟",
+    "en": "What does your ideal morning routine look like?"
+   },
+   {
+    "ar": "ما أصعب جزء في الاستيقاظ المبكر بالنسبة إليك؟",
+    "en": "What is the hardest part of waking up early for you?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0179",
+  "title_ar": "قيلولة قصيرة بعد الظهر",
+  "title_en": "A Short Afternoon Nap",
+  "register": "informal",
+  "level": "A1",
+  "topic_tags": [
+   "sleep",
+   "rest",
+   "routine"
+  ],
+  "setting_ar": "غرفة معيشة هادئة بعد الغداء",
+  "setting_en": "In a quiet living room after lunch",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "أخت",
+    "role_en": "Sister"
+   },
+   {
+    "id": "B",
+    "role_ar": "أخ",
+    "role_en": "Brother"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "أشعر بالنعاس بعد الغداء. هل آخذ قيلولة قصيرة؟",
+    "en": "I feel sleepy after lunch. Shall I take a short nap?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعم، عشرون دقيقة تكفي لتشعري بالنشاط.",
+    "en": "Yes, twenty minutes is enough to feel refreshed."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "سأضبط المنبه حتى لا أنام طويلًا.",
+    "en": "I'll set the alarm so I don't sleep too long."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "فكرة جيدة، فالنوم الطويل نهارًا قد يصعب نوم الليل.",
+    "en": "Good idea, because long daytime sleep can make night sleep harder."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "هل توقظني إن لم أسمع المنبه؟",
+    "en": "Will you wake me if I don't hear the alarm?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "بالتأكيد، وسأحضر لك كوب ماء عند استيقاظك.",
+    "en": "Of course, and I'll bring you a glass of water when you wake up."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تأخذ قيلولة بعد الظهر عادة؟",
+    "en": "Do you usually take an afternoon nap?"
+   },
+   {
+    "ar": "كم دقيقة تراها مثالية للقيلولة؟",
+    "en": "How many minutes do you think is ideal for a nap?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0180",
+  "title_ar": "تحضير حقيبة رياضية",
+  "title_en": "Packing a Gym Bag",
+  "register": "informal",
+  "level": "A1",
+  "topic_tags": [
+   "sport",
+   "gym",
+   "routine"
+  ],
+  "setting_ar": "غرفة نوم قبل الذهاب إلى النادي",
+  "setting_en": "In a bedroom before going to the gym",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "صديق",
+    "role_en": "Friend"
+   },
+   {
+    "id": "B",
+    "role_ar": "صديق آخر",
+    "role_en": "Another friend"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "هل حقيبتك الرياضية جاهزة؟ سنخرج بعد عشر دقائق.",
+    "en": "Is your gym bag ready? We're leaving in ten minutes."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "تقريبًا. وضعت الحذاء والمنشفة وزجاجة الماء.",
+    "en": "Almost. I packed my shoes, towel, and water bottle."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "لا تنسَ قفل الخزانة وبطاقة النادي.",
+    "en": "Don't forget your locker lock and gym card."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "شكرًا للتذكير! وهل آخذ قميصًا إضافيًا؟",
+    "en": "Thanks for the reminder! Shall I take an extra shirt?"
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "نعم، ستحتاجه بعد التمرين بالتأكيد.",
+    "en": "Yes, you'll definitely need it after the workout."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "الآن الحقيبة جاهزة. هيا بنا قبل أن يزدحم النادي.",
+    "en": "Now the bag is ready. Let's go before the gym gets crowded."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ماذا تضع دائمًا في حقيبتك الرياضية؟",
+    "en": "What do you always put in your gym bag?"
+   },
+   {
+    "ar": "كم مرة تذهب إلى النادي في الأسبوع؟",
+    "en": "How many times a week do you go to the gym?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ }
+]

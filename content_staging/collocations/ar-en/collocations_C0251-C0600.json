@@ -1,0 +1,7763 @@
+{
+ "agent": "muse-agent4",
+ "collocations": [
+  {
+   "alternatives": [
+    {
+     "en": "meet the due date",
+     "note_ar": "يستخدم في سياق مواعيد التسليم المحددة."
+    }
+   ],
+   "collocation_en": "meet a deadline",
+   "equivalent_ar": "إنجاز العمل في الموعد النهائي",
+   "example_ar": "يجب أن ننجز هذا التقرير في الموعد النهائي.",
+   "example_en": "We must meet the deadline for this report.",
+   "id": "C0251",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "miss the due date",
+     "note_ar": "يستخدم عند تجاوز تاريخ التسليم المطلوب."
+    }
+   ],
+   "collocation_en": "miss a deadline",
+   "equivalent_ar": "تفويت الموعد النهائي",
+   "example_ar": "إذا فاتنا الموعد النهائي، فقد يلغي العميل الطلب.",
+   "example_en": "If we miss the deadline, the client may cancel the order.",
+   "id": "C0252",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "set a target",
+     "note_ar": "يركز على رقم أو نتيجة محددة."
+    }
+   ],
+   "collocation_en": "set a goal",
+   "equivalent_ar": "تحديد هدف",
+   "example_ar": "حدد فريقنا هدف إتمام المشروع هذا الشهر.",
+   "example_en": "Our team set a goal to finish the project this month.",
+   "id": "C0253",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "reach a goal",
+     "note_ar": "شائع عند الوصول إلى النتيجة المطلوبة."
+    }
+   ],
+   "collocation_en": "achieve a goal",
+   "equivalent_ar": "تحقيق هدف",
+   "example_ar": "عملت بجد لتحقيق هدفها.",
+   "example_en": "She worked hard to achieve her goal.",
+   "id": "C0254",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "take a decision",
+     "note_ar": "شائع في الإنجليزية البريطانية."
+    }
+   ],
+   "collocation_en": "make a decision",
+   "equivalent_ar": "اتخاذ قرار",
+   "example_ar": "نحتاج إلى اتخاذ قرار اليوم.",
+   "example_en": "We need to make a decision today.",
+   "id": "C0255",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "accept responsibility",
+     "note_ar": "يفيد الاعتراف بالمسؤولية وقبولها."
+    }
+   ],
+   "collocation_en": "take responsibility",
+   "equivalent_ar": "تحمل المسؤولية",
+   "example_ar": "تحمل مسؤولية الخطأ.",
+   "example_en": "He took responsibility for the mistake.",
+   "id": "C0256",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "conduct business",
+     "note_ar": "أكثر رسمية من التعبير الأصلي."
+    }
+   ],
+   "collocation_en": "do business",
+   "equivalent_ar": "ممارسة الأعمال والتعامل التجاري",
+   "example_ar": "تتعامل شركتنا في مجال الأعمال مع شركاء في ثلاث دول.",
+   "example_en": "Our company does business with partners in three countries.",
+   "id": "C0257",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "manage a company",
+     "note_ar": "يركز على الإدارة اليومية للشركة."
+    }
+   ],
+   "collocation_en": "run a company",
+   "equivalent_ar": "إدارة شركة",
+   "example_ar": "تدير شركة صغيرة يعمل فيها عشرة موظفين.",
+   "example_en": "She runs a small company with ten employees.",
+   "id": "C0258",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "release a product",
+     "note_ar": "يستخدم عند طرح المنتج في السوق."
+    }
+   ],
+   "collocation_en": "launch a product",
+   "equivalent_ar": "إطلاق منتج",
+   "example_ar": "ستطلق الشركة المنتج الجديد الأسبوع المقبل.",
+   "example_en": "The company will launch a new product next week.",
+   "id": "C0259",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "sign an agreement",
+     "note_ar": "أعم من العقد الرسمي."
+    }
+   ],
+   "collocation_en": "sign a contract",
+   "equivalent_ar": "توقيع عقد",
+   "example_ar": "وقعوا عقد التعاون مع المورد الجديد.",
+   "example_en": "They signed a contract with a new supplier.",
+   "id": "C0260",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "formal",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "come to an agreement",
+     "note_ar": "تعبير شائع بالمعنى نفسه."
+    }
+   ],
+   "collocation_en": "reach an agreement",
+   "equivalent_ar": "التوصل إلى اتفاق",
+   "example_ar": "توصل الطرفان إلى اتفاق بعد محادثات طويلة.",
+   "example_en": "Both sides reached an agreement after long talks.",
+   "id": "C0261",
+   "level": "B2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "formal",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "have a meeting",
+     "note_ar": "أكثر شيوعاً في الكلام اليومي."
+    }
+   ],
+   "collocation_en": "hold a meeting",
+   "equivalent_ar": "عقد اجتماع",
+   "example_ar": "نعقد اجتماع الفريق صباح كل يوم اثنين.",
+   "example_en": "We hold a meeting every Monday morning.",
+   "id": "C0262",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "join a meeting",
+     "note_ar": "يستخدم عند الانضمام إلى اجتماع عبر الإنترنت."
+    }
+   ],
+   "collocation_en": "attend a meeting",
+   "equivalent_ar": "حضور اجتماع",
+   "example_ar": "حضر جميع المديرين الاجتماع.",
+   "example_en": "All managers attended the meeting.",
+   "id": "C0263",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "make a presentation",
+     "note_ar": "شائع أيضاً بالمعنى نفسه."
+    }
+   ],
+   "collocation_en": "give a presentation",
+   "equivalent_ar": "تقديم عرض تقديمي",
+   "example_ar": "قدمت العرض التقديمي الخاص بالخطة الجديدة.",
+   "example_en": "She gave a presentation about the new plan.",
+   "id": "C0264",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "write an email",
+     "note_ar": "يركز على كتابة الرسالة لا إرسالها."
+    }
+   ],
+   "collocation_en": "send an email",
+   "equivalent_ar": "إرسال بريد إلكتروني",
+   "example_ar": "أرسلت البريد الإلكتروني إلى العميل هذا الصباح.",
+   "example_en": "I sent an email to the customer this morning.",
+   "id": "C0265",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "respond to an email",
+     "note_ar": "أكثر رسمية من التعبير الأصلي."
+    }
+   ],
+   "collocation_en": "reply to an email",
+   "equivalent_ar": "الرد على بريد إلكتروني",
+   "example_ar": "يرجى الرد على بريدي الإلكتروني قبل الظهر.",
+   "example_en": "Please reply to my email before noon.",
+   "id": "C0266",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "apply for a position",
+     "note_ar": "بديل صحيح مع اختلاف بسيط في الرسمية أو السياق."
+    }
+   ],
+   "collocation_en": "apply for a job",
+   "equivalent_ar": "التقدم لوظيفة",
+   "example_ar": "تقدم لوظيفة في شركة كبيرة.",
+   "example_en": "He applied for a job at a large company.",
+   "id": "C0267",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "find a job",
+     "note_ar": "يركز على العثور على وظيفة مناسبة."
+    }
+   ],
+   "collocation_en": "get a job",
+   "equivalent_ar": "الحصول على وظيفة",
+   "example_ar": "حصلت على وظيفة بعد إنهاء الجامعة.",
+   "example_en": "She got a job after finishing university.",
+   "id": "C0268",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "do overtime",
+     "note_ar": "شائع في الإنجليزية البريطانية."
+    }
+   ],
+   "collocation_en": "work overtime",
+   "equivalent_ar": "العمل ساعات إضافية",
+   "example_ar": "عملنا ساعات إضافية لإنهاء الطلب.",
+   "example_en": "We worked overtime to finish the order.",
+   "id": "C0269",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "have a day off",
+     "note_ar": "يفيد قضاء يوم الإجازة."
+    }
+   ],
+   "collocation_en": "take a day off",
+   "equivalent_ar": "أخذ يوم إجازة",
+   "example_ar": "سآخذ يوم إجازة يوم الجمعة المقبل.",
+   "example_en": "I will take a day off next Friday.",
+   "id": "C0270",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "receive a salary",
+     "note_ar": "يركز على استلام الراتب."
+    }
+   ],
+   "collocation_en": "earn a salary",
+   "equivalent_ar": "تقاضي راتب",
+   "example_ar": "يتقاضى المعلمون رواتبهم كل شهر.",
+   "example_en": "Teachers earn a salary every month.",
+   "id": "C0271",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "be promoted",
+     "note_ar": "يستخدم في صيغة المبني للمجهول."
+    }
+   ],
+   "collocation_en": "get a promotion",
+   "equivalent_ar": "الحصول على ترقية",
+   "example_ar": "حصل على ترقية بعد سنتين من العمل الجاد.",
+   "example_en": "He got a promotion after two years of hard work.",
+   "id": "C0272",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "recruit an employee",
+     "note_ar": "يركز على عملية البحث والاختيار."
+    }
+   ],
+   "collocation_en": "hire an employee",
+   "equivalent_ar": "توظيف موظف",
+   "example_ar": "وظف المتجر الموظف الجديد الأسبوع الماضي.",
+   "example_en": "The shop hired a new employee last week.",
+   "id": "C0273",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "train employees",
+     "note_ar": "بديل صحيح مع اختلاف بسيط في الرسمية أو السياق."
+    }
+   ],
+   "collocation_en": "train staff",
+   "equivalent_ar": "تدريب الموظفين",
+   "example_ar": "ندرب الموظفين على استخدام النظام الجديد.",
+   "example_en": "We train staff to use the new system.",
+   "id": "C0274",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "lead a team",
+     "note_ar": "يركز على القيادة والتوجيه."
+    }
+   ],
+   "collocation_en": "manage a team",
+   "equivalent_ar": "إدارة فريق",
+   "example_ar": "تدير فريق العمل المكون من ثمانية أشخاص.",
+   "example_en": "She manages a team of eight people.",
+   "id": "C0275",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "fix a problem",
+     "note_ar": "شائع في الكلام اليومي."
+    }
+   ],
+   "collocation_en": "solve a problem",
+   "equivalent_ar": "حل مشكلة",
+   "example_ar": "نحتاج إلى حل هذه المشكلة بسرعة.",
+   "example_en": "We need to solve this problem quickly.",
+   "id": "C0276",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "work with clients",
+     "note_ar": "أعم ويفيد العمل المشترك مع العملاء."
+    }
+   ],
+   "collocation_en": "deal with clients",
+   "equivalent_ar": "التعامل مع العملاء",
+   "example_ar": "يتعامل مع عملاء من دول مختلفة.",
+   "example_en": "He deals with clients from different countries.",
+   "id": "C0277",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "offer a service",
+     "note_ar": "يستخدم عند عرض الخدمة على العملاء."
+    }
+   ],
+   "collocation_en": "provide a service",
+   "equivalent_ar": "تقديم خدمة",
+   "example_ar": "تقدم الشركة خدمة للمتاجر الصغيرة.",
+   "example_en": "The company provides a service for small shops.",
+   "id": "C0278",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "formal",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "give a discount",
+     "note_ar": "شائع في الكلام اليومي."
+    }
+   ],
+   "collocation_en": "offer a discount",
+   "equivalent_ar": "تقديم خصم",
+   "example_ar": "يقدم المتجر خصماً على الملابس الشتوية.",
+   "example_en": "The store offers a discount on winter clothes.",
+   "id": "C0279",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "boost sales",
+     "note_ar": "أقوى ويعني رفع المبيعات بصورة واضحة."
+    }
+   ],
+   "collocation_en": "increase sales",
+   "equivalent_ar": "زيادة المبيعات",
+   "example_ar": "الخدمة الجيدة قد تزيد المبيعات.",
+   "example_en": "Good service can increase sales.",
+   "id": "C0280",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "cut costs",
+     "note_ar": "تعبير شائع ومختصر."
+    }
+   ],
+   "collocation_en": "reduce costs",
+   "equivalent_ar": "خفض التكاليف",
+   "example_ar": "خفض المصنع التكاليف عن طريق توفير الطاقة.",
+   "example_en": "The factory reduced costs by saving energy.",
+   "id": "C0281",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "earn a profit",
+     "note_ar": "يستخدم في التقارير المالية."
+    }
+   ],
+   "collocation_en": "make a profit",
+   "equivalent_ar": "تحقيق ربح",
+   "example_ar": "حققت الشركة ربحاً العام الماضي.",
+   "example_en": "The company made a profit last year.",
+   "id": "C0282",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "work shifts",
+     "note_ar": "صيغة أقصر وشائعة."
+    }
+   ],
+   "collocation_en": "work in shifts",
+   "equivalent_ar": "العمل بنظام الورديات",
+   "example_ar": "يعمل الممرضون بنظام الورديات في كثير من الأحيان.",
+   "example_en": "Nurses often work in shifts.",
+   "id": "C0283",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "become part of a team",
+     "note_ar": "يفيد أن الشخص صار عضواً في الفريق."
+    }
+   ],
+   "collocation_en": "join a team",
+   "equivalent_ar": "الانضمام إلى فريق",
+   "example_ar": "انضمت إلى فريقنا الشهر الماضي.",
+   "example_en": "She joined our team last month.",
+   "id": "C0284",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "deal with a complaint",
+     "note_ar": "أعم من التعبير الأصلي."
+    }
+   ],
+   "collocation_en": "handle a complaint",
+   "equivalent_ar": "معالجة شكوى",
+   "example_ar": "يرجى معالجة هذه الشكوى بعناية.",
+   "example_en": "Please handle this complaint with care.",
+   "id": "C0285",
+   "level": "B2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "formal",
+   "topic_tags": [
+    "work"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "complete homework",
+     "note_ar": "يركز على إكمال الواجب."
+    }
+   ],
+   "collocation_en": "do homework",
+   "equivalent_ar": "أداء الواجب المنزلي",
+   "example_ar": "أؤدي واجبي المنزلي بعد العشاء.",
+   "example_en": "I do my homework after dinner.",
+   "id": "C0286",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "sit an exam",
+     "note_ar": "شائع في الإنجليزية البريطانية."
+    }
+   ],
+   "collocation_en": "take an exam",
+   "equivalent_ar": "أداء امتحان",
+   "example_ar": "يؤدي الطلاب الامتحان في نهاية الفصل الدراسي.",
+   "example_en": "Students take an exam at the end of term.",
+   "id": "C0287",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "pass a test",
+     "note_ar": "الاختبار أقصر وأقل رسمية من الامتحان غالباً."
+    }
+   ],
+   "collocation_en": "pass an exam",
+   "equivalent_ar": "اجتياز امتحان",
+   "example_ar": "اجتازت الامتحان بدرجات عالية.",
+   "example_en": "She passed the exam with high marks.",
+   "id": "C0288",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "fail a test",
+     "note_ar": "يستخدم مع الاختبارات القصيرة."
+    }
+   ],
+   "collocation_en": "fail an exam",
+   "equivalent_ar": "الرسوب في امتحان",
+   "example_ar": "رسب في الامتحان وسيؤديه مرة أخرى.",
+   "example_en": "He failed the exam and will take it again.",
+   "id": "C0289",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "work hard at your studies",
+     "note_ar": "يفيد بذل جهد كبير في الدراسة."
+    }
+   ],
+   "collocation_en": "study hard",
+   "equivalent_ar": "المذاكرة بجد",
+   "example_ar": "تحتاج إلى المذاكرة بجد قبل الامتحان.",
+   "example_en": "You need to study hard before the exam.",
+   "id": "C0290",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "memorize",
+     "note_ar": "فعل واحد بمعنى يحفظ."
+    }
+   ],
+   "collocation_en": "learn by heart",
+   "equivalent_ar": "الحفظ عن ظهر قلب",
+   "example_ar": "حفظنا القصيدة عن ظهر قلب.",
+   "example_en": "We learned the poem by heart.",
+   "id": "C0291",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "make notes",
+     "note_ar": "شائع في الإنجليزية البريطانية."
+    }
+   ],
+   "collocation_en": "take notes",
+   "equivalent_ar": "تدوين ملاحظات",
+   "example_ar": "دون ملاحظات أثناء حديث المعلم.",
+   "example_en": "Take notes while the teacher is speaking.",
+   "id": "C0292",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "raise a question",
+     "note_ar": "يستخدم لطرح قضية للنقاش."
+    }
+   ],
+   "collocation_en": "ask a question",
+   "equivalent_ar": "طرح سؤال",
+   "example_ar": "اطرح السؤال الذي تريده إذا لم تفهم الدرس.",
+   "example_en": "Please ask a question if you do not understand.",
+   "id": "C0293",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "respond to a question",
+     "note_ar": "أكثر رسمية من التعبير الأصلي."
+    }
+   ],
+   "collocation_en": "answer a question",
+   "equivalent_ar": "الإجابة عن سؤال",
+   "example_ar": "أجابت عن السؤال بصورة صحيحة.",
+   "example_en": "She answered the question correctly.",
+   "id": "C0294",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "listen carefully",
+     "note_ar": "يركز على الإصغاء بعناية."
+    }
+   ],
+   "collocation_en": "pay attention",
+   "equivalent_ar": "الانتباه",
+   "example_ar": "انتبه إلى المعلم.",
+   "example_en": "Pay attention to the teacher.",
+   "id": "C0295",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "show progress",
+     "note_ar": "يستخدم عند ملاحظة التقدم."
+    }
+   ],
+   "collocation_en": "make progress",
+   "equivalent_ar": "إحراز تقدم",
+   "example_ar": "تحرز تقدماً جيداً في تعلم الإنجليزية.",
+   "example_en": "You are making good progress in English.",
+   "id": "C0296",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "get high marks",
+     "note_ar": "بديل صحيح مع اختلاف بسيط في الرسمية أو السياق."
+    }
+   ],
+   "collocation_en": "get good grades",
+   "equivalent_ar": "الحصول على درجات جيدة",
+   "example_ar": "يحصل على درجات جيدة في العلوم.",
+   "example_en": "He gets good grades in science.",
+   "id": "C0297",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "carry out research",
+     "note_ar": "أكثر رسمية من التعبير الأصلي."
+    }
+   ],
+   "collocation_en": "do research",
+   "equivalent_ar": "إجراء بحث",
+   "example_ar": "يجري الطلاب البحث في المكتبة.",
+   "example_en": "Students do research in the library.",
+   "id": "C0298",
+   "level": "B2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "formal",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "compose an essay",
+     "note_ar": "أكثر رسمية من التعبير الأصلي."
+    }
+   ],
+   "collocation_en": "write an essay",
+   "equivalent_ar": "كتابة مقال",
+   "example_ar": "كتبنا مقالاً عن الماء النظيف.",
+   "example_en": "We wrote an essay about clean water.",
+   "id": "C0299",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "go to classes",
+     "note_ar": "تعبير يومي بسيط."
+    }
+   ],
+   "collocation_en": "attend classes",
+   "equivalent_ar": "حضور الحصص",
+   "example_ar": "تحضر الحصص كل يوم.",
+   "example_en": "She attends classes every day.",
+   "id": "C0300",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "skip a class",
+     "note_ar": "يفيد الغياب عن قصد."
+    }
+   ],
+   "collocation_en": "miss a class",
+   "equivalent_ar": "تفويت حصة",
+   "example_ar": "فاتتني حصة الأمس بسبب المرض.",
+   "example_en": "I missed a class because I was ill.",
+   "id": "C0301",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "finish university",
+     "note_ar": "تعبير أبسط وأعم."
+    }
+   ],
+   "collocation_en": "graduate from university",
+   "equivalent_ar": "التخرج من الجامعة",
+   "example_ar": "تخرج من الجامعة العام الماضي.",
+   "example_en": "He graduated from university last year.",
+   "id": "C0302",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "sign up for a course",
+     "note_ar": "تعبير يومي للتسجيل في دورة."
+    }
+   ],
+   "collocation_en": "apply for a course",
+   "equivalent_ar": "التقدم لدورة",
+   "example_ar": "تقدمت لدورة في مهارات الحاسوب.",
+   "example_en": "She applied for a course in computer skills.",
+   "id": "C0303",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "register for a course",
+     "note_ar": "يستخدم في التسجيل الرسمي."
+    }
+   ],
+   "collocation_en": "enroll in a course",
+   "equivalent_ar": "التسجيل في دورة",
+   "example_ar": "سجلت في دورة اللغة الإنجليزية.",
+   "example_en": "I enrolled in an English course.",
+   "id": "C0304",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "formal",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "do a course",
+     "note_ar": "شائع في الإنجليزية البريطانية."
+    }
+   ],
+   "collocation_en": "take a course",
+   "equivalent_ar": "أخذ دورة",
+   "example_ar": "نأخذ دورة في الرياضيات.",
+   "example_en": "We are taking a course in mathematics.",
+   "id": "C0305",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "study a language",
+     "note_ar": "يركز على الدراسة المنظمة."
+    }
+   ],
+   "collocation_en": "learn a language",
+   "equivalent_ar": "تعلم لغة",
+   "example_ar": "يتعلم الأطفال اللغة عن طريق الممارسة.",
+   "example_en": "Children learn a language through practice.",
+   "id": "C0306",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "develop skills",
+     "note_ar": "يفيد بناء المهارات مع الوقت."
+    }
+   ],
+   "collocation_en": "improve skills",
+   "equivalent_ar": "تطوير المهارات",
+   "example_ar": "تساعدك القراءة على تطوير مهاراتك.",
+   "example_en": "Reading helps you improve your skills.",
+   "id": "C0307",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "review for an exam",
+     "note_ar": "بديل صحيح مع اختلاف بسيط في الرسمية أو السياق."
+    }
+   ],
+   "collocation_en": "revise for an exam",
+   "equivalent_ar": "المراجعة للامتحان",
+   "example_ar": "أراجع دروسي للامتحان كل مساء.",
+   "example_en": "I revise for the exam every evening.",
+   "id": "C0308",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "get ready for a test",
+     "note_ar": "تعبير يومي أبسط."
+    }
+   ],
+   "collocation_en": "prepare for a test",
+   "equivalent_ar": "الاستعداد لاختبار",
+   "example_ar": "يستعدون لاختبار الغد.",
+   "example_en": "They are preparing for a test tomorrow.",
+   "id": "C0309",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "submit homework",
+     "note_ar": "أكثر رسمية ويستخدم مع التسليم الإلكتروني."
+    }
+   ],
+   "collocation_en": "hand in homework",
+   "equivalent_ar": "تسليم الواجب",
+   "example_ar": "سلم واجبك اليوم من فضلك.",
+   "example_en": "Please hand in your homework today.",
+   "id": "C0310",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "complete an assignment",
+     "note_ar": "يركز على إكمال المهمة."
+    }
+   ],
+   "collocation_en": "do an assignment",
+   "equivalent_ar": "أداء مهمة دراسية",
+   "example_ar": "أدينا المهمة الدراسية الخاصة بالنباتات.",
+   "example_en": "We did an assignment about plants.",
+   "id": "C0311",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "work with a partner",
+     "note_ar": "يوضح العمل مع شريك واحد."
+    }
+   ],
+   "collocation_en": "work in pairs",
+   "equivalent_ar": "العمل في ثنائيات",
+   "example_ar": "اعملوا في ثنائيات وتدربوا على الحوار.",
+   "example_en": "Work in pairs and practice the dialogue.",
+   "id": "C0312",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "put your hand up",
+     "note_ar": "تعبير شائع في الفصل."
+    }
+   ],
+   "collocation_en": "raise your hand",
+   "equivalent_ar": "رفع اليد",
+   "example_ar": "ارفع يدك قبل أن تتكلم.",
+   "example_en": "Raise your hand before you speak.",
+   "id": "C0313",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "pay close attention",
+     "note_ar": "يفيد الانتباه الشديد."
+    }
+   ],
+   "collocation_en": "listen carefully",
+   "equivalent_ar": "الإصغاء بعناية",
+   "example_ar": "أصغ بعناية إلى التعليمات.",
+   "example_en": "Listen carefully to the instructions.",
+   "id": "C0314",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "read out loud",
+     "note_ar": "تعبير يومي شائع."
+    }
+   ],
+   "collocation_en": "read aloud",
+   "equivalent_ar": "القراءة بصوت مرتفع",
+   "example_ar": "طلب منا المعلم أن نقرأ بصوت مرتفع.",
+   "example_en": "The teacher asked us to read aloud.",
+   "id": "C0315",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "learn new words by heart",
+     "note_ar": "يفيد الحفظ التام للكلمات."
+    }
+   ],
+   "collocation_en": "memorize new words",
+   "equivalent_ar": "حفظ كلمات جديدة",
+   "example_ar": "حاول حفظ خمس كلمات جديدة كل يوم.",
+   "example_en": "Try to memorize five new words every day.",
+   "id": "C0316",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "earn a degree",
+     "note_ar": "يفيد الحصول على الشهادة بعد الدراسة."
+    }
+   ],
+   "collocation_en": "get a degree",
+   "equivalent_ar": "الحصول على شهادة جامعية",
+   "example_ar": "حصلت على شهادة في الهندسة.",
+   "example_en": "She got a degree in engineering.",
+   "id": "C0317",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "speak with fluency",
+     "note_ar": "صيغة أكثر رسمية."
+    }
+   ],
+   "collocation_en": "speak fluently",
+   "equivalent_ar": "التحدث بطلاقة",
+   "example_ar": "يتحدث الإنجليزية بطلاقة.",
+   "example_en": "He speaks English fluently.",
+   "id": "C0318",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "practice conversation",
+     "note_ar": "يركز على المحادثة."
+    }
+   ],
+   "collocation_en": "practice speaking",
+   "equivalent_ar": "ممارسة التحدث",
+   "example_ar": "تدرب على التحدث مع زملائك في الفصل.",
+   "example_en": "Practice speaking with your classmates.",
+   "id": "C0319",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "review your answers",
+     "note_ar": "يفيد مراجعة الإجابات بعد كتابتها."
+    }
+   ],
+   "collocation_en": "check your answers",
+   "equivalent_ar": "التحقق من الإجابات",
+   "example_ar": "تحقق من إجاباتك قبل الانتهاء.",
+   "example_en": "Check your answers before you finish.",
+   "id": "C0320",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "education"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "take medication",
+     "note_ar": "بديل رسمي أكثر في السياق الطبي"
+    }
+   ],
+   "collocation_en": "take medicine",
+   "equivalent_ar": "يتناول الدواء",
+   "example_ar": "تناول هذا الدواء بعد الفطور.",
+   "example_en": "Take this medicine after breakfast.",
+   "id": "C0321",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "feel ill",
+     "note_ar": "شائع أكثر في الإنجليزية البريطانية"
+    }
+   ],
+   "collocation_en": "feel sick",
+   "equivalent_ar": "يشعر بالمرض",
+   "example_ar": "أشعر بالمرض، لذا سأبقى في البيت اليوم.",
+   "example_en": "I feel sick, so I will stay at home today.",
+   "id": "C0322",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "get a headache",
+     "note_ar": "يعني أن الصداع بدأ يظهر"
+    }
+   ],
+   "collocation_en": "have a headache",
+   "equivalent_ar": "يعاني من صداع",
+   "example_ar": "تعاني من صداع وتحتاج إلى بعض الراحة.",
+   "example_en": "She has a headache and needs some rest.",
+   "id": "C0323",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "run a fever",
+     "note_ar": "تعبير شائع يعني أن الحرارة مرتفعة"
+    }
+   ],
+   "collocation_en": "have a fever",
+   "equivalent_ar": "لديه حمى",
+   "example_ar": "لدى الطفل حمى وينبغي أن يراه الطبيب.",
+   "example_en": "The child has a fever and should see a doctor.",
+   "id": "C0324",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "sleep well",
+     "note_ar": "يركز على جودة النوم"
+    }
+   ],
+   "collocation_en": "get enough sleep",
+   "equivalent_ar": "يحصل على نوم كافٍ",
+   "example_ar": "يحتاج الطلاب إلى الحصول على نوم كافٍ قبل الامتحان.",
+   "example_en": "Students need to get enough sleep before an exam.",
+   "id": "C0325",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "keep healthy",
+     "note_ar": "بديل قريب المعنى وشائع"
+    }
+   ],
+   "collocation_en": "stay healthy",
+   "equivalent_ar": "يحافظ على صحته",
+   "example_ar": "المشي المنتظم يساعدك على الحفاظ على صحتك.",
+   "example_en": "Regular walking helps you stay healthy.",
+   "id": "C0326",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "shed pounds",
+     "note_ar": "تعبير غير رسمي لفقدان الوزن"
+    }
+   ],
+   "collocation_en": "lose weight",
+   "equivalent_ar": "يفقد الوزن",
+   "example_ar": "يريد أن يفقد الوزن بتقليل تناول السكر.",
+   "example_en": "He wants to lose weight by eating less sugar.",
+   "id": "C0327",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "put on weight",
+     "note_ar": "بديل شائع في الكلام اليومي"
+    }
+   ],
+   "collocation_en": "gain weight",
+   "equivalent_ar": "يزداد وزنه",
+   "example_ar": "يزداد وزن الأطفال بسرعة في السنة الأولى.",
+   "example_en": "Babies gain weight quickly in the first year.",
+   "id": "C0328",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "work out",
+     "note_ar": "شائع للتمرين في النادي أو البيت"
+    }
+   ],
+   "collocation_en": "do exercise",
+   "equivalent_ar": "يمارس الرياضة",
+   "example_ar": "أمارس الرياضة ثلاث مرات في الأسبوع.",
+   "example_en": "I do exercise three times a week.",
+   "id": "C0329",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "stay in shape",
+     "note_ar": "بديل غير رسمي شائع"
+    }
+   ],
+   "collocation_en": "keep fit",
+   "equivalent_ar": "يحافظ على لياقته",
+   "example_ar": "السباحة وسيلة جيدة للحفاظ على اللياقة.",
+   "example_en": "Swimming is a good way to keep fit.",
+   "id": "C0330",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "have a healthy diet",
+     "note_ar": "يركز على أن الغذاء صحي"
+    }
+   ],
+   "collocation_en": "eat a balanced diet",
+   "equivalent_ar": "يتبع نظاماً غذائياً متوازناً",
+   "example_ar": "حاول أن تتبع نظاماً غذائياً متوازناً فيه كثير من الخضار.",
+   "example_en": "Try to eat a balanced diet with plenty of vegetables.",
+   "id": "C0331",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "stay hydrated",
+     "note_ar": "يعني الحفاظ على ترطيب الجسم"
+    }
+   ],
+   "collocation_en": "drink enough water",
+   "equivalent_ar": "يشرب كمية كافية من الماء",
+   "example_ar": "اشرب كمية كافية من الماء في الطقس الحار.",
+   "example_en": "Drink enough water during hot weather.",
+   "id": "C0332",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "clean your teeth",
+     "note_ar": "بديل عام لتنظيف الأسنان"
+    }
+   ],
+   "collocation_en": "brush your teeth",
+   "equivalent_ar": "ينظف أسنانه بالفرشاة",
+   "example_ar": "نظف أسنانك بالفرشاة مرتين في اليوم.",
+   "example_en": "Brush your teeth twice a day.",
+   "id": "C0333",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "body"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "clean your hands",
+     "note_ar": "بديل عام لغسل اليدين"
+    }
+   ],
+   "collocation_en": "wash your hands",
+   "equivalent_ar": "يغسل يديه",
+   "example_ar": "اغسل يديك قبل أن تأكل.",
+   "example_en": "Wash your hands before you eat.",
+   "id": "C0334",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "body"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "have a medical check-up",
+     "note_ar": "صياغة أوضح وأكثر رسمية"
+    }
+   ],
+   "collocation_en": "get a check-up",
+   "equivalent_ar": "يجري فحصاً طبياً",
+   "example_ar": "من الحكمة إجراء فحص طبي كل سنة.",
+   "example_en": "It is wise to get a check-up every year.",
+   "id": "C0335",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "book an appointment",
+     "note_ar": "شائع عند الحجز بالهاتف أو الإنترنت"
+    }
+   ],
+   "collocation_en": "make an appointment",
+   "equivalent_ar": "يحجز موعداً",
+   "example_ar": "أحتاج إلى حجز موعد عند طبيب الأسنان.",
+   "example_en": "I need to make an appointment with the dentist.",
+   "id": "C0336",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "feel exhausted",
+     "note_ar": "يعني تعباً شديداً."
+    }
+   ],
+   "collocation_en": "feel tired",
+   "equivalent_ar": "يشعر بالتعب",
+   "example_ar": "بعد المشي الطويل، شعرنا بالتعب.",
+   "example_en": "After the long walk, we felt tired.",
+   "id": "C0337",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "body"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "feel much better",
+     "note_ar": "يعني تحسناً كبيراً."
+    }
+   ],
+   "collocation_en": "feel better",
+   "equivalent_ar": "يشعر بتحسن",
+   "example_ar": "أرجو أن تشعر بتحسن قريباً.",
+   "example_en": "I hope you feel better soon.",
+   "id": "C0338",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "recover",
+     "note_ar": "فعل واحد يعني التعافي"
+    }
+   ],
+   "collocation_en": "get better",
+   "equivalent_ar": "يتحسن ويتعافى",
+   "example_ar": "هي مريضة، لكنها ستتحسن قريباً.",
+   "example_en": "She is ill, but she will get better soon.",
+   "id": "C0339",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "get over an illness",
+     "note_ar": "بديل شائع في الكلام اليومي"
+    }
+   ],
+   "collocation_en": "recover from an illness",
+   "equivalent_ar": "يتعافى من مرض",
+   "example_ar": "استغرق أسبوعين ليتعافى من مرض.",
+   "example_en": "It took him two weeks to recover from an illness.",
+   "id": "C0340",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "have a painful throat",
+     "note_ar": "بديل يصف ألم الحلق مباشرة."
+    }
+   ],
+   "collocation_en": "have a sore throat",
+   "equivalent_ar": "يعاني من التهاب الحلق",
+   "example_ar": "أعاني من التهاب الحلق، لذا الكلام صعب.",
+   "example_en": "I have a sore throat, so speaking is difficult.",
+   "id": "C0341",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "cough a lot",
+     "note_ar": "يركز على كثرة السعال"
+    }
+   ],
+   "collocation_en": "have a cough",
+   "equivalent_ar": "لديه سعال",
+   "example_ar": "لديه سعال وسيلان في الأنف.",
+   "example_en": "He has a cough and a runny nose.",
+   "id": "C0342",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "fracture a bone",
+     "note_ar": "مصطلح طبي أكثر رسمية"
+    }
+   ],
+   "collocation_en": "break a bone",
+   "equivalent_ar": "يكسر عظماً",
+   "example_ar": "سقط عن دراجته وكسر عظماً في ذراعه.",
+   "example_en": "He fell off his bicycle and broke a bone in his arm.",
+   "id": "C0343",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "body"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "injure your back",
+     "note_ar": "يعني إصابة الظهر بصورة أشد"
+    }
+   ],
+   "collocation_en": "hurt your back",
+   "equivalent_ar": "يؤذي ظهره",
+   "example_ar": "ارفع الصناديق الثقيلة بحذر وإلا قد تؤذي ظهرك.",
+   "example_en": "Lift heavy boxes carefully or you may hurt your back.",
+   "id": "C0344",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "body"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "breathe deeply",
+     "note_ar": "يركز على طريقة التنفس"
+    }
+   ],
+   "collocation_en": "take a deep breath",
+   "equivalent_ar": "يأخذ نفساً عميقاً",
+   "example_ar": "خذ نفساً عميقاً واسترخ.",
+   "example_en": "Take a deep breath and relax.",
+   "id": "C0345",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "body"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "measure your blood pressure",
+     "note_ar": "يعني قياس ضغط الدم بدقة"
+    }
+   ],
+   "collocation_en": "check your blood pressure",
+   "equivalent_ar": "يفحص ضغط دمه",
+   "example_ar": "ستفحص الممرضة ضغط دمك الآن.",
+   "example_en": "The nurse will check your blood pressure now.",
+   "id": "C0346",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "be allergic to something",
+     "note_ar": "صياغة شائعة لذكر سبب الحساسية"
+    }
+   ],
+   "collocation_en": "have an allergy",
+   "equivalent_ar": "لديه حساسية",
+   "example_ar": "لديها حساسية من الفول السوداني.",
+   "example_en": "She has an allergy to peanuts.",
+   "id": "C0347",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "cut out junk food",
+     "note_ar": "يعني التوقف عنه تماماً"
+    }
+   ],
+   "collocation_en": "avoid junk food",
+   "equivalent_ar": "يتجنب الطعام غير الصحي",
+   "example_ar": "حاول تجنب الطعام غير الصحي خلال الأسبوع.",
+   "example_en": "Try to avoid junk food during the week.",
+   "id": "C0348",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "reduce sugar intake",
+     "note_ar": "صياغة رسمية لخفض كمية السكر"
+    }
+   ],
+   "collocation_en": "cut down on sugar",
+   "equivalent_ar": "يقلل من السكر",
+   "example_ar": "ينبغي أن تقلل من السكر في الشاي.",
+   "example_en": "You should cut down on sugar in your tea.",
+   "id": "C0349",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "gain muscle",
+     "note_ar": "يركز على زيادة الكتلة العضلية"
+    }
+   ],
+   "collocation_en": "build muscle",
+   "equivalent_ar": "يبني العضلات",
+   "example_ar": "رفع الأثقال يمكن أن يساعدك على بناء العضلات.",
+   "example_en": "Lifting weights can help you build muscle.",
+   "id": "C0350",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "body"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "do stretches",
+     "note_ar": "يعني أداء تمارين التمدد"
+    }
+   ],
+   "collocation_en": "stretch your muscles",
+   "equivalent_ar": "يمدد عضلاته",
+   "example_ar": "مدد عضلاتك بعد الجري.",
+   "example_en": "Stretch your muscles after running.",
+   "id": "C0351",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "body"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "do a warm-up",
+     "note_ar": "اسم يعني تمرين الإحماء"
+    }
+   ],
+   "collocation_en": "warm up",
+   "equivalent_ar": "يقوم بالإحماء قبل التمرين",
+   "example_ar": "قم بالإحماء دائماً قبل لعب كرة القدم.",
+   "example_en": "Always warm up before you play football.",
+   "id": "C0352",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "do a cool-down",
+     "note_ar": "اسم يعني تمرين التهدئة"
+    }
+   ],
+   "collocation_en": "cool down",
+   "equivalent_ar": "يهدئ جسمه بعد التمرين",
+   "example_ar": "امش ببطء لتهدئة جسمك بعد السباق.",
+   "example_en": "Walk slowly to cool down after the race.",
+   "id": "C0353",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "breathe fresh air",
+     "note_ar": "يركز على تنفس الهواء النقي"
+    }
+   ],
+   "collocation_en": "get fresh air",
+   "equivalent_ar": "يحصل على هواء نقي",
+   "example_ar": "افتح النافذة للحصول على هواء نقي.",
+   "example_en": "Open the window to get fresh air.",
+   "id": "C0354",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "have a rest",
+     "note_ar": "بديل شائع في الإنجليزية البريطانية"
+    }
+   ],
+   "collocation_en": "take a rest",
+   "equivalent_ar": "يأخذ قسطاً من الراحة",
+   "example_ar": "تبدو متعباً؛ خذ قسطاً من الراحة لمدة ساعة.",
+   "example_en": "You look tired; take a rest for an hour.",
+   "id": "C0355",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "health"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "take a bus",
+     "note_ar": "يعني استخدام الحافلة وسيلة نقل"
+    }
+   ],
+   "collocation_en": "catch a bus",
+   "equivalent_ar": "يلحق بالحافلة",
+   "example_ar": "نحتاج إلى المغادرة الآن للحاق بحافلة إلى المدينة.",
+   "example_en": "We need to leave now to catch a bus to the city.",
+   "id": "C0356",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "travel"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "miss your train",
+     "note_ar": "يستخدم عند الحديث عن قطار محدد لك"
+    }
+   ],
+   "collocation_en": "miss the train",
+   "equivalent_ar": "يفوته القطار",
+   "example_ar": "أسرع، وإلا سيفوتنا القطار.",
+   "example_en": "Hurry up, or we will miss the train.",
+   "id": "C0357",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "transport"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "buy a ticket",
+     "note_ar": "يركز على شراء التذكرة لا حجزها"
+    }
+   ],
+   "collocation_en": "book a ticket",
+   "equivalent_ar": "يحجز تذكرة",
+   "example_ar": "احجز تذكرة مبكراً للحصول على مقعد جيد.",
+   "example_en": "Book a ticket early to get a good seat.",
+   "id": "C0358",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "travel"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "pack your bags",
+     "note_ar": "تعبير عام لحزم الأمتعة"
+    }
+   ],
+   "collocation_en": "pack a suitcase",
+   "equivalent_ar": "يحزم حقيبة السفر",
+   "example_ar": "سأحزم حقيبة السفر الليلة من أجل الرحلة.",
+   "example_en": "I will pack a suitcase tonight for the trip.",
+   "id": "C0359",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "travel"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "take a trip",
+     "note_ar": "بديل شائع بالمعنى نفسه"
+    }
+   ],
+   "collocation_en": "go on a trip",
+   "equivalent_ar": "يذهب في رحلة",
+   "example_ar": "سيذهب صفنا في رحلة إلى المتحف.",
+   "example_en": "Our class will go on a trip to the museum.",
+   "id": "C0360",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "travel"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "catch a flight",
+     "note_ar": "يستخدم عند اللحاق بموعد الرحلة"
+    }
+   ],
+   "collocation_en": "take a flight",
+   "equivalent_ar": "يستقل رحلة جوية",
+   "example_ar": "سنستقل رحلة جوية إلى القاهرة صباح غد.",
+   "example_en": "We will take a flight to Cairo tomorrow morning.",
+   "id": "C0361",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "travel"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "get to the airport",
+     "note_ar": "بديل شائع في الكلام اليومي"
+    }
+   ],
+   "collocation_en": "arrive at the airport",
+   "equivalent_ar": "يصل إلى المطار",
+   "example_ar": "يرجى الوصول إلى المطار قبل ساعتين.",
+   "example_en": "Please arrive at the airport two hours early.",
+   "id": "C0362",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "travel"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "check in at the desk",
+     "note_ar": "يعني تسجيل الوصول عند المكتب"
+    }
+   ],
+   "collocation_en": "check in",
+   "equivalent_ar": "يسجل وصوله",
+   "example_ar": "يمكنك تسجيل وصولك عبر الإنترنت قبل رحلتك.",
+   "example_en": "You can check in online before your flight.",
+   "id": "C0363",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "travel"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "leave the hotel",
+     "note_ar": "تعبير عام لمغادرة الفندق"
+    }
+   ],
+   "collocation_en": "check out of the hotel",
+   "equivalent_ar": "يغادر الفندق بعد تسجيل الخروج",
+   "example_ar": "يجب أن نغادر الفندق قبل الظهر.",
+   "example_en": "We must check out of the hotel before noon.",
+   "id": "C0364",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "travel"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "go by car",
+     "note_ar": "بديل أبسط وأكثر شيوعاً في الكلام."
+    }
+   ],
+   "collocation_en": "travel by car",
+   "equivalent_ar": "يسافر بالسيارة",
+   "example_ar": "السفر بالسيارة أسهل مع الأطفال.",
+   "example_en": "It is easier to travel by car with children.",
+   "id": "C0365",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "transport"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "drive carefully",
+     "note_ar": "يركز على الحذر أثناء القيادة"
+    }
+   ],
+   "collocation_en": "drive safely",
+   "equivalent_ar": "يقود بأمان",
+   "example_ar": "قد بأمان وانتبه إلى إشارات الطريق.",
+   "example_en": "Drive safely and watch the road signs.",
+   "id": "C0366",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "transport"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "use a map",
+     "note_ar": "يعني استخدام الخريطة للوصول"
+    }
+   ],
+   "collocation_en": "follow a map",
+   "equivalent_ar": "يتبع الخريطة",
+   "example_ar": "اتبع الخريطة للعثور على البلدة القديمة.",
+   "example_en": "Follow a map to find the old town.",
+   "id": "C0367",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "travel"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "ask the way",
+     "note_ar": "صياغة أقصر للسؤال عن الطريق"
+    }
+   ],
+   "collocation_en": "ask for directions",
+   "equivalent_ar": "يسأل عن الطريق",
+   "example_ar": "إذا ضللت الطريق، فاسأل عن الطريق.",
+   "example_en": "If you are lost, ask for directions.",
+   "id": "C0368",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "travel"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "lose your way",
+     "note_ar": "بديل يعني فقدان الاتجاه الصحيح"
+    }
+   ],
+   "collocation_en": "get lost",
+   "equivalent_ar": "يضل الطريق",
+   "example_ar": "من دون خريطة، من السهل أن تضل الطريق في الغابة.",
+   "example_en": "Without a map, it is easy to get lost in the forest.",
+   "id": "C0369",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "travel"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "find the way",
+     "note_ar": "يستخدم عندما يكون الطريق معروفاً للمتكلمين."
+    }
+   ],
+   "collocation_en": "find your way",
+   "equivalent_ar": "يجد طريقه",
+   "example_ar": "هل تستطيع أن تجد طريقك عائداً إلى الفندق؟",
+   "example_en": "Can you find your way back to the hotel?",
+   "id": "C0370",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "travel"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "get a taxi",
+     "note_ar": "يعني الحصول على سيارة أجرة"
+    }
+   ],
+   "collocation_en": "take a taxi",
+   "equivalent_ar": "يستقل سيارة أجرة",
+   "example_ar": "الجو ممطر، فلنستقل سيارة أجرة.",
+   "example_en": "It is raining, so let us take a taxi.",
+   "id": "C0371",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "transport"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "cycle",
+     "note_ar": "فعل واحد يعني ركوب الدراجة"
+    }
+   ],
+   "collocation_en": "ride a bicycle",
+   "equivalent_ar": "يركب دراجة",
+   "example_ar": "يركب الأطفال دراجة في الحديقة.",
+   "example_en": "Children ride a bicycle in the park.",
+   "id": "C0372",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "transport"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "cross the road",
+     "note_ar": "بديل شائع في الإنجليزية البريطانية"
+    }
+   ],
+   "collocation_en": "cross the street",
+   "equivalent_ar": "يعبر الشارع",
+   "example_ar": "انظر في الاتجاهين قبل عبور الشارع.",
+   "example_en": "Look both ways before you cross the street.",
+   "id": "C0373",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "transport"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "wait at the bus stop",
+     "note_ar": "يركز على مكان الانتظار"
+    }
+   ],
+   "collocation_en": "wait for the bus",
+   "equivalent_ar": "ينتظر الحافلة",
+   "example_ar": "ننتظر الحافلة عند هذا الموقف كل صباح.",
+   "example_en": "We wait for the bus at this stop every morning.",
+   "id": "C0374",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "transport"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "board the bus",
+     "note_ar": "صياغة رسمية أكثر للصعود"
+    }
+   ],
+   "collocation_en": "get on the bus",
+   "equivalent_ar": "يصعد إلى الحافلة",
+   "example_ar": "اصعد إلى الحافلة بسرعة؛ فهي على وشك المغادرة.",
+   "example_en": "Get on the bus quickly; it is about to leave.",
+   "id": "C0375",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "transport"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "leave the train",
+     "note_ar": "تعبير عام لمغادرة القطار"
+    }
+   ],
+   "collocation_en": "get off the train",
+   "equivalent_ar": "ينزل من القطار",
+   "example_ar": "انزل من القطار في المحطة التالية.",
+   "example_en": "Get off the train at the next station.",
+   "id": "C0376",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "transport"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "take a window seat",
+     "note_ar": "يعني اختيار مقعد بجانب النافذة"
+    }
+   ],
+   "collocation_en": "sit by the window",
+   "equivalent_ar": "يجلس بجانب النافذة",
+   "example_ar": "أحب الجلوس بجانب النافذة في الرحلات الطويلة.",
+   "example_en": "I like to sit by the window on long journeys.",
+   "id": "C0377",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "travel"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "carry bags",
+     "note_ar": "بديل أبسط لحمل الحقائب"
+    }
+   ],
+   "collocation_en": "carry luggage",
+   "equivalent_ar": "يحمل الأمتعة",
+   "example_ar": "عرض أن يحمل الأمتعة للرجل المسن.",
+   "example_en": "He offered to carry luggage for the old man.",
+   "id": "C0378",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "travel"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "present your passport",
+     "note_ar": "صياغة رسمية لتقديم الجواز"
+    }
+   ],
+   "collocation_en": "show your passport",
+   "equivalent_ar": "يظهر جواز سفره",
+   "example_ar": "أظهر جواز سفرك عند مكتب الحدود.",
+   "example_en": "Show your passport at the border desk.",
+   "id": "C0379",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "travel"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "pass through security",
+     "note_ar": "بديل قريب المعنى وشائع"
+    }
+   ],
+   "collocation_en": "go through security",
+   "equivalent_ar": "يمر عبر التفتيش الأمني",
+   "example_ar": "مررنا عبر التفتيش الأمني من دون أي مشكلات.",
+   "example_en": "We went through security without any problems.",
+   "id": "C0380",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "travel"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "get on a plane",
+     "note_ar": "بديل شائع في الكلام اليومي"
+    }
+   ],
+   "collocation_en": "board a plane",
+   "equivalent_ar": "يصعد إلى الطائرة",
+   "example_ar": "سيصعد الركاب إلى الطائرة عبر البوابة الخامسة.",
+   "example_en": "Passengers will board the plane through gate five.",
+   "id": "C0381",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "transport"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "put on your seat belt",
+     "note_ar": "بديل شائع لارتداء الحزام"
+    }
+   ],
+   "collocation_en": "fasten your seat belt",
+   "equivalent_ar": "يربط حزام الأمان",
+   "example_ar": "اربط حزام الأمان قبل إقلاع الطائرة.",
+   "example_en": "Fasten your seat belt before the plane takes off.",
+   "id": "C0382",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "transport"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "make a safe landing",
+     "note_ar": "يركز على عملية الهبوط نفسها"
+    }
+   ],
+   "collocation_en": "land safely",
+   "equivalent_ar": "يهبط بأمان",
+   "example_ar": "هبطت الطائرة بأمان رغم الرياح القوية.",
+   "example_en": "The plane landed safely despite the strong wind.",
+   "id": "C0383",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "transport"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "hire a car",
+     "note_ar": "شائع في الإنجليزية البريطانية"
+    }
+   ],
+   "collocation_en": "rent a car",
+   "equivalent_ar": "يستأجر سيارة",
+   "example_ar": "سنستأجر سيارة في المطار.",
+   "example_en": "We will rent a car at the airport.",
+   "id": "C0384",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "transport"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "fill up the car",
+     "note_ar": "يعني تعبئة السيارة بالوقود"
+    }
+   ],
+   "collocation_en": "fill the tank",
+   "equivalent_ar": "يملأ خزان الوقود",
+   "example_ar": "املأ خزان الوقود قبل القيادة الطويلة.",
+   "example_en": "Fill the tank before the long drive.",
+   "id": "C0385",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "transport"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "leave the car",
+     "note_ar": "يستخدم لترك السيارة في مكان ما"
+    }
+   ],
+   "collocation_en": "park the car",
+   "equivalent_ar": "يركن السيارة",
+   "example_ar": "اركن السيارة قرب المدخل.",
+   "example_en": "Park the car near the entrance.",
+   "id": "C0386",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "transport"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "take the subway",
+     "note_ar": "شائع في الإنجليزية الأمريكية"
+    }
+   ],
+   "collocation_en": "take the metro",
+   "equivalent_ar": "يستقل المترو",
+   "example_ar": "استقل المترو للوصول إلى وسط المدينة بسرعة.",
+   "example_en": "Take the metro to reach the city centre quickly.",
+   "id": "C0387",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "transport"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "go abroad",
+     "note_ar": "بديل أبسط وشائع جداً"
+    }
+   ],
+   "collocation_en": "travel abroad",
+   "equivalent_ar": "يسافر إلى الخارج",
+   "example_ar": "تريد السفر إلى الخارج في الصيف المقبل.",
+   "example_en": "She wants to travel abroad next summer.",
+   "id": "C0388",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "travel"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "go back home",
+     "note_ar": "بديل شائع في الكلام اليومي"
+    }
+   ],
+   "collocation_en": "return home",
+   "equivalent_ar": "يعود إلى البيت",
+   "example_ar": "سنعود إلى البيت مساء الأحد.",
+   "example_en": "We will return home on Sunday evening.",
+   "id": "C0389",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "travel"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "plan a trip",
+     "note_ar": "بديل شائع للرحلات القصيرة"
+    }
+   ],
+   "collocation_en": "plan a journey",
+   "equivalent_ar": "يخطط لرحلة",
+   "example_ar": "خطط لرحلة بعناية قبل أن تغادر.",
+   "example_en": "Plan a journey carefully before you leave.",
+   "id": "C0390",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "travel"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "tidy the bed",
+     "note_ar": "بديل أقل شيوعاً في الاستعمال اليومي."
+    }
+   ],
+   "collocation_en": "make the bed",
+   "equivalent_ar": "يرتّب السرير",
+   "example_ar": "يرجى ترتيب السرير قبل مغادرتك.",
+   "example_en": "Please make the bed before you leave.",
+   "id": "C0391",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "wash the dishes",
+     "note_ar": "بديل واضح وشائع أيضاً."
+    }
+   ],
+   "collocation_en": "do the dishes",
+   "equivalent_ar": "يغسل الأطباق",
+   "example_ar": "سأغسل الأطباق بعد العشاء.",
+   "example_en": "I will do the dishes after dinner.",
+   "id": "C0392",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "wash the clothes",
+     "note_ar": "يركّز على الملابس نفسها."
+    }
+   ],
+   "collocation_en": "do the laundry",
+   "equivalent_ar": "يغسل الملابس",
+   "example_ar": "نغسل الملابس مرتين في الأسبوع.",
+   "example_en": "We do the laundry twice a week.",
+   "id": "C0393",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "tidy the house",
+     "note_ar": "يعني الترتيب أكثر من التنظيف العميق."
+    }
+   ],
+   "collocation_en": "clean the house",
+   "equivalent_ar": "ينظّف المنزل",
+   "example_ar": "ينظّفون المنزل كل يوم جمعة.",
+   "example_en": "They clean the house every Friday.",
+   "id": "C0394",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "tidy the room",
+     "note_ar": "صيغة أقصر بنفس المعنى تقريباً."
+    }
+   ],
+   "collocation_en": "tidy up the room",
+   "equivalent_ar": "يرتّب الغرفة",
+   "example_ar": "يرجى ترتيب الغرفة قبل وصول الضيوف.",
+   "example_en": "Please tidy up the room before the guests arrive.",
+   "id": "C0395",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "lay the table",
+     "note_ar": "شائع في الإنجليزية البريطانية."
+    }
+   ],
+   "collocation_en": "set the table",
+   "equivalent_ar": "يجهّز المائدة",
+   "example_ar": "هل يمكنك تجهيز المائدة للغداء؟",
+   "example_en": "Can you set the table for lunch?",
+   "id": "C0396",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "clear away the dishes",
+     "note_ar": "يركّز على إزالة الأطباق."
+    }
+   ],
+   "collocation_en": "clear the table",
+   "equivalent_ar": "يرفع الأطباق عن المائدة",
+   "example_ar": "بعد الأكل، نرفع الأطباق عن المائدة معاً.",
+   "example_en": "After eating, we clear the table together.",
+   "id": "C0397",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "take out the rubbish",
+     "note_ar": "شائع في الإنجليزية البريطانية."
+    }
+   ],
+   "collocation_en": "take out the trash",
+   "equivalent_ar": "يخرج القمامة",
+   "example_ar": "يخرج القمامة كل مساء.",
+   "example_en": "He takes out the trash every evening.",
+   "id": "C0398",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "sweep up the dust",
+     "note_ar": "يركّز على جمع الغبار."
+    }
+   ],
+   "collocation_en": "sweep the floor",
+   "equivalent_ar": "يكنس الأرضية",
+   "example_ar": "تكنس أرضية المطبخ.",
+   "example_en": "She sweeps the floor in the kitchen.",
+   "id": "C0399",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "wash the floor",
+     "note_ar": "أعمّ وقد يعني الغسل بالماء."
+    }
+   ],
+   "collocation_en": "mop the floor",
+   "equivalent_ar": "يمسح الأرضية بالممسحة",
+   "example_ar": "نمسح الأرضية بالممسحة بعد الطبخ.",
+   "example_en": "We mop the floor after cooking.",
+   "id": "C0400",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "hoover the carpet",
+     "note_ar": "شائع في بريطانيا."
+    }
+   ],
+   "collocation_en": "vacuum the carpet",
+   "equivalent_ar": "ينظّف السجادة بالمكنسة الكهربائية",
+   "example_ar": "يرجى تنظيف سجادة غرفة المعيشة بالمكنسة الكهربائية.",
+   "example_en": "Please vacuum the carpet in the living room.",
+   "id": "C0401",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "informal",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "give the plants water",
+     "note_ar": "صيغة أبسط وأقل تركيباً."
+    }
+   ],
+   "collocation_en": "water the plants",
+   "equivalent_ar": "يسقي النباتات",
+   "example_ar": "أسقي النباتات كل صباح.",
+   "example_en": "I water the plants every morning.",
+   "id": "C0402",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "prepare a meal",
+     "note_ar": "أكثر رسمية قليلاً."
+    }
+   ],
+   "collocation_en": "cook a meal",
+   "equivalent_ar": "يطبخ وجبة",
+   "example_ar": "تطبخ وجبة لعائلتها.",
+   "example_en": "She cooks a meal for her family.",
+   "id": "C0403",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "heat the water",
+     "note_ar": "يعني التسخين دون الغليان بالضرورة."
+    }
+   ],
+   "collocation_en": "boil water",
+   "equivalent_ar": "يغلي الماء",
+   "example_ar": "اغلِ الماء للشاي.",
+   "example_en": "Boil water for the tea.",
+   "id": "C0404",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "prepare breakfast",
+     "note_ar": "أكثر رسمية قليلاً."
+    }
+   ],
+   "collocation_en": "make breakfast",
+   "equivalent_ar": "يعدّ الفطور",
+   "example_ar": "يعدّ الفطور في الساعة السابعة.",
+   "example_en": "He makes breakfast at seven.",
+   "id": "C0405",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "do the washing-up",
+     "note_ar": "بديل شائع في الإنجليزية البريطانية."
+    }
+   ],
+   "collocation_en": "wash the dishes",
+   "equivalent_ar": "يغسل الأطباق",
+   "example_ar": "نغسل الأطباق بعد العشاء مباشرة.",
+   "example_en": "We wash the dishes right after dinner.",
+   "id": "C0406",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "have a shower",
+     "note_ar": "شائع في الإنجليزية البريطانية."
+    }
+   ],
+   "collocation_en": "take a shower",
+   "equivalent_ar": "يستحمّ",
+   "example_ar": "أستحمّ بعد التمرين.",
+   "example_en": "I take a shower after exercise.",
+   "id": "C0407",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "put on your clothes",
+     "note_ar": "يركّز على فعل اللبس نفسه."
+    }
+   ],
+   "collocation_en": "get dressed",
+   "equivalent_ar": "يرتدي ملابسه",
+   "example_ar": "يرتدي الأطفال ملابسهم بسرعة.",
+   "example_en": "The children get dressed quickly.",
+   "id": "C0408",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "go to sleep",
+     "note_ar": "يركّز على النوم لا الذهاب إلى السرير."
+    }
+   ],
+   "collocation_en": "go to bed",
+   "equivalent_ar": "يذهب إلى النوم",
+   "example_ar": "نذهب إلى النوم في الساعة العاشرة.",
+   "example_en": "We go to bed at ten.",
+   "id": "C0409",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "get up early",
+     "note_ar": "يعني النهوض من السرير أيضاً."
+    }
+   ],
+   "collocation_en": "wake up early",
+   "equivalent_ar": "يستيقظ مبكراً",
+   "example_ar": "تستيقظ مبكراً من أجل العمل.",
+   "example_en": "She wakes up early for work.",
+   "id": "C0410",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "switch on the light",
+     "note_ar": "بديل شائع في بريطانيا."
+    }
+   ],
+   "collocation_en": "turn on the light",
+   "equivalent_ar": "يشغّل الضوء",
+   "example_ar": "يرجى تشغيل الضوء.",
+   "example_en": "Please turn on the light.",
+   "id": "C0411",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "switch off the television",
+     "note_ar": "بديل شائع في بريطانيا."
+    }
+   ],
+   "collocation_en": "turn off the television",
+   "equivalent_ar": "يطفئ التلفاز",
+   "example_ar": "أطفئ التلفاز قبل العشاء.",
+   "example_en": "Turn off the television before dinner.",
+   "id": "C0412",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "let in fresh air",
+     "note_ar": "يركّز على النتيجة لا الفعل."
+    }
+   ],
+   "collocation_en": "open the window",
+   "equivalent_ar": "يفتح النافذة",
+   "example_ar": "افتح النافذة ليدخل الهواء النقي.",
+   "example_en": "Open the window for fresh air.",
+   "id": "C0413",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "shut the door",
+     "note_ar": "قد يبدو أقوى أو أشدّ."
+    }
+   ],
+   "collocation_en": "close the door",
+   "equivalent_ar": "يغلق الباب",
+   "example_ar": "يرجى إغلاق الباب بهدوء.",
+   "example_en": "Please close the door quietly.",
+   "id": "C0414",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "secure the door",
+     "note_ar": "أعمّ وأكثر رسمية."
+    }
+   ],
+   "collocation_en": "lock the door",
+   "equivalent_ar": "يقفل الباب",
+   "example_ar": "اقفل الباب عند مغادرتك.",
+   "example_en": "Lock the door when you leave.",
+   "id": "C0415",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "open the door",
+     "note_ar": "أعمّ ولا يعني الرد على الطرق تحديداً."
+    }
+   ],
+   "collocation_en": "answer the door",
+   "equivalent_ar": "يفتح الباب للزائر",
+   "example_ar": "شخص ما يطرق الباب؛ يرجى فتحه له.",
+   "example_en": "Someone is knocking; please answer the door.",
+   "id": "C0416",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "dry the clothes",
+     "note_ar": "يركز على التجفيف لا النشر."
+    }
+   ],
+   "collocation_en": "hang the laundry",
+   "equivalent_ar": "ينشر الغسيل",
+   "example_ar": "تنشر الغسيل على الشرفة في الصباح.",
+   "example_en": "She hangs the laundry on the balcony in the morning.",
+   "id": "C0417",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "write a shopping list",
+     "note_ar": "يركّز على الكتابة."
+    }
+   ],
+   "collocation_en": "make a shopping list",
+   "equivalent_ar": "يكتب قائمة التسوق",
+   "example_ar": "اكتب قائمة التسوق قبل أن تذهب.",
+   "example_en": "Make a shopping list before you go.",
+   "id": "C0418",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "do the shopping",
+     "note_ar": "يشمل التسوق عموماً."
+    }
+   ],
+   "collocation_en": "buy groceries",
+   "equivalent_ar": "يشتري مواد غذائية",
+   "example_ar": "نشتري المواد الغذائية يوم السبت.",
+   "example_en": "We buy groceries on Saturday.",
+   "id": "C0419",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "hang up the laundry",
+     "note_ar": "شائع في الإنجليزية الأمريكية."
+    }
+   ],
+   "collocation_en": "hang out the washing",
+   "equivalent_ar": "ينشر الغسيل",
+   "example_ar": "انشر الغسيل في الشمس.",
+   "example_en": "Hang out the washing in the sun.",
+   "id": "C0420",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "press the clothes",
+     "note_ar": "يُستخدم في سياقات مهنية أكثر."
+    }
+   ],
+   "collocation_en": "iron the clothes",
+   "equivalent_ar": "يكوي الملابس",
+   "example_ar": "يكوي الملابس يوم الأحد.",
+   "example_en": "He irons the clothes on Sunday.",
+   "id": "C0421",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "fold the laundry",
+     "note_ar": "يشير إلى الغسيل كله."
+    }
+   ],
+   "collocation_en": "fold the clothes",
+   "equivalent_ar": "يطوي الملابس",
+   "example_ar": "اطوِ الملابس وضعها في مكانها.",
+   "example_en": "Fold the clothes and put them away.",
+   "id": "C0422",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "repair a leak",
+     "note_ar": "أكثر رسمية قليلاً."
+    }
+   ],
+   "collocation_en": "fix a leak",
+   "equivalent_ar": "يصلح تسرباً",
+   "example_ar": "أصلح السبّاك تسرباً في الحمّام.",
+   "example_en": "The plumber fixed a leak in the bathroom.",
+   "id": "C0423",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "cover the rent",
+     "note_ar": "يعني تحمّل المبلغ كاملاً."
+    }
+   ],
+   "collocation_en": "pay the rent",
+   "equivalent_ar": "يدفع الإيجار",
+   "example_ar": "ندفع الإيجار في بداية الشهر.",
+   "example_en": "We pay the rent at the start of the month.",
+   "id": "C0424",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "have a nap",
+     "note_ar": "شائع في الإنجليزية البريطانية."
+    }
+   ],
+   "collocation_en": "take a nap",
+   "equivalent_ar": "يأخذ قيلولة",
+   "example_ar": "يأخذ قيلولة بعد الغداء.",
+   "example_en": "He takes a nap after lunch.",
+   "id": "C0425",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "home"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "surf the internet",
+     "note_ar": "أقل شيوعاً اليوم."
+    }
+   ],
+   "collocation_en": "browse the internet",
+   "equivalent_ar": "يتصفح الإنترنت",
+   "example_ar": "تتصفح الإنترنت بحثاً عن وصفات.",
+   "example_en": "She browses the internet for recipes.",
+   "id": "C0426",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "install an app",
+     "note_ar": "يركز على التثبيت بعد التنزيل."
+    }
+   ],
+   "collocation_en": "download an app",
+   "equivalent_ar": "ينزّل تطبيقاً",
+   "example_ar": "يمكنك تنزيل تطبيق لمتابعة عاداتك.",
+   "example_en": "You can download an app to track your habits.",
+   "id": "C0427",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "plug in the phone",
+     "note_ar": "يركز على التوصيل بالمقبس."
+    }
+   ],
+   "collocation_en": "charge the phone",
+   "equivalent_ar": "يشحن الهاتف",
+   "example_ar": "تذكر أن تشحن الهاتف قبل الرحلة.",
+   "example_en": "Remember to charge the phone before the trip.",
+   "id": "C0428",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "set up software",
+     "note_ar": "يشمل الإعداد بعد التثبيت."
+    }
+   ],
+   "collocation_en": "install software",
+   "equivalent_ar": "يثبّت برنامجاً",
+   "example_ar": "ثبّت البرامج من مصادر موثوقة فقط.",
+   "example_en": "Install software only from trusted sources.",
+   "id": "C0429",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "upgrade the system",
+     "note_ar": "قد يعني الانتقال إلى إصدار أحدث أكبر."
+    }
+   ],
+   "collocation_en": "update the system",
+   "equivalent_ar": "يحدّث النظام",
+   "example_ar": "حدّث النظام لإصلاح المشكلة.",
+   "example_en": "Update the system to fix the problem.",
+   "id": "C0430",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "open an account",
+     "note_ar": "يُستخدم أيضاً للحسابات عموماً."
+    }
+   ],
+   "collocation_en": "create an account",
+   "equivalent_ar": "ينشئ حساباً",
+   "example_ar": "أنشئ حساباً بعنوان بريدك الإلكتروني.",
+   "example_en": "Create an account with your email address.",
+   "id": "C0431",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "sign in to your account",
+     "note_ar": "بديل شائع جداً."
+    }
+   ],
+   "collocation_en": "log in to your account",
+   "equivalent_ar": "يسجّل الدخول إلى حسابه",
+   "example_ar": "سجّل الدخول إلى حسابك لرؤية الرسالة.",
+   "example_en": "Log in to your account to see the message.",
+   "id": "C0432",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "type your password",
+     "note_ar": "يركّز على الكتابة بلوحة المفاتيح."
+    }
+   ],
+   "collocation_en": "enter your password",
+   "equivalent_ar": "يدخل كلمة المرور",
+   "example_ar": "أدخل كلمة المرور بعناية.",
+   "example_en": "Enter your password carefully.",
+   "id": "C0433",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "follow a link",
+     "note_ar": "يعني الانتقال عبر الرابط."
+    }
+   ],
+   "collocation_en": "click on a link",
+   "equivalent_ar": "ينقر على رابط",
+   "example_ar": "انقر على رابط لفتح الصفحة.",
+   "example_en": "Click on a link to open the page.",
+   "id": "C0434",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "visit a website",
+     "note_ar": "يركّز على الزيارة لا الفتح."
+    }
+   ],
+   "collocation_en": "open a website",
+   "equivalent_ar": "يفتح موقعاً إلكترونياً",
+   "example_ar": "افتح موقعاً إلكترونياً في علامة تبويب جديدة.",
+   "example_en": "Open a website in a new tab.",
+   "id": "C0435",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "look up online",
+     "note_ar": "يُستخدم للبحث عن معلومة محددة."
+    }
+   ],
+   "collocation_en": "search online",
+   "equivalent_ar": "يبحث عبر الإنترنت",
+   "example_ar": "ابحث عبر الإنترنت عن العنوان.",
+   "example_en": "Search online for the address.",
+   "id": "C0436",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "post a photo",
+     "note_ar": "يعني النشر على صفحة أو حساب."
+    }
+   ],
+   "collocation_en": "share a photo",
+   "equivalent_ar": "يشارك صورة",
+   "example_ar": "شارك صورة مع عائلتك.",
+   "example_en": "Share a photo with your family.",
+   "id": "C0437",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "post a video",
+     "note_ar": "يركّز على النشر لا الرفع التقني."
+    }
+   ],
+   "collocation_en": "upload a video",
+   "equivalent_ar": "يرفع مقطع فيديو",
+   "example_ar": "ارفع مقطع فيديو إلى المنصة.",
+   "example_en": "Upload a video to the platform.",
+   "id": "C0438",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "plug in your phone",
+     "note_ar": "يعني توصيله بالشاحن."
+    }
+   ],
+   "collocation_en": "charge your phone",
+   "equivalent_ar": "يشحن هاتفه",
+   "example_ar": "اشحن هاتفك قبل الرحلة.",
+   "example_en": "Charge your phone before the trip.",
+   "id": "C0439",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "join a Wi-Fi network",
+     "note_ar": "يُستخدم عند اختيار الشبكة."
+    }
+   ],
+   "collocation_en": "connect to Wi-Fi",
+   "equivalent_ar": "يتصل بشبكة الواي فاي",
+   "example_ar": "اتصل بشبكة الواي فاي في المكتبة.",
+   "example_en": "Connect to Wi-Fi at the library.",
+   "id": "C0440",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "go offline",
+     "note_ar": "يعني أن تصبح غير متصل."
+    }
+   ],
+   "collocation_en": "disconnect from the internet",
+   "equivalent_ar": "يفصل الاتصال بالإنترنت",
+   "example_ar": "افصل الاتصال بالإنترنت أثناء الاختبار.",
+   "example_en": "Disconnect from the internet during the test.",
+   "id": "C0441",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "store a file",
+     "note_ar": "يعني التخزين عموماً."
+    }
+   ],
+   "collocation_en": "save a file",
+   "equivalent_ar": "يحفظ ملفاً",
+   "example_ar": "احفظ الملف قبل إغلاق البرنامج.",
+   "example_en": "Save a file before closing the program.",
+   "id": "C0442",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "remove a file",
+     "note_ar": "أعمّ وأكثر رسمية قليلاً."
+    }
+   ],
+   "collocation_en": "delete a file",
+   "equivalent_ar": "يحذف ملفاً",
+   "example_ar": "احذف ملفاً لم تعد تحتاج إليه.",
+   "example_en": "Delete a file you no longer need.",
+   "id": "C0443",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "duplicate a file",
+     "note_ar": "ينشئ نسخة مطابقة."
+    }
+   ],
+   "collocation_en": "copy a file",
+   "equivalent_ar": "ينسخ ملفاً",
+   "example_ar": "انسخ ملفاً إلى المجلد الجديد.",
+   "example_en": "Copy a file to the new folder.",
+   "id": "C0444",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "make a backup",
+     "note_ar": "اسم شائع للنسخة الاحتياطية."
+    }
+   ],
+   "collocation_en": "back up your data",
+   "equivalent_ar": "ينسخ بياناته احتياطياً",
+   "example_ar": "انسخ بياناتك احتياطياً كل أسبوع.",
+   "example_en": "Back up your data every week.",
+   "id": "C0445",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "reboot the computer",
+     "note_ar": "مصطلح تقني أكثر."
+    }
+   ],
+   "collocation_en": "restart the computer",
+   "equivalent_ar": "يعيد تشغيل الحاسوب",
+   "example_ar": "أعد تشغيل الحاسوب بعد التحديث.",
+   "example_en": "Restart the computer after the update.",
+   "id": "C0446",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "enable airplane mode",
+     "note_ar": "أكثر رسمية وتقنية."
+    }
+   ],
+   "collocation_en": "turn on airplane mode",
+   "equivalent_ar": "يفعّل وضع الطيران",
+   "example_ar": "فعّل وضع الطيران أثناء الرحلة.",
+   "example_en": "Turn on airplane mode during the flight.",
+   "id": "C0447",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "capture the screen",
+     "note_ar": "وصف تقني أعمّ."
+    }
+   ],
+   "collocation_en": "take a screenshot",
+   "equivalent_ar": "يلتقط لقطة شاشة",
+   "example_ar": "التقط لقطة شاشة لرسالة الخطأ.",
+   "example_en": "Take a screenshot of the error message.",
+   "id": "C0448",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "text someone",
+     "note_ar": "يعني مراسلة شخص برسالة نصية."
+    }
+   ],
+   "collocation_en": "send a message",
+   "equivalent_ar": "يرسل رسالة",
+   "example_ar": "أرسل رسالة عند وصولك.",
+   "example_en": "Send a message when you arrive.",
+   "id": "C0449",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "have a video call",
+     "note_ar": "يركّز على إجراء المكالمة نفسها."
+    }
+   ],
+   "collocation_en": "make a video call",
+   "equivalent_ar": "يجري مكالمة فيديو",
+   "example_ar": "أجرِ مكالمة فيديو مع صديقك.",
+   "example_en": "Make a video call with your friend.",
+   "id": "C0450",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "attend an online meeting",
+     "note_ar": "يعني الحضور والمشاركة."
+    }
+   ],
+   "collocation_en": "join an online meeting",
+   "equivalent_ar": "ينضم إلى اجتماع عبر الإنترنت",
+   "example_ar": "انضم إلى اجتماع عبر الإنترنت في الساعة التاسعة.",
+   "example_en": "Join an online meeting at nine.",
+   "id": "C0451",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "watch a video online",
+     "note_ar": "أبسط وأعمّ."
+    }
+   ],
+   "collocation_en": "stream a video",
+   "equivalent_ar": "يشاهد مقطع فيديو بالبث عبر الإنترنت دون تنزيله",
+   "example_ar": "يمكنك مشاهدة مقطع فيديو عبر الإنترنت دون تنزيله.",
+   "example_en": "You can stream a video without downloading it.",
+   "id": "C0452",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "configure a new phone",
+     "note_ar": "مصطلح تقني أكثر."
+    }
+   ],
+   "collocation_en": "set up a new phone",
+   "equivalent_ar": "يعدّ هاتفاً جديداً",
+   "example_ar": "أعدّ هاتفاً جديداً في بضع دقائق.",
+   "example_en": "Set up a new phone in a few minutes.",
+   "id": "C0453",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "guard your privacy",
+     "note_ar": "بديل رسمي قليلاً."
+    }
+   ],
+   "collocation_en": "protect your privacy",
+   "equivalent_ar": "يحمي خصوصيته",
+   "example_ar": "احمِ خصوصيتك بكلمات مرور قوية.",
+   "example_en": "Protect your privacy with strong passwords.",
+   "id": "C0454",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "ban a user",
+     "note_ar": "أقوى ويعني المنع الكامل غالباً."
+    }
+   ],
+   "collocation_en": "block a user",
+   "equivalent_ar": "يحظر مستخدماً",
+   "example_ar": "احظر مستخدماً يرسل رسائل غير مرغوب فيها.",
+   "example_en": "Block a user who sends unwanted messages.",
+   "id": "C0455",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "report an issue",
+     "note_ar": "شائع في الدعم التقني."
+    }
+   ],
+   "collocation_en": "report a problem",
+   "equivalent_ar": "يبلّغ عن مشكلة",
+   "example_ar": "بلّغ عن مشكلة عبر صفحة المساعدة.",
+   "example_en": "Report a problem through the help page.",
+   "id": "C0456",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "view your notifications",
+     "note_ar": "يعني عرضها فقط."
+    }
+   ],
+   "collocation_en": "check your notifications",
+   "equivalent_ar": "يتحقق من إشعاراته",
+   "example_ar": "تحقق من إشعاراتك في الصباح.",
+   "example_en": "Check your notifications in the morning.",
+   "id": "C0457",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "change the settings",
+     "note_ar": "أعمّ وأبسط."
+    }
+   ],
+   "collocation_en": "adjust the settings",
+   "equivalent_ar": "يعدّل الإعدادات",
+   "example_ar": "عدّل الإعدادات لتوفير البطارية.",
+   "example_en": "Adjust the settings to save battery.",
+   "id": "C0458",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "the battery dies",
+     "note_ar": "تعبير يومي شائع."
+    }
+   ],
+   "collocation_en": "run out of battery",
+   "equivalent_ar": "تنفد بطارية الجهاز",
+   "example_ar": "قد تنفد بطارية هاتفي قريباً.",
+   "example_en": "My phone may run out of battery soon.",
+   "id": "C0459",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "informal",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "get good reception",
+     "note_ar": "يركّز على جودة الاستقبال."
+    }
+   ],
+   "collocation_en": "have a strong signal",
+   "equivalent_ar": "لديه إشارة قوية",
+   "example_ar": "لدينا إشارة قوية في المدينة.",
+   "example_en": "We have a strong signal in the city.",
+   "id": "C0460",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "technology"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "pouring rain",
+     "note_ar": "أقوى، وتعني مطراً منهمراً بشدة."
+    }
+   ],
+   "collocation_en": "heavy rain",
+   "equivalent_ar": "مطر غزير",
+   "example_ar": "أغرق المطر الغزير الشوارع قرب مدرستنا.",
+   "example_en": "Heavy rain flooded the streets near our school.",
+   "id": "C0461",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment",
+    "weather"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "powerful wind",
+     "note_ar": "بديل قريب، ويُستخدم في الوصف العام."
+    }
+   ],
+   "collocation_en": "strong wind",
+   "equivalent_ar": "رياح قوية",
+   "example_ar": "أطاحت رياح قوية بالأوراق عن الطاولة.",
+   "example_en": "A strong wind blew the papers off the table.",
+   "id": "C0462",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment",
+    "weather"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "bright day",
+     "note_ar": "يعني يوماً صافياً مضيئاً."
+    }
+   ],
+   "collocation_en": "sunny day",
+   "equivalent_ar": "يوم مشمس",
+   "example_ar": "تناولنا طعامنا في الحديقة في يوم مشمس.",
+   "example_en": "We had a picnic in the park on a sunny day.",
+   "id": "C0463",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment",
+    "weather"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "overcast sky",
+     "note_ar": "تعني سماء مغطاة بالغيوم تماماً."
+    }
+   ],
+   "collocation_en": "cloudy sky",
+   "equivalent_ar": "سماء غائمة",
+   "example_ar": "جعلت السماء الغائمة فترة ما بعد الظهر باردة.",
+   "example_en": "The cloudy sky made the afternoon feel cool.",
+   "id": "C0464",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment",
+    "weather"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "chilly weather",
+     "note_ar": "تعني طقساً بارداً قليلاً."
+    }
+   ],
+   "collocation_en": "cold weather",
+   "equivalent_ar": "طقس بارد",
+   "example_ar": "ارتدِ معطفاً دافئاً في الطقس البارد.",
+   "example_en": "Wear a warm coat in cold weather.",
+   "id": "C0465",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment",
+    "weather"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "warm weather",
+     "note_ar": "تعني طقساً دافئاً، وهي أخف من الحار."
+    }
+   ],
+   "collocation_en": "hot weather",
+   "equivalent_ar": "طقس حار",
+   "example_ar": "اشرب ماءً كثيراً في الطقس الحار.",
+   "example_en": "Drink plenty of water in hot weather.",
+   "id": "C0466",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment",
+    "weather"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "clean air",
+     "note_ar": "تركز على خلو الهواء من التلوث."
+    }
+   ],
+   "collocation_en": "fresh air",
+   "equivalent_ar": "هواء منعش",
+   "example_ar": "افتح النافذة ودع بعض الهواء المنعش يدخل.",
+   "example_en": "Open the window and let in some fresh air.",
+   "id": "C0467",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment",
+    "weather"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "safe drinking water",
+     "note_ar": "تعني ماءً صالحاً للشرب بأمان."
+    }
+   ],
+   "collocation_en": "clean water",
+   "equivalent_ar": "ماء نظيف",
+   "example_ar": "كل قرية تحتاج إلى ماء نظيف للحياة اليومية.",
+   "example_en": "Every village needs clean water for daily life.",
+   "id": "C0468",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "green area",
+     "note_ar": "بديل عام للمساحة المزروعة."
+    }
+   ],
+   "collocation_en": "green space",
+   "equivalent_ar": "مساحة خضراء",
+   "example_ar": "بنت المدينة مساحة خضراء جديدة للعائلات.",
+   "example_en": "The city built a new green space for families.",
+   "id": "C0469",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "polluted air",
+     "note_ar": "تعني الهواء الملوث نفسه."
+    }
+   ],
+   "collocation_en": "air pollution",
+   "equivalent_ar": "تلوث الهواء",
+   "example_ar": "تلوث الهواء مشكلة خطيرة في المدن الكبيرة.",
+   "example_en": "Air pollution is a serious problem in big cities.",
+   "id": "C0470",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "polluted water",
+     "note_ar": "تعني الماء الملوث نفسه."
+    }
+   ],
+   "collocation_en": "water pollution",
+   "equivalent_ar": "تلوث الماء",
+   "example_ar": "يضر تلوث الماء بالأسماك والحيوانات الأخرى.",
+   "example_en": "Water pollution harms fish and other animals.",
+   "id": "C0471",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "changing climate",
+     "note_ar": "تعبير وصفي أعم."
+    }
+   ],
+   "collocation_en": "climate change",
+   "equivalent_ar": "تغيّر المناخ",
+   "example_ar": "يؤثر تغيّر المناخ في المزارع حول العالم.",
+   "example_en": "Climate change affects farms around the world.",
+   "id": "C0472",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment",
+    "weather"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "rising global temperatures",
+     "note_ar": "تعني ارتفاع درجات الحرارة عالمياً."
+    }
+   ],
+   "collocation_en": "global warming",
+   "equivalent_ar": "الاحترار العالمي",
+   "example_ar": "يرفع الاحترار العالمي درجات الحرارة في مناطق كثيرة.",
+   "example_en": "Global warming is raising temperatures in many regions.",
+   "id": "C0473",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "formal",
+   "topic_tags": [
+    "environment",
+    "weather"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "natural catastrophe",
+     "note_ar": "أقوى، وتُستخدم للكوارث الكبيرة جداً."
+    }
+   ],
+   "collocation_en": "natural disaster",
+   "equivalent_ar": "كارثة طبيعية",
+   "example_ar": "استعدت المدينة لكارثة طبيعية محتملة.",
+   "example_en": "The town prepared for a possible natural disaster.",
+   "id": "C0474",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment",
+    "weather"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "deep snow",
+     "note_ar": "تركز على عمق الثلج المتراكم."
+    }
+   ],
+   "collocation_en": "heavy snow",
+   "equivalent_ar": "ثلج كثيف",
+   "example_ar": "أغلق الثلج الكثيف الطريق إلى القرية.",
+   "example_en": "Heavy snow closed the road to the village.",
+   "id": "C0475",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment",
+    "weather"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "dense fog",
+     "note_ar": "بديل رسمي قليلاً للمعنى نفسه."
+    }
+   ],
+   "collocation_en": "thick fog",
+   "equivalent_ar": "ضباب كثيف",
+   "example_ar": "جعل الضباب الكثيف القيادة صعبة هذا الصباح.",
+   "example_en": "Thick fog made driving difficult this morning.",
+   "id": "C0476",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment",
+    "weather"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "blue sky",
+     "note_ar": "تركز على لون السماء في النهار."
+    }
+   ],
+   "collocation_en": "clear sky",
+   "equivalent_ar": "سماء صافية",
+   "example_ar": "استطعنا رؤية نجوم كثيرة تحت سماء صافية.",
+   "example_en": "We could see many stars under a clear sky.",
+   "id": "C0477",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment",
+    "weather"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "rising temperature",
+     "note_ar": "يصف درجة حرارة آخذة في الارتفاع."
+    }
+   ],
+   "collocation_en": "high temperature",
+   "equivalent_ar": "درجة حرارة مرتفعة",
+   "example_ar": "جعلت درجة الحرارة المرتفعة الغرفة غير مريحة.",
+   "example_en": "The high temperature made the room uncomfortable.",
+   "id": "C0478",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment",
+    "weather"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "freezing temperature",
+     "note_ar": "يصف درجة حرارة شديدة الانخفاض."
+    }
+   ],
+   "collocation_en": "low temperature",
+   "equivalent_ar": "درجة حرارة منخفضة",
+   "example_ar": "قد تموت النباتات عند درجة حرارة منخفضة جداً.",
+   "example_en": "Plants may die at a very low temperature.",
+   "id": "C0479",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment",
+    "weather"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "conserve water",
+     "note_ar": "رسمية أكثر، وتعني الحفاظ على الماء."
+    }
+   ],
+   "collocation_en": "save water",
+   "equivalent_ar": "توفير الماء",
+   "example_ar": "أغلق الصنبور لتوفير الماء.",
+   "example_en": "Turn off the tap to save water.",
+   "id": "C0480",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "conserve energy",
+     "note_ar": "رسمية أكثر، وتعني الحفاظ على الطاقة."
+    }
+   ],
+   "collocation_en": "save energy",
+   "equivalent_ar": "توفير الطاقة",
+   "example_ar": "نوفّر الطاقة بإطفاء الأنوار غير المستخدمة.",
+   "example_en": "We save energy by turning off unused lights.",
+   "id": "C0481",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "grow trees",
+     "note_ar": "تركز على نمو الأشجار ورعايتها."
+    }
+   ],
+   "collocation_en": "plant trees",
+   "equivalent_ar": "زراعة الأشجار",
+   "example_ar": "يزرع الطلاب الأشجار حول مدرستهم كل ربيع.",
+   "example_en": "Students plant trees around their school every spring.",
+   "id": "C0482",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "preserve nature",
+     "note_ar": "تعني صون الطبيعة والحفاظ عليها."
+    }
+   ],
+   "collocation_en": "protect nature",
+   "equivalent_ar": "حماية الطبيعة",
+   "example_ar": "يجب أن نحمي الطبيعة من أجل الأجيال القادمة.",
+   "example_en": "We must protect nature for future generations.",
+   "id": "C0483",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "reuse plastic",
+     "note_ar": "تعني إعادة استخدام البلاستيك دون معالجته."
+    }
+   ],
+   "collocation_en": "recycle plastic",
+   "equivalent_ar": "إعادة تدوير البلاستيك",
+   "example_ar": "تعيد مدينتنا تدوير القوارير البلاستيكية كل أسبوع.",
+   "example_en": "Our town recycles plastic bottles every week.",
+   "id": "C0484",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "cut waste",
+     "note_ar": "تعني خفض النفايات، وهي شائعة في العناوين."
+    }
+   ],
+   "collocation_en": "reduce waste",
+   "equivalent_ar": "تقليل النفايات",
+   "example_ar": "يساعد استخدام الأكياس القماشية على تقليل النفايات.",
+   "example_en": "Using cloth bags helps reduce waste.",
+   "id": "C0485",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "throw away rubbish",
+     "note_ar": "بديل صحيح مع اختلاف بسيط في الرسمية أو السياق."
+    }
+   ],
+   "collocation_en": "throw away trash",
+   "equivalent_ar": "رمي القمامة",
+   "example_ar": "من فضلك ارمِ القمامة في سلة المهملات.",
+   "example_en": "Please throw away trash in the bin.",
+   "id": "C0486",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "collect litter",
+     "note_ar": "بديل قريب، ويُستخدم في الحملات المنظمة."
+    }
+   ],
+   "collocation_en": "pick up litter",
+   "equivalent_ar": "جمع المخلفات",
+   "example_ar": "يجمع المتطوعون المخلفات في الحديقة أيام الجمعة.",
+   "example_en": "Volunteers pick up litter in the park on Fridays.",
+   "id": "C0487",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "solar power",
+     "note_ar": "تعني الكهرباء المولدة من الشمس."
+    }
+   ],
+   "collocation_en": "solar energy",
+   "equivalent_ar": "طاقة شمسية",
+   "example_ar": "يمكن للطاقة الشمسية تشغيل البيوت والمدارس.",
+   "example_en": "Solar energy can power homes and schools.",
+   "id": "C0488",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "wind power",
+     "note_ar": "تعني الكهرباء المولدة من الرياح."
+    }
+   ],
+   "collocation_en": "wind energy",
+   "equivalent_ar": "طاقة الرياح",
+   "example_ar": "طاقة الرياح شائعة في المناطق الساحلية.",
+   "example_en": "Wind energy is common in coastal areas.",
+   "id": "C0489",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "clean energy",
+     "note_ar": "تركز على قلة التلوث."
+    }
+   ],
+   "collocation_en": "renewable energy",
+   "equivalent_ar": "طاقة متجددة",
+   "example_ar": "تأتي الطاقة المتجددة من الشمس والرياح.",
+   "example_en": "Renewable energy comes from the sun and wind.",
+   "id": "C0490",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "threatened species",
+     "note_ar": "أوسع، وتشمل الأنواع المهددة بدرجات مختلفة."
+    }
+   ],
+   "collocation_en": "endangered species",
+   "equivalent_ar": "أنواع مهددة بالانقراض",
+   "example_ar": "هذه الغابة موطن لعدة أنواع مهددة بالانقراض.",
+   "example_en": "This forest is home to several endangered species.",
+   "id": "C0491",
+   "level": "B2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "formal",
+   "topic_tags": [
+    "environment"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "wildlife",
+     "note_ar": "اسم عام للحيوانات والنباتات البرية."
+    }
+   ],
+   "collocation_en": "wild animals",
+   "equivalent_ar": "حيوانات برية",
+   "example_ar": "تحتاج الحيوانات البرية إلى أماكن آمنة للعيش.",
+   "example_en": "Wild animals need safe places to live.",
+   "id": "C0492",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "sea-level rise",
+     "note_ar": "تعني ارتفاع مستوى سطح البحر."
+    }
+   ],
+   "collocation_en": "sea level",
+   "equivalent_ar": "مستوى سطح البحر",
+   "example_ar": "تقع المدينة على ارتفاع أمتار قليلة فقط فوق مستوى سطح البحر.",
+   "example_en": "The town is only a few meters above sea level.",
+   "id": "C0493",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "weather report",
+     "note_ar": "تعني تقرير الطقس أو نشرة الطقس."
+    }
+   ],
+   "collocation_en": "weather forecast",
+   "equivalent_ar": "توقعات الطقس",
+   "example_ar": "تقول توقعات الطقس إن المطر سيهطل غداً.",
+   "example_en": "The weather forecast says it will rain tomorrow.",
+   "id": "C0494",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment",
+    "weather"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "severe storm",
+     "note_ar": "رسمية أكثر، وتُستخدم في التحذيرات."
+    }
+   ],
+   "collocation_en": "heavy storm",
+   "equivalent_ar": "عاصفة شديدة",
+   "example_ar": "ألحقت عاصفة شديدة أضراراً بالأشجار على طول الساحل.",
+   "example_en": "A heavy storm damaged trees along the coast.",
+   "id": "C0495",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "environment",
+    "weather"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "put money aside",
+     "note_ar": "تعني تخصيص مال ووضعه جانباً."
+    }
+   ],
+   "collocation_en": "save money",
+   "equivalent_ar": "ادخار المال",
+   "example_ar": "تدّخر المال كل شهر لشراء حاسوب جديد.",
+   "example_en": "She saves money every month for a new computer.",
+   "id": "C0496",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "spend cash",
+     "note_ar": "تركز على النقد المتاح للإنفاق."
+    }
+   ],
+   "collocation_en": "spend money",
+   "equivalent_ar": "إنفاق المال",
+   "example_ar": "لا تنفق المال على أشياء لا تحتاج إليها.",
+   "example_en": "Do not spend money on things you do not need.",
+   "id": "C0497",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "earn a living",
+     "note_ar": "تعني كسب ما يكفي للمعيشة."
+    }
+   ],
+   "collocation_en": "make money",
+   "equivalent_ar": "كسب المال",
+   "example_ar": "يكسب المال من إصلاح الدراجات.",
+   "example_en": "He makes money by repairing bicycles.",
+   "id": "C0498",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "earn an income",
+     "note_ar": "رسمية أكثر، وتعني تحقيق دخل."
+    }
+   ],
+   "collocation_en": "earn money",
+   "equivalent_ar": "كسب المال بالعمل",
+   "example_ar": "يمكن للطلاب كسب المال بالعمل خلال عطلة الصيف.",
+   "example_en": "Students can earn money during the summer holiday.",
+   "id": "C0499",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "throw money away",
+     "note_ar": "تعبير مجازي يعني إضاعة المال عبثاً."
+    }
+   ],
+   "collocation_en": "waste money",
+   "equivalent_ar": "إهدار المال",
+   "example_ar": "شراء أحذية رديئة الجودة قد يهدر المال.",
+   "example_en": "Buying poor-quality shoes can waste money.",
+   "id": "C0500",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "pay in cash",
+     "note_ar": "بديل شائع جداً للمعنى نفسه."
+    }
+   ],
+   "collocation_en": "pay cash",
+   "equivalent_ar": "الدفع نقداً",
+   "example_ar": "يمكنك الدفع نقداً عند صندوق الدفع.",
+   "example_en": "You can pay cash at the counter.",
+   "id": "C0501",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "pay with a card",
+     "note_ar": "بديل شائع للمعنى نفسه."
+    }
+   ],
+   "collocation_en": "pay by card",
+   "equivalent_ar": "الدفع بالبطاقة",
+   "example_ar": "أدفع بالبطاقة عادةً في المتجر الكبير.",
+   "example_en": "I usually pay by card at the supermarket.",
+   "id": "C0502",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "fair price",
+     "note_ar": "تعني سعراً عادلاً للطرفين."
+    }
+   ],
+   "collocation_en": "reasonable price",
+   "equivalent_ar": "سعر معقول",
+   "example_ar": "يبيعون خبزاً طازجاً بسعر معقول.",
+   "example_en": "They sell fresh bread at a reasonable price.",
+   "id": "C0503",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "steep price",
+     "note_ar": "عامية قليلاً، وتعني سعراً مرتفعاً جداً."
+    }
+   ],
+   "collocation_en": "high price",
+   "equivalent_ar": "سعر مرتفع",
+   "example_ar": "منع السعر المرتفع كثيراً من الناس من شرائه.",
+   "example_en": "The high price stopped many people from buying it.",
+   "id": "C0504",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "affordable price",
+     "note_ar": "يعني سعراً في متناول اليد."
+    }
+   ],
+   "collocation_en": "low price",
+   "equivalent_ar": "سعر منخفض",
+   "example_ar": "يقدم هذا المتجر الخضار بسعر منخفض.",
+   "example_en": "This shop offers vegetables at a low price.",
+   "id": "C0505",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "special deal",
+     "note_ar": "تعني صفقة أو عرضاً مميزاً."
+    }
+   ],
+   "collocation_en": "special offer",
+   "equivalent_ar": "عرض خاص",
+   "example_ar": "يوجد عرض خاص على الدفاتر هذا الأسبوع.",
+   "example_en": "There is a special offer on notebooks this week.",
+   "id": "C0506",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "huge discount",
+     "note_ar": "تعني خصماً ضخماً."
+    }
+   ],
+   "collocation_en": "big discount",
+   "equivalent_ar": "خصم كبير",
+   "example_ar": "يقدم المتجر خصماً كبيراً على المعاطف الشتوية.",
+   "example_en": "The store gives a big discount on winter coats.",
+   "id": "C0507",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "do the shopping",
+     "note_ar": "تعني شراء حاجات البيت المعتادة."
+    }
+   ],
+   "collocation_en": "go shopping",
+   "equivalent_ar": "الذهاب للتسوق",
+   "example_ar": "نذهب للتسوق لشراء الطعام كل يوم سبت.",
+   "example_en": "We go shopping for food every Saturday.",
+   "id": "C0508",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "grocery list",
+     "note_ar": "خاصة بمواد الطعام والبقالة."
+    }
+   ],
+   "collocation_en": "shopping list",
+   "equivalent_ar": "قائمة التسوق",
+   "example_ar": "اكتب الحليب والبيض في قائمة التسوق.",
+   "example_en": "Write milk and eggs on the shopping list.",
+   "id": "C0509",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "carrier bag",
+     "note_ar": "شائعة في الإنجليزية البريطانية."
+    }
+   ],
+   "collocation_en": "shopping bag",
+   "equivalent_ar": "حقيبة تسوق",
+   "example_ar": "ضع التفاح في حقيبة تسوق.",
+   "example_en": "Put the apples in a shopping bag.",
+   "id": "C0510",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "shopping mall",
+     "note_ar": "تعني مركز تسوق كبيراً، وهي شائعة في أمريكا."
+    }
+   ],
+   "collocation_en": "shopping center",
+   "equivalent_ar": "مركز تسوق",
+   "example_ar": "في مركز التسوق الجديد محلات صغيرة كثيرة.",
+   "example_en": "The new shopping center has many small shops.",
+   "id": "C0511",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "shop online",
+     "note_ar": "فعل يعني التسوق عبر الإنترنت."
+    }
+   ],
+   "collocation_en": "online shopping",
+   "equivalent_ar": "تسوق عبر الإنترنت",
+   "example_ar": "يوفّر التسوق عبر الإنترنت الوقت للعائلات المشغولة.",
+   "example_en": "Online shopping saves time for busy families.",
+   "id": "C0512",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "browse the shops",
+     "note_ar": "تعني التجول في المحلات للاطلاع."
+    }
+   ],
+   "collocation_en": "window shopping",
+   "equivalent_ar": "التفرج على واجهات المحلات",
+   "example_ar": "تفرجنا على واجهات المحلات دون شراء أي شيء.",
+   "example_en": "We went window shopping without buying anything.",
+   "id": "C0513",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "informal",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "shop around",
+     "note_ar": "تعني البحث في محلات عدة عن أفضل سعر."
+    }
+   ],
+   "collocation_en": "compare prices",
+   "equivalent_ar": "مقارنة الأسعار",
+   "example_ar": "قارن الأسعار قبل شراء هاتف.",
+   "example_en": "Compare prices before you buy a phone.",
+   "id": "C0514",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "receive a refund",
+     "note_ar": "رسمية أكثر للمعنى نفسه."
+    }
+   ],
+   "collocation_en": "get a refund",
+   "equivalent_ar": "استرداد المبلغ",
+   "example_ar": "يمكنك استرداد المبلغ إذا كان القميص تالفاً.",
+   "example_en": "You can get a refund if the shirt is damaged.",
+   "id": "C0515",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "save the receipt",
+     "note_ar": "بديل شائع للمعنى نفسه."
+    }
+   ],
+   "collocation_en": "keep the receipt",
+   "equivalent_ar": "الاحتفاظ بالإيصال",
+   "example_ar": "احتفظ بالإيصال تحسباً لحاجتك إلى إرجاعه.",
+   "example_en": "Keep the receipt in case you need to return it.",
+   "id": "C0516",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "free shipping",
+     "note_ar": "شائعة في المتاجر الإلكترونية."
+    }
+   ],
+   "collocation_en": "free delivery",
+   "equivalent_ar": "توصيل مجاني",
+   "example_ar": "يقدم هذا الموقع توصيلاً مجانياً للطلبات الكبيرة.",
+   "example_en": "This website offers free delivery for large orders.",
+   "id": "C0517",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "delivery fee",
+     "note_ar": "بديل شائع للمعنى نفسه."
+    }
+   ],
+   "collocation_en": "delivery charge",
+   "equivalent_ar": "رسوم التوصيل",
+   "example_ar": "رسوم التوصيل دولاران.",
+   "example_en": "The delivery charge is two dollars.",
+   "id": "C0518",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "customer support",
+     "note_ar": "تركز على الدعم وحل المشكلات."
+    }
+   ],
+   "collocation_en": "customer service",
+   "equivalent_ar": "خدمة العملاء",
+   "example_ar": "ساعدتني خدمة العملاء على تغيير طلبي.",
+   "example_en": "Customer service helped me change my order.",
+   "id": "C0519",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "business hours",
+     "note_ar": "تعني ساعات دوام العمل عموماً."
+    }
+   ],
+   "collocation_en": "opening hours",
+   "equivalent_ar": "ساعات العمل",
+   "example_ar": "تحقق من ساعات العمل قبل زيارة المتجر.",
+   "example_en": "Check the opening hours before you visit the shop.",
+   "id": "C0520",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "sold out",
+     "note_ar": "تعني أن الكمية كلها بيعت."
+    }
+   ],
+   "collocation_en": "out of stock",
+   "equivalent_ar": "نفد من المخزون",
+   "example_ar": "نفدت الحقيبة الزرقاء من المخزون اليوم.",
+   "example_en": "The blue bag is out of stock today.",
+   "id": "C0521",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "available in store",
+     "note_ar": "تعني متوفراً في المتجر."
+    }
+   ],
+   "collocation_en": "in stock",
+   "equivalent_ar": "متوفر في المخزون",
+   "example_ar": "الأحذية السوداء متوفرة في المخزون لدينا.",
+   "example_en": "We have the black shoes in stock.",
+   "id": "C0522",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "top-selling product",
+     "note_ar": "وصف رسمي للمنتج الأعلى مبيعاً."
+    }
+   ],
+   "collocation_en": "best seller",
+   "equivalent_ar": "الأكثر مبيعاً",
+   "example_ar": "هذا الدفتر البسيط هو الأكثر مبيعاً.",
+   "example_en": "This simple notebook is a best seller.",
+   "id": "C0523",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "completely new",
+     "note_ar": "بديل واضح للمعنى نفسه."
+    }
+   ],
+   "collocation_en": "brand new",
+   "equivalent_ar": "جديد تماماً",
+   "example_ar": "اشترت دراجة جديدة تماماً أمس.",
+   "example_en": "She bought a brand new bicycle yesterday.",
+   "id": "C0524",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "used",
+     "note_ar": "كلمة واحدة تعني مستعملاً."
+    }
+   ],
+   "collocation_en": "second hand",
+   "equivalent_ar": "مستعمل",
+   "example_ar": "اشترى مكتباً مستعملاً لغرفته.",
+   "example_en": "He bought a second-hand desk for his room.",
+   "id": "C0525",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "worth the money",
+     "note_ar": "تعني أنه يستحق ثمنه."
+    }
+   ],
+   "collocation_en": "value for money",
+   "equivalent_ar": "قيمة مقابل المال",
+   "example_ar": "يقدم هذا الفندق قيمة جيدة مقابل المال.",
+   "example_en": "This hotel offers good value for money.",
+   "id": "C0526",
+   "level": "B2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "monthly spending plan",
+     "note_ar": "تعني خطة إنفاق شهرية."
+    }
+   ],
+   "collocation_en": "monthly budget",
+   "equivalent_ar": "ميزانية شهرية",
+   "example_ar": "تشمل ميزانيتنا الشهرية الطعام والمواصلات.",
+   "example_en": "Our monthly budget includes food and transport.",
+   "id": "C0527",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "settle the bill",
+     "note_ar": "رسمية أكثر، وتعني تسوية الفاتورة."
+    }
+   ],
+   "collocation_en": "pay the bill",
+   "equivalent_ar": "دفع الفاتورة",
+   "example_ar": "من فضلك ادفع الفاتورة عند مكتب الاستقبال.",
+   "example_en": "Please pay the bill at the front desk.",
+   "id": "C0528",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "overall cost",
+     "note_ar": "بديل قريب للمعنى نفسه."
+    }
+   ],
+   "collocation_en": "total cost",
+   "equivalent_ar": "التكلفة الإجمالية",
+   "example_ar": "تشمل التكلفة الإجمالية التوصيل.",
+   "example_en": "The total cost includes delivery.",
+   "id": "C0529",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "budget price",
+     "note_ar": "تعني سعراً يناسب الميزانية المحدودة."
+    }
+   ],
+   "collocation_en": "affordable price",
+   "equivalent_ar": "سعر في المتناول",
+   "example_ar": "يبيعون حقائب مدرسية بسعر في المتناول.",
+   "example_en": "They sell school bags at an affordable price.",
+   "id": "C0530",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "money",
+    "shopping"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "call someone",
+     "note_ar": "أبسط وأكثر استعمالاً في الكلام اليومي"
+    }
+   ],
+   "collocation_en": "make a phone call",
+   "equivalent_ar": "إجراء مكالمة هاتفية",
+   "example_ar": "أحتاج إلى إجراء مكالمة هاتفية مع إدارة المدرسة.",
+   "example_en": "I need to make a phone call to the school office.",
+   "id": "C0531",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "communication"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "stay in contact",
+     "note_ar": "أكثر رسمية قليلاً."
+    }
+   ],
+   "collocation_en": "keep in touch",
+   "equivalent_ar": "يبقى على تواصل",
+   "example_ar": "نبقى على تواصل من خلال مكالمات أسبوعية.",
+   "example_en": "We keep in touch through weekly calls.",
+   "id": "C0532",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "communication"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "have a chat",
+     "note_ar": "أخف وأقل رسمية من المحادثة"
+    }
+   ],
+   "collocation_en": "have a conversation",
+   "equivalent_ar": "إجراء محادثة",
+   "example_ar": "أجرينا محادثة طويلة عن خططنا لفصل الصيف.",
+   "example_en": "We had a long conversation about our plans for the summer.",
+   "id": "C0533",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "communication"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "open a conversation",
+     "note_ar": "يستخدم في السياقات الرسمية أكثر."
+    }
+   ],
+   "collocation_en": "start a conversation",
+   "equivalent_ar": "يبدأ محادثة",
+   "example_ar": "من السهل بدء محادثة بتحية بسيطة.",
+   "example_en": "It is easy to start a conversation with a simple greeting.",
+   "id": "C0534",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "communication"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "switch topics",
+     "note_ar": "بديل أخف وأكثر عفوية."
+    }
+   ],
+   "collocation_en": "change the subject",
+   "equivalent_ar": "يغيّر الموضوع",
+   "example_ar": "غيّر الموضوع عندما أصبح السؤال شخصياً.",
+   "example_en": "He changed the subject when the question became personal.",
+   "id": "C0535",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "communication"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "offer advice",
+     "note_ar": "ألطف قليلاً وتعني عرض النصيحة"
+    }
+   ],
+   "collocation_en": "give advice",
+   "equivalent_ar": "تقديم نصيحة",
+   "example_ar": "قدّم لي معلمي نصيحة جيدة عن الدراسة.",
+   "example_en": "My teacher gave me good advice about studying.",
+   "id": "C0536",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "communication"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "follow advice",
+     "note_ar": "تعني اتباع النصيحة خطوة بخطوة"
+    }
+   ],
+   "collocation_en": "take advice",
+   "equivalent_ar": "الأخذ بنصيحة",
+   "example_ar": "أخذ بنصيحة والده وانتظر أسبوعاً آخر.",
+   "example_en": "He took his father's advice and waited another week.",
+   "id": "C0537",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "communication"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "focus on",
+     "note_ar": "تعني التركيز على شيء واحد"
+    }
+   ],
+   "collocation_en": "pay attention to",
+   "equivalent_ar": "الانتباه إلى",
+   "example_ar": "من فضلك انتبه إلى التعليمات المكتوبة على اللوح.",
+   "example_en": "Please pay attention to the instructions on the board.",
+   "id": "C0538",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "communication"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "suggest an idea",
+     "note_ar": "تركز على الفكرة المقترحة"
+    }
+   ],
+   "collocation_en": "make a suggestion",
+   "equivalent_ar": "تقديم اقتراح",
+   "example_ar": "هل يمكنني تقديم اقتراح لمشروع صفنا؟",
+   "example_en": "Can I make a suggestion for our class project?",
+   "id": "C0539",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "communication"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "give your opinion",
+     "note_ar": "شائعة جداً في الكلام اليومي"
+    }
+   ],
+   "collocation_en": "express an opinion",
+   "equivalent_ar": "التعبير عن رأي",
+   "example_ar": "ينبغي أن يحصل الجميع على فرصة للتعبير عن رأيهم.",
+   "example_en": "Everyone should have a chance to express an opinion.",
+   "id": "C0540",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "formal",
+   "topic_tags": [
+    "communication"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "share your thoughts",
+     "note_ar": "تعني مشاركة الأفكار بصورة عامة"
+    }
+   ],
+   "collocation_en": "share an idea",
+   "equivalent_ar": "مشاركة فكرة",
+   "example_ar": "شاركت فكرة ساعدت الفريق كله.",
+   "example_en": "She shared an idea that helped the whole team.",
+   "id": "C0541",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "communication"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "call back",
+     "note_ar": "بديل أقصر وأكثر عفوية."
+    }
+   ],
+   "collocation_en": "return a call",
+   "equivalent_ar": "يعاود الاتصال",
+   "example_ar": "سأعاود الاتصال بك بعد الاجتماع.",
+   "example_en": "I will return your call after the meeting.",
+   "id": "C0542",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "communication"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "contact someone",
+     "note_ar": "فعل واحد مباشر وأكثر رسمية"
+    }
+   ],
+   "collocation_en": "get in touch with",
+   "equivalent_ar": "التواصل مع",
+   "example_ar": "من فضلك تواصل معي صباح الغد.",
+   "example_en": "Please get in touch with me tomorrow morning.",
+   "id": "C0543",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "communication"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "lose contact with",
+     "note_ar": "مرادف واضح بالمعنى نفسه"
+    }
+   ],
+   "collocation_en": "lose touch with",
+   "equivalent_ar": "فقدان التواصل مع",
+   "example_ar": "فقدت التواصل مع زملائي القدامى بعد انتقالنا.",
+   "example_en": "I lost touch with my old classmates after we moved.",
+   "id": "C0544",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "social"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "become friends",
+     "note_ar": "تركز على بداية الصداقة بين شخصين"
+    }
+   ],
+   "collocation_en": "make friends",
+   "equivalent_ar": "تكوين صداقات",
+   "example_ar": "من السهل تكوين صداقات في صف صغير.",
+   "example_en": "It is easy to make friends in a small class.",
+   "id": "C0545",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "social"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "hang out with",
+     "note_ar": "غير رسمية وتعني قضاء وقت ممتع مع الأصدقاء"
+    }
+   ],
+   "collocation_en": "spend time with",
+   "equivalent_ar": "قضاء الوقت مع",
+   "example_ar": "أحب قضاء الوقت مع عائلتي في عطلات نهاية الأسبوع.",
+   "example_en": "I like to spend time with my family at weekends.",
+   "id": "C0546",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "social"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "get on with",
+     "note_ar": "شائعة خاصة في الإنجليزية البريطانية"
+    }
+   ],
+   "collocation_en": "get along with",
+   "equivalent_ar": "الانسجام مع",
+   "example_ar": "تنسجم مع جيرانها جيداً جداً.",
+   "example_en": "She gets along with her neighbours very well.",
+   "id": "C0547",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "social"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "hold a meeting",
+     "note_ar": "أكثر رسمية وتناسب العمل"
+    }
+   ],
+   "collocation_en": "have a meeting",
+   "equivalent_ar": "عقد اجتماع",
+   "example_ar": "نعقد اجتماعاً كل يوم اثنين في الساعة العاشرة.",
+   "example_en": "We have a meeting every Monday at ten.",
+   "id": "C0548",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "communication"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "set up a meeting",
+     "note_ar": "شائعة في بيئة العمل"
+    }
+   ],
+   "collocation_en": "arrange a meeting",
+   "equivalent_ar": "ترتيب اجتماع",
+   "example_ar": "هل يمكننا ترتيب اجتماع ليوم الثلاثاء المقبل؟",
+   "example_en": "Can we arrange a meeting for next Tuesday?",
+   "id": "C0549",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "communication"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "call off a meeting",
+     "note_ar": "فعل مركب شائع بمعنى الإلغاء"
+    }
+   ],
+   "collocation_en": "cancel a meeting",
+   "equivalent_ar": "إلغاء اجتماع",
+   "example_ar": "ألغوا الاجتماع لأن المدير كان مريضاً.",
+   "example_en": "They cancelled the meeting because the manager was ill.",
+   "id": "C0550",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "communication"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "lend a hand",
+     "note_ar": "تعبير اصطلاحي ودود."
+    }
+   ],
+   "collocation_en": "offer help",
+   "equivalent_ar": "يعرض المساعدة",
+   "example_ar": "عرضت المساعدة على الطالب الجديد.",
+   "example_en": "She offered help to the new student.",
+   "id": "C0551",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "social"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "keep your word",
+     "note_ar": "تعني الوفاء بالكلمة المعطاة"
+    }
+   ],
+   "collocation_en": "keep a promise",
+   "equivalent_ar": "الوفاء بوعد",
+   "example_ar": "هو يفي بوعده دائماً، لذلك يثق به الناس.",
+   "example_en": "He always keeps a promise, so people trust him.",
+   "id": "C0552",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "social"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "go back on a promise",
+     "note_ar": "تعني التراجع عن وعد سابق"
+    }
+   ],
+   "collocation_en": "break a promise",
+   "equivalent_ar": "إخلاف وعد",
+   "example_ar": "من فضلك لا تخلف وعداً قطعته لأطفالك.",
+   "example_en": "Please do not break a promise to your children.",
+   "id": "C0553",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "social"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "be honest",
+     "note_ar": "وصف عام للصدق في القول والعمل"
+    }
+   ],
+   "collocation_en": "tell the truth",
+   "equivalent_ar": "قول الحقيقة",
+   "example_ar": "من المهم قول الحقيقة، حتى عندما يكون ذلك صعباً.",
+   "example_en": "It is important to tell the truth, even when it is difficult.",
+   "id": "C0554",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "communication"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "keep something secret",
+     "note_ar": "تستعمل عندما نذكر الشيء نفسه"
+    }
+   ],
+   "collocation_en": "keep a secret",
+   "equivalent_ar": "حفظ سر",
+   "example_ar": "هل يمكنك حفظ سر حتى الغد؟",
+   "example_en": "Can you keep a secret until tomorrow?",
+   "id": "C0555",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "social"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "consider the options",
+     "note_ar": "أعم وأقل تصويراً للمقارنة."
+    }
+   ],
+   "collocation_en": "weigh the options",
+   "equivalent_ar": "يوازن بين الخيارات",
+   "example_ar": "خذ وقتك للموازنة بين الخيارات قبل أن تختار.",
+   "example_en": "Take time to weigh the options before you choose.",
+   "id": "C0556",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "character"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "reach a compromise",
+     "note_ar": "يركز على التنازل المتبادل."
+    }
+   ],
+   "collocation_en": "find common ground",
+   "equivalent_ar": "يجد أرضية مشتركة",
+   "example_ar": "وجد الفريقان أرضية مشتركة وتابعا معاً.",
+   "example_en": "The two teams found common ground and continued together.",
+   "id": "C0557",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "social"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "argue with someone",
+     "note_ar": "تركز على الشخص الذي تجادل معه"
+    }
+   ],
+   "collocation_en": "have an argument",
+   "equivalent_ar": "الدخول في جدال",
+   "example_ar": "دخلا في جدال حول أفضل طريقة للسفر.",
+   "example_en": "They had an argument about the best way to travel.",
+   "id": "C0558",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "communication"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "meet a challenge",
+     "note_ar": "أقل شيوعاً من التركيب الأصلي."
+    }
+   ],
+   "collocation_en": "face a challenge",
+   "equivalent_ar": "يواجه تحدياً",
+   "example_ar": "يواجه كل متعلم تحدياً في البداية.",
+   "example_en": "Every learner faces a challenge at the beginning.",
+   "id": "C0559",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "character"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "say sorry for",
+     "note_ar": "أبسط وأكثر استعمالاً في الكلام اليومي"
+    }
+   ],
+   "collocation_en": "apologize for",
+   "equivalent_ar": "الاعتذار عن",
+   "example_ar": "أعتذر عن الوصول متأخراً إلى الدرس.",
+   "example_en": "I apologize for arriving late to the lesson.",
+   "id": "C0560",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "communication"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "thank someone",
+     "note_ar": "فعل مباشر يعني شكر شخص ما"
+    }
+   ],
+   "collocation_en": "say thank you",
+   "equivalent_ar": "قول شكراً",
+   "example_ar": "قل شكراً دائماً عندما يساعدك شخص ما.",
+   "example_en": "Always say thank you when someone helps you.",
+   "id": "C0561",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "social"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "make a speech",
+     "note_ar": "مرادف شائع خاصة في المناسبات الرسمية"
+    }
+   ],
+   "collocation_en": "give a speech",
+   "equivalent_ar": "إلقاء كلمة",
+   "example_ar": "ألقى مدير المدرسة كلمة قصيرة في بداية العام.",
+   "example_en": "The head teacher gave a short speech at the start of the year.",
+   "id": "C0562",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "formal",
+   "topic_tags": [
+    "communication"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "send an email",
+     "note_ar": "تركز على إرسال البريد لا كتابته"
+    }
+   ],
+   "collocation_en": "write an email",
+   "equivalent_ar": "كتابة بريد إلكتروني",
+   "example_ar": "سأكتب بريداً إلكترونياً إلى معلمي الليلة.",
+   "example_en": "I will write an email to my teacher tonight.",
+   "id": "C0563",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "communication"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "respond to a message",
+     "note_ar": "أكثر رسمية قليلاً"
+    }
+   ],
+   "collocation_en": "reply to a message",
+   "equivalent_ar": "الرد على رسالة",
+   "example_ar": "ردت على رسالتي خلال ساعة واحدة.",
+   "example_en": "She replied to my message within an hour.",
+   "id": "C0564",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "communication"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "talk clearly",
+     "note_ar": "أقل رسمية قليلاً."
+    }
+   ],
+   "collocation_en": "speak clearly",
+   "equivalent_ar": "يتحدث بوضوح",
+   "example_ar": "يرجى التحدث بوضوح حتى يتمكن الجميع من المتابعة.",
+   "example_en": "Please speak clearly so everyone can follow.",
+   "id": "C0565",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "communication"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "be happy",
+     "note_ar": "وصف للحالة بصورة عامة"
+    }
+   ],
+   "collocation_en": "feel happy",
+   "equivalent_ar": "الشعور بالسعادة",
+   "example_ar": "أشعر بالسعادة عندما أرى عائلتي مجتمعة.",
+   "example_en": "I feel happy when I see my family together.",
+   "id": "C0566",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "emotions"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "be sad",
+     "note_ar": "وصف للحالة بصورة عامة"
+    }
+   ],
+   "collocation_en": "feel sad",
+   "equivalent_ar": "الشعور بالحزن",
+   "example_ar": "شعرت بالحزن عندما انتقلت صديقتها إلى مدينة أخرى.",
+   "example_en": "She felt sad when her friend moved to another city.",
+   "id": "C0567",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "emotions"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "take pride in",
+     "note_ar": "يتبعه اسم أو فعل بصيغة المصدر المضاف إليه حرف الجر."
+    }
+   ],
+   "collocation_en": "feel proud",
+   "equivalent_ar": "يشعر بالفخر",
+   "example_ar": "يشعر الوالدان بالفخر عندما يجتهد أبناؤهما.",
+   "example_en": "Parents feel proud when their children work hard.",
+   "id": "C0568",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "emotions"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "be nervous",
+     "note_ar": "وصف للحالة بصورة عامة"
+    }
+   ],
+   "collocation_en": "feel nervous",
+   "equivalent_ar": "الشعور بالتوتر",
+   "example_ar": "يشعر بالتوتر قبل التحدث أمام الصف.",
+   "example_en": "He feels nervous before speaking in front of the class.",
+   "id": "C0569",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "emotions"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "be confident",
+     "note_ar": "تصف الشخص الواثق بصورة عامة"
+    }
+   ],
+   "collocation_en": "feel confident",
+   "equivalent_ar": "الشعور بالثقة",
+   "example_ar": "تشعر بالثقة بشأن الامتحان لأنها درست جيداً.",
+   "example_en": "She feels confident about the exam because she studied well.",
+   "id": "C0570",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "emotions"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "be angry",
+     "note_ar": "تصف حالة الغضب لا بدايتها"
+    }
+   ],
+   "collocation_en": "get angry",
+   "equivalent_ar": "الشعور بالغضب",
+   "example_ar": "حاول ألا تغضب عندما تكون حركة المرور بطيئة.",
+   "example_en": "Try not to get angry when traffic is slow.",
+   "id": "C0571",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "emotions"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "relax",
+     "note_ar": "تعني الاسترخاء بصورة عامة"
+    }
+   ],
+   "collocation_en": "calm down",
+   "equivalent_ar": "الهدوء",
+   "example_ar": "خذ نفساً عميقاً واهدأ قبل أن تتكلم.",
+   "example_en": "Take a deep breath and calm down before you speak.",
+   "id": "C0572",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "emotions"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "be worried about",
+     "note_ar": "تصف حالة القلق القائمة"
+    }
+   ],
+   "collocation_en": "worry about",
+   "equivalent_ar": "القلق بشأن",
+   "example_ar": "لا تقلق بشأن الأخطاء الصغيرة أثناء التعلم.",
+   "example_en": "Do not worry about small mistakes while you are learning.",
+   "id": "C0573",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "emotions"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "be scared of",
+     "note_ar": "أكثر استعمالاً في الكلام اليومي"
+    }
+   ],
+   "collocation_en": "be afraid of",
+   "equivalent_ar": "الخوف من",
+   "example_ar": "يخاف كثير من الأطفال من الظلام.",
+   "example_en": "Many children are afraid of the dark.",
+   "id": "C0574",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "emotions"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "take pride in",
+     "note_ar": "أكثر رسمية وتعني الاعتزاز بشيء"
+    }
+   ],
+   "collocation_en": "be proud of",
+   "equivalent_ar": "الفخر بـ",
+   "example_ar": "يفخر الوالدان بأطفالهما عندما يجتهدون.",
+   "example_en": "Parents are proud of their children when they work hard.",
+   "id": "C0575",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "emotions"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "have an interest in",
+     "note_ar": "أكثر رسمية قليلاً"
+    }
+   ],
+   "collocation_en": "be interested in",
+   "equivalent_ar": "الاهتمام بـ",
+   "example_ar": "أنا مهتم بالتعلم عن الحيوانات والطبيعة.",
+   "example_en": "I am interested in learning about animals and nature.",
+   "id": "C0576",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "character"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "be skilled at",
+     "note_ar": "تعني امتلاك مهارة عالية"
+    }
+   ],
+   "collocation_en": "be good at",
+   "equivalent_ar": "يجيد / بارع في",
+   "example_ar": "هي تجيد حل مسائل الرياضيات الصعبة.",
+   "example_en": "She is good at solving difficult maths problems.",
+   "id": "C0577",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "character"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "treat someone kindly",
+     "note_ar": "تركز على طريقة المعاملة"
+    }
+   ],
+   "collocation_en": "be kind to",
+   "equivalent_ar": "اللطف مع",
+   "example_ar": "كن لطيفاً دائماً مع الطلاب الأصغر سناً في المدرسة.",
+   "example_en": "Always be kind to younger students at school.",
+   "id": "C0578",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "character"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "be truthful with",
+     "note_ar": "أكثر رسمية وتعني قول الحقيقة"
+    }
+   ],
+   "collocation_en": "be honest with",
+   "equivalent_ar": "الصدق مع",
+   "example_ar": "من فضلك كن صادقاً معي بشأن النتائج.",
+   "example_en": "Please be honest with me about the results.",
+   "id": "C0579",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "character"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "be patient",
+     "note_ar": "صفة تصف الشخص الصبور"
+    }
+   ],
+   "collocation_en": "have patience",
+   "equivalent_ar": "التحلي بالصبر",
+   "example_ar": "تحتاج إلى التحلي بالصبر عندما تعلّم الأطفال الصغار.",
+   "example_en": "You need to have patience when you teach young children.",
+   "id": "C0580",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "character"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "run out of patience",
+     "note_ar": "تعني نفاد الصبر تماماً"
+    }
+   ],
+   "collocation_en": "lose patience",
+   "equivalent_ar": "فقدان الصبر",
+   "example_ar": "فقد صبره بعد الانتظار ساعتين.",
+   "example_en": "He lost patience after waiting for two hours.",
+   "id": "C0581",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "character"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "try hard",
+     "note_ar": "أبسط وتعني المحاولة بجد"
+    }
+   ],
+   "collocation_en": "make an effort",
+   "equivalent_ar": "بذل جهد",
+   "example_ar": "من فضلك ابذل جهداً للوصول في الموعد غداً.",
+   "example_en": "Please make an effort to arrive on time tomorrow.",
+   "id": "C0582",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "character"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "try your best",
+     "note_ar": "مرادف شائع جداً بالمعنى نفسه"
+    }
+   ],
+   "collocation_en": "do your best",
+   "equivalent_ar": "بذل قصارى الجهد",
+   "example_ar": "ابذل قصارى جهدك في الامتحان ولا تستسلم.",
+   "example_en": "Do your best in the exam and do not give up.",
+   "id": "C0583",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "character"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "own up to a mistake",
+     "note_ar": "تعبير اصطلاحي غير رسمي."
+    }
+   ],
+   "collocation_en": "admit a mistake",
+   "equivalent_ar": "يعترف بخطأ",
+   "example_ar": "يحتاج الاعتراف بالخطأ إلى شجاعة.",
+   "example_en": "It takes courage to admit a mistake.",
+   "id": "C0584",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "character"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "be funny",
+     "note_ar": "وصف أبسط للشخص المضحك"
+    }
+   ],
+   "collocation_en": "have a sense of humor",
+   "equivalent_ar": "التمتع بحس الفكاهة",
+   "example_ar": "يتمتع بحس الفكاهة ويجعل الجميع يبتسمون.",
+   "example_en": "He has a sense of humor and makes everyone smile.",
+   "id": "C0585",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "character"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "waste your time",
+     "note_ar": "تؤكد أن الوقت وقتك أنت"
+    }
+   ],
+   "collocation_en": "waste time",
+   "equivalent_ar": "إضاعة الوقت",
+   "example_ar": "لا تضيع الوقت في أشياء لا تساعدك على التعلم.",
+   "example_en": "Do not waste time on things that do not help you learn.",
+   "id": "C0586",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "time"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "save your time",
+     "note_ar": "تؤكد أن الوقت وقتك أنت"
+    }
+   ],
+   "collocation_en": "save time",
+   "equivalent_ar": "توفير الوقت",
+   "example_ar": "تخطيط يومك يمكن أن يوفر الوقت في الصباح.",
+   "example_en": "Planning your day can save time in the morning.",
+   "id": "C0587",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "time"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "have enough time",
+     "note_ar": "تعني توفر وقت كافٍ لشيء ما"
+    }
+   ],
+   "collocation_en": "have time",
+   "equivalent_ar": "توفر الوقت",
+   "example_ar": "هل لديك وقت لنزهة قصيرة اليوم؟",
+   "example_en": "Do you have time for a short walk today?",
+   "id": "C0588",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "time"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "take a long time",
+     "note_ar": "تعني استغراق وقت طويل"
+    }
+   ],
+   "collocation_en": "take time",
+   "equivalent_ar": "استغراق وقت",
+   "example_ar": "تعلم لغة جديدة يستغرق وقتاً وممارسة.",
+   "example_en": "Learning a new language takes time and practice.",
+   "id": "C0589",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "time"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "have no time left",
+     "note_ar": "تعني عدم بقاء أي وقت"
+    }
+   ],
+   "collocation_en": "run out of time",
+   "equivalent_ar": "نفاد الوقت",
+   "example_ar": "نفد وقتنا قبل أن ننهي السؤال الأخير.",
+   "example_en": "We ran out of time before we finished the last question.",
+   "id": "C0590",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "time"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "arrive on time",
+     "note_ar": "تركز على وقت الوصول نفسه"
+    }
+   ],
+   "collocation_en": "be on time",
+   "equivalent_ar": "الوصول في الموعد",
+   "example_ar": "من فضلك كن في الموعد للدرس الصباحي.",
+   "example_en": "Please be on time for the morning lesson.",
+   "id": "C0591",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "time"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "arrive late for",
+     "note_ar": "تركز على الوصول متأخراً"
+    }
+   ],
+   "collocation_en": "be late for",
+   "equivalent_ar": "التأخر عن",
+   "example_ar": "تأخر عن العمل لأن الحافلة كانت بطيئة.",
+   "example_en": "He was late for work because the bus was slow.",
+   "id": "C0592",
+   "level": "A1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "time"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "arrive early for",
+     "note_ar": "تركز على الوصول المبكر نفسه"
+    }
+   ],
+   "collocation_en": "be early for",
+   "equivalent_ar": "الوصول مبكراً إلى",
+   "example_ar": "وصلنا مبكراً إلى الاجتماع، فانتظرنا في الخارج.",
+   "example_en": "We were early for the meeting, so we waited outside.",
+   "id": "C0593",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "time"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "at once",
+     "note_ar": "قد تعني في الوقت نفسه أو فوراً بحسب السياق"
+    }
+   ],
+   "collocation_en": "at the same time",
+   "equivalent_ar": "في الوقت نفسه",
+   "example_ar": "تكلمنا في الوقت نفسه، ثم ضحكنا.",
+   "example_en": "We both spoke at the same time, then we laughed.",
+   "id": "C0594",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "time"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "now and then",
+     "note_ar": "مرادف شائع يعني أحياناً"
+    }
+   ],
+   "collocation_en": "from time to time",
+   "equivalent_ar": "من وقت إلى آخر",
+   "example_ar": "من وقت إلى آخر، نزور أقاربنا في القرية.",
+   "example_en": "From time to time, we visit our relatives in the village.",
+   "id": "C0595",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "time"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "just in time",
+     "note_ar": "تعني في اللحظة الأخيرة قبل فوات الأوان"
+    }
+   ],
+   "collocation_en": "in time",
+   "equivalent_ar": "قبل فوات الأوان",
+   "example_ar": "وصلنا قبل فوات الأوان للحاق بالقطار المبكر.",
+   "example_en": "We arrived in time to catch the early train.",
+   "id": "C0596",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "time"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "find time for",
+     "note_ar": "تعني إيجاد وقت رغم الانشغال"
+    }
+   ],
+   "collocation_en": "make time for",
+   "equivalent_ar": "تخصيص وقت لـ",
+   "example_ar": "حاول تخصيص وقت للقراءة كل يوم.",
+   "example_en": "Try to make time for reading every day.",
+   "id": "C0597",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "time"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "have a break",
+     "note_ar": "مرادف شائع خاصة في الإنجليزية البريطانية"
+    }
+   ],
+   "collocation_en": "take a break",
+   "equivalent_ar": "أخذ استراحة",
+   "example_ar": "لنأخذ استراحة بعد ساعتين من الدراسة.",
+   "example_en": "Let us take a break after two hours of study.",
+   "id": "C0598",
+   "level": "A2",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "time"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "be relieved",
+     "note_ar": "يصف الحالة بعد زوال القلق."
+    }
+   ],
+   "collocation_en": "feel relieved",
+   "equivalent_ar": "يشعر بالارتياح",
+   "example_ar": "شعرنا بالارتياح عندما وصلت النتائج.",
+   "example_en": "We felt relieved when the results arrived.",
+   "id": "C0599",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "emotions"
+   ],
+   "vocabulary_links": []
+  },
+  {
+   "alternatives": [
+    {
+     "en": "change your decision",
+     "note_ar": "تركز على تغيير القرار لا الرأي"
+    }
+   ],
+   "collocation_en": "change your mind",
+   "equivalent_ar": "تغيير الرأي",
+   "example_ar": "يمكنك تغيير رأيك بعد سماع كل الحقائق.",
+   "example_en": "You can change your mind after you hear all the facts.",
+   "id": "C0600",
+   "level": "B1",
+   "link_status": "topic_tags_only",
+   "native_reviewed": false,
+   "proprietary_safe": true,
+   "register": "neutral",
+   "topic_tags": [
+    "character"
+   ],
+   "vocabulary_links": []
+  }
+ ],
+ "lang_pair": "ar-en",
+ "link_note": "Vocabulary links UNKNOWN; no invented IDs.",
+ "link_status": "topic_tags_only",
+ "native_reviewed": false,
+ "proprietary_safe": true,
+ "range": "C0251-C0600",
+ "schema_status": "proposed_v1_pending_aml_approval",
+ "schema_version": "1.0",
+ "section": "collocations"
+}
