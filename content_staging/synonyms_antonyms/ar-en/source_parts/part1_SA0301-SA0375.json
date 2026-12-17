@@ -1,0 +1,1223 @@
+[
+  {
+    "id": "SA0301",
+    "type": "synonym",
+    "word_en": "brave",
+    "word_ar": "شجاع",
+    "pair_en": "courageous",
+    "pair_ar": "جريء",
+    "pos": "adjective",
+    "nuance_ar": "الشجاع يواجه الخوف عموماً، أما الجريء فيقدم على فعل محدد رغم خطره.",
+    "example_en": "The brave nurse stayed calm, and her courageous decision saved the patient.",
+    "example_ar": "بقيت الممرضة الشجاعة هادئة، وأنقذ قرارها الجريء المريض.",
+    "level": "B1",
+    "tags": [
+      "character"
+    ]
+  },
+  {
+    "id": "SA0302",
+    "type": "synonym",
+    "word_en": "calm",
+    "word_ar": "هادئ",
+    "pair_en": "relaxed",
+    "pair_ar": "مسترخٍ",
+    "pos": "adjective",
+    "nuance_ar": "الهادئ يصف قلة الانفعال، أما المسترخي فيصف شعوراً بالراحة وزوال التوتر.",
+    "example_en": "He remained calm during the delay and felt relaxed once we arrived.",
+    "example_ar": "بقي هادئاً أثناء التأخير وشعر بالاسترخاء حين وصلنا.",
+    "level": "A2",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "SA0303",
+    "type": "synonym",
+    "word_en": "polite",
+    "word_ar": "مهذب",
+    "pair_en": "courteous",
+    "pair_ar": "لبق",
+    "pos": "adjective",
+    "nuance_ar": "المهذب يلتزم آداب التعامل، أما اللبق فيحسن اختيار الكلام والتصرف في المواقف الحساسة.",
+    "example_en": "The polite assistant was also courteous when the customer complained.",
+    "example_ar": "كان المساعد المهذب لبقاً أيضاً حين اشتكى الزبون.",
+    "level": "B2",
+    "tags": [
+      "character",
+      "work"
+    ]
+  },
+  {
+    "id": "SA0304",
+    "type": "synonym",
+    "word_en": "clever",
+    "word_ar": "ذكي",
+    "pair_en": "smart",
+    "pair_ar": "بارع",
+    "pos": "adjective",
+    "nuance_ar": "الذكي سريع الفهم عموماً، أما البارع فيحسن التصرف ويجد الحل المناسب بسرعة.",
+    "example_en": "The clever student gave a smart answer to the tricky question.",
+    "example_ar": "قدم الطالب الذكي إجابة بارعة عن السؤال الصعب.",
+    "level": "B1",
+    "tags": [
+      "ability"
+    ]
+  },
+  {
+    "id": "SA0305",
+    "type": "synonym",
+    "word_en": "careful",
+    "word_ar": "حذر",
+    "pair_en": "cautious",
+    "pair_ar": "محتاط",
+    "pos": "adjective",
+    "nuance_ar": "الحذر ينتبه أثناء الفعل، أما المحتاط فيتخذ احتياطه قبل الإقدام.",
+    "example_en": "Be careful on the wet steps and cautious when you carry the glass box.",
+    "example_ar": "كن حذراً على الدرج المبلل ومحتاطاً حين تحمل الصندوق الزجاجي.",
+    "level": "B2",
+    "tags": [
+      "character"
+    ]
+  },
+  {
+    "id": "SA0306",
+    "type": "synonym",
+    "word_en": "busy",
+    "word_ar": "مشغول",
+    "pair_en": "occupied",
+    "pair_ar": "منشغل",
+    "pos": "adjective",
+    "nuance_ar": "المشغول لديه عمل كثير، أما المنشغل فتركيزه منصب على أمر واحد في الوقت الحاضر.",
+    "example_en": "I am busy all morning, but I will be less occupied after lunch.",
+    "example_ar": "أنا مشغول طوال الصباح، لكنني سأكون أقل انشغالاً بعد الغداء.",
+    "level": "B1",
+    "tags": [
+      "work",
+      "daily_life"
+    ]
+  },
+  {
+    "id": "SA0307",
+    "type": "synonym",
+    "word_en": "tired",
+    "word_ar": "متعب",
+    "pair_en": "exhausted",
+    "pair_ar": "منهك",
+    "pos": "adjective",
+    "nuance_ar": "المتعب يحتاج إلى راحة، أما المنهك فقد استنفد طاقته تقريباً.",
+    "example_en": "After the long walk I was tired, and by evening I felt exhausted.",
+    "example_ar": "بعد المشي الطويل كنت متعباً، وبحلول المساء شعرت بالإنهاك.",
+    "level": "A2",
+    "tags": [
+      "feelings",
+      "health"
+    ]
+  },
+  {
+    "id": "SA0308",
+    "type": "synonym",
+    "word_en": "hungry",
+    "word_ar": "جائع",
+    "pair_en": "starving",
+    "pair_ar": "متضور",
+    "pos": "adjective",
+    "nuance_ar": "الجائع يريد الطعام، أما المتضور فيعاني جوعاً شديداً لا يحتمل التأجيل.",
+    "example_en": "I was hungry at noon and starving by the time dinner was ready.",
+    "example_ar": "كنت جائعاً ظهراً ومتضوراً حين صار العشاء جاهزاً.",
+    "level": "B2",
+    "tags": [
+      "daily_life",
+      "food"
+    ]
+  },
+  {
+    "id": "SA0309",
+    "type": "synonym",
+    "word_en": "thirsty",
+    "word_ar": "عطشان",
+    "pair_en": "parched",
+    "pair_ar": "ظمآن",
+    "pos": "adjective",
+    "nuance_ar": "العطشان يحتاج إلى الماء، أما الظمآن فيصف عطشاً شديداً مع جفاف واضح.",
+    "example_en": "The thirsty runners were parched after crossing the dry valley.",
+    "example_ar": "كان العداؤون العطاشى شديدي الظمأ بعد عبور الوادي الجاف.",
+    "level": "B2",
+    "tags": [
+      "health"
+    ]
+  },
+  {
+    "id": "SA0310",
+    "type": "synonym",
+    "word_en": "angry",
+    "word_ar": "غاضب",
+    "pair_en": "furious",
+    "pair_ar": "ثائر",
+    "pos": "adjective",
+    "nuance_ar": "الغاضب منزعج بشدة، أما الثائر فقد بلغ غضبه حداً يصعب معه ضبط النفس.",
+    "example_en": "He was angry about the delay and furious when the train was cancelled.",
+    "example_ar": "كان غاضباً من التأخير وثائراً حين ألغي القطار.",
+    "level": "B2",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "SA0311",
+    "type": "synonym",
+    "word_en": "afraid",
+    "word_ar": "خائف",
+    "pair_en": "frightened",
+    "pair_ar": "مذعور",
+    "pos": "adjective",
+    "nuance_ar": "الخائف يشعر بالخوف، أما المذعور فيفزع فجأة من خطر مفاجئ.",
+    "example_en": "The child was afraid of the dark and frightened by the loud noise.",
+    "example_ar": "كان الطفل خائفاً من الظلام ومذعوراً من الصوت العالي.",
+    "level": "A2",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "SA0312",
+    "type": "synonym",
+    "word_en": "surprised",
+    "word_ar": "متفاجئ",
+    "pair_en": "amazed",
+    "pair_ar": "مندهش",
+    "pos": "adjective",
+    "nuance_ar": "المتفاجئ لم يتوقع الحدث، أما المندهش فيجمع بين المفاجأة والإعجاب الشديد.",
+    "example_en": "We were surprised by the result and amazed by her quick progress.",
+    "example_ar": "تفاجأنا بالنتيجة واندهشنا من تقدمها السريع.",
+    "level": "B2",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "SA0313",
+    "type": "synonym",
+    "word_en": "interested",
+    "word_ar": "مهتم",
+    "pair_en": "curious",
+    "pair_ar": "محب للاستطلاع",
+    "pos": "adjective",
+    "nuance_ar": "المهتم يولي الأمر انتباهاً، أما المحب للاستطلاع فيدفعه حب المعرفة إلى السؤال والاستكشاف.",
+    "example_en": "She is interested in history and curious about old maps.",
+    "example_ar": "هي مهتمة بالتاريخ ومحبة لاستطلاع الخرائط القديمة.",
+    "level": "B1",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "SA0314",
+    "type": "synonym",
+    "word_en": "famous",
+    "word_ar": "مشهور",
+    "pair_en": "renowned",
+    "pair_ar": "شهير",
+    "pos": "adjective",
+    "nuance_ar": "المشهور معروف عند كثيرين، أما الشهير فشهرته راسخة ومقترنة بسمعة مميزة.",
+    "example_en": "The famous writer visited a renowned library in the old city.",
+    "example_ar": "زار الكاتب المشهور مكتبة شهيرة في المدينة القديمة.",
+    "level": "B2",
+    "tags": [
+      "society"
+    ]
+  },
+  {
+    "id": "SA0315",
+    "type": "synonym",
+    "word_en": "important",
+    "word_ar": "مهم",
+    "pair_en": "significant",
+    "pair_ar": "جوهري",
+    "pos": "adjective",
+    "nuance_ar": "المهم يستحق الانتباه، أما الجوهري فيؤثر في صلب الأمر ونتيجته.",
+    "example_en": "This is an important step, but the most significant change comes later.",
+    "example_ar": "هذه خطوة مهمة، لكن التغيير الأكثر جوهرية يأتي لاحقاً.",
+    "level": "B2",
+    "tags": [
+      "quality"
+    ]
+  },
+  {
+    "id": "SA0316",
+    "type": "synonym",
+    "word_en": "difficult",
+    "word_ar": "صعب",
+    "pair_en": "challenging",
+    "pair_ar": "عسير",
+    "pos": "adjective",
+    "nuance_ar": "الصعب يحتاج إلى جهد، أما العسير فيختبر القدرة والصبر اختباراً قاسياً.",
+    "example_en": "The first question was difficult, and the final one was truly challenging.",
+    "example_ar": "كان السؤال الأول صعباً، وكان الأخير عسيراً حقاً.",
+    "level": "B2",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "SA0317",
+    "type": "synonym",
+    "word_en": "beautiful",
+    "word_ar": "جميل",
+    "pair_en": "lovely",
+    "pair_ar": "رائع",
+    "pos": "adjective",
+    "nuance_ar": "الجميل يسر النظر عموماً، أما الرائع فيثير إعجاباً أقوى لتميزه.",
+    "example_en": "It was a beautiful garden with a lovely view of the river.",
+    "example_ar": "كانت حديقة جميلة ذات إطلالة رائعة على النهر.",
+    "level": "B1",
+    "tags": [
+      "quality"
+    ]
+  },
+  {
+    "id": "SA0318",
+    "type": "synonym",
+    "word_en": "clean",
+    "word_ar": "نظيف",
+    "pair_en": "tidy",
+    "pair_ar": "مرتب",
+    "pos": "adjective",
+    "nuance_ar": "النظيف خال من الوسخ، أما المرتب فكل شيء فيه في موضعه المناسب.",
+    "example_en": "Her desk is clean and tidy before she starts work.",
+    "example_ar": "مكتبها نظيف ومرتب قبل أن تبدأ العمل.",
+    "level": "A2",
+    "tags": [
+      "home"
+    ]
+  },
+  {
+    "id": "SA0319",
+    "type": "synonym",
+    "word_en": "dirty",
+    "word_ar": "متسخ",
+    "pair_en": "messy",
+    "pair_ar": "فوضوي",
+    "pos": "adjective",
+    "nuance_ar": "المتسخ عليه وسخ ظاهر، أما الفوضوي فأشياؤه مبعثرة بلا نظام.",
+    "example_en": "The kitchen was dirty after cooking and messy with boxes everywhere.",
+    "example_ar": "كان المطبخ متسخاً بعد الطبخ وفوضوياً بالصناديق في كل مكان.",
+    "level": "A2",
+    "tags": [
+      "home"
+    ]
+  },
+  {
+    "id": "SA0320",
+    "type": "synonym",
+    "word_en": "quiet",
+    "word_ar": "هادئ",
+    "pair_en": "silent",
+    "pair_ar": "صامت",
+    "pos": "adjective",
+    "nuance_ar": "الهادئ قليل الضجيج، أما الصامت فلا يصدر صوتاً ألبتة.",
+    "example_en": "The street was quiet at dawn, and the house stayed silent.",
+    "example_ar": "كان الشارع هادئاً عند الفجر، وبقي البيت صامتاً.",
+    "level": "A2",
+    "tags": [
+      "place"
+    ]
+  },
+  {
+    "id": "SA0321",
+    "type": "synonym",
+    "word_en": "bright",
+    "word_ar": "لامع",
+    "pair_en": "shiny",
+    "pair_ar": "براق",
+    "pos": "adjective",
+    "nuance_ar": "اللامع يعكس الضوء بوضوح، أما البراق فيلمع ببريق ملفت للعين.",
+    "example_en": "The bright lamp made the shiny table look new.",
+    "example_ar": "جعل المصباح اللامع الطاولة البراقة تبدو جديدة.",
+    "level": "B1",
+    "tags": [
+      "quality"
+    ]
+  },
+  {
+    "id": "SA0322",
+    "type": "synonym",
+    "word_en": "dark",
+    "word_ar": "مظلم",
+    "pair_en": "dim",
+    "pair_ar": "خافت",
+    "pos": "adjective",
+    "nuance_ar": "المظلم يفتقر إلى الضوء، أما الخافت فضوؤه ضعيف لكنه موجود.",
+    "example_en": "The corridor was dark, with only a dim light at the end.",
+    "example_ar": "كان الممر مظلماً، ولم يكن فيه سوى ضوء خافت في آخره.",
+    "level": "B1",
+    "tags": [
+      "place"
+    ]
+  },
+  {
+    "id": "SA0323",
+    "type": "synonym",
+    "word_en": "wet",
+    "word_ar": "مبلل",
+    "pair_en": "damp",
+    "pair_ar": "رطب",
+    "pos": "adjective",
+    "nuance_ar": "المبلل مشبع بالماء ظاهراً، أما الرطب ففيه نداوة خفيفة لا تقطر.",
+    "example_en": "His coat was wet from the rain, and his shoes felt damp.",
+    "example_ar": "كان معطفه مبللاً من المطر، وشعر بأن حذاءه رطب.",
+    "level": "B1",
+    "tags": [
+      "weather"
+    ]
+  },
+  {
+    "id": "SA0324",
+    "type": "synonym",
+    "word_en": "dry",
+    "word_ar": "جاف",
+    "pair_en": "arid",
+    "pair_ar": "قاحل",
+    "pos": "adjective",
+    "nuance_ar": "الجاف لا ماء فيه، أما القاحل فيصف أرضاً يابسة فقيرة المطر طويلاً.",
+    "example_en": "The soil was dry, and the arid land stretched to the hills.",
+    "example_ar": "كانت التربة جافة، وامتدت الأرض القاحلة حتى التلال.",
+    "level": "B2",
+    "tags": [
+      "nature",
+      "weather"
+    ]
+  },
+  {
+    "id": "SA0325",
+    "type": "synonym",
+    "word_en": "soft",
+    "word_ar": "ناعم",
+    "pair_en": "gentle",
+    "pair_ar": "لطيف",
+    "pos": "adjective",
+    "nuance_ar": "الناعم يصف ملمساً رقيقاً، أما اللطيف فيصف معاملة أو لمسة خفيفة لا تؤذي.",
+    "example_en": "The soft blanket felt gentle against the child's skin.",
+    "example_ar": "بدت البطانية الناعمة لطيفة على بشرة الطفل.",
+    "level": "B1",
+    "tags": [
+      "quality"
+    ]
+  },
+  {
+    "id": "SA0326",
+    "type": "synonym",
+    "word_en": "hard",
+    "word_ar": "صلب",
+    "pair_en": "firm",
+    "pair_ar": "متماسك",
+    "pos": "adjective",
+    "nuance_ar": "الصلب يقاوم الكسر والضغط، أما المتماسك فيحتفظ بشكله ولا يلين بسهولة.",
+    "example_en": "The hard ground felt firm under our feet.",
+    "example_ar": "بدت الأرض الصلبة متماسكة تحت أقدامنا.",
+    "level": "B1",
+    "tags": [
+      "quality"
+    ]
+  },
+  {
+    "id": "SA0327",
+    "type": "synonym",
+    "word_en": "heavy",
+    "word_ar": "ثقيل",
+    "pair_en": "weighty",
+    "pair_ar": "مهم",
+    "pos": "adjective",
+    "nuance_ar": "الثقيل يصف الوزن غالباً، أما المهم فيصف قراراً أو كلاماً ذا أثر كبير.",
+    "example_en": "He carried a heavy bag and made a weighty decision.",
+    "example_ar": "حمل حقيبة ثقيلة واتخذ قراراً مهماً.",
+    "level": "B2",
+    "tags": [
+      "quality"
+    ]
+  },
+  {
+    "id": "SA0328",
+    "type": "synonym",
+    "word_en": "cheap",
+    "word_ar": "رخيص",
+    "pair_en": "inexpensive",
+    "pair_ar": "زهيد",
+    "pos": "adjective",
+    "nuance_ar": "الرخيص منخفض الثمن وقد يوحي بقلة الجودة، أما الزهيد فيبرز قلة الثمن دون ذم.",
+    "example_en": "We found a cheap notebook and an inexpensive pen.",
+    "example_ar": "وجدنا دفتراً رخيصاً وقلماً زهيد الثمن.",
+    "level": "A2",
+    "tags": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "SA0329",
+    "type": "synonym",
+    "word_en": "expensive",
+    "word_ar": "غالي",
+    "pair_en": "costly",
+    "pair_ar": "باهظ",
+    "pos": "adjective",
+    "nuance_ar": "الغالي مرتفع الثمن، أما الباهظ فثمنه مرتفع إلى حد يثقل على المشتري.",
+    "example_en": "The expensive watch was too costly for our budget.",
+    "example_ar": "كانت الساعة الغالية باهظة الثمن بالنسبة إلى ميزانيتنا.",
+    "level": "A2",
+    "tags": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "SA0330",
+    "type": "synonym",
+    "word_en": "quick",
+    "word_ar": "سريع",
+    "pair_en": "rapid",
+    "pair_ar": "خاطف",
+    "pos": "adjective",
+    "nuance_ar": "السريع ينجز في وقت قصير، أما الخاطف فيحدث بسرعة شديدة تكاد تفوت العين.",
+    "example_en": "She gave a quick reply after a rapid glance at the message.",
+    "example_ar": "ردت رداً سريعاً بعد نظرة خاطفة إلى الرسالة.",
+    "level": "A2",
+    "tags": [
+      "time"
+    ]
+  },
+  {
+    "id": "SA0331",
+    "type": "synonym",
+    "word_en": "slow",
+    "word_ar": "بطيء",
+    "pair_en": "gradual",
+    "pair_ar": "تدريجي",
+    "pos": "adjective",
+    "nuance_ar": "البطيء قليل السرعة، أما التدريجي فيتقدم خطوة بعد خطوة بانتظام.",
+    "example_en": "The slow recovery brought gradual improvement each week.",
+    "example_ar": "أدى التعافي البطيء إلى تحسن تدريجي كل أسبوع.",
+    "level": "B2",
+    "tags": [
+      "time",
+      "health"
+    ]
+  },
+  {
+    "id": "SA0332",
+    "type": "synonym",
+    "word_en": "near",
+    "word_ar": "مجاور",
+    "pair_en": "close",
+    "pair_ar": "قريب",
+    "pos": "adjective",
+    "nuance_ar": "المجاور يقع بجانب شيء محدد، أما القريب فقد يكون قريباً في المسافة أو العلاقة.",
+    "example_en": "Our building is near the pharmacy, and the shop next door is close too.",
+    "example_ar": "مبنانا مجاور للصيدلية، والمتجر المجاور قريب أيضاً.",
+    "level": "B1",
+    "tags": [
+      "place"
+    ]
+  },
+  {
+    "id": "SA0333",
+    "type": "synonym",
+    "word_en": "far",
+    "word_ar": "بعيد",
+    "pair_en": "distant",
+    "pair_ar": "ناء",
+    "pos": "adjective",
+    "nuance_ar": "البعيد يفصله مسافة كبيرة، أما النائي فيوحي ببعد شديد وانقطاع.",
+    "example_en": "The far village felt distant from every main road.",
+    "example_ar": "بدت القرية البعيدة نائية عن كل طريق رئيسي.",
+    "level": "B1",
+    "tags": [
+      "place"
+    ]
+  },
+  {
+    "id": "SA0334",
+    "type": "synonym",
+    "word_en": "wide",
+    "word_ar": "واسع",
+    "pair_en": "broad",
+    "pair_ar": "عريض",
+    "pos": "adjective",
+    "nuance_ar": "الواسع كبير الامتداد عموماً، أما العريض فيركز على قياس العرض بين جانبين.",
+    "example_en": "The wide hall has a broad entrance.",
+    "example_ar": "للقاعة الواسعة مدخل عريض.",
+    "level": "B1",
+    "tags": [
+      "size",
+      "place"
+    ]
+  },
+  {
+    "id": "SA0335",
+    "type": "synonym",
+    "word_en": "narrow",
+    "word_ar": "ضيق",
+    "pair_en": "tight",
+    "pair_ar": "مشدود",
+    "pos": "adjective",
+    "nuance_ar": "الضيق قليل الاتساع، أما المشدود فيلتصق بالجسم أو الشيء بقوة.",
+    "example_en": "The narrow shoes felt tight after an hour.",
+    "example_ar": "بدا الحذاء الضيق مشدوداً على قدمي بعد ساعة.",
+    "level": "B1",
+    "tags": [
+      "size"
+    ]
+  },
+  {
+    "id": "SA0336",
+    "type": "synonym",
+    "word_en": "deep",
+    "word_ar": "عميق",
+    "pair_en": "profound",
+    "pair_ar": "عميق الأثر",
+    "pos": "adjective",
+    "nuance_ar": "العميق يمتد إلى الأسفل أو الداخل، أما العميق الأثر فيوحي بتأثير راسخ في النفس.",
+    "example_en": "The deep lake left a profound impression on us.",
+    "example_ar": "تركت البحيرة العميقة انطباعاً عميق الأثر فينا.",
+    "level": "B2",
+    "tags": [
+      "nature",
+      "feelings"
+    ]
+  },
+  {
+    "id": "SA0337",
+    "type": "synonym",
+    "word_en": "strange",
+    "word_ar": "غريب",
+    "pair_en": "odd",
+    "pair_ar": "عجيب",
+    "pos": "adjective",
+    "nuance_ar": "الغريب غير مألوف، أما العجيب فيثير الدهشة لخروجه عن المعتاد.",
+    "example_en": "It was a strange sound, and the odd timing worried us.",
+    "example_ar": "كان صوتاً غريباً، وأقلقنا التوقيت العجيب.",
+    "level": "B2",
+    "tags": [
+      "quality"
+    ]
+  },
+  {
+    "id": "SA0338",
+    "type": "synonym",
+    "word_en": "normal",
+    "word_ar": "عادي",
+    "pair_en": "ordinary",
+    "pair_ar": "مألوف",
+    "pos": "adjective",
+    "nuance_ar": "العادي يوافق المعتاد، أما المألوف فتعرفه النفس وتعتاده.",
+    "example_en": "It was a normal day filled with ordinary tasks.",
+    "example_ar": "كان يوماً عادياً مليئاً بمهام مألوفة.",
+    "level": "B1",
+    "tags": [
+      "daily_life"
+    ]
+  },
+  {
+    "id": "SA0339",
+    "type": "antonym",
+    "word_en": "awake",
+    "word_ar": "مستيقظ",
+    "pair_en": "asleep",
+    "pair_ar": "نائم",
+    "pos": "adjective",
+    "nuance_ar": "المستيقظ واع لما حوله، أما النائم فقد غاب وعيه مؤقتاً في النوم.",
+    "example_en": "I was awake early while my brother was still asleep.",
+    "example_ar": "كنت مستيقظاً باكراً بينما كان أخي ما يزال نائماً.",
+    "level": "A2",
+    "tags": [
+      "daily_life",
+      "health"
+    ]
+  },
+  {
+    "id": "SA0340",
+    "type": "antonym",
+    "word_en": "present",
+    "word_ar": "حاضر",
+    "pair_en": "absent",
+    "pair_ar": "غائب",
+    "pos": "adjective",
+    "nuance_ar": "الحاضر موجود في المكان أو الاجتماع، أما الغائب فليس موجوداً حيث يتوقع حضوره.",
+    "example_en": "Everyone was present except Omar, who was absent.",
+    "example_ar": "كان الجميع حاضرين عدا عمر الذي كان غائباً.",
+    "level": "B1",
+    "tags": [
+      "work",
+      "learning"
+    ]
+  },
+  {
+    "id": "SA0341",
+    "type": "antonym",
+    "word_en": "available",
+    "word_ar": "متاح",
+    "pair_en": "unavailable",
+    "pair_ar": "غير متاح",
+    "pos": "adjective",
+    "nuance_ar": "المتاح يمكن الحصول عليه أو استعماله الآن، أما غير المتاح فلا يمكن الوصول إليه حالياً.",
+    "example_en": "The room is available today but unavailable tomorrow.",
+    "example_ar": "الغرفة متاحة اليوم لكنها غير متاحة غداً.",
+    "level": "B1",
+    "tags": [
+      "daily_life"
+    ]
+  },
+  {
+    "id": "SA0342",
+    "type": "antonym",
+    "word_en": "safe",
+    "word_ar": "آمن",
+    "pair_en": "dangerous",
+    "pair_ar": "خطير",
+    "pos": "adjective",
+    "nuance_ar": "الآمن لا يعرض صاحبه لخطر، أما الخطير فيحتمل أن يسبب أذى.",
+    "example_en": "The path is safe in daylight but dangerous at night.",
+    "example_ar": "الطريق آمن نهاراً لكنه خطير ليلاً.",
+    "level": "A2",
+    "tags": [
+      "safety"
+    ]
+  },
+  {
+    "id": "SA0343",
+    "type": "antonym",
+    "word_en": "healthy",
+    "word_ar": "سليم",
+    "pair_en": "sick",
+    "pair_ar": "مريض",
+    "pos": "adjective",
+    "nuance_ar": "السليم معافى في بدنه، أما المريض فيعاني علة تضعف نشاطه.",
+    "example_en": "She stayed healthy while her colleague was sick at home.",
+    "example_ar": "بقيت سليمة بينما كان زميلها مريضاً في البيت.",
+    "level": "A2",
+    "tags": [
+      "health"
+    ]
+  },
+  {
+    "id": "SA0344",
+    "type": "antonym",
+    "word_en": "modern",
+    "word_ar": "حديث",
+    "pair_en": "ancient",
+    "pair_ar": "عتيق",
+    "pos": "adjective",
+    "nuance_ar": "الحديث ينتمي إلى العصر الحاضر، أما العتيق فيعود إلى زمن بعيد جداً.",
+    "example_en": "The modern tower stands beside an ancient wall.",
+    "example_ar": "يقف البرج الحديث بجانب جدار عتيق.",
+    "level": "B1",
+    "tags": [
+      "time",
+      "place"
+    ]
+  },
+  {
+    "id": "SA0345",
+    "type": "antonym",
+    "word_en": "public",
+    "word_ar": "عام",
+    "pair_en": "private",
+    "pair_ar": "خاص",
+    "pos": "adjective",
+    "nuance_ar": "العام مفتوح للناس أو يخصهم جميعاً، أما الخاص فيقتصر على فرد أو جهة محددة.",
+    "example_en": "The public garden is larger than our private yard.",
+    "example_ar": "الحديقة العامة أكبر من فنائنا الخاص.",
+    "level": "B1",
+    "tags": [
+      "society"
+    ]
+  },
+  {
+    "id": "SA0346",
+    "type": "antonym",
+    "word_en": "local",
+    "word_ar": "محلي",
+    "pair_en": "foreign",
+    "pair_ar": "أجنبي",
+    "pos": "adjective",
+    "nuance_ar": "المحلي ينتمي إلى المكان نفسه، أما الأجنبي فيأتي من بلد آخر.",
+    "example_en": "Local farmers sell more than foreign companies here.",
+    "example_ar": "يبيع المزارعون المحليون أكثر من الشركات الأجنبية هنا.",
+    "level": "B1",
+    "tags": [
+      "society",
+      "work"
+    ]
+  },
+  {
+    "id": "SA0347",
+    "type": "antonym",
+    "word_en": "natural",
+    "word_ar": "طبيعي",
+    "pair_en": "artificial",
+    "pair_ar": "صناعي",
+    "pos": "adjective",
+    "nuance_ar": "الطبيعي يوجد أو يحدث دون تدخل الإنسان، أما الصناعي فيصنعه الإنسان محاكاة للأصل.",
+    "example_en": "We prefer natural light to artificial light.",
+    "example_ar": "نفضل الضوء الطبيعي على الضوء الصناعي.",
+    "level": "B1",
+    "tags": [
+      "nature"
+    ]
+  },
+  {
+    "id": "SA0348",
+    "type": "antonym",
+    "word_en": "simple",
+    "word_ar": "بسيط",
+    "pair_en": "complex",
+    "pair_ar": "معقد",
+    "pos": "adjective",
+    "nuance_ar": "البسيط سهل الفهم أو التركيب، أما المعقد فتتشابك عناصره ويصعب تتبعه.",
+    "example_en": "The simple plan worked better than the complex one.",
+    "example_ar": "نجحت الخطة البسيطة أكثر من الخطة المعقدة.",
+    "level": "B1",
+    "tags": [
+      "quality"
+    ]
+  },
+  {
+    "id": "SA0349",
+    "type": "antonym",
+    "word_en": "certain",
+    "word_ar": "مؤكد",
+    "pair_en": "uncertain",
+    "pair_ar": "غير مؤكد",
+    "pos": "adjective",
+    "nuance_ar": "المؤكد ثابت لا شك فيه، أما غير المؤكد فاحتماله قائم دون حسم.",
+    "example_en": "The date is certain, but the place remains uncertain.",
+    "example_ar": "التاريخ مؤكد، لكن المكان ما يزال غير مؤكد.",
+    "level": "B1",
+    "tags": [
+      "quality"
+    ]
+  },
+  {
+    "id": "SA0350",
+    "type": "antonym",
+    "word_en": "possible",
+    "word_ar": "ممكن",
+    "pair_en": "impossible",
+    "pair_ar": "مستحيل",
+    "pos": "adjective",
+    "nuance_ar": "الممكن يمكن حدوثه أو تحقيقه، أما المستحيل فلا سبيل إلى حدوثه.",
+    "example_en": "It is possible to finish today, though it seemed impossible yesterday.",
+    "example_ar": "من الممكن الانتهاء اليوم، رغم أنه بدا مستحيلاً أمس.",
+    "level": "A2",
+    "tags": [
+      "quality"
+    ]
+  },
+  {
+    "id": "SA0351",
+    "type": "antonym",
+    "word_en": "necessary",
+    "word_ar": "ضروري",
+    "pair_en": "unnecessary",
+    "pair_ar": "غير ضروري",
+    "pos": "adjective",
+    "nuance_ar": "الضروري لا غنى عنه لتحقيق الغاية، أما غير الضروري فيمكن تركه دون ضرر.",
+    "example_en": "Bring only the necessary tools and leave unnecessary items behind.",
+    "example_ar": "أحضر الأدوات الضرورية فقط واترك الأشياء غير الضرورية.",
+    "level": "B1",
+    "tags": [
+      "daily_life"
+    ]
+  },
+  {
+    "id": "SA0352",
+    "type": "antonym",
+    "word_en": "useful",
+    "word_ar": "نافع",
+    "pair_en": "useless",
+    "pair_ar": "عديم النفع",
+    "pos": "adjective",
+    "nuance_ar": "النافع يحقق فائدة عملية، أما عديم النفع فلا يجدي في الغرض المطلوب.",
+    "example_en": "This useful guide replaced the useless old booklet.",
+    "example_ar": "حل هذا الدليل النافع محل الكتيب القديم عديم النفع.",
+    "level": "B1",
+    "tags": [
+      "quality"
+    ]
+  },
+  {
+    "id": "SA0353",
+    "type": "antonym",
+    "word_en": "honest",
+    "word_ar": "صادق",
+    "pair_en": "dishonest",
+    "pair_ar": "مخادع",
+    "pos": "adjective",
+    "nuance_ar": "الصادق يقول الحق ويلتزم الأمانة، أما المخادع فيضلل غيره لمصلحته.",
+    "example_en": "An honest seller never acts in a dishonest way.",
+    "example_ar": "البائع الصادق لا يتصرف أبداً بطريقة مخادعة.",
+    "level": "B1",
+    "tags": [
+      "character"
+    ]
+  },
+  {
+    "id": "SA0354",
+    "type": "antonym",
+    "word_en": "generous",
+    "word_ar": "كريم",
+    "pair_en": "stingy",
+    "pair_ar": "بخيل",
+    "pos": "adjective",
+    "nuance_ar": "الكريم يعطي بسخاء، أما البخيل فيمسك ماله حتى عن الحاجة.",
+    "example_en": "The generous neighbour shared food, unlike the stingy landlord.",
+    "example_ar": "شارك الجار الكريم الطعام، بخلاف صاحب البيت البخيل.",
+    "level": "B2",
+    "tags": [
+      "character"
+    ]
+  },
+  {
+    "id": "SA0355",
+    "type": "antonym",
+    "word_en": "patient",
+    "word_ar": "صبور",
+    "pair_en": "impatient",
+    "pair_ar": "عجول",
+    "pos": "adjective",
+    "nuance_ar": "الصبور يتحمل الانتظار بهدوء، أما العجول فيضيق بالتأخير ويريد النتيجة فوراً.",
+    "example_en": "A patient teacher calms an impatient student.",
+    "example_ar": "المعلم الصبور يهدئ الطالب العجول.",
+    "level": "B1",
+    "tags": [
+      "character"
+    ]
+  },
+  {
+    "id": "SA0356",
+    "type": "antonym",
+    "word_en": "confident",
+    "word_ar": "واثق",
+    "pair_en": "insecure",
+    "pair_ar": "غير واثق",
+    "pos": "adjective",
+    "nuance_ar": "الواثق مطمئن إلى قدرته، أما غير الواثق فيشك في قدرته ويتردد.",
+    "example_en": "The confident speaker helped the insecure student trust her own voice.",
+    "example_ar": "ساعد المتحدث الواثق الطالبة غير الواثقة على الثقة بصوتها.",
+    "level": "B1",
+    "tags": [
+      "character",
+      "feelings"
+    ]
+  },
+  {
+    "id": "SA0357",
+    "type": "antonym",
+    "word_en": "friendly",
+    "word_ar": "ودود",
+    "pair_en": "hostile",
+    "pair_ar": "عدائي",
+    "pos": "adjective",
+    "nuance_ar": "الودود يقابل الناس بلطف وقبول، أما العدائي فيظهر رفضاً أو خصومة.",
+    "example_en": "His friendly tone replaced the hostile mood in the room.",
+    "example_ar": "حل أسلوبه الودود محل الجو العدائي في الغرفة.",
+    "level": "B2",
+    "tags": [
+      "character"
+    ]
+  },
+  {
+    "id": "SA0358",
+    "type": "antonym",
+    "word_en": "organized",
+    "word_ar": "منظم",
+    "pair_en": "disorganized",
+    "pair_ar": "غير منظم",
+    "pos": "adjective",
+    "nuance_ar": "المنظم يرتب أموره بخطة واضحة، أما غير المنظم فتضيع أولوياته بين الفوضى.",
+    "example_en": "An organized office saves time that a disorganized one wastes.",
+    "example_ar": "المكتب المنظم يوفر وقتاً يضيعه المكتب غير المنظم.",
+    "level": "B1",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "SA0359",
+    "type": "antonym",
+    "word_en": "serious",
+    "word_ar": "جاد",
+    "pair_en": "lighthearted",
+    "pair_ar": "خفيف الروح",
+    "pos": "adjective",
+    "nuance_ar": "الجاد يتعامل مع الأمر بوقار واهتمام، أما الخفيف الروح فيميل إلى المرح وعدم التكلف.",
+    "example_en": "His serious manner became lighthearted once the meeting ended.",
+    "example_ar": "صار أسلوبه الجاد خفيف الروح بعد انتهاء الاجتماع.",
+    "level": "B1",
+    "tags": [
+      "character"
+    ]
+  },
+  {
+    "id": "SA0360",
+    "type": "antonym",
+    "word_en": "formal",
+    "word_ar": "رسمي",
+    "pair_en": "informal",
+    "pair_ar": "غير رسمي",
+    "pos": "adjective",
+    "nuance_ar": "الرسمي يلتزم قواعد المناسبات والمؤسسات، أما غير الرسمي فيسوده التبسط والعفوية.",
+    "example_en": "Wear formal clothes for the ceremony and informal ones for the picnic.",
+    "example_ar": "ارتد ملابس رسمية للحفل وملابس غير رسمية للنزهة.",
+    "level": "B1",
+    "tags": [
+      "society",
+      "work"
+    ]
+  },
+  {
+    "id": "SA0361",
+    "type": "antonym",
+    "word_en": "permanent",
+    "word_ar": "دائم",
+    "pair_en": "temporary",
+    "pair_ar": "مؤقت",
+    "pos": "adjective",
+    "nuance_ar": "الدائم يستمر بلا نهاية محددة، أما المؤقت فينتهي بعد مدة معلومة.",
+    "example_en": "He found a permanent job after months of temporary work.",
+    "example_ar": "وجد عملاً دائماً بعد أشهر من العمل المؤقت.",
+    "level": "B2",
+    "tags": [
+      "work",
+      "time"
+    ]
+  },
+  {
+    "id": "SA0362",
+    "type": "antonym",
+    "word_en": "general",
+    "word_ar": "عام",
+    "pair_en": "specific",
+    "pair_ar": "محدد",
+    "pos": "adjective",
+    "nuance_ar": "العام يتناول الأمر بعمومه، أما المحدد فيقتصر على حالة أو غرض بعينه.",
+    "example_en": "Start with a general idea, then add specific details.",
+    "example_ar": "ابدأ بفكرة عامة ثم أضف تفاصيل محددة.",
+    "level": "B2",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "SA0363",
+    "type": "antonym",
+    "word_en": "similar",
+    "word_ar": "مشابه",
+    "pair_en": "different",
+    "pair_ar": "مختلف",
+    "pos": "adjective",
+    "nuance_ar": "المشابه يقارب غيره في صفاته، أما المختلف فيفارقه في صفة أو أكثر.",
+    "example_en": "The two bags look similar, but their sizes are different.",
+    "example_ar": "تبدو الحقيبتان متشابهتين، لكن مقاساهما مختلفان.",
+    "level": "B1",
+    "tags": [
+      "quality"
+    ]
+  },
+  {
+    "id": "SA0364",
+    "type": "antonym",
+    "word_en": "correct",
+    "word_ar": "صحيح",
+    "pair_en": "wrong",
+    "pair_ar": "خاطئ",
+    "pos": "adjective",
+    "nuance_ar": "الصحيح يوافق الحقيقة أو القاعدة، أما الخاطئ فيخالفها.",
+    "example_en": "Your first answer was correct, but the second was wrong.",
+    "example_ar": "كانت إجابتك الأولى صحيحة، لكن الثانية كانت خاطئة.",
+    "level": "A2",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "SA0365",
+    "type": "antonym",
+    "word_en": "true",
+    "word_ar": "حقيقي",
+    "pair_en": "false",
+    "pair_ar": "مزيف",
+    "pos": "adjective",
+    "nuance_ar": "الحقيقي ثابت الوجود أو الصدق، أما المزيف فيدعي ما ليس له.",
+    "example_en": "A true friend does not spread a false story.",
+    "example_ar": "الصديق الحقيقي لا ينشر قصة مزيفة.",
+    "level": "A2",
+    "tags": [
+      "character"
+    ]
+  },
+  {
+    "id": "SA0366",
+    "type": "antonym",
+    "word_en": "empty",
+    "word_ar": "فارغ",
+    "pair_en": "full",
+    "pair_ar": "ممتلئ",
+    "pos": "adjective",
+    "nuance_ar": "الفارغ لا شيء فيه، أما الممتلئ فقد امتلأ حتى لم يبق فيه فراغ يذكر.",
+    "example_en": "The empty bottle stood beside a full one.",
+    "example_ar": "وقفت الزجاجة الفارغة بجانب زجاجة ممتلئة.",
+    "level": "A2",
+    "tags": [
+      "size",
+      "daily_life"
+    ]
+  },
+  {
+    "id": "SA0367",
+    "type": "antonym",
+    "word_en": "open",
+    "word_ar": "مفتوح",
+    "pair_en": "closed",
+    "pair_ar": "مغلق",
+    "pos": "adjective",
+    "nuance_ar": "المفتوح يسمح بالدخول أو الاستعمال، أما المغلق فيمنع الوصول مؤقتاً أو دائماً.",
+    "example_en": "The shop is open now but closed on Fridays.",
+    "example_ar": "المتجر مفتوح الآن لكنه مغلق أيام الجمعة.",
+    "level": "A2",
+    "tags": [
+      "daily_life",
+      "place"
+    ]
+  },
+  {
+    "id": "SA0368",
+    "type": "antonym",
+    "word_en": "early",
+    "word_ar": "مبكر",
+    "pair_en": "late",
+    "pair_ar": "متأخر",
+    "pos": "adjective",
+    "nuance_ar": "المبكر يحدث قبل وقته المعتاد، أما المتأخر فيحدث بعده.",
+    "example_en": "An early start prevented a late arrival.",
+    "example_ar": "منع البدء المبكر الوصول المتأخر.",
+    "level": "A2",
+    "tags": [
+      "time"
+    ]
+  },
+  {
+    "id": "SA0369",
+    "type": "antonym",
+    "word_en": "high",
+    "word_ar": "مرتفع",
+    "pair_en": "low",
+    "pair_ar": "منخفض",
+    "pos": "adjective",
+    "nuance_ar": "المرتفع يعلو عن مستوى مرجعي، أما المنخفض فيقل عنه.",
+    "example_en": "Prices are high in the city and low in the village.",
+    "example_ar": "الأسعار مرتفعة في المدينة ومنخفضة في القرية.",
+    "level": "A2",
+    "tags": [
+      "size",
+      "shopping"
+    ]
+  },
+  {
+    "id": "SA0370",
+    "type": "antonym",
+    "word_en": "thick",
+    "word_ar": "سميك",
+    "pair_en": "thin",
+    "pair_ar": "رقيق",
+    "pos": "adjective",
+    "nuance_ar": "السميك كبير السماكة بين سطحيه، أما الرقيق فقليلها سهل الانثناء.",
+    "example_en": "A thick blanket is warmer than a thin sheet.",
+    "example_ar": "البطانية السميكة أدفأ من الملاءة الرقيقة.",
+    "level": "B1",
+    "tags": [
+      "size",
+      "quality"
+    ]
+  },
+  {
+    "id": "SA0371",
+    "type": "antonym",
+    "word_en": "rough",
+    "word_ar": "خشن",
+    "pair_en": "smooth",
+    "pair_ar": "أملس",
+    "pos": "adjective",
+    "nuance_ar": "الخشن سطحه غير مستو ويحتك باليد، أما الأملس فسطحه ناعم الانزلاق.",
+    "example_en": "The rough stone felt different from the smooth pebble.",
+    "example_ar": "بدا الحجر الخشن مختلفاً عن الحصاة الملساء.",
+    "level": "B1",
+    "tags": [
+      "quality"
+    ]
+  },
+  {
+    "id": "SA0372",
+    "type": "antonym",
+    "word_en": "sharp",
+    "word_ar": "حاد",
+    "pair_en": "blunt",
+    "pair_ar": "كليل",
+    "pos": "adjective",
+    "nuance_ar": "الحاد يقطع بسهولة لحافة رقيقة، أما الكليل فقد فقد حدته فلا يقطع جيداً.",
+    "example_en": "A sharp knife works better than a blunt one.",
+    "example_ar": "السكين الحاد يعمل أفضل من السكين الكليل.",
+    "level": "B2",
+    "tags": [
+      "quality",
+      "home"
+    ]
+  },
+  {
+    "id": "SA0373",
+    "type": "antonym",
+    "word_en": "sweet",
+    "word_ar": "حلو",
+    "pair_en": "sour",
+    "pair_ar": "حامض",
+    "pos": "adjective",
+    "nuance_ar": "الحلو يغلب عليه طعم السكر، أما الحامض فيلذع اللسان بحموضته.",
+    "example_en": "The sweet grapes taste better than the sour ones.",
+    "example_ar": "العنب الحلو أطيب من العنب الحامض.",
+    "level": "A2",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": "SA0374",
+    "type": "antonym",
+    "word_en": "fresh",
+    "word_ar": "طازج",
+    "pair_en": "stale",
+    "pair_ar": "بائت",
+    "pos": "adjective",
+    "nuance_ar": "الطازج حديث الإعداد أو القطف، أما البائت فقد فقد طراوته بمرور الوقت.",
+    "example_en": "Fresh bread smells better than stale bread.",
+    "example_ar": "رائحة الخبز الطازج أطيب من رائحة الخبز البائت.",
+    "level": "B1",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": "SA0375",
+    "type": "antonym",
+    "word_en": "flexible",
+    "word_ar": "مرن",
+    "pair_en": "rigid",
+    "pair_ar": "جامد",
+    "pos": "adjective",
+    "nuance_ar": "المرن ينثني أو يتكيف دون أن ينكسر، أما الجامد فيقاوم التغير والانحناء.",
+    "example_en": "A flexible schedule suits us better than a rigid one.",
+    "example_ar": "الجدول المرن يناسبنا أكثر من الجدول الجامد.",
+    "level": "B2",
+    "tags": [
+      "quality",
+      "work"
+    ]
+  }
+]
