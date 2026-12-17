@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builder for muse-agent4 conversations D0031-D0120 (schema v1, pending Aml approval).
+"""Builder for muse-agent4 conversations D0121-D0240 (schema v1, pending Aml approval).
 
 Reads authored source parts, applies documented permanent fixes (tanwin-on-alef
 normalization for a closed adverb list), and writes the deterministic delivery
@@ -12,11 +12,12 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
 PARTS = [
-    BASE / "source_parts" / "part1_D0031-D0060.json",
-    BASE / "source_parts" / "part2_D0061-D0090.json",
-    BASE / "source_parts" / "part3_D0091-D0120.json",
+    BASE / "source_parts" / "part1_D0121-D0150.json",
+    BASE / "source_parts" / "part2_D0151-D0180.json",
+    BASE / "source_parts" / "part3_D0181-D0210.json",
+    BASE / "source_parts" / "part4_D0211-D0240.json",
 ]
-OUT = BASE / "conversations_D0031-D0120.json"
+OUT = BASE / "conversations_D0121-D0240.json"
 
 # Closed list: bare adverb -> tanwin-on-alef form (permanent fix, logged in ERRORS.md).
 TANWIN_FIXES = {
@@ -62,7 +63,7 @@ def main() -> int:
     conversations = walk(conversations)
     conversations.sort(key=lambda c: c["id"])
     ids = [c["id"] for c in conversations]
-    expected = [f"D{n:04d}" for n in range(31, 121)]
+    expected = [f"D{n:04d}" for n in range(121, 241)]
     if ids != expected:
         print(f"ID SEQUENCE MISMATCH: got {len(ids)} ids, first diff at "
               f"{next((i for i, (a, b) in enumerate(zip(ids, expected)) if a != b), 'length')}",
@@ -74,7 +75,7 @@ def main() -> int:
         "section": "conversations",
         "lang_pair": "ar-en",
         "agent": "muse-agent4",
-        "range": {"from": "D0031", "to": "D0120", "count": len(conversations)},
+        "range": {"from": "D0121", "to": "D0240", "count": len(conversations)},
         "link_status": "topic_tags_only",
         "link_note": "No vocabulary-ID links: D0001-D0030 plans/schema were not present "
                      "in claude-dev at production time; topic_tags only, no invented IDs.",
