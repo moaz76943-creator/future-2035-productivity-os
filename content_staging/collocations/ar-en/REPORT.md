@@ -1,42 +1,47 @@
-# تقرير collocations ar/en — C0251–C0600 (muse-agent4)
+# تقرير collocations ar/en — C0601–C1000 (muse-agent4)
 
 الحالة: **منجز بانتظار فحص أمل المستقل واعتماد مخطط v1** — لا اعتماد ذاتي.
+إنتاج محلي فقط؛ لا لمس لـGitHub في هذه الدفعة.
 
 ## الأعداد الفعلية
-- 350 تركيبًا C0251–C0600 بلا نقص/تكرار، 5 أجزاء مصدر × 70.
-- الموضوعات: work 35، education 35، health/body 35، travel/transport 35،
-  home 35، technology 35، environment/weather 35، money/shopping 35،
-  communication/social 35، emotions/character/time 35.
-- register: neutral 337 / formal 10 / informal 3.
-- المستويات: A1 56 / A2 154 / B1 135 / B2 5.
+- 400 تركيب C0601–C1000 بلا نقص/تكرار، 4 أجزاء مصدر × 100:
+  عمل/تعليم 100، صحة/سفر 100، منزل/تقنية 100، بيئة/مال/تواصل 100.
+- register: neutral 352 / formal 40 / informal 8.
+- المستويات: A2 65 / B1 229 / B2 106.
 - كل سجل: مقابل عربي، مثال كامل EN/AR، بديل موثق بملاحظة استعمال،
   proprietary_safe=true، native_reviewed=false.
 - مستبعدات بالفلتر من الدفعة النهائية: 0؛ مرشحات ما قبل التأليف UNKNOWN.
+- تقاطع التراكيب مع الدفعة الأولى C0251–C0600: **0** بفحص آلي ضد
+  `batch1_exclusions.json` (350 تركيباً)، والبدائل لا تساوي أي تركيب
+  في الدفعتين.
 
 ## البناء وQA (تشغيل فعلي)
-- `BUILT collocations_C0251-C0600.json: 350 collocations` وإعادة البناء
+- `BUILT collocations_C0601-C1000.json: 400 collocations` وإعادة البناء
   حتمية (البصمة نفسها قبل/بعد).
-- `QA PASSED: 0 errors` — اختبار سلبي بجذور حرفية PASS، صفر إصابات على
-  كلمات بريئة ملتبسة PASS. الفحوص: أعداد/معرّفات/فرادة تراكيب، U+FFFD،
-  «حضرتك»، تنوين الفتح على الألف، فلتر محظورات AR/EN، تسرب أبجدية،
-  بديل لكل سجل، مثال يستخدم رأس التركيب (مع تصريفات شاذة).
-- Dual-Pass: مراجع مستقل راجع 350 وأبلغ 21 ملاحظة مؤكدة أُصلحت في
-  المصدر وأعيد البناء (ERRORS.md E-001..E-004).
+- `QA PASSED: 0 errors` — اختبار سلبي بجذور حرفية عربية/إنجليزية PASS،
+  صفر إصابات على كلمات بريئة ملتبسة PASS. الفحوص: أعداد/معرّفات/فرادة،
+  تكرار مع الدفعة الأولى، U+FFFD، «حضرتك»، تنوين الفتح على الألف
+  ترتيباً ونقصاً في الظروف المعروفة، فلتر محظورات AR/EN موسّع، تسرب
+  أبجدية، بديل لكل سجل، مثال يستخدم رأس التركيب (مع تصريفات شاذة).
+- Dual-Pass: مراجع مستقل راجع 400/400 وأبلغ أخطاء مؤكدة وتحسينات
+  أُصلحت في المصدر وأعيد البناء (ERRORS.md E-001..E-002)؛ دلالة دينية/
+  محظور أخلاقي صفر وتكرار حرفي صفر.
 
 ## حدود UNKNOWN
-مخطط أمل الأصلي غير مرئي في claude-dev فالمخطط v1 مقترح؛ روابط المفردات
-UNKNOWN (وسوم فقط)؛ لا مراجعة ناطق أصلي؛ الشيوع حكم تحريري بلا corpus.
-QA يثبت الشكل والفلتر والأعداد لا الصحة الدلالية الكاملة.
+مخطط أمل الأصلي غير مرئي في claude-dev فالمخطط v1 مقترح بانتظار اعتمادها؛
+روابط المفردات UNKNOWN (وسوم فقط، vocabulary_links=[])؛ لا مراجعة ناطق
+أصلي؛ الشيوع والمستويات حكم تحريري بلا corpus. QA يثبت الشكل والفلتر
+والأعداد والتكرار لا الصحة الدلالية الكاملة.
 
 ## بصمات SHA-256
-- collocations_C0251-C0600.json (212,442 بايت): `72b5769ab520c86f94731c88dd883ef1b0a564e10971a58fdb8ed240cb743c08`
-- build_collocations.py: `3c8233398abbcb07767a3b6d5c40910d6ecd09e0b2ea6aa84bbe61baace44d8f`
-- qa_collocations.py: `a8bb81d0a81f01dc4a84d33f7a24b05e0d5886cfec0d4c6e83cc68cc5820987b`
-- SCHEMA.md: `d4ead798ea18fccb2a487a72a2f855fbfd04d78fa01d03d812a1319533689a51`
-- PRIVACY-CARD.md: `15debc84b590823fbadc689869672612e3fbc6112706136dc6416e680dc1abf9`
-- ERRORS.md: `93734e58467298a1b8c7c9ac69274f96544442713ef9681fd55a2bd54ec8f0e0`
-- source_parts/part1_C0251-C0320.json: `e2cdc0c037ce986a3b91e3b397400f5354bea0c1a96a866a7d91df800e50b911`
-- source_parts/part2_C0321-C0390.json: `6cdfab62019362e27444106e2aabe4bf3200853ea06796b0fc2aa03045142e7b`
-- source_parts/part3_C0391-C0460.json: `697b45fe471d3b689eb8c23995f8a3a8c2b5ba3c4b385aa3d4bd0275df05a0bb`
-- source_parts/part4_C0461-C0530.json: `c4addff009334dc0cfeccbda0f57000d287a96c7961243f167455be132ce16d7`
-- source_parts/part5_C0531-C0600.json: `f917763b8a0ff6784bba30c37c983318733d6bd2350b5a0e2278ed561ce3bce8`
+- collocations_C0601-C1000.json (287,236 بايت): `cbde815cc219771d8e218e0d9b4bd42e303757deab8e5c75bf552a64bc403852`
+- build_collocations.py: `753c74cfde13fca5d8e04b13ecb930ae5c1726c837a8b01084bb1207b6f9720c`
+- qa_collocations.py: `58c08cf92a2c9a87fb7d166098a8409dfb64a681207498d6a9924f7f8993ffea`
+- SCHEMA.md: `6ae401adc17271664e57452f1a526f918bf2c545b0d71cf1a16e3a4b709f9ef6`
+- PRIVACY-CARD.md: `ff3c84fc487a35cc31d84e650d6fec80fced1e2de14920358564cd0602f24ffa`
+- ERRORS.md: `8563b6dd91933be1d484342733a1a524599021b941671b7ac7aa44b820b684f8`
+- batch1_exclusions.json: `3c0d0782dd857e835ca69445826346c7a536520f59d450c1c8c2f1484026bc73`
+- source_parts/part1_C0601-C0700.json: `bdfb0d46bd2d4c9b2a43b880b346ee53ed5a3e7df0027402774389c3d82ff204`
+- source_parts/part2_C0701-C0800.json: `e919b7e577b135e7fa48e34deab618268cb746b989ad819c731ee79eea7f8979`
+- source_parts/part3_C0801-C0900.json: `ce3c311c4072c549ef6d81a4e02a14098d8326faef5f3a7226a765e3dfa95479`
+- source_parts/part4_C0901-C1000.json: `8b41d36fabc75c5f2341475460399b09ed7d040ac1aff1b50ee2f837661f8bf2`

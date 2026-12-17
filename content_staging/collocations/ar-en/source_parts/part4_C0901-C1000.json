@@ -1,0 +1,1761 @@
+[
+ {
+  "collocation_en": "carbon footprint",
+  "equivalent_ar": "البصمة الكربونية",
+  "example_en": "Flying less can shrink your carbon footprint over a year.",
+  "example_ar": "تقليل السفر بالطائرة قد يصغّر بصمتك الكربونية خلال عام.",
+  "alternatives": [
+   {
+    "en": "carbon emissions",
+    "note_ar": "تركز على الغازات المنبعثة نفسها لا على مجموع الأثر."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "environment",
+   "climate"
+  ]
+ },
+ {
+  "collocation_en": "reduce emissions",
+  "equivalent_ar": "خفض الانبعاثات",
+  "example_en": "The factory installed new filters to reduce emissions.",
+  "example_ar": "ركّب المصنع مرشحات جديدة لخفض الانبعاثات.",
+  "alternatives": [
+   {
+    "en": "cut emissions",
+    "note_ar": "أقصر وأكثر شيوعاً في العناوين والأخبار."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "environment",
+   "climate"
+  ]
+ },
+ {
+  "collocation_en": "fossil fuels",
+  "equivalent_ar": "الوقود الأحفوري",
+  "example_en": "The town still depends heavily on fossil fuels for heating.",
+  "example_ar": "ما تزال البلدة تعتمد اعتماداً كبيراً على الوقود الأحفوري في التدفئة.",
+  "alternatives": [
+   {
+    "en": "coal and oil",
+    "note_ar": "تسمي نوعين محددين بدل المصطلح العام."
+   }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "topic_tags": [
+   "environment",
+   "energy"
+  ]
+ },
+ {
+  "collocation_en": "greenhouse gases",
+  "equivalent_ar": "غازات الدفيئة",
+  "example_en": "Cars and factories release greenhouse gases every day.",
+  "example_ar": "تطلق السيارات والمصانع غازات الدفيئة يومياً.",
+  "alternatives": [
+   {
+    "en": "heat-trapping gases",
+    "note_ar": "تشرح الفكرة بلغة أبسط لغير المختصين."
+   }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "topic_tags": [
+   "environment",
+   "climate"
+  ]
+ },
+ {
+  "collocation_en": "rising temperatures",
+  "equivalent_ar": "ارتفاع درجات الحرارة",
+  "example_en": "Farmers worry about rising temperatures during the summer.",
+  "example_ar": "يقلق المزارعون من ارتفاع درجات الحرارة خلال الصيف.",
+  "alternatives": [
+   {
+    "en": "warming climate",
+    "note_ar": "أوسع، وتشمل تغير المناخ كله لا الحرارة فقط."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "weather",
+   "climate"
+  ]
+ },
+ {
+  "collocation_en": "heat wave",
+  "equivalent_ar": "موجة حر",
+  "example_en": "A heat wave pushed temperatures above forty degrees last week.",
+  "example_ar": "رفعت موجة حر درجات الحرارة فوق أربعين درجة الأسبوع الماضي.",
+  "alternatives": [
+   {
+    "en": "hot spell",
+    "note_ar": "أخف، وتفيد فترة حارة قصيرة دون شدة الموجة."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "weather"
+  ]
+ },
+ {
+  "collocation_en": "water shortage",
+  "equivalent_ar": "نقص المياه",
+  "example_en": "The village faces a water shortage every August.",
+  "example_ar": "تواجه القرية نقصاً في المياه كل شهر آب.",
+  "alternatives": [
+   {
+    "en": "water scarcity",
+    "note_ar": "رسمية أكثر وتستخدم في التقارير والدراسات."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "environment",
+   "water"
+  ]
+ },
+ {
+  "collocation_en": "dense forest",
+  "equivalent_ar": "غابة كثيفة",
+  "example_en": "We walked for hours through a dense forest.",
+  "example_ar": "مشينا ساعات طويلة داخل غابة كثيفة.",
+  "alternatives": [
+   {
+    "en": "thick woodland",
+    "note_ar": "تشير إلى منطقة أشجار كثيفة، وقد تكون واسعة أيضاً."
+   }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "nature"
+  ]
+ },
+ {
+  "collocation_en": "coastal erosion",
+  "equivalent_ar": "تآكل السواحل",
+  "example_en": "Coastal erosion is slowly eating away at the cliffs.",
+  "example_ar": "يؤدي تآكل السواحل ببطء إلى نحت المنحدرات.",
+  "alternatives": [
+   {
+    "en": "shoreline loss",
+    "note_ar": "تركز على فقدان الأرض نفسها لا على العملية."
+   }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "topic_tags": [
+   "environment",
+   "nature"
+  ]
+ },
+ {
+  "collocation_en": "soil erosion",
+  "equivalent_ar": "انجراف التربة",
+  "example_en": "Heavy farming without rest causes soil erosion.",
+  "example_ar": "تسبب الزراعة المكثفة دون راحة انجراف التربة.",
+  "alternatives": [
+   {
+    "en": "topsoil loss",
+    "note_ar": "تحدد الطبقة السطحية الخصبة تحديداً."
+   }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "topic_tags": [
+   "environment",
+   "nature"
+  ]
+ },
+ {
+  "collocation_en": "air quality",
+  "equivalent_ar": "جودة الهواء",
+  "example_en": "Air quality improves after rain washes the dust away.",
+  "example_ar": "تتحسن جودة الهواء بعد أن يغسل المطر الغبار.",
+  "alternatives": [
+   {
+    "en": "pollution levels",
+    "note_ar": "تقيس التلوث مباشرةً بدل الحكم العام على الجودة."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "environment",
+   "weather"
+  ]
+ },
+ {
+  "collocation_en": "plastic waste",
+  "equivalent_ar": "النفايات البلاستيكية",
+  "example_en": "The beach cleanup collected bags of plastic waste.",
+  "example_ar": "جمعت حملة تنظيف الشاطئ أكياساً من النفايات البلاستيكية.",
+  "alternatives": [
+   {
+    "en": "plastic rubbish",
+    "note_ar": "شائعة في الإنجليزية البريطانية اليومية."
+   }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "environment"
+  ]
+ },
+ {
+  "collocation_en": "single-use plastic",
+  "equivalent_ar": "البلاستيك أحادي الاستخدام",
+  "example_en": "Many cafes have stopped offering single-use plastic cups.",
+  "example_ar": "توقفت مقاهٍ كثيرة عن تقديم أكواب بلاستيكية أحادية الاستخدام.",
+  "alternatives": [
+   {
+    "en": "disposable plastic",
+    "note_ar": "أعم، وتشمل كل ما يُرمى بعد استعمال واحد."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "environment"
+  ]
+ },
+ {
+  "collocation_en": "waste less food",
+  "equivalent_ar": "إهدار طعام أقل",
+  "example_en": "Planning meals helps families waste less food every week.",
+  "example_ar": "يساعد تخطيط الوجبات الأسر على إهدار طعام أقل كل أسبوع.",
+  "alternatives": [
+   {
+    "en": "cut food waste",
+    "note_ar": "أقصر وأكثر مباشرةً، وتستخدم في الحملات والعناوين."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "environment",
+   "food"
+  ]
+ },
+ {
+  "collocation_en": "compost food scraps",
+  "equivalent_ar": "تحويل بقايا الطعام إلى سماد عضوي",
+  "example_en": "We compost food scraps instead of throwing them away.",
+  "example_ar": "نحوّل بقايا الطعام إلى سماد عضوي بدل رميها.",
+  "alternatives": [
+   {
+    "en": "recycle kitchen waste",
+    "note_ar": "أعم، وتشمل قشور الخضار وبقايا أخرى."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "environment",
+   "home"
+  ]
+ },
+ {
+  "collocation_en": "native species",
+  "equivalent_ar": "الأنواع المحلية الأصلية",
+  "example_en": "The park protects native species that grow naturally in this area.",
+  "example_ar": "تحمي الحديقة الأنواع المحلية الأصلية التي تنمو طبيعياً في هذه المنطقة.",
+  "alternatives": [
+   {
+    "en": "local wildlife",
+    "note_ar": "تشمل الحيوانات فقط غالباً دون النباتات."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "nature",
+   "animals"
+  ]
+ },
+ {
+  "collocation_en": "wildlife habitat",
+  "equivalent_ar": "موطن الحياة البرية",
+  "example_en": "Wetlands provide a rich wildlife habitat for birds.",
+  "example_ar": "توفر الأراضي الرطبة موطناً غنياً للحياة البرية للطيور.",
+  "alternatives": [
+   {
+    "en": "natural home",
+    "note_ar": "أبسط وأقل تخصصاً، وتناسب الأطفال."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "nature",
+   "animals"
+  ]
+ },
+ {
+  "collocation_en": "protect wildlife",
+  "equivalent_ar": "حماية الحياة البرية",
+  "example_en": "Rangers work day and night to protect wildlife in the reserve.",
+  "example_ar": "يعمل الحراس ليلاً ونهاراً لحماية الحياة البرية في المحمية.",
+  "alternatives": [
+   {
+    "en": "safeguard animals",
+    "note_ar": "رسمية أكثر وتركز على الحيوانات وحدها."
+   }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "nature",
+   "animals"
+  ]
+ },
+ {
+  "collocation_en": "plant a seedling",
+  "equivalent_ar": "زراعة شتلة",
+  "example_en": "Each student will plant a seedling in the school garden.",
+  "example_ar": "سيزرع كل طالب شتلة في حديقة المدرسة.",
+  "alternatives": [
+   {
+    "en": "sow seeds",
+    "note_ar": "تعني بذر البذور لا غرس نبتة صغيرة جاهزة."
+   }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "nature",
+   "garden"
+  ]
+ },
+ {
+  "collocation_en": "shady spot",
+  "equivalent_ar": "مكان ظليل",
+  "example_en": "We rested in a shady spot under the olive tree.",
+  "example_ar": "استرحنا في مكان ظليل تحت شجرة الزيتون.",
+  "alternatives": [
+   {
+    "en": "cool shade",
+    "note_ar": "تصف الظل نفسه لا المكان الذي نجلس فيه."
+   }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "nature",
+   "weather"
+  ]
+ },
+ {
+  "collocation_en": "morning dew",
+  "equivalent_ar": "ندى الصباح",
+  "example_en": "Morning dew covered the grass like tiny pearls.",
+  "example_ar": "غطى ندى الصباح العشب كحبات لؤلؤ صغيرة.",
+  "alternatives": [
+   {
+    "en": "early dew",
+    "note_ar": "أقل شيوعاً وتوحي بوقت أبكر من الصباح."
+   }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "nature",
+   "weather"
+  ]
+ },
+ {
+  "collocation_en": "gentle breeze",
+  "equivalent_ar": "نسيم لطيف",
+  "example_en": "A gentle breeze moved the curtains all evening.",
+  "example_ar": "حرّك نسيم لطيف الستائر طوال المساء.",
+  "alternatives": [
+   {
+    "en": "light wind",
+    "note_ar": "أعم، ولا تحمل الإحساس اللطيف الذي في النسيم."
+   }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "weather"
+  ]
+ },
+ {
+  "collocation_en": "gust of wind",
+  "equivalent_ar": "هبّة ريح",
+  "example_en": "A sudden gust of wind blew the papers off the desk.",
+  "example_ar": "أطاحت هبّة ريح مفاجئة بالأوراق عن المكتب.",
+  "alternatives": [
+   {
+    "en": "blast of wind",
+    "note_ar": "أقوى وأعنف من الهبّة العادية."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "weather"
+  ]
+ },
+ {
+  "collocation_en": "light drizzle",
+  "equivalent_ar": "رذاذ خفيف",
+  "example_en": "A light drizzle fell as we walked to the station.",
+  "example_ar": "تساقط رذاذ خفيف ونحن نمشي إلى المحطة.",
+  "alternatives": [
+   {
+    "en": "fine rain",
+    "note_ar": "تصف قطرات المطر الدقيقة لا خفته فقط."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "weather"
+  ]
+ },
+ {
+  "collocation_en": "flash flood",
+  "equivalent_ar": "فيضان مفاجئ",
+  "example_en": "A flash flood closed the road within an hour.",
+  "example_ar": "أغلق فيضان مفاجئ الطريق خلال ساعة واحدة.",
+  "alternatives": [
+   {
+    "en": "sudden flooding",
+    "note_ar": "أعم، وتفيد الغمر المفاجئ دون تحديد سببه."
+   }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "topic_tags": [
+   "weather",
+   "nature"
+  ]
+ },
+ {
+  "collocation_en": "dry spell",
+  "equivalent_ar": "فترة جفاف",
+  "example_en": "The garden suffered during a long dry spell.",
+  "example_ar": "عانت الحديقة خلال فترة جفاف طويلة.",
+  "alternatives": [
+   {
+    "en": "rainless period",
+    "note_ar": "وصفية ومباشرةً، وأقل اصطلاحية."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "weather"
+  ]
+ },
+ {
+  "collocation_en": "seasonal rainfall",
+  "equivalent_ar": "الأمطار الموسمية",
+  "example_en": "Seasonal rainfall fills the reservoir each winter.",
+  "example_ar": "تملأ الأمطار الموسمية الخزان كل شتاء.",
+  "alternatives": [
+   {
+    "en": "yearly rains",
+    "note_ar": "تشير إلى أمطار السنة كلها لا موسم بعينه."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "weather",
+   "nature"
+  ]
+ },
+ {
+  "collocation_en": "break in the clouds",
+  "equivalent_ar": "فجوة بين الغيوم",
+  "example_en": "A break in the clouds let the sun through briefly.",
+  "example_ar": "سمحت فجوة بين الغيوم بمرور الشمس قليلاً.",
+  "alternatives": [
+   {
+    "en": "gap in the clouds",
+    "note_ar": "تركز على الفتحة نفسها بين الغيوم."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "weather"
+  ]
+ },
+ {
+  "collocation_en": "drop in temperature",
+  "equivalent_ar": "انخفاض في درجة الحرارة",
+  "example_en": "Expect a sharp drop in temperature tonight.",
+  "example_ar": "توقعوا انخفاضاً حاداً في درجة الحرارة الليلة.",
+  "alternatives": [
+   {
+    "en": "fall in temperature",
+    "note_ar": "شائعة في البريطانية أكثر من الأمريكية."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "weather"
+  ]
+ },
+ {
+  "collocation_en": "below freezing",
+  "equivalent_ar": "دون درجة التجمد",
+  "example_en": "It stayed below freezing all night, so the pipes froze.",
+  "example_ar": "بقيت الحرارة دون درجة التجمد طوال الليل فتجمدت الأنابيب.",
+  "alternatives": [
+   {
+    "en": "under zero",
+    "note_ar": "قريبة في المعنى وتقال عن حرارة دون الصفر تحديداً."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "weather"
+  ]
+ },
+ {
+  "collocation_en": "humid climate",
+  "equivalent_ar": "مناخ رطب",
+  "example_en": "A humid climate makes summer feel even hotter.",
+  "example_ar": "يجعل المناخ الرطب الصيف يبدو أشد حرارة.",
+  "alternatives": [
+   {
+    "en": "muggy weather",
+    "note_ar": "تصف طقس يوم بعينه لا مناخ منطقة كاملة."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "weather",
+   "climate"
+  ]
+ },
+ {
+  "collocation_en": "arid land",
+  "equivalent_ar": "أرض قاحلة",
+  "example_en": "Few plants survive on such arid land without irrigation.",
+  "example_ar": "قليل من النباتات يعيش في أرض قاحلة كهذه دون ري.",
+  "alternatives": [
+   {
+    "en": "dry desert land",
+    "note_ar": "تحدد الصحراء تحديداً بينما القاحلة أعم."
+   }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "topic_tags": [
+   "nature",
+   "climate"
+  ]
+ },
+ {
+  "collocation_en": "fertile soil",
+  "equivalent_ar": "تربة خصبة",
+  "example_en": "The valley is famous for its fertile soil.",
+  "example_ar": "يشتهر الوادي بتربته الخصبة.",
+  "alternatives": [
+   {
+    "en": "rich earth",
+    "note_ar": "أدبية أكثر وتقال في الوصف العام."
+   }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "nature",
+   "garden"
+  ]
+ },
+ {
+  "collocation_en": "mountain range",
+  "equivalent_ar": "سلسلة جبال",
+  "example_en": "Snow covers the mountain range until late spring.",
+  "example_ar": "يغطي الثلج سلسلة الجبال حتى أواخر الربيع.",
+  "alternatives": [
+   {
+    "en": "mountain chain",
+    "note_ar": "مرادف قريب لكنه أقل شيوعاً في الكتب المدرسية."
+   }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "nature"
+  ]
+ },
+ {
+  "collocation_en": "sandy beach",
+  "equivalent_ar": "شاطئ رملي",
+  "example_en": "Children built castles on the sandy beach.",
+  "example_ar": "بنى الأطفال قلاعاً على الشاطئ الرملي.",
+  "alternatives": [
+   {
+    "en": "sandy shore",
+    "note_ar": "تشمل حافة الماء واليابسة معاً."
+   }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "nature"
+  ]
+ },
+ {
+  "collocation_en": "rocky coastline",
+  "equivalent_ar": "ساحل صخري",
+  "example_en": "Waves crash against the rocky coastline all winter.",
+  "example_ar": "تتحطم الأمواج على الساحل الصخري طوال الشتاء.",
+  "alternatives": [
+   {
+    "en": "rocky shore",
+    "note_ar": "أضيق، وتشير إلى الشريط القريب من الماء."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "nature"
+  ]
+ },
+ {
+  "collocation_en": "river bank",
+  "equivalent_ar": "ضفة النهر",
+  "example_en": "We walked along the river bank at sunset.",
+  "example_ar": "مشينا على ضفة النهر عند غروب الشمس.",
+  "alternatives": [
+   {
+    "en": "bank of the river",
+    "note_ar": "صياغة أطول وأوضح للمبتدئ."
+   }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "nature",
+   "water"
+  ]
+ },
+ {
+  "collocation_en": "deep lake",
+  "equivalent_ar": "بحيرة عميقة",
+  "example_en": "The deep lake stays cold even in August.",
+  "example_ar": "تبقى البحيرة العميقة باردة حتى في شهر آب.",
+  "alternatives": [
+   {
+    "en": "vast lake",
+    "note_ar": "تصف الاتساع لا العمق."
+   }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "nature",
+   "water"
+  ]
+ },
+ {
+  "collocation_en": "starry night",
+  "equivalent_ar": "ليلة مرصعة بالنجوم",
+  "example_en": "We slept under a starry night far from the city lights.",
+  "example_ar": "نمنا تحت سماء ليلة مرصعة بالنجوم بعيداً عن أضواء المدينة.",
+  "alternatives": [
+   {
+    "en": "clear night sky",
+    "note_ar": "تركز على صفاء السماء لا على كثرة النجوم."
+   }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "nature",
+   "weather"
+  ]
+ },
+ {
+  "collocation_en": "energy-efficient appliances",
+  "equivalent_ar": "أجهزة موفرة للطاقة",
+  "example_en": "Energy-efficient appliances lowered our electricity bill noticeably.",
+  "example_ar": "خفّضت الأجهزة الموفرة للطاقة فاتورة الكهرباء بشكل ملحوظ.",
+  "alternatives": [
+   {
+    "en": "low-energy devices",
+    "note_ar": "أعم، وتشمل الأجهزة الصغيرة أيضاً."
+   }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "topic_tags": [
+   "environment",
+   "energy",
+   "home"
+  ]
+ },
+ {
+  "collocation_en": "stick to a budget",
+  "equivalent_ar": "الالتزام بميزانية",
+  "example_en": "It is hard to stick to a budget during holidays.",
+  "example_ar": "يصعب الالتزام بميزانية خلال العطلات.",
+  "alternatives": [
+   {
+    "en": "follow a spending plan",
+    "note_ar": "أوضح للمبتدئين لأنها تشرح الفكرة مباشرةً."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "money"
+  ]
+ },
+ {
+  "collocation_en": "track your spending",
+  "equivalent_ar": "تتبع مصروفاتك",
+  "example_en": "An app can help you track your spending daily.",
+  "example_ar": "قد يساعدك تطبيق على تتبع مصروفاتك يومياً.",
+  "alternatives": [
+   {
+    "en": "monitor your expenses",
+    "note_ar": "رسمية أكثر وتناسب تقارير العمل."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "money"
+  ]
+ },
+ {
+  "collocation_en": "impulse purchase",
+  "equivalent_ar": "عملية شراء اندفاعية",
+  "example_en": "That jacket was an impulse purchase I later regretted.",
+  "example_ar": "كان ذلك المعطف عملية شراء اندفاعية ندمت عليها لاحقاً.",
+  "alternatives": [
+   {
+    "en": "unplanned buy",
+    "note_ar": "أبسط وتقال في الحديث اليومي."
+   }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "topic_tags": [
+   "money",
+   "shopping"
+  ]
+ },
+ {
+  "collocation_en": "read product reviews",
+  "equivalent_ar": "قراءة تقييمات المنتجات",
+  "example_en": "Always read product reviews before ordering electronics online.",
+  "example_ar": "اقرأ دائماً تقييمات المنتجات قبل طلب الأجهزة إلكترونياً.",
+  "alternatives": [
+   {
+    "en": "check customer ratings",
+    "note_ar": "تركز على الدرجات والنجوم لا التعليقات المكتوبة."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "shopping",
+   "technology"
+  ]
+ },
+ {
+  "collocation_en": "price per unit",
+  "equivalent_ar": "سعر الوحدة",
+  "example_en": "Check the price per unit before you choose the larger pack.",
+  "example_ar": "تحقق من سعر الوحدة قبل أن تختار العبوة الأكبر.",
+  "alternatives": [
+   {
+    "en": "unit price",
+    "note_ar": "أقصر وتستخدم على ملصقات الأسعار."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "shopping",
+   "money"
+  ]
+ },
+ {
+  "collocation_en": "bulk buying",
+  "equivalent_ar": "الشراء بكميات كبيرة",
+  "example_en": "Bulk buying rice saves money for large families.",
+  "example_ar": "يوفر شراء الأرز بكميات كبيرة مالاً للأسر الكبيرة.",
+  "alternatives": [
+   {
+    "en": "buying in quantity",
+    "note_ar": "أعم وتشمل أي كمية كبيرة."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "shopping",
+   "money"
+  ]
+ },
+ {
+  "collocation_en": "loyalty points",
+  "equivalent_ar": "نقاط الولاء",
+  "example_en": "She exchanged her loyalty points for a free coffee.",
+  "example_ar": "استبدلت نقاط الولاء لديها بقهوة مجانية.",
+  "alternatives": [
+   {
+    "en": "reward points",
+    "note_ar": "أعم وتستخدم في برامج كثيرة مختلفة."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "shopping"
+  ]
+ },
+ {
+  "collocation_en": "gift card",
+  "equivalent_ar": "بطاقة هدايا",
+  "example_en": "He gave his sister a gift card for the bookshop.",
+  "example_ar": "أهدى أخته بطاقة هدايا لمكتبة بيع الكتب.",
+  "alternatives": [
+   {
+    "en": "voucher",
+    "note_ar": "قد تكون ورقية وتستخدم مرة واحدة غالباً."
+   }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "shopping",
+   "money"
+  ]
+ },
+ {
+  "collocation_en": "price tag",
+  "equivalent_ar": "بطاقة السعر",
+  "example_en": "The price tag was missing, so I asked the assistant.",
+  "example_ar": "كانت بطاقة السعر مفقودة فسألت المساعد.",
+  "alternatives": [
+   {
+    "en": "price label",
+    "note_ar": "قد تكون ملصقاً على الرف لا على المنتج."
+   }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "shopping"
+  ]
+ },
+ {
+  "collocation_en": "price increase",
+  "equivalent_ar": "زيادة الأسعار",
+  "example_en": "An increase in the price of bread surprised many shoppers.",
+  "example_ar": "فاجأت زيادة سعر الخبز متسوقين كثيرين.",
+  "alternatives": [
+   {
+    "en": "rise in prices",
+    "note_ar": "تصف الحركة العامة للأسعار في السوق."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "money",
+   "shopping"
+  ]
+ },
+ {
+  "collocation_en": "cost of living",
+  "equivalent_ar": "تكلفة المعيشة",
+  "example_en": "The cost of living is lower in small towns.",
+  "example_ar": "تكلفة المعيشة أقل في البلدات الصغيرة.",
+  "alternatives": [
+   {
+    "en": "living expenses",
+    "note_ar": "تشير إلى المصروفات نفسها لا مستواها العام."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "money"
+  ]
+ },
+ {
+  "collocation_en": "household expenses",
+  "equivalent_ar": "مصروفات المنزل",
+  "example_en": "Rent takes half of our household expenses.",
+  "example_ar": "يستغرق الإيجار نصف مصروفات منزلنا.",
+  "alternatives": [
+   {
+    "en": "home costs",
+    "note_ar": "أقصر وأبسط في الكلام اليومي."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "money",
+   "home"
+  ]
+ },
+ {
+  "collocation_en": "monthly income",
+  "equivalent_ar": "الدخل الشهري",
+  "example_en": "His monthly income barely covers the basics.",
+  "example_ar": "يكاد دخله الشهري يغطي الأساسيات.",
+  "alternatives": [
+   {
+    "en": "monthly earnings",
+    "note_ar": "تركز على ما يُكسب من العمل تحديداً."
+   }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "money",
+   "work"
+  ]
+ },
+ {
+  "collocation_en": "pay in installments",
+  "equivalent_ar": "الدفع على أقساط",
+  "example_en": "You can pay in installments over six months.",
+  "example_ar": "يمكنك الدفع على أقساط خلال ستة أشهر.",
+  "alternatives": [
+   {
+    "en": "pay monthly",
+    "note_ar": "تحدد التكرار الشهري لا تقسيم المبلغ."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "money",
+   "shopping"
+  ]
+ },
+ {
+  "collocation_en": "cash on delivery",
+  "equivalent_ar": "الدفع عند الاستلام",
+  "example_en": "The shop offers cash on delivery for nearby areas.",
+  "example_ar": "يقدم المتجر الدفع عند الاستلام للمناطق القريبة.",
+  "alternatives": [
+   {
+    "en": "pay on arrival",
+    "note_ar": "أعم وتشمل الدفع بالبطاقة أيضاً."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "shopping",
+   "money"
+  ]
+ },
+ {
+  "collocation_en": "exchange an item",
+  "equivalent_ar": "استبدال منتج",
+  "example_en": "You may exchange an item within fourteen days.",
+  "example_ar": "يمكنك استبدال منتج خلال أربعة عشر يوماً.",
+  "alternatives": [
+   {
+    "en": "swap a product",
+    "note_ar": "غير رسمية وتقال بين الأصدقاء."
+   }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "shopping"
+  ]
+ },
+ {
+  "collocation_en": "faulty product",
+  "equivalent_ar": "منتج معيب",
+  "example_en": "The store replaced the faulty product without argument.",
+  "example_ar": "استبدل المتجر المنتج المعيب دون جدال.",
+  "alternatives": [
+   {
+    "en": "defective item",
+    "note_ar": "رسمية أكثر وترد في الشكاوى المكتوبة."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "shopping"
+  ]
+ },
+ {
+  "collocation_en": "warranty period",
+  "equivalent_ar": "فترة الضمان",
+  "example_en": "The warranty period covers repairs for two years.",
+  "example_ar": "تغطي فترة الضمان الإصلاحات لمدة عامين.",
+  "alternatives": [
+   {
+    "en": "guarantee period",
+    "note_ar": "قريبة المعنى لكنها أقل استعمالاً مع الأجهزة."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "shopping"
+  ]
+ },
+ {
+  "collocation_en": "add to cart",
+  "equivalent_ar": "الإضافة إلى سلة التسوق",
+  "example_en": "Add to cart, then review your order carefully.",
+  "example_ar": "أضف إلى سلة التسوق ثم راجع طلبك بعناية.",
+  "alternatives": [
+   {
+    "en": "put in the basket",
+    "note_ar": "تصف التسوق الفعلي داخل المتجر غالباً."
+   }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "shopping",
+   "technology"
+  ]
+ },
+ {
+  "collocation_en": "checkout page",
+  "equivalent_ar": "صفحة إتمام الشراء",
+  "example_en": "The checkout page asks for your delivery details.",
+  "example_ar": "تطلب صفحة إتمام الشراء بيانات التوصيل الخاصة بك.",
+  "alternatives": [
+   {
+    "en": "payment page",
+    "note_ar": "تركز على الدفع فقط دون مراجعة الطلب."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "shopping",
+   "technology"
+  ]
+ },
+ {
+  "collocation_en": "delivery address",
+  "equivalent_ar": "عنوان التوصيل",
+  "example_en": "Please write your delivery address clearly.",
+  "example_ar": "اكتب عنوان التوصيل بوضوح من فضلك.",
+  "alternatives": [
+   {
+    "en": "shipping address",
+    "note_ar": "شائعة في المتاجر العالمية أكثر."
+   }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "shopping"
+  ]
+ },
+ {
+  "collocation_en": "track an order",
+  "equivalent_ar": "تتبع طلب",
+  "example_en": "You can track an order using the link we sent.",
+  "example_ar": "يمكنك تتبع طلب باستخدام الرابط الذي أرسلناه.",
+  "alternatives": [
+   {
+    "en": "follow your parcel",
+    "note_ar": "تركز على الطرد نفسه أثناء الطريق."
+   }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "shopping",
+   "technology"
+  ]
+ },
+ {
+  "collocation_en": "limited stock",
+  "equivalent_ar": "مخزون محدود",
+  "example_en": "Hurry, because limited stock remains at this price.",
+  "example_ar": "أسرع، فقد بقي مخزون محدود بهذا السعر.",
+  "alternatives": [
+   {
+    "en": "low availability",
+    "note_ar": "أعم وتشمل الخدمات والمواعيد أيضاً."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "shopping"
+  ]
+ },
+ {
+  "collocation_en": "sell out",
+  "equivalent_ar": "نفاد الكمية بالكامل",
+  "example_en": "Tickets sell out quickly for the popular match.",
+  "example_ar": "تنفد التذاكر بسرعة للمباراة الشهيرة.",
+  "alternatives": [
+   {
+    "en": "run out of stock",
+    "note_ar": "تقال عن نفاد المخزون من جهة المتجر أو المنتج نفسه."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "shopping"
+  ]
+ },
+ {
+  "collocation_en": "refill the shelves",
+  "equivalent_ar": "إعادة ملء الرفوف",
+  "example_en": "Staff refill the shelves early every morning.",
+  "example_ar": "يعيد الموظفون ملء الرفوف باكراً كل صباح.",
+  "alternatives": [
+   {
+    "en": "top up the shelves",
+    "note_ar": "تعني إضافة ما نقص فقط، لا ملء الرفوف كلها."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "shopping",
+   "work"
+  ]
+ },
+ {
+  "collocation_en": "wholesale price",
+  "equivalent_ar": "سعر الجملة",
+  "example_en": "Small shops buy at the wholesale price and resell.",
+  "example_ar": "تشتري المتاجر الصغيرة بسعر الجملة ثم تعيد البيع.",
+  "alternatives": [
+   {
+    "en": "trade price",
+    "note_ar": "تستخدم بين التجار والموردين خاصةً."
+   }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "topic_tags": [
+   "money",
+   "shopping",
+   "work"
+  ]
+ },
+ {
+  "collocation_en": "retail store",
+  "equivalent_ar": "متجر تجزئة",
+  "example_en": "The retail store sells directly to the public.",
+  "example_ar": "يبيع متجر التجزئة مباشرةً للجمهور.",
+  "alternatives": [
+   {
+    "en": "high-street shop",
+    "note_ar": "بريطانية وتشير إلى متجر في الشارع الرئيسي."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "shopping"
+  ]
+ },
+ {
+  "collocation_en": "negotiate the price",
+  "equivalent_ar": "التفاوض على السعر",
+  "example_en": "At the market you can negotiate the price politely.",
+  "example_ar": "يمكنك في السوق التفاوض على السعر بأدب.",
+  "alternatives": [
+   {
+    "en": "haggle over the price",
+    "note_ar": "غير رسمية وتوحي بمساومة طويلة."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "shopping",
+   "money"
+  ]
+ },
+ {
+  "collocation_en": "hidden fees",
+  "equivalent_ar": "رسوم خفية",
+  "example_en": "Read the terms to avoid hidden fees.",
+  "example_ar": "اقرأ الشروط لتتجنب الرسوم الخفية.",
+  "alternatives": [
+   {
+    "en": "extra charges",
+    "note_ar": "قد تكون معلنة وليست مخفية بالضرورة."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "money",
+   "shopping"
+  ]
+ },
+ {
+  "collocation_en": "local market",
+  "equivalent_ar": "السوق المحلي",
+  "example_en": "Farmers sell vegetables at the local market on Saturdays.",
+  "example_ar": "يبيع المزارعون الخضار في السوق المحلي أيام السبت.",
+  "alternatives": [
+   {
+    "en": "neighborhood market",
+    "note_ar": "أصغر ويخدم حياً واحداً غالباً."
+   }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "shopping",
+   "food"
+  ]
+ },
+ {
+  "collocation_en": "raise a concern",
+  "equivalent_ar": "يثير قلقاً",
+  "example_en": "She raised a concern about the noisy office.",
+  "example_ar": "أثارت قلقاً بشأن ضجيج المكتب.",
+  "alternatives": [
+   {
+    "en": "voice a worry",
+    "note_ar": "أخف وتقال عن قلق شخصي بسيط."
+   }
+  ],
+  "register": "formal",
+  "level": "B2",
+  "topic_tags": [
+   "communication",
+   "work"
+  ]
+ },
+ {
+  "collocation_en": "share your views",
+  "equivalent_ar": "مشاركة آرائك",
+  "example_en": "Feel free to share your views during the discussion.",
+  "example_ar": "شارك آراءك بحرية خلال النقاش.",
+  "alternatives": [
+   {
+    "en": "give your opinion",
+    "note_ar": "تطلب رأياً واحداً محدداً غالباً."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "communication"
+  ]
+ },
+ {
+  "collocation_en": "reach a compromise",
+  "equivalent_ar": "التوصل إلى حل وسط",
+  "example_en": "Both sides worked hard to reach a compromise.",
+  "example_ar": "عمل الطرفان بجد للتوصل إلى حل وسط.",
+  "alternatives": [
+   {
+    "en": "meet halfway",
+    "note_ar": "مجازية وغير رسمية أكثر."
+   }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "topic_tags": [
+   "communication"
+  ]
+ },
+ {
+  "collocation_en": "settle a disagreement",
+  "equivalent_ar": "تسوية خلاف",
+  "example_en": "A calm talk helped settle a disagreement between neighbors.",
+  "example_ar": "ساعد حديث هادئ على تسوية خلاف بين الجيران.",
+  "alternatives": [
+   {
+    "en": "resolve a dispute",
+    "note_ar": "رسمية أكثر وتناسب الخلافات الكبيرة."
+   }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "topic_tags": [
+   "communication"
+  ]
+ },
+ {
+  "collocation_en": "clear up a misunderstanding",
+  "equivalent_ar": "إزالة سوء فهم",
+  "example_en": "One phone call can clear up a misunderstanding quickly.",
+  "example_ar": "قد تزيل مكالمة واحدة سوء فهم بسرعة.",
+  "alternatives": [
+   {
+    "en": "sort out confusion",
+    "note_ar": "أعم وتشمل أي التباس بسيط."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "communication"
+  ]
+ },
+ {
+  "collocation_en": "keep someone posted",
+  "equivalent_ar": "إبقاء شخص على اطلاع",
+  "example_en": "Please keep me posted about the schedule changes.",
+  "example_ar": "أبقني على اطلاع بتغييرات الجدول من فضلك.",
+  "alternatives": [
+   {
+    "en": "keep someone updated",
+    "note_ar": "حديثة وشائعة في الرسائل والعمل."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "communication",
+   "work"
+  ]
+ },
+ {
+  "collocation_en": "pass on a message",
+  "equivalent_ar": "تمرير رسالة",
+  "example_en": "Could you pass on a message to the manager?",
+  "example_ar": "هل يمكنك تمرير رسالة إلى المدير؟",
+  "alternatives": [
+   {
+    "en": "relay a message",
+    "note_ar": "رسمية وتستخدم في الاتصالات المهنية."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "communication",
+   "work"
+  ]
+ },
+ {
+  "collocation_en": "drop a hint",
+  "equivalent_ar": "التلميح",
+  "example_en": "He dropped a hint about the surprise party.",
+  "example_ar": "لمّح إلى حفلة المفاجأة دون أن يصرح.",
+  "alternatives": [
+   {
+    "en": "give a clue",
+    "note_ar": "أوضح وتساعد على حل لغز أو سؤال."
+   }
+  ],
+  "register": "informal",
+  "level": "B1",
+  "topic_tags": [
+   "communication"
+  ]
+ },
+ {
+  "collocation_en": "make small talk",
+  "equivalent_ar": "تبادل حديث خفيف",
+  "example_en": "We made small talk while waiting for the doctor.",
+  "example_ar": "تبادلنا حديثاً خفيفاً أثناء انتظار الطبيب.",
+  "alternatives": [
+   {
+    "en": "chat about everyday things",
+    "note_ar": "شرح مباشر وليس تركيباً اصطلاحياً."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "communication"
+  ]
+ },
+ {
+  "collocation_en": "join a conversation",
+  "equivalent_ar": "الانضمام إلى محادثة",
+  "example_en": "She joined a conversation about travel plans.",
+  "example_ar": "انضمت إلى محادثة عن خطط السفر.",
+  "alternatives": [
+   {
+    "en": "take part in a discussion",
+    "note_ar": "رسمية أكثر وتناسب النقاشات المنظمة."
+   }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "communication"
+  ]
+ },
+ {
+  "collocation_en": "interrupt politely",
+  "equivalent_ar": "المقاطعة بأدب",
+  "example_en": "Learn to interrupt politely when time is short.",
+  "example_ar": "تعلّم المقاطعة بأدب عندما يكون الوقت قصيراً.",
+  "alternatives": [
+   {
+    "en": "cut in gently",
+    "note_ar": "غير رسمية وتوحي بمقاطعة أسرع."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "communication"
+  ]
+ },
+ {
+  "collocation_en": "body language",
+  "equivalent_ar": "لغة الجسد",
+  "example_en": "Her body language showed she was relaxed.",
+  "example_ar": "أظهرت لغة جسدها أنها مسترخية.",
+  "alternatives": [
+   {
+    "en": "nonverbal signals",
+    "note_ar": "مصطلح علمي أوسع يشمل نبرة الصوت أيضاً."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "communication"
+  ]
+ },
+ {
+  "collocation_en": "eye contact",
+  "equivalent_ar": "التواصل البصري",
+  "example_en": "Good eye contact makes speakers seem confident.",
+  "example_ar": "يجعل التواصل البصري الجيد المتحدثين يبدون واثقين.",
+  "alternatives": [
+   {
+    "en": "looking someone in the eye",
+    "note_ar": "وصف حرفي أطول وأقل اصطلاحية."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "communication"
+  ]
+ },
+ {
+  "collocation_en": "tone of voice",
+  "equivalent_ar": "نبرة الصوت",
+  "example_en": "His tone of voice softened when he apologized.",
+  "example_ar": "لانت نبرة صوته عندما اعتذر.",
+  "alternatives": [
+   {
+    "en": "way of speaking",
+    "note_ar": "أعم وتشمل اختيار الكلمات أيضاً."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "communication"
+  ]
+ },
+ {
+  "collocation_en": "burst into tears",
+  "equivalent_ar": "يجهش بالبكاء",
+  "example_en": "She burst into tears when she heard the news.",
+  "example_ar": "أجهشت بالبكاء عندما سمعت الخبر.",
+  "alternatives": [
+   {
+    "en": "start crying suddenly",
+    "note_ar": "شرح مباشر دون الصورة الاصطلاحية."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "emotions"
+  ]
+ },
+ {
+  "collocation_en": "feel overwhelmed",
+  "equivalent_ar": "الشعور بالغمر أمام الضغط",
+  "example_en": "New parents often feel overwhelmed at first.",
+  "example_ar": "غالباً ما يشعر الآباء الجدد بالغمر أمام الضغط في البداية.",
+  "alternatives": [
+   {
+    "en": "feel under pressure",
+    "note_ar": "تركز على الضغط الخارجي لا على تراكم المهام."
+   }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "topic_tags": [
+   "emotions"
+  ]
+ },
+ {
+  "collocation_en": "feel grateful",
+  "equivalent_ar": "الشعور بالامتنان",
+  "example_en": "I feel grateful for the support of my friends.",
+  "example_ar": "أشعر بالامتنان لدعم أصدقائي.",
+  "alternatives": [
+   {
+    "en": "be thankful",
+    "note_ar": "قريبة جداً لكنها أقل استعمالاً مع المشاعر العميقة."
+   }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "emotions"
+  ]
+ },
+ {
+  "collocation_en": "mixed feelings",
+  "equivalent_ar": "مشاعر مختلطة",
+  "example_en": "I have mixed feelings about moving abroad.",
+  "example_ar": "لدي مشاعر مختلطة بشأن الانتقال إلى الخارج.",
+  "alternatives": [
+   {
+    "en": "conflicting emotions",
+    "note_ar": "أقوى وتوحي بصراع داخلي واضح."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "emotions"
+  ]
+ },
+ {
+  "collocation_en": "lose your temper",
+  "equivalent_ar": "فقدان أعصابك",
+  "example_en": "Try not to lose your temper in traffic.",
+  "example_ar": "حاول ألا تفقد أعصابك في الزحام.",
+  "alternatives": [
+   {
+    "en": "fly off the handle",
+    "note_ar": "اصطلاحية وغير رسمية وتعني الانفعال المفاجئ."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "emotions",
+   "character"
+  ]
+ },
+ {
+  "collocation_en": "stay calm under pressure",
+  "equivalent_ar": "الحفاظ على الهدوء تحت الضغط",
+  "example_en": "Pilots must stay calm under pressure.",
+  "example_ar": "يجب على الطيارين الحفاظ على الهدوء تحت الضغط.",
+  "alternatives": [
+   {
+    "en": "keep a cool head",
+    "note_ar": "اصطلاحية وتقال في الحديث اليومي."
+   }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "topic_tags": [
+   "emotions",
+   "character",
+   "work"
+  ]
+ },
+ {
+  "collocation_en": "build trust",
+  "equivalent_ar": "بناء الثقة",
+  "example_en": "Honesty helps build trust between partners.",
+  "example_ar": "تساعد الصراحة على بناء الثقة بين الشركاء.",
+  "alternatives": [
+   {
+    "en": "gain confidence",
+    "note_ar": "قد تعني ثقة الشخص بنفسه أيضاً."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "character",
+   "communication"
+  ]
+ },
+ {
+  "collocation_en": "earn respect",
+  "equivalent_ar": "كسب الاحترام",
+  "example_en": "Fair leaders earn respect from their teams.",
+  "example_ar": "يكسب القادة العادلون احترام فرقهم.",
+  "alternatives": [
+   {
+    "en": "win admiration",
+    "note_ar": "أقوى وتعني الإعجاب لا الاحترام فقط."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "character",
+   "work"
+  ]
+ },
+ {
+  "collocation_en": "show empathy",
+  "equivalent_ar": "إظهار التعاطف",
+  "example_en": "Good nurses show empathy towards worried patients.",
+  "example_ar": "يظهر الممرضون الجيدون التعاطف للمرضى القلقين.",
+  "alternatives": [
+   {
+    "en": "understand feelings",
+    "note_ar": "أعم ولا تشترط إظهار الفهم للآخر."
+   }
+  ],
+  "register": "neutral",
+  "level": "B2",
+  "topic_tags": [
+   "emotions",
+   "character"
+  ]
+ },
+ {
+  "collocation_en": "strong character",
+  "equivalent_ar": "شخصية قوية",
+  "example_en": "It takes a strong character to admit fault publicly.",
+  "example_ar": "يتطلب الاعتراف بالخطأ علناً شخصية قوية.",
+  "alternatives": [
+   {
+    "en": "firm personality",
+    "note_ar": "تركز على الحزم في المواقف اليومية."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "character"
+  ]
+ },
+ {
+  "collocation_en": "attention to detail",
+  "equivalent_ar": "الانتباه للتفاصيل",
+  "example_en": "Her attention to detail caught every small error.",
+  "example_ar": "التقط انتباهها للتفاصيل كل خطأ صغير.",
+  "alternatives": [
+   {
+    "en": "careful checking",
+    "note_ar": "تصف الفعل نفسه لا الصفة الشخصية."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "character",
+   "work"
+  ]
+ },
+ {
+  "collocation_en": "run late",
+  "equivalent_ar": "التأخر عن الموعد",
+  "example_en": "Sorry, I am running late because of traffic.",
+  "example_ar": "آسف، تأخرت بسبب الزحام.",
+  "alternatives": [
+   {
+    "en": "be behind time",
+    "note_ar": "أقل شيوعاً في الكلام اليومي الحديث."
+   }
+  ],
+  "register": "informal",
+  "level": "B1",
+  "topic_tags": [
+   "time"
+  ]
+ },
+ {
+  "collocation_en": "busy schedule",
+  "equivalent_ar": "جدول مزدحم",
+  "example_en": "A busy schedule leaves little time for rest.",
+  "example_ar": "يترك الجدول المزدحم وقتاً قليلاً للراحة.",
+  "alternatives": [
+   {
+    "en": "packed schedule",
+    "note_ar": "توحي بأن الجدول ممتلئ تماماً دون فراغ."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "time",
+   "work"
+  ]
+ },
+ {
+  "collocation_en": "behind schedule",
+  "equivalent_ar": "متأخر عن الجدول",
+  "example_en": "The project fell behind schedule after the storm.",
+  "example_ar": "تأخر المشروع عن الجدول بعد العاصفة.",
+  "alternatives": [
+   {
+    "en": "delayed",
+    "note_ar": "كلمة واحدة أعم وتقال عن القطارات أيضاً."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "time",
+   "work"
+  ]
+ },
+ {
+  "collocation_en": "tight deadline",
+  "equivalent_ar": "موعد نهائي ضيق",
+  "example_en": "We face a tight deadline this Friday.",
+  "example_ar": "نواجه موعداً نهائياً ضيقاً يوم الجمعة هذا.",
+  "alternatives": [
+   {
+    "en": "strict time limit",
+    "note_ar": "تركز على صرامة الحد لا ضيق الوقت."
+   }
+  ],
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "time",
+   "work"
+  ]
+ },
+ {
+  "collocation_en": "spare time",
+  "equivalent_ar": "وقت الفراغ",
+  "example_en": "In my spare time I grow herbs on the balcony.",
+  "example_ar": "أزرع الأعشاب على الشرفة في وقت فراغي.",
+  "alternatives": [
+   {
+    "en": "free time",
+    "note_ar": "أشيع في المستوى الأساسي وأعم."
+   }
+  ],
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "time"
+  ]
+ }
+]

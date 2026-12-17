@@ -1,27 +1,26 @@
 #!/usr/bin/env python3
-"""Build collocations C0251-C0600 from source_parts (deterministic)."""
+"""Build collocations C0601-C1000 from source_parts (deterministic)."""
 import json
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 PARTS = [
-    "part1_C0251-C0320.json", "part2_C0321-C0390.json",
-    "part3_C0391-C0460.json", "part4_C0461-C0530.json",
-    "part5_C0531-C0600.json",
+    "part1_C0601-C0700.json", "part2_C0701-C0800.json",
+    "part3_C0801-C0900.json", "part4_C0901-C1000.json",
 ]
-OUT = HERE / "collocations_C0251-C0600.json"
+OUT = HERE / "collocations_C0601-C1000.json"
 
 
 def main():
     items = []
     for name in PARTS:
         data = json.loads((HERE / "source_parts" / name).read_text(encoding="utf-8"))
-        assert isinstance(data, list) and len(data) == 70, (name, len(data))
+        assert isinstance(data, list) and len(data) == 100, (name, len(data))
         items.extend(data)
-    assert len(items) == 350, len(items)
+    assert len(items) == 400, len(items)
     collocations = []
     for i, it in enumerate(items):
-        rec = {"id": f"C{251 + i:04d}"}
+        rec = {"id": f"C{601 + i:04d}"}
         rec.update(it)
         rec["proprietary_safe"] = True
         rec["native_reviewed"] = False
@@ -34,7 +33,7 @@ def main():
         "section": "collocations",
         "lang_pair": "ar-en",
         "agent": "muse-agent4",
-        "range": "C0251-C0600",
+        "range": "C0601-C1000",
         "link_status": "topic_tags_only",
         "link_note": "Vocabulary links UNKNOWN; no invented IDs.",
         "proprietary_safe": True,
