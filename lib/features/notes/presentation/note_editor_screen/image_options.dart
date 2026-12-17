@@ -67,7 +67,7 @@ extension _NoteImageOptions on _NoteEditorScreenState {
                           min: NoteImageLayout.minPct.toDouble(),
                           max: 100,
                           divisions: (100 - NoteImageLayout.minPct) ~/ 5,
-                          label: '${layout.widthPct}%',
+                          label: ctx.l10n.percentValue(layout.widthPct),
                           value: layout.widthPct.toDouble(),
                           onChanged: (v) => set(layout.copyWith(widthPct: v.round())),
                         ),

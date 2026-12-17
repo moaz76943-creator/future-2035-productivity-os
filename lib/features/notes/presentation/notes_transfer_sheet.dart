@@ -42,7 +42,11 @@ Future<void> showNotesTransfer(
           formats: _docFormats,
           build: (f) async => (
             safeFileName(note.title, f, fallback: 'note'),
-            await encoder.doc(NotesTransfer.noteDoc(note, l10n.untitled, rtl: rtl), f),
+            await encoder.doc(
+              NotesTransfer.noteDoc(note, l10n.untitled, rtl: rtl),
+              f,
+              textColumnLabel: l10n.transferColBody,
+            ),
           ),
         ),
       ExportGroup(
@@ -53,7 +57,14 @@ Future<void> showNotesTransfer(
           if (f == TransferFormat.xlsx || f == TransferFormat.csv) {
             return (name, await encoder.table(await transfer.table(l10n, rtl: rtl), f));
           }
-          return (name, await encoder.doc(await transfer.allDoc(l10n, rtl: rtl), f));
+          return (
+            name,
+            await encoder.doc(
+              await transfer.allDoc(l10n, rtl: rtl),
+              f,
+              textColumnLabel: l10n.transferColBody,
+            ),
+          );
         },
       ),
     ],
