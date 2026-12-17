@@ -1,0 +1,7817 @@
+{
+  "schema_version": "word_families_v1",
+  "schema_status": "proposed_v1_pending_aml_approval",
+  "section": "word_families",
+  "lang_pair": "ar-en",
+  "agent": "muse-agent4",
+  "range": "WF0201-WF0400",
+  "overlap_with_original": "UNKNOWN",
+  "overlap_note": "The original 200-family core (WF0001-WF0200) is not present in claude-dev, so root overlap with the core is UNKNOWN until Amal compares. Roots here are editorially chosen derivational families.",
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "count": 200,
+  "records": [
+    {
+      "id": "WF0201",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "decide",
+      "root_ar": "يقرر",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "decide",
+          "pos": "verb",
+          "ar": "يقرر"
+        },
+        {
+          "en": "decision",
+          "pos": "noun",
+          "ar": "قرار"
+        },
+        {
+          "en": "decisive",
+          "pos": "adjective",
+          "ar": "حاسم"
+        },
+        {
+          "en": "decisively",
+          "pos": "adverb",
+          "ar": "بحسم"
+        }
+      ],
+      "example_en": "We must decide today.",
+      "example_ar": "يجب أن نقرر اليوم.",
+      "tags": [
+        "thinking",
+        "work"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0202",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "develop",
+      "root_ar": "يطوّر",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "develop",
+          "pos": "verb",
+          "ar": "يطوّر"
+        },
+        {
+          "en": "development",
+          "pos": "noun",
+          "ar": "تطوير"
+        },
+        {
+          "en": "developer",
+          "pos": "noun",
+          "ar": "مطوّر"
+        },
+        {
+          "en": "developmental",
+          "pos": "adjective",
+          "ar": "تطويري"
+        }
+      ],
+      "example_en": "They develop new skills every month.",
+      "example_ar": "يطوّرون مهارات جديدة كل شهر.",
+      "tags": [
+        "work",
+        "growth"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0203",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "manage",
+      "root_ar": "يدير",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "manage",
+          "pos": "verb",
+          "ar": "يدير"
+        },
+        {
+          "en": "manager",
+          "pos": "noun",
+          "ar": "مدير"
+        },
+        {
+          "en": "management",
+          "pos": "noun",
+          "ar": "إدارة"
+        },
+        {
+          "en": "manageable",
+          "pos": "adjective",
+          "ar": "سهل الإدارة"
+        }
+      ],
+      "example_en": "She can manage the team well.",
+      "example_ar": "تستطيع إدارة الفريق بشكل جيد.",
+      "tags": [
+        "work",
+        "business"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0204",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "produce",
+      "root_ar": "ينتج",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "produce",
+          "pos": "verb",
+          "ar": "ينتج"
+        },
+        {
+          "en": "product",
+          "pos": "noun",
+          "ar": "مُنتَج"
+        },
+        {
+          "en": "production",
+          "pos": "noun",
+          "ar": "إنتاج"
+        },
+        {
+          "en": "producer",
+          "pos": "noun",
+          "ar": "مُنتِج"
+        }
+      ],
+      "example_en": "This factory produces paper boxes.",
+      "example_ar": "ينتج هذا المصنع علباً ورقية.",
+      "tags": [
+        "work",
+        "making"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0205",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "create",
+      "root_ar": "يبتكر",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "create",
+          "pos": "verb",
+          "ar": "يبتكر"
+        },
+        {
+          "en": "creation",
+          "pos": "noun",
+          "ar": "ابتكار"
+        },
+        {
+          "en": "creator",
+          "pos": "noun",
+          "ar": "مبتكر"
+        },
+        {
+          "en": "creative",
+          "pos": "adjective",
+          "ar": "مبدع"
+        },
+        {
+          "en": "creatively",
+          "pos": "adverb",
+          "ar": "بإبداع"
+        }
+      ],
+      "example_en": "Children create stories with simple drawings.",
+      "example_ar": "يبتكر الأطفال قصصاً برسوم بسيطة.",
+      "tags": [
+        "art",
+        "making"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0206",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "inform",
+      "root_ar": "يبلّغ",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "inform",
+          "pos": "verb",
+          "ar": "يبلّغ"
+        },
+        {
+          "en": "information",
+          "pos": "noun",
+          "ar": "معلومات"
+        },
+        {
+          "en": "informative",
+          "pos": "adjective",
+          "ar": "غني بالمعلومات"
+        }
+      ],
+      "example_en": "Please inform us about any change.",
+      "example_ar": "من فضلك بلّغنا بأي تغيير.",
+      "tags": [
+        "communication",
+        "news"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0207",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "educate",
+      "root_ar": "يعلّم",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "educate",
+          "pos": "verb",
+          "ar": "يعلّم"
+        },
+        {
+          "en": "education",
+          "pos": "noun",
+          "ar": "تعليم"
+        },
+        {
+          "en": "educator",
+          "pos": "noun",
+          "ar": "معلّم"
+        },
+        {
+          "en": "educational",
+          "pos": "adjective",
+          "ar": "تعليمي"
+        }
+      ],
+      "example_en": "Good schools educate children for the future.",
+      "example_ar": "تعلّم المدارس الجيدة الأطفال من أجل المستقبل.",
+      "tags": [
+        "education",
+        "school"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0208",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "communicate",
+      "root_ar": "يتواصل",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "communicate",
+          "pos": "verb",
+          "ar": "يتواصل"
+        },
+        {
+          "en": "communication",
+          "pos": "noun",
+          "ar": "تواصل"
+        },
+        {
+          "en": "communicative",
+          "pos": "adjective",
+          "ar": "تواصلي"
+        }
+      ],
+      "example_en": "We communicate with our partners every week.",
+      "example_ar": "نتواصل مع شركائنا كل أسبوع.",
+      "tags": [
+        "communication",
+        "people"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0209",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "organize",
+      "root_ar": "ينظّم",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "organize",
+          "pos": "verb",
+          "ar": "ينظّم"
+        },
+        {
+          "en": "organization",
+          "pos": "noun",
+          "ar": "منظمة"
+        },
+        {
+          "en": "organizer",
+          "pos": "noun",
+          "ar": "منظّم"
+        },
+        {
+          "en": "organizational",
+          "pos": "adjective",
+          "ar": "تنظيمي"
+        }
+      ],
+      "example_en": "They organize a meeting every Monday.",
+      "example_ar": "ينظّمون اجتماعاً كل يوم اثنين.",
+      "tags": [
+        "work",
+        "planning"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0210",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "imagine",
+      "root_ar": "يتخيّل",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "imagine",
+          "pos": "verb",
+          "ar": "يتخيّل"
+        },
+        {
+          "en": "imagination",
+          "pos": "noun",
+          "ar": "خيال"
+        },
+        {
+          "en": "imaginative",
+          "pos": "adjective",
+          "ar": "واسع الخيال"
+        },
+        {
+          "en": "imaginable",
+          "pos": "adjective",
+          "ar": "يمكن تخيّله"
+        }
+      ],
+      "example_en": "Imagine a city without cars.",
+      "example_ar": "تخيّل مدينة بلا سيارات.",
+      "tags": [
+        "thinking",
+        "mind"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0211",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "describe",
+      "root_ar": "يصف",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "describe",
+          "pos": "verb",
+          "ar": "يصف"
+        },
+        {
+          "en": "description",
+          "pos": "noun",
+          "ar": "وصف"
+        },
+        {
+          "en": "descriptive",
+          "pos": "adjective",
+          "ar": "وصفي"
+        }
+      ],
+      "example_en": "Can you describe your house?",
+      "example_ar": "هل تستطيع وصف منزلك؟",
+      "tags": [
+        "communication",
+        "language"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0212",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "explain",
+      "root_ar": "يشرح",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "explain",
+          "pos": "verb",
+          "ar": "يشرح"
+        },
+        {
+          "en": "explanation",
+          "pos": "noun",
+          "ar": "شرح"
+        },
+        {
+          "en": "explanatory",
+          "pos": "adjective",
+          "ar": "توضيحي"
+        }
+      ],
+      "example_en": "The teacher explains the lesson slowly.",
+      "example_ar": "يشرح المعلّم الدرس ببطء.",
+      "tags": [
+        "education",
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0213",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "prepare",
+      "root_ar": "يجهّز",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "prepare",
+          "pos": "verb",
+          "ar": "يجهّز"
+        },
+        {
+          "en": "preparation",
+          "pos": "noun",
+          "ar": "تجهيز"
+        },
+        {
+          "en": "preparatory",
+          "pos": "adjective",
+          "ar": "تحضيري"
+        },
+        {
+          "en": "preparedness",
+          "pos": "noun",
+          "ar": "استعداد"
+        }
+      ],
+      "example_en": "We prepare our bags before the trip.",
+      "example_ar": "نجهّز حقائبنا قبل الرحلة.",
+      "tags": [
+        "planning",
+        "daily_life"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0214",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "collect",
+      "root_ar": "يجمع",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "collect",
+          "pos": "verb",
+          "ar": "يجمع"
+        },
+        {
+          "en": "collection",
+          "pos": "noun",
+          "ar": "مجموعة"
+        },
+        {
+          "en": "collector",
+          "pos": "noun",
+          "ar": "جامع"
+        },
+        {
+          "en": "collective",
+          "pos": "adjective",
+          "ar": "جماعي"
+        },
+        {
+          "en": "collectively",
+          "pos": "adverb",
+          "ar": "جماعياً"
+        }
+      ],
+      "example_en": "He collects old coins from many countries.",
+      "example_ar": "يجمع عملات قديمة من دول كثيرة.",
+      "tags": [
+        "daily_life",
+        "things"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0215",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "protect",
+      "root_ar": "يحمي",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "protect",
+          "pos": "verb",
+          "ar": "يحمي"
+        },
+        {
+          "en": "protection",
+          "pos": "noun",
+          "ar": "حماية"
+        },
+        {
+          "en": "protective",
+          "pos": "adjective",
+          "ar": "وقائي"
+        },
+        {
+          "en": "protector",
+          "pos": "noun",
+          "ar": "حامٍ"
+        }
+      ],
+      "example_en": "Trees protect the soil from wind.",
+      "example_ar": "تحمي الأشجار التربة من الرياح.",
+      "tags": [
+        "safety",
+        "nature"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0216",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "improve",
+      "root_ar": "يحسّن",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "improve",
+          "pos": "verb",
+          "ar": "يحسّن"
+        },
+        {
+          "en": "improvement",
+          "pos": "noun",
+          "ar": "تحسين"
+        },
+        {
+          "en": "improvable",
+          "pos": "adjective",
+          "ar": "قابل للتحسين"
+        }
+      ],
+      "example_en": "Reading every day improves your language.",
+      "example_ar": "القراءة كل يوم تحسّن لغتك.",
+      "tags": [
+        "growth",
+        "learning"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0217",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "consider",
+      "root_ar": "يعتبر",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "consider",
+          "pos": "verb",
+          "ar": "يعتبر"
+        },
+        {
+          "en": "consideration",
+          "pos": "noun",
+          "ar": "اعتبار"
+        },
+        {
+          "en": "considerable",
+          "pos": "adjective",
+          "ar": "ملحوظ"
+        },
+        {
+          "en": "considerably",
+          "pos": "adverb",
+          "ar": "إلى حد كبير"
+        },
+        {
+          "en": "considerate",
+          "pos": "adjective",
+          "ar": "مراعٍ للآخرين"
+        }
+      ],
+      "example_en": "We consider this plan very useful.",
+      "example_ar": "نعتبر هذه الخطة مفيدة جداً.",
+      "tags": [
+        "thinking",
+        "decisions"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0218",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "suggest",
+      "root_ar": "يقترح",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "suggest",
+          "pos": "verb",
+          "ar": "يقترح"
+        },
+        {
+          "en": "suggestion",
+          "pos": "noun",
+          "ar": "اقتراح"
+        },
+        {
+          "en": "suggestive",
+          "pos": "adjective",
+          "ar": "موحٍ بشيء"
+        }
+      ],
+      "example_en": "I suggest a short break now.",
+      "example_ar": "أقترح استراحة قصيرة الآن.",
+      "tags": [
+        "communication",
+        "ideas"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0219",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "require",
+      "root_ar": "يتطلّب",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "require",
+          "pos": "verb",
+          "ar": "يتطلّب"
+        },
+        {
+          "en": "requirement",
+          "pos": "noun",
+          "ar": "متطلّب"
+        },
+        {
+          "en": "required",
+          "pos": "adjective",
+          "ar": "مطلوب"
+        }
+      ],
+      "example_en": "This job requires patience and care.",
+      "example_ar": "تتطلّب هذه الوظيفة صبراً واهتماماً.",
+      "tags": [
+        "work",
+        "rules"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0220",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "support",
+      "root_ar": "يدعم",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "support",
+          "pos": "verb",
+          "ar": "يدعم"
+        },
+        {
+          "en": "supporter",
+          "pos": "noun",
+          "ar": "داعم"
+        },
+        {
+          "en": "supportive",
+          "pos": "adjective",
+          "ar": "مساند"
+        },
+        {
+          "en": "supportable",
+          "pos": "adjective",
+          "ar": "يمكن دعمه"
+        }
+      ],
+      "example_en": "Friends support each other in hard times.",
+      "example_ar": "يدعم الأصدقاء بعضهم بعضاً في الأوقات الصعبة.",
+      "tags": [
+        "people",
+        "help"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0221",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "achieve",
+      "root_ar": "يحقّق",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "achieve",
+          "pos": "verb",
+          "ar": "يحقّق"
+        },
+        {
+          "en": "achievement",
+          "pos": "noun",
+          "ar": "إنجاز"
+        },
+        {
+          "en": "achievable",
+          "pos": "adjective",
+          "ar": "قابل للتحقيق"
+        },
+        {
+          "en": "achiever",
+          "pos": "noun",
+          "ar": "شخص منجز"
+        }
+      ],
+      "example_en": "You can achieve your goal with steady work.",
+      "example_ar": "تستطيع تحقيق هدفك بالعمل الثابت.",
+      "tags": [
+        "success",
+        "goals"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0222",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "arrange",
+      "root_ar": "يرتّب",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "arrange",
+          "pos": "verb",
+          "ar": "يرتّب"
+        },
+        {
+          "en": "arrangement",
+          "pos": "noun",
+          "ar": "ترتيب"
+        },
+        {
+          "en": "arranger",
+          "pos": "noun",
+          "ar": "مرتّب"
+        }
+      ],
+      "example_en": "Please arrange the chairs in a circle.",
+      "example_ar": "من فضلك رتّب الكراسي في دائرة.",
+      "tags": [
+        "planning",
+        "daily_life"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0223",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "compare",
+      "root_ar": "يقارن",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "compare",
+          "pos": "verb",
+          "ar": "يقارن"
+        },
+        {
+          "en": "comparison",
+          "pos": "noun",
+          "ar": "مقارنة"
+        },
+        {
+          "en": "comparable",
+          "pos": "adjective",
+          "ar": "قابل للمقارنة"
+        },
+        {
+          "en": "comparative",
+          "pos": "adjective",
+          "ar": "مقارن"
+        },
+        {
+          "en": "comparatively",
+          "pos": "adverb",
+          "ar": "نسبياً"
+        }
+      ],
+      "example_en": "Compare the two prices before you buy.",
+      "example_ar": "قارن بين السعرين قبل أن تشتري.",
+      "tags": [
+        "thinking",
+        "shopping"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0224",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "complete",
+      "root_ar": "يكمّل",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "complete",
+          "pos": "verb",
+          "ar": "يكمّل"
+        },
+        {
+          "en": "completion",
+          "pos": "noun",
+          "ar": "إكمال"
+        },
+        {
+          "en": "completely",
+          "pos": "adverb",
+          "ar": "تماماً"
+        },
+        {
+          "en": "completeness",
+          "pos": "noun",
+          "ar": "اكتمال"
+        }
+      ],
+      "example_en": "She will complete the report tonight.",
+      "example_ar": "ستكمّل التقرير الليلة.",
+      "tags": [
+        "work",
+        "tasks"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0225",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "connect",
+      "root_ar": "يربط",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "connect",
+          "pos": "verb",
+          "ar": "يربط"
+        },
+        {
+          "en": "connection",
+          "pos": "noun",
+          "ar": "اتصال"
+        },
+        {
+          "en": "connector",
+          "pos": "noun",
+          "ar": "موصّل"
+        },
+        {
+          "en": "connective",
+          "pos": "adjective",
+          "ar": "رابط"
+        },
+        {
+          "en": "connectivity",
+          "pos": "noun",
+          "ar": "ترابط"
+        }
+      ],
+      "example_en": "This bridge connects the two villages.",
+      "example_ar": "يربط هذا الجسر بين القريتين.",
+      "tags": [
+        "technology",
+        "people"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0226",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "contain",
+      "root_ar": "يحتوي",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "contain",
+          "pos": "verb",
+          "ar": "يحتوي"
+        },
+        {
+          "en": "container",
+          "pos": "noun",
+          "ar": "حاوية"
+        },
+        {
+          "en": "containment",
+          "pos": "noun",
+          "ar": "احتواء"
+        }
+      ],
+      "example_en": "The box contains ten small tools.",
+      "example_ar": "يحتوي الصندوق على عشر أدوات صغيرة.",
+      "tags": [
+        "things",
+        "science"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0227",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "continue",
+      "root_ar": "يواصل",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "continue",
+          "pos": "verb",
+          "ar": "يواصل"
+        },
+        {
+          "en": "continuation",
+          "pos": "noun",
+          "ar": "مواصلة"
+        },
+        {
+          "en": "continuous",
+          "pos": "adjective",
+          "ar": "مستمر"
+        },
+        {
+          "en": "continuously",
+          "pos": "adverb",
+          "ar": "باستمرار"
+        },
+        {
+          "en": "continuity",
+          "pos": "noun",
+          "ar": "استمرارية"
+        }
+      ],
+      "example_en": "We continue our work after lunch.",
+      "example_ar": "نواصل عملنا بعد الغداء.",
+      "tags": [
+        "time",
+        "work"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0228",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "control",
+      "root_ar": "يتحكّم في",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "control",
+          "pos": "verb",
+          "ar": "يتحكّم في"
+        },
+        {
+          "en": "controller",
+          "pos": "noun",
+          "ar": "متحكّم"
+        },
+        {
+          "en": "controllable",
+          "pos": "adjective",
+          "ar": "قابل للتحكّم"
+        },
+        {
+          "en": "uncontrollable",
+          "pos": "adjective",
+          "ar": "لا يمكن التحكّم فيه"
+        }
+      ],
+      "example_en": "You can control the light with this button.",
+      "example_ar": "تستطيع التحكّم في الضوء بهذا الزر.",
+      "tags": [
+        "technology",
+        "work"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0229",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "correct",
+      "root_ar": "يصحّح",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "correct",
+          "pos": "verb",
+          "ar": "يصحّح"
+        },
+        {
+          "en": "correction",
+          "pos": "noun",
+          "ar": "تصحيح"
+        },
+        {
+          "en": "correctly",
+          "pos": "adverb",
+          "ar": "بشكل صحيح"
+        },
+        {
+          "en": "correctness",
+          "pos": "noun",
+          "ar": "دقة"
+        },
+        {
+          "en": "corrective",
+          "pos": "adjective",
+          "ar": "تصحيحي"
+        }
+      ],
+      "example_en": "Please correct the spelling in this sentence.",
+      "example_ar": "من فضلك صحّح الإملاء في هذه الجملة.",
+      "tags": [
+        "language",
+        "learning"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0230",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "discover",
+      "root_ar": "يكتشف",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "discover",
+          "pos": "verb",
+          "ar": "يكتشف"
+        },
+        {
+          "en": "discovery",
+          "pos": "noun",
+          "ar": "اكتشاف"
+        },
+        {
+          "en": "discoverer",
+          "pos": "noun",
+          "ar": "مكتشف"
+        },
+        {
+          "en": "discoverable",
+          "pos": "adjective",
+          "ar": "قابل للاكتشاف"
+        }
+      ],
+      "example_en": "Scientists discover new plants in the forest.",
+      "example_ar": "يكتشف العلماء نباتات جديدة في الغابة.",
+      "tags": [
+        "science",
+        "exploration"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0231",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "discuss",
+      "root_ar": "يناقش",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "discuss",
+          "pos": "verb",
+          "ar": "يناقش"
+        },
+        {
+          "en": "discussion",
+          "pos": "noun",
+          "ar": "مناقشة"
+        },
+        {
+          "en": "discussable",
+          "pos": "adjective",
+          "ar": "قابل للمناقشة"
+        }
+      ],
+      "example_en": "We discuss the plan with the whole team.",
+      "example_ar": "نناقش الخطة مع الفريق كله.",
+      "tags": [
+        "communication",
+        "work"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0232",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "divide",
+      "root_ar": "يقسّم",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "divide",
+          "pos": "verb",
+          "ar": "يقسّم"
+        },
+        {
+          "en": "division",
+          "pos": "noun",
+          "ar": "تقسيم"
+        },
+        {
+          "en": "divider",
+          "pos": "noun",
+          "ar": "مقسّم"
+        },
+        {
+          "en": "divisible",
+          "pos": "adjective",
+          "ar": "قابل للقسمة"
+        },
+        {
+          "en": "divisive",
+          "pos": "adjective",
+          "ar": "مثير للانقسام"
+        }
+      ],
+      "example_en": "Divide the cake into eight pieces.",
+      "example_ar": "قسّم الكعكة إلى ثماني قطع.",
+      "tags": [
+        "numbers",
+        "sharing"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0233",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "employ",
+      "root_ar": "يوظّف",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "employ",
+          "pos": "verb",
+          "ar": "يوظّف"
+        },
+        {
+          "en": "employee",
+          "pos": "noun",
+          "ar": "موظّف"
+        },
+        {
+          "en": "employer",
+          "pos": "noun",
+          "ar": "صاحب عمل"
+        },
+        {
+          "en": "employment",
+          "pos": "noun",
+          "ar": "توظيف"
+        },
+        {
+          "en": "employable",
+          "pos": "adjective",
+          "ar": "قابل للتوظيف"
+        }
+      ],
+      "example_en": "The company employs fifty workers.",
+      "example_ar": "توظّف الشركة خمسين عاملاً.",
+      "tags": [
+        "work",
+        "business"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0234",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "encourage",
+      "root_ar": "يشجّع",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "encourage",
+          "pos": "verb",
+          "ar": "يشجّع"
+        },
+        {
+          "en": "encouragement",
+          "pos": "noun",
+          "ar": "تشجيع"
+        },
+        {
+          "en": "encourager",
+          "pos": "noun",
+          "ar": "مشجّع"
+        }
+      ],
+      "example_en": "Teachers encourage students to ask questions.",
+      "example_ar": "يشجّع المعلّمون الطلاب على طرح الأسئلة.",
+      "tags": [
+        "people",
+        "learning"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0235",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "establish",
+      "root_ar": "يؤسّس",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "establish",
+          "pos": "verb",
+          "ar": "يؤسّس"
+        },
+        {
+          "en": "establishment",
+          "pos": "noun",
+          "ar": "مؤسسة"
+        },
+        {
+          "en": "establisher",
+          "pos": "noun",
+          "ar": "مؤسّس"
+        }
+      ],
+      "example_en": "They establish a library in the village.",
+      "example_ar": "يؤسّسون مكتبة في القرية.",
+      "tags": [
+        "business",
+        "society"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0236",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "examine",
+      "root_ar": "يفحص",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "examine",
+          "pos": "verb",
+          "ar": "يفحص"
+        },
+        {
+          "en": "examination",
+          "pos": "noun",
+          "ar": "فحص؛ امتحان"
+        },
+        {
+          "en": "examiner",
+          "pos": "noun",
+          "ar": "فاحص"
+        },
+        {
+          "en": "examinee",
+          "pos": "noun",
+          "ar": "ممتحَن"
+        }
+      ],
+      "example_en": "The doctor examines the child carefully.",
+      "example_ar": "يفحص الطبيب الطفل بعناية.",
+      "tags": [
+        "health",
+        "education"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0237",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "exist",
+      "root_ar": "يوجد",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "exist",
+          "pos": "verb",
+          "ar": "يوجد"
+        },
+        {
+          "en": "existence",
+          "pos": "noun",
+          "ar": "وجود"
+        },
+        {
+          "en": "existent",
+          "pos": "adjective",
+          "ar": "موجود"
+        },
+        {
+          "en": "existential",
+          "pos": "adjective",
+          "ar": "وجودي"
+        }
+      ],
+      "example_en": "Many kinds of birds exist in this valley.",
+      "example_ar": "توجد أنواع كثيرة من الطيور في هذا الوادي.",
+      "tags": [
+        "science",
+        "life"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0238",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "expect",
+      "root_ar": "يتوقّع",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "expect",
+          "pos": "verb",
+          "ar": "يتوقّع"
+        },
+        {
+          "en": "expectation",
+          "pos": "noun",
+          "ar": "توقّع"
+        },
+        {
+          "en": "expectant",
+          "pos": "adjective",
+          "ar": "مترقّب"
+        }
+      ],
+      "example_en": "We expect rain tomorrow morning.",
+      "example_ar": "نتوقّع مطراً صباح غد.",
+      "tags": [
+        "thinking",
+        "future"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0239",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "express",
+      "root_ar": "يعبّر عن",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "express",
+          "pos": "verb",
+          "ar": "يعبّر عن"
+        },
+        {
+          "en": "expression",
+          "pos": "noun",
+          "ar": "تعبير"
+        },
+        {
+          "en": "expressive",
+          "pos": "adjective",
+          "ar": "معبّر"
+        },
+        {
+          "en": "expressively",
+          "pos": "adverb",
+          "ar": "بتعبير واضح"
+        }
+      ],
+      "example_en": "Children express their feelings with drawings.",
+      "example_ar": "يعبّر الأطفال عن مشاعرهم بالرسوم.",
+      "tags": [
+        "communication",
+        "feelings"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0240",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "include",
+      "root_ar": "يشمل",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "include",
+          "pos": "verb",
+          "ar": "يشمل"
+        },
+        {
+          "en": "inclusion",
+          "pos": "noun",
+          "ar": "شمول"
+        },
+        {
+          "en": "inclusive",
+          "pos": "adjective",
+          "ar": "شامل"
+        },
+        {
+          "en": "inclusively",
+          "pos": "adverb",
+          "ar": "بشكل شامل"
+        }
+      ],
+      "example_en": "The price includes delivery to your home.",
+      "example_ar": "يشمل السعر التوصيل إلى منزلك.",
+      "tags": [
+        "things",
+        "planning"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0241",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "increase",
+      "root_ar": "يزيد",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "increase",
+          "pos": "verb",
+          "ar": "يزيد"
+        },
+        {
+          "en": "increasingly",
+          "pos": "adverb",
+          "ar": "بشكل متزايد"
+        },
+        {
+          "en": "increasable",
+          "pos": "adjective",
+          "ar": "قابل للزيادة"
+        }
+      ],
+      "example_en": "Exercise increases your energy during the day.",
+      "example_ar": "تزيد الرياضة طاقتك خلال اليوم.",
+      "tags": [
+        "numbers",
+        "growth"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0242",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "introduce",
+      "root_ar": "يقدّم",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "introduce",
+          "pos": "verb",
+          "ar": "يقدّم"
+        },
+        {
+          "en": "introduction",
+          "pos": "noun",
+          "ar": "تقديم"
+        },
+        {
+          "en": "introductory",
+          "pos": "adjective",
+          "ar": "تمهيدي"
+        },
+        {
+          "en": "introducer",
+          "pos": "noun",
+          "ar": "مقدّم"
+        }
+      ],
+      "example_en": "Let me introduce my friend to you.",
+      "example_ar": "دعني أقدّم صديقي إليك.",
+      "tags": [
+        "people",
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0243",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "invite",
+      "root_ar": "يدعو",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "invite",
+          "pos": "verb",
+          "ar": "يدعو"
+        },
+        {
+          "en": "invitation",
+          "pos": "noun",
+          "ar": "دعوة"
+        },
+        {
+          "en": "invitee",
+          "pos": "noun",
+          "ar": "مدعوّ"
+        },
+        {
+          "en": "inviter",
+          "pos": "noun",
+          "ar": "صاحب الدعوة"
+        }
+      ],
+      "example_en": "We invite our neighbors to dinner.",
+      "example_ar": "ندعو جيراننا إلى العشاء.",
+      "tags": [
+        "people",
+        "events"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0244",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "measure",
+      "root_ar": "يقيس",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "measure",
+          "pos": "verb",
+          "ar": "يقيس"
+        },
+        {
+          "en": "measurement",
+          "pos": "noun",
+          "ar": "قياس"
+        },
+        {
+          "en": "measurable",
+          "pos": "adjective",
+          "ar": "قابل للقياس"
+        },
+        {
+          "en": "measurably",
+          "pos": "adverb",
+          "ar": "بدرجة ملحوظة"
+        }
+      ],
+      "example_en": "Measure the table before you move it.",
+      "example_ar": "قس الطاولة قبل أن تنقلها.",
+      "tags": [
+        "numbers",
+        "science"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0245",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "observe",
+      "root_ar": "يلاحظ",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "observe",
+          "pos": "verb",
+          "ar": "يلاحظ"
+        },
+        {
+          "en": "observation",
+          "pos": "noun",
+          "ar": "ملاحظة"
+        },
+        {
+          "en": "observer",
+          "pos": "noun",
+          "ar": "مراقب"
+        },
+        {
+          "en": "observable",
+          "pos": "adjective",
+          "ar": "قابل للملاحظة"
+        },
+        {
+          "en": "observant",
+          "pos": "adjective",
+          "ar": "دقيق الملاحظة"
+        }
+      ],
+      "example_en": "Students observe the stars at night.",
+      "example_ar": "يلاحظ الطلاب النجوم في الليل.",
+      "tags": [
+        "science",
+        "nature"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0246",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "operate",
+      "root_ar": "يشغّل",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "operate",
+          "pos": "verb",
+          "ar": "يشغّل"
+        },
+        {
+          "en": "operation",
+          "pos": "noun",
+          "ar": "تشغيل"
+        },
+        {
+          "en": "operator",
+          "pos": "noun",
+          "ar": "مشغّل"
+        },
+        {
+          "en": "operational",
+          "pos": "adjective",
+          "ar": "تشغيلي"
+        }
+      ],
+      "example_en": "Only trained workers operate this machine.",
+      "example_ar": "يشغّل هذه الآلة عمّال مدرّبون فقط.",
+      "tags": [
+        "technology",
+        "work"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0247",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "perform",
+      "root_ar": "يؤدّي",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "perform",
+          "pos": "verb",
+          "ar": "يؤدّي"
+        },
+        {
+          "en": "performance",
+          "pos": "noun",
+          "ar": "أداء"
+        },
+        {
+          "en": "performer",
+          "pos": "noun",
+          "ar": "مؤدٍّ"
+        },
+        {
+          "en": "performable",
+          "pos": "adjective",
+          "ar": "قابل للأداء"
+        }
+      ],
+      "example_en": "The team performs its tasks on time.",
+      "example_ar": "يؤدّي الفريق مهامه في الوقت المحدد.",
+      "tags": [
+        "work",
+        "tasks"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0248",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "prevent",
+      "root_ar": "يمنع",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "prevent",
+          "pos": "verb",
+          "ar": "يمنع"
+        },
+        {
+          "en": "prevention",
+          "pos": "noun",
+          "ar": "منع"
+        },
+        {
+          "en": "preventive",
+          "pos": "adjective",
+          "ar": "وقائي"
+        },
+        {
+          "en": "preventable",
+          "pos": "adjective",
+          "ar": "يمكن منعه"
+        }
+      ],
+      "example_en": "Clean water prevents many illnesses.",
+      "example_ar": "تمنع المياه النظيفة أمراضاً كثيرة.",
+      "tags": [
+        "safety",
+        "health"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0249",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "receive",
+      "root_ar": "يستلم",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "receive",
+          "pos": "verb",
+          "ar": "يستلم"
+        },
+        {
+          "en": "receiver",
+          "pos": "noun",
+          "ar": "مستقبِل"
+        },
+        {
+          "en": "reception",
+          "pos": "noun",
+          "ar": "استقبال"
+        },
+        {
+          "en": "receptive",
+          "pos": "adjective",
+          "ar": "متقبّل"
+        }
+      ],
+      "example_en": "You will receive the package tomorrow.",
+      "example_ar": "ستستلم الطرد غداً.",
+      "tags": [
+        "communication",
+        "daily_life"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0250",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "reduce",
+      "root_ar": "يقلّل",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "reduce",
+          "pos": "verb",
+          "ar": "يقلّل"
+        },
+        {
+          "en": "reduction",
+          "pos": "noun",
+          "ar": "تقليل"
+        },
+        {
+          "en": "reducible",
+          "pos": "adjective",
+          "ar": "قابل للتقليل"
+        }
+      ],
+      "example_en": "Walking reduces stress and saves time.",
+      "example_ar": "يقلّل المشي التوتر ويوفّر الوقت.",
+      "tags": [
+        "numbers",
+        "environment"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0251",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "attract",
+      "root_ar": "يجذب",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "attract",
+          "pos": "verb",
+          "ar": "يجذب"
+        },
+        {
+          "en": "attraction",
+          "pos": "noun",
+          "ar": "جاذبية"
+        },
+        {
+          "en": "attractive",
+          "pos": "adjective",
+          "ar": "جذاب"
+        },
+        {
+          "en": "attractively",
+          "pos": "adverb",
+          "ar": "بشكل جذاب"
+        }
+      ],
+      "example_en": "Tall trees attract birds to the garden.",
+      "example_ar": "تجذب الأشجار الطويلة الطيور إلى الحديقة.",
+      "tags": [
+        "nature",
+        "people"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0252",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "behave",
+      "root_ar": "يتصرف",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "behave",
+          "pos": "verb",
+          "ar": "يتصرف"
+        },
+        {
+          "en": "behavior",
+          "pos": "noun",
+          "ar": "سلوك"
+        },
+        {
+          "en": "misbehave",
+          "pos": "verb",
+          "ar": "يسيء التصرف"
+        }
+      ],
+      "example_en": "Children learn to behave politely at school.",
+      "example_ar": "يتعلم الأطفال التصرف بأدب في المدرسة.",
+      "tags": [
+        "people",
+        "school"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0253",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "believe",
+      "root_ar": "يعتقد؛ يصدّق",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "believe",
+          "pos": "verb",
+          "ar": "يعتقد؛ يصدّق"
+        },
+        {
+          "en": "belief",
+          "pos": "noun",
+          "ar": "اعتقاد"
+        },
+        {
+          "en": "believable",
+          "pos": "adjective",
+          "ar": "قابل للتصديق"
+        },
+        {
+          "en": "unbelievably",
+          "pos": "adverb",
+          "ar": "بشكل لا يُصدق"
+        }
+      ],
+      "example_en": "I believe your story because the details match.",
+      "example_ar": "أصدق قصتك لأن التفاصيل متطابقة.",
+      "tags": [
+        "people",
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0254",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "belong",
+      "root_ar": "ينتمي",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "belong",
+          "pos": "verb",
+          "ar": "ينتمي"
+        },
+        {
+          "en": "belonging",
+          "pos": "noun",
+          "ar": "انتماء"
+        },
+        {
+          "en": "belongings",
+          "pos": "noun",
+          "ar": "أغراض شخصية"
+        }
+      ],
+      "example_en": "He feels he belongs to this team.",
+      "example_ar": "يشعر بأنه ينتمي إلى هذا الفريق.",
+      "tags": [
+        "people",
+        "feelings"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0255",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "breathe",
+      "root_ar": "يتنفس",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "breathe",
+          "pos": "verb",
+          "ar": "يتنفس"
+        },
+        {
+          "en": "breath",
+          "pos": "noun",
+          "ar": "نَفَس"
+        },
+        {
+          "en": "breathing",
+          "pos": "noun",
+          "ar": "تنفس"
+        },
+        {
+          "en": "breathless",
+          "pos": "adjective",
+          "ar": "لاهث"
+        }
+      ],
+      "example_en": "Breathe slowly and relax your shoulders.",
+      "example_ar": "تنفس ببطء وأرخِ كتفيك.",
+      "tags": [
+        "health",
+        "body"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0256",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "calculate",
+      "root_ar": "يحسب",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "calculate",
+          "pos": "verb",
+          "ar": "يحسب"
+        },
+        {
+          "en": "calculation",
+          "pos": "noun",
+          "ar": "حساب"
+        },
+        {
+          "en": "calculator",
+          "pos": "noun",
+          "ar": "آلة حاسبة"
+        },
+        {
+          "en": "calculable",
+          "pos": "adjective",
+          "ar": "قابل للحساب"
+        }
+      ],
+      "example_en": "We calculate the total cost before we start.",
+      "example_ar": "نحسب التكلفة الكاملة قبل أن نبدأ.",
+      "tags": [
+        "science",
+        "money"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0257",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "celebrate",
+      "root_ar": "يحتفل",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "celebrate",
+          "pos": "verb",
+          "ar": "يحتفل"
+        },
+        {
+          "en": "celebration",
+          "pos": "noun",
+          "ar": "احتفال"
+        },
+        {
+          "en": "celebratory",
+          "pos": "adjective",
+          "ar": "احتفالي"
+        }
+      ],
+      "example_en": "Our family celebrates the end of the school year with a small dinner.",
+      "example_ar": "تحتفل عائلتنا بنهاية العام الدراسي بعشاء صغير.",
+      "tags": [
+        "people",
+        "feelings"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0258",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "challenge",
+      "root_ar": "يتحدى",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "challenge",
+          "pos": "verb",
+          "ar": "يتحدّى"
+        },
+        {
+          "en": "challenge",
+          "pos": "noun",
+          "ar": "تحدي"
+        },
+        {
+          "en": "challenger",
+          "pos": "noun",
+          "ar": "منافس"
+        },
+        {
+          "en": "challenging",
+          "pos": "adjective",
+          "ar": "صعب ومحفز"
+        }
+      ],
+      "example_en": "The puzzle will challenge your memory.",
+      "example_ar": "سيتحدى اللغز ذاكرتك.",
+      "tags": [
+        "school",
+        "sport"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0259",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "compete",
+      "root_ar": "يتنافس",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "compete",
+          "pos": "verb",
+          "ar": "يتنافس"
+        },
+        {
+          "en": "competition",
+          "pos": "noun",
+          "ar": "منافسة"
+        },
+        {
+          "en": "competitor",
+          "pos": "noun",
+          "ar": "منافس"
+        },
+        {
+          "en": "competitive",
+          "pos": "adjective",
+          "ar": "تنافسي"
+        },
+        {
+          "en": "competitively",
+          "pos": "adverb",
+          "ar": "بشكل تنافسي"
+        }
+      ],
+      "example_en": "Two teams compete for the school cup.",
+      "example_ar": "يتنافس فريقان على كأس المدرسة.",
+      "tags": [
+        "sport",
+        "school"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0260",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "complain",
+      "root_ar": "يشتكي",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "complain",
+          "pos": "verb",
+          "ar": "يشتكي"
+        },
+        {
+          "en": "complaint",
+          "pos": "noun",
+          "ar": "شكوى"
+        },
+        {
+          "en": "complainant",
+          "pos": "noun",
+          "ar": "مقدم الشكوى"
+        }
+      ],
+      "example_en": "Residents complain about the noisy road.",
+      "example_ar": "يشتكي السكان من ضجيج الطريق.",
+      "tags": [
+        "communication",
+        "society"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0261",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "compose",
+      "root_ar": "يشكّل",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "compose",
+          "pos": "verb",
+          "ar": "يشكّل"
+        },
+        {
+          "en": "composition",
+          "pos": "noun",
+          "ar": "تركيب"
+        },
+        {
+          "en": "composite",
+          "pos": "adjective",
+          "ar": "مركب"
+        },
+        {
+          "en": "composed",
+          "pos": "adjective",
+          "ar": "مكوَّن"
+        }
+      ],
+      "example_en": "Water is composed of hydrogen and oxygen.",
+      "example_ar": "يتكون الماء من الهيدروجين والأكسجين.",
+      "tags": [
+        "science",
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0262",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "concentrate",
+      "root_ar": "يركّز",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "concentrate",
+          "pos": "verb",
+          "ar": "يركّز"
+        },
+        {
+          "en": "concentration",
+          "pos": "noun",
+          "ar": "تركيز"
+        },
+        {
+          "en": "concentrated",
+          "pos": "adjective",
+          "ar": "مركّز"
+        }
+      ],
+      "example_en": "Please concentrate on the instructions.",
+      "example_ar": "يرجى التركيز على التعليمات.",
+      "tags": [
+        "school",
+        "work"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0263",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "conclude",
+      "root_ar": "يستنتج",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "conclude",
+          "pos": "verb",
+          "ar": "يستنتج"
+        },
+        {
+          "en": "conclusion",
+          "pos": "noun",
+          "ar": "استنتاج"
+        },
+        {
+          "en": "conclusive",
+          "pos": "adjective",
+          "ar": "قاطع"
+        },
+        {
+          "en": "conclusively",
+          "pos": "adverb",
+          "ar": "بشكل قاطع"
+        }
+      ],
+      "example_en": "The report concludes that practice improves memory.",
+      "example_ar": "يخلص التقرير إلى أن التدريب يحسن الذاكرة.",
+      "tags": [
+        "school",
+        "science"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0264",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "confuse",
+      "root_ar": "يربك",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "confuse",
+          "pos": "verb",
+          "ar": "يربك"
+        },
+        {
+          "en": "confusion",
+          "pos": "noun",
+          "ar": "ارتباك"
+        },
+        {
+          "en": "confusing",
+          "pos": "adjective",
+          "ar": "مربك"
+        },
+        {
+          "en": "confused",
+          "pos": "adjective",
+          "ar": "مرتبك"
+        }
+      ],
+      "example_en": "Similar words can confuse new learners.",
+      "example_ar": "قد تربك الكلمات المتشابهة المتعلمين الجدد.",
+      "tags": [
+        "school",
+        "feelings"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0265",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "congratulate",
+      "root_ar": "يهنئ",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "congratulate",
+          "pos": "verb",
+          "ar": "يهنئ"
+        },
+        {
+          "en": "congratulation",
+          "pos": "noun",
+          "ar": "تهنئة"
+        },
+        {
+          "en": "congratulatory",
+          "pos": "adjective",
+          "ar": "للتهنئة"
+        }
+      ],
+      "example_en": "We congratulate our colleague on his new job.",
+      "example_ar": "نهنئ زميلنا على عمله الجديد.",
+      "tags": [
+        "people",
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0266",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "construct",
+      "root_ar": "يبني",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "construct",
+          "pos": "verb",
+          "ar": "يبني"
+        },
+        {
+          "en": "construction",
+          "pos": "noun",
+          "ar": "بناء"
+        },
+        {
+          "en": "constructive",
+          "pos": "adjective",
+          "ar": "بنّاء"
+        },
+        {
+          "en": "constructively",
+          "pos": "adverb",
+          "ar": "بشكل بنّاء"
+        }
+      ],
+      "example_en": "Workers construct a bridge over the river.",
+      "example_ar": "يبني العمال جسراً فوق النهر.",
+      "tags": [
+        "work",
+        "society"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0267",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "consume",
+      "root_ar": "يستهلك",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "consume",
+          "pos": "verb",
+          "ar": "يستهلك"
+        },
+        {
+          "en": "consumption",
+          "pos": "noun",
+          "ar": "استهلاك"
+        },
+        {
+          "en": "consumer",
+          "pos": "noun",
+          "ar": "مستهلك"
+        },
+        {
+          "en": "consumable",
+          "pos": "adjective",
+          "ar": "قابل للاستهلاك"
+        }
+      ],
+      "example_en": "This car consumes a small amount of fuel.",
+      "example_ar": "تستهلك هذه السيارة كمية قليلة من الوقود.",
+      "tags": [
+        "environment",
+        "money"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0268",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "contribute",
+      "root_ar": "يساهم",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "contribute",
+          "pos": "verb",
+          "ar": "يساهم"
+        },
+        {
+          "en": "contribution",
+          "pos": "noun",
+          "ar": "مساهمة"
+        },
+        {
+          "en": "contributor",
+          "pos": "noun",
+          "ar": "مساهم"
+        },
+        {
+          "en": "contributory",
+          "pos": "adjective",
+          "ar": "مساهم"
+        }
+      ],
+      "example_en": "Everyone can contribute ideas to the project.",
+      "example_ar": "يمكن لكل شخص أن يساهم بأفكار في المشروع.",
+      "tags": [
+        "work",
+        "society"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0269",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "cooperate",
+      "root_ar": "يتعاون",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "cooperate",
+          "pos": "verb",
+          "ar": "يتعاون"
+        },
+        {
+          "en": "cooperation",
+          "pos": "noun",
+          "ar": "تعاون"
+        },
+        {
+          "en": "cooperative",
+          "pos": "adjective",
+          "ar": "تعاوني"
+        },
+        {
+          "en": "cooperatively",
+          "pos": "adverb",
+          "ar": "بشكل تعاوني"
+        }
+      ],
+      "example_en": "Neighbors cooperate to clean the street.",
+      "example_ar": "يتعاون الجيران على تنظيف الشارع.",
+      "tags": [
+        "people",
+        "work"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0270",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "criticize",
+      "root_ar": "ينتقد",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "criticize",
+          "pos": "verb",
+          "ar": "ينتقد"
+        },
+        {
+          "en": "criticism",
+          "pos": "noun",
+          "ar": "نقد"
+        },
+        {
+          "en": "critic",
+          "pos": "noun",
+          "ar": "ناقد"
+        },
+        {
+          "en": "critical",
+          "pos": "adjective",
+          "ar": "نقدي"
+        },
+        {
+          "en": "critically",
+          "pos": "adverb",
+          "ar": "بشكل نقدي"
+        }
+      ],
+      "example_en": "The article criticizes the plan without offering solutions.",
+      "example_ar": "ينتقد المقال الخطة دون تقديم حلول.",
+      "tags": [
+        "communication",
+        "society"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0271",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "damage",
+      "root_ar": "يتلف",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "damage",
+          "pos": "verb",
+          "ar": "يتلف"
+        },
+        {
+          "en": "damage",
+          "pos": "noun",
+          "ar": "تلف"
+        },
+        {
+          "en": "undamaged",
+          "pos": "adjective",
+          "ar": "غير متضرر"
+        }
+      ],
+      "example_en": "Heavy rain can damage old roofs.",
+      "example_ar": "قد يتلف المطر الغزير الأسطح القديمة.",
+      "tags": [
+        "environment",
+        "home"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0272",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "decorate",
+      "root_ar": "يزيّن",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "decorate",
+          "pos": "verb",
+          "ar": "يزيّن"
+        },
+        {
+          "en": "decoration",
+          "pos": "noun",
+          "ar": "زينة"
+        },
+        {
+          "en": "decorative",
+          "pos": "adjective",
+          "ar": "تزييني"
+        },
+        {
+          "en": "decorator",
+          "pos": "noun",
+          "ar": "مصمم ديكور"
+        }
+      ],
+      "example_en": "They decorate the classroom with colorful paper.",
+      "example_ar": "يزيّنون الفصل الدراسي بورق ملون.",
+      "tags": [
+        "home",
+        "school"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0273",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "defend",
+      "root_ar": "يدافع",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "defend",
+          "pos": "verb",
+          "ar": "يدافع"
+        },
+        {
+          "en": "defense",
+          "pos": "noun",
+          "ar": "دفاع"
+        },
+        {
+          "en": "defender",
+          "pos": "noun",
+          "ar": "مدافع"
+        },
+        {
+          "en": "defensive",
+          "pos": "adjective",
+          "ar": "دفاعي"
+        },
+        {
+          "en": "defensively",
+          "pos": "adverb",
+          "ar": "بشكل دفاعي"
+        }
+      ],
+      "example_en": "The team must defend its goal.",
+      "example_ar": "يجب على الفريق أن يدافع عن مرماه.",
+      "tags": [
+        "sport",
+        "society"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0274",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "define",
+      "root_ar": "يعرّف",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "define",
+          "pos": "verb",
+          "ar": "يعرّف"
+        },
+        {
+          "en": "definition",
+          "pos": "noun",
+          "ar": "تعريف"
+        },
+        {
+          "en": "definite",
+          "pos": "adjective",
+          "ar": "محدد"
+        },
+        {
+          "en": "definitely",
+          "pos": "adverb",
+          "ar": "بالتأكيد"
+        }
+      ],
+      "example_en": "Please define this word in simple language.",
+      "example_ar": "يرجى تعريف هذه الكلمة بلغة بسيطة.",
+      "tags": [
+        "school",
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0275",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "deliver",
+      "root_ar": "يسلّم",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "deliver",
+          "pos": "verb",
+          "ar": "يسلّم"
+        },
+        {
+          "en": "delivery",
+          "pos": "noun",
+          "ar": "تسليم"
+        },
+        {
+          "en": "deliverable",
+          "pos": "adjective",
+          "ar": "قابل للتسليم"
+        }
+      ],
+      "example_en": "The driver will deliver the boxes tomorrow.",
+      "example_ar": "سيسلّم السائق الصناديق في الغد.",
+      "tags": [
+        "work",
+        "travel"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0276",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "demonstrate",
+      "root_ar": "يوضح",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "demonstrate",
+          "pos": "verb",
+          "ar": "يوضح"
+        },
+        {
+          "en": "demonstration",
+          "pos": "noun",
+          "ar": "عرض توضيحي"
+        },
+        {
+          "en": "demonstrative",
+          "pos": "adjective",
+          "ar": "مُظهِر لمشاعره"
+        },
+        {
+          "en": "demonstrably",
+          "pos": "adverb",
+          "ar": "بوضوح قابل للإثبات"
+        }
+      ],
+      "example_en": "The teacher demonstrates how the machine works.",
+      "example_ar": "يوضح المعلم كيفية عمل الآلة.",
+      "tags": [
+        "school",
+        "technology"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0277",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "depart",
+      "root_ar": "يغادر",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "depart",
+          "pos": "verb",
+          "ar": "يغادر"
+        },
+        {
+          "en": "departure",
+          "pos": "noun",
+          "ar": "مغادرة"
+        },
+        {
+          "en": "departing",
+          "pos": "adjective",
+          "ar": "مغادر"
+        }
+      ],
+      "example_en": "The train departs at seven in the morning.",
+      "example_ar": "يغادر القطار عند الساعة السابعة من الصباح.",
+      "tags": [
+        "travel"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0278",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "depend",
+      "root_ar": "يعتمد",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "depend",
+          "pos": "verb",
+          "ar": "يعتمد"
+        },
+        {
+          "en": "dependence",
+          "pos": "noun",
+          "ar": "اعتماد"
+        },
+        {
+          "en": "dependent",
+          "pos": "adjective",
+          "ar": "معتمد على غيره"
+        },
+        {
+          "en": "independent",
+          "pos": "adjective",
+          "ar": "مستقل"
+        },
+        {
+          "en": "independently",
+          "pos": "adverb",
+          "ar": "باستقلال"
+        }
+      ],
+      "example_en": "Success depends on regular practice.",
+      "example_ar": "يعتمد النجاح على التدريب المنتظم.",
+      "tags": [
+        "people",
+        "school"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0279",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "design",
+      "root_ar": "يصمم",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "design",
+          "pos": "verb",
+          "ar": "يصمم"
+        },
+        {
+          "en": "design",
+          "pos": "noun",
+          "ar": "تصميم"
+        },
+        {
+          "en": "designer",
+          "pos": "noun",
+          "ar": "مصمم"
+        }
+      ],
+      "example_en": "Our team designs simple websites for small shops.",
+      "example_ar": "يصمم فريقنا مواقع بسيطة للمحلات الصغيرة.",
+      "tags": [
+        "technology",
+        "work"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0280",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "destroy",
+      "root_ar": "يدمر",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "destroy",
+          "pos": "verb",
+          "ar": "يدمر"
+        },
+        {
+          "en": "destruction",
+          "pos": "noun",
+          "ar": "تدمير"
+        },
+        {
+          "en": "destructive",
+          "pos": "adjective",
+          "ar": "مدمر"
+        },
+        {
+          "en": "destructively",
+          "pos": "adverb",
+          "ar": "بشكل مدمر"
+        }
+      ],
+      "example_en": "Fire can destroy a forest in a few hours.",
+      "example_ar": "يمكن للنار أن تدمر غابة في ساعات قليلة.",
+      "tags": [
+        "environment",
+        "nature"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0281",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "determine",
+      "root_ar": "يحدد",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "determine",
+          "pos": "verb",
+          "ar": "يحدد"
+        },
+        {
+          "en": "determination",
+          "pos": "noun",
+          "ar": "عزم"
+        },
+        {
+          "en": "determined",
+          "pos": "adjective",
+          "ar": "مصمّم على هدفه"
+        },
+        {
+          "en": "determinable",
+          "pos": "adjective",
+          "ar": "قابل للتحديد"
+        }
+      ],
+      "example_en": "Tests determine the level of each student.",
+      "example_ar": "تحدد الاختبارات مستوى كل طالب.",
+      "tags": [
+        "school",
+        "science"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0282",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "differ",
+      "root_ar": "يختلف",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "differ",
+          "pos": "verb",
+          "ar": "يختلف"
+        },
+        {
+          "en": "difference",
+          "pos": "noun",
+          "ar": "اختلاف"
+        },
+        {
+          "en": "different",
+          "pos": "adjective",
+          "ar": "مختلف"
+        },
+        {
+          "en": "differently",
+          "pos": "adverb",
+          "ar": "بشكل مختلف"
+        }
+      ],
+      "example_en": "Opinions differ about the best solution.",
+      "example_ar": "تختلف الآراء حول الحل الأفضل.",
+      "tags": [
+        "people",
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0283",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "direct",
+      "root_ar": "يوجّه",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "direct",
+          "pos": "verb",
+          "ar": "يوجّه"
+        },
+        {
+          "en": "direction",
+          "pos": "noun",
+          "ar": "اتجاه"
+        },
+        {
+          "en": "director",
+          "pos": "noun",
+          "ar": "مدير"
+        },
+        {
+          "en": "direct",
+          "pos": "adjective",
+          "ar": "مباشر"
+        },
+        {
+          "en": "directly",
+          "pos": "adverb",
+          "ar": "مباشرة"
+        }
+      ],
+      "example_en": "The officer directs traffic near the school.",
+      "example_ar": "يوجّه الشرطي حركة المرور قرب المدرسة.",
+      "tags": [
+        "travel",
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0284",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "disturb",
+      "root_ar": "يزعج",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "disturb",
+          "pos": "verb",
+          "ar": "يزعج"
+        },
+        {
+          "en": "disturbance",
+          "pos": "noun",
+          "ar": "إزعاج"
+        },
+        {
+          "en": "undisturbed",
+          "pos": "adjective",
+          "ar": "هادئ بلا إزعاج"
+        }
+      ],
+      "example_en": "Please do not disturb the sleeping baby.",
+      "example_ar": "يرجى عدم إزعاج الطفل النائم.",
+      "tags": [
+        "home",
+        "people"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0285",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "elect",
+      "root_ar": "ينتخب",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "elect",
+          "pos": "verb",
+          "ar": "ينتخب"
+        },
+        {
+          "en": "election",
+          "pos": "noun",
+          "ar": "انتخابات"
+        },
+        {
+          "en": "elector",
+          "pos": "noun",
+          "ar": "ناخب"
+        },
+        {
+          "en": "electoral",
+          "pos": "adjective",
+          "ar": "انتخابي"
+        }
+      ],
+      "example_en": "Every four years, citizens elect a new mayor.",
+      "example_ar": "كل أربع سنوات ينتخب المواطنون رئيس البلدية الجديد.",
+      "tags": [
+        "society",
+        "people"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0286",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "embarrass",
+      "root_ar": "يحرج",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "embarrass",
+          "pos": "verb",
+          "ar": "يحرج"
+        },
+        {
+          "en": "embarrassment",
+          "pos": "noun",
+          "ar": "إحراج"
+        },
+        {
+          "en": "embarrassingly",
+          "pos": "adverb",
+          "ar": "بشكل محرج"
+        }
+      ],
+      "example_en": "Loud praise can embarrass a shy student.",
+      "example_ar": "قد يشعر الطالب الخجول بالإحراج من الثناء بصوت مرتفع.",
+      "tags": [
+        "feelings",
+        "people"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0287",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "entertain",
+      "root_ar": "يسلي",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "entertain",
+          "pos": "verb",
+          "ar": "يسلي"
+        },
+        {
+          "en": "entertainment",
+          "pos": "noun",
+          "ar": "تسلية"
+        },
+        {
+          "en": "entertaining",
+          "pos": "adjective",
+          "ar": "مسلي"
+        }
+      ],
+      "example_en": "Stories entertain children and teach them new words.",
+      "example_ar": "تسلي القصص الأطفال وتعلمهم كلمات جديدة.",
+      "tags": [
+        "people",
+        "feelings"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0288",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "equip",
+      "root_ar": "يجهّز",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "equip",
+          "pos": "verb",
+          "ar": "يجهّز"
+        },
+        {
+          "en": "equipment",
+          "pos": "noun",
+          "ar": "معدات"
+        },
+        {
+          "en": "equipped",
+          "pos": "adjective",
+          "ar": "مجهّز"
+        }
+      ],
+      "example_en": "The school will equip the lab with new computers.",
+      "example_ar": "ستجهّز المدرسة المختبر بحواسيب جديدة.",
+      "tags": [
+        "technology",
+        "school"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0289",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "escape",
+      "root_ar": "يهرب",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "escape",
+          "pos": "verb",
+          "ar": "يهرب"
+        },
+        {
+          "en": "escape",
+          "pos": "noun",
+          "ar": "هروب"
+        },
+        {
+          "en": "escapee",
+          "pos": "noun",
+          "ar": "هارب"
+        }
+      ],
+      "example_en": "The cat escaped through the open window.",
+      "example_ar": "هرب القط من النافذة المفتوحة.",
+      "tags": [
+        "animals",
+        "home"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0290",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "estimate",
+      "root_ar": "يقدّر",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "estimate",
+          "pos": "verb",
+          "ar": "يقدّر"
+        },
+        {
+          "en": "estimate",
+          "pos": "noun",
+          "ar": "تقدير"
+        },
+        {
+          "en": "estimation",
+          "pos": "noun",
+          "ar": "عملية التقدير"
+        },
+        {
+          "en": "estimator",
+          "pos": "noun",
+          "ar": "مقدِّر"
+        }
+      ],
+      "example_en": "We estimate the trip will take two hours.",
+      "example_ar": "نقدّر أن الرحلة ستستغرق ساعتين.",
+      "tags": [
+        "travel",
+        "money"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0291",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "excite",
+      "root_ar": "يثير الحماس",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "excite",
+          "pos": "verb",
+          "ar": "يثير الحماس"
+        },
+        {
+          "en": "excitement",
+          "pos": "noun",
+          "ar": "حماس"
+        },
+        {
+          "en": "exciting",
+          "pos": "adjective",
+          "ar": "مثير للحماس"
+        },
+        {
+          "en": "excited",
+          "pos": "adjective",
+          "ar": "متحمس"
+        }
+      ],
+      "example_en": "The news will excite the whole team.",
+      "example_ar": "سيسعد الخبر الفريق كله ويثير حماسه.",
+      "tags": [
+        "feelings",
+        "people"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0292",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "excuse",
+      "root_ar": "يعذر",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "excuse",
+          "pos": "verb",
+          "ar": "يعذر"
+        },
+        {
+          "en": "excuse",
+          "pos": "noun",
+          "ar": "عذر"
+        },
+        {
+          "en": "excusable",
+          "pos": "adjective",
+          "ar": "يمكن عذره"
+        },
+        {
+          "en": "inexcusable",
+          "pos": "adjective",
+          "ar": "لا يُعذر"
+        }
+      ],
+      "example_en": "Excuse me, where is the library?",
+      "example_ar": "عفواً، أين المكتبة؟",
+      "tags": [
+        "communication",
+        "people"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0293",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "expand",
+      "root_ar": "يوسّع",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "expand",
+          "pos": "verb",
+          "ar": "يوسّع"
+        },
+        {
+          "en": "expansion",
+          "pos": "noun",
+          "ar": "توسع"
+        },
+        {
+          "en": "expansive",
+          "pos": "adjective",
+          "ar": "واسع"
+        },
+        {
+          "en": "expandable",
+          "pos": "adjective",
+          "ar": "قابل للتوسع"
+        }
+      ],
+      "example_en": "The company plans to expand its office.",
+      "example_ar": "تخطط الشركة لتوسيع مكتبها.",
+      "tags": [
+        "work",
+        "society"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0294",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "explore",
+      "root_ar": "يستكشف",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "explore",
+          "pos": "verb",
+          "ar": "يستكشف"
+        },
+        {
+          "en": "exploration",
+          "pos": "noun",
+          "ar": "استكشاف"
+        },
+        {
+          "en": "explorer",
+          "pos": "noun",
+          "ar": "مستكشف"
+        },
+        {
+          "en": "exploratory",
+          "pos": "adjective",
+          "ar": "استكشافي"
+        }
+      ],
+      "example_en": "Scientists explore the deep ocean.",
+      "example_ar": "يستكشف العلماء أعماق المحيط.",
+      "tags": [
+        "science",
+        "nature"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0295",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "fail",
+      "root_ar": "يفشل",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "fail",
+          "pos": "verb",
+          "ar": "يفشل"
+        },
+        {
+          "en": "failure",
+          "pos": "noun",
+          "ar": "فشل"
+        },
+        {
+          "en": "unfailing",
+          "pos": "adjective",
+          "ar": "دائم لا ينقطع"
+        }
+      ],
+      "example_en": "If you do not practice, you may fail the test.",
+      "example_ar": "إذا لم تتدرب، فقد ترسب في الاختبار.",
+      "tags": [
+        "school",
+        "feelings"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0296",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "fascinate",
+      "root_ar": "يأسر الانتباه",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "fascinate",
+          "pos": "verb",
+          "ar": "يأسر الانتباه"
+        },
+        {
+          "en": "fascination",
+          "pos": "noun",
+          "ar": "انجذاب شديد"
+        },
+        {
+          "en": "fascinating",
+          "pos": "adjective",
+          "ar": "آسر"
+        },
+        {
+          "en": "fascinated",
+          "pos": "adjective",
+          "ar": "شديد الاهتمام"
+        }
+      ],
+      "example_en": "Stars fascinate young astronomers.",
+      "example_ar": "تأسر النجوم علماء الفلك الشباب.",
+      "tags": [
+        "science",
+        "feelings"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0297",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "finance",
+      "root_ar": "يموّل",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "finance",
+          "pos": "verb",
+          "ar": "يموّل"
+        },
+        {
+          "en": "finance",
+          "pos": "noun",
+          "ar": "تمويل"
+        },
+        {
+          "en": "financial",
+          "pos": "adjective",
+          "ar": "مالي"
+        },
+        {
+          "en": "financially",
+          "pos": "adverb",
+          "ar": "من الناحية المالية"
+        }
+      ],
+      "example_en": "The city will finance repairs to the library.",
+      "example_ar": "ستموّل المدينة إصلاحات المكتبة.",
+      "tags": [
+        "money",
+        "society"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0298",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "finish",
+      "root_ar": "ينهي",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "finish",
+          "pos": "verb",
+          "ar": "ينهي"
+        },
+        {
+          "en": "finish",
+          "pos": "noun",
+          "ar": "نهاية"
+        },
+        {
+          "en": "unfinished",
+          "pos": "adjective",
+          "ar": "غير مكتمل"
+        }
+      ],
+      "example_en": "Please finish your homework before dinner.",
+      "example_ar": "يرجى إنهاء واجبك قبل العشاء.",
+      "tags": [
+        "school",
+        "daily"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0299",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "follow",
+      "root_ar": "يتبع",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "follow",
+          "pos": "verb",
+          "ar": "يتبع"
+        },
+        {
+          "en": "follower",
+          "pos": "noun",
+          "ar": "متابع"
+        },
+        {
+          "en": "following",
+          "pos": "adjective",
+          "ar": "التالي"
+        }
+      ],
+      "example_en": "Follow the signs to the station.",
+      "example_ar": "اتبع اللافتات للوصول إلى المحطة.",
+      "tags": [
+        "travel",
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0300",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "force",
+      "root_ar": "يجبر",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "force",
+          "pos": "verb",
+          "ar": "يجبر"
+        },
+        {
+          "en": "force",
+          "pos": "noun",
+          "ar": "قوة"
+        },
+        {
+          "en": "forceful",
+          "pos": "adjective",
+          "ar": "قوي التأثير"
+        },
+        {
+          "en": "forcefully",
+          "pos": "adverb",
+          "ar": "بقوة"
+        }
+      ],
+      "example_en": "Strong wind can force boats back to the harbor.",
+      "example_ar": "يمكن للرياح القوية أن تجبر القوارب على العودة إلى الميناء.",
+      "tags": [
+        "nature",
+        "people"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0301",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "forget",
+      "root_ar": "ينسى",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "forget",
+          "pos": "verb",
+          "ar": "ينسى"
+        },
+        {
+          "en": "forgetful",
+          "pos": "adjective",
+          "ar": "كثير النسيان"
+        },
+        {
+          "en": "forgetfulness",
+          "pos": "noun",
+          "ar": "النسيان"
+        },
+        {
+          "en": "unforgettable",
+          "pos": "adjective",
+          "ar": "لا يُنسى"
+        }
+      ],
+      "example_en": "Do not forget your keys.",
+      "example_ar": "لا تنسَ مفاتيحك.",
+      "tags": [
+        "mind",
+        "daily_life"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0302",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "forgive",
+      "root_ar": "يسامح",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "forgive",
+          "pos": "verb",
+          "ar": "يسامح"
+        },
+        {
+          "en": "forgiveness",
+          "pos": "noun",
+          "ar": "المسامحة"
+        },
+        {
+          "en": "forgivable",
+          "pos": "adjective",
+          "ar": "يمكن مسامحته"
+        },
+        {
+          "en": "unforgivable",
+          "pos": "adjective",
+          "ar": "لا يمكن مسامحته"
+        }
+      ],
+      "example_en": "She forgave her friend for the mistake.",
+      "example_ar": "سامحت صديقها على الخطأ.",
+      "tags": [
+        "feelings",
+        "relationships"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0303",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "frighten",
+      "root_ar": "يُخيف",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "frighten",
+          "pos": "verb",
+          "ar": "يُخيف"
+        },
+        {
+          "en": "fright",
+          "pos": "noun",
+          "ar": "الخوف المفاجئ"
+        },
+        {
+          "en": "frightful",
+          "pos": "adjective",
+          "ar": "مخيف"
+        },
+        {
+          "en": "frightfully",
+          "pos": "adverb",
+          "ar": "بشكل مخيف"
+        }
+      ],
+      "example_en": "Loud noises frighten the small cat.",
+      "example_ar": "الأصوات العالية تُخيف القطة الصغيرة.",
+      "tags": [
+        "feelings"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0304",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "generate",
+      "root_ar": "يُولّد",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "generate",
+          "pos": "verb",
+          "ar": "يُولّد"
+        },
+        {
+          "en": "generation",
+          "pos": "noun",
+          "ar": "جيل؛ توليد"
+        },
+        {
+          "en": "generator",
+          "pos": "noun",
+          "ar": "المولّد"
+        },
+        {
+          "en": "generative",
+          "pos": "adjective",
+          "ar": "توليدي"
+        }
+      ],
+      "example_en": "Solar panels generate clean electricity.",
+      "example_ar": "تُولّد الألواح الشمسية كهرباء نظيفة.",
+      "tags": [
+        "science",
+        "energy"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0305",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "govern",
+      "root_ar": "يحكم",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "govern",
+          "pos": "verb",
+          "ar": "يحكم"
+        },
+        {
+          "en": "government",
+          "pos": "noun",
+          "ar": "الحكومة"
+        },
+        {
+          "en": "governor",
+          "pos": "noun",
+          "ar": "الحاكم"
+        },
+        {
+          "en": "governance",
+          "pos": "noun",
+          "ar": "الحوكمة"
+        }
+      ],
+      "example_en": "Laws govern how drivers use the road.",
+      "example_ar": "تحكم القوانين طريقة استخدام السائقين للطريق.",
+      "tags": [
+        "society",
+        "politics"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0306",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "graduate",
+      "root_ar": "يتخرج",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "graduate",
+          "pos": "verb",
+          "ar": "يتخرج"
+        },
+        {
+          "en": "graduation",
+          "pos": "noun",
+          "ar": "التخرج"
+        },
+        {
+          "en": "postgraduate",
+          "pos": "noun",
+          "ar": "طالب دراسات عليا"
+        },
+        {
+          "en": "undergraduate",
+          "pos": "noun",
+          "ar": "طالب جامعي لم يتخرج بعد"
+        }
+      ],
+      "example_en": "She will graduate next June.",
+      "example_ar": "ستتخرج في يونيو المقبل.",
+      "tags": [
+        "education"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0307",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "greet",
+      "root_ar": "يحيي",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "greet",
+          "pos": "verb",
+          "ar": "يحيي"
+        },
+        {
+          "en": "greeting",
+          "pos": "noun",
+          "ar": "تحية"
+        },
+        {
+          "en": "greeter",
+          "pos": "noun",
+          "ar": "شخص يرحب بالزوار"
+        }
+      ],
+      "example_en": "He greeted the guests at the door.",
+      "example_ar": "حيّا الضيوف عند الباب.",
+      "tags": [
+        "daily_life",
+        "relationships"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0308",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "guess",
+      "root_ar": "يخمن",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "guess",
+          "pos": "verb",
+          "ar": "يخمن"
+        },
+        {
+          "en": "guesser",
+          "pos": "noun",
+          "ar": "المخمّن"
+        },
+        {
+          "en": "guesswork",
+          "pos": "noun",
+          "ar": "التخمين"
+        }
+      ],
+      "example_en": "Can you guess the answer?",
+      "example_ar": "هل تستطيع تخمين الإجابة؟",
+      "tags": [
+        "mind",
+        "daily_life"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0309",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "happen",
+      "root_ar": "يحدث",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "happen",
+          "pos": "verb",
+          "ar": "يحدث"
+        },
+        {
+          "en": "happening",
+          "pos": "noun",
+          "ar": "حدث"
+        },
+        {
+          "en": "happenstance",
+          "pos": "noun",
+          "ar": "صدفة"
+        }
+      ],
+      "example_en": "What happened yesterday?",
+      "example_ar": "ماذا حدث أمس؟",
+      "tags": [
+        "daily_life"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0310",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "harm",
+      "root_ar": "يؤذي",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "harm",
+          "pos": "verb",
+          "ar": "يؤذي"
+        },
+        {
+          "en": "harmful",
+          "pos": "adjective",
+          "ar": "ضار"
+        },
+        {
+          "en": "harmless",
+          "pos": "adjective",
+          "ar": "غير ضار"
+        },
+        {
+          "en": "harmfulness",
+          "pos": "noun",
+          "ar": "الضرر"
+        }
+      ],
+      "example_en": "Too much sun can harm your skin.",
+      "example_ar": "التعرض المفرط للشمس قد يؤذي بشرتك.",
+      "tags": [
+        "health",
+        "safety"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0311",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "hesitate",
+      "root_ar": "يتردد",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "hesitate",
+          "pos": "verb",
+          "ar": "يتردد"
+        },
+        {
+          "en": "hesitation",
+          "pos": "noun",
+          "ar": "التردد"
+        },
+        {
+          "en": "hesitant",
+          "pos": "adjective",
+          "ar": "متردد"
+        },
+        {
+          "en": "hesitantly",
+          "pos": "adverb",
+          "ar": "بتردد"
+        }
+      ],
+      "example_en": "Do not hesitate to ask for help.",
+      "example_ar": "لا تتردد في طلب المساعدة.",
+      "tags": [
+        "feelings",
+        "mind"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0312",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "identify",
+      "root_ar": "يحدد",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "identify",
+          "pos": "verb",
+          "ar": "يحدد"
+        },
+        {
+          "en": "identification",
+          "pos": "noun",
+          "ar": "تحديد؛ إثبات الهوية"
+        },
+        {
+          "en": "identity",
+          "pos": "noun",
+          "ar": "الهوية"
+        },
+        {
+          "en": "identifiable",
+          "pos": "adjective",
+          "ar": "يمكن التعرف عليه"
+        }
+      ],
+      "example_en": "Please identify the main problem.",
+      "example_ar": "من فضلك حدد المشكلة الرئيسة.",
+      "tags": [
+        "mind",
+        "work"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0313",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "ignore",
+      "root_ar": "يتجاهل",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "ignore",
+          "pos": "verb",
+          "ar": "يتجاهل"
+        },
+        {
+          "en": "ignorance",
+          "pos": "noun",
+          "ar": "الجهل"
+        },
+        {
+          "en": "ignorant",
+          "pos": "adjective",
+          "ar": "جاهل"
+        },
+        {
+          "en": "ignorantly",
+          "pos": "adverb",
+          "ar": "بجهل"
+        }
+      ],
+      "example_en": "Do not ignore the warning signs.",
+      "example_ar": "لا تتجاهل علامات التحذير.",
+      "tags": [
+        "mind",
+        "relationships"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0314",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "impress",
+      "root_ar": "يثير الإعجاب",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "impress",
+          "pos": "verb",
+          "ar": "يثير الإعجاب"
+        },
+        {
+          "en": "impression",
+          "pos": "noun",
+          "ar": "انطباع"
+        },
+        {
+          "en": "impressive",
+          "pos": "adjective",
+          "ar": "مثير للإعجاب"
+        },
+        {
+          "en": "impressively",
+          "pos": "adverb",
+          "ar": "بشكل مثير للإعجاب"
+        }
+      ],
+      "example_en": "Her clear plan impressed the team.",
+      "example_ar": "أثارت خطتها الواضحة إعجاب الفريق.",
+      "tags": [
+        "feelings",
+        "work"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0315",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "indicate",
+      "root_ar": "يشير إلى",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "indicate",
+          "pos": "verb",
+          "ar": "يشير إلى"
+        },
+        {
+          "en": "indication",
+          "pos": "noun",
+          "ar": "دلالة"
+        },
+        {
+          "en": "indicator",
+          "pos": "noun",
+          "ar": "مؤشر"
+        },
+        {
+          "en": "indicative",
+          "pos": "adjective",
+          "ar": "دال على"
+        }
+      ],
+      "example_en": "The arrow indicates the exit.",
+      "example_ar": "يشير السهم إلى المخرج.",
+      "tags": [
+        "communication",
+        "science"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0316",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "influence",
+      "root_ar": "يؤثر",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "influence",
+          "pos": "verb",
+          "ar": "يؤثر"
+        },
+        {
+          "en": "influencer",
+          "pos": "noun",
+          "ar": "مؤثر"
+        },
+        {
+          "en": "influential",
+          "pos": "adjective",
+          "ar": "ذو تأثير كبير"
+        }
+      ],
+      "example_en": "Weather can influence our plans.",
+      "example_ar": "قد يؤثر الطقس في خططنا.",
+      "tags": [
+        "society",
+        "mind"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0317",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "insist",
+      "root_ar": "يصر على",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "insist",
+          "pos": "verb",
+          "ar": "يصر على"
+        },
+        {
+          "en": "insistence",
+          "pos": "noun",
+          "ar": "الإصرار"
+        },
+        {
+          "en": "insistent",
+          "pos": "adjective",
+          "ar": "مصر"
+        },
+        {
+          "en": "insistently",
+          "pos": "adverb",
+          "ar": "بإصرار"
+        }
+      ],
+      "example_en": "He insisted on paying for lunch.",
+      "example_ar": "أصر على دفع ثمن الغداء.",
+      "tags": [
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0318",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "inspire",
+      "root_ar": "يلهم",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "inspire",
+          "pos": "verb",
+          "ar": "يلهم"
+        },
+        {
+          "en": "inspiration",
+          "pos": "noun",
+          "ar": "إلهام"
+        },
+        {
+          "en": "inspirational",
+          "pos": "adjective",
+          "ar": "ملهم"
+        }
+      ],
+      "example_en": "Her story inspired many students.",
+      "example_ar": "ألهمت قصتها طلاباً كثيرين.",
+      "tags": [
+        "feelings",
+        "art"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0319",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "install",
+      "root_ar": "يركّب",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "install",
+          "pos": "verb",
+          "ar": "يركّب"
+        },
+        {
+          "en": "installation",
+          "pos": "noun",
+          "ar": "التركيب"
+        },
+        {
+          "en": "installer",
+          "pos": "noun",
+          "ar": "عامل التركيب"
+        }
+      ],
+      "example_en": "They will install the new door tomorrow.",
+      "example_ar": "سيركّبون الباب الجديد في الغد.",
+      "tags": [
+        "technology",
+        "home"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0320",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "instruct",
+      "root_ar": "يوجّه",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "instruct",
+          "pos": "verb",
+          "ar": "يوجّه"
+        },
+        {
+          "en": "instruction",
+          "pos": "noun",
+          "ar": "تعليمات"
+        },
+        {
+          "en": "instructor",
+          "pos": "noun",
+          "ar": "مدرب"
+        },
+        {
+          "en": "instructive",
+          "pos": "adjective",
+          "ar": "تعليمي"
+        }
+      ],
+      "example_en": "The teacher instructed the class to open the book.",
+      "example_ar": "وجّه المعلم الصف إلى فتح الكتاب.",
+      "tags": [
+        "education",
+        "work"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0321",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "intend",
+      "root_ar": "ينوي",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "intend",
+          "pos": "verb",
+          "ar": "ينوي"
+        },
+        {
+          "en": "intention",
+          "pos": "noun",
+          "ar": "النية"
+        },
+        {
+          "en": "intentional",
+          "pos": "adjective",
+          "ar": "مقصود"
+        },
+        {
+          "en": "intentionally",
+          "pos": "adverb",
+          "ar": "عن قصد"
+        }
+      ],
+      "example_en": "I intend to finish the report today.",
+      "example_ar": "أنوي إنهاء التقرير اليوم.",
+      "tags": [
+        "mind",
+        "plans"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0322",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "interest",
+      "root_ar": "يثير الاهتمام",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "interest",
+          "pos": "verb",
+          "ar": "يثير الاهتمام"
+        },
+        {
+          "en": "interesting",
+          "pos": "adjective",
+          "ar": "مثير للاهتمام"
+        },
+        {
+          "en": "interested",
+          "pos": "adjective",
+          "ar": "مهتم"
+        },
+        {
+          "en": "uninteresting",
+          "pos": "adjective",
+          "ar": "غير مثير للاهتمام"
+        }
+      ],
+      "example_en": "History interests me a lot.",
+      "example_ar": "يثير التاريخ اهتمامي كثيراً.",
+      "tags": [
+        "mind",
+        "daily_life"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0323",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "interrupt",
+      "root_ar": "يقاطع",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "interrupt",
+          "pos": "verb",
+          "ar": "يقاطع"
+        },
+        {
+          "en": "interruption",
+          "pos": "noun",
+          "ar": "مقاطعة"
+        },
+        {
+          "en": "interrupter",
+          "pos": "noun",
+          "ar": "شخص يقاطع الحديث"
+        }
+      ],
+      "example_en": "Please do not interrupt the speaker.",
+      "example_ar": "من فضلك لا تقاطع المتحدث.",
+      "tags": [
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0324",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "invent",
+      "root_ar": "يخترع",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "invent",
+          "pos": "verb",
+          "ar": "يخترع"
+        },
+        {
+          "en": "invention",
+          "pos": "noun",
+          "ar": "اختراع"
+        },
+        {
+          "en": "inventor",
+          "pos": "noun",
+          "ar": "مخترع"
+        },
+        {
+          "en": "inventive",
+          "pos": "adjective",
+          "ar": "مبتكر"
+        }
+      ],
+      "example_en": "She invented a simple water filter.",
+      "example_ar": "اخترعت مرشح مياه بسيطاً.",
+      "tags": [
+        "science",
+        "technology"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0325",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "involve",
+      "root_ar": "يتضمن",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "involve",
+          "pos": "verb",
+          "ar": "يتضمن"
+        },
+        {
+          "en": "involvement",
+          "pos": "noun",
+          "ar": "المشاركة"
+        },
+        {
+          "en": "involved",
+          "pos": "adjective",
+          "ar": "مشارك"
+        }
+      ],
+      "example_en": "The job involves regular travel.",
+      "example_ar": "تتضمن الوظيفة سفراً منتظماً.",
+      "tags": [
+        "work"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0326",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "judge",
+      "root_ar": "يحكم",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "judge",
+          "pos": "verb",
+          "ar": "يحكم"
+        },
+        {
+          "en": "judgment",
+          "pos": "noun",
+          "ar": "الحكم"
+        },
+        {
+          "en": "judgmental",
+          "pos": "adjective",
+          "ar": "سريع الحكم على الآخرين"
+        }
+      ],
+      "example_en": "Do not judge a book by its cover.",
+      "example_ar": "لا تحكم على الكتاب من غلافه.",
+      "tags": [
+        "mind",
+        "society"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0327",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "limit",
+      "root_ar": "يحد",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "limit",
+          "pos": "verb",
+          "ar": "يحد"
+        },
+        {
+          "en": "limitation",
+          "pos": "noun",
+          "ar": "قيد"
+        },
+        {
+          "en": "limited",
+          "pos": "adjective",
+          "ar": "محدود"
+        },
+        {
+          "en": "limitless",
+          "pos": "adjective",
+          "ar": "بلا حدود"
+        }
+      ],
+      "example_en": "We should limit our screen time.",
+      "example_ar": "ينبغي أن نحد من وقت الشاشة.",
+      "tags": [
+        "daily_life"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0328",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "listen",
+      "root_ar": "يستمع",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "listen",
+          "pos": "verb",
+          "ar": "يستمع"
+        },
+        {
+          "en": "listener",
+          "pos": "noun",
+          "ar": "مستمع"
+        },
+        {
+          "en": "listening",
+          "pos": "noun",
+          "ar": "الاستماع"
+        }
+      ],
+      "example_en": "Listen carefully to the instructions.",
+      "example_ar": "استمع بعناية إلى التعليمات.",
+      "tags": [
+        "communication",
+        "daily_life"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0329",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "matter",
+      "root_ar": "أمر",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "matter",
+          "pos": "noun",
+          "ar": "أمر"
+        },
+        {
+          "en": "matter-of-fact",
+          "pos": "adjective",
+          "ar": "عملي وواقعي"
+        },
+        {
+          "en": "matter-of-factly",
+          "pos": "adverb",
+          "ar": "بطريقة عملية وواقعية"
+        }
+      ],
+      "example_en": "This is an important matter.",
+      "example_ar": "هذا أمر مهم.",
+      "tags": [
+        "daily_life",
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0330",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "mention",
+      "root_ar": "يذكر",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "mention",
+          "pos": "verb",
+          "ar": "يذكر"
+        },
+        {
+          "en": "mentionable",
+          "pos": "adjective",
+          "ar": "جدير بالذكر"
+        },
+        {
+          "en": "unmentionable",
+          "pos": "adjective",
+          "ar": "لا يصح ذكره"
+        }
+      ],
+      "example_en": "She mentioned your name in the meeting.",
+      "example_ar": "ذكرت اسمك في الاجتماع.",
+      "tags": [
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0331",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "notice",
+      "root_ar": "يلاحظ",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "notice",
+          "pos": "verb",
+          "ar": "يلاحظ"
+        },
+        {
+          "en": "noticeable",
+          "pos": "adjective",
+          "ar": "ملحوظ"
+        },
+        {
+          "en": "noticeably",
+          "pos": "adverb",
+          "ar": "بشكل ملحوظ"
+        }
+      ],
+      "example_en": "Did you notice the new sign?",
+      "example_ar": "هل لاحظت اللافتة الجديدة؟",
+      "tags": [
+        "mind",
+        "daily_life"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0332",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "obey",
+      "root_ar": "يطيع",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "obey",
+          "pos": "verb",
+          "ar": "يطيع"
+        },
+        {
+          "en": "obedience",
+          "pos": "noun",
+          "ar": "الطاعة"
+        },
+        {
+          "en": "obedient",
+          "pos": "adjective",
+          "ar": "مطيع"
+        },
+        {
+          "en": "obediently",
+          "pos": "adverb",
+          "ar": "بطاعة"
+        },
+        {
+          "en": "disobey",
+          "pos": "verb",
+          "ar": "لا يطيع"
+        }
+      ],
+      "example_en": "Drivers must obey traffic rules.",
+      "example_ar": "يجب على السائقين طاعة قواعد المرور.",
+      "tags": [
+        "society",
+        "safety"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0333",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "obtain",
+      "root_ar": "يحصل على",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "obtain",
+          "pos": "verb",
+          "ar": "يحصل على"
+        },
+        {
+          "en": "obtainable",
+          "pos": "adjective",
+          "ar": "يمكن الحصول عليه"
+        },
+        {
+          "en": "unobtainable",
+          "pos": "adjective",
+          "ar": "لا يمكن الحصول عليه"
+        }
+      ],
+      "example_en": "You can obtain a ticket at the office.",
+      "example_ar": "يمكنك الحصول على تذكرة من المكتب.",
+      "tags": [
+        "work"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0334",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "occur",
+      "root_ar": "يحدث",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "occur",
+          "pos": "verb",
+          "ar": "يحدث"
+        },
+        {
+          "en": "occurrence",
+          "pos": "noun",
+          "ar": "حدوث"
+        },
+        {
+          "en": "recur",
+          "pos": "verb",
+          "ar": "يحدث مرة أخرى"
+        }
+      ],
+      "example_en": "The error may occur again.",
+      "example_ar": "قد يحدث الخطأ مرة أخرى.",
+      "tags": [
+        "daily_life"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0335",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "offer",
+      "root_ar": "يقدم",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "offer",
+          "pos": "verb",
+          "ar": "يقدم"
+        },
+        {
+          "en": "offering",
+          "pos": "noun",
+          "ar": "ما يُقدَّم"
+        },
+        {
+          "en": "offerer",
+          "pos": "noun",
+          "ar": "مقدم العرض"
+        }
+      ],
+      "example_en": "She offered me her help.",
+      "example_ar": "قدمت لي مساعدتها.",
+      "tags": [
+        "daily_life",
+        "relationships"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0336",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "order",
+      "root_ar": "يطلب؛ نظام",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "order",
+          "pos": "verb",
+          "ar": "يطلب"
+        },
+        {
+          "en": "order",
+          "pos": "noun",
+          "ar": "نظام"
+        },
+        {
+          "en": "orderly",
+          "pos": "adjective",
+          "ar": "منظم"
+        },
+        {
+          "en": "disorder",
+          "pos": "noun",
+          "ar": "فوضى"
+        },
+        {
+          "en": "orderliness",
+          "pos": "noun",
+          "ar": "النظام"
+        }
+      ],
+      "example_en": "I ordered tea with mint.",
+      "example_ar": "طلبت شاياً بالنعناع.",
+      "tags": [
+        "daily_life",
+        "food"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0337",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "permit",
+      "root_ar": "يسمح",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "permit",
+          "pos": "verb",
+          "ar": "يسمح"
+        },
+        {
+          "en": "permission",
+          "pos": "noun",
+          "ar": "إذن"
+        },
+        {
+          "en": "permissible",
+          "pos": "adjective",
+          "ar": "مسموح به"
+        }
+      ],
+      "example_en": "The teacher permitted us to leave early.",
+      "example_ar": "سمح لنا المعلم بالمغادرة مبكراً.",
+      "tags": [
+        "society"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0338",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "persuade",
+      "root_ar": "يقنع",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "persuade",
+          "pos": "verb",
+          "ar": "يقنع"
+        },
+        {
+          "en": "persuasion",
+          "pos": "noun",
+          "ar": "إقناع"
+        },
+        {
+          "en": "persuasive",
+          "pos": "adjective",
+          "ar": "مقنع"
+        },
+        {
+          "en": "persuasively",
+          "pos": "adverb",
+          "ar": "بشكل مقنع"
+        }
+      ],
+      "example_en": "He persuaded me to join the team.",
+      "example_ar": "أقنعني بالانضمام إلى الفريق.",
+      "tags": [
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0339",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "please",
+      "root_ar": "يسر",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "please",
+          "pos": "verb",
+          "ar": "يسر"
+        },
+        {
+          "en": "pleasure",
+          "pos": "noun",
+          "ar": "سرور"
+        },
+        {
+          "en": "pleasant",
+          "pos": "adjective",
+          "ar": "لطيف"
+        },
+        {
+          "en": "pleasantly",
+          "pos": "adverb",
+          "ar": "بلطف"
+        }
+      ],
+      "example_en": "Your visit pleased us very much.",
+      "example_ar": "سرّتنا زيارتك كثيراً.",
+      "tags": [
+        "feelings",
+        "relationships"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0340",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "pollute",
+      "root_ar": "يلوث",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "pollute",
+          "pos": "verb",
+          "ar": "يلوث"
+        },
+        {
+          "en": "pollution",
+          "pos": "noun",
+          "ar": "تلوث"
+        },
+        {
+          "en": "pollutant",
+          "pos": "noun",
+          "ar": "مادة ملوثة"
+        },
+        {
+          "en": "polluter",
+          "pos": "noun",
+          "ar": "جهة ملوثة"
+        }
+      ],
+      "example_en": "Plastic waste can pollute rivers.",
+      "example_ar": "قد تلوث النفايات البلاستيكية الأنهار.",
+      "tags": [
+        "environment"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0341",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "present",
+      "root_ar": "يقدم",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "present",
+          "pos": "verb",
+          "ar": "يقدم"
+        },
+        {
+          "en": "presentation",
+          "pos": "noun",
+          "ar": "عرض تقديمي"
+        },
+        {
+          "en": "presenter",
+          "pos": "noun",
+          "ar": "مقدم"
+        },
+        {
+          "en": "presentable",
+          "pos": "adjective",
+          "ar": "لائق المظهر"
+        }
+      ],
+      "example_en": "She will present her project tomorrow.",
+      "example_ar": "ستقدم مشروعها في الغد.",
+      "tags": [
+        "work",
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0342",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "promise",
+      "root_ar": "يعد",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "promise",
+          "pos": "verb",
+          "ar": "يعد"
+        },
+        {
+          "en": "promising",
+          "pos": "adjective",
+          "ar": "واعد"
+        },
+        {
+          "en": "unpromising",
+          "pos": "adjective",
+          "ar": "غير واعد"
+        }
+      ],
+      "example_en": "I promise to call you tonight.",
+      "example_ar": "أعدك أن أتصل بك الليلة.",
+      "tags": [
+        "relationships"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0343",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "provide",
+      "root_ar": "يوفر",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "provide",
+          "pos": "verb",
+          "ar": "يوفر"
+        },
+        {
+          "en": "provider",
+          "pos": "noun",
+          "ar": "مزود"
+        },
+        {
+          "en": "provision",
+          "pos": "noun",
+          "ar": "توفير"
+        }
+      ],
+      "example_en": "The school provides free books.",
+      "example_ar": "توفر المدرسة كتباً مجانية.",
+      "tags": [
+        "work",
+        "daily_life"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0344",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "publish",
+      "root_ar": "ينشر",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "publish",
+          "pos": "verb",
+          "ar": "ينشر"
+        },
+        {
+          "en": "publisher",
+          "pos": "noun",
+          "ar": "ناشر"
+        },
+        {
+          "en": "publication",
+          "pos": "noun",
+          "ar": "النشر"
+        },
+        {
+          "en": "publishable",
+          "pos": "adjective",
+          "ar": "قابل للنشر"
+        }
+      ],
+      "example_en": "They publish a weekly magazine.",
+      "example_ar": "ينشرون مجلة أسبوعية.",
+      "tags": [
+        "media",
+        "education"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0345",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "question",
+      "root_ar": "يسأل",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "question",
+          "pos": "verb",
+          "ar": "يسأل"
+        },
+        {
+          "en": "questionable",
+          "pos": "adjective",
+          "ar": "مشكوك فيه"
+        },
+        {
+          "en": "questioner",
+          "pos": "noun",
+          "ar": "السائل"
+        },
+        {
+          "en": "questionnaire",
+          "pos": "noun",
+          "ar": "استبيان"
+        }
+      ],
+      "example_en": "The teacher questioned the students about the lesson.",
+      "example_ar": "سأل المعلم الطلاب عن الدرس.",
+      "tags": [
+        "communication",
+        "education"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0346",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "raise",
+      "root_ar": "يرفع",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "raise",
+          "pos": "verb",
+          "ar": "يرفع"
+        },
+        {
+          "en": "raised",
+          "pos": "adjective",
+          "ar": "مرفوع"
+        },
+        {
+          "en": "fundraiser",
+          "pos": "noun",
+          "ar": "فعالية لجمع التبرعات"
+        }
+      ],
+      "example_en": "Raise your hand if you know the answer.",
+      "example_ar": "ارفع يدك إذا عرفت الإجابة.",
+      "tags": [
+        "daily_life"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0347",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "reach",
+      "root_ar": "يصل",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "reach",
+          "pos": "verb",
+          "ar": "يصل"
+        },
+        {
+          "en": "reachable",
+          "pos": "adjective",
+          "ar": "يمكن الوصول إليه"
+        },
+        {
+          "en": "unreachable",
+          "pos": "adjective",
+          "ar": "لا يمكن الوصول إليه"
+        }
+      ],
+      "example_en": "We will reach the village before sunset.",
+      "example_ar": "سنصل إلى القرية قبل غروب الشمس.",
+      "tags": [
+        "travel",
+        "daily_life"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0348",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "react",
+      "root_ar": "يتفاعل",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "react",
+          "pos": "verb",
+          "ar": "يتفاعل"
+        },
+        {
+          "en": "reaction",
+          "pos": "noun",
+          "ar": "رد فعل"
+        },
+        {
+          "en": "reactor",
+          "pos": "noun",
+          "ar": "مفاعل"
+        },
+        {
+          "en": "reactive",
+          "pos": "adjective",
+          "ar": "تفاعلي"
+        }
+      ],
+      "example_en": "How did he react to the news?",
+      "example_ar": "كيف تفاعل مع الخبر؟",
+      "tags": [
+        "feelings",
+        "science"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0349",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "realize",
+      "root_ar": "يدرك",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "realize",
+          "pos": "verb",
+          "ar": "يدرك"
+        },
+        {
+          "en": "realization",
+          "pos": "noun",
+          "ar": "إدراك"
+        },
+        {
+          "en": "realizable",
+          "pos": "adjective",
+          "ar": "يمكن تحقيقه"
+        }
+      ],
+      "example_en": "I realized my mistake quickly.",
+      "example_ar": "أدركت خطئي بسرعة.",
+      "tags": [
+        "mind"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0350",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "recognize",
+      "root_ar": "يتعرف على",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "recognize",
+          "pos": "verb",
+          "ar": "يتعرف على"
+        },
+        {
+          "en": "recognition",
+          "pos": "noun",
+          "ar": "التعرف"
+        },
+        {
+          "en": "recognizable",
+          "pos": "adjective",
+          "ar": "يمكن التعرف عليه"
+        },
+        {
+          "en": "recognizably",
+          "pos": "adverb",
+          "ar": "بشكل يمكن التعرف عليه"
+        }
+      ],
+      "example_en": "I recognized her voice at once.",
+      "example_ar": "تعرفت على صوتها فوراً.",
+      "tags": [
+        "mind",
+        "daily_life"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0351",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "recommend",
+      "root_ar": "يوصي",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "recommend",
+          "pos": "verb",
+          "ar": "يوصي"
+        },
+        {
+          "en": "recommendation",
+          "pos": "noun",
+          "ar": "توصية"
+        },
+        {
+          "en": "recommended",
+          "pos": "adjective",
+          "ar": "موصى به"
+        }
+      ],
+      "example_en": "I recommend this book.",
+      "example_ar": "أوصي بهذا الكتاب.",
+      "tags": [
+        "work",
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0352",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "record",
+      "root_ar": "يسجّل",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "record",
+          "pos": "verb",
+          "ar": "يسجّل"
+        },
+        {
+          "en": "recording",
+          "pos": "noun",
+          "ar": "تسجيل"
+        },
+        {
+          "en": "recorded",
+          "pos": "adjective",
+          "ar": "مسجّل"
+        },
+        {
+          "en": "recorder",
+          "pos": "noun",
+          "ar": "جهاز تسجيل"
+        }
+      ],
+      "example_en": "Please record your name here.",
+      "example_ar": "من فضلك سجّل اسمك هنا.",
+      "tags": [
+        "communication",
+        "technology"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0353",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "refuse",
+      "root_ar": "يرفض",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "refuse",
+          "pos": "verb",
+          "ar": "يرفض"
+        },
+        {
+          "en": "refusal",
+          "pos": "noun",
+          "ar": "رفض"
+        },
+        {
+          "en": "refuser",
+          "pos": "noun",
+          "ar": "الرافض"
+        }
+      ],
+      "example_en": "They refused the offer.",
+      "example_ar": "رفضوا العرض.",
+      "tags": [
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0354",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "relax",
+      "root_ar": "يسترخي",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "relax",
+          "pos": "verb",
+          "ar": "يسترخي"
+        },
+        {
+          "en": "relaxation",
+          "pos": "noun",
+          "ar": "استرخاء"
+        },
+        {
+          "en": "relaxed",
+          "pos": "adjective",
+          "ar": "مسترخٍ"
+        }
+      ],
+      "example_en": "Take some time to relax after work.",
+      "example_ar": "خذ بعض الوقت للاسترخاء بعد العمل.",
+      "tags": [
+        "health",
+        "daily"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0355",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "release",
+      "root_ar": "يُطلق",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "release",
+          "pos": "verb",
+          "ar": "يُطلق"
+        },
+        {
+          "en": "release",
+          "pos": "noun",
+          "ar": "إطلاق"
+        },
+        {
+          "en": "released",
+          "pos": "adjective",
+          "ar": "مُطلَق"
+        }
+      ],
+      "example_en": "They released the bird.",
+      "example_ar": "أطلقوا الطائر.",
+      "tags": [
+        "general"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0356",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "rely",
+      "root_ar": "يعتمد",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "rely",
+          "pos": "verb",
+          "ar": "يعتمد"
+        },
+        {
+          "en": "reliable",
+          "pos": "adjective",
+          "ar": "موثوق"
+        },
+        {
+          "en": "reliability",
+          "pos": "noun",
+          "ar": "موثوقية"
+        },
+        {
+          "en": "reliance",
+          "pos": "noun",
+          "ar": "اعتماد"
+        },
+        {
+          "en": "reliably",
+          "pos": "adverb",
+          "ar": "بموثوقية"
+        }
+      ],
+      "example_en": "We rely on clean water every day.",
+      "example_ar": "نعتمد على الماء النظيف كل يوم.",
+      "tags": [
+        "general",
+        "work"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0357",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "remain",
+      "root_ar": "يبقى",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "remain",
+          "pos": "verb",
+          "ar": "يبقى"
+        },
+        {
+          "en": "remainder",
+          "pos": "noun",
+          "ar": "الجزء المتبقّي"
+        },
+        {
+          "en": "remaining",
+          "pos": "adjective",
+          "ar": "المتبقّي"
+        }
+      ],
+      "example_en": "Only two chairs remain in the room.",
+      "example_ar": "لم يبقَ في الغرفة إلا كرسيان.",
+      "tags": [
+        "general"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0358",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "remember",
+      "root_ar": "يتذكّر",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "remember",
+          "pos": "verb",
+          "ar": "يتذكّر"
+        },
+        {
+          "en": "remembrance",
+          "pos": "noun",
+          "ar": "ذكرى"
+        },
+        {
+          "en": "remembered",
+          "pos": "adjective",
+          "ar": "محفوظ في الذاكرة"
+        }
+      ],
+      "example_en": "I remember your face.",
+      "example_ar": "أتذكّر وجهك.",
+      "tags": [
+        "mind",
+        "daily"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0359",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "structure",
+      "root_ar": "ينظّم",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "structure",
+          "pos": "verb",
+          "ar": "ينظّم"
+        },
+        {
+          "en": "structure",
+          "pos": "noun",
+          "ar": "بنية"
+        },
+        {
+          "en": "structural",
+          "pos": "adjective",
+          "ar": "هيكلي"
+        },
+        {
+          "en": "structured",
+          "pos": "adjective",
+          "ar": "منظّم"
+        },
+        {
+          "en": "structurally",
+          "pos": "adverb",
+          "ar": "من الناحية الهيكلية"
+        }
+      ],
+      "example_en": "We need to structure the lesson well.",
+      "example_ar": "نحتاج إلى تنظيم الدرس بشكل جيد.",
+      "tags": [
+        "work",
+        "education"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0360",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "remove",
+      "root_ar": "يزيل",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "remove",
+          "pos": "verb",
+          "ar": "يزيل"
+        },
+        {
+          "en": "removal",
+          "pos": "noun",
+          "ar": "إزالة"
+        },
+        {
+          "en": "removable",
+          "pos": "adjective",
+          "ar": "قابل للإزالة"
+        },
+        {
+          "en": "removed",
+          "pos": "adjective",
+          "ar": "مُزال"
+        }
+      ],
+      "example_en": "Remove the box from the door.",
+      "example_ar": "أزل الصندوق عن الباب.",
+      "tags": [
+        "daily"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0361",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "repair",
+      "root_ar": "يصلح",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "repair",
+          "pos": "verb",
+          "ar": "يصلح"
+        },
+        {
+          "en": "repair",
+          "pos": "noun",
+          "ar": "إصلاح"
+        },
+        {
+          "en": "repairable",
+          "pos": "adjective",
+          "ar": "قابل للإصلاح"
+        },
+        {
+          "en": "repairer",
+          "pos": "noun",
+          "ar": "مصلّح"
+        },
+        {
+          "en": "repaired",
+          "pos": "adjective",
+          "ar": "مُصلَح"
+        }
+      ],
+      "example_en": "He can repair the chair.",
+      "example_ar": "يستطيع إصلاح الكرسي.",
+      "tags": [
+        "daily",
+        "work"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0362",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "repeat",
+      "root_ar": "يكرّر",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "repeat",
+          "pos": "verb",
+          "ar": "يكرّر"
+        },
+        {
+          "en": "repetition",
+          "pos": "noun",
+          "ar": "تكرار"
+        },
+        {
+          "en": "repeated",
+          "pos": "adjective",
+          "ar": "متكرّر"
+        },
+        {
+          "en": "repeatedly",
+          "pos": "adverb",
+          "ar": "بشكل متكرّر"
+        }
+      ],
+      "example_en": "Please repeat the question.",
+      "example_ar": "من فضلك كرّر السؤال.",
+      "tags": [
+        "education",
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0363",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "replace",
+      "root_ar": "يستبدل",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "replace",
+          "pos": "verb",
+          "ar": "يستبدل"
+        },
+        {
+          "en": "replacement",
+          "pos": "noun",
+          "ar": "استبدال"
+        },
+        {
+          "en": "replaceable",
+          "pos": "adjective",
+          "ar": "قابل للاستبدال"
+        },
+        {
+          "en": "irreplaceable",
+          "pos": "adjective",
+          "ar": "لا يمكن استبداله"
+        }
+      ],
+      "example_en": "Replace the old battery with a new one.",
+      "example_ar": "استبدل البطارية القديمة بواحدة جديدة.",
+      "tags": [
+        "daily",
+        "work"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0364",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "reply",
+      "root_ar": "يردّ",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "reply",
+          "pos": "verb",
+          "ar": "يردّ"
+        },
+        {
+          "en": "reply",
+          "pos": "noun",
+          "ar": "ردّ"
+        },
+        {
+          "en": "replier",
+          "pos": "noun",
+          "ar": "المجيب"
+        }
+      ],
+      "example_en": "She replied to my message.",
+      "example_ar": "ردّت على رسالتي.",
+      "tags": [
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0365",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "report",
+      "root_ar": "يُبلغ",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "report",
+          "pos": "verb",
+          "ar": "يُبلغ"
+        },
+        {
+          "en": "report",
+          "pos": "noun",
+          "ar": "تقرير"
+        },
+        {
+          "en": "reporter",
+          "pos": "noun",
+          "ar": "مراسل"
+        },
+        {
+          "en": "reported",
+          "pos": "adjective",
+          "ar": "مُبلَّغ عنه"
+        }
+      ],
+      "example_en": "Report any problem to the office.",
+      "example_ar": "أبلغ المكتب عن أي مشكلة.",
+      "tags": [
+        "work",
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0366",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "represent",
+      "root_ar": "يمثّل",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "represent",
+          "pos": "verb",
+          "ar": "يمثّل"
+        },
+        {
+          "en": "representative",
+          "pos": "noun",
+          "ar": "ممثّل"
+        },
+        {
+          "en": "representation",
+          "pos": "noun",
+          "ar": "تمثيل"
+        },
+        {
+          "en": "representative",
+          "pos": "adjective",
+          "ar": "نموذجي"
+        }
+      ],
+      "example_en": "She represents her school in the contest.",
+      "example_ar": "تمثّل مدرستها في المسابقة.",
+      "tags": [
+        "work",
+        "society"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0367",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "rescue",
+      "root_ar": "ينقذ",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "rescue",
+          "pos": "verb",
+          "ar": "ينقذ"
+        },
+        {
+          "en": "rescue",
+          "pos": "noun",
+          "ar": "إنقاذ"
+        },
+        {
+          "en": "rescuer",
+          "pos": "noun",
+          "ar": "منقذ"
+        },
+        {
+          "en": "rescued",
+          "pos": "adjective",
+          "ar": "تم إنقاذه"
+        }
+      ],
+      "example_en": "They rescued the child from the water.",
+      "example_ar": "أنقذوا الطفل من الماء.",
+      "tags": [
+        "safety"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0368",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "research",
+      "root_ar": "يبحث",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "research",
+          "pos": "verb",
+          "ar": "يبحث"
+        },
+        {
+          "en": "research",
+          "pos": "noun",
+          "ar": "بحث"
+        },
+        {
+          "en": "researcher",
+          "pos": "noun",
+          "ar": "باحث"
+        },
+        {
+          "en": "researched",
+          "pos": "adjective",
+          "ar": "مدروس"
+        }
+      ],
+      "example_en": "We research new ways to save water.",
+      "example_ar": "نبحث عن طرق جديدة لتوفير الماء.",
+      "tags": [
+        "education",
+        "science"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0369",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "reserve",
+      "root_ar": "يحجز",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "reserve",
+          "pos": "verb",
+          "ar": "يحجز"
+        },
+        {
+          "en": "reservation",
+          "pos": "noun",
+          "ar": "حجز"
+        },
+        {
+          "en": "reserved",
+          "pos": "adjective",
+          "ar": "محجوز"
+        },
+        {
+          "en": "reserve",
+          "pos": "noun",
+          "ar": "احتياطي"
+        }
+      ],
+      "example_en": "I reserved a table for two.",
+      "example_ar": "حجزت طاولة لشخصين.",
+      "tags": [
+        "travel",
+        "daily"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0370",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "respect",
+      "root_ar": "يحترم",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "respect",
+          "pos": "verb",
+          "ar": "يحترم"
+        },
+        {
+          "en": "respect",
+          "pos": "noun",
+          "ar": "احترام"
+        },
+        {
+          "en": "respectful",
+          "pos": "adjective",
+          "ar": "مُحترِم"
+        },
+        {
+          "en": "respectable",
+          "pos": "adjective",
+          "ar": "محترم"
+        },
+        {
+          "en": "respectfully",
+          "pos": "adverb",
+          "ar": "باحترام"
+        }
+      ],
+      "example_en": "Respect other people's time.",
+      "example_ar": "احترم وقت الآخرين.",
+      "tags": [
+        "society",
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0371",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "respond",
+      "root_ar": "يستجيب",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "respond",
+          "pos": "verb",
+          "ar": "يستجيب"
+        },
+        {
+          "en": "response",
+          "pos": "noun",
+          "ar": "استجابة"
+        },
+        {
+          "en": "responsive",
+          "pos": "adjective",
+          "ar": "متجاوب"
+        },
+        {
+          "en": "respondent",
+          "pos": "noun",
+          "ar": "المجيب"
+        }
+      ],
+      "example_en": "Please respond to the email today.",
+      "example_ar": "من فضلك ردّ على البريد الإلكتروني اليوم.",
+      "tags": [
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0372",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "rest",
+      "root_ar": "يستريح",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "rest",
+          "pos": "verb",
+          "ar": "يستريح"
+        },
+        {
+          "en": "rest",
+          "pos": "noun",
+          "ar": "راحة"
+        },
+        {
+          "en": "restful",
+          "pos": "adjective",
+          "ar": "مريح"
+        },
+        {
+          "en": "restless",
+          "pos": "adjective",
+          "ar": "لا يهدأ"
+        }
+      ],
+      "example_en": "Rest for an hour after lunch.",
+      "example_ar": "استرح لمدة ساعة بعد الغداء.",
+      "tags": [
+        "health",
+        "daily"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0373",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "return",
+      "root_ar": "يعود",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "return",
+          "pos": "verb",
+          "ar": "يعود"
+        },
+        {
+          "en": "return",
+          "pos": "noun",
+          "ar": "عودة"
+        },
+        {
+          "en": "returned",
+          "pos": "adjective",
+          "ar": "عائد"
+        },
+        {
+          "en": "returnable",
+          "pos": "adjective",
+          "ar": "قابل للإرجاع"
+        }
+      ],
+      "example_en": "We return home at six.",
+      "example_ar": "نعود إلى البيت في الساعة السادسة.",
+      "tags": [
+        "travel",
+        "daily"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0374",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "review",
+      "root_ar": "يراجع",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "review",
+          "pos": "verb",
+          "ar": "يراجع"
+        },
+        {
+          "en": "review",
+          "pos": "noun",
+          "ar": "مراجعة"
+        },
+        {
+          "en": "reviewer",
+          "pos": "noun",
+          "ar": "مراجِع"
+        },
+        {
+          "en": "reviewed",
+          "pos": "adjective",
+          "ar": "مُراجَع"
+        }
+      ],
+      "example_en": "Review your notes before the test.",
+      "example_ar": "راجع ملاحظاتك قبل الاختبار.",
+      "tags": [
+        "education",
+        "work"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0375",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "reward",
+      "root_ar": "يكافئ",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "reward",
+          "pos": "verb",
+          "ar": "يكافئ"
+        },
+        {
+          "en": "reward",
+          "pos": "noun",
+          "ar": "مكافأة"
+        },
+        {
+          "en": "rewarded",
+          "pos": "adjective",
+          "ar": "مُكافَأ"
+        }
+      ],
+      "example_en": "Good work deserves a reward.",
+      "example_ar": "العمل الجيد يستحق مكافأة.",
+      "tags": [
+        "work",
+        "education"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0376",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "risk",
+      "root_ar": "يخاطر",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "risk",
+          "pos": "verb",
+          "ar": "يخاطر"
+        },
+        {
+          "en": "risk",
+          "pos": "noun",
+          "ar": "مخاطرة"
+        },
+        {
+          "en": "risky",
+          "pos": "adjective",
+          "ar": "محفوف بالمخاطر"
+        },
+        {
+          "en": "riskily",
+          "pos": "adverb",
+          "ar": "بمخاطرة"
+        }
+      ],
+      "example_en": "Do not risk your health.",
+      "example_ar": "لا تخاطر بصحتك.",
+      "tags": [
+        "safety",
+        "work"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0377",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "satisfy",
+      "root_ar": "يُرضي",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "satisfy",
+          "pos": "verb",
+          "ar": "يُرضي"
+        },
+        {
+          "en": "satisfaction",
+          "pos": "noun",
+          "ar": "رضا"
+        },
+        {
+          "en": "satisfied",
+          "pos": "adjective",
+          "ar": "راضٍ"
+        },
+        {
+          "en": "satisfying",
+          "pos": "adjective",
+          "ar": "مُرضٍ"
+        },
+        {
+          "en": "satisfactory",
+          "pos": "adjective",
+          "ar": "مقبول"
+        }
+      ],
+      "example_en": "This answer should satisfy the teacher.",
+      "example_ar": "يجب أن يُرضيَ هذا الجواب المعلم.",
+      "tags": [
+        "feelings",
+        "work"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0378",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "search",
+      "root_ar": "يبحث",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "search",
+          "pos": "verb",
+          "ar": "يبحث"
+        },
+        {
+          "en": "search",
+          "pos": "noun",
+          "ar": "بحث"
+        },
+        {
+          "en": "searcher",
+          "pos": "noun",
+          "ar": "باحث"
+        },
+        {
+          "en": "searchable",
+          "pos": "adjective",
+          "ar": "قابل للبحث"
+        }
+      ],
+      "example_en": "Search for the key in your bag.",
+      "example_ar": "ابحث عن المفتاح في حقيبتك.",
+      "tags": [
+        "daily",
+        "technology"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0379",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "select",
+      "root_ar": "يختار",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "select",
+          "pos": "verb",
+          "ar": "يختار"
+        },
+        {
+          "en": "selection",
+          "pos": "noun",
+          "ar": "اختيار"
+        },
+        {
+          "en": "selective",
+          "pos": "adjective",
+          "ar": "انتقائي"
+        },
+        {
+          "en": "selected",
+          "pos": "adjective",
+          "ar": "مختار"
+        }
+      ],
+      "example_en": "Select one answer only.",
+      "example_ar": "اختر إجابة واحدة فقط.",
+      "tags": [
+        "general",
+        "education"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0380",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "separate",
+      "root_ar": "يفصل",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "separate",
+          "pos": "verb",
+          "ar": "يفصل"
+        },
+        {
+          "en": "separation",
+          "pos": "noun",
+          "ar": "فصل"
+        },
+        {
+          "en": "separate",
+          "pos": "adjective",
+          "ar": "منفصل"
+        },
+        {
+          "en": "separately",
+          "pos": "adverb",
+          "ar": "بشكل منفصل"
+        },
+        {
+          "en": "separable",
+          "pos": "adjective",
+          "ar": "قابل للفصل"
+        }
+      ],
+      "example_en": "Separate the red cards from the blue ones.",
+      "example_ar": "افصل البطاقات الحمراء عن الزرقاء.",
+      "tags": [
+        "general"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0381",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "serve",
+      "root_ar": "يقدّم",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "serve",
+          "pos": "verb",
+          "ar": "يقدّم"
+        },
+        {
+          "en": "service",
+          "pos": "noun",
+          "ar": "خدمة"
+        },
+        {
+          "en": "servant",
+          "pos": "noun",
+          "ar": "خادم"
+        },
+        {
+          "en": "server",
+          "pos": "noun",
+          "ar": "نادل"
+        }
+      ],
+      "example_en": "They serve food at noon.",
+      "example_ar": "يقدّمون الطعام في الظهر.",
+      "tags": [
+        "food",
+        "work"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0382",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "settle",
+      "root_ar": "يستقرّ",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "settle",
+          "pos": "verb",
+          "ar": "يستقرّ"
+        },
+        {
+          "en": "settlement",
+          "pos": "noun",
+          "ar": "تسوية"
+        },
+        {
+          "en": "settled",
+          "pos": "adjective",
+          "ar": "مستقرّ"
+        }
+      ],
+      "example_en": "The dust will settle soon.",
+      "example_ar": "سيستقرّ الغبار بعد وقت قصير.",
+      "tags": [
+        "general",
+        "society"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0383",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "share",
+      "root_ar": "يشارك",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "share",
+          "pos": "verb",
+          "ar": "يشارك"
+        },
+        {
+          "en": "share",
+          "pos": "noun",
+          "ar": "حصة"
+        },
+        {
+          "en": "sharer",
+          "pos": "noun",
+          "ar": "مشارك"
+        },
+        {
+          "en": "shared",
+          "pos": "adjective",
+          "ar": "مشترك"
+        },
+        {
+          "en": "shareable",
+          "pos": "adjective",
+          "ar": "قابل للمشاركة"
+        }
+      ],
+      "example_en": "Share your ideas with the team.",
+      "example_ar": "شارك أفكارك مع الفريق.",
+      "tags": [
+        "society",
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0384",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "sign",
+      "root_ar": "يوقّع",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "sign",
+          "pos": "verb",
+          "ar": "يوقّع"
+        },
+        {
+          "en": "signature",
+          "pos": "noun",
+          "ar": "توقيع"
+        },
+        {
+          "en": "sign",
+          "pos": "noun",
+          "ar": "علامة"
+        },
+        {
+          "en": "signer",
+          "pos": "noun",
+          "ar": "موقِّع"
+        },
+        {
+          "en": "signed",
+          "pos": "adjective",
+          "ar": "موقَّع"
+        }
+      ],
+      "example_en": "Sign your name at the bottom.",
+      "example_ar": "وقّع اسمك في الأسفل.",
+      "tags": [
+        "work",
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0385",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "similar",
+      "root_ar": "مشابه",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "similar",
+          "pos": "adjective",
+          "ar": "مشابه"
+        },
+        {
+          "en": "similarity",
+          "pos": "noun",
+          "ar": "تشابه"
+        },
+        {
+          "en": "similarly",
+          "pos": "adverb",
+          "ar": "بالمثل"
+        },
+        {
+          "en": "dissimilar",
+          "pos": "adjective",
+          "ar": "غير مشابه"
+        }
+      ],
+      "example_en": "These two bags are similar.",
+      "example_ar": "هاتان الحقيبتان متشابهتان.",
+      "tags": [
+        "general"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0386",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "solve",
+      "root_ar": "يحلّ",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "solve",
+          "pos": "verb",
+          "ar": "يحلّ"
+        },
+        {
+          "en": "solution",
+          "pos": "noun",
+          "ar": "حلّ"
+        },
+        {
+          "en": "solvable",
+          "pos": "adjective",
+          "ar": "قابل للحلّ"
+        },
+        {
+          "en": "solver",
+          "pos": "noun",
+          "ar": "من يحلّ المشكلات"
+        },
+        {
+          "en": "unsolved",
+          "pos": "adjective",
+          "ar": "غير محلول"
+        }
+      ],
+      "example_en": "Can you solve this problem?",
+      "example_ar": "هل تستطيع حلّ هذه المشكلة؟",
+      "tags": [
+        "education",
+        "work"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0387",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "succeed",
+      "root_ar": "ينجح",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "succeed",
+          "pos": "verb",
+          "ar": "ينجح"
+        },
+        {
+          "en": "success",
+          "pos": "noun",
+          "ar": "نجاح"
+        },
+        {
+          "en": "successful",
+          "pos": "adjective",
+          "ar": "ناجح"
+        },
+        {
+          "en": "successfully",
+          "pos": "adverb",
+          "ar": "بنجاح"
+        }
+      ],
+      "example_en": "She worked hard and succeeded.",
+      "example_ar": "عملت بجدّ ونجحت.",
+      "tags": [
+        "work",
+        "education"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0388",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "suffer",
+      "root_ar": "يعاني",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "suffer",
+          "pos": "verb",
+          "ar": "يعاني"
+        },
+        {
+          "en": "sufferer",
+          "pos": "noun",
+          "ar": "معانٍ"
+        },
+        {
+          "en": "insufferable",
+          "pos": "adjective",
+          "ar": "لا يُطاق"
+        }
+      ],
+      "example_en": "Plants suffer without water.",
+      "example_ar": "تعاني النباتات من دون الماء.",
+      "tags": [
+        "health",
+        "feelings"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0389",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "suit",
+      "root_ar": "يناسب",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "suit",
+          "pos": "verb",
+          "ar": "يناسب"
+        },
+        {
+          "en": "suit",
+          "pos": "noun",
+          "ar": "بدلة"
+        },
+        {
+          "en": "suitable",
+          "pos": "adjective",
+          "ar": "مناسب"
+        },
+        {
+          "en": "suitability",
+          "pos": "noun",
+          "ar": "ملاءمة"
+        },
+        {
+          "en": "unsuitable",
+          "pos": "adjective",
+          "ar": "غير مناسب"
+        }
+      ],
+      "example_en": "This color suits you.",
+      "example_ar": "هذا اللون يناسبك.",
+      "tags": [
+        "daily"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0390",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "supply",
+      "root_ar": "يوفّر",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "supply",
+          "pos": "verb",
+          "ar": "يوفّر"
+        },
+        {
+          "en": "supply",
+          "pos": "noun",
+          "ar": "إمداد"
+        },
+        {
+          "en": "supplier",
+          "pos": "noun",
+          "ar": "مورّد"
+        },
+        {
+          "en": "supplied",
+          "pos": "adjective",
+          "ar": "مُزوَّد"
+        }
+      ],
+      "example_en": "The shop supplies fresh bread.",
+      "example_ar": "يوفّر المتجر الخبز الطازج.",
+      "tags": [
+        "work",
+        "daily"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0391",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "suppose",
+      "root_ar": "يفترض",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "suppose",
+          "pos": "verb",
+          "ar": "يفترض"
+        },
+        {
+          "en": "supposition",
+          "pos": "noun",
+          "ar": "افتراض"
+        },
+        {
+          "en": "supposed",
+          "pos": "adjective",
+          "ar": "مفترض"
+        },
+        {
+          "en": "supposedly",
+          "pos": "adverb",
+          "ar": "كما يُفترض"
+        }
+      ],
+      "example_en": "I suppose the train is late.",
+      "example_ar": "أفترض أن القطار متأخر.",
+      "tags": [
+        "mind",
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0392",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "surprise",
+      "root_ar": "يفاجئ",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "surprise",
+          "pos": "verb",
+          "ar": "يفاجئ"
+        },
+        {
+          "en": "surprise",
+          "pos": "noun",
+          "ar": "مفاجأة"
+        },
+        {
+          "en": "surprised",
+          "pos": "adjective",
+          "ar": "متفاجئ"
+        },
+        {
+          "en": "surprising",
+          "pos": "adjective",
+          "ar": "مفاجئ"
+        },
+        {
+          "en": "surprisingly",
+          "pos": "adverb",
+          "ar": "بشكل مفاجئ"
+        }
+      ],
+      "example_en": "Her visit surprised us.",
+      "example_ar": "فاجأتنا زيارتها.",
+      "tags": [
+        "feelings"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0393",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "survive",
+      "root_ar": "ينجو",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "survive",
+          "pos": "verb",
+          "ar": "ينجو"
+        },
+        {
+          "en": "survival",
+          "pos": "noun",
+          "ar": "نجاة"
+        },
+        {
+          "en": "survivor",
+          "pos": "noun",
+          "ar": "ناجٍ"
+        },
+        {
+          "en": "survivable",
+          "pos": "adjective",
+          "ar": "يمكن النجاة منه"
+        }
+      ],
+      "example_en": "Few plants survive in dry land.",
+      "example_ar": "تنجو نباتات قليلة في الأرض الجافة.",
+      "tags": [
+        "safety",
+        "nature"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0394",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "treat",
+      "root_ar": "يعالج",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "treat",
+          "pos": "verb",
+          "ar": "يعالج"
+        },
+        {
+          "en": "treatment",
+          "pos": "noun",
+          "ar": "علاج"
+        },
+        {
+          "en": "treatable",
+          "pos": "adjective",
+          "ar": "قابل للعلاج"
+        },
+        {
+          "en": "treated",
+          "pos": "adjective",
+          "ar": "معالَج"
+        }
+      ],
+      "example_en": "The doctor treated the patient kindly.",
+      "example_ar": "عالج الطبيب المريض بلطف.",
+      "tags": [
+        "health",
+        "society"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0395",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "understand",
+      "root_ar": "يفهم",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "understand",
+          "pos": "verb",
+          "ar": "يفهم"
+        },
+        {
+          "en": "understanding",
+          "pos": "noun",
+          "ar": "فهم"
+        },
+        {
+          "en": "understandable",
+          "pos": "adjective",
+          "ar": "يمكن فهمه"
+        },
+        {
+          "en": "misunderstood",
+          "pos": "adjective",
+          "ar": "أُسيء فهمه"
+        },
+        {
+          "en": "understandably",
+          "pos": "adverb",
+          "ar": "بشكل مفهوم"
+        }
+      ],
+      "example_en": "I understand the question now.",
+      "example_ar": "أفهم السؤال الآن.",
+      "tags": [
+        "education",
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0396",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "wonder",
+      "root_ar": "يتساءل",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "wonder",
+          "pos": "verb",
+          "ar": "يتساءل"
+        },
+        {
+          "en": "wonder",
+          "pos": "noun",
+          "ar": "دهشة"
+        },
+        {
+          "en": "wonderful",
+          "pos": "adjective",
+          "ar": "رائع"
+        },
+        {
+          "en": "wonderfully",
+          "pos": "adverb",
+          "ar": "بشكل رائع"
+        }
+      ],
+      "example_en": "I wonder why the shop is closed.",
+      "example_ar": "أتساءل لماذا المتجر مغلق.",
+      "tags": [
+        "mind",
+        "feelings"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0397",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "worry",
+      "root_ar": "يقلق",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "worry",
+          "pos": "verb",
+          "ar": "يقلق"
+        },
+        {
+          "en": "worry",
+          "pos": "noun",
+          "ar": "قلق"
+        },
+        {
+          "en": "worried",
+          "pos": "adjective",
+          "ar": "قلق"
+        },
+        {
+          "en": "worrier",
+          "pos": "noun",
+          "ar": "كثير القلق"
+        }
+      ],
+      "example_en": "Do not worry about the test.",
+      "example_ar": "لا تقلق بشأن الاختبار.",
+      "tags": [
+        "feelings",
+        "health"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0398",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "accept",
+      "root_ar": "يقبل",
+      "level": "A2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "accept",
+          "pos": "verb",
+          "ar": "يقبل"
+        },
+        {
+          "en": "acceptance",
+          "pos": "noun",
+          "ar": "قبول"
+        },
+        {
+          "en": "acceptable",
+          "pos": "adjective",
+          "ar": "مقبول"
+        },
+        {
+          "en": "accepted",
+          "pos": "adjective",
+          "ar": "معتمَد"
+        },
+        {
+          "en": "unacceptable",
+          "pos": "adjective",
+          "ar": "غير مقبول"
+        }
+      ],
+      "example_en": "They accepted our invitation.",
+      "example_ar": "قبلوا دعوتنا.",
+      "tags": [
+        "society",
+        "communication"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0399",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "admire",
+      "root_ar": "يُعجب بـ",
+      "level": "B1",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "admire",
+          "pos": "verb",
+          "ar": "يُعجب بـ"
+        },
+        {
+          "en": "admiration",
+          "pos": "noun",
+          "ar": "إعجاب"
+        },
+        {
+          "en": "admirer",
+          "pos": "noun",
+          "ar": "معجب"
+        },
+        {
+          "en": "admirable",
+          "pos": "adjective",
+          "ar": "جدير بالإعجاب"
+        },
+        {
+          "en": "admiringly",
+          "pos": "adverb",
+          "ar": "بإعجاب"
+        }
+      ],
+      "example_en": "I admire her patience.",
+      "example_ar": "أُعجب بصبرها.",
+      "tags": [
+        "feelings",
+        "society"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "WF0400",
+      "section": "word_families",
+      "lang_pair": "ar-en",
+      "root_en": "admit",
+      "root_ar": "يعترف",
+      "level": "B2",
+      "register": "neutral",
+      "members": [
+        {
+          "en": "admit",
+          "pos": "verb",
+          "ar": "يعترف"
+        },
+        {
+          "en": "admission",
+          "pos": "noun",
+          "ar": "اعتراف"
+        },
+        {
+          "en": "admittedly",
+          "pos": "adverb",
+          "ar": "من المسلّم به"
+        },
+        {
+          "en": "admissible",
+          "pos": "adjective",
+          "ar": "مقبول"
+        }
+      ],
+      "example_en": "He admitted his mistake.",
+      "example_ar": "اعترف بخطئه.",
+      "tags": [
+        "communication",
+        "society"
+      ],
+      "vocabulary_links": [],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    }
+  ]
+}
