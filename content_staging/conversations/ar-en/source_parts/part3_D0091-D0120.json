@@ -1,0 +1,2444 @@
+[
+  {
+    "follow_up_questions": [
+      {
+        "ar": "متى تشحن هاتفك عادة؟",
+        "en": "When do you usually charge your phone?"
+      },
+      {
+        "ar": "ماذا تفعل عندما تضعف البطارية خارج البيت؟",
+        "en": "What do you do when your battery runs low outside the house?"
+      }
+    ],
+    "id": "D0091",
+    "level": "A1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "في غرفة المعيشة في المساء",
+    "setting_en": "In the living room in the evening",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "صديق",
+        "role_en": "friend"
+      },
+      {
+        "id": "B",
+        "role_ar": "صديقة",
+        "role_en": "friend"
+      }
+    ],
+    "title_ar": "شحن بطارية الهاتف",
+    "title_en": "Charging a Phone Battery",
+    "topic_tags": [
+      "technology",
+      "phone",
+      "battery"
+    ],
+    "turns": [
+      {
+        "ar": "بطارية هاتفي ضعيفة جداً اليوم، هل عندك شاحن إضافي؟",
+        "en": "My phone battery is very low today. Do you have a spare charger?",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "نعم، الشاحن على الطاولة قرب النافذة، خذه.",
+        "en": "Yes, the charger is on the table by the window. Go ahead and use it.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "شكراً، هل يعمل مع هاتفي؟",
+        "en": "Thanks. Will it work with my phone?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "أظن ذلك، جرّب وصله وانتظر قليلاً.",
+        "en": "I think so. Plug it in and wait a moment.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "بدأ الشحن، لكنه بطيء لأنني أستخدم الهاتف الآن.",
+        "en": "It is charging, but slowly because I am using the phone.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "اتركه نصف ساعة وستتحسن البطارية كثيراً.",
+        "en": "Leave it for half an hour and the battery will be much better.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "هل تحدّث تطبيقاتك تلقائياً؟",
+        "en": "Do you update your apps automatically?"
+      },
+      {
+        "ar": "ما التطبيق الذي تستخدمه أكثر من غيره؟",
+        "en": "Which app do you use more than any other?"
+      }
+    ],
+    "id": "D0092",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "في مكتب صغير",
+    "setting_en": "In a small office",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "موظف",
+        "role_en": "employee"
+      },
+      {
+        "id": "B",
+        "role_ar": "زميلة عمل",
+        "role_en": "colleague"
+      }
+    ],
+    "title_ar": "تحديث تطبيقات الهاتف",
+    "title_en": "Updating Phone Apps",
+    "topic_tags": [
+      "technology",
+      "apps",
+      "phone"
+    ],
+    "turns": [
+      {
+        "ar": "ظهرت لي رسالة تطلب تحديث تطبيق الخرائط، هل أحدّثه الآن؟",
+        "en": "I got a message asking me to update the maps app. Should I do it now?",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "الأفضل أن تنتظر حتى تتصل بالشبكة المنزلية حتى لا تستهلك بيانات كثيرة.",
+        "en": "Better wait until you are on home wifi so you do not use too much data.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "فكرة جيدة، لكن التطبيق يتوقف أحياناً عند فتحه.",
+        "en": "Good point, though the app sometimes closes when I open it.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "التحديث قد يصلح هذا الخلل، واقرأ وصف التحديث قبل تثبيته.",
+        "en": "The update may fix that problem. Read the update notes before installing it.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "سأفعّل التحديث التلقائي في الليل أيضاً.",
+        "en": "I will turn on automatic updates at night as well.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "هذا مريح، لكن راجع الأذونات بعد كل تحديث كبير.",
+        "en": "That is convenient, but check the permissions after every big update.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "أين تضع جهاز الشبكة في بيتك؟",
+        "en": "Where do you keep your router at home?"
+      },
+      {
+        "ar": "هل تعمل من البيت أحياناً؟",
+        "en": "Do you sometimes work from home?"
+      }
+    ],
+    "id": "D0093",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "informal",
+    "setting_ar": "في شقة جديدة",
+    "setting_en": "In a new apartment",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "ساكن جديد",
+        "role_en": "new tenant"
+      },
+      {
+        "id": "B",
+        "role_ar": "جار",
+        "role_en": "neighbor"
+      }
+    ],
+    "title_ar": "مكان جهاز الشبكة المنزلية",
+    "title_en": "Placing the Home Router",
+    "topic_tags": [
+      "technology",
+      "home",
+      "internet"
+    ],
+    "turns": [
+      {
+        "ar": "الإشارة ضعيفة في غرفة النوم، أين أضع جهاز الشبكة؟",
+        "en": "The signal is weak in the bedroom. Where should I put the router?",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "ضعه في وسط الشقة وعلى رف مرتفع، لا تخفِه داخل خزانة.",
+        "en": "Put it in the middle of the apartment on a high shelf, not hidden in a cupboard.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "هو الآن قرب التلفاز في الزاوية.",
+        "en": "Right now it is next to the television in the corner.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "هذا مكان سيئ، الجدران الكثيرة تضعف الإشارة.",
+        "en": "That is a bad spot. Lots of walls weaken the signal.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "سأنقله إلى الممر وأجرّب الاتصال من كل غرفة.",
+        "en": "I will move it to the hallway and test the connection in every room.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "إذا بقيت المشكلة، فكّر في جهاز تقوية صغير.",
+        "en": "If the problem stays, consider a small signal booster.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "هل تعيد تدوير البلاستيك في بيتك؟",
+        "en": "Do you recycle plastic at home?"
+      },
+      {
+        "ar": "ما الأشياء التي يمكن إعادة تدويرها أيضاً؟",
+        "en": "What other things can be recycled?"
+      }
+    ],
+    "id": "D0094",
+    "level": "A1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "في مطبخ البيت",
+    "setting_en": "In a home kitchen",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "أخ",
+        "role_en": "brother"
+      },
+      {
+        "id": "B",
+        "role_ar": "أخت",
+        "role_en": "sister"
+      }
+    ],
+    "title_ar": "إعادة تدوير القوارير البلاستيكية",
+    "title_en": "Recycling Plastic Bottles",
+    "topic_tags": [
+      "environment",
+      "recycling",
+      "home"
+    ],
+    "turns": [
+      {
+        "ar": "هل أضع هذه القارورة البلاستيكية في سلة المهملات؟",
+        "en": "Should I put this plastic bottle in the trash?",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "لا، اغسلها وضعها في الصندوق الأزرق لإعادة التدوير.",
+        "en": "No, rinse it and put it in the blue recycling box.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "وهل أترك الغطاء عليها؟",
+        "en": "Should I leave the cap on it?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "في حينا نضع الأغطية في علبة صغيرة منفصلة.",
+        "en": "In our neighborhood we put the caps in a separate small container.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "سأضغط القارورة حتى تأخذ مكاناً أقل.",
+        "en": "I will squash the bottle so it takes up less space.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "ممتاز، وغداً نأخذ الصندوق إلى نقطة التجميع القريبة.",
+        "en": "Great. Tomorrow we will take the box to the nearby collection point.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "ما النبات الذي تريد زراعته؟",
+        "en": "What plant would you like to grow?"
+      },
+      {
+        "ar": "هل عندك شرفة أو حديقة؟",
+        "en": "Do you have a balcony or a garden?"
+      }
+    ],
+    "id": "D0095",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "informal",
+    "setting_ar": "على شرفة مشمسة",
+    "setting_en": "On a sunny balcony",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "هاوية بستنة",
+        "role_en": "gardening enthusiast"
+      },
+      {
+        "id": "B",
+        "role_ar": "صديق",
+        "role_en": "friend"
+      }
+    ],
+    "title_ar": "زراعة الأعشاب على الشرفة",
+    "title_en": "Growing Herbs on the Balcony",
+    "topic_tags": [
+      "gardening",
+      "herbs",
+      "balcony"
+    ],
+    "turns": [
+      {
+        "ar": "زرعت النعناع والبقدونس في أصص صغيرة هذا الأسبوع.",
+        "en": "I planted mint and parsley in small pots this week.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "جميل، هل تصل الشمس إلى الشرفة في الصباح؟",
+        "en": "Nice. Does the balcony get sun in the morning?",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "نعم، لكن النعناع يحتاج إلى ماء أكثر من البقدونس.",
+        "en": "Yes, but mint needs more water than parsley.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "ضع النعناع في أصيص وحده لأنه ينتشر سريعاً.",
+        "en": "Keep the mint in its own pot because it spreads quickly.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "سأقص الأوراق الكبيرة للسلطة وأترك الصغيرة تنمو.",
+        "en": "I will cut the big leaves for salad and let the small ones grow.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "رائحة الأعشاب الطازجة تجعل الشرفة أجمل كثيراً.",
+        "en": "Fresh herbs make the balcony smell wonderful.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "كيف توفر الماء في بيتك؟",
+        "en": "How do you save water at home?"
+      },
+      {
+        "ar": "ما أصعب نبات اعتنيت به؟",
+        "en": "What is the hardest plant you have cared for?"
+      }
+    ],
+    "id": "D0096",
+    "level": "B1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "في حديقة بيت ريفي",
+    "setting_en": "In a country house garden",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "صاحب البيت",
+        "role_en": "homeowner"
+      },
+      {
+        "id": "B",
+        "role_ar": "بستاني",
+        "role_en": "gardener"
+      }
+    ],
+    "title_ar": "سقي الحديقة في الصيف",
+    "title_en": "Watering the Garden in Summer",
+    "topic_tags": [
+      "gardening",
+      "water",
+      "summer"
+    ],
+    "turns": [
+      {
+        "ar": "النباتات تذبل بسرعة في هذا الحر، هل أسقيها ظهراً؟",
+        "en": "The plants wilt quickly in this heat. Should I water them at noon?",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "لا، اسقِها في الصباح الباكر حتى يصل الماء إلى الجذور قبل اشتداد الشمس.",
+        "en": "No, water early in the morning so the water reaches the roots before the sun gets strong.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل يكفي السقي الخفيف كل يوم؟",
+        "en": "Is light watering every day enough?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "الأفضل سقي عميق مرتين في الأسبوع مع غطاء من أوراق جافة حول النباتات.",
+        "en": "Deep watering twice a week is better, with dry leaves around the plants as mulch.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "سأجمع ماء المطر في برميل كبير أيضاً.",
+        "en": "I will collect rainwater in a big barrel too.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "هذا يوفر الماء، لكن غطِّ البرميل حتى لا يتكاثر البعوض.",
+        "en": "That saves water, but cover the barrel so mosquitoes do not breed in it.",
+        "n": 6,
+        "speaker": "B"
+      },
+      {
+        "ar": "سأبدأ غداً قبل شروق الشمس.",
+        "en": "I will start tomorrow before sunrise.",
+        "n": 7,
+        "speaker": "A"
+      },
+      {
+        "ar": "وراقب التربة بيدك، فهي تخبرك بحاجتها أكثر من الجدول الثابت.",
+        "en": "And check the soil with your hand; it tells you more than a fixed schedule.",
+        "n": 8,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "متى تحب المشي أكثر؟",
+        "en": "When do you like walking most?"
+      },
+      {
+        "ar": "هل تمشي وحدك أم مع صديق؟",
+        "en": "Do you walk alone or with a friend?"
+      }
+    ],
+    "id": "D0097",
+    "level": "A1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "informal",
+    "setting_ar": "عند مدخل حديقة عامة",
+    "setting_en": "At the entrance of a public park",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "صديق",
+        "role_en": "friend"
+      },
+      {
+        "id": "B",
+        "role_ar": "صديق",
+        "role_en": "friend"
+      }
+    ],
+    "title_ar": "مشي الصباح في الحديقة العامة",
+    "title_en": "A Morning Walk in the Park",
+    "topic_tags": [
+      "sport",
+      "walking",
+      "park"
+    ],
+    "turns": [
+      {
+        "ar": "هل تمشي معي حول الحديقة هذا الصباح؟",
+        "en": "Will you walk around the park with me this morning?",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "بكل سرور، لكن نمشِ ببطء في البداية.",
+        "en": "Gladly, but let us start slowly.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "اتفقنا، وبعد عشر دقائق نسرع قليلاً.",
+        "en": "Agreed. After ten minutes we can speed up a little.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "أحضرت قارورة ماء، هل تريد أن تشرب؟",
+        "en": "I brought a bottle of water. Do you want a drink?",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "سأشرب بعد الدورة الأولى، والهواء اليوم نظيف ومنعش.",
+        "en": "I will drink after the first lap. The air feels clean and fresh today.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "المشي اليومي يجعل نومي أفضل بكثير.",
+        "en": "Daily walking makes me sleep much better.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "هل تجيد السباحة؟",
+        "en": "Can you swim well?"
+      },
+      {
+        "ar": "ما الرياضة التي تريد تعلمها؟",
+        "en": "What sport would you like to learn?"
+      }
+    ],
+    "id": "D0098",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "formal",
+    "setting_ar": "في مكتب استقبال مسبح عام",
+    "setting_en": "At the reception desk of a public pool",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "زائر",
+        "role_en": "visitor"
+      },
+      {
+        "id": "B",
+        "role_ar": "موظفة استقبال",
+        "role_en": "receptionist"
+      }
+    ],
+    "title_ar": "دروس السباحة للمبتدئين",
+    "title_en": "Swimming Lessons for Beginners",
+    "topic_tags": [
+      "sport",
+      "swimming",
+      "lessons"
+    ],
+    "turns": [
+      {
+        "ar": "أود الاستفسار عن دروس السباحة للمبتدئين من الكبار.",
+        "en": "I would like to ask about swimming lessons for adult beginners.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "تقام الدروس مساء الاثنين والأربعاء في المسبح الصغير.",
+        "en": "Lessons are held on Monday and Wednesday evenings in the small pool.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل أحتاج إلى إحضار أدوات خاصة؟",
+        "en": "Do I need to bring any special equipment?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "يكفي لباس السباحة وقبعة ومنشفة، ونوفر ألواح التدريب.",
+        "en": "A swimsuit, cap, and towel are enough. We provide training boards.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "كم عدد المتدربين في المجموعة الواحدة؟",
+        "en": "How many learners are there in each group?",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "ثمانية على الأكثر حتى يتابع المدرب كل شخص جيداً.",
+        "en": "Eight at most, so the coach can follow each person closely.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "هل تلعب في فريق رياضي؟",
+        "en": "Do you play on a sports team?"
+      },
+      {
+        "ar": "ما المهارة التي تتدرب عليها الآن؟",
+        "en": "What skill are you practicing now?"
+      }
+    ],
+    "id": "D0099",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "informal",
+    "setting_ar": "في ملعب الحي بعد التدريب",
+    "setting_en": "At the neighborhood field after training",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "لاعب",
+        "role_en": "player"
+      },
+      {
+        "id": "B",
+        "role_ar": "مدرب",
+        "role_en": "coach"
+      }
+    ],
+    "title_ar": "تدريب فريق كرة القدم",
+    "title_en": "Football Team Training",
+    "topic_tags": [
+      "sport",
+      "football",
+      "team"
+    ],
+    "turns": [
+      {
+        "ar": "تمريراتي اليوم لم تكن دقيقة، كيف أحسّنها؟",
+        "en": "My passes were not accurate today. How can I improve them?",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "انظر إلى زميلك قبل التمرير، ولا تتسرع تحت الضغط.",
+        "en": "Look at your teammate before passing, and do not rush under pressure.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل أتدرب وحدي على الحائط في البيت؟",
+        "en": "Should I practice against a wall at home on my own?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "نعم، عشر دقائق يومياً بكل قدم تصنع فرقاً واضحاً.",
+        "en": "Yes, ten minutes a day with each foot makes a clear difference.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "سأصل قبل التدريب القادم لأتدرب مع سامر.",
+        "en": "I will arrive before the next session to practice with Samer.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "ممتاز، وذكّره أن يتحرك لفتح مساحة لزملائه.",
+        "en": "Great, and remind him to move to open space for his teammates.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "كيف تذهب إلى عملك أو مدرستك؟",
+        "en": "How do you get to work or school?"
+      },
+      {
+        "ar": "هل مدينتك مناسبة لركوب الدراجة؟",
+        "en": "Is your city good for cycling?"
+      }
+    ],
+    "id": "D0100",
+    "level": "B1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "في مقهى قرب المكتب",
+    "setting_en": "In a cafe near the office",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "موظفة",
+        "role_en": "employee"
+      },
+      {
+        "id": "B",
+        "role_ar": "زميل عمل",
+        "role_en": "colleague"
+      }
+    ],
+    "title_ar": "الذهاب إلى العمل بالدراجة",
+    "title_en": "Cycling to Work",
+    "topic_tags": [
+      "sport",
+      "cycling",
+      "planning"
+    ],
+    "turns": [
+      {
+        "ar": "أفكر في الذهاب إلى العمل بالدراجة مرتين في الأسبوع.",
+        "en": "I am thinking of cycling to work twice a week.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "الطريق على ضفة النهر هادئ وفيه مسار خاص بالدراجات.",
+        "en": "The riverside route is quiet and has a dedicated cycle path.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "كم تستغرق الرحلة من بيتك تقريباً؟",
+        "en": "Roughly how long does the ride take from your house?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "نحو نصف ساعة، وأصل أنشط مما لو ركبت الحافلة.",
+        "en": "About half an hour, and I arrive feeling more awake than on the bus.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "أحتاج إلى خوذة وقفل قوي وحقيبة مقاومة للمطر.",
+        "en": "I need a helmet, a strong lock, and a waterproof bag.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "جرّبي الطريق يوم السبت أولاً من دون ضغط الوقت.",
+        "en": "Try the route on Saturday first, without any time pressure.",
+        "n": 6,
+        "speaker": "B"
+      },
+      {
+        "ar": "سأفعل ذلك، وسأحمل ملابس العمل في الحقيبة.",
+        "en": "I will, and I will carry my work clothes in the bag.",
+        "n": 7,
+        "speaker": "A"
+      },
+      {
+        "ar": "هناك مكان آمن لربط الدراجات خلف مبنى المكتب.",
+        "en": "There is a secure place to lock bikes behind the office building.",
+        "n": 8,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "ما آخر كتاب قرأته؟",
+        "en": "What was the last book you read?"
+      },
+      {
+        "ar": "هل تفضل الكتب الورقية أم الإلكترونية؟",
+        "en": "Do you prefer paper books or e-books?"
+      }
+    ],
+    "id": "D0101",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "داخل مكتبة عامة",
+    "setting_en": "Inside a public library",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "قارئ",
+        "role_en": "reader"
+      },
+      {
+        "id": "B",
+        "role_ar": "أمينة مكتبة",
+        "role_en": "librarian"
+      }
+    ],
+    "title_ar": "اختيار رواية من المكتبة",
+    "title_en": "Choosing a Novel at the Library",
+    "topic_tags": [
+      "reading",
+      "library",
+      "books"
+    ],
+    "turns": [
+      {
+        "ar": "أبحث عن رواية قصيرة ومشوقة لعطلة نهاية الأسبوع.",
+        "en": "I am looking for a short, gripping novel for the weekend.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "هل تفضل القصص الواقعية أم الخيال العلمي؟",
+        "en": "Do you prefer realistic stories or science fiction?",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "الواقعية، خاصة قصص السفر والمدن الصغيرة.",
+        "en": "Realistic ones, especially stories about travel and small towns.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "هذه الرواية عن رسام يسافر بالقطار عبر الجبال، صفحاتها قليلة.",
+        "en": "This novel is about a painter traveling by train through the mountains, and it is not long.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "تبدو مناسبة جداً، كم مدة الإعارة؟",
+        "en": "That sounds perfect. How long can I borrow it for?",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "ثلاثة أسابيع، ويمكنك التجديد من حسابك على الموقع.",
+        "en": "Three weeks, and you can renew it from your account on the website.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "هل تحب الرسم؟ وماذا ترسم عادة؟",
+        "en": "Do you like drawing? What do you usually draw?"
+      },
+      {
+        "ar": "ما لونك المفضل في الطبيعة؟",
+        "en": "What is your favorite color in nature?"
+      }
+    ],
+    "id": "D0102",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "informal",
+    "setting_ar": "على تلة تطل على وادٍ أخضر",
+    "setting_en": "On a hill overlooking a green valley",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "رسامة هاوية",
+        "role_en": "amateur artist"
+      },
+      {
+        "id": "B",
+        "role_ar": "صديق",
+        "role_en": "friend"
+      }
+    ],
+    "title_ar": "رسم منظر طبيعي",
+    "title_en": "Sketching a Landscape",
+    "topic_tags": [
+      "drawing",
+      "art",
+      "nature"
+    ],
+    "turns": [
+      {
+        "ar": "سأرسم الوادي من هنا، الضوء على الأشجار جميل جداً.",
+        "en": "I will sketch the valley from here. The light on the trees is beautiful.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "هل تبدئين بالتفاصيل الصغيرة أولاً؟",
+        "en": "Do you start with the small details first?",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "لا، أرسم الخطوط الكبيرة للتلال والنهر، ثم أضيف الظلال.",
+        "en": "No, I draw the big shapes of the hills and river, then add the shadows.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "أقلامك الملونة مرتبة بعناية في العلبة.",
+        "en": "Your colored pencils are arranged so neatly in the box.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "أستخدم الأخضر الفاتح للعشب والأزرق الباهت للجبال البعيدة.",
+        "en": "I use light green for the grass and pale blue for the distant mountains.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "سأجلس قربك وأقرأ حتى تنهي اللوحة.",
+        "en": "I will sit nearby and read until you finish the picture.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "ما حساؤك المفضل؟",
+        "en": "What is your favorite soup?"
+      },
+      {
+        "ar": "من يطبخ في بيتك عادة؟",
+        "en": "Who usually cooks in your house?"
+      }
+    ],
+    "id": "D0103",
+    "level": "A1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "informal",
+    "setting_ar": "في مطبخ عائلي",
+    "setting_en": "In a family kitchen",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "أم",
+        "role_en": "mother"
+      },
+      {
+        "id": "B",
+        "role_ar": "ابن",
+        "role_en": "son"
+      }
+    ],
+    "title_ar": "طبخ حساء الخضار",
+    "title_en": "Cooking Vegetable Soup",
+    "topic_tags": [
+      "cooking",
+      "soup",
+      "vegetables"
+    ],
+    "turns": [
+      {
+        "ar": "ساعدني في تقطيع الجزر والبطاطس لحساء اليوم.",
+        "en": "Help me chop the carrots and potatoes for today's soup.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "هل أقطعها قطعاً صغيرة متساوية؟",
+        "en": "Should I cut them into small, even pieces?",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "نعم، حتى تنضج كلها في الوقت نفسه.",
+        "en": "Yes, so everything cooks at the same time.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "أضفت الكرفس والبصل إلى القدر مع قليل من الزيت.",
+        "en": "I added the celery and onion to the pot with a little oil.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "الآن اسكب الماء الساخن واترك الحساء يغلي بهدوء.",
+        "en": "Now pour in the hot water and let the soup simmer gently.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "رائحته طيبة، سأجهز الخبز والليمون على الطاولة.",
+        "en": "It smells good. I will put bread and lemon on the table.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "هل خبزت الخبز في البيت من قبل؟",
+        "en": "Have you ever baked bread at home?"
+      },
+      {
+        "ar": "ماذا تحب أن تأكل مع الخبز الطازج؟",
+        "en": "What do you like to eat with fresh bread?"
+      }
+    ],
+    "id": "D0104",
+    "level": "B1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "في مطبخ مشرق صباح السبت",
+    "setting_en": "In a bright kitchen on Saturday morning",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "خباز هاوٍ",
+        "role_en": "home baker"
+      },
+      {
+        "id": "B",
+        "role_ar": "جارة",
+        "role_en": "neighbor"
+      }
+    ],
+    "title_ar": "خبز الخبز في البيت",
+    "title_en": "Baking Bread at Home",
+    "topic_tags": [
+      "cooking",
+      "baking",
+      "bread"
+    ],
+    "turns": [
+      {
+        "ar": "العجينة لم ترتفع كما توقعت، ربما الماء كان بارداً.",
+        "en": "The dough did not rise as I expected. Maybe the water was too cold.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "استخدم ماء دافئاً لا ساخناً، وضع العجينة قرب نافذة مشمسة.",
+        "en": "Use warm water, not hot, and put the dough near a sunny window.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل أعجنها مرة أخرى قبل تشكيل الرغيف؟",
+        "en": "Should I knead it again before shaping the loaf?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "اعجنها بلطف دقيقة واحدة، ثم اتركها ترتاح ربع ساعة.",
+        "en": "Knead it gently for a minute, then let it rest for fifteen minutes.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "سأرش قليلاً من الدقيق على السطح حتى لا تلتصق.",
+        "en": "I will dust the surface with a little flour so it does not stick.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "واصنع شقاً صغيراً في الأعلى قبل إدخالها الفرن.",
+        "en": "And make a small cut on top before putting it in the oven.",
+        "n": 6,
+        "speaker": "B"
+      },
+      {
+        "ar": "رائحة الخبز الطازج ستملأ البيت كله.",
+        "en": "The smell of fresh bread will fill the whole house.",
+        "n": 7,
+        "speaker": "A"
+      },
+      {
+        "ar": "اتركه يبرد قليلاً قبل تقطيعه حتى يبقى طرياً من الداخل.",
+        "en": "Let it cool a little before slicing so the inside stays soft.",
+        "n": 8,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "هل تكتب قائمة قبل التسوق؟",
+        "en": "Do you write a list before shopping?"
+      },
+      {
+        "ar": "ما الفاكهة التي تشتريها غالباً؟",
+        "en": "Which fruit do you buy most often?"
+      }
+    ],
+    "id": "D0105",
+    "level": "A1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "حول طاولة المطبخ",
+    "setting_en": "Around the kitchen table",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "زوجة",
+        "role_en": "wife"
+      },
+      {
+        "id": "B",
+        "role_ar": "زوج",
+        "role_en": "husband"
+      }
+    ],
+    "title_ar": "قائمة التسوق الأسبوعية",
+    "title_en": "The Weekly Shopping List",
+    "topic_tags": [
+      "planning",
+      "shopping",
+      "food"
+    ],
+    "turns": [
+      {
+        "ar": "لنخطط لقائمة التسوق قبل الذهاب إلى السوق غداً.",
+        "en": "Let us plan the shopping list before going to the market tomorrow.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "عندنا أرز وعدس، لكن الزيت والسكر قربا ينتهيان.",
+        "en": "We have rice and lentils, but the oil and sugar are nearly finished.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "اكتب الخضار أيضاً: طماطم وخيار وبصل وبطاطس.",
+        "en": "Write down vegetables too: tomatoes, cucumbers, onions, and potatoes.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "هل نشتري فواكه الموسم أم التفاح فقط؟",
+        "en": "Shall we buy seasonal fruit or just apples?",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "البرتقال رخيص الآن وطعمه حلو جداً.",
+        "en": "Oranges are cheap now and very sweet.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "سأرتب القائمة حسب أقسام السوق حتى لا ننسى شيئاً.",
+        "en": "I will organize the list by market sections so we forget nothing.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "متى تدرس أفضل: في الصباح أم في المساء؟",
+        "en": "When do you study best, in the morning or evening?"
+      },
+      {
+        "ar": "كيف تراجع دروسك قبل الامتحان؟",
+        "en": "How do you review before an exam?"
+      }
+    ],
+    "id": "D0106",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "في غرفة دراسة طالبة",
+    "setting_en": "In a student's study room",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "طالبة",
+        "role_en": "student"
+      },
+      {
+        "id": "B",
+        "role_ar": "معلمة",
+        "role_en": "teacher"
+      }
+    ],
+    "title_ar": "تنظيم جدول الدراسة",
+    "title_en": "Organizing a Study Schedule",
+    "topic_tags": [
+      "planning",
+      "study",
+      "school"
+    ],
+    "turns": [
+      {
+        "ar": "أدرس ساعات طويلة لكنني أنسى ما قرأته سريعاً.",
+        "en": "I study for long hours but quickly forget what I read.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "قسّمي الدراسة إلى جلسات قصيرة مع استراحات منتظمة.",
+        "en": "Split your studying into short sessions with regular breaks.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل أراجع دروس الأمس قبل بدء دروس اليوم؟",
+        "en": "Should I review yesterday's lessons before starting today's?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "نعم، المراجعة القصيرة تثبّت المعلومات في الذاكرة.",
+        "en": "Yes, a short review helps fix the information in your memory.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "سأكتب جدولاً أسبوعياً وأعلّقه فوق مكتبي.",
+        "en": "I will write a weekly schedule and hang it above my desk.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "واتركي مساء الجمعة للراحة والقراءة الحرة.",
+        "en": "And keep Friday evening for rest and free reading.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "هل تفرز النفايات في بيتك؟",
+        "en": "Do you sort waste at home?"
+      },
+      {
+        "ar": "كيف نشجع الأطفال على حماية البيئة؟",
+        "en": "How can we encourage children to protect the environment?"
+      }
+    ],
+    "id": "D0107",
+    "level": "B1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "formal",
+    "setting_ar": "في اجتماع سكان مبنى",
+    "setting_en": "At a building residents' meeting",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "رئيس لجنة السكان",
+        "role_en": "residents committee chair"
+      },
+      {
+        "id": "B",
+        "role_ar": "ساكنة",
+        "role_en": "resident"
+      }
+    ],
+    "title_ar": "فرز النفايات في البيت",
+    "title_en": "Sorting Waste at Home",
+    "topic_tags": [
+      "environment",
+      "waste",
+      "home"
+    ],
+    "turns": [
+      {
+        "ar": "نقترح وضع ثلاث حاويات ملونة عند مدخل المبنى لفرز النفايات.",
+        "en": "We propose placing three colored bins at the building entrance for sorting waste.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "هل ستكون هناك حاوية خاصة لبقايا الطعام؟",
+        "en": "Will there be a special bin for food scraps?",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "نعم، الحاوية الخضراء للبقايا العضوية وتفرغ كل يومين.",
+        "en": "Yes, the green bin is for organic waste and will be emptied every two days.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "أقترح لوحات واضحة بالصور حتى يفهم الأطفال الفرز أيضاً.",
+        "en": "I suggest clear signs with pictures so children understand the sorting too.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "فكرة ممتازة، وسنبدأ التجربة الشهر القادم.",
+        "en": "An excellent idea. We will start the trial next month.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "سأخبر جيراني في الطابق الثالث بالموعد.",
+        "en": "I will tell my neighbors on the third floor about the start date.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "كيف توفر الماء في بيتك؟",
+        "en": "How do you save water in your home?"
+      },
+      {
+        "ar": "هل أصلحت تسرب ماء من قبل؟",
+        "en": "Have you ever fixed a water leak?"
+      }
+    ],
+    "id": "D0108",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "في حمام البيت",
+    "setting_en": "In a home bathroom",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "أب",
+        "role_en": "father"
+      },
+      {
+        "id": "B",
+        "role_ar": "ابنة",
+        "role_en": "daughter"
+      }
+    ],
+    "title_ar": "ترشيد استهلاك الماء",
+    "title_en": "Saving Water at Home",
+    "topic_tags": [
+      "environment",
+      "water",
+      "home"
+    ],
+    "turns": [
+      {
+        "ar": "هل سمعت صوت تقطير الماء؟ لاحظت أن صنبور الحمام يقطر طوال الليل.",
+        "en": "Have you heard the sound of dripping water? I noticed the bathroom tap drips all night.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "سأتصل بالسباك غداً، فالتسرب الصغير يهدر ماء كثيراً.",
+        "en": "I will call the plumber tomorrow. A small leak wastes a lot of water.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "وأثناء تنظيف الأسنان أغلقي الصنبور دائماً.",
+        "en": "And always turn off the tap while brushing your teeth.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "أفعل ذلك، وأستحم في وقت أقصر من قبل.",
+        "en": "I do that, and I shower in less time than before.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "يمكننا أيضاً جمع ماء غسل الخضار لسقي النباتات.",
+        "en": "We can also collect water from washing vegetables to water the plants.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "سأضع وعاء كبيراً تحت الحوض لهذا الغرض.",
+        "en": "I will put a big bowl under the sink for that.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "هل تتابع نشرة الطقس كل يوم؟",
+        "en": "Do you check the weather forecast every day?"
+      },
+      {
+        "ar": "ماذا تأخذ معك في النزهة؟",
+        "en": "What do you take with you on a picnic?"
+      }
+    ],
+    "id": "D0109",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "informal",
+    "setting_ar": "في غرفة المعيشة أمام التلفاز",
+    "setting_en": "In the living room in front of the television",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "صديق",
+        "role_en": "friend"
+      },
+      {
+        "id": "B",
+        "role_ar": "صديق",
+        "role_en": "friend"
+      }
+    ],
+    "title_ar": "نشرة الطقس ونزهة الغد",
+    "title_en": "The Weather Forecast and Tomorrow's Picnic",
+    "topic_tags": [
+      "nature",
+      "weather",
+      "planning"
+    ],
+    "turns": [
+      {
+        "ar": "هل قرأت نشرة طقس الغد؟ نشرة الطقس تقول إن المطر سيهطل بعد الظهر غداً.",
+        "en": "Have you read tomorrow's weather forecast? The forecast says rain will fall tomorrow afternoon.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "إذن نخرج للنزهة في الصباح ونعود قبل المطر.",
+        "en": "Then let us picnic in the morning and come back before the rain.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "سأحضر مظلة خفيفة احتياطاً، فالطقس يتغير سريعاً.",
+        "en": "I will bring a light umbrella just in case, since the weather changes quickly.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "وأنا سأعد السندويشات وعصير البرتقال في الصباح.",
+        "en": "And I will make sandwiches and orange juice in the morning.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "نختار المكان القريب من الأشجار الكبيرة للظل.",
+        "en": "Let us choose the spot near the big trees for shade.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "اتفقنا، نلتقي عند بوابة الحديقة في التاسعة.",
+        "en": "Agreed. We will meet at the park gate at nine.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "ما الطائر الذي تراه غالباً قرب بيتك؟",
+        "en": "Which bird do you often see near your home?"
+      },
+      {
+        "ar": "هل زرت محمية طبيعية من قبل؟",
+        "en": "Have you ever visited a nature reserve?"
+      }
+    ],
+    "id": "D0110",
+    "level": "B1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "قرب بحيرة صغيرة في حديقة",
+    "setting_en": "Near a small lake in a park",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "مراقبة طيور",
+        "role_en": "birdwatcher"
+      },
+      {
+        "id": "B",
+        "role_ar": "زائر حديقة",
+        "role_en": "park visitor"
+      }
+    ],
+    "title_ar": "مراقبة الطيور في الحديقة",
+    "title_en": "Watching Birds in the Park",
+    "topic_tags": [
+      "nature",
+      "birds",
+      "park"
+    ],
+    "turns": [
+      {
+        "ar": "انظر، البط البري يقترب من الضفة مع صغاره.",
+        "en": "Look, the wild ducks are coming toward the bank with their ducklings.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "هل يجوز إطعامها الخبز؟",
+        "en": "Is it all right to feed them bread?",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "الأفضل تركها تبحث عن غذائها الطبيعي في الماء والعشب.",
+        "en": "It is better to let them find their natural food in the water and grass.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "ما هذا الطائر الأبيض الطويل الساقين؟",
+        "en": "What is that tall white bird with long legs?",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "إنه مالك الحزين، يقف ساكناً ثم يصطاد سمكة بسرعة مدهشة.",
+        "en": "It is a heron. It stands still, then catches a fish with surprising speed.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "سأحضر منظاراً في المرة القادمة لأرى التفاصيل.",
+        "en": "I will bring binoculars next time to see the details.",
+        "n": 6,
+        "speaker": "B"
+      },
+      {
+        "ar": "تعال في الصباح الباكر، فالطيور أنشط قبل ازدحام الحديقة.",
+        "en": "Come early in the morning, when the birds are most active before the park gets crowded.",
+        "n": 7,
+        "speaker": "A"
+      },
+      {
+        "ar": "سأدوّن أسماء الطيور التي أراها في دفتر صغير.",
+        "en": "I will note down the names of the birds I see in a small notebook.",
+        "n": 8,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "هل توجد أشجار كثيرة في حيك؟",
+        "en": "Are there many trees in your neighborhood?"
+      },
+      {
+        "ar": "ما فائدة الأشجار في المدن؟",
+        "en": "What are the benefits of trees in cities?"
+      }
+    ],
+    "id": "D0111",
+    "level": "B1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "formal",
+    "setting_ar": "في مكتب بلدية الحي",
+    "setting_en": "In the neighborhood municipality office",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "مواطن",
+        "role_en": "citizen"
+      },
+      {
+        "id": "B",
+        "role_ar": "موظفة بلدية",
+        "role_en": "municipality officer"
+      }
+    ],
+    "title_ar": "أشجار الظل في الشارع",
+    "title_en": "Shade Trees on the Street",
+    "topic_tags": [
+      "environment",
+      "trees",
+      "city"
+    ],
+    "turns": [
+      {
+        "ar": "هل تؤيد زراعة أشجار ظل في شارعنا؟ أقترح زراعة أشجار ظل على رصيف شارعنا الرئيسي.",
+        "en": "Do you support planting shade trees on our street? I would like to propose planting shade trees along our main street sidewalk.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "البلدية تخطط لذلك، لكننا ندرس أماكن الأنابيب تحت الأرض أولاً.",
+        "en": "The municipality is planning that, but we are first studying the underground pipes.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "الأشجار تخفف حرارة الصيف وتمنح المشاة ظلاً مريحاً.",
+        "en": "Trees reduce summer heat and give pedestrians pleasant shade.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "سنختار أنواعاً تتحمل الجفاف ولا تحتاج إلى ماء كثير.",
+        "en": "We will choose species that tolerate drought and need little water.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "سكان الشارع مستعدون للمساعدة في السقي في السنة الأولى.",
+        "en": "The street residents are ready to help with watering in the first year.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "سأرسل إليك خريطة المواقع المقترحة للمراجعة.",
+        "en": "I will send you the map of proposed locations for review.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "هل شاركت في عمل تطوعي من قبل؟",
+        "en": "Have you ever taken part in volunteer work?"
+      },
+      {
+        "ar": "كيف نحافظ على نظافة الأحياء؟",
+        "en": "How can we keep neighborhoods clean?"
+      }
+    ],
+    "id": "D0112",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "في ساحة صغيرة بالحي",
+    "setting_en": "In a small neighborhood square",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "منظمة تطوع",
+        "role_en": "volunteer organizer"
+      },
+      {
+        "id": "B",
+        "role_ar": "متطوع جديد",
+        "role_en": "new volunteer"
+      }
+    ],
+    "title_ar": "تنظيف الحي تطوعاً",
+    "title_en": "Volunteering to Clean the Neighborhood",
+    "topic_tags": [
+      "society",
+      "volunteering",
+      "environment"
+    ],
+    "turns": [
+      {
+        "ar": "سنجتمع يوم السبت لتنظيف الساحة والرصيف المجاور.",
+        "en": "We will meet on Saturday to clean the square and the nearby sidewalk.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "هل أحضر أدوات من البيت؟",
+        "en": "Should I bring tools from home?",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "سنوفر القفازات والأكياس والمكانس، أحضر قارورة ماء فقط.",
+        "en": "We will provide gloves, bags, and brooms. Just bring a bottle of water.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "سأدعو جاري أيضاً، فهو يحب العمل الجماعي.",
+        "en": "I will invite my neighbor too, since he enjoys teamwork.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "سنفرز الزجاج والبلاستيك في أكياس منفصلة.",
+        "en": "We will sort glass and plastic into separate bags.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "بعد التنظيف تبدو الساحة أجمل ويحافظ عليها الناس أكثر.",
+        "en": "After cleaning, the square looks nicer and people take better care of it.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "كيف تساعد جيرانك؟",
+        "en": "How do you help your neighbors?"
+      },
+      {
+        "ar": "هل تعرف جيرانك جيداً؟",
+        "en": "Do you know your neighbors well?"
+      }
+    ],
+    "id": "D0113",
+    "level": "A1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "informal",
+    "setting_ar": "عند درج عمارة سكنية",
+    "setting_en": "By the stairs of a residential building",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "شاب",
+        "role_en": "young man"
+      },
+      {
+        "id": "B",
+        "role_ar": "جارة مسنة",
+        "role_en": "elderly neighbor"
+      }
+    ],
+    "title_ar": "مساعدة جارة مسنة",
+    "title_en": "Helping an Elderly Neighbor",
+    "topic_tags": [
+      "society",
+      "neighbors",
+      "help"
+    ],
+    "turns": [
+      {
+        "ar": "دعيني أحمل أكياس السوق عنك حتى باب الشقة.",
+        "en": "Let me carry your market bags up to your apartment door.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "شكراً يا بني، الدرج صار متعباً لي هذه الأيام.",
+        "en": "Thank you, dear. The stairs have become tiring for me these days.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "سأضع الأكياس الثقيلة أولاً ثم أعود للباقي.",
+        "en": "I will take the heavy bags first, then come back for the rest.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "هل تشرب كوباً من عصير البرتقال قبل أن تذهب؟",
+        "en": "Will you have a glass of orange juice before you go?",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "بكل سرور، وأخبريني إذا احتجت إلى شيء من السوق غداً.",
+        "en": "Gladly. And tell me if you need anything from the market tomorrow.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "أنت جار طيب، وجودك يطمئنني كثيراً.",
+        "en": "You are a kind neighbor. Having you nearby reassures me a lot.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "هل تنتمي إلى ناد أو مجموعة هواية؟",
+        "en": "Do you belong to a club or hobby group?"
+      },
+      {
+        "ar": "ما الكتاب الذي تريد مناقشته مع أصدقاء؟",
+        "en": "Which book would you like to discuss with friends?"
+      }
+    ],
+    "id": "D0114",
+    "level": "B1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "في قاعة مكتبة الحي",
+    "setting_en": "In the neighborhood library hall",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "عضو جديد",
+        "role_en": "new member"
+      },
+      {
+        "id": "B",
+        "role_ar": "مشرفة النادي",
+        "role_en": "club supervisor"
+      }
+    ],
+    "title_ar": "نادي القراءة في المكتبة",
+    "title_en": "The Library Reading Club",
+    "topic_tags": [
+      "society",
+      "reading",
+      "community"
+    ],
+    "turns": [
+      {
+        "ar": "سمعت أن نادي القراءة يجتمع مرة في الشهر لمناقشة كتاب.",
+        "en": "I heard the reading club meets once a month to discuss a book.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "صحيح، ونختار الكتاب بالتصويت بين الأعضاء.",
+        "en": "That is right, and we choose the book by a members' vote.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل يجب إنهاء الكتاب كله قبل الاجتماع؟",
+        "en": "Do I have to finish the whole book before the meeting?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "يُفضّل ذلك، لكن يمكنك الحضور والاستماع حتى لو لم تكمله.",
+        "en": "It is preferred, but you can come and listen even if you have not finished it.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "أحب سماع آراء مختلفة عن الشخصيات والأحداث.",
+        "en": "I enjoy hearing different opinions about the characters and events.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "كتاب الشهر القادم عن رحلة بحرية طويلة حول الجزر.",
+        "en": "Next month's book is about a long sea journey around the islands.",
+        "n": 6,
+        "speaker": "B"
+      },
+      {
+        "ar": "سأسجل اسمي اليوم وأستعير نسخة من المكتبة.",
+        "en": "I will sign up today and borrow a copy from the library.",
+        "n": 7,
+        "speaker": "A"
+      },
+      {
+        "ar": "أهلاً بك، الاجتماع القادم في أول سبت من الشهر.",
+        "en": "Welcome aboard. The next meeting is on the first Saturday of the month.",
+        "n": 8,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "هل تعرف إصلاح دراجتك بنفسك؟",
+        "en": "Can you repair your bicycle yourself?"
+      },
+      {
+        "ar": "ما الأدوات التي تحملها مع الدراجة؟",
+        "en": "What tools do you carry with your bicycle?"
+      }
+    ],
+    "id": "D0115",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "informal",
+    "setting_ar": "في ورشة صغيرة لإصلاح الدراجات",
+    "setting_en": "In a small bicycle repair workshop",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "صاحب دراجة",
+        "role_en": "bicycle owner"
+      },
+      {
+        "id": "B",
+        "role_ar": "مصلح دراجات",
+        "role_en": "bicycle repairer"
+      }
+    ],
+    "title_ar": "إصلاح إطار الدراجة",
+    "title_en": "Fixing a Bicycle Tire",
+    "topic_tags": [
+      "cycling",
+      "repair",
+      "tools"
+    ],
+    "turns": [
+      {
+        "ar": "إطار دراجتي الخلفي فرغ من الهواء فجأة في الطريق.",
+        "en": "My rear bike tire suddenly went flat on the road.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "ربما دخل مسمار صغير في الإطار، دعني أفحصه.",
+        "en": "A small nail may have gone into the tire. Let me check it.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل يمكن إصلاحه أم أحتاج إلى إطار جديد؟",
+        "en": "Can it be repaired, or do I need a new tire?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "الثقب صغير، سأضع رقعة من الداخل وأعيد نفخه.",
+        "en": "The hole is small. I will patch it from inside and pump it up again.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "كم سيستغرق الإصلاح تقريباً؟",
+        "en": "Roughly how long will the repair take?",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "عشرون دقيقة، ويمكنك الانتظار في المقعد قرب الباب.",
+        "en": "Twenty minutes. You can wait on the seat near the door.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "كيف تتذكر مواعيدك المهمة؟",
+        "en": "How do you remember your important appointments?"
+      },
+      {
+        "ar": "هل تستخدم تقويماً ورقياً أم إلكترونياً؟",
+        "en": "Do you use a paper or digital calendar?"
+      }
+    ],
+    "id": "D0116",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "في مكتب منزلي",
+    "setting_en": "In a home office",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "كاتبة",
+        "role_en": "writer"
+      },
+      {
+        "id": "B",
+        "role_ar": "صديق",
+        "role_en": "friend"
+      }
+    ],
+    "title_ar": "تذكيرات تطبيق التقويم",
+    "title_en": "Calendar App Reminders",
+    "topic_tags": [
+      "technology",
+      "planning",
+      "calendar"
+    ],
+    "turns": [
+      {
+        "ar": "نسيت موعد طبيب الأسنان الأسبوع الماضي مرة أخرى.",
+        "en": "I forgot my dentist appointment again last week.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "ضعي تذكيراً في تطبيق التقويم قبل الموعد بيوم كامل.",
+        "en": "Set a reminder in your calendar app a full day before the appointment.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل يمكن تكرار التذكير للاجتماعات الأسبوعية؟",
+        "en": "Can reminders repeat for weekly meetings?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "نعم، اختاري التكرار الأسبوعي وسيظهر تلقائياً كل مرة.",
+        "en": "Yes, choose weekly repetition and it will appear automatically each time.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "سأضيف تواريخ ميلاد العائلة ومواعيد دفع الفواتير أيضاً.",
+        "en": "I will add family birthdays and bill payment dates too.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "راجعي تقويمك كل مساء لدقيقتين ولن يفاجئك شيء.",
+        "en": "Check your calendar for two minutes every evening and nothing will surprise you.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "كيف تحمي حساباتك على الإنترنت؟",
+        "en": "How do you protect your online accounts?"
+      },
+      {
+        "ar": "هل تستخدم التحقق بخطوتين؟",
+        "en": "Do you use two-step verification?"
+      }
+    ],
+    "id": "D0117",
+    "level": "B1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "formal",
+    "setting_ar": "في دورة تدريبية للموظفين",
+    "setting_en": "At a staff training course",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "مدرب تقنية",
+        "role_en": "technology trainer"
+      },
+      {
+        "id": "B",
+        "role_ar": "موظفة",
+        "role_en": "employee"
+      }
+    ],
+    "title_ar": "حماية كلمات المرور",
+    "title_en": "Protecting Passwords",
+    "topic_tags": [
+      "technology",
+      "security",
+      "passwords"
+    ],
+    "turns": [
+      {
+        "ar": "أهم قاعدة هي عدم استخدام كلمة المرور نفسها في كل الحسابات.",
+        "en": "The most important rule is not to use the same password for every account.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "لكن تذكّر كلمات كثيرة صعب جداً عليّ.",
+        "en": "But remembering many passwords is very hard for me.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "استخدمي مدير كلمات مرور يحفظها مشفرة خلف كلمة رئيسية قوية.",
+        "en": "Use a password manager that stores them encrypted behind one strong master password.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "وماذا عن التحقق بخطوتين عند تسجيل الدخول؟",
+        "en": "What about two-step verification when signing in?",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "فعّليه في البريد والحسابات المهمة، فهو طبقة حماية إضافية.",
+        "en": "Turn it on for email and important accounts; it is an extra layer of protection.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "سأغير كلماتي القديمة هذا الأسبوع وأبدأ بالأهم.",
+        "en": "I will change my old passwords this week, starting with the most important ones.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "هل تجري بانتظام؟",
+        "en": "Do you run regularly?"
+      },
+      {
+        "ar": "ما تمرين الإحماء الذي تفضله؟",
+        "en": "What warm-up exercise do you prefer?"
+      }
+    ],
+    "id": "D0118",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "informal",
+    "setting_ar": "في مضمار رياضي صباحاً",
+    "setting_en": "At a running track in the morning",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "عداء مبتدئ",
+        "role_en": "beginner runner"
+      },
+      {
+        "id": "B",
+        "role_ar": "عداءة خبيرة",
+        "role_en": "experienced runner"
+      }
+    ],
+    "title_ar": "تمارين الإحماء قبل الجري",
+    "title_en": "Warm-Up Exercises Before Running",
+    "topic_tags": [
+      "sport",
+      "running",
+      "health"
+    ],
+    "turns": [
+      {
+        "ar": "هل أبدأ الجري مباشرة أم أمشي أولاً؟",
+        "en": "Should I start running right away or walk first?",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "امشِ خمس دقائق ثم حرّك كتفيك وركبتيك بلطف.",
+        "en": "Walk for five minutes, then gently move your shoulders and knees.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "ساقاي مشدودتان بعد جلوس طويل أمس.",
+        "en": "My legs feel stiff after sitting for a long time yesterday.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "الإحماء التدريجي يقلل خطر الشد العضلي كثيراً.",
+        "en": "A gradual warm-up greatly reduces the risk of muscle strain.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "سأجري ببطء اليوم وأزيد المسافة كل أسبوع.",
+        "en": "I will run slowly today and increase the distance each week.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "وبعد الجري امشِ قليلاً واشرب الماء على مهل.",
+        "en": "After running, walk a little and drink water slowly.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "متى زرت أقاربك آخر مرة؟",
+        "en": "When did you last visit your relatives?"
+      },
+      {
+        "ar": "ماذا تأخذ معك عند زيارة الأقارب؟",
+        "en": "What do you take with you when visiting relatives?"
+      }
+    ],
+    "id": "D0119",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "في غرفة المعيشة",
+    "setting_en": "In the living room",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "أخت",
+        "role_en": "sister"
+      },
+      {
+        "id": "B",
+        "role_ar": "أخ",
+        "role_en": "brother"
+      }
+    ],
+    "title_ar": "التخطيط لزيارة عائلية",
+    "title_en": "Planning a Family Visit",
+    "topic_tags": [
+      "planning",
+      "family",
+      "visit"
+    ],
+    "turns": [
+      {
+        "ar": "هل نزور بيت عمي هذا الأسبوع؟ أقترح زيارة بيت عمي في قرية الجبل يوم الجمعة القادم.",
+        "en": "Shall we visit our uncle's house this week? I suggest visiting our uncle's house in the mountain village next Friday.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "الطريق يستغرق ساعتين، فلننطلق في الصباح الباكر.",
+        "en": "The drive takes two hours, so let us leave early in the morning.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "سأتصل به اليوم للتأكد من الموعد المناسب له.",
+        "en": "I will call him today to confirm a time that suits him.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "نأخذ معنا سلة فواكه وكعكة من المخبز القريب.",
+        "en": "Let us take a basket of fruit and a cake from the nearby bakery.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "الأطفال سيحبون اللعب في حديقته الواسعة.",
+        "en": "The children will love playing in his large garden.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "ونعود قبل غروب الشمس حتى لا نقود في الظلام.",
+        "en": "And we will return before sunset so we do not drive in the dark.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "ما الخضار التي تزرعها أو تريد زراعتها؟",
+        "en": "Which vegetables do you grow or want to grow?"
+      },
+      {
+        "ar": "هل تفضل الطماطم في السلطة أم في الطبخ؟",
+        "en": "Do you prefer tomatoes in salad or in cooking?"
+      }
+    ],
+    "id": "D0120",
+    "level": "B1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "في حديقة خلفية مشمسة",
+    "setting_en": "In a sunny backyard garden",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "بستانية",
+        "role_en": "gardener"
+      },
+      {
+        "id": "B",
+        "role_ar": "جار",
+        "role_en": "neighbor"
+      }
+    ],
+    "title_ar": "زراعة الطماطم في الحديقة",
+    "title_en": "Growing Tomatoes in the Garden",
+    "topic_tags": [
+      "gardening",
+      "tomatoes",
+      "vegetables"
+    ],
+    "turns": [
+      {
+        "ar": "شتلات الطماطم كبرت، وحان وقت ربطها بالأعمدة الخشبية.",
+        "en": "The tomato seedlings have grown, and it is time to tie them to wooden stakes.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "هل تربطين الساق بخيط واسع حتى لا ينكسر؟",
+        "en": "Do you tie the stem loosely so it does not break?",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "نعم، وأزيل الفروع الجانبية الصغيرة لتتركز قوة النبات في الثمار.",
+        "en": "Yes, and I remove small side shoots so the plant's energy goes into the fruit.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "طماطمك في العام الماضي كانت حلوة جداً.",
+        "en": "Your tomatoes last year were very sweet.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "السر هو الشمس الكثيرة والسقي المنتظم من دون إغراق.",
+        "en": "The secret is plenty of sun and regular watering without flooding.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "سأزرع شتلتين قرب سور بيتي هذا الربيع.",
+        "en": "I will plant two seedlings near my house fence this spring.",
+        "n": 6,
+        "speaker": "B"
+      },
+      {
+        "ar": "عندما تنضج أول ثمار سأهديك سلة صغيرة منها.",
+        "en": "When the first fruits ripen, I will give you a small basket of them.",
+        "n": 7,
+        "speaker": "A"
+      },
+      {
+        "ar": "شكراً، وسأعد بها صلصة للمعكرونة في البيت.",
+        "en": "Thank you. I will make a pasta sauce with them at home.",
+        "n": 8,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  }
+]

@@ -1,0 +1,2372 @@
+[
+  {
+    "follow_up_questions": [
+      {
+        "ar": "لماذا اختار المسافر القطار السريع؟",
+        "en": "Why did the traveler choose the fast train?"
+      },
+      {
+        "ar": "متى ينبغي أن يصل المسافر إلى المحطة؟",
+        "en": "When should the traveler arrive at the station?"
+      }
+    ],
+    "id": "D0061",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "شباك التذاكر في محطة القطار",
+    "setting_en": "At the ticket counter in a train station",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "مسافر",
+        "role_en": "Traveler"
+      },
+      {
+        "id": "B",
+        "role_ar": "موظف التذاكر",
+        "role_en": "Ticket clerk"
+      }
+    ],
+    "title_ar": "حجز تذكرة قطار",
+    "title_en": "Booking a Train Ticket",
+    "topic_tags": [
+      "travel",
+      "train",
+      "ticket"
+    ],
+    "turns": [
+      {
+        "ar": "مرحباً، أريد تذكرة إلى مدينة الساحل غداً صباحاً.",
+        "en": "Hello, I would like a ticket to the coastal city tomorrow morning.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "يوجد قطار سريع يغادر في الساعة الثامنة، وآخر أبطأ يغادر في الساعة العاشرة.",
+        "en": "There is a fast train at eight and a slower one at ten.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "أفضل القطار السريع، وهل يمكنني الجلوس قرب النافذة؟",
+        "en": "I prefer the fast train. Could I have a window seat?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "نعم، ما زال مقعد قرب النافذة متاحاً في العربة الثانية.",
+        "en": "Yes, a window seat is still available in the second carriage.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "ممتاز، سآخذه. هل أحتاج إلى الحضور قبل المغادرة بوقت طويل؟",
+        "en": "Great, I will take it. How early should I arrive?",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "يكفي أن تصل قبل المغادرة بنصف ساعة، وتذكرتك جاهزة الآن.",
+        "en": "Half an hour before departure is enough, and your ticket is ready now.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "أين ينعطف الزائر يساراً؟",
+        "en": "Where does the visitor turn left?"
+      },
+      {
+        "ar": "كم تستغرق المسافة مشياً إلى الموقف؟",
+        "en": "How long is the walk to the stop?"
+      }
+    ],
+    "id": "D0062",
+    "level": "A1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "informal",
+    "setting_ar": "شارع قرب السوق",
+    "setting_en": "On a street near the market",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "زائر",
+        "role_en": "Visitor"
+      },
+      {
+        "id": "B",
+        "role_ar": "أحد المارة",
+        "role_en": "Passerby"
+      }
+    ],
+    "title_ar": "السؤال عن موقف الحافلة",
+    "title_en": "Asking About a Bus Stop",
+    "topic_tags": [
+      "transport",
+      "bus",
+      "directions"
+    ],
+    "turns": [
+      {
+        "ar": "عفواً، أين موقف الحافلة المتجهة إلى الجامعة؟",
+        "en": "Excuse me, where is the bus stop for the university?",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "امشِ إلى نهاية هذا الشارع، ثم انعطف يساراً عند المخبز.",
+        "en": "Walk to the end of this street, then turn left at the bakery.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل الموقف بعيد من هنا؟",
+        "en": "Is the stop far from here?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "لا، خمس دقائق مشياً فقط، وسترى لافتة زرقاء كبيرة.",
+        "en": "No, only a five-minute walk. You will see a big blue sign.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "وهل تأتي الحافلات كثيراً في هذا الوقت؟",
+        "en": "Do buses come often at this time?",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "نعم، تمر حافلة كل عشر دقائق تقريباً.",
+        "en": "Yes, one comes about every ten minutes.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "أين بوابة الصعود؟",
+        "en": "Which gate is used for boarding?"
+      },
+      {
+        "ar": "متى تبدأ عملية الصعود؟",
+        "en": "When does boarding begin?"
+      }
+    ],
+    "id": "D0063",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "formal",
+    "setting_ar": "مكتب تسجيل الوصول في المطار",
+    "setting_en": "At an airport check-in desk",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "مسافرة",
+        "role_en": "Traveler"
+      },
+      {
+        "id": "B",
+        "role_ar": "موظف المطار",
+        "role_en": "Airport agent"
+      }
+    ],
+    "title_ar": "تسجيل الوصول في المطار",
+    "title_en": "Checking In at the Airport",
+    "topic_tags": [
+      "travel",
+      "airport",
+      "flight"
+    ],
+    "turns": [
+      {
+        "ar": "صباح الخير، لدي حجز على رحلة الظهيرة إلى العاصمة.",
+        "en": "Good morning, I have a booking on the afternoon flight to the capital.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "أهلاً بك، هل يمكنني رؤية جواز سفرك وحجزك؟",
+        "en": "Welcome. May I see your passport and booking?",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "تفضل، وهذه حقيبتي الكبيرة للشحن.",
+        "en": "Here they are, and this is my large bag to check in.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "وزن الحقيبة ضمن الحد المسموح، وبوابة الصعود هي البوابة السابعة.",
+        "en": "Your bag is within the weight limit, and boarding is at gate seven.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل تبدأ عملية الصعود قبل الإقلاع بساعة؟",
+        "en": "Does boarding begin an hour before takeoff?",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "تبدأ قبل الإقلاع بخمس وأربعين دقيقة، فتابعي الشاشات من فضلك.",
+        "en": "It begins forty-five minutes before takeoff, so please watch the screens.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "كم ليلة سيقيم النزيل؟",
+        "en": "How many nights will the guest stay?"
+      },
+      {
+        "ar": "ماذا تشمل الغرفة؟",
+        "en": "What does the room include?"
+      }
+    ],
+    "id": "D0064",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "formal",
+    "setting_ar": "مكالمة هاتفية مع فندق",
+    "setting_en": "A phone call with a hotel",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "نزيل محتمل",
+        "role_en": "Potential guest"
+      },
+      {
+        "id": "B",
+        "role_ar": "موظف الاستقبال",
+        "role_en": "Receptionist"
+      }
+    ],
+    "title_ar": "حجز غرفة في فندق",
+    "title_en": "Booking a Hotel Room",
+    "topic_tags": [
+      "travel",
+      "hotel",
+      "booking"
+    ],
+    "turns": [
+      {
+        "ar": "مساء الخير، أبحث عن غرفة لشخصين لليلتين في نهاية الأسبوع.",
+        "en": "Good evening, I am looking for a room for two people for two nights this weekend.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "لدينا غرفة هادئة تطل على الحديقة، وتشمل وجبة الفطور.",
+        "en": "We have a quiet room overlooking the garden, and breakfast is included.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل يمكننا الوصول في الساعة الثانية بعد الظهر؟",
+        "en": "Can we arrive at two in the afternoon?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "نعم، تسجيل الوصول يبدأ في الساعة الواحدة، ويمكن ترك الحقائب مبكراً عند الحاجة.",
+        "en": "Yes, check-in starts at one, and you can leave your bags early if needed.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "أرجو تأكيد الحجز باسم سامر حداد.",
+        "en": "Please confirm the booking under the name Samer Haddad.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "تم التأكيد، وسنرسل إليك تفاصيل الحجز برسالة قصيرة.",
+        "en": "It is confirmed, and we will send you the booking details by text message.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "لماذا اختار السائق شارع النهر؟",
+        "en": "Why did the driver choose River Street?"
+      },
+      {
+        "ar": "أين طلب الراكب التوقف؟",
+        "en": "Where did the passenger ask to stop?"
+      }
+    ],
+    "id": "D0065",
+    "level": "A1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "داخل سيارة أجرة",
+    "setting_en": "Inside a taxi",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "راكب",
+        "role_en": "Passenger"
+      },
+      {
+        "id": "B",
+        "role_ar": "سائق",
+        "role_en": "Driver"
+      }
+    ],
+    "title_ar": "ركوب سيارة أجرة",
+    "title_en": "Taking a Taxi",
+    "topic_tags": [
+      "transport",
+      "taxi",
+      "city"
+    ],
+    "turns": [
+      {
+        "ar": "هل تعرف مكتبة المدينة قرب الحديقة العامة؟ من فضلك، خذني إلى مكتبة المدينة قرب الحديقة العامة.",
+        "en": "Do you know the city library near the public park? Please take me to the city library near the public park.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "حاضر، لكن الطريق الرئيسي مزدحم الآن، سأسلك شارع النهر.",
+        "en": "Certainly, but the main road is busy now, so I will take River Street.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "لا مشكلة، المهم أن نصل قبل الساعة الخامسة.",
+        "en": "That is fine, as long as we arrive before five.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "سنصل خلال ربع ساعة إن بقيت الحركة خفيفة.",
+        "en": "We should arrive within fifteen minutes if traffic stays light.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "توقف قرب المدخل الجانبي من فضلك، فهو أقرب إلى قاعة القراءة.",
+        "en": "Please stop near the side entrance; it is closer to the reading room.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "وصلنا، وأتمنى لك وقتاً مفيداً في المكتبة.",
+        "en": "We are here. I hope you have a useful time at the library.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "لمدة كم استأجر الزبون الدراجة؟",
+        "en": "For how long did the customer rent the bicycle?"
+      },
+      {
+        "ar": "ماذا يرافق الدراجة؟",
+        "en": "What comes with the bicycle?"
+      }
+    ],
+    "id": "D0066",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "informal",
+    "setting_ar": "محل تأجير دراجات قرب الشاطئ",
+    "setting_en": "At a bicycle rental shop near the beach",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "زبون",
+        "role_en": "Customer"
+      },
+      {
+        "id": "B",
+        "role_ar": "صاحب المحل",
+        "role_en": "Shop owner"
+      }
+    ],
+    "title_ar": "استئجار دراجة",
+    "title_en": "Renting a Bicycle",
+    "topic_tags": [
+      "transport",
+      "bicycle",
+      "rental"
+    ],
+    "turns": [
+      {
+        "ar": "أريد استئجار دراجة لثلاث ساعات للتجول على الطريق الساحلي.",
+        "en": "I would like to rent a bicycle for three hours to ride along the coast.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "هذه الدراجة خفيفة ومناسبة، ومعها خوذة وقفل.",
+        "en": "This bicycle is light and suitable, and it comes with a helmet and a lock.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل المقعد قابل للتعديل؟ فأنا طويل القامة قليلاً.",
+        "en": "Can the seat be adjusted? I am fairly tall.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "بالتأكيد، سأرفعه الآن وجرّب الجلوس عليها.",
+        "en": "Of course, I will raise it now and you can try sitting on it.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "مريحة جداً. أين أعيدها عند الانتهاء؟",
+        "en": "It is very comfortable. Where should I return it?",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "أعدها إلى هذا المحل قبل الساعة السابعة مساءً.",
+        "en": "Bring it back to this shop before seven in the evening.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "ما العلامة المميزة على الحقيبة؟",
+        "en": "What distinctive mark is on the bag?"
+      },
+      {
+        "ar": "ماذا يوجد داخل الحقيبة؟",
+        "en": "What is inside the bag?"
+      }
+    ],
+    "id": "D0067",
+    "level": "B1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "مكتب المفقودات في محطة الحافلات",
+    "setting_en": "At the lost property office in a bus station",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "مسافر",
+        "role_en": "Traveler"
+      },
+      {
+        "id": "B",
+        "role_ar": "موظفة المكتب",
+        "role_en": "Office clerk"
+      }
+    ],
+    "title_ar": "حقيبة مفقودة في المحطة",
+    "title_en": "A Lost Bag at the Station",
+    "topic_tags": [
+      "travel",
+      "station",
+      "lost_property"
+    ],
+    "turns": [
+      {
+        "ar": "نسيت حقيبة ظهر رمادية في حافلة وصلت قبل ساعة من مدينة الجبل.",
+        "en": "I left a gray backpack on a bus that arrived an hour ago from the mountain city.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "هل تتذكر رقم المقعد أو أي علامة مميزة على الحقيبة؟",
+        "en": "Do you remember your seat number or any distinctive mark on the bag?",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "جلست قرب النافذة في الخلف، وعلى الحقيبة شريط أصفر على السحاب.",
+        "en": "I sat near a window at the back, and the bag has a yellow ribbon on the zipper.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "انتظر لحظة، فقد سلّم السائق حقيبة بهذا الوصف قبل قليل.",
+        "en": "Wait a moment; the driver handed in a bag matching that description a little while ago.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "نعم، هذه هي، وفي داخلها دفتر ملاحظات أزرق.",
+        "en": "Yes, that is it, and there is a blue notebook inside.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "تطابق الوصف تماماً، تفضل حقيبتك ووقّع هنا من فضلك.",
+        "en": "The description matches exactly. Here is your bag; please sign here.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "ماذا يوجد أمام مدخل المتحف؟",
+        "en": "What is in front of the museum entrance?"
+      },
+      {
+        "ar": "متى آخر دخول إلى المتحف؟",
+        "en": "When is the last entry to the museum?"
+      }
+    ],
+    "id": "D0068",
+    "level": "A1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "informal",
+    "setting_ar": "ساحة في وسط المدينة",
+    "setting_en": "In a city center square",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "سائحة",
+        "role_en": "Tourist"
+      },
+      {
+        "id": "B",
+        "role_ar": "بائع كتب",
+        "role_en": "Bookseller"
+      }
+    ],
+    "title_ar": "الطريق إلى المتحف",
+    "title_en": "The Way to the Museum",
+    "topic_tags": [
+      "travel",
+      "directions",
+      "museum"
+    ],
+    "turns": [
+      {
+        "ar": "عفواً، كيف أصل إلى متحف التاريخ من هنا؟",
+        "en": "Excuse me, how do I get to the history museum from here?",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "اعبري الساحة باتجاه البرج، ثم تابعي الشارع الضيق على يمينك.",
+        "en": "Cross the square toward the tower, then follow the narrow street on your right.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل سأرى مدخل المتحف بسهولة؟",
+        "en": "Will I easily spot the museum entrance?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "نعم، أمامه تمثال حصان ودرج واسع من الحجر.",
+        "en": "Yes, there is a horse statue and wide stone steps in front of it.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "وهل يفتح المتحف بعد الظهر؟",
+        "en": "Is the museum open in the afternoon?",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "يفتح حتى الساعة السادسة، وآخر دخول قبل الإغلاق بساعة.",
+        "en": "It is open until six, with last entry an hour before closing.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "كم تستغرق رحلة العبّارة إلى الجزيرة؟",
+        "en": "How long does the ferry trip to the island take?"
+      },
+      {
+        "ar": "متى آخر عبّارة عودة؟",
+        "en": "When is the last return ferry?"
+      }
+    ],
+    "id": "D0069",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "رصيف الميناء",
+    "setting_en": "At a harbor pier",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "مسافر",
+        "role_en": "Traveler"
+      },
+      {
+        "id": "B",
+        "role_ar": "موظف الميناء",
+        "role_en": "Harbor employee"
+      }
+    ],
+    "title_ar": "مواعيد العبّارة",
+    "title_en": "Ferry Times",
+    "topic_tags": [
+      "travel",
+      "ferry",
+      "schedule"
+    ],
+    "turns": [
+      {
+        "ar": "متى تغادر العبّارة التالية إلى الجزيرة؟",
+        "en": "When does the next ferry leave for the island?",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "تغادر بعد أربعين دقيقة، وتصل إلى الجزيرة خلال ساعة.",
+        "en": "It leaves in forty minutes and reaches the island within an hour.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل توجد رحلة عودة في المساء نفسه؟",
+        "en": "Is there a return trip the same evening?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "نعم، آخر عبّارة عودة تغادر الجزيرة في الساعة الثامنة مساءً.",
+        "en": "Yes, the last return ferry leaves the island at eight in the evening.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "سأشتري تذكرة ذهاب وعودة إذن.",
+        "en": "Then I will buy a return ticket.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "اختيار عملي، واحتفظ بالتذكرة لأنهم يفحصونها عند العودة أيضاً.",
+        "en": "That is practical, and keep the ticket because they check it on the way back too.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "كيف يوفر الأخ مساحة في الحقيبة؟",
+        "en": "How can the brother save space in the suitcase?"
+      },
+      {
+        "ar": "أين يضع الشاحن وفرشاة الأسنان؟",
+        "en": "Where should he put the charger and toothbrush?"
+      }
+    ],
+    "id": "D0070",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "informal",
+    "setting_ar": "غرفة نوم قبل رحلة",
+    "setting_en": "In a bedroom before a trip",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "أخ",
+        "role_en": "Brother"
+      },
+      {
+        "id": "B",
+        "role_ar": "أخت",
+        "role_en": "Sister"
+      }
+    ],
+    "title_ar": "حزم حقيبة السفر",
+    "title_en": "Packing a Suitcase",
+    "topic_tags": [
+      "travel",
+      "packing",
+      "suitcase"
+    ],
+    "turns": [
+      {
+        "ar": "حقيبتي ممتلئة، ولم أضع حذاء المشي بعد.",
+        "en": "My suitcase is full, and I have not packed my walking shoes yet.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "لفّ الملابس بدل طيّها، وستوفر مساحة كبيرة.",
+        "en": "Roll your clothes instead of folding them, and you will save a lot of space.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "فكرة جيدة، لكن أين أضع الشاحن وفرشاة الأسنان؟",
+        "en": "Good idea, but where should I put the charger and toothbrush?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "ضعهما في الجيب الخارجي حتى تجدهما سريعاً عند الوصول.",
+        "en": "Put them in the outer pocket so you can find them quickly when you arrive.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "وهل آخذ معطفاً ثقيلاً؟ الطقس في الجبل بارد ليلاً.",
+        "en": "Should I take a heavy coat? The weather in the mountains is cold at night.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "خذ معطفاً متوسطاً وكنزة، فهما أخف وأكثر مرونة.",
+        "en": "Take a medium coat and a sweater; they are lighter and more flexible.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "أي موعد اختار المراجع؟",
+        "en": "Which appointment did the patient choose?"
+      },
+      {
+        "ar": "ماذا ينبغي أن يحضر معه؟",
+        "en": "What should he bring with him?"
+      }
+    ],
+    "id": "D0071",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "formal",
+    "setting_ar": "مكالمة مع عيادة",
+    "setting_en": "A phone call with a clinic",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "مراجع",
+        "role_en": "Patient"
+      },
+      {
+        "id": "B",
+        "role_ar": "موظفة الاستقبال",
+        "role_en": "Receptionist"
+      }
+    ],
+    "title_ar": "حجز موعد طبي عام",
+    "title_en": "Booking a General Medical Appointment",
+    "topic_tags": [
+      "health",
+      "appointment",
+      "clinic"
+    ],
+    "turns": [
+      {
+        "ar": "مرحباً، أود حجز موعد فحص عام خلال هذا الأسبوع.",
+        "en": "Hello, I would like to book a general checkup appointment this week.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "لدينا موعد صباح الأربعاء وآخر بعد ظهر الخميس.",
+        "en": "We have an appointment on Wednesday morning and another on Thursday afternoon.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "يناسبني صباح الأربعاء أكثر، فما الوقت المتاح؟",
+        "en": "Wednesday morning suits me better. What time is available?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "الساعة التاسعة والنصف، ويُفضّل الحضور قبلها بعشر دقائق.",
+        "en": "Nine thirty, and it is best to arrive ten minutes early.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل أحضر بطاقة التأمين وقائمة بأي أدوية أستعملها عادة؟",
+        "en": "Should I bring my insurance card and a list of any medicines I usually take?",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "نعم، ذلك يساعد الطبيب على تكوين صورة واضحة، وسنؤكد الموعد برسالة.",
+        "en": "Yes, that helps the doctor get a clear picture, and we will confirm the appointment by message.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "ما عادة الهاتف التي يريد الصديق تغييرها؟",
+        "en": "What phone habit does the friend want to change?"
+      },
+      {
+        "ar": "لماذا يُنصح بتغيير واحد كل أسبوع؟",
+        "en": "Why is one change each week recommended?"
+      }
+    ],
+    "id": "D0072",
+    "level": "B1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "حديث بين صديقين في مقهى",
+    "setting_en": "A conversation between friends at a cafe",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "صديق",
+        "role_en": "Friend"
+      },
+      {
+        "id": "B",
+        "role_ar": "صديقة",
+        "role_en": "Friend"
+      }
+    ],
+    "title_ar": "روتين نوم أفضل",
+    "title_en": "A Better Sleep Routine",
+    "topic_tags": [
+      "health",
+      "sleep",
+      "routine"
+    ],
+    "turns": [
+      {
+        "ar": "لماذا أستيقظ متعباً كل صباح؟ أنام متأخراً جداً، ثم أستيقظ متعباً رغم نومي ساعات طويلة.",
+        "en": "Why do I wake up tired every morning? I go to bed very late and then wake up tired despite sleeping for many hours.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "جرّب تثبيت وقت النوم والاستيقاظ حتى في عطلة نهاية الأسبوع.",
+        "en": "Try keeping fixed bedtime and wake-up times, even on weekends.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "المشكلة أنني أتصفح الهاتف في السرير وقتاً طويلاً.",
+        "en": "The problem is that I scroll on my phone in bed for a long time.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "اترك الهاتف خارج الغرفة قبل النوم بساعة، واقرأ كتاباً ورقياً بدلاً من ذلك.",
+        "en": "Leave the phone outside the room an hour before bed and read a paper book instead.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "سأبدأ الليلة، وأخفف أيضاً المشروبات المنبهة بعد العصر.",
+        "en": "I will start tonight, and I will also cut down on caffeinated drinks after the afternoon.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "ابدأ بتغيير واحد كل أسبوع حتى يصبح الروتين أسهل في الاستمرار.",
+        "en": "Start with one change each week so the routine is easier to maintain.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "متى سيبدأ الجار المشي؟",
+        "en": "When will the neighbor start walking?"
+      },
+      {
+        "ar": "ماذا ستحضر الجارة معها؟",
+        "en": "What will the neighbor bring with her?"
+      }
+    ],
+    "id": "D0073",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "informal",
+    "setting_ar": "حديقة الحي",
+    "setting_en": "In a neighborhood park",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "جار",
+        "role_en": "Neighbor"
+      },
+      {
+        "id": "B",
+        "role_ar": "جارة",
+        "role_en": "Neighbor"
+      }
+    ],
+    "title_ar": "خطة مشي خفيف",
+    "title_en": "A Light Walking Plan",
+    "topic_tags": [
+      "health",
+      "walking",
+      "exercise"
+    ],
+    "turns": [
+      {
+        "ar": "أريد أن أتحرك أكثر، لكنني لا أحب التمارين الشاقة.",
+        "en": "I want to move more, but I do not like intense exercise.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "ابدأ بالمشي عشرين دقيقة بعد العشاء، ثم زد الوقت تدريجياً.",
+        "en": "Start with a twenty-minute walk after dinner, then increase the time gradually.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل نمشي معاً في الحديقة أيام الاثنين والأربعاء والجمعة؟",
+        "en": "Shall we walk together in the park on Mondays, Wednesdays, and Fridays?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "يناسبني ذلك، وسأحضر زجاجة ماء وحذاءً مريحاً.",
+        "en": "That suits me, and I will bring a water bottle and comfortable shoes.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "إذا شعرت بتعب شديد سأبطئ أو أتوقف قليلاً.",
+        "en": "If I feel very tired, I will slow down or stop for a bit.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "هذا هو الصواب، فالاستمرار بهدوء أفضل من الحماس المؤقت.",
+        "en": "That is the right approach; steady consistency beats temporary enthusiasm.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "ماذا سيحضر الزوج من الليل؟",
+        "en": "What will the husband prepare the night before?"
+      },
+      {
+        "ar": "كيف سيتذكر شرب الماء؟",
+        "en": "How will he remember to drink water?"
+      }
+    ],
+    "id": "D0074",
+    "level": "A1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "مطبخ في الصباح",
+    "setting_en": "In a kitchen in the morning",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "زوج",
+        "role_en": "Husband"
+      },
+      {
+        "id": "B",
+        "role_ar": "زوجة",
+        "role_en": "Wife"
+      }
+    ],
+    "title_ar": "فطور متوازن وماء",
+    "title_en": "A Balanced Breakfast and Water",
+    "topic_tags": [
+      "health",
+      "breakfast",
+      "water"
+    ],
+    "turns": [
+      {
+        "ar": "غالباً أخرج إلى العمل دون فطور، ثم أشعر بالجوع سريعاً.",
+        "en": "I often leave for work without breakfast, then feel hungry quickly.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "حضّر من الليل علبة فيها شوفان ولبن وفاكهة، وخذها معك.",
+        "en": "Prepare a box the night before with oats, yogurt, and fruit, and take it with you.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل يكفي هذا الماء لجسمي؟ وأشرب قليلاً من الماء خلال اليوم أيضاً.",
+        "en": "Is this amount of water enough for my body? I also drink little water during the day.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "ضع زجاجة على مكتبك واملأها كلما فرغت، فستتذكر الشرب.",
+        "en": "Keep a bottle on your desk and refill it whenever it empties; that will remind you to drink.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "سأضع منبهاً لطيفاً كل ساعتين في البداية.",
+        "en": "I will set a gentle reminder every two hours at first.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "خطوة صغيرة، لكنها تصنع فرقاً واضحاً في طاقتك.",
+        "en": "It is a small step, but it can make a clear difference to your energy.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "كم ينبغي إبعاد الشاشة؟",
+        "en": "How far away should the screen be?"
+      },
+      {
+        "ar": "ماذا يفعل الموظف كل نصف ساعة؟",
+        "en": "What will the employee do every half hour?"
+      }
+    ],
+    "id": "D0075",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "مكتب عمل",
+    "setting_en": "In an office",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "موظف",
+        "role_en": "Employee"
+      },
+      {
+        "id": "B",
+        "role_ar": "زميلة",
+        "role_en": "Colleague"
+      }
+    ],
+    "title_ar": "راحة العينين من الشاشة",
+    "title_en": "Resting Your Eyes from the Screen",
+    "topic_tags": [
+      "health",
+      "eyes",
+      "screen"
+    ],
+    "turns": [
+      {
+        "ar": "ما سبب جفاف عينيّ بعد العمل؟ بعد ساعات أمام الشاشة أشعر بجفاف في عينيّ.",
+        "en": "Why do my eyes feel dry after work? After hours in front of the screen, my eyes feel dry.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "انظر بعيداً عن الشاشة بانتظام، وارمش كثيراً، وخذ استراحات قصيرة.",
+        "en": "Look away from the screen regularly, blink often, and take short breaks.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "شاشتي قريبة جداً من وجهي أيضاً.",
+        "en": "My screen is also very close to my face.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "أبعدها مسافة ذراع تقريباً، واجعل أعلاها بمستوى نظرك أو أدنى قليلاً.",
+        "en": "Move it about an arm's length away and keep the top at or slightly below eye level.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "سأضبط مؤقتاً يذكرني بالوقوف والتمدد كل نصف ساعة.",
+        "en": "I will set a timer to remind me to stand and stretch every half hour.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "وإذا استمر الانزعاج، فالأفضل مراجعة مختص للاطمئنان.",
+        "en": "And if the discomfort continues, it is best to see a specialist for peace of mind.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "لماذا اختارت المراجعة بعد ظهر الأربعاء؟",
+        "en": "Why did the patient choose Wednesday afternoon?"
+      },
+      {
+        "ar": "كم يستغرق الموعد؟",
+        "en": "How long does the appointment take?"
+      }
+    ],
+    "id": "D0076",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "formal",
+    "setting_ar": "عيادة أسنان",
+    "setting_en": "At a dental clinic",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "مراجعة",
+        "role_en": "Patient"
+      },
+      {
+        "id": "B",
+        "role_ar": "موظف الاستقبال",
+        "role_en": "Receptionist"
+      }
+    ],
+    "title_ar": "موعد فحص الأسنان",
+    "title_en": "A Dental Checkup Appointment",
+    "topic_tags": [
+      "health",
+      "dentist",
+      "appointment"
+    ],
+    "turns": [
+      {
+        "ar": "أود حجز موعد لفحص وتنظيف الأسنان الدوري.",
+        "en": "I would like to book an appointment for a routine dental checkup and cleaning.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "هل يناسبك صباح الثلاثاء أم بعد ظهر الأربعاء؟",
+        "en": "Does Tuesday morning or Wednesday afternoon suit you?",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "بعد ظهر الأربعاء أفضل، لأن عملي ينتهي مبكراً ذلك اليوم.",
+        "en": "Wednesday afternoon is better because my work finishes early that day.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "حجزت لك الساعة الرابعة، وسيستغرق الموعد نحو نصف ساعة.",
+        "en": "I have booked you for four o'clock, and the appointment will take about half an hour.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل توجد تعليمات خاصة قبل الحضور؟",
+        "en": "Are there any special instructions before I come?",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "نظّفي أسنانك كالمعتاد، وأخبرينا إن تأخرت عن الموعد.",
+        "en": "Brush your teeth as usual, and let us know if you are running late.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "لماذا يشتري الزبون الضمادات؟",
+        "en": "Why is the customer buying bandages?"
+      },
+      {
+        "ar": "متى تغلق الصيدلية يوم الجمعة؟",
+        "en": "When does the pharmacy close on Friday?"
+      }
+    ],
+    "id": "D0077",
+    "level": "A1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "صيدلية الحي",
+    "setting_en": "At a neighborhood pharmacy",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "زبون",
+        "role_en": "Customer"
+      },
+      {
+        "id": "B",
+        "role_ar": "صيدلانية",
+        "role_en": "Pharmacist"
+      }
+    ],
+    "title_ar": "شراء ضمادات من الصيدلية",
+    "title_en": "Buying Bandages at the Pharmacy",
+    "topic_tags": [
+      "health",
+      "pharmacy",
+      "supplies"
+    ],
+    "turns": [
+      {
+        "ar": "مرحباً، أحتاج إلى ضمادات لاصقة بأحجام مختلفة لصندوق الإسعافات في البيت.",
+        "en": "Hello, I need adhesive bandages in different sizes for the first aid box at home.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "هذه العلبة فيها أحجام صغيرة وكبيرة، وهي مقاومة للماء أيضاً.",
+        "en": "This box has small and large sizes, and they are water-resistant too.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل لديكم أيضاً مناديل مطهرة وشريط لاصق طبي؟",
+        "en": "Do you also have antiseptic wipes and medical tape?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "نعم، على الرف المجاور، وسأحضر لك علبة من كل نوع.",
+        "en": "Yes, on the next shelf. I will bring you a pack of each.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "شكراً، متى تغلق الصيدلية في أيام الجمعة؟",
+        "en": "Thank you. When does the pharmacy close on Fridays?",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "نغلق في الساعة التاسعة مساءً، ونفتح صباحاً في الساعة الثامنة.",
+        "en": "We close at nine in the evening and open at eight in the morning.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "كيف يدعم المصمم ظهره؟",
+        "en": "How should the designer support his back?"
+      },
+      {
+        "ar": "متى سيمشي المصمم خلال عمله؟",
+        "en": "When will the designer walk during work?"
+      }
+    ],
+    "id": "D0078",
+    "level": "B1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "غرفة عمل في المنزل",
+    "setting_en": "In a home office",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "مصمم",
+        "role_en": "Designer"
+      },
+      {
+        "id": "B",
+        "role_ar": "معالجة حركة",
+        "role_en": "Movement therapist"
+      }
+    ],
+    "title_ar": "وضعية الجلوس والتمدد",
+    "title_en": "Sitting Posture and Stretching",
+    "topic_tags": [
+      "health",
+      "posture",
+      "desk"
+    ],
+    "turns": [
+      {
+        "ar": "أجلس ساعات طويلة، ثم أشعر بشدّ في رقبتي وكتفيّ.",
+        "en": "I sit for long hours and then feel tightness in my neck and shoulders.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "ارفع الشاشة، وادعم أسفل ظهرك، واجعل قدميك ثابتتين على الأرض.",
+        "en": "Raise the screen, support your lower back, and keep your feet flat on the floor.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل التمدد القصير خلال اليوم يكفي؟",
+        "en": "Is brief stretching during the day enough?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "يساعد كثيراً إذا تكرر، مع المشي القصير وتغيير الوضعية بانتظام.",
+        "en": "It helps a lot if repeated, along with short walks and regularly changing position.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "سأجعل اجتماعاتي الهاتفية القصيرة أثناء المشي في الغرفة.",
+        "en": "I will take my short phone meetings while walking around the room.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "فكرة عملية، وراقب جسمك ولا تتجاهل الإشارات المتكررة.",
+        "en": "That is a practical idea. Pay attention to your body and do not ignore repeated signals.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "ماذا نفرك أثناء غسل اليدين؟",
+        "en": "What do we scrub while washing our hands?"
+      },
+      {
+        "ar": "كم تستغرق عملية الغسل؟",
+        "en": "How long does handwashing take?"
+      }
+    ],
+    "id": "D0079",
+    "level": "A1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "صف دراسي",
+    "setting_en": "In a classroom",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "معلمة",
+        "role_en": "Teacher"
+      },
+      {
+        "id": "B",
+        "role_ar": "طالب",
+        "role_en": "Student"
+      }
+    ],
+    "title_ar": "غسل اليدين في المدرسة",
+    "title_en": "Handwashing at School",
+    "topic_tags": [
+      "health",
+      "hygiene",
+      "school"
+    ],
+    "turns": [
+      {
+        "ar": "قبل تناول الطعام، ماذا نفعل دائماً يا عمر؟",
+        "en": "Before eating, what do we always do, Omar?",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "نغسل أيدينا بالماء والصابون جيداً.",
+        "en": "We wash our hands well with soap and water.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "صحيح، ونفرك بين الأصابع وظهر اليدين أيضاً.",
+        "en": "Correct, and we scrub between the fingers and the backs of the hands too.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "وكم نستمر في الغسل؟",
+        "en": "And how long do we keep washing?",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "نحو عشرين ثانية، ثم نجفف بمنشفة نظيفة.",
+        "en": "About twenty seconds, then we dry them with a clean towel.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "سأذكر زملائي قبل الغداء اليوم.",
+        "en": "I will remind my classmates before lunch today.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "كم ساعة يلزم الصيام قبل الفحص؟",
+        "en": "How many hours of fasting are needed before the test?"
+      },
+      {
+        "ar": "ما المشروبات التي ينبغي تجنبها؟",
+        "en": "Which drinks should be avoided?"
+      }
+    ],
+    "id": "D0080",
+    "level": "B1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "formal",
+    "setting_ar": "مختبر تحاليل",
+    "setting_en": "At a medical laboratory",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "مراجع",
+        "role_en": "Patient"
+      },
+      {
+        "id": "B",
+        "role_ar": "موظفة المختبر",
+        "role_en": "Lab employee"
+      }
+    ],
+    "title_ar": "الاستعداد لفحص مخبري",
+    "title_en": "Preparing for a Lab Test",
+    "topic_tags": [
+      "health",
+      "lab",
+      "appointment"
+    ],
+    "turns": [
+      {
+        "ar": "لدي موعد فحص مخبري غداً صباحاً، وأريد التأكد من التعليمات.",
+        "en": "I have a lab test appointment tomorrow morning and want to confirm the instructions.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "بحسب طلب الطبيب، يلزم الصيام عن الطعام ثماني ساعات قبل الفحص.",
+        "en": "According to the doctor's request, you need to fast from food for eight hours before the test.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل يمكنني شرب الماء خلال الصيام؟",
+        "en": "May I drink water during the fast?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "نعم، الماء مسموح، لكن تجنب العصير والمشروبات المنبهة.",
+        "en": "Yes, water is allowed, but avoid juice and caffeinated drinks.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "ومتى تظهر النتائج عادة؟",
+        "en": "And when do results usually come out?",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "تصلك رسالة عند جاهزيتها، ويراجعها الطبيب معك في موعدك التالي.",
+        "en": "You will receive a message when they are ready, and the doctor will review them with you at your next appointment.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "أين وجدت القارئة الكتاب؟",
+        "en": "Where did the reader find the book?"
+      },
+      {
+        "ar": "كيف يمكن تجديد الاستعارة؟",
+        "en": "How can the loan be renewed?"
+      }
+    ],
+    "id": "D0081",
+    "level": "A1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "مكتبة عامة",
+    "setting_en": "In a public library",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "قارئة",
+        "role_en": "Reader"
+      },
+      {
+        "id": "B",
+        "role_ar": "أمين المكتبة",
+        "role_en": "Librarian"
+      }
+    ],
+    "title_ar": "استعارة كتاب من المكتبة",
+    "title_en": "Borrowing a Book from the Library",
+    "topic_tags": [
+      "study",
+      "library",
+      "book"
+    ],
+    "turns": [
+      {
+        "ar": "أبحث عن كتاب مبسط عن تاريخ الخرائط.",
+        "en": "I am looking for a simple book about the history of maps.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "يوجد كتاب مصور في قسم الجغرافيا على الرف الثالث.",
+        "en": "There is an illustrated book in the geography section on the third shelf.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "وجدته، هل يمكنني استعارته لأسبوعين؟",
+        "en": "I found it. May I borrow it for two weeks?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "نعم، ويمكنك تجديد الاستعارة عبر موقع المكتبة إن لم يحجزه قارئ آخر.",
+        "en": "Yes, and you can renew the loan on the library website if no other reader has reserved it.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل توجد قاعة هادئة للقراءة في الطابق العلوي؟",
+        "en": "Is there a quiet reading room upstairs?",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "نعم، وتفتح حتى الساعة الثامنة مساءً في أيام الأسبوع.",
+        "en": "Yes, and it is open until eight in the evening on weekdays.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "كيف سيقسم الطالبان الفصول؟",
+        "en": "How will the students divide the chapters?"
+      },
+      {
+        "ar": "متى يلتقيان في المكتبة؟",
+        "en": "When will they meet in the library?"
+      }
+    ],
+    "id": "D0082",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "informal",
+    "setting_ar": "مقهى قرب الجامعة",
+    "setting_en": "At a cafe near the university",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "طالبة",
+        "role_en": "Student"
+      },
+      {
+        "id": "B",
+        "role_ar": "زميل دراسة",
+        "role_en": "Study partner"
+      }
+    ],
+    "title_ar": "تنظيم مجموعة دراسة",
+    "title_en": "Organizing a Study Group",
+    "topic_tags": [
+      "study",
+      "group",
+      "schedule"
+    ],
+    "turns": [
+      {
+        "ar": "هل ندرس معاً للامتحان؟ امتحان الأحياء بعد أسبوعين، وأقترح أن ندرس معاً مرتين كل أسبوع.",
+        "en": "Shall we study together for the exam? The biology exam is in two weeks, and I suggest we study together twice a week.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "أوافق، لكن لنقسم الفصول بيننا ونشرحها لبعضنا بعضاً.",
+        "en": "I agree, but let us divide the chapters between us and explain them to each other.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "أبدأ أنا بفصل الخلية، وتأخذ أنت فصل الوراثة.",
+        "en": "I will start with the cell chapter, and you take the genetics chapter.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "وفي نهاية كل جلسة نختبر أنفسنا بأسئلة قصيرة.",
+        "en": "And at the end of each session, we will quiz ourselves with short questions.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "نلتقي في المكتبة يومي الأحد والأربعاء بعد المحاضرات.",
+        "en": "We will meet in the library on Sundays and Wednesdays after lectures.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "اتفقنا، وسأجهز بطاقات مراجعة للفصل الأول الليلة.",
+        "en": "Agreed, and I will prepare review cards for the first chapter tonight.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "ما المطلوب في السؤال الأخير؟",
+        "en": "What does the last question require?"
+      },
+      {
+        "ar": "كيف ينظم الطالب المقارنة؟",
+        "en": "How should the student organize the comparison?"
+      }
+    ],
+    "id": "D0083",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "formal",
+    "setting_ar": "صف بعد انتهاء الدرس",
+    "setting_en": "In a classroom after the lesson",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "طالب",
+        "role_en": "Student"
+      },
+      {
+        "id": "B",
+        "role_ar": "معلم",
+        "role_en": "Teacher"
+      }
+    ],
+    "title_ar": "سؤال المعلم عن الواجب",
+    "title_en": "Asking the Teacher About Homework",
+    "topic_tags": [
+      "study",
+      "homework",
+      "teacher"
+    ],
+    "turns": [
+      {
+        "ar": "أستاذ، لم أفهم المطلوب في السؤال الأخير من الواجب.",
+        "en": "Teacher, I did not understand what the last homework question asks for.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "المطلوب أن تقارن بين مدينتين من حيث المناخ وعدد السكان.",
+        "en": "You need to compare two cities in terms of climate and population.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل أكتب المقارنة في فقرة واحدة أم في جدول؟",
+        "en": "Should I write the comparison in one paragraph or in a table?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "ابدأ بجدول للتنظيم، ثم اكتب فقرة تلخص أهم الفروق.",
+        "en": "Start with a table to organize, then write a paragraph summarizing the main differences.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "وهل أذكر مصدر المعلومات في نهاية الواجب؟",
+        "en": "Should I mention the source of the information at the end?",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "نعم، ذكر المصدر جزء مهم من العمل الجيد.",
+        "en": "Yes, citing the source is an important part of good work.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "متى موعد المقابلة؟",
+        "en": "When is the interview?"
+      },
+      {
+        "ar": "من ستقابل المرشحة؟",
+        "en": "Whom will the candidate meet?"
+      }
+    ],
+    "id": "D0084",
+    "level": "B1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "formal",
+    "setting_ar": "مكالمة هاتفية مع شركة",
+    "setting_en": "A phone call with a company",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "مرشحة لوظيفة",
+        "role_en": "Job candidate"
+      },
+      {
+        "id": "B",
+        "role_ar": "مسؤول التوظيف",
+        "role_en": "Recruitment officer"
+      }
+    ],
+    "title_ar": "تحديد موعد مقابلة عمل",
+    "title_en": "Scheduling a Job Interview",
+    "topic_tags": [
+      "work",
+      "interview",
+      "schedule"
+    ],
+    "turns": [
+      {
+        "ar": "شكراً لاتصالكم، يسعدني حضور مقابلة لوظيفة منسقة مشاريع.",
+        "en": "Thank you for calling. I would be pleased to attend an interview for the project coordinator position.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "نقترح يوم الثلاثاء في الساعة الحادية عشرة صباحاً في مقرنا الرئيسي.",
+        "en": "We suggest Tuesday at eleven in the morning at our main office.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "الموعد مناسب، فهل تستغرق المقابلة أكثر من ساعة؟",
+        "en": "That time works. Will the interview take more than an hour?",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "نحو خمس وأربعين دقيقة، وستقابلين مديرة القسم وعضواً من فريق المشاريع.",
+        "en": "About forty-five minutes, and you will meet the department manager and a member of the projects team.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل أحضر نسخة مطبوعة من سيرتي الذاتية؟",
+        "en": "Should I bring a printed copy of my resume?",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "نعم من فضلك، وسنرسل إليك العنوان وتفاصيل الوصول بالبريد الإلكتروني.",
+        "en": "Yes, please, and we will email you the address and directions.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "ما النقاط الثلاث في الاجتماع؟",
+        "en": "What are the three points in the meeting?"
+      },
+      {
+        "ar": "ماذا يحضر كل شخص معه؟",
+        "en": "What should each person bring?"
+      }
+    ],
+    "id": "D0085",
+    "level": "B1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "قاعة اجتماعات",
+    "setting_en": "In a meeting room",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "مديرة فريق",
+        "role_en": "Team manager"
+      },
+      {
+        "id": "B",
+        "role_ar": "عضو فريق",
+        "role_en": "Team member"
+      }
+    ],
+    "title_ar": "جدول أعمال اجتماع الفريق",
+    "title_en": "A Team Meeting Agenda",
+    "topic_tags": [
+      "work",
+      "meeting",
+      "agenda"
+    ],
+    "turns": [
+      {
+        "ar": "ما أهم نقاط اجتماع الغد؟ اجتماع الغد قصير، فلنركز على ثلاث نقاط فقط.",
+        "en": "What are the key points for tomorrow's meeting? Tomorrow's meeting is short, so let us focus on just three points.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "أقترح البدء بمراجعة تقدم المشروع، ثم توزيع مهام الأسبوع المقبل.",
+        "en": "I suggest starting with a review of the project's progress, then assigning next week's tasks.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "ونضيف نقطة عن تأخر تسليم التصاميم وكيفية معالجته.",
+        "en": "And we will add a point about the delayed design delivery and how to address it.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "سأرسل جدول الأعمال إلى الجميع قبل نهاية اليوم.",
+        "en": "I will send the agenda to everyone before the end of the day.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "اطلب من كل شخص إحضار تحديث من سطرين عن مهمته.",
+        "en": "Ask each person to bring a two-line update on their task.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "بهذا ننهي في الوقت المحدد ونخرج بقرارات واضحة.",
+        "en": "That way we will finish on time and leave with clear decisions.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "كيف تجمع الموظفة مبيعات الشهر؟",
+        "en": "How does the employee total the month's sales?"
+      },
+      {
+        "ar": "كيف تثبت صف العناوين؟",
+        "en": "How does she freeze the header row?"
+      }
+    ],
+    "id": "D0086",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "informal",
+    "setting_ar": "مكتب مفتوح",
+    "setting_en": "In an open office",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "موظفة جديدة",
+        "role_en": "New employee"
+      },
+      {
+        "id": "B",
+        "role_ar": "زميل",
+        "role_en": "Colleague"
+      }
+    ],
+    "title_ar": "مساعدة في جدول بيانات",
+    "title_en": "Help with a Spreadsheet",
+    "topic_tags": [
+      "work",
+      "spreadsheet",
+      "help"
+    ],
+    "turns": [
+      {
+        "ar": "هل يمكنك مساعدتي؟ أريد جمع مبيعات كل شهر في هذا الجدول.",
+        "en": "Can you help me? I want to total each month's sales in this spreadsheet.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "استخدمي دالة الجمع وحددي خلايا الشهر الواحد فقط.",
+        "en": "Use the sum function and select only the cells for one month.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "ظهر المجموع، لكن الأرقام بلا فواصل آلاف.",
+        "en": "The total appeared, but the numbers have no thousand separators.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "غيّري تنسيق الخلايا إلى رقم، وستصبح القراءة أسهل.",
+        "en": "Change the cell format to number, and it will become easier to read.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "وأريد تثبيت صف العناوين عند التمرير إلى الأسفل.",
+        "en": "I also want to freeze the header row when scrolling down.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "من قائمة العرض اختاري تجميد الصف العلوي، وانتهى الأمر.",
+        "en": "From the view menu, choose freeze top row, and you are done.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "كم ساعة تحتاج الدورة أسبوعياً؟",
+        "en": "How many hours does the course need weekly?"
+      },
+      {
+        "ar": "على ماذا يعتمد المشروع النهائي؟",
+        "en": "What is the final project based on?"
+      }
+    ],
+    "id": "D0087",
+    "level": "A2",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "حديث بين زميلين",
+    "setting_en": "A conversation between colleagues",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "موظف",
+        "role_en": "Employee"
+      },
+      {
+        "id": "B",
+        "role_ar": "زميلة",
+        "role_en": "Colleague"
+      }
+    ],
+    "title_ar": "التسجيل في دورة عبر الإنترنت",
+    "title_en": "Enrolling in an Online Course",
+    "topic_tags": [
+      "study",
+      "online_course",
+      "enrollment"
+    ],
+    "turns": [
+      {
+        "ar": "وجدت دورة قصيرة في تحليل البيانات تبدأ الأسبوع المقبل.",
+        "en": "I found a short data analysis course that starts next week.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "كم ساعة تحتاج كل أسبوع؟ فجدولك مزدحم أصلاً.",
+        "en": "How many hours does it need each week? Your schedule is already busy.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "ثلاث ساعات موزعة على دروس مسجلة وواجب عملي واحد.",
+        "en": "Three hours spread across recorded lessons and one practical assignment.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "هل تمنح الدورة شهادة عند إتمام المشروع النهائي؟",
+        "en": "Does the course give a certificate upon completing the final project?",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "نعم، والمشروع يعتمد على بيانات حقيقية من شركات صغيرة.",
+        "en": "Yes, and the project is based on real data from small companies.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "سجل إذن، وشاركني ملخص كل درس لأتعلم معك.",
+        "en": "Enroll then, and share a summary of each lesson so I can learn with you.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "كيف يختصر المقدم شرائحه؟",
+        "en": "How should the presenter shorten his slides?"
+      },
+      {
+        "ar": "ما ترتيب العرض المقترح؟",
+        "en": "What is the suggested order of the presentation?"
+      }
+    ],
+    "id": "D0088",
+    "level": "B1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "neutral",
+    "setting_ar": "مكتب قبل اجتماع مهم",
+    "setting_en": "In an office before an important meeting",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "مقدم عرض",
+        "role_en": "Presenter"
+      },
+      {
+        "id": "B",
+        "role_ar": "زميلة",
+        "role_en": "Colleague"
+      }
+    ],
+    "title_ar": "التحضير لعرض تقديمي",
+    "title_en": "Preparing a Presentation",
+    "topic_tags": [
+      "work",
+      "presentation",
+      "preparation"
+    ],
+    "turns": [
+      {
+        "ar": "عرضي غداً عشر دقائق فقط، لكن شرائحي كثيرة جداً.",
+        "en": "My presentation tomorrow is only ten minutes, but I have far too many slides.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "اختصر إلى فكرة رئيسية واحدة في كل شريحة، واحذف التفاصيل الزائدة.",
+        "en": "Cut it down to one main idea per slide and remove extra details.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "سأبدأ بمشكلة العميل، ثم الحل، ثم النتائج المتوقعة.",
+        "en": "I will start with the client's problem, then the solution, then the expected results.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "ترتيب مقنع، وتدرّب بصوت مرتفع مع مؤقت حتى تضبط الإيقاع.",
+        "en": "That is a convincing order. Practice out loud with a timer to get the pacing right.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "هل تراجعين الشريحة الأخيرة؟ فيها دعوة واضحة للخطوة التالية.",
+        "en": "Will you review the last slide? It has a clear call for the next step.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "بكل سرور، أرسلها الآن وسأرد عليك قبل العصر.",
+        "en": "Gladly. Send it now and I will reply before the afternoon.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "ماذا طلبت مسؤولة المكتب؟",
+        "en": "What did the office manager order?"
+      },
+      {
+        "ar": "متى يصل التوصيل؟",
+        "en": "When will the delivery arrive?"
+      }
+    ],
+    "id": "D0089",
+    "level": "A1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "formal",
+    "setting_ar": "مكالمة مع متجر قرطاسية",
+    "setting_en": "A phone call with a stationery store",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "مسؤولة مكتب",
+        "role_en": "Office manager"
+      },
+      {
+        "id": "B",
+        "role_ar": "بائع",
+        "role_en": "Salesperson"
+      }
+    ],
+    "title_ar": "طلب مستلزمات مكتبية",
+    "title_en": "Ordering Office Supplies",
+    "topic_tags": [
+      "work",
+      "supplies",
+      "order"
+    ],
+    "turns": [
+      {
+        "ar": "نحتاج إلى أوراق طباعة وأقلام زرقاء ودفاتر ملاحظات لقسمنا.",
+        "en": "We need printing paper, blue pens, and notebooks for our department.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "كلها متوفرة، فهل تفضلين التوصيل أم الاستلام من المتجر؟",
+        "en": "All are available. Would you prefer delivery or pickup from the store?",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "التوصيل إلى مكتبنا غداً صباحاً إن أمكن.",
+        "en": "Delivery to our office tomorrow morning, if possible.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "يمكننا التوصيل قبل الساعة العاشرة، وسنرسل فاتورة مفصلة.",
+        "en": "We can deliver before ten o'clock and will send a detailed invoice.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "أضف أيضاً علبة مشابك ورق كبيرة من فضلك.",
+        "en": "Please also add a box of large paper clips.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "أضفتها إلى الطلب، وسيصلك تأكيد قبل خروج سيارة التوصيل.",
+        "en": "I have added it to the order, and you will receive a confirmation before the delivery vehicle leaves.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  },
+  {
+    "follow_up_questions": [
+      {
+        "ar": "كم أولوية تكتب المطوّرة في بداية اليوم؟",
+        "en": "How many priorities does the developer write at the start of the day?"
+      },
+      {
+        "ar": "كيف تنهي يوم عملها؟",
+        "en": "How does she end her workday?"
+      }
+    ],
+    "id": "D0090",
+    "level": "B1",
+    "link_status": "topic_tags_only",
+    "native_reviewed": false,
+    "proprietary_safe": true,
+    "register": "informal",
+    "setting_ar": "مكالمة مرئية بين زميلين",
+    "setting_en": "A video call between colleagues",
+    "speakers": [
+      {
+        "id": "A",
+        "role_ar": "مطوّرة برمجيات",
+        "role_en": "Software developer"
+      },
+      {
+        "id": "B",
+        "role_ar": "زميل",
+        "role_en": "Colleague"
+      }
+    ],
+    "title_ar": "تنظيم يوم العمل عن بعد",
+    "title_en": "Organizing a Remote Workday",
+    "topic_tags": [
+      "work",
+      "remote",
+      "time_management"
+    ],
+    "turns": [
+      {
+        "ar": "كيف أنظم يوم عملي من البيت؟ عندما أعمل من البيت تتداخل المهام وأنسى أخذ استراحات.",
+        "en": "How can I organize my workday from home? When I work from home, tasks overlap and I forget to take breaks.",
+        "n": 1,
+        "speaker": "A"
+      },
+      {
+        "ar": "ابدئي اليوم بكتابة ثلاث أولويات فقط على ورقة أمامك.",
+        "en": "Start the day by writing just three priorities on a sheet in front of you.",
+        "n": 2,
+        "speaker": "B"
+      },
+      {
+        "ar": "وأغلق التنبيهات أثناء فترات التركيز العميق.",
+        "en": "And I will turn off notifications during deep focus periods.",
+        "n": 3,
+        "speaker": "A"
+      },
+      {
+        "ar": "ثم راجعي الرسائل في أوقات محددة بدل متابعتها طوال اليوم.",
+        "en": "Then check messages at set times instead of following them all day.",
+        "n": 4,
+        "speaker": "B"
+      },
+      {
+        "ar": "سأنهي اليوم بتدوين ما أنجزته وما ينتظر الغد.",
+        "en": "I will end the day by noting what I finished and what waits for tomorrow.",
+        "n": 5,
+        "speaker": "A"
+      },
+      {
+        "ar": "بهذه الطريقة تفصلين بوضوح بين وقت العمل ووقت الراحة.",
+        "en": "That way you clearly separate work time from rest time.",
+        "n": 6,
+        "speaker": "B"
+      }
+    ],
+    "unknowns": [],
+    "vocabulary_links": []
+  }
+]
