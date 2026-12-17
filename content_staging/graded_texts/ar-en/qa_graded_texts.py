@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""QA for graded_texts ar/en batch GT002 + GT021-GT050 (muse-agent4).
+"""QA for graded_texts ar/en batch GT051-GT080 (muse-agent4).
 
 Checks counts/IDs, level distribution, English word-count ranges per level,
 vocabulary/question structure with documented answers, flags, U+FFFD,
@@ -14,8 +14,8 @@ from collections import Counter
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-EXPECTED_IDS = ["GT002"] + [f"GT{n:03d}" for n in range(21, 51)]
-EXPECTED_LEVELS = {"A1": 8, "A2": 9, "B1": 8, "B2": 6}
+EXPECTED_IDS = [f"GT{n:03d}" for n in range(51, 81)]
+EXPECTED_LEVELS = {"A1": 8, "A2": 8, "B1": 8, "B2": 6}
 WORD_RANGES = {"A1": (50, 75), "A2": (60, 90), "B1": (80, 100), "B2": (90, 120)}
 
 BANNED_EN = [
@@ -35,6 +35,11 @@ INNOCENT_EN = [
     "The class drank water from a glass in the passage.",
     "A classic songbird sat near the classroom window.",
 ]
+
+# Batch-1 (GT002+GT021-GT050) titles/tags embedded for standalone overlap QA.
+PREV_TITLES_EN = ['a bus ride to the city', 'a computer class for adults', 'a day in the park', 'a quiet morning', 'a rainy day at school', 'a small shop', 'a study plan that works', 'a visit to the dentist', 'a walk by the river', 'at the market', 'building a bridge', 'cleaning the beach', 'cooking vegetable soup', 'designing a city park', 'fixing a broken phone screen', 'helping a neighbour', 'learning to ride a bicycle', 'my garden', 'my school bag', 'on the farm', 'reading a map', 'recycling in our street', 'saving water in a dry town', "the baker's morning", 'the four seasons', 'the night train driver', 'the post office', 'the small library', 'the train journey', 'the value of sleep', 'why museums matter']
+PREV_TITLES_AR = ['إصلاح شاشة هاتف مكسورة', 'إعادة التدوير في شارعنا', 'الفصول الأربعة', 'المكتبة الصغيرة', 'بناء جسر', 'تصميم حديقة مدينة', 'تعلم ركوب الدراجة', 'تنظيف الشاطئ', 'توفير الماء في بلدة جافة', 'حديقتي', 'حقيبتي المدرسية', 'خطة دراسة ناجحة', 'درس حاسوب للبالغين', 'رحلة القطار', 'رحلة بالحافلة إلى المدينة', 'زيارة إلى طبيب الأسنان', 'سائق قطار الليل', 'صباح الخباز', 'صباح هادئ', 'طبخ حساء الخضار', 'في السوق', 'في المزرعة', 'قراءة الخريطة', 'قيمة النوم', 'لماذا تهم المتاحف', 'متجر صغير', 'مساعدة جار', 'مكتب البريد', 'نزهة قرب النهر', 'يوم في الحديقة العامة', 'يوم ممطر في المدرسة']
+PREV_TAGS = ['adults', 'animals', 'bag', 'bakery', 'beach', 'bicycle', 'books', 'bridge', 'bus', 'city', 'communication', 'community', 'computer', 'cooking', 'daily_life', 'dentist', 'design', 'education', 'engineering', 'environment', 'exam', 'family', 'farm', 'food', 'garden', 'geography', 'habits', 'health', 'helping', 'history', 'learning', 'leisure', 'library', 'map', 'market', 'morning', 'museum', 'nature', 'neighbourhood', 'neighbours', 'park', 'phone', 'post', 'rain', 'reading', 'recycling', 'repair', 'river', 'routine', 'safety', 'school', 'seasons', 'shop', 'shopping', 'skills', 'sleep', 'study', 'technology', 'town', 'train', 'travel', 'volunteers', 'water', 'weather', 'work']
 
 
 def banned_hits_en(text):
@@ -73,15 +78,15 @@ def negative_test():
 def main():
     errors = []
     data = json.loads(
-        (HERE / "graded_texts_GT002_GT021-GT050.json").read_text(encoding="utf-8"))
+        (HERE / "graded_texts_GT051-GT080.json").read_text(encoding="utf-8"))
     records = data["records"]
 
     if data.get("schema_status") != "proposed_v1_pending_aml_approval":
         errors.append("schema_status not declared as pending Amal approval")
     if data.get("overlap_with_original") != "UNKNOWN":
         errors.append("overlap_with_original not declared UNKNOWN")
-    if len(records) != 31:
-        errors.append(f"count {len(records)} != 31")
+    if len(records) != 30:
+        errors.append(f"count {len(records)} != 30")
     ids = [r["id"] for r in records]
     if ids != EXPECTED_IDS:
         errors.append(f"IDs mismatch: {ids}")
@@ -153,6 +158,49 @@ def main():
             hits = banned_hits_ar(f)
             if hits:
                 errors.append(f"{rid}: banned AR roots {hits}")
+
+
+    # Overlap with batch 1: exact titles/tags must not repeat; titles unique.
+    seen_titles = set()
+    for r in records:
+        if r["title_en"].lower() in PREV_TITLES_EN:
+            errors.append(f"{r['id']}: title_en repeats batch1")
+        if r["title_ar"] in PREV_TITLES_AR:
+            errors.append(f"{r['id']}: title_ar repeats batch1")
+        tag_overlap = sorted(set(r["tags"]) & set(PREV_TAGS))
+        if tag_overlap:
+            errors.append(f"{r['id']}: tags overlap batch1 {tag_overlap}")
+        key = r["title_en"].lower()
+        if key in seen_titles:
+            errors.append(f"{r['id']}: duplicate title_en in batch")
+        seen_titles.add(key)
+        # Key vocabulary must occur in the text (stem-prefix match).
+        text_low = r["text_en"].lower()
+        for v in r["vocabulary"]:
+            stem = v["en"].lower().split()[0][:4]
+            if stem not in text_low:
+                errors.append(f"{r['id']}: vocab '{v['en']}' not in text")
+    # Text similarity vs batch 1 when the sibling staging file is present.
+    sibling = (HERE.parents[3] / "staging6" / "content_staging" /
+               "graded_texts" / "ar-en" /
+               "graded_texts_GT002_GT021-GT050.json")
+    max_sim = None
+    if sibling.exists():
+        prev_records = json.loads(
+            sibling.read_text(encoding="utf-8"))["records"]
+        def words(t):
+            return set(re.findall(r"[a-z']+", t.lower()))
+        max_sim = 0.0
+        for r in records:
+            wr = words(r["text_en"])
+            for p in prev_records:
+                wp = words(p["text_en"])
+                sim = len(wr & wp) / max(1, len(wr | wp))
+                max_sim = max(max_sim, sim)
+        if max_sim >= 0.35:
+            errors.append(f"text similarity vs batch1 {max_sim:.3f} >= 0.35")
+    print(f"overlap_batch1: title/tag exact=0 checked, "
+          f"max_text_jaccard={max_sim if max_sim is None else round(max_sim,3)}")
 
     caught, total, innocent_hits = negative_test()
     print(f"texts={len(records)} levels={dict(sorted(levels.items()))} "

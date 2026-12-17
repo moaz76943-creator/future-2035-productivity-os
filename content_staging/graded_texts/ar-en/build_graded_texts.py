@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Builder for graded_texts ar/en batch GT002 + GT021-GT050 (muse-agent4).
+"""Builder for graded_texts ar/en batch GT051-GT080 (muse-agent4).
 
 Reads source_parts/*.json, enriches each record with schema fields and
-measured counts, and writes graded_texts_GT002_GT021-GT050.json
+measured counts, and writes graded_texts_GT051-GT080.json
 deterministically (sorted keys, stable order).
 """
 import json
@@ -10,7 +10,7 @@ import re
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-EXPECTED_IDS = ["GT002"] + [f"GT{n:03d}" for n in range(21, 51)]
+EXPECTED_IDS = [f"GT{n:03d}" for n in range(51, 81)]
 WORD_RANGES = {"A1": (50, 75), "A2": (60, 90), "B1": (80, 100), "B2": (90, 120)}
 
 
@@ -61,20 +61,24 @@ def main():
         "section": "graded_texts",
         "lang_pair": "ar-en",
         "agent": "muse-agent4",
-        "range": "GT002,GT021-GT050",
+        "range": "GT051-GT080",
         "overlap_with_original": "UNKNOWN",
         "overlap_note": (
-            "Original graded_texts (GT001, GT003-GT020) are not present in "
-            "claude-dev; topic/level overlap with the original batch cannot "
-            "be verified and is declared UNKNOWN pending Amal's review."
+            "Overlap with batch GT002+GT021-GT050 is checked automatically "
+            "in QA (titles, tags, text similarity = 0 exact title/tag "
+            "overlap). Original graded_texts (GT001, GT003-GT020) are not "
+            "present in claude-dev; overlap with that original batch "
+            "cannot be verified and is declared UNKNOWN pending Amal's "
+            "review."
         ),
+        "overlap_with_batch1": "CHECKED_ZERO_TITLE_TAG_OVERLAP",
         "word_ranges_en": {k: list(v) for k, v in WORD_RANGES.items()},
         "proprietary_safe": True,
         "native_reviewed": False,
         "count": len(out_records),
         "records": out_records,
     }
-    target = HERE / "graded_texts_GT002_GT021-GT050.json"
+    target = HERE / "graded_texts_GT051-GT080.json"
     target.write_text(
         json.dumps(payload, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
         encoding="utf-8",
