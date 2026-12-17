@@ -1,0 +1,1440 @@
+{
+  "meta": {
+    "language": "pt",
+    "locale": "pt-BR",
+    "section": "prepositions",
+    "schema_status": "SCHEMA_UNKNOWN_PENDING_AMAL",
+    "schema_version": 1,
+    "count": 67,
+    "proprietary_safe": true,
+    "native_reviewed": false,
+    "generated_by": "build_pt_prepositions.py"
+  },
+  "records": [
+    {
+      "id": "pt-pr-001",
+      "form_pt": "a",
+      "kind_ar": "حرف جر أساسي",
+      "note_ar": "يدل على الاتجاه والوقت والمسافة، ويندمج مع أداة التعريف.",
+      "uses": [
+        {
+          "sense_ar": "اتجاه نحو مكان",
+          "example_pt": "Vou a São Paulo amanhã.",
+          "example_ar": "أذهب إلى ساو باولو غداً."
+        },
+        {
+          "sense_ar": "وقت محدد بالساعة",
+          "example_pt": "A aula começa às oito.",
+          "example_ar": "يبدأ الدرس في الساعة الثامنة."
+        },
+        {
+          "sense_ar": "مسافة أو بعد",
+          "example_pt": "A escola fica a dois quilômetros daqui.",
+          "example_ar": "تقع المدرسة على بعد كيلومترين من هنا."
+        },
+        {
+          "sense_ar": "طريقة أو وسيلة في تعبيرات ثابتة",
+          "example_pt": "Ele anda a pé todos os dias.",
+          "example_ar": "يمشي على قدميه كل يوم."
+        },
+        {
+          "sense_ar": "بعد مدة قصيرة في تركيب ثابت",
+          "example_pt": "Volto daqui a pouco.",
+          "example_ar": "أعود بعد قليل."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-002",
+      "form_pt": "ante",
+      "kind_ar": "حرف جر أساسي",
+      "note_ar": "صيغة رسمية أدبية بمعنى أمام أو إزاء، قليلة في الكلام اليومي.",
+      "uses": [
+        {
+          "sense_ar": "أمام شيء أو شخص بصيغة رسمية",
+          "example_pt": "Ele parou ante a porta fechada.",
+          "example_ar": "وقف أمام الباب المغلق."
+        },
+        {
+          "sense_ar": "إزاء موقف أو مشكلة",
+          "example_pt": "Ante o problema, ele ficou calado.",
+          "example_ar": "إزاء المشكلة بقي صامتاً."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-003",
+      "form_pt": "após",
+      "kind_ar": "حرف جر أساسي",
+      "note_ar": "يدل على ما يأتي بعد حدث أو وقت، وهو رسمي نسبياً.",
+      "uses": [
+        {
+          "sense_ar": "بعد حدث",
+          "example_pt": "Após a aula, vou para casa.",
+          "example_ar": "بعد الدرس أذهب إلى البيت."
+        },
+        {
+          "sense_ar": "بعد وقت محدد",
+          "example_pt": "Após o almoço, ele descansa.",
+          "example_ar": "بعد الغداء يستريح."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-004",
+      "form_pt": "até",
+      "kind_ar": "حرف جر أساسي",
+      "note_ar": "يدل على نهاية المكان أو الوقت أو الحد الأقصى.",
+      "uses": [
+        {
+          "sense_ar": "نهاية مكان",
+          "example_pt": "Andamos até a praça.",
+          "example_ar": "مشينا حتى الساحة."
+        },
+        {
+          "sense_ar": "نهاية وقت",
+          "example_pt": "Trabalho até às seis.",
+          "example_ar": "أعمل حتى الساعة السادسة."
+        },
+        {
+          "sense_ar": "حد أقصى لعدد أو سعر",
+          "example_pt": "Posso pagar até cem reais.",
+          "example_ar": "أستطيع دفع مئة ريال كحد أقصى."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-005",
+      "form_pt": "com",
+      "kind_ar": "حرف جر أساسي",
+      "note_ar": "يدل على المصاحبة والأداة والطريقة، ويندمج مع ضمائر خاصة.",
+      "uses": [
+        {
+          "sense_ar": "مصاحبة شخص",
+          "example_pt": "Viajo com minha irmã.",
+          "example_ar": "أسافر مع أختي."
+        },
+        {
+          "sense_ar": "أداة يستعمل بها الفعل",
+          "example_pt": "Corto o pão com a faca.",
+          "example_ar": "أقطع الخبز بالسكين."
+        },
+        {
+          "sense_ar": "طريقة أو حال",
+          "example_pt": "Ele fala com calma.",
+          "example_ar": "يتكلم بهدوء."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-006",
+      "form_pt": "contra",
+      "kind_ar": "حرف جر أساسي",
+      "note_ar": "يدل على المعارضة أو الاصطدام أو الاتجاه المعاكس.",
+      "uses": [
+        {
+          "sense_ar": "معارضة رأي أو قرار",
+          "example_pt": "Sou contra esta decisão.",
+          "example_ar": "أنا ضد هذا القرار."
+        },
+        {
+          "sense_ar": "اصطدام بشيء",
+          "example_pt": "O carro bateu contra o muro.",
+          "example_ar": "اصطدمت السيارة بالجدار."
+        },
+        {
+          "sense_ar": "اتجاه معاكس لتيار",
+          "example_pt": "Nadamos contra a corrente.",
+          "example_ar": "سبحنا ضد التيار."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-007",
+      "form_pt": "de",
+      "kind_ar": "حرف جر أساسي",
+      "note_ar": "من أكثر الأدوات استعمالاً، ويدل على الملكية والأصل والمادة والسبب.",
+      "uses": [
+        {
+          "sense_ar": "ملكية أو انتماء",
+          "example_pt": "Este livro é do professor.",
+          "example_ar": "هذا الكتاب للمعلم."
+        },
+        {
+          "sense_ar": "أصل أو منشأ",
+          "example_pt": "Ela é de Curitiba.",
+          "example_ar": "هي من كوريتيبا."
+        },
+        {
+          "sense_ar": "مادة مصنوع منها الشيء",
+          "example_pt": "A mesa é de madeira.",
+          "example_ar": "الطاولة من الخشب."
+        },
+        {
+          "sense_ar": "مقدار أو محتوى",
+          "example_pt": "Um copo de água, por favor.",
+          "example_ar": "كوب ماء من فضلك."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-008",
+      "form_pt": "desde",
+      "kind_ar": "حرف جر أساسي",
+      "note_ar": "يدل على بداية زمن أو مكان يستمر إلى الحاضر.",
+      "uses": [
+        {
+          "sense_ar": "بداية زمن مستمرة",
+          "example_pt": "Moro aqui desde janeiro.",
+          "example_ar": "أسكن هنا منذ كانون الثاني."
+        },
+        {
+          "sense_ar": "بداية مكان في مسار",
+          "example_pt": "Andamos desde a estação até aqui.",
+          "example_ar": "مشينا من المحطة حتى هنا."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-009",
+      "form_pt": "em",
+      "kind_ar": "حرف جر أساسي",
+      "note_ar": "يدل على الوجود في مكان أو وقت، ويندمج مع أدوات التعريف والنكرة.",
+      "uses": [
+        {
+          "sense_ar": "وجود في مكان",
+          "example_pt": "Estou em casa agora.",
+          "example_ar": "أنا في البيت الآن."
+        },
+        {
+          "sense_ar": "وقت بشهر أو سنة",
+          "example_pt": "Viajo em janeiro.",
+          "example_ar": "أسافر في كانون الثاني."
+        },
+        {
+          "sense_ar": "حال أو طريقة",
+          "example_pt": "Ele trabalha em silêncio.",
+          "example_ar": "يعمل في صمت."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-010",
+      "form_pt": "entre",
+      "kind_ar": "حرف جر أساسي",
+      "note_ar": "يدل على ما بين شيئين أو وسط مجموعة.",
+      "uses": [
+        {
+          "sense_ar": "بين مكانين",
+          "example_pt": "A farmácia fica entre o banco e a escola.",
+          "example_ar": "تقع الصيدلية بين المصرف والمدرسة."
+        },
+        {
+          "sense_ar": "وسط مجموعة",
+          "example_pt": "Ele é o mais alto entre os irmãos.",
+          "example_ar": "هو الأطول بين الإخوة."
+        },
+        {
+          "sense_ar": "فترة بين وقتين",
+          "example_pt": "Chego entre oito e nove.",
+          "example_ar": "أصل بين الثامنة والتاسعة."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-011",
+      "form_pt": "para",
+      "kind_ar": "حرف جر أساسي",
+      "note_ar": "يدل على القصد والوجهة والغرض والموعد النهائي.",
+      "uses": [
+        {
+          "sense_ar": "وجهة بقصد البقاء",
+          "example_pt": "Vou para o Rio na sexta.",
+          "example_ar": "أذهب إلى ريو يوم الجمعة."
+        },
+        {
+          "sense_ar": "غرض أو هدف",
+          "example_pt": "Estudo para aprender.",
+          "example_ar": "أدرس لكي أتعلم."
+        },
+        {
+          "sense_ar": "موعد نهائي أو أجل",
+          "example_pt": "O trabalho é para amanhã.",
+          "example_ar": "الموعد النهائي للعمل غداً."
+        },
+        {
+          "sense_ar": "شخص موجه إليه الشيء",
+          "example_pt": "Este presente é para você.",
+          "example_ar": "هذه الهدية لك."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-012",
+      "form_pt": "perante",
+      "kind_ar": "حرف جر أساسي",
+      "note_ar": "صيغة رسمية بمعنى أمام جهة أو في حضورها.",
+      "uses": [
+        {
+          "sense_ar": "أمام جهة رسمية",
+          "example_pt": "Ele falou perante o diretor.",
+          "example_ar": "تكلم أمام المدير."
+        },
+        {
+          "sense_ar": "في مواجهة قانون أو قاعدة",
+          "example_pt": "Todos são iguais perante a lei.",
+          "example_ar": "الجميع متساوون أمام القانون."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-013",
+      "form_pt": "por",
+      "kind_ar": "حرف جر أساسي",
+      "note_ar": "يدل على السبب والوسيلة والمرور والمقابل والمدة التقريبية.",
+      "uses": [
+        {
+          "sense_ar": "سبب",
+          "example_pt": "Ele faltou por doença.",
+          "example_ar": "تغيب بسبب المرض."
+        },
+        {
+          "sense_ar": "مرور عبر مكان",
+          "example_pt": "Passamos pelo centro.",
+          "example_ar": "مررنا عبر وسط المدينة."
+        },
+        {
+          "sense_ar": "مقابل أو ثمن",
+          "example_pt": "Comprei o livro por vinte reais.",
+          "example_ar": "اشتريت الكتاب بعشرين ريالاً."
+        },
+        {
+          "sense_ar": "مدة أو فترة",
+          "example_pt": "Viajei por duas semanas.",
+          "example_ar": "سافرت لمدة أسبوعين."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-014",
+      "form_pt": "sem",
+      "kind_ar": "حرف جر أساسي",
+      "note_ar": "يدل على غياب شيء أو عدم وجوده.",
+      "uses": [
+        {
+          "sense_ar": "غياب شيء مادي",
+          "example_pt": "Café sem açúcar, por favor.",
+          "example_ar": "قهوة بلا سكر من فضلك."
+        },
+        {
+          "sense_ar": "غياب فعل أو حال",
+          "example_pt": "Ele saiu sem falar nada.",
+          "example_ar": "خرج دون أن يقول شيئاً."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-015",
+      "form_pt": "sob",
+      "kind_ar": "حرف جر أساسي",
+      "note_ar": "يدل على ما تحت شيء، وهو رسمي أكثر من تركيب فوق وتحت اليومي.",
+      "uses": [
+        {
+          "sense_ar": "تحت شيء مادي",
+          "example_pt": "O gato dorme sob a mesa.",
+          "example_ar": "ينام القط تحت الطاولة."
+        },
+        {
+          "sense_ar": "خاضع لشرط أو قاعدة",
+          "example_pt": "O trabalho está sob análise.",
+          "example_ar": "العمل قيد الدراسة والتحليل."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-016",
+      "form_pt": "sobre",
+      "kind_ar": "حرف جر أساسي",
+      "note_ar": "يدل على ما فوق شيء أو على موضوع الكلام.",
+      "uses": [
+        {
+          "sense_ar": "فوق سطح شيء",
+          "example_pt": "O livro está sobre a mesa.",
+          "example_ar": "الكتاب على الطاولة."
+        },
+        {
+          "sense_ar": "موضوع كلام أو دراسة",
+          "example_pt": "Falamos sobre o projeto.",
+          "example_ar": "تكلمنا عن المشروع."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-017",
+      "form_pt": "trás",
+      "kind_ar": "أداة مكان في تركيب ثابت",
+      "note_ar": "أصله ظرف مكان، ولا يستعمل وحده غالباً، بل في تركيبين بمعنى خلف.",
+      "uses": [
+        {
+          "sense_ar": "خلف شيء في تركيب ثابت",
+          "example_pt": "Ele ficou por trás da porta.",
+          "example_ar": "بقي خلف الباب."
+        },
+        {
+          "sense_ar": "من الخلف في تركيب ثابت",
+          "example_pt": "Ouvi um barulho de trás da casa.",
+          "example_ar": "سمعت ضجيجاً من خلف البيت."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-018",
+      "form_pt": "conforme",
+      "kind_ar": "حرف جر بحسب الاستعمال",
+      "note_ar": "يدل على المطابقة لقاعدة أو على ما قاله شخص.",
+      "uses": [
+        {
+          "sense_ar": "مطابقة لقاعدة أو اتفاق",
+          "example_pt": "Tudo saiu conforme o plano.",
+          "example_ar": "خرج كل شيء مطابقاً للخطة."
+        },
+        {
+          "sense_ar": "بحسب قول شخص",
+          "example_pt": "Conforme o professor, a prova é fácil.",
+          "example_ar": "بحسب قول المعلم، الامتحان سهل."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-019",
+      "form_pt": "segundo",
+      "kind_ar": "حرف جر بحسب الاستعمال",
+      "note_ar": "يدل على مصدر المعلومة أو على الترتيب بحسب قاعدة.",
+      "uses": [
+        {
+          "sense_ar": "مصدر معلومة",
+          "example_pt": "Segundo o jornal, o preço subiu.",
+          "example_ar": "بحسب الصحيفة، ارتفع السعر."
+        },
+        {
+          "sense_ar": "بحسب ترتيب أو قاعدة",
+          "example_pt": "A fila anda segundo a ordem de chegada.",
+          "example_ar": "يتحرك الطابور بحسب ترتيب الوصول."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-020",
+      "form_pt": "durante",
+      "kind_ar": "حرف جر بحسب الاستعمال",
+      "note_ar": "يدل على مدة يقع فيها الحدث.",
+      "uses": [
+        {
+          "sense_ar": "مدة حدث",
+          "example_pt": "Durante a aula, o celular fica desligado.",
+          "example_ar": "أثناء الدرس يبقى الهاتف مغلقاً."
+        },
+        {
+          "sense_ar": "فترة من اليوم أو السنة",
+          "example_pt": "Durante o inverno, faz frio aqui.",
+          "example_ar": "أثناء الشتاء يكون الجو بارداً هنا."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-021",
+      "form_pt": "mediante",
+      "kind_ar": "حرف جر بحسب الاستعمال",
+      "note_ar": "صيغة رسمية بمعنى بواسطة أو بشرط تقديم شيء.",
+      "uses": [
+        {
+          "sense_ar": "بواسطة وسيلة رسمية",
+          "example_pt": "O acesso é mediante senha.",
+          "example_ar": "الدخول بواسطة كلمة مرور."
+        },
+        {
+          "sense_ar": "بشرط تقديم مقابل",
+          "example_pt": "A entrega é feita mediante pagamento.",
+          "example_ar": "يتم التسليم بشرط الدفع."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-022",
+      "form_pt": "exceto",
+      "kind_ar": "حرف جر بحسب الاستعمال",
+      "note_ar": "يدل على استثناء عنصر من مجموعة.",
+      "uses": [
+        {
+          "sense_ar": "استثناء شخص",
+          "example_pt": "Todos vieram, exceto ele.",
+          "example_ar": "جاء الجميع إلا هو."
+        },
+        {
+          "sense_ar": "استثناء يوم أو وقت",
+          "example_pt": "Trabalho todos os dias, exceto aos domingos.",
+          "example_ar": "أعمل كل يوم إلا الأحد."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-023",
+      "form_pt": "salvo",
+      "kind_ar": "حرف جر بحسب الاستعمال",
+      "note_ar": "يدل على الاستثناء بصيغة رسمية، ويأتي أيضاً بمعنى ما لم يحدث شيء.",
+      "uses": [
+        {
+          "sense_ar": "استثناء رسمي",
+          "example_pt": "Salvo erro, o total é cem.",
+          "example_ar": "ما لم يكن هناك خطأ، المجموع مئة."
+        },
+        {
+          "sense_ar": "استثناء من قاعدة",
+          "example_pt": "A loja abre todos os dias, salvo feriados.",
+          "example_ar": "يفتح المتجر كل يوم إلا العطل."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-024",
+      "form_pt": "a fim de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على الغرض قبل فعل في المصدر.",
+      "uses": [
+        {
+          "sense_ar": "غرض مقصود",
+          "example_pt": "Estudo a fim de passar no exame.",
+          "example_ar": "أدرس لكي أنجح في الامتحان."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-025",
+      "form_pt": "a partir de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على نقطة بداية زمنية أو مكانية.",
+      "uses": [
+        {
+          "sense_ar": "بداية زمن",
+          "example_pt": "A partir de segunda, o horário muda.",
+          "example_ar": "ابتداء من يوم الاثنين يتغير الموعد."
+        },
+        {
+          "sense_ar": "بداية مكان أو سعر",
+          "example_pt": "Os preços são a partir de dez reais.",
+          "example_ar": "تبدأ الأسعار من عشرة ريالات."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-026",
+      "form_pt": "acerca de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على موضوع الكلام بصيغة رسمية نسبياً.",
+      "uses": [
+        {
+          "sense_ar": "موضوع كلام رسمي",
+          "example_pt": "Falamos acerca do novo projeto.",
+          "example_ar": "تكلمنا عن المشروع الجديد."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-027",
+      "form_pt": "ao lado de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على المجاورة المباشرة لشيء أو شخص.",
+      "uses": [
+        {
+          "sense_ar": "مجاورة مكان",
+          "example_pt": "A farmácia fica ao lado do banco.",
+          "example_ar": "تقع الصيدلية بجانب المصرف."
+        },
+        {
+          "sense_ar": "مجاورة شخص",
+          "example_pt": "Sentei ao lado dela.",
+          "example_ar": "جلست بجانبها."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-028",
+      "form_pt": "através de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على العبور عبر شيء أو بواسطة وسيلة.",
+      "uses": [
+        {
+          "sense_ar": "عبور عبر مكان",
+          "example_pt": "Vimos a rua através da janela.",
+          "example_ar": "رأينا الشارع عبر النافذة."
+        },
+        {
+          "sense_ar": "بواسطة وسيلة",
+          "example_pt": "Aprendi através de vídeos curtos.",
+          "example_ar": "تعلمت بواسطة مقاطع قصيرة."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-029",
+      "form_pt": "de acordo com",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على المطابقة لاتفاق أو قاعدة أو قول.",
+      "uses": [
+        {
+          "sense_ar": "مطابقة لاتفاق",
+          "example_pt": "De acordo com o contrato, o prazo é maio.",
+          "example_ar": "بحسب العقد، الموعد النهائي في أيار."
+        },
+        {
+          "sense_ar": "مطابقة لقول شخص",
+          "example_pt": "De acordo com ela, o preço caiu.",
+          "example_ar": "بحسب قولها، انخفض السعر."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-030",
+      "form_pt": "em vez de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على الاستبدال، أي فعل شيء بدل آخر.",
+      "uses": [
+        {
+          "sense_ar": "استبدال فعل بآخر",
+          "example_pt": "Em vez de sair, fiquei em casa.",
+          "example_ar": "بدل الخروج بقيت في البيت."
+        },
+        {
+          "sense_ar": "استبدال شيء بآخر",
+          "example_pt": "Tomo chá em vez de café à noite.",
+          "example_ar": "أشرب الشاي بدل القهوة ليلاً."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-031",
+      "form_pt": "em frente a",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على المقابلة المباشرة لشيء.",
+      "uses": [
+        {
+          "sense_ar": "مقابلة مكان",
+          "example_pt": "O banco fica em frente à escola.",
+          "example_ar": "يقع المصرف أمام المدرسة."
+        },
+        {
+          "sense_ar": "مقابلة شخص",
+          "example_pt": "Ele sentou em frente a mim.",
+          "example_ar": "جلس أمامي."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-032",
+      "form_pt": "junto a",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على القرب الشديد أو القرب من شخص.",
+      "uses": [
+        {
+          "sense_ar": "قرب شديد من مكان",
+          "example_pt": "A casa fica junto ao rio.",
+          "example_ar": "يقع البيت قرب النهر."
+        },
+        {
+          "sense_ar": "إرفاق بشيء",
+          "example_pt": "Ela sentou junto à mãe.",
+          "example_ar": "جلست قرب أمها."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-033",
+      "form_pt": "longe de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على البعد عن مكان أو شخص.",
+      "uses": [
+        {
+          "sense_ar": "بعد عن مكان",
+          "example_pt": "Moro longe do centro.",
+          "example_ar": "أسكن بعيداً عن وسط المدينة."
+        },
+        {
+          "sense_ar": "بعد عن شخص",
+          "example_pt": "Ele vive longe da família.",
+          "example_ar": "يعيش بعيداً عن العائلة."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-034",
+      "form_pt": "perto de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على القرب من مكان أو وقت أو عدد تقريبي.",
+      "uses": [
+        {
+          "sense_ar": "قرب مكان",
+          "example_pt": "A escola fica perto de casa.",
+          "example_ar": "تقع المدرسة قرب البيت."
+        },
+        {
+          "sense_ar": "قرب وقت أو عدد",
+          "example_pt": "Chegamos perto das oito.",
+          "example_ar": "وصلنا قرب الساعة الثامنة."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-035",
+      "form_pt": "por causa de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على سبب حدث، وغالباً سبب سلبي.",
+      "uses": [
+        {
+          "sense_ar": "سبب حدث",
+          "example_pt": "Cheguei tarde por causa do trânsito.",
+          "example_ar": "وصلت متأخراً بسبب الازدحام."
+        },
+        {
+          "sense_ar": "سبب قرار",
+          "example_pt": "Ficamos em casa por causa da chuva.",
+          "example_ar": "بقينا في البيت بسبب المطر."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-036",
+      "form_pt": "por meio de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على الوسيلة التي يتم بها الفعل.",
+      "uses": [
+        {
+          "sense_ar": "وسيلة إنجاز",
+          "example_pt": "Pago por meio de aplicativo.",
+          "example_ar": "أدفع بواسطة تطبيق."
+        },
+        {
+          "sense_ar": "وسيلة تعلم",
+          "example_pt": "Aprendo por meio de exercícios.",
+          "example_ar": "أتعلم بواسطة التمارين."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-037",
+      "form_pt": "apesar de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على حدوث الأمر رغم عائق.",
+      "uses": [
+        {
+          "sense_ar": "رغم عائق",
+          "example_pt": "Apesar da chuva, saímos.",
+          "example_ar": "رغم المطر خرجنا."
+        },
+        {
+          "sense_ar": "رغم صعوبة",
+          "example_pt": "Apesar do cansaço, ele estudou.",
+          "example_ar": "رغم التعب درس."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-038",
+      "form_pt": "além de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على الإضافة إلى شيء أو تجاوز حد.",
+      "uses": [
+        {
+          "sense_ar": "إضافة إلى شيء",
+          "example_pt": "Além de português, estudo espanhol.",
+          "example_ar": "إضافة إلى البرتغالية أدرس الإسبانية."
+        },
+        {
+          "sense_ar": "تجاوز حد مكاني",
+          "example_pt": "A casa fica além da ponte.",
+          "example_ar": "يقع البيت بعد الجسر."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-039",
+      "form_pt": "antes de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على ما يسبق حدثاً أو وقتاً.",
+      "uses": [
+        {
+          "sense_ar": "قبل حدث",
+          "example_pt": "Antes de sair, fecho as janelas.",
+          "example_ar": "قبل الخروج أغلق النوافذ."
+        },
+        {
+          "sense_ar": "قبل وقت",
+          "example_pt": "Chegue antes das oito.",
+          "example_ar": "صل قبل الثامنة."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-040",
+      "form_pt": "depois de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على ما يلي حدثاً أو وقتاً.",
+      "uses": [
+        {
+          "sense_ar": "بعد حدث",
+          "example_pt": "Depois de almoçar, descanso um pouco.",
+          "example_ar": "بعد الغداء أستريح قليلاً."
+        },
+        {
+          "sense_ar": "بعد وقت",
+          "example_pt": "Depois das seis, a loja fecha.",
+          "example_ar": "بعد السادسة يغلق المتجر."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-041",
+      "form_pt": "dentro de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على الوجود داخل شيء أو خلال مدة قادمة.",
+      "uses": [
+        {
+          "sense_ar": "داخل مكان أو شيء",
+          "example_pt": "As chaves estão dentro da bolsa.",
+          "example_ar": "المفاتيح داخل الحقيبة."
+        },
+        {
+          "sense_ar": "خلال مدة قادمة",
+          "example_pt": "Volto dentro de uma hora.",
+          "example_ar": "أعود خلال ساعة."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-042",
+      "form_pt": "fora de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على الوجود خارج مكان أو خارج حالة.",
+      "uses": [
+        {
+          "sense_ar": "خارج مكان",
+          "example_pt": "Ele espera fora da sala.",
+          "example_ar": "ينتظر خارج القاعة."
+        },
+        {
+          "sense_ar": "خارج حالة أو قاعدة",
+          "example_pt": "O aparelho está fora de uso.",
+          "example_ar": "الجهاز خارج الاستعمال."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-043",
+      "form_pt": "em cima de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على الوجود فوق سطح شيء في الكلام اليومي.",
+      "uses": [
+        {
+          "sense_ar": "فوق سطح",
+          "example_pt": "O gato está em cima da mesa.",
+          "example_ar": "القط فوق الطاولة."
+        },
+        {
+          "sense_ar": "فوق مكان مرتفع",
+          "example_pt": "A caixa fica em cima do armário.",
+          "example_ar": "يقع الصندوق فوق الخزانة."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-044",
+      "form_pt": "embaixo de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على الوجود تحت شيء في الكلام اليومي.",
+      "uses": [
+        {
+          "sense_ar": "تحت شيء",
+          "example_pt": "Os sapatos estão embaixo da cama.",
+          "example_ar": "الأحذية تحت السرير."
+        },
+        {
+          "sense_ar": "تحت مكان مغطى",
+          "example_pt": "Esperamos embaixo da árvore.",
+          "example_ar": "انتظرنا تحت الشجرة."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-045",
+      "form_pt": "atrás de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على الوجود خلف شيء أو السعي وراء هدف.",
+      "uses": [
+        {
+          "sense_ar": "خلف شيء",
+          "example_pt": "A garagem fica atrás da casa.",
+          "example_ar": "يقع المرآب خلف البيت."
+        },
+        {
+          "sense_ar": "سعي وراء هدف",
+          "example_pt": "Ele corre atrás de um emprego melhor.",
+          "example_ar": "يسعى وراء عمل أفضل."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-046",
+      "form_pt": "diante de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على المقابلة أو مواجهة موقف بصيغة رسمية نسبياً.",
+      "uses": [
+        {
+          "sense_ar": "أمام شيء",
+          "example_pt": "Ele parou diante da porta.",
+          "example_ar": "وقف أمام الباب."
+        },
+        {
+          "sense_ar": "مواجهة موقف",
+          "example_pt": "Diante do problema, agimos rápido.",
+          "example_ar": "أمام المشكلة تصرفنا بسرعة."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-047",
+      "form_pt": "ao redor de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على الإحاطة بشيء من كل الجهات.",
+      "uses": [
+        {
+          "sense_ar": "إحاطة بمكان",
+          "example_pt": "Há árvores ao redor da praça.",
+          "example_ar": "توجد أشجار حول الساحة."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-048",
+      "form_pt": "em relação a",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على علاقة أمر بأمر آخر أو موقف منه.",
+      "uses": [
+        {
+          "sense_ar": "علاقة بين أمرين",
+          "example_pt": "Em relação ao preço, está caro.",
+          "example_ar": "بالنسبة إلى السعر، هو غالٍ."
+        },
+        {
+          "sense_ar": "موقف من موضوع",
+          "example_pt": "Qual é sua opinião em relação a isso?",
+          "example_ar": "ما رأيك في هذا الأمر؟"
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-049",
+      "form_pt": "quanto a",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على الانتقال إلى موضوع جديد في الكلام.",
+      "uses": [
+        {
+          "sense_ar": "انتقال إلى موضوع",
+          "example_pt": "Quanto ao horário, mudamos para as nove.",
+          "example_ar": "أما الموعد فقد غيرناه إلى التاسعة."
+        },
+        {
+          "sense_ar": "سؤال عن موضوع",
+          "example_pt": "E quanto ao preço?",
+          "example_ar": "وماذا عن السعر؟"
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-050",
+      "form_pt": "devido a",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على سبب حدث بصيغة رسمية نسبياً.",
+      "uses": [
+        {
+          "sense_ar": "سبب رسمي",
+          "example_pt": "Devido à chuva, o jogo foi adiado.",
+          "example_ar": "بسبب المطر أُجلت المباراة."
+        },
+        {
+          "sense_ar": "سبب تقني",
+          "example_pt": "Devido a um erro, o sistema parou.",
+          "example_ar": "بسبب خطأ توقف النظام."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-051",
+      "form_pt": "rumo a",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على الاتجاه نحو هدف أو مكان.",
+      "uses": [
+        {
+          "sense_ar": "اتجاه نحو مكان",
+          "example_pt": "Seguimos rumo ao centro.",
+          "example_ar": "تابعنا باتجاه وسط المدينة."
+        },
+        {
+          "sense_ar": "اتجاه نحو هدف",
+          "example_pt": "Ele caminha rumo ao sucesso.",
+          "example_ar": "يسير نحو النجاح."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-052",
+      "form_pt": "em direção a",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على اتجاه الحركة نحو شيء.",
+      "uses": [
+        {
+          "sense_ar": "اتجاه حركة",
+          "example_pt": "O ônibus vai em direção ao aeroporto.",
+          "example_ar": "تذهب الحافلة باتجاه المطار."
+        },
+        {
+          "sense_ar": "اتجاه نظر أو خطوة",
+          "example_pt": "Ela olhou em direção à porta.",
+          "example_ar": "نظرت باتجاه الباب."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-053",
+      "form_pt": "a respeito de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على موضوع الكلام بصيغة رسمية.",
+      "uses": [
+        {
+          "sense_ar": "موضوع كلام رسمي",
+          "example_pt": "Recebi um aviso a respeito do prazo.",
+          "example_ar": "تلقيت تنبيهاً بشأن الموعد النهائي."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-054",
+      "form_pt": "por volta de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على التقريب في الوقت أو العدد.",
+      "uses": [
+        {
+          "sense_ar": "تقريب وقت",
+          "example_pt": "Chego por volta das oito.",
+          "example_ar": "أصل قرب الساعة الثامنة."
+        },
+        {
+          "sense_ar": "تقريب قيمة",
+          "example_pt": "O conserto custa por volta de cem reais.",
+          "example_ar": "يكلف الإصلاح قرب مئة ريال."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-055",
+      "form_pt": "em torno de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على الدوران حول موضوع أو التقريب العددي.",
+      "uses": [
+        {
+          "sense_ar": "حول موضوع نقاش",
+          "example_pt": "A conversa gira em torno do preço.",
+          "example_ar": "يدور الكلام حول السعر."
+        },
+        {
+          "sense_ar": "تقريب عددي",
+          "example_pt": "Custa em torno de cinquenta reais.",
+          "example_ar": "يكلف قرب خمسين ريالاً."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-056",
+      "form_pt": "a favor de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على تأييد رأي أو قرار أو شخص.",
+      "uses": [
+        {
+          "sense_ar": "تأييد قرار",
+          "example_pt": "Sou a favor da mudança.",
+          "example_ar": "أنا مؤيد للتغيير."
+        },
+        {
+          "sense_ar": "تأييد شخص",
+          "example_pt": "Ele falou a favor do colega.",
+          "example_ar": "تكلم مؤيداً لزميله."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-057",
+      "form_pt": "por conta de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل في الكلام اليومي على سبب أو على مسؤولية شخص.",
+      "uses": [
+        {
+          "sense_ar": "سبب يومي",
+          "example_pt": "Atrasou por conta do trânsito.",
+          "example_ar": "تأخر بسبب الازدحام."
+        },
+        {
+          "sense_ar": "مسؤولية شخص",
+          "example_pt": "A conta fica por conta dele.",
+          "example_ar": "الحساب على مسؤوليته."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-058",
+      "form_pt": "em função de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "يدل على سبب أو على اعتماد أمر على آخر بصيغة رسمية.",
+      "uses": [
+        {
+          "sense_ar": "سبب رسمي",
+          "example_pt": "Em função da chuva, mudamos o plano.",
+          "example_ar": "بسبب المطر غيرنا الخطة."
+        },
+        {
+          "sense_ar": "اعتماد على عامل",
+          "example_pt": "O preço varia em função da qualidade.",
+          "example_ar": "يتغير السعر بحسب الجودة."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-059",
+      "form_pt": "do / da / dos / das",
+      "kind_ar": "اندماج مع أداة تعريف",
+      "note_ar": "اندماج حرف الإضافة مع أدوات التعريف، وهو إلزامي في الكتابة.",
+      "uses": [
+        {
+          "sense_ar": "ملكية مع اسم مذكر",
+          "example_pt": "O livro do aluno está aqui.",
+          "example_ar": "كتاب الطالب هنا."
+        },
+        {
+          "sense_ar": "ملكية مع اسم مؤنث",
+          "example_pt": "A bolsa da professora é azul.",
+          "example_ar": "حقيبة المعلمة زرقاء."
+        },
+        {
+          "sense_ar": "أصل مع اسم جمع",
+          "example_pt": "As frutas das árvores caíram.",
+          "example_ar": "سقطت ثمار الأشجار."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-060",
+      "form_pt": "no / na / nos / nas",
+      "kind_ar": "اندماج مع أداة تعريف",
+      "note_ar": "اندماج حرف الوجود مع أدوات التعريف، وهو إلزامي في الكتابة.",
+      "uses": [
+        {
+          "sense_ar": "وجود في مكان مذكر",
+          "example_pt": "Estou no escritório.",
+          "example_ar": "أنا في المكتب."
+        },
+        {
+          "sense_ar": "وجود في مكان مؤنث",
+          "example_pt": "Ela está na escola.",
+          "example_ar": "هي في المدرسة."
+        },
+        {
+          "sense_ar": "وجود في أماكن جمع",
+          "example_pt": "Os livros estão nas prateleiras.",
+          "example_ar": "الكتب على الرفوف."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-061",
+      "form_pt": "pelo / pela / pelos / pelas",
+      "kind_ar": "اندماج مع أداة تعريف",
+      "note_ar": "اندماج حرف السبب والمرور مع أدوات التعريف.",
+      "uses": [
+        {
+          "sense_ar": "مرور عبر مكان",
+          "example_pt": "Passamos pelo parque.",
+          "example_ar": "مررنا عبر الحديقة."
+        },
+        {
+          "sense_ar": "سبب مع اسم مؤنث",
+          "example_pt": "Fiquei em casa pela chuva.",
+          "example_ar": "بقيت في البيت بسبب المطر."
+        },
+        {
+          "sense_ar": "مرور عبر أماكن",
+          "example_pt": "Andei pelas ruas do centro.",
+          "example_ar": "مشيت في شوارع وسط المدينة."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-062",
+      "form_pt": "ao / à / aos / às",
+      "kind_ar": "اندماج مع أداة تعريف",
+      "note_ar": "اندماج حرف الاتجاه مع أدوات التعريف، وتظهر علامة خاصة مع المؤنث.",
+      "uses": [
+        {
+          "sense_ar": "اتجاه إلى مكان مذكر",
+          "example_pt": "Vou ao mercado agora.",
+          "example_ar": "أذهب إلى السوق الآن."
+        },
+        {
+          "sense_ar": "اتجاه إلى مكان مؤنث",
+          "example_pt": "Vou à escola de ônibus.",
+          "example_ar": "أذهب إلى المدرسة بالحافلة."
+        },
+        {
+          "sense_ar": "وقت بالساعة",
+          "example_pt": "A reunião é às nove.",
+          "example_ar": "الاجتماع في الساعة التاسعة."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-063",
+      "form_pt": "num / numa / nuns / numas",
+      "kind_ar": "اندماج مع أداة نكرة",
+      "note_ar": "اندماج حرف الوجود مع أدوات النكرة، شائع في البرازيل.",
+      "uses": [
+        {
+          "sense_ar": "وجود في مكان غير محدد",
+          "example_pt": "Moro num bairro calmo.",
+          "example_ar": "أسكن في حي هادئ."
+        },
+        {
+          "sense_ar": "وجود في مكان مؤنث غير محدد",
+          "example_pt": "Ela trabalha numa loja pequena.",
+          "example_ar": "تعمل في متجر صغير."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-064",
+      "form_pt": "pro / pra",
+      "kind_ar": "اندماج يومي غير رسمي",
+      "note_ar": "صورتان يوميتان مختصرتان من حرف القصد وحده أو مع الأداة، لا تستعملان في الكتابة الرسمية.",
+      "uses": [
+        {
+          "sense_ar": "وجهة في كلام يومي",
+          "example_pt": "Vou pro trabalho agora.",
+          "example_ar": "أذهب إلى العمل الآن."
+        },
+        {
+          "sense_ar": "وجهة مؤنثة في كلام يومي",
+          "example_pt": "Ela foi pra escola cedo.",
+          "example_ar": "ذهبت إلى المدرسة مبكراً."
+        },
+        {
+          "sense_ar": "قصد لشخص في كلام يومي",
+          "example_pt": "Isso é pra você.",
+          "example_ar": "هذا لك."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-065",
+      "form_pt": "comigo / contigo / consigo / conosco",
+      "kind_ar": "اندماج مع ضمير",
+      "note_ar": "صور خاصة لاجتماع حرف المصاحبة مع الضمائر. صورة المخاطب المفرد من نظام مخاطبة آخر لا تستعمل في هذه الحزمة إلا معرفة، والصورة الأخيرة تستعمل مع الغائب ومع المخاطب الرسمي.",
+      "uses": [
+        {
+          "sense_ar": "مصاحبة المتكلم",
+          "example_pt": "Você vem comigo?",
+          "example_ar": "هل تأتي معي؟"
+        },
+        {
+          "sense_ar": "مصاحبة جمع المتكلمين",
+          "example_pt": "Ele estuda conosco aos sábados.",
+          "example_ar": "يدرس معنا أيام السبت."
+        },
+        {
+          "sense_ar": "مصاحبة الغائب أو المخاطب الرسمي",
+          "example_pt": "Leve os documentos consigo.",
+          "example_ar": "خذ الوثائق معك."
+        },
+        {
+          "sense_ar": "مصاحبة المخاطب في نظام مخاطبة آخر",
+          "example_pt": "Ele falou contigo ontem.",
+          "example_ar": "تكلم معك أمس."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-066",
+      "form_pt": "cerca de",
+      "kind_ar": "تركيب حرفي",
+      "note_ar": "تركيب شائع للتقريب في العدد والوقت والقيمة.",
+      "uses": [
+        {
+          "sense_ar": "تقريب عدد",
+          "example_pt": "São cerca de cem pessoas.",
+          "example_ar": "هم قرب مئة شخص."
+        },
+        {
+          "sense_ar": "تقريب وقت",
+          "example_pt": "Chego cerca das oito.",
+          "example_ar": "أصل قرب الساعة الثامنة."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    },
+    {
+      "id": "pt-pr-067",
+      "form_pt": "menos",
+      "kind_ar": "حرف جر بحسب الاستعمال",
+      "note_ar": "يدل على الاستثناء في الكلام اليومي بمعنى إلا.",
+      "uses": [
+        {
+          "sense_ar": "استثناء شخص",
+          "example_pt": "Todos vieram, menos ele.",
+          "example_ar": "جاء الجميع إلا هو."
+        },
+        {
+          "sense_ar": "استثناء وقت",
+          "example_pt": "A loja abre todos os dias, menos domingo.",
+          "example_ar": "يفتح المتجر كل يوم إلا الأحد."
+        }
+      ],
+      "proprietary_safe": true,
+      "native_reviewed": false
+    }
+  ]
+}
