@@ -1,0 +1,967 @@
+[
+  {
+    "id": "G0111",
+    "axis_ar": "الأدوات",
+    "axis_en": "Articles",
+    "subaxis_ar": "أدوات التعريف والتنكير",
+    "subaxis_en": "Articles",
+    "title_ar": "الاختيار بين صورتي أداة التنكير",
+    "title_en": "Choosing a or an",
+    "rule_ar": "نستخدم الصورة القصيرة من أداة التنكير قبل صوت ساكن، والصورة المطوّلة قبل صوت متحرك. العبرة بالصوت الأول المنطوق لا بشكل الحرف الأول وحده.",
+    "pattern_en": "a + consonant sound / an + vowel sound",
+    "examples": [
+      {
+        "en": "She bought a notebook and an umbrella.",
+        "ar": "اشترت دفتر ملاحظات ومظلة."
+      },
+      {
+        "en": "He waited an hour at the station.",
+        "ar": "انتظر ساعة في المحطة."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "She bought an notebook yesterday.",
+      "correct_en": "She bought a notebook yesterday.",
+      "note_ar": "الصوت الأول في كلمة الدفتر ساكن، لذلك نستخدم الصورة القصيرة من الأداة."
+    },
+    "exercise": {
+      "prompt_en": "Please bring me ____ orange from the kitchen.",
+      "answer_en": "an",
+      "prompt_ar": "أكمل بأداة التنكير المناسبة قبل اسم البرتقالة."
+    },
+    "level": "A1",
+    "register": "neutral",
+    "tags": [
+      "articles",
+      "a-an",
+      "pronunciation"
+    ]
+  },
+  {
+    "id": "G0112",
+    "axis_ar": "الأدوات",
+    "axis_en": "Articles",
+    "subaxis_ar": "أدوات التعريف والتنكير",
+    "subaxis_en": "Articles",
+    "title_ar": "أداة التعريف للإشارة المحددة",
+    "title_en": "The for specific reference",
+    "rule_ar": "نستخدم أداة التعريف عندما يعرف السامع الشيء المقصود بعينه، لأنه ذُكر من قبل أو لأنه وحيد في موقفه. أما الشيء الجديد غير المحدد فيأخذ أداة التنكير أو يبقى بلا أداة بحسب نوعه.",
+    "pattern_en": "the + specific noun",
+    "examples": [
+      {
+        "en": "Please close the window near your desk.",
+        "ar": "من فضلك أغلق النافذة القريبة من مكتبك."
+      },
+      {
+        "en": "The sun rises in the east.",
+        "ar": "تشرق الشمس من جهة الشرق."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "I saw a film last night. A film was very long.",
+      "correct_en": "I saw a film last night. The film was very long.",
+      "note_ar": "عند ذكر الفيلم مرة ثانية يصبح معروفاً ومحدداً، فنستخدم أداة التعريف."
+    },
+    "exercise": {
+      "prompt_en": "I left my keys on ____ table by the door.",
+      "answer_en": "the",
+      "prompt_ar": "أكمل بأداة التعريف لأن الطاولة مقصودة بعينها."
+    },
+    "level": "A1",
+    "register": "neutral",
+    "tags": [
+      "articles",
+      "the",
+      "specific-reference"
+    ]
+  },
+  {
+    "id": "G0113",
+    "axis_ar": "الأدوات",
+    "axis_en": "Articles",
+    "subaxis_ar": "أدوات التعريف والتنكير",
+    "subaxis_en": "Articles",
+    "title_ar": "غياب الأداة مع الجمع العام وغير المعدود",
+    "title_en": "Zero article for general plurals and uncountables",
+    "rule_ar": "عند الكلام العام عن الجمع أو عن الأسماء غير المعدودة لا نضع أداة تعريف ولا أداة تنكير. نضع الأداة فقط عندما نقصد مجموعة محددة أو كمية محددة يعرفها السامع.",
+    "pattern_en": "plural noun / uncountable noun (general meaning)",
+    "examples": [
+      {
+        "en": "Children need sleep and healthy food.",
+        "ar": "يحتاج الأطفال إلى النوم والطعام الصحي."
+      },
+      {
+        "en": "Water is important for every farm.",
+        "ar": "الماء مهم لكل مزرعة."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "The children need sleep in general.",
+      "correct_en": "Children need sleep in general.",
+      "note_ar": "الكلام هنا عام عن الأطفال جميعاً، فلا نضع أداة التعريف."
+    },
+    "exercise": {
+      "prompt_en": "____ rice grows well in warm regions.",
+      "answer_en": "(no article)",
+      "prompt_ar": "أكمل بما يناسب الكلام العام عن الأرز، وقد يكون الجواب غياب الأداة."
+    },
+    "level": "A2",
+    "register": "neutral",
+    "tags": [
+      "articles",
+      "zero-article",
+      "uncountable"
+    ]
+  },
+  {
+    "id": "G0114",
+    "axis_ar": "المحددات والكمية",
+    "axis_en": "Determiners and quantity",
+    "subaxis_ar": "المحددات والكمية",
+    "subaxis_en": "Determiners and quantity",
+    "title_ar": "بعض في الإثبات والنفي والسؤال",
+    "title_en": "Some and any",
+    "rule_ar": "نستخدم كلمة البعض الأولى غالباً في الجمل المثبتة، ونستخدم الثانية غالباً في النفي والأسئلة. في العروض والطلبات المهذبة قد نستخدم الأولى حتى في السؤال لأننا نتوقع جواباً إيجابياً.",
+    "pattern_en": "some + noun (affirmative) / any + noun (negative and questions)",
+    "examples": [
+      {
+        "en": "We need some bread for breakfast.",
+        "ar": "نحتاج إلى بعض الخبز لوجبة الفطور."
+      },
+      {
+        "en": "Do you have any questions about the lesson?",
+        "ar": "هل لديك أي أسئلة عن الدرس؟"
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "We do not have some milk at home.",
+      "correct_en": "We do not have any milk at home.",
+      "note_ar": "في جملة النفي نستخدم عادةً كلمة البعض الثانية لا الأولى."
+    },
+    "exercise": {
+      "prompt_en": "There is not ____ sugar in my tea.",
+      "answer_en": "any",
+      "prompt_ar": "أكمل بكلمة البعض المناسبة في جملة النفي."
+    },
+    "level": "A1",
+    "register": "neutral",
+    "tags": [
+      "determiners",
+      "some-any",
+      "quantity"
+    ]
+  },
+  {
+    "id": "G0115",
+    "axis_ar": "المحددات والكمية",
+    "axis_en": "Determiners and quantity",
+    "subaxis_ar": "المحددات والكمية",
+    "subaxis_en": "Determiners and quantity",
+    "title_ar": "الكمية الكبيرة مع المعدود وغير المعدود",
+    "title_en": "Much, many and a lot of",
+    "rule_ar": "نستخدم كلمة الكثرة الأولى مع الأسماء غير المعدودة، والثانية مع الجمع المعدود، وغالباً في النفي والأسئلة. أما عبارة الكمية الكبيرة العامة فتناسب النوعين وتشيع في الجمل المثبتة.",
+    "pattern_en": "much + uncountable / many + plural / a lot of + both",
+    "examples": [
+      {
+        "en": "There are a lot of books in this library.",
+        "ar": "توجد كتب كثيرة في هذه المكتبة."
+      },
+      {
+        "en": "How much time do we have today?",
+        "ar": "كم من الوقت لدينا اليوم؟"
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "How many water do you drink?",
+      "correct_en": "How much water do you drink?",
+      "note_ar": "الماء اسم غير معدود، فنسأل عنه بكلمة الكثرة الخاصة بغير المعدود."
+    },
+    "exercise": {
+      "prompt_en": "She has ____ friends in her new school.",
+      "answer_en": "many",
+      "prompt_ar": "أكمل بكلمة الكثرة المناسبة قبل جمع الأصدقاء.",
+      "accepted_answers": [
+        "many",
+        "a lot of"
+      ]
+    },
+    "level": "A1",
+    "register": "neutral",
+    "tags": [
+      "determiners",
+      "much-many",
+      "quantity"
+    ]
+  },
+  {
+    "id": "G0116",
+    "axis_ar": "المحددات والكمية",
+    "axis_en": "Determiners and quantity",
+    "subaxis_ar": "المحددات والكمية",
+    "subaxis_en": "Determiners and quantity",
+    "title_ar": "القليل المعدود ومعناه الإيجابي والسلبي",
+    "title_en": "Few and a few",
+    "rule_ar": "عبارة القليل مع أداة التنكير تعني عدداً صغيراً موجوداً ويكفي غالباً، فمعناها إيجابي. أما كلمة القليل وحدها فتعني عدداً صغيراً جداً يكاد لا يكفي، فمعناها سلبي، وكلتاهما للجمع المعدود.",
+    "pattern_en": "a few + plural (some, enough) / few + plural (almost none)",
+    "examples": [
+      {
+        "en": "A few students stayed after class to ask questions.",
+        "ar": "بقي بعض الطلاب بعد الحصة لطرح الأسئلة."
+      },
+      {
+        "en": "Few buses stop in this village at night.",
+        "ar": "قلة من الحافلات تتوقف في هذه القرية ليلاً."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "I have few apples, so we can share them.",
+      "correct_en": "I have a few apples, so we can share them.",
+      "note_ar": "وجود التفاح للمشاركة معنى إيجابي، فنحتاج إلى عبارة القليل مع أداة التنكير."
+    },
+    "exercise": {
+      "prompt_en": "____ people know this old road, so it is usually empty.",
+      "answer_en": "Few",
+      "prompt_ar": "أكمل بما يفيد أن العدد صغير جداً والطريق خالٍ غالباً."
+    },
+    "level": "A2",
+    "register": "neutral",
+    "tags": [
+      "determiners",
+      "few-a-few",
+      "quantity"
+    ]
+  },
+  {
+    "id": "G0117",
+    "axis_ar": "المحددات والكمية",
+    "axis_en": "Determiners and quantity",
+    "subaxis_ar": "المحددات والكمية",
+    "subaxis_en": "Determiners and quantity",
+    "title_ar": "القليل غير المعدود ومعناه الإيجابي والسلبي",
+    "title_en": "Little and a little",
+    "rule_ar": "عبارة القليل مع أداة التنكير تعني كمية صغيرة موجودة، فمعناها إيجابي. أما كلمة القليل وحدها فتعني كمية صغيرة جداً تكاد تنعدم، فمعناها سلبي، وكلتاهما للأسماء غير المعدودة.",
+    "pattern_en": "a little + uncountable (some) / little + uncountable (almost none)",
+    "examples": [
+      {
+        "en": "Add a little salt to the soup.",
+        "ar": "أضف كمية صغيرة من الملح إلى الحساء."
+      },
+      {
+        "en": "We have little time, so please hurry.",
+        "ar": "لدينا وقت قليل جداً، فأسرع من فضلك."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "We have a little time, so we must hurry now.",
+      "correct_en": "We have little time, so we must hurry now.",
+      "note_ar": "الدعوة إلى الإسراع تدل على أن الوقت يكاد ينعدم، فنستخدم كلمة القليل وحدها."
+    },
+    "exercise": {
+      "prompt_en": "She speaks ____ Arabic, but she understands a lot.",
+      "answer_en": "a little",
+      "prompt_ar": "أكمل بما يفيد أنها تتكلم كمية صغيرة موجودة فعلاً."
+    },
+    "level": "A2",
+    "register": "neutral",
+    "tags": [
+      "determiners",
+      "little-a-little",
+      "quantity"
+    ]
+  },
+  {
+    "id": "G0118",
+    "axis_ar": "المحددات والكمية",
+    "axis_en": "Determiners and quantity",
+    "subaxis_ar": "المحددات والكمية",
+    "subaxis_en": "Determiners and quantity",
+    "title_ar": "كل واحد وكل فرد",
+    "title_en": "Each and every",
+    "rule_ar": "نستخدم كلمة الكل الأولى عندما ننظر إلى كل فرد على حدة، وغالباً مع عدد صغير أو محدد. ونستخدم الثانية عندما نتكلم عن المجموعة كلها بوصفها وحدة، وكلتاهما يتبعها اسم مفرد وفعل مفرد.",
+    "pattern_en": "each + singular noun / every + singular noun",
+    "examples": [
+      {
+        "en": "Each student received a copy of the map.",
+        "ar": "تسلم كل طالب نسخة من الخريطة."
+      },
+      {
+        "en": "Every morning, the baker opens his shop early.",
+        "ar": "يفتح الخباز محله مبكراً كل صباح."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "Every students must bring a pen.",
+      "correct_en": "Every student must bring a pen.",
+      "note_ar": "بعد كلمة الكل يأتي اسم مفرد لا جمع، والفعل مفرد أيضاً."
+    },
+    "exercise": {
+      "prompt_en": "____ child in the class has a red pencil.",
+      "answer_en": "Every",
+      "prompt_ar": "أكمل بكلمة تفيد كل طفل في الصف دون استثناء.",
+      "accepted_answers": [
+        "Every",
+        "Each"
+      ]
+    },
+    "level": "A2",
+    "register": "neutral",
+    "tags": [
+      "determiners",
+      "each-every",
+      "singular"
+    ]
+  },
+  {
+    "id": "G0119",
+    "axis_ar": "المحددات والكمية",
+    "axis_en": "Determiners and quantity",
+    "subaxis_ar": "المحددات والكمية",
+    "subaxis_en": "Determiners and quantity",
+    "title_ar": "الاثنان معاً أو أحدهما أو لا واحد منهما",
+    "title_en": "Both, either and neither",
+    "rule_ar": "كلمة الاثنين معاً تفيد شمول الطرفين، وكلمة أحدهما تفيد اختيار واحد من اثنين، وكلمة لا واحد منهما تفيد نفي الطرفين. بعد كلمتي أحدهما ولا واحد منهما يأتي اسم مفرد غالباً.",
+    "pattern_en": "both + plural / either + singular / neither + singular",
+    "examples": [
+      {
+        "en": "Both roads lead to the same town.",
+        "ar": "يؤدي الطريقان إلى البلدة نفسها."
+      },
+      {
+        "en": "You can take either seat near the window.",
+        "ar": "يمكنك أخذ أي من المقعدين القريبين من النافذة."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "Neither answer are correct.",
+      "correct_en": "Neither answer is correct.",
+      "note_ar": "كلمة لا واحد منهما تعامل معاملة المفرد، فيأتي الفعل مفرداً."
+    },
+    "exercise": {
+      "prompt_en": "____ of the two shops is open today, so we must wait.",
+      "answer_en": "Neither",
+      "prompt_ar": "أكمل بما يفيد أن المحلين مغلقان معاً اليوم."
+    },
+    "level": "A2",
+    "register": "neutral",
+    "tags": [
+      "determiners",
+      "both-either-neither",
+      "pairs"
+    ]
+  },
+  {
+    "id": "G0120",
+    "axis_ar": "الضمائر والإشارة",
+    "axis_en": "Pronouns and demonstratives",
+    "subaxis_ar": "الضمائر",
+    "subaxis_en": "Pronouns",
+    "title_ar": "صفات الملكية وضمائر الملكية",
+    "title_en": "Possessive adjectives and possessive pronouns",
+    "rule_ar": "صفة الملكية تأتي قبل الاسم وتحتاج إليه بعدها، أما ضمير الملكية فيقف وحده ويغني عن الاسم. لا نضع فاصلة علوية في ضمير الملكية الخاص بالمخاطب ولا في ضمير الغائب.",
+    "pattern_en": "my/your/his/her + noun / mine/yours/his/hers (alone)",
+    "examples": [
+      {
+        "en": "This is my bag, and that one is yours.",
+        "ar": "هذه حقيبتي، وتلك حقيبتك."
+      },
+      {
+        "en": "Her house is near ours.",
+        "ar": "بيتها قريب من بيتنا."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "This book is my.",
+      "correct_en": "This book is mine.",
+      "note_ar": "في نهاية الجملة لا يوجد اسم بعد كلمة الملكية، فنحتاج إلى ضمير الملكية الذي يقف وحده."
+    },
+    "exercise": {
+      "prompt_en": "The blue pen is ____, not mine.",
+      "answer_en": "yours",
+      "prompt_ar": "أكمل بضمير ملكية يقف وحده في نهاية الجملة.",
+      "accepted_answers": [
+        "yours",
+        "his",
+        "hers",
+        "ours",
+        "theirs"
+      ]
+    },
+    "level": "A1",
+    "register": "neutral",
+    "tags": [
+      "pronouns",
+      "possessive",
+      "ownership"
+    ]
+  },
+  {
+    "id": "G0121",
+    "axis_ar": "الضمائر والإشارة",
+    "axis_en": "Pronouns and demonstratives",
+    "subaxis_ar": "الضمائر",
+    "subaxis_en": "Pronouns",
+    "title_ar": "الضمائر الانعكاسية",
+    "title_en": "Reflexive pronouns",
+    "rule_ar": "نستخدم الضمير الانعكاسي عندما يعود أثر الفعل على فاعله نفسه، فيكون الفاعل والمفعول شخصاً واحداً. ونستخدمه أيضاً للتوكيد بمعنى بنفسه أو بنفسها.",
+    "pattern_en": "subject + verb + myself/yourself/himself/herself/ourselves/themselves",
+    "examples": [
+      {
+        "en": "He taught himself to repair bicycles.",
+        "ar": "علّم نفسه إصلاح الدراجات."
+      },
+      {
+        "en": "Please help yourselves to more fruit.",
+        "ar": "تفضلوا وتناولوا مزيداً من الفاكهة بأنفسكم."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "She looked at her in the mirror.",
+      "correct_en": "She looked at herself in the mirror.",
+      "note_ar": "الناظرة والمنظور إليها شخص واحد، فنحتاج إلى الضمير الانعكاسي لا ضمير المفعول العادي."
+    },
+    "exercise": {
+      "prompt_en": "The children dressed ____ before school.",
+      "answer_en": "themselves",
+      "prompt_ar": "أكمل بضمير انعكاسي يعود على الأطفال أنفسهم."
+    },
+    "level": "A2",
+    "register": "neutral",
+    "tags": [
+      "pronouns",
+      "reflexive",
+      "emphasis"
+    ]
+  },
+  {
+    "id": "G0122",
+    "axis_ar": "الضمائر والإشارة",
+    "axis_en": "Pronouns and demonstratives",
+    "subaxis_ar": "الضمائر",
+    "subaxis_en": "Pronouns",
+    "title_ar": "أسماء الإشارة للقريب والبعيد",
+    "title_en": "Demonstratives: this, that, these, those",
+    "rule_ar": "نستخدم صيغ القريب للمفرد والجمع القريبين من المتكلم، وصيغ البعيد للمفرد والجمع البعيدين عنه. يجب أن توافق صيغة الإشارة الاسم في العدد، مفرداً كان أو جمعاً.",
+    "pattern_en": "this/these (near) + noun / that/those (far) + noun",
+    "examples": [
+      {
+        "en": "This apple is sweet, but that one is sour.",
+        "ar": "هذه التفاحة حلوة، لكن تلك حامضة."
+      },
+      {
+        "en": "These shoes are mine; those are my brother's.",
+        "ar": "هذه الأحذية لي، وتلك لأخي."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "These book is very old.",
+      "correct_en": "This book is very old.",
+      "note_ar": "الكتاب مفرد قريب، فنستخدم صيغة الإشارة المفردة للقريب."
+    },
+    "exercise": {
+      "prompt_en": "Look at ____ mountains far away; they are covered with snow.",
+      "answer_en": "those",
+      "prompt_ar": "أكمل باسم إشارة للجمع البعيد."
+    },
+    "level": "A1",
+    "register": "neutral",
+    "tags": [
+      "pronouns",
+      "demonstratives",
+      "near-far"
+    ]
+  },
+  {
+    "id": "G0123",
+    "axis_ar": "حروف الجر",
+    "axis_en": "Prepositions",
+    "subaxis_ar": "حروف الجر",
+    "subaxis_en": "Prepositions",
+    "title_ar": "حروف جر المكان",
+    "title_en": "Prepositions of place: in, on, at",
+    "rule_ar": "نستخدم حرف الجر الأول داخل مكان أو منطقة واسعة، والثاني على سطح شيء، والثالث عند نقطة أو مكان محدد لغرض معين. تختلف الاستعمالات الثابتة، فتُحفظ مع الأماكن الشائعة.",
+    "pattern_en": "in + enclosed area / on + surface / at + point or place",
+    "examples": [
+      {
+        "en": "The keys are on the table in the kitchen.",
+        "ar": "المفاتيح على الطاولة في المطبخ."
+      },
+      {
+        "en": "She is waiting at the bus stop.",
+        "ar": "هي تنتظر عند موقف الحافلات."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "The picture is in the wall.",
+      "correct_en": "The picture is on the wall.",
+      "note_ar": "الصورة معلقة على سطح الجدار، لا داخل الجدار."
+    },
+    "exercise": {
+      "prompt_en": "My office is ____ the second floor.",
+      "answer_en": "on",
+      "prompt_ar": "أكمل بحرف الجر المناسب قبل الطابق الثاني."
+    },
+    "level": "A1",
+    "register": "neutral",
+    "tags": [
+      "prepositions",
+      "place",
+      "in-on-at"
+    ]
+  },
+  {
+    "id": "G0124",
+    "axis_ar": "حروف الجر",
+    "axis_en": "Prepositions",
+    "subaxis_ar": "حروف الجر",
+    "subaxis_en": "Prepositions",
+    "title_ar": "حروف جر الزمان",
+    "title_en": "Prepositions of time: in, on, at",
+    "rule_ar": "نستخدم حرف الجر الأول مع الشهور والسنوات وأجزاء اليوم العامة، والثاني مع الأيام والتواريخ، والثالث مع الساعات واللحظات المحددة. توجد عبارات ثابتة مثل الليل ومنتصف الليل تُحفظ كما هي.",
+    "pattern_en": "in + month/year / on + day/date / at + clock time",
+    "examples": [
+      {
+        "en": "We travel in July and return on Monday.",
+        "ar": "نسافر في شهر تموز ونعود يوم الاثنين."
+      },
+      {
+        "en": "The lesson starts at nine o'clock.",
+        "ar": "يبدأ الدرس في الساعة التاسعة."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "My birthday is in 5 May.",
+      "correct_en": "My birthday is on 5 May.",
+      "note_ar": "التاريخ المحدد بيومه يأخذ حرف الجر الخاص بالأيام لا حرف الشهور."
+    },
+    "exercise": {
+      "prompt_en": "The market opens ____ Friday morning.",
+      "answer_en": "on",
+      "prompt_ar": "أكمل بحرف الجر المناسب قبل صباح يوم الجمعة."
+    },
+    "level": "A1",
+    "register": "neutral",
+    "tags": [
+      "prepositions",
+      "time",
+      "in-on-at"
+    ]
+  },
+  {
+    "id": "G0125",
+    "axis_ar": "حروف الجر",
+    "axis_en": "Prepositions",
+    "subaxis_ar": "حروف الجر",
+    "subaxis_en": "Prepositions",
+    "title_ar": "حروف جر الحركة والاتجاه",
+    "title_en": "Movement prepositions: to, into, onto, across, through",
+    "rule_ar": "حرف الاتجاه العام يدل على الوجهة، وحرف الدخول يدل على الحركة من الخارج إلى الداخل، وحرف الصعود يدل على الحركة إلى سطح. حرف العبور يدل على قطع مسطح من جانب إلى آخر، وحرف الاختراق يدل على المرور داخل مكان محيط.",
+    "pattern_en": "go to / go into / climb onto / walk across / pass through",
+    "examples": [
+      {
+        "en": "She walked across the bridge to the old town.",
+        "ar": "عبرت الجسر مشياً إلى البلدة القديمة."
+      },
+      {
+        "en": "The cat jumped onto the chair and then into the box.",
+        "ar": "قفز القط على الكرسي ثم دخل الصندوق."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "He went in the office to meet the manager.",
+      "correct_en": "He went into the office to meet the manager.",
+      "note_ar": "الحركة من الخارج إلى داخل المكتب تحتاج إلى حرف جر الدخول لا حرف الثبات في الداخل."
+    },
+    "exercise": {
+      "prompt_en": "The train passed ____ a long tunnel under the mountain.",
+      "answer_en": "through",
+      "prompt_ar": "أكمل بحرف جر يفيد المرور داخل النفق."
+    },
+    "level": "A2",
+    "register": "neutral",
+    "tags": [
+      "prepositions",
+      "movement",
+      "direction"
+    ]
+  },
+  {
+    "id": "G0126",
+    "axis_ar": "الصفات",
+    "axis_en": "Adjectives",
+    "subaxis_ar": "الصفات",
+    "subaxis_en": "Adjectives",
+    "title_ar": "ترتيب الصفات قبل الاسم",
+    "title_en": "Adjective order",
+    "rule_ar": "عند اجتماع صفات كثيرة قبل الاسم نرتبها من الرأي إلى الحجم ثم العمر ثم الشكل ثم اللون ثم الأصل ثم المادة ثم الغرض. في الكلام اليومي نكتفي غالباً بصفتين أو ثلاث حتى لا تثقل الجملة.",
+    "pattern_en": "opinion + size + age + shape + colour + origin + material + purpose + noun",
+    "examples": [
+      {
+        "en": "She carried a small old brown leather bag.",
+        "ar": "حملت حقيبة جلدية بنية قديمة صغيرة."
+      },
+      {
+        "en": "We bought a beautiful large round wooden table.",
+        "ar": "اشترينا طاولة خشبية مستديرة كبيرة جميلة."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "He wore a leather brown old jacket.",
+      "correct_en": "He wore an old brown leather jacket.",
+      "note_ar": "الترتيب الصحيح يبدأ بالعمر ثم اللون ثم المادة قبل الاسم."
+    },
+    "exercise": {
+      "prompt_en": "Choose the correct order: a ____ box. (red / small / wooden)",
+      "answer_en": "small red wooden",
+      "prompt_ar": "رتب الصفات الثلاث قبل اسم الصندوق ترتيباً صحيحاً."
+    },
+    "level": "B1",
+    "register": "neutral",
+    "tags": [
+      "adjectives",
+      "adjective-order",
+      "description"
+    ]
+  },
+  {
+    "id": "G0127",
+    "axis_ar": "الصفات",
+    "axis_en": "Adjectives",
+    "subaxis_ar": "الصفات",
+    "subaxis_en": "Adjectives",
+    "title_ar": "الصفات المنتهية بصيغتي الشعور والوصف",
+    "title_en": "-ed and -ing adjectives",
+    "rule_ar": "الصفة المنتهية بصيغة المفعول تصف شعور الشخص، والصفة المنتهية بصيغة الاستمرار تصف الشيء أو الموقف المسبب للشعور. فالشخص يشعر بالتعب، والعمل الطويل يكون متعباً في وصفه.",
+    "pattern_en": "person feels + -ed adjective / thing is + -ing adjective",
+    "examples": [
+      {
+        "en": "I was bored during the long meeting.",
+        "ar": "شعرت بالملل أثناء الاجتماع الطويل."
+      },
+      {
+        "en": "The long meeting was boring for everyone.",
+        "ar": "كان الاجتماع الطويل مملاً للجميع."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "I am boring in this lesson.",
+      "correct_en": "I am bored in this lesson.",
+      "note_ar": "المتكلم يصف شعوره هو، فنستخدم صيغة الشعور لا صيغة وصف المسبب."
+    },
+    "exercise": {
+      "prompt_en": "The news was ____, so everyone smiled. (surprise)",
+      "answer_en": "surprising",
+      "prompt_ar": "أكمل بصفة تصف الخبر المسبب للدهشة."
+    },
+    "level": "A2",
+    "register": "neutral",
+    "tags": [
+      "adjectives",
+      "ed-ing",
+      "feelings"
+    ]
+  },
+  {
+    "id": "G0128",
+    "axis_ar": "المقارنة والتفضيل",
+    "axis_en": "Comparison",
+    "subaxis_ar": "المقارنة",
+    "subaxis_en": "Comparison",
+    "title_ar": "مقارنة الصفات القصيرة",
+    "title_en": "Comparatives of short adjectives",
+    "rule_ar": "نضيف نهاية المقارنة إلى الصفة القصيرة، ونضاعف الحرف الأخير إذا انتهت الصفة بحرف ساكن قبله متحرك واحد. إذا انتهت الصفة بحرف العلة الأخير الصامت حذفناه قبل الإضافة، وبعض الصفات شاذة تُحفظ كما هي.",
+    "pattern_en": "short adjective + -er + than",
+    "examples": [
+      {
+        "en": "This road is longer than the old road.",
+        "ar": "هذا الطريق أطول من الطريق القديم."
+      },
+      {
+        "en": "Today is hotter than yesterday.",
+        "ar": "اليوم أشد حرارة من الأمس."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "My bag is heavyer than yours.",
+      "correct_en": "My bag is heavier than yours.",
+      "note_ar": "الصفة المنتهية بحرف العلة بعد ساكن يتحول حرفها الأخير قبل إضافة نهاية المقارنة."
+    },
+    "exercise": {
+      "prompt_en": "This exercise is ____ than the first one. (easy)",
+      "answer_en": "easier",
+      "prompt_ar": "أكمل بصيغة مقارنة الصفة القصيرة."
+    },
+    "level": "A2",
+    "register": "neutral",
+    "tags": [
+      "comparison",
+      "comparative",
+      "short-adjectives"
+    ]
+  },
+  {
+    "id": "G0129",
+    "axis_ar": "المقارنة والتفضيل",
+    "axis_en": "Comparison",
+    "subaxis_ar": "المقارنة",
+    "subaxis_en": "Comparison",
+    "title_ar": "مقارنة الصفات الطويلة وكلمة المقارنة",
+    "title_en": "Comparatives of long adjectives with than",
+    "rule_ar": "نضع كلمة الأكثر قبل الصفة الطويلة بدل إضافة نهاية المقارنة إليها، ثم نذكر الطرف الثاني بعد كلمة المقارنة. لا نجمع بين كلمة الأكثر ونهاية المقارنة في الصفة نفسها.",
+    "pattern_en": "more + long adjective + than",
+    "examples": [
+      {
+        "en": "This story is more interesting than the last one.",
+        "ar": "هذه القصة أكثر إثارة للاهتمام من القصة السابقة."
+      },
+      {
+        "en": "A bicycle is more useful than a car in this narrow street.",
+        "ar": "الدراجة أنفع من السيارة في هذا الشارع الضيق."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "This lesson is more easier than the last lesson.",
+      "correct_en": "This lesson is easier than the last lesson.",
+      "note_ar": "الصفة القصيرة تأخذ نهاية المقارنة وحدها، فلا نضيف قبلها كلمة الأكثر."
+    },
+    "exercise": {
+      "prompt_en": "Learning words daily is ____ than studying once a month. (effective)",
+      "answer_en": "more effective",
+      "prompt_ar": "أكمل بصيغة مقارنة الصفة الطويلة."
+    },
+    "level": "A2",
+    "register": "neutral",
+    "tags": [
+      "comparison",
+      "comparative",
+      "long-adjectives"
+    ]
+  },
+  {
+    "id": "G0130",
+    "axis_ar": "المقارنة والتفضيل",
+    "axis_en": "Comparison",
+    "subaxis_ar": "المقارنة",
+    "subaxis_en": "Comparison",
+    "title_ar": "صيغة التفضيل العليا",
+    "title_en": "Superlatives",
+    "rule_ar": "نستخدم صيغة التفضيل العليا عند مقارنة واحد بمجموعة كاملة، وتسبقها أداة التعريف غالباً. الصفة القصيرة تأخذ نهاية التفضيل، والطويلة تسبقها كلمة الأكثر، وبعض الصفات شاذة تُحفظ كما هي.",
+    "pattern_en": "the + short adjective + -est / the most + long adjective",
+    "examples": [
+      {
+        "en": "This is the tallest building in our city.",
+        "ar": "هذا أطول مبنى في مدينتنا."
+      },
+      {
+        "en": "She is the most careful driver in the family.",
+        "ar": "هي أكثر سائقي العائلة حذراً."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "He is the most tall boy in class.",
+      "correct_en": "He is the tallest boy in class.",
+      "note_ar": "الصفة القصيرة تأخذ نهاية التفضيل مع أداة التعريف، فلا نضع قبلها كلمة الأكثر."
+    },
+    "exercise": {
+      "prompt_en": "Winter is ____ season in this country. (cold)",
+      "answer_en": "the coldest",
+      "prompt_ar": "أكمل بصيغة التفضيل العليا مع أداة التعريف."
+    },
+    "level": "A2",
+    "register": "neutral",
+    "tags": [
+      "comparison",
+      "superlative",
+      "the-most"
+    ]
+  },
+  {
+    "id": "G0131",
+    "axis_ar": "المقارنة والتفضيل",
+    "axis_en": "Comparison",
+    "subaxis_ar": "المقارنة",
+    "subaxis_en": "Comparison",
+    "title_ar": "المساواة بصيغة التساوي",
+    "title_en": "As ... as for equality",
+    "rule_ar": "نستخدم صيغة التساوي للدلالة على أن الطرفين متساويان في صفة ما، وتوضع الصفة في صورتها الأصلية بين جزأي الصيغة. في النفي تدل الصيغة على أن الطرف الأول أقل من الثاني في تلك الصفة.",
+    "pattern_en": "as + adjective + as",
+    "examples": [
+      {
+        "en": "My brother is as tall as my father.",
+        "ar": "أخي بطول أبي نفسه."
+      },
+      {
+        "en": "This bag is not as heavy as that one.",
+        "ar": "هذه الحقيبة ليست بثقل تلك الحقيبة."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "She is as taller as her sister.",
+      "correct_en": "She is as tall as her sister.",
+      "note_ar": "بين جزأي صيغة التساوي تأتي الصفة في صورتها الأصلية بلا نهاية مقارنة."
+    },
+    "exercise": {
+      "prompt_en": "The new bridge is ____ the old bridge. (long)",
+      "answer_en": "as long as",
+      "prompt_ar": "أكمل بصيغة التساوي الدالة على تساوي الطول."
+    },
+    "level": "B1",
+    "register": "neutral",
+    "tags": [
+      "comparison",
+      "as-as",
+      "equality"
+    ]
+  },
+  {
+    "id": "G0132",
+    "axis_ar": "الظروف والدرجة",
+    "axis_en": "Adverbs and degree",
+    "subaxis_ar": "الظروف",
+    "subaxis_en": "Adverbs",
+    "title_ar": "موضع ظروف التكرار",
+    "title_en": "Adverbs of frequency: position",
+    "rule_ar": "يأتي ظرف التكرار قبل الفعل الرئيسي عادةً، ويأتي بعد فعل الكينونة. مع الأفعال المساعدة يأتي الظرف غالباً بعد الفعل المساعد الأول وقبل الفعل الرئيسي.",
+    "pattern_en": "subject + frequency adverb + main verb / subject + be + frequency adverb",
+    "examples": [
+      {
+        "en": "She usually walks to school in the morning.",
+        "ar": "تمشي إلى المدرسة عادةً في الصباح."
+      },
+      {
+        "en": "They are always ready before eight.",
+        "ar": "هم مستعدون دائماً قبل الساعة الثامنة."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "He goes always to work by bus.",
+      "correct_en": "He always goes to work by bus.",
+      "note_ar": "ظرف التكرار يأتي قبل الفعل الرئيسي لا بعده في هذه الجملة."
+    },
+    "exercise": {
+      "prompt_en": "Rewrite with the adverb in the right place: I (often) read before sleep. I ____ read before sleep.",
+      "answer_en": "often",
+      "prompt_ar": "ضع ظرف التكرار في موضعه الصحيح قبل الفعل الرئيسي."
+    },
+    "level": "A1",
+    "register": "neutral",
+    "tags": [
+      "adverbs",
+      "frequency",
+      "word-order"
+    ]
+  },
+  {
+    "id": "G0133",
+    "axis_ar": "الظروف والدرجة",
+    "axis_en": "Adverbs and degree",
+    "subaxis_ar": "الظروف",
+    "subaxis_en": "Adverbs",
+    "title_ar": "تكوين ظروف الحال",
+    "title_en": "Manner adverbs: formation",
+    "rule_ar": "نكوّن ظرف الحال غالباً بإضافة نهاية الظرف إلى الصفة، فيصف كيفية حدوث الفعل. تتغير نهاية بعض الصفات قبل الإضافة، وبعض الظروف شاذة فتطابق الصفة أو تختلف عنها تماماً وتُحفظ كما هي.",
+    "pattern_en": "adjective + -ly = adverb of manner",
+    "examples": [
+      {
+        "en": "She answered the questions carefully.",
+        "ar": "أجابت عن الأسئلة بعناية."
+      },
+      {
+        "en": "He runs fast and works hard every day.",
+        "ar": "يجري بسرعة ويعمل بجد كل يوم."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "Please speak slow in the meeting.",
+      "correct_en": "Please speak slowly in the meeting.",
+      "note_ar": "وصف كيفية الكلام يحتاج إلى ظرف حال لا إلى صفة."
+    },
+    "exercise": {
+      "prompt_en": "The baby slept ____ all night. (quiet)",
+      "answer_en": "quietly",
+      "prompt_ar": "أكمل بظرف حال مكوّن من الصفة المعطاة."
+    },
+    "level": "A2",
+    "register": "neutral",
+    "tags": [
+      "adverbs",
+      "manner",
+      "ly-formation"
+    ]
+  },
+  {
+    "id": "G0134",
+    "axis_ar": "الظروف والدرجة",
+    "axis_en": "Adverbs and degree",
+    "subaxis_ar": "الظروف",
+    "subaxis_en": "Adverbs",
+    "title_ar": "الكفاية والزيادة مع الصفة",
+    "title_en": "Enough and too with adjectives",
+    "rule_ar": "كلمة الكفاية تأتي بعد الصفة وتفيد بلوغ الحد المطلوب، وكلمة الزيادة تأتي قبل الصفة وتفيد تجاوز الحد المناسب. بعد كلمة الزيادة مع الصفة نذكر غالباً من أو ما لا يناسبه الأمر.",
+    "pattern_en": "adjective + enough / too + adjective",
+    "examples": [
+      {
+        "en": "This tea is hot enough to drink now.",
+        "ar": "هذا الشاي ساخن بما يكفي لشربه الآن."
+      },
+      {
+        "en": "The box is too heavy for one person.",
+        "ar": "الصندوق أثقل مما يستطيع شخص واحد حمله."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "The room is enough big for ten people.",
+      "correct_en": "The room is big enough for ten people.",
+      "note_ar": "كلمة الكفاية تأتي بعد الصفة لا قبلها."
+    },
+    "exercise": {
+      "prompt_en": "The soup is ____ hot to eat yet.",
+      "answer_en": "too",
+      "prompt_ar": "أكمل بكلمة الزيادة قبل الصفة."
+    },
+    "level": "B1",
+    "register": "neutral",
+    "tags": [
+      "adverbs",
+      "enough-too",
+      "degree"
+    ]
+  },
+  {
+    "id": "G0135",
+    "axis_ar": "الظروف والدرجة",
+    "axis_en": "Adverbs and degree",
+    "subaxis_ar": "الظروف",
+    "subaxis_en": "Adverbs",
+    "title_ar": "المبالغة بصيغتي الشدة",
+    "title_en": "So and such intensifiers",
+    "rule_ar": "نستخدم كلمة الشدة الأولى قبل الصفة أو الظرف وحدهما، ونستخدم الثانية قبل عبارة اسمية فيها صفة واسم. قد تتبع الصيغتين جملة نتيجة توضح أثر الشدة.",
+    "pattern_en": "so + adjective/adverb / such + adjective + noun",
+    "examples": [
+      {
+        "en": "The view was so beautiful that we stayed an hour.",
+        "ar": "كان المنظر جميلاً جداً حتى بقينا ساعة."
+      },
+      {
+        "en": "It was such a quiet village that everyone knew each other.",
+        "ar": "كانت قرية هادئة جداً حتى عرف الجميع بعضهم بعضاً."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "It was so a nice day that we walked to the river.",
+      "correct_en": "It was such a nice day that we walked to the river.",
+      "note_ar": "قبل العبارة الاسمية التي فيها صفة واسم نستخدم صيغة الشدة الثانية لا الأولى."
+    },
+    "exercise": {
+      "prompt_en": "He spoke ____ clearly that everyone understood him.",
+      "answer_en": "so",
+      "prompt_ar": "أكمل بكلمة الشدة المناسبة قبل الظرف."
+    },
+    "level": "B1",
+    "register": "neutral",
+    "tags": [
+      "adverbs",
+      "so-such",
+      "intensifiers"
+    ]
+  }
+]
