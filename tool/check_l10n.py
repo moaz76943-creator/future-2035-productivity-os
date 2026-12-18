@@ -19,8 +19,20 @@ Checks every lib/l10n/app_*.arb against the English template:
   * =0/=1/=2 never sit next to zero/one/two: Flutter merges them and drops the first
   * no unused keys: every message is referenced from lib/ (a dead string is
     work for every translator and every future language)
+  * no literal escape or markup reaching the reader as text: a decoded value
+    holding the two characters \\ and n, &amp;, %s, <b> or ** is a defect,
+    never a style, and note templates are the only markdown in the app
+  * every brace belongs to a real placeholder or ICU construct whose kind,
+    argument and (for select) branch names match English, so a translated
+    branch name cannot silently fall through to 'other'
+  * no control characters, and no space at either end beyond the two the
+    English text itself intends
+
+What needs a reader rather than a rule is printed as REVIEW and does not
+fail the gate: gendered parentheses and slashes, a backslash that is not
+an escape, a line count that left English, an empty ICU branch.
 """
-import json, re, sys, pathlib
+import collections, json, re, sys, pathlib, unicodedata
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from gen_languages import problems  # noqa: E402
@@ -51,6 +63,48 @@ SAME_OK = {'appName', 'percentValue', 'taskSubtaskProgress', 'durationHours', 'd
            'repeatCountLabel', 'calendarAgenda', 'guardWeekPaused', 'wordsOriginal'}
 BAD_DIGITS = re.compile('[\u0660-\u0669\u06F0-\u06F9\u0966-\u096F\u09E6-\u09EF\u0A66-\u0A6F\u0AE6-\u0AEF\u0BE6-\u0BEF\u0C66-\u0C6F\u0CE6-\u0CEF\u0D66-\u0D6F\u0E50-\u0E59\u0ED0-\u0ED9\u1040-\u1049\u17E0-\u17E9\uFF10-\uFF19]')
 FLAG = re.compile('[\U0001F1E6-\U0001F1FF]')
+
+# A value here has already been through json.loads, so a backslash in it is a
+# backslash the reader sees. JSON's own escaping never survives that far, and
+# a real line break arrives as one newline character, not as \ and n. Two
+# Vietnamese share texts shipped the two characters until 2026-12-19, because
+# tool/l10n_lines.py unescapes \n on import and nothing else, and a hand edit
+# skips even that.
+ESCAPE = re.compile(r'\\(?:[ntrbfv0"\'\\/]|u(?:[0-9A-Fa-f]{4}|\{[0-9A-Fa-f]+\})|x[0-9A-Fa-f]{2})')
+ENTITY = re.compile(r'&(?:#\d+|#x[0-9A-Fa-f]+|amp|lt|gt|quot|apos|nbsp);')
+# Format syntax from another stack. ARB has {name} and nothing else, so %s and
+# $name can only be a paste that never gets substituted. A price keeps working:
+# $5 is a digit, not a name.
+FOREIGN_FORMAT = re.compile(r'%(?:\d+\$)?[sdf@]|\$\{?[A-Za-z_]\w*')
+HTML = re.compile(r'</?(?:b|i|u|s|br|p|div|span|strong|em|a|ul|ol|li|h[1-6]|code|pre|small|sup|sub|font|img|hr)(?:\s[^>]*)?/?>', re.I)
+MARKDOWN = re.compile(r'\*\*|__|`|\]\(|(?:^|\n)[ \t]{0,3}(?:#{1,6} |[-*] \[[ xX]\]|> )')
+# Note templates are note markdown the reader edits (note_templates.dart says
+# so), and they are the whole of it. '#{tag}' and a quoted "- [ ]" mid-sentence
+# do not match the pattern above, so they need no entry.
+MARKDOWN_KEYS = {'tplLectureBody', 'tplBookBody', 'tplJournalBody', 'tplWeekBody'}
+# Exact records a person has read and accepted, as (locale, key, fragment).
+# Never widen this to a pattern: the next defect of the same shape is the one
+# the guard exists for. Nothing needs an escape or a tag today; the entries
+# below are Korean labels that put a unit or "(optional)" straight after the
+# noun, which is how Korean writes them and not a gendered parenthesis.
+LITERAL_OK = {
+    ('ko', 'taskEstimateMinutes', '시간(분)'), ('ko', 'goalLogNote', '메모(선택)'),
+    ('ko', 'chartFocusByDay', '시간(분)'), ('ko', 'goalsDeadline', '기한(선택)'),
+    ('ko', 'goalsDescription', '설명(선택)'), ('ko', 'studyGoalTitle', '목표(카드)'),
+    ('ko', 'prayerMethodIsna', '협회(ISNA)'), ('ko', 'flashSortManual', '순서(끌기)'),
+    ('ko', 'readingTitleHint', '제목(선택)'),
+}
+# One word carrying two endings: завершил(а), Zdobyłem(-łam), dosegel/-a,
+# završio/la. Hungarian a(z) and Korean 이(가) have the same shape and are a
+# convention some software accepts, which is why this is REVIEW and not error.
+TWO_ENDINGS = re.compile(r'[^\W\d_]+\(-?[^\W\d_]{1,4}\)|[^\W\d_]{3,}/-[^\W\d_]{1,4}'
+                         r'|[^\W\d_]{4,}/[^\W\d_]{1,3}(?![^\W\d_/])')
+URL = re.compile(r'https?://\S+')
+# Zero-width joiner and non-joiner carry meaning in Persian and the Indic
+# scripts here, and the right-to-left mark is deliberate in three Arabic
+# strings. Everything else invisible is either broken or unexplained.
+JOINERS = '\u200c\u200d\u200e\u200f'
+BROKEN = '\u202a\u202b\u202c\u202d\u202e\ufeff\u00ad\ufffd'
 
 def placeholders(text):
     """Top-level {name} and ICU argument names."""
@@ -97,6 +151,130 @@ def plural_cats(text):
             i += 1
     return cats
 
+def icu(text):
+    """Every ICU construct in [text], or the reason its braces do not parse.
+
+    Returns (constructs, problem), where a construct is (kind, argument,
+    [branch names], [branch texts]). placeholders() above cannot see a brace
+    that holds no Latin name, so "{count} {عدد}" and a value that invents
+    braces English never had both used to pass.
+    """
+    constructs, pos = [], 0
+
+    def fail(why):
+        raise ValueError(f'{why} at {text[max(0, pos - 12):pos + 12]!r}')
+
+    def take(pattern, why):
+        nonlocal pos
+        m = re.match(r'\s*' + pattern, text[pos:])
+        if not m:
+            fail(why)
+        pos += m.end()
+        return m.group(1) if m.groups() else None
+
+    def message(nested):
+        nonlocal pos
+        start = pos
+        while pos < len(text):
+            c = text[pos]
+            if c == '}':
+                if not nested:
+                    fail("'}' with no '{' before it")
+                return text[start:pos]
+            if c != '{':
+                pos += 1
+                continue
+            pos += 1
+            arg = take(r'([A-Za-z_][A-Za-z0-9_]*)', 'a brace that holds no argument name')
+            if re.match(r'\s*\}', text[pos:]):
+                take(r'\}', 'placeholder')
+                continue
+            take(r',', 'a brace that is neither a placeholder nor an ICU construct')
+            kind = take(r'(plural|select)\b', 'an ICU kind that is not plural or select')
+            take(r',', f'{kind} without branches')
+            names, bodies = [], []
+            while not re.match(r'\s*\}', text[pos:]):
+                if pos >= len(text):
+                    fail(f'{kind} that never closes')
+                names.append(take(r'(=\d+|[A-Za-z_][A-Za-z0-9_]*)', f'a {kind} branch with no name'))
+                take(r'\{', f'a {kind} branch with no text')
+                bodies.append(message(True))
+                take(r'\}', f'a {kind} branch that never closes')
+            take(r'\}', f'{kind} that never closes')
+            if not names:
+                fail(f'{kind} with no branches')
+            constructs.append((kind, arg, names, bodies))
+        if nested:
+            fail("a '{' that never closes")
+        return text[start:pos]
+
+    try:
+        message(False)
+    except ValueError as e:
+        return [], str(e)
+    return constructs, None
+
+def literal_checks(loc, key, value, english, english_icu):
+    """(errors, reviews) for what the reader would literally see in [value]."""
+    errors, reviews = [], []
+
+    def hits(pattern, text=value):
+        return [m.group(0) for m in pattern.finditer(text)
+                if (loc, key, m.group(0).strip()) not in LITERAL_OK]
+
+    for found, why in ((hits(ESCAPE), 'a literal escape the reader sees as text: write the character itself'),
+                       (hits(ENTITY), 'an HTML entity nothing here decodes'),
+                       (hits(FOREIGN_FORMAT), 'format syntax ARB does not substitute: ARB has {name} only'),
+                       (hits(HTML), 'an HTML tag no widget here renders')):
+        if found:
+            errors.append(f'{sorted(set(found))} is {why}')
+    if key not in MARKDOWN_KEYS and (found := hits(MARKDOWN)):
+        errors.append(f'{sorted(set(f.strip() for f in found))} is markdown outside a note template')
+    if '\\' in ESCAPE.sub('', value):
+        reviews.append('a backslash that is not an escape: a path the reader needs, or a paste?')
+    for c in sorted(set(value)):
+        cat = unicodedata.category(c)
+        if c == '\n' or c in JOINERS:
+            continue
+        if cat in ('Cc', 'Cs') or c in BROKEN:
+            errors.append(f'U+{ord(c):04X} {unicodedata.name(c, "unnamed")} in a string a reader sees')
+        elif cat in ('Cf', 'Co'):
+            reviews.append(f'U+{ord(c):04X} {unicodedata.name(c, "unnamed")}: invisible, and not a joiner this app uses')
+    # The two spaces English intends, which tool/audit/scanners.py also knows:
+    # a list separator carries its own trailing space where the language wants
+    # one (ja and zh do not), and a note template ends the way English ends.
+    intended = (key == 'habitsListSeparator' and value.endswith(' ') and not value.endswith('  ')) or \
+        (key in MARKDOWN_KEYS and value[len(value.rstrip()):] == english[len(english.rstrip()):])
+    if value != value.lstrip() or (value != value.rstrip() and not intended):
+        errors.append('space at one end of the string, where English has none to copy')
+    if '  ' in value:
+        reviews.append('a double space')
+    if value.count('\n') != english.count('\n'):
+        reviews.append(f"{value.count(chr(10))} line break(s) where English has {english.count(chr(10))}")
+    if found := hits(TWO_ENDINGS, URL.sub(' ', value)):
+        reviews.append(f'{sorted(set(found))} carries two endings in one word: '
+                       'say it without guessing who is reading, or accept the record in LITERAL_OK')
+    constructs, problem = icu(value)
+    if problem:
+        errors.append(f'braces do not parse: {problem}')
+        return errors, reviews
+    mine = collections.Counter((kind, arg) for kind, arg, _, _ in constructs)
+    theirs = collections.Counter((kind, arg) for kind, arg, _, _ in english_icu)
+    if mine != theirs:
+        errors.append(f'ICU constructs {sorted(mine.elements())} != English {sorted(theirs.elements())}')
+    # A select branch name is a code the app passes in, not a word. Translate
+    # 'spark' and the icon quietly becomes the 'other' one in that language.
+    want = sorted((arg, tuple(sorted(n))) for k, arg, n, _ in english_icu if k == 'select')
+    have = sorted((arg, tuple(sorted(n))) for k, arg, n, _ in constructs if k == 'select')
+    if want != have:
+        errors.append(f'select branches {have} != English {want}: branch names are codes, not words')
+    for kind, arg, names, bodies in constructs:
+        if len(names) != len(set(names)):
+            errors.append(f'{kind} on {arg} repeats a branch in {names}, and only one of them can win')
+        if any(not b.strip() for b in bodies):
+            reviews.append(f'{kind} on {arg} has a branch with no words in it')
+    return errors, reviews
+
 def same_ok(loc):
     """Per-language texts that are rightly the same as English (lib/l10n/same_as_english.json)."""
     p = ROOT / 'lib' / 'l10n' / 'same_as_english.json'
@@ -127,9 +305,10 @@ def project_checks(keys):
     return errors
 
 def main():
-    errors = []
+    errors, reviews = [], []
     en = json.loads((L10N / 'app_en.arb').read_text(encoding='utf-8'))
     keys = [k for k in en if not k.startswith('@')]
+    english_icu = {k: icu(en[k])[0] if isinstance(en[k], str) else [] for k in keys}
     present = {p.stem[4:]: p for p in L10N.glob('app_*.arb')}
     for loc in REQUIRED:
         if loc not in present:
@@ -178,10 +357,16 @@ def main():
                 errors.append(f'{path.name}:{k}: identical to English (untranslated?)')
             if k == 'weekdaysShort' and len(v.split(',')) != 7:
                 errors.append(f'{path.name}:{k}: must have 7 comma-separated items')
+            found, look = literal_checks(loc, k, v, ev, english_icu[k])
+            errors += [f'{path.name}:{k}: {e}' for e in found]
+            reviews += [f'REVIEW {path.name}:{k}: {r}' for r in look]
         for k in vals:
             if k not in en:
                 errors.append(f'{path.name}: unknown key {k}')
     errors += project_checks(keys)
+    if reviews:
+        print('\n'.join(reviews))
+        print(f'{len(reviews)} string(s) want a reader. REVIEW does not fail this gate.\n')
     if errors:
         print('\n'.join(errors)); print(f'\n{len(errors)} localization error(s)'); sys.exit(1)
     print(f'Localization OK: {len(present)} locales x {len(keys)} keys')

@@ -1,0 +1,183 @@
+#!/usr/bin/env python3
+"""Mutations for the literal-text guard in check_l10n, in both directions.
+
+    python3 tool/test_check_l10n.py
+
+Every defect below is paired with the nearest string a reader is meant to
+see, because a guard that only ever says no gets switched off. The bases are
+real ARB values wherever one exists, including the two Vietnamese share
+texts that shipped a literal \\n until 2026-12-19.
+"""
+import json, pathlib, sys, unittest
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from check_l10n import ROOT, icu, literal_checks  # noqa: E402
+
+L10N = ROOT / 'lib' / 'l10n'
+ARB = {p.stem[4:]: json.loads(p.read_text(encoding='utf-8')) for p in L10N.glob('app_*.arb')}
+EN = ARB['en']
+
+def check(loc, key, value=None, english=None):
+    english = EN[key] if english is None else english
+    return literal_checks(loc, key, ARB[loc][key] if value is None else value,
+                          english, icu(english)[0])
+
+class Guard(unittest.TestCase):
+    def bad(self, loc, key, value=None, english=None):
+        errors, _ = check(loc, key, value, english)
+        self.assertTrue(errors, f'{loc} {key} {value!r} passed and should not have')
+        return errors
+
+    def good(self, loc, key, value=None, english=None):
+        errors, reviews = check(loc, key, value, english)
+        self.assertEqual((errors, reviews), ([], []), f'{loc} {key} {value!r}')
+
+    def look(self, loc, key, value=None, english=None):
+        errors, reviews = check(loc, key, value, english)
+        self.assertEqual(errors, [], f'{loc} {key} {value!r} failed the gate')
+        self.assertTrue(reviews, f'{loc} {key} {value!r} asked for no reader')
+
+    def test_the_vietnamese_that_started_this(self):
+        old = ('Vừa hoàn thành phiên tập trung {minutes} phút không xao nhãng trên '
+               'Deep Focus 🎯\\nBộ hẹn giờ học offline, thẻ ghi nhớ thông minh và '
+               'công cụ lập kế hoạch hằng ngày:')
+        self.assertIn('literal escape', ' '.join(self.bad('vi', 'engageShareAchievement', old)))
+        self.good('vi', 'engageShareAchievement')   # the same text with a real break
+        self.good('vi', 'engageShareNotes')
+
+    def test_json_escaping_is_not_the_defect(self):
+        # What sits in the file. json.loads turns every one of these into the
+        # character itself, so the guard must never see them as escapes.
+        raw = r'"Line one\nLine \"two\", café, 100% — {count} cards"'
+        value = json.loads(raw)
+        self.assertNotIn('\\', value)
+        self.good('en', 'deckCards', value, 'Line one\nLine two {count}')
+        # Double the backslash in the file and the reader gets the two characters.
+        self.bad('en', 'deckCards', json.loads(r'"Line one\\nLine two {count}"'),
+                 'Line one\nLine two {count}')
+
+    def test_every_escape_spelling(self):
+        for escape in (r'\n', r'\t', r'\r', r'\"', r"\'", r'\\', r'\/', r'\b', r'\f',
+                       r'\v', r'\0', r'\u00e9', r'\u{1F600}', r'\x41'):
+            self.bad('de', 'actionMore', f'Mehr{escape}davon')
+        self.look('de', 'actionMore', r'C:\Users\Datei')   # a path wants a reader
+        self.good('de', 'actionMore', 'Mehr davon')
+
+    def test_markup_and_foreign_format(self):
+        for value in ('Tom &amp; Jerry', 'l&#39;heure', 'a&nbsp;b', '<b>Fett</b>',
+                      'Zeile<br/>zwei', '<span class="x">Text</span>', '**Fett**',
+                      '__Fett__', 'Tippe `TODO:` ein', 'Siehe [Hilfe](https://x.example)',
+                      '## Überschrift', 'Text\n- [ ] Aufgabe', 'Text\n> Zitat',
+                      '%s Karten', '%1$s von %2$s', '$count Karten', '${count} Karten'):
+            self.bad('de', 'actionMore', value, 'Text' if '\n' not in value else 'A\nB')
+        for value in ('$5 im Monat', '50% fertig', '1 < 2 und 3 > 2', 'x<y',
+                      'Zum Beispiel https://api.example.com/v1', '24/7 bereit',
+                      'Fokus/Pause', "Speel 'n oudiolêer"):
+            self.good('de', 'actionMore', value)
+
+    def test_the_markdown_the_app_means(self):
+        for loc in ('en', 'ar', 'ja', 'fr'):
+            for key in ('tplLectureBody', 'tplBookBody', 'tplJournalBody', 'tplWeekBody'):
+                if key in ARB[loc]:
+                    self.good(loc, key)
+        self.good('ar', 'notesTagFilter')          # #{tag}
+        self.good('ar', 'notesBacklinksEmpty')     # [[{title}]]
+        self.good('ar', 'assistantExtractHint')    # a quoted "- [ ]" and TODO:
+        self.good('en', 'assistantEndpointHelp')
+
+    def test_invisible_characters(self):
+        for c in ('\x07', '\x00', '\t', '\r', '\x1b', '\u202e', '\u202a',
+                  '\ufeff', '\u00ad', '\ufffd', '\ud800'):
+            self.bad('de', 'actionMore', f'Mehr{c}davon')
+        self.look('de', 'actionMore', 'Mehr\u2060davon')
+        self.look('de', 'actionMore', 'Mehr\ue000davon')
+        # Joiners and marks that carry meaning here, read from the real files.
+        self.good('fa', 'moduleProjects')          # zero-width non-joiner
+        self.good('ar', 'importCardsHint')         # right-to-left mark
+        si = next(k for k, v in ARB['si'].items() if isinstance(v, str) and '\u200d' in v)
+        self.good('si', si)
+        fr = next(k for k, v in ARB['fr'].items() if isinstance(v, str) and '\u202f' in v)
+        self.good('fr', fr)                        # narrow no-break space before ?
+
+    def test_space_at_the_ends(self):
+        self.bad('de', 'actionMore', ' Mehr')
+        self.bad('de', 'actionMore', 'Mehr ')
+        self.bad('de', 'actionMore', 'Mehr\n', 'More')
+        self.bad('de', 'habitsListSeparator', ',  ')
+        self.bad('de', 'habitsListSeparator', ' , ')
+        self.bad('en', 'tplBookBody', EN['tplBookBody'].rstrip() + ' ')
+        self.good('en', 'habitsListSeparator')     # ', '
+        self.good('ar', 'habitsListSeparator')     # '، '
+        self.good('ja', 'habitsListSeparator')     # '、' wants no space
+        self.look('de', 'actionMore', 'Mehr  davon')
+        self.look('vi', 'engageShareAchievement',
+                  ARB['vi']['engageShareAchievement'].replace('\n', ' '))
+
+    def test_braces_that_hold_nothing_real(self):
+        cards = EN['deckCards']
+        self.bad('ar', 'deckCards', '{count} {عدد} بطاقة')     # placeholders() saw {count}
+        self.bad('de', 'actionMore', 'Mehr {منها}')             # English has no brace
+        # 'Mehr {davon}' is main()'s placeholder comparison, not this guard's.
+        self.bad('de', 'actionMore', 'Mehr {0}')
+        self.bad('de', 'actionMore', 'Mehr {}')
+        self.bad('de', 'actionMore', 'Mehr }')
+        self.bad('de', 'deckCards', cards.replace('plural', 'Plural'))
+        self.bad('de', 'deckCards', cards.replace('plural', 'جمع'))
+        self.bad('de', 'deckCards', '{count, plural}')
+        self.bad('de', 'deckCards', '{count, plural, other{Karten}')
+        self.bad('de', 'deckCards', '{count, plural, =1} other{Karten}}')
+        self.good('ar', 'deckCards')               # six real categories
+        self.good('ja', 'deckCards')
+
+    def test_icu_must_match_english(self):
+        icons, repeat = EN['projectIconName'], EN['repeatSummaryEveryN']
+        self.bad('fr', 'projectIconName', icons.replace('spark{', 'etincelle{'))
+        self.bad('fr', 'projectIconName', icons.replace(' other{Icon}', ''))
+        self.bad('fr', 'projectIconName', '{name}')
+        self.bad('de', 'deckCards', '{count} Karten')                    # plural dropped
+        self.bad('de', 'deckCards', EN['deckCards'] + ' {count, plural, other{x}}')
+        self.bad('de', 'deckCards', '{count, plural, other{a} other{b}}')
+        self.bad('de', 'repeatSummaryEveryN',
+                 repeat.replace('{count, plural, =1{Every day} other{Every {count} days}}',
+                                '{count} Tage', 1))                      # one nested plural gone
+        self.look('de', 'deckCards', '{count, plural, =0{} other{{count} Karten}}')
+        for loc in ('ar', 'ru', 'sl', 'lv', 'fr', 'ja'):
+            self.good(loc, 'repeatSummaryEveryN')
+            self.good(loc, 'projectIconName')
+        # A language may put two constructs the other way round.
+        english = '{a, plural, other{{a} cards}} in {b, plural, other{{b} decks}}'
+        self.good('de', 'deckCards',
+                  '{b, plural, other{{b} Stapel}} mit {a, plural, other{{a} Karten}}', english)
+
+    def test_two_endings_want_a_reader(self):
+        self.look('cs', 'gameShareChallenge')      # měl(a)
+        self.look('pl', 'engageShareBadge')        # Zdobyłem(-łam)
+        self.look('sl', 'gameShareChallenge')      # dosegel/-a
+        self.look('hu', 'soundsDeleteMix')         # a(z), a convention some accept
+        self.look('ru', 'actionMore', 'Ты завершил(а) сессию')
+        self.look('hr', 'actionMore', 'Upravo završio/la sesiju')
+        self.good('ko', 'taskEstimateMinutes')     # 시간(분), an accepted record
+        self.good('ko', 'goalsDescription')
+        self.good('sr', 'engageShareAchievement')  # said without a subject
+
+    def test_the_whole_corpus_has_no_errors(self):
+        errors, reviews = [], []
+        for loc, data in sorted(ARB.items()):
+            for key, value in data.items():
+                if key.startswith('@') or not isinstance(value, str) or key not in EN:
+                    continue
+                found, look = check(loc, key)
+                errors += [f'{loc} {key}: {e}' for e in found]
+                reviews += [(loc, key) for _ in look]
+        self.assertEqual(errors, [])
+        # Named so that a new one has to be read rather than absorbed.
+        self.assertEqual(sorted(reviews), [
+            ('cs', 'gameShareChallenge'), ('hu', 'autoBackupConfirm'),
+            ('hu', 'gameShareChallenge'), ('hu', 'soundsDeleteMix'),
+            ('is', 'faqGoalsA'), ('is', 'faqPrivacyA'), ('is', 'tplJournalBody'),
+            ('ko', 'flashcardsDuplicateMessage'), ('pl', 'engageShareBadge'),
+            ('pl', 'engageShareStreak'), ('sk', 'gameShareChallenge'),
+            ('sl', 'gameShareChallenge')])
+
+if __name__ == '__main__':
+    unittest.main(verbosity=2)
