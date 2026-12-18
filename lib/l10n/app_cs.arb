@@ -1263,7 +1263,7 @@
   "noteImageTooLarge": "Tento obrázek je příliš velký.",
   "examSet": "Nastavit datum zkoušky",
   "examDate": "Datum zkoušky",
-  "examToday": "Zkouška je dnes. Hodně štěstí!",
+  "examToday": "Zkouška je dnes. Zvládnete to!",
   "examInDays": "{count, plural, =1{Zkouška zítra} few{Zkouška za {count} dny} other{Zkouška za {count} dní}}",
   "examNewPerDay": "{count, plural, =1{učte se 1 novou kartičku denně} few{učte se {count} nové kartičky denně} other{učte se {count} nových kartiček denně}}",
   "examAllLearnt": "všechny kartičky naučené, dál opakujte",

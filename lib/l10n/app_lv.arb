@@ -1263,7 +1263,7 @@
   "noteImageTooLarge": "Šis attēls ir pārāk liels.",
   "examSet": "Iestatīt eksāmena datumu",
   "examDate": "Eksāmena datums",
-  "examToday": "Eksāmens ir šodien. Veiksmi!",
+  "examToday": "Eksāmens ir šodien. Jums izdosies!",
   "examInDays": "{count, plural, zero{Eksāmens pēc {count} dienām} one{Eksāmens pēc {count} dienas} other{Eksāmens pēc {count} dienām}}",
   "examNewPerDay": "{count, plural, zero{apgūstiet {count} jaunas kartītes dienā} one{apgūstiet {count} jaunu kartīti dienā} other{apgūstiet {count} jaunas kartītes dienā}}",
   "examAllLearnt": "visas kartītes apgūtas, turpiniet atkārtot",

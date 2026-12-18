@@ -1263,7 +1263,7 @@
   "noteImageTooLarge": "Aquesta imatge és massa gran.",
   "examSet": "Defineix la data de l’examen",
   "examDate": "Data de l’examen",
-  "examToday": "L’examen és avui. Molta sort!",
+  "examToday": "L’examen és avui. Tu pots!",
   "examInDays": "{count, plural, =1{Examen demà} other{Examen d’aquí a {count} dies}}",
   "examNewPerDay": "{count, plural, =1{aprèn 1 targeta nova al dia} other{aprèn {count} targetes noves al dia}}",
   "examAllLearnt": "totes les targetes apreses, continua repassant",

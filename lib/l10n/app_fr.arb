@@ -1263,7 +1263,7 @@
   "noteImageTooLarge": "Cette image est trop grande.",
   "examSet": "Définir la date d’examen",
   "examDate": "Date de l’examen",
-  "examToday": "Examen aujourd’hui. Bonne chance !",
+  "examToday": "Examen aujourd’hui. Vous allez y arriver !",
   "examInDays": "{count, plural, =0{Examen dans {count} jours} =1{Examen demain} other{Examen dans {count} jours}}",
   "examNewPerDay": "{count, plural, one{apprenez {count} nouvelle carte par jour} other{apprenez {count} nouvelles cartes par jour}}",
   "examAllLearnt": "toutes apprises, continuez à réviser",
