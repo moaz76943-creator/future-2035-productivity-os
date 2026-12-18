@@ -150,9 +150,19 @@ class Guard(unittest.TestCase):
                   '{b, plural, other{{b} Stapel}} mit {a, plural, other{{a} Karten}}', english)
 
     def test_two_endings_want_a_reader(self):
-        self.look('cs', 'gameShareChallenge')      # měl(a)
-        self.look('pl', 'engageShareBadge')        # Zdobyłem(-łam)
-        self.look('sl', 'gameShareChallenge')      # dosegel/-a
+        # The gender pass of 2026-12-19 said these three without a gendered
+        # subject, so their old texts ride here as mutations instead.
+        self.look('cs', 'gameShareChallenge',
+                  'V "{game}" jsem měl(a) {right} z {total}. Porazíš mě?')
+        self.look('pl', 'engageShareBadge',
+                  'Zdobyłem(-łam) odznakę „{badge}” w Deep Focus 🏅\n'
+                  'Zbuduj nawyk skupienia za darmo:')
+        self.look('sl', 'gameShareChallenge',
+                  'V "{game}" sem dosegel/-a {right} od {total}. Me lahko premagaš?')
+        self.good('cs', 'gameShareChallenge')
+        self.good('pl', 'engageShareBadge')
+        self.good('sl', 'gameShareChallenge')
+        self.good('is', 'tplJournalBody')
         self.look('hu', 'soundsDeleteMix')         # a(z), a convention some accept
         self.look('ru', 'actionMore', 'Ты завершил(а) сессию')
         self.look('hr', 'actionMore', 'Upravo završio/la sesiju')
@@ -171,13 +181,12 @@ class Guard(unittest.TestCase):
                 reviews += [(loc, key) for _ in look]
         self.assertEqual(errors, [])
         # Named so that a new one has to be read rather than absorbed.
+        # What is left is convention, not gender: Hungarian a(z) before a
+        # placeholder and Korean 이(가) after one. The eight gendered lines
+        # this list once carried were rephrased in the 2026-12-19 gender pass.
         self.assertEqual(sorted(reviews), [
-            ('cs', 'gameShareChallenge'), ('hu', 'autoBackupConfirm'),
-            ('hu', 'gameShareChallenge'), ('hu', 'soundsDeleteMix'),
-            ('is', 'faqGoalsA'), ('is', 'faqPrivacyA'), ('is', 'tplJournalBody'),
-            ('ko', 'flashcardsDuplicateMessage'), ('pl', 'engageShareBadge'),
-            ('pl', 'engageShareStreak'), ('sk', 'gameShareChallenge'),
-            ('sl', 'gameShareChallenge')])
+            ('hu', 'autoBackupConfirm'), ('hu', 'gameShareChallenge'),
+            ('hu', 'soundsDeleteMix'), ('ko', 'flashcardsDuplicateMessage')])
 
 if __name__ == '__main__':
     unittest.main(verbosity=2)

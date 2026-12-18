@@ -12,7 +12,7 @@
   "settingsEraseConfirmTitle": "Effacer toutes les données?",
   "backupRestoreConfirmTitle": "Remplacer toutes les données?",
   "notifChannelFocus": "Minuterie de concentration",
-  "notifBreakDoneBody": "Prêt pour la prochaine séance de concentration?",
+  "notifBreakDoneBody": "La prochaine séance de concentration peut commencer?",
   "assistantWorkloadRule": "Le temps libre correspond aux heures disponibles entre {start} et {end} les jours ouvrables ({days}), une fois déduite la durée des événements à heure fixe. La charge de travail correspond à la durée estimée des tâches à terminer dans les 7 prochains jours.",
   "assistantScheduleConfirmTitle": "Ajouter des blocs horaires à votre calendrier?",
   "assistantRemoveProviderConfirm": "Retirer le fournisseur et supprimer la clé API enregistrée sur cet appareil?",
