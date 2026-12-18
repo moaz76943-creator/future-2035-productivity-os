@@ -112,7 +112,9 @@ class GithubWordPacks implements WordPackSource {
     if (load == null) return pack;
     try {
       final t = _tax ??= await load();
-      final names = code == 'en' ? null : await sectionNames?.call(packCode(code));
+      // `code` is already a legacy pack code, and the topic-title file of a
+      // base language carries the same name (zh_Hant included).
+      final names = code == 'en' ? null : await sectionNames?.call(code);
       return pack.regrouped(
         t,
         english: code == 'en',

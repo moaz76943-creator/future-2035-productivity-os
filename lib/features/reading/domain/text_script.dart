@@ -49,9 +49,24 @@ abstract final class TextScripts {
     return best.$1 == 0 ? TextScript.latin : best.$2;
   }
 
-  /// True when the text of language [code] flows right to left.
-  static bool isRtlText(String text, Set<String> rtlCodes, String code) {
-    if (rtlCodes.contains(code)) return true;
+  /// True when the text of language [tag] flows right to left.
+  ///
+  /// [rtlKeys] holds direction keys (`languageCode[-scriptCode]`), because
+  /// a bare code cannot answer for Punjabi: `pa` is Gurmukhi, `pa-Arab-PK`
+  /// is Shahmukhi. The script of the text itself still has the last word,
+  /// so a text pasted without a language, or under the wrong one, is not
+  /// laid out backwards.
+  static bool isRtlText(String text, Set<String> rtlKeys, String tag) {
+    final parts = tag.split(RegExp('[-_]'));
+    final language = parts.first.toLowerCase();
+    final script = parts.skip(1).where((p) => p.length == 4).firstOrNull;
+    if (script != null) {
+      final key = '$language-${script[0].toUpperCase()}${script.substring(1).toLowerCase()}';
+      if (rtlKeys.contains(key)) return true;
+      if (of(text) != TextScript.arabic) return false;
+    } else if (rtlKeys.contains(language)) {
+      return true;
+    }
     return of(text) == TextScript.arabic;
   }
 }

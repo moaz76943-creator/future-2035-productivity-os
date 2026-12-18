@@ -3,6 +3,7 @@ import 'dart:io';
 import 'package:material_ui/material_ui.dart' show Locale;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:future_os/app/localization/app_locales.dart';
+import 'package:future_os/app/localization/fallback_localizations.dart';
 import 'package:future_os/l10n/custom/custom_words.dart';
 import 'package:future_os/l10n/gen/app_localizations.dart';
 
@@ -39,7 +40,7 @@ void main() {
       for (final d in AppLocales.delegates.skip(1)) {
         expect(d.isSupported(lang.locale), isTrue, reason: '${d.runtimeType} ${lang.tag}');
       }
-      expect(lang.isRtl, AppLocales.rtlLanguages.contains(lang.locale.languageCode));
+      expect(lang.isRtl, isRtlLocale(lang.locale, AppLocales.rtlDirectionKeys));
     }
     expect(AppLocales.byTag('ar')!.isRtl, isTrue);
     expect(AppLocales.byTag('en')!.isRtl, isFalse);

@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../../app/localization/app_format.dart';
+import '../../../app/localization/app_locales.dart';
 import '../../../app/routing/routes.dart';
 import '../../../core/database/app_database.dart';
 import '../../../core/design_system/app_theme.dart';
@@ -96,7 +97,9 @@ class DecksScreen extends ConsumerWidget {
     final ordered = orderDecks(list, order);
     final allIds = [for (final d in ordered) d.id];
     for (final d in ordered) {
-      groups.putIfAbsent(languageCode(d.frontLang), () => []).add(d);
+      // The whole tag: British and American decks are two languages to the
+      // person studying them, and Shahmukhi is not Gurmukhi.
+      groups.putIfAbsent(d.frontLang, () => []).add(d);
     }
     return SliverMainAxisGroup(
       slivers: [
