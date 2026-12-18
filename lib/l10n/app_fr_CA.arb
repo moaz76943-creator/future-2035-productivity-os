@@ -71,5 +71,16 @@
   "focusFlowBreakOffer": "Vous avez trouvé votre rythme. Une pause de {m} min?",
   "packRemoveDownload": "Supprimer le téléchargement",
   "learnNoVoice": "Cet appareil n'a pas de voix pour {language}, il n'y a donc rien à lire. Vous pouvez ajouter des voix dans les paramètres de l'appareil.",
-  "learnChallengeDone": "Le défi d'aujourd'hui est terminé. Beau travail !"
+  "learnChallengeDone": "Le défi d'aujourd'hui est terminé. Beau travail!",
+  "faqGamesQ": "Que sont les jeux?",
+  "faqGamesA": "Six jeux font travailler un paquet sans toucher à votre horaire de révision. La manche du jour mélange les cartes les plus difficiles de tous les paquets. Les médailles montrent votre meilleur score : bronze 60 %, argent 80 %, or 95 %.",
+  "gameShareChallenge": "J’ai eu {right} sur {total} à \"{game}\". Tu peux me battre?",
+  "engagePromptTitle": "Deep Focus vous aide?",
+  "engageShareGeneral": "J’étudie mieux avec Deep Focus : minuterie Pomodoro hors ligne, cartes intelligentes et tâches dans une seule application apaisante 📚✨\nEssayez-la gratuitement sur Google Play :",
+  "engageShareChallenge": "Défi d’étude du jour : combien de minutes de concentration pouvez-vous accomplir? ⏱️🚀\nRejoignez-moi sur Deep Focus (minuterie et cartes gratuites, hors ligne) :",
+  "engageStreakTitle": "Série d’étude de {days} jours!",
+  "engageShareTasks": "J’organise ma journée avec Deep Focus : tâches et minuterie de concentration apaisante dans une seule application simple ✅\nEssayez-la gratuitement sur Google Play :",
+  "readingDeleteText": "Supprimer ce texte?",
+  "faqReadingQ": "Comment lire mes propres textes?",
+  "exerciseWordMeaning": "Que signifie ce mot?"
 }
