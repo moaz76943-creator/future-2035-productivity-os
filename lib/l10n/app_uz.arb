@@ -1263,7 +1263,7 @@
   "noteImageTooLarge": "Bu rasm juda katta.",
   "examSet": "Imtihon sanasini belgilash",
   "examDate": "Imtihon sanasi",
-  "examToday": "Imtihon bugun. Omad!",
+  "examToday": "Imtihon bugun. Qoʻlingizdan keladi!",
   "examInDays": "{count, plural, =1{Imtihon ertaga} other{Imtihonga {count} kun qoldi}}",
   "examNewPerDay": "{count, plural, =1{kuniga 1 ta yangi kartochka oʻrganish} other{kuniga {count} ta yangi kartochka oʻrganish}}",
   "examAllLearnt": "barcha kartochkalar oʻrganildi, takrorlashda davom eting",

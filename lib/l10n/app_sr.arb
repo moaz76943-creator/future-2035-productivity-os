@@ -1263,7 +1263,7 @@
   "noteImageTooLarge": "Ова слика је превелика.",
   "examSet": "Подеси датум испита",
   "examDate": "Датум испита",
-  "examToday": "Испит је данас. Срећно!",
+  "examToday": "Испит је данас. Успећете!",
   "examInDays": "{count, plural, one{Испит за {count} дан} few{Испит за {count} дана} other{Испит за {count} дана}}",
   "examNewPerDay": "{count, plural, one{учите {count} нову картицу дневно} few{учите {count} нове картице дневно} other{учите {count} нових картица дневно}}",
   "examAllLearnt": "све картице су научене, наставите са понављањем",

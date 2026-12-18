@@ -1263,7 +1263,7 @@
   "noteImageTooLarge": "यह चित्र बहुत बड़ा है।",
   "examSet": "परीक्षा की तारीख़ तय करें",
   "examDate": "परीक्षा की तारीख़",
-  "examToday": "परीक्षा आज है। शुभकामनाएँ!",
+  "examToday": "परीक्षा आज है। आपकी मेहनत रंग लाएगी!",
   "examInDays": "{count, plural, =0{परीक्षा {count} दिन में} =1{परीक्षा कल} other{परीक्षा {count} दिन में}}",
   "examNewPerDay": "{count, plural, one{रोज़ {count} नया कार्ड सीखें} other{रोज़ {count} नए कार्ड सीखें}}",
   "examAllLearnt": "सभी कार्ड सीख लिए, दोहराते रहें",

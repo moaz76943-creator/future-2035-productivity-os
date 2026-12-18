@@ -1263,7 +1263,7 @@
   "noteImageTooLarge": "รูปภาพนี้ใหญ่เกินไป",
   "examSet": "ตั้งวันสอบ",
   "examDate": "วันสอบ",
-  "examToday": "วันนี้สอบ ขอให้โชคดี!",
+  "examToday": "วันนี้สอบ คุณทำได้!",
   "examInDays": "{count, plural, =1{สอบพรุ่งนี้} other{อีก {count} วันจะสอบ}}",
   "examNewPerDay": "{count, plural, other{เรียนบัตรใหม่วันละ {count} ใบ}}",
   "examAllLearnt": "เรียนครบทุกบัตรแล้ว ทบทวนต่อไป",
