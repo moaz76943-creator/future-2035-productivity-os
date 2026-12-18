@@ -13,7 +13,9 @@ Mandatory for every agent (Claude, Gemini flash, opencode, api_runner via OpenRo
 - **Natural Sound Imagery**: 1:1 photorealistic, NO text, NO collages, NO human faces, NO animals.
 
 ## 3. Localization & Vocabulary Packs
-- RTL/LTR is dynamic (71 languages) from `lib/l10n/*.arb` + `lib/l10n/languages.json`; never hardcode language lists.
+- RTL/LTR is dynamic (81 locales, the count `lib/l10n/languages.json` registers) from `lib/l10n/*.arb` +
+  `lib/l10n/languages.json`; never hardcode language lists, and recount there rather than trusting a number
+  written here, because this line still said 71 after the ten additions.
   Use `EdgeInsetsDirectional` / `AlignmentDirectional`, never left/right.
 - Packs load from the `content-packs` branch (`packs/<lang>.json`).
 - **FORBIDDEN**: written phonetic pronunciation under translations.
