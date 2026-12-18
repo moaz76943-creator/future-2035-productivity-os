@@ -7372,5 +7372,396 @@
   "faqReadingA": "Open “Reading practice” and paste text or import a file. Tap to listen. Press and hold a word or sentence to save it as a flashcard. You can also play nature sounds while you read.",
   "@faqReadingA": {
     "description": "FAQ answer"
+  },
+  "secWords": "Words",
+  "@secWords": {
+    "description": "Section name: the 15,000-word list."
+  },
+  "secSentences": "Sentences",
+  "@secSentences": {
+    "description": "Section name: 5,000 sentences, matched across languages."
+  },
+  "secVerbs": "Verbs",
+  "@secVerbs": {
+    "description": "Section name: verb index with full tables."
+  },
+  "secConversations": "Conversations",
+  "@secConversations": {
+    "description": "Section name: dialogues by situation."
+  },
+  "secCollocations": "Word combinations",
+  "@secCollocations": {
+    "description": "Section name: words that naturally go together. Plain wording, not the linguistics term."
+  },
+  "secGrammar": "Grammar in small steps",
+  "@secGrammar": {
+    "description": "Section name: short grammar lessons."
+  },
+  "secTexts": "Reading texts",
+  "@secTexts": {
+    "description": "Section name: graded texts with questions."
+  },
+  "secNumbersTime": "Numbers, time and dates",
+  "@secNumbersTime": {
+    "description": "Section name."
+  },
+  "secWordFamilies": "Word families",
+  "@secWordFamilies": {
+    "description": "Section name: words built from one root."
+  },
+  "secSynonymsAntonyms": "Similar and opposite words",
+  "@secSynonymsAntonyms": {
+    "description": "Section name. Plain wording beats synonyms/antonyms for most users."
+  },
+  "secCommonErrors": "Common mistakes",
+  "@secCommonErrors": {
+    "description": "Section name."
+  },
+  "secIdioms": "Everyday expressions",
+  "@secIdioms": {
+    "description": "Section name. NOTE: final naming waits on DECISIONS #6; the key is stable, only the label may change."
+  },
+  "secPrepositions": "Prepositions",
+  "@secPrepositions": {
+    "description": "Section name. Languages without prepositions still have the section, covering their particles or case endings, so translate the idea your language uses."
+  },
+  "secLetters": "Letters and script",
+  "@secLetters": {
+    "description": "Addition B2: the writing system, letter by letter."
+  },
+  "secExercises": "Exercises",
+  "@secExercises": {
+    "description": "Addition B4: exercises built from the content."
+  },
+  "secListening": "Listening and dictation",
+  "@secListening": {
+    "description": "Addition B3. Distinct from studyModeListening, which is a card mode."
+  },
+  "secStories": "Stories",
+  "@secStories": {
+    "description": "Addition B8: serialised stories."
+  },
+  "secDialectCompare": "Compare varieties",
+  "@secDialectCompare": {
+    "description": "Addition B6: dialect comparison. 'Varieties' avoids calling a language a dialect."
+  },
+  "learnDailyPath": "Your daily path",
+  "@learnDailyPath": {
+    "description": "Addition B1: the plan built from the level and goal the user picked. No placement test exists."
+  },
+  "learnGoalTracks": "Goal tracks",
+  "@learnGoalTracks": {
+    "description": "Addition B7: five tracks."
+  },
+  "learnDailyChallenge": "Daily challenge",
+  "@learnDailyChallenge": {
+    "description": "Addition B8."
+  },
+  "trackTravel": "Travel",
+  "@trackTravel": {
+    "description": "Goal track: travel."
+  },
+  "trackWork": "Work and interviews",
+  "@trackWork": {
+    "description": "Goal track: work."
+  },
+  "trackTech": "Technology",
+  "@trackTech": {
+    "description": "Goal track: tech."
+  },
+  "trackStudy": "Study and university",
+  "@trackStudy": {
+    "description": "Goal track: study."
+  },
+  "trackExam": "Exam preparation",
+  "@trackExam": {
+    "description": "Goal track: exam."
+  },
+  "exerciseWordMeaning": "What does this word mean?",
+  "@exerciseWordMeaning": {
+    "description": "exercise.word_meaning"
+  },
+  "exerciseFillBlank": "Choose the word that fits the gap.",
+  "@exerciseFillBlank": {
+    "description": "exercise.fill_blank"
+  },
+  "exerciseVerbForm": "Put the verb in the right form.",
+  "@exerciseVerbForm": {
+    "description": "exercise.verb_form"
+  },
+  "exerciseWordOrder": "Put the words in the right order.",
+  "@exerciseWordOrder": {
+    "description": "exercise.word_order"
+  },
+  "exerciseErrorCorrection": "One part of this sentence is wrong. Write it correctly.",
+  "@exerciseErrorCorrection": {
+    "description": "exercise.error_correction"
+  },
+  "packDownloadWithSize": "Download · {size}",
+  "@packDownloadWithSize": {
+    "description": "Button on a section that is not on the device.",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "packDownloading": "Downloading… {percent}",
+  "@packDownloading": {
+    "description": "While a section downloads. percent already carries its % sign.",
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "packOnDevice": "On this device · {size}",
+  "@packOnDevice": {
+    "description": "Downloaded section, with its size.",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "packNotDownloaded": "Not downloaded yet",
+  "@packNotDownloaded": {
+    "description": "Section state."
+  },
+  "packUpdateAvailable": "A newer version is available",
+  "@packUpdateAvailable": {
+    "description": "Manifest has a newer content version."
+  },
+  "packUpdate": "Update",
+  "@packUpdate": {
+    "description": "Button."
+  },
+  "packRemoveDownload": "Remove download",
+  "@packRemoveDownload": {
+    "description": "Frees space. The user does this; nothing is pruned automatically."
+  },
+  "packRemoveConfirmBody": "Your cards and your progress stay. You can download this section again whenever you want.",
+  "@packRemoveConfirmBody": {
+    "description": "Shown before removing a download. This promise is the architecture: content updates never touch user rows."
+  },
+  "packItemCount": "{count, plural, =1{1 item} other{{count} items}}",
+  "@packItemCount": {
+    "description": "Records in a section, from the manifest.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "packChecksumFailed": "The download didn't arrive intact, so nothing was changed. Try again.",
+  "@packChecksumFailed": {
+    "description": "sha256 mismatch. Plain words; no 'checksum' in the UI."
+  },
+  "packNeedsNewerApp": "This content needs a newer version of Deep Focus.",
+  "@packNeedsNewerApp": {
+    "description": "manifest min_app_version is above the installed app."
+  },
+  "packExplanationsIn": "Explanations in {language}",
+  "@packExplanationsIn": {
+    "description": "The seven explanation sections say which language they explain in.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "packNoExplanationsYet": "No explanations in {language} yet. The section is still here, and it will open in the language it has.",
+  "@packNoExplanationsYet": {
+    "description": "Never hide a section and never fall back silently.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "packStorageTitle": "Downloaded languages",
+  "@packStorageTitle": {
+    "description": "Settings screen listing what is on the device, by language and size."
+  },
+  "learnSectionEmpty": "This section is still being prepared for {language}.",
+  "@learnSectionEmpty": {
+    "description": "Section has no file in the manifest for this language.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "learnAddToStudy": "Add to study",
+  "@learnAddToStudy": {
+    "description": "Creates one flashcard from this item, with a stable content key."
+  },
+  "learnInStudy": "Already in your study",
+  "@learnInStudy": {
+    "description": "The item already has a card, so adding again would not duplicate it."
+  },
+  "learnProgressCount": "{done} of {total} done",
+  "@learnProgressCount": {
+    "description": "Section or track progress.",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "learnContinueWhereLeft": "Continue where you left off",
+  "@learnContinueWhereLeft": {
+    "description": "Resume card on the language screen."
+  },
+  "learnQuestionsCount": "{count, plural, =1{1 question} other{{count} questions}}",
+  "@learnQuestionsCount": {
+    "description": "Questions attached to a text or episode.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "learnScore": "{correct} of {total} correct",
+  "@learnScore": {
+    "description": "Result after a set of questions.",
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "learnKeyPhrases": "Key phrases",
+  "@learnKeyPhrases": {
+    "description": "Under a dialogue; each phrase can be added to study."
+  },
+  "learnSearchInSection": "Search in {section}",
+  "@learnSearchInSection": {
+    "description": "Search field hint inside a section.",
+    "placeholders": {
+      "section": {
+        "type": "String"
+      }
+    }
+  },
+  "learnNoResults": "Nothing matches your search.",
+  "@learnNoResults": {
+    "description": "Empty search result."
+  },
+  "learnLevel": "Level {level}",
+  "@learnLevel": {
+    "description": "CEFR level filter, e.g. Level A2. Keep the code itself unchanged.",
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "learnAllLevels": "All levels",
+  "@learnAllLevels": {
+    "description": "Level filter, unfiltered."
+  },
+  "learnConjugation": "Conjugation",
+  "@learnConjugation": {
+    "description": "Verb table title. The tenses and pronouns inside stay in the verb's own language."
+  },
+  "learnPlayAudio": "Play audio",
+  "@learnPlayAudio": {
+    "description": "Accessibility label for the speaker button."
+  },
+  "learnNoVoice": "This device has no voice for {language}, so there's nothing to play. You can add voices in the device settings.",
+  "@learnNoVoice": {
+    "description": "Phone TTS is the only voice. Say so plainly instead of substituting another language.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "learnDictationHint": "Listen, then type what you hear.",
+  "@learnDictationHint": {
+    "description": "Dictation screen."
+  },
+  "learnPlayAgain": "Play again",
+  "@learnPlayAgain": {
+    "description": "Replay the audio."
+  },
+  "learnSlowPlayback": "Slower",
+  "@learnSlowPlayback": {
+    "description": "Slower playback toggle."
+  },
+  "learnLettersHint": "Tap a letter to see its shapes and hear it.",
+  "@learnLettersHint": {
+    "description": "Letters screen. No written pronunciation anywhere in this app."
+  },
+  "learnChallengeIntro": "A short mix from what you're learning. It changes every day, and it takes a few minutes.",
+  "@learnChallengeIntro": {
+    "description": "Daily challenge card."
+  },
+  "learnChallengeDone": "Today's challenge is done. Well done!",
+  "@learnChallengeDone": {
+    "description": "After finishing. No luck, no streak pressure."
+  },
+  "learnDialectPickTwo": "Choose two varieties to compare",
+  "@learnDialectPickTwo": {
+    "description": "Dialect comparison, first step."
+  },
+  "learnDialectSameInBoth": "The same in both",
+  "@learnDialectSameInBoth": {
+    "description": "Row label where the two varieties agree. Real differences only; agreement is said out loud."
+  },
+  "learnPathToday": "Today's plan",
+  "@learnPathToday": {
+    "description": "Daily path, today's slice."
+  },
+  "learnPathMinutesPerDay": "{count, plural, =1{1 minute a day} other{{count} minutes a day}}",
+  "@learnPathMinutesPerDay": {
+    "description": "How much time the user chose for the daily path.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "learnStoryEpisode": "Episode {n}",
+  "@learnStoryEpisode": {
+    "description": "Story episode label.",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "learnGoalDailyLife": "Daily life",
+  "@learnGoalDailyLife": {
+    "description": "Daily-path goal: home, food, shopping, health and family. It is a path goal, not one of the five goal tracks, so it cannot borrow a track name."
+  },
+  "learnPathReadyForLevel": "You have covered most of this level well. Try level {level} when you feel ready.",
+  "@learnPathReadyForLevel": {
+    "description": "Suggestion from measured accuracy, shown once. There is no placement test, so the app suggests and the learner decides; keep the wording an offer, never a verdict.",
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "learnPathConsiderLevel": "This level may be too hard for now. Level {level} may feel easier.",
+  "@learnPathConsiderLevel": {
+    "description": "The same suggestion in the other direction, when a week of answers says the chosen level is punishing rather than teaching. No blame in it.",
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "packNotNativeReviewed": "A native speaker has not reviewed this content yet.",
+  "@packNotNativeReviewed": {
+    "description": "Disclosure on the language screen, from the manifest's native_reviewed flag. Behind a build flag until DECISIONS 16 is decided, and translated now so that decision stays a flag."
   }
 }
