@@ -1,3 +1,4 @@
+import '../../../languages/domain/language_codes.dart';
 import 'ar_rules.dart';
 import 'en_rules.dart';
 import 'es_rules.dart';
@@ -30,7 +31,10 @@ const _rules = <String, ConjugationRules>{
 /// Languages that have rules so far (more are added only after the owner agrees the rules).
 Iterable<String> get conjugationLanguages => _rules.keys;
 
-ConjugationRules? conjugationRulesFor(String lang) => _rules[lang.split('-').first.toLowerCase()];
+/// The hand rules that may speak for [lang], by tag. Spanish rules conjugate
+/// vosotros, so they no longer answer for es-419 just because the base code
+/// matches; the verb data in content-v2 carries every variety's own tables.
+ConjugationRules? conjugationRulesFor(String lang) => _rules[codesForTag(lang).handRules];
 
 /// Forms of [lemma] in [tense] for [lang], or null.
 List<String>? conjugate(String lang, String lemma, String tense) =>

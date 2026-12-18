@@ -67,7 +67,8 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
       _blocks = state.prepared == null ? const [] : textBlocks(state.text);
     }
     final code = ReadingPlayer.languageCodeOf(state.language);
-    final rtl = TextScripts.isRtlText(state.text, AppLocales.rtlLanguages, code);
+    // The whole tag, not the bare code: pa and pa-Arab-PK run opposite ways.
+    final rtl = TextScripts.isRtlText(state.text, AppLocales.rtlDirectionKeys, state.language);
     final ink = style.inkColor;
     final unspaced = TextScripts.unspaced.contains(code);
 
