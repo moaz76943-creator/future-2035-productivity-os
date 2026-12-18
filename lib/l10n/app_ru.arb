@@ -967,7 +967,7 @@
   "actionMoveUp": "Выше",
   "actionMoveDown": "Ниже",
   "flashcardsLayoutTitle": "Вид карточки",
-  "flashcardsLayoutHint": "Переименуйте, скройте или упорядочьте поля этой колоды. Содержимое карточек не меняется.",
+  "flashcardsLayoutHint": "Переименуйте, скройте или упорядочьте дополнительные поля этой колоды. Содержимое карточек не меняется.",
   "flashcardsLayoutShow": "Показывать «{field}» при занятиях",
   "flashcardsLayoutStepReveal": "Открывать ответ по шагам",
   "flashcardsLayoutStepRevealHint": "Сначала оборот, затем каждое поле по нажатию.",

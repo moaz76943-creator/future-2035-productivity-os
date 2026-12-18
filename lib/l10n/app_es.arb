@@ -1325,7 +1325,7 @@
   "whatsNewSoundBody": "Los sonidos de la naturaleza son más suaves y bajos, y las tarjetas con imágenes lucen mejor.",
   "autoBackupCheckOk": "Revisado {date}: la última copia se abre correctamente.",
   "autoBackupCheckFixed": "Revisado {date}: se encontró una copia dañada y se sustituyó por una nueva.",
-  "autoBackupCheckFailed": "Revisado {date}: no se pudo abrir la última copia. Guarda una copia tú mismo desde Ajustes.",
+  "autoBackupCheckFailed": "Revisado {date}: no se pudo abrir la última copia. Guarda una copia manualmente desde Ajustes.",
   "smartReviewTimeTitle": "Sueles estudiar hacia las {time}",
   "smartReviewTimeUse": "Usar",
   "widgetNewNote": "Nueva nota",
