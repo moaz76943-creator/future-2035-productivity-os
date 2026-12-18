@@ -231,7 +231,7 @@ List<Widget> idiomBody(BuildContext context, SectionArgs args, Rec r) => [
                     ],
                   ),
                 ),
-              if (r.map('equivalence')?.s('text') case final t?)
+              if (r.nested('equivalence')?.s('text') case final t?)
                 DetailCard(child: Directed(t, tag: 'ar')),
     ];
 

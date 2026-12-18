@@ -78,11 +78,11 @@ List<Widget> letterBody(BuildContext context, SectionArgs args, Rec r) => [
         Center(child: Directed(n, tag: args.tag, style: context.text.titleMedium)),
       // A component's hint, and a rule card's explanation, in the language
       // the data has them in.
-      Explanation(r.map('extra')?.explained('hint', args.backCode)),
+      Explanation(r.nested('extra')?.explained('hint', args.backCode)),
       Explanation(r.explained('explanation', args.backCode)),
-      Explanation(r.map('extra')?.explained('note', args.backCode)),
+      Explanation(r.nested('extra')?.explained('note', args.backCode)),
       // The stroke legend: codes the sequences below are written in.
-      if (r.map('codes') case final codes?)
+      if (r.nested('codes') case final codes?)
         for (final e in codes.entries)
           Padding(
             padding: const EdgeInsets.only(bottom: Space.xxs),
@@ -105,7 +105,7 @@ List<Widget> letterBody(BuildContext context, SectionArgs args, Rec r) => [
       // Characters a component appears in. Shown, not spoken: the data
       // gives a word to say for the component itself, and a lone character
       // read by an engine is a guess at which reading was meant.
-      if (r.map('extra')?.maps('example_characters') case final chars?
+      if (r.nested('extra')?.maps('example_characters') case final chars?
           when chars.isNotEmpty)
         Wrap(
           spacing: Space.sm,
@@ -121,7 +121,7 @@ List<Widget> letterBody(BuildContext context, SectionArgs args, Rec r) => [
         ),
       const SizedBox(height: Space.md),
       // Positional forms where the script has them, named by the data.
-      if (r.map('forms') case final forms?)
+      if (r.nested('forms') case final forms?)
         Wrap(
           spacing: Space.sm,
           runSpacing: Space.sm,
@@ -152,7 +152,7 @@ List<Widget> letterBody(BuildContext context, SectionArgs args, Rec r) => [
       // Stroke order is structural and unverified for several scripts, so
       // it is shown as the sequence the data claims, not animated into an
       // authority nobody reviewed.
-      if (r.map('writing')?.strings('strokes') case final strokes? when strokes.isNotEmpty)
+      if (r.nested('writing')?.strings('strokes') case final strokes? when strokes.isNotEmpty)
         Padding(
           padding: const EdgeInsets.only(top: Space.md),
           child: Text(

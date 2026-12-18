@@ -24,14 +24,24 @@ extension RecordAccess on Rec {
     return v is String || v is num ? '$v' : null;
   }
 
-  List<String> strings(String k) =>
-      this[k] is List ? [for (final v in this[k] as List) if (v is String && v.isNotEmpty) v] : const [];
-
-  List<Rec> maps(String k) => this[k] is List
-      ? [for (final v in this[k] as List) if (v is Map) v.cast<String, dynamic>()]
+  List<String> strings(String k) => this[k] is List
+      ? [
+          for (final v in this[k] as List)
+            if (v is String && v.isNotEmpty) v,
+        ]
       : const [];
 
-  Rec? map(String k) => this[k] is Map ? (this[k] as Map).cast<String, dynamic>() : null;
+  List<Rec> maps(String k) => this[k] is List
+      ? [
+          for (final v in this[k] as List)
+            if (v is Map) v.cast<String, dynamic>(),
+        ]
+      : const [];
+
+  /// A nested record. Not called `map`: `Map.map` is an instance member,
+  /// and an instance member always wins over an extension, so every call to
+  /// the old name was a compile error nobody had run a compiler over yet.
+  Rec? nested(String k) => this[k] is Map ? (this[k] as Map).cast<String, dynamic>() : null;
 
   /// CEFR wherever this section spells it, or null. Never derived.
   String? get cefr => s('cefr') ?? s('cefr_level');
