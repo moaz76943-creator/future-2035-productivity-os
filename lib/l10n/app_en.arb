@@ -7712,10 +7712,6 @@
   "@learnDialectPickTwo": {
     "description": "Dialect comparison, first step."
   },
-  "learnDialectSameInBoth": "The same in both",
-  "@learnDialectSameInBoth": {
-    "description": "Row label where the two varieties agree. Real differences only; agreement is said out loud."
-  },
   "learnPathToday": "Today's plan",
   "@learnPathToday": {
     "description": "Daily path, today's slice."
@@ -7763,6 +7759,38 @@
   "packNotNativeReviewed": "A native speaker has not reviewed this content yet.",
   "@packNotNativeReviewed": {
     "description": "Disclosure on the language screen, from the manifest's native_reviewed flag. Behind a build flag until DECISIONS 16 is decided, and translated now so that decision stays a flag."
+  },
+  "exerciseYours": "Your answer",
+  "@exerciseYours": {
+    "description": "Label above the learner's own order or correction when a mismatch is shown for them to judge. Never beside a red cross."
+  },
+  "exerciseOriginal": "The sentence as written",
+  "@exerciseOriginal": {
+    "description": "Label above the source sentence, whole, in the same panel."
+  },
+  "exerciseOrderMayAlsoBeRight": "This is the sentence's original order. Your order may also be correct in languages with free word order, so this does not count as a mistake.",
+  "@exerciseOrderMayAlsoBeRight": {
+    "description": "Why a different word order is not called wrong. The data stamps every word-order item show_source_order_not_proven_wrong, and this sentence is that stamp in words a learner can read."
+  },
+  "exerciseSelfCheck": "Compare the two and judge for yourself. A different wording can also be correct, so this does not count as a mistake.",
+  "@exerciseSelfCheck": {
+    "description": "The same honesty for a typed correction: a literal match is accepted, another wording is the learner's to judge."
+  },
+  "exerciseIWasWrong": "I really got it wrong",
+  "@exerciseIWasWrong": {
+    "description": "The small optional button that alone turns a mismatch into an Again, because the learner is the one who proved the mistake."
+  },
+  "exerciseOrderGivenFirst": "Given first word",
+  "@exerciseOrderGivenFirst": {
+    "description": "Screen-reader label for the locked first tile, which is given rather than chosen."
+  },
+  "learnDialectOnlyDifferences": "Only sentences with a clear difference worth learning are listed. The rest are written the same way in both, or differ only in wording.",
+  "@learnDialectOnlyDifferences": {
+    "description": "Dialect comparison lists only measured differences, so the screen says the rest agrees instead of letting the list imply the varieties are far apart."
+  },
+  "learnDialectNoFamily": "This language has no other variety in the app yet, so there is nothing to compare it with.",
+  "@learnDialectNoFamily": {
+    "description": "A language with no second variety in the app. No neighbour is substituted for it."
   },
   "learnStoryWords": "Words from this episode",
   "@learnStoryWords": {

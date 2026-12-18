@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Ei kort blanding av det du held på å lære. Ho endrar seg kvar dag og tek nokre minutt.",
   "learnChallengeDone": "Utfordringa i dag er ferdig. Godt jobba!",
   "learnDialectPickTwo": "Vel to variantar å samanlikne",
-  "learnDialectSameInBoth": "Lik i begge",
   "learnPathToday": "Plan for i dag",
   "learnPathMinutesPerDay": "{count, plural, =1{1 minutt om dagen} other{{count} minutt om dagen}}",
   "learnStoryEpisode": "Kapittel {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Du har god kontroll på det meste av dette nivået. Prøv nivå {level} når du kjenner deg klar.",
   "learnPathConsiderLevel": "Dette nivået er kanskje for vanskeleg akkurat no. Nivå {level} kan kjennast lettare.",
   "packNotNativeReviewed": "Ingen morsmålsbrukar har gått gjennom dette innhaldet enno.",
+  "exerciseYours": "Svaret ditt",
+  "exerciseOriginal": "Setninga slik ho er skriven",
+  "exerciseOrderMayAlsoBeRight": "Dette er den opphavlege rekkjefølgja til setninga. I språk med fri ordstilling kan di òg vere rett, så dette tel ikkje som ein feil.",
+  "exerciseSelfCheck": "Samanlikn dei to og døm sjølv. Ei anna formulering kan òg vere rett, så dette tel ikkje som ein feil.",
+  "exerciseIWasWrong": "Eg tok verkeleg feil",
+  "exerciseOrderGivenFirst": "Oppgjeve første ord",
+  "learnDialectOnlyDifferences": "Berre setningar med ein klår skilnad som er verd å lære, er med. Resten blir skriven likt i begge, eller skil seg berre i formulering.",
+  "learnDialectNoFamily": "Dette språket har enno ingen annan variant i appen, så det er ikkje noko å samanlikne med.",
   "learnStoryWords": "Ord frå dette kapittelet",
   "learnStoryNext": "Neste kapittel"
 }

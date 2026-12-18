@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Një përzierje e shkurtër nga ato që po mëson. Ndryshon çdo ditë dhe merr disa minuta.",
   "learnChallengeDone": "Sfida e sotme u krye. Punë e mirë!",
   "learnDialectPickTwo": "Zgjidh dy variante për të krahasuar",
-  "learnDialectSameInBoth": "Njësoj në të dyja",
   "learnPathToday": "Plani i sotëm",
   "learnPathMinutesPerDay": "{count, plural, =1{1 minutë në ditë} other{{count} minuta në ditë}}",
   "learnStoryEpisode": "Pjesa {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "E ke mësuar mirë pjesën më të madhe të këtij niveli. Provo nivelin {level} kur të ndihesh gati.",
   "learnPathConsiderLevel": "Ky nivel mund të jetë shumë i vështirë për momentin. Niveli {level} mund të të duket më i lehtë.",
   "packNotNativeReviewed": "Asnjë folës amtar nuk e ka kontrolluar ende këtë përmbajtje.",
+  "exerciseYours": "Përgjigjja jote",
+  "exerciseOriginal": "Fjalia siç është shkruar",
+  "exerciseOrderMayAlsoBeRight": "Ky është rendi fillestar i fjalisë. Në gjuhët me rend të lirë të fjalëve, edhe i yti mund të jetë i saktë, prandaj kjo nuk quhet gabim.",
+  "exerciseSelfCheck": "Krahaso të dyja dhe gjyko vetë. Edhe një formulim tjetër mund të jetë i saktë, prandaj kjo nuk quhet gabim.",
+  "exerciseIWasWrong": "Vërtet gabova",
+  "exerciseOrderGivenFirst": "Fjala e parë e dhënë",
+  "learnDialectOnlyDifferences": "Janë renditur vetëm fjalitë me një ndryshim të qartë që ia vlen ta mësosh. Të tjerat shkruhen njësoj në të dyja, ose ndryshojnë vetëm në formulim.",
+  "learnDialectNoFamily": "Kjo gjuhë nuk ka ende një variant tjetër në aplikacion, prandaj nuk ka me çfarë ta krahasosh.",
   "learnStoryWords": "Fjalë nga kjo pjesë",
   "learnStoryNext": "Pjesa tjetër"
 }

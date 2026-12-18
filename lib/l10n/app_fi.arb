@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Lyhyt sekoitus siitä, mitä olet oppimassa. Se vaihtuu joka päivä ja vie muutaman minuutin.",
   "learnChallengeDone": "Päivän haaste on tehty. Hyvää työtä!",
   "learnDialectPickTwo": "Valitse kaksi vertailtavaa muunnelmaa",
-  "learnDialectSameInBoth": "Sama molemmissa",
   "learnPathToday": "Tämän päivän suunnitelma",
   "learnPathMinutesPerDay": "{count, plural, =1{1 minuutti päivässä} other{{count} minuuttia päivässä}}",
   "learnStoryEpisode": "Jakso {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Olet oppinut suurimman osan tästä tasosta hyvin. Kokeile tasoa {level}, kun tunnet olevasi valmis.",
   "learnPathConsiderLevel": "Tämä taso voi olla nyt liian vaikea. Taso {level} voi tuntua helpommalta.",
   "packNotNativeReviewed": "Äidinkielinen puhuja ei ole vielä tarkistanut tätä sisältöä.",
+  "exerciseYours": "Vastauksesi",
+  "exerciseOriginal": "Lause sellaisena kuin se on kirjoitettu",
+  "exerciseOrderMayAlsoBeRight": "Tämä on lauseen alkuperäinen järjestys. Vapaan sanajärjestyksen kielissä omasi voi olla yhtä oikein, joten tätä ei lasketa virheeksi.",
+  "exerciseSelfCheck": "Vertaa näitä kahta ja arvioi itse. Myös toinen muotoilu voi olla oikein, joten tätä ei lasketa virheeksi.",
+  "exerciseIWasWrong": "Menin oikeasti väärin",
+  "exerciseOrderGivenFirst": "Annettu ensimmäinen sana",
+  "learnDialectOnlyDifferences": "Listalla ovat vain lauseet, joissa on selvä ja oppimisen arvoinen ero. Loput kirjoitetaan molemmissa samoin tai eroavat vain muotoilussa.",
+  "learnDialectNoFamily": "Tällä kielellä ei ole sovelluksessa vielä toista muotoa, joten ei ole mitään, mihin verrata.",
   "learnStoryWords": "Tämän jakson sanat",
   "learnStoryNext": "Seuraava jakso"
 }

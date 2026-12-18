@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Mchanganyiko mfupi wa unachojifunza sasa. Hubadilika kila siku na huchukua dakika chache.",
   "learnChallengeDone": "Changamoto ya leo imekamilika. Kazi nzuri!",
   "learnDialectPickTwo": "Chagua aina mbili za kulinganisha",
-  "learnDialectSameInBoth": "Sawa katika zote mbili",
   "learnPathToday": "Mpango wa leo",
   "learnPathMinutesPerDay": "{count, plural, =1{Dakika 1 kwa siku} other{Dakika {count} kwa siku}}",
   "learnStoryEpisode": "Sehemu ya {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Umejifunza vizuri sehemu kubwa ya kiwango hiki. Jaribu kiwango cha {level} utakapojisikia uko tayari.",
   "learnPathConsiderLevel": "Kiwango hiki kinaweza kuwa kigumu sana kwa sasa. Kiwango cha {level} kinaweza kuwa rahisi zaidi.",
   "packNotNativeReviewed": "Msemaji wa lugha ya asili bado hajakagua maudhui haya.",
+  "exerciseYours": "Jibu lako",
+  "exerciseOriginal": "Sentensi kama ilivyoandikwa",
+  "exerciseOrderMayAlsoBeRight": "Huu ni mpangilio wa asili wa sentensi. Katika lugha zenye mpangilio huru wa maneno, wako pia unaweza kuwa sahihi, kwa hiyo hii haihesabiwi kuwa kosa.",
+  "exerciseSelfCheck": "Linganisha zote mbili kisha uamue mwenyewe. Usemi mwingine pia unaweza kuwa sahihi, kwa hiyo hii haihesabiwi kuwa kosa.",
+  "exerciseIWasWrong": "Nimekosea kweli",
+  "exerciseOrderGivenFirst": "Neno la kwanza lililotolewa",
+  "learnDialectOnlyDifferences": "Ni sentensi zenye tofauti iliyo wazi na inayofaa kujifunza tu zilizoorodheshwa. Zilizobaki huandikwa vivyo hivyo katika zote mbili, au hutofautiana kwa usemi tu.",
+  "learnDialectNoFamily": "Lugha hii bado haina aina nyingine katika programu, kwa hiyo hakuna cha kuilinganisha nacho.",
   "learnStoryWords": "Maneno ya sehemu hii",
   "learnStoryNext": "Sehemu inayofuata"
 }

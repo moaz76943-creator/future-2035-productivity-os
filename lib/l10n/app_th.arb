@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "แบบฝึกสั้น ๆ จากสิ่งที่คุณกำลังเรียน เปลี่ยนทุกวันและใช้เวลาไม่กี่นาที",
   "learnChallengeDone": "ความท้าทายวันนี้เสร็จแล้ว ทำได้ดีมาก!",
   "learnDialectPickTwo": "เลือกรูปแบบภาษาสองแบบมาเปรียบเทียบ",
-  "learnDialectSameInBoth": "เหมือนกันทั้งสองแบบ",
   "learnPathToday": "แผนของวันนี้",
   "learnPathMinutesPerDay": "{count, plural, other{วันละ {count} นาที}}",
   "learnStoryEpisode": "ตอนที่ {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "คุณเรียนรู้ระดับนี้ได้ดีเป็นส่วนใหญ่แล้ว ลองระดับ {level} เมื่อรู้สึกพร้อม",
   "learnPathConsiderLevel": "ระดับนี้อาจยากเกินไปในตอนนี้ ระดับ {level} อาจรู้สึกง่ายกว่า",
   "packNotNativeReviewed": "เจ้าของภาษายังไม่ได้ตรวจสอบเนื้อหานี้",
+  "exerciseYours": "คำตอบของคุณ",
+  "exerciseOriginal": "ประโยคตามที่เขียนไว้",
+  "exerciseOrderMayAlsoBeRight": "นี่คือลำดับเดิมของประโยค ในภาษาที่ลำดับคำยืดหยุ่น ลำดับของคุณก็อาจถูกเช่นกัน จึงไม่นับว่านี่เป็นความผิด",
+  "exerciseSelfCheck": "ลองเทียบทั้งสองแล้วตัดสินเอง การพูดอีกแบบก็อาจถูกเช่นกัน จึงไม่นับว่านี่เป็นความผิด",
+  "exerciseIWasWrong": "ฉันผิดจริง ๆ",
+  "exerciseOrderGivenFirst": "คำแรกที่ให้มา",
+  "learnDialectOnlyDifferences": "แสดงเฉพาะประโยคที่มีความต่างชัดเจนและคุ้มที่จะเรียน ส่วนที่เหลือเขียนเหมือนกันทั้งสองแบบ หรือต่างกันแค่สำนวน",
+  "learnDialectNoFamily": "ภาษานี้ยังไม่มีแบบอื่นในแอป จึงไม่มีอะไรให้เทียบ",
   "learnStoryWords": "คำศัพท์ในตอนนี้",
   "learnStoryNext": "ตอนถัดไป"
 }

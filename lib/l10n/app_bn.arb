@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "আপনি এখন যা শিখছেন তারই ছোট একটা মিশেল। এটা রোজ বদলায় আর কয়েক মিনিটই লাগে।",
   "learnChallengeDone": "আজকের চ্যালেঞ্জ শেষ। দারুণ কাজ!",
   "learnDialectPickTwo": "তুলনার জন্য দুটো রূপ বেছে নিন",
-  "learnDialectSameInBoth": "দুটোতেই একই",
   "learnPathToday": "আজকের পরিকল্পনা",
   "learnPathMinutesPerDay": "{count, plural, =1{রোজ 1 মিনিট} other{{count} মিনিট রোজ}}",
   "learnStoryEpisode": "পর্ব {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "এই স্তরের বেশিরভাগই আপনি ভালোভাবে শিখেছেন। প্রস্তুত মনে হলে {level} স্তরটি চেষ্টা করুন।",
   "learnPathConsiderLevel": "এই স্তরটি এখন খুব কঠিন হতে পারে। {level} স্তরটি সহজ লাগতে পারে।",
   "packNotNativeReviewed": "একজন মাতৃভাষী এখনো এই বিষয়বস্তু পর্যালোচনা করেননি।",
+  "exerciseYours": "আপনার উত্তর",
+  "exerciseOriginal": "বাক্যটি যেভাবে লেখা",
+  "exerciseOrderMayAlsoBeRight": "এটি বাক্যের মূল ক্রম। মুক্ত শব্দক্রমের ভাষায় আপনার ক্রমও সঠিক হতে পারে, তাই এটি ভুল বলে গণ্য হয় না।",
+  "exerciseSelfCheck": "দুটো মিলিয়ে দেখুন এবং নিজেই বিচার করুন। ভিন্নভাবে বললেও তা সঠিক হতে পারে, তাই এটি ভুল বলে গণ্য হয় না।",
+  "exerciseIWasWrong": "আমি সত্যিই ভুল করেছি",
+  "exerciseOrderGivenFirst": "দেওয়া প্রথম শব্দ",
+  "learnDialectOnlyDifferences": "শুধু সেই বাক্যগুলো দেখানো হয়েছে যেখানে শেখার মতো স্পষ্ট পার্থক্য আছে। বাকিগুলো দুটোতেই একইভাবে লেখা, বা শুধু বলার ধরনে আলাদা।",
+  "learnDialectNoFamily": "এই ভাষার অন্য কোনো রূপ এখনো অ্যাপে নেই, তাই তুলনা করার মতো কিছু নেই।",
   "learnStoryWords": "এই পর্বের শব্দ",
   "learnStoryNext": "পরের পর্ব"
 }

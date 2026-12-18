@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Campuran ringkas daripada apa yang sedang anda pelajari. Isinya berubah setiap hari dan hanya mengambil beberapa minit.",
   "learnChallengeDone": "Cabaran hari ini selesai. Bagus sekali!",
   "learnDialectPickTwo": "Pilih dua ragam untuk dibandingkan",
-  "learnDialectSameInBoth": "Sama pada kedua-duanya",
   "learnPathToday": "Rancangan hari ini",
   "learnPathMinutesPerDay": "{count, plural, other{{count} minit sehari}}",
   "learnStoryEpisode": "Episod {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Anda sudah menguasai sebahagian besar tahap ini dengan baik. Cuba tahap {level} apabila anda rasa bersedia.",
   "learnPathConsiderLevel": "Tahap ini mungkin terlalu sukar buat masa ini. Tahap {level} mungkin terasa lebih mudah.",
   "packNotNativeReviewed": "Penutur asli belum menyemak kandungan ini.",
+  "exerciseYours": "Jawapan anda",
+  "exerciseOriginal": "Ayat seperti yang tertulis",
+  "exerciseOrderMayAlsoBeRight": "Ini urutan asal ayat itu. Dalam bahasa yang urutan katanya bebas, urutan anda juga boleh jadi betul, jadi ini tidak dikira sebagai kesilapan.",
+  "exerciseSelfCheck": "Bandingkan kedua-duanya dan nilai sendiri. Rumusan lain juga boleh jadi betul, jadi ini tidak dikira sebagai kesilapan.",
+  "exerciseIWasWrong": "Saya memang salah",
+  "exerciseOrderGivenFirst": "Perkataan pertama yang diberikan",
+  "learnDialectOnlyDifferences": "Hanya ayat yang mempunyai perbezaan jelas yang berbaloi dipelajari disenaraikan. Selebihnya ditulis sama dalam kedua-duanya, atau hanya berbeza rumusannya.",
+  "learnDialectNoFamily": "Bahasa ini belum mempunyai ragam lain dalam aplikasi, jadi tiada apa untuk dibandingkan.",
   "learnStoryWords": "Perkataan dalam episod ini",
   "learnStoryNext": "Episod seterusnya"
 }

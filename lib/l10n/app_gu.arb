@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "તમે અત્યારે જે શીખો છો એનો જ નાનો મેળ. એ રોજ બદલાય છે અને થોડી મિનિટ જ લે છે.",
   "learnChallengeDone": "આજનો પડકાર પૂરો થયો. સરસ કામ!",
   "learnDialectPickTwo": "સરખામણી માટે બે રૂપો પસંદ કરો",
-  "learnDialectSameInBoth": "બંનેમાં સરખું જ",
   "learnPathToday": "આજની યોજના",
   "learnPathMinutesPerDay": "{count, plural, =0{રોજ {count} મિનિટ} =1{રોજ 1 મિનિટ} other{રોજ {count} મિનિટ}}",
   "learnStoryEpisode": "ભાગ {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "તમે આ સ્તરનો મોટો ભાગ સારી રીતે શીખી લીધો છે. તૈયાર લાગે ત્યારે {level} સ્તર અજમાવો.",
   "learnPathConsiderLevel": "આ સ્તર અત્યારે બહુ અઘરું હોઈ શકે. {level} સ્તર સહેલું લાગી શકે.",
   "packNotNativeReviewed": "કોઈ માતૃભાષીએ હજુ આ સામગ્રી તપાસી નથી.",
+  "exerciseYours": "તમારો જવાબ",
+  "exerciseOriginal": "વાક્ય જેમ લખાયેલું છે તેમ",
+  "exerciseOrderMayAlsoBeRight": "આ વાક્યનો મૂળ ક્રમ છે. મુક્ત શબ્દક્રમવાળી ભાષાઓમાં તમારો ક્રમ પણ સાચો હોઈ શકે, એટલે આ ભૂલ ગણાતી નથી.",
+  "exerciseSelfCheck": "બંનેની સરખામણી કરો અને જાતે નક્કી કરો. જુદી રીતે કહેવું પણ સાચું હોઈ શકે, એટલે આ ભૂલ ગણાતી નથી.",
+  "exerciseIWasWrong": "મારી ખરેખર ભૂલ થઈ",
+  "exerciseOrderGivenFirst": "આપેલો પહેલો શબ્દ",
+  "learnDialectOnlyDifferences": "ફક્ત એ વાક્યો જ બતાવ્યાં છે જેમાં શીખવા જેવો સ્પષ્ટ તફાવત છે. બાકીનાં બંનેમાં એકસરખાં લખાય છે, અથવા ફક્ત કહેવાની રીતમાં જુદાં છે.",
+  "learnDialectNoFamily": "આ ભાષાનું બીજું રૂપ હજી એપમાં નથી, એટલે સરખામણી કરવા જેવું કંઈ નથી.",
   "learnStoryWords": "આ ભાગના શબ્દો",
   "learnStoryNext": "આગળનો ભાગ"
 }

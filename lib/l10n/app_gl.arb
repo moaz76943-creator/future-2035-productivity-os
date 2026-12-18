@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Unha mestura curta do que estás a aprender. Cambia cada día e leva uns minutos.",
   "learnChallengeDone": "O reto de hoxe está feito. Ben feito!",
   "learnDialectPickTwo": "Escolle dúas variedades para comparar",
-  "learnDialectSameInBoth": "Igual nas dúas",
   "learnPathToday": "Plan de hoxe",
   "learnPathMinutesPerDay": "{count, plural, =1{1 minuto ao día} other{{count} minutos ao día}}",
   "learnStoryEpisode": "Episodio {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Xa dominas ben a maior parte deste nivel. Proba o nivel {level} cando queiras.",
   "learnPathConsiderLevel": "Este nivel pode ser demasiado difícil por agora. O nivel {level} pode resultarche máis doado.",
   "packNotNativeReviewed": "Ningún falante nativo revisou aínda este contido.",
+  "exerciseYours": "A túa resposta",
+  "exerciseOriginal": "A frase tal como está escrita",
+  "exerciseOrderMayAlsoBeRight": "Esta é a orde orixinal da frase. En linguas con orde de palabras libre, a túa tamén pode ser correcta, así que isto non conta como erro.",
+  "exerciseSelfCheck": "Compara as dúas e xulga ti. Outra formulación tamén pode ser correcta, así que isto non conta como erro.",
+  "exerciseIWasWrong": "De verdade equivoqueime",
+  "exerciseOrderGivenFirst": "Primeira palabra dada",
+  "learnDialectOnlyDifferences": "Só se mostran as frases cunha diferenza clara que paga a pena aprender. O resto escríbese igual nas dúas, ou só cambia a formulación.",
+  "learnDialectNoFamily": "Esta lingua aínda non ten outra variedade na aplicación, así que non hai nada con que comparala.",
   "learnStoryWords": "Palabras deste episodio",
   "learnStoryNext": "Episodio seguinte"
 }

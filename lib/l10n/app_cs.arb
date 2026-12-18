@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Krátká směs z toho, co se právě učíte. Mění se každý den a zabere pár minut.",
   "learnChallengeDone": "Dnešní výzva je hotová. Dobrá práce!",
   "learnDialectPickTwo": "Vyberte dvě varianty k porovnání",
-  "learnDialectSameInBoth": "Stejné v obou",
   "learnPathToday": "Plán na dnešek",
   "learnPathMinutesPerDay": "{count, plural, one{{count} minuta denně} few{{count} minuty denně} many{{count} minut denně} other{{count} minut denně}}",
   "learnStoryEpisode": "Díl {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Většinu této úrovně už dobře ovládáte. Zkuste úroveň {level}, až se na ni budete cítit.",
   "learnPathConsiderLevel": "Tato úroveň může být zatím příliš těžká. Úroveň {level} může být snazší.",
   "packNotNativeReviewed": "Rodilý mluvčí tento obsah ještě nezkontroloval.",
+  "exerciseYours": "Vaše odpověď",
+  "exerciseOriginal": "Věta, jak je napsaná",
+  "exerciseOrderMayAlsoBeRight": "Tohle je původní pořadí věty. V jazycích s volným slovosledem může být správné i to vaše, takže se to nepočítá jako chyba.",
+  "exerciseSelfCheck": "Porovnejte obě a posuďte sami. I jiná formulace může být správná, takže se to nepočítá jako chyba.",
+  "exerciseIWasWrong": "Tohle bylo opravdu špatně",
+  "exerciseOrderGivenFirst": "Zadané první slovo",
+  "learnDialectOnlyDifferences": "Uvedené jsou jen věty s jasným rozdílem, který stojí za naučení. Ostatní se píšou v obou stejně, nebo se liší jen formulací.",
+  "learnDialectNoFamily": "Tenhle jazyk zatím v aplikaci žádnou jinou variantu nemá, takže ho není s čím porovnat.",
   "learnStoryWords": "Slova z tohoto dílu",
   "learnStoryNext": "Další díl"
 }

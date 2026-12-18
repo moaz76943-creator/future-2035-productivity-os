@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Stutt blanda af því sem þú ert að læra núna. Hún breytist á hverjum degi og tekur nokkrar mínútur.",
   "learnChallengeDone": "Áskorun dagsins er búin. Vel gert!",
   "learnDialectPickTwo": "Veldu tvö afbrigði til að bera saman",
-  "learnDialectSameInBoth": "Það sama í báðum",
   "learnPathToday": "Áætlun dagsins",
   "learnPathMinutesPerDay": "{count, plural, one{{count} mínúta á dag} other{{count} mínútur á dag}}",
   "learnStoryEpisode": "{n}. þáttur",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Þú hefur náð góðum tökum á mestu á þessu stigi. Prófaðu stig {level} þegar þú vilt.",
   "learnPathConsiderLevel": "Þetta stig er kannski of erfitt núna. Stig {level} getur virst auðveldara.",
   "packNotNativeReviewed": "Móðurmálshafi hefur ekki farið yfir þetta efni enn.",
+  "exerciseYours": "Svarið þitt",
+  "exerciseOriginal": "Setningin eins og hún er skrifuð",
+  "exerciseOrderMayAlsoBeRight": "Þetta er upprunaleg röð setningarinnar. Í tungumálum með frjálsa orðaröð getur þín líka verið rétt, svo þetta telst ekki villa.",
+  "exerciseSelfCheck": "Berðu þær tvær saman og dæmdu sjálfur. Annað orðalag getur líka verið rétt, svo þetta telst ekki villa.",
+  "exerciseIWasWrong": "Þetta var virkilega rangt",
+  "exerciseOrderGivenFirst": "Gefna fyrsta orðið",
+  "learnDialectOnlyDifferences": "Aðeins setningar með skýrum mun sem vert er að læra eru á listanum. Hinar eru skrifaðar eins í báðum eða greinast aðeins að í orðalagi.",
+  "learnDialectNoFamily": "Þetta tungumál á enn ekkert annað afbrigði í forritinu, svo það er ekkert til að bera það saman við.",
   "learnStoryWords": "Orð úr þessum þætti",
   "learnStoryNext": "Næsti þáttur"
 }

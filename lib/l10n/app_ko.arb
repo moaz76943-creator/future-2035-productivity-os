@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "지금 배우고 있는 내용에서 뽑은 짧은 모음입니다. 매일 바뀌고 몇 분이면 끝납니다.",
   "learnChallengeDone": "오늘의 도전을 마쳤어요. 잘했어요!",
   "learnDialectPickTwo": "비교할 두 가지를 고르세요",
-  "learnDialectSameInBoth": "둘 다 같음",
   "learnPathToday": "오늘의 계획",
   "learnPathMinutesPerDay": "{count, plural, other{하루 {count}분}}",
   "learnStoryEpisode": "{n}화",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "이 단계의 대부분을 잘 익혔어요. 준비됐다고 느낄 때 {level} 단계를 시도해 보세요.",
   "learnPathConsiderLevel": "이 단계는 지금 너무 어려울 수 있어요. {level} 단계가 더 쉽게 느껴질 수 있어요.",
   "packNotNativeReviewed": "이 콘텐츠는 아직 원어민의 검토를 받지 않았습니다.",
+  "exerciseYours": "내 답",
+  "exerciseOriginal": "쓰인 그대로의 문장",
+  "exerciseOrderMayAlsoBeRight": "이것이 문장의 원래 어순입니다. 어순이 자유로운 언어에서는 내 어순도 맞을 수 있어서, 이것은 틀린 것으로 세지 않습니다.",
+  "exerciseSelfCheck": "둘을 비교하고 직접 판단하세요. 다른 표현도 맞을 수 있어서, 이것은 틀린 것으로 세지 않습니다.",
+  "exerciseIWasWrong": "정말 틀렸어요",
+  "exerciseOrderGivenFirst": "주어진 첫 단어",
+  "learnDialectOnlyDifferences": "배울 만한 뚜렷한 차이가 있는 문장만 실었습니다. 나머지는 둘 다 똑같이 쓰거나, 표현만 다릅니다.",
+  "learnDialectNoFamily": "이 언어는 앱에 아직 다른 변종이 없어서 비교할 대상이 없습니다.",
   "learnStoryWords": "이번 화의 단어",
   "learnStoryNext": "다음 화"
 }

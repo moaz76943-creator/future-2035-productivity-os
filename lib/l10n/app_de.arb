@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Eine kurze Mischung aus dem, was du gerade lernst. Sie ändert sich jeden Tag und dauert ein paar Minuten.",
   "learnChallengeDone": "Die Herausforderung für heute ist geschafft. Gut gemacht!",
   "learnDialectPickTwo": "Wähle zwei Varianten zum Vergleichen",
-  "learnDialectSameInBoth": "In beiden gleich",
   "learnPathToday": "Plan für heute",
   "learnPathMinutesPerDay": "{count, plural, =1{1 Minute am Tag} other{{count} Minuten am Tag}}",
   "learnStoryEpisode": "Folge {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Du hast den größten Teil dieses Niveaus gut geschafft. Probier Niveau {level}, wenn du dich bereit fühlst.",
   "learnPathConsiderLevel": "Dieses Niveau ist gerade vielleicht zu schwer. Niveau {level} kann sich leichter anfühlen.",
   "packNotNativeReviewed": "Ein Muttersprachler hat diese Inhalte noch nicht geprüft.",
+  "exerciseYours": "Deine Antwort",
+  "exerciseOriginal": "Der Satz, wie er geschrieben steht",
+  "exerciseOrderMayAlsoBeRight": "Das ist die ursprüngliche Reihenfolge des Satzes. In Sprachen mit freier Wortstellung kann deine genauso richtig sein, deshalb zählt das nicht als Fehler.",
+  "exerciseSelfCheck": "Vergleich die beiden und urteile selbst. Auch eine andere Formulierung kann richtig sein, deshalb zählt das nicht als Fehler.",
+  "exerciseIWasWrong": "Ich lag wirklich falsch",
+  "exerciseOrderGivenFirst": "Vorgegebenes erstes Wort",
+  "learnDialectOnlyDifferences": "Aufgeführt sind nur Sätze mit einem klaren Unterschied, den es zu lernen lohnt. Der Rest wird in beiden gleich geschrieben oder unterscheidet sich nur in der Formulierung.",
+  "learnDialectNoFamily": "Für diese Sprache gibt es in der App noch keine andere Variante, also gibt es nichts zum Vergleichen.",
   "learnStoryWords": "Wörter aus dieser Folge",
   "learnStoryNext": "Nächste Folge"
 }

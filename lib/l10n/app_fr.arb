@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Un court mélange de ce que vous apprenez. Il change chaque jour et prend quelques minutes.",
   "learnChallengeDone": "Le défi d'aujourd'hui est terminé. Bien joué !",
   "learnDialectPickTwo": "Choisissez deux variétés à comparer",
-  "learnDialectSameInBoth": "Identique dans les deux",
   "learnPathToday": "Plan du jour",
   "learnPathMinutesPerDay": "{count, plural, =1{1 minute par jour} other{{count} minutes par jour}}",
   "learnStoryEpisode": "Épisode {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Vous maîtrisez bien la plus grande partie de ce niveau. Essayez le niveau {level} quand vous le souhaitez.",
   "learnPathConsiderLevel": "Ce niveau est peut-être trop difficile pour le moment. Le niveau {level} peut vous sembler plus facile.",
   "packNotNativeReviewed": "Aucun locuteur natif n'a encore relu ce contenu.",
+  "exerciseYours": "Votre réponse",
+  "exerciseOriginal": "La phrase telle qu'elle est écrite",
+  "exerciseOrderMayAlsoBeRight": "Voici l'ordre original de la phrase. Dans les langues à ordre des mots libre, le vôtre peut aussi être correct, donc cela ne compte pas comme une erreur.",
+  "exerciseSelfCheck": "Comparez les deux et jugez vous-même. Une autre formulation peut aussi être correcte, donc cela ne compte pas comme une erreur.",
+  "exerciseIWasWrong": "C'était vraiment une erreur",
+  "exerciseOrderGivenFirst": "Premier mot donné",
+  "learnDialectOnlyDifferences": "Seules les phrases avec une différence claire qui vaut la peine d'être apprise sont listées. Les autres s'écrivent de la même façon dans les deux, ou ne diffèrent que par la formulation.",
+  "learnDialectNoFamily": "Cette langue n'a pas encore d'autre variété dans l'application, il n'y a donc rien à quoi la comparer.",
   "learnStoryWords": "Mots de cet épisode",
   "learnStoryNext": "Épisode suivant"
 }

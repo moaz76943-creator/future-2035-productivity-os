@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Mubong sagol gikan sa imong ginatuon karon. Mag-usab kini matag adlaw ug pipila lang ka minuto ang gikinahanglan.",
   "learnChallengeDone": "Human na ang hagit karong adlawa. Maayo kaayo!",
   "learnDialectPickTwo": "Pilia ang duha ka baryante nga itandi",
-  "learnDialectSameInBoth": "Pareho sa duha",
   "learnPathToday": "Plano karong adlawa",
   "learnPathMinutesPerDay": "{count, plural, =1{1 ka minuto matag adlaw} other{{count} ka minuto matag adlaw}}",
   "learnStoryEpisode": "Kapitulo {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Maayo na ang kadaghanan niining ang-anga alang kanimo. Sulayi ang ang-ang {level} kon andam na ka.",
   "learnPathConsiderLevel": "Basin lisod ra kaayo kini nga ang-ang karon. Basin mas sayon ang ang-ang {level}.",
   "packNotNativeReviewed": "Wala pa masusi sa lumad nga mamumulong kini nga sulod.",
+  "exerciseYours": "Ang imong tubag",
+  "exerciseOriginal": "Ang tudling-pulong sama sa pagkakasulat niini",
+  "exerciseOrderMayAlsoBeRight": "Mao kini ang orihinal nga pagkasunodsunod sa tudling-pulong. Sa mga pinulongan nga gawasnon ang pagkasunodsunod sa mga pulong, mahimong sakto usab ang imoha, busa dili kini isipon nga sayop.",
+  "exerciseSelfCheck": "Itandi ang duha ug ikaw ang maghukom. Mahimong sakto usab ang laing pagkasulti, busa dili kini isipon nga sayop.",
+  "exerciseIWasWrong": "Nasayop gyod ko",
+  "exerciseOrderGivenFirst": "Gihatag nga unang pulong",
+  "learnDialectOnlyDifferences": "Ang mga tudling-pulong lang nga may klarong kalainan nga angay kat-onan ang gilista. Ang uban pareho ang pagkasulat sa duha, o sa pagkasulti lang magkalahi.",
+  "learnDialectNoFamily": "Wala pa'y laing baryasyon niini nga pinulongan sa app, busa wala'y ikatandi niini.",
   "learnStoryWords": "Mga pulong niining kapituloha",
   "learnStoryNext": "Sunod nga kapitulo"
 }

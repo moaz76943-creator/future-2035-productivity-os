@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Hozir oʻrganayotganingizdan qisqa aralashma. U har kuni oʻzgaradi va bir necha daqiqa oladi.",
   "learnChallengeDone": "Bugungi sinov tugadi. Yaxshi ish!",
   "learnDialectPickTwo": "Solishtirish uchun ikki variant tanlang",
-  "learnDialectSameInBoth": "Ikkalasida ham bir xil",
   "learnPathToday": "Bugungi reja",
   "learnPathMinutesPerDay": "{count, plural, =1{Kuniga 1 daqiqa} other{Kuniga {count} daqiqa}}",
   "learnStoryEpisode": "{n}-qism",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Bu darajaning koʻp qismini yaxshi oʻzlashtirdingiz. Tayyor ekaningizni his qilganingizda {level} darajasini sinab koʻring.",
   "learnPathConsiderLevel": "Bu daraja hozircha juda qiyin boʻlishi mumkin. {level} darajasi osonroq tuyulishi mumkin.",
   "packNotNativeReviewed": "Ona tili soʻzlovchisi bu mazmunni hali tekshirmagan.",
+  "exerciseYours": "Javobingiz",
+  "exerciseOriginal": "Gap yozilganidek",
+  "exerciseOrderMayAlsoBeRight": "Bu — gapning asl tartibi. Soʻz tartibi erkin tillarda sizniki ham toʻgʻri boʻlishi mumkin, shuning uchun bu xato deb hisoblanmaydi.",
+  "exerciseSelfCheck": "Ikkalasini taqqoslab, oʻzingiz hal qiling. Boshqacha aytish ham toʻgʻri boʻlishi mumkin, shuning uchun bu xato deb hisoblanmaydi.",
+  "exerciseIWasWrong": "Men rostdan xato qildim",
+  "exerciseOrderGivenFirst": "Berilgan birinchi soʻz",
+  "learnDialectOnlyDifferences": "Oʻrganishga arziydigan aniq farqi bor gaplargina berilgan. Qolgani ikkalasida ham bir xil yoziladi yoki faqat aytilishida farq qiladi.",
+  "learnDialectNoFamily": "Bu tilning ilovada hali boshqa turi yoʻq, shuning uchun taqqoslaydigan narsa yoʻq.",
   "learnStoryWords": "Bu qismning soʻzlari",
   "learnStoryNext": "Keyingi qism"
 }

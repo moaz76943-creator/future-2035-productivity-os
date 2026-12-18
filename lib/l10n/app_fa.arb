@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "آمیزه‌ای کوتاه از آنچه همین حالا یاد می‌گیرید. هر روز عوض می‌شود و چند دقیقه بیشتر طول نمی‌کشد.",
   "learnChallengeDone": "چالش امروز تمام شد. آفرین!",
   "learnDialectPickTwo": "دو گونه را برای مقایسه انتخاب کنید",
-  "learnDialectSameInBoth": "در هر دو یکسان",
   "learnPathToday": "برنامهٔ امروز",
   "learnPathMinutesPerDay": "{count, plural, =1{روزی 1 دقیقه} other{{count} دقیقه در روز}}",
   "learnStoryEpisode": "قسمت {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "بیشتر این سطح را خوب یاد گرفته‌اید. هر وقت آماده بودید، سطح {level} را امتحان کنید.",
   "learnPathConsiderLevel": "این سطح شاید فعلاً خیلی سخت باشد. سطح {level} شاید آسان‌تر باشد.",
   "packNotNativeReviewed": "هنوز یک گویشور بومی این محتوا را بازبینی نکرده است.",
+  "exerciseYours": "پاسخ شما",
+  "exerciseOriginal": "جمله همان‌طور که نوشته شده است",
+  "exerciseOrderMayAlsoBeRight": "این ترتیب اصلی جمله است. در زبان‌هایی با ترتیب آزاد واژه‌ها، ترتیب شما هم می‌تواند درست باشد، پس این اشتباه شمرده نمی‌شود.",
+  "exerciseSelfCheck": "هر دو را مقایسه کنید و خودتان داوری کنید. بیان دیگری هم می‌تواند درست باشد، پس این اشتباه شمرده نمی‌شود.",
+  "exerciseIWasWrong": "واقعاً اشتباه کردم",
+  "exerciseOrderGivenFirst": "واژهٔ نخست داده شده است",
+  "learnDialectOnlyDifferences": "فقط جمله‌هایی آمده‌اند که تفاوتی روشن و آموختنی دارند. بقیه در هر دو یکسان نوشته می‌شوند یا فقط در بیان فرق دارند.",
+  "learnDialectNoFamily": "این زبان هنوز گونهٔ دیگری در برنامه ندارد، پس چیزی برای مقایسه نیست.",
   "learnStoryWords": "واژه‌های این قسمت",
   "learnStoryNext": "قسمت بعدی"
 }

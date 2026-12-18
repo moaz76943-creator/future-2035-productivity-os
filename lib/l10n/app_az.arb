@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "İndi öyrəndiklərinizdən qısa bir qarışıq. Hər gün dəyişir və bir neçə dəqiqə çəkir.",
   "learnChallengeDone": "Bu günün çağırışı bitdi. Əla işdir!",
   "learnDialectPickTwo": "Müqayisə üçün iki variant seçin",
-  "learnDialectSameInBoth": "Hər ikisində eyni",
   "learnPathToday": "Bu günün planı",
   "learnPathMinutesPerDay": "{count, plural, =1{Gündə 1 dəqiqə} other{Gündə {count} dəqiqə}}",
   "learnStoryEpisode": "Hissə {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Bu səviyyənin çox hissəsini yaxşı mənimsəmisiniz. Hazır olduğunuzu hiss edəndə {level} səviyyəsini sınayın.",
   "learnPathConsiderLevel": "Bu səviyyə indi çox çətin ola bilər. {level} səviyyəsi daha asan ola bilər.",
   "packNotNativeReviewed": "Ana dili danışanı bu məzmunu hələ yoxlamayıb.",
+  "exerciseYours": "Cavabınız",
+  "exerciseOriginal": "Cümlə yazıldığı kimi",
+  "exerciseOrderMayAlsoBeRight": "Bu, cümlənin ilkin sırasıdır. Sərbəst söz sırası olan dillərdə sizin sıranız da düzgün ola bilər, ona görə bu səhv sayılmır.",
+  "exerciseSelfCheck": "İkisini müqayisə edin və özünüz qərar verin. Fərqli ifadə də düzgün ola bilər, ona görə bu səhv sayılmır.",
+  "exerciseIWasWrong": "Mən həqiqətən səhv etdim",
+  "exerciseOrderGivenFirst": "Verilmiş ilk söz",
+  "learnDialectOnlyDifferences": "Yalnız öyrənməyə dəyər aydın fərqi olan cümlələr göstərilir. Qalanları hər ikisində eyni yazılır və ya yalnız ifadə ilə fərqlənir.",
+  "learnDialectNoFamily": "Bu dilin tətbiqdə hələ başqa növü yoxdur, ona görə müqayisə edəcək bir şey yoxdur.",
   "learnStoryWords": "Bu hissənin sözləri",
   "learnStoryNext": "Növbəti hissə"
 }

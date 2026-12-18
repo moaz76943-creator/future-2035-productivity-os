@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Un amestec scurt din ce înveți acum. Se schimbă în fiecare zi și durează câteva minute.",
   "learnChallengeDone": "Provocarea de azi e gata. Bună treabă!",
   "learnDialectPickTwo": "Alege două variante de comparat",
-  "learnDialectSameInBoth": "La fel în amândouă",
   "learnPathToday": "Planul de azi",
   "learnPathMinutesPerDay": "{count, plural, one{{count} minut pe zi} few{{count} minute pe zi} other{{count} de minute pe zi}}",
   "learnStoryEpisode": "Episodul {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Ai învățat bine cea mai mare parte a acestui nivel. Încearcă nivelul {level} când vrei.",
   "learnPathConsiderLevel": "Nivelul acesta poate fi prea greu deocamdată. Nivelul {level} ți se poate părea mai ușor.",
   "packNotNativeReviewed": "Niciun vorbitor nativ nu a verificat încă acest conținut.",
+  "exerciseYours": "Răspunsul tău",
+  "exerciseOriginal": "Propoziția așa cum e scrisă",
+  "exerciseOrderMayAlsoBeRight": "Aceasta e ordinea inițială a propoziției. În limbile cu ordine liberă a cuvintelor, și a ta poate fi corectă, așa că nu se pune ca greșeală.",
+  "exerciseSelfCheck": "Compară-le pe cele două și judecă singur. Și altă formulare poate fi corectă, așa că nu se pune ca greșeală.",
+  "exerciseIWasWrong": "Chiar am greșit",
+  "exerciseOrderGivenFirst": "Primul cuvânt dat",
+  "learnDialectOnlyDifferences": "Sunt trecute doar propozițiile cu o diferență clară, care merită învățată. Restul se scriu la fel în amândouă sau diferă doar prin formulare.",
+  "learnDialectNoFamily": "Limba aceasta nu are încă altă variantă în aplicație, așa că nu e nimic cu care s-o compari.",
   "learnStoryWords": "Cuvinte din acest episod",
   "learnStoryNext": "Episodul următor"
 }

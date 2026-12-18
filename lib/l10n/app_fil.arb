@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Maikling halo mula sa inaaral mo ngayon. Nagbabago ito araw-araw at ilang minuto lang ang kailangan.",
   "learnChallengeDone": "Tapos na ang hamon ngayong araw. Magaling!",
   "learnDialectPickTwo": "Pumili ng dalawang baryanteng ihahambing",
-  "learnDialectSameInBoth": "Pareho sa dalawa",
   "learnPathToday": "Plano ngayong araw",
   "learnPathMinutesPerDay": "{count, plural, =1{1 minuto bawat araw} other{{count} minuto bawat araw}}",
   "learnStoryEpisode": "Kabanata {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Maayos mo nang natutunan ang karamihan sa antas na ito. Subukan ang antas {level} kapag handa ka na.",
   "learnPathConsiderLevel": "Baka masyadong mahirap ang antas na ito sa ngayon. Baka mas madali ang antas {level}.",
   "packNotNativeReviewed": "Hindi pa nasusuri ng katutubong tagapagsalita ang nilalamang ito.",
+  "exerciseYours": "Ang sagot mo",
+  "exerciseOriginal": "Ang pangungusap gaya ng pagkakasulat nito",
+  "exerciseOrderMayAlsoBeRight": "Ito ang orihinal na ayos ng pangungusap. Sa mga wikang malaya ang ayos ng salita, maaari ring tama ang sa iyo, kaya hindi ito binibilang na mali.",
+  "exerciseSelfCheck": "Ihambing ang dalawa at ikaw ang humatol. Maaari ring tama ang ibang pagkakasabi, kaya hindi ito binibilang na mali.",
+  "exerciseIWasWrong": "Talagang nagkamali ako",
+  "exerciseOrderGivenFirst": "Ibinigay na unang salita",
+  "learnDialectOnlyDifferences": "Ang mga pangungusap lang na may malinaw na pagkakaibang dapat matutunan ang nakalista. Ang iba ay pareho ang pagkakasulat sa dalawa, o sa pagkakasabi lang nagkakaiba.",
+  "learnDialectNoFamily": "Wala pang ibang baryasyon ang wikang ito sa app, kaya wala itong maihahambing.",
   "learnStoryWords": "Mga salita sa kabanatang ito",
   "learnStoryNext": "Susunod na kabanata"
 }

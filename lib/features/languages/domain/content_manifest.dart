@@ -16,8 +16,12 @@ library;
 /// row. Their pack contract is ADDON_PACKS.md beside this bundle; an absent
 /// entry is already handled, because a Latin-script language has no letters
 /// and a language whose stories are unwritten has no series to fake.
-/// Dialect comparison, the daily path and the daily challenge are not here
-/// because they are built on the phone from downloaded content. Not taxonomy sections: those are topics
+/// The daily path and the daily challenge are not here because they are
+/// built on the phone from downloaded content. Dialect comparison used to
+/// be one of those too, and pairing two word packs by concept was all it
+/// could honestly do; the measured sentence families travel in the manifest
+/// now, under `shared`, because a family belongs to no single language.
+/// Not taxonomy sections: those are topics
 /// for words (assets/taxonomy), these are the kinds of material a language
 /// offers. The two ideas share an English word and nothing else.
 enum ContentSection {
@@ -42,9 +46,19 @@ enum ContentSection {
 
   /// The thirteen sections every language is built from.
   static const core = [
-    words, sentences, verbs, conversations, collocations, grammar,
-    gradedTexts, numbersTime, wordFamilies, synonymsAntonyms, commonErrors,
-    idioms, prepositions,
+    words,
+    sentences,
+    verbs,
+    conversations,
+    collocations,
+    grammar,
+    gradedTexts,
+    numbersTime,
+    wordFamilies,
+    synonymsAntonyms,
+    commonErrors,
+    idioms,
+    prepositions,
   ];
 
   const ContentSection(this.id);
@@ -136,6 +150,39 @@ class SectionEntry {
       explanationLangs.contains(contentCode.split(RegExp('[-_]')).first);
 }
 
+/// One measured family of varieties, packed once for all of its languages.
+///
+/// The builder compares the same sentences across a family and keeps the
+/// rows that really differ, each with the difference classified. That work
+/// cannot happen on the phone: it needs the corpora side by side and the
+/// rules that tell a spelling convention from a rephrasing, and a screen
+/// that guessed at either would invent dialectology.
+class DialectFamily {
+  const DialectFamily({
+    required this.name,
+    required this.languages,
+    required this.file,
+    required this.teachable,
+  });
+
+  /// `english`, `punjabi`... The file is `shared/dialect_<name>.jsonl.gz`.
+  final String name;
+
+  /// Content codes in the family, base first. This list is the only place
+  /// that knows Bokmål and Nynorsk belong together: they share no base tag,
+  /// so the old screen, which grouped by the part before the hyphen, could
+  /// never offer Norwegian at all.
+  final List<String> languages;
+  final ContentFile file;
+
+  /// Rows the builder judged worth teaching. The rest travel in the file
+  /// with `teachable: false` and the screen drops them, because a template
+  /// artifact or a pure rephrasing is not a difference between varieties.
+  final int teachable;
+
+  String get fileName => 'dialect_$name';
+}
+
 class ContentManifest {
   const ContentManifest({
     required this.version,
@@ -143,6 +190,7 @@ class ContentManifest {
     required this.nativeReviewed,
     required this.concepts,
     required this.languages,
+    this.dialectFamilies = const [],
   });
 
   /// Content version, recorded on cards and progress taken from it.
@@ -165,7 +213,20 @@ class ContentManifest {
   /// common_errors because it is the language the errors are explained to.
   final Map<String, Map<ContentSection, SectionEntry>> languages;
 
+  /// The seven measured families, empty in a manifest built before them.
+  final List<DialectFamily> dialectFamilies;
+
   Map<ContentSection, SectionEntry> of(String contentCode) => languages[contentCode] ?? const {};
+
+  /// The family [contentCode] belongs to, or null. Most languages have no
+  /// second variety in the app, and their screen says so rather than
+  /// comparing them with a neighbour.
+  DialectFamily? familyOf(String contentCode) {
+    for (final f in dialectFamilies) {
+      if (f.languages.contains(contentCode)) return f;
+    }
+    return null;
+  }
 
   static ContentManifest parse(Map<String, dynamic> j) {
     if (j['schema'] != 'content-v2') {
@@ -203,9 +264,7 @@ class ContentManifest {
           if (files.isEmpty) continue;
           sections[section] = SectionEntry(
             section: section,
-            records: entry['records'] is int
-                ? entry['records'] as int
-                : files.values.first.records,
+            records: entry['records'] is int ? entry['records'] as int : files.values.first.records,
             files: files,
             // An entry may say for itself, and the additions do: Arabic
             // stories explain in English while German ones explain in
@@ -225,6 +284,42 @@ class ContentManifest {
       nativeReviewed: j['native_reviewed'] == true,
       concepts: j['shared'] is Map ? ContentFile.parse((j['shared'] as Map)['concepts']) : null,
       languages: languages,
+      dialectFamilies: _families(j['shared']),
     );
+  }
+
+  /// Families whose file did not parse are dropped whole, exactly as a
+  /// section without a sound checksum is. The `status` the builder wrote
+  /// while nothing read these files is deliberately not consulted: gating
+  /// on it would keep the screen dark until someone remembered to change a
+  /// string in another repository's build script.
+  static List<DialectFamily> _families(Object? shared) {
+    if (shared is! Map) return const [];
+    final compare = shared['dialect_compare'];
+    final families = compare is Map ? compare['families'] : null;
+    if (families is! Map) return const [];
+    final out = <DialectFamily>[];
+    for (final e in families.entries) {
+      final entry = e.value;
+      if (entry is! Map) continue;
+      final file = ContentFile.parse(entry);
+      final languages = entry['languages'];
+      if (file == null || languages is! List) continue;
+      final codes = [
+        for (final v in languages)
+          if (v is String && v.isNotEmpty) v,
+      ];
+      if (codes.length < 2) continue;
+      out.add(
+        DialectFamily(
+          name: '${e.key}',
+          languages: codes,
+          file: file,
+          teachable: entry['teachable'] is int ? entry['teachable'] as int : 0,
+        ),
+      );
+    }
+    out.sort((a, b) => a.name.compareTo(b.name));
+    return out;
   }
 }

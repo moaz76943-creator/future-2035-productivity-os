@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Een korte mix van wat je aan het leren bent. Hij verandert elke dag en kost een paar minuten.",
   "learnChallengeDone": "De uitdaging van vandaag is klaar. Goed gedaan!",
   "learnDialectPickTwo": "Kies twee varianten om te vergelijken",
-  "learnDialectSameInBoth": "In allebei hetzelfde",
   "learnPathToday": "Plan voor vandaag",
   "learnPathMinutesPerDay": "{count, plural, =1{1 minuut per dag} other{{count} minuten per dag}}",
   "learnStoryEpisode": "Aflevering {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Je beheerst het grootste deel van dit niveau al goed. Probeer niveau {level} wanneer je je er klaar voor voelt.",
   "learnPathConsiderLevel": "Dit niveau is nu misschien te moeilijk. Niveau {level} kan makkelijker voelen.",
   "packNotNativeReviewed": "Een moedertaalspreker heeft deze inhoud nog niet nagekeken.",
+  "exerciseYours": "Jouw antwoord",
+  "exerciseOriginal": "De zin zoals hij geschreven staat",
+  "exerciseOrderMayAlsoBeRight": "Dit is de oorspronkelijke volgorde van de zin. In talen met een vrije woordvolgorde kan de jouwe ook goed zijn, dus dit telt niet als fout.",
+  "exerciseSelfCheck": "Vergelijk de twee en oordeel zelf. Een andere formulering kan ook goed zijn, dus dit telt niet als fout.",
+  "exerciseIWasWrong": "Ik had het echt fout",
+  "exerciseOrderGivenFirst": "Gegeven eerste woord",
+  "learnDialectOnlyDifferences": "Alleen zinnen met een duidelijk verschil dat het leren waard is, staan in de lijst. De rest wordt in beide hetzelfde geschreven, of verschilt alleen in formulering.",
+  "learnDialectNoFamily": "Deze taal heeft nog geen andere variant in de app, dus er is niets om mee te vergelijken.",
   "learnStoryWords": "Woorden uit deze aflevering",
   "learnStoryNext": "Volgende aflevering"
 }

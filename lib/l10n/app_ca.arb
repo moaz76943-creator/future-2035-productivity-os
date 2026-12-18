@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Una barreja curta del que estàs aprenent. Canvia cada dia i porta uns minuts.",
   "learnChallengeDone": "El repte d'avui està fet. Bona feina!",
   "learnDialectPickTwo": "Tria dues varietats per comparar",
-  "learnDialectSameInBoth": "Igual en totes dues",
   "learnPathToday": "Pla d'avui",
   "learnPathMinutesPerDay": "{count, plural, =1{1 minut al dia} other{{count} minuts al dia}}",
   "learnStoryEpisode": "Episodi {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Has dominat bé la major part d'aquest nivell. Prova el nivell {level} quan et sentis a punt.",
   "learnPathConsiderLevel": "Aquest nivell pot ser massa difícil ara mateix. El nivell {level} et pot resultar més fàcil.",
   "packNotNativeReviewed": "Encara cap parlant natiu ha revisat aquest contingut.",
+  "exerciseYours": "La teva resposta",
+  "exerciseOriginal": "La frase tal com està escrita",
+  "exerciseOrderMayAlsoBeRight": "Aquest és l'ordre original de la frase. En llengües amb ordre de paraules lliure, el teu ordre també pot ser correcte, així que això no compta com a error.",
+  "exerciseSelfCheck": "Compara les dues i jutja tu mateix. Una formulació diferent també pot ser correcta, així que això no compta com a error.",
+  "exerciseIWasWrong": "Realment m'he equivocat",
+  "exerciseOrderGivenFirst": "Primera paraula donada",
+  "learnDialectOnlyDifferences": "Només s'hi mostren les frases amb una diferència clara que val la pena aprendre. La resta s'escriu igual en totes dues, o només canvia la formulació.",
+  "learnDialectNoFamily": "Aquesta llengua encara no té cap altra varietat a l'aplicació, així que no hi ha res amb què comparar-la.",
   "learnStoryWords": "Paraules d'aquest episodi",
   "learnStoryNext": "Episodi següent"
 }

@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "今学んでいる内容からの短いミックスです。毎日変わり、数分で終わります。",
   "learnChallengeDone": "今日のチャレンジが終わりました。よくできました！",
   "learnDialectPickTwo": "比べたい二つを選んでください",
-  "learnDialectSameInBoth": "どちらも同じ",
   "learnPathToday": "今日のプラン",
   "learnPathMinutesPerDay": "{count, plural, other{1日{count}分}}",
   "learnStoryEpisode": "第{n}話",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "このレベルのほとんどをよく身につけています。準備ができたと感じたら、レベル {level} を試してみましょう。",
   "learnPathConsiderLevel": "このレベルは今は難しすぎるかもしれません。レベル {level} のほうがやさしく感じるかもしれません。",
   "packNotNativeReviewed": "この内容は、まだネイティブスピーカーの確認を受けていません。",
+  "exerciseYours": "あなたの答え",
+  "exerciseOriginal": "書かれているままの文",
+  "exerciseOrderMayAlsoBeRight": "これは元の文の語順です。語順が自由な言語では、あなたの語順も正しいことがあります。そのため、これは間違いとして数えません。",
+  "exerciseSelfCheck": "二つを比べて、自分で判断してください。別の言い方でも正しいことがあるので、これは間違いとして数えません。",
+  "exerciseIWasWrong": "本当に間違えました",
+  "exerciseOrderGivenFirst": "与えられた最初の単語",
+  "learnDialectOnlyDifferences": "学ぶ価値のあるはっきりした違いがある文だけを載せています。残りはどちらでも同じ書き方か、言い方だけが違います。",
+  "learnDialectNoFamily": "この言語にはまだアプリ内に別の変種がないので、比べる相手がありません。",
   "learnStoryWords": "この話の単語",
   "learnStoryNext": "次の話"
 }

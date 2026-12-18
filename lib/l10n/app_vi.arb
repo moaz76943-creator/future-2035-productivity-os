@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Một phần ngắn lấy từ những gì bạn đang học. Nó thay đổi mỗi ngày và chỉ mất vài phút.",
   "learnChallengeDone": "Thử thách hôm nay đã xong. Làm tốt lắm!",
   "learnDialectPickTwo": "Chọn hai cách nói để so sánh",
-  "learnDialectSameInBoth": "Giống nhau ở cả hai",
   "learnPathToday": "Kế hoạch hôm nay",
   "learnPathMinutesPerDay": "{count, plural, other{{count} phút mỗi ngày}}",
   "learnStoryEpisode": "Tập {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Bạn đã học tốt phần lớn trình độ này. Hãy thử trình độ {level} khi bạn cảm thấy sẵn sàng.",
   "learnPathConsiderLevel": "Trình độ này có thể quá khó lúc này. Trình độ {level} có thể dễ hơn.",
   "packNotNativeReviewed": "Người bản ngữ chưa kiểm tra nội dung này.",
+  "exerciseYours": "Câu trả lời của bạn",
+  "exerciseOriginal": "Câu như được viết",
+  "exerciseOrderMayAlsoBeRight": "Đây là thứ tự gốc của câu. Trong các ngôn ngữ có trật tự từ tự do, thứ tự của bạn cũng có thể đúng, nên điều này không tính là lỗi.",
+  "exerciseSelfCheck": "Hãy so sánh cả hai và tự đánh giá. Một cách diễn đạt khác cũng có thể đúng, nên điều này không tính là lỗi.",
+  "exerciseIWasWrong": "Tôi thực sự đã sai",
+  "exerciseOrderGivenFirst": "Từ đầu tiên được cho",
+  "learnDialectOnlyDifferences": "Chỉ những câu có khác biệt rõ ràng đáng học mới được liệt kê. Phần còn lại được viết giống nhau trong cả hai, hoặc chỉ khác ở cách diễn đạt.",
+  "learnDialectNoFamily": "Ngôn ngữ này chưa có biến thể nào khác trong ứng dụng, nên không có gì để so sánh.",
   "learnStoryWords": "Từ vựng trong tập này",
   "learnStoryNext": "Tập tiếp theo"
 }

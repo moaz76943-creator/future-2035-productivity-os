@@ -130,9 +130,7 @@ class ContentStore {
   Future<ContentManifest?> _cachedManifest(File f) async {
     try {
       if (!await f.exists()) return null;
-      return ContentManifest.parse(
-        jsonDecode(await f.readAsString()) as Map<String, dynamic>,
-      );
+      return ContentManifest.parse(jsonDecode(await f.readAsString()) as Map<String, dynamic>);
     } on Object {
       return null;
     }
@@ -214,14 +212,31 @@ class ContentStore {
   Future<void> downloadConcepts(ContentManifest m) async {
     final f = m.concepts;
     if (f == null) throw const ContentException(ContentFailure.missing, 'concepts');
-    final file = await _file('shared', 'concepts');
-    if (await file.exists() && await file.length() == f.bytes) return;
+    await _downloadShared('concepts', f);
+  }
+
+  /// One family of measured dialect differences, shared by its varieties.
+  ///
+  /// A family at a time, never all seven: the English file is 46 KB and the
+  /// Chinese one 394 KB, and nobody learning Spanish should pay for either.
+  Future<void> downloadDialectFamily(DialectFamily family) =>
+      _downloadShared(family.fileName, family.file);
+
+  /// Whether a shared file is on the phone at the manifest's size.
+  Future<bool> hasShared(String name, ContentFile expected) async {
+    final f = await _file('shared', name);
+    return await f.exists() && await f.length() == expected.bytes;
+  }
+
+  Future<void> _downloadShared(String name, ContentFile expected) async {
+    final file = await _file('shared', name);
+    if (await file.exists() && await file.length() == expected.bytes) return;
     try {
-      await _downloadFile('$base/shared/concepts.jsonl.gz', file, f);
+      await _downloadFile('$base/shared/$name.jsonl.gz', file, expected);
     } on ContentException {
-      // An older concepts file still names the concepts on the phone.
-      // Failing here because the manifest moved on and the network is gone
-      // would empty words and the daily path offline.
+      // An older copy still serves what is on the phone. Failing here
+      // because the manifest moved on and the network is gone would empty
+      // words, the daily path or a comparison that was already downloaded.
       if (!await file.exists()) rethrow;
     }
   }

@@ -55,4 +55,8 @@ if [ -f "tool/check_vocab_rules.py" ]; then
   python3 tool/check_vocab_rules.py
 fi
 
+if [ -f "tool/check_exercise_grading.py" ]; then
+  python3 tool/check_exercise_grading.py
+fi
+
 echo "ALL_GUARDRAILS_PASSED"

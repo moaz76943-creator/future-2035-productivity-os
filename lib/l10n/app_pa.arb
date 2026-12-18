@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "ਤੁਸੀਂ ਹੁਣ ਜੋ ਸਿੱਖ ਰਹੇ ਹੋ ਉਸੇ ਦਾ ਛੋਟਾ ਜਿਹਾ ਮੇਲ। ਇਹ ਰੋਜ਼ ਬਦਲਦਾ ਹੈ ਅਤੇ ਕੁਝ ਮਿੰਟ ਹੀ ਲੈਂਦਾ ਹੈ।",
   "learnChallengeDone": "ਅੱਜ ਦੀ ਚੁਣੌਤੀ ਪੂਰੀ ਹੋ ਗਈ। ਵਧੀਆ ਕੰਮ!",
   "learnDialectPickTwo": "ਤੁਲਨਾ ਲਈ ਦੋ ਰੂਪ ਚੁਣੋ",
-  "learnDialectSameInBoth": "ਦੋਵਾਂ ਵਿੱਚ ਇੱਕੋ ਜਿਹਾ",
   "learnPathToday": "ਅੱਜ ਦੀ ਯੋਜਨਾ",
   "learnPathMinutesPerDay": "{count, plural, =0{ਰੋਜ਼ {count} ਮਿੰਟ} =1{ਰੋਜ਼ 1 ਮਿੰਟ} other{ਰੋਜ਼ {count} ਮਿੰਟ}}",
   "learnStoryEpisode": "ਕੜੀ {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "ਤੁਸੀਂ ਇਸ ਪੱਧਰ ਦਾ ਬਹੁਤਾ ਹਿੱਸਾ ਚੰਗੀ ਤਰ੍ਹਾਂ ਸਿੱਖ ਲਿਆ ਹੈ। ਜਦੋਂ ਤਿਆਰ ਲੱਗੇ, {level} ਪੱਧਰ ਅਜ਼ਮਾਓ।",
   "learnPathConsiderLevel": "ਇਹ ਪੱਧਰ ਹੁਣ ਬਹੁਤ ਔਖਾ ਹੋ ਸਕਦਾ ਹੈ। {level} ਪੱਧਰ ਸੌਖਾ ਲੱਗ ਸਕਦਾ ਹੈ।",
   "packNotNativeReviewed": "ਕਿਸੇ ਮੂਲ ਬੁਲਾਰੇ ਨੇ ਇਹ ਸਮੱਗਰੀ ਅਜੇ ਨਹੀਂ ਜਾਂਚੀ।",
+  "exerciseYours": "ਤੁਹਾਡਾ ਜਵਾਬ",
+  "exerciseOriginal": "ਵਾਕ ਜਿਵੇਂ ਲਿਖਿਆ ਹੈ",
+  "exerciseOrderMayAlsoBeRight": "ਇਹ ਵਾਕ ਦੀ ਮੂਲ ਤਰਤੀਬ ਹੈ। ਮੁਕਤ ਸ਼ਬਦ-ਤਰਤੀਬ ਵਾਲੀਆਂ ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਤੁਹਾਡੀ ਤਰਤੀਬ ਵੀ ਸਹੀ ਹੋ ਸਕਦੀ ਹੈ, ਇਸ ਲਈ ਇਹ ਗ਼ਲਤੀ ਨਹੀਂ ਮੰਨੀ ਜਾਂਦੀ।",
+  "exerciseSelfCheck": "ਦੋਵਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ ਅਤੇ ਆਪ ਫ਼ੈਸਲਾ ਕਰੋ। ਕਿਸੇ ਹੋਰ ਢੰਗ ਨਾਲ ਕਹਿਣਾ ਵੀ ਸਹੀ ਹੋ ਸਕਦਾ ਹੈ, ਇਸ ਲਈ ਇਹ ਗ਼ਲਤੀ ਨਹੀਂ ਮੰਨੀ ਜਾਂਦੀ।",
+  "exerciseIWasWrong": "ਮੈਂ ਸੱਚਮੁੱਚ ਗ਼ਲਤੀ ਕੀਤੀ",
+  "exerciseOrderGivenFirst": "ਦਿੱਤਾ ਪਹਿਲਾ ਸ਼ਬਦ",
+  "learnDialectOnlyDifferences": "ਸਿਰਫ਼ ਉਹ ਵਾਕ ਦਿੱਤੇ ਗਏ ਹਨ ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਸਿੱਖਣ ਲਾਇਕ ਸਪਸ਼ਟ ਫ਼ਰਕ ਹੈ। ਬਾਕੀ ਦੋਵਾਂ ਵਿੱਚ ਇੱਕੋ ਜਿਹੇ ਲਿਖੇ ਜਾਂਦੇ ਹਨ, ਜਾਂ ਸਿਰਫ਼ ਕਹਿਣ ਦੇ ਢੰਗ ਵਿੱਚ ਵੱਖਰੇ ਹਨ।",
+  "learnDialectNoFamily": "ਇਸ ਭਾਸ਼ਾ ਦਾ ਕੋਈ ਹੋਰ ਰੂਪ ਅਜੇ ਐਪ ਵਿੱਚ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਤੁਲਨਾ ਕਰਨ ਲਈ ਕੁਝ ਨਹੀਂ।",
   "learnStoryWords": "ਇਸ ਕੜੀ ਦੇ ਸ਼ਬਦ",
   "learnStoryNext": "ਅਗਲੀ ਕੜੀ"
 }

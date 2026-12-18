@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Krótka mieszanka z tego, czego się właśnie uczysz. Zmienia się codziennie i zajmuje kilka minut.",
   "learnChallengeDone": "Dzisiejsze wyzwanie jest skończone. Dobra robota!",
   "learnDialectPickTwo": "Wybierz dwie odmiany do porównania",
-  "learnDialectSameInBoth": "Tak samo w obu",
   "learnPathToday": "Plan na dziś",
   "learnPathMinutesPerDay": "{count, plural, one{{count} minuta dziennie} few{{count} minuty dziennie} many{{count} minut dziennie} other{{count} minuty dziennie}}",
   "learnStoryEpisode": "Odcinek {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Większość tego poziomu idzie Ci już dobrze. Spróbuj poziomu {level}, kiedy zechcesz.",
   "learnPathConsiderLevel": "Ten poziom może być na razie za trudny. Poziom {level} może okazać się łatwiejszy.",
   "packNotNativeReviewed": "Rodzimy użytkownik języka nie sprawdził jeszcze tych treści.",
+  "exerciseYours": "Twoja odpowiedź",
+  "exerciseOriginal": "Zdanie tak, jak jest napisane",
+  "exerciseOrderMayAlsoBeRight": "To pierwotna kolejność zdania. W językach ze swobodnym szykiem wyrazów twoja też może być poprawna, więc nie liczy się to jako błąd.",
+  "exerciseSelfCheck": "Porównaj oba i oceń sam. Inne sformułowanie też może być poprawne, więc nie liczy się to jako błąd.",
+  "exerciseIWasWrong": "To naprawdę był błąd",
+  "exerciseOrderGivenFirst": "Podane pierwsze słowo",
+  "learnDialectOnlyDifferences": "Wymienione są tylko zdania z wyraźną różnicą, którą warto zapamiętać. Resztę pisze się w obu tak samo albo różni się tylko sformułowaniem.",
+  "learnDialectNoFamily": "Ten język nie ma jeszcze innego wariantu w aplikacji, więc nie ma z czym go porównać.",
   "learnStoryWords": "Słowa z tego odcinka",
   "learnStoryNext": "Następny odcinek"
 }

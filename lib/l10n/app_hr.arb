@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Kratka mješavina onoga što upravo učiš. Mijenja se svaki dan i traje nekoliko minuta.",
   "learnChallengeDone": "Današnji izazov je gotov. Dobar posao!",
   "learnDialectPickTwo": "Odaberi dvije inačice za usporedbu",
-  "learnDialectSameInBoth": "Isto u objema",
   "learnPathToday": "Plan za danas",
   "learnPathMinutesPerDay": "{count, plural, one{{count} minuta na dan} few{{count} minute na dan} other{{count} minuta na dan}}",
   "learnStoryEpisode": "Epizoda {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Već dobro vladaš većim dijelom ove razine. Isprobaj razinu {level} kad to poželiš.",
   "learnPathConsiderLevel": "Ova je razina zasad možda preteška. Razina {level} može biti lakša.",
   "packNotNativeReviewed": "Izvorni govornik još nije pregledao ovaj sadržaj.",
+  "exerciseYours": "Vaš odgovor",
+  "exerciseOriginal": "Rečenica kako je napisana",
+  "exerciseOrderMayAlsoBeRight": "Ovo je izvorni redoslijed rečenice. U jezicima sa slobodnim redom riječi i vaš može biti točan, pa se ovo ne računa kao pogreška.",
+  "exerciseSelfCheck": "Usporedite obje i procijenite sami. I drugačija formulacija može biti točna, pa se ovo ne računa kao pogreška.",
+  "exerciseIWasWrong": "Ovo je stvarno pogreška",
+  "exerciseOrderGivenFirst": "Zadana prva riječ",
+  "learnDialectOnlyDifferences": "Navedene su samo rečenice s jasnom razlikom koju vrijedi naučiti. Ostale se u obje pišu isto ili se razlikuju samo u formulaciji.",
+  "learnDialectNoFamily": "Ovaj jezik još nema drugu inačicu u aplikaciji, pa ga nema s čime usporediti.",
   "learnStoryWords": "Riječi iz ove epizode",
   "learnStoryNext": "Sljedeća epizoda"
 }

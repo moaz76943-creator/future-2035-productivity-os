@@ -9,11 +9,12 @@ import '../../../shared/widgets/async_value_view.dart';
 import '../domain/code_labels.dart';
 import '../domain/content_manifest.dart';
 import '../domain/content_records.dart';
+import '../domain/exercise_grading.dart';
 import '../domain/content_srs.dart';
 import '../domain/lesson_check.dart';
 import '../domain/record_access.dart';
 import 'daily_path_catalog.dart';
-import 'exercises_screen.dart';
+import 'exercise_card.dart';
 import 'explanation_screens.dart';
 import 'learn_widgets.dart';
 import 'letters_screen.dart';
@@ -21,6 +22,7 @@ import 'lesson_check_card.dart';
 import 'listening_letters.dart';
 import 'more_sections.dart';
 import 'reading_screens.dart';
+import 'record_exercise.dart';
 import 'section_common.dart';
 import 'track_items.dart';
 import 'verbs_screen.dart';
@@ -80,7 +82,10 @@ class LessonStep extends ConsumerWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: review
-          ? [card, if (answered) ...[const SizedBox(height: Space.md), body]]
+          ? [
+              card,
+              if (answered) ...[const SizedBox(height: Space.md), body],
+            ]
           : [body, const SizedBox(height: Space.md), card],
     );
   }
@@ -91,17 +96,14 @@ class LessonStep extends ConsumerWidget {
     final l10n = context.l10n;
     if (item.section == 'common_errors') {
       final wrong = record.s('wrong_form');
-      final accepted = [
-        ?record.s('correct_form'),
-        ?record.s('example_correct'),
-      ];
+      final accepted = [?record.s('correct_form'), ?record.s('example_correct')];
       if (wrong == null || accepted.isEmpty) return null;
       return TypedCheck(
         prompt: wrong,
         tag: args.tag,
         accepted: accepted,
         instruction: l10n.exerciseErrorCorrection,
-        onAnswered: (ok) => _record(ref, ok),
+        onAnswered: (o) => _recordOutcome(ref, o),
       );
     }
     final c = choice;
@@ -123,6 +125,15 @@ class LessonStep extends ConsumerWidget {
     'prepositions' => l10n.exerciseFillBlank,
     _ => sectionName(l10n, section),
   };
+
+  /// A typed correction the learner judged themselves. It goes through the
+  /// exercise door, not [recordProgress], because an unproved mismatch must
+  /// not become an Again on its way through a lesson.
+  void _recordOutcome(WidgetRef ref, ExerciseOutcome outcome) {
+    recordExerciseOutcome(ref, args, section, item.itemId, outcome);
+    final (correct, total) = outcome.score;
+    onFinished(correct, total);
+  }
 
   void _record(WidgetRef ref, bool correct, {String? facet}) {
     recordProgress(
@@ -200,17 +211,16 @@ class LessonStep extends ConsumerWidget {
       'exercises' => ExerciseCard(
         args: args,
         record: r,
-        onAnswered: (ok) => onFinished(ok ? 1 : 0, 1),
+        onAnswered: (o) {
+          final (correct, total) = o.score;
+          onFinished(correct, total);
+        },
       ),
       'listening' =>
         r.s('mode') == 'dialogue_listening'
             ? DialogueListeningBody(args: args, record: r)
-            : DictationBody(
-                args: args,
-                record: r,
-                onGraded: (ok) => onFinished(ok ? 1 : 0, 1),
-              ),
-            // A task's title is Arabic because the task is, so it keeps its
+            : DictationBody(args: args, record: r, onGraded: (ok) => onFinished(ok ? 1 : 0, 1)),
+      // A task's title is Arabic because the task is, so it keeps its
       // own tag rather than taking the language being learned.
       'goal_tracks' => column([
         Directed(
@@ -287,11 +297,7 @@ class LessonStep extends ConsumerWidget {
     final entry = VerbIndexEntry.parse(record);
     if (entry == null) return Text(context.l10n.learnNoResults);
     final table = ref.watch(
-      verbTableProvider((
-        code: args.contentCode,
-        verbId: entry.id,
-        tierFile: entry.tierFile,
-      )),
+      verbTableProvider((code: args.contentCode, verbId: entry.id, tierFile: entry.tierFile)),
     );
     return AsyncValueView<Rec?>(
       value: table,
@@ -331,7 +337,10 @@ class LessonStep extends ConsumerWidget {
         return Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: review
-              ? [card, if (answered) ...[const SizedBox(height: Space.md), view]]
+              ? [
+                  card,
+                  if (answered) ...[const SizedBox(height: Space.md), view],
+                ]
               : [view, const SizedBox(height: Space.md), card],
         );
       },

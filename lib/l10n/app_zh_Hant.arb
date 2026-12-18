@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "從你正在學的內容裡挑的一小組練習。每天都不一樣，幾分鐘就能做完。",
   "learnChallengeDone": "今天的挑戰完成了。做得好！",
   "learnDialectPickTwo": "選兩種說法來比較",
-  "learnDialectSameInBoth": "兩種說法相同",
   "learnPathToday": "今天的計畫",
   "learnPathMinutesPerDay": "{count, plural, other{每天 {count} 分鐘}}",
   "learnStoryEpisode": "第 {n} 集",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "你已經很好地掌握了這個級別的大部分內容。覺得準備好時，可以試試 {level} 級別。",
   "learnPathConsiderLevel": "這個級別現在可能太難了。{level} 級別可能會更容易一些。",
   "packNotNativeReviewed": "這份內容還沒有經過母語者的審核。",
+  "exerciseYours": "你的答案",
+  "exerciseOriginal": "原句",
+  "exerciseOrderMayAlsoBeRight": "這是這句話原本的順序。在詞序自由的語言裡，你的順序也可能是對的，所以這不算錯。",
+  "exerciseSelfCheck": "把兩個對照一下，自己判斷。換一種說法也可能是對的，所以這不算錯。",
+  "exerciseIWasWrong": "我確實錯了",
+  "exerciseOrderGivenFirst": "給出的第一個詞",
+  "learnDialectOnlyDifferences": "這裡只列出有明顯區別、值得學的句子。其餘的在兩者中寫法相同，或者只是說法不同。",
+  "learnDialectNoFamily": "這種語言在應用程式裡還沒有其他變體，所以沒有什麼可以比較。",
   "learnStoryWords": "本集的單字",
   "learnStoryNext": "下一集"
 }

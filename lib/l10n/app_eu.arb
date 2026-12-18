@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Orain ikasten ari zarenaren nahasketa labur bat. Egunero aldatzen da eta minutu batzuk baino ez ditu hartzen.",
   "learnChallengeDone": "Gaurko erronka amaituta dago. Lan ona!",
   "learnDialectPickTwo": "Aukeratu konparatzeko bi aldaera",
-  "learnDialectSameInBoth": "Berdina bietan",
   "learnPathToday": "Gaurko plana",
   "learnPathMinutesPerDay": "{count, plural, =1{Minutu 1 egunean} other{{count} minutu egunean}}",
   "learnStoryEpisode": "{n}. atala",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Maila honen zati handiena ondo menderatzen duzu. Probatu {level} maila prest sentitzen zarenean.",
   "learnPathConsiderLevel": "Maila hau zailegia izan daiteke oraingoz. {level} maila errazagoa izan daiteke.",
   "packNotNativeReviewed": "Jatorrizko hiztun batek ez du oraindik eduki hau berrikusi.",
+  "exerciseYours": "Zure erantzuna",
+  "exerciseOriginal": "Esaldia idatzita dagoen bezala",
+  "exerciseOrderMayAlsoBeRight": "Hau da esaldiaren jatorrizko ordena. Hitz-ordena librea duten hizkuntzetan zurea ere zuzena izan daiteke, beraz hau ez da akatstzat hartzen.",
+  "exerciseSelfCheck": "Konparatu biak eta erabaki zuk zeuk. Beste formulazio bat ere zuzena izan daiteke, beraz hau ez da akatstzat hartzen.",
+  "exerciseIWasWrong": "Benetan oker nenbilen",
+  "exerciseOrderGivenFirst": "Emandako lehen hitza",
+  "learnDialectOnlyDifferences": "Ikastea merezi duen alde argia duten esaldiak baino ez dira ageri. Gainerakoak bietan berdin idazten dira, edo formulazioan baino ez dira bereizten.",
+  "learnDialectNoFamily": "Hizkuntza honek ez du oraindik beste aldaerarik aplikazioan, beraz ez dago zerekin konparatu.",
   "learnStoryWords": "Atal honetako hitzak",
   "learnStoryNext": "Hurrengo atala"
 }

@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "जो आप अभी सीख रहे हैं, उसका छोटा-सा मेल। यह रोज़ बदलता है और कुछ ही मिनट लेता है।",
   "learnChallengeDone": "आज की चुनौती पूरी हो गई। बहुत बढ़िया!",
   "learnDialectPickTwo": "तुलना के लिए दो रूप चुनिए",
-  "learnDialectSameInBoth": "दोनों में एक जैसा",
   "learnPathToday": "आज की योजना",
   "learnPathMinutesPerDay": "{count, plural, =1{रोज़ 1 मिनट} other{{count} मिनट रोज़}}",
   "learnStoryEpisode": "कड़ी {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "आपने इस स्तर का ज़्यादातर हिस्सा अच्छी तरह सीख लिया है। जब तैयार लगें, तो {level} स्तर आज़माएँ।",
   "learnPathConsiderLevel": "यह स्तर अभी बहुत कठिन हो सकता है। {level} स्तर आसान लग सकता है।",
   "packNotNativeReviewed": "किसी मूल भाषी ने अभी इस सामग्री की समीक्षा नहीं की है।",
+  "exerciseYours": "आपका उत्तर",
+  "exerciseOriginal": "वाक्य जैसा लिखा है",
+  "exerciseOrderMayAlsoBeRight": "यह वाक्य का मूल क्रम है। मुक्त शब्द-क्रम वाली भाषाओं में आपका क्रम भी सही हो सकता है, इसलिए यह ग़लती नहीं मानी जाती।",
+  "exerciseSelfCheck": "दोनों की तुलना कीजिए और खुद तय कीजिए। दूसरे ढंग से कहना भी सही हो सकता है, इसलिए यह ग़लती नहीं मानी जाती।",
+  "exerciseIWasWrong": "मेरी सचमुच ग़लती थी",
+  "exerciseOrderGivenFirst": "दिया गया पहला शब्द",
+  "learnDialectOnlyDifferences": "सिर्फ़ वही वाक्य दिए गए हैं जिनमें सीखने लायक़ साफ़ अंतर है। बाक़ी दोनों में एक जैसे लिखे जाते हैं, या सिर्फ़ कहने के ढंग में अलग हैं।",
+  "learnDialectNoFamily": "इस भाषा का कोई दूसरा रूप अभी ऐप में नहीं है, इसलिए तुलना के लिए कुछ नहीं है।",
   "learnStoryWords": "इस कड़ी के शब्द",
   "learnStoryNext": "अगली कड़ी"
 }

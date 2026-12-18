@@ -17,6 +17,7 @@
 
 import '../../flashcards/domain/comeback_pacing.dart';
 import '../../flashcards/domain/srs_scheduler.dart';
+import 'exercise_grading.dart';
 
 /// The language sections, by their content directory names. The thirteen
 /// core ones are B5's; stories and goal-track items joined when their
@@ -40,9 +41,19 @@ abstract final class LanguageSections {
   static const goalTracks = 'goal_tracks';
 
   static const all = [
-    words, sentences, verbs, conversations, collocations, grammar,
-    gradedTexts, numbersTime, wordFamilies, synonymsAntonyms, commonErrors,
-    idioms, prepositions,
+    words,
+    sentences,
+    verbs,
+    conversations,
+    collocations,
+    grammar,
+    gradedTexts,
+    numbersTime,
+    wordFamilies,
+    synonymsAntonyms,
+    commonErrors,
+    idioms,
+    prepositions,
   ];
 
   /// How a record is remembered. This drives session cost and caps, never
@@ -141,6 +152,29 @@ abstract final class ContentSrs {
     if (attempts > 1 || hintUsed) return ReviewRating.hard;
     return selfEasy ? ReviewRating.easy : ReviewRating.good;
   }
+
+  /// The one exception to "wrong means Again", stated here rather than left
+  /// to whoever writes the next screen.
+  ///
+  /// [ratingFromAnswer] judges an answer the app graded. A word order that
+  /// differs from the source, or a correction phrased differently, is not
+  /// one of those: free word order makes a second correct order common, and
+  /// there is no parser here for 77 languages. So
+  /// [ExerciseOutcome.notProvenWrong] returns null, and null is already
+  /// "no review at all" in the repository. That means no log row, no change
+  /// to stability, difficulty or lapses, no step towards the eight lapses
+  /// that make an item a leech, and no re-queueing inside the session,
+  /// where getting it right minutes after seeing the answer would measure
+  /// short-term memory. The item stays exactly as due as it was.
+  ///
+  /// [ExerciseOutcome.wrong] still reaches Again, because for those kinds
+  /// the learner produced it by saying they really did get it wrong. They
+  /// proved the mistake; we did not.
+  static ReviewRating? ratingFromExercise(ExerciseOutcome outcome) => switch (outcome) {
+    ExerciseOutcome.correct => ratingFromAnswer(correct: true),
+    ExerciseOutcome.wrong => ratingFromAnswer(correct: false),
+    ExerciseOutcome.notProvenWrong => null,
+  };
 
   /// Dialogues, graded texts and grammar cards are scheduled on their
   /// comprehension check, not on having been displayed. Without a check

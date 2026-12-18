@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Campuran singkat dari yang sedang Anda pelajari. Isinya berubah setiap hari dan hanya butuh beberapa menit.",
   "learnChallengeDone": "Tantangan hari ini selesai. Kerja yang bagus!",
   "learnDialectPickTwo": "Pilih dua ragam untuk dibandingkan",
-  "learnDialectSameInBoth": "Sama di keduanya",
   "learnPathToday": "Rencana hari ini",
   "learnPathMinutesPerDay": "{count, plural, other{{count} menit sehari}}",
   "learnStoryEpisode": "Bab {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Anda sudah menguasai sebagian besar tingkat ini dengan baik. Coba tingkat {level} saat Anda merasa siap.",
   "learnPathConsiderLevel": "Tingkat ini mungkin terlalu sulit untuk sekarang. Tingkat {level} mungkin terasa lebih mudah.",
   "packNotNativeReviewed": "Penutur asli belum memeriksa konten ini.",
+  "exerciseYours": "Jawabanmu",
+  "exerciseOriginal": "Kalimat seperti tertulis",
+  "exerciseOrderMayAlsoBeRight": "Ini urutan asli kalimatnya. Dalam bahasa dengan urutan kata bebas, urutanmu juga bisa benar, jadi ini tidak dihitung sebagai kesalahan.",
+  "exerciseSelfCheck": "Bandingkan keduanya dan nilai sendiri. Rumusan lain juga bisa benar, jadi ini tidak dihitung sebagai kesalahan.",
+  "exerciseIWasWrong": "Aku memang salah",
+  "exerciseOrderGivenFirst": "Kata pertama yang diberikan",
+  "learnDialectOnlyDifferences": "Hanya kalimat dengan perbedaan jelas yang layak dipelajari yang ditampilkan. Selebihnya ditulis sama dalam keduanya, atau hanya berbeda rumusannya.",
+  "learnDialectNoFamily": "Bahasa ini belum punya ragam lain di aplikasi, jadi tidak ada yang bisa dibandingkan.",
   "learnStoryWords": "Kata dari bab ini",
   "learnStoryNext": "Bab berikutnya"
 }

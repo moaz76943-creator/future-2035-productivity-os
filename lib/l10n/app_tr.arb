@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Şu anda öğrendiklerinizden kısa bir karışım. Her gün değişir ve birkaç dakika sürer.",
   "learnChallengeDone": "Bugünün meydan okuması bitti. İyi iş çıkardınız!",
   "learnDialectPickTwo": "Karşılaştırmak için iki çeşit seçin",
-  "learnDialectSameInBoth": "İkisinde de aynı",
   "learnPathToday": "Bugünün planı",
   "learnPathMinutesPerDay": "{count, plural, =1{Günde 1 dakika} other{Günde {count} dakika}}",
   "learnStoryEpisode": "{n}. bölüm",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Bu seviyenin çoğunu iyi öğrendiniz. Hazır hissettiğinizde {level} seviyesini deneyin.",
   "learnPathConsiderLevel": "Bu seviye şimdilik çok zor olabilir. {level} seviyesi daha kolay gelebilir.",
   "packNotNativeReviewed": "Ana dili konuşuru bu içeriği henüz gözden geçirmedi.",
+  "exerciseYours": "Cevabın",
+  "exerciseOriginal": "Cümle yazıldığı gibi",
+  "exerciseOrderMayAlsoBeRight": "Bu, cümlenin özgün sırası. Söz dizimi serbest olan dillerde seninki de doğru olabilir, bu yüzden bu hata sayılmaz.",
+  "exerciseSelfCheck": "İkisini karşılaştır ve kendin karar ver. Başka bir anlatım da doğru olabilir, bu yüzden bu hata sayılmaz.",
+  "exerciseIWasWrong": "Gerçekten yanıldım",
+  "exerciseOrderGivenFirst": "Verilen ilk kelime",
+  "learnDialectOnlyDifferences": "Yalnızca öğrenmeye değer açık bir farkı olan cümleler listelendi. Geri kalanı ikisinde de aynı yazılıyor ya da yalnızca anlatımda ayrılıyor.",
+  "learnDialectNoFamily": "Bu dilin uygulamada henüz başka bir türü yok, bu yüzden karşılaştıracak bir şey yok.",
   "learnStoryWords": "Bu bölümün kelimeleri",
   "learnStoryNext": "Sonraki bölüm"
 }

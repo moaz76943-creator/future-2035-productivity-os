@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "तुम्ही आत्ता जे शिकत आहात त्याचाच लहानसा मेळ. तो रोज बदलतो आणि काही मिनिटेच घेतो.",
   "learnChallengeDone": "आजचे आव्हान पूर्ण झाले. छान काम!",
   "learnDialectPickTwo": "तुलनेसाठी दोन रूपे निवडा",
-  "learnDialectSameInBoth": "दोन्हींत सारखेच",
   "learnPathToday": "आजची योजना",
   "learnPathMinutesPerDay": "{count, plural, =1{रोज 1 मिनिट} other{{count} मिनिटे रोज}}",
   "learnStoryEpisode": "भाग {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "तुम्ही या पातळीचा बहुतेक भाग चांगला शिकलात. तयार वाटेल तेव्हा {level} पातळी वापरून पाहा.",
   "learnPathConsiderLevel": "ही पातळी सध्या खूप अवघड असू शकते. {level} पातळी सोपी वाटू शकते.",
   "packNotNativeReviewed": "कोणत्याही मूळ भाषिकाने ही सामग्री अजून तपासलेली नाही.",
+  "exerciseYours": "तुमचं उत्तर",
+  "exerciseOriginal": "वाक्य जसं लिहिलंय तसं",
+  "exerciseOrderMayAlsoBeRight": "हा वाक्याचा मूळ क्रम आहे. मुक्त शब्दक्रम असलेल्या भाषांमध्ये तुमचा क्रमही बरोबर असू शकतो, म्हणून ही चूक धरली जात नाही.",
+  "exerciseSelfCheck": "दोन्हींची तुलना करा आणि स्वतः ठरवा. वेगळ्या पद्धतीने म्हणणंही बरोबर असू शकतं, म्हणून ही चूक धरली जात नाही.",
+  "exerciseIWasWrong": "माझी खरंच चूक झाली",
+  "exerciseOrderGivenFirst": "दिलेला पहिला शब्द",
+  "learnDialectOnlyDifferences": "शिकण्यासारखा स्पष्ट फरक असलेली वाक्यंच दिली आहेत. बाकीची दोन्हींमध्ये सारखीच लिहिली जातात, किंवा फक्त म्हणण्याच्या पद्धतीत वेगळी आहेत.",
+  "learnDialectNoFamily": "या भाषेचं दुसरं रूप अजून ॲपमध्ये नाही, त्यामुळे तुलना करायला काही नाही.",
   "learnStoryWords": "या भागातील शब्द",
   "learnStoryNext": "पुढील भाग"
 }

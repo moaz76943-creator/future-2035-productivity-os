@@ -102,9 +102,7 @@ final sectionRecordsProvider = FutureProvider.autoDispose
 final wordsProvider = FutureProvider.autoDispose
     .family<List<WordItem>, ({String learn, String back})>((ref, a) async {
       final concepts = await ref.watch(conceptsProvider.future);
-      final mine = await ref.watch(
-        sectionRecordsProvider((code: a.learn, file: 'words')).future,
-      );
+      final mine = await ref.watch(sectionRecordsProvider((code: a.learn, file: 'words')).future);
       final theirs = a.back == a.learn
           ? const <Map<String, dynamic>>[]
           : await ref.watch(sectionRecordsProvider((code: a.back, file: 'words')).future);
@@ -217,3 +215,20 @@ final pathProfileProvider = FutureProvider.autoDispose.family<PathProfile, Strin
 final dismissedSuggestionProvider = FutureProvider.autoDispose.family<String?, String>(
   (ref, code) => ref.watch(contentSrsRepositoryProvider).dismissedSuggestion(code),
 );
+
+/// One dialect family's records, or null while it is not on the phone.
+///
+/// Null rather than a download, because the screen has to show what the
+/// family costs before spending it. Concepts come down on their own — every
+/// language needs them — but a 394 KB Chinese comparison is a choice.
+final dialectFamilyProvider = FutureProvider.autoDispose.family<List<Rec>?, String>((
+  ref,
+  fileName,
+) async {
+  ref.watch(contentDiskProvider);
+  try {
+    return await ref.watch(contentStoreProvider).read('shared', fileName);
+  } on ContentException {
+    return null;
+  }
+});

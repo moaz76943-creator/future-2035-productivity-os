@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Kratka mešanica tega, kar se pravkar učite. Spremeni se vsak dan in vzame nekaj minut.",
   "learnChallengeDone": "Današnji izziv je končan. Dobro delo!",
   "learnDialectPickTwo": "Izberite dve različici za primerjavo",
-  "learnDialectSameInBoth": "Enako v obeh",
   "learnPathToday": "Načrt za danes",
   "learnPathMinutesPerDay": "{count, plural, one{{count} minuta na dan} two{{count} minuti na dan} few{{count} minute na dan} other{{count} minut na dan}}",
   "learnStoryEpisode": "Epizoda {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Večino te ravni že dobro obvladate. Poskusite raven {level}, kadar želite.",
   "learnPathConsiderLevel": "Ta raven je za zdaj morda pretežka. Raven {level} se vam lahko zdi lažja.",
   "packNotNativeReviewed": "Rojeni govorec te vsebine še ni pregledal.",
+  "exerciseYours": "Tvoj odgovor",
+  "exerciseOriginal": "Stavek, kot je zapisan",
+  "exerciseOrderMayAlsoBeRight": "To je izvirni vrstni red stavka. V jezikih s prostim besednim redom je lahko pravilen tudi tvoj, zato to ne šteje za napako.",
+  "exerciseSelfCheck": "Primerjaj obe različici in presodi sam. Tudi druga formulacija je lahko pravilna, zato to ne šteje za napako.",
+  "exerciseIWasWrong": "To je bila res napaka",
+  "exerciseOrderGivenFirst": "Dana prva beseda",
+  "learnDialectOnlyDifferences": "Navedeni so le stavki z jasno razliko, ki jo je vredno osvojiti. Drugi se v obeh pišejo enako ali se razlikujejo le v formulaciji.",
+  "learnDialectNoFamily": "Ta jezik v aplikaciji še nima druge različice, zato ga ni s čim primerjati.",
   "learnStoryWords": "Besede iz te epizode",
   "learnStoryNext": "Naslednja epizoda"
 }

@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "En kort blanding af det, du er ved at lære. Den skifter hver dag og tager et par minutter.",
   "learnChallengeDone": "Dagens udfordring er klaret. Godt gået!",
   "learnDialectPickTwo": "Vælg to varianter at sammenligne",
-  "learnDialectSameInBoth": "Ens i begge",
   "learnPathToday": "Plan for i dag",
   "learnPathMinutesPerDay": "{count, plural, =1{1 minut om dagen} other{{count} minutter om dagen}}",
   "learnStoryEpisode": "Afsnit {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Du har godt styr på det meste af dette niveau. Prøv niveau {level}, når du føler dig klar.",
   "learnPathConsiderLevel": "Dette niveau er måske for svært lige nu. Niveau {level} kan føles lettere.",
   "packNotNativeReviewed": "En modersmålstalende har ikke gennemgået dette indhold endnu.",
+  "exerciseYours": "Dit svar",
+  "exerciseOriginal": "Sætningen, som den er skrevet",
+  "exerciseOrderMayAlsoBeRight": "Dette er sætningens oprindelige rækkefølge. I sprog med fri ordstilling kan din også være rigtig, så det tæller ikke som en fejl.",
+  "exerciseSelfCheck": "Sammenlign de to, og bedøm det selv. En anden formulering kan også være rigtig, så det tæller ikke som en fejl.",
+  "exerciseIWasWrong": "Jeg fik den virkelig forkert",
+  "exerciseOrderGivenFirst": "Opgivet første ord",
+  "learnDialectOnlyDifferences": "Kun sætninger med en klar forskel, der er værd at lære, er med. Resten skrives ens i begge eller adskiller sig kun i formulering.",
+  "learnDialectNoFamily": "Dette sprog har endnu ingen anden variant i appen, så der er ikke noget at sammenligne det med.",
   "learnStoryWords": "Ord fra dette afsnit",
   "learnStoryNext": "Næste afsnit"
 }

@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "جاری پڑھائی دا نکا جیہا میل۔ ایہ روز بدلدا اے تے کجھ منٹ ای لیندا اے۔",
   "learnChallengeDone": "اج دا چیلنج پورا ہو گیا۔ شاباش!",
   "learnDialectPickTwo": "مقابلے لئی دو روپ چنو",
-  "learnDialectSameInBoth": "دونواں وچ اکو جیہا",
   "learnPathToday": "اج دی منصوبہ بندی",
   "learnPathMinutesPerDay": "{count, plural, =1{روز 1 منٹ} other{روز {count} منٹ}}",
   "learnStoryEpisode": "قسط {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "تسیں اس درجے دا بہتا حصہ چنگی طرح سکھ لیا اے۔ جدوں تیار لگو، {level} درجہ ازماؤ۔",
   "learnPathConsiderLevel": "اے درجہ ہن بہتا اوکھا ہو سکدا اے۔ {level} درجہ سوکھا لگ سکدا اے۔",
   "packNotNativeReviewed": "کسے مقامی بولن والے نے اے مواد ہلے نئیں جانچیا۔",
+  "exerciseYours": "تُہاڈا جواب",
+  "exerciseOriginal": "جملہ جیویں لکھیا اے",
+  "exerciseOrderMayAlsoBeRight": "ایہ جملے دی اصل ترتیب اے۔ آزاد لفظ-ترتیب والیاں زباناں وچ تُہاڈی ترتیب وی ٹھیک ہو سکدی اے، ایس لئی ایہ غلطی نئیں منی جاندی۔",
+  "exerciseSelfCheck": "دوواں نوں تولو تے آپ فیصلہ کرو۔ کسے ہور ڈھنگ نال کہنا وی ٹھیک ہو سکدا اے، ایس لئی ایہ غلطی نئیں منی جاندی۔",
+  "exerciseIWasWrong": "میں سچ مچ غلطی کیتی",
+  "exerciseOrderGivenFirst": "دتا پہلا لفظ",
+  "learnDialectOnlyDifferences": "صرف اوہ جملے دتے گئے نیں جیہناں وچ سکھن لائق صاف فرق اے۔ باقی دوواں وچ اکو جیہے لکھے جاندے نیں، یا صرف کہن دے ڈھنگ وچ وکھرے نیں۔",
+  "learnDialectNoFamily": "ایس زبان دا کوئی ہور روپ اجے ایپ وچ نئیں اے، ایس لئی تولن لئی کجھ نئیں۔",
   "learnStoryWords": "ایس قسط دے لفظ",
   "learnStoryNext": "اگلی قسط"
 }

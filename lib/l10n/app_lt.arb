@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Trumpas mišinys iš to, ko dabar mokotės. Jis keičiasi kasdien ir užtrunka kelias minutes.",
   "learnChallengeDone": "Šiandienos iššūkis atliktas. Geras darbas!",
   "learnDialectPickTwo": "Pasirinkite du lyginamus variantus",
-  "learnDialectSameInBoth": "Tas pats abiejuose",
   "learnPathToday": "Šiandienos planas",
   "learnPathMinutesPerDay": "{count, plural, one{{count} minutė per dieną} few{{count} minutės per dieną} many{{count} minučių per dieną} other{{count} minutės per dieną}}",
   "learnStoryEpisode": "{n} dalis",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Didžiąją šio lygio dalį jau gerai mokate. Išbandykite {level} lygį, kai norėsite.",
   "learnPathConsiderLevel": "Šis lygis dabar gali būti per sunkus. {level} lygis gali atrodyti lengvesnis.",
   "packNotNativeReviewed": "Gimtakalbis šio turinio dar neperžiūrėjo.",
+  "exerciseYours": "Jūsų atsakymas",
+  "exerciseOriginal": "Sakinys, kaip jis parašytas",
+  "exerciseOrderMayAlsoBeRight": "Tai pradinė sakinio žodžių tvarka. Kalbose su laisva žodžių tvarka jūsų tvarka taip pat gali būti teisinga, todėl tai nelaikoma klaida.",
+  "exerciseSelfCheck": "Palyginkite abu ir nuspręskite patys. Kita formuluotė taip pat gali būti teisinga, todėl tai nelaikoma klaida.",
+  "exerciseIWasWrong": "Aš iš tiesų suklydau",
+  "exerciseOrderGivenFirst": "Duotas pirmasis žodis",
+  "learnDialectOnlyDifferences": "Pateikti tik sakiniai su aiškiu skirtumu, kurį verta išmokti. Likusieji abiejuose rašomi vienodai arba skiriasi tik formuluote.",
+  "learnDialectNoFamily": "Ši kalba programėlėje dar neturi kito varianto, todėl nėra su kuo lyginti.",
   "learnStoryWords": "Šios dalies žodžiai",
   "learnStoryNext": "Kita dalis"
 }

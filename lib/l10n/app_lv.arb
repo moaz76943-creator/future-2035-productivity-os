@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Īss maisījums no tā, ko pašlaik mācāties. Tas mainās katru dienu un prasa dažas minūtes.",
   "learnChallengeDone": "Šodienas izaicinājums ir pabeigts. Labs darbs!",
   "learnDialectPickTwo": "Izvēlieties divus salīdzināmus variantus",
-  "learnDialectSameInBoth": "Tas pats abos",
   "learnPathToday": "Šodienas plāns",
   "learnPathMinutesPerDay": "{count, plural, zero{{count} minūšu dienā} one{{count} minūte dienā} other{{count} minūtes dienā}}",
   "learnStoryEpisode": "{n}. sērija",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Lielāko šī līmeņa daļu jūs jau labi protat. Izmēģiniet {level} līmeni, kad vēlaties.",
   "learnPathConsiderLevel": "Šis līmenis pagaidām var būt par grūtu. {level} līmenis var šķist vieglāks.",
   "packNotNativeReviewed": "Dzimtās valodas runātājs šo saturu vēl nav pārbaudījis.",
+  "exerciseYours": "Tava atbilde",
+  "exerciseOriginal": "Teikums, kā tas uzrakstīts",
+  "exerciseOrderMayAlsoBeRight": "Šī ir teikuma sākotnējā vārdu kārtība. Valodās ar brīvu vārdu kārtību tava arī var būt pareiza, tāpēc tas netiek skaitīts kā kļūda.",
+  "exerciseSelfCheck": "Salīdzini abus un izlem pats. Arī cits formulējums var būt pareizs, tāpēc tas netiek skaitīts kā kļūda.",
+  "exerciseIWasWrong": "Es tiešām kļūdījos",
+  "exerciseOrderGivenFirst": "Dots pirmais vārds",
+  "learnDialectOnlyDifferences": "Norādīti tikai teikumi ar skaidru atšķirību, ko ir vērts iemācīties. Pārējie abos rakstāmi vienādi vai atšķiras tikai formulējumā.",
+  "learnDialectNoFamily": "Šai valodai lietotnē vēl nav cita varianta, tāpēc nav ar ko salīdzināt.",
   "learnStoryWords": "Šīs sērijas vārdi",
   "learnStoryNext": "Nākamā sērija"
 }

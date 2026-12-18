@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "तपाईं अहिले जे सिक्दै हुनुहुन्छ त्यसैको सानो मेल। यो रोज बदलिन्छ र केही मिनेट मात्र लाग्छ।",
   "learnChallengeDone": "आजको चुनौती पूरा भयो। राम्रो काम!",
   "learnDialectPickTwo": "तुलनाका लागि दुई रूप छान्नुहोस्",
-  "learnDialectSameInBoth": "दुवैमा उस्तै",
   "learnPathToday": "आजको योजना",
   "learnPathMinutesPerDay": "{count, plural, =1{रोज 1 मिनेट} other{रोज {count} मिनेट}}",
   "learnStoryEpisode": "भाग {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "तपाईंले यो स्तरको धेरैजसो भाग राम्ररी सिकिसक्नुभएको छ। तयार भएको महसुस हुँदा {level} स्तर प्रयास गर्नुहोस्।",
   "learnPathConsiderLevel": "यो स्तर अहिले धेरै गाह्रो हुन सक्छ। {level} स्तर सजिलो लाग्न सक्छ।",
   "packNotNativeReviewed": "कुनै मातृभाषीले यो सामग्री अझै जाँचेका छैनन्।",
+  "exerciseYours": "तपाईंको उत्तर",
+  "exerciseOriginal": "वाक्य लेखिएजस्तै",
+  "exerciseOrderMayAlsoBeRight": "यो वाक्यको मूल क्रम हो। मुक्त शब्दक्रम भएका भाषामा तपाईंको क्रम पनि सही हुन सक्छ, त्यसैले यसलाई गल्ती मानिँदैन।",
+  "exerciseSelfCheck": "दुवै तुलना गरेर आफैँ निर्णय गर्नुहोस्। अर्को तरिकाले भन्नु पनि सही हुन सक्छ, त्यसैले यसलाई गल्ती मानिँदैन।",
+  "exerciseIWasWrong": "मैले साँच्चै गल्ती गरेँ",
+  "exerciseOrderGivenFirst": "दिइएको पहिलो शब्द",
+  "learnDialectOnlyDifferences": "सिक्न लायक स्पष्ट फरक भएका वाक्य मात्र दिइएका छन्। बाँकी दुवैमा उस्तै लेखिन्छन्, वा भन्ने तरिकामा मात्र फरक छ।",
+  "learnDialectNoFamily": "यस भाषाको अर्को रूप अझै एपमा छैन, त्यसैले तुलना गर्ने केही छैन।",
   "learnStoryWords": "यस भागका शब्दहरू",
   "learnStoryNext": "अर्को भाग"
 }

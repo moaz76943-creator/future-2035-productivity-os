@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "مزيج قصير مما تتعلّمه. يتغيّر كل يوم، ويأخذ دقائق قليلة.",
   "learnChallengeDone": "أنهيت تحدي اليوم. أحسنت!",
   "learnDialectPickTwo": "اختر صنفين لغويين للمقارنة",
-  "learnDialectSameInBoth": "نفسه في الاثنين",
   "learnPathToday": "خطة اليوم",
   "learnPathMinutesPerDay": "{count, plural, =1{دقيقة واحدة في اليوم} =2{دقيقتان في اليوم} few{{count} دقائق في اليوم} many{{count} دقيقةً في اليوم} other{{count} دقيقة في اليوم}}",
   "learnStoryEpisode": "الحلقة {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "أنهيت معظم هذا المستوى بشكل جيد. جرّب المستوى {level} حين تشعر أنك مستعد.",
   "learnPathConsiderLevel": "قد يكون هذا المستوى صعباً الآن. قد يكون المستوى {level} أسهل عليك.",
   "packNotNativeReviewed": "لم يراجع ناطق أصلي هذا المحتوى بعد.",
+  "exerciseYours": "إجابتك",
+  "exerciseOriginal": "الجملة كما هي مكتوبة",
+  "exerciseOrderMayAlsoBeRight": "هذا هو ترتيب الجملة الأصلي. قد يكون ترتيبك صحيحاً أيضاً في لغات حرة الترتيب، لذلك لا يُحسب هذا خطأً.",
+  "exerciseSelfCheck": "قارن بين الاثنتين واحكم بنفسك. قد تكون صياغة مختلفة صحيحة أيضاً، لذلك لا يُحسب هذا خطأً.",
+  "exerciseIWasWrong": "أخطأت فعلاً",
+  "exerciseOrderGivenFirst": "الكلمة الأولى معطاة",
+  "learnDialectOnlyDifferences": "تُعرض فقط الجمل التي فيها فرق واضح يستحق التعلم. أما البقية فمكتوبة بالطريقة نفسها في الاثنين، أو تختلف في الصياغة وحدها.",
+  "learnDialectNoFamily": "لا يوجد لهذه اللغة صنف آخر في التطبيق بعد، فلا شيء تُقارن به.",
   "learnStoryWords": "كلمات هذه الحلقة",
   "learnStoryNext": "الحلقة التالية"
 }

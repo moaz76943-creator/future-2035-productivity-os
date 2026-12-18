@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "Rövid válogatás abból, amit éppen tanulsz. Minden nap változik, és pár percet vesz igénybe.",
   "learnChallengeDone": "A mai kihívás kész. Szép munka!",
   "learnDialectPickTwo": "Válassz ki két összehasonlítandó változatot",
-  "learnDialectSameInBoth": "Mindkettőben ugyanaz",
   "learnPathToday": "A mai terv",
   "learnPathMinutesPerDay": "{count, plural, =1{Napi 1 perc} other{Napi {count} perc}}",
   "learnStoryEpisode": "{n}. rész",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Ennek a szintnek a nagy részét már jól tudod. Próbáld ki a {level} szintet, amikor készen állsz.",
   "learnPathConsiderLevel": "Ez a szint most talán túl nehéz. A {level} szint könnyebbnek tűnhet.",
   "packNotNativeReviewed": "Anyanyelvi beszélő még nem nézte át ezt a tartalmat.",
+  "exerciseYours": "A válaszod",
+  "exerciseOriginal": "A mondat, ahogy le van írva",
+  "exerciseOrderMayAlsoBeRight": "Ez a mondat eredeti szórendje. A szabad szórendű nyelvekben a tiéd is helyes lehet, ezért ez nem számít hibának.",
+  "exerciseSelfCheck": "Hasonlítsd össze a kettőt, és döntsd el magad. Egy másik megfogalmazás is helyes lehet, ezért ez nem számít hibának.",
+  "exerciseIWasWrong": "Tényleg elrontottam",
+  "exerciseOrderGivenFirst": "Megadott első szó",
+  "learnDialectOnlyDifferences": "Csak azok a mondatok szerepelnek, amelyekben világos, megtanulásra érdemes különbség van. A többit mindkettőben ugyanúgy írják, vagy csak a megfogalmazásban tér el.",
+  "learnDialectNoFamily": "Ennek a nyelvnek még nincs másik változata az alkalmazásban, így nincs mivel összehasonlítani.",
   "learnStoryWords": "Szavak ebből a részből",
   "learnStoryNext": "Következő rész"
 }

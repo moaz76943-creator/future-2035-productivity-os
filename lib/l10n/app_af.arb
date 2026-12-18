@@ -1609,7 +1609,6 @@
   "learnChallengeIntro": "'n Kort mengsel van wat jy besig is om te leer. Dit verander elke dag en neem 'n paar minute.",
   "learnChallengeDone": "Vandag se uitdaging is klaar. Goed gedoen!",
   "learnDialectPickTwo": "Kies twee variëteite om te vergelyk",
-  "learnDialectSameInBoth": "Dieselfde in albei",
   "learnPathToday": "Plan vir vandag",
   "learnPathMinutesPerDay": "{count, plural, =1{1 minuut per dag} other{{count} minute per dag}}",
   "learnStoryEpisode": "Deel {n}",
@@ -1617,6 +1616,14 @@
   "learnPathReadyForLevel": "Jy het die meeste van hierdie vlak goed gedek. Probeer vlak {level} wanneer jy gereed voel.",
   "learnPathConsiderLevel": "Hierdie vlak is dalk nou te moeilik. Vlak {level} kan makliker voel.",
   "packNotNativeReviewed": "'n Moedertaalspreker het hierdie inhoud nog nie nagegaan nie.",
+  "exerciseYours": "Jou antwoord",
+  "exerciseOriginal": "Die sin soos dit geskryf is",
+  "exerciseOrderMayAlsoBeRight": "Dit is die sin se oorspronklike volgorde. Jou volgorde kan in tale met vrye woordorde ook reg wees, dus tel dit nie as 'n fout nie.",
+  "exerciseSelfCheck": "Vergelyk die twee en besluit self. 'n Ander bewoording kan ook reg wees, dus tel dit nie as 'n fout nie.",
+  "exerciseIWasWrong": "Ek het dit regtig verkeerd",
+  "exerciseOrderGivenFirst": "Gegewe eerste woord",
+  "learnDialectOnlyDifferences": "Net sinne met 'n duidelike verskil wat die moeite werd is om te leer, word gelys. Die res word in albei dieselfde geskryf, of verskil net in bewoording.",
+  "learnDialectNoFamily": "Hierdie taal het nog geen ander variëteit in die toepassing nie, dus is daar niks om dit mee te vergelyk nie.",
   "learnStoryWords": "Woorde uit hierdie deel",
   "learnStoryNext": "Volgende deel"
 }
