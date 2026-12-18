@@ -76,6 +76,12 @@ jobs:
         if: matrix.shard == 0
         run: |
           python3 tool/check_l10n.py
+          # Every registered language must carry its own entry in
+          # packs/language_rules.json. This test existed and was failing
+          # unnoticed when the ten languages added on 2026-12-18 got no
+          # entry, because no workflow ran it and levels.py silently
+          # falls back to the base code (pa_Arab was handed Gurmukhi).
+          python3 tool/ai/packs/test_rules_caps.py
           python3 tool/third_party_licenses.py --check
           python3 tool/check_file_size.py
           python3 tool/check_data_safety.py
