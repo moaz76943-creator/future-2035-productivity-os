@@ -68,5 +68,8 @@
   "batterySamsung": "Sur Samsung, ouvrez Batterie › Limites d’utilisation en arrière-plan. Retirez l’app des listes d’apps en veille et en veille prolongée.",
   "batteryHuawei": "Sur Huawei ou Honor, ouvrez Lancement des apps, sélectionnez cette app et choisissez la gestion manuelle. Autorisez le lancement automatique, le lancement secondaire et l’exécution en arrière-plan.",
   "batteryVivo": "Sur Vivo ou iQOO, autorisez l’app dans Batterie › Consommation en arrière-plan. Dans les autorisations, activez le démarrage automatique.",
-  "focusFlowBreakOffer": "Vous avez trouvé votre rythme. Une pause de {m} min?"
+  "focusFlowBreakOffer": "Vous avez trouvé votre rythme. Une pause de {m} min?",
+  "packRemoveDownload": "Supprimer le téléchargement",
+  "learnNoVoice": "Cet appareil n'a pas de voix pour {language}, il n'y a donc rien à lire. Vous pouvez ajouter des voix dans les paramètres de l'appareil.",
+  "learnChallengeDone": "Le défi d'aujourd'hui est terminé. Beau travail !"
 }
