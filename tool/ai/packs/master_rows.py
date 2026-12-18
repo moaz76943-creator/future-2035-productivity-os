@@ -34,12 +34,20 @@ def norm_lang(code: str) -> str:
 
 
 def pack_code(tag: str) -> str:
+    """The pack a language tag belongs to, by declared spelling.
+
+    This used to truncate at the hyphen outside the two Chinese cases,
+    which put pa-arab (the code load_world_languages itself builds for
+    pa_Arab) into the Gurmukhi pa pack and then rejected every
+    Shahmukhi word as an unexpected script, and folded fr-CA, pt-PT
+    and the Englishes into their bases.  A registered language now
+    keeps its own pack, an undeclared variant of a known language
+    raises in levels.resolve_code, and only a wholly unknown code
+    from the historical CSVs keeps the old base-code behaviour.
+    """
     n = norm_lang(tag)
-    if n == "zh-TW":
-        return "zh_Hant"
-    if n == "zh-CN":
-        return "zh"
-    return n.split("-")[0]
+    resolved = levels.resolve_code(n)
+    return resolved if resolved else n.split("-")[0]
 
 
 def load_world_languages(repo_root: str):

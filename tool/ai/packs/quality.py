@@ -76,7 +76,9 @@ import rules  # noqa: E402
 
 _INVISIBLE = re.compile('[​‍‎‏‪-‮⁠﻿­]')
 _CONTROL = re.compile(r'[\x00-\x08\x0b-\x1f\x7f]')
-_PERSIAN_LANGS = {'fa', 'ur'}
+# Shahmukhi writes ی ک like Persian and Urdu do; leaving pa_Arab out
+# kept Arabic ي ك ى in Punjabi words whenever the code arrived whole.
+_PERSIAN_LANGS = {'fa', 'ur', 'pa_Arab', 'pa-Arab-PK'}
 _ARAB_MAP = {'ي': 'ی', 'ك': 'ک', 'ى': 'ی'}   # ي ك ى -> ی ک ی
 _ZWNJ_SCRIPTS = {'Arab'}
 _EDGE_PUNCT = re.compile(r'^[\s.,;:!?"“”()\[\]/\\-]+|[\s.,;:!?"“”()\[\]/\\-]+$')
@@ -90,7 +92,7 @@ def normalize(text, code, script='Latn'):
     t = _INVISIBLE.sub('', t)
     if script not in _ZWNJ_SCRIPTS:
         t = t.replace('‌', '')
-    if code.split('-')[0] in _PERSIAN_LANGS:
+    if code in _PERSIAN_LANGS or code.split('-')[0] in _PERSIAN_LANGS:
         t = ''.join(_ARAB_MAP.get(ch, ch) for ch in t)
     return re.sub(r'\s+', ' ', t).strip()
 

@@ -1312,14 +1312,15 @@
    "max_items": 4000,
    "native_reviewed": false,
    "rules": [
-    "Punjabi of Pakistan in Shahmukhi, the Arabic-based right-to-left script of the project's pa-Arab-PK corpora: modern orthography with ی ک ہ ھ ے, retroflex ٹ ڈ ڑ, nasalization ں, the aspirates بھ پھ تھ ٹھ چھ جھ دھ ڈھ ڑھ کھ گھ, and minimal diacritics. Gurmukhi pa is the same language in another script and is never mixed in; the pa entry's 'never Shahmukhi' governs pa alone.",
-    "The lexicon is Punjabi, with Pakistani Perso-Arabic replacements documented where the Gurmukhi value is Sanskritic or formal and unused in Pakistan. Urdu morphology is the leak to watch, because the script hides it: the verb tables give جاوے/ہووے/رہوے/آوے and ویکھنا, so جائے گا and دیکھ- are Urdu, while بجائے stays legal. Bare توں is also the ablative postposition (توں پہلاں, سب توں وڈا); banning the spelling forced کولوں into hundreds of time and comparison slots.",
-    "Two genders. The dictionary form is the infinitive in -نا. Past perfective of a transitive verb is ergative, but نے appears for the third person only and the verb agrees with the object; the future keeps گا/گی/گے separate. تسیں is formal singular and plural alike, توں informal."
+    "Punjabi of Pakistan in Shahmukhi, Perso-Arabic and right to left: ی ک ہ ھ ے, retroflex ٹ ڈ ڑ, nasalization ں, aspirates بھ پھ تھ ٹھ چھ جھ دھ ڈھ ڑھ کھ گھ, short vowels usually unwritten, no tone marks. No single orthographic standard exists and the disagreement is live, so never unify it retroactively: ݨ against plain ن for the retroflex nasal splits the project itself, with ݨ in 1,490 word values, 13 times in 5,000 sentences, never in the verbs. Follow your section and say which. Gurmukhi pa is the same language in another script, never mixed in; its 'never Shahmukhi' governs pa alone.",
+    "Pakistani Perso-Arabic replacements stand where the Gurmukhi value is Sanskritic and unused here. Urdu morphology is the leak to watch, since the script hides it: the tables give جاوے/ہووے/رہوے/آوے and ویکھنا, so جائے گا and دیکھ- are Urdu, while بجائے stays legal. Address is تسیں, never Urdu آپ (reflexive اپنے آپ aside). Bare توں is also the ablative postposition (توں پہلاں, سب توں وڈا); banning it forced کولوں into hundreds of slots.",
+    "Two genders, governing adjective, possessive and verb. The dictionary form is the infinitive in -نا (-ݨا where the section uses ݨ). A transitive past is ergative, but نے appears for the third person only and the verb agrees with the object, so one lemma can honestly carry two pasts when only one sense takes an object; an intransitive agrees with its subject. The future keeps گا/گی/گے separate. تسیں is formal singular and plural alike, توں informal."
    ],
    "sources": [
     "lib/l10n/languages.json",
     "ops/df_verbs/profiles/pa-Arab-PK.json",
-    "ops/df_sections/conversations/qa_conversations.py"
+    "ops/df_sections/conversations/qa_conversations.py",
+    "ops/df_addons/full_review/PA_ARAB_RULES.md (orthography counts, external witnesses)"
    ],
    "ability_status": "UNKNOWN: not assessed; D is the conservative default levels.py already applied, not a judgement of the language. Raise it only on measured evidence."
   },
