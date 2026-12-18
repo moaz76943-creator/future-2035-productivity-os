@@ -454,7 +454,7 @@
   "assistantModel": "Eredua",
   "assistantApiKey": "API gakoa",
   "assistantApiKeyStored": "Gailu honetan modu seguruan gordeta",
-  "assistantHttpsOnly": "HTTPS amaiera-puntuak soilik onartzen dira",
+  "assistantHttpsOnly": "Erabili HTTPS helbide bat, gakorik eta pasahitzik gabe",
   "assistantConsentTitle": "Eduki hau zure AA hornitzaileari bidali nahi diozu?",
   "assistantConsentBody": "Hautatutako oharraren testuak gailu hau utziko du eta {host} zerbitzariak prozesatuko du. Ez da beste ezer bidaltzen.",
   "assistantConsentAlways": "Ez galdetu berriro hornitzaile honentzat",
