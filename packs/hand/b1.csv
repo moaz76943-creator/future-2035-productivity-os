@@ -31,7 +31,7 @@ life.cooking_methods,squeeze,يعصر,presse,esprémer,,presse,spiest,stisniti,s
 life.drinks,herbal tea,شاي أعشاب,urtete,infusió,bylinkový čaj,,zāļu tēja,zeliščni čaj,žolelių arbata,,teh herbal
 life.drinks,drinking water,ماء الشرب,drikkevann,aigua potable,pitná voda,drikkevand,dzeramais ūdens,pitna voda,geriamas vanduo,inuming tubig,air minum
 life.drinks,cold water,ماء بارد,kaldt vann,aigua freda,studená voda,koldt vand,auksts ūdens,hladna voda,šaltas vanduo,malamig na tubig,air dingin
-life.drinks,warm water,ماء دافئ,varmt vann,aigua calenta,teplá voda,varmt vand,silts ūdens,topla voda,šiltas vanduo,maligamgam na tubig,air hangat
+life.drinks,warm water,ماء دافئ,varmt vann,aigua tèbia,teplá voda,varmt vand,silts ūdens,topla voda,šiltas vanduo,maligamgam na tubig,air hangat
 life.drinks,fruit juice,عصير فواكه,fruktjuice,suc de fruita,ovocný džús,,augļu sula,sadni sok,vaisių sultys,,jus buah
 life.family_traits,ambitious,طموح,ambisiøs,ambiciós,ambiciózny,ambitiøs,ambiciozs,ambiciozen,ambicingas,ambisyoso,ambisius
 life.family_traits,diplomatic,دبلوماسي,diplomatisk,diplomàtic,diplomatický,diplomatisk,,diplomatski,,,
@@ -75,13 +75,13 @@ life.meat_fish,fried fish,سمك مقلي,stekt fisk,peix fregit,,stegt fisk,cep
 life.meat_fish,chicken wing,جناح دجاج,,ala de pollastre,kuracie krídlo,,vistas spārns,,,pakpak ng manok,sayap ayam
 life.meat_fish,chicken leg,ساق دجاج,kyllinglår,cuixa de pollastre,kuracie stehno,,,piščančje stegno,,hita ng manok,paha ayam
 life.medical,capsule,كبسولة,kapsel,càpsula,kapsula,kapsel,kapsula,kapsula,kapsulė,kapsula,kapsul
-life.medical,syringe,حقنة,,xeringa,striekačka,sprøjte,,,,,suntik
+life.medical,syringe,حقنة,,xeringa,striekačka,sprøjte,,,,,alat suntik
 life.medical,stethoscope,سماعة طبية,stetoskop,estetoscopi,,,,,,,
 life.medical,checkup,فحص دوري,helsesjekk,,,,,,,,
 life.medical,emergency room,غرفة الطوارئ,akuttmottak,urgències,pohotovosť,skadestue,,,,,unit gawat darurat
 life.medical,operating room,غرفة العمليات,operasjonsstue,quiròfan,operačná sála,,operāciju zāle,,,,ruang operasi
 life.medical,face mask,كمامة,ansiktsmaske,mascareta,,,sejas maska,,veido kaukė,,masker wajah
-life.medical,sick leave,إجازة مرضية,sykemelding,baixa mèdica,,,,bolniški dopust,,,cuti sakit
+life.medical,sick leave,إجازة مرضية,sykefravær,baixa mèdica,,,,bolniški dopust,,,cuti sakit
 life.medical,side effect,أثر جانبي,bivirkning,efecte secundari,vedľajší účinok,bivirkning,,stranski učinek,šalutinis poveikis,,efek samping
 life.medical,test result,نتيجة الفحص,testresultat,,výsledok testu,,testa rezultāts,rezultat testa,testo rezultatas,resulta ng pagsusuri,hasil tes
 life.personal_care,lipstick,أحمر شفاه,leppestift,pintallavis,rúž,læbestift,lūpu krāsa,,,lipstick,lipstik
@@ -118,10 +118,10 @@ life.relationships,mother-in-law,حماة,svigermor,sogra,svokra,svigermor,,,,,
 life.relationships,father-in-law,حما,svigerfar,sogre,svokor,svigerfar,,,,,
 life.relationships,sister-in-law,أخت الزوج,svigerinne,cunyada,,svigerinde,,,,,ipar
 life.relationships,firstborn,بكر,førstefødte,primogènit,prvorodený,førstefødte,,prvorojenec,pirmagimis,panganay,anak sulung
-life.relationships,younger brother,أخ أصغر,lillebror,germà petit,mladší brat,lillebror,jaunākais brālis,mlajši brat,jaunesnysis brolis,,adik laki-laki
-life.relationships,younger sister,أخت صغرى,lillesøster,germana petita,mladšia sestra,lillesøster,jaunākā māsa,mlajša sestra,jaunesnioji sesuo,,adik perempuan
-life.relationships,elder brother,أخ أكبر,storebror,germà gran,starší brat,storebror,vecākais brālis,starejši brat,vyresnysis brolis,kuya,kakak laki-laki
-life.relationships,elder sister,أخت كبرى,storesøster,germana gran,staršia sestra,storesøster,vecākā māsa,starejša sestra,vyresnioji sesuo,ate,kakak perempuan
+life.relationships,younger brother,أخ أصغر,lillebror,germà petit,mladší brat,lillebror,jaunāks brālis,mlajši brat,jaunesnysis brolis,,adik laki-laki
+life.relationships,younger sister,أخت صغرى,lillesøster,germana petita,mladšia sestra,lillesøster,jaunāka māsa,mlajša sestra,jaunesnioji sesuo,,adik perempuan
+life.relationships,elder brother,أخ أكبر,storebror,germà gran,starší brat,storebror,vecāks brālis,starejši brat,vyresnysis brolis,kuya,kakak laki-laki
+life.relationships,elder sister,أخت كبرى,storesøster,germana gran,staršia sestra,storesøster,vecāka māsa,starejša sestra,vyresnioji sesuo,ate,kakak perempuan
 life.relationships,offspring,ذرية,avkom,descendència,,afkom,pēcnācējs,,palikuonis,supling,keturunan
 home.tools_repair,workshop,ورشة,verksted,taller,dielňa,værksted,darbnīca,delavnica,dirbtuvė,pagawaan,bengkel
 home.tools_repair,vise,ملزمة,skrustikke,,,,,,,,

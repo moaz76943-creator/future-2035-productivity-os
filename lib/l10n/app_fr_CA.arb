@@ -57,7 +57,7 @@
   "faqPrivacyQ": "Où sont stockées mes données?",
   "faqAssistantQ": "Qu’est-ce que l’assistant?",
   "faqFilesQ": "Puis-je utiliser des fichiers Excel, Word ou PDF?",
-  "examToday": "Examen aujourd’hui. Bonne chance!",
+  "examToday": "Examen aujourd’hui. Vous allez y arriver!",
   "batterySubtitle": "Certains téléphones interrompent les apps en arrière-plan. Vérifiez les réglages de votre téléphone.",
   "batteryStatusOk": "L’économiseur de batterie ne limite pas l’app. Les rappels et les sons devraient se déclencher à l’heure prévue.",
   "batteryStatusLimited": "L’économiseur de batterie peut arrêter l’app en arrière-plan. Les rappels et les sons risquent de se déclencher en retard ou de ne pas se déclencher.",
@@ -68,5 +68,8 @@
   "batterySamsung": "Sur Samsung, ouvrez Batterie › Limites d’utilisation en arrière-plan. Retirez l’app des listes d’apps en veille et en veille prolongée.",
   "batteryHuawei": "Sur Huawei ou Honor, ouvrez Lancement des apps, sélectionnez cette app et choisissez la gestion manuelle. Autorisez le lancement automatique, le lancement secondaire et l’exécution en arrière-plan.",
   "batteryVivo": "Sur Vivo ou iQOO, autorisez l’app dans Batterie › Consommation en arrière-plan. Dans les autorisations, activez le démarrage automatique.",
-  "focusFlowBreakOffer": "Vous avez trouvé votre rythme. Une pause de {m} min?"
+  "focusFlowBreakOffer": "Vous avez trouvé votre rythme. Une pause de {m} min?",
+  "packRemoveDownload": "Supprimer le téléchargement",
+  "learnNoVoice": "Cet appareil n'a pas de voix pour {language}, il n'y a donc rien à lire. Vous pouvez ajouter des voix dans les paramètres de l'appareil.",
+  "learnChallengeDone": "Le défi d'aujourd'hui est terminé. Beau travail !"
 }

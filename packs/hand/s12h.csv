@@ -459,7 +459,7 @@ phrases.thanks,thank you for taking the time,,,,,,,,,,,,asante kwa kutenga muda 
 phrases.thanks,thank you for your understanding,,,,,,,,,,,,asante kwa uelewa wako,takk fyrir skilninginn,eskerrik asko zure ulermenagatik,anlayışınız üçün təşəkkür edirəm
 phrases.thanks,thanks a lot for dinner,,,,,,,,,,,,asante sana kwa chakula cha jioni,kærar þakkir fyrir kvöldmatinn,eskerrik asko afariagatik,şam yeməyinə görə çox sağ ol
 phrases.thanks,thanks for helping me out,,,,,,,,,,,,asante kwa kunisaidia,takk fyrir að hjálpa mér,eskerrik asko laguntzeagatik,mənə kömək etdiyin üçün təşəkkürlər
-phrases.thanks,thanks for the lift,,,,,,,,,,,,asante kwa lifti,takk fyrir farið,eskerrik asko eramateagatik,məni apardığın üçün təşəkkürlər
+phrases.thanks,thanks for the lift,,,,,,,,,,,,asante kwa kunipeleka,takk fyrir farið,eskerrik asko eramateagatik,məni apardığın üçün təşəkkürlər
 phrases.thanks,thanks for waiting,,,,,,,,,,,,asante kwa kusubiri,takk fyrir að bíða,eskerrik asko itxaroteagatik,gözlədiyin üçün təşəkkürlər
 phrases.thanks,thanks for your advice,,,,,,,,,,,,asante kwa ushauri wako,takk fyrir ráðin,eskerrik asko zure aholkuagatik,məsləhətin üçün təşəkkürlər
 phrases.thanks,that is very kind of you,,,,,,,,,,,,huo ni wema mkubwa sana,það er mjög fallegt af þér,oso atsegina da zure aldetik,çox nəzakətlisiniz
@@ -1060,7 +1060,7 @@ world.birds_insects,starling,,,,,,,,,,,,kwezi,,,
 world.birds_insects,thrush,,,,,,,,,,,,kurumbiza,,,
 world.birds_insects,weevil,,straubliukas,smecernieks,rilčkar,kärsakas,gorgullo,kalander,,жижак,даўганосік,bukbok,fukusi,ranabjalla,gurgurio,
 world.birds_insects,wren,,,,stržek,,,,,,,,,,,
-world.buildings_places,barber shop,,kirpykla,frizētava,brivnica,juuksurisalong,barbaría,barbierswinkel,berberhane,берберница,цырульня,,,rakarastofa,bizargindegi,bərbərxana
+world.buildings_places,barber shop,,kirpykla,frizētava,brivnica,juuksurisalong,barbería,barbierswinkel,berberhane,берберница,цырульня,,,rakarastofa,bizargindegi,bərbərxana
 world.buildings_places,beauty salon,,,,,,,,,,салон прыгажосці,salon ng pagpapaganda,saluni ya urembo,,,gözəllik salonu
 world.buildings_places,bus stand,,,,,,,,,,аўтобусны прыпынак,,kituo cha basi,strætóstoppistöð,autobus-geltoki,avtobus dayanacağı
 world.buildings_places,cemetery,,,,,kalmistu,cemiterio,begraafplaas,varrezë,гробишта,могілкі,,,,,
@@ -1084,7 +1084,7 @@ world.buildings_places,zoo,,,,,,,,kopsht zoologjik,золошка градина
 world.city_directions,bus stop,,,,,,,,,,,,kituo cha basi,strætóstoppistöð,autobus-geltoki,avtobus dayanacağı
 world.city_directions,flyover,,,,,,,,,,,,daraja la juu,yfirbrú,zubibide,yolötürücü
 world.city_directions,highway,,,,,,,,,,,,barabara kuu,,autobide,
-world.city_directions,lane,,,,,,,,rrugicë,,,eskinita,,,,
+world.city_directions,lane,,,,,,,,korsi,,,eskinita,,,,
 world.city_directions,main road,,,,,,,,,,,,,,,əsas yol
 world.city_directions,one way,,,,,,,,,,,,njia moja,einstefna,noranzko bakarreko,birtərəfli
 world.city_directions,pedestrian,,,,,,,,,,,,mtembea kwa miguu,gangandi vegfarandi,oinezko,

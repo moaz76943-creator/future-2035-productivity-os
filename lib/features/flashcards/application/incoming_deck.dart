@@ -9,6 +9,8 @@ import '../../../core/design_system/tokens.dart';
 import '../../../core/platform/incoming_file.dart';
 import '../../../l10n/gen/app_localizations.dart';
 import '../../../shared/widgets/dialogs.dart';
+import '../../notifications/data/notification_service.dart' show notificationL10n;
+import '../../settings/application/settings_providers.dart';
 import '../data/flashcards_repository.dart';
 import '../domain/deck_file.dart';
 import 'flashcards_providers.dart';
@@ -31,7 +33,13 @@ final incomingDeckProvider = Provider<void>((ref) {
     String? deckId;
     var added = 0;
     try {
-      final info = parseDeckFile(text);
+      final info = parseDeckFile(
+        text,
+        fallbackName: (context != null && context.mounted
+                ? AppLocalizations.of(context)
+                : notificationL10n(ref.read(settingsProvider)))
+            .untitled,
+      );
       if (info == null) throw const FormatException('not a deck');
       final repo = ref.read(flashcardsRepositoryProvider);
       deckId = await repo.createDeck(

@@ -1,7 +1,7 @@
 branch,en,ar,ro,hu,fi,el,bg,da
 phrases.feel,that makes me happy,هذا يسعدني,Asta mă bucură,Ez boldoggá tesz,Se ilahduttaa minua,Αυτό με ευχαριστεί,Това ме радва,Det gør mig glad
 phrases.feel,I am very surprised,هذا يفاجئني كثيرا,Asta mă surprinde foarte mult,Ez nagyon meglep,Se yllättää minut kovasti,Αυτό με εκπλήσσει πολύ,Това ме изненадва много,Jeg er meget overrasket
-phrases.feel,I feel a bit lonely,أشعر بقليل من الوحدة,Simt puțină singurătate,Kicsit magányosnak érzem magam,Tunnen oloni hieman yksinäiseksi,Νιώθω λίγη μοναξιά,Чувствам леко самота,Jeg føler mig lidt ensom
+phrases.feel,I feel a bit lonely,أشعر بقليل من الوحدة,Simt puțină singurătate,Kicsit magányosnak érzem magam,Tunnen oloni hieman yksinäiseksi,Νιώθω λίγη μοναξιά,Чувствам лека самота,Jeg føler mig lidt ensom
 phrases.feel,I am really looking forward to it,أتطلع إلى ذلك كثيرا,Abia aștept,Nagyon várom,Odotan sitä todella innolla,Το περιμένω με ανυπομονησία,Много очаквам това,Jeg glæder mig virkelig til det
 phrases.feel,I feel calm and relaxed,أشعر بالهدوء والاسترخاء,Simt calm și relaxare,Nyugodt és kiegyensúlyozott vagyok,Tunnen oloni rauhalliseksi ja rentoutuneeksi,Νιώθω ηρεμία και χαλάρωση,Чувствам спокойствие и отпускане,Jeg føler mig rolig og afslappet
 phrases.feel,I am feeling a bit down,أشعر ببعض الحزن,Simt puțină tristețe,Kicsit lehangolt vagyok,Minulla on hieman matala mieli,Νιώθω λίγη στεναχώρια,Чувствам лека тъга,Jeg er lidt nedtrykt
@@ -12,7 +12,7 @@ phrases.friends,you are a great friend,صداقتك رائعة,Prietenia ta este
 phrases.friends,I miss you,اشتقت إليك,Mi-e dor de tine,Hiányzol,Kaipaan sinua,Μου λείπεις,Липсваш ми,Jeg savner dig
 phrases.friends,I had a lot of fun,استمتعت كثيرا,Mi-a făcut mare plăcere,Nagyon jól szórakoztam,Minulla oli todella hauskaa,Πέρασα πολύ καλά,Прекарах много добре,Jeg havde det rigtig sjovt
 phrases.friends,what are your friends like,كيف هم أصدقاؤك,Cum sunt prietenii tăi,Milyenek a barátaid,Millaisia ystäväsi ovat,Πώς είναι οι φίλοι σου,Какви са приятелите ти,Hvordan er dine venner
-phrases.friends,I will introduce you to my friends,سأعرفك على أصدقائي,Îți voi prezenta prietenii mei,Bemutatlak a barátaimnak,Esittelen sinut ystävilleni,Θα σε συστήσω στους φίλους μου,Ще те запозная с приятелите си,Jeg præsenterer dig for mine venner
+phrases.friends,I will introduce you to my friends,سأعرفك على أصدقائي,Te voi prezenta prietenilor mei,Bemutatlak a barátaimnak,Esittelen sinut ystävilleni,Θα σε συστήσω στους φίλους μου,Ще те запозная с приятелите си,Jeg præsenterer dig for mine venner
 phrases.friends,let us stay in touch,لنبق على تواصل,Să păstrăm legătura,Maradjunk kapcsolatban,Pidetään yhteyttä,Ας κρατήσουμε επαφή,Да поддържаме връзка,Lad os holde kontakten
 phrases.friends,thanks for being my friend,شكرا لصداقتك,Mulțumesc pentru prietenia ta,"Köszönöm, hogy a barátom vagy","Kiitos, että olet ystäväni",Ευχαριστώ για τη φιλία σου,Благодаря за приятелството ти,Tak fordi du er min ven
 phrases.friends,I trust you,أثق بك,Am încredere în tine,Bízom benned,Luotan sinuun,Σε εμπιστεύομαι,Имам ти доверие,Jeg stoler på dig
@@ -34,11 +34,11 @@ phrases.time_plans,what time is it now,كم الساعة الآن,Cât este ceas
 phrases.time_plans,I will be there at noon,سأكون هناك عند الظهر,Voi fi acolo la prânz,Délben ott leszek,Olen siellä keskipäivällä,Θα είμαι εκεί το μεσημέρι,Ще бъда там по обяд,Jeg er der ved middagstid
 phrases.time_plans,I am free after lunch,لدي وقت بعد الغداء,Am timp după prânz,Ebéd után ráérek,Minulla on aikaa lounaan jälkeen,Έχω χρόνο μετά το μεσημεριανό,След обяд имам време,Jeg har tid efter frokost
 phrases.time_plans,what are you doing tonight,ماذا ستفعل الليلة,Ce faci diseară,Mit csinálsz ma este,Mitä teet tänä iltana,Τι κάνεις απόψε,Какво правиш тази вечер,Hvad skal du i aften
-phrases.time_plans,see you at the usual time,نلتقي في الوقت المعتاد,Ne vedem la ora obișnuită,A szokott időben találkozunk,Nähdään tavalliseen aikaan,Τα λέμε στην συνηθισμένη ώρα,Ще се видим в обичайния час,Vi ses på det sædvanlige tidspunkt
+phrases.time_plans,see you at the usual time,نلتقي في الوقت المعتاد,Ne vedem la ora obișnuită,A szokott időben találkozunk,Nähdään tavalliseen aikaan,Τα λέμε στη συνηθισμένη ώρα,Ще се видим в обичайния час,Vi ses på det sædvanlige tidspunkt
 phrases.time_plans,I am free tomorrow morning,لدي وقت صباح الغد,Mâine dimineață am timp,Holnap reggel ráérek,Huomenaamuna minulla on aikaa,Αύριο το πρωί έχω χρόνο,Утре сутрин имам време,Jeg har tid i morgen tidlig
 phrases.time_plans,let us meet next week,لنلتقي الأسبوع القادم,Să ne vedem săptămâna viitoare,Találkozzunk jövő héten,Tavataan ensi viikolla,Ας συναντηθούμε την επόμενη εβδομάδα,Да се срещнем следващата седмица,Lad os mødes næste uge
 phrases.time_plans,I will arrive a little early,سأصل مبكرا قليلا,Voi ajunge puțin mai devreme,Kicsit korábban érkezem,Tulen hieman aikaisemmin,Θα φτάσω λίγο νωρίτερα,Ще пристигна малко по-рано,Jeg kommer lidt tidligere
-phrases.weather,it is very windy,الرياح قوية جدا,Bate un vânt puternic,Nagyon szeles van,On hyvin tuulista,Φυσάει πολύ,Много е ветровито,Det blæser meget
+phrases.weather,it is very windy,الرياح قوية جدا,Bate un vânt puternic,Nagyon szeles az idő,On hyvin tuulista,Φυσάει πολύ,Много е ветровито,Det blæser meget
 phrases.weather,it might snow tomorrow,قد تثلج غدا,Mâine ar putea ninge,Holnap havazhat,Huomenna voi sataa lunta,Αύριο ίσως χιονίσει,Утре може да завали сняг,Det kan sne i morgen
 phrases.weather,bring an umbrella,أحضر مظلة,Ia o umbrelă,Vigyél esernyőt,Ota sateenvarjo mukaan,Πάρε μια ομπρέλα,Вземи чадър,Tag en paraply med
 phrases.weather,it is warm and humid,الجو دافئ ورطب,E cald și umed,Meleg és párás az idő,On lämmin ja kostea,Κάνει ζέστη και υγρασία,Топло и влажно е,Det er varmt og fugtigt
@@ -78,4 +78,4 @@ phrases.sorry,it was my fault,كان ذلك خطأي,A fost greșeala mea,Az én
 phrases.formal,thank you for your prompt reply,شكرا على ردك السريع,Vă mulțumesc pentru răspunsul rapid,Köszönöm a gyors választ,Kiitos nopeasta vastauksestasi,Ευχαριστώ για την άμεση απάντηση,Благодаря за бързия отговор,Tak for dit hurtige svar
 phrases.formal,I am writing to inquire about this,أكتب للاستفسار عن هذا,Scriu pentru a mă informa despre asta,"Azért írok, hogy erről érdeklődjek",Kirjoitan tiedustellakseni tästä,Γράφω για να ρωτήσω σχετικά με αυτό,"Пиша, за да попитам за това",Jeg skriver for at spørge om dette
 phrases.formal,please find the attached document,تجد المستند المرفق,Găsiți atașat documentul,Mellékelten találja a dokumentumot,Liitteenä on asiakirja,Επισυνάπτεται το έγγραφο,В прикачения файл е документът,Dokumentet er vedhæftet
-phrases.formal,I am available at your convenience,يمكنني التواصل في الوقت المناسب لك,Mă puteți contacta când vă convine,Bármikor rendelkezésére állok,Olen tavoitettavissa sopivana ajankohtana,Είμαι στη διάθεσή σας όποτε βολεύει,"На разположение съм, когато ви е удобно","Jeg er tilgængelig, når det passer dig"
+phrases.formal,I am available at your convenience,أنا متاح في الوقت الذي يناسبك,Mă puteți contacta când vă convine,Bármikor rendelkezésére állok,Olen tavoitettavissa sopivana ajankohtana,Είμαι στη διάθεσή σας όποτε βολεύει,"На разположение съм, когато ви е удобно","Jeg er tilgængelig, når det passer dig"

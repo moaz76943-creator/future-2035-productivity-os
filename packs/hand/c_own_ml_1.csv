@@ -79,7 +79,7 @@ life.body_health,diabetes,سكري,പ്രമേഹം
 life.body_health,diet,نظام غذائي,ഭക്ഷണക്രമം
 life.body_health,fracture,كسر,ഒടിവ്
 life.body_health,gland,غدة,ഗ്രന്ഥി
-life.body_health,hiccup,حازوقة,വിള്ളൽ
+life.body_health,hiccup,حازوقة,എക്കിൾ
 life.body_health,hormone,هرمون,ഹോർമോൺ
 life.body_health,infection,عدوى,അണുബാധ
 life.body_health,inflammation,التهاب,വീക്കം
@@ -222,14 +222,14 @@ common.ideas,strategy,استراتيجية,
 common.ideas,stress,ضغط نفسي,സമ്മർദ്ദം
 common.ideas,suggestion,اقتراح,
 common.ideas,support,دعم,പിന്തുണ
-common.ideas,target,هدف,ലക്ഷ്യസ്ഥാനം
+common.ideas,target,هدف,ലക്ഷ്യം
 common.ideas,tendency,ميل,
 common.objects,banner,راية,ബാനർ
 common.objects,bead,خرزة,മുത്ത്
 common.objects,flask,قارورة,കുപ്പി
 home.house_rooms,ink,حبر,മഷി
 home.house_rooms,knot,عقدة,കെട്ട്
-home.house_rooms,pebble,حصاة,ചരൽ
+home.house_rooms,pebble,حصاة,ഉരുളൻകല്ല്
 home.house_rooms,funnel,قمع,ഫണൽ
 home.house_rooms,whistle,صفارة,വിസിൽ
 home.house_rooms,veranda,شرفة مظللة,വരാന്ത
@@ -240,7 +240,7 @@ home.tools_repair,spindle,مغزل,തക്ലി
 home.tools_repair,thimble,كشتبان,വിരൽക്കൂട്
 home.tools_repair,vise,ملزمة,ഇറുക്കി
 life.body_health,bleed,نزف,രക്തസ്രാവം
-life.body_health,blush,احمر خجلا,ലജ്ജ
+life.body_health,blush,احمر خجلا,മുഖം തുടുക്കൽ
 life.body_health,snore,شخر,കൂർക്കംവലി
 life.body_health,scalp,فروة الرأس,ശിരോചർമ്മം
 life.clothing,velvet,مخمل,വെൽവെറ്റ്

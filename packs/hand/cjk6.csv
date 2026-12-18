@@ -1,7 +1,7 @@
 branch,en,ar,ja,ko,zh,zh_Hant
 common.objects,ash,,灰,재,灰,灰
 common.objects,axe,,斧,도끼,斧头,斧頭
-common.objects,banner,,旗,깃발,横幅,橫幅
+common.objects,banner,,横断幕,현수막,横幅,橫幅
 common.objects,barrel,,樽,통,木桶,木桶
 common.objects,beacon,,,봉화,,
 common.objects,bead,,ビーズ,,珠子,珠子
@@ -36,7 +36,7 @@ common.objects,wand,,杖,지팡이,魔杖,魔杖
 common.objects,wreath,,花輪,화환,花环,花環
 common.qualities,alive,,生きている,살아 있는,活着的,活著的
 common.qualities,awake,,目が覚めた,깨어 있는,醒着的,醒著的
-common.qualities,bare,,裸の,벌거벗은,光秃秃的,光禿禿的
+common.qualities,bare,,裸の,벌거벗은,裸露的,裸露的
 common.qualities,chilly,,肌寒い,쌀쌀한,凉飕飕的,涼颼颼的
 common.qualities,crisp,,パリパリの,바삭한,酥脆的,酥脆的
 common.qualities,cruel,,残酷な,잔인한,残酷的,殘酷的
@@ -56,7 +56,7 @@ common.qualities,ordinary,,,,普通的,普通的
 common.qualities,pure,,純粋な,순수한,纯净的,純淨的
 common.qualities,rotten,,腐った,썩은,腐烂的,腐爛的
 common.qualities,rusty,,さびた,녹슨,生锈的,生鏽的
-common.qualities,scarce,,乏しい,부족한,稀少的,稀少的
+common.qualities,scarce,,乏しい,희귀한,稀少的,稀少的
 common.qualities,silky,,絹のような,비단 같은,丝滑的,絲滑的
 common.qualities,sleepy,,眠い,졸린,困倦的,睏倦的
 common.qualities,tangled,,もつれた,엉킨,纠缠的,糾纏的
@@ -67,7 +67,7 @@ home.house_rooms,acorn,,どんぐり,도토리,橡子,橡子
 home.house_rooms,antenna,,アンテナ,안테나,天线,天線
 home.house_rooms,basin,,洗面器,대야,脸盆,臉盆
 home.house_rooms,bookmark,,しおり,책갈피,书签,書籤
-home.house_rooms,buckle,,バックル,버클,扣子,扣環
+home.house_rooms,buckle,,バックル,버클,搭扣,扣環
 home.house_rooms,cabin,,小屋,오두막,小屋,小屋
 home.house_rooms,canvas,,キャンバス,캔버스,帆布,帆布
 home.house_rooms,cellar,,,지하 저장실,地窖,地窖
@@ -75,9 +75,9 @@ home.house_rooms,cork,,コルク,코르크,软木塞,軟木塞
 home.house_rooms,diary,,日記帳,일기장,日记本,日記本
 home.house_rooms,funnel,,じょうご,깔때기,漏斗,漏斗
 home.house_rooms,furnace,,炉,용광로,熔炉,熔爐
-home.house_rooms,gutter,,雨どい,배수관,排水沟,排水溝
+home.house_rooms,gutter,,雨どい,빗물받이,排水沟,排水溝
 home.house_rooms,hammock,,ハンモック,해먹,吊床,吊床
-home.house_rooms,hook,,フック,고리,钩子,鉤子
+home.house_rooms,hook,,フック,갈고리,钩子,鉤子
 home.house_rooms,hut,,,오막살이,茅屋,茅屋
 home.house_rooms,ink,,インク,잉크,墨水,墨水
 home.house_rooms,knot,,結び目,매듭,结,結
@@ -108,7 +108,7 @@ study.verbs_motion,glide,,滑空する,활공하다,滑翔,滑翔
 study.verbs_motion,jog,,ジョギングする,조깅하다,,
 study.verbs_motion,leap,,,뛰어오르다,跳跃,跳躍
 study.verbs_motion,lurk,,潜む,숨어 있다,潜伏,潛伏
-study.verbs_motion,plunge,,突っ込む,뛰어들다,猛冲,猛衝
+study.verbs_motion,plunge,,突っ込む,뛰어들다,纵身跳入,縱身跳入
 study.verbs_motion,shrug,,肩をすくめる,어깨를 으쓱하다,耸肩,聳肩
 study.verbs_motion,shudder,,身震いする,몸서리치다,战栗,顫慄
 study.verbs_motion,skate,,スケートをする,스케이트를 타다,滑冰,滑冰
@@ -122,7 +122,7 @@ study.verbs_motion,stumble,,つまずく,비틀거리다,绊倒,絆倒
 study.verbs_motion,sway,,揺れる,흔들리다,摇摆,搖擺
 study.verbs_motion,tilt,,傾ける,기울이다,倾斜,傾斜
 study.verbs_motion,trudge,,とぼとぼ歩く,터벅터벅 걷다,跋涉,跋涉
-study.verbs_motion,wrestle,,格闘する,레슬링하다,,
+study.verbs_motion,wrestle,,レスリングする,레슬링하다,,
 world.geography,algae,,藻,조류,藻类,藻類
 world.geography,archipelago,,群島,군도,群岛,群島
 world.geography,brook,,,시냇물,,
@@ -225,7 +225,7 @@ world.sea_life,trout,,マス,송어,鳟鱼,
 world.sea_life,tuna fish,,マグロ,,,鮪魚
 world.vehicles,accelerator,,アクセル,가속 페달,油门,油門
 world.vehicles,baggage,,,수하물,,
-world.vehicles,caravan,,キャラバン,대상,商队,商隊
+world.vehicles,caravan,,キャラバン,캐러밴,房车,露營車
 world.vehicles,carriage,,馬車,마차,马车,馬車
 world.vehicles,clutch,,クラッチ,클러치,离合器,離合器
 world.vehicles,dashboard,,ダッシュボード,계기판,仪表盘,儀表板
@@ -242,5 +242,5 @@ world.vehicles,sailboat,,帆船,범선,帆船,帆船
 world.vehicles,sled,,そり,썰매,雪橇,雪橇
 world.vehicles,submarine,,潜水艦,잠수함,潜水艇,潛水艇
 world.vehicles,voyage,,航海,항해,航行,航行
-world.vehicles,wagon,,荷馬車,짐마차,货车,貨車
+world.vehicles,wagon,,荷馬車,짐마차,四轮马车,四輪馬車
 world.vehicles,yacht,,ヨット,요트,游艇,遊艇

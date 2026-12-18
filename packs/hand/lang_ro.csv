@@ -4,21 +4,21 @@ home.furniture,table,masă
 home.furniture,sofa,canapea
 home.furniture,bed,pat
 home.furniture,wardrobe,dulap de haine
-home.furniture,bookshelf,bibliotecă
+home.furniture,bookshelf,raft de cărți
 home.furniture,desk,birou
 home.furniture,drawer,sertar
 home.furniture,stool,taburet
 home.furniture,armchair,fotoliu
-home.furniture,cabinet,vitrină
+home.furniture,cabinet,dulăpior
 home.furniture,shelf,raft
 home.furniture,dining table,masă de sufragerie
 home.furniture,coffee table,măsuță de cafea
 home.furniture,mirror,oglindă
 home.furniture,carpet,covor
 home.furniture,curtain,perdea
-home.furniture,cushion,pernă decorativă
+home.furniture,cushion,pernuță
 home.furniture,bench,bancă
-home.furniture,cupboard,bufet
+home.furniture,cupboard,dulap
 home.furniture,crib,pătuț
 home.furniture,hanger,umeraș
 home.furniture,shoe rack,suport pentru pantofi
@@ -31,7 +31,7 @@ home.house_rooms,toilet,toaletă
 home.house_rooms,hall,hol
 home.house_rooms,balcony,balcon
 home.house_rooms,garage,garaj
-home.house_rooms,attic,mansardă
+home.house_rooms,attic,pod
 home.house_rooms,basement,subsol
 home.house_rooms,roof,acoperiș
 home.house_rooms,corridor,coridor
@@ -49,7 +49,7 @@ home.house_rooms,wall,perete
 home.house_rooms,window sill,pervaz
 home.tools_repair,hammer,ciocan
 home.tools_repair,screwdriver,șurubelniță
-home.tools_repair,wrench,cheie fixă
+home.tools_repair,wrench,cheie
 home.tools_repair,pliers,clește
 home.tools_repair,saw,fierăstrău
 home.tools_repair,drill,bormașină
@@ -66,7 +66,7 @@ home.tools_repair,sandpaper,hârtie abrazivă
 home.tools_repair,spirit level,nivelă
 home.tools_repair,flashlight,lanternă
 home.tools_repair,extension cord,prelungitor
-home.tools_repair,spanner,cheie franceză
+home.tools_repair,spanner,cheie fixă
 home.tools_repair,chisel,daltă
 home.tools_repair,shovel,lopată
 home.tools_repair,rope,frânghie
@@ -101,11 +101,11 @@ home.bedding_laundry,bed sheet,cearșaf
 home.bedding_laundry,mattress,saltea
 home.bedding_laundry,quilt,plapumă
 home.bedding_laundry,pillowcase,față de pernă
-home.bedding_laundry,duvet,husă de plapumă
+home.bedding_laundry,duvet,pilotă
 home.bedding_laundry,detergent,detergent
 home.bedding_laundry,washing machine,mașină de spălat
 home.bedding_laundry,clothesline,sfoară de rufe
-home.bedding_laundry,clothes peg,clamă de rufe
+home.bedding_laundry,clothes peg,cârlig de rufe
 home.bedding_laundry,iron,fier de călcat
 home.bedding_laundry,ironing board,masă de călcat
 home.bedding_laundry,laundry basket,coș de rufe
@@ -133,7 +133,7 @@ home.cooking_tools,tongs,clește de bucătărie
 home.cooking_tools,peeler,curățător de legume
 home.cooking_tools,baking tray,tavă de copt
 home.cooking_tools,lid,capac
-home.cooking_tools,mortar and pestle,mojar
+home.cooking_tools,mortar and pestle,mojar și pistil
 home.cooking_tools,oven mitt,mănușă de bucătărie
 home.cooking_tools,blender,blender
 home.cooking_tools,strainer,sită
@@ -148,8 +148,8 @@ home.doors_windows,hinge,balama
 home.doors_windows,gate,poartă
 home.doors_windows,glass,geam
 home.doors_windows,curtain rod,galerie de perdele
-home.doors_windows,shutter,obloane
-home.doors_windows,doorway,prag
+home.doors_windows,shutter,oblon
+home.doors_windows,doorway,gol de ușă
 home.doors_windows,frame,toc
 home.doors_windows,screen door,ușă cu plasă
 home.doors_windows,blinds,jaluzele
@@ -161,13 +161,13 @@ home.decor_light,light bulb,bec
 home.decor_light,chandelier,candelabru
 home.decor_light,candle,lumânare
 home.decor_light,vase,vază
-home.decor_light,picture frame,ramă foto
+home.decor_light,picture frame,ramă
 home.decor_light,painting,tablou
 home.decor_light,wallpaper,tapet
-home.decor_light,clock,ceas de perete
-home.decor_light,rug,covoraș
+home.decor_light,clock,ceas
+home.decor_light,rug,covor
 home.decor_light,flower pot,ghiveci
-home.decor_light,night light,veioză
+home.decor_light,night light,lumină de veghe
 home.decor_light,lantern,felinar
 home.decor_light,shade,abajur
 home.decor_light,ornament,ornament
@@ -205,11 +205,11 @@ life.dairy_bakery,butter,unt
 life.dairy_bakery,cheese,brânză
 life.dairy_bakery,yogurt,iaurt
 life.dairy_bakery,cream,smântână
-life.dairy_bakery,cake,tort
+life.dairy_bakery,cake,prăjitură
 life.dairy_bakery,biscuit,biscuit
 life.dairy_bakery,toast,pâine prăjită
 life.dairy_bakery,bun,chiflă
-life.dairy_bakery,croissant,corn
+life.dairy_bakery,croissant,croasant
 life.dairy_bakery,flour,făină
 life.dairy_bakery,dough,aluat
 life.dairy_bakery,bakery,brutărie
@@ -218,7 +218,7 @@ life.dairy_bakery,muffin,brioșă
 life.dairy_bakery,baguette,baghetă
 life.dairy_bakery,flatbread,lipie
 life.dairy_bakery,fresh cheese,brânză proaspătă
-life.dairy_bakery,ghee,unt topit
+life.dairy_bakery,ghee,unt clarificat
 life.dairy_bakery,cream cheese,cremă de brânză
 life.dairy_bakery,sliced bread,pâine feliată
 life.dairy_bakery,whole wheat bread,pâine integrală
@@ -229,7 +229,7 @@ life.meat_fish,beef,carne de vită
 life.meat_fish,lamb,carne de miel
 life.meat_fish,mutton,carne de oaie
 life.meat_fish,fish,pește
-life.meat_fish,shrimp,creveți
+life.meat_fish,shrimp,crevete
 life.meat_fish,tuna,ton
 life.meat_fish,salmon,somon
 life.meat_fish,minced meat,carne tocată
@@ -242,7 +242,7 @@ life.meat_fish,liver,ficat
 life.meat_fish,turkey,curcan
 life.meat_fish,sardine,sardină
 life.meat_fish,crab,crab
-life.meat_fish,fish fillet,file de pește
+life.meat_fish,fish fillet,fileu de pește
 life.meat_fish,bone broth,supă de oase
 life.meat_fish,halal meat,carne halal
 life.meat_fish,fresh fish,pește proaspăt
@@ -271,14 +271,14 @@ life.sweets_snacks,granola,granola
 life.sweets_snacks,pancake,clătită
 life.sweets_snacks,snack,gustare
 life.sweets_snacks,sugar,zahăr
-life.sweets_snacks,sweetness,gust dulce
+life.sweets_snacks,sweetness,dulceață
 life.sweets_snacks,dessert,desert
 life.cooking_methods,boil,fierb
 life.cooking_methods,fry,prăjesc
 life.cooking_methods,bake,coc
 life.cooking_methods,grill,fac la grătar
 life.cooking_methods,steam,gătesc la abur
-life.cooking_methods,roast,rumenesc
+life.cooking_methods,roast,coc la cuptor
 life.cooking_methods,stir,amestec
 life.cooking_methods,chop,tai mărunt
 life.cooking_methods,slice,tai felii
@@ -293,7 +293,7 @@ life.cooking_methods,heat,încălzesc
 life.cooking_methods,cool down,răcesc
 life.cooking_methods,taste,gust
 life.cooking_methods,serve,servesc
-life.cooking_methods,stew,fac tocăniță
+life.cooking_methods,stew,înăbușesc
 life.cooking_methods,sprinkle,presar
 life.cooking_methods,cut into cubes,tai cuburi
 life.cooking_methods,cooked,gătit
@@ -332,21 +332,21 @@ life.personal_care,razor,aparat de ras
 life.personal_care,perfume,parfum
 life.personal_care,lotion,loțiune
 life.personal_care,sunscreen,cremă de soare
-life.personal_care,nail clipper,tăietor de unghii
+life.personal_care,nail clipper,unghieră
 life.personal_care,tissue,șervețel de hârtie
 life.personal_care,deodorant,deodorant
 life.personal_care,hair oil,ulei de păr
 life.personal_care,cotton,vată
 life.personal_care,mouthwash,apă de gură
 life.personal_care,miswak,
-life.personal_care,face wash,gel de curățare
-life.personal_care,hand wash,săpun lichid
+life.personal_care,face wash,gel de curățare facială
+life.personal_care,hand wash,săpun lichid pentru mâini
 life.personal_care,bath,îmbăiere
 life.personal_care,haircut,tuns
 life.personal_care,beard,barbă
 life.personal_care,clean hands,mâini curate
 life.personal_care,hygiene,igienă
-life.personal_care,mirror,oglinjoară
+life.personal_care,mirror,oglindă
 life.medical,medicine,medicament
 life.medical,tablet,pastilă
 life.medical,syrup,sirop
@@ -364,7 +364,7 @@ life.medical,wound,rană
 life.medical,first aid,prim ajutor
 life.medical,ambulance,ambulanță
 life.medical,pharmacy,farmacie
-life.medical,nurse,asistentă
+life.medical,nurse,asistentă medicală
 life.medical,dentist,dentist
 life.medical,patient,pacient
 life.medical,prescription,rețetă
@@ -426,7 +426,7 @@ life.shopping,supermarket,supermarket
 life.shopping,price,preț
 life.shopping,discount,reducere
 life.shopping,cash,numerar
-life.shopping,receipt,bon fiscal
+life.shopping,receipt,bon
 life.shopping,basket,coș
 life.shopping,shopping cart,cărucior de cumpărături
 life.shopping,cashier,casier
@@ -440,7 +440,7 @@ life.shopping,expensive,scump
 life.shopping,cheap,ieftin
 life.shopping,size,mărime
 life.shopping,fit,se potrivește
-life.shopping,bag,geantă
+life.shopping,bag,sac
 life.shopping,shopping list,listă de cumpărături
 life.shopping,open,deschis
 life.shopping,closed,închis
@@ -455,7 +455,7 @@ life.hobbies,hiking,drumeții
 life.hobbies,cycling,ciclism
 life.hobbies,swimming,înot
 life.hobbies,chess,șah
-life.hobbies,puzzle,rebus
+life.hobbies,puzzle,puzzle
 life.hobbies,collecting,colecționare
 life.hobbies,knitting,tricotat
 life.hobbies,sewing,cusut
@@ -478,14 +478,14 @@ life.kids_play,swing,leagăn
 life.kids_play,playground,loc de joacă
 life.kids_play,kite,zmeu
 life.kids_play,balloon,balon
-life.kids_play,crayon,creioane colorate
+life.kids_play,crayon,creion colorat
 life.kids_play,coloring book,carte de colorat
 life.kids_play,story,poveste
 life.kids_play,hide and seek,de-a v-ați ascunselea
 life.kids_play,jump rope,coardă de sărit
-life.kids_play,marbles,biluțe de sticlă
+life.kids_play,marbles,biluțe
 life.kids_play,toy car,mașinuță
-life.kids_play,sandbox,groapă cu nisip
+life.kids_play,sandbox,ladă cu nisip
 life.kids_play,bicycle,bicicletă
 life.kids_play,play,mă joc
 life.kids_play,laugh,râd
@@ -512,7 +512,7 @@ life.appearance,scarf,eșarfă
 life.appearance,clean clothes,haine curate
 life.appearance,pale,palid
 life.appearance,tanned,bronzat
-life.appearance,wrinkle,zbârcitură
+life.appearance,wrinkle,rid
 life.appearance,face,față
 life.appearance,height,înălțime
 life.appearance,weight,greutate
@@ -524,7 +524,7 @@ life.senses,touch,pipăit
 life.senses,see,văd
 life.senses,hear,aud
 life.senses,feel,simt
-life.senses,loud noise,zgomot puternic
+life.senses,loud noise,zgomot tare
 life.senses,silence,liniște
 life.senses,sweet taste,gust dulce
 life.senses,bitter,amar
@@ -536,7 +536,7 @@ life.senses,smooth,neted
 life.senses,hot,fierbinte
 life.senses,cold,rece
 life.senses,fragrant,parfumat
-life.senses,bright light,lumină puternică
+life.senses,bright light,lumină strălucitoare
 life.senses,sound,sunet
 life.senses,color,culoare
 life.senses,blurry,neclar
@@ -602,7 +602,7 @@ study.science_lab,electricity,electricitate
 study.science_lab,circuit,circuit electric
 study.science_lab,temperature,temperatură
 study.science_lab,measurement,măsurare
-study.science_lab,scale,scară
+study.science_lab,scale,cântar
 study.science_lab,result,rezultat
 study.science_lab,hypothesis,ipoteză
 study.science_lab,observation,observație
@@ -616,7 +616,7 @@ study.computing,program,program
 study.computing,software,software
 study.computing,hardware,hardware
 study.computing,file,fișier
-study.computing,folder,dosar
+study.computing,folder,director
 study.computing,password,parolă
 study.computing,internet,internet
 study.computing,website,site web
@@ -707,7 +707,7 @@ study.prepositions,before,înainte
 study.prepositions,after,după
 study.prepositions,during,în timpul
 study.prepositions,until,până
-study.prepositions,across,dincolo
+study.prepositions,across,peste
 study.prepositions,through,prin
 study.prepositions,towards,spre
 study.prepositions,around,în jurul
@@ -746,7 +746,7 @@ study.verbs_mind,decide,decid
 study.verbs_mind,imagine,îmi imaginez
 study.verbs_mind,learn,învăț
 study.verbs_mind,wonder,mă întreb
-study.verbs_mind,guess,presupun
+study.verbs_mind,guess,ghicesc
 study.verbs_mind,doubt,mă îndoiesc
 study.verbs_mind,hope,sper
 study.verbs_mind,want,vreau
@@ -775,7 +775,7 @@ study.business,deadline,termen limită
 study.business,budget,buget
 study.business,client,client
 study.business,partner,partener
-study.business,market,piață de desfacere
+study.business,market,piață
 study.business,product,produs
 study.business,service,serviciu
 study.business,report,raport
@@ -795,12 +795,12 @@ study.documents,envelope,plic
 study.documents,stamp,timbru
 study.documents,copy,copie
 study.documents,original,original
-study.documents,application form,cerere
+study.documents,application form,formular de cerere
 study.documents,address,adresă
 study.documents,year of birth,an de naștere
 study.documents,name,nume
 study.documents,page,pagină
-study.documents,folder,dosar
+study.documents,folder,director
 study.documents,paper,hârtie
 study.documents,pen,pix
 study.documents,print,tipăresc
@@ -824,7 +824,7 @@ study.media_news,advertisement,reclamă
 study.media_news,source,sursă
 study.media_news,fact,fapt
 study.media_news,opinion,opinie
-study.media_news,channel,canal de știri
+study.media_news,channel,canal
 study.media_news,podcast,podcast
 study.media_news,video,videoclip
 study.media_news,photo,fotografie
@@ -848,7 +848,7 @@ study.language_learning,answer,răspuns
 study.language_learning,example,exemplu
 study.language_learning,mistake,greșeală
 study.language_learning,correct,corectez
-study.language_learning,practice,exercițiu
+study.language_learning,practice,practică
 study.language_learning,lesson,lecție
 study.language_learning,accent,accent
 study.language_learning,native speaker,vorbitor nativ
@@ -870,7 +870,7 @@ study.exams_study,schedule,program
 study.exams_study,revision,revizuire
 study.exams_study,score,punctaj
 study.exams_study,diploma,diplomă
-study.exams_study,degree,licență
+study.exams_study,degree,diplomă universitară
 study.exams_study,scholarship,bursă
 study.exams_study,semester,semestru
 study.exams_study,lecture,curs
@@ -985,7 +985,7 @@ world.water_sea,bay,golf
 world.water_sea,harbor,port
 world.water_sea,boat,barcă
 world.water_sea,ship,navă
-world.water_sea,sail,pânză
+world.water_sea,sail,velă
 world.water_sea,anchor,ancoră
 world.water_sea,lighthouse,far
 world.water_sea,shell,scoică
@@ -1013,7 +1013,7 @@ world.countries,Bangladesh,Bangladesh
 world.countries,China,China
 world.countries,Japan,Japonia
 world.countries,Indonesia,Indonezia
-world.countries,Malaysia,Malaysia
+world.countries,Malaysia,Malaezia
 world.countries,Russia,Rusia
 world.countries,Germany,Germania
 world.countries,France,Franța
@@ -1054,8 +1054,8 @@ world.farm,farm,fermă
 world.farm,farmer,fermier
 world.farm,field,câmp
 world.farm,crop,recoltă
-world.farm,harvest,seceriș
-world.farm,plow,arat
+world.farm,harvest,recoltare
+world.farm,plow,plug
 world.farm,tractor,tractor
 world.farm,barn,hambar
 world.farm,irrigation,irigații
@@ -1428,7 +1428,7 @@ world.farm_pets,kitten,pisoi
 world.farm_pets,puppy,cățeluș
 world.farm_pets,calf,vițel
 world.farm_pets,lamb animal,miel
-world.farm_pets,pet food,hrană pentru animale
+world.farm_pets,pet food,hrană pentru animale de companie
 world.farm_pets,pet,animal de companie
 world.farm_pets,cage,cușcă
 world.farm_pets,leash,lesă
@@ -1469,7 +1469,7 @@ world.sea_life,lobster,homar
 world.sea_life,seal,focă
 world.sea_life,turtle sea,broască țestoasă marină
 world.sea_life,clam,scoică
-world.sea_life,seaweed,alge
+world.sea_life,seaweed,alge marine
 world.sea_life,fin,înotătoare
 world.sea_life,scales,solzi
 world.sea_life,gills,branhii
@@ -1597,7 +1597,7 @@ life.produce,green chili,ardei iute verde
 life.spices_grains,oil,ulei
 life.spices_grains,salt,sare
 life.spices_grains,black pepper,piper negru
-life.spices_grains,cumin,chimen
+life.spices_grains,cumin,chimion
 life.spices_grains,turmeric,turmeric
 life.spices_grains,cinnamon,scorțișoară
 life.spices_grains,cardamom,cardamom
@@ -1605,7 +1605,7 @@ life.spices_grains,clove,cuișoare
 life.spices_grains,vinegar,oțet
 life.spices_grains,lentils,linte
 life.spices_grains,chickpeas,năut
-life.spices_grains,oats,fulgi de ovăz
+life.spices_grains,oats,ovăz
 life.spices_grains,semolina,griș
 life.spices_grains,yeast,drojdie
 life.spices_grains,baking powder,praf de copt
@@ -1652,7 +1652,7 @@ home.house_rooms,children's room,camera copiilor
 home.house_rooms,prayer room,cameră de rugăciune
 home.house_rooms,terrace,terasă
 home.house_rooms,porch,pridvor
-home.house_rooms,courtyard,curte interioară
+home.house_rooms,courtyard,curte
 home.house_rooms,pantry,cămară
 home.house_rooms,stairs,trepte
 home.house_rooms,chimney,horn
@@ -1716,7 +1716,7 @@ life.dairy_bakery,omelette,omletă
 life.dairy_bakery,boiled egg,ou fiert
 life.dairy_bakery,fried egg,ou prăjit
 life.dairy_bakery,whipped cream,frișcă
-life.dairy_bakery,loaf,pâine rotundă
+life.dairy_bakery,loaf,pâine
 life.dairy_bakery,crumb,firimituri
 life.dairy_bakery,crust,coajă de pâine
 life.meat_fish,rice and chicken,pui cu orez
@@ -1729,7 +1729,7 @@ life.meat_fish,fishing net,plasă de pescuit
 life.meat_fish,fishbone,os de pește
 life.meat_fish,egg,ou
 life.restaurant,waitress,ospătăriță
-life.restaurant,buffet,bufet suedez
+life.restaurant,buffet,bufet
 life.restaurant,fast food,fast-food
 life.restaurant,café,cafenea
 life.restaurant,canteen,cantină
@@ -1775,7 +1775,7 @@ life.medical,crutches,cârje
 life.medical,health,sănătate
 life.medical,rest,odihnă
 life.shopping,bargain,târguială
-life.shopping,sale,promoție
+life.shopping,sale,reducere
 life.shopping,brand,marcă
 life.shopping,label,etichetă
 life.shopping,fresh,proaspăt

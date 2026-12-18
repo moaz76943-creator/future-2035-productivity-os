@@ -462,13 +462,13 @@ life.hobbies,sewing,دورین
 life.hobbies,writing,نووسین
 life.hobbies,calligraphy,خوشنووسی
 life.hobbies,travel,گەشتکردن
-life.hobbies,camping,کەمپ
+life.hobbies,camping,کەمپکردن
 life.hobbies,football,تۆپی پێ
 life.hobbies,cricket,
 life.hobbies,badminton,
 life.hobbies,volunteering,خۆبەخشی
 life.hobbies,learning,فێربوون
-life.kids_play,toy,کایە
+life.kids_play,toy,یاریی منداڵان
 life.kids_play,ball,تۆپ
 life.kids_play,doll,بووکەڵە
 life.kids_play,puzzle piece,
@@ -551,7 +551,7 @@ study.subjects,language,زمان
 study.subjects,literature,ئەدەب
 study.subjects,grammar,ڕێزمان
 study.subjects,art,هونەر
-study.subjects,physical education,وەرزش
+study.subjects,physical education,پەروەردەی وەرزشی
 study.subjects,computer science,زانستی کۆمپیوتەر
 study.subjects,economics,ئابووری
 study.subjects,philosophy,فەلسەفە
@@ -566,12 +566,12 @@ study.subjects,spelling,
 study.subjects,subject,وانە
 study.math,number,ژمارە
 study.math,addition,کۆکردنەوە
-study.math,subtraction,دەرکردن
+study.math,subtraction,لێدەرکردن
 study.math,multiplication,لێکدان
 study.math,division,دابەشکردن
 study.math,fraction,کەرت
 study.math,decimal,
-study.math,percentage,ڕێژە
+study.math,percentage,ڕێژەی سەدی
 study.math,equation,هاوکێشە
 study.math,angle,گۆشە
 study.math,triangle,سێگۆشە
@@ -748,7 +748,7 @@ study.verbs_mind,learn,فێربوون
 study.verbs_mind,wonder,
 study.verbs_mind,guess,گریمانەکردن
 study.verbs_mind,doubt,گومانکردن
-study.verbs_mind,hope,هیوا
+study.verbs_mind,hope,هیواداربوون
 study.verbs_mind,want,ویستن
 study.verbs_mind,need,پێویست بوون
 study.verbs_mind,like,حەزکردن
@@ -804,7 +804,7 @@ study.documents,folder,
 study.documents,paper,کاغەز
 study.documents,pen,قەڵەم
 study.documents,print,چاپکردن
-study.documents,scan,سکان
+study.documents,scan,سکانکردن
 study.documents,fill in,پڕکردنەوە
 study.documents,sign,واژۆکردن
 study.documents,file,
@@ -862,7 +862,7 @@ study.exams_study,test,تێست
 study.exams_study,grade,نمرە
 study.exams_study,pass,دەرچوون
 study.exams_study,fail,کەوتن
-study.exams_study,homework,ئەرک
+study.exams_study,homework,ئەرکی ماڵەوە
 study.exams_study,notebook,دەفتەر
 study.exams_study,textbook,کتێبی خوێندن
 study.exams_study,timetable,خشتەی وانە
@@ -870,7 +870,7 @@ study.exams_study,schedule,خشتە
 study.exams_study,revision,
 study.exams_study,score,
 study.exams_study,diploma,بڕوانامە
-study.exams_study,degree,پلە
+study.exams_study,degree,پلەی زانستی
 study.exams_study,scholarship,
 study.exams_study,semester,وەرز
 study.exams_study,lecture,
@@ -1052,7 +1052,7 @@ world.plants_trees,grow,گەشەکردن
 world.plants_trees,plant,ڕووەک
 world.farm,farm,کێڵگە
 world.farm,farmer,جووتیار
-world.farm,field,کشتوکاڵ
+world.farm,field,زەوی کشتوکاڵی
 world.farm,crop,بەروبوو
 world.farm,harvest,دروێنە
 world.farm,plow,کێڵان
@@ -1064,7 +1064,7 @@ world.farm,rice,برنج
 world.farm,corn,گەنمەشامی
 world.farm,barley,جۆ
 world.farm,orchard,باخ
-world.farm,greenhouse,ماڵی شووشە
+world.farm,greenhouse,گەرمخانە
 world.farm,fertilizer,پەین
 world.farm,soil,خاک
 world.farm,scarecrow,
@@ -1141,7 +1141,7 @@ world.buildings_places,bakery,
 world.buildings_places,pharmacy,
 world.buildings_places,university,
 world.buildings_places,bridge,پرد
-world.buildings_places,tower,قوللە
+world.buildings_places,tower,قوڵە
 world.buildings_places,castle,قەڵا
 world.buildings_places,village,گوند
 world.buildings_places,city,شار
@@ -1166,7 +1166,7 @@ world.vehicles,engine,مۆتۆڕ
 world.vehicles,fuel,سووتەمەنی
 world.vehicles,tire,تایە
 world.vehicles,steering wheel,ستیرینگ
-world.vehicles,seat belt,پشتێن
+world.vehicles,seat belt,پشتێنی سەلامەتی
 world.vehicles,brake,فرێن
 world.vehicles,horn,هۆرن
 world.vehicles,license plate,پلاکە
@@ -1182,7 +1182,7 @@ world.airport,gate,
 world.airport,runway,
 world.airport,pilot,فڕۆکەوان
 world.airport,passenger,سەرنشین
-world.airport,departure,بەجێهێشتن
+world.airport,departure,بەڕێکەوتن
 world.airport,arrival,گەیشتن
 world.airport,delay,دواکەوتن
 world.airport,check-in,
@@ -1229,14 +1229,14 @@ world.sports_fitness,coach,ڕاهێنەر
 world.sports_fitness,team sport,
 world.sports_fitness,match,یاری
 world.sports_fitness,goal,
-world.sports_fitness,referee,حاکم
+world.sports_fitness,referee,ناوبژیوان
 world.sports_fitness,winner,براوە
 world.sports_fitness,loser,دۆڕاو
 world.sports_fitness,medal,مێدالیا
 world.sports_fitness,tennis,تێنس
 world.sports_fitness,basketball,باسکێتبۆڵ
 world.sports_fitness,volleyball,ڤۆڵیبۆڵ
-world.sports_fitness,wrestling,کوشتی
+world.sports_fitness,wrestling,زۆرانبازی
 world.sports_fitness,archery,تیرهاویشتن
 world.sports_fitness,jogging,
 world.sports_fitness,sweat,ئارەق
@@ -1252,7 +1252,7 @@ world.professions,nurse,
 world.professions,lawyer,پارێزەر
 world.professions,judge,دادوەر
 world.professions,police officer,پۆلیس
-world.professions,firefighter,ئاگرکوژێنەوە
+world.professions,firefighter,ئاگرکوژێنەرەوە
 world.professions,baker,نانەوا
 world.professions,tailor,خەیات
 world.professions,carpenter,دارتاش
@@ -1316,7 +1316,7 @@ world.safety,no entry,
 world.safety,careful driving,
 world.directions,left,چەپ
 world.directions,right,ڕاست
-world.directions,straight,ڕاستەوخۆ
+world.directions,straight,ڕاستەوڕاست
 world.directions,up,سەرەوە
 world.directions,down,خوارەوە
 world.directions,here,
@@ -1338,7 +1338,7 @@ world.directions,road sign,
 world.directions,map reading,
 world.directions,lost way,
 world.directions,route,ڕێگا
-world.shapes_sizes,round,خړ
+world.shapes_sizes,round,خڕ
 world.shapes_sizes,square shape,
 world.shapes_sizes,triangle shape,
 world.shapes_sizes,oval,هێلکەیی
@@ -1356,7 +1356,7 @@ world.shapes_sizes,thick,ئەستوور
 world.shapes_sizes,thin layer,تەنک
 world.shapes_sizes,flat,تەخت
 world.shapes_sizes,deep hole,
-world.shapes_sizes,pattern,نەخشێن
+world.shapes_sizes,pattern,نەخش
 world.shapes_sizes,striped,
 world.shapes_sizes,dotted,
 world.shapes_sizes,size,
@@ -1404,7 +1404,7 @@ world.wild_animals,crocodile,تیمساح
 world.wild_animals,snake,مار
 world.wild_animals,turtle,کیسەڵ
 world.wild_animals,rabbit,کەروێشک
-world.wild_animals,squirrel,سنجاب
+world.wild_animals,squirrel,سمۆرە
 world.wild_animals,jackal,چەقەڵ
 world.wild_animals,kangaroo,کانگارۆ
 world.wild_animals,panda,پاندا
@@ -1418,7 +1418,7 @@ world.farm_pets,buffalo,گامێش
 world.farm_pets,goat farm,
 world.farm_pets,sheep farm,
 world.farm_pets,rooster,کەڵەشێر
-world.farm_pets,duck,ئاردەک
+world.farm_pets,duck,مراوی
 world.farm_pets,goose,قاز
 world.farm_pets,pigeon,کۆتر
 world.farm_pets,parrot,تووتی
@@ -1430,7 +1430,7 @@ world.farm_pets,calf,
 world.farm_pets,lamb animal,بەرخ
 world.farm_pets,pet food,
 world.farm_pets,pet,
-world.farm_pets,cage,قەفەز
+world.farm_pets,cage,قەفەس
 world.farm_pets,leash,
 world.birds_insects,bird,باڵندە
 world.birds_insects,eagle,هەڵۆ
@@ -1444,7 +1444,7 @@ world.birds_insects,ostrich,
 world.birds_insects,penguin,پەنگوین
 world.birds_insects,bee,هەنگ
 world.birds_insects,butterfly,پەپوولە
-world.birds_insects,ant,مێروو
+world.birds_insects,ant,مێروولە
 world.birds_insects,fly,مێش
 world.birds_insects,mosquito,مێشوولە
 world.birds_insects,spider,جاڵجاڵۆکە
@@ -1471,7 +1471,7 @@ world.sea_life,turtle sea,
 world.sea_life,clam,
 world.sea_life,seaweed,
 world.sea_life,fin,باڵی ماسی
-world.sea_life,scales,فلس
+world.sea_life,scales,پولەکەی ماسی
 world.sea_life,gills,
 world.sea_life,school of fish,
 life.body_health,skin,پێست
@@ -1500,7 +1500,7 @@ life.relationships,boy,کوڕ
 life.relationships,girl,کچ
 life.relationships,baby,ساوا
 life.relationships,child,منداڵ
-life.relationships,adult,گەورە
+life.relationships,adult,گەورەساڵ
 life.relationships,elder,بەساڵاچوو
 life.relationships,people,خەڵک
 life.relationships,person,کەس
@@ -1554,7 +1554,7 @@ study.verbs_daily,love,خۆشویستن
 study.verbs_daily,smile,بزەکردن
 study.verbs_daily,cry,گریان
 study.verbs_daily,shout,هاوارکردن
-study.verbs_daily,whisper,چریکاندن
+study.verbs_daily,whisper,چرپاندن
 study.verbs_daily,teach,فێرکردن
 study.verbs_daily,count,ژماردن
 study.verbs_daily,draw,کێشان
@@ -1569,9 +1569,9 @@ life.produce,apple,سێو
 life.produce,banana,مۆز
 life.produce,mango,مانگۆ
 life.produce,watermelon,شووتی
-life.produce,melon,گەرماک
+life.produce,melon,کاڵەک
 life.produce,pear,هەرمێ
-life.produce,peach,هەڵۆژە
+life.produce,peach,قۆخ
 life.produce,plum,
 life.produce,fig,هەنجیر
 life.produce,pomegranate,هەنار
@@ -1583,7 +1583,7 @@ life.produce,potato,پەتاتە
 life.produce,eggplant,باینجان
 life.produce,cauliflower,قەرنابیت
 life.produce,cabbage,کەلەرم
-life.produce,peas,نۆکە
+life.produce,peas,پۆڵکە
 life.produce,beans,فاسۆلیا
 life.produce,okra,بامیە
 life.produce,radish,تورپ
@@ -1618,7 +1618,7 @@ life.clothing,shirt,کراس
 life.clothing,trousers,پانتۆڵ
 life.clothing,dress,فستان
 life.clothing,skirt,تەنوورە
-life.clothing,coat,کوت
+life.clothing,coat,کۆت
 life.clothing,sweater,
 life.clothing,belt,پشتێن
 life.clothing,socks,گۆرەوی
@@ -1751,9 +1751,9 @@ life.personal_care,ablution,دەستنوێژ
 life.personal_care,bathroom mirror,
 life.personal_care,bath towel,
 life.personal_care,hair dryer,
-life.personal_care,cream,کریم
+life.personal_care,cream,کرێم
 life.personal_care,henna,حەنا
-life.personal_care,kohl,کوحڵ
+life.personal_care,kohl,کل
 life.personal_care,oil massage,
 life.medical,sick,نەساغ
 life.medical,sore throat,
@@ -1764,7 +1764,7 @@ life.medical,vomit,ڕشانەوە
 life.medical,diarrhea,سکچوون
 life.medical,rash,
 life.medical,swelling,هەڵئاوسان
-life.medical,X-ray,تیشک
+life.medical,X-ray,تیشکی ئێکس
 life.medical,vaccination,کوتان
 life.medical,eye drops,
 life.medical,cough syrup,
@@ -1773,7 +1773,7 @@ life.medical,ointment,مەرهەم
 life.medical,wheelchair,
 life.medical,crutches,
 life.medical,health,تەندروستی
-life.medical,rest,پشووان
+life.medical,rest,پشوو
 life.shopping,bargain,
 life.shopping,sale,
 life.shopping,brand,مارکە

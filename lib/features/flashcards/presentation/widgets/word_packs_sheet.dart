@@ -16,6 +16,7 @@ import '../../application/section_names.dart';
 import '../../data/flashcards_repository.dart';
 import '../../data/word_packs.dart';
 import '../../domain/card_import.dart';
+import '../../../languages/domain/language_codes.dart';
 import '../../domain/world_languages.dart';
 import '../../sections/taxonomy.dart';
 import 'language_pair_bar.dart';
@@ -96,10 +97,13 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
     }
   }
 
-  /// The app's own tag for a language ('zh' -> 'zh-CN'), so the lists tick the right entry.
+  /// The app's own tag for a language ('zh' -> 'zh-CN', 'pt' -> 'pt-BR'), so
+  /// the lists tick the right entry. Identity is the content code, so a deck
+  /// saved as en-GB finds British English and not whichever English came
+  /// first in the list.
   String _known(String tag) =>
       AppLocales.all
-          .where((l) => l.tag == tag || packCode(l.tag) == packCode(tag))
+          .where((l) => l.tag == tag || sameLearningLanguage(l.tag, tag))
           .firstOrNull
           ?.tag ??
       tag;
@@ -116,13 +120,14 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
   /// language is being chosen, every language except the one being learned (the current
   /// meaning language stays in the list, ticked).
   List<SupportedLanguage> get _choices {
-    final seen = <String>{
-      if (!_pickingBack) packCode(_backTag),
-      if (_pickingBack && _learn != null) packCode(_learn!),
-    };
+    // Every variety is offered. This list used to deduplicate by base
+    // language, so a dialect could be registered, translated and still
+    // never appear anywhere a person could choose it. Only the other side
+    // of the pair is left out, because a language is not its own meaning.
+    final exclude = _pickingBack ? _learn : _backTag;
     return [
       for (final l in AppLocales.all)
-        if (seen.add(packCode(l.tag))) l,
+        if (exclude == null || !sameLearningLanguage(l.tag, exclude)) l,
     ];
   }
 
@@ -134,7 +139,10 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
       );
 
   Widget _languageTile(SupportedLanguage l) {
-    final local = languageDisplayName(l.tag);
+    // Base-code naming gave Shahmukhi a Gurmukhi subtitle.
+    final local = l.tag.contains('-')
+        ? '${l.nativeName} (${l.englishName})'
+        : languageDisplayName(l.tag);
     return Padding(
       padding: const EdgeInsets.only(bottom: Space.xs),
       child: Material(
@@ -149,7 +157,7 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
           title: Text(l.nativeName),
           subtitle: local == l.nativeName ? null : Text(local),
           trailing: Icon(
-            _pickingBack && packCode(l.tag) == packCode(_backTag)
+            _pickingBack && sameLearningLanguage(l.tag, _backTag)
                 ? Icons.check_circle_rounded
                 : Icons.chevron_right_rounded,
           ),
@@ -172,8 +180,11 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
 
   String? _nameOf(String? tag) {
     if (tag == null) return null;
-    final code = packCode(tag);
-    return AppLocales.all.where((l) => packCode(l.tag) == code).firstOrNull?.nativeName ?? tag;
+    return AppLocales.all
+            .where((l) => sameLearningLanguage(l.tag, tag))
+            .firstOrNull
+            ?.nativeName ??
+        tag;
   }
 
   /// Both languages of the pair on top: tap one to change it, or swap them in one tap.
@@ -208,7 +219,10 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
   Future<void> _pick(String tag) async {
     final id = ++_loadId;
     final source = ref.read(wordPackSourceProvider);
-    final mineCode = packCode(_backTag);
+    // The old topic packs have no dialect files, so the files come from the
+    // base language and the code says so. The deck still records the whole
+    // tag, and content-v2 is where a variety gets its own material.
+    final mineCode = legacyPackCode(_backTag);
     setState(() {
       _learn = tag;
       _level = null;
@@ -216,14 +230,14 @@ class _WordPacksSheetState extends ConsumerState<WordPacksSheet> {
       _failed = false;
     });
     try {
-      var data = await (source.load(packCode(tag)), source.load(mineCode), source.load('en')).wait;
+      var data = await (source.load(legacyPackCode(tag)), source.load(mineCode), source.load('en')).wait;
       if (source is GithubWordPacks) {
         final shared = await source.loadLevels();
         data = (data.$1.withSharedLevels(shared), data.$2, data.$3);
       }
       if (!mounted || id != _loadId) return;
       if (source is GithubWordPacks) {
-        unawaited(source.prune({packCode(tag), mineCode, 'en'}));
+        unawaited(source.prune({legacyPackCode(tag), mineCode, 'en'}));
       }
       if (mounted && id == _loadId) setState(() => _data = data);
     } catch (_) {

@@ -74,7 +74,7 @@ home.bathroom,bathroom slippers,,නාන කාමර සෙරෙප්පු
 home.bathroom,dental floss,,දත් පිරිසිදු කරන නූල
 home.bathroom,hand towel,,අත් තුවාය
 home.bathroom,liquid soap,,දියර සබන්
-home.bathroom,loofah,,ඇඟ අතුල්ලන කොස්ස
+home.bathroom,loofah,,ඇඟ අතුල්ලන ස්පොන්ජය
 home.bathroom,scrub brush,,අතුල්ලන බුරුසුව
 home.bathroom,shower head,,වතුර මල
 home.bathroom,toilet brush,,වැසිකිළි බුරුසුව
@@ -149,7 +149,7 @@ home.electronics,memory card,,මතක කාඩ්පත
 home.electronics,phone case,,දුරකථන ආවරණය
 home.electronics,screen protector,,තිර ආරක්ෂකය
 home.electronics,sim card,,සිම් කාඩ්පත
-home.electronics,smart speaker,,ස්මාර්ට් ශබ්ද විකාශනය
+home.electronics,smart speaker,,ස්මාර්ට් ශබ්ද විකාශකය
 home.electronics,smart tv,,ස්මාර්ට් රූපවාහිනිය
 home.electronics,solar panel,,සූර්ය පැනලය
 home.electronics,video game,,වීඩියෝ ක්‍රීඩාව
@@ -169,7 +169,7 @@ home.furniture,wall unit,,බිත්ති අල්මාරි ඒකකය
 home.furniture,wooden chest,,ලී පෙට්ටිය
 home.garden_clean,backyard,,පිටුපස මිදුල
 home.garden_clean,bird feeder,,කුරුලු ආහාර බඳුන
-home.garden_clean,birdhouse,,කුරුලු කූඩුව
+home.garden_clean,birdhouse,,කුරුලු ගෙය
 home.garden_clean,broom,,කොස්ස
 home.garden_clean,floor cleaner,,බිම පිරිසිදු කාරකය
 home.garden_clean,flower bed,,මල් පාත්තිය
@@ -335,7 +335,7 @@ life.body_health,insomnia,,නින්ද නොයාම
 life.body_health,itch,,කැසීම
 life.body_health,kneecap,,දණිස් පොල්කටුව
 life.body_health,knuckle,,ඇඟිලි පුරුක
-life.body_health,limb,,අවයවය
+life.body_health,limb,,ගාත්‍රය
 life.body_health,limp,,කොර ගහනවා
 life.body_health,mental health,,මානසික සෞඛ්‍යය
 life.body_health,pant,,හති දමනවා
@@ -369,7 +369,7 @@ life.cooking_methods,blend,,මිශ්‍ර කරනවා
 life.cooking_methods,brew,,තේ තම්බනවා
 life.cooking_methods,deep fry,,ගැඹුරු තෙලේ බදිනවා
 life.cooking_methods,defrost,,අයිස් දිය කරනවා
-life.cooking_methods,pressure cook,,පීඩන උඳුනේ උයනවා
+life.cooking_methods,pressure cook,,පීඩන කුකරයේ උයනවා
 life.cooking_methods,roll dough,,පිටි මෝලිය තුනී කරනවා
 life.cooking_methods,saute,,තෙලේ තෙම්පරාදු කරනවා
 life.cooking_methods,simmer,,මඳ ගින්නේ උයනවා
@@ -380,7 +380,7 @@ life.daily_routine,multitask,,කාර්යයන් කිහිපයක් 
 life.daily_routine,procrastinate,,කල් දමනවා
 life.daily_routine,reset,,නැවත සැකසීම
 life.daily_routine,sanitize,,විෂබීජහරණය කිරීම
-life.daily_routine,unplug,,උපකරණවලින් ඈත් වෙනවා
+life.daily_routine,unplug,,ප්ලගය ගලවනවා
 life.dairy_bakery,bread basket,,පාන් කූඩය
 life.dairy_bakery,bread roll,,පාන් බනිස්
 life.dairy_bakery,brown bread,,දුඹුරු පාන්
@@ -411,7 +411,7 @@ life.feelings,anxiety,,කාංසාව
 life.feelings,awe,,ගෞරව සම්ප්‍රයුක්ත බිය
 life.feelings,bliss,,පරම ආනන්දය
 life.feelings,chuckle,,හෙමින් සිනාසෙනවා
-life.feelings,cynical,,උපහාසාත්මක
+life.feelings,cynical,,මිනිසුන් කෙරෙහි අවිශ්වාසී
 life.feelings,delight,,ප්‍රමෝදය
 life.feelings,despair,,බලාපොරොත්තු සුන්වීම
 life.feelings,disgust,,පිළිකුල

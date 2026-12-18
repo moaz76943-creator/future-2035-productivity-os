@@ -64,7 +64,7 @@ home.tools_repair,glue,lijm
 home.tools_repair,paintbrush,kwast
 home.tools_repair,sandpaper,
 home.tools_repair,spirit level,
-home.tools_repair,flashlight,sekslampe
+home.tools_repair,flashlight,bûslampe
 home.tools_repair,extension cord,
 home.tools_repair,spanner,
 home.tools_repair,chisel,beitel
@@ -207,7 +207,7 @@ life.dairy_bakery,yogurt,yoghurt
 life.dairy_bakery,cream,rjemme
 life.dairy_bakery,cake,taart
 life.dairy_bakery,biscuit,koekje
-life.dairy_bakery,toast,roaster
+life.dairy_bakery,toast,toast
 life.dairy_bakery,bun,bôlle
 life.dairy_bakery,croissant,croissant
 life.dairy_bakery,flour,moal
@@ -224,7 +224,7 @@ life.dairy_bakery,sliced bread,
 life.dairy_bakery,whole wheat bread,
 life.dairy_bakery,egg,aai
 life.dairy_bakery,baked,
-life.meat_fish,chicken,hin
+life.meat_fish,chicken,hinnefleis
 life.meat_fish,beef,rundfleis
 life.meat_fish,lamb,laamsfleis
 life.meat_fish,mutton,
@@ -285,10 +285,10 @@ life.cooking_methods,slice,snije
 life.cooking_methods,peel,skile
 life.cooking_methods,mix,mingje
 life.cooking_methods,knead,knoeije
-life.cooking_methods,pour,sjitte
+life.cooking_methods,pour,jitte
 life.cooking_methods,season,krûdzje
 life.cooking_methods,wash vegetables,
-life.cooking_methods,cook,koekje
+life.cooking_methods,cook,koaitsje
 life.cooking_methods,heat,ferwaarmje
 life.cooking_methods,cool down,ôfkoelje
 life.cooking_methods,taste,priuwe
@@ -306,7 +306,7 @@ life.restaurant,order,bestelling
 life.restaurant,breakfast,moarnsbrea
 life.restaurant,lunch,middeisiten
 life.restaurant,dinner,jûnsiten
-life.restaurant,starter,foarjitten
+life.restaurant,starter,foargerjocht
 life.restaurant,main course,haadgerjocht
 life.restaurant,tip,drinkjild
 life.restaurant,napkin,servet
@@ -318,7 +318,7 @@ life.restaurant,cup,kopke
 life.restaurant,bowl,kom
 life.restaurant,reservation,reservearring
 life.restaurant,delicious,lekker
-life.restaurant,hungry,honger
+life.restaurant,hungry,hongerich
 life.restaurant,full,fol
 life.restaurant,takeaway,
 life.restaurant,chef,kok
@@ -331,12 +331,12 @@ life.personal_care,comb,kam
 life.personal_care,razor,skearmes
 life.personal_care,perfume,parfum
 life.personal_care,lotion,lotion
-life.personal_care,sunscreen,sinnebrân
+life.personal_care,sunscreen,sinnebrâncrème
 life.personal_care,nail clipper,
 life.personal_care,tissue,bûsdoek
 life.personal_care,deodorant,deodorant
 life.personal_care,hair oil,
-life.personal_care,cotton,weet
+life.personal_care,cotton,katoen
 life.personal_care,mouthwash,mûlspoelmiddel
 life.personal_care,miswak,
 life.personal_care,face wash,
@@ -363,7 +363,7 @@ life.medical,pain,pine
 life.medical,wound,wûne
 life.medical,first aid,earste help
 life.medical,ambulance,ambulânse
-life.medical,pharmacy,apotheek
+life.medical,pharmacy,apteek
 life.medical,nurse,ferpleechster
 life.medical,dentist,toskedokter
 life.medical,patient,pasjint
@@ -413,7 +413,7 @@ life.relationships,niece,nicht
 life.relationships,twin,twilling
 life.relationships,husband,man
 life.relationships,wife,frou
-life.relationships,in-laws,skoanâlden
+life.relationships,in-laws,skoanfamylje
 life.relationships,stranger,frjemdling
 life.relationships,community,mienskip
 life.relationships,trust,fertrouwen
@@ -449,7 +449,7 @@ life.hobbies,drawing,tekenje
 life.hobbies,painting,skilderje
 life.hobbies,photography,fotografy
 life.hobbies,gardening,túnearbeid
-life.hobbies,cooking,koekje
+life.hobbies,cooking,koaitsje
 life.hobbies,fishing,fiskje
 life.hobbies,hiking,kuierje
 life.hobbies,cycling,fytse
@@ -523,12 +523,12 @@ life.senses,taste,smaak
 life.senses,touch,
 life.senses,see,sjen
 life.senses,hear,hearre
-life.senses,feel,field
+life.senses,feel,fiele
 life.senses,loud noise,
 life.senses,silence,stilte
 life.senses,sweet taste,swiet
 life.senses,bitter,bitter
-life.senses,salty,sâlt
+life.senses,salty,sâltich
 life.senses,sour taste,soer
 life.senses,soft,sêft
 life.senses,rough,rûch
@@ -786,7 +786,7 @@ study.business,resume,resume
 study.business,trade,hannel
 study.documents,document,dokumint
 study.documents,form,formulier
-study.documents,signature,hânteken
+study.documents,signature,hântekening
 study.documents,passport,paspoart
 study.documents,identity card,identiteitskaart
 study.documents,certificate,sertifikaat
@@ -797,7 +797,7 @@ study.documents,copy,kopy
 study.documents,original,orizjineel
 study.documents,application form,
 study.documents,address,adres
-study.documents,year of birth,berteyear
+study.documents,year of birth,bertejier
 study.documents,name,namme
 study.documents,page,side
 study.documents,folder,
@@ -881,7 +881,7 @@ study.exams_study,school,skoalle
 study.exams_study,research,ûndersyk
 study.exams_study,knowledge,kennis
 study.exams_study,concentrate,konsintrearje
-study.quantities,a lot,In protte
+study.quantities,a lot,in protte
 study.quantities,a little,in bytsje
 study.quantities,many,in soad
 study.quantities,few,in pear
@@ -892,7 +892,7 @@ study.quantities,half,heal
 study.quantities,quarter,kwart
 study.quantities,double,dûbel
 study.quantities,pair,pear
-study.quantities,dozen,tsiental
+study.quantities,dozen,dûzyn
 study.quantities,hundred,hûndert
 study.quantities,thousand,tûzen
 study.quantities,million,miljoen
@@ -980,7 +980,7 @@ world.water_sea,pond,fiver
 world.water_sea,stream,beek
 world.water_sea,rain,rein
 world.water_sea,flood,oerstreaming
-world.water_sea,dam,dyk
+world.water_sea,dam,daam
 world.water_sea,bay,baai
 world.water_sea,harbor,haven
 world.water_sea,boat,boat
@@ -1003,7 +1003,7 @@ world.countries,nationality,nasjonaliteit
 world.countries,Saudi Arabia,Saûdy-Araabje
 world.countries,Egypt,Egypte
 world.countries,Jordan,Jordaanje
-world.countries,Syria,Syrië
+world.countries,Syria,Syrje
 world.countries,Iraq,Irak
 world.countries,Turkey,Turkije
 world.countries,Iran,Iran
@@ -1073,7 +1073,7 @@ world.farm,hay,hea
 world.farm,sheep,skiep
 world.farm,cow,ko
 world.farm,goat,geit
-world.farm,chicken,hin
+world.farm,chicken,hinnefleis
 world.space,sun,sinne
 world.space,moon,moanne
 world.space,star,stjer
@@ -1095,7 +1095,7 @@ world.space,universe,heelal
 world.space,satellite,satelliet
 world.space,space,romte
 world.space,light year,ljochtjier
-world.space,crescent moon,heale moanne
+world.space,crescent moon,sikkelmoanne
 world.space,full moon,folle moanne
 world.space,night sky,nachtloft
 world.environment,nature,natuer
@@ -1138,7 +1138,7 @@ world.buildings_places,museum,museum
 world.buildings_places,stadium,stadion
 world.buildings_places,factory,fabryk
 world.buildings_places,bakery,
-world.buildings_places,pharmacy,apotheek
+world.buildings_places,pharmacy,apteek
 world.buildings_places,university,universiteit
 world.buildings_places,bridge,brêge
 world.buildings_places,tower,toer
@@ -1166,7 +1166,7 @@ world.vehicles,engine,motor
 world.vehicles,fuel,brânstof
 world.vehicles,tire,bân
 world.vehicles,steering wheel,stjoer
-world.vehicles,seat belt,feiligenskoes
+world.vehicles,seat belt,feiligensriem
 world.vehicles,brake,rem
 world.vehicles,horn,toeter
 world.vehicles,license plate,nûmmerboerd
@@ -1221,7 +1221,7 @@ world.sports_fitness,exercise,oefening
 world.sports_fitness,run,hurdzje
 world.sports_fitness,walk,kuierje
 world.sports_fitness,stretch,útstrekke
-world.sports_fitness,push-up,opdrukken
+world.sports_fitness,push-up,opdrukke
 world.sports_fitness,sit-up,
 world.sports_fitness,yoga,joga
 world.sports_fitness,gym,sportskoalle
@@ -1281,7 +1281,7 @@ world.workplace_tools,projector,projektor
 world.workplace_tools,photocopier,kopieermasine
 world.workplace_tools,paper clip,papierklem
 world.workplace_tools,helmet,helm
-world.workplace_tools,gloves,hânskoen
+world.workplace_tools,gloves,hânskoenen
 world.workplace_tools,safety glasses,feiligensbril
 world.workplace_tools,uniform,unifoarm
 world.workplace_tools,badge,badge
@@ -1309,7 +1309,7 @@ world.safety,red light,read ljocht
 world.safety,green light,grien ljocht
 world.safety,speed limit,snelheidsbeheining
 world.safety,accident,ûngelok
-world.safety,lost,ferdwûn
+world.safety,lost,ferlern
 world.safety,slippery,glêd
 world.safety,do not touch,
 world.safety,no entry,gjin tagong
@@ -1327,7 +1327,7 @@ world.directions,corner,hoeke
 world.directions,intersection,krusing
 world.directions,turn left,linksôf
 world.directions,turn right,rjochtsôf
-world.directions,go straight,rjochtdoel
+world.directions,go straight,rjochtút
 world.directions,opposite,tsjinoer
 world.directions,beside,neist
 world.directions,middle,midden
@@ -1398,7 +1398,7 @@ world.wild_animals,giraffe,giraf
 world.wild_animals,zebra,sebra
 world.wild_animals,camel,kamiel
 world.wild_animals,leopard,luipaard
-world.wild_animals,rhinoceros,neushoarn
+world.wild_animals,rhinoceros,noashoarn
 world.wild_animals,hippopotamus,nijlhynder
 world.wild_animals,crocodile,krokodil
 world.wild_animals,snake,slang
@@ -1426,7 +1426,7 @@ world.farm_pets,fish pet,
 world.farm_pets,hamster,hamster
 world.farm_pets,kitten,katsje
 world.farm_pets,puppy,hûntsje
-world.farm_pets,calf,keallen
+world.farm_pets,calf,keal
 world.farm_pets,lamb animal,laam
 world.farm_pets,pet food,húsdierfoer
 world.farm_pets,pet,húsdier
@@ -1438,15 +1438,15 @@ world.birds_insects,owl,ûle
 world.birds_insects,sparrow,mosk
 world.birds_insects,crow,ka
 world.birds_insects,falcon,falk
-world.birds_insects,peacock,pauw
+world.birds_insects,peacock,pau
 world.birds_insects,swan,swan
 world.birds_insects,ostrich,struisfûgel
 world.birds_insects,penguin,pinguïn
 world.birds_insects,bee,bij
 world.birds_insects,butterfly,flinter
 world.birds_insects,ant,mier
-world.birds_insects,fly,miich
-world.birds_insects,mosquito,mich
+world.birds_insects,fly,mich
+world.birds_insects,mosquito,mug
 world.birds_insects,spider,spin
 world.birds_insects,beetle,kever
 world.birds_insects,grasshopper,
@@ -1463,14 +1463,14 @@ world.sea_life,shark,haai
 world.sea_life,octopus,inktfisk
 world.sea_life,jellyfish,kwal
 world.sea_life,starfish,seestjer
-world.sea_life,seahorse,seepaed
+world.sea_life,seahorse,seehynder
 world.sea_life,crab animal,krab
 world.sea_life,lobster,kreeft
-world.sea_life,seal,ûnthond
+world.sea_life,seal,seehûn
 world.sea_life,turtle sea,seeskyldpod
-world.sea_life,clam,mossel
+world.sea_life,clam,kokkel
 world.sea_life,seaweed,seewier
-world.sea_life,fin,fin
+world.sea_life,fin,finne
 world.sea_life,scales,skobben
 world.sea_life,gills,kieuwen
 world.sea_life,school of fish,fiskeskoalle
@@ -1479,20 +1479,20 @@ life.body_health,lip,lip
 life.body_health,forehead,foarholle
 life.body_health,eyebrow,wynbrau
 life.body_health,eyelash,wimper
-life.body_health,palm,hannepalm
+life.body_health,palm,hânpalm
 life.body_health,fist,fûst
 life.body_health,thumb,tomme
-life.body_health,nail,nagel
+life.body_health,nail,neil
 life.body_health,wrist,pols
 life.body_health,ankle,ankel
-life.body_health,toe,teen
+life.body_health,toe,tean
 life.body_health,waist,taille
 life.body_health,throat,kiel
 life.body_health,lung,long
 life.body_health,kidney,nier
 life.body_health,spine,rêchbonke
-life.body_health,vein,ader
-life.body_health,tear,triennen
+life.body_health,vein,ier
+life.body_health,tear,trien
 life.body_health,voice,stim
 life.relationships,man,kearel
 life.relationships,woman,frommes
@@ -1536,7 +1536,7 @@ study.verbs_daily,break,brekke
 study.verbs_daily,fix,reparearje
 study.verbs_daily,cut,snije
 study.verbs_daily,wash,waskje
-study.verbs_daily,cook meal,siten meitsje
+study.verbs_daily,cook meal,iten meitsje
 study.verbs_daily,eat,ite
 study.verbs_daily,drink,drinke
 study.verbs_daily,sleep,sliepe
@@ -1560,7 +1560,7 @@ study.verbs_daily,count,telle
 study.verbs_daily,draw,tekenje
 study.verbs_daily,sweep,feie
 study.verbs_daily,pray,bidde
-study.verbs_daily,rest,rêst
+study.verbs_daily,rest,rêste
 study.verbs_daily,born,berne
 study.verbs_daily,grow up,opgroeie
 study.verbs_daily,die,stjerre
@@ -1572,8 +1572,8 @@ life.produce,watermelon,wettermeloen
 life.produce,melon,meloen
 life.produce,pear,piere
 life.produce,peach,perzik
-life.produce,plum,pruim
-life.produce,fig,figuer
+life.produce,plum,prûm
+life.produce,fig,fige
 life.produce,pomegranate,granaatappel
 life.produce,strawberry,ierdbei
 life.produce,guava,guave
@@ -1601,7 +1601,7 @@ life.spices_grains,cumin,komyn
 life.spices_grains,turmeric,kurkuma
 life.spices_grains,cinnamon,kaniel
 life.spices_grains,cardamom,kardemom
-life.spices_grains,clove,kruidnagel
+life.spices_grains,clove,krûdnagel
 life.spices_grains,vinegar,jittik
 life.spices_grains,lentils,linzen
 life.spices_grains,chickpeas,kikkererwten
@@ -1713,7 +1713,7 @@ life.dairy_bakery,sandwich,sandwich
 life.dairy_bakery,pizza,pizza
 life.dairy_bakery,cereal,
 life.dairy_bakery,omelette,omelet
-life.dairy_bakery,boiled egg,kocht aai
+life.dairy_bakery,boiled egg,sean aai
 life.dairy_bakery,fried egg,bakt aai
 life.dairy_bakery,whipped cream,
 life.dairy_bakery,loaf,
@@ -1784,8 +1784,8 @@ life.shopping,weigh,weage
 life.shopping,scale shop,
 life.shopping,try on,
 life.shopping,fitting room,paskeamer
-life.shopping,return,weromkomme
-life.shopping,refund,weromstoarting
+life.shopping,return,werombringe
+life.shopping,refund,werombetelling
 life.shopping,online shopping,
 life.shopping,delivery,levering
 life.shopping,order online,

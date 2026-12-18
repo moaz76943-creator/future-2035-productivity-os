@@ -22,7 +22,7 @@ class _EmptyDecks extends StatelessWidget {
           tone: const Color(0xFF2BB4D3),
           title: l10n.wordPacksTitle,
           subtitle: l10n.wordPacksHint,
-          onTap: () => showWordPacks(context),
+          onTap: () => context.push(Routes.learn),
         ),
         const SizedBox(height: Space.sm),
         GlassQuickCard(
@@ -132,7 +132,13 @@ class _LanguageSection extends ConsumerWidget {
           child: Padding(
             padding: const EdgeInsets.only(top: Space.md, bottom: Space.sm),
             child: GlassTitleBar(
-              title: code.isEmpty ? l10n.flashcardsLangUnset : languageDisplayName(code),
+              title: code.isEmpty
+                  ? l10n.flashcardsLangUnset
+                  // frontLang is a full tag; base-code naming would title a
+                  // Shahmukhi deck group in Gurmukhi.
+                  : code.contains('-') && AppLocales.byTag(code) != null
+                  ? '${AppLocales.byTag(code)!.nativeName} (${AppLocales.byTag(code)!.englishName})'
+                  : languageDisplayName(code),
               trailing: Text(
                 fmt.number(decks.length),
                 style: context.text.labelLarge?.copyWith(
@@ -266,7 +272,7 @@ class _QuickTiles extends StatelessWidget {
                     tone: const Color(0xFF2BB4D3),
                     title: l10n.wordPacksTitle,
                     subtitle: l10n.wordPacksHint,
-                    onTap: () => showWordPacks(context),
+                    onTap: () => context.push(Routes.learn),
                   ),
                 ),
               ],

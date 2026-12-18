@@ -24,7 +24,7 @@ phrases.reply,of course not,بالطبع لا,Bineînțeles că nu,Természetese
 phrases.reply,not yet,ليس بعد,Încă nu,Még nem,Ei vielä,Όχι ακόμα,Още не,Ikke endnu
 phrases.reply,I do not mind,لا مانع لدي,Nu mă deranjează,Nekem mindegy,Minulle sopii,Δεν με πειράζει,Не възразявам,Det gør mig ikke noget
 phrases.reply,that is true,هذا صحيح,Este adevărat,Ez igaz,Se on totta,Είναι αλήθεια,Вярно е,Det er rigtigt
-phrases.formal,I hope this finds you well,آمل أن تكون بخير,Sper că vă este bine,"Remélem, jól van",Toivottavasti voitte hyvin,Ελπίζω να είστε καλά,"Надявам се, че сте добре","Jeg håber, I har det godt"
+phrases.formal,I hope this finds you well,آمل أن تكون بخير,Sper că sunteți bine,"Remélem, jól van",Toivottavasti voitte hyvin,Ελπίζω να είστε καλά,"Надявам се, че сте добре","Jeg håber, I har det godt"
 phrases.formal,please excuse the late reply,أعتذر عن تأخر الرد,Scuze pentru răspunsul întârziat,Elnézést a késői válaszért,Anteeksi myöhäinen vastaus,Συγγνώμη για την καθυστερημένη απάντηση,Извинете за късния отговор,Undskyld det sene svar
 phrases.formal,I appreciate your understanding,أقدّر تفهمك,Apreciez înțelegerea dumneavoastră,Köszönöm a megértését,Arvostan ymmärrystänne,Εκτιμώ την κατανόησή σας,Ценя вашето разбиране,Jeg sætter pris på jeres forståelse
 phrases.shop_find,where are the fruits,أين الفواكه,Unde sunt fructele,Hol van a gyümölcs,Missä hedelmät ovat,Πού είναι τα φρούτα,Къде са плодовете,Hvor er frugten
@@ -40,8 +40,8 @@ phrases.shop_pay,I will pay now,سأدفع الآن,Plătesc acum,Most fizetek,M
 phrases.shop_pay,please put it in a bag,ضعه في كيس من فضلك,Vă rog să puneți în pungă,"Kérem, tegye zacskóba",Laittaisitteko sen pussiin,Βάλτε το σε μια σακούλα παρακαλώ,"Сложете го в торбичка, моля",Læg det i en pose tak
 phrases.shop_pay,do you accept cash,هل تقبلون الدفع نقدًا,Acceptați numerar,Elfogadnak készpénzt,Otatteko käteistä,Δέχεστε μετρητά,Приемате ли пари в брой,Tager I imod kontanter
 phrases.eat_table,a table please,طاولة من فضلك,O masă vă rog,Egy asztalt kérek,Pöytä kiitos,Ένα τραπέζι παρακαλώ,"Маса, моля",Et bord tak
-phrases.eat_table,is this table free,هل هذه الطاولة فارغة,Este liberă această masă,Szabad ez az asztal,Onko tämä pöytä vapaa,Είναι ελεύθερο αυτό το τραπέζι,Свободна ли е тази маса,Er dette bord ledigt
-phrases.eat_table,we would like a table outside,نريد طاولة في الخارج,Dorim o masă afară,Kinti asztalt szeretnénk,Haluaisimme pöydän ulkoa,Θέλουμε ένα τραπέζι έξω,Искаме маса навън,Vi vil gerne have et bord udenfor
+phrases.eat_table,is this table free,هل هذه الطاولة شاغرة,Este liberă această masă,Szabad ez az asztal,Onko tämä pöytä vapaa,Είναι ελεύθερο αυτό το τραπέζι,Свободна ли е тази маса,Er dette bord ledigt
+phrases.eat_table,we would like a table outside,نريد طاولة في الخارج,Dorim o masă afară,Kinti asztalt szeretnénk,Haluaisimme pöydän ulkona,Θέλουμε ένα τραπέζι έξω,Искаме маса навън,Vi vil gerne have et bord udenfor
 phrases.eat_order,I would like tea,أريد شايًا,Aș dori un ceai,Egy teát kérek,Haluaisin teetä,Θα ήθελα ένα τσάι,"Чай, моля",Jeg vil gerne have te
 phrases.eat_order,I would like coffee,أريد قهوة,Aș dori o cafea,Egy kávét kérek,Haluaisin kahvia,Θα ήθελα έναν καφέ,"Кафе, моля",Jeg vil gerne have kaffe
 phrases.eat_order,I would like some bread,أريد بعض الخبز,Aș dori puțină pâine,Egy kis kenyeret kérek,Haluaisin vähän leipää,Θα ήθελα λίγο ψωμί,"Малко хляб, моля",Jeg vil gerne have lidt brød
@@ -51,8 +51,8 @@ phrases.eat_diet,no onions please,بدون بصل من فضلك,Fără ceapă v�
 phrases.eat_diet,I prefer light food,أفضّل الطعام الخفيف,Prefer mâncarea ușoară,A könnyű ételeket szeretem,Pidän kevyestä ruoasta,Προτιμώ το ελαφρύ φαγητό,Предпочитам леко ядене,Jeg foretrækker let mad
 phrases.eat_bill,the soup was good,كان الحساء لذيذًا,Supa a fost bună,A leves jó volt,Keitto oli hyvää,Η σούπα ήταν καλή,Супата беше хубава,Suppen var god
 phrases.eat_bill,everything was lovely,كان كل شيء رائعًا,Totul a fost minunat,Minden csodálatos volt,Kaikki oli ihanaa,Όλα ήταν υπέροχα,Всичко беше чудесно,Alt var dejligt
-phrases.eat_bill,could we have a receipt,هل يمكننا الحصول على إيصال,Putem primi o chitanță,Kaphatnánk nyugtát,Saisimmeko kuitin,Μπορούμε να έχουμε μια απόδειξη,Може ли касова бележка,Må vi få en kvittering
-phrases.dir_ask,go back,ارجع إلى الخلف,Întoarce-te,Menjen vissza,Mene takaisin,Γυρίστε πίσω,Върнете се назад,Gå tilbage
+phrases.eat_bill,could we have a receipt,هل يمكننا الحصول على إيصال,Putem primi o chitanță,Kaphatnánk nyugtát,Saisimmeko kuitin,Μπορείτε να μας φέρετε μια απόδειξη,Може ли касова бележка,Må vi få en kvittering
+phrases.dir_ask,go back,ارجع,Întoarce-te,Menjen vissza,Mene takaisin,Γυρίστε πίσω,Върнете се назад,Gå tilbage
 phrases.dir_ask,cross the street,اعبر الشارع,Traversează strada,Menjen át az úton,Ylitä katu,Περάστε τον δρόμο,Пресечете улицата,Kryds gaden
 phrases.dir_ask,take the first street,اتجه إلى الشارع الأول,Ia prima stradă,Térjen be az első utcába,Käänny ensimmäiselle kadulle,Πάρτε τον πρώτο δρόμο,Завийте по първата улица,Tag den første gade
 phrases.transport,where is the ticket office,أين شباك التذاكر,Unde este casa de bilete,Hol van a jegypénztár,Missä lipunmyynti on,Πού είναι το εκδοτήριο εισιτηρίων,Къде е касата за билети,Hvor er billetkontoret
@@ -62,20 +62,20 @@ phrases.airport,where is passport control,أين مراقبة الجوازات,U
 phrases.airport,my bag is heavy,حقيبتي ثقيلة,Geanta mea este grea,Nehéz a táskám,Laukkuni on raskas,Η τσάντα μου είναι βαριά,Чантата ми е тежка,Min taske er tung
 phrases.airport,when does boarding start,متى يبدأ الصعود إلى الطائرة,Când începe îmbarcarea,Mikor kezdődik a beszállás,Milloin nousu alkaa,Πότε αρχίζει η επιβίβαση,Кога започва качването,Hvornår begynder boardingen
 phrases.hotel,I need a quiet room,أحتاج إلى غرفة هادئة,Am nevoie de o cameră liniștită,Csendes szobára van szükségem,Tarvitsen hiljaisen huoneen,Χρειάζομαι ένα ήσυχο δωμάτιο,Нужна ми е тиха стая,Jeg har brug for et roligt værelse
-phrases.hotel,where is the breakfast room,أين غرفة الفطور,Unde este sala de mic dejun,Hol van a reggeliző terem,Missä aamiaissali on,Πού είναι η αίθουσα πρωινού,Къде е залата за закуска,Hvor er morgenmadssalen
+phrases.hotel,where is the breakfast room,أين غرفة الفطور,Unde este sala de mic dejun,Hol van a reggelizőterem,Missä aamiaissali on,Πού είναι η αίθουσα πρωινού,Къде е залата за закуска,Hvor er morgenmadssalen
 phrases.hotel,could you wake me up at seven,هل يمكنك إيقاظي في الساعة السابعة,Mă puteți trezi la ora șapte,Fel tudna ébreszteni hétkor,Voisitteko herättää minut seitsemältä,Μπορείτε να με ξυπνήσετε στις επτά,Можете ли да ме събудите в седем,Kan I vække mig klokken syv
 phrases.sights,where is the park,أين الحديقة,Unde este parcul,Hol van a park,Missä puisto on,Πού είναι το πάρκο,Къде е паркът,Hvor er parken
 phrases.sights,is there a map,هل توجد خريطة,Există o hartă,Van térkép,Onko karttaa,Υπάρχει χάρτης,Има ли карта,Er der et kort
 phrases.sights,can I take pictures here,هل يمكنني التقاط صور هنا,Pot face poze aici,Itt lehet fényképezni,Saako täällä ottaa kuvia,Μπορώ να βγάλω φωτογραφίες εδώ,Може ли да се снима тук,Må jeg tage billeder her
 phrases.office,I am working from home,أعمل من المنزل,Lucrez de acasă,Otthonról dolgozom,Teen töitä kotona,Δουλεύω από το σπίτι,Работя от вкъщи,Jeg arbejder hjemmefra
 phrases.office,I need a short break,أحتاج إلى استراحة قصيرة,Am nevoie de o pauză scurtă,Rövid szünetre van szükségem,Tarvitsen lyhyen tauon,Χρειάζομαι ένα σύντομο διάλειμμα,Нужна ми е кратка почивка,Jeg har brug for en kort pause
-phrases.office,please call me back later,اتصل بي لاحقًا من فضلك,Sunați-mă mai târziu vă rog,"Kérem, hívjon vissza később",Soittakaa minulle myöhemmin,Καλέστε με αργότερα παρακαλώ,"Обадете ми се по-късно, моля",Ring til mig senere tak
+phrases.office,please call me back later,اتصل بي لاحقًا من فضلك,Sunați-mă mai târziu vă rog,"Kérem, hívjon vissza később",Soittakaa minulle takaisin myöhemmin,Καλέστε με αργότερα παρακαλώ,"Обадете ми се по-късно, моля",Ring til mig senere tak
 phrases.meeting,let us begin,لنبدأ,Să începem,Kezdjük el,Aloitetaan,Ας ξεκινήσουμε,Нека започнем,Lad os begynde
 phrases.meeting,I agree with this plan,أوافق على هذه الخطة,Sunt de acord cu acest plan,Egyetértek ezzel a tervvel,Olen samaa mieltä tästä suunnitelmasta,Συμφωνώ με αυτό το σχέδιο,Този план ме устройва,Jeg er enig i denne plan
 phrases.meeting,let us take a short break,لنأخذ استراحة قصيرة,Să facem o pauză scurtă,Tartsunk egy rövid szünetet,Pidetään lyhyt tauko,Ας κάνουμε ένα σύντομο διάλειμμα,Нека си починем малко,Lad os holde en kort pause
 phrases.class,please open your books,افتحوا كتبكم من فضلك,Deschideți cărțile vă rog,"Kérem, nyissák ki a könyveket",Avatkaa kirjat,Ανοίξτε τα βιβλία σας παρακαλώ,"Отворете книгите си, моля",Åbn jeres bøger tak
 phrases.class,can I ask a question,هل يمكنني طرح سؤال,Pot pune o întrebare,Kérdezhetek valamit,Saanko kysyä jotain,Μπορώ να κάνω μια ερώτηση,Мога ли да задам въпрос,Må jeg stille et spørgsmål
-phrases.class,please listen carefully,استمع جيدًا من فضلك,Ascultați cu atenție vă rog,"Kérem, figyelmesen hallgassák",Kuunnelkaa tarkasti,Ακούστε προσεκτικά παρακαλώ,"Слушайте внимателно, моля",Lyt godt efter tak
+phrases.class,please listen carefully,استمع جيدًا من فضلك,Ascultați cu atenție vă rog,"Kérem, figyeljenek figyelmesen",Kuunnelkaa tarkasti,Ακούστε προσεκτικά παρακαλώ,"Слушайте внимателно, моля",Lyt godt efter tak
 phrases.language_help,I understand a little,أفهم قليلًا,Înțeleg puțin,Egy kicsit értem,Ymmärrän vähän,Καταλαβαίνω λίγο,Разбирам малко,Jeg forstår lidt
 phrases.language_help,I do not know this word,لا أعرف هذه الكلمة,Nu cunosc acest cuvânt,Ezt a szót nem ismerem,En tunne tätä sanaa,Δεν ξέρω αυτή τη λέξη,Не знам тази дума,Jeg kender ikke dette ord
 phrases.language_help,how do you say thanks in your language,كيف تقول شكرًا بلغتك,Cum se spune mulțumesc în limba ta,Hogy mondják a köszönömöt a nyelveden,Miten kiitos sanotaan sinun kielelläsi,Πώς λέγεται το ευχαριστώ στη γλώσσα σας,Как се казва благодаря на вашия език,Hvordan siger man tak på dit sprog
@@ -84,7 +84,7 @@ phrases.pain,my arm hurts,ذراعي تؤلمني,Mă doare brațul,Fáj a karom
 phrases.pain,my tooth hurts,سني يؤلمني,Mă doare un dinte,Fáj a fogam,Hampaaseen sattuu,Με πονάει το δόντι,Боли ме зъбът,Jeg har ondt i tanden
 phrases.pharmacy,I need a bandage,أحتاج إلى ضمادة,Am nevoie de un bandaj,Kötszerre van szükségem,Tarvitsen sidettä,Χρειάζομαι έναν επίδεσμο,Нужна ми е превръзка,Jeg har brug for en bandage
 phrases.pharmacy,how should I use it,كيف أستعمله,Cum se folosește,Hogyan kell használni,Miten tätä käytetään,Πώς το χρησιμοποιώ,Как се използва,Hvordan bruger jeg det
-phrases.pharmacy,do you have cough syrup,هل لديكم شراب للسعال,Aveți sirop de tuse,Van köhögés elleni szirupjuk,Onko teillä yskänlääkettä,Έχετε σιρόπι για τον βήχα,Имате ли сироп за кашлица,Har I hostesaft
+phrases.pharmacy,do you have cough syrup,هل لديكم شراب للسعال,Aveți sirop de tuse,Van köhögés elleni szirupjuk,Onko teillä yskänsiirappia,Έχετε σιρόπι για τον βήχα,Имате ли сироп за кашлица,Har I hostesaft
 phrases.emergency,call for help,اطلبوا المساعدة,Strigă după ajutor,Kiáltson segítségért,Huutakaa apua,Φωνάξτε για βοήθεια,Викайте за помощ,Råb efter hjælp
 phrases.emergency,it is urgent,الأمر عاجل,Este urgent,Sürgős,Se on kiireellistä,Είναι επείγον,Спешно е,Det haster
 phrases.emergency,please come quickly,تعال بسرعة من فضلك,Vino repede te rog,"Kérem, jöjjön gyorsan",Tulkaa nopeasti,Ελάτε γρήγορα παρακαλώ,"Елате бързо, моля",Kom hurtigt tak
@@ -99,7 +99,7 @@ phrases.tech,the sound is too low,الصوت منخفض جدًا,Sunetul este pr
 phrases.tech,please update the app,حدّث التطبيق من فضلك,Actualizează aplicația te rog,"Kérlek, frissítsd az alkalmazást",Päivitä sovellus,Ενημερώστε την εφαρμογή παρακαλώ,"Обновете приложението, моля",Opdater appen tak
 phrases.feel,I need some sleep,أحتاج إلى النوم قليلًا,Am nevoie de somn,Szükségem van egy kis alvásra,Tarvitsen unta,Χρειάζομαι λίγο ύπνο,Нужен ми е сън,Jeg har brug for søvn
 phrases.feel,I feel calm,أشعر بالهدوء,Simt liniște,Nyugalmat érzek,Tunnen rauhaa,Νιώθω ηρεμία,Усещам спокойствие,Jeg føler mig rolig
-phrases.feel,I feel relaxed,أشعر بالراحة,Mă simt în largul meu,Kényelmesen érzem magam,Tunnen oloni rennoksi,Νιώθω άνετα,Чувствам се комфортно,Jeg føler mig afslappet
+phrases.feel,I feel relaxed,أشعر بالاسترخاء,Mă simt în largul meu,Kényelmesen érzem magam,Tunnen oloni rennoksi,Νιώθω χαλαρά,Чувствам се отпуснато,Jeg føler mig afslappet
 phrases.opinion,that sounds interesting,يبدو هذا مثيرًا للاهتمام,Sună interesant,Érdekesen hangzik,Kuulostaa mielenkiintoiselta,Ακούγεται ενδιαφέρον,Звучи интересно,Det lyder interessant
 phrases.opinion,it is up to you,الأمر لك,Depinde de tine,Rajtad múlik,Se on sinusta kiinni,Εξαρτάται από εσάς,Решението е ваше,Det er op til dig
 phrases.opinion,I have no preference,ليس لدي تفضيل,Nu am nicio preferință,Nincs preferenciám,Minulla ei ole mieltymystä,Δεν έχω προτίμηση,Нямам предпочитание,Jeg har ingen præference
@@ -111,7 +111,7 @@ phrases.invite,please join us,انضم إلينا من فضلك,Alătură-te nou
 phrases.invite,let us go together,لنذهب معًا,Să mergem împreună,Menjünk együtt,Mennään yhdessä,Ας πάμε μαζί,Да отидем заедно,Lad os gå sammen
 phrases.time_plans,what day is it,ما اليوم,Ce zi este azi,Milyen nap van ma,Mikä päivä on,Τι μέρα είναι σήμερα,Какъв ден е днес,Hvilken dag er det
 phrases.time_plans,I am free tomorrow,غدًا لدي وقت,Mâine am timp liber,Holnap van időm,Huomenna minulla on aikaa,Αύριο έχω χρόνο,Утре имам време,I morgen har jeg tid
-phrases.time_plans,we have plenty of time,لدينا وقت كافٍ,Avem mult timp,Rengeteg időnk van,Meillä on paljon aikaa,Έχουμε άφθονο χρόνο,Имаме много време,Vi har masser af tid
+phrases.time_plans,we have plenty of time,لدينا متسع كبير من الوقت,Avem mult timp,Rengeteg időnk van,Meillä on paljon aikaa,Έχουμε άφθονο χρόνο,Имаме много време,Vi har masser af tid
 phrases.weather,it is warm today,الجو دافئ اليوم,Azi este cald,Ma meleg van,Tänään on lämmin,Σήμερα ο καιρός είναι ζεστός,Днес е топло,Det er varmt i dag
 phrases.weather,the sky is clear,السماء صافية,Cerul este senin,Az ég tiszta,Taivas on selkeä,Ο ουρανός είναι καθαρός,Небето е ясно,Himlen er klar
 phrases.weather,it is very humid,الجو رطب جدًا,Este foarte umed,Nagyon párás van,On hyvin kosteaa,Έχει πολλή υγρασία,Много е влажно,Det er meget fugtigt

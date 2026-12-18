@@ -33,7 +33,7 @@ phrases.wishes,get well soon,تمنياتي بالشفاء العاجل,祝你�
 phrases.wishes,happy new year,عام جديد سعيد,新年快樂
 phrases.wishes,have a good trip,رحلة سعيدة,一路平安
 phrases.wishes,all the best for the future,أتمنى لك كل الخير في المستقبل,祝你前程似錦
-phrases.wishes,wishing you a speedy recovery,أتمنى لك شفاءً سريعًا,祝您儘快康復
+phrases.wishes,wishing you a speedy recovery,أتمنى لك شفاءً سريعًا,祝您盡快康復
 phrases.wishes,warmest congratulations on your success,أحرّ التهاني بنجاحك,衷心祝賀你取得成功
 phrases.thanks,many thanks,شكرًا جزيلًا,非常感謝
 phrases.thanks,thanks a lot,شكرًا لك كثيرًا,多謝
@@ -98,11 +98,11 @@ phrases.shop_pay,can I have a receipt,هل يمكنني الحصول على إي
 phrases.shop_pay,where do I pay,أين أدفع,在哪裡付款
 phrases.shop_pay,can you wrap it as a gift,هل يمكنك تغليفه كهدية,能幫我包成禮物嗎
 phrases.shop_pay,could you deliver it to my address,هل يمكنك توصيله إلى عنواني,能送到我的地址嗎
-phrases.shop_pay,there seems to be a mistake in the bill,يبدو أن هناك خطأ في الفاتورة,賬單好像有錯誤
+phrases.shop_pay,there seems to be a mistake in the bill,يبدو أن هناك خطأ في الفاتورة,帳單好像有錯誤
 phrases.eat_table,a table for four please,طاولة لأربعة أشخاص من فضلك,請給我們四位的桌子
 phrases.eat_table,a table for two please,طاولة لشخصين من فضلك,請給我們兩位的桌子
 phrases.eat_table,I have a reservation,لدي حجز,我訂了位
-phrases.eat_table,can I see the menu,هل يمكنني رؤية القائمة,能看一下選單嗎
+phrases.eat_table,can I see the menu,هل يمكنني رؤية القائمة,能看一下菜單嗎
 phrases.eat_table,can we sit by the window,هل يمكننا الجلوس قرب النافذة,我們能坐窗邊嗎
 phrases.eat_table,do you have a free table,هل لديكم طاولة شاغرة,有空桌嗎
 phrases.eat_table,how long is the wait,كم مدة الانتظار,要等多久
@@ -117,7 +117,7 @@ phrases.eat_order,what is the dish of the day,ما طبق اليوم,今天的�
 phrases.eat_order,what is in this dish,ما مكونات هذا الطبق,這道菜裡有什麼
 phrases.eat_order,can I have a few more minutes,هل يمكنني الحصول على بضع دقائق أخرى,能再給我幾分鐘嗎
 phrases.eat_order,could we have some more bread please,هل يمكننا الحصول على المزيد من الخبز من فضلك,能再來點麵包嗎
-phrases.eat_order,I would like to order for the table,أود أن أطلب للطاولة,我們想點菜
+phrases.eat_order,I would like to order for the table,أود أن أطلب للطاولة,我想幫大家點菜
 phrases.eat_diet,I do not eat meat,لا آكل اللحوم,我不吃肉
 phrases.eat_diet,does it contain eggs,هل يحتوي على بيض,裡面有蛋嗎
 phrases.eat_diet,I cannot eat dairy,لا أستطيع تناول منتجات الألبان,我不能吃乳製品
@@ -139,30 +139,30 @@ phrases.dir_ask,which way is the city center,أين الطريق إلى وسط �
 phrases.dir_ask,could you tell me the way to,هل يمكنك أن تدلني على الطريق إلى,請問去…怎麼走
 phrases.transport,one ticket please,تذكرة واحدة من فضلك,請給我一張票
 phrases.transport,is this seat free,هل هذا المقعد شاغر,這個座位有人嗎
-phrases.transport,which bus goes to,أي حافلة تذهب إلى,哪路公交車去…
-phrases.transport,where is the bus stop,أين موقف الحافلة,公交車站在哪裡
+phrases.transport,which bus goes to,أي حافلة تذهب إلى,哪路公車去…
+phrases.transport,where is the bus stop,أين موقف الحافلة,公車站在哪裡
 phrases.transport,please take me to this address,من فضلك خذني إلى هذا العنوان,請送我到這個地址
 phrases.transport,what time does the train leave,متى يغادر القطار,火車幾點出發
 phrases.transport,does this train stop at,هل يتوقف هذا القطار في,這趟火車停…嗎
 phrases.transport,how much is the fare,كم سعر التذكرة,車費多少錢
-phrases.transport,I would like a return ticket,أريد تذكرة ذهاب وعودة,我要一張往返票
+phrases.transport,I would like a return ticket,أريد تذكرة ذهاب وعودة,我要一張來回票
 phrases.transport,we missed our connection,فاتتنا رحلة الربط,我們錯過了轉乘
 phrases.transport,could you let me know when we arrive,هل يمكنك إخباري عند وصولنا,到了請告訴我一聲
-phrases.airport,where is the gate,أين البوابة,登機口在哪裡
+phrases.airport,where is the gate,أين البوابة,登機門在哪裡
 phrases.airport,here is my passport,هذا جواز سفري,這是我的護照
 phrases.airport,my flight is delayed,رحلتي متأخرة,我的航班延誤了
 phrases.airport,I have nothing to declare,ليس لدي ما أصرّح به,我沒有需要申報的物品
-phrases.airport,where is the baggage claim,أين استلام الأمتعة,行李提取處在哪裡
+phrases.airport,where is the baggage claim,أين استلام الأمتعة,行李提領處在哪裡
 phrases.airport,what time is boarding,متى موعد الصعود إلى الطائرة,幾點登機
 phrases.airport,I have a connecting flight,لدي رحلة ربط,我有轉機航班
-phrases.airport,I need to change my flight,أحتاج إلى تغيير رحلتي,我需要改簽航班
+phrases.airport,I need to change my flight,أحتاج إلى تغيير رحلتي,我需要更改航班
 phrases.office,I am at work,أنا في العمل,我在上班
 phrases.office,can we talk later,هل يمكننا التحدث لاحقًا,我們可以晚點再談嗎
 phrases.office,I have a meeting,لدي اجتماع,我有個會議
 phrases.office,I am busy right now,أنا مشغول الآن,我現在很忙
 phrases.office,the deadline is tomorrow,الموعد النهائي غدًا,截止日期是明天
 phrases.office,could you send me the file,هل يمكنك إرسال الملف إليّ,能把檔案發給我嗎
-phrases.office,I will send you an email,سأرسل لك بريدًا إلكترونيًا,我會給您發郵件
+phrases.office,I will send you an email,سأرسل لك بريدًا إلكترونيًا,我會給您寄電子郵件
 phrases.office,let us schedule a meeting,لنحدد موعدًا للاجتماع,我們約個會議吧
 phrases.office,I need more time to finish this,أحتاج إلى مزيد من الوقت لإنهاء هذا,我需要更多時間完成這個
 phrases.office,I will get back to you soon,سأعود إليك قريبًا,我很快會回覆您
@@ -172,7 +172,7 @@ phrases.meeting,let us start the meeting,لنبدأ الاجتماع,我們開�
 phrases.meeting,please find the report attached,تجدون التقرير مرفقًا,報告見附件
 phrases.meeting,thank you for joining us,شكرًا لانضمامكم إلينا,感謝您參加
 phrases.meeting,let me summarize the main points,دعني ألخّص النقاط الرئيسية,讓我總結一下要點
-phrases.meeting,I would welcome your feedback,يسعدني سماع ملاحظاتك,歡迎您提出反饋
+phrases.meeting,I would welcome your feedback,يسعدني سماع ملاحظاتك,歡迎您提出回饋
 phrases.meeting,I would like to draw your attention to,أود أن ألفت انتباهكم إلى,請注意…
 phrases.meeting,let us move on to the next point,لننتقل إلى النقطة التالية,我們進入下一個議題
 phrases.class,I do not understand,لا أفهم,我不明白
@@ -204,7 +204,7 @@ phrases.pain,I have been feeling tired lately,أشعر بالتعب مؤخرًا
 phrases.pain,could you give me something for the pain,هل يمكنك إعطائي شيئًا للألم,能給我點止痛的藥嗎
 phrases.pharmacy,I have an appointment,لدي موعد,我有預約
 phrases.pharmacy,I need some medicine,أحتاج إلى دواء,我需要藥
-phrases.pharmacy,where is the pharmacy,أين الصيدلية,藥店在哪裡
+phrases.pharmacy,where is the pharmacy,أين الصيدلية,藥局在哪裡
 phrases.pharmacy,how often should I take it,كم مرة يجب أن أتناوله,我該多久吃一次
 phrases.pharmacy,should I rest,هل عليّ أن أرتاح,我需要休息嗎
 phrases.pharmacy,are there any side effects,هل هناك آثار جانبية,有副作用嗎
@@ -229,7 +229,7 @@ phrases.call,I cannot hear you well,لا أسمعك جيدًا,我聽不清楚
 phrases.call,I am calling about,أتصل بخصوص,我打電話是關於…
 phrases.call,could you tell him I called,هل يمكنك إخباره أنني اتصلت,能告訴他我來過電話嗎
 phrases.message,I will text you,سأرسل لك رسالة,我給你發訊息
-phrases.message,please reply,من فضلك أجب,請回復
+phrases.message,please reply,من فضلك أجب,請回覆
 phrases.message,send me a message,أرسل لي رسالة,給我發個訊息
 phrases.message,I am on my way,أنا في الطريق,我在路上了
 phrases.message,I will send it now,سأرسله الآن,我現在就發
@@ -243,7 +243,7 @@ phrases.tech,the internet is not working,الإنترنت لا يعمل,網路�
 phrases.tech,what is the wifi password,ما كلمة مرور الواي فاي,無線網路密碼是什麼
 phrases.tech,I forgot my password,نسيت كلمة المرور,我忘了密碼
 phrases.tech,I need to charge my phone,أحتاج إلى شحن هاتفي,我需要給手機充電
-phrases.tech,the app keeps crashing,التطبيق يتوقف باستمرار,應用一直崩潰
+phrases.tech,the app keeps crashing,التطبيق يتوقف باستمرار,應用程式一直當機
 phrases.tech,could you help me connect to the wifi,هل يمكنك مساعدتي في الاتصال بالواي فاي,能幫我連上無線網路嗎
 phrases.feel,I am happy,أنا سعيد,我很開心
 phrases.feel,I am hungry,أنا جائع,我餓了
@@ -256,7 +256,7 @@ phrases.feel,I am excited about,أنا متحمس بشأن,我對…很期待
 phrases.feel,I am looking forward to it,أتطلع إليه بشوق,我很期待
 phrases.feel,I am a bit nervous,أنا متوتر قليلًا,我有點緊張
 phrases.feel,I feel much better now,أشعر بتحسن كبير الآن,我現在感覺好多了
-phrases.opinion,I think so,أعتقد ذلك,我也這麼認為
+phrases.opinion,I think so,أعتقد ذلك,我認為是這樣
 phrases.opinion,I prefer this one,أفضّل هذا,我更喜歡這個
 phrases.opinion,what do you think,ما رأيك,你怎麼看
 phrases.opinion,I do not think so,لا أعتقد ذلك,我不這麼認為
@@ -308,7 +308,7 @@ phrases.weather,the weather is lovely today,الطقس جميل اليوم,今�
 phrases.weather,it looks like it will rain,يبدو أنها ستمطر,看起來要下雨了
 phrases.weather,it is supposed to clear up later,من المتوقع أن يصفو الجو لاحقًا,據說待會兒會放晴
 phrases.home_talk,dinner is ready,العشاء جاهز,晚飯好了
-phrases.home_talk,I am home,أنا في البيت,我回家了
+phrases.home_talk,I am home,أنا في البيت,我在家
 phrases.home_talk,where are my keys,أين مفاتيحي,我的鑰匙在哪裡
 phrases.home_talk,can you open the window,هل يمكنك فتح النافذة,你能開一下窗戶嗎
 phrases.home_talk,please turn off the light,من فضلك أطفئ الضوء,請把燈關掉
@@ -323,7 +323,7 @@ phrases.routine_talk,I walk to work,أمشي إلى العمل,我走路去上�
 phrases.routine_talk,I go to bed early,أنام مبكرًا,我睡得早
 phrases.routine_talk,I have breakfast at eight,أتناول الفطور في الثامنة,我八點吃早飯
 phrases.routine_talk,I take a shower in the morning,أستحم في الصباح,我早上洗澡
-phrases.routine_talk,I try to exercise every day,أحاول ممارسة الرياضة كل يوم,我儘量每天鍛鍊
+phrases.routine_talk,I try to exercise every day,أحاول ممارسة الرياضة كل يوم,我儘量每天運動
 phrases.routine_talk,I usually get home around six,أصل إلى البيت عادةً نحو السادسة,我通常六點左右到家
 phrases.routine_talk,I am trying to get into a routine,أحاول بناء روتين ثابت,我在努力養成規律
 phrases.routine_talk,I like to plan my day the night before,أحب أن أخطط ليومي في الليلة السابقة,我喜歡前一晚規劃第二天

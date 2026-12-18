@@ -1,0 +1,284 @@
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
+
+import '../../../app/localization/app_format.dart';
+import '../../../core/design_system/app_theme.dart';
+import '../../../core/design_system/tokens.dart';
+import '../domain/code_labels.dart';
+import '../domain/content_manifest.dart';
+import '../domain/record_access.dart';
+import 'learn_widgets.dart';
+import 'questions.dart';
+import 'section_common.dart';
+
+/// Dialogues by situation, and graded texts with their questions.
+///
+/// The reader in the app is for the learner's own imported texts, with its
+/// own storage and annotations; putting a downloaded text there would copy
+/// content into user rows, which the whole architecture avoids. So the
+/// text is read here, in its own direction, and only the progress row is
+/// the learner's.
+class ConversationsScreen extends ConsumerWidget {
+  const ConversationsScreen({super.key, required this.contentCode, required this.backTag});
+
+  final String contentCode;
+  final String backTag;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final args = SectionArgs(contentCode, backTag);
+    return SectionList(
+      args: args,
+      section: ContentSection.conversations,
+      title: context.l10n.secConversations,
+      searchText: (r) => '${r.s('title') ?? ''} ${r.s('section_sub') ?? ''}',
+      groupOf: (r) => codeLabel('conversations', r.s('section_main'), args.backCode),
+      tile: (c, ref, r) => MaterialTile(
+        key: Key('learnDialogue_${r.s('dialogue_id')}'),
+        text: r.s('title') ?? '',
+        tag: args.tag,
+        // The scenario's own title in the explanation language, shipped by
+        // the builder from the inventory. The sub-code it replaces
+        // (`accessible_travel`) named the same thing to nobody.
+        caption: codeCaption([r.cefr, r.explained('scenario_title', args.backCode)?.text]),
+        trailing: const [Icon(Icons.chevron_right_rounded)],
+        onTap: () => openDetail(c, _DialoguePage(args: args, record: r)),
+      ),
+    );
+  }
+}
+
+class _DialoguePage extends ConsumerWidget {
+  const _DialoguePage({required this.args, required this.record});
+
+  final SectionArgs args;
+  final Rec record;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final l10n = context.l10n;
+    return DetailPage(
+      title: record.s('title') ?? l10n.secConversations,
+      children: [
+        ...dialogueBody(context, args, record),
+        const SizedBox(height: Space.md),
+        FilledButton(
+          onPressed: () {
+            recordProgress(
+              ref,
+              args,
+              ContentSection.conversations,
+              record.s('dialogue_id') ?? '',
+            );
+            Navigator.of(context).pop();
+          },
+          child: Text(l10n.actionDone),
+        ),
+      ],
+    );
+  }
+}
+
+/// One dialogue without its page furniture. Dialogues carry key phrases
+/// but no gloss and no comprehension questions, so the lesson player can
+/// present one and record progress, and it schedules nothing: inventing a
+/// question the data does not support would be worse than saying so.
+List<Widget> dialogueBody(BuildContext context, SectionArgs args, Rec record) {
+    final l10n = context.l10n;
+    final roles = {for (final r in record.maps('roles')) r.s('key'): r.s('label')};
+    final first = record.maps('roles').firstOrNull?.s('key');
+    return [
+        if (record.s('register_note') case final n?)
+          Directed(n, tag: 'ar', style: context.text.bodyMedium),
+        const SizedBox(height: Space.md),
+        for (final turn in record.maps('turns'))
+          Directionality(
+            textDirection: directionOfTag(args.tag),
+            child: Align(
+            // Speakers alternate sides in the dialogue's own direction, so
+            // an Arabic dialogue starts from the right like Arabic does.
+            alignment: turn.s('speaker') == first
+                ? AlignmentDirectional.centerStart
+                : AlignmentDirectional.centerEnd,
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(maxWidth: 520),
+              child: DetailCard(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    if (roles[turn.s('speaker')] case final role?)
+                      Text(
+                        role,
+                        style: context.text.labelMedium?.copyWith(color: context.lux.ink3),
+                      ),
+                    Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Expanded(child: Directed(turn.s('text') ?? '', tag: args.tag)),
+                        // One turn at a time, with the full tag. Playing the
+                        // whole dialogue in one voice would blur who says what.
+                        SpeakButton(text: turn.s('text') ?? '', tag: args.tag),
+                      ],
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+          ),
+        if (record.strings('key_expressions').isNotEmpty) ...[
+          DetailHeading(l10n.learnKeyPhrases),
+          for (final (i, phrase) in record.strings('key_expressions').indexed)
+            MaterialTile(
+              key: Key('learnKeyPhrase_$i'),
+              text: phrase,
+              tag: args.tag,
+              trailing: [
+                RecordActions(
+                  args: args,
+                  section: ContentSection.conversations,
+                  itemId: '${record.s('dialogue_id')}#k$i',
+                  front: phrase,
+                  // The dialogue title is the context the phrase came from;
+                  // the data carries no gloss, and inventing one is worse.
+                  back: record.s('title') ?? '',
+                  backTextTag: args.tag,
+                ),
+              ],
+            ),
+        ],
+    ];
+}
+
+class GradedTextsScreen extends ConsumerWidget {
+  const GradedTextsScreen({super.key, required this.contentCode, required this.backTag});
+
+  final String contentCode;
+  final String backTag;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final args = SectionArgs(contentCode, backTag);
+    return SectionList(
+      args: args,
+      section: ContentSection.gradedTexts,
+      title: context.l10n.secTexts,
+      searchText: (r) => '${r.s('title') ?? ''} ${r.s('body') ?? ''}',
+      tile: (c, ref, r) => MaterialTile(
+        key: Key('learnText_${r.s('text_id')}'),
+        text: r.s('title') ?? '',
+        tag: args.tag,
+        caption: [
+          ?r.cefr,
+          c.l10n.learnQuestionsCount(r.maps('questions').length),
+        ].join(' · '),
+        trailing: const [Icon(Icons.chevron_right_rounded)],
+        onTap: () => openDetail(c, TextPage(args: args, record: r)),
+      ),
+    );
+  }
+}
+
+/// One text, read paragraph by paragraph, then its questions.
+class TextPage extends ConsumerWidget {
+  const TextPage({
+    super.key,
+    required this.args,
+    required this.record,
+    this.section = ContentSection.gradedTexts,
+    this.itemId,
+    this.title,
+  });
+
+  final SectionArgs args;
+  final Rec record;
+  final ContentSection section;
+  final String? itemId;
+  final String? title;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final id = itemId ?? record.s('text_id') ?? '';
+    return DetailPage(
+      title: title ?? record.s('title') ?? '',
+      children: [
+        TextBody(args: args, record: record, section: section, itemId: id),
+        if (record.maps('questions').isEmpty)
+          FilledButton(
+            onPressed: () {
+              recordProgress(ref, args, section, id);
+              Navigator.of(context).pop();
+            },
+            child: Text(context.l10n.actionDone),
+          ),
+      ],
+    );
+  }
+}
+
+/// The text and its questions, shared by the page and the lesson player.
+///
+/// Answering the questions is what schedules a text, an episode or a track
+/// reading, and [onGraded] only tells a surrounding player that it
+/// happened. The recording stays here, once, so a player cannot schedule
+/// the same answers a second time by remembering to.
+class TextBody extends ConsumerWidget {
+  const TextBody({
+    super.key,
+    required this.args,
+    required this.record,
+    this.section = ContentSection.gradedTexts,
+    this.itemId,
+    this.onGraded,
+  });
+
+  final SectionArgs args;
+  final Rec record;
+  final ContentSection section;
+  final String? itemId;
+  final void Function(int correct, int total)? onGraded;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final body = record.s('body') ?? '';
+    final id = itemId ?? record.s('text_id') ?? '';
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        if (record.s('recap') case final r?)
+          Padding(
+            padding: const EdgeInsets.only(bottom: Space.md),
+            child: Directed(r, tag: args.tag, style: context.text.bodyMedium),
+          ),
+        for (final paragraph in body.split('\n\n'))
+          Padding(
+            padding: const EdgeInsets.only(bottom: Space.md),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Expanded(
+                  child: Directed(
+                    paragraph.trim(),
+                    tag: args.tag,
+                    style: context.text.bodyLarge?.copyWith(height: 1.7),
+                  ),
+                ),
+                // Paragraph by paragraph: a whole text in one utterance
+                // cannot be paused, repeated or followed.
+                SpeakButton(text: paragraph.trim(), tag: args.tag),
+              ],
+            ),
+          ),
+        Questions(
+          questions: record.maps('questions'),
+          tag: args.tag,
+          backCode: args.backCode,
+          onDone: (correct, total) {
+            recordProgress(ref, args, section, id, correct: correct, total: total);
+            onGraded?.call(correct, total);
+          },
+        ),
+      ],
+    );
+  }
+}

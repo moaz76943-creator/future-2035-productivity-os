@@ -19,9 +19,9 @@ home.furniture,curtain,zasłona
 home.furniture,cushion,poduszka dekoracyjna
 home.furniture,bench,ławka
 home.furniture,cupboard,kredens
-home.furniture,crib,kołyska
+home.furniture,crib,łóżeczko dziecięce
 home.furniture,hanger,wieszak
-home.furniture,shoe rack,szafka na buty
+home.furniture,shoe rack,stojak na buty
 home.furniture,nightstand,szafka nocna
 home.house_rooms,living room,salon
 home.house_rooms,bedroom,sypialnia
@@ -49,7 +49,7 @@ home.house_rooms,wall,ściana
 home.house_rooms,window sill,parapet
 home.tools_repair,hammer,młotek
 home.tools_repair,screwdriver,śrubokręt
-home.tools_repair,wrench,klucz francuski
+home.tools_repair,wrench,klucz
 home.tools_repair,pliers,szczypce
 home.tools_repair,saw,piła
 home.tools_repair,drill,wiertarka
@@ -101,8 +101,8 @@ home.bedding_laundry,bed sheet,prześcieradło
 home.bedding_laundry,mattress,materac
 home.bedding_laundry,quilt,kołdra pikowana
 home.bedding_laundry,pillowcase,poszewka
-home.bedding_laundry,duvet,puchowa kołdra
-home.bedding_laundry,detergent,proszek do prania
+home.bedding_laundry,duvet,kołdra
+home.bedding_laundry,detergent,środek piorący
 home.bedding_laundry,washing machine,pralka
 home.bedding_laundry,clothesline,sznur na bieliznę
 home.bedding_laundry,clothes peg,klamerka
@@ -133,7 +133,7 @@ home.cooking_tools,tongs,szczypce kuchenne
 home.cooking_tools,peeler,obieraczka
 home.cooking_tools,baking tray,blacha do pieczenia
 home.cooking_tools,lid,pokrywka
-home.cooking_tools,mortar and pestle,moździerz
+home.cooking_tools,mortar and pestle,moździerz z tłuczkiem
 home.cooking_tools,oven mitt,rękawica kuchenna
 home.cooking_tools,blender,blender
 home.cooking_tools,strainer,sitko
@@ -161,11 +161,11 @@ home.decor_light,light bulb,żarówka
 home.decor_light,chandelier,żyrandol
 home.decor_light,candle,świeca
 home.decor_light,vase,wazon
-home.decor_light,picture frame,ramka na zdjęcia
+home.decor_light,picture frame,rama obrazu
 home.decor_light,painting,obraz
 home.decor_light,wallpaper,tapeta
 home.decor_light,clock,zegar
-home.decor_light,rug,chodnik
+home.decor_light,rug,dywanik
 home.decor_light,flower pot,doniczka
 home.decor_light,night light,lampka nocna
 home.decor_light,lantern,latarnia
@@ -205,7 +205,7 @@ life.dairy_bakery,butter,masło
 life.dairy_bakery,cheese,ser
 life.dairy_bakery,yogurt,jogurt
 life.dairy_bakery,cream,śmietana
-life.dairy_bakery,cake,tort
+life.dairy_bakery,cake,ciasto
 life.dairy_bakery,biscuit,herbatnik
 life.dairy_bakery,toast,grzanka
 life.dairy_bakery,bun,bułka
@@ -214,7 +214,7 @@ life.dairy_bakery,flour,mąka
 life.dairy_bakery,dough,ciasto
 life.dairy_bakery,bakery,piekarnia
 life.dairy_bakery,pie,placek
-life.dairy_bakery,muffin,babeczka
+life.dairy_bakery,muffin,muffinka
 life.dairy_bakery,baguette,bagietka
 life.dairy_bakery,flatbread,podpłomyk
 life.dairy_bakery,fresh cheese,twaróg
@@ -243,7 +243,7 @@ life.meat_fish,turkey,indyk
 life.meat_fish,sardine,sardynka
 life.meat_fish,crab,krab
 life.meat_fish,fish fillet,filet rybny
-life.meat_fish,bone broth,rosół kostny
+life.meat_fish,bone broth,bulion kostny
 life.meat_fish,halal meat,mięso halal
 life.meat_fish,fresh fish,świeża ryba
 life.meat_fish,frozen meat,mięso mrożone
@@ -383,7 +383,7 @@ life.personality,shy,nieśmiały
 life.personality,lazy,leniwy
 life.personality,hardworking,pracowity
 life.personality,calm,spokojny
-life.personality,curious,ciekawski
+life.personality,curious,ciekawy
 life.personality,careful,ostrożny
 life.personality,creative,kreatywny
 life.personality,modest,skromny
@@ -455,7 +455,7 @@ life.hobbies,hiking,wędrówki
 life.hobbies,cycling,kolarstwo
 life.hobbies,swimming,pływanie
 life.hobbies,chess,szachy
-life.hobbies,puzzle,łamigłówka
+life.hobbies,puzzle,układanka
 life.hobbies,collecting,kolekcjonowanie
 life.hobbies,knitting,dziergenie
 life.hobbies,sewing,szycie
@@ -478,7 +478,7 @@ life.kids_play,swing,huśtawka
 life.kids_play,playground,plac zabaw
 life.kids_play,kite,latawiec
 life.kids_play,balloon,balon
-life.kids_play,crayon,kredka woskowa
+life.kids_play,crayon,kredka
 life.kids_play,coloring book,kolorowanka
 life.kids_play,story,bajka
 life.kids_play,hide and seek,chowany
@@ -536,7 +536,7 @@ life.senses,smooth,gładki
 life.senses,hot,gorący
 life.senses,cold,zimny
 life.senses,fragrant,pachnący
-life.senses,bright light,ostre światło
+life.senses,bright light,jasne światło
 life.senses,sound,dźwięk
 life.senses,color,kolor
 life.senses,blurry,rozmazany
@@ -648,7 +648,7 @@ study.phone_comm,ring,zadzwonić
 study.phone_comm,answer the phone,odebrać telefon
 study.phone_comm,hang up,rozłączyć się
 study.phone_comm,busy line,zajęta linia
-study.phone_comm,wrong number,pomyłka
+study.phone_comm,wrong number,zły numer
 study.phone_comm,speak slowly,mów wolniej
 study.phone_comm,repeat please,powtórz proszę
 study.phone_comm,call back,oddzwonić
@@ -703,8 +703,8 @@ study.prepositions,from,od
 study.prepositions,to,do
 study.prepositions,for,dla
 study.prepositions,about,o
-study.prepositions,before,wcześniej
-study.prepositions,after,potem
+study.prepositions,before,przed
+study.prepositions,after,po
 study.prepositions,during,podczas
 study.prepositions,until,aż do
 study.prepositions,across,przez
@@ -726,7 +726,7 @@ study.verbs_motion,stop,zatrzymać się
 study.verbs_motion,follow,podążać
 study.verbs_motion,go across,przejść
 study.verbs_motion,fall,spadać
-study.verbs_motion,rise,wstać
+study.verbs_motion,rise,wznosić się
 study.verbs_motion,move,poruszać się
 study.verbs_motion,travel,podróżować
 study.verbs_motion,fly,latać
@@ -795,7 +795,7 @@ study.documents,envelope,koperta
 study.documents,stamp,pieczęć
 study.documents,copy,kopia
 study.documents,original,oryginał
-study.documents,application form,podanie
+study.documents,application form,formularz wniosku
 study.documents,address,adres
 study.documents,year of birth,rok urodzenia
 study.documents,name,imię
@@ -942,7 +942,7 @@ study.calendar,second,sekunda
 study.calendar,noon,południe
 study.calendar,midnight,północ
 study.calendar,calendar,kalendarz
-study.calendar,day of the month,data
+study.calendar,day of the month,dzień miesiąca
 study.calendar,holiday,święto
 study.calendar,Ramadan,ramadan
 study.calendar,Eid,id
@@ -971,7 +971,7 @@ world.geography,east,wschód
 world.geography,west,zachód
 world.geography,globe,globus
 world.water_sea,wave,fala
-world.water_sea,tide,przypływ
+world.water_sea,tide,pływ
 world.water_sea,salt water,słona woda
 world.water_sea,fresh water,słodka woda
 world.water_sea,spring,źródło
@@ -1053,7 +1053,7 @@ world.plants_trees,plant,roślina
 world.farm,farm,gospodarstwo
 world.farm,farmer,rolnik
 world.farm,field,pole
-world.farm,crop,plon
+world.farm,crop,uprawa
 world.farm,harvest,żniwa
 world.farm,plow,orać
 world.farm,tractor,traktor
@@ -1131,7 +1131,7 @@ world.buildings_places,mosque,meczet
 world.buildings_places,library,biblioteka
 world.buildings_places,post office,poczta
 world.buildings_places,police station,komisariat
-world.buildings_places,fire station,straż pożarna
+world.buildings_places,fire station,remiza strażacka
 world.buildings_places,market place,plac targowy
 world.buildings_places,park,park
 world.buildings_places,museum,muzeum
@@ -1177,7 +1177,7 @@ world.airport,boarding pass,karta pokładowa
 world.airport,luggage,bagaż
 world.airport,suitcase,walizka
 world.airport,passport control,kontrola paszportowa
-world.airport,customs,urząd celny
+world.airport,customs,kontrola celna
 world.airport,gate,bramka
 world.airport,runway,pas startowy
 world.airport,pilot,pilot
@@ -1207,7 +1207,7 @@ world.hotel_tourism,souvenir,pamiątka
 world.hotel_tourism,postcard,pocztówka
 world.hotel_tourism,sightseeing,zwiedzanie
 world.hotel_tourism,camera,kamera
-world.hotel_tourism,map,plan miasta
+world.hotel_tourism,map,mapa
 world.hotel_tourism,vacation,urlop
 world.hotel_tourism,check out,wymeldować się
 world.hotel_tourism,room for one,pokój jednoosobowy
@@ -1243,11 +1243,11 @@ world.sports_fitness,sweat,pot
 world.sports_fitness,warm up,rozgrzewka
 world.sports_fitness,fit,w formie
 world.professions,doctor,lekarz
-world.professions,teacher,pedagog
+world.professions,teacher,nauczyciel
 world.professions,engineer,inżynier
 world.professions,farmer,rolnik
 world.professions,driver,kierowca
-world.professions,pilot,lotnik
+world.professions,pilot,pilot
 world.professions,nurse,pielęgniarz
 world.professions,lawyer,prawnik
 world.professions,judge,sędzia
@@ -1292,7 +1292,7 @@ world.workplace_tools,wheelbarrow,taczka
 world.workplace_tools,workbench,stół warsztatowy
 world.safety,danger,niebezpieczeństwo
 world.safety,safe,bezpieczny
-world.safety,careful,ostrożnie
+world.safety,careful,ostrożny
 world.safety,fire,pożar
 world.safety,fire extinguisher,gaśnica
 world.safety,emergency exit,wyjście ewakuacyjne
@@ -1310,7 +1310,7 @@ world.safety,green light,zielone światło
 world.safety,speed limit,ograniczenie prędkości
 world.safety,accident,wypadek
 world.safety,lost,zgubiony
-world.safety,slippery,ślisko
+world.safety,slippery,śliski
 world.safety,do not touch,nie dotykać
 world.safety,no entry,zakaz wjazdu
 world.safety,careful driving,ostrożna jazda
@@ -1320,7 +1320,7 @@ world.directions,straight,prosto
 world.directions,up,w górę
 world.directions,down,w dół
 world.directions,here,tu
-world.directions,there,tamże
+world.directions,there,tam
 world.directions,far,daleko
 world.directions,near,niedaleko
 world.directions,corner,róg
@@ -1413,10 +1413,10 @@ world.farm_pets,cat,kot
 world.farm_pets,dog,pies
 world.farm_pets,horse,koń
 world.farm_pets,donkey,osioł
-world.farm_pets,cow farm,krowa mleczna
+world.farm_pets,cow farm,krowa
 world.farm_pets,buffalo,bawół
-world.farm_pets,goat farm,kozioł
-world.farm_pets,sheep farm,baran
+world.farm_pets,goat farm,koza
+world.farm_pets,sheep farm,owca
 world.farm_pets,rooster,kogut
 world.farm_pets,duck,kaczka
 world.farm_pets,goose,gęś
@@ -1501,7 +1501,7 @@ life.relationships,girl,dziewczynka
 life.relationships,baby,niemowlę
 life.relationships,child,dziecko
 life.relationships,adult,dorosły
-life.relationships,elder,starzec
+life.relationships,elder,osoba starsza
 life.relationships,people,ludzie
 life.relationships,person,osoba
 life.relationships,family,rodzina
@@ -1536,7 +1536,7 @@ study.verbs_daily,break,łamać
 study.verbs_daily,fix,naprawiać
 study.verbs_daily,cut,ciąć
 study.verbs_daily,wash,myć
-study.verbs_daily,cook meal,gotować obiad
+study.verbs_daily,cook meal,gotować posiłek
 study.verbs_daily,eat,jeść
 study.verbs_daily,drink,pić
 study.verbs_daily,sleep,spać
@@ -1612,7 +1612,7 @@ life.spices_grains,baking powder,proszek do pieczenia
 life.spices_grains,sesame,sezam
 life.spices_grains,saffron spice,szafran
 life.spices_grains,ginger root,imbir
-life.spices_grains,garlic clove,czosnek
+life.spices_grains,garlic clove,ząbek czosnku
 life.spices_grains,cooking oil,olej spożywczy
 life.clothing,shirt,koszula
 life.clothing,trousers,spodnie
@@ -1638,7 +1638,7 @@ life.clothing,cap,czapka
 life.clothing,raincoat,płaszcz przeciwdeszczowy
 life.clothing,gloves clothing,rękawiczki
 life.clothing,umbrella,parasol
-life.clothing,uniform clothing,mundurek szkolny
+life.clothing,uniform clothing,mundur
 home.furniture,sofa bed,rozkładana sofa
 home.furniture,bunk bed,łóżko piętrowe
 home.furniture,dressing table,toaletka
@@ -1654,7 +1654,7 @@ home.house_rooms,terrace,taras
 home.house_rooms,porch,ganek
 home.house_rooms,courtyard,dziedziniec
 home.house_rooms,pantry,spiżarnia
-home.house_rooms,stairs,stopnie
+home.house_rooms,stairs,schody
 home.house_rooms,chimney,komin
 home.house_rooms,fence,płot
 home.tools_repair,paint,farba
@@ -1713,7 +1713,7 @@ life.dairy_bakery,sandwich,kanapka
 life.dairy_bakery,pizza,pizza
 life.dairy_bakery,cereal,płatki śniadaniowe
 life.dairy_bakery,omelette,omlet
-life.dairy_bakery,boiled egg,jajko na twardo
+life.dairy_bakery,boiled egg,jajko gotowane
 life.dairy_bakery,fried egg,jajko sadzone
 life.dairy_bakery,whipped cream,bita śmietana
 life.dairy_bakery,loaf,bochenek
@@ -1773,7 +1773,7 @@ life.medical,ointment,maść
 life.medical,wheelchair,wózek inwalidzki
 life.medical,crutches,kule
 life.medical,health,zdrowie
-life.medical,rest,spokój
+life.medical,rest,odpoczynek
 life.shopping,bargain,targować się
 life.shopping,sale,wyprzedaż
 life.shopping,brand,marka
