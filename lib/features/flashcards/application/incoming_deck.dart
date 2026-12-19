@@ -31,7 +31,7 @@ final incomingDeckProvider = Provider<void>((ref) {
     if (!ref.mounted || text == null || text.trim().isEmpty) return;
     final context = rootNavigatorKey.currentContext;
     String? deckId;
-    var added = 0;
+    var added = 0, similar = 0;
     try {
       final info = parseDeckFile(
         text,
@@ -51,7 +51,9 @@ final incomingDeckProvider = Provider<void>((ref) {
       if (info.frontLang.isNotEmpty || info.backLang.isNotEmpty) {
         await repo.setDeckLanguages(deckId, front: info.frontLang, back: info.backLang);
       }
-      added = (await repo.importCards(deckId, text)).added;
+      final r = await repo.importCards(deckId, text);
+      added = r.added;
+      similar = r.similar;
     } on Object {
       deckId = null;
     }
@@ -61,7 +63,11 @@ final incomingDeckProvider = Provider<void>((ref) {
       showMessage(context, l10n.importFailed);
       return;
     }
-    showMessage(context, l10n.importCardsResult(added));
+    final result = l10n.importCardsResult(added);
+    showMessage(
+      context,
+      similar == 0 ? result : '$result · ${l10n.flashcardsDuplicateTitle}: $similar',
+    );
     unawaited(ref.read(routerProvider).push(Routes.deck(deckId)));
   }
 

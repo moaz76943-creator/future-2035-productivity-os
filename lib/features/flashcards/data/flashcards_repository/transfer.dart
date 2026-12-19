@@ -32,9 +32,10 @@ extension FlashcardsTransfer on FlashcardsRepository {
   }
 
   /// Imports the JSON deck format or CSV / TSV / semicolon text (quoted
-  /// fields and a header row supported, see [CardImportParser]). Cards whose
-  /// front already exists in the deck (ignoring case and diacritics) are
-  /// skipped. All-or-nothing: one transaction.
+  /// fields and a header row supported, see [CardImportParser]). A card the
+  /// deck already holds as written is skipped; one that only resembles a
+  /// card in it is kept and counted (see [ImportDuplicateIndex]).
+  /// All-or-nothing: one transaction.
   Future<ImportResult> importCards(String deckId, String source) async {
     if (source.length > FlashcardsRepository.maxImportChars) {
       throw const FormatException('too large');
@@ -77,33 +78,49 @@ extension FlashcardsTransfer on FlashcardsRepository {
     return importParsed(deckId, cards, invalid: invalid);
   }
 
-  /// Adds parsed cards, skipping fronts already in the deck. One transaction.
+  /// Adds parsed cards in one transaction, skipping only the cards the deck
+  /// already holds as written.
+  ///
+  /// [frontOnly] is for a downloaded word pack topping its own deck up,
+  /// where the word is the identity. Every file a person brings gets the
+  /// safer rule, and no path deletes a card because its search key matched.
   Future<ImportResult> importParsed(
     String deckId,
     List<ImportedCard> cards, {
     int invalid = 0,
+    bool frontOnly = false,
   }) async {
-    var added = 0, duplicates = 0;
+    var added = 0, duplicates = 0, similar = 0;
     await _db.transaction(() async {
-      final existing = {
-        for (final f
-            in await (_db.selectOnly(_db.flashcards)
-                  ..addColumns([_db.flashcards.front])
-                  ..where(_db.flashcards.deckId.equals(deckId) & _db.flashcards.deletedAt.isNull()))
-                .map((r) => r.read(_db.flashcards.front)!)
-                .get())
-          StudyRules.searchKey(f),
-      };
+      final deck = await (_db.select(
+        _db.decks,
+      )..where((d) => d.id.equals(deckId))).getSingleOrNull();
+      String? lang(String? tag) => tag == null || tag.isEmpty ? null : tag;
+      final index = ImportDuplicateIndex(
+        await (_db.selectOnly(_db.flashcards)
+              ..addColumns([_db.flashcards.front, _db.flashcards.back])
+              ..where(_db.flashcards.deckId.equals(deckId) & _db.flashcards.deletedAt.isNull()))
+            .map((r) => (front: r.read(_db.flashcards.front)!, back: r.read(_db.flashcards.back)!))
+            .get(),
+        frontLang: lang(deck?.frontLang),
+        backLang: lang(deck?.backLang),
+        frontOnly: frontOnly,
+      );
       for (final c in cards) {
-        if (!existing.add(StudyRules.searchKey(c.front))) {
-          duplicates++;
-          continue;
+        switch (index.take(c.front, c.back)) {
+          case ImportMatch.duplicate:
+            duplicates++;
+            continue;
+          case ImportMatch.similar:
+            similar++;
+          case ImportMatch.fresh:
+            break;
         }
         await addCard(deckId, c.front, c.back, tags: c.tags, extras: c.extras, custom: c.custom);
         added++;
       }
     });
-    return ImportResult(added: added, duplicates: duplicates, invalid: invalid);
+    return ImportResult(added: added, duplicates: duplicates, invalid: invalid, similar: similar);
   }
 
   /// Back-compat wrapper: number of cards imported.
@@ -137,6 +154,11 @@ extension FlashcardsTransfer on FlashcardsRepository {
   // ---- study helpers -------------------------------------------------------
 
   /// Front already used in [deckId] (ignoring case/diacritics), if any.
+  ///
+  /// Deliberately broader than an import's identity, because its one caller
+  /// is the card form and the form asks the person before it saves. A false
+  /// alarm there costs one question; the same breadth in an import used to
+  /// cost the card.
   Future<CardRow?> findDuplicate(String deckId, String front, {String? exceptId}) async {
     final key = StudyRules.searchKey(front);
     if (key.isEmpty) return null;

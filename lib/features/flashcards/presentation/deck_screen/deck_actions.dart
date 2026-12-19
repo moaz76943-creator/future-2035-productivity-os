@@ -77,11 +77,16 @@ extension _DeckActions on _DeckScreenState {
       };
       if (r == null || !mounted) return;
       if (!mounted) return;
+      final result = r.duplicates == 0 && r.invalid == 0
+          ? l10n.importCardsResult(r.added)
+          : l10n.importCardsResultDetail(r.added, r.duplicates, r.invalid);
       showMessage(
         context,
-        r.duplicates == 0 && r.invalid == 0
-            ? l10n.importCardsResult(r.added)
-            : l10n.importCardsResultDetail(r.added, r.duplicates, r.invalid),
+        // Kept, and said out loud: these cards resemble ones the deck holds
+        // (qol beside qoʻl, a second sense of one front) and an import used
+        // to delete them instead. The existing possible-duplicate wording
+        // carries the count until a sentence of its own is translated.
+        r.similar == 0 ? result : '$result · ${l10n.flashcardsDuplicateTitle}: ${r.similar}',
       );
     } catch (_) {
       if (mounted) showMessage(context, l10n.importFailed);

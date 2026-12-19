@@ -19,9 +19,12 @@
 library;
 
 import '../../../core/text/apostrophe_fold.dart';
+import 'blank_token.dart';
 import 'code_labels.dart';
 import 'record_access.dart';
 import 'verb_cell_display.dart';
+
+export 'blank_token.dart' show blankToken;
 
 /// One prompt, its answer, and the tags their directions belong to.
 class LessonPair {
@@ -201,7 +204,7 @@ LessonPair? lessonPair(
         if (example == null) continue;
         // A whole token, not a substring: 'in' inside a longer word used to
         // be blanked, asking for a preposition the sentence never had.
-        final blanked = blankToken(example, adposition);
+        final blanked = blankToken(example, adposition, lang: tag);
         if (blanked == null) continue;
         return pair(
           blanked,
@@ -221,26 +224,6 @@ LessonPair? lessonPair(
       );
     default:
       return null;
-  }
-}
-
-/// [text] with the first whole-token occurrence of [token] blanked, or null
-/// when the token only appears inside other words. Letters and marks count
-/// as word characters in every script here; digits and punctuation do not.
-String? blankToken(String text, String token) {
-  if (token.isEmpty) return null;
-  final word = RegExp(r'[\p{L}\p{M}]', unicode: true);
-  var from = 0;
-  while (true) {
-    final i = text.indexOf(token, from);
-    if (i < 0) return null;
-    final before = i == 0 ? '' : text[i - 1];
-    final end = i + token.length;
-    final after = end >= text.length ? '' : text[end];
-    if (!word.hasMatch(before) && !word.hasMatch(after)) {
-      return '${text.substring(0, i)}___${text.substring(end)}';
-    }
-    from = i + 1;
   }
 }
 
