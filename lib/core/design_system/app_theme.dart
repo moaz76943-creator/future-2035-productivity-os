@@ -15,6 +15,10 @@ abstract final class AppTheme {
     bool soft = false,
   }) {
     final primary = accent ?? Palette.lagoon;
+    // Fills that carry white text, and control parts that must be seen
+    // at 3:1, take the deepened shade; `primary` stays the bright brand
+    // colour for washes, gradients and tints.
+    final primaryFill = fillForWhiteText(primary);
     // Small text and thin icons in the accent need a deeper shade than the fills.
     final primaryInk = accent == null
         ? Palette.lagoonInk
@@ -56,7 +60,7 @@ abstract final class AppTheme {
 
     final scheme = ColorScheme(
       brightness: Brightness.light,
-      primary: primary,
+      primary: primaryFill,
       onPrimary: Palette.white,
       primaryContainer: accent == null
           ? const Color(0xFFDDF3EA)
@@ -64,11 +68,11 @@ abstract final class AppTheme {
       onPrimaryContainer: (accent == null
           ? const Color(0xFF0F5C44)
           : Color.lerp(primary, Palette.navy, 0.5)!),
-      secondary: Palette.seafoam,
+      secondary: fillForWhiteText(Palette.seafoam),
       onSecondary: Palette.white,
       secondaryContainer: const Color(0xFFDCEFEE),
       onSecondaryContainer: const Color(0xFF0F5C44),
-      tertiary: Palette.turquoise,
+      tertiary: fillForWhiteText(Palette.turquoise),
       tertiaryContainer: const Color(0xFFD5F3EF),
       onTertiaryContainer: const Color(0xFF0F5C44),
       surfaceTint: Colors.transparent,
@@ -145,7 +149,7 @@ abstract final class AppTheme {
         ),
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(Radii.md),
-          borderSide: BorderSide(color: primary, width: 1.8),
+          borderSide: BorderSide(color: primaryFill, width: 1.8),
         ),
         errorBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(Radii.md),
@@ -158,7 +162,7 @@ abstract final class AppTheme {
           padding: const EdgeInsets.symmetric(horizontal: 22, vertical: 14),
           shape: shape,
           textStyle: textTheme.labelLarge,
-          backgroundColor: primary,
+          backgroundColor: primaryFill,
           foregroundColor: Palette.white,
         ),
       ),
@@ -190,7 +194,7 @@ abstract final class AppTheme {
         // Clear contrast in both states: a tinted pill with a visible border
         // when idle, a solid primary pill with white text when selected.
         backgroundColor: lux.ink.withValues(alpha: 0.06),
-        selectedColor: primary,
+        selectedColor: primaryFill,
         surfaceTintColor: Colors.transparent,
         checkmarkColor: Palette.white,
         side: BorderSide(color: lux.ink3.withValues(alpha: 0.55)),
@@ -219,7 +223,7 @@ abstract final class AppTheme {
       snackBarTheme: SnackBarThemeData(
         behavior: SnackBarBehavior.floating,
         // Light mode: a bright brand-green bar with white text, never a dark one.
-        backgroundColor: Color.lerp(primary, Palette.navy, 0.1)!,
+        backgroundColor: primaryFill,
         contentTextStyle: textTheme.bodyMedium!.copyWith(
           color: Palette.white,
           fontWeight: FontWeight.w600,
@@ -232,7 +236,7 @@ abstract final class AppTheme {
           (s) => s.contains(WidgetState.selected) ? Palette.white : lux.ink3,
         ),
         trackColor: WidgetStateProperty.resolveWith(
-          (s) => s.contains(WidgetState.selected) ? primary : lux.recessed,
+          (s) => s.contains(WidgetState.selected) ? primaryFill : lux.recessed,
         ),
         trackOutlineColor: WidgetStateProperty.resolveWith(
           (s) => s.contains(WidgetState.selected) ? Colors.transparent : lux.hairline,
@@ -242,17 +246,17 @@ abstract final class AppTheme {
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(6)),
         side: BorderSide(color: lux.ink3, width: 1.6),
         fillColor: WidgetStateProperty.resolveWith(
-          (s) => s.contains(WidgetState.selected) ? primary : Colors.transparent,
+          (s) => s.contains(WidgetState.selected) ? primaryFill : Colors.transparent,
         ),
       ),
       sliderTheme: SliderThemeData(
-        activeTrackColor: primary,
+        activeTrackColor: primaryFill,
         inactiveTrackColor: lux.recessed,
-        thumbColor: primary,
+        thumbColor: primaryFill,
         overlayColor: primary.withValues(alpha: 0.12),
       ),
       progressIndicatorTheme: ProgressIndicatorThemeData(
-        color: primary,
+        color: primaryFill,
         linearTrackColor: lux.recessed,
         circularTrackColor: lux.recessed,
       ),
@@ -279,7 +283,7 @@ abstract final class AppTheme {
         ),
       ),
       floatingActionButtonTheme: FloatingActionButtonThemeData(
-        backgroundColor: primary,
+        backgroundColor: primaryFill,
         foregroundColor: Palette.white,
         elevation: 0,
         highlightElevation: 0,

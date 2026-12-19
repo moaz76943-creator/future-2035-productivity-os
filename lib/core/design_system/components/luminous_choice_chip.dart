@@ -6,8 +6,11 @@ import '../tokens.dart';
 abstract final class ChipInk {
   static const ink = Color(0xFF142B2D);
   static const onSelected = Color(0xFFFFFFFF);
-  static const selectedFrom = Color(0xFF34B88A);
-  static const selectedTo = Color(0xFF2FAE83);
+  // Derived, not hand-picked: the bright lagoon measured 2.51:1 under
+  // the white label this chip draws, so the fill deepens until the
+  // words are readable and the test can assert the real threshold.
+  static final selectedFrom = fillForWhiteText(Palette.lagoon);
+  static final selectedTo = fillForWhiteText(const Color(0xFF2FAE83));
   static const unselectedSurface = Color(0xE6FFFFFF); // white @ 0.90
   static const unselectedBorder = Color(0x29134E4A); // teal-slate @ 0.16
 }
@@ -16,7 +19,8 @@ abstract final class ChipInk {
 ///
 /// Unselected: frosted white pill, crisp 1px rim, dark ink text.
 /// Selected: solid brand-green pill (same as the Focus mode bar and the task
-/// filters), white bold text and a soft shadow. Both states are >= 4.5:1.
+/// filters) in the shade [fillForWhiteText] derives, white bold text.
+/// Both states are >= 4.5:1, and the test asserts 4.5, not 2.3.
 class LuminousChoiceChip extends StatelessWidget {
   const LuminousChoiceChip({
     super.key,
@@ -63,10 +67,8 @@ class LuminousChoiceChip extends StatelessWidget {
       labelStyle: Theme.of(context).textTheme.labelLarge!.copyWith(
         color: fg,
         fontWeight: selected ? FontWeight.w700 : FontWeight.w600,
-        // Same soft text shadow as the Review cards keeps white readable on the light green.
-        shadows: selected
-            ? const [Shadow(color: Color(0x33000000), blurRadius: 2, offset: Offset(0, 1))]
-            : null,
+        // No text shadow: a black halo was doing the work contrast should
+        // do, and the light theme does not use black shadows.
       ),
       iconTheme: IconThemeData(color: fg),
       color: WidgetStatePropertyAll(fill),

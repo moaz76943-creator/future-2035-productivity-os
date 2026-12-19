@@ -209,7 +209,7 @@ class VerbTableView extends ConsumerWidget {
         if (d.text.isEmpty && d.reason != null) d.reason!,
     };
     return Container(
-      width: 190,
+      width: contentColumnWidth(MediaQuery.textScalerOf(context).scale(1)),
       margin: const EdgeInsetsDirectional.only(end: Space.sm),
       child: DetailCard(
         child: Column(
@@ -246,7 +246,11 @@ class VerbTableView extends ConsumerWidget {
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 if (display.pronoun case final p?) Text(p, style: muted),
-                if (display.text.isNotEmpty) Text(display.text, style: context.text.bodyLarge),
+                if (display.text.isNotEmpty)
+                  Text(display.text, style: context.text.bodyLarge)
+                else
+                  // Absent on purpose, explained once at the column foot.
+                  Text('—', style: muted),
                 if (display.text.isNotEmpty && display.reason != null)
                   Directed(display.reason!, tag: 'ar', style: muted),
               ],

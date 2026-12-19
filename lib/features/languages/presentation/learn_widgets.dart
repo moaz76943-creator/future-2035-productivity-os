@@ -196,7 +196,7 @@ class MaterialTile extends StatelessWidget {
       child: Material(
         color: lux.surface,
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(Radii.md),
+          borderRadius: BorderRadius.circular(Radii.lg),
           side: BorderSide(color: lux.hairline),
         ),
         clipBehavior: Clip.antiAlias,

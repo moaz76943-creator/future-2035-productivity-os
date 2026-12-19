@@ -375,7 +375,7 @@ class DetailCard extends StatelessWidget {
     child: Material(
       color: context.lux.surface,
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(Radii.md),
+        borderRadius: BorderRadius.circular(Radii.lg),
         side: BorderSide(color: context.lux.hairline),
       ),
       clipBehavior: Clip.antiAlias,
