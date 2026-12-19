@@ -104,15 +104,9 @@ ALLOWED_SKIPS = {}
 # not spend an hour rediscovering a content decision somebody else holds.
 # When one of them turns green the runner says so, so the label gets deleted
 # instead of outliving its defect.
-KNOWN_REDS = {
-    "tool/taxonomy/test_taxonomy.py::TaxonomyTest.test_every_app_language_has_all_titles":
-        "content, owned by the taxonomy/phrase worker: titles missing for the "
-        "recently added languages (ceb, nn, pa_Arab, tg) under assets/taxonomy/names/",
-    "tool/handwork/test_phrase_catalog.py::PhraseCatalogTests.test_all_sources_match_csv_and_regenerate":
-        "content, owned by the taxonomy/phrase worker: phrase CSVs have drifted "
-        "from their Python sources, and which side is right is a content "
-        "decision -- a blind regeneration could erase corrections",
-}
+# Empty since 2026-12-19: the taxonomy titles and the phrase drift this
+# table was born with are fixed and green (TAXONOMY_PHRASE_RED.md).
+KNOWN_REDS = {}
 
 PRUNE = {".git", "build", "__pycache__", "node_modules", ".dart_tool", ".idea"}
 MARKER = "@@PYTHON_TESTS_RESULT@@"
