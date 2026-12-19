@@ -1,7 +1,7 @@
 branch,en,ar,pl,tr,uk,cs,sv
 phrases.call,"speaking, how can I help you",نعم، أنا المتحدث، كيف أساعدك,"Słucham, w czym mogę pomóc","Dinliyorum, nasıl yardımcı olabilirim","Слухаю вас, чим можу допомогти","Poslouchám, jak mohu pomoci","Det är jag, hur kan jag hjälpa dig"
 phrases.call,please transfer me to customer service,من فضلك حولني إلى خدمة العملاء,Proszę połączyć mnie z obsługą klienta,Lütfen beni müşteri hizmetlerine aktarın,"Будь ласка, переключіть мене на службу підтримки",Přepojte mě prosím na zákaznický servis,"Koppla mig till kundtjänst, tack"
-phrases.call,can I confirm your phone number,هل يمكنني تأكيد رقم هاتفك,Czy mogę potwierdzić Pana numer telefonu,Telefon numaranızı doğrulayabilir miyim,Чи можу я підтвердити ваш номер телефону,Mohu potvrdit vaše telefonní číslo,Kan jag bekräfta ditt telefonnummer
+phrases.call,can I confirm your phone number,هل يمكنني التأكد من رقم هاتفك,Czy mogę potwierdzić Pana numer telefonu,Telefon numaranızı doğrulayabilir miyim,Чи можу я підтвердити ваш номер телефону,Mohu potvrdit vaše telefonní číslo,Kan jag bekräfta ditt telefonnummer
 phrases.message,I hope this email finds you well,أتمنى أن يصلك بريدي الإلكتروني وأنت بخير,"Mam nadzieję, że u Pana wszystko dobrze",Umarım bu e-posta sizi iyi bulur,"Сподіваюся, у вас усе добре","Doufám, že se vám daří dobře",Jag hoppas att du mår bra
 phrases.message,looking forward to hearing from you,أتطلع إلى ردك,Czekam na odpowiedź,Yanıtınızı bekliyorum,Чекатиму на вашу відповідь,Těším se na vaši odpověď,Jag ser fram emot ditt svar
 phrases.message,feel free to reach out anytime,لا تتردد في التواصل في أي وقت,Proszę się kontaktować w każdej chwili,İstediğiniz zaman bana ulaşabilirsiniz,Звертайтеся в будь-який час,Neváhejte se na mě kdykoli obrátit,Tveka inte att höra av dig när som helst
@@ -44,7 +44,7 @@ phrases.request,let us figure this out together,لنجد حلًا معًا,Wyja�
 phrases.request,I will look into it right away,سأنظر في الأمر فورا,Zajmę się tym od razu,Hemen ilgileneceğim,Я одразу цим займуся,Hned se na to podívám,Jag tittar på det direkt
 phrases.request,I would like to file a complaint,أود تقديم شكوى,Chcę złożyć skargę,Şikâyette bulunmak istiyorum,Я хочу подати скаргу,Chci podat stížnost,Jag vill lämna ett klagomål
 phrases.request,could you replace this for me,هل يمكنك استبدال هذا لي,Czy mógłby Pan to dla mnie wymienić,Bunu benim için değiştirebilir misiniz,Чи не могли б ви замінити це,Mohli byste mi to vyměnit,Kan du byta ut det här åt mig
-phrases.request,how soon can this be resolved,كم من الوقت سيستغرق حل هذا,Jak szybko można to rozwiązać,Bu ne kadar sürede çözülebilir,Як швидко це можна вирішити,Jak brzy se to dá vyřešit,Hur snart kan det här lösas
+phrases.request,how soon can this be resolved,ما أقرب وقت يمكن فيه حل هذا,Jak szybko można to rozwiązać,Bu ne kadar sürede çözülebilir,Як швидко це можна вирішити,Jak brzy se to dá vyřešit,Hur snart kan det här lösas
 phrases.routine_talk,I wake up at seven every morning,أستيقظ في السابعة كل صباح,Wstaję codziennie o siódmej rano,Her sabah yedide uyanırım,Я прокидаюся о сьомій щоранку,Každé ráno vstávám v sedm,Jag går upp klockan sju varje morgon
 phrases.routine_talk,I am getting ready for work,أستعد للذهاب إلى العمل,Szykuję się do pracy,İşe gitmek için hazırlanıyorum,Я збираюся на роботу,Připravuji se do práce,Jag gör mig redo för jobbet
 phrases.routine_talk,I am heading to bed now,سأخلد إلى النوم الآن,Idę teraz spać,Şimdi yatmaya gidiyorum,Я лягаю спати,Jdu teď spát,Jag går och lägger mig nu

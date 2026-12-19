@@ -86,6 +86,34 @@ class PhraseCatalogTests(unittest.TestCase):
                 found.add(path)
         self.assertEqual(found, set((ROOT / 'packs/hand').glob('phrases_[0-9]*.csv')))
 
+    def test_grammar_is_not_degenerate_text(self):
+        # The 2026-12-16 review corrected these cells and the import gates
+        # then refused every one of them, so the correction could not reach
+        # a pack.  Each line is ordinary grammar in its own language.
+        good = [
+            ('sq', 'Latn', 'Do të të dërgoj mesazh'),            # subjunctive + clitic
+            ('sq', 'Latn', 'A mund të të bëj një pyetje të shpejtë'),
+            ('uz', 'Latn', 'Yomgʻir yogʻayapti'),                # oʻ/gʻ are U+02BB
+            ('fr', 'Latn', 'La régularité est la clé de la forme'),
+            ('es', 'Latn', 'Asegúrate de hacer una copia de seguridad de tus archivos'),
+            ('ar', 'Arab', 'لنذهب في نزهة مشي في الطبيعة في عطلة نهاية الأسبوع'),
+            ('it', 'Latn', 'Posso prendere in prestito i tuoi appunti'),
+            ('fa', 'Arab', 'شارژری داری که بتوانم قرض بگیرم'),
+        ]
+        for code, script, text in good:
+            self.assertFalse(rules.term_problem(text, script, phrase=True), text)
+            self.assertFalse(quality.word_problems(text, code, script, phrase=True)[0], text)
+        # The context is narrow: a loan is still a loan, and degenerate
+        # repetition still fails in the same languages.
+        self.assertTrue(rules.finance_term('prestito'))
+        self.assertTrue(rules.finance_term('قرض'))
+        for code, script, text in [('sq', 'Latn', 'Do të të të dërgoj mesazh'),
+                                   ('fr', 'Latn', 'la forme forme forme'),
+                                   ('es', 'Latn', 'copia de copia de copia'),
+                                   ('uz', 'Latn', 'дождь идёт')]:
+            self.assertTrue(rules.term_problem(text, script, phrase=True)
+                            or quality.word_problems(text, code, script, phrase=True)[0], text)
+
     def test_both_layouts_and_drift(self):
         self.assertEqual(w5.seeds(74, 154), w5.seeds(80, 160))
         self.assertEqual(len(w5.seeds(0, 74)), 74)

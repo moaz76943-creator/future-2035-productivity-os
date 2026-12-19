@@ -74,7 +74,7 @@ LANG['ms'] = """001 Sila kongsikan fail itu dengan saya
 030 Beritahu saya jika perlukan yang lain
 031 Sila beritahu apa yang sesuai untuk anda
 032 Rakan sekerja ada dalam salinan e-mel ini
-033 Saya akan maklumkan sebelum esok
+033 Saya akan maklumkan selewat-lewatnya esok
 034 Sila angkat tangan jika ada soalan
 035 Saya mendapat markah tinggi dalam ujian
 036 Saya hendak tidur sebentar
@@ -126,7 +126,7 @@ LANG['ca'] = """001 Comparteix el fitxer amb mi, si us plau
 006 Continua, ja gairebé hi ets
 007 Voldria presentar-te el meu amic
 008 Què fas en el teu temps lliure
-009 Sembla que anirà a ploure
+009 Sembla que plourà
 010 Fa més d'una hora que esperem
 011 Deixa'm pensar-hi i et responc
 012 Quins són els beneficis principals
@@ -196,7 +196,7 @@ LANG['hr'] = """001 Molim te, podijeli datoteku sa mnom
 038 Imaš li punjač koji mogu koristiti"""
 LANG['sk'] = """001 Prosím, zdieľaj so mnou súbor
 002 Daj telefón do tichého režimu
-003 Veľmi sa radujem kvôli tebe
+003 Teším sa s tebou
 004 Nech ti nový domov prinesie šťastie
 005 Choď krok za krokom
 006 Pokračuj, už si skoro tam

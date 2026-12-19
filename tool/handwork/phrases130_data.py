@@ -52,7 +52,7 @@ LANG['lt'] = """001 Maloniai patvirtinkite dalyvavimą
 021 Būtume dėkingi už jūsų pagalbą
 022 Prašome priimti nuoširdų atsiprašymą
 023 Apgailestaujame dėl nepatogumų
-024 Pranešk, jei dar ko nors reikės
+024 Praneškite, jei dar ko nors reikės
 025 Suprantu, ką turi omenyje"""
 LANG['lv'] = """001 Lūdzu, apstipriniet dalību
 002 Tas man neder
@@ -77,7 +77,7 @@ LANG['lv'] = """001 Lūdzu, apstipriniet dalību
 021 Būtu pateicīgi par jūsu palīdzību
 022 Lūdzu, pieņemiet mūsu sirsnīgu atvainošanos
 023 Atvainojamies par sagādātajām neērtībām
-024 Dod ziņu, ja vajag vēl ko
+024 Dodiet ziņu, ja vajag vēl ko
 025 Saprotu, ko tu domā"""
 LANG['et'] = """001 Palun kinnitage oma osalemine
 002 See ei sobi mulle
@@ -89,7 +89,7 @@ LANG['et'] = """001 Palun kinnitage oma osalemine
 008 Vastan teile peagi
 009 Alustame päevakorrast
 010 Teen täna märkmeid
-011 Aitäh kõigile liitumast
+011 Aitäh kõigile osalemast
 012 Kuulame kõigi ideid
 013 Planeerime järgmise kohtumise
 014 Kas kordaksite küsimust
@@ -127,8 +127,8 @@ LANG['af'] = """001 Bevestig asseblief jou bywoning
 021 Ons sal dankbaar wees vir jou hulp
 022 Aanvaar asseblief ons opregte verskoning
 023 Ons is jammer vir enige ongerief
-024 Sê ons as jy iets nodig het
-025 Ek sien waar jy vandaan kom"""
+024 Sê vir ons as jy enigiets anders nodig het
+025 Ek verstaan jou standpunt"""
 LANG['gl'] = """001 Confirme a súa asistencia, por favor
 002 Non me convén
 003 Cada canto pasan os autobuses
@@ -152,7 +152,7 @@ LANG['gl'] = """001 Confirme a súa asistencia, por favor
 021 Agradeceriamos a súa axuda
 022 Acepte as nosas sinceras desculpas
 023 Lamentamos as molestias causadas
-024 Avísanos se necesitas algo máis
+024 Avísenos se precisa algo máis
 025 Entendo o teu punto de vista"""
 LANG['bs'] = """001 Molimo potvrdite svoje prisustvo
 002 To mi ne odgovara
@@ -177,7 +177,7 @@ LANG['bs'] = """001 Molimo potvrdite svoje prisustvo
 021 Bili bismo zahvalni na vašoj pomoći
 022 Molimo prihvatite naše iskrene isprike
 023 Žao nam je zbog neugodnosti
-024 Javi nam ako ti treba još nešto
+024 Javite nam ako vam treba još nešto
 025 Razumijem na šta misliš"""
 LANG['sq'] = """001 Ju lutem, konfirmoni praninë tuaj
 002 Nuk më përshtatet
@@ -202,7 +202,7 @@ LANG['sq'] = """001 Ju lutem, konfirmoni praninë tuaj
 021 Do të ishim mirënjohës për ndihmën tuaj
 022 Ju lutem, pranoni falje të sinqerta
 023 Na vjen keq për shqetësimin e shkaktuar
-024 Na thoni nëse keni nevojë
+024 Na thoni nëse keni nevojë për diçka tjetër
 025 E kuptoj çfarë do të thuash"""
 LANG['mk'] = """001 Ве молам, потврдете го присуството
 002 Не ми одговара
@@ -219,7 +219,7 @@ LANG['mk'] = """001 Ве молам, потврдете го присуство�
 013 Да закажеме следен состанок
 014 Можете ли да го повторите прашањето
 015 Според мене, тоа е добра идеја
-016 Имам помешани чувства за тоа
+016 Имам мешани чувства за тоа
 017 Тоа е работа на вкус
 018 Токму тоа и јас го мислам
 019 Мислам дека треба да почекаме
@@ -227,7 +227,7 @@ LANG['mk'] = """001 Ве молам, потврдете го присуство�
 021 Би ви биле благодарни за помошта
 022 Ве молам, прифатете ги нашите искрени извинувања
 023 Жалиме за предизвиканата непријатност
-024 Кажи ни ако ти треба нешто друго
+024 Кажете ни ако ви треба нешто друго
 025 Разбирам што мислиш"""
 LANG['be'] = """001 Калі ласка, пацвердзіце ўдзел
 002 Мне гэта не падыходзіць
@@ -252,6 +252,6 @@ LANG['be'] = """001 Калі ласка, пацвердзіце ўдзел
 021 Мы былі б удзячныя за вашу дапамогу
 022 Калі ласка, прыміце нашы шчырыя прабачэнні
 023 Шкадуем за нязручнасці
-024 Скажы нам, калі патрэбна яшчэ нешта
+024 Скажыце нам, калі патрэбна яшчэ нешта
 025 Разумею, што ты маеш на ўвазе"""
 T = build(LANG, A, B)

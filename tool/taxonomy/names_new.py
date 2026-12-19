@@ -73,6 +73,10 @@ T = {
  'vi': 'Phòng ngủ và phòng tắm|Sắc thái|Thể thao và vui chơi|Động từ suy nghĩ và chuyển động|Từ trái nghĩa',
  'zh': '卧室和浴室|色调|运动与游戏|思考与动作动词|反义词',
  'zh_Hant': '臥室與浴室|色調|運動與遊戲|思考與動作動詞|反義詞',
+ 'ceb': 'Kwarto nga katulganan ug banyo|Mga landong sa kolor|Isport ug dula|Mga berbo sa panghunahuna ug lihok|Mga magkasumpaki',
+ 'nn': 'Soverom og bad|Nyansar|Idrett og leik|Tanke- og rørsleverb|Motsetningar',
+ 'pa_Arab': 'سون والا کمرہ تے نہان والا کمرہ|رنگاں دے روپ|کھیڈاں تے کھیڈنا|سوچ تے حرکت دے فعل|الٹ لفظ',
+ 'tg': 'Ҳуҷраи хоб ва ҳаммом|Тобишҳои ранг|Варзиш ва бозӣ|Феълҳои фикр ва ҳаракат|Муқобилҳо',
 }
 
 
@@ -85,6 +89,17 @@ def main():
     for group in phrases['groups']:
         keep.add(group['en'])
         keep.update(section['en'] for section in group['sections'])
+    problems, pending = [], []
+    # A language the app ships but this folder has never heard of is the gap
+    # that left ceb, nn, pa_Arab and tg showing English titles: the refresh
+    # only walks files that exist, so it could not see them at all.
+    registry = Path(f'{HERE}/../../lib/l10n/languages.json')
+    if registry.exists():
+        for lang in json.loads(registry.read_text(encoding='utf-8')):
+            code = lang['code']
+            if not lang.get('base') and code != 'en' and not Path(
+                    f'{HERE}/../../assets/taxonomy/names/{code}.json').exists():
+                problems.append(f'no title file for {code}')
     for path in sorted(glob.glob(f'{HERE}/../../assets/taxonomy/names/*.json')):
         code = os.path.basename(path)[:-5]
         if code == 'en':
@@ -98,11 +113,15 @@ def main():
         names = {k: v for k, v in names.items() if k in keep}
         miss = keep - set(names)
         if miss and code != 'en':
-            print(code, 'missing', sorted(miss))
+            problems.append(f'{code} missing {sorted(miss)}')
         if code == 'en':
             continue
         body = ',\n'.join(f'{json.dumps(k, ensure_ascii=False)}: {json.dumps(v, ensure_ascii=False)}' for k, v in names.items())
-        Path(path).write_text('{\n' + body + '\n}\n', encoding='utf-8')
+        pending.append((path, '{\n' + body + '\n}\n'))
+    if problems:
+        raise SystemExit('taxonomy titles are incomplete, nothing written:\n  ' + '\n  '.join(problems))
+    for path, body in pending:
+        Path(path).write_text(body, encoding='utf-8')
 
 
 if __name__ == '__main__':

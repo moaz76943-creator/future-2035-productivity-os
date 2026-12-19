@@ -30,7 +30,7 @@ LANG['sr'] = """001 Колико кошта ово
 024 Без лука, молим
 025 Које је јело дана
 026 Узећу исто
-027 Желели бисмо да наручимо
+027 Спремни смо да наручимо
 028 Можемо ли да добијемо још хлеба
 029 Служи ли се са пиринчем
 030 То је све, хвала
@@ -101,7 +101,7 @@ LANG['sl'] = """001 Koliko stane to
 015 Ali lahko sedimo zunaj
 016 Ali lahko dobimo mirnejšo mizo
 017 Je ta sedež zaseden
-018 Smo skupina petih
+018 Nas je pet
 019 Ali lahko gremo k drugi mizi
 020 Je miza za štiri
 021 Želeli bi mizo ob oknu
@@ -110,7 +110,7 @@ LANG['sl'] = """001 Koliko stane to
 024 Brez čebule, prosim
 025 Kaj je jed dneva
 026 Prosim za isto
-027 Radi bi naročili
+027 Pripravljeni smo naročiti
 028 Ali lahko dobimo še kruha
 029 Ali ga strežete z rižem
 030 To je vse, hvala
@@ -228,7 +228,7 @@ LANG['nb'] = """001 Hva koster denne
 062 Må jeg bytte tog
 063 Hvilken buss går til museet
 064 Hvor skal jeg gå av
-065 Hvor er avgangsporten
+065 Hvor er avgangsutgangen
 066 Kofferten min er borte
 067 Er dette køen til sikkerhetskontrollen
 068 Jeg må bytte sete

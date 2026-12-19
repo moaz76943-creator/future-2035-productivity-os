@@ -2,10 +2,10 @@ branch,en,ar,id,ms,vi,ca,hr,sk
 phrases.hello_bye,see you on monday,أراك يوم الاثنين,Sampai jumpa hari Senin,Jumpa hari Isnin,Hẹn gặp lại thứ Hai,Ens veiem dilluns,Vidimo se u ponedjeljak,Vidíme sa v pondelok
 phrases.hello_bye,until tomorrow,إلى الغد,Sampai besok,Jumpa esok,Hẹn gặp ngày mai,Fins demà,Do sutra,Do zajtra
 phrases.hello_bye,it was great seeing you,كان من الرائع رؤيتك,Senang sekali bertemu denganmu,Seronok dapat berjumpa dengan anda,Thật vui khi được gặp bạn,Va ser genial veure't,Bilo je sjajno vidjeti te,Bolo skvelé ťa vidieť
-phrases.hello_bye,say hi to your family for me,سلم لي على عائلتك,Sampaikan salam saya untuk keluargamu,Sampaikan salam saya kepada keluarga anda,Cho tôi gửi lời chào gia đình bạn,Saluda la teva família de part meva,Pozdravi svoju obitelj od mene,Pozdravuj odo mňa rodinu
+phrases.hello_bye,say hi to your family for me,بلّغ عائلتك سلامي,Sampaikan salam saya untuk keluargamu,Sampaikan salam saya kepada keluarga anda,Cho tôi gửi lời chào gia đình bạn,Saluda la teva família de part meva,Pozdravi svoju obitelj od mene,Pozdravuj odo mňa rodinu
 phrases.hello_bye,I have to go now,يجب أن أذهب الآن,Saya harus pergi sekarang,Saya perlu pergi sekarang,Tôi phải đi bây giờ,Ara me n'he d'anar,Moram sada ići,Už musím ísť
 phrases.hello_bye,nice talking with you,سعدت بالحديث معك,Senang mengobrol denganmu,Seronok berbual dengan anda,Rất vui được trò chuyện với bạn,Ha estat agradable parlar amb tu,Bilo je lijepo razgovarati s tobom,Bolo príjemné sa s tebou porozprávať
-phrases.hello_bye,I will see you around,نلتقي قريبا,Sampai bertemu lagi,Jumpa lagi,Hẹn gặp lại,Ens veiem,Vidimo se,Zase sa uvidíme
+phrases.hello_bye,I will see you around,نلتقي قريبًا,Sampai bertemu lagi,Jumpa lagi,Hẹn gặp lại,Ens veiem,Vidimo se,Zase sa uvidíme
 phrases.hello_bye,have a safe trip home,رحلة آمنة إلى البيت,Semoga selamat sampai rumah,Semoga selamat sampai ke rumah,Chúc bạn về nhà an toàn,Bon viatge cap a casa,Sretan put kući,Šťastnú cestu domov
 phrases.hello_bye,it was nice to see you,سررت برؤيتك,Senang melihatmu,Gembira dapat berjumpa anda,Rất vui được gặp bạn,M'ha agradat veure't,Bilo mi je drago vidjeti te,Bolo fajn ťa vidieť
 phrases.hello_bye,it was lovely to meet you,كان من الجميل لقاؤك,Senang berkenalan denganmu,Gembira dapat mengenali anda,Rất vui được làm quen với bạn,Ha estat un plaer conèixer-te,Bilo mi je drago upoznati te,Bolo mi potešením ťa spoznať
@@ -16,7 +16,7 @@ phrases.intro,this is my first time here,هذه أول مرة لي هنا,Ini pe
 phrases.intro,what languages do you speak,ما اللغات التي تتحدثها,Kamu bisa bahasa apa saja,Anda boleh bertutur dalam bahasa apa,Bạn nói được những ngôn ngữ nào,Quins idiomes parles,Kojim jezicima govoriš,Akými jazykmi hovoríš
 phrases.intro,nice to meet you too,سررت بلقائك أيضا,Saya juga senang bertemu denganmu,Saya juga gembira berjumpa dengan anda,Tôi cũng rất vui được gặp bạn,El plaer és meu també,I meni je drago,Aj mňa teší
 phrases.intro,I am here on holiday,أنا هنا في عطلة,Saya di sini untuk liburan,Saya di sini untuk bercuti,Tôi đến đây để nghỉ mát,Sóc aquí de vacances,Ovdje sam na odmoru,Som tu na dovolenke
-phrases.intro,I am a student here,أدرس هنا,Saya belajar di sini,Saya belajar di sini,Tôi đang học ở đây,Estudio aquí,Ovdje studiram,Študujem tu
+phrases.intro,I am a student here,أنا طالب هنا,Saya belajar di sini,Saya belajar di sini,Tôi đang học ở đây,Estudio aquí,Ovdje studiram,Študujem tu
 phrases.intro,I live near the city center,أسكن قرب وسط المدينة,Saya tinggal dekat pusat kota,Saya tinggal berhampiran pusat bandar,Tôi sống gần trung tâm thành phố,Visc a prop del centre de la ciutat,Živim blizu centra grada,Bývam blízko centra mesta
 phrases.intro,I am learning english,أتعلم الإنجليزية,Saya sedang belajar bahasa Inggris,Saya sedang belajar bahasa Inggeris,Tôi đang học tiếng Anh,Estic aprenent anglès,Učim engleski,Učím sa anglicky
 phrases.reply,sure thing,بكل تأكيد,Tentu saja,Sudah tentu,Tất nhiên rồi,És clar,Naravno,Samozrejme
@@ -27,7 +27,7 @@ phrases.reply,I am afraid I cannot,أخشى أنني لا أستطيع,Sayangnya
 phrases.reply,let me check for you,دعني أتحقق لك,Saya periksa dulu untukmu,Saya semak dahulu untuk anda,Để tôi kiểm tra cho bạn,Ho comprovo per tu,Provjerit ću za tebe,Pozriem sa na to pre teba
 phrases.reply,not at the moment,ليس في الوقت الحالي,Tidak untuk saat ini,Tidak buat masa ini,Hiện tại thì chưa,Ara mateix no,Ne trenutno,Teraz nie
 phrases.reply,I will do my best,سأبذل قصارى جهدي,Saya akan berusaha sebaik mungkin,Saya akan berusaha sebaik mungkin,Tôi sẽ cố gắng hết sức,Faré tot el possible,Učinit ću sve što mogu,"Urobím, čo budem môcť"
-phrases.reply,I am not sure yet,لا أعلم بعد,Saya belum tahu,Saya belum tahu,Tôi chưa biết,Encara no ho sé,Još ne znam,Ešte to neviem
+phrases.reply,I am not sure yet,لست متأكدًا بعد,Saya belum tahu,Saya belum tahu,Tôi chưa biết,Encara no ho sé,Još ne znam,Ešte to neviem
 phrases.smalltalk,what are your plans for today,ما خططك لهذا اليوم,Apa rencanamu hari ini,Apakah rancangan anda hari ini,Hôm nay bạn có kế hoạch gì,Quins plans tens per avui,Kakvi su ti planovi za danas,Aké máš plány na dnes
 phrases.smalltalk,it is a lovely day today,إنه يوم جميل اليوم,Hari ini cuacanya indah,Hari ini cuacanya indah,Hôm nay trời đẹp thật,Avui fa un dia preciós,Danas je lijep dan,Dnes je krásny deň
 phrases.smalltalk,what do you like to do,ماذا تحب أن تفعل,Apa yang kamu suka lakukan,Apakah yang anda suka lakukan,Bạn thích làm gì,Què t'agrada fer,Što voliš raditi,Čo rád robíš
@@ -39,7 +39,7 @@ phrases.wishes,have a wonderful holiday,عطلة رائعة,Selamat berlibur,Sel
 phrases.wishes,best wishes for the new year,أطيب التمنيات للعام الجديد,Salam hangat untuk tahun baru,Ucapan terbaik untuk tahun baharu,Lời chúc tốt đẹp nhất cho năm mới,Els millors desitjos per a l'any nou,Najbolje želje za novu godinu,Najlepšie želania do nového roka
 phrases.wishes,enjoy your trip,استمتع برحلتك,Nikmati perjalananmu,Nikmatilah perjalanan anda,Chúc bạn tận hưởng chuyến đi,Gaudeix del viatge,Uživaj u putovanju,Užite si cestu
 phrases.wishes,have fun at the party,استمتع بالحفلة,Selamat bersenang-senang di pesta,Selamat bergembira di majlis itu,Chúc bạn vui ở bữa tiệc,Passa-ho molt bé a la festa,Zabavi se na zabavi,Pekne sa zabav na večierku
-phrases.thanks,thanks for the lift,شكرا على التوصيلة,Terima kasih sudah mengantar,Terima kasih kerana menghantar saya,Cảm ơn bạn đã chở tôi,Gràcies per portar-me,Hvala na vožnji,Ďakujem za odvoz
+phrases.thanks,thanks for the lift,شكرًا على إيصالي,Terima kasih sudah mengantar,Terima kasih kerana menghantar saya,Cảm ơn bạn đã chở tôi,Gràcies per portar-me,Hvala na vožnji,Ďakujem za odvoz
 phrases.thanks,thanks a lot for dinner,شكرا جزيلا على العشاء,Terima kasih banyak untuk makan malamnya,Terima kasih banyak untuk makan malam,Cảm ơn bạn rất nhiều về bữa tối,Moltes gràcies pel sopar,Hvala puno na večeri,Veľká vďaka za večeru
 phrases.thanks,that was very thoughtful of you,كان ذلك لطفا كبيرا منك,Itu sangat perhatian darimu,Itu sangat prihatin daripada anda,Bạn thật chu đáo,Va ser molt considerat de part teva,To je bilo vrlo pažljivo od tebe,To bolo od teba veľmi ohľaduplné
 phrases.thanks,thanks for helping me out,شكرا على مساعدتي,Terima kasih sudah membantu,Terima kasih kerana membantu saya,Cảm ơn bạn đã giúp tôi,Gràcies per ajudar-me,Hvala na pomoći,Ďakujem za pomoc
@@ -60,7 +60,7 @@ phrases.request,could I ask you something,هل يمكنني أن أسألك شي
 phrases.request,could you pass the salt,هل يمكنك أن تناولني الملح,Bisakah kamu mengambilkan garamnya,Bolehkah anda hulurkan garam,Bạn đưa tôi lọ muối được không,Em podries passar la sal,Možeš li mi dodati sol,Mohol by si mi podať soľ
 phrases.request,please give me a hand,من فضلك ساعدني,Tolong bantu saya,Tolong bantu saya,Làm ơn giúp tôi,"Ajuda'm, si us plau","Pomozi mi, molim","Pomôž mi, prosím"
 phrases.request,could you keep an eye on my bag,هل يمكنك مراقبة حقيبتي,Bisakah kamu menjaga tas saya,Bolehkah anda jaga beg saya,Bạn trông giúp túi của tôi được không,Podries vigilar la meva bossa,Možeš li pripaziti na moju torbu,Mohol by si dať pozor na moju tašku
-phrases.request,could you hold this for me,هل يمكنك حمل هذا لي,Bisakah kamu memegang ini,Bolehkah anda pegang ini,Bạn cầm giúp tôi cái này được không,Podries aguantar això,Možeš li ovo pridržati,Mohol by si to podržať
+phrases.request,could you hold this for me,هل يمكنك إمساك هذا لي,Bisakah kamu memegang ini,Bolehkah anda pegang ini,Bạn cầm giúp tôi cái này được không,Podries aguantar això,Možeš li ovo pridržati,Mohol by si to podržať
 phrases.shop_find,do you sell phone cases,هل تبيعون أغطية الهواتف,Apakah kalian menjual casing ponsel,Adakah anda menjual sarung telefon,Bạn có bán ốp điện thoại không,Veneu fundes per a mòbil,Prodajete li maske za telefon,Predávate obaly na telefón
 phrases.shop_find,which aisle has the rice,في أي ممر يوجد الأرز,Di lorong mana ada beras,Di lorong mana ada beras,Gạo ở dãy nào,A quin passadís hi ha l'arròs,U kojem je prolazu riža,V ktorej uličke je ryža
 phrases.shop_find,is this item in stock,هل هذا الصنف متوفر,Apakah barang ini tersedia,Adakah barang ini ada stok,Mặt hàng này còn hàng không,Aquest article està disponible,Je li ovaj artikl dostupan,Je tento tovar na sklade

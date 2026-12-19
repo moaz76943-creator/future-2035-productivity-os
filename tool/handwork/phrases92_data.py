@@ -18,9 +18,9 @@ LANG['pl'] = """001 Proszę, udostępnij mi plik
 012 Jakie są główne zalety tej opcji
 013 Zadbajmy, by obie strony były zadowolone
 014 W pasie jest trochę za ciasne
-015 Staram się iść dziesięć tysięcy kroków
+015 Staram się robić dziesięć tysięcy kroków dziennie
 016 Czy mogę prosić o koc i poduszkę
-017 Czy możecie przechować mój bagaż
+017 Czy możecie przechować mój bagaż przez kilka godzin
 018 W prysznicu nie ma ciepłej wody
 019 Czy mogę przedłużyć pobyt o jedną noc
 020 Chcę wynająć samochód na trzy dni
@@ -32,7 +32,7 @@ LANG['pl'] = """001 Proszę, udostępnij mi plik
 026 Jak wygląda tu typowy dzień
 027 Oddzwonię za dziesięć minut
 028 Zadzwonię z lepszego miejsca
-029 Wyślę szczegóły po tej rozmowie
+029 Wyślę ci szczegóły w wiadomości po tej rozmowie
 030 Daj znać, jeśli czegoś jeszcze potrzebujesz
 031 Powiedz proszę, co ci odpowiada
 032 Kolega jest w kopii tej wiadomości
@@ -41,7 +41,7 @@ LANG['pl'] = """001 Proszę, udostępnij mi plik
 035 Test oceniono wysoko
 036 Zdrzemnę się chwilę
 037 Pójdźmy na piknik do parku
-038 Czy masz ładowarkę do użycia"""
+038 Czy masz ładowarkę, którą mogę pożyczyć"""
 LANG['tr'] = """001 Lütfen dosyayı benimle paylaş
 002 Telefonunu sessize al
 003 Senin adına çok mutlu oldum
@@ -58,7 +58,7 @@ LANG['tr'] = """001 Lütfen dosyayı benimle paylaş
 014 Belde biraz fazla dar
 015 Günde on bin adım atmaya çalışırım
 016 Bir battaniye ve yastık alabilir miyim
-017 Bavullarımı birkaç saat saklayabilir misiniz
+017 Bagajımı birkaç saat muhafaza edebilir misiniz
 018 Duşta sıcak su yok
 019 Konaklamamı bir gece uzatabilir miyim
 020 Üç günlüğüne araba kiralamak istiyorum
@@ -70,7 +70,7 @@ LANG['tr'] = """001 Lütfen dosyayı benimle paylaş
 026 Burada tipik bir gün nasıl geçer
 027 On dakika sonra seni geri arayacağım
 028 Seni daha iyi bir yerden arayayım
-029 Bu aramadan sonra ayrıntıları yazarım
+029 Bu aramadan sonra ayrıntıları mesajla göndereceğim
 030 Başka bir şeye ihtiyacın olursa söyle
 031 Lütfen sana neyin uygun olduğunu söyle
 032 Bu e-postada meslektaşımı kopyaya ekledim
@@ -79,7 +79,7 @@ LANG['tr'] = """001 Lütfen dosyayı benimle paylaş
 035 Sınavdan yüksek not aldım
 036 Kısa bir şekerleme yapacağım
 037 Parkta piknik yapalım
-038 Kullanabileceğim bir şarj aletin var mı"""
+038 Ödünç alabileceğim bir şarj aletin var mı"""
 LANG['uk'] = """001 Будь ласка, поділися зі мною файлом
 002 Постав телефон на беззвучний режим
 003 Мені так приємно за тебе
@@ -94,7 +94,7 @@ LANG['uk'] = """001 Будь ласка, поділися зі мною файл
 012 Які головні переваги цього варіанту
 013 Переконаймося, що обидві сторони задоволені
 014 У талії трохи затісно
-015 Намагаюся щодня йти десять тисяч кроків
+015 Намагаюся щодня проходити десять тисяч кроків
 016 Чи можна мені ковдру і подушку
 017 Чи можете зберегти мій багаж на кілька годин
 018 У душі немає гарячої води
@@ -108,7 +108,7 @@ LANG['uk'] = """001 Будь ласка, поділися зі мною файл
 026 Як виглядає звичайний день тут
 027 Я передзвоню тобі за десять хвилин
 028 Дозволь зателефонувати тобі з кращого місця
-029 Я надішлю подробиці після цієї розмови
+029 Я надішлю тобі подробиці повідомленням після цієї розмови
 030 Скажи, якщо тобі потрібно ще щось
 031 Скажи, будь ласка, що тобі підходить
 032 Колегу додано в копію цього листа
@@ -117,7 +117,7 @@ LANG['uk'] = """001 Будь ласка, поділися зі мною файл
 035 За тест виставлено високу оцінку
 036 Я трохи подрімаю
 037 Влаштуймо пікнік у парку
-038 У тебе є зарядка, якою я можу скористатися"""
+038 У тебе є зарядка, яку я можу позичити"""
 LANG['cs'] = """001 Prosím, sdílej se mnou soubor
 002 Dej telefon do tichého režimu
 003 Moc mě to pro tebe těší
@@ -146,7 +146,7 @@ LANG['cs'] = """001 Prosím, sdílej se mnou soubor
 026 Jak vypadá tady typický den
 027 Zavolám ti zpátky za deset minut
 028 Zavolám ti z lepšího místa
-029 Podrobnosti pošlu po tomto hovoru
+029 Podrobnosti ti pošlu v zprávě po tomto hovoru
 030 Dej vědět, kdyby bylo třeba něco dalšího
 031 Řekni prosím, co ti vyhovuje
 032 Kolega je v kopii tohoto e-mailu
@@ -155,7 +155,7 @@ LANG['cs'] = """001 Prosím, sdílej se mnou soubor
 035 Z testu mám vysokou známku
 036 Chvilku si zdřímnu
 037 Pojďme na piknik do parku
-038 Máš nabíječku, kterou mohu použít"""
+038 Máš nabíječku, kterou si mohu půjčit"""
 LANG['sv'] = """001 Dela filen med mig, tack
 002 Sätt telefonen på ljudlöst
 003 Jag är så glad för din skull
@@ -167,7 +167,7 @@ LANG['sv'] = """001 Dela filen med mig, tack
 009 Det ser ut som att det ska regna
 010 Vi har väntat i över en timme
 011 Låt mig tänka på det så återkommer jag
-012 Vilka fördelar har detta alternativ
+012 Vilka är de främsta fördelarna med detta alternativ
 013 Låt oss se till att båda sidor är nöjda
 014 Det sitter lite för tight i midjan
 015 Jag försöker gå tiotusen steg om dagen
@@ -184,14 +184,14 @@ LANG['sv'] = """001 Dela filen med mig, tack
 026 Hur ser en vanlig dag ut här
 027 Jag ringer upp dig om tio minuter
 028 Låt mig ringa dig från ett bättre ställe
-029 Jag skickar detaljerna efter det här samtalet
+029 Jag skickar dig detaljerna i ett meddelande efter det här samtalet
 030 Säg till om du behöver något mer
 031 Säg gärna vad som passar dig
 032 Jag har satt min kollega på kopia
-033 Jag återkommer till dig före i morgon
+033 Jag återkommer till dig senast i morgon
 034 Räck upp handen om du har en fråga
 035 Jag fick högt betyg på provet
 036 Jag tar en snabb tupplur
 037 Låt oss åka på picknick i parken
-038 Har du en laddare som jag kan få använda"""
+038 Har du en laddare som jag kan få låna"""
 T = build(LANG, A, B)

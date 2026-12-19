@@ -2,10 +2,10 @@ branch,en,ar,sr,sl,nb,fil
 phrases.hello_bye,see you on monday,أراك يوم الاثنين,Видимо се у понедељак,Se vidimo v ponedeljek,Vi ses på mandag,Magkita tayo sa Lunes
 phrases.hello_bye,until tomorrow,إلى الغد,До сутра,Do jutri,Til i morgen,Hanggang bukas
 phrases.hello_bye,it was great seeing you,كان من الرائع رؤيتك,Било је сјајно видети те,Bilo je super te videti,Det var flott å se deg,Napakasaya na makita ka
-phrases.hello_bye,say hi to your family for me,سلم لي على عائلتك,Поздрави своју породицу од мене,Pozdravi svojo družino v mojem imenu,Hils familien din fra meg,Pakikumusta ako sa pamilya mo
+phrases.hello_bye,say hi to your family for me,بلّغ عائلتك سلامي,Поздрави своју породицу од мене,Pozdravi svojo družino v mojem imenu,Hils familien din fra meg,Pakikumusta ako sa pamilya mo
 phrases.hello_bye,I have to go now,يجب أن أذهب الآن,Морам сада да идем,Zdaj moram iti,Jeg må gå nå,Kailangan ko nang umalis
 phrases.hello_bye,nice talking with you,سعدت بالحديث معك,Било је лепо разговарати с тобом,Prijetno je bilo govoriti s tabo,Det var hyggelig å snakke med deg,Masaya akong nakipag-usap sa iyo
-phrases.hello_bye,I will see you around,نلتقي قريبا,Видимо се,Se vidimo,Vi ses,Hanggang sa muli
+phrases.hello_bye,I will see you around,نلتقي قريبًا,Видимо се,Se vidimo,Vi ses,Hanggang sa muli
 phrases.hello_bye,have a safe trip home,رحلة آمنة إلى البيت,Срећан пут кући,Srečno pot domov,God tur hjem,Ligtas na biyahe pauwi
 phrases.hello_bye,it was nice to see you,سررت برؤيتك,Драго ми је што смо се видели,Lepo te je bilo videti,Det var fint å se deg,Natuwa akong makita ka
 phrases.hello_bye,it was lovely to meet you,كان من الجميل لقاؤك,Било ми је драго да те упознам,Bilo je lepo spoznati te,Det var hyggelig å møte deg,Natutuwa akong makilala ka
@@ -16,7 +16,7 @@ phrases.intro,this is my first time here,هذه أول مرة لي هنا,Прв
 phrases.intro,what languages do you speak,ما اللغات التي تتحدثها,Којим језицима говориш,Katere jezike govoriš,Hvilke språk snakker du,Anong mga wika ang sinasalita mo
 phrases.intro,nice to meet you too,سررت بلقائك أيضا,И мени је драго,Tudi mene veseli,Hyggelig å møte deg også,Natutuwa rin akong makilala ka
 phrases.intro,I am here on holiday,أنا هنا في عطلة,Овде сам на одмору,Tukaj sem na dopustu,Jeg er her på ferie,Narito ako para magbakasyon
-phrases.intro,I am a student here,أدرس هنا,Овде студирам,Tukaj študiram,Jeg studerer her,Nag-aaral ako rito
+phrases.intro,I am a student here,أنا طالب هنا,Овде студирам,Tukaj študiram,Jeg studerer her,Nag-aaral ako rito
 phrases.intro,I live near the city center,أسكن قرب وسط المدينة,Живим близу центра града,Živim blizu središča mesta,Jeg bor nær sentrum,Nakatira ako malapit sa sentro ng lungsod
 phrases.intro,I am learning english,أتعلم الإنجليزية,Учим енглески,Učim se angleščine,Jeg lærer engelsk,Nag-aaral ako ng Ingles
 phrases.reply,sure thing,بكل تأكيد,Наравно,Seveda,Selvfølgelig,Siyempre
@@ -27,7 +27,7 @@ phrases.reply,I am afraid I cannot,أخشى أنني لا أستطيع,Боји�
 phrases.reply,let me check for you,دعني أتحقق لك,Проверићу за тебе,Preveril bom zate,Jeg sjekker for deg,Titingnan ko para sa iyo
 phrases.reply,not at the moment,ليس في الوقت الحالي,Не тренутно,Ne trenutno,Ikke akkurat nå,Hindi sa ngayon
 phrases.reply,I will do my best,سأبذل قصارى جهدي,Учинићу све што могу,"Naredil bom vse, kar zmorem",Jeg skal gjøre mitt beste,Gagawin ko ang aking makakaya
-phrases.reply,I am not sure yet,لا أعلم بعد,Још не знам,Še ne vem,Jeg vet ikke ennå,Hindi ko pa alam
+phrases.reply,I am not sure yet,لست متأكدًا بعد,Још не знам,Še ne vem,Jeg vet ikke ennå,Hindi ko pa alam
 phrases.smalltalk,what are your plans for today,ما خططك لهذا اليوم,Какви су ти планови за данас,Kakšni so tvoji načrti za danes,Hva har du av planer i dag,Ano ang mga plano mo ngayon
 phrases.smalltalk,it is a lovely day today,إنه يوم جميل اليوم,Данас је леп дан,Danes je lep dan,Det er en fin dag i dag,Maganda ang araw ngayon
 phrases.smalltalk,what do you like to do,ماذا تحب أن تفعل,Шта волиш да радиш,Kaj rad počneš,Hva liker du å gjøre,Ano ang gusto mong gawin
@@ -39,7 +39,7 @@ phrases.wishes,have a wonderful holiday,عطلة رائعة,Угодан одм�
 phrases.wishes,best wishes for the new year,أطيب التمنيات للعام الجديد,Најбоље жеље за нову годину,Vse dobro v novem letu,Alt godt for det nye året,Pinakamabuting hangarin para sa bagong taon
 phrases.wishes,enjoy your trip,استمتع برحلتك,Уживај у путовању,Uživaj na potovanju,Nyt turen,Ikalugod mo ang paglalakbay
 phrases.wishes,have fun at the party,استمتع بالحفلة,Забави се на забави,Zabavaj se na zabavi,Ha det gøy på festen,Magsaya ka sa party
-phrases.thanks,thanks for the lift,شكرا على التوصيلة,Хвала на вожњи,Hvala za prevoz,Takk for skyssen,Salamat sa paghatid
+phrases.thanks,thanks for the lift,شكرًا على إيصالي,Хвала на вожњи,Hvala za prevoz,Takk for skyssen,Salamat sa paghatid
 phrases.thanks,thanks a lot for dinner,شكرا جزيلا على العشاء,Хвала пуно на вечери,Najlepša hvala za večerjo,Tusen takk for middagen,Maraming salamat sa hapunan
 phrases.thanks,that was very thoughtful of you,كان ذلك لطفا كبيرا منك,То је било врло пажљиво од тебе,To je bilo zelo pozorno od tebe,Det var veldig omtenksomt av deg,Napakamaalalahanin mo
 phrases.thanks,thanks for helping me out,شكرا على مساعدتي,Хвала на помоћи,Hvala za pomoč,Takk for hjelpen,Salamat sa tulong
@@ -60,7 +60,7 @@ phrases.request,could I ask you something,هل يمكنني أن أسألك شي
 phrases.request,could you pass the salt,هل يمكنك أن تناولني الملح,Можеш ли да ми додаш со,Mi lahko podaš sol,Kan du rekke meg saltet,Maaari mo bang iabot ang asin
 phrases.request,please give me a hand,من فضلك ساعدني,"Помози ми, молим","Pomagaj mi, prosim","Hjelp meg, takk",Pakitulungan mo ako
 phrases.request,could you keep an eye on my bag,هل يمكنك مراقبة حقيبتي,Можеш ли да припазиш на моју торбу,Lahko paziš na mojo torbo,Kan du passe på vesken min,Maaari mo bang bantayan ang bag ko
-phrases.request,could you hold this for me,هل يمكنك حمل هذا لي,Можеш ли ово да придржиш,Lahko to podržiš,Kan du holde dette,Maaari mo bang hawakan ito
+phrases.request,could you hold this for me,هل يمكنك إمساك هذا لي,Можеш ли ово да придржиш,Lahko to podržiš,Kan du holde dette,Maaari mo bang hawakan ito
 phrases.shop_find,do you sell phone cases,هل تبيعون أغطية الهواتف,Продајете ли маске за телефон,Prodajate ovitke za telefon,Selger dere mobildeksler,Nagbebenta ba kayo ng case ng telepono
 phrases.shop_find,which aisle has the rice,في أي ممر يوجد الأرز,У ком је пролазу пиринач,V katerem prehodu je riž,I hvilken gang er risen,Saang pasilyo ang bigas
 phrases.shop_find,is this item in stock,هل هذا الصنف متوفر,Да ли је овај артикал доступан,Je ta izdelek na voljo,Er denne varen på lager,May stock ba ang item na ito

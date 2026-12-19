@@ -1,7 +1,7 @@
 branch,en,ar,ko,ja,zh,th
 phrases.call,"speaking, how can I help you",نعم، أنا المتحدث، كيف أساعدك,"말씀하세요, 무엇을 도와드릴까요",お電話ありがとうございます、ご用件は何でしょうか,请讲，有什么可以帮您,กำลังฟังอยู่ ให้ช่วยอะไรได้บ้าง
 phrases.call,please transfer me to customer service,من فضلك حولني إلى خدمة العملاء,고객 서비스로 연결해 주세요,カスタマーサービスにつないでください,请帮我转接客服,กรุณาโอนสายไปฝ่ายบริการลูกค้า
-phrases.call,can I confirm your phone number,هل يمكنني تأكيد رقم هاتفك,전화번호를 확인해도 될까요,お電話番号を確認してもよろしいですか,我可以确认一下您的电话号码吗,ขอยืนยันหมายเลขโทรศัพท์ของคุณได้ไหม
+phrases.call,can I confirm your phone number,هل يمكنني التأكد من رقم هاتفك,전화번호를 확인해도 될까요,お電話番号を確認してもよろしいですか,我可以确认一下您的电话号码吗,ขอยืนยันหมายเลขโทรศัพท์ของคุณได้ไหม
 phrases.message,I hope this email finds you well,أتمنى أن يصلك بريدي الإلكتروني وأنت بخير,이 메일이 잘 도착하길 바랍니다,お元気でお過ごしのことと思います,希望这封邮件送达时您一切安好,หวังว่าอีเมลนี้จะถึงคุณในขณะที่สบายดี
 phrases.message,looking forward to hearing from you,أتطلع إلى ردك,답장을 기다리겠습니다,ご返信をお待ちしています,期待您的回复,รอฟังคำตอบจากคุณ
 phrases.message,feel free to reach out anytime,لا تتردد في التواصل في أي وقت,언제든지 편하게 연락 주세요,いつでもお気軽にご連絡ください,欢迎随时联系我,ติดต่อได้ทุกเมื่อ
@@ -44,7 +44,7 @@ phrases.request,let us figure this out together,لنجد حلًا معًا,같�
 phrases.request,I will look into it right away,سأنظر في الأمر فورا,바로 확인해 볼게요,すぐに確認します,我马上去查看,ฉันจะตรวจสอบทันที
 phrases.request,I would like to file a complaint,أود تقديم شكوى,불만을 접수하고 싶어요,苦情を申し立てたいです,我想提出投诉,ฉันต้องการร้องเรียน
 phrases.request,could you replace this for me,هل يمكنك استبدال هذا لي,이것을 교환해 주시겠어요,これを交換していただけますか,你能帮我换一下这个吗,ช่วยเปลี่ยนสิ่งนี้ให้ฉันได้ไหม
-phrases.request,how soon can this be resolved,كم من الوقت سيستغرق حل هذا,언제쯤 해결될까요,いつ頃解決できますか,这个多久能解决,จะแก้ไขได้เร็วแค่ไหน
+phrases.request,how soon can this be resolved,ما أقرب وقت يمكن فيه حل هذا,언제쯤 해결될까요,いつ頃解決できますか,这个多久能解决,จะแก้ไขได้เร็วแค่ไหน
 phrases.routine_talk,I wake up at seven every morning,أستيقظ في السابعة كل صباح,저는 매일 아침 일곱 시에 일어나요,毎朝七時に起きます,我每天早上七点起床,ฉันตื่นนอนเวลาเจ็ดโมงทุกเช้า
 phrases.routine_talk,I am getting ready for work,أستعد للذهاب إلى العمل,출근 준비를 하고 있어요,仕事の支度をしています,我正在准备上班,ฉันกำลังเตรียมตัวไปทำงาน
 phrases.routine_talk,I am heading to bed now,سأخلد إلى النوم الآن,이제 자러 가요,もう寝ます,我现在要去睡觉了,ตอนนี้ฉันจะไปนอนแล้ว

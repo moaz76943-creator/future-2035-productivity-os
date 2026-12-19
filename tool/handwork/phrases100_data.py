@@ -5,7 +5,7 @@ CODES = ['ko', 'ja', 'zh', 'th']
 SCRIPT = {'ko': 'Hang', 'ja': 'Jpan', 'zh': 'Hans', 'th': 'Thai'}
 LANG = {}
 LANG['ko'] = """001 월요일에 봐요
-002 내일까지요
+002 내일 봐요
 003 이쪽은 제 동료예요
 004 물론이죠
 005 만나서 정말 좋았어요
