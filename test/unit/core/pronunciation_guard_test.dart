@@ -46,6 +46,23 @@ void main() {
     expect(letter, {'grapheme': '書', 'on': 'ショ', 'kun': 'か'});
   });
 
+  test('compound names leave too, because another source writes those', () {
+    final record = recordWithoutPronunciation({
+      'id': 'W9',
+      'word_transliteration': 'xie',
+      'pinyin_text': 'xie',
+      'ipa-en': 'x',
+      'word_sound_like': 'shyeh',
+      'sound_file': 'en/S0001.mp3',
+      'digital_reading': '12',
+    });
+    expect(record, {
+      'id': 'W9',
+      'sound_file': 'en/S0001.mp3',
+      'digital_reading': '12',
+    });
+  });
+
   test('teaching fields and mere mentions stay', () {
     final record = recordWithoutPronunciation({
       'id': 'NT-1',

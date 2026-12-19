@@ -51,11 +51,40 @@ const _allPronunciationKeys = {
   ..._scriptPronunciationKeys,
 };
 
+final _keySplitter = RegExp(r'[^a-z]+');
+
+/// The whole key, or a whole segment of it, never a prefix.
+///
+/// Exact keys alone were not enough, and the pack this guard exists for
+/// proves it: another source is as likely to write `word_transliteration`
+/// or `pinyin_text` as the bare name, and both would have walked past a
+/// set lookup onto the screen. Segments keep the teaching fields safe,
+/// because `pronoun` is one segment and not `pron`, and `digital_reading`
+/// holds no banned segment either. `sound_like` needs its pair checked by
+/// hand, since neither half means anything alone and a segment test by
+/// itself would miss `word_sound_like` in this guard and the builder
+/// alike. The matching mirrors `pron_guard.py` segment for segment, and
+/// that guard scanned the standing body whole (2,721,522 records, zero
+/// hits), so nothing we ship loses a field to this.
+bool _isPronunciationKey(Object? key) {
+  final k = '$key'.toLowerCase();
+  if (_allPronunciationKeys.contains(k)) return true;
+  final parts = [
+    for (final p in k.split(_keySplitter))
+      if (p.isNotEmpty) p,
+  ];
+  if (parts.any(_allPronunciationKeys.contains)) return true;
+  for (var i = 0; i + 1 < parts.length; i++) {
+    if (parts[i] == 'sound' && parts[i + 1] == 'like') return true;
+  }
+  return false;
+}
+
 Object? _clean(Object? v, List<bool> changed) {
   if (v is Map) {
     final out = <String, dynamic>{};
     for (final e in v.entries) {
-      if (_allPronunciationKeys.contains('${e.key}'.toLowerCase())) {
+      if (_isPronunciationKey(e.key)) {
         changed[0] = true;
       } else {
         out['${e.key}'] = _clean(e.value, changed);
