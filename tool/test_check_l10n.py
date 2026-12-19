@@ -11,7 +11,7 @@ texts that shipped a literal \\n until 2026-12-19.
 import json, pathlib, sys, unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from check_l10n import ROOT, icu, literal_checks  # noqa: E402
+from check_l10n import OVERLAYS, ROOT, denominator, icu, literal_checks  # noqa: E402
 
 L10N = ROOT / 'lib' / 'l10n'
 ARB = {p.stem[4:]: json.loads(p.read_text(encoding='utf-8')) for p in L10N.glob('app_*.arb')}
@@ -187,6 +187,44 @@ class Guard(unittest.TestCase):
         self.assertEqual(sorted(reviews), [
             ('hu', 'autoBackupConfirm'), ('hu', 'gameShareChallenge'),
             ('hu', 'soundsDeleteMix'), ('ko', 'flashcardsDuplicateMessage')])
+
+class Denominator(unittest.TestCase):
+    """The gate's own summary line, which taught every report a false product."""
+
+    def counts(self):
+        return {loc: len([k for k in d if not k.startswith('@')]) for loc, d in ARB.items()}
+
+    def test_the_real_corpus_is_never_a_product(self):
+        counts, keys = self.counts(), len([k for k in EN if not k.startswith('@')])
+        line = denominator(counts, OVERLAYS, keys)
+        self.assertIn(f"{len(counts) - len(OVERLAYS)} full x {keys:,} template keys", line)
+        self.assertIn(f"{len(OVERLAYS)} deltas holding "
+                      f"{sum(counts[l] for l in OVERLAYS):,} differing values", line)
+        self.assertIn(f"{sum(counts.values()):,} stored values", line)
+        self.assertIn(f"Not {len(counts)} x {keys:,}.", line)
+        self.assertNotIn("locales x", line)
+        for loc in OVERLAYS:      # each delta named with its own size
+            self.assertIn(f"{loc} {counts[loc]}", line)
+
+    def test_a_delta_that_grows_changes_the_sentence(self):
+        counts, keys = self.counts(), len([k for k in EN if not k.startswith('@')])
+        counts['pt_PT'] += 7
+        line = denominator(counts, OVERLAYS, keys)
+        self.assertIn(f"pt_PT {counts['pt_PT']}", line)
+        self.assertIn(f"{sum(counts.values()):,} stored values", line)
+
+    def test_a_full_file_that_stops_being_full_is_said_out_loud(self):
+        # The old line would have printed the same product either way.
+        line = denominator({'en': 10, 'de': 9, 'en_GB': 2}, {'en_GB': 'en'}, 10)
+        self.assertIn("they are not all complete", line)
+        self.assertNotIn("2 full x 10", line)
+        self.assertIn("21 stored values, 8 inherited", line)
+
+    def test_no_deltas_no_invention(self):
+        line = denominator({'en': 10, 'de': 10}, {}, 10)
+        self.assertIn("2 files = 2 full x 10 template keys; 20 stored values, 0 inherited", line)
+        self.assertNotIn("deltas holding", line)
+
 
 if __name__ == '__main__':
     unittest.main(verbosity=2)

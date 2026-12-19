@@ -304,8 +304,35 @@ def project_checks(keys):
             errors.append(f'unused key {k}: remove it with python3 tool/l10n_remove_keys.py {k}')
     return errors
 
+def denominator(counts, overlays, template_keys):
+    """The corpus size, said honestly: full files plus deltas, never a product.
+
+    This gate used to print "81 locales x 1626 keys", which is two true
+    facts joined into a false multiplication. Ten of the files are regional
+    deltas that hold only their differences and inherit the rest in the
+    generated Dart, and this same gate fails a delta value that equals its
+    base, so 81 complete files cannot exist here by design. Every report
+    that copied the line inherited the lie. The numbers below are counted
+    from the files this run actually read, so a delta that grows or a full
+    file that stops being full changes the sentence instead of hiding in it.
+    """
+    deltas = {loc: n for loc, n in sorted(counts.items()) if loc in overlays}
+    full = {loc: n for loc, n in counts.items() if loc not in overlays}
+    stored, inherited = sum(counts.values()), sum(template_keys - n for n in deltas.values())
+    if set(full.values()) == {template_keys}:
+        head = f"{len(full)} full x {template_keys:,} template keys"
+    else:
+        head = (f"{len(full)} full holding {sum(full.values()):,} values against "
+                f"{template_keys:,} template keys (they are not all complete)")
+    if deltas:
+        head += (f" + {len(deltas)} deltas holding {sum(deltas.values()):,} differing values "
+                 f"({', '.join(f'{loc} {n}' for loc, n in deltas.items())})")
+    return (f"{len(counts)} files = {head}; {stored:,} stored values, "
+            f"{inherited:,} inherited from bases, {stored + inherited:,} visible to readers. "
+            f"Not {len(counts)} x {template_keys:,}.")
+
 def main():
-    errors, reviews = [], []
+    errors, reviews, counts = [], [], {}
     en = json.loads((L10N / 'app_en.arb').read_text(encoding='utf-8'))
     keys = [k for k in en if not k.startswith('@')]
     english_icu = {k: icu(en[k])[0] if isinstance(en[k], str) else [] for k in keys}
@@ -321,6 +348,7 @@ def main():
         if data.get('@@locale') != loc:
             errors.append(f'{path.name}: @@locale must be "{loc}"')
         vals = {k: v for k, v in data.items() if not k.startswith('@')}
+        counts[loc] = len(vals)
         base = load_arb(OVERLAYS[loc]) if loc in OVERLAYS else None
         for k in keys:
             if k not in vals:
@@ -369,7 +397,7 @@ def main():
         print(f'{len(reviews)} string(s) want a reader. REVIEW does not fail this gate.\n')
     if errors:
         print('\n'.join(errors)); print(f'\n{len(errors)} localization error(s)'); sys.exit(1)
-    print(f'Localization OK: {len(present)} locales x {len(keys)} keys')
+    print(f'Localization OK: {denominator(counts, OVERLAYS, len(keys))}')
 
 if __name__ == '__main__':
     main()
