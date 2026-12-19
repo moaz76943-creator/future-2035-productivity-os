@@ -7802,14 +7802,98 @@
   },
   "learnWhoSaidIt": "Who said this?",
   "@learnWhoSaidIt": {
-      "description": "Question after a dialogue and one replayed line. The two buttons are the speakers' names from the content, never letters, and the speaker's gender is not known, so keep the wording free of it where the language allows."
+    "description": "Question after a dialogue and one replayed line. The two buttons are the speakers' names from the content, never letters, and the speaker's gender is not known, so keep the wording free of it where the language allows."
   },
   "learnWhoSaidItHint": "Listen to the whole dialogue, then hear one line again and choose who said it.",
   "@learnWhoSaidItHint": {
-      "description": "Shown before the play button. The transcript stays hidden until the answer, so this line is what tells the learner the order."
+    "description": "Shown before the play button. The transcript stays hidden until the answer, so this line is what tells the learner the order."
   },
   "learnPlayLine": "Play the line",
   "@learnPlayLine": {
-      "description": "Button that speaks the one line the question asks about. The line is not printed before the answer."
+    "description": "Button that speaks the one line the question asks about. The line is not printed before the answer."
+  },
+  "learnLeechTitle": "Needs a different approach",
+  "@learnLeechTitle": {
+    "description": "Title of the screen listing items the daily path is holding back because they keep not sticking. About the item, never about the learner."
+  },
+  "learnLeechCard": "{count, plural, =1{1 item needs a different approach} other{{count} items need a different approach}}",
+  "@learnLeechCard": {
+    "description": "Quiet card on the daily path while items are held back today. Not a warning.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "learnLeechEmpty": "Nothing is stuck right now.",
+  "@learnLeechEmpty": {
+    "description": "Empty state. Plain, without manufactured celebration."
+  },
+  "learnLeechIntro": "These kept slipping away, so the daily path stopped asking them the same way. Here each one comes back whole first, and the question comes after. Nothing is deleted, and anything you treat or return goes back on the path with its history intact.",
+  "@learnLeechIntro": {
+    "description": "One short paragraph at the top of the list. Says what happened, what this screen does differently, and that nothing is deleted."
+  },
+  "learnLeechKnowThis": "I know this",
+  "@learnLeechKnowThis": {
+    "description": "The learner's own word that they know the item. The only way Easy is ever recorded."
+  },
+  "learnLeechKnown": "Noted. It stays on the path, and it will come back here only if it slips away three more times, each time after it seemed learned again.",
+  "@learnLeechKnown": {
+    "description": "Confirmation after 'I know this'. The three are three full cycles of seeming learned and then slipping, not three slips in one session, and the text says so."
+  },
+  "learnLeechLapses": "{count, plural, =1{slipped away once after it seemed learned} other{slipped away {count} times, each time after it seemed learned}}",
+  "@learnLeechLapses": {
+    "description": "Lapse count in a row's caption. A lapse here is Again from the review state only, so each one came after the item had graduated and seemed learned; the wording must say that, never 'you got it wrong N times'. Retrievability and stability are deliberately not shown.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "learnLeechLastReview": "last reviewed {date}",
+  "@learnLeechLastReview": {
+    "description": "Row caption. The date arrives already formatted for the interface language.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "learnLeechResume": "Bring it back",
+  "@learnLeechResume": {
+    "description": "Undoes a suspension from the set-aside list."
+  },
+  "learnLeechReturn": "Put it back on the path",
+  "@learnLeechReturn": {
+    "description": "Returns the item to the daily queue under watch, without a session and without erasing its history."
+  },
+  "learnLeechReturned": "Back on the path. It will come back here only if it slips away three more times, each time after it seemed learned again — not three slips in one session.",
+  "@learnLeechReturned": {
+    "description": "Confirmation after returning an item. The three is a real rule, not a figure of speech. The three are three full cycles of seeming learned and then slipping, not three slips in one session, and the text says so."
+  },
+  "learnLeechStartSession": "{count, plural, =1{Work on 1 item} other{Work on {count} items}}",
+  "@learnLeechStartSession": {
+    "description": "Button starting an optional treatment session of at most five items.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "learnLeechSuspend": "Set it aside for now",
+  "@learnLeechSuspend": {
+    "description": "The learner's own decision to suspend an item. Reversible, with an immediate undo."
+  },
+  "learnLeechSuspended": "Set aside by you",
+  "@learnLeechSuspended": {
+    "description": "Heading over items the learner suspended themselves, so the decision stays findable."
+  },
+  "learnLeechSuspendedSnack": "Set aside. You can find it at the bottom of this list.",
+  "@learnLeechSuspendedSnack": {
+    "description": "Confirmation with an undo action beside it."
+  },
+  "learnLeechTreatNow": "Work on it now",
+  "@learnLeechTreatNow": {
+    "description": "Action on one item, and the button on the daily path card."
   }
 }

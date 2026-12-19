@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Naslednja epizoda",
   "learnWhoSaidIt": "Čigava je ta replika?",
   "learnWhoSaidItHint": "Poslušaj ves pogovor, nato še enkrat eno repliko in izberi, čigava je.",
-  "learnPlayLine": "Predvajaj repliko"
+  "learnPlayLine": "Predvajaj repliko",
+  "learnLeechTitle": "Potrebuje drugačen pristop",
+  "learnLeechCard": "{count, plural, one{{count} postavka potrebuje drugačen pristop} two{{count} postavki potrebujeta drugačen pristop} few{{count} postavke potrebujejo drugačen pristop} other{{count} postavk potrebuje drugačen pristop}}",
+  "learnLeechEmpty": "Ta trenutek ni nič obtičalo.",
+  "learnLeechIntro": "Te postavke so kar naprej izmikale, zato jih vsakodnevna pot ne sprašuje več na isti način. Tukaj se vsaka najprej vrne v celoti, vprašanje pa pride šele potem. Nič se ne izbriše in vse, kar obdelate ali vrnete, se vrne na pot z nedotaknjeno zgodovino.",
+  "learnLeechKnowThis": "To znam",
+  "learnLeechKnown": "Zabeleženo. Postavka ostane na poti in se bo sem vrnila le, če bo izmuznila še trikrat — vsakič potem, ko je spet videti naučena.",
+  "learnLeechLapses": "{count, plural, one{je izmuznila {count}-krat, ko je bila videti naučena} two{je izmuznila {count}-krat, vsakič potem, ko je bila videti naučena} few{je izmuznila {count}-krat, vsakič potem, ko je bila videti naučena} other{je izmuznila {count}-krat, vsakič potem, ko je bila videti naučena}}",
+  "learnLeechLastReview": "zadnje ponavljanje: {date}",
+  "learnLeechResume": "Vrnite jo",
+  "learnLeechReturn": "Vrnite jo na pot",
+  "learnLeechReturned": "Spet je na poti. Sem se bo vrnila le, če bo izmuznila še trikrat — vsakič potem, ko je spet videti naučena, ne trikrat v eni seji.",
+  "learnLeechStartSession": "{count, plural, one{Obdelajte {count} postavko} two{Obdelajte {count} postavki} few{Obdelajte {count} postavke} other{Obdelajte {count} postavk}}",
+  "learnLeechSuspend": "Dajte jo za zdaj na stran",
+  "learnLeechSuspended": "Dali ste na stran",
+  "learnLeechSuspendedSnack": "Dano na stran. Našli jo boste na dnu tega seznama.",
+  "learnLeechTreatNow": "Obdelajte jo zdaj"
 }

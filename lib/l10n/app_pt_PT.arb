@@ -300,5 +300,11 @@
   "readingPasteHint": "Cole ou escreva o seu texto aqui",
   "notifBriefTitle": "O seu dia",
   "learnWhoSaidIt": "Quem disse isto?",
-  "learnWhoSaidItHint": "Ouve todo o diálogo, depois ouve uma fala outra vez e escolhe quem a disse."
+  "learnWhoSaidItHint": "Ouve todo o diálogo, depois ouve uma fala outra vez e escolhe quem a disse.",
+  "learnLeechEmpty": "Nada está preso agora.",
+  "learnLeechIntro": "Estes itens estavam sempre a escapar, por isso o caminho diário deixou de os perguntar da mesma maneira. Aqui, cada um volta primeiro por inteiro, e a pergunta vem depois. Nada é eliminado, e tudo o que trabalhar ou devolver volta ao caminho com o histórico intacto.",
+  "learnLeechKnown": "Anotado. O item fica no caminho e só voltará aqui se escapar mais três vezes, cada vez depois de ter parecido aprendido de novo.",
+  "learnLeechReturned": "Já está de volta ao caminho. Só voltará aqui se escapar mais três vezes, cada vez depois de ter parecido aprendido de novo — não três vezes numa só sessão.",
+  "learnLeechSuspended": "Os que deixou de lado",
+  "learnLeechSuspendedSnack": "Ficou de lado. Encontra-o no fim desta lista."
 }

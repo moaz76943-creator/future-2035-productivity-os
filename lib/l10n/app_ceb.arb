@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Sunod nga kapitulo",
   "learnWhoSaidIt": "Kinsa ang miingon niini?",
   "learnWhoSaidItHint": "Paminawa ang tibuok nga panagsulti, dayon paminawa pag-usab ang usa ka linya ug pilia kon kinsa ang miingon niini.",
-  "learnPlayLine": "Ipatukar ang linya"
+  "learnPlayLine": "Ipatukar ang linya",
+  "learnLeechTitle": "Nagkinahanglan og laing paagi",
+  "learnLeechCard": "{count, plural, =1{1 ka butang ang nagkinahanglan og laing paagi} other{{count} ka butang ang nagkinahanglan og laing paagi}}",
+  "learnLeechEmpty": "Walay naipit karon.",
+  "learnLeechIntro": "Padayon nga nakalusot kini sila, busa gihunong sa inadlaw nga dalan ang pagpangutana kanila sa samang paagi. Dinhi, ang matag usa mobalik una nga tibuok, ug mosunod ang pangutana. Walay papason, ug ang bisan unsa nga imong trabahuon o ibalik mobalik sa dalan nga wala hilabti ang kasaysayan niini.",
+  "learnLeechKnowThis": "Kahibalo ko niini",
+  "learnLeechKnown": "Natala na. Magpabilin kini sa dalan, ug mobalik lang kini dinhi kon makalusot kini og katulo pa, matag higayon human kini morag nakat-onan na usab.",
+  "learnLeechLapses": "{count, plural, =1{nakalusot kausa human morag nakat-onan na} other{nakalusot og {count} ka higayon, matag higayon human morag nakat-onan na}}",
+  "learnLeechLastReview": "kataposang gibalik-balikan: {date}",
+  "learnLeechResume": "Ibalik kini",
+  "learnLeechReturn": "Ibalik kini sa dalan",
+  "learnLeechReturned": "Balik na kini sa dalan. Mobalik lang kini dinhi kon makalusot kini og katulo pa, matag higayon human kini morag nakat-onan na usab — dili tulo ka lusot sa usa ka sesyon.",
+  "learnLeechStartSession": "{count, plural, =1{Trabahua ang 1 ka butang} other{Trabahua ang {count} ka butang}}",
+  "learnLeechSuspend": "Ilain una kini karon",
+  "learnLeechSuspended": "Imong gilain",
+  "learnLeechSuspendedSnack": "Gilain na. Makita nimo kini sa ubos niini nga listahan.",
+  "learnLeechTreatNow": "Trabahua kini karon"
 }

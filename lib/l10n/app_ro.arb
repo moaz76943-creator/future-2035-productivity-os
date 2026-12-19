@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Episodul următor",
   "learnWhoSaidIt": "Cine a spus asta?",
   "learnWhoSaidItHint": "Ascultă tot dialogul, apoi mai ascultă o replică și alege cine a spus-o.",
-  "learnPlayLine": "Redă replica"
+  "learnPlayLine": "Redă replica",
+  "learnLeechTitle": "Are nevoie de altă abordare",
+  "learnLeechCard": "{count, plural, =1{1 element are nevoie de altă abordare} few{{count} elemente au nevoie de altă abordare} other{{count} de elemente au nevoie de altă abordare}}",
+  "learnLeechEmpty": "Chiar acum nu e nimic blocat.",
+  "learnLeechIntro": "Elementele acestea tot alunecau, așa că drumul zilnic a încetat să le întrebe în același fel. Aici fiecare se întoarce mai întâi întreg, iar întrebarea vine după aceea. Nu se șterge nimic, și tot ce lucrezi sau pui la loc se întoarce pe drum cu istoricul neatins.",
+  "learnLeechKnowThis": "Pe acesta îl știu",
+  "learnLeechKnown": "Am notat. Elementul rămâne pe drum și se va întoarce aici numai dacă alunecă de încă trei ori, de fiecare dată după ce a părut din nou învățat.",
+  "learnLeechLapses": "{count, plural, =1{a alunecat o dată, după ce păruse învățat} few{a alunecat de {count} ori, de fiecare dată după ce păruse învățat} other{a alunecat de {count} de ori, de fiecare dată după ce păruse învățat}}",
+  "learnLeechLastReview": "ultima repetare: {date}",
+  "learnLeechResume": "Adu-l înapoi",
+  "learnLeechReturn": "Pune-l înapoi pe drum",
+  "learnLeechReturned": "E din nou pe drum. Se va întoarce aici numai dacă alunecă de încă trei ori, de fiecare dată după ce a părut din nou învățat — nu de trei ori într-o singură sesiune.",
+  "learnLeechStartSession": "{count, plural, =1{Lucrează 1 element} few{Lucrează {count} elemente} other{Lucrează {count} de elemente}}",
+  "learnLeechSuspend": "Lasă-l deoparte deocamdată",
+  "learnLeechSuspended": "Cele lăsate de tine deoparte",
+  "learnLeechSuspendedSnack": "Lăsat deoparte. Îl găsești la sfârșitul acestei liste.",
+  "learnLeechTreatNow": "Lucrează-l acum"
 }

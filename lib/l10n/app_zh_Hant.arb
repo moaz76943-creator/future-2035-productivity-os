@@ -1628,5 +1628,21 @@
   "learnStoryNext": "下一集",
   "learnWhoSaidIt": "這句話是誰說的？",
   "learnWhoSaidItHint": "先聽完整段對話，然後再聽一句話，選出這句話是誰說的。",
-  "learnPlayLine": "播放這句話"
+  "learnPlayLine": "播放這句話",
+  "learnLeechTitle": "需要換一種方法",
+  "learnLeechCard": "{count, plural, other{有 {count} 個項目需要換一種方法}}",
+  "learnLeechEmpty": "現在沒有卡住的東西。",
+  "learnLeechIntro": "這些項目總是滑走，所以每日計畫不再用同樣的方式問它們了。在這裡，每個項目會先完整地回來，問題之後才出現。什麼都不會被刪除；你練過的、放回去的，都會帶著完整的紀錄回到計畫裡。",
+  "learnLeechKnowThis": "這個我會了",
+  "learnLeechKnown": "記下了。這個項目會留在計畫裡，只有當它再滑走三次——每一次都是在看起來已經學會之後——才會回到這裡。",
+  "learnLeechLapses": "{count, plural, other{看起來已經學會、後來又滑走，這樣的事發生了 {count} 次}}",
+  "learnLeechLastReview": "上次複習：{date}",
+  "learnLeechResume": "拿回來",
+  "learnLeechReturn": "放回計畫裡",
+  "learnLeechReturned": "已經回到計畫裡了。只有當它再滑走三次——每一次都是在看起來已經學會之後——才會回到這裡；在一次學習裡滑走三次不算。",
+  "learnLeechStartSession": "{count, plural, other{練 {count} 個項目}}",
+  "learnLeechSuspend": "先放到一邊",
+  "learnLeechSuspended": "你放到一邊的",
+  "learnLeechSuspendedSnack": "已經放到一邊了。你可以在這份清單的最下面找到它。",
+  "learnLeechTreatNow": "現在就練這個"
 }

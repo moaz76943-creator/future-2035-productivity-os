@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Sonraki bölüm",
   "learnWhoSaidIt": "Bunu kim söyledi?",
   "learnWhoSaidItHint": "Önce konuşmanın tamamını dinle, sonra bir cümleyi yeniden duyup onu kimin söylediğini seç.",
-  "learnPlayLine": "Cümleyi oynat"
+  "learnPlayLine": "Cümleyi oynat",
+  "learnLeechTitle": "Farklı bir yaklaşım gerekiyor",
+  "learnLeechCard": "{count, plural, =1{1 öğeye farklı bir yaklaşım gerekiyor} other{{count} öğeye farklı bir yaklaşım gerekiyor}}",
+  "learnLeechEmpty": "Şu anda takılıp kalan bir şey yok.",
+  "learnLeechIntro": "Bu öğeler durmadan elden kaçıyordu, bu yüzden günlük yol onları aynı şekilde sormayı bıraktı. Burada her öğe önce bütünüyle geri geliyor, soru ondan sonra geliyor. Hiçbir şey silinmiyor; üzerinde çalıştığınız ya da geri koyduğunuz her şey, geçmişine dokunulmadan yola dönüyor.",
+  "learnLeechKnowThis": "Bunu biliyorum",
+  "learnLeechKnown": "Not edildi. Bu öğe yolda kalacak ve buraya ancak üç kez daha elden kaçarsa dönecek — her seferinde, yeniden öğrenilmiş göründükten sonra.",
+  "learnLeechLapses": "{count, plural, =1{öğrenilmiş göründükten sonra bir kez elden kaçtı} other{{count} kez elden kaçtı, her seferinde öğrenilmiş göründükten sonra}}",
+  "learnLeechLastReview": "son tekrar: {date}",
+  "learnLeechResume": "Geri getirin",
+  "learnLeechReturn": "Yola geri koyun",
+  "learnLeechReturned": "Yeniden yolda. Buraya ancak üç kez daha elden kaçarsa dönecek — her seferinde, yeniden öğrenilmiş göründükten sonra; tek bir oturumda üç kez kaçmasıyla değil.",
+  "learnLeechStartSession": "{count, plural, =1{1 öğe üzerinde çalışın} other{{count} öğe üzerinde çalışın}}",
+  "learnLeechSuspend": "Şimdilik bir kenara koyun",
+  "learnLeechSuspended": "Sizin bir kenara koyduklarınız",
+  "learnLeechSuspendedSnack": "Bir kenara konuldu. Onu bu listenin en altında bulabilirsiniz.",
+  "learnLeechTreatNow": "Şimdi bunun üzerinde çalışın"
 }

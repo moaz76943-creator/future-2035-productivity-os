@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Kita dalis",
   "learnWhoSaidIt": "Kas tai pasakė?",
   "learnWhoSaidItHint": "Pirmiausia paklausykite viso pokalbio, paskui dar kartą vienos frazės ir pasirinkite, kas ją pasakė.",
-  "learnPlayLine": "Leisti frazę"
+  "learnPlayLine": "Leisti frazę",
+  "learnLeechTitle": "Reikia kitokio būdo",
+  "learnLeechCard": "{count, plural, one{{count} elementui reikia kitokio būdo} few{{count} elementams reikia kitokio būdo} other{{count} elementų laukia kitokio būdo}}",
+  "learnLeechEmpty": "Dabar niekas nėra įstrigę.",
+  "learnLeechIntro": "Šie elementai vis išslysdavo, todėl kasdienis kelias nustojo jų klausti tuo pačiu būdu. Čia kiekvienas pirmiausia grįžta visas, o klausimas ateina po to. Niekas neištrinama, ir viskas, ką peržiūrėsite ar grąžinsite, grįžta į kelią su nepaliesta istorija.",
+  "learnLeechKnowThis": "Šitą žinau",
+  "learnLeechKnown": "Užrašyta. Elementas lieka kelyje ir čia grįš tik tada, jei išslys dar tris kartus — kiekvieną kartą po to, kai vėl atrodys išmoktas.",
+  "learnLeechLapses": "{count, plural, one{išslydo {count} kartą, kai atrodė išmoktas} few{išslydo {count} kartus, kiekvieną kartą po to, kai atrodė išmoktas} other{išslydo {count} kartų, kiekvieną kartą po to, kai atrodė išmoktas}}",
+  "learnLeechLastReview": "paskutinis kartojimas: {date}",
+  "learnLeechResume": "Sugrąžinti",
+  "learnLeechReturn": "Grąžinti į kelią",
+  "learnLeechReturned": "Vėl kelyje. Elementas čia grįš tik tada, jei išslys dar tris kartus — kiekvieną kartą po to, kai vėl atrodys išmoktas, o ne tris kartus per vieną užsiėmimą.",
+  "learnLeechStartSession": "{count, plural, one{Peržiūrėti {count} elementą} few{Peržiūrėti {count} elementus} other{Peržiūrėti {count} elementų}}",
+  "learnLeechSuspend": "Kol kas atidėti į šalį",
+  "learnLeechSuspended": "Jūsų atidėti į šalį",
+  "learnLeechSuspendedSnack": "Atidėta į šalį. Rasite tai šio sąrašo apačioje.",
+  "learnLeechTreatNow": "Peržiūrėti dabar"
 }

@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Neste kapittel",
   "learnWhoSaidIt": "Kven sa dette?",
   "learnWhoSaidItHint": "Lytt til heile samtalen, høyr så éi replikk igjen, og vel kven som sa henne.",
-  "learnPlayLine": "Spel av replikka"
+  "learnPlayLine": "Spel av replikka",
+  "learnLeechTitle": "Treng ein annan framgangsmåte",
+  "learnLeechCard": "{count, plural, =1{1 element treng ein annan framgangsmåte} other{{count} element treng ein annan framgangsmåte}}",
+  "learnLeechEmpty": "Ingenting sit fast akkurat no.",
+  "learnLeechIntro": "Desse elementa glei stadig unna, så den daglege vegen slutta å spørje om dei på same måte. Her kjem kvart element først attende i sin heilskap, og spørsmålet kjem etterpå. Ingenting blir sletta, og alt du arbeider med eller legg attende, går attende på vegen med historikken urørt.",
+  "learnLeechKnowThis": "Dette kan eg",
+  "learnLeechKnown": "Notert. Elementet blir på vegen, og det kjem berre attende hit dersom det glir unna tre gonger til, kvar gong etter at det att har sett lært ut.",
+  "learnLeechLapses": "{count, plural, =1{glei unna éin gong etter å ha sett lært ut} other{glei unna {count} gonger, kvar gong etter å ha sett lært ut}}",
+  "learnLeechLastReview": "sist repetert {date}",
+  "learnLeechResume": "Hent det attende",
+  "learnLeechReturn": "Legg det attende på vegen",
+  "learnLeechReturned": "Attende på vegen. Elementet kjem berre attende hit dersom det glir unna tre gonger til, kvar gong etter at det att har sett lært ut — ikkje tre gonger i éi økt.",
+  "learnLeechStartSession": "{count, plural, =1{Arbeid med 1 element} other{Arbeid med {count} element}}",
+  "learnLeechSuspend": "Legg det til side førebels",
+  "learnLeechSuspended": "Lagt til side av deg",
+  "learnLeechSuspendedSnack": "Lagt til side. Du finn det nedst på denne lista.",
+  "learnLeechTreatNow": "Arbeid med det no"
 }

@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Hurrengo atala",
   "learnWhoSaidIt": "Nork esan du hau?",
   "learnWhoSaidItHint": "Entzun elkarrizketa osoa, gero entzun berriro esaldi bat eta aukeratu nork esan duen.",
-  "learnPlayLine": "Entzun esaldia"
+  "learnPlayLine": "Entzun esaldia",
+  "learnLeechTitle": "Beste ikuspegi bat behar du",
+  "learnLeechCard": "{count, plural, =1{Elementu 1ek beste ikuspegi bat behar du} other{{count} elementuk beste ikuspegi bat behar dute}}",
+  "learnLeechEmpty": "Oraintxe ez dago ezer trabatuta.",
+  "learnLeechIntro": "Elementu hauek ihes egiten jarraitzen zuten, beraz eguneroko bideak modu berean galdetzeari utzi dio. Hemen bakoitza osorik itzultzen da lehenik, eta galdera gero dator. Ez da ezer ezabatzen, eta lantzen edo itzultzen duzun guztia bidera itzultzen da, historia ukitu gabe.",
+  "learnLeechKnowThis": "Badakit hau",
+  "learnLeechKnown": "Jasota. Elementua bidean geratzen da, eta hona bakarrik itzuliko da beste hiru aldiz ihes egiten badu, aldi bakoitzean berriro ikasia zirudien ondoren.",
+  "learnLeechLapses": "{count, plural, =1{behin egin zuen ihes, ikasia zirudien ondoren} other{{count} aldiz egin zuen ihes, aldi bakoitzean ikasia zirudien ondoren}}",
+  "learnLeechLastReview": "azken berrikuspena: {date}",
+  "learnLeechResume": "Berreskuratu",
+  "learnLeechReturn": "Bidera itzuli",
+  "learnLeechReturned": "Berriro bidean dago. Hona bakarrik itzuliko da beste hiru aldiz ihes egiten badu, aldi bakoitzean berriro ikasia zirudien ondoren — ez saio bakarrean hiru aldiz.",
+  "learnLeechStartSession": "{count, plural, =1{Elementu 1 landu} other{{count} elementu landu}}",
+  "learnLeechSuspend": "Utzi alde batera oraingoz",
+  "learnLeechSuspended": "Zuk alde batera utziak",
+  "learnLeechSuspendedSnack": "Alde batera utzita. Zerrenda honen amaieran aurkituko duzu.",
+  "learnLeechTreatNow": "Landu orain"
 }

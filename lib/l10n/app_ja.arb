@@ -1628,5 +1628,21 @@
   "learnStoryNext": "次の話",
   "learnWhoSaidIt": "これは誰のせりふですか。",
   "learnWhoSaidItHint": "まず会話を全部聞いてください。そのあと一つのせりふをもう一度聞いて、誰が言ったか選んでください。",
-  "learnPlayLine": "せりふを再生"
+  "learnPlayLine": "せりふを再生",
+  "learnLeechTitle": "別の進め方が必要です",
+  "learnLeechCard": "{count, plural, other{{count}件に別の進め方が必要です}}",
+  "learnLeechEmpty": "今は行き詰まっているものはありません。",
+  "learnLeechIntro": "これらは何度も手から滑り落ちてきたため、毎日の学習プランでは同じ聞き方をやめました。ここでは、まずそれぞれをまるごと見直し、質問はそのあとに来ます。何も削除されません。取り組んだものも、戻したものも、履歴はそのままでプランに戻ります。",
+  "learnLeechKnowThis": "これは分かります",
+  "learnLeechKnown": "記録しました。この項目はプランに残り、また覚えたように見えたあとで滑り落ちる、ということがあと3回起きたときにだけ、ここに戻ってきます。",
+  "learnLeechLapses": "{count, plural, other{覚えたように見えては滑り落ちることが{count}回ありました}}",
+  "learnLeechLastReview": "前回の復習：{date}",
+  "learnLeechResume": "戻す",
+  "learnLeechReturn": "プランに戻す",
+  "learnLeechReturned": "プランに戻りました。また覚えたように見えたあとで滑り落ちる、ということがあと3回起きたときにだけ、ここに戻ってきます。1回の学習で3回滑っただけでは戻りません。",
+  "learnLeechStartSession": "{count, plural, other{{count}件に取り組む}}",
+  "learnLeechSuspend": "今は脇に置く",
+  "learnLeechSuspended": "あなたが脇に置いたもの",
+  "learnLeechSuspendedSnack": "脇に置きました。この一覧のいちばん下にあります。",
+  "learnLeechTreatNow": "今取り組む"
 }

@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Épisode suivant",
   "learnWhoSaidIt": "Qui a dit ça ?",
   "learnWhoSaidItHint": "Écoutez tout le dialogue, puis réécoutez une réplique et choisissez qui l'a dite.",
-  "learnPlayLine": "Lire la réplique"
+  "learnPlayLine": "Lire la réplique",
+  "learnLeechTitle": "Demande une autre approche",
+  "learnLeechCard": "{count, plural, one{{count} élément demande une autre approche} other{{count} éléments demandent une autre approche}}",
+  "learnLeechEmpty": "Rien n’est coincé pour le moment.",
+  "learnLeechIntro": "Ces éléments n’arrêtaient pas de s’échapper, alors le parcours quotidien a cessé de les interroger de la même façon. Ici, chacun revient d’abord en entier, et la question vient ensuite. Rien n’est supprimé, et tout ce que vous travaillez ou remettez en place retourne sur le parcours avec son historique intact.",
+  "learnLeechKnowThis": "Je sais celui-ci",
+  "learnLeechKnown": "C’est noté. L’élément reste sur le parcours et ne reviendra ici que s’il s’échappe trois fois de plus, chaque fois après avoir de nouveau semblé appris.",
+  "learnLeechLapses": "{count, plural, one{s’est échappé {count} fois, après avoir semblé appris} other{s’est échappé {count} fois, chaque fois après avoir semblé appris}}",
+  "learnLeechLastReview": "dernière révision le {date}",
+  "learnLeechResume": "Le récupérer",
+  "learnLeechReturn": "Le remettre sur le parcours",
+  "learnLeechReturned": "Il est de nouveau sur le parcours. Il ne reviendra ici que s’il s’échappe trois fois de plus, chaque fois après avoir de nouveau semblé appris — pas trois fois en une seule séance.",
+  "learnLeechStartSession": "{count, plural, one{Travailler {count} élément} other{Travailler {count} éléments}}",
+  "learnLeechSuspend": "Le mettre de côté pour l’instant",
+  "learnLeechSuspended": "Ce que vous avez mis de côté",
+  "learnLeechSuspendedSnack": "Mis de côté. Vous le trouverez au bas de cette liste.",
+  "learnLeechTreatNow": "Le travailler maintenant"
 }

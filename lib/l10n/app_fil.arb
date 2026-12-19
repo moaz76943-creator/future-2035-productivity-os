@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Susunod na kabanata",
   "learnWhoSaidIt": "Sino ang nagsabi nito?",
   "learnWhoSaidItHint": "Makinig muna sa buong usapan, tapos pakinggan ulit ang isang linya at piliin kung sino ang nagsabi nito.",
-  "learnPlayLine": "I-play ang linya"
+  "learnPlayLine": "I-play ang linya",
+  "learnLeechTitle": "Nangangailangan ng ibang paraan",
+  "learnLeechCard": "{count, plural, =1{1 aytem ang nangangailangan ng ibang paraan} other{{count} aytem ang nangangailangan ng ibang paraan}}",
+  "learnLeechEmpty": "Walang naipit sa ngayon.",
+  "learnLeechIntro": "Palagiang nakakawala ang mga ito, kaya itinigil ng pang-araw-araw na landas ang pagtatanong sa kanila sa parehong paraan. Dito, buo munang bumabalik ang bawat isa, at sumusunod ang tanong. Walang binubura, at ang anumang pagtrabahuhan o ibalik mo ay bumabalik sa landas na buo pa rin ang kasaysayan nito.",
+  "learnLeechKnowThis": "Alam ko ito",
+  "learnLeechKnown": "Naitala na. Mananatili ito sa landas, at babalik lang ito rito kung makawala ito nang tatlong beses pa, bawat beses matapos itong magmukhang natutunan na ulit.",
+  "learnLeechLapses": "{count, plural, =1{nakawala nang isang beses matapos magmukhang natutunan na} other{nakawala nang {count} beses, bawat beses matapos magmukhang natutunan na}}",
+  "learnLeechLastReview": "huling binalikan: {date}",
+  "learnLeechResume": "Ibalik ito",
+  "learnLeechReturn": "Ibalik ito sa landas",
+  "learnLeechReturned": "Balik na ito sa landas. Babalik lang ito rito kung makawala ito nang tatlong beses pa, bawat beses matapos itong magmukhang natutunan na ulit — hindi tatlong beses sa isang sesyon.",
+  "learnLeechStartSession": "{count, plural, =1{Pagtrabahuhan ang 1 aytem} other{Pagtrabahuhan ang {count} aytem}}",
+  "learnLeechSuspend": "Itabi muna ito",
+  "learnLeechSuspended": "Mga itinabi mo",
+  "learnLeechSuspendedSnack": "Itinabi na. Makikita mo ito sa ibaba ng listahang ito.",
+  "learnLeechTreatNow": "Pagtrabahuhan ito ngayon"
 }

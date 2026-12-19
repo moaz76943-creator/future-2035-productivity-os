@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Növbəti hissə",
   "learnWhoSaidIt": "Bunu kim dedi?",
   "learnWhoSaidItHint": "Əvvəlcə bütün dialoqa qulaq asın, sonra bir cümləni yenidən eşidin və onu kimin dediyini seçin.",
-  "learnPlayLine": "Cümləni oxut"
+  "learnPlayLine": "Cümləni oxut",
+  "learnLeechTitle": "Başqa yanaşma lazımdır",
+  "learnLeechCard": "{count, plural, =1{1 elementə başqa yanaşma lazımdır} other{{count} elementə başqa yanaşma lazımdır}}",
+  "learnLeechEmpty": "İndi ilişib qalan heç nə yoxdur.",
+  "learnLeechIntro": "Bunlar hey sürüşüb gedirdi, ona görə gündəlik yol onları eyni cür soruşmağı dayandırdı. Burada hər biri əvvəlcə bütöv qayıdır, sual isə ondan sonra gəlir. Heç nə silinmir, üzərində işlədiyiniz və ya geri qaytardığınız hər şey tarixçəsi toxunulmadan yola qayıdır.",
+  "learnLeechKnowThis": "Bunu bilirəm",
+  "learnLeechKnown": "Qeyd olundu. O, yolda qalır və yalnız daha üç dəfə, hər dəfə yenidən öyrənilmiş göründükdən sonra sürüşüb getsə, bura qayıdacaq.",
+  "learnLeechLapses": "{count, plural, =1{öyrənilmiş göründükdən sonra bir dəfə sürüşüb gedib} other{{count} dəfə sürüşüb gedib, hər dəfə öyrənilmiş göründükdən sonra}}",
+  "learnLeechLastReview": "son təkrar: {date}",
+  "learnLeechResume": "Geri qaytarın",
+  "learnLeechReturn": "Yola geri qaytarın",
+  "learnLeechReturned": "Yenidən yoldadır. Yalnız daha üç dəfə, hər dəfə yenidən öyrənilmiş göründükdən sonra sürüşüb getsə, bura qayıdacaq — bir sessiyada üç sürüşmə ilə yox.",
+  "learnLeechStartSession": "{count, plural, =1{1 element üzərində işləyin} other{{count} element üzərində işləyin}}",
+  "learnLeechSuspend": "Hələlik kənara qoyun",
+  "learnLeechSuspended": "Sizin kənara qoyduqlarınız",
+  "learnLeechSuspendedSnack": "Kənara qoyuldu. Onu bu siyahının aşağısında tapa bilərsiniz.",
+  "learnLeechTreatNow": "İndi onun üzərində işləyin"
 }

@@ -15,6 +15,7 @@ import '../application/learn_providers.dart';
 import '../data/content_store.dart';
 import '../domain/content_manifest.dart';
 import '../domain/language_codes.dart';
+import '../domain/leech_treatment.dart';
 import 'learn_widgets.dart';
 import 'storage_screen.dart';
 
@@ -348,6 +349,10 @@ class _BuiltOnPhone extends StatelessWidget {
     final rows = [
       ('daily_path', l10n.learnDailyPath, Icons.today_rounded),
       ('daily_challenge', l10n.learnDailyChallenge, Icons.bolt_rounded),
+      // A fixed door, so the list is findable on a day when nothing happens
+      // to be held back. The card on the path is the timely one.
+      if (leechSurfaceOn())
+        ('leech_treatment', l10n.learnLeechTitle, Icons.healing_rounded),
       ('dialect_compare', l10n.secDialectCompare, Icons.compare_arrows_rounded),
     ];
     return Column(

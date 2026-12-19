@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Sehemu inayofuata",
   "learnWhoSaidIt": "Ni nani aliyesema hivi?",
   "learnWhoSaidItHint": "Sikiliza mazungumzo yote kwanza, kisha sikiliza sentensi moja tena na uchague nani aliyeisema.",
-  "learnPlayLine": "Cheza sentensi"
+  "learnPlayLine": "Cheza sentensi",
+  "learnLeechTitle": "Inahitaji mbinu tofauti",
+  "learnLeechCard": "{count, plural, =1{Kipengele 1 kinahitaji mbinu tofauti} other{Vipengele {count} vinahitaji mbinu tofauti}}",
+  "learnLeechEmpty": "Hakuna kilichokwama sasa hivi.",
+  "learnLeechIntro": "Vipengele hivi viliendelea kuteleza, kwa hiyo njia ya kila siku iliacha kuviuliza kwa namna ile ile. Hapa kila kimoja hurudi kwanza kikiwa kizima, na swali huja baadaye. Hakuna kinachofutwa, na chochote unachokifanyia kazi au kukirudisha hurudi njiani huku historia yake ikiwa haijaguswa.",
+  "learnLeechKnowThis": "Nakijua hiki",
+  "learnLeechKnown": "Imenakiliwa. Kipengele hubaki njiani, na kitarudi hapa tu kikiwa kitateleza mara tatu zaidi — kila mara baada ya kuonekana tena kama kimejifunzwa.",
+  "learnLeechLapses": "{count, plural, =1{kiliteleza mara moja baada ya kuonekana kama kimejifunzwa} other{kiliteleza mara {count}, kila mara baada ya kuonekana kama kimejifunzwa}}",
+  "learnLeechLastReview": "kilijirudiwa mwisho tarehe {date}",
+  "learnLeechResume": "Kirudishe",
+  "learnLeechReturn": "Kirudishe njiani",
+  "learnLeechReturned": "Kimerudi njiani. Kitarudi hapa tu kikiwa kitateleza mara tatu zaidi — kila mara baada ya kuonekana tena kama kimejifunzwa, siyo mara tatu katika kipindi kimoja.",
+  "learnLeechStartSession": "{count, plural, =1{Fanyia kazi kipengele 1} other{Fanyia kazi vipengele {count}}}",
+  "learnLeechSuspend": "Kiweke kando kwa sasa",
+  "learnLeechSuspended": "Ulivyoviweka kando",
+  "learnLeechSuspendedSnack": "Kimewekwa kando. Utakikuta chini kabisa mwa orodha hii.",
+  "learnLeechTreatNow": "Kifanyie kazi sasa"
 }

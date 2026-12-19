@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Sljedeća epizoda",
   "learnWhoSaidIt": "Čija je ova replika?",
   "learnWhoSaidItHint": "Poslušajte cijeli razgovor, zatim ponovno jednu repliku i odaberite čija je.",
-  "learnPlayLine": "Reproducirajte repliku"
+  "learnPlayLine": "Reproducirajte repliku",
+  "learnLeechTitle": "Treba drugačiji pristup",
+  "learnLeechCard": "{count, plural, one{{count} stavka treba drugačiji pristup} few{{count} stavke trebaju drugačiji pristup} other{{count} stavki treba drugačiji pristup}}",
+  "learnLeechEmpty": "Trenutačno ništa nije zapelo.",
+  "learnLeechIntro": "Ove stavke stalno su izmicale, pa ih svakodnevni put više ne pita na isti način. Ovdje se svaka najprije vraća u cjelini, a pitanje dolazi poslije. Ništa se ne briše, a sve što obradiš ili vratiš vraća se na put s netaknutom poviješću.",
+  "learnLeechKnowThis": "Znam ovo",
+  "learnLeechKnown": "Zabilježeno. Stavka ostaje na putu i vratit će se ovamo samo ako izmakne još tri puta, svaki put nakon što je ponovno izgledala naučeno.",
+  "learnLeechLapses": "{count, plural, one{izmakla je {count} put, nakon što je izgledala naučeno} few{izmakla je {count} puta, svaki put nakon što je izgledala naučeno} other{izmakla je {count} puta, svaki put nakon što je izgledala naučeno}}",
+  "learnLeechLastReview": "zadnje ponavljanje: {date}",
+  "learnLeechResume": "Vrati je",
+  "learnLeechReturn": "Vrati je na put",
+  "learnLeechReturned": "Ponovno je na putu. Vratit će se ovamo samo ako izmakne još tri puta, svaki put nakon što je ponovno izgledala naučeno — ne tri izmicanja u jednoj sesiji.",
+  "learnLeechStartSession": "{count, plural, one{Obradi {count} stavku} few{Obradi {count} stavke} other{Obradi {count} stavki}}",
+  "learnLeechSuspend": "Stavi je zasad sa strane",
+  "learnLeechSuspended": "Sa strane, po tvojoj odluci",
+  "learnLeechSuspendedSnack": "Stavljena je sa strane. Naći ćeš je na dnu ovog popisa.",
+  "learnLeechTreatNow": "Obradi je sada"
 }

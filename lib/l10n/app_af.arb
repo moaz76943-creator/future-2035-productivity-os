@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Volgende deel",
   "learnWhoSaidIt": "Wie het dit gesê?",
   "learnWhoSaidItHint": "Luister na die hele gesprek, hoor dan een reël weer en kies wie dit gesê het.",
-  "learnPlayLine": "Speel die reël"
+  "learnPlayLine": "Speel die reël",
+  "learnLeechTitle": "Het ’n ander benadering nodig",
+  "learnLeechCard": "{count, plural, =1{1 item het ’n ander benadering nodig} other{{count} items het ’n ander benadering nodig}}",
+  "learnLeechEmpty": "Niks sit nou vas nie.",
+  "learnLeechIntro": "Hierdie het bly weggly, so die daaglikse pad het opgehou om hulle op dieselfde manier te vra. Hier kom elkeen eers in sy geheel terug, en die vraag kom daarna. Niks word uitgevee nie, en alles wat jy behandel of terugplaas, gaan met sy geskiedenis ongeskonde terug op die pad.",
+  "learnLeechKnowThis": "Ek ken dit",
+  "learnLeechKnown": "Genoteer. Dit bly op die pad, en dit kom net hierheen terug as dit nog drie keer weggly, elke keer nadat dit weer geleer gelyk het.",
+  "learnLeechLapses": "{count, plural, =1{een keer weggegly nadat dit geleer gelyk het} other{{count} keer weggegly, elke keer nadat dit geleer gelyk het}}",
+  "learnLeechLastReview": "laas hersien op {date}",
+  "learnLeechResume": "Bring dit terug",
+  "learnLeechReturn": "Plaas dit terug op die pad",
+  "learnLeechReturned": "Terug op die pad. Dit kom net hierheen terug as dit nog drie keer weggly, elke keer nadat dit weer geleer gelyk het — nie drie glye in een sessie nie.",
+  "learnLeechStartSession": "{count, plural, =1{Werk aan 1 item} other{Werk aan {count} items}}",
+  "learnLeechSuspend": "Sit dit vir eers eenkant",
+  "learnLeechSuspended": "Deur jou eenkant gesit",
+  "learnLeechSuspendedSnack": "Eenkant gesit. Jy kan dit onderaan hierdie lys vind.",
+  "learnLeechTreatNow": "Werk nou daaraan"
 }

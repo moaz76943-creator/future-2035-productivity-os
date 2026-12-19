@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Episodio siguiente",
   "learnWhoSaidIt": "¿Quién ha dicho esto?",
   "learnWhoSaidItHint": "Escucha todo el diálogo, luego vuelve a oír una frase y elige quién la ha dicho.",
-  "learnPlayLine": "Reproducir la frase"
+  "learnPlayLine": "Reproducir la frase",
+  "learnLeechTitle": "Necesita otro enfoque",
+  "learnLeechCard": "{count, plural, =1{1 elemento necesita otro enfoque} other{{count} elementos necesitan otro enfoque}}",
+  "learnLeechEmpty": "Ahora mismo no hay nada atascado.",
+  "learnLeechIntro": "Estos elementos no paraban de escaparse, así que la ruta diaria ha dejado de preguntarlos de la misma manera. Aquí cada uno vuelve primero entero, y la pregunta viene después. No se borra nada, y todo lo que trabajes o devuelvas regresa a la ruta con su historial intacto.",
+  "learnLeechKnowThis": "Esto lo sé",
+  "learnLeechKnown": "Anotado. El elemento se queda en la ruta y solo volverá aquí si se escapa tres veces más, cada vez después de haber parecido aprendido de nuevo.",
+  "learnLeechLapses": "{count, plural, =1{se escapó una vez después de haber parecido aprendido} other{se escapó {count} veces, cada vez después de haber parecido aprendido}}",
+  "learnLeechLastReview": "último repaso: {date}",
+  "learnLeechResume": "Recuperarlo",
+  "learnLeechReturn": "Devolverlo a la ruta",
+  "learnLeechReturned": "Ya está de nuevo en la ruta. Solo volverá aquí si se escapa tres veces más, cada vez después de haber parecido aprendido de nuevo, no tres veces en una sola sesión.",
+  "learnLeechStartSession": "{count, plural, =1{Trabajar 1 elemento} other{Trabajar {count} elementos}}",
+  "learnLeechSuspend": "Dejarlo a un lado por ahora",
+  "learnLeechSuspended": "Los que has dejado a un lado",
+  "learnLeechSuspendedSnack": "Queda a un lado. Lo encontrarás al final de esta lista.",
+  "learnLeechTreatNow": "Trabajarlo ahora"
 }

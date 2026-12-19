@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Volgende aflevering",
   "learnWhoSaidIt": "Wie zei dit?",
   "learnWhoSaidItHint": "Luister eerst naar het hele gesprek, hoor dan één zin opnieuw en kies wie die zei.",
-  "learnPlayLine": "Zin afspelen"
+  "learnPlayLine": "Zin afspelen",
+  "learnLeechTitle": "Heeft een andere aanpak nodig",
+  "learnLeechCard": "{count, plural, =1{1 onderdeel heeft een andere aanpak nodig} other{{count} onderdelen hebben een andere aanpak nodig}}",
+  "learnLeechEmpty": "Er zit nu niets vast.",
+  "learnLeechIntro": "Deze onderdelen bleven wegglippen, dus de dagelijkse route is opgehouden ze op dezelfde manier te vragen. Hier komt elk onderdeel eerst in zijn geheel terug, en de vraag komt daarna. Er wordt niets verwijderd, en alles waar je aan werkt of wat je terugzet, gaat met een ongeschonden geschiedenis terug de route op.",
+  "learnLeechKnowThis": "Dit ken ik",
+  "learnLeechKnown": "Genoteerd. Het onderdeel blijft op de route en komt alleen hier terug als het nog drie keer wegglibbert, elke keer nadat het weer geleerd leek.",
+  "learnLeechLapses": "{count, plural, =1{één keer weggeglibberd nadat het geleerd leek} other{{count} keer weggeglibberd, elke keer nadat het geleerd leek}}",
+  "learnLeechLastReview": "laatst herhaald op {date}",
+  "learnLeechResume": "Haal het terug",
+  "learnLeechReturn": "Zet het terug op de route",
+  "learnLeechReturned": "Weer op de route. Het onderdeel komt alleen hier terug als het nog drie keer wegglibbert, elke keer nadat het weer geleerd leek — niet drie keer in één sessie.",
+  "learnLeechStartSession": "{count, plural, =1{Werk aan 1 onderdeel} other{Werk aan {count} onderdelen}}",
+  "learnLeechSuspend": "Leg het voorlopig opzij",
+  "learnLeechSuspended": "Door jou opzijgelegd",
+  "learnLeechSuspendedSnack": "Opzijgelegd. Je vindt het onderaan deze lijst.",
+  "learnLeechTreatNow": "Werk er nu aan"
 }

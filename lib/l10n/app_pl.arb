@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Następny odcinek",
   "learnWhoSaidIt": "Czyja to kwestia?",
   "learnWhoSaidItHint": "Posłuchaj całej rozmowy, a potem jeszcze raz jednej kwestii i wybierz, czyja to kwestia.",
-  "learnPlayLine": "Odtwórz kwestię"
+  "learnPlayLine": "Odtwórz kwestię",
+  "learnLeechTitle": "Wymaga innego podejścia",
+  "learnLeechCard": "{count, plural, =1{1 element wymaga innego podejścia} few{{count} elementy wymagają innego podejścia} many{{count} elementów wymaga innego podejścia} other{{count} elementu wymaga innego podejścia}}",
+  "learnLeechEmpty": "W tej chwili nic nie utknęło.",
+  "learnLeechIntro": "Te elementy wciąż się wymykały, więc codzienna ścieżka przestała pytać o nie w ten sam sposób. Tutaj każdy najpierw wraca w całości, a pytanie przychodzi dopiero potem. Nic nie jest usuwane, a wszystko, co przerobisz albo odłożysz z powrotem, wraca na ścieżkę z nienaruszoną historią.",
+  "learnLeechKnowThis": "To umiem",
+  "learnLeechKnown": "Zanotowane. Element zostaje na ścieżce i wróci tutaj tylko wtedy, gdy wymknie się jeszcze trzy razy — za każdym razem po tym, jak znów wyglądał na nauczony.",
+  "learnLeechLapses": "{count, plural, =1{wymknął się raz, po tym jak wyglądał na nauczony} few{wymknął się {count} razy, za każdym razem po tym, jak wyglądał na nauczony} many{wymknął się {count} razy, za każdym razem po tym, jak wyglądał na nauczony} other{wymknął się {count} razy, za każdym razem po tym, jak wyglądał na nauczony}}",
+  "learnLeechLastReview": "ostatnia powtórka: {date}",
+  "learnLeechResume": "Przywróć go",
+  "learnLeechReturn": "Odłóż go z powrotem na ścieżkę",
+  "learnLeechReturned": "Znów jest na ścieżce. Wróci tutaj tylko wtedy, gdy wymknie się jeszcze trzy razy — za każdym razem po tym, jak znów wyglądał na nauczony, a nie trzy razy w jednej sesji.",
+  "learnLeechStartSession": "{count, plural, =1{Przerób 1 element} few{Przerób {count} elementy} many{Przerób {count} elementów} other{Przerób {count} elementu}}",
+  "learnLeechSuspend": "Odłóż go na razie na bok",
+  "learnLeechSuspended": "Odłożone przez Ciebie",
+  "learnLeechSuspendedSnack": "Odłożony na bok. Znajdziesz go na dole tej listy.",
+  "learnLeechTreatNow": "Przerób go teraz"
 }

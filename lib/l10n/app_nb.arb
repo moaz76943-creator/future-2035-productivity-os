@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Neste kapittel",
   "learnWhoSaidIt": "Hvem sa dette?",
   "learnWhoSaidItHint": "Lytt til hele samtalen, hør så én replikk igjen, og velg hvem som sa den.",
-  "learnPlayLine": "Spill av replikken"
+  "learnPlayLine": "Spill av replikken",
+  "learnLeechTitle": "Trenger en annen tilnærming",
+  "learnLeechCard": "{count, plural, =1{1 element trenger en annen tilnærming} other{{count} elementer trenger en annen tilnærming}}",
+  "learnLeechEmpty": "Ingenting sitter fast akkurat nå.",
+  "learnLeechIntro": "Disse elementene gled stadig unna, så den daglige veien sluttet å spørre om dem på samme måte. Her kommer hvert element først tilbake i sin helhet, og spørsmålet kommer etterpå. Ingenting slettes, og alt du jobber med eller legger tilbake, går tilbake på veien med historikken urørt.",
+  "learnLeechKnowThis": "Dette kan jeg",
+  "learnLeechKnown": "Notert. Elementet blir på veien, og det kommer bare tilbake hit hvis det glir unna tre ganger til, hver gang etter at det igjen har sett lært ut.",
+  "learnLeechLapses": "{count, plural, =1{gle av én gang etter å ha sett lært ut} other{gle av {count} ganger, hver gang etter å ha sett lært ut}}",
+  "learnLeechLastReview": "sist repetert {date}",
+  "learnLeechResume": "Hent det tilbake",
+  "learnLeechReturn": "Legg det tilbake på veien",
+  "learnLeechReturned": "Tilbake på veien. Elementet kommer bare tilbake hit hvis det glir unna tre ganger til, hver gang etter at det igjen har sett lært ut — ikke tre ganger i én økt.",
+  "learnLeechStartSession": "{count, plural, =1{Jobb med 1 element} other{Jobb med {count} elementer}}",
+  "learnLeechSuspend": "Legg det til side for nå",
+  "learnLeechSuspended": "Lagt til side av deg",
+  "learnLeechSuspendedSnack": "Lagt til side. Du finner det nederst på denne listen.",
+  "learnLeechTreatNow": "Jobb med det nå"
 }

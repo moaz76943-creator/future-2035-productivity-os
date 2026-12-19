@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Pjesa tjetër",
   "learnWhoSaidIt": "Kush e tha këtë?",
   "learnWhoSaidItHint": "Dëgjo gjithë dialogun, pastaj dëgjo përsëri një fjali dhe zgjidh kush e tha.",
-  "learnPlayLine": "Luaj fjalinë"
+  "learnPlayLine": "Luaj fjalinë",
+  "learnLeechTitle": "Ka nevojë për një qasje tjetër",
+  "learnLeechCard": "{count, plural, =1{1 element ka nevojë për një qasje tjetër} other{{count} elementë kanë nevojë për një qasje tjetër}}",
+  "learnLeechEmpty": "Tani për tani nuk ka ngecur asgjë.",
+  "learnLeechIntro": "Këta elementë vazhdonin të rrëshqisnin, prandaj rruga e përditshme ndaloi së pyeturi për ta në të njëjtën mënyrë. Këtu secili kthehet më parë i tërë, dhe pyetja vjen më pas. Asgjë nuk fshihet, dhe gjithçka që punon ose kthen shkon sërish në rrugë me historikun të paprekur.",
+  "learnLeechKnowThis": "Këtë e di",
+  "learnLeechKnown": "U shënua. Elementi mbetet në rrugë dhe do të kthehet këtu vetëm nëse rrëshqet edhe tri herë — çdo herë pasi të jetë dukur sërish i mësuar.",
+  "learnLeechLapses": "{count, plural, =1{rrëshqiti një herë, pasi ishte dukur i mësuar} other{rrëshqiti {count} herë, çdo herë pasi ishte dukur i mësuar}}",
+  "learnLeechLastReview": "përsëritja e fundit: {date}",
+  "learnLeechResume": "Sille mbrapsht",
+  "learnLeechReturn": "Ktheje në rrugë",
+  "learnLeechReturned": "Është sërish në rrugë. Do të kthehet këtu vetëm nëse rrëshqet edhe tri herë — çdo herë pasi të jetë dukur sërish i mësuar, jo tri herë në një seancë.",
+  "learnLeechStartSession": "{count, plural, =1{Puno 1 element} other{Puno {count} elementë}}",
+  "learnLeechSuspend": "Lëre mënjanë për tani",
+  "learnLeechSuspended": "Ato që ke lënë mënjanë",
+  "learnLeechSuspendedSnack": "U la mënjanë. Do ta gjesh në fund të kësaj liste.",
+  "learnLeechTreatNow": "Punoje tani"
 }

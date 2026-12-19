@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Bab berikutnya",
   "learnWhoSaidIt": "Siapa yang mengatakan ini?",
   "learnWhoSaidItHint": "Dengarkan dulu seluruh percakapan, lalu dengarkan satu kalimat lagi dan pilih siapa yang mengatakannya.",
-  "learnPlayLine": "Putar kalimatnya"
+  "learnPlayLine": "Putar kalimatnya",
+  "learnLeechTitle": "Perlu pendekatan lain",
+  "learnLeechCard": "{count, plural, other{{count} item perlu pendekatan lain}}",
+  "learnLeechEmpty": "Tidak ada yang tersangkut saat ini.",
+  "learnLeechIntro": "Item-item ini terus terlepas, jadi jalur harian berhenti menanyakannya dengan cara yang sama. Di sini, setiap item kembali secara utuh terlebih dahulu, dan pertanyaannya menyusul setelah itu. Tidak ada yang dihapus, dan apa pun yang Anda kerjakan atau kembalikan akan kembali ke jalur dengan riwayatnya tetap utuh.",
+  "learnLeechKnowThis": "Saya tahu ini",
+  "learnLeechKnown": "Tercatat. Item ini tetap di jalur, dan hanya akan kembali ke sini jika terlepas tiga kali lagi, setiap kali setelah tampak sudah dipelajari lagi.",
+  "learnLeechLapses": "{count, plural, other{terlepas {count} kali, setiap kali setelah tampak sudah dipelajari}}",
+  "learnLeechLastReview": "terakhir diulang {date}",
+  "learnLeechResume": "Bawa kembali",
+  "learnLeechReturn": "Kembalikan ke jalur",
+  "learnLeechReturned": "Sudah kembali ke jalur. Item ini hanya akan kembali ke sini jika terlepas tiga kali lagi, setiap kali setelah tampak sudah dipelajari lagi — bukan tiga kali dalam satu sesi.",
+  "learnLeechStartSession": "{count, plural, other{Kerjakan {count} item}}",
+  "learnLeechSuspend": "Sisihkan untuk sekarang",
+  "learnLeechSuspended": "Yang Anda sisihkan",
+  "learnLeechSuspendedSnack": "Disisihkan. Anda dapat menemukannya di bagian bawah daftar ini.",
+  "learnLeechTreatNow": "Kerjakan sekarang"
 }

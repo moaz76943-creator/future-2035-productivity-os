@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Keyingi qism",
   "learnWhoSaidIt": "Buni kim aytdi?",
   "learnWhoSaidItHint": "Avval butun suhbatni tinglang, keyin bir gapni yana eshitib, uni kim aytganini tanlang.",
-  "learnPlayLine": "Gapni qoʻyish"
+  "learnPlayLine": "Gapni qoʻyish",
+  "learnLeechTitle": "Boshqa yondashuv kerak",
+  "learnLeechCard": "{count, plural, =1{1 ta elementga boshqa yondashuv kerak} other{{count} ta elementga boshqa yondashuv kerak}}",
+  "learnLeechEmpty": "Hozir tiqilib qolgan narsa yoʻq.",
+  "learnLeechIntro": "Bu elementlar qayta-qayta qoʻldan chiqib ketaverdi, shuning uchun kundalik yoʻl ularni oʻsha tartibda soʻrashni toʻxtatdi. Bu yerda har bir element avval butunligicha qaytib keladi, savol undan keyin beriladi. Hech narsa oʻchirilmaydi; siz ishlagan yoki qaytargan har bir narsa tarixiga tegilmagan holda yoʻlga qaytadi.",
+  "learnLeechKnowThis": "Buni bilaman",
+  "learnLeechKnown": "Yozib qoʻydim. Bu element yoʻlda qoladi va bu yerga faqat yana uch marta qoʻldan chiqib ketsa qaytadi — har safar u yana oʻrganilgandek koʻringanidan keyin.",
+  "learnLeechLapses": "{count, plural, =1{oʻrganilgandek koʻringanidan keyin bir marta qoʻldan chiqib ketdi} other{{count} marta qoʻldan chiqib ketdi, har safar oʻrganilgandek koʻringanidan keyin}}",
+  "learnLeechLastReview": "soʻnggi takrorlash: {date}",
+  "learnLeechResume": "Qaytarib olish",
+  "learnLeechReturn": "Yoʻlga qaytarish",
+  "learnLeechReturned": "Yana yoʻlda. U bu yerga faqat yana uch marta qoʻldan chiqib ketsa qaytadi — har safar u yana oʻrganilgandek koʻringanidan keyin; bitta mashgʻulotda uch marta chiqib ketgani bilan emas.",
+  "learnLeechStartSession": "{count, plural, =1{1 ta element ustida ishlash} other{{count} ta element ustida ishlash}}",
+  "learnLeechSuspend": "Hozircha chetga qoʻyish",
+  "learnLeechSuspended": "Siz chetga qoʻyganlar",
+  "learnLeechSuspendedSnack": "Chetga qoʻyildi. Uni ushbu roʻyxatning pastki qismidan topasiz.",
+  "learnLeechTreatNow": "Hozir shuning ustida ishlash"
 }

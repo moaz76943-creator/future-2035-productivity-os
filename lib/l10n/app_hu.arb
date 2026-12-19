@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Következő rész",
   "learnWhoSaidIt": "Ki mondta ezt?",
   "learnWhoSaidItHint": "Hallgasd meg az egész párbeszédet, aztán hallgass meg újra egy mondatot, és válaszd ki, ki mondta.",
-  "learnPlayLine": "Mondat lejátszása"
+  "learnPlayLine": "Mondat lejátszása",
+  "learnLeechTitle": "Más megközelítés kell hozzá",
+  "learnLeechCard": "{count, plural, =1{1 elemhez más megközelítés kell} other{{count} elemhez más megközelítés kell}}",
+  "learnLeechEmpty": "Most semmi nincs elakadva.",
+  "learnLeechIntro": "Ezek az elemek folyton kicsúsztak a kezedből, ezért a napi út abbahagyta, hogy ugyanúgy kérdezze őket. Itt mindegyik előbb egészben tér vissza, és a kérdés csak utána jön. Semmi nem törlődik, és minden, amivel foglalkozol vagy amit visszateszel, érintetlen előzménnyel kerül vissza az útra.",
+  "learnLeechKnowThis": "Ezt tudom",
+  "learnLeechKnown": "Feljegyeztem. Az elem az úton marad, és csak akkor tér vissza ide, ha még háromszor kicsúszik — minden alkalommal azután, hogy újra megtanultnak tűnt.",
+  "learnLeechLapses": "{count, plural, =1{egyszer kicsúszott, miután megtanultnak tűnt} other{{count} alkalommal kicsúszott, minden alkalommal azután, hogy megtanultnak tűnt}}",
+  "learnLeechLastReview": "utolsó ismétlés: {date}",
+  "learnLeechResume": "Hozd vissza",
+  "learnLeechReturn": "Tedd vissza az útra",
+  "learnLeechReturned": "Újra az úton van. Csak akkor tér vissza ide, ha még háromszor kicsúszik — minden alkalommal azután, hogy újra megtanultnak tűnt, nem háromszor egyetlen alkalom alatt.",
+  "learnLeechStartSession": "{count, plural, =1{Foglalkozz 1 elemmel} other{Foglalkozz {count} elemmel}}",
+  "learnLeechSuspend": "Tedd félre egyelőre",
+  "learnLeechSuspended": "Amit te tettél félre",
+  "learnLeechSuspendedSnack": "Félretéve. A lista végén találod meg.",
+  "learnLeechTreatNow": "Foglalkozz vele most"
 }

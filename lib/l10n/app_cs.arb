@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Další díl",
   "learnWhoSaidIt": "Čí je tato replika?",
   "learnWhoSaidItHint": "Poslechněte si celý rozhovor, pak ještě jednou jednu repliku a vyberte, čí je.",
-  "learnPlayLine": "Přehrát repliku"
+  "learnPlayLine": "Přehrát repliku",
+  "learnLeechTitle": "Potřebuje jiný přístup",
+  "learnLeechCard": "{count, plural, =1{1 položka potřebuje jiný přístup} few{{count} položky potřebují jiný přístup} other{{count} položek potřebuje jiný přístup}}",
+  "learnLeechEmpty": "Právě teď nic nevázne.",
+  "learnLeechIntro": "Tyhle položky pořád unikaly, a každodenní cesta se na ně proto přestala ptát pořád stejně. Tady se každá nejdřív vrátí celá a otázka přijde až potom. Nic se nemaže a všechno, co projdete nebo vrátíte, se na cestu vrací s nedotčenou historií.",
+  "learnLeechKnowThis": "Tohle umím",
+  "learnLeechKnown": "Poznamenáno. Položka zůstává na cestě a vrátí se sem, jen když unikne ještě třikrát, pokaždé poté, co zase vypadala jako naučená.",
+  "learnLeechLapses": "{count, plural, =1{unikla jednou, poté co vypadala jako naučená} few{unikla {count}krát, pokaždé poté, co vypadala jako naučená} other{unikla {count}krát, pokaždé poté, co vypadala jako naučená}}",
+  "learnLeechLastReview": "poslední opakování: {date}",
+  "learnLeechResume": "Vraťte ji",
+  "learnLeechReturn": "Vraťte ji na cestu",
+  "learnLeechReturned": "Je zpátky na cestě. Vrátí se sem, jen když unikne ještě třikrát, pokaždé poté, co zase vypadala jako naučená — ne třikrát v jednom sezení.",
+  "learnLeechStartSession": "{count, plural, =1{Projít 1 položku} few{Projít {count} položky} other{Projít {count} položek}}",
+  "learnLeechSuspend": "Zatím ji odložte stranou",
+  "learnLeechSuspended": "Odložili jste stranou",
+  "learnLeechSuspendedSnack": "Odloženo stranou. Najdete ji dole v tomhle seznamu.",
+  "learnLeechTreatNow": "Projít ji teď"
 }

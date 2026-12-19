@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Seuraava jakso",
   "learnWhoSaidIt": "Kuka sanoi tämän?",
   "learnWhoSaidItHint": "Kuuntele ensin koko keskustelu, kuuntele sitten yksi vuorosana uudelleen ja valitse, kuka sen sanoi.",
-  "learnPlayLine": "Toista vuorosana"
+  "learnPlayLine": "Toista vuorosana",
+  "learnLeechTitle": "Tarvitsee toisenlaisen lähestymistavan",
+  "learnLeechCard": "{count, plural, =1{1 kohta tarvitsee toisenlaisen lähestymistavan} other{{count} kohtaa tarvitsee toisenlaisen lähestymistavan}}",
+  "learnLeechEmpty": "Juuri nyt mikään ei ole jumissa.",
+  "learnLeechIntro": "Nämä kohdat karkasivat aina käsistä, joten päivittäinen polku lakkasi kysymästä niitä samalla tavalla. Täällä jokainen palaa ensin kokonaisena, ja kysymys tulee vasta sen jälkeen. Mitään ei poisteta, ja kaikki, mitä harjoittelet tai palautat, menee takaisin polulle historia koskemattomana.",
+  "learnLeechKnowThis": "Osaan tämän",
+  "learnLeechKnown": "Kirjattu. Kohta jää polulle, ja se palaa tänne vain, jos se karkaa vielä kolmesti, joka kerta sen jälkeen, kun se on taas vaikuttanut opitulta.",
+  "learnLeechLapses": "{count, plural, =1{karkasi kerran sen jälkeen, kun oli vaikuttanut opitulta} other{karkasi {count} kertaa, joka kerta sen jälkeen, kun oli vaikuttanut opitulta}}",
+  "learnLeechLastReview": "viimeksi kerrattu {date}",
+  "learnLeechResume": "Tuo takaisin",
+  "learnLeechReturn": "Palauta polulle",
+  "learnLeechReturned": "Taas polulla. Kohta palaa tänne vain, jos se karkaa vielä kolmesti, joka kerta sen jälkeen, kun se on taas vaikuttanut opitulta — ei kolmesti yhden istunnon aikana.",
+  "learnLeechStartSession": "{count, plural, =1{Harjoittele 1 kohtaa} other{Harjoittele {count} kohtaa}}",
+  "learnLeechSuspend": "Laita sivuun toistaiseksi",
+  "learnLeechSuspended": "Sinun sivuun laittamasi",
+  "learnLeechSuspendedSnack": "Laitettu sivuun. Löydät sen tämän listan lopusta.",
+  "learnLeechTreatNow": "Harjoittele sitä nyt"
 }

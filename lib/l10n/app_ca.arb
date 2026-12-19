@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Episodi següent",
   "learnWhoSaidIt": "Qui ha dit això?",
   "learnWhoSaidItHint": "Escolta tot el diàleg, després torna a sentir una frase i tria qui l'ha dita.",
-  "learnPlayLine": "Reprodueix la frase"
+  "learnPlayLine": "Reprodueix la frase",
+  "learnLeechTitle": "Necessita un altre enfocament",
+  "learnLeechCard": "{count, plural, =1{1 element necessita un altre enfocament} other{{count} elements necessiten un altre enfocament}}",
+  "learnLeechEmpty": "Ara mateix no hi ha res encallat.",
+  "learnLeechIntro": "Aquests elements no paraven d’escapar-se, així que la ruta diària ha deixat de preguntar-los de la mateixa manera. Aquí cadascun torna primer sencer, i la pregunta ve després. No s’esborra res, i tot el que treballis o tornis torna a la ruta amb l’historial intacte.",
+  "learnLeechKnowThis": "Això ho sé",
+  "learnLeechKnown": "Anotat. Es queda a la ruta i només tornarà aquí si s’escapa tres vegades més, cada vegada després d’haver semblat après de nou.",
+  "learnLeechLapses": "{count, plural, =1{s’ha escapat una vegada després d’haver semblat après} other{s’ha escapat {count} vegades, cada vegada després d’haver semblat après}}",
+  "learnLeechLastReview": "última repassada: {date}",
+  "learnLeechResume": "Torna’l",
+  "learnLeechReturn": "Torna’l a la ruta",
+  "learnLeechReturned": "Ja és de nou a la ruta. Només tornarà aquí si s’escapa tres vegades més, cada vegada després d’haver semblat après de nou: no tres escapades en una sola sessió.",
+  "learnLeechStartSession": "{count, plural, =1{Treballa 1 element} other{Treballa {count} elements}}",
+  "learnLeechSuspend": "Deixa’l de banda de moment",
+  "learnLeechSuspended": "Els que has deixat de banda",
+  "learnLeechSuspendedSnack": "L’hem deixat de banda. El trobaràs al final d’aquesta llista.",
+  "learnLeechTreatNow": "Treballa’l ara"
 }

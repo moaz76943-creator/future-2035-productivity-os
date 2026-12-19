@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Nächste Folge",
   "learnWhoSaidIt": "Wer hat das gesagt?",
   "learnWhoSaidItHint": "Hör dir zuerst den ganzen Dialog an, dann eine Zeile noch einmal, und wähle, wer sie gesagt hat.",
-  "learnPlayLine": "Zeile abspielen"
+  "learnPlayLine": "Zeile abspielen",
+  "learnLeechTitle": "Braucht einen anderen Zugang",
+  "learnLeechCard": "{count, plural, =1{1 Element braucht einen anderen Zugang} other{{count} Elemente brauchen einen anderen Zugang}}",
+  "learnLeechEmpty": "Gerade hängt nichts fest.",
+  "learnLeechIntro": "Diese Elemente sind immer wieder weggerutscht, deshalb fragt der Tagesweg sie nicht länger auf dieselbe Art ab. Hier kommt jedes erst als Ganzes zurück, und die Frage folgt danach. Gelöscht wird nichts, und alles, was du bearbeitest oder zurücklegst, kommt mit unversehrtem Verlauf zurück auf den Weg.",
+  "learnLeechKnowThis": "Das kann ich",
+  "learnLeechKnown": "Vermerkt. Das Element bleibt auf dem Weg und kommt nur hierher zurück, wenn es noch dreimal wegrutscht, jedes Mal, nachdem es wieder gelernt gewirkt hat.",
+  "learnLeechLapses": "{count, plural, =1{einmal weggerutscht, nachdem es gelernt gewirkt hatte} other{{count} Mal weggerutscht, jedes Mal, nachdem es gelernt gewirkt hatte}}",
+  "learnLeechLastReview": "zuletzt wiederholt am {date}",
+  "learnLeechResume": "Zurückholen",
+  "learnLeechReturn": "Zurück auf den Weg legen",
+  "learnLeechReturned": "Wieder auf dem Weg. Das Element kommt nur hierher zurück, wenn es noch dreimal wegrutscht, jedes Mal, nachdem es wieder gelernt gewirkt hat — nicht dreimal in einer Sitzung.",
+  "learnLeechStartSession": "{count, plural, =1{1 Element bearbeiten} other{{count} Elemente bearbeiten}}",
+  "learnLeechSuspend": "Vorerst beiseitelegen",
+  "learnLeechSuspended": "Von dir beiseitegelegt",
+  "learnLeechSuspendedSnack": "Beiseitegelegt. Du findest es unten in dieser Liste.",
+  "learnLeechTreatNow": "Jetzt bearbeiten"
 }

@@ -13,6 +13,7 @@ import '../domain/content_manifest.dart';
 import '../domain/daily_path.dart';
 import 'daily_path_catalog.dart';
 import 'learn_widgets.dart';
+import 'leech_screen.dart';
 import 'lesson_player.dart';
 import 'section_common.dart';
 import 'stories_tracks.dart';
@@ -269,6 +270,13 @@ class _DailyPathScreenState extends ConsumerState<DailyPathScreen> {
                     children: [
                       if (lesson.suggestion case final s? when s != dismissed)
                         _suggestion(context, profile, s),
+                      // Nothing at all under the shipped policy, because
+                      // nothing is held back then.
+                      LeechCard(
+                        lesson: lesson,
+                        contentCode: widget.contentCode,
+                        backTag: widget.backTag,
+                      ),
                       // Today's introduced count, not a permanent zero.
                       Text(l10n.learnProgressCount(pacing.introducedToday, items.length)),
                       if (items.isNotEmpty) ...[

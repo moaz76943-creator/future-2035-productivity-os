@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Episod seterusnya",
   "learnWhoSaidIt": "Siapa yang berkata begini?",
   "learnWhoSaidItHint": "Dengar dahulu seluruh perbualan, kemudian dengar satu ayat sekali lagi dan pilih siapa yang mengatakannya.",
-  "learnPlayLine": "Main ayat itu"
+  "learnPlayLine": "Main ayat itu",
+  "learnLeechTitle": "Perlu pendekatan lain",
+  "learnLeechCard": "{count, plural, other{{count} item perlu pendekatan lain}}",
+  "learnLeechEmpty": "Tiada apa-apa yang tersangkut sekarang.",
+  "learnLeechIntro": "Item-item ini asyik terlepas, jadi laluan harian berhenti menanyakannya dengan cara yang sama. Di sini, setiap item kembali secara penuh dahulu, dan soalannya menyusul selepas itu. Tiada apa-apa yang dipadam, dan apa sahaja yang anda usahakan atau kembalikan akan kembali ke laluan dengan sejarahnya kekal utuh.",
+  "learnLeechKnowThis": "Saya tahu ini",
+  "learnLeechKnown": "Telah dicatat. Item ini kekal di laluan, dan hanya akan kembali ke sini jika terlepas tiga kali lagi, setiap kali selepas kelihatan sudah dipelajari semula.",
+  "learnLeechLapses": "{count, plural, other{terlepas {count} kali, setiap kali selepas kelihatan sudah dipelajari}}",
+  "learnLeechLastReview": "terakhir diulang pada {date}",
+  "learnLeechResume": "Bawa kembali",
+  "learnLeechReturn": "Kembalikan ke laluan",
+  "learnLeechReturned": "Sudah kembali ke laluan. Item ini hanya akan kembali ke sini jika terlepas tiga kali lagi, setiap kali selepas kelihatan sudah dipelajari semula — bukan tiga kali dalam satu sesi.",
+  "learnLeechStartSession": "{count, plural, other{Usahakan {count} item}}",
+  "learnLeechSuspend": "Ketepikan buat masa ini",
+  "learnLeechSuspended": "Yang anda ketepikan",
+  "learnLeechSuspendedSnack": "Telah diketepikan. Anda boleh menemuinya di bahagian bawah senarai ini.",
+  "learnLeechTreatNow": "Usahakan sekarang"
 }

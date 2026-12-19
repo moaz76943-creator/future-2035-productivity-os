@@ -6,6 +6,7 @@ import 'dialect_compare_screen.dart';
 import 'exercises_screen.dart';
 import 'explanation_screens.dart';
 import 'language_screen.dart';
+import 'leech_screen.dart';
 import 'letters_screen.dart';
 import 'listening_letters.dart';
 import 'more_sections.dart';
@@ -26,6 +27,7 @@ Widget learnSectionPage(String code, String sectionId, String back, {DateTime? t
   final now = today ?? DateTime.now();
   return switch (sectionId) {
     'daily_path' => DailyPathScreen(contentCode: code, backTag: back),
+    'leech_treatment' => LeechScreen(contentCode: code, backTag: back),
     'dialect_compare' => DialectCompareScreen(contentCode: code, backTag: back),
     // The challenge is an exercise session seeded by the date, so it is the
     // same all day and different tomorrow, with no server to ask.

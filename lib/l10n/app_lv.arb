@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Nākamā sērija",
   "learnWhoSaidIt": "Kurš to teica?",
   "learnWhoSaidItHint": "Vispirms paklausies visu sarunu, tad vēlreiz vienu teikumu un izvēlies, kurš to teica.",
-  "learnPlayLine": "Atskaņot teikumu"
+  "learnPlayLine": "Atskaņot teikumu",
+  "learnLeechTitle": "Vajadzīga cita pieeja",
+  "learnLeechCard": "{count, plural, zero{{count} elementiem vajadzīga cita pieeja} one{{count} elementam vajadzīga cita pieeja} other{{count} elementiem vajadzīga cita pieeja}}",
+  "learnLeechEmpty": "Pašlaik nekas nav iesprūdis.",
+  "learnLeechIntro": "Šie elementi visu laiku izslīdēja, tāpēc ikdienas ceļš pārstāja tos jautāt vienā un tajā pašā veidā. Šeit katrs vispirms atgriežas vesels, un jautājums nāk pēc tam. Nekas netiek dzēsts, un viss, ko izstrādāsiet vai atgriezīsiet, atgriežas uz ceļa ar neskartu vēsturi.",
+  "learnLeechKnowThis": "Es to zinu",
+  "learnLeechKnown": "Pierakstīts. Elements paliek uz ceļa un šeit atgriezīsies tikai tad, ja izslīdēs vēl trīs reizes — katru reizi pēc tam, kad atkal šķitīs iemācīts.",
+  "learnLeechLapses": "{count, plural, zero{izslīdēja {count} reižu, katru reizi pēc tam, kad šķita iemācīts} one{izslīdēja {count} reizi, kad šķita iemācīts} other{izslīdēja {count} reizes, katru reizi pēc tam, kad šķita iemācīts}}",
+  "learnLeechLastReview": "pēdējā atkārtošana: {date}",
+  "learnLeechResume": "Atgriezt",
+  "learnLeechReturn": "Atgriezt uz ceļa",
+  "learnLeechReturned": "Atkal uz ceļa. Elements šeit atgriezīsies tikai tad, ja izslīdēs vēl trīs reizes — katru reizi pēc tam, kad atkal šķitīs iemācīts, nevis trīs reizes vienā nodarbībā.",
+  "learnLeechStartSession": "{count, plural, zero{Izstrādāt {count} elementu} one{Izstrādāt {count} elementu} other{Izstrādāt {count} elementus}}",
+  "learnLeechSuspend": "Pagaidām nolikt malā",
+  "learnLeechSuspended": "Jūsu malā noliktie",
+  "learnLeechSuspendedSnack": "Nolikts malā. Jūs to atradīsiet šī saraksta apakšā.",
+  "learnLeechTreatNow": "Izstrādāt to tagad"
 }

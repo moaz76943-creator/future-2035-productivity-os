@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Tập tiếp theo",
   "learnWhoSaidIt": "Ai đã nói câu này?",
   "learnWhoSaidItHint": "Hãy nghe toàn bộ cuộc hội thoại trước, rồi nghe lại một câu và chọn ai đã nói câu đó.",
-  "learnPlayLine": "Phát câu này"
+  "learnPlayLine": "Phát câu này",
+  "learnLeechTitle": "Cần một cách tiếp cận khác",
+  "learnLeechCard": "{count, plural, other{{count} mục cần một cách tiếp cận khác}}",
+  "learnLeechEmpty": "Hiện không có gì bị kẹt cả.",
+  "learnLeechIntro": "Những mục này cứ trượt khỏi tay, nên lộ trình hằng ngày đã thôi hỏi chúng theo cách cũ. Ở đây, mỗi mục trước hết quay lại nguyên vẹn, rồi câu hỏi mới đến sau. Không có gì bị xóa, và bất cứ mục nào bạn luyện hay đưa trở lại cũng sẽ quay về lộ trình với lịch sử còn nguyên.",
+  "learnLeechKnowThis": "Mình biết cái này rồi",
+  "learnLeechKnown": "Đã ghi nhận. Mục này vẫn ở trên lộ trình, và chỉ quay lại đây nếu nó trượt khỏi tay thêm ba lần nữa — mỗi lần đều là sau khi nó lại có vẻ như đã thuộc.",
+  "learnLeechLapses": "{count, plural, other{đã trượt khỏi tay {count} lần, lần nào cũng sau khi có vẻ như đã thuộc}}",
+  "learnLeechLastReview": "ôn lần cuối vào {date}",
+  "learnLeechResume": "Đưa trở lại",
+  "learnLeechReturn": "Đưa trở lại lộ trình",
+  "learnLeechReturned": "Đã trở lại lộ trình. Mục này chỉ quay lại đây nếu nó trượt khỏi tay thêm ba lần nữa — mỗi lần đều là sau khi nó lại có vẻ như đã thuộc, chứ không phải trượt ba lần trong một buổi học.",
+  "learnLeechStartSession": "{count, plural, other{Luyện {count} mục}}",
+  "learnLeechSuspend": "Tạm để sang một bên",
+  "learnLeechSuspended": "Những mục bạn đã để sang một bên",
+  "learnLeechSuspendedSnack": "Đã để sang một bên. Bạn sẽ thấy nó ở cuối danh sách này.",
+  "learnLeechTreatNow": "Luyện ngay bây giờ"
 }

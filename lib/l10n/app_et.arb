@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Järgmine osa",
   "learnWhoSaidIt": "Kes seda ütles?",
   "learnWhoSaidItHint": "Kuula kõigepealt kogu dialoogi, siis üht lauset uuesti ja vali, kes selle ütles.",
-  "learnPlayLine": "Esita lause"
+  "learnPlayLine": "Esita lause",
+  "learnLeechTitle": "Vajab teistsugust lähenemist",
+  "learnLeechCard": "{count, plural, =1{1 element vajab teistsugust lähenemist} other{{count} elementi vajavad teistsugust lähenemist}}",
+  "learnLeechEmpty": "Praegu ei ole miski kinni jäänud.",
+  "learnLeechIntro": "Need elemendid libisesid aina käest, nii et igapäevane tee lõpetas nende ühtemoodi küsimise. Siin tuleb igaüks kõigepealt tervikuna tagasi ja küsimus tuleb pärast. Midagi ei kustutata ning kõik, mille läbi töötate või tagasi panete, läheb puutumata ajalooga teele tagasi.",
+  "learnLeechKnowThis": "Ma oskan seda",
+  "learnLeechKnown": "Kirja pandud. Element jääb teele ja tuleb siia tagasi ainult siis, kui see libiseb käest veel kolm korda, iga kord pärast seda, kui see on jälle õpitud tundunud.",
+  "learnLeechLapses": "{count, plural, =1{libises käest üks kord, pärast seda kui oli õpitud tundunud} other{libises käest {count} korda, iga kord pärast seda, kui oli õpitud tundunud}}",
+  "learnLeechLastReview": "viimati korratud: {date}",
+  "learnLeechResume": "Tooge tagasi",
+  "learnLeechReturn": "Pange teele tagasi",
+  "learnLeechReturned": "Jälle teel. Element tuleb siia tagasi ainult siis, kui see libiseb käest veel kolm korda, iga kord pärast seda, kui see on jälle õpitud tundunud — mitte kolm korda ühe sessiooni jooksul.",
+  "learnLeechStartSession": "{count, plural, =1{Töötage 1 elemendiga} other{Töötage {count} elemendiga}}",
+  "learnLeechSuspend": "Pange see praegu kõrvale",
+  "learnLeechSuspended": "Teie kõrvale pandud",
+  "learnLeechSuspendedSnack": "Kõrvale pandud. Leiate selle selle loendi lõpust.",
+  "learnLeechTreatNow": "Töötage sellega nüüd"
 }

@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Næsti þáttur",
   "learnWhoSaidIt": "Hver sagði þetta?",
   "learnWhoSaidItHint": "Hlustaðu á allt samtalið, hlustaðu svo aftur á eina setningu og veldu hver sagði hana.",
-  "learnPlayLine": "Spila setninguna"
+  "learnPlayLine": "Spila setninguna",
+  "learnLeechTitle": "Þarf aðra nálgun",
+  "learnLeechCard": "{count, plural, =1{1 atriði þarf aðra nálgun} other{{count} atriði þurfa aðra nálgun}}",
+  "learnLeechEmpty": "Ekkert situr fast í augnablikinu.",
+  "learnLeechIntro": "Þessi atriði runnu sífellt undan, svo daglega leiðin hætti að spyrja um þau á sama hátt. Hér kemur hvert þeirra fyrst aftur í heild sinni og spurningin kemur á eftir. Engu er eytt og allt sem þú vinnur með eða setur til baka fer aftur á leiðina með söguna óskerta.",
+  "learnLeechKnowThis": "Ég kann þetta",
+  "learnLeechKnown": "Skráð. Atriðið verður áfram á leiðinni og kemur aðeins aftur hingað ef það rennur undan þrisvar í viðbót, í hvert sinn eftir að það hefur aftur virst lært.",
+  "learnLeechLapses": "{count, plural, =1{rann undan einu sinni eftir að hafa virst lært} other{rann undan {count} sinnum, í hvert sinn eftir að hafa virst lært}}",
+  "learnLeechLastReview": "síðast rifjað upp {date}",
+  "learnLeechResume": "Sækja það aftur",
+  "learnLeechReturn": "Setja það aftur á leiðina",
+  "learnLeechReturned": "Aftur á leiðinni. Atriðið kemur aðeins aftur hingað ef það rennur undan þrisvar í viðbót, í hvert sinn eftir að það hefur aftur virst lært — ekki þrisvar í einni lotu.",
+  "learnLeechStartSession": "{count, plural, =1{Vinna með 1 atriði} other{Vinna með {count} atriði}}",
+  "learnLeechSuspend": "Setja það til hliðar í bili",
+  "learnLeechSuspended": "Það sem þú settir til hliðar",
+  "learnLeechSuspendedSnack": "Sett til hliðar. Þú finnur það neðst á þessum lista.",
+  "learnLeechTreatNow": "Vinna með það núna"
 }

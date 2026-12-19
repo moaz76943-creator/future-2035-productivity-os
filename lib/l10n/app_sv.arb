@@ -1628,5 +1628,21 @@
   "learnStoryNext": "Nästa avsnitt",
   "learnWhoSaidIt": "Vem sa det här?",
   "learnWhoSaidItHint": "Lyssna först på hela samtalet, hör sedan en replik igen och välj vem som sa den.",
-  "learnPlayLine": "Spela upp repliken"
+  "learnPlayLine": "Spela upp repliken",
+  "learnLeechTitle": "Behöver ett annat grepp",
+  "learnLeechCard": "{count, plural, =1{1 punkt behöver ett annat grepp} other{{count} punkter behöver ett annat grepp}}",
+  "learnLeechEmpty": "Ingenting sitter fast just nu.",
+  "learnLeechIntro": "De här punkterna gled hela tiden undan, så den dagliga vägen slutade fråga om dem på samma sätt. Här kommer var och en först tillbaka i sin helhet, och frågan kommer efteråt. Ingenting raderas, och allt du arbetar med eller lägger tillbaka går tillbaka på vägen med historiken orörd.",
+  "learnLeechKnowThis": "Den här kan jag",
+  "learnLeechKnown": "Noterat. Punkten stannar på vägen och kommer bara tillbaka hit om den glider undan tre gånger till, varje gång efter att den återigen har sett inlärd ut.",
+  "learnLeechLapses": "{count, plural, =1{gled undan en gång efter att ha sett inlärd ut} other{gled undan {count} gånger, varje gång efter att ha sett inlärd ut}}",
+  "learnLeechLastReview": "senast repeterad {date}",
+  "learnLeechResume": "Hämta tillbaka den",
+  "learnLeechReturn": "Lägg tillbaka den på vägen",
+  "learnLeechReturned": "Tillbaka på vägen. Punkten kommer bara tillbaka hit om den glider undan tre gånger till, varje gång efter att den återigen har sett inlärd ut — inte tre gånger under en och samma session.",
+  "learnLeechStartSession": "{count, plural, =1{Arbeta med 1 punkt} other{Arbeta med {count} punkter}}",
+  "learnLeechSuspend": "Lägg den åt sidan tills vidare",
+  "learnLeechSuspended": "Det du har lagt åt sidan",
+  "learnLeechSuspendedSnack": "Lagts åt sidan. Du hittar den längst ner i den här listan.",
+  "learnLeechTreatNow": "Arbeta med den nu"
 }
