@@ -6,6 +6,8 @@ import 'package:future_os/core/database/app_database.dart';
 import 'package:future_os/features/languages/data/content_srs_repository.dart';
 import 'package:sqlite3/sqlite3.dart';
 
+import 'old_schema.dart';
+
 /// Schema v13 -> v14 lets a treated item go back on the path.
 ///
 /// The promise that matters here is narrower than "the rows survive": a state
@@ -25,13 +27,7 @@ void main() {
     final raw = sqlite3.open(file.path);
     final now = "'${DateTime.utc(2026, 12, 18).toIso8601String()}'";
     // Back to v13 exactly: the index, then the table it indexes, then the column.
-    for (final s in [
-      'DROP INDEX IF EXISTS idx_content_treatment_at',
-      'DROP TABLE content_treatment_logs',
-      'ALTER TABLE content_review_states DROP COLUMN leech_acknowledged_lapses',
-    ]) {
-      raw.execute(s);
-    }
+    dropV14Additions(raw);
     raw.execute(
       'INSERT INTO content_review_states (language, section, item_id, facet, state, '
       'stability, difficulty, interval_days, repetitions, lapses, learning_step, '

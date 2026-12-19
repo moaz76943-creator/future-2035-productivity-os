@@ -1,13 +1,14 @@
 import 'dart:io';
+import 'dart:typed_data';
 
 import 'package:drift/drift.dart' show Value;
-
-import 'dart:typed_data';
 
 import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:future_os/core/database/app_database.dart';
 import 'package:sqlite3/sqlite3.dart';
+
+import 'old_schema.dart';
 
 /// Schema v1 -> v2 (flashcards.extra): existing decks and cards survive, the
 /// new column defaults to '' and can be written.
@@ -51,6 +52,8 @@ void main() {
     raw.execute('ALTER TABLE flashcards DROP COLUMN position');
     raw.execute('ALTER TABLE tasks DROP COLUMN color');
     raw.execute('ALTER TABLE goals DROP COLUMN color');
+    // And everything v12 to v14 added, which these lists predated.
+    dropV12AndLaterAdditions(raw);
     raw.execute('PRAGMA user_version = 1');
     raw.close();
 
@@ -101,6 +104,7 @@ void main() {
     raw.execute('ALTER TABLE flashcards DROP COLUMN position');
     raw.execute('ALTER TABLE tasks DROP COLUMN color');
     raw.execute('ALTER TABLE goals DROP COLUMN color');
+    dropV12AndLaterAdditions(raw);
     raw.execute('PRAGMA user_version = 2');
     raw.close();
 
@@ -154,6 +158,7 @@ void main() {
     raw.execute('ALTER TABLE flashcards DROP COLUMN position');
     raw.execute('ALTER TABLE tasks DROP COLUMN color');
     raw.execute('ALTER TABLE goals DROP COLUMN color');
+    dropV12AndLaterAdditions(raw);
     raw.execute('PRAGMA user_version = 3');
     raw.close();
 
@@ -200,6 +205,7 @@ void main() {
     raw.execute('ALTER TABLE flashcards DROP COLUMN position');
     raw.execute('ALTER TABLE tasks DROP COLUMN color');
     raw.execute('ALTER TABLE goals DROP COLUMN color');
+    dropV12AndLaterAdditions(raw);
     raw.execute('PRAGMA user_version = 4');
     raw.close();
 
@@ -250,6 +256,7 @@ void main() {
     raw.execute('ALTER TABLE flashcards DROP COLUMN position');
     raw.execute('ALTER TABLE tasks DROP COLUMN color');
     raw.execute('ALTER TABLE goals DROP COLUMN color');
+    dropV12AndLaterAdditions(raw);
     raw.execute('PRAGMA user_version = 5');
     raw.close();
 
@@ -292,6 +299,7 @@ void main() {
     raw.execute('ALTER TABLE flashcards DROP COLUMN position');
     raw.execute('ALTER TABLE tasks DROP COLUMN color');
     raw.execute('ALTER TABLE goals DROP COLUMN color');
+    dropV12AndLaterAdditions(raw);
     raw.execute('PRAGMA user_version = 6');
     raw.close();
 
@@ -334,6 +342,7 @@ void main() {
     raw.execute('ALTER TABLE flashcards DROP COLUMN position');
     raw.execute('ALTER TABLE tasks DROP COLUMN color');
     raw.execute('ALTER TABLE goals DROP COLUMN color');
+    dropV12AndLaterAdditions(raw);
     raw.execute('PRAGMA user_version = 7');
     raw.close();
 
@@ -376,6 +385,7 @@ void main() {
     raw.execute('ALTER TABLE flashcards DROP COLUMN position');
     raw.execute('ALTER TABLE tasks DROP COLUMN color');
     raw.execute('ALTER TABLE goals DROP COLUMN color');
+    dropV12AndLaterAdditions(raw);
     raw.execute('PRAGMA user_version = 8');
     raw.close();
 

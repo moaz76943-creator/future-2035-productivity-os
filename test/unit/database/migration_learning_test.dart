@@ -6,6 +6,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:future_os/core/database/app_database.dart';
 import 'package:sqlite3/sqlite3.dart';
 
+import 'old_schema.dart';
+
 /// Schema v12 -> v13 gives downloaded content an identity and progress a
 /// table. Every deck, card and review a person already had survives, with
 /// '' and 0 where the new columns are, because that is the truth about
@@ -21,22 +23,10 @@ void main() {
 
     final raw = sqlite3.open(file.path);
     final now = "'${DateTime.utc(2026, 11).toIso8601String()}'";
-    // Back to v12 exactly: the indexes first, then what they index.
-    for (final s in [
-      'DROP INDEX IF EXISTS idx_cards_content',
-      'DROP INDEX IF EXISTS idx_decks_content',
-      'DROP INDEX IF EXISTS idx_learning_section',
-      'DROP INDEX IF EXISTS idx_content_srs_due',
-      'DROP INDEX IF EXISTS idx_content_reviews_at',
-      'DROP TABLE learning_progress',
-      'DROP TABLE content_review_states',
-      'DROP TABLE content_review_logs',
-      'ALTER TABLE flashcards DROP COLUMN content_key',
-      'ALTER TABLE flashcards DROP COLUMN content_version',
-      'ALTER TABLE decks DROP COLUMN content_key',
-    ]) {
-      raw.execute(s);
-    }
+    // Back to v12 exactly, treatment log included. It was not, until
+    // 2026-12-19: this list predated v14 and the guards hid the gap.
+    dropV14Additions(raw);
+    dropV13Additions(raw);
     raw.execute(
       "INSERT INTO decks (id, name, color, front_lang, back_lang, created_at, updated_at) "
       "VALUES ('d1', 'My own deck', 1, 'de', 'ar', $now, $now)",

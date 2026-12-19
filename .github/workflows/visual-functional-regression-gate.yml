@@ -55,7 +55,30 @@ jobs:
           dart run build_runner build --delete-conflicting-outputs
           flutter gen-l10n
           python3 tool/gen_l10n_custom.py && python3 tool/check_custom_l10n.py
-          git diff --exit-code -- lib/core/database/app_database.g.dart lib/l10n/gen || { echo "Committed generated sources are stale"; exit 1; }
+          # The languages layer has no other guard in CI: app_languages.g.dart,
+          # language_fonts.g.dart and locales_config.xml against languages.json
+          # and the ARB font coverage. --check names whichever one is stale.
+          python3 tool/gen_languages.py --check
+          # Not `git diff`: a diff cannot see an untracked file, so a whole new
+          # language (app_localizations_ceb.dart and its nine siblings) used to
+          # walk past this gate once the tracked files were fresh, and the old
+          # path list never named lib/l10n/custom/ at all. Generating gen/
+          # alone leaves _CustomL10n missing every new override, which is a
+          # compile error the fix creates by itself, so custom is checked here
+          # rather than trusted to the same commit.
+          generated=(
+            lib/core/database/app_database.g.dart
+            lib/l10n/gen
+            lib/l10n/custom
+          )
+          stale="$(git status --porcelain=v1 --untracked-files=all -- "${generated[@]}")"
+          if [ -n "$stale" ]; then
+            echo "Committed generated sources are stale:"
+            echo "$stale"
+            git diff --stat -- "${generated[@]}"
+            echo "Regenerate and commit every path above, new files included."
+            exit 1
+          fi
 
       - name: Static Analysis & Western Digit / Localization Guard
         run: |

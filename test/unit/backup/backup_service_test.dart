@@ -272,6 +272,58 @@ void main() {
     expect((await b.db.select(b.db.goals).getSingle()).color, 0xFFD9689A);
   });
 
+  test('a v12 backup restores with the learning tables empty, not refused', () async {
+    // The v1 and v9 tests above build their table list from allTables, so
+    // every table added since rides along empty and mayBeAbsent is only
+    // ever exercised for milestones. A real v12 export has 26 tables and
+    // no content identity anywhere, and that is the backup a phone that
+    // skipped v13 will actually hand this code.
+    final env = TestEnv();
+    addTearDown(env.dispose);
+    final now = DateTime.utc(2026, 11).toIso8601String();
+    const later = {
+      'learning_progress',
+      'content_review_states',
+      'content_review_logs',
+      'content_treatment_logs',
+    };
+    final tables = <String, Object?>{
+      for (final t in env.db.allTables)
+        if (!later.contains(t.actualTableName)) t.actualTableName: <Object?>[],
+    };
+    expect(tables, hasLength(26));
+    tables['decks'] = [
+      {'id': 'd1', 'name': 'My own deck', 'color': 1, 'created_at': now, 'updated_at': now},
+    ];
+    tables['flashcards'] = [
+      {
+        'id': 'c1',
+        'deck_id': 'd1',
+        'front': 'die Tasse',
+        'back': 'كوب',
+        'state': 'review',
+        'stability': 12.5,
+        'created_at': now,
+        'updated_at': now,
+      },
+    ];
+    final bytes = await _backupWithPayload({
+      'app': 'future-os',
+      'schemaVersion': 12,
+      'tables': tables,
+    });
+    await BackupService(env.db, kdf: _fastKdf).restore(bytes, 'password-123');
+    final card = await env.db.select(env.db.flashcards).getSingle();
+    expect(card.stability, 12.5);
+    expect(card.contentKey, '', reason: 'SQL default, because the row predates the column');
+    expect(card.contentVersion, 0);
+    expect((await env.db.select(env.db.decks).getSingle()).contentKey, '');
+    expect(await env.db.select(env.db.learningProgress).get(), isEmpty);
+    expect(await env.db.select(env.db.contentReviewStates).get(), isEmpty);
+    expect(await env.db.select(env.db.contentReviewLogs).get(), isEmpty);
+    expect(await env.db.select(env.db.contentTreatmentLogs).get(), isEmpty);
+  });
+
   test('a backup from a newer schema is refused as newer, not as corrupted', () async {
     final env = TestEnv();
     addTearDown(env.dispose);
