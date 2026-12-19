@@ -10,6 +10,31 @@ import '../domain/record_access.dart';
 import 'learn_widgets.dart';
 import 'section_common.dart';
 
+/// How everyday a letter is, when the data says so and the mark is worth
+/// showing.
+///
+/// Only Japanese kana carry a top-level `usage` today: 281 of the 6,421
+/// letter records in 31 languages, and 234 of those are `common`, whose
+/// label is deliberately null in the table. Marking the ordinary ones would
+/// bury the 47 the mark exists for — 35 uncommon and 12 rare, ぢ and ヅ and
+/// their kin — so common, absent and unknown all come back null and the row
+/// shows nothing at all. Unknown matters here: `codeLabel` never hands a
+/// learner a raw code, and an old pack is exactly where one could arrive.
+///
+/// The label travels with its tag for `MaterialTile`'s explanation slot and
+/// the detail page's `Explanation`, which lay it out through `Directed`.
+/// It is not a caption fragment, whatever the integration tree did first: a
+/// caption is joined in the interface's direction with no locale, and the
+/// gloss language can differ from the interface, so an Arabic «نادر» would
+/// have ridden beside Japanese example words in a left-to-right string.
+/// `codeLabel` answers Arabic only for `ar` and English otherwise, which is
+/// the content contract `explained()` already follows, so the tag is that
+/// answer's language rather than the interface's.
+({String text, String tag})? _usageLine(Rec r, String backCode) {
+  final label = codeLabel('letters_usage', r.s('usage'), backCode);
+  return label == null ? null : (text: label, tag: backCode == 'ar' ? 'ar' : 'en');
+}
+
 /// Letters and script, in the order they are taught.
 ///
 /// The four script teams produced different shapes for good reasons —
@@ -55,7 +80,13 @@ class LettersScreen extends ConsumerWidget {
             : args.tag,
         meaning: r.s('name_native'),
         meaningTag: args.tag,
-        caption: r.maps('examples').map((e) => e.s('word') ?? '').join(' · '),
+        // codeCaption drops an empty join, so a letter with no examples
+        // gets no caption row instead of a blank one. That is most of the
+        // marked kana: 42 of the 47 uncommon and rare ones have none.
+        caption: codeCaption([
+          [for (final e in r.maps('examples')) ?e.s('word')].join(' · '),
+        ]),
+        explanation: _usageLine(r, args.backCode),
         trailing: const [Icon(Icons.chevron_right_rounded)],
         onTap: () => openDetail(
           c,
@@ -76,6 +107,10 @@ List<Widget> letterBody(BuildContext context, SectionArgs args, Rec r) => [
         Center(child: Directed(g, tag: args.tag, style: context.text.displayLarge)),
       if (r.s('name_native') case final n?)
         Center(child: Directed(n, tag: args.tag, style: context.text.titleMedium)),
+      // The same usage mark as the row, because tapping a rare kana should
+      // not be what loses it. letterBody also serves the lesson player, so
+      // a lesson says it too, from this one helper rather than a second copy.
+      Explanation(_usageLine(r, args.backCode)),
       // A component's hint, and a rule card's explanation, in the language
       // the data has them in.
       Explanation(r.nested('extra')?.explained('hint', args.backCode)),
