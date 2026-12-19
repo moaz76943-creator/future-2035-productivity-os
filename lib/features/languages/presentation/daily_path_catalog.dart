@@ -5,6 +5,7 @@ import '../domain/content_manifest.dart';
 import '../domain/content_records.dart';
 import '../domain/daily_path.dart';
 import '../domain/record_access.dart';
+import 'story_cast.dart';
 
 /// Sequencing stage, from what each section actually carries.
 ///
@@ -234,7 +235,10 @@ final dailyCatalogProvider = FutureProvider.autoDispose
       for (final s in series ?? const <Rec>[]) {
         for (final (i, e) in s.maps('episodes').indexed) {
           final id = '${s.s('series_id')}#${e.i('episode') ?? i + 1}';
-          keep('stories', id, e, e.s('title') ?? s.s('title') ?? id);
+          // With the cast: a lesson opens the episode directly and never
+          // passes the series page, so dropping it here would leave this
+          // path the one place the people stay unnamed.
+          keep('stories', id, episodeWithCast(s, e), e.s('title') ?? s.s('title') ?? id);
         }
       }
       final tracks = await ref.watch(

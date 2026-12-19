@@ -10,6 +10,7 @@ import '../domain/record_access.dart';
 import 'learn_widgets.dart';
 import 'questions.dart';
 import 'section_common.dart';
+import 'story_cast.dart';
 import 'story_episode_end.dart';
 import 'text_end.dart';
 
@@ -296,6 +297,11 @@ class TextBody extends ConsumerWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
+        // Who is in the story, first of all: the episodes assume the cast
+        // is known, and a detail only the cast states cannot carry a
+        // question the learner meets before ever seeing it.
+        if (section == ContentSection.stories)
+          StoryCast(cast: record.maps('cast'), tag: args.tag),
         if (record.s('recap') case final r?)
           Padding(
             padding: const EdgeInsets.only(bottom: Space.md),

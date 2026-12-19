@@ -12,6 +12,7 @@ import '../domain/record_access.dart';
 import 'learn_widgets.dart';
 import 'reading_screens.dart';
 import 'section_common.dart';
+import 'story_cast.dart';
 import 'track_items.dart';
 
 /// Serialised stories, and the five goal tracks.
@@ -117,7 +118,9 @@ class _SeriesPage extends ConsumerWidget {
     final next = i + 1 < episodes.length ? episodes[i + 1] : null;
     final page = TextPage(
       args: args,
-      record: episode,
+      // The cast rides with the episode: it lives on the series, and this
+      // is the last place that still has the series in hand.
+      record: episodeWithCast(record, episode),
       section: ContentSection.stories,
       itemId: '${record.s('series_id')}#${episode.i('episode') ?? i + 1}',
       // The series ending gets neither: its data has no cliffhanger, and
