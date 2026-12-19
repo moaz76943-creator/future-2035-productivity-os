@@ -26,11 +26,36 @@ const _writtenPronunciationKeys = {
   'romanisation',
 };
 
+/// The names particular scripts give the same thing.
+///
+/// The builder and the independent .gz audit already refused these, but
+/// this guard did not know them, so an old pack or one from another source
+/// carrying `pinyin` in a verb cell would have reached the screen through
+/// whichever loader fetched it. They stay a second constant, exactly as
+/// `SCRIPT_PRONUNCIATION_KEYS` does in the builder's `pron_guard.py`,
+/// because the parity test (`test_pron_guard.py` beside the builder) reads
+/// this file and holds each constant to literal equality with its twin;
+/// folding them into the nine would turn that check into loose containment.
+/// `on` and `kun` are not here: kanji readings are the letters checker's
+/// own business, in its own place, and `reading` stays a teaching field.
+const _scriptPronunciationKeys = {
+  'pinyin',
+  'zhuyin',
+  'romaji',
+  'furigana',
+  'sound_like',
+};
+
+const _allPronunciationKeys = {
+  ..._writtenPronunciationKeys,
+  ..._scriptPronunciationKeys,
+};
+
 Object? _clean(Object? v, List<bool> changed) {
   if (v is Map) {
     final out = <String, dynamic>{};
     for (final e in v.entries) {
-      if (_writtenPronunciationKeys.contains('${e.key}'.toLowerCase())) {
+      if (_allPronunciationKeys.contains('${e.key}'.toLowerCase())) {
         changed[0] = true;
       } else {
         out['${e.key}'] = _clean(e.value, changed);
