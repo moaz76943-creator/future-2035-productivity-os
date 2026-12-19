@@ -61,6 +61,20 @@ String chosen(List<String> keys, int n, String locale) {
 void main() {
   final rows = (jsonDecode(File('lib/l10n/languages.json').readAsStringSync()) as List)
       .cast<Map<String, dynamic>>();
+  // Delta locales may carry no plural at all, so each locale passing is not
+  // enough: the scan itself must still be finding plurals in the tree.
+  test('the scan still finds plural expressions', () {
+    var found = 0;
+    for (final row in rows) {
+      final arb = jsonDecode(File('lib/l10n/app_${row['code']}.arb').readAsStringSync())
+          as Map<String, dynamic>;
+      arb.forEach((key, value) {
+        if (!key.startsWith('@') && value is String) found += pluralBranches(value).length;
+      });
+    }
+    expect(rows, isNotEmpty);
+    expect(found, greaterThan(0), reason: 'no plural expression found in any ARB');
+  });
   for (final row in rows) {
     final code = row['code'] as String;
     final locale = row['intl'] as String;

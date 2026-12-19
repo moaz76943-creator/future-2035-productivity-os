@@ -1264,7 +1264,7 @@
   "examSet": "Указати дату іспиту",
   "examDate": "Дата іспиту",
   "examToday": "Іспит сьогодні. Успіху!",
-  "examInDays": "{count, plural, =1{Іспит завтра} few{Іспит через {count} дні} many{Іспит через {count} днів} other{До іспиту лишилося днів: {count}}}",
+  "examInDays": "{count, plural, one{Іспит через {count} день} few{Іспит через {count} дні} many{Іспит через {count} днів} other{До іспиту лишилося днів: {count}}}",
   "examNewPerDay": "{count, plural, one{вчіть {count} нову картку на день} few{вчіть {count} нові картки на день} many{вчіть {count} нових карток на день} other{вчіть {count} нової картки на день}}",
   "examAllLearnt": "усі картки вивчено, продовжуйте повторювати",
   "examRaiseLimit": "Показувати нових карток на день: {count}",

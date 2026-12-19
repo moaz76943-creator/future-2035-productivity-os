@@ -1264,7 +1264,7 @@
   "examSet": "Указать дату экзамена",
   "examDate": "Дата экзамена",
   "examToday": "Экзамен сегодня. У вас получится!",
-  "examInDays": "{count, plural, =1{Экзамен завтра} few{Экзамен через {count} дня} many{Экзамен через {count} дней} other{Экзамен через {count} дн.}}",
+  "examInDays": "{count, plural, one{Экзамен через {count} день} few{Экзамен через {count} дня} many{Экзамен через {count} дней} other{Экзамен через {count} дн.}}",
   "examNewPerDay": "{count, plural, one{учите {count} новую карточку в день} few{учите {count} новые карточки в день} many{учите {count} новых карточек в день} other{учите {count} новой карточки в день}}",
   "examAllLearnt": "всё выучено, продолжайте повторять",
   "examRaiseLimit": "Показывать {count} новых карточек в день",

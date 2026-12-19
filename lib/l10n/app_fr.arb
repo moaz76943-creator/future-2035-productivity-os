@@ -1610,7 +1610,7 @@
   "learnChallengeDone": "Le défi d'aujourd'hui est terminé. Bien joué !",
   "learnDialectPickTwo": "Choisissez deux variétés à comparer",
   "learnPathToday": "Plan du jour",
-  "learnPathMinutesPerDay": "{count, plural, =1{1 minute par jour} other{{count} minutes par jour}}",
+  "learnPathMinutesPerDay": "{count, plural, =0{{count} minutes par jour} =1{1 minute par jour} other{{count} minutes par jour}}",
   "learnStoryEpisode": "Épisode {n}",
   "learnGoalDailyLife": "Vie quotidienne",
   "learnPathReadyForLevel": "Vous maîtrisez bien la plus grande partie de ce niveau. Essayez le niveau {level} quand vous le souhaitez.",
