@@ -208,11 +208,15 @@ class _ExerciseCardState extends ConsumerState<ExerciseCard> {
         ),
       if (prompt.s('intended_meaning_note') case final n?)
         Directed(n, tag: 'ar', style: context.text.bodyMedium),
-      if (prompt.s('pronoun') case final p?)
-        Directed(
-          [p, ?prompt.s(args.backCode == 'ar' ? 'column_label_ar' : 'column_label_en')].join(' · '),
-          tag: args.tag,
-        ),
+      // The column name cannot live inside the pronoun's condition: a
+      // cell whose pronoun is absent on purpose (a Korean polite
+      // addressee) would lose "formal past" with it and leave an item
+      // nobody could answer.
+      if ([
+        ?prompt.s('pronoun'),
+        ?prompt.s(args.backCode == 'ar' ? 'column_label_ar' : 'column_label_en'),
+      ] case final parts when parts.isNotEmpty)
+        Directed(parts.join(' · '), tag: args.tag),
     ];
   }
 
