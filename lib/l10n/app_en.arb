@@ -7895,5 +7895,21 @@
   "learnLeechTreatNow": "Work on it now",
   "@learnLeechTreatNow": {
     "description": "Action on one item, and the button on the daily path card."
+  },
+  "learnTextWords": "Words for this text",
+  "@learnTextWords": {
+    "description": "Heading in a treatment session, above the words a graded text was written around, shown before the text itself. Words, never phrases: texts ship no key expressions."
+  },
+  "learnTextWordsNote": "A word may not appear in the text in exactly this form.",
+  "@learnTextWordsNote": {
+    "description": "Quiet line under that heading. The word is shown in its dictionary form and the text often carries it inflected, so the line must not promise this spelling stands in the text."
+  },
+  "learnTextGrammar": "Grammar for this text",
+  "@learnTextGrammar": {
+    "description": "Heading above the grammar cards a graded text practises, in a treatment session. Each card opens on tap."
+  },
+  "learnRelatedGrammar": "Related grammar",
+  "@learnRelatedGrammar": {
+    "description": "Heading at the end of a grammar card, above the near-neighbour cards the data links it to."
   }
 }

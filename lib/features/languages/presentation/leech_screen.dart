@@ -221,6 +221,10 @@ class LeechScreen extends ConsumerWidget {
         catalog: catalog,
         title: l10n.learnLeechTitle,
         items: [for (final s in items) (item: s.ref, review: false)],
+        // Record whole first is only half of treating something
+        // differently; the other half is the context the packs already
+        // link to it, which the ordinary lesson has no reason to show.
+        treatment: true,
         onItemShown: (item) {
           opened[item.key] = clock.now();
           unawaited(repo.start(session, item).then((id) => logs[item.key] = id));

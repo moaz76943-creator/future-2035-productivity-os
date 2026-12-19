@@ -84,14 +84,28 @@ class _DialoguePage extends ConsumerWidget {
 /// but no gloss and no comprehension questions, so the lesson player can
 /// present one and record progress, and it schedules nothing: inventing a
 /// question the data does not support would be worse than saying so.
-List<Widget> dialogueBody(BuildContext context, SectionArgs args, Rec record) {
+///
+/// [phrasesFirst] is the treatment order. Every dialogue ships its key
+/// expressions, and somebody meeting one again because it kept not
+/// sticking should see the three expressions that were actually lost
+/// before re-reading ten turns to find them. A first meeting keeps the
+/// phrases at the end, where they summarise a dialogue already heard
+/// rather than giving it away in advance.
+List<Widget> dialogueBody(
+  BuildContext context,
+  SectionArgs args,
+  Rec record, {
+  bool phrasesFirst = false,
+}) {
     final l10n = context.l10n;
     final roles = {for (final r in record.maps('roles')) r.s('key'): r.s('label')};
     final first = record.maps('roles').firstOrNull?.s('key');
-    return [
+    final opening = <Widget>[
         if (record.s('register_note') case final n?)
           Directed(n, tag: 'ar', style: context.text.bodyMedium),
         const SizedBox(height: Space.md),
+    ];
+    final turns = <Widget>[
         for (final turn in record.maps('turns'))
           Directionality(
             textDirection: directionOfTag(args.tag),
@@ -128,6 +142,8 @@ List<Widget> dialogueBody(BuildContext context, SectionArgs args, Rec record) {
             ),
           ),
           ),
+    ];
+    final phrases = <Widget>[
         if (record.strings('key_expressions').isNotEmpty) ...[
           DetailHeading(l10n.learnKeyPhrases),
           for (final (i, phrase) in record.strings('key_expressions').indexed)
@@ -150,6 +166,11 @@ List<Widget> dialogueBody(BuildContext context, SectionArgs args, Rec record) {
             ),
         ],
     ];
+    // A dialogue with no key expressions is just its turns in both orders:
+    // the empty list contributes no heading and no gap where one would be.
+    return phrasesFirst
+        ? [...opening, ...phrases, ...turns]
+        : [...opening, ...turns, ...phrases];
 }
 
 class GradedTextsScreen extends ConsumerWidget {

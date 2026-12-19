@@ -46,6 +46,7 @@ class LessonPlayer extends ConsumerStatefulWidget {
     this.onItemShown,
     this.onItemFinished,
     this.onItemSkipped,
+    this.treatment = false,
   });
 
   final SectionArgs args;
@@ -68,6 +69,11 @@ class LessonPlayer extends ConsumerStatefulWidget {
   final void Function(ContentRef item)? onItemShown;
   final void Function(ContentRef item, int correct, int total)? onItemFinished;
   final void Function(ContentRef item)? onItemSkipped;
+
+  /// A treatment session, which reorders what surrounds a record without
+  /// touching what grades it. The daily path never sets this, and the
+  /// leech screen that does has no door while its constant ships off.
+  final bool treatment;
 
   @override
   ConsumerState<LessonPlayer> createState() => _LessonPlayerState();
@@ -228,6 +234,7 @@ class _LessonPlayerState extends ConsumerState<LessonPlayer> {
             answered: _answered,
             choice: choice,
             onFinished: _onFinished,
+            treatment: widget.treatment,
           ),
         const SizedBox(height: Space.lg),
         Row(

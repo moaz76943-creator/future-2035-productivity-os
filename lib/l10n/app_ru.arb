@@ -1644,5 +1644,9 @@
   "learnLeechSuspend": "Пока отложить",
   "learnLeechSuspended": "Отложено вами",
   "learnLeechSuspendedSnack": "Отложено. Вы найдёте это внизу этого списка.",
-  "learnLeechTreatNow": "Проработать сейчас"
+  "learnLeechTreatNow": "Проработать сейчас",
+  "learnTextWords": "Слова к этому тексту",
+  "learnTextWordsNote": "Слово может не встретиться в тексте именно в этой форме.",
+  "learnTextGrammar": "Грамматика к этому тексту",
+  "learnRelatedGrammar": "Связанная грамматика"
 }

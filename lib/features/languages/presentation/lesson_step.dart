@@ -18,6 +18,7 @@ import 'dialogue_listening.dart';
 import 'exercise_card.dart';
 import 'explanation_screens.dart';
 import 'learn_widgets.dart';
+import 'leech_extras.dart';
 import 'letters_screen.dart';
 import 'lesson_check_card.dart';
 import 'listening_letters.dart';
@@ -54,6 +55,7 @@ class LessonStep extends ConsumerWidget {
     required this.answered,
     required this.choice,
     required this.onFinished,
+    this.treatment = false,
   });
 
   final SectionArgs args;
@@ -71,6 +73,15 @@ class LessonStep extends ConsumerWidget {
   /// here or inside the body that owns the questions, so the player counts
   /// and never schedules anything a second time.
   final void Function(int correct, int total) onFinished;
+
+  /// Whether this step belongs to a treatment session rather than the day.
+  ///
+  /// Only the leech screen sets it, and that screen has no door while its
+  /// constant ships off. It changes order and context, never the check:
+  /// a text shows its words and grammar first, a dialogue its key phrases,
+  /// and a grammar card ends with its neighbours. A story is left alone
+  /// even here; its episode ending has an order designed for a plot.
+  final bool treatment;
 
   ContentSection get section => ContentSection.byId(item.section) ?? ContentSection.words;
 
@@ -172,14 +183,31 @@ class LessonStep extends ConsumerWidget {
     return switch (item.section) {
       'words' || 'sentences' => _paired(context),
       'verbs' => _verb(context, ref),
-      'conversations' => titled(column(dialogueBody(context, args, r))),
+      'conversations' =>
+        titled(column(dialogueBody(context, args, r, phrasesFirst: treatment))),
       'collocations' => column([
         Directed(r.s('form') ?? '', tag: args.tag, style: context.text.titleLarge),
         const SizedBox(height: Space.sm),
         ...collocationBody(context, args, r),
       ]),
-      'grammar' => titled(column(grammarBody(context, args, r))),
-      'graded_texts' || 'stories' => titled(
+      'grammar' => titled(column([
+        ...grammarBody(context, args, r),
+        if (treatment) ...relatedGrammar(context, args, catalog, r),
+      ])),
+      // Extras before the body, so TextBody's questions still come last
+      // and schedule the text once. Nothing on the phone means an empty
+      // list here, and the text opens with its body as it always has.
+      'graded_texts' => titled(column([
+        if (treatment) ...treatmentTextExtras(context, args, catalog, r),
+        TextBody(
+          args: args,
+          record: r,
+          section: section,
+          itemId: item.itemId,
+          onGraded: onFinished,
+        ),
+      ])),
+      'stories' => titled(
         TextBody(
           args: args,
           record: r,

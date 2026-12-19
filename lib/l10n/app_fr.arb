@@ -1644,5 +1644,9 @@
   "learnLeechSuspend": "Le mettre de côté pour l’instant",
   "learnLeechSuspended": "Ce que vous avez mis de côté",
   "learnLeechSuspendedSnack": "Mis de côté. Vous le trouverez au bas de cette liste.",
-  "learnLeechTreatNow": "Le travailler maintenant"
+  "learnLeechTreatNow": "Le travailler maintenant",
+  "learnTextWords": "Mots de ce texte",
+  "learnTextWordsNote": "Un mot peut ne pas apparaître dans le texte exactement sous cette forme.",
+  "learnTextGrammar": "Grammaire de ce texte",
+  "learnRelatedGrammar": "Grammaire liée"
 }

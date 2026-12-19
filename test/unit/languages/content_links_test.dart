@@ -1,0 +1,172 @@
+import 'package:flutter_test/flutter_test.dart';
+import 'package:future_os/features/languages/domain/content_links.dart';
+import 'package:future_os/features/languages/domain/record_access.dart';
+
+/// Shipped links against a phone that may not hold their other end.
+///
+/// The cases that matter are the ordinary ones, not the complete one: a
+/// words section nobody downloaded, a concept a later content version
+/// removed, a grammar section absent entirely, a pack built before a
+/// field existed. Each has to shorten a list quietly, because the screen
+/// renders an empty list as nothing and a missing item as no row — never
+/// as a blank line, a raw axis code, or a download offered mid-session.
+void main() {
+  group('textWords', () {
+    final words = <String, Rec>{
+      'W06429': {'id': 'W06429', 'value': 'Notizbuch'},
+      'W01481': {'id': 'W01481', 'value': 'Bibliothek'},
+      'W00752': {'id': 'W00752', 'value': '  '},
+    };
+    Rec? wordOf(String id) => words[id];
+
+    test('keeps the author order and the meaning where it came down too', () {
+      final out = textWords(
+        {
+          'target_concept_ids': ['W01481', 'W06429'],
+        },
+        wordOf: wordOf,
+        meanings: {'words|W06429': 'دفتر'},
+      );
+      expect(out.map((w) => w.value), ['Bibliothek', 'Notizbuch']);
+      expect(out.first.meaning, isNull);
+      expect(out.last.meaning, 'دفتر');
+    });
+
+    test('a missing concept drops alone, and the rest still show', () {
+      final out = textWords(
+        {
+          'target_concept_ids': ['W99999', 'W06429', 'W00752'],
+        },
+        wordOf: wordOf,
+        meanings: const {},
+      );
+      expect(out.map((w) => w.id), ['W06429']);
+    });
+
+    test(
+      'no words section, no field, or a malformed field is an empty list',
+      () {
+        expect(
+          textWords(
+            {
+              'target_concept_ids': ['W06429'],
+            },
+            wordOf: (_) => null,
+            meanings: const {},
+          ),
+          isEmpty,
+        );
+        expect(
+          textWords({'text_id': 'GT001'}, wordOf: wordOf, meanings: const {}),
+          isEmpty,
+        );
+        expect(
+          textWords(
+            {'target_concept_ids': 'W06429'},
+            wordOf: wordOf,
+            meanings: const {},
+          ),
+          isEmpty,
+        );
+        expect(
+          textWords(
+            {
+              'target_concept_ids': [42, null, ''],
+            },
+            wordOf: wordOf,
+            meanings: const {},
+          ),
+          isEmpty,
+        );
+      },
+    );
+
+    test('repeats collapse and a blank meaning is no meaning', () {
+      final out = textWords(
+        {
+          'target_concept_ids': ['W06429', 'W06429'],
+        },
+        wordOf: wordOf,
+        meanings: {'words|W06429': ' '},
+      );
+      expect(out, hasLength(1));
+      expect(out.single.meaning, isNull);
+    });
+  });
+
+  group('axisCards', () {
+    final grammar = <Rec>[
+      {
+        'card_id': 'GR-de-G01.1',
+        'axis_id': 'G01.1',
+        'title_target': 'Satzbau',
+        'related_axis_ids': ['G04.1', 'G01.1', 'G99.9', 'G04.1'],
+      },
+      {'card_id': 'GR-de-G04.1', 'axis_id': 'G04.1', 'title_target': 'Artikel'},
+      // A real card explaining an absence, as Afrikaans gender is. It is in
+      // the grammar section's own list, so it stays here too.
+      {
+        'card_id': 'GR-af-G02.2',
+        'axis_id': 'G02.2',
+        'title_target': 'Geen grammatikale geslag nie',
+        'applicability': 'not_applicable',
+      },
+      {'card_id': 'GR-de-G05.1', 'axis_id': 'G05.1'},
+      {'card_id': 'GR-de-G06.1', 'axis_id': 'G06.1', 'title_ar': 'حروف الجر'},
+    ];
+
+    test('a text names its axes in its own order', () {
+      final out = textGrammar({
+        'grammar_axis_ids': ['G04.1', 'G02.2', 'G06.1'],
+      }, grammar);
+      expect(out.map((c) => c.s('axis_id')), ['G04.1', 'G02.2', 'G06.1']);
+    });
+
+    test('a neighbour list never offers the card already open', () {
+      final out = relatedCards(grammar.first, grammar);
+      expect(out.map((c) => c.s('axis_id')), ['G04.1']);
+    });
+
+    test('a card with no title is skipped, never shown as its axis code', () {
+      expect(
+        textGrammar({
+          'grammar_axis_ids': ['G05.1'],
+        }, grammar),
+        isEmpty,
+      );
+    });
+
+    test('no grammar section and no field are both an empty list', () {
+      expect(
+        textGrammar({
+          'grammar_axis_ids': ['G04.1'],
+        }, const []),
+        isEmpty,
+      );
+      expect(textGrammar({'text_id': 'GT001'}, grammar), isEmpty);
+      expect(relatedCards({'axis_id': 'G01.1'}, grammar), isEmpty);
+      expect(
+        relatedCards({'axis_id': 'G01.1', 'related_axis_ids': 7}, grammar),
+        isEmpty,
+      );
+    });
+
+    test(
+      'a duplicated axis in the section resolves once, to its first card',
+      () {
+        final out = axisCards(
+          ['G04.1'],
+          [
+            ...grammar,
+            {
+              'card_id': 'GR-de-G04.1b',
+              'axis_id': 'G04.1',
+              'title_target': 'Später',
+            },
+          ],
+        );
+        expect(out.single.s('card_id'), 'GR-de-G04.1');
+      },
+    );
+  });
+}
