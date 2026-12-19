@@ -10,6 +10,7 @@ import '../domain/record_access.dart';
 import 'learn_widgets.dart';
 import 'questions.dart';
 import 'section_common.dart';
+import 'story_episode_end.dart';
 
 /// Dialogues by situation, and graded texts with their questions.
 ///
@@ -188,6 +189,8 @@ class TextPage extends ConsumerWidget {
     this.section = ContentSection.gradedTexts,
     this.itemId,
     this.title,
+    this.onNextEpisode,
+    this.nextEpisodeNumber,
   });
 
   final SectionArgs args;
@@ -196,13 +199,25 @@ class TextPage extends ConsumerWidget {
   final String? itemId;
   final String? title;
 
+  /// The way into the next episode, when the page was opened from a
+  /// series that has one. A graded text and a series ending leave it null.
+  final void Function(BuildContext context)? onNextEpisode;
+  final int? nextEpisodeNumber;
+
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final id = itemId ?? record.s('text_id') ?? '';
     return DetailPage(
       title: title ?? record.s('title') ?? '',
       children: [
-        TextBody(args: args, record: record, section: section, itemId: id),
+        TextBody(
+          args: args,
+          record: record,
+          section: section,
+          itemId: id,
+          onNextEpisode: onNextEpisode,
+          nextEpisodeNumber: nextEpisodeNumber,
+        ),
         if (record.maps('questions').isEmpty)
           FilledButton(
             onPressed: () {
@@ -230,6 +245,8 @@ class TextBody extends ConsumerWidget {
     this.section = ContentSection.gradedTexts,
     this.itemId,
     this.onGraded,
+    this.onNextEpisode,
+    this.nextEpisodeNumber,
   });
 
   final SectionArgs args;
@@ -237,6 +254,8 @@ class TextBody extends ConsumerWidget {
   final ContentSection section;
   final String? itemId;
   final void Function(int correct, int total)? onGraded;
+  final void Function(BuildContext context)? onNextEpisode;
+  final int? nextEpisodeNumber;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -278,6 +297,18 @@ class TextBody extends ConsumerWidget {
             onGraded?.call(correct, total);
           },
         ),
+        // An episode ends with its words and its hook; a graded text ends
+        // with its questions. The section decides, not the presence of a
+        // field, so a text that one day ships target words of its own
+        // gets a deliberate design rather than an episode's ending.
+        if (section == ContentSection.stories)
+          StoryEpisodeEnd(
+            args: args,
+            record: record,
+            itemId: id,
+            onNextEpisode: onNextEpisode,
+            nextEpisodeNumber: nextEpisodeNumber,
+          ),
       ],
     );
   }

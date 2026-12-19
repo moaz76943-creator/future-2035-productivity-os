@@ -105,15 +105,36 @@ class _SeriesPage extends ConsumerWidget {
     );
   }
 
-  void _open(BuildContext context, Rec episode, int i) => openDetail(
-    context,
-    TextPage(
+  /// One episode, with the way into the next one under its hook.
+  ///
+  /// The next episode replaces this page instead of stacking on it. A
+  /// reader who follows five hooks in a sitting should find the series
+  /// list behind the back button, not four episodes they have already
+  /// finished, and replacement is also what keeps the questions of a
+  /// finished episode from being answerable again by going back.
+  void _open(BuildContext context, Rec episode, int i, {bool replace = false}) {
+    final episodes = record.maps('episodes');
+    final next = i + 1 < episodes.length ? episodes[i + 1] : null;
+    final page = TextPage(
       args: args,
       record: episode,
       section: ContentSection.stories,
       itemId: '${record.s('series_id')}#${episode.i('episode') ?? i + 1}',
-    ),
-  );
+      // The series ending gets neither: its data has no cliffhanger, and
+      // a disabled button would only announce that nothing follows.
+      onNextEpisode: next == null
+          ? null
+          : (c) => _open(c, next, i + 1, replace: true),
+      nextEpisodeNumber: next?.i('episode') ?? (next == null ? null : i + 2),
+    );
+    if (replace) {
+      Navigator.of(context).pushReplacement(
+        MaterialPageRoute<void>(builder: (_) => page),
+      );
+    } else {
+      openDetail(context, page);
+    }
+  }
 }
 
 String trackName(AppLocalizations l10n, String? id) => switch (id) {
