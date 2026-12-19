@@ -30,6 +30,17 @@ String? codeCaption(List<String?> parts) {
   return shown.isEmpty ? null : shown.join(' · ');
 }
 
+/// Every namespace and the codes it carries, derived from the table itself.
+///
+/// A test that wants to hold the whole table to its contract reads this
+/// instead of writing the counts down, because a number written by hand
+/// turns red at every legitimate addition and is soon ignored, while this
+/// grows with the table and still catches a namespace that loses its codes
+/// or an entry that loses one of its languages.
+Map<String, List<String>> get codeLabelCodes => {
+      for (final e in _labels.entries) e.key: e.value.keys.toList(),
+    };
+
 const _labels = <String, Map<String, (String, String)?>>{
   ..._labelsA,
   ..._labelsB,

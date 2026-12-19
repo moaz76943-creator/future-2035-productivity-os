@@ -1,4 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:future_os/features/languages/domain/code_labels.dart';
 import 'package:future_os/features/languages/domain/lesson_check.dart';
 import 'package:future_os/features/languages/domain/record_access.dart';
 
@@ -40,20 +41,63 @@ void main() {
         pair('synonyms_antonyms', {'a': 'Straße', 'b': 'Straße', 'type': 'synonym'}),
         isNull,
       );
+      // The caption is the type under its name in the meaning language,
+      // never the code. This used to expect `synonym` itself, which pinned
+      // the bookkeeping the labels exist to keep off the screen; the labels
+      // and this expectation arrived in the same commit, so it never passed.
       final ok = pair('synonyms_antonyms', {'a': 'froh', 'b': 'freudig', 'type': 'synonym'});
-      expect(ok?.caption, 'synonym');
+      expect(ok?.caption, codeLabel('synonyms', 'synonym', 'ar'));
+      expect(ok?.caption, isNotNull, reason: 'a lost entry must not pass as two nulls');
+      expect(ok?.caption, isNot('synonym'));
+      // Similar and opposite are opposite tasks, so their names have to
+      // differ, and the meaning language has to be the one that speaks.
+      final opposite = pair('synonyms_antonyms', {'a': 'groß', 'b': 'klein', 'type': 'antonym'});
+      expect(opposite?.caption, isNotNull);
+      expect(opposite?.caption, isNot(ok?.caption));
+      final english = pair(
+        'synonyms_antonyms',
+        {'a': 'froh', 'b': 'freudig', 'type': 'synonym'},
+        backCode: 'en',
+      );
+      expect(english?.caption, codeLabel('synonyms', 'synonym', 'en'));
+      expect(english?.caption, isNot(ok?.caption));
+      // A type the table cannot name is shown as absence. The pair still
+      // works, and the learner is never handed the code to decode.
+      final unnamed = pair('synonyms_antonyms', {'a': 'froh', 'b': 'freudig', 'type': 'no_such'});
+      expect(unnamed?.answer, 'freudig');
+      expect(unnamed?.caption, isNull);
     });
 
     test('a number says which form it wants', () {
-      final p = pair('numbers_time', {
+      Map<String, dynamic> number(String sub, String gender) => {
         'input': 1,
         'output': 'واحدة',
         'section_main': 'numbers',
-        'section_sub': 'cardinal',
-        'gender': 'f',
-      });
-      expect(p?.prompt, contains('1'));
-      expect(p?.prompt, contains('f'));
+        'section_sub': sub,
+        'gender': gender,
+      };
+      final p = pair('numbers_time', number('cardinal', 'f'));
+      // Every part of the prompt, named. Expecting the prompt to contain
+      // `f` asked for the raw gender code the labels replaced, and it would
+      // also have passed on any English word with an f in it.
+      expect(p?.prompt.split(' · '), [
+        '1',
+        codeLabel('numbers_sub', 'cardinal', 'ar'),
+        codeLabel('gender', 'f', 'ar'),
+      ]);
+      expect(codeLabel('numbers_sub', 'cardinal', 'ar'), isNotNull);
+      expect(codeLabel('gender', 'f', 'ar'), isNotNull);
+      // The prompt has to disambiguate, which is the point of naming it: a
+      // masculine cardinal and a feminine ordinal are different questions
+      // about the same digit, so neither may read like this one.
+      expect(pair('numbers_time', number('cardinal', 'm'))?.prompt, isNot(p?.prompt));
+      expect(pair('numbers_time', number('ordinal', 'f'))?.prompt, isNot(p?.prompt));
+      // Codes the table cannot name drop out rather than leaking, one at a
+      // time and together, and the digit is still asked about.
+      final unnamed = pair('numbers_time', number('cardinal', 'no_such'));
+      expect(unnamed?.prompt.split(' · '), ['1', codeLabel('numbers_sub', 'cardinal', 'ar')]);
+      expect(unnamed?.prompt, isNot(contains('no_such')));
+      expect(pair('numbers_time', number('no_such', 'no_such'))?.prompt, '1');
     });
 
     test('an adposition is blanked only where the sentence contains it', () {
