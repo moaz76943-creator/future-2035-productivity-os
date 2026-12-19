@@ -17,11 +17,7 @@ import 'section_common.dart';
 /// questions, but it is one list with one heading and one honest note, so
 /// it lives once. An empty list contributes nothing at all, heading
 /// included.
-List<Widget> textWordTiles(
-  BuildContext context,
-  SectionArgs args,
-  List<TextWord> words,
-) {
+List<Widget> textWordTiles(BuildContext context, SectionArgs args, List<TextWord> words) {
   final l10n = context.l10n;
   if (words.isEmpty) return const [];
   return [
@@ -72,11 +68,15 @@ List<Widget> textWordTiles(
 /// opposite of a story episode, deliberately, because an episode keeps
 /// its words for the end so nothing spoils the plot, and there is no plot
 /// left to spoil in a text somebody has already read eight times. The
-/// ordinary reading keeps the opposite order — its words come after the
-/// questions, in `text_words_end.dart` — and only the grammar list and
-/// the before-the-text placement belong to treatment, which still sits
-/// behind the leech constant. The word rows themselves are shared, so the
-/// two orders can never drift into two different lists.
+/// ordinary reading keeps the opposite order — its words and its grammar
+/// come after the questions, in `text_end.dart` — so only the
+/// before-the-text placement belongs to treatment, which still sits
+/// behind the leech constant. That constant governs a pacing decision,
+/// setting items aside and offering the surface that brings them back; it
+/// never governed these links, which schedule nothing and record nothing,
+/// and treatment merely happened to be their first caller. The rows
+/// themselves are shared either way, so the two orders can never drift
+/// into two different lists.
 ///
 /// Absence is the normal case here, so it renders as absence. A words
 /// section nobody downloaded, a concept a later version removed, a pack
@@ -91,19 +91,43 @@ List<Widget> treatmentTextExtras(
   DailyCatalog catalog,
   Rec record,
 ) {
-  final l10n = context.l10n;
   final words = textWords(
     record,
     wordOf: (id) => catalog.record('words', id),
     meanings: catalog.meanings,
   );
-  final grammar = textGrammar(record, catalog.bySection['grammar'] ?? const []);
+  final section = catalog.bySection['grammar'] ?? const <Rec>[];
   return [
     ...textWordTiles(context, args, words),
-    if (grammar.isNotEmpty) ...[
-      DetailHeading(l10n.learnTextGrammar),
-      ..._axisTiles(context, args, catalog, grammar),
-    ],
+    ...textGrammarTiles(context, args, section, textGrammar(record, section)),
+  ];
+}
+
+/// The grammar a text practises, wherever a text shows it.
+///
+/// Treatment puts these rows before the body and an ordinary reading after
+/// the questions and the words, but they are one list with one heading.
+/// [section] is the whole grammar section as the caller holds it — the
+/// treatment catalog already unpacked it, the reading page asked the disk
+/// — because a card opened from here ends with its neighbours, and that
+/// thread needs the section rather than the three cards alone. An empty
+/// list contributes nothing at all, heading included.
+///
+/// Rows, not bodies. A text's axes repeat by design (a median of 37 of a
+/// language's 120 axes serve all 80 of its texts), so printing three full
+/// explanations under every reading would repeat the grammar section at
+/// the learner; three titles they may open name what the text practised
+/// and leave the reading the size it was.
+List<Widget> textGrammarTiles(
+  BuildContext context,
+  SectionArgs args,
+  List<Rec> section,
+  List<Rec> cards,
+) {
+  if (cards.isEmpty) return const [];
+  return [
+    DetailHeading(context.l10n.learnTextGrammar),
+    ..._axisTiles(context, args, section, cards),
   ];
 }
 
@@ -123,12 +147,18 @@ List<Widget> relatedGrammar(
   SectionArgs args,
   DailyCatalog catalog,
   Rec record,
-) {
-  final cards = relatedCards(record, catalog.bySection['grammar'] ?? const []);
+) => _relatedTiles(context, args, catalog.bySection['grammar'] ?? const [], record);
+
+/// The same neighbours for a caller that holds the section but no catalog,
+/// which is the reading page: it opened one text and asked the disk for
+/// the sections its links point into, and building a daily catalog to
+/// open one card would unpack a language for a neighbour list.
+List<Widget> _relatedTiles(BuildContext context, SectionArgs args, List<Rec> section, Rec record) {
+  final cards = relatedCards(record, section);
   if (cards.isEmpty) return const [];
   return [
     DetailHeading(context.l10n.learnRelatedGrammar),
-    ..._axisTiles(context, args, catalog, cards),
+    ..._axisTiles(context, args, section, cards),
   ];
 }
 
@@ -143,7 +173,7 @@ List<Widget> relatedGrammar(
 List<Widget> _axisTiles(
   BuildContext context,
   SectionArgs args,
-  DailyCatalog catalog,
+  List<Rec> section,
   List<Rec> cards,
 ) {
   final tiles = <Widget>[];
@@ -164,7 +194,7 @@ List<Widget> _axisTiles(
             title: title.text,
             children: [
               ...grammarBody(context, args, card),
-              ...relatedGrammar(context, args, catalog, card),
+              ..._relatedTiles(context, args, section, card),
             ],
           ),
         ),
@@ -189,11 +219,7 @@ List<Widget> _axisTiles(
   final explained = card.explained('title', args.backCode);
   final target = card.s('title_target');
   if (target == null) {
-    return (
-      text: explained?.text ?? '',
-      tag: explained?.tag ?? args.tag,
-      meaning: null,
-    );
+    return (text: explained?.text ?? '', tag: explained?.tag ?? args.tag, meaning: null);
   }
   return (
     text: target,

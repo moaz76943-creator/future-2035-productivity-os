@@ -170,3 +170,40 @@ List<Rec> textGrammar(Rec text, Iterable<Rec> grammar) =>
 /// A card's near neighbours, without the card itself.
 List<Rec> relatedCards(Rec card, Iterable<Rec> grammar) =>
     axisCards(card.strings('related_axis_ids'), grammar, excluding: card.s('axis_id'));
+
+/// Everything an ordinary reading can end with, resolved independently.
+///
+/// The words and the grammar come from different sections on the disk, so
+/// one being absent must not take the other down with it. A phone that
+/// holds the grammar but not the words still gets the text's three cards,
+/// and the reverse still gets the glossed list; folding both into one
+/// nullable answer would have made the rarer absence cost the commoner
+/// list. Each half keeps the contract it already had — [readingTextWords]
+/// for the pairing rule, [textGrammar] for the axes — and this function
+/// only refuses to couple them.
+///
+/// The grammar half is titles to open, never card bodies to read inline,
+/// and the measurement behind that is worth keeping next to the code
+/// (2026-12-19, canonical sources, 80 languages): all 6,400 texts name
+/// exactly three axes and all 19,200 links resolve to a complete card,
+/// but a language's texts draw on a median of 37 of its 120 axes, the
+/// commonest axis stands under a median of 32 of 80 texts, and 65% of
+/// texts read in order name no axis an earlier text had not named. That
+/// repetition is true — the present tense really is in those texts — and
+/// three rows carry it honestly where three full explanations would bury
+/// the reading under a grammar section the learner has already met. What
+/// the rows add over that section is the link itself, which exists nowhere
+/// else: the section lists 120 cards by topic with no reference to any
+/// text, the daily rotation never serves grammar and graded texts on the
+/// same day, and a card names no texts of its own. Opening a card records
+/// no progress, so following the link cannot quietly remove new material
+/// the path had not handed out yet.
+({List<TextWord> words, List<Rec> grammar}) readingTextEnd(
+  Rec text, {
+  required List<Rec>? words,
+  required List<Rec>? meaningWords,
+  required List<Rec>? grammar,
+}) => (
+  words: readingTextWords(text, words: words, meaningWords: meaningWords),
+  grammar: grammar == null ? const [] : textGrammar(text, grammar),
+);

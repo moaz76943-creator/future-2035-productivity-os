@@ -230,4 +230,104 @@ void main() {
       }
     });
   });
+
+  group('readingTextEnd', () {
+    // The real German GT001 in shape: it links five concepts and the axes
+    // G04.1, G02.1 and G06.1, and its cards carry a target title with the
+    // explanation titles beside it. The full-corpus run lives beside the
+    // report; what matters here is that the two halves of the ending do
+    // not take each other down.
+    final text = {
+      'text_id': 'GT001',
+      'target_concept_ids': ['W06429'],
+      'grammar_axis_ids': ['G04.1', 'G02.1', 'G06.1'],
+    };
+    final words = <Rec>[
+      {'id': 'W06429', 'value': 'Heft', 'status': 'present'},
+    ];
+    final arabic = <Rec>[
+      {'id': 'W06429', 'value': 'دفتر', 'status': 'present'},
+    ];
+    final grammar = <Rec>[
+      {
+        'card_id': 'GR-de-G04.1',
+        'axis_id': 'G04.1',
+        'cefr_level': 'A1',
+        'title_target': 'Präsens',
+        'title_ar': 'المضارع',
+        'applicability': 'filled',
+      },
+      {
+        'card_id': 'GR-de-G02.1',
+        'axis_id': 'G02.1',
+        'title_target': 'Artikel',
+        'applicability': 'filled',
+      },
+      {
+        'card_id': 'GR-de-G06.1',
+        'axis_id': 'G06.1',
+        'title_target': 'Präpositionen des Ortes',
+        'applicability': 'filled',
+      },
+    ];
+
+    test('a whole phone ends with the glossed words and the three cards', () {
+      final end = readingTextEnd(
+        text,
+        words: words,
+        meaningWords: arabic,
+        grammar: grammar,
+      );
+      expect(end.words.single.meaning, 'دفتر');
+      expect(end.grammar.map((c) => c.s('axis_id')), ['G04.1', 'G02.1', 'G06.1']);
+    });
+
+    test('a phone without the words still gets the grammar', () {
+      final end = readingTextEnd(
+        text,
+        words: null,
+        meaningWords: null,
+        grammar: grammar,
+      );
+      expect(end.words, isEmpty);
+      expect(end.grammar, hasLength(3));
+    });
+
+    test('a phone without the grammar still gets the words', () {
+      final end = readingTextEnd(
+        text,
+        words: words,
+        meaningWords: arabic,
+        grammar: null,
+      );
+      expect(end.words, hasLength(1));
+      expect(end.grammar, isEmpty);
+    });
+
+    test('a held card and a dangling axis drop alone', () {
+      final end = readingTextEnd(
+        {
+          'grammar_axis_ids': ['G04.1', 'G02.1', 'G99.9'],
+        },
+        words: null,
+        meaningWords: null,
+        grammar: [
+          grammar.first,
+          {...grammar[1], 'status': 'blocked_filter'},
+        ],
+      );
+      expect(end.grammar.map((c) => c.s('axis_id')), ['G04.1']);
+    });
+
+    test('a pack built before either field ends with nothing', () {
+      final end = readingTextEnd(
+        {'text_id': 'GT001', 'body': 'Sara hat ein blaues Notizbuch.'},
+        words: words,
+        meaningWords: arabic,
+        grammar: grammar,
+      );
+      expect(end.words, isEmpty);
+      expect(end.grammar, isEmpty);
+    });
+  });
 }
