@@ -176,6 +176,7 @@ class MaterialTile extends StatelessWidget {
     this.meaning,
     this.meaningTag,
     this.caption,
+    this.explanation,
     this.trailing = const [],
     this.onTap,
   });
@@ -185,6 +186,14 @@ class MaterialTile extends StatelessWidget {
   final String? meaning;
   final String? meaningTag;
   final String? caption;
+
+  /// A record's own explanation, in the language the data has it in.
+  /// It is not a caption: a caption is short code names joined in the
+  /// interface's direction, and a long Arabic note about the Bulgarian
+  /// lev, with Cyrillic and dates inside it, used to ride at the end of
+  /// that joined string with its tag thrown away. Here it keeps its
+  /// direction and a readable size, whatever the interface is doing.
+  final ({String text, String tag})? explanation;
   final List<Widget> trailing;
   final VoidCallback? onTap;
 
@@ -229,6 +238,14 @@ class MaterialTile extends StatelessWidget {
                         Text(
                           caption!,
                           style: context.text.labelMedium?.copyWith(color: lux.ink3),
+                        ),
+                      ],
+                      if (explanation case final e?) ...[
+                        const SizedBox(height: Space.xs),
+                        Directed(
+                          e.text,
+                          tag: e.tag,
+                          style: context.text.bodyMedium?.copyWith(color: lux.ink2),
                         ),
                       ],
                     ],

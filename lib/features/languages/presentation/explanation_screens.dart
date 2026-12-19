@@ -251,7 +251,27 @@ Widget numberTile(SectionArgs args, Rec r) => MaterialTile(
         caption: codeCaption([
           codeLabel('gender', r.s('gender'), args.backCode),
           r.s('variant'),
+          // Every other real form the data carries, named by what it is
+          // for: the digital clock reading, the Levantine month, the
+          // counter word and what it counts. The builder normalises
+          // thirty local source keys into this one list, and a kind with
+          // no name stops the pack, so no code reaches a learner here.
+          for (final v in r.maps('variants'))
+            if (v.s('form') case final form?)
+              [
+                codeLabel('numbers_variant', v.s('kind'), args.backCode),
+                form,
+                v.s('detail'),
+              ].whereType<String>().join(': '),
         ]),
+        // The record's own explanation where one was written (99 in
+        // bg/en_ZA/en_IE/en_GB/ta/da/is/en_AU): which coin is gone, why
+        // the euro does not inflect in Bulgarian, that half ten in
+        // Ireland is 10:30. explained() picks the language it exists
+        // in, and the tag travels with the text, so an Arabic note
+        // keeps its direction in a left-to-right interface instead of
+        // riding at the end of the caption string.
+        explanation: r.explained('note', args.backCode),
         trailing: [
           RecordActions(
             args: args,
@@ -318,8 +338,12 @@ List<Widget> familyBody(SectionArgs args, Rec r) => [
                     caption: codeCaption([
                       codeLabel('family_role', m.s('role'), args.backCode),
                       codeLabel('family_relation', m.s('relation'), args.backCode),
-                      m.s('note_ar'),
                     ]),
+                    // Same class as the number note: an explanation in
+                    // its own direction, not a caption fragment. Most
+                    // languages explain in Arabic alone and explained()
+                    // falls back visibly; de/ru/es/ar/en carry both.
+                    explanation: m.explained('note', args.backCode),
                     trailing: [
                       RecordActions(
                         args: args,
