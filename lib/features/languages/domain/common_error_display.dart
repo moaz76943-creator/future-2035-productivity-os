@@ -1,0 +1,97 @@
+/// What a common-error card shows of a record's examples.
+///
+/// A record carries a wrong form and its correction, and then the same
+/// mistake inside an original example sentence, corrected. That was two
+/// different texts while the forms were short phrases. The 2026-12-19
+/// review made the reviewed example sentence itself the form wherever the
+/// phrase was defective — a bracketed gloss, alternatives joined by a
+/// slash, or a phrase that was correct while only its example carried the
+/// error — because shortening such a record back to a phrase would have
+/// shipped a question with no mistake in it. The data is right, and the
+/// card pays for it: measured over all 81 files on 2026-12-19, the correct
+/// example repeats the correct form on roughly nine cards in twenty, and
+/// the learner reads the same sentence twice with an Arabic explanation
+/// between the two copies.
+///
+/// The fix belongs here rather than in the content. An example that adds
+/// nothing to the form above it is not shown, and an example that puts the
+/// form in a sentence of its own still is, which is most of them.
+///
+/// Only the correct example reaches the screen today. `commonErrorCard` in
+/// `more_sections.dart` has never rendered `example_wrong`, in the section
+/// list or in a lesson, although the pack builder ships the field and the
+/// section's design pairs the two examples. Whether a card should also show
+/// the mistake in its sentence is a teaching decision, not a deduplication
+/// one, so this file answers for both directions and the card asks it only
+/// about the example it already shows. The counts and the open decision are
+/// in `full_review/C11041_EXAMPLE_DEDUP.md`.
+library;
+
+/// Declarative sentence terminators in the scripts this app teaches.
+///
+/// A form often stops before the full stop its example carries, and that
+/// full stop teaches nothing the form did not. Question and exclamation
+/// marks are deliberately absent, because they carry the kind of sentence
+/// it is: Croatian CE0116 turns on an indirect question that ends with a
+/// full stop where its example has a question mark, and a comparison that
+/// stripped both would call those two texts the same and hide the point of
+/// the record. Ellipsis, colon and comma stay for the same reason.
+const _terminators = {
+  '.', // most scripts here, Greek and Arabic included
+  '。', // ideographic full stop, Japanese and Chinese
+  '．', // fullwidth full stop
+  '۔', // Arabic full stop, Urdu and Shahmukhi Punjabi
+  '।', // danda, Hindi, Marathi, Nepali and Bengali
+  '॥', // double danda
+  '։', // Armenian full stop
+};
+
+/// [s] as a reader meets it, for comparison only and never for display.
+///
+/// Spacing collapses, because a double space or a French narrow no-break
+/// space before a question mark is not a second sentence, and one
+/// declarative terminator comes off the end. One, not a run of them, so
+/// `Wait...` stays different from `Wait.`
+///
+/// Everything else stays exactly as written. Case stays, because Spanish
+/// CE0171 has `¿con quién hablas?` as its form and `¿Con quién hablas?` as
+/// its example, and hiding the example would hide the only properly
+/// capitalised copy on the card; German nouns and Turkish dotted I argue
+/// the same way. Diacritics and Arabic vowel marks stay, since a tanween or
+/// an accent is often the very thing being taught. Internal punctuation,
+/// brackets, quotes and the joiners that Persian, Urdu and the Indic
+/// scripts spell with all stay, because removing any of them can merge two
+/// spellings a learner is meant to tell apart.
+///
+/// This is not [normalizeAnswer] and must not become it. That one folds case
+/// on purpose, because capitalisation is not the answer a typed check is
+/// grading. Here the question is whether two printed texts are one text.
+String displayForm(String s) {
+  final spaced = s.trim().replaceAll(RegExp(r'\s+'), ' ');
+  if (spaced.isEmpty) return spaced;
+  final last = spaced.substring(spaced.length - 1);
+  return _terminators.contains(last) ? spaced.substring(0, spaced.length - 1).trimRight() : spaced;
+}
+
+/// Whether [a] and [b] are the same text to a reader.
+///
+/// Two absences are not a match. A card with no form and no example has
+/// nothing in common with itself, and callers that ask anyway get false
+/// rather than a reason to hide something.
+bool sameDisplayedText(String? a, String? b) {
+  if (a == null || b == null) return false;
+  final left = displayForm(a);
+  return left.isNotEmpty && left == displayForm(b);
+}
+
+/// [example] when the card gains something by printing it, otherwise null.
+///
+/// The example comes back exactly as the record spells it, spacing and
+/// terminator included, because the comparison's job is to decide and not
+/// to edit. An absent or blank example is null, which is what the card
+/// already did with it through `Rec.s`, and an example beside a missing
+/// form stays, because then it is the only sentence the record has.
+String? distinctExample(String? form, String? example) {
+  if (example == null || example.trim().isEmpty) return null;
+  return sameDisplayedText(form, example) ? null : example;
+}

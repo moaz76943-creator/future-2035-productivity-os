@@ -5,6 +5,7 @@ import '../../../app/localization/app_format.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
 import '../domain/code_labels.dart';
+import '../domain/common_error_display.dart';
 import '../domain/content_manifest.dart';
 import '../domain/record_access.dart';
 import 'learn_widgets.dart';
@@ -130,7 +131,14 @@ Widget commonErrorCard(BuildContext c, SectionArgs args, Rec r) => DetailCard(
             ),
             if (r.s('explanation_ar') case final e?)
               Directed(e, tag: 'ar', style: c.text.bodyMedium),
-            if (r.s('example_correct') case final e?)
+            // The example only where it is not the correct form again. On
+            // roughly nine cards in twenty the reviewed example sentence
+            // became the form itself, because the phrase it replaced carried
+            // no mistake, and printing both put one sentence on the card
+            // twice with the explanation between its copies. The flashcard
+            // front above still prefers the example: a front has no form
+            // beside it to repeat, and the sentence is the better prompt.
+            if (distinctExample(r.s('correct_form'), r.s('example_correct')) case final e?)
               Padding(
                 padding: const EdgeInsets.only(top: Space.xs),
                 child: Directed(e, tag: args.tag),
