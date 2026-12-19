@@ -1625,5 +1625,8 @@
   "learnDialectOnlyDifferences": "Navedeni so le stavki z jasno razliko, ki jo je vredno osvojiti. Drugi se v obeh pišejo enako ali se razlikujejo le v formulaciji.",
   "learnDialectNoFamily": "Ta jezik v aplikaciji še nima druge različice, zato ga ni s čim primerjati.",
   "learnStoryWords": "Besede iz te epizode",
-  "learnStoryNext": "Naslednja epizoda"
+  "learnStoryNext": "Naslednja epizoda",
+  "learnWhoSaidIt": "Čigava je ta replika?",
+  "learnWhoSaidItHint": "Poslušaj ves pogovor, nato še enkrat eno repliko in izberi, čigava je.",
+  "learnPlayLine": "Predvajaj repliko"
 }

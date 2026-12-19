@@ -1625,5 +1625,8 @@
   "learnDialectOnlyDifferences": "Només s'hi mostren les frases amb una diferència clara que val la pena aprendre. La resta s'escriu igual en totes dues, o només canvia la formulació.",
   "learnDialectNoFamily": "Aquesta llengua encara no té cap altra varietat a l'aplicació, així que no hi ha res amb què comparar-la.",
   "learnStoryWords": "Paraules d'aquest episodi",
-  "learnStoryNext": "Episodi següent"
+  "learnStoryNext": "Episodi següent",
+  "learnWhoSaidIt": "Qui ha dit això?",
+  "learnWhoSaidItHint": "Escolta tot el diàleg, després torna a sentir una frase i tria qui l'ha dita.",
+  "learnPlayLine": "Reprodueix la frase"
 }

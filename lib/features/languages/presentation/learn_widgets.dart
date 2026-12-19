@@ -78,26 +78,57 @@ SupportedLanguage? languageOfContent(String contentCode) {
   return null;
 }
 
-/// Direction of material in [tag], which is not the interface's direction.
-/// A German interface showing Shahmukhi sentences lays the sentences out
-/// right to left and keeps its own buttons where they were.
-TextDirection directionOfTag(String tag) {
+/// The locale of material in [tag], which is not the interface's locale.
+///
+/// A registered tag keeps its own locale, script and region included.
+/// Gloss codes ('ar', 'en') and content spellings ('zh_Hant', 'tg-TJ') are
+/// not always registered full tags, so those are parsed instead of dropped:
+/// failing open used to lay Arabic out backwards, and a Text with no locale
+/// gets the interface's font fallback and line breaking, which is how
+/// Japanese content ends up in a Chinese face.
+Locale localeOfTag(String tag) {
   final known = AppLocales.byTag(tag);
-  if (known != null) return known.isRtl ? TextDirection.rtl : TextDirection.ltr;
-  // Gloss codes ('ar', 'en') and content spellings are not always registered
-  // full tags. Failing open to LTR used to lay Arabic out backwards whenever
-  // a caller passed one; parse the script instead.
+  if (known != null) return known.locale;
   final parts = tag.replaceAll('_', '-').split('-');
   final script = parts.skip(1).where((p) => p.length == 4).firstOrNull;
-  final locale = Locale.fromSubtags(
+  final region = parts.skip(1).where((p) => p.length != 4).firstOrNull;
+  return Locale.fromSubtags(
     languageCode: parts.first.toLowerCase(),
     scriptCode: script == null
         ? null
         : '${script[0].toUpperCase()}${script.substring(1).toLowerCase()}',
+    countryCode: region?.toUpperCase(),
   );
-  return isRtlLocale(locale, AppLocales.rtlDirectionKeys)
-      ? TextDirection.rtl
-      : TextDirection.ltr;
+}
+
+/// Direction of material in [tag], which is not the interface's direction.
+/// A German interface showing Shahmukhi sentences lays the sentences out
+/// right to left and keeps its own buttons where they were.
+TextDirection directionOfTag(String tag) =>
+    isRtlLocale(localeOfTag(tag), AppLocales.rtlDirectionKeys)
+    ? TextDirection.rtl
+    : TextDirection.ltr;
+
+/// Text in its own direction, whatever the interface is doing.
+class Directed extends StatelessWidget {
+  const Directed(this.text, {super.key, required this.tag, this.style});
+
+  final String text;
+  final String tag;
+  final TextStyle? style;
+
+  @override
+  Widget build(BuildContext context) => Directionality(
+    textDirection: directionOfTag(tag),
+    // Direction was only half the tag's job. Without the locale, Flutter
+    // picks fonts and breaks lines for the interface language, so Japanese
+    // material in a Chinese interface could take Chinese glyph shapes.
+    child: Text(
+      text,
+      style: style ?? context.text.bodyLarge,
+      locale: localeOfTag(tag),
+    ),
+  );
 }
 
 /// Says one piece of material out loud in its own language, or says plainly

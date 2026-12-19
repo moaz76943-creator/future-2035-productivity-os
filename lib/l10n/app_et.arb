@@ -1625,5 +1625,8 @@
   "learnDialectOnlyDifferences": "Loetletud on ainult laused, kus on selge ja õppimist väärt erinevus. Ülejäänud kirjutatakse mõlemas ühtemoodi või erinevad ainult sõnastuses.",
   "learnDialectNoFamily": "Sellel keelel pole rakenduses veel teist varianti, nii et pole midagi, millega võrrelda.",
   "learnStoryWords": "Selle osa sõnad",
-  "learnStoryNext": "Järgmine osa"
+  "learnStoryNext": "Järgmine osa",
+  "learnWhoSaidIt": "Kes seda ütles?",
+  "learnWhoSaidItHint": "Kuula kõigepealt kogu dialoogi, siis üht lauset uuesti ja vali, kes selle ütles.",
+  "learnPlayLine": "Esita lause"
 }

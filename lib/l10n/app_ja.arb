@@ -1625,5 +1625,8 @@
   "learnDialectOnlyDifferences": "学ぶ価値のあるはっきりした違いがある文だけを載せています。残りはどちらでも同じ書き方か、言い方だけが違います。",
   "learnDialectNoFamily": "この言語にはまだアプリ内に別の変種がないので、比べる相手がありません。",
   "learnStoryWords": "この話の単語",
-  "learnStoryNext": "次の話"
+  "learnStoryNext": "次の話",
+  "learnWhoSaidIt": "これは誰のせりふですか。",
+  "learnWhoSaidItHint": "まず会話を全部聞いてください。そのあと一つのせりふをもう一度聞いて、誰が言ったか選んでください。",
+  "learnPlayLine": "せりふを再生"
 }

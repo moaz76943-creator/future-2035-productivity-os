@@ -14,6 +14,7 @@ import '../domain/content_srs.dart';
 import '../domain/lesson_check.dart';
 import '../domain/record_access.dart';
 import 'daily_path_catalog.dart';
+import 'dialogue_listening.dart';
 import 'exercise_card.dart';
 import 'explanation_screens.dart';
 import 'learn_widgets.dart';
@@ -218,7 +219,14 @@ class LessonStep extends ConsumerWidget {
       ),
       'listening' =>
         r.s('mode') == 'dialogue_listening'
-            ? DialogueListeningBody(args: args, record: r)
+            ? DialogueListeningBody(
+                args: args,
+                record: r,
+                // A dialogue the builder could not ask about fairly
+                // never calls this, and the player gives it its own
+                // Done button instead of stranding the lesson.
+                onGraded: (ok) => onFinished(ok ? 1 : 0, 1),
+              )
             : DictationBody(args: args, record: r, onGraded: (ok) => onFinished(ok ? 1 : 0, 1)),
       // A task's title is Arabic because the task is, so it keeps its
       // own tag rather than taking the language being learned.

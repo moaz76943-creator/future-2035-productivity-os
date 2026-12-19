@@ -7799,5 +7799,17 @@
   "learnStoryNext": "Next episode",
   "@learnStoryNext": {
     "description": "Button under a story episode's closing hook that opens the next episode. The episode number follows it; the next title deliberately does not, because a title would answer the hook."
+  },
+  "learnWhoSaidIt": "Who said this?",
+  "@learnWhoSaidIt": {
+      "description": "Question after a dialogue and one replayed line. The two buttons are the speakers' names from the content, never letters, and the speaker's gender is not known, so keep the wording free of it where the language allows."
+  },
+  "learnWhoSaidItHint": "Listen to the whole dialogue, then hear one line again and choose who said it.",
+  "@learnWhoSaidItHint": {
+      "description": "Shown before the play button. The transcript stays hidden until the answer, so this line is what tells the learner the order."
+  },
+  "learnPlayLine": "Play the line",
+  "@learnPlayLine": {
+      "description": "Button that speaks the one line the question asks about. The line is not printed before the answer."
   }
 }

@@ -1625,5 +1625,8 @@
   "learnDialectOnlyDifferences": "Janë renditur vetëm fjalitë me një ndryshim të qartë që ia vlen ta mësosh. Të tjerat shkruhen njësoj në të dyja, ose ndryshojnë vetëm në formulim.",
   "learnDialectNoFamily": "Kjo gjuhë nuk ka ende një variant tjetër në aplikacion, prandaj nuk ka me çfarë ta krahasosh.",
   "learnStoryWords": "Fjalë nga kjo pjesë",
-  "learnStoryNext": "Pjesa tjetër"
+  "learnStoryNext": "Pjesa tjetër",
+  "learnWhoSaidIt": "Kush e tha këtë?",
+  "learnWhoSaidItHint": "Dëgjo gjithë dialogun, pastaj dëgjo përsëri një fjali dhe zgjidh kush e tha.",
+  "learnPlayLine": "Luaj fjalinë"
 }

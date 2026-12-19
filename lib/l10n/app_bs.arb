@@ -1625,5 +1625,8 @@
   "learnDialectOnlyDifferences": "Navedene su samo rečenice s jasnom razlikom koju vrijedi naučiti. Ostale se u obje pišu isto ili se razlikuju samo u formulaciji.",
   "learnDialectNoFamily": "Ovaj jezik još nema drugu varijantu u aplikaciji, pa ga nema s čime uporediti.",
   "learnStoryWords": "Riječi iz ove epizode",
-  "learnStoryNext": "Sljedeća epizoda"
+  "learnStoryNext": "Sljedeća epizoda",
+  "learnWhoSaidIt": "Čija je ova replika?",
+  "learnWhoSaidItHint": "Poslušajte cijeli razgovor, zatim ponovo jednu repliku i odaberite čija je.",
+  "learnPlayLine": "Pustite repliku"
 }

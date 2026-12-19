@@ -9,6 +9,7 @@ import '../domain/content_manifest.dart';
 import '../domain/content_srs.dart';
 import '../domain/lesson_check.dart';
 import '../domain/record_access.dart';
+import '../domain/who_said_it.dart';
 import 'daily_path_catalog.dart';
 import 'learn_widgets.dart';
 import 'lesson_step.dart';
@@ -111,7 +112,10 @@ class _LessonPlayerState extends ConsumerState<LessonPlayer> {
     return switch (item.section) {
       'verbs' || 'exercises' => true,
       'common_errors' => record.s('wrong_form') != null && record.s('correct_form') != null,
-      'listening' => record.s('mode') != 'dialogue_listening',
+      // A dialogue grades only where the builder found a fair turn and
+      // the pack still holds it; the rest is listening, marked done.
+      'listening' =>
+        record.s('mode') != 'dialogue_listening' || whoSaidIt(record) != null,
       'graded_texts' || 'stories' || 'goal_tracks' => record.maps('questions').isNotEmpty,
       _ => false,
     };

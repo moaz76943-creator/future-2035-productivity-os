@@ -14,6 +14,7 @@ import '../domain/code_labels.dart';
 import '../domain/content_manifest.dart';
 import '../domain/language_codes.dart';
 import '../domain/record_access.dart';
+import 'dialogue_listening.dart';
 import 'learn_widgets.dart';
 import 'section_common.dart';
 
@@ -235,139 +236,6 @@ class _DictationBodyState extends ConsumerState<DictationBody> {
               ],
             ),
           ),
-      ],
-    );
-  }
-}
-
-/// A whole dialogue, heard before it is read.
-///
-/// A tenth of the listening pack is this mode, and it carries no
-/// `speak_text` at all, so the dictation page would have played silence for
-/// every one of them. Turns play one after another with the engine asked to
-/// wait, the transcript stays hidden until the learner asks for it, and
-/// nothing is scheduled: there is no graded answer here, and the data's
-/// suggested tasks (dictate a turn, order the turns) are not built yet.
-/// Marking it done is progress, not a review.
-class DialogueListeningBody extends ConsumerStatefulWidget {
-  const DialogueListeningBody({
-    super.key,
-    required this.args,
-    required this.record,
-    this.popOnDone = false,
-  });
-
-  final SectionArgs args;
-  final Rec record;
-
-  /// True on its own page. Inside the lesson player the player owns the
-  /// way onwards, so this body shows no button that would pop the lesson.
-  final bool popOnDone;
-
-  @override
-  ConsumerState<DialogueListeningBody> createState() => _DialogueListeningBodyState();
-}
-
-class _DialogueListeningBodyState extends ConsumerState<DialogueListeningBody> {
-  var _shown = false;
-  var _playing = false;
-
-  @override
-  void dispose() {
-    // The loop only checks mounted between turns; without this the current
-    // turn kept speaking after the learner left the page.
-    unawaited(ref.read(ttsServiceProvider).stop());
-    super.dispose();
-  }
-
-  Future<void> _play(double rate) async {
-    if (_playing) return;
-    setState(() => _playing = true);
-    final tts = ref.read(ttsServiceProvider);
-    final tag = codesForTag(widget.args.tag).speech;
-    for (final turn in widget.record.maps('turns')) {
-      if (!mounted) return;
-      final result = await tts.speak(
-        turn.s('speak_text') ?? '',
-        languageTag: tag,
-        rate: rate,
-        awaitDone: true,
-      );
-      if (result != TtsResult.ok && result != TtsResult.empty) break;
-    }
-    if (mounted) setState(() => _playing = false);
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final l10n = context.l10n;
-    final turns = widget.record.maps('turns');
-    final first = turns.firstOrNull?.s('speaker');
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Row(
-          children: [
-            FilledButton.icon(
-              key: const Key('learnDialoguePlay'),
-              onPressed: _playing ? null : () => unawaited(_play(1)),
-              icon: const Icon(Icons.play_arrow_rounded),
-              label: Text(l10n.learnPlayAudio),
-            ),
-            const SizedBox(width: Space.xs),
-            OutlinedButton(
-              onPressed: _playing ? null : () => unawaited(_play(0.75)),
-              child: Text(l10n.learnSlowPlayback),
-            ),
-          ],
-        ),
-        const SizedBox(height: Space.md),
-        if (!_shown)
-          OutlinedButton(
-            key: const Key('learnDialogueShowText'),
-            onPressed: () => setState(() => _shown = true),
-            child: Text(l10n.studyShowText),
-          )
-        else ...[
-          for (final turn in turns)
-            Directionality(
-              // AlignmentDirectional alone follows the interface, so an
-              // Arabic dialogue in a German interface started from the left.
-              textDirection: directionOfTag(widget.args.tag),
-              child: Align(
-              alignment: turn.s('speaker') == first
-                  ? AlignmentDirectional.centerStart
-                  : AlignmentDirectional.centerEnd,
-              child: ConstrainedBox(
-                constraints: const BoxConstraints(maxWidth: 520),
-                child: DetailCard(
-                  child: Row(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Expanded(child: Directed(turn.s('speak_text') ?? '', tag: widget.args.tag)),
-                      SpeakButton(text: turn.s('speak_text') ?? '', tag: widget.args.tag),
-                    ],
-                  ),
-                ),
-              ),
-            ),
-            ),
-          if (widget.popOnDone) ...[
-            const SizedBox(height: Space.md),
-            FilledButton(
-              onPressed: () {
-                recordProgress(
-                  ref,
-                  widget.args,
-                  ContentSection.listening,
-                  widget.record.s('item_id') ?? '',
-                );
-                Navigator.of(context).pop();
-              },
-              child: Text(l10n.actionDone),
-            ),
-          ],
-        ],
       ],
     );
   }

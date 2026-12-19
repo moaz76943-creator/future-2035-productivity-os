@@ -1625,5 +1625,8 @@
   "learnDialectOnlyDifferences": "Norādīti tikai teikumi ar skaidru atšķirību, ko ir vērts iemācīties. Pārējie abos rakstāmi vienādi vai atšķiras tikai formulējumā.",
   "learnDialectNoFamily": "Šai valodai lietotnē vēl nav cita varianta, tāpēc nav ar ko salīdzināt.",
   "learnStoryWords": "Šīs sērijas vārdi",
-  "learnStoryNext": "Nākamā sērija"
+  "learnStoryNext": "Nākamā sērija",
+  "learnWhoSaidIt": "Kurš to teica?",
+  "learnWhoSaidItHint": "Vispirms paklausies visu sarunu, tad vēlreiz vienu teikumu un izvēlies, kurš to teica.",
+  "learnPlayLine": "Atskaņot teikumu"
 }

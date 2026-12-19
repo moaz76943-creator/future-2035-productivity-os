@@ -17,6 +17,10 @@ import '../domain/record_access.dart';
 import 'add_to_study.dart';
 import 'learn_widgets.dart';
 
+// Directed lives with localeOfTag in learn_widgets.dart now; this file was
+// at the 400-line limit before the locale arrived. Callers keep their import.
+export 'learn_widgets.dart' show Directed;
+
 /// The pair every section screen opens with, so no screen re-derives a code
 /// and drifts from the table in language_codes.dart.
 class SectionArgs {
@@ -212,21 +216,6 @@ class DetailPage extends StatelessWidget {
         child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: children),
       ),
     ],
-  );
-}
-
-/// Text in its own direction, whatever the interface is doing.
-class Directed extends StatelessWidget {
-  const Directed(this.text, {super.key, required this.tag, this.style});
-
-  final String text;
-  final String tag;
-  final TextStyle? style;
-
-  @override
-  Widget build(BuildContext context) => Directionality(
-    textDirection: directionOfTag(tag),
-    child: Text(text, style: style ?? context.text.bodyLarge),
   );
 }
 

@@ -108,8 +108,9 @@ List<Widget> dialogueBody(BuildContext context, SectionArgs args, Rec record) {
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
                     if (roles[turn.s('speaker')] case final role?)
-                      Text(
+                      Directed(
                         role,
+                        tag: args.tag,
                         style: context.text.labelMedium?.copyWith(color: context.lux.ink3),
                       ),
                     Row(

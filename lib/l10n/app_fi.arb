@@ -1625,5 +1625,8 @@
   "learnDialectOnlyDifferences": "Listalla ovat vain lauseet, joissa on selvä ja oppimisen arvoinen ero. Loput kirjoitetaan molemmissa samoin tai eroavat vain muotoilussa.",
   "learnDialectNoFamily": "Tällä kielellä ei ole sovelluksessa vielä toista muotoa, joten ei ole mitään, mihin verrata.",
   "learnStoryWords": "Tämän jakson sanat",
-  "learnStoryNext": "Seuraava jakso"
+  "learnStoryNext": "Seuraava jakso",
+  "learnWhoSaidIt": "Kuka sanoi tämän?",
+  "learnWhoSaidItHint": "Kuuntele ensin koko keskustelu, kuuntele sitten yksi vuorosana uudelleen ja valitse, kuka sen sanoi.",
+  "learnPlayLine": "Toista vuorosana"
 }

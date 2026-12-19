@@ -1625,5 +1625,8 @@
   "learnDialectOnlyDifferences": "Chỉ những câu có khác biệt rõ ràng đáng học mới được liệt kê. Phần còn lại được viết giống nhau trong cả hai, hoặc chỉ khác ở cách diễn đạt.",
   "learnDialectNoFamily": "Ngôn ngữ này chưa có biến thể nào khác trong ứng dụng, nên không có gì để so sánh.",
   "learnStoryWords": "Từ vựng trong tập này",
-  "learnStoryNext": "Tập tiếp theo"
+  "learnStoryNext": "Tập tiếp theo",
+  "learnWhoSaidIt": "Ai đã nói câu này?",
+  "learnWhoSaidItHint": "Hãy nghe toàn bộ cuộc hội thoại trước, rồi nghe lại một câu và chọn ai đã nói câu đó.",
+  "learnPlayLine": "Phát câu này"
 }
