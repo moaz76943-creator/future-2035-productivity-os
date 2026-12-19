@@ -31,6 +31,7 @@
          to alarm-clock and calendar apps. If exact focus alerts on Android 13+
          become a requirement, drop maxSdkVersion and let the user grant
          "Alarms & reminders" in system settings (requestExactAlarms()). -->
+    <uses-permission
         android:name="android.permission.SCHEDULE_EXACT_ALARM"
         android:maxSdkVersion="32" />
     <application
@@ -154,7 +155,7 @@
         <intent>
             <action android:name="android.intent.action.TTS_SERVICE" />
         </intent>
-<intent>
+        <intent>
             <action android:name="android.intent.action.MAIN" />
             <category android:name="android.intent.category.LAUNCHER" />
         </intent>
