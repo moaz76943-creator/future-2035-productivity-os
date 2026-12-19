@@ -128,4 +128,42 @@ void main() {
     expect(distinctExample('warten auf', example), example);
     expect(displayForm('Ich warte auf den Bus.'), 'Ich warte auf den Bus');
   });
+
+  group('intendedMeaningNoteTag reads the note, not a constant', () {
+    String tag(String note, String target, {bool arabicScript = false, String? declared}) =>
+        intendedMeaningNoteTag(
+          note,
+          targetTag: target,
+          targetWritesArabicScript: arabicScript,
+          declaredTag: declared,
+        );
+
+    test('an Arabic gloss on a language that does not write Arabic', () {
+      expect(tag('(المقصود: نحيف)', 'af'), 'ar');
+      expect(tag('(في رسالة رسمية)', 'de'), 'ar');
+    });
+
+    test('the 598 notes that are not Arabic keep their own direction', () {
+      // The real shapes from the 2026-12-19 measurement: a hardcoded 'ar'
+      // laid both of these out right to left.
+      expect(tag('(= real)', 'ca'), 'ca');
+      expect(tag('(meaning: tall)', 'en'), 'en');
+      expect(tag('(A un señor mayor desconocido)', 'es'), 'es');
+    });
+
+    test('Arabic script in Persian, Urdu or Shahmukhi is the target itself', () {
+      expect(tag('(در نامه رسمی)', 'fa', arabicScript: true), 'fa');
+      expect(tag('(رسمی خط میں)', 'ur', arabicScript: true), 'ur');
+      expect(tag('(رسمي خط وچ)', 'pa-Arab-PK', arabicScript: true), 'pa-Arab-PK');
+    });
+
+    test('a Latin gloss on an Arabic-script target runs left to right', () {
+      expect(tag('(meaning: tall)', 'ur', arabicScript: true), 'en');
+    });
+
+    test('a declared language wins over the script', () {
+      expect(tag('(meaning: tall)', 'de', declared: 'en'), 'en');
+      expect(tag('(المقصود: نحيف)', 'af', declared: '  '), 'ar');
+    });
+  });
 }

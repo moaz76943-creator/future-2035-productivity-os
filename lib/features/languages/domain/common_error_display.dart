@@ -95,3 +95,36 @@ String? distinctExample(String? form, String? example) {
   if (example == null || example.trim().isEmpty) return null;
   return sameDisplayedText(form, example) ? null : example;
 }
+
+/// The language tag an intended-meaning note should be laid out in.
+///
+/// The exercise generator splits a trailing parenthetical off
+/// `example_wrong` into `intended_meaning_note`, and most of those notes
+/// really are Arabic: `(المقصود: نحيف)`. Most is not all. Measured over the
+/// 81 content files on 2026-12-19, 598 of 3,560 trailing notes are not
+/// Arabic at all — `(= real)`, `(meaning: tall)`, stage directions in the
+/// target language — and the exercise card rendered every one of them with
+/// a hardcoded `ar` tag, which laid Latin text out right to left.
+///
+/// The record declares no language for the note today, so the note's own
+/// script decides. Arabic letters in a language that does not write them
+/// can only be the Arabic gloss, so they get `ar`. Arabic letters in
+/// Persian, Urdu or Shahmukhi belong to the target itself and keep its
+/// tag, because calling Urdu Arabic is the same mistake in the other
+/// direction. A note with no Arabic letters keeps the target tag, unless
+/// the target writes Arabic script, where a Latin gloss needs a
+/// left-to-right tag rather than inheriting the target's direction. A
+/// declared tag, if the generator ever ships one, wins over all of this.
+String intendedMeaningNoteTag(
+  String note, {
+  required String targetTag,
+  required bool targetWritesArabicScript,
+  String? declaredTag,
+}) {
+  final declared = declaredTag?.trim();
+  if (declared != null && declared.isNotEmpty) return declared;
+  if (RegExp(r'\p{Script=Arabic}', unicode: true).hasMatch(note)) {
+    return targetWritesArabicScript ? targetTag : 'ar';
+  }
+  return targetWritesArabicScript ? 'en' : targetTag;
+}

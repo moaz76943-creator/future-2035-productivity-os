@@ -2,9 +2,11 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../../app/localization/app_format.dart';
+import '../../../app/localization/app_locales.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../l10n/gen/app_localizations.dart';
+import '../domain/common_error_display.dart';
 import '../domain/content_manifest.dart';
 import '../domain/exercise_grading.dart';
 import '../domain/record_access.dart';
@@ -207,7 +209,19 @@ class _ExerciseCardState extends ConsumerState<ExerciseCard> {
           style: context.text.bodyMedium,
         ),
       if (prompt.s('intended_meaning_note') case final n?)
-        Directed(n, tag: 'ar', style: context.text.bodyMedium),
+        // 598 of 3,560 notes are not Arabic (measured 2026-12-19), so a
+        // hardcoded 'ar' laid Latin glosses out right to left. The note's
+        // own script decides, and a declared language would win.
+        Directed(
+          n,
+          tag: intendedMeaningNoteTag(
+            n,
+            targetTag: args.tag,
+            targetWritesArabicScript: AppLocales.byTag(args.tag)?.script == 'Arab',
+            declaredTag: prompt.s('intended_meaning_note_lang'),
+          ),
+          style: context.text.bodyMedium,
+        ),
       // The column name cannot live inside the pronoun's condition: a
       // cell whose pronoun is absent on purpose (a Korean polite
       // addressee) would lose "formal past" with it and leave an item
