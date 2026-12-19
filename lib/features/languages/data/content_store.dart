@@ -8,6 +8,7 @@ import 'package:flutter/foundation.dart' show compute;
 import 'package:http/http.dart' as http;
 import 'package:path_provider/path_provider.dart';
 
+import '../../../core/text/pronunciation_guard.dart';
 import '../domain/content_manifest.dart';
 
 enum ContentFailure { network, checksum, needsNewerApp, missing }
@@ -383,7 +384,10 @@ Future<List<Map<String, dynamic>>> _unpackJsonl(Uint8List bytes) async {
   for (final line in const LineSplitter().convert(utf8.decode(raw))) {
     if (line.trim().isEmpty) continue;
     final j = jsonDecode(line);
-    if (j is Map<String, dynamic>) out.add(j);
+    // The gz stays exactly as the manifest checksummed it, so the strip
+    // happens here: no record reaches a screen, a card or progress with a
+    // written-pronunciation field, even if a builder ever ships one.
+    if (j is Map<String, dynamic>) out.add(recordWithoutPronunciation(j));
   }
   return out;
 }

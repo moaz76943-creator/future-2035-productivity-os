@@ -123,6 +123,34 @@ void main() {
     expect((await s.storageByLanguage()).keys, ['en_GB']);
   });
 
+  test('a section that shipped written pronunciation reads back without it', () async {
+    // A builder mistake, checksummed and all: the manifest honestly
+    // describes a dirty file. The store must not rewrite the gz, because
+    // its size is how completeness is judged, so the reader strips every
+    // record instead and no screen or card ever sees the fields.
+    section = gzip.encode(
+      utf8.encode(
+        '{"sentence_id":"S0001","text":"Ich wohne hier.","pron":"/x/",'
+        '"cells":[{"pronoun":"ich","form":"wohne","IPA":"x",'
+        '"nested":{"Transliteration":"x","reading":"bleibt"}}]}\n'
+        '{"sentence_id":"S0002","text":"pronoun","phonetics":{"a":"x"}}\n',
+      ),
+    );
+    (manifest['languages'] as Map)['de'] = {'sentences': await fileEntry(section, 2)};
+    final s = store();
+    final entry = (await s.manifest()).of('de')[ContentSection.sentences]!;
+    await s.download('de', entry);
+    expect(await s.isComplete('de', entry), isTrue); // the gz was not rewritten
+    final rows = await s.read('de', 'sentences');
+    expect(rows, hasLength(2));
+    expect(rows[0].containsKey('pron'), isFalse);
+    final cell = (rows[0]['cells'] as List).single as Map;
+    expect(cell['pronoun'], 'ich'); // a teaching field, not pronunciation
+    expect(cell.containsKey('IPA'), isFalse);
+    expect((cell['nested'] as Map), {'reading': 'bleibt'});
+    expect(rows[1], {'sentence_id': 'S0002', 'text': 'pronoun'});
+  });
+
   test('content that needs a newer app says so', () async {
     manifest['min_app_version'] = 99;
     await expectLater(
