@@ -20,6 +20,7 @@ library;
 
 import 'code_labels.dart';
 import 'record_access.dart';
+import 'verb_cell_display.dart';
 
 /// One prompt, its answer, and the tags their directions belong to.
 class LessonPair {
@@ -294,23 +295,57 @@ LessonChoice? lessonChoice(LessonPair pair, List<LessonPair> pool, {int options 
   String facet, {
   required String backCode,
 }) {
-  final cells = [
+  final all = [
     for (final c in table.maps('cells'))
       if (c.s('form') != null && c.s('column') != null && c.s('person') != null) c,
   ];
-  if (cells.isEmpty) return null;
-  Rec? cell;
-  for (final c in cells) {
-    if ('${c.s('column')}|${c.s('person')}' == facet) cell = c;
+  if (all.isEmpty) return null;
+  // Only a cell whose phrase proves its pronoun belongs to its form can
+  // carry a pronoun in the prompt (verb_cell_display.dart). A Tamil
+  // inanimate form under "I", a Latvian dative owner or a Korean
+  // addressee with no pronoun at all would make the prompt itself the
+  // mistake, and their forms stay out of that question's options too.
+  final askable = [
+    for (final c in all)
+      if (verbCellDisplay(c).askable) c,
+  ];
+  Rec? scheduled;
+  for (final c in all) {
+    if ('${c.s('column')}|${c.s('person')}' == facet) scheduled = c;
   }
-  cell ??= cells.first;
+  final cell = scheduled ?? askable.firstOrNull ?? all.first;
+  var pool = askable;
+  var pronoun = cell.s('pronoun');
+  if (!askable.contains(cell)) {
+    // The person cannot be named, but the column often can. Filipino
+    // object-voice verbs replace every pronoun with a clitic while the
+    // form varies only by aspect, so "which form is the completed one?"
+    // is a real question where "ako, which form?" was not. A column
+    // whose filled forms differ gets no such rescue, and a scheduled
+    // cell there gets the table alone rather than a silent swap to
+    // another person recorded as evidence about this one.
+    final uniform = <String, Rec>{};
+    for (final c in all) {
+      final seen = uniform[c.s('column')!];
+      if (seen == null) {
+        uniform[c.s('column')!] = c;
+      } else if (seen.isNotEmpty &&
+          normalizeAnswer(seen.s('form')!) != normalizeAnswer(c.s('form')!)) {
+        uniform[c.s('column')!] = const {};
+      }
+    }
+    uniform.removeWhere((_, c) => c.isEmpty);
+    if (!uniform.containsKey(cell.s('column'))) return null;
+    pool = uniform.values.toList();
+    pronoun = null;
+  }
   final answer = cell.s('form')!;
   final seen = {normalizeAnswer(answer)};
   final wrong = <String>[];
   // Same column first: the other persons of this tense are the confusion
   // worth testing, while a future form gives itself away.
   for (final sameColumn in [true, false]) {
-    for (final c in cells) {
+    for (final c in pool) {
       if (wrong.length >= 3) break;
       if ((c.s('column') == cell.s('column')) != sameColumn) continue;
       final form = c.s('form')!;
@@ -336,7 +371,7 @@ LessonChoice? lessonChoice(LessonPair pair, List<LessonPair> pool, {int options 
     prompt: [
       ?table.s('base_form'),
       ?label,
-      ?cell.s('pronoun'),
+      ?pronoun,
     ].join(' · '),
     answer: answer,
     options: shown,

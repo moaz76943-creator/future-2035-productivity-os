@@ -11,6 +11,7 @@ import '../application/learn_providers.dart';
 import '../domain/content_manifest.dart';
 import '../domain/content_records.dart';
 import '../domain/record_access.dart';
+import '../domain/verb_cell_display.dart';
 import 'learn_widgets.dart';
 import 'section_common.dart';
 
@@ -199,6 +200,14 @@ class VerbTableView extends ConsumerWidget {
     final label = args.backCode == 'ar'
         ? column.s('label_ar') ?? column.s('label_en') ?? ''
         : column.s('label_en') ?? column.s('label_ar') ?? '';
+    final shown = [for (final c in cells) (c, verbCellDisplay(c))];
+    // An imperative column repeats one absence reason under every person
+    // it does not command. Said once at the foot of the column it teaches
+    // the rule; said seven times it is wallpaper.
+    final absences = <String>{
+      for (final (_, d) in shown)
+        if (d.text.isEmpty && d.reason != null) d.reason!,
+    };
     return Container(
       width: 190,
       margin: const EdgeInsetsDirectional.only(end: Space.sm),
@@ -208,35 +217,46 @@ class VerbTableView extends ConsumerWidget {
           children: [
             Text(label, style: context.text.titleSmall),
             const SizedBox(height: Space.xs),
-            for (final c in cells)
-              Padding(
-                padding: const EdgeInsets.only(bottom: Space.xs),
-                child: Row(
-                  children: [
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.stretch,
-                        children: [
-                          if (c.s('pronoun') case final p?)
-                            Text(
-                              p,
-                              style: context.text.labelMedium?.copyWith(
-                                color: context.lux.ink3,
-                              ),
-                            ),
-                          Text(c.s('form') ?? '', style: context.text.bodyLarge),
-                        ],
-                      ),
-                    ),
-                    // The full phrase is what gets spoken: a bare form out
-                    // of context is often not a word anyone says.
-                    if ((c.s('full_phrase') ?? c.s('form')) case final f?)
-                      SpeakButton(text: f, tag: args.tag),
-                  ],
-                ),
+            for (final (c, d) in shown) _cell(context, c, d),
+            for (final r in absences)
+              Directed(
+                r,
+                tag: 'ar',
+                style: context.text.labelMedium?.copyWith(color: context.lux.ink3),
               ),
           ],
         ),
+      ),
+    );
+  }
+
+  Widget _cell(BuildContext context, Rec c, VerbCellDisplay display) {
+    // The cell decides what may be shown (verb_cell_display.dart): a
+    // pronoun heading only where the phrase proves it belongs to the
+    // form, the whole phrase alone where it does not, and the data's own
+    // reason where a pronoun is absent on purpose. What the learner
+    // reads and what the speaker says cannot drift apart again.
+    final muted = context.text.labelMedium?.copyWith(color: context.lux.ink3);
+    return Padding(
+      padding: const EdgeInsets.only(bottom: Space.xs),
+      child: Row(
+        children: [
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                if (display.pronoun case final p?) Text(p, style: muted),
+                if (display.text.isNotEmpty) Text(display.text, style: context.text.bodyLarge),
+                if (display.text.isNotEmpty && display.reason != null)
+                  Directed(display.reason!, tag: 'ar', style: muted),
+              ],
+            ),
+          ),
+          // The full phrase is what gets spoken: a bare form out of
+          // context is often not a word anyone says.
+          if ((c.s('full_phrase') ?? c.s('form')) case final f?)
+            SpeakButton(text: f, tag: args.tag),
+        ],
       ),
     );
   }
