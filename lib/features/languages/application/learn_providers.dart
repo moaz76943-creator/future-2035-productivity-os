@@ -5,6 +5,7 @@ import '../../../core/providers/core_providers.dart';
 import '../data/content_srs_repository.dart';
 import '../data/content_store.dart';
 import '../data/learning_repository.dart';
+import '../data/leech_treatment_repository.dart';
 import '../../../core/speech/tts_service.dart';
 import '../domain/content_manifest.dart';
 import '../domain/content_records.dart';
@@ -190,6 +191,17 @@ final presentRecordsProvider = FutureProvider.autoDispose
 
 final contentSrsRepositoryProvider = Provider<ContentSrsRepository>(
   (ref) => ContentSrsRepository(ref.watch(databaseProvider), ref.watch(clockProvider)),
+);
+
+/// Treatment for items that keep not sticking. It schedules nothing itself:
+/// the record's own body recorded the graded answer, and this writes the
+/// acknowledgement and the log row beside it.
+final leechTreatmentRepositoryProvider = Provider<LeechTreatmentRepository>(
+  (ref) => LeechTreatmentRepository(
+    ref.watch(databaseProvider),
+    ref.watch(clockProvider),
+    ref.watch(contentSrsRepositoryProvider),
+  ),
 );
 
 /// Everything scheduled in one language, live, so answering an exercise

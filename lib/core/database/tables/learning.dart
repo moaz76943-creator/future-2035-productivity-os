@@ -98,6 +98,18 @@ class ContentReviewStates extends Table {
   /// lapses earns an offer, not a silent deletion from the queue.
   BoolColumn get suspended => boolean().withDefault(const Constant(false))();
 
+  /// Lapses the learner has already answered for (schema v14), beside the
+  /// FSRS columns rather than among them.
+  ///
+  /// A leech was derived from [lapses] alone, so "put it back on the path"
+  /// had nothing to write except a smaller lapse count, and erasing somebody's
+  /// history to make a button work is not a trade worth making. Successful
+  /// treatment and an explicit return copy [lapses] here; the item is set
+  /// aside again only after three new ones. Old rows get 0, which is what the
+  /// derived rule already meant, so no learner's queue changes because this
+  /// column arrived.
+  IntColumn get leechAcknowledgedLapses => integer().withDefault(const Constant(0))();
+
   @override
   Set<Column> get primaryKey => {language, section, itemId, facet};
 }
@@ -132,6 +144,56 @@ class ContentReviewLogs extends Table {
   /// How long the item took, when a screen measures it. Null today, and the
   /// column exists because the daily path's per-section costs are planning
   /// estimates until medians from this column replace them.
+  IntColumn get elapsedMs => integer().nullable()();
+
+  @override
+  Set<Column> get primaryKey => {id};
+}
+
+/// One item in one treatment session, and what became of it (schema v14).
+///
+/// The eight lapses that make an item a leech, and the three new ones that
+/// bring it back after treatment, were both tuned on a model whose learner
+/// fails a fixed share of every review. Nobody should keep numbers like that
+/// once real sessions exist, and nobody can replace them without a record of
+/// what was treated, how long it took and whether it worked. That is all this
+/// table is for; it schedules nothing and no screen reads it to decide
+/// anything about today.
+///
+/// A row is written when the item is opened and finished when it is answered,
+/// so a session the learner walked away from is visible as exactly that
+/// rather than as a session that never happened. `finished_at` null means
+/// started and not finished, which is a fact worth having about a surface
+/// that asks people to face the words they keep losing.
+@DataClassName('ContentTreatmentLogRow')
+class ContentTreatmentLogs extends Table {
+  TextColumn get id => text()();
+
+  /// The sitting this item belonged to, so five items treated together are
+  /// not read later as five separate decisions to come here.
+  TextColumn get sessionId => text()();
+  TextColumn get language => text()();
+  TextColumn get section => text()();
+  TextColumn get itemId => text()();
+  TextColumn get facet => text().withDefault(const Constant(''))();
+
+  /// started | succeeded | failed | no_check | skipped | returned | known |
+  /// suspended. Text, like every other state in this database.
+  TextColumn get result => text().withDefault(const Constant('started'))();
+
+  /// Lapses when the item was opened, and what was acknowledged afterwards.
+  /// Both, because the question the log has to answer one day is whether
+  /// eight was the right line, and a log that kept only the outcome could
+  /// not say what the items above and below it looked like.
+  IntColumn get lapsesBefore => integer().withDefault(const Constant(0))();
+  IntColumn get acknowledgedAfter => integer().withDefault(const Constant(0))();
+  DateTimeColumn get startedAt => dateTime()();
+  DateTimeColumn get finishedAt => dateTime().nullable()();
+
+  /// How long the item took, when the screen measured it. The daily path's
+  /// per-section costs are planning estimates until medians like this one
+  /// replace them, and a graded text's ninety seconds is the least measured
+  /// number in that table.
   IntColumn get elapsedMs => integer().nullable()();
 
   @override

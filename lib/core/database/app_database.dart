@@ -50,6 +50,7 @@ class DatabaseNewerThanAppException implements Exception {
     LearningProgress,
     ContentReviewStates,
     ContentReviewLogs,
+    ContentTreatmentLogs,
   ],
 )
 class AppDatabase extends _$AppDatabase {
@@ -61,7 +62,7 @@ class AppDatabase extends _$AppDatabase {
   int get schemaVersion => currentSchemaVersion;
 
   /// Also read by the app start (upgrade snapshot) and by tool/check_data_safety.py.
-  static const int currentSchemaVersion = 13;
+  static const int currentSchemaVersion = 14;
 
   /// Tables introduced after schema v1, by version. Older backups lack them and
   /// restore them empty instead of being rejected.
@@ -73,6 +74,7 @@ class AppDatabase extends _$AppDatabase {
     'learning_progress': 13,
     'content_review_states': 13,
     'content_review_logs': 13,
+    'content_treatment_logs': 14,
   };
 
   @override
@@ -197,6 +199,20 @@ class AppDatabase extends _$AppDatabase {
           'ON content_review_logs (language, reviewed_at)',
         );
       }
+      if (from < 14) {
+        // v14: an item the learner has treated can go back on the path, and
+        // the treatment itself leaves a record. Additive only. Every state a
+        // person already has gets 0 acknowledged lapses, which is exactly
+        // what the old rule derived from the lapse count alone, so nobody's
+        // queue changes because this column arrived and no FSRS column is
+        // touched at all. The log is a new table; nothing existing moves.
+        await _addColumn(m, contentReviewStates, contentReviewStates.leechAcknowledgedLapses);
+        await _createTable(m, contentTreatmentLogs);
+        await customStatement(
+          'CREATE INDEX IF NOT EXISTS idx_content_treatment_at '
+          'ON content_treatment_logs (language, started_at)',
+        );
+      }
     },
     beforeOpen: (details) async {
       await customStatement('PRAGMA foreign_keys = ON');
@@ -246,6 +262,7 @@ class AppDatabase extends _$AppDatabase {
       'CREATE INDEX IF NOT EXISTS idx_learning_section ON learning_progress (language, section, state)',
       'CREATE INDEX IF NOT EXISTS idx_content_srs_due ON content_review_states (language, due_at)',
       'CREATE INDEX IF NOT EXISTS idx_content_reviews_at ON content_review_logs (language, reviewed_at)',
+      'CREATE INDEX IF NOT EXISTS idx_content_treatment_at ON content_treatment_logs (language, started_at)',
     ];
     for (final s in statements) {
       await customStatement(s);

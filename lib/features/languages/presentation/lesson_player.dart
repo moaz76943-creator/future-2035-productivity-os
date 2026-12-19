@@ -42,6 +42,10 @@ class LessonPlayer extends ConsumerStatefulWidget {
     required this.catalog,
     required this.items,
     this.initialIndex = 0,
+    this.title,
+    this.onItemShown,
+    this.onItemFinished,
+    this.onItemSkipped,
   });
 
   final SectionArgs args;
@@ -51,6 +55,19 @@ class LessonPlayer extends ConsumerStatefulWidget {
   /// Where a tapped row starts. The rest of the day follows it in order,
   /// and what came before stays in the plan for when the learner wants it.
   final int initialIndex;
+
+  /// Today's plan by default. A treatment session is not today's plan and
+  /// should not say it is.
+  final String? title;
+
+  /// For a session that has to account for each item beside the review the
+  /// record's own body already recorded — treatment logs when an item was
+  /// opened and acknowledges it when the answer succeeded. Both are null for
+  /// the daily path, which needs neither, and neither may schedule anything:
+  /// one graded answer is one review, whoever is listening.
+  final void Function(ContentRef item)? onItemShown;
+  final void Function(ContentRef item, int correct, int total)? onItemFinished;
+  final void Function(ContentRef item)? onItemSkipped;
 
   @override
   ConsumerState<LessonPlayer> createState() => _LessonPlayerState();
@@ -68,6 +85,12 @@ class _LessonPlayerState extends ConsumerState<LessonPlayer> {
   final _pools = <String, List<LessonPair>>{};
 
   bool get _finished => _index >= widget.items.length;
+
+  @override
+  void initState() {
+    super.initState();
+    if (!_finished) widget.onItemShown?.call(widget.items[_index].item);
+  }
 
   List<LessonPair> _pool(String section) => _pools.putIfAbsent(section, () {
     final args = widget.args;
@@ -123,6 +146,7 @@ class _LessonPlayerState extends ConsumerState<LessonPlayer> {
 
   void _onFinished(int correct, int total) {
     if (_answered) return;
+    widget.onItemFinished?.call(widget.items[_index].item, correct, total);
     setState(() {
       _answered = true;
       _done++;
@@ -131,16 +155,19 @@ class _LessonPlayerState extends ConsumerState<LessonPlayer> {
     });
   }
 
-  void _next() => setState(() {
-    _index++;
-    _answered = false;
-  });
+  void _next() {
+    setState(() {
+      _index++;
+      _answered = false;
+    });
+    if (!_finished) widget.onItemShown?.call(widget.items[_index].item);
+  }
 
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     return ModuleScaffold(
-      title: l10n.learnPathToday,
+      title: widget.title ?? l10n.learnPathToday,
       hue: ModuleHue.flashcards,
       slivers: [
         SliverToBoxAdapter(child: _finished ? _summary(context) : _step(context)),
@@ -208,10 +235,15 @@ class _LessonPlayerState extends ConsumerState<LessonPlayer> {
             if (!_answered)
               TextButton(
                 key: const Key('learnLessonSkip'),
-                // Skipping records nothing at all. A skipped review stays
+                // Skipping records no review at all. A skipped review stays
                 // due and skipped new material stays new, which is the
-                // honest result of not having done it.
-                onPressed: _next,
+                // honest result of not having done it. A session log may
+                // still note that the item was passed over, because that is
+                // not the same fact as walking away mid-session.
+                onPressed: () {
+                  widget.onItemSkipped?.call(item);
+                  _next();
+                },
                 child: Text(l10n.actionSkip),
               ),
             const Spacer(),

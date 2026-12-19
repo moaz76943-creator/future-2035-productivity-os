@@ -116,18 +116,62 @@ class ContentRef {
 /// flashcard: user decks stay the user's, and a content update must not be
 /// able to cascade into them (see SPEC.md §4).
 class ContentState {
-  const ContentState(this.ref, [this.card = const SrsCard(), this.suspended = false]);
+  const ContentState(
+    this.ref, [
+    this.card = const SrsCard(),
+    this.suspended = false,
+    this.leechAcknowledgedLapses = 0,
+  ]);
 
   final ContentRef ref;
   final SrsCard card;
   final bool suspended;
 
+  /// Lapses the learner has already faced and answered for, beside the
+  /// state rather than inside the FSRS card.
+  ///
+  /// A leech used to be derived from the lapse count alone, and setting one
+  /// aside was a planner policy rather than a suspension flag, so a "put it
+  /// back on the path" button would have had nothing honest to write: it
+  /// could only have erased lapses, which is the learner's history, or
+  /// toggled a flag the planner does not read. Treatment that succeeds, and
+  /// an explicit return, write the current lapse count here instead. The
+  /// item then goes back under watch and is set aside again only if it lapses
+  /// [leechRelapseLapses] more times, so old failures cannot re-condemn it
+  /// on their own. Nothing here touches stability, difficulty or the due
+  /// date, and rows written before schema v14 read as 0, which is exactly
+  /// what the old derived rule meant.
+  final int leechAcknowledgedLapses;
+
   static const leechLapses = 8;
+
+  /// New lapses after an acknowledgement before the item is set aside again.
+  /// Three rather than one, because one bad morning is not a pattern, and
+  /// rather than eight, because an item that needed treatment once should
+  /// not have to fail eight more times before anyone offers it again. The
+  /// eight itself was tuned on a model, so both numbers wait for real
+  /// sessions; the treatment log exists to give them something to be tuned
+  /// against.
+  static const leechRelapseLapses = 3;
   static const masteredStabilityDays = 21.0;
   static const masteredRepetitions = 3;
 
   bool get isNew => card.state == CardState.newCard;
-  bool get isLeech => card.lapses >= leechLapses;
+
+  /// Acknowledged lapses, with a damaged row read as no acknowledgement at
+  /// all rather than as a licence. A negative value would otherwise make
+  /// the gap larger than the lapse count itself.
+  int get acknowledgedLapses => leechAcknowledgedLapses < 0 ? 0 : leechAcknowledgedLapses;
+
+  /// Eight lapses at least, and at least three of them since the learner
+  /// last answered for this item. With no acknowledgement that is the old
+  /// rule unchanged, because eight is already more than three.
+  bool get isLeech =>
+      card.lapses >= leechLapses && card.lapses - acknowledgedLapses >= leechRelapseLapses;
+
+  /// The same state with its lapses acknowledged. The card is passed
+  /// through untouched on purpose.
+  ContentState acknowledged() => ContentState(ref, card, suspended, card.lapses);
 
   /// A reporting convention for progress bars, not an FSRS fact.
   bool get isMastered =>
@@ -198,7 +242,15 @@ abstract final class ContentSrs {
     SrsScheduler scheduler = const SrsScheduler(),
   }) {
     if (rating == null) return state;
-    return ContentState(state.ref, scheduler.review(state.card, rating, now), state.suspended);
+    // A review does not acknowledge anything. Dropping the field here would
+    // quietly un-return every item the learner had treated, at its first
+    // ordinary review afterwards.
+    return ContentState(
+      state.ref,
+      scheduler.review(state.card, rating, now),
+      state.suspended,
+      state.leechAcknowledgedLapses,
+    );
   }
 
   /// Everything due now, most-forgotten first, sections interleaved.

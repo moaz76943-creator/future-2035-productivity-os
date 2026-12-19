@@ -48,6 +48,7 @@ class ContentSrsRepository {
       lastReviewAt: r.lastReviewAt?.toLocal(),
     ),
     r.suspended,
+    r.leechAcknowledgedLapses,
   );
 
   /// Every scheduled item of one language, live.
@@ -108,8 +109,11 @@ class ContentSrsRepository {
               dueAt: Value(after.card.dueAt?.toUtc()),
               lastReviewAt: Value(after.card.lastReviewAt?.toUtc()),
               // Reviewing something the learner had put aside does not
-              // quietly un-put it aside.
+              // quietly un-put it aside, and it acknowledges nothing either:
+              // writing the default here would un-return every treated item
+              // at its first ordinary review.
               suspended: Value(before.suspended),
+              leechAcknowledgedLapses: Value(before.leechAcknowledgedLapses),
             ),
           );
       await _db
