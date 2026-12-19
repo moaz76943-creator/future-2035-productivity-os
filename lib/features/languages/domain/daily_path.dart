@@ -140,6 +140,7 @@ abstract final class DailyPath {
     // discovered in a learner's queue months later.
     policies.checked(leechPolicy: leechPolicy);
     final loadOn = policies.reviewLoadOn;
+    final selectionOn = policies.selectionOn;
     final budget = p.minutes * 60;
     final aside = leechSurfaceOn(leechPolicy);
     final due = ContentSrs.dueQueue(states, now, daysAway: daysAway, includeLeeches: !aside);
@@ -237,11 +238,11 @@ abstract final class DailyPath {
 
     final picked = <CatalogItem>[];
     for (final section in sections) {
-      var want = (cap * shares[section]!).round();
+      var want = SelectionFix.roundedShare(cap * shares[section]!, on: selectionOn);
       if (want < 1) want = 1;
       // One dialogue plus one text would eat a short session whole.
       if (LanguageSections.kind[section] == SectionKind.exposure) want = 1;
-      final got = _take(catalog[section] ?? const [], p, seen, want);
+      final got = _take(catalog[section] ?? const [], p, seen, want, crossDay: selectionOn);
       if (got.isEmpty) lesson.skippedSections[section] = 'nothing at this stage yet';
       picked.addAll(got);
     }
@@ -249,7 +250,13 @@ abstract final class DailyPath {
       if (picked.length >= cap) break;
       final have = {for (final i in picked) '${i.section}|${i.itemId}'};
       picked.addAll(
-        _take(catalog[section] ?? const [], p, {...seen, ...have}, cap - picked.length),
+        _take(
+          catalog[section] ?? const [],
+          p,
+          {...seen, ...have},
+          cap - picked.length,
+          crossDay: selectionOn,
+        ),
       );
     }
 
@@ -262,8 +269,14 @@ abstract final class DailyPath {
       }
       if (counts[biggest]! <= 1 && picked.length > 1) {
         // Everything is down to one: drop the most expensive, keep the mix.
+        // A tie is where the two planners parted company — sentences and
+        // idioms cost the same 40 seconds, and the shipped comparison
+        // dropped the section that comes round once a week.
         for (final s in sections) {
-          if (counts[s]! > 0 && costOf(s).$1 >= costOf(biggest).$1) biggest = s;
+          if (counts[s]! > 0 &&
+              SelectionFix.dearer(costOf(s).$1, costOf(biggest).$1, on: selectionOn)) {
+            biggest = s;
+          }
         }
       }
       picked.removeAt(picked.lastIndexWhere((i) => i.section == biggest));

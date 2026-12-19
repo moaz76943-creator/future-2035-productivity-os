@@ -15,6 +15,7 @@ List<CatalogItem> _take(
   Set<String> seen,
   int count, {
   int gapEvery = 5,
+  bool crossDay = false,
 }) {
   final unseen = items.where((i) => !seen.contains('${i.section}|${i.itemId}')).toList();
   final words = DailyPath.goals[p.goal] ?? const <String>[];
@@ -44,9 +45,19 @@ List<CatalogItem> _take(
 
   final main = order(unseen.where((i) => i.stage >= p.stage && i.stage <= p.stage + 1).toList());
   final gaps = order(unseen.where((i) => i.stage < p.stage).toList());
+  // The counter has to run across days or it does not run at all. Counting
+  // from the start of the lesson meant a section that takes one item a day
+  // never reached a fifth, so nobody who entered above A1 was ever offered
+  // a gap verb or a gap grammar axis; see SelectionFix for the whole story
+  // and for why this still ships behind 'current'. The top-up call for the
+  // core sections passes today's picks in [seen], so the same offset carries
+  // the count through the second call instead of restarting it there too.
+  final offset =
+      crossDay && items.isNotEmpty ? SelectionFix.presentedIn(seen, items.first.section) : 0;
   final out = <CatalogItem>[];
   while (out.length < count && (main.isNotEmpty || gaps.isNotEmpty)) {
-    final wantGap = gaps.isNotEmpty && (main.isEmpty || (out.length + 1) % gapEvery == 0);
+    final n = offset + out.length + 1;
+    final wantGap = gaps.isNotEmpty && (main.isEmpty || n % gapEvery == 0);
     out.add(wantGap ? gaps.removeAt(0) : main.removeAt(0));
   }
   return out;
