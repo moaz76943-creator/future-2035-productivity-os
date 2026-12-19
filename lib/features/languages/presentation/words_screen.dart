@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../../app/localization/app_format.dart';
 import '../../../core/design_system/tokens.dart';
+import '../../../core/text/apostrophe_fold.dart';
 import '../../../shared/widgets/async_value_view.dart';
 import '../../../shared/widgets/module_scaffold.dart';
 import '../../flashcards/application/section_edits_provider.dart';
@@ -89,8 +90,10 @@ class _WordsScreenState extends ConsumerState<WordsScreen> {
             final shown = [
               for (final w in _topic == null ? all : byTopic[_topic] ?? const <WordItem>[])
                 if (_query.isEmpty ||
-                    w.value.toLowerCase().contains(_query) ||
-                    (w.meaning ?? '').toLowerCase().contains(_query))
+                    foldApostrophes(w.value.toLowerCase(), lang: widget.contentCode)
+                        .contains(_query) ||
+                    foldApostrophes((w.meaning ?? '').toLowerCase(), lang: widget.contentCode)
+                        .contains(_query))
                   w,
             ];
             String titleOf(String id) {
@@ -112,7 +115,10 @@ class _WordsScreenState extends ConsumerState<WordsScreen> {
                           hintText: l10n.learnSearchInSection(l10n.secWords),
                           prefixIcon: const Icon(Icons.search_rounded),
                         ),
-                        onChanged: (v) => setState(() => _query = v.trim().toLowerCase()),
+                        onChanged: (v) => setState(
+                          () => _query =
+                              foldApostrophes(v.trim().toLowerCase(), lang: widget.contentCode),
+                        ),
                       ),
                       const SizedBox(height: Space.sm),
                       SingleChildScrollView(

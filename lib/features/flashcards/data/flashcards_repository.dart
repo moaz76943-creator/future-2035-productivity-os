@@ -6,6 +6,7 @@ import 'package:drift/drift.dart';
 
 import '../../../core/database/app_database.dart';
 import '../../../core/ids.dart';
+import '../../../core/text/text_normalizer.dart';
 import '../../../core/time/clock.dart';
 import '../domain/card_extras.dart';
 import '../domain/study.dart';

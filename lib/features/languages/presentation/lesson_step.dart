@@ -311,7 +311,7 @@ class LessonStep extends ConsumerWidget {
       value: table,
       data: (r) {
         if (r == null) return Text(context.l10n.learnNoResults);
-        final check = verbCheck(r, item.facet, backCode: args.backCode);
+        final check = verbCheck(r, item.facet, backCode: args.backCode, lang: args.tag);
         final view = VerbTableView(args: args, entry: entry, record: r);
         if (check == null) {
           return Column(

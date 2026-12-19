@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../../app/localization/app_format.dart';
 import '../../../core/design_system/tokens.dart';
+import '../../../core/text/apostrophe_fold.dart';
 import '../../../shared/widgets/async_value_view.dart';
 import '../../../shared/widgets/module_scaffold.dart';
 import '../application/learn_providers.dart';
@@ -70,8 +71,10 @@ class _SentencesScreenState extends ConsumerState<SentencesScreen> {
               for (final s in all)
                 if ((_level == null || s.cefr == _level) &&
                     (_query.isEmpty ||
-                        s.text.toLowerCase().contains(_query) ||
-                        (s.meaning ?? '').toLowerCase().contains(_query)))
+                        foldApostrophes(s.text.toLowerCase(), lang: widget.contentCode)
+                            .contains(_query) ||
+                        foldApostrophes((s.meaning ?? '').toLowerCase(), lang: widget.contentCode)
+                            .contains(_query)))
                   s,
             ];
             return SliverMainAxisGroup(
@@ -87,7 +90,10 @@ class _SentencesScreenState extends ConsumerState<SentencesScreen> {
                           hintText: l10n.learnSearchInSection(l10n.secSentences),
                           prefixIcon: const Icon(Icons.search_rounded),
                         ),
-                        onChanged: (v) => setState(() => _query = v.trim().toLowerCase()),
+                        onChanged: (v) => setState(
+                          () => _query =
+                              foldApostrophes(v.trim().toLowerCase(), lang: widget.contentCode),
+                        ),
                       ),
                       const SizedBox(height: Space.sm),
                       SingleChildScrollView(

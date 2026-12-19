@@ -9,6 +9,7 @@ import '../../../l10n/gen/app_localizations.dart';
 import '../domain/common_error_display.dart';
 import '../domain/content_manifest.dart';
 import '../domain/exercise_grading.dart';
+import '../domain/lesson_check.dart';
 import '../domain/record_access.dart';
 import 'learn_widgets.dart';
 import 'record_exercise.dart';
@@ -252,7 +253,7 @@ class _ExerciseCardState extends ConsumerState<ExerciseCard> {
             ? null
             : () {
                 if (_typed.text.trim().isEmpty) return; // empty is unanswered, not wrong
-                String norm(String s) => s.trim().replaceAll(RegExp(r'\s+'), ' ').toLowerCase();
+                String norm(String s) => normalizeAnswer(s, lang: widget.args.tag);
                 _checked(
                   response.strings('accepted_answers').map(norm).contains(norm(_typed.text)),
                   _typed.text.trim(),

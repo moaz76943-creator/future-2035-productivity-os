@@ -18,6 +18,7 @@
 /// first, so the player builds that one from the table it just loaded.
 library;
 
+import '../../../core/text/apostrophe_fold.dart';
 import 'code_labels.dart';
 import 'record_access.dart';
 import 'verb_cell_display.dart';
@@ -71,8 +72,15 @@ int lessonHash(String s) {
 /// Case and spacing are not the answer. Punctuation and diacritics stay,
 /// because in most of these languages they are part of the spelling being
 /// learned, and quietly accepting a different word helps nobody.
-String normalizeAnswer(String s) =>
-    s.trim().replaceAll(RegExp(r'\s+'), ' ').toLowerCase();
+///
+/// The apostrophe stays too, and only its encoding folds: the content
+/// itself writes one Ukrainian word three ways, so grading the codepoint
+/// grades the keyboard. [lang] is the answer's tag where the caller knows
+/// it, which is what lets Uzbek keep `oʻ`/`gʻ` apart from the tutuq.
+/// Distractor distinctness uses this as well, so two encodings of one word
+/// can no longer be offered as two options.
+String normalizeAnswer(String s, {String? lang}) =>
+    foldApostrophes(s.trim().replaceAll(RegExp(r'\s+'), ' ').toLowerCase(), lang: lang);
 
 /// The pair for one record, or null where the record cannot be checked.
 ///
@@ -101,7 +109,8 @@ LessonPair? lessonPair(
     if (prompt == null || answer == null) return null;
     if (prompt.trim().isEmpty || answer.trim().isEmpty) return null;
     // A prompt that already says its answer is not a check.
-    if (normalizeAnswer(prompt) == normalizeAnswer(answer)) return null;
+    if (normalizeAnswer(prompt, lang: promptTag ?? tag) ==
+        normalizeAnswer(answer, lang: answerTag ?? backTag)) return null;
     return LessonPair(
       itemId: itemId,
       prompt: prompt,
@@ -247,14 +256,14 @@ String? blankToken(String text, String token) {
 /// across concepts to check against; B4's generator says the same about its
 /// own word exercises, and it is a limit of the data, not of this code.
 LessonChoice? lessonChoice(LessonPair pair, List<LessonPair> pool, {int options = 4}) {
-  final answer = normalizeAnswer(pair.answer);
-  final prompt = normalizeAnswer(pair.prompt);
+  final answer = normalizeAnswer(pair.answer, lang: pair.answerTag);
+  final prompt = normalizeAnswer(pair.prompt, lang: pair.promptTag);
   final seen = {answer};
   bool usable(LessonPair o) =>
       o.itemId != pair.itemId &&
-      normalizeAnswer(o.answer) != answer &&
-      normalizeAnswer(o.prompt) != prompt &&
-      seen.add(normalizeAnswer(o.answer));
+      normalizeAnswer(o.answer, lang: o.answerTag) != answer &&
+      normalizeAnswer(o.prompt, lang: o.promptTag) != prompt &&
+      seen.add(normalizeAnswer(o.answer, lang: o.answerTag));
 
   // A deterministic walk from a hashed starting point, rather than sorting
   // fifteen thousand words to pick three of them.
@@ -294,6 +303,7 @@ LessonChoice? lessonChoice(LessonPair pair, List<LessonPair> pool, {int options 
   Rec table,
   String facet, {
   required String backCode,
+  String? lang,
 }) {
   final all = [
     for (final c in table.maps('cells'))
@@ -330,7 +340,8 @@ LessonChoice? lessonChoice(LessonPair pair, List<LessonPair> pool, {int options 
       if (seen == null) {
         uniform[c.s('column')!] = c;
       } else if (seen.isNotEmpty &&
-          normalizeAnswer(seen.s('form')!) != normalizeAnswer(c.s('form')!)) {
+          normalizeAnswer(seen.s('form')!, lang: lang) !=
+              normalizeAnswer(c.s('form')!, lang: lang)) {
         uniform[c.s('column')!] = const {};
       }
     }
@@ -340,7 +351,7 @@ LessonChoice? lessonChoice(LessonPair pair, List<LessonPair> pool, {int options 
     pronoun = null;
   }
   final answer = cell.s('form')!;
-  final seen = {normalizeAnswer(answer)};
+  final seen = {normalizeAnswer(answer, lang: lang)};
   final wrong = <String>[];
   // Same column first: the other persons of this tense are the confusion
   // worth testing, while a future form gives itself away.
@@ -349,7 +360,7 @@ LessonChoice? lessonChoice(LessonPair pair, List<LessonPair> pool, {int options 
       if (wrong.length >= 3) break;
       if ((c.s('column') == cell.s('column')) != sameColumn) continue;
       final form = c.s('form')!;
-      if (seen.add(normalizeAnswer(form))) wrong.add(form);
+      if (seen.add(normalizeAnswer(form, lang: lang))) wrong.add(form);
     }
   }
   if (wrong.length < 2) return null;

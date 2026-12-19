@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../../app/localization/app_format.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
+import '../../../core/text/apostrophe_fold.dart';
 import '../../../shared/widgets/async_value_view.dart';
 import '../../../shared/widgets/module_scaffold.dart';
 import '../application/learn_providers.dart';
@@ -74,6 +75,9 @@ class _SectionListState extends ConsumerState<SectionList> {
   final _search = TextEditingController();
   String _query = '';
 
+  /// Search matches the word, not the keyboard that typed its apostrophe.
+  String _fold(String s) => foldApostrophes(s.toLowerCase(), lang: widget.args.contentCode);
+
   @override
   void dispose() {
     _search.dispose();
@@ -105,7 +109,7 @@ class _SectionListState extends ConsumerState<SectionList> {
               for (final r in all)
                 if ((_level == null || levelOf(r) == _level) &&
                     (_query.isEmpty ||
-                        widget.searchText(r).toLowerCase().contains(_query)))
+                        _fold(widget.searchText(r)).contains(_query)))
                   r,
             ];
             return SliverMainAxisGroup(
@@ -122,7 +126,7 @@ class _SectionListState extends ConsumerState<SectionList> {
                           hintText: l10n.learnSearchInSection(widget.title),
                           prefixIcon: const Icon(Icons.search_rounded),
                         ),
-                        onChanged: (v) => setState(() => _query = v.trim().toLowerCase()),
+                        onChanged: (v) => setState(() => _query = _fold(v.trim())),
                       ),
                       if (levels.length > 1) ...[
                         const SizedBox(height: Space.sm),

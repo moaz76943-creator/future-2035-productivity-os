@@ -48,6 +48,20 @@ void main() {
     expect(dups2.length, 1);
   });
 
+  test('findDuplicates treats apostrophe encodings as one front', () async {
+    final deckId = await repo.createDeck('Ukrainian', color: 1);
+    await repo.addCard(deckId, 'п’ять', 'five');
+    await repo.addCard(deckId, 'l\'école', 'school');
+
+    // The SQL side and the Dart side used to run different functions, and
+    // the Dart one strips punctuation, so a front with any punctuation
+    // could not find itself.
+    expect((await repo.findDuplicates(front: "п'ять")).length, 1);
+    expect((await repo.findDuplicates(front: 'пʼять')).length, 1);
+    expect((await repo.findDuplicates(front: 'l’école')).length, 1);
+    expect((await repo.findDuplicates(front: 'пять')).length, 0);
+  });
+
   test('findDuplicates respects deckId filter', () async {
     final deck1 = await repo.createDeck('Deck 1', color: 1);
     final deck2 = await repo.createDeck('Deck 2', color: 1);
