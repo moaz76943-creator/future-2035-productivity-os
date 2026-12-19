@@ -31,9 +31,6 @@ void main() {
   test('a series without a cast leaves the episode as it was', () {
     final episode = <String, dynamic>{'episode': 1};
     expect(episodeWithCast({'series_id': 'X'}, episode), same(episode));
-    expect(
-      episodeWithCast({'cast': 'not a list'}, episode),
-      same(episode),
-    );
+    expect(episodeWithCast({'cast': 'not a list'}, episode), same(episode));
   });
 }

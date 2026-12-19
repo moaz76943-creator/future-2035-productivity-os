@@ -56,28 +56,18 @@ class StoryCast extends StatelessWidget {
                   child: Row(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Icon(
-                        Icons.person_outline_rounded,
-                        size: 18,
-                        color: context.lux.ink3,
-                      ),
+                      Icon(Icons.person_outline_rounded, size: 18, color: context.lux.ink3),
                       const SizedBox(width: Space.xs),
                       Expanded(
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.stretch,
                           children: [
-                            Directed(
-                              p.name,
-                              tag: tag,
-                              style: context.text.titleSmall,
-                            ),
+                            Directed(p.name, tag: tag, style: context.text.titleSmall),
                             if (p.role case final role?)
                               Directed(
                                 role,
                                 tag: tag,
-                                style: context.text.bodyMedium?.copyWith(
-                                  color: context.lux.ink2,
-                                ),
+                                style: context.text.bodyMedium?.copyWith(color: context.lux.ink2),
                               ),
                           ],
                         ),
