@@ -218,6 +218,11 @@ class _ExerciseCardState extends ConsumerState<ExerciseCard> {
             n,
             targetTag: args.tag,
             targetWritesArabicScript: AppLocales.byTag(args.tag)?.script == 'Arab',
+            // The generator ships the gloss language as `l1` on this same
+            // prompt. Without it the script cannot tell an Arabic gloss
+            // from Urdu, and the card would call the gloss Urdu.
+            glossTag: prompt.s('l1'),
+            glossWritesArabicScript: AppLocales.byTag(prompt.s('l1'))?.script == 'Arab',
             declaredTag: prompt.s('intended_meaning_note_lang'),
           ),
           style: context.text.bodyMedium,

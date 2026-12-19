@@ -130,40 +130,61 @@ void main() {
   });
 
   group('intendedMeaningNoteTag reads the note, not a constant', () {
-    String tag(String note, String target, {bool arabicScript = false, String? declared}) =>
-        intendedMeaningNoteTag(
-          note,
-          targetTag: target,
-          targetWritesArabicScript: arabicScript,
-          declaredTag: declared,
-        );
+    // The generator strips the brackets and ships the gloss language as
+    // `l1`, so these witnesses carry both, as the card receives them.
+    String tag(
+      String note,
+      String target, {
+      bool arabicScript = false,
+      String? gloss = 'ar',
+      bool glossArabic = true,
+      String? declared,
+    }) => intendedMeaningNoteTag(
+      note,
+      targetTag: target,
+      targetWritesArabicScript: arabicScript,
+      glossTag: gloss,
+      glossWritesArabicScript: glossArabic,
+      declaredTag: declared,
+    );
 
     test('an Arabic gloss on a language that does not write Arabic', () {
-      expect(tag('(المقصود: نحيف)', 'af'), 'ar');
-      expect(tag('(في رسالة رسمية)', 'de'), 'ar');
+      expect(tag('المقصود: نحيف', 'af'), 'ar');
+      expect(tag('في رسالة رسمية', 'de'), 'ar');
     });
 
     test('the 598 notes that are not Arabic keep their own direction', () {
       // The real shapes from the 2026-12-19 measurement: a hardcoded 'ar'
       // laid both of these out right to left.
-      expect(tag('(= real)', 'ca'), 'ca');
-      expect(tag('(meaning: tall)', 'en'), 'en');
-      expect(tag('(A un señor mayor desconocido)', 'es'), 'es');
+      expect(tag('= real', 'ca'), 'ca');
+      expect(tag('meaning: tall', 'en'), 'en');
+      expect(tag('A un señor mayor desconocido', 'es'), 'es');
     });
 
-    test('Arabic script in Persian, Urdu or Shahmukhi is the target itself', () {
-      expect(tag('(در نامه رسمی)', 'fa', arabicScript: true), 'fa');
-      expect(tag('(رسمی خط میں)', 'ur', arabicScript: true), 'ur');
-      expect(tag('(رسمي خط وچ)', 'pa-Arab-PK', arabicScript: true), 'pa-Arab-PK');
+    test('an Arabic gloss stays Arabic on an Arabic-script target', () {
+      // Every one of the 165 measured notes on these targets is an Arabic
+      // gloss like these, so the target tag would be a lie a font or a
+      // voice would act on, even though direction alone cannot tell.
+      expect(tag('المقصود: التقطت صورة', 'fa', arabicScript: true), 'ar');
+      expect(tag('المقصود: الأنباء', 'ur', arabicScript: true), 'ar');
+      expect(tag('المقصود: في كراستي', 'pa-Arab-PK', arabicScript: true), 'ar');
+      // Arabic content glosses in English, and its one measured note is
+      // Arabic, so the target is the candidate that matches the script.
+      expect(
+        tag('في رسالة رسمية', 'ar', arabicScript: true, gloss: 'en', glossArabic: false),
+        'ar',
+      );
     });
 
-    test('a Latin gloss on an Arabic-script target runs left to right', () {
-      expect(tag('(meaning: tall)', 'ur', arabicScript: true), 'en');
+    test('a note matching neither candidate gets direction, not a guess', () {
+      expect(tag('meaning: tall', 'ur', arabicScript: true), 'und');
+      expect(tag('المقصود: نحيف', 'de', gloss: 'en', glossArabic: false), 'und-Arab');
+      expect(tag('meaning: tall', 'ar', arabicScript: true, gloss: 'en', glossArabic: false), 'en');
     });
 
     test('a declared language wins over the script', () {
-      expect(tag('(meaning: tall)', 'de', declared: 'en'), 'en');
-      expect(tag('(المقصود: نحيف)', 'af', declared: '  '), 'ar');
+      expect(tag('meaning: tall', 'de', declared: 'en'), 'en');
+      expect(tag('المقصود: نحيف', 'af', declared: '  '), 'ar');
     });
   });
 }

@@ -350,7 +350,7 @@
     36 lib/features/languages/domain/code_labels.dart
    336 lib/features/languages/domain/code_labels_a.dart
     85 lib/features/languages/domain/code_labels_b.dart
-   130 lib/features/languages/domain/common_error_display.dart
+   140 lib/features/languages/domain/common_error_display.dart
    325 lib/features/languages/domain/content_manifest.dart  [ContentSection,ContentFile,SectionEntry]
    196 lib/features/languages/domain/content_records.dart  [Concept,WordItem,SentenceItem]
    270 lib/features/languages/domain/content_srs.dart  [LanguageSections,SectionKind,ContentRef]
@@ -366,7 +366,7 @@
    284 lib/features/languages/presentation/daily_path_catalog.dart  [DailyCatalog]
    378 lib/features/languages/presentation/daily_path_screen.dart  [DailyPathScreen,_DailyPathScreenState]
    314 lib/features/languages/presentation/dialect_compare_screen.dart  [DialectCompareScreen,_DialectCompareScreenState]
-   260 lib/features/languages/presentation/exercise_card.dart  [ExerciseCard,_ExerciseCardState]
+   265 lib/features/languages/presentation/exercise_card.dart  [ExerciseCard,_ExerciseCardState]
    177 lib/features/languages/presentation/exercises_screen.dart  [ExercisesScreen,_SessionStarter,ExerciseSession]
    334 lib/features/languages/presentation/explanation_screens.dart  [CollocationsScreen,GrammarScreen,_GrammarPage]
    388 lib/features/languages/presentation/language_screen.dart  [LanguageScreen,_SectionTile,_SectionTileState]
