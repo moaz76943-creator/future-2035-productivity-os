@@ -7898,7 +7898,7 @@
   },
   "learnTextWords": "Words for this text",
   "@learnTextWords": {
-    "description": "Heading in a treatment session, above the words a graded text was written around, shown before the text itself. Words, never phrases: texts ship no key expressions."
+    "description": "Heading above the words a graded text was written around: after the questions on an ordinary reading, before the text itself in a treatment session. Words, never phrases: texts ship no key expressions."
   },
   "learnTextWordsNote": "A word may not appear in the text in exactly this form.",
   "@learnTextWordsNote": {

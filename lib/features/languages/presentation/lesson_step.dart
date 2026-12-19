@@ -205,6 +205,9 @@ class LessonStep extends ConsumerWidget {
           section: section,
           itemId: item.itemId,
           onGraded: onFinished,
+          // Treatment opened with the words above; an ordinary lesson
+          // ends with them instead, and neither shows the list twice.
+          wordsAtEnd: !treatment,
         ),
       ])),
       'stories' => titled(

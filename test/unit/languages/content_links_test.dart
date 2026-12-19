@@ -169,4 +169,65 @@ void main() {
       },
     );
   });
+  group('readingTextWords', () {
+    // Witnesses in the shape of the real German records (GT001 links
+    // Heft, Schule, Bibliothek, Tasche and Stuhl), plus the statuses the stale 2026-12-18
+    // build still carries. The full-corpus run lives beside the report;
+    // these are the rules it would be too coarse to see.
+    final mine = <Rec>[
+      {'id': 'W06429', 'value': 'Heft', 'status': 'present'},
+      {'id': 'W01481', 'value': 'Tasche', 'status': 'present'},
+      {'id': 'W00001', 'value': 'gehalten', 'status': 'blocked_filter'},
+      {'id': 'W00002', 'value': 'wartend', 'status': 'hold_review'},
+    ];
+    final arabic = <Rec>[
+      {'id': 'W06429', 'value': 'دفتر', 'status': 'present'},
+      {'id': 'W00001', 'value': 'محجوب', 'status': 'present'},
+      {'id': 'W00002', 'value': 'منتظر', 'status': 'present'},
+      // W01481 is absent: a meaning language that lacks the concept.
+    ];
+    final text = {
+      'target_concept_ids': ['W06429', 'W01481', 'W00001', 'W00002'],
+    };
+
+    test('a held word and a concept the meaning language lacks both vanish', () {
+      final out = readingTextWords(text, words: mine, meaningWords: arabic);
+      expect(out.map((w) => w.id), ['W06429']);
+      expect(out.single.meaning, 'دفتر');
+    });
+
+    test('a held meaning hides the word rather than glossing it', () {
+      final out = readingTextWords(
+        {'target_concept_ids': ['W06429']},
+        words: mine,
+        meaningWords: [
+          {'id': 'W06429', 'value': 'دفتر', 'status': 'blocked_religious'},
+        ],
+      );
+      expect(out, isEmpty);
+    });
+
+    test('no meaning section at all still shows the words, unglossed', () {
+      final out = readingTextWords(text, words: mine, meaningWords: null);
+      expect(out.map((w) => w.id), ['W06429', 'W01481']);
+      expect(out.every((w) => w.meaning == null), isTrue);
+    });
+
+    test('no words section, or a text with no links, is an empty list', () {
+      expect(readingTextWords(text, words: null, meaningWords: arabic), isEmpty);
+      expect(
+        readingTextWords({'text_id': 'GT001'}, words: mine, meaningWords: arabic),
+        isEmpty,
+      );
+    });
+
+    test('the hold vocabulary mirrors the builder, and ordinary stays ordinary', () {
+      for (final status in ['blocked_filter', 'blocked_religious', 'hold_review', 'hold', 'unknown', 'missing']) {
+        expect(recordHeld({'status': status}), isTrue, reason: status);
+      }
+      for (final rec in <Rec>[{'status': 'present'}, {'id': 'W1'}, {'status': 7}]) {
+        expect(recordHeld(rec), isFalse);
+      }
+    });
+  });
 }

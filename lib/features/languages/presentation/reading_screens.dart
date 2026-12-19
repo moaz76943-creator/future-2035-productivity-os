@@ -11,6 +11,7 @@ import 'learn_widgets.dart';
 import 'questions.dart';
 import 'section_common.dart';
 import 'story_episode_end.dart';
+import 'text_words_end.dart';
 
 /// Dialogues by situation, and graded texts with their questions.
 ///
@@ -269,6 +270,7 @@ class TextBody extends ConsumerWidget {
     this.onGraded,
     this.onNextEpisode,
     this.nextEpisodeNumber,
+    this.wordsAtEnd = true,
   });
 
   final SectionArgs args;
@@ -276,6 +278,11 @@ class TextBody extends ConsumerWidget {
   final ContentSection section;
   final String? itemId;
   final void Function(int correct, int total)? onGraded;
+
+  /// Whether a graded text ends with its words here. A treatment session
+  /// already opened with them, before the body, so it turns this off
+  /// rather than showing one list twice in one sitting.
+  final bool wordsAtEnd;
   final void Function(BuildContext context)? onNextEpisode;
   final int? nextEpisodeNumber;
 
@@ -319,10 +326,13 @@ class TextBody extends ConsumerWidget {
             onGraded?.call(correct, total);
           },
         ),
-        // An episode ends with its words and its hook; a graded text ends
-        // with its questions. The section decides, not the presence of a
-        // field, so a text that one day ships target words of its own
-        // gets a deliberate design rather than an episode's ending.
+        // An episode ends with its words and its hook, and a graded text
+        // now ends with its own words too — the deliberate design this
+        // comment once waited for, in text_words_end.dart. The section
+        // still decides which ending a record gets, not the presence of a
+        // field, so an episode never grows a text's list by accident.
+        if (section == ContentSection.gradedTexts && wordsAtEnd)
+          TextWordsEnd(args: args, record: record),
         if (section == ContentSection.stories)
           StoryEpisodeEnd(
             args: args,
