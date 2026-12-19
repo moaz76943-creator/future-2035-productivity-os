@@ -28,6 +28,7 @@ import 'record_exercise.dart';
 import 'section_common.dart';
 import 'track_items.dart';
 import 'verbs_screen.dart';
+import 'word_links_extras.dart';
 
 /// One record of today's lesson, presented and then checked.
 ///
@@ -181,7 +182,13 @@ class LessonStep extends ConsumerWidget {
       child,
     ]);
     return switch (item.section) {
-      'words' || 'sentences' => _paired(context),
+      // A stuck word meets its card first and then, where our corpus
+      // really uses it, the sentences that do. Most words have none and
+      // the extras are simply empty; the ordinary lesson never asks.
+      'words' => treatment
+          ? column([_paired(context), ...treatmentWordExtras(context, args, catalog, r)])
+          : _paired(context),
+      'sentences' => _paired(context),
       'verbs' => _verb(context, ref),
       'conversations' =>
         titled(column(dialogueBody(context, args, r, phrasesFirst: treatment))),
