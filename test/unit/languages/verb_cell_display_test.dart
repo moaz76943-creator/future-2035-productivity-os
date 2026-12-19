@@ -107,6 +107,42 @@ void main() {
     });
   });
 
+  group('the encoding of a mark is not a second pronoun', () {
+    // Measured 2026-12-19 over the 29,103 cells carrying a mark: none
+    // mixes encodings today, but Belarusian holds 148 cells in U+2019
+    // beside 94 in U+0027, and re-encoding one field of those real cells
+    // flipped 10,390 decisions before this fold. The witnesses are real
+    // cells with one field re-encoded, which is what an edit by another
+    // tool, or a unification batch that misses full_phrase, would do.
+    test('a phrase re-encoded by another tool still proves its form', () {
+      final d = verbCellDisplay(cell('я', "п'ю", 'я п’ю'), lang: 'be');
+      expect(d.pronoun, 'я');
+      expect(d.text, "п'ю", reason: 'printed text keeps the record spelling');
+      expect(d.askable, isTrue);
+    });
+
+    test('French elision does not depend on which encoding French settles on', () {
+      // The elision rules named U+0027 and U+2019 by hand, and 4,752 real
+      // French cells rode on French never using a third.
+      for (final phrase in ["j'accepte", 'j’accepte', 'jʼaccepte', 'j‘accepte', 'j`accepte']) {
+        final d = verbCellDisplay(cell('je', 'accepte', phrase), lang: 'fr');
+        expect(d.pronoun, 'je', reason: phrase);
+        expect(d.askable, isTrue, reason: phrase);
+      }
+    });
+
+    test('the mark itself still counts, and Uzbek keeps its two apart', () {
+      // Dropping the mark makes another word, so it proves nothing.
+      expect(verbCellDisplay(cell('я', "п'ю", 'я пю'), lang: 'be').askable, isFalse);
+      final uz = verbCellDisplay(
+        cell('men', 'rozi boʻlaman', "men rozi bo'laman", column: 'aorist'),
+        lang: 'uz',
+      );
+      expect(uz.askable, isTrue);
+      expect(uz.text, 'rozi boʻlaman');
+    });
+  });
+
   group('verbCheck respects the contract', () {
     final table = <String, dynamic>{
       'verb_id': 'V0116',

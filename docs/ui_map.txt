@@ -351,7 +351,7 @@
     36 lib/features/languages/domain/code_labels.dart
    336 lib/features/languages/domain/code_labels_a.dart
     85 lib/features/languages/domain/code_labels_b.dart
-   140 lib/features/languages/domain/common_error_display.dart
+   152 lib/features/languages/domain/common_error_display.dart
    325 lib/features/languages/domain/content_manifest.dart  [ContentSection,ContentFile,SectionEntry]
    196 lib/features/languages/domain/content_records.dart  [Concept,WordItem,SentenceItem]
    270 lib/features/languages/domain/content_srs.dart  [LanguageSections,SectionKind,ContentRef]
@@ -362,7 +362,7 @@
    390 lib/features/languages/domain/lesson_check.dart  [LessonPair,LessonChoice]
    127 lib/features/languages/domain/record_access.dart  [RecordAccess]
     66 lib/features/languages/domain/story_episode_display.dart
-   149 lib/features/languages/domain/verb_cell_display.dart
+   166 lib/features/languages/domain/verb_cell_display.dart
     82 lib/features/languages/domain/who_said_it.dart  [WhoSaidIt]
     65 lib/features/languages/presentation/add_to_study.dart
    284 lib/features/languages/presentation/daily_path_catalog.dart  [DailyCatalog]
@@ -478,7 +478,7 @@
    111 lib/features/reports/data/monthly_report.dart  [MonthlyReport,MonthlyReportService]
    187 lib/features/reports/presentation/monthly_report_sheet.dart  [_ReportSheet,_ReportSheetState]
     22 lib/features/search/application/search_providers.dart
-   215 lib/features/search/data/search_service.dart  [SearchCategory,SearchResult,SearchService]
+   223 lib/features/search/data/search_service.dart  [SearchCategory,SearchResult,SearchService]
     76 lib/features/search/domain/highlight.dart  [MatchHighlighter]
    232 lib/features/search/presentation/search_screen/search_widgets.dart  [_CategoryChips,_IntroAndRecent,_Results]
    171 lib/features/search/presentation/search_screen.dart  [SearchScreen,_SearchScreenState]

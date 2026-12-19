@@ -53,6 +53,21 @@ void main() {
       );
     });
 
+    test('tiles need no apostrophe fold, because they are one list', () {
+      // Measured 2026-12-19 over all 60,517 items, 2,050 of them carrying
+      // a mark: the generator shuffles a copy of the answer's own tiles
+      // and gives tiles[0], so the tray matched the answer as a multiset
+      // every time, the fixed tile was always in it byte for byte, and no
+      // sentence held two tiles a reader could not tell apart. Uzbek's 14
+      // mixed items mix its two letters, not two encodings. This is
+      // EX-uk-WO-S0609 as packed, U+2019 and all; a mismatch here is
+      // notProvenWrong anyway, never a graded error.
+      const tray = ['перевіряє', 'Керівник', 'щоп’ятниці', 'звіт'];
+      const answer = ['Керівник', 'перевіряє', 'звіт', 'щоп’ятниці'];
+      expect(tileTray(tiles: tray, fixedFirst: 'Керівник', placed: answer.sublist(1)), isEmpty);
+      expect(sameOrder(builtOrder(fixedFirst: 'Керівник', placed: answer.sublist(1)), answer), isTrue);
+    });
+
     test('identical tiles are interchangeable', () {
       expect(sameOrder(['der', 'Hund', 'der'], ['der', 'Hund', 'der']), isTrue);
       expect(sameOrder(['der', 'der', 'Hund'], ['der', 'Hund', 'der']), isFalse);

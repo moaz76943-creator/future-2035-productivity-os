@@ -317,7 +317,7 @@ LessonChoice? lessonChoice(LessonPair pair, List<LessonPair> pool, {int options 
   // mistake, and their forms stay out of that question's options too.
   final askable = [
     for (final c in all)
-      if (verbCellDisplay(c).askable) c,
+      if (verbCellDisplay(c, lang: lang).askable) c,
   ];
   Rec? scheduled;
   for (final c in all) {

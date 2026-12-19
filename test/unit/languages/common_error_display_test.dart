@@ -13,6 +13,27 @@ import 'package:future_os/features/languages/domain/common_error_display.dart';
 /// a success in a count and read as a loss on the card.
 void main() {
   group('distinctExample hides a repeat', () {
+    test('one sentence in two encodings is still one sentence', () {
+      // uk CE0205, whose example the review made the form itself.
+      // Ukrainian common errors already hold both encodings (8 records in
+      // U+2019, 13 in U+0027, measured 2026-12-19), and re-encoding the
+      // example alone would have printed this sentence twice again.
+      expect(
+        distinctExample(
+          "Надворі мінус п'ять, і мені холодно.",
+          'Надворі мінус п’ять, і мені холодно.',
+          lang: 'uk',
+        ),
+        isNull,
+      );
+      // The mark is spelling. Without it the example is another text.
+      expect(
+        distinctExample("Надворі мінус п'ять.", 'Надворі мінус пять.', lang: 'uk'),
+        'Надворі мінус пять.',
+      );
+      expect(distinctExample('qoʻl', 'qol', lang: 'uz'), 'qol');
+    });
+
     test('an example that is the form, character for character', () {
       // hr CE0116 on its correct side, which is how the review left most of
       // these records: the sentence became the form.

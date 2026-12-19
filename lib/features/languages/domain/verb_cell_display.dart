@@ -25,6 +25,7 @@
 /// contract refuses is a pronoun the phrase has replaced outright.
 library;
 
+import '../../../core/text/apostrophe_fold.dart';
 import 'record_access.dart';
 
 /// How one cell should appear, and whether a check may ask about it.
@@ -36,7 +37,10 @@ import 'record_access.dart';
 /// says whether "this pronoun, which form?" is a real question here.
 typedef VerbCellDisplay = ({String? pronoun, String text, String? reason, bool askable});
 
-VerbCellDisplay verbCellDisplay(Rec cell) {
+/// [lang] is the table's tag where the caller knows it, and it only
+/// reaches the comparison. Printed text comes back exactly as the record
+/// spells it.
+VerbCellDisplay verbCellDisplay(Rec cell, {String? lang}) {
   final pronoun = cell.s('pronoun');
   final form = cell.s('form');
   final phrase = cell.s('full_phrase');
@@ -50,7 +54,7 @@ VerbCellDisplay verbCellDisplay(Rec cell) {
     // the lesson and the reason says why the row looks different.
     return (pronoun: null, text: phrase ?? form, reason: reason, askable: false);
   }
-  if (phrase == null || _belongs(pronoun, form, phrase, cell.s('column') ?? '')) {
+  if (phrase == null || _belongs(pronoun, form, phrase, cell.s('column') ?? '', lang)) {
     return (pronoun: pronoun, text: form, reason: null, askable: true);
   }
   return (pronoun: null, text: phrase, reason: reason, askable: false);
@@ -77,10 +81,23 @@ List<String> _tokens(String s) => [
 ];
 
 /// Whether [phrase] proves [pronoun] and [form] belong to each other.
-bool _belongs(String pronoun, String form, String phrase, String column) {
-  final p = _norm(pronoun);
-  final f = _norm(form);
-  final full = _norm(phrase);
+///
+/// Apostrophe encodings fold first, in the table's language, because the
+/// three fields are only as consistent as the tool that last touched one
+/// of them. Measured 2026-12-19 over all 29,103 cells carrying a mark: no
+/// cell mixes encodings today, but Belarusian verbs already hold 148 cells
+/// in U+2019 beside 94 in U+0027 and Finnish 22 beside 10, and
+/// re-encoding one field of those real cells flips 10,390 decisions —
+/// the heading and the question both go. The elision rules below also
+/// named two encodings by hand, so 4,752 French cells (j'accepte and its
+/// kin) depended on French never settling on a third. Presence and
+/// position still count, and Uzbek folds by position, so qoʻl never
+/// proves itself with qol.
+bool _belongs(String pronoun, String form, String phrase, String column, String? lang) {
+  String norm(String s) => foldApostrophes(_norm(s), lang: lang);
+  final p = norm(pronoun);
+  final f = norm(form);
+  final full = norm(phrase);
   if (_strip(full) == _strip('$p $f') || _strip(full) == _strip('$p$f')) return true;
   if (_strip(full).toLowerCase() == _strip(f).toLowerCase()) {
     // A bare imperative still needs its person label, because du, ihr and

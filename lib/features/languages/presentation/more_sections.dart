@@ -138,7 +138,7 @@ Widget commonErrorCard(BuildContext c, SectionArgs args, Rec r) => DetailCard(
             // twice with the explanation between its copies. The flashcard
             // front above still prefers the example: a front has no form
             // beside it to repeat, and the sentence is the better prompt.
-            if (distinctExample(r.s('correct_form'), r.s('example_correct')) case final e?)
+            if (distinctExample(r.s('correct_form'), r.s('example_correct'), lang: args.tag) case final e?)
               Padding(
                 padding: const EdgeInsets.only(top: Space.xs),
                 child: Directed(e, tag: args.tag),

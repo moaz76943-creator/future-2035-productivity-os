@@ -200,7 +200,7 @@ class VerbTableView extends ConsumerWidget {
     final label = args.backCode == 'ar'
         ? column.s('label_ar') ?? column.s('label_en') ?? ''
         : column.s('label_en') ?? column.s('label_ar') ?? '';
-    final shown = [for (final c in cells) (c, verbCellDisplay(c))];
+    final shown = [for (final c in cells) (c, verbCellDisplay(c, lang: args.tag))];
     // An imperative column repeats one absence reason under every person
     // it does not command. Said once at the foot of the column it teaches
     // the rule; said seven times it is wallpaper.

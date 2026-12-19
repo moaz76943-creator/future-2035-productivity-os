@@ -27,6 +27,8 @@
 /// in `full_review/C11041_EXAMPLE_DEDUP.md`.
 library;
 
+import '../../../core/text/apostrophe_fold.dart';
+
 /// Declarative sentence terminators in the scripts this app teaches.
 ///
 /// A form often stops before the full stop its example carries, and that
@@ -63,11 +65,21 @@ const _terminators = {
 /// scripts spell with all stay, because removing any of them can merge two
 /// spellings a learner is meant to tell apart.
 ///
+/// One thing does fold: the encoding of an apostrophe, in the record's
+/// language. A mark is spelling and stays, but which codepoint a tool
+/// wrote it with is not a second spelling a learner should tell apart,
+/// and this card exists to stop one sentence printing twice. Measured
+/// 2026-12-19: no record mixes encodings today, Ukrainian common errors
+/// already hold both (8 records in U+2019, 13 in U+0027), and
+/// re-encoding the example alone would bring the duplicate back on 128
+/// real cards. Presence and position still count, so qoʻl and qol stay
+/// two texts.
+///
 /// This is not [normalizeAnswer] and must not become it. That one folds case
 /// on purpose, because capitalisation is not the answer a typed check is
 /// grading. Here the question is whether two printed texts are one text.
-String displayForm(String s) {
-  final spaced = s.trim().replaceAll(RegExp(r'\s+'), ' ');
+String displayForm(String s, {String? lang}) {
+  final spaced = foldApostrophes(s.trim().replaceAll(RegExp(r'\s+'), ' '), lang: lang);
   if (spaced.isEmpty) return spaced;
   final last = spaced.substring(spaced.length - 1);
   return _terminators.contains(last) ? spaced.substring(0, spaced.length - 1).trimRight() : spaced;
@@ -78,10 +90,10 @@ String displayForm(String s) {
 /// Two absences are not a match. A card with no form and no example has
 /// nothing in common with itself, and callers that ask anyway get false
 /// rather than a reason to hide something.
-bool sameDisplayedText(String? a, String? b) {
+bool sameDisplayedText(String? a, String? b, {String? lang}) {
   if (a == null || b == null) return false;
-  final left = displayForm(a);
-  return left.isNotEmpty && left == displayForm(b);
+  final left = displayForm(a, lang: lang);
+  return left.isNotEmpty && left == displayForm(b, lang: lang);
 }
 
 /// [example] when the card gains something by printing it, otherwise null.
@@ -91,9 +103,9 @@ bool sameDisplayedText(String? a, String? b) {
 /// to edit. An absent or blank example is null, which is what the card
 /// already did with it through `Rec.s`, and an example beside a missing
 /// form stays, because then it is the only sentence the record has.
-String? distinctExample(String? form, String? example) {
+String? distinctExample(String? form, String? example, {String? lang}) {
   if (example == null || example.trim().isEmpty) return null;
-  return sameDisplayedText(form, example) ? null : example;
+  return sameDisplayedText(form, example, lang: lang) ? null : example;
 }
 
 /// The language tag an intended-meaning note should be laid out in.
