@@ -61,6 +61,7 @@
     95 lib/core/text/apostrophe_fold.dart
    116 lib/core/text/pronunciation_guard.dart
    143 lib/core/text/text_normalizer.dart  [TextNormalizer]
+   159 lib/core/text/unicode_nfc.dart
    170 lib/core/theme/deep_focus_visuals.dart  [DeepFocusAssets,DeepFocusVisuals]
     55 lib/core/time/clock.dart  [Clock,SystemClock,FixedClock]
     42 lib/core/time/hijri.dart  [HijriDay]
@@ -351,7 +352,7 @@
    393 lib/features/languages/data/content_store.dart  [ContentFailure,ContentException,ContentStore]
    219 lib/features/languages/data/learning_repository.dart  [LearningRepository]
    191 lib/features/languages/data/leech_treatment_repository.dart  [LeechTreatmentRepository]
-   373 lib/features/languages/domain/answer_scoring.dart
+   385 lib/features/languages/domain/answer_scoring.dart
     45 lib/features/languages/domain/blank_token.dart
     47 lib/features/languages/domain/code_labels.dart
    253 lib/features/languages/domain/code_labels_a.dart

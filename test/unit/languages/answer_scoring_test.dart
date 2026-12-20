@@ -157,6 +157,72 @@ void main() {
       expect(ok('Hello there.', '...', 'en'), isFalse);
     });
 
+    test('one shape is not punished for its encoding', () {
+      // The Urdu izafat as the bank stores it, and as a keyboard that
+      // emits the heh and a combining hamza types it. The hamza sits in
+      // the diacritics range, so before NFC it vanished and the right
+      // shape graded wrong. A sentence still decomposed in the content
+      // meets an atomic answer the same way, because both sides run
+      // through the one key.
+      expect(
+        ok('نیا ذخیر\u06C2 الفاظ', 'نیا ذخیر\u06C1\u0654 الفاظ', 'ur'),
+        isTrue,
+      );
+      expect(
+        ok('نیا ذخیر\u06C1\u0654 الفاظ', 'نیا ذخیر\u06C2 الفاظ', 'ur'),
+        isTrue,
+      );
+      // Encoding only: the hamza left out is another word, and a wrong
+      // word in decomposed encoding stays wrong.
+      expect(ok('نیا ذخیر\u06C2 الفاظ', 'نیا ذخیر\u06C1 الفاظ', 'ur'), isFalse);
+      expect(
+        ok('نیا ذخیر\u06C2 الفاظ', 'پرانا ذخیر\u06C1\u0654 الفاظ', 'ur'),
+        isFalse,
+      );
+      expect(
+        ok('Köszönöm szépen.', 'Ko\u0308szo\u0308no\u0308m sze\u0301pen', 'hu'),
+        isTrue,
+      );
+      // ö is not ő however it is encoded.
+      expect(ok('A nő olvas.', 'A no\u0308 olvas', 'hu'), isFalse);
+      // Vietnamese stacks, and a dot below in either typed order.
+      expect(
+        ok(
+          'Tôi đi học mỗi ngày.',
+          'To\u0302i đi ho\u0323c mo\u0302\u0303i nga\u0300y',
+          'vi',
+        ),
+        isTrue,
+      );
+      expect(ok('Việt', 'Vie\u0302\u0323t', 'vi'), isTrue);
+      expect(ok('Tôi đi học.', 'To\u0302i đi ho\u0300c', 'vi'), isFalse);
+      // The nukta is a composition exclusion, so it stays decomposed and
+      // a precomposed keyboard meets it by decomposing on the way in.
+      expect(ok('क\u093Cिला बड़ा है।', '\u0958िला बड़ा है', 'hi'), isTrue);
+      expect(ok('क\u093Cिला बड़ा है।', 'किला बड़ा है', 'hi'), isFalse);
+      expect(ok('বড\u09BC বাড়ি', 'ব\u09DC বাড়ি', 'bn'), isTrue);
+      // Jamo from a Korean keyboard meet stored syllables.
+      expect(ok('학교', '\u1109\u1161\u11A8\u1100\u116D', 'ko'), isFalse);
+      expect(ok('각', '\u1100\u1161\u11A8', 'ko'), isTrue);
+      // Canonical, never compatibility: a ligature is not its letters.
+      expect(ok('fish', '\uFB01sh', 'en'), isFalse);
+    });
+
+    test('normalization did not settle the shadda or a spelling', () {
+      // The shadda is still forgiven in both directions, exactly as it
+      // was before NFC. How far it should be is Omran's decision, and a
+      // change here has to arrive as that decision, not as encoding.
+      expect(ok('درس الطالب', 'در\u0651س الطالب', 'ar'), isTrue);
+      expect(ok('عل\u0651م المعلم', 'علم المعلم', 'ar'), isTrue);
+      expect(ok('در\u0651س', 'در\u0651ص', 'ar'), isFalse);
+      // Joiners survive normalization for the boundary rule to judge.
+      expect(ok('من می\u200Cروم.', 'من میروم', 'fa'), isTrue);
+      expect(
+        ok('میرا کوئی بھرا نئیں اے۔', 'میرا کوئی بھرا نہیں اے۔', 'pa-Arab-PK'),
+        isFalse,
+      );
+    });
+
     test('distractor distinctness did not move with grading', () {
       // normalizeAnswer still tells two records apart by a vowel mark or
       // a full stop; only typed answers stopped counting them.

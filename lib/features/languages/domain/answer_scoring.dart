@@ -37,17 +37,24 @@
 /// mark or a full stop is a real difference between two records; only
 /// grading typed text moves to the rule here.
 ///
-/// One honest distance from Python remains, and it is not new. Dart's core
-/// library has no Unicode normalization, so the NFC step Python runs
-/// first cannot run here: a keyboard that emits decomposed accents (e
-/// plus a combining tone, where the content stores one Vietnamese
-/// letter) still misses, as it did before this file, and so does the one
-/// non-NFC sentence in the corpus, ur S3631. Case no longer differs,
-/// because [_lower] writes the Turkish and Greek rules out in both
-/// scorers instead of trusting either library.
+/// The last distance from Python closed on 2026-12-20 as well
+/// (SCORER_INPUT_NFC). Dart's core library has no Unicode normalization,
+/// so the NFC step Python runs first could not run here, and a keyboard
+/// that emits a decomposed letter missed content that stores it whole:
+/// the Urdu izafat hamza fell into the diacritics range below and
+/// vanished, which marked a learner wrong for the right shape. Both
+/// sides now normalize the expected text and the typed text before
+/// anything else, from tables generated out of Python's own Unicode
+/// data, so one shape cannot be punished for its encoding. That is
+/// encoding only. A tone left out is still left out, the shadda decision
+/// above is untouched, and no spelling convention arrives disguised as
+/// normalization. Case does not differ either, because [_lower] writes
+/// the Turkish and Greek rules out in both scorers instead of trusting
+/// either library.
 library;
 
 import '../../../core/text/apostrophe_fold.dart';
+import '../../../core/text/unicode_nfc.dart';
 import 'language_codes.dart';
 
 /// The content codes whose Arabic vowel marks the Python rule removes,
@@ -302,7 +309,12 @@ final _spaces = RegExp(
 /// keys are compared through [_keysMatch] and not with `==`.
 String scoringKey(String text, {required String lang}) {
   final code = codesForTag(lang).content;
-  var t = foldApostrophes(text, lang: code);
+  // Python's first step, in Python's place: before the apostrophes and
+  // well before the diacritics range, which is what keeps a decomposed
+  // izafat hamza a letter instead of a mark to delete. Every caller
+  // passes through here, expected and typed alike, so no screen can
+  // normalize one side and forget the other.
+  var t = foldApostrophes(normalizeNfc(text), lang: code);
   t = _marks(t).replaceAll(_loneApostrophe, ' ');
   t = _lower(t, code);
   if (_arabicScript.contains(code)) t = t.replaceAll(_arabicDiacritics, '');
