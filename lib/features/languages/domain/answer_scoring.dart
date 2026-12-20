@@ -1,40 +1,50 @@
 /// Grading a typed answer, by the same rule the content tools use.
 ///
 /// The Python scorer that builds and checks dictation
-/// (`df_addons/listening/scoring.py`) has always ignored what a learner
-/// cannot hear: sentence punctuation and Arabic vowel marks. The phone
-/// graded the full string instead, so the right sentence without its
-/// final full stop — or with one vowel mark added — came back wrong,
-/// measured on live Shahmukhi sentences on 2026-12-20. This file is that
-/// Python rule carried over literally, and the three places that grade
-/// typed text (dictation, typed correction, the lesson's typed check)
-/// all consume it, so the phone cannot disagree with itself either.
+/// (`df_addons/listening/scoring.py`) ignores what a learner cannot hear,
+/// and the three places that grade typed text (dictation, typed
+/// correction, the lesson's typed check) all consume this file, so the
+/// phone cannot disagree with the content tools or with itself. The two
+/// scorers carry one rule in one order; a fix that lands on only one side
+/// recreates the drift measured on 2026-12-20, which is why the
+/// punctuation breaks below were fixed in both at once.
 ///
-/// The scope is deliberately narrow. Punctuation and Arabic diacritics
-/// are the whole of it: no spelling pair is folded, there is no table of
-/// language variants, and a word written in the other living convention
-/// still does not match. Which conventions a language accepts is a
-/// content decision for Omran, and quietly settling it in a scorer
-/// would settle it everywhere at once. The final full stop chooses no
-/// word form, which is exactly why this part needs no decision.
+/// A mark inside a word is not sentence punctuation, and that difference
+/// is the whole of the 2026-12-20 repair (SCORER_PUNCTUATION_BREAKS).
+/// The old rule turned every mark into a space, so it split words it
+/// meant to forgive: Armenian puts its question mark inside the word
+/// being asked about, and `Ո՞ւր` became two words, which meant dropping
+/// the mark still failed in 1,787 of the 5,000 hy sentences. Each mark
+/// here is judged from its own language instead. The Armenian marks
+/// vanish, because they are sentence punctuation in an Armenian
+/// position. Catalan `il·lusió` keeps its dot, because the dot is
+/// spelling that tells `cel·la` from `cella`. A decimal comma stays in
+/// its number. The Persian non-joiner and the hyphen become an optional
+/// boundary, because dropping either one, spacing it, or typing it are
+/// three writings of one word. And a Malayalam chillu folds only its
+/// encoding, because the letter itself is real. How far Arabic vowel
+/// marks are forgiven — the shadda in particular — is a product decision
+/// recorded in the slice's report, and nothing here settles it.
+///
+/// The scope stays deliberately narrow beyond that. No spelling pair is
+/// folded and there is no table of language variants, so a word written
+/// in the other living convention still does not match. Which conventions
+/// a language accepts is a content decision for Omran, and quietly
+/// settling it in a scorer would settle it everywhere at once.
 ///
 /// [normalizeAnswer] stays what it was. It also decides whether two
 /// options are distinct enough to offer side by side, and there a vowel
 /// mark or a full stop is a real difference between two records; only
 /// grading typed text moves to the rule here.
 ///
-/// Two honest distances from Python remain, both measured rather than
-/// assumed, and neither is new. Dart's core library has no Unicode
-/// normalization, so the NFC step Python runs first cannot run here: a
-/// keyboard that emits decomposed accents (e plus a combining tone,
-/// where the content stores one Vietnamese letter) still misses, as it
-/// did before this file. And Dart's [String.toLowerCase] is not Python's
-/// `lower` — it leaves a word-final Greek capital sigma as σ where
-/// Python writes ς, so an answer typed in Greek capitals can miss here
-/// where Python would pass it, while its plain i for İ is the kinder
-/// of the two: Python's i plus combining dot matches nothing a Turkish
-/// or Azerbaijani learner types. Case was
-/// already the phone's own behavior; this change does not widen it.
+/// One honest distance from Python remains, and it is not new. Dart's core
+/// library has no Unicode normalization, so the NFC step Python runs
+/// first cannot run here: a keyboard that emits decomposed accents (e
+/// plus a combining tone, where the content stores one Vietnamese
+/// letter) still misses, as it did before this file, and so does the one
+/// non-NFC sentence in the corpus, ur S3631. Case no longer differs,
+/// because [_lower] writes the Turkish and Greek rules out in both
+/// scorers instead of trusting either library.
 library;
 
 import '../../../core/text/apostrophe_fold.dart';
@@ -50,35 +60,220 @@ const _arabicScript = {'ar', 'fa', 'ur', 'pa-Arab-PK'};
 /// sentence has typed the same sentence.
 const _noSpace = {'ja', 'zh', 'zh_Hant', 'th'};
 
-/// Everything Python replaces with a space: the whole punctuation
-/// category, plus the seven symbols its explicit list names that Unicode
-/// does not call punctuation (`< > | ^ + = ~`). The list's other
-/// sixty-odd marks — CJK 。、，！？「」, Arabic ؟،؛۔, Armenian ։՞՜՝,
-/// danda ।, inverted ¿¡, hyphen and dashes — are all category P already,
-/// which is why Python checks the category and not the list alone: the
-/// list never knew the fullwidth comma, and a Chinese learner who
-/// omitted ， was marked wrong for a mark nobody hears.
+/// The optional boundary inside a scoring key. A hyphen between letters
+/// and an Arabic-script non-joiner both become this one character, and
+/// [_keysMatch] accepts it as a space, as nothing, or as itself — so
+/// `E Mail` no longer passes while `EMail` fails, and `می روم` does not
+/// start failing just because `میروم` stopped.
+const _optional = '\u200C';
+
+/// A Malayalam chillu in its old encoding, base plus virama plus joiner,
+/// against the atomic letter the content stores (8,585 atomic chillus in
+/// the ml sentences, and no joiner at all). Keyboards produce either, so
+/// the difference grades the keyboard rather than the learner, exactly
+/// like an apostrophe's encoding.
+const _chillu = {
+  '\u0D23\u0D4D\u200D': '\u0D7A',
+  '\u0D28\u0D4D\u200D': '\u0D7B',
+  '\u0D30\u0D4D\u200D': '\u0D7C',
+  '\u0D32\u0D4D\u200D': '\u0D7D',
+  '\u0D33\u0D4D\u200D': '\u0D7E',
+  '\u0D15\u0D4D\u200D': '\u0D7F',
+};
+
+/// Armenian emphasis ՛, exclamation ՜ and question ՞, which sit on the
+/// stressed letter inside the word. They vanish the way ؟ vanishes. The
+/// comma ՝ and the full stop ։ stand at a boundary like anyone else's,
+/// so they still become a space below.
+final _armenianInner = RegExp('[\u055B\u055C\u055E]');
+
+/// The dot of Catalan `l·l` in the shapes keyboards produce. Only `l` on
+/// both sides counts, which is what leaves the Greek ano teleia and the
+/// Chinese name separator to ordinary punctuation.
+final _elaGeminada = RegExp(r'([lL])[\u00B7\u2022\u2027.]([lL])');
+
+/// One number with its separators. Arabic ٫ and ٬ are explicit, so they
+/// carry no ambiguity; a point and a comma swap roles between languages
+/// (`45,000` counts thousands in Swahili, `3,5` is a decimal in German),
+/// so [_number] judges by shape rather than by a table of languages.
+final _numberRun = RegExp(
+  r'\p{Nd}+(?:[.,\u066B\u066C]\p{Nd}+)+',
+  unicode: true,
+);
+
+/// The hyphens keyboards and autocorrect produce: hyphen, non-breaking
+/// hyphen, en dash, the Armenian ֊, and minus. The em dash is not one of
+/// them, because it separates clauses in Russian and Ukrainian.
+final _hyphens = RegExp('[\u2010\u2011\u2013\u058A\u2212]');
+
+/// Python's explicit punctuation list. The category check below does most
+/// of the work — the list never knew the fullwidth comma, and a Chinese
+/// learner who omitted ， was marked wrong for a mark nobody hears — but
+/// the list still names symbols Unicode does not call punctuation.
+const _punctList =
+    '.,!?;:…«»"“”()[]{}<>|/\\@#%^&*_+=~·•—–-'
+    '。、！？：；「」『』（）【】・؟،؛۔٪٫٬।॥։՞՜՝჻·';
+
+final _digit = RegExp(r'^\p{Nd}$', unicode: true);
+
+/// A letter, a digit, or a combining mark. The virama before the hyphen
+/// in Hindi `माता-पिता` is no word character to a regex, but it is inside
+/// the word beyond any doubt.
+final _wordChar = RegExp(r'^[\p{L}\p{N}\p{M}]$', unicode: true);
+final _letter = RegExp(r'^\p{L}$', unicode: true);
+final _mark = RegExp(r'^\p{M}$', unicode: true);
+final _punct = RegExp(r'^\p{P}$', unicode: true);
+
+bool _is(RegExp re, String c) => c.isNotEmpty && re.hasMatch(c);
+
+bool _arabic(String c) {
+  if (c.isEmpty) return false;
+  final n = c.runes.first;
+  return (n >= 0x0600 && n <= 0x06FF) ||
+      (n >= 0x0750 && n <= 0x077F) ||
+      (n >= 0x08A0 && n <= 0x08FF) ||
+      (n >= 0xFB50 && n <= 0xFDFF) ||
+      (n >= 0xFE70 && n <= 0xFEFF);
+}
+
+/// One number's separators, resolved by shape. Groups of three all the
+/// way after the first are thousands and lose their separators, so
+/// `45,000` meets `45000`; otherwise the last separator is the decimal
+/// one, written `,`, and the earlier ones go, so `1.234,56`,
+/// `1,234.56` and `1234,56` are one number while `3,5` is neither `35`
+/// nor `3 5`. The named price is German `3,500` meaning 3.5, which
+/// reads as thousands here, because no shape tells it apart from 3500
+/// written with a thousands comma.
+String _number(String s) {
+  if (s.contains('\u066B')) {
+    final at = s.lastIndexOf('\u066B');
+    return '${s.substring(0, at).replaceAll(RegExp(r'[.,\u066B\u066C]'), '')}'
+        ',${s.substring(at + 1)}';
+  }
+  s = s.replaceAll('\u066C', '');
+  if (!s.contains('.') && !s.contains(',')) return s;
+  final groups = s.split(RegExp(r'[.,]'));
+  if (groups.first.length <= 3 && groups.skip(1).every((g) => g.length == 3)) {
+    return groups.join();
+  }
+  return '${groups.sublist(0, groups.length - 1).join()},${groups.last}';
+}
+
+/// Every mark judged by its neighbours: kept, dropped, made an optional
+/// boundary, or turned into the space sentence punctuation deserves.
+String _marks(String input) {
+  var t = input;
+  _chillu.forEach((old, atomic) => t = t.replaceAll(old, atomic));
+  t = t.replaceAll(_armenianInner, '');
+  // A keyboard's plain point or bullet folds to ·, while dropping the
+  // dot or spacing it stays an error, because cel·la is not cella.
+  t = t.replaceAllMapped(_elaGeminada, (m) => '${m[1]}\u00B7${m[2]}');
+  t = t.replaceAllMapped(_numberRun, (m) => _number(m[0]!));
+  t = t.replaceAll(_hyphens, '-').replaceAll('\u066A', '%');
+  final chars = t.runes.map(String.fromCharCode).toList();
+  final out = StringBuffer();
+  for (var i = 0; i < chars.length; i++) {
+    final c = chars[i];
+    final a = i > 0 ? chars[i - 1] : '';
+    final b = i + 1 < chars.length ? chars[i + 1] : '';
+    if (c == '\u200D') continue; // a remaining joiner shapes, it does not mean
+    if (c == '\u200C') {
+      // In Arabic script this is an invisible morpheme boundary (3,302 of
+      // the fa sentences), so dropping it and spacing it both pass. After
+      // a virama in kn/te/ml/bn it only stops a ligature inside one word,
+      // and writing it as a space, as the old rule did, split
+      // ಬಸ್‌ನಲ್ಲಿ in two. There it simply goes.
+      if (_arabic(a) && _arabic(b)) out.write(_optional);
+      continue;
+    }
+    if (c == '-') {
+      if (_is(_digit, a) && _is(_digit, b)) {
+        out.write('-'); // a range, 3-5: neither 35 nor 3 5
+      } else if (_is(_wordChar, a) && _is(_wordChar, b)) {
+        out.write(_optional);
+      } else if (_is(_digit, b) && !_is(_wordChar, a)) {
+        out.write('-'); // a sign: -5 is not 5
+      } else {
+        out.write(' ');
+      }
+      continue;
+    }
+    if (c == '\u00B7' &&
+        'lL'.contains(a) &&
+        a.isNotEmpty &&
+        'lL'.contains(b) &&
+        b.isNotEmpty) {
+      out.write(c);
+      continue;
+    }
+    if (',:/'.contains(c) && _is(_digit, a) && _is(_digit, b)) {
+      out.write(c); // 3,5, 7:30 and 1/2 are numbers, not punctuation
+      continue;
+    }
+    if (c == '%' && (_is(_digit, a) || _is(_digit, b))) {
+      out.write(c); // 50%, and Turkish %50: meaning, not decoration
+      continue;
+    }
+    if (c == '\u2032' && _is(_digit, a)) {
+      out.write("'"); // 5′ of minutes, where a keyboard gives '
+      continue;
+    }
+    out.write(
+      _punctList.contains(c) || (_is(_punct, c) && c != "'" && c != '\u2019')
+          ? ' '
+          : c,
+    );
+  }
+  return out.toString();
+}
+
+/// Case, with Turkish and Greek spelled out rather than left to a library.
 ///
-/// The apostrophe is the one punctuation mark that survives, below.
-/// What does not survive is worth knowing: a decimal comma and a decimal
-/// point both become a space, so `3,5` matches `3 5` but never `35`; a
-/// hyphen becomes a space, so `E-Mail` matches `E Mail` but not `EMail`;
-/// Catalan `il·lusió` splits at the middle dot, so the dotless spelling
-/// still fails while a spaced one passes; and `%`, `٪` and the prime in
-/// `5′` simply go. That is the Python rule as it stands, carried over
-/// rather than improved here, because a scorer that quietly fixes its
-/// source is a second rule nobody measured.
-final _punctuation = RegExp(r'[\p{P}<>\|\^+=~]', unicode: true);
+/// Turkish capital I lowers to ı and not to i, so the content's `Islak`
+/// (16 tr sentences open with a capital I) used to become `islak` and fail a learner who typed
+/// `ıslak`; Python's `lower` also turns İ into an i with a combining dot
+/// that matches nothing anyone types, which was 277 of the corpus
+/// differences between the scorers. A word-final capital sigma is ς,
+/// where Dart alone leaves σ. Writing both rules in both scorers is what
+/// closes the gap, and a small σ typed at the end of a word stays the
+/// error it is, because only the capital is rewritten here.
+String _lower(String input, String code) {
+  var t = input;
+  if (code == 'tr' || code == 'az') t = t.replaceAll('I', '\u0131');
+  t = t.replaceAll('\u0130', 'i');
+  final chars = t.runes.map(String.fromCharCode).toList();
+  bool ignorable(String c) => c == _optional || c == "'" || _is(_mark, c);
+  for (var i = 0; i < chars.length; i++) {
+    if (chars[i] != '\u03A3') continue;
+    var j = i - 1;
+    while (j >= 0 && ignorable(chars[j])) {
+      j--;
+    }
+    var k = i + 1;
+    while (k < chars.length && ignorable(chars[k])) {
+      k++;
+    }
+    if (j >= 0 &&
+        _is(_letter, chars[j]) &&
+        !(k < chars.length && _is(_letter, chars[k]))) {
+      chars[i] = '\u03C2';
+    }
+  }
+  return chars.join().toLowerCase();
+}
 
 /// An apostrophe standing alone, which is quotation residue. One
 /// touching a letter or digit at either edge is part of the word and
-/// stays: Afrikaans `'n`, Macedonian `'рж`, Punjabi `'ਤੇ`, Greek `απ'`,
+/// stays: Afrikaans `'n`, Macedonian `'рж`, Punjabi `'ਤੇ`, Greek `αп'`,
 /// Italian `po'`, French `l'école`. Python writes this with `\w`, which
 /// is letters, digits and underscore — and the underscore has already
 /// become a space above, while a combining mark is not a word character
 /// there, so letters and digits are the whole test. Uzbek never reaches
 /// this rule, because its two marks are letters in Unicode.
-final _loneApostrophe = RegExp(r"(?<![\p{L}\p{N}])'(?![\p{L}\p{N}])", unicode: true);
+final _loneApostrophe = RegExp(
+  r"(?<![\p{L}\p{N}])'(?![\p{L}\p{N}])",
+  unicode: true,
+);
 
 /// Harakat, shadda, sukun and the rest of U+064B–U+065F, the superscript
 /// alef, and tatweel. This range and no other: Vietnamese tones and Thai
@@ -103,19 +298,13 @@ final _spaces = RegExp(
 /// [lang] is an app tag or a content code, whichever the caller holds;
 /// the existing code table resolves it, which is what makes `zh-TW` land
 /// on `zh_Hant` and `zh-CN` on `zh` instead of missing the no-space set
-/// by a spelling. The apostrophe's encoding folds first, as it does in
-/// both scorers, then the zero-width non-joiner becomes a word boundary
-/// (it is one in Persian and Urdu) and the joiner goes. Both of those
-/// have edges Python already has: a Persian `می‌روم` typed without its
-/// non-joiner is one word against two and still misses, and a Malayalam
-/// chillu typed as virama plus joiner loses the joiner, so it does not
-/// become the atomic chillu the content stores.
+/// by a spelling. The key may still hold an optional boundary, so two
+/// keys are compared through [_keysMatch] and not with `==`.
 String scoringKey(String text, {required String lang}) {
   final code = codesForTag(lang).content;
   var t = foldApostrophes(text, lang: code);
-  t = t.replaceAll('\u200C', ' ').replaceAll('\u200D', '');
-  t = t.replaceAllMapped(_punctuation, (m) => m[0] == "'" || m[0] == '\u2019' ? m[0]! : ' ');
-  t = t.replaceAll(_loneApostrophe, ' ').toLowerCase();
+  t = _marks(t).replaceAll(_loneApostrophe, ' ');
+  t = _lower(t, code);
   if (_arabicScript.contains(code)) t = t.replaceAll(_arabicDiacritics, '');
   t = t.replaceAll(_spaces, ' ').trim();
   // Python compares token lists, and for the no-space languages its
@@ -127,6 +316,42 @@ String scoringKey(String text, {required String lang}) {
   return _noSpace.contains(code) ? t.replaceAll(' ', '') : t;
 }
 
+/// Whether two keys agree once an optional boundary may be itself, a
+/// space, or nothing. The match runs both ways, so a hyphen a learner
+/// adds where the content has none passes the way dropping one does. An
+/// ordinary space is optional nowhere else: `alot` is not `a lot`, and
+/// `buku buku` only meets the content because the content itself wrote
+/// `buku-buku` with its hyphen.
+bool _keysMatch(String a, String b) {
+  final x = a.runes.map(String.fromCharCode).toList();
+  final y = b.runes.map(String.fromCharCode).toList();
+  final seen = <int, bool>{};
+  bool go(int i, int j) {
+    final key = i * (y.length + 1) + j;
+    final cached = seen[key];
+    if (cached != null) return cached;
+    seen[key] = false; // a cycle through optional marks cannot succeed
+    bool result;
+    if (i < x.length && x[i] == _optional) {
+      result =
+          go(i + 1, j) ||
+          (j < y.length &&
+              (y[j] == _optional || y[j] == ' ') &&
+              go(i + 1, j + 1));
+    } else if (j < y.length && y[j] == _optional) {
+      result =
+          go(i, j + 1) || (i < x.length && x[i] == ' ' && go(i + 1, j + 1));
+    } else if (i == x.length || j == y.length) {
+      result = i == x.length && j == y.length;
+    } else {
+      result = x[i] == y[j] && go(i + 1, j + 1);
+    }
+    return seen[key] = result;
+  }
+
+  return go(0, 0);
+}
+
 /// Whether [given] is [expected] once punctuation and Arabic diacritics
 /// stop counting. This is Python's `exact`, and it is all the screens
 /// get: Python also returns a word score, but the phone's outcomes are
@@ -135,10 +360,14 @@ String scoringKey(String text, {required String lang}) {
 /// so borrowing it for words would mislabel the number in those
 /// languages. A word score waits for a string that says words.
 bool answerMatches(String expected, String given, {required String lang}) =>
-    scoringKey(expected, lang: lang) == scoringKey(given, lang: lang);
+    _keysMatch(scoringKey(expected, lang: lang), scoringKey(given, lang: lang));
 
 /// Whether [given] matches any spelling the record itself accepts.
-bool answerMatchesAny(Iterable<String> accepted, String given, {required String lang}) {
+bool answerMatchesAny(
+  Iterable<String> accepted,
+  String given, {
+  required String lang,
+}) {
   final key = scoringKey(given, lang: lang);
-  return accepted.any((a) => scoringKey(a, lang: lang) == key);
+  return accepted.any((a) => _keysMatch(scoringKey(a, lang: lang), key));
 }
