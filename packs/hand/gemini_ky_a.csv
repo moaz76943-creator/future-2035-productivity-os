@@ -632,7 +632,7 @@ phrases.shop_try,i need a different size,,мага башка өлчөм кер�
 phrases.invite,you are welcome to join,,кошулсаңыз кубанычта болобуз
 phrases.smalltalk,what a beautiful day,,кандай сонун күн
 phrases.hotel,could you call a taxi for me,,мага такси чакырып бересизби
-phrases.call,could you tell him i called,,мени чалды деп айтып коёсузбу
+phrases.call,could you tell him i called,,мен чалдым деп айтып коёсузбу
 phrases.home_talk,i am home,,мен үйдөмүн
 phrases.reply,in other words,,башкача айтканда
 phrases.invite,are you free on saturday,,ишемби күнү бошсузбу
@@ -796,7 +796,7 @@ phrases.emergency,i need urgent assistance,,мага шашылыш жардам
 phrases.wishes,never stop learning,,окуп-үйрөнүүнү эч качан токтотпоңуз
 phrases.shop_price,let us finalize the agreement today,,келишимди бүгүн бекители
 phrases.weather,take an umbrella,,кол чатыр алып алыңыз
-phrases.eat_diet,i am allergic to shellfish,,моллюскаларга аллергиям бар
+phrases.eat_diet,i am allergic to shellfish,,кабыктуу деңиз азыктарына аллергиям бар
 study.school,sports day,,спорт күнү
 phrases.intro,let me introduce myself,,өзүмдү тааныштырып кетейин
 phrases.emergency,please call an ambulance,,тез жардам чакырыңызчы
@@ -1066,7 +1066,7 @@ world.common_02,clinical,,клиникалык
 study.media_news,comedy,,комедия
 study.adjectives,exact,,
 world.common_02,fee,,акы
-world.materials_shop,goldsmith ring,,алтын шакек
+world.materials_shop,goldsmith ring,,зергер жасаган шакек
 world.common_02,quote,,цитата
 study.verbs_mind,suspect,,шектүү деп табуу
 study.adjectives,valuable,,баалуу
@@ -1134,13 +1134,13 @@ phrases.reply,in addition to that,,
 study.adverbs,first of all,,биринчиден
 phrases.smalltalk,how is the family,,
 phrases.hello_bye,good to see you,,сизди көргөнүмө кубанычтамын
-phrases.thanks,that is very kind of you,,сиз абдан сылыксыз
+phrases.thanks,that is very kind of you,,сиз абдан кайрымдуусуз
 phrases.smalltalk,what do you like to do,,эмне кылганды жакшы көрөсүз
 phrases.eat_order,i would like this,,мага ушуну бериңизчи
 phrases.sights,what is the history of this place,,бул жердин тарыхы кандай
 phrases.time_plans,i will be there on time,,мен ал жакка өз убагында барам
 phrases.eat_order,what is the dish of the day,,бүгүнкү күндүн тамагы кайсы
-phrases.sights,what is the best way to get there,,ал жакка кантип барса болот
+phrases.sights,what is the best way to get there,,ал жакка баруунун эң жакшы жолу кайсы
 phrases.reply,at the same time,,
 phrases.hotel,i would like to check in,,мен мейманканага катталгым келет
 phrases.routine_talk,i go to work,,мен жумушка барам
@@ -1156,7 +1156,7 @@ phrases.dir_ask,could you tell me the way to,,жолду айтып коёсуз
 phrases.shop_try,i will take it,,мен муну алам
 phrases.shop_try,it is just right,,так туура келди
 phrases.shop_price,what is the price,,баасы канча
-phrases.request,this is not what i paid for,,мен буга акча төлөгөн эмесмин
+phrases.request,this is not what i paid for,,мен акча төлөгөн нерсе бул эмес
 phrases.opinion,on the one hand but on the other hand,,бир жагынан экинчи жагынан
 phrases.shop_try,i will think about it,,мен ойлонуп көрөйүн
 phrases.office,i need more time for this,,буга мага дагы убакыт керек
@@ -1257,7 +1257,7 @@ study.verbs_motion,catch,,кармап алуу
 world.common_02,executive,,аткаруучу
 world.common_02,mass,,масса
 world.common_02,trial,,
-world.transport_travel,flat tire,,жарылган дөңгөлөк
+world.transport_travel,flat tire,,жел чыккан дөңгөлөк
 world.buildings_places,petrol station,,май куюучу жай
 world.airport,air hostess,,стюардесса
 study.adjectives,complex,,татаал
@@ -1291,7 +1291,7 @@ study.verbs_daily,remain,,калуу
 study.exams_study,revision notes,,кайталоо жазуулары
 study.verbs_daily,separate,,
 study.verbs_motion,throw,,
-study.adverbs,totally,,такыр
+study.adverbs,totally,,толугу менен
 life.relationships,wedding,,үйлөнүү үлпөтү
 world.jobs_sports,veterinary doctor,,ветеринар
 study.exams_study,entrance exam,,кирүү сынагы
@@ -1307,7 +1307,7 @@ study.verbs_daily,apply,,арыз берүү
 world.common_02,dude,,
 life.cooking_methods,spread,,сүйкөө
 study.verbs_daily,supply,,
-life.meat_fish,grilled fish,,куурулган балык
+life.meat_fish,grilled fish,,грилде бышырылган балык
 world.farm,organic farming,,органикалык дыйканчылык
 life.cooking_methods,roll dough,,камыр жаюу
 world.materials,bamboo material,,
@@ -1325,7 +1325,7 @@ study.verbs_daily,prevent,,алдын алуу
 study.documents,residence permit,,жашоого уруксат
 life.dairy_bakery,bread basket,,нан себет
 life.dairy_bakery,cheese slice,,сыр кесими
-life.dairy_bakery,cottage cheese,,сүзмө
+life.dairy_bakery,cottage cheese,,творог
 world.common_02,apart,,өзүнчө
 study.adjectives,aware,,кабардар
 world.common_02,fifth,,бешинчи
@@ -1337,7 +1337,7 @@ world.shapes_sizes,cone shape,,конус формасы
 world.birds_insects,crane bird,,турна
 world.sea_life,tuna fish,,
 world.common_02,background,,фон
-world.common_02,birth,,төрөт
+world.common_02,birth,,төрөлүү
 world.common_02,concept,,түшүнүк
 world.shapes_sizes,cube shape,,куб формасы
 world.common_02,journal,,
@@ -1382,7 +1382,7 @@ world.common_02,core,,өзөк
 world.common_02,description,,сүрөттөмө
 study.adjectives,excellent,,эң сонун
 study.verbs_daily,exist,,бар болуу
-study.verbs_daily,mention,,эскерүү
+study.verbs_daily,mention,,айтып өтүү
 phrases.hotel,the heater needs repairing,,жылыткычты оңдоо керек
 study.media_news,fake news,,жалган жаңылыктар
 life.restaurant,less salt,,азыраак туз
@@ -1448,7 +1448,7 @@ world.common_01,food,,
 study.computing,search engine,,издөө системасы
 life.relationships,younger brother,,ини
 life.kids_play,paper plane,,кагаз учак
-study.phone_comm,speaker phone,,үн күчөткүч
+study.phone_comm,speaker phone,,телефондун үн күчөткүчү
 life.kids_play,paper boat,,кагаз кайык
 study.computing,copy text,,текстти көчүрүү
 world.common_01,large,,
@@ -1720,7 +1720,7 @@ phrases.eat_bill,the meal was cold,,тамак муздак экен
 phrases.pain,it hurts when i move,,кыймылдаганда ооруп жатат
 phrases.formal,we would be grateful for your assistance,,жардамыңыз үчүн ыраазы болот элек
 phrases.class,how do you pronounce this,,бул кандай айтылат
-phrases.eat_table,is this seat taken,,бул орун бошпу
+phrases.eat_table,is this seat taken,,бул орун ээленгенби
 phrases.shop_price,how much does this cost,,
 phrases.eat_table,please set the table,,дасторкон даярдап коюңузчу
 phrases.call,who is calling please,,кечиресиз ким чалып жатат
@@ -1919,7 +1919,7 @@ phrases.shop_try,the color is too bright,,өңү өтө ачык экен
 phrases.home_talk,what is for dinner tonight,,бүгүн кечки тамакка эмне бар
 phrases.eat_order,i will have the grilled chicken,,мага гриль тоок этин бериңиз
 phrases.meeting,to sum up,,жыйынтыктап айтканда
-world.geography,creek,,суу агымы
+world.geography,creek,,өзөн
 world.common_02,currency,,валюта
 world.common_02,legacy,,
 world.jobs_sports,referee whistle,,калыстын ышкырыгы
@@ -2046,7 +2046,7 @@ world.plants_trees,stem,,
 world.geography,summit,,
 study.subjects,accounting,,бухгалтердик эсеп
 study.adjectives,awkward,,ыңгайсыз
-world.common_02,beast,,жырткыч
+world.common_02,beast,,жырткыч айбан
 world.common_02,celebration,,
 world.common_02,default,,демейки
 world.common_02,dialogue,,диалог
@@ -2064,7 +2064,7 @@ phrases.friends,we grew up together,,биз чогуу чоңойгонбуз
 phrases.feel,i feel calm,,өзүмдү тынч сезип жатам
 phrases.office,let us double-check the details,,деталдарын дагы бир текшерели
 phrases.meeting,let us schedule a follow-up meeting,,
-phrases.eat_bill,please pass my compliments to the chef,,ашпозчуга ыраазычылыгымды айтып коюңуз
+phrases.eat_bill,please pass my compliments to the chef,,ашпозчуга мактоомду айтып коюңуз
 phrases.routine_talk,i usually wake up early,,мен адатта эрте турам
 phrases.office,let us schedule a meeting,,жолугушуу белгилейли
 study.polite_phrases,i am delighted to assist,,
@@ -2237,14 +2237,14 @@ study.adjectives,silent,,үнсүз
 study.verbs_daily,suffer,,азап чегүү
 study.adjectives,unusual,,адаттан тыш
 world.common_02,assault,,кол салуу
-study.verbs_motion,chase,,кууп жетүү
+study.verbs_motion,chase,,кубалоо
 study.adverbs,deeply,,
 world.common_02,exposure,,дуушар болуу
 world.common_02,fiction,,көркөм адабият
 study.adjectives,horrible,,үрөй учурарлык
 world.common_02,lieutenant,,лейтенант
 life.feelings,mood,,маанай
-world.common_02,passion,,кумарлануу
+world.common_02,passion,,ышкы
 world.common_02,procedure,,жол-жобо
 world.common_02,rank,,
 world.common_02,tag,,
@@ -2376,7 +2376,7 @@ world.shapes_sizes,short rope,,кыска аркан
 study.quantities,couple,,
 study.verbs_daily,hold,,кармоо
 world.common_01,industry,,өнөр жай
-world.common_01,private,,жеке менчик
+world.common_01,private,,жеке
 world.common_01,sense,,
 world.common_01,event,,окуя
 study.phone_comm,lock screen,,кулпуланган экран
@@ -2506,7 +2506,7 @@ study.calendar,era,,доор
 world.transport_travel,platform,,перрон
 study.adjectives,scientific,,илимий
 life.personal_care,shower gel,,душ гели
-world.common_02,squad,,тобу
+world.common_02,squad,,топ
 life.medical,allergy medicine,,аллергия дарысы
 world.common_02,abuse,,
 study.adjectives,comfortable,,ыңгайлуу

@@ -65,7 +65,7 @@ class _ErrorLogSheetState extends ConsumerState<_ErrorLogSheet> {
                 FilledButton.icon(
                   key: const Key('errorLogShare'),
                   onPressed: () => SharePlus.instance.share(
-                    ShareParams(text: text, subject: 'Deep Focus error log'),
+                    ShareParams(text: text, subject: 'Deep Focus — ${l10n.errorLogTitle}'),
                   ),
                   icon: const Icon(Icons.share_rounded),
                   label: Text(l10n.actionShare),

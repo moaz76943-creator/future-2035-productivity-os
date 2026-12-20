@@ -1,6 +1,6 @@
 branch,en,ar,ko,ja,zh,th
 phrases.wishes,congratulations on your new job,تهانينا على وظيفتك الجديدة,새 직장 축하해요,新しい仕事おめでとうございます,恭喜你找到新工作,ยินดีกับงานใหม่
-phrases.wishes,well done on your achievement,أحسنت، هنيئًا لك هذا الإنجاز,성과를 이루셨네요 잘했어요,成果を出しましたね、よくできました,你的成就做得很好,ทำได้ดีมากกับผลงานของคุณ
+phrases.wishes,well done on your achievement,أحسنت، هنيئًا لك هذا الإنجاز,성과를 이루셨네요 잘했어요,成果を出しましたね、よくできました,做得很好，恭喜你取得的成就,ทำได้ดีมากกับผลงานของคุณ
 phrases.wishes,wishing you continued success,أتمنى لك النجاح المستمر,계속 성공하시길 바라요,これからもご活躍をお祈りします,祝你继续取得成功,ขอให้ประสบความสำเร็จต่อไป
 phrases.wishes,you can do it,أنت قادر على ذلك,할 수 있어요,あなたならできます,你可以的,คุณทำได้
 phrases.wishes,do not give up,لا تستسلم,포기하지 마세요,あきらめないでください,不要放弃,อย่ายอมแพ้
@@ -9,7 +9,7 @@ phrases.wishes,everything will be alright,كل شيء سيكون بخير,다 �
 phrases.wishes,I believe in you,أؤمن بك,당신을 믿어요,あなたを信じています,我相信你,เชื่อมั่นในตัวคุณ
 phrases.wishes,you have got this,أنت قادر على هذا,해낼 수 있어요,きっとできますよ,你一定行,คุณทำได้แน่
 phrases.wishes,stay focused on your goal,ركّز على هدفك,목표에 집중하세요,目標に集中してください,专注于你的目标,จดจ่อกับเป้าหมาย
-phrases.wishes,hard work always pays off,الاجتهاد يؤتي ثماره دائمًا,노력은 항상 보답받아요,努力はいつか報われます,努力总会有回报,ความพยายามมักให้ผลเสมอ
+phrases.wishes,hard work always pays off,الاجتهاد يؤتي ثماره دائمًا,노력은 항상 보답받아요,努力は必ず報われます,努力总会有回报,ความพยายามมักให้ผลเสมอ
 phrases.wishes,every small step counts,كل خطوة صغيرة لها قيمتها,작은 한 걸음도 소중해요,小さな一歩も大切です,每一小步都很重要,ทุกก้าวเล็ก ๆ มีความหมาย
 phrases.wishes,you are making great progress,تحرز تقدمًا رائعًا,크게 발전하고 있어요,大きく成長しています,你进步很大,คุณก้าวหน้ามาก
 phrases.wishes,stay positive and patient,كن إيجابيًا وصبورًا,긍정적으로 인내심을 가지세요,前向きに、辛抱強くいきましょう,保持积极和耐心,คิดบวกและอดทนไว้
@@ -35,7 +35,7 @@ phrases.weather,what is the weather like today,كيف حال الطقس اليو
 phrases.weather,what is the temperature right now,ما درجة الحرارة الآن,지금 기온이 몇 도예요,今の気温は何度ですか,现在气温多少,ตอนนี้อุณหภูมิเท่าไร
 phrases.weather,"hopefully, it will clear up soon",آمل أن يصفو الجو قريبًا,곧 날씨가 개면 좋겠어요,早く晴れるといいですね,希望很快放晴,หวังว่าฟ้าจะโปร่งเร็ว ๆ นี้
 phrases.weather,what is the forecast for tomorrow,ما توقعات الطقس لغدٍ,내일 예보가 어때요,明日の予報はどうですか,明天的天气预报怎么样,พยากรณ์อากาศพรุ่งนี้เป็นอย่างไร
-phrases.weather,"dress warmly, it is cold outside",ارتدِ ملابس دافئة فالجو بارد في الخارج,밖이 추우니 따뜻하게 입으세요,外は寒いので暖かくしてください,外面冷，穿暖和点,แต่งตัวให้อบอุ่น ข้างนอกหนาว
+phrases.weather,"dress warmly, it is cold outside",ارتدِ ملابس دافئة فالجو بارد في الخارج,밖이 추우니 따뜻하게 입으세요,外は寒いので暖かい服装をしてください,外面冷，穿暖和点,แต่งตัวให้อบอุ่น ข้างนอกหนาว
 phrases.eat_order,"could I see the menu, please",هل يمكنني رؤية قائمة الطعام من فضلك,메뉴판을 볼 수 있을까요,メニューを見せていただけますか,我可以看看菜单吗,ขอดูเมนูได้ไหม
 phrases.eat_order,I will have the grilled chicken,سآخذ الدجاج المشوي,구운 닭고기로 할게요,グリルチキンにします,我要烤鸡,ขอไก่ย่าง
 phrases.eat_order,I would like a coffee to go,أريد قهوة لآخذها معي,커피를 포장해 주세요,コーヒーを持ち帰りでお願いします,我要一杯外带咖啡,ขอกาแฟกลับบ้าน
@@ -43,31 +43,31 @@ phrases.eat_order,we need a few more minutes,نحتاج إلى بضع دقائق
 phrases.eat_order,can I get a takeaway box,هل يمكنني أخذ علبة للطعام المتبقي,포장 용기를 받을 수 있나요,持ち帰り用の箱をもらえますか,可以给我一个打包盒吗,ขอกล่องใส่กลับบ้านได้ไหม
 phrases.eat_bill,"could I have a receipt, please",هل يمكنني الحصول على إيصال من فضلك,영수증을 받을 수 있을까요,領収書をいただけますか,可以给我一张收据吗,ขอใบเสร็จได้ไหม
 phrases.eat_table,I have a reservation under the name,لديّ حجز باسم,이름으로 예약했어요,名前で予約しています,我以这个名字预订了,จองไว้ในชื่อ
-phrases.eat_diet,are you allergic to any medication,هل لديك حساسية من أي دواء,약물 알레르기가 있으세요,薬のアレルギーはありますか,你对什么药物过敏吗,แพ้ยาอะไรไหม
+phrases.eat_diet,are you allergic to any medication,هل لديك حساسية من أي دواء,약 알레르기가 있으세요,薬のアレルギーはありますか,你对什么药物过敏吗,แพ้ยาอะไรไหม
 phrases.shop_find,"I am just looking, thank you",شكرًا، ألقي نظرة فحسب,그냥 구경하는 거예요 고맙습니다,見ているだけです、ありがとうございます,我只是看看，谢谢,แค่ดูเฉย ๆ ขอบคุณ
 phrases.shop_find,can you help me find this,هل يمكنك مساعدتي في إيجاد هذا,이걸 찾는 걸 도와주실래요,これを探すのを手伝っていただけますか,你能帮我找这个吗,ช่วยหาสิ่งนี้ให้หน่อยได้ไหม
 phrases.shop_find,we are out of milk and bread,نفد الحليب والخبز,우유와 빵이 떨어졌어요,牛乳とパンがなくなりました,牛奶和面包没了,นมและขนมปังหมดแล้ว
-phrases.shop_find,it needs a little more salt,يحتاج إلى مزيد من الملح,소금이 조금 더 필요해요,塩がもう少し必要です,还需要再加点盐,ต้องใส่เกลือเพิ่มอีกหน่อย
+phrases.shop_find,it needs a little more salt,يحتاج إلى قليل من الملح الإضافي,소금이 조금 더 필요해요,塩がもう少し必要です,还需要再加点盐,ต้องใส่เกลือเพิ่มอีกหน่อย
 phrases.shop_find,let us make a grocery list,لنعدّ قائمة بالمشتريات,장보기 목록을 만들어요,買い物リストを作りましょう,我们列一个购物清单吧,มาทำรายการซื้อของกันเถอะ
 phrases.shop_find,I need a kilo of tomatoes,أحتاج إلى كيلوغرام من الطماطم,토마토 일 킬로그램이 필요해요,トマトが一キロ必要です,我需要一公斤西红柿,ต้องการมะเขือเทศหนึ่งกิโลกรัม
 phrases.shop_price,I would like to return this item,أريد إرجاع هذه القطعة,이 물건을 반품하고 싶어요,この商品を返品したいです,我想退掉这件商品,ต้องการคืนสินค้านี้
 phrases.shop_price,can I exchange this for another size,هل يمكنني استبدال هذا بمقاس آخر,다른 사이즈로 교환할 수 있나요,別のサイズに交換できますか,我可以换成别的尺码吗,เปลี่ยนเป็นไซซ์อื่นได้ไหม
-phrases.shop_price,does this come with a warranty,هل يأتي هذا مع ضمان,이건 보증이 되나요,これは保証付きですか,这个有保修吗,สินค้านี้มีประกันไหม
+phrases.shop_price,does this come with a warranty,هل يشمل هذا ضمانًا,이건 보증이 되나요,これは保証付きですか,这个有保修吗,สินค้านี้มีประกันไหม
 phrases.shop_price,let us read the contract carefully,لنقرأ العقد بعناية,계약서를 꼼꼼히 읽어 봐요,契約書をよく読みましょう,我们仔细读一下合同,มาอ่านสัญญาอย่างละเอียดกันเถอะ
 phrases.shop_price,I would like a full refund,أريد استرداد كامل المبلغ,전액 환불을 원해요,全額返金をお願いします,我想要全额退款,ต้องการคืนเงินเต็มจำนวน
 phrases.shop_price,can we work out a deal,هل يمكننا الوصول إلى اتفاق,합의할 수 있을까요,折り合いをつけられますか,我们能谈拢吗,เราตกลงกันได้ไหม
 phrases.shop_price,what if we try it this way,ماذا لو جربنا بهذه الطريقة,이렇게 해 보면 어떨까요,こうしてみてはどうでしょう,如果我们这样试试呢,ถ้าลองทำแบบนี้ล่ะ
 phrases.shop_price,let us put it in writing,لنوثّق ذلك كتابةً,서면으로 남겨요,書面に残しましょう,我们把它写下来吧,มาทำเป็นลายลักษณ์อักษรกันเถอะ
 phrases.shop_price,let us discuss the terms clearly,لنناقش الشروط بوضوح,조건을 분명하게 이야기해요,条件をはっきり話し合いましょう,我们把条款说清楚,มาคุยเงื่อนไขให้ชัดเจนกัน
-phrases.shop_price,can we find a middle ground,هل يمكننا إيجاد حل وسط,절충안을 찾을 수 있을까요,中間点を見つけられますか,我们能找到折中办法吗,เราหาทางสายกลางได้ไหม
+phrases.shop_price,can we find a middle ground,هل يمكننا إيجاد حل وسط,절충안을 찾을 수 있을까요,妥協点を見つけられますか,我们能找到折中办法吗,เราหาทางสายกลางได้ไหม
 phrases.shop_price,is there any flexibility on the price,هل هناك مرونة في السعر,가격을 조정할 여지가 있나요,価格に融通は利きますか,价格有商量的余地吗,ราคาต่อรองได้ไหม
 phrases.shop_price,let us review the details before signing,لنراجع التفاصيل قبل التوقيع,서명하기 전에 세부 사항을 검토해요,署名の前に詳細を確認しましょう,签字前我们先核对细节,ตรวจรายละเอียดก่อนเซ็นกันเถอะ
 phrases.shop_price,can we agree on a timeline,هل يمكننا الاتفاق على جدول زمني,일정에 합의할 수 있을까요,スケジュールに合意できますか,我们能商定时间表吗,เรากำหนดตารางเวลาร่วมกันได้ไหม
-phrases.shop_price,let us finalize the agreement today,لنُتمّ الاتفاق اليوم,오늘 합의를 마무리해요,今日合意をまとめましょう,我们今天完成协议吧,มาสรุปข้อตกลงวันนี้กันเถอะ
+phrases.shop_price,let us finalize the agreement today,لنُتمّ الاتفاق اليوم,오늘 합의를 마무리해요,今日合意をまとめましょう,我们今天敲定协议吧,มาสรุปข้อตกลงวันนี้กันเถอะ
 phrases.shop_try,that jacket looks great on you,هذه السترة تناسبك كثيرًا,그 재킷이 정말 잘 어울려요,そのジャケットがとても似合っています,那件夹克你穿很好看,แจ็กเก็ตตัวนั้นเข้ากับคุณมาก
 phrases.shop_try,where did you get those shoes,من أين اشتريت هذا الحذاء,그 신발 어디서 샀어요,その靴はどこで買いましたか,你的鞋子在哪里买的,ซื้อรองเท้าคู่นั้นมาจากไหน
 phrases.shop_try,I need to change my clothes,يجب أن أغيّر ملابسي,옷을 갈아입어야 해요,着替えなければなりません,我需要换衣服,ต้องเปลี่ยนเสื้อผ้า
-phrases.shop_try,do you have this in cotton,هل لديكم هذا من القطن,이것 면 소재로 있나요,これは綿素材のものはありますか,这个有棉质的吗,มีแบบผ้าฝ้ายไหม
+phrases.shop_try,do you have this in cotton,هل لديكم هذا من القطن,이것 면 소재로 있나요,綿素材のものはありますか,这个有棉质的吗,มีแบบผ้าฝ้ายไหม
 phrases.shop_try,I need a warm winter coat,أحتاج إلى معطف شتوي دافئ,따뜻한 겨울 코트가 필요해요,暖かい冬のコートが必要です,我需要一件保暖的冬季外套,ต้องการเสื้อโค้ทกันหนาว
 phrases.shop_try,I am trying to stay in shape,أحاول المحافظة على لياقتي,몸매를 유지하려고 노력 중이에요,体型を維持しようとしています,我在努力保持身材,พยายามรักษารูปร่างอยู่
 phrases.shop_try,I am trying to eat healthier,أحاول تناول طعام أكثر صحة,더 건강하게 먹으려고 노력 중이에요,もっと健康的に食べようとしています,我在努力吃得更健康,พยายามกินให้ดีต่อสุขภาพมากขึ้น
@@ -76,6 +76,6 @@ phrases.airport,here is my passport and boarding pass,إليك جواز سفري
 phrases.airport,"I would like a window seat, please",أريد مقعدًا بجانب النافذة من فضلك,창가 좌석으로 주세요,窓側の席をお願いします,我想要靠窗的座位,ขอที่นั่งริมหน้าต่าง
 phrases.airport,which gate does my flight leave from,من أي بوابة تغادر رحلتي,제 항공편은 몇 번 게이트예요,私の便は何番ゲートですか,我的航班从哪个登机口出发,เที่ยวบินของฉันออกจากประตูไหน
 phrases.airport,how many bags are you checking,كم حقيبة ستشحن,가방을 몇 개 부치세요,荷物はいくつ預けますか,你托运几件行李,โหลดกระเป๋ากี่ใบ
-phrases.airport,put your phone on airplane mode,ضع هاتفك على وضع الطيران,휴대폰을 비행기 모드로 해 주세요,携帯を機内モードにしてください,请把手机调成飞行模式,กรุณาเปิดโหมดเครื่องบินที่โทรศัพท์
+phrases.airport,put your phone on airplane mode,ضع هاتفك على وضع الطيران,휴대폰을 비행기 모드로 해 주세요,携帯を機内モードにしてください,请把手机调成飞行模式,กรุณาเปิดโหมดเครื่องบินในโทรศัพท์
 phrases.airport,what is the purpose of your visit,ما غرض زيارتك,방문 목적이 무엇인가요,訪問の目的は何ですか,你来访的目的是什么,วัตถุประสงค์ในการมาเยือนคืออะไร
-phrases.hotel,"I would like to check in, please",أريد تسجيل الوصول من فضلك,체크인하고 싶어요,チェックインをお願いします,我想办理登机手续,ขอเช็กอิน
+phrases.hotel,"I would like to check in, please",أريد تسجيل الوصول من فضلك,체크인하고 싶어요,チェックインをお願いします,我想办理入住手续,ขอเช็กอิน

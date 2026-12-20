@@ -54,7 +54,7 @@ study.questions_pron,none,没有一个,کوئی نہیں,никой,ingen,καν
 study.questions_pron,some,一些,کچھ,някои,några,μερικοί,niektórzy,некоторые,bazı,برخی
 study.questions_pron,other,其他,دوسرا,друг,annan,άλλος,inny,другой,diğer,دیگر
 study.questions_pron,whose,谁的,کس کا,чий,vems,ποιανού,czyj,чей,kimin,مال چه کسی
-study.questions_pron,anyone,任何人,کوئی بھی,всеки,vem som helst,οποιοσδήποτε άνθρωπος,ktokolwiek,кто угодно,herkes,هر کسی
+study.questions_pron,anyone,任何人,کوئی بھی,всеки,vem som helst,οποιοσδήποτε άνθρωπος,ktokolwiek,кто угодно,herhangi biri,هر کسی
 study.questions_pron,either,任一,کوئی ایک,който и да е от двамата,endera,οποιοσδήποτε από τους δύο,którykolwiek,любой из двух,ikisinden biri,یکی از دو
 study.questions_pron,nobody,没有人,کوئی نہیں ہے,никой човек,ingen människa,κανένας άνθρωπος,nikt,никто,kimse,هیچ‌کس
 study.questions_pron,another,另一个,ایک اور,друг един,en annan,ένας άλλος,inny jeden,ещё один,bir başka,یکی دیگر
@@ -88,7 +88,7 @@ life.food_drink,pie,派,پائی,пай,paj,πίτα γλυκιά,ciasto,пир�
 life.food_drink,lamb,羔羊肉,بھیڑ کا گوشت,агнешко,lamm,αρνί,jagnięcina,баранина,kuzu eti,گوشت بره
 life.food_drink,sour,酸,کھٹا,кисел,sur,ξινός,kwaśny,кислый,ekşi,ترش
 life.food_drink,aroma,香气,خوشبو,аромат,arom,άρωμα,aromat,аромат,koku,عطر
-life.food_drink,bland,清淡,پھیکا,безвкусен,intetsägande,άνοστος,mdły,пресный,yavan,بی‌طعم
+life.food_drink,bland,清淡,پھیکا,безвкусен,smaklös,άνοστος,mdły,пресный,yavan,بی‌طعم
 life.food_drink,fresh,新鲜,تازہ,пресен,färsk,φρέσκος,świeży,свежий,taze,تازه
 life.food_drink,juice,果汁,جوس,сок,juice,χυμός,sok,сок плодовый,meyve suyu,آبمیوه
 life.food_drink,lemon,柠檬,لیموں,лимон,citron,λεμόνι,cytryna,лимон,limon,لیمو
@@ -107,7 +107,7 @@ life.food_drink,avocado,牛油果,ایوکاڈو,авокадо,avokado,αβοκ
 life.food_drink,coconut,椰子,ناریل,кокос,kokosnöt,καρύδα,kokos,кокос,hindistan cevizi,نارگیل
 life.food_drink,falafel,法拉费,فلافل,фалафел,falafel,φαλάφελ,falafel,фалафель,falafel,فلافل
 home.bedroom,lamp,灯,چراغ,лампа,lampa,λάμπα,lampa,лампа,lamba,لامپ
-home.bedroom,duvet,被子,لحاف,юрган,täcke,πάπλωμα,kołdra,одеяло,nevresim,لحاف پر
+home.bedroom,duvet,被子,لحاف,юрган,täcke,πάπλωμα,kołdra,одеяло,yorgan,لحاف پر
 home.bathroom,bucket,水桶,بالٹی,кофа,hink,κουβάς,wiadro,ведро,kova,سطل
 home.bathroom,faucet,水龙头,نلکا,кран,kran,βρύση,kran łazienkowy,смеситель,musluk,شیر آب
 home.bathroom,shower,淋浴,شاور,душ,dusch,ντους,prysznic,душ кабина,duş,دوش
@@ -153,11 +153,11 @@ home.kitchen,spatula,锅铲,چمچہ پلٹنے والا,шпатула,stekspad
 home.kitchen,thermos,保温瓶,تھرماس,термос,termos,θερμός,termos,термос,termos şişe,فلاسک
 home.cooking_tools,colander,漏盆,چھلنی برتن,гевгир,durkslag,τρυπητό,durszlak,дуршлаг,süzgeç,آبکش
 home.kitchen,colander,漏盆,چھلنی برتن,гевгир,durkslag,τρυπητό,durszlak,дуршлаг,süzgeç,آبکش
-home.kitchen,cupboard,橱柜,الماری,,skåp,ντουλάπι,szafka,буфет,dolap,کمد آشپزخانه
+home.kitchen,cupboard,橱柜,الماری,,skåp,ντουλάπι,szafka,шкаф,dolap,کمد آشپزخانه
 home.kitchen,dish rack,碗架,برتن رکھنے کا ریک,сушилник за съдове,diskställ,στεγνωτήριο πιάτων,suszarka do naczyń,сушилка для посуды,bulaşık rafı,جاظرفی
 home.kitchen,dish soap,洗洁精,برتن دھونے کا صابن,препарат за съдове,diskmedel,υγρό πιάτων,płyn do naczyń,средство для мытья посуды,bulaşık deterjanı,مایع ظرفشویی
 home.kitchen,lunch box,饭盒,لنچ باکس,кутия за обяд,matlåda,τάπερ φαγητού,pudełko na lunch,ланч-бокс,beslenme kutusu,ظرف ناهار
-home.kitchen,soup bowl,汤碗,سوپ کا پیالہ,купа за супа,soppskål,πιάτο σούπας,miska na zupę,тарелка для супа,çorba kasesi,کاسه سوپ
+home.kitchen,soup bowl,汤碗,سوپ کا پیالہ,купа за супа,soppskål,μπολ σούπας,miska na zupę,миска для супа,çorba kasesi,کاسه سوپ
 home.cooking_tools,can opener,开罐器,ڈبہ کھولنے والا,отварачка за консерви,konservöppnare,ανοιχτήρι κονσερβών,otwieracz do puszek,консервный нож,konserve açacağı,بازکن کنسرو
 home.kitchen,can opener,开罐器,ڈبہ کھولنے والا,отварачка за консерви,konservöppnare,ανοιχτήρι κονσερβών,otwieracz do puszek,консервный нож,konserve açacağı,بازکن کنسرو
 home.cooking_tools,rolling pin,擀面杖,بیلن,точилка,kavel,πλάστης,wałek do ciasta,скалка,oklava,وردنه
@@ -169,11 +169,11 @@ study.school,chalk,粉笔,چاک,тебешир,krita,κιμωλία,kreda,ме�
 study.exams_study,essay,作文,مضمون,есе,uppsats,έκθεση,esej,сочинение,kompozisyon,انشا
 study.exams_study,grade,成绩,درجہ,оценка,betyg,βαθμός,ocena,отметка,not,نمره
 study.school,grade,成绩,درجہ,оценка,betyg,βαθμός,ocena,отметка,not,نمره
-study.exams_study,course,课程,کورس,курс,kurs,μάθημα,kurs,курс обучения,ders programı,دوره
+study.exams_study,course,课程,کورس,курс,kurs,μάθημα,kurs,курс обучения,kurs,دوره
 study.school,recess,课间休息,وقفہ,междучасие,rast,διάλειμμα,przerwa,перемена,teneffüs,زنگ تفریح
 study.school,college,学院,کالج,колеж,högskola,κολέγιο,college,колледж,kolej,کالج
-study.exams_study,lecture,讲座,لیکچر,лекция,föreläsning,διάλεξη,wykład,лекция вузовская,ders konferansı,سخنرانی
-study.school,lecture,讲座,لیکچر,лекция,föreläsning,διάλεξη,wykład,лекция вузовская,ders konferansı,سخنرانی
+study.exams_study,lecture,讲座,لیکچر,лекция,föreläsning,διάλεξη,wykład,лекция вузовская,ders,سخنرانی
+study.school,lecture,讲座,لیکچر,лекция,föreläsning,διάλεξη,wykład,лекция вузовская,ders,سخنرانی
 study.exams_study,library,图书馆,کتب خانہ,библиотека,bibliotek,βιβλιοθήκη,biblioteka,библиотека школьная,kütüphane,کتابخانه
 study.school,library,图书馆,کتب خانہ,библиотека,bibliotek,βιβλιοθήκη,biblioteka,библиотека школьная,kütüphane,کتابخانه
 study.school,subject,科目,مضمون درس,предмет,ämne,μάθημα σχολικό,przedmiot,школьный предмет,ders konusu,درس

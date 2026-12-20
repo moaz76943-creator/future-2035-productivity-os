@@ -1,26 +1,26 @@
 branch,en,ar,hu,fi,id,vi,hi,th,fa,ur,bn,ms
 study.grammar_links,albeit,,,joskin,meskipun,,,,,,,
-study.grammar_links,assuming,,"feltéve, hogy",olettaen,dengan asumsi,,मान लीजिए,,,,ধরে নিলে,dengan andaian
+study.grammar_links,assuming,,"feltéve, hogy",olettaen,dengan asumsi,,यह मानते हुए,,,,ধরে নিলে,dengan andaian
 study.numbers_time,asynchronous,,aszinkron,asynkroninen,,không đồng bộ,असमकालिक,,,,অ্যাসিনক্রোনাস,
 study.numbers_time,biannual,,féléves,puolivuosittainen,dua kali setahun,hai lần một năm,छमाही,,,,ষান্মাসিক,dua kali setahun
 study.calendar,bimonthly,,kéthavonta,kahden kuukauden välein,dua bulanan,hai tháng một lần,द्विमासिक,,,,দ্বিমাসিক,dua bulanan
-study.numbers_time,chronology,,időrend,aikajärjestys,kronologi,niên đại,कालक्रम,,,,কালানুক্রম,kronologi
+study.numbers_time,chronology,,időrend,aikajärjestys,kronologi,trình tự thời gian,कालक्रम,,,,কালানুক্রম,kronologi
 life.daily_routine,cool-down,,levezetés,,pendinginan,thả lỏng cơ thể,कूल-डाउन,,,,কুল-ডাউন,aktiviti menyejukkan badan
-life.restaurant,culinary,,konyhai,ruoanlaitto-,kuliner,,पाककला संबंधी,,,,,kulinari
+life.restaurant,culinary,,konyhai,kulinaarinen,kuliner,,पाककला संबंधी,,,,,kulinari
 life.restaurant,diner,,,ruokailija,pengunjung restoran,thực khách,भोजन करने वाला,,,,,pelanggan restoran
 life.daily_routine,doze,,szunyókál,torkkua,terlelap sebentar,chợp mắt,,,,,,terlelap
 life.daily_routine,drowsy,,,uninen,mengantuk berat,,,,,,তন্দ্রাচ্ছন্ন,
 study.grammar_links,equally,,egyformán,yhtä lailla,sama rata,như nhau,समान रूप से,,,,সমানভাবে,sama rata
 study.grammar_links,evidently,,nyilvánvalóan,ilmeisesti,jelas sekali,rõ ràng là,स्पष्ट रूप से,,,,স্পষ্টতই,jelas sekali
 study.grammar_links,explicitly,,kifejezetten,nimenomaisesti,secara eksplisit,một cách rõ ràng,साफ़-साफ़,,,,স্পষ্টভাবে,secara jelas
-study.grammar_links,granted,,elfogadva,myönnetty,diakui,được cấp,स्वीकृत,,,,মঞ্জুর,diluluskan
+study.grammar_links,granted,,elfogadva,myönnetty,diakui,dù vậy,यद्यपि,,,,যদিও,diluluskan
 life.daily_routine,hydrate,,hidratál,nesteyttää,,cấp nước,हाइड्रेट करना,,,,পানিশূন্যতা দূর করা,
 study.prepositions,instead of,,helyett,sen sijaan että,sebagai ganti,thay vì,,แทนที่จะ,,,এর পরিবর্তে,sebagai ganti
 study.numbers_time,lag,,,viive,jeda,độ trễ,,,,,,lengah
 study.numbers_time,latency,,késleltetés,latenssi,,độ trễ mạng,विलंबता,,,,লেটেন্সি,
 study.verbs_daily,make the bed,,beágyaz,sijata sänky,merapikan tempat tidur,dọn giường,,ปูเตียง,,,বিছানা গোছানো,mengemas katil
 life.daily_routine,oversleep,,elalszik,nukkua pommiin,bangun kesiangan,ngủ quên,ज़्यादा सोना,,,,বেশি ঘুমানো,terlajak tidur
-world.geography,peak,,csúcs,huippu,puncak,đỉnh điểm,,,,,,kemuncak
+world.geography,peak,,csúcs,huippu,puncak,đỉnh núi,,,,,,kemuncak
 world.common_01,perfect,,tökéletes,täydellinen,sempurna,hoàn hảo,बिल्कुल सही,,,,নিখুঁত,sempurna
 life.daily_routine,power-nap,,gyors alvás,,,ngủ trưa ngắn,छोटी झपकी,,,,ছোট ঘুম,
 study.calendar,preceding,,megelőző,edeltävä,sebelumnya,trước đó,पूर्ववर्ती,,,,পূর্ববর্তী,terdahulu
@@ -31,12 +31,12 @@ life.daily_routine,rejuvenate,,megfiatalít,nuorentaa,,trẻ hóa,तरोत�
 world.common_01,same,,ugyanaz,sama,sama,giống nhau,वही,,,,একই,
 life.restaurant,scrumptious,,mennyei,maukas,nikmat sekali,,लजीज़,,,,মুখরোচক,
 study.numbers_time,sequential,,egymás utáni,,berurutan,tuần tự,क्रमिक,,,,,
-life.daily_routine,snooze,,,torkahtaa,tidur sebentar,báo lại,झपकी,,,,তন্দ্রা,tidur ayam
+life.daily_routine,snooze,,,torkahtaa,tidur sebentar,báo lại,झपकी,,,,অল্পক্ষণ ঘুমানো,tidur ayam
 study.numbers_time,synchronous,,szinkron,synkroninen,sinkron,đồng bộ,समकालिक,,,,,
-study.numbers_time,tentative,,,,sementara waktu,dự kiến,अनंतिम,,,,,bersifat sementara
+study.numbers_time,tentative,,,,sementara waktu,chưa chắc chắn,अनंतिम,,,,,bersifat sementara
 study.numbers_time,timeless,,időtlen,ajaton,abadi,vượt thời gian,कालातीत,,,,চিরন্তন,abadi
 world.jobs_sports,tournament,,bajnokság,turnaus,turnamen,giải đấu,,ทัวร์นาเมนต์,,,টুর্নামেন্ট,kejohanan
-study.calendar,trimester,,trimeszter,kolmannes,,tam cá nguyệt,,,,,,trimester
+study.calendar,trimester,,trimeszter,vuosikolmannes,,tam cá nguyệt,,,,,,trimester
 study.numbers_time,turnaround,,átfutási idő,läpimenoaika,waktu penyelesaian,thời gian hoàn thành,पूर्ण होने का समय,,,,,
 life.daily_routine,unwind,,kikapcsolódik,,bersantai,,,,,,,
 life.daily_routine,warm-up,,,alkulämmittely,pemanasan,,वार्म-अप,,,,ওয়ার্ম-আপ,
@@ -54,12 +54,12 @@ world.directions,north side,,,,sisi utara,,,ด้านเหนือ,سمت �
 world.directions,opposite side,,,,sisi seberang,phía đối diện,,ฝั่งตรงข้าม,طرف مقابل,,,sebelah seberang
 life.spices_grains,paprika,,,paprikajauhe,,,पैपरिका,,,,পাপরিকা,
 home.kitchen,parchment paper,,sütőpapír,leivinpaperi,kertas roti,,,,,,বেকিং পেপার,kertas pembakar
-world.environment,pavilion,,,paviljonki,paviliun,gian hàng,,,,,প্যাভিলিয়ন,astaka
+world.environment,pavilion,,,paviljonki,paviliun,đình nghỉ,,,,,প্যাভিলিয়ন,astaka
 study.calendar,perennial,,,,tanaman tahunan,cây lâu năm,बारहमासी,,,,বহুবর্ষজীবী,tanaman saka
 study.numbers_time,period,,időszak,,periode,,,,,,,
 study.numbers_time,phase,,fázis,,fase,,,,,,,fasa
 study.verbs_motion,plunge,,,,terjun,,,,,,,
-study.math,power,,,,daya,,,,,,ক্ষমতা,kuasa
+study.math,power,,,,daya,,,,,,ঘাত,kuasa
 study.science_lab,data points,,adatpontok,datapisteet,titik data,,,,,,,
 study.adverbs,first of all,,először is,ensinnäkin,pertama-tama,,,,,,,
 study.grammar_links,firstly,,elsőként,ensiksi,pertama,,,,,,,
@@ -99,7 +99,7 @@ study.school,recess,,,välitunti,jam istirahat,,,,,,,
 study.phone_comm,recharge,,újratölt,ladata uudelleen,mengisi ulang,,,,,,,
 life.food_drink,recipe,,,,resep,,नुस्खा,,,,,
 home.living,recliner,,,lepotuoli,kursi malas,,,,,,,
-world.plants_trees,reed,,nád,,buluh,,,,,,,
+world.plants_trees,reed,,nád,,rumput buluh,,,,,,,
 study.adjectives,reflective,,,,reflektif,,चिंतनशील,,,,,
 study.verbs_mind,regret,,megbánja,katua,menyesal,,,,,,,
 life.body_health,rehabilitation,,rehabilitáció,kuntoutus,rehabilitasi,,,,,,,
@@ -126,7 +126,7 @@ life.sweets_snacks,samosa,,,samosa,,,,,,,,
 study.science_lab,sample,,,näyte,sampel,,,,,,,
 world.geography,sand dune,,homokdűne,hiekkadyyni,bukit pasir,,,,,,,
 world.nature_weather,sandstorm,,homokvihar,hiekkamyrsky,badai pasir,,,,,,,
-life.daily_routine,sanitize,,,desinfioida,,,स्वच्छ करना,,,,,membasmi kuman
+life.daily_routine,sanitize,,,desinfioida,,,कीटाणुरहित करना,,,,,membasmi kuman
 world.plants_trees,sapling,,csemete,,bibit pohon,,,,,,,
 life.clothing,saree,,száré,sari,sari,,,,,,,
 study.school,satchel,,iskolatáska,koululaukku,tas sekolah,,,,,,,
@@ -172,17 +172,17 @@ home.kitchen,spice rack,,fűszertartó polc,,rak bumbu,,,,,,,
 life.food_drink,spicy,,,tulinen,pedas,,तीखा,,,,,
 study.school,sports day,,sportnap,urheilupäivä,hari olahraga,,,,,,,
 study.media_news,sports news,,sporthírek,urheilu-uutiset,berita olahraga,,,,,,,
-study.verbs_daily,spray,,spray,suihke,semprotan,,,,,,,
+study.verbs_daily,spray,,spray,suihkuttaa,semprotan,,,,,,,
 life.cooking_methods,squeeze,,kifacsar,puristaa,memeras,,,,,,,
 world.countries,sri lanka,,Srí Lanka,Sri Lanka,Sri Lanka,,,,,,,
-home.tools_repair,stake,,,,taruhan,,,,سهام,,বাজি,
+home.tools_repair,stake,,,,pancang,,,,میخ چوبی,,খুঁটি,
 world.sports_fitness,stamina,,állóképesség,kestävyys,stamina,,,,,,,
 home.kitchen,stand mixer,,,yleiskone,mixer berdiri,,,,,,,
 life.spices_grains,star anise,,,,bunga lawang,,चक्र फूल,,,,তারা মৌরি,
 study.business,startup,,startup,startup,perusahaan rintisan,,,,,,,
 life.senses,stench,,bűz,löyhkä,bau busuk,,,,,,,
 study.verbs_motion,step,,lép,astua,melangkah,,,,,,,
-study.office_tech,sticky note,,jegyzettömb,tarralappu,catatan tempel,,,,,,,
+study.office_tech,sticky note,,öntapadós jegyzetlap,tarralappu,catatan tempel,,,,,,,
 common.qualities,stormy,,viharos,,,,,,,,ঝড়ো,
 life.appearance,straight hair,,egyenes haj,suorat hiukset,rambut lurus,,,,,,,
 world.geography,strait,,,salmi,selat,,,,,,,

@@ -64,10 +64,16 @@ class TransferEncoder {
         for (final r in t.rows) t.columns.map((c) => csvCell(r[c.id] ?? '')).join(','),
       ].join('\r\n'),
     ),
-    _ => doc(TransferDoc.ofTable(t), f),
+    _ => doc(TransferDoc.ofTable(t), f, textColumnLabel: t.title),
   };
 
-  Future<Uint8List> doc(TransferDoc d, TransferFormat f) async => switch (f) {
+  /// [textColumnLabel] is the localized header used when a document is
+  /// written as a one-column table (CSV/XLSX); callers pass it from ARB.
+  Future<Uint8List> doc(
+    TransferDoc d,
+    TransferFormat f, {
+    required String textColumnLabel,
+  }) async => switch (f) {
     TransferFormat.docx => OfficeWriter.docx(d),
     TransferFormat.pdf => _pdf.render(d.plain),
     TransferFormat.md => _utf8Bom(MarkdownDoc.fromBlocks(d.blocks)),
@@ -76,7 +82,7 @@ class TransferEncoder {
       TransferTable(
         title: d.blocks.firstOrNull?.text ?? '',
         rtl: d.rtl,
-        columns: const [TransferColumn('text', 'text')],
+        columns: [TransferColumn('text', textColumnLabel)],
         rows: [
           for (final b in d.blocks) {'text': b.text},
         ],

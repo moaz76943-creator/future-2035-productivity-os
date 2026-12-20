@@ -1,7 +1,7 @@
 branch,en,ar,ro,hu,fi,el,bg,da
-phrases.airport,where is the security check,أين نقطة التفتيش الأمني,Unde este controlul de securitate,Hol van a biztonsági ellenőrzés,Missä turvatarkastus on,Πού είναι ο έλεγχος ασφαλείας,Къде е охранителната проверка,Hvor er sikkerhedskontrollen
+phrases.airport,where is the security check,أين نقطة التفتيش الأمني,Unde este controlul de securitate,Hol van a biztonsági ellenőrzés,Missä turvatarkastus on,Πού είναι ο έλεγχος ασφαλείας,Къде е проверката за сигурност,Hvor er sikkerhedskontrollen
 phrases.airport,my flight was canceled,أُلغيت رحلتي,Zborul meu a fost anulat,A járatomat törölték,Lentoni peruttiin,Η πτήση μου ακυρώθηκε,Полетът ми беше отменен,Mit fly er aflyst
-phrases.airport,I missed my connecting flight,فاتتني رحلة الربط,Mi-a scăpat zborul de legătură,Lekéstem a csatlakozást,Myöhästyin jatkolennolta,Έχασα την πτήση σύνδεσης,Изпуснах полета с прекачване,Jeg missede mit forbindelsesfly
+phrases.airport,I missed my connecting flight,فاتتني رحلة الربط,Mi-a scăpat zborul de legătură,Lekéstem a csatlakozást,Myöhästyin jatkolennolta,Έχασα την πτήση ανταπόκρισης,Изпуснах полета с прекачване,Jeg missede mit forbindelsesfly
 phrases.airport,what time do we land,متى سنهبط,La ce oră aterizăm,Mikor szállunk le,Mihin aikaan laskeudumme,Τι ώρα προσγειωνόμαστε,В колко часа кацаме,Hvornår lander vi
 phrases.hotel,could we get fresh towels,هل يمكن أن نحصل على مناشف نظيفة,Am putea primi prosoape curate,Kaphatnánk tiszta törölközőt,Saisimmeko puhtaita pyyhkeitä,Θα μπορούσαμε να έχουμε καθαρές πετσέτες,Може ли чисти кърпи,Kunne vi få rene håndklæder
 phrases.hotel,what time is breakfast served,متى يُقدَّم الإفطار,La ce oră se servește micul dejun,Mikor szolgálják fel a reggelit,Mihin aikaan aamiainen tarjoillaan,Τι ώρα σερβίρεται το πρωινό,В колко часа се сервира закуската,Hvornår serveres morgenmaden
@@ -12,11 +12,11 @@ phrases.hotel,how long is the lease,ما مدة عقد الإيجار,Cât durea
 phrases.hotel,when can I move in,متى يمكنني الانتقال,Când mă pot muta,Mikor költözhetek be,Milloin voin muuttaa sisään,Πότε μπορώ να μετακομίσω,Кога мога да се нанеса,Hvornår kan jeg flytte ind
 phrases.hotel,the sink is leaking,يتسرّب الماء من المغسلة,Chiuveta curge,A mosogató szivárog,Pesuallas vuotaa,Ο νιπτήρας στάζει,Мивката тече,Vasken lækker
 phrases.hotel,the heater needs repairing,المدفأة تحتاج إلى إصلاح,Încălzirea trebuie reparată,A fűtést meg kell javítani,Lämmitys pitää korjata,Η θέρμανση χρειάζεται επισκευή,Отоплението трябва да се поправи,Varmen skal repareres
-phrases.hotel,the neighborhood is very family-friendly,الحي مناسب جدًا للعائلات,Cartierul este foarte potrivit pentru familii,A környék nagyon családbarát,Alue on erittäin perheystävällinen,Η γειτονιά είναι πολύ οικογενειακή,Кварталът е много подходящ за семейства,Kvarteret er meget børnevenligt
+phrases.hotel,the neighborhood is very family-friendly,الحي مناسب جدًا للعائلات,Cartierul este foarte potrivit pentru familii,A környék nagyon családbarát,Alue on erittäin perheystävällinen,Η γειτονιά είναι πολύ οικογενειακή,Кварталът е много подходящ за семейства,Kvarteret er meget familievenligt
 phrases.hotel,everything is within walking distance,يمكن الوصول إلى كل شيء سيرًا على الأقدام,Totul este la distanță de mers pe jos,Minden gyalog elérhető,Kaikki on kävelymatkan päässä,Όλα είναι σε απόσταση περπατήματος,Всичко е на пешеходно разстояние,Alt ligger inden for gåafstand
 phrases.dir_ask,is it far from here,هل هو بعيد عن هنا,Este departe de aici,Messze van innen,Onko se kaukana täältä,Είναι μακριά από εδώ,Далеч ли е оттук,Er det langt herfra
 phrases.dir_ask,it is on your right,إنه على يمينك,Este pe partea ta dreaptă,A jobb oldaladon van,Se on oikealla puolellasi,Είναι στα δεξιά σου,Намира се от дясната ти страна,Det er på din højre side
-phrases.dir_ask,take the second exit,اسلك المخرج الثاني,Ia a doua ieșire,Hajts le a második kijáratnál,Ota toinen liittymä,Πάρε τη δεύτερη έξοδο,Хвани втория изход,Tag anden afkørsel
+phrases.dir_ask,take the second exit,اسلك المخرج الثاني,Ia a doua ieșire,Hajts le a második kijáratnál,Ota toinen liittymä,Πάρε τη δεύτερη έξοδο,Вземи втория изход,Tag den anden afkørsel
 phrases.transport,which train goes to downtown,أي قطار يذهب إلى وسط المدينة,Ce tren merge spre centru,Melyik vonat megy a belvárosba,Mikä juna menee keskustaan,Ποιο τρένο πάει στο κέντρο,Кой влак отива до центъра,Hvilket tog kører til centrum
 phrases.transport,"fill it up, please",املأ الخزان من فضلك,"Plinul, vă rog",Tele kérem,"Täyteen, kiitos","Γεμίστε το, παρακαλώ","Пълен резервоар, моля","Fyld den op, tak"
 phrases.transport,where can I park here,أين يمكنني ركن السيارة هنا,Unde pot parca aici,Hol parkolhatok itt,Mihin voin pysäköidä täällä,Πού μπορώ να παρκάρω εδώ,Къде мога да паркирам тук,Hvor kan jeg parkere her
@@ -52,11 +52,11 @@ phrases.emergency,my phone was stolen,سُرق هاتفي,Mi-a fost furat telefo
 phrases.emergency,please evacuate the building,يرجى إخلاء المبنى,Vă rugăm să evacuați clădirea,"Kérjük, ürítse ki az épületet",Poistukaa rakennuksesta,Παρακαλώ εκκενώστε το κτίριο,"Моля, евакуирайте сградата","Forlad bygningen, tak"
 phrases.emergency,please keep a safe distance,يرجى الحفاظ على مسافة آمنة,Vă rugăm să păstrați o distanță sigură,"Kérjük, tartson biztonságos távolságot",Pitäkää turvaväli,Παρακαλώ κρατήστε ασφαλή απόσταση,"Моля, пазете безопасна дистанция","Hold sikker afstand, tak"
 phrases.pain,I have a sore throat,أشعر بألم في حلقي,Mă doare gâtul,Fáj a torkom,Kurkkuani särkee,Πονάει ο λαιμός μου,Боли ме гърлото,Jeg har ondt i halsen
-phrases.pain,I have a toothache,أشعر بألم في أسناني,Mă doare un dinte,Fáj a fogam,Hampaani särkee,Πονάει το δόντι μου,Боли ме зъб,Jeg har tandpine
+phrases.pain,I have a toothache,أشعر بألم في سني,Mă doare un dinte,Fáj a fogam,Hampaani särkee,Πονάει το δόντι μου,Боли ме зъб,Jeg har tandpine
 phrases.pain,please take a deep breath,تنفس بعمق من فضلك,"Respiră adânc, te rog","Kérlek, vegyél mély levegőt",Hengitä syvään,"Πάρε βαθιά ανάσα, παρακαλώ","Поеми дълбоко въздух, моля","Træk vejret dybt, tak"
 phrases.pain,drink plenty of water,اشرب كثيرًا من الماء,Bea multă apă,Igyál sok vizet,Juo paljon vettä,Πίνε πολύ νερό,Пий много вода,Drik rigeligt med vand
-phrases.pharmacy,where is the nearest pharmacy,أين أقرب صيدلية,Unde este cea mai apropiată farmacie,Hol van a legközelebbi gyógyszertár,Missä on lähin apteekki,Πού είναι το πλησιέστερο φαρμακείο,Къде е най-близката аптека,Hvor er nærmeste apotek
-phrases.office,I have a tight deadline,مهلة التسليم قصيرة جدًا,Am un termen limită strâns,Szűk a határidőm,Minulla on tiukka määräaika,Έχω στενή προθεσμία,Имам стегнат срок,Jeg har en stram deadline
+phrases.pharmacy,where is the nearest pharmacy,أين أقرب صيدلية,Unde este cea mai apropiată farmacie,Hol van a legközelebbi gyógyszertár,Missä on lähin apteekki,Πού είναι το πλησιέστερο φαρμακείο,Къде е най-близката аптека,Hvor er det nærmeste apotek
+phrases.office,I have a tight deadline,مهلة التسليم قصيرة جدًا,Am un termen limită strâns,Szűk a határidőm,Minulla on tiukka määräaika,Έχω πιεστική προθεσμία,Имам много кратък срок,Jeg har en stram deadline
 phrases.office,let me check my schedule,دعني أراجع جدولي,Să-mi verific programul,Megnézem a naptáramat,Tarkistan kalenterini,Να ελέγξω το πρόγραμμά μου,Да проверя графика си,Lad mig tjekke min kalender
 phrases.office,let us touch base later,لنتواصل لاحقًا,Mai vorbim mai târziu,Később egyeztetünk,Jutellaan myöhemmin,Θα τα πούμε αργότερα,Ще поговорим по-късно,Vi tales ved senere
 phrases.office,can you handle this task,هل يمكنك تولي هذه المهمة,Te descurci cu această sarcină,El tudod végezni ezt a feladatot,Selviätkö tästä tehtävästä,Μπορείς να αναλάβεις αυτή την εργασία,Можеш ли да се заемеш с тази задача,Kan du klare denne opgave

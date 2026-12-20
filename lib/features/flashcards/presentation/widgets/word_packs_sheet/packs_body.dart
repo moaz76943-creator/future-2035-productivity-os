@@ -41,7 +41,9 @@ extension _PacksBody on _WordPacksSheetState {
     // List packs use their own ids but share Arabic meanings: match through them.
     final mineByAr = mine.byArabic();
     final enByAr = en.byArabic();
-    final appCode = packCode(_backTag);
+    // The bridge glosses in an old pack are keyed by base language (ar/en/hi),
+    // so this one lookup really is a legacy code.
+    final appCode = legacyPackCode(_backTag);
     final enKeys = en.keyByWord();
     String? meaningOf(String key) => packMeaning(
       key,

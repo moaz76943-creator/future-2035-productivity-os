@@ -30,7 +30,7 @@
    305 lib/core/design_system/app_theme.dart  [AppTheme]
     82 lib/core/design_system/components/app_sheet.dart  [SheetBottomGuard]
    306 lib/core/design_system/components/charts.dart  [ChartPoint,GlowBarChart,_BarPainter]
-   282 lib/core/design_system/components/indicators.dart  [GlowRing,_RingPainter,GlowBar]
+   283 lib/core/design_system/components/indicators.dart  [GlowRing,_RingPainter,GlowBar]
    129 lib/core/design_system/components/landscape.dart  [LandscapeMood,LandscapePainter]
     83 lib/core/design_system/components/luminous_choice_chip.dart  [ChipInk,LuminousChoiceChip]
    130 lib/core/design_system/components/luminous_glass_card.dart  [LuminousGlassCard]
@@ -65,7 +65,7 @@
     90 lib/core/transfer/transfer_model.dart  [TransferFormat,TransferColumn,TransferTable]
    227 lib/core/transfer/transfer_reader.dart  [PickedKind,TransferReader]
    167 lib/core/transfer/transfer_schema.dart  [TransferField,TransferSchema,TransferValues]
-   155 lib/core/transfer/transfer_service.dart  [PdfRenderer,ChannelPdfRenderer,MemoryPdfRenderer]
+   161 lib/core/transfer/transfer_service.dart  [PdfRenderer,ChannelPdfRenderer,MemoryPdfRenderer]
    130 lib/core/widgets/deep_focus_glass.dart  [DeepFocusMeshScaffold,DeepFocusGlassCard,DeepFocusAssetIcon]
    125 lib/core/widgets/glass_kit/daily_challenge_banner.dart  [DailyChallengeBanner]
    108 lib/core/widgets/glass_kit/deck_cover_card.dart  [DeckCoverCard]
@@ -75,7 +75,7 @@
    232 lib/core/widgets/glass_kit/glass_header_card.dart  [GlassHeaderCard,on,GlassCircleFace]
     24 lib/core/widgets/glass_kit/glass_kit.dart
    142 lib/core/widgets/glass_kit/glass_pill_button.dart  [GlassPillButton,_GlassPillButtonState]
-   142 lib/core/widgets/glass_kit/glass_progress_ring.dart  [GlassTone,GlassProgressRing,_GlassRingPainter]
+   143 lib/core/widgets/glass_kit/glass_progress_ring.dart  [GlassTone,GlassProgressRing,_GlassRingPainter]
     71 lib/core/widgets/glass_kit/glass_quick_card.dart  [GlassQuickCard]
     78 lib/core/widgets/glass_kit/glass_quick_tile.dart  [GlassQuickTile]
    225 lib/core/widgets/glass_kit/glass_scene.dart  [GlassSceneBackdrop,SilkBackdrop,GlassSceneTop]
@@ -138,10 +138,10 @@
    117 lib/features/calendar/presentation/widgets/calendar_nav_row.dart  [CalendarNavRow,_SwitchPill]
    104 lib/features/calendar/presentation/widgets/calendar_view_switcher.dart  [CalendarViewSwitcher,_Tab]
    221 lib/features/calendar/presentation/widgets/selected_day_card.dart  [SelectedDayCard,_DatePill,_EmptyDay]
-    63 lib/features/care/data/storage_service.dart  [StorageUsage,StorageService]
+    65 lib/features/care/data/storage_service.dart  [StorageUsage,StorageService]
     13 lib/features/care/domain/battery_brand.dart  [BatteryBrand]
     93 lib/features/care/presentation/battery_sheet.dart  [_BatterySheet]
-   134 lib/features/care/presentation/storage_sheet.dart  [_StorageSheet,_StorageSheetState]
+   141 lib/features/care/presentation/storage_sheet.dart  [_StorageSheet,_StorageSheetState]
     89 lib/features/care/presentation/whats_new_sheet.dart  [_Item,WhatsNewLauncher,_WhatsNewLauncherState]
    116 lib/features/dashboard/application/dashboard_providers.dart  [DashboardInsight,InsightOverdue,InsightHabit]
    299 lib/features/dashboard/presentation/dashboard_screen/goal_line.dart  [_GoalLine,_ReviewSection,_NotesSection]
@@ -168,7 +168,7 @@
     51 lib/features/flashcards/application/deck_order.dart  [DeckOrderNotifier]
    100 lib/features/flashcards/application/deck_view_prefs.dart  [DeckSort,DeckViewPrefs,DeckViewPrefsController]
     52 lib/features/flashcards/application/flashcards_providers.dart
-    66 lib/features/flashcards/application/incoming_deck.dart
+    74 lib/features/flashcards/application/incoming_deck.dart
     14 lib/features/flashcards/application/language_names.dart
    187 lib/features/flashcards/application/listen_controller.dart  [ListenMode,ListenState,ListenController]
     67 lib/features/flashcards/application/review_resume.dart  [ReviewResume,ReviewResumeStore]
@@ -205,7 +205,7 @@
     65 lib/features/flashcards/domain/conjugation/en_rules.dart  [EnglishRules]
     67 lib/features/flashcards/domain/conjugation/es_rules.dart  [SpanishRules]
     66 lib/features/flashcards/domain/conjugation/fr_rules.dart  [FrenchRules]
-    42 lib/features/flashcards/domain/deck_file.dart  [DeckFileInfo]
+    44 lib/features/flashcards/domain/deck_file.dart  [DeckFileInfo]
     35 lib/features/flashcards/domain/exam_plan.dart  [ExamPlan]
     65 lib/features/flashcards/domain/sentence_rules.dart  [SentenceItem,SentenceRules]
     17 lib/features/flashcards/domain/session_again_scheduler.dart  [SessionAgainScheduler]
@@ -232,7 +232,7 @@
    254 lib/features/flashcards/presentation/deck_screen/deck_menu.dart  [_DeckMenuSheet]
     68 lib/features/flashcards/presentation/deck_screen/deck_reorder.dart  [_DeckReorder]
    140 lib/features/flashcards/presentation/deck_screen/deck_screen_state.dart  [_DeckScreenState]
-   244 lib/features/flashcards/presentation/deck_screen/import_dialog_state.dart  [_ImportDialogState]
+   256 lib/features/flashcards/presentation/deck_screen/import_dialog_state.dart  [_ImportDialogState]
    277 lib/features/flashcards/presentation/deck_screen/sections_actions.dart  [_DeckSectionActions,_SectionPicker,_SectionPickerState]
    328 lib/features/flashcards/presentation/deck_screen/sections_view.dart  [_DeckSections,_SectionData]
    109 lib/features/flashcards/presentation/deck_screen.dart  [_DeckMenu,_CardFilter,_CardAction]
@@ -348,7 +348,7 @@
    280 lib/features/notes/presentation/markdown_preview.dart  [MarkdownPreview,_MarkdownPreviewState]
     30 lib/features/notes/presentation/new_note_screen.dart  [NewNoteScreen,_NewNoteScreenState]
    282 lib/features/notes/presentation/note_actions.dart  [Picked,_NewNotebookDialog,_NewNotebookDialogState]
-   242 lib/features/notes/presentation/note_editing_controller.dart  [NoteEditingController]
+   247 lib/features/notes/presentation/note_editing_controller.dart  [NoteEditingController]
    326 lib/features/notes/presentation/note_editor_screen/directional_field.dart  [_DirectionalField,_MetaRow,_FormatToolbar]
    132 lib/features/notes/presentation/note_editor_screen/image_options.dart  [_NoteImageOptions]
     95 lib/features/notes/presentation/note_editor_screen/note_editor_actions.dart  [_NoteEditorActions]
@@ -360,7 +360,7 @@
     78 lib/features/notes/presentation/notes_screen/note_drag.dart  [_DraggableNote,_DraggableNoteState,_NotebookDrop]
    279 lib/features/notes/presentation/notes_screen/notes_screen_state.dart  [_NotesScreenState,_ChipRow,_NotesBody]
     58 lib/features/notes/presentation/notes_screen.dart  [NotesScreen]
-    69 lib/features/notes/presentation/notes_transfer_sheet.dart
+    80 lib/features/notes/presentation/notes_transfer_sheet.dart
     30 lib/features/notifications/application/notification_providers.dart
    253 lib/features/notifications/application/reminder_sync.dart  [ReminderSync]
    301 lib/features/notifications/data/notification_service.dart  [NotificationAccess,NotificationService,LocalNotificationService]
@@ -410,7 +410,7 @@
    160 lib/features/reading/presentation/add_text_sheet.dart  [_AddTextSheet,_AddTextSheetState]
     95 lib/features/reading/presentation/ambient_sheet.dart  [_AmbientSheet,_Level]
     77 lib/features/reading/presentation/marks_sheet.dart  [_MarksSheet]
-   166 lib/features/reading/presentation/practice_sheet.dart  [_PracticeSheet,_VoiceRow]
+   172 lib/features/reading/presentation/practice_sheet.dart  [_PracticeSheet,_VoiceRow]
    314 lib/features/reading/presentation/reader_controls.dart  [ReaderControls,_ModeSwitch,_Letter]
    211 lib/features/reading/presentation/reader_screen.dart  [ReaderScreen,_ReaderScreenState]
     54 lib/features/reading/presentation/reader_screen_actions.dart  [_ReaderScreenActions]

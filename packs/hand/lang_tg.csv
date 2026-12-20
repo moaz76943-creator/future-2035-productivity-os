@@ -2,7 +2,7 @@ branch,en,tg
 home.furniture,chair,курсӣ
 home.furniture,table,миз
 home.furniture,sofa,диван
-home.furniture,bed,кати
+home.furniture,bed,кат
 home.furniture,wardrobe,ҷевон
 home.furniture,bookshelf,рафи китоб
 home.furniture,desk,мизи корӣ
@@ -103,7 +103,7 @@ home.bedding_laundry,quilt,
 home.bedding_laundry,pillowcase,
 home.bedding_laundry,duvet,
 home.bedding_laundry,detergent,
-home.bedding_laundry,washing machine,мошини кирмоӣ
+home.bedding_laundry,washing machine,мошини ҷомашӯӣ
 home.bedding_laundry,clothesline,
 home.bedding_laundry,clothes peg,
 home.bedding_laundry,iron,дарзмол
@@ -137,7 +137,7 @@ home.cooking_tools,mortar and pestle,
 home.cooking_tools,oven mitt,
 home.cooking_tools,blender,блендер
 home.cooking_tools,strainer,
-home.cooking_tools,apron,пешдомани
+home.cooking_tools,apron,пешдоман
 home.doors_windows,door,дар
 home.doors_windows,window,тиреза
 home.doors_windows,handle,даста
@@ -201,7 +201,7 @@ life.drinks,cold drink,нӯшокии хунук
 life.drinks,hot drink,нӯшокии гарм
 life.drinks,thirsty,ташна
 life.dairy_bakery,bread,нон
-life.dairy_bakery,butter,равған
+life.dairy_bakery,butter,равғани маска
 life.dairy_bakery,cheese,панир
 life.dairy_bakery,yogurt,йогурт
 life.dairy_bakery,cream,қаймоқ
@@ -233,7 +233,7 @@ life.meat_fish,shrimp,креветка
 life.meat_fish,tuna,
 life.meat_fish,salmon,
 life.meat_fish,minced meat,қима
-life.meat_fish,meatball,кофта
+life.meat_fish,meatball,кӯфта
 life.meat_fish,kebab,кабоб
 life.meat_fish,grilled chicken,мурғи бирён
 life.meat_fish,roast,
@@ -311,7 +311,7 @@ life.restaurant,main course,
 life.restaurant,tip,чойпулӣ
 life.restaurant,napkin,сачоқ
 life.restaurant,plate,табақ
-life.restaurant,fork,чангча
+life.restaurant,fork,панҷа
 life.restaurant,spoon,қошуқ
 life.restaurant,knife,корд
 life.restaurant,cup,пиёла
@@ -407,7 +407,7 @@ life.relationships,cousin,амакбача
 life.relationships,uncle,амак
 life.relationships,aunt,амма
 life.relationships,grandfather,бобо
-life.relationships,grandmother,буба
+life.relationships,grandmother,бибӣ
 life.relationships,nephew,ҷиян
 life.relationships,niece,
 life.relationships,twin,дугоник
@@ -599,7 +599,7 @@ study.science_lab,energy,энергия
 study.science_lab,force,қувва
 study.science_lab,gravity,ҷозиба
 study.science_lab,electricity,барқ
-study.science_lab,circuit,занҷир
+study.science_lab,circuit,занҷири барқӣ
 study.science_lab,temperature,ҳарорат
 study.science_lab,measurement,ченкунӣ
 study.science_lab,scale,тарозу
@@ -675,7 +675,7 @@ study.adverbs,together,якҷоя
 study.adverbs,quickly,зуд
 study.adverbs,slowly,оҳиста
 study.adverbs,carefully,
-study.adverbs,well,чоҳ
+study.adverbs,well,хуб
 study.adverbs,very,хеле
 study.adverbs,too,низ
 study.adverbs,almost,қариб
@@ -939,7 +939,7 @@ study.calendar,winter,зимистон
 study.calendar,hour,соат
 study.calendar,minute,дақиқа
 study.calendar,second,сония
-study.calendar,noon,нисфирӯзӣ
+study.calendar,noon,нисфирӯз
 study.calendar,midnight,нимашаб
 study.calendar,calendar,тақвим
 study.calendar,day of the month,сана
@@ -1165,7 +1165,7 @@ world.vehicles,wheel,чарх
 world.vehicles,engine,муҳаррик
 world.vehicles,fuel,сӯзишворӣ
 world.vehicles,tire,шина
-world.vehicles,steering wheel,руль
+world.vehicles,steering wheel,рул
 world.vehicles,seat belt,камарбанди бехатарӣ
 world.vehicles,brake,тормоз
 world.vehicles,horn,
@@ -1270,7 +1270,7 @@ world.professions,pharmacist,доруфурӯш
 world.workplace_tools,computer desk,
 world.workplace_tools,stapler,степлер
 world.workplace_tools,scissors,қайчӣ
-world.workplace_tools,ruler,ҷадвал
+world.workplace_tools,ruler,хаткаш
 world.workplace_tools,pencil,қалами сурб
 world.workplace_tools,eraser,хаткӯр
 world.workplace_tools,marker,маркер
@@ -1387,7 +1387,7 @@ world.materials,concrete,бетон
 world.materials,marble,мармар
 world.materials,ceramic,сафол
 world.wild_animals,lion,шер
-world.wild_animals,tiger,паланг
+world.wild_animals,tiger,бабр
 world.wild_animals,elephant,фил
 world.wild_animals,bear,хирс
 world.wild_animals,wolf,гург
@@ -1452,7 +1452,7 @@ world.birds_insects,beetle,
 world.birds_insects,grasshopper,малах
 world.birds_insects,dragonfly,сӯзанак
 world.birds_insects,ladybug,
-world.birds_insects,wing,болу
+world.birds_insects,wing,бол
 world.birds_insects,nest,лона
 world.birds_insects,feather,пар
 world.birds_insects,beehive,

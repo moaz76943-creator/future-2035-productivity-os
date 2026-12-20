@@ -101,7 +101,7 @@ home.bedding_laundry,bed sheet,rjuha
 home.bedding_laundry,mattress,vzmetnica
 home.bedding_laundry,quilt,prešita odeja
 home.bedding_laundry,pillowcase,prevleka za vzglavnik
-home.bedding_laundry,duvet,puhovka
+home.bedding_laundry,duvet,pernica
 home.bedding_laundry,detergent,pralno sredstvo
 home.bedding_laundry,washing machine,pralni stroj
 home.bedding_laundry,clothesline,vrv za perilo
@@ -133,7 +133,7 @@ home.cooking_tools,tongs,prijemalka
 home.cooking_tools,peeler,lupilec
 home.cooking_tools,baking tray,pekač
 home.cooking_tools,lid,pokrov
-home.cooking_tools,mortar and pestle,možnar
+home.cooking_tools,mortar and pestle,možnar in tolkač
 home.cooking_tools,oven mitt,kuhinjska rokavica
 home.cooking_tools,blender,mešalnik
 home.cooking_tools,strainer,sito
@@ -149,7 +149,7 @@ home.doors_windows,gate,vrata na dvorišče
 home.doors_windows,glass,steklo
 home.doors_windows,curtain rod,karnisa
 home.doors_windows,shutter,polkna
-home.doors_windows,doorway,vratni okvir
+home.doors_windows,doorway,vratna odprtina
 home.doors_windows,frame,okvir
 home.doors_windows,screen door,mrežna vrata
 home.doors_windows,blinds,žaluzije
@@ -234,7 +234,7 @@ life.meat_fish,tuna,tuna
 life.meat_fish,salmon,losos
 life.meat_fish,minced meat,mleto meso
 life.meat_fish,meatball,mesna kroglica
-life.meat_fish,kebab,ćevapčić
+life.meat_fish,kebab,čevapčič
 life.meat_fish,grilled chicken,piščanec z žara
 life.meat_fish,roast,pečenka
 life.meat_fish,steak,zrezek
@@ -243,7 +243,7 @@ life.meat_fish,turkey,puran
 life.meat_fish,sardine,sardela
 life.meat_fish,crab,rak
 life.meat_fish,fish fillet,ribji file
-life.meat_fish,bone broth,goveja juha
+life.meat_fish,bone broth,kostna juha
 life.meat_fish,halal meat,halal meso
 life.meat_fish,fresh fish,sveža riba
 life.meat_fish,frozen meat,zamrznjeno meso
@@ -293,7 +293,7 @@ life.cooking_methods,heat,segreti
 life.cooking_methods,cool down,ohladiti
 life.cooking_methods,taste,poskusiti
 life.cooking_methods,serve,postreči
-life.cooking_methods,stew,golaž
+life.cooking_methods,stew,dušiti
 life.cooking_methods,sprinkle,posuti
 life.cooking_methods,cut into cubes,narezati na kocke
 life.cooking_methods,cooked,kuhano
@@ -476,7 +476,7 @@ life.kids_play,building blocks,kocke
 life.kids_play,slide,tobogan
 life.kids_play,swing,gugalnica
 life.kids_play,playground,igrišče
-life.kids_play,kite,zmaj
+life.kids_play,kite,papirnati zmaj
 life.kids_play,balloon,balon
 life.kids_play,crayon,barvice
 life.kids_play,coloring book,barvanka
@@ -511,7 +511,7 @@ life.appearance,hat,klobuk
 life.appearance,scarf,šal
 life.appearance,clean clothes,čista oblačila
 life.appearance,pale,bled
-life.appearance,tanned,ožgan od sonca
+life.appearance,tanned,porjavel
 life.appearance,wrinkle,guba
 life.appearance,face,obraz
 life.appearance,height,višina
@@ -703,10 +703,10 @@ study.prepositions,from,iz
 study.prepositions,to,do
 study.prepositions,for,za
 study.prepositions,about,o
-study.prepositions,before,prej
-study.prepositions,after,potem
+study.prepositions,before,pred
+study.prepositions,after,po
 study.prepositions,during,med
-study.prepositions,until,dokler
+study.prepositions,until,do
 study.prepositions,across,čez
 study.prepositions,through,skozi
 study.prepositions,towards,proti
@@ -971,7 +971,7 @@ world.geography,east,vzhod
 world.geography,west,zahod
 world.geography,globe,globus
 world.water_sea,wave,val
-world.water_sea,tide,plima
+world.water_sea,tide,plimovanje
 world.water_sea,salt water,slana voda
 world.water_sea,fresh water,sladka voda
 world.water_sea,spring,izvir
@@ -1258,7 +1258,7 @@ world.professions,tailor,krojač
 world.professions,carpenter,mizar
 world.professions,plumber,vodovodar
 world.professions,electrician,električar
-world.professions,mechanic,avtomehanik
+world.professions,mechanic,mehanik
 world.professions,cook,kuhar
 world.professions,shopkeeper,trgovec
 world.professions,accountant,računovodja
@@ -1276,7 +1276,7 @@ world.workplace_tools,eraser,radirka
 world.workplace_tools,marker,flomaster
 world.workplace_tools,notepad,bloček
 world.workplace_tools,calculator,kalkulator
-world.workplace_tools,whiteboard,tabla
+world.workplace_tools,whiteboard,bela tabla
 world.workplace_tools,projector,projektor
 world.workplace_tools,photocopier,fotokopirni stroj
 world.workplace_tools,paper clip,sponka
@@ -1413,7 +1413,7 @@ world.farm_pets,cat,mačka
 world.farm_pets,dog,pes
 world.farm_pets,horse,konj
 world.farm_pets,donkey,osel
-world.farm_pets,cow farm,govedo
+world.farm_pets,cow farm,krava
 world.farm_pets,buffalo,bivol
 world.farm_pets,goat farm,domača koza
 world.farm_pets,sheep farm,domača ovca
@@ -1456,7 +1456,7 @@ world.birds_insects,wing,krilo
 world.birds_insects,nest,gnezdo
 world.birds_insects,feather,pero
 world.birds_insects,beehive,panj
-world.sea_life,fish,vrsta ribe
+world.sea_life,fish,riba
 world.sea_life,whale,kit
 world.sea_life,dolphin,delfin
 world.sea_life,shark,morski pes
@@ -1513,12 +1513,12 @@ life.relationships,leader,vodja
 life.relationships,member,član
 life.relationships,group,skupina
 life.relationships,crowd,množica
-life.relationships,pair of friends,prijatelji
+life.relationships,pair of friends,par prijateljev
 study.verbs_daily,give,dati
 study.verbs_daily,take,vzeti
 study.verbs_daily,make,narediti
 study.verbs_daily,say,reči
-study.verbs_daily,tell,pripovedovati
+study.verbs_daily,tell,povedati
 study.verbs_daily,sit,sedeti
 study.verbs_daily,stand,stati
 study.verbs_daily,live,živeti
@@ -1605,7 +1605,7 @@ life.spices_grains,clove,nageljnova žbica
 life.spices_grains,vinegar,kis
 life.spices_grains,lentils,leča
 life.spices_grains,chickpeas,čičerika
-life.spices_grains,oats,ovseni kosmiči
+life.spices_grains,oats,oves
 life.spices_grains,semolina,zdrob
 life.spices_grains,yeast,kvas
 life.spices_grains,baking powder,pecilni prašek
@@ -1638,7 +1638,7 @@ life.clothing,cap,kapa
 life.clothing,raincoat,dežni plašč
 life.clothing,gloves clothing,zimske rokavice
 life.clothing,umbrella,dežnik
-life.clothing,uniform clothing,delovna oblačila
+life.clothing,uniform clothing,uniforma
 home.furniture,sofa bed,raztegljiv kavč
 home.furniture,bunk bed,pograd
 home.furniture,dressing table,toaletna mizica
@@ -1757,9 +1757,9 @@ life.personal_care,kohl,kohl
 life.personal_care,oil massage,masaža z oljem
 life.medical,sick,bolan
 life.medical,sore throat,vneto grlo
-life.medical,runny nose,tekoč nos
+life.medical,runny nose,izcedek iz nosu
 life.medical,sneeze,kihanje
-life.medical,dizzy,vrtoglavica
+life.medical,dizzy,omotičen
 life.medical,vomit,bruhanje
 life.medical,diarrhea,driska
 life.medical,rash,izpuščaj

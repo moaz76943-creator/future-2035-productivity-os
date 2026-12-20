@@ -31,7 +31,7 @@ world.environment,tsunami,تسونامي,tsunami
 world.environment,wavelength,طول موجي,
 world.environment,whirlwind,دوامة هوائية,
 world.environment,windmill,طاحونة هواء,yeldeğirmeni
-world.farm,pesticide,مبيد حشري,ilaç
+world.farm,pesticide,مبيد حشري,tarım ilacı
 world.farm,plough,محراث,
 world.farm,rural,ريفي,kırsal
 world.farm,sickle,منجل,orak
@@ -69,7 +69,7 @@ world.geography,equator,خط الاستواء,ekvator
 world.geography,fjord,فيورد,fiyord
 world.geography,geyser,ينبوع حار,gayzer
 world.geography,glacier,نهر جليدي,buzul
-world.geography,gorge,مضيق جبلي,geçit
+world.geography,gorge,مضيق جبلي,dar vadi
 world.geography,gulf,خليج,körfez
 world.geography,hemisphere,نصف الكرة,yarımküre
 world.geography,hillside,سفح,yamaç
@@ -81,7 +81,7 @@ world.geography,oasis,واحة,vaha
 world.geography,peak,ذروة,zirve
 world.geography,peninsula,شبه جزيرة,yarımada
 world.geography,prairie,سهل عشبي,bozkır
-world.geography,puddle,بركة صغيرة,su
+world.geography,puddle,بركة صغيرة,su birikintisi
 world.geography,rapids,منحدرات مائية,çağlayan
 world.geography,ridge,سلسلة جبلية,sırt
 world.geography,savanna,سافانا,savan
@@ -90,7 +90,7 @@ world.geography,strait,مضيق,boğaz
 world.geography,summit,قمة,doruk
 world.geography,swamp,مستنقع,
 world.geography,tundra,توندرا,tundra
-world.geography,wetland,أرض رطبة,sulak
+world.geography,wetland,أرض رطبة,sulak alan
 world.geography,wildfire,حريق غابات,yangın
 world.jobs_sports,captain,قائد الفريق,kaptan
 world.jobs_sports,cleaner,عامل نظافة,temizlikçi
@@ -124,7 +124,7 @@ world.plants_trees,clover,برسيم,yonca
 world.plants_trees,daisy,أقحوان,papatya
 world.plants_trees,dandelion,هندباء,karahindiba
 world.plants_trees,fern,سرخس,eğrelti
-world.plants_trees,fir,شجرة التنوب,ladin
+world.plants_trees,fir,شجرة التنوب,köknar
 world.plants_trees,flax,كتان,keten
 world.plants_trees,grove,بستان,koru
 world.plants_trees,hemp,قنب,kenevir
@@ -134,7 +134,7 @@ world.plants_trees,jasmine,ياسمين,yasemin
 world.plants_trees,lily,زنبق,zambak
 world.plants_trees,lotus,لوتس,nilüfer
 world.plants_trees,maple,قيقب,akçaağaç
-world.plants_trees,marigold,قطيفة,kadife
+world.plants_trees,marigold,قطيفة,kadife çiçeği
 world.plants_trees,nettle,قريص,ısırgan
 world.plants_trees,orchid,أوركيد,orkide
 world.plants_trees,poppy,خشخاش,gelincik
@@ -204,7 +204,7 @@ world.sea_life,mackerel,ماكريل,uskumru
 world.sea_life,mussel,بلح البحر,
 world.sea_life,perch,سمك الفرخ,levrek
 world.sea_life,pike,سمك الرمح,turnabalığı
-world.sea_life,seashell,صدفة,deniz
+world.sea_life,seashell,صدفة,deniz kabuğu
 world.sea_life,trout,سمك السلمون المرقط,alabalık
 world.shapes_sizes,bulky,ضخم,hantal
 world.shapes_sizes,medium,متوسط,orta
@@ -236,7 +236,7 @@ world.vehicles,boarding,صعود الطائرة,biniş
 world.vehicles,caravan,قافلة,karavan
 world.vehicles,carriage,عربة,vagon
 world.vehicles,checkpoint,نقطة تفتيش,
-world.vehicles,dashboard,لوحة القيادة,gösterge
+world.vehicles,dashboard,لوحة القيادة,gösterge paneli
 world.vehicles,deck,سطح السفينة,güverte
 world.vehicles,gondola,جندول,gondol
 world.vehicles,mast,صاري,direk
@@ -266,7 +266,7 @@ world.wild_animals,beaver,قندس,kunduz
 world.wild_animals,cheetah,فهد,çita
 world.wild_animals,cobra,كوبرا,kobra
 world.wild_animals,dinosaur,ديناصور,dinozor
-world.wild_animals,ferret,نمس,gelincik
+world.wild_animals,ferret,ابن مقرض,evcil gelincik
 world.wild_animals,gecko,وزغة,gekko
 world.wild_animals,hare,أرنب بري,
 world.wild_animals,hippo,فرس النهر,
@@ -277,7 +277,7 @@ world.wild_animals,lynx,وشق,vaşak
 world.wild_animals,meerkat,ميركات,mirket
 world.wild_animals,mole,خلد,köstebek
 world.wild_animals,newt,سمندل,semender
-world.wild_animals,otter,قضاعة,su
+world.wild_animals,otter,قضاعة,su samuru
 world.wild_animals,panther,فهد أسود,panter
 world.wild_animals,platypus,منقار البط,ornitorenk
 world.wild_animals,python,أصلة,piton

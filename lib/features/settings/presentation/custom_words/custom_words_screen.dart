@@ -51,10 +51,12 @@ class _CustomWordsScreenState extends ConsumerState<CustomWordsScreen> {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final locale = context.language.locale;
-    final lang = locale.languageCode;
     // The translations without the user's words, to show what each text was.
     final base = lookupAppLocalizations(locale);
-    final mine = ref.watch(customWordsProvider).value?[lang] ?? const <String, String>{};
+    // The whole locale, so British renames are not American ones and
+    // Shahmukhi never inherits Gurmukhi words.
+    final lang = base.localeName;
+    final mine = customWordsFor(lang, ref.watch(customWordsProvider).value ?? const {}) ?? const <String, String>{};
     final q = _q.trim().toLowerCase();
     final rows =
         [

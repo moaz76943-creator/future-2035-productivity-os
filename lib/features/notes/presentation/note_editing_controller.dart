@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../../app/localization/app_format.dart';
+import '../application/note_text.dart';
 import '../data/note_images.dart';
 import 'note_image_view.dart';
 
@@ -46,12 +48,12 @@ class NoteEditingController extends TextEditingController {
     final out = <InlineSpan>[];
     for (var i = 0; i < lines.length; i++) {
       if (i > 0) out.add(const TextSpan(text: '\n'));
-      _line(out, lines[i], i, base);
+      _line(context, out, lines[i], i, base);
     }
     return TextSpan(style: base, children: out);
   }
 
-  void _line(List<InlineSpan> out, String line, int index, TextStyle base) {
+  void _line(BuildContext context, List<InlineSpan> out, String line, int index, TextStyle base) {
     // A picture line: the first character carries the picture, the rest of
     // the reference is invisible.
     if (NoteImageRefs.lineFull.firstMatch(line) case final m?) {
@@ -84,8 +86,11 @@ class NoteEditingController extends TextEditingController {
           WidgetSpan(
             alignment: PlaceholderAlignment.middle,
             child: Semantics(
-              button: true,
-              label: checked ? 'Checkbox checked' : 'Checkbox unchecked',
+              checked: checked,
+              onTap: () => onToggleCheckbox?.call(index),
+              label: context.l10n.notesCheckboxSemantics(
+                NoteText.stripMarkdown(line.substring(m.end)),
+              ),
               child: GestureDetector(
                 behavior: HitTestBehavior.opaque,
                 onTap: () => onToggleCheckbox?.call(index),

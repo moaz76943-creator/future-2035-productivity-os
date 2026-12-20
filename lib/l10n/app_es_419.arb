@@ -60,5 +60,9 @@
   "whatsNewCareBody": "En Configuración encontrarás una nueva sección de almacenamiento para eliminar imágenes y una guía de batería para la marca de tu teléfono.",
   "autoBackupCheckFailed": "En la revisión del {date} no se pudo abrir la última copia de seguridad. Guarda una copia manualmente desde Configuración.",
   "studySessionSettings": "Configuración de la sesión",
-  "starterBrowseHint": "Agrega un mazo con un toque y empieza a estudiar"
+  "starterBrowseHint": "Agrega un mazo con un toque y empieza a estudiar",
+  "exerciseFillBlank": "Elige la palabra que encaja en el espacio en blanco.",
+  "learnAddToStudy": "Agregar al estudio",
+  "learnNoVoice": "Este dispositivo no tiene voz para {language}, así que no hay nada que reproducir. Puedes agregar voces en los ajustes del dispositivo.",
+  "learnChallengeIntro": "Una mezcla corta de lo que estás aprendiendo. Cambia cada día y toma unos minutos."
 }

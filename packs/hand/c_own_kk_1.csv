@@ -23,11 +23,11 @@ common.ideas,darkness,ظلام,қараңғылық
 life.feelings,delight,بهجة,қуаныш
 life.clothing,denim,جينز قماش,
 life.feelings,desire,رغبة,тілек
-life.feelings,despair,يأس,күйзеліс
+life.feelings,despair,يأس,үмітсіздік
 life.body_health,diagnosis,تشخيص,диагноз
-life.feelings,disgust,اشمئزاز,жиренішті
+life.feelings,disgust,اشمئزاز,жиіркеніш
 common.ideas,diversity,تنوع,әртүрлілік
-life.body_health,dose,جرعة,мөлшер
+life.body_health,dose,جرعة,доза
 life.feelings,dread,رعب,үрей
 common.ideas,education,تعليم,білім
 common.ideas,enemy,عدو,жау
@@ -86,19 +86,19 @@ life.feelings,rage,غيظ,
 common.ideas,relation,علاقة,қатынас
 life.feelings,remorse,ندم,өкініш
 common.ideas,responsibility,مسؤولية,жауапкершілік
-common.ideas,reward,مكافأة,сыйлық
+common.ideas,reward,مكافأة,сыйақы
 common.ideas,rhyme,قافية,ұйқас
 common.ideas,rhythm,إيقاع,ырғақ
 common.qualities,rotten,فاسد,шірік
 common.ideas,ruin,خراب,қирандылар
 home.house_rooms,sack,كيس كبير,қап
 home.house_rooms,saddle,سرج,ер
-common.qualities,scarce,نادر,жеткіліксіз
+common.qualities,scarce,نادر,тапшы
 common.ideas,security,أمن,
 life.personality,selfishness,أنانية,өзімшілдік
 life.clothing,shawl,شال,
 home.house_rooms,shelter,مأوى,пана
-life.hobbies,sketching,رسم تخطيطي,эскиз
+life.hobbies,sketching,رسم تخطيطي,эскиз салу
 life.clothing,slipper,خف,тәпішке
 life.feelings,sorrow,أسى,
 home.tools_repair,spade,رفش,
@@ -120,7 +120,7 @@ common.ideas,treasure,كنز,қазына
 common.ideas,trick,خدعة,айла
 life.body_health,urine,بول,зәр
 home.tools_repair,valve,صمام,клапан
-common.ideas,variety,تنوع,алуан
+common.ideas,variety,تنوع,алуан түрлілік
 home.house_rooms,vault,قبو,күмбез
 life.clothing,velvet,مخمل,барқыт
 common.objects,vessel,وعاء,ыдыс

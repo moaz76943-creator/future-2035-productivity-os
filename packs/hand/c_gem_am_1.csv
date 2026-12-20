@@ -233,7 +233,7 @@ life.body_health,fatigue,إرهاق,ድካም
 life.body_health,flu,إنفلونزا,ጉንፋን
 life.body_health,footprint,أثر قدم,ዱካ
 life.body_health,fracture,كسر,ስብራት
-life.body_health,gland,غدة,ዕጢ
+life.body_health,gland,غدة,እጢ
 life.body_health,gum,لثة,ድድ
 life.body_health,heel,كعب,ተረከዝ
 life.body_health,hiccup,حازوقة,ስቅታ
@@ -574,7 +574,7 @@ study.calendar,daily,يوميا,በየቀኑ
 study.calendar,dawn,فجر,ንጋት
 study.calendar,duration,مدة,ቆይታ
 study.calendar,era,عصر,ዘመን
-study.calendar,eve,ليلة,ዋዜማ
+study.calendar,eve,عشية,ዋዜማ
 study.calendar,fleeting,عابر,አላፊ
 study.calendar,midday,منتصف النهار,
 study.calendar,millennium,ألفية,ሚሌኒየም
@@ -741,7 +741,7 @@ study.science_lab,solution,محلول,ሙሙት
 study.science_lab,speed,سرعة,ፍጥነት
 study.subjects,algebra,الجبر,አልጀብራ
 study.subjects,commerce,التجارة,ንግድ
-study.subjects,drama,المسرح,ድራማ
+study.subjects,drama,دراما,ድራማ
 study.subjects,geology,الجيولوجيا,ጂኦሎጂ
 study.subjects,geometry,الهندسة,ጂኦሜትሪ
 study.subjects,journalism,الصحافة,ጋዜጠኝነት
@@ -1034,7 +1034,7 @@ world.common_01,similar,مشابه,ተመሳሳይ
 world.common_01,site,موقع,ስፍራ
 world.common_01,situation,وضع,ሁኔታ
 world.common_01,social,اجتماعي,ማኅበራዊ
-world.common_01,specific,محدد,ውስን
+world.common_01,specific,محدد,የተወሰነ
 world.common_01,style,أسلوب,ዘይቤ
 world.common_01,technology,تكنولوجيا,ቴክኖሎጂ
 world.common_01,thing,شيء,ነገር
@@ -1072,7 +1072,7 @@ world.countries,ukraine,أوكرانيا,ዩክሬን
 world.countries,vietnam,فيتنام,ቬትናም
 world.countries,yemen,اليمن,የመን
 world.directions,adjacent,مجاور,አጎራባች
-world.directions,flank,جناح,ክንፍ
+world.directions,flank,جانب,ጎን
 world.directions,heading,اتجاه,አቅጣጫ
 world.directions,horizontal,أفقي,አግድም
 world.directions,linear,خطي,መስመራዊ

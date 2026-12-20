@@ -57,7 +57,7 @@ home.tools_repair,nail,nagli
 home.tools_repair,screw,skrúfa
 home.tools_repair,bolt,bolti
 home.tools_repair,nut,skrúfró
-home.tools_repair,ladder,tréstigi
+home.tools_repair,ladder,stigi
 home.tools_repair,toolbox,verkfærakassi
 home.tools_repair,tape measure,málband
 home.tools_repair,glue,lím
@@ -101,7 +101,7 @@ home.bedding_laundry,bed sheet,lak
 home.bedding_laundry,mattress,dýna
 home.bedding_laundry,quilt,sæng
 home.bedding_laundry,pillowcase,koddaver
-home.bedding_laundry,duvet,dúnsæng
+home.bedding_laundry,duvet,sæng
 home.bedding_laundry,detergent,þvottaefni
 home.bedding_laundry,washing machine,þvottavél
 home.bedding_laundry,clothesline,þvottasnúra
@@ -133,7 +133,7 @@ home.cooking_tools,tongs,töng
 home.cooking_tools,peeler,flysjari
 home.cooking_tools,baking tray,bökunarplata
 home.cooking_tools,lid,lok
-home.cooking_tools,mortar and pestle,mortél
+home.cooking_tools,mortar and pestle,mortél og stautur
 home.cooking_tools,oven mitt,ofnhanski
 home.cooking_tools,blender,blandari
 home.cooking_tools,strainer,sía
@@ -183,7 +183,7 @@ life.drinks,milk,mjólk
 life.drinks,lemonade,límonaði
 life.drinks,orange juice,appelsínusafi
 life.drinks,apple juice,eplasafi
-life.drinks,mineral water,sódavatn
+life.drinks,mineral water,steinefnavatn
 life.drinks,sparkling water,freyðivatn
 life.drinks,soda,gosdrykkur
 life.drinks,smoothie,smoothie
@@ -220,7 +220,7 @@ life.dairy_bakery,flatbread,flatbrauð
 life.dairy_bakery,fresh cheese,nýr ostur
 life.dairy_bakery,ghee,skýrt smjör
 life.dairy_bakery,cream cheese,rjómaostur
-life.dairy_bakery,sliced bread,brauðsneiðar
+life.dairy_bakery,sliced bread,sneitt brauð
 life.dairy_bakery,whole wheat bread,heilhveitibrauð
 life.dairy_bakery,egg,egg
 life.dairy_bakery,baked,bakaður
@@ -237,7 +237,7 @@ life.meat_fish,meatball,kjötbolla
 life.meat_fish,kebab,kebab
 life.meat_fish,grilled chicken,grillaður kjúklingur
 life.meat_fish,roast,ofnsteik
-life.meat_fish,steak,nautasteik
+life.meat_fish,steak,steik
 life.meat_fish,liver,lifur
 life.meat_fish,turkey,kalkúnn
 life.meat_fish,sardine,sardína
@@ -252,7 +252,7 @@ life.sweets_snacks,chocolate,súkkulaði
 life.sweets_snacks,candy,sælgæti
 life.sweets_snacks,ice cream,rjómaís
 life.sweets_snacks,cookie,smákaka
-life.sweets_snacks,chips,franskar flögur
+life.sweets_snacks,chips,kartöfluflögur
 life.sweets_snacks,popcorn,popp
 life.sweets_snacks,nuts,hnetur
 life.sweets_snacks,almond,möndla
@@ -267,7 +267,7 @@ life.sweets_snacks,sweet,sætindi
 life.sweets_snacks,baklava,baklava
 life.sweets_snacks,donut,kleinuhringur
 life.sweets_snacks,dried fruit,þurrkaðir ávextir
-life.sweets_snacks,granola,múslí
+life.sweets_snacks,granola,granóla
 life.sweets_snacks,pancake,pönnukaka
 life.sweets_snacks,snack,snarl
 life.sweets_snacks,sugar,sykur
@@ -344,7 +344,7 @@ life.personal_care,hand wash,handsápa
 life.personal_care,bath,bað
 life.personal_care,haircut,klipping
 life.personal_care,beard,skegg
-life.personal_care,clean hands,handþvottur
+life.personal_care,clean hands,hreinar hendur
 life.personal_care,hygiene,hreinlæti
 life.personal_care,mirror,spegill
 life.medical,medicine,lyf
@@ -368,7 +368,7 @@ life.medical,nurse,hjúkrunarfræðingur
 life.medical,dentist,tannlæknir
 life.medical,patient,sjúklingur
 life.medical,prescription,lyfseðill
-life.medical,surgery,aðgerð
+life.medical,surgery,skurðaðgerð
 life.medical,recovery,bati
 life.medical,healthy,heilbrigður
 life.personality,kind,góðhjartaður
@@ -408,8 +408,8 @@ life.relationships,uncle,frændi
 life.relationships,aunt,frænka
 life.relationships,grandfather,afi
 life.relationships,grandmother,amma
-life.relationships,nephew,bróðursonur
-life.relationships,niece,bróðurdóttir
+life.relationships,nephew,systkinasonur
+life.relationships,niece,systkinadóttir
 life.relationships,twin,tvíburi
 life.relationships,husband,eiginmaður
 life.relationships,wife,eiginkona
@@ -444,7 +444,7 @@ life.shopping,bag,taska
 life.shopping,shopping list,innkaupalisti
 life.shopping,open,opið
 life.shopping,closed,lokað
-life.hobbies,reading,bóklestur
+life.hobbies,reading,lestur
 life.hobbies,drawing,teikning
 life.hobbies,painting,málun
 life.hobbies,photography,ljósmyndun
@@ -518,7 +518,7 @@ life.appearance,height,hæð
 life.appearance,weight,þyngd
 life.senses,sight,sjón
 life.senses,hearing,heyrn
-life.senses,smell,lykt
+life.senses,smell,lyktarskyn
 life.senses,taste,bragð
 life.senses,touch,snerting
 life.senses,see,sjá
@@ -650,7 +650,7 @@ study.phone_comm,hang up,leggja á
 study.phone_comm,busy line,á tali
 study.phone_comm,wrong number,rangt númer
 study.phone_comm,speak slowly,talaðu hægt
-study.phone_comm,repeat please,endurtaktu
+study.phone_comm,repeat please,vinsamlegast endurtaktu
 study.phone_comm,call back,hringja til baka
 study.phone_comm,leave a message,skilja eftir skilaboð
 study.phone_comm,send,senda
@@ -705,7 +705,7 @@ study.prepositions,for,fyrir
 study.prepositions,about,um
 study.prepositions,before,áður en
 study.prepositions,after,eftir
-study.prepositions,during,meðan á
+study.prepositions,during,á meðan
 study.prepositions,until,þar til
 study.prepositions,across,yfir
 study.prepositions,through,í gegnum
@@ -761,11 +761,11 @@ study.verbs_mind,notice,taka eftir
 study.verbs_mind,realize,átta sig á
 study.verbs_mind,consider,íhuga
 study.business,company,fyrirtæki
-study.business,manager,framkvæmdastjóri
+study.business,manager,yfirmaður
 study.business,employee,starfsmaður
 study.business,salary,laun
 study.business,contract,samningur
-study.business,customer service,þjónustuver
+study.business,customer service,viðskiptaþjónusta
 study.business,profit,hagnaður
 study.business,price list,verðlisti
 study.business,invoice,reikningur
@@ -832,7 +832,7 @@ study.media_news,subscribe,gerast áskrifandi
 study.media_news,publish,gefa út
 study.media_news,read the news,lesa fréttir
 study.media_news,watch,horfa
-study.media_news,broadcast,útvarpa
+study.media_news,broadcast,senda út
 study.language_learning,word,orð
 study.language_learning,sentence,setning
 study.language_learning,letter,bókstafur
@@ -854,7 +854,7 @@ study.language_learning,accent,hreimur
 study.language_learning,native speaker,móðurmálsmælandi
 study.language_learning,fluent,reiprennandi
 study.language_learning,beginner,byrjandi
-study.language_learning,advanced,framhaldsstig
+study.language_learning,advanced,á framhaldsstigi
 study.language_learning,memorize,leggja á minnið
 study.language_learning,review,rifja upp
 study.exams_study,exam,próf
@@ -892,7 +892,7 @@ study.quantities,half,helmingur
 study.quantities,quarter,fjórðungur
 study.quantities,double,tvöfaldur
 study.quantities,pair,par
-study.quantities,dozen,tugur
+study.quantities,dozen,tylft
 study.quantities,hundred,hundrað
 study.quantities,thousand,þúsund
 study.quantities,million,milljón
@@ -1095,7 +1095,7 @@ world.space,universe,alheimur
 world.space,satellite,gervihnöttur
 world.space,space,geimur
 world.space,light year,ljósár
-world.space,crescent moon,hálfmáni
+world.space,crescent moon,sigðmáni
 world.space,full moon,fullt tungl
 world.space,night sky,næturhiminn
 world.environment,nature,náttúra
@@ -1112,15 +1112,15 @@ world.environment,drought,þurrkur
 world.environment,earthquake,jarðskjálfti
 world.environment,storm,stormur
 world.environment,protect,vernda
-world.environment,save water,vatnssparnaður
+world.environment,save water,spara vatn
 world.environment,plastic,plast
 world.environment,trash can,ruslafata
 world.environment,reuse,endurnýting
 world.environment,green,grænn
 world.environment,wildlife,villt dýralíf
 world.environment,natural resources,náttúruauðlindir
-world.environment,planet earth,jörðin okkar
-world.environment,temperature rise,hækkandi hitastig
+world.environment,planet earth,jörðin
+world.environment,temperature rise,hitastigshækkun
 world.environment,garbage,sorp
 world.buildings_places,house,hús
 world.buildings_places,apartment,íbúð
@@ -1159,7 +1159,7 @@ world.vehicles,metro,neðanjarðarlest
 world.vehicles,helicopter,þyrla
 world.vehicles,ambulance car,sjúkrabíll
 world.vehicles,tractor,dráttarvél
-world.vehicles,scooter,rafhlaupahjól
+world.vehicles,scooter,hlaupahjól
 world.vehicles,rickshaw,riksja
 world.vehicles,wheel,hjól
 world.vehicles,engine,vél
@@ -1169,7 +1169,7 @@ world.vehicles,steering wheel,stýri
 world.vehicles,seat belt,öryggisbelti
 world.vehicles,brake,bremsa
 world.vehicles,horn,flauta
-world.vehicles,license plate,bílnúmer
+world.vehicles,license plate,númeraplata
 world.airport,airport,flugvöllur
 world.airport,flight,flug
 world.airport,ticket,miði
@@ -1192,7 +1192,7 @@ world.airport,visa,vegabréfsáritun
 world.airport,baggage claim,farangursafhending
 world.airport,take off,taka á loft
 world.airport,land,lenda
-world.airport,round trip,far fram og til baka
+world.airport,round trip,ferð fram og til baka
 world.airport,terminal,flugstöð
 world.hotel_tourism,hotel,hótel
 world.hotel_tourism,room,herbergi
@@ -1255,7 +1255,7 @@ world.professions,police officer,lögreglumaður
 world.professions,firefighter,slökkviliðsmaður
 world.professions,baker,bakari
 world.professions,tailor,klæðskeri
-world.professions,carpenter,smiður
+world.professions,carpenter,trésmiður
 world.professions,plumber,pípulagningamaður
 world.professions,electrician,rafvirki
 world.professions,mechanic,vélvirki
@@ -1284,7 +1284,7 @@ world.workplace_tools,helmet,hjálmur
 world.workplace_tools,gloves,hanskar
 world.workplace_tools,safety glasses,öryggisgleraugu
 world.workplace_tools,uniform,einkennisbúningur
-world.workplace_tools,badge,skilti
+world.workplace_tools,badge,merki
 world.workplace_tools,forklift,lyftari
 world.workplace_tools,crane,krani
 world.workplace_tools,bulldozer,jarðýta
@@ -1292,7 +1292,7 @@ world.workplace_tools,wheelbarrow,hjólbörur
 world.workplace_tools,workbench,vinnubekkur
 world.safety,danger,hætta
 world.safety,safe,öruggur
-world.safety,careful,varlega
+world.safety,careful,varfærinn
 world.safety,fire,eldur
 world.safety,fire extinguisher,slökkvitæki
 world.safety,emergency exit,neyðarútgangur
@@ -1436,7 +1436,7 @@ world.birds_insects,bird,fugl
 world.birds_insects,eagle,örn
 world.birds_insects,owl,ugla
 world.birds_insects,sparrow,spörfugl
-world.birds_insects,crow,hrafn
+world.birds_insects,crow,kráka
 world.birds_insects,falcon,fálki
 world.birds_insects,peacock,páfugl
 world.birds_insects,swan,svanur
@@ -1638,7 +1638,7 @@ life.clothing,cap,derhúfa
 life.clothing,raincoat,regnkápa
 life.clothing,gloves clothing,hanskar
 life.clothing,umbrella,regnhlíf
-life.clothing,uniform clothing,skólabúningur
+life.clothing,uniform clothing,einkennisbúningur
 home.furniture,sofa bed,svefnsófi
 home.furniture,bunk bed,koja
 home.furniture,dressing table,snyrtiborð
@@ -1651,7 +1651,7 @@ home.house_rooms,dining room,borðstofa
 home.house_rooms,children's room,barnaherbergi
 home.house_rooms,prayer room,bænaherbergi
 home.house_rooms,terrace,pallur
-home.house_rooms,porch,útitröppur
+home.house_rooms,porch,verönd
 home.house_rooms,courtyard,innri húsagarður
 home.house_rooms,pantry,búr
 home.house_rooms,stairs,tröppur
@@ -1696,7 +1696,7 @@ life.drinks,cup of water,glas af vatni
 life.drinks,glass,glas
 life.drinks,bottle,flaska
 life.drinks,jug,kanna
-life.drinks,straw,strá
+life.drinks,straw,sogrör
 life.drinks,sugar in tea,sykur í te
 life.drinks,black tea,svart te
 life.drinks,spiced tea,kryddte
@@ -1720,7 +1720,7 @@ life.dairy_bakery,loaf,brauðhleifur
 life.dairy_bakery,crumb,mylsna
 life.dairy_bakery,crust,skorpa
 life.meat_fish,rice and chicken,kjúklingur með hrísgrjónum
-life.meat_fish,fish curry,fiskréttur
+life.meat_fish,fish curry,fiskkarrý
 life.meat_fish,chicken breast,kjúklingabringa
 life.meat_fish,goat meat,geitakjöt
 life.meat_fish,sausage,pylsa

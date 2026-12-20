@@ -26,13 +26,13 @@ life.clothing,apparel,ملابس,پوشاک,ملبوسات,服装,เครื�
 life.clothing,rainwear,ملابس المطر,لباس باران,برساتی,雨衣,ชุดกันฝน,кишна одећа
 life.clothing,workwear,ملابس العمل,لباس کار,کام کا لباس,工作服,ชุดทำงาน,радна одећа
 life.clothing,fleece jacket,جاكيت فليس,,,抓绒外套,แจ็คเก็ตฟลีซ,флис јакна
-life.clothing,attire,زي,پوشش,,着装,การแต่งกาย,одело
+life.clothing,attire,زي,پوشش,,着装,การแต่งกาย,одећа
 study.calendar,era,عصر,دوره,دور,时代,ยุค,ера
 study.calendar,dusk,الغسق,گرگ و میش,شام,黄昏,พลบค่ำ,сумрак
 study.calendar,annual,سنوي,سالانه,سالانہ,年度的,ประจำปี,годишњи
 study.calendar,decade,عقد,دهه,دہائی,十年,ทศวรรษ,деценија
 study.calendar,midday,منتصف النهار,ظهر,,中午,เที่ยงวัน,подне
-study.calendar,monsoon,رياح موسمية,موسمی باد,مون سون,季风,มรสุม,монсун
+study.calendar,monsoon,رياح موسمية,باد موسمی,مون سون,季风,มรสุม,монсун
 study.calendar,overdue,متأخر,,,逾期的,เกินกำหนด,
 study.calendar,duration,مدة,مدت,مدت,持续时间,ระยะเวลา,трајање
 study.calendar,fleeting,عابر,گذرا,عارضی,短暂的,,пролазан
@@ -81,7 +81,7 @@ life.medical,sick leave,إجازة مرضية,مرخصی استعلاجی,بیم
 life.medical,side effect,عَرَض جانبي,عارضه جانبی,مضر اثر,副作用,ผลข้างเคียง,нуспојава
 life.medical,test result,نتيجة الفحص,نتیجه آزمایش,ٹیسٹ کا نتیجہ,检查结果,ผลตรวจ,резултат налаза
 life.body_health,heart attack,نوبة قلبية,حمله قلبی,دل کا دورہ,心脏病发作,หัวใจวาย,срчани удар
-life.medical,emergency room,غرفة الطوارئ,اورژانس,ایمرجنسی روم,急诊室,ห้องฉุกเฉิน,хитна помоћ
+life.medical,emergency room,غرفة الطوارئ,اورژانس,ایمرجنسی روم,急诊室,ห้องฉุกเฉิน,ургентни центар
 life.medical,operating room,غرفة العمليات,اتاق عمل,آپریشن تھیٹر,手术室,ห้องผ่าตัด,операциона сала
 life.medical,herbal medicine,دواء عشبي,داروی گیاهی,جڑی بوٹیوں کی دوا,草药,ยาสมุนไพร,биљни лек
 life.medical,allergy medicine,دواء الحساسية,داروی آلرژی,الرجی کی دوا,抗过敏药,ยาแก้แพ้,лек против алергије
@@ -98,7 +98,7 @@ study.business,startup,شركة ناشئة,استارتاپ,اسٹارٹ اپ,�
 study.business,vacancy,وظيفة شاغرة,موقعیت شغلی خالی,خالی آسامی,职位空缺,ตำแหน่งงานว่าง,слободно радно место
 study.business,overtime,ساعات إضافية,اضافه‌کاری,اوور ٹائم,加班,ล่วงเวลา,прековремени рад
 study.business,supplier,مورد,تأمین‌کننده,سپلائر,供应商,ซัพพลายเออร์,добављач
-study.business,promotion,ترقية,ارتقا شغلی,ترقی,晋升,การเลื่อนตำแหน่ง,унапређење
+study.business,promotion,ترقية,ارتقای شغلی,ترقی,晋升,การเลื่อนตำแหน่ง,унапређење
 study.documents,agreement,اتفاق,توافق,معاہدہ,协议,ข้อตกลง,споразум
 study.documents,photocopy,نسخة مصورة,فتوکپی,فوٹو کاپی,复印件,สำเนา,фотокопија
 study.business,competitor,منافس,رقیب,حریف,竞争对手,คู่แข่ง,конкурент

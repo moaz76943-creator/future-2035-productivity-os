@@ -9,7 +9,7 @@ world.professions,architect,مهندس معماري,arhitekt,építész,arquitec
 study.subjects,archaeology,علم الآثار,arheologija,régészet,arqueoloxía,argeologie,arheoloogia
 world.space,asteroid,كويكب,asteroid,aszteroida,asteroide,asteroïde,asteroid
 life.body_health,asthma,ربو,astma,asztma,asma,asma,astma
-life.appearance,bald,أصلع,ćelav,kopasz,calvo,kaal,kiilas
+life.appearance,bald,أصلع,ćelav,kopasz,calvo,kaalkop,kiilas
 world.professions,barber,حلاق,brijač,borbély,barbeiro,barbier,
 world.plants_trees,bark,لحاء,kora,kéreg,cortiza,bas,koor
 world.wild_animals,bat,خفاش,šišmiš,denevér,morcego,vlermuis,nahkhiir
@@ -54,7 +54,7 @@ study.subjects,geometry,الهندسة,geometrija,geometria,xeometría,meetkunde
 world.geography,glacier,نهر جليدي,ledenjak,gleccser,glaciar,gletser,liustik
 world.wild_animals,gorilla,غوريلا,gorila,gorilla,gorila,gorilla,gorilla
 world.materials,granite,جرانيت,granit,gránit,granito,graniet,graniit
-world.materials,gravel,حصى,šljunak,kavics,groba,gruis,kruus
+world.materials,gravel,حصى,šljunak,kavics,grava,gruis,kruus
 world.nature_weather,hail,برد,tuča,jégeső,sarabia,hael,rahe
 world.vehicles,headlight,مصباح أمامي,,fényszóró,faro,koplamp,esituli
 world.sports_fitness,hockey,هوكي,hokej,jégkorong,hóckey,hokkie,hoki
@@ -75,14 +75,14 @@ world.plants_trees,lotus,لوتس,lotos,lótusz,loto,lotus,lootos
 world.nature_weather,mist,ضباب خفيف,,pára,néboa,newel,udu
 world.space,meteor,شهاب,meteor,meteor,meteoro,meteoor,meteoor
 life.body_health,migraine,صداع نصفي,migrena,migrén,xaqueca,migraine,migreen
-world.wild_animals,moose,أيل,los,jávorszarvas,alce,,põder
+world.wild_animals,moose,موظ,los,jávorszarvas,alce,,põder
 life.appearance,mustache,شارب,brkovi,bajusz,,snor,vuntsid
 world.birds_insects,nightingale,بلبل,slavuj,fülemüle,,nagtegaal,ööbik
 world.materials,nylon,نايلون,najlon,nejlon,nailon,nylon,nailon
 world.geography,oasis,واحة,oaza,oázis,oasis,oase,oaas
 world.wild_animals,orangutan,إنسان الغاب,orangutan,orangután,orangután,orangoetan,
 world.plants_trees,orchid,أوركيد,orhideja,orchidea,orquídea,orgidee,orhidee
-world.professions,painter,دهان,slikar,festő,pintor,skilder,maalikunstnik
+world.professions,painter,رسام,slikar,festő,pintor,skilder,maalikunstnik
 world.buildings_places,palace,قصر,palača,palota,palacio,paleis,palee
 world.geography,peninsula,شبه جزيرة,poluotok,félsziget,península,skiereiland,poolsaar
 world.materials,petrol,بنزين,benzin,benzin,gasolina,petrol,bensiin

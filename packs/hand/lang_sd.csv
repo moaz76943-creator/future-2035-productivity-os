@@ -347,7 +347,7 @@ life.personal_care,beard,
 life.personal_care,clean hands,
 life.personal_care,hygiene,
 life.personal_care,mirror,
-life.medical,medicine,طب
+life.medical,medicine,دوا
 life.medical,tablet,
 life.medical,syrup,
 life.medical,injection,
@@ -991,7 +991,7 @@ world.water_sea,lighthouse,
 world.water_sea,shell,
 world.water_sea,coral,
 world.water_sea,sand,واري
-world.water_sea,deep,کوڙو
+world.water_sea,deep,اونهو
 world.water_sea,shallow,
 world.water_sea,drop,
 world.countries,country,ملڪ
@@ -1251,7 +1251,7 @@ world.professions,pilot,
 world.professions,nurse,
 world.professions,lawyer,وڪيل
 world.professions,judge,جج
-world.professions,police officer,پوليس
+world.professions,police officer,پوليس وارو
 world.professions,firefighter,باھ وسائيندڙ
 world.professions,baker,نانوائي
 world.professions,tailor,درزي
@@ -1380,7 +1380,7 @@ world.materials,silk,ريشم
 world.materials,paper material,
 world.materials,cardboard,
 world.materials,stone,پٿر
-world.materials,brick,سرون
+world.materials,brick,سر
 world.materials,cement,سيمينٽ
 world.materials,clay,
 world.materials,concrete,
@@ -1522,7 +1522,7 @@ study.verbs_daily,tell,
 study.verbs_daily,sit,ويهڻ
 study.verbs_daily,stand,
 study.verbs_daily,live,
-study.verbs_daily,find,ڳولڻ
+study.verbs_daily,find,لڀڻ
 study.verbs_daily,lose,وڃائڻ
 study.verbs_daily,keep,رکڻ
 study.verbs_daily,bring,آڻڻ
@@ -1584,12 +1584,12 @@ life.produce,eggplant,ڀٽا
 life.produce,cauliflower,
 life.produce,cabbage,
 life.produce,peas,
-life.produce,beans,ڦلي
+life.produce,beans,ڦليون
 life.produce,okra,ڀينڊي
 life.produce,radish,مولي
 life.produce,beetroot,
 life.produce,pumpkin,ڪدو
-life.produce,lettuce,سلاد
+life.produce,lettuce,سلاد جا پن
 life.produce,coriander,ڌاڻو
 life.produce,parsley,جعفري
 life.produce,mint,پودينو
