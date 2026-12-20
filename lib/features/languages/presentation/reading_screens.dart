@@ -7,6 +7,7 @@ import '../../../core/design_system/tokens.dart';
 import '../domain/code_labels.dart';
 import '../domain/content_manifest.dart';
 import '../domain/record_access.dart';
+import 'dialogue_end.dart';
 import 'learn_widgets.dart';
 import 'questions.dart';
 import 'section_common.dart';
@@ -170,9 +171,15 @@ List<Widget> dialogueBody(
     ];
     // A dialogue with no key expressions is just its turns in both orders:
     // the empty list contributes no heading and no gap where one would be.
+    // The words and verbs end both orders. Treatment moves the phrases
+    // forward because they are what was lost, but a glossed word list
+    // above the turns would turn re-reading the dialogue into checking a
+    // list, and the dialogue carries no graded check for the list to spoil
+    // either way — so the ending simply stays the ending.
+    final end = DialogueEnd(args: args, record: record);
     return phrasesFirst
-        ? [...opening, ...phrases, ...turns]
-        : [...opening, ...turns, ...phrases];
+        ? [...opening, ...phrases, ...turns, end]
+        : [...opening, ...turns, ...phrases, end];
 }
 
 class GradedTextsScreen extends ConsumerWidget {

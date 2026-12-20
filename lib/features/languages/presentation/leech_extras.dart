@@ -17,11 +17,20 @@ import 'section_common.dart';
 /// questions, but it is one list with one heading and one honest note, so
 /// it lives once. An empty list contributes nothing at all, heading
 /// included.
-List<Widget> textWordTiles(BuildContext context, SectionArgs args, List<TextWord> words) {
+List<Widget> textWordTiles(
+  BuildContext context,
+  SectionArgs args,
+  List<TextWord> words, {
+  // A dialogue ends with the same list under its own heading. The rows,
+  // the honest note and the study wiring stay one copy, because two
+  // copies are how one of them loses the note.
+  String? heading,
+  String keyPrefix = 'learnTextWord',
+}) {
   final l10n = context.l10n;
   if (words.isEmpty) return const [];
   return [
-    DetailHeading(l10n.learnTextWords),
+    DetailHeading(heading ?? l10n.learnTextWords),
     // Words, not phrases, and not a quotation. The data has no key
     // expressions for texts at all, and a median of three quarters of
     // these values stand in their text exactly as written — the rest
@@ -38,7 +47,7 @@ List<Widget> textWordTiles(BuildContext context, SectionArgs args, List<TextWord
     ),
     for (final word in words)
       MaterialTile(
-        key: Key('learnTextWord_${word.id}'),
+        key: Key('${keyPrefix}_${word.id}'),
         text: word.value,
         tag: args.tag,
         meaning: word.meaning,

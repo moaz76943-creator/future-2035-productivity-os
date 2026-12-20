@@ -330,4 +330,54 @@ void main() {
       expect(end.grammar, isEmpty);
     });
   });
+  group('dialogueEnd', () {
+    final dialogue = <String, dynamic>{
+      'dialogue_id': 'D0114',
+      'linked_concept_ids': ['W06429', 'W06752', 'W06429'],
+      'linked_verb_ids': ['V1061', 'V0302', 'V0260'],
+    };
+    final words = <Rec>[
+      {'id': 'W06429', 'value': 'Notizbuch'},
+      // W06752 is the Finnish shape: present in another language, so the
+      // builder keeps the link, and absent here, so the screen must not.
+    ];
+    final arabic = <Rec>[
+      {'id': 'W06429', 'value': 'دفتر'},
+      {'id': 'W06752', 'value': 'شيء'},
+    ];
+    final index = <Rec>[
+      {'verb_id': 'V1061', 'base_form': 'gehen', 'lemma_en': 'go', 'tier': 1},
+      {'verb_id': 'V0260', 'lemma_en': 'eager', 'tier': 1}, // no base form
+      // V0302 is not in the index at all: a pack built before the
+      // builder's verb guard still links an empty German verb.
+    ];
+
+    test('words and verbs resolve, and the dangling ends drop alone', () {
+      final end = dialogueEnd(dialogue, words: words, meaningWords: arabic, verbIndex: index);
+      expect(end.words.map((w) => w.value), ['Notizbuch']);
+      expect(end.words.single.meaning, 'دفتر');
+      expect(end.verbs.map((v) => v.s('verb_id')), ['V1061']);
+    });
+
+    test('each absence is its own', () {
+      expect(dialogueEnd(dialogue, words: null, meaningWords: null, verbIndex: index).verbs,
+          hasLength(1));
+      expect(dialogueEnd(dialogue, words: words, meaningWords: arabic, verbIndex: null).words,
+          hasLength(1));
+      final bare = dialogueEnd({'dialogue_id': 'D0001'},
+          words: words, meaningWords: arabic, verbIndex: index);
+      expect(bare.words, isEmpty);
+      expect(bare.verbs, isEmpty);
+    });
+
+    test('a held index entry never walks back in through a dialogue', () {
+      final end = dialogueEnd(dialogue,
+          words: null,
+          meaningWords: null,
+          verbIndex: [
+            {...index.first, 'status': 'blocked_filter'},
+          ]);
+      expect(end.verbs, isEmpty);
+    });
+  });
 }

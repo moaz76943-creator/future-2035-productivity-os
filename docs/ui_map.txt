@@ -356,7 +356,7 @@
    253 lib/features/languages/domain/code_labels_a.dart
    214 lib/features/languages/domain/code_labels_b.dart
    152 lib/features/languages/domain/common_error_display.dart
-   209 lib/features/languages/domain/content_links.dart
+   282 lib/features/languages/domain/content_links.dart
    325 lib/features/languages/domain/content_manifest.dart  [ContentSection,ContentFile,SectionEntry]
    196 lib/features/languages/domain/content_records.dart  [Concept,WordItem,SentenceItem]
    322 lib/features/languages/domain/content_srs.dart  [LanguageSections,SectionKind,ContentRef]
@@ -379,6 +379,7 @@
    288 lib/features/languages/presentation/daily_path_catalog.dart  [DailyCatalog]
    386 lib/features/languages/presentation/daily_path_screen.dart  [DailyPathScreen,_DailyPathScreenState]
    314 lib/features/languages/presentation/dialect_compare_screen.dart  [DialectCompareScreen,_DialectCompareScreenState]
+   142 lib/features/languages/presentation/dialogue_end.dart  [DialogueEnd]
    374 lib/features/languages/presentation/dialogue_listening.dart  [DialogueListeningBody,_DialogueListeningBodyState]
    266 lib/features/languages/presentation/exercise_card.dart  [ExerciseCard,_ExerciseCardState]
    177 lib/features/languages/presentation/exercises_screen.dart  [ExercisesScreen,_SessionStarter,ExerciseSession]
@@ -386,7 +387,7 @@
    393 lib/features/languages/presentation/language_screen.dart  [LanguageScreen,_SectionTile,_SectionTileState]
    146 lib/features/languages/presentation/learn_screen.dart  [LearnScreen,_LearnScreenState]
    317 lib/features/languages/presentation/learn_widgets.dart  [Directed,SpeakButton,MaterialTile]
-   232 lib/features/languages/presentation/leech_extras.dart
+   241 lib/features/languages/presentation/leech_extras.dart
    290 lib/features/languages/presentation/leech_screen.dart  [LeechScreen,LeechCard]
    247 lib/features/languages/presentation/lesson_check_card.dart  [ChoiceCheck,_ChoiceCheckState,TypedCheck]
    304 lib/features/languages/presentation/lesson_player.dart  [LessonPlayer,_LessonPlayerState]
@@ -395,7 +396,7 @@
    245 lib/features/languages/presentation/listening_letters.dart  [ListeningScreen,DictationBody,_DictationBodyState]
    323 lib/features/languages/presentation/more_sections.dart  [SynonymsScreen,CommonErrorsScreen,IdiomsScreen]
    123 lib/features/languages/presentation/questions.dart  [Questions,_QuestionsState]
-   357 lib/features/languages/presentation/reading_screens.dart  [ConversationsScreen,_DialoguePage,GradedTextsScreen]
+   364 lib/features/languages/presentation/reading_screens.dart  [ConversationsScreen,_DialoguePage,GradedTextsScreen]
     71 lib/features/languages/presentation/record_exercise.dart
    389 lib/features/languages/presentation/section_common.dart  [SectionArgs,SectionList,_SectionListState]
     61 lib/features/languages/presentation/section_router.dart

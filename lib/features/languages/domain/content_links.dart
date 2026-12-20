@@ -2,8 +2,9 @@
 /// phone.
 ///
 /// A graded text names the concepts it was written around and the grammar
-/// axes it practises, and a grammar card names its near neighbours. All
-/// three fields have shipped in the packs all along and nothing read them,
+/// axes it practises, a dialogue names the concepts and verbs its turns
+/// actually use, and a grammar card names its near neighbours. All of
+/// these fields have shipped in the packs all along and nothing read them,
 /// which is why this file needs no content version of its own: the fields
 /// are either in the record on the phone or they are not, and absence is
 /// the ordinary case rather than an error. A pack built before a field
@@ -59,10 +60,15 @@ List<TextWord> textWords(
   Rec text, {
   required Rec? Function(String id) wordOf,
   required Map<String, String> meanings,
+  // A dialogue spells the same promise `linked_concept_ids`. One
+  // resolution serves both spellings, because a second copy is exactly
+  // how the held-record check would end up in one of them and not the
+  // other.
+  String field = 'target_concept_ids',
 }) {
   final out = <TextWord>[];
   final seen = <String>{};
-  for (final id in text.strings('target_concept_ids')) {
+  for (final id in text.strings(field)) {
     if (!seen.add(id)) continue;
     final word = wordOf(id);
     if (word == null || recordHeld(word)) continue;
@@ -100,6 +106,7 @@ List<TextWord> readingTextWords(
   Rec text, {
   required List<Rec>? words,
   required List<Rec>? meaningWords,
+  String field = 'target_concept_ids',
 }) {
   if (words == null) return const [];
   final byId = <String, Rec>{};
@@ -108,7 +115,7 @@ List<TextWord> readingTextWords(
     if (id != null) byId.putIfAbsent(id, () => w);
   }
   if (meaningWords == null) {
-    return textWords(text, wordOf: (id) => byId[id], meanings: const {});
+    return textWords(text, wordOf: (id) => byId[id], meanings: const {}, field: field);
   }
   final meanings = <String, String>{};
   for (final w in meaningWords) {
@@ -119,10 +126,76 @@ List<TextWord> readingTextWords(
     }
   }
   return [
-    for (final w in textWords(text, wordOf: (id) => byId[id], meanings: meanings))
+    for (final w in textWords(text, wordOf: (id) => byId[id], meanings: meanings, field: field))
       if (w.meaning != null) w,
   ];
 }
+
+/// The verbs a dialogue uses, where this language's verb index is on the
+/// phone.
+///
+/// The index is the whole question here, not the tier files: an index
+/// entry names the base form and the tier that holds the table, and
+/// opening one downloads that one tier exactly as the verbs section does,
+/// on the learner's own tap rather than behind their back. A verb the
+/// index does not carry drops alone. That is not hypothetical — the
+/// builder now strips a link to a held, unknown or empty verb at build
+/// time, but a pack built before that guard still carries one (German
+/// D0114 pointing at an empty V0302), and a verb a later content version
+/// holds back must not walk back onto a screen through a dialogue either.
+/// An entry with no base form drops for the same reason a grammar card
+/// with no title does: `V0260` is a scheduling key, not a word to learn.
+///
+/// No verbs at all is an ordinary dialogue, not a defect. Dialogues whose
+/// turns honestly use no table verb exist on purpose, and the screen
+/// renders the empty list as nothing, heading included.
+List<Rec> dialogueVerbs(Rec dialogue, List<Rec>? verbIndex) {
+  if (verbIndex == null) return const [];
+  final byId = <String, Rec>{};
+  for (final entry in verbIndex) {
+    if (recordHeld(entry)) continue;
+    final id = entry.s('verb_id');
+    if (id != null && entry.s('base_form') != null) {
+      byId.putIfAbsent(id, () => entry);
+    }
+  }
+  final out = <Rec>[];
+  final seen = <String>{};
+  for (final id in dialogue.strings('linked_verb_ids')) {
+    if (!seen.add(id)) continue;
+    final entry = byId[id];
+    if (entry != null) out.add(entry);
+  }
+  return out;
+}
+
+/// Everything a dialogue can end with, resolved independently.
+///
+/// The words and the verbs come from different sections on the disk, so
+/// one being absent must not take the other down with it — the same
+/// refusal [readingTextEnd] makes for a text. A phone that holds the
+/// verb index but not the words still gets the verbs, and the reverse
+/// still gets the glossed list. The concept half keeps the pairing rule
+/// whole: a concept present in another language but not in this one
+/// ships in the link list, because the shared concepts file is global
+/// and the builder only strips a concept no language has, so resolving
+/// against this language's own words here is what keeps such a link off
+/// the screen. Fourteen of the 65,964 dialogue concept links in the
+/// 2026-12-19 packs were exactly that shape.
+({List<TextWord> words, List<Rec> verbs}) dialogueEnd(
+  Rec dialogue, {
+  required List<Rec>? words,
+  required List<Rec>? meaningWords,
+  required List<Rec>? verbIndex,
+}) => (
+  words: readingTextWords(
+    dialogue,
+    words: words,
+    meaningWords: meaningWords,
+    field: 'linked_concept_ids',
+  ),
+  verbs: dialogueVerbs(dialogue, verbIndex),
+);
 
 /// Grammar cards for [axisIds], in the order the record named them.
 ///
