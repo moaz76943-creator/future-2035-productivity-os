@@ -8,10 +8,12 @@ import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../shared/widgets/async_value_view.dart';
 import '../application/learn_providers.dart';
+import '../domain/content_links.dart';
 import '../domain/content_manifest.dart';
 import '../domain/content_records.dart';
 import '../domain/record_access.dart';
 import '../domain/verb_cell_display.dart';
+import 'leech_extras.dart';
 import 'learn_widgets.dart';
 import 'section_common.dart';
 
@@ -104,12 +106,79 @@ class VerbTablePage extends ConsumerWidget {
           value: table,
           data: (r) => r == null
               ? Text(l10n.learnNoResults)
-              : VerbTableView(args: args, entry: entry, record: r),
+              : Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    VerbTableView(args: args, entry: entry, record: r),
+                    _VerbGrammar(args: args, verbId: entry.id),
+                  ],
+                ),
         ),
       ],
     );
   }
 
+}
+
+/// The grammar that names this verb, under its table.
+///
+/// The Italian spelling card is the case that asked for this: GR-it-G13.3
+/// explains the h in cerchi and the dropped i in cominciamo, and since
+/// 2026-12-20 its `verb_ids` name all 219 verbs the rule governs, yet a
+/// learner reading one of those tables had no way to know the card
+/// existed. The field was never Italian-only, though — twelve languages
+/// carry links today, the Arabic and English cores among them — so this
+/// reads the field wherever the data filled it and invents no rule of
+/// its own for any language.
+///
+/// Nothing here downloads anything. The section comes off the disk
+/// through `presentRecordsProvider`, which answers null for a section
+/// nobody downloaded, and a verb tap must not pull phone data down
+/// behind the learner's back; whether it ever should is a product
+/// decision, not a screen's to make quietly. Absence therefore renders
+/// as absence, and each absence is its own: while the disk is still
+/// answering this contributes nothing, a phone without the grammar shows
+/// the table alone with no heading and no apology, and a verb no card
+/// names looks exactly as it did before. The table never waits for any
+/// of this, because the table is what the learner came for.
+///
+/// This stands on the verb page and not inside [VerbTableView], which the
+/// lesson player shares. Titles are cheap on a page somebody opened to
+/// look a verb up, but the worst measured case is seventeen of them
+/// under Arabic كتب, and seventeen rows between a lesson's table and its
+/// check would bury the check the step exists for. A card opened from
+/// here records no progress, for the same reason a text's grammar does
+/// not: looking a rule up is not finishing a grammar item.
+class _VerbGrammar extends ConsumerWidget {
+  const _VerbGrammar({required this.args, required this.verbId});
+
+  final SectionArgs args;
+  final String verbId;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    // Every verb page asks the disk, because the verb record itself
+    // carries no pointer to skip the question with. The section is 120
+    // cards unpacked off the UI thread, and a phone that never downloaded
+    // it answers with a missing file rather than any unpacking at all.
+    final grammar = ref.watch(presentRecordsProvider((code: args.contentCode, file: 'grammar')));
+    if (grammar.isLoading) return const SizedBox.shrink();
+    final section = grammar.value;
+    final cards = verbGrammar(verbId, section);
+    if (cards.isEmpty) return const SizedBox.shrink();
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: textGrammarTiles(
+        context,
+        args,
+        // The whole section rides along, not just these cards, so a card
+        // opened from here can still end with its neighbours.
+        section ?? const [],
+        cards,
+        heading: context.l10n.learnRelatedGrammar,
+      ),
+    );
+  }
 }
 
 /// One verb's whole table, shared by its page and the lesson player. The

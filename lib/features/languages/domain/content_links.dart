@@ -3,8 +3,8 @@
 ///
 /// A graded text names the concepts it was written around and the grammar
 /// axes it practises, a dialogue names the concepts and verbs its turns
-/// actually use, and a grammar card names its near neighbours. All of
-/// these fields have shipped in the packs all along and nothing read them,
+/// actually use, and a grammar card names its near neighbours and the
+/// verbs it governs or illustrates. All of these fields have shipped in the packs all along and nothing read them,
 /// which is why this file needs no content version of its own: the fields
 /// are either in the record on the phone or they are not, and absence is
 /// the ordinary case rather than an error. A pack built before a field
@@ -197,6 +197,10 @@ List<Rec> dialogueVerbs(Rec dialogue, List<Rec>? verbIndex) {
   verbs: dialogueVerbs(dialogue, verbIndex),
 );
 
+/// Whether a card can be shown by a title in some language at all.
+bool _titled(Rec card) =>
+    card.s('title_target') != null || card.s('title_ar') != null || card.s('title_en') != null;
+
 /// Grammar cards for [axisIds], in the order the record named them.
 ///
 /// Cards address each other by axis, not by card id, and a text names its
@@ -226,11 +230,7 @@ List<Rec> axisCards(Iterable<String> axisIds, Iterable<Rec> grammar, {String? ex
     if (axis == excluding || !seen.add(axis)) continue;
     final card = byAxis[axis];
     if (card == null) continue;
-    if (card.s('title_target') == null &&
-        card.s('title_ar') == null &&
-        card.s('title_en') == null) {
-      continue;
-    }
+    if (!_titled(card)) continue;
     out.add(card);
   }
   return out;
@@ -280,3 +280,54 @@ List<Rec> relatedCards(Rec card, Iterable<Rec> grammar) =>
   words: readingTextWords(text, words: words, meaningWords: meaningWords),
   grammar: grammar == null ? const [] : textGrammar(text, grammar),
 );
+
+/// The grammar cards that name each verb, indexed the way a verb page asks.
+///
+/// A verb record carries no pointer to grammar; the link runs the other
+/// way, in the card's `verb_ids`, so the page can only answer by turning
+/// the section around once. That is cheap enough to do per page rather
+/// than cache: a language holds 120 cards, and the largest membership
+/// measured on 2026-12-20 is the Italian spelling card GR-it-G13.3 with
+/// 219 verbs. The same measurement is why the result stays a list of
+/// titles with no cap invented here. Membership and example links share
+/// the field — the Italian card names every verb its rule governs, while
+/// the Arabic and English cores name the verbs their cards illustrate —
+/// so 350 of the 466 covered verbs meet one card and Arabic كتب, the
+/// exemplar half its grammar is taught through, meets seventeen. A cap
+/// would hide authored links by an order nobody authored; where those
+/// titles may stand is the screen's decision, and it keeps them off the
+/// lesson step for exactly that worst case.
+///
+/// The guards mirror [axisCards] on purpose, because a link must not be
+/// the one path that walks a held or untitled card back onto a screen.
+/// A verb repeated inside one card collapses to one row, a second card
+/// claiming an axis the section already gave away is ignored whole, and
+/// cards the data marks not applicable stay. A reference to a verb the
+/// pack does not ship needs no guard of its own here: the builder strips
+/// it at build time, and in a pack built before that guard it indexes a
+/// verb no page can open, so it simply never renders. Cards keep section
+/// order under each verb, which is the order the grammar section itself
+/// teaches them in.
+Map<String, List<Rec>> grammarCardsByVerb(Iterable<Rec> grammar) {
+  final byVerb = <String, List<Rec>>{};
+  final seenAxes = <String>{};
+  for (final card in grammar) {
+    if (recordHeld(card) || !_titled(card)) continue;
+    final axis = card.s('axis_id');
+    if (axis == null || !seenAxes.add(axis)) continue;
+    for (final verbId in card.strings('verb_ids').toSet()) {
+      (byVerb[verbId] ??= []).add(card);
+    }
+  }
+  return byVerb;
+}
+
+/// The grammar that names [verbId], where the grammar section is downloaded.
+///
+/// Null is the section nobody downloaded, and it answers exactly as a
+/// verb no card names does: an empty list the screen renders as nothing,
+/// heading included. Nothing here asks for the section, because pulling
+/// phone data down behind a verb tap is a product decision this function
+/// must not make quietly.
+List<Rec> verbGrammar(String verbId, List<Rec>? grammar) =>
+    grammar == null || verbId.isEmpty ? const [] : grammarCardsByVerb(grammar)[verbId] ?? const [];

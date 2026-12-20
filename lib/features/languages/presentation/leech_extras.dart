@@ -131,11 +131,15 @@ List<Widget> textGrammarTiles(
   BuildContext context,
   SectionArgs args,
   List<Rec> section,
-  List<Rec> cards,
-) {
+  List<Rec> cards, {
+  // A verb page shows the same list under its own heading. The rows and
+  // the page each one opens stay one copy, because two copies are how
+  // one of them loses the neighbours or starts recording progress.
+  String? heading,
+}) {
   if (cards.isEmpty) return const [];
   return [
-    DetailHeading(context.l10n.learnTextGrammar),
+    DetailHeading(heading ?? context.l10n.learnTextGrammar),
     ..._axisTiles(context, args, section, cards),
   ];
 }
