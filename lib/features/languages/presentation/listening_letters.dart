@@ -10,9 +10,9 @@ import '../../../core/design_system/tokens.dart';
 import '../../../core/speech/tts_service.dart';
 import '../../../shared/widgets/module_scaffold.dart';
 import '../application/learn_providers.dart';
+import '../domain/answer_scoring.dart';
 import '../domain/code_labels.dart';
 import '../domain/content_manifest.dart';
-import '../domain/lesson_check.dart';
 import '../domain/language_codes.dart';
 import '../domain/record_access.dart';
 import 'dialogue_listening.dart';
@@ -146,10 +146,10 @@ class _DictationBodyState extends ConsumerState<DictationBody> {
     );
   }
 
-  /// Case and spacing are not listening. Punctuation stays, because where a
-  /// sentence ends is something you hear; the apostrophe's encoding folds,
-  /// because nobody hears a codepoint.
-  String _norm(String s) => normalizeAnswer(s, lang: widget.args.tag);
+  // A final full stop is not something anyone hears, and neither is an
+  // Arabic vowel mark the content happened to write, so dictation grades
+  // by the shared rule the content tools already used. The words
+  // themselves still have to be the words.
 
   @override
   Widget build(BuildContext context) {
@@ -209,7 +209,7 @@ class _DictationBodyState extends ConsumerState<DictationBody> {
             onPressed: () {
               if (_typed.text.trim().isEmpty) return; // unanswered, not wrong
               final want = _gap ? gap?.s('answer') ?? _text : _text;
-              final ok = _norm(_typed.text) == _norm(want);
+              final ok = answerMatches(want, _typed.text, lang: widget.args.tag);
               setState(() => _ok = ok);
               recordProgress(
                 ref,

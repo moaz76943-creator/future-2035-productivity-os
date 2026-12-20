@@ -351,6 +351,7 @@
    393 lib/features/languages/data/content_store.dart  [ContentFailure,ContentException,ContentStore]
    219 lib/features/languages/data/learning_repository.dart  [LearningRepository]
    191 lib/features/languages/data/leech_treatment_repository.dart  [LeechTreatmentRepository]
+   144 lib/features/languages/domain/answer_scoring.dart
     45 lib/features/languages/domain/blank_token.dart
     47 lib/features/languages/domain/code_labels.dart
    253 lib/features/languages/domain/code_labels_a.dart
@@ -381,7 +382,7 @@
    314 lib/features/languages/presentation/dialect_compare_screen.dart  [DialectCompareScreen,_DialectCompareScreenState]
    142 lib/features/languages/presentation/dialogue_end.dart  [DialogueEnd]
    374 lib/features/languages/presentation/dialogue_listening.dart  [DialogueListeningBody,_DialogueListeningBodyState]
-   266 lib/features/languages/presentation/exercise_card.dart  [ExerciseCard,_ExerciseCardState]
+   272 lib/features/languages/presentation/exercise_card.dart  [ExerciseCard,_ExerciseCardState]
    177 lib/features/languages/presentation/exercises_screen.dart  [ExercisesScreen,_SessionStarter,ExerciseSession]
    358 lib/features/languages/presentation/explanation_screens.dart  [CollocationsScreen,GrammarScreen,_GrammarPage]
    393 lib/features/languages/presentation/language_screen.dart  [LanguageScreen,_SectionTile,_SectionTileState]
@@ -389,7 +390,7 @@
    317 lib/features/languages/presentation/learn_widgets.dart  [Directed,SpeakButton,MaterialTile]
    241 lib/features/languages/presentation/leech_extras.dart
    290 lib/features/languages/presentation/leech_screen.dart  [LeechScreen,LeechCard]
-   247 lib/features/languages/presentation/lesson_check_card.dart  [ChoiceCheck,_ChoiceCheckState,TypedCheck]
+   246 lib/features/languages/presentation/lesson_check_card.dart  [ChoiceCheck,_ChoiceCheckState,TypedCheck]
    304 lib/features/languages/presentation/lesson_player.dart  [LessonPlayer,_LessonPlayerState]
    395 lib/features/languages/presentation/lesson_step.dart  [LessonStep]
    201 lib/features/languages/presentation/letters_screen.dart  [LettersScreen]

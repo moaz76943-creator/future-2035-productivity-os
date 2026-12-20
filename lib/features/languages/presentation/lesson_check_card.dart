@@ -3,8 +3,8 @@ import 'package:material_ui/material_ui.dart';
 import '../../../app/localization/app_format.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
+import '../domain/answer_scoring.dart';
 import '../domain/exercise_grading.dart';
-import '../domain/lesson_check.dart';
 import 'learn_widgets.dart';
 import 'section_common.dart';
 import 'self_check_panel.dart';
@@ -122,7 +122,8 @@ class _ChoiceCheckState extends State<ChoiceCheck> {
 /// other records' correct forms, which are unrelated enough to give the
 /// answer away, or invented mistakes, which teach errors nobody makes.
 /// B4 reached the same conclusion for its error-correction exercises and
-/// types them too, and it gets the same mercy here: a literal match is
+/// types them too, and it gets the same mercy here: a match under the
+/// shared scoring rule (punctuation and Arabic vowel marks aside) is
 /// accepted automatically, but a correction phrased differently is not a
 /// mistake this code can detect, so a mismatch reveals the record's form
 /// beside the learner's and lets them judge. Only their own "I really got
@@ -171,9 +172,7 @@ class _TypedCheckState extends State<TypedCheck> {
 
   void _check() {
     if (_outcome != null || _judging != null || _typed.text.trim().isEmpty) return;
-    if (widget.accepted
-        .map((a) => normalizeAnswer(a, lang: widget.tag))
-        .contains(normalizeAnswer(_typed.text, lang: widget.tag))) {
+    if (answerMatchesAny(widget.accepted, _typed.text, lang: widget.tag)) {
       return _finish(ExerciseOutcome.correct);
     }
     setState(() => _judging = _typed.text.trim());
