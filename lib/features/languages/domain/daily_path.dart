@@ -229,20 +229,43 @@ abstract final class DailyPath {
     final seen = {
       for (final s in states.where((s) => !s.isNew)) '${s.ref.section}|${s.ref.itemId}',
     };
-    final sections = [...core, ...rotation[dayIndex % 7].where((s) => !core.contains(s))];
+    var sections = [...core, ...rotation[dayIndex % 7].where((s) => !core.contains(s))];
+    // The verb dose, all of it dormant under 'current': no quota, a gap
+    // every five and nothing protected is the shipped planner exactly. The
+    // linked flag is read and set aside here, because the app holds no
+    // per-language sentence links yet; see VerbDose.
+    final dose = VerbDose.options(on: policies.verbDoseOn, stage: p.stage, minutes: capKey);
+    final quota = dose.$1 == null ? 0 : (dose.$1! < cap ? dose.$1! : cap);
+    if (quota > 0) {
+      // Verbs last, and the quota comes out of the cap rather than on top of
+      // it: the learner asked for these minutes, and a dose that quietly
+      // lengthens the day is not the option that was measured.
+      sections = [...sections.where((s) => s != 'verbs'), 'verbs'];
+    }
     final shares = <String, double>{'words': 0.45, 'sentences': 0.25};
-    final rest = sections.where((s) => !shares.containsKey(s)).toList();
+    final rest =
+        sections.where((s) => !shares.containsKey(s) && !(quota > 0 && s == 'verbs')).toList();
     for (final s in rest) {
       shares[s] = 0.30 / (rest.isEmpty ? 1 : rest.length);
     }
+    final baseCap = cap - quota;
 
     final picked = <CatalogItem>[];
     for (final section in sections) {
-      var want = SelectionFix.roundedShare(cap * shares[section]!, on: selectionOn);
+      var want = quota > 0 && section == 'verbs'
+          ? quota
+          : SelectionFix.roundedShare(baseCap * shares[section]!, on: selectionOn);
       if (want < 1) want = 1;
       // One dialogue plus one text would eat a short session whole.
       if (LanguageSections.kind[section] == SectionKind.exposure) want = 1;
-      final got = _take(catalog[section] ?? const [], p, seen, want, crossDay: selectionOn);
+      final got = _take(
+        catalog[section] ?? const [],
+        p,
+        seen,
+        want,
+        gapEvery: section == 'verbs' ? dose.$3 : 5,
+        crossDay: selectionOn,
+      );
       if (got.isEmpty) lesson.skippedSections[section] = 'nothing at this stage yet';
       picked.addAll(got);
     }
@@ -263,8 +286,18 @@ abstract final class DailyPath {
     int total() => picked.fold(0, (a, i) => a + costOf(i.section).$1);
     while (picked.isNotEmpty && (picked.length > cap || total() > remaining)) {
       final counts = {for (final s in sections) s: picked.where((i) => i.section == s).length};
-      var biggest = sections.first;
-      for (final s in sections) {
+      // A daily verb the trim can eat on a busy day is not a dose; it would
+      // vanish exactly when reviews pile up, which is how three slots a week
+      // became seven verbs a year. Protected, the model trims from the
+      // sections that still hold something and keeps the first of a tie, so
+      // that is what happens here; unprotected, the shipped trim stands
+      // verbatim, tie comparison included.
+      final protectedPool = dose.$4 || quota > 0
+          ? sections.where((s) => counts[s]! > 0 && s != 'verbs').toList()
+          : null;
+      final pool = protectedPool == null || protectedPool.isEmpty ? sections : protectedPool;
+      var biggest = pool.first;
+      for (final s in pool) {
         if (counts[s]! > counts[biggest]!) biggest = s;
       }
       if (counts[biggest]! <= 1 && picked.length > 1) {
@@ -272,8 +305,11 @@ abstract final class DailyPath {
         // A tie is where the two planners parted company — sentences and
         // idioms cost the same 40 seconds, and the shipped comparison
         // dropped the section that comes round once a week.
-        for (final s in sections) {
-          if (counts[s]! > 0 &&
+        for (final s in pool) {
+          if (protectedPool != null) {
+            int priced(String x) => counts[x]! > 0 ? costOf(x).$1 : 0;
+            if (priced(s) > priced(biggest)) biggest = s;
+          } else if (counts[s]! > 0 &&
               SelectionFix.dearer(costOf(s).$1, costOf(biggest).$1, on: selectionOn)) {
             biggest = s;
           }

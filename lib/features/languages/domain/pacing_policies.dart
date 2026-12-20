@@ -9,21 +9,31 @@
 // staging tree drifted across 27 files, and constants nobody can see side by
 // side are how a future operator flips half a fix without knowing it.
 //
-// Only the review-load fix is ported here. Grammar cadence, exposure cadence
-// and the near previous stage are named, guarded, and honestly not
-// implemented in Dart yet; setting any of them to 'recommended' throws by
-// name rather than quietly doing nothing, because a constant that looks
-// flipped and changes no lesson is worse than one that refuses. Whoever
-// ports one of them removes its refusal in the same change.
+// The review-load fix, the selection fix and the verb dose are ported here.
+// Grammar cadence, exposure cadence and the near previous stage are named,
+// guarded, and honestly not implemented in Dart yet; setting any of them to
+// 'recommended' throws by name rather than quietly doing nothing, because a
+// constant that looks flipped and changes no lesson is worse than one that
+// refuses. Whoever ports one removes its refusal in the same change.
 //
-// Nothing here tests the learner. A placement test was cancelled by Omran
-// and does not return under another name: these policies only change how a
+// There is no levelSuggestionPolicy here, and that absence is a decision,
+// not a debt. Omran cancelled the placement test on 2026-12-18 and the
+// learner picks their own level; the staging constant's recommended form
+// (core_level_suggestion in the model) proposes ready_for_B1 or consider_A1
+// from 7/28-day accuracy and FSRS mastery, which is a measurement of the
+// learner's ability wearing a card's clothes, however gently its comments
+// denied testing anyone. It was not ported, and nobody should revive it as
+// unfinished work. What remains shipped is the older DailyPath.
+// levelSuggestion card, which reads the same accuracy; removing a surface
+// learners can see is Omran's call, named in the program's report rather
+// than smuggled into a pacing port. Everything below only changes how a
 // day the learner chose is divided, nothing gates content, and no FSRS card
-// is touched. A deferred review keeps its stability, difficulty and due
-// date, so FSRS reads the true elapsed time whenever it is finally shown.
+// is touched.
 
 import 'content_srs.dart';
 import 'leech_treatment.dart';
+
+part 'pacing_verb_dose.dart';
 
 /// One grammar axis per 45 presented items, reserved before reviews are
 /// budgeted. Measured in the model, not yet ported to this planner.
@@ -53,6 +63,12 @@ const previousStagePolicy = 'current';
 /// a detail to smuggle in beside the review-load fix.
 const selectionParityPolicy = 'current';
 
+/// The verb dose from VERB_DOSE.md, Omran's pending decision, so 'current'
+/// like the rest. Recommended protects the rotation verb from the trim,
+/// gives 15 minutes and up one new verb a day inside the same cap and
+/// minutes, and takes every second verb as a gap above A1. See [VerbDose].
+const verbDosePolicy = 'current';
+
 /// The policies as one value, so tests can price a combination without
 /// flipping a shipped constant and the app never passes anything at all.
 class PacingPolicies {
@@ -62,6 +78,7 @@ class PacingPolicies {
     this.exposure = exposureRotationPolicy,
     this.previousStage = previousStagePolicy,
     this.selection = selectionParityPolicy,
+    this.verbDose = verbDosePolicy,
   });
 
   final String grammar;
@@ -69,6 +86,7 @@ class PacingPolicies {
   final String exposure;
   final String previousStage;
   final String selection;
+  final String verbDose;
 
   static bool _on(String policy, String name) {
     if (policy == 'current') return false;
@@ -81,6 +99,8 @@ class PacingPolicies {
   bool get reviewLoadOn => _on(reviewLoad, 'reviewLoadPolicy');
 
   bool get selectionOn => _on(selection, 'selectionParityPolicy');
+
+  bool get verbDoseOn => _on(verbDose, 'verbDosePolicy');
 
   /// The conditions the measurements attached to flipping, as code.
   ///
@@ -96,7 +116,18 @@ class PacingPolicies {
     // the same cost, and the selection fix neither needs the review-load
     // fix nor weakens it. It may flip on its own or in the same flip; what
     // it may not do is excuse either refusal below, and it does not.
-    selectionOn;
+    final selectionIsOn = selectionOn;
+    if (verbDoseOn && !selectionIsOn) {
+      // The model's gap counter always ran across days, so the dose was
+      // never measured without it. Under the shipped per-lesson counter a
+      // one-verb quota is always item one, never item two, so the gap half
+      // of the dose could not fire at all for the entrants it exists for.
+      throw StateError(
+        'verb_dose_without_selection_parity: the verb dose may only flip '
+        'with the cross-day gap counter, because a one-verb quota never '
+        'reaches a second item inside one lesson',
+      );
+    }
     if (exposureOn && !loadOn) {
       // The explicit condition in PACING_STARVED_SECTIONS.md. Exposure items
       // return at 60-90 seconds a review, about three times their own
@@ -360,3 +391,4 @@ abstract final class SelectionFix {
   static bool dearer(int cost, int chosen, {required bool on}) =>
       on ? cost > chosen : cost >= chosen;
 }
+
