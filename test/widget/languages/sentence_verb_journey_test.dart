@@ -108,6 +108,11 @@ void main() {
     expect(find.byKey(const Key('learnSentence_S0')), findsOneWidget);
     expect(find.byKey(const Key('learnSentenceVerb_S0_V1')), findsNothing);
 
+    // The chips scroll sideways and a label with its real font in it is
+    // wider than the invisible one this test was written against, so
+    // A2 starts just past the edge.
+    await tester.ensureVisible(find.byKey(const Key('learnLevel_A2')));
+    await settle(tester);
     await tester.tap(find.byKey(const Key('learnLevel_A2')));
     await settle(tester);
     final chip = find.byKey(const Key('learnSentenceVerb_S-target_V1'));
