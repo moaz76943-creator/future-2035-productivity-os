@@ -1602,6 +1602,7 @@
   "learnConjugation": "Sprezanje",
   "learnPlayAudio": "Pustite zvuk",
   "learnNoVoice": "Ovaj uređaj nema glas za jezik „{language}“, pa nema šta pustiti. Glasove možete dodati u postavkama uređaja.",
+  "learnVerbCellMissing": "Oblika koji je trebalo ponoviti više nema u trenutnom sadržaju, pa ne postoji pošten način da se pita o njemu. Možete pročitati tabelu, a preskakanje vam se neće računati kao greška.",
   "learnDictationHint": "Poslušajte, a zatim napišite šta čujete.",
   "learnPlayAgain": "Pustite ponovo",
   "learnSlowPlayback": "Sporije",

@@ -1602,6 +1602,7 @@
   "learnConjugation": "Bøjning",
   "learnPlayAudio": "Afspil lyd",
   "learnNoVoice": "Denne enhed har ingen stemme til {language}, så der er ikke noget at afspille. Du kan tilføje stemmer i enhedens indstillinger.",
+  "learnVerbCellMissing": "Den form, der skulle repeteres, findes ikke længere i det nuværende indhold, så der er ingen fair måde at spørge til den på. Du kan læse tabellen, og det tæller ikke imod dig at springe den over.",
   "learnDictationHint": "Lyt, og skriv så det, du hører.",
   "learnPlayAgain": "Afspil igen",
   "learnSlowPlayback": "Langsommere",

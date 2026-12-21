@@ -1602,6 +1602,7 @@
   "learnConjugation": "Conjugaison",
   "learnPlayAudio": "Lire l'audio",
   "learnNoVoice": "Cet appareil n'a pas de voix pour {language}, il n'y a donc rien à lire. Vous pouvez ajouter des voix dans les réglages de l'appareil.",
+  "learnVerbCellMissing": "La forme qui devait être révisée n'est plus dans le contenu actuel, il n'y a donc pas de façon équitable de la demander. Vous pouvez lire le tableau, et passer cette étape ne comptera pas contre vous.",
   "learnDictationHint": "Écoutez, puis écrivez ce que vous entendez.",
   "learnPlayAgain": "Réécouter",
   "learnSlowPlayback": "Plus lentement",

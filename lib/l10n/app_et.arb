@@ -1602,6 +1602,7 @@
   "learnConjugation": "Pööramine",
   "learnPlayAudio": "Esita heli",
   "learnNoVoice": "Selles seadmes ei ole keele „{language}“ häält, seega pole midagi esitada. Hääli saate lisada seadme seadetes.",
+  "learnVerbCellMissing": "Vormi, mis oli kordamiseks, pole praeguses sisus enam, seega pole õiglast viisi selle kohta küsida. Saate tabeli läbi lugeda ja vahelejätmine ei lähe teile miinusesse.",
   "learnDictationHint": "Kuulake ja kirjutage siis, mida kuulete.",
   "learnPlayAgain": "Esita uuesti",
   "learnSlowPlayback": "Aeglasemalt",

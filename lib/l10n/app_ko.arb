@@ -1602,6 +1602,7 @@
   "learnConjugation": "동사 활용",
   "learnPlayAudio": "소리 재생",
   "learnNoVoice": "이 기기에는 {language} 음성이 없어서 재생할 것이 없습니다. 기기 설정에서 음성을 추가할 수 있습니다.",
+  "learnVerbCellMissing": "복습할 차례였던 형태가 지금 콘텐츠에는 더 이상 없어서 공정하게 물어볼 방법이 없습니다. 표는 읽을 수 있고, 건너뛰어도 불리하게 계산되지 않습니다.",
   "learnDictationHint": "듣고 나서 들은 대로 입력하세요.",
   "learnPlayAgain": "다시 재생",
   "learnSlowPlayback": "천천히",

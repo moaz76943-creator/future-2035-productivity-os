@@ -1602,6 +1602,7 @@
   "learnConjugation": "Bøying",
   "learnPlayAudio": "Spill av lyd",
   "learnNoVoice": "Denne enheten har ingen stemme for {language}, så det er ingenting å spille av. Du kan legge til stemmer i innstillingene på enheten.",
+  "learnVerbCellMissing": "Formen som skulle repeteres, finnes ikke lenger i det nåværende innholdet, så det finnes ingen rettferdig måte å spørre om den på. Du kan lese tabellen, og det teller ikke imot deg å hoppe over den.",
   "learnDictationHint": "Lytt, og skriv så det du hører.",
   "learnPlayAgain": "Spill av igjen",
   "learnSlowPlayback": "Saktere",

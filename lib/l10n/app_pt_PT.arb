@@ -261,6 +261,7 @@
   "learnSearchInSection": "Pesquisar em {section}",
   "learnNoResults": "Nada corresponde à sua pesquisa.",
   "learnNoVoice": "Este dispositivo não tem voz para {language}, por isso não há nada para reproduzir. Pode adicionar vozes nas definições do dispositivo.",
+  "learnVerbCellMissing": "A forma que estava agendada para revisão já não está no conteúdo atual, por isso não há forma justa de perguntar por ela. Pode ler a tabela, e saltar não contará contra si.",
   "learnDictationHint": "Ouça e depois escreva o que ouviu.",
   "learnLettersHint": "Toque numa letra para ver as formas dela e ouvi-la.",
   "learnChallengeIntro": "Uma mistura curta do que está a aprender. Muda todos os dias e demora alguns minutos.",

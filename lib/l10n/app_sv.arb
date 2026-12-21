@@ -1602,6 +1602,7 @@
   "learnConjugation": "Böjning",
   "learnPlayAudio": "Spela upp ljud",
   "learnNoVoice": "Den här enheten har ingen röst för {language}, så det finns inget att spela upp. Du kan lägga till röster i enhetens inställningar.",
+  "learnVerbCellMissing": "Formen som skulle repeteras finns inte längre i det nuvarande innehållet, så det finns inget rättvist sätt att fråga om den. Du kan läsa tabellen, och det räknas inte emot dig att hoppa över den.",
   "learnDictationHint": "Lyssna och skriv sedan det du hör.",
   "learnPlayAgain": "Spela upp igen",
   "learnSlowPlayback": "Långsammare",

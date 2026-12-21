@@ -1602,6 +1602,7 @@
   "learnConjugation": "Conjugare",
   "learnPlayAudio": "Redă sunetul",
   "learnNoVoice": "Acest dispozitiv nu are o voce pentru limba „{language}”, așa că nu e nimic de redat. Poți adăuga voci din setările dispozitivului.",
+  "learnVerbCellMissing": "Forma care trebuia repetată nu mai este în conținutul actual, așa că nu există un mod corect de a întreba despre ea. Poți citi tabelul, iar trecerea peste ea nu ți se va socoti ca greșeală.",
   "learnDictationHint": "Ascultă, apoi scrie ce auzi.",
   "learnPlayAgain": "Redă din nou",
   "learnSlowPlayback": "Mai încet",

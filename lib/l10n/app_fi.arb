@@ -1602,6 +1602,7 @@
   "learnConjugation": "Taivutus",
   "learnPlayAudio": "Toista ääni",
   "learnNoVoice": "Tällä laitteella ei ole ääntä kielelle {language}, joten toistettavaa ei ole. Voit lisätä ääniä laitteen asetuksissa.",
+  "learnVerbCellMissing": "Muotoa, joka oli kerrattavana, ei enää ole nykyisessä sisällössä, joten siitä ei voi kysyä reilusti. Voit lukea taulukon, eikä ohittamista lasketa virheeksi.",
   "learnDictationHint": "Kuuntele ja kirjoita sitten, mitä kuulet.",
   "learnPlayAgain": "Toista uudelleen",
   "learnSlowPlayback": "Hitaammin",

@@ -1602,6 +1602,7 @@
   "learnConjugation": "Konjugation",
   "learnPlayAudio": "Audio abspielen",
   "learnNoVoice": "Dieses Gerät hat keine Stimme für {language}, also gibt es nichts abzuspielen. In den Geräteeinstellungen kannst du Stimmen hinzufügen.",
+  "learnVerbCellMissing": "Die Form, die zur Wiederholung anstand, ist im aktuellen Inhalt nicht mehr enthalten, deshalb gibt es keine faire Art, nach ihr zu fragen. Du kannst die Tabelle lesen, und Überspringen wird dir nicht angerechnet.",
   "learnDictationHint": "Hör zu und schreib dann, was du hörst.",
   "learnPlayAgain": "Noch einmal abspielen",
   "learnSlowPlayback": "Langsamer",

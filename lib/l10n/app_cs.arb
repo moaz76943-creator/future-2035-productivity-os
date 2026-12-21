@@ -1602,6 +1602,7 @@
   "learnConjugation": "Časování",
   "learnPlayAudio": "Přehrát zvuk",
   "learnNoVoice": "Toto zařízení nemá hlas pro jazyk „{language}“, takže není co přehrát. Hlasy můžete přidat v nastavení zařízení.",
+  "learnVerbCellMissing": "Tvar, který byl na řadě k opakování, už v aktuálním obsahu není, takže se na něj nedá spravedlivě zeptat. Můžete si přečíst tabulku a přeskočení se vám nebude počítat jako chyba.",
   "learnDictationHint": "Poslechněte si a pak napište, co slyšíte.",
   "learnPlayAgain": "Přehrát znovu",
   "learnSlowPlayback": "Pomaleji",

@@ -1602,6 +1602,7 @@
   "learnConjugation": "Konjugasi",
   "learnPlayAudio": "Putar audio",
   "learnNoVoice": "Perangkat ini tidak punya suara untuk bahasa {language}, jadi tidak ada yang bisa diputar. Anda bisa menambahkan suara di pengaturan perangkat.",
+  "learnVerbCellMissing": "Bentuk yang seharusnya diulang sudah tidak ada dalam konten saat ini, jadi tidak ada cara yang adil untuk menanyakannya. Anda bisa membaca tabelnya, dan melewatinya tidak akan dihitung sebagai kesalahan.",
   "learnDictationHint": "Dengarkan, lalu ketik apa yang Anda dengar.",
   "learnPlayAgain": "Putar lagi",
   "learnSlowPlayback": "Lebih lambat",

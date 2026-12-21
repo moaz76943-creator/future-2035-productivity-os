@@ -1602,6 +1602,7 @@
   "learnConjugation": "Igeragozás",
   "learnPlayAudio": "Hang lejátszása",
   "learnNoVoice": "Ezen az eszközön nincs hang a következő nyelvhez: {language}, így nincs mit lejátszani. Az eszköz beállításaiban adhatsz hozzá hangokat.",
+  "learnVerbCellMissing": "Az az alak, amely ismétlésre várt, már nincs benne a jelenlegi tartalomban, így nincs tisztességes módja annak, hogy rákérdezzünk. Elolvashatod a táblázatot, és a kihagyás nem számít hibának.",
   "learnDictationHint": "Hallgasd meg, aztán írd le, amit hallasz.",
   "learnPlayAgain": "Újra lejátszás",
   "learnSlowPlayback": "Lassabban",

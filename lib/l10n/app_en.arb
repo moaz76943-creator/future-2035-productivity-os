@@ -7684,6 +7684,10 @@
       }
     }
   },
+  "learnVerbCellMissing": "The form that was due for review isn't in the current content, so there's no fair way to ask about it. You can read the table, and skipping won't count against you.",
+  "@learnVerbCellMissing": {
+    "description": "A scheduled verb cell the current content no longer holds. The step explains it and records nothing, rather than asking about another cell and storing the answer as evidence about this one."
+  },
   "learnDictationHint": "Listen, then type what you hear.",
   "@learnDictationHint": {
     "description": "Dictation screen."

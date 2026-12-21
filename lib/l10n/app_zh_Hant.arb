@@ -1602,6 +1602,7 @@
   "learnConjugation": "動詞變化",
   "learnPlayAudio": "播放音訊",
   "learnNoVoice": "這台裝置沒有{language}的語音，所以沒有可播放的內容。你可以在裝置設定裡新增語音。",
+  "learnVerbCellMissing": "該複習的形式已經不在目前的內容裡了，所以沒辦法公平地問它。你可以看這張表，跳過也不會算在你頭上。",
   "learnDictationHint": "先聽，然後把聽到的寫下來。",
   "learnPlayAgain": "再播放一次",
   "learnSlowPlayback": "慢一點",

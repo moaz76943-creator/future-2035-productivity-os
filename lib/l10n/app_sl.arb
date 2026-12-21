@@ -1602,6 +1602,7 @@
   "learnConjugation": "Spregatev",
   "learnPlayAudio": "Predvajaj zvok",
   "learnNoVoice": "Ta naprava nima glasu za jezik »{language}«, zato ni ničesar za predvajanje. Glasove lahko dodate v nastavitvah naprave.",
+  "learnVerbCellMissing": "Oblike, ki je bila na vrsti za ponavljanje, v trenutni vsebini ni več, zato o njej ni mogoče pošteno vprašati. Tabelo lahko preberete in preskok se vam ne bo štel v škodo.",
   "learnDictationHint": "Poslušajte, nato pa napišite, kar slišite.",
   "learnPlayAgain": "Predvajaj znova",
   "learnSlowPlayback": "Počasneje",

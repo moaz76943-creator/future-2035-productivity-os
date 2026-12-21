@@ -1602,6 +1602,7 @@
   "learnConjugation": "Sprezanje",
   "learnPlayAudio": "Reproduciraj zvuk",
   "learnNoVoice": "Ovaj uređaj nema glas za jezik „{language}“, pa nema što reproducirati. Glasove možeš dodati u postavkama uređaja.",
+  "learnVerbCellMissing": "Oblika koji je trebalo ponoviti više nema u trenutačnom sadržaju, pa ne postoji pošten način da se o njemu pita. Možeš pročitati tablicu, a preskakanje ti se neće računati kao pogreška.",
   "learnDictationHint": "Poslušaj, a zatim napiši što čuješ.",
   "learnPlayAgain": "Reproduciraj ponovno",
   "learnSlowPlayback": "Sporije",

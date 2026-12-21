@@ -1602,6 +1602,7 @@
   "learnConjugation": "动词变位",
   "learnPlayAudio": "播放音频",
   "learnNoVoice": "这台设备没有{language}的语音，所以没有可播放的内容。你可以在设备设置里添加语音。",
+  "learnVerbCellMissing": "该复习的形式已经不在当前内容里了，所以没办法公平地问它。你可以看这张表，跳过也不会算在你头上。",
   "learnDictationHint": "先听，然后把听到的写下来。",
   "learnPlayAgain": "再播放一次",
   "learnSlowPlayback": "慢一点",

@@ -1602,6 +1602,7 @@
   "learnConjugation": "動詞の活用",
   "learnPlayAudio": "音声を再生",
   "learnNoVoice": "この端末には{language}の音声がないため、再生できるものがありません。端末の設定で音声を追加できます。",
+  "learnVerbCellMissing": "復習するはずだった形は現在のコンテンツにはもうないため、公平に尋ねる方法がありません。表を読むことはできますし、飛ばしても不利には数えられません。",
   "learnDictationHint": "聞いてから、聞こえたとおりに入力してください。",
   "learnPlayAgain": "もう一度再生",
   "learnSlowPlayback": "ゆっくり",
