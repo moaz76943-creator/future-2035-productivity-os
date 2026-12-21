@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../../app/localization/app_format.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
+import '../../../core/ids.dart';
 import '../../../core/text/apostrophe_fold.dart';
 import '../../../shared/widgets/async_value_view.dart';
 import '../../../shared/widgets/module_scaffold.dart';
@@ -324,6 +325,12 @@ class RecordActions extends ConsumerWidget {
 /// having been displayed does not. [srsRef] names the sentence or verb cell
 /// an exercise was built from, because repeating the exercise itself would
 /// mostly teach where its answer sat.
+///
+/// Both writes leave together, in one transaction under one attempt
+/// identity: a process that dies mid-save keeps both or neither, and a
+/// retry cannot move the schedule twice. A caller that may retry, or be
+/// tapped twice for one answer, passes its [attemptId]; a call without
+/// one is a new attempt by right and gets a fresh identity here.
 void recordProgress(
   WidgetRef ref,
   SectionArgs args,
@@ -334,12 +341,13 @@ void recordProgress(
   int total = 0,
   Map<String, Object?> data = const {},
   Rec? srsRef,
+  String? attemptId,
 }) {
   if (itemId.isEmpty) return;
+  final targetId = srsRef?.s('item_id') ?? itemId;
   unawaited(
-    ref
-        .read(learningRepositoryProvider)
-        .record(
+    ref.read(learningAttemptRepositoryProvider).recordAttempt(
+          attemptId: attemptId ?? newId(),
           contentCode: args.contentCode,
           section: section,
           itemId: itemId,
@@ -348,22 +356,22 @@ void recordProgress(
           total: total,
           data: data,
           contentVersion: ref.read(contentManifestProvider).value?.version ?? 0,
+          reviewRef: total <= 0 || targetId.isEmpty
+              ? null
+              : ContentRef(
+                  args.contentCode,
+                  srsRef?.s('section') ?? section.id,
+                  targetId,
+                  srsRef?.s('facet') ?? '',
+                ),
+          // One answer is an answer; several are a comprehension check,
+          // and the two are not judged the same way (B5 §5).
+          rating: switch (total) {
+            <= 0 => null,
+            1 => ContentSrs.ratingFromAnswer(correct: correct == 1),
+            _ => ContentSrs.ratingFromExposure(questionsTotal: total, questionsCorrect: correct),
+          },
         ),
-  );
-  if (total <= 0) return;
-  final target = ContentRef(
-    args.contentCode,
-    srsRef?.s('section') ?? section.id,
-    srsRef?.s('item_id') ?? itemId,
-    srsRef?.s('facet') ?? '',
-  );
-  final srs = ref.read(contentSrsRepositoryProvider);
-  // One answer is an answer; several are a comprehension check, and the two
-  // are not judged the same way (B5 §5).
-  unawaited(
-    total == 1
-        ? srs.recordAnswer(target, correct: correct == 1)
-        : srs.recordExposure(target, correct: correct, total: total),
   );
 }
 

@@ -4,6 +4,7 @@ import '../../../core/database/app_database.dart';
 import '../../../core/providers/core_providers.dart';
 import '../data/content_srs_repository.dart';
 import '../data/content_store.dart';
+import '../data/learning_attempt_repository.dart';
 import '../data/learning_repository.dart';
 import '../data/leech_treatment_repository.dart';
 import '../../../core/speech/tts_service.dart';
@@ -191,6 +192,17 @@ final presentRecordsProvider = FutureProvider.autoDispose
 
 final contentSrsRepositoryProvider = Provider<ContentSrsRepository>(
   (ref) => ContentSrsRepository(ref.watch(databaseProvider), ref.watch(clockProvider)),
+);
+
+/// Progress and schedule for one answer, in one transaction under one
+/// attempt identity. All three repositories share the connection
+/// above, which is what makes the single transaction possible at all.
+final learningAttemptRepositoryProvider = Provider<LearningAttemptRepository>(
+  (ref) => LearningAttemptRepository(
+    ref.watch(databaseProvider),
+    ref.watch(learningRepositoryProvider),
+    ref.watch(contentSrsRepositoryProvider),
+  ),
 );
 
 /// Treatment for items that keep not sticking. It schedules nothing itself:

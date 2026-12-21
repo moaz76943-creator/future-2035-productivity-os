@@ -85,60 +85,84 @@ class ContentSrsRepository {
     ContentRef ref,
     ReviewRating? rating, {
     int? elapsedMs,
+    String? attemptId,
   }) async {
     if (rating == null || ref.itemId.isEmpty) return null;
-    return _db.transaction(() async {
-      final before = await _state(ref) ?? ContentState(ref);
-      final now = _clock.now();
-      final after = ContentSrs.applyReview(before, rating, now, scheduler: scheduler);
-      await _db
-          .into(_db.contentReviewStates)
-          .insertOnConflictUpdate(
-            ContentReviewStatesCompanion.insert(
-              language: ref.lang,
-              section: ref.section,
-              itemId: ref.itemId,
-              facet: Value(ref.facet),
-              state: Value(cardStateToDb(after.card.state)),
-              stability: Value(after.card.stability),
-              difficulty: Value(after.card.difficulty),
-              intervalDays: Value(after.card.intervalDays),
-              repetitions: Value(after.card.repetitions),
-              lapses: Value(after.card.lapses),
-              learningStep: Value(after.card.learningStep),
-              dueAt: Value(after.card.dueAt?.toUtc()),
-              lastReviewAt: Value(after.card.lastReviewAt?.toUtc()),
-              // Reviewing something the learner had put aside does not
-              // quietly un-put it aside, and it acknowledges nothing either:
-              // writing the default here would un-return every treated item
-              // at its first ordinary review.
-              suspended: Value(before.suspended),
-              leechAcknowledgedLapses: Value(before.leechAcknowledgedLapses),
-            ),
-          );
-      await _db
-          .into(_db.contentReviewLogs)
-          .insert(
-            ContentReviewLogsCompanion.insert(
-              id: newId(),
-              language: ref.lang,
-              section: ref.section,
-              itemId: ref.itemId,
-              facet: Value(ref.facet),
-              reviewedAt: now.toUtc(),
-              rating: rating.value,
-              stateBefore: cardStateToDb(before.card.state),
-              intervalBefore: before.card.intervalDays,
-              intervalAfter: after.card.intervalDays,
-              stabilityBefore: Value(before.card.stability),
-              stabilityAfter: Value(after.card.stability),
-              difficultyBefore: Value(before.card.difficulty),
-              difficultyAfter: Value(after.card.difficulty),
-              elapsedMs: Value(elapsedMs),
-            ),
-          );
-      return after;
-    });
+    return _db.transaction(
+      () => recordReviewWithinTransaction(
+        ref,
+        rating,
+        elapsedMs: elapsedMs,
+        attemptId: attemptId,
+      ),
+    );
+  }
+
+  /// [recordReview] without its own transaction, for a caller that
+  /// already holds one and writes progress in the same breath
+  /// (learning_attempt_repository.dart). [attemptId], when the caller
+  /// has one, becomes the log row's own id: the primary key the table
+  /// already carries is the attempt's identity, so a retry that finds
+  /// its id there knows the first try committed, and no second table
+  /// has to remember attempts the log already names. Callers with no
+  /// identity to keep — a leech acknowledged once, say — still get a
+  /// fresh id here, exactly as before.
+  Future<ContentState> recordReviewWithinTransaction(
+    ContentRef ref,
+    ReviewRating rating, {
+    int? elapsedMs,
+    String? attemptId,
+  }) async {
+    final before = await _state(ref) ?? ContentState(ref);
+    final now = _clock.now();
+    final after = ContentSrs.applyReview(before, rating, now, scheduler: scheduler);
+    await _db
+        .into(_db.contentReviewStates)
+        .insertOnConflictUpdate(
+          ContentReviewStatesCompanion.insert(
+            language: ref.lang,
+            section: ref.section,
+            itemId: ref.itemId,
+            facet: Value(ref.facet),
+            state: Value(cardStateToDb(after.card.state)),
+            stability: Value(after.card.stability),
+            difficulty: Value(after.card.difficulty),
+            intervalDays: Value(after.card.intervalDays),
+            repetitions: Value(after.card.repetitions),
+            lapses: Value(after.card.lapses),
+            learningStep: Value(after.card.learningStep),
+            dueAt: Value(after.card.dueAt?.toUtc()),
+            lastReviewAt: Value(after.card.lastReviewAt?.toUtc()),
+            // Reviewing something the learner had put aside does not
+            // quietly un-put it aside, and it acknowledges nothing either:
+            // writing the default here would un-return every treated item
+            // at its first ordinary review.
+            suspended: Value(before.suspended),
+            leechAcknowledgedLapses: Value(before.leechAcknowledgedLapses),
+          ),
+        );
+    await _db
+        .into(_db.contentReviewLogs)
+        .insert(
+          ContentReviewLogsCompanion.insert(
+            id: attemptId ?? newId(),
+            language: ref.lang,
+            section: ref.section,
+            itemId: ref.itemId,
+            facet: Value(ref.facet),
+            reviewedAt: now.toUtc(),
+            rating: rating.value,
+            stateBefore: cardStateToDb(before.card.state),
+            intervalBefore: before.card.intervalDays,
+            intervalAfter: after.card.intervalDays,
+            stabilityBefore: Value(before.card.stability),
+            stabilityAfter: Value(after.card.stability),
+            difficultyBefore: Value(before.card.difficulty),
+            difficultyAfter: Value(after.card.difficulty),
+            elapsedMs: Value(elapsedMs),
+          ),
+        );
+    return after;
   }
 
   /// One auto-graded answer: an exercise, a dictation.

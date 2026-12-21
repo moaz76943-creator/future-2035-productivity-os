@@ -189,7 +189,35 @@ class LearningRepository {
       // Transactional for the same reason as the card: two concurrent
       // records used to race, and the loser could overwrite the better
       // score the winner had just kept.
-      _db.transaction(() async {
+      _db.transaction(
+        () => recordWithinTransaction(
+          contentCode: contentCode,
+          section: section,
+          itemId: itemId,
+          state: state,
+          correct: correct,
+          total: total,
+          data: data,
+          contentVersion: contentVersion,
+        ),
+      );
+
+  /// [record] without its own transaction, for a caller that already
+  /// holds one. A graded attempt writes progress and schedule together
+  /// (learning_attempt_repository.dart), and whether Drift tolerates a
+  /// transaction inside a transaction is not something a learner's
+  /// answer should be the experiment for, so the inner write stands
+  /// apart and each door wraps it exactly once.
+  Future<void> recordWithinTransaction({
+    required String contentCode,
+    required ContentSection section,
+    required String itemId,
+    required String state,
+    int correct = 0,
+    int total = 0,
+    Map<String, Object?> data = const {},
+    int contentVersion = 0,
+  }) async {
     final old =
         await (_db.select(_db.learningProgress)
               ..where(
@@ -215,5 +243,5 @@ class LearningRepository {
             updatedAt: _clock.nowUtc(),
           ),
         );
-      });
+  }
 }

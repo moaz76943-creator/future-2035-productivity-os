@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../core/ids.dart';
 import '../application/learn_providers.dart';
 import '../domain/content_manifest.dart';
 import '../domain/content_srs.dart';
@@ -37,13 +38,18 @@ void recordExerciseOutcome(
   String itemId,
   ExerciseOutcome outcome, {
   Rec? srsRef,
+  String? attemptId,
 }) {
   if (itemId.isEmpty) return;
   final (correct, total) = outcome.score;
+  final targetId = srsRef?.s('item_id') ?? itemId;
+  // One transaction, as every graded answer now gets: this door keeps
+  // its own verdict, and a null rating still means progress alone, but
+  // it no longer keeps a second copy of the two-writes problem the
+  // ordinary door had. A caller that may retry passes [attemptId].
   unawaited(
-    ref
-        .read(learningRepositoryProvider)
-        .record(
+    ref.read(learningAttemptRepositoryProvider).recordAttempt(
+          attemptId: attemptId ?? newId(),
           contentCode: args.contentCode,
           section: section,
           itemId: itemId,
@@ -51,21 +57,17 @@ void recordExerciseOutcome(
           correct: correct,
           total: total,
           contentVersion: ref.read(contentManifestProvider).value?.version ?? 0,
-        ),
-  );
-  // The sentence or verb cell behind the exercise is what comes back, when
-  // anything comes back at all.
-  unawaited(
-    ref
-        .read(contentSrsRepositoryProvider)
-        .recordReview(
-          ContentRef(
-            args.contentCode,
-            srsRef?.s('section') ?? section.id,
-            srsRef?.s('item_id') ?? itemId,
-            srsRef?.s('facet') ?? '',
-          ),
-          ContentSrs.ratingFromExercise(outcome),
+          // The sentence or verb cell behind the exercise is what comes
+          // back, when anything comes back at all.
+          reviewRef: targetId.isEmpty
+              ? null
+              : ContentRef(
+                  args.contentCode,
+                  srsRef?.s('section') ?? section.id,
+                  targetId,
+                  srsRef?.s('facet') ?? '',
+                ),
+          rating: ContentSrs.ratingFromExercise(outcome),
         ),
   );
 }
