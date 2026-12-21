@@ -8,10 +8,13 @@ import 'package:flutter/foundation.dart' show compute;
 import 'package:http/http.dart' as http;
 import 'package:path_provider/path_provider.dart';
 
+import '../../../core/platform/phone_care.dart';
 import '../../../core/text/pronunciation_guard.dart';
 import '../domain/content_manifest.dart';
 
-enum ContentFailure { network, checksum, needsNewerApp, missing }
+part 'content_store_io.dart';
+
+enum ContentFailure { network, checksum, needsNewerApp, missing, storage }
 
 class ContentException implements Exception {
   const ContentException(this.failure, [this.detail = '']);
@@ -39,9 +42,17 @@ class ContentException implements Exception {
 ///   read 90KB of German conversations, and nothing unpacks 22MB of verbs
 ///   to show one table.
 class ContentStore {
-  ContentStore({http.Client? client, Future<Directory> Function()? storage, this.base = _base})
-    : _client = client ?? http.Client(),
-      _storage = storage ?? getApplicationSupportDirectory;
+  ContentStore({
+    http.Client? client,
+    Future<Directory> Function()? storage,
+    Future<int> Function()? freeBytes,
+    this.base = _base,
+  }) : _client = client ?? http.Client(),
+       _storage = storage ?? getApplicationSupportDirectory,
+       // The phone's own StatFs answer, through the care channel that
+       // already reports it. -1 means the phone would not say, and an
+       // unknown is never treated as a full disk.
+       _freeBytes = freeBytes ?? (() async => (await ChannelPhoneCare().info()).freeBytes);
 
   static const _base =
       'https://raw.githubusercontent.com/moaz76943-creator/'
@@ -62,8 +73,13 @@ class ContentStore {
 
   final http.Client _client;
   final Future<Directory> Function() _storage;
+  final Future<int> Function() _freeBytes;
+
+  /// Hashes already measured this session, by path, size and mtime. A
+  /// file that changes under us gets a new mtime and is measured again.
+  final _hashes = <String, ({int size, int mtime, String sha})>{};
   final String base;
-  final _pending = <String, Future<void>>{};
+  final _pending = <String, Future<File>>{};
   final _pendingProgress = <String, List<void Function(int)>>{};
   ContentManifest? _manifest;
   Future<ContentManifest>? _manifestPending;
@@ -137,17 +153,59 @@ class ContentStore {
     }
   }
 
-  /// Which of a section's files are on the phone, at the manifest's size.
-  /// Size alone is the check here because the checksum was verified when
-  /// the file arrived; re-hashing every section to draw a list would be
-  /// work nobody asked for.
+  /// Which of a section's files are on the phone as the manifest
+  /// describes them: same size and same sha256.
+  ///
+  /// Size alone used to be the check, on the reasoning that the checksum
+  /// was verified when the file arrived. That was true of the file and
+  /// false of the manifest: a content release that fixes a sentence
+  /// without changing the gzip's length looked already downloaded
+  /// forever, and so did a file damaged on disk at its old size. Section
+  /// files are tens to hundreds of kilobytes, so measuring the ones whose
+  /// size already matches is cheap, and the session cache keeps a list
+  /// from paying for it twice.
   Future<Set<String>> downloaded(String code, SectionEntry entry) async {
     final have = <String>{};
     for (final e in entry.files.entries) {
-      final f = await _file(code, e.key);
-      if (await f.exists() && await f.length() == e.value.bytes) have.add(e.key);
+      if (await _matches(await _file(code, e.key), e.value)) have.add(e.key);
     }
     return have;
+  }
+
+  Future<bool> _matches(File f, ContentFile expected) async {
+    try {
+      final stat = await f.stat();
+      if (stat.type == FileSystemEntityType.notFound || stat.size != expected.bytes) {
+        return false;
+      }
+      final mtime = stat.modified.microsecondsSinceEpoch;
+      final cached = _hashes[f.path];
+      if (cached != null && cached.size == stat.size && cached.mtime == mtime) {
+        return cached.sha == expected.sha256;
+      }
+      final sha = await _sha256(await f.readAsBytes());
+      _hashes[f.path] = (size: stat.size, mtime: mtime, sha: sha);
+      return sha == expected.sha256;
+    } on FileSystemException {
+      return false;
+    }
+  }
+
+  static Future<String> _sha256(List<int> bytes) async => (await Sha256().hash(
+    bytes,
+  )).bytes.map((b) => b.toRadixString(16).padLeft(2, '0')).join();
+
+  /// Refuses a download the phone plainly cannot hold, before a byte of
+  /// the learner's data is spent on it. [bytes] is the difference alone —
+  /// the files actually missing or changed — staged beside the copies
+  /// they will replace, which is why the whole difference has to fit at
+  /// once. A phone that will not report its free space is not a full
+  /// phone: the write itself stays the last guard, and it fails safe.
+  Future<void> _requireSpace(int bytes) async {
+    final free = await _freeBytes().catchError((Object _) => -1);
+    if (free >= 0 && free < bytes) {
+      throw ContentException(ContentFailure.storage, 'need $bytes, free $free');
+    }
   }
 
   /// Files that are on the phone at some size. A file here but not in
@@ -196,16 +254,49 @@ class ContentStore {
     };
     if (missing.isEmpty) return;
     final total = missing.values.fold(0, (a, f) => a + f.bytes);
+    await _requireSpace(total);
+    // The whole difference is staged and verified before any of it
+    // lands. Verbs are an index plus four tiers, and the old loop
+    // renamed each file as it arrived: a connection that died on tier 3
+    // left a new index describing old tiers, a section no manifest ever
+    // described, while the screen reported a clean failure. Now a
+    // failure anywhere removes the staged files and the phone keeps
+    // exactly the version it had, which is the promise the checksum
+    // message already made in words.
+    final staged = <(File, File)>[];
     var done = 0;
-    for (final e in missing.entries) {
-      await _downloadFile(
-        '$base/$code/${e.key}.jsonl.gz',
-        await _file(code, e.key),
-        e.value,
-        onBytes: (n) => onProgress?.call(total == 0 ? 1 : (done + n) / total),
-      );
-      done += e.value.bytes;
-      onProgress?.call(total == 0 ? 1 : done / total);
+    try {
+      for (final e in missing.entries) {
+        final dest = await _file(code, e.key);
+        final tmp = await _stageFile(
+          '$base/$code/${e.key}.jsonl.gz',
+          dest,
+          e.value,
+          onBytes: (n) => onProgress?.call(total == 0 ? 1 : (done + n) / total),
+        );
+        staged.add((tmp, dest));
+        done += e.value.bytes;
+        onProgress?.call(total == 0 ? 1 : done / total);
+      }
+      for (final (tmp, dest) in staged) {
+        await _commit(tmp, dest);
+      }
+    } on Object {
+      for (final (tmp, _) in staged) {
+        await tmp.delete().catchError((Object _) => tmp);
+      }
+      rethrow;
+    }
+  }
+
+  /// One rename in one directory, which is as close to atomic as a file
+  /// gets. A staged file another caller already committed is not an
+  /// error: two screens asking for the same file share one download.
+  Future<void> _commit(File tmp, File dest) async {
+    try {
+      if (await tmp.exists()) await tmp.rename(dest.path);
+    } on FileSystemException catch (e) {
+      throw ContentException(ContentFailure.storage, '$e');
     }
   }
 
@@ -224,103 +315,21 @@ class ContentStore {
       _downloadShared(family.fileName, family.file);
 
   /// Whether a shared file is on the phone at the manifest's size.
-  Future<bool> hasShared(String name, ContentFile expected) async {
-    final f = await _file('shared', name);
-    return await f.exists() && await f.length() == expected.bytes;
-  }
+  Future<bool> hasShared(String name, ContentFile expected) async =>
+      _matches(await _file('shared', name), expected);
 
   Future<void> _downloadShared(String name, ContentFile expected) async {
     final file = await _file('shared', name);
-    if (await file.exists() && await file.length() == expected.bytes) return;
+    if (await _matches(file, expected)) return;
     try {
-      await _downloadFile('$base/shared/$name.jsonl.gz', file, expected);
+      await _requireSpace(expected.bytes);
+      await _commit(await _stageFile('$base/shared/$name.jsonl.gz', file, expected), file);
     } on ContentException {
       // An older copy still serves what is on the phone. Failing here
       // because the manifest moved on and the network is gone would empty
       // words, the daily path or a comparison that was already downloaded.
       if (!await file.exists()) rethrow;
     }
-  }
-
-  Future<void> _downloadFile(
-    String url,
-    File dest,
-    ContentFile expected, {
-    void Function(int bytes)? onBytes,
-  }) {
-    // One download at a time per file, however many screens ask. Later
-    // callers still get progress: deduplication used to drop their callback
-    // and leave their indicator frozen at zero.
-    if (onBytes != null) (_pendingProgress[dest.path] ??= []).add(onBytes);
-    return _pending[dest.path] ??= () async {
-      try {
-        final bytes = await _fetch(
-          url,
-          limit: _maxBytes,
-          onBytes: (n) {
-            for (final f in [...?_pendingProgress[dest.path]]) {
-              f(n);
-            }
-          },
-        );
-        // The checksum decides, and it decides before anything is written.
-        // A file that did not arrive intact changes nothing on the phone.
-        final digest = await Sha256().hash(bytes);
-        final hex = digest.bytes.map((b) => b.toRadixString(16).padLeft(2, '0')).join();
-        if (hex != expected.sha256 || bytes.length != expected.bytes) {
-          throw ContentException(ContentFailure.checksum, url);
-        }
-        await _writeAtomically(dest, bytes);
-      } finally {
-        _pending.remove(dest.path);
-        _pendingProgress.remove(dest.path);
-      }
-    }();
-  }
-
-  Future<List<int>> _fetch(
-    String url, {
-    required int limit,
-    void Function(int bytes)? onBytes,
-  }) async {
-    final request = http.Request('GET', Uri.parse(url))..followRedirects = false;
-    final http.StreamedResponse response;
-    try {
-      response = await _client.send(request).timeout(_timeout);
-    } on Object catch (e) {
-      throw ContentException(ContentFailure.network, '$e');
-    }
-    if (response.statusCode != 200 || (response.contentLength ?? 0) > limit) {
-      await response.stream.listen(null).cancel();
-      throw ContentException(
-        response.statusCode == 404 ? ContentFailure.missing : ContentFailure.network,
-        'HTTP ${response.statusCode} $url',
-      );
-    }
-    final bytes = BytesBuilder(copy: false);
-    try {
-      await for (final chunk in response.stream.timeout(_timeout)) {
-        if (bytes.length + chunk.length > limit) {
-          throw ContentException(ContentFailure.checksum, 'too large: $url');
-        }
-        bytes.add(chunk);
-        onBytes?.call(bytes.length);
-      }
-    } on ContentException {
-      rethrow;
-    } on Object catch (e) {
-      // A connection that dies mid-stream is a network failure like any
-      // other; unwrapped, it reached screens as a raw SocketException.
-      throw ContentException(ContentFailure.network, '$e');
-    }
-    return bytes.takeBytes();
-  }
-
-  Future<void> _writeAtomically(File f, List<int> bytes) async {
-    await f.parent.create(recursive: true);
-    final tmp = File('${f.path}.${identityHashCode(this)}.${_tmpCounter++}.tmp');
-    await tmp.writeAsBytes(bytes, flush: true);
-    await tmp.rename(f.path);
   }
 
   /// Records of a downloaded file, unpacked and parsed off the UI thread.
@@ -351,6 +360,20 @@ class ContentStore {
     }
   }
 
+  /// The content files one code actually holds, by name, with no
+  /// manifest consulted. This is what lets a phone that has lost its
+  /// manifest still list the sections it can read.
+  Future<Set<String>> filesOnDisk(String code) async {
+    _validate(code);
+    final dir = Directory('${(await _root()).path}/$code');
+    if (!await dir.exists()) return const {};
+    return {
+      await for (final e in dir.list())
+        if (e is File && e.path.endsWith('.jsonl.gz'))
+          e.uri.pathSegments.last.replaceAll('.jsonl.gz', ''),
+    };
+  }
+
   /// Bytes on the phone per content code, for the storage screen.
   Future<Map<String, int>> storageByLanguage() async {
     final root = await _root();
@@ -366,28 +389,4 @@ class ContentStore {
     }
     return out;
   }
-}
-
-/// Top level so `compute` can run it in an isolate.
-Future<List<Map<String, dynamic>>> _unpackJsonl(Uint8List bytes) async {
-  // Capped while it expands, not after: gzip.decode of a hostile or broken
-  // file allocates the whole expansion before any check can run.
-  final builder = BytesBuilder(copy: false);
-  await for (final chunk in gzip.decoder.bind(Stream.value(bytes))) {
-    if (builder.length + chunk.length > ContentStore._maxRawBytes) {
-      throw const FormatException('Section expands beyond the ceiling');
-    }
-    builder.add(chunk);
-  }
-  final raw = builder.takeBytes();
-  final out = <Map<String, dynamic>>[];
-  for (final line in const LineSplitter().convert(utf8.decode(raw))) {
-    if (line.trim().isEmpty) continue;
-    final j = jsonDecode(line);
-    // The gz stays exactly as the manifest checksummed it, so the strip
-    // happens here: no record reaches a screen, a card or progress with a
-    // written-pronunciation field, even if a builder ever ships one.
-    if (j is Map<String, dynamic>) out.add(recordWithoutPronunciation(j));
-  }
-  return out;
 }

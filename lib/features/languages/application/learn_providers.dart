@@ -75,11 +75,28 @@ final presentBytesProvider = FutureProvider.autoDispose
       return store.presentBytes(a.code, await store.present(a.code, entry));
     });
 
+/// Content files one code holds on disk, manifest or no manifest.
+final localContentFilesProvider = FutureProvider.autoDispose.family<Set<String>, String>((
+  ref,
+  code,
+) {
+  ref.watch(contentDiskProvider);
+  return ref.watch(contentStoreProvider).filesOnDisk(code);
+});
+
 /// The shared concepts by id, downloaded once and kept for the session.
+///
+/// A copy already on the phone is read as it stands. The manifest used
+/// to come first even then, so a phone with words, meanings and concepts
+/// all downloaded still could not open a word list on a day the manifest
+/// would not load — the download check had quietly become a network
+/// requirement for reading.
 final conceptsProvider = FutureProvider<Map<String, Concept>>((ref) async {
   final store = ref.watch(contentStoreProvider);
-  final m = await ref.watch(contentManifestProvider.future);
-  await store.downloadConcepts(m);
+  if (!await store.hasFile('shared', 'concepts')) {
+    final m = await ref.watch(contentManifestProvider.future);
+    await store.downloadConcepts(m);
+  }
   final rows = await store.read('shared', 'concepts');
   return {for (final c in rows.map(Concept.parse).nonNulls) c.id: c};
 });

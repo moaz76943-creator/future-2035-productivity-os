@@ -15,10 +15,10 @@ import '../application/learn_providers.dart';
 import '../data/content_store.dart';
 import '../domain/content_manifest.dart';
 import '../domain/language_codes.dart';
-import '../domain/leech_treatment.dart';
+import 'language_built_on_phone.dart';
+import 'language_offline.dart';
 import 'learn_widgets.dart';
 import 'section_order.dart';
-import 'storage_screen.dart';
 
 /// One language and everything it offers, section by section.
 ///
@@ -46,11 +46,18 @@ class LanguageScreen extends ConsumerWidget {
           loading: () =>
               SliverToBoxAdapter(child: LoadingState(label: context.l10n.stateLoading)),
           error: (e, _) => SliverToBoxAdapter(
-            child: ErrorState(
-              title: context.l10n.errorGenericTitle,
-              message: _failureText(context, e),
-              retryLabel: context.l10n.actionRetry,
-              onRetry: () => ref.invalidate(contentManifestProvider),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                ErrorState(
+                  title: context.l10n.errorGenericTitle,
+                  message: _failureText(context, e),
+                  retryLabel: context.l10n.actionRetry,
+                  onRetry: () => ref.invalidate(contentManifestProvider),
+                ),
+                // Not the whole answer: what is on the phone stays readable.
+                LanguageOffline(contentCode: contentCode, backTag: backTag),
+              ],
             ),
           ),
           data: (m) {
@@ -58,9 +65,11 @@ class LanguageScreen extends ConsumerWidget {
             final done = ref.watch(doneCountsProvider(contentCode)).value ?? const {};
             final tag = language?.tag ?? contentCode;
             // Listening is hidden, not disabled, where the phone has no
-            // voice for this language: four of the 81 have none at all, and
-            // a permanently grey row teaches nothing.
-            final voice = ref.watch(voiceAvailableProvider(tag)).value ?? true;
+            // voice: four of the 81 have none, and a grey row teaches
+            // nothing. A query in flight is not a voice either — `?? true`
+            // showed the row everywhere, then took it away under the
+            // learner's finger. It appears when a voice is proven.
+            final voice = ref.watch(voiceAvailableProvider(tag)).value ?? false;
             // Words, sentences, verbs, stories, then the rest in their old
             // order: the entrance names those four, so they are the first
             // four rows here (section_order.dart says why nothing drops).
@@ -82,7 +91,7 @@ class LanguageScreen extends ConsumerWidget {
                   ),
                 ),
                 SliverToBoxAdapter(
-                  child: _BuiltOnPhone(contentCode: contentCode, backTag: backTag),
+                  child: BuiltOnPhoneSections(contentCode: contentCode, backTag: backTag),
                 ),
               ],
             );
@@ -99,6 +108,7 @@ String _failureText(BuildContext context, Object e) {
     return switch (e.failure) {
       ContentFailure.checksum => l10n.packChecksumFailed,
       ContentFailure.needsNewerApp => l10n.packNeedsNewerApp,
+      ContentFailure.storage => l10n.storageLow,
       ContentFailure.network || ContentFailure.missing => l10n.wordPacksFailed,
     };
   }
@@ -331,64 +341,4 @@ class _SectionTileState extends ConsumerState<_SectionTile> {
       child: child,
     ),
   );
-}
-
-/// The three that are not packs, plus storage.
-///
-/// The daily path composes downloaded sections, the challenge is a dated
-/// exercise session, and dialect comparison pairs two packs by concept, so
-/// none of them has a size to download or a row in the manifest.
-class _BuiltOnPhone extends StatelessWidget {
-  const _BuiltOnPhone({required this.contentCode, required this.backTag});
-
-  final String contentCode;
-  final String backTag;
-
-  @override
-  Widget build(BuildContext context) {
-    final l10n = context.l10n;
-    final rows = [
-      ('daily_path', l10n.learnDailyPath, Icons.today_rounded),
-      ('daily_challenge', l10n.learnDailyChallenge, Icons.bolt_rounded),
-      // A fixed door, so the list is findable on a day when nothing happens
-      // to be held back. The card on the path is the timely one.
-      if (leechSurfaceOn())
-        ('leech_treatment', l10n.learnLeechTitle, Icons.healing_rounded),
-      ('dialect_compare', l10n.secDialectCompare, Icons.compare_arrows_rounded),
-    ];
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        const SizedBox(height: Space.md),
-        for (final (id, name, icon) in rows)
-          Padding(
-            padding: const EdgeInsets.only(bottom: Space.xs),
-            child: Material(
-              color: context.lux.surface,
-              shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(Radii.md),
-                side: BorderSide(color: context.lux.hairline),
-              ),
-              clipBehavior: Clip.antiAlias,
-              child: ListTile(
-                key: Key('learnSection_$id'),
-                leading: Icon(icon),
-                title: Text(name),
-                trailing: const Icon(Icons.chevron_right_rounded),
-                onTap: () =>
-                    context.push(Routes.learnSection(contentCode, id, back: backTag)),
-              ),
-            ),
-          ),
-        TextButton.icon(
-          key: const Key('learnStorage'),
-          onPressed: () => Navigator.of(
-            context,
-          ).push(MaterialPageRoute<void>(builder: (_) => const StorageScreen())),
-          icon: const Icon(Icons.storage_rounded),
-          label: Text(l10n.packStorageTitle),
-        ),
-      ],
-    );
-  }
 }

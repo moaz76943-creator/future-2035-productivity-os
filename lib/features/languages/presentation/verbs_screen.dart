@@ -64,14 +64,16 @@ class VerbsScreen extends ConsumerWidget {
 final verbTableProvider = FutureProvider.autoDispose
     .family<Rec?, ({String code, String verbId, String tierFile})>((ref, a) async {
       final store = ref.watch(contentStoreProvider);
-      final manifest = await ref.watch(contentManifestProvider.future);
-      final entry = manifest.of(a.code)[ContentSection.verbs];
-      if (entry == null) return null;
       // One tier, not ten megabytes: download(only:) already narrows it.
       // A tier already on the phone at an older size still reads; demanding
       // the new one first broke every downloaded table offline after a
-      // content release.
+      // content release. The manifest belongs inside that same condition:
+      // asking for it first meant a downloaded table still needed the
+      // network to open, which is the failure the comment claimed to fix.
       if (!await store.hasFile(a.code, a.tierFile)) {
+        final manifest = await ref.watch(contentManifestProvider.future);
+        final entry = manifest.of(a.code)[ContentSection.verbs];
+        if (entry == null) return null;
         await store.download(a.code, entry, only: {a.tierFile});
       }
       final rows = await store.read(a.code, a.tierFile);
