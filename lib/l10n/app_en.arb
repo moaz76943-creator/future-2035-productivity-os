@@ -7923,5 +7923,122 @@
   "learnRelatedGrammar": "Related grammar",
   "@learnRelatedGrammar": {
     "description": "Heading at the end of a grammar card, above the near-neighbour cards the data links it to."
+  },
+  "todayTitle": "Today",
+  "@todayTitle": {
+    "description": "Return system: title of the Today card"
+  },
+  "todayReviewsDue": "{count, plural, =1{Review 1 card} other{Review {count} cards}}",
+  "@todayReviewsDue": {
+    "description": "Return system: cards due for review today",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "todayReviewsDeferred": "{count, plural, =1{1 more will wait for your next session.} other{{count} more will wait for your next sessions.}}",
+  "@todayReviewsDeferred": {
+    "description": "Return system: due cards beyond today's dose, kept for later sessions",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "todayLesson": "Today's lesson · {count} new · about {minutes} min",
+  "@todayLesson": {
+    "description": "Return system: today's lesson with new items and estimated minutes",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "todayDrillOptional": "Extra practice, if you like: {section}",
+  "@todayDrillOptional": {
+    "description": "Return system: optional extra practice section",
+    "placeholders": {
+      "section": {
+        "type": "String"
+      }
+    }
+  },
+  "todayGoalProgress": "{minutes} of {target} minutes today",
+  "@todayGoalProgress": {
+    "description": "Return system: minutes studied today against the daily target",
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "todayGoalDone": "Today's goal is done. Anything more is a bonus, not a duty.",
+  "@todayGoalDone": {
+    "description": "Return system: daily goal met, more is a bonus not a duty"
+  },
+  "todayStreakDays": "{count, plural, =1{1 study day} other{{count} study days in a row}}",
+  "@todayStreakDays": {
+    "description": "Return system: consecutive study days, stated plainly",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "todayRest": "Today is a rest day. Your progress stays exactly as it is.",
+  "@todayRest": {
+    "description": "Return system: today is a declared rest day"
+  },
+  "todayMarkRest": "Make today a rest day",
+  "@todayMarkRest": {
+    "description": "Return system: declare today a rest day"
+  },
+  "todayComeback": "Welcome back. A smaller dose today, so the pile doesn't decide for you.",
+  "@todayComeback": {
+    "description": "Return system: gentler dose after an absence"
+  },
+  "reminderReviewsTitle": "Your cards are ready",
+  "@reminderReviewsTitle": {
+    "description": "Return system: review reminder notification title"
+  },
+  "reminderReviewsBody": "{count, plural, =1{1 card is due for review.} other{{count} cards are due for review.}}",
+  "@reminderReviewsBody": {
+    "description": "Return system: review reminder notification body",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderLessonTitle": "Today's lesson is ready",
+  "@reminderLessonTitle": {
+    "description": "Return system: lesson reminder notification title"
+  },
+  "reminderLessonBody": "A short lesson whenever it suits you today.",
+  "@reminderLessonBody": {
+    "description": "Return system: lesson reminder notification body"
+  },
+  "settingsReminder": "Daily reminder",
+  "@settingsReminder": {
+    "description": "Return system: daily reminder setting"
+  },
+  "settingsReminderNote": "One reminder a day at the time you choose, and none on days you've already studied or set aside for rest.",
+  "@settingsReminderNote": {
+    "description": "Return system: explains one reminder a day, none after studying or on rest days"
+  },
+  "settingsRestWeekday": "Weekly rest day",
+  "@settingsRestWeekday": {
+    "description": "Return system: weekly rest day setting"
+  },
+  "settingsGoalOff": "No daily goal",
+  "@settingsGoalOff": {
+    "description": "Return system: daily goal switched off"
   }
 }
