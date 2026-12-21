@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:future_os/features/languages/domain/code_labels.dart';
 import 'package:future_os/features/languages/domain/lesson_check.dart';
+import 'package:future_os/features/languages/domain/verb_check.dart';
 import 'package:future_os/features/languages/domain/record_access.dart';
 
 /// The checks a lesson can build, and the ones it must refuse to.
@@ -9,6 +10,15 @@ import 'package:future_os/features/languages/domain/record_access.dart';
 /// blanked contraction or a question about a pair the language collapses
 /// into one word all schedule the learner on evidence that was never real,
 /// which is worse than an item that only records progress.
+
+/// The question, where the table had one. Local to the test on purpose:
+/// production code has to name all three states, and a shared
+/// "question or null" would let a screen forget the missing one again.
+VerbQuestion? _q(VerbCheck check) => switch (check) {
+  VerbCheckReady(:final question) => question,
+  _ => null,
+};
+
 void main() {
   LessonPair? pair(String section, Rec r, {String? meaning, String backCode = 'ar'}) =>
       lessonPair(
@@ -210,7 +220,7 @@ void main() {
     };
 
     test('a review asks about the cell the exercise scheduled', () {
-      final c = verbCheck(table, 'present|2sg', backCode: 'ar');
+      final c = _q(verbCheck(table, 'present|2sg', backCode: 'ar'));
       expect(c?.facet, 'present|2sg');
       expect(c?.answer, 'akzeptierst');
       expect(c?.prompt, contains('du'));
@@ -218,8 +228,11 @@ void main() {
     });
 
     test('a new verb starts where its table starts', () {
-      expect(verbCheck(table, '', backCode: 'en')?.facet, 'present|1sg');
-      expect(verbCheck(table, 'gone|9sg', backCode: 'en')?.facet, 'present|1sg');
+      expect(_q(verbCheck(table, '', backCode: 'en'))?.facet, 'present|1sg');
+      // A facet that was due and is gone is not a new verb. This line
+      // used to expect the first cell, which was the bug written down
+      // as a specification; verb_check_test.dart carries the cases.
+      expect(verbCheck(table, 'gone|9sg', backCode: 'en'), isA<VerbCheckMissing>());
     });
 
     test('a verb with one form for the whole table cannot be asked about', () {
@@ -234,7 +247,7 @@ void main() {
           {'column': 'present', 'person': '2sg', 'pronoun': '你', 'form': '接受'},
         ],
       };
-      expect(verbCheck(flat, '', backCode: 'ar'), isNull);
+      expect(verbCheck(flat, '', backCode: 'ar'), isA<VerbCheckNone>());
     });
   });
 

@@ -22,7 +22,6 @@ import '../../../core/text/apostrophe_fold.dart';
 import 'blank_token.dart';
 import 'code_labels.dart';
 import 'record_access.dart';
-import 'verb_cell_display.dart';
 
 export 'blank_token.dart' show blankToken;
 
@@ -272,102 +271,4 @@ LessonChoice? lessonChoice(LessonPair pair, List<LessonPair> pool, {int options 
       return byHash != 0 ? byHash : a.compareTo(b);
     });
   return LessonChoice(pair, shown);
-}
-
-/// The cell a verb check asks about, and the forms it offers.
-///
-/// [facet] is what an exercise scheduled (`present|1sg`), so a review asks
-/// about the cell the learner actually got wrong rather than opening the
-/// whole table and calling that a review. A new verb gets its first cell,
-/// which is where its own table starts. Wrong options are the verb's other
-/// real forms, so a syncretic form that is also correct here is refused by
-/// the same distinctness rule the other sections use.
-({String facet, String prompt, String answer, List<String> options})? verbCheck(
-  Rec table,
-  String facet, {
-  required String backCode,
-  String? lang,
-}) {
-  final all = [
-    for (final c in table.maps('cells'))
-      if (c.s('form') != null && c.s('column') != null && c.s('person') != null) c,
-  ];
-  if (all.isEmpty) return null;
-  // Only a cell whose phrase proves its pronoun belongs to its form can
-  // carry a pronoun in the prompt (verb_cell_display.dart). A Tamil
-  // inanimate form under "I", a Latvian dative owner or a Korean
-  // addressee with no pronoun at all would make the prompt itself the
-  // mistake, and their forms stay out of that question's options too.
-  final askable = [
-    for (final c in all)
-      if (verbCellDisplay(c, lang: lang).askable) c,
-  ];
-  Rec? scheduled;
-  for (final c in all) {
-    if ('${c.s('column')}|${c.s('person')}' == facet) scheduled = c;
-  }
-  final cell = scheduled ?? askable.firstOrNull ?? all.first;
-  var pool = askable;
-  var pronoun = cell.s('pronoun');
-  if (!askable.contains(cell)) {
-    // The person cannot be named, but the column often can. Filipino
-    // object-voice verbs replace every pronoun with a clitic while the
-    // form varies only by aspect, so "which form is the completed one?"
-    // is a real question where "ako, which form?" was not. A column
-    // whose filled forms differ gets no such rescue, and a scheduled
-    // cell there gets the table alone rather than a silent swap to
-    // another person recorded as evidence about this one.
-    final uniform = <String, Rec>{};
-    for (final c in all) {
-      final seen = uniform[c.s('column')!];
-      if (seen == null) {
-        uniform[c.s('column')!] = c;
-      } else if (seen.isNotEmpty &&
-          normalizeAnswer(seen.s('form')!, lang: lang) !=
-              normalizeAnswer(c.s('form')!, lang: lang)) {
-        uniform[c.s('column')!] = const {};
-      }
-    }
-    uniform.removeWhere((_, c) => c.isEmpty);
-    if (!uniform.containsKey(cell.s('column'))) return null;
-    pool = uniform.values.toList();
-    pronoun = null;
-  }
-  final answer = cell.s('form')!;
-  final seen = {normalizeAnswer(answer, lang: lang)};
-  final wrong = <String>[];
-  // Same column first: the other persons of this tense are the confusion
-  // worth testing, while a future form gives itself away.
-  for (final sameColumn in [true, false]) {
-    for (final c in pool) {
-      if (wrong.length >= 3) break;
-      if ((c.s('column') == cell.s('column')) != sameColumn) continue;
-      final form = c.s('form')!;
-      if (seen.add(normalizeAnswer(form, lang: lang))) wrong.add(form);
-    }
-  }
-  if (wrong.length < 2) return null;
-  final column = [
-    for (final c in table.maps('columns'))
-      if (c.s('key') == cell.s('column')) c,
-  ].firstOrNull;
-  final label = backCode == 'ar'
-      ? column?.s('label_ar') ?? column?.s('label_en')
-      : column?.s('label_en') ?? column?.s('label_ar');
-  final shown = [answer, ...wrong]
-    ..sort((a, b) {
-      final byHash = lessonHash('${table.s('verb_id')}|$facet|$a')
-          .compareTo(lessonHash('${table.s('verb_id')}|$facet|$b'));
-      return byHash != 0 ? byHash : a.compareTo(b);
-    });
-  return (
-    facet: '${cell.s('column')}|${cell.s('person')}',
-    prompt: [
-      ?table.s('base_form'),
-      ?label,
-      ?pronoun,
-    ].join(' · '),
-    answer: answer,
-    options: shown,
-  );
 }

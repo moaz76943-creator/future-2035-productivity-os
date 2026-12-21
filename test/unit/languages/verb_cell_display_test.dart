@@ -1,5 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:future_os/features/languages/domain/lesson_check.dart';
+import 'package:future_os/features/languages/domain/verb_check.dart';
 import 'package:future_os/features/languages/domain/verb_cell_display.dart';
 
 /// The verb display contract, on cells copied from the real tables.
@@ -8,6 +9,15 @@ import 'package:future_os/features/languages/domain/verb_cell_display.dart';
 /// form under "I" would also strip the heading from every Korean topic
 /// particle and every Japanese は, which is most of two languages, so the
 /// clean witnesses here are as load-bearing as the defects.
+
+/// The question, where the table had one. Local to the test on purpose:
+/// production code has to name all three states, and a shared
+/// "question or null" would let a screen forget the missing one again.
+VerbQuestion? _q(VerbCheck check) => switch (check) {
+  VerbCheckReady(:final question) => question,
+  _ => null,
+};
+
 void main() {
   Map<String, dynamic> cell(
     String? pronoun,
@@ -191,11 +201,11 @@ void main() {
     };
 
     test('a scheduled cell the phrase contradicts gets no question', () {
-      expect(verbCheck(table, 'present|3sg.m', backCode: 'ar'), isNull);
+      expect(verbCheck(table, 'present|3sg.m', backCode: 'ar'), isA<VerbCheckNone>());
     });
 
     test('its form does not sneak back in as a wrong option', () {
-      final c = verbCheck(table, 'present|1sg', backCode: 'ar');
+      final c = _q(verbCheck(table, 'present|1sg', backCode: 'ar'));
       expect(c?.answer, 'esmu');
       expect(c?.options, isNot(contains('ir')));
     });
@@ -216,14 +226,14 @@ void main() {
           {'column': 'contemplated', 'person': '1sg', 'pronoun': 'ako', 'form': 'iaangkop', 'full_phrase': 'iaangkop ko'},
         ],
       };
-      final c = verbCheck(filipino, 'completed|1sg', backCode: 'ar');
+      final c = _q(verbCheck(filipino, 'completed|1sg', backCode: 'ar'));
       expect(c?.answer, 'iniangkop');
       expect(c?.prompt, isNot(contains('ako')));
       expect(c?.prompt, contains('المكتمل'));
     });
 
-    test('an unknown facet still starts where the askable table starts', () {
-      expect(verbCheck(table, 'gone|9sg', backCode: 'en')?.facet, 'present|1sg');
+    test('an unknown facet is missing, however askable the rest of the table is', () {
+      expect(verbCheck(table, 'gone|9sg', backCode: 'en'), isA<VerbCheckMissing>());
     });
   });
 }

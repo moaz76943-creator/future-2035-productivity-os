@@ -5,7 +5,6 @@ import '../../../app/localization/app_format.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../l10n/gen/app_localizations.dart';
-import '../../../shared/widgets/async_value_view.dart';
 import '../domain/code_labels.dart';
 import '../domain/content_manifest.dart';
 import '../domain/content_records.dart';
@@ -21,13 +20,13 @@ import 'learn_widgets.dart';
 import 'leech_extras.dart';
 import 'letters_screen.dart';
 import 'lesson_check_card.dart';
+import 'lesson_verb_step.dart';
 import 'listening_letters.dart';
 import 'more_sections.dart';
 import 'reading_screens.dart';
 import 'record_exercise.dart';
 import 'section_common.dart';
 import 'track_items.dart';
-import 'verbs_screen.dart';
 import 'word_links_extras.dart';
 
 /// One record of today's lesson, presented and then checked.
@@ -189,7 +188,7 @@ class LessonStep extends ConsumerWidget {
           ? column([_paired(context), ...treatmentWordExtras(context, args, catalog, r)])
           : _paired(context),
       'sentences' => _paired(context),
-      'verbs' => _verb(context, ref),
+      'verbs' => _verb(ref),
       'conversations' =>
         titled(column(dialogueBody(context, args, r, phrasesFirst: treatment))),
       'collocations' => column([
@@ -331,65 +330,15 @@ class LessonStep extends ConsumerWidget {
     );
   }
 
-  /// A verb, once its tier is on the phone.
-  ///
-  /// The check is built from the loaded table, which is why this section
-  /// cannot follow the others through [_check]: an exercise scheduled
-  /// `present|1sg`, and only the table knows what form that is or which
-  /// other forms would be honest wrong answers. A verb whose forms do not
-  /// differ enough to ask about — some Chinese verbs have one form for the
-  /// whole table — can only be read and marked done.
-  Widget _verb(BuildContext context, WidgetRef ref) {
-    final entry = VerbIndexEntry.parse(record);
-    if (entry == null) return Text(context.l10n.learnNoResults);
-    final table = ref.watch(
-      verbTableProvider((code: args.contentCode, verbId: entry.id, tierFile: entry.tierFile)),
-    );
-    return AsyncValueView<Rec?>(
-      value: table,
-      data: (r) {
-        if (r == null) return Text(context.l10n.learnNoResults);
-        final check = verbCheck(r, item.facet, backCode: args.backCode, lang: args.tag);
-        final view = VerbTableView(args: args, entry: entry, record: r);
-        if (check == null) {
-          return Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              view,
-              const SizedBox(height: Space.md),
-              FilledButton(
-                key: const Key('learnLessonVerbDone'),
-                onPressed: answered
-                    ? null
-                    : () {
-                        recordProgress(ref, args, section, item.itemId);
-                        onFinished(0, 0);
-                      },
-                child: Text(context.l10n.actionDone),
-              ),
-            ],
-          );
-        }
-        final card = ChoiceCheck(
-          key: const ValueKey('lessonVerbCheck'),
-          prompt: check.prompt,
-          promptTag: args.tag,
-          options: check.options,
-          answer: check.answer,
-          answerTag: args.tag,
-          instruction: context.l10n.exerciseVerbForm,
-          onAnswered: (ok) => _record(ref, ok, facet: check.facet),
-        );
-        return Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: review
-              ? [
-                  card,
-                  if (answered) ...[const SizedBox(height: Space.md), view],
-                ]
-              : [view, const SizedBox(height: Space.md), card],
-        );
-      },
-    );
-  }
+  /// A verb, once its tier is on the phone. Its table, its check and
+  /// the cell that may no longer be in it live in lesson_verb_step.dart.
+  Widget _verb(WidgetRef ref) => LessonVerbStep(
+    args: args,
+    item: item,
+    record: record,
+    review: review,
+    answered: answered,
+    onCellAnswered: (ok, facet) => _record(ref, ok, facet: facet),
+    onFinished: onFinished,
+  );
 }
