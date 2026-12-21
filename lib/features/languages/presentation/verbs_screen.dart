@@ -186,11 +186,22 @@ class _VerbGrammar extends ConsumerWidget {
 /// from the same cells, and a check invented before the tier arrives would
 /// be a guess.
 class VerbTableView extends ConsumerWidget {
-  const VerbTableView({super.key, required this.args, required this.entry, required this.record});
+  const VerbTableView({
+    super.key,
+    required this.args,
+    required this.entry,
+    required this.record,
+    this.highlightFacet,
+  });
 
   final SectionArgs args;
   final VerbIndexEntry entry;
   final Rec record;
+
+  /// The one cell the learner arrived for, `present|1sg`, where a sentence
+  /// proved it. Null everywhere else, because a table somebody looked up
+  /// has no cell to point at.
+  final String? highlightFacet;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -306,7 +317,9 @@ class VerbTableView extends ConsumerWidget {
     // reason where a pronoun is absent on purpose. What the learner
     // reads and what the speaker says cannot drift apart again.
     final muted = context.text.labelMedium?.copyWith(color: context.lux.ink3);
-    return Padding(
+    final highlighted =
+        highlightFacet != null && highlightFacet == '${c.s('column')}|${c.s('person')}';
+    final row = Padding(
       padding: const EdgeInsets.only(bottom: Space.xs),
       child: Row(
         children: [
@@ -329,6 +342,24 @@ class VerbTableView extends ConsumerWidget {
           // context is often not a word anyone says.
           if ((c.s('full_phrase') ?? c.s('form')) case final f?)
             SpeakButton(text: f, tag: args.tag),
+        ],
+      ),
+    );
+    if (!highlighted) return row;
+    // Colour is never the only signal, the same rule the checks follow:
+    // the wash says where, the marker says it again for anyone the wash
+    // does not reach.
+    return Container(
+      key: const Key('learnVerbHighlightedCell'),
+      decoration: BoxDecoration(
+        color: Theme.of(context).colorScheme.primaryContainer,
+        borderRadius: BorderRadius.circular(Radii.md),
+      ),
+      padding: const EdgeInsetsDirectional.only(start: Space.xs),
+      child: Row(
+        children: [
+          const Icon(Icons.arrow_right_rounded, size: 18),
+          Expanded(child: row),
         ],
       ),
     );

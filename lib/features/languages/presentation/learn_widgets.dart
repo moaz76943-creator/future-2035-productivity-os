@@ -179,6 +179,7 @@ class MaterialTile extends StatelessWidget {
     this.explanation,
     this.trailing = const [],
     this.onTap,
+    this.footer,
   });
 
   final String text;
@@ -196,6 +197,11 @@ class MaterialTile extends StatelessWidget {
   final ({String text, String tag})? explanation;
   final List<Widget> trailing;
   final VoidCallback? onTap;
+
+  /// A row under the text, inside the card: the verb a sentence proves,
+  /// for instance. Inside rather than floating below, because a chip
+  /// between two cards belongs to neither at a glance.
+  final Widget? footer;
 
   @override
   Widget build(BuildContext context) {
@@ -247,6 +253,10 @@ class MaterialTile extends StatelessWidget {
                           tag: e.tag,
                           style: context.text.bodyMedium?.copyWith(color: lux.ink2),
                         ),
+                      ],
+                      if (footer case final f?) ...[
+                        const SizedBox(height: Space.xs),
+                        f,
                       ],
                     ],
                   ),
