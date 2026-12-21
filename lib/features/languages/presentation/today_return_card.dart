@@ -89,7 +89,9 @@ class TodayReturnCard extends StatelessWidget {
             ],
             const SizedBox(height: 12),
             if (streak.restToday)
-              Text(strings.restToday, style: theme.textTheme.bodyMedium)
+              Text(strings.restToday,
+                  key: const Key('todayRestNote'),
+                  style: theme.textTheme.bodyMedium)
             else ...[
               // First step is the one prominent action; the rest are quiet.
               for (var i = 0; i < steps.length; i++) ...[
@@ -126,7 +128,9 @@ class TodayReturnCard extends StatelessWidget {
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       button,
       const SizedBox(height: 4),
-      Text(notes.join(' '), style: Theme.of(context).textTheme.bodySmall),
+      Text(notes.join(' '),
+          key: s.comeback ? const Key('todayComebackNote') : null,
+          style: Theme.of(context).textTheme.bodySmall),
     ]);
   }
 }

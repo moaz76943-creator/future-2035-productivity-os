@@ -196,7 +196,15 @@ Future<ContentStore> seedPreviewContent(Directory dir) async {
 /// streak, the goal minutes and the FSRS due dates are all numbers the
 /// app computed. [backTag] is the meaning language the learner chose,
 /// which follows the interface in this preview.
-Future<void> seedPreviewLearner(TestEnv env, String backTag) async {
+/// Which morning the preview is photographing. The card has three
+/// faces and one picture cannot hold them: an ordinary study day, a
+/// declared rest day (rest reads as rest, never as failure), and the
+/// first morning back after ten days away, where the reviews arrive as
+/// a comeback dose with its note instead of the whole backlog at once.
+enum PreviewDay { ordinary, rest, comeback }
+
+Future<void> seedPreviewLearner(TestEnv env, String backTag,
+    {PreviewDay day = PreviewDay.ordinary}) async {
   final today = env.clock.current;
   final cards = FlashcardsRepository(env.db, env.clock);
   final study = ReturnRepository(env.db, env.clock);
@@ -207,7 +215,8 @@ Future<void> seedPreviewLearner(TestEnv env, String backTag) async {
     const PathProfile(lang: 'de'),
   );
 
-  env.clock.current = today.subtract(const Duration(days: 3));
+  final cardsDaysAgo = day == PreviewDay.comeback ? 12 : 3;
+  env.clock.current = today.subtract(Duration(days: cardsDaysAgo));
   final deck = await cards.createDeck('Deutsch', color: 0xFF2E7D6B);
   for (final w in _words.take(6)) {
     final id = await cards.addCard(deck, w.$2, backTag == 'ar' ? w.$3 : w.$4);
@@ -216,14 +225,24 @@ Future<void> seedPreviewLearner(TestEnv env, String backTag) async {
   // Sessions on the three days before today, then a short one this
   // morning: a four-day streak and a goal part way there, which is the
   // ordinary state the card was designed for.
-  for (final (daysAgo, items, minutes) in [(3, 14, 16), (2, 11, 13), (1, 12, 15), (0, 5, 6)]) {
+  final sessions = switch (day) {
+    PreviewDay.ordinary => [(3, 14, 16), (2, 11, 13), (1, 12, 15), (0, 5, 6)],
+    // Three study days, then rest declared this morning below: the run
+    // is paused, and the card says so instead of asking for work.
+    PreviewDay.rest => [(3, 14, 16), (2, 11, 13), (1, 12, 15)],
+    // A real run that ended ten days ago. The cards were reviewed then,
+    // so they are honestly due, and the dose cap is the app's own.
+    PreviewDay.comeback => [(12, 14, 16), (11, 11, 13), (10, 12, 15)],
+  };
+  for (final (daysAgo, items, minutes) in sessions) {
     env.clock.current = today.subtract(Duration(days: daysAgo));
     await study.recordSession(
       study.mintEventId('preview-lesson'),
       items: items,
       minutes: minutes,
-      reviews: daysAgo == 3 ? 6 : 0,
+      reviews: daysAgo == cardsDaysAgo ? 6 : 0,
     );
   }
   env.clock.current = today;
+  if (day == PreviewDay.rest) await study.declareRest();
 }

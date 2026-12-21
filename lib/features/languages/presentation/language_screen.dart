@@ -258,6 +258,11 @@ class _SectionTileState extends ConsumerState<_SectionTile> {
             .watch(presentBytesProvider((code: widget.contentCode, section: widget.section)))
             .value ??
         0;
+    // The levels ride along with the first section this language
+    // downloads, in this same tap, so their bytes belong in the size
+    // until the phone holds them. Leaving them out promised a smaller
+    // download than the tap actually made.
+    final levelsBytes = ref.watch(pendingLevelsBytesProvider(widget.contentCode)).value ?? 0;
     final backCode = codesForTag(widget.backTag).content;
     final notes = <String>[
       l10n.packItemCount(entry.records),
@@ -316,7 +321,7 @@ class _SectionTileState extends ConsumerState<_SectionTile> {
                         ? l10n.packUpdateAvailable
                         : ready
                         ? l10n.packOnDevice(contentSize(fmt, onDisk))
-                        : l10n.packDownloadWithSize(contentSize(fmt, entry.bytes)),
+                        : l10n.packDownloadWithSize(contentSize(fmt, entry.bytes + levelsBytes)),
                     style: context.text.labelMedium?.copyWith(color: context.lux.ink2),
                   ),
                 ),

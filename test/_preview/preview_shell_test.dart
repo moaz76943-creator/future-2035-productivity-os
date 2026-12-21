@@ -210,4 +210,51 @@ void main() {
     await _shot(tester, key, 'words_library');
     await closeEnv(tester, env);
   });
+  // The card's other two faces. They existed in the widget from the
+  // start — a rest day that reads as rest, a comeback dose with its
+  // note — but no seeded state ever reached them, so no screenshot
+  // ever showed whether they actually look kind.
+  for (final (day, name, note) in [
+    (PreviewDay.rest, 'home_rest', 'todayRestNote'),
+    (PreviewDay.comeback, 'home_comeback', 'todayComebackNote'),
+  ]) {
+    testWidgets('preview $name', (tester) async {
+      if (_tag != 'ar' && _tag != 'en') return;
+      await _fonts(tester);
+      final env = TestEnv();
+      final dir = Directory.systemTemp.createTempSync('fos_preview_$name');
+      addTearDown(() => dir.deleteSync(recursive: true));
+      late final ContentStore store;
+      await tester.runAsync(() async {
+        store = await seedPreviewContent(dir);
+        await seedPreviewLearner(env, _tag, day: day);
+      });
+      final key = GlobalKey();
+      final router = await _app(
+        tester,
+        env,
+        key,
+        extra: [contentStoreProvider.overrideWithValue(store)],
+      );
+      router.go(Routes.home);
+      final card = find.byKey(const Key('todayReturnCard'));
+      await _until(tester, card);
+      expect(card, findsOneWidget);
+      await _until(tester, find.byKey(Key(note)));
+      expect(find.byKey(Key(note)), findsOneWidget,
+          reason: 'the $name state is the point of this picture');
+      if (day == PreviewDay.rest) {
+        expect(
+          find.descendant(
+            of: card,
+            matching: find.byWidgetPredicate((w) => w is FilledButton || w is OutlinedButton),
+          ),
+          findsNothing,
+          reason: 'a rest day asks for no work',
+        );
+      }
+      await _shot(tester, key, name);
+      await closeEnv(tester, env);
+    });
+  }
 }

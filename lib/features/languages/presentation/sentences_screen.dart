@@ -76,6 +76,7 @@ class _SentencesScreenState extends ConsumerState<SentencesScreen> {
       title: l10n.secSentences,
       hue: ModuleHue.flashcards,
       slivers: [
+        sectionPageSliver(
         SliverAsyncValueView<List<SentenceItem>>(
           value: sentences,
           data: (all) {
@@ -223,6 +224,7 @@ class _SentencesScreenState extends ConsumerState<SentencesScreen> {
               ],
             );
           },
+        ),
         ),
       ],
     );

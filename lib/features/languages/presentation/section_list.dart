@@ -82,6 +82,7 @@ class _SectionListState extends ConsumerState<SectionList> {
       title: widget.title,
       hue: ModuleHue.flashcards,
       slivers: [
+        sectionPageSliver(
         SliverAsyncValueView<List<Rec>>(
           value: records,
           data: (all) {
@@ -149,6 +150,7 @@ class _SectionListState extends ConsumerState<SectionList> {
               ],
             );
           },
+        ),
         ),
       ],
     );

@@ -75,6 +75,19 @@ final presentBytesProvider = FutureProvider.autoDispose
       return store.presentBytes(a.code, await store.present(a.code, entry));
     });
 
+/// Bytes the levels file adds to the next section download of a
+/// language, so the size on a download button is the size of the tap.
+/// Zero once the levels are current on the phone; see
+/// ContentStore.pendingLevelsBytes for why the number is the manifest's.
+final pendingLevelsBytesProvider = FutureProvider.autoDispose.family<int, String>((
+  ref,
+  code,
+) async {
+  ref.watch(contentDiskProvider);
+  final m = await ref.watch(contentManifestProvider.future);
+  return ref.watch(contentStoreProvider).pendingLevelsBytes(code, m);
+});
+
 /// Content files one code holds on disk, manifest or no manifest.
 final localContentFilesProvider = FutureProvider.autoDispose.family<Set<String>, String>((
   ref,

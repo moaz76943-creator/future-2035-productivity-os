@@ -72,6 +72,19 @@ String contentSize(AppFormat fmt, int bytes) => bytes < 1024 * 1024
     ? '${fmt.number((bytes / 1024).round())} KB'
     : '${fmt.number(bytes / (1024 * 1024), decimals: 1)} MB';
 
+/// The page's side padding around a section screen's content.
+///
+/// ModuleScaffold draws the header and leaves the slivers to the screen,
+/// and the section screens never claimed their sides: search field,
+/// level chips and cards ran edge to edge, which the first seeded
+/// screenshots made plain. Directional rather than left and right, so
+/// the rule reads the same in Arabic as in German even while both sides
+/// happen to match today.
+Widget sectionPageSliver(Widget sliver) => SliverPadding(
+  padding: const EdgeInsetsDirectional.fromSTEB(Space.page, 0, Space.page, 0),
+  sliver: sliver,
+);
+
 /// The language a content code belongs to, for names and direction.
 SupportedLanguage? languageOfContent(String contentCode) {
   for (final l in AppLocales.all) {

@@ -20,6 +20,7 @@
 import 'dart:convert';
 
 import '../../flashcards/domain/comeback_pacing.dart';
+import '../../flashcards/domain/study_streak.dart';
 
 /// Ordinal day (Python date.toordinal space) of a local civil date.
 int civilOrdinal(DateTime local) =>
@@ -154,27 +155,13 @@ class ReturnState {
 
   StreakInfo streak(int today) {
     final studied = days.keys.where((o) => o <= today).toSet();
-    final earliest =
-        studied.isEmpty ? null : studied.reduce((a, b) => a < b ? a : b);
-    var d = today;
-    if (!studied.contains(d) && !_isRest(d)) d--; // today isn't over yet
-    var n = 0;
-    int? lastShield;
-    while (true) {
-      if (studied.contains(d)) {
-        n++;
-      } else if (_isRest(d) && earliest != null && earliest < d) {
-        // Declared rest: pause, don't grow.
-      } else if ((studied.contains(d - 1) || _isRest(d - 1)) &&
-          (lastShield == null || lastShield - d >= shieldEvery) &&
-          earliest != null &&
-          earliest < d) {
-        lastShield = d; // one forgiven miss per seven days
-      } else {
-        break;
-      }
-      if (today - --d > 3660) break; // corrupt-state guard
-    }
+    // The walk itself lives in StudyStreak now, rest days and all: two
+    // copies of the shield rule were already drifting, and the learner
+    // should never have to wonder why one screen forgives a day the
+    // other does not. The sources stay apart on purpose — these are
+    // recorded language sessions, not card reviews and focus time.
+    final n = StudyStreak.currentOrdinals(studied, today,
+        shield: true, isRest: _isRest);
     return StreakInfo(n, studied.length, bestStreak > n ? bestStreak : n,
         studied.contains(today),
         !studied.contains(today) && _isRest(today));

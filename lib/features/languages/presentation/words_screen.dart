@@ -88,6 +88,7 @@ class _WordsScreenState extends ConsumerState<WordsScreen> {
       title: l10n.secWords,
       hue: ModuleHue.flashcards,
       slivers: [
+        sectionPageSliver(
         SliverAsyncValueView<List<WordItem>>(
           value: words,
           data: (all) {
@@ -230,6 +231,7 @@ class _WordsScreenState extends ConsumerState<WordsScreen> {
               ],
             );
           },
+        ),
         ),
       ],
     );

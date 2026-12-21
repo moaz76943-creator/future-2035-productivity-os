@@ -18,7 +18,7 @@ import 'learn_widgets.dart';
 
 // Directed lives with localeOfTag in learn_widgets.dart now; this file was
 // at the 400-line limit before the locale arrived. Callers keep their import.
-export 'learn_widgets.dart' show Directed;
+export 'learn_widgets.dart' show Directed, sectionPageSliver;
 export 'section_list.dart' show SectionList;
 
 /// The pair every section screen opens with, so no screen re-derives a code
@@ -53,8 +53,10 @@ class DetailPage extends StatelessWidget {
     hue: ModuleHue.flashcards,
     actions: actions,
     slivers: [
-      SliverToBoxAdapter(
-        child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: children),
+      sectionPageSliver(
+        SliverToBoxAdapter(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: children),
+        ),
       ),
     ],
   );
