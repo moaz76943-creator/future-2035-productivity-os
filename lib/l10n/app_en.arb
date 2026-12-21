@@ -8000,11 +8000,11 @@
     }
   },
   "@todayRest": {
-    "description": "Today is a declared rest day. It reads as rest, not as failure, and progress stays exactly as it is."
+    "description": "Return system: today is a declared rest day"
   },
   "todayStreakDays": "{count, plural, =1{1 study day} other{{count} study days in a row}}",
   "@todayReviewsDeferred": {
-    "description": "Due cards beyond today's dose. They wait; nothing is lost and nothing is overdue in tone.",
+    "description": "Return system: due cards beyond today's dose, kept for later sessions",
     "placeholders": {
       "count": {
         "type": "int"
@@ -8012,27 +8012,27 @@
     }
   },
   "@reminderReviewsTitle": {
-    "description": "Title of the single opt-in come-back reminder when cards are due."
+    "description": "Return system: review reminder notification title"
   },
   "settingsGoalOff": "No daily goal",
   "reminderLessonTitle": "Today's lesson is ready",
   "@todayTitle": {
-    "description": "Heading of the today card on the first screen: due cards, today's lesson and one optional drill, with no countdown and no pressure anywhere in it."
+    "description": "Return system: title of the Today card"
   },
   "todayReviewsDeferred": "{count, plural, =1{1 more will wait for your next session.} other{{count} more will wait for your next sessions.}}",
   "todayTitle": "Today",
   "todayLesson": "Today's lesson · {count} new · about {minutes} min",
   "@settingsRestWeekday": {
-    "description": "Optional weekly rest day, picked from weekday chips. Tapping the chosen day again clears it."
+    "description": "Return system: weekly rest day setting"
   },
   "settingsReminder": "Daily reminder",
   "settingsReminderNote": "One reminder a day at the time you choose, and none on days you've already studied or set aside for rest.",
   "reminderLessonBody": "A short lesson whenever it suits you today.",
   "@reminderLessonTitle": {
-    "description": "Title of the single opt-in come-back reminder when no cards are due but a lesson waits."
+    "description": "Return system: lesson reminder notification title"
   },
   "@todayDrillOptional": {
-    "description": "One optional practice section, chosen by a fixed rotation by date. It is an invitation, never a duty, and section is already the localized section name.",
+    "description": "Return system: optional extra practice section",
     "placeholders": {
       "section": {
         "type": "String"
@@ -8040,10 +8040,10 @@
     }
   },
   "@settingsReminderNote": {
-    "description": "What the reminder promises: one a day at the chosen time, and silence on days already studied or set aside for rest."
+    "description": "Return system: explains one reminder a day, none after studying or on rest days"
   },
   "@todayLesson": {
-    "description": "Today's lesson step: new items in the real daily-path plan and about how many minutes the whole lesson takes.",
+    "description": "Return system: today's lesson with new items and estimated minutes",
     "placeholders": {
       "count": {
         "type": "int"
@@ -8054,7 +8054,7 @@
     }
   },
   "@reminderReviewsBody": {
-    "description": "Body of that reminder. At most one a day, only at the chosen time, never after studying or on a rest day.",
+    "description": "Return system: review reminder notification body",
     "placeholders": {
       "count": {
         "type": "int"
@@ -8062,10 +8062,10 @@
     }
   },
   "@settingsReminder": {
-    "description": "Settings switch for the daily come-back reminder. It starts off and only this switch turns it on."
+    "description": "Return system: daily reminder setting"
   },
   "@todayReviewsDue": {
-    "description": "The reviews step of today, capped to a kind dose after days away. Count is the cards shown now, not the whole backlog.",
+    "description": "Return system: cards due for review today",
     "placeholders": {
       "count": {
         "type": "int"
@@ -8075,15 +8075,15 @@
   "todayDrillOptional": "Extra practice, if you like: {section}",
   "todayComeback": "Welcome back. A smaller dose today, so the pile doesn't decide for you.",
   "@todayComeback": {
-    "description": "Note after an absence: a smaller dose today, so the backlog does not decide for the learner."
+    "description": "Return system: gentler dose after an absence"
   },
   "todayReviewsDue": "{count, plural, =1{Review 1 card} other{Review {count} cards}}",
   "reminderReviewsBody": "{count, plural, =1{1 card is due for review.} other{{count} cards are due for review.}}",
   "@settingsGoalOff": {
-    "description": "The zero choice of the daily goal. Off is a real choice, not a goal of nothing."
+    "description": "Return system: daily goal switched off"
   },
   "@todayStreakDays": {
-    "description": "Study days in a row, said as a plain fact beside the today heading. There is no flame icon and no warning colour; rest pauses the run and a broken run deletes nothing.",
+    "description": "Return system: consecutive study days, stated plainly",
     "placeholders": {
       "count": {
         "type": "int"
@@ -8091,7 +8091,7 @@
     }
   },
   "@todayGoalProgress": {
-    "description": "Minutes studied today toward the daily goal the learner chose. Hidden when the goal is off.",
+    "description": "Return system: minutes studied today against the daily target",
     "placeholders": {
       "minutes": {
         "type": "int"
@@ -8103,7 +8103,7 @@
   },
   "reminderReviewsTitle": "Your cards are ready",
   "@reminderLessonBody": {
-    "description": "Body of that reminder: a short lesson whenever it suits the learner today."
+    "description": "Return system: lesson reminder notification body"
   },
   "todayGoalProgress": "{minutes} of {target} minutes today",
   "todayGoalDone": "Today's goal is done. Anything more is a bonus, not a duty.",
@@ -8111,9 +8111,9 @@
   "todayMarkRest": "Make today a rest day",
   "settingsRestWeekday": "Weekly rest day",
   "@todayMarkRest": {
-    "description": "Quiet button on the today card that declares today a rest day before any study."
+    "description": "Return system: declare today a rest day"
   },
   "@todayGoalDone": {
-    "description": "The daily goal is met. More study is welcome and never owed."
+    "description": "Return system: daily goal met, more is a bonus not a duty"
   }
 }
