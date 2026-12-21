@@ -130,7 +130,7 @@ const _levelDefinitions = [
 /// screen to fetch itself: that download is the behaviour under review.
 Future<ContentStore> seedPreviewContent(Directory dir) async {
   List<int> jsonl(Iterable<Map<String, dynamic>> rows) =>
-      gzip.encode(utf8.encode(rows.map(jsonEncode).join('\n') + '\n'));
+      gzip.encode(utf8.encode('${rows.map(jsonEncode).join('\n')}\n'));
   final files = <String, List<int>>{
     'de/words': jsonl([for (final w in _words) {'id': w.$1, 'value': w.$2}]),
     'ar/words': jsonl([for (final w in _words) {'id': w.$1, 'value': w.$3}]),
@@ -202,7 +202,9 @@ Future<void> seedPreviewLearner(TestEnv env, String backTag) async {
   final study = ReturnRepository(env.db, env.clock);
   await study.rememberPair('de', backTag);
   await ContentSrsRepository(env.db, env.clock).saveProfile(
-    const PathProfile(lang: 'de', level: 'A1', goal: 'general', minutes: 15),
+    // The learner's own choices, saved rather than defaulted into: A1,
+    // general, fifteen minutes.
+    const PathProfile(lang: 'de'),
   );
 
   env.clock.current = today.subtract(const Duration(days: 3));

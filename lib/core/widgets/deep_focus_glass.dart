@@ -107,11 +107,16 @@ class DeepFocusTealScope extends StatelessWidget {
         chipTheme: theme.chipTheme.copyWith(
           selectedColor: teal,
           checkmarkColor: Colors.white,
-          labelStyle: WidgetStateTextStyle.resolveWith(
-            (s) => (theme.textTheme.labelLarge ?? const TextStyle()).copyWith(
-              color: s.contains(WidgetState.selected) ? Colors.white : null,
-            ),
-          ),
+          // Plain styles, one per state, because a chip reads
+          // labelStyle as it stands and takes secondaryLabelStyle
+          // when selected. The WidgetStateTextStyle that used to sit
+          // here was never resolved, so an unselected chip got a
+          // style with no font and no colour in it: the seeded
+          // preview's level chips came out as white boxes on a pale
+          // pill, in Arabic and English alike, while the selected
+          // chip read perfectly.
+          labelStyle: theme.textTheme.labelLarge,
+          secondaryLabelStyle: theme.textTheme.labelLarge?.copyWith(color: Colors.white),
         ),
         segmentedButtonTheme: SegmentedButtonThemeData(
           style: ButtonStyle(
