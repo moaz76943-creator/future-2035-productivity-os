@@ -1,0 +1,254 @@
+name: DF Muse CI (read-only)
+
+# Permanent CI for muse-* branches. See docs/CI_FOR_AGENTS.md for the decision
+# record and for how an agent uses this without a local Flutter install.
+#
+# Why a separate workflow instead of widening the existing triggers:
+#  - df-goldens.yml checks out a hard-coded ref: claude-dev with contents: write
+#    and pushes rewritten reference images back to claude-dev. Adding a muse-*
+#    trigger there would build claude-dev, not the pushed branch, and could
+#    write to claude-dev. The goldens job below is compare-only.
+#  - android-apk-ci.yml can publish a QA pre-release, and every existing
+#    workflow ends with an alert job that opens or closes a GitHub issue. Agent
+#    branches should do neither.
+# This workflow is therefore contents: read for every job, publishes nothing,
+# and never touches another branch. Its steps mirror the originals on purpose:
+# same Flutter version, same code generation, same checks, same test shards.
+on:
+  push:
+    branches: ['muse-*']
+    paths:
+      - '.github/workflows/df-muse-ci.yml'
+      - 'lib/**'
+      - 'test/**'
+      - 'integration_test/**'
+      - 'android/**'
+      - 'assets/**'
+      - 'tool/**'
+      - 'pubspec.yaml'
+      - 'pubspec.lock'
+      - 'analysis_options.yaml'
+      - 'l10n.yaml'
+  # workflow_dispatch only becomes available once this file reaches the default
+  # branch (claude-dev). Until then, a push is the way to start a run.
+  workflow_dispatch:
+    inputs:
+      emulator:
+        description: 'Also run the Android emulator integration tests (true/false)'
+        default: 'false'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: df-muse-ci-${{ github.ref }}
+  # Agents care about the newest commit, and a superseded run only delays it.
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Analyze and test (${{ matrix.shard }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with: {flutter-version: '3.50.0', channel: stable, cache: true}
+      - uses: actions/cache@v4
+        with:
+          path: ~/.pub-cache
+          key: pub-${{ runner.os }}-${{ hashFiles('pubspec.lock') }}
+          restore-keys: pub-${{ runner.os }}-
+      - name: Resolve dependencies
+        run: flutter pub get --enforce-lockfile
+      - name: Generate Drift sources
+        run: dart run build_runner build --delete-conflicting-outputs
+      - name: Generate localizations
+        run: |
+          flutter gen-l10n
+          python3 tool/gen_l10n_custom.py && python3 tool/check_custom_l10n.py
+      - name: Analyze
+        if: matrix.shard == 0
+        run: flutter analyze
+      - name: Translations and licenses
+        if: ${{ !cancelled() && matrix.shard == 0 }}
+        run: |
+          python3 tool/check_l10n.py
+          python3 tool/third_party_licenses.py --check
+          python3 tool/check_file_size.py
+          python3 tool/check_data_safety.py
+      - name: Run unit tests
+        if: ${{ !cancelled() && matrix.shard == 0 }}
+        run: flutter test test/unit --reporter expanded --concurrency=2 --timeout=2m
+      # !cancelled(): shard 0's widget tests used to vanish whenever a unit
+      # test was red, which is exactly when you need the whole picture.
+      - name: Run widget tests
+        if: ${{ !cancelled() }}
+        run: flutter test test/widget --reporter expanded --concurrency=2 --timeout=2m --total-shards=4 --shard-index=${{ matrix.shard }}
+
+  apk:
+    name: Build QA APK (profile, artifact only)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with: {distribution: temurin, java-version: '21'}
+      - uses: subosito/flutter-action@v2
+        with: {flutter-version: '3.50.0', channel: stable, cache: true}
+      - name: Bootstrap missing Gradle wrapper
+        run: bash tool/bootstrap_android_wrapper.sh
+      - name: Verify Gradle wrapper
+        run: |
+          test -x android/gradlew
+          test -s android/gradle/wrapper/gradle-wrapper.jar
+          grep -F 'gradle-9.5.0-all.zip' android/gradle/wrapper/gradle-wrapper.properties
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.pub-cache
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-${{ runner.os }}-${{ hashFiles('pubspec.lock', 'tool/bootstrap_android_wrapper.sh') }}
+          restore-keys: gradle-${{ runner.os }}-
+      - name: Resolve dependencies
+        run: flutter pub get --enforce-lockfile
+      - name: Generate sources
+        run: |
+          dart run build_runner build --delete-conflicting-outputs
+          flutter gen-l10n
+          python3 tool/gen_l10n_custom.py && python3 tool/check_custom_l10n.py
+      # Same QA key as android-apk-ci, so an agent build installs over an
+      # earlier QA build instead of forcing an uninstall.
+      - uses: actions/cache@v4
+        with:
+          path: ~/.android/debug.keystore
+          key: future2035-qa-debug-keystore-v1
+      - name: Create QA debug keystore if missing
+        run: |
+          mkdir -p ~/.android
+          if [ ! -s ~/.android/debug.keystore ]; then
+            keytool -genkeypair -v -keystore ~/.android/debug.keystore -storepass android \
+              -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 \
+              -dname "CN=Android Debug,O=Android,C=US"
+          fi
+      - name: Build QA APK (profile, AOT)
+        run: flutter build apk --profile
+      # Artifact only. This workflow never creates a release or a tag.
+      - uses: actions/upload-artifact@v4
+        with:
+          name: muse-qa-apk-${{ github.ref_name }}
+          path: build/app/outputs/flutter-apk/app-profile.apk
+          if-no-files-found: error
+          retention-days: 14
+
+  screens:
+    name: Screens (${{ matrix.tag }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        tag: [ar, en, de, hi-IN]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with: {flutter-version: '3.50.0', channel: stable, cache: true}
+      - name: Render
+        run: |
+          flutter pub get --enforce-lockfile
+          dart run build_runner build --delete-conflicting-outputs
+          flutter gen-l10n
+          python3 tool/gen_l10n_custom.py && python3 tool/check_custom_l10n.py && python3 tool/gen_l10n_custom.py
+          flutter test --reporter compact --dart-define=TAG=${{ matrix.tag }} test/_preview/preview_shell_test.dart
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screens-${{ matrix.tag }}
+          path: build/preview_*.png
+          if-no-files-found: ignore
+          retention-days: 14
+
+  goldens:
+    # Compare only. A red job means a screen changed, which is information, not
+    # something to silence. Reference images are rewritten on claude-dev by
+    # df-goldens.yml, never from an agent branch.
+    name: Goldens compare (${{ matrix.tag }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        tag: [ar, en]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with: {flutter-version: '3.50.0', channel: stable, cache: true}
+      - name: Prepare
+        run: |
+          flutter pub get --enforce-lockfile
+          dart run build_runner build --delete-conflicting-outputs
+          flutter gen-l10n
+          python3 tool/gen_l10n_custom.py && python3 tool/check_custom_l10n.py && python3 tool/gen_l10n_custom.py
+      - name: Compare
+        run: |
+          if [ ! -d test/golden/goldens/${{ matrix.tag }} ]; then echo "No reference images for ${{ matrix.tag }} yet" >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          flutter test --reporter compact --dart-define=GOLDEN=true --dart-define=TAG=${{ matrix.tag }} test/golden
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: golden-diff-${{ matrix.tag }}
+          path: test/golden/failures
+          if-no-files-found: ignore
+          retention-days: 7
+
+  emulator:
+    # Opt-in, because it is the slow job: put [emulator] in the commit message.
+    name: Integration tests (Android 14 emulator)
+    if: ${{ contains(github.event.head_commit.message, '[emulator]') || inputs.emulator == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with: {distribution: temurin, java-version: '21'}
+      - uses: subosito/flutter-action@v2
+        with: {flutter-version: '3.50.0', channel: stable, cache: true}
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.pub-cache
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: emu-${{ runner.os }}-${{ hashFiles('pubspec.lock', 'tool/bootstrap_android_wrapper.sh') }}
+          restore-keys: emu-${{ runner.os }}-
+      - name: Bootstrap missing Gradle wrapper
+        run: bash tool/bootstrap_android_wrapper.sh
+      - name: Resolve dependencies
+        run: flutter pub get --enforce-lockfile
+      - name: Generate sources
+        run: |
+          dart run build_runner build --delete-conflicting-outputs
+          flutter gen-l10n
+          python3 tool/gen_l10n_custom.py && python3 tool/check_custom_l10n.py
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Run integration tests
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: |
+            adb shell pm path com.deepfocus.study > /dev/null 2>&1 && adb uninstall com.deepfocus.study || echo "app not installed: nothing to uninstall"
+            timeout 1500 flutter test integration_test --timeout 20m -d emulator-5554 || timeout 900 flutter test integration_test --timeout 20m -d emulator-5554 || (adb logcat -d -t 2000 | grep -iE "flutter|AndroidRuntime|FATAL|future_os|deepfocus|ANR" | tail -300; exit 1)
