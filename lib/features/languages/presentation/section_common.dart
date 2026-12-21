@@ -7,8 +7,6 @@ import '../../../app/localization/app_format.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/ids.dart';
-import '../../../core/text/apostrophe_fold.dart';
-import '../../../shared/widgets/async_value_view.dart';
 import '../../../shared/widgets/module_scaffold.dart';
 import '../application/learn_providers.dart';
 import '../domain/content_manifest.dart';
@@ -22,6 +20,7 @@ import 'learn_widgets.dart';
 // Directed lives with localeOfTag in learn_widgets.dart now; this file was
 // at the 400-line limit before the locale arrived. Callers keep their import.
 export 'learn_widgets.dart' show Directed;
+export 'section_list.dart' show SectionList;
 
 /// The pair every section screen opens with, so no screen re-derives a code
 /// and drifts from the table in language_codes.dart.
@@ -33,165 +32,6 @@ class SectionArgs {
 
   String get backCode => codesForTag(backTag).content;
   String get tag => languageOfContent(contentCode)?.tag ?? contentCode;
-}
-
-/// Search, level chips and a lazy list, shared by every section. Words and
-/// sentences keep their own screens because they pair two languages; the
-/// rest differ only in what a row says. Levels come from the records: a
-/// section without CEFR shows no chips rather than an invented filter.
-class SectionList extends ConsumerStatefulWidget {
-  const SectionList({
-    super.key,
-    required this.args,
-    required this.section,
-    required this.title,
-    required this.searchText,
-    required this.tile,
-    this.file,
-    this.levelOf,
-    this.header,
-    this.groupOf,
-  });
-
-  final SectionArgs args;
-  final ContentSection section;
-  final String title;
-  final String? file;
-  final String Function(Rec) searchText;
-  final Widget Function(BuildContext, WidgetRef, Rec) tile;
-  final String? Function(Rec)? levelOf;
-  final Widget? header;
-
-  /// Optional grouping (numbers by kind, prepositions stay flat). Groups
-  /// keep the data's own order; sorting numbers alphabetically would put
-  /// currency before counting.
-  final String? Function(Rec)? groupOf;
-
-  @override
-  ConsumerState<SectionList> createState() => _SectionListState();
-}
-
-class _SectionListState extends ConsumerState<SectionList> {
-  String? _level;
-  final _search = TextEditingController();
-  String _query = '';
-
-  /// Search matches the word, not the keyboard that typed its apostrophe.
-  String _fold(String s) => foldApostrophes(s.toLowerCase(), lang: widget.args.contentCode);
-
-  @override
-  void dispose() {
-    _search.dispose();
-    super.dispose();
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final l10n = context.l10n;
-    final records = ref.watch(
-      sectionRecordsProvider((
-        code: widget.args.contentCode,
-        file: widget.file ?? widget.section.id,
-      )),
-    );
-    return ModuleScaffold(
-      title: widget.title,
-      hue: ModuleHue.flashcards,
-      slivers: [
-        SliverAsyncValueView<List<Rec>>(
-          value: records,
-          data: (all) {
-            final levelOf = widget.levelOf ?? (r) => r.cefr;
-            final levels = <String>{for (final r in all) ?levelOf(r)}.toList()..sort();
-            final shown = [
-              for (final r in all)
-                if ((_level == null || levelOf(r) == _level) &&
-                    (_query.isEmpty ||
-                        _fold(widget.searchText(r)).contains(_query)))
-                  r,
-            ];
-            return SliverMainAxisGroup(
-              slivers: [
-                SliverToBoxAdapter(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: [
-                      if (widget.header case final h?) ...[h, const SizedBox(height: Space.md)],
-                      TextField(
-                        key: Key('learnSearch_${widget.section.id}'),
-                        controller: _search,
-                        decoration: InputDecoration(
-                          hintText: l10n.learnSearchInSection(widget.title),
-                          prefixIcon: const Icon(Icons.search_rounded),
-                        ),
-                        onChanged: (v) => setState(() => _query = _fold(v.trim())),
-                      ),
-                      if (levels.length > 1) ...[
-                        const SizedBox(height: Space.sm),
-                        SingleChildScrollView(
-                          scrollDirection: Axis.horizontal,
-                          child: Row(
-                            children: [
-                              ChoiceChip(
-                                label: Text(l10n.learnAllLevels),
-                                selected: _level == null,
-                                onSelected: (_) => setState(() => _level = null),
-                              ),
-                              for (final level in levels) ...[
-                                const SizedBox(width: Space.xs),
-                                ChoiceChip(
-                                  key: Key('learnLevel_${widget.section.id}_$level'),
-                                  label: Text(l10n.learnLevel(level)),
-                                  selected: _level == level,
-                                  onSelected: (_) => setState(() => _level = level),
-                                ),
-                              ],
-                            ],
-                          ),
-                        ),
-                      ],
-                      const SizedBox(height: Space.md),
-                      if (shown.isEmpty) Text(l10n.learnNoResults),
-                    ],
-                  ),
-                ),
-                ..._groups(shown),
-              ],
-            );
-          },
-        ),
-      ],
-    );
-  }
-
-  List<Widget> _groups(List<Rec> shown) {
-    final groupOf = widget.groupOf;
-    if (groupOf == null) return [_list(shown)];
-    final order = <String>[];
-    final byGroup = <String, List<Rec>>{};
-    for (final r in shown) {
-      final g = groupOf(r) ?? '';
-      if (!byGroup.containsKey(g)) order.add(g);
-      byGroup.putIfAbsent(g, () => []).add(r);
-    }
-    return [
-      for (final g in order) ...[
-        if (g.isNotEmpty)
-          SliverToBoxAdapter(
-            child: Padding(
-              padding: const EdgeInsets.only(top: Space.md, bottom: Space.xs),
-              child: Text(g, style: context.text.titleSmall),
-            ),
-          ),
-        _list(byGroup[g]!),
-      ],
-    ];
-  }
-
-  Widget _list(List<Rec> rows) => SliverList.builder(
-    itemCount: rows.length,
-    itemBuilder: (c, i) => widget.tile(c, ref, rows[i]),
-  );
 }
 
 /// Opens a detail page. Details are pushed rather than routed because the

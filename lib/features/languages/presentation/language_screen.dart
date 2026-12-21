@@ -171,6 +171,18 @@ class _SectionTileState extends ConsumerState<_SectionTile> {
           backCode != widget.contentCode) {
         await store.download(backCode, backEntry, only: _firstFiles);
       }
+      // The levels come with the first section, once per language, in the
+      // same tap. A failure here does not undo the section: the screen
+      // asks again when it opens, and until then it browses as it always
+      // did, because organising content is never a condition for it.
+      final levels = m.levelFiles[widget.contentCode];
+      if (levels != null) {
+        try {
+          await store.downloadLevels(widget.contentCode, levels);
+        } on Object {
+          // Retried by levelIndexProvider; see above.
+        }
+      }
       ref.read(contentDiskProvider.notifier).changed();
       return true;
     } on Object catch (e) {
