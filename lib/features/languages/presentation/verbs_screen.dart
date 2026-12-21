@@ -6,6 +6,7 @@ import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../shared/widgets/async_value_view.dart';
 import '../application/learn_providers.dart';
+import '../data/content_store.dart';
 import '../domain/content_links.dart';
 import '../domain/content_manifest.dart';
 import '../domain/content_records.dart';
