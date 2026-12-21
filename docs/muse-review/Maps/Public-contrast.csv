@@ -1,0 +1,9 @@
+﻿source @ b50da9b1,token,background,white #FFFFFF,navy #0E1330,white 4.5:1,navy 4.5:1,scope
+AppAccents,green,#34B88A,2.5092,7.2492,Fail,Pass,opaque pair only
+AppAccents,blue,#3E94D8,3.2647,5.5715,Fail,Pass,opaque pair only
+AppAccents,aqua,#1FA6A0,2.9913,6.0809,Fail,Pass,opaque pair only
+AppAccents,violet,#7D70E0,3.9878,4.5613,Fail,Pass,opaque pair only
+AppAccents,rose,#D9689A,3.2827,5.5410,Fail,Pass,opaque pair only
+AppAccents,amber,#E8A13A,2.1897,8.3068,Fail,Pass,opaque pair only
+ChipInk,selectedFrom,#34B88A,2.5092,7.2492,Fail,Pass,selected fill
+ChipInk,selectedTo,#2FAE83,2.7989,6.4989,Fail,Pass,"test constant, not selected fill"
