@@ -138,7 +138,7 @@ class LearningRepository {
             back: back.trim(),
             tags: Value(tags.trim()),
             contentKey: Value(key),
-            contentVersion: Value(contentVersion > 0 ? contentVersion : old?.contentVersion ?? 0),
+            contentVersion: Value(contentVersion > 0 ? contentVersion : 0),
             createdAt: now,
             updatedAt: now,
           ),
