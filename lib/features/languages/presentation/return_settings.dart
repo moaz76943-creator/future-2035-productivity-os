@@ -106,7 +106,10 @@ class ReturnSettingsTiles extends ConsumerWidget {
                     key: Key('settings-return-goal-$m'),
                     // Zero is a real choice with its own words, not a goal
                     // of nothing the card would report as failure.
-                    label: Text(m == 0 ? l10n.settingsGoalOff : l10n.settingsMinutesValue(m)),
+                    // Bare numbers: the title above already says minutes a
+                    // day, and "30 min" here would echo a stepper elsewhere
+                    // on this screen word for word.
+                    label: Text(m == 0 ? l10n.settingsGoalOff : '$m'),
                     selected: state.goalMinutes == m,
                     onSelected: (_) => unawaited(controller.configure(goalMinutes: m)),
                   ),
