@@ -41,7 +41,8 @@ void main() {
         isNull,
       );
       final ok = pair('synonyms_antonyms', {'a': 'froh', 'b': 'freudig', 'type': 'synonym'});
-      expect(ok?.caption, 'synonym');
+      // The caption is written in the meaning language, not left as a code.
+      expect(ok?.caption, 'كلمات مترادفة');
     });
 
     test('a number says which form it wants', () {
@@ -53,7 +54,7 @@ void main() {
         'gender': 'f',
       });
       expect(p?.prompt, contains('1'));
-      expect(p?.prompt, contains('f'));
+      expect(p?.prompt, contains('مؤنث'));
     });
 
     test('an adposition is blanked only where the sentence contains it', () {

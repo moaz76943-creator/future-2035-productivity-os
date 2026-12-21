@@ -1264,7 +1264,7 @@
   "examSet": "Nastavi datum izpita",
   "examDate": "Datum izpita",
   "examToday": "Izpit je danes. Uspelo vam bo!",
-  "examInDays": "{count, plural, =1{Izpit jutri} two{Izpit čez {count} dneva} few{Izpit čez {count} dni} other{Izpit čez {count} d.}}",
+  "examInDays": "{count, plural, one{Izpit čez {count} dan} two{Izpit čez {count} dneva} few{Izpit čez {count} dni} other{Izpit čez {count} d.}}",
   "examNewPerDay": "{count, plural, one{naučite se {count} novo kartico na dan} two{naučite se {count} novi kartici na dan} few{naučite se {count} nove kartice na dan} other{naučite se {count} novih kartic na dan}}",
   "examAllLearnt": "vse kartice so naučene, nadaljujte s ponavljanjem",
   "examRaiseLimit": "Prikaži nove kartice na dan: {count}",

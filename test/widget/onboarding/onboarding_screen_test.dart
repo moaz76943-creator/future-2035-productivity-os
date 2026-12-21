@@ -89,6 +89,9 @@ void main() {
       await tester.tap(find.byKey(const ValueKey('onboard-next')));
       await settle(tester);
     }
+    // The English varieties pushed Arabic below the fold; scroll to it.
+    await tester.ensureVisible(find.byKey(const ValueKey('lang-ar')));
+    await settle(tester);
     await tester.tap(find.byKey(const ValueKey('lang-ar')));
     await settle(tester);
     expect(containerOf(tester, OnboardingScreen).read(settingsProvider).localeTag, 'ar');

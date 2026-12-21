@@ -75,16 +75,19 @@ jobs:
         if: matrix.shard == 0
         run: flutter analyze
       - name: Translations and licenses
-        if: matrix.shard == 0
+        if: ${{ !cancelled() && matrix.shard == 0 }}
         run: |
           python3 tool/check_l10n.py
           python3 tool/third_party_licenses.py --check
           python3 tool/check_file_size.py
           python3 tool/check_data_safety.py
       - name: Run unit tests
-        if: matrix.shard == 0
+        if: ${{ !cancelled() && matrix.shard == 0 }}
         run: flutter test test/unit --reporter expanded --concurrency=2 --timeout=2m
+      # !cancelled(): shard 0's widget tests used to vanish whenever a unit
+      # test was red, which is exactly when you need the whole picture.
       - name: Run widget tests
+        if: ${{ !cancelled() }}
         run: flutter test test/widget --reporter expanded --concurrency=2 --timeout=2m --total-shards=4 --shard-index=${{ matrix.shard }}
 
   apk:

@@ -2,18 +2,7 @@
 
 part of 'app_locales.dart';
 
-const _rtlDirectionKeys = {
-  'ar',
-  'ckb',
-  'dv',
-  'fa',
-  'pa-Arab',
-  'ps',
-  'sd',
-  'ug',
-  'ur',
-  'yi',
-};
+const _rtlDirectionKeys = {'ar', 'ckb', 'dv', 'fa', 'pa-Arab', 'ps', 'sd', 'ug', 'ur', 'yi'};
 
 /// Display order of the language picker (most used first).
 const _languages = <SupportedLanguage>[
@@ -154,11 +143,7 @@ const _languages = <SupportedLanguage>[
   ),
   SupportedLanguage(
     tag: 'zh-CN',
-    locale: Locale.fromSubtags(
-      languageCode: 'zh',
-      scriptCode: 'Hans',
-      countryCode: 'CN',
-    ),
+    locale: Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hans', countryCode: 'CN'),
     nativeName: '中文',
     englishName: 'Chinese (Simplified)',
     intlLocale: 'zh_CN',
@@ -166,11 +151,7 @@ const _languages = <SupportedLanguage>[
   ),
   SupportedLanguage(
     tag: 'zh-TW',
-    locale: Locale.fromSubtags(
-      languageCode: 'zh',
-      scriptCode: 'Hant',
-      countryCode: 'TW',
-    ),
+    locale: Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hant', countryCode: 'TW'),
     nativeName: '繁體中文',
     englishName: 'Chinese (Traditional)',
     intlLocale: 'zh_TW',
@@ -548,11 +529,7 @@ const _languages = <SupportedLanguage>[
   ),
   SupportedLanguage(
     tag: 'pa-Arab-PK',
-    locale: Locale.fromSubtags(
-      languageCode: 'pa',
-      scriptCode: 'Arab',
-      countryCode: 'PK',
-    ),
+    locale: Locale.fromSubtags(languageCode: 'pa', scriptCode: 'Arab', countryCode: 'PK'),
     nativeName: 'پنجابی (شاہ مکھی)',
     englishName: 'Punjabi (Pakistan, Shahmukhi)',
     intlLocale: 'pa_Arab_PK',
