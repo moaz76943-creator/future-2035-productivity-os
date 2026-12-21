@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -5,6 +7,8 @@ import '../../../app/localization/app_format.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../shared/widgets/module_scaffold.dart';
+import '../application/return_providers.dart';
+import '../data/return_repository.dart';
 import '../domain/content_manifest.dart';
 import '../domain/content_srs.dart';
 import '../domain/lesson_check.dart';
@@ -83,8 +87,16 @@ class _LessonPlayerState extends ConsumerState<LessonPlayer> {
   late var _index = widget.initialIndex.clamp(0, widget.items.length);
   var _answered = false;
   var _done = 0;
+  var _reviewsDone = 0;
   var _correct = 0;
   var _graded = 0;
+
+  /// Minted when the session starts, recorded when it ends. The id is what
+  /// makes the recording idempotent: a crash between finishing and saving,
+  /// or leaving twice, cannot count one lesson twice.
+  late final _return = ref.read(returnProvider.notifier);
+  late final _eventId = ref.read(returnRepositoryProvider).mintEventId('lesson');
+  final _session = Stopwatch()..start();
 
   /// Wrong options come from the whole section, and building that pool for
   /// fifteen thousand words once per lesson is enough.
@@ -95,7 +107,30 @@ class _LessonPlayerState extends ConsumerState<LessonPlayer> {
   @override
   void initState() {
     super.initState();
+    _return;
+    _eventId;
     if (!_finished) widget.onItemShown?.call(widget.items[_index].item);
+  }
+
+  @override
+  void dispose() {
+    _session.stop();
+    // Leaving early still counts what was really done; an empty session
+    // earns nothing, and the model refuses it even if this forgot to.
+    if (_done > 0) {
+      unawaited(
+        _return
+            .recordSession(
+              _eventId,
+              items: _done,
+              minutes: ReturnRepository.minutesOf(_session.elapsed),
+              reviews: _reviewsDone,
+              pair: (code: widget.args.contentCode, back: widget.args.backTag),
+            )
+            .catchError((Object _) {}),
+      );
+    }
+    super.dispose();
   }
 
   List<LessonPair> _pool(String section) => _pools.putIfAbsent(section, () {
@@ -156,6 +191,7 @@ class _LessonPlayerState extends ConsumerState<LessonPlayer> {
     setState(() {
       _answered = true;
       _done++;
+      if (widget.items[_index].review) _reviewsDone++;
       _correct += correct;
       _graded += total;
     });

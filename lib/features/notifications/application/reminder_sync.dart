@@ -13,6 +13,8 @@ import '../../flashcards/data/flashcards_repository.dart';
 import '../../flashcards/domain/card_game.dart';
 import '../../focus/application/focus_controller.dart';
 import '../../habits/application/habits_providers.dart';
+import '../../languages/application/return_providers.dart';
+import '../../languages/domain/daily_return.dart';
 import '../../prayer/application/prayer_providers.dart';
 import '../../prayer/presentation/prayer_labels.dart';
 import '../../settings/application/settings_providers.dart';
@@ -92,6 +94,9 @@ class ReminderSync {
       if (prev?.localeTag != next.localeTag) _lastLocaleTag = null;
       _schedule();
     });
+    // A finished session, a rest day or a changed reminder time all move
+    // the single come-back reminder, and studying must cancel today's.
+    _ref.listen(returnProvider, (_, _) => _schedule());
     try {
       _lifecycle = AppLifecycleListener(
         onResume: () {
@@ -175,6 +180,32 @@ class ReminderSync {
     }
   }
 
+  /// The return system's one next reminder (never throws). Off unless the
+  /// learner turned it on, silent after studying and on rest days, and a
+  /// passed moment gets no catch-up nag — all of that is
+  /// [ReturnState.reminder], tested where it lives. Here it only gains the
+  /// facts: how many cards are due, and whether a lesson exists to name.
+  Future<ReminderDecision?> _dailyReturn(DateTime now) async {
+    try {
+      final state = await _ref.read(returnProvider.future);
+      if (state.reminderMinute == null) return null;
+      final local = now.toLocal();
+      final due = await _ref.read(flashcardsRepositoryProvider).countDueAt(now);
+      final pair = await _ref.read(returnRepositoryProvider).lastPair();
+      final decision = state.reminder(
+        state.observe(civilOrdinal(local)),
+        local.hour * 60 + local.minute,
+        due,
+        lessonAvailable: pair != null,
+      );
+      // Tomorrow's lesson reminder would name a lesson a learner with no
+      // language does not have, so without one only due cards may speak.
+      return pair == null && decision?.kind != 'reviews' ? null : decision;
+    } on Object {
+      return null;
+    }
+  }
+
   Future<void> reconcile() async {
     if (_disposed) return;
     if (_tasks == null || _events == null || _habits == null || !_reviewLoaded) return;
@@ -198,6 +229,7 @@ class ReminderSync {
         earliestReviewDue: _reviewDue,
         dailyRoundReady: roundReady,
         morningBrief: await _morningBrief(settings, now, l10n),
+        dailyReturn: await _dailyReturn(now),
         prayers: settings.prayer.reminders
             ? [
                 for (final (p, at) in upcomingPrayers(settings.prayer, now))

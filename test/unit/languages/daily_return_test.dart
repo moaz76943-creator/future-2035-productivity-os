@@ -23,7 +23,7 @@ void main() {
     final s = ReturnState();
     s.record('a', civilOrdinal(DateTime(2026, 12, 21, 23, 59, 59)),
         items: 1, minutes: 5);
-    s.record('b', civilOrdinal(DateTime(2026, 12, 22, 0, 0, 0)),
+    s.record('b', civilOrdinal(DateTime(2026, 12, 22)),
         items: 1, minutes: 5);
     expect(s.streak(d(2026, 12, 22)).current, 2);
   });
@@ -71,7 +71,7 @@ void main() {
 
   test('goal zero is off; partial and done', () {
     expect(studied([0], goal: 0).goal(base).status, 'off');
-    final s = ReturnState(goalMinutes: 15);
+    final s = ReturnState();
     expect(s.goal(base).status, 'not_started');
     s.record('a', base, items: 2, minutes: 6);
     expect(s.goal(base).status, 'partial');
