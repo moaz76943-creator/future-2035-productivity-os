@@ -34,3 +34,26 @@ const leadSections = [
 /// promise what the content cannot yet do.
 String learnEntranceSubtitle(AppLocalizations l10n) =>
     '${[for (final s in leadSections) sectionName(l10n, s)].join(' · ')} …';
+
+/// The order the language screen shows its sections in.
+///
+/// Three different facts, kept apart on purpose. Supported is
+/// [ContentSection.values]: every one of them has a screen and a name in
+/// the app language, and a manifest id outside that list is dropped at
+/// parse time rather than shown as a row nobody can open. Available is
+/// what this language's manifest entry actually holds, which the tile
+/// says in place, with its size or its reason. Shown is this list, and it
+/// does not shrink when a section is unavailable, because a gap nobody
+/// can see looks like a bug and because a row that moves between
+/// languages cannot be learned by position.
+///
+/// The only row that ever leaves is listening without a voice on the
+/// phone, which was already the rule: four of the 81 have none at all,
+/// and a permanently grey row teaches nothing. Everything else keeps its
+/// enum order behind the lead four, so this change moves exactly one
+/// section, stories, from seventeenth to fourth.
+List<ContentSection> languageDisplaySections({required bool voice}) => [
+  ...leadSections,
+  for (final s in ContentSection.values)
+    if (!leadSections.contains(s) && (s != ContentSection.listening || voice)) s,
+];

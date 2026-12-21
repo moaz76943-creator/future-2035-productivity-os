@@ -83,6 +83,10 @@ class DecksScreen extends ConsumerWidget {
   }
 
   void _onMenu(BuildContext context, WidgetRef ref, String value) {
+    // The tiles at the foot of the list are the browsing entrance; this one
+    // costs no scrolling however many decks an organizer keeps, and it moves
+    // no deck down the page to do it.
+    if (value == 'learn') context.push(Routes.learn);
     if (value == 'starter') showStarterDecks(context);
     if (value == 'settings') context.push(Routes.settings);
     if (value == 'arrange') {

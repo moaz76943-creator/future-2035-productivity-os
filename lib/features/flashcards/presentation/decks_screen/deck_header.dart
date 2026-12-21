@@ -38,6 +38,12 @@ class _DecksHeader extends StatelessWidget {
           onSelected: onMenu,
           itemBuilder: (_) => [
             _menuItem(
+              const Key('learnMenuItem'),
+              'learn',
+              Icons.translate_rounded,
+              l10n.wordPacksTitle,
+            ),
+            _menuItem(
               const Key('starterDecksButton'),
               'starter',
               Icons.library_add_outlined,

@@ -17,6 +17,7 @@ import '../domain/content_manifest.dart';
 import '../domain/language_codes.dart';
 import '../domain/leech_treatment.dart';
 import 'learn_widgets.dart';
+import 'section_order.dart';
 import 'storage_screen.dart';
 
 /// One language and everything it offers, section by section.
@@ -60,10 +61,10 @@ class LanguageScreen extends ConsumerWidget {
             // voice for this language: four of the 81 have none at all, and
             // a permanently grey row teaches nothing.
             final voice = ref.watch(voiceAvailableProvider(tag)).value ?? true;
-            final shown = [
-              for (final s in ContentSection.values)
-                if (s != ContentSection.listening || voice) s,
-            ];
+            // Words, sentences, verbs, stories, then the rest in their old
+            // order: the entrance names those four, so they are the first
+            // four rows here (section_order.dart says why nothing drops).
+            final shown = languageDisplaySections(voice: voice);
             return SliverMainAxisGroup(
               slivers: [
                 if (ref.watch(contentStoreProvider).newerContentNeedsApp)
