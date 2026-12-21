@@ -207,6 +207,9 @@ class _NotificationsSection extends ConsumerWidget {
               ? (v) => set((c) => c.copyWith(dailyRoundReminderOn: v))
               : null,
         ),
+        // Come back tomorrow, the weekly rest day and the daily goal.
+        // Off until the learner turns it on; see return_settings.dart.
+        ReturnSettingsTiles(notificationsEnabled: s.notificationsEnabled),
         SwitchListTile(
           key: const Key('settings-morning-brief'),
           secondary: const Icon(Icons.wb_sunny_outlined),

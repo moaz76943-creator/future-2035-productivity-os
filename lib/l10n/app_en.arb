@@ -7923,5 +7923,122 @@
   "learnRelatedGrammar": "Related grammar",
   "@learnRelatedGrammar": {
     "description": "Heading at the end of a grammar card, above the near-neighbour cards the data links it to."
+  },
+  "todayTitle": "Today",
+  "@todayTitle": {
+    "description": "Heading of the today card on the first screen: due cards, today's lesson and one optional drill, with no countdown and no pressure anywhere in it."
+  },
+  "todayReviewsDue": "{count, plural, =1{Review 1 card} other{Review {count} cards}}",
+  "@todayReviewsDue": {
+    "description": "The reviews step of today, capped to a kind dose after days away. Count is the cards shown now, not the whole backlog.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "todayReviewsDeferred": "{count, plural, =1{1 more will wait for your next session.} other{{count} more will wait for your next sessions.}}",
+  "@todayReviewsDeferred": {
+    "description": "Due cards beyond today's dose. They wait; nothing is lost and nothing is overdue in tone.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "todayLesson": "Today's lesson · {count} new · about {minutes} min",
+  "@todayLesson": {
+    "description": "Today's lesson step: new items in the real daily-path plan and about how many minutes the whole lesson takes.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "todayDrillOptional": "Extra practice, if you like: {section}",
+  "@todayDrillOptional": {
+    "description": "One optional practice section, chosen by a fixed rotation by date. It is an invitation, never a duty, and section is already the localized section name.",
+    "placeholders": {
+      "section": {
+        "type": "String"
+      }
+    }
+  },
+  "todayGoalProgress": "{minutes} of {target} minutes today",
+  "@todayGoalProgress": {
+    "description": "Minutes studied today toward the daily goal the learner chose. Hidden when the goal is off.",
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "todayGoalDone": "Today's goal is done. Anything more is a bonus, not a duty.",
+  "@todayGoalDone": {
+    "description": "The daily goal is met. More study is welcome and never owed."
+  },
+  "todayStreakDays": "{count, plural, =1{1 study day} other{{count} study days in a row}}",
+  "@todayStreakDays": {
+    "description": "Study days in a row, said as a plain fact beside the today heading. There is no flame icon and no warning colour; rest pauses the run and a broken run deletes nothing.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "todayRest": "Today is a rest day. Your progress stays exactly as it is.",
+  "@todayRest": {
+    "description": "Today is a declared rest day. It reads as rest, not as failure, and progress stays exactly as it is."
+  },
+  "todayMarkRest": "Make today a rest day",
+  "@todayMarkRest": {
+    "description": "Quiet button on the today card that declares today a rest day before any study."
+  },
+  "todayComeback": "Welcome back. A smaller dose today, so the pile doesn't decide for you.",
+  "@todayComeback": {
+    "description": "Note after an absence: a smaller dose today, so the backlog does not decide for the learner."
+  },
+  "reminderReviewsTitle": "Your cards are ready",
+  "@reminderReviewsTitle": {
+    "description": "Title of the single opt-in come-back reminder when cards are due."
+  },
+  "reminderReviewsBody": "{count, plural, =1{1 card is due for review.} other{{count} cards are due for review.}}",
+  "@reminderReviewsBody": {
+    "description": "Body of that reminder. At most one a day, only at the chosen time, never after studying or on a rest day.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderLessonTitle": "Today's lesson is ready",
+  "@reminderLessonTitle": {
+    "description": "Title of the single opt-in come-back reminder when no cards are due but a lesson waits."
+  },
+  "reminderLessonBody": "A short lesson whenever it suits you today.",
+  "@reminderLessonBody": {
+    "description": "Body of that reminder: a short lesson whenever it suits the learner today."
+  },
+  "settingsReminder": "Daily reminder",
+  "@settingsReminder": {
+    "description": "Settings switch for the daily come-back reminder. It starts off and only this switch turns it on."
+  },
+  "settingsReminderNote": "One reminder a day at the time you choose, and none on days you've already studied or set aside for rest.",
+  "@settingsReminderNote": {
+    "description": "What the reminder promises: one a day at the chosen time, and silence on days already studied or set aside for rest."
+  },
+  "settingsRestWeekday": "Weekly rest day",
+  "@settingsRestWeekday": {
+    "description": "Optional weekly rest day, picked from weekday chips. Tapping the chosen day again clears it."
+  },
+  "settingsGoalOff": "No daily goal",
+  "@settingsGoalOff": {
+    "description": "The zero choice of the daily goal. Off is a real choice, not a goal of nothing."
   }
 }

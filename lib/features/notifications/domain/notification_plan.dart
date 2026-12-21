@@ -1,5 +1,6 @@
 import '../../../app/routing/routes.dart';
 import '../../../l10n/gen/app_localizations.dart';
+import '../../languages/domain/daily_return.dart';
 import '../../settings/data/settings_repository.dart';
 import 'notification_ids.dart';
 
@@ -206,6 +207,35 @@ abstract final class NotificationPlanner {
           payload: Routes.home,
         ),
       );
+    }
+
+    // Come back tomorrow: at most one, never repeating. A daily repeat
+    // cannot know the learner already studied, and this planner runs again
+    // on every open and every finished session, which is exactly what
+    // cancels today's reminder and decides the next one. The time is the
+    // learner's own choice, so quiet hours do not overrule it, the same
+    // rule the morning summary follows.
+    final back = inputs.dailyReturn;
+    if (back != null) {
+      final day = ordinalDate(back.date);
+      final at = _atMinute(DateTime(day.year, day.month, day.day), back.minute);
+      if (at.isAfter(localNow)) {
+        once.add(
+          PlannedNotification(
+            id: NotificationIds.dailyReturn,
+            channel: NotificationChannelKind.reminders,
+            title: back.kind == 'reviews'
+                ? l10n.reminderReviewsTitle
+                : l10n.reminderLessonTitle,
+            body: back.kind == 'reviews'
+                ? l10n.reminderReviewsBody(back.due)
+                : l10n.reminderLessonBody,
+            at: at,
+            repeat: NotificationRepeat.none,
+            payload: Routes.home,
+          ),
+        );
+      }
     }
 
     // Prayer times: exact, also inside quiet hours (Fajr usually is).
