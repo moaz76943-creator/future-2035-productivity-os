@@ -8,6 +8,8 @@
 /// field must not break an app that predates it.
 library;
 
+import 'sentence_verb_links.dart';
+
 String? _s(Map<String, dynamic> j, String k) {
   final v = j[k];
   return v is String && v.isNotEmpty ? v : null;
@@ -92,6 +94,7 @@ class SentenceItem {
     this.register,
     this.registerNote,
     this.meaning,
+    this.verbLinks = const [],
   });
 
   final String id;
@@ -107,6 +110,11 @@ class SentenceItem {
   final String? registerNote;
   final String? meaning;
 
+  /// The verb cells this sentence proves, usually none. Absence is the
+  /// ordinary case and renders as absence; see sentence_verb_links.dart
+  /// for what a link has to prove before it may exist.
+  final List<SentenceVerbLink> verbLinks;
+
   SentenceItem withMeaning(String? m) => SentenceItem(
     id: id,
     text: text,
@@ -116,6 +124,7 @@ class SentenceItem {
     register: register,
     registerNote: registerNote,
     meaning: m,
+    verbLinks: verbLinks,
   );
 
   static SentenceItem? parse(Map<String, dynamic> j) {
@@ -130,6 +139,7 @@ class SentenceItem {
       grammarTag: _s(j, 'grammar_tag'),
       register: _s(j, 'register'),
       registerNote: _s(j, 'register_note'),
+      verbLinks: sentenceVerbLinks(j),
     );
   }
 }
