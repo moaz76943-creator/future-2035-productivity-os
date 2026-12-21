@@ -28,7 +28,7 @@ Rec row(String section, String id, int level, {int unit = 1, int order = 1, Stri
   'unit': unit,
   'order': order,
   'basis': 'cefr_authored',
-  if (group != null) 'group': group,
+  'group': ?group,
 };
 
 const definitions = [

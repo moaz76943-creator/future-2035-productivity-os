@@ -72,7 +72,7 @@ void main() {
   }
 
   testWidgets('all is the landing, and the library is named beside it', (tester) async {
-    await pump(tester);
+    final env = await pump(tester);
     for (final id in ['W1', 'W2', 'W3', 'W4']) {
       expect(find.byKey(Key('row_$id')), findsOneWidget);
     }
@@ -81,6 +81,7 @@ void main() {
     // Levels this section has nothing at get no chip at all.
     expect(find.byKey(const Key('learnLevels_words_3')), findsNothing);
     expect(find.byKey(const Key('learnLevels_words_5')), findsNothing);
+    await closeEnv(tester, env);
   });
 
   testWidgets('a chosen level filters, is saved for the language, and search still sees all', (
@@ -115,23 +116,26 @@ void main() {
     await tester.runAsync(() async {
       expect(await env.db.readValue(browseLevelKey('de')), isNull);
     });
+    await closeEnv(tester, env);
   });
 
   testWidgets('Arabic gets its own names, right to left', (tester) async {
-    await pump(tester, locale: 'ar');
+    final env = await pump(tester, locale: 'ar');
     expect(find.textContaining('المكتبة الموسّعة'), findsOneWidget);
     expect(find.textContaining('الأساس'), findsOneWidget);
     expect(
       Directionality.of(tester.element(find.byKey(const Key('learnLevelsAll_words')))),
       TextDirection.rtl,
     );
+    await closeEnv(tester, env);
   });
 
   testWidgets('content downloaded before levels still opens whole', (tester) async {
-    await pump(tester, levels: false);
+    final env = await pump(tester, levels: false);
     for (final id in ['W1', 'W2', 'W3', 'W4']) {
       expect(find.byKey(Key('row_$id')), findsOneWidget);
     }
     expect(find.byKey(const Key('learnLevelsAll_words')), findsNothing);
+    await closeEnv(tester, env);
   });
 }
