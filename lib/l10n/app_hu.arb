@@ -1654,5 +1654,18 @@
   "learnTextWords": "Szavak ehhez a szöveghez",
   "learnTextWordsNote": "Egy szó lehet, hogy nem pontosan ebben az alakban szerepel a szövegben.",
   "learnTextGrammar": "Nyelvtan ehhez a szöveghez",
-  "learnRelatedGrammar": "Kapcsolódó nyelvtan"
+  "learnRelatedGrammar": "Kapcsolódó nyelvtan",
+  "learnLevelFoundation": "Alapok",
+  "learnLevelBuilding": "Építkezés",
+  "learnLevelExpanding": "Bővítés",
+  "learnLevelMastery": "Magabiztosság",
+  "learnLevelAdvanced": "Haladó",
+  "learnLevelLibrary": "Bővített könyvtár",
+  "learnLevelFoundationHint": "Az első szavak, mondatok és betűk; minden nyelv itt kezdődik",
+  "learnLevelBuildingHint": "Egész hétköznapi helyzetek: boltok, közlekedés, otthon és egyszerű munka",
+  "learnLevelExpandingHint": "Vélemények, indokok és tervek; az ismeretlennel is boldogulsz, nem csak a bemagolttal",
+  "learnLevelMasteryHint": "Pontosság, jelentésárnyalatok és hosszabb szövegek fejben fordítás nélkül",
+  "learnLevelAdvancedHint": "A legpontosabb anyag, amit írtunk: szólások, elöljárószók, finom hibák és széles szókincs",
+  "learnLevelLibraryHint": "Minden, ami az úton kívül esik, szabadon böngészhető és kereshető, amikor csak szeretnéd",
+  "learnLevelUnit": "Egység {unit} · {from}–{to}"
 }

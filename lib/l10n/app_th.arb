@@ -1654,5 +1654,18 @@
   "learnTextWords": "คำศัพท์ของบทอ่านนี้",
   "learnTextWordsNote": "คำบางคำอาจไม่ได้อยู่ในบทอ่านในรูปนี้เป๊ะ ๆ",
   "learnTextGrammar": "ไวยากรณ์ของบทอ่านนี้",
-  "learnRelatedGrammar": "ไวยากรณ์ที่เกี่ยวข้อง"
+  "learnRelatedGrammar": "ไวยากรณ์ที่เกี่ยวข้อง",
+  "learnLevelFoundation": "พื้นฐาน",
+  "learnLevelBuilding": "การสร้าง",
+  "learnLevelExpanding": "การขยาย",
+  "learnLevelMastery": "ความชำนาญ",
+  "learnLevelAdvanced": "ขั้นสูง",
+  "learnLevelLibrary": "คลังเพิ่มเติม",
+  "learnLevelFoundationHint": "คำ ประโยค และตัวอักษรแรก ทุกภาษาเริ่มที่นี่",
+  "learnLevelBuildingHint": "สถานการณ์ในชีวิตประจำวันแบบครบถ้วน ร้านค้า การเดินทาง บ้าน และงานง่าย ๆ",
+  "learnLevelExpandingHint": "ความคิดเห็น เหตุผล และแผน คุณรับมือกับสิ่งที่ไม่คุ้นได้ ไม่ใช่แค่สิ่งที่ท่องจำมา",
+  "learnLevelMasteryHint": "ความแม่นยำ ความต่างเล็กน้อยของความหมาย และข้อความที่ยาวขึ้นโดยไม่ต้องแปลในใจ",
+  "learnLevelAdvancedHint": "เนื้อหาที่แม่นยำที่สุดที่เราเขียน สำนวน คำบุพบท ข้อผิดพลาดเล็ก ๆ และคำศัพท์ที่กว้าง",
+  "learnLevelLibraryHint": "ทุกอย่างที่อยู่นอกเส้นทาง เปิดให้เลื่อนดูและค้นหาได้ทุกเมื่อที่คุณต้องการ",
+  "learnLevelUnit": "หน่วยที่ {unit} · {from}–{to}"
 }

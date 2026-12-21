@@ -1654,5 +1654,18 @@
   "learnTextWords": "Kata untuk teks ini",
   "learnTextWordsNote": "Suatu kata mungkin tidak muncul dalam teks persis dalam bentuk ini.",
   "learnTextGrammar": "Tata bahasa untuk teks ini",
-  "learnRelatedGrammar": "Tata bahasa terkait"
+  "learnRelatedGrammar": "Tata bahasa terkait",
+  "learnLevelFoundation": "Fondasi",
+  "learnLevelBuilding": "Pembangunan",
+  "learnLevelExpanding": "Perluasan",
+  "learnLevelMastery": "Penguasaan",
+  "learnLevelAdvanced": "Lanjutan",
+  "learnLevelLibrary": "Perpustakaan diperluas",
+  "learnLevelFoundationHint": "Kata, kalimat, dan huruf pertama; setiap bahasa dimulai di sini",
+  "learnLevelBuildingHint": "Situasi sehari-hari secara utuh: toko, transportasi, rumah, dan pekerjaan sederhana",
+  "learnLevelExpandingHint": "Pendapat, alasan, dan rencana; Anda mengatasi yang tidak dikenal, bukan hanya yang dihafal",
+  "learnLevelMasteryHint": "Ketepatan, nuansa makna, dan teks yang lebih panjang tanpa menerjemahkan dalam pikiran",
+  "learnLevelAdvancedHint": "Materi paling tepat yang kami tulis: idiom, kata depan, kesalahan halus, dan kosakata yang luas",
+  "learnLevelLibraryHint": "Semua yang berada di luar jalur, terbuka untuk dijelajahi dan dicari kapan pun Anda mau",
+  "learnLevelUnit": "Unit {unit} · {from}–{to}"
 }

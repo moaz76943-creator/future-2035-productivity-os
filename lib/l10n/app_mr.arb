@@ -1654,5 +1654,18 @@
   "learnTextWords": "या पाठातील शब्द",
   "learnTextWordsNote": "एखादा शब्द पाठात नेमका याच रूपात असेलच असं नाही.",
   "learnTextGrammar": "या पाठातील व्याकरण",
-  "learnRelatedGrammar": "संबंधित व्याकरण"
+  "learnRelatedGrammar": "संबंधित व्याकरण",
+  "learnLevelFoundation": "पाया",
+  "learnLevelBuilding": "बांधणी",
+  "learnLevelExpanding": "विस्तार",
+  "learnLevelMastery": "कौशल्य",
+  "learnLevelAdvanced": "प्रगत",
+  "learnLevelLibrary": "विस्तारित ग्रंथालय",
+  "learnLevelFoundationHint": "पहिले शब्द, वाक्ये आणि अक्षरे; प्रत्येक भाषा इथूनच सुरू होते",
+  "learnLevelBuildingHint": "संपूर्ण रोजच्या परिस्थिती: दुकाने, वाहतूक, घर आणि सोपे काम",
+  "learnLevelExpandingHint": "मते, कारणे आणि योजना; तुम्ही फक्त पाठ केलेलेच नाही, तर अनोळखीही हाताळू शकता",
+  "learnLevelMasteryHint": "अचूकता, अर्थातील बारीक फरक आणि मनात भाषांतर न करता वाचायचे लांब पाठ",
+  "learnLevelAdvancedHint": "आम्ही लिहिलेले सर्वात अचूक साहित्य: वाक्प्रचार, शब्दयोगी अव्यये, बारीक चुका आणि विस्तृत शब्दसंग्रह",
+  "learnLevelLibraryHint": "मार्गाबाहेरचे सर्व काही, तुम्हाला हवे तेव्हा पाहण्यासाठी आणि शोधण्यासाठी खुले",
+  "learnLevelUnit": "घटक {unit} · {from}–{to}"
 }

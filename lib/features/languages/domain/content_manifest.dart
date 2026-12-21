@@ -8,6 +8,8 @@
 /// downloading anything to find out.
 library;
 
+import 'content_levels.dart';
+
 /// The thirteen content sections, then the additions that travel as packs.
 ///
 /// Letters, exercises, listening, stories and goal tracks are sections in
@@ -191,6 +193,8 @@ class ContentManifest {
     required this.concepts,
     required this.languages,
     this.dialectFamilies = const [],
+    this.levelDefinitions = const [],
+    this.levelFiles = const {},
   });
 
   /// Content version, recorded on cards and progress taken from it.
@@ -216,6 +220,29 @@ class ContentManifest {
   /// The seven measured families, empty in a manifest built before them.
   final List<DialectFamily> dialectFamilies;
 
+  /// The six browsing levels' names and hints, once at the top of the
+  /// manifest rather than repeated per language. Empty in a manifest
+  /// built before levels, and the screens then show the content exactly
+  /// as they did before rather than inventing names.
+  final List<LevelDefinition> levelDefinitions;
+
+  /// Content code -> that language's level assignments file.
+  ///
+  /// The builder writes it into the language's entry in the same shape as
+  /// an addition section (`levels`, with records, bytes and sha256, and
+  /// no explanation language, because assignments explain nothing), and
+  /// it is parsed here rather than as a [ContentSection] on purpose:
+  /// levels are not material a learner opens. An enum value would put a
+  /// row on the language screen, ask for a name in 81 files and a screen
+  /// behind it, and the thing behind it would be a table of ids.
+  final Map<String, ContentFile> levelFiles;
+
+  /// True where this manifest can organise [contentCode] by level. Both
+  /// halves have to be there: a file without names would label chips
+  /// with bare numbers, and names without a file assign nothing.
+  bool hasLevels(String contentCode) =>
+      levelDefinitions.length == 6 && levelFiles.containsKey(contentCode);
+
   Map<ContentSection, SectionEntry> of(String contentCode) => languages[contentCode] ?? const {};
 
   /// The family [contentCode] belongs to, or null. Most languages have no
@@ -238,6 +265,7 @@ class ContentManifest {
           if (e.value is List) '${e.key}': [for (final v in e.value as List) '$v'],
     };
     final languages = <String, Map<ContentSection, SectionEntry>>{};
+    final levelFiles = <String, ContentFile>{};
     final raw = j['languages'];
     if (raw is Map) {
       for (final lang in raw.entries) {
@@ -275,6 +303,11 @@ class ContentManifest {
             pilot: entry['pilot'] == true,
           );
         }
+        // The assignments file, in the additions' shape. A file whose
+        // checksum did not parse is dropped whole, exactly as a section
+        // is: levels the app cannot verify are levels it does not show.
+        final levels = ContentFile.parse((lang.value as Map)['levels']);
+        if (levels != null) levelFiles['${lang.key}'] = levels;
         languages['${lang.key}'] = sections;
       }
     }
@@ -285,6 +318,8 @@ class ContentManifest {
       concepts: j['shared'] is Map ? ContentFile.parse((j['shared'] as Map)['concepts']) : null,
       languages: languages,
       dialectFamilies: _families(j['shared']),
+      levelDefinitions: LevelDefinition.parseAll(j['levels']),
+      levelFiles: levelFiles,
     );
   }
 

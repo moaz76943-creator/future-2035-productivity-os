@@ -1654,5 +1654,18 @@
   "learnTextWords": "Fjalë për këtë tekst",
   "learnTextWordsNote": "Një fjalë mund të mos shfaqet në tekst pikërisht në këtë formë.",
   "learnTextGrammar": "Gramatikë për këtë tekst",
-  "learnRelatedGrammar": "Gramatikë e lidhur"
+  "learnRelatedGrammar": "Gramatikë e lidhur",
+  "learnLevelFoundation": "Baza",
+  "learnLevelBuilding": "Ndërtimi",
+  "learnLevelExpanding": "Zgjerimi",
+  "learnLevelMastery": "Zotërimi",
+  "learnLevelAdvanced": "I avancuar",
+  "learnLevelLibrary": "Biblioteka e zgjeruar",
+  "learnLevelFoundationHint": "Fjalët, fjalitë dhe shkronjat e para; çdo gjuhë fillon këtu",
+  "learnLevelBuildingHint": "Situata të plota të përditshme: dyqane, transport, shtëpi dhe punë e thjeshtë",
+  "learnLevelExpandingHint": "Mendime, arsye dhe plane; ia del edhe me të panjohurën, jo vetëm me të mësuarën përmendësh",
+  "learnLevelMasteryHint": "Saktësi, nuanca kuptimi dhe tekste më të gjata pa përkthyer në mendje",
+  "learnLevelAdvancedHint": "Materiali më i saktë që kemi shkruar: shprehje, parafjalë, gabime të holla dhe një fjalor i gjerë",
+  "learnLevelLibraryHint": "Gjithçka jashtë shtegut, e hapur për ta shfletuar dhe kërkuar kur të duash",
+  "learnLevelUnit": "Njësia {unit} · {from}–{to}"
 }

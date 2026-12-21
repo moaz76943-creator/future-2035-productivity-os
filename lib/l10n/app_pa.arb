@@ -1654,5 +1654,18 @@
   "learnTextWords": "ਇਸ ਪਾਠ ਦੇ ਸ਼ਬਦ",
   "learnTextWordsNote": "ਕੋਈ ਸ਼ਬਦ ਪਾਠ ਵਿੱਚ ਠੀਕ ਇਸੇ ਰੂਪ ਵਿੱਚ ਨਾ ਵੀ ਹੋਵੇ।",
   "learnTextGrammar": "ਇਸ ਪਾਠ ਦਾ ਵਿਆਕਰਨ",
-  "learnRelatedGrammar": "ਸੰਬੰਧਤ ਵਿਆਕਰਨ"
+  "learnRelatedGrammar": "ਸੰਬੰਧਤ ਵਿਆਕਰਨ",
+  "learnLevelFoundation": "ਨੀਂਹ",
+  "learnLevelBuilding": "ਉਸਾਰੀ",
+  "learnLevelExpanding": "ਵਿਸਤਾਰ",
+  "learnLevelMastery": "ਮੁਹਾਰਤ",
+  "learnLevelAdvanced": "ਉੱਨਤ",
+  "learnLevelLibrary": "ਵਿਸਤ੍ਰਿਤ ਲਾਇਬ੍ਰੇਰੀ",
+  "learnLevelFoundationHint": "ਪਹਿਲੇ ਸ਼ਬਦ, ਵਾਕ ਅਤੇ ਅੱਖਰ; ਹਰ ਭਾਸ਼ਾ ਇੱਥੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ",
+  "learnLevelBuildingHint": "ਪੂਰੀਆਂ ਰੋਜ਼ਾਨਾ ਸਥਿਤੀਆਂ: ਦੁਕਾਨਾਂ, ਆਵਾਜਾਈ, ਘਰ ਅਤੇ ਸੌਖਾ ਕੰਮ",
+  "learnLevelExpandingHint": "ਰਾਏ, ਕਾਰਨ ਅਤੇ ਯੋਜਨਾਵਾਂ; ਤੁਸੀਂ ਸਿਰਫ਼ ਰੱਟੇ ਹੋਏ ਨਾਲ ਹੀ ਨਹੀਂ, ਅਣਜਾਣ ਨਾਲ ਵੀ ਨਿਬੜ ਸਕਦੇ ਹੋ",
+  "learnLevelMasteryHint": "ਸਟੀਕਤਾ, ਅਰਥ ਦੇ ਬਾਰੀਕ ਫ਼ਰਕ ਅਤੇ ਮਨ ਵਿੱਚ ਅਨੁਵਾਦ ਕੀਤੇ ਬਿਨਾਂ ਲੰਮੇ ਪਾਠ",
+  "learnLevelAdvancedHint": "ਸਾਡੀ ਲਿਖੀ ਸਭ ਤੋਂ ਸਟੀਕ ਸਮੱਗਰੀ: ਮੁਹਾਵਰੇ, ਸੰਬੰਧਕ, ਬਾਰੀਕ ਗ਼ਲਤੀਆਂ ਅਤੇ ਵਿਸ਼ਾਲ ਸ਼ਬਦਾਵਲੀ",
+  "learnLevelLibraryHint": "ਰਾਹ ਤੋਂ ਬਾਹਰ ਦਾ ਸਭ ਕੁਝ, ਜਦੋਂ ਚਾਹੋ ਦੇਖਣ ਅਤੇ ਖੋਜਣ ਲਈ ਖੁੱਲ੍ਹਾ",
+  "learnLevelUnit": "ਇਕਾਈ {unit} · {from}–{to}"
 }

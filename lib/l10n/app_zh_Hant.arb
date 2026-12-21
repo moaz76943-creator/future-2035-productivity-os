@@ -1654,5 +1654,18 @@
   "learnTextWords": "這篇文章的單字",
   "learnTextWordsNote": "單字在文章裡不一定以這個形式出現。",
   "learnTextGrammar": "這篇文章的文法",
-  "learnRelatedGrammar": "相關文法"
+  "learnRelatedGrammar": "相關文法",
+  "learnLevelFoundation": "基礎",
+  "learnLevelBuilding": "建構",
+  "learnLevelExpanding": "擴展",
+  "learnLevelMastery": "熟練",
+  "learnLevelAdvanced": "進階",
+  "learnLevelLibrary": "擴充書庫",
+  "learnLevelFoundationHint": "最初的單字、句子和字母；每種語言都從這裡開始",
+  "learnLevelBuildingHint": "完整的日常場景：商店、交通、家庭和簡單的工作",
+  "learnLevelExpandingHint": "觀點、理由和計畫；你能應對不熟悉的情況，而不只是背過的內容",
+  "learnLevelMasteryHint": "準確、含義的細微差別，以及不用在心裡翻譯就能讀的較長文章",
+  "learnLevelAdvancedHint": "我們寫過的最精確的內容：慣用語、介系詞、細微錯誤和廣泛的詞彙",
+  "learnLevelLibraryHint": "路徑之外的一切，隨時可以瀏覽和搜尋",
+  "learnLevelUnit": "單元 {unit} · {from}–{to}"
 }

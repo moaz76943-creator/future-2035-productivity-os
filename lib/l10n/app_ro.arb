@@ -1654,5 +1654,18 @@
   "learnTextWords": "Cuvinte pentru acest text",
   "learnTextWordsNote": "Un cuvânt poate să nu apară în text exact în această formă.",
   "learnTextGrammar": "Gramatică pentru acest text",
-  "learnRelatedGrammar": "Gramatică înrudită"
+  "learnRelatedGrammar": "Gramatică înrudită",
+  "learnLevelFoundation": "Bază",
+  "learnLevelBuilding": "Construire",
+  "learnLevelExpanding": "Extindere",
+  "learnLevelMastery": "Stăpânire",
+  "learnLevelAdvanced": "Avansat",
+  "learnLevelLibrary": "Bibliotecă extinsă",
+  "learnLevelFoundationHint": "Primele cuvinte, propoziții și litere; fiecare limbă începe aici",
+  "learnLevelBuildingHint": "Situații de zi cu zi întregi: magazine, transport, casă și muncă simplă",
+  "learnLevelExpandingHint": "Opinii, motive și planuri; te descurci și cu necunoscutul, nu doar cu ce ai memorat",
+  "learnLevelMasteryHint": "Precizie, nuanțe de sens și texte mai lungi fără să traduci în minte",
+  "learnLevelAdvancedHint": "Cel mai precis material pe care l-am scris: expresii, prepoziții, greșeli fine și un vocabular larg",
+  "learnLevelLibraryHint": "Tot ce rămâne în afara traseului, deschis de răsfoit și căutat oricând vrei",
+  "learnLevelUnit": "Unitatea {unit} · {from}–{to}"
 }

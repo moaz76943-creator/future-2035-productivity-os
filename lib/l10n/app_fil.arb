@@ -1654,5 +1654,18 @@
   "learnTextWords": "Mga salita para sa babasahing ito",
   "learnTextWordsNote": "Maaaring wala sa babasahin ang isang salita sa eksaktong anyong ito.",
   "learnTextGrammar": "Balarila para sa babasahing ito",
-  "learnRelatedGrammar": "Kaugnay na balarila"
+  "learnRelatedGrammar": "Kaugnay na balarila",
+  "learnLevelFoundation": "Pundasyon",
+  "learnLevelBuilding": "Pagbuo",
+  "learnLevelExpanding": "Pagpapalawak",
+  "learnLevelMastery": "Kahusayan",
+  "learnLevelAdvanced": "Mas Mataas",
+  "learnLevelLibrary": "Pinalawak na aklatan",
+  "learnLevelFoundationHint": "Ang mga unang salita, pangungusap at titik; dito nagsisimula ang bawat wika",
+  "learnLevelBuildingHint": "Buong pang-araw-araw na sitwasyon: tindahan, sasakyan, bahay at simpleng trabaho",
+  "learnLevelExpandingHint": "Mga opinyon, dahilan at plano; kaya mo ang hindi pamilyar, hindi lang ang namemorya",
+  "learnLevelMasteryHint": "Katumpakan, pinong pagkakaiba ng kahulugan at mas mahahabang teksto nang walang pagsasalin sa isip",
+  "learnLevelAdvancedHint": "Ang pinakatumpak na materyal na isinulat namin: mga idyoma, pang-ukol, pinong pagkakamali at malawak na bokabularyo",
+  "learnLevelLibraryHint": "Lahat ng lagpas sa landas, bukas na tingnan at hanapin anumang oras mo gusto",
+  "learnLevelUnit": "Yunit {unit} · {from}–{to}"
 }

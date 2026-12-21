@@ -1654,5 +1654,18 @@
   "learnTextWords": "Maneno ya matini hii",
   "learnTextWordsNote": "Neno linaweza lisiwepo katika matini kwa umbo hili hasa.",
   "learnTextGrammar": "Sarufi ya matini hii",
-  "learnRelatedGrammar": "Sarufi inayohusiana"
+  "learnRelatedGrammar": "Sarufi inayohusiana",
+  "learnLevelFoundation": "Msingi",
+  "learnLevelBuilding": "Ujenzi",
+  "learnLevelExpanding": "Upanuzi",
+  "learnLevelMastery": "Umahiri",
+  "learnLevelAdvanced": "Kiwango cha juu",
+  "learnLevelLibrary": "Maktaba iliyopanuliwa",
+  "learnLevelFoundationHint": "Maneno, sentensi na herufi za kwanza; kila lugha huanzia hapa",
+  "learnLevelBuildingHint": "Hali nzima za kila siku: maduka, usafiri, nyumbani na kazi rahisi",
+  "learnLevelExpandingHint": "Maoni, sababu na mipango; unaweza kushughulikia usichokijua, si ulichokariri tu",
+  "learnLevelMasteryHint": "Usahihi, tofauti ndogo za maana na maandishi marefu bila kutafsiri kichwani",
+  "learnLevelAdvancedHint": "Nyenzo sahihi zaidi tuliyoandika: nahau, vihusishi, makosa madogo na msamiati mpana",
+  "learnLevelLibraryHint": "Kila kitu kilicho nje ya njia, wazi kuangaliwa na kutafutwa wakati wowote unapotaka",
+  "learnLevelUnit": "Sehemu {unit} · {from}–{to}"
 }

@@ -1654,5 +1654,18 @@
   "learnTextWords": "Slová k tomuto textu",
   "learnTextWordsNote": "Slovo sa v texte nemusí vyskytovať presne v tomto tvare.",
   "learnTextGrammar": "Gramatika k tomuto textu",
-  "learnRelatedGrammar": "Súvisiaca gramatika"
+  "learnRelatedGrammar": "Súvisiaca gramatika",
+  "learnLevelFoundation": "Základ",
+  "learnLevelBuilding": "Stavanie",
+  "learnLevelExpanding": "Rozširovanie",
+  "learnLevelMastery": "Zvládnutie",
+  "learnLevelAdvanced": "Pokročilý",
+  "learnLevelLibrary": "Rozšírená knižnica",
+  "learnLevelFoundationHint": "Prvé slová, vety a písmená; každý jazyk sa začína tu",
+  "learnLevelBuildingHint": "Celé každodenné situácie: obchody, doprava, domov a jednoduchá práca",
+  "learnLevelExpandingHint": "Názory, dôvody a plány; poradíte si aj s neznámym, nielen s naučeným naspamäť",
+  "learnLevelMasteryHint": "Presnosť, odtiene významu a dlhšie texty bez prekladania v hlave",
+  "learnLevelAdvancedHint": "To najpresnejšie, čo sme napísali: idiómy, predložky, jemné chyby a široká slovná zásoba",
+  "learnLevelLibraryHint": "Všetko mimo cesty, otvorené na prezeranie a hľadanie, kedykoľvek budete chcieť",
+  "learnLevelUnit": "Lekcia {unit} · {from}–{to}"
 }

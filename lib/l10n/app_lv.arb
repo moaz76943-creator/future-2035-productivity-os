@@ -1654,5 +1654,18 @@
   "learnTextWords": "Šī teksta vārdi",
   "learnTextWordsNote": "Vārds tekstā var nebūt tieši šajā formā.",
   "learnTextGrammar": "Šī teksta gramatika",
-  "learnRelatedGrammar": "Saistītā gramatika"
+  "learnRelatedGrammar": "Saistītā gramatika",
+  "learnLevelFoundation": "Pamati",
+  "learnLevelBuilding": "Veidošana",
+  "learnLevelExpanding": "Paplašināšana",
+  "learnLevelMastery": "Meistarība",
+  "learnLevelAdvanced": "Augstākais līmenis",
+  "learnLevelLibrary": "Paplašinātā bibliotēka",
+  "learnLevelFoundationHint": "Pirmie vārdi, teikumi un burti; katra valoda sākas šeit",
+  "learnLevelBuildingHint": "Veselas ikdienas situācijas: veikali, transports, mājas un vienkāršs darbs",
+  "learnLevelExpandingHint": "Viedokļi, iemesli un plāni; jūs tiekat galā arī ar nepazīstamo, ne tikai ar iegaumēto",
+  "learnLevelMasteryHint": "Precizitāte, nozīmes nianses un garāki teksti, netulkojot galvā",
+  "learnLevelAdvancedHint": "Precīzākais materiāls, ko uzrakstījām: idiomas, prievārdi, smalkas kļūdas un plašs vārdu krājums",
+  "learnLevelLibraryHint": "Viss ārpus ceļa, atvērts pārlūkošanai un meklēšanai, kad vien vēlaties",
+  "learnLevelUnit": "Nodaļa {unit} · {from}–{to}"
 }

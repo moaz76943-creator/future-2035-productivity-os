@@ -1654,5 +1654,18 @@
   "learnTextWords": "Словы да гэтага тэксту",
   "learnTextWordsNote": "Слова можа не сустрэцца ў тэксце менавіта ў гэтай форме.",
   "learnTextGrammar": "Граматыка да гэтага тэксту",
-  "learnRelatedGrammar": "Звязаная граматыка"
+  "learnRelatedGrammar": "Звязаная граматыка",
+  "learnLevelFoundation": "Аснова",
+  "learnLevelBuilding": "Будаўніцтва",
+  "learnLevelExpanding": "Пашырэнне",
+  "learnLevelMastery": "Майстэрства",
+  "learnLevelAdvanced": "Прасунуты",
+  "learnLevelLibrary": "Пашыраная бібліятэка",
+  "learnLevelFoundationHint": "Першыя словы, сказы і літары; кожная мова пачынаецца тут",
+  "learnLevelBuildingHint": "Цэлыя штодзённыя сітуацыі: крамы, транспарт, дом і простая праца",
+  "learnLevelExpandingHint": "Думкі, прычыны і планы; вы спраўляецеся з незнаёмым, а не толькі з завучаным",
+  "learnLevelMasteryHint": "Дакладнасць, адценні значэння і даўжэйшыя тэксты без перакладу ў галаве",
+  "learnLevelAdvancedHint": "Самая дакладная матэрыя, якую мы напісалі: ідыёмы, прыназоўнікі, тонкія памылкі і шырокі слоўнік",
+  "learnLevelLibraryHint": "Усё па-за шляхам, адкрытае для прагляду і пошуку ў любы час",
+  "learnLevelUnit": "Раздзел {unit} · {from}–{to}"
 }

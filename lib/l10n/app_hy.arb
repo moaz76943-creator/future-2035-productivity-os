@@ -1654,5 +1654,18 @@
   "learnTextWords": "Այս տեքստի բառերը",
   "learnTextWordsNote": "Բառը կարող է տեքստում հենց այս ձևով չհանդիպել։",
   "learnTextGrammar": "Այս տեքստի քերականությունը",
-  "learnRelatedGrammar": "Առնչվող քերականություն"
+  "learnRelatedGrammar": "Առնչվող քերականություն",
+  "learnLevelFoundation": "Հիմք",
+  "learnLevelBuilding": "Կառուցում",
+  "learnLevelExpanding": "Ընդլայնում",
+  "learnLevelMastery": "Վարպետություն",
+  "learnLevelAdvanced": "Առաջադեմ",
+  "learnLevelLibrary": "Ընդլայնված գրադարան",
+  "learnLevelFoundationHint": "Առաջին բառերը, նախադասությունները և տառերը. յուրաքանչյուր լեզու այստեղից է սկսվում",
+  "learnLevelBuildingHint": "Ամբողջ առօրյա իրավիճակներ՝ խանութներ, տրանսպորտ, տուն և պարզ աշխատանք",
+  "learnLevelExpandingHint": "Կարծիքներ, պատճառներ և ծրագրեր. դուք գլուխ եք հանում նաև անծանոթից, ոչ միայն անգիր սովորածից",
+  "learnLevelMasteryHint": "Ճշգրտություն, իմաստի երանգներ և ավելի երկար տեքստեր՝ առանց մտքում թարգմանելու",
+  "learnLevelAdvancedHint": "Մեր գրած ամենաճշգրիտ նյութը՝ դարձվածքներ, նախդիրներ, նուրբ սխալներ և լայն բառապաշար",
+  "learnLevelLibraryHint": "Ճանապարհից դուրս մնացած ամեն ինչը՝ բաց թերթելու և փնտրելու համար, երբ ցանկանաք",
+  "learnLevelUnit": "Բաժին {unit} · {from}–{to}"
 }

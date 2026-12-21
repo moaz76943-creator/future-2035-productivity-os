@@ -1654,5 +1654,18 @@
   "learnTextWords": "Selle teksti sõnad",
   "learnTextWordsNote": "Sõna ei pruugi tekstis täpselt sel kujul esineda.",
   "learnTextGrammar": "Selle teksti grammatika",
-  "learnRelatedGrammar": "Seotud grammatika"
+  "learnRelatedGrammar": "Seotud grammatika",
+  "learnLevelFoundation": "Vundament",
+  "learnLevelBuilding": "Ehitamine",
+  "learnLevelExpanding": "Laiendamine",
+  "learnLevelMastery": "Meisterlikkus",
+  "learnLevelAdvanced": "Edasijõudnud",
+  "learnLevelLibrary": "Laiendatud raamatukogu",
+  "learnLevelFoundationHint": "Esimesed sõnad, laused ja tähed; iga keel algab siit",
+  "learnLevelBuildingHint": "Terved igapäevased olukorrad: poed, transport, kodu ja lihtne töö",
+  "learnLevelExpandingHint": "Arvamused, põhjused ja plaanid; saate hakkama ka tundmatuga, mitte ainult päheõpituga",
+  "learnLevelMasteryHint": "Täpsus, tähendusvarjundid ja pikemad tekstid ilma peas tõlkimata",
+  "learnLevelAdvancedHint": "Kõige täpsem materjal, mille kirjutasime: idioomid, eessõnad, peened vead ja lai sõnavara",
+  "learnLevelLibraryHint": "Kõik, mis jääb teest väljapoole, avatud sirvimiseks ja otsimiseks, millal soovite",
+  "learnLevelUnit": "Üksus {unit} · {from}–{to}"
 }

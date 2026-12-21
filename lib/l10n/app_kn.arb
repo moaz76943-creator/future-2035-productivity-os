@@ -1654,5 +1654,18 @@
   "learnTextWords": "ಈ ಪಾಠದ ಪದಗಳು",
   "learnTextWordsNote": "ಒಂದು ಪದ ಪಾಠದಲ್ಲಿ ನಿಖರವಾಗಿ ಇದೇ ರೂಪದಲ್ಲಿ ಇರದಿರಬಹುದು.",
   "learnTextGrammar": "ಈ ಪಾಠದ ವ್ಯಾಕರಣ",
-  "learnRelatedGrammar": "ಸಂಬಂಧಿಸಿದ ವ್ಯಾಕರಣ"
+  "learnRelatedGrammar": "ಸಂಬಂಧಿಸಿದ ವ್ಯಾಕರಣ",
+  "learnLevelFoundation": "ಅಡಿಪಾಯ",
+  "learnLevelBuilding": "ನಿರ್ಮಾಣ",
+  "learnLevelExpanding": "ವಿಸ್ತರಣೆ",
+  "learnLevelMastery": "ನೈಪುಣ್ಯ",
+  "learnLevelAdvanced": "ಮುಂದುವರಿದ",
+  "learnLevelLibrary": "ವಿಸ್ತೃತ ಗ್ರಂಥಾಲಯ",
+  "learnLevelFoundationHint": "ಮೊದಲ ಪದಗಳು, ವಾಕ್ಯಗಳು ಮತ್ತು ಅಕ್ಷರಗಳು; ಪ್ರತಿಯೊಂದು ಭಾಷೆಯೂ ಇಲ್ಲಿಂದ ಆರಂಭವಾಗುತ್ತದೆ",
+  "learnLevelBuildingHint": "ಇಡೀ ದೈನಂದಿನ ಸನ್ನಿವೇಶಗಳು: ಅಂಗಡಿಗಳು, ಸಾರಿಗೆ, ಮನೆ ಮತ್ತು ಸರಳ ಕೆಲಸ",
+  "learnLevelExpandingHint": "ಅಭಿಪ್ರಾಯಗಳು, ಕಾರಣಗಳು ಮತ್ತು ಯೋಜನೆಗಳು; ಬಾಯಿಪಾಠ ಮಾಡಿದ್ದು ಮಾತ್ರವಲ್ಲ, ಅಪರಿಚಿತವನ್ನೂ ನೀವು ನಿಭಾಯಿಸಬಹುದು",
+  "learnLevelMasteryHint": "ನಿಖರತೆ, ಅರ್ಥದ ಸೂಕ್ಷ್ಮ ವ್ಯತ್ಯಾಸಗಳು ಮತ್ತು ಮನಸ್ಸಿನಲ್ಲಿ ಅನುವಾದಿಸದೆ ಓದುವ ಉದ್ದವಾದ ಪಠ್ಯಗಳು",
+  "learnLevelAdvancedHint": "ನಾವು ಬರೆದ ಅತ್ಯಂತ ನಿಖರವಾದ ಸಾಮಗ್ರಿ: ನುಡಿಗಟ್ಟುಗಳು, ಉಪಸರ್ಗಗಳು, ಸೂಕ್ಷ್ಮ ತಪ್ಪುಗಳು ಮತ್ತು ವಿಶಾಲ ಶಬ್ದಕೋಶ",
+  "learnLevelLibraryHint": "ದಾರಿಯ ಹೊರಗಿನ ಎಲ್ಲವೂ, ನಿಮಗೆ ಬೇಕಾದಾಗ ನೋಡಲು ಮತ್ತು ಹುಡುಕಲು ತೆರೆದಿದೆ",
+  "learnLevelUnit": "ಘಟಕ {unit} · {from}–{to}"
 }

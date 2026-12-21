@@ -1654,5 +1654,18 @@
   "learnTextWords": "Orð þessa texta",
   "learnTextWordsNote": "Orð kemur kannski ekki fyrir í textanum í nákvæmlega þessari mynd.",
   "learnTextGrammar": "Málfræði þessa texta",
-  "learnRelatedGrammar": "Skyld málfræði"
+  "learnRelatedGrammar": "Skyld málfræði",
+  "learnLevelFoundation": "Grunnur",
+  "learnLevelBuilding": "Uppbygging",
+  "learnLevelExpanding": "Útvíkkun",
+  "learnLevelMastery": "Tök",
+  "learnLevelAdvanced": "Ítarlegt",
+  "learnLevelLibrary": "Útvíkkað bókasafn",
+  "learnLevelFoundationHint": "Fyrstu orðin, setningarnar og stafirnir; öll tungumál byrja hér",
+  "learnLevelBuildingHint": "Heilar hversdagslegar aðstæður: verslanir, samgöngur, heimili og einföld vinna",
+  "learnLevelExpandingHint": "Skoðanir, ástæður og áætlanir; þú ræður við það ókunna, ekki bara það sem þú lærðir utanbókar",
+  "learnLevelMasteryHint": "Nákvæmni, merkingarblæbrigði og lengri textar án þess að þýða í huganum",
+  "learnLevelAdvancedHint": "Nákvæmasta efnið sem við skrifuðum: orðatiltæki, forsetningar, fínar villur og breiður orðaforði",
+  "learnLevelLibraryHint": "Allt sem er utan leiðarinnar, opið til að fletta í og leita í hvenær sem þú vilt",
+  "learnLevelUnit": "Eining {unit} · {from}–{to}"
 }

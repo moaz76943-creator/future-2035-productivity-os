@@ -1654,5 +1654,18 @@
   "learnTextWords": "Ord til denne teksten",
   "learnTextWordsNote": "Eit ord står kanskje ikkje i teksten i akkurat denne forma.",
   "learnTextGrammar": "Grammatikk til denne teksten",
-  "learnRelatedGrammar": "Nærskyld grammatikk"
+  "learnRelatedGrammar": "Nærskyld grammatikk",
+  "learnLevelFoundation": "Grunnlag",
+  "learnLevelBuilding": "Oppbygging",
+  "learnLevelExpanding": "Utviding",
+  "learnLevelMastery": "Meistring",
+  "learnLevelAdvanced": "Avansert",
+  "learnLevelLibrary": "Utvida bibliotek",
+  "learnLevelFoundationHint": "Dei første orda, setningane og bokstavane; alle språk byrjar her",
+  "learnLevelBuildingHint": "Heile kvardagssituasjonar: butikkar, transport, heim og enkelt arbeid",
+  "learnLevelExpandingHint": "Meiningar, grunnar og planar; du klarer det ukjende, ikkje berre det du har lært utanåt",
+  "learnLevelMasteryHint": "Presisjon, tydingsnyansar og lengre tekstar utan å omsetje i hovudet",
+  "learnLevelAdvancedHint": "Det mest presise materialet vi har skrive: idiom, preposisjonar, fine feil og eit breitt ordforråd",
+  "learnLevelLibraryHint": "Alt utanfor stien, ope å bla i og søkje i når du vil",
+  "learnLevelUnit": "Eining {unit} · {from}–{to}"
 }

@@ -1654,5 +1654,18 @@
   "learnTextWords": "Калимаҳои ин матн",
   "learnTextWordsNote": "Калима шояд дар матн маҳз дар ҳамин шакл набошад.",
   "learnTextGrammar": "Грамматикаи ин матн",
-  "learnRelatedGrammar": "Грамматикаи алоқаманд"
+  "learnRelatedGrammar": "Грамматикаи алоқаманд",
+  "learnLevelFoundation": "Асос",
+  "learnLevelBuilding": "Сохтан",
+  "learnLevelExpanding": "Васеъ кардан",
+  "learnLevelMastery": "Маҳорат",
+  "learnLevelAdvanced": "Пешрафта",
+  "learnLevelLibrary": "Китобхонаи васеъ",
+  "learnLevelFoundationHint": "Калимаҳо, ҷумлаҳо ва ҳарфҳои аввал; ҳар забон аз ин ҷо оғоз мешавад",
+  "learnLevelBuildingHint": "Вазъиятҳои пурраи ҳаррӯза: мағозаҳо, нақлиёт, хона ва кори одӣ",
+  "learnLevelExpandingHint": "Андешаҳо, сабабҳо ва нақшаҳо; шумо на танҳо азёдкарда, балки ношиносро ҳам идора карда метавонед",
+  "learnLevelMasteryHint": "Дақиқӣ, тобишҳои маъно ва матнҳои дарозтар бе тарҷумаи зеҳнӣ",
+  "learnLevelAdvancedHint": "Дақиқтарин маводе, ки мо навиштем: ибораҳои рехта, пешояндҳо, хатоҳои нозук ва луғати васеъ",
+  "learnLevelLibraryHint": "Ҳама чизе, ки берун аз роҳ мондааст, барои дидан ва ҷустуҷӯ ҳар вақт хоҳед кушода аст",
+  "learnLevelUnit": "Бахш {unit} · {from}–{to}"
 }

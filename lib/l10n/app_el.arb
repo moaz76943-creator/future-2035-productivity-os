@@ -1654,5 +1654,18 @@
   "learnTextWords": "Λέξεις για αυτό το κείμενο",
   "learnTextWordsNote": "Μια λέξη μπορεί να μην εμφανίζεται στο κείμενο ακριβώς σε αυτή τη μορφή.",
   "learnTextGrammar": "Γραμματική για αυτό το κείμενο",
-  "learnRelatedGrammar": "Σχετική γραμματική"
+  "learnRelatedGrammar": "Σχετική γραμματική",
+  "learnLevelFoundation": "Βάση",
+  "learnLevelBuilding": "Χτίσιμο",
+  "learnLevelExpanding": "Επέκταση",
+  "learnLevelMastery": "Επάρκεια",
+  "learnLevelAdvanced": "Προχωρημένο",
+  "learnLevelLibrary": "Εκτεταμένη βιβλιοθήκη",
+  "learnLevelFoundationHint": "Οι πρώτες λέξεις, προτάσεις και γράμματα· κάθε γλώσσα ξεκινά εδώ",
+  "learnLevelBuildingHint": "Ολόκληρες καθημερινές καταστάσεις: καταστήματα, μεταφορές, σπίτι και απλή δουλειά",
+  "learnLevelExpandingHint": "Γνώμες, λόγοι και σχέδια· τα βγάζετε πέρα και με το άγνωστο, όχι μόνο με το απομνημονευμένο",
+  "learnLevelMasteryHint": "Ακρίβεια, αποχρώσεις νοήματος και μεγαλύτερα κείμενα χωρίς νοερή μετάφραση",
+  "learnLevelAdvancedHint": "Το ακριβέστερο υλικό που γράψαμε: ιδιωματισμοί, προθέσεις, λεπτά λάθη και πλούσιο λεξιλόγιο",
+  "learnLevelLibraryHint": "Όλα όσα είναι πέρα από τη διαδρομή, ανοιχτά για περιήγηση και αναζήτηση όποτε θέλετε",
+  "learnLevelUnit": "Ενότητα {unit} · {from}–{to}"
 }

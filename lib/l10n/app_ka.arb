@@ -1654,5 +1654,18 @@
   "learnTextWords": "ამ ტექსტის სიტყვები",
   "learnTextWordsNote": "სიტყვა შეიძლება ტექსტში ზუსტად ამ ფორმით არ შეგხვდეს.",
   "learnTextGrammar": "ამ ტექსტის გრამატიკა",
-  "learnRelatedGrammar": "მსგავსი გრამატიკა"
+  "learnRelatedGrammar": "მსგავსი გრამატიკა",
+  "learnLevelFoundation": "საფუძველი",
+  "learnLevelBuilding": "აშენება",
+  "learnLevelExpanding": "გაფართოება",
+  "learnLevelMastery": "ოსტატობა",
+  "learnLevelAdvanced": "მოწინავე",
+  "learnLevelLibrary": "გაფართოებული ბიბლიოთეკა",
+  "learnLevelFoundationHint": "პირველი სიტყვები, წინადადებები და ასოები; ყველა ენა აქედან იწყება",
+  "learnLevelBuildingHint": "მთელი ყოველდღიური სიტუაციები: მაღაზიები, ტრანსპორტი, სახლი და მარტივი სამუშაო",
+  "learnLevelExpandingHint": "აზრები, მიზეზები და გეგმები; უცნობსაც უმკლავდებით, არა მხოლოდ ზეპირად ნასწავლს",
+  "learnLevelMasteryHint": "სიზუსტე, მნიშვნელობის ნიუანსები და უფრო გრძელი ტექსტები გონებაში თარგმნის გარეშე",
+  "learnLevelAdvancedHint": "ყველაზე ზუსტი მასალა, რაც დავწერეთ: იდიომები, წინდებულები, წვრილი შეცდომები და ფართო ლექსიკა",
+  "learnLevelLibraryHint": "ყველაფერი გზის მიღმა, ღია დასათვალიერებლად და საძიებლად, როცა მოისურვებთ",
+  "learnLevelUnit": "ნაწილი {unit} · {from}–{to}"
 }

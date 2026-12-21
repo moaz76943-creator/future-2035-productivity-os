@@ -7935,5 +7935,68 @@
   "learnRelatedGrammar": "Related grammar",
   "@learnRelatedGrammar": {
     "description": "Heading at the end of a grammar card, above the near-neighbour cards the data links it to."
+  },
+  "learnLevelFoundation": "Foundation",
+  "@learnLevelFoundation": {
+    "description": "Browsing level 1 of 6, on the level chip and the search badge. A name for the material, never a grade of the learner; nothing is locked or tested."
+  },
+  "learnLevelBuilding": "Building",
+  "@learnLevelBuilding": {
+    "description": "Browsing level 2 of 6, on the level chip and the search badge. A name for the material, never a grade of the learner."
+  },
+  "learnLevelExpanding": "Expanding",
+  "@learnLevelExpanding": {
+    "description": "Browsing level 3 of 6, on the level chip and the search badge. A name for the material, never a grade of the learner."
+  },
+  "learnLevelMastery": "Mastery",
+  "@learnLevelMastery": {
+    "description": "Browsing level 4 of 6, on the level chip and the search badge. A name for the material, never a grade of the learner."
+  },
+  "learnLevelAdvanced": "Advanced",
+  "@learnLevelAdvanced": {
+    "description": "Browsing level 5 of 6, on the level chip and the search badge. Thinly authored (precise idioms, prepositions, fine errors and a wide vocabulary), so the name must not oversell it."
+  },
+  "learnLevelLibrary": "Extended library",
+  "@learnLevelLibrary": {
+    "description": "Browsing level 6 of 6: the open library beyond the path. Never a name that hints at a lock, a test or a promotion to earn."
+  },
+  "learnLevelFoundationHint": "The first words, sentences and letters; every language starts here",
+  "@learnLevelFoundationHint": {
+    "description": "One line under the level chips when level 1 is chosen, saying what is actually in it."
+  },
+  "learnLevelBuildingHint": "Whole everyday situations: shops, transport, home and simple work",
+  "@learnLevelBuildingHint": {
+    "description": "One line under the level chips when level 2 is chosen, saying what is actually in it."
+  },
+  "learnLevelExpandingHint": "Opinions, reasons and plans; you handle the unfamiliar, not only the memorized",
+  "@learnLevelExpandingHint": {
+    "description": "One line under the level chips when level 3 is chosen, saying what is actually in it."
+  },
+  "learnLevelMasteryHint": "Precision, shades of meaning and longer texts without translating in your head",
+  "@learnLevelMasteryHint": {
+    "description": "One line under the level chips when level 4 is chosen, saying what is actually in it."
+  },
+  "learnLevelAdvancedHint": "The most precise material we wrote: idioms, prepositions, fine errors and a wide vocabulary",
+  "@learnLevelAdvancedHint": {
+    "description": "One line under the level chips when level 5 is chosen. It describes the thin, precise material that exists, not a full advanced course."
+  },
+  "learnLevelLibraryHint": "Everything beyond the path, open to browse and search whenever you like",
+  "@learnLevelLibraryHint": {
+    "description": "One line under the level chips when the library is chosen: open to browse and search whenever the learner likes."
+  },
+  "learnLevelUnit": "Unit {unit} · {from}–{to}",
+  "@learnLevelUnit": {
+    "description": "Study unit within a level, e.g. Unit 3 · 41–60. A study unit, not a unit of measurement.",
+    "placeholders": {
+      "unit": {
+        "type": "int"
+      },
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
   }
 }

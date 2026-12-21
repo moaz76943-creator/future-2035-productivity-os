@@ -1654,5 +1654,18 @@
   "learnTextWords": "Besede za to besedilo",
   "learnTextWordsNote": "Beseda se v besedilu morda ne pojavi prav v tej obliki.",
   "learnTextGrammar": "Slovnica za to besedilo",
-  "learnRelatedGrammar": "Povezana slovnica"
+  "learnRelatedGrammar": "Povezana slovnica",
+  "learnLevelFoundation": "Temelj",
+  "learnLevelBuilding": "Gradnja",
+  "learnLevelExpanding": "Širjenje",
+  "learnLevelMastery": "Obvladovanje",
+  "learnLevelAdvanced": "Napredno",
+  "learnLevelLibrary": "Razširjena knjižnica",
+  "learnLevelFoundationHint": "Prve besede, stavki in črke; vsak jezik se začne tukaj",
+  "learnLevelBuildingHint": "Cele vsakodnevne situacije: trgovine, prevoz, dom in preprosto delo",
+  "learnLevelExpandingHint": "Mnenja, razlogi in načrti; znajdete se tudi v neznanem, ne le v naučenem na pamet",
+  "learnLevelMasteryHint": "Natančnost, odtenki pomena in daljša besedila brez prevajanja v glavi",
+  "learnLevelAdvancedHint": "Najbolj natančno gradivo, ki smo ga napisali: idiomi, predlogi, drobne napake in širok besedni zaklad",
+  "learnLevelLibraryHint": "Vse zunaj poti, odprto za brskanje in iskanje, kadar koli želite",
+  "learnLevelUnit": "Enota {unit} · {from}–{to}"
 }

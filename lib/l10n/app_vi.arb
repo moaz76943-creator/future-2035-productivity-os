@@ -1654,5 +1654,18 @@
   "learnTextWords": "Từ vựng của bài đọc này",
   "learnTextWordsNote": "Một từ có thể không xuất hiện trong bài đúng với dạng này.",
   "learnTextGrammar": "Ngữ pháp của bài đọc này",
-  "learnRelatedGrammar": "Ngữ pháp liên quan"
+  "learnRelatedGrammar": "Ngữ pháp liên quan",
+  "learnLevelFoundation": "Nền tảng",
+  "learnLevelBuilding": "Xây dựng",
+  "learnLevelExpanding": "Mở rộng",
+  "learnLevelMastery": "Thành thạo",
+  "learnLevelAdvanced": "Nâng cao",
+  "learnLevelLibrary": "Thư viện mở rộng",
+  "learnLevelFoundationHint": "Những từ, câu và chữ cái đầu tiên; mọi ngôn ngữ đều bắt đầu ở đây",
+  "learnLevelBuildingHint": "Các tình huống hằng ngày trọn vẹn: cửa hàng, đi lại, nhà cửa và công việc đơn giản",
+  "learnLevelExpandingHint": "Ý kiến, lý do và kế hoạch; bạn xử lý được điều chưa quen, không chỉ điều đã học thuộc",
+  "learnLevelMasteryHint": "Sự chính xác, sắc thái ý nghĩa và những bài dài hơn mà không cần dịch trong đầu",
+  "learnLevelAdvancedHint": "Nội dung chính xác nhất chúng tôi đã viết: thành ngữ, giới từ, lỗi tinh vi và vốn từ rộng",
+  "learnLevelLibraryHint": "Mọi thứ nằm ngoài lộ trình, mở để xem và tìm kiếm bất cứ khi nào bạn muốn",
+  "learnLevelUnit": "Bài {unit} · {from}–{to}"
 }

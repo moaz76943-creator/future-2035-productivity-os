@@ -1654,5 +1654,18 @@
   "learnTextWords": "ఈ పాఠంలోని పదాలు",
   "learnTextWordsNote": "ఒక పదం పాఠంలో సరిగ్గా ఇదే రూపంలో ఉండకపోవచ్చు.",
   "learnTextGrammar": "ఈ పాఠంలోని వ్యాకరణం",
-  "learnRelatedGrammar": "సంబంధించిన వ్యాకరణం"
+  "learnRelatedGrammar": "సంబంధించిన వ్యాకరణం",
+  "learnLevelFoundation": "పునాది",
+  "learnLevelBuilding": "నిర్మాణం",
+  "learnLevelExpanding": "విస్తరణ",
+  "learnLevelMastery": "నైపుణ్యం",
+  "learnLevelAdvanced": "అధునాతనం",
+  "learnLevelLibrary": "విస్తరించిన గ్రంథాలయం",
+  "learnLevelFoundationHint": "మొదటి పదాలు, వాక్యాలు మరియు అక్షరాలు; ప్రతి భాష ఇక్కడి నుంచే మొదలవుతుంది",
+  "learnLevelBuildingHint": "పూర్తి రోజువారీ సందర్భాలు: దుకాణాలు, రవాణా, ఇల్లు మరియు సాధారణ పని",
+  "learnLevelExpandingHint": "అభిప్రాయాలు, కారణాలు మరియు ప్రణాళికలు; బట్టీ పట్టినదే కాదు, పరిచయం లేనిదాన్ని కూడా మీరు నిర్వహించగలరు",
+  "learnLevelMasteryHint": "కచ్చితత్వం, అర్థంలోని సూక్ష్మ తేడాలు మరియు మనసులో అనువదించకుండా చదివే పొడవైన పాఠాలు",
+  "learnLevelAdvancedHint": "మేము రాసిన అత్యంత కచ్చితమైన విషయం: జాతీయాలు, విభక్తులు, సూక్ష్మ తప్పులు మరియు విస్తృత పదజాలం",
+  "learnLevelLibraryHint": "దారికి వెలుపల ఉన్నదంతా, మీరు కోరుకున్నప్పుడు చూడటానికి, వెతకటానికి తెరిచి ఉంది",
+  "learnLevelUnit": "యూనిట్ {unit} · {from}–{to}"
 }
