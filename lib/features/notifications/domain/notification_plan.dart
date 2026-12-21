@@ -231,7 +231,7 @@ abstract final class NotificationPlanner {
                 ? l10n.reminderReviewsBody(back.due)
                 : l10n.reminderLessonBody,
             at: at,
-            repeat: NotificationRepeat.none,
+            // No repeat argument: none is the default, and the test pins it.
             payload: Routes.home,
           ),
         );
