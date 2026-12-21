@@ -31,7 +31,9 @@ extension RecordAccess on Rec {
       ? [for (final v in this[k] as List) if (v is Map) v.cast<String, dynamic>()]
       : const [];
 
-  Rec? map(String k) => this[k] is Map ? (this[k] as Map).cast<String, dynamic>() : null;
+  /// A nested record, or null. Not called `map`: an extension method with
+  /// that name is shadowed by Map.map and can never be reached.
+  Rec? nested(String k) => this[k] is Map ? (this[k] as Map).cast<String, dynamic>() : null;
 
   /// CEFR wherever this section spells it, or null. Never derived.
   String? get cefr => s('cefr') ?? s('cefr_level');

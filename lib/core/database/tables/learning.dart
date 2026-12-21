@@ -1,3 +1,5 @@
+// ignore_for_file: recursive_getters
+
 part of '../tables.dart';
 
 /// Progress in downloaded language content that is not a card (schema v13).

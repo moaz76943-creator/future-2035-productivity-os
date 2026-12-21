@@ -93,10 +93,7 @@ class _SectionListState extends ConsumerState<SectionList> {
           value: records,
           data: (all) {
             final levelOf = widget.levelOf ?? (r) => r.cefr;
-            final levels = <String>{
-              for (final r in all)
-                if (levelOf(r) case final l?) l,
-            }.toList()..sort();
+            final levels = <String>{for (final r in all) ?levelOf(r)}.toList()..sort();
             final shown = [
               for (final r in all)
                 if ((_level == null || levelOf(r) == _level) &&

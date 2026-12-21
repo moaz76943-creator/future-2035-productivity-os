@@ -222,6 +222,7 @@ class _ModeSwitch extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
+    final fmt = context.fmt;
     final ink = style.inkColor;
     final labels = {
       ReadMode.word: l10n.readingModeWord,

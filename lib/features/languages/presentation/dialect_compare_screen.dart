@@ -181,10 +181,11 @@ class _DialectCompareScreenState extends ConsumerState<DialectCompareScreen> {
 /// side lacks is not a difference between varieties; it is a gap in our
 /// data, and it stays out rather than posing as dialectology.
 List<({String id, String a, String b, bool same})> compareWords(List<Rec> a, List<Rec> b) {
-  final other = {
-    for (final r in b)
-      if (r.s('id') case final id?) id: r.s('value') ?? '',
-  };
+  final other = <String, String>{};
+  for (final r in b) {
+    final id = r.s('id');
+    if (id != null) other[id] = r.s('value') ?? '';
+  }
   return [
     for (final r in a)
       if (r.s('id') case final id?)

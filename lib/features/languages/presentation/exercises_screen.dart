@@ -46,11 +46,11 @@ class ExercisesScreen extends ConsumerWidget {
       args: args,
       section: ContentSection.exercises,
       title: seed == null ? context.l10n.secExercises : context.l10n.learnDailyChallenge,
-      levelOf: (r) => r.map('level')?.s('value'),
+      levelOf: (r) => r.nested('level')?.s('value'),
       searchText: (r) => r.s('type') ?? '',
       groupOf: (r) => exerciseInstruction(context.l10n, r.s('type')),
       tile: (c, ref, r) {
-        final prompt = r.map('prompt') ?? const <String, dynamic>{};
+        final prompt = r.nested('prompt') ?? const <String, dynamic>{};
         final preview = prompt.s('text_with_blank') ??
             prompt.s('word') ??
             prompt.s('wrong_text') ??
@@ -60,7 +60,7 @@ class ExercisesScreen extends ConsumerWidget {
           key: Key('learnExerciseRow_${r.s('exercise_id')}'),
           text: preview,
           tag: args.tag,
-          caption: r.map('level')?.s('value'),
+          caption: r.nested('level')?.s('value'),
           trailing: const [Icon(Icons.chevron_right_rounded)],
           onTap: () => openDetail(
             c,
@@ -213,16 +213,16 @@ class _ExerciseCardState extends ConsumerState<ExerciseCard> {
       correct: ok ? 1 : 0,
       total: 1,
       // The sentence or verb cell behind the exercise is what comes back.
-      srsRef: widget.record.map('srs_ref'),
+      srsRef: widget.record.nested('srs_ref'),
     );
   }
 
   @override
   Widget build(BuildContext context) {
     final r = widget.record;
-    final prompt = r.map('prompt') ?? const <String, dynamic>{};
-    final response = r.map('response') ?? const <String, dynamic>{};
-    final answer = r.map('answer') ?? const <String, dynamic>{};
+    final prompt = r.nested('prompt') ?? const <String, dynamic>{};
+    final response = r.nested('response') ?? const <String, dynamic>{};
+    final answer = r.nested('answer') ?? const <String, dynamic>{};
     final kind = response.s('kind');
     // word_meaning options and answer are in the gloss language the
     // generator chose (Arabic, or English for Arabic learners), and the

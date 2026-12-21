@@ -25,7 +25,6 @@ import 'deck_tile_actions.dart';
 import 'widgets/deck_cover.dart';
 import 'widgets/deck_level_icon.dart';
 import 'widgets/starter_sheet.dart';
-import 'widgets/word_packs_sheet.dart';
 import 'widgets/study_summary.dart';
 import 'widgets/deck_form_sheet.dart';
 import '../data/flashcards_repository.dart';

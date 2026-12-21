@@ -310,7 +310,7 @@ abstract final class DailyPath {
     final refs = [for (final i in picked) i.ref(p.lang)];
     final body = refs.where((r) => LanguageSections.kind[r.section] != SectionKind.exposure).toList();
     final closing = refs.where((r) => LanguageSections.kind[r.section] == SectionKind.exposure).toList();
-    lesson.newItems = [...ContentSrs.interleave(body, maxRun: 3, key: (r) => r.section), ...closing];
+    lesson.newItems = [...ContentSrs.interleave(body, key: (r) => r.section), ...closing];
     return lesson;
   }
 }

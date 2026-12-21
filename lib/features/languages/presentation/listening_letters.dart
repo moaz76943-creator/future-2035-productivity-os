@@ -151,7 +151,7 @@ class _DictationBodyState extends ConsumerState<DictationBody> {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    final gap = widget.record.map('gap_variant');
+    final gap = widget.record.nested('gap_variant');
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -215,7 +215,7 @@ class _DictationBodyState extends ConsumerState<DictationBody> {
                 widget.record.s('item_id') ?? '',
                 correct: ok ? 1 : 0,
                 total: 1,
-                srsRef: widget.record.map('srs_ref'),
+                srsRef: widget.record.nested('srs_ref'),
               );
               widget.onGraded?.call(ok);
             },
