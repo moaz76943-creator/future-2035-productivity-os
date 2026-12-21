@@ -139,6 +139,34 @@ void main() {
     expect(inits, 1);
   });
 
+  _test('T27: the last action of a long page scrolls clear of banner and inset', (tester) async {
+    // The geometry above proves the page ends above the banner. This is
+    // the learner's version of the same fact: scrolling a long lesson to
+    // its end leaves the last button wholly on screen, not half under
+    // the ad. Whether a banner belongs under a lesson at all is Omran's
+    // open decision; that it cannot cover the work is not.
+    await tester.pumpWidget(
+      _app(
+        ad: const SizedBox(key: _adKey, width: 320, height: 50),
+        padding: const EdgeInsets.only(bottom: 24),
+        page: ListView(
+          children: [
+            for (var i = 0; i < 40; i++) SizedBox(height: 60, child: Text('row $i')),
+            const SizedBox(key: Key('lastAction'), height: 56, child: Text('done')),
+          ],
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    final scroll = tester.state<ScrollableState>(find.byType(Scrollable));
+    scroll.position.jumpTo(scroll.position.maxScrollExtent);
+    await tester.pumpAndSettle();
+    final last = tester.getRect(find.byKey(const Key('lastAction')));
+    final ad = tester.getRect(find.byKey(_adKey));
+    expect(last.bottom, lessThanOrEqualTo(ad.top));
+    expect(last.height, 56); // whole, not clipped to what fit
+  });
+
   _test('where ads never run the child is returned untouched', (tester) async {
     await tester.pumpWidget(
       _app(ad: const SizedBox(key: _adKey, width: 320, height: 50), enabled: false),
