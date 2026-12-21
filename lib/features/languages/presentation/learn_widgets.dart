@@ -10,7 +10,9 @@ import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/speech/tts_service.dart';
 import '../../../l10n/gen/app_localizations.dart';
+import '../application/learn_providers.dart';
 import '../domain/content_manifest.dart';
+import '../domain/record_access.dart' show voiceFor;
 import '../domain/language_codes.dart';
 
 /// The name of a content section in the app language.
@@ -155,9 +157,24 @@ class SpeakButton extends ConsumerWidget {
 
   Future<void> _speak(BuildContext context, WidgetRef ref) async {
     final l10n = context.l10n;
-    final result = await ref
-        .read(ttsServiceProvider)
-        .speak(text, languageTag: codesForTag(tag).speech, rate: slow ? 0.7 : 1.0);
+    final speechTag = codesForTag(tag).speech;
+    // The listing rule has to hold at the button too. voiceFor hid
+    // listening for a language whose only voice has the wrong script or
+    // accent, and then this button, shown on every sentence and table,
+    // handed the engine the tag anyway — where the Android bridge fell
+    // back from pa-Arab-PK to plain `pa` and a Gurmukhi voice read
+    // Shahmukhi aloud, which is the exact outcome the rule exists to
+    // prevent. A voice is proven against the engine's own list first;
+    // unproven gets the plain explanation, never a substitute.
+    final available = await ref
+        .read(speechLanguagesProvider.future)
+        .catchError((Object _) => const <String>[]);
+    if (!context.mounted) return;
+    final result = voiceFor(speechTag, available)
+        ? await ref
+              .read(ttsServiceProvider)
+              .speak(text, languageTag: speechTag, rate: slow ? 0.7 : 1.0)
+        : TtsResult.languageUnavailable;
     if (!context.mounted || result == TtsResult.ok || result == TtsResult.empty) return;
     final name = AppLocales.byTag(tag)?.nativeName ?? tag;
     ScaffoldMessenger.of(

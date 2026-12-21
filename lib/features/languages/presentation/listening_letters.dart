@@ -119,6 +119,8 @@ class _DictationBodyState extends ConsumerState<DictationBody> {
   final _typed = TextEditingController();
   bool? _ok;
   var _gap = false;
+  var _heard = false;
+  var _voiceFailed = false;
 
   @override
   void dispose() {
@@ -132,18 +134,21 @@ class _DictationBodyState extends ConsumerState<DictationBody> {
     final result = await ref
         .read(ttsServiceProvider)
         .speak(_text, languageTag: codesForTag(widget.args.tag).speech, rate: rate);
-    if (!mounted || result == TtsResult.ok) return;
-    // The engine said it had the language and then would not speak it.
-    // Say that, rather than leaving a button that does nothing.
-    ScaffoldMessenger.of(context).showSnackBar(
-      SnackBar(
-        content: Text(
-          context.l10n.learnNoVoice(
-            AppLocales.byTag(widget.args.tag)?.nativeName ?? widget.args.tag,
-          ),
-        ),
-      ),
-    );
+    if (!mounted) return;
+    setState(() {
+      // Playback that worked is a fact the grading below depends on,
+      // and so is playback that did not. The dialogue beside this file
+      // already refuses to unlock its question on half a dialogue;
+      // dictation graded whatever was typed, heard or not, so a missing
+      // engine wrote a wrong answer and a schedule into the learner's
+      // record for a sentence nobody had spoken to them.
+      if (result == TtsResult.ok) {
+        _heard = true;
+        _voiceFailed = false;
+      } else if (!_heard) {
+        _voiceFailed = true;
+      }
+    });
   }
 
   // A final full stop is not something anyone hears, and neither is an
@@ -160,7 +165,12 @@ class _DictationBodyState extends ConsumerState<DictationBody> {
       children: [
         Text(l10n.learnDictationHint),
         const SizedBox(height: Space.md),
-        Row(
+        // Wrap, as the dialogue already does: three labelled buttons in
+        // a Row overflow a 320-pixel phone long before the text doubles,
+        // and German labels get there sooner than English ones.
+        Wrap(
+          spacing: Space.xs,
+          runSpacing: Space.xs,
           children: [
             FilledButton.icon(
               key: const Key('learnDictationPlay'),
@@ -168,19 +178,32 @@ class _DictationBodyState extends ConsumerState<DictationBody> {
               icon: const Icon(Icons.play_arrow_rounded),
               label: Text(l10n.learnPlayAudio),
             ),
-            const SizedBox(width: Space.xs),
             OutlinedButton.icon(
               onPressed: () => unawaited(_play(1)),
               icon: const Icon(Icons.replay_rounded),
               label: Text(l10n.learnPlayAgain),
             ),
-            const SizedBox(width: Space.xs),
             OutlinedButton(
               onPressed: () => unawaited(_play(0.75)),
               child: Text(l10n.learnSlowPlayback),
             ),
           ],
         ),
+        if (_voiceFailed) ...[
+          const SizedBox(height: Space.md),
+          // In the page, not in a snackbar that leaves: the learner is
+          // looking at a disabled button and is owed the reason for as
+          // long as the reason lasts. Play stays live, because a voice
+          // installed in the settings should not need a restart here.
+          DetailCard(
+            child: Text(
+              l10n.learnNoVoice(
+                AppLocales.byTag(widget.args.tag)?.nativeName ?? widget.args.tag,
+              ),
+              key: const Key('learnDictationNoVoice'),
+            ),
+          ),
+        ],
         if (gap != null) ...[
           const SizedBox(height: Space.md),
           SwitchListTile(
@@ -206,22 +229,28 @@ class _DictationBodyState extends ConsumerState<DictationBody> {
         const SizedBox(height: Space.md),
         if (_ok == null)
           FilledButton(
-            onPressed: () {
-              if (_typed.text.trim().isEmpty) return; // unanswered, not wrong
-              final want = _gap ? gap?.s('answer') ?? _text : _text;
-              final ok = answerMatches(want, _typed.text, lang: widget.args.tag);
-              setState(() => _ok = ok);
-              recordProgress(
-                ref,
-                widget.args,
-                ContentSection.listening,
-                widget.record.s('item_id') ?? '',
-                correct: ok ? 1 : 0,
-                total: 1,
-                srsRef: widget.record.nested('srs_ref'),
-              );
-              widget.onGraded?.call(ok);
-            },
+            key: const Key('learnDictationDone'),
+            // Nothing is graded until the sentence has actually been
+            // spoken once. Skipping stays the lesson player's door, and
+            // it records no failure either.
+            onPressed: !_heard
+                ? null
+                : () {
+                    if (_typed.text.trim().isEmpty) return; // unanswered, not wrong
+                    final want = _gap ? gap?.s('answer') ?? _text : _text;
+                    final ok = answerMatches(want, _typed.text, lang: widget.args.tag);
+                    setState(() => _ok = ok);
+                    recordProgress(
+                      ref,
+                      widget.args,
+                      ContentSection.listening,
+                      widget.record.s('item_id') ?? '',
+                      correct: ok ? 1 : 0,
+                      total: 1,
+                      srsRef: widget.record.nested('srs_ref'),
+                    );
+                    widget.onGraded?.call(ok);
+                  },
             child: Text(l10n.actionDone),
           )
         else
