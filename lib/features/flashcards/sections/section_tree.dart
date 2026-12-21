@@ -53,7 +53,7 @@ List<SectionView> buildSectionTree({
   required String Function(SecNode node) nameOf,
   String otherTitle = '',
 }) {
-  final edits = rawEdits.migrated(tax.migrateUid);
+  final edits = rawEdits.migrated(tax.migrateUid, follows: tax.editFollows);
   final byUid = <String, SectionStats>{};
   for (final e in statsById.entries) {
     final uid = _uidOfId(e.key, tax);
@@ -87,14 +87,8 @@ List<SectionView> buildSectionTree({
 
   SectionView? view(SecNode n, String parent) {
     if (edits.hidden.contains(n.uid) || edits.merged.containsKey(n.uid)) return null;
-    final kids = _ordered(
-      [...n.children, ...customUnder(n.uid)],
-      edits,
-      n.uid,
-    );
-    final views = [
-      for (final k in kids) ?view(k, n.uid),
-    ];
+    final kids = _ordered([...n.children, ...customUnder(n.uid)], edits, n.uid);
+    final views = [for (final k in kids) ?view(k, n.uid)];
     var stats = n.holdsWords ? (byUid[n.uid] ?? const SectionStats()) : const SectionStats();
     for (final v in views) {
       stats += v.stats;
@@ -114,13 +108,15 @@ List<SectionView> buildSectionTree({
   final out = [for (final r in roots) ?view(r, 'root')];
   final other = byUid['o:other'];
   if (other != null && other.total > 0) {
-    out.add(SectionView(
-      node: const SecNode(kind: SecKind.other, id: 'other', en: '', emoji: '🗂️'),
-      title: otherTitle,
-      stats: other,
-      children: const [],
-      pinned: false,
-    ));
+    out.add(
+      SectionView(
+        node: const SecNode(kind: SecKind.other, id: 'other', en: '', emoji: '🗂️'),
+        title: otherTitle,
+        stats: other,
+        children: const [],
+        pinned: false,
+      ),
+    );
   }
   return out;
 }
@@ -137,7 +133,8 @@ List<SecNode> _ordered(List<SecNode> nodes, SectionEdits edits, String parentUid
   final saved = edits.order[parentUid] ?? const <String>[];
   final pos = {for (final (i, u) in saved.indexed) u: i};
   final base = {for (final (i, n) in nodes.indexed) n.uid: i};
-  final sorted = [...nodes]..sort((a, b) {
+  final sorted = [...nodes]
+    ..sort((a, b) {
       final pa = edits.pinned.indexOf(a.uid);
       final pb = edits.pinned.indexOf(b.uid);
       if ((pa >= 0) != (pb >= 0)) return pa >= 0 ? -1 : 1;

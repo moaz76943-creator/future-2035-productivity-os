@@ -6057,6 +6057,18 @@
   "@noteImage": {
     "description": "Accessibility label of a picture in a note"
   },
+  "noteImageAlignStart": "Align to start",
+  "@noteImageAlignStart": {
+    "description": "Picture options: align the picture to the side where text starts (left in LTR, right in RTL); do not translate as left"
+  },
+  "noteImageAlignEnd": "Align to end",
+  "@noteImageAlignEnd": {
+    "description": "Picture options: align the picture to the side where text ends (right in LTR, left in RTL); do not translate as right"
+  },
+  "noteImageWidth": "Picture width",
+  "@noteImageWidth": {
+    "description": "Picture options: accessibility label of the picture width slider"
+  },
   "noteAddImage": "Add picture",
   "@noteAddImage": {
     "description": "Toolbar: add a picture to the note"

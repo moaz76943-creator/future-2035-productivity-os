@@ -22,7 +22,14 @@ void main() {
     expect(tax.remapKey('home.kitchen.bowl'), 'home.kitchen.bowl');
     expect(tax.remapKey('life.body_health.heart'), 'body.body.heart');
     expect(tax.remapKey('study.core_verbs.unlisted'), 'verbs.verbs_work.unlisted');
-    expect(tax.remapKey('study_and_work.career_and_travel.x'), 'study_and_work.career_and_travel.x');
+    expect(
+      tax.remapKey('study_and_work.career_and_travel.x'),
+      'work.jobs.x',
+    ); // a branch the map now knows
+    expect(tax.remapKey('x.y.z'), 'x.y.z');
+    // List maps built before the bedroom/bathroom split still name the retired section.
+    expect(tax.remapKey('home.bedroom_bath.v_ru_06516'), 'home.bedroom.v_ru_06516');
+    expect(tax.remapKey('body.body_organs.heart'), 'body.body.heart');
     expect(tax.remapKey('home'), 'home');
     expect(tax.sectionOfKey('life.body_health.heart'), 'body');
     expect(tax.sectionOfKey('body.body.heart'), 'body');
@@ -64,6 +71,19 @@ void main() {
     expect(g.names, isEmpty);
     expect(pack.regrouped(tax, english: true).names['home.kitchen'], isNotEmpty);
     expect(sectionByWord(g, tax)['herz'], 'body');
+    const list = WordPack(
+      names: {},
+      items: {'v_ru_06516': 'кровать'},
+      levels: {'v_ru_06516': 'A1'},
+    );
+    final lg = list.regrouped(
+      tax,
+      listSections: {'v_ru_06516': 'home.bedroom_bath'},
+      english: true,
+    );
+    expect(lg.items, {'home.bedroom.v_ru_06516': 'кровать'});
+    expect(lg.levels['home.bedroom.v_ru_06516'], 'A1');
+    expect(lg.names['home.bedroom'], 'Bedroom');
   });
 
   test('titles of one language by id, missing ones left out', () {
@@ -79,7 +99,10 @@ void main() {
     expect(sectionNamesCode(const Locale('zh')), 'zh');
     expect(sectionNamesCode(const Locale('zh', 'CN')), 'zh');
     expect(sectionNamesCode(const Locale('zh', 'TW')), 'zh_Hant');
-    expect(sectionNamesCode(const Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hant')), 'zh_Hant');
+    expect(
+      sectionNamesCode(const Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hant')),
+      'zh_Hant',
+    );
   });
 
   test('card tags: hand-made section wins and other tags stay', () {
@@ -93,7 +116,10 @@ void main() {
   });
 
   test('edits survive a round trip and a damaged value means no edits', () {
-    var e = const SectionEdits().rename('l:bedroom_bath', ' Bad ').setHidden('l:senses_health', true).setPinned('g:food', true);
+    var e = const SectionEdits()
+        .rename('l:bedroom_bath', ' Bad ')
+        .setHidden('l:senses_health', true)
+        .setPinned('g:food', true);
     final (e2, node) = e.addCustom('g:home', 'Balcony', emoji: '🌿');
     e = e2.reorder('root', ['g:food', 'g:home']).mergeInto('l:bedroom_bath', 'l:furniture');
     final back = SectionEdits.decode(e.encode());
@@ -110,17 +136,26 @@ void main() {
     expect(e.removeCustom('c:u1').custom, isEmpty);
   });
 
-  test('edits of the old 3-level tree are read through the new ids', () {
+  test('edits of the old trees are read through the new ids', () {
     final old = const SectionEdits()
         .rename('l:bathroom', 'Bad')
         .rename('l:furniture', 'Möbel')
-        .mergeInto('l:bedroom', 'l:bathroom')
+        .rename('l:kitchen_dishes', 'Geschirr') // a leaf merged into Kitchen
+        .rename('l:bedroom_bath', 'Schlafzimmer') // a section later split in two
+        .setHidden('l:bedroom_bath', true)
+        .mergeInto('l:body_organs', 'l:body_head') // both ends are one section today
         .mergeInto('l:bedding_laundry', 'l:furniture');
     final (withCustom, _) = old.addCustom('s:kitchen', 'Spices shelf');
-    final m = withCustom.migrated(tax.migrateUid);
-    expect(m.titles, {'l:furniture': 'Möbel'}); // a title of a merged-in part is dropped
-    expect(m.merged, isEmpty); // both ends now sit in the same section
+    final m = withCustom.migrated(tax.migrateUid, follows: tax.editFollows);
+    // Bathroom is its own section again, so its title is the user's; the merged leaf's title
+    // would rename all of Kitchen and goes; the split section carries its edit to Bedroom.
+    expect(m.titles, {'l:bedroom': 'Schlafzimmer', 'l:bathroom': 'Bad', 'l:furniture': 'Möbel'});
+    expect(m.hidden, {'l:bedroom'});
+    expect(m.merged, {'l:bedding': 'l:furniture'});
     expect(m.custom.single.parent, 'g:home');
+    // A title the user gave the successor itself is never overwritten by the carried one.
+    final both = const SectionEdits().rename('l:bedroom_bath', 'Old').rename('l:bedroom', 'Mine');
+    expect(both.migrated(tax.migrateUid, follows: tax.editFollows).titles, {'l:bedroom': 'Mine'});
   });
 
   test('two levels: groups show their sections with words, edits apply, counts go up', () {
@@ -131,11 +166,17 @@ void main() {
       'senses': SectionStats(total: 3),
       'other': SectionStats(total: 1),
     };
-    var views = buildSectionTree(tax: tax, rawEdits: const SectionEdits(), statsById: stats, nameOf: name, otherTitle: 'Mine');
+    var views = buildSectionTree(
+      tax: tax,
+      rawEdits: const SectionEdits(),
+      statsById: stats,
+      nameOf: name,
+      otherTitle: 'Mine',
+    );
     expect(views.map((v) => v.node.id), ['home', 'body', 'other']);
     final home = views.first;
     expect(home.stats.total, 14);
-    expect(home.children.map((c) => c.node.id), ['bedroom_bath', 'kitchen']);
+    expect(home.children.map((c) => c.node.id), ['bathroom', 'kitchen']); // split, not merged
     expect(home.children.every((c) => c.children.isEmpty && c.node.holdsWords), isTrue);
     expect(views.last.title, 'Mine');
 
@@ -143,21 +184,37 @@ void main() {
         .rename('g:home', 'My house')
         .setHidden('l:senses_health', true)
         .setPinned('g:body', true)
-        .mergeInto('l:bedroom_bath', 'l:kitchen');
-    views = buildSectionTree(tax: tax, rawEdits: edits, statsById: stats, nameOf: name, otherTitle: 'Mine');
+        .mergeInto('l:bathroom', 'l:kitchen');
+    views = buildSectionTree(
+      tax: tax,
+      rawEdits: edits,
+      statsById: stats,
+      nameOf: name,
+      otherTitle: 'Mine',
+    );
     expect(views.map((v) => v.node.id), ['home', 'other']);
     expect(views.first.title, 'My house');
     expect(views.first.stats.total, 14);
     expect(views.first.children.single.stats.total, 14);
 
     final (withCustom, c) = const SectionEdits().addCustom('root', 'Trip');
-    views = buildSectionTree(tax: tax, rawEdits: withCustom, statsById: {c.id: const SectionStats(total: 2)}, nameOf: name);
+    views = buildSectionTree(
+      tax: tax,
+      rawEdits: withCustom,
+      statsById: {c.id: const SectionStats(total: 2)},
+      nameOf: name,
+    );
     expect(views.single.title, 'Trip');
     expect(views.single.stats.total, 2);
 
     // A section made inside a section is shown under its group: never a third level.
     final (deep, d) = const SectionEdits().addCustom('l:kitchen', 'Mugs');
-    views = buildSectionTree(tax: tax, rawEdits: deep, statsById: {d.id: const SectionStats(total: 1)}, nameOf: name);
+    views = buildSectionTree(
+      tax: tax,
+      rawEdits: deep,
+      statsById: {d.id: const SectionStats(total: 1)},
+      nameOf: name,
+    );
     expect(views.single.node.id, 'home');
     expect(views.single.children.single.title, 'Mugs');
   });

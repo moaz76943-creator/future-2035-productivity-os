@@ -16,7 +16,7 @@ extension WordPackRegroup on WordPack {
     // List words (keys without a branch) sit in the 'group.section' the language's list map gives.
     String newKey(String key) {
       final home = listSections[key];
-      return home == null ? t.remapKey(key) : '$home.$key';
+      return t.remapKey(home == null ? key : '$home.$key');
     }
 
     Map<String, V> remap<V>(Map<String, V> m) {
