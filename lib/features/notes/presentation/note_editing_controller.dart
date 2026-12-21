@@ -91,18 +91,24 @@ class NoteEditingController extends TextEditingController {
               label: context.l10n.notesCheckboxSemantics(
                 NoteText.stripMarkdown(line.substring(m.end)),
               ),
-              child: GestureDetector(
-                behavior: HitTestBehavior.opaque,
-                onTap: () => onToggleCheckbox?.call(index),
-                child: ConstrainedBox(
-                  constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
-                  child: Center(
-                    widthFactor: 1,
-                    heightFactor: 1,
-                    child: Icon(
-                      checked ? Icons.check_box_rounded : Icons.check_box_outline_blank_rounded,
-                      size: (base.fontSize ?? 16) * 1.3,
-                      color: accent,
+              // The Semantics above already carries the tap and the label;
+              // without this the detector adds a second, unlabeled control.
+              child: ExcludeSemantics(
+                child: GestureDetector(
+                  behavior: HitTestBehavior.opaque,
+                  onTap: () => onToggleCheckbox?.call(index),
+                  child: ConstrainedBox(
+                    constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
+                    child: Center(
+                      widthFactor: 1,
+                      heightFactor: 1,
+                      child: Icon(
+                        checked
+                            ? Icons.check_box_rounded
+                            : Icons.check_box_outline_blank_rounded,
+                        size: (base.fontSize ?? 16) * 1.3,
+                        color: accent,
+                      ),
                     ),
                   ),
                 ),

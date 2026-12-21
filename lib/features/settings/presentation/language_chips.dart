@@ -55,14 +55,21 @@ List<SupportedLanguage> suggested(String? current, [List<Locale>? device]) {
   final phone = device ?? WidgetsBinding.instance.platformDispatcher.locales;
   final out = <SupportedLanguage>[];
   void add(SupportedLanguage? l) {
-    if (l != null && !out.contains(l) && out.length < LanguageChips.max) out.add(l);
+    // One chip per language, not per variety: with 81 varieties registered,
+    // an English phone used to fill all eight chips with English and push
+    // Arabic off the first screen entirely. The chosen or phone variety
+    // comes first, so it is the one that stays.
+    if (l == null || out.length >= LanguageChips.max) return;
+    if (out.any((x) => x.locale.languageCode == l.locale.languageCode)) return;
+    out.add(l);
   }
 
   add(AppLocales.byTag(current));
   for (final d in phone) {
-    for (final l in AppLocales.all) {
-      if (l.locale.languageCode == d.languageCode) add(l);
-    }
+    final same = AppLocales.all.where((l) => l.locale.languageCode == d.languageCode);
+    // The phone's own variety when we have it (en-GB on a British phone),
+    // otherwise the first of that language.
+    add(same.where((l) => l.locale.countryCode == d.countryCode).firstOrNull ?? same.firstOrNull);
   }
   AppLocales.all.forEach(add);
   return out;

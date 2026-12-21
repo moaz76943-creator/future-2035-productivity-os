@@ -120,7 +120,9 @@ void main() {
       overrides: [wordPackSourceProvider.overrideWithValue(packs)],
     );
     await settle(tester);
-    await tester.tap(find.byKey(const Key('wordPacksLanguage')));
+    // 81 varieties: German is below the fold now, so search for it the way
+    // a person would instead of assuming the whole list is on screen.
+    await tester.enterText(find.byKey(const Key('wordPacksLanguage')), 'Deutsch');
     await settle(tester);
     await tester.tap(find.text('Deutsch').last);
     await settle(tester);
@@ -149,7 +151,9 @@ void main() {
       overrides: [wordPackSourceProvider.overrideWithValue(packs)],
     );
     await settle(tester);
-    await tester.tap(find.byKey(const Key('wordPacksLanguage')));
+    // 81 varieties: German is below the fold now, so search for it the way
+    // a person would instead of assuming the whole list is on screen.
+    await tester.enterText(find.byKey(const Key('wordPacksLanguage')), 'Deutsch');
     await settle(tester);
     await tester.tap(find.text('Deutsch').last);
     await settle(tester);
@@ -282,7 +286,9 @@ void main() {
       overrides: [wordPackSourceProvider.overrideWithValue(_WithPhrases(phrases: false))],
     );
     await settle(tester);
-    await tester.tap(find.byKey(const Key('wordPacksLanguage')));
+    // 81 varieties: German is below the fold now, so search for it the way
+    // a person would instead of assuming the whole list is on screen.
+    await tester.enterText(find.byKey(const Key('wordPacksLanguage')), 'Deutsch');
     await settle(tester);
     await tester.tap(find.text('Deutsch').last);
     await settle(tester);
@@ -302,7 +308,9 @@ void main() {
       overrides: [wordPackSourceProvider.overrideWithValue(_WithPhrases(phrases: true))],
     );
     await settle(tester);
-    await tester.tap(find.byKey(const Key('wordPacksLanguage')));
+    // 81 varieties: German is below the fold now, so search for it the way
+    // a person would instead of assuming the whole list is on screen.
+    await tester.enterText(find.byKey(const Key('wordPacksLanguage')), 'Deutsch');
     await settle(tester);
     await tester.tap(find.text('Deutsch').last);
     await settle(tester);

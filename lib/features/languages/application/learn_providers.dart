@@ -81,10 +81,7 @@ final conceptsProvider = FutureProvider<Map<String, Concept>>((ref) async {
   final m = await ref.watch(contentManifestProvider.future);
   await store.downloadConcepts(m);
   final rows = await store.read('shared', 'concepts');
-  return {
-    for (final r in rows)
-      if (Concept.parse(r) case final c?) c.id: c,
-  };
+  return {for (final c in rows.map(Concept.parse).nonNulls) c.id: c};
 });
 
 /// Records of one downloaded file. The screen that asks has already made

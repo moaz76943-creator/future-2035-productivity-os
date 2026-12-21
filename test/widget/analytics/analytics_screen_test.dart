@@ -57,9 +57,9 @@ void main() {
     expect(find.text('Measured from focus sessions'), findsOneWidget);
     expect(find.text('100%'), findsWidgets); // on-time completion
     expect(find.text('1 of 1 due tasks done on time'), findsOneWidget);
-    expect(find.text('Estimated work completed'), findsOneWidget);
+    expect(find.text('Estimated time for completed tasks'), findsOneWidget);
     expect(find.text('40 min'), findsOneWidget);
-    expect(find.text('Based on your estimates, not measured time'), findsOneWidget);
+    expect(find.text('Based on the time you estimated for each task'), findsOneWidget);
     // No habits or reviews yet: honest "no data".
     expect(find.text('Not enough data yet'), findsWidgets);
 

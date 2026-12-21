@@ -283,10 +283,6 @@ Widget numberTile(SectionArgs args, Rec r) => MaterialTile(
         ],
       );
 
-extension on String {
-  String? get ifEmpty => isEmpty ? null : this;
-}
-
 class WordFamiliesScreen extends ConsumerWidget {
   const WordFamiliesScreen({super.key, required this.contentCode, required this.backTag});
 

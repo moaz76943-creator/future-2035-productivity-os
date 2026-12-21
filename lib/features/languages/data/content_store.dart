@@ -120,7 +120,7 @@ class ContentStore {
         newerContentNeedsApp = e.failure == ContentFailure.needsNewerApp;
         return _manifest = old;
       }
-      throw e;
+      rethrow;
     } on Object catch (e) {
       final old = await _cachedManifest(cached);
       if (old != null) return _manifest = old;

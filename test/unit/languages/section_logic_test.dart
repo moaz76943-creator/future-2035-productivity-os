@@ -32,7 +32,7 @@ void main() {
   });
 
   test('absent optional fields stay absent', () {
-    final family = <String, dynamic>{'family_id': 'WF-1', 'members': []};
+    final family = <String, dynamic>{'family_id': 'WF-1', 'members': <dynamic>[]};
     expect(family.s('base_form'), isNull);
     expect(<String, dynamic>{'input': 0}.scalar('input'), '0');
   });

@@ -326,7 +326,7 @@ abstract final class DailyPath {
         .where((r) => LanguageSections.kind[r.section] == SectionKind.exposure)
         .toList();
     lesson.newItems = [
-      ...ContentSrs.interleave(body, maxRun: 3, key: (r) => r.section),
+      ...ContentSrs.interleave(body, key: (r) => r.section),
       ...closing,
     ];
     return lesson;

@@ -74,7 +74,7 @@ class LettersScreen extends ConsumerWidget {
             ? r.explained('title', args.backCode)?.text ??
                 codeLabel('letters_kind', r.s('kind'), args.backCode) ??
                 ''
-            : [?r.s('upper'), ?r.s('grapheme')].toSet().join('  '),
+            : {?r.s('upper'), ?r.s('grapheme')}.join('  '),
         tag: r.s('grapheme') == null
             ? r.explained('title', args.backCode)?.tag ?? args.tag
             : args.tag,
