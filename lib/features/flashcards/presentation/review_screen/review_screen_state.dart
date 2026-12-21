@@ -60,6 +60,11 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
   /// Time spent in this session, added to today's study time on leaving.
   final _session = Stopwatch()..start();
   late final FlashcardsRepository _repoForTime = ref.read(flashcardsRepositoryProvider);
+
+  /// Minted at the start, recorded at the end, counted once however the
+  /// session closes (daily_return.dart holds the idempotency rule).
+  late final _return = ref.read(returnProvider.notifier);
+  late final _eventId = ref.read(returnRepositoryProvider).mintEventId('review');
   late final _resumeStore = ReviewResumeStore(ref.read(databaseProvider));
 
   @override
@@ -68,6 +73,8 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
     _tts;
     _repoForTime;
     _resumeStore;
+    _return;
+    _eventId;
     _load();
   }
 
@@ -77,6 +84,20 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
     _tts.stop();
     _session.stop();
     unawaited(_repoForTime.addStudyTime(_session.elapsed).catchError((Object _) {}));
+    // Practice is real work and earns the day; only a scheduled session
+    // calls its cards reviews, because only it moved a schedule.
+    if (_done > 0) {
+      unawaited(
+        _return
+            .recordSession(
+              _eventId,
+              items: _done,
+              minutes: ReturnRepository.minutesOf(_session.elapsed),
+              reviews: _practice ? 0 : _done,
+            )
+            .catchError((Object _) {}),
+      );
+    }
     super.dispose();
   }
 

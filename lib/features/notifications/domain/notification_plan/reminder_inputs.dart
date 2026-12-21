@@ -73,6 +73,7 @@ class ReminderInputs {
     this.prayers = const [],
     this.dailyRoundReady = false,
     this.morningBrief,
+    this.dailyReturn,
   });
 
   /// What the morning summary says (computed for [NotificationPlanner.morningBriefAt]).
@@ -87,4 +88,10 @@ class ReminderInputs {
 
   /// Due moment of the earliest non-new flashcard, or null if none exist.
   final DateTime? earliestReviewDue;
+
+  /// The return system's single next reminder, or null when the learner
+  /// never turned it on, already studied, or set the day aside for rest.
+  /// The decision itself lives in daily_return.dart, with its tests; the
+  /// planner only gives it an id, words and a route.
+  final ReminderDecision? dailyReturn;
 }
