@@ -1651,5 +1651,18 @@
   "learnTextWords": "이 글의 단어",
   "learnTextWordsNote": "단어가 글 속에 꼭 이 형태로 나오지 않을 수도 있어요.",
   "learnTextGrammar": "이 글의 문법",
-  "learnRelatedGrammar": "관련 문법"
+  "learnRelatedGrammar": "관련 문법",
+  "learnLevelFoundation": "기초",
+  "learnLevelBuilding": "구축",
+  "learnLevelExpanding": "확장",
+  "learnLevelMastery": "숙련",
+  "learnLevelAdvanced": "고급",
+  "learnLevelLibrary": "확장 라이브러리",
+  "learnLevelFoundationHint": "첫 단어, 문장, 문자. 모든 언어는 여기서 시작해요",
+  "learnLevelBuildingHint": "일상의 상황을 통째로: 가게, 교통, 집, 간단한 일",
+  "learnLevelExpandingHint": "의견, 이유, 계획. 외운 것만이 아니라 낯선 상황도 다룰 수 있어요",
+  "learnLevelMasteryHint": "정확함, 의미의 미묘한 차이, 머릿속으로 번역하지 않고 읽는 긴 글",
+  "learnLevelAdvancedHint": "저희가 쓴 가장 정확한 자료예요: 관용 표현, 전치사, 세밀한 오류, 폭넓은 어휘",
+  "learnLevelLibraryHint": "경로 너머의 모든 것. 언제든 자유롭게 둘러보고 검색할 수 있어요",
+  "learnLevelUnit": "단원 {unit} · {from}–{to}"
 }

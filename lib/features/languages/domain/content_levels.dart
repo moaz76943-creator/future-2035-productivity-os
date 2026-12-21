@@ -21,13 +21,13 @@ import 'record_access.dart';
 
 /// One level's name and hint, as the manifest carries them once at its top.
 ///
-/// Names exist in Arabic and English today, and the hint in Arabic only.
-/// [nameFor] therefore gives an Arabic interface its own name and every
-/// other interface the English one beside the translated word for "level"
-/// the screen already prints; inventing 79 names in Dart would be worse,
-/// and the ARB keys that should replace this are listed, with their Arabic
-/// and English values, in df_addons/levels/arb_keys.md for the translation
-/// pass. A hint is only ever shown to the interface it was written in.
+/// The manifest carries Arabic and English names for the data. The screen
+/// no longer reads them: the thirteen ARB keys in
+/// df_addons/levels/arb_keys.md landed in every language, so
+/// `level_filter.dart` prints the interface's own name, hint and unit
+/// word. What this class still decides is whether the six levels exist
+/// at all, and [nameFor] stays as the manifest's own answer for anything
+/// that reads the data rather than the interface.
 class LevelDefinition {
   const LevelDefinition({
     required this.level,

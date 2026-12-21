@@ -1651,5 +1651,18 @@
   "learnTextWords": "Šio teksto žodžiai",
   "learnTextWordsNote": "Žodis tekste gali būti ne visai tokios formos.",
   "learnTextGrammar": "Šio teksto gramatika",
-  "learnRelatedGrammar": "Susijusi gramatika"
+  "learnRelatedGrammar": "Susijusi gramatika",
+  "learnLevelFoundation": "Pagrindai",
+  "learnLevelBuilding": "Statymas",
+  "learnLevelExpanding": "Plėtimas",
+  "learnLevelMastery": "Meistriškumas",
+  "learnLevelAdvanced": "Pažengęs",
+  "learnLevelLibrary": "Išplėsta biblioteka",
+  "learnLevelFoundationHint": "Pirmieji žodžiai, sakiniai ir raidės; kiekviena kalba prasideda čia",
+  "learnLevelBuildingHint": "Visos kasdienės situacijos: parduotuvės, transportas, namai ir paprastas darbas",
+  "learnLevelExpandingHint": "Nuomonės, priežastys ir planai; susitvarkote ir su nepažįstamu, ne tik su išmoktu atmintinai",
+  "learnLevelMasteryHint": "Tikslumas, reikšmės atspalviai ir ilgesni tekstai neverčiant galvoje",
+  "learnLevelAdvancedHint": "Tiksliausia medžiaga, kurią parašėme: idiomos, prielinksniai, smulkios klaidos ir platus žodynas",
+  "learnLevelLibraryHint": "Viskas už kelio ribų, atvira naršyti ir ieškoti, kada tik norėsite",
+  "learnLevelUnit": "Skyrius {unit} · {from}–{to}"
 }

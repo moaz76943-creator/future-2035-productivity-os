@@ -1651,5 +1651,18 @@
   "learnTextWords": "Энэ эхийн үгс",
   "learnTextWordsNote": "Үг эхэд яг энэ хэлбэрээрээ байхгүй байж болно.",
   "learnTextGrammar": "Энэ эхийн дүрэм",
-  "learnRelatedGrammar": "Холбоотой дүрэм"
+  "learnRelatedGrammar": "Холбоотой дүрэм",
+  "learnLevelFoundation": "Суурь",
+  "learnLevelBuilding": "Барих",
+  "learnLevelExpanding": "Өргөтгөх",
+  "learnLevelMastery": "Эзэмшил",
+  "learnLevelAdvanced": "Дэвшилтэт",
+  "learnLevelLibrary": "Өргөтгөсөн номын сан",
+  "learnLevelFoundationHint": "Анхны үгс, өгүүлбэрүүд, үсгүүд; хэл бүр эндээс эхэлдэг",
+  "learnLevelBuildingHint": "Өдөр тутмын нөхцөл байдлыг бүхэлд нь: дэлгүүр, тээвэр, гэр, энгийн ажил",
+  "learnLevelExpandingHint": "Бодол, шалтгаан, төлөвлөгөө; та цээжилсэнтэйгээ төдийгүй танил бустай ч ажиллаж чадна",
+  "learnLevelMasteryHint": "Нарийвчлал, утгын нарийн ялгаа, дотроо орчуулахгүйгээр унших урт эхүүд",
+  "learnLevelAdvancedHint": "Бидний бичсэн хамгийн нарийн материал: хэлц үг, угтвар үг, жижиг алдаа, өргөн үгийн сан",
+  "learnLevelLibraryHint": "Замын гадна үлдсэн бүхэн, та хүссэн үедээ үзэх, хайхад нээлттэй",
+  "learnLevelUnit": "Нэгж {unit} · {from}–{to}"
 }

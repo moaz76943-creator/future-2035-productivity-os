@@ -1651,5 +1651,18 @@
   "learnTextWords": "Ord till den här texten",
   "learnTextWordsNote": "Ett ord står kanske inte i texten i exakt den här formen.",
   "learnTextGrammar": "Grammatik till den här texten",
-  "learnRelatedGrammar": "Besläktad grammatik"
+  "learnRelatedGrammar": "Besläktad grammatik",
+  "learnLevelFoundation": "Grund",
+  "learnLevelBuilding": "Uppbyggnad",
+  "learnLevelExpanding": "Utvidgning",
+  "learnLevelMastery": "Behärskning",
+  "learnLevelAdvanced": "Avancerat",
+  "learnLevelLibrary": "Utökat bibliotek",
+  "learnLevelFoundationHint": "De första orden, meningarna och bokstäverna; alla språk börjar här",
+  "learnLevelBuildingHint": "Hela vardagssituationer: butiker, transport, hem och enkelt arbete",
+  "learnLevelExpandingHint": "Åsikter, skäl och planer; du klarar det okända, inte bara det du har lärt dig utantill",
+  "learnLevelMasteryHint": "Precision, betydelsenyanser och längre texter utan att översätta i huvudet",
+  "learnLevelAdvancedHint": "Det mest precisa material vi har skrivit: idiom, prepositioner, fina fel och ett brett ordförråd",
+  "learnLevelLibraryHint": "Allt utanför vägen, öppet att bläddra i och söka i när du vill",
+  "learnLevelUnit": "Enhet {unit} · {from}–{to}"
 }

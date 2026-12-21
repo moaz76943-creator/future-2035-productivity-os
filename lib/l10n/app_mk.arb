@@ -1651,5 +1651,18 @@
   "learnTextWords": "Зборови за овој текст",
   "learnTextWordsNote": "Зборот може да не се јавува во текстот точно во оваа форма.",
   "learnTextGrammar": "Граматика за овој текст",
-  "learnRelatedGrammar": "Поврзана граматика"
+  "learnRelatedGrammar": "Поврзана граматика",
+  "learnLevelFoundation": "Основа",
+  "learnLevelBuilding": "Градење",
+  "learnLevelExpanding": "Проширување",
+  "learnLevelMastery": "Вештина",
+  "learnLevelAdvanced": "Напредно",
+  "learnLevelLibrary": "Проширена библиотека",
+  "learnLevelFoundationHint": "Првите зборови, реченици и букви; секој јазик почнува овде",
+  "learnLevelBuildingHint": "Цели секојдневни ситуации: продавници, превоз, дом и едноставна работа",
+  "learnLevelExpandingHint": "Мислења, причини и планови; се снаоѓате и во непознатото, не само во наученото напамет",
+  "learnLevelMasteryHint": "Прецизност, нијанси на значењето и подолги текстови без преведување во глава",
+  "learnLevelAdvancedHint": "Најпрецизниот материјал што го напишавме: идиоми, предлози, ситни грешки и широк речник",
+  "learnLevelLibraryHint": "Сѐ надвор од патот, отворено за разгледување и пребарување кога ќе посакате",
+  "learnLevelUnit": "Целина {unit} · {from}–{to}"
 }

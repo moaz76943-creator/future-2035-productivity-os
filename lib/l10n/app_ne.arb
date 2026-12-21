@@ -1651,5 +1651,18 @@
   "learnTextWords": "यस पाठका शब्दहरू",
   "learnTextWordsNote": "कुनै शब्द पाठमा ठ्याक्कै यही रूपमा नहुन सक्छ।",
   "learnTextGrammar": "यस पाठको व्याकरण",
-  "learnRelatedGrammar": "सम्बन्धित व्याकरण"
+  "learnRelatedGrammar": "सम्बन्धित व्याकरण",
+  "learnLevelFoundation": "आधार",
+  "learnLevelBuilding": "निर्माण",
+  "learnLevelExpanding": "विस्तार",
+  "learnLevelMastery": "दक्षता",
+  "learnLevelAdvanced": "उन्नत",
+  "learnLevelLibrary": "विस्तारित पुस्तकालय",
+  "learnLevelFoundationHint": "पहिला शब्द, वाक्य र अक्षरहरू; हरेक भाषा यहीँबाट सुरु हुन्छ",
+  "learnLevelBuildingHint": "पूरै दैनिक परिस्थितिहरू: पसल, यातायात, घर र सजिलो काम",
+  "learnLevelExpandingHint": "विचार, कारण र योजनाहरू; तपाईं घोकेको मात्र होइन, अपरिचित पनि सम्हाल्न सक्नुहुन्छ",
+  "learnLevelMasteryHint": "शुद्धता, अर्थका मसिना भिन्नता र मनमा अनुवाद नगरी पढिने लामा पाठहरू",
+  "learnLevelAdvancedHint": "हामीले लेखेको सबैभन्दा शुद्ध सामग्री: टुक्काहरू, नामयोगी, मसिना गल्ती र फराकिलो शब्दभण्डार",
+  "learnLevelLibraryHint": "बाटोभन्दा बाहिरको सबै, तपाईंले चाहेको बेला हेर्न र खोज्न खुला",
+  "learnLevelUnit": "इकाइ {unit} · {from}–{to}"
 }

@@ -1651,5 +1651,18 @@
   "learnTextWords": "Testu honetarako hitzak",
   "learnTextWordsNote": "Baliteke hitz bat testuan forma honetan bertan ez agertzea.",
   "learnTextGrammar": "Testu honetarako gramatika",
-  "learnRelatedGrammar": "Lotutako gramatika"
+  "learnRelatedGrammar": "Lotutako gramatika",
+  "learnLevelFoundation": "Oinarria",
+  "learnLevelBuilding": "Eraikuntza",
+  "learnLevelExpanding": "Zabalkuntza",
+  "learnLevelMastery": "Menderatzea",
+  "learnLevelAdvanced": "Aurreratua",
+  "learnLevelLibrary": "Liburutegi zabaldua",
+  "learnLevelFoundationHint": "Lehen hitzak, esaldiak eta letrak; hizkuntza oro hemen hasten da",
+  "learnLevelBuildingHint": "Eguneroko egoera osoak: dendak, garraioa, etxea eta lan erraza",
+  "learnLevelExpandingHint": "Iritziak, arrazoiak eta planak; ezezagunarekin ere moldatzen zara, ez buruz ikasitakoarekin bakarrik",
+  "learnLevelMasteryHint": "Zehaztasuna, esanahi ñabardurak eta testu luzeagoak buruan itzuli gabe",
+  "learnLevelAdvancedHint": "Idatzi dugun materialik zehatzena: esamoldeak, preposizioak, akats finak eta hiztegi zabala",
+  "learnLevelLibraryHint": "Bidetik kanpo geratzen den guztia, nahi duzunean arakatzeko eta bilatzeko irekita",
+  "learnLevelUnit": "Unitatea {unit} · {from}–{to}"
 }

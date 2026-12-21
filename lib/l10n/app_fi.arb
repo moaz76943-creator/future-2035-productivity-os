@@ -1651,5 +1651,18 @@
   "learnTextWords": "Tämän tekstin sanat",
   "learnTextWordsNote": "Sana ei välttämättä esiinny tekstissä juuri tässä muodossa.",
   "learnTextGrammar": "Tämän tekstin kielioppi",
-  "learnRelatedGrammar": "Aiheeseen liittyvää kielioppia"
+  "learnRelatedGrammar": "Aiheeseen liittyvää kielioppia",
+  "learnLevelFoundation": "Perusta",
+  "learnLevelBuilding": "Rakentaminen",
+  "learnLevelExpanding": "Laajentaminen",
+  "learnLevelMastery": "Hallinta",
+  "learnLevelAdvanced": "Edistynyt",
+  "learnLevelLibrary": "Laajennettu kirjasto",
+  "learnLevelFoundationHint": "Ensimmäiset sanat, lauseet ja kirjaimet; jokainen kieli alkaa täältä",
+  "learnLevelBuildingHint": "Kokonaiset arjen tilanteet: kaupat, liikenne, koti ja yksinkertainen työ",
+  "learnLevelExpandingHint": "Mielipiteet, syyt ja suunnitelmat; selviät myös tuntemattomasta, et vain ulkoa opetellusta",
+  "learnLevelMasteryHint": "Tarkkuus, merkitysvivahteet ja pidemmät tekstit ilman päässä kääntämistä",
+  "learnLevelAdvancedHint": "Tarkin kirjoittamamme aineisto: idiomit, prepositiot, hienot virheet ja laaja sanasto",
+  "learnLevelLibraryHint": "Kaikki polun ulkopuolelle jäävä, avoinna selattavaksi ja haettavaksi milloin haluat",
+  "learnLevelUnit": "Jakso {unit} · {from}–{to}"
 }

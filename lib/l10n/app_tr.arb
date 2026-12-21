@@ -1651,5 +1651,18 @@
   "learnTextWords": "Bu metnin kelimeleri",
   "learnTextWordsNote": "Bir kelime metinde tam olarak bu biçimde geçmeyebilir.",
   "learnTextGrammar": "Bu metnin dil bilgisi",
-  "learnRelatedGrammar": "İlgili dil bilgisi"
+  "learnRelatedGrammar": "İlgili dil bilgisi",
+  "learnLevelFoundation": "Temel",
+  "learnLevelBuilding": "İnşa",
+  "learnLevelExpanding": "Genişleme",
+  "learnLevelMastery": "Ustalık",
+  "learnLevelAdvanced": "İleri",
+  "learnLevelLibrary": "Genişletilmiş kitaplık",
+  "learnLevelFoundationHint": "İlk sözcükler, cümleler ve harfler; her dil burada başlar",
+  "learnLevelBuildingHint": "Bütün günlük durumlar: mağazalar, ulaşım, ev ve basit iş",
+  "learnLevelExpandingHint": "Görüşler, nedenler ve planlar; yalnızca ezberlediğinizle değil, tanımadığınızla da başa çıkarsınız",
+  "learnLevelMasteryHint": "Kesinlik, anlam incelikleri ve zihninizde çevirmeden okunan daha uzun metinler",
+  "learnLevelAdvancedHint": "Yazdığımız en kesin malzeme: deyimler, edatlar, ince hatalar ve geniş bir söz varlığı",
+  "learnLevelLibraryHint": "Yolun dışında kalan her şey; istediğiniz zaman göz atmak ve aramak için açık",
+  "learnLevelUnit": "Ünite {unit} · {from}–{to}"
 }

@@ -1651,5 +1651,18 @@
   "learnTextWords": "اس متن کے الفاظ",
   "learnTextWordsNote": "کوئی لفظ متن میں ٹھیک اسی شکل میں نہ بھی ہو۔",
   "learnTextGrammar": "اس متن کے قواعد",
-  "learnRelatedGrammar": "متعلقہ قواعد"
+  "learnRelatedGrammar": "متعلقہ قواعد",
+  "learnLevelFoundation": "بنیاد",
+  "learnLevelBuilding": "تعمیر",
+  "learnLevelExpanding": "توسیع",
+  "learnLevelMastery": "مہارت",
+  "learnLevelAdvanced": "اعلیٰ",
+  "learnLevelLibrary": "وسیع کتب خانہ",
+  "learnLevelFoundationHint": "پہلے الفاظ، جملے اور حروف؛ ہر زبان یہیں سے شروع ہوتی ہے",
+  "learnLevelBuildingHint": "مکمل روزمرہ حالات: دکانیں، آمدورفت، گھر اور سادہ کام",
+  "learnLevelExpandingHint": "رائے، وجوہات اور منصوبے؛ آپ صرف رٹے ہوئے سے نہیں، ناآشنا سے بھی نمٹ سکتے ہیں",
+  "learnLevelMasteryHint": "درستگی، معنی کے باریک فرق اور ذہنی ترجمے کے بغیر لمبے متن",
+  "learnLevelAdvancedHint": "ہماری لکھی سب سے درست مواد: محاورے، حروفِ جار، باریک غلطیاں اور وسیع ذخیرۂ الفاظ",
+  "learnLevelLibraryHint": "راستے سے باہر کا سب کچھ، جب چاہیں دیکھنے اور تلاش کرنے کے لیے کھلا",
+  "learnLevelUnit": "اکائی {unit} · {from}–{to}"
 }

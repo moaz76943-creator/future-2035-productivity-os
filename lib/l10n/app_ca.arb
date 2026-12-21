@@ -1651,5 +1651,18 @@
   "learnTextWords": "Paraules d’aquest text",
   "learnTextWordsNote": "Una paraula pot no aparèixer al text exactament en aquesta forma.",
   "learnTextGrammar": "Gramàtica d’aquest text",
-  "learnRelatedGrammar": "Gramàtica relacionada"
+  "learnRelatedGrammar": "Gramàtica relacionada",
+  "learnLevelFoundation": "Base",
+  "learnLevelBuilding": "Construcció",
+  "learnLevelExpanding": "Expansió",
+  "learnLevelMastery": "Domini",
+  "learnLevelAdvanced": "Avançat",
+  "learnLevelLibrary": "Biblioteca ampliada",
+  "learnLevelFoundationHint": "Les primeres paraules, frases i lletres; totes les llengües comencen aquí",
+  "learnLevelBuildingHint": "Situacions quotidianes senceres: botigues, transport, casa i feina senzilla",
+  "learnLevelExpandingHint": "Opinions, motius i plans; te'n surts amb el que no coneixes, no només amb el memoritzat",
+  "learnLevelMasteryHint": "Precisió, matisos de significat i textos més llargs sense traduir mentalment",
+  "learnLevelAdvancedHint": "El material més precís que hem escrit: expressions, preposicions, errors subtils i un vocabulari ampli",
+  "learnLevelLibraryHint": "Tot el que queda fora del camí, obert per explorar i cercar quan vulguis",
+  "learnLevelUnit": "Unitat {unit} · {from}–{to}"
 }

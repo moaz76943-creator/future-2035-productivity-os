@@ -1651,5 +1651,18 @@
   "learnTextWords": "ایس سبق دے لفظ",
   "learnTextWordsNote": "کوئی لفظ سبق وچ ٹھیک ایسے روپ وچ نہ وی ہووے۔",
   "learnTextGrammar": "ایس سبق دی گرائمر",
-  "learnRelatedGrammar": "نال جُڑی گرائمر"
+  "learnRelatedGrammar": "نال جُڑی گرائمر",
+  "learnLevelFoundation": "بنیاد",
+  "learnLevelBuilding": "اُساری",
+  "learnLevelExpanding": "پھیلاؤ",
+  "learnLevelMastery": "مہارت",
+  "learnLevelAdvanced": "اگے ودھیا",
+  "learnLevelLibrary": "وڈی لائبریری",
+  "learnLevelFoundationHint": "پہلے لفظ، جملے تے اکھر؛ ہر زبان ایتھوں شروع ہندی اے",
+  "learnLevelBuildingHint": "پوریاں روز دیاں صورتاں: دکاناں، آواجائی، گھر تے سوکھا کم",
+  "learnLevelExpandingHint": "رائے، کارن تے منصوبے؛ تسیں صرف رٹے ہوئے نال ای نئیں، انجان نال وی نِبڑ سکدے او",
+  "learnLevelMasteryHint": "درستگی، معنی دے باریک فرق تے من وچ ترجمہ کیتے بغیر لمبے لکھتاں",
+  "learnLevelAdvancedHint": "ساڈی لکھی سب توں درست لکھت: محاورے، حرفِ جار، باریک غلطیاں تے وڈا لفظاں دا خزانہ",
+  "learnLevelLibraryHint": "راہ توں باہر دا سب کجھ، جدوں چاہو ویکھن تے لبھن لئی کھلا",
+  "learnLevelUnit": "اکائی {unit} · {from}–{to}"
 }

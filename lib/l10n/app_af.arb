@@ -1651,5 +1651,18 @@
   "learnTextWords": "Woorde vir hierdie teks",
   "learnTextWordsNote": "’n Woord kom dalk nie presies in hierdie vorm in die teks voor nie.",
   "learnTextGrammar": "Grammatika vir hierdie teks",
-  "learnRelatedGrammar": "Verwante grammatika"
+  "learnRelatedGrammar": "Verwante grammatika",
+  "learnLevelFoundation": "Grondslag",
+  "learnLevelBuilding": "Opbou",
+  "learnLevelExpanding": "Uitbreiding",
+  "learnLevelMastery": "Bemeestering",
+  "learnLevelAdvanced": "Gevorderd",
+  "learnLevelLibrary": "Uitgebreide biblioteek",
+  "learnLevelFoundationHint": "Die eerste woorde, sinne en letters; elke taal begin hier",
+  "learnLevelBuildingHint": "Hele alledaagse situasies: winkels, vervoer, die huis en eenvoudige werk",
+  "learnLevelExpandingHint": "Menings, redes en planne; jy hanteer die onbekende, nie net wat jy gememoriseer het nie",
+  "learnLevelMasteryHint": "Presisie, betekenisnuanses en langer tekste sonder om in jou kop te vertaal",
+  "learnLevelAdvancedHint": "Die presiesste materiaal wat ons geskryf het: idiome, voorsetsels, fyn foute en 'n wye woordeskat",
+  "learnLevelLibraryHint": "Alles buite die pad, oop om deur te blaai en te deursoek wanneer jy wil",
+  "learnLevelUnit": "Eenheid {unit} · {from}–{to}"
 }

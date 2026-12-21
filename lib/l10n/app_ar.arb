@@ -1651,5 +1651,18 @@
   "learnTextWords": "كلمات هذا النص",
   "learnTextWordsNote": "قد لا تظهر الكلمة في النص بهذا الشكل بالضبط.",
   "learnTextGrammar": "قواعد هذا النص",
-  "learnRelatedGrammar": "قواعد قريبة"
+  "learnRelatedGrammar": "قواعد قريبة",
+  "learnLevelFoundation": "الأساس",
+  "learnLevelBuilding": "البناء",
+  "learnLevelExpanding": "التوسّع",
+  "learnLevelMastery": "الإتقان",
+  "learnLevelAdvanced": "المتقدّم",
+  "learnLevelLibrary": "المكتبة الموسّعة",
+  "learnLevelFoundationHint": "أول الكلمات والجمل والحروف؛ من هنا تبدأ أي لغة",
+  "learnLevelBuildingHint": "مواقف يومية كاملة: سوق ومواصلات وبيت وعمل بسيط",
+  "learnLevelExpandingHint": "رأي وسبب وخطط؛ تتعامل مع غير المألوف لا المحفوظ فقط",
+  "learnLevelMasteryHint": "دقة وفروق معنى ونصوص أطول بلا ترجمة ذهنية",
+  "learnLevelAdvancedHint": "أدق ما كتبناه: عبارات وحروف جر وأخطاء دقيقة ومفردات واسعة",
+  "learnLevelLibraryHint": "كل ما زاد عن المسار، مفتوح وقابل للبحث والتصفح متى شئت",
+  "learnLevelUnit": "الوحدة {unit} · {from}–{to}"
 }

@@ -1651,5 +1651,18 @@
   "learnTextWords": "Bu matnning soʻzlari",
   "learnTextWordsNote": "Soʻz matnda aynan shu shaklda boʻlmasligi mumkin.",
   "learnTextGrammar": "Bu matnning grammatikasi",
-  "learnRelatedGrammar": "Bogʻliq grammatika"
+  "learnRelatedGrammar": "Bogʻliq grammatika",
+  "learnLevelFoundation": "Poydevor",
+  "learnLevelBuilding": "Qurish",
+  "learnLevelExpanding": "Kengaytirish",
+  "learnLevelMastery": "Mahorat",
+  "learnLevelAdvanced": "Yuqori daraja",
+  "learnLevelLibrary": "Kengaytirilgan kutubxona",
+  "learnLevelFoundationHint": "Birinchi soʻzlar, gaplar va harflar; har bir til shu yerdan boshlanadi",
+  "learnLevelBuildingHint": "Butun kundalik vaziyatlar: doʻkonlar, transport, uy va oddiy ish",
+  "learnLevelExpandingHint": "Fikrlar, sabablar va rejalar; siz faqat yodlaganingiz bilan emas, notanish bilan ham ishlay olasiz",
+  "learnLevelMasteryHint": "Aniqlik, maʼno nozikliklari va xayolda tarjima qilmasdan oʻqiladigan uzunroq matnlar",
+  "learnLevelAdvancedHint": "Biz yozgan eng aniq material: idiomalar, koʻmakchilar, mayda xatolar va keng lugʻat",
+  "learnLevelLibraryHint": "Yoʻldan tashqarida qolgan hammasi; xohlagan vaqtingizda koʻrib chiqish va qidirish uchun ochiq",
+  "learnLevelUnit": "Boʻlim {unit} · {from}–{to}"
 }

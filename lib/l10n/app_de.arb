@@ -1651,5 +1651,18 @@
   "learnTextWords": "Wörter zu diesem Text",
   "learnTextWordsNote": "Ein Wort steht im Text vielleicht nicht genau in dieser Form.",
   "learnTextGrammar": "Grammatik zu diesem Text",
-  "learnRelatedGrammar": "Verwandte Grammatik"
+  "learnRelatedGrammar": "Verwandte Grammatik",
+  "learnLevelFoundation": "Grundlagen",
+  "learnLevelBuilding": "Aufbau",
+  "learnLevelExpanding": "Erweiterung",
+  "learnLevelMastery": "Sicherheit",
+  "learnLevelAdvanced": "Fortgeschritten",
+  "learnLevelLibrary": "Erweiterte Bibliothek",
+  "learnLevelFoundationHint": "Die ersten Wörter, Sätze und Buchstaben; jede Sprache fängt hier an",
+  "learnLevelBuildingHint": "Ganze Alltagssituationen: Einkaufen, Verkehr, Zuhause und einfache Arbeit",
+  "learnLevelExpandingHint": "Meinungen, Gründe und Pläne; du kommst auch mit Unbekanntem klar, nicht nur mit Auswendiggelerntem",
+  "learnLevelMasteryHint": "Genauigkeit, Bedeutungsnuancen und längere Texte, ohne im Kopf zu übersetzen",
+  "learnLevelAdvancedHint": "Das genaueste Material, das wir geschrieben haben: Redewendungen, Präpositionen, feine Fehler und ein breiter Wortschatz",
+  "learnLevelLibraryHint": "Alles jenseits des Wegs, offen zum Stöbern und Suchen, wann immer du möchtest",
+  "learnLevelUnit": "Einheit {unit} · {from}–{to}"
 }
