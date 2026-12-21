@@ -14,7 +14,7 @@ import 'storage_screen.dart';
 /// exercise session, and dialect comparison pairs two packs by concept, so
 /// none of them has a size to download or a row in the manifest.
 class BuiltOnPhoneSections extends StatelessWidget {
-  const BuiltOnPhoneSections({required this.contentCode, required this.backTag});
+  const BuiltOnPhoneSections({super.key, required this.contentCode, required this.backTag});
 
   final String contentCode;
   final String backTag;

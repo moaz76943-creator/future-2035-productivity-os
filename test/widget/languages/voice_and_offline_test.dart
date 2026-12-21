@@ -17,9 +17,9 @@ import '../widget_helpers.dart';
 /// TalkBack, a real engine and a real ear are not in this file and are
 /// not claimed by it.
 class _Tts implements TtsService {
-  _Tts({this.result = TtsResult.ok, this.engine = const ['de-DE', 'pa-IN']});
+  _Tts({this.result = TtsResult.ok});
   TtsResult result;
-  final List<String> engine;
+  final List<String> engine = const ['de-DE', 'pa-IN'];
   final spoken = <String>[];
 
   @override

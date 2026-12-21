@@ -35,7 +35,7 @@ extension _ContentStoreIo on ContentStore {
         if (await ContentStore._sha256(bytes) != expected.sha256 || bytes.length != expected.bytes) {
           throw ContentException(ContentFailure.checksum, url);
         }
-        return _writeStaged(dest, bytes);
+        return await _writeStaged(dest, bytes);
       } finally {
         _pending.remove(dest.path);
         _pendingProgress.remove(dest.path);
