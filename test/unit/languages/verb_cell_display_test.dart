@@ -1,5 +1,4 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:future_os/features/languages/domain/lesson_check.dart';
 import 'package:future_os/features/languages/domain/verb_check.dart';
 import 'package:future_os/features/languages/domain/verb_cell_display.dart';
 

@@ -4,7 +4,6 @@ import '../../../app/localization/app_format.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
 import 'learn_widgets.dart';
-import 'section_common.dart';
 
 /// A mismatch nobody can call wrong, shown so the learner can judge it.
 ///

@@ -58,7 +58,7 @@ void main() {
   });
 
   test('a table with no forms at all separates missing from nothing to ask', () {
-    final empty = <String, dynamic>{'verb_id': 'V2', 'columns': [], 'cells': []};
+    final empty = <String, dynamic>{'verb_id': 'V2', 'columns': <dynamic>[], 'cells': <dynamic>[]};
     expect(verbCheck(empty, 'present|1sg', backCode: 'en'), isA<VerbCheckMissing>());
     expect(verbCheck(empty, '', backCode: 'en'), isA<VerbCheckNone>());
   });

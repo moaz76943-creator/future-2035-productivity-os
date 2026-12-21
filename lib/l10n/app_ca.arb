@@ -1411,6 +1411,8 @@
   "gameRoundsCount": "{count, plural, =1{1 ronda} other{{count} rondes}}",
   "faqGamesQ": "Què són els jocs?",
   "faqGamesA": "Sis jocs practiquen una baralla sense tocar el teu calendari de repàs. La ronda diària barreja les targetes més difícils de totes les baralles. Les medalles mostren la teva millor puntuació: bronze 60%, plata 80%, or 95%.",
+  "faqLearnQ": "Com aprenc un idioma aquí?",
+  "faqLearnA": "Obre Idiomes des d'Espais o des de la pestanya de targetes i tria l'idioma que estàs aprenent. Cada idioma té paraules, frases, verbs i històries, amb escolta i gramàtica al costat. El camí diari munta la lliçó d'avui amb el que toca repassar, i el que respons bé torna després d'intervals més llargs.",
   "inviteFriendTitle": "Convida un amic",
   "gameShareChallenge": "He encertat {right} de {total} a \"{game}\". Em pots guanyar?",
   "notifDailyRoundTitle": "La ronda diària és a punt",

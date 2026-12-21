@@ -1411,6 +1411,8 @@
   "gameRoundsCount": "{count, plural, one{{count} runda} few{{count} rundy} many{{count} rund} other{{count} rundy}}",
   "faqGamesQ": "Czym są gry?",
   "faqGamesA": "Sześć gier ćwiczy talię, nie ruszając harmonogramu powtórek. Runda dnia miesza najtrudniejsze fiszki ze wszystkich talii. Medale pokazują najlepszy wynik: brąz 60%, srebro 80%, złoto 95%.",
+  "faqLearnQ": "Jak uczyć się tutaj języka?",
+  "faqLearnA": "Otwórz Języki z Przestrzeni lub z zakładki fiszek, a potem wybierz język, którego się uczysz. Każdy język zawiera słowa, zdania, czasowniki i opowieści, a obok słuchanie i gramatykę. Codzienna ścieżka układa dzisiejszą lekcję z tego, co czeka na powtórkę, a to, na co odpowiadasz poprawnie, wraca po dłuższych odstępach.",
   "inviteFriendTitle": "Zaproś znajomego",
   "gameShareChallenge": "W \"{game}\" mam {right} z {total}. Pokonasz mnie?",
   "notifDailyRoundTitle": "Runda dnia jest gotowa",

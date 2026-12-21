@@ -1411,6 +1411,8 @@
   "gameRoundsCount": "{count, plural, =1{1 runde} other{{count} runder}}",
   "faqGamesQ": "Hva er spillene?",
   "faqGamesA": "Seks spill trener en kortstokk uten å røre repetisjonsplanen din. Dagens runde blander de vanskeligste kortene fra alle stokker. Medaljer viser din beste poengsum: bronse 60 %, sølv 80 %, gull 95 %.",
+  "faqLearnQ": "Hvordan lærer jeg et språk her?",
+  "faqLearnA": "Åpne Språk fra Områder eller fra flashcard-fanen, og velg språket du lærer. Hvert språk har ord, setninger, verb og fortellinger, med lytting og grammatikk ved siden av. Den daglige veien bygger dagens leksjon av det som skal repeteres, og det du svarer riktig på, kommer tilbake etter lengre mellomrom.",
   "inviteFriendTitle": "Inviter en venn",
   "gameShareChallenge": "Jeg fikk {right} av {total} i \"{game}\". Kan du slå meg?",
   "notifDailyRoundTitle": "Dagens runde er klar",

@@ -1411,6 +1411,8 @@
   "gameRoundsCount": "{count, plural, one{{count} raundas} few{{count} raundai} many{{count} raundo} other{{count} raundų}}",
   "faqGamesQ": "Kas yra žaidimai?",
   "faqGamesA": "Šeši žaidimai lavina rinkinį neliesdami jūsų kartojimo grafiko. Dienos raundas sumaišo sunkiausias visų rinkinių korteles. Medaliai rodo geriausią rezultatą: bronza 60 %, sidabras 80 %, auksas 95 %.",
+  "faqLearnQ": "Kaip čia mokausi kalbos?",
+  "faqLearnA": "Atidarykite Kalbas iš Erdvių arba iš kortelių skirtuko ir pasirinkite kalbą, kurios mokotės. Kiekvienoje kalboje yra žodžių, sakinių, veiksmažodžių ir istorijų, šalia jų – klausymas ir gramatika. Dienos kelias šiandienos pamoką sudeda iš to, ką laikas pakartoti, o tai, į ką atsakote teisingai, grįžta po ilgesnių tarpų.",
   "inviteFriendTitle": "Pakviesti draugą",
   "gameShareChallenge": "Žaidime \"{game}\" gavau {right} iš {total}. Ar gali mane įveikti?",
   "notifDailyRoundTitle": "Dienos raundas paruoštas",

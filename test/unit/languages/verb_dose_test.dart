@@ -48,7 +48,6 @@ void main() {
       difficulty: 6,
       intervalDays: 40,
       repetitions: 5,
-      lapses: 0,
       dueAt: now.add(Duration(days: dueDays)),
       lastReviewAt: now.subtract(const Duration(days: 13)),
     ),
@@ -125,7 +124,7 @@ void main() {
     // to drop the 60-second verb first, so three slots a week became seven
     // verbs a year.
     final due = [for (var i = 0; i < 40; i++) st('words', 'due-$i', dueDays: -1)];
-    expect(verbs(plan(5, day: 0, states: due)), 1);
+    expect(verbs(plan(5, states: due)), 1);
   });
 
   test('an entrant above A1 takes every second verb as a gap', () {

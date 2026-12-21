@@ -1411,6 +1411,8 @@
   "gameRoundsCount": "{count, plural, =1{1 txanda} other{{count} txanda}}",
   "faqGamesQ": "Zer dira jokoak?",
   "faqGamesA": "Sei jokoek sorta bat praktikatzen dute errepasoko egutegia ukitu gabe. Eguneko txandak sorta guztietako txartel zailenak nahasten ditu. Dominek zure punturik onena erakusten dute: brontzea 60%, zilarra 80%, urrea 95%.",
+  "faqLearnQ": "Nola ikasten dut hizkuntza bat hemen?",
+  "faqLearnA": "Ireki Hizkuntzak Espazioetatik edo txartelen fitxatik, eta aukeratu ikasten ari zaren hizkuntza. Hizkuntza bakoitzak hitzak, esaldiak, aditzak eta istorioak ditu, ondoan entzumena eta gramatika dituela. Eguneroko bideak gaurko ikasgaia errepasatzeko dagoenarekin osatzen du, eta ondo erantzuten duzuna tarte luzeagoen ondoren itzultzen da.",
   "inviteFriendTitle": "Gonbidatu lagun bat",
   "gameShareChallenge": "\"{game}\" jokoan {total}tik {right} asmatu ditut. Irabaz diezadakezu?",
   "notifDailyRoundTitle": "Eguneko txanda prest dago",

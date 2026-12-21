@@ -1411,6 +1411,8 @@
   "gameRoundsCount": "{count, plural, one{{count} runda} few{{count} runde} other{{count} rundi}}",
   "faqGamesQ": "Što su igre?",
   "faqGamesA": "Šest igara vježba špil bez diranja rasporeda ponavljanja. Dnevna runda miješa najteže kartice iz svih špilova. Medalje pokazuju najbolji rezultat: bronca 60 %, srebro 80 %, zlato 95 %.",
+  "faqLearnQ": "Kako ovdje učim jezik?",
+  "faqLearnA": "Otvorite Jezike iz Prostora ili s kartice kartica, pa odaberite jezik koji učite. Svaki jezik sadrži riječi, rečenice, glagole i priče, a pokraj njih slušanje i gramatiku. Dnevni put slaže današnju lekciju od onoga što je za ponavljanje, a ono na što točno odgovorite vraća se nakon duljih razmaka.",
   "inviteFriendTitle": "Pozovi prijatelja",
   "gameShareChallenge": "Imam {right} od {total} u igri \"{game}\". Možeš li me pobijediti?",
   "notifDailyRoundTitle": "Dnevna runda je spremna",

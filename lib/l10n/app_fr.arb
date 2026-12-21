@@ -1411,6 +1411,8 @@
   "gameRoundsCount": "{count, plural, one{{count} manche} other{{count} manches}}",
   "faqGamesQ": "Que sont les jeux ?",
   "faqGamesA": "Six jeux font travailler un paquet sans toucher à votre planning de révision. La manche du jour mélange les cartes les plus difficiles de tous les paquets. Les médailles montrent votre meilleur score : bronze 60 %, argent 80 %, or 95 %.",
+  "faqLearnQ": "Comment apprendre une langue ici ?",
+  "faqLearnA": "Ouvrez Langues depuis Espaces ou depuis l'onglet des cartes, puis choisissez la langue que vous apprenez. Chaque langue contient des mots, des phrases, des verbes et des histoires, avec l'écoute et la grammaire à côté. Le parcours du jour construit la leçon à partir de ce qui est à revoir, et ce que vous réussissez revient après des intervalles plus longs.",
   "inviteFriendTitle": "Inviter un ami",
   "gameShareChallenge": "J’ai eu {right} sur {total} à \"{game}\". Tu peux me battre ?",
   "notifDailyRoundTitle": "La manche du jour est prête",

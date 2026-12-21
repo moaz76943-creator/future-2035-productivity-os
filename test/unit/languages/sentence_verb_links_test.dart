@@ -105,7 +105,7 @@ void main() {
   test('T09: the same text under two ids stays two sentences', () {
     // Identity is the id, never the words. Both parse, each keeps its own
     // link, and pairing a meaning onto one cannot touch the other.
-    final a = SentenceItem.parse(_sentence([_link()], id: 'S1'))!;
+    final a = SentenceItem.parse(_sentence([_link()]))!;
     final b = SentenceItem.parse(
       _sentence([_link(verb: 'V9', facet: 'past|1sg')], id: 'S2'),
     )!;

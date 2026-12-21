@@ -1411,6 +1411,8 @@
   "gameRoundsCount": "{count, plural, =1{1 raund} other{{count} raund}}",
   "faqGamesQ": "Oʻyinlar nima?",
   "faqGamesA": "Oltita oʻyin takrorlash jadvalingizga tegmasdan toʻplam bilan mashq qilish imkonini beradi. Kunlik raund barcha toʻplamlardagi eng qiyin kartochkalarni aralashtiradi. Medallar eng yaxshi natijangizni koʻrsatadi: bronza 60%, kumush 80%, oltin 95%.",
+  "faqLearnQ": "Bu yerda tilni qanday o‘rganaman?",
+  "faqLearnA": "Bo‘shliqlardan yoki kartochkalar yorlig‘idan Tillarni oching va o‘rganayotgan tilingizni tanlang. Har bir tilda so‘zlar, gaplar, fe’llar va hikoyalar bor; yonida tinglash va grammatika turadi. Kundalik yo‘l bugungi darsni takrori kelganlardan tuzadi; to‘g‘ri javob berganlaringiz uzoqroq oraliqlardan keyin qaytadi.",
   "inviteFriendTitle": "Doʻstingizni taklif qiling",
   "gameShareChallenge": "\"{game}\" oʻyinida {total} tadan {right} tasiga toʻgʻri javob berdim. Meni yenga olasizmi?",
   "notifDailyRoundTitle": "Kunlik raund tayyor",

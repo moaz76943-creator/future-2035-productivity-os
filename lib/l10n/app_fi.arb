@@ -1411,6 +1411,8 @@
   "gameRoundsCount": "{count, plural, =1{1 kierros} other{{count} kierrosta}}",
   "faqGamesQ": "Mitä pelit ovat?",
   "faqGamesA": "Kuusi peliä harjoittaa pakkaa koskematta kertausaikatauluusi. Päivän kierros sekoittaa kaikkien pakkojen vaikeimmat kortit. Mitalit näyttävät parhaan tuloksesi: pronssi 60 %, hopea 80 %, kulta 95 %.",
+  "faqLearnQ": "Miten opin kielen täällä?",
+  "faqLearnA": "Avaa Kielet Tiloista tai muistikorttivälilehdeltä ja valitse kieli, jota opiskelet. Jokaisessa kielessä on sanoja, lauseita, verbejä ja tarinoita, niiden vieressä kuuntelua ja kielioppia. Päivän polku rakentaa tämän päivän oppitunnin siitä, mikä on kerrattavana, ja oikein vastatut palaavat pidempien välien jälkeen.",
   "inviteFriendTitle": "Kutsu ystävä",
   "gameShareChallenge": "Sain pelissä \"{game}\" {right}/{total}. Voitatko minut?",
   "notifDailyRoundTitle": "Päivän kierros on valmis",

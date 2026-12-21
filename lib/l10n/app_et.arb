@@ -1411,6 +1411,8 @@
   "gameRoundsCount": "{count, plural, =1{1 voor} other{{count} vooru}}",
   "faqGamesQ": "Mis mängud need on?",
   "faqGamesA": "Kuus mängu harjutavad pakki, ilma et need puudutaksid Teie kordamisgraafikut. Päevane voor segab kõigi pakkide raskeimad kaardid. Medalid näitavad parimat tulemust: pronks 60%, hõbe 80%, kuld 95%.",
+  "faqLearnQ": "Kuidas ma siin keelt õpin?",
+  "faqLearnA": "Avage Keeled Ruumidest või mälukaartide vahekaardilt ja valige keel, mida õpite. Igas keeles on sõnad, laused, tegusõnad ja lood, nende kõrval kuulamine ja grammatika. Igapäevane rada paneb tänase tunni kokku sellest, mis vajab kordamist, ja see, millele õigesti vastate, tuleb tagasi pikemate vahede järel.",
   "inviteFriendTitle": "Kutsu sõber",
   "gameShareChallenge": "Sain mängus \"{game}\" {right} {total}-st. Kas suudad mind võita?",
   "notifDailyRoundTitle": "Päevane voor on valmis",

@@ -1411,6 +1411,8 @@
   "gameRoundsCount": "{count, plural, =1{1 runde} other{{count} runder}}",
   "faqGamesQ": "Hvad er spillene?",
   "faqGamesA": "Seks spil træner et sæt uden at røre din genopfriskningsplan. Dagens runde blander de sværeste kort fra alle sæt. Medaljer viser din bedste score: bronze 60 %, sølv 80 %, guld 95 %.",
+  "faqLearnQ": "Hvordan lærer jeg et sprog her?",
+  "faqLearnA": "Åbn Sprog fra Områder eller fra flashcard-fanen, og vælg det sprog, du lærer. Hvert sprog rummer ord, sætninger, udsagnsord og historier, med lytning og grammatik ved siden af. Den daglige sti bygger dagens lektion af det, der skal repeteres, og det, du svarer rigtigt på, kommer tilbage efter længere mellemrum.",
   "inviteFriendTitle": "Inviter en ven",
   "gameShareChallenge": "Jeg fik {right} ud af {total} i \"{game}\". Kan du slå mig?",
   "notifDailyRoundTitle": "Dagens runde er klar",

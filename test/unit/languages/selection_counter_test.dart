@@ -46,7 +46,6 @@ void main() {
           difficulty: 6,
           intervalDays: 40,
           repetitions: 5,
-          lapses: 0,
           dueAt: now.add(const Duration(days: 30)),
           lastReviewAt: now.subtract(const Duration(days: 13)),
         ),

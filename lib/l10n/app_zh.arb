@@ -1411,6 +1411,8 @@
   "gameRoundsCount": "{count, plural, =1{1 轮} other{{count} 轮}}",
   "faqGamesQ": "游戏是什么？",
   "faqGamesA": "六种游戏用来练习卡组，不会影响你的复习计划。每日一轮会混合所有卡组中最难的卡片。奖牌显示你的最高分：铜牌 60%，银牌 80%，金牌 95%。",
+  "faqLearnQ": "我在这里怎么学一门语言？",
+  "faqLearnA": "从“空间”或闪卡标签页打开语言，然后选择你正在学的语言。每门语言都有单词、句子、动词和故事，旁边还有听力和语法。每日路径会根据到期的内容安排今天的课程，答对的内容会隔更久才再次出现。",
   "inviteFriendTitle": "邀请朋友",
   "gameShareChallenge": "我在“{game}”中答对了 {right}/{total}，你能赢我吗？",
   "notifDailyRoundTitle": "每日一轮已就绪",

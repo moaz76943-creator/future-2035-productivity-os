@@ -1411,6 +1411,8 @@
   "gameRoundsCount": "{count, plural, zero{{count} raundu} one{{count} raunds} other{{count} raundi}}",
   "faqGamesQ": "Kas ir spēles?",
   "faqGamesA": "Sešas spēles trenē kartīšu komplektu, neskarot jūsu atkārtošanas grafiku. Dienas raunds sajauc visu komplektu grūtākās kartītes. Medaļas rāda labāko rezultātu: bronza 60%, sudrabs 80%, zelts 95%.",
+  "faqLearnQ": "Kā es šeit mācos valodu?",
+  "faqLearnA": "Atveriet Valodas no Telpām vai no kartīšu cilnes un izvēlieties valodu, ko mācāties. Katrā valodā ir vārdi, teikumi, darbības vārdi un stāsti, tiem līdzās klausīšanās un gramatika. Dienas ceļš šodienas nodarbību saliek no tā, kas jāatkārto, un tas, uz ko atbildat pareizi, atgriežas pēc garākiem starplaikiem.",
   "inviteFriendTitle": "Uzaicināt draugu",
   "gameShareChallenge": "Spēlē \"{game}\" ieguvu {right} no {total}. Vai vari mani pārspēt?",
   "notifDailyRoundTitle": "Dienas raunds ir gatavs",

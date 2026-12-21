@@ -186,7 +186,7 @@ void main() {
                 'size': '${ic.rect.width.round()}x${ic.rect.height.round()}',
                 'enabled': ic.enabled,
               };
-              if (ic.label.isEmpty) problems.add('$path > ${c.label}: unlabeled ${ic.role}');
+              if (ic.label.isEmpty) problems.add('$path > ${c.label}: unlabeled ${ic.role} at ${ic.rect}');
               if (!ic.enabled || ic.role == 'textField') {
                 irow['result'] = ic.enabled ? 'TEXT_INPUT' : 'DISABLED';
                 rows.add(irow);

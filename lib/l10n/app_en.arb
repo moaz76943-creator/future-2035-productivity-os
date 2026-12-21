@@ -6775,6 +6775,14 @@
   "@faqGamesA": {
     "description": "FAQ answer"
   },
+  "faqLearnQ": "How do I learn a language here?",
+  "@faqLearnQ": {
+    "description": "FAQ question: the languages unit (/learn)"
+  },
+  "faqLearnA": "Open Languages from Spaces or from the flashcards tab, then choose the language you are learning. Each language holds words, sentences, verbs and stories, with listening and grammar beside them. The daily path builds today's lesson from what is due, and things you answer correctly come back after longer gaps.",
+  "@faqLearnA": {
+    "description": "FAQ answer: where the languages door is, what each language holds, and how the daily path spaces reviews"
+  },
   "inviteFriendTitle": "Invite a friend",
   "@inviteFriendTitle": {
     "description": "Settings About: invite a friend (share sheet)"

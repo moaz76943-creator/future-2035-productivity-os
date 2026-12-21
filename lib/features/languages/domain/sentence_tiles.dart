@@ -172,8 +172,9 @@ class UniqueWordGlosses {
     for (final w in words) {
       final id = w.s('id');
       final value = w.s('value')?.trim();
-      if (id == null || value == null || value.isEmpty || hasSenseNote(id))
+      if (id == null || value == null || value.isEmpty || hasSenseNote(id)) {
         continue;
+      }
       byValue.putIfAbsent(value, () => []).add(id);
     }
     final out = <String, ({String id, String meaning})>{};
@@ -337,8 +338,9 @@ List<SentenceSegment> _highlight(
     final surface = text.substring(start, start + length);
     final claimed = s.s('surface');
     if (claimed == null || claimed != surface) continue;
-    if (kept.any((k) => start < k.start + k.length && k.start < start + length))
+    if (kept.any((k) => start < k.start + k.length && k.start < start + length)) {
       continue;
+    }
     kept.add((start: start, length: length, id: id));
   }
   kept.sort((a, b) => a.start.compareTo(b.start));

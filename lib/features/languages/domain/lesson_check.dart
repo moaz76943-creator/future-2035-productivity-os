@@ -112,7 +112,9 @@ LessonPair? lessonPair(
     if (prompt.trim().isEmpty || answer.trim().isEmpty) return null;
     // A prompt that already says its answer is not a check.
     if (normalizeAnswer(prompt, lang: promptTag ?? tag) ==
-        normalizeAnswer(answer, lang: answerTag ?? backTag)) return null;
+        normalizeAnswer(answer, lang: answerTag ?? backTag)) {
+      return null;
+    }
     return LessonPair(
       itemId: itemId,
       prompt: prompt,

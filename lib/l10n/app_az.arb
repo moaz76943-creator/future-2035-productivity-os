@@ -1411,6 +1411,8 @@
   "gameRoundsCount": "{count, plural, =1{1 raund} other{{count} raund}}",
   "faqGamesQ": "Oyunlar nədir?",
   "faqGamesA": "Altı oyun təkrar cədvəlinizə toxunmadan bir dəstəni məşq etdirir. Gündəlik raund bütün dəstlərin ən çətin kartlarını qarışdırır. Medallar ən yaxşı nəticəni göstərir: bürünc 60%, gümüş 80%, qızıl 95%.",
+  "faqLearnQ": "Burada dili necə öyrənim?",
+  "faqLearnA": "Məkanlardan və ya kartlar bölməsindən Dilləri açın və öyrəndiyiniz dili seçin. Hər dildə sözlər, cümlələr, fellər və hekayələr var; yanında dinləmə və qrammatika dayanır. Gündəlik yol bugünkü dərsi təkrarı çatmışlardan qurur; düzgün cavab verdikləriniz daha uzun fasilələrlə geri qayıdır.",
   "inviteFriendTitle": "Dostunu dəvət et",
   "gameShareChallenge": "\"{game}\" oyununda {total} sualdan {right} düz cavab verdim. Məni keçə bilərsən?",
   "notifDailyRoundTitle": "Gündəlik raund hazırdır",

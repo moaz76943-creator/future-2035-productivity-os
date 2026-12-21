@@ -92,7 +92,7 @@ void main() {
 
   test('no field, another version, or an empty phone is an empty list', () {
     expect(wordExamples({'id': 'W1'}, recordOf: recordOf, meanings: const {}), isEmpty);
-    final future = word()..['links'] = {'v': 99, 'sentences': []};
+    final future = word()..['links'] = {'v': 99, 'sentences': <dynamic>[]};
     expect(wordExamples(future, recordOf: recordOf, meanings: const {}), isEmpty);
     expect(wordExamples(word(), recordOf: (_, _) => null, meanings: const {}), isEmpty);
     expect(wordCollocation(word(), recordOf: (_, _) => null), isNull);

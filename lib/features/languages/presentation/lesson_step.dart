@@ -7,7 +7,6 @@ import '../../../core/design_system/tokens.dart';
 import '../../../l10n/gen/app_localizations.dart';
 import '../domain/code_labels.dart';
 import '../domain/content_manifest.dart';
-import '../domain/content_records.dart';
 import '../domain/exercise_grading.dart';
 import '../domain/content_srs.dart';
 import '../domain/lesson_check.dart';

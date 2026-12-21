@@ -24,7 +24,7 @@
    306 lib/core/database/app_database.dart  [DatabaseNewerThanAppException,AppDatabase]
     67 lib/core/database/database_connection.dart  [CipherUnavailableException]
     98 lib/core/database/tables/goals.dart  [Goals,GoalEntries,GoalTasks]
-   201 lib/core/database/tables/learning.dart  [LearningProgress,ContentReviewStates,ContentReviewLogs]
+   203 lib/core/database/tables/learning.dart  [LearningProgress,ContentReviewStates,ContentReviewLogs]
    361 lib/core/database/tables/projects.dart  [Projects,Milestones,Tasks]
     38 lib/core/database/tables/reading.dart  [ReadingTexts]
     21 lib/core/database/tables.dart  [Timestamps]
@@ -194,7 +194,6 @@
    173 lib/features/flashcards/data/flashcards_repository/transfer.dart  [FlashcardsTransfer]
    216 lib/features/flashcards/data/flashcards_repository.dart  [FlashcardsRepository,PracticeFilter]
    217 lib/features/flashcards/data/github_word_packs.dart  [GithubWordPacks]
-    55 lib/features/flashcards/data/word_pack_media.dart  [WordPackMedia,GithubWordPackMedia]
    298 lib/features/flashcards/data/word_packs.dart  [WordPack]
     47 lib/features/flashcards/domain/card_extras.dart  [CardField,CardExtras]
     29 lib/features/flashcards/domain/card_field_labels.dart
@@ -245,10 +244,10 @@
    109 lib/features/flashcards/presentation/deck_screen.dart  [_DeckMenu,_CardFilter,_CardAction]
    204 lib/features/flashcards/presentation/deck_stats_screen.dart  [DeckStatsScreen,_Body]
    168 lib/features/flashcards/presentation/deck_tile_actions.dart
-    91 lib/features/flashcards/presentation/decks_screen/deck_header.dart  [_DecksHeader,_NewDeckButton]
+    97 lib/features/flashcards/presentation/decks_screen/deck_header.dart  [_DecksHeader,_NewDeckButton]
    305 lib/features/flashcards/presentation/decks_screen/deck_sections.dart  [_EmptyDecks,_DueBanner,_DailyRoundCard]
    183 lib/features/flashcards/presentation/decks_screen/deck_tiles.dart  [_DeckTile,_DeckPicture,_DeckRing]
-   115 lib/features/flashcards/presentation/decks_screen.dart  [DecksScreen]
+   119 lib/features/flashcards/presentation/decks_screen.dart  [DecksScreen]
     38 lib/features/flashcards/presentation/game_meta.dart
    127 lib/features/flashcards/presentation/game_share_card.dart  [GameShareCard]
    367 lib/features/flashcards/presentation/review_screen/flip_card.dart  [_FlipCard,_RatingBar]
@@ -286,7 +285,7 @@
    170 lib/features/flashcards/presentation/widgets/sections_reorder_sheet.dart  [SectionsReorderSheet,_SectionsReorderSheetState]
    131 lib/features/flashcards/presentation/widgets/starter_sheet.dart  [_StarterSheet,_StarterSheetState]
    225 lib/features/flashcards/presentation/widgets/study_summary.dart  [TodayStudyCard,_WeekSheet,_Line]
-   112 lib/features/flashcards/presentation/widgets/word_pack_level_bar.dart  [WordPackLevelBar]
+    65 lib/features/flashcards/presentation/widgets/word_pack_level_bar.dart  [WordPackLevelBar]
     45 lib/features/flashcards/presentation/widgets/word_pack_topics.dart
     92 lib/features/flashcards/presentation/widgets/word_packs_sheet/packs_add.dart  [_PacksAdd]
    193 lib/features/flashcards/presentation/widgets/word_packs_sheet/packs_body.dart  [_PackPlan,_PacksBody]
@@ -344,13 +343,14 @@
     95 lib/features/habits/presentation/widgets/habit_actions.dart
    310 lib/features/habits/presentation/widgets/habit_editor_sheet.dart  [HabitEditorSheet,_HabitEditorSheetState,_DayChip]
    132 lib/features/habits/presentation/widgets/habit_visuals.dart  [HabitCheckInButton,StreakLabel]
-   211 lib/features/help/domain/feature_guide.dart  [GuideEntry]
+   219 lib/features/help/domain/feature_guide.dart  [GuideEntry]
     78 lib/features/help/presentation/help_screen.dart  [HelpScreen]
    140 lib/features/help/presentation/tour_sheet.dart  [TourLauncher,_TourLauncherState,_Tour]
-   246 lib/features/languages/application/learn_providers.dart  [ContentDisk]
-   276 lib/features/languages/data/content_srs_repository.dart  [ContentSrsRepository]
+   255 lib/features/languages/application/learn_providers.dart  [ContentDisk]
+   300 lib/features/languages/data/content_srs_repository.dart  [ContentSrsRepository]
    393 lib/features/languages/data/content_store.dart  [ContentFailure,ContentException,ContentStore]
-   219 lib/features/languages/data/learning_repository.dart  [LearningRepository]
+   112 lib/features/languages/data/learning_attempt_repository.dart  [AttemptOutcome,LearningAttemptRepository]
+   247 lib/features/languages/data/learning_repository.dart  [LearningRepository]
    191 lib/features/languages/data/leech_treatment_repository.dart  [LeechTreatmentRepository]
    385 lib/features/languages/domain/answer_scoring.dart
     45 lib/features/languages/domain/blank_token.dart
@@ -358,23 +358,26 @@
    253 lib/features/languages/domain/code_labels_a.dart
    214 lib/features/languages/domain/code_labels_b.dart
    152 lib/features/languages/domain/common_error_display.dart
-   282 lib/features/languages/domain/content_links.dart
+   333 lib/features/languages/domain/content_links.dart
    325 lib/features/languages/domain/content_manifest.dart  [ContentSection,ContentFile,SectionEntry]
-   196 lib/features/languages/domain/content_records.dart  [Concept,WordItem,SentenceItem]
+   206 lib/features/languages/domain/content_records.dart  [Concept,WordItem,SentenceItem]
    322 lib/features/languages/domain/content_srs.dart  [LanguageSections,SectionKind,ContentRef]
-   298 lib/features/languages/domain/daily_path.dart  [DailyPath]
+   334 lib/features/languages/domain/daily_path.dart  [DailyPath]
     64 lib/features/languages/domain/daily_path_selection.dart
    120 lib/features/languages/domain/daily_path_types.dart  [PathProfile,CatalogItem,Lesson]
    116 lib/features/languages/domain/dialect_compare.dart  [DialectDiff,DialectRow]
    115 lib/features/languages/domain/exercise_grading.dart  [ExerciseOutcome]
    131 lib/features/languages/domain/language_codes.dart  [LanguageCodes]
    273 lib/features/languages/domain/leech_treatment.dart  [TreatmentStep,TreatmentSession,TreatmentResult]
-   373 lib/features/languages/domain/lesson_check.dart  [LessonPair,LessonChoice]
-   362 lib/features/languages/domain/pacing_policies.dart  [PacingPolicies,ReviewLoad,SelectionFix]
+   276 lib/features/languages/domain/lesson_check.dart  [LessonPair,LessonChoice]
+   394 lib/features/languages/domain/pacing_policies.dart  [PacingPolicies,ReviewLoad,SelectionFix]
+    35 lib/features/languages/domain/pacing_verb_dose.dart  [VerbDose]
    127 lib/features/languages/domain/record_access.dart  [RecordAccess]
-   367 lib/features/languages/domain/sentence_tiles.dart  [SentenceUnit,UniqueWordGlosses,SentenceBreakdown]
+   369 lib/features/languages/domain/sentence_tiles.dart  [SentenceUnit,UniqueWordGlosses,SentenceBreakdown]
+   136 lib/features/languages/domain/sentence_verb_links.dart
     66 lib/features/languages/domain/story_episode_display.dart
    166 lib/features/languages/domain/verb_cell_display.dart
+   156 lib/features/languages/domain/verb_check.dart  [VerbCheck,VerbCheckReady,VerbCheckMissing]
     82 lib/features/languages/domain/who_said_it.dart  [WhoSaidIt]
    208 lib/features/languages/domain/word_links.dart
     65 lib/features/languages/presentation/add_to_study.dart
@@ -382,35 +385,38 @@
    386 lib/features/languages/presentation/daily_path_screen.dart  [DailyPathScreen,_DailyPathScreenState]
    314 lib/features/languages/presentation/dialect_compare_screen.dart  [DialectCompareScreen,_DialectCompareScreenState]
    142 lib/features/languages/presentation/dialogue_end.dart  [DialogueEnd]
-   374 lib/features/languages/presentation/dialogue_listening.dart  [DialogueListeningBody,_DialogueListeningBodyState]
+   386 lib/features/languages/presentation/dialogue_listening.dart  [DialogueListeningBody,_DialogueListeningBodyState]
    272 lib/features/languages/presentation/exercise_card.dart  [ExerciseCard,_ExerciseCardState]
    177 lib/features/languages/presentation/exercises_screen.dart  [ExercisesScreen,_SessionStarter,ExerciseSession]
-   358 lib/features/languages/presentation/explanation_screens.dart  [CollocationsScreen,GrammarScreen,_GrammarPage]
-   393 lib/features/languages/presentation/language_screen.dart  [LanguageScreen,_SectionTile,_SectionTileState]
+   354 lib/features/languages/presentation/explanation_screens.dart  [CollocationsScreen,GrammarScreen,_GrammarPage]
+   394 lib/features/languages/presentation/language_screen.dart  [LanguageScreen,_SectionTile,_SectionTileState]
    146 lib/features/languages/presentation/learn_screen.dart  [LearnScreen,_LearnScreenState]
-   317 lib/features/languages/presentation/learn_widgets.dart  [Directed,SpeakButton,MaterialTile]
-   241 lib/features/languages/presentation/leech_extras.dart
+   327 lib/features/languages/presentation/learn_widgets.dart  [Directed,SpeakButton,MaterialTile]
+   245 lib/features/languages/presentation/leech_extras.dart
    290 lib/features/languages/presentation/leech_screen.dart  [LeechScreen,LeechCard]
    246 lib/features/languages/presentation/lesson_check_card.dart  [ChoiceCheck,_ChoiceCheckState,TypedCheck]
    304 lib/features/languages/presentation/lesson_player.dart  [LessonPlayer,_LessonPlayerState]
-   395 lib/features/languages/presentation/lesson_step.dart  [LessonStep]
+   343 lib/features/languages/presentation/lesson_step.dart  [LessonStep]
+   137 lib/features/languages/presentation/lesson_verb_step.dart  [LessonVerbStep]
    201 lib/features/languages/presentation/letters_screen.dart  [LettersScreen]
    245 lib/features/languages/presentation/listening_letters.dart  [ListeningScreen,DictationBody,_DictationBodyState]
    323 lib/features/languages/presentation/more_sections.dart  [SynonymsScreen,CommonErrorsScreen,IdiomsScreen]
    123 lib/features/languages/presentation/questions.dart  [Questions,_QuestionsState]
    364 lib/features/languages/presentation/reading_screens.dart  [ConversationsScreen,_DialoguePage,GradedTextsScreen]
-    71 lib/features/languages/presentation/record_exercise.dart
-   389 lib/features/languages/presentation/section_common.dart  [SectionArgs,SectionList,_SectionListState]
+    73 lib/features/languages/presentation/record_exercise.dart
+   394 lib/features/languages/presentation/section_common.dart  [SectionArgs,SectionList,_SectionListState]
+    59 lib/features/languages/presentation/section_order.dart
     61 lib/features/languages/presentation/section_router.dart
-   109 lib/features/languages/presentation/self_check_panel.dart  [SelfCheckPanel]
-   179 lib/features/languages/presentation/sentences_screen.dart  [SentencesScreen,_SentencesScreenState]
-   121 lib/features/languages/presentation/storage_screen.dart  [StorageScreen,_SectionRow]
+   108 lib/features/languages/presentation/self_check_panel.dart  [SelfCheckPanel]
+   213 lib/features/languages/presentation/sentence_verb_page.dart  [SentenceVerbPage,_SentenceVerbPageState]
+   217 lib/features/languages/presentation/sentences_screen.dart  [SentencesScreen,_SentencesScreenState]
+   122 lib/features/languages/presentation/storage_screen.dart  [StorageScreen,_SectionRow]
    252 lib/features/languages/presentation/stories_tracks.dart  [StoriesScreen,_SeriesPage,GoalTracksScreen]
     84 lib/features/languages/presentation/story_cast.dart  [StoryCast]
    164 lib/features/languages/presentation/story_episode_end.dart  [StoryEpisodeEnd]
    116 lib/features/languages/presentation/text_end.dart  [TextEnd]
    190 lib/features/languages/presentation/track_items.dart  [TrackItemPage,TrackItemBody,_TrackItemBodyState]
-   267 lib/features/languages/presentation/verbs_screen.dart  [VerbsScreen,VerbTablePage,VerbTableView]
+   365 lib/features/languages/presentation/verbs_screen.dart  [VerbsScreen,VerbTablePage,_VerbGrammar]
    130 lib/features/languages/presentation/word_links_extras.dart
    142 lib/features/languages/presentation/word_order_tiles.dart  [WordOrderTiles,_WordOrderTilesState]
    195 lib/features/languages/presentation/words_screen.dart  [WordsScreen,_WordsScreenState]
@@ -421,12 +427,12 @@
    101 lib/features/notes/data/notes_transfer.dart  [NotesTransfer]
    280 lib/features/notes/presentation/markdown_preview.dart  [MarkdownPreview,_MarkdownPreviewState]
     30 lib/features/notes/presentation/new_note_screen.dart  [NewNoteScreen,_NewNoteScreenState]
-   282 lib/features/notes/presentation/note_actions.dart  [Picked,_NewNotebookDialog,_NewNotebookDialogState]
-   247 lib/features/notes/presentation/note_editing_controller.dart  [NoteEditingController]
+   299 lib/features/notes/presentation/note_actions.dart  [Picked,_NewNotebookDialog,_NewNotebookDialogState]
+   253 lib/features/notes/presentation/note_editing_controller.dart  [NoteEditingController]
    326 lib/features/notes/presentation/note_editor_screen/directional_field.dart  [_DirectionalField,_MetaRow,_FormatToolbar]
    132 lib/features/notes/presentation/note_editor_screen/image_options.dart  [_NoteImageOptions]
-    95 lib/features/notes/presentation/note_editor_screen/note_editor_actions.dart  [_NoteEditorActions]
-   369 lib/features/notes/presentation/note_editor_screen/note_editor_screen_state.dart  [_NoteEditorScreenState]
+   103 lib/features/notes/presentation/note_editor_screen/note_editor_actions.dart  [_NoteEditorActions]
+   376 lib/features/notes/presentation/note_editor_screen/note_editor_screen_state.dart  [_NoteEditorScreenState]
     53 lib/features/notes/presentation/note_editor_screen.dart  [NoteSaveStatus,NoteEditorScreen]
    136 lib/features/notes/presentation/note_image_view.dart  [NoteImageView,_Framed]
     79 lib/features/notes/presentation/note_templates.dart  [NoteTemplate,NoteTemplatesRow]
@@ -485,7 +491,7 @@
     95 lib/features/reading/presentation/ambient_sheet.dart  [_AmbientSheet,_Level]
     77 lib/features/reading/presentation/marks_sheet.dart  [_MarksSheet]
    172 lib/features/reading/presentation/practice_sheet.dart  [_PracticeSheet,_VoiceRow]
-   314 lib/features/reading/presentation/reader_controls.dart  [ReaderControls,_ModeSwitch,_Letter]
+   315 lib/features/reading/presentation/reader_controls.dart  [ReaderControls,_ModeSwitch,_Letter]
    212 lib/features/reading/presentation/reader_screen.dart  [ReaderScreen,_ReaderScreenState]
     54 lib/features/reading/presentation/reader_screen_actions.dart  [_ReaderScreenActions]
    214 lib/features/reading/presentation/reader_text_view.dart  [ReaderTextView,ReaderBlock,_ReaderBlockState]
@@ -513,7 +519,7 @@
     62 lib/features/settings/presentation/dnd_tile.dart  [DndTile,_DndTileState]
     93 lib/features/settings/presentation/end_tone_sheet.dart  [EndToneTile,_EndToneSheet]
     85 lib/features/settings/presentation/error_log_sheet.dart  [_ErrorLogSheet,_ErrorLogSheetState]
-    69 lib/features/settings/presentation/language_chips.dart  [LanguageChips]
+    76 lib/features/settings/presentation/language_chips.dart  [LanguageChips]
    128 lib/features/settings/presentation/language_options.dart  [LanguageOptionList,_LanguageOptionListState]
     38 lib/features/settings/presentation/settings_screen/care_section.dart  [_CareSection]
    117 lib/features/settings/presentation/settings_screen/data_section.dart  [_DataAboutSection]
@@ -537,7 +543,7 @@
    138 lib/features/sounds/presentation/widgets/sound_tile.dart  [SoundTile]
     68 lib/features/sounds/presentation/widgets/sounds_sections.dart
     16 lib/features/sounds/presentation/widgets/toggle_sound.dart
-   306 lib/features/spaces/presentation/spaces_screen.dart  [SpacesScreen,_Space,_Featured]
+   322 lib/features/spaces/presentation/spaces_screen.dart  [SpacesScreen,_Space,_Featured]
     61 lib/features/tasks/application/tasks_providers.dart  [TaskFilterController]
    137 lib/features/tasks/data/tasks_repository/relations.dart  [TaskRelations]
    100 lib/features/tasks/data/tasks_repository/task_status.dart  [TaskStatus,TaskFilter,TaskDraft]

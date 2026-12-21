@@ -63,11 +63,21 @@ class _DialogueListeningBodyState extends ConsumerState<DialogueListeningBody> {
   var _lineHeard = false;
   String? _picked;
 
+  // Taken while the widget is alive: ref itself is unsafe in dispose,
+  // and the stop below is the one call that has to happen there.
+  late final TtsService _tts;
+
+  @override
+  void initState() {
+    super.initState();
+    _tts = ref.read(ttsServiceProvider);
+  }
+
   @override
   void dispose() {
     // The loop only checks mounted between turns; without this the current
     // turn kept speaking after the learner left the page.
-    unawaited(ref.read(ttsServiceProvider).stop());
+    unawaited(_tts.stop());
     super.dispose();
   }
 
@@ -149,7 +159,7 @@ class _DialogueListeningBodyState extends ConsumerState<DialogueListeningBody> {
       correct: ok ? 1 : 0,
       total: 1,
       srsRef: switch (widget.record['srs_ref']) {
-        final Map m => m.cast<String, dynamic>(),
+        final Map<dynamic, dynamic> m => m.cast<String, dynamic>(),
         _ => null,
       },
     );
@@ -167,7 +177,9 @@ class _DialogueListeningBodyState extends ConsumerState<DialogueListeningBody> {
           Text(l10n.learnWhoSaidItHint),
           const SizedBox(height: Space.md),
         ],
-        Row(
+        Wrap(
+          spacing: Space.xs,
+          runSpacing: Space.xs,
           children: [
             FilledButton.icon(
               key: const Key('learnDialoguePlay'),
@@ -175,7 +187,6 @@ class _DialogueListeningBodyState extends ConsumerState<DialogueListeningBody> {
               icon: const Icon(Icons.play_arrow_rounded),
               label: Text(l10n.learnPlayAudio),
             ),
-            const SizedBox(width: Space.xs),
             OutlinedButton(
               onPressed: _playing ? null : () => unawaited(_play(0.75)),
               child: Text(l10n.learnSlowPlayback),
@@ -227,7 +238,9 @@ class _DialogueListeningBodyState extends ConsumerState<DialogueListeningBody> {
         children: [
           Text(l10n.learnWhoSaidIt, style: context.text.titleMedium),
           const SizedBox(height: Space.sm),
-          Row(
+          Wrap(
+            spacing: Space.xs,
+            runSpacing: Space.xs,
             children: [
               FilledButton.icon(
                 key: const Key('learnWhoSaidItPlay'),
@@ -235,7 +248,6 @@ class _DialogueListeningBodyState extends ConsumerState<DialogueListeningBody> {
                 icon: const Icon(Icons.replay_rounded),
                 label: Text(l10n.learnPlayLine),
               ),
-              const SizedBox(width: Space.xs),
               OutlinedButton(
                 onPressed: _playing
                     ? null

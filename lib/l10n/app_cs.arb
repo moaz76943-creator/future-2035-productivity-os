@@ -1411,6 +1411,8 @@
   "gameRoundsCount": "{count, plural, one{{count} kolo} few{{count} kola} other{{count} kol}}",
   "faqGamesQ": "Jaké jsou hry?",
   "faqGamesA": "Šest her procvičuje sadu, aniž by se dotklo plánu opakování. Denní kolo míchá nejtěžší kartičky ze všech sad. Medaile ukazují nejlepší výsledek: bronz 60 %, stříbro 80 %, zlato 95 %.",
+  "faqLearnQ": "Jak se tu naučím jazyk?",
+  "faqLearnA": "Otevřete Jazyky z Prostorů nebo ze záložky kartiček a vyberte jazyk, který se učíte. Každý jazyk obsahuje slova, věty, slovesa a příběhy, vedle nich poslech a gramatiku. Denní cesta skládá dnešní lekci z toho, co je na řadě k opakování, a to, na co odpovíte správně, se vrací po delších odstupech.",
   "inviteFriendTitle": "Pozvat kamaráda",
   "gameShareChallenge": "Ve hře \"{game}\" mám {right} z {total}. Porazíš mě?",
   "notifDailyRoundTitle": "Denní kolo je připravené",

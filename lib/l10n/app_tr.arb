@@ -1411,6 +1411,8 @@
   "gameRoundsCount": "{count, plural, =1{1 tur} other{{count} tur}}",
   "faqGamesQ": "Oyunlar nedir?",
   "faqGamesA": "Altı oyun, tekrar takviminize dokunmadan bir desteyi çalıştırır. Günlük tur tüm destelerin en zor kartlarını karıştırır. Madalyalar en iyi skorunuzu gösterir: bronz %60, gümüş %80, altın %95.",
+  "faqLearnQ": "Burada nasıl dil öğrenirim?",
+  "faqLearnA": "Alanlar'dan ya da kartlar sekmesinden Diller'i açın ve öğrendiğiniz dili seçin. Her dilde kelimeler, cümleler, fiiller ve hikâyeler var; yanında dinleme ve dil bilgisi duruyor. Günlük yol, bugünün dersini tekrarı gelenlerden kurar; doğru cevapladıklarınız daha uzun aralıklarla geri döner.",
   "inviteFriendTitle": "Bir arkadaşınızı davet edin",
   "gameShareChallenge": "\"{game}\" oyununda {total} sorudan {right} doğru yaptım. Beni geçebilir misin?",
   "notifDailyRoundTitle": "Günlük tur hazır",

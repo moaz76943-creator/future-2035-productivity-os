@@ -1411,6 +1411,8 @@
   "gameRoundsCount": "{count, plural, =1{1 runda} other{{count} rundor}}",
   "faqGamesQ": "Vad är spelen?",
   "faqGamesA": "Sex spel tränar en kortlek utan att röra ditt repetitionsschema. Dagens runda blandar de svåraste korten från alla kortlekar. Medaljer visar ditt bästa resultat: brons 60 %, silver 80 %, guld 95 %.",
+  "faqLearnQ": "Hur lär jag mig ett språk här?",
+  "faqLearnA": "Öppna Språk från Utrymmen eller från flashcard-fliken och välj språket du lär dig. Varje språk innehåller ord, meningar, verb och berättelser, med lyssning och grammatik bredvid. Den dagliga vägen bygger dagens lektion av det som ska repeteras, och det du svarar rätt på kommer tillbaka efter längre mellanrum.",
   "inviteFriendTitle": "Bjud in en vän",
   "gameShareChallenge": "Jag fick {right} av {total} i \"{game}\". Kan du slå mig?",
   "notifDailyRoundTitle": "Dagens runda är klar",
