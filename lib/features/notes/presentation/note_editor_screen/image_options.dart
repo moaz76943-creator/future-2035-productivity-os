@@ -44,8 +44,9 @@ extension _NoteImageOptions on _NoteEditorScreenState {
             setSheet(() {});
           }
 
-          Widget side(String code, IconData icon) => IconButton.filledTonal(
+          Widget side(String code, IconData icon, String tip) => IconButton.filledTonal(
             key: Key('imageAlign_$code'),
+            tooltip: tip,
             isSelected: layout.align == code,
             icon: Icon(icon),
             onPressed: () => set(layout.copyWith(align: code)),
@@ -62,14 +63,17 @@ extension _NoteImageOptions on _NoteEditorScreenState {
                     children: [
                       const Icon(Icons.photo_size_select_small_rounded),
                       Expanded(
-                        child: Slider(
-                          key: const Key('imageWidth'),
-                          min: NoteImageLayout.minPct.toDouble(),
-                          max: 100,
-                          divisions: (100 - NoteImageLayout.minPct) ~/ 5,
-                          label: ctx.l10n.percentValue(layout.widthPct),
-                          value: layout.widthPct.toDouble(),
-                          onChanged: (v) => set(layout.copyWith(widthPct: v.round())),
+                        child: Semantics(
+                          label: ctx.l10n.noteImageWidth,
+                          child: Slider(
+                            key: const Key('imageWidth'),
+                            min: NoteImageLayout.minPct.toDouble(),
+                            max: 100,
+                            divisions: (100 - NoteImageLayout.minPct) ~/ 5,
+                            label: ctx.l10n.percentValue(layout.widthPct),
+                            value: layout.widthPct.toDouble(),
+                            onChanged: (v) => set(layout.copyWith(widthPct: v.round())),
+                          ),
                         ),
                       ),
                       const Icon(Icons.photo_size_select_large_rounded),
@@ -81,19 +85,23 @@ extension _NoteImageOptions on _NoteEditorScreenState {
                       side(
                         's',
                         rtl ? Icons.format_align_right_rounded : Icons.format_align_left_rounded,
+                        ctx.l10n.noteImageAlignStart,
                       ),
-                      side('c', Icons.format_align_center_rounded),
+                      side('c', Icons.format_align_center_rounded, ctx.l10n.readingAlignCenter),
                       side(
                         'e',
                         rtl ? Icons.format_align_left_rounded : Icons.format_align_right_rounded,
+                        ctx.l10n.noteImageAlignEnd,
                       ),
                       IconButton.filledTonal(
                         key: const Key('imageUp'),
+                        tooltip: ctx.l10n.actionMoveUp,
                         icon: const Icon(Icons.arrow_upward_rounded),
                         onPressed: at > 0 ? () => move(-1) : null,
                       ),
                       IconButton.filledTonal(
                         key: const Key('imageDown'),
+                        tooltip: ctx.l10n.actionMoveDown,
                         icon: const Icon(Icons.arrow_downward_rounded),
                         onPressed: at < l.length - 1 ? () => move(1) : null,
                       ),

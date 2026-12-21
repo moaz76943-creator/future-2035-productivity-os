@@ -1,8 +1,18 @@
 part of '../deck_screen.dart';
 
 extension _DeckSectionActions on _DeckScreenState {
-  void _editSections(SectionEdits Function(SectionEdits) change) =>
-      unawaited(ref.read(sectionEditsProvider.notifier).edit(change));
+  // Migrate before the change, so undoing a carried-over edit (unhide, rename back)
+  // edits the id that is actually stored instead of leaving the old one behind.
+  void _editSections(SectionEdits Function(SectionEdits) change) {
+    final tax = ref.read(taxonomyProvider).value;
+    unawaited(
+      ref
+          .read(sectionEditsProvider.notifier)
+          .edit(
+            (e) => change(tax == null ? e : e.migrated(tax.migrateUid, follows: tax.editFollows)),
+          ),
+    );
+  }
 
   /// The bar at the bottom of the section screen: study this section (once inside one),
   /// study everything, and a small add button.
@@ -32,13 +42,21 @@ extension _DeckSectionActions on _DeckScreenState {
                     key: const Key('studyAll'),
                     onPressed: () => showStudySheet(context, deck),
                     icon: const Icon(Icons.school_rounded),
-                    label: Text(l10n.sectionsStudyAll, maxLines: 1, overflow: TextOverflow.ellipsis),
+                    label: Text(
+                      l10n.sectionsStudyAll,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                    ),
                   )
                 : FilledButton.tonalIcon(
                     key: const Key('studyAll'),
                     onPressed: () => showStudySheet(context, deck),
                     icon: const Icon(Icons.school_rounded),
-                    label: Text(l10n.sectionsStudyAll, maxLines: 1, overflow: TextOverflow.ellipsis),
+                    label: Text(
+                      l10n.sectionsStudyAll,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                    ),
                   ),
           ),
           const SizedBox(width: Space.xs),
@@ -164,7 +182,10 @@ extension _DeckSectionActions on _DeckScreenState {
       showDragHandle: true,
       builder: (_) => Consumer(
         builder: (ctx, ref, _) {
-          final edits = (ref.watch(sectionEditsProvider).value ?? const SectionEdits()).migrated(d.tax.migrateUid);
+          final edits = (ref.watch(sectionEditsProvider).value ?? const SectionEdits()).migrated(
+            d.tax.migrateUid,
+            follows: d.tax.editFollows,
+          );
           return SafeArea(
             child: Column(
               mainAxisSize: MainAxisSize.min,
@@ -199,9 +220,8 @@ extension _DeckSectionActions on _DeckScreenState {
     final tax = ref.read(taxonomyProvider).value;
     if (tax == null) return null;
     final edits = ref.read(sectionEditsProvider).value ?? const SectionEdits();
-    final names = ref
-        .read(sectionNamesProvider(sectionNamesCode(Localizations.localeOf(context))))
-        .value ??
+    final names =
+        ref.read(sectionNamesProvider(sectionNamesCode(Localizations.localeOf(context)))).value ??
         const <String, String>{};
     String name(SecNode n) => edits.titles[n.uid] ?? names[n.en] ?? n.en;
     final entries = <(String, String)>[

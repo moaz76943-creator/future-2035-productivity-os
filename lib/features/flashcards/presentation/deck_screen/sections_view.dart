@@ -11,11 +11,11 @@ extension _DeckSections on _DeckScreenState {
     final cards = ref.watch(deckCardsProvider(deck.id)).value;
     if (prefs.allWords || tax == null || cards == null || cards.isEmpty) return null;
     final rawEdits = ref.watch(sectionEditsProvider).value ?? const SectionEdits();
-    final edits = rawEdits.migrated(tax.migrateUid);
-    final words = ref.watch(sectionWordMapProvider(deck.frontLang)).value ?? const <String, String>{};
-    final names = ref
-        .watch(sectionNamesProvider(sectionNamesCode(Localizations.localeOf(context))))
-        .value ??
+    final edits = rawEdits.migrated(tax.migrateUid, follows: tax.editFollows);
+    final words =
+        ref.watch(sectionWordMapProvider(deck.frontLang)).value ?? const <String, String>{};
+    final names =
+        ref.watch(sectionNamesProvider(sectionNamesCode(Localizations.localeOf(context)))).value ??
         const <String, String>{};
     final now = ref.read(clockProvider).nowUtc();
     final custom = {for (final c in edits.custom) c.id};
@@ -51,9 +51,7 @@ extension _DeckSections on _DeckScreenState {
       names: names,
       views: views,
       cards: cards,
-      uidOfCard: {
-        for (final e in idOf.entries) e.key: edits.resolve(_uidOf(e.value, tax)),
-      },
+      uidOfCard: {for (final e in idOf.entries) e.key: edits.resolve(_uidOf(e.value, tax))},
       prefs: prefs,
     );
   }
@@ -89,7 +87,9 @@ extension _DeckSections on _DeckScreenState {
     final inWords = here != null && here.node.holdsWords && here.children.isEmpty;
     // A word-holding section lists its own cards (a section of mine may also have sub-sections).
     _sectionCardIds = here != null && here.node.holdsWords ? d.cardIdsDirect(here) : null;
-    final groupId = trail.isEmpty || trail.first.node.kind != SecKind.group ? '' : trail.first.node.id;
+    final groupId = trail.isEmpty || trail.first.node.kind != SecKind.group
+        ? ''
+        : trail.first.node.id;
     return [
       SliverToBoxAdapter(child: _sectionHeader(deck, d, trail)),
       if (!inWords) _sectionGrid(deck, d, level, groupId, phrases: trail.isEmpty ? false : null),
@@ -97,7 +97,12 @@ extension _DeckSections on _DeckScreenState {
       if (!inWords && trail.isEmpty && level.any((v) => v.node.isPhrase)) ...[
         SliverToBoxAdapter(
           child: Padding(
-            padding: const EdgeInsetsDirectional.fromSTEB(Space.page, Space.md, Space.page, Space.xs),
+            padding: const EdgeInsetsDirectional.fromSTEB(
+              Space.page,
+              Space.md,
+              Space.page,
+              Space.xs,
+            ),
             child: Text(
               l10n.sectionsPhrases,
               style: context.text.titleMedium?.copyWith(fontWeight: FontWeight.w700),
@@ -174,12 +179,19 @@ extension _DeckSections on _DeckScreenState {
                           if (!_expanded.remove(v.uid)) _expanded.add(v.uid);
                         })
                       : null,
-                  onOpenChild: (c) => _update(() => _path..add(v.uid)..add(c.uid)),
+                  onOpenChild: (c) => _update(
+                    () => _path
+                      ..add(v.uid)
+                      ..add(c.uid),
+                  ),
                 );
           return ReorderableDelayedDragStartListener(
             key: ValueKey('section_${v.uid}'),
             index: i,
-            child: Padding(padding: const EdgeInsets.only(bottom: Space.sm), child: tile),
+            child: Padding(
+              padding: const EdgeInsets.only(bottom: Space.sm),
+              child: tile,
+            ),
           );
         },
       ),
