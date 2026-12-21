@@ -42,7 +42,7 @@ void main() {
 
   test('the return system counts by the same rule, shield included', () {
     final s = ReturnState();
-    final base = civilOrdinal(DateTime(2026, 3, 1));
+    final base = civilOrdinal(DateTime(2026, 3));
     for (final o in [0, 1, 2, 4, 5, 6, 7]) {
       s.record('e$o', base + o, items: 3, minutes: 10);
     }
