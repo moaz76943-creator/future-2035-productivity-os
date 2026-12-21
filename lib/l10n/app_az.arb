@@ -1651,5 +1651,18 @@
   "learnTextWords": "Bu mətnin sözləri",
   "learnTextWordsNote": "Söz mətndə dəqiq bu formada olmaya bilər.",
   "learnTextGrammar": "Bu mətnin qrammatikası",
-  "learnRelatedGrammar": "Əlaqəli qrammatika"
+  "learnRelatedGrammar": "Əlaqəli qrammatika",
+  "learnLevelFoundation": "Təməl",
+  "learnLevelBuilding": "Qurmaq",
+  "learnLevelExpanding": "Genişlənmə",
+  "learnLevelMastery": "Ustalıq",
+  "learnLevelAdvanced": "İrəli səviyyə",
+  "learnLevelLibrary": "Geniş kitabxana",
+  "learnLevelFoundationHint": "İlk sözlər, cümlələr və hərflər; hər dil buradan başlayır",
+  "learnLevelBuildingHint": "Bütöv gündəlik vəziyyətlər: mağaza, nəqliyyat, ev və sadə iş",
+  "learnLevelExpandingHint": "Fikirlər, səbəblər və planlar; yalnız əzbərlədiyinizlə deyil, tanış olmayanla da bacarırsınız",
+  "learnLevelMasteryHint": "Dəqiqlik, məna çalarları və başınızda tərcümə etmədən daha uzun mətnlər",
+  "learnLevelAdvancedHint": "Yazdığımız ən dəqiq material: idiomlar, qoşmalar, incə səhvlər və geniş lüğət",
+  "learnLevelLibraryHint": "Yoldan kənarda qalan hər şey; istədiyiniz vaxt vərəqləmək və axtarmaq üçün açıqdır",
+  "learnLevelUnit": "Bölmə {unit} · {from}–{to}"
 }

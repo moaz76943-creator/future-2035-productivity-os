@@ -1651,5 +1651,18 @@
   "learnTextWords": "ഈ പാഠത്തിലെ വാക്കുകൾ",
   "learnTextWordsNote": "ഒരു വാക്ക് പാഠത്തിൽ കൃത്യമായി ഇതേ രൂപത്തിൽ ഉണ്ടാകണമെന്നില്ല.",
   "learnTextGrammar": "ഈ പാഠത്തിലെ വ്യാകരണം",
-  "learnRelatedGrammar": "ബന്ധപ്പെട്ട വ്യാകരണം"
+  "learnRelatedGrammar": "ബന്ധപ്പെട്ട വ്യാകരണം",
+  "learnLevelFoundation": "അടിത്തറ",
+  "learnLevelBuilding": "നിർമ്മാണം",
+  "learnLevelExpanding": "വികസനം",
+  "learnLevelMastery": "പ്രാവീണ്യം",
+  "learnLevelAdvanced": "ഉയർന്ന തലം",
+  "learnLevelLibrary": "വിപുലമായ ലൈബ്രറി",
+  "learnLevelFoundationHint": "ആദ്യ വാക്കുകൾ, വാക്യങ്ങൾ, അക്ഷരങ്ങൾ; ഓരോ ഭാഷയും ഇവിടെ നിന്ന് തുടങ്ങുന്നു",
+  "learnLevelBuildingHint": "ദൈനംദിന സാഹചര്യങ്ങൾ മുഴുവനായി: കടകൾ, യാത്ര, വീട്, ലളിതമായ ജോലി",
+  "learnLevelExpandingHint": "അഭിപ്രായങ്ങൾ, കാരണങ്ങൾ, പദ്ധതികൾ; മനഃപാഠമാക്കിയതു മാത്രമല്ല, അപരിചിതമായതും നിങ്ങൾക്ക് കൈകാര്യം ചെയ്യാം",
+  "learnLevelMasteryHint": "കൃത്യത, അർത്ഥത്തിലെ സൂക്ഷ്മ വ്യത്യാസങ്ങൾ, മനസ്സിൽ വിവർത്തനം ചെയ്യാതെ വായിക്കാവുന്ന നീളമുള്ള പാഠങ്ങൾ",
+  "learnLevelAdvancedHint": "ഞങ്ങൾ എഴുതിയ ഏറ്റവും കൃത്യമായ ഉള്ളടക്കം: ശൈലികൾ, ഉപസർഗങ്ങൾ, സൂക്ഷ്മ തെറ്റുകൾ, വിശാലമായ പദസമ്പത്ത്",
+  "learnLevelLibraryHint": "പാതയ്ക്കു പുറത്തുള്ളതെല്ലാം, നിങ്ങൾക്ക് വേണ്ടപ്പോൾ നോക്കാനും തിരയാനും തുറന്നിരിക്കുന്നു",
+  "learnLevelUnit": "യൂണിറ്റ് {unit} · {from}–{to}"
 }

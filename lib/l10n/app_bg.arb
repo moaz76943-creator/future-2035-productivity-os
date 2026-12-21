@@ -1651,5 +1651,18 @@
   "learnTextWords": "Думи за този текст",
   "learnTextWordsNote": "Една дума може да не се среща в текста точно в тази форма.",
   "learnTextGrammar": "Граматика за този текст",
-  "learnRelatedGrammar": "Свързана граматика"
+  "learnRelatedGrammar": "Свързана граматика",
+  "learnLevelFoundation": "Основа",
+  "learnLevelBuilding": "Изграждане",
+  "learnLevelExpanding": "Разширяване",
+  "learnLevelMastery": "Майсторство",
+  "learnLevelAdvanced": "Напреднал",
+  "learnLevelLibrary": "Разширена библиотека",
+  "learnLevelFoundationHint": "Първите думи, изречения и букви; всеки език започва тук",
+  "learnLevelBuildingHint": "Цели всекидневни ситуации: магазини, транспорт, дом и проста работа",
+  "learnLevelExpandingHint": "Мнения, причини и планове; справяте се с непознатото, не само с наученото наизуст",
+  "learnLevelMasteryHint": "Точност, нюанси на значението и по-дълги текстове без превод наум",
+  "learnLevelAdvancedHint": "Най-точният материал, който написахме: идиоми, предлози, фини грешки и богат речник",
+  "learnLevelLibraryHint": "Всичко извън пътя, отворено за разглеждане и търсене, когато поискате",
+  "learnLevelUnit": "Раздел {unit} · {from}–{to}"
 }

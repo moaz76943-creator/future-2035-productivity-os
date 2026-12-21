@@ -1651,5 +1651,18 @@
   "learnTextWords": "Осы мәтіннің сөздері",
   "learnTextWordsNote": "Сөз мәтінде дәл осы түрінде кездеспеуі мүмкін.",
   "learnTextGrammar": "Осы мәтіннің грамматикасы",
-  "learnRelatedGrammar": "Байланысты грамматика"
+  "learnRelatedGrammar": "Байланысты грамматика",
+  "learnLevelFoundation": "Негіз",
+  "learnLevelBuilding": "Құру",
+  "learnLevelExpanding": "Кеңейту",
+  "learnLevelMastery": "Шеберлік",
+  "learnLevelAdvanced": "Жоғары деңгей",
+  "learnLevelLibrary": "Кеңейтілген кітапхана",
+  "learnLevelFoundationHint": "Алғашқы сөздер, сөйлемдер және әріптер; әр тіл осы жерден басталады",
+  "learnLevelBuildingHint": "Тұтас күнделікті жағдайлар: дүкендер, көлік, үй және қарапайым жұмыс",
+  "learnLevelExpandingHint": "Пікірлер, себептер және жоспарлар; сіз жаттағаныңызбен ғана емес, таныс емеспен де жұмыс істей аласыз",
+  "learnLevelMasteryHint": "Дәлдік, мағына реңктері және ойда аудармай оқылатын ұзағырақ мәтіндер",
+  "learnLevelAdvancedHint": "Біз жазған ең дәл материал: идиомалар, шылаулар, ұсақ қателер және кең сөздік",
+  "learnLevelLibraryHint": "Жолдан тыс қалғанның бәрі; қалаған кезде қарап шығуға және іздеуге ашық",
+  "learnLevelUnit": "Бөлім {unit} · {from}–{to}"
 }

@@ -1651,5 +1651,18 @@
   "learnTextWords": "Слова до цього тексту",
   "learnTextWordsNote": "Слово може не трапитися в тексті саме в цій формі.",
   "learnTextGrammar": "Граматика до цього тексту",
-  "learnRelatedGrammar": "Пов’язана граматика"
+  "learnRelatedGrammar": "Пов’язана граматика",
+  "learnLevelFoundation": "Основа",
+  "learnLevelBuilding": "Будування",
+  "learnLevelExpanding": "Розширення",
+  "learnLevelMastery": "Майстерність",
+  "learnLevelAdvanced": "Просунутий",
+  "learnLevelLibrary": "Розширена бібліотека",
+  "learnLevelFoundationHint": "Перші слова, речення й літери; кожна мова починається тут",
+  "learnLevelBuildingHint": "Цілі повсякденні ситуації: крамниці, транспорт, дім і проста робота",
+  "learnLevelExpandingHint": "Думки, причини й плани; ви даєте раду й незнайомому, а не лише завченому",
+  "learnLevelMasteryHint": "Точність, відтінки значення й довші тексти без перекладу подумки",
+  "learnLevelAdvancedHint": "Найточніший матеріал, який ми написали: ідіоми, прийменники, тонкі помилки й широкий словник",
+  "learnLevelLibraryHint": "Усе за межами шляху, відкрите для перегляду й пошуку будь-коли",
+  "learnLevelUnit": "Розділ {unit} · {from}–{to}"
 }

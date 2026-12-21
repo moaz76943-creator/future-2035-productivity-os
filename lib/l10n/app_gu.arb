@@ -1651,5 +1651,18 @@
   "learnTextWords": "આ પાઠના શબ્દો",
   "learnTextWordsNote": "કોઈ શબ્દ પાઠમાં બરાબર આ જ રૂપમાં ન પણ હોય.",
   "learnTextGrammar": "આ પાઠનું વ્યાકરણ",
-  "learnRelatedGrammar": "સંબંધિત વ્યાકરણ"
+  "learnRelatedGrammar": "સંબંધિત વ્યાકરણ",
+  "learnLevelFoundation": "પાયો",
+  "learnLevelBuilding": "બાંધકામ",
+  "learnLevelExpanding": "વિસ્તરણ",
+  "learnLevelMastery": "નિપુણતા",
+  "learnLevelAdvanced": "અદ્યતન",
+  "learnLevelLibrary": "વિસ્તૃત પુસ્તકાલય",
+  "learnLevelFoundationHint": "પહેલા શબ્દો, વાક્યો અને અક્ષરો; દરેક ભાષા અહીંથી શરૂ થાય છે",
+  "learnLevelBuildingHint": "આખી રોજિંદી પરિસ્થિતિઓ: દુકાનો, વાહનવ્યવહાર, ઘર અને સરળ કામ",
+  "learnLevelExpandingHint": "અભિપ્રાયો, કારણો અને યોજનાઓ; તમે માત્ર ગોખેલું જ નહીં, અજાણ્યું પણ સંભાળી શકો છો",
+  "learnLevelMasteryHint": "ચોકસાઈ, અર્થના સૂક્ષ્મ ભેદ અને મનમાં અનુવાદ કર્યા વિના લાંબા લખાણો",
+  "learnLevelAdvancedHint": "અમે લખેલી સૌથી ચોક્કસ સામગ્રી: રૂઢિપ્રયોગો, નામયોગીઓ, સૂક્ષ્મ ભૂલો અને વિશાળ શબ્દભંડોળ",
+  "learnLevelLibraryHint": "માર્ગની બહારનું બધું, તમે ઇચ્છો ત્યારે જોવા અને શોધવા માટે ખુલ્લું",
+  "learnLevelUnit": "એકમ {unit} · {from}–{to}"
 }

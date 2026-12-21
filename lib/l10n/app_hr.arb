@@ -1651,5 +1651,18 @@
   "learnTextWords": "Riječi za ovaj tekst",
   "learnTextWordsNote": "Riječ se u tekstu možda ne pojavljuje baš u ovom obliku.",
   "learnTextGrammar": "Gramatika za ovaj tekst",
-  "learnRelatedGrammar": "Povezana gramatika"
+  "learnRelatedGrammar": "Povezana gramatika",
+  "learnLevelFoundation": "Temelj",
+  "learnLevelBuilding": "Izgradnja",
+  "learnLevelExpanding": "Širenje",
+  "learnLevelMastery": "Vještina",
+  "learnLevelAdvanced": "Napredno",
+  "learnLevelLibrary": "Proširena knjižnica",
+  "learnLevelFoundationHint": "Prve riječi, rečenice i slova; svaki jezik počinje ovdje",
+  "learnLevelBuildingHint": "Cijele svakodnevne situacije: trgovine, prijevoz, kuća i jednostavan posao",
+  "learnLevelExpandingHint": "Mišljenja, razlozi i planovi; snalaziš se i u nepoznatom, ne samo u naučenom napamet",
+  "learnLevelMasteryHint": "Preciznost, nijanse značenja i dulji tekstovi bez prevođenja u glavi",
+  "learnLevelAdvancedHint": "Najprecizniji materijal koji smo napisali: idiomi, prijedlozi, sitne pogreške i širok rječnik",
+  "learnLevelLibraryHint": "Sve izvan puta, otvoreno za pregledavanje i pretraživanje kad god poželiš",
+  "learnLevelUnit": "Cjelina {unit} · {from}–{to}"
 }

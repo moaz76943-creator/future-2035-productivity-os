@@ -75,8 +75,9 @@ void main() {
       final defs = ContentManifest.parse(manifest()).levelDefinitions;
       expect(defs.first.nameFor('ar'), 'الأساس');
       expect(defs.first.nameFor('en'), 'Foundation');
-      // Until the ARB pass lands, another interface gets the English name
-      // beside its own word for "level", and no Arabic hint at all.
+      // The manifest's own fallback is English, with no Arabic hint for
+      // another language. The screen reads ARB instead (level_filter_test
+      // proves a Japanese chip carries no English name).
       expect(defs.first.nameFor('ja'), 'Foundation');
       expect(defs.first.hintFor('ar'), 'من هنا تبدأ');
       expect(defs.first.hintFor('ja'), isNull);

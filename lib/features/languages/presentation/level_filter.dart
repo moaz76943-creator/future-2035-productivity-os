@@ -6,8 +6,34 @@ import 'package:material_ui/material_ui.dart';
 import '../../../app/localization/app_format.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
+import '../../../l10n/gen/app_localizations.dart';
 import '../application/level_providers.dart';
 import '../domain/content_levels.dart';
+
+/// The translated name of browsing level [level] (1-6, as the manifest
+/// parser guarantees), or empty for a level this app does not know.
+String levelName(AppLocalizations l10n, int level) => switch (level) {
+  1 => l10n.learnLevelFoundation,
+  2 => l10n.learnLevelBuilding,
+  3 => l10n.learnLevelExpanding,
+  4 => l10n.learnLevelMastery,
+  5 => l10n.learnLevelAdvanced,
+  6 => l10n.learnLevelLibrary,
+  _ => '',
+};
+
+/// The one line under the chips for the chosen level, in the interface's
+/// own language. Level 5's line describes the thin, precise material
+/// that exists, and the library's promises an open shelf, not a reward.
+String? levelHint(AppLocalizations l10n, int level) => switch (level) {
+  1 => l10n.learnLevelFoundationHint,
+  2 => l10n.learnLevelBuildingHint,
+  3 => l10n.learnLevelExpandingHint,
+  4 => l10n.learnLevelMasteryHint,
+  5 => l10n.learnLevelAdvancedHint,
+  6 => l10n.learnLevelLibraryHint,
+  _ => null,
+};
 
 /// The level chips at the head of a section: everything first, then the
 /// levels this section actually has, the library named among them.
@@ -20,12 +46,11 @@ import '../domain/content_levels.dart';
 /// learner taps a level, and the choice is saved for this language so the
 /// next section opens where they left off.
 ///
-/// Names come from the manifest beside the translated word for "level"
-/// the app already has in 81 files. They exist in Arabic and English
-/// today; the ARB keys that should replace them are listed in
-/// df_addons/levels/arb_keys.md, and until that pass lands an English name
-/// beside a translated "Level 4" is the honest interim, where 79 names
-/// invented in Dart would not be.
+/// Names and hints come from ARB, in the interface's own language. The
+/// manifest still carries its Arabic and English names for the data, and
+/// [LevelFilterBar.definitions] still has to hold all six before any chip
+/// appears, but a Japanese screen no longer reads an English name beside
+/// its own word for "level".
 class LevelFilterBar extends ConsumerWidget {
   const LevelFilterBar({
     super.key,
@@ -51,12 +76,9 @@ class LevelFilterBar extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = context.l10n;
     final fmt = context.fmt;
-    final language = Localizations.localeOf(context).languageCode;
     final levels = counts.keys.toList()..sort();
     if (levels.length < 2) return const SizedBox.shrink();
-    final hint = selected == null
-        ? null
-        : definitions.where((d) => d.level == selected).firstOrNull?.hintFor(language);
+    final hint = selected == null ? null : levelHint(l10n, selected!);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -80,7 +102,7 @@ class LevelFilterBar extends ConsumerWidget {
                   avatar: level == 6 ? const Icon(Icons.local_library_rounded, size: 18) : null,
                   label: Text(
                     '${l10n.learnLevel(fmt.number(level))} · '
-                    '${definitions.firstWhere((d) => d.level == level).nameFor(language)} · '
+                    '${levelName(l10n, level)} · '
                     '${fmt.number(counts[level]!)}',
                   ),
                   selected: selected == level,
@@ -117,9 +139,7 @@ class LevelBadge extends StatelessWidget {
     if (rows.isEmpty || definitions.isEmpty) return const SizedBox.shrink();
     final l10n = context.l10n;
     final fmt = context.fmt;
-    final language = Localizations.localeOf(context).languageCode;
-    String name(int level) =>
-        definitions.where((d) => d.level == level).firstOrNull?.nameFor(language) ?? '';
+    String name(int level) => levelName(l10n, level);
     final parts = <String>{
       for (final r in rows) '${l10n.learnLevel(fmt.number(r.level))} · ${name(r.level)}',
       if (rows.any((r) => r.inLibrary && r.level != 6)) name(6),
@@ -154,16 +174,14 @@ Widget withLevelBadge(Widget tile, List<LevelRow> rows, List<LevelDefinition> de
 /// The heading is the unit's number and the span it covers, and nothing
 /// more: where the order is a frequency rank there is no topic to claim,
 /// and a heading that invented one would teach a grouping the data never
-/// made. The number carries no word yet either, because the app's only
-/// "unit" is a goal's unit of measure (単位 in Japanese, not a lesson),
-/// and the key this needs is in arb_keys.md with the level names.
+/// made. The word is `learnLevelUnit`, a study unit in every language,
+/// never the goal's unit of measure (単位 in Japanese, not a lesson).
 List<Widget> levelUnitSlivers<T>(
   BuildContext context,
   LevelBrowse<T> browse,
   int level,
   Widget Function(T) tile,
 ) {
-  final fmt = context.fmt;
   final units = browse.units(level);
   return [
     for (final unit in units) ...[
@@ -177,7 +195,7 @@ List<Widget> levelUnitSlivers<T>(
                 const SizedBox(width: Space.xs),
                 Expanded(
                   child: Text(
-                    '${fmt.number(unit.unit)} · ${fmt.number(unit.from)}–${fmt.number(unit.to)}',
+                    context.l10n.learnLevelUnit(unit.unit, unit.from, unit.to),
                     style: context.text.titleSmall,
                   ),
                 ),

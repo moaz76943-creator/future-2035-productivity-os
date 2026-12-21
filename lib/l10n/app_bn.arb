@@ -1651,5 +1651,18 @@
   "learnTextWords": "এই লেখার শব্দ",
   "learnTextWordsNote": "কোনো শব্দ হয়তো লেখায় ঠিক এই রূপে নেই।",
   "learnTextGrammar": "এই লেখার ব্যাকরণ",
-  "learnRelatedGrammar": "সম্পর্কিত ব্যাকরণ"
+  "learnRelatedGrammar": "সম্পর্কিত ব্যাকরণ",
+  "learnLevelFoundation": "ভিত্তি",
+  "learnLevelBuilding": "গড়ে তোলা",
+  "learnLevelExpanding": "বিস্তার",
+  "learnLevelMastery": "দক্ষতা",
+  "learnLevelAdvanced": "উন্নত",
+  "learnLevelLibrary": "বর্ধিত গ্রন্থাগার",
+  "learnLevelFoundationHint": "প্রথম শব্দ, বাক্য আর বর্ণ; প্রতিটি ভাষা এখান থেকে শুরু হয়",
+  "learnLevelBuildingHint": "পুরো দৈনন্দিন পরিস্থিতি: দোকান, যাতায়াত, বাড়ি আর সহজ কাজ",
+  "learnLevelExpandingHint": "মতামত, কারণ আর পরিকল্পনা; শুধু মুখস্থ করা নয়, অপরিচিত পরিস্থিতিও আপনি সামলাতে পারেন",
+  "learnLevelMasteryHint": "নির্ভুলতা, অর্থের সূক্ষ্ম পার্থক্য আর মনে মনে অনুবাদ ছাড়া লম্বা লেখা",
+  "learnLevelAdvancedHint": "আমাদের লেখা সবচেয়ে নির্ভুল উপকরণ: বাগধারা, অব্যয়, সূক্ষ্ম ভুল আর বিস্তৃত শব্দভাণ্ডার",
+  "learnLevelLibraryHint": "পথের বাইরের সবকিছু, যখন খুশি ঘেঁটে দেখা ও খোঁজার জন্য খোলা",
+  "learnLevelUnit": "ইউনিট {unit} · {from}–{to}"
 }

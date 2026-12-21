@@ -1651,5 +1651,18 @@
   "learnTextWords": "واژه‌های این متن",
   "learnTextWordsNote": "ممکن است واژه‌ای در متن دقیقاً با همین شکل نیامده باشد.",
   "learnTextGrammar": "دستور زبان این متن",
-  "learnRelatedGrammar": "دستور زبان مرتبط"
+  "learnRelatedGrammar": "دستور زبان مرتبط",
+  "learnLevelFoundation": "پایه",
+  "learnLevelBuilding": "ساختن",
+  "learnLevelExpanding": "گسترش",
+  "learnLevelMastery": "تسلط",
+  "learnLevelAdvanced": "پیشرفته",
+  "learnLevelLibrary": "کتابخانهٔ گسترده",
+  "learnLevelFoundationHint": "نخستین واژه‌ها، جمله‌ها و حرف‌ها؛ هر زبانی از اینجا شروع می‌شود",
+  "learnLevelBuildingHint": "موقعیت‌های کامل روزمره: فروشگاه، رفت‌وآمد، خانه و کار ساده",
+  "learnLevelExpandingHint": "نظر، دلیل و برنامه؛ با ناآشنا هم کنار می‌آیید، نه فقط با حفظ‌کرده‌ها",
+  "learnLevelMasteryHint": "دقت، ظرافت‌های معنا و متن‌های بلندتر بدون ترجمهٔ ذهنی",
+  "learnLevelAdvancedHint": "دقیق‌ترین چیزی که نوشته‌ایم: اصطلاح‌ها، حرف‌های اضافه، خطاهای ظریف و واژگان گسترده",
+  "learnLevelLibraryHint": "هرچه بیرون از مسیر مانده، باز است تا هر وقت خواستید بگردید و جستجو کنید",
+  "learnLevelUnit": "واحد {unit} · {from}–{to}"
 }

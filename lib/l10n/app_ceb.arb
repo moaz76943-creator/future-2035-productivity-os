@@ -1651,5 +1651,18 @@
   "learnTextWords": "Mga pulong alang niini nga basahon",
   "learnTextWordsNote": "Ang pulong mahimong dili makita sa basahon sa eksakto niini nga porma.",
   "learnTextGrammar": "Gramatika alang niini nga basahon",
-  "learnRelatedGrammar": "May kalabotan nga gramatika"
+  "learnRelatedGrammar": "May kalabotan nga gramatika",
+  "learnLevelFoundation": "Pundasyon",
+  "learnLevelBuilding": "Pagtukod",
+  "learnLevelExpanding": "Pagpalapad",
+  "learnLevelMastery": "Kahanas",
+  "learnLevelAdvanced": "Abansado",
+  "learnLevelLibrary": "Gipalapdan nga librarya",
+  "learnLevelFoundationHint": "Ang unang mga pulong, mga tudling-pulong ug mga letra; dinhi magsugod ang matag pinulongan",
+  "learnLevelBuildingHint": "Tibuok nga inadlaw nga mga sitwasyon: mga tindahan, sakyanan, balay ug yano nga trabaho",
+  "learnLevelExpandingHint": "Mga opinyon, mga rason ug mga plano; makaya nimo ang dili pamilyar, dili lang ang namemorya",
+  "learnLevelMasteryHint": "Katukma, gagmayng kalainan sa kahulogan ug mas taas nga mga teksto nga walay paghubad sa hunahuna",
+  "learnLevelAdvancedHint": "Ang labing tukma nga materyal nga among gisulat: mga idyoma, mga preposisyon, gagmayng kasaypanan ug lapad nga bokabularyo",
+  "learnLevelLibraryHint": "Ang tanan nga lapas sa agianan, abli nga tan-awon ug pangitaon bisan kanus-a nimo gusto",
+  "learnLevelUnit": "Yunit {unit} · {from}–{to}"
 }

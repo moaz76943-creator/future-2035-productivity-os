@@ -1651,5 +1651,18 @@
   "learnTextWords": "මෙම පාඩමේ වචන",
   "learnTextWordsNote": "වචනයක් පාඩමේ හරියටම මේ ආකාරයෙන් නැති විය හැකියි.",
   "learnTextGrammar": "මෙම පාඩමේ ව්‍යාකරණ",
-  "learnRelatedGrammar": "අදාළ ව්‍යාකරණ"
+  "learnRelatedGrammar": "අදාළ ව්‍යාකරණ",
+  "learnLevelFoundation": "පදනම",
+  "learnLevelBuilding": "ගොඩනැගීම",
+  "learnLevelExpanding": "විස්තාරය",
+  "learnLevelMastery": "ප්‍රවීණතාව",
+  "learnLevelAdvanced": "උසස්",
+  "learnLevelLibrary": "විස්තාරිත පුස්තකාලය",
+  "learnLevelFoundationHint": "පළමු වචන, වාක්‍ය සහ අකුරු; සෑම භාෂාවක්ම මෙතැනින් ආරම්භ වේ",
+  "learnLevelBuildingHint": "සම්පූර්ණ එදිනෙදා අවස්ථා: සාප්පු, ප්‍රවාහනය, නිවස සහ සරල රැකියාව",
+  "learnLevelExpandingHint": "අදහස්, හේතු සහ සැලසුම්; කටපාඩම් කළ දේ පමණක් නොව, නුහුරු දේද ඔබට හැසිරවිය හැකිය",
+  "learnLevelMasteryHint": "නිරවද්‍යතාව, අර්ථයේ සියුම් වෙනස්කම් සහ සිතින් පරිවර්තනය නොකර කියවන දිගු පාඨ",
+  "learnLevelAdvancedHint": "අප ලියූ වඩාත් නිරවද්‍ය ද්‍රව්‍යය: රූඪි, නිපාත, සියුම් වැරදි සහ පුළුල් වචන මාලාවක්",
+  "learnLevelLibraryHint": "මගින් පිටත ඇති සියල්ල, ඔබට අවශ්‍ය ඕනෑම විටෙක බැලීමට හා සෙවීමට විවෘතයි",
+  "learnLevelUnit": "ඒකකය {unit} · {from}–{to}"
 }

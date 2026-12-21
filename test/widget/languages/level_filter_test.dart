@@ -130,6 +130,22 @@ void main() {
     await closeEnv(tester, env);
   });
 
+  testWidgets('a third interface reads its own names and hint, never English', (tester) async {
+    final env = await pump(tester, locale: 'ja');
+    // The manifest in this test carries only Arabic and English names, so
+    // Japanese on the chips can only have come from ARB.
+    expect(find.textContaining('拡張ライブラリ'), findsOneWidget);
+    expect(find.textContaining('基礎'), findsOneWidget);
+    expect(find.textContaining('Extended library'), findsNothing);
+    expect(find.textContaining('Foundation'), findsNothing);
+    await tester.ensureVisible(find.byKey(const Key('learnLevels_words_6')));
+    await settle(tester);
+    await tester.tap(find.byKey(const Key('learnLevels_words_6')));
+    await settle(tester);
+    expect(find.textContaining('いつでも自由に眺めて検索できます'), findsOneWidget);
+    await closeEnv(tester, env);
+  });
+
   testWidgets('content downloaded before levels still opens whole', (tester) async {
     final env = await pump(tester, levels: false);
     for (final id in ['W1', 'W2', 'W3', 'W4']) {

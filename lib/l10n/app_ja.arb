@@ -1651,5 +1651,18 @@
   "learnTextWords": "この文章の単語",
   "learnTextWordsNote": "単語が文章の中でちょうどこの形で出てくるとは限りません。",
   "learnTextGrammar": "この文章の文法",
-  "learnRelatedGrammar": "関連する文法"
+  "learnRelatedGrammar": "関連する文法",
+  "learnLevelFoundation": "基礎",
+  "learnLevelBuilding": "構築",
+  "learnLevelExpanding": "発展",
+  "learnLevelMastery": "習熟",
+  "learnLevelAdvanced": "上級",
+  "learnLevelLibrary": "拡張ライブラリ",
+  "learnLevelFoundationHint": "最初の単語、文、文字。どの言語もここから始まります",
+  "learnLevelBuildingHint": "日常の場面をまるごと：お店、交通、家庭、簡単な仕事",
+  "learnLevelExpandingHint": "意見、理由、計画。覚えたものだけでなく、初めての場面にも対応できます",
+  "learnLevelMasteryHint": "正確さ、意味の細かな違い、頭の中で訳さずに読む長い文章",
+  "learnLevelAdvancedHint": "私たちが書いた最も正確な内容：慣用表現、前置詞、細かな間違い、幅広い語彙",
+  "learnLevelLibraryHint": "道のりの先にあるすべて。いつでも自由に眺めて検索できます",
+  "learnLevelUnit": "ユニット {unit} · {from}–{to}"
 }

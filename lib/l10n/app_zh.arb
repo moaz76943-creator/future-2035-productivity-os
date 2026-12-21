@@ -1651,5 +1651,18 @@
   "learnTextWords": "这篇文章的单词",
   "learnTextWordsNote": "单词在文章里不一定以这个形式出现。",
   "learnTextGrammar": "这篇文章的语法",
-  "learnRelatedGrammar": "相关语法"
+  "learnRelatedGrammar": "相关语法",
+  "learnLevelFoundation": "基础",
+  "learnLevelBuilding": "构建",
+  "learnLevelExpanding": "扩展",
+  "learnLevelMastery": "熟练",
+  "learnLevelAdvanced": "进阶",
+  "learnLevelLibrary": "扩展书库",
+  "learnLevelFoundationHint": "最初的单词、句子和字母；每种语言都从这里开始",
+  "learnLevelBuildingHint": "完整的日常场景：商店、交通、家庭和简单的工作",
+  "learnLevelExpandingHint": "观点、理由和计划；你能应对不熟悉的情况，而不只是背过的内容",
+  "learnLevelMasteryHint": "准确、含义的细微差别，以及不用在心里翻译就能读的较长文章",
+  "learnLevelAdvancedHint": "我们写过的最精确的内容：习语、介词、细微错误和广泛的词汇",
+  "learnLevelLibraryHint": "路径之外的一切，随时可以浏览和搜索",
+  "learnLevelUnit": "单元 {unit} · {from}–{to}"
 }

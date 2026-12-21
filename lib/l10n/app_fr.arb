@@ -1651,5 +1651,18 @@
   "learnTextWords": "Mots de ce texte",
   "learnTextWordsNote": "Un mot peut ne pas apparaître dans le texte exactement sous cette forme.",
   "learnTextGrammar": "Grammaire de ce texte",
-  "learnRelatedGrammar": "Grammaire liée"
+  "learnRelatedGrammar": "Grammaire liée",
+  "learnLevelFoundation": "Fondations",
+  "learnLevelBuilding": "Construction",
+  "learnLevelExpanding": "Expansion",
+  "learnLevelMastery": "Maîtrise",
+  "learnLevelAdvanced": "Avancé",
+  "learnLevelLibrary": "Bibliothèque étendue",
+  "learnLevelFoundationHint": "Les premiers mots, phrases et lettres ; toutes les langues commencent ici",
+  "learnLevelBuildingHint": "Des situations du quotidien entières : magasins, transports, maison et travail simple",
+  "learnLevelExpandingHint": "Opinions, raisons et projets ; vous vous débrouillez avec l’inconnu, pas seulement avec le mémorisé",
+  "learnLevelMasteryHint": "Précision, nuances de sens et textes plus longs sans traduire dans votre tête",
+  "learnLevelAdvancedHint": "Le contenu le plus précis que nous ayons écrit : expressions, prépositions, erreurs fines et vocabulaire large",
+  "learnLevelLibraryHint": "Tout ce qui dépasse le parcours, ouvert à parcourir et à chercher quand vous le souhaitez",
+  "learnLevelUnit": "Unité {unit} · {from}–{to}"
 }

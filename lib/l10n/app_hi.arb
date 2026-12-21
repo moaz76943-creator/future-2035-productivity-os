@@ -1651,5 +1651,18 @@
   "learnTextWords": "इस पाठ के शब्द",
   "learnTextWordsNote": "कोई शब्द पाठ में ठीक इसी रूप में न भी हो।",
   "learnTextGrammar": "इस पाठ का व्याकरण",
-  "learnRelatedGrammar": "संबंधित व्याकरण"
+  "learnRelatedGrammar": "संबंधित व्याकरण",
+  "learnLevelFoundation": "नींव",
+  "learnLevelBuilding": "निर्माण",
+  "learnLevelExpanding": "विस्तार",
+  "learnLevelMastery": "निपुणता",
+  "learnLevelAdvanced": "उन्नत",
+  "learnLevelLibrary": "विस्तारित पुस्तकालय",
+  "learnLevelFoundationHint": "पहले शब्द, वाक्य और अक्षर; हर भाषा यहीं से शुरू होती है",
+  "learnLevelBuildingHint": "पूरी रोज़मर्रा की स्थितियाँ: दुकानें, आवागमन, घर और सरल काम",
+  "learnLevelExpandingHint": "राय, कारण और योजनाएँ; आप सिर्फ़ रटे हुए से नहीं, अनजाने से भी निपट सकते हैं",
+  "learnLevelMasteryHint": "सटीकता, अर्थ के बारीक अंतर और मन में अनुवाद किए बिना लंबे पाठ",
+  "learnLevelAdvancedHint": "हमारी लिखी सबसे सटीक सामग्री: मुहावरे, परसर्ग, बारीक गलतियाँ और विस्तृत शब्दावली",
+  "learnLevelLibraryHint": "रास्ते से बाहर का सब कुछ, जब चाहें देखने और खोजने के लिए खुला",
+  "learnLevelUnit": "इकाई {unit} · {from}–{to}"
 }
