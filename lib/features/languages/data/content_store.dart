@@ -318,12 +318,18 @@ class ContentStore {
   Future<bool> hasShared(String name, ContentFile expected) async =>
       _matches(await _file('shared', name), expected);
 
-  Future<void> _downloadShared(String name, ContentFile expected) async {
-    final file = await _file('shared', name);
+  Future<void> _downloadShared(String name, ContentFile e) => _downloadOne('shared', name, e);
+
+  /// One language's levels; an older copy still serves what is here.
+  Future<void> downloadLevels(String code, ContentFile expected) =>
+      _downloadOne(code, 'levels', expected);
+
+  Future<void> _downloadOne(String code, String name, ContentFile expected) async {
+    final file = await _file(code, name);
     if (await _matches(file, expected)) return;
     try {
       await _requireSpace(expected.bytes);
-      await _commit(await _stageFile('$base/shared/$name.jsonl.gz', file, expected), file);
+      await _commit(await _stageFile('$base/$code/$name.jsonl.gz', file, expected), file);
     } on ContentException {
       // An older copy still serves what is on the phone. Failing here
       // because the manifest moved on and the network is gone would empty

@@ -1,0 +1,186 @@
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
+
+import '../../../app/localization/app_format.dart';
+import '../../../core/design_system/app_theme.dart';
+import '../../../core/design_system/tokens.dart';
+import '../../../core/text/apostrophe_fold.dart';
+import '../../../shared/widgets/async_value_view.dart';
+import '../../../shared/widgets/module_scaffold.dart';
+import '../application/learn_providers.dart';
+import '../application/level_providers.dart';
+import '../domain/content_levels.dart';
+import '../domain/content_manifest.dart';
+import '../domain/record_access.dart';
+import 'level_filter.dart';
+import 'section_common.dart';
+
+/// Search, level chips and a lazy list, shared by every section. Words and
+/// sentences keep their own screens because they pair two languages; the
+/// rest differ only in what a row says. The six browsing levels organise
+/// every section here, including the ones CEFR never reached; content
+/// downloaded before the levels file existed keeps its CEFR chips, and
+/// the two never appear together.
+class SectionList extends ConsumerStatefulWidget {
+  const SectionList({
+    super.key,
+    required this.args,
+    required this.section,
+    required this.title,
+    required this.searchText,
+    required this.tile,
+    this.file,
+    this.levelOf,
+    this.header,
+    this.groupOf,
+  });
+
+  final SectionArgs args;
+  final ContentSection section;
+  final String title;
+  final String? file;
+  final String Function(Rec) searchText;
+  final Widget Function(BuildContext, WidgetRef, Rec) tile;
+  final String? Function(Rec)? levelOf;
+  final Widget? header;
+
+  /// Optional grouping (numbers by kind, prepositions stay flat). Groups
+  /// keep the data's own order; sorting numbers alphabetically would put
+  /// currency before counting.
+  final String? Function(Rec)? groupOf;
+
+  @override
+  ConsumerState<SectionList> createState() => _SectionListState();
+}
+
+class _SectionListState extends ConsumerState<SectionList> {
+  String? _level;
+  final _search = TextEditingController();
+  String _query = '';
+
+  /// Search matches the word, not the keyboard that typed its apostrophe.
+  String _fold(String s) => foldApostrophes(s.toLowerCase(), lang: widget.args.contentCode);
+
+  @override
+  void dispose() {
+    _search.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    final records = ref.watch(
+      sectionRecordsProvider((
+        code: widget.args.contentCode,
+        file: widget.file ?? widget.section.id,
+      )),
+    );
+    final levels = ref.watch(levelIndexProvider(widget.args.contentCode)).value;
+    final chosen = ref.watch(browseLevelProvider(widget.args.contentCode)).value;
+    return ModuleScaffold(
+      title: widget.title,
+      hue: ModuleHue.flashcards,
+      slivers: [
+        SliverAsyncValueView<List<Rec>>(
+          value: records,
+          data: (all) {
+            final levelOf = widget.levelOf ?? (r) => r.cefr;
+            final cefr = <String>{for (final r in all) ?levelOf(r)}.toList()..sort();
+            final browse = levels == null
+                ? null
+                : LevelBrowse(all, (r) => levels.index.rowsFor(widget.section.id, r));
+            final byLevel = browse != null && browse.hasLevels ? browse : null;
+            final selected = byLevel?.effective(chosen);
+            // Search looks through everything, library and duplicates
+            // included, whatever chip is lit. A learner searching for a
+            // word they just heard does not know its level, and a search
+            // that answered "no results" because of a chip they set in
+            // another section would be lying about the content.
+            final shown = _query.isNotEmpty
+                ? [for (final r in all) if (_fold(widget.searchText(r)).contains(_query)) r]
+                : byLevel != null
+                ? byLevel.at(selected)
+                : [for (final r in all) if (_level == null || levelOf(r) == _level) r];
+            Widget tile(BuildContext c, Rec r) => _query.isEmpty || byLevel == null
+                ? widget.tile(c, ref, r)
+                : withLevelBadge(widget.tile(c, ref, r), byLevel.rowsOf(r), levels!.definitions);
+            return SliverMainAxisGroup(
+              slivers: [
+                SliverToBoxAdapter(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      if (widget.header case final h?) ...[h, const SizedBox(height: Space.md)],
+                      TextField(
+                        key: Key('learnSearch_${widget.section.id}'),
+                        controller: _search,
+                        decoration: InputDecoration(
+                          hintText: l10n.learnSearchInSection(widget.title),
+                          prefixIcon: const Icon(Icons.search_rounded),
+                        ),
+                        onChanged: (v) => setState(() => _query = _fold(v.trim())),
+                      ),
+                      const SizedBox(height: Space.sm),
+                      if (byLevel != null)
+                        LevelFilterBar(
+                          contentCode: widget.args.contentCode,
+                          sectionId: widget.section.id,
+                          definitions: levels!.definitions,
+                          counts: byLevel.counts,
+                          selected: selected,
+                        )
+                      else
+                        CefrFilterBar(
+                          sectionId: widget.section.id,
+                          levels: cefr,
+                          selected: _level,
+                          onSelected: (v) => setState(() => _level = v),
+                        ),
+                      const SizedBox(height: Space.md),
+                      if (shown.isEmpty) Text(l10n.learnNoResults),
+                    ],
+                  ),
+                ),
+                if (_query.isEmpty && byLevel != null && selected != null)
+                  ...levelUnitSlivers(context, byLevel, selected, (r) => tile(context, r))
+                else
+                  ..._groups(shown, tile),
+              ],
+            );
+          },
+        ),
+      ],
+    );
+  }
+
+  List<Widget> _groups(List<Rec> shown, Widget Function(BuildContext, Rec) tile) {
+    final groupOf = widget.groupOf;
+    if (groupOf == null) return [_list(shown, tile)];
+    final order = <String>[];
+    final byGroup = <String, List<Rec>>{};
+    for (final r in shown) {
+      final g = groupOf(r) ?? '';
+      if (!byGroup.containsKey(g)) order.add(g);
+      byGroup.putIfAbsent(g, () => []).add(r);
+    }
+    return [
+      for (final g in order) ...[
+        if (g.isNotEmpty)
+          SliverToBoxAdapter(
+            child: Padding(
+              padding: const EdgeInsets.only(top: Space.md, bottom: Space.xs),
+              child: Text(g, style: context.text.titleSmall),
+            ),
+          ),
+        _list(byGroup[g]!, tile),
+      ],
+    ];
+  }
+
+  Widget _list(List<Rec> rows, Widget Function(BuildContext, Rec) tile) => SliverList.builder(
+    itemCount: rows.length,
+    itemBuilder: (c, i) => tile(c, rows[i]),
+  );
+}
+
