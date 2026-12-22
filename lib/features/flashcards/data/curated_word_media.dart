@@ -24,6 +24,32 @@ class CuratedWordMedia {
   static const _maxPack = 4 * 1024 * 1024;
   static const _maxPicture = 200000;
   static const _maxIndex = 1024 * 1024;
+  static const _maxRoot = 16 * 1024;
+  static const _maxShard = 256 * 1024;
+  static const _maxShardItems = 512;
+  static const _maxMemoryShards = 8;
+  static final _archiveRef = RegExp(r'^(?:claude-dev|[0-9a-f]{40})$');
+  static final _legacyName = RegExp(r'^deep-focus-vocabulary-webp-[a-z0-9-]{1,80}\.zip$');
+  static final _datedName = RegExp(r'^deep-focus-dfs-approved-[0-9]{8}-(256|512)\.zip$');
+  static final _dualName = RegExp(r'^deep-focus-legacy-dual-(256|512)-[0-9]{2}\.zip$');
+  static final _generation = RegExp(r'^[a-f0-9]{16}$');
+  static final _bucket = RegExp(r'^[a-f0-9]{2}$');
+  static final _concept = RegExp(r'^[a-z0-9_-]+(?:\.[a-z0-9_-]+){2,5}$');
+
+  static bool _validArchiveName(String name, bool large) {
+    if (_legacyName.hasMatch(name)) return true;
+    final match = _datedName.firstMatch(name) ?? _dualName.firstMatch(name);
+    return match?.group(1) == (large ? '512' : '256');
+  }
+
+  /// Low byte of FNV-1a (all canonical keys use ASCII).
+  static String bucketFor(String key) {
+    var value = 0xc5; // Low byte of the 32-bit offset basis.
+    for (final unit in key.codeUnits) {
+      value = ((value ^ unit) * 0x93) & 0xff;
+    }
+    return value.toRadixString(16).padLeft(2, '0');
+  }
   static const _timeout = Duration(seconds: 8);
   static const _recheckAfter = Duration(minutes: 30);
   static const _offlineIndexAge = Duration(days: 7);
@@ -31,6 +57,8 @@ class CuratedWordMedia {
   final CuratedMediaCache _cache;
   final _indexes = <bool, (Map<String, dynamic>?, DateTime)>{};
   final _indexLoading = <bool, Future<Map<String, dynamic>?>>{};
+  final _shards = <String, Map<String, dynamic>>{};
+  final _shardLoading = <String, Future<Map<String, dynamic>?>>{};
   final _archives = <String, Uint8List>{};
   final _loading = <String, Future<Uint8List?>>{};
   final _loadingImages = <String, Future<Uint8List?>>{};
@@ -54,12 +82,46 @@ class CuratedWordMedia {
     return _client.send(request).timeout(_timeout);
   }
 
-  Map<String, dynamic>? _parseIndex(Uint8List? bytes) {
+  Map<String, dynamic>? _parseIndex(
+    Uint8List? bytes, {
+    String? generation,
+    String? bucket,
+  }) {
     try {
       if (bytes == null) return null;
       final value = jsonDecode(utf8.decode(bytes));
-      if (value is Map<String, dynamic> && value['format'] == 1) {
+      if (value is! Map<String, dynamic>) return null;
+      if (value['format'] == 1) {
+        if (value['items'] is! Map ||
+            value['files'] is! Map ||
+            value['archives'] is! Map) {
+          return null;
+        }
+        if (generation != null) {
+          final items = value['items'] as Map;
+          if (value['generation'] != generation ||
+              value['bucket'] != bucket ||
+              value['locale_holds'] is! Map ||
+              items.length > _maxShardItems ||
+              (value['files'] as Map).length > _maxShardItems ||
+              (value['archives'] as Map).length > _maxShardItems ||
+              !items.keys.every((key) =>
+                  key is String && _validKey(key) && bucketFor(key) == bucket)) {
+            return null;
+          }
+        }
         return value;
+      }
+      if (value['format'] == 2 && generation == null && bytes.length <= _maxRoot) {
+        final version = value['generation'];
+        final shards = value['shards'];
+        if (value.length == 3 &&
+            version is String && _generation.hasMatch(version) &&
+            shards is List && shards.length <= 256 &&
+            shards.every((entry) => entry is String && _bucket.hasMatch(entry)) &&
+            shards.toSet().length == shards.length) {
+          return value;
+        }
       }
     } on Object {
       // A broken index cannot interrupt study, or supersede a verified cache.
@@ -67,13 +129,28 @@ class CuratedWordMedia {
     return null;
   }
 
-  Future<Map<String, dynamic>?> _readIndex(bool large) async {
-    final id = large ? 'app_media_index_512' : 'app_media_index';
+  static bool _validKey(String key) => key.length <= 160 && _concept.hasMatch(key);
+
+  Future<Map<String, dynamic>?> _readCatalog(
+    String id,
+    int max, {
+    String? generation,
+    String? bucket,
+    bool cacheFirst = false,
+  }) async {
+    Map<String, dynamic>? parse(Uint8List? bytes) =>
+        _parseIndex(bytes, generation: generation, bucket: bucket);
+    Future<Map<String, dynamic>?> cached() async =>
+        parse(await _cache.read(id, max, maxAge: _offlineIndexAge, touch: false));
+    if (cacheFirst) {
+      final disk = await cached();
+      if (disk != null) return disk;
+    }
     try {
       final response = await _get('$_root/claude-dev/$_folder/$id.json');
       if (response.statusCode == 200) {
-        final bytes = await _body(response, _maxIndex);
-        final index = _parseIndex(bytes);
+        final bytes = await _body(response, max);
+        final index = parse(bytes);
         if (index != null) {
           await _cache.write(id, bytes!);
           return index;
@@ -86,7 +163,45 @@ class CuratedWordMedia {
     } on Object {
       // Offline: briefly reuse a previously verified catalog.
     }
-    return _parseIndex(await _cache.read(id, _maxIndex, maxAge: _offlineIndexAge, touch: false));
+    if (cacheFirst) return null;
+    return cached();
+  }
+
+  String _indexId(bool large) => large ? 'app_media_index_512' : 'app_media_index';
+
+  Future<Map<String, dynamic>?> _readIndex(bool large) =>
+      _readCatalog(_indexId(large), _maxIndex);
+
+  Future<Map<String, dynamic>?> _resolve(
+    Map<String, dynamic> index,
+    String key,
+    bool large,
+  ) async {
+    if (index['format'] == 1) return index;
+    final bucket = bucketFor(key);
+    final buckets = index['shards'] as List;
+    if (!buckets.contains(bucket)) return null;
+    final generation = index['generation'] as String;
+    final id = '${_indexId(large)}-$generation-$bucket';
+    if (_shards.remove(id) case final cached?) {
+      _shards[id] = cached;
+      return cached;
+    }
+    return _shardLoading[id] ??= _readCatalog(
+      id,
+      _maxShard,
+      generation: generation,
+      bucket: bucket,
+      cacheFirst: true,
+    ).then((shard) {
+      if (shard == null) return null;
+      while (_shards.length >= _maxMemoryShards) {
+        _shards.remove(_shards.keys.first);
+      }
+      return _shards[id] = shard;
+    }).whenComplete(() {
+      _shardLoading.remove(id);
+    });
   }
 
   Future<Map<String, dynamic>?> _index(bool large) async {
@@ -177,7 +292,9 @@ class CuratedWordMedia {
       ascii.decode(bytes.sublist(0, 4), allowInvalid: true) == 'RIFF' &&
       ascii.decode(bytes.sublist(8, 12), allowInvalid: true) == 'WEBP';
 
-  Future<Uint8List?> _picture(Map<String, dynamic> manifest, String key) async {
+  Future<Uint8List?> _picture(
+    Map<String, dynamic> manifest, String key, {required bool large}
+  ) async {
     final entries = manifest['items'];
     final files = manifest['files'];
     final archives = manifest['archives'];
@@ -190,9 +307,9 @@ class CuratedWordMedia {
     final offset = file['offset'], length = file['length'], size = file['size'];
     final method = file['method'];
     if (ref is! String ||
-        !RegExp(r'^(?:claude-dev|[0-9a-f]{40})$').hasMatch(ref) ||
+        !_archiveRef.hasMatch(ref) ||
         name is! String ||
-        !RegExp(r'^deep-focus-vocabulary-webp-[a-z0-9-]{1,80}\.zip$').hasMatch(name) ||
+        !_validArchiveName(name, large) ||
         max is! int ||
         max < 1 ||
         max > _maxPack ||
@@ -272,25 +389,32 @@ class CuratedWordMedia {
     bool large = false,
   }) async {
     try {
-      final primary = await _index(false);
+      if (!_validKey(key)) return null;
+      final primaryRoot = await _index(false);
+      if (primaryRoot == null) return null;
+      final primary = await _resolve(primaryRoot, key, false);
       if (primary == null || _isHeld(primary['locale_holds'], key, frontLocale, backLocale)) {
         return null;
       }
       // Large media can never add or restore an item absent from the primary.
-      if (primary['items'] is! Map || !(primary['items'] as Map).containsKey(key)) {
-        return null;
-      }
+      final primaryItem = (primary['items'] as Map)[key];
+      if (primaryItem is! String) return null;
       if (large) {
-        final high = await _index(true);
-        if (_isHeld(high?['locale_holds'], key, frontLocale, backLocale)) {
-          return null;
-        }
-        if (high != null) {
-          final larger = await _picture(high, key);
-          if (larger != null) return larger;
+        final highRoot = await _index(true);
+        if (highRoot != null &&
+            highRoot['format'] == primaryRoot['format'] &&
+            highRoot['generation'] == primaryRoot['generation']) {
+          final high = await _resolve(highRoot, key, true);
+          if (high != null && (high['items'] as Map)[key] == primaryItem) {
+            if (_isHeld(high['locale_holds'], key, frontLocale, backLocale)) {
+              return null;
+            }
+            final larger = await _picture(high, key, large: true);
+            if (larger != null) return larger;
+          }
         }
       }
-      return await _picture(primary, key);
+      return await _picture(primary, key, large: false);
     } on Object {
       return null;
     }

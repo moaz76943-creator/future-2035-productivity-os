@@ -38,10 +38,11 @@ extension _ReviewViews on _ReviewScreenState {
     final card = queue[_index];
     final question = _question(card);
     final layout = ref.watch(cardLayoutProvider(widget.deckId)).value ?? const CardLayout();
-    final media = ref.watch(cardMediaProvider(card.id)).value ?? const <CardMediaRow>[];
+    final mediaState = ref.watch(cardMediaProvider(card.id));
+    final media = mediaState.value ?? const <CardMediaRow>[];
     final extras = CardExtras.decode(card.extra);
     final uploadedAnswerImage = _image(media, question: false, card: card);
-    final shouldUsePackAnswer = _flipped && uploadedAnswerImage == null;
+    final shouldUsePackAnswer = _flipped && mediaState.hasValue && uploadedAnswerImage == null;
     final deck = shouldUsePackAnswer
         ? ref.watch(deckProvider(widget.deckId)).value
         : null;
