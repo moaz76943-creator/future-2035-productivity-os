@@ -55,13 +55,12 @@ extension _ReviewViews on _ReviewScreenState {
             ?.exactConcept(card.front, card.back);
       }
     }
-    final packAnswerImage = shouldUsePackAnswer && conceptKey != null
-        ? ref.watch(curatedWordPictureProvider((
-            key: conceptKey,
-            front: deck?.frontLang,
-            back: deck?.backLang,
-          ))).value
+    final pictureRequest = shouldUsePackAnswer && conceptKey != null
+        ? (key: conceptKey, front: deck?.frontLang, back: deck?.backLang)
         : null;
+    final packAnswerImage = pictureRequest == null
+        ? null
+        : ref.watch(curatedWordPictureProvider(pictureRequest)).value;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -117,6 +116,9 @@ extension _ReviewViews on _ReviewScreenState {
                 questionItems: _sideItems(card, layout, question: true),
                 questionImage: _image(media, question: true, card: card),
                 answerImage: uploadedAnswerImage ?? packAnswerImage,
+                onZoomAnswerImage: pictureRequest != null && packAnswerImage != null
+                    ? () => _zoomPackPicture(context, pictureRequest, packAnswerImage)
+                    : null,
                 onPlayQuestionAudio: _audioOf(media, question: true, card: card),
                 onPlayAnswerAudio: _audioOf(media, question: false, card: card),
                 lapses: card.lapses,
@@ -143,6 +145,47 @@ extension _ReviewViews on _ReviewScreenState {
         ),
       ],
     );
+  }
+
+  void _zoomPackPicture(
+    BuildContext context, CuratedPictureRequest request, Uint8List fallback,
+  ) {
+    final large = ref.read(curatedWordMediaProvider).imageFor(
+      request.key,
+      frontLocale: request.front,
+      backLocale: request.back,
+      large: true,
+    );
+    unawaited(showDialog<void>(
+      context: context,
+      builder: (dialogContext) => Dialog(
+        child: Stack(
+          children: [
+            AspectRatio(
+              aspectRatio: 1,
+              child: InteractiveViewer(
+                maxScale: 4,
+                child: FutureBuilder<Uint8List?>(
+                  future: large,
+                  builder: (_, snapshot) => Image.memory(
+                    snapshot.data ?? fallback,
+                    fit: BoxFit.contain,
+                    gaplessPlayback: true,
+                    errorBuilder: (_, _, _) =>
+                        Image.memory(fallback, fit: BoxFit.contain),
+                  ),
+                ),
+              ),
+            ),
+            PositionedDirectional(
+              end: 0,
+              top: 0,
+              child: CloseButton(onPressed: () => Navigator.of(dialogContext).pop()),
+            ),
+          ],
+        ),
+      ),
+    ));
   }
 
   Widget _beforeAnswer(CardRow card) {
