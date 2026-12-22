@@ -24,7 +24,7 @@ Map<String, Object> _manifest(
   return {
     'format': 1,
     if (bucket != null) 'generation': generation,
-    if (bucket != null) 'bucket': bucket,
+    'bucket': ?bucket,
     'items': items,
     'files': {
       for (final id in items.values)
