@@ -24,7 +24,7 @@ http.Response manifest(
 }) => http.Response(
   jsonEncode({
     'format': 1,
-    if (holds != null) 'locale_holds': holds,
+    'locale_holds': ?holds,
     'items': {for (final key in keys) key: 'entry'},
     'archives': {
       'a': {

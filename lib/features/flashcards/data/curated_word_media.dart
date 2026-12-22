@@ -300,7 +300,7 @@ class CuratedWordMedia {
 class _BoundedBytes extends ByteConversionSinkBase {
   _BoundedBytes(this.limit);
   final int limit;
-  final bytes = BytesBuilder(copy: true);
+  final bytes = BytesBuilder();
 
   @override
   void add(List<int> chunk) {
