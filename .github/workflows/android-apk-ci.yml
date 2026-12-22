@@ -18,6 +18,11 @@ on:
     branches:
       - main
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Run the whole gate but never publish (proves the path end to end)'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -97,7 +102,9 @@ jobs:
     name: Build and upload Android debug APK
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    # Write access only for this job, only to publish the QA pre-release below.
+    # Runs in parallel with the tests, so it may only leave a hidden *draft*
+    # release; publish-qa promotes it after every test shard has passed.
+    # Write access only for this job and publish-qa, only for that release.
     permissions:
       contents: write
     steps:
@@ -185,7 +192,9 @@ jobs:
 
       # Actions artifact storage can hit the account quota; a pre-release asset does
       # not count against it, so every main build stays downloadable for QA.
-      - name: Publish QA pre-release (profile APK, debug-signed, not for the store)
+      # Only a hidden draft here: until 2026-12-22 this step published directly and
+      # qa-0e7fc01, qa-7ffe45d and qa-57406f9 went out from runs with red tests.
+      - name: Stage QA release as a draft (published only if every test passes)
         if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/claude-dev') || github.event_name == 'workflow_dispatch'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -197,14 +206,9 @@ jobs:
           cp "$APK" "future2035-qa-$SHORT.apk"
           sha256sum "future2035-qa-$SHORT.apk" > SHA256SUMS
           VERSION=$(grep -E '^version:' pubspec.yaml | awk '{print $2}')
-          gh release delete "qa-$SHORT" --yes --cleanup-tag 2>/dev/null || true
-          gh release create "qa-$SHORT" "future2035-qa-$SHORT.apk" SHA256SUMS \
-            --prerelease --target "$GITHUB_SHA" --title "QA build $SHORT" \
-            --notes "AOT (profile) QA APK built from $GITHUB_SHA (version $VERSION), signed with the CI QA key. Installs over earlier QA builds. For testing only; not for distribution."
-          # Keep the five newest QA pre-releases; older ones are superseded.
-          gh release list --limit 100 --json tagName,isPrerelease,createdAt \
-            --jq '[.[] | select(.isPrerelease and (.tagName | startswith("qa-")))] | sort_by(.createdAt) | reverse | .[5:] | .[].tagName' |
-            while read -r old; do gh release delete "$old" --yes --cleanup-tag || true; done
+          bash tool/ci/qa_release_gate.sh draft "qa-$SHORT" "$GITHUB_SHA" "QA build $SHORT" \
+            "AOT (profile) QA APK built from $GITHUB_SHA (version $VERSION), signed with the CI QA key. Installs over earlier QA builds. Every test shard passed. For testing only; not for distribution." \
+            "future2035-qa-$SHORT.apk" SHA256SUMS
 
       - name: Upload debug APK
         # The build itself is verified above; on main the APK is also published as a
@@ -217,9 +221,35 @@ jobs:
           if-no-files-found: error
           retention-days: 14
 
+  publish-qa:
+    name: Publish QA pre-release (only if every test shard passed)
+    needs: [verify, build-debug-apk]
+    # always(): must also run when verify failed, to delete the draft.
+    if: always() && needs.build-debug-apk.result == 'success' && (github.event_name == 'push' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/claude-dev') || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with: {sparse-checkout: tool/ci, fetch-depth: 1}
+      - name: Self-test the gate (stubbed gh, no network)
+        run: bash tool/ci/test_qa_release_gate.sh
+      - name: Promote the draft, or discard it
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERIFY: ${{ needs.verify.result }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+        run: |
+          set -euo pipefail
+          DECISION=$(bash tool/ci/qa_release_gate.sh decide "$VERIFY" "$DRY_RUN")
+          echo "verify=$VERIFY dry_run=$DRY_RUN -> $DECISION"
+          bash tool/ci/qa_release_gate.sh apply "qa-${GITHUB_SHA::7}" "$DECISION"
+          echo "QA gate: verify=$VERIFY -> $DECISION" >> "$GITHUB_STEP_SUMMARY"
+
   alert:
     name: CI alert
-    needs: [verify, build-debug-apk]
+    needs: [verify, build-debug-apk, publish-qa]
     if: always() && github.event_name != 'pull_request' && !contains(needs.*.result, 'cancelled')
     runs-on: ubuntu-latest
     timeout-minutes: 5
