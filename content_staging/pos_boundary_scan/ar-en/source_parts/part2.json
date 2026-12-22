@@ -1,0 +1,354 @@
+[
+ {
+  "concept_en": "resemble",
+  "concept_ar": "يشبه",
+  "classification": "verb",
+  "boundary_type": "stative",
+  "rationale_ar": "فعل حالة يصف حالة لا حدثاً، ويقاوم صيغة الاستمرار عادة.",
+  "boundary_note_ar": "شبه ثابت بين طرفين."
+ },
+ {
+  "concept_en": "matter",
+  "concept_ar": "يهمّ / يكون مهماً",
+  "classification": "verb",
+  "boundary_type": "stative",
+  "rationale_ar": "فعل حالة يصف حالة لا حدثاً، ويقاوم صيغة الاستمرار عادة.",
+  "boundary_note_ar": "أهمية لا حدث؛ يلتبس بالاسم مادة أو أمر."
+ },
+ {
+  "concept_en": "exist",
+  "concept_ar": "يوجد",
+  "classification": "verb",
+  "boundary_type": "stative",
+  "rationale_ar": "فعل حالة يصف حالة لا حدثاً، ويقاوم صيغة الاستمرار عادة.",
+  "boundary_note_ar": "وجود بذاته؛ فعل حالة."
+ },
+ {
+  "concept_en": "become",
+  "concept_ar": "يصبح",
+  "classification": "verb",
+  "boundary_type": "linking",
+  "rationale_ar": "فعل رابط يصل الفاعل بصفة أو وصف لا بمفعول به.",
+  "boundary_note_ar": "تحول إلى حالة أو صفة."
+ },
+ {
+  "concept_en": "seem",
+  "concept_ar": "يبدو",
+  "classification": "verb",
+  "boundary_type": "linking",
+  "rationale_ar": "فعل رابط يصل الفاعل بصفة أو وصف لا بمفعول به.",
+  "boundary_note_ar": "ظهور انطباع؛ يتبعه صفة أو مصدر."
+ },
+ {
+  "concept_en": "appear",
+  "concept_ar": "يبدو / يظهر",
+  "classification": "verb",
+  "boundary_type": "linking",
+  "rationale_ar": "فعل رابط يصل الفاعل بصفة أو وصف لا بمفعول به.",
+  "boundary_note_ar": "انطباع أو ظهور فعلي بحسب السياق."
+ },
+ {
+  "concept_en": "remain",
+  "concept_ar": "يبقى",
+  "classification": "verb",
+  "boundary_type": "linking",
+  "rationale_ar": "فعل رابط يصل الفاعل بصفة أو وصف لا بمفعول به.",
+  "boundary_note_ar": "استمرار حالة؛ رابط أو لازم."
+ },
+ {
+  "concept_en": "sound",
+  "concept_ar": "يبدو من صوته",
+  "classification": "verb",
+  "boundary_type": "linking",
+  "rationale_ar": "فعل رابط يصل الفاعل بصفة أو وصف لا بمفعول به.",
+  "boundary_note_ar": "انطباع سمعي؛ يلتبس بالاسم صوت."
+ },
+ {
+  "concept_en": "feel",
+  "concept_ar": "يبدو ملمسه / يشعر",
+  "classification": "verb",
+  "boundary_type": "linking",
+  "rationale_ar": "فعل رابط يصل الفاعل بصفة أو وصف لا بمفعول به.",
+  "boundary_note_ar": "شعور أو انطباع؛ رابط في سياق الوصف."
+ },
+ {
+  "concept_en": "tell",
+  "concept_ar": "يخبر",
+  "classification": "verb",
+  "boundary_type": "ditransitive",
+  "rationale_ar": "فعل متعدٍّ لمفعولين يقبل مفعولاً غير مباشر وآخر مباشراً.",
+  "boundary_note_ar": "يخبر شخصاً شيئاً؛ ترتيب المفعولين حدّي."
+ },
+ {
+  "concept_en": "show",
+  "concept_ar": "يُري / يعرض",
+  "classification": "verb",
+  "boundary_type": "ditransitive",
+  "rationale_ar": "فعل متعدٍّ لمفعولين يقبل مفعولاً غير مباشر وآخر مباشراً.",
+  "boundary_note_ar": "إراءة شخص شيئاً."
+ },
+ {
+  "concept_en": "offer",
+  "concept_ar": "يعرض / يقدم",
+  "classification": "verb",
+  "boundary_type": "ditransitive",
+  "rationale_ar": "فعل متعدٍّ لمفعولين يقبل مفعولاً غير مباشر وآخر مباشراً.",
+  "boundary_note_ar": "عرض شيء على شخص."
+ },
+ {
+  "concept_en": "lend",
+  "concept_ar": "يُعير",
+  "classification": "verb",
+  "boundary_type": "ditransitive",
+  "rationale_ar": "فعل متعدٍّ لمفعولين يقبل مفعولاً غير مباشر وآخر مباشراً.",
+  "boundary_note_ar": "إعارة شيء لشخص؛ عكس الاقتراض."
+ },
+ {
+  "concept_en": "teach",
+  "concept_ar": "يعلّم",
+  "classification": "verb",
+  "boundary_type": "ditransitive",
+  "rationale_ar": "فعل متعدٍّ لمفعولين يقبل مفعولاً غير مباشر وآخر مباشراً.",
+  "boundary_note_ar": "تعليم شخص مادة أو مهارة."
+ },
+ {
+  "concept_en": "listen to",
+  "concept_ar": "يصغي إلى",
+  "classification": "verb",
+  "boundary_type": "verb_preposition",
+  "rationale_ar": "فعل يلازمه حرف جر ثابت ولا يصح حذف الحرف أو تبديله.",
+  "boundary_note_ar": "حرف الجر ثابت رغم غيابه في العربية."
+ },
+ {
+  "concept_en": "wait for",
+  "concept_ar": "ينتظر",
+  "classification": "verb",
+  "boundary_type": "verb_preposition",
+  "rationale_ar": "فعل يلازمه حرف جر ثابت ولا يصح حذف الحرف أو تبديله.",
+  "boundary_note_ar": "الانتظار لشخص أو شيء بحرف ثابت."
+ },
+ {
+  "concept_en": "look at",
+  "concept_ar": "ينظر إلى",
+  "classification": "verb",
+  "boundary_type": "verb_preposition",
+  "rationale_ar": "فعل يلازمه حرف جر ثابت ولا يصح حذف الحرف أو تبديله.",
+  "boundary_note_ar": "نظر مقصود؛ يقابل الرؤية غير المقصودة."
+ },
+ {
+  "concept_en": "ask for",
+  "concept_ar": "يطلب",
+  "classification": "verb",
+  "boundary_type": "verb_preposition",
+  "rationale_ar": "فعل يلازمه حرف جر ثابت ولا يصح حذف الحرف أو تبديله.",
+  "boundary_note_ar": "طلب شيء؛ يختلف عن سؤال شخص."
+ },
+ {
+  "concept_en": "think about",
+  "concept_ar": "يفكر في",
+  "classification": "verb",
+  "boundary_type": "verb_preposition",
+  "rationale_ar": "فعل يلازمه حرف جر ثابت ولا يصح حذف الحرف أو تبديله.",
+  "boundary_note_ar": "تفكير في موضوع؛ يختلف عن الاعتقاد."
+ },
+ {
+  "concept_en": "dare",
+  "concept_ar": "يجرؤ",
+  "classification": "verb",
+  "boundary_type": "semi_modal",
+  "rationale_ar": "شبه ناقص يتصرف جزئياً كفعل عادي وجزئياً كفعل ناقص.",
+  "boundary_note_ar": "ناقص في النفي والسؤال وعادي في الإثبات غالباً."
+ },
+ {
+  "concept_en": "need",
+  "concept_ar": "يحتاج",
+  "classification": "verb",
+  "boundary_type": "semi_modal",
+  "rationale_ar": "شبه ناقص يتصرف جزئياً كفعل عادي وجزئياً كفعل ناقص.",
+  "boundary_note_ar": "عادي بمعنى الحاجة، وناقص في النفي والسؤال أحياناً."
+ },
+ {
+  "concept_en": "used to",
+  "concept_ar": "كان يفعل عادة",
+  "classification": "verb",
+  "boundary_type": "semi_modal",
+  "rationale_ar": "شبه ناقص يتصرف جزئياً كفعل عادي وجزئياً كفعل ناقص.",
+  "boundary_note_ar": "عادة أو حالة ماضية منقطعة؛ يختلف عن التعود على شيء في الحاضر."
+ },
+ {
+  "concept_en": "let",
+  "concept_ar": "يدع / يسمح",
+  "classification": "verb",
+  "boundary_type": "causative",
+  "rationale_ar": "فعل سببي يجعل طرفاً آخر يقوم بالفعل أو يسمح له به.",
+  "boundary_note_ar": "يتبعه مصدر مجرد بلا حرف مصدر."
+ },
+ {
+  "concept_en": "allow",
+  "concept_ar": "يسمح",
+  "classification": "verb",
+  "boundary_type": "causative",
+  "rationale_ar": "فعل سببي يجعل طرفاً آخر يقوم بالفعل أو يسمح له به.",
+  "boundary_note_ar": "يتبعه مفعول ومصدر مسبوق بحرف المصدر."
+ },
+ {
+  "concept_en": "enable",
+  "concept_ar": "يمكّن",
+  "classification": "verb",
+  "boundary_type": "causative",
+  "rationale_ar": "فعل سببي يجعل طرفاً آخر يقوم بالفعل أو يسمح له به.",
+  "boundary_note_ar": "تمكين شخص من فعل شيء."
+ },
+ {
+  "concept_en": "force",
+  "concept_ar": "يجبر",
+  "classification": "verb",
+  "boundary_type": "causative",
+  "rationale_ar": "فعل سببي يجعل طرفاً آخر يقوم بالفعل أو يسمح له به.",
+  "boundary_note_ar": "إجبار على فعل؛ معنى قوي."
+ },
+ {
+  "concept_en": "see",
+  "concept_ar": "يرى",
+  "classification": "verb",
+  "boundary_type": "perception",
+  "rationale_ar": "فعل إدراك حسي يقبل مصدراً مجرداً أو صيغة استمرار بفارق دلالي.",
+  "boundary_note_ar": "رؤية حدث كامل أو جارٍ بحسب الصيغة."
+ },
+ {
+  "concept_en": "hear",
+  "concept_ar": "يسمع",
+  "classification": "verb",
+  "boundary_type": "perception",
+  "rationale_ar": "فعل إدراك حسي يقبل مصدراً مجرداً أو صيغة استمرار بفارق دلالي.",
+  "boundary_note_ar": "سماع غير مقصود غالباً."
+ },
+ {
+  "concept_en": "notice",
+  "concept_ar": "يلاحظ",
+  "classification": "verb",
+  "boundary_type": "perception",
+  "rationale_ar": "فعل إدراك حسي يقبل مصدراً مجرداً أو صيغة استمرار بفارق دلالي.",
+  "boundary_note_ar": "انتباه لشيء لم يكن ملحوظاً."
+ },
+ {
+  "concept_en": "watch",
+  "concept_ar": "يشاهد",
+  "classification": "verb",
+  "boundary_type": "perception",
+  "rationale_ar": "فعل إدراك حسي يقبل مصدراً مجرداً أو صيغة استمرار بفارق دلالي.",
+  "boundary_note_ar": "مشاهدة مقصودة ممتدة."
+ },
+ {
+  "concept_en": "begin",
+  "concept_ar": "يبدأ",
+  "classification": "verb",
+  "boundary_type": "aspectual",
+  "rationale_ar": "فعل وجهي يصف بدء حدث أو استمراره أو انتهاءه.",
+  "boundary_note_ar": "بدء حدث؛ يقبل مصدراً أو صيغة استمرار."
+ },
+ {
+  "concept_en": "continue",
+  "concept_ar": "يستمر",
+  "classification": "verb",
+  "boundary_type": "aspectual",
+  "rationale_ar": "فعل وجهي يصف بدء حدث أو استمراره أو انتهاءه.",
+  "boundary_note_ar": "استمرار حدث قائم."
+ },
+ {
+  "concept_en": "finish",
+  "concept_ar": "ينهي / ينتهي",
+  "classification": "verb",
+  "boundary_type": "aspectual",
+  "rationale_ar": "فعل وجهي يصف بدء حدث أو استمراره أو انتهاءه.",
+  "boundary_note_ar": "إتمام؛ تتبعه صيغة الاستمرار لا المصدر."
+ },
+ {
+  "concept_en": "stop",
+  "concept_ar": "يتوقف / يوقف",
+  "classification": "verb",
+  "boundary_type": "aspectual",
+  "rationale_ar": "فعل وجهي يصف بدء حدث أو استمراره أو انتهاءه.",
+  "boundary_note_ar": "تتبعه صيغة الاستمرار لترك عادة ومصدر لغرض التوقف."
+ },
+ {
+  "concept_en": "building",
+  "concept_ar": "مبنى",
+  "classification": "not_verb",
+  "boundary_type": "ing_noun",
+  "rationale_ar": "اسم بصيغة الاستمرار مستقر معجمياً؛ ليس فعلاً في هذا المفهوم رغم أصله الفعلي.",
+  "boundary_note_ar": "اسم مكان لا حدث بناء جارٍ."
+ },
+ {
+  "concept_en": "meeting",
+  "concept_ar": "اجتماع",
+  "classification": "not_verb",
+  "boundary_type": "ing_noun",
+  "rationale_ar": "اسم بصيغة الاستمرار مستقر معجمياً؛ ليس فعلاً في هذا المفهوم رغم أصله الفعلي.",
+  "boundary_note_ar": "اسم حدث مجدول؛ لا يتصرف."
+ },
+ {
+  "concept_en": "training",
+  "concept_ar": "تدريب",
+  "classification": "not_verb",
+  "boundary_type": "ing_noun",
+  "rationale_ar": "اسم بصيغة الاستمرار مستقر معجمياً؛ ليس فعلاً في هذا المفهوم رغم أصله الفعلي.",
+  "boundary_note_ar": "اسم نشاط أو برنامج."
+ },
+ {
+  "concept_en": "clothing",
+  "concept_ar": "ملابس",
+  "classification": "not_verb",
+  "boundary_type": "ing_noun",
+  "rationale_ar": "اسم بصيغة الاستمرار مستقر معجمياً؛ ليس فعلاً في هذا المفهوم رغم أصله الفعلي.",
+  "boundary_note_ar": "اسم جماعي لا فعل."
+ },
+ {
+  "concept_en": "feeling",
+  "concept_ar": "شعور",
+  "classification": "not_verb",
+  "boundary_type": "ing_noun",
+  "rationale_ar": "اسم بصيغة الاستمرار مستقر معجمياً؛ ليس فعلاً في هذا المفهوم رغم أصله الفعلي.",
+  "boundary_note_ar": "اسم إحساس؛ يقبل الجمع."
+ },
+ {
+  "concept_en": "meaning",
+  "concept_ar": "معنى",
+  "classification": "not_verb",
+  "boundary_type": "ing_noun",
+  "rationale_ar": "اسم بصيغة الاستمرار مستقر معجمياً؛ ليس فعلاً في هذا المفهوم رغم أصله الفعلي.",
+  "boundary_note_ar": "اسم دلالة؛ لا يتصرف."
+ },
+ {
+  "concept_en": "opening",
+  "concept_ar": "افتتاح / فتحة",
+  "classification": "not_verb",
+  "boundary_type": "ing_noun",
+  "rationale_ar": "اسم بصيغة الاستمرار مستقر معجمياً؛ ليس فعلاً في هذا المفهوم رغم أصله الفعلي.",
+  "boundary_note_ar": "اسم حدث أو فراغ."
+ },
+ {
+  "concept_en": "beginning",
+  "concept_ar": "بداية",
+  "classification": "not_verb",
+  "boundary_type": "ing_noun",
+  "rationale_ar": "اسم بصيغة الاستمرار مستقر معجمياً؛ ليس فعلاً في هذا المفهوم رغم أصله الفعلي.",
+  "boundary_note_ar": "اسم نقطة بدء؛ يقابل النهاية."
+ },
+ {
+  "concept_en": "tired",
+  "concept_ar": "متعب",
+  "classification": "not_verb",
+  "boundary_type": "ed_adjective",
+  "rationale_ar": "صفة بصيغة الماضي التام تصف حالة شعورية أو ناتجة؛ ليست فعلاً ماضياً في هذا المفهوم.",
+  "boundary_note_ar": "حالة تعب؛ صفة بعد فعل رابط."
+ },
+ {
+  "concept_en": "interested",
+  "concept_ar": "مهتم",
+  "classification": "not_verb",
+  "boundary_type": "ed_adjective",
+  "rationale_ar": "صفة بصيغة الماضي التام تصف حالة شعورية أو ناتجة؛ ليست فعلاً ماضياً في هذا المفهوم.",
+  "boundary_note_ar": "شعور بالاهتمام؛ يقابل صفة الاستمرار للمسبب."
+ }
+]

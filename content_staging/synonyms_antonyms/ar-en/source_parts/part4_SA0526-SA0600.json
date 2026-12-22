@@ -1,0 +1,1255 @@
+[
+  {
+    "id": "SA0526",
+    "type": "synonym",
+    "word_en": "meticulous",
+    "word_ar": "دقيق",
+    "pair_en": "thorough",
+    "pair_ar": "شامل",
+    "pos": "adjective",
+    "nuance_ar": "الدقيق ينتبه إلى أصغر التفاصيل، أما الشامل فيغطي كل الجوانب دون إغفال.",
+    "example_en": "Her meticulous notes made the final review thorough and reliable.",
+    "example_ar": "جعلت ملاحظاتها الدقيقة المراجعة النهائية شاملة وموثوقة.",
+    "level": "B2",
+    "tags": [
+      "precision",
+      "work"
+    ]
+  },
+  {
+    "id": "SA0527",
+    "type": "synonym",
+    "word_en": "reluctant",
+    "word_ar": "غير راغب",
+    "pair_en": "hesitant",
+    "pair_ar": "متردد",
+    "pos": "adjective",
+    "nuance_ar": "غير الراغب لا يريد الفعل أصلاً، أما المتردد فيتوقف لعدم يقينه من النتيجة.",
+    "example_en": "He was reluctant to speak and hesitant to share his opinion.",
+    "example_ar": "كان غير راغب في الكلام ومتردداً في إبداء رأيه.",
+    "level": "B2",
+    "tags": [
+      "feelings",
+      "decision"
+    ]
+  },
+  {
+    "id": "SA0528",
+    "type": "synonym",
+    "word_en": "vivid",
+    "word_ar": "زاهٍ",
+    "pair_en": "lively",
+    "pair_ar": "نابض",
+    "pos": "adjective",
+    "nuance_ar": "الزاهي يصف قوة الألوان أو الصور، أما النابض فيصف الطاقة والحركة في المشهد.",
+    "example_en": "The vivid colors gave the small room a lively feeling.",
+    "example_ar": "أعطت الألوان الزاهية الغرفة الصغيرة إحساساً نابضاً بالحياة.",
+    "level": "B2",
+    "tags": [
+      "description",
+      "color"
+    ]
+  },
+  {
+    "id": "SA0529",
+    "type": "synonym",
+    "word_en": "sturdy",
+    "word_ar": "متين",
+    "pair_en": "durable",
+    "pair_ar": "يدوم طويلاً",
+    "pos": "adjective",
+    "nuance_ar": "المتين قوي البنية في الحال، أما الذي يدوم طويلاً فيصمد للاستعمال عبر الزمن.",
+    "example_en": "This sturdy chair is durable enough for daily use.",
+    "example_ar": "هذا الكرسي المتين يدوم طويلاً بما يكفي للاستعمال اليومي.",
+    "level": "B2",
+    "tags": [
+      "objects",
+      "quality"
+    ]
+  },
+  {
+    "id": "SA0530",
+    "type": "synonym",
+    "word_en": "scarce",
+    "word_ar": "شحيح",
+    "pair_en": "rare",
+    "pair_ar": "نادر",
+    "pos": "adjective",
+    "nuance_ar": "الشحيح قليل الكمية مقارنة بالحاجة، أما النادر فقليل الوجود في ذاته.",
+    "example_en": "Water is scarce in summer, and rain is rare in this region.",
+    "example_ar": "الماء شحيح في الصيف، والمطر نادر في هذه المنطقة.",
+    "level": "B2",
+    "tags": [
+      "quantity",
+      "nature"
+    ]
+  },
+  {
+    "id": "SA0531",
+    "type": "synonym",
+    "word_en": "abundant",
+    "word_ar": "وفير",
+    "pair_en": "plentiful",
+    "pair_ar": "غزير",
+    "pos": "adjective",
+    "nuance_ar": "الوفير يوحي بوفرة تفيض عن الحاجة، أما الغزير فيركز على كثرة الكمية المتاحة.",
+    "example_en": "The garden has abundant vegetables and plentiful herbs.",
+    "example_ar": "في الحديقة خضروات وفيرة وأعشاب غزيرة.",
+    "level": "B2",
+    "tags": [
+      "quantity",
+      "nature"
+    ]
+  },
+  {
+    "id": "SA0532",
+    "type": "synonym",
+    "word_en": "prudent",
+    "word_ar": "حكيم",
+    "pair_en": "cautious",
+    "pair_ar": "حذر",
+    "pos": "adjective",
+    "nuance_ar": "الحكيم يتصرف بحسن تقدير للعواقب، أما الحذر فيتجنب الخطر قبل وقوعه.",
+    "example_en": "A prudent manager is cautious with large expenses.",
+    "example_ar": "المدير الحكيم حذر في المصروفات الكبيرة.",
+    "level": "B2",
+    "tags": [
+      "character",
+      "decision"
+    ]
+  },
+  {
+    "id": "SA0533",
+    "type": "synonym",
+    "word_en": "obvious",
+    "word_ar": "واضح",
+    "pair_en": "evident",
+    "pair_ar": "بيّن",
+    "pos": "adjective",
+    "nuance_ar": "الواضح يدرك بالملاحظة المباشرة، أما البيّن فيثبت بالأدلة والقرائن.",
+    "example_en": "The obvious mistake made the problem evident to everyone.",
+    "example_ar": "جعل الخطأ الواضح المشكلة بيّنة للجميع.",
+    "level": "B2",
+    "tags": [
+      "description",
+      "reasoning"
+    ]
+  },
+  {
+    "example_ar": "هي متشوقة للبدء ومتحمسة لتعلم كل تفصيل.",
+    "example_en": "She is eager to start and keen to learn every detail.",
+    "id": "SA0534",
+    "level": "B1",
+    "nuance_ar": "المتشوق ينتظر البدء بشوق، أما المتحمس فيبدي رغبة قوية واهتماماً نشطاً بالفعل.",
+    "pair_ar": "متحمس",
+    "pair_en": "keen",
+    "pos": "adjective",
+    "tags": [
+      "feeling",
+      "motivation"
+    ],
+    "type": "synonym",
+    "word_ar": "متشوق",
+    "word_en": "eager"
+  },
+  {
+    "id": "SA0535",
+    "type": "synonym",
+    "word_en": "essential",
+    "word_ar": "أساسي",
+    "pair_en": "crucial",
+    "pair_ar": "حاسم",
+    "pos": "adjective",
+    "nuance_ar": "الأساسي لا غنى عنه أصلاً، أما الحاسم فيتوقف عليه نجاح النتيجة أو فشلها.",
+    "example_en": "Clean water is essential, and its quality is crucial for health.",
+    "example_ar": "الماء النظيف أساسي، وجودته حاسمة للصحة.",
+    "level": "B1",
+    "tags": [
+      "importance"
+    ]
+  },
+  {
+    "id": "SA0536",
+    "type": "synonym",
+    "word_en": "modest",
+    "word_ar": "متواضع",
+    "pair_en": "humble",
+    "pair_ar": "متّضع",
+    "pos": "adjective",
+    "nuance_ar": "المتواضع لا يتباهى بما عنده، أما المتّضع فيخفض من شأن نفسه أمام الآخرين.",
+    "example_en": "The modest scientist remained humble despite his fame.",
+    "example_ar": "ظل العالم المتواضع متّضعاً رغم شهرته.",
+    "level": "B2",
+    "tags": [
+      "character"
+    ]
+  },
+  {
+    "id": "SA0537",
+    "type": "synonym",
+    "word_en": "frequent",
+    "word_ar": "متكرر",
+    "pair_en": "regular",
+    "pair_ar": "منتظم",
+    "pos": "adjective",
+    "nuance_ar": "المتكرر يحدث مرات كثيرة، أما المنتظم فيحدث في مواعيد ثابتة متوقعة.",
+    "example_en": "Frequent meetings are useful only when they follow a regular plan.",
+    "example_ar": "الاجتماعات المتكررة مفيدة فقط حين تتبع خطة منتظمة.",
+    "level": "B1",
+    "tags": [
+      "time",
+      "habits"
+    ]
+  },
+  {
+    "id": "SA0538",
+    "type": "synonym",
+    "word_en": "anxious",
+    "word_ar": "قلق",
+    "pair_en": "worried",
+    "pair_ar": "مهموم",
+    "pos": "adjective",
+    "nuance_ar": "القلق توتر عام من المجهول، أما المهموم فانشغال الذهن بأمر محدد.",
+    "example_en": "She felt anxious before the exam and worried about the results.",
+    "example_ar": "شعرت بالقلق قبل الامتحان وكانت مهمومة بشأن النتائج.",
+    "level": "B1",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "example_ar": "الوقت قيّم، والصحة أثمن منه.",
+    "example_en": "Time is valuable, and health is even more precious.",
+    "id": "SA0539",
+    "level": "B1",
+    "nuance_ar": "القيّم له فائدة أو قيمة كبيرة، أما الثمين فيضيف إحساساً بالندرة وغلاء القدر.",
+    "pair_ar": "ثمين",
+    "pair_en": "precious",
+    "pos": "adjective",
+    "tags": [
+      "value"
+    ],
+    "type": "synonym",
+    "word_ar": "قيّم",
+    "word_en": "valuable"
+  },
+  {
+    "id": "SA0540",
+    "type": "synonym",
+    "word_en": "accurate",
+    "word_ar": "دقيق",
+    "pair_en": "precise",
+    "pair_ar": "مضبوط",
+    "pos": "adjective",
+    "nuance_ar": "الدقيق يطابق الحقيقة، أما المضبوط فيبلغ درجة عالية من التفصيل والضبط.",
+    "example_en": "The accurate report gave precise numbers for every department.",
+    "example_ar": "قدم التقرير الدقيق أرقاماً مضبوطة لكل قسم.",
+    "level": "B2",
+    "tags": [
+      "precision",
+      "work"
+    ]
+  },
+  {
+    "example_ar": "يُظهر الزجاج الشفاف الماء، بينما تخفيه القارورة المعتمة.",
+    "example_en": "The transparent glass shows the water, while the opaque bottle hides it.",
+    "id": "SA0541",
+    "level": "B2",
+    "nuance_ar": "الشفاف يسمح بمرور الضوء ورؤية ما خلفه، أما المعتم فيمنع الرؤية عبره.",
+    "pair_ar": "معتم",
+    "pair_en": "opaque",
+    "pos": "adjective",
+    "tags": [
+      "materials",
+      "light"
+    ],
+    "type": "antonym",
+    "word_ar": "شفاف",
+    "word_en": "transparent"
+  },
+  {
+    "example_ar": "رفعت ابتسامتها المبتهجة المزاج الكئيب في الغرفة.",
+    "example_en": "Her cheerful smile lifted the gloomy mood in the room.",
+    "id": "SA0542",
+    "level": "B1",
+    "nuance_ar": "المبتهج يظهر فرحاً ونشاطاً، أما الكئيب فيبدو حزيناً أو يبعث على الحزن.",
+    "pair_ar": "كئيب",
+    "pair_en": "gloomy",
+    "pos": "adjective",
+    "tags": [
+      "feeling",
+      "mood"
+    ],
+    "type": "antonym",
+    "word_ar": "مبتهج",
+    "word_en": "cheerful"
+  },
+  {
+    "example_ar": "يسأل الطلاب النشيطون أسئلة، بينما يبقى الطلاب الخاملون هادئين.",
+    "example_en": "Active students ask questions, while inactive students stay quiet.",
+    "id": "SA0543",
+    "level": "B1",
+    "nuance_ar": "النشيط يتحرك ويشارك باستمرار، أما الخامل فيقل نشاطه وحركته.",
+    "pair_ar": "خامل",
+    "pair_en": "inactive",
+    "pos": "adjective",
+    "tags": [
+      "activity"
+    ],
+    "type": "antonym",
+    "word_ar": "نشيط",
+    "word_en": "active"
+  },
+  {
+    "example_ar": "هذه الغرفة مناسبة للقراءة، لكنها غير مناسبة لاجتماع كبير.",
+    "example_en": "This room is suitable for reading, but unsuitable for a large meeting.",
+    "id": "SA0544",
+    "level": "B1",
+    "nuance_ar": "المناسب يصلح لغرض أو شخص معين، أما غير المناسب فلا يلائم ذلك الغرض.",
+    "pair_ar": "غير مناسب",
+    "pair_en": "unsuitable",
+    "pos": "adjective",
+    "tags": [
+      "suitability"
+    ],
+    "type": "antonym",
+    "word_ar": "مناسب",
+    "word_en": "suitable"
+  },
+  {
+    "example_ar": "يساعد الموقف الإيجابي الفريق، لكن الموقف السلبي يبطئه.",
+    "example_en": "A positive attitude helps the team, but a negative one slows it down.",
+    "id": "SA0545",
+    "level": "B1",
+    "nuance_ar": "الإيجابي يركز على الجانب الجيد أو النتيجة الحسنة، أما السلبي فيركز على الجانب السيئ.",
+    "pair_ar": "سلبي",
+    "pair_en": "negative",
+    "pos": "adjective",
+    "tags": [
+      "attitude"
+    ],
+    "type": "antonym",
+    "word_ar": "إيجابي",
+    "word_en": "positive"
+  },
+  {
+    "example_ar": "هو أعزب، بينما أخوه الأكبر متزوج.",
+    "example_en": "He is single, while his older brother is married.",
+    "id": "SA0546",
+    "level": "B1",
+    "nuance_ar": "الأعزب غير متزوج، أما المتزوج فهو مرتبط بزواج قائم.",
+    "pair_ar": "متزوج",
+    "pair_en": "married",
+    "pos": "adjective",
+    "tags": [
+      "family",
+      "status"
+    ],
+    "type": "antonym",
+    "word_ar": "أعزب",
+    "word_en": "single"
+  },
+  {
+    "id": "SA0547",
+    "type": "antonym",
+    "word_en": "shallow",
+    "word_ar": "ضحل",
+    "pair_en": "deep",
+    "pair_ar": "عميق",
+    "pos": "adjective",
+    "nuance_ar": "الضحل قليل العمق في الماء أو الفكر، أما العميق فيغوص بعيداً تحت السطح.",
+    "example_en": "The shallow pond is safer for children than the deep lake.",
+    "example_ar": "البركة الضحلة أكثر أماناً للأطفال من البحيرة العميقة.",
+    "level": "B1",
+    "tags": [
+      "nature",
+      "size"
+    ]
+  },
+  {
+    "id": "SA0548",
+    "type": "antonym",
+    "word_en": "guilty",
+    "word_ar": "مذنب",
+    "pair_en": "innocent",
+    "pair_ar": "بريء",
+    "pos": "adjective",
+    "nuance_ar": "المذنب ثبت عليه ارتكاب الخطأ، أما البريء فلا علاقة له به.",
+    "example_en": "The court found one man guilty and the other innocent.",
+    "example_ar": "وجدت المحكمة رجلاً مذنباً والآخر بريئاً.",
+    "level": "B2",
+    "tags": [
+      "law"
+    ]
+  },
+  {
+    "id": "SA0549",
+    "type": "antonym",
+    "word_en": "visible",
+    "word_ar": "مرئي",
+    "pair_en": "hidden",
+    "pair_ar": "مخفي",
+    "pos": "adjective",
+    "nuance_ar": "المرئي تراه العين مباشرة، أما المخفي فمحجوب عن النظر قصداً أو صدفة.",
+    "example_en": "The visible sign pointed to a hidden entrance.",
+    "example_ar": "أشارت اللافتة المرئية إلى مدخل مخفي.",
+    "level": "B2",
+    "tags": [
+      "description"
+    ]
+  },
+  {
+    "example_ar": "يبدو مطبخهم الفسيح مريحاً، على عكس مطبخنا الضيق.",
+    "example_en": "Their spacious kitchen feels calm, unlike our cramped one.",
+    "id": "SA0550",
+    "level": "B2",
+    "nuance_ar": "الفسيح واسع ومريح في الحركة، أما الضيق فيشعر فيه المرء بالازدحام وقلة المساحة.",
+    "pair_ar": "ضيّق",
+    "pair_en": "cramped",
+    "pos": "adjective",
+    "tags": [
+      "space",
+      "home"
+    ],
+    "type": "antonym",
+    "word_ar": "فسيح",
+    "word_en": "spacious"
+  },
+  {
+    "id": "SA0551",
+    "type": "antonym",
+    "word_en": "optimistic",
+    "word_ar": "متفائل",
+    "pair_en": "pessimistic",
+    "pair_ar": "متشائم",
+    "pos": "adjective",
+    "nuance_ar": "المتفائل يتوقع الخير في المستقبل، أما المتشائم فيتوقع الأسوأ دائماً.",
+    "example_en": "The optimistic leader encouraged the pessimistic team members.",
+    "example_ar": "شجع القائد المتفائل أعضاء الفريق المتشائمين.",
+    "level": "B2",
+    "tags": [
+      "character",
+      "feelings"
+    ]
+  },
+  {
+    "id": "SA0552",
+    "type": "antonym",
+    "word_en": "strict",
+    "word_ar": "صارم",
+    "pair_en": "lenient",
+    "pair_ar": "متساهل",
+    "pos": "adjective",
+    "nuance_ar": "الصارم يطبق القواعد بلا استثناء، أما المتساهل فيتجاوز عن الأخطاء الصغيرة.",
+    "example_en": "The strict teacher was lenient only with sick students.",
+    "example_ar": "كان المعلم الصارم متساهلاً فقط مع الطلاب المرضى.",
+    "level": "B2",
+    "tags": [
+      "education",
+      "character"
+    ]
+  },
+  {
+    "id": "SA0553",
+    "type": "antonym",
+    "word_en": "familiar",
+    "word_ar": "مألوف",
+    "pair_en": "unfamiliar",
+    "pair_ar": "غير مألوف",
+    "pos": "adjective",
+    "nuance_ar": "المألوف تعرفه من تكرار رؤيته، أما غير المألوف فلم يسبق لك التعرف عليه.",
+    "example_en": "The familiar street felt unfamiliar after the new buildings.",
+    "example_ar": "بدا الشارع المألوف غير مألوف بعد المباني الجديدة.",
+    "level": "B2",
+    "tags": [
+      "description"
+    ]
+  },
+  {
+    "example_ar": "السبب المعروف واضح، لكن السبب المجهول يحتاج إلى مزيد من الدراسة.",
+    "example_en": "The known cause is clear, but the unknown cause needs more study.",
+    "id": "SA0554",
+    "level": "B1",
+    "nuance_ar": "المعروف معلوم للناس أو مثبت، أما المجهول فلا يعرفه أحد بعد.",
+    "pair_ar": "مجهول",
+    "pair_en": "unknown",
+    "pos": "adjective",
+    "tags": [
+      "knowledge"
+    ],
+    "type": "antonym",
+    "word_ar": "معروف",
+    "word_en": "known"
+  },
+  {
+    "id": "SA0555",
+    "type": "antonym",
+    "word_en": "prosperous",
+    "word_ar": "مزدهر",
+    "pair_en": "impoverished",
+    "pair_ar": "مُفقر",
+    "pos": "adjective",
+    "nuance_ar": "المزدهر ينعم بالرخاء والنمو، أما المُفقر فقد سُلبت منه أسباب العيش الكريم.",
+    "example_en": "The prosperous town helped the impoverished village nearby.",
+    "example_ar": "ساعدت المدينة المزدهرة القرية المُفقرة المجاورة.",
+    "level": "B2",
+    "tags": [
+      "society",
+      "money"
+    ]
+  },
+  {
+    "id": "SA0556",
+    "type": "synonym",
+    "word_en": "estimate",
+    "word_ar": "يقدّر",
+    "pair_en": "calculate",
+    "pair_ar": "يحسب",
+    "pos": "verb",
+    "nuance_ar": "يُستخدم التقدير للوصول إلى قيمة تقريبية، بينما يعتمد الحساب على أرقام محددة وخطوات أدق.",
+    "example_en": "We can estimate the cost first, then calculate it exactly with the receipts.",
+    "example_ar": "يمكننا أن نقدّر التكلفة في البداية، ثم نحسبها بدقة باستخدام الإيصالات.",
+    "level": "B2",
+    "tags": [
+      "numbers",
+      "planning"
+    ]
+  },
+  {
+    "id": "SA0557",
+    "type": "synonym",
+    "word_en": "organize",
+    "word_ar": "ينظّم",
+    "pair_en": "arrange",
+    "pair_ar": "يرتّب",
+    "pos": "verb",
+    "nuance_ar": "التنظيم يضع نظاماً عاماً للأشياء أو الأعمال، أما الترتيب فيركّز على وضع كل عنصر في مكانه المناسب.",
+    "example_en": "Please organize the files by topic and arrange them in date order.",
+    "example_ar": "نظّم الملفات بحسب الموضوع ورتّبها بحسب التاريخ.",
+    "level": "B1",
+    "tags": [
+      "daily_life",
+      "order"
+    ]
+  },
+  {
+    "id": "SA0558",
+    "type": "synonym",
+    "word_en": "purchase",
+    "word_ar": "يشتري",
+    "pair_en": "buy",
+    "pair_ar": "يبتاع",
+    "pos": "verb",
+    "nuance_ar": "فعل الشراء الأول رسمي في الإنجليزية يستعمل في العقود والتقارير، أما الثاني فيومي، والمقابلان العربيان كلاهما فصيح.",
+    "example_en": "The company will purchase new equipment and buy spare parts.",
+    "example_ar": "ستشتري الشركة معدات جديدة وتبتاع قطع غيار.",
+    "level": "B1",
+    "tags": [
+      "money",
+      "formal"
+    ]
+  },
+  {
+    "id": "SA0559",
+    "type": "synonym",
+    "word_en": "participate",
+    "word_ar": "يشارك",
+    "pair_en": "join",
+    "pair_ar": "ينضمّ",
+    "pos": "verb",
+    "nuance_ar": "المشاركة تعني أخذ دور في نشاط، أما الانضمام فيعني الدخول في مجموعة أو نشاط قائم.",
+    "example_en": "You can join the club today and participate in its first workshop tomorrow.",
+    "example_ar": "يمكنك أن تنضمّ إلى النادي اليوم وأن تشارك في ورشته الأولى في اليوم التالي.",
+    "level": "B1",
+    "tags": [
+      "groups",
+      "activities"
+    ]
+  },
+  {
+    "id": "SA0560",
+    "type": "synonym",
+    "word_en": "investigate",
+    "word_ar": "يستقصي",
+    "pair_en": "explore",
+    "pair_ar": "يستكشف",
+    "pos": "verb",
+    "nuance_ar": "الاستقصاء يبحث عن حقائق وأسباب محددة، بينما الاستكشاف أوسع ويهدف إلى التعرّف على مكان أو موضوع جديد.",
+    "example_en": "Scientists explore the cave first, then investigate why its water level changes.",
+    "example_ar": "يستكشف العلماء الكهف في البداية، ثم يستقصون سبب تغيّر مستوى الماء فيه.",
+    "level": "B2",
+    "tags": [
+      "research",
+      "discovery"
+    ]
+  },
+  {
+    "id": "SA0561",
+    "type": "synonym",
+    "word_en": "propose",
+    "word_ar": "يعرض",
+    "pair_en": "suggest",
+    "pair_ar": "يقترح",
+    "pos": "verb",
+    "nuance_ar": "العرض تقديم فكرة رسمياً للمناقشة، أما الاقتراح فعرضها عرضاً خفيفاً دون إلزام.",
+    "example_en": "She will propose a plan and suggest a shorter timeline.",
+    "example_ar": "ستعرض خطة وتقترح جدولاً زمنياً أقصر.",
+    "level": "B2",
+    "tags": [
+      "communication",
+      "work"
+    ]
+  },
+  {
+    "id": "SA0562",
+    "type": "synonym",
+    "word_en": "finish",
+    "word_ar": "ينهي",
+    "pair_en": "complete",
+    "pair_ar": "يكمل",
+    "pos": "verb",
+    "nuance_ar": "الإنهاء يركّز على الوصول إلى النهاية، أما الإكمال فيركّز على إتمام كل الأجزاء الناقصة.",
+    "example_en": "I need to complete the last exercise and finish the lesson before noon.",
+    "example_ar": "أحتاج إلى إكمال التمرين الأخير وإنهاء الدرس قبل الظهر.",
+    "level": "B1",
+    "tags": [
+      "study",
+      "tasks"
+    ]
+  },
+  {
+    "id": "SA0563",
+    "type": "synonym",
+    "word_en": "delay",
+    "word_ar": "يؤخّر",
+    "pair_en": "postpone",
+    "pair_ar": "يؤجّل",
+    "pos": "verb",
+    "nuance_ar": "التأخير يجعل الشيء يحدث بعد وقته المخطط، أما التأجيل فينقله إلى وقت لاحق محدد.",
+    "example_en": "Bad weather may delay the flight, but the airline will not postpone it to tomorrow.",
+    "example_ar": "قد يؤخّر الطقس السيئ الرحلة، لكن شركة الطيران لن تؤجّلها إلى الغد.",
+    "level": "B2",
+    "tags": [
+      "time",
+      "travel"
+    ]
+  },
+  {
+    "id": "SA0564",
+    "type": "synonym",
+    "word_en": "reveal",
+    "word_ar": "يكشف",
+    "pair_en": "disclose",
+    "pair_ar": "يُفصح",
+    "pos": "verb",
+    "nuance_ar": "يكشف يزيل الستر عن أي أمر، أما يُفصح فيعلن معلومة كانت سرية رسمياً.",
+    "example_en": "The report will reveal the causes and disclose the final figures.",
+    "example_ar": "سيكشف التقرير الأسباب ويُفصح عن الأرقام النهائية.",
+    "level": "B2",
+    "tags": [
+      "communication",
+      "formal"
+    ]
+  },
+  {
+    "id": "SA0565",
+    "type": "synonym",
+    "word_en": "maintain",
+    "word_ar": "يصون",
+    "pair_en": "preserve",
+    "pair_ar": "يحفظ",
+    "pos": "verb",
+    "nuance_ar": "الصيانة تحافظ على حالة جيدة بالعناية المستمرة، أما الحفظ فيحمي الشيء من التلف أو الضياع.",
+    "example_en": "Workers maintain the old bridge and preserve its original stones.",
+    "example_ar": "يصون العمّال الجسر القديم ويحفظون حجارته الأصلية.",
+    "level": "B2",
+    "tags": [
+      "care",
+      "protection"
+    ]
+  },
+  {
+    "id": "SA0566",
+    "type": "synonym",
+    "word_en": "ignore",
+    "word_ar": "يتجاهل",
+    "pair_en": "overlook",
+    "pair_ar": "يغفل",
+    "pos": "verb",
+    "nuance_ar": "يتجاهل يتعمد عدم الانتباه، أما يغفل فيفوته الأمر سهواً دون قصد.",
+    "example_en": "Do not ignore the warning or overlook the small details.",
+    "example_ar": "لا تتجاهل التحذير ولا تغفل عن التفاصيل الصغيرة.",
+    "level": "B2",
+    "tags": [
+      "attention"
+    ]
+  },
+  {
+    "id": "SA0567",
+    "type": "synonym",
+    "word_en": "persuade",
+    "word_ar": "يُقنع",
+    "pair_en": "convince",
+    "pair_ar": "يُقنع بالدليل",
+    "pos": "verb",
+    "nuance_ar": "يُقنع يدفع الشخص إلى الفعل، أما يُقنع بالدليل فيجعله يصدق الحقيقة بالبراهين.",
+    "example_en": "He tried to persuade his friend and convince him with evidence.",
+    "example_ar": "حاول إقناع صديقه وإقناعه بالدليل.",
+    "level": "B2",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "id": "SA0568",
+    "type": "antonym",
+    "word_en": "push",
+    "word_ar": "يدفع",
+    "pair_en": "pull",
+    "pair_ar": "يجرّ",
+    "pos": "verb",
+    "nuance_ar": "الدفع يحرّك الشيء في اتجاه بعيد عنك، أما الجرّ فيحرّكه نحوك.",
+    "example_en": "Push the cart to move it forward, then pull it back toward you.",
+    "example_ar": "ادفع العربة لتحريكها إلى الأمام، ثم جرّها عائدة نحوك.",
+    "level": "B1",
+    "tags": [
+      "movement",
+      "daily_life"
+    ]
+  },
+  {
+    "id": "SA0569",
+    "type": "antonym",
+    "word_en": "laugh",
+    "word_ar": "يضحك",
+    "pair_en": "cry",
+    "pair_ar": "يبكي",
+    "pos": "verb",
+    "nuance_ar": "الضحك يعبّر في العادة عن الفرح أو التسلية، أما البكاء فيعبّر في العادة عن الحزن أو الألم.",
+    "example_en": "The funny ending made us laugh, but the sad scene before it made some viewers cry.",
+    "example_ar": "جعلتنا النهاية المضحكة نضحك، لكن المشهد الحزين قبلها جعل بعض المشاهدين يبكون.",
+    "level": "B1",
+    "tags": [
+      "feelings",
+      "reactions"
+    ]
+  },
+  {
+    "id": "SA0570",
+    "type": "antonym",
+    "word_en": "approve",
+    "word_ar": "يوافق",
+    "pair_en": "disapprove",
+    "pair_ar": "يستنكر",
+    "pos": "verb",
+    "nuance_ar": "الموافقة تعني قبول خطة أو تصرّف، أما الاستنكار فيعني رفضه واعتباره غير مناسب.",
+    "example_en": "The manager may approve the budget, but she will disapprove of wasting time in long meetings.",
+    "example_ar": "قد توافق المديرة على الميزانية، لكنها ستستنكر إضاعة الوقت في اجتماعات طويلة.",
+    "level": "B2",
+    "tags": [
+      "opinions",
+      "work"
+    ]
+  },
+  {
+    "id": "SA0571",
+    "type": "antonym",
+    "word_en": "raise",
+    "word_ar": "يرفع",
+    "pair_en": "lower",
+    "pair_ar": "يخفض",
+    "pos": "verb",
+    "nuance_ar": "يرفع يزيد المستوى أو السعر، أما يخفض فينقص المستوى أو السعر.",
+    "example_en": "Shops raise prices in winter and lower them in summer.",
+    "example_ar": "ترفع المتاجر الأسعار شتاءً وتخفضها صيفاً.",
+    "level": "B1",
+    "tags": [
+      "money",
+      "quantity"
+    ]
+  },
+  {
+    "id": "SA0572",
+    "type": "antonym",
+    "word_en": "attach",
+    "word_ar": "يثبّت",
+    "pair_en": "detach",
+    "pair_ar": "يفصل",
+    "pos": "verb",
+    "nuance_ar": "التثبيت يصل أحد الأجزاء بشيء آخر بإحكام، أما الفصل فيزيل هذا الاتصال.",
+    "example_en": "Attach the strap to the bag, and detach it when you wash the bag.",
+    "example_ar": "ثبّت الحزام بالحقيبة، وافصله عندما تغسل الحقيبة.",
+    "level": "B2",
+    "tags": [
+      "objects",
+      "actions"
+    ]
+  },
+  {
+    "id": "SA0573",
+    "type": "antonym",
+    "word_en": "remember",
+    "word_ar": "يتذكر",
+    "pair_en": "forget",
+    "pair_ar": "ينسى",
+    "pos": "verb",
+    "nuance_ar": "يتذكر يستحضر المعلومة في ذهنه، أما ينسى فتغيب عنه فلا يستطيع استحضارها.",
+    "example_en": "I remember his face but forget his name.",
+    "example_ar": "أتذكر وجهه لكني أنسى اسمه.",
+    "level": "B1",
+    "tags": [
+      "memory"
+    ]
+  },
+  {
+    "id": "SA0574",
+    "type": "antonym",
+    "word_en": "tie",
+    "word_ar": "يربط",
+    "pair_en": "untie",
+    "pair_ar": "يفكّ",
+    "pos": "verb",
+    "nuance_ar": "الربط يجمع طرفي الحبل بعقدة، أما الفكّ فيحرّر الطرفين من العقدة.",
+    "example_en": "Tie your shoelaces before running, and untie them when you return home.",
+    "example_ar": "اربط أربطة حذائك قبل الجري، وفكّها عندما تعود إلى البيت.",
+    "level": "B1",
+    "tags": [
+      "daily_life",
+      "clothing"
+    ]
+  },
+  {
+    "id": "SA0575",
+    "type": "antonym",
+    "word_en": "collect",
+    "word_ar": "يجمع",
+    "pair_en": "distribute",
+    "pair_ar": "يوزّع",
+    "pos": "verb",
+    "nuance_ar": "الجمع يضمّ الأشياء في مكان واحد، أما التوزيع فيفرّقها على أشخاص أو أماكن مختلفة.",
+    "example_en": "Volunteers collect food boxes in the morning and distribute them in the afternoon.",
+    "example_ar": "يجمع المتطوعون صناديق الطعام في الصباح ويوزّعونها بعد الظهر.",
+    "level": "B2",
+    "tags": [
+      "community",
+      "logistics"
+    ]
+  },
+  {
+    "id": "SA0576",
+    "type": "antonym",
+    "word_en": "hire",
+    "word_ar": "يوظّف",
+    "pair_en": "fire",
+    "pair_ar": "يفصل من العمل",
+    "pos": "verb",
+    "nuance_ar": "التوظيف يبدأ علاقة عمل مع شخص جديد، أما الفصل من العمل فينهي هذه العلاقة بقرار من جهة العمل.",
+    "example_en": "A fair manager does not hire or fire employees without clear reasons.",
+    "example_ar": "لا يوظّف المدير العادل الموظفين ولا يفصلهم من العمل دون أسباب واضحة.",
+    "level": "B2",
+    "tags": [
+      "work",
+      "employment"
+    ]
+  },
+  {
+    "id": "SA0577",
+    "type": "antonym",
+    "word_en": "promote",
+    "word_ar": "يرقّي",
+    "pair_en": "demote",
+    "pair_ar": "يخفّض الرتبة",
+    "pos": "verb",
+    "nuance_ar": "الترقية ترفع منصب الموظف ومسؤولياته، أما خفض الرتبة فينزله إلى منصب أدنى.",
+    "example_en": "The director may promote a successful employee and demote one who repeatedly ignores instructions.",
+    "example_ar": "قد يرقّي المدير الموظف الناجح ويخفّض رتبة الموظف الذي يتجاهل التعليمات في كل مرة.",
+    "level": "B2",
+    "tags": [
+      "work",
+      "ranks"
+    ]
+  },
+  {
+    "id": "SA0578",
+    "type": "antonym",
+    "word_en": "succeed",
+    "word_ar": "ينجح",
+    "pair_en": "fail",
+    "pair_ar": "يفشل",
+    "pos": "verb",
+    "nuance_ar": "ينجح يبلغ هدفه المطلوب، أما يفشل فيعجز عن بلوغه رغم المحاولة.",
+    "example_en": "Some plans succeed while others fail for clear reasons.",
+    "example_ar": "تنجح بعض الخطط بينما تفشل أخرى لأسباب واضحة.",
+    "level": "B1",
+    "tags": [
+      "goals"
+    ]
+  },
+  {
+    "id": "SA0579",
+    "type": "antonym",
+    "word_en": "deposit",
+    "word_ar": "يودع",
+    "pair_en": "withdraw",
+    "pair_ar": "يسحب",
+    "pos": "verb",
+    "nuance_ar": "الإيداع يضع المال في الحساب، أما السحب فيأخذ المال منه.",
+    "example_en": "You can deposit money at the bank today and withdraw a smaller amount tomorrow.",
+    "example_ar": "يمكنك إيداع المال في المصرف اليوم وسحب مبلغ أصغر في الغد.",
+    "level": "B2",
+    "tags": [
+      "money",
+      "banking"
+    ]
+  },
+  {
+    "id": "SA0580",
+    "type": "antonym",
+    "word_en": "freeze",
+    "word_ar": "يجمّد",
+    "pair_en": "melt",
+    "pair_ar": "يذيب",
+    "pos": "verb",
+    "nuance_ar": "التجميد يحوّل السائل إلى صلب بالبرودة، أما الإذابة فتحوّل الصلب إلى سائل بالحرارة.",
+    "example_en": "Cold air can freeze water, and warm air can melt ice.",
+    "example_ar": "يمكن للهواء البارد أن يجمّد الماء، ويمكن للهواء الدافئ أن يذيب الثلج.",
+    "level": "B1",
+    "tags": [
+      "weather",
+      "science"
+    ]
+  },
+  {
+    "example_ar": "المهمة الأولى سهلة، لكن الواجب الأخير يحتاج إلى وقت أكثر.",
+    "example_en": "The first task is easy, but the final assignment needs more time.",
+    "id": "SA0581",
+    "level": "B1",
+    "nuance_ar": "المهمة عمل يجب إنجازه عموماً، أما الواجب المكلف به فيعطيه شخص مسؤول لشخص آخر.",
+    "pair_ar": "واجب مكلف به",
+    "pair_en": "assignment",
+    "pos": "noun",
+    "tags": [
+      "work",
+      "study"
+    ],
+    "type": "synonym",
+    "word_ar": "مهمة",
+    "word_en": "task"
+  },
+  {
+    "example_ar": "الدليل قوي، لكنه ليس برهاناً نهائياً.",
+    "example_en": "The evidence is strong, yet it is not final proof.",
+    "id": "SA0582",
+    "level": "B2",
+    "nuance_ar": "الدليل يشير إلى الحقيقة ويدعمها، أما البرهان فيثبتها إثباتاً قاطعاً.",
+    "pair_ar": "برهان",
+    "pair_en": "proof",
+    "pos": "noun",
+    "tags": [
+      "reasoning"
+    ],
+    "type": "synonym",
+    "word_ar": "دليل",
+    "word_en": "evidence"
+  },
+  {
+    "id": "SA0583",
+    "type": "synonym",
+    "word_en": "purpose",
+    "word_ar": "غرض",
+    "pair_en": "aim",
+    "pair_ar": "هدف",
+    "pos": "noun",
+    "nuance_ar": "الغرض سبب وجود الشيء أصلاً، أما الهدف فما تسعى إلى بلوغه بجهدك.",
+    "example_en": "The purpose of the meeting is clear, and its aim is practical.",
+    "example_ar": "غرض الاجتماع واضح، وهدفه عملي.",
+    "level": "B1",
+    "tags": [
+      "goals"
+    ]
+  },
+  {
+    "id": "SA0584",
+    "type": "synonym",
+    "word_en": "opportunity",
+    "word_ar": "فرصة",
+    "pair_en": "prospect",
+    "pair_ar": "احتمال",
+    "pos": "noun",
+    "nuance_ar": "الفرصة ظرف مناسب متاح الآن، أما الاحتمال فإمكان مستقبلي لم يتحقق بعد.",
+    "example_en": "This opportunity improves his prospect of finding work.",
+    "example_ar": "تحسّن هذه الفرصة احتمال عثوره على عمل.",
+    "level": "B2",
+    "tags": [
+      "work",
+      "future"
+    ]
+  },
+  {
+    "id": "SA0585",
+    "type": "synonym",
+    "word_en": "decision",
+    "word_ar": "قرار",
+    "pair_en": "choice",
+    "pair_ar": "اختيار",
+    "pos": "noun",
+    "nuance_ar": "القرار حسم بعد تفكير في أمر مهم، أما الاختيار فانتقاء بين بدائل متاحة.",
+    "example_en": "Her decision was firm, and her choice surprised no one.",
+    "example_ar": "كان قرارها حازماً، ولم يفاجئ اختيارها أحداً.",
+    "level": "B1",
+    "tags": [
+      "decision"
+    ]
+  },
+  {
+    "example_ar": "استقبال الضيوف بحرارة عادة هنا وتقليد قديم في القرية.",
+    "example_en": "Greeting guests warmly is a custom here and an old tradition in the village.",
+    "id": "SA0586",
+    "level": "B1",
+    "nuance_ar": "العادة ممارسة شائعة في مجتمع ما، أما التقليد فينتقل عبر الأجيال ويحمل قيمة تاريخية.",
+    "pair_ar": "تقليد",
+    "pair_en": "tradition",
+    "pos": "noun",
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "type": "synonym",
+    "word_ar": "عادة",
+    "word_en": "custom"
+  },
+  {
+    "example_ar": "كان للقرار تأثير واضح، واستمر أثره سنوات.",
+    "example_en": "The decision had a clear impact, and its influence lasted for years.",
+    "id": "SA0587",
+    "level": "B2",
+    "nuance_ar": "التأثير يوحي بنتيجة مباشرة وقوية، أما الأثر فقد يكون تدريجياً ويمتد عبر الزمن.",
+    "pair_ar": "أثر",
+    "pair_en": "influence",
+    "pos": "noun",
+    "tags": [
+      "effect"
+    ],
+    "type": "synonym",
+    "word_ar": "تأثير",
+    "word_en": "impact"
+  },
+  {
+    "id": "SA0588",
+    "type": "synonym",
+    "word_en": "problem",
+    "word_ar": "مشكلة",
+    "pair_en": "issue",
+    "pair_ar": "قضية",
+    "pos": "noun",
+    "nuance_ar": "المشكلة عائق يحتاج إلى حل، أما القضية فموضوع نقاش واهتمام عام.",
+    "example_en": "The housing problem became a national issue.",
+    "example_ar": "صارت مشكلة السكن قضية وطنية.",
+    "level": "B1",
+    "tags": [
+      "society"
+    ]
+  },
+  {
+    "example_ar": "كانت نصيحتها عملية، وساعدنا اقتراحه على البدء.",
+    "example_en": "Her advice was practical, and his suggestion helped us start.",
+    "id": "SA0589",
+    "level": "B1",
+    "nuance_ar": "النصيحة رأي يقدم لمساعدة شخص على الاختيار، أما الاقتراح ففكرة تعرض للنظر فيها.",
+    "pair_ar": "اقتراح",
+    "pair_en": "suggestion",
+    "pos": "noun",
+    "tags": [
+      "communication"
+    ],
+    "type": "synonym",
+    "word_ar": "نصيحة",
+    "word_en": "advice"
+  },
+  {
+    "id": "SA0590",
+    "type": "synonym",
+    "word_en": "income",
+    "word_ar": "دخل",
+    "pair_en": "earnings",
+    "pair_ar": "مكاسب",
+    "pos": "noun",
+    "nuance_ar": "الدخل كل ما يصلك من مال دورياً، أما المكاسب فما تجنيه من عملك تحديداً.",
+    "example_en": "His monthly income rose because his earnings increased.",
+    "example_ar": "ارتفع دخله الشهري لأن مكاسبه زادت.",
+    "level": "B2",
+    "tags": [
+      "money",
+      "work"
+    ]
+  },
+  {
+    "id": "SA0591",
+    "type": "antonym",
+    "word_en": "beginning",
+    "word_ar": "بداية",
+    "pair_en": "end",
+    "pair_ar": "نهاية",
+    "pos": "noun",
+    "nuance_ar": "البداية أول مرحلة في الأمر، أما النهاية فآخر مرحلة يختم بها.",
+    "example_en": "The beginning of the story is calm, but its end is surprising.",
+    "example_ar": "بداية القصة هادئة، لكن نهايتها مفاجئة.",
+    "level": "B1",
+    "tags": [
+      "time"
+    ]
+  },
+  {
+    "id": "SA0592",
+    "type": "antonym",
+    "word_en": "happiness",
+    "word_ar": "سعادة",
+    "pair_en": "sadness",
+    "pair_ar": "حزن",
+    "pos": "noun",
+    "nuance_ar": "السعادة شعور بالرضا والفرح، أما الحزن فشعور بالأسى وانخفاض المعنويات.",
+    "example_en": "Her happiness returned after the good news, and her sadness slowly faded.",
+    "example_ar": "عادت سعادتها بعد الخبر السار، وتلاشى حزنها ببطء.",
+    "level": "B1",
+    "tags": [
+      "feelings",
+      "emotions"
+    ]
+  },
+  {
+    "id": "SA0593",
+    "type": "antonym",
+    "word_en": "courage",
+    "word_ar": "شجاعة",
+    "pair_en": "fear",
+    "pair_ar": "خوف",
+    "pos": "noun",
+    "nuance_ar": "الشجاعة تدفع الإنسان إلى مواجهة الصعوبات، أما الخوف فيدفعه إلى التردد أو الابتعاد عنها.",
+    "example_en": "Courage helped him speak in public despite his fear.",
+    "example_ar": "ساعدته الشجاعة على التحدث أمام الناس رغم خوفه.",
+    "level": "B1",
+    "tags": [
+      "feelings",
+      "character"
+    ]
+  },
+  {
+    "id": "SA0594",
+    "type": "antonym",
+    "word_en": "truth",
+    "word_ar": "حقيقة",
+    "pair_en": "lie",
+    "pair_ar": "كذبة",
+    "pos": "noun",
+    "nuance_ar": "الحقيقة تطابق الواقع، أما الكذبة فتخالفه بقصد الخداع.",
+    "example_en": "Tell the truth, because one lie can damage trust for a long time.",
+    "example_ar": "قل الحقيقة، لأن كذبة واحدة قد تضرّ بالثقة مدة طويلة.",
+    "level": "B1",
+    "tags": [
+      "honesty",
+      "communication"
+    ]
+  },
+  {
+    "id": "SA0595",
+    "type": "antonym",
+    "word_en": "knowledge",
+    "word_ar": "معرفة",
+    "pair_en": "ignorance",
+    "pair_ar": "جهل",
+    "pos": "noun",
+    "nuance_ar": "المعرفة فهم مبني على التعلم والخبرة، أما الجهل فهو غياب هذا الفهم.",
+    "example_en": "Knowledge grows through reading, while ignorance grows when questions are ignored.",
+    "example_ar": "تنمو المعرفة بالقراءة، بينما ينمو الجهل عندما تُهمَل الأسئلة.",
+    "level": "B2",
+    "tags": [
+      "learning",
+      "education"
+    ]
+  },
+  {
+    "id": "SA0596",
+    "type": "antonym",
+    "word_en": "sender",
+    "word_ar": "مرسل",
+    "pair_en": "receiver",
+    "pair_ar": "مستلم",
+    "pos": "noun",
+    "nuance_ar": "المرسل يبعث الرسالة أو الطرد، أما المستلم فيتسلمه في النهاية.",
+    "example_en": "The sender wrote the address clearly so the receiver could get the parcel.",
+    "example_ar": "كتب المرسل العنوان بوضوح حتى يتمكن المستلم من تسلّم الطرد.",
+    "level": "B1",
+    "tags": [
+      "mail",
+      "communication"
+    ]
+  },
+  {
+    "id": "SA0597",
+    "type": "antonym",
+    "word_en": "expansion",
+    "word_ar": "توسّع",
+    "pair_en": "contraction",
+    "pair_ar": "انكماش",
+    "pos": "noun",
+    "nuance_ar": "التوسّع زيادة في الحجم أو النطاق، أما الانكماش فنقص فيهما.",
+    "example_en": "Heat causes the expansion of the metal, and cooling causes its contraction.",
+    "example_ar": "تسبّب الحرارة توسّع المعدن، ويسبّب التبريد انكماشه.",
+    "level": "B2",
+    "tags": [
+      "science",
+      "change"
+    ]
+  },
+  {
+    "id": "SA0598",
+    "type": "antonym",
+    "word_en": "top",
+    "word_ar": "قمّة",
+    "pair_en": "bottom",
+    "pair_ar": "أسفل",
+    "pos": "noun",
+    "nuance_ar": "القمة أعلى نقطة في الشيء، أما الأسفل فأدنى جزء فيه.",
+    "example_en": "We climbed from the bottom of the hill to its top before sunset.",
+    "example_ar": "صعدنا من أسفل التل إلى قمته قبل الغروب.",
+    "level": "B1",
+    "tags": [
+      "places",
+      "position"
+    ]
+  },
+  {
+    "id": "SA0599",
+    "type": "antonym",
+    "word_en": "maximum",
+    "word_ar": "حد أقصى",
+    "pair_en": "minimum",
+    "pair_ar": "حد أدنى",
+    "pos": "noun",
+    "nuance_ar": "الحد الأقصى أعلى مقدار مسموح به، أما الحد الأدنى فأقل مقدار مطلوب.",
+    "example_en": "The maximum is fifty, and the minimum is ten.",
+    "example_ar": "الحد الأقصى خمسون، والحد الأدنى عشرة.",
+    "level": "B2",
+    "tags": [
+      "quantity",
+      "formal"
+    ]
+  },
+  {
+    "id": "SA0600",
+    "type": "antonym",
+    "word_en": "production",
+    "word_ar": "إنتاج",
+    "pair_en": "consumption",
+    "pair_ar": "استهلاك",
+    "pos": "noun",
+    "nuance_ar": "الإنتاج صنع السلع أو تقديم الخدمات، أما الاستهلاك فاستعمالها أو شراؤها للانتفاع بها.",
+    "example_en": "When production rises faster than consumption, warehouses fill with extra goods.",
+    "example_ar": "عندما يرتفع الإنتاج بسرعة أكبر من الاستهلاك، تمتلئ المستودعات بسلع إضافية.",
+    "level": "B2",
+    "tags": [
+      "economy",
+      "industry"
+    ]
+  }
+]

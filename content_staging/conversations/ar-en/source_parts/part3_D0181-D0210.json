@@ -1,0 +1,2405 @@
+[
+ {
+  "id": "D0181",
+  "title_ar": "مراجعة درس الرياضيات",
+  "title_en": "Reviewing a Math Lesson",
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "study",
+   "math",
+   "school"
+  ],
+  "setting_ar": "في غرفة الدراسة بعد الحصة",
+  "setting_en": "In the study room after class",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "طالب",
+    "role_en": "Student"
+   },
+   {
+    "id": "B",
+    "role_ar": "زميل في الصف",
+    "role_en": "Classmate"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "هل فهمت سؤال الكسور الأخير؟",
+    "en": "Did you understand the last fractions question?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "فهمت الفكرة، لكن خطوة الجمع ما زالت غير واضحة.",
+    "en": "I got the idea, but the addition step is still unclear."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "نبدأ بتوحيد المقامات، ثم نجمع البسطين.",
+    "en": "We make the denominators the same first, then add the numerators."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "هل نكتب الناتج كما هو أم نبسّطه؟",
+    "en": "Do we leave the answer as it is, or simplify it?"
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "نبسّطه دائمًا إذا أمكن. جرّب هذا المثال وحدك.",
+    "en": "We simplify it whenever we can. Try this example on your own."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "حصلت على ثلاثة أرباع. هل هذا صحيح؟",
+    "en": "I got three quarters. Is that right?"
+   },
+   {
+    "n": 7,
+    "speaker": "A",
+    "ar": "صحيح. والآن حلّ السؤال التالي دون مساعدة.",
+    "en": "That's right. Now solve the next question without help."
+   },
+   {
+    "n": 8,
+    "speaker": "B",
+    "ar": "سأفعل، ثم نقارن إجابتينا.",
+    "en": "I will, and then we'll compare our answers."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ما أصعب جزء في درس الرياضيات اليوم؟",
+    "en": "What was the hardest part of today's math lesson?"
+   },
+   {
+    "ar": "كيف تراجع دروسك عادة؟",
+    "en": "How do you usually review your lessons?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0182",
+  "title_ar": "حفظ مفردات جديدة",
+  "title_en": "Memorizing New Vocabulary",
+  "register": "informal",
+  "level": "A1",
+  "topic_tags": [
+   "study",
+   "vocabulary"
+  ],
+  "setting_ar": "في المقهى بعد الدرس",
+  "setting_en": "At a café after the lesson",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "صديق",
+    "role_en": "Friend"
+   },
+   {
+    "id": "B",
+    "role_ar": "صديق آخر",
+    "role_en": "Another friend"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "كيف تحفظ الكلمات الجديدة؟",
+    "en": "How do you learn new words?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "أكتب كل كلمة في جملة قصيرة.",
+    "en": "I write each word in a short sentence."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "وأنا أكررها بصوت عالٍ.",
+    "en": "And I say them out loud again and again."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "هل تراجعها في اليوم التالي؟",
+    "en": "Do you review them the next day?"
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "نعم، أراجعها في الصباح التالي.",
+    "en": "Yes, the next morning."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "ممتاز، سأجرّب طريقتك الليلة.",
+    "en": "Great, I'll try your method tonight."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كم كلمة تتعلم كل يوم؟",
+    "en": "How many words do you learn each day?"
+   },
+   {
+    "ar": "ما الكلمة التي تنساها دائمًا؟",
+    "en": "Which word do you always forget?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0183",
+  "title_ar": "كتابة ملخص قصير",
+  "title_en": "Writing a Short Summary",
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "study",
+   "writing"
+  ],
+  "setting_ar": "في المكتبة",
+  "setting_en": "At the library",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "طالب",
+    "role_en": "Student"
+   },
+   {
+    "id": "B",
+    "role_ar": "زميلة دراسة",
+    "role_en": "Study partner"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "هل كتبت ملخص الدرس؟",
+    "en": "Have you written the lesson summary?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "كتبت النقاط الأساسية، لكنه ما زال طويلًا.",
+    "en": "I've written the main points, but it's still long."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "احذفي الأمثلة المكررة واتركي الفكرة الرئيسة في كل فقرة.",
+    "en": "Cut the repeated examples and keep the main idea of each paragraph."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "هل أذكر التعريف كاملًا؟",
+    "en": "Should I include the full definition?"
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "اذكريه بجملة واحدة فقط، ثم راجعي الملخص بصوت عالٍ.",
+    "en": "Put it in one sentence, then read the summary aloud to check it."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "شكرًا، سأختصره الآن وأرسله إليك.",
+    "en": "Thanks, I'll shorten it now and send it to you."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ما أهم نقطة في الدرس؟",
+    "en": "What is the most important point in the lesson?"
+   },
+   {
+    "ar": "هل تفضل الملخص القصير أم المفصل؟",
+    "en": "Do you prefer a short summary or a detailed one?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0184",
+  "title_ar": "السؤال عن موعد الامتحان",
+  "title_en": "Asking About the Exam Date",
+  "register": "formal",
+  "level": "A1",
+  "topic_tags": [
+   "school",
+   "exam"
+  ],
+  "setting_ar": "في المدرسة بعد الحصة",
+  "setting_en": "At school after class",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "طالب",
+    "role_en": "Student"
+   },
+   {
+    "id": "B",
+    "role_ar": "معلم",
+    "role_en": "Teacher"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "من فضلك، متى موعد الامتحان؟",
+    "en": "Excuse me, when is the exam?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "الامتحان يوم الخميس القادم.",
+    "en": "The exam is next Thursday."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "وفي أي ساعة يبدأ؟",
+    "en": "And what time does it start?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "يبدأ في التاسعة صباحًا.",
+    "en": "It starts at nine in the morning."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "هل نحضر قبل الموعد بقليل؟",
+    "en": "Should we arrive a little early?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "نعم، احضروا قبل الموعد بعشر دقائق.",
+    "en": "Yes, please arrive ten minutes early."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "متى يبدأ امتحانك القادم؟",
+    "en": "When does your next exam start?"
+   },
+   {
+    "ar": "كيف تستعد للامتحان؟",
+    "en": "How do you prepare for an exam?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0185",
+  "title_ar": "استعارة قاموس من المعلم",
+  "title_en": "Borrowing a Dictionary from the Teacher",
+  "register": "formal",
+  "level": "A2",
+  "topic_tags": [
+   "school",
+   "dictionary"
+  ],
+  "setting_ar": "في غرفة الصف",
+  "setting_en": "In the classroom",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "طالب",
+    "role_en": "Student"
+   },
+   {
+    "id": "B",
+    "role_ar": "معلم",
+    "role_en": "Teacher"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "هل يمكنني استعارة القاموس حتى نهاية الحصة؟",
+    "en": "May I borrow the dictionary until the end of the lesson?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "بالتأكيد. هل تحتاج إليه لتمرين القراءة؟",
+    "en": "Of course. Do you need it for the reading exercise?"
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "نعم، أريد التحقق من معنى ثلاث كلمات.",
+    "en": "Yes, I want to check the meaning of three words."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "خذه من الرف القريب من النافذة.",
+    "en": "Take it from the shelf near the window."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "شكرًا جزيلًا. سأعيده قبل أن أغادر.",
+    "en": "Thank you very much. I'll return it before I leave."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "لا بأس، أخبرني إذا احتجت إلى مساعدة.",
+    "en": "No problem. Let me know if you need any help."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تستعمل قاموسًا ورقيًا أم إلكترونيًا؟",
+    "en": "Do you use a paper dictionary or an electronic one?"
+   },
+   {
+    "ar": "ما آخر كلمة بحثت عنها؟",
+    "en": "What was the last word you looked up?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0186",
+  "title_ar": "ترتيب حقيبة المدرسة",
+  "title_en": "Organizing the School Bag",
+  "register": "informal",
+  "level": "A1",
+  "topic_tags": [
+   "school",
+   "home"
+  ],
+  "setting_ar": "في البيت في المساء",
+  "setting_en": "At home in the evening",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "أب",
+    "role_en": "Father"
+   },
+   {
+    "id": "B",
+    "role_ar": "ابنه",
+    "role_en": "His son"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "هل وضعت كتب الغد في الحقيبة؟",
+    "en": "Have you packed tomorrow's books?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "وضعت كتاب العلوم فقط.",
+    "en": "I've only packed the science book."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "أين دفتر الرياضيات؟",
+    "en": "Where is your math notebook?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "إنه على المكتب، سأضعه الآن.",
+    "en": "It's on the desk. I'll put it in now."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "ولا تنسَ علبة الأقلام.",
+    "en": "And don't forget your pencil case."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "جاهز! الحقيبة بجانب الباب.",
+    "en": "All done! My bag is by the door."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ماذا تضع في حقيبتك كل يوم؟",
+    "en": "What do you put in your bag every day?"
+   },
+   {
+    "ar": "هل حقيبتك ثقيلة؟",
+    "en": "Is your bag heavy?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0187",
+  "title_ar": "مشروع علمي بسيط",
+  "title_en": "A Simple Science Project",
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "school",
+   "science",
+   "project"
+  ],
+  "setting_ar": "في مختبر المدرسة",
+  "setting_en": "In the school lab",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "طالب",
+    "role_en": "Student"
+   },
+   {
+    "id": "B",
+    "role_ar": "زميل في الصف",
+    "role_en": "Classmate"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "ما فكرة مشروعنا العلمي؟",
+    "en": "What's our science project idea?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نزرع بذورًا في كوبين ونقارن نموها.",
+    "en": "We plant seeds in two cups and compare how they grow."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "نضع كوبًا قرب النافذة وآخر بعيدًا عن الضوء.",
+    "en": "We put one cup near the window and the other away from the light."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "ونسقيهما بكمية الماء نفسها كل يوم.",
+    "en": "And we water both with the same amount every day."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "هل نصور النباتين كل صباح؟",
+    "en": "Shall we photograph both plants every morning?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "نعم، ونكتب طول كل نبات في جدول.",
+    "en": "Yes, and we'll record each plant's height in a table."
+   },
+   {
+    "n": 7,
+    "speaker": "A",
+    "ar": "بعد أسبوع نعرض النتائج على الصف.",
+    "en": "After a week, we'll present the results to the class."
+   },
+   {
+    "n": 8,
+    "speaker": "B",
+    "ar": "اتفقنا. سأحضر البذور غدًا.",
+    "en": "Agreed. I'll bring the seeds tomorrow."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ما التجربة التي تحب تنفيذها؟",
+    "en": "Which experiment would you like to try?"
+   },
+   {
+    "ar": "كيف تسجل نتائجك؟",
+    "en": "How do you record your results?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0188",
+  "title_ar": "قراءة قصة قبل النوم",
+  "title_en": "Reading a Bedtime Story",
+  "register": "informal",
+  "level": "A1",
+  "topic_tags": [
+   "home",
+   "reading",
+   "family"
+  ],
+  "setting_ar": "في غرفة النوم",
+  "setting_en": "In the bedroom",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "أب",
+    "role_en": "Father"
+   },
+   {
+    "id": "B",
+    "role_ar": "ابنه الصغير",
+    "role_en": "His young son"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "هل تريد قصة قبل النوم؟",
+    "en": "Would you like a story before bed?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعم، قصة الأرنب الصغير.",
+    "en": "Yes, the story about the little rabbit."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "كان الأرنب يسكن قرب النهر.",
+    "en": "The rabbit lived near the river."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "وماذا فعل في الصباح؟",
+    "en": "And what did it do in the morning?"
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "بحث عن الجزر مع صديقته السلحفاة.",
+    "en": "It looked for carrots with its friend the turtle."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "أحب هذه القصة كثيرًا.",
+    "en": "I love this story."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ما قصتك المفضلة قبل النوم؟",
+    "en": "What's your favorite bedtime story?"
+   },
+   {
+    "ar": "هل تقرأ كل ليلة؟",
+    "en": "Do you read every night?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0189",
+  "title_ar": "تعلم الكتابة على لوحة المفاتيح",
+  "title_en": "Learning to Type on a Keyboard",
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "technology",
+   "skills"
+  ],
+  "setting_ar": "في غرفة الحاسوب",
+  "setting_en": "In the computer room",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "متعلم",
+    "role_en": "Learner"
+   },
+   {
+    "id": "B",
+    "role_ar": "مدرب",
+    "role_en": "Instructor"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "كيف أتعلم الكتابة بسرعة على لوحة المفاتيح؟",
+    "en": "How can I learn to type faster?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "ضع أصابعك على الصف الأوسط ولا تنظر إلى المفاتيح.",
+    "en": "Keep your fingers on the middle row and don't look at the keys."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هذا صعب في البداية.",
+    "en": "That's hard at first."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "ابدأ بعشر دقائق يوميًا، وستتحسن تدريجيًا.",
+    "en": "Start with ten minutes a day and you'll improve gradually."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "هل أركز على السرعة أم الدقة؟",
+    "en": "Should I focus on speed or accuracy?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "الدقة أولًا، ثم تأتي السرعة مع التدريب.",
+    "en": "Accuracy first; speed comes with practice."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كم ساعة تكتب على الحاسوب يوميًا؟",
+    "en": "How many hours a day do you spend typing?"
+   },
+   {
+    "ar": "هل تنظر إلى المفاتيح أثناء الكتابة؟",
+    "en": "Do you look at the keys while you type?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0190",
+  "title_ar": "دورة رسم للأطفال",
+  "title_en": "A Drawing Course for Children",
+  "register": "neutral",
+  "level": "A1",
+  "topic_tags": [
+   "art",
+   "children",
+   "course"
+  ],
+  "setting_ar": "في مركز الأنشطة",
+  "setting_en": "At an activity center",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "ولي أمر",
+    "role_en": "Parent"
+   },
+   {
+    "id": "B",
+    "role_ar": "معلم رسم",
+    "role_en": "Drawing teacher"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "متى تبدأ دورة الرسم للأطفال؟",
+    "en": "When does the children's drawing course start?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "تبدأ يوم السبت القادم.",
+    "en": "It starts next Saturday."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "كم عمر الأطفال في المجموعة؟",
+    "en": "How old are the children in the group?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "أعمارهم بين سبع وعشر سنوات.",
+    "en": "They are between seven and ten years old."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "هل يحضر الطفل أدواته معه؟",
+    "en": "Does each child bring their own supplies?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "نوفر الأوراق والألوان، ويحضر الطفل دفتره فقط.",
+    "en": "We provide paper and colors; children only bring a sketchbook."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل يحب طفلك الرسم؟",
+    "en": "Does your child enjoy drawing?"
+   },
+   {
+    "ar": "ما الألوان التي يفضلها؟",
+    "en": "Which colors does your child like best?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0191",
+  "title_ar": "اجتماع بداية الأسبوع",
+  "title_en": "The Start-of-Week Meeting",
+  "register": "formal",
+  "level": "B1",
+  "topic_tags": [
+   "work",
+   "meeting",
+   "planning"
+  ],
+  "setting_ar": "في قاعة الاجتماعات صباح الاثنين",
+  "setting_en": "In the meeting room on Monday morning",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "مدير الفريق",
+    "role_en": "Team manager"
+   },
+   {
+    "id": "B",
+    "role_ar": "عضو في الفريق",
+    "role_en": "Team member"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "صباح الخير. ما أهم مهام هذا الأسبوع؟",
+    "en": "Good morning. What are this week's top priorities?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "ننهي تقرير المبيعات ونراجع طلبات العملاء الجديدة.",
+    "en": "We need to finish the sales report and review the new client requests."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل هناك أي عائق قد يؤخر التسليم؟",
+    "en": "Is there anything that could delay delivery?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "ننتظر رد قسم التصميم منذ يومين.",
+    "en": "We've been waiting two days for a reply from the design team."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "سأتابع الأمر معهم اليوم، وأطلعكم على النتيجة.",
+    "en": "I'll follow up with them today and update you."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "شكرًا. سنبدأ بتقرير المبيعات فورًا.",
+    "en": "Thank you. We'll start on the sales report right away."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كيف تبدأ أسبوع عملك عادة؟",
+    "en": "How do you usually start your work week?"
+   },
+   {
+    "ar": "ما أصعب مهمة تواجهك هذا الأسبوع؟",
+    "en": "What's the hardest task you face this week?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0192",
+  "title_ar": "كتابة بريد إلكتروني رسمي",
+  "title_en": "Writing a Formal Email",
+  "register": "formal",
+  "level": "B1",
+  "topic_tags": [
+   "work",
+   "email",
+   "writing"
+  ],
+  "setting_ar": "في المكتب",
+  "setting_en": "At the office",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "موظف",
+    "role_en": "Employee"
+   },
+   {
+    "id": "B",
+    "role_ar": "مديره",
+    "role_en": "His manager"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "أريد كتابة بريد رسمي إلى العميل بشأن تأجيل الاجتماع.",
+    "en": "I need to write a formal email to the client about postponing the meeting."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "ابدأ بتحية مهذبة واذكر سبب التأجيل باختصار.",
+    "en": "Start with a polite greeting and briefly explain the reason."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل أقترح موعدين بديلين؟",
+    "en": "Should I suggest two alternative times?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "نعم، فذلك يسهل على العميل الاختيار.",
+    "en": "Yes, that makes it easier for the client to choose."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "وكيف أختم الرسالة؟",
+    "en": "And how should I close the email?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "اشكر العميل على تفهمه، ثم اذكر اسمك ومنصبك.",
+    "en": "Thank the client for their understanding, then sign off with your name and job title."
+   },
+   {
+    "n": 7,
+    "speaker": "A",
+    "ar": "سأراجع النص قبل الإرسال. هل تقرؤه معي؟",
+    "en": "I'll review the text before sending it. Will you read it with me?"
+   },
+   {
+    "n": 8,
+    "speaker": "B",
+    "ar": "بالتأكيد، أرسله إليّ وسأرد عليك خلال ساعة.",
+    "en": "Of course. Send it to me and I'll reply within an hour."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ما أصعب جزء في كتابة البريد الرسمي؟",
+    "en": "What is the hardest part of writing a formal email?"
+   },
+   {
+    "ar": "هل تراجع رسائلك قبل إرسالها؟",
+    "en": "Do you check your emails before sending them?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0193",
+  "title_ar": "ترتيب ملفات المكتب",
+  "title_en": "Organizing Office Files",
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "work",
+   "office",
+   "files"
+  ],
+  "setting_ar": "في مكتب الإدارة",
+  "setting_en": "In the administration office",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "موظف جديد",
+    "role_en": "New employee"
+   },
+   {
+    "id": "B",
+    "role_ar": "زميل في العمل",
+    "role_en": "Colleague"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "أين أضع عقود هذا الشهر؟",
+    "en": "Where should I put this month's contracts?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "ضعها في الملف الأزرق على الرف العلوي.",
+    "en": "Put them in the blue folder on the top shelf."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "وهل أرتب الفواتير حسب التاريخ؟",
+    "en": "And should I sort the invoices by date?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "نعم، الأحدث في المقدمة.",
+    "en": "Yes, with the newest at the front."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "وجدت نسختين من التقرير نفسه.",
+    "en": "I found two copies of the same report."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "احتفظ بواحدة وأرسل الأخرى إلى الأرشيف.",
+    "en": "Keep one and send the other to the archive."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كيف ترتب ملفاتك في العمل؟",
+    "en": "How do you organize your work files?"
+   },
+   {
+    "ar": "هل تفضل الملفات الورقية أم الإلكترونية؟",
+    "en": "Do you prefer paper or digital files?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0194",
+  "title_ar": "لقاء مع مدير المشروع",
+  "title_en": "A Meeting with the Project Manager",
+  "register": "formal",
+  "level": "B1",
+  "topic_tags": [
+   "work",
+   "project",
+   "meeting"
+  ],
+  "setting_ar": "في مكتب مدير المشروع",
+  "setting_en": "In the project manager's office",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "مدير إداري",
+    "role_en": "Senior manager"
+   },
+   {
+    "id": "B",
+    "role_ar": "مدير المشروع",
+    "role_en": "Project manager"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "شكرًا لوقتك. هل يمكننا مراجعة تقدم المشروع؟",
+    "en": "Thank you for your time. Could we review the project's progress?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "بالتأكيد. أنجزنا المرحلة الأولى قبل موعدها.",
+    "en": "Certainly. We completed the first phase ahead of schedule."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "ما التحدي الأكبر في المرحلة التالية؟",
+    "en": "What's the biggest challenge in the next phase?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "نحتاج إلى مطور إضافي لإنهاء العمل في وقته.",
+    "en": "We need one more developer to finish on time."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "سأبحث الأمر مع الإدارة هذا الأسبوع.",
+    "en": "I'll discuss it with management this week."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "ممتاز. سأرسل إليك التفاصيل كاملة اليوم.",
+    "en": "Excellent. I'll send you the full details today."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كيف تتابع تقدم مشروعك؟",
+    "en": "How do you track your project's progress?"
+   },
+   {
+    "ar": "ما أهم صفة في مدير المشروع؟",
+    "en": "What is the most important quality in a project manager?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0195",
+  "title_ar": "تقرير أسبوعي قصير",
+  "title_en": "A Short Weekly Report",
+  "register": "formal",
+  "level": "B1",
+  "topic_tags": [
+   "work",
+   "report"
+  ],
+  "setting_ar": "في المكتب نهاية الأسبوع",
+  "setting_en": "At the office at the end of the week",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "مدير",
+    "role_en": "Manager"
+   },
+   {
+    "id": "B",
+    "role_ar": "موظف",
+    "role_en": "Employee"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "هل انتهيت من التقرير الأسبوعي؟",
+    "en": "Have you finished the weekly report?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "كتبت الإنجازات، وبقيت خطة الأسبوع القادم.",
+    "en": "I've listed our achievements; next week's plan is still to do."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "اذكر الأرقام الأساسية فقط، دون تفاصيل زائدة.",
+    "en": "Include only the key figures, without extra detail."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "هل أضيف مشكلة تأخر الشحنة؟",
+    "en": "Should I mention the delayed shipment?"
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "نعم، واذكر الحل الذي اتفقنا عليه.",
+    "en": "Yes, and mention the solution we agreed on."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "سأرسل التقرير قبل نهاية اليوم.",
+    "en": "I'll send the report before the end of the day."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ماذا تكتب في تقريرك الأسبوعي؟",
+    "en": "What do you include in your weekly report?"
+   },
+   {
+    "ar": "متى ترسل تقاريرك عادة؟",
+    "en": "When do you usually send your reports?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0196",
+  "title_ar": "تقسيم مهمة كبيرة",
+  "title_en": "Splitting a Large Task",
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "work",
+   "productivity"
+  ],
+  "setting_ar": "في المكتب",
+  "setting_en": "At the office",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "موظف",
+    "role_en": "Employee"
+   },
+   {
+    "id": "B",
+    "role_ar": "زميل في العمل",
+    "role_en": "Colleague"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "المهمة كبيرة جدًا، ولا أعرف من أين أبدأ.",
+    "en": "This task is huge, and I don't know where to start."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "قسّمها إلى خطوات صغيرة، وابدأ بالأسهل.",
+    "en": "Break it into small steps and start with the easiest."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل أحدد وقتًا لكل خطوة؟",
+    "en": "Should I set a time limit for each step?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "نعم، فذلك يساعدك على متابعة تقدمك.",
+    "en": "Yes, it helps you track your progress."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "أنجزت الخطوة الأولى في نصف ساعة.",
+    "en": "I finished the first step in half an hour."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "رائع. خذ استراحة قصيرة، ثم تابع الخطوة التالية.",
+    "en": "Great. Take a short break, then move on to the next step."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كيف تتعامل مع المهام الكبيرة؟",
+    "en": "How do you handle large tasks?"
+   },
+   {
+    "ar": "ما أول خطوة تبدأ بها عادة؟",
+    "en": "What first step do you usually take?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0197",
+  "title_ar": "مراجعة خطة التسليم",
+  "title_en": "Reviewing the Delivery Plan",
+  "register": "formal",
+  "level": "B1",
+  "topic_tags": [
+   "work",
+   "delivery",
+   "planning"
+  ],
+  "setting_ar": "في مكتب العمليات",
+  "setting_en": "In the operations office",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "مدير العمليات",
+    "role_en": "Operations manager"
+   },
+   {
+    "id": "B",
+    "role_ar": "مسؤول الشحن",
+    "role_en": "Shipping officer"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "هل خطة التسليم جاهزة للمراجعة؟",
+    "en": "Is the delivery plan ready for review?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعم، التسليم الأول يوم الاثنين، والثاني بعد أسبوع.",
+    "en": "Yes. The first delivery is on Monday, and the second a week later."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل تأكدت من توفر الشاحنات في الموعدين؟",
+    "en": "Have you confirmed that trucks are available on both dates?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "تأكدت من الموعد الأول، وأنتظر تأكيد الثاني.",
+    "en": "The first is confirmed; I'm still waiting on the second."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "أخبرني فور وصول التأكيد لنبلغ العميل.",
+    "en": "Let me know as soon as it arrives so we can inform the client."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "بالتأكيد، سأرسل تحديثًا اليوم.",
+    "en": "Certainly, I'll send an update today."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كيف تراجع خطط التسليم في عملك؟",
+    "en": "How do you review delivery plans at work?"
+   },
+   {
+    "ar": "ما أكبر سبب لتأخر التسليم عادة؟",
+    "en": "What usually causes delivery delays?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0198",
+  "title_ar": "مساعدة زميل جديد",
+  "title_en": "Helping a New Colleague",
+  "register": "informal",
+  "level": "A2",
+  "topic_tags": [
+   "work",
+   "team"
+  ],
+  "setting_ar": "في المكتب في أول يوم عمل",
+  "setting_en": "At the office on a first day of work",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "موظف",
+    "role_en": "Employee"
+   },
+   {
+    "id": "B",
+    "role_ar": "زميل جديد",
+    "role_en": "New colleague"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "أهلًا بك في الفريق! هل تحتاج إلى أي شيء؟",
+    "en": "Welcome to the team! Do you need anything?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "شكرًا. أين أجد نماذج الطلبات؟",
+    "en": "Thanks. Where can I find the request forms?"
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "في الدرج الثاني، وبجانبها دليل قصير.",
+    "en": "In the second drawer, next to a short guide."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "وهل يمكنني سؤالك إذا توقفت عند خطوة؟",
+    "en": "Can I ask you if I get stuck on a step?"
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "طبعًا، اسألني في أي وقت.",
+    "en": "Of course, ask me anytime."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "هذا لطف كبير منك، شكرًا.",
+    "en": "That's very kind of you, thanks."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كيف تساعد زميلًا جديدًا؟",
+    "en": "How do you help a new colleague?"
+   },
+   {
+    "ar": "ما أول شيء تعلمته في عملك؟",
+    "en": "What was the first thing you learned in your job?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0199",
+  "title_ar": "حجز غرفة اجتماعات افتراضية",
+  "title_en": "Booking a Virtual Meeting Room",
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "work",
+   "meeting",
+   "technology"
+  ],
+  "setting_ar": "في المكتب قبل الاجتماع",
+  "setting_en": "At the office before a meeting",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "موظف",
+    "role_en": "Employee"
+   },
+   {
+    "id": "B",
+    "role_ar": "زميل في العمل",
+    "role_en": "Colleague"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "هل حجزت غرفة الاجتماعات الافتراضية؟",
+    "en": "Have you booked the virtual meeting room?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "حجزتها من العاشرة حتى الحادية عشرة.",
+    "en": "I've booked it from ten to eleven."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل أرسلت الرابط إلى الفريق؟",
+    "en": "Have you sent the link to the team?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "أرسلته الآن، مع جدول الأعمال.",
+    "en": "I just sent it, along with the agenda."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "جرّب الكاميرا والصوت قبل الموعد.",
+    "en": "Test your camera and microphone before the meeting."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "سأفعل ذلك قبل عشر دقائق من البدء.",
+    "en": "I'll do that ten minutes before we start."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كم اجتماعًا افتراضيًا تحضر كل أسبوع؟",
+    "en": "How many virtual meetings do you attend each week?"
+   },
+   {
+    "ar": "هل تفتح الكاميرا في الاجتماعات؟",
+    "en": "Do you turn your camera on in meetings?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0200",
+  "title_ar": "تنظيم مكتب العمل",
+  "title_en": "Organizing the Work Desk",
+  "register": "informal",
+  "level": "A1",
+  "topic_tags": [
+   "work",
+   "office"
+  ],
+  "setting_ar": "في المكتب",
+  "setting_en": "At the office",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "زميل في العمل",
+    "role_en": "Colleague"
+   },
+   {
+    "id": "B",
+    "role_ar": "موظف",
+    "role_en": "Employee"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "مكتبك مليء بالأوراق اليوم!",
+    "en": "Your desk is really messy today!"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "أعرف، الأوراق في كل مكان.",
+    "en": "I know, there are papers everywhere."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "ضع الكتب على الرف أولًا.",
+    "en": "Put the books on the shelf first."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "وأين أضع الأقلام؟",
+    "en": "And where should I put the pens?"
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "في العلبة الزرقاء بجانب الحاسوب.",
+    "en": "In the blue box next to the computer."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "الآن صار المكتب مرتبًا وواسعًا.",
+    "en": "Now the desk looks tidy and spacious."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كيف يبدو مكتبك الآن؟",
+    "en": "What does your desk look like now?"
+   },
+   {
+    "ar": "ما أول شيء ترتبه على مكتبك؟",
+    "en": "What's the first thing you tidy on your desk?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0201",
+  "title_ar": "إعداد نسخة احتياطية من الصور",
+  "title_en": "Backing Up Photos",
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "technology",
+   "photos"
+  ],
+  "setting_ar": "في البيت",
+  "setting_en": "At home",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "صديق",
+    "role_en": "Friend"
+   },
+   {
+    "id": "B",
+    "role_ar": "صديق آخر",
+    "role_en": "Another friend"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "هل حفظت نسخة احتياطية من صور الرحلة؟",
+    "en": "Have you backed up the trip photos?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "ليس بعد. أين أحفظها؟",
+    "en": "Not yet. Where should I save them?"
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "انسخها إلى قرص خارجي وإلى التخزين السحابي معًا.",
+    "en": "Copy them to an external drive and to cloud storage."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "هل أرتبها حسب التاريخ أولًا؟",
+    "en": "Should I sort them by date first?"
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "نعم، فذلك يسهل العثور عليها لاحقًا.",
+    "en": "Yes, that makes them easier to find later."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "سأبدأ الليلة بعد العشاء.",
+    "en": "I'll start tonight after dinner."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "أين تحفظ صورك المهمة؟",
+    "en": "Where do you keep your important photos?"
+   },
+   {
+    "ar": "كم مرة تنسخ صورك احتياطيًا؟",
+    "en": "How often do you back up your photos?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0202",
+  "title_ar": "تنظيف ذاكرة الهاتف",
+  "title_en": "Clearing Phone Storage",
+  "register": "informal",
+  "level": "A2",
+  "topic_tags": [
+   "technology",
+   "phone"
+  ],
+  "setting_ar": "في البيت",
+  "setting_en": "At home",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "صديق",
+    "role_en": "Friend"
+   },
+   {
+    "id": "B",
+    "role_ar": "صديق آخر",
+    "role_en": "Another friend"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "هاتفك بطيء جدًا هذه الأيام.",
+    "en": "Your phone has been really slow lately."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "الذاكرة ممتلئة تقريبًا. ما الحل؟",
+    "en": "The storage is almost full. What can I do?"
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "احذف مقاطع الفيديو المكررة والتطبيقات التي لا تستعملها.",
+    "en": "Delete duplicate videos and apps you don't use."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "هل أنقل الصور إلى الحاسوب أيضًا؟",
+    "en": "Should I move my photos to the computer too?"
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "نعم، وستتحرر مساحة كبيرة.",
+    "en": "Yes, that will free up a lot of space."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "ممتاز، سأبدأ بمجلد التنزيلات.",
+    "en": "Great, I'll start with the downloads folder."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ما أكثر شيء يملأ ذاكرة هاتفك؟",
+    "en": "What takes up most of your phone's storage?"
+   },
+   {
+    "ar": "هل تحذف التطبيقات القديمة؟",
+    "en": "Do you delete old apps?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0203",
+  "title_ar": "اختيار سماعات لاسلكية للمكالمات",
+  "title_en": "Choosing Wireless Headphones for Calls",
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "technology",
+   "shopping",
+   "calls"
+  ],
+  "setting_ar": "في متجر إلكترونيات",
+  "setting_en": "In an electronics store",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "زبون",
+    "role_en": "Customer"
+   },
+   {
+    "id": "B",
+    "role_ar": "بائع",
+    "role_en": "Sales assistant"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "أبحث عن سماعات لاسلكية واضحة للمكالمات.",
+    "en": "I'm looking for wireless headphones with clear call quality."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "هل تستعملها في مكان مزدحم أم في مكتب هادئ؟",
+    "en": "Will you use them in a busy place or a quiet office?"
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "في المكتب غالبًا، وأحيانًا أثناء المشي.",
+    "en": "Mostly at the office, and sometimes while walking."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "اختر سماعات بعزل جيد للضوضاء وبطارية طويلة.",
+    "en": "Choose a pair with good noise cancellation and long battery life."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "هل جرّبت هذا الطراز من قبل؟",
+    "en": "Have you tried this model before?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "نعم، صوته واضح حتى في الشارع.",
+    "en": "Yes, voices sound clear even on the street."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ما أهم ميزة تبحث عنها في السماعات؟",
+    "en": "What's the most important feature you look for in headphones?"
+   },
+   {
+    "ar": "كم ساعة تستعمل سماعاتك يوميًا؟",
+    "en": "How many hours a day do you use your headphones?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0204",
+  "title_ar": "إصلاح شاشة هاتف مكسورة",
+  "title_en": "Fixing a Cracked Phone Screen",
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "technology",
+   "phone",
+   "repair"
+  ],
+  "setting_ar": "في محل إصلاح الهواتف",
+  "setting_en": "At a phone repair shop",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "زبون",
+    "role_en": "Customer"
+   },
+   {
+    "id": "B",
+    "role_ar": "فني إصلاح",
+    "role_en": "Repair technician"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "انكسرت شاشة هاتفي أمس. هل يمكن إصلاحها؟",
+    "en": "I cracked my phone screen yesterday. Can it be fixed?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعم، نستبدل الشاشة في ساعة تقريبًا.",
+    "en": "Yes, we can replace the screen in about an hour."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل ستتأثر صوري وملفاتي؟",
+    "en": "Will my photos and files be affected?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "لا، لكن ننصحك بحفظ نسخة احتياطية أولًا.",
+    "en": "No, but we recommend backing them up first."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "وكم تكلفة الإصلاح؟",
+    "en": "And how much does the repair cost?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "تعتمد على طراز الهاتف. أرني الجهاز من فضلك.",
+    "en": "It depends on the model. Please show me the phone."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل انكسرت شاشة هاتفك من قبل؟",
+    "en": "Have you ever cracked your phone screen?"
+   },
+   {
+    "ar": "هل تستعمل غطاء حماية لهاتفك؟",
+    "en": "Do you use a protective case for your phone?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0205",
+  "title_ar": "ضبط منبه الصباح",
+  "title_en": "Setting a Morning Alarm",
+  "register": "informal",
+  "level": "A1",
+  "topic_tags": [
+   "home",
+   "daily_routine"
+  ],
+  "setting_ar": "في البيت قبل النوم",
+  "setting_en": "At home before bed",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "أخ",
+    "role_en": "Brother"
+   },
+   {
+    "id": "B",
+    "role_ar": "أخوه",
+    "role_en": "His brother"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "في أي ساعة تستيقظ غدًا؟",
+    "en": "What time are you getting up tomorrow?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "في السادسة صباحًا. سأضبط المنبه الآن.",
+    "en": "At six in the morning. I'll set my alarm now."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "لا تنسَ تفعيله قبل النوم.",
+    "en": "Don't forget to turn it on before bed."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "فعلته. هل أضبط منبهًا ثانيًا؟",
+    "en": "Done. Should I set a second alarm?"
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "نعم، بعد عشر دقائق احتياطًا.",
+    "en": "Yes, ten minutes later, just in case."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "تمام، تصبح على خير.",
+    "en": "Perfect. Good night."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "متى تستيقظ عادة؟",
+    "en": "What time do you usually wake up?"
+   },
+   {
+    "ar": "هل تستعمل منبه الهاتف؟",
+    "en": "Do you use your phone alarm?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0206",
+  "title_ar": "مشاركة موقع المطعم",
+  "title_en": "Sharing a Restaurant Location",
+  "register": "informal",
+  "level": "A1",
+  "topic_tags": [
+   "food",
+   "phone",
+   "directions"
+  ],
+  "setting_ar": "في محادثة هاتفية",
+  "setting_en": "In a phone conversation",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "صديق",
+    "role_en": "Friend"
+   },
+   {
+    "id": "B",
+    "role_ar": "صديق آخر",
+    "role_en": "Another friend"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "أين المطعم الذي تحدثت عنه؟",
+    "en": "Where is that restaurant you mentioned?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "سأشارك موقعه معك الآن.",
+    "en": "I'll share its location with you now."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "وصلني الموقع. هل هو قرب السوق؟",
+    "en": "Got it. Is it near the market?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "نعم، بجانب المكتبة تمامًا.",
+    "en": "Yes, right next to the library."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "كم يستغرق الطريق بالسيارة؟",
+    "en": "How long does it take by car?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "عشر دقائق تقريبًا. أراك هناك.",
+    "en": "About ten minutes. See you there."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تشارك المواقع مع أصدقائك؟",
+    "en": "Do you share locations with your friends?"
+   },
+   {
+    "ar": "ما مطعمك المفضل في مدينتك؟",
+    "en": "What's your favorite restaurant in your city?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0207",
+  "title_ar": "حجز موعد عبر التطبيق",
+  "title_en": "Booking an Appointment in an App",
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "health",
+   "app",
+   "appointment"
+  ],
+  "setting_ar": "في البيت",
+  "setting_en": "At home",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "صديق",
+    "role_en": "Friend"
+   },
+   {
+    "id": "B",
+    "role_ar": "صديق آخر",
+    "role_en": "Another friend"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "كيف أحجز موعدًا عند طبيب الأسنان؟",
+    "en": "How do I book a dentist appointment?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "افتح التطبيق واختر اليوم المناسب.",
+    "en": "Open the app and choose a day that suits you."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "ظهرت مواعيد صباحية ومسائية. أيهما أختار؟",
+    "en": "There are morning and evening slots. Which should I pick?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "اختر الصباحي، فالانتظار أقصر عادة.",
+    "en": "Pick a morning one; the wait is usually shorter."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "حجزت موعد الغد. هل سيصلني تذكير؟",
+    "en": "I've booked for tomorrow. Will I get a reminder?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "نعم، سيصلك قبل الموعد بساعة.",
+    "en": "Yes, you'll get one an hour before."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تحجز مواعيدك عبر التطبيقات؟",
+    "en": "Do you book your appointments through apps?"
+   },
+   {
+    "ar": "متى كان آخر موعد لك عند طبيب الأسنان؟",
+    "en": "When was your last dentist appointment?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0208",
+  "title_ar": "البحث عن كلمة في القاموس",
+  "title_en": "Looking Up a Word in a Dictionary",
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "study",
+   "dictionary"
+  ],
+  "setting_ar": "في غرفة الصف",
+  "setting_en": "In the classroom",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "طالب",
+    "role_en": "Student"
+   },
+   {
+    "id": "B",
+    "role_ar": "معلم",
+    "role_en": "Teacher"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "كيف أجد معنى هذه الكلمة في القاموس؟",
+    "en": "How do I find the meaning of this word in the dictionary?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "ابحث عن الحرف الأول، ثم تابع ترتيب الحروف التالية.",
+    "en": "Look for the first letter, then follow the order of the next letters."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "وجدت الكلمة، لكن لها معانٍ عدة.",
+    "en": "I found the word, but it has several meanings."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "اقرأ المثال، واختر المعنى المناسب للجملة.",
+    "en": "Read the example and choose the meaning that fits the sentence."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "الآن فهمت الفرق بين المعنيين.",
+    "en": "Now I understand the difference between the two meanings."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "جرّب كلمة أخرى بنفسك.",
+    "en": "Try another word on your own."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تستعمل القاموس كل يوم؟",
+    "en": "Do you use a dictionary every day?"
+   },
+   {
+    "ar": "ما الكلمة التي بحثت عنها اليوم؟",
+    "en": "What word did you look up today?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0209",
+  "title_ar": "تحديث نظام الحاسوب",
+  "title_en": "Updating the Computer System",
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "technology",
+   "computer"
+  ],
+  "setting_ar": "في المكتب",
+  "setting_en": "At the office",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "موظف",
+    "role_en": "Employee"
+   },
+   {
+    "id": "B",
+    "role_ar": "زميل في العمل",
+    "role_en": "Colleague"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "ظهر إشعار بتحديث نظام الحاسوب.",
+    "en": "A system update notification just appeared on my computer."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "احفظ عملك أولًا، ثم ابدأ التحديث.",
+    "en": "Save your work first, then start the update."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل سيستغرق وقتًا طويلًا؟",
+    "en": "Will it take long?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "نحو عشرين دقيقة غالبًا.",
+    "en": "Usually about twenty minutes."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "هل أوصل الحاسوب بالكهرباء أثناء التحديث؟",
+    "en": "Should I keep the computer plugged in during the update?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "نعم، ولا تطفئه حتى ينتهي تمامًا.",
+    "en": "Yes, and don't turn it off until it finishes completely."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تحدّث حاسوبك بانتظام؟",
+    "en": "Do you update your computer regularly?"
+   },
+   {
+    "ar": "متى كان آخر تحديث لنظامك؟",
+    "en": "When was your last system update?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0210",
+  "title_ar": "حماية الحساب بخطوتين",
+  "title_en": "Protecting an Account with Two Steps",
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "technology",
+   "security",
+   "account"
+  ],
+  "setting_ar": "في البيت أمام الحاسوب",
+  "setting_en": "At home at the computer",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "صديق",
+    "role_en": "Friend"
+   },
+   {
+    "id": "B",
+    "role_ar": "صديق آخر",
+    "role_en": "Another friend"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "كيف أحمي حسابي من الدخول غير المصرح به؟",
+    "en": "How can I protect my account from unauthorized access?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "فعّل التحقق بخطوتين من إعدادات الأمان.",
+    "en": "Turn on two-step verification in the security settings."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "ماذا يحدث بعد تفعيله؟",
+    "en": "What happens after I turn it on?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "بعد إدخال كلمة السر، يصلك رمز قصير إلى هاتفك.",
+    "en": "After you enter your password, a short code is sent to your phone."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "هل أدخل الرمز في كل مرة؟",
+    "en": "Do I enter the code every time?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "عند تسجيل الدخول من جهاز جديد غالبًا.",
+    "en": "Usually when you sign in on a new device."
+   },
+   {
+    "n": 7,
+    "speaker": "A",
+    "ar": "وماذا لو فقدت هاتفي؟",
+    "en": "What if I lose my phone?"
+   },
+   {
+    "n": 8,
+    "speaker": "B",
+    "ar": "احفظ رموز الاسترداد في مكان آمن بعيدًا عن الحاسوب.",
+    "en": "Keep your recovery codes in a safe place away from your computer."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل فعّلت التحقق بخطوتين في حساباتك؟",
+    "en": "Have you turned on two-step verification on your accounts?"
+   },
+   {
+    "ar": "كيف تحمي حساباتك عادة؟",
+    "en": "How do you usually protect your accounts?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ }
+]

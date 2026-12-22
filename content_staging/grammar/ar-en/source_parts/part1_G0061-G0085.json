@@ -1,0 +1,960 @@
+[
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "He goes to work by bus.",
+      "note_ar": "مع المفرد الغائب نضيف نهاية مناسبة إلى الفعل.",
+      "wrong_en": "He go to work by bus."
+    },
+    "examples": [
+      {
+        "ar": "أشرب الماء كل صباح.",
+        "en": "I drink water every morning."
+      },
+      {
+        "ar": "تمشي إلى المدرسة كل يوم.",
+        "en": "She walks to school every day."
+      }
+    ],
+    "exercise": {
+      "answer_en": "goes",
+      "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+      "prompt_en": "She ____ to work by bus every day. (go)"
+    },
+    "id": "G0061",
+    "level": "A1",
+    "pattern_en": "Subject + base verb / verb-s",
+    "register": "neutral",
+    "rule_ar": "نستخدم المضارع البسيط للعادات والأفعال المتكررة يومياً أو عادةً. نضيف نهاية مناسبة إلى الفعل مع المفرد الغائب بحسب آخره.",
+    "subaxis_ar": "المضارع",
+    "subaxis_en": "Present",
+    "tags": [
+      "present simple",
+      "habits",
+      "routines"
+    ],
+    "title_ar": "المضارع البسيط للعادات",
+    "title_en": "Present Simple for Habits"
+  },
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "The sun rises in the east.",
+      "note_ar": "الفاعل هنا مفرد غائب، لذلك يحتاج الفعل إلى نهاية مناسبة.",
+      "wrong_en": "The sun rise in the east."
+    },
+    "examples": [
+      {
+        "ar": "يغلي الماء عند درجة حرارة عالية.",
+        "en": "Water boils at a high temperature."
+      },
+      {
+        "ar": "يغادر القطار في السابعة صباحاً.",
+        "en": "The train leaves at seven in the morning."
+      }
+    ],
+    "exercise": {
+      "answer_en": "opens",
+      "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+      "prompt_en": "The shop ____ at nine every day. (open)"
+    },
+    "id": "G0062",
+    "level": "A1",
+    "pattern_en": "Subject + base verb / verb-s",
+    "register": "neutral",
+    "rule_ar": "نستخدم المضارع البسيط للحقائق العامة والمواعيد الثابتة في الجداول. يبقى الفعل في صورته الأساسية، مع إضافة النهاية المناسبة للمفرد الغائب.",
+    "subaxis_ar": "المضارع",
+    "subaxis_en": "Present",
+    "tags": [
+      "present simple",
+      "facts",
+      "schedules"
+    ],
+    "title_ar": "المضارع البسيط للحقائق والجداول",
+    "title_en": "Present Simple for Facts and Schedules"
+  },
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "I am reading a book now.",
+      "note_ar": "لا نحذف فعل الكينونة قبل الفعل المستمر.",
+      "wrong_en": "I reading a book now."
+    },
+    "examples": [
+      {
+        "ar": "أقرأ كتاباً الآن.",
+        "en": "I am reading a book now."
+      },
+      {
+        "ar": "يلعبون في الحديقة الآن.",
+        "en": "They are playing in the garden."
+      }
+    ],
+    "exercise": {
+      "answer_en": "is sleeping",
+      "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+      "prompt_en": "Look! The baby ____. (sleep)"
+    },
+    "id": "G0063",
+    "level": "A1",
+    "pattern_en": "Subject + am/is/are + verb-ing",
+    "register": "neutral",
+    "rule_ar": "نستخدم المضارع المستمر لفعل يحدث الآن أو حول وقت الكلام. يتكون من فعل الكينونة المناسب وفعل ينتهي بالنهاية المستمرة.",
+    "subaxis_ar": "المضارع",
+    "subaxis_en": "Present",
+    "tags": [
+      "present continuous",
+      "now",
+      "actions in progress"
+    ],
+    "title_ar": "المضارع المستمر لما يحدث الآن",
+    "title_en": "Present Continuous for Actions Happening Now"
+  },
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "I am meeting my friend tomorrow.",
+      "note_ar": "بعد فعل الكينونة نستخدم صيغة الفعل المستمرة كاملة.",
+      "wrong_en": "I am meet my friend tomorrow."
+    },
+    "examples": [
+      {
+        "ar": "سنقابل معلمنا غداً وفق ترتيب متفق عليه.",
+        "en": "We are meeting our teacher tomorrow."
+      },
+      {
+        "ar": "ستسافر إلى المدينة في الأسبوع القادم وفق خطة مرتبة.",
+        "en": "She is traveling to the city next week."
+      }
+    ],
+    "exercise": {
+      "answer_en": "are visiting",
+      "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+      "prompt_en": "They ____ their cousins this evening. (visit)"
+    },
+    "id": "G0064",
+    "level": "A2",
+    "pattern_en": "Subject + am/is/are + verb-ing + future time",
+    "register": "neutral",
+    "rule_ar": "نستخدم المضارع المستمر لترتيب مستقبلي محدد ومتفق عليه، وغالباً نذكر وقتاً قادماً. يفيد هذا الاستعمال أن الخطة جاهزة وليست مجرد فكرة.",
+    "subaxis_ar": "المستقبل",
+    "subaxis_en": "Future",
+    "tags": [
+      "present continuous",
+      "future arrangements",
+      "plans"
+    ],
+    "title_ar": "المضارع المستمر للترتيبات المستقبلية",
+    "title_en": "Present Continuous for Future Arrangements"
+  },
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "I know the answer.",
+      "note_ar": "فعل المعرفة يصف حالة ثابتة، لذلك يأتي في المضارع البسيط.",
+      "wrong_en": "I am knowing the answer."
+    },
+    "examples": [
+      {
+        "ar": "أعرف الإجابة.",
+        "en": "I know the answer."
+      },
+      {
+        "ar": "تحتاج إلى دفتر جديد.",
+        "en": "She needs a new notebook."
+      }
+    ],
+    "exercise": {
+      "answer_en": "understand",
+      "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+      "prompt_en": "I ____ this lesson very well. (understand)"
+    },
+    "id": "G0065",
+    "level": "A2",
+    "pattern_en": "Subject + stative verb in present simple",
+    "register": "neutral",
+    "rule_ar": "بعض الأفعال تصف حالة أو شعوراً أو معرفة، ولا نستخدمها عادةً في الصيغة المستمرة. نستخدم معها المضارع البسيط حتى عند الكلام عن الوقت الحاضر.",
+    "subaxis_ar": "المضارع",
+    "subaxis_en": "Present",
+    "tags": [
+      "stative verbs",
+      "present simple",
+      "states"
+    ],
+    "title_ar": "أفعال الحالة دون صيغة مستمرة",
+    "title_en": "Stative Verbs Without the Continuous"
+  },
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "He played football yesterday.",
+      "note_ar": "وجود وقت ماضٍ محدد يتطلب صيغة الماضي من الفعل.",
+      "wrong_en": "He play football yesterday."
+    },
+    "examples": [
+      {
+        "ar": "زرنا أجدادنا أمس.",
+        "en": "We visited our grandparents yesterday."
+      },
+      {
+        "ar": "نظف غرفته الليلة الماضية.",
+        "en": "He cleaned his room last night."
+      }
+    ],
+    "exercise": {
+      "answer_en": "finished",
+      "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+      "prompt_en": "She ____ her homework last night. (finish)"
+    },
+    "id": "G0066",
+    "level": "A1",
+    "pattern_en": "Subject + verb-ed",
+    "register": "neutral",
+    "rule_ar": "نستخدم الماضي البسيط لفعل اكتمل في وقت ماضٍ محدد. تنتهي الأفعال المنتظمة بنهاية الماضي المعتادة.",
+    "subaxis_ar": "الماضي",
+    "subaxis_en": "Past",
+    "tags": [
+      "past simple",
+      "regular verbs",
+      "finished actions"
+    ],
+    "title_ar": "الماضي البسيط مع الأفعال المنتظمة",
+    "title_en": "Past Simple with Regular Verbs"
+  },
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "I went to school yesterday.",
+      "note_ar": "هذا الفعل غير منتظم، وصورة ماضيه مختلفة تماماً.",
+      "wrong_en": "I goed to school yesterday."
+    },
+    "examples": [
+      {
+        "ar": "ذهبت إلى السوق أمس.",
+        "en": "I went to the market yesterday."
+      },
+      {
+        "ar": "رأوا شجرة طويلة في الحديقة.",
+        "en": "They saw a tall tree in the park."
+      }
+    ],
+    "exercise": {
+      "answer_en": "ate",
+      "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+      "prompt_en": "We ____ bread and cheese this morning. (eat)"
+    },
+    "id": "G0067",
+    "level": "A1",
+    "pattern_en": "Subject + irregular past form",
+    "register": "neutral",
+    "rule_ar": "بعض الأفعال لا تأخذ نهاية الماضي المعتادة، بل تتغير صورتها تماماً في الماضي. نحفظ صورة الماضي لكل فعل غير منتظم كما هي.",
+    "subaxis_ar": "الماضي",
+    "subaxis_en": "Past",
+    "tags": [
+      "past simple",
+      "irregular verbs",
+      "finished actions"
+    ],
+    "title_ar": "الماضي البسيط مع الأفعال غير المنتظمة",
+    "title_en": "Past Simple with Irregular Verbs"
+  },
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "I was cooking when the phone rang.",
+      "note_ar": "بعد فعل الكينونة في الماضي نستخدم صيغة الفعل المستمرة.",
+      "wrong_en": "I was cook when the phone rang."
+    },
+    "examples": [
+      {
+        "ar": "كنت أطبخ عندما رن الهاتف.",
+        "en": "I was cooking when the phone rang."
+      },
+      {
+        "ar": "كنا نمشي عندما بدأ المطر.",
+        "en": "We were walking when the rain started."
+      }
+    ],
+    "exercise": {
+      "answer_en": "was studying",
+      "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+      "prompt_en": "She ____ when I arrived. (study)"
+    },
+    "id": "G0068",
+    "level": "A2",
+    "pattern_en": "Subject + was/were + verb-ing + when + past simple",
+    "register": "neutral",
+    "rule_ar": "نستخدم الماضي المستمر لفعل كان جارياً في الماضي، والماضي البسيط لحدث قصير قاطعه. يوضح هذا التركيب خلفية الحدث ولحظة المقاطعة.",
+    "subaxis_ar": "الماضي",
+    "subaxis_en": "Past",
+    "tags": [
+      "past continuous",
+      "interruption",
+      "past simple"
+    ],
+    "title_ar": "الماضي المستمر لفعل قاطعه حدث",
+    "title_en": "Past Continuous Interrupted by an Event"
+  },
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "While I was reading, he was writing.",
+      "note_ar": "الفعلان المتوازيان يحتاجان إلى الصيغة المستمرة بعد فعل الكينونة.",
+      "wrong_en": "While I was read, he was writing."
+    },
+    "examples": [
+      {
+        "ar": "بينما كنت أقرأ، كان أخي يكتب.",
+        "en": "While I was reading, my brother was writing."
+      },
+      {
+        "ar": "بينما كانوا يلعبون، كنا نعد الغداء.",
+        "en": "While they were playing, we were preparing lunch."
+      }
+    ],
+    "exercise": {
+      "answer_en": "was reading",
+      "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+      "prompt_en": "While she was drawing, I ____. (read)"
+    },
+    "id": "G0069",
+    "level": "A2",
+    "pattern_en": "While + subject + was/were + verb-ing, subject + was/were + verb-ing",
+    "register": "neutral",
+    "rule_ar": "نستخدم الماضي المستمر لفعلين كانا يحدثان في الوقت نفسه في الماضي. تربط أداة التزامن بين الفعلين وتوضح توازيهما.",
+    "subaxis_ar": "الماضي",
+    "subaxis_en": "Past",
+    "tags": [
+      "past continuous",
+      "parallel actions",
+      "while"
+    ],
+    "title_ar": "الماضي المستمر لأفعال متوازية",
+    "title_en": "Past Continuous for Parallel Actions"
+  },
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "I have visited a large library.",
+      "note_ar": "بعد فعل المساعدة نستخدم التصريف الثالث للفعل.",
+      "wrong_en": "I have visit a large library."
+    },
+    "examples": [
+      {
+        "ar": "لقد زرت مكتبة كبيرة من قبل.",
+        "en": "I have visited a large library."
+      },
+      {
+        "ar": "لقد جربت هذا الطعام الصحي من قبل.",
+        "en": "She has tried this healthy food."
+      }
+    ],
+    "exercise": {
+      "answer_en": "has seen",
+      "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+      "prompt_en": "He ____ a camel before. (see)"
+    },
+    "id": "G0070",
+    "level": "A2",
+    "pattern_en": "Subject + have/has + past participle",
+    "register": "neutral",
+    "rule_ar": "نستخدم المضارع التام للكلام عن خبرة حدثت في وقت غير محدد قبل الآن. المهم هو حدوث الخبرة، لا وقتها الدقيق.",
+    "subaxis_ar": "المضارع التام",
+    "subaxis_en": "Present Perfect",
+    "tags": [
+      "present perfect",
+      "experience",
+      "past participle"
+    ],
+    "title_ar": "المضارع التام للخبرات",
+    "title_en": "Present Perfect for Experience"
+  },
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "I have lost my keys.",
+      "note_ar": "نحتاج إلى التصريف الثالث بعد فعل المساعدة.",
+      "wrong_en": "I have lose my keys."
+    },
+    "examples": [
+      {
+        "ar": "لقد فقدت مفاتيحي، لذلك لا أستطيع فتح الباب الآن.",
+        "en": "I have lost my keys, so I cannot open the door."
+      },
+      {
+        "ar": "لقد أنهت واجبها، لذلك هي متفرغة الآن.",
+        "en": "She has finished her homework, so she is free now."
+      }
+    ],
+    "exercise": {
+      "answer_en": "have cleaned",
+      "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+      "prompt_en": "We ____ the window, so the room is bright now. (clean)"
+    },
+    "id": "G0071",
+    "level": "A2",
+    "pattern_en": "Subject + have/has + past participle",
+    "register": "neutral",
+    "rule_ar": "نستخدم المضارع التام لفعل ماضٍ له نتيجة واضحة الآن. التركيز هنا على أثر الفعل في الحاضر، لا على وقت حدوثه.",
+    "subaxis_ar": "المضارع التام",
+    "subaxis_en": "Present Perfect",
+    "tags": [
+      "present perfect",
+      "recent result",
+      "present effect"
+    ],
+    "title_ar": "المضارع التام لنتيجة حديثة",
+    "title_en": "Present Perfect for a Recent Result"
+  },
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "I saw him yesterday.",
+      "note_ar": "الوقت الماضي المحدد والمنتهي يتطلب الماضي البسيط.",
+      "wrong_en": "I have seen him yesterday."
+    },
+    "examples": [
+      {
+        "ar": "رأيت صديقي أمس.",
+        "en": "I saw my friend yesterday."
+      },
+      {
+        "ar": "لقد رأيت صديقي اليوم.",
+        "en": "I have seen my friend today."
+      }
+    ],
+    "exercise": {
+      "answer_en": "went",
+      "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+      "prompt_en": "They ____ to the park last week. (go)"
+    },
+    "id": "G0072",
+    "level": "B1",
+    "pattern_en": "Past simple + finished time / have/has + past participle",
+    "register": "neutral",
+    "rule_ar": "نستخدم الماضي البسيط مع وقت ماضٍ محدد ومنتهٍ، ونستخدم المضارع التام عندما لا نحدد الوقت أو يتصل الوقت بالحاضر. علامة الوقت تساعدنا على الاختيار الصحيح.",
+    "subaxis_ar": "المضارع التام",
+    "subaxis_en": "Present Perfect",
+    "tags": [
+      "present perfect",
+      "past simple",
+      "time markers"
+    ],
+    "title_ar": "المضارع التام والماضي البسيط مع علامات الوقت",
+    "title_en": "Present Perfect vs Past Simple Time Markers"
+  },
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "We have lived here for three years.",
+      "note_ar": "طول الفترة يحتاج إلى كلمة المدة، لا كلمة نقطة البداية.",
+      "wrong_en": "We have lived here since three years."
+    },
+    "examples": [
+      {
+        "ar": "نعيش هنا منذ ثلاث سنوات.",
+        "en": "We have lived here for three years."
+      },
+      {
+        "ar": "تعمل هنا منذ العام الماضي.",
+        "en": "She has worked here since last year."
+      }
+    ],
+    "exercise": {
+      "answer_en": "since",
+      "prompt_ar": "أكمل الفراغ بالكلمة المناسبة للدلالة على نقطة البداية.",
+      "prompt_en": "I have known him ____ last summer."
+    },
+    "id": "G0073",
+    "level": "B1",
+    "pattern_en": "Subject + have/has + past participle + for + duration / since + starting point",
+    "register": "neutral",
+    "rule_ar": "نستخدم كلمة المدة قبل طول الفترة، ونستخدم كلمة البداية قبل نقطة زمنية محددة. يرتبط الاستعمالان غالباً بالمضارع التام.",
+    "subaxis_ar": "المضارع التام",
+    "subaxis_en": "Present Perfect",
+    "tags": [
+      "present perfect",
+      "for",
+      "since",
+      "duration"
+    ],
+    "title_ar": "المدة ونقطة البداية مع المضارع التام",
+    "title_en": "For and Since with the Present Perfect"
+  },
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "I have not finished yet.",
+      "note_ar": "في النفي نستخدم كلمة الانتظار في نهاية الجملة.",
+      "wrong_en": "I have not finished already."
+    },
+    "examples": [
+      {
+        "ar": "لقد أنهيت درسي بالفعل.",
+        "en": "I have already finished my lesson."
+      },
+      {
+        "ar": "لقد وصلت إلى البيت قبل قليل.",
+        "en": "She has just arrived home."
+      }
+    ],
+    "exercise": {
+      "answer_en": "yet",
+      "prompt_ar": "أكمل الفراغ بالكلمة المناسبة في نهاية السؤال.",
+      "prompt_en": "Have you eaten lunch ____?",
+      "accepted_answers": [
+        "yet",
+        "already"
+      ]
+    },
+    "id": "G0074",
+    "level": "B1",
+    "pattern_en": "Subject + have/has + already/just + past participle; have/has not + past participle + yet",
+    "register": "neutral",
+    "rule_ar": "تفيد كلمة الإتمام المبكر أن الفعل حدث قبل المتوقع، وتفيد كلمة الحداثة أنه حدث قبل قليل. تأتي كلمة الانتظار غالباً في النفي والسؤال للدلالة على فعل لم يحدث حتى الآن.",
+    "subaxis_ar": "المضارع التام",
+    "subaxis_en": "Present Perfect",
+    "tags": [
+      "present perfect",
+      "already",
+      "yet",
+      "just"
+    ],
+    "title_ar": "كلمات الإتمام والحداثة مع المضارع التام",
+    "title_en": "Already, Yet, and Just"
+  },
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "I have been studying since the morning.",
+      "note_ar": "الفعل الذي بدأ في الماضي وما زال مستمراً يحتاج إلى صيغة تامة مستمرة.",
+      "wrong_en": "I am studying since the morning."
+    },
+    "examples": [
+      {
+        "ar": "أدرس منذ ساعتين وما زلت أدرس.",
+        "en": "I have been studying for two hours."
+      },
+      {
+        "ar": "يمطر منذ الصباح وما زال المطر مستمراً.",
+        "en": "It has been raining since the morning."
+      }
+    ],
+    "exercise": {
+      "answer_en": "have been waiting",
+      "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+      "prompt_en": "They ____ for the bus for twenty minutes. (wait)"
+    },
+    "id": "G0075",
+    "level": "B1",
+    "pattern_en": "Subject + have/has + been + verb-ing + for/since",
+    "register": "neutral",
+    "rule_ar": "نستخدم المضارع التام المستمر لفعل بدأ في الماضي وما زال مستمراً أو ترك أثراً الآن. نركز به على مدة الفعل واستمراره.",
+    "subaxis_ar": "المضارع التام",
+    "subaxis_en": "Present Perfect",
+    "tags": [
+      "present perfect continuous",
+      "duration",
+      "for",
+      "since"
+    ],
+    "title_ar": "المضارع التام المستمر للمدة",
+    "title_en": "Present Perfect Continuous for Duration"
+  },
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "After I had gone home, I rested.",
+      "note_ar": "بعد فعل المساعدة في الماضي نستخدم التصريف الثالث.",
+      "wrong_en": "After I had went home, I rested."
+    },
+    "examples": [
+      {
+        "ar": "كان القطار قد غادر قبل أن نصل.",
+        "en": "The train had left before we arrived."
+      },
+      {
+        "ar": "كانت قد أنهت عملها قبل العشاء.",
+        "en": "She had finished her work before dinner."
+      }
+    ],
+    "exercise": {
+      "answer_en": "had eaten",
+      "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+      "prompt_en": "We ____ lunch before they came. (eat)"
+    },
+    "id": "G0076",
+    "level": "B1",
+    "pattern_en": "Subject + had + past participle",
+    "register": "neutral",
+    "rule_ar": "نستخدم الماضي التام لحدث وقع قبل حدث آخر في الماضي. يساعدنا على ترتيب الأحداث الماضية بوضوح.",
+    "subaxis_ar": "الماضي التام",
+    "subaxis_en": "Past Perfect",
+    "tags": [
+      "past perfect",
+      "earlier past",
+      "sequence"
+    ],
+    "title_ar": "الماضي التام لحدث أسبق في الماضي",
+    "title_en": "Past Perfect for the Earlier Past"
+  },
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "We had been waiting for an hour.",
+      "note_ar": "بعد صيغة الكينونة التامة نستخدم الفعل بصيغته المستمرة.",
+      "wrong_en": "We had been wait for an hour."
+    },
+    "examples": [
+      {
+        "ar": "كنا ننتظر منذ ساعة قبل أن تأتي الحافلة.",
+        "en": "We had been waiting for an hour before the bus came."
+      },
+      {
+        "ar": "كان يعمل طوال الصباح، لذلك كان متعباً.",
+        "en": "He had been working all morning, so he was tired."
+      }
+    ],
+    "exercise": {
+      "answer_en": "had been walking",
+      "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+      "prompt_en": "She ____ for a long time before she rested. (walk)"
+    },
+    "id": "G0077",
+    "level": "B2",
+    "pattern_en": "Subject + had + been + verb-ing",
+    "register": "neutral",
+    "rule_ar": "نستخدم الماضي التام المستمر لفعل استمر مدة قبل حدث ماضٍ آخر. يبرز هذا الزمن طول الفترة السابقة وأثرها أحياناً.",
+    "subaxis_ar": "الماضي التام",
+    "subaxis_en": "Past Perfect",
+    "tags": [
+      "past perfect continuous",
+      "duration",
+      "earlier past"
+    ],
+    "title_ar": "الماضي التام المستمر",
+    "title_en": "Past Perfect Continuous"
+  },
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "I will help you.",
+      "note_ar": "لا نضع أداة المصدر بين فعل المستقبل والفعل الأساسي.",
+      "wrong_en": "I will to help you."
+    },
+    "examples": [
+      {
+        "ar": "سأساعدك في حمل هذه الحقيبة.",
+        "en": "I will help you with this bag."
+      },
+      {
+        "ar": "سأفتح النافذة الآن.",
+        "en": "I will open the window now."
+      }
+    ],
+    "exercise": {
+      "answer_en": "will help",
+      "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+      "prompt_en": "Do not worry. I ____ you. (help)"
+    },
+    "id": "G0078",
+    "level": "A2",
+    "pattern_en": "Subject + will + base verb",
+    "register": "neutral",
+    "rule_ar": "نستخدم صيغة المستقبل البسيطة لقرار نتخذه فوراً عند الكلام، مثل عرض المساعدة. يأتي الفعل بعدها في صورته الأساسية مباشرةً.",
+    "subaxis_ar": "المستقبل",
+    "subaxis_en": "Future",
+    "tags": [
+      "will",
+      "future",
+      "spontaneous decisions",
+      "offers"
+    ],
+    "title_ar": "قرارات فورية عند الكلام",
+    "title_en": "Will for Spontaneous Decisions"
+  },
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "I am going to study tonight.",
+      "note_ar": "لا نحذف فعل الكينونة من تركيب النية.",
+      "wrong_en": "I going to study tonight."
+    },
+    "examples": [
+      {
+        "ar": "أنوي أن أدرس الليلة وفق خطة مقررة.",
+        "en": "I am going to study tonight."
+      },
+      {
+        "ar": "انظر إلى الغيوم الداكنة، يبدو أن المطر قادم.",
+        "en": "Look at the dark clouds. It is going to rain."
+      }
+    ],
+    "exercise": {
+      "answer_en": "are going to visit",
+      "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+      "prompt_en": "We ____ our grandparents this weekend. (visit)"
+    },
+    "id": "G0079",
+    "level": "A2",
+    "pattern_en": "Subject + am/is/are + going to + base verb",
+    "register": "neutral",
+    "rule_ar": "نستخدم تركيب النية للخطط المقررة من قبل، ولتوقع مبني على دليل حاضر. يحتاج التركيب إلى فعل الكينونة المناسب قبل الفعل الأساسي.",
+    "subaxis_ar": "المستقبل",
+    "subaxis_en": "Future",
+    "tags": [
+      "going to",
+      "future plans",
+      "predictions"
+    ],
+    "title_ar": "الخطط والتوقعات القريبة",
+    "title_en": "Going To for Plans and Predictions"
+  },
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "The bus leaves at eight tomorrow.",
+      "note_ar": "في جدول ثابت نستخدم المضارع البسيط مع نهاية الفعل المناسبة.",
+      "wrong_en": "The bus will leaves at eight tomorrow."
+    },
+    "examples": [
+      {
+        "ar": "تغادر الحافلة في الثامنة غداً وفق الجدول.",
+        "en": "The bus leaves at eight tomorrow."
+      },
+      {
+        "ar": "يبدأ الدرس في العاشرة يوم الاثنين القادم وفق الجدول.",
+        "en": "The lesson starts at ten next Monday."
+      }
+    ],
+    "exercise": {
+      "answer_en": "arrives",
+      "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+      "prompt_en": "The train ____ at six tomorrow morning. (arrive)"
+    },
+    "id": "G0080",
+    "level": "A2",
+    "pattern_en": "Subject + base verb / verb-s + future time",
+    "register": "neutral",
+    "rule_ar": "نستخدم المضارع البسيط لمواعيد مستقبلية ثابتة في جدول رسمي، مثل مواعيد النقل والدروس. يعطي هذا الاستعمال إحساساً بأن الموعد ثابت ومقرر.",
+    "subaxis_ar": "المستقبل",
+    "subaxis_en": "Future",
+    "tags": [
+      "present simple",
+      "future timetables",
+      "schedules"
+    ],
+    "title_ar": "المضارع البسيط لجداول المستقبل",
+    "title_en": "Present Simple for Future Timetables"
+  },
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "We will be traveling tomorrow.",
+      "note_ar": "بعد صيغة الكينونة المستقبلية نستخدم الفعل بصيغته المستمرة.",
+      "wrong_en": "We will be travel tomorrow."
+    },
+    "examples": [
+      {
+        "ar": "في مثل هذا الوقت غداً، سنكون في أثناء السفر.",
+        "en": "At this time tomorrow, we will be traveling."
+      },
+      {
+        "ar": "ستكون في أثناء الدراسة في الثامنة الليلة.",
+        "en": "She will be studying at eight tonight."
+      }
+    ],
+    "exercise": {
+      "answer_en": "will be eating",
+      "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+      "prompt_en": "At noon tomorrow, I ____ lunch. (eat)"
+    },
+    "id": "G0081",
+    "level": "B1",
+    "pattern_en": "Subject + will + be + verb-ing",
+    "register": "neutral",
+    "rule_ar": "نستخدم المستقبل المستمر لفعل سيكون جارياً في لحظة محددة في المستقبل. نركز به على استمرار الفعل حول ذلك الوقت.",
+    "subaxis_ar": "المستقبل",
+    "subaxis_en": "Future",
+    "tags": [
+      "future continuous",
+      "future in progress"
+    ],
+    "title_ar": "المستقبل المستمر",
+    "title_en": "Future Continuous"
+  },
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "I will have finished by Friday.",
+      "note_ar": "بعد فعل المساعدة التام نستخدم التصريف الثالث.",
+      "wrong_en": "I will have finish by Friday."
+    },
+    "examples": [
+      {
+        "ar": "سأكون قد أنهيت عملي بحلول يوم الجمعة.",
+        "en": "I will have finished my work by Friday."
+      },
+      {
+        "ar": "ستكون قد قرأت الكتاب بحلول نهاية الأسبوع.",
+        "en": "She will have read the book by the end of the week."
+      }
+    ],
+    "exercise": {
+      "answer_en": "will have cleaned",
+      "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+      "prompt_en": "They ____ the house by tomorrow evening. (clean)"
+    },
+    "id": "G0082",
+    "level": "B2",
+    "pattern_en": "Subject + will + have + past participle + by + future time",
+    "register": "neutral",
+    "rule_ar": "نستخدم المستقبل التام لفعل سيكتمل قبل وقت محدد في المستقبل. تأتي كلمة الحد الزمني غالباً قبل ذلك الوقت المستقبلي.",
+    "subaxis_ar": "المستقبل",
+    "subaxis_en": "Future",
+    "tags": [
+      "future perfect",
+      "completion",
+      "by"
+    ],
+    "title_ar": "المستقبل التام",
+    "title_en": "Future Perfect"
+  },
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "Did you use to live here?",
+      "note_ar": "في السؤال مع فعل المساعدة الماضي تأتي الصيغة الأساسية من التركيب.",
+      "wrong_en": "Did you used to live here?"
+    },
+    "examples": [
+      {
+        "ar": "كنت أعيش في قرية صغيرة في الماضي.",
+        "en": "I used to live in a small village."
+      },
+      {
+        "ar": "كنا نمشي إلى المدرسة كل يوم في الماضي.",
+        "en": "We used to walk to school every day."
+      }
+    ],
+    "exercise": {
+      "answer_en": "used to",
+      "prompt_ar": "أكمل الفراغ بالتركيب المناسب للدلالة على عادة ماضية.",
+      "prompt_en": "He ____ play in this park as a child. (used to)"
+    },
+    "id": "G0083",
+    "level": "B1",
+    "pattern_en": "Subject + used to + base verb",
+    "register": "neutral",
+    "rule_ar": "نستخدم هذا التركيب لعادة أو حالة كانت قائمة في الماضي ولم تعد كذلك الآن. يأتي بعده الفعل في صورته الأساسية.",
+    "subaxis_ar": "عادات الماضي",
+    "subaxis_en": "Past Habits",
+    "tags": [
+      "used to",
+      "past habits",
+      "past states"
+    ],
+    "title_ar": "عادة أو حالة في الماضي لم تعد قائمة",
+    "title_en": "Used To for Past Habits and States"
+  },
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "I used to be shy as a child.",
+      "note_ar": "الخجل حالة ثابتة في الماضي، لذلك لا نستخدم صيغة الأفعال المتكررة.",
+      "wrong_en": "I would be shy as a child."
+    },
+    "examples": [
+      {
+        "ar": "في كل صيف، كنا نزور أجدادنا عادةً.",
+        "en": "Every summer, we would visit our grandparents."
+      },
+      {
+        "ar": "كنت خجولاً في طفولتي.",
+        "en": "I used to be shy as a child."
+      }
+    ],
+    "exercise": {
+      "answer_en": "would tell",
+      "prompt_ar": "أكمل الفراغ بالتركيب المناسب للدلالة على فعل ماضٍ متكرر.",
+      "prompt_en": "Every Friday, my father ____ us a story. (would tell)"
+    },
+    "id": "G0084",
+    "level": "B1",
+    "pattern_en": "Subject + would + base verb for repeated actions; subject + used to + base verb for states",
+    "register": "neutral",
+    "rule_ar": "نستخدم صيغة العادة المتكررة لأفعال ماضية تكررت في مناسبات معروفة، ولا نستخدمها للحالات الثابتة. للحالات الماضية نستخدم تركيب الحالة الماضية المناسب.",
+    "subaxis_ar": "عادات الماضي",
+    "subaxis_en": "Past Habits",
+    "tags": [
+      "would",
+      "used to",
+      "past habits",
+      "past states"
+    ],
+    "title_ar": "عادات ماضية متكررة وحالات ماضية",
+    "title_en": "Would for Past Habits vs Used To for States"
+  },
+  {
+    "axis_ar": "الأزمنة والجهة",
+    "axis_en": "Tenses and Aspect",
+    "common_mistake": {
+      "correct_en": "The train is about to leave.",
+      "note_ar": "لا نحذف أداة المصدر قبل الفعل الأساسي في هذا التركيب.",
+      "wrong_en": "The train is about leave."
+    },
+    "examples": [
+      {
+        "ar": "القطار على وشك المغادرة الآن.",
+        "en": "The train is about to leave."
+      },
+      {
+        "ar": "من المقرر أن يبدأ الاجتماع قريباً.",
+        "en": "The meeting is due to start soon."
+      }
+    ],
+    "exercise": {
+      "answer_en": "about to",
+      "prompt_ar": "أكمل الفراغ بالتركيب المناسب للدلالة على قرب بدء الدرس جداً.",
+      "prompt_en": "Hurry! The lesson is ____ start."
+    },
+    "id": "G0085",
+    "level": "B1",
+    "pattern_en": "Subject + am/is/are + about to / due to + base verb",
+    "register": "neutral",
+    "rule_ar": "يفيد تركيب القرب أن الفعل سيحدث فوراً أو بعد لحظات، ويفيد تركيب الموعد المقرر أن الموعد مقرر في جدول أو خطة. يأتي الفعل الأساسي بعد أداة المصدر في التركيبين.",
+    "subaxis_ar": "المستقبل القريب",
+    "subaxis_en": "Near Future",
+    "tags": [
+      "be about to",
+      "be due to",
+      "near future"
+    ],
+    "title_ar": "المستقبل القريب جداً والموعد المقرر",
+    "title_en": "Be About To and Be Due To"
+  }
+]

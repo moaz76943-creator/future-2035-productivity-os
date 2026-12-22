@@ -1,0 +1,346 @@
+[
+ {
+  "concept_en": "excited",
+  "concept_ar": "متحمس",
+  "classification": "not_verb",
+  "boundary_type": "ed_adjective",
+  "rationale_ar": "صفة بصيغة الماضي التام تصف حالة شعورية أو ناتجة؛ ليست فعلاً ماضياً في هذا المفهوم.",
+  "boundary_note_ar": "شعور بالحماس."
+ },
+ {
+  "concept_en": "surprised",
+  "concept_ar": "متفاجئ",
+  "classification": "not_verb",
+  "boundary_type": "ed_adjective",
+  "rationale_ar": "صفة بصيغة الماضي التام تصف حالة شعورية أو ناتجة؛ ليست فعلاً ماضياً في هذا المفهوم.",
+  "boundary_note_ar": "شعور بالمفاجأة."
+ },
+ {
+  "concept_en": "worried",
+  "concept_ar": "قلق",
+  "classification": "not_verb",
+  "boundary_type": "ed_adjective",
+  "rationale_ar": "صفة بصيغة الماضي التام تصف حالة شعورية أو ناتجة؛ ليست فعلاً ماضياً في هذا المفهوم.",
+  "boundary_note_ar": "حالة قلق."
+ },
+ {
+  "concept_en": "pleased",
+  "concept_ar": "مسرور",
+  "classification": "not_verb",
+  "boundary_type": "ed_adjective",
+  "rationale_ar": "صفة بصيغة الماضي التام تصف حالة شعورية أو ناتجة؛ ليست فعلاً ماضياً في هذا المفهوم.",
+  "boundary_note_ar": "رضا وسرور."
+ },
+ {
+  "concept_en": "bored",
+  "concept_ar": "ضجر",
+  "classification": "not_verb",
+  "boundary_type": "ed_adjective",
+  "rationale_ar": "صفة بصيغة الماضي التام تصف حالة شعورية أو ناتجة؛ ليست فعلاً ماضياً في هذا المفهوم.",
+  "boundary_note_ar": "شعور بالملل."
+ },
+ {
+  "concept_en": "closed",
+  "concept_ar": "مغلق",
+  "classification": "not_verb",
+  "boundary_type": "ed_adjective",
+  "rationale_ar": "صفة بصيغة الماضي التام تصف حالة شعورية أو ناتجة؛ ليست فعلاً ماضياً في هذا المفهوم.",
+  "boundary_note_ar": "حالة إغلاق ناتجة."
+ },
+ {
+  "concept_en": "crowded",
+  "concept_ar": "مزدحم",
+  "classification": "not_verb",
+  "boundary_type": "ed_adjective",
+  "rationale_ar": "صفة بصيغة الماضي التام تصف حالة شعورية أو ناتجة؛ ليست فعلاً ماضياً في هذا المفهوم.",
+  "boundary_note_ar": "حالة ازدحام مكان."
+ },
+ {
+  "concept_en": "interesting",
+  "concept_ar": "مثير للاهتمام",
+  "classification": "not_verb",
+  "boundary_type": "ing_adjective",
+  "rationale_ar": "صفة بصيغة الاستمرار تصف المسبب للشعور؛ ليست فعلاً مستمراً في هذا المفهوم.",
+  "boundary_note_ar": "يصف الشيء المسبب للاهتمام."
+ },
+ {
+  "concept_en": "exciting",
+  "concept_ar": "مثير للحماس",
+  "classification": "not_verb",
+  "boundary_type": "ing_adjective",
+  "rationale_ar": "صفة بصيغة الاستمرار تصف المسبب للشعور؛ ليست فعلاً مستمراً في هذا المفهوم.",
+  "boundary_note_ar": "يصف المسبب للحماس."
+ },
+ {
+  "concept_en": "boring",
+  "concept_ar": "ممل",
+  "classification": "not_verb",
+  "boundary_type": "ing_adjective",
+  "rationale_ar": "صفة بصيغة الاستمرار تصف المسبب للشعور؛ ليست فعلاً مستمراً في هذا المفهوم.",
+  "boundary_note_ar": "يصف المسبب للضجر."
+ },
+ {
+  "concept_en": "tiring",
+  "concept_ar": "متعب ومجهد",
+  "classification": "not_verb",
+  "boundary_type": "ing_adjective",
+  "rationale_ar": "صفة بصيغة الاستمرار تصف المسبب للشعور؛ ليست فعلاً مستمراً في هذا المفهوم.",
+  "boundary_note_ar": "يصف المسبب للتعب."
+ },
+ {
+  "concept_en": "surprising",
+  "concept_ar": "مفاجئ",
+  "classification": "not_verb",
+  "boundary_type": "ing_adjective",
+  "rationale_ar": "صفة بصيغة الاستمرار تصف المسبب للشعور؛ ليست فعلاً مستمراً في هذا المفهوم.",
+  "boundary_note_ar": "يصف المسبب للمفاجأة."
+ },
+ {
+  "concept_en": "advice",
+  "concept_ar": "نصيحة",
+  "classification": "not_verb",
+  "boundary_type": "noun_lookalike",
+  "rationale_ar": "اسم يلتبس بفعل قريب الصورة أو الصوت؛ المفهوم المسجل اسم لا فعل.",
+  "boundary_note_ar": "اسم لا يُعد؛ الفعل المقابل بصورة مختلفة."
+ },
+ {
+  "concept_en": "effect",
+  "concept_ar": "أثر / تأثير",
+  "classification": "not_verb",
+  "boundary_type": "noun_lookalike",
+  "rationale_ar": "اسم يلتبس بفعل قريب الصورة أو الصوت؛ المفهوم المسجل اسم لا فعل.",
+  "boundary_note_ar": "اسم؛ الفعل النادر بمعنى الإحداث خارج المفهوم."
+ },
+ {
+  "concept_en": "breath",
+  "concept_ar": "نَفَس",
+  "classification": "not_verb",
+  "boundary_type": "noun_lookalike",
+  "rationale_ar": "اسم يلتبس بفعل قريب الصورة أو الصوت؛ المفهوم المسجل اسم لا فعل.",
+  "boundary_note_ar": "اسم؛ الفعل المقابل بصورة مختلفة."
+ },
+ {
+  "concept_en": "cloth",
+  "concept_ar": "قماش",
+  "classification": "not_verb",
+  "boundary_type": "noun_lookalike",
+  "rationale_ar": "اسم يلتبس بفعل قريب الصورة أو الصوت؛ المفهوم المسجل اسم لا فعل.",
+  "boundary_note_ar": "اسم مادة؛ يلتبس بفعل الإلباس الرسمي الأدبي."
+ },
+ {
+  "concept_en": "choice",
+  "concept_ar": "اختيار",
+  "classification": "not_verb",
+  "boundary_type": "noun_lookalike",
+  "rationale_ar": "اسم يلتبس بفعل قريب الصورة أو الصوت؛ المفهوم المسجل اسم لا فعل.",
+  "boundary_note_ar": "اسم ناتج عن فعل الاختيار."
+ },
+ {
+  "concept_en": "success",
+  "concept_ar": "نجاح",
+  "classification": "not_verb",
+  "boundary_type": "noun_lookalike",
+  "rationale_ar": "اسم يلتبس بفعل قريب الصورة أو الصوت؛ المفهوم المسجل اسم لا فعل.",
+  "boundary_note_ar": "اسم نتيجة؛ لا يتصرف."
+ },
+ {
+  "concept_en": "arrival",
+  "concept_ar": "وصول",
+  "classification": "not_verb",
+  "boundary_type": "noun_lookalike",
+  "rationale_ar": "اسم يلتبس بفعل قريب الصورة أو الصوت؛ المفهوم المسجل اسم لا فعل.",
+  "boundary_note_ar": "اسم حدث الوصول."
+ },
+ {
+  "concept_en": "departure",
+  "concept_ar": "مغادرة",
+  "classification": "not_verb",
+  "boundary_type": "noun_lookalike",
+  "rationale_ar": "اسم يلتبس بفعل قريب الصورة أو الصوت؛ المفهوم المسجل اسم لا فعل.",
+  "boundary_note_ar": "اسم حدث المغادرة."
+ },
+ {
+  "concept_en": "able",
+  "concept_ar": "قادر",
+  "classification": "not_verb",
+  "boundary_type": "a_adjective",
+  "rationale_ar": "صفة تبدأ بحرف العلة الأول وتستعمل بعد فعل رابط غالباً؛ ليست فعلاً رغم مظهرها.",
+  "boundary_note_ar": "صفة قدرة؛ تتبع فعلاً رابطاً."
+ },
+ {
+  "concept_en": "ready",
+  "concept_ar": "جاهز",
+  "classification": "not_verb",
+  "boundary_type": "adjective",
+  "rationale_ar": "صفة تصف الاستعداد، خبرية ووصفية قبل الاسم أيضاً؛ ليست فعلاً.",
+  "boundary_note_ar": "صفة استعداد؛ تسبق الاسم أيضاً في وصف الوجبات الجاهزة ونحوها."
+ },
+ {
+  "concept_en": "afraid",
+  "concept_ar": "خائف",
+  "classification": "not_verb",
+  "boundary_type": "a_adjective",
+  "rationale_ar": "صفة تبدأ بحرف العلة الأول وتستعمل بعد فعل رابط غالباً؛ ليست فعلاً رغم مظهرها.",
+  "boundary_note_ar": "صفة خوف؛ لا تسبق الاسم عادة."
+ },
+ {
+  "concept_en": "asleep",
+  "concept_ar": "نائم",
+  "classification": "not_verb",
+  "boundary_type": "a_adjective",
+  "rationale_ar": "صفة تبدأ بحرف العلة الأول وتستعمل بعد فعل رابط غالباً؛ ليست فعلاً رغم مظهرها.",
+  "boundary_note_ar": "حالة نوم؛ صفة لا فعل."
+ },
+ {
+  "concept_en": "awake",
+  "concept_ar": "مستيقظ",
+  "classification": "not_verb",
+  "boundary_type": "a_adjective",
+  "rationale_ar": "صفة تبدأ بحرف العلة الأول وتستعمل بعد فعل رابط غالباً؛ ليست فعلاً رغم مظهرها.",
+  "boundary_note_ar": "حالة يقظة."
+ },
+ {
+  "concept_en": "alive",
+  "concept_ar": "حيّ",
+  "classification": "not_verb",
+  "boundary_type": "a_adjective",
+  "rationale_ar": "صفة تبدأ بحرف العلة الأول وتستعمل بعد فعل رابط غالباً؛ ليست فعلاً رغم مظهرها.",
+  "boundary_note_ar": "حالة حياة؛ صفة."
+ },
+ {
+  "concept_en": "alone",
+  "concept_ar": "بمفرده / وحده",
+  "classification": "not_verb",
+  "boundary_type": "a_adjective",
+  "rationale_ar": "صفة تبدأ بحرف العلة الأول وتستعمل بعد فعل رابط غالباً؛ ليست فعلاً رغم مظهرها.",
+  "boundary_note_ar": "صفة أو ظرف بحسب الموضع."
+ },
+ {
+  "concept_en": "aware",
+  "concept_ar": "مدرك / واعٍ",
+  "classification": "not_verb",
+  "boundary_type": "a_adjective",
+  "rationale_ar": "صفة تبدأ بحرف العلة الأول وتستعمل بعد فعل رابط غالباً؛ ليست فعلاً رغم مظهرها.",
+  "boundary_note_ar": "صفة إدراك يتبعها حرف جر الإدراك."
+ },
+ {
+  "concept_en": "already",
+  "concept_ar": "بالفعل / سبق أن",
+  "classification": "not_verb",
+  "boundary_type": "adverb",
+  "rationale_ar": "ظرف يعدّل فعلاً أو صفة أو جملة؛ لا يتصرف ولا يأخذ فاعلاً.",
+  "boundary_note_ar": "ظرف زمن للإتمام المبكر."
+ },
+ {
+  "concept_en": "always",
+  "concept_ar": "دائماً",
+  "classification": "not_verb",
+  "boundary_type": "adverb",
+  "rationale_ar": "ظرف يعدّل فعلاً أو صفة أو جملة؛ لا يتصرف ولا يأخذ فاعلاً.",
+  "boundary_note_ar": "ظرف تكرار كامل."
+ },
+ {
+  "concept_en": "often",
+  "concept_ar": "غالباً",
+  "classification": "not_verb",
+  "boundary_type": "adverb",
+  "rationale_ar": "ظرف يعدّل فعلاً أو صفة أو جملة؛ لا يتصرف ولا يأخذ فاعلاً.",
+  "boundary_note_ar": "ظرف تكرار."
+ },
+ {
+  "concept_en": "perhaps",
+  "concept_ar": "ربما",
+  "classification": "not_verb",
+  "boundary_type": "adverb",
+  "rationale_ar": "ظرف يعدّل فعلاً أو صفة أو جملة؛ لا يتصرف ولا يأخذ فاعلاً.",
+  "boundary_note_ar": "ظرف احتمال رسمي نسبياً."
+ },
+ {
+  "concept_en": "maybe",
+  "concept_ar": "ربما",
+  "classification": "not_verb",
+  "boundary_type": "adverb",
+  "rationale_ar": "ظرف يعدّل فعلاً أو صفة أو جملة؛ لا يتصرف ولا يأخذ فاعلاً.",
+  "boundary_note_ar": "ظرف احتمال؛ يلتبس بتركيب فعل ناقص."
+ },
+ {
+  "concept_en": "almost",
+  "concept_ar": "تقريباً / كاد",
+  "classification": "not_verb",
+  "boundary_type": "adverb",
+  "rationale_ar": "ظرف يعدّل فعلاً أو صفة أو جملة؛ لا يتصرف ولا يأخذ فاعلاً.",
+  "boundary_note_ar": "ظرف درجة يقارب الإتمام."
+ },
+ {
+  "concept_en": "quite",
+  "concept_ar": "إلى حد ما / تماماً",
+  "classification": "not_verb",
+  "boundary_type": "adverb",
+  "rationale_ar": "ظرف يعدّل فعلاً أو صفة أو جملة؛ لا يتصرف ولا يأخذ فاعلاً.",
+  "boundary_note_ar": "ظرف درجة يختلف معناه بالسياق."
+ },
+ {
+  "concept_en": "rather",
+  "concept_ar": "نوعاً ما / أفضل أن",
+  "classification": "not_verb",
+  "boundary_type": "adverb",
+  "rationale_ar": "ظرف يعدّل فعلاً أو صفة أو جملة؛ لا يتصرف ولا يأخذ فاعلاً.",
+  "boundary_note_ar": "ظرف درجة، وفي تركيب التفضيل يعني الأفضلية، ومع أداة الاختيار يعني بالأحرى."
+ },
+ {
+  "concept_en": "because",
+  "concept_ar": "لأن",
+  "classification": "not_verb",
+  "boundary_type": "connector",
+  "rationale_ar": "حرف جر أو أداة ربط؛ يصل عناصر الجملة ولا يعد فعلاً بأي تصريف.",
+  "boundary_note_ar": "أداة تعليل تتبعها جملة."
+ },
+ {
+  "concept_en": "although",
+  "concept_ar": "رغم أن",
+  "classification": "not_verb",
+  "boundary_type": "connector",
+  "rationale_ar": "حرف جر أو أداة ربط؛ يصل عناصر الجملة ولا يعد فعلاً بأي تصريف.",
+  "boundary_note_ar": "أداة تنازل تتبعها جملة."
+ },
+ {
+  "concept_en": "unless",
+  "concept_ar": "ما لم / إلا إذا",
+  "classification": "not_verb",
+  "boundary_type": "connector",
+  "rationale_ar": "حرف جر أو أداة ربط؛ يصل عناصر الجملة ولا يعد فعلاً بأي تصريف.",
+  "boundary_note_ar": "أداة شرط منفي."
+ },
+ {
+  "concept_en": "despite",
+  "concept_ar": "رغم",
+  "classification": "not_verb",
+  "boundary_type": "connector",
+  "rationale_ar": "حرف جر أو أداة ربط؛ يصل عناصر الجملة ولا يعد فعلاً بأي تصريف.",
+  "boundary_note_ar": "حرف جر يتبعه اسم أو صيغة استمرار لا جملة كاملة."
+ },
+ {
+  "concept_en": "during",
+  "concept_ar": "أثناء",
+  "classification": "not_verb",
+  "boundary_type": "connector",
+  "rationale_ar": "حرف جر أو أداة ربط؛ يصل عناصر الجملة ولا يعد فعلاً بأي تصريف.",
+  "boundary_note_ar": "حرف جر زمني يتبعه اسم."
+ },
+ {
+  "concept_en": "between",
+  "concept_ar": "بين",
+  "classification": "not_verb",
+  "boundary_type": "connector",
+  "rationale_ar": "حرف جر أو أداة ربط؛ يصل عناصر الجملة ولا يعد فعلاً بأي تصريف.",
+  "boundary_note_ar": "حرف جر لطرفين أو حدود واضحة."
+ },
+ {
+  "concept_en": "among",
+  "concept_ar": "بين / وسط",
+  "classification": "not_verb",
+  "boundary_type": "connector",
+  "rationale_ar": "حرف جر أو أداة ربط؛ يصل عناصر الجملة ولا يعد فعلاً بأي تصريف.",
+  "boundary_note_ar": "حرف جر لجماعة أو وسط."
+ }
+]

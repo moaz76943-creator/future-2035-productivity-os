@@ -1,0 +1,1711 @@
+[
+  {
+    "id": "WF0351",
+    "root_en": "recommend",
+    "root_ar": "يوصي",
+    "level": "B1",
+    "tags": [
+      "work",
+      "communication"
+    ],
+    "members": [
+      [
+        "recommend",
+        "verb",
+        "يوصي"
+      ],
+      [
+        "recommendation",
+        "noun",
+        "توصية"
+      ],
+      [
+        "recommended",
+        "adjective",
+        "موصى به"
+      ]
+    ],
+    "example_en": "I recommend this book.",
+    "example_ar": "أوصي بهذا الكتاب."
+  },
+  {
+    "id": "WF0352",
+    "root_en": "record",
+    "root_ar": "يسجّل",
+    "level": "A2",
+    "tags": [
+      "communication",
+      "technology"
+    ],
+    "members": [
+      [
+        "record",
+        "verb",
+        "يسجّل"
+      ],
+      [
+        "recording",
+        "noun",
+        "تسجيل"
+      ],
+      [
+        "recorded",
+        "adjective",
+        "مسجّل"
+      ],
+      [
+        "recorder",
+        "noun",
+        "جهاز تسجيل"
+      ]
+    ],
+    "example_en": "Please record your name here.",
+    "example_ar": "من فضلك سجّل اسمك هنا."
+  },
+  {
+    "id": "WF0353",
+    "root_en": "refuse",
+    "root_ar": "يرفض",
+    "level": "B1",
+    "tags": [
+      "communication"
+    ],
+    "members": [
+      [
+        "refuse",
+        "verb",
+        "يرفض"
+      ],
+      [
+        "refusal",
+        "noun",
+        "رفض"
+      ],
+      [
+        "refuser",
+        "noun",
+        "الرافض"
+      ]
+    ],
+    "example_en": "They refused the offer.",
+    "example_ar": "رفضوا العرض."
+  },
+  {
+    "id": "WF0354",
+    "root_en": "relax",
+    "root_ar": "يسترخي",
+    "level": "A2",
+    "tags": [
+      "health",
+      "daily"
+    ],
+    "members": [
+      [
+        "relax",
+        "verb",
+        "يسترخي"
+      ],
+      [
+        "relaxation",
+        "noun",
+        "استرخاء"
+      ],
+      [
+        "relaxed",
+        "adjective",
+        "مسترخٍ"
+      ]
+    ],
+    "example_en": "Take some time to relax after work.",
+    "example_ar": "خذ بعض الوقت للاسترخاء بعد العمل."
+  },
+  {
+    "id": "WF0355",
+    "root_en": "release",
+    "root_ar": "يُطلق",
+    "level": "B1",
+    "tags": [
+      "general"
+    ],
+    "members": [
+      [
+        "release",
+        "verb",
+        "يُطلق"
+      ],
+      [
+        "release",
+        "noun",
+        "إطلاق"
+      ],
+      [
+        "released",
+        "adjective",
+        "مُطلَق"
+      ]
+    ],
+    "example_en": "They released the bird.",
+    "example_ar": "أطلقوا الطائر."
+  },
+  {
+    "id": "WF0356",
+    "root_en": "rely",
+    "root_ar": "يعتمد",
+    "level": "B2",
+    "tags": [
+      "general",
+      "work"
+    ],
+    "members": [
+      [
+        "rely",
+        "verb",
+        "يعتمد"
+      ],
+      [
+        "reliable",
+        "adjective",
+        "موثوق"
+      ],
+      [
+        "reliability",
+        "noun",
+        "موثوقية"
+      ],
+      [
+        "reliance",
+        "noun",
+        "اعتماد"
+      ],
+      [
+        "reliably",
+        "adverb",
+        "بموثوقية"
+      ]
+    ],
+    "example_en": "We rely on clean water every day.",
+    "example_ar": "نعتمد على الماء النظيف كل يوم."
+  },
+  {
+    "id": "WF0357",
+    "root_en": "remain",
+    "root_ar": "يبقى",
+    "level": "B1",
+    "tags": [
+      "general"
+    ],
+    "members": [
+      [
+        "remain",
+        "verb",
+        "يبقى"
+      ],
+      [
+        "remainder",
+        "noun",
+        "الجزء المتبقّي"
+      ],
+      [
+        "remaining",
+        "adjective",
+        "المتبقّي"
+      ]
+    ],
+    "example_en": "Only two chairs remain in the room.",
+    "example_ar": "لم يبقَ في الغرفة إلا كرسيان."
+  },
+  {
+    "id": "WF0358",
+    "root_en": "remember",
+    "root_ar": "يتذكّر",
+    "level": "A2",
+    "tags": [
+      "mind",
+      "daily"
+    ],
+    "members": [
+      [
+        "remember",
+        "verb",
+        "يتذكّر"
+      ],
+      [
+        "remembrance",
+        "noun",
+        "ذكرى"
+      ],
+      [
+        "remembered",
+        "adjective",
+        "محفوظ في الذاكرة"
+      ]
+    ],
+    "example_en": "I remember your face.",
+    "example_ar": "أتذكّر وجهك."
+  },
+  {
+    "id": "WF0359",
+    "root_en": "structure",
+    "root_ar": "ينظّم",
+    "level": "B2",
+    "tags": [
+      "work",
+      "education"
+    ],
+    "members": [
+      [
+        "structure",
+        "verb",
+        "ينظّم"
+      ],
+      [
+        "structure",
+        "noun",
+        "بنية"
+      ],
+      [
+        "structural",
+        "adjective",
+        "هيكلي"
+      ],
+      [
+        "structured",
+        "adjective",
+        "منظّم"
+      ],
+      [
+        "structurally",
+        "adverb",
+        "من الناحية الهيكلية"
+      ]
+    ],
+    "example_en": "We need to structure the lesson well.",
+    "example_ar": "نحتاج إلى تنظيم الدرس بشكل جيد."
+  },
+  {
+    "id": "WF0360",
+    "root_en": "remove",
+    "root_ar": "يزيل",
+    "level": "B1",
+    "tags": [
+      "daily"
+    ],
+    "members": [
+      [
+        "remove",
+        "verb",
+        "يزيل"
+      ],
+      [
+        "removal",
+        "noun",
+        "إزالة"
+      ],
+      [
+        "removable",
+        "adjective",
+        "قابل للإزالة"
+      ],
+      [
+        "removed",
+        "adjective",
+        "مُزال"
+      ]
+    ],
+    "example_en": "Remove the box from the door.",
+    "example_ar": "أزل الصندوق عن الباب."
+  },
+  {
+    "id": "WF0361",
+    "root_en": "repair",
+    "root_ar": "يصلح",
+    "level": "A2",
+    "tags": [
+      "daily",
+      "work"
+    ],
+    "members": [
+      [
+        "repair",
+        "verb",
+        "يصلح"
+      ],
+      [
+        "repair",
+        "noun",
+        "إصلاح"
+      ],
+      [
+        "repairable",
+        "adjective",
+        "قابل للإصلاح"
+      ],
+      [
+        "repairer",
+        "noun",
+        "مصلّح"
+      ],
+      [
+        "repaired",
+        "adjective",
+        "مُصلَح"
+      ]
+    ],
+    "example_en": "He can repair the chair.",
+    "example_ar": "يستطيع إصلاح الكرسي."
+  },
+  {
+    "id": "WF0362",
+    "root_en": "repeat",
+    "root_ar": "يكرّر",
+    "level": "A2",
+    "tags": [
+      "education",
+      "communication"
+    ],
+    "members": [
+      [
+        "repeat",
+        "verb",
+        "يكرّر"
+      ],
+      [
+        "repetition",
+        "noun",
+        "تكرار"
+      ],
+      [
+        "repeated",
+        "adjective",
+        "متكرّر"
+      ],
+      [
+        "repeatedly",
+        "adverb",
+        "بشكل متكرّر"
+      ]
+    ],
+    "example_en": "Please repeat the question.",
+    "example_ar": "من فضلك كرّر السؤال."
+  },
+  {
+    "id": "WF0363",
+    "root_en": "replace",
+    "root_ar": "يستبدل",
+    "level": "B1",
+    "tags": [
+      "daily",
+      "work"
+    ],
+    "members": [
+      [
+        "replace",
+        "verb",
+        "يستبدل"
+      ],
+      [
+        "replacement",
+        "noun",
+        "استبدال"
+      ],
+      [
+        "replaceable",
+        "adjective",
+        "قابل للاستبدال"
+      ],
+      [
+        "irreplaceable",
+        "adjective",
+        "لا يمكن استبداله"
+      ]
+    ],
+    "example_en": "Replace the old battery with a new one.",
+    "example_ar": "استبدل البطارية القديمة بواحدة جديدة."
+  },
+  {
+    "id": "WF0364",
+    "root_en": "reply",
+    "root_ar": "يردّ",
+    "level": "A2",
+    "tags": [
+      "communication"
+    ],
+    "members": [
+      [
+        "reply",
+        "verb",
+        "يردّ"
+      ],
+      [
+        "reply",
+        "noun",
+        "ردّ"
+      ],
+      [
+        "replier",
+        "noun",
+        "المجيب"
+      ]
+    ],
+    "example_en": "She replied to my message.",
+    "example_ar": "ردّت على رسالتي."
+  },
+  {
+    "id": "WF0365",
+    "root_en": "report",
+    "root_ar": "يُبلغ",
+    "level": "B1",
+    "tags": [
+      "work",
+      "communication"
+    ],
+    "members": [
+      [
+        "report",
+        "verb",
+        "يُبلغ"
+      ],
+      [
+        "report",
+        "noun",
+        "تقرير"
+      ],
+      [
+        "reporter",
+        "noun",
+        "مراسل"
+      ],
+      [
+        "reported",
+        "adjective",
+        "مُبلَّغ عنه"
+      ]
+    ],
+    "example_en": "Report any problem to the office.",
+    "example_ar": "أبلغ المكتب عن أي مشكلة."
+  },
+  {
+    "id": "WF0366",
+    "root_en": "represent",
+    "root_ar": "يمثّل",
+    "level": "B2",
+    "tags": [
+      "work",
+      "society"
+    ],
+    "members": [
+      [
+        "represent",
+        "verb",
+        "يمثّل"
+      ],
+      [
+        "representative",
+        "noun",
+        "ممثّل"
+      ],
+      [
+        "representation",
+        "noun",
+        "تمثيل"
+      ],
+      [
+        "representative",
+        "adjective",
+        "نموذجي"
+      ]
+    ],
+    "example_en": "She represents her school in the contest.",
+    "example_ar": "تمثّل مدرستها في المسابقة."
+  },
+  {
+    "id": "WF0367",
+    "root_en": "rescue",
+    "root_ar": "ينقذ",
+    "level": "B1",
+    "tags": [
+      "safety"
+    ],
+    "members": [
+      [
+        "rescue",
+        "verb",
+        "ينقذ"
+      ],
+      [
+        "rescue",
+        "noun",
+        "إنقاذ"
+      ],
+      [
+        "rescuer",
+        "noun",
+        "منقذ"
+      ],
+      [
+        "rescued",
+        "adjective",
+        "تم إنقاذه"
+      ]
+    ],
+    "example_en": "They rescued the child from the water.",
+    "example_ar": "أنقذوا الطفل من الماء."
+  },
+  {
+    "id": "WF0368",
+    "root_en": "research",
+    "root_ar": "يبحث",
+    "level": "B1",
+    "tags": [
+      "education",
+      "science"
+    ],
+    "members": [
+      [
+        "research",
+        "verb",
+        "يبحث"
+      ],
+      [
+        "research",
+        "noun",
+        "بحث"
+      ],
+      [
+        "researcher",
+        "noun",
+        "باحث"
+      ],
+      [
+        "researched",
+        "adjective",
+        "مدروس"
+      ]
+    ],
+    "example_en": "We research new ways to save water.",
+    "example_ar": "نبحث عن طرق جديدة لتوفير الماء."
+  },
+  {
+    "id": "WF0369",
+    "root_en": "reserve",
+    "root_ar": "يحجز",
+    "level": "B1",
+    "tags": [
+      "travel",
+      "daily"
+    ],
+    "members": [
+      [
+        "reserve",
+        "verb",
+        "يحجز"
+      ],
+      [
+        "reservation",
+        "noun",
+        "حجز"
+      ],
+      [
+        "reserved",
+        "adjective",
+        "محجوز"
+      ],
+      [
+        "reserve",
+        "noun",
+        "احتياطي"
+      ]
+    ],
+    "example_en": "I reserved a table for two.",
+    "example_ar": "حجزت طاولة لشخصين."
+  },
+  {
+    "id": "WF0370",
+    "root_en": "respect",
+    "root_ar": "يحترم",
+    "level": "B1",
+    "tags": [
+      "society",
+      "communication"
+    ],
+    "members": [
+      [
+        "respect",
+        "verb",
+        "يحترم"
+      ],
+      [
+        "respect",
+        "noun",
+        "احترام"
+      ],
+      [
+        "respectful",
+        "adjective",
+        "مُحترِم"
+      ],
+      [
+        "respectable",
+        "adjective",
+        "محترم"
+      ],
+      [
+        "respectfully",
+        "adverb",
+        "باحترام"
+      ]
+    ],
+    "example_en": "Respect other people's time.",
+    "example_ar": "احترم وقت الآخرين."
+  },
+  {
+    "id": "WF0371",
+    "root_en": "respond",
+    "root_ar": "يستجيب",
+    "level": "B1",
+    "tags": [
+      "communication"
+    ],
+    "members": [
+      [
+        "respond",
+        "verb",
+        "يستجيب"
+      ],
+      [
+        "response",
+        "noun",
+        "استجابة"
+      ],
+      [
+        "responsive",
+        "adjective",
+        "متجاوب"
+      ],
+      [
+        "respondent",
+        "noun",
+        "المجيب"
+      ]
+    ],
+    "example_en": "Please respond to the email today.",
+    "example_ar": "من فضلك ردّ على البريد الإلكتروني اليوم."
+  },
+  {
+    "id": "WF0372",
+    "root_en": "rest",
+    "root_ar": "يستريح",
+    "level": "A2",
+    "tags": [
+      "health",
+      "daily"
+    ],
+    "members": [
+      [
+        "rest",
+        "verb",
+        "يستريح"
+      ],
+      [
+        "rest",
+        "noun",
+        "راحة"
+      ],
+      [
+        "restful",
+        "adjective",
+        "مريح"
+      ],
+      [
+        "restless",
+        "adjective",
+        "لا يهدأ"
+      ]
+    ],
+    "example_en": "Rest for an hour after lunch.",
+    "example_ar": "استرح لمدة ساعة بعد الغداء."
+  },
+  {
+    "id": "WF0373",
+    "root_en": "return",
+    "root_ar": "يعود",
+    "level": "A2",
+    "tags": [
+      "travel",
+      "daily"
+    ],
+    "members": [
+      [
+        "return",
+        "verb",
+        "يعود"
+      ],
+      [
+        "return",
+        "noun",
+        "عودة"
+      ],
+      [
+        "returned",
+        "adjective",
+        "عائد"
+      ],
+      [
+        "returnable",
+        "adjective",
+        "قابل للإرجاع"
+      ]
+    ],
+    "example_en": "We return home at six.",
+    "example_ar": "نعود إلى البيت في الساعة السادسة."
+  },
+  {
+    "id": "WF0374",
+    "root_en": "review",
+    "root_ar": "يراجع",
+    "level": "B1",
+    "tags": [
+      "education",
+      "work"
+    ],
+    "members": [
+      [
+        "review",
+        "verb",
+        "يراجع"
+      ],
+      [
+        "review",
+        "noun",
+        "مراجعة"
+      ],
+      [
+        "reviewer",
+        "noun",
+        "مراجِع"
+      ],
+      [
+        "reviewed",
+        "adjective",
+        "مُراجَع"
+      ]
+    ],
+    "example_en": "Review your notes before the test.",
+    "example_ar": "راجع ملاحظاتك قبل الاختبار."
+  },
+  {
+    "id": "WF0375",
+    "root_en": "reward",
+    "root_ar": "يكافئ",
+    "level": "B1",
+    "tags": [
+      "work",
+      "education"
+    ],
+    "members": [
+      [
+        "reward",
+        "verb",
+        "يكافئ"
+      ],
+      [
+        "reward",
+        "noun",
+        "مكافأة"
+      ],
+      [
+        "rewarded",
+        "adjective",
+        "مُكافَأ"
+      ]
+    ],
+    "example_en": "Good work deserves a reward.",
+    "example_ar": "العمل الجيد يستحق مكافأة."
+  },
+  {
+    "id": "WF0376",
+    "root_en": "risk",
+    "root_ar": "يخاطر",
+    "level": "B1",
+    "tags": [
+      "safety",
+      "work"
+    ],
+    "members": [
+      [
+        "risk",
+        "verb",
+        "يخاطر"
+      ],
+      [
+        "risk",
+        "noun",
+        "مخاطرة"
+      ],
+      [
+        "risky",
+        "adjective",
+        "محفوف بالمخاطر"
+      ],
+      [
+        "riskily",
+        "adverb",
+        "بمخاطرة"
+      ]
+    ],
+    "example_en": "Do not risk your health.",
+    "example_ar": "لا تخاطر بصحتك."
+  },
+  {
+    "id": "WF0377",
+    "root_en": "satisfy",
+    "root_ar": "يُرضي",
+    "level": "B2",
+    "tags": [
+      "feelings",
+      "work"
+    ],
+    "members": [
+      [
+        "satisfy",
+        "verb",
+        "يُرضي"
+      ],
+      [
+        "satisfaction",
+        "noun",
+        "رضا"
+      ],
+      [
+        "satisfied",
+        "adjective",
+        "راضٍ"
+      ],
+      [
+        "satisfying",
+        "adjective",
+        "مُرضٍ"
+      ],
+      [
+        "satisfactory",
+        "adjective",
+        "مقبول"
+      ]
+    ],
+    "example_en": "This answer should satisfy the teacher.",
+    "example_ar": "يجب أن يُرضيَ هذا الجواب المعلم."
+  },
+  {
+    "id": "WF0378",
+    "root_en": "search",
+    "root_ar": "يبحث",
+    "level": "A2",
+    "tags": [
+      "daily",
+      "technology"
+    ],
+    "members": [
+      [
+        "search",
+        "verb",
+        "يبحث"
+      ],
+      [
+        "search",
+        "noun",
+        "بحث"
+      ],
+      [
+        "searcher",
+        "noun",
+        "باحث"
+      ],
+      [
+        "searchable",
+        "adjective",
+        "قابل للبحث"
+      ]
+    ],
+    "example_en": "Search for the key in your bag.",
+    "example_ar": "ابحث عن المفتاح في حقيبتك."
+  },
+  {
+    "id": "WF0379",
+    "root_en": "select",
+    "root_ar": "يختار",
+    "level": "B1",
+    "tags": [
+      "general",
+      "education"
+    ],
+    "members": [
+      [
+        "select",
+        "verb",
+        "يختار"
+      ],
+      [
+        "selection",
+        "noun",
+        "اختيار"
+      ],
+      [
+        "selective",
+        "adjective",
+        "انتقائي"
+      ],
+      [
+        "selected",
+        "adjective",
+        "مختار"
+      ]
+    ],
+    "example_en": "Select one answer only.",
+    "example_ar": "اختر إجابة واحدة فقط."
+  },
+  {
+    "id": "WF0380",
+    "root_en": "separate",
+    "root_ar": "يفصل",
+    "level": "B2",
+    "tags": [
+      "general"
+    ],
+    "members": [
+      [
+        "separate",
+        "verb",
+        "يفصل"
+      ],
+      [
+        "separation",
+        "noun",
+        "فصل"
+      ],
+      [
+        "separate",
+        "adjective",
+        "منفصل"
+      ],
+      [
+        "separately",
+        "adverb",
+        "بشكل منفصل"
+      ],
+      [
+        "separable",
+        "adjective",
+        "قابل للفصل"
+      ]
+    ],
+    "example_en": "Separate the red cards from the blue ones.",
+    "example_ar": "افصل البطاقات الحمراء عن الزرقاء."
+  },
+  {
+    "id": "WF0381",
+    "root_en": "serve",
+    "root_ar": "يقدّم",
+    "level": "B1",
+    "tags": [
+      "food",
+      "work"
+    ],
+    "members": [
+      [
+        "serve",
+        "verb",
+        "يقدّم"
+      ],
+      [
+        "service",
+        "noun",
+        "خدمة"
+      ],
+      [
+        "servant",
+        "noun",
+        "خادم"
+      ],
+      [
+        "server",
+        "noun",
+        "نادل"
+      ]
+    ],
+    "example_en": "They serve food at noon.",
+    "example_ar": "يقدّمون الطعام في الظهر."
+  },
+  {
+    "id": "WF0382",
+    "root_en": "settle",
+    "root_ar": "يستقرّ",
+    "level": "B2",
+    "tags": [
+      "general",
+      "society"
+    ],
+    "members": [
+      [
+        "settle",
+        "verb",
+        "يستقرّ"
+      ],
+      [
+        "settlement",
+        "noun",
+        "تسوية"
+      ],
+      [
+        "settled",
+        "adjective",
+        "مستقرّ"
+      ]
+    ],
+    "example_en": "The dust will settle soon.",
+    "example_ar": "سيستقرّ الغبار بعد وقت قصير."
+  },
+  {
+    "id": "WF0383",
+    "root_en": "share",
+    "root_ar": "يشارك",
+    "level": "A2",
+    "tags": [
+      "society",
+      "communication"
+    ],
+    "members": [
+      [
+        "share",
+        "verb",
+        "يشارك"
+      ],
+      [
+        "share",
+        "noun",
+        "حصة"
+      ],
+      [
+        "sharer",
+        "noun",
+        "مشارك"
+      ],
+      [
+        "shared",
+        "adjective",
+        "مشترك"
+      ],
+      [
+        "shareable",
+        "adjective",
+        "قابل للمشاركة"
+      ]
+    ],
+    "example_en": "Share your ideas with the team.",
+    "example_ar": "شارك أفكارك مع الفريق."
+  },
+  {
+    "id": "WF0384",
+    "root_en": "sign",
+    "root_ar": "يوقّع",
+    "level": "A2",
+    "tags": [
+      "work",
+      "communication"
+    ],
+    "members": [
+      [
+        "sign",
+        "verb",
+        "يوقّع"
+      ],
+      [
+        "signature",
+        "noun",
+        "توقيع"
+      ],
+      [
+        "sign",
+        "noun",
+        "علامة"
+      ],
+      [
+        "signer",
+        "noun",
+        "موقِّع"
+      ],
+      [
+        "signed",
+        "adjective",
+        "موقَّع"
+      ]
+    ],
+    "example_en": "Sign your name at the bottom.",
+    "example_ar": "وقّع اسمك في الأسفل."
+  },
+  {
+    "id": "WF0385",
+    "root_en": "similar",
+    "root_ar": "مشابه",
+    "level": "A2",
+    "tags": [
+      "general"
+    ],
+    "members": [
+      [
+        "similar",
+        "adjective",
+        "مشابه"
+      ],
+      [
+        "similarity",
+        "noun",
+        "تشابه"
+      ],
+      [
+        "similarly",
+        "adverb",
+        "بالمثل"
+      ],
+      [
+        "dissimilar",
+        "adjective",
+        "غير مشابه"
+      ]
+    ],
+    "example_en": "These two bags are similar.",
+    "example_ar": "هاتان الحقيبتان متشابهتان."
+  },
+  {
+    "id": "WF0386",
+    "root_en": "solve",
+    "root_ar": "يحلّ",
+    "level": "B1",
+    "tags": [
+      "education",
+      "work"
+    ],
+    "members": [
+      [
+        "solve",
+        "verb",
+        "يحلّ"
+      ],
+      [
+        "solution",
+        "noun",
+        "حلّ"
+      ],
+      [
+        "solvable",
+        "adjective",
+        "قابل للحلّ"
+      ],
+      [
+        "solver",
+        "noun",
+        "من يحلّ المشكلات"
+      ],
+      [
+        "unsolved",
+        "adjective",
+        "غير محلول"
+      ]
+    ],
+    "example_en": "Can you solve this problem?",
+    "example_ar": "هل تستطيع حلّ هذه المشكلة؟"
+  },
+  {
+    "id": "WF0387",
+    "root_en": "succeed",
+    "root_ar": "ينجح",
+    "level": "B1",
+    "tags": [
+      "work",
+      "education"
+    ],
+    "members": [
+      [
+        "succeed",
+        "verb",
+        "ينجح"
+      ],
+      [
+        "success",
+        "noun",
+        "نجاح"
+      ],
+      [
+        "successful",
+        "adjective",
+        "ناجح"
+      ],
+      [
+        "successfully",
+        "adverb",
+        "بنجاح"
+      ]
+    ],
+    "example_en": "She worked hard and succeeded.",
+    "example_ar": "عملت بجدّ ونجحت."
+  },
+  {
+    "id": "WF0388",
+    "root_en": "suffer",
+    "root_ar": "يعاني",
+    "level": "B2",
+    "tags": [
+      "health",
+      "feelings"
+    ],
+    "members": [
+      [
+        "suffer",
+        "verb",
+        "يعاني"
+      ],
+      [
+        "sufferer",
+        "noun",
+        "معانٍ"
+      ],
+      [
+        "insufferable",
+        "adjective",
+        "لا يُطاق"
+      ]
+    ],
+    "example_en": "Plants suffer without water.",
+    "example_ar": "تعاني النباتات من دون الماء."
+  },
+  {
+    "id": "WF0389",
+    "root_en": "suit",
+    "root_ar": "يناسب",
+    "level": "B1",
+    "tags": [
+      "daily"
+    ],
+    "members": [
+      [
+        "suit",
+        "verb",
+        "يناسب"
+      ],
+      [
+        "suit",
+        "noun",
+        "بدلة"
+      ],
+      [
+        "suitable",
+        "adjective",
+        "مناسب"
+      ],
+      [
+        "suitability",
+        "noun",
+        "ملاءمة"
+      ],
+      [
+        "unsuitable",
+        "adjective",
+        "غير مناسب"
+      ]
+    ],
+    "example_en": "This color suits you.",
+    "example_ar": "هذا اللون يناسبك."
+  },
+  {
+    "id": "WF0390",
+    "root_en": "supply",
+    "root_ar": "يوفّر",
+    "level": "B1",
+    "tags": [
+      "work",
+      "daily"
+    ],
+    "members": [
+      [
+        "supply",
+        "verb",
+        "يوفّر"
+      ],
+      [
+        "supply",
+        "noun",
+        "إمداد"
+      ],
+      [
+        "supplier",
+        "noun",
+        "مورّد"
+      ],
+      [
+        "supplied",
+        "adjective",
+        "مُزوَّد"
+      ]
+    ],
+    "example_en": "The shop supplies fresh bread.",
+    "example_ar": "يوفّر المتجر الخبز الطازج."
+  },
+  {
+    "id": "WF0391",
+    "root_en": "suppose",
+    "root_ar": "يفترض",
+    "level": "B2",
+    "tags": [
+      "mind",
+      "communication"
+    ],
+    "members": [
+      [
+        "suppose",
+        "verb",
+        "يفترض"
+      ],
+      [
+        "supposition",
+        "noun",
+        "افتراض"
+      ],
+      [
+        "supposed",
+        "adjective",
+        "مفترض"
+      ],
+      [
+        "supposedly",
+        "adverb",
+        "كما يُفترض"
+      ]
+    ],
+    "example_en": "I suppose the train is late.",
+    "example_ar": "أفترض أن القطار متأخر."
+  },
+  {
+    "id": "WF0392",
+    "root_en": "surprise",
+    "root_ar": "يفاجئ",
+    "level": "A2",
+    "tags": [
+      "feelings"
+    ],
+    "members": [
+      [
+        "surprise",
+        "verb",
+        "يفاجئ"
+      ],
+      [
+        "surprise",
+        "noun",
+        "مفاجأة"
+      ],
+      [
+        "surprised",
+        "adjective",
+        "متفاجئ"
+      ],
+      [
+        "surprising",
+        "adjective",
+        "مفاجئ"
+      ],
+      [
+        "surprisingly",
+        "adverb",
+        "بشكل مفاجئ"
+      ]
+    ],
+    "example_en": "Her visit surprised us.",
+    "example_ar": "فاجأتنا زيارتها."
+  },
+  {
+    "id": "WF0393",
+    "root_en": "survive",
+    "root_ar": "ينجو",
+    "level": "B2",
+    "tags": [
+      "safety",
+      "nature"
+    ],
+    "members": [
+      [
+        "survive",
+        "verb",
+        "ينجو"
+      ],
+      [
+        "survival",
+        "noun",
+        "نجاة"
+      ],
+      [
+        "survivor",
+        "noun",
+        "ناجٍ"
+      ],
+      [
+        "survivable",
+        "adjective",
+        "يمكن النجاة منه"
+      ]
+    ],
+    "example_en": "Few plants survive in dry land.",
+    "example_ar": "تنجو نباتات قليلة في الأرض الجافة."
+  },
+  {
+    "id": "WF0394",
+    "root_en": "treat",
+    "root_ar": "يعالج",
+    "level": "B1",
+    "tags": [
+      "health",
+      "society"
+    ],
+    "members": [
+      [
+        "treat",
+        "verb",
+        "يعالج"
+      ],
+      [
+        "treatment",
+        "noun",
+        "علاج"
+      ],
+      [
+        "treatable",
+        "adjective",
+        "قابل للعلاج"
+      ],
+      [
+        "treated",
+        "adjective",
+        "معالَج"
+      ]
+    ],
+    "example_en": "The doctor treated the patient kindly.",
+    "example_ar": "عالج الطبيب المريض بلطف."
+  },
+  {
+    "id": "WF0395",
+    "root_en": "understand",
+    "root_ar": "يفهم",
+    "level": "B1",
+    "tags": [
+      "education",
+      "communication"
+    ],
+    "members": [
+      [
+        "understand",
+        "verb",
+        "يفهم"
+      ],
+      [
+        "understanding",
+        "noun",
+        "فهم"
+      ],
+      [
+        "understandable",
+        "adjective",
+        "يمكن فهمه"
+      ],
+      [
+        "misunderstood",
+        "adjective",
+        "أُسيء فهمه"
+      ],
+      [
+        "understandably",
+        "adverb",
+        "بشكل مفهوم"
+      ]
+    ],
+    "example_en": "I understand the question now.",
+    "example_ar": "أفهم السؤال الآن."
+  },
+  {
+    "id": "WF0396",
+    "root_en": "wonder",
+    "root_ar": "يتساءل",
+    "level": "B1",
+    "tags": [
+      "mind",
+      "feelings"
+    ],
+    "members": [
+      [
+        "wonder",
+        "verb",
+        "يتساءل"
+      ],
+      [
+        "wonder",
+        "noun",
+        "دهشة"
+      ],
+      [
+        "wonderful",
+        "adjective",
+        "رائع"
+      ],
+      [
+        "wonderfully",
+        "adverb",
+        "بشكل رائع"
+      ]
+    ],
+    "example_en": "I wonder why the shop is closed.",
+    "example_ar": "أتساءل لماذا المتجر مغلق."
+  },
+  {
+    "id": "WF0397",
+    "root_en": "worry",
+    "root_ar": "يقلق",
+    "level": "A2",
+    "tags": [
+      "feelings",
+      "health"
+    ],
+    "members": [
+      [
+        "worry",
+        "verb",
+        "يقلق"
+      ],
+      [
+        "worry",
+        "noun",
+        "قلق"
+      ],
+      [
+        "worried",
+        "adjective",
+        "قلق"
+      ],
+      [
+        "worrier",
+        "noun",
+        "كثير القلق"
+      ]
+    ],
+    "example_en": "Do not worry about the test.",
+    "example_ar": "لا تقلق بشأن الاختبار."
+  },
+  {
+    "id": "WF0398",
+    "root_en": "accept",
+    "root_ar": "يقبل",
+    "level": "A2",
+    "tags": [
+      "society",
+      "communication"
+    ],
+    "members": [
+      [
+        "accept",
+        "verb",
+        "يقبل"
+      ],
+      [
+        "acceptance",
+        "noun",
+        "قبول"
+      ],
+      [
+        "acceptable",
+        "adjective",
+        "مقبول"
+      ],
+      [
+        "accepted",
+        "adjective",
+        "معتمَد"
+      ],
+      [
+        "unacceptable",
+        "adjective",
+        "غير مقبول"
+      ]
+    ],
+    "example_en": "They accepted our invitation.",
+    "example_ar": "قبلوا دعوتنا."
+  },
+  {
+    "id": "WF0399",
+    "root_en": "admire",
+    "root_ar": "يُعجب بـ",
+    "level": "B1",
+    "tags": [
+      "feelings",
+      "society"
+    ],
+    "members": [
+      [
+        "admire",
+        "verb",
+        "يُعجب بـ"
+      ],
+      [
+        "admiration",
+        "noun",
+        "إعجاب"
+      ],
+      [
+        "admirer",
+        "noun",
+        "معجب"
+      ],
+      [
+        "admirable",
+        "adjective",
+        "جدير بالإعجاب"
+      ],
+      [
+        "admiringly",
+        "adverb",
+        "بإعجاب"
+      ]
+    ],
+    "example_en": "I admire her patience.",
+    "example_ar": "أُعجب بصبرها."
+  },
+  {
+    "id": "WF0400",
+    "root_en": "admit",
+    "root_ar": "يعترف",
+    "level": "B2",
+    "tags": [
+      "communication",
+      "society"
+    ],
+    "members": [
+      [
+        "admit",
+        "verb",
+        "يعترف"
+      ],
+      [
+        "admission",
+        "noun",
+        "اعتراف"
+      ],
+      [
+        "admittedly",
+        "adverb",
+        "من المسلّم به"
+      ],
+      [
+        "admissible",
+        "adjective",
+        "مقبول"
+      ]
+    ],
+    "example_en": "He admitted his mistake.",
+    "example_ar": "اعترف بخطئه."
+  }
+]

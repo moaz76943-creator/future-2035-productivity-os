@@ -1,0 +1,4297 @@
+{
+  "agent": "muse-agent4",
+  "cards": [
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "He goes to work by bus.",
+        "note_ar": "مع المفرد الغائب نضيف نهاية مناسبة إلى الفعل.",
+        "wrong_en": "He go to work by bus."
+      },
+      "examples": [
+        {
+          "ar": "أشرب الماء كل صباح.",
+          "en": "I drink water every morning."
+        },
+        {
+          "ar": "تمشي إلى المدرسة كل يوم.",
+          "en": "She walks to school every day."
+        }
+      ],
+      "exercise": {
+        "answer_en": "goes",
+        "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+        "prompt_en": "She ____ to work by bus every day. (go)"
+      },
+      "id": "G0061",
+      "level": "A1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + base verb / verb-s",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم المضارع البسيط للعادات والأفعال المتكررة يومياً أو عادةً. نضيف نهاية مناسبة إلى الفعل مع المفرد الغائب بحسب آخره.",
+      "subaxis_ar": "المضارع",
+      "subaxis_en": "Present",
+      "tags": [
+        "present simple",
+        "habits",
+        "routines"
+      ],
+      "title_ar": "المضارع البسيط للعادات",
+      "title_en": "Present Simple for Habits",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "The sun rises in the east.",
+        "note_ar": "الفاعل هنا مفرد غائب، لذلك يحتاج الفعل إلى نهاية مناسبة.",
+        "wrong_en": "The sun rise in the east."
+      },
+      "examples": [
+        {
+          "ar": "يغلي الماء عند درجة حرارة عالية.",
+          "en": "Water boils at a high temperature."
+        },
+        {
+          "ar": "يغادر القطار في السابعة صباحاً.",
+          "en": "The train leaves at seven in the morning."
+        }
+      ],
+      "exercise": {
+        "answer_en": "opens",
+        "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+        "prompt_en": "The shop ____ at nine every day. (open)"
+      },
+      "id": "G0062",
+      "level": "A1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + base verb / verb-s",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم المضارع البسيط للحقائق العامة والمواعيد الثابتة في الجداول. يبقى الفعل في صورته الأساسية، مع إضافة النهاية المناسبة للمفرد الغائب.",
+      "subaxis_ar": "المضارع",
+      "subaxis_en": "Present",
+      "tags": [
+        "present simple",
+        "facts",
+        "schedules"
+      ],
+      "title_ar": "المضارع البسيط للحقائق والجداول",
+      "title_en": "Present Simple for Facts and Schedules",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "I am reading a book now.",
+        "note_ar": "لا نحذف فعل الكينونة قبل الفعل المستمر.",
+        "wrong_en": "I reading a book now."
+      },
+      "examples": [
+        {
+          "ar": "أقرأ كتاباً الآن.",
+          "en": "I am reading a book now."
+        },
+        {
+          "ar": "يلعبون في الحديقة الآن.",
+          "en": "They are playing in the garden."
+        }
+      ],
+      "exercise": {
+        "answer_en": "is sleeping",
+        "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+        "prompt_en": "Look! The baby ____. (sleep)"
+      },
+      "id": "G0063",
+      "level": "A1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + am/is/are + verb-ing",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم المضارع المستمر لفعل يحدث الآن أو حول وقت الكلام. يتكون من فعل الكينونة المناسب وفعل ينتهي بالنهاية المستمرة.",
+      "subaxis_ar": "المضارع",
+      "subaxis_en": "Present",
+      "tags": [
+        "present continuous",
+        "now",
+        "actions in progress"
+      ],
+      "title_ar": "المضارع المستمر لما يحدث الآن",
+      "title_en": "Present Continuous for Actions Happening Now",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "I am meeting my friend tomorrow.",
+        "note_ar": "بعد فعل الكينونة نستخدم صيغة الفعل المستمرة كاملة.",
+        "wrong_en": "I am meet my friend tomorrow."
+      },
+      "examples": [
+        {
+          "ar": "سنقابل معلمنا غداً وفق ترتيب متفق عليه.",
+          "en": "We are meeting our teacher tomorrow."
+        },
+        {
+          "ar": "ستسافر إلى المدينة في الأسبوع القادم وفق خطة مرتبة.",
+          "en": "She is traveling to the city next week."
+        }
+      ],
+      "exercise": {
+        "answer_en": "are visiting",
+        "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+        "prompt_en": "They ____ their cousins this evening. (visit)"
+      },
+      "id": "G0064",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + am/is/are + verb-ing + future time",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم المضارع المستمر لترتيب مستقبلي محدد ومتفق عليه، وغالباً نذكر وقتاً قادماً. يفيد هذا الاستعمال أن الخطة جاهزة وليست مجرد فكرة.",
+      "subaxis_ar": "المستقبل",
+      "subaxis_en": "Future",
+      "tags": [
+        "present continuous",
+        "future arrangements",
+        "plans"
+      ],
+      "title_ar": "المضارع المستمر للترتيبات المستقبلية",
+      "title_en": "Present Continuous for Future Arrangements",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "I know the answer.",
+        "note_ar": "فعل المعرفة يصف حالة ثابتة، لذلك يأتي في المضارع البسيط.",
+        "wrong_en": "I am knowing the answer."
+      },
+      "examples": [
+        {
+          "ar": "أعرف الإجابة.",
+          "en": "I know the answer."
+        },
+        {
+          "ar": "تحتاج إلى دفتر جديد.",
+          "en": "She needs a new notebook."
+        }
+      ],
+      "exercise": {
+        "answer_en": "understand",
+        "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+        "prompt_en": "I ____ this lesson very well. (understand)"
+      },
+      "id": "G0065",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + stative verb in present simple",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "بعض الأفعال تصف حالة أو شعوراً أو معرفة، ولا نستخدمها عادةً في الصيغة المستمرة. نستخدم معها المضارع البسيط حتى عند الكلام عن الوقت الحاضر.",
+      "subaxis_ar": "المضارع",
+      "subaxis_en": "Present",
+      "tags": [
+        "stative verbs",
+        "present simple",
+        "states"
+      ],
+      "title_ar": "أفعال الحالة دون صيغة مستمرة",
+      "title_en": "Stative Verbs Without the Continuous",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "He played football yesterday.",
+        "note_ar": "وجود وقت ماضٍ محدد يتطلب صيغة الماضي من الفعل.",
+        "wrong_en": "He play football yesterday."
+      },
+      "examples": [
+        {
+          "ar": "زرنا أجدادنا أمس.",
+          "en": "We visited our grandparents yesterday."
+        },
+        {
+          "ar": "نظف غرفته الليلة الماضية.",
+          "en": "He cleaned his room last night."
+        }
+      ],
+      "exercise": {
+        "answer_en": "finished",
+        "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+        "prompt_en": "She ____ her homework last night. (finish)"
+      },
+      "id": "G0066",
+      "level": "A1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + verb-ed",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم الماضي البسيط لفعل اكتمل في وقت ماضٍ محدد. تنتهي الأفعال المنتظمة بنهاية الماضي المعتادة.",
+      "subaxis_ar": "الماضي",
+      "subaxis_en": "Past",
+      "tags": [
+        "past simple",
+        "regular verbs",
+        "finished actions"
+      ],
+      "title_ar": "الماضي البسيط مع الأفعال المنتظمة",
+      "title_en": "Past Simple with Regular Verbs",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "I went to school yesterday.",
+        "note_ar": "هذا الفعل غير منتظم، وصورة ماضيه مختلفة تماماً.",
+        "wrong_en": "I goed to school yesterday."
+      },
+      "examples": [
+        {
+          "ar": "ذهبت إلى السوق أمس.",
+          "en": "I went to the market yesterday."
+        },
+        {
+          "ar": "رأوا شجرة طويلة في الحديقة.",
+          "en": "They saw a tall tree in the park."
+        }
+      ],
+      "exercise": {
+        "answer_en": "ate",
+        "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+        "prompt_en": "We ____ bread and cheese this morning. (eat)"
+      },
+      "id": "G0067",
+      "level": "A1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + irregular past form",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "بعض الأفعال لا تأخذ نهاية الماضي المعتادة، بل تتغير صورتها تماماً في الماضي. نحفظ صورة الماضي لكل فعل غير منتظم كما هي.",
+      "subaxis_ar": "الماضي",
+      "subaxis_en": "Past",
+      "tags": [
+        "past simple",
+        "irregular verbs",
+        "finished actions"
+      ],
+      "title_ar": "الماضي البسيط مع الأفعال غير المنتظمة",
+      "title_en": "Past Simple with Irregular Verbs",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "I was cooking when the phone rang.",
+        "note_ar": "بعد فعل الكينونة في الماضي نستخدم صيغة الفعل المستمرة.",
+        "wrong_en": "I was cook when the phone rang."
+      },
+      "examples": [
+        {
+          "ar": "كنت أطبخ عندما رن الهاتف.",
+          "en": "I was cooking when the phone rang."
+        },
+        {
+          "ar": "كنا نمشي عندما بدأ المطر.",
+          "en": "We were walking when the rain started."
+        }
+      ],
+      "exercise": {
+        "answer_en": "was studying",
+        "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+        "prompt_en": "She ____ when I arrived. (study)"
+      },
+      "id": "G0068",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + was/were + verb-ing + when + past simple",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم الماضي المستمر لفعل كان جارياً في الماضي، والماضي البسيط لحدث قصير قاطعه. يوضح هذا التركيب خلفية الحدث ولحظة المقاطعة.",
+      "subaxis_ar": "الماضي",
+      "subaxis_en": "Past",
+      "tags": [
+        "past continuous",
+        "interruption",
+        "past simple"
+      ],
+      "title_ar": "الماضي المستمر لفعل قاطعه حدث",
+      "title_en": "Past Continuous Interrupted by an Event",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "While I was reading, he was writing.",
+        "note_ar": "الفعلان المتوازيان يحتاجان إلى الصيغة المستمرة بعد فعل الكينونة.",
+        "wrong_en": "While I was read, he was writing."
+      },
+      "examples": [
+        {
+          "ar": "بينما كنت أقرأ، كان أخي يكتب.",
+          "en": "While I was reading, my brother was writing."
+        },
+        {
+          "ar": "بينما كانوا يلعبون، كنا نعد الغداء.",
+          "en": "While they were playing, we were preparing lunch."
+        }
+      ],
+      "exercise": {
+        "answer_en": "was reading",
+        "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+        "prompt_en": "While she was drawing, I ____. (read)"
+      },
+      "id": "G0069",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "While + subject + was/were + verb-ing, subject + was/were + verb-ing",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم الماضي المستمر لفعلين كانا يحدثان في الوقت نفسه في الماضي. تربط أداة التزامن بين الفعلين وتوضح توازيهما.",
+      "subaxis_ar": "الماضي",
+      "subaxis_en": "Past",
+      "tags": [
+        "past continuous",
+        "parallel actions",
+        "while"
+      ],
+      "title_ar": "الماضي المستمر لأفعال متوازية",
+      "title_en": "Past Continuous for Parallel Actions",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "I have visited a large library.",
+        "note_ar": "بعد فعل المساعدة نستخدم التصريف الثالث للفعل.",
+        "wrong_en": "I have visit a large library."
+      },
+      "examples": [
+        {
+          "ar": "لقد زرت مكتبة كبيرة من قبل.",
+          "en": "I have visited a large library."
+        },
+        {
+          "ar": "لقد جربت هذا الطعام الصحي من قبل.",
+          "en": "She has tried this healthy food."
+        }
+      ],
+      "exercise": {
+        "answer_en": "has seen",
+        "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+        "prompt_en": "He ____ a camel before. (see)"
+      },
+      "id": "G0070",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + have/has + past participle",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم المضارع التام للكلام عن خبرة حدثت في وقت غير محدد قبل الآن. المهم هو حدوث الخبرة، لا وقتها الدقيق.",
+      "subaxis_ar": "المضارع التام",
+      "subaxis_en": "Present Perfect",
+      "tags": [
+        "present perfect",
+        "experience",
+        "past participle"
+      ],
+      "title_ar": "المضارع التام للخبرات",
+      "title_en": "Present Perfect for Experience",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "I have lost my keys.",
+        "note_ar": "نحتاج إلى التصريف الثالث بعد فعل المساعدة.",
+        "wrong_en": "I have lose my keys."
+      },
+      "examples": [
+        {
+          "ar": "لقد فقدت مفاتيحي، لذلك لا أستطيع فتح الباب الآن.",
+          "en": "I have lost my keys, so I cannot open the door."
+        },
+        {
+          "ar": "لقد أنهت واجبها، لذلك هي متفرغة الآن.",
+          "en": "She has finished her homework, so she is free now."
+        }
+      ],
+      "exercise": {
+        "answer_en": "have cleaned",
+        "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+        "prompt_en": "We ____ the window, so the room is bright now. (clean)"
+      },
+      "id": "G0071",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + have/has + past participle",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم المضارع التام لفعل ماضٍ له نتيجة واضحة الآن. التركيز هنا على أثر الفعل في الحاضر، لا على وقت حدوثه.",
+      "subaxis_ar": "المضارع التام",
+      "subaxis_en": "Present Perfect",
+      "tags": [
+        "present perfect",
+        "recent result",
+        "present effect"
+      ],
+      "title_ar": "المضارع التام لنتيجة حديثة",
+      "title_en": "Present Perfect for a Recent Result",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "I saw him yesterday.",
+        "note_ar": "الوقت الماضي المحدد والمنتهي يتطلب الماضي البسيط.",
+        "wrong_en": "I have seen him yesterday."
+      },
+      "examples": [
+        {
+          "ar": "رأيت صديقي أمس.",
+          "en": "I saw my friend yesterday."
+        },
+        {
+          "ar": "لقد رأيت صديقي اليوم.",
+          "en": "I have seen my friend today."
+        }
+      ],
+      "exercise": {
+        "answer_en": "went",
+        "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+        "prompt_en": "They ____ to the park last week. (go)"
+      },
+      "id": "G0072",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Past simple + finished time / have/has + past participle",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم الماضي البسيط مع وقت ماضٍ محدد ومنتهٍ، ونستخدم المضارع التام عندما لا نحدد الوقت أو يتصل الوقت بالحاضر. علامة الوقت تساعدنا على الاختيار الصحيح.",
+      "subaxis_ar": "المضارع التام",
+      "subaxis_en": "Present Perfect",
+      "tags": [
+        "present perfect",
+        "past simple",
+        "time markers"
+      ],
+      "title_ar": "المضارع التام والماضي البسيط مع علامات الوقت",
+      "title_en": "Present Perfect vs Past Simple Time Markers",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "We have lived here for three years.",
+        "note_ar": "طول الفترة يحتاج إلى كلمة المدة، لا كلمة نقطة البداية.",
+        "wrong_en": "We have lived here since three years."
+      },
+      "examples": [
+        {
+          "ar": "نعيش هنا منذ ثلاث سنوات.",
+          "en": "We have lived here for three years."
+        },
+        {
+          "ar": "تعمل هنا منذ العام الماضي.",
+          "en": "She has worked here since last year."
+        }
+      ],
+      "exercise": {
+        "answer_en": "since",
+        "prompt_ar": "أكمل الفراغ بالكلمة المناسبة للدلالة على نقطة البداية.",
+        "prompt_en": "I have known him ____ last summer."
+      },
+      "id": "G0073",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + have/has + past participle + for + duration / since + starting point",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم كلمة المدة قبل طول الفترة، ونستخدم كلمة البداية قبل نقطة زمنية محددة. يرتبط الاستعمالان غالباً بالمضارع التام.",
+      "subaxis_ar": "المضارع التام",
+      "subaxis_en": "Present Perfect",
+      "tags": [
+        "present perfect",
+        "for",
+        "since",
+        "duration"
+      ],
+      "title_ar": "المدة ونقطة البداية مع المضارع التام",
+      "title_en": "For and Since with the Present Perfect",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "I have not finished yet.",
+        "note_ar": "في النفي نستخدم كلمة الانتظار في نهاية الجملة.",
+        "wrong_en": "I have not finished already."
+      },
+      "examples": [
+        {
+          "ar": "لقد أنهيت درسي بالفعل.",
+          "en": "I have already finished my lesson."
+        },
+        {
+          "ar": "لقد وصلت إلى البيت قبل قليل.",
+          "en": "She has just arrived home."
+        }
+      ],
+      "exercise": {
+        "accepted_answers": [
+          "yet",
+          "already"
+        ],
+        "answer_en": "yet",
+        "prompt_ar": "أكمل الفراغ بالكلمة المناسبة في نهاية السؤال.",
+        "prompt_en": "Have you eaten lunch ____?"
+      },
+      "id": "G0074",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + have/has + already/just + past participle; have/has not + past participle + yet",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "تفيد كلمة الإتمام المبكر أن الفعل حدث قبل المتوقع، وتفيد كلمة الحداثة أنه حدث قبل قليل. تأتي كلمة الانتظار غالباً في النفي والسؤال للدلالة على فعل لم يحدث حتى الآن.",
+      "subaxis_ar": "المضارع التام",
+      "subaxis_en": "Present Perfect",
+      "tags": [
+        "present perfect",
+        "already",
+        "yet",
+        "just"
+      ],
+      "title_ar": "كلمات الإتمام والحداثة مع المضارع التام",
+      "title_en": "Already, Yet, and Just",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "I have been studying since the morning.",
+        "note_ar": "الفعل الذي بدأ في الماضي وما زال مستمراً يحتاج إلى صيغة تامة مستمرة.",
+        "wrong_en": "I am studying since the morning."
+      },
+      "examples": [
+        {
+          "ar": "أدرس منذ ساعتين وما زلت أدرس.",
+          "en": "I have been studying for two hours."
+        },
+        {
+          "ar": "يمطر منذ الصباح وما زال المطر مستمراً.",
+          "en": "It has been raining since the morning."
+        }
+      ],
+      "exercise": {
+        "answer_en": "have been waiting",
+        "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+        "prompt_en": "They ____ for the bus for twenty minutes. (wait)"
+      },
+      "id": "G0075",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + have/has + been + verb-ing + for/since",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم المضارع التام المستمر لفعل بدأ في الماضي وما زال مستمراً أو ترك أثراً الآن. نركز به على مدة الفعل واستمراره.",
+      "subaxis_ar": "المضارع التام",
+      "subaxis_en": "Present Perfect",
+      "tags": [
+        "present perfect continuous",
+        "duration",
+        "for",
+        "since"
+      ],
+      "title_ar": "المضارع التام المستمر للمدة",
+      "title_en": "Present Perfect Continuous for Duration",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "After I had gone home, I rested.",
+        "note_ar": "بعد فعل المساعدة في الماضي نستخدم التصريف الثالث.",
+        "wrong_en": "After I had went home, I rested."
+      },
+      "examples": [
+        {
+          "ar": "كان القطار قد غادر قبل أن نصل.",
+          "en": "The train had left before we arrived."
+        },
+        {
+          "ar": "كانت قد أنهت عملها قبل العشاء.",
+          "en": "She had finished her work before dinner."
+        }
+      ],
+      "exercise": {
+        "answer_en": "had eaten",
+        "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+        "prompt_en": "We ____ lunch before they came. (eat)"
+      },
+      "id": "G0076",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + had + past participle",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم الماضي التام لحدث وقع قبل حدث آخر في الماضي. يساعدنا على ترتيب الأحداث الماضية بوضوح.",
+      "subaxis_ar": "الماضي التام",
+      "subaxis_en": "Past Perfect",
+      "tags": [
+        "past perfect",
+        "earlier past",
+        "sequence"
+      ],
+      "title_ar": "الماضي التام لحدث أسبق في الماضي",
+      "title_en": "Past Perfect for the Earlier Past",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "We had been waiting for an hour.",
+        "note_ar": "بعد صيغة الكينونة التامة نستخدم الفعل بصيغته المستمرة.",
+        "wrong_en": "We had been wait for an hour."
+      },
+      "examples": [
+        {
+          "ar": "كنا ننتظر منذ ساعة قبل أن تأتي الحافلة.",
+          "en": "We had been waiting for an hour before the bus came."
+        },
+        {
+          "ar": "كان يعمل طوال الصباح، لذلك كان متعباً.",
+          "en": "He had been working all morning, so he was tired."
+        }
+      ],
+      "exercise": {
+        "answer_en": "had been walking",
+        "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+        "prompt_en": "She ____ for a long time before she rested. (walk)"
+      },
+      "id": "G0077",
+      "level": "B2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + had + been + verb-ing",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم الماضي التام المستمر لفعل استمر مدة قبل حدث ماضٍ آخر. يبرز هذا الزمن طول الفترة السابقة وأثرها أحياناً.",
+      "subaxis_ar": "الماضي التام",
+      "subaxis_en": "Past Perfect",
+      "tags": [
+        "past perfect continuous",
+        "duration",
+        "earlier past"
+      ],
+      "title_ar": "الماضي التام المستمر",
+      "title_en": "Past Perfect Continuous",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "I will help you.",
+        "note_ar": "لا نضع أداة المصدر بين فعل المستقبل والفعل الأساسي.",
+        "wrong_en": "I will to help you."
+      },
+      "examples": [
+        {
+          "ar": "سأساعدك في حمل هذه الحقيبة.",
+          "en": "I will help you with this bag."
+        },
+        {
+          "ar": "سأفتح النافذة الآن.",
+          "en": "I will open the window now."
+        }
+      ],
+      "exercise": {
+        "answer_en": "will help",
+        "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+        "prompt_en": "Do not worry. I ____ you. (help)"
+      },
+      "id": "G0078",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + will + base verb",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم صيغة المستقبل البسيطة لقرار نتخذه فوراً عند الكلام، مثل عرض المساعدة. يأتي الفعل بعدها في صورته الأساسية مباشرةً.",
+      "subaxis_ar": "المستقبل",
+      "subaxis_en": "Future",
+      "tags": [
+        "will",
+        "future",
+        "spontaneous decisions",
+        "offers"
+      ],
+      "title_ar": "قرارات فورية عند الكلام",
+      "title_en": "Will for Spontaneous Decisions",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "I am going to study tonight.",
+        "note_ar": "لا نحذف فعل الكينونة من تركيب النية.",
+        "wrong_en": "I going to study tonight."
+      },
+      "examples": [
+        {
+          "ar": "أنوي أن أدرس الليلة وفق خطة مقررة.",
+          "en": "I am going to study tonight."
+        },
+        {
+          "ar": "انظر إلى الغيوم الداكنة، يبدو أن المطر قادم.",
+          "en": "Look at the dark clouds. It is going to rain."
+        }
+      ],
+      "exercise": {
+        "answer_en": "are going to visit",
+        "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+        "prompt_en": "We ____ our grandparents this weekend. (visit)"
+      },
+      "id": "G0079",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + am/is/are + going to + base verb",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم تركيب النية للخطط المقررة من قبل، ولتوقع مبني على دليل حاضر. يحتاج التركيب إلى فعل الكينونة المناسب قبل الفعل الأساسي.",
+      "subaxis_ar": "المستقبل",
+      "subaxis_en": "Future",
+      "tags": [
+        "going to",
+        "future plans",
+        "predictions"
+      ],
+      "title_ar": "الخطط والتوقعات القريبة",
+      "title_en": "Going To for Plans and Predictions",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "The bus leaves at eight tomorrow.",
+        "note_ar": "في جدول ثابت نستخدم المضارع البسيط مع نهاية الفعل المناسبة.",
+        "wrong_en": "The bus will leaves at eight tomorrow."
+      },
+      "examples": [
+        {
+          "ar": "تغادر الحافلة في الثامنة غداً وفق الجدول.",
+          "en": "The bus leaves at eight tomorrow."
+        },
+        {
+          "ar": "يبدأ الدرس في العاشرة يوم الاثنين القادم وفق الجدول.",
+          "en": "The lesson starts at ten next Monday."
+        }
+      ],
+      "exercise": {
+        "answer_en": "arrives",
+        "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+        "prompt_en": "The train ____ at six tomorrow morning. (arrive)"
+      },
+      "id": "G0080",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + base verb / verb-s + future time",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم المضارع البسيط لمواعيد مستقبلية ثابتة في جدول رسمي، مثل مواعيد النقل والدروس. يعطي هذا الاستعمال إحساساً بأن الموعد ثابت ومقرر.",
+      "subaxis_ar": "المستقبل",
+      "subaxis_en": "Future",
+      "tags": [
+        "present simple",
+        "future timetables",
+        "schedules"
+      ],
+      "title_ar": "المضارع البسيط لجداول المستقبل",
+      "title_en": "Present Simple for Future Timetables",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "We will be traveling tomorrow.",
+        "note_ar": "بعد صيغة الكينونة المستقبلية نستخدم الفعل بصيغته المستمرة.",
+        "wrong_en": "We will be travel tomorrow."
+      },
+      "examples": [
+        {
+          "ar": "في مثل هذا الوقت غداً، سنكون في أثناء السفر.",
+          "en": "At this time tomorrow, we will be traveling."
+        },
+        {
+          "ar": "ستكون في أثناء الدراسة في الثامنة الليلة.",
+          "en": "She will be studying at eight tonight."
+        }
+      ],
+      "exercise": {
+        "answer_en": "will be eating",
+        "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+        "prompt_en": "At noon tomorrow, I ____ lunch. (eat)"
+      },
+      "id": "G0081",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + will + be + verb-ing",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم المستقبل المستمر لفعل سيكون جارياً في لحظة محددة في المستقبل. نركز به على استمرار الفعل حول ذلك الوقت.",
+      "subaxis_ar": "المستقبل",
+      "subaxis_en": "Future",
+      "tags": [
+        "future continuous",
+        "future in progress"
+      ],
+      "title_ar": "المستقبل المستمر",
+      "title_en": "Future Continuous",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "I will have finished by Friday.",
+        "note_ar": "بعد فعل المساعدة التام نستخدم التصريف الثالث.",
+        "wrong_en": "I will have finish by Friday."
+      },
+      "examples": [
+        {
+          "ar": "سأكون قد أنهيت عملي بحلول يوم الجمعة.",
+          "en": "I will have finished my work by Friday."
+        },
+        {
+          "ar": "ستكون قد قرأت الكتاب بحلول نهاية الأسبوع.",
+          "en": "She will have read the book by the end of the week."
+        }
+      ],
+      "exercise": {
+        "answer_en": "will have cleaned",
+        "prompt_ar": "أكمل الفراغ بالصيغة الصحيحة للفعل المذكور بين القوسين.",
+        "prompt_en": "They ____ the house by tomorrow evening. (clean)"
+      },
+      "id": "G0082",
+      "level": "B2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + will + have + past participle + by + future time",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم المستقبل التام لفعل سيكتمل قبل وقت محدد في المستقبل. تأتي كلمة الحد الزمني غالباً قبل ذلك الوقت المستقبلي.",
+      "subaxis_ar": "المستقبل",
+      "subaxis_en": "Future",
+      "tags": [
+        "future perfect",
+        "completion",
+        "by"
+      ],
+      "title_ar": "المستقبل التام",
+      "title_en": "Future Perfect",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "Did you use to live here?",
+        "note_ar": "في السؤال مع فعل المساعدة الماضي تأتي الصيغة الأساسية من التركيب.",
+        "wrong_en": "Did you used to live here?"
+      },
+      "examples": [
+        {
+          "ar": "كنت أعيش في قرية صغيرة في الماضي.",
+          "en": "I used to live in a small village."
+        },
+        {
+          "ar": "كنا نمشي إلى المدرسة كل يوم في الماضي.",
+          "en": "We used to walk to school every day."
+        }
+      ],
+      "exercise": {
+        "answer_en": "used to",
+        "prompt_ar": "أكمل الفراغ بالتركيب المناسب للدلالة على عادة ماضية.",
+        "prompt_en": "He ____ play in this park as a child. (used to)"
+      },
+      "id": "G0083",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + used to + base verb",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم هذا التركيب لعادة أو حالة كانت قائمة في الماضي ولم تعد كذلك الآن. يأتي بعده الفعل في صورته الأساسية.",
+      "subaxis_ar": "عادات الماضي",
+      "subaxis_en": "Past Habits",
+      "tags": [
+        "used to",
+        "past habits",
+        "past states"
+      ],
+      "title_ar": "عادة أو حالة في الماضي لم تعد قائمة",
+      "title_en": "Used To for Past Habits and States",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "I used to be shy as a child.",
+        "note_ar": "الخجل حالة ثابتة في الماضي، لذلك لا نستخدم صيغة الأفعال المتكررة.",
+        "wrong_en": "I would be shy as a child."
+      },
+      "examples": [
+        {
+          "ar": "في كل صيف، كنا نزور أجدادنا عادةً.",
+          "en": "Every summer, we would visit our grandparents."
+        },
+        {
+          "ar": "كنت خجولاً في طفولتي.",
+          "en": "I used to be shy as a child."
+        }
+      ],
+      "exercise": {
+        "answer_en": "would tell",
+        "prompt_ar": "أكمل الفراغ بالتركيب المناسب للدلالة على فعل ماضٍ متكرر.",
+        "prompt_en": "Every Friday, my father ____ us a story. (would tell)"
+      },
+      "id": "G0084",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + would + base verb for repeated actions; subject + used to + base verb for states",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم صيغة العادة المتكررة لأفعال ماضية تكررت في مناسبات معروفة، ولا نستخدمها للحالات الثابتة. للحالات الماضية نستخدم تركيب الحالة الماضية المناسب.",
+      "subaxis_ar": "عادات الماضي",
+      "subaxis_en": "Past Habits",
+      "tags": [
+        "would",
+        "used to",
+        "past habits",
+        "past states"
+      ],
+      "title_ar": "عادات ماضية متكررة وحالات ماضية",
+      "title_en": "Would for Past Habits vs Used To for States",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأزمنة والجهة",
+      "axis_en": "Tenses and Aspect",
+      "common_mistake": {
+        "correct_en": "The train is about to leave.",
+        "note_ar": "لا نحذف أداة المصدر قبل الفعل الأساسي في هذا التركيب.",
+        "wrong_en": "The train is about leave."
+      },
+      "examples": [
+        {
+          "ar": "القطار على وشك المغادرة الآن.",
+          "en": "The train is about to leave."
+        },
+        {
+          "ar": "من المقرر أن يبدأ الاجتماع قريباً.",
+          "en": "The meeting is due to start soon."
+        }
+      ],
+      "exercise": {
+        "answer_en": "about to",
+        "prompt_ar": "أكمل الفراغ بالتركيب المناسب للدلالة على قرب بدء الدرس جداً.",
+        "prompt_en": "Hurry! The lesson is ____ start."
+      },
+      "id": "G0085",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + am/is/are + about to / due to + base verb",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "يفيد تركيب القرب أن الفعل سيحدث فوراً أو بعد لحظات، ويفيد تركيب الموعد المقرر أن الموعد مقرر في جدول أو خطة. يأتي الفعل الأساسي بعد أداة المصدر في التركيبين.",
+      "subaxis_ar": "المستقبل القريب",
+      "subaxis_en": "Near Future",
+      "tags": [
+        "be about to",
+        "be due to",
+        "near future"
+      ],
+      "title_ar": "المستقبل القريب جداً والموعد المقرر",
+      "title_en": "Be About To and Be Due To",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأفعال الناقصة",
+      "axis_en": "Modal verbs",
+      "common_mistake": {
+        "correct_en": "He can drive a car.",
+        "note_ar": "لا نضع أداة المصدر قبل الفعل الذي يأتي بعد فعل القدرة.",
+        "wrong_en": "He can to drive a car."
+      },
+      "examples": [
+        {
+          "ar": "تستطيع سارة السباحة جيداً.",
+          "en": "Sara can swim very well."
+        },
+        {
+          "ar": "نستطيع إنهاء التقرير اليوم.",
+          "en": "We can finish the report today."
+        }
+      ],
+      "exercise": {
+        "answer_en": "can",
+        "prompt_ar": "أكمل الجملة بفعل يدل على القدرة في الحاضر.",
+        "prompt_en": "My brother ____ speak three languages."
+      },
+      "id": "G0086",
+      "level": "A1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + can + base verb",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم هذا الفعل للتعبير عن القدرة أو الإمكان في الحاضر. يأتي بعده الفعل الأساسي دون أي إضافة، ولا يتغير شكله مع اختلاف الفاعل.",
+      "subaxis_ar": "القدرة في الحاضر",
+      "subaxis_en": "Present ability",
+      "tags": [
+        "modals",
+        "can",
+        "ability"
+      ],
+      "title_ar": "القدرة في الحاضر",
+      "title_en": "Can for ability",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأفعال الناقصة",
+      "axis_en": "Modal verbs",
+      "common_mistake": {
+        "correct_en": "Could you help me, please?",
+        "note_ar": "يأتي الفعل الأساسي مباشرةً بعد فعل الطلب المهذب دون أداة مصدر.",
+        "wrong_en": "Could you to help me, please?"
+      },
+      "examples": [
+        {
+          "ar": "عندما كنت في العاشرة، كنت أستطيع ركوب الدراجة.",
+          "en": "When I was ten, I could ride a bicycle."
+        },
+        {
+          "ar": "هل يمكنك فتح النافذة من فضلك؟",
+          "en": "Could you open the window, please?"
+        }
+      ],
+      "exercise": {
+        "accepted_answers": [
+          "Could",
+          "Can"
+        ],
+        "answer_en": "Could",
+        "prompt_ar": "أكمل السؤال بصيغة طلب مهذبة.",
+        "prompt_en": "____ you pass me the salt, please?"
+      },
+      "id": "G0087",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + could + base verb / Could you + base verb + ?",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم هذا الفعل للتعبير عن قدرة كانت موجودة في الماضي. ونستخدمه أيضاً لطلب شيء بأسلوب مهذب، ويأتي بعده الفعل الأساسي دون إضافة.",
+      "subaxis_ar": "القدرة الماضية والطلب المهذب",
+      "subaxis_en": "Past ability and polite requests",
+      "tags": [
+        "modals",
+        "could",
+        "past ability",
+        "polite requests"
+      ],
+      "title_ar": "القدرة في الماضي والطلب المهذب",
+      "title_en": "Could for past ability and polite requests",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأفعال الناقصة",
+      "axis_en": "Modal verbs",
+      "common_mistake": {
+        "correct_en": "She might come tomorrow.",
+        "note_ar": "لا نضيف حرفاً إلى نهاية الفعل الذي يأتي بعد فعل الاحتمال.",
+        "wrong_en": "She might comes tomorrow."
+      },
+      "examples": [
+        {
+          "ar": "قد تمطر هذا المساء.",
+          "en": "It may rain this evening."
+        },
+        {
+          "ar": "قد يصلون متأخرين بسبب حركة المرور.",
+          "en": "They might arrive late because of the traffic."
+        }
+      ],
+      "exercise": {
+        "accepted_answers": [
+          "may",
+          "might"
+        ],
+        "answer_en": "may",
+        "prompt_ar": "أكمل الجملة بفعل يدل على احتمال غير مؤكد.",
+        "prompt_en": "Take an umbrella. It ____ rain later."
+      },
+      "id": "G0088",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + may/might + base verb",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم هذين الفعلين عندما يكون حدوث الشيء ممكناً لكنه غير مؤكد. الثاني يدل غالباً على احتمال أضعف من الأول، ويأتي بعدهما الفعل الأساسي.",
+      "subaxis_ar": "الاحتمال",
+      "subaxis_en": "Possibility",
+      "tags": [
+        "modals",
+        "may",
+        "might",
+        "possibility"
+      ],
+      "title_ar": "الاحتمال في الحاضر والمستقبل",
+      "title_en": "May and might for possibility",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأفعال الناقصة",
+      "axis_en": "Modal verbs",
+      "common_mistake": {
+        "correct_en": "You must stop at the red light.",
+        "note_ar": "لا نضع أداة المصدر بين فعل الإلزام والفعل الأساسي.",
+        "wrong_en": "You must to stop at the red light."
+      },
+      "examples": [
+        {
+          "ar": "يجب عليك ارتداء خوذة في هذا الموقع.",
+          "en": "You must wear a helmet on this site."
+        },
+        {
+          "ar": "يجب على الطلاب إحضار بطاقات الهوية.",
+          "en": "Students must bring their identity cards."
+        }
+      ],
+      "exercise": {
+        "accepted_answers": [
+          "must",
+          "have to"
+        ],
+        "answer_en": "must",
+        "prompt_ar": "أكمل الجملة بفعل يدل على إلزام قوي.",
+        "prompt_en": "Drivers ____ stop when the light is red."
+      },
+      "id": "G0089",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + must + base verb",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم هذا الفعل عندما يكون الشيء ضرورياً أو إلزامياً بقوة. يأتي بعده الفعل الأساسي دون إضافة، ولا يتغير شكله مع الفاعل.",
+      "subaxis_ar": "الإلزام",
+      "subaxis_en": "Obligation",
+      "tags": [
+        "modals",
+        "must",
+        "obligation"
+      ],
+      "title_ar": "الإلزام القوي",
+      "title_en": "Must for obligation",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأفعال الناقصة",
+      "axis_en": "Modal verbs",
+      "common_mistake": {
+        "correct_en": "She has to work on Saturday.",
+        "note_ar": "تتغير صيغة الإلزام الخارجية مع الفاعل المفرد الغائب.",
+        "wrong_en": "She have to work on Saturday."
+      },
+      "examples": [
+        {
+          "ar": "يجب أن أغادر مبكراً لأن قطاري في الساعة السادسة.",
+          "en": "I have to leave early because my train is at six."
+        },
+        {
+          "ar": "يجب أن تجرب هذا الحساء، فهو لذيذ جداً.",
+          "en": "You must try this soup; it is delicious."
+        }
+      ],
+      "exercise": {
+        "answer_en": "has",
+        "prompt_ar": "أكمل الجملة بالصيغة المناسبة للفاعل المفرد.",
+        "prompt_en": "He ____ to wear a uniform at his job."
+      },
+      "id": "G0090",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + have/has to + base verb / Subject + must + base verb",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "الصيغة الأولى تدل غالباً على إلزام تفرضه الظروف أو قواعد خارجية، وتتغير بحسب الفاعل والزمن. أما الثانية فتعبر غالباً عن إلزام يشعر به المتكلم بقوة.",
+      "subaxis_ar": "المقارنة بين صيغتي الإلزام",
+      "subaxis_en": "Have to versus must",
+      "tags": [
+        "modals",
+        "have to",
+        "must",
+        "obligation"
+      ],
+      "title_ar": "الفرق بين صيغتي الإلزام",
+      "title_en": "Have to vs must",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأفعال الناقصة",
+      "axis_en": "Modal verbs",
+      "common_mistake": {
+        "correct_en": "You don't have to pay today; it is free.",
+        "note_ar": "عدم الضرورة لا يعني المنع، لذلك نختار الصيغة الثانية هنا.",
+        "wrong_en": "You mustn't pay today; it is free."
+      },
+      "examples": [
+        {
+          "ar": "يمنع استخدام الهاتف أثناء الامتحان.",
+          "en": "You mustn't use your phone during the exam."
+        },
+        {
+          "ar": "لا يلزمك الحضور مبكراً، فالاجتماع يبدأ في العاشرة.",
+          "en": "You don't have to come early; the meeting starts at ten."
+        }
+      ],
+      "exercise": {
+        "accepted_answers": [
+          "mustn't",
+          "can't"
+        ],
+        "answer_en": "mustn't",
+        "prompt_ar": "أكمل الجملة بصيغة تدل على المنع.",
+        "prompt_en": "You ____ park here. It is forbidden."
+      },
+      "id": "G0091",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + mustn't + base verb / Subject + don't/doesn't have to + base verb",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "الصيغة الأولى تعني أن الشيء ممنوع ولا يجوز فعله. أما الثانية فتعني أن الشيء غير ضروري، لكن فعله مسموح إن رغب الشخص في ذلك.",
+      "subaxis_ar": "المنع وعدم الضرورة",
+      "subaxis_en": "Prohibition versus no necessity",
+      "tags": [
+        "modals",
+        "mustn't",
+        "don't have to",
+        "prohibition"
+      ],
+      "title_ar": "المنع مقابل عدم الضرورة",
+      "title_en": "Mustn't vs don't have to",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأفعال الناقصة",
+      "axis_en": "Modal verbs",
+      "common_mistake": {
+        "correct_en": "You should sleep early.",
+        "note_ar": "لا نضع أداة المصدر بعد فعل النصيحة.",
+        "wrong_en": "You should to sleep early."
+      },
+      "examples": [
+        {
+          "ar": "ينبغي أن ترتاح إذا شعرت بالتعب.",
+          "en": "You should rest if you feel tired."
+        },
+        {
+          "ar": "ينبغي ألا نهدر الماء.",
+          "en": "We shouldn't waste water."
+        }
+      ],
+      "exercise": {
+        "accepted_answers": [
+          "should",
+          "ought to"
+        ],
+        "answer_en": "should",
+        "prompt_ar": "أكمل الجملة بفعل يقدم نصيحة.",
+        "prompt_en": "You look ill. You ____ see a doctor."
+      },
+      "id": "G0092",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + should/shouldn't + base verb",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم هذا الفعل لتقديم نصيحة أو اقتراح ما هو صواب ومناسب. يأتي بعده الفعل الأساسي دون إضافة، ونفيه يدل على نصيحة بعدم الفعل.",
+      "subaxis_ar": "النصيحة",
+      "subaxis_en": "Advice",
+      "tags": [
+        "modals",
+        "should",
+        "advice"
+      ],
+      "title_ar": "تقديم النصيحة",
+      "title_en": "Should for advice",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأفعال الناقصة",
+      "axis_en": "Modal verbs",
+      "common_mistake": {
+        "correct_en": "You had better hurry.",
+        "note_ar": "يأتي الفعل الأساسي مباشرةً بعد صيغة النصيحة القوية دون أداة مصدر.",
+        "wrong_en": "You had better to hurry."
+      },
+      "examples": [
+        {
+          "ar": "ينبغي أن تعتذر عن التأخر.",
+          "en": "You ought to apologize for being late."
+        },
+        {
+          "ar": "من الأفضل أن نغادر الآن، وإلا فاتنا الحافلة.",
+          "en": "We had better leave now, or we will miss the bus."
+        }
+      ],
+      "exercise": {
+        "answer_en": "go",
+        "prompt_ar": "أكمل الجملة بالفعل الأساسي المناسب بعد صيغة التحذير.",
+        "prompt_en": "It is getting dark. We had better ____ home."
+      },
+      "id": "G0093",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + ought to + base verb / Subject + had better + base verb",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "الصيغة الأولى قريبة في المعنى من فعل النصيحة وتدل على ما ينبغي فعله. أما الثانية فتقدم نصيحة قوية مع تحذير ضمني من نتيجة غير جيدة عند عدم اتباعها.",
+      "subaxis_ar": "النصيحة القوية والتحذير",
+      "subaxis_en": "Strong advice and warnings",
+      "tags": [
+        "modals",
+        "ought to",
+        "had better",
+        "advice"
+      ],
+      "title_ar": "النصيحة القوية والتحذير من نتيجة سيئة",
+      "title_en": "Ought to and had better",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأفعال الناقصة",
+      "axis_en": "Modal verbs",
+      "common_mistake": {
+        "correct_en": "I would like to go home now.",
+        "note_ar": "نحتاج إلى حرف الجر قبل الفعل بعد صيغة الرغبة المهذبة.",
+        "wrong_en": "I would like go home now."
+      },
+      "examples": [
+        {
+          "ar": "أود كوباً من الشاي من فضلك.",
+          "en": "I would like a cup of tea, please."
+        },
+        {
+          "ar": "هل تود الانضمام إلينا لتناول الغداء؟",
+          "en": "Would you like to join us for lunch?"
+        }
+      ],
+      "exercise": {
+        "answer_en": "to",
+        "prompt_ar": "أكمل الجملة بالحرف المناسب قبل الفعل.",
+        "prompt_en": "She would like ____ visit the museum tomorrow."
+      },
+      "id": "G0094",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + would like + to + base verb / noun",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم هذه الصيغة لطلب شيء أو التعبير عن رغبة بأسلوب مهذب. يأتي بعدها مصدر مسبوق بحرف جر، أو اسم يدل على الشيء المطلوب.",
+      "subaxis_ar": "العروض والرغبات",
+      "subaxis_en": "Offers and wishes",
+      "tags": [
+        "modals",
+        "would like",
+        "offers",
+        "wishes"
+      ],
+      "title_ar": "العروض المهذبة والتعبير عن الرغبة",
+      "title_en": "Would like for offers and wishes",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الجمل الشرطية",
+      "axis_en": "Conditionals",
+      "common_mistake": {
+        "correct_en": "If water boils, it turns into steam.",
+        "note_ar": "نستخدم الحاضر البسيط في النتيجة عند الحديث عن حقيقة عامة.",
+        "wrong_en": "If water boils, it will turns into steam."
+      },
+      "examples": [
+        {
+          "ar": "إذا سخنت الجليد، فإنه يذوب.",
+          "en": "If you heat ice, it melts."
+        },
+        {
+          "ar": "تنمو النباتات أسرع إذا حصلت على ضوء شمس كافٍ.",
+          "en": "Plants grow faster if they get enough sunlight."
+        }
+      ],
+      "exercise": {
+        "answer_en": "get",
+        "prompt_ar": "أكمل الجملة بفعل في الحاضر البسيط يدل على نتيجة دائمة.",
+        "prompt_en": "If you mix blue and yellow, you ____ green."
+      },
+      "id": "G0095",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "If + present simple, present simple",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم هذا النوع للتعبير عن حقائق عامة ونتائج تحدث دائماً عند تحقق الشرط. يكون فعل الشرط وفعل النتيجة في زمن الحاضر البسيط.",
+      "subaxis_ar": "الحقائق العامة",
+      "subaxis_en": "General truths",
+      "tags": [
+        "conditionals",
+        "zero conditional",
+        "general truths"
+      ],
+      "title_ar": "الشرط الصفري للحقائق العامة",
+      "title_en": "Zero conditional",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الجمل الشرطية",
+      "axis_en": "Conditionals",
+      "common_mistake": {
+        "correct_en": "If I see him, I will tell him.",
+        "note_ar": "لا نستخدم صيغة المستقبل داخل جملة الشرط في هذا النوع.",
+        "wrong_en": "If I will see him, I will tell him."
+      },
+      "examples": [
+        {
+          "ar": "إذا أمطرت غداً، فسنبقى في المنزل.",
+          "en": "If it rains tomorrow, we will stay at home."
+        },
+        {
+          "ar": "ستنجح في الامتحان إذا درست بجد.",
+          "en": "She will pass the exam if she studies hard."
+        }
+      ],
+      "exercise": {
+        "answer_en": "will",
+        "prompt_ar": "أكمل جملة النتيجة بصيغة المستقبل المناسبة.",
+        "prompt_en": "If you hurry, you ____ catch the train."
+      },
+      "id": "G0096",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "If + present simple, will + base verb",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم هذا النوع لشرط ممكن في المستقبل ونتيجته المحتملة. يكون فعل الشرط في الحاضر البسيط، وتكون النتيجة بصيغة المستقبل.",
+      "subaxis_ar": "احتمال مستقبلي حقيقي",
+      "subaxis_en": "Real future possibility",
+      "tags": [
+        "conditionals",
+        "first conditional",
+        "future"
+      ],
+      "title_ar": "الشرط الأول لاحتمال حقيقي",
+      "title_en": "First conditional",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الجمل الشرطية",
+      "axis_en": "Conditionals",
+      "common_mistake": {
+        "correct_en": "If I had money, I would buy a house.",
+        "note_ar": "نستخدم الماضي البسيط في جملة الشرط، لا الصيغة الافتراضية.",
+        "wrong_en": "If I would have money, I would buy a house."
+      },
+      "examples": [
+        {
+          "ar": "لو كان لدي وقت أكثر، لتعلمت التصوير.",
+          "en": "If I had more time, I would learn photography."
+        },
+        {
+          "ar": "لسافرت أكثر لو كانت تعيش قرب المطار.",
+          "en": "She would travel more if she lived near the airport."
+        }
+      ],
+      "exercise": {
+        "answer_en": "were",
+        "prompt_ar": "أكمل جملة الشرط الافتراضية بالصيغة المناسبة.",
+        "prompt_en": "If I ____ rich, I would help many people."
+      },
+      "id": "G0097",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "If + past simple, would + base verb",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم هذا النوع لتخيل حالة غير حقيقية في الحاضر أو احتمال ضعيف في المستقبل. يكون فعل الشرط في الماضي البسيط، وتكون النتيجة بصيغة افتراضية.",
+      "subaxis_ar": "حالة افتراضية في الحاضر",
+      "subaxis_en": "Unreal present situations",
+      "tags": [
+        "conditionals",
+        "second conditional",
+        "unreal present"
+      ],
+      "title_ar": "الشرط الثاني لحالة افتراضية",
+      "title_en": "Second conditional",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الجمل الشرطية",
+      "axis_en": "Conditionals",
+      "common_mistake": {
+        "correct_en": "If I had known, I would have told you.",
+        "note_ar": "تحتاج نتيجة الشرط الماضي إلى صيغة تامة تدل على الماضي.",
+        "wrong_en": "If I had known, I would tell you."
+      },
+      "examples": [
+        {
+          "ar": "لو غادرنا أبكر، لوصلنا في الوقت المحدد.",
+          "en": "If we had left earlier, we would have arrived on time."
+        },
+        {
+          "ar": "لنجحت لو راجعت دروسها أكثر.",
+          "en": "She would have passed if she had revised more."
+        }
+      ],
+      "exercise": {
+        "answer_en": "have",
+        "prompt_ar": "أكمل صيغة النتيجة الافتراضية في الماضي.",
+        "prompt_en": "If you had studied, you would ____ passed."
+      },
+      "id": "G0098",
+      "level": "B2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "If + had + past participle, would have + past participle",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم هذا النوع لتخيل نتيجة مختلفة لحدث وقع فعلاً في الماضي. يكون الشرط بالماضي التام، وتكون النتيجة بصيغة افتراضية تامة فيها فعل مساعد ثم اسم المفعول.",
+      "subaxis_ar": "حالة افتراضية في الماضي",
+      "subaxis_en": "Unreal past situations",
+      "tags": [
+        "conditionals",
+        "third conditional",
+        "unreal past"
+      ],
+      "title_ar": "الشرط الثالث لندم أو تخيل ماضٍ مختلف",
+      "title_en": "Third conditional",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الجمل الشرطية",
+      "axis_en": "Conditionals",
+      "common_mistake": {
+        "correct_en": "Unless you hurry, you will be late.",
+        "note_ar": "تحمل الأداة الأولى معنى النفي بنفسها، فلا نضيف نفياً آخر بعدها عادةً.",
+        "wrong_en": "Unless you don't hurry, you will be late."
+      },
+      "examples": [
+        {
+          "ar": "سنذهب إلى الحديقة ما لم تمطر.",
+          "en": "We will go to the park unless it rains."
+        },
+        {
+          "ar": "خذ خريطة تحسباً لأن تضل الطريق.",
+          "en": "Take a map in case you get lost."
+        }
+      ],
+      "exercise": {
+        "answer_en": "provided",
+        "prompt_ar": "أكمل الجملة بأداة تعني بشرط أن.",
+        "prompt_en": "You can borrow my car ____ that you return it tonight."
+      },
+      "id": "G0099",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Unless + clause / provided that + clause / in case + clause",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "الأداة الأولى تعني ما لم يحدث الشرط، والثانية تعني بشرط أن يتحقق الأمر. أما الثالثة فتعني تحسباً لاحتمال حدوث شيء، ونفعل الأمر احتياطاً قبل حدوثه.",
+      "subaxis_ar": "أدوات شرط بديلة",
+      "subaxis_en": "Alternative conditional linkers",
+      "tags": [
+        "conditionals",
+        "unless",
+        "provided that",
+        "in case"
+      ],
+      "title_ar": "أدوات شرط بديلة",
+      "title_en": "Unless, provided that and in case",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "التمني والندم",
+      "axis_en": "Wishes and regrets",
+      "common_mistake": {
+        "correct_en": "I wish I lived in a bigger house.",
+        "note_ar": "نستخدم الماضي البسيط بعد التمني عند الحديث عن وضع حاضر.",
+        "wrong_en": "I wish I live in a bigger house."
+      },
+      "examples": [
+        {
+          "ar": "أتمنى لو كنت أعيش أقرب إلى عائلتي.",
+          "en": "I wish I lived closer to my family."
+        },
+        {
+          "ar": "تتمنى لو كان مكتبها أكثر هدوءاً.",
+          "en": "She wishes she had a quieter office."
+        }
+      ],
+      "exercise": {
+        "answer_en": "could",
+        "prompt_ar": "أكمل جملة التمني بصيغة تدل على قدرة غير موجودة الآن.",
+        "prompt_en": "I wish I ____ speak French fluently."
+      },
+      "id": "G0100",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + wish + subject + past simple",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم صيغة التمني مع فعل في الماضي البسيط للتعبير عن رغبة في تغيير وضع حاضر غير مرضٍ. المعنى يدل على الحاضر رغم صيغة الماضي.",
+      "subaxis_ar": "أمنية مخالفة للحاضر",
+      "subaxis_en": "Present wishes",
+      "tags": [
+        "wish",
+        "present wish",
+        "unreal present"
+      ],
+      "title_ar": "التمني في الحاضر",
+      "title_en": "Wish for present situations",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "التمني والندم",
+      "axis_en": "Wishes and regrets",
+      "common_mistake": {
+        "correct_en": "I wish I had studied harder last year.",
+        "note_ar": "نستخدم الماضي التام بعد التمني عند الندم على حدث ماضٍ.",
+        "wrong_en": "I wish I have studied harder last year."
+      },
+      "examples": [
+        {
+          "ar": "أتمنى لو كنت ركبت القطار الأبكر.",
+          "en": "I wish I had taken the earlier train."
+        },
+        {
+          "ar": "يتمنى لو لم ينس مفاتيحه.",
+          "en": "He wishes he hadn't forgotten his keys."
+        }
+      ],
+      "exercise": {
+        "answer_en": "had",
+        "prompt_ar": "أكمل جملة الندم بصيغة الماضي التام.",
+        "prompt_en": "She wishes she ____ saved more money last year."
+      },
+      "id": "G0101",
+      "level": "B2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + wish + subject + had + past participle",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم صيغة التمني مع الماضي التام للتعبير عن الندم على شيء حدث أو لم يحدث في الماضي. تدل الجملة على رغبة في أن الماضي كان مختلفاً.",
+      "subaxis_ar": "الندم على الماضي",
+      "subaxis_en": "Past regrets",
+      "tags": [
+        "wish",
+        "past regret",
+        "past perfect"
+      ],
+      "title_ar": "التمني والندم على الماضي",
+      "title_en": "Wish for past regrets",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "المبني للمجهول",
+      "axis_en": "Passive voice",
+      "common_mistake": {
+        "correct_en": "English is spoken in many countries.",
+        "note_ar": "نحتاج إلى اسم المفعول بعد فعل الكون، لا إلى الفعل الأساسي.",
+        "wrong_en": "English is speak in many countries."
+      },
+      "examples": [
+        {
+          "ar": "يصنع الخبز في هذا المخبز كل صباح.",
+          "en": "Bread is made in this bakery every morning."
+        },
+        {
+          "ar": "تنظف الغرف يومياً.",
+          "en": "The rooms are cleaned daily."
+        }
+      ],
+      "exercise": {
+        "answer_en": "is",
+        "prompt_ar": "أكمل جملة المبني للمجهول في الحاضر بصيغة الكون المناسبة.",
+        "prompt_en": "This bridge ____ used by thousands of people."
+      },
+      "id": "G0102",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + am/is/are + past participle",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم المبني للمجهول عندما يكون التركيز على الحدث أو الشيء المتأثر به لا على الفاعل. في الحاضر البسيط نستخدم صيغة الكون المناسبة متبوعة باسم المفعول.",
+      "subaxis_ar": "الحاضر البسيط",
+      "subaxis_en": "Present simple passive",
+      "tags": [
+        "passive",
+        "present simple"
+      ],
+      "title_ar": "المبني للمجهول في الحاضر البسيط",
+      "title_en": "Passive present simple",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "المبني للمجهول",
+      "axis_en": "Passive voice",
+      "common_mistake": {
+        "correct_en": "The letter was sent last week.",
+        "note_ar": "نستخدم اسم المفعول من الفعل غير المنتظم، لا صيغته الأساسية.",
+        "wrong_en": "The letter was send last week."
+      },
+      "examples": [
+        {
+          "ar": "بنيت المكتبة في عام ألف وتسعمئة وثمانين.",
+          "en": "The library was built in nineteen eighty."
+        },
+        {
+          "ar": "أصلحت النوافذ أمس.",
+          "en": "The windows were repaired yesterday."
+        }
+      ],
+      "exercise": {
+        "answer_en": "was",
+        "prompt_ar": "أكمل جملة المبني للمجهول في الماضي بصيغة الكون المناسبة.",
+        "prompt_en": "The old house ____ sold last month."
+      },
+      "id": "G0103",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + was/were + past participle",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم هذه الصيغة للحديث عن حدث ماضٍ مع التركيز على الشيء المتأثر به. تتكون من صيغة الكون في الماضي متبوعة باسم المفعول.",
+      "subaxis_ar": "الماضي البسيط",
+      "subaxis_en": "Past simple passive",
+      "tags": [
+        "passive",
+        "past simple"
+      ],
+      "title_ar": "المبني للمجهول في الماضي البسيط",
+      "title_en": "Passive past simple",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "المبني للمجهول",
+      "axis_en": "Passive voice",
+      "common_mistake": {
+        "correct_en": "The work has been finished by the team.",
+        "note_ar": "نحتاج إلى صيغة الكون التامة قبل اسم المفعول في المبني للمجهول.",
+        "wrong_en": "The work has finished by the team."
+      },
+      "examples": [
+        {
+          "ar": "لقد أنهي التقرير.",
+          "en": "The report has been finished."
+        },
+        {
+          "ar": "لقد بيعت جميع التذاكر.",
+          "en": "All the tickets have been sold."
+        }
+      ],
+      "exercise": {
+        "answer_en": "been",
+        "prompt_ar": "أكمل صيغة المبني للمجهول في الحاضر التام.",
+        "prompt_en": "The road has ____ closed for repairs."
+      },
+      "id": "G0104",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + have/has been + past participle",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم هذه الصيغة لحدث اكتمل وله أثر أو صلة بالحاضر، مع التركيز على النتيجة. تتكون من فعل مساعد في الحاضر ثم صيغة الكون التامة ثم اسم المفعول.",
+      "subaxis_ar": "الحاضر التام",
+      "subaxis_en": "Present perfect passive",
+      "tags": [
+        "passive",
+        "present perfect"
+      ],
+      "title_ar": "المبني للمجهول في الحاضر التام",
+      "title_en": "Passive present perfect",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "المبني للمجهول",
+      "axis_en": "Passive voice",
+      "common_mistake": {
+        "correct_en": "The package will be delivered tomorrow.",
+        "note_ar": "لا نحذف صيغة الكون الأساسية بين فعل المستقبل واسم المفعول.",
+        "wrong_en": "The package will delivered tomorrow."
+      },
+      "examples": [
+        {
+          "ar": "ستفتتح المدرسة الجديدة في العام المقبل.",
+          "en": "The new school will be opened next year."
+        },
+        {
+          "ar": "يجب توقيع هذا النموذج اليوم.",
+          "en": "This form must be signed today."
+        }
+      ],
+      "exercise": {
+        "answer_en": "be",
+        "prompt_ar": "أكمل صيغة المبني للمجهول في المستقبل.",
+        "prompt_en": "The meeting will ____ held on Monday."
+      },
+      "id": "G0105",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + will/modal + be + past participle",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "بعد صيغة المستقبل أو الفعل الناقص نضع صيغة الكون الأساسية ثم اسم المفعول. بهذا نركز على الحدث المستقبلي أو المطلوب دون ذكر الفاعل بالضرورة.",
+      "subaxis_ar": "المستقبل والأفعال الناقصة",
+      "subaxis_en": "Future and modal passive",
+      "tags": [
+        "passive",
+        "future",
+        "modals"
+      ],
+      "title_ar": "المبني للمجهول مع المستقبل والأفعال الناقصة",
+      "title_en": "Passive future and modal",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "المبني للمجهول",
+      "axis_en": "Passive voice",
+      "common_mistake": {
+        "correct_en": "The cake was made by my mother.",
+        "note_ar": "نستخدم حرف الجر الخاص بالفاعل، لا حرف الجر الذي يدل على المادة.",
+        "wrong_en": "The cake was made from my mother."
+      },
+      "examples": [
+        {
+          "ar": "كتبت هذه الرواية بقلم مؤلف شاب.",
+          "en": "This novel was written by a young author."
+        },
+        {
+          "ar": "سرقت دراجتي الليلة الماضية.",
+          "en": "My bicycle was stolen last night."
+        }
+      ],
+      "exercise": {
+        "answer_en": "by",
+        "prompt_ar": "أكمل الجملة بحرف الجر الذي يقدم الفاعل.",
+        "prompt_en": "The bridge was designed ____ a famous engineer."
+      },
+      "id": "G0106",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + be + past participle + (by + agent)",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نذكر الفاعل بعد حرف جر خاص عندما تكون هويته مهمة أو مفاجئة. ونحذفه عندما يكون مجهولاً أو واضحاً من السياق أو غير مهم.",
+      "subaxis_ar": "ذكر الفاعل أو حذفه",
+      "subaxis_en": "Agent with by and agent omission",
+      "tags": [
+        "passive",
+        "by agent",
+        "agent omission"
+      ],
+      "title_ar": "ذكر الفاعل أو حذفه في المبني للمجهول",
+      "title_en": "Passive with by and agent omission",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الكلام المنقول",
+      "axis_en": "Reported speech",
+      "common_mistake": {
+        "correct_en": "She said that she was tired yesterday.",
+        "note_ar": "نرجع الفعل إلى الماضي عند نقل كلام سابق مرتبط بزمن ماضٍ.",
+        "wrong_en": "She said that she is tired yesterday."
+      },
+      "examples": [
+        {
+          "ar": "قالت لينا إنها كانت مشغولة.",
+          "en": "Lina said that she was busy."
+        },
+        {
+          "ar": "قال إنه سيتصل لاحقاً.",
+          "en": "He said that he would call later."
+        }
+      ],
+      "exercise": {
+        "answer_en": "had",
+        "prompt_ar": "أكمل الجملة المنقولة بصيغة الماضي التام.",
+        "prompt_en": "Omar said that he ____ finished his work."
+      },
+      "id": "G0107",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + said (that) + clause with backshifted verb",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "عند نقل كلام قيل في الماضي نرجع زمن الفعل خطوة إلى الوراء غالباً. كما نغير الضمائر وكلمات الزمان والمكان بحسب سياق النقل.",
+      "subaxis_ar": "نقل الجمل الخبرية",
+      "subaxis_en": "Reported statements",
+      "tags": [
+        "reported speech",
+        "statements",
+        "backshift"
+      ],
+      "title_ar": "نقل الجمل الخبرية وإرجاع الزمن",
+      "title_en": "Reported statements and backshift",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الكلام المنقول",
+      "axis_en": "Reported speech",
+      "common_mistake": {
+        "correct_en": "He asked where the station was.",
+        "note_ar": "نستخدم ترتيب الجملة الخبرية بعد كلمة السؤال المنقولة.",
+        "wrong_en": "He asked where was the station."
+      },
+      "examples": [
+        {
+          "ar": "سألت إن كنت مستعداً.",
+          "en": "She asked if I was ready."
+        },
+        {
+          "ar": "سأل عن مكان المحطة.",
+          "en": "He asked where the station was."
+        }
+      ],
+      "exercise": {
+        "accepted_answers": [
+          "if",
+          "whether"
+        ],
+        "answer_en": "if",
+        "prompt_ar": "أكمل السؤال المنقول المغلق بأداة الربط المناسبة.",
+        "prompt_en": "She asked ____ I liked the new office."
+      },
+      "id": "G0108",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + asked + if/whether/wh-word + subject + verb",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "عند نقل سؤال نستخدم ترتيب الجملة الخبرية، فلا نقدم الفعل المساعد على الفاعل. ونستخدم أداة ربط للأسئلة المغلقة، ونبقي كلمة السؤال في الأسئلة المفتوحة.",
+      "subaxis_ar": "نقل الأسئلة",
+      "subaxis_en": "Reported questions",
+      "tags": [
+        "reported speech",
+        "questions"
+      ],
+      "title_ar": "نقل الأسئلة",
+      "title_en": "Reported questions",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الكلام المنقول",
+      "axis_en": "Reported speech",
+      "common_mistake": {
+        "correct_en": "He told me to wait outside.",
+        "note_ar": "يأتي الشخص المخاطب قبل المصدر مباشرةً في هذه الصيغة.",
+        "wrong_en": "He told to me wait outside."
+      },
+      "examples": [
+        {
+          "ar": "طلبت المعلمة منا فتح كتبنا.",
+          "en": "The teacher told us to open our books."
+        },
+        {
+          "ar": "طلبت مني ألا أتأخر.",
+          "en": "She asked me not to be late."
+        }
+      ],
+      "exercise": {
+        "answer_en": "to",
+        "prompt_ar": "أكمل الطلب المنقول بالحرف المناسب قبل الفعل.",
+        "prompt_en": "My manager asked me ____ send the email."
+      },
+      "id": "G0109",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Subject + told/asked + object + (not) to + base verb",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "عند نقل أمر أو طلب نذكر الشخص المخاطب ثم مصدراً مسبوقاً بحرف جر. وفي النفي نضع أداة النفي قبل حرف الجر والمصدر.",
+      "subaxis_ar": "نقل الأوامر والطلبات",
+      "subaxis_en": "Reported imperatives and requests",
+      "tags": [
+        "reported speech",
+        "imperatives",
+        "requests",
+        "tell",
+        "ask"
+      ],
+      "title_ar": "نقل الأوامر والطلبات",
+      "title_en": "Reported imperatives and requests with tell and ask",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الكلام المنقول",
+      "axis_en": "Reported speech",
+      "common_mistake": {
+        "correct_en": "She suggested taking a taxi.",
+        "note_ar": "يتبع فعل الاقتراح هنا فعل بصيغة الاستمرار، لا مصدر مسبوق بأداة المصدر.",
+        "wrong_en": "She suggested to take a taxi."
+      },
+      "examples": [
+        {
+          "ar": "اقترحت أخذ استراحة قصيرة.",
+          "en": "She suggested taking a short break."
+        },
+        {
+          "ar": "اعترف بارتكاب خطأ.",
+          "en": "He admitted making a mistake."
+        }
+      ],
+      "exercise": {
+        "answer_en": "breaking",
+        "prompt_ar": "أكمل الجملة بصيغة الفعل المناسبة بعد فعل الإنكار.",
+        "prompt_en": "He denied ____ the window."
+      },
+      "id": "G0110",
+      "level": "B2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "suggest + verb-ing/that clause; admit/deny + verb-ing/that clause",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "لكل فعل نقل نمط خاص يتبعه، فقد يتبعه فعل بصيغة الاستمرار أو جملة كاملة. حفظ النمط مع الفعل يمنع خلط الصيغ بعضها ببعض.",
+      "subaxis_ar": "أفعال النقل الخاصة",
+      "subaxis_en": "Reporting verbs",
+      "tags": [
+        "reported speech",
+        "reporting verbs",
+        "suggest",
+        "admit",
+        "deny"
+      ],
+      "title_ar": "أنماط أفعال النقل الخاصة",
+      "title_en": "Reporting verbs: suggest, admit and deny",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأدوات",
+      "axis_en": "Articles",
+      "common_mistake": {
+        "correct_en": "She bought a notebook yesterday.",
+        "note_ar": "الصوت الأول في كلمة الدفتر ساكن، لذلك نستخدم الصورة القصيرة من الأداة.",
+        "wrong_en": "She bought an notebook yesterday."
+      },
+      "examples": [
+        {
+          "ar": "اشترت دفتر ملاحظات ومظلة.",
+          "en": "She bought a notebook and an umbrella."
+        },
+        {
+          "ar": "انتظر ساعة في المحطة.",
+          "en": "He waited an hour at the station."
+        }
+      ],
+      "exercise": {
+        "answer_en": "an",
+        "prompt_ar": "أكمل بأداة التنكير المناسبة قبل اسم البرتقالة.",
+        "prompt_en": "Please bring me ____ orange from the kitchen."
+      },
+      "id": "G0111",
+      "level": "A1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "a + consonant sound / an + vowel sound",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم الصورة القصيرة من أداة التنكير قبل صوت ساكن، والصورة المطوّلة قبل صوت متحرك. العبرة بالصوت الأول المنطوق لا بشكل الحرف الأول وحده.",
+      "subaxis_ar": "أدوات التعريف والتنكير",
+      "subaxis_en": "Articles",
+      "tags": [
+        "articles",
+        "a-an",
+        "pronunciation"
+      ],
+      "title_ar": "الاختيار بين صورتي أداة التنكير",
+      "title_en": "Choosing a or an",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأدوات",
+      "axis_en": "Articles",
+      "common_mistake": {
+        "correct_en": "I saw a film last night. The film was very long.",
+        "note_ar": "عند ذكر الفيلم مرة ثانية يصبح معروفاً ومحدداً، فنستخدم أداة التعريف.",
+        "wrong_en": "I saw a film last night. A film was very long."
+      },
+      "examples": [
+        {
+          "ar": "من فضلك أغلق النافذة القريبة من مكتبك.",
+          "en": "Please close the window near your desk."
+        },
+        {
+          "ar": "تشرق الشمس من جهة الشرق.",
+          "en": "The sun rises in the east."
+        }
+      ],
+      "exercise": {
+        "answer_en": "the",
+        "prompt_ar": "أكمل بأداة التعريف لأن الطاولة مقصودة بعينها.",
+        "prompt_en": "I left my keys on ____ table by the door."
+      },
+      "id": "G0112",
+      "level": "A1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "the + specific noun",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم أداة التعريف عندما يعرف السامع الشيء المقصود بعينه، لأنه ذُكر من قبل أو لأنه وحيد في موقفه. أما الشيء الجديد غير المحدد فيأخذ أداة التنكير أو يبقى بلا أداة بحسب نوعه.",
+      "subaxis_ar": "أدوات التعريف والتنكير",
+      "subaxis_en": "Articles",
+      "tags": [
+        "articles",
+        "the",
+        "specific-reference"
+      ],
+      "title_ar": "أداة التعريف للإشارة المحددة",
+      "title_en": "The for specific reference",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الأدوات",
+      "axis_en": "Articles",
+      "common_mistake": {
+        "correct_en": "Children need sleep in general.",
+        "note_ar": "الكلام هنا عام عن الأطفال جميعاً، فلا نضع أداة التعريف.",
+        "wrong_en": "The children need sleep in general."
+      },
+      "examples": [
+        {
+          "ar": "يحتاج الأطفال إلى النوم والطعام الصحي.",
+          "en": "Children need sleep and healthy food."
+        },
+        {
+          "ar": "الماء مهم لكل مزرعة.",
+          "en": "Water is important for every farm."
+        }
+      ],
+      "exercise": {
+        "answer_en": "(no article)",
+        "prompt_ar": "أكمل بما يناسب الكلام العام عن الأرز، وقد يكون الجواب غياب الأداة.",
+        "prompt_en": "____ rice grows well in warm regions."
+      },
+      "id": "G0113",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "plural noun / uncountable noun (general meaning)",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "عند الكلام العام عن الجمع أو عن الأسماء غير المعدودة لا نضع أداة تعريف ولا أداة تنكير. نضع الأداة فقط عندما نقصد مجموعة محددة أو كمية محددة يعرفها السامع.",
+      "subaxis_ar": "أدوات التعريف والتنكير",
+      "subaxis_en": "Articles",
+      "tags": [
+        "articles",
+        "zero-article",
+        "uncountable"
+      ],
+      "title_ar": "غياب الأداة مع الجمع العام وغير المعدود",
+      "title_en": "Zero article for general plurals and uncountables",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "المحددات والكمية",
+      "axis_en": "Determiners and quantity",
+      "common_mistake": {
+        "correct_en": "We do not have any milk at home.",
+        "note_ar": "في جملة النفي نستخدم عادةً كلمة البعض الثانية لا الأولى.",
+        "wrong_en": "We do not have some milk at home."
+      },
+      "examples": [
+        {
+          "ar": "نحتاج إلى بعض الخبز لوجبة الفطور.",
+          "en": "We need some bread for breakfast."
+        },
+        {
+          "ar": "هل لديك أي أسئلة عن الدرس؟",
+          "en": "Do you have any questions about the lesson?"
+        }
+      ],
+      "exercise": {
+        "answer_en": "any",
+        "prompt_ar": "أكمل بكلمة البعض المناسبة في جملة النفي.",
+        "prompt_en": "There is not ____ sugar in my tea."
+      },
+      "id": "G0114",
+      "level": "A1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "some + noun (affirmative) / any + noun (negative and questions)",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم كلمة البعض الأولى غالباً في الجمل المثبتة، ونستخدم الثانية غالباً في النفي والأسئلة. في العروض والطلبات المهذبة قد نستخدم الأولى حتى في السؤال لأننا نتوقع جواباً إيجابياً.",
+      "subaxis_ar": "المحددات والكمية",
+      "subaxis_en": "Determiners and quantity",
+      "tags": [
+        "determiners",
+        "some-any",
+        "quantity"
+      ],
+      "title_ar": "بعض في الإثبات والنفي والسؤال",
+      "title_en": "Some and any",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "المحددات والكمية",
+      "axis_en": "Determiners and quantity",
+      "common_mistake": {
+        "correct_en": "How much water do you drink?",
+        "note_ar": "الماء اسم غير معدود، فنسأل عنه بكلمة الكثرة الخاصة بغير المعدود.",
+        "wrong_en": "How many water do you drink?"
+      },
+      "examples": [
+        {
+          "ar": "توجد كتب كثيرة في هذه المكتبة.",
+          "en": "There are a lot of books in this library."
+        },
+        {
+          "ar": "كم من الوقت لدينا اليوم؟",
+          "en": "How much time do we have today?"
+        }
+      ],
+      "exercise": {
+        "accepted_answers": [
+          "many",
+          "a lot of"
+        ],
+        "answer_en": "many",
+        "prompt_ar": "أكمل بكلمة الكثرة المناسبة قبل جمع الأصدقاء.",
+        "prompt_en": "She has ____ friends in her new school."
+      },
+      "id": "G0115",
+      "level": "A1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "much + uncountable / many + plural / a lot of + both",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم كلمة الكثرة الأولى مع الأسماء غير المعدودة، والثانية مع الجمع المعدود، وغالباً في النفي والأسئلة. أما عبارة الكمية الكبيرة العامة فتناسب النوعين وتشيع في الجمل المثبتة.",
+      "subaxis_ar": "المحددات والكمية",
+      "subaxis_en": "Determiners and quantity",
+      "tags": [
+        "determiners",
+        "much-many",
+        "quantity"
+      ],
+      "title_ar": "الكمية الكبيرة مع المعدود وغير المعدود",
+      "title_en": "Much, many and a lot of",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "المحددات والكمية",
+      "axis_en": "Determiners and quantity",
+      "common_mistake": {
+        "correct_en": "I have a few apples, so we can share them.",
+        "note_ar": "وجود التفاح للمشاركة معنى إيجابي، فنحتاج إلى عبارة القليل مع أداة التنكير.",
+        "wrong_en": "I have few apples, so we can share them."
+      },
+      "examples": [
+        {
+          "ar": "بقي بعض الطلاب بعد الحصة لطرح الأسئلة.",
+          "en": "A few students stayed after class to ask questions."
+        },
+        {
+          "ar": "قلة من الحافلات تتوقف في هذه القرية ليلاً.",
+          "en": "Few buses stop in this village at night."
+        }
+      ],
+      "exercise": {
+        "answer_en": "Few",
+        "prompt_ar": "أكمل بما يفيد أن العدد صغير جداً والطريق خالٍ غالباً.",
+        "prompt_en": "____ people know this old road, so it is usually empty."
+      },
+      "id": "G0116",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "a few + plural (some, enough) / few + plural (almost none)",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "عبارة القليل مع أداة التنكير تعني عدداً صغيراً موجوداً ويكفي غالباً، فمعناها إيجابي. أما كلمة القليل وحدها فتعني عدداً صغيراً جداً يكاد لا يكفي، فمعناها سلبي، وكلتاهما للجمع المعدود.",
+      "subaxis_ar": "المحددات والكمية",
+      "subaxis_en": "Determiners and quantity",
+      "tags": [
+        "determiners",
+        "few-a-few",
+        "quantity"
+      ],
+      "title_ar": "القليل المعدود ومعناه الإيجابي والسلبي",
+      "title_en": "Few and a few",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "المحددات والكمية",
+      "axis_en": "Determiners and quantity",
+      "common_mistake": {
+        "correct_en": "We have little time, so we must hurry now.",
+        "note_ar": "الدعوة إلى الإسراع تدل على أن الوقت يكاد ينعدم، فنستخدم كلمة القليل وحدها.",
+        "wrong_en": "We have a little time, so we must hurry now."
+      },
+      "examples": [
+        {
+          "ar": "أضف كمية صغيرة من الملح إلى الحساء.",
+          "en": "Add a little salt to the soup."
+        },
+        {
+          "ar": "لدينا وقت قليل جداً، فأسرع من فضلك.",
+          "en": "We have little time, so please hurry."
+        }
+      ],
+      "exercise": {
+        "answer_en": "a little",
+        "prompt_ar": "أكمل بما يفيد أنها تتكلم كمية صغيرة موجودة فعلاً.",
+        "prompt_en": "She speaks ____ Arabic, but she understands a lot."
+      },
+      "id": "G0117",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "a little + uncountable (some) / little + uncountable (almost none)",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "عبارة القليل مع أداة التنكير تعني كمية صغيرة موجودة، فمعناها إيجابي. أما كلمة القليل وحدها فتعني كمية صغيرة جداً تكاد تنعدم، فمعناها سلبي، وكلتاهما للأسماء غير المعدودة.",
+      "subaxis_ar": "المحددات والكمية",
+      "subaxis_en": "Determiners and quantity",
+      "tags": [
+        "determiners",
+        "little-a-little",
+        "quantity"
+      ],
+      "title_ar": "القليل غير المعدود ومعناه الإيجابي والسلبي",
+      "title_en": "Little and a little",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "المحددات والكمية",
+      "axis_en": "Determiners and quantity",
+      "common_mistake": {
+        "correct_en": "Every student must bring a pen.",
+        "note_ar": "بعد كلمة الكل يأتي اسم مفرد لا جمع، والفعل مفرد أيضاً.",
+        "wrong_en": "Every students must bring a pen."
+      },
+      "examples": [
+        {
+          "ar": "تسلم كل طالب نسخة من الخريطة.",
+          "en": "Each student received a copy of the map."
+        },
+        {
+          "ar": "يفتح الخباز محله مبكراً كل صباح.",
+          "en": "Every morning, the baker opens his shop early."
+        }
+      ],
+      "exercise": {
+        "accepted_answers": [
+          "Every",
+          "Each"
+        ],
+        "answer_en": "Every",
+        "prompt_ar": "أكمل بكلمة تفيد كل طفل في الصف دون استثناء.",
+        "prompt_en": "____ child in the class has a red pencil."
+      },
+      "id": "G0118",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "each + singular noun / every + singular noun",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم كلمة الكل الأولى عندما ننظر إلى كل فرد على حدة، وغالباً مع عدد صغير أو محدد. ونستخدم الثانية عندما نتكلم عن المجموعة كلها بوصفها وحدة، وكلتاهما يتبعها اسم مفرد وفعل مفرد.",
+      "subaxis_ar": "المحددات والكمية",
+      "subaxis_en": "Determiners and quantity",
+      "tags": [
+        "determiners",
+        "each-every",
+        "singular"
+      ],
+      "title_ar": "كل واحد وكل فرد",
+      "title_en": "Each and every",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "المحددات والكمية",
+      "axis_en": "Determiners and quantity",
+      "common_mistake": {
+        "correct_en": "Neither answer is correct.",
+        "note_ar": "كلمة لا واحد منهما تعامل معاملة المفرد، فيأتي الفعل مفرداً.",
+        "wrong_en": "Neither answer are correct."
+      },
+      "examples": [
+        {
+          "ar": "يؤدي الطريقان إلى البلدة نفسها.",
+          "en": "Both roads lead to the same town."
+        },
+        {
+          "ar": "يمكنك أخذ أي من المقعدين القريبين من النافذة.",
+          "en": "You can take either seat near the window."
+        }
+      ],
+      "exercise": {
+        "answer_en": "Neither",
+        "prompt_ar": "أكمل بما يفيد أن المحلين مغلقان معاً اليوم.",
+        "prompt_en": "____ of the two shops is open today, so we must wait."
+      },
+      "id": "G0119",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "both + plural / either + singular / neither + singular",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "كلمة الاثنين معاً تفيد شمول الطرفين، وكلمة أحدهما تفيد اختيار واحد من اثنين، وكلمة لا واحد منهما تفيد نفي الطرفين. بعد كلمتي أحدهما ولا واحد منهما يأتي اسم مفرد غالباً.",
+      "subaxis_ar": "المحددات والكمية",
+      "subaxis_en": "Determiners and quantity",
+      "tags": [
+        "determiners",
+        "both-either-neither",
+        "pairs"
+      ],
+      "title_ar": "الاثنان معاً أو أحدهما أو لا واحد منهما",
+      "title_en": "Both, either and neither",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الضمائر والإشارة",
+      "axis_en": "Pronouns and demonstratives",
+      "common_mistake": {
+        "correct_en": "This book is mine.",
+        "note_ar": "في نهاية الجملة لا يوجد اسم بعد كلمة الملكية، فنحتاج إلى ضمير الملكية الذي يقف وحده.",
+        "wrong_en": "This book is my."
+      },
+      "examples": [
+        {
+          "ar": "هذه حقيبتي، وتلك حقيبتك.",
+          "en": "This is my bag, and that one is yours."
+        },
+        {
+          "ar": "بيتها قريب من بيتنا.",
+          "en": "Her house is near ours."
+        }
+      ],
+      "exercise": {
+        "accepted_answers": [
+          "yours",
+          "his",
+          "hers",
+          "ours",
+          "theirs"
+        ],
+        "answer_en": "yours",
+        "prompt_ar": "أكمل بضمير ملكية يقف وحده في نهاية الجملة.",
+        "prompt_en": "The blue pen is ____, not mine."
+      },
+      "id": "G0120",
+      "level": "A1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "my/your/his/her + noun / mine/yours/his/hers (alone)",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "صفة الملكية تأتي قبل الاسم وتحتاج إليه بعدها، أما ضمير الملكية فيقف وحده ويغني عن الاسم. لا نضع فاصلة علوية في ضمير الملكية الخاص بالمخاطب ولا في ضمير الغائب.",
+      "subaxis_ar": "الضمائر",
+      "subaxis_en": "Pronouns",
+      "tags": [
+        "pronouns",
+        "possessive",
+        "ownership"
+      ],
+      "title_ar": "صفات الملكية وضمائر الملكية",
+      "title_en": "Possessive adjectives and possessive pronouns",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الضمائر والإشارة",
+      "axis_en": "Pronouns and demonstratives",
+      "common_mistake": {
+        "correct_en": "She looked at herself in the mirror.",
+        "note_ar": "الناظرة والمنظور إليها شخص واحد، فنحتاج إلى الضمير الانعكاسي لا ضمير المفعول العادي.",
+        "wrong_en": "She looked at her in the mirror."
+      },
+      "examples": [
+        {
+          "ar": "علّم نفسه إصلاح الدراجات.",
+          "en": "He taught himself to repair bicycles."
+        },
+        {
+          "ar": "تفضلوا وتناولوا مزيداً من الفاكهة بأنفسكم.",
+          "en": "Please help yourselves to more fruit."
+        }
+      ],
+      "exercise": {
+        "answer_en": "themselves",
+        "prompt_ar": "أكمل بضمير انعكاسي يعود على الأطفال أنفسهم.",
+        "prompt_en": "The children dressed ____ before school."
+      },
+      "id": "G0121",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "subject + verb + myself/yourself/himself/herself/ourselves/themselves",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم الضمير الانعكاسي عندما يعود أثر الفعل على فاعله نفسه، فيكون الفاعل والمفعول شخصاً واحداً. ونستخدمه أيضاً للتوكيد بمعنى بنفسه أو بنفسها.",
+      "subaxis_ar": "الضمائر",
+      "subaxis_en": "Pronouns",
+      "tags": [
+        "pronouns",
+        "reflexive",
+        "emphasis"
+      ],
+      "title_ar": "الضمائر الانعكاسية",
+      "title_en": "Reflexive pronouns",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الضمائر والإشارة",
+      "axis_en": "Pronouns and demonstratives",
+      "common_mistake": {
+        "correct_en": "This book is very old.",
+        "note_ar": "الكتاب مفرد قريب، فنستخدم صيغة الإشارة المفردة للقريب.",
+        "wrong_en": "These book is very old."
+      },
+      "examples": [
+        {
+          "ar": "هذه التفاحة حلوة، لكن تلك حامضة.",
+          "en": "This apple is sweet, but that one is sour."
+        },
+        {
+          "ar": "هذه الأحذية لي، وتلك لأخي.",
+          "en": "These shoes are mine; those are my brother's."
+        }
+      ],
+      "exercise": {
+        "answer_en": "those",
+        "prompt_ar": "أكمل باسم إشارة للجمع البعيد.",
+        "prompt_en": "Look at ____ mountains far away; they are covered with snow."
+      },
+      "id": "G0122",
+      "level": "A1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "this/these (near) + noun / that/those (far) + noun",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم صيغ القريب للمفرد والجمع القريبين من المتكلم، وصيغ البعيد للمفرد والجمع البعيدين عنه. يجب أن توافق صيغة الإشارة الاسم في العدد، مفرداً كان أو جمعاً.",
+      "subaxis_ar": "الضمائر",
+      "subaxis_en": "Pronouns",
+      "tags": [
+        "pronouns",
+        "demonstratives",
+        "near-far"
+      ],
+      "title_ar": "أسماء الإشارة للقريب والبعيد",
+      "title_en": "Demonstratives: this, that, these, those",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "حروف الجر",
+      "axis_en": "Prepositions",
+      "common_mistake": {
+        "correct_en": "The picture is on the wall.",
+        "note_ar": "الصورة معلقة على سطح الجدار، لا داخل الجدار.",
+        "wrong_en": "The picture is in the wall."
+      },
+      "examples": [
+        {
+          "ar": "المفاتيح على الطاولة في المطبخ.",
+          "en": "The keys are on the table in the kitchen."
+        },
+        {
+          "ar": "هي تنتظر عند موقف الحافلات.",
+          "en": "She is waiting at the bus stop."
+        }
+      ],
+      "exercise": {
+        "answer_en": "on",
+        "prompt_ar": "أكمل بحرف الجر المناسب قبل الطابق الثاني.",
+        "prompt_en": "My office is ____ the second floor."
+      },
+      "id": "G0123",
+      "level": "A1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "in + enclosed area / on + surface / at + point or place",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم حرف الجر الأول داخل مكان أو منطقة واسعة، والثاني على سطح شيء، والثالث عند نقطة أو مكان محدد لغرض معين. تختلف الاستعمالات الثابتة، فتُحفظ مع الأماكن الشائعة.",
+      "subaxis_ar": "حروف الجر",
+      "subaxis_en": "Prepositions",
+      "tags": [
+        "prepositions",
+        "place",
+        "in-on-at"
+      ],
+      "title_ar": "حروف جر المكان",
+      "title_en": "Prepositions of place: in, on, at",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "حروف الجر",
+      "axis_en": "Prepositions",
+      "common_mistake": {
+        "correct_en": "My birthday is on 5 May.",
+        "note_ar": "التاريخ المحدد بيومه يأخذ حرف الجر الخاص بالأيام لا حرف الشهور.",
+        "wrong_en": "My birthday is in 5 May."
+      },
+      "examples": [
+        {
+          "ar": "نسافر في شهر تموز ونعود يوم الاثنين.",
+          "en": "We travel in July and return on Monday."
+        },
+        {
+          "ar": "يبدأ الدرس في الساعة التاسعة.",
+          "en": "The lesson starts at nine o'clock."
+        }
+      ],
+      "exercise": {
+        "answer_en": "on",
+        "prompt_ar": "أكمل بحرف الجر المناسب قبل صباح يوم الجمعة.",
+        "prompt_en": "The market opens ____ Friday morning."
+      },
+      "id": "G0124",
+      "level": "A1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "in + month/year / on + day/date / at + clock time",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم حرف الجر الأول مع الشهور والسنوات وأجزاء اليوم العامة، والثاني مع الأيام والتواريخ، والثالث مع الساعات واللحظات المحددة. توجد عبارات ثابتة مثل الليل ومنتصف الليل تُحفظ كما هي.",
+      "subaxis_ar": "حروف الجر",
+      "subaxis_en": "Prepositions",
+      "tags": [
+        "prepositions",
+        "time",
+        "in-on-at"
+      ],
+      "title_ar": "حروف جر الزمان",
+      "title_en": "Prepositions of time: in, on, at",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "حروف الجر",
+      "axis_en": "Prepositions",
+      "common_mistake": {
+        "correct_en": "He went into the office to meet the manager.",
+        "note_ar": "الحركة من الخارج إلى داخل المكتب تحتاج إلى حرف جر الدخول لا حرف الثبات في الداخل.",
+        "wrong_en": "He went in the office to meet the manager."
+      },
+      "examples": [
+        {
+          "ar": "عبرت الجسر مشياً إلى البلدة القديمة.",
+          "en": "She walked across the bridge to the old town."
+        },
+        {
+          "ar": "قفز القط على الكرسي ثم دخل الصندوق.",
+          "en": "The cat jumped onto the chair and then into the box."
+        }
+      ],
+      "exercise": {
+        "answer_en": "through",
+        "prompt_ar": "أكمل بحرف جر يفيد المرور داخل النفق.",
+        "prompt_en": "The train passed ____ a long tunnel under the mountain."
+      },
+      "id": "G0125",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "go to / go into / climb onto / walk across / pass through",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "حرف الاتجاه العام يدل على الوجهة، وحرف الدخول يدل على الحركة من الخارج إلى الداخل، وحرف الصعود يدل على الحركة إلى سطح. حرف العبور يدل على قطع مسطح من جانب إلى آخر، وحرف الاختراق يدل على المرور داخل مكان محيط.",
+      "subaxis_ar": "حروف الجر",
+      "subaxis_en": "Prepositions",
+      "tags": [
+        "prepositions",
+        "movement",
+        "direction"
+      ],
+      "title_ar": "حروف جر الحركة والاتجاه",
+      "title_en": "Movement prepositions: to, into, onto, across, through",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الصفات",
+      "axis_en": "Adjectives",
+      "common_mistake": {
+        "correct_en": "He wore an old brown leather jacket.",
+        "note_ar": "الترتيب الصحيح يبدأ بالعمر ثم اللون ثم المادة قبل الاسم.",
+        "wrong_en": "He wore a leather brown old jacket."
+      },
+      "examples": [
+        {
+          "ar": "حملت حقيبة جلدية بنية قديمة صغيرة.",
+          "en": "She carried a small old brown leather bag."
+        },
+        {
+          "ar": "اشترينا طاولة خشبية مستديرة كبيرة جميلة.",
+          "en": "We bought a beautiful large round wooden table."
+        }
+      ],
+      "exercise": {
+        "answer_en": "small red wooden",
+        "prompt_ar": "رتب الصفات الثلاث قبل اسم الصندوق ترتيباً صحيحاً.",
+        "prompt_en": "Choose the correct order: a ____ box. (red / small / wooden)"
+      },
+      "id": "G0126",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "opinion + size + age + shape + colour + origin + material + purpose + noun",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "عند اجتماع صفات كثيرة قبل الاسم نرتبها من الرأي إلى الحجم ثم العمر ثم الشكل ثم اللون ثم الأصل ثم المادة ثم الغرض. في الكلام اليومي نكتفي غالباً بصفتين أو ثلاث حتى لا تثقل الجملة.",
+      "subaxis_ar": "الصفات",
+      "subaxis_en": "Adjectives",
+      "tags": [
+        "adjectives",
+        "adjective-order",
+        "description"
+      ],
+      "title_ar": "ترتيب الصفات قبل الاسم",
+      "title_en": "Adjective order",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الصفات",
+      "axis_en": "Adjectives",
+      "common_mistake": {
+        "correct_en": "I am bored in this lesson.",
+        "note_ar": "المتكلم يصف شعوره هو، فنستخدم صيغة الشعور لا صيغة وصف المسبب.",
+        "wrong_en": "I am boring in this lesson."
+      },
+      "examples": [
+        {
+          "ar": "شعرت بالملل أثناء الاجتماع الطويل.",
+          "en": "I was bored during the long meeting."
+        },
+        {
+          "ar": "كان الاجتماع الطويل مملاً للجميع.",
+          "en": "The long meeting was boring for everyone."
+        }
+      ],
+      "exercise": {
+        "answer_en": "surprising",
+        "prompt_ar": "أكمل بصفة تصف الخبر المسبب للدهشة.",
+        "prompt_en": "The news was ____, so everyone smiled. (surprise)"
+      },
+      "id": "G0127",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "person feels + -ed adjective / thing is + -ing adjective",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "الصفة المنتهية بصيغة المفعول تصف شعور الشخص، والصفة المنتهية بصيغة الاستمرار تصف الشيء أو الموقف المسبب للشعور. فالشخص يشعر بالتعب، والعمل الطويل يكون متعباً في وصفه.",
+      "subaxis_ar": "الصفات",
+      "subaxis_en": "Adjectives",
+      "tags": [
+        "adjectives",
+        "ed-ing",
+        "feelings"
+      ],
+      "title_ar": "الصفات المنتهية بصيغتي الشعور والوصف",
+      "title_en": "-ed and -ing adjectives",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "المقارنة والتفضيل",
+      "axis_en": "Comparison",
+      "common_mistake": {
+        "correct_en": "My bag is heavier than yours.",
+        "note_ar": "الصفة المنتهية بحرف العلة بعد ساكن يتحول حرفها الأخير قبل إضافة نهاية المقارنة.",
+        "wrong_en": "My bag is heavyer than yours."
+      },
+      "examples": [
+        {
+          "ar": "هذا الطريق أطول من الطريق القديم.",
+          "en": "This road is longer than the old road."
+        },
+        {
+          "ar": "اليوم أشد حرارة من الأمس.",
+          "en": "Today is hotter than yesterday."
+        }
+      ],
+      "exercise": {
+        "answer_en": "easier",
+        "prompt_ar": "أكمل بصيغة مقارنة الصفة القصيرة.",
+        "prompt_en": "This exercise is ____ than the first one. (easy)"
+      },
+      "id": "G0128",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "short adjective + -er + than",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نضيف نهاية المقارنة إلى الصفة القصيرة، ونضاعف الحرف الأخير إذا انتهت الصفة بحرف ساكن قبله متحرك واحد. إذا انتهت الصفة بحرف العلة الأخير الصامت حذفناه قبل الإضافة، وبعض الصفات شاذة تُحفظ كما هي.",
+      "subaxis_ar": "المقارنة",
+      "subaxis_en": "Comparison",
+      "tags": [
+        "comparison",
+        "comparative",
+        "short-adjectives"
+      ],
+      "title_ar": "مقارنة الصفات القصيرة",
+      "title_en": "Comparatives of short adjectives",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "المقارنة والتفضيل",
+      "axis_en": "Comparison",
+      "common_mistake": {
+        "correct_en": "This lesson is easier than the last lesson.",
+        "note_ar": "الصفة القصيرة تأخذ نهاية المقارنة وحدها، فلا نضيف قبلها كلمة الأكثر.",
+        "wrong_en": "This lesson is more easier than the last lesson."
+      },
+      "examples": [
+        {
+          "ar": "هذه القصة أكثر إثارة للاهتمام من القصة السابقة.",
+          "en": "This story is more interesting than the last one."
+        },
+        {
+          "ar": "الدراجة أنفع من السيارة في هذا الشارع الضيق.",
+          "en": "A bicycle is more useful than a car in this narrow street."
+        }
+      ],
+      "exercise": {
+        "answer_en": "more effective",
+        "prompt_ar": "أكمل بصيغة مقارنة الصفة الطويلة.",
+        "prompt_en": "Learning words daily is ____ than studying once a month. (effective)"
+      },
+      "id": "G0129",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "more + long adjective + than",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نضع كلمة الأكثر قبل الصفة الطويلة بدل إضافة نهاية المقارنة إليها، ثم نذكر الطرف الثاني بعد كلمة المقارنة. لا نجمع بين كلمة الأكثر ونهاية المقارنة في الصفة نفسها.",
+      "subaxis_ar": "المقارنة",
+      "subaxis_en": "Comparison",
+      "tags": [
+        "comparison",
+        "comparative",
+        "long-adjectives"
+      ],
+      "title_ar": "مقارنة الصفات الطويلة وكلمة المقارنة",
+      "title_en": "Comparatives of long adjectives with than",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "المقارنة والتفضيل",
+      "axis_en": "Comparison",
+      "common_mistake": {
+        "correct_en": "He is the tallest boy in class.",
+        "note_ar": "الصفة القصيرة تأخذ نهاية التفضيل مع أداة التعريف، فلا نضع قبلها كلمة الأكثر.",
+        "wrong_en": "He is the most tall boy in class."
+      },
+      "examples": [
+        {
+          "ar": "هذا أطول مبنى في مدينتنا.",
+          "en": "This is the tallest building in our city."
+        },
+        {
+          "ar": "هي أكثر سائقي العائلة حذراً.",
+          "en": "She is the most careful driver in the family."
+        }
+      ],
+      "exercise": {
+        "answer_en": "the coldest",
+        "prompt_ar": "أكمل بصيغة التفضيل العليا مع أداة التعريف.",
+        "prompt_en": "Winter is ____ season in this country. (cold)"
+      },
+      "id": "G0130",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "the + short adjective + -est / the most + long adjective",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم صيغة التفضيل العليا عند مقارنة واحد بمجموعة كاملة، وتسبقها أداة التعريف غالباً. الصفة القصيرة تأخذ نهاية التفضيل، والطويلة تسبقها كلمة الأكثر، وبعض الصفات شاذة تُحفظ كما هي.",
+      "subaxis_ar": "المقارنة",
+      "subaxis_en": "Comparison",
+      "tags": [
+        "comparison",
+        "superlative",
+        "the-most"
+      ],
+      "title_ar": "صيغة التفضيل العليا",
+      "title_en": "Superlatives",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "المقارنة والتفضيل",
+      "axis_en": "Comparison",
+      "common_mistake": {
+        "correct_en": "She is as tall as her sister.",
+        "note_ar": "بين جزأي صيغة التساوي تأتي الصفة في صورتها الأصلية بلا نهاية مقارنة.",
+        "wrong_en": "She is as taller as her sister."
+      },
+      "examples": [
+        {
+          "ar": "أخي بطول أبي نفسه.",
+          "en": "My brother is as tall as my father."
+        },
+        {
+          "ar": "هذه الحقيبة ليست بثقل تلك الحقيبة.",
+          "en": "This bag is not as heavy as that one."
+        }
+      ],
+      "exercise": {
+        "answer_en": "as long as",
+        "prompt_ar": "أكمل بصيغة التساوي الدالة على تساوي الطول.",
+        "prompt_en": "The new bridge is ____ the old bridge. (long)"
+      },
+      "id": "G0131",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "as + adjective + as",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم صيغة التساوي للدلالة على أن الطرفين متساويان في صفة ما، وتوضع الصفة في صورتها الأصلية بين جزأي الصيغة. في النفي تدل الصيغة على أن الطرف الأول أقل من الثاني في تلك الصفة.",
+      "subaxis_ar": "المقارنة",
+      "subaxis_en": "Comparison",
+      "tags": [
+        "comparison",
+        "as-as",
+        "equality"
+      ],
+      "title_ar": "المساواة بصيغة التساوي",
+      "title_en": "As ... as for equality",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الظروف والدرجة",
+      "axis_en": "Adverbs and degree",
+      "common_mistake": {
+        "correct_en": "He always goes to work by bus.",
+        "note_ar": "ظرف التكرار يأتي قبل الفعل الرئيسي لا بعده في هذه الجملة.",
+        "wrong_en": "He goes always to work by bus."
+      },
+      "examples": [
+        {
+          "ar": "تمشي إلى المدرسة عادةً في الصباح.",
+          "en": "She usually walks to school in the morning."
+        },
+        {
+          "ar": "هم مستعدون دائماً قبل الساعة الثامنة.",
+          "en": "They are always ready before eight."
+        }
+      ],
+      "exercise": {
+        "answer_en": "often",
+        "prompt_ar": "ضع ظرف التكرار في موضعه الصحيح قبل الفعل الرئيسي.",
+        "prompt_en": "Rewrite with the adverb in the right place: I (often) read before sleep. I ____ read before sleep."
+      },
+      "id": "G0132",
+      "level": "A1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "subject + frequency adverb + main verb / subject + be + frequency adverb",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "يأتي ظرف التكرار قبل الفعل الرئيسي عادةً، ويأتي بعد فعل الكينونة. مع الأفعال المساعدة يأتي الظرف غالباً بعد الفعل المساعد الأول وقبل الفعل الرئيسي.",
+      "subaxis_ar": "الظروف",
+      "subaxis_en": "Adverbs",
+      "tags": [
+        "adverbs",
+        "frequency",
+        "word-order"
+      ],
+      "title_ar": "موضع ظروف التكرار",
+      "title_en": "Adverbs of frequency: position",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الظروف والدرجة",
+      "axis_en": "Adverbs and degree",
+      "common_mistake": {
+        "correct_en": "Please speak slowly in the meeting.",
+        "note_ar": "وصف كيفية الكلام يحتاج إلى ظرف حال لا إلى صفة.",
+        "wrong_en": "Please speak slow in the meeting."
+      },
+      "examples": [
+        {
+          "ar": "أجابت عن الأسئلة بعناية.",
+          "en": "She answered the questions carefully."
+        },
+        {
+          "ar": "يجري بسرعة ويعمل بجد كل يوم.",
+          "en": "He runs fast and works hard every day."
+        }
+      ],
+      "exercise": {
+        "answer_en": "quietly",
+        "prompt_ar": "أكمل بظرف حال مكوّن من الصفة المعطاة.",
+        "prompt_en": "The baby slept ____ all night. (quiet)"
+      },
+      "id": "G0133",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "adjective + -ly = adverb of manner",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نكوّن ظرف الحال غالباً بإضافة نهاية الظرف إلى الصفة، فيصف كيفية حدوث الفعل. تتغير نهاية بعض الصفات قبل الإضافة، وبعض الظروف شاذة فتطابق الصفة أو تختلف عنها تماماً وتُحفظ كما هي.",
+      "subaxis_ar": "الظروف",
+      "subaxis_en": "Adverbs",
+      "tags": [
+        "adverbs",
+        "manner",
+        "ly-formation"
+      ],
+      "title_ar": "تكوين ظروف الحال",
+      "title_en": "Manner adverbs: formation",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الظروف والدرجة",
+      "axis_en": "Adverbs and degree",
+      "common_mistake": {
+        "correct_en": "The room is big enough for ten people.",
+        "note_ar": "كلمة الكفاية تأتي بعد الصفة لا قبلها.",
+        "wrong_en": "The room is enough big for ten people."
+      },
+      "examples": [
+        {
+          "ar": "هذا الشاي ساخن بما يكفي لشربه الآن.",
+          "en": "This tea is hot enough to drink now."
+        },
+        {
+          "ar": "الصندوق أثقل مما يستطيع شخص واحد حمله.",
+          "en": "The box is too heavy for one person."
+        }
+      ],
+      "exercise": {
+        "answer_en": "too",
+        "prompt_ar": "أكمل بكلمة الزيادة قبل الصفة.",
+        "prompt_en": "The soup is ____ hot to eat yet."
+      },
+      "id": "G0134",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "adjective + enough / too + adjective",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "كلمة الكفاية تأتي بعد الصفة وتفيد بلوغ الحد المطلوب، وكلمة الزيادة تأتي قبل الصفة وتفيد تجاوز الحد المناسب. بعد كلمة الزيادة مع الصفة نذكر غالباً من أو ما لا يناسبه الأمر.",
+      "subaxis_ar": "الظروف",
+      "subaxis_en": "Adverbs",
+      "tags": [
+        "adverbs",
+        "enough-too",
+        "degree"
+      ],
+      "title_ar": "الكفاية والزيادة مع الصفة",
+      "title_en": "Enough and too with adjectives",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الظروف والدرجة",
+      "axis_en": "Adverbs and degree",
+      "common_mistake": {
+        "correct_en": "It was such a nice day that we walked to the river.",
+        "note_ar": "قبل العبارة الاسمية التي فيها صفة واسم نستخدم صيغة الشدة الثانية لا الأولى.",
+        "wrong_en": "It was so a nice day that we walked to the river."
+      },
+      "examples": [
+        {
+          "ar": "كان المنظر جميلاً جداً حتى بقينا ساعة.",
+          "en": "The view was so beautiful that we stayed an hour."
+        },
+        {
+          "ar": "كانت قرية هادئة جداً حتى عرف الجميع بعضهم بعضاً.",
+          "en": "It was such a quiet village that everyone knew each other."
+        }
+      ],
+      "exercise": {
+        "answer_en": "so",
+        "prompt_ar": "أكمل بكلمة الشدة المناسبة قبل الظرف.",
+        "prompt_en": "He spoke ____ clearly that everyone understood him."
+      },
+      "id": "G0135",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "so + adjective/adverb / such + adjective + noun",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم كلمة الشدة الأولى قبل الصفة أو الظرف وحدهما، ونستخدم الثانية قبل عبارة اسمية فيها صفة واسم. قد تتبع الصيغتين جملة نتيجة توضح أثر الشدة.",
+      "subaxis_ar": "الظروف",
+      "subaxis_en": "Adverbs",
+      "tags": [
+        "adverbs",
+        "so-such",
+        "intensifiers"
+      ],
+      "title_ar": "المبالغة بصيغتي الشدة",
+      "title_en": "So and such intensifiers",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "بنية الجملة والأسئلة",
+      "axis_en": "Sentence structure and questions",
+      "common_mistake": {
+        "correct_en": "Does he work on Friday?",
+        "note_ar": "بعد الفعل المساعد يبقى الفعل الأساسي في صورته الأصلية دون إضافة.",
+        "wrong_en": "Does he works on Friday?"
+      },
+      "examples": [
+        {
+          "ar": "هل تسكن قرب المدرسة؟",
+          "en": "Do you live near the school?"
+        },
+        {
+          "ar": "هل اتصلت بك أمس؟",
+          "en": "Did she call you yesterday?"
+        }
+      ],
+      "exercise": {
+        "answer_en": "Did",
+        "prompt_ar": "أكمل بالفعل المساعد المناسب للماضي.",
+        "prompt_en": "____ you finish the report yesterday?"
+      },
+      "id": "G0136",
+      "level": "A1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Do/Does/Did + subject + base verb + ...?",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نبدأ السؤال بفعل مساعد ثم الفاعل ثم الفعل الأساسي في صورته الأصلية. نختار الصورة المناسبة بحسب الفاعل والزمن، ولا نضيف علامة الماضي أو المفرد إلى الفعل الأساسي بعد الفعل المساعد.",
+      "subaxis_ar": "أسئلة نعم أو لا",
+      "subaxis_en": "Yes/no questions",
+      "tags": [
+        "questions",
+        "auxiliaries",
+        "present simple",
+        "past simple"
+      ],
+      "title_ar": "أسئلة نعم أو لا في الحاضر والماضي",
+      "title_en": "Yes/No Questions with Do, Does, and Did",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "بنية الجملة والأسئلة",
+      "axis_en": "Sentence structure and questions",
+      "common_mistake": {
+        "correct_en": "Who broke the window?",
+        "note_ar": "عندما نسأل عن الفاعل في السؤال المحايد لا نضيف فعلاً مساعداً، ويأتي الفعل الرئيس في زمنه الصحيح.",
+        "wrong_en": "Who did broke the window?"
+      },
+      "examples": [
+        {
+          "ar": "من كسر النافذة؟",
+          "en": "Who broke the window?"
+        },
+        {
+          "ar": "ماذا اشتريت في السوق؟",
+          "en": "What did you buy at the market?"
+        }
+      ],
+      "exercise": {
+        "answer_en": "Who",
+        "prompt_ar": "أكمل بكلمة السؤال المناسبة عن الفاعل.",
+        "prompt_en": "____ wrote this letter?"
+      },
+      "id": "G0137",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Who/What + verb + ...? (subject) | Who/What + do/does/did + subject + base verb + ...? (object)",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "إذا كان السؤال عن الفاعل نضع كلمة السؤال ثم الفعل مباشرةً دون فعل مساعد إضافي. أما إذا كان السؤال عن المفعول به فنضع كلمة السؤال ثم الفعل المساعد ثم الفاعل ثم الفعل الأساسي.",
+      "subaxis_ar": "أسئلة الاستفهام",
+      "subaxis_en": "Wh-questions",
+      "tags": [
+        "questions",
+        "wh-questions",
+        "subject",
+        "object"
+      ],
+      "title_ar": "السؤال عن الفاعل والسؤال عن المفعول به",
+      "title_en": "Wh-Questions: Subject vs Object",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "بنية الجملة والأسئلة",
+      "axis_en": "Sentence structure and questions",
+      "common_mistake": {
+        "correct_en": "You live here, don't you?",
+        "note_ar": "يجب أن يطابق السؤال القصير فعل الجملة وفاعلها.",
+        "wrong_en": "You live here, isn't it?"
+      },
+      "examples": [
+        {
+          "ar": "أنت مستعد، أليس كذلك؟",
+          "en": "You are ready, aren't you?"
+        },
+        {
+          "ar": "هي لم تتصل، أليس كذلك؟",
+          "en": "She didn't call, did she?"
+        }
+      ],
+      "exercise": {
+        "answer_en": "haven't",
+        "prompt_ar": "أكمل بالسؤال القصير المناسب.",
+        "prompt_en": "They have finished, ____ they?"
+      },
+      "id": "G0138",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Positive statement, negative tag? | Negative statement, positive tag?",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نضيف في آخر الجملة سؤالاً قصيراً للتأكيد أو طلب الموافقة. إذا كانت الجملة مثبتة جاء السؤال القصير منفياً، وإذا كانت منفية جاء مثبتاً، مع مطابقة الفعل المساعد والفاعل.",
+      "subaxis_ar": "الأسئلة القصيرة في آخر الجملة",
+      "subaxis_en": "Question tags",
+      "tags": [
+        "questions",
+        "question tags",
+        "auxiliaries"
+      ],
+      "title_ar": "الأسئلة القصيرة للتأكيد",
+      "title_en": "Question Tags",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "بنية الجملة والأسئلة",
+      "axis_en": "Sentence structure and questions",
+      "common_mistake": {
+        "correct_en": "She doesn't like tea.",
+        "note_ar": "بعد أداة النفي والفعل المساعد يبقى الفعل الأساسي دون إضافة.",
+        "wrong_en": "She doesn't likes tea."
+      },
+      "examples": [
+        {
+          "ar": "أنا لا أعرف الإجابة.",
+          "en": "I do not know the answer."
+        },
+        {
+          "ar": "هو لم يحضر إلى الصف أمس.",
+          "en": "He didn't come to class yesterday."
+        }
+      ],
+      "exercise": {
+        "answer_en": "are",
+        "prompt_ar": "أكمل بالفعل المساعد المناسب.",
+        "prompt_en": "We ____ not ready yet."
+      },
+      "id": "G0139",
+      "level": "A1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "subject + do/does/did not + base verb | subject + be/have/modal + not + ...",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "ننفي الجملة بوضع أداة النفي بعد الفعل المساعد، وإذا لم يوجد فعل مساعد في الحاضر البسيط أو الماضي البسيط أضفنا فعلاً مساعداً مناسباً. يبقى الفعل الأساسي بعد ذلك في صورته الأصلية.",
+      "subaxis_ar": "النفي",
+      "subaxis_en": "Negation",
+      "tags": [
+        "negation",
+        "auxiliaries",
+        "sentence structure"
+      ],
+      "title_ar": "نفي الجمل بالأفعال المساعدة",
+      "title_en": "Negative Sentences with Auxiliaries",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "بنية الجملة والأسئلة",
+      "axis_en": "Sentence structure and questions",
+      "common_mistake": {
+        "correct_en": "Let's go home.",
+        "note_ar": "بعد صيغة الاقتراح الجماعي يأتي الفعل في صورته الأصلية دون أداة مصدر.",
+        "wrong_en": "Let's to go home."
+      },
+      "examples": [
+        {
+          "ar": "من فضلك أغلق الباب بهدوء.",
+          "en": "Please close the door quietly."
+        },
+        {
+          "ar": "لنبدأ الدرس الآن.",
+          "en": "Let's start the lesson now."
+        }
+      ],
+      "exercise": {
+        "accepted_answers": [
+          "Open",
+          "Close",
+          "Read"
+        ],
+        "answer_en": "Open",
+        "prompt_ar": "أكمل بفعل الأمر المناسب.",
+        "prompt_en": "____ your books, please."
+      },
+      "id": "G0140",
+      "level": "A1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Base verb + ... | Don't + base verb + ... | Let's + base verb + ...",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نبدأ الأمر بالفعل في صورته الأصلية دون فاعل ظاهر، ونضيف أداة النفي قبله عند النهي. نستخدم صيغة الاقتراح الجماعي عندما ندعو أنفسنا مع الآخرين إلى فعل شيء.",
+      "subaxis_ar": "الأمر والاقتراح",
+      "subaxis_en": "Imperatives and suggestions",
+      "tags": [
+        "imperatives",
+        "suggestions",
+        "sentence structure"
+      ],
+      "title_ar": "صيغة الأمر والاقتراح الجماعي",
+      "title_en": "Imperatives and Let's",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "بنية الجملة والأسئلة",
+      "axis_en": "Sentence structure and questions",
+      "common_mistake": {
+        "correct_en": "There are two chairs in the room.",
+        "note_ar": "يجب أن تطابق الصيغة الاسم الذي يليها في العدد.",
+        "wrong_en": "There is two chairs in the room."
+      },
+      "examples": [
+        {
+          "ar": "توجد حديقة قرب بيتي.",
+          "en": "There is a park near my house."
+        },
+        {
+          "ar": "كان هناك طلاب كثيرون في القاعة.",
+          "en": "There were many students in the hall."
+        }
+      ],
+      "exercise": {
+        "answer_en": "is",
+        "prompt_ar": "أكمل بصيغة الوجود المناسبة للمفرد في الحاضر.",
+        "prompt_en": "There ____ a bank on this street."
+      },
+      "id": "G0141",
+      "level": "A1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "There is/was + singular noun | There are/were + plural noun",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم هذه الصيغة للقول بوجود شيء أو أشياء في مكان ما. نختار صورة المفرد أو الجمع بحسب الاسم الذي يليها، ونختار زمن الحاضر أو الماضي بحسب وقت الحدث.",
+      "subaxis_ar": "صيغة الوجود",
+      "subaxis_en": "There is / there are",
+      "tags": [
+        "there is",
+        "there are",
+        "existence",
+        "agreement"
+      ],
+      "title_ar": "القول بوجود شيء في الحاضر والماضي",
+      "title_en": "There Is, Are, Was, and Were",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "المطابقة والأسماء",
+      "axis_en": "Agreement and nouns",
+      "common_mistake": {
+        "correct_en": "The list of names is long.",
+        "note_ar": "الفاعل الحقيقي هنا مفرد، وما بعده وصف إضافي لا يغير صورة الفعل.",
+        "wrong_en": "The list of names are long."
+      },
+      "examples": [
+        {
+          "ar": "علبة الأقلام على المكتب.",
+          "en": "The box of pens is on the desk."
+        },
+        {
+          "ar": "كل طالب في الصف لديه دفتر.",
+          "en": "Everyone in the class has a notebook."
+        }
+      ],
+      "exercise": {
+        "answer_en": "is",
+        "prompt_ar": "أكمل بصورة الفعل المناسبة للفاعل المفرد.",
+        "prompt_en": "The quality of these products ____ high."
+      },
+      "id": "G0142",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "singular subject + singular verb | plural subject + plural verb",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "الفاعل الحقيقي هو الذي يحدد صورة الفعل، لا أقرب اسم إلى الفعل. الأسماء التي تبدو جمعاً في الشكل لكنها تدل على شيء واحد تعامل معاملة المفرد، وبعض الكلمات الدالة على كل فرد على حدة تعامل أيضاً معاملة المفرد.",
+      "subaxis_ar": "مطابقة الفاعل والفعل",
+      "subaxis_en": "Subject-verb agreement",
+      "tags": [
+        "agreement",
+        "subject",
+        "verb"
+      ],
+      "title_ar": "مطابقة الفاعل والفعل في الحالات الصعبة",
+      "title_en": "Subject-Verb Agreement with Tricky Subjects",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "المطابقة والأسماء",
+      "axis_en": "Agreement and nouns",
+      "common_mistake": {
+        "correct_en": "I need a lot of information.",
+        "note_ar": "هذا الاسم غير معدود، فلا يجمع ولا يستخدم مع كلمة الكمية الخاصة بالمعدود.",
+        "wrong_en": "I need many informations."
+      },
+      "examples": [
+        {
+          "ar": "أحتاج إلى بعض الماء، من فضلك.",
+          "en": "I need some water, please."
+        },
+        {
+          "ar": "اشترت ثلاث تفاحات في السوق.",
+          "en": "She bought three apples at the market."
+        }
+      ],
+      "exercise": {
+        "answer_en": "much",
+        "prompt_ar": "أكمل بكلمة الكمية المناسبة لاسم غير معدود.",
+        "prompt_en": "How ____ sugar do you want?"
+      },
+      "id": "G0143",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "countable noun: one book, two books | uncountable noun: some water, much water",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "الأسماء المعدودة يمكن عدها وجمعها، أما غير المعدودة فلا تجمع عادةً وتعامل معاملة المفرد. نستخدم كلمات كمية مختلفة بحسب نوع الاسم، ونستخدم وحدات قياس عند عد الأشياء غير المعدودة.",
+      "subaxis_ar": "الأسماء المعدودة وغير المعدودة",
+      "subaxis_en": "Countable and uncountable nouns",
+      "tags": [
+        "nouns",
+        "countable",
+        "uncountable",
+        "quantity"
+      ],
+      "title_ar": "الأسماء المعدودة وغير المعدودة",
+      "title_en": "Countable and Uncountable Nouns",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "المطابقة والأسماء",
+      "axis_en": "Agreement and nouns",
+      "common_mistake": {
+        "correct_en": "Two men came to the office.",
+        "note_ar": "صورة جمع هذا الاسم شاذة ويتغير فيها حرف العلة.",
+        "wrong_en": "Two mans came to the office."
+      },
+      "examples": [
+        {
+          "ar": "الأطفال يلعبون في الحديقة.",
+          "en": "The children are playing in the garden."
+        },
+        {
+          "ar": "هذه الأغنام قرب المزرعة.",
+          "en": "These sheep are near the farm."
+        }
+      ],
+      "exercise": {
+        "answer_en": "feet",
+        "prompt_ar": "أكمل بصورة الجمع الشاذة المناسبة.",
+        "prompt_en": "My ____ hurt after the long walk."
+      },
+      "id": "G0144",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "man → men | child → children | tooth → teeth | sheep → sheep",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "بعض الأسماء لا تجمع بإضافة الحرف المعتاد في آخرها، بل يتغير شكلها أو يبقى كما هو في المفرد والجمع. تحفظ هذه الصور الشاذة كما هي وتستخدم مع فعل جمع عند قصد أكثر من واحد.",
+      "subaxis_ar": "جمع الأسماء",
+      "subaxis_en": "Plural nouns",
+      "tags": [
+        "nouns",
+        "plurals",
+        "irregular forms"
+      ],
+      "title_ar": "صور الجمع الشاذة",
+      "title_en": "Irregular Plurals",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الجمل الموصولة",
+      "axis_en": "Relative clauses",
+      "common_mistake": {
+        "correct_en": "The man who lives here is my uncle.",
+        "note_ar": "نستخدم ضمير الوصل الخاص بالأشخاص عند وصف شخص.",
+        "wrong_en": "The man which lives here is my uncle."
+      },
+      "examples": [
+        {
+          "ar": "المعلم الذي ساعدني لطيف.",
+          "en": "The teacher who helped me is kind."
+        },
+        {
+          "ar": "الكتاب الذي اشتريته مفيد.",
+          "en": "The book that I bought is useful."
+        }
+      ],
+      "exercise": {
+        "accepted_answers": [
+          "who",
+          "that"
+        ],
+        "answer_en": "who",
+        "prompt_ar": "أكمل بضمير الوصل المناسب لوصف شخص.",
+        "prompt_en": "The woman ____ called you is waiting outside."
+      },
+      "id": "G0145",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "noun + who/that + verb (person) | noun + which/that + verb (thing)",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم الجملة الموصولة لإضافة معلومة عن اسم قبلها وتوضيح المقصود به. نختار ضمير الوصل بحسب كون الاسم شخصاً أو شيئاً، ويمكن حذف الضمير أحياناً إذا كان مفعولاً به في الجملة الموصولة.",
+      "subaxis_ar": "ضمائر الوصل الأساسية",
+      "subaxis_en": "Basic relative pronouns",
+      "tags": [
+        "relative clauses",
+        "who",
+        "which",
+        "that"
+      ],
+      "title_ar": "الجمل الموصولة لوصف الأشخاص والأشياء",
+      "title_en": "Relative Clauses with Who, Which, and That",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الجمل الموصولة",
+      "axis_en": "Relative clauses",
+      "common_mistake": {
+        "correct_en": "This is the city that I visited last year.",
+        "note_ar": "إذا كان المكان مفعولاً به للفعل فلا نستخدم صيغة المكان بهذه الطريقة.",
+        "wrong_en": "This is the city where I visited it last year."
+      },
+      "examples": [
+        {
+          "ar": "الطالب الذي حقيبته حمراء يجلس بقربي.",
+          "en": "The student whose bag is red sits near me."
+        },
+        {
+          "ar": "هذا هو البيت الذي نشأت فيه.",
+          "en": "This is the house where I grew up."
+        }
+      ],
+      "exercise": {
+        "accepted_answers": [
+          "when",
+          "that"
+        ],
+        "answer_en": "when",
+        "prompt_ar": "أكمل بكلمة الوصل المناسبة للزمان.",
+        "prompt_en": "I remember the day ____ we first met."
+      },
+      "id": "G0146",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "noun + whose + noun | place + where + clause | time + when + clause",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم صيغة الملكية في الجملة الموصولة للدلالة على أن شيئاً يخص الشخص أو الشيء المذكور. ونستخدم صيغتي المكان والزمان لوصف مكان أو وقت، ولا نكرر بعدهما ضميراً يعود على المكان أو الوقت.",
+      "subaxis_ar": "ضمائر وصل الملكية والمكان والزمان",
+      "subaxis_en": "Whose, where, and when",
+      "tags": [
+        "relative clauses",
+        "whose",
+        "where",
+        "when"
+      ],
+      "title_ar": "الجمل الموصولة للملكية والمكان والزمان",
+      "title_en": "Relative Clauses with Whose, Where, and When",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الجمل الموصولة",
+      "axis_en": "Relative clauses",
+      "common_mistake": {
+        "correct_en": "My sister, who lives nearby, helps me.",
+        "note_ar": "في الجملة غير المحددة لا نستخدم ضمير الوصل العام مع الأشخاص.",
+        "wrong_en": "My sister, that lives nearby, helps me."
+      },
+      "examples": [
+        {
+          "ar": "الطلاب الذين يدرسون يومياً يتحسنون بسرعة.",
+          "en": "Students who study daily improve quickly."
+        },
+        {
+          "ar": "أخي، الذي يعيش في عمان، يزورنا غالباً.",
+          "en": "My brother, who lives in Amman, visits us often."
+        }
+      ],
+      "exercise": {
+        "answer_en": "which",
+        "prompt_ar": "أكمل بضمير الوصل المناسب لمعلومة إضافية عن شيء.",
+        "prompt_en": "The museum, ____ opened last year, is very popular."
+      },
+      "id": "G0147",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "defining: noun + who/which/that + clause (no commas) | non-defining: noun, who/which + clause, ... (between commas)",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "الجملة الموصولة المحددة توضح أي شخص أو شيء نقصد، ولا توضع بين فاصلتين. أما غير المحددة فتضيف معلومة إضافية عن اسم معروف أصلاً، وتوضع بين فاصلتين ولا يحذف ضمير الوصل فيها.",
+      "subaxis_ar": "أنواع الجمل الموصولة",
+      "subaxis_en": "Types of relative clauses",
+      "tags": [
+        "relative clauses",
+        "defining",
+        "non-defining",
+        "punctuation"
+      ],
+      "title_ar": "الجملة الموصولة المحددة وغير المحددة",
+      "title_en": "Defining vs Non-Defining Relative Clauses",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "صيغ الفعل بعد الأفعال وحروف الجر",
+      "axis_en": "Verb forms: gerunds and infinitives",
+      "common_mistake": {
+        "correct_en": "He is good at drawing maps.",
+        "note_ar": "بعد حرف الجر نستخدم صورة الاسم الفعلي لا المصدر.",
+        "wrong_en": "He is good at to draw maps."
+      },
+      "examples": [
+        {
+          "ar": "شكراً لك على مساعدتي.",
+          "en": "Thank you for helping me."
+        },
+        {
+          "ar": "هي مهتمة بتعلم العربية.",
+          "en": "She is interested in learning Arabic."
+        }
+      ],
+      "exercise": {
+        "answer_en": "seeing",
+        "prompt_ar": "أكمل بصورة الفعل المناسبة بعد حرف الجر.",
+        "prompt_en": "I am looking forward to ____ you soon."
+      },
+      "id": "G0148",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "preposition + verb-ing",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "بعد حرف الجر يأتي الفعل في صورة الاسم الفعلي المنتهي بعلامة خاصة، ولا يأتي في صورته الأصلية. يسري هذا أيضاً عندما يكون حرف الجر جزءاً من تركيب ثابت مع فعل أو صفة.",
+      "subaxis_ar": "صيغة الاسم الفعلي بعد حرف الجر",
+      "subaxis_en": "Gerunds after prepositions",
+      "tags": [
+        "gerund",
+        "prepositions",
+        "verb forms"
+      ],
+      "title_ar": "استخدام صيغة الاسم الفعلي بعد حروف الجر",
+      "title_en": "Gerund after Prepositions",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "صيغ الفعل بعد الأفعال وحروف الجر",
+      "axis_en": "Verb forms: gerunds and infinitives",
+      "common_mistake": {
+        "correct_en": "I came here to learn English.",
+        "note_ar": "لبيان الهدف نستخدم المصدر بعد الفعل الأساسي.",
+        "wrong_en": "I came here for learn English."
+      },
+      "examples": [
+        {
+          "ar": "ذهبت إلى المكتبة لاستعارة كتاب.",
+          "en": "I went to the library to borrow a book."
+        },
+        {
+          "ar": "ادخرت المال لشراء دراجة.",
+          "en": "She saved money to buy a bicycle."
+        }
+      ],
+      "exercise": {
+        "answer_en": "to",
+        "prompt_ar": "أكمل بأداة المصدر المناسبة لبيان الهدف.",
+        "prompt_en": "He studied hard ____ pass the exam."
+      },
+      "id": "G0149",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "verb + to + base verb (purpose)",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم المصدر لبيان سبب القيام بفعل أو الهدف منه، ويجيب عن سؤال لماذا. يمكن تقوية المعنى بصيغة أطول تعني من أجل أن، خاصةً في الكتابة الرسمية.",
+      "subaxis_ar": "المصدر لبيان الهدف",
+      "subaxis_en": "Infinitive of purpose",
+      "tags": [
+        "infinitive",
+        "purpose",
+        "verb forms"
+      ],
+      "title_ar": "المصدر لبيان سبب الفعل وهدفه",
+      "title_en": "Infinitive of Purpose",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "صيغ الفعل بعد الأفعال وحروف الجر",
+      "axis_en": "Verb forms: gerunds and infinitives",
+      "common_mistake": {
+        "correct_en": "Remember to lock the door when you leave.",
+        "note_ar": "المصدر هنا يدل على فعل يجب القيام به في المستقبل.",
+        "wrong_en": "Remember locking the door when you leave."
+      },
+      "examples": [
+        {
+          "ar": "توقفت عن شرب القهوة في المساء.",
+          "en": "I stopped drinking coffee in the evening."
+        },
+        {
+          "ar": "تذكر أن تقفل الباب قبل أن تغادر.",
+          "en": "Remember to lock the door before you leave."
+        }
+      ],
+      "exercise": {
+        "answer_en": "opening",
+        "prompt_ar": "أكمل بصورة الفعل التي تدل على تجربة حل.",
+        "prompt_en": "Try ____ the window if the room is hot."
+      },
+      "id": "G0150",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "stop/remember/try + verb-ing | stop/remember/try + to + base verb",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "بعض الأفعال يتغير معناها بحسب ما يليها، فصورة الاسم الفعلي تدل غالباً على فعل يحدث أو حدث، بينما يدل المصدر على فعل مقصود أو لم يحدث بعد. يجب الانتباه إلى المعنى المطلوب قبل اختيار الصورة.",
+      "subaxis_ar": "تغير المعنى بحسب صيغة الفعل",
+      "subaxis_en": "Meaning change: gerund vs infinitive",
+      "tags": [
+        "gerund",
+        "infinitive",
+        "meaning change"
+      ],
+      "title_ar": "تغير المعنى مع صيغة الاسم الفعلي والمصدر",
+      "title_en": "Verb + Gerund vs Infinitive: Meaning Change",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "صيغ الفعل بعد الأفعال وحروف الجر",
+      "axis_en": "Verb forms: gerunds and infinitives",
+      "common_mistake": {
+        "correct_en": "She let me use her dictionary.",
+        "note_ar": "بعد فعل السماح يأتي الفعل الثاني دون أداة مصدر.",
+        "wrong_en": "She let me to use her dictionary."
+      },
+      "examples": [
+        {
+          "ar": "جعلنا المعلم نكرر الجملة.",
+          "en": "The teacher made us repeat the sentence."
+        },
+        {
+          "ar": "من فضلك دعني أشرح الفكرة.",
+          "en": "Please let me explain the idea."
+        }
+      ],
+      "exercise": {
+        "answer_en": "carry",
+        "prompt_ar": "أكمل بالفعل في صورته الأصلية دون أداة مصدر.",
+        "prompt_en": "Can you help me ____ this box?"
+      },
+      "id": "G0151",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "make/let/help + person + base verb",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "بعد فعلي الإجبار والسماح يأتي الفعل الثاني في صورته الأصلية دون أداة مصدر، وبعد فعل المساعدة تجوز الصورتان مع الأداة ودونها. أما في صيغة المبني للمجهول مع فعل الإجبار فتعود أداة المصدر قبل الفعل الثاني.",
+      "subaxis_ar": "الفعل الأصلي دون أداة مصدر",
+      "subaxis_en": "Bare infinitive",
+      "tags": [
+        "bare infinitive",
+        "make",
+        "let",
+        "help"
+      ],
+      "title_ar": "الفعل الثاني دون أداة مصدر بعد أفعال معينة",
+      "title_en": "Make, Let, and Help + Bare Infinitive",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الروابط والجمل التابعة",
+      "axis_en": "Connectors and clauses",
+      "common_mistake": {
+        "correct_en": "Because I was tired, I stayed home.",
+        "note_ar": "لا نجمع بين رابط السبب ورابط النتيجة في الجملة نفسها.",
+        "wrong_en": "Because I was tired, so I stayed home."
+      },
+      "examples": [
+        {
+          "ar": "بقيت في البيت لأنني كنت متعباً.",
+          "en": "I stayed home because I was tired."
+        },
+        {
+          "ar": "رغم أن الجو كان بارداً، ذهبنا في نزهة.",
+          "en": "Although it was cold, we went for a walk."
+        }
+      ],
+      "exercise": {
+        "answer_en": "so",
+        "prompt_ar": "أكمل برابط النتيجة المناسب.",
+        "prompt_en": "She studied hard, ____ she passed the exam."
+      },
+      "id": "G0152",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "clause + because + clause | clause, so + clause | Although + clause, clause | clause, but + clause",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "تربط هذه الكلمات بين جملتين وتوضح العلاقة بينهما، فبعضها للسبب وبعضها للنتيجة وبعضها للتناقض. لا نجمع عادةً بين رابطين يؤديان المعنى نفسه في الجملة الواحدة.",
+      "subaxis_ar": "روابط السبب والنتيجة والتناقض",
+      "subaxis_en": "Reason, result, and contrast linkers",
+      "tags": [
+        "connectors",
+        "because",
+        "although",
+        "result"
+      ],
+      "title_ar": "روابط السبب والنتيجة والتناقض",
+      "title_en": "Connectors: Because, So, Although, and But",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الروابط والجمل التابعة",
+      "axis_en": "Connectors and clauses",
+      "common_mistake": {
+        "correct_en": "First, I opened the book. Finally, I closed it.",
+        "note_ar": "يجب أن يطابق ترتيب الكلمات ترتيب حدوث الخطوات فعلاً.",
+        "wrong_en": "Finally, first I opened the book."
+      },
+      "examples": [
+        {
+          "ar": "أولاً، اغسل يديك. ثم حضر الخضار.",
+          "en": "First, wash your hands. Then, prepare the vegetables."
+        },
+        {
+          "ar": "أخيراً، اكتب اسمك في الأعلى.",
+          "en": "Finally, write your name at the top."
+        }
+      ],
+      "exercise": {
+        "answer_en": "First",
+        "prompt_ar": "أكمل بكلمة الترتيب المناسبة للخطوة الأولى.",
+        "prompt_en": "____, mix the flour and water. Then, wait ten minutes."
+      },
+      "id": "G0153",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "First, ... Then, ... Finally, ...",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم كلمات الترتيب لعرض خطوات أو أحداث بترتيب واضح يسهل على القارئ متابعته. توضع هذه الكلمات غالباً في أول الجملة وتليها فاصلة.",
+      "subaxis_ar": "روابط الترتيب",
+      "subaxis_en": "Sequence linkers",
+      "tags": [
+        "connectors",
+        "sequence",
+        "writing"
+      ],
+      "title_ar": "كلمات ترتيب الخطوات والأحداث",
+      "title_en": "Sequence Linkers: First, Then, Finally",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الروابط والجمل التابعة",
+      "axis_en": "Connectors and clauses",
+      "common_mistake": {
+        "correct_en": "I study hard so that I can pass.",
+        "note_ar": "قبل الجملة الكاملة الدالة على الهدف نستخدم الصيغة المناسبة لا حرف الجر وحده.",
+        "wrong_en": "I study hard for I can pass."
+      },
+      "examples": [
+        {
+          "ar": "أتكلم ببطء حتى يستطيع الجميع أن يفهم.",
+          "en": "I speak slowly so that everyone can understand."
+        },
+        {
+          "ar": "غادرت مبكراً لتلحق بالحافلة.",
+          "en": "She left early in order to catch the bus."
+        }
+      ],
+      "exercise": {
+        "answer_en": "so",
+        "prompt_ar": "أكمل بصيغة الهدف المناسبة قبل جملة كاملة.",
+        "prompt_en": "He wrote the address down ____ that he would not forget it."
+      },
+      "id": "G0154",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "to / in order to + base verb | so that + subject + can/could + base verb",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم صيغ الهدف لبيان الغاية من فعل ما، وتأتي الصيغة القصيرة قبل الفعل الأساسي مباشرةً. أما الصيغة التي تليها جملة كاملة فتحتاج إلى فاعل وفعل مساعد مناسب للقدرة أو الإمكان.",
+      "subaxis_ar": "جمل الهدف",
+      "subaxis_en": "Purpose clauses",
+      "tags": [
+        "purpose clauses",
+        "connectors",
+        "infinitive"
+      ],
+      "title_ar": "صيغ بيان الهدف",
+      "title_en": "Purpose Clauses: To, In Order To, So That",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الروابط والجمل التابعة",
+      "axis_en": "Connectors and clauses",
+      "common_mistake": {
+        "correct_en": "It was such a good day that we stayed outside.",
+        "note_ar": "قبل الاسم الموصوف نستخدم الصيغة الثانية لا الأولى.",
+        "wrong_en": "It was so a good day that we stayed outside."
+      },
+      "examples": [
+        {
+          "ar": "كانت الحقيبة ثقيلة جداً فلم أستطع حملها.",
+          "en": "The bag was so heavy that I could not carry it."
+        },
+        {
+          "ar": "كان درساً مفيداً جداً فكتبت ملاحظات كثيرة.",
+          "en": "It was such a useful lesson that I took many notes."
+        }
+      ],
+      "exercise": {
+        "answer_en": "so",
+        "prompt_ar": "أكمل بصيغة النتيجة المناسبة قبل الصفة.",
+        "prompt_en": "The room was ____ small that we could not all sit down."
+      },
+      "id": "G0155",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "so + adjective/adverb + that + clause | such + (a/an) + adjective + noun + that + clause",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم هاتين الصيغتين لبيان أن صفة أو مقداراً بلغ حداً أدى إلى نتيجة معينة. تأتي الصيغة الأولى مع صفة أو حال، بينما تأتي الثانية قبل اسم موصوف.",
+      "subaxis_ar": "جمل النتيجة",
+      "subaxis_en": "Result clauses",
+      "tags": [
+        "result clauses",
+        "connectors",
+        "so that",
+        "such that"
+      ],
+      "title_ar": "صيغ بيان النتيجة الشديدة",
+      "title_en": "Result Clauses: So...That and Such...That",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "الروابط والجمل التابعة",
+      "axis_en": "Connectors and clauses",
+      "common_mistake": {
+        "correct_en": "She is taller than her brother.",
+        "note_ar": "لا نجمع بين علامتي مقارنة في الصفة نفسها.",
+        "wrong_en": "She is more taller than her brother."
+      },
+      "examples": [
+        {
+          "ar": "هذا الطريق أطول من ذلك الطريق.",
+          "en": "This road is longer than that one."
+        },
+        {
+          "ar": "حقيبتي ثقيلة مثل حقيبتك تماماً.",
+          "en": "My bag is as heavy as yours."
+        }
+      ],
+      "exercise": {
+        "answer_en": "as",
+        "prompt_ar": "أكمل بكلمة التساوي الثانية المناسبة.",
+        "prompt_en": "Today is not as cold ____ yesterday."
+      },
+      "id": "G0156",
+      "level": "A2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "comparative + than | as + adjective/adverb + as",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم صيغة المقارنة الأعلى أو الأدنى مع كلمة المقارنة لبيان الفرق بين شيئين. ونستخدم صيغة التساوي حول الصفة أو الحال لبيان أن الطرفين متساويان في الصفة.",
+      "subaxis_ar": "جمل المقارنة",
+      "subaxis_en": "Comparison clauses",
+      "tags": [
+        "comparison",
+        "than",
+        "as as",
+        "adjectives"
+      ],
+      "title_ar": "المقارنة والتساوي بين طرفين",
+      "title_en": "Comparison Clauses with Than and As",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "بنية الجملة والأسئلة",
+      "axis_en": "Sentence structure and questions",
+      "common_mistake": {
+        "correct_en": "Could you tell me where the station is?",
+        "note_ar": "في السؤال غير المباشر يأتي الفاعل قبل الفعل كما في الجملة العادية.",
+        "wrong_en": "Could you tell me where is the station?"
+      },
+      "examples": [
+        {
+          "ar": "هل يمكنك أن تخبرني أين المحطة؟",
+          "en": "Could you tell me where the station is?"
+        },
+        {
+          "ar": "هل تعرف إن كان المتجر مفتوحاً اليوم؟",
+          "en": "Do you know if the shop is open today?"
+        }
+      ],
+      "exercise": {
+        "answer_en": "starts",
+        "prompt_ar": "أكمل بالفعل المناسب بعد الفاعل في السؤال غير المباشر.",
+        "prompt_en": "Do you know what time the lesson ____?"
+      },
+      "id": "G0157",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Could you tell me + wh-word + subject + verb + ...? | Do you know if/whether + subject + verb + ...?",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نضع السؤال داخل عبارة مهذبة أو بعد فعل يدل على المعرفة أو عدمها، فيعود ترتيب الكلمات إلى ترتيب الجملة العادية. لا نستخدم الفعل المساعد الخاص بالسؤال المباشر، ويأتي الفاعل قبل الفعل.",
+      "subaxis_ar": "الأسئلة غير المباشرة",
+      "subaxis_en": "Indirect questions",
+      "tags": [
+        "indirect questions",
+        "politeness",
+        "word order"
+      ],
+      "title_ar": "الأسئلة غير المباشرة بأسلوب مهذب",
+      "title_en": "Indirect Questions for Politeness",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "التوكيد والتراكيب المتقدمة",
+      "axis_en": "Emphasis and advanced structures",
+      "common_mistake": {
+        "correct_en": "He does like the new job.",
+        "note_ar": "بعد فعل التوكيد يبقى الفعل الأساسي في صورته الأصلية دون إضافة.",
+        "wrong_en": "He does likes the new job."
+      },
+      "examples": [
+        {
+          "ar": "أنا أفهم وجهة نظرك حقاً.",
+          "en": "I do understand your point."
+        },
+        {
+          "ar": "هي اتصلت بك أمس فعلاً.",
+          "en": "She did call you yesterday."
+        }
+      ],
+      "exercise": {
+        "answer_en": "do",
+        "prompt_ar": "أكمل بفعل التوكيد المناسب مع ضمير المتكلم.",
+        "prompt_en": "I ____ appreciate your help."
+      },
+      "id": "G0158",
+      "level": "B1",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "subject + do/does/did + base verb (emphasis)",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نضيف فعلاً مساعداً قبل الفعل الأساسي في الجملة المثبتة لتوكيد صحة الكلام أو الرد على نفي سابق. يبقى الفعل الأساسي في صورته الأصلية، ويحمل الفعل المساعد علامة الزمن والفاعل.",
+      "subaxis_ar": "التوكيد بالفعل المساعد",
+      "subaxis_en": "Emphatic auxiliary",
+      "tags": [
+        "emphasis",
+        "auxiliaries",
+        "sentence structure"
+      ],
+      "title_ar": "توكيد الجملة المثبتة بفعل مساعد",
+      "title_en": "Emphatic Do",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "التوكيد والتراكيب المتقدمة",
+      "axis_en": "Emphasis and advanced structures",
+      "common_mistake": {
+        "correct_en": "Never have I seen this place before.",
+        "note_ar": "عند تقديم ظرف النفي للتوكيد يجب تقديم الفعل المساعد على الفاعل.",
+        "wrong_en": "Never I have seen this place before."
+      },
+      "examples": [
+        {
+          "ar": "لم أر مبنى بهذا الارتفاع من قبل.",
+          "en": "Never have I seen such a tall building."
+        },
+        {
+          "ar": "نادراً ما يصل متأخراً.",
+          "en": "Rarely does he arrive late."
+        }
+      ],
+      "exercise": {
+        "answer_en": "does",
+        "prompt_ar": "أكمل بالفعل المساعد المقدم على الفاعل.",
+        "prompt_en": "Rarely ____ she make mistakes."
+      },
+      "id": "G0159",
+      "level": "B2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "Never/Rarely + auxiliary + subject + main verb (base or past participle after have/has)",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "عندما نبدأ الجملة بظرف نفي أو قلة قوي للتوكيد، نقدم الفعل المساعد على الفاعل كما في السؤال. إذا لم يوجد فعل مساعد أضفنا صورة مناسبة منه وحملت علامة الزمن.",
+      "subaxis_ar": "تقديم ظرف النفي",
+      "subaxis_en": "Inversion after negative adverbials",
+      "tags": [
+        "inversion",
+        "emphasis",
+        "adverbials",
+        "word order"
+      ],
+      "title_ar": "تقديم الفعل المساعد بعد ظرف النفي والقلة",
+      "title_en": "Inversion with Never and Rarely",
+      "vocabulary_links": []
+    },
+    {
+      "axis_ar": "التوكيد والتراكيب المتقدمة",
+      "axis_en": "Emphasis and advanced structures",
+      "common_mistake": {
+        "correct_en": "It was Sara who found the key.",
+        "note_ar": "عند توكيد شخص نستخدم ضمير الوصل الخاص بالأشخاص.",
+        "wrong_en": "It was Sara which found the key."
+      },
+      "examples": [
+        {
+          "ar": "سارة هي التي وجدت المفتاح.",
+          "en": "It was Sara who found the key."
+        },
+        {
+          "ar": "السعر هو ما فاجأنا.",
+          "en": "It was the price that surprised us."
+        }
+      ],
+      "exercise": {
+        "accepted_answers": [
+          "who",
+          "that"
+        ],
+        "answer_en": "who",
+        "prompt_ar": "أكمل بضمير الوصل المناسب لتوكيد شخص.",
+        "prompt_en": "It was the teacher ____ explained the rule clearly."
+      },
+      "id": "G0160",
+      "level": "B2",
+      "link_status": "topic_tags_only",
+      "native_reviewed": false,
+      "pattern_en": "It was + emphasized part + who/that + rest of clause",
+      "proprietary_safe": true,
+      "register": "neutral",
+      "rule_ar": "نستخدم هذه الصيغة لتسليط الضوء على جزء معين من الجملة يراد توكيده أو تصحيحه. يأتي الجزء المؤكد بعد صيغة البداية، ثم تأتي بقية الجملة في صورة جملة موصولة.",
+      "subaxis_ar": "جمل التسليط على جزء من الجملة",
+      "subaxis_en": "Cleft sentences",
+      "tags": [
+        "cleft sentences",
+        "emphasis",
+        "relative clauses"
+      ],
+      "title_ar": "توكيد جزء من الجملة بصيغة خاصة",
+      "title_en": "Cleft Sentences: It Was...Who/That",
+      "vocabulary_links": []
+    }
+  ],
+  "expansion_note": "Cards 61-160 expanding a 60-card core that is not visible in claude-dev; overlap with G0001-G0060 is UNKNOWN until Amal checks.",
+  "lang_pair": "ar-en",
+  "link_status": "topic_tags_only",
+  "native_reviewed": false,
+  "proprietary_safe": true,
+  "range": "G0061-G0160",
+  "schema_status": "proposed_v1_pending_aml_approval",
+  "schema_version": "grammar_v1",
+  "section": "grammar"
+}

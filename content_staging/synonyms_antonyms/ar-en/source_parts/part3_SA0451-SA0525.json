@@ -1,0 +1,1224 @@
+[
+  {
+    "id": "SA0451",
+    "type": "synonym",
+    "word_en": "journey",
+    "word_ar": "رحلة",
+    "pair_en": "trip",
+    "pair_ar": "رحلة قصيرة",
+    "pos": "noun",
+    "nuance_ar": "الرحلة قد تكون طويلة ومخططة، أما الرحلة القصيرة فغالباً أقصر وأخف في الاستعمال اليومي.",
+    "example_en": "Our journey took three days, but the return trip felt much shorter.",
+    "example_ar": "استغرقت رحلتنا ثلاثة أيام، لكن رحلة العودة بدت أقصر بكثير.",
+    "level": "A2",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "id": "SA0452",
+    "type": "antonym",
+    "word_en": "arrival",
+    "word_ar": "وصول",
+    "pair_en": "departure",
+    "pair_ar": "مغادرة",
+    "pos": "noun",
+    "nuance_ar": "الوصول هو بلوغ المكان المقصود، أما المغادرة فهي تركه وبدء الابتعاد عنه.",
+    "example_en": "The arrival was delayed, so our departure moved to the evening.",
+    "example_ar": "تأخر الوصول، فانتقلت مغادرتنا إلى المساء.",
+    "level": "B1",
+    "tags": [
+      "travel",
+      "movement"
+    ]
+  },
+  {
+    "id": "SA0453",
+    "type": "synonym",
+    "word_en": "mistake",
+    "word_ar": "خطأ",
+    "pair_en": "error",
+    "pair_ar": "غلطة",
+    "pos": "noun",
+    "nuance_ar": "الخطأ لفظ عام لما خالف الصواب، أما الغلطة فزلة محددة في قول أو فعل.",
+    "example_en": "One small mistake in the address caused an error in the delivery.",
+    "example_ar": "تسبب خطأ صغير في العنوان في غلطة عند التسليم.",
+    "level": "A2",
+    "tags": [
+      "accuracy"
+    ]
+  },
+  {
+    "example_ar": "نقص الماء مشكلة، لكن يمكن تخزين الفائض لفصل الصيف.",
+    "example_en": "A shortage of water is a problem, but a surplus can be stored for summer.",
+    "id": "SA0454",
+    "level": "B1",
+    "nuance_ar": "النقص يعني أن الكمية أقل من الحاجة، أما الفائض فيعني أنها تزيد عن الحاجة.",
+    "pair_ar": "فائض",
+    "pair_en": "surplus",
+    "pos": "noun",
+    "tags": [
+      "quantity",
+      "supply"
+    ],
+    "type": "antonym",
+    "word_ar": "نقص",
+    "word_en": "shortage"
+  },
+  {
+    "id": "SA0455",
+    "type": "synonym",
+    "word_en": "choice",
+    "word_ar": "اختيار",
+    "pair_en": "option",
+    "pair_ar": "خيار",
+    "pos": "noun",
+    "nuance_ar": "الاختيار هو فعل الانتقاء نفسه، أما الخيار فهو واحد من البدائل المتاحة للانتقاء.",
+    "example_en": "You have a choice between two routes, and each option saves time.",
+    "example_ar": "لديك اختيار بين طريقين، وكل خيار يوفر الوقت.",
+    "level": "A2",
+    "tags": [
+      "decision"
+    ]
+  },
+  {
+    "id": "SA0456",
+    "type": "antonym",
+    "word_en": "success",
+    "word_ar": "نجاح",
+    "pair_en": "failure",
+    "pair_ar": "فشل",
+    "pos": "noun",
+    "nuance_ar": "النجاح بلوغ الهدف المقصود، أما الفشل فعدم بلوغه رغم المحاولة.",
+    "example_en": "Success came after failure taught the team what to change.",
+    "example_ar": "جاء النجاح بعد أن علّم الفشل الفريق ما يجب تغييره.",
+    "level": "B1",
+    "tags": [
+      "outcome"
+    ]
+  },
+  {
+    "id": "SA0457",
+    "type": "synonym",
+    "word_en": "goal",
+    "word_ar": "هدف",
+    "pair_en": "aim",
+    "pair_ar": "غاية",
+    "pos": "noun",
+    "nuance_ar": "الهدف نتيجة محددة يسعى المرء إليها، أما الغاية فأوسع وقد تصف القصد العام.",
+    "example_en": "The goal is clear, and the aim behind it is to help new readers.",
+    "example_ar": "الهدف واضح، والغاية من ورائه مساعدة القراء الجدد.",
+    "level": "B1",
+    "tags": [
+      "purpose"
+    ]
+  },
+  {
+    "id": "SA0458",
+    "type": "antonym",
+    "word_en": "strength",
+    "word_ar": "قوة",
+    "pair_en": "weakness",
+    "pair_ar": "ضعف",
+    "pos": "noun",
+    "nuance_ar": "القوة قدرة على التحمل أو التأثير، أما الضعف فنقص تلك القدرة في موضع معين.",
+    "example_en": "His strength was patience, while his weakness was haste.",
+    "example_ar": "كانت قوته في الصبر، بينما كان ضعفه في التسرع.",
+    "level": "B1",
+    "tags": [
+      "character"
+    ]
+  },
+  {
+    "id": "SA0459",
+    "type": "synonym",
+    "word_en": "result",
+    "word_ar": "نتيجة",
+    "pair_en": "outcome",
+    "pair_ar": "حصيلة",
+    "pos": "noun",
+    "nuance_ar": "النتيجة ما يظهر مباشرة بعد فعل أو اختبار، أما الحصيلة فالمآل النهائي بعد سلسلة أحداث.",
+    "example_en": "The test result was good, and the final outcome pleased everyone.",
+    "example_ar": "كانت نتيجة الاختبار جيدة، وأسعدت الحصيلة النهائية الجميع.",
+    "level": "B1",
+    "tags": [
+      "outcome"
+    ]
+  },
+  {
+    "id": "SA0460",
+    "type": "antonym",
+    "word_en": "safety",
+    "word_ar": "سلامة",
+    "pair_en": "danger",
+    "pair_ar": "خطر",
+    "pos": "noun",
+    "nuance_ar": "السلامة حالة البعد عن الأذى، أما الخطر فاحتمال وقوع الأذى أو مصدره.",
+    "example_en": "Safety improves when every danger is marked clearly.",
+    "example_ar": "تتحسن السلامة عندما يُوضع تنبيه واضح عند كل خطر.",
+    "level": "B1",
+    "tags": [
+      "protection"
+    ]
+  },
+  {
+    "id": "SA0461",
+    "type": "synonym",
+    "word_en": "story",
+    "word_ar": "قصة",
+    "pair_en": "tale",
+    "pair_ar": "حكاية",
+    "pos": "noun",
+    "nuance_ar": "القصة سرد عام لأحداث واقعية أو متخيلة، أما الحكاية فتميل إلى السرد الشعبي أو الخيالي.",
+    "example_en": "The story began in a village, like a tale told by grandparents.",
+    "example_ar": "بدأت القصة في قرية، مثل حكاية يرويها الأجداد.",
+    "level": "A2",
+    "tags": [
+      "reading"
+    ]
+  },
+  {
+    "id": "SA0462",
+    "type": "antonym",
+    "word_en": "entrance",
+    "word_ar": "مدخل",
+    "pair_en": "exit",
+    "pair_ar": "مخرج",
+    "pos": "noun",
+    "nuance_ar": "المدخل موضع الدخول إلى المكان، أما المخرج فموضع الخروج منه.",
+    "example_en": "Use the main entrance and leave through the side exit.",
+    "example_ar": "استعمل المدخل الرئيسي واخرج من المخرج الجانبي.",
+    "level": "A2",
+    "tags": [
+      "places"
+    ]
+  },
+  {
+    "id": "SA0463",
+    "type": "synonym",
+    "word_en": "idea",
+    "word_ar": "فكرة",
+    "pair_en": "concept",
+    "pair_ar": "مفهوم",
+    "pos": "noun",
+    "nuance_ar": "الفكرة خاطر أو تصور أولي، أما المفهوم فتصور منظم له حدود ومعنى أدق.",
+    "example_en": "A simple idea became a clear concept after discussion.",
+    "example_ar": "صارت فكرة بسيطة مفهوماً واضحاً بعد النقاش.",
+    "level": "A2",
+    "tags": [
+      "thinking"
+    ]
+  },
+  {
+    "id": "SA0464",
+    "type": "antonym",
+    "word_en": "summit",
+    "word_ar": "قمة",
+    "pair_en": "base",
+    "pair_ar": "قاعدة",
+    "pos": "noun",
+    "nuance_ar": "القمة أعلى نقطة في الشيء، أما القاعدة فأسفله الذي يستند إليه.",
+    "example_en": "From the summit, the base of the mountain looked far below.",
+    "example_ar": "من القمة بدت قاعدة الجبل بعيدة في الأسفل.",
+    "level": "B2",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "SA0465",
+    "type": "synonym",
+    "word_en": "area",
+    "word_ar": "منطقة",
+    "pair_en": "region",
+    "pair_ar": "إقليم",
+    "pos": "noun",
+    "nuance_ar": "المنطقة مساحة محددة بوجه عام، أما الإقليم فمساحة أوسع تجمعها صفات مشتركة.",
+    "example_en": "This area is quiet, although the wider region is busy.",
+    "example_ar": "هذه المنطقة هادئة، مع أن الإقليم الأوسع مزدحم.",
+    "level": "A2",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "SA0466",
+    "type": "antonym",
+    "word_en": "origin",
+    "word_ar": "أصل",
+    "pair_en": "destination",
+    "pair_ar": "وجهة",
+    "pos": "noun",
+    "nuance_ar": "الأصل منشأ الشيء أو نقطة بدايته، أما الوجهة فالمكان الذي يقصد الوصول إليه.",
+    "example_en": "The origin of the shipment is the port, and its destination is the capital.",
+    "example_ar": "أصل الشحنة من الميناء، ووجهتها هي العاصمة.",
+    "level": "B2",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "id": "SA0467",
+    "type": "synonym",
+    "word_en": "price",
+    "word_ar": "سعر",
+    "pair_en": "cost",
+    "pair_ar": "تكلفة",
+    "pos": "noun",
+    "nuance_ar": "السعر ما يدفعه المشتري للبائع، أما التكلفة فما ينفق لإنتاج الشيء أو تقديمه.",
+    "example_en": "The price is fair because the cost of materials is low.",
+    "example_ar": "السعر عادل لأن تكلفة المواد منخفضة.",
+    "level": "A2",
+    "tags": [
+      "money"
+    ]
+  },
+  {
+    "id": "SA0468",
+    "type": "antonym",
+    "word_en": "victory",
+    "word_ar": "نصر",
+    "pair_en": "defeat",
+    "pair_ar": "هزيمة",
+    "pos": "noun",
+    "nuance_ar": "النصر غلبة في منافسة أو نزاع، أما الهزيمة فخسارة تلك المنافسة أو ذلك النزاع.",
+    "example_en": "Victory followed a narrow defeat in the previous match.",
+    "example_ar": "جاء النصر بعد هزيمة بفارق ضئيل في المباراة السابقة.",
+    "level": "B1",
+    "tags": [
+      "competition"
+    ]
+  },
+  {
+    "id": "SA0469",
+    "type": "synonym",
+    "word_en": "amount",
+    "word_ar": "مقدار",
+    "pair_en": "quantity",
+    "pair_ar": "كمية",
+    "pos": "noun",
+    "nuance_ar": "المقدار يركز على حجم الشيء أو عدده بوجه عام، أما الكمية فتستعمل كثيراً عند القياس والمقارنة.",
+    "example_en": "A small amount of water is enough, so check the quantity before pouring.",
+    "example_ar": "مقدار صغير من الماء يكفي، فتحقق من الكمية قبل الصب.",
+    "level": "B1",
+    "tags": [
+      "quantity"
+    ]
+  },
+  {
+    "id": "SA0470",
+    "type": "antonym",
+    "word_en": "wealth",
+    "word_ar": "ثراء",
+    "pair_en": "poverty",
+    "pair_ar": "فقر",
+    "pos": "noun",
+    "nuance_ar": "الثراء وفرة المال والممتلكات، أما الفقر فنقص الحاجات الأساسية بسبب قلة الموارد.",
+    "example_en": "Wealth in one district stood beside poverty in another.",
+    "example_ar": "وقف الثراء في حي إلى جانب الفقر في حي آخر.",
+    "level": "B2",
+    "tags": [
+      "society",
+      "money"
+    ]
+  },
+  {
+    "id": "SA0471",
+    "type": "synonym",
+    "word_en": "advantage",
+    "word_ar": "ميزة",
+    "pair_en": "benefit",
+    "pair_ar": "فائدة",
+    "pos": "noun",
+    "nuance_ar": "الميزة صفة تمنح تفوقاً على غيرها، أما الفائدة فنفع يعود على الشخص من شيء ما.",
+    "example_en": "The main advantage of the plan is a benefit for every family.",
+    "example_ar": "الميزة الرئيسية للخطة هي فائدة تعود على كل أسرة.",
+    "level": "B1",
+    "tags": [
+      "evaluation"
+    ]
+  },
+  {
+    "id": "SA0472",
+    "type": "antonym",
+    "word_en": "freedom",
+    "word_ar": "حرية",
+    "pair_en": "captivity",
+    "pair_ar": "أسر",
+    "pos": "noun",
+    "nuance_ar": "الحرية قدرة المرء على الاختيار والتصرف، أما الأسر ففقدان تلك القدرة تحت سيطرة غيره.",
+    "example_en": "Freedom felt precious after years of captivity.",
+    "example_ar": "بدت الحرية ثمينة بعد سنوات من الأسر.",
+    "level": "B2",
+    "tags": [
+      "society"
+    ]
+  },
+  {
+    "id": "SA0473",
+    "type": "synonym",
+    "word_en": "habit",
+    "word_ar": "عادة",
+    "pair_en": "routine",
+    "pair_ar": "نمط متكرر",
+    "pos": "noun",
+    "nuance_ar": "العادة سلوك يتكرر حتى يصير مألوفاً، أما النمط المتكرر فسلسلة أفعال مرتبة في أوقات معتادة.",
+    "example_en": "Reading is a habit that fits easily into my morning routine.",
+    "example_ar": "القراءة عادة تناسب بسهولة نمطي المتكرر في الصباح.",
+    "level": "B1",
+    "tags": [
+      "daily_life"
+    ]
+  },
+  {
+    "id": "SA0474",
+    "type": "antonym",
+    "word_en": "silence",
+    "word_ar": "صمت",
+    "pair_en": "noise",
+    "pair_ar": "ضجيج",
+    "pos": "noun",
+    "nuance_ar": "الصمت غياب الكلام أو الصوت، أما الضجيج فأصوات مرتفعة مزعجة تختلط ببعضها.",
+    "example_en": "Silence filled the room after the noise outside stopped.",
+    "example_ar": "ملأ الصمت الغرفة بعد توقف الضجيج في الخارج.",
+    "level": "B1",
+    "tags": [
+      "sound"
+    ]
+  },
+  {
+    "id": "SA0475",
+    "type": "synonym",
+    "word_en": "skill",
+    "word_ar": "مهارة",
+    "pair_en": "ability",
+    "pair_ar": "قدرة",
+    "pos": "noun",
+    "nuance_ar": "المهارة قدرة مكتسبة بالتدريب على عمل معين، أما القدرة فإمكان عام قد يكون طبيعياً أو مكتسباً.",
+    "example_en": "Writing is a skill, but the ability to listen improves it.",
+    "example_ar": "الكتابة مهارة، لكن القدرة على الإصغاء تحسّنها.",
+    "level": "B1",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "SA0476",
+    "type": "antonym",
+    "word_en": "childhood",
+    "word_ar": "طفولة",
+    "pair_en": "adulthood",
+    "pair_ar": "سن الرشد",
+    "pos": "noun",
+    "nuance_ar": "الطفولة مرحلة الصغر الأولى، أما سن الرشد فمرحلة النضج وتحمل المسؤولية.",
+    "example_en": "Childhood memories often shape choices in adulthood.",
+    "example_ar": "غالباً ما تشكّل ذكريات الطفولة الاختيارات في سن الرشد.",
+    "level": "B1",
+    "tags": [
+      "life_stages"
+    ]
+  },
+  {
+    "id": "SA0477",
+    "type": "synonym",
+    "word_en": "method",
+    "word_ar": "طريقة",
+    "pair_en": "technique",
+    "pair_ar": "تقنية",
+    "pos": "noun",
+    "nuance_ar": "الطريقة خطة عامة لإنجاز عمل، أما التقنية فأسلوب عملي محدد داخل تلك الخطة.",
+    "example_en": "This method works because the technique is simple to repeat.",
+    "example_ar": "تنجح هذه الطريقة لأن التقنية سهلة التكرار.",
+    "level": "B1",
+    "tags": [
+      "learning",
+      "work"
+    ]
+  },
+  {
+    "id": "SA0478",
+    "type": "antonym",
+    "word_en": "presence",
+    "word_ar": "حضور",
+    "pair_en": "absence",
+    "pair_ar": "غياب",
+    "pos": "noun",
+    "nuance_ar": "الحضور وجود الشخص في مكان أو حدث، أما الغياب فعدم وجوده حيث يتوقع.",
+    "example_en": "The teacher's presence calmed the class, and the teacher's absence was noticed at once.",
+    "example_ar": "هدأ حضور المعلم الصف، ولوحظ غيابه فوراً.",
+    "level": "B2",
+    "tags": [
+      "people"
+    ]
+  },
+  {
+    "id": "SA0479",
+    "type": "synonym",
+    "word_en": "opinion",
+    "word_ar": "رأي",
+    "pair_en": "view",
+    "pair_ar": "وجهة نظر",
+    "pos": "noun",
+    "nuance_ar": "الرأي حكم شخصي على أمر ما، أما وجهة النظر فالزاوية التي ينظر منها إلى الأمر.",
+    "example_en": "My opinion changed when I heard another view.",
+    "example_ar": "تغيّر رأيي عندما سمعت وجهة نظر أخرى.",
+    "level": "B1",
+    "tags": [
+      "thinking"
+    ]
+  },
+  {
+    "id": "SA0480",
+    "type": "antonym",
+    "word_en": "agreement",
+    "word_ar": "اتفاق",
+    "pair_en": "disagreement",
+    "pair_ar": "خلاف",
+    "pos": "noun",
+    "nuance_ar": "الاتفاق توافق الآراء أو الشروط، أما الخلاف فاختلافها حول أمر معين.",
+    "example_en": "Agreement on the date ended a long disagreement.",
+    "example_ar": "أنهى الاتفاق على الموعد خلافاً طويلاً.",
+    "level": "B2",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "id": "SA0481",
+    "type": "synonym",
+    "word_en": "meeting",
+    "word_ar": "اجتماع",
+    "pair_en": "gathering",
+    "pair_ar": "تجمع",
+    "pos": "noun",
+    "nuance_ar": "الاجتماع لقاء منظم لغرض محدد، أما التجمع فقد يكون اجتماعياً وأقل رسمية.",
+    "example_en": "The meeting ended early, so the gathering continued in the garden.",
+    "example_ar": "انتهى الاجتماع مبكراً، فاستمر التجمع في الحديقة.",
+    "level": "A2",
+    "tags": [
+      "people",
+      "work"
+    ]
+  },
+  {
+    "id": "SA0482",
+    "type": "antonym",
+    "word_en": "certainty",
+    "word_ar": "يقين",
+    "pair_en": "doubt",
+    "pair_ar": "شك",
+    "pos": "noun",
+    "nuance_ar": "اليقين ثقة راسخة بصحة الأمر، أما الشك فتردد بين احتمالات دون حسم.",
+    "example_en": "Certainty replaced doubt after the evidence was checked.",
+    "example_ar": "حلّ اليقين محل الشك بعد فحص الدليل.",
+    "level": "B2",
+    "tags": [
+      "thinking"
+    ]
+  },
+  {
+    "example_ar": "كان العائق الرئيسي هو التكلفة، لكن حاجز اللغة كان أصغر.",
+    "example_en": "The main obstacle was cost, but the language barrier was smaller.",
+    "id": "SA0483",
+    "level": "B1",
+    "nuance_ar": "العائق أي شيء يبطئ التقدم أو يمنعه، أما الحاجز فيوحي بفاصل يقف بين طرفين.",
+    "pair_ar": "حاجز",
+    "pair_en": "barrier",
+    "pos": "noun",
+    "tags": [
+      "difficulty"
+    ],
+    "type": "synonym",
+    "word_ar": "عائق",
+    "word_en": "obstacle"
+  },
+  {
+    "id": "SA0484",
+    "type": "antonym",
+    "word_en": "order",
+    "word_ar": "نظام",
+    "pair_en": "chaos",
+    "pair_ar": "فوضى",
+    "pos": "noun",
+    "nuance_ar": "النظام ترتيب واضح تسير به الأمور، أما الفوضى فغياب الترتيب وصعوبة السيطرة.",
+    "example_en": "Order returned to the desk after a week of chaos.",
+    "example_ar": "عاد النظام إلى المكتب بعد أسبوع من الفوضى.",
+    "level": "B2",
+    "tags": [
+      "organization"
+    ]
+  },
+  {
+    "id": "SA0485",
+    "type": "synonym",
+    "word_en": "memory",
+    "word_ar": "ذاكرة",
+    "pair_en": "recollection",
+    "pair_ar": "ذكرى مسترجعة",
+    "pos": "noun",
+    "nuance_ar": "الذاكرة قدرة العقل على حفظ المعلومات، أما الذكرى المسترجعة فصورة أو حدث يُستحضر من الماضي.",
+    "example_en": "His memory is strong, and each recollection is detailed.",
+    "example_ar": "ذاكرته قوية، وكل ذكرى مسترجعة لديه مفصلة.",
+    "level": "B1",
+    "tags": [
+      "mind"
+    ]
+  },
+  {
+    "id": "SA0486",
+    "type": "antonym",
+    "word_en": "comfort",
+    "word_ar": "راحة",
+    "pair_en": "discomfort",
+    "pair_ar": "عدم ارتياح",
+    "pos": "noun",
+    "nuance_ar": "الراحة شعور بالاطمئنان وغياب الإجهاد، أما عدم الارتياح فشعور جسدي أو نفسي مزعج.",
+    "example_en": "Comfort returned when the discomfort in his back faded.",
+    "example_ar": "عادت الراحة عندما خف عدم الارتياح في ظهره.",
+    "level": "B1",
+    "tags": [
+      "feelings",
+      "health"
+    ]
+  },
+  {
+    "id": "SA0487",
+    "type": "synonym",
+    "word_en": "building",
+    "word_ar": "مبنى",
+    "pair_en": "structure",
+    "pair_ar": "هيكل",
+    "pos": "noun",
+    "nuance_ar": "المبنى منشأة لها جدران وسقف غالباً، أما الهيكل فإطار الشيء أو بنيته الأساسية.",
+    "example_en": "The building is old, but its structure remains strong.",
+    "example_ar": "المبنى قديم، لكن هيكله ما زال قوياً.",
+    "level": "A2",
+    "tags": [
+      "places"
+    ]
+  },
+  {
+    "id": "SA0488",
+    "type": "antonym",
+    "word_en": "health",
+    "word_ar": "صحة",
+    "pair_en": "illness",
+    "pair_ar": "مرض",
+    "pos": "noun",
+    "nuance_ar": "الصحة سلامة الجسم والعقل، أما المرض فاضطراب يضعف تلك السلامة.",
+    "example_en": "Good health helps recovery after a long illness.",
+    "example_ar": "تساعد الصحة الجيدة على التعافي بعد مرض طويل.",
+    "level": "A2",
+    "tags": [
+      "health"
+    ]
+  },
+  {
+    "id": "SA0489",
+    "type": "synonym",
+    "word_en": "customer",
+    "word_ar": "زبون",
+    "pair_en": "client",
+    "pair_ar": "عميل",
+    "pos": "noun",
+    "nuance_ar": "الزبون يشتري سلعة أو خدمة من متجر، أما العميل فيتعامل مع مهني أو شركة بصورة مستمرة غالباً.",
+    "example_en": "A customer bought bread, while a client discussed a contract.",
+    "example_ar": "اشترى زبون خبزاً، بينما ناقش عميل عقداً.",
+    "level": "A2",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "SA0490",
+    "type": "antonym",
+    "word_en": "permission",
+    "word_ar": "إذن",
+    "pair_en": "prohibition",
+    "pair_ar": "منع",
+    "pos": "noun",
+    "nuance_ar": "الإذن سماح رسمي بفعل شيء، أما المنع فحظر رسمي يمنع فعله.",
+    "example_en": "Permission was given for visitors, despite the prohibition on parking.",
+    "example_ar": "أُعطي إذن للزوار، رغم منع الوقوف.",
+    "level": "B1",
+    "tags": [
+      "rules"
+    ]
+  },
+  {
+    "id": "SA0491",
+    "type": "synonym",
+    "word_en": "worker",
+    "word_ar": "عامل",
+    "pair_en": "employee",
+    "pair_ar": "موظف",
+    "pos": "noun",
+    "nuance_ar": "العامل لفظ عام لمن يؤدي عملاً، أما الموظف فيعمل لدى جهة محددة بوظيفة رسمية.",
+    "example_en": "Every worker deserves respect, and each employee needs clear duties.",
+    "example_ar": "كل عامل يستحق الاحترام، وكل موظف يحتاج إلى مهام واضحة.",
+    "level": "A2",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "SA0492",
+    "type": "antonym",
+    "word_en": "majority",
+    "word_ar": "أغلبية",
+    "pair_en": "minority",
+    "pair_ar": "أقلية",
+    "pos": "noun",
+    "nuance_ar": "الأغلبية العدد الأكبر من مجموعة، أما الأقلية فالعدد الأصغر منها.",
+    "example_en": "The majority agreed, while the minority asked for more time.",
+    "example_ar": "وافقت الأغلبية، بينما طلبت الأقلية مزيداً من الوقت.",
+    "level": "B2",
+    "tags": [
+      "society"
+    ]
+  },
+  {
+    "id": "SA0493",
+    "type": "synonym",
+    "word_en": "leader",
+    "word_ar": "قائد",
+    "pair_en": "chief",
+    "pair_ar": "رئيس",
+    "pos": "noun",
+    "nuance_ar": "القائد يوجّه جماعة نحو هدف، أما الرئيس فصاحب منصب أعلى في جهة أو جماعة.",
+    "example_en": "The leader listened first, as a wise chief should.",
+    "example_ar": "أصغى القائد أولاً، كما ينبغي للرئيس الحكيم.",
+    "level": "B1",
+    "tags": [
+      "people",
+      "work"
+    ]
+  },
+  {
+    "id": "SA0494",
+    "type": "antonym",
+    "word_en": "profit",
+    "word_ar": "ربح",
+    "pair_en": "loss",
+    "pair_ar": "خسارة",
+    "pos": "noun",
+    "nuance_ar": "الربح ما زاد على التكلفة من مال، أما الخسارة فنقص المال أو فقدان جزء منه.",
+    "example_en": "A small profit is better than a large loss.",
+    "example_ar": "ربح صغير أفضل من خسارة كبيرة.",
+    "level": "B1",
+    "tags": [
+      "money",
+      "business"
+    ]
+  },
+  {
+    "id": "SA0495",
+    "type": "synonym",
+    "word_en": "owner",
+    "word_ar": "مالك",
+    "pair_en": "proprietor",
+    "pair_ar": "مالك منشأة",
+    "pos": "noun",
+    "nuance_ar": "المالك لفظ عام لمن يملك شيئاً، أما مالك المنشأة فيملك متجراً أو عملاً ويدير شؤونه.",
+    "example_en": "The owner greeted guests, as a careful proprietor often does.",
+    "example_ar": "رحّب المالك بالضيوف، كما يفعل مالك المنشأة الحريص غالباً.",
+    "level": "B2",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "SA0496",
+    "type": "synonym",
+    "word_en": "generally",
+    "word_ar": "عموماً",
+    "pair_en": "commonly",
+    "pair_ar": "عادةً",
+    "pos": "adverb",
+    "nuance_ar": "عموماً يقدم حكماً عاماً مع استثناءات محتملة، أما عادةً فيركز على ما يحدث في أغلب المرات.",
+    "example_en": "Generally, mornings are quiet here, and shops commonly open late.",
+    "example_ar": "يكون الصباح هادئاً هنا عموماً، وتفتح المتاجر عادةً في وقت متأخر.",
+    "level": "B1",
+    "tags": [
+      "general"
+    ]
+  },
+  {
+    "example_ar": "بحثنا في كل مكان، لكن المفتاح لم يكن في أي مكان في المنزل.",
+    "example_en": "We searched everywhere, but the key was nowhere in the house.",
+    "id": "SA0497",
+    "level": "A2",
+    "nuance_ar": "الأولى تعني في جميع الأماكن، أما الثانية فتعني غياب الشيء عن كل مكان.",
+    "pair_ar": "ليس في أي مكان",
+    "pair_en": "nowhere",
+    "pos": "adverb",
+    "tags": [
+      "place"
+    ],
+    "type": "antonym",
+    "word_ar": "في كل مكان",
+    "word_en": "everywhere"
+  },
+  {
+    "id": "SA0498",
+    "type": "synonym",
+    "word_en": "often",
+    "word_ar": "كثيراً ما",
+    "pair_en": "frequently",
+    "pair_ar": "مراراً",
+    "pos": "adverb",
+    "nuance_ar": "كثيراً ما يدل على تكرار معتاد، أما مراراً فيؤكد عدد المرات وتكرار الحدث.",
+    "example_en": "We often walk here, and we frequently meet neighbors.",
+    "example_ar": "كثيراً ما نمشي هنا، ونقابل الجيران مراراً.",
+    "level": "A2",
+    "tags": [
+      "frequency"
+    ]
+  },
+  {
+    "id": "SA0499",
+    "type": "antonym",
+    "word_en": "inside",
+    "word_ar": "في الداخل",
+    "pair_en": "outside",
+    "pair_ar": "في الخارج",
+    "pos": "adverb",
+    "nuance_ar": "في الداخل يعني ضمن حدود المكان، أما في الخارج فيعني خارج تلك الحدود.",
+    "example_en": "Stay inside while the rain falls outside.",
+    "example_ar": "ابق في الداخل بينما يسقط المطر في الخارج.",
+    "level": "A2",
+    "tags": [
+      "place"
+    ]
+  },
+  {
+    "id": "SA0500",
+    "type": "synonym",
+    "word_en": "usually",
+    "word_ar": "عادةً",
+    "pair_en": "normally",
+    "pair_ar": "في المعتاد",
+    "pos": "adverb",
+    "nuance_ar": "عادةً يصف ما يحدث في معظم المرات، أما في المعتاد فيركّز على الحالة الطبيعية المألوفة.",
+    "example_en": "We usually eat at home, and normally we cook simple food.",
+    "example_ar": "عادةً نأكل في البيت، وفي المعتاد نطبخ طعاماً بسيطاً.",
+    "level": "A2",
+    "tags": [
+      "frequency",
+      "routine"
+    ]
+  },
+  {
+    "id": "SA0501",
+    "type": "antonym",
+    "word_en": "above",
+    "word_ar": "في الأعلى",
+    "pair_en": "below",
+    "pair_ar": "في الأسفل",
+    "pos": "adverb",
+    "nuance_ar": "في الأعلى يعني في موضع أرفع من شيء آخر، أما في الأسفل فيعني في موضع أخفض منه.",
+    "example_en": "Birds flew above, while boats moved below.",
+    "example_ar": "طارت الطيور في الأعلى، بينما تحركت القوارب في الأسفل.",
+    "level": "B1",
+    "tags": [
+      "place"
+    ]
+  },
+  {
+    "id": "SA0502",
+    "type": "synonym",
+    "word_en": "finally",
+    "word_ar": "أخيراً",
+    "pair_en": "eventually",
+    "pair_ar": "في النهاية",
+    "pos": "adverb",
+    "nuance_ar": "أخيراً يعلن نهاية انتظار أو سلسلة خطوات، أما في النهاية فيركّز على النتيجة بعد وقت.",
+    "example_en": "Finally, the door opened, and eventually everyone entered.",
+    "example_ar": "أخيراً فُتح الباب، وفي النهاية دخل الجميع.",
+    "level": "A2",
+    "tags": [
+      "time",
+      "sequence"
+    ]
+  },
+  {
+    "id": "SA0503",
+    "type": "antonym",
+    "word_en": "forward",
+    "word_ar": "إلى الأمام",
+    "pair_en": "backward",
+    "pair_ar": "إلى الخلف",
+    "pos": "adverb",
+    "nuance_ar": "إلى الأمام يعني باتجاه الوجه أو التقدم، أما إلى الخلف فيعني عكس ذلك الاتجاه.",
+    "example_en": "Step forward, then move backward with care.",
+    "example_ar": "تقدّم إلى الأمام، ثم تحرّك إلى الخلف بحذر.",
+    "level": "B1",
+    "tags": [
+      "movement",
+      "direction"
+    ]
+  },
+  {
+    "id": "SA0504",
+    "type": "synonym",
+    "word_en": "recently",
+    "word_ar": "مؤخراً",
+    "pair_en": "lately",
+    "pair_ar": "في الآونة الأخيرة",
+    "pos": "adverb",
+    "nuance_ar": "مؤخراً يشير إلى وقت قريب مضى، أما في الآونة الأخيرة فيمتد إلى فترة قريبة مستمرة حتى الآن.",
+    "example_en": "My brother moved here recently, and lately he visits the library.",
+    "example_ar": "انتقل أخي إلى هنا مؤخراً، وفي الآونة الأخيرة يزور المكتبة.",
+    "level": "B1",
+    "tags": [
+      "time"
+    ]
+  },
+  {
+    "id": "SA0505",
+    "type": "antonym",
+    "word_en": "upstairs",
+    "word_ar": "في الطابق العلوي",
+    "pair_en": "downstairs",
+    "pair_ar": "في الطابق السفلي",
+    "pos": "adverb",
+    "nuance_ar": "في الطابق العلوي يعني في مستوى أعلى داخل المبنى، أما في الطابق السفلي فيعني في مستوى أخفض منه.",
+    "example_en": "The bedrooms are upstairs, and the kitchen is downstairs.",
+    "example_ar": "غرف النوم في الطابق العلوي، والمطبخ في الطابق السفلي.",
+    "level": "B1",
+    "tags": [
+      "place",
+      "home"
+    ]
+  },
+  {
+    "id": "SA0506",
+    "type": "synonym",
+    "word_en": "exactly",
+    "word_ar": "بالضبط",
+    "pair_en": "precisely",
+    "pair_ar": "بدقة",
+    "pos": "adverb",
+    "nuance_ar": "بالضبط يؤكد مطابقة الأمر دون زيادة أو نقصان، أما بدقة فيركز على ضبط القياس أو التعبير.",
+    "example_en": "Tell me exactly what happened, and describe it precisely.",
+    "example_ar": "أخبرني بالضبط بما حدث، وصفه بدقة.",
+    "level": "B1",
+    "tags": [
+      "accuracy"
+    ]
+  },
+  {
+    "id": "SA0507",
+    "type": "antonym",
+    "word_en": "indoors",
+    "word_ar": "داخل المبنى",
+    "pair_en": "outdoors",
+    "pair_ar": "في الهواء الطلق",
+    "pos": "adverb",
+    "nuance_ar": "داخل المبنى يعني في مكان مغلق أو مسقوف، أما في الهواء الطلق فيعني خارج المباني.",
+    "example_en": "We stayed indoors because it was cold outdoors.",
+    "example_ar": "بقينا داخل المبنى لأن الجو كان بارداً في الهواء الطلق.",
+    "level": "B2",
+    "tags": [
+      "place"
+    ]
+  },
+  {
+    "id": "SA0508",
+    "type": "synonym",
+    "word_en": "clearly",
+    "word_ar": "بوضوح",
+    "pair_en": "obviously",
+    "pair_ar": "من الواضح أن",
+    "pos": "adverb",
+    "nuance_ar": "بوضوح يصف سهولة الفهم أو الرؤية، أما من الواضح أن فيؤكد أن الأمر ظاهر لا يحتاج إلى برهان.",
+    "example_en": "The sign is written clearly, so the direction is obviously correct.",
+    "example_ar": "اللافتة مكتوبة بوضوح، لذا فمن الواضح أن الاتجاه صحيح.",
+    "level": "B1",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "id": "SA0509",
+    "type": "antonym",
+    "word_en": "locally",
+    "word_ar": "محلياً",
+    "pair_en": "globally",
+    "pair_ar": "عالمياً",
+    "pos": "adverb",
+    "nuance_ar": "محلياً يقتصر على منطقة قريبة أو مجتمع محدد، أما عالمياً فيمتد إلى بلدان العالم كلها.",
+    "example_en": "The bread is made locally and sold globally online.",
+    "example_ar": "يُصنع الخبز محلياً ويُباع عالمياً عبر الإنترنت.",
+    "level": "B2",
+    "tags": [
+      "place",
+      "scope"
+    ]
+  },
+  {
+    "id": "SA0510",
+    "type": "synonym",
+    "word_en": "probably",
+    "word_ar": "على الأرجح",
+    "pair_en": "likely",
+    "pair_ar": "من المرجح",
+    "pos": "adverb",
+    "nuance_ar": "على الأرجح يعبّر عن احتمال قوي، أما من المرجح فيقدّم الاحتمال بصيغة أكثر رسمية قليلاً.",
+    "example_en": "He will probably come, and his brother will likely join him.",
+    "example_ar": "على الأرجح سيأتي، ومن المرجح أن ينضم إليه أخوه.",
+    "level": "B1",
+    "tags": [
+      "probability"
+    ]
+  },
+  {
+    "id": "SA0511",
+    "type": "antonym",
+    "word_en": "willingly",
+    "word_ar": "عن طيب خاطر",
+    "pair_en": "reluctantly",
+    "pair_ar": "على مضض",
+    "pos": "adverb",
+    "nuance_ar": "عن طيب خاطر يعني برضا وسرور، أما على مضض فيعني بقبول متردّد غير راض.",
+    "example_en": "He helped willingly, while his friend agreed reluctantly.",
+    "example_ar": "ساعد عن طيب خاطر، بينما وافق صديقه على مضض.",
+    "level": "B2",
+    "tags": [
+      "attitude"
+    ]
+  },
+  {
+    "id": "SA0512",
+    "type": "synonym",
+    "word_en": "especially",
+    "word_ar": "خصوصاً",
+    "pair_en": "particularly",
+    "pair_ar": "على وجه الخصوص",
+    "pos": "adverb",
+    "nuance_ar": "خصوصاً يُبرز عنصراً واحداً من مجموعة، أما على وجه الخصوص فيزيد ذلك الإبراز قوة وتحديداً.",
+    "example_en": "I like fruit, especially apples, particularly in summer.",
+    "example_ar": "أحب الفاكهة، خصوصاً التفاح، وعلى وجه الخصوص في الصيف.",
+    "level": "B1",
+    "tags": [
+      "emphasis"
+    ]
+  },
+  {
+    "id": "SA0513",
+    "type": "antonym",
+    "word_en": "intentionally",
+    "word_ar": "عمداً",
+    "pair_en": "accidentally",
+    "pair_ar": "عن غير قصد",
+    "pos": "adverb",
+    "nuance_ar": "عمداً يعني بقصد ونية مسبقة، أما عن غير قصد فيعني دون نية أو تخطيط.",
+    "example_en": "He intentionally left a note, but accidentally took my pen.",
+    "example_ar": "ترك ملاحظة عمداً، لكنه أخذ قلمي عن غير قصد.",
+    "level": "B2",
+    "tags": [
+      "intention"
+    ]
+  },
+  {
+    "id": "SA0514",
+    "type": "synonym",
+    "word_en": "completely",
+    "word_ar": "كلياً",
+    "pair_en": "entirely",
+    "pair_ar": "بالكامل",
+    "pos": "adverb",
+    "nuance_ar": "كلياً يفيد شمول الشيء كله، أما بالكامل فيؤكّد عدم بقاء جزء ناقص.",
+    "example_en": "The room is completely clean and entirely ready.",
+    "example_ar": "الغرفة نظيفة كلياً وجاهزة بالكامل.",
+    "level": "B1",
+    "tags": [
+      "degree"
+    ]
+  },
+  {
+    "id": "SA0515",
+    "type": "antonym",
+    "word_en": "publicly",
+    "word_ar": "علناً",
+    "pair_en": "privately",
+    "pair_ar": "على انفراد",
+    "pos": "adverb",
+    "nuance_ar": "علناً يعني أمام الناس أو بعلمهم، أما على انفراد فيعني بعيداً عن حضورهم أو اطلاعهم.",
+    "example_en": "He thanked the team publicly and spoke to each member privately.",
+    "example_ar": "شكر الفريق علناً وتحدّث إلى كل عضو على انفراد.",
+    "level": "B2",
+    "tags": [
+      "manner",
+      "social"
+    ]
+  },
+  {
+    "id": "SA0516",
+    "type": "synonym",
+    "word_en": "rapidly",
+    "word_ar": "بسرعة",
+    "pair_en": "swiftly",
+    "pair_ar": "بسرعة خاطفة",
+    "pos": "adverb",
+    "nuance_ar": "بسرعة يصف ارتفاع معدل الحركة، أما بسرعة خاطفة فيضيف إحساساً بالخفة والانسياب.",
+    "example_en": "The river rose rapidly, and the water moved swiftly downstream.",
+    "example_ar": "ارتفع النهر بسرعة، وتحرّك الماء بسرعة خاطفة نحو المصب.",
+    "level": "B2",
+    "tags": [
+      "speed",
+      "movement"
+    ]
+  },
+  {
+    "id": "SA0517",
+    "type": "antonym",
+    "word_en": "formally",
+    "word_ar": "رسمياً",
+    "pair_en": "informally",
+    "pair_ar": "بصورة غير رسمية",
+    "pos": "adverb",
+    "nuance_ar": "رسمياً يعني وفق قواعد أو أسلوب مهذب محدد، أما بصورة غير رسمية فيعني بأسلوب بسيط وودّي.",
+    "example_en": "Write formally to the office, but speak informally with friends.",
+    "example_ar": "اكتب رسمياً إلى المكتب، لكن تحدّث بصورة غير رسمية مع الأصدقاء.",
+    "level": "B2",
+    "tags": [
+      "register",
+      "communication"
+    ]
+  },
+  {
+    "id": "SA0518",
+    "type": "synonym",
+    "word_en": "carefully",
+    "word_ar": "بعناية",
+    "pair_en": "cautiously",
+    "pair_ar": "بحذر",
+    "pos": "adverb",
+    "nuance_ar": "بعناية يركّز على الاهتمام بالتفاصيل، أما بحذر فيركّز على تجنب الخطر أو الخطأ.",
+    "example_en": "Read carefully and answer cautiously.",
+    "example_ar": "اقرأ بعناية وأجب بحذر.",
+    "level": "A2",
+    "tags": [
+      "manner",
+      "safety"
+    ]
+  },
+  {
+    "id": "SA0519",
+    "type": "antonym",
+    "word_en": "accurately",
+    "word_ar": "بدقة",
+    "pair_en": "incorrectly",
+    "pair_ar": "بصورة خاطئة",
+    "pos": "adverb",
+    "nuance_ar": "بدقة يعني بصورة صحيحة مضبوطة، أما بصورة خاطئة فيعني بما يخالف الصواب.",
+    "example_en": "Copy the number accurately, not incorrectly.",
+    "example_ar": "انسخ الرقم بدقة، لا بصورة خاطئة.",
+    "level": "B2",
+    "tags": [
+      "accuracy"
+    ]
+  },
+  {
+    "id": "SA0520",
+    "type": "synonym",
+    "word_en": "quietly",
+    "word_ar": "بهدوء",
+    "pair_en": "silently",
+    "pair_ar": "بصمت",
+    "pos": "adverb",
+    "nuance_ar": "بهدوء يصف صوتاً منخفضاً أو حركة لطيفة، أما بصمت فيعني دون أي صوت.",
+    "example_en": "He spoke quietly and then left silently.",
+    "example_ar": "تكلّم بهدوء ثم غادر بصمت.",
+    "level": "A2",
+    "tags": [
+      "manner",
+      "sound"
+    ]
+  },
+  {
+    "id": "SA0521",
+    "type": "antonym",
+    "word_en": "separately",
+    "word_ar": "على حدة",
+    "pair_en": "together",
+    "pair_ar": "معاً",
+    "pos": "adverb",
+    "nuance_ar": "على حدة يعني كل واحد بمفرده، أما معاً فيعني في جماعة واحدة أو وقت واحد.",
+    "example_en": "Work separately first, then check the answers together.",
+    "example_ar": "اعملوا على حدة أولاً، ثم تحقّقوا من الإجابات معاً.",
+    "level": "B1",
+    "tags": [
+      "manner",
+      "group"
+    ]
+  },
+  {
+    "id": "SA0522",
+    "type": "synonym",
+    "word_en": "suddenly",
+    "word_ar": "فجأة",
+    "pair_en": "unexpectedly",
+    "pair_ar": "دون توقع",
+    "pos": "adverb",
+    "nuance_ar": "فجأة يركّز على سرعة حدوث الأمر دون تمهيد، أما دون توقع فيركّز على غياب الاستعداد له.",
+    "example_en": "The lights went out suddenly, and the meeting ended unexpectedly.",
+    "example_ar": "انطفأت الأنوار فجأة، وانتهى الاجتماع دون توقع.",
+    "level": "B1",
+    "tags": [
+      "time",
+      "surprise"
+    ]
+  },
+  {
+    "id": "SA0523",
+    "type": "antonym",
+    "word_en": "temporarily",
+    "word_ar": "مؤقتاً",
+    "pair_en": "permanently",
+    "pair_ar": "بصورة دائمة",
+    "pos": "adverb",
+    "nuance_ar": "مؤقتاً يعني لفترة محدودة ستزول، أما بصورة دائمة فيعني باستمرار دون نهاية مقصودة.",
+    "example_en": "The office moved temporarily, but the library closed permanently.",
+    "example_ar": "انتقل المكتب مؤقتاً، لكن المكتبة أُغلقت بصورة دائمة.",
+    "level": "B2",
+    "tags": [
+      "time",
+      "duration"
+    ]
+  },
+  {
+    "id": "SA0524",
+    "type": "synonym",
+    "word_en": "mainly",
+    "word_ar": "بشكل رئيسي",
+    "pair_en": "largely",
+    "pair_ar": "إلى حد كبير",
+    "pos": "adverb",
+    "nuance_ar": "بشكل رئيسي يحدد العنصر الأهم أو السبب الرئيسي، أما إلى حد كبير فيحدد درجة واسعة دون حصر كامل.",
+    "example_en": "The delay was mainly due to rain, and largely unavoidable.",
+    "example_ar": "كان التأخير بشكل رئيسي بسبب المطر، وإلى حد كبير لا يمكن تجنبه.",
+    "level": "B2",
+    "tags": [
+      "degree",
+      "emphasis"
+    ]
+  },
+  {
+    "id": "SA0525",
+    "type": "antonym",
+    "word_en": "currently",
+    "word_ar": "حالياً",
+    "pair_en": "previously",
+    "pair_ar": "سابقاً",
+    "pos": "adverb",
+    "nuance_ar": "حالياً يعني في الوقت الحاضر، أما سابقاً فيعني في وقت مضى قبل الحاضر.",
+    "example_en": "He currently lives in the capital, although he previously lived in a village.",
+    "example_ar": "يسكن حالياً في العاصمة، مع أنه سكن سابقاً في قرية.",
+    "level": "B1",
+    "tags": [
+      "time"
+    ]
+  }
+]
