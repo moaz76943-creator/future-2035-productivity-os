@@ -15,6 +15,7 @@ import '../../application/section_edits_provider.dart';
 import '../../application/section_names.dart';
 import '../../data/flashcards_repository.dart';
 import '../../data/word_packs.dart';
+import '../../domain/card_extras.dart';
 import '../../domain/card_import.dart';
 import '../../domain/world_languages.dart';
 import '../../sections/taxonomy.dart';
