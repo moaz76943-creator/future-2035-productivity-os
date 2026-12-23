@@ -59,10 +59,8 @@ void main() {
     String level = 'A1',
     int day = 0,
     List<ContentState> states = const [],
-    PacingPolicies policies = const PacingPolicies(
-      selection: 'recommended',
-      verbDose: 'recommended',
-    ),
+    // The shipped bundle whole; tests below flip one piece back at a time.
+    PacingPolicies policies = const PacingPolicies(),
   }) => DailyPath.plan(
     PathProfile(lang: 'de', level: level, minutes: minutes),
     catalog,
@@ -83,7 +81,7 @@ void main() {
         plan(
           15,
           day: 1,
-          policies: const PacingPolicies(selection: 'recommended', verbDose: 'current'),
+          policies: const PacingPolicies(verbDose: 'current'),
         ),
       ),
       0,
@@ -93,7 +91,6 @@ void main() {
   test('the dose on its own is refused by name', () {
     expect(
       () => const PacingPolicies(
-        verbDose: 'recommended',
         selection: 'current',
         reviewLoad: 'current',
       ).checked(leechPolicy: 'current'),

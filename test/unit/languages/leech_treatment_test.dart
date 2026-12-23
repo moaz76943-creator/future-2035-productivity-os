@@ -66,8 +66,7 @@ void main() {
     await seed('words', 'W1', lapses: 9, dueDays: 6);
     final states = await srs.watchStates('de').first;
     expect(leechList(states).map((s) => s.ref.itemId), containsAll(['V0005', 'W1']));
-    expect(dueLeeches(states, clock.now(), policy: 'recommended'), hasLength(1));
-    // The shipped default is that same surface; 'current' holds nothing back.
+    // The shipped default is the surface; 'current' holds nothing back.
     expect(dueLeeches(states, clock.now()), hasLength(1));
     expect(dueLeeches(states, clock.now(), policy: 'current'), isEmpty);
   });
@@ -170,7 +169,7 @@ void main() {
     await treatment.setSuspended(verb, false);
     states = await srs.watchStates('de').first;
     expect(leechList(states), hasLength(1));
-    expect(dueLeeches(states, clock.now(), policy: 'recommended'), hasLength(1));
+    expect(dueLeeches(states, clock.now()), hasLength(1));
   });
 
   test('"I know this" is the only Easy, and it still goes back under watch', () async {

@@ -132,7 +132,6 @@ void main() {
           const [],
           now,
           0,
-          leechPolicy: 'recommended',
           policies: const PacingPolicies(
             exposure: 'recommended',
             reviewLoad: 'current',
@@ -152,7 +151,7 @@ void main() {
 
     test('the load fix without the leech surface is refused by name', () {
       expect(
-        () => const PacingPolicies(reviewLoad: 'recommended').checked(leechPolicy: 'current'),
+        () => const PacingPolicies().checked(leechPolicy: 'current'),
         throwsA(
           isA<StateError>().having(
             (e) => e.message,
@@ -168,7 +167,7 @@ void main() {
         (const PacingPolicies(grammar: 'recommended'), 'grammar_rotation_not_ported'),
         (const PacingPolicies(previousStage: 'recommended'), 'previous_stage_not_ported'),
         (
-          const PacingPolicies(exposure: 'recommended', reviewLoad: 'recommended'),
+          const PacingPolicies(exposure: 'recommended'),
           'exposure_rotation_not_ported',
         ),
       ]) {

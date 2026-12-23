@@ -174,8 +174,8 @@ void main() {
   group('the negative mutations are refused by name', () {
     test('half the bundle does not ship', () {
       expect(
+        // The shipped verb dose, with selection flipped back alone.
         () => const PacingPolicies(
-          verbDose: 'recommended',
           selection: 'current',
           reviewLoad: 'current',
         ).checked(leechPolicy: 'current'),
@@ -188,8 +188,8 @@ void main() {
         ),
       );
       expect(
+        // The shipped load fix, with its surface flipped back alone.
         () => const PacingPolicies(
-          reviewLoad: 'recommended',
           selection: 'current',
           verbDose: 'current',
         ).checked(leechPolicy: 'current'),

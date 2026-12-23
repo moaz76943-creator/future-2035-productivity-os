@@ -31,7 +31,6 @@ void main() {
         'de',
         'Der Zug und die Bank und das Schloss.',
         glosses: index(),
-        policy: 'recommended',
       )!;
       expect(b.glosses, [
         (start: 1, length: 1, conceptId: 'W1', meaning: 'قطار'),
@@ -54,7 +53,6 @@ void main() {
         'es',
         '¿Dónde está la llave?',
         glosses: g,
-        policy: 'recommended',
       )!;
       expect(b.tiles.first, '¿Dónde');
       expect(b.glosses.map((x) => x.conceptId).toList(), ['W1', 'W2']);
@@ -73,7 +71,6 @@ void main() {
         'af',
         "Ek woon in 'n klein huis.",
         glosses: g,
-        policy: 'recommended',
       )!;
       expect(b.glosses.single.conceptId, 'W1');
     });
@@ -98,7 +95,6 @@ void main() {
         'vi',
         'Mẹ tôi nấu ăn trong nhà bếp.',
         glosses: g,
-        policy: 'recommended',
       )!;
       expect(b.unit, SentenceUnit.syllables);
       expect(b.glosses, [
@@ -121,7 +117,6 @@ void main() {
         'ru',
         'Финики и молоко — простая и полезная еда.',
         glosses: g,
-        policy: 'recommended',
       )!;
       expect(b.glosses, isEmpty);
     });
@@ -140,7 +135,6 @@ void main() {
         'hi',
         'यह मेरा घर। वह बड़ा है।',
         glosses: g,
-        policy: 'recommended',
       )!;
       expect(b.tiles[2], 'घर।');
       expect(b.glosses.single.conceptId, 'W1');
@@ -155,7 +149,6 @@ void main() {
         'ur',
         'یہ میرا گھر۔ وہ بڑا ہے۔',
         glosses: u,
-        policy: 'recommended',
       )!;
       expect(ub.tiles[2], 'گھر۔');
       expect(ub.glosses.single.conceptId, 'W1');
@@ -175,7 +168,6 @@ void main() {
           {'concept_id': 'W1', 'start': start, 'length': 4, 'surface': 'บ้าน'},
         ],
         meanings: const {'words|W1': 'بيت'},
-        policy: 'recommended',
       )!;
       expect(b.unit, SentenceUnit.unsegmented);
       expect(b.tiles, isEmpty);
@@ -191,7 +183,6 @@ void main() {
       final b = sentenceBreakdown(
         'ja',
         '私は小さい家に住んでいます。',
-        policy: 'recommended',
       )!;
       expect(b.segments.length, 1);
       expect(b.segments.single.text, '私は小さい家に住んでいます。');
@@ -213,8 +204,7 @@ void main() {
             {'concept_id': 'W1', 'start': 3, 'length': 1, 'surface': '家'},
           ],
           meanings: const {'words|W1': 'بيت'},
-          policy: 'recommended',
-        )!;
+          )!;
         expect(b.segments.map((s) => s.text).join(), text);
         expect(b.segments.where((s) => s.conceptId != null).single.text, '家');
       },
@@ -238,8 +228,7 @@ void main() {
             }, // overlaps W2
           ],
           meanings: const {'words|W2': 'بيت'},
-          policy: 'recommended',
-        )!;
+          )!;
         expect(b.segments.map((s) => s.text).join(), '我住在一所小房子里。');
         expect(
           b.segments
@@ -259,7 +248,6 @@ void main() {
           {'concept_id': 'W1', 'start': 6, 'length': 1, 'surface': '房'},
           {'concept_id': 'W2', 'start': 6, 'length': 2, 'surface': '房子'},
         ],
-        policy: 'recommended',
       )!;
       expect(
         b.segments.where((s) => s.conceptId != null).single.conceptId,
@@ -271,7 +259,6 @@ void main() {
       final b = sentenceBreakdown(
         'th',
         'ฉันไป ตลาด วันนี้',
-        policy: 'recommended',
       )!;
       expect(b.unit, SentenceUnit.unsegmented);
       expect(b.tiles, isEmpty);
@@ -279,9 +266,19 @@ void main() {
   });
 
   group('behind the shipped constant', () {
-    test('current shows nothing, in either shape', () {
-      expect(sentenceBreakdown('el', 'Πού είναι το κλειδί;'), isNull);
-      expect(sentenceBreakdown('th', 'ฉันอาศัยอยู่ในบ้านหลังเล็ก.'), isNull);
+    test('the shipped recommended shows, an explicit current shows nothing', () {
+      // Shipped 'recommended' since Omran's 2026-12-23 decision, in both
+      // shapes; the old planner's word still hides the whole surface.
+      expect(sentenceBreakdown('el', 'Πού είναι το κλειδί;'), isNotNull);
+      expect(sentenceBreakdown('th', 'ฉันอาศัยอยู่ในบ้านหลังเล็ก.'), isNotNull);
+      expect(
+        sentenceBreakdown('el', 'Πού είναι το κλειδί;', policy: 'current'),
+        isNull,
+      );
+      expect(
+        sentenceBreakdown('th', 'ฉันอาศัยอยู่ในบ้านหลังเล็ก.', policy: 'current'),
+        isNull,
+      );
     });
 
     test('an unknown policy refuses by name like the rest of the surface', () {

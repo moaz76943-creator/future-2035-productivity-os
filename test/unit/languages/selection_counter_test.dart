@@ -181,7 +181,6 @@ void main() {
     expect(
       () => const PacingPolicies(
         exposure: 'recommended',
-        selection: 'recommended',
         reviewLoad: 'current',
         verbDose: 'current',
       ).checked(leechPolicy: 'recommended'),
@@ -194,10 +193,7 @@ void main() {
       ),
     );
     expect(
-      () => const PacingPolicies(
-        reviewLoad: 'recommended',
-        selection: 'recommended',
-      ).checked(leechPolicy: 'current'),
+      () => const PacingPolicies().checked(leechPolicy: 'current'),
       throwsA(
         isA<StateError>().having(
           (e) => e.message,

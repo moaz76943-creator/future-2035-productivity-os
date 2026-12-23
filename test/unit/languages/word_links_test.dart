@@ -151,7 +151,6 @@ void main() {
       knownSpans: [
         {'concept_id': 'W1', 'surface': 'บ้าน', 'start': 14, 'length': 4},
       ],
-      policy: 'recommended',
     );
     expect(out!.segments.map((s) => s.text).join(), 'ฉันอาศัยอยู่ในบ้านหลังเล็ก.');
     expect(out.segments.where((s) => s.conceptId != null).single.text, 'บ้าน');
