@@ -3,7 +3,8 @@ import 'package:future_os/features/flashcards/domain/srs_scheduler.dart';
 import 'package:future_os/features/languages/domain/content_srs.dart';
 import 'package:future_os/features/languages/domain/daily_path.dart';
 
-/// The verb dose, ported from the Python model behind 'current'.
+/// The verb dose, ported from the Python model and shipped 'recommended'
+/// by Omran's 2026-12-23 decision (see shipped_dose_test).
 ///
 /// The parity run against the model lives with the program's harnesses,
 /// because it needs the model; what belongs here is the behaviour a future
@@ -73,19 +74,29 @@ void main() {
 
   int verbs(Lesson l) => l.newItems.where((r) => r.section == 'verbs').length;
 
-  test('the dose ships as current, and current is the shipped planner', () {
-    expect(verbDosePolicy, 'current');
+  test('the dose ships as recommended, and current stays priceable', () {
+    expect(verbDosePolicy, 'recommended');
     expect(VerbDose.options(on: false, stage: 2, minutes: 30), (null, false, 5, false));
     // A rotation day without verbs stays a day without verbs.
     expect(
-      verbs(plan(15, day: 1, policies: const PacingPolicies(selection: 'recommended'))),
+      verbs(
+        plan(
+          15,
+          day: 1,
+          policies: const PacingPolicies(selection: 'recommended', verbDose: 'current'),
+        ),
+      ),
       0,
     );
   });
 
   test('the dose on its own is refused by name', () {
     expect(
-      () => const PacingPolicies(verbDose: 'recommended').checked(leechPolicy: 'current'),
+      () => const PacingPolicies(
+        verbDose: 'recommended',
+        selection: 'current',
+        reviewLoad: 'current',
+      ).checked(leechPolicy: 'current'),
       throwsA(
         isA<StateError>().having(
           (e) => e.message,

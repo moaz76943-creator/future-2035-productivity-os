@@ -4,7 +4,8 @@ import 'package:future_os/features/languages/domain/content_srs.dart';
 import 'package:future_os/features/languages/domain/daily_path.dart';
 import 'package:future_os/features/languages/domain/leech_treatment.dart';
 
-/// The review-load fix, ported from the Python model behind 'current'.
+/// The review-load fix, ported from the Python model and shipped
+/// 'recommended' by Omran's 2026-12-23 decision (see shipped_dose_test).
 ///
 /// The parity run against the model lives with the program's harnesses,
 /// because it needs the model; what belongs here is the behaviour a future
@@ -90,16 +91,18 @@ void main() {
     accuracy7d: accuracy,
     daysAway: daysAway,
     leechPolicy: policy,
-    policies: PacingPolicies(reviewLoad: policy),
+    // Pin the rest of the bundle to the same word, so 'current' here still
+    // prices the old planner whole and not a half-flipped one.
+    policies: PacingPolicies(reviewLoad: policy, selection: policy, verbDose: policy),
   );
 
-  test('all four pacing decisions ship as current', () {
+  test('the ported bundle ships recommended, the unported stay current', () {
     expect(grammarRotationPolicy, 'current');
-    expect(reviewLoadPolicy, 'current');
+    expect(reviewLoadPolicy, 'recommended');
     expect(exposureRotationPolicy, 'current');
     expect(previousStagePolicy, 'current');
-    expect(leechTreatmentPolicy, 'current');
-    // And 'current' has no backlog day to give anyone.
+    expect(leechTreatmentPolicy, 'recommended');
+    // And an explicit 'current' still has no backlog day to give anyone.
     expect(plan(10, stock(300), policy: 'current').mode, 'reviews_only');
   });
 
@@ -107,7 +110,12 @@ void main() {
     test('exposure on its own is refused by name', () {
       // The mutation a future operator would actually make: one constant.
       expect(
-        () => const PacingPolicies(exposure: 'recommended').checked(leechPolicy: 'recommended'),
+        () => const PacingPolicies(
+          exposure: 'recommended',
+          reviewLoad: 'current',
+          selection: 'current',
+          verbDose: 'current',
+        ).checked(leechPolicy: 'recommended'),
         throwsA(
           isA<StateError>().having(
             (e) => e.message,
@@ -125,7 +133,12 @@ void main() {
           now,
           0,
           leechPolicy: 'recommended',
-          policies: const PacingPolicies(exposure: 'recommended'),
+          policies: const PacingPolicies(
+            exposure: 'recommended',
+            reviewLoad: 'current',
+            selection: 'current',
+            verbDose: 'current',
+          ),
         ),
         throwsA(
           isA<StateError>().having(

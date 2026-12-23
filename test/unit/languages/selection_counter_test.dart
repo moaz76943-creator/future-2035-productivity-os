@@ -10,8 +10,8 @@ import 'package:future_os/features/languages/domain/daily_path.dart';
 /// identical lessons to 162, and the selection cases cover entrants, exact
 /// halves and trim ties on both planners from one file. What belongs here is
 /// the behaviour a future owner could break without noticing, above all that
-/// 'current' is still the old code and that the fix does not excuse half of
-/// the review-load fix.
+/// an explicit 'current' is still the old code and that the fix, shipped
+/// 'recommended' on 2026-12-23, does not excuse half of the load fix.
 void main() {
   final now = DateTime(2026, 12, 19, 9);
   const sections = [
@@ -75,7 +75,9 @@ void main() {
     accuracy7d: accuracy,
     introducedToday: introduced,
     leechPolicy: load,
-    policies: PacingPolicies(reviewLoad: load, selection: selection),
+    // Pin the verb dose off: it ships recommended now, and this file prices
+    // the counter alone, including under an explicit selection 'current'.
+    policies: PacingPolicies(reviewLoad: load, selection: selection, verbDose: 'current'),
   );
 
   List<String> ids(Lesson l, String section) => [
@@ -83,8 +85,8 @@ void main() {
       if (r.section == section) r.itemId,
   ];
 
-  test('the fix ships as current, and current is the old code', () {
-    expect(selectionParityPolicy, 'current');
+  test('the fix ships as recommended, and current is the old code', () {
+    expect(selectionParityPolicy, 'recommended');
     // A B1 entrant who has met four verbs: the fifth verb should be a gap
     // from below the entry point, and under 'current' it is not, because the
     // counter started again this morning and a rotating section takes one
@@ -180,6 +182,8 @@ void main() {
       () => const PacingPolicies(
         exposure: 'recommended',
         selection: 'recommended',
+        reviewLoad: 'current',
+        verbDose: 'current',
       ).checked(leechPolicy: 'recommended'),
       throwsA(
         isA<StateError>().having(

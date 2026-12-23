@@ -16,7 +16,7 @@
 import '../../flashcards/domain/srs_scheduler.dart';
 import 'content_srs.dart';
 
-/// The whole surface, behind one constant, shipped as 'current'.
+/// The whole surface, behind one constant, shipped as 'recommended'.
 ///
 /// 'current' is the planner exactly as it was: leeches stay in the due queue
 /// and no card appears anywhere. 'recommended' sets them aside from the daily
@@ -26,11 +26,11 @@ import 'content_srs.dart';
 /// queue that still grinds the same items every morning would be a second
 /// place to fail the same word rather than a different treatment for it.
 ///
-/// Flipping this is Omran's product decision, and it is not a one-line change
-/// in the app the way it is in the model: the screen's strings have to exist
-/// in every language first, and the review-load fix this was measured with
-/// has not been ported to Dart at all. LEECH_SURFACE_IMPL.md names both.
-const leechTreatmentPolicy = 'current';
+/// Omran took that decision on 2026-12-23, together with the review-load
+/// fix this was measured with; the screen's strings already exist in ARB, so
+/// no new string ships with the flip, and the guard in pacing_policies.dart
+/// still refuses the load fix without this surface.
+const leechTreatmentPolicy = 'recommended';
 
 bool leechSurfaceOn([String policy = leechTreatmentPolicy]) {
   if (policy == 'current') return false;

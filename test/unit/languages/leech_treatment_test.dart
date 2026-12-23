@@ -55,9 +55,9 @@ void main() {
 
   const verb = ContentRef('de', 'verbs', 'V0005');
 
-  test('the shipped policy holds nothing back', () {
-    expect(leechTreatmentPolicy, 'current');
-    expect(leechSurfaceOn(), isFalse);
+  test('the shipped policy sets leeches aside with their surface', () {
+    expect(leechTreatmentPolicy, 'recommended');
+    expect(leechSurfaceOn(), isTrue);
     expect(() => leechSurfaceOn('sometimes'), throwsArgumentError);
   });
 
@@ -67,7 +67,9 @@ void main() {
     final states = await srs.watchStates('de').first;
     expect(leechList(states).map((s) => s.ref.itemId), containsAll(['V0005', 'W1']));
     expect(dueLeeches(states, clock.now(), policy: 'recommended'), hasLength(1));
-    expect(dueLeeches(states, clock.now()), isEmpty);
+    // The shipped default is that same surface; 'current' holds nothing back.
+    expect(dueLeeches(states, clock.now()), hasLength(1));
+    expect(dueLeeches(states, clock.now(), policy: 'current'), isEmpty);
   });
 
   test('returning an item writes the acknowledgement and nothing else', () async {
