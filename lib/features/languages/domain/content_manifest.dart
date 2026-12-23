@@ -218,8 +218,7 @@ class ContentManifest {
   /// detection must use [contentId] or the per-file checksums.
   final int version;
 
-  /// Fingerprint of every file checksum here; moves when any file does.
-  final String contentId;
+  final String contentId; // fingerprint of every file checksum here
 
   /// Content code -> builder `_meta.status` (`complete`/`partial`/`error`).
   final Map<String, String> languageStatus;
@@ -315,8 +314,7 @@ class ContentManifest {
             if (f != null) files[section.id] = f;
           }
           final status = SectionStatus.parse(entry['status'], hasFiles: files.isNotEmpty);
-          // Dropping a fileless section whole is how `error` became
-          // indistinguishable from absent. Keep it, with its status.
+          // Dropping it whole is how `error` passed for absent.
           if (files.isEmpty && entry['status'] == null) continue;
           sections[section] = SectionEntry(
             status: status,
