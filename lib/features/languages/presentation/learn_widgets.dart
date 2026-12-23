@@ -10,7 +10,6 @@ import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/speech/tts_service.dart';
 import '../../../l10n/gen/app_localizations.dart';
-import '../application/learn_providers.dart';
 import '../domain/content_manifest.dart';
 import '../domain/record_access.dart' show voiceFor;
 import '../domain/language_codes.dart';
@@ -138,12 +137,46 @@ class Directed extends StatelessWidget {
     // Direction was only half the tag's job. Without the locale, Flutter
     // picks fonts and breaks lines for the interface language, so Japanese
     // material in a Chinese interface could take Chinese glyph shapes.
-    child: Text(
-      text,
-      style: style ?? context.text.bodyLarge,
-      locale: localeOfTag(tag),
-    ),
+    child: Text(text, style: style ?? context.text.bodyLarge, locale: localeOfTag(tag)),
   );
+}
+
+/// Speaks [text] in [tag]'s own voice, or not at all.
+///
+/// The listing rule has to hold wherever material speaks, graded or not.
+/// voiceFor hid listening for a language whose only voice has the wrong
+/// script or accent, and then the speak button on every sentence handed
+/// the engine the tag anyway — where the Android bridge fell back from
+/// pa-Arab-PK to plain `pa` and a Gurmukhi voice read Shahmukhi aloud.
+/// The graded bodies were the same hole one screen later: the lesson
+/// player reaches dictation and dialogue without the listening page's
+/// gate, so en-GB material on a phone with only an en-US voice was
+/// spoken in the wrong accent, returned ok, and graded. A voice is
+/// proven against the engine's own list first; unproven gets
+/// [TtsResult.languageUnavailable], never a substitute.
+///
+/// The engine is asked fresh on every play, not through the cached
+/// provider: a voice installed in the settings a minute ago is exactly
+/// the recovery the no-voice message promises, and a cached list would
+/// keep refusing it until the app restarted.
+Future<TtsResult> speakFairly(
+  WidgetRef ref,
+  String text, {
+  required String tag,
+  double rate = 1.0,
+  bool awaitDone = false,
+}) async {
+  final speechTag = codesForTag(tag).speech;
+  final available = await ref
+      .read(ttsServiceProvider)
+      .languages()
+      .catchError((Object _) => const <String>[]);
+  if (!voiceFor(speechTag, available)) {
+    return TtsResult.languageUnavailable;
+  }
+  return ref
+      .read(ttsServiceProvider)
+      .speak(text, languageTag: speechTag, rate: rate, awaitDone: awaitDone);
 }
 
 /// Says one piece of material out loud in its own language, or says plainly
@@ -170,29 +203,15 @@ class SpeakButton extends ConsumerWidget {
 
   Future<void> _speak(BuildContext context, WidgetRef ref) async {
     final l10n = context.l10n;
-    final speechTag = codesForTag(tag).speech;
-    // The listing rule has to hold at the button too. voiceFor hid
-    // listening for a language whose only voice has the wrong script or
-    // accent, and then this button, shown on every sentence and table,
-    // handed the engine the tag anyway — where the Android bridge fell
-    // back from pa-Arab-PK to plain `pa` and a Gurmukhi voice read
-    // Shahmukhi aloud, which is the exact outcome the rule exists to
-    // prevent. A voice is proven against the engine's own list first;
-    // unproven gets the plain explanation, never a substitute.
-    final available = await ref
-        .read(speechLanguagesProvider.future)
-        .catchError((Object _) => const <String>[]);
-    if (!context.mounted) return;
-    final result = voiceFor(speechTag, available)
-        ? await ref
-              .read(ttsServiceProvider)
-              .speak(text, languageTag: speechTag, rate: slow ? 0.7 : 1.0)
-        : TtsResult.languageUnavailable;
-    if (!context.mounted || result == TtsResult.ok || result == TtsResult.empty) return;
+    final result = await speakFairly(ref, text, tag: tag, rate: slow ? 0.7 : 1.0);
+    if (!context.mounted ||
+        result == TtsResult.ok ||
+        result == TtsResult.stopped ||
+        result == TtsResult.empty) {
+      return;
+    }
     final name = AppLocales.byTag(tag)?.nativeName ?? tag;
-    ScaffoldMessenger.of(
-      context,
-    ).showSnackBar(SnackBar(content: Text(l10n.learnNoVoice(name))));
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(l10n.learnNoVoice(name))));
   }
 }
 
@@ -271,10 +290,7 @@ class MaterialTile extends StatelessWidget {
                       ],
                       if (caption != null) ...[
                         const SizedBox(height: Space.xxs),
-                        Text(
-                          caption!,
-                          style: context.text.labelMedium?.copyWith(color: lux.ink3),
-                        ),
+                        Text(caption!, style: context.text.labelMedium?.copyWith(color: lux.ink3)),
                       ],
                       if (explanation case final e?) ...[
                         const SizedBox(height: Space.xs),
@@ -284,10 +300,7 @@ class MaterialTile extends StatelessWidget {
                           style: context.text.bodyMedium?.copyWith(color: lux.ink2),
                         ),
                       ],
-                      if (footer case final f?) ...[
-                        const SizedBox(height: Space.xs),
-                        f,
-                      ],
+                      if (footer case final f?) ...[const SizedBox(height: Space.xs), f],
                     ],
                   ),
                 ),

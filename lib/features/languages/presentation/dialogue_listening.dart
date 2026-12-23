@@ -9,7 +9,6 @@ import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/speech/tts_service.dart';
 import '../domain/content_manifest.dart';
-import '../domain/language_codes.dart';
 import '../domain/record_access.dart';
 import '../domain/who_said_it.dart';
 import 'learn_widgets.dart';
@@ -52,8 +51,7 @@ class DialogueListeningBody extends ConsumerStatefulWidget {
   final void Function(bool correct)? onGraded;
 
   @override
-  ConsumerState<DialogueListeningBody> createState() =>
-      _DialogueListeningBodyState();
+  ConsumerState<DialogueListeningBody> createState() => _DialogueListeningBodyState();
 }
 
 class _DialogueListeningBodyState extends ConsumerState<DialogueListeningBody> {
@@ -97,19 +95,24 @@ class _DialogueListeningBodyState extends ConsumerState<DialogueListeningBody> {
   Future<void> _play(double rate) async {
     if (_playing) return;
     setState(() => _playing = true);
-    final tts = ref.read(ttsServiceProvider);
-    final tag = codesForTag(widget.args.tag).speech;
     var whole = true;
+    var failed = false;
     for (final turn in widget.record.maps('turns')) {
       if (!mounted) return;
-      final result = await tts.speak(
+      // speakFairly, not the engine directly: the lesson player reaches
+      // this body without the listening page's voice gate, so a wrong
+      // accent or script must be refused here, where the grade is.
+      final result = await speakFairly(
+        ref,
         turn.s('speak_text') ?? '',
-        languageTag: tag,
+        tag: widget.args.tag,
         rate: rate,
         awaitDone: true,
       );
       if (result != TtsResult.ok && result != TtsResult.empty) {
         whole = false;
+        // Stopped is not a missing voice; it earns no explanation.
+        failed = result != TtsResult.stopped;
         break;
       }
     }
@@ -120,26 +123,27 @@ class _DialogueListeningBodyState extends ConsumerState<DialogueListeningBody> {
       // play it again, and a lesson can always be skipped.
       if (whole) _heard = true;
     });
-    if (!whole) _noVoice();
+    if (failed) _noVoice();
   }
 
   Future<void> _playLine(WhoSaidIt q, double rate) async {
     if (_playing) return;
     setState(() => _playing = true);
-    final result = await ref
-        .read(ttsServiceProvider)
-        .speak(
-          q.text,
-          languageTag: codesForTag(widget.args.tag).speech,
-          rate: rate,
-          awaitDone: true,
-        );
+    final result = await speakFairly(
+      ref,
+      q.text,
+      tag: widget.args.tag,
+      rate: rate,
+      awaitDone: true,
+    );
     if (!mounted) return;
     setState(() {
       _playing = false;
       if (result == TtsResult.ok) _lineHeard = true;
     });
-    if (result != TtsResult.ok && result != TtsResult.empty) _noVoice();
+    if (result != TtsResult.ok && result != TtsResult.empty && result != TtsResult.stopped) {
+      _noVoice();
+    }
   }
 
   void _pick(WhoSaidIt q, String key) {
@@ -173,10 +177,7 @@ class _DialogueListeningBodyState extends ConsumerState<DialogueListeningBody> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        if (q != null) ...[
-          Text(l10n.learnWhoSaidItHint),
-          const SizedBox(height: Space.md),
-        ],
+        if (q != null) ...[Text(l10n.learnWhoSaidItHint), const SizedBox(height: Space.md)],
         Wrap(
           spacing: Space.xs,
           runSpacing: Space.xs,
@@ -249,9 +250,7 @@ class _DialogueListeningBodyState extends ConsumerState<DialogueListeningBody> {
                 label: Text(l10n.learnPlayLine),
               ),
               OutlinedButton(
-                onPressed: _playing
-                    ? null
-                    : () => unawaited(_playLine(q, 0.75)),
+                onPressed: _playing ? null : () => unawaited(_playLine(q, 0.75)),
                 child: Text(l10n.learnSlowPlayback),
               ),
             ],
@@ -279,20 +278,14 @@ class _DialogueListeningBodyState extends ConsumerState<DialogueListeningBody> {
                     : null,
                 child: Row(
                   children: [
-                    if (picked != null &&
-                        (option.key == q.answerKey ||
-                            option.key == picked)) ...[
+                    if (picked != null && (option.key == q.answerKey || option.key == picked)) ...[
                       Icon(
-                        option.key == q.answerKey
-                            ? Icons.check_rounded
-                            : Icons.close_rounded,
+                        option.key == q.answerKey ? Icons.check_rounded : Icons.close_rounded,
                         size: 18,
                       ),
                       const SizedBox(width: Space.xs),
                     ],
-                    Expanded(
-                      child: Directed(option.label, tag: widget.args.tag),
-                    ),
+                    Expanded(child: Directed(option.label, tag: widget.args.tag)),
                   ],
                 ),
               ),
@@ -309,9 +302,7 @@ class _DialogueListeningBodyState extends ConsumerState<DialogueListeningBody> {
             Directed(
               q.answerLabel,
               tag: widget.args.tag,
-              style: context.text.labelMedium?.copyWith(
-                color: context.lux.ink3,
-              ),
+              style: context.text.labelMedium?.copyWith(color: context.lux.ink3),
             ),
             Row(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -328,9 +319,7 @@ class _DialogueListeningBodyState extends ConsumerState<DialogueListeningBody> {
 
   List<Widget> _transcript(BuildContext context) {
     final turns = widget.record.maps('turns');
-    final roles = {
-      for (final r in widget.record.maps('roles')) r.s('key'): r.s('label'),
-    };
+    final roles = {for (final r in widget.record.maps('roles')) r.s('key'): r.s('label')};
     final first = turns.firstOrNull?.s('speaker');
     return [
       for (final turn in turns)
@@ -356,23 +345,13 @@ class _DialogueListeningBodyState extends ConsumerState<DialogueListeningBody> {
                       Directed(
                         role,
                         tag: widget.args.tag,
-                        style: context.text.labelMedium?.copyWith(
-                          color: context.lux.ink3,
-                        ),
+                        style: context.text.labelMedium?.copyWith(color: context.lux.ink3),
                       ),
                     Row(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Expanded(
-                          child: Directed(
-                            turn.s('speak_text') ?? '',
-                            tag: widget.args.tag,
-                          ),
-                        ),
-                        SpeakButton(
-                          text: turn.s('speak_text') ?? '',
-                          tag: widget.args.tag,
-                        ),
+                        Expanded(child: Directed(turn.s('speak_text') ?? '', tag: widget.args.tag)),
+                        SpeakButton(text: turn.s('speak_text') ?? '', tag: widget.args.tag),
                       ],
                     ),
                   ],

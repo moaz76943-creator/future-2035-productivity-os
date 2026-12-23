@@ -13,7 +13,6 @@ import '../application/learn_providers.dart';
 import '../domain/answer_scoring.dart';
 import '../domain/code_labels.dart';
 import '../domain/content_manifest.dart';
-import '../domain/language_codes.dart';
 import '../domain/record_access.dart';
 import 'dialogue_listening.dart';
 import 'learn_widgets.dart';
@@ -91,9 +90,7 @@ class ListeningScreen extends ConsumerWidget {
       SliverToBoxAdapter(
         child: DetailCard(
           child: Text(
-            context.l10n.learnNoVoice(
-              AppLocales.byTag(args.tag)?.nativeName ?? args.tag,
-            ),
+            context.l10n.learnNoVoice(AppLocales.byTag(args.tag)?.nativeName ?? args.tag),
           ),
         ),
       ),
@@ -120,10 +117,24 @@ class _DictationBodyState extends ConsumerState<DictationBody> {
   bool? _ok;
   var _gap = false;
   var _heard = false;
+  var _playing = false;
   var _voiceFailed = false;
+
+  // Taken while the widget is alive: ref itself is unsafe in dispose,
+  // and the stop below is the one call that has to happen there.
+  late final TtsService _tts;
+
+  @override
+  void initState() {
+    super.initState();
+    _tts = ref.read(ttsServiceProvider);
+  }
 
   @override
   void dispose() {
+    // Leaving mid-sentence used to leave the sentence speaking over
+    // the next screen; the dialogue beside this file already stops.
+    unawaited(_tts.stop());
     _typed.dispose();
     super.dispose();
   }
@@ -131,21 +142,31 @@ class _DictationBodyState extends ConsumerState<DictationBody> {
   String get _text => widget.record.s('speak_text') ?? '';
 
   Future<void> _play(double rate) async {
-    final result = await ref
-        .read(ttsServiceProvider)
-        .speak(_text, languageTag: codesForTag(widget.args.tag).speech, rate: rate);
+    if (_playing) return;
+    setState(() => _playing = true);
+    // speakFairly, not the engine directly: the lesson player reaches
+    // this body without the listening page's voice gate, so a wrong
+    // accent or script must be refused here, where the grade is.
+    // awaitDone, because ok used to mean queued, not heard: an
+    // utterance that then errored or was cut short still unlocked
+    // grading for a sentence nobody had finished speaking to them.
+    final result = await speakFairly(ref, _text, tag: widget.args.tag, rate: rate, awaitDone: true);
     if (!mounted) return;
     setState(() {
+      _playing = false;
       // Playback that worked is a fact the grading below depends on,
       // and so is playback that did not. The dialogue beside this file
       // already refuses to unlock its question on half a dialogue;
       // dictation graded whatever was typed, heard or not, so a missing
       // engine wrote a wrong answer and a schedule into the learner's
-      // record for a sentence nobody had spoken to them.
+      // record for a sentence nobody had spoken to them. A stopped
+      // utterance is neither: nothing failed, nothing was heard whole,
+      // and play simply stays available.
       if (result == TtsResult.ok) {
         _heard = true;
         _voiceFailed = false;
-      } else if (!_heard) {
+      } else if (!_heard &&
+          (result == TtsResult.unavailable || result == TtsResult.languageUnavailable)) {
         _voiceFailed = true;
       }
     });
@@ -174,17 +195,19 @@ class _DictationBodyState extends ConsumerState<DictationBody> {
           children: [
             FilledButton.icon(
               key: const Key('learnDictationPlay'),
-              onPressed: () => unawaited(_play(1)),
+              onPressed: _playing ? null : () => unawaited(_play(1)),
               icon: const Icon(Icons.play_arrow_rounded),
               label: Text(l10n.learnPlayAudio),
             ),
             OutlinedButton.icon(
-              onPressed: () => unawaited(_play(1)),
+              key: const Key('learnDictationReplay'),
+              onPressed: _playing ? null : () => unawaited(_play(1)),
               icon: const Icon(Icons.replay_rounded),
               label: Text(l10n.learnPlayAgain),
             ),
             OutlinedButton(
-              onPressed: () => unawaited(_play(0.75)),
+              key: const Key('learnDictationSlow'),
+              onPressed: _playing ? null : () => unawaited(_play(0.75)),
               child: Text(l10n.learnSlowPlayback),
             ),
           ],
@@ -197,9 +220,7 @@ class _DictationBodyState extends ConsumerState<DictationBody> {
           // installed in the settings should not need a restart here.
           DetailCard(
             child: Text(
-              l10n.learnNoVoice(
-                AppLocales.byTag(widget.args.tag)?.nativeName ?? widget.args.tag,
-              ),
+              l10n.learnNoVoice(AppLocales.byTag(widget.args.tag)?.nativeName ?? widget.args.tag),
               key: const Key('learnDictationNoVoice'),
             ),
           ),
@@ -271,4 +292,3 @@ class _DictationBodyState extends ConsumerState<DictationBody> {
     );
   }
 }
-
