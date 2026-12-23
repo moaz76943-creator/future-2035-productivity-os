@@ -132,6 +132,15 @@ class ContentStore {
     Set<String>? only,
     void Function(double fraction)? onProgress,
   }) async {
+    // An `error`/`not_applicable` section has nothing to fetch, and
+    // returning quietly would let a caller mark the pack installed.
+    if (!entry.downloadable) {
+      throw ContentException(
+        ContentFailure.missing,
+        '$code/${entry.section.id}: ${entry.status.name}',
+      );
+    }
+    await _recover(code);
     final want = {
       for (final e in entry.files.entries)
         if (only == null || only.contains(e.key)) e.key: e.value,
@@ -152,7 +161,7 @@ class ContentStore {
     // failure anywhere removes the staged files and the phone keeps
     // exactly the version it had, which is the promise the checksum
     // message already made in words.
-    final staged = <(File, File)>[];
+    final staged = <(String, File, File, String)>[];
     var done = 0;
     try {
       for (final e in missing.entries) {
@@ -163,15 +172,24 @@ class ContentStore {
           e.value,
           onBytes: (n) => onProgress?.call(total == 0 ? 1 : (done + n) / total),
         );
-        staged.add((tmp, dest));
+        staged.add((e.key, tmp, dest, e.value.sha256));
         done += e.value.bytes;
         onProgress?.call(total == 0 ? 1 : done / total);
       }
-      for (final (tmp, dest) in staged) {
-        await _commit(tmp, dest);
+      // Staging alone left one window: a crash inside the rename loop
+      // landed half the section. The journal closes it — staged files
+      // get fixed names, the journal naming them and their checksums
+      // lands atomically, and only then do renames start. A crash
+      // before the journal keeps the old version whole; a crash after
+      // it is rolled forward by _recover on the next touch, so the
+      // phone holds one version or the other, never a mixture a
+      // manifest never described.
+      await _beginCommit(code, staged);
+      if (!await _rollForward(code)) {
+        throw ContentException(ContentFailure.checksum, '$code/${entry.section.id}');
       }
     } on Object {
-      for (final (tmp, _) in staged) {
+      for (final (_, tmp, _, _) in staged) {
         await tmp.delete().catchError((Object _) => tmp);
       }
       rethrow;
@@ -231,6 +249,7 @@ class ContentStore {
   /// 5,000 sentences or 14,600 words must not freeze a screen that is
   /// trying to draw a progress indicator.
   Future<List<Map<String, dynamic>>> read(String code, String name) async {
+    await _recover(code);
     final f = await _file(code, name);
     if (!await f.exists()) {
       throw ContentException(ContentFailure.missing, '$code/$name');

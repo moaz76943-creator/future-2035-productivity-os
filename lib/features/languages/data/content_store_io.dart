@@ -81,6 +81,62 @@ extension _ContentStoreIo on ContentStore {
     return bytes.takeBytes();
   }
 
+  /// Where a staged file waits for its rename. A fixed name, unlike the
+  /// download tmp, so a later process can find it after a crash.
+  static File _stagedFile(File dest) => File('${dest.path}.staged');
+
+  Future<void> _beginCommit(String code, List<(String, File, File, String)> staged) async {
+    final files = <String, String>{};
+    for (final (name, tmp, dest, sha) in staged) {
+      final waiting = _stagedFile(dest);
+      if (await waiting.exists()) await waiting.delete();
+      if (await tmp.exists()) await tmp.rename(waiting.path);
+      files[name] = sha;
+    }
+    final journal = File('${(await _file(code, 'x')).parent.path}/.commit.json');
+    await _writeAtomically(journal, utf8.encode(jsonEncode({'files': files})));
+  }
+
+  /// Lands every journalled file that has not landed yet. A staged file
+  /// whose checksum no longer matches is refused and removed: rolling
+  /// forward must never install bytes nobody verified. Returns false
+  /// when any file could not land, which `downloaded` then reports as
+  /// incomplete by checksum rather than presenting a mixture as whole.
+  Future<bool> _rollForward(String code) async {
+    final journal = File('${(await _file(code, 'x')).parent.path}/.commit.json');
+    if (!await journal.exists()) return true;
+    var landed = true;
+    try {
+      final files = (jsonDecode(await journal.readAsString()) as Map)['files'] as Map;
+      for (final e in files.entries) {
+        final dest = await _file(code, '${e.key}');
+        final waiting = _stagedFile(dest);
+        if (!await waiting.exists()) continue; // renamed before the crash
+        if (await ContentStore._sha256(await waiting.readAsBytes()) != e.value) {
+          await waiting.delete().catchError((Object _) => waiting);
+          landed = false;
+          continue;
+        }
+        await _commit(waiting, dest);
+      }
+    } on Object {
+      landed = false;
+    }
+    await journal.delete().catchError((Object _) => journal);
+    return landed;
+  }
+
+  /// Finishes an interrupted commit before anything reads the section.
+  Future<void> _recover(String code) async {
+    try {
+      await _rollForward(code);
+    } on Object {
+      // Recovery failing must not take reading down with it; the
+      // checksum checks in `downloaded` still refuse to call a
+      // mixture complete, and the next download repairs it.
+    }
+  }
+
   Future<void> _writeAtomically(File f, List<int> bytes) async =>
       _commit(await _writeStaged(f, bytes), f);
 

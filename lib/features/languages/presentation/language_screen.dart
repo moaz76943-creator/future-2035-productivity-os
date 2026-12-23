@@ -224,7 +224,12 @@ class _SectionTileState extends ConsumerState<_SectionTile> {
     final fmt = context.fmt;
     final entry = widget.entry;
     final name = sectionName(l10n, widget.section);
-    if (entry == null) {
+    // Absent, `error` and `not_applicable` all land here: nothing to
+    // download, nothing to open, and the row says it is still being
+    // prepared rather than vanishing or offering a download of zero
+    // files that would read as installed. The status itself stays in
+    // the manifest entry for anything that needs to tell them apart.
+    if (entry == null || !entry.downloadable) {
       final language = languageOfContent(widget.contentCode);
       return _card(
         ListTile(
@@ -266,6 +271,12 @@ class _SectionTileState extends ConsumerState<_SectionTile> {
     final backCode = codesForTag(widget.backTag).content;
     final notes = <String>[
       l10n.packItemCount(entry.records),
+      // A `partial` section opens with what shipped, and says so: the
+      // count above is what is here, not what was planned.
+      if (entry.status == SectionStatus.partial)
+        l10n.learnSectionEmpty(
+          languageOfContent(widget.contentCode)?.nativeName ?? widget.contentCode,
+        ),
       if (widget.done > 0) l10n.learnProgressCount(widget.done, entry.records),
       if (entry.explanationLangs.isNotEmpty)
         entry.explainedIn(backCode)
