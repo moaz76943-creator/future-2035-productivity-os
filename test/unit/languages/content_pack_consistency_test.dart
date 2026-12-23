@@ -202,4 +202,4 @@ void main() {
     expect(leftovers.where((e) => e.path.endsWith('.staged')), isEmpty);
     expect(leftovers.where((e) => e.path.endsWith('.commit.json')), isEmpty);
   });
-});
+}

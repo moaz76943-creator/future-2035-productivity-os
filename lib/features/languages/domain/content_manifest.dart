@@ -339,7 +339,7 @@ class ContentManifest {
         final levels = ContentFile.parse((lang.value as Map)['levels']);
         if (levels != null) levelFiles['${lang.key}'] = levels;
         final meta = (lang.value as Map)['_meta'];
-        if (meta is Map && meta['status'] is String) languageStatus['${lang.key}'] = meta['status'];
+        if (meta is Map && meta['status'] is String) languageStatus['${lang.key}'] = meta['status'] as String;
         languages['${lang.key}'] = sections;
       }
     }
