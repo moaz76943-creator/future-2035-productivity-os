@@ -322,7 +322,9 @@ class ContentManifest {
             status: status,
             statusReason: entry['reason'] is String ? entry['reason'] as String : null,
             section: section,
-            records: entry['records'] is int ? entry['records'] as int : files.values.first.records,
+            records: entry['records'] is int
+                ? entry['records'] as int
+                : (files.isEmpty ? 0 : files.values.first.records),
             files: files,
             // An entry may say for itself, and the additions do: Arabic
             // stories explain in English while German ones explain in
