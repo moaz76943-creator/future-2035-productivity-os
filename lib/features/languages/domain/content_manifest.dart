@@ -9,6 +9,9 @@
 library;
 
 import 'content_levels.dart';
+import 'content_pack_status.dart';
+
+export 'content_pack_status.dart' show SectionStatus;
 
 /// The thirteen content sections, then the additions that travel as packs.
 ///
@@ -116,6 +119,8 @@ class SectionEntry {
     required this.files,
     this.explanationLangs = const [],
     this.pilot = false,
+    this.status = SectionStatus.present,
+    this.statusReason,
   });
 
   final ContentSection section;
@@ -138,6 +143,15 @@ class SectionEntry {
   /// --pilot-addons carries this, so a release manifest cannot ship a pilot
   /// by forgetting that the flag exists.
   final bool pilot;
+
+  /// The builder's verdict; see [SectionStatus]. An `error` entry stays
+  /// in the map with no files so it cannot pass for a missing section.
+  final SectionStatus status;
+
+  /// Why the builder marked it so. Diagnostic, not UI copy.
+  final String? statusReason;
+
+  bool get downloadable => !status.unavailable && files.isNotEmpty;
 
   int get bytes => files.values.fold(0, (a, f) => a + f.bytes);
 
@@ -195,10 +209,19 @@ class ContentManifest {
     this.dialectFamilies = const [],
     this.levelDefinitions = const [],
     this.levelFiles = const {},
+    this.languageStatus = const {},
+    this.contentId = '',
   });
 
-  /// Content version, recorded on cards and progress taken from it.
+  /// Content version, recorded on cards and progress. Not an identity:
+  /// freeze and R2 both carry 1 while 52 files differ, so change
+  /// detection must use [contentId] or the per-file checksums.
   final int version;
+
+  final String contentId; // fingerprint of every file checksum here
+
+  /// Content code -> builder `_meta.status` (`complete`/`partial`/`error`).
+  final Map<String, String> languageStatus;
 
   /// Loader capability this content needs, not the pubspec version: the app
   /// has no runtime source for its own version (no package_info), and a
@@ -266,6 +289,7 @@ class ContentManifest {
     };
     final languages = <String, Map<ContentSection, SectionEntry>>{};
     final levelFiles = <String, ContentFile>{};
+    final languageStatus = <String, String>{};
     final raw = j['languages'];
     if (raw is Map) {
       for (final lang in raw.entries) {
@@ -289,10 +313,16 @@ class ContentManifest {
             final f = ContentFile.parse(entry);
             if (f != null) files[section.id] = f;
           }
-          if (files.isEmpty) continue;
+          final status = SectionStatus.parse(entry['status'], hasFiles: files.isNotEmpty);
+          // Dropping it whole is how `error` passed for absent.
+          if (files.isEmpty && entry['status'] == null) continue;
           sections[section] = SectionEntry(
+            status: status,
+            statusReason: entry['reason'] is String ? entry['reason'] as String : null,
             section: section,
-            records: entry['records'] is int ? entry['records'] as int : files.values.first.records,
+            records: entry['records'] is int
+                ? entry['records'] as int
+                : (files.isEmpty ? 0 : files.values.first.records),
             files: files,
             // An entry may say for itself, and the additions do: Arabic
             // stories explain in English while German ones explain in
@@ -308,6 +338,8 @@ class ContentManifest {
         // is: levels the app cannot verify are levels it does not show.
         final levels = ContentFile.parse((lang.value as Map)['levels']);
         if (levels != null) levelFiles['${lang.key}'] = levels;
+        final meta = (lang.value as Map)['_meta'];
+        if (meta is Map && meta['status'] is String) languageStatus['${lang.key}'] = meta['status'] as String;
         languages['${lang.key}'] = sections;
       }
     }
@@ -320,6 +352,14 @@ class ContentManifest {
       dialectFamilies: _families(j['shared']),
       levelDefinitions: LevelDefinition.parseAll(j['levels']),
       levelFiles: levelFiles,
+      languageStatus: languageStatus,
+      contentId: packContentId([
+        for (final lang in languages.entries)
+          for (final sec in lang.value.entries)
+            for (final f in sec.value.files.entries)
+              '${lang.key}/${sec.key.id}/${f.key}=${f.value.sha256}',
+        for (final e in levelFiles.entries) '${e.key}/levels=${e.value.sha256}',
+      ]),
     );
   }
 

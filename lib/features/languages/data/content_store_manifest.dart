@@ -66,6 +66,7 @@ extension ContentStoreManifest on ContentStore {
   /// size already matches is cheap, and the session cache keeps a list
   /// from paying for it twice.
   Future<Set<String>> downloaded(String code, SectionEntry entry) async {
+    await _recover(code);
     final have = <String>{};
     for (final e in entry.files.entries) {
       if (await _matches(await _file(code, e.key), e.value)) have.add(e.key);
@@ -118,6 +119,7 @@ extension ContentStoreManifest on ContentStore {
   /// [downloaded] is an older content version: it still reads, and the
   /// screen offers the update instead of pretending the section is gone.
   Future<Set<String>> present(String code, SectionEntry entry) async {
+    await _recover(code);
     final have = <String>{};
     for (final name in entry.files.keys) {
       if (await (await _file(code, name)).exists()) have.add(name);
@@ -138,7 +140,11 @@ extension ContentStoreManifest on ContentStore {
     return total;
   }
 
+  /// Complete means every promised file is here at its checksum. An
+  /// `error` section promises no files, and 0 == 0 used to call that
+  /// complete; it is not, and neither is a fileless entry of any kind.
   Future<bool> isComplete(String code, SectionEntry entry) async =>
+      entry.downloadable &&
       (await downloaded(code, entry)).length == entry.files.length;
 
   /// The content files one code actually holds, by name, with no
