@@ -38,7 +38,30 @@ extension _ReviewViews on _ReviewScreenState {
     final card = queue[_index];
     final question = _question(card);
     final layout = ref.watch(cardLayoutProvider(widget.deckId)).value ?? const CardLayout();
-    final media = ref.watch(cardMediaProvider(card.id)).value ?? const <CardMediaRow>[];
+    final mediaState = ref.watch(cardMediaProvider(card.id));
+    final media = mediaState.value ?? const <CardMediaRow>[];
+    final extras = CardExtras.decode(card.extra);
+    final uploadedAnswerImage = _image(media, question: false, card: card);
+    final shouldUsePackAnswer = _flipped && mediaState.hasValue && uploadedAnswerImage == null;
+    final deck = shouldUsePackAnswer
+        ? ref.watch(deckProvider(widget.deckId)).value
+        : null;
+    var conceptKey = extras.conceptKey;
+    if (shouldUsePackAnswer && conceptKey == null &&
+        card.tags.split(RegExp(r'[,;\s]+')).any((tag) => tag.startsWith('sec_'))) {
+      if (deck != null && deck.frontLang.isNotEmpty && deck.backLang.isNotEmpty) {
+        conceptKey = ref
+            .watch(legacyPackPicturesProvider((deck.frontLang, deck.backLang)))
+            .value
+            ?.exactConcept(card.front, card.back);
+      }
+    }
+    final pictureRequest = shouldUsePackAnswer && conceptKey != null
+        ? (key: conceptKey, front: deck?.frontLang, back: deck?.backLang)
+        : null;
+    final packAnswerImage = pictureRequest == null
+        ? null
+        : ref.watch(curatedWordPictureProvider(pictureRequest)).value;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -81,7 +104,7 @@ extension _ReviewViews on _ReviewScreenState {
                 key: ValueKey('card-$_index'),
                 front: question,
                 back: _answer(card),
-                extras: CardExtras.decode(card.extra),
+                extras: extras,
                 flipped: _flipped,
                 hideFront: !_questionShown && !_flipped,
                 onRevealFront: () => _update(() => _questionShown = true),
@@ -93,7 +116,10 @@ extension _ReviewViews on _ReviewScreenState {
                 items: _answerItems(card, layout),
                 questionItems: _sideItems(card, layout, question: true),
                 questionImage: _image(media, question: true, card: card),
-                answerImage: _image(media, question: false, card: card),
+                answerImage: uploadedAnswerImage ?? packAnswerImage,
+                onZoomAnswerImage: pictureRequest != null && packAnswerImage != null
+                    ? () => _zoomPackPicture(context, pictureRequest, packAnswerImage)
+                    : null,
                 onPlayQuestionAudio: _audioOf(media, question: true, card: card),
                 onPlayAnswerAudio: _audioOf(media, question: false, card: card),
                 lapses: card.lapses,
@@ -120,6 +146,47 @@ extension _ReviewViews on _ReviewScreenState {
         ),
       ],
     );
+  }
+
+  void _zoomPackPicture(
+    BuildContext context, CuratedPictureRequest request, Uint8List fallback,
+  ) {
+    final large = ref.read(curatedWordMediaProvider).imageFor(
+      request.key,
+      frontLocale: request.front,
+      backLocale: request.back,
+      large: true,
+    );
+    unawaited(showDialog<void>(
+      context: context,
+      builder: (dialogContext) => Dialog(
+        child: Stack(
+          children: [
+            AspectRatio(
+              aspectRatio: 1,
+              child: InteractiveViewer(
+                maxScale: 4,
+                child: FutureBuilder<Uint8List?>(
+                  future: large,
+                  builder: (_, snapshot) => Image.memory(
+                    snapshot.data ?? fallback,
+                    fit: BoxFit.contain,
+                    gaplessPlayback: true,
+                    errorBuilder: (_, _, _) =>
+                        Image.memory(fallback, fit: BoxFit.contain),
+                  ),
+                ),
+              ),
+            ),
+            PositionedDirectional(
+              end: 0,
+              top: 0,
+              child: CloseButton(onPressed: () => Navigator.of(dialogContext).pop()),
+            ),
+          ],
+        ),
+      ),
+    ));
   }
 
   Widget _beforeAnswer(CardRow card) {

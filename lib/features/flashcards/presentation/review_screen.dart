@@ -21,6 +21,7 @@ import '../../settings/application/settings_providers.dart';
 import '../application/flashcards_providers.dart';
 import '../application/review_resume.dart';
 import '../data/flashcards_repository.dart';
+import '../data/curated_word_media.dart';
 import '../domain/card_extras.dart';
 import '../domain/comeback_pacing.dart';
 import '../domain/card_layout.dart';
@@ -32,6 +33,7 @@ import '../../engagement/presentation/engagement_card.dart';
 import '../../engagement/presentation/engagement_share.dart';
 import 'study_sheets.dart' show showSpeechSheet;
 import 'widgets/card_form_sheet.dart' show cardFieldLabel, showCardForm;
+import 'widgets/legacy_pack_pictures.dart';
 import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'review_screen/review_screen_state.dart';
