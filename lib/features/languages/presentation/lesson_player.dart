@@ -7,11 +7,13 @@ import '../../../app/localization/app_format.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../shared/widgets/module_scaffold.dart';
+import '../application/behaviour_providers.dart';
 import '../application/return_providers.dart';
 import '../data/return_repository.dart';
 import '../domain/content_manifest.dart';
 import '../domain/content_srs.dart';
 import '../domain/lesson_check.dart';
+import '../domain/local_behaviour.dart';
 import '../domain/record_access.dart';
 import '../domain/who_said_it.dart';
 import 'daily_path_catalog.dart';
@@ -95,6 +97,7 @@ class _LessonPlayerState extends ConsumerState<LessonPlayer> {
   /// makes the recording idempotent: a crash between finishing and saving,
   /// or leaving twice, cannot count one lesson twice.
   late final _return = ref.read(returnProvider.notifier);
+  late final _behaviour = ref.read(behaviourRepositoryProvider);
   late final _eventId = ref.read(returnRepositoryProvider).mintEventId('lesson');
   final _session = Stopwatch()..start();
 
@@ -108,7 +111,18 @@ class _LessonPlayerState extends ConsumerState<LessonPlayer> {
   void initState() {
     super.initState();
     _return;
+    _behaviour;
     _eventId;
+    // Started is counted at the start, on the device only, so a lesson
+    // left early is visible as exactly that and not as nothing. The
+    // completed half is recorded in dispose, beside the return session.
+    if (!_finished) {
+      unawaited(
+        _behaviour
+            .record('$_eventId-start', BehaviourKind.lessonStarted)
+            .catchError((Object _) {}),
+      );
+    }
     if (!_finished) widget.onItemShown?.call(widget.items[_index].item);
   }
 
@@ -117,6 +131,13 @@ class _LessonPlayerState extends ConsumerState<LessonPlayer> {
     _session.stop();
     // Leaving early still counts what was really done; an empty session
     // earns nothing, and the model refuses it even if this forgot to.
+    if (_finished && widget.items.isNotEmpty) {
+      unawaited(
+        _behaviour
+            .record('$_eventId-done', BehaviourKind.lessonCompleted)
+            .catchError((Object _) {}),
+      );
+    }
     if (_done > 0) {
       unawaited(
         _return

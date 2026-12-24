@@ -5,7 +5,6 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../../app/localization/app_format.dart';
 import '../../../core/design_system/tokens.dart';
-import '../../../core/text/apostrophe_fold.dart';
 import '../../../shared/widgets/async_value_view.dart';
 import '../../../shared/widgets/module_scaffold.dart';
 import '../application/learn_providers.dart';
@@ -15,6 +14,7 @@ import '../domain/content_levels.dart';
 import '../domain/content_manifest.dart';
 import '../domain/content_records.dart';
 import '../domain/language_codes.dart';
+import '../domain/sentence_browse.dart';
 import 'add_to_study.dart';
 import 'learn_widgets.dart';
 import 'level_filter.dart';
@@ -49,9 +49,14 @@ class SentencesScreen extends ConsumerStatefulWidget {
 }
 
 class _SentencesScreenState extends ConsumerState<SentencesScreen> {
-  String? _level;
+  SentenceBrowseState _browse = const SentenceBrowseState();
   final _search = TextEditingController();
-  String _query = '';
+
+  /// The folded search index, rebuilt only when the provider hands over a
+  /// different list object. Folding 5,000 sentences and their meanings on
+  /// every keystroke was 10,000 string rewrites per character typed.
+  SentenceSearchIndex? _index;
+  List<SentenceItem>? _indexed;
 
   @override
   void dispose() {
@@ -92,19 +97,17 @@ class _SentencesScreenState extends ConsumerState<SentencesScreen> {
                   });
             final byLevel = browse != null && browse.hasLevels ? browse : null;
             final selected = byLevel?.effective(chosen);
-            // Search looks through all 5,000, whatever chip is lit.
-            final shown = _query.isNotEmpty
-                ? [
-                    for (final s in all)
-                      if (foldApostrophes(s.text.toLowerCase(), lang: widget.contentCode)
-                              .contains(_query) ||
-                          foldApostrophes((s.meaning ?? '').toLowerCase(), lang: widget.contentCode)
-                              .contains(_query))
-                        s,
-                  ]
-                : byLevel != null
-                ? byLevel.at(selected)
-                : [for (final s in all) if (_level == null || s.cefr == _level) s];
+            if (!identical(_indexed, all)) {
+              _indexed = all;
+              _index = SentenceSearchIndex(all, lang: widget.contentCode);
+            }
+            final index = _index!;
+            // Search looks through all 5,000, whatever chip is lit; the
+            // verb filter narrows whichever list that produces.
+            final shown = index.shown(
+              _browse,
+              levelItems: byLevel?.at(selected),
+            );
             Widget tile(SentenceItem s) {
               final key = contentKey(
                 contentCode: widget.contentCode,
@@ -187,8 +190,9 @@ class _SentencesScreenState extends ConsumerState<SentencesScreen> {
                           prefixIcon: const Icon(Icons.search_rounded),
                         ),
                         onChanged: (v) => setState(
-                          () => _query =
-                              foldApostrophes(v.trim().toLowerCase(), lang: widget.contentCode),
+                          () => _browse = _browse.copyWith(
+                            query: foldSentenceQuery(v, lang: widget.contentCode),
+                          ),
                         ),
                       ),
                       const SizedBox(height: Space.sm),
@@ -204,20 +208,48 @@ class _SentencesScreenState extends ConsumerState<SentencesScreen> {
                         CefrFilterBar(
                           sectionId: '',
                           levels: cefr,
-                          selected: _level,
-                          onSelected: (v) => setState(() => _level = v),
+                          selected: _browse.level,
+                          onSelected: (v) => setState(
+                            () => _browse = v == null
+                                ? _browse.copyWith(clearLevel: true)
+                                : _browse.copyWith(level: v),
+                          ),
                         ),
+                      const SizedBox(height: Space.sm),
+                      // The linked minority, findable in one tap instead
+                      // of a scroll through 5,000. The count rides on the
+                      // chip, so a pack with no links yet says zero
+                      // rather than promising a journey it cannot start.
+                      // The label is the verbs section's own name, already
+                      // translated 81 ways, as on the sentence chips.
+                      Align(
+                        alignment: AlignmentDirectional.centerStart,
+                        child: FilterChip(
+                          key: const Key('learnSentencesVerbsOnly'),
+                          avatar: const Icon(Icons.table_chart_rounded, size: 18),
+                          label: Text('${l10n.secVerbs} · ${index.verbLinkedCount}'),
+                          selected: _browse.verbsOnly,
+                          onSelected: index.verbLinkedCount == 0
+                              ? null
+                              : (v) => setState(
+                                  () => _browse = _browse.copyWith(verbsOnly: v),
+                                ),
+                        ),
+                      ),
                       const SizedBox(height: Space.md),
                       if (shown.isEmpty) Text(l10n.learnNoResults),
                     ],
                   ),
                 ),
-                if (_query.isEmpty && byLevel != null && selected != null)
+                if (_browse.query.isEmpty &&
+                    !_browse.verbsOnly &&
+                    byLevel != null &&
+                    selected != null)
                   ...levelUnitSlivers(context, byLevel, selected, tile)
                 else
                   SliverList.builder(
                     itemCount: shown.length,
-                    itemBuilder: (_, i) => _query.isEmpty || byLevel == null
+                    itemBuilder: (_, i) => _browse.query.isEmpty || byLevel == null
                         ? tile(shown[i])
                         : withLevelBadge(tile(shown[i]), byLevel.rowsOf(shown[i]), levels!.definitions),
                   ),
