@@ -53,6 +53,7 @@ void main() {
 
   test('json round-trips, and unknown kinds from a newer version drop', () {
     final b = LocalBehaviour()
+      ..record('w', BehaviourKind.lessonCompleted, day0)
       ..record('x', BehaviourKind.reviewStarted, day0)
       ..record('y', BehaviourKind.reviewCompleted, day0 + 3);
     final back = LocalBehaviour.fromJson(b.toJson());

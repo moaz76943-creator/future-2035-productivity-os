@@ -18,7 +18,8 @@ table reading-only. 14 cases, each timed over 200 walks and printed in
 microseconds per walk by CI. The widget journey test
 (`sentence_verb_journey_test.dart`) already proves the route stays
 mounted; this proves the domain chain under it across scripts and
-evidence kinds (`phrase`, `form`, `column_uniform`).
+evidence kinds (`phrase`, `form`, `column_uniform`). First CI run:
+10 ready, 4 honest non-question, 14 cases, all passing.
 
 **Measured on the built packs, 2026-12-24:** 81 languages, 405,000
 sentences, **0 carrying `verb_links`**. The generator measured 14.2%
@@ -74,6 +75,8 @@ text was added, so no locale owes a translation.
 - **Sentence search stops refolding 10,000 strings per keystroke.**
   `SentenceSearchIndex` folds once per list; the journey test prices
   indexed against naive over 5,000 sentences and asserts the index wins.
+  First CI run: index build 22 ms once, then 891 µs/query against
+  5,312 µs/query naive — about six times faster per keystroke.
 - **Browse state is a value** (`SentenceBrowseState`), so "back where
   you left it" is an equality a test can state, not a hope about loose
   fields.

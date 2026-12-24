@@ -106,7 +106,7 @@ class _SentencesScreenState extends ConsumerState<SentencesScreen> {
             // verb filter narrows whichever list that produces.
             final shown = index.shown(
               _browse,
-              levelItems: byLevel == null ? null : byLevel.at(selected),
+              levelItems: byLevel?.at(selected),
             );
             Widget tile(SentenceItem s) {
               final key = contentKey(

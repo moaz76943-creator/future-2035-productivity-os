@@ -28,7 +28,7 @@ void main() {
 
   final all = [
     s('S1', 'Ich komme aus Amman', cefr: 'A2', verb: true),
-    s('S2', 'Der Markt ist groß', cefr: 'A1'),
+    s('S2', 'Der Markt ist groß'),
     s('S3', 'Ich gehe zum Markt', cefr: 'A2', verb: true),
     s('S4', 'Das Wasser ist kalt', cefr: 'A2'),
   ];
