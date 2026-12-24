@@ -105,7 +105,7 @@ home.house_rooms,hut,كوخ صغير,
 home.house_rooms,lift,مصعد,ლიფტი
 home.house_rooms,sack,كيس كبير,ტომარა
 home.house_rooms,saddle,سرج,უნაგირი
-home.house_rooms,tenant,مستأجر,დამქირავებელი
+home.house_rooms,tenant,مستأجر,მდგმური
 home.house_rooms,threshold,عتبة,ზღურბლი
 home.kitchen,thermos,ترمس,თერმოსი
 home.tools_repair,keychain,ميدالية مفاتيح,ბრელოკი
@@ -157,7 +157,7 @@ life.body_health,tonsil,لوزة,ნუშურა
 life.cooking_methods,grind,يطحن,დაფქვა
 life.cooking_methods,soak,ينقع,ჩალბობა
 life.cooking_methods,squeeze,يعصر,გამოწურვა
-life.cooking_methods,strain,يصفي,გაწურვა
+life.cooking_methods,strain,يصفي,გადაწურვა
 life.daily_routine,allocate,تخصيص,გამოყოფა
 life.dairy_bakery,cheddar,شيدر,ჩედარი
 life.dairy_bakery,cupcake,كعكة صغيرة,კაპკეიკი

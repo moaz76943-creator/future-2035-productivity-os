@@ -133,7 +133,7 @@ home.cooking_tools,tongs,kuchynské kliešte
 home.cooking_tools,peeler,škrabka
 home.cooking_tools,baking tray,plech na pečenie
 home.cooking_tools,lid,pokrievka
-home.cooking_tools,mortar and pestle,mažiar
+home.cooking_tools,mortar and pestle,mažiar s tlčikom
 home.cooking_tools,oven mitt,chňapka
 home.cooking_tools,blender,mixér
 home.cooking_tools,strainer,sitko
@@ -293,7 +293,7 @@ life.cooking_methods,heat,zohriať
 life.cooking_methods,cool down,schladiť
 life.cooking_methods,taste,ochutnať
 life.cooking_methods,serve,podávať
-life.cooking_methods,stew,guláš
+life.cooking_methods,stew,dusiť
 life.cooking_methods,sprinkle,posypať
 life.cooking_methods,cut into cubes,nakrájať na kocky
 life.cooking_methods,cooked,uvarený
@@ -319,7 +319,7 @@ life.restaurant,bowl,miska
 life.restaurant,reservation,rezervácia
 life.restaurant,delicious,chutný
 life.restaurant,hungry,hladný
-life.restaurant,full,plný
+life.restaurant,full,sýty
 life.restaurant,takeaway,jedlo so sebou
 life.restaurant,chef,kuchár
 life.personal_care,soap,mydlo
@@ -332,7 +332,7 @@ life.personal_care,razor,holiaci strojček
 life.personal_care,perfume,parfum
 life.personal_care,lotion,pleťové mlieko
 life.personal_care,sunscreen,opaľovací krém
-life.personal_care,nail clipper,nožničky na nechty
+life.personal_care,nail clipper,klieštiky na nechty
 life.personal_care,tissue,papierová vreckovka
 life.personal_care,deodorant,dezodorant
 life.personal_care,hair oil,olej na vlasy
@@ -703,8 +703,8 @@ study.prepositions,from,z
 study.prepositions,to,do
 study.prepositions,for,pre
 study.prepositions,about,o
-study.prepositions,before,predtým
-study.prepositions,after,potom
+study.prepositions,before,pred
+study.prepositions,after,po
 study.prepositions,during,počas
 study.prepositions,until,až do
 study.prepositions,across,cez
@@ -942,7 +942,7 @@ study.calendar,second,sekunda
 study.calendar,noon,poludnie
 study.calendar,midnight,polnoc
 study.calendar,calendar,kalendár
-study.calendar,day of the month,dátum
+study.calendar,day of the month,deň v mesiaci
 study.calendar,holiday,sviatok
 study.calendar,Ramadan,ramadán
 study.calendar,Eid,bajram
@@ -1042,7 +1042,7 @@ world.plants_trees,oak,dub
 world.plants_trees,pine,borovica
 world.plants_trees,bamboo,bambus
 world.plants_trees,cactus,kaktus
-world.plants_trees,moss,machu
+world.plants_trees,moss,mach
 world.plants_trees,petal,okvetný lístok
 world.plants_trees,fruit tree,ovocný strom
 world.plants_trees,mango tree,mangovník
@@ -1089,13 +1089,13 @@ world.space,comet,kométa
 world.space,rocket,raketa
 world.space,astronaut,astronaut
 world.space,telescope,ďalekohľad
-world.space,orbit,dráha
+world.space,orbit,obežná dráha
 world.space,eclipse,zatmenie
 world.space,universe,vesmír
 world.space,satellite,satelit
 world.space,space,kozmický priestor
 world.space,light year,svetelný rok
-world.space,crescent moon,kosák mesiaca
+world.space,crescent moon,kosáčik mesiaca
 world.space,full moon,spln
 world.space,night sky,nočná obloha
 world.environment,nature,príroda
@@ -1169,7 +1169,7 @@ world.vehicles,steering wheel,volant
 world.vehicles,seat belt,bezpečnostný pás
 world.vehicles,brake,brzda
 world.vehicles,horn,klaksón
-world.vehicles,license plate,evidenčné číslo
+world.vehicles,license plate,evidenčná tabuľka
 world.airport,airport,letisko
 world.airport,flight,let
 world.airport,ticket,letenka
@@ -1178,7 +1178,7 @@ world.airport,luggage,batožina
 world.airport,suitcase,kufor
 world.airport,passport control,pasová kontrola
 world.airport,customs,colnica
-world.airport,gate,východ k lietadlu
+world.airport,gate,nástupná brána
 world.airport,runway,pristávacia dráha
 world.airport,pilot,pilot
 world.airport,passenger,cestujúci
@@ -1258,7 +1258,7 @@ world.professions,tailor,krajčír
 world.professions,carpenter,stolár
 world.professions,plumber,inštalatér
 world.professions,electrician,elektrikár
-world.professions,mechanic,automechanik
+world.professions,mechanic,mechanik
 world.professions,cook,kuchár
 world.professions,shopkeeper,obchodník
 world.professions,accountant,účtovník
@@ -1276,7 +1276,7 @@ world.workplace_tools,eraser,guma
 world.workplace_tools,marker,fixka
 world.workplace_tools,notepad,poznámkový blok
 world.workplace_tools,calculator,kalkulačka
-world.workplace_tools,whiteboard,tabuľa
+world.workplace_tools,whiteboard,biela tabuľa
 world.workplace_tools,projector,projektor
 world.workplace_tools,photocopier,kopírka
 world.workplace_tools,paper clip,kancelárska spinka
@@ -1413,7 +1413,7 @@ world.farm_pets,cat,mačka
 world.farm_pets,dog,pes
 world.farm_pets,horse,kôň
 world.farm_pets,donkey,osol
-world.farm_pets,cow farm,dobytok
+world.farm_pets,cow farm,krava
 world.farm_pets,buffalo,byvol
 world.farm_pets,goat farm,domáca koza
 world.farm_pets,sheep farm,domáca ovca
@@ -1428,7 +1428,7 @@ world.farm_pets,kitten,mačiatko
 world.farm_pets,puppy,šteňa
 world.farm_pets,calf,teliatko
 world.farm_pets,lamb animal,jahňa
-world.farm_pets,pet food,krmivo pre zvieratá
+world.farm_pets,pet food,krmivo pre domáce zvieratá
 world.farm_pets,pet,domáce zviera
 world.farm_pets,cage,klietka
 world.farm_pets,leash,vodítko
@@ -1456,7 +1456,7 @@ world.birds_insects,wing,krídlo
 world.birds_insects,nest,hniezdo
 world.birds_insects,feather,pierko
 world.birds_insects,beehive,úľ
-world.sea_life,fish,druh ryby
+world.sea_life,fish,ryba
 world.sea_life,whale,veľryba
 world.sea_life,dolphin,delfín
 world.sea_life,shark,žralok
@@ -1475,7 +1475,7 @@ world.sea_life,scales,šupiny
 world.sea_life,gills,žiabre
 world.sea_life,school of fish,kŕdeľ rýb
 life.body_health,skin,koža
-life.body_health,lip,peru
+life.body_health,lip,pera
 life.body_health,forehead,čelo
 life.body_health,eyebrow,obočie
 life.body_health,eyelash,mihalnica
@@ -1513,7 +1513,7 @@ life.relationships,leader,vodca
 life.relationships,member,člen
 life.relationships,group,skupina
 life.relationships,crowd,dav
-life.relationships,pair of friends,priatelia
+life.relationships,pair of friends,dvojica priateľov
 study.verbs_daily,give,dať
 study.verbs_daily,take,vziať
 study.verbs_daily,make,urobiť
@@ -1597,7 +1597,7 @@ life.produce,green chili,zelená čili paprička
 life.spices_grains,oil,olej
 life.spices_grains,salt,soľ
 life.spices_grains,black pepper,čierne korenie
-life.spices_grains,cumin,rasca
+life.spices_grains,cumin,rímska rasca
 life.spices_grains,turmeric,kurkuma
 life.spices_grains,cinnamon,škorica
 life.spices_grains,cardamom,kardamón
@@ -1605,7 +1605,7 @@ life.spices_grains,clove,klinček
 life.spices_grains,vinegar,ocot
 life.spices_grains,lentils,šošovica
 life.spices_grains,chickpeas,cícer
-life.spices_grains,oats,ovsené vločky
+life.spices_grains,oats,ovos
 life.spices_grains,semolina,krupica
 life.spices_grains,yeast,droždie
 life.spices_grains,baking powder,prášok do pečiva
@@ -1636,9 +1636,9 @@ life.clothing,headscarf,šatka
 life.clothing,turban,turban
 life.clothing,cap,čiapka
 life.clothing,raincoat,pršiplášť
-life.clothing,gloves clothing,zimné rukavice
+life.clothing,gloves clothing,rukavice
 life.clothing,umbrella,dáždnik
-life.clothing,uniform clothing,pracovný odev
+life.clothing,uniform clothing,uniforma
 home.furniture,sofa bed,rozkladacia pohovka
 home.furniture,bunk bed,poschodová posteľ
 home.furniture,dressing table,toaletný stolík
@@ -1652,7 +1652,7 @@ home.house_rooms,children's room,detská izba
 home.house_rooms,prayer room,modlitebňa
 home.house_rooms,terrace,terasa
 home.house_rooms,porch,veranda
-home.house_rooms,courtyard,átrium
+home.house_rooms,courtyard,dvor
 home.house_rooms,pantry,špajza
 home.house_rooms,stairs,schody
 home.house_rooms,chimney,komín
@@ -1732,7 +1732,7 @@ life.restaurant,waitress,čašníčka
 life.restaurant,buffet,švédsky stôl
 life.restaurant,fast food,rýchle občerstvenie
 life.restaurant,café,kaviareň
-life.restaurant,canteen,jedáleň v škole
+life.restaurant,canteen,jedáleň
 life.restaurant,sweet dish,sladké jedlo
 life.restaurant,spicy food,pálivé jedlo
 life.restaurant,not spicy,nepálivé
@@ -1782,7 +1782,7 @@ life.shopping,fresh,čerstvý
 life.shopping,packet,balenie
 life.shopping,weigh,vážiť
 life.shopping,scale shop,obchodná váha
-life.shopping,try on,vyskúšať
+life.shopping,try on,vyskúšať si
 life.shopping,fitting room,skúšobná kabínka
 life.shopping,return,vrátiť
 life.shopping,refund,vrátenie peňazí

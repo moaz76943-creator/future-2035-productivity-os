@@ -16,11 +16,11 @@ home.furniture,coffee table,kavos staliukas
 home.furniture,mirror,veidrodis
 home.furniture,carpet,kilimas
 home.furniture,curtain,užuolaida
-home.furniture,cushion,sofos pagalvėlė
+home.furniture,cushion,pagalvėlė
 home.furniture,bench,suolas
 home.furniture,cupboard,indaujė
 home.furniture,crib,vaikiška lovelė
-home.furniture,hanger,pakabėlė
+home.furniture,hanger,pakaba
 home.furniture,shoe rack,batų lentynėlė
 home.furniture,nightstand,naktinis staliukas
 home.house_rooms,living room,svetainė
@@ -105,7 +105,7 @@ home.bedding_laundry,duvet,pūkinė antklodė
 home.bedding_laundry,detergent,skalbimo priemonė
 home.bedding_laundry,washing machine,skalbimo mašina
 home.bedding_laundry,clothesline,skalbinių virvė
-home.bedding_laundry,clothes peg,sąvaržėlė
+home.bedding_laundry,clothes peg,skalbinių segtukas
 home.bedding_laundry,iron,lygintuvas
 home.bedding_laundry,ironing board,lyginimo lenta
 home.bedding_laundry,laundry basket,skalbinių krepšys
@@ -133,8 +133,8 @@ home.cooking_tools,tongs,žnyplės
 home.cooking_tools,peeler,skustukas
 home.cooking_tools,baking tray,kepimo skarda
 home.cooking_tools,lid,dangtis
-home.cooking_tools,mortar and pestle,grūstuvė
-home.cooking_tools,oven mitt,puodkėlė
+home.cooking_tools,mortar and pestle,grūstuvė ir grūstuvėlis
+home.cooking_tools,oven mitt,orkaitės pirštinė
 home.cooking_tools,blender,trintuvas
 home.cooking_tools,strainer,sietelis
 home.cooking_tools,apron,prijuostė
@@ -161,7 +161,7 @@ home.decor_light,light bulb,lemputė
 home.decor_light,chandelier,sietynas
 home.decor_light,candle,žvakė
 home.decor_light,vase,vaza
-home.decor_light,picture frame,nuotraukos rėmelis
+home.decor_light,picture frame,paveikslo rėmas
 home.decor_light,painting,paveikslas
 home.decor_light,wallpaper,tapetai
 home.decor_light,clock,laikrodis
@@ -186,7 +186,7 @@ life.drinks,apple juice,obuolių sultys
 life.drinks,mineral water,mineralinis vanduo
 life.drinks,sparkling water,gazuotas vanduo
 life.drinks,soda,gaivusis gėrimas
-life.drinks,smoothie,kokteilis
+life.drinks,smoothie,glotnutis
 life.drinks,milkshake,pieno kokteilis
 life.drinks,green tea,žalioji arbata
 life.drinks,mint tea,mėtų arbata
@@ -215,11 +215,11 @@ life.dairy_bakery,dough,tešla
 life.dairy_bakery,bakery,kepykla
 life.dairy_bakery,pie,pyragas
 life.dairy_bakery,muffin,keksiukas
-life.dairy_bakery,baguette,batonas
+life.dairy_bakery,baguette,prancūziškas batonas
 life.dairy_bakery,flatbread,paplotėlis
 life.dairy_bakery,fresh cheese,šviežias sūris
 life.dairy_bakery,ghee,lydytas sviestas
-life.dairy_bakery,cream cheese,tepamasis sūris
+life.dairy_bakery,cream cheese,kreminis sūris
 life.dairy_bakery,sliced bread,pjaustyta duona
 life.dairy_bakery,whole wheat bread,pilno grūdo duona
 life.dairy_bakery,egg,kiaušinis
@@ -235,7 +235,7 @@ life.meat_fish,salmon,lašiša
 life.meat_fish,minced meat,faršas
 life.meat_fish,meatball,mėsos kukulis
 life.meat_fish,kebab,kebabas
-life.meat_fish,grilled chicken,ant grotelių keptas viščiukas
+life.meat_fish,grilled chicken,ant grotelių kepta vištiena
 life.meat_fish,roast,kepsnys
 life.meat_fish,steak,bifštekas
 life.meat_fish,liver,kepenys
@@ -258,7 +258,7 @@ life.sweets_snacks,nuts,riešutai
 life.sweets_snacks,almond,migdolas
 life.sweets_snacks,peanut,žemės riešutas
 life.sweets_snacks,cashew,anakardis
-life.sweets_snacks,raisin,razinos
+life.sweets_snacks,raisin,razina
 life.sweets_snacks,dates,datulės
 life.sweets_snacks,honey,medus
 life.sweets_snacks,jam,uogienė
@@ -293,10 +293,10 @@ life.cooking_methods,heat,pašildyti
 life.cooking_methods,cool down,atvėsinti
 life.cooking_methods,taste,paragauti
 life.cooking_methods,serve,patiekti
-life.cooking_methods,stew,troškinys
+life.cooking_methods,stew,troškinti
 life.cooking_methods,sprinkle,pabarstyti
 life.cooking_methods,cut into cubes,pjaustyti kubeliais
-life.cooking_methods,cooked,išvirtas
+life.cooking_methods,cooked,pagamintas
 life.restaurant,restaurant,restoranas
 life.restaurant,menu,valgiaraštis
 life.restaurant,waiter,padavėjas
@@ -321,7 +321,7 @@ life.restaurant,delicious,skanus
 life.restaurant,hungry,išalkęs
 life.restaurant,full,sotus
 life.restaurant,takeaway,maistas išsinešti
-life.restaurant,chef,virėjas
+life.restaurant,chef,virtuvės šefas
 life.personal_care,soap,muilas
 life.personal_care,shampoo,šampūnas
 life.personal_care,toothbrush,dantų šepetėlis
@@ -332,7 +332,7 @@ life.personal_care,razor,skustuvas
 life.personal_care,perfume,kvepalai
 life.personal_care,lotion,losjonas
 life.personal_care,sunscreen,apsauginis nuo saulės kremas
-life.personal_care,nail clipper,nagų žirklutės
+life.personal_care,nail clipper,nagų kirpiklis
 life.personal_care,tissue,popierinė nosinė
 life.personal_care,deodorant,dezodorantas
 life.personal_care,hair oil,plaukų aliejus
@@ -393,12 +393,12 @@ life.personality,determined,ryžtingas
 life.personality,grateful,dėkingas
 life.personality,stubborn,užsispyręs
 life.personality,responsible,atsakingas
-life.personality,selfish,savanaudis
+life.personality,selfish,savanaudiškas
 life.personality,cheerful,linksmas
 life.relationships,friend,draugas
 life.relationships,neighbor,kaimynas
 life.relationships,colleague,kolega
-life.relationships,classmate,klasės draugas
+life.relationships,classmate,bendraklasis
 life.relationships,teacher,mokytojas
 life.relationships,guest,svečias
 life.relationships,host,šeimininkas
@@ -413,7 +413,7 @@ life.relationships,niece,dukterėčia
 life.relationships,twin,dvynys
 life.relationships,husband,vyras
 life.relationships,wife,žmona
-life.relationships,in-laws,uošviai
+life.relationships,in-laws,giminaičiai per santuoką
 life.relationships,stranger,nepažįstamasis
 life.relationships,community,bendruomenė
 life.relationships,trust,pasitikėjimas
@@ -461,7 +461,7 @@ life.hobbies,knitting,mezgimas
 life.hobbies,sewing,siuvimas
 life.hobbies,writing,rašymas
 life.hobbies,calligraphy,kaligrafija
-life.hobbies,travel,kelionės
+life.hobbies,travel,keliavimas
 life.hobbies,camping,stovyklavimas
 life.hobbies,football,futbolas
 life.hobbies,cricket,kriketas
@@ -478,7 +478,7 @@ life.kids_play,swing,sūpuoklės
 life.kids_play,playground,žaidimų aikštelė
 life.kids_play,kite,aitvaras
 life.kids_play,balloon,balionas
-life.kids_play,crayon,spalvoti pieštukai
+life.kids_play,crayon,vaškinė kreidelė
 life.kids_play,coloring book,spalvinimo knyga
 life.kids_play,story,pasaka
 life.kids_play,hide and seek,slėpynės
@@ -507,7 +507,7 @@ life.appearance,curly hair,garbanoti plaukai
 life.appearance,brown eyes,rudos akys
 life.appearance,smile,šypsena
 life.appearance,glasses,akiniai
-life.appearance,hat,skrybėlė
+life.appearance,hat,kepurė
 life.appearance,scarf,šalikas
 life.appearance,clean clothes,švarūs drabužiai
 life.appearance,pale,išblyškęs
@@ -524,7 +524,7 @@ life.senses,touch,lytėjimas
 life.senses,see,matyti
 life.senses,hear,girdėti
 life.senses,feel,justi
-life.senses,loud noise,didelis triukšmas
+life.senses,loud noise,garsus triukšmas
 life.senses,silence,tyla
 life.senses,sweet taste,saldus skonis
 life.senses,bitter,kartus
@@ -561,7 +561,7 @@ study.subjects,engineering,inžinerija
 study.subjects,law,teisė
 study.subjects,astronomy,astronomija
 study.subjects,handwriting,rašysena
-study.subjects,reading,skaitymas balsu
+study.subjects,reading,skaitymas
 study.subjects,spelling,rašyba
 study.subjects,subject,dalykas
 study.math,number,skaičius
@@ -591,7 +591,7 @@ study.math,calculate,apskaičiuoti
 study.science_lab,experiment,eksperimentas
 study.science_lab,microscope,mikroskopas
 study.science_lab,test tube,mėgintuvėlis
-study.science_lab,beaker,stiklinė
+study.science_lab,beaker,laboratorinė stiklinė
 study.science_lab,magnet,magnetas
 study.science_lab,atom,atomas
 study.science_lab,molecule,molekulė
@@ -703,12 +703,12 @@ study.prepositions,from,iš
 study.prepositions,to,į
 study.prepositions,for,dėl
 study.prepositions,about,apie
-study.prepositions,before,anksčiau
-study.prepositions,after,po to
+study.prepositions,before,prieš
+study.prepositions,after,po
 study.prepositions,during,per
 study.prepositions,until,iki
 study.prepositions,across,skersai
-study.prepositions,through,per vidurį
+study.prepositions,through,per
 study.prepositions,towards,link
 study.prepositions,around,aplink
 study.verbs_motion,go,eiti
@@ -731,7 +731,7 @@ study.verbs_motion,move,judėti
 study.verbs_motion,travel,keliauti
 study.verbs_motion,fly,skristi
 study.verbs_motion,swim,plaukti
-study.verbs_motion,ride,joti
+study.verbs_motion,ride,važiuoti
 study.verbs_motion,drive,vairuoti
 study.verbs_motion,carry,nešti
 study.verbs_motion,push,stumti
@@ -745,7 +745,7 @@ study.verbs_mind,believe,tikėti
 study.verbs_mind,decide,nuspręsti
 study.verbs_mind,imagine,įsivaizduoti
 study.verbs_mind,learn,mokytis
-study.verbs_mind,wonder,svarstyti
+study.verbs_mind,wonder,stebėtis
 study.verbs_mind,guess,spėti
 study.verbs_mind,doubt,abejoti
 study.verbs_mind,hope,tikėtis
@@ -769,9 +769,9 @@ study.business,customer service,klientų aptarnavimas
 study.business,profit,pelnas
 study.business,price list,kainoraštis
 study.business,invoice,sąskaita faktūra
-study.business,meeting room,posėdžių salė
+study.business,meeting room,posėdžių kambarys
 study.business,project,projektas
-study.business,deadline,terminas
+study.business,deadline,galutinis terminas
 study.business,budget,biudžetas
 study.business,client,klientas
 study.business,partner,partneris
@@ -942,7 +942,7 @@ study.calendar,second,sekundė
 study.calendar,noon,vidurdienis
 study.calendar,midnight,vidurnaktis
 study.calendar,calendar,kalendorius
-study.calendar,day of the month,data
+study.calendar,day of the month,mėnesio diena
 study.calendar,holiday,šventė
 study.calendar,Ramadan,Ramadanas
 study.calendar,Eid,Eid
@@ -971,7 +971,7 @@ world.geography,east,rytai
 world.geography,west,vakarai
 world.geography,globe,gaublys
 world.water_sea,wave,banga
-world.water_sea,tide,potvynis
+world.water_sea,tide,potvynis ir atoslūgis
 world.water_sea,salt water,sūrus vanduo
 world.water_sea,fresh water,gėlas vanduo
 world.water_sea,spring,šaltinis
@@ -985,7 +985,7 @@ world.water_sea,bay,įlanka
 world.water_sea,harbor,uostas
 world.water_sea,boat,valtis
 world.water_sea,ship,laivas
-world.water_sea,sail,bures
+world.water_sea,sail,burė
 world.water_sea,anchor,inkaras
 world.water_sea,lighthouse,švyturys
 world.water_sea,shell,kriauklė
@@ -1053,11 +1053,11 @@ world.plants_trees,plant,augalas
 world.farm,farm,ūkis
 world.farm,farmer,ūkininkas
 world.farm,field,laukas
-world.farm,crop,derlius
+world.farm,crop,pasėliai
 world.farm,harvest,derliaus nuėmimas
 world.farm,plow,arti
 world.farm,tractor,traktorius
-world.farm,barn,svirnas
+world.farm,barn,daržinė
 world.farm,irrigation,drėkinimas
 world.farm,wheat,kviečiai
 world.farm,rice,ryžiai
@@ -1117,7 +1117,7 @@ world.environment,plastic,plastikas
 world.environment,trash can,šiukšliadėžė
 world.environment,reuse,naudoti pakartotinai
 world.environment,green,žalias
-world.environment,wildlife,laukinė gamta
+world.environment,wildlife,laukinė gyvūnija
 world.environment,natural resources,gamtos ištekliai
 world.environment,planet earth,planeta Žemė
 world.environment,temperature rise,temperatūros kilimas
@@ -1178,7 +1178,7 @@ world.airport,luggage,bagažas
 world.airport,suitcase,lagaminas
 world.airport,passport control,pasų kontrolė
 world.airport,customs,muitinė
-world.airport,gate,išlaipinimo vartai
+world.airport,gate,įlaipinimo vartai
 world.airport,runway,kilimo ir tūpimo takas
 world.airport,pilot,pilotas
 world.airport,passenger,keleivis
@@ -1219,10 +1219,10 @@ world.hotel_tourism,ancient site,senovės vietovė
 world.hotel_tourism,travel bag,kelioninis krepšys
 world.sports_fitness,exercise,mankšta
 world.sports_fitness,run,bėgimas
-world.sports_fitness,walk,pasivaikščiojimas
+world.sports_fitness,walk,ėjimas
 world.sports_fitness,stretch,tempimas
 world.sports_fitness,push-up,atsispaudimai
-world.sports_fitness,sit-up,pilvo preso pratimai
+world.sports_fitness,sit-up,atsilenkimai
 world.sports_fitness,yoga,joga
 world.sports_fitness,gym,sporto salė
 world.sports_fitness,coach,treneris
@@ -1268,7 +1268,7 @@ world.professions,artist,menininkas
 world.professions,scientist,mokslininkas
 world.professions,pharmacist,vaistininkas
 world.workplace_tools,computer desk,kompiuterio stalas
-world.workplace_tools,stapler,sąsagėlė
+world.workplace_tools,stapler,segiklis
 world.workplace_tools,scissors,žirklės
 world.workplace_tools,ruler,liniuotė
 world.workplace_tools,pencil,pieštukas
@@ -1276,7 +1276,7 @@ world.workplace_tools,eraser,trintukas
 world.workplace_tools,marker,žymeklis
 world.workplace_tools,notepad,bloknotas
 world.workplace_tools,calculator,skaičiuotuvas
-world.workplace_tools,whiteboard,lenta
+world.workplace_tools,whiteboard,baltoji lenta
 world.workplace_tools,projector,projektorius
 world.workplace_tools,photocopier,kopijavimo aparatas
 world.workplace_tools,paper clip,sąvaržėlė
@@ -1285,7 +1285,7 @@ world.workplace_tools,gloves,pirštinės
 world.workplace_tools,safety glasses,apsauginiai akiniai
 world.workplace_tools,uniform,uniforma
 world.workplace_tools,badge,ženkliukas
-world.workplace_tools,forklift,krautuvas
+world.workplace_tools,forklift,šakinis krautuvas
 world.workplace_tools,crane,kranas
 world.workplace_tools,bulldozer,buldozeris
 world.workplace_tools,wheelbarrow,karutis
@@ -1413,7 +1413,7 @@ world.farm_pets,cat,katė
 world.farm_pets,dog,šuo
 world.farm_pets,horse,arklys
 world.farm_pets,donkey,asilas
-world.farm_pets,cow farm,galvijas
+world.farm_pets,cow farm,karvė
 world.farm_pets,buffalo,buivolas
 world.farm_pets,goat farm,naminė ožka
 world.farm_pets,sheep farm,naminė avis
@@ -1428,7 +1428,7 @@ world.farm_pets,kitten,kačiukas
 world.farm_pets,puppy,šuniukas
 world.farm_pets,calf,veršelis
 world.farm_pets,lamb animal,ėriukas
-world.farm_pets,pet food,gyvūnų maistas
+world.farm_pets,pet food,augintinių maistas
 world.farm_pets,pet,augintinis
 world.farm_pets,cage,narvas
 world.farm_pets,leash,pavadėlis
@@ -1456,7 +1456,7 @@ world.birds_insects,wing,sparnas
 world.birds_insects,nest,lizdas
 world.birds_insects,feather,plunksna
 world.birds_insects,beehive,avilys
-world.sea_life,fish,žuvies rūšis
+world.sea_life,fish,žuvis
 world.sea_life,whale,banginis
 world.sea_life,dolphin,delfinas
 world.sea_life,shark,ryklys
@@ -1468,7 +1468,7 @@ world.sea_life,crab animal,krabas
 world.sea_life,lobster,omaras
 world.sea_life,seal,ruonis
 world.sea_life,turtle sea,jūrų vėžlys
-world.sea_life,clam,moliuskas
+world.sea_life,clam,dvigeldis moliuskas
 world.sea_life,seaweed,jūros dumbliai
 world.sea_life,fin,pelekas
 world.sea_life,scales,žvynai
@@ -1513,7 +1513,7 @@ life.relationships,leader,lyderis
 life.relationships,member,narys
 life.relationships,group,grupė
 life.relationships,crowd,minia
-life.relationships,pair of friends,draugai
+life.relationships,pair of friends,draugų pora
 study.verbs_daily,give,duoti
 study.verbs_daily,take,imti
 study.verbs_daily,make,daryti
@@ -1626,7 +1626,7 @@ life.clothing,shoes,batai
 life.clothing,sandals,sandalai
 life.clothing,boots,batai su aulais
 life.clothing,pocket,kišenė
-life.clothing,button,sagė
+life.clothing,button,saga
 life.clothing,zipper,užtrauktukas
 life.clothing,sleeve,rankovė
 life.clothing,collar,apykaklė
@@ -1636,9 +1636,9 @@ life.clothing,headscarf,skarelė
 life.clothing,turban,turbanas
 life.clothing,cap,kepurė
 life.clothing,raincoat,lietpaltis
-life.clothing,gloves clothing,žieminės pirštinės
+life.clothing,gloves clothing,pirštinės
 life.clothing,umbrella,skėtis
-life.clothing,uniform clothing,darbo drabužiai
+life.clothing,uniform clothing,uniforma
 home.furniture,sofa bed,sofa-lova
 home.furniture,bunk bed,dviaukštė lova
 home.furniture,dressing table,kosmetinis staliukas
@@ -1692,7 +1692,7 @@ home.electronics,turn off,išjungti
 home.electronics,charge,krauti
 home.electronics,plug in,įkišti į rozetę
 life.drinks,cup of tea,puodelis arbatos
-life.drinks,cup of water,stiklinė vandens
+life.drinks,cup of water,puodelis vandens
 life.drinks,glass,stiklinė
 life.drinks,bottle,butelis
 life.drinks,jug,ąsotis
@@ -1727,7 +1727,7 @@ life.meat_fish,sausage,dešrelė
 life.meat_fish,fresh meat,šviežia mėsa
 life.meat_fish,fishing net,žvejybos tinklas
 life.meat_fish,fishbone,žuvies ašaka
-life.meat_fish,egg,vištos kiaušinis
+life.meat_fish,egg,kiaušinis
 life.restaurant,waitress,padavėja
 life.restaurant,buffet,švediškas stalas
 life.restaurant,fast food,greitas maistas
@@ -1782,7 +1782,7 @@ life.shopping,fresh,šviežias
 life.shopping,packet,pakuotė
 life.shopping,weigh,sverti
 life.shopping,scale shop,parduotuvės svarstyklės
-life.shopping,try on,išbandyti
+life.shopping,try on,pasimatuoti
 life.shopping,fitting room,matavimosi kabina
 life.shopping,return,grąžinti
 life.shopping,refund,pinigų grąžinimas

@@ -1,7 +1,7 @@
 branch,en,zh_Hant,ms,fil,bn,nb,da,fi,sk,hr,sr,sl,lt,lv,et,ca,ta,te,mr,gu,kn
 life.feelings,angry,生氣,marah,galit,রাগান্বিত,sint,vred,vihainen,nahnevaný,ljut,љут,jezen,piktas,dusmīgs,vihane,enutjat,கோபமான,కోపంగా,रागावलेला,ગુસ્સે,ಕೋಪಗೊಂಡ
 life.feelings,anxious,焦慮,cemas,nababalisa,উদ্বিগ্ন,engstelig,ængstelig,ahdistunut,úzkostný,tjeskoban,забринут,zaskrbljen,nerimastingas,nobažījies,ärev,ansiós,பதட்டமான,ఆందోళనగా,चिंताग्रस्त,ચિંતિત,ಆತಂಕದ
-life.feelings,bored,無聊,bosan,naiinip,বিরক্ত,lei,kede af det,tylsistynyt,znudený,dosadan,досадно,dolgčas,nuobodžiaujantis,garlaicīgi,igav,avorrit,சலிப்பான,విసుగుగా,कंटाळलेला,કંટાળેલું,ಬೇಸರದ
+life.feelings,bored,無聊,bosan,naiinip,বিরক্ত,lei,kede af det,tylsistynyt,znudený,dosađuje se,досађује се,dolgčas,nuobodžiaujantis,garlaicīgi,tüdinud,avorrit,சலிப்பான,విసుగుగా,कंटाळलेला,કંટાળેલું,ಬೇಸರದ
 life.feelings,calm,平靜,tenang,kalmado,শান্ত,rolig,rolig,rauhallinen,pokojný,miran,миран,miren,ramus,mierīgs,rahulik,tranquil,அமைதியான,ప్రశాంతంగా,शांत,શાંત,ಶಾಂತ
 life.feelings,confident,有自信,yakin,tiwala sa sarili,আত্মবিশ্বাসী,selvsikker,selvsikker,itsevarma,sebavedomý,samouvjeren,самоуверен,samozavesten,pasitikintis,pārliecināts,enesekindel,segur de si mateix,தன்னம்பிக்கை,ఆత్మవిశ్వాసంతో,आत्मविश्वासू,આત્મવિશ્વાસુ,ಆತ್ಮವಿಶ್ವಾಸದ
 life.feelings,confused,困惑,keliru,litong-lito,বিভ্রান্ত,forvirret,forvirret,hämmentynyt,zmätený,zbunjen,збуњен,zmeden,sutrikęs,apjucis,segaduses,confós,குழப்பமான,గందరగోళంగా,गोंधळलेला,મૂંઝાયેલું,ಗೊಂದಲದ
@@ -43,7 +43,7 @@ study.adjectives,lazy,懶惰,malas,tamad,অলস,lat,doven,laiska,lenivý,lije
 study.adjectives,polite,有禮貌,sopan,magalang,ভদ্র,høflig,høflig,kohtelias,slušný,pristojan,пристојан,vljuden,mandagus,pieklājīgs,viisakas,educat,பணிவான,మర్యాదైన,नम्र,નમ્ર,ವಿನಯದ
 study.adjectives,ready,準備好,siap,handa,প্রস্তুত,klar,klar,valmis,pripravený,spreman,спреман,pripravljen,pasiruošęs,gatavs,valmis,a punt,தயார்,సిద్ధంగా,तयार,તૈયાર,ಸಿದ್ಧ
 study.adjectives,safe,安全,selamat,ligtas,নিরাপদ,trygg,sikker,turvallinen,bezpečný,siguran,безбедан,varen,saugus,drošs,turvaline,segur,பாதுகாப்பான,సురక్షితమైన,सुरक्षित,સલામત,ಸುರಕ್ಷಿತ
-study.adjectives,simple,簡單,ringkas,simple,সরল,enkel,enkel,yksinkertainen,jednoduchý,jednostavan,једноставан,preprost,paprastas,vienkāršs,lihtsam,senzill,எளிமையான,సాధారణమైన,साधा,સાદું,ಸರಳ
+study.adjectives,simple,簡單,ringkas,simple,সরল,enkel,enkel,yksinkertainen,jednoduchý,jednostavan,једноставан,preprost,paprastas,vienkāršs,lihtne,senzill,எளிமையான,సాధారణమైన,साधा,સાદું,ಸರಳ
 study.adjectives,useful,有用,berguna,kapaki-pakinabang,দরকারি,nyttig,nyttig,hyödyllinen,užitočný,koristan,користан,koristen,naudingas,noderīgs,kasulik,útil,பயனுள்ள,ఉపయోగకరమైన,उपयुक्त,ઉપયોગી,ಉಪಯುಕ್ತ
 study.opposites,always,總是,selalu,palagi,সবসময়,alltid,altid,aina,vždy,uvijek,увек,vedno,visada,vienmēr,alati,sempre,எப்போதும்,ఎల్లప్పుడూ,नेहमी,હંમેશા,ಯಾವಾಗಲೂ
 study.opposites,back,後面,belakang,likod,পিছনে,bak,bagved,takana,vzadu,iza,иза,zadaj,galas,aizmugurē,taga,darrere,பின்,వెనుక,मागे,પાછળ,ಹಿಂದೆ
@@ -63,7 +63,7 @@ study.opposites,front,前面,depan,harap,সামনে,foran,foran,edessä,vpr
 study.opposites,high,高,tinggi,mataas,উঁচু,høy,høj,korkea,vysoký,visok,висок,visok,aukštas,augsts,kõrge,alt,உயரம்,ఎత్తు,उंच,ઊંચું,ಎತ್ತರ
 study.opposites,hot,熱,panas,mainit,গরম,varm,varm,kuuma,horúci,vruć,врућ,vroč,karštas,karsts,kuum,calent,சூடு,వేడి,गरम,ગરમ,ಬಿಸಿ
 study.opposites,inside,裡面,dalam,loob,ভিতরে,inne,inde,sisällä,vnútri,unutra,унутра,znotraj,viduje,iekšā,sees,dins,உள்ளே,లోపల,आत,અંદર,ಒಳಗೆ
-study.opposites,lose,輸,kalah,matalo,হারা,tape,tabe,hävitä,prehrať,izgubiti,изгубити,izgubiti,pralaimėti,zaudēt,kaotama,perdre,தோல்,ఓటమి,हरणे,હારવું,ಸೋಲು
+study.opposites,lose,輸,kalah,matalo,হারা,tape,tabe,hävitä,prehrať,izgubiti,изгубити,izgubiti,pralaimėti,zaudēt,kaotama,perdre,தோற்க,ఓటమి,हरणे,હારવું,ಸೋಲು
 study.opposites,low,低,rendah,mababa,নিচু,lav,lav,matala,nízky,nizak,низак,nizek,žemas,zems,madal,baix,தாழ்வு,తక్కువ,खाली,નીચું,ಕಡಿಮೆ
 study.opposites,near,近,dekat,malapit,কাছে,nær,nær,lähellä,blízko,blizu,близу,blizu,arti,tuvu,lähedal,a prop,அருகில்,దగ్గర,जवळ,નજીક,ಹತ್ತಿರ
 study.opposites,never,從不,tidak pernah,hindi kailanman,কখনো না,aldri,aldrig,ei koskaan,nikdy,nikad,никад,nikoli,niekada,nekad,mitte kunagi,mai,ஒருபோதும்,ఎప్పటికీ కాదు,कधीच नाही,ક્યારેય નહીં,ಎಂದಿಗೂ ಇಲ್ಲ
@@ -77,11 +77,11 @@ study.opposites,up,上,atas,taas,উপরে,opp,op,ylös,hore,gore,горе,go
 study.opposites,win,贏,menang,manalo,জেতা,vinne,vinde,voittaa,vyhrať,pobijediti,победити,zmagati,laimėti,uzvarēt,võitma,guanyar,வெல்,గెలుపు,जिंकणे,જીતવું,ಗೆಲ್ಲು
 life.daily_routine,alarm,鬧鐘,penggera,alarma,অ্যালার্ম,vekkerklokke,vækkeur,herätyskello,budík,budilica,будилник,budilka,žadintuvas,modinātājs,äratuskell,despertador,அலாரம்,అలారం,गजर,એલાર્મ,ಅಲಾರಂ
 life.daily_routine,bedtime,就寢時間,waktu tidur,oras ng pagtulog,ঘুমানোর সময়,leggetid,sengetid,nukkumaanmenoaika,čas spánku,vrijeme za spavanje,време за спавање,čas za spanje,miego laikas,gulētiešanas laiks,magamaminek,hora d'anar a dormir,உறங்கும் நேரம்,నిద్రించే సమయం,झोपण्याची वेळ,સૂવાનો સમય,ಮಲಗುವ ಸಮಯ
-life.daily_routine,chore,家務,kerja rumah,gawaing-bahay,ঘরের কাজ,husarbeid,husarbejde,kotityö,domáca práca,kućanski posao,кућни посао,gospodinjsko opravilo,namų ruoša,mājas darbs,koduhoolitsus,tasca domèstica,வீட்டு வேலை,ఇంటి పని,घरकाम,ઘરકામ,ಮನೆಕೆಲಸ
-life.daily_routine,commute,通勤,ulang-alik,pagbiyahe,যাতায়াত,pendling,pendling,työmatka,dochádzanie,putovanje na posao,путовање на посао,vožnja v službo,kelionė į darbą,braukšana uz darbu,tööletulek,desplaçament,பயணம்,ప్రయాణం,प्रवास,મુસાફરી,ಪ್ರಯಾಣ
+life.daily_routine,chore,家務,kerja rumah,gawaing-bahay,ঘরের কাজ,husarbeid,husarbejde,kotityö,domáca práca,kućanski posao,кућни посао,gospodinjsko opravilo,namų ruoša,mājas darbs,majapidamistöö,tasca domèstica,வீட்டு வேலை,ఇంటి పని,घरकाम,ઘરકામ,ಮನೆಕೆಲಸ
+life.daily_routine,commute,通勤,ulang-alik,pagbiyahe papasok sa trabaho,যাতায়াত,pendling,pendling,työmatka,dochádzanie,putovanje na posao,путовање на посао,vožnja v službo,kelionė į darbą,braukšana uz darbu,tööletulek,desplaçament,வேலைக்குச் செல்லும் பயணம்,పనికి ప్రయాణం,कामावर जाणे-येणे,કામે આવવા-જવાની મુસાફરી,ಕೆಲಸಕ್ಕೆ ಪ್ರಯಾಣ
 life.daily_routine,deadline,截止日期,tarikh akhir,takdang petsa,শেষ সময়,frist,frist,määräaika,termín,rok,рок,rok,terminas,termiņš,tähtaeg,termini,காலக்கெடு,గడువు,अंतिम मुदत,છેલ્લી તારીખ,ಕೊನೆಯ ದಿನಾಂಕ
 life.daily_routine,errand,跑腿,urusan,mga lakad,টুকিটাকি কাজ,ærend,ærinde,asia,vybavovanie,obaveza,обавеза,opravek,reikalas,kārtojamā lieta,asjaajamine,encàrrec,சிறு வேலை,చిన్న పని,किरकोळ काम,નાનું કામ,ಸಣ್ಣ ಕೆಲಸ
-life.daily_routine,evening,傍晚,petang,gabi pa,সন্ধ্যা,kveld,aften,ilta,večer,večer,вече,večer,vakaras,vakars,õhtu,vespre,மாலை,సాయంత్రం,संध्याकाळ,સાંજ,ಸಂಜೆ
+life.daily_routine,evening,傍晚,petang,dapithapon,সন্ধ্যা,kveld,aften,ilta,večer,večer,вече,večer,vakaras,vakars,õhtu,vespre,மாலை,సాయంత్రం,संध्याकाळ,સાંજ,ಸಂಜೆ
 life.daily_routine,groceries,採買雜貨,barang runcit,pamimili ng grocery,বাজার,dagligvarer,dagligvarer,ruokaostokset,potraviny,namirnice,намирнице,živila,maisto produktai,pārtikas preces,toidukaubad,queviures,மளிகை,సరుకులు,किराणा,કરિયાણું,ದಿನಸಿ
 life.daily_routine,meeting,會議,mesyuarat,pulong,সভা,møte,møde,kokous,schôdzka,sastanak,састанак,sestanek,susitikimas,sanāksme,koosolek,reunió,கூட்டம்,సమావేశం,सभा,બેઠક,ಸಭೆ
 life.daily_routine,morning,早晨,pagi,umaga,সকাল,morgen,morgen,aamu,ráno,jutro,јутро,jutro,rytas,rīts,hommik,matí,காலை,ఉదయం,सकाळ,સવાર,ಬೆಳಗ್ಗೆ
@@ -102,10 +102,10 @@ life.daily_routine,clothes,衣服,pakaian,damit,জামাকাপড়,klæ
 life.daily_routine,coffee,咖啡,kopi,kape,কফি,kaffe,kaffe,kahvi,káva,kava,кафа,kava,kava,kafija,kohv,cafè,காபி,కాఫీ,कॉफी,કોફી,ಕಾಫಿ
 life.daily_routine,comb,梳子,sikat,suklay,চিরুনি,kam,kam,kampa,hrebeň,češalj,чешаљ,glavnik,šukos,ķemme,kamm,pinta,சீப்பு,దువ్వెన,कंगवा,કાંસકો,ಬಾಚಣಿಗೆ
 life.daily_routine,exercise,運動,senaman,ehersisyo,ব্যায়াম,trening,motion,liikunta,cvičenie,vježbanje,вежбање,vadba,mankšta,vingrošana,treening,exercici,உடற்பயிற்சி,వ్యాయామం,व्यायाम,કસરત,ವ್ಯಾಯಾಮ
-life.daily_routine,jacket,外套,jaket,dyaket,জ্যাকেট,jakke,jakke,takki,bunda,jakna,јакна,jakna,striukė,jaka,jope,jaqueta,சட்டை,జాకెట్,जाकीट,જેકેટ,ಜಾಕೆಟ್
-life.daily_routine,keys,鑰匙,kunci,susi,চাবি,nøkler,nøgler,avaimet,kľúče,ključevi,кључеви,ključi,raktai,atslēgas,võtmed,claus,சாவிகள்,తాళాలు,चाव्या,ચાવીઓ,ಕೀಲಿಗಳು
+life.daily_routine,jacket,外套,jaket,dyaket,জ্যাকেট,jakke,jakke,takki,bunda,jakna,јакна,jakna,striukė,jaka,jope,jaqueta,ஜாக்கெட்,జాకెట్,जाकीट,જેકેટ,ಜಾಕೆಟ್
+life.daily_routine,keys,鑰匙,kunci,susi,চাবি,nøkler,nøgler,avaimet,kľúče,ključevi,кључеви,ključi,raktai,atslēgas,võtmed,claus,சாவிகள்,తాళంచెవులు,चाव्या,ચાવીઓ,ಕೀಲಿಗಳು
 life.daily_routine,laundry,洗衣,dobi,labada,কাপড় ধোয়া,klesvask,vasketøj,pyykki,pranie,rublje,веш,perilo,skalbiniai,veļa,pesu,bugada,துணி துவை,ఉతుకు,कपडे धुणे,કપડાં ધોવા,ಬಟ್ಟೆ ಒಗೆಯುವುದು
-life.daily_routine,nap,小睡,tidur sebentar,idlip,ঘুম,høneblund,lur,päiväunet,driemok,drijemanje,дремка,dremež,pogulis,snaudiens,uinak,migdiada,குட்டித் தூக்கம்,కునుకు,डुलकी,ઝોકું,ಕಿರುನಿದ್ರೆ
+life.daily_routine,nap,小睡,tidur sebentar,idlip,অল্প ঘুম,høneblund,lur,päiväunet,driemok,drijemanje,дремка,dremež,pogulis,snaudiens,uinak,migdiada,குட்டித் தூக்கம்,కునుకు,डुलकी,ઝોકું,ಕಿರುನಿದ್ರೆ
 life.daily_routine,office,辦公室,pejabat,opisina,অফিস,kontor,kontor,toimisto,kancelária,ured,канцеларија,pisarna,biuras,birojs,kontor,oficina,அலுவலகம்,కార్యాలయం,कार्यालय,ઓફિસ,ಕಚೇರಿ
 life.daily_routine,phone,電話,telefon,telepono,ফোন,telefon,telefon,puhelin,telefón,telefon,телефон,telefon,telefonas,tālrunis,telefon,telèfon,தொலைபேசி,ఫోన్,फोन,ફોન,ಫೋನ್
 life.daily_routine,shoes,鞋子,kasut,sapatos,জুতা,sko,sko,kengät,topánky,cipele,ципеле,čevlji,batai,apavi,kingad,sabates,காலணிகள்,చెప్పులు,बूट,જૂતાં,ಶೂಗಳು
@@ -113,6 +113,6 @@ life.daily_routine,shower,淋浴,mandi pancuran,ligo,গোসল,dusj,brusebad,
 life.daily_routine,sleep,睡覺,tidur,tulog,ঘুমানো,sove,sove,nukkua,spať,spavati,спавати,spati,miegoti,gulēt,magama,dormir,தூக்கம்,నిద్ర,झोप,ઊંઘ,ನಿದ್ರೆ
 life.daily_routine,socks,襪子,stokin,medyas,মোজা,sokker,sokker,sukat,ponožky,čarape,чарапе,nogavice,kojinės,zeķes,sokid,mitjons,காலுறை,సాక్సులు,मोजे,મોજાં,ಸಾಕ್ಸ್
 life.daily_routine,towel,毛巾,tuala,tuwalya,তোয়ালে,håndkle,håndklæde,pyyhe,uterák,ručnik,пешкир,brisača,rankšluostis,dvielis,rätik,tovallola,துண்டு,తువ్వాలు,टॉवेल,ટુવાલ,ಟವೆಲ್
-life.daily_routine,traffic,交通,trafik,trapiko,যানজট,trafikk,trafik,liikenne,doprava,promet,саобраћај,promet,eismas,satiksme,liiklus,trànsit,போக்குவரத்து,ట్రాఫిక్,वाहतूक,ટ્રાફિક,ಸಂಚಾರ
+life.daily_routine,traffic,交通,trafik,trapiko,যান চলাচল,trafikk,trafik,liikenne,doprava,promet,саобраћај,promet,eismas,satiksme,liiklus,trànsit,போக்குவரத்து,ట్రాఫిక్,वाहतूक,ટ્રાફિક,ಸಂಚಾರ
 life.daily_routine,wallet,錢包,dompet,pitaka,মানিব্যাগ,lommebok,tegnebog,lompakko,peňaženka,novčanik,новчаник,denarnica,piniginė,maks,rahakott,cartera,பணப்பை,పర్సు,पाकीट,પાકીટ,ಪರ್ಸ್
 life.daily_routine,water,水,air,tubig,পানি,vann,vand,vesi,voda,voda,вода,voda,vanduo,ūdens,vesi,aigua,தண்ணீர்,నీరు,पाणी,પાણી,ನೀರು

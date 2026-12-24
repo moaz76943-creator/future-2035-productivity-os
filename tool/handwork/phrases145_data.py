@@ -25,7 +25,7 @@ LANG['lt'] = """001 Kaip jūsų kalba sakoma ačiū
 019 Prašau atnaujinti programėlę
 020 Reikia pamiegoti
 021 Jaučiuosi ramiai
-022 Jaučiuosi atsipalaidavus
+022 Jaučiuosi atsipalaidavęs
 023 Skamba įdomiai
 024 Spręsk pats
 025 Neturiu pageidavimų
@@ -47,14 +47,14 @@ LANG['lt'] = """001 Kaip jūsų kalba sakoma ačiū
 041 Keliuosi anksti
 042 Valau dantis
 043 Pietauju vidurdienį"""
-LANG['lv'] = """001 Kā jūsu valodā sakāms paldies
+LANG['lv'] = """001 Kā jūsu valodā saka paldies
 002 Sāp galva
 003 Sāp roka
 004 Sāp zobs
 005 Man vajag pārsēju
 006 Kā to lietot
 007 Vai jums ir klepus sīrups
-008 Saucit palīgā
+008 Sauciet palīgā
 009 Tas ir steidzami
 010 Lūdzu, nāciet ātri
 011 Vai vari man vēlāk piezvanīt
@@ -64,14 +64,14 @@ LANG['lv'] = """001 Kā jūsu valodā sakāms paldies
 015 Es tev vēlāk uzrakstīšu
 016 Atvaino par vēlo atbildi
 017 Mans telefons nedarbojas
-018 Skaņa ir par kluesu
+018 Skaņa ir par klusu
 019 Lūdzu, atjauniniet lietotni
 020 Man vajag izgulēties
 021 Jūtos mierīgi
 022 Jūtu atslābumu
 023 Izklausās interesanti
 024 Kā tu vēlies
-025 Man nav izvēles
+025 Man nav īpašu vēlmju
 026 Man ir tuvs draugs
 027 Mēs esam kaimiņi
 028 Mēs satiekamies katru nedēļu
@@ -134,9 +134,9 @@ LANG['et'] = """001 Kuidas teie keeles öeldakse aitäh
 042 Pesen hambaid
 043 Söön keskpäeval lõunat"""
 LANG['af'] = """001 Hoe sê mens dankie in jou taal
-002 My kop seer
-003 My arm seer
-004 My tand seer
+002 My kop is seer
+003 My arm is seer
+004 My tand is seer
 005 Ek het 'n verband nodig
 006 Hoe moet ek dit gebruik
 007 Het julle hoesstroop
@@ -151,12 +151,12 @@ LANG['af'] = """001 Hoe sê mens dankie in jou taal
 016 Jammer oor die laat antwoord
 017 My foon werk nie
 018 Die klank is te sag
-019 Dateer asseblief die toepassing op
+019 Werk asseblief die toepassing by
 020 Ek het slaap nodig
 021 Ek voel kalm
 022 Ek voel ontspanne
 023 Dit klink interessant
-024 Dit is aan jou
+024 Dit hang van jou af
 025 Ek het geen voorkeur nie
 026 Ek het 'n goeie vriend
 027 Ons is bure
@@ -218,7 +218,7 @@ LANG['gl'] = """001 Como se di grazas na túa lingua
 040 Limpa a mesa, por favor
 041 Levántome cedo
 042 Lavo os dentes
-043 Almorzo ao mediodía"""
+043 Xanto ao mediodía"""
 LANG['bs'] = """001 Kako se kaže hvala na vašem jeziku
 002 Boli me glava
 003 Boli me ruka
@@ -275,8 +275,8 @@ LANG['sq'] = """001 Si thuhet faleminderit në gjuhën tuaj
 011 A mund të më telefonosh më vonë
 012 Kush po telefonon
 013 Tani nuk mund të flas
-014 Ju lutem, më telefono
-015 Të shkruaj më vonë
+014 Ju lutem, më telefononi
+015 Do të të shkruaj më vonë
 016 Më fal për përgjigjen e vonuar
 017 Telefoni im nuk funksionon
 018 Zëri është shumë i ulët
@@ -291,7 +291,7 @@ LANG['sq'] = """001 Si thuhet faleminderit në gjuhën tuaj
 027 Jemi fqinjë
 028 Takohemi çdo javë
 029 Hyr brenda
-030 Ju lutem, bashkohu me ne
+030 Ju lutem, bashkohuni me ne
 031 Të shkojmë së bashku
 032 Çfarë dite është sot
 033 Nesër kam kohë
@@ -299,9 +299,9 @@ LANG['sq'] = """001 Si thuhet faleminderit në gjuhën tuaj
 035 Sot është ngrohtë
 036 Qielli është i kthjellët
 037 Është shumë lagësht
-038 Ju lutem, laj duart
+038 Ju lutem, lani duart
 039 Ku është peshqiri
-040 Ju lutem, pastro tavolinën
+040 Ju lutem, pastroni tavolinën
 041 Ngrihem herët
 042 Laj dhëmbët
 043 Drekoj në mesditë"""
@@ -387,7 +387,7 @@ LANG['be'] = """001 Як сказаць дзякуй на вашай мове
 037 Вельмі вільготна
 038 Памыйце рукі, калі ласка
 039 Дзе ручнік
-040 Працярэце стол, калі ласка
+040 Пратрыце стол, калі ласка
 041 Я ўстаю рана
 042 Я чышчу зубы
 043 Абедаю апоўдні"""

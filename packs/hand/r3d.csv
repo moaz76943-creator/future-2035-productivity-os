@@ -17,12 +17,12 @@ life.restaurant,al dente,,,al dente,,,अल डेंटे,,,,,
 common.qualities,alive,,,,hidup,,,มีชีวิต,زنده,زندہ,জীবিত,
 common.ideas,alliance,,,,aliansi,,,พันธมิตร,ائتلاف,اتحاد,জোট,pakatan
 common.verbs,allow,,,,mengizinkan,,,,,,,
-study.grammar_links,alternatively,,ehelyett,vaihtoehtoisesti,,,वैकल्पिक रूप से,,,,বিকল্পভাবে,sebagai alternatif
+study.grammar_links,alternatively,,vagy,vaihtoehtoisesti,,,वैकल्पिक रूप से,,,,বিকল্পভাবে,sebagai alternatif
 common.ideas,anger,,,,kemarahan,,,,,,রাগ,
 home.house_rooms,antenna,,,,antena,,,เสาอากาศ,,انٹینا,অ্যান্টেনা,antena
 common.ideas,appearance,,,,penampilan,,,รูปลักษณ์,ظاهر,ظاہری شکل,চেহারা,penampilan
 study.documents,application letter,,jelentkezési levél,hakemuskirje,surat lamaran,,,จดหมายสมัครงาน,نامه درخواست,درخواست نامہ,,
-common.ideas,argument,,,,pertengkaran,,,การทะเลาะ,مشاجره,بحث,তর্কাতর্কি,pertengkaran
+common.ideas,argument,,,,argumen,,,การโต้แย้ง,استدلال,بحث,তর্কাতর্কি,pertengkaran
 common.objects,ash,,,,abu,,,เถ้า,خاکستر,راکھ,ছাই,abu
 life.clothing,attire,,öltözék,asu,busana,,,,,,,
 common.ideas,attitude,,,,sikap,,,ทัศนคติ,نگرش,رویہ,মনোভাব,sikap
@@ -69,7 +69,7 @@ common.ideas,consequence,,,,akibat,,,,پیامد,,পরিণতি,akibat
 study.grammar_links,consequently,,következésképpen,näin ollen,akibatnya,,फलस्वरूप,,,,,
 common.verbs,continue,,,,melanjutkan,,,ดำเนินต่อไป,ادامه دادن,جاری رکھنا,চালিয়ে যাওয়া,meneruskan
 common.ideas,contrast,,,,kontras,,,,تضاد,,বৈপরীত্য,perbezaan ketara
-study.polite_phrases,could you please,,megtenné kérem,voisitko ystävällisesti,bisakah Anda tolong,,क्या आप कृपया,,,,আপনি কি দয়া করে,bolehkah anda tolong
+study.polite_phrases,could you please,,megtenné kérem,voisitko ystävällisesti,bisakah Anda membantu,,क्या आप कृपया,,,,আপনি কি দয়া করে,bolehkah anda tolong
 common.ideas,courage,,,,keberanian,,,,,ہمت,সাহস,
 common.ideas,creature,,,,makhluk,,,สิ่งมีชีวิต,موجود زنده,مخلوق,প্রাণী,makhluk
 common.ideas,crisis,,,,krisis,,,วิกฤต,بحران,بحران,সংকট,krisis
@@ -84,7 +84,7 @@ common.people,dancer,,,,penari,,,นักเต้น,رقصنده,رقاص,ন
 common.ideas,debate,,,,debat,,,การโต้วาที,مناظره,مباحثہ,বিতর্ক,perbahasan
 common.verbs,decrease,,,,berkurang,,,ลดลง,کاهش یافتن,کم ہونا,কমে যাওয়া,berkurang
 common.ideas,defeat,,,,kekalahan,,,ความพ่ายแพ้,شکست,شکست,পরাজয়,kekalahan
-life.restaurant,delicacy,,csemege,herkku,hidangan istimewa,,व्यंजन,,,,উপাদেয় খাবার,
+life.restaurant,delicacy,,csemege,herkku,hidangan istimewa,,विशेष व्यंजन,,,,উপাদেয় খাবার,
 common.ideas,depth,,,,kedalaman,,,ความลึก,عمق,گہرائی,গভীরতা,kedalaman
 common.ideas,destiny,,,,takdir,,,ชะตากรรม,سرنوشت,تقدیر,ভাগ্য,takdir
 common.ideas,detail,,,,rincian,,,รายละเอียด,جزئیات,تفصیل,বিস্তারিত,butiran
@@ -114,17 +114,17 @@ common.ideas,expression,,,,ungkapan,,,,عبارت,اظہار,প্রকাশ,
 world.materials,fabric cloth,,,,kain,,,,,,,
 common.ideas,failure,,,,kegagalan,,,ความล้มเหลว,,ناکامی,ব্যর্থতা,kegagalan
 common.ideas,fashion,,,,mode,,,แฟชั่น,مد,فیشن,ফ্যাশন,fesyen
-common.ideas,fault,,,,kesalahan kecil,,,ข้อบกพร่อง,عیب,خرابی,দোষ,kecacatan
+common.ideas,fault,,,,kesalahan,,,ข้อบกพร่อง,عیب,خرابی,দোষ,kecacatan
 common.ideas,fear,,,,ketakutan,,,ความกลัว,ترس,ڈر,ভয়,ketakutan
 common.ideas,feature,,,,fitur,,,คุณสมบัติ,,خصوصیت,বৈশিষ্ট্য,ciri
 common.ideas,feeling,,,,perasaan,,,ความรู้สึก,احساس,احساس,অনুভূতি,perasaan
 study.language_learning,feminine,,nőnemű,feminiininen,feminin,,,,,,স্ত্রীলিঙ্গ,feminin
-common.objects,festival,,,,festival,,,เทศกาล,جشنواره,میلہ,উৎসব,pesta
-study.adjectives,firm,,,lujaa,kokoh,vững chắc,दृढ़,,,,দৃঢ়,kukuh
+common.objects,festival,,,,festival,,,เทศกาล,جشنواره,تہوار,উৎসব,pesta
+study.adjectives,firm,,,luja,kokoh,vững chắc,दृढ़,,,,দৃঢ়,kukuh
 study.language_learning,flashcard,,tanulókártya,,kartu belajar,thẻ học,,,,,,kad imbas
 life.clothing,flipflops,,,,sandal jepit,,,,,,,
 common.verbs,float,,,,mengapung,,,ลอย,شناور بودن,,ভাসা,terapung
-common.ideas,flow,,,,mengalir,,,ไหล,جاری شدن,,প্রবাহিত হওয়া,mengalir
+common.ideas,flow,,,,aliran,,,การไหล,جاری شدن,,প্রবাহিত হওয়া,aliran
 common.verbs,fold,,,,melipat,,,พับ,تا کردن,تہہ کرنا,ভাঁজ করা,melipat
 study.language_learning,foreign language,,idegen nyelv,vieras kieli,bahasa asing,ngoại ngữ,,,,,বিদেশি ভাষা,bahasa asing
 common.verbs,forgive,,,,memaafkan,,,ให้อภัย,بخشیدن,,ক্ষমা করা,memaafkan
@@ -137,8 +137,8 @@ common.ideas,freedom,,,,kebebasan,,,อิสรภาพ,آزادی,آزادی,
 common.verbs,freeze,,,,membeku,,,แข็งตัว,یخ زدن,,জমে যাওয়া,membeku
 common.ideas,frequency,,,,frekuensi,,,ความถี่,بسامد,تعدد,কম্পাঙ্ক,frekuensi
 common.ideas,frontier,,,,perbatasan,,,ชายแดน,,,,
-common.ideas,function,,,,fungsi,,,ฟังก์ชัน,تابع,فنکشن,ফাংশন,fungsi
-home.house_rooms,funnel,,,,corong,,,,قیف,کیف,ফানেল,corong
+common.ideas,function,,,,fungsi,,,ฟังก์ชัน,عملکرد,فنکشن,ফাংশন,fungsi
+home.house_rooms,funnel,,,,corong,,,,قیف,قیف,ফানেল,corong
 home.house_rooms,furnace,,,,tungku,,,เตาหลอม,کوره,بھٹی,চুল্লি,relau
 study.grammar_links,further,,tovább,edelleen,lebih jauh,,,,,,,lebih jauh
 study.grammar_links,furthermore,,továbbá,lisäksi vielä,lagi pula,,इसके अतिरिक्त,,,,তদুপরি,
@@ -151,7 +151,7 @@ study.math,greater than,,nagyobb mint,suurempi kuin,lebih besar dari,lớn hơn,
 common.people,guard,,,,penjaga,,,ยาม,,پہرے دار,প্রহরী,pengawal
 common.ideas,habit,,,,kebiasaan,,,นิสัย,عادت,عادت,অভ্যাস,tabiat
 home.bedding_laundry,hang clothes,,ruhát kiterít,,,,,ตากผ้า,لباس پهن کردن,کپڑے سکھانے کے لیے لٹکانا,কাপড় মেলে দেওয়া,
-common.ideas,harm,,,,bahaya,,,,,نقصان پہنچانا,অনিষ্ট,mudarat
+common.ideas,harm,,,,kerugian,,,,,نقصان,অনিষ্ট,mudarat
 common.ideas,heritage,,,,warisan,,,มรดก,میراث,ورثہ,ঐতিহ্য,warisan
 common.people,hero,,,,pahlawan,,,วีรบุรุษ,,ہیرو,বীর,wira
 study.calendar,hijri calendar,,,,kalender hijriah,lịch Hồi giáo,,,,,হিজরি ক্যালেন্ডার,kalendar hijrah
@@ -162,7 +162,7 @@ home.house_rooms,hut,,,,gubuk,,,,کلبه کوچک,چھوٹی جھونپڑی,ক
 study.polite_phrases,i am honored,,megtisztelő számomra,olen kunnioitettu,saya merasa terhormat,,मुझे सम्मान मिला,,,,আমি সম্মানিত,saya berasa terhormat
 common.ideas,identity,,,,identitas,,,ตัวตน,هویت,شناخت,পরিচয়,identiti
 study.language_learning,idiom,,szólás,idiomi,idiom,thành ngữ,,,,,বাগধারা,simpulan bahasa
-study.adjectives,idle,,,toimeton,menganggur,nhàn rỗi,निष्क्रिय,,,,,terbiar
+study.adjectives,idle,,,toimeton,menganggur,nhàn rỗi,निष्क्रिय,,,,,tidak aktif
 study.grammar_links,if,,ha,jos,jika,,अगर,,,,যদি,jika
 life.medical,illness,,,sairaus,penyakit,bệnh tật,,,,,অসুস্থতা,
 common.ideas,impact,,,,dampak,,,ผลกระทบ,,,,
@@ -173,7 +173,7 @@ common.ideas,influence,,,,pengaruh,,,อิทธิพล,نفوذ,اثر و ر
 common.ideas,injury,,,,cedera,,,การบาดเจ็บ,جراحت,چوٹ,আঘাত,kecederaan
 home.house_rooms,ink,,,,tinta,,,หมึก,مرکب,سیاہی,কালি,dakwat
 common.ideas,instinct,,,,naluri,,,สัญชาตญาณ,غریزه,جبلت,সহজাত প্রবৃত্তি,naluri
-common.ideas,instruction,,,,petunjuk,,,คำสั่ง,دستورالعمل,ہدایات,নির্দেশনা,arahan
+common.ideas,instruction,,,,petunjuk,,,คำสั่ง,دستورالعمل,ہدایت,নির্দেশনা,arahan
 common.people,inventor,,,,penemu,,,นักประดิษฐ์,مخترع,موجد,উদ্ভাবক,pencipta
 home.bedding_laundry,iron the clothes,,kivasalja a ruhát,,,,,รีดผ้า,لباس اتو کردن,کپڑے استری کرنا,কাপড় ইস্ত্রি করা,menggosok pakaian
 common.ideas,issue,,,,masalah,,,ประเด็น,موضوع,,,isu
@@ -181,11 +181,11 @@ common.objects,jar,,,,toples,,,,شیشه دهان‌گشاد,,বয়াম,ba
 common.ideas,joke,,,,lelucon,,,มุกตลก,جوک,لطیفہ,কৌতুক,
 study.adjectives,joyful,,,,gembira,,आनंदित,,,,আনন্দিত,
 common.ideas,judgment,,,,penilaian,,,วิจารณญาณ,قضاوت,,বিচার,pertimbangan
-study.polite_phrases,kindly let me know,,"kérem, jelezze",ilmoita ystävällisesti,mohon beri tahu saya,,कृपया मुझे बताएं,,,,দয়া করে আমাকে জানান,sila maklumkan kepada saya
+study.polite_phrases,kindly let me know,,"kérem, jelezze",ilmoita ystävällisesti,mohon beri tahu saya,,कृपया मुझे बताएँ,,,,দয়া করে আমাকে জানান,sila maklumkan kepada saya
 common.ideas,kindness,,,,kebaikan,,,ความกรุณา,مهربانی,مہربانی,,kebaikan
 home.house_rooms,knot,,,,simpul,,,ปม,گره,گانٹھ,গিঁট,simpulan
 home.house_rooms,landlord,,,,pemilik rumah,,,เจ้าของบ้านเช่า,صاحب‌خانه,مکان مالک,বাড়িওয়ালা,
-common.ideas,landscape,,,,pemandangan alam,,,ทิวทัศน์,,مناظر,প্রাকৃতিক দৃশ্য,
+common.ideas,landscape,,,,pemandangan alam,,,ทิวทัศน์,,قدرتی منظر,প্রাকৃতিক দৃশ্য,
 common.ideas,legend,,,,legenda,,,ตำนาน,افسانه,داستان,কিংবদন্তি,lagenda
 common.verbs,lend,,,,meminjamkan,,,ให้ยืม,,ادھار دینا,ধার দেওয়া,meminjamkan
 study.math,less than,,kisebb mint,pienempi kuin,kurang dari,nhỏ hơn,,,,,এর চেয়ে ছোট,kurang daripada
@@ -205,7 +205,7 @@ common.ideas,material,,,,bahan,,,วัสดุ,,,,
 study.math,maximum,,maximum,maksimi,maksimum,tối đa,,,,,সর্বোচ্চ,maksimum
 study.polite_phrases,may i offer my assistance,,segíthetek,voinko auttaa,bolehkah saya membantu,,क्या मैं आपकी मदद कर सकता हूँ,,,,আমি কি আপনাকে সাহায্য করতে পারি,bolehkah saya membantu
 study.polite_phrases,may i suggest,,javasolhatok valamit,saanko ehdottaa,bolehkah saya menyarankan,,क्या मैं सुझाव दे सकता हूँ,,,,আমি কি একটি পরামর্শ দিতে পারি,bolehkah saya mencadangkan
-common.objects,meadow,,,,padang rumput,,,ทุ่งหญ้า,چمنزار,چراگاہ,,
+common.objects,meadow,,,,padang rumput,,,ทุ่งหญ้า,چمنزار,گھاس کا میدان,,
 common.objects,meal,,,,hidangan,,,มื้ออาหาร,وعده غذایی,,,
 common.verbs,melt,,,,meleleh,,,,ذوب شدن,,,cair
 common.ideas,memory,,,,ingatan,,,ความจำ,حافظه,یادداشت,স্মৃতি,ingatan
@@ -225,16 +225,16 @@ study.grammar_links,nevertheless,,mindazonáltal,siitä huolimatta,meskipun begi
 study.grammar_links,next,,következő,seuraava,berikutnya,,अगला,,,,,seterusnya
 common.ideas,noise,,,,kebisingan,,,,سروصدا,شور,গোলমাল,bunyi bising
 life.feelings,nostalgia,,,nostalgia,nostalgia,,पुरानी यादें,,,,নস্টালজিয়া,nostalgia
-study.grammar_links,notably,,különösen,erityisesti,terutama,,विशेष रूप से,,,,বিশেষত,terutamanya
+study.grammar_links,notably,,különösen,erityisesti,terutama,,उल्लेखनीय रूप से,,,,বিশেষত,terutamanya
 study.language_learning,noun,,főnév,substantiivi,kata benda,danh từ,,,,,বিশেষ্য,kata nama
 common.ideas,obstacle,,,,rintangan,,,อุปสรรค,,,,
 study.adjectives,obvious,,,ilmeinen,jelas,,स्पष्ट,,,,সুস্পষ্ট,
-common.ideas,occasion,,,,kesempatan istimewa,,,โอกาสพิเศษ,مناسبت,,উপলক্ষ,
+common.ideas,occasion,,,,acara khusus,,,โอกาสพิเศษ,مناسبت,,উপলক্ষ,
 common.ideas,opportunity,,,,peluang,,,,,,,
 common.ideas,origin,,,,asal,,,ต้นกำเนิด,خاستگاه,ماخذ,,asal usul
-common.ideas,pace,,,,kecepatan langkah,,,ฝีก้าว,,,,
+common.ideas,pace,,,,kecepatan langkah,,,ฝีเท้า,,,,
 life.restaurant,palate,,szájpad,kitalaki,langit-langit mulut,,तालू,,,,তালু,
 home.house_rooms,pebble,,,,kerikil,,,,سنگریزه,کنکر,,batu kerikil
 common.ideas,permission,,,,izin,,,การอนุญาต,اجازه,اجازت,অনুমতি,
 common.ideas,personality,,,,kepribadian,,,บุคลิกภาพ,,شخصیت,ব্যক্তিত্ব,keperibadian
-common.objects,picnic,,,,piknik,,,ปิกนิก,پیک‌نیک,پکنک,পিকনিক,berkelah
+common.objects,picnic,,,,piknik,,,ปิกนิก,پیک‌نیک,پکنک,পিকনিক,perkelahan

@@ -29,7 +29,7 @@ home.bedroom,bedroom slippers,خف غرفة النوم,sandal rumah,pantufas,室
 home.bedroom,bedside lamp,مصباح السرير,lampu tidur,candeeiro de cabeceira,床頭燈
 home.bedroom,double bed,سرير مزدوج,tempat tidur ganda,cama de casal,雙人床
 home.bedroom,mattress cover,غطاء المرتبة,sarung kasur,capa de colchão,床墊套
-home.bedroom,night dress,ثوب نوم,daster,camisa de dormir,睡衣
+home.bedroom,night dress,ثوب نوم,daster,camisa de dormir,睡裙
 home.bedroom,sleep mask,قناع النوم,penutup mata tidur,máscara de dormir,眼罩
 home.bedroom,sleeping bag,كيس نوم,kantong tidur,saco-cama,睡袋
 home.bedroom,wall mirror,مرآة جدارية,cermin dinding,espelho de parede,壁鏡
@@ -44,7 +44,7 @@ home.doors_windows,doorstep,عتبة,ambang pintu,soleira,門檻
 home.doors_windows,exit door,باب الخروج,pintu keluar,porta de saída,出口門
 home.doors_windows,front door,الباب الأمامي,pintu depan,porta da frente,前門
 home.doors_windows,mosquito screen,شبكة البعوض,kawat nyamuk,rede de janela,紗窗
-home.doors_windows,padlock,قفل صغير,gembok,cadeado,掛鎖
+home.doors_windows,padlock,قفل معلق,gembok,cadeado,掛鎖
 home.doors_windows,skylight,نافذة سقفية,jendela atap,clarabóia,天窗
 home.doors_windows,sliding door,باب منزلق,pintu geser,porta de correr,推拉門
 home.doors_windows,window glass,زجاج النافذة,kaca jendela,vidro da janela,窗玻璃
@@ -60,7 +60,7 @@ home.furniture,tv stand,حامل تلفاز,rak televisi,móvel de televisão,�
 home.furniture,wall unit,وحدة جدارية,lemari dinding,estante de parede,壁櫃
 home.furniture,wooden chest,صندوق خشبي,peti kayu,baú de madeira,木箱
 home.garden_clean,bird feeder,مغذي طيور,tempat makan burung,comedouro de aves,餵鳥器
-home.garden_clean,cobweb,خيط العنكبوت,sarang laba-laba,teia de aranha,蜘蛛網
+home.garden_clean,cobweb,شبكة العنكبوت,sarang laba-laba,teia de aranha,蜘蛛網
 home.garden_clean,dust,غبار,debu,pó,灰塵
 home.garden_clean,floor cleaner,منظف أرضيات,pembersih lantai,limpa-pavimentos,地板清潔劑
 home.garden_clean,gardening gloves,قفازات البستنة,sarung tangan berkebun,luvas de jardinagem,園藝手套
@@ -82,7 +82,7 @@ home.house_rooms,rooftop,سطح,atap,,
 home.house_rooms,sitting room,غرفة الجلوس,ruang tamu,,
 home.house_rooms,stairwell,بيت الدرج,tangga,caixa de escadas,樓梯間
 home.house_rooms,top floor,الطابق العلوي,lantai atas,último andar,頂樓
-home.house_rooms,veranda,شرفة مظللة,beranda,,陽台
+home.house_rooms,veranda,شرفة مظللة,beranda,,有頂露台
 home.kitchen,dish rack,حامل أطباق,rak piring,escorredor de loiça,碗架
 home.kitchen,dish soap,سائل غسل الصحون,sabun cuci piring,detergente da loiça,洗碗精
 home.kitchen,dishwasher,غسالة صحون,mesin cuci piring,,洗碗機
@@ -90,7 +90,7 @@ home.kitchen,soup bowl,وعاء الحساء,mangkuk sup,tigela de sopa,湯碗
 home.kitchen,storage container,وعاء تخزين,wadah penyimpanan,caixa de arrumação,收納盒
 home.kitchen,thermos,ترمس,,termo,保溫瓶
 home.living,newspaper rack,حامل جرائد,,,報架
-home.tools_repair,adhesive tape,شريط لاصق,lakban,fita adesiva,膠帶
+home.tools_repair,adhesive tape,شريط لاصق,pita perekat,fita adesiva,膠帶
 home.tools_repair,electrical tape,شريط عازل,isolasi listrik,fita isoladora,電工膠帶
 home.tools_repair,hacksaw,منشار معادن,gergaji besi,serra de metais,鋼鋸
 home.tools_repair,hand drill,مثقاب يدوي,bor tangan,berbequim manual,手鑽
@@ -112,7 +112,7 @@ life.appearance,dimples,غمازات,lesung pipi,covinhas,酒窩
 life.appearance,elderly,مسن,lansia,idoso,年長者
 life.appearance,fair skin,بشرة فاتحة,kulit terang,pele clara,白皙皮膚
 life.appearance,freckles,نمش,bintik wajah,sardas,雀斑
-life.appearance,gray hair,شعر رمادي,rambut beruban,cabelo grisalho,白頭髮
+life.appearance,gray hair,شعر رمادي,rambut beruban,cabelo grisalho,灰白頭髮
 life.appearance,middle-aged,في منتصف العمر,paruh baya,meia-idade,中年
 life.appearance,mustache,شارب,kumis,bigode,鬍子
 life.appearance,slim,نحيف,langsing,esbelto,苗條
@@ -123,7 +123,7 @@ life.body_health,cartilage,غضروف,tulang rawan,cartilagem,軟骨
 life.body_health,cerebellum,مخيخ,otak kecil,cerebelo,小腦
 life.body_health,dermatitis,التهاب الجلد,,dermatite,皮膚炎
 life.body_health,esophagus,مريء,kerongkongan,esófago,食道
-life.body_health,hip,ورك,pinggul,anca,臀部
+life.body_health,hip,ورك,pinggul,anca,髖部
 life.body_health,hormone,هرمون,hormon,hormona,荷爾蒙
 life.body_health,ligament,رباط,,ligamento,韌帶
 life.body_health,lymph,لمف,,linfa,淋巴
@@ -135,4 +135,4 @@ life.clothing,activewear,ملابس رياضية,pakaian olahraga,,
 life.clothing,apparel,ملابس,pakaian,vestuário,
 life.clothing,coveralls,بدلة عمل,baju terusan kerja,fato-macaco,連身工作服
 life.clothing,headwear,أغطية الرأس,penutup kepala,,頭飾
-life.clothing,knitwear,ملابس صوفية,pakaian rajut,malhas,針織衫
+life.clothing,knitwear,ملابس محبوكة,pakaian rajut,malhas,針織服裝

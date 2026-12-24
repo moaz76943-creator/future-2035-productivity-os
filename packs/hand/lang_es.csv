@@ -63,7 +63,7 @@ home.tools_repair,tape measure,cinta métrica
 home.tools_repair,glue,pegamento
 home.tools_repair,paintbrush,pincel
 home.tools_repair,sandpaper,papel de lija
-home.tools_repair,spirit level,nivel
+home.tools_repair,spirit level,nivel de burbuja
 home.tools_repair,flashlight,linterna
 home.tools_repair,extension cord,alargador
 home.tools_repair,spanner,llave fija
@@ -149,13 +149,13 @@ home.doors_windows,gate,portón
 home.doors_windows,glass,vidrio
 home.doors_windows,curtain rod,barra de cortina
 home.doors_windows,shutter,postigo
-home.doors_windows,doorway,umbral
+home.doors_windows,doorway,vano de la puerta
 home.doors_windows,frame,marco
 home.doors_windows,screen door,puerta mosquitera
 home.doors_windows,blinds,persiana
 home.doors_windows,peephole,mirilla
 home.doors_windows,latch,pestillo
-home.doors_windows,knock,llamada
+home.doors_windows,knock,golpe en la puerta
 home.decor_light,lamp,lámpara
 home.decor_light,light bulb,bombilla
 home.decor_light,chandelier,araña de luces
@@ -278,7 +278,7 @@ life.cooking_methods,fry,freír
 life.cooking_methods,bake,hornear
 life.cooking_methods,grill,asar a la parrilla
 life.cooking_methods,steam,cocer al vapor
-life.cooking_methods,roast,tostar
+life.cooking_methods,roast,asar
 life.cooking_methods,stir,remover
 life.cooking_methods,chop,picar
 life.cooking_methods,slice,cortar en rodajas
@@ -457,7 +457,7 @@ life.hobbies,swimming,natación
 life.hobbies,chess,ajedrez
 life.hobbies,puzzle,rompecabezas
 life.hobbies,collecting,coleccionismo
-life.hobbies,knitting,tejido
+life.hobbies,knitting,hacer punto
 life.hobbies,sewing,costura
 life.hobbies,writing,escritura
 life.hobbies,calligraphy,caligrafía
@@ -707,7 +707,7 @@ study.prepositions,before,antes
 study.prepositions,after,después
 study.prepositions,during,durante
 study.prepositions,until,hasta
-study.prepositions,across,a través
+study.prepositions,across,a través de
 study.prepositions,through,por
 study.prepositions,towards,rumbo a
 study.prepositions,around,alrededor
@@ -852,7 +852,7 @@ study.language_learning,practice,práctica
 study.language_learning,lesson,lección
 study.language_learning,accent,acento
 study.language_learning,native speaker,hablante nativo
-study.language_learning,fluent,fluido
+study.language_learning,fluent,con fluidez
 study.language_learning,beginner,principiante
 study.language_learning,advanced,avanzado
 study.language_learning,memorize,memorizar
@@ -1045,7 +1045,7 @@ world.plants_trees,cactus,cactus
 world.plants_trees,moss,musgo
 world.plants_trees,petal,pétalo
 world.plants_trees,fruit tree,árbol frutal
-world.plants_trees,mango tree,mango árbol
+world.plants_trees,mango tree,árbol de mango
 world.plants_trees,banana tree,platanero
 world.plants_trees,bloom,florecer
 world.plants_trees,grow,crecer
@@ -1137,9 +1137,9 @@ world.buildings_places,park,parque
 world.buildings_places,museum,museo
 world.buildings_places,stadium,estadio
 world.buildings_places,factory,fábrica
-world.buildings_places,bakery,panadería tienda
+world.buildings_places,bakery,tienda de pan
 world.buildings_places,pharmacy,farmacia del barrio
-world.buildings_places,university,campus
+world.buildings_places,university,universidad
 world.buildings_places,bridge,puente
 world.buildings_places,tower,torre
 world.buildings_places,castle,castillo
@@ -1259,7 +1259,7 @@ world.professions,carpenter,carpintero
 world.professions,plumber,fontanero
 world.professions,electrician,electricista
 world.professions,mechanic,mecánico
-world.professions,cook,cocinero de casa
+world.professions,cook,cocinero
 world.professions,shopkeeper,tendero
 world.professions,accountant,contable
 world.professions,programmer,programador
@@ -1287,7 +1287,7 @@ world.workplace_tools,uniform,uniforme
 world.workplace_tools,badge,credencial
 world.workplace_tools,forklift,carretilla elevadora
 world.workplace_tools,crane,grúa
-world.workplace_tools,bulldozer,excavadora
+world.workplace_tools,bulldozer,topadora
 world.workplace_tools,wheelbarrow,carretilla
 world.workplace_tools,workbench,banco de trabajo
 world.safety,danger,peligro
@@ -1297,7 +1297,7 @@ world.safety,fire,incendio
 world.safety,fire extinguisher,extintor
 world.safety,emergency exit,salida de emergencia
 world.safety,help,socorro
-world.safety,police,policía fuerza
+world.safety,police,policía
 world.safety,warning,advertencia
 world.safety,alarm,alarma
 world.safety,first aid kit,botiquín
@@ -1333,13 +1333,13 @@ world.directions,beside,junto a
 world.directions,middle,en medio
 world.directions,where is,dónde está
 world.directions,distance,distancia
-world.directions,address,señas del lugar
+world.directions,address,dirección
 world.directions,road sign,señal de tráfico
 world.directions,map reading,leer el mapa
 world.directions,lost way,perder el camino
 world.directions,route,ruta
 world.shapes_sizes,round,redondo
-world.shapes_sizes,square shape,cuadrado de forma
+world.shapes_sizes,square shape,cuadrado
 world.shapes_sizes,triangle shape,triangular
 world.shapes_sizes,oval,ovalado
 world.shapes_sizes,star shape,con forma de estrella
@@ -1353,7 +1353,7 @@ world.shapes_sizes,wide,ancho
 world.shapes_sizes,narrow,estrecho
 world.shapes_sizes,long,largo
 world.shapes_sizes,thick,grueso
-world.shapes_sizes,thin layer,delgado capa
+world.shapes_sizes,thin layer,capa delgada
 world.shapes_sizes,flat,plano
 world.shapes_sizes,deep hole,hoyo profundo
 world.shapes_sizes,pattern,patrón
@@ -1370,14 +1370,14 @@ world.materials,gold,oro
 world.materials,silver,plata
 world.materials,copper,cobre
 world.materials,aluminum,aluminio
-world.materials,glass material,vidrio material
-world.materials,plastic material,plástico material
+world.materials,glass material,material de vidrio
+world.materials,plastic material,material plástico
 world.materials,rubber,caucho
 world.materials,leather,cuero
 world.materials,cotton fabric,tela de algodón
 world.materials,wool,lana
 world.materials,silk,seda
-world.materials,paper material,papel material
+world.materials,paper material,material de papel
 world.materials,cardboard,cartón
 world.materials,stone,piedra
 world.materials,brick,ladrillo
@@ -1413,10 +1413,10 @@ world.farm_pets,cat,gato
 world.farm_pets,dog,perro
 world.farm_pets,horse,caballo
 world.farm_pets,donkey,burro
-world.farm_pets,cow farm,vaca lechera
+world.farm_pets,cow farm,vaca
 world.farm_pets,buffalo,búfalo
 world.farm_pets,goat farm,cabra de granja
-world.farm_pets,sheep farm,cordero de granja
+world.farm_pets,sheep farm,oveja
 world.farm_pets,rooster,gallo
 world.farm_pets,duck,pato
 world.farm_pets,goose,ganso
@@ -1544,7 +1544,7 @@ study.verbs_daily,wake up,despertarse
 study.verbs_daily,wear,vestir
 study.verbs_daily,open,abrir
 study.verbs_daily,close,cerrar
-study.verbs_daily,buy,comprar en tienda
+study.verbs_daily,buy,comprar
 study.verbs_daily,pay for,pagar por algo
 study.verbs_daily,meet,conocer a alguien
 study.verbs_daily,visit,visitar
@@ -1562,7 +1562,7 @@ study.verbs_daily,sweep,barrer
 study.verbs_daily,pray,rezar
 study.verbs_daily,rest,descansar
 study.verbs_daily,born,nacer
-study.verbs_daily,grow up,crecer persona
+study.verbs_daily,grow up,crecer
 study.verbs_daily,die,morir
 life.produce,grape,uva
 life.produce,apple,manzana
@@ -1636,9 +1636,9 @@ life.clothing,headscarf,pañuelo para la cabeza
 life.clothing,turban,turbante
 life.clothing,cap,gorra
 life.clothing,raincoat,impermeable
-life.clothing,gloves clothing,guantes de abrigo
+life.clothing,gloves clothing,guantes
 life.clothing,umbrella,paraguas
-life.clothing,uniform clothing,uniforme escolar
+life.clothing,uniform clothing,uniforme
 home.furniture,sofa bed,sofá cama
 home.furniture,bunk bed,litera
 home.furniture,dressing table,tocador
@@ -1654,7 +1654,7 @@ home.house_rooms,terrace,terraza
 home.house_rooms,porch,porche
 home.house_rooms,courtyard,patio interior
 home.house_rooms,pantry,despensa
-home.house_rooms,stairs,escalones
+home.house_rooms,stairs,escalera
 home.house_rooms,chimney,chimenea
 home.house_rooms,fence,valla
 home.tools_repair,paint,pintura
@@ -1727,12 +1727,12 @@ life.meat_fish,sausage,salchicha
 life.meat_fish,fresh meat,carne fresca
 life.meat_fish,fishing net,red de pesca
 life.meat_fish,fishbone,espina de pescado
-life.meat_fish,egg,huevos
+life.meat_fish,egg,huevo
 life.restaurant,waitress,camarera
 life.restaurant,buffet,bufé
 life.restaurant,fast food,comida rápida
 life.restaurant,café,cafetería
-life.restaurant,canteen,comedor escolar
+life.restaurant,canteen,comedor
 life.restaurant,sweet dish,plato dulce
 life.restaurant,spicy food,comida picante
 life.restaurant,not spicy,sin picante
@@ -1787,7 +1787,7 @@ life.shopping,fitting room,probador
 life.shopping,return,devolver
 life.shopping,refund,reembolso
 life.shopping,online shopping,compras por internet
-life.shopping,delivery,entrega a domicilio
+life.shopping,delivery,entrega
 life.shopping,order online,pedir por internet
 life.shopping,shopping mall,centro comercial
 life.shopping,grocery store,tienda de comestibles
@@ -1806,5 +1806,5 @@ life.hobbies,pottery,alfarería
 life.hobbies,woodwork,carpintería como afición
 life.hobbies,storytelling,contar historias
 life.hobbies,learning languages,aprender idiomas
-life.hobbies,memorizing,memorizar de memoria
+life.hobbies,memorizing,memorizar
 life.hobbies,exploring,explorar

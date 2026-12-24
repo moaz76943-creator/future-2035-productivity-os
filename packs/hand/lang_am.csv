@@ -146,7 +146,7 @@ home.doors_windows,key,ቁልፍ
 home.doors_windows,doorbell,የበር ደወል
 home.doors_windows,hinge,ማጠፊያ
 home.doors_windows,gate,የግቢ በር
-home.doors_windows,glass,ብርጭቆ
+home.doors_windows,glass,መስታወት
 home.doors_windows,curtain rod,የመጋረጃ ዘንግ
 home.doors_windows,shutter,የመስኮት መዝጊያ
 home.doors_windows,doorway,የበር መግቢያ
@@ -156,7 +156,7 @@ home.doors_windows,blinds,
 home.doors_windows,peephole,የበር ቀዳዳ
 home.doors_windows,latch,መቀርቀሪያ
 home.doors_windows,knock,ማንኳኳት
-home.decor_light,lamp,የጠረጴዛ መብራት
+home.decor_light,lamp,መብራት
 home.decor_light,light bulb,አምፑል
 home.decor_light,chandelier,ሻንዲሊየር
 home.decor_light,candle,ሻማ
@@ -164,7 +164,7 @@ home.decor_light,vase,የአበባ ማስቀመጫ
 home.decor_light,picture frame,የፎቶ ፍሬም
 home.decor_light,painting,ሥዕል
 home.decor_light,wallpaper,የግድግዳ ወረቀት
-home.decor_light,clock,የግድግዳ ሰዓት
+home.decor_light,clock,ሰዓት
 home.decor_light,rug,ትንሽ ምንጣፍ
 home.decor_light,flower pot,የአበባ ማሰሮ
 home.decor_light,night light,የሌሊት መብራት
@@ -180,7 +180,7 @@ life.drinks,juice,ጭማቂ
 life.drinks,tea,ሻይ
 life.drinks,coffee,ቡና
 life.drinks,milk,ወተት
-life.drinks,lemonade,የሎሚ ጭማቂ
+life.drinks,lemonade,የሎሚ መጠጥ
 life.drinks,orange juice,የብርቱካን ጭማቂ
 life.drinks,apple juice,የፖም ጭማቂ
 life.drinks,mineral water,የማዕድን ውሃ
@@ -254,7 +254,7 @@ life.sweets_snacks,ice cream,አይስክሬም
 life.sweets_snacks,cookie,ኩኪስ
 life.sweets_snacks,chips,ቺፕስ
 life.sweets_snacks,popcorn,ፈንዲሻ
-life.sweets_snacks,nuts,ፍሬዎች
+life.sweets_snacks,nuts,ለውዝ
 life.sweets_snacks,almond,ሎዝ
 life.sweets_snacks,peanut,ኦቾሎኒ
 life.sweets_snacks,cashew,ካሹ
@@ -401,7 +401,7 @@ life.relationships,colleague,የሥራ ባልደረባ
 life.relationships,classmate,የክፍል ጓደኛ
 life.relationships,teacher,መምህር
 life.relationships,guest,እንግዳ
-life.relationships,host,ባለቤት
+life.relationships,host,አስተናጋጅ
 life.relationships,relative,ዘመድ
 life.relationships,cousin,የአጎት ልጅ
 life.relationships,uncle,አጎት
@@ -512,7 +512,7 @@ life.appearance,scarf,ሻርፕ
 life.appearance,clean clothes,ንጹሕ ልብስ
 life.appearance,pale,የገረጣ
 life.appearance,tanned,የጠቆረ
-life.appearance,wrinkle,የፊት ጨማዳ
+life.appearance,wrinkle,ጨማዳ
 life.appearance,face,ፊት
 life.appearance,height,ቁመት
 life.appearance,weight,ክብደት
@@ -563,7 +563,7 @@ study.subjects,astronomy,የሥነ ፈለክ ጥናት
 study.subjects,handwriting,የእጅ ጽሕፈት
 study.subjects,reading,የንባብ ትምህርት
 study.subjects,spelling,ሆሄያት
-study.subjects,subject,የትምህርት ዓይነት
+study.subjects,subject,የትምህርት ዘርፍ
 study.math,number,ቁጥር
 study.math,addition,ማከል
 study.math,subtraction,መቀነስ
@@ -622,7 +622,7 @@ study.computing,internet,ኢንተርኔት
 study.computing,website,ድር ጣቢያ
 study.computing,email,ኢሜይል
 study.computing,download,ማውረድ
-study.computing,upload,መስቀል
+study.computing,upload,መጫን
 study.computing,search,መፈለግ
 study.computing,click,ጠቅ ማድረግ
 study.computing,data,መረጃ
@@ -692,7 +692,7 @@ study.prepositions,under,ስር
 study.prepositions,above,በላይ
 study.prepositions,between,መካከል
 study.prepositions,behind,ከኋላ
-study.prepositions,in front of,ፊት ለፊት
+study.prepositions,in front of,ከፊት
 study.prepositions,next to,ጎን
 study.prepositions,near,አቅራቢያ
 study.prepositions,inside,በውስጥ
@@ -709,7 +709,7 @@ study.prepositions,during,ወቅት
 study.prepositions,until,እስከ
 study.prepositions,across,ማዶ
 study.prepositions,through,በኩል
-study.prepositions,towards,አቅጣጫ
+study.prepositions,towards,ወደ አቅጣጫ
 study.prepositions,around,ዙሪያ
 study.verbs_motion,go,መሄድ
 study.verbs_motion,come,መምጣት
@@ -750,7 +750,7 @@ study.verbs_mind,guess,መገመት
 study.verbs_mind,doubt,መጠራጠር
 study.verbs_mind,hope,ተስፋ ማድረግ
 study.verbs_mind,want,መፈለግ
-study.verbs_mind,need,መሻት
+study.verbs_mind,need,ማስፈለግ
 study.verbs_mind,like,መውደድ
 study.verbs_mind,prefer,ማስቀደም
 study.verbs_mind,choose,መምረጥ
@@ -873,7 +873,7 @@ study.exams_study,diploma,ዲፕሎማ
 study.exams_study,degree,ዲግሪ
 study.exams_study,scholarship,ስኮላርሺፕ
 study.exams_study,semester,ሴሚስተር
-study.exams_study,lecture,ንግግር
+study.exams_study,lecture,የትምህርት ንግግር
 study.exams_study,library,ቤተ መጻሕፍት
 study.exams_study,student,ተማሪ
 study.exams_study,university,ዩኒቨርሲቲ
@@ -1237,10 +1237,10 @@ world.sports_fitness,tennis,ቴኒስ
 world.sports_fitness,basketball,ቅርጫት ኳስ
 world.sports_fitness,volleyball,መረብ ኳስ
 world.sports_fitness,wrestling,ትግል
-world.sports_fitness,archery,ቀስት ውርወራ
+world.sports_fitness,archery,የቀስት ስፖርት
 world.sports_fitness,jogging,ሩጫ
 world.sports_fitness,sweat,ላብ
-world.sports_fitness,warm up,ማሟሟቅ
+world.sports_fitness,warm up,አካል ማሞቅ
 world.sports_fitness,fit,ጤናማ አካል
 world.professions,doctor,ሐኪም
 world.professions,teacher,መምህር
@@ -1308,7 +1308,7 @@ world.safety,traffic light,የትራፊክ መብራት
 world.safety,red light,ቀይ መብራት
 world.safety,green light,አረንጓዴ መብራት
 world.safety,speed limit,የፍጥነት ገደብ
-world.safety,accident,የመኪና አደጋ
+world.safety,accident,አደጋ
 world.safety,lost,የጠፋ
 world.safety,slippery,የሚያንሸራትት
 world.safety,do not touch,አትንኩ
@@ -1317,7 +1317,7 @@ world.safety,careful driving,በጥንቃቄ ይንዱ
 world.directions,left,ግራ
 world.directions,right,ቀኝ
 world.directions,straight,ቀጥታ
-world.directions,up,ላይ
+world.directions,up,ወደ ላይ
 world.directions,down,ታች
 world.directions,here,እዚህ
 world.directions,there,እዚያ
@@ -1359,9 +1359,9 @@ world.shapes_sizes,deep hole,ጥልቅ ጉድጓድ
 world.shapes_sizes,pattern,ንድፍ
 world.shapes_sizes,striped,ባለ መስመር
 world.shapes_sizes,dotted,ባለ ነጥብ
-world.shapes_sizes,size,የዕቃ መጠን
+world.shapes_sizes,size,መጠን
 world.shapes_sizes,shape,ቅርጽ
-world.shapes_sizes,corner point,ጫፍ
+world.shapes_sizes,corner point,የማዕዘን ጫፍ
 world.materials,wood,እንጨት
 world.materials,metal,ብረታ ብረት
 world.materials,iron metal,ብረት
@@ -1449,7 +1449,7 @@ world.birds_insects,fly,ዝንብ
 world.birds_insects,mosquito,ትንኝ
 world.birds_insects,spider,ሸረሪት
 world.birds_insects,beetle,ጥንዚዛ
-world.birds_insects,grasshopper,አንበጣ
+world.birds_insects,grasshopper,ፌንጣ
 world.birds_insects,dragonfly,የውኃ ተርብ
 world.birds_insects,ladybug,
 world.birds_insects,wing,ክንፍ
@@ -1493,7 +1493,7 @@ life.body_health,kidney,ኩላሊት
 life.body_health,spine,የጀርባ አጥንት
 life.body_health,vein,የደም ሥር
 life.body_health,tear,እንባ
-life.body_health,voice,የሰው ድምፅ
+life.body_health,voice,ድምፅ
 life.relationships,man,ወንድ
 life.relationships,woman,ሴት
 life.relationships,boy,ወንድ ልጅ
@@ -1512,12 +1512,12 @@ life.relationships,widow,መበለት
 life.relationships,leader,መሪ
 life.relationships,member,አባል
 life.relationships,group,ቡድን
-life.relationships,crowd,ሕዝብ
+life.relationships,crowd,የሰዎች ስብስብ
 life.relationships,pair of friends,ሁለት ጓደኛሞች
 study.verbs_daily,give,መስጠት
 study.verbs_daily,take,መውሰድ
 study.verbs_daily,make,መሥራት
-study.verbs_daily,say,መናገር
+study.verbs_daily,say,ማለት
 study.verbs_daily,tell,መንገር
 study.verbs_daily,sit,መቀመጥ
 study.verbs_daily,stand,መቆም
@@ -1596,7 +1596,7 @@ life.produce,mint,ናና
 life.produce,green chili,ቃሪያ
 life.spices_grains,oil,ዘይት
 life.spices_grains,salt,ጨው
-life.spices_grains,black pepper,ጥቁር በርበሬ
+life.spices_grains,black pepper,ጥቁር ቁንዶ በርበሬ
 life.spices_grains,cumin,ከሙን
 life.spices_grains,turmeric,እርድ
 life.spices_grains,cinnamon,ቀረፋ
@@ -1636,10 +1636,10 @@ life.clothing,headscarf,የራስ ሻርፕ
 life.clothing,turban,ጥምጥም
 life.clothing,cap,ቆብ
 life.clothing,raincoat,የዝናብ ልብስ
-life.clothing,gloves clothing,የክረምት ጓንት
+life.clothing,gloves clothing,ጓንት
 life.clothing,umbrella,ጃንጥላ
-life.clothing,uniform clothing,የሥራ ልብስ
-home.furniture,sofa bed,ተጣጣፊ ሶፋ
+life.clothing,uniform clothing,ዩኒፎርም
+home.furniture,sofa bed,ወደ አልጋ የሚለወጥ ሶፋ
 home.furniture,bunk bed,ባለ ሁለት ደረጃ አልጋ
 home.furniture,dressing table,የመዋቢያ ጠረጴዛ
 home.furniture,wall shelf,የግድግዳ መደርደሪያ
@@ -1651,7 +1651,7 @@ home.house_rooms,dining room,መመገቢያ ክፍል
 home.house_rooms,children's room,የልጆች ክፍል
 home.house_rooms,prayer room,የጸሎት ክፍል
 home.house_rooms,terrace,
-home.house_rooms,porch,መተላለፊያ
+home.house_rooms,porch,በረንዳ
 home.house_rooms,courtyard,የውስጥ ግቢ
 home.house_rooms,pantry,የምግብ ማከማቻ
 home.house_rooms,stairs,ደረጃዎች
@@ -1693,10 +1693,10 @@ home.electronics,charge,ቻርጅ ማድረግ
 home.electronics,plug in,መሰካት
 life.drinks,cup of tea,አንድ ሲኒ ሻይ
 life.drinks,cup of water,አንድ ኩባያ ውሃ
-life.drinks,glass,ብርጭቆ
+life.drinks,glass,መስታወት
 life.drinks,bottle,ጠርሙስ
 life.drinks,jug,ማሰሮ
-life.drinks,straw,ገለባ
+life.drinks,straw,የመጠጫ ገለባ
 life.drinks,sugar in tea,ሻይ ውስጥ ስኳር
 life.drinks,black tea,ጥቁር ሻይ
 life.drinks,spiced tea,ቅመም ሻይ
@@ -1734,8 +1734,8 @@ life.restaurant,fast food,ፈጣን ምግብ
 life.restaurant,café,ካፌ
 life.restaurant,canteen,ካንቲን
 life.restaurant,sweet dish,ጣፋጭ ምግብ
-life.restaurant,spicy food,ቅመም ያለው ምግብ
-life.restaurant,not spicy,ቅመም የሌለው
+life.restaurant,spicy food,የሚያቃጥል ምግብ
+life.restaurant,not spicy,የማያቃጥል
 life.restaurant,water please,ውሃ እባክዎ
 life.restaurant,the bill please,ሒሳቡን እባክዎ
 life.restaurant,enjoy your meal,መልካም ምግብ
@@ -1782,7 +1782,7 @@ life.shopping,fresh,ትኩስ
 life.shopping,packet,ፓኬት
 life.shopping,weigh,መመዘን
 life.shopping,scale shop,ሚዛን
-life.shopping,try on,መሞከር
+life.shopping,try on,ለብሶ መሞከር
 life.shopping,fitting room,መልበሻ ክፍል
 life.shopping,return,መመለስ
 life.shopping,refund,ገንዘብ ተመላሽ

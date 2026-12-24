@@ -29,6 +29,8 @@ import '../domain/srs_scheduler.dart';
 import '../domain/speech_language.dart';
 import '../domain/study.dart';
 import '../../engagement/presentation/engagement_card.dart';
+import '../../languages/application/return_providers.dart';
+import '../../languages/data/return_repository.dart';
 import '../../engagement/presentation/engagement_share.dart';
 import 'study_sheets.dart' show showSpeechSheet;
 import 'widgets/card_form_sheet.dart' show cardFieldLabel, showCardForm;

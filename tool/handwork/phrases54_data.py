@@ -196,7 +196,7 @@ LANG['nb'] = """001 Hvordan går det på jobb
 030 Det snør kraftig
 031 En storm er på vei
 032 La oss holde oss inne i dag
-033 Kunne vi fått litt vann
+033 Kunne vi få litt vann
 034 Er dere klare til å bestille
 035 Kan vi dele regningen
 036 Lukk vinduet, takk
@@ -220,7 +220,7 @@ LANG['nb'] = """001 Hvordan går det på jobb
 054 Det høres rettferdig ut
 055 Da er det avtalt
 056 Det er en vinn-vinn-situasjon
-057 Jeg tar imot forslag
+057 Jeg er åpen for forslag
 058 Det passer meg
 059 Hvor er prøverommene
 060 La oss prøve noe nytt
@@ -248,7 +248,7 @@ LANG['fil'] = """001 Kumusta ang trabaho
 002 Kumusta ang pamilya
 003 Nakatira ka ba sa malapit
 004 Kumusta ang trapiko ngayon
-005 Nakarating ka na ba rito
+005 Nakapunta ka na ba rito dati
 006 Naiintindihan ko ang ibig mong sabihin
 007 Anong petsa ngayon
 008 Babalik ako agad
@@ -261,7 +261,7 @@ LANG['fil'] = """001 Kumusta ang trabaho
 015 Anong oras ito nagbubukas
 016 Sa makalawa
 017 Ilang araw na ang nakalipas
-018 Sa loob ng ilang oras
+018 Makalipas ang mga dalawang oras
 019 Magandang araw
 020 Napakainit ngayon
 021 Napakalamig sa labas
@@ -284,7 +284,7 @@ LANG['fil'] = """001 Kumusta ang trabaho
 038 Pakihanda ang mesa
 039 May pagkaing vegetarian ba kayo
 040 Ubos na ito
-041 Nasaan ang seksyon ng gatas at keso
+041 Nasaan ang seksyon ng mga produktong gawa sa gatas
 042 Tingnan ang petsa ng pagkapaso
 043 Sariwa ba ang prutas na ito
 044 Nasaan ang seksyon ng tinapay
@@ -292,22 +292,22 @@ LANG['fil'] = """001 Kumusta ang trabaho
 046 Magkano ito
 047 May diskwento ba
 048 Maaari ba akong magbayad ng cash
-049 Ano ang patakaran ninyo sa pagbabalik
+049 Ano ang patakaran ninyo sa pagsasauli
 050 Maaari ko bang i-renew ang kontrata
 051 Iyan na ba ang huling alok ninyo
 052 Maaari ba tayong magkita sa gitna
 053 Isipin ang pangmatagalang benepisyo
 054 Mukhang makatarungan
-055 Sang-ayon
+055 May kasunduan na tayo
 056 Panalo ito para sa magkabilang panig
 057 Bukas ako sa mga mungkahi
 058 Puwede iyan sa akin
 059 Nasaan ang fitting room
-060 Subukan natin ang bago
+060 Subukan natin ang isang bagong bagay
 061 Ano ang isusuot ko mamayang gabi
 062 May dress code ba
 063 Mas gusto ko ang kaswal na damit
-064 Kailangang plantsahin ang damit na ito
+064 Kailangang plantsahin ang kamisetang ito
 065 Bagay na bagay sa iyo ang kulay na iyan
 066 Napakaayos mo ngayon
 067 Napakalambot ng telang ito

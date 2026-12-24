@@ -509,3 +509,378 @@ Verified all 71 locales. ARB meaning review is at 300 of 888.
 Reviewed chunk 4 for ar, fa, ur. Replaced literal time comparisons and explained which parts of the
 selected note go to the provider. Corrected Arabic password agreement.
 Verified all 71 locales. ARB meaning review is at 303 of 888.
+
+## Batch 65 · Correct assistant consent and data-scope wording in 25 locales
+
+Reviewed chunk 4 for az, be, bg, bn, bs, cs, el, eu, fil, gu, hi, hr, hu, hy,
+id, ka, kk, kn, ky, mk, ml, mn, mr, ms and ne. Corrected 143 strings, mostly
+shared meaning drift: restored the note title in the assistant consent text,
+the no-key-or-password promise, the unchecked-task qualifier, and Deep Focus
+scope in restore/erase descriptions. Verified all 71 locales with
+tool/check_l10n.py. ARB meaning review is at 328 of 888.
+
+## Batch 66 · Finish chunk 4 and start chunk 5 across 25 locales
+
+Reviewed chunk 4 for pa, pl, ru, si, sk, sl, sq, sr, sw, ta, te, th, tr, uk,
+uz and vi, and chunk 5 for af, ar, az, be, bg, bn, bs, ca and cs. Corrected
+159 strings, including the same consent and data-scope drift as batch 65 and
+mature-card and future-workspace mistranslations. Verified all 71 locales.
+ARB meaning review is at 353 of 888.
+
+## Batch 67 · Clarify due dates and card creation in chunk 5 locales
+
+Reviewed chunk 5 for da, de, el, es, et, eu, fa, fi, fil, fr, gl, gu, hi, hr,
+hu, hy, id, is, it, ja, ka, kk, kn, ko and ky. Corrected 14 strings: due
+wording in Spanish, Hindi and Persian, created-versus-completed in Filipino,
+workdays in Japanese, and the Q:/A: card pattern in Spanish. Verified all 71
+locales. ARB meaning review is at 378 of 888.
+
+## Batch 68 · Fix future-workspace and tracking wording in chunk 5 locales
+
+Reviewed chunk 5 for lt, lv, mk, ml, mn, mr, ms, nb, ne, nl, pa, pl, pt, ro,
+ru, si, sk, sl, sq, sr, sv, sw, ta, te and th. Corrected 19 strings: future
+workspace rendered as new workspace in nine locales, without-tracking rendered
+as without-control in Mongolian, and the Latvian zero branch. Verified all 71
+locales. ARB meaning review is at 403 of 888.
+
+## Batch 69 · Finish chunk 5 and start chunk 6 across 25 locales
+
+Reviewed chunk 5 for tr, uk, ur, uz, vi, zh and zh_Hant, and chunk 6 for af,
+ar, az, be, bg, bn, bs, ca, cs, da, de, el, es, et, eu, fa, fi and fil.
+Corrected 41 strings. Verified all 71 locales. ARB meaning review is at 428
+of 888.
+
+## Batch 70 · Correct backlink direction and ICU agreement in chunk 6
+
+Reviewed chunk 6 for fr, gl, gu, hi, hr, hu, hy, id, is, it, ja, ka, kk, kn,
+ko, ky, lt, lv, mk, ml, mn, mr, ms, nb and ne. Corrected 38 strings.
+Verified all 71 locales. ARB meaning review is at 453 of 888.
+
+## Batch 71 · Correct reversed meanings in chunk 6 locales
+
+Reviewed chunk 6 for nl, pa, pl, pt, ro, ru, si, sk, sl, sq, sr, sv, sw, ta, te, th, tr, uk, ur, uz, vi, zh and zh_Hant, and chunk 7 for af and ar. Corrected 40 strings. Verified all 71 locales. ARB meaning review is at 478 of 888.
+
+## Batch 72 · Correct provider and blocked-task wording in chunk 7
+
+Reviewed chunk 7 for az, be, bg, bn, bs, ca, cs, da, de, el, es, et, eu, fa, fi, fil, fr, gl, gu, hi, hr, hu, hy, id and is. Corrected 56 strings. Verified all 71 locales. ARB meaning review is at 503 of 888.
+
+## Batch 73 · Fix ICU repeat summaries in chunk 7 locales
+
+Reviewed chunk 7 for it, ja, ka, kk, kn, ko, ky, lt, lv, mk, ml, mn, mr, ms, nb, ne, nl, pa, pl, pt, ro, ru, si, sk and sl. Corrected 55 strings. Verified all 71 locales. ARB meaning review is at 528 of 888.
+
+## Batch 74 · Finish chunk 7 and start chunk 8
+
+Reviewed chunk 7 for sq, sr, sv, sw, ta, te, th, tr, uk, ur, uz, vi, zh and zh_Hant, and chunk 8 for af, ar, az, be, bg, bn, bs, ca, cs, da and de. Corrected 52 strings. Verified all 71 locales. ARB meaning review is at 553 of 888.
+
+## Batch 75 · Correct recall and mature terminology in chunk 8
+
+Reviewed chunk 8 for el, es, et, eu, fa, fi, fil, fr, gl, gu, hi, hr, hu, hy, id, is, it, ja, ka, kk, kn, ko, ky, lt and lv. Corrected 89 strings. Verified all 71 locales. ARB meaning review is at 578 of 888.
+
+## Batch 76 · Correct duplicate and save wording in chunk 8
+
+Reviewed chunk 8 for mk, ml, mn, mr, ms, nb, ne, nl, pa, pl, pt, ro, ru, si, sk, sl, sq, sr, sv, sw, ta, te, th, tr and uk. Corrected 133 strings. Verified all 71 locales. ARB meaning review is at 603 of 888.
+
+## Batch 77 · Finish chunk 8 and start chunk 9
+
+Reviewed chunk 8 for ur, uz, vi, zh and zh_Hant, and chunk 9 for af, ar, az, be, bg, bn, bs, ca, cs, da, de, el, en, es, et, eu, fa, fi, fil and fr. Corrected 71 strings. Verified all 71 locales. ARB meaning review is at 628 of 888.
+
+## Batch 78 · Correct answered-card wording in chunk 9
+
+Reviewed chunk 9 for gl, gu, hi, hr, hu, hy, id, is, it, ja, ka, kk, kn, ko, ky, lt, lv, mk, ml, mn, mr, ms, nb, ne and nl. Corrected 21 strings. Verified all 71 locales. ARB meaning review is at 653 of 888.
+
+## Batch 79 · Finish chunk 9 and start chunk 10
+
+Reviewed chunk 9 for pa, pl, pt, ro, ru, si, sk, sl, sq, sr, sv, sw, ta, te, th, tr, uk, ur, uz, vi, zh and zh_Hant, and chunk 10 for af, ar and az. Corrected 39 strings. Verified all 71 locales. ARB meaning review is at 678 of 888.
+
+## Batch 80 · Restore external option names in chunk 10
+
+Reviewed chunk 10 for be, bg, bn, bs, ca, cs, da, de, el, en, es, et, eu, fa, fi, fil, fr, gl, gu, hi, hr, hu, hy, id and is. Corrected 76 strings. Verified all 71 locales. ARB meaning review is at 703 of 888.
+
+## Batch 81 · Correct highlight-color wording in chunk 10
+
+Reviewed chunk 10 for it, ja, ka, kk, kn, ko, ky, lt, lv, mk, ml, mn, mr, ms, nb, ne, nl, pa, pl, pt, ro, ru, si, sk and sl. Corrected 78 strings. Verified all 71 locales. ARB meaning review is at 728 of 888.
+
+## Batch 82 · Finish chunk 10 and start chunk 11
+
+Reviewed chunk 10 for sq, sr, sv, sw, ta, te, th, tr, uk, ur, uz, vi, zh and zh_Hant, and chunk 11 for af, ar, az, be, bg, bn, bs, ca, cs, da and de. Corrected 68 strings. Verified all 71 locales. ARB meaning review is at 753 of 888.
+
+## Batch 83 · Correct free-space and deck terminology in chunk 11
+
+Reviewed chunk 11 for el, en, es, et, eu, fa, fi, fil, fr, gl, gu, hi, hr, hu, hy, id, is, it, ja, ka, kk, kn, ko, ky and lt. Corrected 156 strings. Verified all 71 locales. ARB meaning review is at 778 of 888.
+
+## Batch 84 · Correct game and reminder wording in chunk 11
+
+Reviewed chunk 11 for lv, mk, ml, mn, mr, ms, nb, ne, nl, pa, pl, pt, ro, ru, si, sk, sl, sq, sr, sv, sw, ta, te, th and tr. Corrected 115 strings. Verified all 71 locales. ARB meaning review is at 803 of 888.
+
+## Batch 85 · Finish chunk 11 and start chunk 12
+
+Reviewed chunk 11 for uk, ur, uz, vi, zh and zh_Hant, and chunk 12 for af, ar, az, be, bg, bn, bs, ca, cs, da, de, el, en, es, et, eu, fa, fi and fil. Corrected 126 strings. Verified all 71 locales. ARB meaning review is at 828 of 888.
+
+## Batch 86 · Correct sharing and phrase wording in chunk 12
+
+Reviewed chunk 12 for fr, gl, gu, hi, hr, hu, hy, id, is, it, ja, ka, kk, kn, ko, ky, lt, lv, mk, ml, mn, mr, ms, nb and ne. Corrected 94 strings. Verified all 71 locales. ARB meaning review is at 853 of 888.
+
+## Batch 87 · Correct phrase and advanced wording in chunk 12
+
+Reviewed chunk 12 for nl, pa, pl, pt, ro, ru, si, sk, sl, sq, sr, sv, sw, ta, te, th, tr and uk. Corrected 72 strings. Verified all 71 locales. ARB meaning review is at 871 of 888.
+
+## Batch 88 · Complete ARB meaning review
+
+Reviewed chunk 12 for ur, uz, vi, zh and zh_Hant, and English source chunks 13-24. Corrected 60 strings. Verified all 71 locales. ARB meaning review is complete at 888 of 888. No native speaker has reviewed these words.
+
+## Batch 89 · Start packs/hand meaning review (Priority 2)
+
+ARB review is complete at 888 of 888, so review moved to packs/hand
+(2,864 chunks of 128 records across 728 CSV files; 40 chunks were already
+recorded). Reviewed in alphabetical order: abstract_new_1, adj_new_1 and
+animals_new_1 in full, b1 and b2 in full (2 chunks each), and b3 chunk 1.
+Corrected 22 cells. packs/hand meaning review is at 48 of 2,864 chunks.
+Resume at b3 chunk 2. No native speaker has reviewed these words.
+
+## Batch 89 · Start packs/hand meaning review
+
+Reviewed the first 50 pending packs/hand chunks (4,896 rows) and corrected 66 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 90 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,249 rows) and corrected 40 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 91 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,663 rows) and corrected 5 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 92 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,096 rows) and corrected 16 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 93 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (3,862 rows) and corrected 229 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 94 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,420 rows) and corrected 2,217 truncated compound strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 95 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks and corrected 1,091 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 96 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (4,385 rows) and corrected 76 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 97 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks and corrected 187 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 98 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,558 rows) and corrected 184 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 99 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (4,259 rows) and corrected 530 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 100 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (4,908 rows) and corrected 208 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 101 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (4,295 rows) and corrected 241 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 102 · Normalize reviewed.tsv to run.py format
+
+Rewrote packs/hand review marks as the 3-column path/chunk/sha256_12 format tool/audit/run.py parses (the previous 4-column marks crashed it), with fingerprints recomputed over current reviewed content. No strings changed. No native speaker has reviewed these words.
+
+## Batch 103 · Re-review stale fr ARB chunks 6 and 10
+
+Meaning re-reviewed both chunks against app_en.arb after their fingerprints went stale; no clear errors found, fingerprints refreshed. No native speaker has reviewed these words.
+
+## Batch 102 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,000 rows) and corrected 49 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 103 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,810 rows) and corrected 18 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 104 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,289 rows) and corrected 6 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 105 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,089 rows) and corrected 34 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 106 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,959 rows) and corrected 321 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 107 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,716 rows) and corrected 153 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 108 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,956 rows) and corrected 200 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 109 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 101 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 110 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 62 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 111 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,956 rows) and corrected 93 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 112 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 114 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 113 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 140 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 114 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,956 rows) and corrected 175 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 115 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 92 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 116 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 61 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 117 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,956 rows) and corrected 100 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 118 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 79 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 119 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 92 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 120 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,956 rows) and corrected 82 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 121 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 83 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 122 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 139 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 123 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,956 rows) and corrected 168 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 124 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 196 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 125 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 201 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 126 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,956 rows) and corrected 142 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Independent re-review of mr/ms/mt/my chunks
+
+Re-reviewed 50 packs/hand chunks (6,067 rows) independently and corrected 4 strings the parallel batch missed. No native speaker has reviewed these words.
+
+## Batch 127 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 177 strings. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 128 · Review packs/hand chunks (pt deferred)
+
+Reviewed 35 packs/hand chunks and corrected 153 strings. The 15 lang_pt.csv chunks were deferred for re-review as Brazilian Portuguese (pt = pt-BR in lib/l10n/languages.json; pt_PT is the European variant), so no European-Portuguese conversions were applied. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 129 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,956 rows) and corrected 176 strings. pt was reviewed strictly as Brazilian Portuguese per lib/l10n/languages.json. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 130 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 50 strings. Language definitions were checked in lib/l10n/languages.json first; sn/so dialect and register remain UNKNOWN and were reviewed conservatively. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 131 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 59 strings. Language definitions were checked first; so/su dialect and register remain UNKNOWN and were reviewed conservatively. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 132 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,956 rows) and corrected 233 strings. Language definitions were checked first and web sources were cross-checked where needed; su dialect/register remain UNKNOWN. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 133 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 111 strings. Language definitions were checked first; tg/tk identities and scripts were verified from multiple sources and no dialect was assumed. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 134 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 139 strings. Language definitions were checked first; tk/tl/tt identities and scripts were verified from multiple sources and dialect/register remain UNKNOWN. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 135 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (5,955 rows) and corrected 74 strings. Language definitions were checked first; tt/ug identities and scripts were verified from multiple sources and dialect/register remain UNKNOWN. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 136 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 118 strings. Language definitions were checked first; xh/yo identities and scripts were verified from multiple sources and dialect/register remain UNKNOWN. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 137 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks (6,067 rows) and corrected 151 strings. Language definitions were checked first; yue project dialect/script/register remain UNKNOWN and were reviewed conservatively. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 138 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks and corrected 194 strings. Language definitions were checked first; zu dialect/register remain UNKNOWN. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Independent re-review of yo/yue/zh-CN/zh chunks (Batch 137)
+
+Re-reviewed 50 packs/hand chunks (6,067 rows) independently and corrected 1 string the parallel batch missed (yo count: ka -> kà, verified against multiple Yoruba references; ka is only the pre-object form). yue and zh-CN/zh had no clear errors under conservative criteria; yo/yue dialect and register remain UNKNOWN (not defined in lib/l10n/languages.json), zh is Simplified Hans. Refreshed the 50 chunk digests in tool/audit/reviewed.tsv to post-fix content. No native speaker has reviewed these words.
+
+## Batch 139 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks and corrected 271 strings. Language definitions were checked first and web sources were cross-checked where needed. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 140 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks and corrected 909 strings. Language definitions were checked first; pt phrases were verified as Brazilian Portuguese per languages.json. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 141 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks and corrected 650 strings. Language definitions were checked first; pt phrases were verified as Brazilian Portuguese per languages.json. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 142 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks and corrected 482 strings. Language definitions were checked first; pt phrases were verified as Brazilian Portuguese per languages.json. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 143 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks and corrected 85 strings. Language definitions were checked first and web sources were cross-checked where needed. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 144 · Review next 50 packs/hand chunks
+
+Reviewed 50 more packs/hand chunks and corrected 1356 strings. Language definitions were checked first and web sources were cross-checked where needed. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Batch 145 · Review final 47 packs/hand chunks — packs/hand complete
+
+Reviewed the final 47 packs/hand chunks (zh_Hant Taiwan usage) and corrected 371 strings. packs/hand audit is now complete. Language definitions were checked first and Taiwan MOE cross-strait tables were consulted. Verified all 71 locales. No native speaker has reviewed these words.
+
+## Independent final verification (Batch 145 re-review)
+
+Re-reviewed the final 47 packs/hand chunks (5,409 zh_Hant rows) independently: no simplified characters and no other clear errors under conservative criteria; corrected 2 strings the parallel batch missed (yogurt: 酸奶 -> 優格, Taiwan usage, consistent with yogurt drink 優格飲料 in the same file). Normalized tool/audit/reviewed.tsv to the 3-column format tool/audit/run.py expects and refreshed 1,437 chunk digests that had been recorded pre-fix to post-fix content, so every mark now binds to the reviewed content. ARB 888/888 and packs/hand 2,872/2,872. No native speaker has reviewed these words.

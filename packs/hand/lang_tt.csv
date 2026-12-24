@@ -139,7 +139,7 @@ home.cooking_tools,blender,
 home.cooking_tools,strainer,
 home.cooking_tools,apron,
 home.doors_windows,door,ишек
-home.doors_windows,window,тәрәз
+home.doors_windows,window,тәрәзә
 home.doors_windows,handle,
 home.doors_windows,lock,йозак
 home.doors_windows,key,ачкыч
@@ -347,7 +347,7 @@ life.personal_care,beard,
 life.personal_care,clean hands,
 life.personal_care,hygiene,
 life.personal_care,mirror,
-life.medical,medicine,медицина
+life.medical,medicine,дару
 life.medical,tablet,
 life.medical,syrup,
 life.medical,injection,
@@ -359,7 +359,7 @@ life.medical,cold,
 life.medical,headache,баш авыртуы
 life.medical,stomachache,
 life.medical,toothache,
-life.medical,pain,авыртү
+life.medical,pain,авырту
 life.medical,wound,җәрәхәт
 life.medical,first aid,
 life.medical,ambulance,
@@ -739,7 +739,7 @@ study.verbs_motion,pull,тарту
 study.verbs_mind,think,уйлау
 study.verbs_mind,know,белү
 study.verbs_mind,understand,аңлау
-study.verbs_mind,remember,исеңдә тоту
+study.verbs_mind,remember,хәтерләү
 study.verbs_mind,forget,
 study.verbs_mind,believe,ышану
 study.verbs_mind,decide,карар кылу
@@ -958,7 +958,7 @@ world.geography,desert,чүл
 world.geography,forest,урман
 world.geography,plain,
 world.geography,plateau,
-world.geography,coast,ярлар
+world.geography,coast,яр
 world.geography,beach,
 world.geography,waterfall,шарлавык
 world.geography,volcano,
@@ -990,7 +990,7 @@ world.water_sea,anchor,
 world.water_sea,lighthouse,
 world.water_sea,shell,
 world.water_sea,coral,
-world.water_sea,sand,комлык
+world.water_sea,sand,ком
 world.water_sea,deep,тирән
 world.water_sea,shallow,
 world.water_sea,drop,
@@ -1401,7 +1401,7 @@ world.wild_animals,leopard,
 world.wild_animals,rhinoceros,
 world.wild_animals,hippopotamus,
 world.wild_animals,crocodile,
-world.wild_animals,snake,еланчык
+world.wild_animals,snake,елан
 world.wild_animals,turtle,
 world.wild_animals,rabbit,куян
 world.wild_animals,squirrel,
@@ -1434,7 +1434,7 @@ world.farm_pets,cage,
 world.farm_pets,leash,
 world.birds_insects,bird,кош
 world.birds_insects,eagle,бөркет
-world.birds_insects,owl,байкош
+world.birds_insects,owl,ябалак
 world.birds_insects,sparrow,
 world.birds_insects,crow,
 world.birds_insects,falcon,
@@ -1590,7 +1590,7 @@ life.produce,radish,редис
 life.produce,beetroot,
 life.produce,pumpkin,ашкабак
 life.produce,lettuce,салат
-life.produce,coriander,киндер
+life.produce,coriander,кинза
 life.produce,parsley,петрушка
 life.produce,mint,мәтрүшкә
 life.produce,green chili,
@@ -1602,7 +1602,7 @@ life.spices_grains,turmeric,
 life.spices_grains,cinnamon,дарчин
 life.spices_grains,cardamom,
 life.spices_grains,clove,
-life.spices_grains,vinegar,сирка
+life.spices_grains,vinegar,серкә
 life.spices_grains,lentils,ясмык
 life.spices_grains,chickpeas,нут
 life.spices_grains,oats,

@@ -9,7 +9,9 @@ extension FlashcardsDuplicateDetection on FlashcardsRepository {
     String? deckId,
     String? excludeId,
   }) async {
-    final normalized = StudyRules.searchKey(front);
+    // The same function the SQL side runs. searchKey also strips
+    // punctuation, so comparing the two missed every front that has any.
+    final normalized = TextNormalizer.normalize(front);
     if (normalized.isEmpty) return const [];
 
     final query = _db.select(_db.flashcards)

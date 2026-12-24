@@ -249,8 +249,12 @@ class WordPack {
   };
 }
 
-/// Pack file code for an app language tag (pt-BR -> pt, zh-TW -> zh_Hant).
-String packCode(String tag) => tag == 'zh-TW' ? 'zh_Hant' : tag.split('-').first;
+// The code of a language lives in
+// lib/features/languages/domain/language_codes.dart, and only there. This
+// file used to fold every tag to its base language, which hid en-GB,
+// es-419, fr-CA and pt-PT from the picker and gave them base content. The
+// old topic packs still have no dialect files, so they ask for
+// `legacyPackCode` by name.
 
 /// The meaning of one learned word, in the learner's language, or null when none is known.
 ///

@@ -19,13 +19,15 @@ class DeckFileInfo {
 /// Reads the deck header from [text]; null when it is not this app's deck
 /// format (`future-os-deck` with a card list). The name is trimmed and
 /// capped at 80 characters, so a bad file can never make a huge title.
-DeckFileInfo? parseDeckFile(String text) {
+/// An empty name takes [fallbackName], which the caller localizes, because
+/// the result is stored as the deck's name.
+DeckFileInfo? parseDeckFile(String text, {required String fallbackName}) {
   try {
     final j = jsonDecode(text);
     if (j is! Map || j['format'] != 'future-os-deck' || j['cards'] is! List) return null;
     final name = '${j['name'] ?? ''}'.trim();
     return DeckFileInfo(
-      name: name.isEmpty ? 'Deck' : (name.length > 80 ? name.substring(0, 80) : name),
+      name: name.isEmpty ? fallbackName : (name.length > 80 ? name.substring(0, 80) : name),
       description: '${j['description'] ?? ''}',
       frontLang: _tag(j['frontLang']),
       backLang: _tag(j['backLang']),

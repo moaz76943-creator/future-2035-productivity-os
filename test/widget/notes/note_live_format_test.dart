@@ -1,4 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:future_os/app/localization/app_locales.dart';
 import 'package:future_os/features/notes/application/note_text.dart';
 import 'package:future_os/features/notes/presentation/note_editing_controller.dart';
 import 'package:material_ui/material_ui.dart';
@@ -12,6 +13,8 @@ void main() {
     c.onToggleCheckbox = (i) => toggled = i;
     await tester.pumpWidget(
       MaterialApp(
+        localizationsDelegates: AppLocales.delegates,
+        supportedLocales: AppLocales.locales,
         home: Scaffold(body: TextField(controller: c, maxLines: null)),
       ),
     );

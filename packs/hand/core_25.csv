@@ -27,7 +27,7 @@ study.core_verbs,delegate,delegieren,déléguer,delegar,delegare,delegar,deleger
 study.core_verbs,engineer,konstruieren,concevoir,diseñar,progettare,projetar,ontwerpen
 study.core_verbs,evaluate,auswerten,évaluer,evaluar,valutare,avaliar,evalueren
 study.core_verbs,forecast,vorhersagen,prévoir,pronosticar,prevedere,prever,voorspellen
-study.core_verbs,innovate,erneuern,innover,innovar,innovare,inovar,innoveren
+study.core_verbs,innovate,innovieren,innover,innovar,innovare,inovar,innoveren
 study.core_verbs,leverage,nutzen,exploiter,aprovechar,sfruttare,aproveitar,benutten
 study.core_verbs,optimize,optimieren,optimiser,optimizar,ottimizzare,otimizar,optimaliseren
 study.core_verbs,quantify,beziffern,quantifier,cuantificar,quantificare,quantificar,kwantificeren
@@ -35,7 +35,7 @@ study.core_verbs,validate,bestätigen,valider,validar,convalidare,validar,valide
 study.core_verbs,benchmark,vergleichen,comparer,comparar,confrontare,comparar,vergelijken
 study.core_verbs,calibrate,kalibrieren,calibrer,calibrar,calibrare,calibrar,kalibreren
 study.core_verbs,circulate,verbreiten,faire circuler,hacer circular,far circolare,fazer circular,verspreiden
-study.core_verbs,formalize,festlegen,formaliser,formalizar,formalizzare,formalizar,formaliseren
+study.core_verbs,formalize,formalisieren,formaliser,formalizar,formalizzare,formalizar,formaliseren
 study.core_verbs,formulate,formulieren,formuler,formular,formulare,formular,formuleren
 study.core_verbs,implement,umsetzen,mettre en œuvre,implementar,attuare,implementar,uitvoeren
 study.core_verbs,integrate,eingliedern,intégrer,integrar,integrare,integrar,integreren
@@ -48,13 +48,13 @@ study.core_verbs,coordinate,koordinieren,coordonner,coordinar,coordinare,coorden
 study.core_verbs,facilitate,erleichtern,faciliter,facilitar,facilitare,facilitar,faciliteren
 study.core_verbs,prioritize,priorisieren,prioriser,priorizar,dare priorità,priorizar,prioriteren
 study.core_verbs,streamline,vereinfachen,simplifier,simplificar,semplificare,simplificar,stroomlijnen
-study.core_verbs,synthesize,zusammenfassen,synthétiser,sintetizar,sintetizzare,sintetizar,samenvatten
+study.core_verbs,synthesize,synthetisieren,synthétiser,sintetizar,sintetizzare,sintetizar,synthetiseren
 study.core_verbs,disseminate,verbreiten,diffuser,difundir,diffondere,difundir,verspreiden
 study.core_verbs,investigate,untersuchen,enquêter,investigar,indagare,investigar,onderzoeken
 study.core_verbs,standardize,vereinheitlichen,standardiser,estandarizar,standardizzare,padronizar,standaardiseren
 study.polite_phrases,Sincerely,mit freundlichen Grüßen,cordialement,atentamente,distinti saluti,atenciosamente,met vriendelijke groet
 study.polite_phrases,certainly,gewiss,certainement,ciertamente,certamente,certamente,zeker
-life.greetings_manners,civil,höflich,civil,cortés,civile,civilizado,beleefd
+life.greetings_manners,civil,höflich,poli,cortés,cortese,civilizado,beleefd
 life.greetings_manners,reply,antworten,répondre,responder,rispondere,responder,antwoorden
 life.greetings_manners,speak,sprechen,parler,hablar,parlare,falar,spreken
 life.greetings_manners,answer,antworten,répondre,contestar,rispondere,responder,antwoorden
@@ -71,7 +71,7 @@ life.greetings_manners,cordial,herzlich,cordial,cordial,cordiale,cordial,harteli
 life.greetings_manners,inquire,sich erkundigen,se renseigner,preguntar,informarsi,perguntar,informeren
 life.greetings_manners,respect,Respekt,respect,respeto,rispetto,respeito,respect
 life.greetings_manners,respond,reagieren,réagir,responder,rispondere,responder,reageren
-life.greetings_manners,gracious,gnädig,gracieux,amable,garbato,gracioso,genadig
+life.greetings_manners,gracious,gnädig,bienveillant,amable,garbato,gentil,genadig
 life.greetings_manners,obliging,zuvorkommend,obligeant,servicial,compiacente,prestável,inschikkelijk
 life.greetings_manners,attentive,aufmerksam,attentionné,atento,attento,atencioso,attent
 life.greetings_manners,congenial,sympathisch,agréable,agradable,simpatico,agradável,aangenaam

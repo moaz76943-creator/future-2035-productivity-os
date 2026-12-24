@@ -27,7 +27,7 @@ phrases.shop_find,do you have this in blue,هل لديكم هذا باللون �
 phrases.shop_find,I am looking for a gift,أبحث عن هدية,Тражим поклон,Iščem darilo,Jeg leter etter en gave,Naghahanap ako ng regalo
 phrases.shop_price,how much is this,كم سعر هذا,Колико ово кошта,Koliko to stane,Hvor mye koster denne,Magkano ito
 phrases.shop_try,can I try this on,هل يمكنني تجربة هذا,Могу ли ово да пробам,Lahko to pomerim,Kan jeg prøve denne,Maaari ko bang isukat ito
-phrases.shop_try,do you have it in another color,هل لديكم لون آخر,Имате ли другу боју,Imate to v drugi barvi,Har dere den i en annen farge,May ibang kulay ba nito
+phrases.shop_try,do you have it in another color,هل لديكم هذا بلون آخر,Имате ли другу боју,Imate to v drugi barvi,Har dere den i en annen farge,May ibang kulay ba nito
 phrases.shop_pay,I will take these two,سآخذ هذين,Узимам ова два,Vzamem ta dva,Jeg tar disse to,Kukunin ko ang dalawang ito
 phrases.shop_pay,do you have a bag,هل لديكم كيس,Имате ли кесу,Imate vrečko,Har dere en pose,May supot po ba kayo
 phrases.shop_pay,could you wrap it as a gift,هل يمكنكم تغليفه كهدية,Можете ли то да упакујете као поклон,Lahko to zapakirate kot darilo,Kan dere pakke den inn som gave,Maaari po bang ibalot ito bilang regalo
@@ -36,7 +36,7 @@ phrases.eat_table,could we sit by the window,هل يمكننا الجلوس قر
 phrases.eat_table,we have a reservation,لدينا حجز,Имамо резервацију,Imamo rezervacijo,Vi har en reservasjon,May reserbasyon kami
 phrases.eat_order,I would like the soup,أريد الحساء,Молим супу,"Juho, prosim",Jeg vil gjerne ha suppen,Gusto ko po ng sabaw
 phrases.eat_order,is this dish spicy,هل هذا الطبق حار,Да ли је ово јело љуто,Je ta jed pekoča,Er denne retten sterk,Maanghang ba ang pagkaing ito
-phrases.eat_order,could I have it without onions,هل يمكن بدون بصل,Може ли без лука,Lahko brez čebule,Kan jeg få den uten løk,Maaari po bang walang sibuyas
+phrases.eat_order,could I have it without onions,هل يمكن تقديمه بدون بصل,Може ли без лука,Lahko brez čebule,Kan jeg få den uten løk,Maaari po bang walang sibuyas
 phrases.eat_diet,I am allergic to nuts,لدي حساسية من المكسرات,Имам алергију на орашасте плодове,Imam alergijo na oreščke,Jeg er allergisk mot nøtter,Allergic ako sa mani
 phrases.eat_diet,does it contain milk,هل يحتوي على حليب,Да ли садржи млеко,Ali vsebuje mleko,Inneholder den melk,May gatas ba ito
 phrases.eat_diet,I cannot eat anything with eggs,لا أستطيع تناول أي شيء فيه بيض,Не смем да једем ништа с јајима,Ne smem jesti ničesar z jajci,Jeg kan ikke spise noe med egg,Hindi ako puwedeng kumain ng may itlog
@@ -46,9 +46,9 @@ phrases.dir_ask,how far is it,كم المسافة إلى هناك,Колико �
 phrases.transport,"one ticket, please",تذكرة واحدة من فضلك,"Једну карту, молим","Eno vozovnico, prosim","En billett, takk",Isang tiket po
 phrases.transport,when does the next train leave,متى يغادر القطار التالي,Када полази следећи воз,Kdaj odpelje naslednji vlak,Når går neste tog,Kailan aalis ang susunod na tren
 phrases.transport,which platform does it leave from,من أي رصيف يغادر,Са ког перона полази,Iz katerega perona odpelje,Fra hvilket spor går det,Saang platform ito aalis
-phrases.transport,how many stops is it,كم عدد المحطات,Колико је станица,Koliko postaj je,Hvor mange stopp er det,Ilang hintuan pa
+phrases.transport,how many stops is it,كم محطة متبقية,Колико је станица,Koliko postaj je,Hvor mange stopp er det,Ilang hintuan pa
 phrases.airport,where is the check-in desk,أين مكتب تسجيل الوصول,Где је шалтер за пријаву,Kje je okence za prijavo,Hvor er innsjekkingsskranken,Nasaan ang check-in counter
-phrases.airport,I missed my connection,فاتتني رحلة الربط,Пропао ми је прикључни лет,Povezava mi je ušla,Jeg rakk ikke tilkoblingen,Hindi ko naabutan ang konektadong biyahe
+phrases.airport,I missed my connection,فاتتني رحلة الربط,Пропао ми је прикључни лет,Povezava mi je ušla,Jeg rakk ikke videreflyet mitt,Hindi ko naabutan ang kasunod kong biyahe
 phrases.hotel,I would like to check in,أريد تسجيل الوصول,Желим да се пријавим,Želim se prijaviti,Jeg vil gjerne sjekke inn,Gusto kong mag-check in
 phrases.hotel,what time is breakfast,متى يُقدَّم الإفطار,У колико сати је доручак,Ob kateri uri je zajtrk,Når er det frokost,Anong oras ang almusal
 phrases.hotel,the room is too noisy,الغرفة صاخبة جدًا,Соба је превише бучна,Soba je preglasna,Rommet er for bråkete,Masyadong maingay ang kuwarto
@@ -57,7 +57,7 @@ phrases.sights,can we take a photo here,هل يمكننا التصوير هنا,
 phrases.sights,what is the history of this place,ما تاريخ هذا المكان,Каква је историја овог места,Kakšna je zgodovina tega kraja,Hva er historien til dette stedet,Ano ang kasaysayan ng lugar na ito
 phrases.sights,where is the best view,أين أفضل إطلالة,Где је најлепши поглед,Kje je najlepši razgled,Hvor er den beste utsikten,Saan ang pinakamagandang tanawin
 phrases.office,I will send you the report,سأرسل لك التقرير,Послаћу вам извештај,Poročilo vam pošljem,Jeg sender dere rapporten,Ipapadala ko po sa inyo ang ulat
-phrases.office,I will get back to you today,سأعود إليك اليوم,Јавићу вам се данас,Danes se vam oglasim,Jeg kommer tilbake til dere i dag,Babalikan ko po kayo ngayong araw
+phrases.office,I will get back to you today,سأرد عليك اليوم,Јавићу вам се данас,Danes se vam oglasim,Jeg kommer tilbake til dere i dag,Babalikan ko po kayo ngayong araw
 phrases.office,please send it by tomorrow,يرجى إرساله بحلول الغد,"Пошаљите то до сутра, молим","Pošljite to do jutri, prosim","Send den innen i morgen, takk",Pakipadala po ito bago bukas
 phrases.meeting,can everyone see my screen,هل يرى الجميع شاشتي,Да ли сви виде мој екран,Ali vsi vidijo moj zaslon,Kan alle se skjermen min,Nakikita ba ng lahat ang screen ko
 phrases.meeting,I would like to add something,أود أن أضيف شيئًا,Желим нешто да додам,Želim nekaj dodati,Jeg vil gjerne legge til noe,May gusto po akong idagdag
@@ -76,7 +76,7 @@ phrases.emergency,someone is hurt,هناك شخص مصاب,Неко је пов�
 phrases.call,"hello, who is this",مرحبًا، من المتحدث,"Хало, ко је","Halo, kdo je","Hallo, hvem er det","Hello, sino ito"
 phrases.call,can I speak to the manager,هل يمكنني التحدث إلى المدير,Могу ли да разговарам с управником,Lahko govorim z vodjo,Kan jeg snakke med lederen,Maaari ko bang makausap ang manager
 phrases.call,please hold on a moment,انتظر لحظة من فضلك,"Сачекајте тренутак, молим","Počakajte trenutek, prosim","Vent et øyeblikk, takk",Sandali lang po
-phrases.call,could you call me back,هل يمكنك الاتصال بي لاحقًا,Можете ли да ме позовете назад,Lahko me pokličete nazaj,Kan dere ringe meg tilbake,Maaari po ba ninyo akong tawagan pabalik
+phrases.call,could you call me back,هل يمكنك معاودة الاتصال بي,Можете ли да ме позовете назад,Lahko me pokličete nazaj,Kan dere ringe meg tilbake,Maaari po ba ninyo akong tawagan pabalik
 phrases.message,I will call you later,سأتصل بك لاحقًا,Позваћу те касније,Pokličem te pozneje,Jeg ringer deg senere,Tatawagan kita mamaya
 phrases.message,thanks for your message,شكرًا على رسالتك,Хвала на поруци,Hvala za sporočilo,Takk for meldingen din,Salamat sa mensahe mo
 phrases.message,see you there,نلتقي هناك,Видимо се тамо,Se vidimo tam,Vi sees der,Magkita tayo roon
@@ -84,12 +84,12 @@ phrases.tech,the wi-fi is not working,شبكة الواي فاي لا تعمل,�
 phrases.tech,what is the wi-fi password,ما كلمة مرور الواي فاي,Која је лозинка за вај-фај,Kakšno je geslo za Wi-Fi,Hva er passordet til wifi,Ano ang password ng Wi-Fi
 phrases.tech,can you help me with this app,هل يمكنك مساعدتي في هذا التطبيق,Можете ли да ми помогнете са овом апликацијом,Mi lahko pomagate s to aplikacijo,Kan dere hjelpe meg med denne appen,Maaari po ba ninyo akong tulungan sa app na ito
 phrases.feel,I am a little nervous,أشعر بقليل من التوتر,Помало ме хвата трема,Imam malo treme,Jeg er litt nervøs,Medyo kinakabahan ako
-phrases.opinion,I think so too,أظن ذلك أيضًا,И ја тако мислим,Tudi jaz tako mislim,Det synes jeg også,Ganoon din ang akala ko
+phrases.opinion,I think so too,أظن ذلك أيضًا,И ја тако мислим,Tudi jaz tako mislim,Det synes jeg også,Ganoon din ang palagay ko
 phrases.opinion,I see it differently,أرى الأمر بشكل مختلف,Ја то видим другачије,Jaz to vidim drugače,Jeg ser det annerledes,Iba ang tingin ko rito
 phrases.friends,how was your weekend,كيف كانت عطلة نهاية أسبوعك,Како је прошао викенд,Kakšen je bil vikend,Hvordan var helgen din,Kumusta ang weekend mo
 phrases.friends,it is good to see you again,من الجيد رؤيتك مرة أخرى,Лепо је опет те видети,Lepo te je spet videti,Hyggelig å se deg igjen,Masaya akong makita ka ulit
 phrases.friends,let us catch up soon,لنلتقِ قريبًا ونتحدث,Чујмо се ускоро,Kmalu se spet slišimo,La oss snakke sammen snart,Mag-usap tayo ulit sa lalong madaling panahon
-phrases.invite,do you want to come,هل تريد أن تأتي,Хоћеш ли да дођеш,Ali greš zraven,Vil du være med,Gusto mo bang sumama
+phrases.invite,do you want to come,هل تريد أن تأتي,Хоћеш ли да дођеш,Ali želiš priti,Vil du være med,Gusto mo bang sumama
 phrases.invite,thank you for the invitation,شكرًا على الدعوة,Хвала на позиву,Hvala za povabilo,Takk for invitasjonen,Salamat sa imbitasyon
 phrases.invite,"I would love to, but I am busy",أود ذلك، لكن لدي ارتباط,"Радо бих, али имам обавезе","Z veseljem, a imam obveznosti","Gjerne, men jeg har andre planer","Gusto ko sana, pero may lakad ako"
 phrases.time_plans,what are you doing tomorrow,ماذا ستفعل غدًا,Шта радиш сутра,Kaj počneš jutri,Hva gjør du i morgen,Ano ang gagawin mo bukas

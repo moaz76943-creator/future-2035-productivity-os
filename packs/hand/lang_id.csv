@@ -39,7 +39,7 @@ home.house_rooms,staircase,tangga
 home.house_rooms,yard,halaman
 home.house_rooms,garden,kebun
 home.house_rooms,guest room,kamar tamu
-home.house_rooms,study room,ruang kerja
+home.house_rooms,study room,ruang belajar
 home.house_rooms,storeroom,gudang
 home.house_rooms,laundry room,ruang cuci
 home.house_rooms,entrance,pintu masuk
@@ -57,7 +57,7 @@ home.tools_repair,nail,paku
 home.tools_repair,screw,sekrup
 home.tools_repair,bolt,baut
 home.tools_repair,nut,mur
-home.tools_repair,ladder,tangga lipat
+home.tools_repair,ladder,tangga
 home.tools_repair,toolbox,kotak perkakas
 home.tools_repair,tape measure,meteran
 home.tools_repair,glue,lem
@@ -101,7 +101,7 @@ home.bedding_laundry,bed sheet,seprai
 home.bedding_laundry,mattress,kasur
 home.bedding_laundry,quilt,selimut tebal
 home.bedding_laundry,pillowcase,sarung bantal
-home.bedding_laundry,duvet,bed cover
+home.bedding_laundry,duvet,selimut tebal berisi
 home.bedding_laundry,detergent,deterjen
 home.bedding_laundry,washing machine,mesin cuci
 home.bedding_laundry,clothesline,tali jemuran
@@ -133,7 +133,7 @@ home.cooking_tools,tongs,penjepit makanan
 home.cooking_tools,peeler,pengupas
 home.cooking_tools,baking tray,loyang
 home.cooking_tools,lid,tutup panci
-home.cooking_tools,mortar and pestle,lumpang
+home.cooking_tools,mortar and pestle,lumpang dan alu
 home.cooking_tools,oven mitt,sarung tangan oven
 home.cooking_tools,blender,blender
 home.cooking_tools,strainer,saringan kecil
@@ -227,7 +227,7 @@ life.dairy_bakery,baked,dipanggang
 life.meat_fish,chicken,ayam
 life.meat_fish,beef,daging sapi
 life.meat_fish,lamb,daging domba
-life.meat_fish,mutton,daging kambing
+life.meat_fish,mutton,daging domba dewasa
 life.meat_fish,fish,ikan
 life.meat_fish,shrimp,udang
 life.meat_fish,tuna,tuna
@@ -278,7 +278,7 @@ life.cooking_methods,fry,menggoreng
 life.cooking_methods,bake,memanggang
 life.cooking_methods,grill,membakar
 life.cooking_methods,steam,mengukus
-life.cooking_methods,roast,menyangrai
+life.cooking_methods,roast,memanggang
 life.cooking_methods,stir,mengaduk
 life.cooking_methods,chop,mencincang
 life.cooking_methods,slice,mengiris
@@ -346,7 +346,7 @@ life.personal_care,haircut,potong rambut
 life.personal_care,beard,janggut
 life.personal_care,clean hands,tangan bersih
 life.personal_care,hygiene,kebersihan diri
-life.personal_care,mirror,cermin kamar mandi
+life.personal_care,mirror,cermin
 life.medical,medicine,obat
 life.medical,tablet,tablet obat
 life.medical,syrup,sirop
@@ -428,7 +428,7 @@ life.shopping,discount,diskon
 life.shopping,cash,uang tunai
 life.shopping,receipt,struk
 life.shopping,basket,keranjang
-life.shopping,shopping cart,kereta belanja
+life.shopping,shopping cart,troli belanja
 life.shopping,cashier,kasir
 life.shopping,customer,pelanggan
 life.shopping,seller,penjual
@@ -449,7 +449,7 @@ life.hobbies,drawing,menggambar
 life.hobbies,painting,melukis
 life.hobbies,photography,fotografi
 life.hobbies,gardening,berkebun
-life.hobbies,cooking,memasak sebagai hobi
+life.hobbies,cooking,memasak
 life.hobbies,fishing,memancing
 life.hobbies,hiking,mendaki
 life.hobbies,cycling,bersepeda
@@ -647,7 +647,7 @@ study.phone_comm,video call,panggilan video
 study.phone_comm,ring,berdering
 study.phone_comm,answer the phone,mengangkat telepon
 study.phone_comm,hang up,menutup telepon
-study.phone_comm,busy line,sibuk
+study.phone_comm,busy line,saluran sibuk
 study.phone_comm,wrong number,salah sambung
 study.phone_comm,speak slowly,bicaralah pelan-pelan
 study.phone_comm,repeat please,tolong ulangi
@@ -689,13 +689,13 @@ study.adverbs,yesterday,kemarin
 study.prepositions,in,di dalam
 study.prepositions,on,di atas
 study.prepositions,under,di bawah
-study.prepositions,above,di atas permukaan
+study.prepositions,above,di atas
 study.prepositions,between,di antara
 study.prepositions,behind,di belakang
 study.prepositions,in front of,di depan
 study.prepositions,next to,di samping
 study.prepositions,near,dekat
-study.prepositions,inside,di dalam ruangan
+study.prepositions,inside,di dalam
 study.prepositions,outside,di luar
 study.prepositions,with,dengan
 study.prepositions,without,tanpa
@@ -728,7 +728,7 @@ study.verbs_motion,go across,menyeberang
 study.verbs_motion,fall,jatuh
 study.verbs_motion,rise,naik
 study.verbs_motion,move,bergerak
-study.verbs_motion,travel,bepergian jauh
+study.verbs_motion,travel,bepergian
 study.verbs_motion,fly,terbang
 study.verbs_motion,swim,berenang
 study.verbs_motion,ride,menunggang
@@ -775,7 +775,7 @@ study.business,deadline,tenggat waktu
 study.business,budget,anggaran
 study.business,client,klien
 study.business,partner,mitra
-study.business,market,pasar perdagangan
+study.business,market,pasar
 study.business,product,produk
 study.business,service,layanan
 study.business,report,laporan
@@ -795,7 +795,7 @@ study.documents,envelope,amplop
 study.documents,stamp,stempel
 study.documents,copy,salinan
 study.documents,original,asli
-study.documents,application form,surat permohonan
+study.documents,application form,formulir permohonan
 study.documents,address,alamat
 study.documents,year of birth,tahun kelahiran
 study.documents,name,nama
@@ -813,7 +813,7 @@ study.media_news,newspaper,surat kabar
 study.media_news,magazine,majalah
 study.media_news,radio,radio
 study.media_news,television channel,saluran televisi
-study.media_news,headline,berita utama
+study.media_news,headline,judul berita
 study.media_news,article,artikel
 study.media_news,report,liputan
 study.media_news,journalist,wartawan
@@ -873,7 +873,7 @@ study.exams_study,diploma,ijazah
 study.exams_study,degree,gelar
 study.exams_study,scholarship,beasiswa
 study.exams_study,semester,semester
-study.exams_study,lecture,kuliah umum
+study.exams_study,lecture,kuliah
 study.exams_study,library,perpustakaan
 study.exams_study,student,mahasiswa
 study.exams_study,university,universitas
@@ -883,8 +883,8 @@ study.exams_study,knowledge,pengetahuan
 study.exams_study,concentrate,berkonsentrasi
 study.quantities,a lot,banyak
 study.quantities,a little,sedikit
-study.quantities,many,banyak sekali
-study.quantities,few,beberapa sedikit
+study.quantities,many,banyak
+study.quantities,few,sedikit
 study.quantities,some,beberapa
 study.quantities,all,semua
 study.quantities,none,tidak ada
@@ -895,7 +895,7 @@ study.quantities,pair,pasang
 study.quantities,dozen,lusin
 study.quantities,hundred,seratus
 study.quantities,thousand,seribu
-study.quantities,million,juta
+study.quantities,million,sejuta
 study.quantities,kilogram,kilogram
 study.quantities,gram,gram
 study.quantities,liter,liter
@@ -958,8 +958,8 @@ world.geography,desert,gurun
 world.geography,forest,hutan
 world.geography,plain,dataran
 world.geography,plateau,dataran tinggi
-world.geography,coast,pantai
-world.geography,beach,pesisir
+world.geography,coast,pesisir
+world.geography,beach,pantai
 world.geography,waterfall,air terjun
 world.geography,volcano,gunung berapi
 world.geography,cave,gua
@@ -988,7 +988,7 @@ world.water_sea,ship,kapal
 world.water_sea,sail,layar
 world.water_sea,anchor,jangkar
 world.water_sea,lighthouse,mercusuar
-world.water_sea,shell,kerang
+world.water_sea,shell,cangkang kerang
 world.water_sea,coral,karang
 world.water_sea,sand,pasir
 world.water_sea,deep,dalam
@@ -1050,14 +1050,14 @@ world.plants_trees,banana tree,pohon pisang
 world.plants_trees,bloom,mekar
 world.plants_trees,grow,tumbuh
 world.plants_trees,plant,menanam
-world.farm,farm,pertanian
+world.farm,farm,lahan pertanian
 world.farm,farmer,petani
 world.farm,field,ladang
-world.farm,crop,hasil panen
-world.farm,harvest,musim panen
+world.farm,crop,tanaman pertanian
+world.farm,harvest,panen
 world.farm,plow,bajak
 world.farm,tractor,traktor
-world.farm,barn,lumbung
+world.farm,barn,gudang peternakan
 world.farm,irrigation,irigasi
 world.farm,wheat,gandum
 world.farm,rice,padi
@@ -1125,24 +1125,24 @@ world.environment,garbage,sampah
 world.buildings_places,house,rumah
 world.buildings_places,apartment,apartemen
 world.buildings_places,building,gedung
-world.buildings_places,school,sekolah dasar
+world.buildings_places,school,sekolah
 world.buildings_places,hospital,rumah sakit
 world.buildings_places,mosque,masjid
-world.buildings_places,library,perpustakaan umum
+world.buildings_places,library,perpustakaan
 world.buildings_places,post office,kantor pos
 world.buildings_places,police station,kantor polisi
 world.buildings_places,fire station,pos pemadam kebakaran
-world.buildings_places,market place,pasar tradisional
+world.buildings_places,market place,pasar
 world.buildings_places,park,taman
 world.buildings_places,museum,museum
 world.buildings_places,stadium,stadion
 world.buildings_places,factory,pabrik
-world.buildings_places,bakery,toko roti di sudut jalan
-world.buildings_places,pharmacy,apotek lingkungan
-world.buildings_places,university,kampus
+world.buildings_places,bakery,toko roti
+world.buildings_places,pharmacy,apotek
+world.buildings_places,university,universitas
 world.buildings_places,bridge,jembatan
 world.buildings_places,tower,menara
-world.buildings_places,castle,benteng
+world.buildings_places,castle,kastel
 world.buildings_places,village,desa
 world.buildings_places,city,kota
 world.buildings_places,street,jalan
@@ -1196,7 +1196,7 @@ world.airport,round trip,pulang pergi
 world.airport,terminal,terminal
 world.hotel_tourism,hotel,hotel
 world.hotel_tourism,room,kamar hotel
-world.hotel_tourism,reception,resepsionis
+world.hotel_tourism,reception,bagian resepsi
 world.hotel_tourism,reservation,pemesanan kamar
 world.hotel_tourism,key card,kartu kunci
 world.hotel_tourism,breakfast included,termasuk sarapan
@@ -1205,9 +1205,9 @@ world.hotel_tourism,guide,pemandu
 world.hotel_tourism,tour,tur
 world.hotel_tourism,souvenir,suvenir
 world.hotel_tourism,postcard,kartu pos
-world.hotel_tourism,sightseeing,tempat wisata
-world.hotel_tourism,camera,kamera perjalanan
-world.hotel_tourism,map,peta kota
+world.hotel_tourism,sightseeing,jalan-jalan wisata
+world.hotel_tourism,camera,kamera
+world.hotel_tourism,map,peta
 world.hotel_tourism,vacation,liburan
 world.hotel_tourism,check out,keluar hotel
 world.hotel_tourism,room for one,kamar untuk satu orang
@@ -1243,12 +1243,12 @@ world.sports_fitness,sweat,keringat
 world.sports_fitness,warm up,pemanasan
 world.sports_fitness,fit,bugar
 world.professions,doctor,dokter
-world.professions,teacher,guru profesi
+world.professions,teacher,guru
 world.professions,engineer,insinyur
-world.professions,farmer,petani desa
+world.professions,farmer,petani
 world.professions,driver,sopir
 world.professions,pilot,pilot pesawat
-world.professions,nurse,perawat rumah sakit
+world.professions,nurse,perawat
 world.professions,lawyer,pengacara
 world.professions,judge,hakim
 world.professions,police officer,polisi
@@ -1322,7 +1322,7 @@ world.directions,down,bawah
 world.directions,here,sini
 world.directions,there,sana
 world.directions,far,jauh
-world.directions,near,dekat sekali
+world.directions,near,dekat
 world.directions,corner,sudut
 world.directions,intersection,persimpangan
 world.directions,turn left,belok kiri
@@ -1437,7 +1437,7 @@ world.birds_insects,eagle,elang
 world.birds_insects,owl,burung hantu
 world.birds_insects,sparrow,burung gereja
 world.birds_insects,crow,gagak
-world.birds_insects,falcon,rajawali
+world.birds_insects,falcon,burung alap-alap
 world.birds_insects,peacock,merak
 world.birds_insects,swan,angsa putih
 world.birds_insects,ostrich,burung unta
@@ -1468,7 +1468,7 @@ world.sea_life,crab animal,kepiting laut
 world.sea_life,lobster,lobster
 world.sea_life,seal,anjing laut
 world.sea_life,turtle sea,penyu
-world.sea_life,clam,tiram
+world.sea_life,clam,kerang
 world.sea_life,seaweed,rumput laut
 world.sea_life,fin,sirip
 world.sea_life,scales,sisik
@@ -1491,7 +1491,7 @@ life.body_health,throat,tenggorokan
 life.body_health,lung,paru-paru
 life.body_health,kidney,ginjal
 life.body_health,spine,tulang belakang
-life.body_health,vein,pembuluh darah
+life.body_health,vein,pembuluh balik
 life.body_health,tear,air mata
 life.body_health,voice,suara
 life.relationships,man,laki-laki
@@ -1536,7 +1536,7 @@ study.verbs_daily,break,memecahkan
 study.verbs_daily,fix,memperbaiki
 study.verbs_daily,cut,memotong
 study.verbs_daily,wash,mencuci
-study.verbs_daily,cook meal,menyiapkan makanan
+study.verbs_daily,cook meal,memasak makanan
 study.verbs_daily,eat,makan
 study.verbs_daily,drink,minum
 study.verbs_daily,sleep,tidur
@@ -1544,7 +1544,7 @@ study.verbs_daily,wake up,bangun
 study.verbs_daily,wear,memakai
 study.verbs_daily,open,membuka
 study.verbs_daily,close,menutup
-study.verbs_daily,buy,berbelanja
+study.verbs_daily,buy,membeli
 study.verbs_daily,pay for,membayar untuk
 study.verbs_daily,meet,bertemu
 study.verbs_daily,visit,mengunjungi
@@ -1604,13 +1604,13 @@ life.spices_grains,cardamom,kapulaga
 life.spices_grains,clove,cengkih
 life.spices_grains,vinegar,cuka
 life.spices_grains,lentils,lentil
-life.spices_grains,chickpeas,buncis kabuli
+life.spices_grains,chickpeas,kacang arab
 life.spices_grains,oats,gandum oat
 life.spices_grains,semolina,semolina
 life.spices_grains,yeast,ragi
 life.spices_grains,baking powder,baking powder
 life.spices_grains,sesame,wijen
-life.spices_grains,saffron spice,kunyit safron
+life.spices_grains,saffron spice,safron
 life.spices_grains,ginger root,jahe
 life.spices_grains,garlic clove,siung bawang putih
 life.spices_grains,cooking oil,minyak goreng
@@ -1654,7 +1654,7 @@ home.house_rooms,terrace,teras atas
 home.house_rooms,porch,beranda
 home.house_rooms,courtyard,halaman dalam
 home.house_rooms,pantry,lemari makanan
-home.house_rooms,stairs,anak tangga
+home.house_rooms,stairs,tangga
 home.house_rooms,chimney,cerobong asap
 home.house_rooms,fence,pagar
 home.tools_repair,paint,cat
@@ -1692,7 +1692,7 @@ home.electronics,turn off,mematikan
 home.electronics,charge,mengisi daya
 home.electronics,plug in,mencolokkan
 life.drinks,cup of tea,secangkir teh
-life.drinks,cup of water,segelas air
+life.drinks,cup of water,secangkir air
 life.drinks,glass,gelas
 life.drinks,bottle,botol
 life.drinks,jug,kendi
@@ -1722,7 +1722,7 @@ life.dairy_bakery,crust,kulit roti
 life.meat_fish,rice and chicken,nasi ayam
 life.meat_fish,fish curry,kari ikan
 life.meat_fish,chicken breast,dada ayam
-life.meat_fish,goat meat,daging kambing muda
+life.meat_fish,goat meat,daging kambing
 life.meat_fish,sausage,sosis
 life.meat_fish,fresh meat,daging segar
 life.meat_fish,fishing net,jaring ikan
@@ -1806,5 +1806,5 @@ life.hobbies,pottery,kerajinan tembikar
 life.hobbies,woodwork,pertukangan kayu
 life.hobbies,storytelling,mendongeng
 life.hobbies,learning languages,belajar bahasa
-life.hobbies,memorizing,menghafal hobi
+life.hobbies,memorizing,menghafal
 life.hobbies,exploring,menjelajah

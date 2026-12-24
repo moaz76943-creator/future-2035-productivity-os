@@ -143,7 +143,7 @@ extension _GameSummary on _CardGameScreenState {
     final ok = await GameShareCard.share(
       text: text,
       title: game,
-      score: '$percent%',
+      score: l10n.percentValue(percent),
       detail: '${result.right}/${result.total}',
       accent: _hue.a,
       medal: level == null ? null : gameLevelColor(level),

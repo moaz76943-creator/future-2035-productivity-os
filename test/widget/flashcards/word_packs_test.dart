@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:future_os/features/flashcards/data/flashcards_repository.dart';
 import 'package:future_os/features/flashcards/data/word_packs.dart';
+import 'package:future_os/features/languages/domain/language_codes.dart';
 import 'package:future_os/features/flashcards/presentation/widgets/word_packs_sheet.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -91,8 +92,10 @@ void main() {
     });
     expect(p.branch('a.b'), {'a.b.x': 'x'});
     expect(WordPack.parse('[]').items, isEmpty);
-    expect(packCode('pt-BR'), 'pt');
-    expect(packCode('zh-TW'), 'zh_Hant');
+    // Only the old topic packs fold a variety to its base, and by name.
+    expect(legacyPackCode('pt-BR'), 'pt');
+    expect(legacyPackCode('zh-TW'), 'zh_Hant');
+    expect(contentCodeForTag('en-GB'), 'en_GB');
   });
 
   test('converted packs: concept keys, Arabic fallback and topics without names', () {
@@ -117,7 +120,9 @@ void main() {
       overrides: [wordPackSourceProvider.overrideWithValue(packs)],
     );
     await settle(tester);
-    await tester.tap(find.byKey(const Key('wordPacksLanguage')));
+    // 81 varieties: German is below the fold now, so search for it the way
+    // a person would instead of assuming the whole list is on screen.
+    await tester.enterText(find.byKey(const Key('wordPacksLanguage')), 'Deutsch');
     await settle(tester);
     await tester.tap(find.text('Deutsch').last);
     await settle(tester);
@@ -146,7 +151,9 @@ void main() {
       overrides: [wordPackSourceProvider.overrideWithValue(packs)],
     );
     await settle(tester);
-    await tester.tap(find.byKey(const Key('wordPacksLanguage')));
+    // 81 varieties: German is below the fold now, so search for it the way
+    // a person would instead of assuming the whole list is on screen.
+    await tester.enterText(find.byKey(const Key('wordPacksLanguage')), 'Deutsch');
     await settle(tester);
     await tester.tap(find.text('Deutsch').last);
     await settle(tester);
@@ -216,6 +223,25 @@ void main() {
     await closeEnv(tester, env);
   });
 
+  testWidgets('every variety is offered, not one per base language', (tester) async {
+    // Step 0's acceptance: the picker used to deduplicate by base code, so
+    // British English could be registered and still appear nowhere.
+    final env = TestEnv();
+    await pumpScreen(
+      tester,
+      const Scaffold(body: WordPacksSheet(back: 'de')),
+      env: env,
+      overrides: [wordPackSourceProvider.overrideWithValue(_Packs())],
+    );
+    await settle(tester);
+    await tester.enterText(find.byKey(const Key('wordPacksLanguage')), 'English');
+    await settle(tester);
+    for (final tag in ['en', 'en-GB', 'en-US', 'en-AU']) {
+      expect(find.byKey(Key('wordLang_$tag')), findsOneWidget, reason: tag);
+    }
+    await closeEnv(tester, env);
+  });
+
   testWidgets('the pair bar swaps the learned and the meaning language in one tap', (tester) async {
     final env = TestEnv();
     await pumpScreen(
@@ -260,7 +286,9 @@ void main() {
       overrides: [wordPackSourceProvider.overrideWithValue(_WithPhrases(phrases: false))],
     );
     await settle(tester);
-    await tester.tap(find.byKey(const Key('wordPacksLanguage')));
+    // 81 varieties: German is below the fold now, so search for it the way
+    // a person would instead of assuming the whole list is on screen.
+    await tester.enterText(find.byKey(const Key('wordPacksLanguage')), 'Deutsch');
     await settle(tester);
     await tester.tap(find.text('Deutsch').last);
     await settle(tester);
@@ -280,7 +308,9 @@ void main() {
       overrides: [wordPackSourceProvider.overrideWithValue(_WithPhrases(phrases: true))],
     );
     await settle(tester);
-    await tester.tap(find.byKey(const Key('wordPacksLanguage')));
+    // 81 varieties: German is below the fold now, so search for it the way
+    // a person would instead of assuming the whole list is on screen.
+    await tester.enterText(find.byKey(const Key('wordPacksLanguage')), 'Deutsch');
     await settle(tester);
     await tester.tap(find.text('Deutsch').last);
     await settle(tester);

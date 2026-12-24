@@ -30,7 +30,7 @@ phrases.weather,it is really humid today,الرطوبة عالية اليوم,Dz
 phrases.weather,there is thick fog outside,ضباب كثيف في الخارج,Na dworze jest gęsta mgła,Dışarıda yoğun sis var,На вулиці густий туман,Venku je hustá mlha,Det är tjock dimma ute
 phrases.weather,it is snowing heavily,الثلج يتساقط بغزارة,Pada obfity śnieg,Yoğun kar yağıyor,Іде сильний сніг,Hustě sněží,Det snöar kraftigt
 phrases.weather,there is a storm coming,عاصفة قادمة,Nadciąga burza,Fırtına yaklaşıyor,Насувається буря,Blíží se bouřka,Ett oväder är på väg
-phrases.weather,let us stay indoors today,لنبقَ في الداخل اليوم,Zostańmy dziś w domu,Bugün evde kalalım,Давай сьогодні залишимося вдома,Zůstaňme dnes doma,Låt oss stanna inne i dag
+phrases.weather,let us stay indoors today,لنبقَ في الداخل اليوم,Zostańmy dziś w domu,Bugün evde kalalım,Давай сьогодні залишимося в приміщенні,Zůstaňme dnes uvnitř,Låt oss stanna inne i dag
 phrases.eat_order,could we get some water,هل يمكن أن نحصل على بعض الماء,Czy możemy prosić o wodę,Biraz su alabilir miyiz,Можна нам води,Mohli bychom dostat vodu,Kan vi få lite vatten
 phrases.eat_order,are you ready to order,هل أنتم مستعدون للطلب,Czy są państwo gotowi zamówić,Sipariş vermeye hazır mısınız,Ви готові замовляти,Jste připraveni objednat,Är ni redo att beställa
 phrases.eat_bill,can we split the bill,هل يمكننا تقسيم الحساب,Czy możemy zapłacić osobno,Hesabı bölebilir miyiz,Можна розрахуватися окремо,Můžeme platit zvlášť,Kan vi dela notan
@@ -42,7 +42,7 @@ phrases.shop_find,this is out of stock,نفدت الكمية من هذا الم�
 phrases.shop_find,where is the dairy aisle,أين قسم الألبان,Gdzie jest dział nabiałowy,Süt ürünleri reyonu nerede,Де відділ молочних продуктів,Kde je oddělení mléčných výrobků,Var finns mejeriavdelningen
 phrases.shop_find,check the expiration date,تحقق من تاريخ الصلاحية,Sprawdź datę ważności,Son kullanma tarihine bak,Перевір термін придатності,Zkontroluj datum spotřeby,Kolla bäst före-datumet
 phrases.shop_find,is this fruit fresh,هل هذه الفاكهة طازجة,Czy te owoce są świeże,Bu meyve taze mi,Ці фрукти свіжі,Je tohle ovoce čerstvé,Är den här frukten färsk
-phrases.shop_find,where is the bakery section,أين قسم المخبوزات,Gdzie jest dział z pieczywem,Fırın reyonu nerede,Де відділ випічки,Kde je pekařství,Var finns brödavdelningen
+phrases.shop_find,where is the bakery section,أين قسم المخبوزات,Gdzie jest dział z pieczywem,Fırın reyonu nerede,Де відділ випічки,Kde je oddělení pečiva,Var finns brödavdelningen
 phrases.shop_find,wash the fruit before eating,اغسل الفاكهة قبل الأكل,Umyj owoce przed jedzeniem,Meyveyi yemeden önce yıka,Помий фрукти перед їжею,Umyj ovoce před jídlem,Tvätta frukten före ätandet
 phrases.shop_price,how much does this cost,كم يكلف هذا,Ile to kosztuje,Bunun fiyatı ne kadar,Скільки це коштує,Kolik to stojí,Hur mycket kostar det här
 phrases.shop_price,is there any discount,هل هناك خصم,Czy jest jakaś zniżka,İndirim var mı,Чи є знижка,Je nějaká sleva,Finns det någon rabatt
@@ -52,7 +52,7 @@ phrases.shop_price,can I renew the contract,هل يمكنني تجديد الع�
 phrases.shop_price,is that your final offer,هل هذا عرضك الأخير,Czy to wasza ostateczna oferta,Son teklifiniz bu mu,Це ваша остання пропозиція,Je to vaše poslední nabídka,Är det ert slutgiltiga erbjudande
 phrases.shop_price,could you meet me halfway,هل يمكنك التنازل قليلًا لنتفق,Czy możemy się spotkać w połowie drogi,Ortada buluşabilir miyiz,Давайте знайдемо компроміс,Mohli bychom se potkat na půl cesty,Kan vi mötas på halva vägen
 phrases.shop_price,think about the long-term benefits,فكّر في المزايا على المدى البعيد,Pomyśl o korzyściach długoterminowych,Uzun vadeli yararları düşün,Подумай про довгострокові переваги,Mysli na dlouhodobé výhody,Tänk på fördelarna på lång sikt
-phrases.shop_price,that sounds fair to me,يبدو ذلك عادلًا,Brzmi to uczciwie,Bu adil görünüyor,Це звучить справедливо,Zní to spravedlivě,Det låter rättvist
+phrases.shop_price,that sounds fair to me,يبدو ذلك عادلًا,Brzmi to uczciwie,Kulağa adil geliyor,Це звучить справедливо,Zní to spravedlivě,Det låter rättvist
 phrases.shop_price,we have a deal,اتفقنا,Umowa stoi,Anlaştık,Домовилися,Platí,Då har vi en överenskommelse
 phrases.shop_price,it is a win-win situation,هذا في مصلحة الطرفين,To sytuacja korzystna dla obu stron,Bu herkesin kazandığı bir durum,Це вигідно для обох сторін,Je to výhodné pro obě strany,Det är en win-win-situation
 phrases.shop_price,I am open to suggestions,أرحب بالاقتراحات,Przyjmuję propozycje,Önerilere açığım,Приймаю пропозиції,Přijímám návrhy,Jag är öppen för förslag
@@ -60,8 +60,8 @@ phrases.shop_price,that works for me,هذا مناسب لي,To mi odpowiada,Bana
 phrases.shop_try,where are the fitting rooms,أين غرف القياس,Gdzie są przymierzalnie,Soyunma odaları nerede,Де примірочні,Kde jsou zkušební kabinky,Var är provhytterna
 phrases.shop_try,let us try something new,لنجرب شيئًا جديدًا,Spróbujmy czegoś nowego,Yeni bir şey deneyelim,Давай спробуємо щось нове,Zkusme něco nového,Låt oss prova något nytt
 phrases.shop_try,what should I wear tonight,ماذا أرتدي الليلة,Co mam włożyć dziś wieczorem,Bu akşam ne giymeliyim,Що вдягнути ввечері,Co si mám dnes večer obléct,Vad ska jag ha på mig i kväll
-phrases.shop_try,is there a dress code,هل هناك زي محدد,Czy obowiązuje dress code,Kıyafet kuralı var mı,Чи є дрес-код,Je tu dress code,Finns det någon klädkod
-phrases.shop_try,I prefer casual clothes,أفضل الملابس غير الرسمية,Wolę swobodne ubrania,Rahat kıyafetleri tercih ederim,Я віддаю перевагу повсякденному одягу,Dávám přednost volnějšímu oblečení,Jag föredrar vardagliga kläder
+phrases.shop_try,is there a dress code,هل هناك قواعد للباس,Czy obowiązuje dress code,Kıyafet kuralı var mı,Чи є дрес-код,Je tu dress code,Finns det någon klädkod
+phrases.shop_try,I prefer casual clothes,أفضل الملابس غير الرسمية,Wolę swobodne ubrania,Rahat kıyafetleri tercih ederim,Я віддаю перевагу повсякденному одягу,Dávám přednost neformálnímu oblečení,Jag föredrar vardagliga kläder
 phrases.shop_try,this shirt needs ironing,هذا القميص يحتاج إلى كي,Ta koszula wymaga prasowania,Bu gömleğin ütülenmesi gerekiyor,Цю сорочку треба попрасувати,Tato košile potřebuje vyžehlit,Den här skjortan behöver strykas
 phrases.shop_try,that color really suits you,هذا اللون يناسبك كثيرًا,Ten kolor naprawdę ci pasuje,Bu renk sana çok yakışıyor,Цей колір тобі дуже пасує,Ta barva ti opravdu sluší,Den färgen klär dig verkligen
 phrases.shop_try,you look really sharp today,مظهرك أنيق اليوم,Dziś wyglądasz naprawdę elegancko,Bugün çok şık görünüyorsun,Сьогодні ти виглядаєш дуже стильно,Dnes ti to moc sluší,Du ser verkligen stilig ut i dag
@@ -74,7 +74,7 @@ phrases.shop_try,zip up your coat,أغلق سحاب معطفك,Zapnij suwak w p�
 phrases.shop_try,everything is neat and clean,كل شيء مرتب ونظيف,Wszystko jest schludne i czyste,Her şey derli toplu ve temiz,Усе охайно й чисто,Všechno je upravené a čisté,Allt är snyggt och rent
 phrases.shop_try,it matches your shirt nicely,يتناسب مع قميصك تمامًا,Ładnie pasuje do twojej koszuli,Gömleğinle çok güzel uyuyor,Це гарно пасує до твоєї сорочки,Hezky ladí s tvou košilí,Det matchar din skjorta fint
 phrases.airport,where is the check-in counter,أين مكتب تسجيل الوصول,Gdzie jest stanowisko odprawy,Check-in tezgâhı nerede,Де стійка реєстрації,Kde je přepážka odbavení,Var är incheckningsdisken
-phrases.airport,is the flight on time,هل الرحلة في موعدها,Czy lot jest planowy,Uçuş zamanında mı,Рейс вчасно,Je let včas,Går flyget i tid
+phrases.airport,is the flight on time,هل الرحلة في موعدها,Czy lot jest punktualny,Uçuş zamanında mı,Рейс вчасно,Je let bez zpoždění,Går flyget i tid
 phrases.airport,my flight has been delayed,تأخرت رحلتي,Mój lot jest opóźniony,Uçağım rötar yaptı,Мій рейс затримується,Můj let má zpoždění,Mitt flyg är försenat
 phrases.airport,"fasten your seatbelt, please",اربط حزام الأمان من فضلك,Proszę zapiąć pasy,Lütfen emniyet kemerinizi bağlayın,"Пристебніть паски, будь ласка","Připoutejte se, prosím","Spänn fast säkerhetsbältet, tack"
 phrases.airport,my luggage is missing,أمتعتي مفقودة,Mój bagaż zaginął,Bagajım kayıp,Мій багаж загублено,Moje zavazadlo se ztratilo,Mitt bagage har kommit bort

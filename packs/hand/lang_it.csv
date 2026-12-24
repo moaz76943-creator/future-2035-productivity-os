@@ -117,7 +117,7 @@ home.bedding_laundry,bed cover,copriletto
 home.bedding_laundry,prayer mat,tappetino da preghiera
 home.cooking_tools,pot,pentola
 home.cooking_tools,pan,padella
-home.cooking_tools,frying pan,padella antiaderente
+home.cooking_tools,frying pan,padella
 home.cooking_tools,kettle,bollitore
 home.cooking_tools,ladle,mestolo
 home.cooking_tools,spatula,spatola
@@ -133,7 +133,7 @@ home.cooking_tools,tongs,pinze da cucina
 home.cooking_tools,peeler,pelapatate
 home.cooking_tools,baking tray,teglia
 home.cooking_tools,lid,coperchio
-home.cooking_tools,mortar and pestle,mortaio
+home.cooking_tools,mortar and pestle,mortaio e pestello
 home.cooking_tools,oven mitt,guanto da forno
 home.cooking_tools,blender,frullatore
 home.cooking_tools,strainer,colino
@@ -149,7 +149,7 @@ home.doors_windows,gate,cancello
 home.doors_windows,glass,vetro
 home.doors_windows,curtain rod,bastone per tende
 home.doors_windows,shutter,anta della finestra
-home.doors_windows,doorway,soglia
+home.doors_windows,doorway,vano della porta
 home.doors_windows,frame,telaio
 home.doors_windows,screen door,porta zanzariera
 home.doors_windows,blinds,persiana avvolgibile
@@ -235,7 +235,7 @@ life.meat_fish,salmon,salmone
 life.meat_fish,minced meat,carne macinata
 life.meat_fish,meatball,polpetta
 life.meat_fish,kebab,spiedino di carne
-life.meat_fish,grilled chicken,pollo arrosto
+life.meat_fish,grilled chicken,pollo alla griglia
 life.meat_fish,roast,arrosto
 life.meat_fish,steak,bistecca
 life.meat_fish,liver,fegato
@@ -268,7 +268,7 @@ life.sweets_snacks,baklava,baklava
 life.sweets_snacks,donut,ciambella
 life.sweets_snacks,dried fruit,frutta essiccata
 life.sweets_snacks,granola,granola
-life.sweets_snacks,pancake,frittella
+life.sweets_snacks,pancake,pancake
 life.sweets_snacks,snack,spuntino
 life.sweets_snacks,sugar,zucchero
 life.sweets_snacks,sweetness,dolcezza
@@ -278,7 +278,7 @@ life.cooking_methods,fry,friggere
 life.cooking_methods,bake,cuocere al forno
 life.cooking_methods,grill,grigliare
 life.cooking_methods,steam,cuocere a vapore
-life.cooking_methods,roast,rosolare
+life.cooking_methods,roast,arrostire
 life.cooking_methods,stir,mescolare
 life.cooking_methods,chop,tritare
 life.cooking_methods,slice,affettare
@@ -410,7 +410,7 @@ life.relationships,grandfather,nonno
 life.relationships,grandmother,nonna
 life.relationships,nephew,nipote maschio
 life.relationships,niece,nipote femmina
-life.relationships,twin,gemelli
+life.relationships,twin,gemello
 life.relationships,husband,marito
 life.relationships,wife,moglie
 life.relationships,in-laws,suoceri
@@ -485,7 +485,7 @@ life.kids_play,hide and seek,nascondino
 life.kids_play,jump rope,salto con la corda
 life.kids_play,marbles,biglie
 life.kids_play,toy car,macchinina
-life.kids_play,sandbox,area sabbiosa
+life.kids_play,sandbox,sabbiera
 life.kids_play,bicycle,bicicletta
 life.kids_play,play,giocare
 life.kids_play,laugh,ridere
@@ -536,7 +536,7 @@ life.senses,smooth,liscio
 life.senses,hot,caldo
 life.senses,cold,freddo
 life.senses,fragrant,profumato
-life.senses,bright light,luce abbagliante
+life.senses,bright light,luce intensa
 life.senses,sound,suono
 life.senses,color,colore
 life.senses,blurry,sfocato
@@ -561,7 +561,7 @@ study.subjects,engineering,ingegneria
 study.subjects,law,diritto
 study.subjects,astronomy,astronomia
 study.subjects,handwriting,grafia
-study.subjects,reading,ora di lettura
+study.subjects,reading,lettura
 study.subjects,spelling,ortografia
 study.subjects,subject,materia
 study.math,number,numero
@@ -764,7 +764,7 @@ study.business,company,azienda
 study.business,manager,direttore
 study.business,employee,dipendente
 study.business,salary,stipendio
-study.business,contract,contratto di lavoro
+study.business,contract,contratto
 study.business,customer service,assistenza clienti
 study.business,profit,profitto
 study.business,price list,listino prezzi
@@ -795,7 +795,7 @@ study.documents,envelope,busta
 study.documents,stamp,francobollo
 study.documents,copy,copia
 study.documents,original,originale
-study.documents,application form,domanda di iscrizione
+study.documents,application form,modulo di domanda
 study.documents,address,indirizzo
 study.documents,year of birth,anno di nascita
 study.documents,name,nome
@@ -867,7 +867,7 @@ study.exams_study,notebook,quaderno
 study.exams_study,textbook,libro di testo
 study.exams_study,timetable,orario scolastico
 study.exams_study,schedule,programma delle lezioni
-study.exams_study,revision,ripetizione
+study.exams_study,revision,ripasso
 study.exams_study,score,punteggio
 study.exams_study,diploma,diploma
 study.exams_study,degree,laurea
@@ -880,7 +880,7 @@ study.exams_study,university,università
 study.exams_study,school,scuola
 study.exams_study,research,ricerca scientifica
 study.exams_study,knowledge,conoscenza
-study.exams_study,concentrate,concentrazione
+study.exams_study,concentrate,concentrarsi
 study.quantities,a lot,tanto
 study.quantities,a little,un po'
 study.quantities,many,molti
@@ -903,7 +903,7 @@ study.quantities,meter,metro
 study.quantities,kilometer,chilometro
 study.quantities,centimeter,centimetro
 study.quantities,piece,pezzo
-study.quantities,bunch,grappolo
+study.quantities,bunch,mazzo
 study.quantities,enough,abbastanza
 study.quantities,more,di più
 study.quantities,less,di meno
@@ -942,7 +942,7 @@ study.calendar,second,secondo
 study.calendar,noon,mezzogiorno
 study.calendar,midnight,mezzanotte
 study.calendar,calendar,calendario
-study.calendar,day of the month,data
+study.calendar,day of the month,giorno del mese
 study.calendar,holiday,giorno festivo
 study.calendar,Ramadan,Ramadan
 study.calendar,Eid,Eid
@@ -1139,7 +1139,7 @@ world.buildings_places,stadium,stadio
 world.buildings_places,factory,fabbrica
 world.buildings_places,bakery,panificio
 world.buildings_places,pharmacy,farmacia di zona
-world.buildings_places,university,campus universitario
+world.buildings_places,university,università
 world.buildings_places,bridge,ponte
 world.buildings_places,tower,torre
 world.buildings_places,castle,castello
@@ -1192,7 +1192,7 @@ world.airport,visa,visto
 world.airport,baggage claim,ritiro bagagli
 world.airport,take off,decollare
 world.airport,land,atterrare
-world.airport,round trip,biglietto di andata e ritorno
+world.airport,round trip,viaggio di andata e ritorno
 world.airport,terminal,terminal
 world.hotel_tourism,hotel,albergo
 world.hotel_tourism,room,stanza
@@ -1228,7 +1228,7 @@ world.sports_fitness,gym,palestra
 world.sports_fitness,coach,allenatore
 world.sports_fitness,team sport,sport di squadra
 world.sports_fitness,match,partita
-world.sports_fitness,goal,rete segnata
+world.sports_fitness,goal,gol
 world.sports_fitness,referee,arbitro
 world.sports_fitness,winner,vincitore
 world.sports_fitness,loser,perdente
@@ -1243,12 +1243,12 @@ world.sports_fitness,sweat,sudore
 world.sports_fitness,warm up,riscaldamento
 world.sports_fitness,fit,in forma
 world.professions,doctor,medico
-world.professions,teacher,professione di insegnante
+world.professions,teacher,insegnante
 world.professions,engineer,ingegnere
 world.professions,farmer,contadino
 world.professions,driver,autista
 world.professions,pilot,pilota d'aereo
-world.professions,nurse,professione di infermiere
+world.professions,nurse,infermiere
 world.professions,lawyer,avvocato
 world.professions,judge,giudice
 world.professions,police officer,agente di polizia
@@ -1333,7 +1333,7 @@ world.directions,beside,a fianco
 world.directions,middle,al centro
 world.directions,where is,dov'è
 world.directions,distance,distanza
-world.directions,address,posizione
+world.directions,address,indirizzo
 world.directions,road sign,segnale stradale
 world.directions,map reading,leggere la mappa
 world.directions,lost way,perdere la strada
@@ -1422,7 +1422,7 @@ world.farm_pets,duck,anatra
 world.farm_pets,goose,oca
 world.farm_pets,pigeon,piccione
 world.farm_pets,parrot,pappagallo
-world.farm_pets,fish pet,pesce rosso da compagnia
+world.farm_pets,fish pet,pesce da compagnia
 world.farm_pets,hamster,criceto
 world.farm_pets,kitten,gattino
 world.farm_pets,puppy,cucciolo
@@ -1545,7 +1545,7 @@ study.verbs_daily,wear,indossare
 study.verbs_daily,open,aprire
 study.verbs_daily,close,chiudere
 study.verbs_daily,buy,acquistare
-study.verbs_daily,pay for,saldare
+study.verbs_daily,pay for,pagare
 study.verbs_daily,meet,incontrare
 study.verbs_daily,visit,far visita
 study.verbs_daily,invite,invitare
@@ -1562,7 +1562,7 @@ study.verbs_daily,sweep,spazzare
 study.verbs_daily,pray,pregare
 study.verbs_daily,rest,riposare
 study.verbs_daily,born,nascere
-study.verbs_daily,grow up,crescere da piccoli
+study.verbs_daily,grow up,crescere
 study.verbs_daily,die,morire
 life.produce,grape,uva
 life.produce,apple,mela
@@ -1654,7 +1654,7 @@ home.house_rooms,terrace,terrazza
 home.house_rooms,porch,veranda
 home.house_rooms,courtyard,cortile di casa
 home.house_rooms,pantry,dispensa
-home.house_rooms,stairs,gradini
+home.house_rooms,stairs,scala
 home.house_rooms,chimney,camino
 home.house_rooms,fence,recinzione
 home.tools_repair,paint,vernice
@@ -1669,7 +1669,7 @@ home.tools_repair,tool,attrezzo
 home.tools_repair,measure,misurare
 home.tools_repair,tighten,stringere
 home.tools_repair,loosen,allentare
-home.tools_repair,paint wall,imbiancare la parete
+home.tools_repair,paint wall,pitturare la parete
 home.electronics,earphones,auricolari
 home.electronics,microphone,microfono
 home.electronics,webcam,webcam
@@ -1689,10 +1689,10 @@ home.electronics,remote battery,pila del telecomando
 home.electronics,power cut,interruzione di corrente
 home.electronics,turn on,accendere
 home.electronics,turn off,spegnere
-home.electronics,charge,caricare il telefono
+home.electronics,charge,caricare
 home.electronics,plug in,inserire la spina
 life.drinks,cup of tea,una tazza di tè
-life.drinks,cup of water,un bicchiere d'acqua
+life.drinks,cup of water,una tazza d'acqua
 life.drinks,glass,bicchiere
 life.drinks,bottle,bottiglia
 life.drinks,jug,brocca
@@ -1722,7 +1722,7 @@ life.dairy_bakery,crust,crosta
 life.meat_fish,rice and chicken,riso e pollo
 life.meat_fish,fish curry,curry di pesce
 life.meat_fish,chicken breast,petto di pollo
-life.meat_fish,goat meat,stufato di capra
+life.meat_fish,goat meat,carne di capra
 life.meat_fish,sausage,salsiccia
 life.meat_fish,fresh meat,carne fresca
 life.meat_fish,fishing net,rete da pesca
@@ -1748,7 +1748,7 @@ life.personal_care,washing hair,lavarsi i capelli
 life.personal_care,trimming nails,tagliarsi le unghie
 life.personal_care,combing hair,pettinarsi
 life.personal_care,ablution,abluzione
-life.personal_care,bathroom mirror,specchietto del bagno
+life.personal_care,bathroom mirror,specchio del bagno
 life.personal_care,bath towel,telo da bagno
 life.personal_care,hair dryer,asciugacapelli
 life.personal_care,cream,crema
@@ -1773,12 +1773,12 @@ life.medical,ointment,pomata
 life.medical,wheelchair,sedia a rotelle
 life.medical,crutches,stampelle
 life.medical,health,salute
-life.medical,rest,pausa
+life.medical,rest,riposo
 life.shopping,bargain,contrattare
 life.shopping,sale,saldi
 life.shopping,brand,marca
 life.shopping,label,etichetta
-life.shopping,fresh,nuovo di zecca
+life.shopping,fresh,fresco
 life.shopping,packet,pacchetto
 life.shopping,weigh,pesare
 life.shopping,scale shop,bilancia del negozio
@@ -1806,5 +1806,5 @@ life.hobbies,pottery,ceramica artigianale
 life.hobbies,woodwork,lavorazione del legno
 life.hobbies,storytelling,raccontare storie
 life.hobbies,learning languages,imparare le lingue
-life.hobbies,memorizing,esercizio di memoria
+life.hobbies,memorizing,memorizzare
 life.hobbies,exploring,esplorare

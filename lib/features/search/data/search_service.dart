@@ -3,6 +3,7 @@ import 'package:drift/drift.dart';
 import '../../../core/database/app_database.dart';
 import '../../../core/text/text_normalizer.dart';
 import '../../../core/time/clock.dart';
+import '../domain/highlight.dart';
 
 enum SearchCategory { task, project, note, flashcard, deck, goal, habit, event, session }
 
@@ -185,10 +186,17 @@ class SearchService {
   static String _snippet(String body, String normalizedQuery, {int radius = 60}) {
     final flat = body.replaceAll(RegExp(r'\s+'), ' ').trim();
     if (flat.length <= radius * 2) return flat;
-    final i = TextNormalizer.normalize(flat).indexOf(normalizedQuery);
-    if (i < 0) return '${flat.substring(0, radius * 2)}…';
-    final s = (i - radius).clamp(0, flat.length);
-    final e = (i + normalizedQuery.length + radius).clamp(0, flat.length);
+    // An index into the normalized text is not an offset into this one.
+    // Normalizing drops every haraka and grows ß into ss, so the old
+    // arithmetic drifted by however much of either stood before the
+    // match, and past a few dozen vocalized words the window no longer
+    // contained the text the learner had just searched for. The
+    // highlighter already keeps the map back to original offsets.
+    final ranges = MatchHighlighter.ranges(flat, normalizedQuery);
+    if (ranges.isEmpty) return '${flat.substring(0, radius * 2)}…';
+    final (start, end) = ranges.first;
+    final s = (start - radius).clamp(0, flat.length);
+    final e = (end + radius).clamp(0, flat.length);
     return '${s > 0 ? '…' : ''}${flat.substring(s, e)}${e < flat.length ? '…' : ''}';
   }
 

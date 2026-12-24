@@ -247,6 +247,12 @@ class Decks extends Table with Timestamps {
   /// BCP-47 speech languages of the front and back ('' = app language). v5.
   TextColumn get frontLang => text().withDefault(const Constant(''))();
   TextColumn get backLang => text().withDefault(const Constant(''))();
+
+  /// Identity of a deck the app made for downloaded content, '' for a deck
+  /// a person made. v13. `v2:deck:<content>:<section>:<back>` -- found by
+  /// this and never by name, so renaming the deck does not break topping it
+  /// up, which is exactly what findDeck by name used to do.
+  TextColumn get contentKey => text().withDefault(const Constant(''))();
   DateTimeColumn get deletedAt => dateTime().nullable()();
 
   @override
@@ -294,6 +300,21 @@ class Flashcards extends Table with Timestamps {
 
   /// Values of the deck's custom fields as JSON {fieldId: text}. v7.
   TextColumn get custom => text().withDefault(const Constant(''))();
+
+  /// Which downloaded item this card came from, '' for a card a person
+  /// wrote. v13. `v2:<content>:<section>:<item_id>:<back>`, so the same word
+  /// with an Arabic meaning and an English one is two cards by right,
+  /// adding it twice makes one card, and editing the front does not lose
+  /// the link. Before this column the import deduplicated on the front
+  /// text, which merged two meanings of one word into one card.
+  ///
+  /// The card stays a snapshot taken when it was added. A content update
+  /// never rewrites a user's card; the key only says where it came from,
+  /// so the app can open the original and count progress by section.
+  TextColumn get contentKey => text().withDefault(const Constant(''))();
+
+  /// Content version the snapshot was taken from. 0 = not from content.
+  IntColumn get contentVersion => integer().withDefault(const Constant(0))();
   DateTimeColumn get deletedAt => dateTime().nullable()();
 
   @override

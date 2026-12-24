@@ -43,7 +43,7 @@ home.house_rooms,study room,
 home.house_rooms,storeroom,
 home.house_rooms,laundry room,
 home.house_rooms,entrance,
-home.house_rooms,ceiling,uasteach
+home.house_rooms,ceiling,síleáil
 home.house_rooms,floor,urlár
 home.house_rooms,wall,balla
 home.house_rooms,window sill,
@@ -286,9 +286,9 @@ life.cooking_methods,peel,
 life.cooking_methods,mix,
 life.cooking_methods,knead,
 life.cooking_methods,pour,
-life.cooking_methods,season,séasúr
+life.cooking_methods,season,cuir blastán ar
 life.cooking_methods,wash vegetables,
-life.cooking_methods,cook,cócaire
+life.cooking_methods,cook,cócaráil
 life.cooking_methods,heat,
 life.cooking_methods,cool down,
 life.cooking_methods,taste,
@@ -410,7 +410,7 @@ life.relationships,grandfather,seanathair
 life.relationships,grandmother,seanmháthair
 life.relationships,nephew,nia
 life.relationships,niece,neacht
-life.relationships,twin,cúpla
+life.relationships,twin,leathchúpla
 life.relationships,husband,fear céile
 life.relationships,wife,bean chéile
 life.relationships,in-laws,
@@ -528,7 +528,7 @@ life.senses,loud noise,
 life.senses,silence,ciúnas
 life.senses,sweet taste,milis
 life.senses,bitter,searbh
-life.senses,salty,sailleach
+life.senses,salty,goirt
 life.senses,sour taste,
 life.senses,soft,bog
 life.senses,rough,garbh
@@ -607,7 +607,7 @@ study.science_lab,result,toradh
 study.science_lab,hypothesis,
 study.science_lab,observation,
 study.science_lab,liquid,leacht
-study.science_lab,solid,sholadach
+study.science_lab,solid,soladach
 study.science_lab,gas,gás
 study.science_lab,oxygen,ocsaigin
 study.science_lab,cell,cill
@@ -675,7 +675,7 @@ study.adverbs,together,le chéile
 study.adverbs,quickly,go tapa
 study.adverbs,slowly,go mall
 study.adverbs,carefully,go cúramach
-study.adverbs,well,tobar
+study.adverbs,well,go maith
 study.adverbs,very,an-
 study.adverbs,too,
 study.adverbs,almost,
@@ -693,7 +693,7 @@ study.prepositions,above,os cionn
 study.prepositions,between,idir
 study.prepositions,behind,taobh thiar de
 study.prepositions,in front of,os comhair
-study.prepositions,next to,in aice
+study.prepositions,next to,in aice le
 study.prepositions,near,in aice láimhe
 study.prepositions,inside,istigh
 study.prepositions,outside,amuigh
@@ -748,7 +748,7 @@ study.verbs_mind,learn,foghlaim
 study.verbs_mind,wonder,déan iontas
 study.verbs_mind,guess,buille faoi thuairim
 study.verbs_mind,doubt,amhras
-study.verbs_mind,hope,súil
+study.verbs_mind,hope,dóchas
 study.verbs_mind,want,ba mhaith le
 study.verbs_mind,need,teastaigh
 study.verbs_mind,like,is maith le
@@ -886,8 +886,8 @@ study.quantities,a little,beagán
 study.quantities,many,go leor
 study.quantities,few,beagán
 study.quantities,some,roinnt
-study.quantities,all,gach
-study.quantities,none,aon
+study.quantities,all,go léir
+study.quantities,none,ceann ar bith
 study.quantities,half,leath
 study.quantities,quarter,ceathrú
 study.quantities,double,dúbailte
@@ -973,7 +973,7 @@ world.geography,globe,cruinneog
 world.water_sea,wave,tonn
 world.water_sea,tide,taoide
 world.water_sea,salt water,uisce sáile
-world.water_sea,fresh water,uisce úr
+world.water_sea,fresh water,fíoruisce
 world.water_sea,spring,
 world.water_sea,well,
 world.water_sea,pond,lochán
@@ -989,7 +989,7 @@ world.water_sea,sail,seol
 world.water_sea,anchor,ancaire
 world.water_sea,lighthouse,teach solais
 world.water_sea,shell,sliogán
-world.water_sea,coral,cóiréal
+world.water_sea,coral,coiréal
 world.water_sea,sand,gaineamh
 world.water_sea,deep,domhain
 world.water_sea,shallow,éadomhain
@@ -1065,7 +1065,7 @@ world.farm,corn,
 world.farm,barley,
 world.farm,orchard,úllord
 world.farm,greenhouse,teach gloine
-world.farm,fertilizer,múcla
+world.farm,fertilizer,leasachán
 world.farm,soil,ithir
 world.farm,scarecrow,
 world.farm,well water,
@@ -1446,16 +1446,16 @@ world.birds_insects,bee,beach
 world.birds_insects,butterfly,féileacán
 world.birds_insects,ant,seangán
 world.birds_insects,fly,cuil
-world.birds_insects,mosquito,ceithreach
+world.birds_insects,mosquito,muiscít
 world.birds_insects,spider,damhán alla
 world.birds_insects,beetle,ciaróg
-world.birds_insects,grasshopper,dreancaid fhéir
+world.birds_insects,grasshopper,dreoilín teaspaigh
 world.birds_insects,dragonfly,snáthaid mhór
 world.birds_insects,ladybug,bóín Dé
 world.birds_insects,wing,sciathán
 world.birds_insects,nest,nead
 world.birds_insects,feather,cleite
-world.birds_insects,beehive,cadhnra
+world.birds_insects,beehive,coirceog
 world.sea_life,fish,
 world.sea_life,whale,míol mór
 world.sea_life,dolphin,deilf
@@ -1472,24 +1472,24 @@ world.sea_life,clam,
 world.sea_life,seaweed,feamainn
 world.sea_life,fin,eite
 world.sea_life,scales,lannaí
-world.sea_life,gills,gill
+world.sea_life,gills,geolbhaigh
 world.sea_life,school of fish,
 life.body_health,skin,craiceann
 life.body_health,lip,liopa
 life.body_health,forehead,clár éadain
-life.body_health,eyebrow,malaí
+life.body_health,eyebrow,mala
 life.body_health,eyelash,
 life.body_health,palm,bos
 life.body_health,fist,dorn
 life.body_health,thumb,ordóg
 life.body_health,nail,ionga
 life.body_health,wrist,rosta
-life.body_health,ankle,murcholl
+life.body_health,ankle,rúitín
 life.body_health,toe,ladhar coise
-life.body_health,waist,choim
+life.body_health,waist,coim
 life.body_health,throat,scornach
 life.body_health,lung,scamhóg
-life.body_health,kidney,duáin
+life.body_health,kidney,duán
 life.body_health,spine,cnámh droma
 life.body_health,vein,féith
 life.body_health,tear,deoir
@@ -1550,20 +1550,20 @@ study.verbs_daily,meet,buail le
 study.verbs_daily,visit,
 study.verbs_daily,invite,tabhair cuireadh
 study.verbs_daily,thank,gabh buíochas
-study.verbs_daily,love,grá
+study.verbs_daily,love,bí i ngrá
 study.verbs_daily,smile,
 study.verbs_daily,cry,caoin
 study.verbs_daily,shout,scairt
-study.verbs_daily,whisper,cogar
+study.verbs_daily,whisper,cogair
 study.verbs_daily,teach,múin
 study.verbs_daily,count,comhair
 study.verbs_daily,draw,tarraing
 study.verbs_daily,sweep,scuab
 study.verbs_daily,pray,guigh
-study.verbs_daily,rest,scíth
+study.verbs_daily,rest,lig scíth
 study.verbs_daily,born,
 study.verbs_daily,grow up,
-study.verbs_daily,die,bás
+study.verbs_daily,die,faigh bás
 life.produce,grape,caor fíniúna
 life.produce,apple,úll
 life.produce,banana,banana
@@ -1583,7 +1583,7 @@ life.produce,potato,práta
 life.produce,eggplant,
 life.produce,cauliflower,
 life.produce,cabbage,cabáiste
-life.produce,peas,pis
+life.produce,peas,piseanna
 life.produce,beans,pónairí
 life.produce,okra,
 life.produce,radish,meacan dearg

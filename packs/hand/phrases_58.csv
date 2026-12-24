@@ -8,20 +8,20 @@ phrases.hotel,what time is breakfast served,متى يُقدَّم الإفطار
 phrases.hotel,where is the elevator,أين المصعد,엘리베이터가 어디예요,エレベーターはどこですか,电梯在哪里,ลิฟต์อยู่ที่ไหน
 phrases.hotel,is the apartment furnished,هل الشقة مفروشة,이 아파트는 가구가 있나요,この部屋は家具付きですか,这套公寓带家具吗,อพาร์ตเมนต์มีเฟอร์นิเจอร์ไหม
 phrases.hotel,can I schedule a viewing,هل يمكنني ترتيب موعد لمعاينتها,집을 보러 갈 약속을 잡을 수 있나요,内見の予約はできますか,我可以预约看房吗,นัดดูห้องได้ไหม
-phrases.hotel,how long is the lease,ما مدة عقد الإيجار,임대 계약 기간이 얼마예요,賃貸契約の期間はどのくらいですか,租期是多久,สัญญาเช่ากี่ปี
+phrases.hotel,how long is the lease,ما مدة عقد الإيجار,임대 계약 기간이 얼마예요,賃貸契約の期間はどのくらいですか,租期是多久,สัญญาเช่านานแค่ไหน
 phrases.hotel,when can I move in,متى يمكنني الانتقال,언제 입주할 수 있어요,いつ入居できますか,我什么时候可以搬进来,ย้ายเข้าได้เมื่อไร
 phrases.hotel,the sink is leaking,يتسرّب الماء من المغسلة,싱크대에서 물이 새요,流しから水が漏れています,水槽在漏水,อ่างล้างหน้ารั่ว
 phrases.hotel,the heater needs repairing,المدفأة تحتاج إلى إصلاح,난방기를 수리해야 해요,暖房の修理が必要です,暖气需要维修,เครื่องทำความร้อนต้องซ่อม
 phrases.hotel,the neighborhood is very family-friendly,الحي مناسب جدًا للعائلات,이 동네는 가족이 살기 좋아요,この地域はとても家族向けです,这个街区非常适合家庭,ย่านนี้เหมาะกับครอบครัวมาก
-phrases.hotel,everything is within walking distance,يمكن الوصول إلى كل شيء سيرًا على الأقدام,모든 곳이 걸어서 갈 수 있어요,すべて歩いて行ける距離です,一切都在步行范围内,ทุกอย่างอยู่ในระยะเดิน
+phrases.hotel,everything is within walking distance,يمكن الوصول إلى كل شيء سيرًا على الأقدام,모든 곳이 걸어서 갈 수 있어요,すべて歩いて行ける距離です,一切都在步行范围内,ทุกอย่างอยู่ในระยะเดินถึง
 phrases.dir_ask,is it far from here,هل هو بعيد عن هنا,여기서 멀어요,ここから遠いですか,离这里远吗,ไกลจากที่นี่ไหม
 phrases.dir_ask,it is on your right,إنه على يمينك,오른쪽에 있어요,右側にあります,在你的右边,อยู่ทางขวามือ
 phrases.dir_ask,take the second exit,اسلك المخرج الثاني,두 번째 출구로 나가세요,二つ目の出口で出てください,从第二个出口出去,ออกทางออกที่สอง
 phrases.transport,which train goes to downtown,أي قطار يذهب إلى وسط المدينة,어떤 기차가 시내로 가요,市内へ行く電車はどれですか,哪趟火车去市中心,รถไฟสายไหนไปใจกลางเมือง
 phrases.transport,"fill it up, please",املأ الخزان من فضلك,가득 채워 주세요,満タンにしてください,请加满油,เติมให้เต็มถัง
-phrases.transport,where can I park here,أين يمكنني ركن السيارة هنا,여기 어디에 주차할 수 있어요,ここのどこに駐車できますか,我在这里可以停在哪里,จอดรถที่นี่ได้ที่ไหน
-phrases.transport,we are stuck in traffic,نحن عالقون في الزحام,차가 막혀서 꼼짝 못 해요,渋滞にはまっています,我们堵在路上了,เรากำลังติดอยู่ในรถติด
-phrases.transport,I have a flat tire,أحد إطارات سيارتي مثقوب,타이어에 펑크가 났어요,タイヤがパンクしました,我的轮胎爆了,ยางรถแตก
+phrases.transport,where can I park here,أين يمكنني ركن السيارة هنا,여기 어디에 주차할 수 있어요,ここのどこに駐車できますか,我可以把车停在哪里,จอดรถที่นี่ได้ที่ไหน
+phrases.transport,we are stuck in traffic,نحن عالقون في الزحام,차가 막혀서 꼼짝 못 해요,渋滞にはまっています,我们堵在路上了,เราติดรถติดอยู่
+phrases.transport,I have a flat tire,أحد إطارات سيارتي مثقوب,타이어에 펑크가 났어요,タイヤがパンクしました,我的轮胎没气了,ยางรถแบน
 phrases.transport,my car broke down,تعطلت سيارتي,차가 고장 났어요,車が故障しました,我的车坏了,รถเสีย
 phrases.transport,turn on the headlights,شغّل المصابيح الأمامية,전조등을 켜세요,ライトをつけてください,打开大灯,เปิดไฟหน้า
 phrases.transport,check your mirrors before turning,تفقد المرايا قبل الانعطاف,돌기 전에 거울을 확인하세요,曲がる前にミラーを確認してください,转弯前检查后视镜,ตรวจกระจกก่อนเลี้ยว
@@ -29,7 +29,7 @@ phrases.transport,is parking free here,هل الموقف مجاني هنا,여�
 phrases.transport,follow the GPS directions,اتبع إرشادات الملاحة,내비게이션 안내를 따르세요,ナビの案内に従ってください,按导航指示走,ทำตามเส้นทางจีพีเอส
 phrases.transport,let us take the highway,لنسلك الطريق السريع,고속도로로 가요,高速道路を使いましょう,我们走高速公路吧,ไปทางด่วนกันเถอะ
 phrases.transport,there is road construction ahead,هناك أعمال صيانة للطريق أمامنا,앞에 도로 공사가 있어요,この先で道路工事があります,前方有道路施工,ข้างหน้ามีงานก่อสร้างถนน
-phrases.opinion,I think I am lost,أظن أنني ضللت الطريق,여기가 어디인지 모르겠어요,自分の居場所がわかりません,我不知道自己在哪里,ไม่รู้ว่าอยู่ตรงไหน
+phrases.opinion,I think I am lost,أظن أنني ضللت الطريق,여기가 어디인지 모르겠어요,自分の居場所がわかりません,我好像迷路了,ไม่รู้ว่าอยู่ตรงไหน
 phrases.opinion,from my point of view,من وجهة نظري,제 관점에서는,私の考えでは,在我看来,ในมุมมองของฉัน
 phrases.opinion,if you ask me,إن سألتني,제 생각을 묻는다면,私に言わせれば,如果你问我的话,ถ้าถามฉัน
 phrases.opinion,you are absolutely right,معك حق تمامًا,정말 맞는 말씀이에요,まったくその通りです,你说得完全正确,ถูกต้องที่สุด
@@ -39,7 +39,7 @@ phrases.opinion,it depends on the situation,هذا يعتمد على الموق�
 phrases.opinion,I could not agree more,أتفق معك تمامًا,전적으로 동의해요,まったく同感です,我完全同意,เห็นด้วยอย่างยิ่ง
 phrases.opinion,that is worth considering,هذا يستحق التفكير,생각해 볼 만해요,検討する価値があります,这值得考虑,น่าพิจารณา
 phrases.sights,is photography allowed here,هل التصوير مسموح هنا,여기서 사진을 찍어도 되나요,ここで写真を撮ってもいいですか,这里可以拍照吗,ถ่ายรูปที่นี่ได้ไหม
-phrases.sights,this view is breathtaking,هذه الإطلالة تخطف الأنفاس,이 경치는 숨이 멎을 만큼 아름다워요,この景色は息をのむほど美しいです,这景色令人叹为观止,วิวนี้สวยตะลึง
+phrases.sights,this view is breathtaking,هذه الإطلالة تخطف الأنفاس,이 경치는 숨이 멎을 만큼 아름다워요,この景色は息をのむほど美しいです,这景色令人叹为观止,วิวนี้สวยจนตะลึง
 phrases.sights,where can I buy souvenirs,أين يمكنني شراء الهدايا التذكارية,기념품은 어디서 살 수 있어요,お土産はどこで買えますか,在哪里可以买纪念品,ซื้อของที่ระลึกได้ที่ไหน
 phrases.sights,are audio guides available,هل تتوفر أدلة صوتية,오디오 가이드가 있나요,音声ガイドはありますか,有语音导览吗,มีไกด์เสียงไหม
 phrases.emergency,I lost my passport,فقدت جواز سفري,여권을 잃어버렸어요,パスポートをなくしました,我的护照丢了,ทำหนังสือเดินทางหาย
@@ -52,15 +52,15 @@ phrases.emergency,my phone was stolen,سُرق هاتفي,휴대폰을 도난당
 phrases.emergency,please evacuate the building,يرجى إخلاء المبنى,건물에서 대피해 주세요,建物から避難してください,请撤离大楼,กรุณาอพยพออกจากอาคาร
 phrases.emergency,please keep a safe distance,يرجى الحفاظ على مسافة آمنة,안전거리를 유지해 주세요,安全な距離を保ってください,请保持安全距离,กรุณาเว้นระยะห่างที่ปลอดภัย
 phrases.pain,I have a sore throat,أشعر بألم في حلقي,목이 아파요,のどが痛いです,我喉咙痛,เจ็บคอ
-phrases.pain,I have a toothache,أشعر بألم في أسناني,이가 아파요,歯が痛いです,我牙疼,ปวดฟัน
+phrases.pain,I have a toothache,أشعر بألم في سني,이가 아파요,歯が痛いです,我牙疼,ปวดฟัน
 phrases.pain,please take a deep breath,تنفس بعمق من فضلك,깊게 숨을 쉬어 보세요,深呼吸してください,请深呼吸,กรุณาหายใจเข้าลึก ๆ
 phrases.pain,drink plenty of water,اشرب كثيرًا من الماء,물을 많이 드세요,水をたくさん飲んでください,多喝水,ดื่มน้ำเยอะ ๆ
 phrases.pharmacy,where is the nearest pharmacy,أين أقرب صيدلية,가장 가까운 약국이 어디예요,一番近い薬局はどこですか,最近的药店在哪里,ร้านขายยาที่ใกล้ที่สุดอยู่ที่ไหน
-phrases.office,I have a tight deadline,مهلة التسليم قصيرة جدًا,마감이 빠듯해요,締め切りが迫っています,我的截止日期很紧,กำหนดส่งงานกระชั้นชิด
+phrases.office,I have a tight deadline,مهلة التسليم قصيرة جدًا,마감이 빠듯해요,締め切りが迫っています,我的时间很紧，快到截止日期了,กำหนดส่งงานกระชั้นชิด
 phrases.office,let me check my schedule,دعني أراجع جدولي,일정을 확인해 볼게요,予定を確認します,让我查看一下日程,ขอดูตารางเวลาก่อน
 phrases.office,let us touch base later,لنتواصل لاحقًا,나중에 다시 이야기해요,また後で連絡しましょう,我们稍后再联系,ไว้ติดต่อกันทีหลัง
 phrases.office,can you handle this task,هل يمكنك تولي هذه المهمة,이 일을 맡아 줄 수 있어요,この仕事を任せられますか,你能处理这项任务吗,รับงานนี้ได้ไหม
-phrases.office,great job on the project,أحسنت العمل في المشروع,프로젝트를 정말 잘했어요,プロジェクトお疲れさまでした,项目做得很棒,ทำโครงการได้ยอดเยี่ยม
+phrases.office,great job on the project,أحسنت العمل في المشروع,프로젝트를 정말 잘했어요,プロジェクト、素晴らしい仕事でした,项目做得很棒,ทำโครงการได้ยอดเยี่ยม
 phrases.office,let us divide the tasks,لنقسّم المهام,업무를 나눠요,作業を分担しましょう,我们来分配任务吧,แบ่งงานกันเถอะ
 phrases.office,we are ahead of schedule,أنجزنا أكثر مما كان مقررًا حتى الآن,일정보다 앞서 있어요,予定より早く進んでいます,我们进度提前了,เราเร็วกว่ากำหนด
 phrases.office,let us double-check the details,لندقق في التفاصيل مرة أخرى,세부 사항을 다시 확인해요,詳細をもう一度確認しましょう,我们再核对一下细节,ตรวจรายละเอียดอีกครั้งกันเถอะ

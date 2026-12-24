@@ -20,7 +20,7 @@ LANG['sr'] = """001 Честитам на новом послу
 014 Задржи позитиван став и стрпљење
 015 Грешке помажу да растеш
 016 То је прошло веома добро
-017 Осим тога
+017 Поред тога
 018 С друге стране
 019 У исто време
 020 Дугорочно
@@ -72,7 +72,7 @@ LANG['sr'] = """001 Честитам на новом послу
 066 Та јакна ти веома лепо стоји
 067 Где су купљене те ципеле
 068 Морам да се пресвучем
-069 Имате ли ово у памуку
+069 Имате ли ово од памука
 070 Треба ми топао зимски капут
 071 Трудим се да останем у форми
 072 Трудим се да једем здравије
@@ -83,7 +83,7 @@ LANG['sr'] = """001 Честитам на новом послу
 077 Колико торби пријављујете
 078 Пребаци телефон на режим рада у авиону
 079 Која је сврха ваше посете
-080 Желим да се пријавим за лет"""
+080 Желим да се пријавим, молим"""
 LANG['sl'] = """001 Čestitke ob novi službi
 002 Bravo za tvoj dosežek
 003 Želim ti nadaljnji uspeh
@@ -152,7 +152,7 @@ LANG['sl'] = """001 Čestitke ob novi službi
 066 Ta jakna ti zelo pristaja
 067 Kje so kupljeni ti čevlji
 068 Moram se preobleči
-069 Imate to v bombažu
+069 Imate to iz bombaža
 070 Potrebujem topel zimski plašč
 071 Trudim se ostati v formi
 072 Trudim se jesti bolj zdravo
@@ -163,9 +163,9 @@ LANG['sl'] = """001 Čestitke ob novi službi
 077 Koliko kosov prtljage oddajate
 078 Preklopi telefon v letalski način
 079 Kaj je namen vašega obiska
-080 Želim se prijaviti na let"""
+080 Želim se prijaviti, prosim"""
 LANG['nb'] = """001 Gratulerer med den nye jobben
-002 Godt jobbet med prestasjonen din
+002 Gratulerer med prestasjonen din
 003 Jeg ønsker deg fortsatt suksess
 004 Du klarer det
 005 Ikke gi opp
@@ -205,13 +205,13 @@ LANG['nb'] = """001 Gratulerer med den nye jobben
 039 Jeg tar grillet kylling
 040 Jeg vil gjerne ha en kaffe å ta med
 041 Vi trenger noen minutter til
-042 Kan jeg få en pose til å ta med
+042 Kan jeg få en boks til å ta med maten i
 043 Kan jeg få en kvittering
 044 Jeg har en reservasjon på navnet
 045 Er du allergisk mot noen medisiner
-046 Jeg bare ser meg rundt, takk
+046 Jeg ser meg bare rundt, takk
 047 Kan du hjelpe meg å finne dette
-048 Vi er tomme for melk og brød
+048 Vi har gått tom for melk og brød
 049 Det trenger litt mer salt
 050 La oss lage en handleliste
 051 Jeg trenger en kilo tomater
@@ -222,7 +222,7 @@ LANG['nb'] = """001 Gratulerer med den nye jobben
 056 Jeg vil gjerne ha full refusjon
 057 Kan vi komme til enighet
 058 Hva om vi prøver det slik
-059 La oss sette det på trykk
+059 La oss få det skriftlig
 060 La oss drøfte vilkårene tydelig
 061 Kan vi finne en middelvei
 062 Er det noe fleksibilitet på prisen
@@ -239,17 +239,17 @@ LANG['nb'] = """001 Gratulerer med den nye jobben
 073 Jevn innsats er nøkkelen til god form
 074 Her er passet og boardingkortet mitt
 075 Jeg vil gjerne ha vindusplass
-076 Hvilken gate går flyet mitt fra
-077 Hvor mange vesker sjekker du inn
+076 Fra hvilken utgang går flyet mitt
+077 Hvor mange kofferter sjekker du inn
 078 Sett telefonen i flymodus
 079 Hva er formålet med besøket ditt
 080 Jeg vil gjerne sjekke inn"""
 LANG['fil'] = """001 Binabati kita sa bago mong trabaho
 002 Magaling ang nagawa mo
 003 Hangad ko ang patuloy mong tagumpay
-004 Kaya mo yan
+004 Kaya mo iyan
 005 Huwag kang sumuko
-006 Ipagpatuloy mo ang magandang gawa
+006 Ipagpatuloy mo ang mahusay na trabaho
 007 Magiging maayos din ang lahat
 008 Naniniwala ako sa iyo
 009 Kaya mo ito
@@ -258,7 +258,7 @@ LANG['fil'] = """001 Binabati kita sa bago mong trabaho
 012 Mahalaga ang bawat maliit na hakbang
 013 Malaki ang pag-unlad mo
 014 Manatiling positibo at matiyaga
-015 Tinutulungan ka ng pagkakamali na lumago
+015 Tinutulungan ka ng mga pagkakamali na lumago
 016 Napakahusay ng pagharap mo roon
 017 Bukod pa riyan
 018 Sa kabilang banda
@@ -278,11 +278,11 @@ LANG['fil'] = """001 Binabati kita sa bago mong trabaho
 032 Nauubusan na tayo ng oras
 033 Ano ang lagay ng panahon ngayon
 034 Ano ang temperatura ngayon
-035 Sana ay lumiwanag na agad
-036 Ano ang pagtataya para bukas
-037 Magsuot ng mainit, malamig sa labas
+035 Sana ay luminaw ang panahon agad
+036 Ano ang pagtataya ng panahon para bukas
+037 Magsuot ng makapal na damit, malamig sa labas
 038 Maaari ko bang makita ang menu
-039 Iihaw na manok ang akin
+039 Inihaw na manok ang akin
 040 Gusto ko ng kape na dadalhin
 041 Kailangan pa namin ng ilang minuto
 042 Maaari bang makakuha ng lalagyan na dadalhin
@@ -320,7 +320,7 @@ LANG['fil'] = """001 Binabati kita sa bago mong trabaho
 074 Narito ang aking pasaporte at boarding pass
 075 Gusto ko ng upuan sa tabi ng bintana
 076 Saang gate aalis ang aking flight
-077 Ilang bag ang ilalagay mo sa kargamento
+077 Ilang bag ang i-che-check in mo
 078 Ilagay mo ang telepono sa airplane mode
 079 Ano ang layunin ng pagbisita mo
 080 Gusto kong mag-check in"""

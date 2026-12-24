@@ -121,7 +121,7 @@ home.house_rooms,whistle,صفارة,விசில்
 home.tools_repair,workshop,ورشة,பட்டறை
 life.appearance,chubby,ممتلئ,கொழுகொழுப்பான
 life.appearance,elderly,مسن,வயதான
-life.appearance,middle-aged,في منتصف العمر,நடுத்தர
+life.appearance,middle-aged,في منتصف العمر,நடுத்தரவயதான
 life.body_health,blister,بثرة,கொப்புளம்
 life.body_health,cramp,تشنج,பிடிப்பு
 life.body_health,dimple,غمازة,கன்னக்குழி
@@ -169,7 +169,7 @@ life.greetings_manners,formality,رسمية,சம்பிரதாயம்
 life.greetings_manners,gesture,إيماءة,சைகை
 life.greetings_manners,greet,يحيي,வரவேற்றல்
 life.greetings_manners,introduction,تعريف,அறிமுகம்
-life.greetings_manners,manners,آداب,பண்பாடு
+life.greetings_manners,manners,آداب,நற்பண்பு
 life.greetings_manners,mister,سيد,திரு
 life.greetings_manners,okay,حسنًا,சரி
 life.greetings_manners,politeness,تهذيب,பணிவு
@@ -190,7 +190,7 @@ life.personality,emotional,عاطفي,உணர்ச்சிவசப்பட
 life.personality,forgetful,كثير النسيان,மறதியான
 life.personality,open-minded,منفتح,திறந்தமனதுடைய
 life.personality,rude,فظ,முரட்டுத்தனமான
-life.personality,sensitive,حساس,மென்மையான
+life.personality,sensitive,حساس,உணர்திறன்மிக்க
 life.personality,serious,جاد,தீவிரமான
 life.personality,talkative,ثرثار,வளவளப்பான
 life.produce,asparagus,هليون,தண்ணீர்விட்டான்
@@ -276,7 +276,7 @@ study.business,shareholder,مساهم,பங்குதாரர்
 study.business,supplier,مورد,விநியோகஸ்தர்
 study.business,vacancy,وظيفة شاغرة,காலியிடம்
 study.computing,algorithm,خوارزمية,வழிமுறைமை
-study.computing,bandwidth,عرض النطاق,அலைவரிசை
+study.computing,bandwidth,عرض النطاق,அலைக்கற்றைஅகலம்
 study.computing,bug,خلل برمجي,பிழை
 study.computing,chat,دردشة,அரட்டை
 study.computing,login,تسجيل الدخول,உள்நுழைவு
@@ -327,7 +327,7 @@ study.questions_pron,nobody,لا أحد,யாருமில்லை
 study.questions_pron,nothing,لا شيء,ஒன்றுமில்லை
 study.questions_pron,other,آخر,பிற
 study.questions_pron,others,آخرون,மற்றவர்கள்
-study.questions_pron,ours,لنا,நமது
+study.questions_pron,ours,لنا,நம்முடையது
 study.questions_pron,ourselves,أنفسنا,நாமே
 study.questions_pron,somebody,شخص ما,
 study.questions_pron,somewhere,مكان ما,எங்கோ
@@ -341,7 +341,7 @@ study.science_lab,conclusion,استنتاج,முடிவுரை
 study.science_lab,dissolve,يذيب,கரைதல்
 study.science_lab,evaporation,تبخر,ஆவியாதல்
 study.science_lab,evidence,دليل,ஆதாரம்
-study.science_lab,freezing,تجمد,உறைபனி
+study.science_lab,freezing,تجمد,உறைதல்
 study.science_lab,melting,انصهار,உருகுதல்
 study.science_lab,prism,منشور,முப்பட்டகம்
 study.science_lab,reaction,تفاعل,எதிர்வினை
@@ -398,7 +398,7 @@ study.verbs_daily,earn,يكسب,சம்பாதித்தல்
 study.verbs_daily,educate,يعلّم,
 study.verbs_daily,embrace,يعانق,அணைத்தல்
 study.verbs_daily,emerge,يظهر,வெளிப்படுதல்
-study.verbs_daily,enable,يمكّن,இயக்குதல்
+study.verbs_daily,enable,يمكّن,இயலச்செய்தல்
 study.verbs_daily,encourage,يشجع,ஊக்குவித்தல்
 study.verbs_daily,endure,يتحمل,தாங்குதல்
 study.verbs_daily,engage,يشرك,ஈடுபடுதல்
@@ -451,7 +451,7 @@ study.verbs_daily,participate,يشارك,பங்கேற்றல்
 study.verbs_daily,pierce,يثقب,துளையிடுதல்
 study.verbs_daily,pinch,يقرص,கிள்ளுதல்
 study.verbs_daily,polish,يلمّع,மெருகூட்டுதல்
-study.verbs_daily,pretend,يتظاهر,நடித்தல்
+study.verbs_daily,pretend,يتظاهر,பாசாங்குசெய்தல்
 study.verbs_daily,promote,يروج,
 study.verbs_daily,propose,يقترح,முன்மொழிதல்
 study.verbs_daily,punish,يعاقب,தண்டித்தல்
@@ -502,7 +502,7 @@ study.verbs_daily,wait,ينتظر,காத்திருத்தல்
 study.verbs_daily,weave,ينسج,நெய்தல்
 study.verbs_daily,witness,يشهد,சாட்சியமளித்தல்
 study.verbs_daily,wrap,يلفّ,சுற்றுதல்
-study.verbs_mind,admire,يعجب,வியத்தல்
+study.verbs_mind,admire,يعجب,பாராட்டுதல்
 study.verbs_mind,expect,يتوقع,எதிர்பார்த்தல்
 study.verbs_mind,predict,يتنبأ,கணித்தல்
 study.verbs_mind,reason,يستدل,ஆராய்தல்
@@ -529,7 +529,7 @@ world.buildings_places,theater,مسرح,
 world.city_directions,flyover,جسر علوي,மேம்பாலம்
 world.city_directions,pedestrian,مشاة,பாதசாரி
 world.city_directions,roundabout,دوار,ரவுண்டானா
-world.city_directions,signboard,لافتة,பலகை
+world.city_directions,signboard,لافتة,பெயர்ப்பலகை
 world.city_directions,suburb,ضاحية,புறநகர்
 world.city_directions,town,بلدة,நகரம்
 world.city_directions,underpass,نفق مشاة,சுரங்கப்பாதை
@@ -561,18 +561,18 @@ world.common_01,model,نموذج,மாதிரி
 world.common_01,modern,حديث,நவீன
 world.common_01,moment,لحظة,கணம்
 world.common_01,movement,حركة,நகர்வு
-world.common_01,natural,طبيعي,இயற்கை
+world.common_01,natural,طبيعي,இயற்கையான
 world.common_01,note,ملاحظة,குறிப்பு
 world.common_01,past,ماضي,கடந்தகாலம்
 world.common_01,peace,سلام,அமைதி
-world.common_01,perfect,مثالي,சரியான
+world.common_01,perfect,مثالي,முழுமையான
 world.common_01,performance,أداء,செயல்திறன்
 world.common_01,personal,شخصي,தனிப்பட்ட
 world.common_01,picture,صورة,படம்
 world.common_01,place,مكان,இடம்
 world.common_01,point,نقطة,புள்ளி
 world.common_01,population,سكان,மக்கள்தொகை
-world.common_01,position,موضع,பதவி
+world.common_01,position,موضع,நிலை
 world.common_01,positive,إيجابي,நேர்மறையான
 world.common_01,pressure,ضغط,அழுத்தம்
 world.common_01,private,خاص,தனியார்
@@ -610,7 +610,7 @@ world.environment,blizzard,عاصفة ثلجية,பனிப்புயல்
 world.environment,chip,رقاقة,சில்லு
 world.environment,compost,سماد عضوي,உரம்
 world.environment,deforestation,إزالة الغابات,காடழிப்பு
-world.environment,ecosystem,نظام بيئي,சூழலியல்
+world.environment,ecosystem,نظام بيئي,சூழல்மண்டலம்
 world.environment,landfill,مكب نفايات,குப்பைமேடு
 world.environment,neutron,نيوترون,நியூட்ரான்
 world.environment,nucleus,نواة,உட்கரு
@@ -668,7 +668,7 @@ world.sea_life,catfish,قرموط,கெளுத்தி
 world.sea_life,mussel,بلح البحر,
 world.sea_life,reef,شعاب,பவளப்பாறை
 world.sea_life,squid,حبار,கணவாய்
-world.sea_life,stingray,رعاد,திருக்கை
+world.sea_life,stingray,راي لاسع,திருக்கை
 world.sea_life,swordfish,سمك السيف,வாள்மீன்
 world.shapes_sizes,bulky,ضخم,பருமனான
 world.shapes_sizes,medium,متوسط,நடுத்தர
@@ -679,7 +679,7 @@ world.space,uranus,أورانوس,யுரேனஸ்
 world.space,venus,الزهرة,வெள்ளி
 world.sports_fitness,kabaddi,كابادي,கபடி
 world.sports_fitness,lap,لفة,சுற்று
-world.sports_fitness,stamina,قدرة التحمل,ஆற்றல்
+world.sports_fitness,stamina,قدرة التحمل,தாங்கும் திறன்
 world.sports_fitness,weightlifting,رفع الأثقال,பளுதூக்குதல்
 world.transport_travel,ferry,عبارة,படகு
 world.transport_travel,journey,رحلة طويلة,பயணம்
@@ -699,7 +699,7 @@ world.water_sea,paddle,مجداف,துடுப்பு
 world.water_sea,raft,طوف,தெப்பம்
 world.water_sea,shipwreck,حطام سفينة,கப்பல்சிதைவு
 world.wild_animals,anteater,آكل النمل,எறும்புத்தின்னி
-world.wild_animals,bison,بيسون,காட்டெருமை
+world.wild_animals,bison,بيسون,பைசன்
 world.wild_animals,cheetah,فهد,
 world.wild_animals,koala,كوالا,கோலா
 world.wild_animals,mongoose,نمس,கீரி

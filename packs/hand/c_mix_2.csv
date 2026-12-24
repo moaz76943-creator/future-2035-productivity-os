@@ -21,12 +21,12 @@ world.city_directions,town,بلدة,,ਕਸਬਾ,,ಪಟ್ಟಣ,പട്ട�
 world.common_01,peace,سلام,සාමය,ਸ਼ਾਂਤੀ,શાંતિ,ಶಾಂತಿ,സമാധാനം
 world.common_01,truth,حقيقة,සත්‍යය,ਸੱਚ,સત્ય,ಸತ್ಯ,സത്യം
 world.common_01,risk,مخاطرة,අවදානම,ਜੋਖਮ,જોખમ,ಅಪಾಯ,അപകടസാധ്യത
-study.verbs_mind,reason,يستدل,හේතුව,ਕਾਰਨ,કારણ,ಕಾರಣ,കാരണം
+study.verbs_mind,reason,سبب,හේතුව,ਕਾਰਨ,કારણ,ಕಾರಣ,കാരണം
 world.common_01,region,منطقة,ප්‍රදේශය,ਖੇਤਰ,પ્રદેશ,ಪ್ರದೇಶ,പ്രദേശം
 world.hotel_tourism,ruins,آثار,නටබුන්,ਖੰਡਰ,ખંડેર,,അവശിഷ്ടം
 study.office_tech,scanner,ماسح ضوئي,ස්කෑනරය,ਸਕੈਨਰ,સ્કેનર,ಸ್ಕ್ಯಾನರ್,സ്കാനർ
-world.transport_travel,platform,رصيف,වේදිකාව,ਪਲੇਟਫਾਰਮ,પ્લેટફોર્મ,ವೇದಿಕೆ,പ്ലാറ്റ്ഫോം
-study.science_lab,solution,محلول,විසඳුම,ਹੱਲ,ઉકેલ,ಪರಿಹಾರ,പരിഹാരം
+world.transport_travel,platform,رصيف,වේදිකාව,ਪਲੇਟਫਾਰਮ,પ્લેટફોર્મ,ಪ್ಲಾಟ್‌ಫಾರ್ಮ್,പ്ലാറ്റ്ഫോം
+study.science_lab,solution,محلول,ද්‍රාවණය,ਘੋਲ,દ્રાવણ,ದ್ರಾವಣ,ലായനി
 world.common_01,problem,مشكلة,ගැටලුව,ਸਮੱਸਿਆ,સમસ્યા,ಸಮಸ್ಯೆ,പ്രശ്നം
 world.common_01,technology,تكنولوجيا,තාක්ෂණය,ਤਕਨਾਲੋਜੀ,ટેકનોલોજી,ತಂತ್ರಜ್ಞಾನ,സാങ്കേതികവിദ്യ
 study.science_lab,sample,عينة,සාම්පලය,ਨਮੂਨਾ,નમૂનો,ಮಾದರಿ,സാമ്പിൾ
@@ -51,4 +51,4 @@ common.ideas,trend,اتجاه عام,ප්‍රවණතාව,ਰੁਝਾਨ
 world.common_01,value,قيمة,වටිනාකම,ਮੁੱਲ,મૂલ્ય,ಮೌಲ್ಯ,മൂല്യം
 common.ideas,vision,رؤية,දැක්ම,ਦ੍ਰਿਸ਼ਟੀ,દૃષ્ટિ,ದೃಷ್ಟಿ,കാഴ്ച
 world.common_01,wish,أمنية,ප්‍රාර්ථනාව,ਇੱਛਾ,ઇચ્છા,ಹಾರೈಕೆ,ആഗ്രഹം
-study.verbs_mind,worry,يقلق,කනස්සල්ල,ਚਿੰਤਾ,ચિંતા,ಚಿಂತೆ,ആശങ്ക
+study.verbs_mind,worry,قلق,කනස්සල්ල,ਚਿੰਤਾ,ચિંતા,ಚಿಂತೆ,ആശങ്ക

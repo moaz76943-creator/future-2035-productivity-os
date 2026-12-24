@@ -27,7 +27,7 @@ phrases.shop_find,do you have this in blue,هل لديكم هذا باللون �
 phrases.shop_find,I am looking for a gift,أبحث عن هدية,Caut un cadou,Ajándékot keresek,Etsin lahjaa,Ψάχνω ένα δώρο,Търся подарък,Jeg leder efter en gave
 phrases.shop_price,how much is this,كم سعر هذا,Cât costă asta,Mennyibe kerül ez,Paljonko tämä maksaa,Πόσο κάνει αυτό,Колко струва това,Hvad koster den her
 phrases.shop_try,can I try this on,هل يمكنني تجربة هذا,Pot să probez asta,Felpróbálhatom ezt,Voinko sovittaa tätä,Μπορώ να το δοκιμάσω,Мога ли да пробвам това,Må jeg prøve den her
-phrases.shop_try,do you have it in another color,هل لديكم لون آخر,Aveți și altă culoare,Van másik színben is,Onko tätä toisena värinä,Το έχετε σε άλλο χρώμα,Имате ли го в друг цвят,Har I den i en anden farve
+phrases.shop_try,do you have it in another color,هل لديكم هذا بلون آخر,Aveți și altă culoare,Van másik színben is,Onko tätä toisena värinä,Το έχετε σε άλλο χρώμα,Имате ли го в друг цвят,Har I den i en anden farve
 phrases.shop_pay,I will take these two,سآخذ هذين,Le iau pe astea două,Ezt a kettőt kérem,Otan nämä kaksi,Θα πάρω αυτά τα δύο,Ще взема тези две,Jeg tager de to her
 phrases.shop_pay,do you have a bag,هل لديكم كيس,Aveți o pungă,Van szatyruk,Onko teillä kassia,Έχετε σακούλα,Имате ли торбичка,Har I en pose
 phrases.shop_pay,could you wrap it as a gift,هل يمكنكم تغليفه كهدية,Puteți să o împachetați cadou,Becsomagolná ajándéknak,Voisitteko paketoida tämän lahjaksi,Μπορείτε να το τυλίξετε για δώρο,Можете ли да го опаковате като подарък,Kan I pakke den ind som gave
@@ -36,19 +36,19 @@ phrases.eat_table,could we sit by the window,هل يمكننا الجلوس قر
 phrases.eat_table,we have a reservation,لدينا حجز,Avem o rezervare,Van foglalásunk,Meillä on pöytävaraus,Έχουμε κράτηση,Имаме резервация,Vi har en reservation
 phrases.eat_order,I would like the soup,أريد الحساء,Aș dori supa,A levest kérem,Haluaisin keiton,Θα ήθελα τη σούπα,"Моля, супата",Jeg vil gerne have suppen
 phrases.eat_order,is this dish spicy,هل هذا الطبق حار,E picant acest fel de mâncare,Csípős ez az étel,Onko tämä ruoka tulista,Είναι πικάντικο αυτό το πιάτο,Лютива ли е тази храна,Er retten stærk
-phrases.eat_order,could I have it without onions,هل يمكن بدون بصل,Se poate fără ceapă,Lehet hagyma nélkül,Voisinko saada sen ilman sipulia,Μπορώ να το έχω χωρίς κρεμμύδι,Може ли без лук,Kan jeg få den uden løg
+phrases.eat_order,could I have it without onions,هل يمكن تقديمه بدون بصل,Se poate fără ceapă,Lehet hagyma nélkül,Voisinko saada sen ilman sipulia,Μπορώ να το έχω χωρίς κρεμμύδι,Може ли без лук,Kan jeg få den uden løg
 phrases.eat_diet,I am allergic to nuts,لدي حساسية من المكسرات,Am alergie la nuci,Allergiás vagyok a diófélékre,Olen allerginen pähkinöille,Έχω αλλεργία στους ξηρούς καρπούς,Имам алергия към ядки,Jeg er allergisk over for nødder
 phrases.eat_diet,does it contain milk,هل يحتوي على حليب,Conține lapte,Van benne tej,Sisältääkö tämä maitoa,Περιέχει γάλα,Съдържа ли мляко,Indeholder den mælk
 phrases.eat_diet,I cannot eat anything with eggs,لا أستطيع تناول أي شيء فيه بيض,Nu pot mânca nimic cu ouă,Nem ehetek tojásos ételt,"En voi syödä mitään, missä on kananmunaa",Δεν μπορώ να φάω τίποτα με αυγά,Не мога да ям нищо с яйца,Jeg må ikke spise noget med æg
 phrases.eat_bill,could we pay separately,هل يمكننا الدفع بشكل منفصل,Putem plăti separat,Fizethetünk külön,Voimmeko maksaa erikseen,Μπορούμε να πληρώσουμε ξεχωριστά,Можем ли да платим поотделно,Kan vi betale hver for sig
-phrases.eat_bill,is the service included,هل الخدمة مشمولة,Serviciul este inclus,A kiszolgálás benne van,Onko palvelu mukana hinnassa,Περιλαμβάνεται το σέρβις,Включено ли е обслужването,Er service inkluderet
+phrases.eat_bill,is the service included,هل الخدمة مشمولة,Serviciul este inclus,A kiszolgálás benne van az árban,Onko palvelu mukana hinnassa,Περιλαμβάνεται το σέρβις,Включено ли е обслужването,Er service inkluderet
 phrases.dir_ask,how far is it,كم المسافة إلى هناك,Cât de departe e,Milyen messze van,Kuinka kaukana se on,Πόσο μακριά είναι,Колко е далеч,Hvor langt er der
 phrases.transport,"one ticket, please",تذكرة واحدة من فضلك,"Un bilet, vă rog",Egy jegyet kérek,"Yksi lippu, kiitos","Ένα εισιτήριο, παρακαλώ","Един билет, моля","En billet, tak"
 phrases.transport,when does the next train leave,متى يغادر القطار التالي,Când pleacă următorul tren,Mikor indul a következő vonat,Milloin seuraava juna lähtee,Πότε φεύγει το επόμενο τρένο,Кога тръгва следващият влак,Hvornår går næste tog
 phrases.transport,which platform does it leave from,من أي رصيف يغادر,De la ce peron pleacă,Melyik vágányról indul,Miltä laiturilta se lähtee,Από ποια αποβάθρα φεύγει,От кой перон тръгва,Fra hvilket spor går det
-phrases.transport,how many stops is it,كم عدد المحطات,Câte stații sunt,Hány megálló van odáig,Montako pysäkkiä sinne on,Πόσες στάσεις είναι,Колко спирки са,Hvor mange stop er der
+phrases.transport,how many stops is it,كم محطة متبقية,Câte stații sunt,Hány megálló van odáig,Montako pysäkkiä sinne on,Πόσες στάσεις είναι,Колко спирки са,Hvor mange stop er der
 phrases.airport,where is the check-in desk,أين مكتب تسجيل الوصول,Unde este biroul de check-in,Hol van a bejelentkezési pult,Missä on lähtöselvitys,Πού είναι η έκδοση καρτών επιβίβασης,Къде е гишето за регистрация,Hvor er check-in-skranken
-phrases.airport,I missed my connection,فاتتني رحلة الربط,Am pierdut legătura,Lekéstem a csatlakozást,Myöhästyin jatkoyhteydestä,Έχασα τη σύνδεση,Изпуснах връзката си,Jeg missede min forbindelse
+phrases.airport,I missed my connection,فاتتني رحلة الربط,Am pierdut legătura,Lekéstem a csatlakozást,Myöhästyin jatkoyhteydestä,Έχασα την ανταπόκριση,Изпуснах връзката си,Jeg missede min forbindelse
 phrases.hotel,I would like to check in,أريد تسجيل الوصول,Aș dori să fac check-in,Szeretnék bejelentkezni,Haluaisin kirjautua sisään,Θα ήθελα να δηλώσω άφιξη,Искам да се регистрирам,Jeg vil gerne checke ind
 phrases.hotel,what time is breakfast,متى يُقدَّم الإفطار,La ce oră este micul dejun,Hánykor van a reggeli,Mihin aikaan on aamiainen,Τι ώρα είναι το πρωινό,В колко часа е закуската,Hvornår er der morgenmad
 phrases.hotel,the room is too noisy,الغرفة صاخبة جدًا,Camera este prea zgomotoasă,A szoba túl zajos,Huone on liian meluisa,Το δωμάτιο έχει πολύ θόρυβο,Стаята е твърде шумна,Værelset er for støjende
@@ -57,7 +57,7 @@ phrases.sights,can we take a photo here,هل يمكننا التصوير هنا,
 phrases.sights,what is the history of this place,ما تاريخ هذا المكان,Care este istoria acestui loc,Mi ennek a helynek a története,Mikä on tämän paikan historia,Ποια είναι η ιστορία αυτού του τόπου,Каква е историята на това място,Hvad er stedets historie
 phrases.sights,where is the best view,أين أفضل إطلالة,Unde este cea mai frumoasă priveliște,Hol a legszebb a kilátás,Missä on paras näkymä,Πού είναι η καλύτερη θέα,Къде е най-хубавата гледка,Hvor er den bedste udsigt
 phrases.office,I will send you the report,سأرسل لك التقرير,Vă trimit raportul,Elküldöm a jelentést,Lähetän teille raportin,Θα σας στείλω την αναφορά,Ще ви изпратя доклада,Jeg sender jer rapporten
-phrases.office,I will get back to you today,سأعود إليك اليوم,Vă răspund astăzi,Ma visszajelzek,Palaan asiaan tänään,Θα επικοινωνήσω μαζί σας σήμερα,Ще ви отговоря днес,Jeg vender tilbage i dag
+phrases.office,I will get back to you today,سأرد عليك اليوم,Vă răspund astăzi,Ma még jelentkezem,Palaan asiaan tänään,Θα επικοινωνήσω μαζί σας σήμερα,Ще ви отговоря днес,Jeg vender tilbage i dag
 phrases.office,please send it by tomorrow,يرجى إرساله بحلول الغد,"Trimiteți-l, vă rog, până mâine","Kérem, holnapig küldje el",Lähettäkää se huomiseen mennessä,"Στείλτε το, παρακαλώ, μέχρι αύριο","Моля, изпратете го до утре","Send den senest i morgen, tak"
 phrases.meeting,can everyone see my screen,هل يرى الجميع شاشتي,Vede toată lumea ecranul meu,Mindenki látja a képernyőmet,Näkevätkö kaikki näyttöni,Βλέπουν όλοι την οθόνη μου,Всички ли виждат екрана ми,Kan alle se min skærm
 phrases.meeting,I would like to add something,أود أن أضيف شيئًا,Aș vrea să adaug ceva,Szeretnék hozzátenni valamit,Haluaisin lisätä jotain,Θα ήθελα να προσθέσω κάτι,Искам да добавя нещо,Jeg vil gerne tilføje noget
@@ -76,7 +76,7 @@ phrases.emergency,someone is hurt,هناك شخص مصاب,Cineva este rănit,Va
 phrases.call,"hello, who is this",مرحبًا، من المتحدث,"Alo, cine este","Halló, ki az","Haloo, kuka siellä on","Εμπρός, ποιος είναι","Ало, кой е","Hallo, hvem er det"
 phrases.call,can I speak to the manager,هل يمكنني التحدث إلى المدير,Pot vorbi cu managerul,Beszélhetek a vezetővel,Saisinko puhua esimiehelle,Μπορώ να μιλήσω με τον διευθυντή,Мога ли да говоря с управителя,Må jeg tale med lederen
 phrases.call,please hold on a moment,انتظر لحظة من فضلك,Vă rog să așteptați un moment,"Kérem, várjon egy pillanatot","Odottakaa hetki, kiitos","Περιμένετε μια στιγμή, παρακαλώ","Моля, изчакайте за момент","Vent et øjeblik, tak"
-phrases.call,could you call me back,هل يمكنك الاتصال بي لاحقًا,Puteți să mă sunați înapoi,Visszahívna,Voisitteko soittaa takaisin,Μπορείτε να με καλέσετε πίσω,Можете ли да ми се обадите обратно,Kan I ringe tilbage
+phrases.call,could you call me back,هل يمكنك معاودة الاتصال بي,Puteți să mă sunați înapoi,Visszahívna,Voisitteko soittaa takaisin,Μπορείτε να με καλέσετε πίσω,Можете ли да ми се обадите обратно,Kan I ringe tilbage
 phrases.message,I will call you later,سأتصل بك لاحقًا,Te sun mai târziu,Később hívlak,Soitan sinulle myöhemmin,Θα σε πάρω αργότερα,Ще ти се обадя по-късно,Jeg ringer til dig senere
 phrases.message,thanks for your message,شكرًا على رسالتك,Mulțumesc pentru mesaj,Köszönöm az üzenetet,Kiitos viestistäsi,Ευχαριστώ για το μήνυμά σου,Благодаря за съобщението,Tak for din besked
 phrases.message,see you there,نلتقي هناك,Ne vedem acolo,Ott találkozunk,Nähdään siellä,Τα λέμε εκεί,Ще се видим там,Vi ses der

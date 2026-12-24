@@ -23,8 +23,8 @@ life.clothing,saree,ساري,sari,sari
 life.clothing,utility jacket,سترة عملية,chaqueta de trabajo,veste de travail
 life.cooking_methods,fill,يحشو,rellenar,farcir
 life.cooking_methods,saute,يقلي بسرعة,saltear,sauter
-life.daily_routine,mundane,عادي,mundano,banal
-life.daily_routine,rejuvenate,تجديد النشاط,rejuvenecer,rajeunir
+life.daily_routine,mundane,عادي,cotidiano,banal
+life.daily_routine,rejuvenate,يجدد الشباب,rejuvenecer,rajeunir
 life.dairy_bakery,curd,لبن رائب,cuajada,caillé
 life.drinks,cardamom tea,شاي بالهيل,té de cardamomo,
 life.food_drink,aroma,رائحة عطرة,aroma,arôme
@@ -92,9 +92,9 @@ life.personal_care,talcum powder,بودرة تلك,polvos de talco,poudre de tal
 life.personal_care,toothpick,عود أسنان,palillo,cure-dent
 life.personal_care,tweezers,ملقط,pinzas,pince à épiler
 life.personality,adventurous,مغامر,aventurero,aventureux
-life.personality,easygoing,سهل التعامل,tolerante,facile à vivre
+life.personality,easygoing,سهل التعامل,de trato fácil,facile à vivre
 life.personality,emotional,عاطفي,emocional,émotif
-life.personality,forgetful,كثير النسيان,olvidadizo,distrait
+life.personality,forgetful,كثير النسيان,olvidadizo,oublieux
 life.personality,impatient,قليل الصبر,impaciente,impatient
 life.personality,open-minded,منفتح,de mente abierta,ouvert d'esprit
 life.personality,rude,فظ,grosero,impoli
@@ -109,7 +109,7 @@ life.produce,curry leaves,أوراق الكاري,hojas de curry,feuilles de cur
 life.produce,custard apple,قشطة,chirimoya,pomme cannelle
 life.produce,dragon fruit,فاكهة التنين,fruta del dragón,fruit du dragon
 life.produce,fruit basket,سلة فواكه,cesta de frutas,corbeille de fruits
-life.produce,jackfruit,جاك فروت,yaca,jacquier
+life.produce,jackfruit,جاك فروت,yaca,fruit du jacquier
 life.produce,kale,كرنب أجعد,col rizada,chou frisé
 life.produce,mulberry,توت,mora,
 life.produce,rind,قشرة,corteza,écorce
@@ -139,7 +139,7 @@ life.shopping,haggling,مساومة,,
 life.shopping,inventory,مخزون,,inventaire
 life.shopping,merchandise,بضاعة,mercancía,marchandise
 life.shopping,new arrival,وصل حديثا,novedad,nouveauté
-life.shopping,overpriced,باهظ الثمن,sobrevalorado,hors de prix
+life.shopping,overpriced,باهظ الثمن,demasiado caro,hors de prix
 life.shopping,queue,طابور,cola,file d'attente
 life.shopping,retail,تجزئة,,vente au détail
 life.shopping,total price,السعر الإجمالي,precio total,prix total
@@ -154,7 +154,7 @@ life.spices_grains,gram flour,دقيق الحمص,harina de garbanzo,
 life.spices_grains,mung beans,فول المونج,frijoles mungo,haricots mungo
 life.spices_grains,paprika,بابريكا,pimentón,paprika
 life.spices_grains,sorghum,ذرة رفيعة,sorgo,sorgho
-life.spices_grains,split lentils,عدس مجروش,lentejas partidas,lentilles corail
+life.spices_grains,split lentils,عدس مجروش,lentejas partidas,lentilles cassées
 life.spices_grains,sumac,سماق,zumaque,sumac
 life.sweets_snacks,brownie,براوني,brownie,brownie
 life.sweets_snacks,cheesecake,تشيز كيك,tarta de queso,gâteau au fromage
@@ -166,4 +166,4 @@ life.sweets_snacks,lollipop,مصاصة,piruleta,sucette
 life.sweets_snacks,pretzels,بريتزل,pretzels,bretzels
 life.sweets_snacks,samosa,سمبوسة,samosa,samossa
 life.sweets_snacks,toffee,توفي,caramelo blando,caramel mou
-life.sweets_snacks,trail mix,مكسرات مشكلة,,
+life.sweets_snacks,trail mix,خلطة مكسرات وفواكه مجففة,,

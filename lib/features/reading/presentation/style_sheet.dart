@@ -43,7 +43,7 @@ class _StyleSheetState extends ConsumerState<_StyleSheet> {
       children: [
         SizedBox(width: 104, child: Text(label, maxLines: 2, overflow: TextOverflow.ellipsis)),
         Expanded(child: Slider(value: v.clamp(lo, hi), min: lo, max: hi, divisions: divisions, onChanged: on)),
-        SizedBox(width: 38, child: Text(v.toStringAsFixed(v >= 10 ? 0 : 1), textAlign: TextAlign.end)),
+        SizedBox(width: 38, child: Text(context.fmt.number(v, decimals: v >= 10 ? 0 : 1), textAlign: TextAlign.end)),
       ],
     );
 

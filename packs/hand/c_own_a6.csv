@@ -14,7 +14,7 @@ study.math,probability,احتمال,Wahrscheinlichkeit,probabilità,probabilidad
 study.math,remainder,باقي,Rest,resto,resto,rest
 study.math,square root,جذر تربيعي,Quadratwurzel,radice,raiz,wortel
 study.math,statistics,إحصاء,Statistik,statistica,estatística,statistiek
-study.numbers_time,timezone,منطقة زمنية,Zeitzone,fuso,fuso,tijdzone
+study.numbers_time,timezone,منطقة زمنية,Zeitzone,fuso orario,fuso horário,tijdzone
 study.prepositions,according to,وفقا لـ,laut,secondo,segundo,volgens
 study.prepositions,against,ضد,gegen,contro,contra,tegen
 study.prepositions,because of,بسبب,wegen,,,wegens
@@ -42,7 +42,7 @@ study.questions_pron,others,آخرون,übrige,altri,outros,anderen
 study.school,chalk,طباشير,Kreide,gesso,,krijt
 study.school,college,كلية,Hochschule,collegio,faculdade,hogeschool
 study.school,field trip,رحلة مدرسية,Exkursion,gita,excursão,excursie
-study.school,kindergarten,روضة,Kindergarten,asilo,,kleuterschool
+study.school,kindergarten,روضة,Kindergarten,asilo infantile,,kleuterschool
 study.school,principal,مدير المدرسة,Schulleiter,preside,diretor,directeur
 study.school,recess,استراحة,Pause,ricreazione,recreio,pauze
 study.school,school bus,حافلة مدرسية,Schulbus,scuolabus,,schoolbus
@@ -118,8 +118,8 @@ study.verbs_motion,shake,يهز,schütteln,scuotere,sacudir,schudden
 study.verbs_motion,step,يخطو,schreiten,,,stappen
 study.verbs_motion,throw,يرمي,schleudern,scagliare,,gooien
 study.verbs_motion,wander,يتجول,wandern,vagare,vaguear,zwerven
-study.verbs_motion,wave hand,يلوح,winken,salutare,,
-world.birds_insects,centipede,ذات المئة,Hundertfüßer,,,
+study.verbs_motion,wave hand,يلوح,winken,salutare con la mano,,
+world.birds_insects,centipede,ذات المئة قدم,Hundertfüßer,,,
 world.common_01,action,فعل,Handlung,azione,ação,actie
 world.common_01,additional,إضافي,zusätzlich,aggiuntivo,adicional,aanvullend
 world.common_01,age,عمر,Alter,età,idade,leeftijd
@@ -230,7 +230,7 @@ world.countries,ukraine,أوكرانيا,Ukraine,Ucraina,Ucrânia,Oekraïne
 world.countries,vietnam,فيتنام,Vietnam,Vietnam,Vietname,Vietnam
 world.countries,yemen,اليمن,Jemen,Yemen,Iémen,Jemen
 world.environment,touchscreen,شاشة لمس,Touchscreen,touchscreen,touchscreen,aanraakscherm
-world.farm,pesticide,مبيد حشري,Pestizid,pesticida,pesticida,pesticide
+world.farm,pesticide,مبيد آفات,Pestizid,pesticida,pesticida,pesticide
 world.farm,plough,محراث,,aratro,,ploeg
 world.farm,rural,ريفي,ländlich,rurale,rural,landelijk
 world.farm,sickle,منجل,Sichel,falce,foice,sikkel
@@ -307,7 +307,7 @@ world.professions,welder,لحّام,Schweißer,saldatore,soldador,lasser
 world.safety,evacuation,إخلاء,Evakuierung,evacuazione,evacuação,evacuatie
 world.safety,rescue,إنقاذ,Rettung,salvataggio,resgate,redding
 world.shapes_sizes,bulky,ضخم,sperrig,ingombrante,volumoso,omvangrijk
-world.shapes_sizes,medium,متوسط,mittel,medio,médio,middelmatig
+world.shapes_sizes,medium,متوسط,mittel,medio,médio,middelgroot
 world.shapes_sizes,petite,صغير الحجم,zierlich,minuta,miúdo,tenger
 world.shapes_sizes,spiral,حلزوني,Spirale,spirale,espiral,spiraal
 world.shapes_sizes,zigzag,متعرج,Zickzack,zigzag,ziguezague,zigzag

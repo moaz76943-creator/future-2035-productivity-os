@@ -9,6 +9,8 @@ import '../../../core/design_system/tokens.dart';
 import '../../../core/platform/incoming_file.dart';
 import '../../../l10n/gen/app_localizations.dart';
 import '../../../shared/widgets/dialogs.dart';
+import '../../notifications/data/notification_service.dart' show notificationL10n;
+import '../../settings/application/settings_providers.dart';
 import '../data/flashcards_repository.dart';
 import '../domain/deck_file.dart';
 import 'flashcards_providers.dart';
@@ -29,9 +31,15 @@ final incomingDeckProvider = Provider<void>((ref) {
     if (!ref.mounted || text == null || text.trim().isEmpty) return;
     final context = rootNavigatorKey.currentContext;
     String? deckId;
-    var added = 0;
+    var added = 0, similar = 0;
     try {
-      final info = parseDeckFile(text);
+      final info = parseDeckFile(
+        text,
+        fallbackName: (context != null && context.mounted
+                ? AppLocalizations.of(context)
+                : notificationL10n(ref.read(settingsProvider)))
+            .untitled,
+      );
       if (info == null) throw const FormatException('not a deck');
       final repo = ref.read(flashcardsRepositoryProvider);
       deckId = await repo.createDeck(
@@ -43,7 +51,9 @@ final incomingDeckProvider = Provider<void>((ref) {
       if (info.frontLang.isNotEmpty || info.backLang.isNotEmpty) {
         await repo.setDeckLanguages(deckId, front: info.frontLang, back: info.backLang);
       }
-      added = (await repo.importCards(deckId, text)).added;
+      final r = await repo.importCards(deckId, text);
+      added = r.added;
+      similar = r.similar;
     } on Object {
       deckId = null;
     }
@@ -53,7 +63,11 @@ final incomingDeckProvider = Provider<void>((ref) {
       showMessage(context, l10n.importFailed);
       return;
     }
-    showMessage(context, l10n.importCardsResult(added));
+    final result = l10n.importCardsResult(added);
+    showMessage(
+      context,
+      similar == 0 ? result : '$result · ${l10n.flashcardsDuplicateTitle}: $similar',
+    );
     unawaited(ref.read(routerProvider).push(Routes.deck(deckId)));
   }
 

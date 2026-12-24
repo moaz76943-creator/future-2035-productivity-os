@@ -28,7 +28,7 @@ home.house_rooms,bedroom,soveværelse
 home.house_rooms,kitchen,køkken
 home.house_rooms,bathroom,badeværelse
 home.house_rooms,toilet,toilet
-home.house_rooms,hall,hal
+home.house_rooms,hall,entré
 home.house_rooms,balcony,altan
 home.house_rooms,garage,garage
 home.house_rooms,attic,loftsrum
@@ -129,11 +129,11 @@ home.cooking_tools,rolling pin,kagerulle
 home.cooking_tools,measuring cup,målebæger
 home.cooking_tools,pressure cooker,trykkoger
 home.cooking_tools,teapot,tekande
-home.cooking_tools,tongs,grillfange
+home.cooking_tools,tongs,køkkentang
 home.cooking_tools,peeler,skræller
 home.cooking_tools,baking tray,bageplade
 home.cooking_tools,lid,låg
-home.cooking_tools,mortar and pestle,morter
+home.cooking_tools,mortar and pestle,morter og støder
 home.cooking_tools,oven mitt,grydelap
 home.cooking_tools,blender,blender
 home.cooking_tools,strainer,si
@@ -212,7 +212,7 @@ life.dairy_bakery,bun,bolle
 life.dairy_bakery,croissant,croissant
 life.dairy_bakery,flour,mel
 life.dairy_bakery,dough,dej
-life.dairy_bakery,bakery,bager
+life.dairy_bakery,bakery,bageri
 life.dairy_bakery,pie,tærte
 life.dairy_bakery,muffin,muffin
 life.dairy_bakery,baguette,baguette
@@ -227,7 +227,7 @@ life.dairy_bakery,baked,bagt
 life.meat_fish,chicken,kylling
 life.meat_fish,beef,oksekød
 life.meat_fish,lamb,lammekød
-life.meat_fish,mutton,fåredyr
+life.meat_fish,mutton,fårekød
 life.meat_fish,fish,fisk
 life.meat_fish,shrimp,rejer
 life.meat_fish,tuna,tun
@@ -267,7 +267,7 @@ life.sweets_snacks,sweet,sødt
 life.sweets_snacks,baklava,baklava
 life.sweets_snacks,donut,donut
 life.sweets_snacks,dried fruit,tørret frugt
-life.sweets_snacks,granola,müsli
+life.sweets_snacks,granola,granola
 life.sweets_snacks,pancake,pandekage
 life.sweets_snacks,snack,snack
 life.sweets_snacks,sugar,sukker
@@ -293,10 +293,10 @@ life.cooking_methods,heat,varme
 life.cooking_methods,cool down,køle ned
 life.cooking_methods,taste,smage
 life.cooking_methods,serve,servere
-life.cooking_methods,stew,gryderet
+life.cooking_methods,stew,simre
 life.cooking_methods,sprinkle,drysse
 life.cooking_methods,cut into cubes,skære i tern
-life.cooking_methods,cooked,kogt
+life.cooking_methods,cooked,tilberedt
 life.restaurant,restaurant,restaurant
 life.restaurant,menu,menukort
 life.restaurant,waiter,tjener
@@ -332,7 +332,7 @@ life.personal_care,razor,barberkniv
 life.personal_care,perfume,parfume
 life.personal_care,lotion,bodylotion
 life.personal_care,sunscreen,solcreme
-life.personal_care,nail clipper,neglesaks
+life.personal_care,nail clipper,negleklipper
 life.personal_care,tissue,papirlommetørklæde
 life.personal_care,deodorant,deodorant
 life.personal_care,hair oil,hårolie
@@ -403,7 +403,7 @@ life.relationships,teacher,lærer
 life.relationships,guest,gæst
 life.relationships,host,vært
 life.relationships,relative,slægtning
-life.relationships,cousin,fætter
+life.relationships,cousin,fætter/kusine
 life.relationships,uncle,onkel
 life.relationships,aunt,tante
 life.relationships,grandfather,bedstefar
@@ -456,7 +456,7 @@ life.hobbies,cycling,cykling
 life.hobbies,swimming,svømning
 life.hobbies,chess,skak
 life.hobbies,puzzle,puslespil
-life.hobbies,collecting,samling
+life.hobbies,collecting,at samle
 life.hobbies,knitting,strikning
 life.hobbies,sewing,syning
 life.hobbies,writing,skrivning
@@ -478,12 +478,12 @@ life.kids_play,swing,gynge
 life.kids_play,playground,legeplads
 life.kids_play,kite,drage
 life.kids_play,balloon,ballon
-life.kids_play,crayon,farveblyant
+life.kids_play,crayon,farvekridt
 life.kids_play,coloring book,malebog
 life.kids_play,story,historie
 life.kids_play,hide and seek,gemmeleg
 life.kids_play,jump rope,sjippetov
-life.kids_play,marbles,kugler
+life.kids_play,marbles,glaskugler
 life.kids_play,toy car,legetøjsbil
 life.kids_play,sandbox,sandkasse
 life.kids_play,bicycle,cykel
@@ -528,7 +528,7 @@ life.senses,loud noise,høj lyd
 life.senses,silence,stilhed
 life.senses,sweet taste,sød smag
 life.senses,bitter,bitter
-life.senses,salty,salt
+life.senses,salty,saltet
 life.senses,sour taste,sur smag
 life.senses,soft,blød
 life.senses,rough,ru
@@ -802,7 +802,7 @@ study.documents,name,navn
 study.documents,page,side
 study.documents,folder,mappe
 study.documents,paper,papir
-study.documents,pen,kuglepen
+study.documents,pen,pen
 study.documents,print,udskrive
 study.documents,scan,scanne
 study.documents,fill in,udfylde
@@ -1265,7 +1265,7 @@ world.professions,accountant,revisor
 world.professions,programmer,programmør
 world.professions,writer,forfatter
 world.professions,artist,kunstner
-world.professions,scientist,videnskabsmand
+world.professions,scientist,forsker
 world.professions,pharmacist,farmaceut
 world.workplace_tools,computer desk,computerbord
 world.workplace_tools,stapler,hæftemaskine
@@ -1276,7 +1276,7 @@ world.workplace_tools,eraser,viskelæder
 world.workplace_tools,marker,tusch
 world.workplace_tools,notepad,notesblok
 world.workplace_tools,calculator,lommeregner
-world.workplace_tools,whiteboard,tavle
+world.workplace_tools,whiteboard,whiteboard
 world.workplace_tools,projector,projektor
 world.workplace_tools,photocopier,kopimaskine
 world.workplace_tools,paper clip,papirclips
@@ -1413,7 +1413,7 @@ world.farm_pets,cat,kat
 world.farm_pets,dog,hund
 world.farm_pets,horse,hest
 world.farm_pets,donkey,æsel
-world.farm_pets,cow farm,kvæg
+world.farm_pets,cow farm,ko
 world.farm_pets,buffalo,bøffel
 world.farm_pets,goat farm,husged
 world.farm_pets,sheep farm,husfår
@@ -1431,7 +1431,7 @@ world.farm_pets,lamb animal,lam
 world.farm_pets,pet food,dyrefoder
 world.farm_pets,pet,kæledyr
 world.farm_pets,cage,bur
-world.farm_pets,leash,snor
+world.farm_pets,leash,hundeline
 world.birds_insects,bird,fugl
 world.birds_insects,eagle,ørn
 world.birds_insects,owl,ugle
@@ -1456,7 +1456,7 @@ world.birds_insects,wing,vinge
 world.birds_insects,nest,rede
 world.birds_insects,feather,fjer
 world.birds_insects,beehive,bikube
-world.sea_life,fish,fiskeart
+world.sea_life,fish,fisk
 world.sea_life,whale,hval
 world.sea_life,dolphin,delfin
 world.sea_life,shark,haj
@@ -1501,19 +1501,19 @@ life.relationships,girl,pige
 life.relationships,baby,baby
 life.relationships,child,barn
 life.relationships,adult,voksen
-life.relationships,elder,ældre
+life.relationships,elder,ældre person
 life.relationships,people,folk
 life.relationships,person,person
 life.relationships,family,familie
 life.relationships,parents,forældre
 life.relationships,brother-in-law,svoger
-life.relationships,orphan,forældreløs
+life.relationships,orphan,forældreløst barn
 life.relationships,widow,enke
 life.relationships,leader,leder
 life.relationships,member,medlem
 life.relationships,group,gruppe
 life.relationships,crowd,menneskemængde
-life.relationships,pair of friends,venner
+life.relationships,pair of friends,vennepar
 study.verbs_daily,give,give
 study.verbs_daily,take,tage
 study.verbs_daily,make,lave
@@ -1601,11 +1601,11 @@ life.spices_grains,cumin,spidskommen
 life.spices_grains,turmeric,gurkemeje
 life.spices_grains,cinnamon,kanel
 life.spices_grains,cardamom,kardemomme
-life.spices_grains,clove,nelliker
+life.spices_grains,clove,nellike
 life.spices_grains,vinegar,eddike
 life.spices_grains,lentils,linser
 life.spices_grains,chickpeas,kikærter
-life.spices_grains,oats,havregryn
+life.spices_grains,oats,havre
 life.spices_grains,semolina,semulje
 life.spices_grains,yeast,gær
 life.spices_grains,baking powder,bagepulver
@@ -1632,13 +1632,13 @@ life.clothing,sleeve,ærme
 life.clothing,collar,krave
 life.clothing,pajamas,pyjamas
 life.clothing,traditional dress,traditionel dragt
-life.clothing,headscarf,tørklæde
+life.clothing,headscarf,hovedtørklæde
 life.clothing,turban,turban
 life.clothing,cap,kasket
 life.clothing,raincoat,regnjakke
-life.clothing,gloves clothing,vinterhandsker
+life.clothing,gloves clothing,handsker
 life.clothing,umbrella,paraply
-life.clothing,uniform clothing,arbejdstøj
+life.clothing,uniform clothing,uniform
 home.furniture,sofa bed,sovesofa
 home.furniture,bunk bed,køjeseng
 home.furniture,dressing table,toiletbord
@@ -1670,7 +1670,7 @@ home.tools_repair,measure,måle
 home.tools_repair,tighten,stramme
 home.tools_repair,loosen,løsne
 home.tools_repair,paint wall,male væg
-home.electronics,earphones,ørepropper
+home.electronics,earphones,øretelefoner
 home.electronics,microphone,mikrofon
 home.electronics,webcam,webcam
 home.electronics,hard drive,harddisk
@@ -1692,7 +1692,7 @@ home.electronics,turn off,slukke
 home.electronics,charge,oplade
 home.electronics,plug in,sætte i stikket
 life.drinks,cup of tea,en kop te
-life.drinks,cup of water,et glas vand
+life.drinks,cup of water,en kop vand
 life.drinks,glass,glas
 life.drinks,bottle,flaske
 life.drinks,jug,kande
@@ -1727,7 +1727,7 @@ life.meat_fish,sausage,pølse
 life.meat_fish,fresh meat,frisk kød
 life.meat_fish,fishing net,fiskenet
 life.meat_fish,fishbone,fiskeben
-life.meat_fish,egg,hønseæg
+life.meat_fish,egg,æg
 life.restaurant,waitress,servitrice
 life.restaurant,buffet,buffet
 life.restaurant,fast food,fastfood
@@ -1745,8 +1745,8 @@ life.restaurant,tray,bakke
 life.personal_care,shaving,barbering
 life.personal_care,brushing teeth,tandbørstning
 life.personal_care,washing hair,hårvask
-life.personal_care,trimming nails,neglepleje
-life.personal_care,combing hair,hårbørstning
+life.personal_care,trimming nails,negleklipning
+life.personal_care,combing hair,kæmning af håret
 life.personal_care,ablution,rituel afvaskning
 life.personal_care,bathroom mirror,badeværelsesspejl
 life.personal_care,bath towel,badehåndklæde
@@ -1759,7 +1759,7 @@ life.medical,sick,syg
 life.medical,sore throat,ondt i halsen
 life.medical,runny nose,løbenæse
 life.medical,sneeze,nyse
-life.medical,dizzy,svimmelhed
+life.medical,dizzy,svimmel
 life.medical,vomit,opkastning
 life.medical,diarrhea,diarré
 life.medical,rash,udslæt

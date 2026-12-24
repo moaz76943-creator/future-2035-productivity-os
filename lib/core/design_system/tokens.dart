@@ -15,24 +15,18 @@ abstract final class Palette {
   // Ink
   static const navy = Color(0xFF0E1330); // primary text
   static const ink2 = Color(0xFF454B66); // secondary text
-  static const ink3 = Color(0xFF6E7491); // tertiary (meets 4.5:1 on white)
+  static const ink3 = Color(0xFF5F6582); // tertiary (4.63:1 on the darkest light surface)
 
-  // Foundation (dark) — true AMOLED black with near-black, faintly cool
-  // surfaces (pixels off on OLED; cards still separate from the page).
-  static const abyss = Color(0xFF000000);
-  static const midnight = Color(0xFF0B0B11);
-  static const dusk = Color(0xFF15151E);
-  static const twilight = Color(0xFF262633);
-  static const moon = Color(0xFFEDEFFA);
-  static const moon2 = Color(0xFFB4B9D6);
-  static const moon3 = Color(0xFF8A90B2);
+  // There is no dark foundation. The theme is light, `LuxColors.dark`
+  // is the soft mint, and the AMOLED tokens that used to sit here had
+  // no callers at all.
 
   // Accents
   static const lagoon = Color(0xFF34B88A); // Brand green (default accent), the Review-section green
 
   /// A deeper shade of the brand green for small text and thin icons on white
   /// (the bright fill is too pale to read at body size).
-  static const lagoonInk = Color(0xFF1B8563);
+  static const lagoonInk = Color(0xFF167153); // 4.82:1 on soft recessed, 5.96:1 on white
   static const seafoam = Color(0xFF2FA4A9);
   static const violet = Color(0xFF0D7A7E); // Legacy key retained as Deep Focus teal
   static const aurora = Color(0xFF2F7BFF); // Aurora Blue
@@ -82,6 +76,38 @@ abstract final class Palette {
     return best;
   }
 }
+
+/// The same accent, deepened just until white text on it reaches 4.6:1.
+///
+/// The bright accents are the brand and stay bright wherever they carry
+/// no words — aurora washes, gradients, module hues. A fill that carries
+/// white text is a different job: lagoon measures 2.51:1 under white and
+/// amber 2.19:1, whatever the comments used to claim, so buttons, chips,
+/// the floating button and the snack bar take this shade instead. It is
+/// computed rather than tabulated, so an accent added later cannot ship
+/// unreadable by forgetting a row in a table. The focus timer's backdrop
+/// colours (4.60–4.78:1, hand-picked) are the precedent this generalises.
+Color fillForWhiteText(Color accent) {
+  bool readable(Color c) => 1.05 / (c.computeLuminance() + 0.05) >= 4.6;
+  if (readable(accent)) return accent;
+  for (var step = 1; step <= 35; step++) {
+    final shade = Color.lerp(accent, Palette.navy, step * 0.02)!;
+    if (readable(shade)) return shade;
+  }
+  return Palette.navy;
+}
+
+/// Width of one scrolling content column (a verb case), by text scale.
+///
+/// 216 at scale 1: the card's padding and the 48dp speaker button leave
+/// about 136dp for the form, which holds the median German form (13
+/// chars, measured on all 1,512 verbs) on one line and its 95th
+/// percentile (22) on two, where the old fixed 190 left 110dp and broke
+/// ordinary forms mid-word. It grows with the reader's text size and
+/// stops at 304, because past that the next column stops peeking in
+/// from the edge and nothing says the table scrolls.
+double contentColumnWidth(double textScale) =>
+    (216.0 * textScale).clamp(216.0, 304.0);
 
 /// The colour identity of each functional area.
 enum ModuleHue {
@@ -142,8 +168,9 @@ abstract final class Motion {
 /// Minimum touch target (Material / WCAG 2.5.8).
 const double kMinTouchTarget = 48;
 
-/// Accent colours the user can choose (Settings → Appearance). Deep enough
-/// for white text on buttons (at least 4.5:1).
+/// Accent colours the user can choose (Settings → Appearance). They are
+/// deliberately bright and none of them carries white text at 4.5:1
+/// (measured 2.19–3.99:1); [fillForWhiteText] derives the shade that does.
 abstract final class AppAccents {
   /// The Review-section tones: the whole app (buttons, selected chips, the
   /// bar) follows the one chosen here, so colour never has to be set tap by tap.

@@ -45,10 +45,28 @@ PLURAL_CATS = {
     'yo': {'other'}, 'ig': {'other'},
     'fil': {'one', 'other'}, 'is': {'one', 'other'}, 'mn': {'one', 'other'},
     'eu': {'one', 'other'}, 'gl': {'one', 'other'},
+    # nn/ceb/tg have CLDR one/other, but intl ships no plural rules for them,
+    # so check_l10n makes their ARB spell out =1 and the app never sees a real
+    # 'one'. That costs accuracy the reader can see: Cebuano 'one' is not the
+    # number one (0-3, 5, 7, 8 ... take it, 4, 6 and 9 do not) and Tajik
+    # includes zero. =1/other is the best the library allows; do not "fix" it
+    # by writing categories that would never be chosen.
+    'nn': {'one', 'other'}, 'ceb': {'one', 'other'}, 'tg': {'one', 'other'},
 }
 
-# Written right to left (generated into AppLocales.rtlLanguages). No Hebrew in this app.
+# Bare languages written right to left, whatever script they use. No Hebrew
+# in this app. A language with writing systems that disagree must NOT be
+# listed here: Punjabi is Gurmukhi as `pa` and Shahmukhi as `pa_Arab`, so
+# gen_languages.py emits the direction key `pa-Arab` for it instead
+# (AppLocales.rtlDirectionKeys, `languageCode[-scriptCode]`).
 RTL = {'ar', 'fa', 'ur', 'ps', 'sd', 'ug', 'ckb', 'dv', 'yi'}
+
+# intl locales the app formats itself, in lib/app/localization/
+# custom_date_data.dart, because intl has no date data for them -- or, for
+# pa_Arab_PK, because the `pa` data intl does have is Gurmukhi. This is not
+# a general exemption: gen_languages.py still rejects a locale that is in
+# neither intl_dates nor this set, and a test keeps the two in step.
+CUSTOM_DATE_LOCALES = {'nn', 'ceb', 'tg', 'pa_Arab_PK'}
 # Writing systems (ISO 15924) that run right to left.
 RTL_SCRIPTS = {'Arab', 'Hebr', 'Thaa', 'Syrc', 'Nkoo', 'Adlm', 'Rohg'}
 

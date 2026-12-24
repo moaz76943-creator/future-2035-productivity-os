@@ -4,11 +4,11 @@ world.plants_trees,nettle,,csalán,nokkonen,,cây tầm ma,बिच्छू �
 world.wild_animals,newt,,gőte,vesilisko,,sa giông,,นิวต์,سمندر آبی,,,
 world.common_01,nickel,,nikkel,nikkeli,nikel,niken,निकल,นิกเกิล,نیکل,نکل,নিকেল,nikel
 world.professions,optician,,optikus,optikko,ahli optik,chuyên viên đo mắt,ऑप्टिशियन,ช่างแว่นตา,عینک‌ساز,آپٹیشن,,pakar optik
-world.wild_animals,panther,,fekete párduc,pantteri,macan kumbang,báo đen,काला तेंदुआ,เสือดำ,پلنگ سیاه,کالا چیتا,কালো চিতাবাঘ,harimau kumbang
+world.wild_animals,panther,,fekete párduc,pantteri,macan kumbang,báo đen,काला तेंदुआ,เสือดำ,پلنگ,کالا چیتا,কালো চিতাবাঘ,harimau kumbang
 world.common_01,past,,múlt,menneisyys,masa lalu,quá khứ,अतीत,อดีต,گذشته,ماضی,অতীত,masa lalu
 world.common_01,peace,,béke,rauha,damai,hòa bình,शांति,สันติภาพ,صلح,امن,শান্তি,damai
 world.vehicles,pedal,,pedál,poljin,pedal,bàn đạp,पैडल,แป้นเหยียบ,پدال,پیڈل,প্যাডেল,pedal
-world.common_01,performance,,,suorituskyky,prestasi,hiệu suất,प्रदर्शन,ประสิทธิภาพ,عملکرد,کارکردگی,কর্মক্ষমতা,prestasi
+world.common_01,performance,,,suorituskyky,kinerja,hiệu suất,प्रदर्शन,ประสิทธิภาพ,عملکرد,کارکردگی,কর্মক্ষমতা,prestasi
 world.common_01,personal,,személyes,henkilökohtainen,pribadi,cá nhân,व्यक्तिगत,ส่วนตัว,شخصی,ذاتی,ব্যক্তিগত,peribadi
 world.water_sea,pier,,móló,laituri,dermaga,cầu tàu,घाट,ท่าเทียบเรือ,اسکله,گھاٹ,জেটি,jeti
 world.common_01,place,,hely,paikka,tempat,nơi,जगह,สถานที่,مکان,جگہ,জায়গা,tempat
@@ -43,9 +43,9 @@ world.common_01,region,,régió,alue,wilayah,khu vực,क्षेत्र,ภ
 world.common_01,relationship,,,,hubungan,,,ความสัมพันธ์,رابطه,تعلق,সম্পর্ক,hubungan
 study.polite_phrases,respectfully yours,,tisztelettel,kunnioittavasti,hormat saya,,,ด้วยความเคารพ,,احترام کے ساتھ,,yang benar
 world.common_01,response,,,,tanggapan,phản hồi,प्रतिक्रिया,การตอบสนอง,,,প্রতিক্রিয়া,maklum balas
-world.geography,ridge,,,harju,punggung bukit,sườn núi,पर्वतश्रेणी,สันเขา,یال کوه,پہاڑی سلسلہ,পর্বতশ্রেণি,rabung
+world.geography,ridge,,,harju,punggung bukit,sống núi,पहाड़ी कटक,สันเขา,یال کوه,پہاڑی سلسلہ,পর্বতশ্রেণি,rabung
 world.common_01,risk,,kockázat,riski,risiko,rủi ro,जोखिम,ความเสี่ยง,ریسک,,ঝুঁকি,risiko
-world.common_01,rock,,,kallio,batu besar,tảng đá,,,صخره,,শিলা,batu besar
+world.common_01,rock,,,kallio,batu,tảng đá,,,صخره,,শিলা,batu besar
 world.common_01,role,,szerep,rooli,peran,vai trò,भूमिका,บทบาท,نقش,کردار,ভূমিকা,peranan
 world.vehicles,rudder,,,peräsin,kemudi,bánh lái,पतवार,หางเสือ,سکان,پتوار,হাল,kemudi
 world.common_01,rust,,rozsda,ruoste,karat,,जंग,สนิม,زنگ,زنگ,মরিচা,karat
@@ -76,12 +76,12 @@ study.verbs_motion,squat,,,,jongkok,ngồi xổm,उकड़ूँ बैठन
 world.plants_trees,stalk,,szár,varsi,batang,,डंठल,ก้านต้นไม้,ساقه,ڈنڈی,,batang
 world.farm_animals,stallion,,mén,ori,kuda jantan,ngựa giống,नर घोड़ा,ม้าพ่อพันธุ์,اسب نر,نر گھوڑا,পুরুষ ঘোড়া,kuda jantan
 study.verbs_motion,stoop,,meghajolni,kumartua,membungkuk,khom lưng,,ก้มตัว,,,নত হওয়া,
-study.verbs_motion,stride,,nagy lépés,pitkä askel,langkah lebar,sải bước,लंबा कदम,ก้าวยาว,گام بلند,لمبا قدم,দীর্ঘ পদক্ষেপ,langkah panjang
+study.verbs_motion,stride,,nagyokat lépni,pitkä askel,melangkah lebar,sải bước,लंबे कदम चलना,ก้าวยาว,گام بلند برداشتن,لمبے قدم اٹھانا,দীর্ঘ পদক্ষেপ,langkah panjang
 study.verbs_motion,stroll,,sétálni,kävellä rauhassa,berjalan-jalan,,,,,ٹہلنا,হাঁটাহাঁটি করা,berjalan-jalan
 study.verbs_motion,stumble,,megbotlani,kompastua,tersandung,vấp ngã,ठोकर खाना,สะดุด,,ٹھوکر کھانا,হোঁচট খাওয়া,tersandung
 world.vehicles,submarine,,tengeralattjáró,sukellusvene,kapal selam,tàu ngầm,पनडुब्बी,เรือดำน้ำ,زیردریایی,آبدوز,ডুবোজাহাজ,kapal selam
-study.verbs_motion,sway,,ringatózni,huojua,bergoyang,đung đưa,झूलना,โยก,تاب خوردن,جھومنا,দোলা,bergoyang
-world.common_01,tar,,kátrány,terva,ter,nhựa đường,तारकोल,ทาร์,قطران,تارکول,আলকাতরা,tar
+study.verbs_motion,sway,,ringatózni,huojua,bergoyang,đung đưa,डोलना,โยก,تاب خوردن,جھومنا,দোলা,bergoyang
+world.common_01,tar,,kátrány,terva,ter,hắc ín,तारकोल,ทาร์,قطران,تارکول,আলকাতরা,tar
 world.common_01,technology,,technológia,teknologia,teknologi,công nghệ,प्रौद्योगिकी,เทคโนโลยี,فناوری,ٹیکنالوجی,প্রযুক্তি,teknologi
 phrases.meeting,thanks everyone for joining,,"köszönöm mindenkinek, hogy csatlakozott",kiitos kaikille osallistumisesta,terima kasih semuanya sudah bergabung,cảm ơn mọi người đã tham gia,शामिल होने के लिए सभी का धन्यवाद,ขอบคุณทุกคนที่เข้าร่วม,از همه برای پیوستن سپاسگزارم,شامل ہونے پر سب کا شکریہ,যোগ দেওয়ার জন্য সবাইকে ধন্যবাদ,terima kasih kepada semua yang menyertai
 phrases.opinion,that is a good question,,ez jó kérdés,se on hyvä kysymys,itu pertanyaan yang bagus,đó là một câu hỏi hay,यह अच्छा सवाल है,เป็นคำถามที่ดี,سؤال خوبی است,یہ اچھا سوال ہے,এটা ভালো প্রশ্ন,itu soalan yang bagus
@@ -109,7 +109,7 @@ world.common_01,western,,nyugati,läntinen,,,पश्चिमी,ตะวั�
 world.geography,wetland,,vizes élőhely,kosteikko,lahan basah,vùng đất ngập nước,आर्द्रभूमि,พื้นที่ชุ่มน้ำ,تالاب,نم زمین,,tanah lembap
 world.water_sea,whirlpool,,forgatag,pyörre,pusaran air,xoáy nước,भँवर,น้ำวน,گرداب,بھنور,ঘূর্ণি,pusaran air
 world.common_01,wish,,kívánság,toive,keinginan,điều ước,,,آرزو,,,hasrat
-study.polite_phrases,with kind regards,,üdvözlettel,,salam hangat,,सादर नमस्कार,ด้วยความนับถือ,,نیک تمناؤں کے ساتھ,,
+study.polite_phrases,with kind regards,,üdvözlettel,,salam hangat,,सादर,ด้วยความนับถือ,,نیک تمناؤں کے ساتھ,,
 study.verbs_motion,wrestle,,birkózni,painia,bergulat,,कुश्ती लड़ना,ปล้ำ,کشتی گرفتن,کشتی لڑنا,কুস্তি লড়া,bergelut
 world.vehicles,yacht,,jacht,huvipursi,kapal pesiar,du thuyền,याट,เรือยอร์ช,قایق تفریحی,یاٹ,ইয়ট,yat
 world.plants_trees,yarrow,,cickafark,siankärsämö,,,,,بومادران,,,

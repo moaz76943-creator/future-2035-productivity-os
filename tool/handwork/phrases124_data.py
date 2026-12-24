@@ -68,7 +68,7 @@ LANG['sr'] = """001 То ме весели
 062 Ручам у подне
 063 После вечере шетам
 064 Читам пре спавања
-065 Сваки дан средим сто
+065 Сваки дан сређујем сто
 066 Пијем воду цео дан
 067 Ноћу гасим светла
 068 Обично рано легнем
@@ -236,7 +236,7 @@ LANG['nb'] = """001 Det gjør meg glad
 070 Jeg har ikke sett deg på evigheter
 071 Hvordan har familien din det
 072 Har du vært i dette området før
-073 Jeg setter pris på vennlige ord
+073 Jeg setter pris på dine vennlige ord
 074 Takk for at du tok deg tid
 075 Jeg er takknemlig for støtten din
 076 Det var min feil
@@ -323,5 +323,5 @@ LANG['fil'] = """001 Natutuwa ako rito
 077 Salamat sa mabilis mong tugon
 078 Sumusulat ako para magtanong tungkol dito
 079 Nakalakip ang dokumento
-080 Maaari ako kapag maginhawa sa iyo"""
+080 Maaari ninyo akong makausap sa oras na angkop sa inyo"""
 T = build(LANG, A, B)

@@ -38,7 +38,7 @@ class _SpeechSheetState extends ConsumerState<_SpeechSheet> {
     if (!mounted) return;
     setState(
       () => _testError = switch (r) {
-        TtsResult.ok || TtsResult.empty => null,
+        TtsResult.ok || TtsResult.stopped || TtsResult.empty => null,
         TtsResult.languageUnavailable => l10n.flashcardsTtsLanguageUnavailable,
         TtsResult.unavailable => l10n.flashcardsTtsUnavailable,
       },

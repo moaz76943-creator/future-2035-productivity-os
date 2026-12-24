@@ -3,7 +3,7 @@ life.body_health,skin,جلد,त्वचा
 life.body_health,lip,شفة,होंठ
 life.body_health,forehead,جبين,माथा
 life.body_health,eyebrow,حاجب,भौंह
-life.body_health,eyelash,رمش,पलक
+life.body_health,eyelash,رمش,बरौनी
 life.body_health,palm,كف اليد,हथेली
 life.body_health,fist,قبضة,मुट्ठी
 life.body_health,thumb,إبهام,अँगूठा
@@ -47,7 +47,7 @@ study.verbs_daily,tell,يخبر,बताना
 study.verbs_daily,sit,يجلس,बैठना
 study.verbs_daily,stand,يقف,खड़ा होना
 study.verbs_daily,live,يعيش,रहना
-study.verbs_daily,find,يجد,ढूँढ़ना
+study.verbs_daily,find,يجد,पाना
 study.verbs_daily,lose,يفقد,खोना
 study.verbs_daily,keep,يحتفظ,रखना
 study.verbs_daily,bring,يحضر,लाना
@@ -163,4 +163,4 @@ life.clothing,cap,كاب,टोपी
 life.clothing,raincoat,معطف مطر,बरसाती
 life.clothing,gloves clothing,قفازات,दस्ताने
 life.clothing,umbrella,مظلة,छाता
-life.clothing,uniform clothing,زي مدرسي,वर्दी
+life.clothing,uniform clothing,زي موحد,वर्दी

@@ -93,7 +93,7 @@ home.electronics,switch,elektrik açarı
 home.electronics,power bank,xarici batareya
 home.electronics,speaker,dinamik
 home.electronics,display,ekran
-home.electronics,flash drive,fləş kart
+home.electronics,flash drive,fləş yaddaş
 home.electronics,smart watch,ağıllı saat
 home.bedding_laundry,pillow,yastıq
 home.bedding_laundry,blanket,ədyal
@@ -102,14 +102,14 @@ home.bedding_laundry,mattress,döşək
 home.bedding_laundry,quilt,yorğan
 home.bedding_laundry,pillowcase,yastıq üzü
 home.bedding_laundry,duvet,qalın yorğan
-home.bedding_laundry,detergent,yuyucu toz
+home.bedding_laundry,detergent,yuyucu vasitə
 home.bedding_laundry,washing machine,paltaryuyan maşın
 home.bedding_laundry,clothesline,paltar ipi
 home.bedding_laundry,clothes peg,paltar sancağı
 home.bedding_laundry,iron,ütü
 home.bedding_laundry,ironing board,ütü taxtası
 home.bedding_laundry,laundry basket,kir səbəti
-home.bedding_laundry,fabric softener,yumşaldıcı
+home.bedding_laundry,fabric softener,paltar yumşaldıcısı
 home.bedding_laundry,stain,ləkə
 home.bedding_laundry,dryer,qurutma maşını
 home.bedding_laundry,folded clothes,qatlanmış paltar
@@ -121,7 +121,7 @@ home.cooking_tools,frying pan,qızartma tavası
 home.cooking_tools,kettle,çaydan
 home.cooking_tools,ladle,çömçə
 home.cooking_tools,spatula,mətbəx kürəyi
-home.cooking_tools,whisk,çalğı
+home.cooking_tools,whisk,yumurtaçalan
 home.cooking_tools,grater,sürtgəc
 home.cooking_tools,colander,süzgəc
 home.cooking_tools,cutting board,doğrama taxtası
@@ -136,7 +136,7 @@ home.cooking_tools,lid,qapaq
 home.cooking_tools,mortar and pestle,həvəngdəstə
 home.cooking_tools,oven mitt,bişirici əlcək
 home.cooking_tools,blender,blender
-home.cooking_tools,strainer,ələk
+home.cooking_tools,strainer,süzgəc
 home.cooking_tools,apron,önlük
 home.doors_windows,door,qapı
 home.doors_windows,window,pəncərə
@@ -149,7 +149,7 @@ home.doors_windows,gate,darvaza
 home.doors_windows,glass,şüşə
 home.doors_windows,curtain rod,pərdə çubuğu
 home.doors_windows,shutter,pəncərə qapağı
-home.doors_windows,doorway,qapı aralığı
+home.doors_windows,doorway,qapı ağzı
 home.doors_windows,frame,çərçivə
 home.doors_windows,screen door,torlu qapı
 home.doors_windows,blinds,jalüz
@@ -174,7 +174,7 @@ home.decor_light,ornament,bəzək
 home.decor_light,sunlight,günəş işığı
 home.decor_light,shadow,kölgə
 home.decor_light,bright,parlaq
-home.decor_light,dim,solğun
+home.decor_light,dim,tutqun
 life.drinks,water,su
 life.drinks,juice,şirə
 life.drinks,tea,çay
@@ -219,9 +219,9 @@ life.dairy_bakery,baguette,baget
 life.dairy_bakery,flatbread,lavaş
 life.dairy_bakery,fresh cheese,təzə pendir
 life.dairy_bakery,ghee,əridilmiş yağ
-life.dairy_bakery,cream cheese,kremli pendir
+life.dairy_bakery,cream cheese,krem pendir
 life.dairy_bakery,sliced bread,doğranmış çörək
-life.dairy_bakery,whole wheat bread,bütövdənli çörək
+life.dairy_bakery,whole wheat bread,bütöv dənli buğda çörəyi
 life.dairy_bakery,egg,yumurta
 life.dairy_bakery,baked,bişmiş
 life.meat_fish,chicken,toyuq
@@ -306,7 +306,7 @@ life.restaurant,order,sifariş
 life.restaurant,breakfast,səhər yeməyi
 life.restaurant,lunch,nahar
 life.restaurant,dinner,şam yeməyi
-life.restaurant,starter,ilkin yemək
+life.restaurant,starter,başlanğıc yeməyi
 life.restaurant,main course,əsas yemək
 life.restaurant,tip,çay pulu
 life.restaurant,napkin,salfet
@@ -332,12 +332,12 @@ life.personal_care,razor,ülgüc
 life.personal_care,perfume,ətir
 life.personal_care,lotion,losyon
 life.personal_care,sunscreen,günəşdən qoruyucu krem
-life.personal_care,nail clipper,dırnaq qayçısı
+life.personal_care,nail clipper,dırnaqtutan
 life.personal_care,tissue,kağız dəsmal
 life.personal_care,deodorant,dezodorant
 life.personal_care,hair oil,saç yağı
 life.personal_care,cotton,pambıq
-life.personal_care,mouthwash,ağız çalayıcı
+life.personal_care,mouthwash,ağız yaxalayıcısı
 life.personal_care,miswak,misvak
 life.personal_care,face wash,üz yuyucu
 life.personal_care,hand wash,əl sabunu
@@ -383,12 +383,12 @@ life.personality,shy,utancaq
 life.personality,lazy,tənbəl
 life.personality,hardworking,zəhmətkeş
 life.personality,calm,sakit
-life.personality,curious,maraqlı
+life.personality,curious,maraqlanan
 life.personality,careful,diqqətli
 life.personality,creative,yaradıcı
 life.personality,modest,təvazökar
 life.personality,trustworthy,etibarlı
-life.personality,friendly,səmimi
+life.personality,friendly,dostcanlı
 life.personality,determined,qətiyyətli
 life.personality,grateful,minnətdar
 life.personality,stubborn,inadkar
@@ -404,12 +404,12 @@ life.relationships,guest,qonaq
 life.relationships,host,ev sahibi
 life.relationships,relative,qohum
 life.relationships,cousin,əmi uşağı
-life.relationships,uncle,əmi
-life.relationships,aunt,xala
+life.relationships,uncle,əmi/dayı
+life.relationships,aunt,xala/bibi
 life.relationships,grandfather,baba
 life.relationships,grandmother,nənə
-life.relationships,nephew,qardaş oğlu
-life.relationships,niece,qardaş qızı
+life.relationships,nephew,qardaş/bacı oğlu
+life.relationships,niece,qardaş/bacı qızı
 life.relationships,twin,əkiz
 life.relationships,husband,ər
 life.relationships,wife,arvad
@@ -419,7 +419,7 @@ life.relationships,community,icma
 life.relationships,trust,etibar
 life.relationships,help,kömək
 life.relationships,visit,ziyarət
-life.relationships,promise,söz
+life.relationships,promise,vəd
 life.shopping,shop,mağaza
 life.shopping,market,bazar
 life.shopping,supermarket,supermarket
@@ -439,12 +439,12 @@ life.shopping,change,xırda pul
 life.shopping,expensive,bahalı
 life.shopping,cheap,ucuz
 life.shopping,size,ölçü
-life.shopping,fit,yaraşmaq
+life.shopping,fit,əyninə uyğun gəlmək
 life.shopping,bag,çanta
 life.shopping,shopping list,alış siyahısı
 life.shopping,open,açıq
 life.shopping,closed,bağlı
-life.hobbies,reading,oxu
+life.hobbies,reading,oxuma
 life.hobbies,drawing,rəsm çəkmək
 life.hobbies,painting,boyakarlıq
 life.hobbies,photography,fotoqrafiya
@@ -472,7 +472,7 @@ life.kids_play,toy,oyuncaq
 life.kids_play,ball,top
 life.kids_play,doll,kukla
 life.kids_play,puzzle piece,tapmaca parçası
-life.kids_play,building blocks,konstruktor
+life.kids_play,building blocks,tikinti blokları
 life.kids_play,slide,sürüşkən
 life.kids_play,swing,yellənçək
 life.kids_play,playground,oyun meydançası
@@ -493,7 +493,7 @@ life.kids_play,race,yarış
 life.kids_play,game,oyun
 life.kids_play,team,komanda
 life.appearance,tall,hündür
-life.appearance,short,alçaq
+life.appearance,short,alçaqboylu
 life.appearance,thin,arıq
 life.appearance,strong,güclü
 life.appearance,young,gənc
@@ -564,7 +564,7 @@ study.subjects,handwriting,əl yazısı
 study.subjects,reading,oxumaq
 study.subjects,spelling,orfoqrafiya
 study.subjects,subject,fənn
-study.math,number,say
+study.math,number,ədəd
 study.math,addition,toplama
 study.math,subtraction,çıxma
 study.math,multiplication,vurma
@@ -650,7 +650,7 @@ study.phone_comm,hang up,dəstəyi asmaq
 study.phone_comm,busy line,məşğul xətt
 study.phone_comm,wrong number,səhv nömrə
 study.phone_comm,speak slowly,yavaş danışmaq
-study.phone_comm,repeat please,təkrar edin
+study.phone_comm,repeat please,zəhmət olmasa təkrar edin
 study.phone_comm,call back,geri zəng etmək
 study.phone_comm,leave a message,mesaj qoymaq
 study.phone_comm,send,göndərmək
@@ -757,7 +757,7 @@ study.verbs_mind,choose,seçmək
 study.verbs_mind,agree,razılaşmaq
 study.verbs_mind,disagree,razı olmamaq
 study.verbs_mind,focus,diqqət yetirmək
-study.verbs_mind,notice,fərq etmək
+study.verbs_mind,notice,fərqinə varmaq
 study.verbs_mind,realize,dərk etmək
 study.verbs_mind,consider,nəzərə almaq
 study.business,company,şirkət
@@ -850,7 +850,7 @@ study.language_learning,mistake,səhv
 study.language_learning,correct,düzəltmək
 study.language_learning,practice,məşq
 study.language_learning,lesson,dərs
-study.language_learning,accent,vurğu
+study.language_learning,accent,aksent
 study.language_learning,native speaker,ana dilli danışan
 study.language_learning,fluent,səlis
 study.language_learning,beginner,başlanğıc səviyyə
@@ -943,7 +943,7 @@ study.calendar,noon,günorta
 study.calendar,midnight,gecə yarısı
 study.calendar,calendar,təqvim
 study.calendar,day of the month,ayın günü
-study.calendar,holiday,tətil günü
+study.calendar,holiday,istirahət günü
 study.calendar,Ramadan,Ramazan
 study.calendar,Eid,bayram
 world.geography,mountain,dağ
@@ -971,7 +971,7 @@ world.geography,east,şərq
 world.geography,west,qərb
 world.geography,globe,qlobus
 world.water_sea,wave,dalğa
-world.water_sea,tide,qabarma
+world.water_sea,tide,qabarma-çəkilmə
 world.water_sea,salt water,duzlu su
 world.water_sea,fresh water,şirin su
 world.water_sea,spring,bulaq
@@ -987,7 +987,7 @@ world.water_sea,boat,qayıq
 world.water_sea,ship,gəmi
 world.water_sea,sail,yelkən
 world.water_sea,anchor,lövbər
-world.water_sea,lighthouse,dəniz fənəri
+world.water_sea,lighthouse,mayak
 world.water_sea,shell,balıqqulağı
 world.water_sea,coral,mərcan
 world.water_sea,sand,qum
@@ -1036,7 +1036,7 @@ world.plants_trees,root,kök
 world.plants_trees,seed,toxum
 world.plants_trees,trunk,gövdə
 world.plants_trees,bush,kol
-world.plants_trees,palm tree,xurma ağacı
+world.plants_trees,palm tree,palma ağacı
 world.plants_trees,olive tree,zeytun ağacı
 world.plants_trees,oak,palıd
 world.plants_trees,pine,şam
@@ -1112,7 +1112,7 @@ world.environment,drought,quraqlıq
 world.environment,earthquake,zəlzələ
 world.environment,storm,fırtına
 world.environment,protect,qorumaq
-world.environment,save water,suya qənaət
+world.environment,save water,suya qənaət etmək
 world.environment,plastic,plastik
 world.environment,trash can,zibil qutusu
 world.environment,reuse,təkrar istifadə
@@ -1164,7 +1164,7 @@ world.vehicles,rickshaw,rikşa
 world.vehicles,wheel,çarx
 world.vehicles,engine,mühərrik
 world.vehicles,fuel,yanacaq
-world.vehicles,tire,təkər
+world.vehicles,tire,şin
 world.vehicles,steering wheel,sükan
 world.vehicles,seat belt,təhlükəsizlik kəməri
 world.vehicles,brake,əyləc
@@ -1189,7 +1189,7 @@ world.airport,check-in,qeydiyyat
 world.airport,window seat,pəncərə yanı yer
 world.airport,security check,təhlükəsizlik yoxlaması
 world.airport,visa,viza
-world.airport,baggage claim,baqajın təhvili
+world.airport,baggage claim,baqaj götürmə yeri
 world.airport,take off,havaya qalxmaq
 world.airport,land,yerə enmək
 world.airport,round trip,gediş-gəliş
@@ -1221,13 +1221,13 @@ world.sports_fitness,exercise,məşq
 world.sports_fitness,run,qaçış
 world.sports_fitness,walk,gəzinti
 world.sports_fitness,stretch,gərilmə hərəkəti
-world.sports_fitness,push-up,sıxılma
+world.sports_fitness,push-up,yerdən qollarla qalxma
 world.sports_fitness,sit-up,qarın məşqi
 world.sports_fitness,yoga,yoqa
 world.sports_fitness,gym,idman zalı
 world.sports_fitness,coach,məşqçi
 world.sports_fitness,team sport,komanda idmanı
-world.sports_fitness,match,oyun
+world.sports_fitness,match,matç
 world.sports_fitness,goal,qol
 world.sports_fitness,referee,hakim
 world.sports_fitness,winner,qalib
@@ -1285,14 +1285,14 @@ world.workplace_tools,gloves,əlcək
 world.workplace_tools,safety glasses,qoruyucu eynək
 world.workplace_tools,uniform,forma
 world.workplace_tools,badge,yaka kartı
-world.workplace_tools,forklift,yükqaldırıcı
+world.workplace_tools,forklift,çəngəlli yükləyici
 world.workplace_tools,crane,kran
 world.workplace_tools,bulldozer,buldozer
 world.workplace_tools,wheelbarrow,əl arabası
 world.workplace_tools,workbench,emalatxana masası
 world.safety,danger,təhlükə
 world.safety,safe,təhlükəsiz
-world.safety,careful,ehtiyatlı olun
+world.safety,careful,ehtiyatlı
 world.safety,fire,yanğın
 world.safety,fire extinguisher,yanğınsöndürən aparat
 world.safety,emergency exit,təcili çıxış
@@ -1313,14 +1313,14 @@ world.safety,lost,itmiş
 world.safety,slippery,sürüşkən
 world.safety,do not touch,toxunmayın
 world.safety,no entry,giriş qadağandır
-world.safety,careful driving,ehtiyatla sürün
+world.safety,careful driving,ehtiyatla sürmə
 world.directions,left,sol
 world.directions,right,sağ
 world.directions,straight,düz
 world.directions,up,yuxarı
 world.directions,down,aşağı
-world.directions,here,məhz burada
-world.directions,there,məhz orada
+world.directions,here,burada
+world.directions,there,orada
 world.directions,far,uzaq
 world.directions,near,yaxın
 world.directions,corner,künc
@@ -1330,7 +1330,7 @@ world.directions,turn right,sağa dönmək
 world.directions,go straight,düz getmək
 world.directions,opposite,qarşı
 world.directions,beside,yanında
-world.directions,middle,ortada
+world.directions,middle,orta
 world.directions,where is,haradadır
 world.directions,distance,məsafə
 world.directions,address,ünvan
@@ -1428,7 +1428,7 @@ world.farm_pets,kitten,pişik balası
 world.farm_pets,puppy,it balası
 world.farm_pets,calf,buzov
 world.farm_pets,lamb animal,quzu
-world.farm_pets,pet food,heyvan yemi
+world.farm_pets,pet food,ev heyvanı yemi
 world.farm_pets,pet,ev heyvanı
 world.farm_pets,cage,qəfəs
 world.farm_pets,leash,qayış
@@ -1616,7 +1616,7 @@ life.spices_grains,garlic clove,sarımsaq dişi
 life.spices_grains,cooking oil,yemək yağı
 life.clothing,shirt,köynək
 life.clothing,trousers,şalvar
-life.clothing,dress,paltar
+life.clothing,dress,don
 life.clothing,skirt,ətək
 life.clothing,coat,palto
 life.clothing,sweater,cemper
@@ -1638,7 +1638,7 @@ life.clothing,cap,kepka
 life.clothing,raincoat,yağışlıq
 life.clothing,gloves clothing,əlcək
 life.clothing,umbrella,çətir
-life.clothing,uniform clothing,məktəb forması
+life.clothing,uniform clothing,forma
 home.furniture,sofa bed,açılan divan
 home.furniture,bunk bed,ikimərtəbəli çarpayı
 home.furniture,dressing table,güzgülü masa
@@ -1652,9 +1652,9 @@ home.house_rooms,children's room,uşaq otağı
 home.house_rooms,prayer room,namaz otağı
 home.house_rooms,terrace,terras
 home.house_rooms,porch,eyvan
-home.house_rooms,courtyard,iç həyət
+home.house_rooms,courtyard,həyət
 home.house_rooms,pantry,kilər
-home.house_rooms,stairs,pillə
+home.house_rooms,stairs,pilləkən
 home.house_rooms,chimney,baca
 home.house_rooms,fence,hasar
 home.tools_repair,paint,boya
@@ -1692,11 +1692,11 @@ home.electronics,turn off,söndürmək
 home.electronics,charge,şarj etmək
 home.electronics,plug in,qoşmaq
 life.drinks,cup of tea,bir fincan çay
-life.drinks,cup of water,bir stəkan su
+life.drinks,cup of water,bir fincan su
 life.drinks,glass,stəkan
 life.drinks,bottle,butulka
 life.drinks,jug,dolça
-life.drinks,straw,kokteyl borusu
+life.drinks,straw,içki borusu
 life.drinks,sugar in tea,çayda şəkər
 life.drinks,black tea,qara çay
 life.drinks,spiced tea,ədviyyatlı çay
@@ -1713,13 +1713,13 @@ life.dairy_bakery,sandwich,sendviç
 life.dairy_bakery,pizza,pizza
 life.dairy_bakery,cereal,yarma yeməyi
 life.dairy_bakery,omelette,omlet
-life.dairy_bakery,boiled egg,bişmiş yumurta
+life.dairy_bakery,boiled egg,qaynadılmış yumurta
 life.dairy_bakery,fried egg,qayğanaq
 life.dairy_bakery,whipped cream,çalınmış qaymaq
 life.dairy_bakery,loaf,bütöv çörək
 life.dairy_bakery,crumb,qırıntı
 life.dairy_bakery,crust,çörək qabığı
-life.meat_fish,rice and chicken,toyuqlu plov
+life.meat_fish,rice and chicken,toyuqlu düyü
 life.meat_fish,fish curry,balıq xörəyi
 life.meat_fish,chicken breast,toyuq döşü
 life.meat_fish,goat meat,keçi əti
@@ -1732,7 +1732,7 @@ life.restaurant,waitress,ofisiant qadın
 life.restaurant,buffet,bufet
 life.restaurant,fast food,fast-fud
 life.restaurant,café,kafe
-life.restaurant,canteen,nahar zalı
+life.restaurant,canteen,yeməkxana
 life.restaurant,sweet dish,şirin yemək
 life.restaurant,spicy food,acılı yemək
 life.restaurant,not spicy,acı olmayan
@@ -1748,18 +1748,18 @@ life.personal_care,washing hair,saçı yumaq
 life.personal_care,trimming nails,dırnaq kəsmək
 life.personal_care,combing hair,saçı daramaq
 life.personal_care,ablution,dəstəmaz
-life.personal_care,bathroom mirror,vanna güzgüsü
+life.personal_care,bathroom mirror,hamam güzgüsü
 life.personal_care,bath towel,vanna dəsmalı
 life.personal_care,hair dryer,saç qurudan
 life.personal_care,cream,krem
-life.personal_care,henna,kna
+life.personal_care,henna,xına
 life.personal_care,kohl,sürmə
 life.personal_care,oil massage,yağla masaj
 life.medical,sick,naxoş
 life.medical,sore throat,boğaz ağrısı
 life.medical,runny nose,burun axması
 life.medical,sneeze,asqırmaq
-life.medical,dizzy,başgicəllənmə
+life.medical,dizzy,başı gicəllənən
 life.medical,vomit,qusmaq
 life.medical,diarrhea,ishal
 life.medical,rash,səpgi
@@ -1779,7 +1779,7 @@ life.shopping,sale,satış
 life.shopping,brand,brend
 life.shopping,label,etiket
 life.shopping,fresh,təzə
-life.shopping,packet,qutu
+life.shopping,packet,paket
 life.shopping,weigh,çəkmək
 life.shopping,scale shop,mağaza tərəzisi
 life.shopping,try on,geyinib baxmaq
@@ -1792,10 +1792,10 @@ life.shopping,order online,onlayn sifariş vermək
 life.shopping,shopping mall,ticarət mərkəzi
 life.shopping,grocery store,baqqal dükanı
 life.hobbies,reading books,kitab oxumaq
-life.hobbies,painting pictures,rəssamlıq
-life.hobbies,taking photos,şəkil çəkmək
+life.hobbies,painting pictures,rəsm çəkmək
+life.hobbies,taking photos,fotoşəkil çəkmək
 life.hobbies,growing plants,bitki becərmək
-life.hobbies,bird watching,quşlara baxmaq
+life.hobbies,bird watching,quşları müşahidə etmək
 life.hobbies,walking in the park,parkda gəzmək
 life.hobbies,board game,stolüstü oyun
 life.hobbies,carrom,karrom

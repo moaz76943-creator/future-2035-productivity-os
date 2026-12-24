@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../l10n/custom/custom_words.dart';
 import '../../l10n/gen/app_localizations.dart';
 import 'fallback_localizations.dart';
+import 'framework_localizations.dart';
 
 part 'app_languages.g.dart';
 
@@ -48,21 +49,28 @@ class SupportedLanguage {
   /// Countries whose phones get this language variant (en-GB: GB, AU, ...).
   final List<String> regions;
 
-  bool get isRtl => AppLocales.rtlLanguages.contains(locale.languageCode);
+  /// Right to left by writing system, so `pa` and `pa-Arab-PK` differ.
+  bool get isRtl => isRtlLocale(locale, AppLocales.rtlDirectionKeys);
 }
 
 abstract final class AppLocales {
-  /// Languages written right to left (generated). No Hebrew in this app.
-  static const rtlLanguages = _rtlLanguages;
+  /// Direction keys (`languageCode[-scriptCode]`) written right to left,
+  /// generated from languages.json. No Hebrew in this app. Bare codes are
+  /// in here only when every writing system of that language runs right to
+  /// left; Punjabi appears as `pa-Arab`, never as `pa`.
+  static const rtlDirectionKeys = _rtlDirectionKeys;
 
   /// Delegates for app strings plus framework widgets (Material/Cupertino
   /// from the decoupled design libraries). A language the framework has no
   /// translations for gets its English texts and still the right direction.
   static const delegates = <LocalizationsDelegate<dynamic>>[
     AppLocalizations.delegate,
-    FallbackLocalizationsDelegate<MaterialLocalizations>(GlobalMaterialLocalizations.delegate),
+    // nn, ceb, tg and pa-Arab have no framework texts of their own, and
+    // the `pa` the framework knows is Gurmukhi. Their delegate answers
+    // first; every other language keeps the framework's own texts.
+    AppMaterialLocalizationsDelegate(GlobalMaterialLocalizations.delegate),
     FallbackLocalizationsDelegate<CupertinoLocalizations>(GlobalCupertinoLocalizations.delegate),
-    FallbackWidgetsLocalizationsDelegate(GlobalWidgetsLocalizations.delegate, _rtlLanguages),
+    FallbackWidgetsLocalizationsDelegate(GlobalWidgetsLocalizations.delegate, _rtlDirectionKeys),
   ];
 
   /// [delegates] with the user's own wording (Settings → Language → Rename words).

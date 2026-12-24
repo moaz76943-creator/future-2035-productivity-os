@@ -4,7 +4,7 @@ home.appliances,coffee maker,آلة صنع القهوة,कॉफ़ी मश�
 home.appliances,electric oven,فرن كهربائي,बिजली का ओवन
 home.appliances,water dispenser,موزع مياه,पानी डिस्पेंसर
 home.appliances,juicer,عصارة فواكه,जूसर
-home.appliances,mixer grinder,مطحنة كهربائية,मिक्सर ग्राइंडर
+home.appliances,mixer grinder,خلاط ومطحنة كهربائية,मिक्सर ग्राइंडर
 home.appliances,induction cooker,موقد حثي,इंडक्शन चूल्हा
 home.appliances,gas stove,موقد غاز,गैस चूल्हा
 home.appliances,water purifier,جهاز تنقية المياه,पानी शोधक
@@ -23,7 +23,7 @@ home.bathroom,toilet seat,مقعد المرحاض,टॉयलेट सीट
 home.bathroom,bath soap,صابون استحمام,नहाने का साबुन
 home.bathroom,scrub brush,فرشاة تنظيف,घिसाई ब्रश
 home.bathroom,loofah,ليفة,लूफ़ा
-home.bathroom,bathroom shelf,رف الحمام,बाथरूम की अलमारी
+home.bathroom,bathroom shelf,رف الحمام,बाथरूम की शेल्फ़
 home.bathroom,liquid soap,صابون سائل,तरल साबुन
 home.bathroom,hand towel,منشفة يد,हाथ का तौलिया
 home.bathroom,toilet brush,فرشاة مرحاض,टॉयलेट ब्रश
@@ -43,7 +43,7 @@ home.bedding_laundry,hang clothes,نشر الملابس,कपड़े सु�
 home.bedding_laundry,laundry bag,كيس غسيل,कपड़ों की थैली
 home.bedding_laundry,dirty clothes,ملابس متسخة,गंदे कपड़े
 home.bedding_laundry,clean sheets,شراشف نظيفة,साफ़ चादरें
-home.bedroom,bedside lamp,مصباح جانبي,बिस्तर के पास का लैंप
+home.bedroom,bedside lamp,مصباح بجانب السرير,बिस्तर के पास का लैंप
 home.bedroom,sleeping bag,كيس نوم,स्लीपिंग बैग
 home.bedroom,mattress cover,غطاء المرتبة,गद्दे का कवर
 home.bedroom,bed frame,إطار السرير,पलंग का ढाँचा
@@ -60,7 +60,7 @@ home.cooking_tools,griddle,صاج,तवा
 home.cooking_tools,wok,مقلاة صينية,कड़ाही
 home.cooking_tools,steamer,وعاء بخار,भाप पात्र
 home.cooking_tools,sieve,منخل,छलनी
-home.cooking_tools,masher,مهراس,मैशर
+home.cooking_tools,masher,هراسة,मैशर
 home.cooking_tools,can opener,فتاحة علب,डिब्बा खोलने वाला
 home.cooking_tools,bottle opener,فتاحة زجاجات,बोतल खोलने वाला
 home.cooking_tools,knife sharpener,مسن سكاكين,चाकू तेज़ करने वाला
@@ -85,11 +85,11 @@ home.doors_windows,front door,الباب الأمامي,मुख्य द्�
 home.doors_windows,back door,الباب الخلفي,पिछला दरवाज़ा
 home.doors_windows,sliding door,باب منزلق,सरकने वाला दरवाज़ा
 home.doors_windows,door lock,قفل الباب,दरवाज़े का ताला
-home.doors_windows,padlock,قفل صغير,छोटा ताला
+home.doors_windows,padlock,قفل معلق,ताला
 home.doors_windows,window glass,زجاج النافذة,खिड़की का शीशा
 home.doors_windows,window frame,إطار النافذة,खिड़की का फ्रेम
 home.doors_windows,doorstep,عتبة,दहलीज़
-home.doors_windows,door mat,ممسحة الباب,पायदान
+home.doors_windows,door mat,دواسة الباب,पायदान
 home.doors_windows,mosquito screen,شبكة البعوض,जाली
 home.doors_windows,window grill,شباك حديدي,खिड़की की ग्रिल
 home.doors_windows,exit door,باب الخروج,निकास द्वार
@@ -122,7 +122,7 @@ home.furniture,study table,طاولة مذاكرة,पढ़ाई की मे
 home.furniture,floor cushion,وسادة أرضية,फ़र्श की गद्दी
 home.furniture,wall unit,وحدة جدارية,दीवार की इकाई
 home.garden_clean,garbage bag,كيس قمامة,कचरे की थैली
-home.garden_clean,sprinkler,رشاش,फुहारा
+home.garden_clean,sprinkler,مرشة ماء,फुहारा
 home.garden_clean,flower bed,حوض زهور,क्यारी
 home.garden_clean,seedling,شتلة,पौध
 home.garden_clean,gardening gloves,قفازات البستنة,बागवानी के दस्ताने
@@ -160,7 +160,7 @@ home.kitchen,thermos,ترمس,थर्मस
 home.kitchen,wooden spoon,ملعقة خشبية,लकड़ी का चम्मच
 home.kitchen,soup bowl,وعاء حساء,सूप का कटोरा
 home.kitchen,serving dish,طبق تقديم,परोसने की थाली
-home.kitchen,salt and pepper,ملح وفلفل,नमक और मिर्च
+home.kitchen,salt and pepper,ملح وفلفل,नमक और काली मिर्च
 home.living,sofa cover,غطاء كنبة,सोफ़ा कवर
 home.living,fireplace,مدفأة,अँगीठी
 home.living,sitting area,منطقة جلوس,बैठने की जगह
@@ -168,7 +168,7 @@ home.living,wall paint,دهان الجدار,दीवार का रंग
 home.living,floor mat,حصيرة أرضية,चटाई
 home.living,newspaper rack,حامل جرائد,अख़बार रैक
 home.living,air freshener,معطر جو,कमरे की खुशबू
-home.living,coaster,قاعدة كوب,कप की तश्तरी
+home.living,coaster,قاعدة كوب,कोस्टर
 home.living,magazine rack,حامل مجلات,पत्रिका रैक
 home.living,indoor plant,نبات داخلي,घर का पौधा
 home.living,family photo,صورة عائلية,पारिवारिक फ़ोटो
@@ -200,7 +200,7 @@ life.appearance,middle-aged,في منتصف العمر,अधेड़
 life.appearance,black eyes,عيون سوداء,काली आँखें
 life.appearance,fair skin,بشرة فاتحة,गोरा रंग
 life.appearance,dark skin,بشرة داكنة,साँवला रंग
-life.appearance,well dressed,أنيق,सुसज्जित
+life.appearance,well dressed,أنيق,अच्छे कपड़े पहने हुए
 life.body_health,sugar level,مستوى السكر,शर्करा स्तर
 life.body_health,diabetes,سكري,मधुमेह
 life.body_health,heart attack,نوبة قلبية,दिल का दौरा
@@ -215,12 +215,12 @@ life.body_health,spinal cord,حبل شوكي,मेरुरज्जु
 life.body_health,liver,كبد,जिगर
 life.body_health,heartbeat,نبض القلب,धड़कन
 life.body_health,cholesterol,كوليسترول,कोलेस्ट्रॉल
-life.body_health,immune system,جهاز المناعة,रोग प्रतिरोधक क्षमता
+life.body_health,immune system,جهاز المناعة,प्रतिरक्षा प्रणाली
 life.body_health,healthy diet,نظام غذائي صحي,संतुलित आहार
 life.body_health,mental health,الصحة النفسية,मानसिक स्वास्थ्य
 life.body_health,body temperature,حرارة الجسم,शरीर का तापमान
 life.clothing,jeans,جينز,जींस
-life.clothing,t-shirt,قميص قطني,टी-शर्ट
+life.clothing,t-shirt,تي شيرت,टी-शर्ट
 life.clothing,shorts,شورت,निकर
 life.clothing,tracksuit,بدلة رياضية,ट्रैक सूट
 life.clothing,saree,ساري,साड़ी
@@ -268,10 +268,10 @@ life.dairy_bakery,brown bread,خبز أسمر,भूरी ब्रेड
 life.dairy_bakery,bread basket,سلة خبز,ब्रेड की टोकरी
 life.dairy_bakery,fresh cream,كريمة طازجة,ताज़ी मलाई
 life.dairy_bakery,curd,لبن رائب,दही
-life.dairy_bakery,lassi,لبن مخيض,लस्सी
+life.dairy_bakery,lassi,لاسي,लस्सी
 life.dairy_bakery,cheese slice,شريحة جبن,चीज़ स्लाइस
 life.drinks,tea bag,كيس شاي,टी बैग
-life.drinks,instant coffee,قهوة سريعة,तुरंत कॉफ़ी
+life.drinks,instant coffee,قهوة سريعة,इंस्टेंट कॉफ़ी
 life.drinks,espresso,إسبريسو,एस्प्रेसो
 life.drinks,iced tea,شاي مثلج,आइस टी
 life.drinks,fruit juice,عصير فواكه,फलों का रस
@@ -322,7 +322,7 @@ life.meat_fish,ribs,أضلاع,पसलियाँ
 life.meat_fish,fried fish,سمك مقلي,तली मछली
 life.meat_fish,grilled fish,سمك مشوي,भुनी मछली
 life.meat_fish,dried fish,سمك مجفف,सूखी मछली
-life.meat_fish,oyster,محار,सीपी
+life.meat_fish,oyster,محار,सीप
 life.meat_fish,duck meat,لحم بط,बत्तख़ का माँस
 life.meat_fish,camel meat,لحم جمل,ऊँट का माँस
 life.meat_fish,rabbit meat,لحم أرنب,खरगोश का माँस
@@ -331,7 +331,7 @@ life.meat_fish,fish market,سوق السمك,मछली बाज़ार
 life.meat_fish,meat shop,محل لحوم,माँस की दुकान
 life.medical,doctor appointment,موعد الطبيب,डॉक्टर से समय
 life.medical,stethoscope,سماعة طبية,स्टेथोस्कोप
-life.medical,syringe,حقنة,सिरिंज
+life.medical,syringe,محقنة,सिरिंज
 life.medical,face mask,كمامة,मास्क
 life.medical,sanitizer,معقم,सैनिटाइज़र
 life.medical,test result,نتيجة الفحص,जाँच की रिपोर्ट
@@ -359,7 +359,7 @@ life.personal_care,toothpick,عود أسنان,दाँत कुरेदन�
 life.personal_care,lip balm,مرطب شفاه,होंठ का बाम
 life.personal_care,talcum powder,بودرة تلك,टेलकम पाउडर
 life.personal_care,body lotion,لوشن الجسم,बॉडी लोशन
-life.personal_care,manicure,مانيكير,हाथों की सजावट
+life.personal_care,manicure,مانيكير,मैनीक्योर
 life.personal_care,sunglasses,نظارة شمسية,धूप का चश्मा
 life.personality,adventurous,مغامر,साहसी
 life.personality,ambitious,طموح,महत्वाकांक्षी
@@ -398,8 +398,8 @@ life.produce,spring onion,بصل أخضر,हरा प्याज़
 life.produce,leek,كراث,गंदना
 life.produce,mushroom,فطر,मशरूम
 life.produce,bitter gourd,قرع مر,करेला
-life.produce,bottle gourd,قرع,लौकी
-life.produce,ridge gourd,لوف,तोरी
+life.produce,bottle gourd,قرع زجاجي,लौकी
+life.produce,ridge gourd,قرع مضلع,तोरी
 life.produce,curry leaves,أوراق الكاري,कढ़ी पत्ता
 life.produce,fenugreek leaves,أوراق الحلبة,मेथी
 life.produce,corn on the cob,كوز ذرة,भुट्टा
@@ -424,7 +424,7 @@ life.relationships,son-in-law,زوج الابنة,दामाद
 life.relationships,daughter-in-law,زوجة الابن,बहू
 life.relationships,grandson,حفيد,पोता
 life.relationships,granddaughter,حفيدة,पोती
-life.relationships,ancestor,جد قديم,पूर्वज
+life.relationships,ancestor,سلف,पूर्वज
 life.relationships,elder brother,أخ أكبر,बड़ा भाई
 life.relationships,younger sister,أخت صغرى,छोटी बहन
 life.relationships,elder sister,أخت كبرى,बड़ी बहन
@@ -446,7 +446,7 @@ life.restaurant,no sugar,بدون سكر,बिना चीनी
 life.restaurant,refill,إعادة تعبئة,दोबारा भरना
 life.restaurant,ketchup,كاتشب,केचप
 life.restaurant,mayonnaise,مايونيز,मेयोनेज़
-life.restaurant,chutney sauce,صلصة,चटनी
+life.restaurant,chutney sauce,صلصة تشاتني,चटनी
 life.restaurant,pickle,مخلل,अचार
 life.restaurant,soup,شوربة,सूप
 life.restaurant,salad,سلطة,सलाद
@@ -474,21 +474,21 @@ life.shopping,warranty,ضمان,गारंटी
 life.shopping,exchange,استبدال,अदला-बदली
 life.shopping,checkout,الدفع,भुगतान काउंटर
 life.shopping,queue,طابور,कतार
-life.shopping,wholesale,جملة,थोक
-life.shopping,retail,تجزئة,खुदरा
+life.shopping,wholesale,بيع بالجملة,थोक
+life.shopping,retail,بيع بالتجزئة,खुदरा
 life.shopping,price tag,بطاقة السعر,मूल्य पर्ची
 life.shopping,out of stock,نفد المخزون,स्टॉक ख़त्म
 life.shopping,in stock,متوفر,उपलब्ध
-life.shopping,new arrival,وصل حديثا,नया आया
-life.shopping,second hand,مستعمل,पुराना
-life.shopping,bill amount,فاتورة,बिल
+life.shopping,new arrival,وصول جديد,नई आवक
+life.shopping,second hand,مستعمل,इस्तेमाल किया हुआ
+life.shopping,bill amount,مبلغ الفاتورة,बिल की रकम
 life.shopping,total price,السعر الإجمالي,कुल दाम
 life.shopping,cash on delivery,الدفع عند الاستلام,डिलीवरी पर भुगतान
 life.spices_grains,nutmeg,جوزة الطيب,जायफल
 life.spices_grains,bay leaf,ورق الغار,तेज पत्ता
 life.spices_grains,fennel,شمر,सौंफ़
 life.spices_grains,mustard seeds,بذور الخردل,सरसों के दाने
-life.spices_grains,carom seeds,بذور الكرم,अजवाइन
+life.spices_grains,carom seeds,بذور الأجوان,अजवाइन
 life.spices_grains,red chili powder,مسحوق الفلفل الأحمر,लाल मिर्च पाउडर
 life.spices_grains,garam masala,غارام ماسالا,गरम मसाला
 life.spices_grains,asafoetida,حلتيت,हींग
@@ -498,7 +498,7 @@ life.spices_grains,brown rice,أرز بني,भूरा चावल
 life.spices_grains,basmati rice,أرز بسمتي,बासमती चावल
 life.spices_grains,millet,دخن,बाजरा
 life.spices_grains,sorghum,ذرة رفيعة,ज्वार
-life.spices_grains,corn flour,نشا الذرة,मक्के का आटा
+life.spices_grains,corn flour,دقيق الذرة,मक्के का आटा
 life.spices_grains,wheat flour,دقيق القمح,गेहूँ का आटा
 life.spices_grains,gram flour,دقيق الحمص,बेसन
 life.spices_grains,split lentils,عدس مجروش,दाल
@@ -508,7 +508,7 @@ life.spices_grains,kidney beans,فاصوليا حمراء,राजमा
 life.spices_grains,sea salt,ملح بحري,समुद्री नमक
 life.spices_grains,rock salt,ملح صخري,सेंधा नमक
 life.spices_grains,brown sugar,سكر بني,भूरी चीनी
-life.spices_grains,jaggery,دبس السكر,गुड़
+life.spices_grains,jaggery,سكر قصب غير مكرر,गुड़
 life.sweets_snacks,gulab jamun,جولاب جامون,गुलाब जामुन
 life.sweets_snacks,jalebi,جلابي,जलेबी
 life.sweets_snacks,laddu,لادو,लड्डू
@@ -516,7 +516,7 @@ life.sweets_snacks,samosa,سمبوسة,समोसा
 life.sweets_snacks,pakora,باكورا,पकौड़ा
 life.sweets_snacks,kheer,كير,खीर
 life.sweets_snacks,halwa,حلوى,हलवा
-life.sweets_snacks,barfi,فادج,बर्फ़ी
+life.sweets_snacks,barfi,بارفي,बर्फ़ी
 life.sweets_snacks,toffee,توفي,टॉफ़ी
 life.sweets_snacks,lollipop,مصاصة,लॉलीपॉप
 life.sweets_snacks,chewing gum,علكة,च्युइंग गम
@@ -539,7 +539,7 @@ study.adjectives,cheap,رخيص,सस्ता
 study.adjectives,dangerous,خطير,ख़तरनाक
 study.adjectives,safe,آمن,सुरक्षित
 study.adjectives,beautiful,جميل,सुंदर
-study.adjectives,healthy,صحي,स्वस्थ
+study.adjectives,healthy,بصحة جيدة,स्वस्थ
 study.adjectives,sick,مريض,बीमार
 study.adjectives,rich,غني,अमीर
 study.adjectives,poor,فقير,गरीब
@@ -567,11 +567,11 @@ study.adverbs,later,لاحقا,बाद में
 study.adverbs,recently,مؤخرا,हाल ही में
 study.adverbs,nowadays,هذه الأيام,आजकल
 study.adverbs,far away,بعيدا,दूर
-study.adverbs,nearby,قريبا,पास
+study.adverbs,nearby,بالجوار,पास
 study.adverbs,upstairs,في الأعلى,ऊपर की मंज़िल पर
 study.adverbs,downstairs,في الأسفل,नीचे की मंज़िल पर
 study.adverbs,abroad,في الخارج,विदेश में
-study.adverbs,nowhere,لا مكان,कहीं नहीं
+study.adverbs,nowhere,لا في أي مكان,कहीं नहीं
 study.adverbs,anywhere,أي مكان,कहीं भी
 study.adverbs,at home,في المنزل,घर पर
 study.adverbs,for example,مثلا,उदाहरण के लिए
@@ -594,7 +594,7 @@ study.business,negotiation,تفاوض,वार्ता
 study.business,promotion,ترقية,पदोन्नति
 study.business,resignation,استقالة,इस्तीफ़ा
 study.business,overtime,عمل إضافي,अतिरिक्त समय
-study.business,work schedule,جدول العمل,कार्य-सूची
+study.business,work schedule,جدول العمل,कार्य समय-सारणी
 study.business,job application,طلب توظيف,नौकरी का आवेदन
 study.business,vacancy,وظيفة شاغرة,रिक्ति
 study.business,business card,بطاقة عمل,व्यापार कार्ड
@@ -620,7 +620,7 @@ study.calendar,daily,يوميا,रोज़ाना
 study.calendar,weekly,أسبوعيا,साप्ताहिक
 study.calendar,monthly,شهريا,मासिक
 study.calendar,yearly,سنويا,वार्षिक
-study.computing,screen,شاشة,परदा
+study.computing,screen,شاشة,स्क्रीन
 study.computing,mobile app,تطبيق جوال,मोबाइल ऐप
 study.computing,social media,وسائل التواصل,सोशल मीडिया
 study.computing,chat,دردشة,बातचीत
@@ -641,13 +641,13 @@ study.computing,cyber security,أمن سيبراني,साइबर सुर�
 study.computing,website address,عنوان الموقع,वेबसाइट पता
 study.computing,encryption,تشفير,कूटलेखन
 study.documents,birth certificate,شهادة ميلاد,जन्म प्रमाणपत्र
-study.documents,marriage certificate,عقد زواج,विवाह प्रमाणपत्र
+study.documents,marriage certificate,شهادة زواج,विवाह प्रमाणपत्र
 study.documents,driving licence,رخصة قيادة,ड्राइविंग लाइसेंस
 study.documents,visa application,طلب تأشيرة,वीज़ा आवेदन
 study.documents,residence permit,إقامة,निवास अनुमति
 study.documents,agreement,اتفاق,समझौता
 study.documents,notary,كاتب عدل,नोटरी
-study.documents,official letter,خطاب رسمي,सरकारी पत्र
+study.documents,official letter,خطاب رسمي,आधिकारिक पत्र
 study.documents,application letter,رسالة طلب,आवेदन पत्र
 study.documents,ID number,رقم الهوية,पहचान संख्या
 study.documents,place of birth,مكان الميلاد,जन्म स्थान
@@ -662,12 +662,12 @@ study.exams_study,pass mark,درجة النجاح,उत्तीर्ण अ�
 study.exams_study,full marks,الدرجة الكاملة,पूर्णांक
 study.exams_study,result,نتيجة,परिणाम
 study.exams_study,report card,بطاقة التقرير,प्रगति पत्र
-study.exams_study,revision notes,ملاحظات المراجعة,संशोधन नोट्स
+study.exams_study,revision notes,ملاحظات المراجعة,दोहराव के नोट्स
 study.exams_study,essay,مقال,निबंध
 study.exams_study,thesis,رسالة علمية,शोध प्रबंध
 study.exams_study,course,مقرر,पाठ्यक्रम
 study.exams_study,seminar,ندوة,संगोष्ठी
-study.exams_study,graduation ceremony,تخرج,दीक्षांत समारोह
+study.exams_study,graduation ceremony,حفل تخرج,दीक्षांत समारोह
 study.exams_study,tuition,دروس خصوصية,ट्यूशन
 study.exams_study,entrance exam,امتحان القبول,प्रवेश परीक्षा
 study.exams_study,oral exam,امتحان شفهي,मौखिक परीक्षा
@@ -703,7 +703,7 @@ study.math,equals,يساوي,बराबर
 study.math,greater than,أكبر من,से बड़ा
 study.math,less than,أصغر من,से छोटा
 study.math,square root,جذر تربيعي,वर्गमूल
-study.math,power,قوة,घात
+study.math,power,أس,घात
 study.math,ratio,نسبة,अनुपात
 study.math,graph,رسم بياني,आलेख
 study.math,chart,مخطط,चार्ट
@@ -725,8 +725,8 @@ study.math,probability,احتمال,संभावना
 study.math,statistics,إحصاء,सांख्यिकी
 study.math,negative number,عدد سالب,ऋणात्मक संख्या
 study.math,positive number,عدد موجب,धनात्मक संख्या
-study.math,whole number,عدد صحيح,पूर्ण संख्या
-study.media_news,breaking news,خبر عاجل,ताज़ा ख़बर
+study.math,whole number,عدد كلي,पूर्ण संख्या
+study.media_news,breaking news,خبر عاجل,ब्रेकिंग न्यूज़
 study.media_news,editor,محرر,संपादक
 study.media_news,reporter,مراسل,संवाददाता
 study.media_news,live,مباشر,सीधा प्रसारण
@@ -738,7 +738,7 @@ study.media_news,weather report,تقرير الطقس,मौसम की रि
 study.media_news,sports news,أخبار رياضية,खेल समाचार
 study.media_news,social media post,منشور,पोस्ट
 study.media_news,comment,تعليق,टिप्पणी
-study.media_news,like button,إعجاب,पसंद
+study.media_news,like button,زر الإعجاب,लाइक बटन
 study.media_news,share,مشاركة,साझा करना
 study.media_news,follow,متابعة,अनुसरण
 study.media_news,hashtag,وسم,हैशटैग
@@ -756,7 +756,7 @@ study.office_tech,desk lamp,مصباح مكتب,डेस्क लैंप
 study.office_tech,conference call,مكالمة جماعية,सम्मेलन कॉल
 study.office_tech,video conference,مؤتمر فيديو,वीडियो सम्मेलन
 study.office_tech,mouse pad,وسادة فأرة,माउस पैड
-study.office_tech,power strip,مشترك كهرباء,बिजली पट्टी
+study.office_tech,power strip,مشترك كهرباء,पावर स्ट्रिप
 study.office_tech,ink cartridge,خرطوشة حبر,स्याही कारतूस
 study.office_tech,paper tray,درج الورق,कागज़ ट्रे
 study.opposites,inside,داخل,अंदर
@@ -983,11 +983,11 @@ world.birds_insects,kingfisher,رفراف,किलकिला
 world.birds_insects,hummingbird,طائر طنان,गुंजन पक्षी
 world.birds_insects,seagull,نورس,समुद्री चील
 world.birds_insects,crane bird,كركي,सारस
-world.birds_insects,stork,لقلق,बगुला
+world.birds_insects,stork,لقلق,लगलग
 world.birds_insects,nightingale,بلبل,बुलबुल
 world.birds_insects,cuckoo,وقواق,कोयल
 world.birds_insects,vulture,نسر,गिद्ध
-world.birds_insects,flamingo,فلامنغو,राजहंस
+world.birds_insects,flamingo,فلامنغو,फ़्लेमिंगो
 world.birds_insects,wasp,دبور,ततैया
 world.birds_insects,firefly,يراعة,जुगनू
 world.birds_insects,cockroach,صرصور,तिलचट्टा
@@ -1016,7 +1016,7 @@ world.buildings_places,warehouse,مستودع,गोदाम
 world.buildings_places,skyscraper,ناطحة سحاب,गगनचुंबी इमारत
 world.buildings_places,fort,حصن,क़िला
 world.buildings_places,palace,قصر,महल
-world.city_directions,roundabout,دوار,चौराहा
+world.city_directions,roundabout,دوار,गोल चक्कर
 world.city_directions,highway,طريق سريع,राजमार्ग
 world.city_directions,lane,زقاق,गली
 world.city_directions,road junction,تقاطع طرق,तिराहा
@@ -1240,7 +1240,7 @@ world.plants_trees,jasmine,ياسمين,चमेली
 world.plants_trees,marigold,قطيفة,गेंदा
 world.plants_trees,sunflower,دوار الشمس,सूरजमुखी
 world.plants_trees,tulip,توليب,ट्यूलिप
-world.plants_trees,lily,زنبق,कुमुदिनी
+world.plants_trees,lily,زنبق,लिली
 world.plants_trees,neem tree,شجرة النيم,नीम
 world.plants_trees,banyan,بانيان,बरगद
 world.plants_trees,peepal,تين مقدس,पीपल
@@ -1287,7 +1287,7 @@ world.safety,speed bump,مطب,गति अवरोधक
 world.safety,zebra crossing,ممر المشاة,ज़ेबरा क्रॉसिंग
 world.sea_life,squid,حبار,स्क्विड
 world.sea_life,sea turtle,سلحفاة بحرية,समुद्री कछुआ
-world.sea_life,stingray,رعاد,सागर चील
+world.sea_life,stingray,راي لاسع,स्टिंगरे
 world.sea_life,swordfish,سمك السيف,तलवार मछली
 world.sea_life,sea urchin,قنفذ البحر,समुद्री अर्चिन
 world.sea_life,sea cucumber,خيار البحر,समुद्री खीरा
@@ -1358,7 +1358,7 @@ world.transport_travel,driver's license,رخصة السواقة,चालक अ
 world.transport_travel,road trip,رحلة برية,सड़क यात्रा
 world.transport_travel,traffic jam,ازدحام مروري,यातायात जाम
 world.transport_travel,parking,موقف سيارات,पार्किंग
-world.transport_travel,petrol pump,مضخة وقود,पेट्रोल भरना
+world.transport_travel,petrol pump,مضخة وقود,पेट्रोल पंप
 world.transport_travel,car repair,تصليح سيارة,गाड़ी की मरम्मत
 world.transport_travel,flat tire,إطار مثقوب,पंचर
 world.transport_travel,cab,سيارة أجرة,कैब
@@ -1396,7 +1396,7 @@ world.water_sea,paddle,مجداف,चप्पू
 world.water_sea,ocean wave,موجة محيط,समुद्री लहर
 world.water_sea,port city,مدينة ساحلية,बंदरगाह नगर
 world.water_sea,boat trip,رحلة قارب,नाव की सवारी
-world.water_sea,water bottle sea,ماء,जल
+world.water_sea,water bottle sea,زجاجة ماء,पानी की बोतल
 world.wild_animals,cheetah,فهد,चीता
 world.wild_animals,hyena,ضبع,लकड़बग्घा
 world.wild_animals,bison,بيسون,बाइसन

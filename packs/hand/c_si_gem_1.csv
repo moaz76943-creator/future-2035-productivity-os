@@ -22,7 +22,7 @@ common.ideas,destiny,مصير,දෛවය
 common.ideas,dilemma,معضلة,උභතෝකෝටිකය
 common.ideas,disaster,كارثة,ව්‍යසනය
 common.ideas,diversity,تنوع,විවිධත්වය
-common.ideas,duty,واجب,රාජකාරිය
+common.ideas,duty,واجب,යුතුකම
 common.ideas,evolution,تطور,පරිණාමය
 common.ideas,expression,تعبير,ප්‍රකාශනය
 common.ideas,frontier,حدود,දේශසීමාව
@@ -46,7 +46,7 @@ common.ideas,occasion,مناسبة,අවස්ථාව
 common.ideas,origin,أصل,ආරම්භය
 common.ideas,permission,إذن,අවසරය
 common.ideas,personality,شخصية,පෞරුෂය
-common.ideas,principle,مبدأ,ප්‍රතිපත්තිය
+common.ideas,principle,مبدأ,මූලධර්මය
 common.ideas,priority,أولوية,ප්‍රමුඛතාවය
 common.ideas,process,عملية,ක්‍රියාවලිය
 common.ideas,progress,تقدم,ප්‍රගතිය
@@ -67,7 +67,7 @@ common.ideas,virtue,فضيلة,ගුණධර්මය
 common.objects,barrel,برميل,පීප්පය
 common.objects,chain,سلسلة,දම්වැල
 common.objects,edge,حافة,දාරය
-common.people,audience,جمهور,ප්‍රේක්ෂකාගාරය
+common.people,audience,جمهور,ප්‍රේක්ෂකයින්
 common.people,author,مؤلف,කතුවරයා
 common.people,buyer,مشتري,ගැනුම්කරු
 common.people,gardener,بستاني,උයන්පල්ලා
@@ -194,7 +194,7 @@ life.greetings_manners,mister,سيد,මහතා
 life.greetings_manners,offer,عرض,දීමනාව
 life.greetings_manners,okay,حسنًا,හරි
 life.greetings_manners,politeness,تهذيب,විනීතකම
-life.greetings_manners,praise,مديح,ප්‍රශංසාකරනවා
+life.greetings_manners,praise,مديح,ප්‍රශංසාව
 life.hobbies,ballet,باليه,බැලේ
 life.hobbies,meditation,تأمل,භාවනාව
 life.hobbies,origami,أوريغامي,ඔරිගාමි
@@ -248,7 +248,7 @@ life.relationships,stepmother,زوجة الأب,කුඩම්මා
 life.relationships,toddler,طفل صغير,සිඟිත්තා
 life.restaurant,complimentary,مجاني,නොමිලේ
 life.senses,blunt,غير حاد,මොට
-life.senses,cool,بارد منعش,සිසිල්කරනවා
+life.senses,cool,بارد منعش,සිසිල්
 life.senses,dull,باهت,මලානික
 life.senses,echo,صدى,දෝංකාරය
 life.senses,shine,لمعان,දීප්තිය
@@ -411,7 +411,7 @@ study.verbs_daily,cheat,يغش,රවටනවා
 study.verbs_daily,chew,يمضغ,හපනවා
 study.verbs_daily,crush,يسحق,තළනවා
 study.verbs_daily,decay,يتعفن,දිරනවා
-study.verbs_daily,demand,يطالب,ඉල්ලුම
+study.verbs_daily,demand,يطالب,ඉල්ලනවා
 study.verbs_daily,distribute,يوزّع,බෙදනවා
 study.verbs_daily,dodge,يتفادى,මගහරිනවා
 study.verbs_daily,drag,يسحب,අදිනවා
@@ -445,12 +445,12 @@ study.verbs_daily,overcome,يتغلب,ජයගන්නවා
 study.verbs_daily,persuade,يقنع,
 study.verbs_daily,pierce,يثقب,විදිනවා
 study.verbs_daily,pinch,يقرص,කොනිත්තනවා
-study.verbs_daily,pretend,يتظاهر,රඟපානවා
+study.verbs_daily,pretend,يتظاهر,මවාපානවා
 study.verbs_daily,prevent,يمنع,වළක්වනවා
 study.verbs_daily,recognize,يتعرف,
 study.verbs_daily,release,يطلق سراح,මුදාහරිනවා
 study.verbs_daily,remain,يبقى,රැඳෙනවා
-study.verbs_daily,request,يطلب,ඉල්ලීම
+study.verbs_daily,request,يطلب,ඉල්ලාසිටිනවා
 study.verbs_daily,rinse,يشطف,සෝදනවා
 study.verbs_daily,roar,يزأر,ගොරවනවා
 study.verbs_daily,rotate,يدور,කරකවනවා
@@ -461,7 +461,7 @@ study.verbs_daily,shiver,يرتجف,වෙව්ලනවා
 study.verbs_daily,shrink,يتقلص,හැකිළෙනවා
 study.verbs_daily,sigh,يتنهد,සුසුම්ලනවා
 study.verbs_daily,spill,يسكب,හලනවා
-study.verbs_daily,split,يشق,පැළුම
+study.verbs_daily,split,يشق,පළනවා
 study.verbs_daily,suffer,يعاني,විඳවනවා
 study.verbs_daily,tickle,يدغدغ,කිතිකවනවා
 study.verbs_daily,tolerate,يتحمل,
@@ -473,16 +473,16 @@ study.verbs_daily,wrap,يلفّ,ඔතනවා
 study.verbs_mind,admire,يعجب,අගයනවා
 study.verbs_mind,regret,يندم,පසුතැවෙනවා
 study.verbs_mind,solve,يحل,විසඳනවා
-study.verbs_motion,escape,يهرب,පලායෑම
+study.verbs_motion,escape,يهرب,පලායනවා
 study.verbs_motion,spin,يدور,කැරකෙනවා
-world.birds_insects,centipede,ذات المئة,පත්තෑයා
+world.birds_insects,centipede,حريش,පත්තෑයා
 world.birds_insects,cocoon,شرنقة,කෝෂය
 world.birds_insects,cuckoo,وقواق,කොහා
 world.birds_insects,dragonfly,يعسوب,බත්කූරා
 world.birds_insects,kingfisher,رفراف,පිළිහුඩුවා
 world.birds_insects,moth,عثة,සලබයා
 world.birds_insects,stork,لقلق,කොකා
-world.birds_insects,swallow,سنونو,ගිලිනවා
+world.birds_insects,swallow,سنونو,වැහිලිහිණියා
 world.birds_insects,termite,نمل أبيض,වේයා
 world.birds_insects,wasp,دبور,දෙබරා
 world.birds_insects,woodpecker,نقار الخشب,කෑරලා
@@ -642,7 +642,7 @@ world.sea_life,squid,حبار,දැල්ලා
 world.sea_life,stingray,رعاد,මඩුවා
 world.shapes_sizes,medium,متوسط,මධ්‍යම
 world.shapes_sizes,spiral,حلزوني,සර්පිලාකාර
-world.space,mercury,عطارد,රසදිය
+world.space,mercury,عطارد,බුධ
 world.space,neptune,نبتون,නෙප්චූන්
 world.space,uranus,أورانوس,යුරේනස්
 world.space,venus,الزهرة,සිකුරු
@@ -679,17 +679,17 @@ world.wild_animals,rhino,وحيد القرن,
 world.workplace_tools,employer,صاحب عمل,සේවායෝජකයා
 world.workplace_tools,ledger,دفتر حسابات,ලෙජරය
 world.workplace_tools,scaffold,سقالة,පලංචිය
-world.workplace_tools,shift,مناوبة,මාරුවෙනවා
+world.workplace_tools,shift,مناوبة,වැඩමුරය
 world.workplace_tools,supervisor,مشرف,අධීක්ෂක
 world.workplace_tools,welding,لحام,පෑස්සුම
 common.objects,meal,وجبة,වේල
 common.objects,pea,بازلاء,මෑකරල්
 common.people,volunteer,متطوع,ස්වේච්ඡාසේවකයා
-world.wild_animals,iguana,إغوانا,තලගොයා
-common.objects,fountain,نافورة,උල්පත
+world.wild_animals,iguana,إغوانا,ඉගුවානා
+common.objects,fountain,نافورة,දියඋල්පත
 world.buildings_places,dome,قبة,ගෝලාකාරය
 study.school,atlas,أطلس,සිතියම්පොත
-study.verbs_daily,install,يثبت,ස්ථාපනය
+study.verbs_daily,install,يثبت,ස්ථාපනයකරනවා
 world.sea_life,perch,سمك الفرخ,පර්චසය
 study.questions_pron,each,كل واحد,එකිනෙක
 study.verbs_mind,surprise,يفاجئ,පුදුමකරනවා
@@ -697,7 +697,7 @@ study.phone_comm,mute,كتم الصوت,ගොළු
 common.qualities,wild,بري,වනචාරී
 study.verbs_daily,polish,يلمّع,මදිනවා
 study.verbs_daily,gather,يجمع,එකතුකරනවා
-home.house_rooms,lift,مصعد,ඔසවනවා
+home.house_rooms,lift,مصعد,සෝපානය
 common.verbs,melt,يذوب,දියවෙනවා
 life.medical,drip,محلول وريدي,වෑහෙනවා
 study.verbs_daily,breathe,يتنفس,හුස්මගන්නවා
@@ -713,7 +713,7 @@ study.verbs_daily,pursue,يلاحق,ලුහුබඳිනවා
 study.verbs_daily,flee,يهرب,පලායනවා
 study.verbs_daily,reach,يصل إلى,ළඟාවෙනවා
 study.verbs_daily,rush,يندفع,දුවනවා
-study.verbs_mind,dream,يحلم,සිහිනය
+study.verbs_mind,dream,يحلم,සිහිනදකිනවා
 study.verbs_mind,expect,يتوقع,බලාපොරොත්තුවෙනවා
 study.verbs_mind,suspect,يشك,සැකකරනවා
 study.verbs_mind,suppose,يفترض,සිතනවා
@@ -750,7 +750,7 @@ study.verbs_daily,manage,يدير,කළමනාකරණයකරනවා
 study.verbs_daily,compete,ينافس,තරඟකරනවා
 study.verbs_daily,cooperate,يتعاون,සහයෝගයෙන්වැඩකරනවා
 study.verbs_daily,participate,يشارك,සහභාගීවෙනවා
-study.verbs_daily,aim,يصوب,අරමුණ
+study.verbs_daily,aim,يصوب,ඉලක්කකරනවා
 life.greetings_manners,excuse,عذر,නිදහසටකරුණ
 world.environment,font,خط,අකුරුරටාව
 home.house_rooms,hammock,أرجوحة شبكية,එල්ලෙනඇඳ

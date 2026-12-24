@@ -47,7 +47,7 @@ home.house_rooms,ceiling,shift
 home.house_rooms,floor,pol
 home.house_rooms,wall,devor
 home.house_rooms,window sill,deraza tokchasi
-home.tools_repair,hammer,bo'lg'a
+home.tools_repair,hammer,bolg'a
 home.tools_repair,screwdriver,otvyortka
 home.tools_repair,wrench,gayka kaliti
 home.tools_repair,pliers,passatij
@@ -63,7 +63,7 @@ home.tools_repair,tape measure,o'lchov lentasi
 home.tools_repair,glue,yelim
 home.tools_repair,paintbrush,bo'yoq cho'tkasi
 home.tools_repair,sandpaper,jilvir qog'oz
-home.tools_repair,spirit level,suv sathi
+home.tools_repair,spirit level,sath o'lchagich
 home.tools_repair,flashlight,fonar
 home.tools_repair,extension cord,uzaytirgich
 home.tools_repair,spanner,kalit
@@ -109,7 +109,7 @@ home.bedding_laundry,clothes peg,qisqich
 home.bedding_laundry,iron,dazmol
 home.bedding_laundry,ironing board,dazmol taxtasi
 home.bedding_laundry,laundry basket,kir savati
-home.bedding_laundry,fabric softener,yumshatuvchi vosita
+home.bedding_laundry,fabric softener,mato yumshatuvchi
 home.bedding_laundry,stain,dog'
 home.bedding_laundry,dryer,quritgich
 home.bedding_laundry,folded clothes,buklangan kiyim
@@ -133,7 +133,7 @@ home.cooking_tools,tongs,qisqich
 home.cooking_tools,peeler,archgich
 home.cooking_tools,baking tray,pishirish listi
 home.cooking_tools,lid,qopqoq
-home.cooking_tools,mortar and pestle,hovoncha
+home.cooking_tools,mortar and pestle,hovoncha dastasi bilan
 home.cooking_tools,oven mitt,issiq qo'lqop
 home.cooking_tools,blender,blender
 home.cooking_tools,strainer,elak
@@ -143,8 +143,8 @@ home.doors_windows,window,deraza
 home.doors_windows,handle,tutqich
 home.doors_windows,lock,qulf
 home.doors_windows,key,kalit
-home.doors_windows,doorbell,qo'ng'iroq
-home.doors_windows,hinge,ilmoq
+home.doors_windows,doorbell,eshik qo'ng'irog'i
+home.doors_windows,hinge,oshiq-moshiq
 home.doors_windows,gate,darvoza
 home.doors_windows,glass,shisha
 home.doors_windows,curtain rod,parda tayog'i
@@ -152,7 +152,7 @@ home.doors_windows,shutter,yopqich
 home.doors_windows,doorway,ostona
 home.doors_windows,frame,ramka
 home.doors_windows,screen door,to'rli eshik
-home.doors_windows,blinds,jalyuz
+home.doors_windows,blinds,jalyuzi
 home.doors_windows,peephole,ko'zcha
 home.doors_windows,latch,zulf
 home.doors_windows,knock,taqillatmoq
@@ -191,7 +191,7 @@ life.drinks,milkshake,sutli kokteyl
 life.drinks,green tea,ko'k choy
 life.drinks,mint tea,yalpiz choyi
 life.drinks,hot chocolate,issiq shokolad
-life.drinks,buttermilk,qaymoqsiz sut
+life.drinks,buttermilk,ardob
 life.drinks,yogurt drink,ayron
 life.drinks,coconut water,kokos suvi
 life.drinks,pomegranate juice,anor sharbati
@@ -201,7 +201,7 @@ life.drinks,cold drink,sovuq ichimlik
 life.drinks,hot drink,issiq ichimlik
 life.drinks,thirsty,chanqagan
 life.dairy_bakery,bread,non
-life.dairy_bakery,butter,saryog'
+life.dairy_bakery,butter,sariyog'
 life.dairy_bakery,cheese,pishloq
 life.dairy_bakery,yogurt,yogurt
 life.dairy_bakery,cream,qaymoq
@@ -218,7 +218,7 @@ life.dairy_bakery,muffin,keks
 life.dairy_bakery,baguette,baget
 life.dairy_bakery,flatbread,yassi non
 life.dairy_bakery,fresh cheese,suzma
-life.dairy_bakery,ghee,erigan yog'
+life.dairy_bakery,ghee,eritilgan sariyog'
 life.dairy_bakery,cream cheese,qaymoqli pishloq
 life.dairy_bakery,sliced bread,kesilgan non
 life.dairy_bakery,whole wheat bread,to'liq donli non
@@ -235,7 +235,7 @@ life.meat_fish,salmon,losos
 life.meat_fish,minced meat,qiyma
 life.meat_fish,meatball,go'shtli sharcha
 life.meat_fish,kebab,kabob
-life.meat_fish,grilled chicken,grilda tovuq
+life.meat_fish,grilled chicken,grilda pishirilgan tovuq
 life.meat_fish,roast,pechda pishirilgan go'sht
 life.meat_fish,steak,bifshteks
 life.meat_fish,liver,jigar
@@ -344,7 +344,7 @@ life.personal_care,hand wash,qo'l yuvish vositasi
 life.personal_care,bath,vanna
 life.personal_care,haircut,soch oldirish
 life.personal_care,beard,soqol
-life.personal_care,clean hands,qo'llarni yuvish
+life.personal_care,clean hands,toza qo'llar
 life.personal_care,hygiene,gigiena
 life.personal_care,mirror,ko'zgu
 life.medical,medicine,dori
@@ -360,7 +360,7 @@ life.medical,headache,bosh og'rig'i
 life.medical,stomachache,qorin og'rig'i
 life.medical,toothache,tish og'rig'i
 life.medical,pain,og'riq
-life.medical,wound,jarohat
+life.medical,wound,yara
 life.medical,first aid,birinchi yordam
 life.medical,ambulance,tez yordam
 life.medical,pharmacy,dorixona
@@ -385,7 +385,7 @@ life.personality,hardworking,mehnatsevar
 life.personality,calm,xotirjam
 life.personality,curious,qiziquvchan
 life.personality,careful,ehtiyotkor
-life.personality,creative,ijodkor
+life.personality,creative,ijodiy
 life.personality,modest,kamtar
 life.personality,trustworthy,ishonchli
 life.personality,friendly,do'stona
@@ -462,7 +462,7 @@ life.hobbies,sewing,tikuvchilik
 life.hobbies,writing,yozish
 life.hobbies,calligraphy,xattotlik
 life.hobbies,travel,sayohat
-life.hobbies,camping,chodir tikish
+life.hobbies,camping,kemping
 life.hobbies,football,futbol
 life.hobbies,cricket,kriket
 life.hobbies,badminton,badminton
@@ -478,7 +478,7 @@ life.kids_play,swing,arg'imchoq
 life.kids_play,playground,o'yin maydonchasi
 life.kids_play,kite,varrak
 life.kids_play,balloon,shar
-life.kids_play,crayon,mum bo'yoq
+life.kids_play,crayon,mumli qalam
 life.kids_play,coloring book,bo'yash kitobi
 life.kids_play,story,ertak
 life.kids_play,hide and seek,berkinmachoq
@@ -650,7 +650,7 @@ study.phone_comm,hang up,go'shakni qo'ymoq
 study.phone_comm,busy line,band liniya
 study.phone_comm,wrong number,noto'g'ri raqam
 study.phone_comm,speak slowly,sekin gapiring
-study.phone_comm,repeat please,takrorlang
+study.phone_comm,repeat please,"iltimos, takrorlang"
 study.phone_comm,call back,qayta qo'ng'iroq qilmoq
 study.phone_comm,leave a message,xabar qoldirmoq
 study.phone_comm,send,yubormoq
@@ -736,7 +736,7 @@ study.verbs_motion,drive,haydamoq
 study.verbs_motion,carry,olib yurmoq
 study.verbs_motion,push,itarmoq
 study.verbs_motion,pull,tortmoq
-study.verbs_mind,think,oylamoq
+study.verbs_mind,think,o'ylamoq
 study.verbs_mind,know,bilmoq
 study.verbs_mind,understand,tushunmoq
 study.verbs_mind,remember,eslamoq
@@ -771,7 +771,7 @@ study.business,price list,narxnoma
 study.business,invoice,hisob-faktura
 study.business,meeting room,yig'ilish xonasi
 study.business,project,loyiha
-study.business,deadline,muddat
+study.business,deadline,oxirgi muddat
 study.business,budget,byudjet
 study.business,client,mijoz
 study.business,partner,hamkor
@@ -788,7 +788,7 @@ study.documents,document,hujjat
 study.documents,form,blank
 study.documents,signature,imzo
 study.documents,passport,pasport
-study.documents,identity card,shaxsiy guvohnoma
+study.documents,identity card,ID-karta
 study.documents,certificate,sertifikat
 study.documents,letter,xat
 study.documents,envelope,konvert
@@ -817,7 +817,7 @@ study.media_news,headline,sarlavha
 study.media_news,article,maqola
 study.media_news,report,reportaj
 study.media_news,journalist,jurnalist
-study.media_news,interview,suhbat
+study.media_news,interview,intervyu
 study.media_news,documentary,hujjatli film
 study.media_news,weather forecast,ob-havo prognozi
 study.media_news,advertisement,reklama
@@ -853,7 +853,7 @@ study.language_learning,lesson,dars
 study.language_learning,accent,urg'u
 study.language_learning,native speaker,ona tili egasi
 study.language_learning,fluent,ravon
-study.language_learning,beginner,boshlang'ich
+study.language_learning,beginner,yangi boshlovchi
 study.language_learning,advanced,ilg'or
 study.language_learning,memorize,yodlamoq
 study.language_learning,review,takrorlamoq
@@ -1035,14 +1035,14 @@ world.plants_trees,branch,shox
 world.plants_trees,root,ildiz
 world.plants_trees,seed,urug'
 world.plants_trees,trunk,tana
-world.plants_trees,bush,butazor
-world.plants_trees,palm tree,xurmo daraxti
+world.plants_trees,bush,buta
+world.plants_trees,palm tree,palma
 world.plants_trees,olive tree,zaytun daraxti
 world.plants_trees,oak,eman
-world.plants_trees,pine,qarog'ay
+world.plants_trees,pine,qarag'ay
 world.plants_trees,bamboo,bambuk
 world.plants_trees,cactus,kaktus
-world.plants_trees,moss,moxor
+world.plants_trees,moss,mox
 world.plants_trees,petal,gulbarg
 world.plants_trees,fruit tree,meva daraxti
 world.plants_trees,mango tree,mango daraxti
@@ -1051,7 +1051,7 @@ world.plants_trees,bloom,gullamoq
 world.plants_trees,grow,o'smoq
 world.plants_trees,plant,ekmoq
 world.farm,farm,ferma
-world.farm,farmer,fermer
+world.farm,farmer,dehqon
 world.farm,field,dala
 world.farm,crop,ekin
 world.farm,harvest,hosil yig'imi
@@ -1067,7 +1067,7 @@ world.farm,orchard,meva bog'i
 world.farm,greenhouse,issiqxona
 world.farm,fertilizer,o'g'it
 world.farm,soil,tuproq
-world.farm,scarecrow,qo'rqoq
+world.farm,scarecrow,qushlarni qo'rqituvchi qo'g'irchoq
 world.farm,well water,quduq suvi
 world.farm,hay,quruq o't
 world.farm,sheep,qo'y
@@ -1095,7 +1095,7 @@ world.space,universe,olam
 world.space,satellite,yo'ldosh
 world.space,space,kosmos
 world.space,light year,yorug'lik yili
-world.space,crescent moon,yangi oy
+world.space,crescent moon,hilol
 world.space,full moon,to'lin oy
 world.space,night sky,tungi osmon
 world.environment,nature,tabiat
@@ -1131,7 +1131,7 @@ world.buildings_places,mosque,masjid
 world.buildings_places,library,kutubxona
 world.buildings_places,post office,pochta
 world.buildings_places,police station,politsiya bo'limi
-world.buildings_places,fire station,yong'in xavfsizligi bo'limi
+world.buildings_places,fire station,yong'in o'chirish bo'limi
 world.buildings_places,market place,bozor
 world.buildings_places,park,park
 world.buildings_places,museum,muzey
@@ -1160,7 +1160,7 @@ world.vehicles,helicopter,vertolyot
 world.vehicles,ambulance car,tez yordam mashinasi
 world.vehicles,tractor,traktor
 world.vehicles,scooter,skuter
-world.vehicles,rickshaw,rikshav
+world.vehicles,rickshaw,riksha
 world.vehicles,wheel,g'ildirak
 world.vehicles,engine,dvigatel
 world.vehicles,fuel,yoqilg'i
@@ -1173,7 +1173,7 @@ world.vehicles,license plate,davlat raqami
 world.airport,airport,aeroport
 world.airport,flight,reys
 world.airport,ticket,chipta
-world.airport,boarding pass,chiqish talon
+world.airport,boarding pass,chiqish taloni
 world.airport,luggage,yuk
 world.airport,suitcase,chamadon
 world.airport,passport control,pasport nazorati
@@ -1197,7 +1197,7 @@ world.airport,terminal,terminal
 world.hotel_tourism,hotel,mehmonxona
 world.hotel_tourism,room,xona
 world.hotel_tourism,reception,qabulxona
-world.hotel_tourism,reservation,bron qilish
+world.hotel_tourism,reservation,bron
 world.hotel_tourism,key card,kalit karta
 world.hotel_tourism,breakfast included,nonushta kiritilgan
 world.hotel_tourism,tourist,turist
@@ -1205,7 +1205,7 @@ world.hotel_tourism,guide,gid
 world.hotel_tourism,tour,ekskursiya
 world.hotel_tourism,souvenir,esdalik sovg'a
 world.hotel_tourism,postcard,otkritka
-world.hotel_tourism,sightseeing,diqqatga sazovor joylar
+world.hotel_tourism,sightseeing,diqqatga sazovor joylarni tomosha qilish
 world.hotel_tourism,camera,fotoapparat
 world.hotel_tourism,map,xarita
 world.hotel_tourism,vacation,ta'til
@@ -1219,7 +1219,7 @@ world.hotel_tourism,ancient site,qadimiy joy
 world.hotel_tourism,travel bag,sayohat sumkasi
 world.sports_fitness,exercise,mashq
 world.sports_fitness,run,yugurish
-world.sports_fitness,walk,sayr
+world.sports_fitness,walk,yurish
 world.sports_fitness,stretch,cho'zilish mashqi
 world.sports_fitness,push-up,yerdan turtinish
 world.sports_fitness,sit-up,press mashqi
@@ -1268,7 +1268,7 @@ world.professions,artist,rassom
 world.professions,scientist,olim
 world.professions,pharmacist,dorixonachi
 world.workplace_tools,computer desk,kompyuter stoli
-world.workplace_tools,stapler,steyplyer
+world.workplace_tools,stapler,stepler
 world.workplace_tools,scissors,qaychi
 world.workplace_tools,ruler,chizg'ich
 world.workplace_tools,pencil,qalam
@@ -1276,7 +1276,7 @@ world.workplace_tools,eraser,o'chirgich
 world.workplace_tools,marker,marker
 world.workplace_tools,notepad,bloknot
 world.workplace_tools,calculator,kalkulyator
-world.workplace_tools,whiteboard,doska
+world.workplace_tools,whiteboard,oq doska
 world.workplace_tools,projector,proyektor
 world.workplace_tools,photocopier,nusxa ko'chirish apparati
 world.workplace_tools,paper clip,skrepka
@@ -1319,8 +1319,8 @@ world.directions,right,o'ng
 world.directions,straight,to'g'ri
 world.directions,up,yuqoriga
 world.directions,down,pastga
-world.directions,here,aynan shu yerda
-world.directions,there,aynan u yerda
+world.directions,here,bu yerda
+world.directions,there,u yerda
 world.directions,far,uzoq
 world.directions,near,yaqin
 world.directions,corner,burchak
@@ -1355,7 +1355,7 @@ world.shapes_sizes,long,uzun
 world.shapes_sizes,thick,qalin
 world.shapes_sizes,thin layer,yupqa qatlam
 world.shapes_sizes,flat,tekis
-world.shapes_sizes,deep hole,chuqur chuqurcha
+world.shapes_sizes,deep hole,chuqur teshik
 world.shapes_sizes,pattern,naqsh
 world.shapes_sizes,striped,yo'l-yo'l
 world.shapes_sizes,dotted,nuqtali
@@ -1414,12 +1414,12 @@ world.farm_pets,dog,it
 world.farm_pets,horse,ot
 world.farm_pets,donkey,eshak
 world.farm_pets,cow farm,sigir
-world.farm_pets,buffalo,bufalo
+world.farm_pets,buffalo,buyvol
 world.farm_pets,goat farm,echki
 world.farm_pets,sheep farm,qo'y
 world.farm_pets,rooster,xo'roz
 world.farm_pets,duck,o'rdak
-world.farm_pets,goose,goz
+world.farm_pets,goose,g'oz
 world.farm_pets,pigeon,kaptar
 world.farm_pets,parrot,to'ti
 world.farm_pets,fish pet,akvarium baliqchasi
@@ -1428,7 +1428,7 @@ world.farm_pets,kitten,mushukcha
 world.farm_pets,puppy,kuchukcha
 world.farm_pets,calf,buzoq
 world.farm_pets,lamb animal,qo'zichoq
-world.farm_pets,pet food,hayvonlar ozuqasi
+world.farm_pets,pet food,uy hayvoni ozuqasi
 world.farm_pets,pet,uy hayvoni
 world.farm_pets,cage,qafas
 world.farm_pets,leash,bog'ich
@@ -1468,7 +1468,7 @@ world.sea_life,crab animal,qisqichbaqa
 world.sea_life,lobster,omar
 world.sea_life,seal,tyulen
 world.sea_life,turtle sea,dengiz toshbaqasi
-world.sea_life,clam,midiya
+world.sea_life,clam,ikki pallali mollyuska
 world.sea_life,seaweed,dengiz o'ti
 world.sea_life,fin,suzgich qanot
 world.sea_life,scales,tangacha
@@ -1500,7 +1500,7 @@ life.relationships,boy,o'g'il bola
 life.relationships,girl,qiz bola
 life.relationships,baby,chaqaloq
 life.relationships,child,bola
-life.relationships,adult,katta yoshli
+life.relationships,adult,voyaga yetgan
 life.relationships,elder,keksa
 life.relationships,people,odamlar
 life.relationships,person,shaxs
@@ -1577,7 +1577,7 @@ life.produce,fig,anjir
 life.produce,pomegranate,anor
 life.produce,strawberry,qulupnay
 life.produce,guava,guava
-life.produce,papaya,papayya
+life.produce,papaya,papaya
 life.produce,tomato,pomidor
 life.produce,potato,kartoshka
 life.produce,eggplant,baklajon
@@ -1598,19 +1598,19 @@ life.spices_grains,oil,yog'
 life.spices_grains,salt,tuz
 life.spices_grains,black pepper,qora murch
 life.spices_grains,cumin,zira
-life.spices_grains,turmeric,zerdechava
+life.spices_grains,turmeric,zarchava
 life.spices_grains,cinnamon,doljin
 life.spices_grains,cardamom,kardamon
 life.spices_grains,clove,mixak
 life.spices_grains,vinegar,sirka
 life.spices_grains,lentils,yasmiq
-life.spices_grains,chickpeas,nohut
+life.spices_grains,chickpeas,no'xat
 life.spices_grains,oats,suli
 life.spices_grains,semolina,manka
 life.spices_grains,yeast,xamirturush
 life.spices_grains,baking powder,qabartuvchi kukun
 life.spices_grains,sesame,kunjut
-life.spices_grains,saffron spice,zafar
+life.spices_grains,saffron spice,zafaron
 life.spices_grains,ginger root,zanjabil ildizi
 life.spices_grains,garlic clove,sarimsoq bo'lagi
 life.spices_grains,cooking oil,pishirish yog'i
@@ -1627,7 +1627,7 @@ life.clothing,sandals,sandal
 life.clothing,boots,etik
 life.clothing,pocket,cho'ntak
 life.clothing,button,tugma
-life.clothing,zipper,zanjir
+life.clothing,zipper,zamok
 life.clothing,sleeve,yeng
 life.clothing,collar,yoqa
 life.clothing,pajamas,pijama
@@ -1638,7 +1638,7 @@ life.clothing,cap,kepka
 life.clothing,raincoat,yomg'irpo'sh
 life.clothing,gloves clothing,qo'lqop
 life.clothing,umbrella,soyabon
-life.clothing,uniform clothing,maktab formasi
+life.clothing,uniform clothing,forma
 home.furniture,sofa bed,ochiladigan divan
 home.furniture,bunk bed,ikki qavatli karavot
 home.furniture,dressing table,oyna stoli
@@ -1748,7 +1748,7 @@ life.personal_care,washing hair,sochni yuvish
 life.personal_care,trimming nails,tirnoq olish
 life.personal_care,combing hair,sochni taramoq
 life.personal_care,ablution,tahorat
-life.personal_care,bathroom mirror,vanna oynasi
+life.personal_care,bathroom mirror,hammom oynasi
 life.personal_care,bath towel,vanna sochigi
 life.personal_care,hair dryer,fen
 life.personal_care,cream,krem
@@ -1766,7 +1766,7 @@ life.medical,rash,toshma
 life.medical,swelling,shish
 life.medical,X-ray,rentgen
 life.medical,vaccination,emlash
-life.medical,eye drops,ko'z tomchisi
+life.medical,eye drops,ko'z tomchilari
 life.medical,cough syrup,yo'talga qarshi sirop
 life.medical,painkiller,og'riq qoldiruvchi
 life.medical,ointment,surtma dori

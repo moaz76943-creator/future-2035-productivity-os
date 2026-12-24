@@ -59,7 +59,7 @@ study.questions_pron,these,disse,ang mga ito
 study.questions_pron,they,de,sila
 study.questions_pron,this,dette,ang isang ito
 study.questions_pron,those,de der,ang mga iyon
-study.questions_pron,us,oss,tayo
+study.questions_pron,us,oss,sa atin
 study.questions_pron,we,vi,kami
 study.questions_pron,what,hva,ano
 study.questions_pron,when,når,kailan
@@ -114,7 +114,7 @@ study.grammar_links,therefore,derfor,samakatuwid
 study.grammar_links,though,skjønt,kahit
 study.grammar_links,thus,dermed,kaya naman
 study.grammar_links,unless,med mindre,maliban kung
-study.grammar_links,yet,ennå,pa lang
+study.grammar_links,yet,ennå,gayunpaman
 study.polite_phrases,could you help me,kan du hjelpe meg,matutulungan mo ba ako
 study.polite_phrases,could you repeat that,kan du gjenta det,maaari mo bang ulitin
 study.polite_phrases,I appreciate it,jeg setter pris på det,pinahahalagahan ko ito
@@ -145,7 +145,7 @@ study.core_verbs,present,presentere,ipakita
 study.core_verbs,research,forske,saliksikin
 study.core_verbs,resolve,løse,lutasin
 home.colors,amber,rav,amber
-home.colors,bronze,bronse,tanso
+home.colors,bronze,bronse,bronse
 home.colors,copper,kobber,kobre
 home.colors,crimson,karmosinrød,pulang-pula
 home.colors,emerald,smaragd,esmeralda
@@ -172,7 +172,7 @@ home.furniture,wardrobe,garderobeskap,aparador
 home.furniture,bookshelf,bokhylle,estante ng aklat
 home.furniture,desk,skrivebord,mesang sulatan
 home.furniture,drawer,skuff,aparador na may hila
-home.furniture,stool,krakk,dumi
+home.furniture,stool,krakk,bangkito
 home.furniture,armchair,lenestol,silyang may patungan ng braso
 home.furniture,cabinet,skap,kabinet
 home.furniture,shelf,hylle,istante
@@ -231,7 +231,7 @@ home.tools_repair,sandpaper,sandpapir,papel de liha
 home.tools_repair,spirit level,vater,panukat ng patag
 home.tools_repair,flashlight,lommelykt,flashlight
 home.tools_repair,extension cord,skjøteledning,extension cord
-home.tools_repair,spanner,skiftenøkkel,plais na pambukas
+home.tools_repair,spanner,skiftenøkkel,liyabe
 home.tools_repair,chisel,meisel,pait
 home.tools_repair,shovel,spade,pala
 home.tools_repair,rope,tau,lubid
@@ -266,7 +266,7 @@ home.bedding_laundry,bed sheet,laken,sapin sa kama
 home.bedding_laundry,mattress,madrass,kutson
 home.bedding_laundry,quilt,vattteppe,kubrekama
 home.bedding_laundry,pillowcase,putevar,punda
-home.bedding_laundry,duvet,dyne,manipis na kumot
+home.bedding_laundry,duvet,dyne,makapal na kumot
 home.bedding_laundry,detergent,vaskemiddel,sabong panlaba
 home.bedding_laundry,washing machine,vaskemaskin,washing machine
 home.bedding_laundry,clothesline,tørkesnor,sampayan
@@ -282,7 +282,7 @@ home.bedding_laundry,bed cover,sengeteppe,pantakip sa kama
 home.bedding_laundry,prayer mat,bønnematte,banig na pandasal
 home.cooking_tools,pot,gryte,palayok
 home.cooking_tools,pan,panne,kawali
-home.cooking_tools,frying pan,stekepanne,kaldero
+home.cooking_tools,frying pan,stekepanne,kawali
 home.cooking_tools,kettle,vannkoker,pakuluan
 home.cooking_tools,ladle,øse,sandok
 home.cooking_tools,spatula,stekespade,sandok na pambaligtad
@@ -315,7 +315,7 @@ home.doors_windows,glass,glass,salamin na bintana
 home.doors_windows,curtain rod,gardinstang,baras ng kurtina
 home.doors_windows,shutter,vindusluke,pakpak ng bintana
 home.doors_windows,doorway,døråpning,pintuan
-home.doors_windows,frame,ramme,balangkas
+home.doors_windows,frame,ramme,hamba
 home.doors_windows,screen door,myggnettdør,pintong may lambat
 home.doors_windows,blinds,persienne,blinds
 home.doors_windows,peephole,kikkhull,butas na silipan
@@ -392,7 +392,7 @@ life.dairy_bakery,baked,bakt,inihurno
 life.meat_fish,chicken,kylling,manok
 life.meat_fish,beef,storfekjøtt,karne ng baka
 life.meat_fish,lamb,lammekjøtt,karne ng batang tupa
-life.meat_fish,mutton,sauekjøtt,karne ng kambing
+life.meat_fish,mutton,sauekjøtt,karne ng tupa
 life.meat_fish,fish,fisk,isda
 life.meat_fish,shrimp,reker,hipon
 life.meat_fish,tuna,tunfisk,tuna
@@ -443,7 +443,7 @@ life.cooking_methods,fry,steke,pagprito
 life.cooking_methods,bake,bake,pagbe-bake
 life.cooking_methods,grill,grille,pag-iihaw
 life.cooking_methods,steam,dampe,pagpapasingaw
-life.cooking_methods,roast,,paggigisa
+life.cooking_methods,roast,,pag-iihaw sa hurno
 life.cooking_methods,stir,røre,paghahalo
 life.cooking_methods,chop,hakke,pagtatadtad
 life.cooking_methods,slice,skjære i skiver,paghihiwa
@@ -502,7 +502,7 @@ life.personal_care,tissue,papirlommetørkle,tisyu
 life.personal_care,deodorant,deodorant,deodorant
 life.personal_care,hair oil,hårolje,langis sa buhok
 life.personal_care,cotton,bomull,bulak
-life.personal_care,mouthwash,munnskyll,pambuga ng bibig
+life.personal_care,mouthwash,munnskyll,pambanlaw ng bibig
 life.personal_care,miswak,,miswak
 life.personal_care,face wash,ansiktsvask,panghugas ng mukha
 life.personal_care,hand wash,håndsåpe,sabon sa kamay
@@ -643,7 +643,7 @@ life.kids_play,swing,huske,duyan
 life.kids_play,playground,lekeplass,palaruan
 life.kids_play,kite,drage,saranggola
 life.kids_play,balloon,ballong,lobo
-life.kids_play,crayon,fargeblyant,krayola
+life.kids_play,crayon,voksfargestift,krayola
 life.kids_play,coloring book,malebok,aklat na kukulayan
 life.kids_play,story,historie,kuwento
 life.kids_play,hide and seek,gjemsel,taguan
@@ -673,10 +673,10 @@ life.appearance,brown eyes,brune øyne,kayumangging mata
 life.appearance,smile,smil,ngiti
 life.appearance,glasses,briller,salamin sa mata
 life.appearance,hat,hatt,sumbrero
-life.appearance,scarf,skjerf,bandana
+life.appearance,scarf,skjerf,bufanda
 life.appearance,clean clothes,rene klær,malinis na damit
 life.appearance,pale,blek,maputla
-life.appearance,tanned,solbrent,kayumanggi sa araw
+life.appearance,tanned,solbrun,kayumanggi sa araw
 life.appearance,wrinkle,rynke,kulubot
 life.appearance,face,ansikt,mukha
 life.appearance,height,høyde,taas
@@ -745,9 +745,9 @@ study.math,circle,sirkel,bilog
 study.math,rectangle,rektangel,parihaba
 study.math,line,linje,guhit
 study.math,area,areal,sukat ng lawak
-study.math,perimeter,omkrets,paligid
+study.math,perimeter,omkrets,perimetro
 study.math,volume,volum,dami
-study.math,average,gjennomsnitt,karaniwan
+study.math,average,gjennomsnitt,katamtaman
 study.math,zero,null,sero
 study.math,even number,partall,even na numero
 study.math,odd number,oddetall,odd na numero
@@ -767,7 +767,7 @@ study.science_lab,electricity,elektrisitet,kuryente
 study.science_lab,circuit,strømkrets,sirkito
 study.science_lab,temperature,temperatur,temperatura
 study.science_lab,measurement,måling,pagsukat
-study.science_lab,scale,skala,timbangan
+study.science_lab,scale,vekt,timbangan
 study.science_lab,result,resultat,resulta
 study.science_lab,hypothesis,hypotese,hipotesis
 study.science_lab,observation,observasjon,obserbasyon
@@ -847,7 +847,7 @@ study.adverbs,almost,nesten,halos
 study.adverbs,only,bare,lamang
 study.adverbs,here,her,dito
 study.adverbs,there,der,doon
-study.adverbs,everywhere,overalt,saanman
+study.adverbs,everywhere,overalt,sa lahat ng dako
 study.adverbs,today,i dag,ngayong araw
 study.adverbs,tomorrow,i morgen,bukas
 study.adverbs,yesterday,i går,kahapon
@@ -873,7 +873,7 @@ study.prepositions,after,etter,pagkatapos
 study.prepositions,during,i løpet av,habang
 study.prepositions,until,til og med,hanggang
 study.prepositions,across,tvers over,sa kabila ng
-study.prepositions,through,gjennom,sa pamamagitan ng
+study.prepositions,through,gjennom,sa gitna ng
 study.prepositions,towards,mot,papunta sa
 study.prepositions,around,rundt,sa paligid ng
 study.verbs_motion,go,gå,pumunta
@@ -902,7 +902,7 @@ study.verbs_motion,carry,bære,magdala
 study.verbs_motion,push,skyve,itulak
 study.verbs_motion,pull,dra,hilahin
 study.verbs_mind,think,tenke,mag-isip
-study.verbs_mind,know,vite,malaman
+study.verbs_mind,know,vite,alam
 study.verbs_mind,understand,forstå,maunawaan
 study.verbs_mind,remember,huske,tandaan
 study.verbs_mind,forget,glemme,kalimutan
@@ -961,7 +961,7 @@ study.documents,stamp,frimerke,selyo
 study.documents,copy,kopi,kopya
 study.documents,original,original,orihinal
 study.documents,application form,søknadsskjema,porma ng aplikasyon
-study.documents,address,adresse,tirahan
+study.documents,address,adresse,adres
 study.documents,year of birth,fødselsår,taon ng kapanganakan
 study.documents,name,navn,pangalan
 study.documents,page,side,pahina
@@ -972,7 +972,7 @@ study.documents,print,skrive ut,mag-print
 study.documents,scan,skanne,mag-scan
 study.documents,fill in,fylle ut,punan
 study.documents,sign,undertegne,pumirma
-study.documents,file,fil,talaan
+study.documents,file,fil,file
 study.media_news,news,nyheter,balita
 study.media_news,newspaper,avis,pahayagan
 study.media_news,magazine,magasin,magasin
@@ -1038,7 +1038,7 @@ study.exams_study,diploma,vitnemål,diploma
 study.exams_study,degree,grad,digri
 study.exams_study,scholarship,stipend,iskolarsip
 study.exams_study,semester,semester,semestre
-study.exams_study,lecture,forelesning,panayam sa klase
+study.exams_study,lecture,forelesning,lektura
 study.exams_study,library,bibliotek,aklatan
 study.exams_study,student,student,estudyante
 study.exams_study,university,universitet,unibersidad
@@ -1071,7 +1071,7 @@ study.quantities,piece,stykke,piraso
 study.quantities,bunch,bunt,kumpol
 study.quantities,enough,nok,sapat
 study.quantities,more,mer,higit pa
-study.quantities,less,mindre,kulang
+study.quantities,less,mindre,mas kaunti
 study.calendar,day,dag,araw
 study.calendar,week,uke,linggo
 study.calendar,month,måned,buwan
@@ -1145,7 +1145,7 @@ world.water_sea,pond,dam,lawa-lawaan
 world.water_sea,stream,bekk,sapa
 world.water_sea,rain,regn,ulan
 world.water_sea,flood,flom,baha
-world.water_sea,dam,demning,dike
+world.water_sea,dam,demning,prinsa
 world.water_sea,bay,bukt,look
 world.water_sea,harbor,havn,daungan
 world.water_sea,boat,båt,bangka
@@ -1217,7 +1217,7 @@ world.plants_trees,grow,vokse,lumaki
 world.plants_trees,plant,plante,halaman
 world.farm,farm,gård,bukid
 world.farm,farmer,bonde,magsasaka
-world.farm,field,åker,palayan
+world.farm,field,åker,bukirin
 world.farm,crop,avling,ani
 world.farm,harvest,innhøsting,pag-aani
 world.farm,plow,pløye,pag-aararo
@@ -1238,7 +1238,7 @@ world.farm,hay,høy,dayami
 world.farm,sheep,sau,tupa
 world.farm,cow,ku,baka
 world.farm,goat,geit,kambing
-world.farm,chicken,høne,inahin
+world.farm,chicken,høne,manok
 world.space,sun,sol,araw sa langit
 world.space,moon,måne,buwan
 world.space,star,stjerne,bituin
@@ -1293,8 +1293,8 @@ world.buildings_places,building,bygning,gusali
 world.buildings_places,school,skole,paaralan
 world.buildings_places,hospital,sykehus,ospital
 world.buildings_places,mosque,moské,moske
-world.buildings_places,library,bibliotek,aklatan ng bayan
-world.buildings_places,post office,postkontor,koreo
+world.buildings_places,library,bibliotek,aklatan
+world.buildings_places,post office,postkontor,tanggapan ng koreo
 world.buildings_places,police station,politistasjon,himpilan ng pulis
 world.buildings_places,fire station,brannstasjon,himpilan ng bumbero
 world.buildings_places,market place,markedsplass,pamilihan
@@ -1304,7 +1304,7 @@ world.buildings_places,stadium,stadion,istadyum
 world.buildings_places,factory,fabrikk,pabrika
 world.buildings_places,bakery,bakeri,panaderya
 world.buildings_places,pharmacy,apotek,parmasya
-world.buildings_places,university,universitet,kampus ng unibersidad
+world.buildings_places,university,universitet,unibersidad
 world.buildings_places,bridge,bro,tulay
 world.buildings_places,tower,tårn,tore
 world.buildings_places,castle,slott,kastilyo
@@ -1328,7 +1328,7 @@ world.vehicles,scooter,sparkesykkel,iskuter
 world.vehicles,rickshaw,rikshaw,rickshaw
 world.vehicles,wheel,hjul,gulong
 world.vehicles,engine,motor,makina
-world.vehicles,fuel,drivstoff,gasolina
+world.vehicles,fuel,drivstoff,panggatong
 world.vehicles,tire,dekk,goma ng gulong
 world.vehicles,steering wheel,ratt,manibela
 world.vehicles,seat belt,sikkerhetsbelte,seat belt
@@ -1357,7 +1357,7 @@ world.airport,visa,visum,visa
 world.airport,baggage claim,bagasjeutlevering,kuhanan ng bagahe
 world.airport,take off,ta av,lumipad paitaas
 world.airport,land,lande,lumapag
-world.airport,round trip,returreise,balikang tiket
+world.airport,round trip,returreise,balikang biyahe
 world.airport,terminal,terminal,terminal
 world.hotel_tourism,hotel,hotell,otel
 world.hotel_tourism,room,rom,silid
@@ -1372,7 +1372,7 @@ world.hotel_tourism,souvenir,suvenir,pasalubong
 world.hotel_tourism,postcard,postkort,postcard
 world.hotel_tourism,sightseeing,sightseeing,pamamasyal
 world.hotel_tourism,camera,kamera,kamera ng litrato
-world.hotel_tourism,map,kart,mapa ng lungsod
+world.hotel_tourism,map,kart,mapa
 world.hotel_tourism,vacation,ferie,bakasyon
 world.hotel_tourism,check out,sjekke ut,mag-check out
 world.hotel_tourism,room for one,enkeltrom,silid para sa isa
@@ -1380,7 +1380,7 @@ world.hotel_tourism,double room,dobbeltrom,silid para sa dalawa
 world.hotel_tourism,towel service,håndkletjeneste,serbisyo ng tuwalya
 world.hotel_tourism,elevator,heis,elebeytor
 world.hotel_tourism,view,utsikt,tanawin
-world.hotel_tourism,ancient site,historisk sted,sinaunang lugar
+world.hotel_tourism,ancient site,sted fra oldtiden,sinaunang lugar
 world.hotel_tourism,travel bag,reisebag,bag na pangbiyahe
 world.sports_fitness,exercise,trening,ehersisyo
 world.sports_fitness,run,løping,pagtakbo
@@ -1408,12 +1408,12 @@ world.sports_fitness,sweat,svette,pawis
 world.sports_fitness,warm up,oppvarming,pampainit ng katawan
 world.sports_fitness,fit,veltrent,malakas ang pangangatawan
 world.professions,doctor,lege,doktor
-world.professions,teacher,lærer,propesyon ng guro
+world.professions,teacher,lærer,guro
 world.professions,engineer,ingeniør,inhinyero
 world.professions,farmer,bonde,magbubukid
 world.professions,driver,sjåfør,tsuper
 world.professions,pilot,pilot,piloto ng eroplano
-world.professions,nurse,sykepleier,propesyon ng nars
+world.professions,nurse,sykepleier,nars
 world.professions,lawyer,advokat,abogado
 world.professions,judge,dommer,hukom
 world.professions,police officer,politibetjent,pulis
@@ -1429,7 +1429,7 @@ world.professions,shopkeeper,butikkeier,may-ari ng tindahan
 world.professions,accountant,regnskapsfører,akawntant
 world.professions,programmer,programmerer,programmer
 world.professions,writer,forfatter,manunulat
-world.professions,artist,kunstner,artista
+world.professions,artist,kunstner,alagad ng sining
 world.professions,scientist,vitenskapsmann,siyentipiko
 world.professions,pharmacist,farmasøyt,parmasyutiko
 world.workplace_tools,computer desk,pc-bord,mesa ng kompyuter
@@ -1441,19 +1441,19 @@ world.workplace_tools,eraser,viskelær,pambura
 world.workplace_tools,marker,tusjpenn,marker
 world.workplace_tools,notepad,notatblokk,notepad
 world.workplace_tools,calculator,kalkulator,calculator
-world.workplace_tools,whiteboard,tavle,whiteboard
+world.workplace_tools,whiteboard,whiteboard,whiteboard
 world.workplace_tools,projector,projektor,proyektor
 world.workplace_tools,photocopier,kopimaskin,photocopier
 world.workplace_tools,paper clip,binders,paper clip
 world.workplace_tools,helmet,hjelm,helmet
 world.workplace_tools,gloves,hansker,guwantes sa trabaho
-world.workplace_tools,safety glasses,vernebriller,proteksyon sa mata
+world.workplace_tools,safety glasses,vernebriller,salaming pangkaligtasan
 world.workplace_tools,uniform,uniform,uniporme
 world.workplace_tools,badge,merke,badge
 world.workplace_tools,forklift,gaffeltruck,forklift
 world.workplace_tools,crane,kran,kreyn
 world.workplace_tools,bulldozer,bulldoser,buldoser
-world.workplace_tools,wheelbarrow,trillebår,kariton
+world.workplace_tools,wheelbarrow,trillebår,karitilya
 world.workplace_tools,workbench,arbeidsbenk,mesa ng trabaho
 world.safety,danger,fare,panganib
 world.safety,safe,trygg,ligtas
@@ -1498,7 +1498,7 @@ world.directions,beside,ved siden av,katabi
 world.directions,middle,midten,gitna
 world.directions,where is,hvor er,nasaan
 world.directions,distance,avstand,layo
-world.directions,address,adresse,lokasyon
+world.directions,address,adresse,adres
 world.directions,road sign,veiskilt,karatula sa daan
 world.directions,map reading,kartlesing,pagbasa ng mapa
 world.directions,lost way,å gå seg vill,pagkaligaw
@@ -1621,7 +1621,7 @@ world.birds_insects,wing,vinge,pakpak
 world.birds_insects,nest,reir,pugad
 world.birds_insects,feather,fjær,balahibo
 world.birds_insects,beehive,bikube,pugad ng bubuyog
-world.sea_life,fish,fiskeart,uri ng isda
+world.sea_life,fish,fisk,isda
 world.sea_life,whale,hval,balyena
 world.sea_life,dolphin,delfin,lumba-lumba
 world.sea_life,shark,hai,pating
@@ -1631,7 +1631,7 @@ world.sea_life,starfish,sjøstjerne,bituin-dagat
 world.sea_life,seahorse,sjøhest,kabayong-dagat
 world.sea_life,crab animal,krabbe,alimasag
 world.sea_life,lobster,hummer,ulang
-world.sea_life,seal,sel,selyo
+world.sea_life,seal,sel,poka
 world.sea_life,turtle sea,havskilpadde,pawikan
 world.sea_life,clam,musling,tulya
 world.sea_life,seaweed,tang,lumot-dagat
@@ -1678,7 +1678,7 @@ life.relationships,leader,leder,pinuno
 life.relationships,member,medlem,miyembro
 life.relationships,group,gruppe,grupo
 life.relationships,crowd,folkemengde,dagsa ng tao
-life.relationships,pair of friends,venner,magkaibigan
+life.relationships,pair of friends,vennepar,magkaibigan
 study.verbs_daily,give,gi,magbigay
 study.verbs_daily,take,ta,kumuha
 study.verbs_daily,make,lage,gumawa
@@ -1709,8 +1709,8 @@ study.verbs_daily,wake up,våkne,gumising
 study.verbs_daily,wear,ha på seg,magsuot
 study.verbs_daily,open,åpne,buksan
 study.verbs_daily,close,lukke,isara
-study.verbs_daily,buy,kjøpe,mamili
-study.verbs_daily,pay for,betale for,magbayad ng bilihin
+study.verbs_daily,buy,kjøpe,bumili
+study.verbs_daily,pay for,betale for,magbayad para sa
 study.verbs_daily,meet,møte,magkita
 study.verbs_daily,visit,besøke,dumalaw
 study.verbs_daily,invite,invitere,mag-anyaya
@@ -1778,8 +1778,8 @@ life.spices_grains,sesame,sesamfrø,linga
 life.spices_grains,saffron spice,safran,safron
 life.spices_grains,ginger root,ingefær,luya
 life.spices_grains,garlic clove,hvitløksfedd,butil ng bawang
-life.spices_grains,cooking oil,matolje,pinong mantika
-life.clothing,shirt,skjorte,polo
+life.spices_grains,cooking oil,matolje,mantikang panluto
+life.clothing,shirt,skjorte,kamisa
 life.clothing,trousers,bukse,pantalon
 life.clothing,dress,kjole,bestida
 life.clothing,skirt,skjørt,palda
@@ -1801,9 +1801,9 @@ life.clothing,headscarf,skaut,belo
 life.clothing,turban,turban,turbante
 life.clothing,cap,lue,kep
 life.clothing,raincoat,regnjakke,kapote
-life.clothing,gloves clothing,vinterhansker,guwantes sa taglamig
+life.clothing,gloves clothing,hansker,guwantes
 life.clothing,umbrella,paraply,payong
-life.clothing,uniform clothing,arbeidsklær,uniporme sa trabaho
+life.clothing,uniform clothing,uniform,uniporme sa trabaho
 home.furniture,sofa bed,sovesofa,sofa bed
 home.furniture,bunk bed,køyeseng,doble-deker na kama
 home.furniture,dressing table,sminkebord,tokador
@@ -1817,9 +1817,9 @@ home.house_rooms,children's room,barnerom,silid ng mga bata
 home.house_rooms,prayer room,bønnerom,silid-dasalan
 home.house_rooms,terrace,terrasse,azotea
 home.house_rooms,porch,veranda,balkonahe sa harap
-home.house_rooms,courtyard,innergård,bakuran ng bahay
+home.house_rooms,courtyard,innergård,patyo
 home.house_rooms,pantry,spiskammer,taguan ng pagkain
-home.house_rooms,stairs,trapper,mga baitang
+home.house_rooms,stairs,trapper,hagdanan
 home.house_rooms,chimney,skorstein,tsimenea
 home.house_rooms,fence,gjerde,bakod
 home.tools_repair,paint,maling,pintura
@@ -1852,12 +1852,12 @@ home.electronics,water heater,varmtvannsbereder,pampainit ng tubig
 home.electronics,electric kettle,elektrisk vannkoker,de-kuryenteng takure
 home.electronics,remote battery,fjernkontrollbatteri,baterya ng remote
 home.electronics,power cut,strømbrudd,brownout
-home.electronics,turn on,slå på,buksan ang makina
-home.electronics,turn off,slå av,patayin ang makina
+home.electronics,turn on,slå på,buksan
+home.electronics,turn off,slå av,patayin
 home.electronics,charge,lade,mag-charge
 home.electronics,plug in,koble til,isaksak
 life.drinks,cup of tea,en kopp te,isang tasang tsaa
-life.drinks,cup of water,et glass vann,isang basong tubig
+life.drinks,cup of water,en kopp vann,isang tasang tubig
 life.drinks,glass,glass,baso
 life.drinks,bottle,flaske,bote
 life.drinks,jug,mugge,pitsel
@@ -1887,13 +1887,13 @@ life.dairy_bakery,crust,skorpe,balat ng tinapay
 life.meat_fish,rice and chicken,ris og kylling,kanin at manok
 life.meat_fish,fish curry,fiskecurry,kari ng isda
 life.meat_fish,chicken breast,kyllingbryst,dibdib ng manok
-life.meat_fish,goat meat,geitekjøtt,kari ng kambing
-life.meat_fish,sausage,pølse,longganisa
+life.meat_fish,goat meat,geitekjøtt,karne ng kambing
+life.meat_fish,sausage,pølse,salsitsa
 life.meat_fish,fresh meat,ferskt kjøtt,sariwang karne
 life.meat_fish,fishing net,fiskenett,lambat
 life.meat_fish,fishbone,fiskebein,tinik ng isda
 life.meat_fish,egg,hønsegg,itlog ng manok
-life.restaurant,waitress,servitør,weytres
+life.restaurant,waitress,servitrise,weytres
 life.restaurant,buffet,buffet,buffet
 life.restaurant,fast food,hurtigmat,fast food
 life.restaurant,café,kafé,kapihan
@@ -1909,11 +1909,11 @@ life.restaurant,salt shaker,saltbøsse,lalagyan ng asin
 life.restaurant,tray,brett,bandehado
 life.personal_care,shaving,barbering,pag-aahit
 life.personal_care,brushing teeth,tannpuss,pagsisipilyo
-life.personal_care,washing hair,hårvask,pagshashampoo
-life.personal_care,trimming nails,neglestell,pagputol ng kuko
+life.personal_care,washing hair,hårvask,paghuhugas ng buhok
+life.personal_care,trimming nails,klipping av negler,pagputol ng kuko
 life.personal_care,combing hair,gre håret,pagsusuklay
 life.personal_care,ablution,rituell vask,wudhu
-life.personal_care,bathroom mirror,baderomsspeil,maliit na salamin sa banyo
+life.personal_care,bathroom mirror,baderomsspeil,salamin sa banyo
 life.personal_care,bath towel,badehåndkle,tuwalyang pampaligo
 life.personal_care,hair dryer,hårføner,pangtuyo ng buhok
 life.personal_care,cream,hudkrem,krema sa balat
@@ -1924,7 +1924,7 @@ life.medical,sick,syk,may sakit
 life.medical,sore throat,vondt i halsen,masakit ang lalamunan
 life.medical,runny nose,rennende nese,tumutulong sipon
 life.medical,sneeze,nyse,pagbahing
-life.medical,dizzy,svimmelhet,hilo
+life.medical,dizzy,svimmel,hilo
 life.medical,vomit,oppkast,pagsusuka
 life.medical,diarrhea,diaré,pagtatae
 life.medical,rash,utslett,pantal
@@ -1932,7 +1932,7 @@ life.medical,swelling,hevelse,pamamaga
 life.medical,X-ray,røntgen,X-ray
 life.medical,vaccination,vaksinasjon,pagbabakuna
 life.medical,eye drops,øyedråper,patak sa mata
-life.medical,cough syrup,hostesaft,gamot sa ubo
+life.medical,cough syrup,hostesaft,gamot na syrup sa ubo
 life.medical,painkiller,smertestillende,pampawala ng sakit
 life.medical,ointment,salve,ointment
 life.medical,wheelchair,rullestol,silyang de-gulong
@@ -1943,7 +1943,7 @@ life.shopping,bargain,prute,tumawad
 life.shopping,sale,salg,bentahan
 life.shopping,brand,merke,tatak
 life.shopping,label,etikett,etiketa
-life.shopping,fresh,fersk,bagung-bago
+life.shopping,fresh,fersk,sariwa
 life.shopping,packet,pakke,pakete
 life.shopping,weigh,veie,magtimbang
 life.shopping,scale shop,butikkvekt,timbangan ng tindahan
@@ -1957,9 +1957,9 @@ life.shopping,order online,bestille på nett,mag-order online
 life.shopping,shopping mall,kjøpesenter,mall
 life.shopping,grocery store,dagligvarebutikk,tindahan ng grocery
 life.hobbies,reading books,boklesing,pagbabasa ng libro
-life.hobbies,painting pictures,malerier,pagpipinta ng larawan
+life.hobbies,painting pictures,male bilder,pagpipinta ng larawan
 life.hobbies,taking photos,fotografering,pagkuha ng litrato
-life.hobbies,growing plants,planting,pagtatanim
+life.hobbies,growing plants,dyrke planter,pagtatanim
 life.hobbies,bird watching,fuglekikking,pagmamasid ng ibon
 life.hobbies,walking in the park,tur i parken,paglalakad sa parke
 life.hobbies,board game,brettspill,board game

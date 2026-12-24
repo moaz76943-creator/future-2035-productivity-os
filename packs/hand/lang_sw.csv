@@ -34,7 +34,7 @@ home.house_rooms,garage,gereji
 home.house_rooms,attic,chumba cha darini
 home.house_rooms,basement,chumba cha chini
 home.house_rooms,roof,paa
-home.house_rooms,corridor,ukanda
+home.house_rooms,corridor,korido
 home.house_rooms,staircase,ngazi
 home.house_rooms,yard,ua
 home.house_rooms,garden,bustani
@@ -79,7 +79,7 @@ home.electronics,tablet,kompyuta kibao
 home.electronics,mobile phone,simu ya mkononi
 home.electronics,charger,chaja
 home.electronics,battery,betri
-home.electronics,headset,vipokea sauti
+home.electronics,headset,kipokea sauti
 home.electronics,keyboard,kibodi
 home.electronics,computer mouse,kipanya
 home.electronics,monitor,skrini
@@ -152,7 +152,7 @@ home.doors_windows,shutter,
 home.doors_windows,doorway,njia ya mlango
 home.doors_windows,frame,fremu
 home.doors_windows,screen door,mlango wa wavu
-home.doors_windows,blinds,vipofu
+home.doors_windows,blinds,pazia la vipande
 home.doors_windows,peephole,tundu la kuchungulia
 home.doors_windows,latch,komeo
 home.doors_windows,knock,kubisha hodi
@@ -160,7 +160,7 @@ home.decor_light,lamp,taa
 home.decor_light,light bulb,balbu
 home.decor_light,chandelier,taa ya kinara
 home.decor_light,candle,mshumaa
-home.decor_light,vase,vazi
+home.decor_light,vase,chombo cha maua
 home.decor_light,picture frame,fremu ya picha
 home.decor_light,painting,mchoro
 home.decor_light,wallpaper,karatasi ya ukutani
@@ -199,7 +199,7 @@ life.drinks,carrot juice,juisi ya karoti
 life.drinks,ice,barafu
 life.drinks,cold drink,kinywaji baridi
 life.drinks,hot drink,kinywaji moto
-life.drinks,thirsty,kiu
+life.drinks,thirsty,mwenye kiu
 life.dairy_bakery,bread,mkate
 life.dairy_bakery,butter,siagi
 life.dairy_bakery,cheese,jibini
@@ -273,29 +273,29 @@ life.sweets_snacks,snack,kitafunio
 life.sweets_snacks,sugar,sukari
 life.sweets_snacks,sweetness,utamu
 life.sweets_snacks,dessert,kitindamlo
-life.cooking_methods,boil,chemsha
-life.cooking_methods,fry,kaanga
-life.cooking_methods,bake,oka
-life.cooking_methods,grill,choma
-life.cooking_methods,steam,pika kwa mvuke
+life.cooking_methods,boil,kuchemsha
+life.cooking_methods,fry,kukaanga
+life.cooking_methods,bake,kuoka
+life.cooking_methods,grill,kuchoma
+life.cooking_methods,steam,kupika kwa mvuke
 life.cooking_methods,roast,
-life.cooking_methods,stir,koroga
-life.cooking_methods,chop,katakata
-life.cooking_methods,slice,kata vipande
-life.cooking_methods,peel,menya
-life.cooking_methods,mix,changanya
-life.cooking_methods,knead,kanda
-life.cooking_methods,pour,mimina
-life.cooking_methods,season,kolea
-life.cooking_methods,wash vegetables,osha mboga
-life.cooking_methods,cook,pika
-life.cooking_methods,heat,pasha moto
-life.cooking_methods,cool down,poa
-life.cooking_methods,taste,onja
-life.cooking_methods,serve,hudumia
+life.cooking_methods,stir,kukoroga
+life.cooking_methods,chop,kukatakata
+life.cooking_methods,slice,kukata vipande
+life.cooking_methods,peel,kumenya
+life.cooking_methods,mix,kuchanganya
+life.cooking_methods,knead,kukanda
+life.cooking_methods,pour,kumimina
+life.cooking_methods,season,kukoleza
+life.cooking_methods,wash vegetables,kuosha mboga
+life.cooking_methods,cook,kupika
+life.cooking_methods,heat,kupasha moto
+life.cooking_methods,cool down,kupoa
+life.cooking_methods,taste,kuonja
+life.cooking_methods,serve,kuhudumia
 life.cooking_methods,stew,kitoweo
-life.cooking_methods,sprinkle,nyunyizia
-life.cooking_methods,cut into cubes,kata vipande vya mraba
+life.cooking_methods,sprinkle,kunyunyizia
+life.cooking_methods,cut into cubes,kukata vipande vya mraba
 life.cooking_methods,cooked,iliyopikwa
 life.restaurant,restaurant,mkahawa
 life.restaurant,menu,menyu
@@ -318,7 +318,7 @@ life.restaurant,cup,kikombe
 life.restaurant,bowl,bakuli
 life.restaurant,reservation,kuhifadhi nafasi
 life.restaurant,delicious,kitamu
-life.restaurant,hungry,njaa
+life.restaurant,hungry,mwenye njaa
 life.restaurant,full,shiba
 life.restaurant,takeaway,chakula cha kwenda nacho
 life.restaurant,chef,mpishi
@@ -418,7 +418,7 @@ life.relationships,stranger,mtu asiyejulikana
 life.relationships,community,jamii
 life.relationships,trust,kuaminiana
 life.relationships,help,msaada
-life.relationships,visit,tembelea
+life.relationships,visit,kutembelea
 life.relationships,promise,ahadi
 life.shopping,shop,duka
 life.shopping,market,soko
@@ -432,9 +432,9 @@ life.shopping,shopping cart,kigari cha ununuzi
 life.shopping,cashier,keshia
 life.shopping,customer,mteja
 life.shopping,seller,muuzaji
-life.shopping,buy,nunua
-life.shopping,sell,uza
-life.shopping,pay,lipa
+life.shopping,buy,kununua
+life.shopping,sell,kuuza
+life.shopping,pay,kulipa
 life.shopping,change,chenji
 life.shopping,expensive,ghali
 life.shopping,cheap,nafuu
@@ -487,8 +487,8 @@ life.kids_play,marbles,gololi
 life.kids_play,toy car,gari la kuchezea
 life.kids_play,sandbox,sanduku la mchanga
 life.kids_play,bicycle,baiskeli
-life.kids_play,play,cheza
-life.kids_play,laugh,cheka
+life.kids_play,play,kucheza
+life.kids_play,laugh,kucheka
 life.kids_play,race,mbio
 life.kids_play,game,mchezo
 life.kids_play,team,timu
@@ -505,7 +505,7 @@ life.appearance,black hair,nywele nyeusi
 life.appearance,long hair,nywele ndefu
 life.appearance,curly hair,nywele zilizopindapinda
 life.appearance,brown eyes,macho ya kahawia
-life.appearance,smile,tabasamu
+life.appearance,smile,kutabasamu
 life.appearance,glasses,miwani
 life.appearance,hat,kofia
 life.appearance,scarf,skafu
@@ -521,9 +521,9 @@ life.senses,hearing,kusikia
 life.senses,smell,kunusa
 life.senses,taste,kuonja
 life.senses,touch,kugusa
-life.senses,see,ona
-life.senses,hear,sikia
-life.senses,feel,hisi
+life.senses,see,kuona
+life.senses,hear,kusikia
+life.senses,feel,kuhisi
 life.senses,loud noise,kelele
 life.senses,silence,kimya
 life.senses,sweet taste,ladha tamu
@@ -587,9 +587,9 @@ study.math,zero,sifuri
 study.math,even number,namba shufwa
 study.math,odd number,namba witiri
 study.math,total,jumla
-study.math,calculate,hesabu
+study.math,calculate,kuhesabu
 study.science_lab,experiment,jaribio
-study.science_lab,microscope,darubini
+study.science_lab,microscope,hadubini
 study.science_lab,test tube,mrija wa majaribio
 study.science_lab,beaker,bikari
 study.science_lab,magnet,sumaku
@@ -621,10 +621,10 @@ study.computing,password,nenosiri
 study.computing,internet,mtandao
 study.computing,website,tovuti
 study.computing,email,barua pepe
-study.computing,download,pakua
-study.computing,upload,pakia
-study.computing,search,tafuta
-study.computing,click,bofya
+study.computing,download,kupakua
+study.computing,upload,kupakia
+study.computing,search,kutafuta
+study.computing,click,kubofya
 study.computing,data,data
 study.computing,code,msimbo
 study.computing,application,programu tumizi
@@ -634,8 +634,8 @@ study.computing,backup,nakala rudufu
 study.computing,update,sasisho
 study.computing,account,akaunti
 study.computing,link,kiungo
-study.computing,save,hifadhi
-study.computing,delete,futa
+study.computing,save,kuhifadhi
+study.computing,delete,kufuta
 study.phone_comm,phone call,simu
 study.phone_comm,message,ujumbe
 study.phone_comm,text message,ujumbe mfupi
@@ -645,19 +645,19 @@ study.phone_comm,signal,mawimbi
 study.phone_comm,voicemail,ujumbe wa sauti
 study.phone_comm,video call,simu ya video
 study.phone_comm,ring,mlio
-study.phone_comm,answer the phone,pokea simu
-study.phone_comm,hang up,kata simu
+study.phone_comm,answer the phone,kupokea simu
+study.phone_comm,hang up,kukata simu
 study.phone_comm,busy line,laini ina shughuli
 study.phone_comm,wrong number,namba isiyo sahihi
 study.phone_comm,speak slowly,ongea polepole
 study.phone_comm,repeat please,rudia tafadhali
-study.phone_comm,call back,piga tena
-study.phone_comm,leave a message,acha ujumbe
-study.phone_comm,send,tuma
-study.phone_comm,receive,pokea
+study.phone_comm,call back,kupiga tena
+study.phone_comm,leave a message,kuacha ujumbe
+study.phone_comm,send,kutuma
+study.phone_comm,receive,kupokea
 study.phone_comm,attachment,kiambatisho
-study.phone_comm,reply,jibu
-study.phone_comm,forward,sambaza
+study.phone_comm,reply,kujibu
+study.phone_comm,forward,kusambaza
 study.phone_comm,notification,arifa
 study.phone_comm,online,mtandaoni
 study.adverbs,always,daima
@@ -703,63 +703,63 @@ study.prepositions,from,kutoka
 study.prepositions,to,hadi
 study.prepositions,for,kwa
 study.prepositions,about,kuhusu
-study.prepositions,before,kabla
-study.prepositions,after,baada
+study.prepositions,before,kabla ya
+study.prepositions,after,baada ya
 study.prepositions,during,wakati wa
 study.prepositions,until,mpaka
 study.prepositions,across,upande wa pili wa
 study.prepositions,through,kupitia
 study.prepositions,towards,kuelekea
 study.prepositions,around,kuzunguka
-study.verbs_motion,go,enda
-study.verbs_motion,come,njoo
-study.verbs_motion,walk,tembea
-study.verbs_motion,run,kimbia
-study.verbs_motion,jump,ruka
-study.verbs_motion,climb,panda
-study.verbs_motion,enter,ingia
-study.verbs_motion,leave,ondoka
-study.verbs_motion,arrive,fika
-study.verbs_motion,return,rudi
-study.verbs_motion,turn,geuka
-study.verbs_motion,stop,simama
-study.verbs_motion,follow,fuata
-study.verbs_motion,go across,vuka
-study.verbs_motion,fall,anguka
-study.verbs_motion,rise,inuka
-study.verbs_motion,move,sogea
-study.verbs_motion,travel,safiri
-study.verbs_motion,fly,paa
-study.verbs_motion,swim,ogelea
+study.verbs_motion,go,kwenda
+study.verbs_motion,come,kuja
+study.verbs_motion,walk,kutembea
+study.verbs_motion,run,kukimbia
+study.verbs_motion,jump,kuruka
+study.verbs_motion,climb,kupanda
+study.verbs_motion,enter,kuingia
+study.verbs_motion,leave,kuondoka
+study.verbs_motion,arrive,kufika
+study.verbs_motion,return,kurudi
+study.verbs_motion,turn,kugeuka
+study.verbs_motion,stop,kusimama
+study.verbs_motion,follow,kufuata
+study.verbs_motion,go across,kuvuka
+study.verbs_motion,fall,kuanguka
+study.verbs_motion,rise,kuinuka
+study.verbs_motion,move,kusogea
+study.verbs_motion,travel,kusafiri
+study.verbs_motion,fly,kupaa
+study.verbs_motion,swim,kuogelea
 study.verbs_motion,ride,
-study.verbs_motion,drive,endesha
-study.verbs_motion,carry,beba
-study.verbs_motion,push,sukuma
-study.verbs_motion,pull,vuta
-study.verbs_mind,think,fikiri
-study.verbs_mind,know,jua
-study.verbs_mind,understand,elewa
-study.verbs_mind,remember,kumbuka
-study.verbs_mind,forget,sahau
-study.verbs_mind,believe,amini
-study.verbs_mind,decide,amua
-study.verbs_mind,imagine,wazia
-study.verbs_mind,learn,jifunza
-study.verbs_mind,wonder,jiuliza
-study.verbs_mind,guess,kisia
-study.verbs_mind,doubt,shaka
-study.verbs_mind,hope,tumaini
-study.verbs_mind,want,taka
-study.verbs_mind,need,hitaji
-study.verbs_mind,like,penda
-study.verbs_mind,prefer,pendelea
-study.verbs_mind,choose,chagua
-study.verbs_mind,agree,kubali
-study.verbs_mind,disagree,pinga
-study.verbs_mind,focus,zingatia
+study.verbs_motion,drive,kuendesha
+study.verbs_motion,carry,kubeba
+study.verbs_motion,push,kusukuma
+study.verbs_motion,pull,kuvuta
+study.verbs_mind,think,kufikiri
+study.verbs_mind,know,kujua
+study.verbs_mind,understand,kuelewa
+study.verbs_mind,remember,kukumbuka
+study.verbs_mind,forget,kusahau
+study.verbs_mind,believe,kuamini
+study.verbs_mind,decide,kuamua
+study.verbs_mind,imagine,kuwazia
+study.verbs_mind,learn,kujifunza
+study.verbs_mind,wonder,kujiuliza
+study.verbs_mind,guess,kukisia
+study.verbs_mind,doubt,kutilia shaka
+study.verbs_mind,hope,kutumaini
+study.verbs_mind,want,kutaka
+study.verbs_mind,need,kuhitaji
+study.verbs_mind,like,kupenda
+study.verbs_mind,prefer,kupendelea
+study.verbs_mind,choose,kuchagua
+study.verbs_mind,agree,kukubali
+study.verbs_mind,disagree,kupinga
+study.verbs_mind,focus,kuzingatia
 study.verbs_mind,notice,
-study.verbs_mind,realize,tambua
-study.verbs_mind,consider,tafakari
+study.verbs_mind,realize,kutambua
+study.verbs_mind,consider,kutafakari
 study.business,company,kampuni
 study.business,manager,meneja
 study.business,employee,mfanyakazi
@@ -803,10 +803,10 @@ study.documents,page,ukurasa
 study.documents,folder,folda
 study.documents,paper,karatasi
 study.documents,pen,kalamu
-study.documents,print,chapisha
-study.documents,scan,skani
-study.documents,fill in,jaza
-study.documents,sign,weka saini
+study.documents,print,kuchapisha
+study.documents,scan,kuskani
+study.documents,fill in,kujaza
+study.documents,sign,kuweka saini
 study.documents,file,faili
 study.media_news,news,habari
 study.media_news,newspaper,gazeti
@@ -828,11 +828,11 @@ study.media_news,channel,kituo
 study.media_news,podcast,podikasti
 study.media_news,video,video
 study.media_news,photo,picha
-study.media_news,subscribe,jiandikishe
-study.media_news,publish,toa
-study.media_news,read the news,soma habari
-study.media_news,watch,tazama
-study.media_news,broadcast,rusha hewani
+study.media_news,subscribe,kujiandikisha
+study.media_news,publish,kutoa
+study.media_news,read the news,kusoma habari
+study.media_news,watch,kutazama
+study.media_news,broadcast,kurusha hewani
 study.language_learning,word,neno
 study.language_learning,sentence,sentensi
 study.language_learning,letter,herufi
@@ -847,7 +847,7 @@ study.language_learning,question,swali
 study.language_learning,answer,jibu
 study.language_learning,example,mfano
 study.language_learning,mistake,kosa
-study.language_learning,correct,sahihisha
+study.language_learning,correct,kusahihisha
 study.language_learning,practice,mazoezi
 study.language_learning,lesson,somo
 study.language_learning,accent,lafudhi
@@ -855,13 +855,13 @@ study.language_learning,native speaker,mzungumzaji asilia
 study.language_learning,fluent,fasaha
 study.language_learning,beginner,anayeanza
 study.language_learning,advanced,wa kiwango cha juu
-study.language_learning,memorize,kariri
-study.language_learning,review,pitia
+study.language_learning,memorize,kukariri
+study.language_learning,review,kupitia
 study.exams_study,exam,mtihani
 study.exams_study,test,jaribio
 study.exams_study,grade,daraja
-study.exams_study,pass,faulu
-study.exams_study,fail,feli
+study.exams_study,pass,kufaulu
+study.exams_study,fail,kufeli
 study.exams_study,homework,kazi ya nyumbani
 study.exams_study,notebook,daftari
 study.exams_study,textbook,kitabu cha kiada
@@ -1008,8 +1008,8 @@ world.countries,Iraq,Iraki
 world.countries,Turkey,Uturuki
 world.countries,Iran,Iran
 world.countries,India,India
-world.countries,Pakistan,Pakistani
-world.countries,Bangladesh,Bangladeshi
+world.countries,Pakistan,Pakistan
+world.countries,Bangladesh,Bangladesh
 world.countries,China,China
 world.countries,Japan,Japani
 world.countries,Indonesia,Indonesia
@@ -1047,15 +1047,15 @@ world.plants_trees,petal,petali
 world.plants_trees,fruit tree,mti wa matunda
 world.plants_trees,mango tree,mwembe
 world.plants_trees,banana tree,mgomba
-world.plants_trees,bloom,chanua
-world.plants_trees,grow,kua
+world.plants_trees,bloom,kuchanua
+world.plants_trees,grow,kukua
 world.plants_trees,plant,mmea
 world.farm,farm,shamba
 world.farm,farmer,mkulima
-world.farm,field,mashamba
+world.farm,field,shamba
 world.farm,crop,mazao
 world.farm,harvest,mavuno
-world.farm,plow,lima
+world.farm,plow,kulima
 world.farm,tractor,trekta
 world.farm,barn,ghala
 world.farm,irrigation,umwagiliaji
@@ -1064,7 +1064,7 @@ world.farm,rice,mchele
 world.farm,corn,mahindi
 world.farm,barley,shayiri
 world.farm,orchard,bustani ya matunda
-world.farm,greenhouse,chafu
+world.farm,greenhouse,nyumba ya kuhifadhi mimea
 world.farm,fertilizer,mbolea
 world.farm,soil,udongo
 world.farm,scarecrow,
@@ -1111,11 +1111,11 @@ world.environment,clean air,hewa safi
 world.environment,drought,ukame
 world.environment,earthquake,tetemeko la ardhi
 world.environment,storm,dhoruba
-world.environment,protect,linda
-world.environment,save water,okoa maji
+world.environment,protect,kulinda
+world.environment,save water,kuokoa maji
 world.environment,plastic,plastiki
 world.environment,trash can,pipa la taka
-world.environment,reuse,tumia tena
+world.environment,reuse,kutumia tena
 world.environment,green,kijani
 world.environment,wildlife,wanyamapori
 world.environment,natural resources,maliasili
@@ -1191,7 +1191,7 @@ world.airport,security check,ukaguzi wa usalama
 world.airport,visa,viza
 world.airport,baggage claim,kuchukua mizigo
 world.airport,take off,kupaa
-world.airport,land,tua
+world.airport,land,kutua
 world.airport,round trip,safari ya kwenda na kurudi
 world.airport,terminal,jengo la abiria
 world.hotel_tourism,hotel,hoteli
@@ -1209,7 +1209,7 @@ world.hotel_tourism,sightseeing,kutalii
 world.hotel_tourism,camera,kamera
 world.hotel_tourism,map,ramani
 world.hotel_tourism,vacation,likizo
-world.hotel_tourism,check out,ondoka hotelini
+world.hotel_tourism,check out,kuondoka hotelini
 world.hotel_tourism,room for one,chumba cha mtu mmoja
 world.hotel_tourism,double room,chumba cha watu wawili
 world.hotel_tourism,towel service,huduma ya taulo
@@ -1514,56 +1514,56 @@ life.relationships,member,mwanachama
 life.relationships,group,kikundi
 life.relationships,crowd,umati
 life.relationships,pair of friends,marafiki wawili
-study.verbs_daily,give,pa
-study.verbs_daily,take,chukua
-study.verbs_daily,make,tengeneza
-study.verbs_daily,say,sema
-study.verbs_daily,tell,simulia
-study.verbs_daily,sit,kaa
-study.verbs_daily,stand,simama
-study.verbs_daily,live,ishi
-study.verbs_daily,find,pata
-study.verbs_daily,lose,poteza
-study.verbs_daily,keep,weka
-study.verbs_daily,bring,leta
-study.verbs_daily,show,onyesha
-study.verbs_daily,call,ita
-study.verbs_daily,try,jaribu
-study.verbs_daily,use,tumia
-study.verbs_daily,change,badilisha
-study.verbs_daily,build,jenga
-study.verbs_daily,break,vunja
-study.verbs_daily,fix,rekebisha
-study.verbs_daily,cut,kata
-study.verbs_daily,wash,osha
-study.verbs_daily,cook meal,andaa chakula
+study.verbs_daily,give,kupa
+study.verbs_daily,take,kuchukua
+study.verbs_daily,make,kutengeneza
+study.verbs_daily,say,kusema
+study.verbs_daily,tell,kusimulia
+study.verbs_daily,sit,kukaa
+study.verbs_daily,stand,kusimama
+study.verbs_daily,live,kuishi
+study.verbs_daily,find,kupata
+study.verbs_daily,lose,kupoteza
+study.verbs_daily,keep,kuweka
+study.verbs_daily,bring,kuleta
+study.verbs_daily,show,kuonyesha
+study.verbs_daily,call,kuita
+study.verbs_daily,try,kujaribu
+study.verbs_daily,use,kutumia
+study.verbs_daily,change,kubadilisha
+study.verbs_daily,build,kujenga
+study.verbs_daily,break,kuvunja
+study.verbs_daily,fix,kurekebisha
+study.verbs_daily,cut,kukata
+study.verbs_daily,wash,kuosha
+study.verbs_daily,cook meal,kuandaa chakula
 study.verbs_daily,eat,kula
 study.verbs_daily,drink,kunywa
-study.verbs_daily,sleep,lala
-study.verbs_daily,wake up,amka
-study.verbs_daily,wear,vaa
-study.verbs_daily,open,fungua
-study.verbs_daily,close,funga
-study.verbs_daily,buy,nunua
-study.verbs_daily,pay for,lipia
-study.verbs_daily,meet,kutana
-study.verbs_daily,visit,tembelea
-study.verbs_daily,invite,alika
-study.verbs_daily,thank,shukuru
-study.verbs_daily,love,penda
-study.verbs_daily,smile,tabasamu
-study.verbs_daily,cry,lia
-study.verbs_daily,shout,piga kelele
-study.verbs_daily,whisper,nong'ona
-study.verbs_daily,teach,fundisha
-study.verbs_daily,count,hesabu
-study.verbs_daily,draw,chora
-study.verbs_daily,sweep,fagia
-study.verbs_daily,pray,sali
-study.verbs_daily,rest,pumzika
-study.verbs_daily,born,zaliwa
-study.verbs_daily,grow up,kua
-study.verbs_daily,die,fa
+study.verbs_daily,sleep,kulala
+study.verbs_daily,wake up,kuamka
+study.verbs_daily,wear,kuvaa
+study.verbs_daily,open,kufungua
+study.verbs_daily,close,kufunga
+study.verbs_daily,buy,kununua
+study.verbs_daily,pay for,kulipia
+study.verbs_daily,meet,kukutana
+study.verbs_daily,visit,kutembelea
+study.verbs_daily,invite,kualika
+study.verbs_daily,thank,kushukuru
+study.verbs_daily,love,kupenda
+study.verbs_daily,smile,kutabasamu
+study.verbs_daily,cry,kulia
+study.verbs_daily,shout,kupiga kelele
+study.verbs_daily,whisper,kunong'ona
+study.verbs_daily,teach,kufundisha
+study.verbs_daily,count,kuhesabu
+study.verbs_daily,draw,kuchora
+study.verbs_daily,sweep,kufagia
+study.verbs_daily,pray,kusali
+study.verbs_daily,rest,kupumzika
+study.verbs_daily,born,kuzaliwa
+study.verbs_daily,grow up,kukua
+study.verbs_daily,die,kufa
 life.produce,grape,zabibu
 life.produce,apple,tofaa
 life.produce,banana,ndizi
@@ -1605,7 +1605,7 @@ life.spices_grains,clove,karafuu
 life.spices_grains,vinegar,siki
 life.spices_grains,lentils,dengu
 life.spices_grains,chickpeas,chana
-life.spices_grains,oats,shayiri
+life.spices_grains,oats,oti
 life.spices_grains,semolina,
 life.spices_grains,yeast,hamira
 life.spices_grains,baking powder,
@@ -1666,10 +1666,10 @@ home.tools_repair,leak,uvujaji
 home.tools_repair,crack,ufa
 home.tools_repair,hole,tundu
 home.tools_repair,tool,zana
-home.tools_repair,measure,pima
-home.tools_repair,tighten,kaza
-home.tools_repair,loosen,legeza
-home.tools_repair,paint wall,piga rangi ukuta
+home.tools_repair,measure,kupima
+home.tools_repair,tighten,kukaza
+home.tools_repair,loosen,kulegeza
+home.tools_repair,paint wall,kupiga rangi ukuta
 home.electronics,earphones,vipokea sauti vya masikioni
 home.electronics,microphone,maikrofoni
 home.electronics,webcam,kamera ya wavuti
@@ -1682,15 +1682,15 @@ home.electronics,air conditioner,kiyoyozi
 home.electronics,heater,hita
 home.electronics,refrigerator,jokofu
 home.electronics,microwave,maikrowevu
-home.electronics,vacuum cleaner,kisafisha utupu
+home.electronics,vacuum cleaner,kivuta vumbi
 home.electronics,water heater,hita ya maji
 home.electronics,electric kettle,birika la umeme
 home.electronics,remote battery,betri ya rimoti
 home.electronics,power cut,kukatika kwa umeme
-home.electronics,turn on,washa
-home.electronics,turn off,zima
-home.electronics,charge,chaji
-home.electronics,plug in,chomeka
+home.electronics,turn on,kuwasha
+home.electronics,turn off,kuzima
+home.electronics,charge,kuchaji
+home.electronics,plug in,kuchomeka
 life.drinks,cup of tea,kikombe cha chai
 life.drinks,cup of water,kikombe cha maji
 life.drinks,glass,glasi
@@ -1702,8 +1702,8 @@ life.drinks,black tea,chai ya rangi
 life.drinks,spiced tea,chai ya viungo
 life.drinks,sweet drink,kinywaji kitamu
 life.drinks,sip,kunywa kidogo
-life.drinks,quench thirst,kata kiu
-life.drinks,pour water,mimina maji
+life.drinks,quench thirst,kukata kiu
+life.drinks,pour water,kumimina maji
 life.drinks,boiled water,maji ya kuchemshwa
 life.dairy_bakery,paneer,paneer
 life.dairy_bakery,naan,naan
@@ -1780,15 +1780,15 @@ life.shopping,brand,chapa
 life.shopping,label,lebo
 life.shopping,fresh,safi
 life.shopping,packet,pakiti
-life.shopping,weigh,pima uzito
+life.shopping,weigh,kupima uzito
 life.shopping,scale shop,mizani ya dukani
-life.shopping,try on,jaribu nguo
+life.shopping,try on,kujaribu nguo
 life.shopping,fitting room,chumba cha kujaribia nguo
-life.shopping,return,rudisha
+life.shopping,return,kurudisha
 life.shopping,refund,kurejeshewa pesa
 life.shopping,online shopping,ununuzi mtandaoni
 life.shopping,delivery,uwasilishaji
-life.shopping,order online,agiza mtandaoni
+life.shopping,order online,kuagiza mtandaoni
 life.shopping,shopping mall,jengo la maduka
 life.shopping,grocery store,duka la vyakula
 life.hobbies,reading books,kusoma vitabu

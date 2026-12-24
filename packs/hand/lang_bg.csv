@@ -66,7 +66,7 @@ home.tools_repair,sandpaper,шкурка
 home.tools_repair,spirit level,нивелир
 home.tools_repair,flashlight,фенерче
 home.tools_repair,extension cord,удължител
-home.tools_repair,spanner,френски ключ
+home.tools_repair,spanner,гаечен ключ
 home.tools_repair,chisel,длето
 home.tools_repair,shovel,лопата
 home.tools_repair,rope,въже
@@ -104,7 +104,7 @@ home.bedding_laundry,pillowcase,калъфка
 home.bedding_laundry,duvet,пухено одеяло
 home.bedding_laundry,detergent,перилен препарат
 home.bedding_laundry,washing machine,пералня
-home.bedding_laundry,clothesline,простор
+home.bedding_laundry,clothesline,въже за пране
 home.bedding_laundry,clothes peg,щипка
 home.bedding_laundry,iron,ютия
 home.bedding_laundry,ironing board,дъска за гладене
@@ -133,7 +133,7 @@ home.cooking_tools,tongs,щипци
 home.cooking_tools,peeler,белачка
 home.cooking_tools,baking tray,тава за печене
 home.cooking_tools,lid,капак
-home.cooking_tools,mortar and pestle,хаванче
+home.cooking_tools,mortar and pestle,хаванче и чукало
 home.cooking_tools,oven mitt,ръкавица за фурна
 home.cooking_tools,blender,блендер
 home.cooking_tools,strainer,цедка
@@ -149,7 +149,7 @@ home.doors_windows,gate,порта
 home.doors_windows,glass,стъкло
 home.doors_windows,curtain rod,корниз
 home.doors_windows,shutter,кепенец
-home.doors_windows,doorway,дверен отвор
+home.doors_windows,doorway,отвор на вратата
 home.doors_windows,frame,рамка
 home.doors_windows,screen door,врата с мрежа
 home.doors_windows,blinds,щори
@@ -164,7 +164,7 @@ home.decor_light,vase,ваза
 home.decor_light,picture frame,рамка за снимка
 home.decor_light,painting,картина
 home.decor_light,wallpaper,тапет
-home.decor_light,clock,стенен часовник
+home.decor_light,clock,часовник
 home.decor_light,rug,пътека
 home.decor_light,flower pot,саксия
 home.decor_light,night light,нощна лампа
@@ -191,7 +191,7 @@ life.drinks,milkshake,млечен шейк
 life.drinks,green tea,зелен чай
 life.drinks,mint tea,чай от мента
 life.drinks,hot chocolate,топъл шоколад
-life.drinks,buttermilk,айрян
+life.drinks,buttermilk,мътеница
 life.drinks,yogurt drink,напитка от кисело мляко
 life.drinks,coconut water,кокосова вода
 life.drinks,pomegranate juice,сок от нар
@@ -218,14 +218,14 @@ life.dairy_bakery,muffin,мъфин
 life.dairy_bakery,baguette,багета
 life.dairy_bakery,flatbread,пита
 life.dairy_bakery,fresh cheese,прясно сирене
-life.dairy_bakery,ghee,разтопено масло
+life.dairy_bakery,ghee,пречистено масло
 life.dairy_bakery,cream cheese,крема сирене
 life.dairy_bakery,sliced bread,нарязан хляб
-life.dairy_bakery,whole wheat bread,пълнозърнест хляб
+life.dairy_bakery,whole wheat bread,пълнозърнест пшеничен хляб
 life.dairy_bakery,egg,яйце
 life.dairy_bakery,baked,печен
 life.meat_fish,chicken,пилешко месо
-life.meat_fish,beef,телешко месо
+life.meat_fish,beef,говеждо месо
 life.meat_fish,lamb,агнешко месо
 life.meat_fish,mutton,овнешко месо
 life.meat_fish,fish,риба
@@ -265,7 +265,7 @@ life.sweets_snacks,jam,сладко
 life.sweets_snacks,pudding,пудинг
 life.sweets_snacks,sweet,лакомство
 life.sweets_snacks,baklava,баклава
-life.sweets_snacks,donut,понички
+life.sweets_snacks,donut,поничка
 life.sweets_snacks,dried fruit,сушени плодове
 life.sweets_snacks,granola,гранола
 life.sweets_snacks,pancake,палачинка
@@ -284,7 +284,7 @@ life.cooking_methods,chop,накълцвам
 life.cooking_methods,slice,нарязвам
 life.cooking_methods,peel,беля
 life.cooking_methods,mix,смесвам
-life.cooking_methods,knead,месим
+life.cooking_methods,knead,меся
 life.cooking_methods,pour,наливам
 life.cooking_methods,season,подправям
 life.cooking_methods,wash vegetables,измивам зеленчуци
@@ -340,7 +340,7 @@ life.personal_care,cotton,памук
 life.personal_care,mouthwash,вода за уста
 life.personal_care,miswak,
 life.personal_care,face wash,почистващ гел за лице
-life.personal_care,hand wash,течен сапун
+life.personal_care,hand wash,течен сапун за ръце
 life.personal_care,bath,къпане
 life.personal_care,haircut,подстригване
 life.personal_care,beard,брада
@@ -353,9 +353,9 @@ life.medical,syrup,сироп
 life.medical,injection,инжекция
 life.medical,bandage,превръзка
 life.medical,thermometer,термометър
-life.medical,fever,температура
+life.medical,fever,висока температура
 life.medical,cough,кашлица
-life.medical,cold,хрема
+life.medical,cold,настинка
 life.medical,headache,главоболие
 life.medical,stomachache,болка в стомаха
 life.medical,toothache,зъбобол
@@ -451,7 +451,7 @@ life.hobbies,photography,фотография
 life.hobbies,gardening,градинарство
 life.hobbies,cooking,готварство
 life.hobbies,fishing,риболов
-life.hobbies,hiking,туризъм
+life.hobbies,hiking,пешеходен туризъм
 life.hobbies,cycling,колоездене
 life.hobbies,swimming,плуване
 life.hobbies,chess,шах
@@ -484,7 +484,7 @@ life.kids_play,story,приказка
 life.kids_play,hide and seek,криеница
 life.kids_play,jump rope,въже за скачане
 life.kids_play,marbles,стъклени топчета
-life.kids_play,toy car,количка играчка
+life.kids_play,toy car,количка-играчка
 life.kids_play,sandbox,пясъчник
 life.kids_play,bicycle,колело
 life.kids_play,play,играя
@@ -561,7 +561,7 @@ study.subjects,engineering,инженерство
 study.subjects,law,право
 study.subjects,astronomy,астрономия
 study.subjects,handwriting,почерк
-study.subjects,reading,четивност
+study.subjects,reading,четене
 study.subjects,spelling,правопис
 study.subjects,subject,предмет
 study.math,number,число
@@ -591,7 +591,7 @@ study.math,calculate,изчислявам
 study.science_lab,experiment,опит
 study.science_lab,microscope,микроскоп
 study.science_lab,test tube,епруветка
-study.science_lab,beaker,мензура
+study.science_lab,beaker,бехерова чаша
 study.science_lab,magnet,магнит
 study.science_lab,atom,атом
 study.science_lab,molecule,молекула
@@ -694,7 +694,7 @@ study.prepositions,between,между
 study.prepositions,behind,зад
 study.prepositions,in front of,пред
 study.prepositions,next to,до
-study.prepositions,near,близо
+study.prepositions,near,близо до
 study.prepositions,inside,вътре
 study.prepositions,outside,навън
 study.prepositions,with,с
@@ -707,7 +707,7 @@ study.prepositions,before,преди
 study.prepositions,after,след
 study.prepositions,during,по време на
 study.prepositions,until,до
-study.prepositions,across,напряко
+study.prepositions,across,през
 study.prepositions,through,през
 study.prepositions,towards,към
 study.prepositions,around,около
@@ -731,7 +731,7 @@ study.verbs_motion,move,движа се
 study.verbs_motion,travel,пътувам
 study.verbs_motion,fly,летя
 study.verbs_motion,swim,плувам
-study.verbs_motion,ride,яздя
+study.verbs_motion,ride,возя се
 study.verbs_motion,drive,карам
 study.verbs_motion,carry,нося
 study.verbs_motion,push,бутам
@@ -775,7 +775,7 @@ study.business,deadline,краен срок
 study.business,budget,бюджет
 study.business,client,клиент
 study.business,partner,съдружник
-study.business,market,пазар на стоки
+study.business,market,пазар
 study.business,product,продукт
 study.business,service,услуга
 study.business,report,доклад
@@ -783,7 +783,7 @@ study.business,goal,цел
 study.business,team leader,ръководител на екип
 study.business,interview,интервю за работа
 study.business,resume,автобиография
-study.business,trade,занаят
+study.business,trade,търговия
 study.documents,document,документ
 study.documents,form,формуляр
 study.documents,signature,подпис
@@ -851,7 +851,7 @@ study.language_learning,correct,поправям
 study.language_learning,practice,упражнение
 study.language_learning,lesson,урок
 study.language_learning,accent,акцент
-study.language_learning,native speaker,роден говорител
+study.language_learning,native speaker,носител на езика
 study.language_learning,fluent,свободно владеещ
 study.language_learning,beginner,начинаещ
 study.language_learning,advanced,напреднал
@@ -861,7 +861,7 @@ study.exams_study,exam,изпит
 study.exams_study,test,контролно
 study.exams_study,grade,оценка
 study.exams_study,pass,издържам
-study.exams_study,fail,скъсвам
+study.exams_study,fail,провалям се
 study.exams_study,homework,домашна работа
 study.exams_study,notebook,тетрадка
 study.exams_study,textbook,учебник
@@ -869,8 +869,8 @@ study.exams_study,timetable,разписание
 study.exams_study,schedule,график
 study.exams_study,revision,повторение
 study.exams_study,score,точки
-study.exams_study,diploma,диплом
-study.exams_study,degree,научна степен
+study.exams_study,diploma,диплома
+study.exams_study,degree,образователна степен
 study.exams_study,scholarship,стипендия
 study.exams_study,semester,семестър
 study.exams_study,lecture,лекция
@@ -883,7 +883,7 @@ study.exams_study,knowledge,знание
 study.exams_study,concentrate,съсредоточавам се
 study.quantities,a lot,много
 study.quantities,a little,малко
-study.quantities,many,множество
+study.quantities,many,много
 study.quantities,few,няколко
 study.quantities,some,някои
 study.quantities,all,всички
@@ -903,7 +903,7 @@ study.quantities,meter,метър
 study.quantities,kilometer,километър
 study.quantities,centimeter,сантиметър
 study.quantities,piece,парче
-study.quantities,bunch,китка
+study.quantities,bunch,връзка
 study.quantities,enough,достатъчно
 study.quantities,more,повече
 study.quantities,less,по-малко
@@ -973,10 +973,10 @@ world.geography,globe,глобус
 world.water_sea,wave,вълна
 world.water_sea,tide,прилив
 world.water_sea,salt water,солена вода
-world.water_sea,fresh water,прясна вода
+world.water_sea,fresh water,сладка вода
 world.water_sea,spring,извор
 world.water_sea,well,кладенец
-world.water_sea,pond,вир
+world.water_sea,pond,езерце
 world.water_sea,stream,поток
 world.water_sea,rain,дъжд
 world.water_sea,flood,наводнение
@@ -988,7 +988,7 @@ world.water_sea,ship,кораб
 world.water_sea,sail,платно
 world.water_sea,anchor,котва
 world.water_sea,lighthouse,фар
-world.water_sea,shell,мида
+world.water_sea,shell,раковина
 world.water_sea,coral,корал
 world.water_sea,sand,пясък
 world.water_sea,deep,дълбок
@@ -1068,7 +1068,7 @@ world.farm,greenhouse,оранжерия
 world.farm,fertilizer,тор
 world.farm,soil,почва
 world.farm,scarecrow,плашило
-world.farm,well water,кладенец за вода
+world.farm,well water,вода от кладенец
 world.farm,hay,сено
 world.farm,sheep,овца
 world.farm,cow,крава
@@ -1078,7 +1078,7 @@ world.space,sun,слънце
 world.space,moon,луна
 world.space,star,звезда
 world.space,planet,планета
-world.space,earth,земя
+world.space,earth,Земя
 world.space,Mars,Марс
 world.space,Jupiter,Юпитер
 world.space,Saturn,Сатурн
@@ -1130,7 +1130,7 @@ world.buildings_places,hospital,болница
 world.buildings_places,mosque,джамия
 world.buildings_places,library,библиотека
 world.buildings_places,post office,пощенска станция
-world.buildings_places,police station,полицейско управление
+world.buildings_places,police station,полицейски участък
 world.buildings_places,fire station,пожарна
 world.buildings_places,market place,пазарище
 world.buildings_places,park,парк
@@ -1169,14 +1169,14 @@ world.vehicles,steering wheel,волан
 world.vehicles,seat belt,предпазен колан
 world.vehicles,brake,спирачка
 world.vehicles,horn,клаксон
-world.vehicles,license plate,регистрационен номер
+world.vehicles,license plate,регистрационна табела
 world.airport,airport,летище
 world.airport,flight,полет
 world.airport,ticket,билет
 world.airport,boarding pass,бордна карта
 world.airport,luggage,багаж
 world.airport,suitcase,куфар
-world.airport,passport control,гранична проверка
+world.airport,passport control,паспортен контрол
 world.airport,customs,митница
 world.airport,gate,изход за качване
 world.airport,runway,писта
@@ -1192,7 +1192,7 @@ world.airport,visa,виза
 world.airport,baggage claim,получаване на багаж
 world.airport,take off,излитам
 world.airport,land,кацам
-world.airport,round trip,двупосочен билет
+world.airport,round trip,отиване и връщане
 world.airport,terminal,терминал
 world.hotel_tourism,hotel,хотел
 world.hotel_tourism,room,стая в хотел
@@ -1270,7 +1270,7 @@ world.professions,pharmacist,фармацевт
 world.workplace_tools,computer desk,бюро за компютър
 world.workplace_tools,stapler,телбод
 world.workplace_tools,scissors,ножица
-world.workplace_tools,ruler,линия
+world.workplace_tools,ruler,линийка
 world.workplace_tools,pencil,молив
 world.workplace_tools,eraser,гума за триене
 world.workplace_tools,marker,маркер
@@ -1322,7 +1322,7 @@ world.directions,down,надолу
 world.directions,here,тук
 world.directions,there,там
 world.directions,far,далече
-world.directions,near,близо
+world.directions,near,близо до
 world.directions,corner,ъгъл
 world.directions,intersection,кръстовище
 world.directions,turn left,завийте наляво
@@ -1654,7 +1654,7 @@ home.house_rooms,terrace,тераса
 home.house_rooms,porch,веранда
 home.house_rooms,courtyard,вътрешен двор
 home.house_rooms,pantry,килер
-home.house_rooms,stairs,стъпала
+home.house_rooms,stairs,стълби
 home.house_rooms,chimney,комин
 home.house_rooms,fence,ограда
 home.tools_repair,paint,боя
@@ -1717,7 +1717,7 @@ life.dairy_bakery,boiled egg,варено яйце
 life.dairy_bakery,fried egg,пържено яйце
 life.dairy_bakery,whipped cream,бита сметана
 life.dairy_bakery,loaf,самун
-life.dairy_bakery,crumb,трохи
+life.dairy_bakery,crumb,троха
 life.dairy_bakery,crust,коричка
 life.meat_fish,rice and chicken,ориз с пиле
 life.meat_fish,fish curry,рибена яхния

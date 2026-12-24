@@ -3,19 +3,19 @@ world.wild_animals,otter,قضاعة,nutria,loutre,Otter,lontra,,otter
 world.wild_animals,panther,فهد أسود,pantera,panthère,Panther,pantera,pantera,panter
 world.wild_animals,platypus,منقار البط,ornitorrinco,ornithorynque,Schnabeltier,ornitorinco,,vogelbekdier
 world.wild_animals,python,أصلة,pitón,python,Python,pitone,píton,python
-world.wild_animals,raccoon,راكون,mapache,raton,Waschbär,procione,guaxinim,wasbeer
-world.wild_animals,rattlesnake,أفعى جرسية,cascabel,crotale,Klapperschlange,crotalo,cascavel,ratelslang
+world.wild_animals,raccoon,راكون,mapache,raton laveur,Waschbär,procione,guaxinim,wasbeer
+world.wild_animals,rattlesnake,أفعى جرسية,serpiente de cascabel,crotale,Klapperschlange,crotalo,cascavel,ratelslang
 world.wild_animals,rhino,وحيد القرن,,,,,,
-world.wild_animals,skunk,ظربان,mofeta,mouffette,Stinktier,moffetta,gambá,stinkdier
+world.wild_animals,skunk,ظربان,mofeta,mouffette,Stinktier,moffetta,cangambá,stinkdier
 world.wild_animals,sloth,كسلان,perezoso,paresseux,Faultier,bradipo,,luiaard
 world.wild_animals,tapir,تابير,tapir,tapir,Tapir,tapiro,,tapir
 world.wild_animals,toad,علجوم,sapo,crapaud,Kröte,rospo,,pad
 world.wild_animals,weasel,ابن عرس,comadreja,belette,Wiesel,donnola,doninha,wezel
 world.wild_animals,yak,ياك,yak,yack,Yak,yak,,jak
-world.workplace_tools,employer,صاحب عمل,empleador,employeur,Arbeitgeber,datore,empregador,werkgever
+world.workplace_tools,employer,صاحب عمل,empleador,employeur,Arbeitgeber,datore di lavoro,empregador,werkgever
 world.workplace_tools,internship,تدريب عملي,prácticas,stage,Praktikum,tirocinio,estágio,stage
 world.workplace_tools,ledger,دفتر حسابات,,registre,Hauptbuch,registro,,grootboek
-world.workplace_tools,shift,مناوبة,turno,équipe,Schicht,turno,turno,dienst
+world.workplace_tools,shift,مناوبة,turno,quart,Schicht,turno,turno,dienst
 world.workplace_tools,supervisor,مشرف,supervisor,superviseur,Vorgesetzter,supervisore,supervisor,leidinggevende
 common.ideas,ability,قدرة,,capacité,Fähigkeit,capacità,,vermogen
 common.ideas,absence,غياب,,absence,Abwesenheit,assenza,ausência,afwezigheid
@@ -289,7 +289,7 @@ common.qualities,wrinkled,مجعد,,ridé,faltig,rugoso,enrugado,gerimpeld
 common.verbs,accept,يقبل,,accepter,akzeptieren,accettare,aceitar,accepteren
 common.verbs,allow,يسمح,,autoriser,gestatten,consentire,deixar,toelaten
 common.verbs,avoid,يتجنب,,éviter,vermeiden,evitare,evitar,vermijden
-common.verbs,borrow,يستعير,,emprunter,ausleihen,,emprestar,lenen
+common.verbs,borrow,يستعير,,emprunter,sich ausleihen,,pegar emprestado,lenen
 common.verbs,burn,يحترق,,brûler,brennen,bruciare,queimar,branden
 common.verbs,continue,يستمر,,continuer,fortfahren,continuare,continuar,doorgaan
 common.verbs,decrease,ينقص,,diminuer,abnehmen,diminuire,diminuir,afnemen

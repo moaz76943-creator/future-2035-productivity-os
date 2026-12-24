@@ -132,7 +132,7 @@ LANG['fil'] = """001 Pakibahagi sa akin ang file
 012 Ano ang mga pangunahing benepisyo nito
 013 Tiyakin nating kuntento ang magkabilang panig
 014 Medyo masikip ito sa baywang
-015 Naglalakad ako ng sampung libong hakbang
+015 Sinusubukan kong maglakad ng sampung libong hakbang araw-araw
 016 Maaari ba akong humingi ng kumot at unan
 017 Maaari bang itabi ninyo ang bagahe ko
 018 Walang mainit na tubig sa shower

@@ -9,7 +9,7 @@ home.furniture,desk,escriptori
 home.furniture,drawer,calaix
 home.furniture,stool,tamboret
 home.furniture,armchair,butaca
-home.furniture,cabinet,moble
+home.furniture,cabinet,armari
 home.furniture,shelf,prestatge
 home.furniture,dining table,taula del menjador
 home.furniture,coffee table,taula de cafè
@@ -21,7 +21,7 @@ home.furniture,bench,banc
 home.furniture,cupboard,aparador
 home.furniture,crib,bressol
 home.furniture,hanger,penjador
-home.furniture,shoe rack,calaixera de sabates
+home.furniture,shoe rack,sabater
 home.furniture,nightstand,tauleta de nit
 home.house_rooms,living room,sala d'estar
 home.house_rooms,bedroom,dormitori
@@ -40,7 +40,7 @@ home.house_rooms,yard,pati
 home.house_rooms,garden,jardí
 home.house_rooms,guest room,habitació d'hostes
 home.house_rooms,study room,despatx
-home.house_rooms,storeroom,trastero
+home.house_rooms,storeroom,traster
 home.house_rooms,laundry room,bugaderia
 home.house_rooms,entrance,entrada
 home.house_rooms,ceiling,sostre
@@ -119,7 +119,7 @@ home.cooking_tools,pot,olla
 home.cooking_tools,pan,paella
 home.cooking_tools,frying pan,paella per fregir
 home.cooking_tools,kettle,bullidor
-home.cooking_tools,ladle,cullera de cuinar
+home.cooking_tools,ladle,cullerot
 home.cooking_tools,spatula,espàtula
 home.cooking_tools,whisk,batedor
 home.cooking_tools,grater,ratllador
@@ -168,7 +168,7 @@ home.decor_light,clock,rellotge
 home.decor_light,rug,catifa petita
 home.decor_light,flower pot,test de flors
 home.decor_light,night light,llum de nit
-home.decor_light,lantern,llanterna de fanal
+home.decor_light,lantern,fanal
 home.decor_light,shade,pantalla de llum
 home.decor_light,ornament,adorn
 home.decor_light,sunlight,llum del sol
@@ -191,7 +191,7 @@ life.drinks,milkshake,batut de llet
 life.drinks,green tea,te verd
 life.drinks,mint tea,te de menta
 life.drinks,hot chocolate,xocolata calenta
-life.drinks,buttermilk,llet batuda
+life.drinks,buttermilk,llet de mantega
 life.drinks,yogurt drink,beguda de iogurt
 life.drinks,coconut water,aigua de coco
 life.drinks,pomegranate juice,suc de magrana
@@ -227,7 +227,7 @@ life.dairy_bakery,baked,al forn
 life.meat_fish,chicken,pollastre
 life.meat_fish,beef,vedella
 life.meat_fish,lamb,xai
-life.meat_fish,mutton,carn de be
+life.meat_fish,mutton,carn de moltó
 life.meat_fish,fish,peix
 life.meat_fish,shrimp,gamba
 life.meat_fish,tuna,tonyina
@@ -456,8 +456,8 @@ life.hobbies,cycling,ciclisme
 life.hobbies,swimming,natació
 life.hobbies,chess,escacs
 life.hobbies,puzzle,trencaclosques
-life.hobbies,collecting,col·lecció
-life.hobbies,knitting,ganxet
+life.hobbies,collecting,col·leccionisme
+life.hobbies,knitting,fer mitja
 life.hobbies,sewing,costura
 life.hobbies,writing,escriptura
 life.hobbies,calligraphy,cal·ligrafia
@@ -478,7 +478,7 @@ life.kids_play,swing,gronxador
 life.kids_play,playground,parc infantil
 life.kids_play,kite,estel
 life.kids_play,balloon,globus
-life.kids_play,crayon,llapis de colors
+life.kids_play,crayon,llapis de cera
 life.kids_play,coloring book,llibre per pintar
 life.kids_play,story,conte
 life.kids_play,hide and seek,jugar a amagar
@@ -561,7 +561,7 @@ study.subjects,engineering,enginyeria
 study.subjects,law,dret
 study.subjects,astronomy,astronomia
 study.subjects,handwriting,lletra manuscrita
-study.subjects,reading,lectura en veu alta
+study.subjects,reading,lectura
 study.subjects,spelling,ortografia
 study.subjects,subject,assignatura
 study.math,number,nombre
@@ -602,7 +602,7 @@ study.science_lab,electricity,electricitat
 study.science_lab,circuit,circuit
 study.science_lab,temperature,temperatura
 study.science_lab,measurement,mesura
-study.science_lab,scale,escala
+study.science_lab,scale,balança
 study.science_lab,result,resultat
 study.science_lab,hypothesis,hipòtesi
 study.science_lab,observation,observació
@@ -702,7 +702,7 @@ study.prepositions,without,sense
 study.prepositions,from,des de
 study.prepositions,to,a
 study.prepositions,for,per a
-study.prepositions,about,
+study.prepositions,about,sobre
 study.prepositions,before,abans
 study.prepositions,after,després
 study.prepositions,during,durant
@@ -758,7 +758,7 @@ study.verbs_mind,agree,estar d'acord
 study.verbs_mind,disagree,no estar d'acord
 study.verbs_mind,focus,concentrar-se
 study.verbs_mind,notice,adonar-se
-study.verbs_mind,realize,comprendre
+study.verbs_mind,realize,adonar-se
 study.verbs_mind,consider,considerar
 study.business,company,empresa
 study.business,manager,gerent
@@ -795,7 +795,7 @@ study.documents,envelope,sobre
 study.documents,stamp,segell
 study.documents,copy,còpia
 study.documents,original,original
-study.documents,application form,sol·licitud
+study.documents,application form,formulari de sol·licitud
 study.documents,address,adreça
 study.documents,year of birth,any de naixement
 study.documents,name,nom
@@ -942,7 +942,7 @@ study.calendar,second,segon
 study.calendar,noon,migdia
 study.calendar,midnight,mitjanit
 study.calendar,calendar,calendari
-study.calendar,day of the month,data
+study.calendar,day of the month,dia del mes
 study.calendar,holiday,festiu
 study.calendar,Ramadan,Ramadà
 study.calendar,Eid,Eid
@@ -1276,7 +1276,7 @@ world.workplace_tools,eraser,goma d'esborrar
 world.workplace_tools,marker,retolador
 world.workplace_tools,notepad,bloc de notes
 world.workplace_tools,calculator,calculadora
-world.workplace_tools,whiteboard,pissarra
+world.workplace_tools,whiteboard,pissarra blanca
 world.workplace_tools,projector,projector
 world.workplace_tools,photocopier,fotocopiadora
 world.workplace_tools,paper clip,clip
@@ -1287,7 +1287,7 @@ world.workplace_tools,uniform,uniforme
 world.workplace_tools,badge,insígnia
 world.workplace_tools,forklift,carretó elevador
 world.workplace_tools,crane,grua
-world.workplace_tools,bulldozer,excavadora
+world.workplace_tools,bulldozer,buldòzer
 world.workplace_tools,wheelbarrow,carretó
 world.workplace_tools,workbench,banc de treball
 world.safety,danger,perill
@@ -1305,8 +1305,8 @@ world.safety,seat belt safety,cordeu-vos el cinturó
 world.safety,helmet safety,poseu-vos el casc
 world.safety,crosswalk,pas de vianants
 world.safety,traffic light,semàfor
-world.safety,red light,llum vermell
-world.safety,green light,llum verd
+world.safety,red light,llum vermella
+world.safety,green light,llum verda
 world.safety,speed limit,límit de velocitat
 world.safety,accident,accident
 world.safety,lost,perdut
@@ -1413,7 +1413,7 @@ world.farm_pets,cat,gat
 world.farm_pets,dog,gos
 world.farm_pets,horse,cavall
 world.farm_pets,donkey,ase
-world.farm_pets,cow farm,bestiar boví
+world.farm_pets,cow farm,vaca domèstica
 world.farm_pets,buffalo,búfal
 world.farm_pets,goat farm,cabra domèstica
 world.farm_pets,sheep farm,ovella domèstica
@@ -1456,7 +1456,7 @@ world.birds_insects,wing,ala
 world.birds_insects,nest,niu
 world.birds_insects,feather,ploma
 world.birds_insects,beehive,rusc
-world.sea_life,fish,espècie de peix
+world.sea_life,fish,peix
 world.sea_life,whale,balena
 world.sea_life,dolphin,dofí
 world.sea_life,shark,tauró
@@ -1464,11 +1464,11 @@ world.sea_life,octopus,pop
 world.sea_life,jellyfish,medusa
 world.sea_life,starfish,estrella de mar
 world.sea_life,seahorse,cavallet de mar
-world.sea_life,crab animal,crustaci
+world.sea_life,crab animal,cranc
 world.sea_life,lobster,llamàntol
 world.sea_life,seal,foca
 world.sea_life,turtle sea,tortuga marina
-world.sea_life,clam,musclo
+world.sea_life,clam,cloïssa
 world.sea_life,seaweed,alga
 world.sea_life,fin,aleta
 world.sea_life,scales,escates
@@ -1501,7 +1501,7 @@ life.relationships,girl,noia
 life.relationships,baby,nadó
 life.relationships,child,infant
 life.relationships,adult,adult
-life.relationships,elder,gran
+life.relationships,elder,persona gran
 life.relationships,people,gent
 life.relationships,person,persona
 life.relationships,family,família
@@ -1593,7 +1593,7 @@ life.produce,lettuce,enciam
 life.produce,coriander,coriandre
 life.produce,parsley,julivert
 life.produce,mint,menta
-life.produce,green chili,chili verd
+life.produce,green chili,xili verd
 life.spices_grains,oil,oli
 life.spices_grains,salt,sal
 life.spices_grains,black pepper,pebre negre
@@ -1638,7 +1638,7 @@ life.clothing,cap,gorra
 life.clothing,raincoat,impermeable
 life.clothing,gloves clothing,guants d'hivern
 life.clothing,umbrella,paraigua
-life.clothing,uniform clothing,roba de treball
+life.clothing,uniform clothing,uniforme
 home.furniture,sofa bed,sofà llit
 home.furniture,bunk bed,llitera
 home.furniture,dressing table,tocador
@@ -1646,7 +1646,7 @@ home.furniture,wall shelf,prestatge de paret
 home.furniture,office chair,cadira d'oficina
 home.furniture,folding chair,cadira plegable
 home.furniture,chest,bagul
-home.furniture,screen divider,biombo
+home.furniture,screen divider,paravent
 home.house_rooms,dining room,menjador
 home.house_rooms,children's room,habitació dels nens
 home.house_rooms,prayer room,sala de pregària
@@ -1654,7 +1654,7 @@ home.house_rooms,terrace,terrassa
 home.house_rooms,porch,porxo
 home.house_rooms,courtyard,pati interior
 home.house_rooms,pantry,rebost
-home.house_rooms,stairs,esglaons
+home.house_rooms,stairs,escales
 home.house_rooms,chimney,xemeneia
 home.house_rooms,fence,tanca
 home.tools_repair,paint,pintura
@@ -1702,7 +1702,7 @@ life.drinks,black tea,te negre
 life.drinks,spiced tea,te amb espècies
 life.drinks,sweet drink,beguda dolça
 life.drinks,sip,fer un glop
-life.drinks,quench thirst,saciar la set
+life.drinks,quench thirst,sadollar la set
 life.drinks,pour water,abocar aigua
 life.drinks,boiled water,aigua bullida
 life.dairy_bakery,paneer,paneer
@@ -1759,7 +1759,7 @@ life.medical,sick,malalt
 life.medical,sore throat,mal de coll
 life.medical,runny nose,mucositat
 life.medical,sneeze,esternut
-life.medical,dizzy,mareig
+life.medical,dizzy,marejat
 life.medical,vomit,vòmit
 life.medical,diarrhea,diarrea
 life.medical,rash,erupció

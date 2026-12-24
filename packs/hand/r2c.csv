@@ -47,7 +47,7 @@ world.plants_trees,banyan,,banyán,,beringin,cây đa,,ต้นไทร,,بر�
 life.shopping,barcode,,,viivakoodi,kode batang,mã vạch,बारकोड,บาร์โค้ด,بارکد,بار کوڈ,বারকোড,
 life.sweets_snacks,barfi,,,barfi,,,,บาร์ฟี,,برفی,বরফি,barfi
 study.adjectives,barren,,,hedelmätön,tandus,cằn cỗi,बंजर,แห้งแล้ง,بایر,بنجر,অনুর্বর,tandus
-world.vehicles,battery car,,autóakkumulátor,auton akku,aki mobil,ắc quy xe hơi,,แบตเตอรี่รถยนต์,باتری ماشین,گاڑی کی بیٹری,গাড়ির ব্যাটারি,bateri kereta
+world.vehicles,battery car,,elektromos autó,sähköauto,aki mobil,ắc quy xe hơi,,รถยนต์ไฟฟ้า,باتری ماشین,بیٹری والی گاڑی,ব্যাটারিচালিত গাড়ি,kereta bateri
 world.safety,be careful,,légy óvatos,ole varovainen,,hãy cẩn thận,,,,احتیاط کرو,সাবধান থাকো,
 study.verbs_daily,beat,,megverni,lyödä,memukul,đánh,,,زدن,مارنا,মারা,memukul
 world.buildings_places,beauty salon,,szépségszalon,kauneussalonki,salon kecantikan,tiệm làm đẹp,,ร้านเสริมสวย,سالن زیبایی,بیوٹی سیلون,বিউটি পার্লার,salon kecantikan
@@ -61,8 +61,8 @@ study.verbs_daily,bind,,,sitoa,mengikat,buộc,बाँधना,มัด,,ب�
 world.farm_pets,bird cage,,madárkalitka,lintuhäkki,sangkar burung,lồng chim,,กรงนก,قفس پرنده,پرندے کا پنجرہ,পাখির খাঁচা,sangkar burung
 study.verbs_daily,blink,,,räpäyttää,berkedip,chớp mắt,पलक झपकना,กะพริบตา,پلک زدن,پلک جھپکنا,পলক ফেলা,berkelip
 world.environment,blizzard,,,lumimyrsky,badai salju,bão tuyết,बर्फ़ीला तूफ़ान,พายุหิมะ,کولاک,برفانی طوفان,তুষার ঝড়,ribut salji
-study.verbs_daily,block,,,tukos,penghalang,chướng ngại,,สิ่งกีดขวาง,مانع,رکاوٹ,বাধা,halangan
-world.vehicles,boarding,,,koneeseen nousu,naik pesawat,lên máy bay,विमान में चढ़ना,การขึ้นเครื่อง,سوار شدن به هواپیما,جہاز میں سوار ہونا,বিমানে ওঠা,menaiki pesawat
+study.verbs_daily,block,,,tukos,memblokir,ngăn chặn,,ปิดกั้น,مسدود کردن,روکنا,বাধা দেওয়া,menghalang
+world.vehicles,boarding,,,koneeseen nousu,naik pesawat,lên máy bay,सवार होना,การขึ้นเครื่อง,سوار شدن,جہاز میں سوار ہونا,বিমানে ওঠা,menaiki pesawat
 world.airport,boarding gate,,beszállókapu,,gerbang keberangkatan,cổng lên máy bay,,,,بورڈنگ گیٹ,বোর্ডিং গেট,
 world.water_sea,boat trip,,,venematka,perjalanan perahu,chuyến đi thuyền,,ทริปเรือ,سفر با قایق,کشتی کا سفر,নৌকাভ্রমণ,perjalanan bot
 world.common_01,body,,,keho,tubuh,cơ thể,शरीर,ร่างกาย,بدن,جسم,শরীর,badan
@@ -77,8 +77,8 @@ study.verbs_daily,breathe,,,hengittää,bernapas,thở,साँस लेना
 study.adjectives,brilliant,,,loistava,cemerlang,rực rỡ,,เจิดจ้า,درخشان,,,cemerlang
 study.adjectives,brittle,,,hauras,rapuh,giòn,भंगुर,เปราะ,شکننده,بھربھرا,ভঙ্গুর,rapuh
 life.meat_fish,broiler,,brojlercsirke,broileri,,gà thịt,,ไก่เนื้อ,مرغ گوشتی,گوشت کی مرغی,ব্রয়লার মুরগি,ayam daging
-world.geography,brook,,,,,suối nhỏ,,ลำธารเล็ก,نهر,نالہ,,
-life.dairy_bakery,brown bread,,barna kenyér,,roti gandum,bánh mì đen,,,,براؤن بریڈ,ব্রাউন ব্রেড,roti perang
+world.geography,brook,,,,,suối nhỏ,,ลำธารเล็ก,نهر,چھوٹی ندی,,
+life.dairy_bakery,brown bread,,barna kenyér,,roti gandum,bánh mì nâu,,,,براؤن بریڈ,ব্রাউন ব্রেড,roti perang
 world.wild_animals,buffalo wild,,vadbivaly,villi puhveli,kerbau liar,trâu rừng,,ควายป่า,گاومیش وحشی,جنگلی بھینس,বুনো মহিষ,kerbau liar
 study.computing,bug,,,ohjelmavirhe,bug,lỗi phần mềm,बग,บั๊ก,باگ,بگ,বাগ,pepijat
 world.shapes_sizes,bulky,,terjedelmes,tilaa vievä,besar dan berat,cồng kềnh,,เทอะทะ,حجیم,بھاری بھرکم,,besar dan berat
@@ -95,7 +95,7 @@ study.verbs_daily,cancel,,,peruuttaa,membatalkan,hủy,रद्द करना
 study.verbs_daily,capture,,,vangita,menawan,bắt giữ,,จับกุม,اسیر کردن,,বন্দি করা,menawan
 world.transport_travel,car repair,,autójavítás,auton korjaus,perbaikan mobil,sửa xe,,ซ่อมรถ,تعمیر ماشین,گاڑی کی مرمت,গাড়ি মেরামত,pembaikan kereta
 life.drinks,cardamom tea,,kardamomos tea,,,,,ชากระวาน,چای هل,الائچی کی چائے,এলাচ চা,
-world.transport_travel,cargo,,rakomány,rahti,kargo,,,สินค้าบรรทุก,محموله,مال برداری,,kargo
+world.transport_travel,cargo,,rakomány,rahti,kargo,,,สินค้าบรรทุก,محموله,لدا ہوا سامان,,kargo
 life.spices_grains,carom seeds,,,,,,,เมล็ดอาจวาน,زنیان,,জোয়ান,
 world.sea_life,carp,,,karppi,ikan mas,cá chép,कार्प,ปลาคาร์ป,ماهی کپور,کارپ,কার্প মাছ,ikan kap
 study.verbs_daily,carve,,,veistää,memahat,chạm khắc,नक्काशी करना,แกะสลัก,حکاکی کردن,تراشنا,খোদাই করা,mengukir
@@ -111,7 +111,7 @@ study.verbs_daily,challenge,,,haastaa,menantang,thách thức,चुनौती
 world.common_01,chance,,,,kesempatan,,,โอกาส,فرصت,موقع,সুযোগ,peluang
 world.common_01,character,,,hahmo,tokoh,nhân vật,पात्र,ตัวละคร,شخصیت,,চরিত্র,watak
 study.verbs_daily,cheat,,,,menipu,gian lận,,โกง,تقلب کردن,,,
-world.vehicles,checkpoint,,,tarkastuspiste,pos pemeriksaan,trạm kiểm soát,चौकी,จุดตรวจ,ایست بازرسی,چوکی,চেকপোস্ট,pusat pemeriksaan
+world.vehicles,checkpoint,,,tarkastuspiste,pos pemeriksaan,trạm kiểm soát,जाँच चौकी,จุดตรวจ,ایست بازرسی,چوکی,চেকপোস্ট,pusat pemeriksaan
 life.dairy_bakery,cheese slice,,sajtszelet,juustoviipale,irisan keju,lát phô mai,,ชีสแผ่น,ورقه پنیر,پنیر کا ٹکڑا,চিজ স্লাইস,hirisan keju
 study.verbs_daily,chew,,,pureskella,mengunyah,nhai,चबाना,เคี้ยว,جویدن,چبانا,চিবানো,mengunyah
 world.environment,chip,,,siru,cip,chip,चिप,ชิป,تراشه,چپ,চিপ,cip
@@ -120,11 +120,11 @@ study.verbs_daily,claim,,,väittää,mengklaim,,दावा करना,อ้
 study.verbs_daily,clean the room,,kitakarítani a szobát,siivota huone,membersihkan kamar,dọn phòng,,ทำความสะอาดห้อง,اتاق را تمیز کردن,کمرہ صاف کرنا,ঘর পরিষ্কার করা,membersihkan bilik
 world.jobs_sports,cleaner,,takarító,siivooja,,nhân viên vệ sinh,,พนักงานทำความสะอาด,نظافتچی,صفائی کرنے والا,পরিচ্ছন্নতাকর্মী,tukang cuci
 life.shopping,clearance,,kiárusítás,loppuunmyynti,obral,xả hàng,क्लियरेंस सेल,ลดล้างสต็อก,,,ক্লিয়ারেন্স সেল,jualan pelupusan
-study.adjectives,clumsy,,,kömpelö,ceroboh,vụng về,फूहड़,เงอะงะ,,اناڑی,আনাড়ি,kekok
+study.adjectives,clumsy,,,kömpelö,ceroboh,vụng về,अनाड़ी,เงอะงะ,,اناڑی,আনাড়ি,kekok
 world.vehicles,clutch,,kuplung,kytkin,kopling,ly hợp,,คลัตช์,کلاچ,کلچ,ক্লাচ,klac
 world.geography,coastline,,partvonal,rantaviiva,garis pantai,đường bờ biển,,แนวชายฝั่ง,خط ساحلی,ساحلی پٹی,উপকূলরেখা,garis pantai
 world.sea_life,cod,,,turska,ikan kod,cá tuyết,कॉड मछली,ปลาคอด,,کاڈ مچھلی,কড মাছ,ikan kod
-life.hobbies,coin collecting,,éremgyűjtés,kolikoiden keräily,mengoleksi koin,sưu tầm tiền xu,,การสะสมเหรียญ,,سکے جمع کرنا,মুদ্রা সংগ্রহ,mengumpul syiling
+life.hobbies,coin collecting,,érmegyűjtés,kolikoiden keräily,mengoleksi koin,sưu tầm tiền xu,,การสะสมเหรียญ,,سکے جمع کرنا,মুদ্রা সংগ্রহ,mengumpul syiling
 world.nature_weather,cold wave,,hideghullám,,gelombang dingin,đợt rét,,คลื่นความหนาว,موج سرما,سرد لہر,শৈত্যপ্রবাহ,gelombang sejuk
 study.verbs_daily,collapse,,,romahtaa,runtuh,sụp đổ,ढहना,ล้มลง,فرو ریختن,گر پڑنا,ভেঙে পড়া,runtuh
 life.kids_play,coloring pencils,,színes ceruzák,,pensil warna,bút chì màu,,ดินสอสี,مداد رنگی,رنگین پنسلیں,রঙিন পেনসিল,pensil warna
@@ -140,14 +140,14 @@ world.shapes_sizes,cone shape,,kúp alakú,kartiomainen,berbentuk kerucut,hình 
 study.verbs_daily,confirm,,,vahvistaa,mengonfirmasi,xác nhận,पुष्टि करना,ยืนยัน,تأیید کردن,,নিশ্চিত করা,
 study.verbs_daily,confuse,,,hämmentää,membingungkan,,उलझाना,ทำให้สับสน,گیج کردن,الجھانا,,
 study.verbs_daily,consume,,,kuluttaa,mengonsumsi,tiêu thụ,उपभोग करना,บริโภค,,,ভোগ করা,
-study.verbs_daily,contain,,,,mengandung,chứa,सम्मिलित करना,บรรจุ,شامل بودن,,ধারণ করা,mengandungi
+study.verbs_daily,contain,,,,mengandung,chứa,अपने में समेटना,บรรจุ,شامل بودن,,ধারণ করা,mengandungi
 world.workplace_tools,conveyor,,szállítószalag,kuljetin,ban berjalan,băng chuyền,,สายพานลำเลียง,نوار نقاله,کنویئر بیلٹ,কনভেয়র বেল্ট,tali sawat
 study.verbs_daily,convince,,,vakuuttaa,meyakinkan,thuyết phục,मनाना,ทำให้เชื่อ,متقاعد کردن,قائل کرنا,বোঝানো,meyakinkan
 study.verbs_daily,cooperate,,,,bekerja sama,,सहयोग करना,,,تعاون کرنا,,
 world.sea_life,coral reef,,korallzátony,koralliriutta,terumbu karang,rạn san hô,,แนวปะการัง,صخره مرجانی,مرجانی چٹان,প্রবাল প্রাচীর,terumbu karang
-life.produce,corn on the cob,,főtt kukoricacső,maissintähkä,jagung bakar,bắp nướng,,ข้าวโพดปิ้ง,,بھنا ہوا بھٹا,পোড়া ভুট্টা,jagung bakar
-world.buildings_places,cottage,,,,pondok,nhà tranh,कुटिया,กระท่อม,کلبه,جھونپڑی,কুটির,pondok
-world.farm_pets,cowshed,,tehénistálló,navetta,kandang sapi,chuồng bò,,คอกวัว,گاوداری,گائے کا باڑا,গোয়ালঘর,kandang lembu
+life.produce,corn on the cob,,főtt kukoricacső,maissintähkä,jagung pada tongkolnya,bắp nguyên trái,,ข้าวโพดทั้งฝัก,,بھنا ہوا بھٹا,পোড়া ভুট্টা,jagung bertongkol
+world.buildings_places,cottage,,,,pondok,nhà tranh,कुटिया,กระท่อม,کلبه,چھوٹا گھر,কুটির,pondok
+world.farm_pets,cowshed,,tehénistálló,navetta,kandang sapi,chuồng bò,,คอกวัว,طویله گاو,گائے کا باڑا,গোয়ালঘর,kandang lembu
 study.adjectives,cozy,,,viihtyisä,nyaman,ấm cúng,आरामदायक,อบอุ่นสบาย,دنج,آرام دہ,আরামদায়ক,selesa
 world.sea_life,crab claw,,,,,càng cua,,ก้ามปู,چنگال خرچنگ,کیکڑے کا پنجہ,কাঁকড়ার দাঁড়া,sepit ketam
 world.birds_insects,crane bird,,,kurki,jenjang,sếu,,นกกระเรียน,درنا,سارس,সারস,burung jenjang

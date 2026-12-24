@@ -56,7 +56,6 @@ class CardGameScreen extends ConsumerStatefulWidget {
   ConsumerState<CardGameScreen> createState() => _CardGameScreenState();
 }
 
-enum _Blocked { none, needCards, notTypable, noVoice, needSentences }
 
 /// The shuffle of every game; tests override it with a seeded one (steady screenshots).
 final gameRandomProvider = Provider<math.Random>((_) => math.Random());
@@ -81,7 +80,7 @@ class _CardGameScreenState extends ConsumerState<CardGameScreen> {
   int _best = 0;
 
   /// Why the game cannot start (too few cards, or none that suit this game).
-  _Blocked _blocked = _Blocked.none;
+  GameBlock _blocked = GameBlock.none;
 
   /// Bumped to start a fresh board (play again).
   int _play = 0;
@@ -150,16 +149,13 @@ class _CardGameScreenState extends ConsumerState<CardGameScreen> {
         ];
       }
       final picked = pick(usable, _limit);
-      var blocked = _Blocked.none;
-      if (picked.length < GameRules.minCards) {
-        final anyPlayable = pick(all, 99).length >= GameRules.minCards;
-        blocked = switch (widget.kind) {
-          GameKind.type when anyPlayable => _Blocked.notTypable,
-          GameKind.listen when anyPlayable => _Blocked.noVoice,
-          GameKind.sentence => _Blocked.needSentences,
-          _ => _Blocked.needCards,
-        };
-      }
+      final blocked = picked.length >= GameRules.minCards
+          ? GameBlock.none
+          : GameRules.blockFor(
+              widget.kind,
+              eligible: picked.length,
+              playable: pick(all, 99).length,
+            );
       _update(() {
         _speaker = speaker;
         _cards = picked;
@@ -230,9 +226,9 @@ class _CardGameScreenState extends ConsumerState<CardGameScreen> {
           hue: _hue,
           title: l10n.flashcardsNothingToStudy,
           message: switch (_blocked) {
-            _Blocked.notTypable => l10n.gameTypeUnsupported,
-            _Blocked.noVoice => l10n.flashcardsTtsLanguageUnavailable,
-            _Blocked.needSentences => l10n.gameNeedSentences,
+            GameBlock.notTypable => l10n.gameTypeUnsupported,
+            GameBlock.noVoice => l10n.flashcardsTtsLanguageUnavailable,
+            GameBlock.needSentences => l10n.gameNeedSentences,
             _ => l10n.gameNeedCards,
           },
           actionLabel: l10n.actionBack,

@@ -108,6 +108,18 @@ class _ImportDialogState extends ConsumerState<_ImportDialog> {
     };
   }
 
+  /// Headers stay stable ids in the import text (Anki fields included);
+  /// a column the parser recognized is named in the app language where a
+  /// person reads it, and any other header is shown exactly as written.
+  String _headerLabel(ImportPreview p, int i) {
+    final raw = p.rows.first.elementAtOrNull(i) ?? '';
+    final id = i < p.columns.length ? p.columns[i] : '';
+    if (id.isNotEmpty) return _fieldLabel(id);
+    final field = RegExp(r'^field (\d+)$').firstMatch(raw.trim().toLowerCase());
+    final n = field == null ? null : int.tryParse(field.group(1)!);
+    return n == null ? raw : context.l10n.flashcardsNewFieldName(n);
+  }
+
   Widget _mapping(BuildContext context, ImportPreview p) {
     final l10n = context.l10n;
     final built = CardImportParser.build(p.body, _columns);
@@ -136,7 +148,7 @@ class _ImportDialogState extends ConsumerState<_ImportDialog> {
                 isExpanded: true,
                 decoration: InputDecoration(
                   labelText: p.hasHeader
-                      ? '${l10n.importColumn(i + 1)} · ${p.rows.first.elementAtOrNull(i) ?? ''}'
+                      ? '${l10n.importColumn(i + 1)} · ${_headerLabel(p, i)}'
                       : l10n.importColumn(i + 1),
                   helperText: [for (final r in p.body.take(3)) r.elementAtOrNull(i)?.trim() ?? '']
                       .where((v) => v.isNotEmpty)

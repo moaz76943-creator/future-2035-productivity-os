@@ -13,12 +13,12 @@ world.professions,lifeguard,منقذ سباحة,உயிர்காப்ப�
 world.professions,midwife,قابلة,மருத்துவச்சி,सुँडेनी,,ਦਾਈ,દાઈ,ಸೂಲಗಿತ್ತಿ,സൂതികർമ്മിണി,सुईण,మంత్రసాని,,մանկաբարձուհի,doya,mama,акушер,,ljósmóðir,hilot
 world.professions,miner,عامل منجم,,,,,ખાણિયો,,ഖനിത്തൊഴിലാളി,खाणकामगार,,მეშახტე,հանքագործ,konchi,mədənçi,кенші,meatzaria,,minero
 world.professions,optician,اختصاصي بصريات,,,,,,,,,,,օպտիկ,optik,optik,оптик,optikaria,,optiko
-world.professions,potter,خزّاف,குயவர்,कुमाले,,ਘੁਮਿਆਰ,કુંભાર,ಕುಂಬಾರ,കുശവൻ,कुंभार,కుమ్మరి,,բրուտ,kulol,dulusçu,құмырашы,lurrezko-nahastaile,leirkerasmiður,magpapalayok
+world.professions,potter,خزّاف,குயவர்,कुमाले,,ਘੁਮਿਆਰ,કુંભાર,ಕುಂಬಾರ,കുശവൻ,कुंभार,కుమ్మరి,,բրուտ,kulol,dulusçu,құмырашы,buztingilea,leirkerasmiður,magpapalayok
 world.professions,psychologist,عالم نفس,உளவியலாளர்,मनोवैज्ञानिक,,ਮਨੋਵਿਗਿਆਨੀ,મનોવૈજ્ઞાનિક,ಮನಶ್ಶಾಸ್ತ್ರಜ್ಞ,മനശാസ്ത്രജ്ഞൻ,मानसशास्त्रज्ञ,మనస్తత్వవేత్త,ფსიქოლოგი,հոգեբան,psixolog,psixoloq,психолог,psikologoa,sálfræðingur,sikologo
 world.professions,sculptor,نحات,சிற்பி,मूर्तिकार,,ਬੁੱਤਸਾਜ਼,શિલ્પકાર,ಶಿಲ್ಪಿ,ശില്പി,शिल्पकार,శిల్పి,მოქანდაკე,քանդակագործ,haykaltarosh,heykəltaraş,мүсінші,eskultorea,myndhöggvari,eskultor
 world.professions,shepherd,راعي,மேய்ப்பர்,गोठाला,,ਆਜੜੀ,ભરવાડ,ಕುರುಬ,ഇടയൻ,मेंढपाळ,,მწყემსი,հովիվ,cho'pon,çoban,малшы,artzaina,hirðir,pastol
 world.professions,weaver,نسّاج,நெசவாளர்,बुन्ने,,ਜੁਲਾਹਾ,વણકર,ನೇಕಾರ,നെയ്ത്തുകാരൻ,विणकर,నేతగాడు,მქსოველი,ջուլհակ,to'quvchi,toxucu,тоқымашы,ehulea,vefari,manghahabi
-world.professions,welder,لحّام,வெல்டர்,वेल्डर,,ਵੈਲਡਰ,વેલ્ડર,ವೆಲ್ಡರ್,വെൽഡർ,वेल्डर,వెల్డర్,,եռակցող,payvandchi,qaynaqçı,дәнекерлеуші,soldatzailea,,hinang
+world.professions,welder,لحّام,வெல்டர்,वेल्डर,,ਵੈਲਡਰ,વેલ્ડર,ವೆಲ್ಡರ್,വെൽഡർ,वेल्डर,వెల్డర్,,եռակցող,payvandchi,qaynaqçı,дәнекерлеуші,soldatzailea,,manghihinang
 world.professions,zookeeper,حارس حديقة حيوان,,,,,,,,,,,,,,,,,
 study.school,abacus,معداد,மணிச்சட்டம்,गणकयन्त्र,,ਅਬੇਕਸ,અબેકસ,ಅಬಕಸ್,അബാക്കസ്,अबॅकस,అబాకస్,,աբակուս,abakus,abak,абак,abakoa,talnagrind,abako
 study.school,atlas,أطلس,அட்லஸ்,एटलस,,ਐਟਲਸ,એટલસ,ಅಟ್ಲಾಸ್,അറ്റ്ലസ്,अॅटलस,అట్లాస్,ატლასი,ատլաս,atlas,atlas,атлас,atlasa,,atlas
@@ -26,7 +26,7 @@ study.school,ballpoint,قلم حبر جاف,,बलपोइन्ट,,ਬਾਲ
 study.office_tech,briefcase,حقيبة أوراق,கைப்பெட்டி,ब्रिफकेस,,ਬ੍ਰੀਫਕੇਸ,બ્રીફકેસ,ಬ್ರೀಫ್‌ಕೇಸ್,ബ്രീഫ്കേസ്,ब्रीफकेस,బ్రీఫ్‌కేస్,პორტფელი,պորտֆել,portfel,portfel,портфель,,skjalataska,
 study.school,highlighter,قلم تحديد,ஹைலைட்டர்,हाइलाइटर,,ਹਾਈਲਾਈਟਰ,હાઇલાઇટર,ಹೈಲೈಟರ್,ഹൈലൈറ്റർ,हायलायटर,హైలైటర్,მარკერი,մարկեր,marker,marker,маркер,,,highlighter
 study.school,locker,خزانة صغيرة,லாக்கர்,लकर,,ਲਾਕਰ,લોકર,ಲಾಕರ್,ലോക്കർ,लॉकर,లాకర్,კარადა,պահարան,shkaf,şkaf,шкаф,armairua,skápur,locker
-study.school,protractor,منقلة,கோணமானி,चाँदा,,ਚਾਂਦਾ,ખૂણામાપક,ಕೋನಮಾಪಕ,പ്രൊട്രാക്ടർ,कोनमापक,కోణమాపకం,,անկյունաչափ,transportir,transportir,транспортир,garraiolaria,,protraktor
+study.school,protractor,منقلة,கோணமானி,चाँदा,,ਚਾਂਦਾ,ખૂણામાપક,ಕೋನಮಾಪಕ,പ്രൊട്രാക്ടർ,कोनमापक,కోణమాపకం,,անկյունաչափ,transportir,transportir,транспортир,angelu-garraiagailua,,protraktor
 study.school,satchel,حقيبة مدرسية,புத்தகப்பை,झोला,,ਬਸਤਾ,દફતર,ಚೀಲ,സ്കൂൾബാഗ്,दप्तर,,ზურგჩანთა,ուսապարկ,ryukzak,çanta,рюкзак,motxila,skólataska,
 world.nature_weather,aurora,شفق قطبي,,अरोरा,,ਔਰੋਰਾ,ઓરોરા,ಅರೋರಾ,അറോറ,,అరోరా,,բևեռափայլ,,,,aurora,norðurljós,aurora
 world.geography,archipelago,أرخبيل,தீவுக்கூட்டம்,द्वीपसमूह,,ਟਾਪੂ-ਸਮੂਹ,દ્વીપસમૂહ,ದ್ವೀಪಸಮೂಹ,ദ്വീപസമൂഹം,द्वीपसमूह,ద్వీపసమూహం,არქიპელაგი,կղզեխումբ,arxipelag,arxipelaq,архипелаг,artxipelagoa,eyjaklasi,kapuluan
@@ -35,7 +35,7 @@ world.geography,crater,فوهة,எரிமலைவாய்,,,ਕ੍ਰੇਟ
 world.geography,fjord,فيورد,,,,,,,,,,ფიორდი,ֆիորդ,fyord,fyord,фьорд,fiordoa,fjörður,fyord
 world.geography,geyser,ينبوع حار,,गाइजर,,ਗੀਜ਼ਰ,ગીઝર,ಗೀಸರ್,ഗെയ്സർ,गीझर,గీజర్,გეიზერი,գեյզեր,geyzer,qeyzer,гейзер,geiserra,goshver,geyser
 world.geography,gulf,خليج,வளைகுடா,खाडी,,ਖਾੜੀ,અખાત,ಕೊಲ್ಲಿ,ഉൾക്കടൽ,आखात,సింధుశాఖ,ყურე,ծովախորշ,qo'ltiq,körfəz,шығанақ,golkoa,flói,golpo
-world.geography,isthmus,برزخ,பூசந்தி,स्थलसन्धि,,ਡਮਰੂਮੱਧ,સામુદ્રધુની,ಭೂಸಂಧಿ,കരമുനമ്പ്,भूसंधी,భూసంధి,ყელი,պարանոց,bo'yin,bərzəx,мойнақ,istmoa,eiði,isthmus
+world.geography,isthmus,برزخ,பூசந்தி,स्थलसन्धि,,ਡਮਰੂਮੱਧ,સંયોગીભૂમિ,ಭೂಸಂಧಿ,കരമുനമ്പ്,भूसंधी,భూసంధి,ყელი,պարանոց,bo'yin,bərzəx,мойнақ,istmoa,eiði,isthmus
 world.geography,marsh,مستنقع,சதுப்புநிலம்,,,,,ಕೆಸರುನೆಲ,,,చిత్తడి,,,,,,,,latian
 world.geography,ridge,سلسلة جبلية,மலைத்தொடர்,,,,પર્વતમાળા,ಬೆಟ್ಟಸಾಲು,മലനിര,डोंगररांग,,ქედი,լեռնաշղթա,tizma,silsilə,жотасы,mendilerroa,hryggur,tagaytay
 world.geography,savanna,سافانا,புல்வெளிக்காடு,सवाना,,ਸਵਾਨਾ,સવાના,ಸವನ್ನಾ,സാവന്ന,सवाना,సవన్నా,,սավաննա,savanna,savanna,саванна,sabana,gresjan,sabana

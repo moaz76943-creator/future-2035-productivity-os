@@ -3,7 +3,7 @@ common.objects,board,,板,판자,木板,木板
 common.objects,cane,,,,手杖,手杖
 common.objects,chain,,鎖,사슬,链条,鏈條
 common.objects,device,,装置,장치,装置,裝置
-common.objects,gadget,,小道具,소형 기기,小玩意,小玩意
+common.objects,gadget,,ガジェット,소형 기기,小玩意,小玩意
 common.objects,hide,,獣の皮,짐승 가죽,兽皮,獸皮
 common.objects,image,,画像,이미지,图像,圖像
 common.objects,load,,,,货物,貨物
@@ -42,7 +42,7 @@ common.verbs,increase,,増える,늘어나다,增加,增加
 common.verbs,lend,,貸す,빌려주다,借出,借出
 common.verbs,melt,,溶ける,,,
 common.verbs,refuse,,断る,거절하다,,
-common.verbs,yawn,,あくび,하품,哈欠,哈欠
+common.verbs,yawn,,あくびをする,하품하다,打哈欠,打哈欠
 home.appliances,mixer grinder,,,믹서기,搅拌研磨机,攪拌研磨機
 home.bathroom,bath mug,,風呂桶,목욕 바가지,洗澡水瓢,
 home.bathroom,bathrobe,,,,,
@@ -113,7 +113,7 @@ home.garden_clean,broom,,,,扫帚,
 home.garden_clean,dust,,ほこり,먼지,灰尘,
 home.garden_clean,hose,,,,水管,
 home.garden_clean,kennel,,犬小屋,개집,狗窝,狗窩
-home.garden_clean,sweeping,,掃除,청소,,
+home.garden_clean,sweeping,,掃除,쓸기,,
 home.house_rooms,first floor,,,,,
 home.house_rooms,mailbox,,郵便受け,우편함,邮箱,郵箱
 home.kitchen,citrus juicer,,柑橘絞り器,감귤 착즙기,柑橘榨汁器,柑橘榨汁器
@@ -147,7 +147,7 @@ home.tools_repair,plank,,厚板,두꺼운 판자,厚木板,厚木板
 home.tools_repair,plaster,,漆喰,석고,石膏,石膏
 home.tools_repair,pole,,棒,장대,杆子,桿子
 home.tools_repair,putty knife,,パテナイフ,퍼티 칼,刮刀,
-home.tools_repair,reel,,リール,릴,卷轴,捲軸
+home.tools_repair,reel,,リール,릴,线轴,線軸
 home.tools_repair,repair shop,,修理店,수리점,修理店,
 home.tools_repair,rod,,,막대,杆,桿
 home.tools_repair,spindle,,紡錘,방추,纺锤,紡錘
@@ -184,7 +184,7 @@ life.clothing,nightgown,,,,睡袍,睡袍
 life.clothing,school uniform,,,교복,校服,校服
 life.clothing,shoelace,,靴ひも,신발끈,鞋带,鞋帶
 life.clothing,slipper,,,,拖鞋,拖鞋
-life.clothing,suspenders,,サスペンダー,멜빵,吊带,吊帶
+life.clothing,suspenders,,サスペンダー,멜빵,背带,背帶
 life.clothing,tights,,タイツ,타이츠,连裤袜,連褲襪
 life.clothing,velvet,,ベルベット,벨벳,天鹅绒,天鵝絨
 life.cooking_methods,brew,,お茶を入れる,차를 우리다,泡茶,泡茶
@@ -208,7 +208,7 @@ life.daily_routine,unwind,,,긴장을 풀다,,
 life.daily_routine,warm-up,,ウォームアップ,준비 운동,,
 life.dairy_bakery,bagel,,ベーグル,베이글,贝果,貝果
 life.dairy_bakery,bread basket,,パンかご,빵 바구니,面包篮,麵包籃
-life.dairy_bakery,brown bread,,黒パン,,黑面包,黑麵包
+life.dairy_bakery,brown bread,,茶色のパン,,棕色面包,棕色麵包
 life.dairy_bakery,cheese slice,,スライスチーズ,슬라이스 치즈,奶酪片,起司片
 life.dairy_bakery,cupcake,,カップケーキ,컵케이크,纸杯蛋糕,紙杯蛋糕
 life.dairy_bakery,curd,,凝乳,응유,凝乳,凝乳
@@ -248,7 +248,7 @@ life.hobbies,circus,,サーカス,서커스,马戏团,馬戲團
 life.hobbies,clown,,ピエロ,광대,小丑,小丑
 life.hobbies,coin collecting,,コイン収集,동전 수집,收集硬币,收集硬幣
 life.hobbies,easel,,イーゼル,이젤,画架,畫架
-life.hobbies,firework,,花火,불꽃,烟花,煙花
+life.hobbies,firework,,花火,폭죽,烟花,煙花
 life.hobbies,fireworks,,打ち上げ花火,불꽃놀이,焰火,焰火
 life.hobbies,horse riding,,乗馬,승마,骑马,騎馬
 life.hobbies,kayaking,,カヤック,카약 타기,划皮划艇,划獨木舟

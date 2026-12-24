@@ -116,7 +116,7 @@ common.ideas,material,مادة,материал,матеріал,materiał,mater
 common.ideas,memory,ذاكرة,память,пам'ять,pamięć,paměť,
 common.ideas,mess,فوضى,беспорядок,безлад,bałagan,nepořádek,neporiadok
 common.ideas,method,طريقة,метод,метод,metoda,metoda,
-common.ideas,mold,عفن,форма,форма,forma,forma,forma
+common.ideas,mold,قالب,форма,форма,forma,forma,forma
 common.ideas,motion,حركة,движение,рух,ruch,pohyb,
 common.ideas,mystery,لغز,тайна,таємниця,tajemnica,záhada,
 common.ideas,necessity,ضرورة,необходимость,необхідність,konieczność,nutnost,
@@ -155,7 +155,7 @@ common.ideas,safety,أمان,безопасность,безпека,bezpieczeń
 common.ideas,scene,مشهد,сцена,сцена,scena,scéna,
 common.ideas,secret,سر,секрет,секрет,sekret,tajemství,
 common.ideas,security,أمن,охрана,охорона,,ostraha,ostraha
-common.ideas,shortcut,اختصار,напрямик,навпростець,skrót,zkratka,
+common.ideas,shortcut,اختصار,короткий путь,короткий шлях,skrót,zkratka,
 common.ideas,skill,مهارة,навык,навичка,umiejętność,dovednost,
 common.ideas,speech,خطاب,речь,промова,przemowa,projev,
 common.ideas,standard,معيار,стандарт,стандарт,standard,standard,
@@ -238,9 +238,9 @@ common.objects,tent,خيمة,палатка,намет,namiot,stan,
 common.objects,thread,خيط,нитка,нитка,nić,nit,
 common.objects,torch,شعلة,факел,факел,pochodnia,pochodeň,pochodeň
 common.objects,trap,فخ,ловушка,пастка,pułapka,past,pasca
-common.objects,vehicle,مركبة,автомобиль,авто,pojazd,vozidlo,
+common.objects,vehicle,مركبة,транспортное средство,транспортний засіб,pojazd,vozidlo,
 common.objects,vessel,وعاء,сосуд,посудина,naczynie,nádoba,nádoba
-common.objects,wand,عصا سحرية,палочка,паличка,różdżka,hůlka,prútik
+common.objects,wand,عصا سحرية,волшебная палочка,чарівна паличка,różdżka,kouzelná hůlka,čarovný prútik
 common.objects,wick,فتيلة,фитиль,ґніт,knot,knot,knôt
 common.objects,wreath,إكليل,венок,вінок,wieniec,věnec,veniec
 common.people,audience,جمهور,публика,публіка,publiczność,publikum,
@@ -256,7 +256,7 @@ common.people,sailor,بحار,моряк,моряк,marynarz,námořník,
 common.people,volunteer,متطوع,волонтёр,волонтер,wolontariusz,dobrovolník,
 common.people,worker,عامل,рабочий,робітник,robotnik,dělník,
 common.qualities,alive,حي,живой,живий,żywy,živý,
-common.qualities,bare,عار,голый,голий,nagi,nahý,nahý
+common.qualities,bare,عارٍ,голый,голий,nagi,nahý,nahý
 common.qualities,chilly,بارد قليلا,прохладный,прохолодний,chłodny,chladný,chladný
 common.qualities,crisp,مقرمش,хрустящий,хрусткий,chrupiący,křupavý,chrumkavý
 common.qualities,cruel,قاسٍ,жестокий,жорстокий,okrutny,krutý,
@@ -290,13 +290,13 @@ common.qualities,wild,بري,дикий,дикий,dziki,divoký,
 common.qualities,wrinkled,مجعد,морщинистый,зморшкуватий,pomarszczony,vrásčitý,vráskavý
 common.verbs,accept,يقبل,принять,прийняти,zaakceptować,přijmout,
 common.verbs,allow,يسمح,разрешить,дозволити,pozwolić,dovolit,
-common.verbs,avoid,يتجنب,избегать,уникати,unikać,vyhnout,
-common.verbs,borrow,يستعير,занять,позичити,pożyczyć,půjčit,
+common.verbs,avoid,يتجنب,избегать,уникати,unikać,vyhnout se,
+common.verbs,borrow,يستعير,занять,позичити,pożyczyć,půjčit si,
 common.verbs,burn,يحترق,гореть,горіти,płonąć,hořet,
 common.verbs,continue,يستمر,продолжать,продовжувати,kontynuować,pokračovat,
 common.verbs,decrease,ينقص,уменьшать,зменшувати,zmniejszać,snižovat,
 common.verbs,dig,يحفر,копать,копати,kopać,kopat,
-common.verbs,float,يطفو,плыть,плисти,unosić,plavat,
+common.verbs,float,يطفو,плыть,плисти,unosić się,plavat,
 common.verbs,fold,يطوي,складывать,складати,składać,skládat,
 common.verbs,forgive,يسامح,прощать,пробачати,wybaczać,odpustit,
 common.verbs,freeze,يتجمد,замерзать,замерзати,zamarzać,mrznout,

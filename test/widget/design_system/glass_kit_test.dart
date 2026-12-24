@@ -2,10 +2,13 @@ import 'package:flutter/semantics.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'package:future_os/app/localization/app_locales.dart';
 import 'package:future_os/core/widgets/glass_kit/glass_kit.dart';
 import 'package:future_os/features/flashcards/presentation/widgets/deck_cover.dart';
 
 Widget _host(Widget child, TextDirection dir) => MaterialApp(
+  localizationsDelegates: AppLocales.delegates,
+  supportedLocales: AppLocales.locales,
   home: Directionality(
     textDirection: dir,
     child: Scaffold(

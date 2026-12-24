@@ -6,7 +6,7 @@ world.common_01,attention,انتباه,arreta,athygli
 common.ideas,attitude,موقف,jarrera,viðhorf
 common.ideas,basis,أساس,oinarri,grunnur
 common.ideas,boundary,حد,muga,mörk
-study.verbs_daily,challenge,يتحدى,erronka,áskorun
+study.verbs_daily,challenge,تحدي,erronka,áskorun
 world.common_01,chance,فرصة,aukera,tækifæri
 study.media_news,comment,تعليق,iruzkin,athugasemd
 common.ideas,comparison,مقارنة,konparazio,samanburður
@@ -23,7 +23,7 @@ study.language_learning,dialect,لهجة,hizkera,mállýska
 home.house_rooms,diary,مذكرات,egunerokoa,dagbók
 common.ideas,direction,اتجاه,norabide,átt
 life.body_health,dose,جرعة,dosi,skammtur
-study.subjects,drama,المسرح,drama,leikrit
+study.subjects,drama,دراما,drama,leikrit
 study.media_news,editor,محرر,editore,ritstjóri
 study.phone_comm,emoji,رمز تعبيري,,
 study.computing,encryption,تشفير,enkriptatze,dulkóðun
@@ -47,7 +47,7 @@ study.business,headquarters,المقر الرئيسي,egoitza,höfuðstöðvar
 study.quantities,hectare,هكتار,hektarea,hektari
 common.ideas,heritage,تراث,ondare,arfleifð
 life.greetings_manners,honor,شرف,ohore,heiður
-world.common_01,human,بشري,,manneskja
+world.common_01,human,إنسان,,manneskja
 common.ideas,identity,هوية,identitate,sjálfsmynd
 common.ideas,impact,تأثير,eragin,áhrif
 study.quantities,inch,بوصة,hazbete,tomma
@@ -65,11 +65,11 @@ world.common_01,population,سكان,biztanleria,íbúafjöldi
 world.common_01,peace,سلام,bake,friður
 world.common_01,truth,حقيقة,egia,sannleikur
 world.common_01,risk,مخاطرة,arrisku,áhætta
-study.verbs_mind,reason,يستدل,arrazoi,ástæða
+study.verbs_mind,reason,سبب,arrazoi,ástæða
 world.common_01,region,منطقة,eskualde,svæði
 world.hotel_tourism,ruins,آثار,hondakinak,rústir
 study.office_tech,scanner,ماسح ضوئي,eskaner,skanni
-study.science_lab,solution,محلول,irtenbide,lausn
+study.science_lab,solution,محلول,disoluzio,lausn
 world.common_01,problem,مشكلة,arazo,vandamál
 world.common_01,technology,تكنولوجيا,teknologia,tækni
 study.science_lab,sample,عينة,lagin,sýni
@@ -93,7 +93,7 @@ common.ideas,trend,اتجاه عام,joera,þróun
 world.common_01,value,قيمة,balio,gildi
 common.ideas,vision,رؤية,ikuspegi,sýn
 world.common_01,wish,أمنية,nahi,ósk
-study.verbs_mind,worry,يقلق,kezka,áhyggjur
+study.verbs_mind,worry,قلق,kezka,áhyggjur
 home.tools_repair,workshop,ورشة,tailer,verkstæði
 life.body_health,neuron,عصبون,neurona,taugafruma
 world.environment,nucleus,نواة,nukleo,kjarni

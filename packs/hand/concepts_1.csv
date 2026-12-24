@@ -8,11 +8,11 @@ home.furniture,bookshelf,رف كتب,किताबों की अलमा�
 home.furniture,desk,مكتب,लिखने की मेज़
 home.furniture,drawer,درج,दराज़
 home.furniture,stool,مقعد بلا ظهر,स्टूल
-home.furniture,armchair,كرسي مريح,आरामकुर्सी
+home.furniture,armchair,كرسي بمسندين,आरामकुर्सी
 home.furniture,cabinet,خزانة,कैबिनेट
 home.furniture,shelf,رف,शेल्फ़
 home.furniture,dining table,طاولة طعام,खाने की मेज़
-home.furniture,coffee table,طاولة صغيرة,छोटी मेज़
+home.furniture,coffee table,طاولة قهوة,कॉफ़ी टेबल
 home.furniture,mirror,مرآة,आईना
 home.furniture,carpet,سجادة,कालीन
 home.furniture,curtain,ستارة,पर्दा
@@ -102,7 +102,7 @@ home.bedding_laundry,mattress,فراش,गद्दा
 home.bedding_laundry,quilt,لحاف,रज़ाई
 home.bedding_laundry,pillowcase,غطاء وسادة,तकिये का ग़िलाफ़
 home.bedding_laundry,duvet,لحاف سميك,मोटी रज़ाई
-home.bedding_laundry,detergent,منظف غسيل,कपड़े धोने का साबुन
+home.bedding_laundry,detergent,منظف غسيل,डिटर्जेंट
 home.bedding_laundry,washing machine,غسالة,वॉशिंग मशीन
 home.bedding_laundry,clothesline,حبل غسيل,कपड़े सुखाने की रस्सी
 home.bedding_laundry,clothes peg,مشبك غسيل,कपड़े का क्लिप
@@ -133,7 +133,7 @@ home.cooking_tools,tongs,ملقط,चिमटा
 home.cooking_tools,peeler,مقشرة,छीलने का औज़ार
 home.cooking_tools,baking tray,صينية خبز,बेकिंग ट्रे
 home.cooking_tools,lid,غطاء,ढक्कन
-home.cooking_tools,mortar and pestle,هاون,ओखली और मूसल
+home.cooking_tools,mortar and pestle,هاون ومدقة,ओखली और मूसल
 home.cooking_tools,oven mitt,قفاز فرن,ओवन के दस्ताने
 home.cooking_tools,blender,خلاط,ब्लेंडर
 home.cooking_tools,strainer,مصفاة صغيرة,चलनी
@@ -152,7 +152,7 @@ home.doors_windows,shutter,مصراع,खिड़की का पल्ला
 home.doors_windows,doorway,مدخل الباب,चौखट
 home.doors_windows,frame,إطار,चौखट
 home.doors_windows,screen door,باب شبكي,जाली का दरवाज़ा
-home.doors_windows,blinds,ستائر معدنية,ब्लाइंड्स
+home.doors_windows,blinds,ستائر شرائحية,ब्लाइंड्स
 home.doors_windows,peephole,عين سحرية,दरवाज़े की आँख
 home.doors_windows,latch,مزلاج,कुंडी
 home.doors_windows,knock,طرق,दस्तक
@@ -202,7 +202,7 @@ life.drinks,hot drink,مشروب ساخن,गरम पेय
 life.drinks,thirsty,عطشان,प्यासा
 life.dairy_bakery,bread,خبز,रोटी
 life.dairy_bakery,butter,زبدة,मक्खन
-life.dairy_bakery,cheese,جبن,पनीर
+life.dairy_bakery,cheese,جبن,चीज़
 life.dairy_bakery,yogurt,زبادي,दही
 life.dairy_bakery,cream,قشدة,मलाई
 life.dairy_bakery,cake,كعكة,केक
@@ -328,7 +328,7 @@ life.personal_care,toothbrush,فرشاة أسنان,टूथब्रश
 life.personal_care,toothpaste,معجون أسنان,टूथपेस्ट
 life.personal_care,towel,منشفة,तौलिया
 life.personal_care,comb,مشط,कंघी
-life.personal_care,razor,شفرة حلاقة,उस्तरा
+life.personal_care,razor,موس حلاقة,उस्तरा
 life.personal_care,perfume,عطر,इत्र
 life.personal_care,lotion,مرطب,लोशन
 life.personal_care,sunscreen,واقي شمس,सनस्क्रीन
@@ -377,7 +377,7 @@ life.personality,brave,شجاع,बहादुर
 life.personality,patient,صبور,धैर्यवान
 life.personality,polite,مهذب,विनम्र
 life.personality,generous,كريم,उदार
-life.personality,funny,مرح,मज़ाकिया
+life.personality,funny,مضحك,मज़ाकिया
 life.personality,smart,ذكي,चतुर
 life.personality,shy,خجول,शर्मीला
 life.personality,lazy,كسول,आलसी
@@ -446,7 +446,7 @@ life.shopping,open,مفتوح,खुला
 life.shopping,closed,مغلق,बंद
 life.hobbies,reading,قراءة,पढ़ना
 life.hobbies,drawing,رسم,चित्रकारी
-life.hobbies,painting,تلوين,रंगाई
+life.hobbies,painting,تلوين,चित्र बनाना
 life.hobbies,photography,تصوير,फ़ोटोग्राफ़ी
 life.hobbies,gardening,بستنة,बाग़वानी
 life.hobbies,cooking,طبخ,खाना पकाना
@@ -460,12 +460,12 @@ life.hobbies,collecting,جمع,संग्रह करना
 life.hobbies,knitting,حياكة,बुनाई
 life.hobbies,sewing,خياطة,सिलाई
 life.hobbies,writing,كتابة,लेखन
-life.hobbies,calligraphy,خط,सुलेख
+life.hobbies,calligraphy,فن الخط,सुलेख
 life.hobbies,travel,سفر,यात्रा
 life.hobbies,camping,تخييم,शिविर लगाना
 life.hobbies,football,كرة قدم,फ़ुटबॉल
 life.hobbies,cricket,كريكت,क्रिकेट
-life.hobbies,badminton,ريشة طائرة,बैडमिंटन
+life.hobbies,badminton,كرة الريشة,बैडमिंटन
 life.hobbies,volunteering,تطوع,स्वयंसेवा
 life.hobbies,learning,تعلم,सीखना
 life.kids_play,toy,لعبة,खिलौना
@@ -511,14 +511,14 @@ life.appearance,hat,قبعة,टोपी
 life.appearance,scarf,وشاح,दुपट्टा
 life.appearance,clean clothes,ملابس نظيفة,साफ़ कपड़े
 life.appearance,pale,شاحب,पीला चेहरा
-life.appearance,tanned,سمرة,सँवलाया हुआ
+life.appearance,tanned,مسمرّ البشرة,सँवलाया हुआ
 life.appearance,wrinkle,تجعيدة,झुर्री
 life.appearance,face,وجه,चेहरा
 life.appearance,height,طول القامة,क़द
 life.appearance,weight,وزن,वज़न
 life.senses,sight,بصر,दृष्टि
 life.senses,hearing,سمع,श्रवण
-life.senses,smell,شم,गंध
+life.senses,smell,شم,सूँघने की शक्ति
 life.senses,taste,ذوق,स्वाद
 life.senses,touch,لمس,स्पर्श
 life.senses,see,يرى,देखना
@@ -535,11 +535,11 @@ life.senses,rough,خشن,खुरदरा
 life.senses,smooth,أملس,चिकना
 life.senses,hot,ساخن,गरम
 life.senses,cold,بارد,ठंडा
-life.senses,fragrant,عطر,ख़ुशबूदार
+life.senses,fragrant,عطِر,ख़ुशबूदार
 life.senses,bright light,ضوء ساطع,तेज़ रोशनी
 life.senses,sound,صوت,आवाज़
 life.senses,color,لون,रंग
-life.senses,blurry,ضبابي,धुँधला
+life.senses,blurry,غير واضح,धुँधला
 study.subjects,mathematics,رياضيات,गणित
 study.subjects,science,علوم,विज्ञान
 study.subjects,physics,فيزياء,भौतिकी
@@ -669,7 +669,7 @@ study.adverbs,rarely,نادراً,शायद ही कभी
 study.adverbs,now,الآن,अब
 study.adverbs,soon,قريباً,जल्द ही
 study.adverbs,already,بالفعل,पहले से
-study.adverbs,yet,بعد,अभी तक
+study.adverbs,yet,حتى الآن,अभी तक
 study.adverbs,again,مرة أخرى,फिर से
 study.adverbs,together,معاً,साथ में
 study.adverbs,quickly,بسرعة,जल्दी से
@@ -733,7 +733,7 @@ study.verbs_motion,fly,يطير,उड़ना
 study.verbs_motion,swim,يسبح,तैरना
 study.verbs_motion,ride,يركب,सवारी करना
 study.verbs_motion,drive,يقود,चलाना
-study.verbs_motion,carry,يحمل,उठाना
+study.verbs_motion,carry,يحمل,उठाकर ले जाना
 study.verbs_motion,push,يدفع,धक्का देना
 study.verbs_motion,pull,يسحب,खींचना
 study.verbs_mind,think,يفكر,सोचना
@@ -752,7 +752,7 @@ study.verbs_mind,hope,يأمل,आशा करना
 study.verbs_mind,want,يريد,चाहना
 study.verbs_mind,need,يحتاج,ज़रूरत होना
 study.verbs_mind,like,يحب,पसंद करना
-study.verbs_mind,prefer,يفضل,पसंद करना
+study.verbs_mind,prefer,يفضل,अधिक पसंद करना
 study.verbs_mind,choose,يختار,चुनना
 study.verbs_mind,agree,يوافق,सहमत होना
 study.verbs_mind,disagree,يخالف,असहमत होना
@@ -797,7 +797,7 @@ study.documents,copy,نسخة,प्रतिलिपि
 study.documents,original,أصل,मूल प्रति
 study.documents,application form,طلب,आवेदन पत्र
 study.documents,address,عنوان,पता
-study.documents,year of birth,تاريخ الميلاد,जन्म तिथि
+study.documents,year of birth,سنة الميلاد,जन्म वर्ष
 study.documents,name,اسم,नाम
 study.documents,page,صفحة,पृष्ठ
 study.documents,folder,ملف ورقي,फ़ाइल
@@ -858,7 +858,7 @@ study.language_learning,advanced,متقدم,उन्नत
 study.language_learning,memorize,يحفظ,रटना
 study.language_learning,review,يراجع,दोहराना
 study.exams_study,exam,امتحان,परीक्षा
-study.exams_study,test,اختبار,जाँच
+study.exams_study,test,اختبار,लघु परीक्षा
 study.exams_study,grade,درجة,अंक
 study.exams_study,pass,ينجح,उत्तीर्ण होना
 study.exams_study,fail,يرسب,अनुत्तीर्ण होना
@@ -884,7 +884,7 @@ study.exams_study,concentrate,يركز في الدراسة,पढ़ाई म�
 study.quantities,a lot,كثير,बहुत
 study.quantities,a little,قليل,थोड़ा
 study.quantities,many,عديد,कई
-study.quantities,few,قلة,कुछ
+study.quantities,few,بضعة,कुछ
 study.quantities,some,بعض,कुछ
 study.quantities,all,كل,सब
 study.quantities,none,لا شيء,कोई नहीं
@@ -942,7 +942,7 @@ study.calendar,second,ثانية,सेकंड
 study.calendar,noon,ظهر,दोपहर
 study.calendar,midnight,منتصف الليل,आधी रात
 study.calendar,calendar,تقويم,कैलेंडर
-study.calendar,day of the month,تاريخ اليوم,तारीख़
+study.calendar,day of the month,يوم الشهر,तारीख़
 study.calendar,holiday,إجازة,छुट्टी
 study.calendar,Ramadan,رمضان,रमज़ान
 study.calendar,Eid,عيد,ईद
@@ -1157,7 +1157,7 @@ world.vehicles,taxi,سيارة أجرة,टैक्सी
 world.vehicles,tram,ترام,ट्राम
 world.vehicles,metro,مترو,मेट्रो
 world.vehicles,helicopter,مروحية,हेलीकॉप्टर
-world.vehicles,ambulance car,إسعاف,रोगी वाहन
+world.vehicles,ambulance car,سيارة إسعاف,रोगी वाहन
 world.vehicles,tractor,جرار زراعي,ट्रैक्टर
 world.vehicles,scooter,سكوتر,स्कूटर
 world.vehicles,rickshaw,ريكشا,रिक्शा
@@ -1176,13 +1176,13 @@ world.airport,ticket,تذكرة,टिकट
 world.airport,boarding pass,بطاقة صعود,बोर्डिंग पास
 world.airport,luggage,أمتعة,सामान
 world.airport,suitcase,حقيبة سفر,सूटकेस
-world.airport,passport control,ختم الجوازات,पासपोर्ट जाँच
+world.airport,passport control,مراقبة الجوازات,पासपोर्ट जाँच
 world.airport,customs,جمارك,सीमा शुल्क
 world.airport,gate,بوابة الصعود,गेट
 world.airport,runway,مدرج,हवाई पट्टी
 world.airport,pilot,طيار,पायलट
 world.airport,passenger,راكب,यात्री
-world.airport,departure,إقلاع,प्रस्थान
+world.airport,departure,مغادرة,प्रस्थान
 world.airport,arrival,وصول,आगमन
 world.airport,delay,تأخير,देरी
 world.airport,check-in,تسجيل الوصول,चेक-इन
@@ -1205,7 +1205,7 @@ world.hotel_tourism,guide,مرشد سياحي,गाइड
 world.hotel_tourism,tour,جولة,भ्रमण
 world.hotel_tourism,souvenir,تذكار,यादगार वस्तु
 world.hotel_tourism,postcard,بطاقة بريدية,पोस्टकार्ड
-world.hotel_tourism,sightseeing,معالم سياحية,दर्शनीय स्थल
+world.hotel_tourism,sightseeing,مشاهدة المعالم السياحية,दर्शनीय स्थलों का भ्रमण
 world.hotel_tourism,camera,كاميرا سياحية,कैमरा
 world.hotel_tourism,map,خريطة سياحية,पर्यटन नक्शा
 world.hotel_tourism,vacation,عطلة,छुट्टियाँ
@@ -1221,7 +1221,7 @@ world.sports_fitness,exercise,تمرين,व्यायाम
 world.sports_fitness,run,ركض,दौड़ लगाना
 world.sports_fitness,walk,مشي,सैर
 world.sports_fitness,stretch,تمدد,खिंचाव
-world.sports_fitness,push-up,ضغط,दंड-बैठक
+world.sports_fitness,push-up,تمرين الضغط,दंड-बैठक
 world.sports_fitness,sit-up,تمرين بطن,पेट का व्यायाम
 world.sports_fitness,yoga,يوغا,योग
 world.sports_fitness,gym,صالة رياضية,व्यायामशाला
@@ -1240,7 +1240,7 @@ world.sports_fitness,wrestling,مصارعة,कुश्ती
 world.sports_fitness,archery,رماية بالقوس,तीरंदाज़ी
 world.sports_fitness,jogging,هرولة,हल्की दौड़
 world.sports_fitness,sweat,عرق,पसीना
-world.sports_fitness,warm up,يسخن,वार्म-अप करना
+world.sports_fitness,warm up,يقوم بالإحماء,वार्म-अप करना
 world.sports_fitness,fit,لائق بدنياً,तंदुरुस्त
 world.professions,doctor,طبيب,डॉक्टर
 world.professions,teacher,مدرس,अध्यापक
@@ -1284,7 +1284,7 @@ world.workplace_tools,helmet,خوذة,हेलमेट
 world.workplace_tools,gloves,قفازات,दस्ताने
 world.workplace_tools,safety glasses,نظارات واقية,सुरक्षा चश्मा
 world.workplace_tools,uniform,زي موحد,वर्दी
-world.workplace_tools,badge,شارة,पहचान पत्र
+world.workplace_tools,badge,شارة,बिल्ला
 world.workplace_tools,forklift,رافعة شوكية,फ़ोर्कलिफ़्ट
 world.workplace_tools,crane,رافعة,क्रेन
 world.workplace_tools,bulldozer,جرافة,बुलडोज़र
@@ -1351,7 +1351,7 @@ world.shapes_sizes,huge,ضخم,विशाल
 world.shapes_sizes,tiny,دقيق الحجم,नन्हा
 world.shapes_sizes,wide,عريض,चौड़ा
 world.shapes_sizes,narrow,ضيق,तंग
-world.shapes_sizes,long,طويل المدى,लंबा
+world.shapes_sizes,long,طويل,लंबा
 world.shapes_sizes,thick,سميك,मोटा
 world.shapes_sizes,thin layer,رقيق,पतला
 world.shapes_sizes,flat,مسطح,समतल
@@ -1392,7 +1392,7 @@ world.wild_animals,elephant,فيل,हाथी
 world.wild_animals,bear,دب,भालू
 world.wild_animals,wolf,ذئب,भेड़िया
 world.wild_animals,fox,ثعلب,लोमड़ी
-world.wild_animals,deer,غزال,हिरन
+world.wild_animals,deer,أيل,हिरन
 world.wild_animals,monkey,قرد,बंदर
 world.wild_animals,giraffe,زرافة,जिराफ़
 world.wild_animals,zebra,حمار وحشي,ज़ेबरा
@@ -1416,7 +1416,7 @@ world.farm_pets,donkey,حمار,गधा
 world.farm_pets,cow farm,بقرة حلوب,दुधारू गाय
 world.farm_pets,buffalo,جاموس,भैंस
 world.farm_pets,goat farm,عنزة,बकरी
-world.farm_pets,sheep farm,خروف,मेमना
+world.farm_pets,sheep farm,خروف,भेड़
 world.farm_pets,rooster,ديك,मुर्ग़ा
 world.farm_pets,duck,بطة,बत्तख़
 world.farm_pets,goose,إوزة,हंस
@@ -1451,7 +1451,7 @@ world.birds_insects,spider,عنكبوت,मकड़ी
 world.birds_insects,beetle,خنفساء,भृंग
 world.birds_insects,grasshopper,جندب,टिड्डा
 world.birds_insects,dragonfly,يعسوب,ड्रैगनफ़्लाई
-world.birds_insects,ladybug,دعسوقة,गुबरैला
+world.birds_insects,ladybug,دعسوقة,लाल धब्बेदार भृंग
 world.birds_insects,wing,جناح,पंख
 world.birds_insects,nest,عش,घोंसला
 world.birds_insects,feather,ريشة,पर

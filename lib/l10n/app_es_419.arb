@@ -60,5 +60,20 @@
   "whatsNewCareBody": "En Configuración encontrarás una nueva sección de almacenamiento para eliminar imágenes y una guía de batería para la marca de tu teléfono.",
   "autoBackupCheckFailed": "En la revisión del {date} no se pudo abrir la última copia de seguridad. Guarda una copia manualmente desde Configuración.",
   "studySessionSettings": "Configuración de la sesión",
-  "starterBrowseHint": "Agrega un mazo con un toque y empieza a estudiar"
+  "starterBrowseHint": "Agrega un mazo con un toque y empieza a estudiar",
+  "exerciseFillBlank": "Elige la palabra que encaja en el espacio en blanco.",
+  "learnAddToStudy": "Agregar al estudio",
+  "learnNoVoice": "Este dispositivo no tiene voz para {language}, así que no hay nada que reproducir. Puedes agregar voces en los ajustes del dispositivo.",
+  "learnChallengeIntro": "Una mezcla corta de lo que estás aprendiendo. Cambia cada día y toma unos minutos.",
+  "gameNeedCards": "Agrega al menos 4 tarjetas para jugar a este juego.",
+  "gameNeedSentences": "Agrega al menos 4 tarjetas cuyo ejemplo contenga la palabra para jugar a este juego.",
+  "tasksAddNewButton": "Agregar nueva tarea",
+  "readingAddText": "Agregar texto",
+  "whatsNewOrderBody": "En un mazo elige Ordenar › Mi orden; luego mantén presionado el control de arrastre y arrastra.",
+  "faqReadingA": "Abre «Práctica de lectura» y pega un texto o importa un archivo. Toca el texto para escucharlo. Mantén presionada una palabra o frase para guardarla como tarjeta. También puedes escuchar sonidos de la naturaleza mientras lees.",
+  "learnWhoSaidIt": "¿Quién dijo esto?",
+  "learnWhoSaidItHint": "Escucha todo el diálogo, luego vuelve a oír una frase y elige quién la dijo.",
+  "learnLeechIntro": "Estos elementos no paraban de escaparse, así que la ruta diaria dejó de preguntarlos de la misma manera. Aquí cada uno vuelve primero entero, y la pregunta viene después. No se borra nada, y todo lo que trabajes o devuelvas regresa a la ruta con su historial intacto.",
+  "learnLeechSuspended": "Los que dejaste a un lado",
+  "reminderLessonBody": "Una lección corta cuando te convenga hoy."
 }

@@ -36,7 +36,7 @@ LANG['sr'] = """001 Како се зове та зграда
 030 Можете ли ми то написати
 031 Можете ли да поновите спорије
 032 Како се овде каже хвала
-033 Јако ме боли леђа
+033 Јако ме боле леђа
 034 Боли кад се крећем
 035 Кијам цео дан
 036 Осећам велики умор
@@ -74,7 +74,7 @@ LANG['sr'] = """001 Како се зове та зграда
 068 Јавићу ти поруком
 069 Батерија мог телефона је слаба
 070 Екран се замрзнуо
-071 Како да поништим лозинку
+071 Како да ресетујем лозинку
 072 Звук не ради
 073 Можете ли да поново покренете рачунар
 074 Не могу да отворим датотеку
@@ -316,7 +316,7 @@ LANG['fil'] = """001 Ano ang pangalan ng gusaling iyon
 070 Nag-freeze ang screen
 071 Paano i-reset ang password
 072 Hindi gumagana ang tunog
-073 Pwede bang i-restart ang computer
+073 Pwede bang i-restart ang kompyuter
 074 Hindi ko mabuksan ang file
 075 Pakilagyan ng update ang software
 076 Napakabagal ng koneksyon

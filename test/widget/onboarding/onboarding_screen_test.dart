@@ -30,14 +30,15 @@ void main() {
       expect(find.bySemanticsLabel(l10n.onboardStep(1, 4)), findsOneWidget);
       // The likely languages are on the first screen (the full searchable list
       // comes on the language step), at most LanguageChips.max of them.
-      final chips = suggested(null);
+      // The widget suggests from the chosen language, so ask it the same way.
+      final chips = suggested(tag);
       expect(chips.length, LanguageChips.max);
       for (final lang in chips) {
         expect(find.byKey(ValueKey('chip-lang-${lang.tag}')), findsOneWidget, reason: lang.tag);
       }
-      for (final name in ['العربية', 'English']) {
-        expect(find.text(name), findsOneWidget, reason: name);
-      }
+      expect(find.text('العربية'), findsOneWidget);
+      // One English chip, whichever variety the phone or the choice brought.
+      expect(find.textContaining('English'), findsOneWidget);
 
       await tester.tap(find.byKey(const ValueKey('onboard-next')));
       await settle(tester);
@@ -89,6 +90,9 @@ void main() {
       await tester.tap(find.byKey(const ValueKey('onboard-next')));
       await settle(tester);
     }
+    // The English varieties pushed Arabic below the fold; scroll to it.
+    await tester.ensureVisible(find.byKey(const ValueKey('lang-ar')));
+    await settle(tester);
     await tester.tap(find.byKey(const ValueKey('lang-ar')));
     await settle(tester);
     expect(containerOf(tester, OnboardingScreen).read(settingsProvider).localeTag, 'ar');

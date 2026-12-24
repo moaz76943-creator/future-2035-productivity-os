@@ -101,7 +101,7 @@ home.bedding_laundry,bed sheet,простирадло
 home.bedding_laundry,mattress,матрац
 home.bedding_laundry,quilt,стьобана ковдра
 home.bedding_laundry,pillowcase,наволочка
-home.bedding_laundry,duvet,пуховик-ковдра
+home.bedding_laundry,duvet,пухова ковдра
 home.bedding_laundry,detergent,пральний порошок
 home.bedding_laundry,washing machine,пральна машина
 home.bedding_laundry,clothesline,мотузка для білизни
@@ -133,7 +133,7 @@ home.cooking_tools,tongs,кухонні щипці
 home.cooking_tools,peeler,овочечистка
 home.cooking_tools,baking tray,деко
 home.cooking_tools,lid,кришка
-home.cooking_tools,mortar and pestle,ступка
+home.cooking_tools,mortar and pestle,ступка і товкач
 home.cooking_tools,oven mitt,прихватка
 home.cooking_tools,blender,блендер
 home.cooking_tools,strainer,ситечко
@@ -191,7 +191,7 @@ life.drinks,milkshake,молочний коктейль
 life.drinks,green tea,зелений чай
 life.drinks,mint tea,м'ятний чай
 life.drinks,hot chocolate,гарячий шоколад
-life.drinks,buttermilk,пахта
+life.drinks,buttermilk,маслянка
 life.drinks,yogurt drink,йогуртовий напій
 life.drinks,coconut water,кокосова вода
 life.drinks,pomegranate juice,гранатовий сік
@@ -707,7 +707,7 @@ study.prepositions,before,до того як
 study.prepositions,after,після
 study.prepositions,during,під час
 study.prepositions,until,доки
-study.prepositions,across,навпроти
+study.prepositions,across,через
 study.prepositions,through,крізь
 study.prepositions,towards,назустріч
 study.prepositions,around,навколо
@@ -880,7 +880,7 @@ study.exams_study,university,університет
 study.exams_study,school,школа
 study.exams_study,research,дослідження
 study.exams_study,knowledge,знання
-study.exams_study,concentrate,зосередженість
+study.exams_study,concentrate,зосереджуватися
 study.quantities,a lot,багато
 study.quantities,a little,трохи
 study.quantities,many,численні
@@ -1139,7 +1139,7 @@ world.buildings_places,stadium,стадіон
 world.buildings_places,factory,фабрика
 world.buildings_places,bakery,пекарня на розі
 world.buildings_places,pharmacy,місцева аптека
-world.buildings_places,university,університетське містечко
+world.buildings_places,university,університет як заклад
 world.buildings_places,bridge,міст
 world.buildings_places,tower,вежа
 world.buildings_places,castle,замок
@@ -1157,7 +1157,7 @@ world.vehicles,taxi,таксі
 world.vehicles,tram,трамвай
 world.vehicles,metro,метро
 world.vehicles,helicopter,вертоліт
-world.vehicles,ambulance car,автомобіль швидкої
+world.vehicles,ambulance car,автомобіль швидкої допомоги
 world.vehicles,tractor,сільськогосподарський трактор
 world.vehicles,scooter,самокат
 world.vehicles,rickshaw,рикша
@@ -1205,7 +1205,7 @@ world.hotel_tourism,guide,гід
 world.hotel_tourism,tour,екскурсія
 world.hotel_tourism,souvenir,сувенір
 world.hotel_tourism,postcard,листівка
-world.hotel_tourism,sightseeing,визначні місця
+world.hotel_tourism,sightseeing,огляд визначних місць
 world.hotel_tourism,camera,камера для подорожей
 world.hotel_tourism,map,мапа міста
 world.hotel_tourism,vacation,відпустка
@@ -1468,7 +1468,7 @@ world.sea_life,crab animal,морський краб
 world.sea_life,lobster,омар
 world.sea_life,seal,тюлень
 world.sea_life,turtle sea,морська черепаха
-world.sea_life,clam,молюск
+world.sea_life,clam,їстівний молюск
 world.sea_life,seaweed,водорість
 world.sea_life,fin,плавець
 world.sea_life,scales,луска
@@ -1541,7 +1541,7 @@ study.verbs_daily,eat,їсти
 study.verbs_daily,drink,пити
 study.verbs_daily,sleep,спати
 study.verbs_daily,wake up,прокидатися
-study.verbs_daily,wear,одягати
+study.verbs_daily,wear,носити
 study.verbs_daily,open,відчиняти
 study.verbs_daily,close,зачиняти
 study.verbs_daily,buy,купувати покупки
@@ -1597,7 +1597,7 @@ life.produce,green chili,зелений перець чилі
 life.spices_grains,oil,олія
 life.spices_grains,salt,сіль
 life.spices_grains,black pepper,чорний перець
-life.spices_grains,cumin,кмин
+life.spices_grains,cumin,зіра
 life.spices_grains,turmeric,куркума
 life.spices_grains,cinnamon,кориця
 life.spices_grains,cardamom,кардамон
@@ -1605,7 +1605,7 @@ life.spices_grains,clove,гвоздика
 life.spices_grains,vinegar,оцет
 life.spices_grains,lentils,сочевиця
 life.spices_grains,chickpeas,нут
-life.spices_grains,oats,вівсянка
+life.spices_grains,oats,овес
 life.spices_grains,semolina,манна крупа
 life.spices_grains,yeast,дріжджі
 life.spices_grains,baking powder,розпушувач
@@ -1638,7 +1638,7 @@ life.clothing,cap,кепка
 life.clothing,raincoat,дощовик
 life.clothing,gloves clothing,зимові рукавички
 life.clothing,umbrella,парасолька
-life.clothing,uniform clothing,робочий одяг
+life.clothing,uniform clothing,формений одяг
 home.furniture,sofa bed,диван-ліжко
 home.furniture,bunk bed,двоярусне ліжко
 home.furniture,dressing table,туалетний столик
@@ -1770,7 +1770,7 @@ life.medical,eye drops,очні краплі
 life.medical,cough syrup,сироп від кашлю
 life.medical,painkiller,знеболювальне
 life.medical,ointment,мазь
-life.medical,wheelchair,інвалідний візок
+life.medical,wheelchair,крісло колісне
 life.medical,crutches,милиці
 life.medical,health,здоров'я
 life.medical,rest,спокій для відновлення
@@ -1803,7 +1803,7 @@ life.hobbies,ludo,лудо
 life.hobbies,jigsaw,пазл
 life.hobbies,embroidery,вишивання
 life.hobbies,pottery,гончарство
-life.hobbies,woodwork,різьба по дереву
+life.hobbies,woodwork,робота з деревом
 life.hobbies,storytelling,розповідання історій
 life.hobbies,learning languages,вивчення мов
 life.hobbies,memorizing,заучування напам'ять

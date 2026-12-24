@@ -1,10 +1,10 @@
 branch,en,ar,id,nb,ca,sk,fil
-home.bedding_laundry,bed cover,غطاء سرير,sprei,sengetrekk,cobrellit,prikrývka na posteľ,takip sa kama
-home.bedding_laundry,bed linen,مفروشات السرير,seprai,sengetøy,roba de llit,,
+home.bedding_laundry,bed cover,غطاء سرير,penutup tempat tidur,sengeteppe,cobrellit,prikrývka na posteľ,takip sa kama
+home.bedding_laundry,bed linen,مفروشات السرير,linen tempat tidur,sengetøy,roba de llit,,
 home.bedding_laundry,bed sheet,شرشف,,laken,llençol,plachta,
 home.bedding_laundry,clothesline,حبل غسيل,tali jemuran,,estenedor,šnúra na bielizeň,sampayan
 home.bedding_laundry,dryer,مجفف,pengering,tørketrommel,assecadora,,
-home.bedding_laundry,duvet,لحاف سميك,selimut,dyne,nòrdic,,kumot na makapal
+home.bedding_laundry,duvet,لحاف سميك,selimut tebal,dyne,nòrdic,,kumot na makapal
 home.bedding_laundry,fabric softener,منعم أقمشة,,tøymykner,suavitzant,,
 home.bedding_laundry,ironing board,طاولة كي,meja setrika,strykebrett,taula de planxar,,
 home.bedding_laundry,mattress,فراش,kasur,madrass,matalàs,matrac,
@@ -21,13 +21,13 @@ home.cooking_tools,kettle,غلاية,ketel,vannkoker,bullidor,,
 home.cooking_tools,lid,غطاء,tutup,lokk,tapa,,takip
 home.cooking_tools,measuring cup,كوب قياس,gelas ukur,målebeger,got mesurador,,panukat na tasa
 home.cooking_tools,mixing bowl,وعاء الخلط,mangkuk adonan,,bol de barrejar,miska na miešanie,
-home.cooking_tools,mortar and pestle,هاون,lesung dan alu,morter,morter,,
+home.cooking_tools,mortar and pestle,هاون ومدقة,lesung dan alu,morter og støter,morter i mà de morter,,
 home.cooking_tools,oven mitt,قفاز الفرن,sarung tangan oven,,manyopla de forn,,guwantes sa hurno
 home.cooking_tools,pot,قدر,panci,gryte,olla,hrniec,
 home.cooking_tools,pressure cooker,قدر ضغط,,trykkoker,olla a pressió,tlakový hrniec,pressure cooker
 home.cooking_tools,rolling pin,شوبك,rolling pin,kjevle,corró,,
 home.cooking_tools,sieve,منخل,,,,,
-home.cooking_tools,strainer,مصفاة صغيرة,saringan,,escorredor,,
+home.cooking_tools,strainer,مصفاة صغيرة,saringan,,colador,,
 home.cooking_tools,tongs,ملقط,penjepit makanan,tang,pinces,kliešte,sipit
 home.cooking_tools,whisk,مخفقة,,visp,batedor,,
 home.cooking_tools,wok,مقلاة صينية,wajan cekung,wok,wok,,kawali na malalim
@@ -36,18 +36,18 @@ home.decor_light,candle,شمعة,lilin,,espelma,sviečka,kandila
 home.decor_light,dim,خافت,redup,svak,tènue,,malabo
 home.decor_light,flower pot,أصيص,pot bunga,blomsterpotte,test de flors,,paso ng halaman
 home.decor_light,lamp,مصباح,lampu,lampe,llum,lampa,
-home.decor_light,lantern,فانوس,lentera,lykt,llanterna,,parol
+home.decor_light,lantern,فانوس,lentera,lykt,llanterna,,farol
 home.decor_light,light bulb,لمبة,bola lampu,lyspære,bombeta,žiarovka,bombilya
 home.decor_light,night light,مصباح ليلي,lampu malam,nattlys,llum de nit,nočné svetlo,ilaw sa gabi
 home.decor_light,ornament,زينة,hiasan,pynt,adorn,ozdoba,palamuti
 home.decor_light,picture frame,إطار صورة,bingkai foto,bilderamme,marc de foto,,balangkas ng larawan
 home.decor_light,rug,بساط,karpet,teppe,catifa,koberec,
-home.decor_light,shade,غطاء مصباح,kap lampu,lampeskjerm,pantalla,,lilim
+home.decor_light,shade,غطاء مصباح,kap lampu,lampeskjerm,pantalla,,takip ng lampara
 home.decor_light,shadow,ظل,bayangan,skygge,ombra,tieň,anino
 home.decor_light,sunlight,ضوء الشمس,sinar matahari,sollys,llum solar,slnečné svetlo,sikat ng araw
 home.decor_light,vase,مزهرية,vas,vase,gerro,váza,
 home.decor_light,wallpaper,ورق جدران,wallpaper,tapet,paper pintat,,wallpaper
-home.doors_windows,blinds,ستائر معدنية,,persienner,persianes,žalúzie,
+home.doors_windows,blinds,ستائر شرائحية,,persienner,persianes,žalúzie,
 home.doors_windows,curtain rod,عمود ستارة,rel gorden,,barra de cortina,,baras ng kurtina
 home.doors_windows,doorbell,جرس الباب,bel pintu,dørklokke,timbre,zvonček,kampanilya ng pinto
 home.doors_windows,doorway,مدخل الباب,ambang pintu,døråpning,entrada,vchod,pintuan

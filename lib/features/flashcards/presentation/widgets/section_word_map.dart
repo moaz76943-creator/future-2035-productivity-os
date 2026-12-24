@@ -1,7 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../application/section_edits_provider.dart';
-import '../../data/word_packs.dart';
+import '../../../languages/domain/language_codes.dart';
 import '../../sections/section_assign.dart';
 import 'word_packs_sheet.dart' show wordPackSourceProvider;
 
@@ -12,7 +12,7 @@ final sectionWordMapProvider = FutureProvider.family<Map<String, String>, String
   if (lang.trim().isEmpty) return const {};
   try {
     final tax = await ref.watch(taxonomyProvider.future);
-    final pack = await ref.read(wordPackSourceProvider).load(packCode(lang));
+    final pack = await ref.read(wordPackSourceProvider).load(legacyPackCode(lang));
     return sectionByWord(pack, tax);
   } on Object {
     return const {};

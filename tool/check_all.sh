@@ -23,6 +23,10 @@ if [ -f "tool/check_parts.py" ]; then
   python3 tool/check_parts.py
 fi
 
+if [ -f "tool/check_undefined_receivers.py" ]; then
+  python3 tool/check_undefined_receivers.py
+fi
+
 if command -v flutter >/dev/null 2>&1; then
   flutter gen-l10n
 fi
@@ -53,6 +57,10 @@ fi
 
 if [ -f "tool/check_vocab_rules.py" ]; then
   python3 tool/check_vocab_rules.py
+fi
+
+if [ -f "tool/check_exercise_grading.py" ]; then
+  python3 tool/check_exercise_grading.py
 fi
 
 echo "ALL_GUARDRAILS_PASSED"

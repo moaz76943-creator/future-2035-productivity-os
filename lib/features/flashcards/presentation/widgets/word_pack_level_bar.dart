@@ -1,6 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../../../core/design_system/app_theme.dart';
 import '../../../../core/design_system/components/luminous_choice_chip.dart';
 import '../../../../core/design_system/tokens.dart';
 
@@ -64,49 +63,3 @@ class WordPackLevelBar extends StatelessWidget {
   );
 }
 
-/// Pinch-to-zoom preview dialog for shared concept WebP illustrations.
-Future<void> showConceptMediaPreview(
-  BuildContext context, {
-  required String title,
-  required String imageUrl,
-}) => showDialog<void>(
-  context: context,
-  builder: (ctx) => Dialog(
-    backgroundColor: ctx.lux.surface,
-    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(Radii.md)),
-    child: Padding(
-      padding: const EdgeInsets.all(Space.md),
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Row(
-            children: [
-              Expanded(
-                child: Text(title, style: ctx.text.titleLarge, overflow: TextOverflow.ellipsis),
-              ),
-              IconButton(
-                onPressed: () => Navigator.of(ctx).pop(),
-                icon: const Icon(Icons.close_rounded),
-              ),
-            ],
-          ),
-          const SizedBox(height: Space.sm),
-          SizedBox(
-            height: 280,
-            width: double.infinity,
-            child: InteractiveViewer(
-              minScale: 1,
-              maxScale: 4,
-              child: Image.network(
-                imageUrl,
-                fit: BoxFit.contain,
-                errorBuilder: (_, _, _) =>
-                    const Center(child: Icon(Icons.broken_image_outlined, size: 48)),
-              ),
-            ),
-          ),
-        ],
-      ),
-    ),
-  ),
-);

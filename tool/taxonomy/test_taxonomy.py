@@ -98,6 +98,35 @@ class TaxonomyTest(unittest.TestCase):
                 names_new.main()
             self.assertEqual(json.loads(path.read_text(encoding='utf-8')), names)
 
+    def test_title_refresh_refuses_a_language_it_has_never_heard_of(self):
+        # ceb, nn, pa_Arab and tg shipped English titles because the refresh
+        # only walked files that already existed.  It reads the registry now
+        # and writes nothing while a language is missing.
+        import shutil
+        import tempfile
+        from unittest.mock import patch
+        import names_new
+
+        with tempfile.TemporaryDirectory() as folder:
+            here = Path(folder) / 'tool/taxonomy'
+            assets = Path(folder) / 'assets/taxonomy'
+            (assets / 'names').mkdir(parents=True)
+            here.mkdir(parents=True)
+            (Path(folder) / 'lib/l10n').mkdir(parents=True)
+            shutil.copy(Path(HERE) / 'sections.json', here)
+            shutil.copy(Path(HERE) / '../../assets/taxonomy/phrases.json', assets)
+            (Path(folder) / 'lib/l10n/languages.json').write_text(
+                json.dumps([{'code': 'es'}, {'code': 'ceb'}, {'code': 'en'},
+                            {'code': 'en_GB', 'base': 'en'}]), encoding='utf-8')
+            path = assets / 'names/es.json'
+            path.write_text(json.dumps({key: 'Texto' for key in titles()}), encoding='utf-8')
+            before = path.read_bytes()
+            with patch.object(names_new, 'HERE', str(here)):
+                with self.assertRaises(SystemExit) as caught:
+                    names_new.main()
+            self.assertIn('no title file for ceb', str(caught.exception))
+            self.assertEqual(path.read_bytes(), before)
+
     def test_assets_match_tool_output(self):
         for f in ('sections.json', 'alias.json'):
             a = Path(f'{HERE}/{f}').read_text(encoding='utf-8')

@@ -7,6 +7,7 @@ import 'package:flutter/services.dart' show rootBundle;
 import 'package:http/http.dart' as http;
 import 'package:path_provider/path_provider.dart';
 
+import '../../../core/text/pronunciation_guard.dart';
 import '../sections/pack_regroup.dart';
 import '../sections/taxonomy.dart';
 import 'word_packs.dart';
@@ -69,7 +70,9 @@ class GithubWordPacks implements WordPackSource {
   Future<WordPack> load(String code) async {
     _validate(code);
     if (_cache[code] case final p?) return p;
-    final saved = await _readSaved(code);
+    final raw = await _readSaved(code);
+    final saved = raw == null ? null : bodyWithoutPronunciation(raw);
+    if (saved != null && saved != raw) await _save(code, saved);
     if (saved != null) {
       try {
         final parsed = await _parse(saved, code);
@@ -95,8 +98,9 @@ class GithubWordPacks implements WordPackSource {
 
   Future<WordPack> _download(String code) async {
     _validate(code);
-    final body = await _fetch(code);
-    if (body == null) return const WordPack(names: {}, items: {});
+    final fetched = await _fetch(code);
+    if (fetched == null) return const WordPack(names: {}, items: {});
+    final body = bodyWithoutPronunciation(fetched);
     final pack = await _parse(body, code);
     // An empty or malformed refresh must never replace a usable offline copy.
     if (pack.items.isEmpty) return _cache[code] ?? pack;
@@ -112,7 +116,9 @@ class GithubWordPacks implements WordPackSource {
     if (load == null) return pack;
     try {
       final t = _tax ??= await load();
-      final names = code == 'en' ? null : await sectionNames?.call(packCode(code));
+      // `code` is already a legacy pack code, and the topic-title file of a
+      // base language carries the same name (zh_Hant included).
+      final names = code == 'en' ? null : await sectionNames?.call(code);
       return pack.regrouped(
         t,
         english: code == 'en',

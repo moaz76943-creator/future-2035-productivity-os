@@ -9,7 +9,7 @@ study.polite_phrases,please advise,,,pyydän neuvomaan,mohon informasinya,,क�
 study.polite_phrases,please feel free to reach out,,bátran keressen,ota rohkeasti yhteyttä,jangan ragu menghubungi saya,,बेझिझक संपर्क करें,,,,নির্দ্বিধায় যোগাযোগ করুন,jangan segan menghubungi saya
 study.polite_phrases,please go ahead,,"kérem, nyugodtan",ole hyvä ja jatka,silakan lanjutkan,,कृपया आगे बढ़ें,,,,দয়া করে এগিয়ে যান,sila teruskan
 study.polite_phrases,please let me know,,,,tolong kabari saya,,कृपया मुझे बताइए,,,,,sila beritahu saya
-common.ideas,pleasure,,,,kesenangan,,,ความสุขใจ,لذت,,,
+common.ideas,pleasure,,,,kesenangan,,,ความเพลิดเพลิน,لذت,,,
 study.language_learning,plural,,többes szám,monikko,jamak,số nhiều,,,,,বহুবচন,jamak
 study.math,positive number,,pozitív szám,positiivinen luku,bilangan positif,số dương,,,,,ধনাত্মক সংখ্যা,nombor positif
 common.ideas,possibility,,,,kemungkinan,,,ความเป็นไปได้,امکان,,সম্ভাবনা,kemungkinan
@@ -37,7 +37,7 @@ study.adjectives,rapid,,,,pesat,,,,,,দ্রুতগতির,pesat
 study.math,ratio,,arány,,rasio,tỉ lệ,,,,,অনুপাত,nisbah
 life.produce,raw mango,,nyers mangó,raaka mango,mangga muda,,,มะม่วงดิบ,انبه کال,کچا آم,,
 common.ideas,reality,,,,kenyataan,,,ความเป็นจริง,,,বাস্তবতা,realiti
-life.spices_grains,red chili powder,,pirospaprika por,punainen chilijauhe,bubuk cabai merah,,,พริกป่น,پودر فلفل قرمز,لال مرچ پاؤڈر,,
+life.spices_grains,red chili powder,,chilipor,punainen chilijauhe,bubuk cabai merah,,,พริกป่น,پودر فلفل قرمز,لال مرچ پاؤڈر,,
 life.restaurant,refill,,utántöltés,täyttö uudelleen,isi ulang,nạp lại,,,,,পুনরায় ভরা,isi semula
 common.verbs,refuse,,,,menolak,,,,امتناع کردن,,,enggan
 common.ideas,relation,,,,hubungan,,,,,,,
@@ -64,7 +64,7 @@ world.shapes_sizes,slim shape,,karcsú alak,hoikka vartalo,ramping,thon gọn,,,
 life.daily_routine,sluggish,,,veltto,lamban,uể oải,सुस्त,,,,মন্থর,
 common.objects,snail,,,,siput,,,หอยทาก,حلزون,گھونگا,শামুক,siput
 study.language_learning,speaking,,,puhuminen,,,,,,,,
-life.restaurant,specialty,,szakterület,erikoisala,,chuyên ngành,विशेषज्ञता,,,,বিশেষত্ব,kepakaran
+life.restaurant,specialty,,különlegesség,erikoisuus,,món đặc sản,विशेष व्यंजन,,,,বিশেষ খাবার,kepakaran
 study.grammar_links,specifically,,konkrétan,nimenomaan,secara khusus,,,,,,বিশেষভাবে,secara khusus
 common.ideas,speech,,,,pidato,,,สุนทรพจน์,,تقریر,,ucapan
 study.math,sphere,,gömb,,bola,,,,,,গোলক,sfera
@@ -101,15 +101,15 @@ common.objects,thread,,,,benang,,,เส้นด้าย,نخ,دھاگا,স�
 common.ideas,threat,,,,ancaman,,,ภัยคุกคาม,تهدید,دھمکی,হুমকি,ancaman
 home.house_rooms,threshold,,,,ambang,,,ธรณีประตู,آستانه,,চৌকাঠ,ambang
 home.house_rooms,tile,,,,ubin,,,กระเบื้อง,کاشی,ٹائل,টালি,
-life.relationships,toddler,,,,balita,trẻ mới biết đi,,เด็กวัยหัดเดิน,کودک نوپا,,হামাগুড়ি দেওয়া শিশু,kanak-kanak kecil
+life.relationships,toddler,,,,balita,trẻ mới biết đi,,เด็กวัยหัดเดิน,کودک نوپا,,হাঁটতে শেখা শিশু,kanak-kanak kecil
 common.ideas,topic,,,,topik,,,หัวข้อ,,موضوع,,topik
 common.ideas,tradition,,,,tradisi,,,ประเพณี,سنت,روایت,,tradisi
 common.ideas,trend,,,,tren,,,แนวโน้มทั่วไป,روند,رجحان عام,,trend
 common.ideas,trouble,,,,masalah,,,,دردسر,مصیبت,ঝামেলা,
 common.ideas,unity,,,,persatuan,,,ความสามัคคี,یگانگی,,ঐক্য,perpaduan
-life.daily_routine,unplug,,kihúz,irrottaa pistokkeesta,mencabut colokan,,प्लग निकालना,,,پلگ نکالنا,,cabut palam
+life.daily_routine,unplug,,kihúz,irrottaa pistoke pistorasiasta,mencabut colokan,,प्लग निकालना,,,پلگ نکالنا,,cabut palam
 study.adjectives,vague,,,epämääräinen,samar,,,,,,অস্পষ্ট,
-common.ideas,variety,,,,ragam,,,,گوناگونی,قسم,,
+common.ideas,variety,,,,ragam,,,,گوناگونی,تنوع,,
 common.objects,vehicle,,,,kendaraan,,,ยานพาหนะ,وسیله نقلیه,,যানবাহন,kenderaan
 study.language_learning,verb,,ige,verbi,kata kerja,động từ,,,,,ক্রিয়া,kata kerja
 common.ideas,virtue,,,,kebajikan,,,คุณธรรม,فضیلت,خوبی,,
@@ -117,13 +117,13 @@ common.ideas,vision,,,,penglihatan,,,,,,,
 common.people,volunteer,,,,relawan,,,อาสาสมัคร,داوطلب,رضاکار,স্বেচ্ছাসেবক,sukarelawan
 common.qualities,weak,,,,lemah,,,อ่อนแอ,ضعیف,کمزور,দুর্বল,lemah
 world.wild_animals,weasel,,,,musang kecil,,,,,,,
-home.house_rooms,whistle,,,,peluit,,,นกหวีด,سوت,سیٹی,বাঁশি,wisel
-study.math,whole number,,egész szám,kokonaisluku,bilangan bulat,số nguyên,,,,,পূর্ণসংখ্যা,nombor bulat
+home.house_rooms,whistle,,,,peluit,,,นกหวีด,سوت,سیٹی,হুইসেল,wisel
+study.math,whole number,,egész szám,kokonaisluku,bilangan bulat,số nguyên không âm,,,,,পূর্ণসংখ্যা,nombor bulat
 common.qualities,wild,,,,liar,,,,,جنگلی,বন্য,liar
 common.ideas,wisdom,,,,kebijaksanaan,,,ภูมิปัญญา,خرد,دانائی,প্রজ্ঞা,kebijaksanaan
-study.polite_phrases,with appreciation,,nagyrabecsüléssel,arvostuksella,dengan apresiasi,,सराहना के साथ,,,,প্রশংসার সঙ্গে,dengan penghargaan
+study.polite_phrases,with appreciation,,nagyrabecsüléssel,arvostuksella,dengan apresiasi,,आभार के साथ,,,,কৃতজ্ঞতার সঙ্গে,dengan penghargaan
 study.polite_phrases,would it be possible to,,lehetséges lenne,olisiko mahdollista,apakah mungkin untuk,,क्या यह संभव होगा,,,,এটা কি সম্ভব হবে,adakah mungkin untuk
-common.verbs,yawn,,,,menguap,,,หาว,خمیازه,جمائی,হাই তোলা,menguap
+common.verbs,yawn,,,,menguap,,,หาว,خمیازه کشیدن,جمائی لینا,হাই তোলা,menguap
 common.ideas,youth,,,,pemuda,,,เยาวชน,جوانی,جوانی,যৌবন,belia
 life.spices_grains,aniseed,,,anis,adas manis,hồi,,,,,,
 home.bathroom,bathrobe,,,,,,,,,,,
@@ -132,15 +132,15 @@ study.calendar,biweekly,,,,dua mingguan,hai tuần một lần,पाक्ष�
 life.produce,blackberry,,,,blackberry,mâm xôi đen,ब्लैकबेरी,,شاه‌توت سیاه,بلیک بیری,,
 world.geography,brook,,,,anak sungai,,,,,,,
 home.decor_light,bulb,,,,,,,,,,,
-life.restaurant,condiment,,fűszer,maustekastike,,gia vị chấm,चटनी मसाला,,,,মসলা,
+life.restaurant,condiment,,ételízesítő,maustekastike,,gia vị chấm,चटनी मसाला,,,,মসলা,
 life.shopping,coupon,,kupon,,kupon,phiếu giảm giá,,คูปอง,کوپن,,,
 study.prepositions,despite,,ellenére,huolimatta,meskipun,,,,,,সত্ত্বেও,
 life.relationships,fiance,,,,tunangan pria,hôn phu,,,,,বাগদত্ত,
-life.relationships,granddaughter,,unoka lány,pojantytär,cucu perempuan,,,,نوه دختر,,,
-life.relationships,grandson,,unoka fiú,pojanpoika,cucu laki-laki,,,,نوه پسر,,,
+life.relationships,granddaughter,,lányunoka,pojantytär,cucu perempuan,,,,نوه دختر,,,
+life.relationships,grandson,,fiúunoka,pojanpoika,cucu laki-laki,,,,نوه پسر,,,
 home.house_rooms,hammock,,,,,,,เปลญวน,ننو,,,buaian gantung
-life.spices_grains,horseradish,,,,lobak pedas,,सहिजन मूली,,,ہارس ریڈش,,lobak pedas
+life.spices_grains,horseradish,,,,lobak pedas,,हॉर्सरैडिश,,,ہارس ریڈش,,lobak pedas
 study.numbers_time,imminent,,küszöbön álló,välitön,segera terjadi,,आसन्न,,,,,bakal berlaku
 study.numbers_time,interval,,szünet,väli,,,,,,,,selang
-life.clothing,kaftan,,,,,,कफ्तान,,,,কাফতান,
+life.clothing,kaftan,,,,,,क़फ़्तान,,,,কাফতান,
 life.restaurant,ketchup,,ketchup,,saus tomat,tương cà,,ซอสมะเขือเทศ,سس گوجه,,,

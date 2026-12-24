@@ -62,11 +62,11 @@ home.tools_repair,toolbox,құрал-сайман қорабы
 home.tools_repair,tape measure,рулетка
 home.tools_repair,glue,желім
 home.tools_repair,paintbrush,бояу қылқаламы
-home.tools_repair,sandpaper,егеу қағаз
+home.tools_repair,sandpaper,құмқағаз
 home.tools_repair,spirit level,деңгей өлшегіш
 home.tools_repair,flashlight,қол шам
 home.tools_repair,extension cord,ұзартқыш
-home.tools_repair,spanner,тілімді кілт
+home.tools_repair,spanner,гайка кілті
 home.tools_repair,chisel,қашау
 home.tools_repair,shovel,күрек
 home.tools_repair,rope,жіп
@@ -87,7 +87,7 @@ home.electronics,printer,принтер
 home.electronics,camera,камера
 home.electronics,router,роутер
 home.electronics,cable,кабель
-home.electronics,plug,айыр
+home.electronics,plug,аша
 home.electronics,socket,розетка
 home.electronics,switch,ажыратқыш
 home.electronics,power bank,сыртқы аккумулятор
@@ -100,7 +100,7 @@ home.bedding_laundry,blanket,жамылғы
 home.bedding_laundry,bed sheet,жайма
 home.bedding_laundry,mattress,матрас
 home.bedding_laundry,quilt,көрпе
-home.bedding_laundry,pillowcase,жастық тыс
+home.bedding_laundry,pillowcase,жастық тысы
 home.bedding_laundry,duvet,мамық көрпе
 home.bedding_laundry,detergent,кір жуғыш ұнтақ
 home.bedding_laundry,washing machine,кір жуғыш машина
@@ -113,10 +113,10 @@ home.bedding_laundry,fabric softener,жұмсартқыш
 home.bedding_laundry,stain,дақ
 home.bedding_laundry,dryer,кептіргіш
 home.bedding_laundry,folded clothes,бүктелген киім
-home.bedding_laundry,bed cover,төсек жабу
+home.bedding_laundry,bed cover,төсек жапқышы
 home.bedding_laundry,prayer mat,намаз кілемі
 home.cooking_tools,pot,қазан
-home.cooking_tools,pan,кастрюль
+home.cooking_tools,pan,таба
 home.cooking_tools,frying pan,қуыру табасы
 home.cooking_tools,kettle,шәйнек
 home.cooking_tools,ladle,ожау
@@ -125,7 +125,7 @@ home.cooking_tools,whisk,араластырғыш
 home.cooking_tools,grater,үккіш
 home.cooking_tools,colander,сүзгіш
 home.cooking_tools,cutting board,турау тақтайы
-home.cooking_tools,rolling pin,ағаш таяқ
+home.cooking_tools,rolling pin,оқтау
 home.cooking_tools,measuring cup,өлшеу стақаны
 home.cooking_tools,pressure cooker,қысымды қазан
 home.cooking_tools,teapot,демдеуіш
@@ -133,7 +133,7 @@ home.cooking_tools,tongs,қысқаш
 home.cooking_tools,peeler,тазалағыш
 home.cooking_tools,baking tray,нан пісіру табасы
 home.cooking_tools,lid,қақпақ
-home.cooking_tools,mortar and pestle,келі
+home.cooking_tools,mortar and pestle,келі мен келсап
 home.cooking_tools,oven mitt,ыстық ұстағыш
 home.cooking_tools,blender,блендер
 home.cooking_tools,strainer,елек
@@ -153,7 +153,7 @@ home.doors_windows,doorway,босаға
 home.doors_windows,frame,жақтау
 home.doors_windows,screen door,торлы есік
 home.doors_windows,blinds,жалюзи
-home.doors_windows,peephole,көз тесік
+home.doors_windows,peephole,қарау тесігі
 home.doors_windows,latch,ілгек
 home.doors_windows,knock,қағу
 home.decor_light,lamp,шам
@@ -219,7 +219,7 @@ life.dairy_bakery,baguette,багет
 life.dairy_bakery,flatbread,жалпақ нан
 life.dairy_bakery,fresh cheese,жаңа ірімшік
 life.dairy_bakery,ghee,еріген май
-life.dairy_bakery,cream cheese,кілегей ірімшік
+life.dairy_bakery,cream cheese,кілегейлі ірімшік
 life.dairy_bakery,sliced bread,кесілген нан
 life.dairy_bakery,whole wheat bread,тұтас дәнді нан
 life.dairy_bakery,egg,жұмыртқа
@@ -283,7 +283,7 @@ life.cooking_methods,stir,араластыру
 life.cooking_methods,chop,майдалау
 life.cooking_methods,slice,тілімдеу
 life.cooking_methods,peel,қабығын аршу
-life.cooking_methods,mix,қосу
+life.cooking_methods,mix,араластыру
 life.cooking_methods,knead,қамыр илеу
 life.cooking_methods,pour,құю
 life.cooking_methods,season,дәмдеу
@@ -344,7 +344,7 @@ life.personal_care,hand wash,сұйық сабын
 life.personal_care,bath,шомылу
 life.personal_care,haircut,шаш алу
 life.personal_care,beard,сақал
-life.personal_care,clean hands,қол жуу
+life.personal_care,clean hands,таза қол
 life.personal_care,hygiene,гигиена
 life.personal_care,mirror,айна
 life.medical,medicine,дәрі
@@ -359,7 +359,7 @@ life.medical,cold,тұмау
 life.medical,headache,бас ауруы
 life.medical,stomachache,қарын ауруы
 life.medical,toothache,тіс ауруы
-life.medical,pain,ауру
+life.medical,pain,ауырсыну
 life.medical,wound,жара
 life.medical,first aid,алғашқы көмек
 life.medical,ambulance,жедел жәрдем
@@ -390,7 +390,7 @@ life.personality,modest,қарапайым
 life.personality,trustworthy,сенімді
 life.personality,friendly,ашық-жарқын
 life.personality,determined,табанды
-life.personality,grateful,алғыс білдіруші
+life.personality,grateful,риза
 life.personality,stubborn,қырсық
 life.personality,responsible,жауапты
 life.personality,selfish,өзімшіл
@@ -455,7 +455,7 @@ life.hobbies,hiking,тауға шығу
 life.hobbies,cycling,велосипед тебу
 life.hobbies,swimming,жүзу
 life.hobbies,chess,шахмат
-life.hobbies,puzzle,жұмбақ
+life.hobbies,puzzle,басқатырғы
 life.hobbies,collecting,коллекция жинау
 life.hobbies,knitting,тоқу
 life.hobbies,sewing,тігу
@@ -471,13 +471,13 @@ life.hobbies,learning,оқу
 life.kids_play,toy,ойыншық
 life.kids_play,ball,доп
 life.kids_play,doll,қуыршақ
-life.kids_play,puzzle piece,жұмбақ бөлігі
+life.kids_play,puzzle piece,басқатырғы бөлігі
 life.kids_play,building blocks,құрастыру текшелері
 life.kids_play,slide,сырғанақ
 life.kids_play,swing,әткеншек
 life.kids_play,playground,ойын алаңы
 life.kids_play,kite,батпырауық
-life.kids_play,balloon,шар
+life.kids_play,balloon,әуе шары
 life.kids_play,crayon,балауызды қарындаш
 life.kids_play,coloring book,бояу кітабы
 life.kids_play,story,ертегі
@@ -520,7 +520,7 @@ life.senses,sight,көру сезімі
 life.senses,hearing,есту сезімі
 life.senses,smell,иіс сезімі
 life.senses,taste,дәм сезімі
-life.senses,touch,ұстау сезімі
+life.senses,touch,жанасу сезімі
 life.senses,see,көру
 life.senses,hear,есту
 life.senses,feel,сезу
@@ -586,7 +586,7 @@ study.math,average,орташа
 study.math,zero,нөл
 study.math,even number,жұп сан
 study.math,odd number,тақ сан
-study.math,total,жалпы
+study.math,total,барлығы
 study.math,calculate,есептеу
 study.science_lab,experiment,тәжірибе
 study.science_lab,microscope,микроскоп
@@ -817,7 +817,7 @@ study.media_news,headline,тақырып
 study.media_news,article,мақала
 study.media_news,report,репортаж
 study.media_news,journalist,журналист
-study.media_news,interview,сұхбат беру
+study.media_news,interview,сұхбат
 study.media_news,documentary,деректі фильм
 study.media_news,weather forecast,ауа райы болжамы
 study.media_news,advertisement,жарнама
@@ -988,7 +988,7 @@ world.water_sea,ship,кеме
 world.water_sea,sail,желкен
 world.water_sea,anchor,зәкір
 world.water_sea,lighthouse,маяк
-world.water_sea,shell,ұлу
+world.water_sea,shell,ұлу қабығы
 world.water_sea,coral,маржан
 world.water_sea,sand,құм
 world.water_sea,deep,терең
@@ -999,7 +999,7 @@ world.countries,capital,астана
 world.countries,flag,ту
 world.countries,border,шекара
 world.countries,citizen,азамат
-world.countries,nationality,ұлты
+world.countries,nationality,ұлт
 world.countries,Saudi Arabia,Сауд Арабиясы
 world.countries,Egypt,Мысыр
 world.countries,Jordan,Иордания
@@ -1054,7 +1054,7 @@ world.farm,farm,ферма
 world.farm,farmer,диқан
 world.farm,field,егістік
 world.farm,crop,егін
-world.farm,harvest,орақ
+world.farm,harvest,егін жинау
 world.farm,plow,жер жырту
 world.farm,tractor,трактор
 world.farm,barn,қора
@@ -1067,7 +1067,7 @@ world.farm,orchard,жеміс бағы
 world.farm,greenhouse,жылыжай
 world.farm,fertilizer,тыңайтқыш
 world.farm,soil,топырақ
-world.farm,scarecrow,үркітқіш
+world.farm,scarecrow,үркіткіш
 world.farm,well water,құдық суы
 world.farm,hay,пішен
 world.farm,sheep,қой
@@ -1095,7 +1095,7 @@ world.space,universe,әлем
 world.space,satellite,жерсерік
 world.space,space,ғарыш
 world.space,light year,жарық жылы
-world.space,crescent moon,жарты ай
+world.space,crescent moon,ай орағы
 world.space,full moon,толған ай
 world.space,night sky,түнгі аспан
 world.environment,nature,табиғат
@@ -1253,7 +1253,7 @@ world.professions,lawyer,заңгер
 world.professions,judge,судья
 world.professions,police officer,полиция қызметкері
 world.professions,firefighter,өрт сөндіруші
-world.professions,baker,нанбайшы
+world.professions,baker,наубайшы
 world.professions,tailor,тігінші
 world.professions,carpenter,ағаш ұстасы
 world.professions,plumber,сантехник
@@ -1284,7 +1284,7 @@ world.workplace_tools,helmet,дулыға
 world.workplace_tools,gloves,қолғап
 world.workplace_tools,safety glasses,қорғаныс көзілдірігі
 world.workplace_tools,uniform,форма
-world.workplace_tools,badge,белгі
+world.workplace_tools,badge,төсбелгі
 world.workplace_tools,forklift,тиегіш
 world.workplace_tools,crane,кран
 world.workplace_tools,bulldozer,бульдозер
@@ -1292,7 +1292,7 @@ world.workplace_tools,wheelbarrow,қол арба
 world.workplace_tools,workbench,слесарь үстелі
 world.safety,danger,қауіп
 world.safety,safe,қауіпсіз
-world.safety,careful,абай
+world.safety,careful,абайлы
 world.safety,fire,өрт
 world.safety,fire extinguisher,өрт сөндіргіш
 world.safety,emergency exit,апаттық шығу
@@ -1330,7 +1330,7 @@ world.directions,turn right,оңға бұрылу
 world.directions,go straight,тіке жүру
 world.directions,opposite,қарама-қарсы
 world.directions,beside,қасында
-world.directions,middle,ортасы
+world.directions,middle,орта
 world.directions,where is,қайда
 world.directions,distance,қашықтық
 world.directions,address,мекенжай
@@ -1408,7 +1408,7 @@ world.wild_animals,squirrel,тиін
 world.wild_animals,jackal,шиебөрі
 world.wild_animals,kangaroo,кенгуру
 world.wild_animals,panda,панда
-world.wild_animals,gazelle,киік
+world.wild_animals,gazelle,қарақұйрық
 world.farm_pets,cat,мысық
 world.farm_pets,dog,ит
 world.farm_pets,horse,жылқы
@@ -1424,14 +1424,14 @@ world.farm_pets,pigeon,көгершін
 world.farm_pets,parrot,тотықұс
 world.farm_pets,fish pet,сәндік балық
 world.farm_pets,hamster,хомяк
-world.farm_pets,kitten,мысық күшігі
+world.farm_pets,kitten,марғау
 world.farm_pets,puppy,ит күшігі
 world.farm_pets,calf,бұзау
 world.farm_pets,lamb animal,қозы
 world.farm_pets,pet food,жануар тағамы
 world.farm_pets,pet,үй жануары
 world.farm_pets,cage,тор
-world.farm_pets,leash,бау
+world.farm_pets,leash,қарғыбау
 world.birds_insects,bird,құс
 world.birds_insects,eagle,бүркіт
 world.birds_insects,owl,үкі
@@ -1464,7 +1464,7 @@ world.sea_life,octopus,сегізаяқ
 world.sea_life,jellyfish,медуза
 world.sea_life,starfish,теңіз жұлдызы
 world.sea_life,seahorse,теңіз аты
-world.sea_life,crab animal,шаян
+world.sea_life,crab animal,краб
 world.sea_life,lobster,омар
 world.sea_life,seal,итбалық
 world.sea_life,turtle sea,теңіз тасбақасы
@@ -1512,7 +1512,7 @@ life.relationships,widow,жесір
 life.relationships,leader,көшбасшы
 life.relationships,member,мүше
 life.relationships,group,топ
-life.relationships,crowd,тобыр
+life.relationships,crowd,көпшілік
 life.relationships,pair of friends,екі дос
 study.verbs_daily,give,беру
 study.verbs_daily,take,алу
@@ -1541,7 +1541,7 @@ study.verbs_daily,eat,жеу
 study.verbs_daily,drink,ішу
 study.verbs_daily,sleep,ұйықтау
 study.verbs_daily,wake up,ояну
-study.verbs_daily,wear,киіну
+study.verbs_daily,wear,кию
 study.verbs_daily,open,ашу
 study.verbs_daily,close,жабу
 study.verbs_daily,buy,сатып алу
@@ -1586,7 +1586,7 @@ life.produce,cabbage,қырыққабат
 life.produce,peas,бұршақ
 life.produce,beans,үрмебұршақ
 life.produce,okra,бамия
-life.produce,radish,шалқан
+life.produce,radish,шалғам
 life.produce,beetroot,қызылша
 life.produce,pumpkin,асқабақ
 life.produce,lettuce,салат жапырағы
@@ -1610,9 +1610,9 @@ life.spices_grains,semolina,манна жармасы
 life.spices_grains,yeast,ашытқы
 life.spices_grains,baking powder,қопсытқыш
 life.spices_grains,sesame,күнжіт
-life.spices_grains,saffron spice,сафрон
+life.spices_grains,saffron spice,запыран
 life.spices_grains,ginger root,зімбір
-life.spices_grains,garlic clove,сарымсақ
+life.spices_grains,garlic clove,сарымсақ тісі
 life.spices_grains,cooking oil,тағамдық май
 life.clothing,shirt,жейде
 life.clothing,trousers,шалбар
@@ -1629,7 +1629,7 @@ life.clothing,pocket,қалта
 life.clothing,button,түйме
 life.clothing,zipper,сыдырма
 life.clothing,sleeve,жең
-life.clothing,collar,жағалық
+life.clothing,collar,жаға
 life.clothing,pajamas,пижама
 life.clothing,traditional dress,ұлттық киім
 life.clothing,headscarf,орамал
@@ -1654,7 +1654,7 @@ home.house_rooms,terrace,терраса
 home.house_rooms,porch,кіреберіс алаңы
 home.house_rooms,courtyard,ішкі аула
 home.house_rooms,pantry,азық қоймасы
-home.house_rooms,stairs,сатылар
+home.house_rooms,stairs,баспалдақ
 home.house_rooms,chimney,мұржа
 home.house_rooms,fence,қоршау
 home.tools_repair,paint,бояу
@@ -1739,8 +1739,8 @@ life.restaurant,not spicy,ащы емес
 life.restaurant,water please,су беріңіз
 life.restaurant,the bill please,шотты әкеліңіз
 life.restaurant,enjoy your meal,тамағыңыз тәтті болсын
-life.restaurant,I am vegetarian,мен вегетариан
-life.restaurant,salt shaker,тұз сауыт
+life.restaurant,I am vegetarian,мен вегетарианмын
+life.restaurant,salt shaker,тұзсауыт
 life.restaurant,tray,науа
 life.personal_care,shaving,қырыну
 life.personal_care,brushing teeth,тіс тазалау
@@ -1791,8 +1791,8 @@ life.shopping,delivery,жеткізу
 life.shopping,order online,онлайн тапсырыс беру
 life.shopping,shopping mall,сауда орталығы
 life.shopping,grocery store,азық-түлік дүкені
-life.hobbies,reading books,кітапқұмарлық
-life.hobbies,painting pictures,сурет өнері
+life.hobbies,reading books,кітап оқу
+life.hobbies,painting pictures,сурет салу
 life.hobbies,taking photos,суретке түсіру
 life.hobbies,growing plants,өсімдік өсіру
 life.hobbies,bird watching,құс бақылау

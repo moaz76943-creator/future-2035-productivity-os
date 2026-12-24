@@ -4,6 +4,8 @@ import 'dart:io';
 import 'package:cupertino_ui/cupertino_ui.dart' show GlobalCupertinoLocalizations;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:future_os/app/localization/app_locales.dart';
+import 'package:future_os/app/localization/custom_date_data.dart';
+import 'package:future_os/app/localization/fallback_localizations.dart';
 import 'package:future_os/core/design_system/app_theme.dart';
 import 'package:intl/date_symbol_data_local.dart';
 import 'package:intl/intl.dart' show DateFormat;
@@ -22,8 +24,60 @@ void main() {
   test('every language has date and number data', () async {
     await initializeDateFormatting();
     for (final l in AppLocales.all) {
+      final custom = customDatesFor(l.intlLocale);
+      if (custom != null) {
+        // nn, ceb, tg and Shahmukhi Punjabi: intl has nothing for the first
+        // three, and its `pa` data is the wrong script for the fourth.
+        expect(custom.date(DateTime(2026, 1, 2)), contains(custom.monthsWide.first), reason: l.tag);
+        expect(custom.parseCompact(custom.compact(DateTime(2026, 11, 16))), DateTime(2026, 11, 16));
+        expect(custom.parseCompact('2026-02-31'), isNull, reason: l.tag);
+        continue;
+      }
       expect(DateFormat.localeExists(l.intlLocale), isTrue, reason: l.tag);
       expect(DateFormat.yMMMd(l.intlLocale).format(DateTime(2026, 1, 2)), isNotEmpty);
+    }
+  });
+
+  test('direction follows the writing system, not the language', () {
+    expect(AppLocales.byTag('pa')!.isRtl, isFalse);
+    expect(AppLocales.byTag('pa-Arab-PK')!.isRtl, isTrue);
+    expect(AppLocales.byTag('ar')!.isRtl, isTrue);
+    expect(AppLocales.byTag('tg-TJ')!.isRtl, isFalse);
+    expect(AppLocales.rtlDirectionKeys, contains('pa-Arab'));
+    expect(AppLocales.rtlDirectionKeys, isNot(contains('pa')));
+    // A phone that names the script is judged by the script.
+    const keys = {'ar', 'pa-Arab'};
+    expect(isRtlLocale(const Locale.fromSubtags(languageCode: 'pa', scriptCode: 'Guru'), keys), isFalse);
+    expect(isRtlLocale(const Locale.fromSubtags(languageCode: 'ar', scriptCode: 'Arab'), keys), isTrue);
+  });
+
+  testWidgets('the four languages the framework lacks get their own texts', (tester) async {
+    for (final tag in ['nn', 'ceb', 'tg-TJ', 'pa-Arab-PK']) {
+      late BuildContext ctx;
+      await tester.pumpWidget(
+        Localizations(
+          locale: AppLocales.byTag(tag)!.locale,
+          delegates: AppLocales.delegates.skip(1).toList(),
+          child: Builder(
+            builder: (c) {
+              ctx = c;
+              return const SizedBox();
+            },
+          ),
+        ),
+      );
+      await tester.pump();
+      final m = MaterialLocalizations.of(ctx);
+      // Never English, and for Shahmukhi never Gurmukhi (U+0A00-U+0A7F).
+      expect(m.cancelButtonLabel, isNot('Cancel'), reason: tag);
+      expect(m.backButtonTooltip, isNot('Back'), reason: tag);
+      expect(m.formatMonthYear(DateTime(2026, 11)), isNot(contains('November')), reason: tag);
+      expect(m.cancelButtonLabel.runes.any((r) => r >= 0x0A00 && r <= 0x0A7F), isFalse, reason: tag);
+      expect(
+        Directionality.of(ctx),
+        tag == 'pa-Arab-PK' ? TextDirection.rtl : TextDirection.ltr,
+        reason: tag,
+      );
     }
   });
 
@@ -96,8 +150,15 @@ void main() {
 
   test('phones get the variant made for their region, never another language', () {
     String pick(Locale l) => AppLocales.resolve(null, [l]).tag;
-    expect(pick(const Locale('en', 'AU')), 'en-GB');
-    expect(pick(const Locale('en', 'US')), 'en');
+    expect(pick(const Locale('en', 'AU')), 'en-AU');
+    expect(pick(const Locale('en', 'US')), 'en-US');
+    expect(pick(const Locale('en', 'CA')), 'en-CA');
+    expect(pick(const Locale('en', 'MT')), 'en-GB'); // written Maltese English is British
+    expect(pick(const Locale('pa')), 'pa');
+    expect(pick(const Locale('pa', 'PK')), 'pa-Arab-PK'); // no script named, still Shahmukhi
+    expect(pick(const Locale('tg')), 'tg-TJ');
+    expect(pick(const Locale('nn')), 'nn');
+    expect(pick(const Locale('ceb')), 'ceb');
     expect(pick(const Locale('en')), 'en');
     expect(pick(const Locale('pt', 'BR')), 'pt-BR');
     expect(pick(const Locale('pt', 'PT')), 'pt-PT');

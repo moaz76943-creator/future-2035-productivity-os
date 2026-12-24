@@ -5,6 +5,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:future_os/core/database/app_database.dart';
 import 'package:sqlite3/sqlite3.dart';
 
+import 'old_schema.dart';
+
 /// Schema v11 -> v12 adds `reading_texts`; every existing row survives.
 void main() {
   test('upgrading a v11 database adds the reading texts table and keeps old rows', () async {
@@ -16,7 +18,9 @@ void main() {
     await seed.close();
     final raw = sqlite3.open(file.path);
     final now = "'${DateTime.utc(2026, 11).toIso8601String()}'";
-    raw.execute('DROP TABLE reading_texts');
+    // v11 had none of v12, v13 or v14; dropping reading_texts alone
+    // left the learning tables standing on a phone that never had them.
+    dropV12AndLaterAdditions(raw);
     raw.execute(
       "INSERT INTO tasks (id, title, created_at, updated_at) VALUES ('t1', 'Old task', $now, $now)",
     );

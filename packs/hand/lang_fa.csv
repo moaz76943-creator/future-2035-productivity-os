@@ -67,7 +67,7 @@ home.tools_repair,spirit level,تراز
 home.tools_repair,flashlight,چراغ‌قوه
 home.tools_repair,extension cord,سیم رابط
 home.tools_repair,spanner,آچار تخت
-home.tools_repair,chisel,قلم تراشکاری
+home.tools_repair,chisel,اسکنه
 home.tools_repair,shovel,بیل
 home.tools_repair,rope,طناب
 home.tools_repair,repair,تعمیر
@@ -101,7 +101,7 @@ home.bedding_laundry,bed sheet,ملافه
 home.bedding_laundry,mattress,تشک
 home.bedding_laundry,quilt,لحاف
 home.bedding_laundry,pillowcase,روبالشی
-home.bedding_laundry,duvet,روتختی
+home.bedding_laundry,duvet,لحاف
 home.bedding_laundry,detergent,پودر لباسشویی
 home.bedding_laundry,washing machine,ماشین لباسشویی
 home.bedding_laundry,clothesline,بند رخت
@@ -149,7 +149,7 @@ home.doors_windows,gate,دروازه
 home.doors_windows,glass,شیشه
 home.doors_windows,curtain rod,میله پرده
 home.doors_windows,shutter,کرکره
-home.doors_windows,doorway,چارچوب در
+home.doors_windows,doorway,درگاه
 home.doors_windows,frame,قاب
 home.doors_windows,screen door,درب توری
 home.doors_windows,blinds,پرده کرکره‌ای
@@ -164,7 +164,7 @@ home.decor_light,vase,گلدان
 home.decor_light,picture frame,قاب عکس
 home.decor_light,painting,تابلو
 home.decor_light,wallpaper,کاغذ دیواری
-home.decor_light,clock,ساعت دیواری
+home.decor_light,clock,ساعت
 home.decor_light,rug,قالیچه
 home.decor_light,flower pot,گلدان گل
 home.decor_light,night light,چراغ خواب
@@ -236,7 +236,7 @@ life.meat_fish,minced meat,گوشت چرخ‌کرده
 life.meat_fish,meatball,کوفته
 life.meat_fish,kebab,کباب
 life.meat_fish,grilled chicken,مرغ کبابی
-life.meat_fish,roast,کباب تابه‌ای
+life.meat_fish,roast,بریان
 life.meat_fish,steak,استیک
 life.meat_fish,liver,جگر
 life.meat_fish,turkey,بوقلمون
@@ -293,9 +293,9 @@ life.cooking_methods,heat,گرم کردن
 life.cooking_methods,cool down,خنک شدن
 life.cooking_methods,taste,چشیدن
 life.cooking_methods,serve,سرو کردن
-life.cooking_methods,stew,دم کردن
+life.cooking_methods,stew,آرام پختن
 life.cooking_methods,sprinkle,پاشیدن
-life.cooking_methods,cut into cubes,خرد کردن به مکعب
+life.cooking_methods,cut into cubes,مکعبی خرد کردن
 life.cooking_methods,cooked,پخته
 life.restaurant,restaurant,رستوران
 life.restaurant,menu,منو
@@ -435,7 +435,7 @@ life.shopping,seller,فروشنده
 life.shopping,buy,خریدن
 life.shopping,sell,فروختن
 life.shopping,pay,پرداختن
-life.shopping,change,پول خرد
+life.shopping,change,باقی پول
 life.shopping,expensive,گران
 life.shopping,cheap,ارزان
 life.shopping,size,اندازه
@@ -451,11 +451,11 @@ life.hobbies,photography,عکاسی
 life.hobbies,gardening,باغبانی
 life.hobbies,cooking,آشپزی
 life.hobbies,fishing,ماهیگیری
-life.hobbies,hiking,کوهنوردی
+life.hobbies,hiking,طبیعت‌گردی
 life.hobbies,cycling,دوچرخه‌سواری
 life.hobbies,swimming,شنا
 life.hobbies,chess,شطرنج
-life.hobbies,puzzle,معما
+life.hobbies,puzzle,پازل
 life.hobbies,collecting,جمع‌آوری
 life.hobbies,knitting,بافندگی
 life.hobbies,sewing,خیاطی
@@ -561,7 +561,7 @@ study.subjects,engineering,مهندسی
 study.subjects,law,حقوق
 study.subjects,astronomy,اخترشناسی
 study.subjects,handwriting,دست‌خط
-study.subjects,reading,درس خواندن
+study.subjects,reading,خواندن
 study.subjects,spelling,املا
 study.subjects,subject,درس
 study.math,number,عدد
@@ -641,7 +641,7 @@ study.phone_comm,message,پیام
 study.phone_comm,text message,پیامک
 study.phone_comm,contact,مخاطب
 study.phone_comm,phone number,شماره تلفن
-study.phone_comm,signal,آنتن
+study.phone_comm,signal,سیگنال
 study.phone_comm,voicemail,پیام صوتی
 study.phone_comm,video call,تماس تصویری
 study.phone_comm,ring,زنگ خوردن
@@ -651,7 +651,7 @@ study.phone_comm,busy line,اشغال
 study.phone_comm,wrong number,شماره اشتباه
 study.phone_comm,speak slowly,آهسته صحبت کنید
 study.phone_comm,repeat please,لطفاً تکرار کنید
-study.phone_comm,call back,پس زنگ زدن
+study.phone_comm,call back,دوباره زنگ زدن
 study.phone_comm,leave a message,پیام گذاشتن
 study.phone_comm,send,فرستادن
 study.phone_comm,receive,دریافت کردن
@@ -990,7 +990,7 @@ world.water_sea,anchor,لنگر
 world.water_sea,lighthouse,فانوس دریایی
 world.water_sea,shell,صدف
 world.water_sea,coral,مرجان
-world.water_sea,sand,شن
+world.water_sea,sand,ماسه
 world.water_sea,deep,عمیق
 world.water_sea,shallow,کم‌عمق
 world.water_sea,drop,قطره
@@ -1115,7 +1115,7 @@ world.environment,protect,محافظت کردن
 world.environment,save water,صرفه‌جویی آب
 world.environment,plastic,پلاستیک
 world.environment,trash can,سطل زباله
-world.environment,reuse,بازاستفاده کردن
+world.environment,reuse,دوباره استفاده کردن
 world.environment,green,سازگار با محیط زیست
 world.environment,wildlife,حیات وحش
 world.environment,natural resources,منابع طبیعی
@@ -1125,7 +1125,7 @@ world.environment,garbage,زباله
 world.buildings_places,house,خانه
 world.buildings_places,apartment,آپارتمان
 world.buildings_places,building,ساختمان
-world.buildings_places,school,مدرسه ابتدایی
+world.buildings_places,school,مدرسه
 world.buildings_places,hospital,بیمارستان
 world.buildings_places,mosque,مسجد
 world.buildings_places,library,کتابخانه عمومی
@@ -1139,7 +1139,7 @@ world.buildings_places,stadium,ورزشگاه
 world.buildings_places,factory,کارخانه
 world.buildings_places,bakery,نانوایی سر کوچه
 world.buildings_places,pharmacy,داروخانه محله
-world.buildings_places,university,پردیس دانشگاه
+world.buildings_places,university,دانشگاه
 world.buildings_places,bridge,پل
 world.buildings_places,tower,برج
 world.buildings_places,castle,قلعه
@@ -1185,7 +1185,7 @@ world.airport,passenger,مسافر
 world.airport,departure,خروج
 world.airport,arrival,ورود
 world.airport,delay,تأخیر
-world.airport,check-in,تحویل بار
+world.airport,check-in,پذیرش پرواز
 world.airport,window seat,صندلی کنار پنجره
 world.airport,security check,بازرسی امنیتی
 world.airport,visa,روادید
@@ -1199,13 +1199,13 @@ world.hotel_tourism,room,اتاق هتل
 world.hotel_tourism,reception,پذیرش
 world.hotel_tourism,reservation,رزرو اتاق
 world.hotel_tourism,key card,کارت کلید
-world.hotel_tourism,breakfast included,صبحانه همراه
+world.hotel_tourism,breakfast included,شامل صبحانه
 world.hotel_tourism,tourist,گردشگر
 world.hotel_tourism,guide,راهنما
 world.hotel_tourism,tour,تور
 world.hotel_tourism,souvenir,سوغاتی
 world.hotel_tourism,postcard,کارت‌پستال
-world.hotel_tourism,sightseeing,جاهای دیدنی
+world.hotel_tourism,sightseeing,بازدید از جاهای دیدنی
 world.hotel_tourism,camera,دوربین سفر
 world.hotel_tourism,map,نقشه شهر
 world.hotel_tourism,vacation,تعطیلات سفر
@@ -1329,7 +1329,7 @@ world.directions,turn left,به چپ پیچیدن
 world.directions,turn right,به راست پیچیدن
 world.directions,go straight,مستقیم رفتن
 world.directions,opposite,روبه‌رو
-world.directions,beside,پهلو
+world.directions,beside,پهلوی
 world.directions,middle,وسط
 world.directions,where is,کجاست
 world.directions,distance,فاصله
@@ -1431,7 +1431,7 @@ world.farm_pets,lamb animal,بره
 world.farm_pets,pet food,غذای حیوانات
 world.farm_pets,pet,حیوان خانگی
 world.farm_pets,cage,قفس
-world.farm_pets,leash,قلاده
+world.farm_pets,leash,بند قلاده
 world.birds_insects,bird,پرنده
 world.birds_insects,eagle,عقاب
 world.birds_insects,owl,جغد
@@ -1465,7 +1465,7 @@ world.sea_life,jellyfish,چتر دریایی
 world.sea_life,starfish,ستاره دریایی
 world.sea_life,seahorse,اسب دریایی
 world.sea_life,crab animal,خرچنگ دریایی
-world.sea_life,lobster,خرچنگ بزرگ
+world.sea_life,lobster,شاه‌میگو
 world.sea_life,seal,فوک
 world.sea_life,turtle sea,لاک‌پشت دریایی
 world.sea_life,clam,صدف خوراکی
@@ -1545,7 +1545,7 @@ study.verbs_daily,wear,پوشیدن
 study.verbs_daily,open,باز کردن
 study.verbs_daily,close,بستن
 study.verbs_daily,buy,خرید کردن
-study.verbs_daily,pay for,هزینه پرداختن
+study.verbs_daily,pay for,پرداخت کردن
 study.verbs_daily,meet,ملاقات کردن
 study.verbs_daily,visit,دیدار کردن
 study.verbs_daily,invite,دعوت کردن
@@ -1638,7 +1638,7 @@ life.clothing,cap,کلاه لبه‌دار
 life.clothing,raincoat,بارانی
 life.clothing,gloves clothing,دستکش زمستانی
 life.clothing,umbrella,چتر
-life.clothing,uniform clothing,لباس کار
+life.clothing,uniform clothing,لباس فرم
 home.furniture,sofa bed,مبل تختخواب‌شو
 home.furniture,bunk bed,تخت دو‌طبقه
 home.furniture,dressing table,میز آرایش
@@ -1670,7 +1670,7 @@ home.tools_repair,measure,اندازه گرفتن
 home.tools_repair,tighten,سفت کردن
 home.tools_repair,loosen,شل کردن
 home.tools_repair,paint wall,رنگ زدن دیوار
-home.electronics,earphones,هدفون
+home.electronics,earphones,هندزفری
 home.electronics,microphone,میکروفون
 home.electronics,webcam,وب‌کم
 home.electronics,hard drive,هارد دیسک
@@ -1717,7 +1717,7 @@ life.dairy_bakery,boiled egg,تخم‌مرغ آب‌پز
 life.dairy_bakery,fried egg,تخم‌مرغ نیمرو
 life.dairy_bakery,whipped cream,خامه فرم‌گرفته
 life.dairy_bakery,loaf,قرص نان
-life.dairy_bakery,crumb,خمیر نان
+life.dairy_bakery,crumb,خرده نان
 life.dairy_bakery,crust,پوسته نان
 life.meat_fish,rice and chicken,برنج با مرغ
 life.meat_fish,fish curry,خورش ماهی
@@ -1755,11 +1755,11 @@ life.personal_care,cream,کرم
 life.personal_care,henna,حنا
 life.personal_care,kohl,سرمه
 life.personal_care,oil massage,ماساژ با روغن
-life.medical,sick,بیمار شدن
+life.medical,sick,بیمار
 life.medical,sore throat,گلودرد
 life.medical,runny nose,آبریزش بینی
 life.medical,sneeze,عطسه کردن
-life.medical,dizzy,سرگیجه
+life.medical,dizzy,سرگیجه داشتن
 life.medical,vomit,استفراغ کردن
 life.medical,diarrhea,اسهال
 life.medical,rash,جوش پوستی

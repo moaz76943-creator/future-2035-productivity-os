@@ -9,7 +9,7 @@ world.sports_fitness,trainer,مدرب لياقة,,,,
 world.sports_fitness,weightlifting,رفع الأثقال,Gewichtheben,,halterofilismo,gewichtheffen
 world.vehicles,baggage,أمتعة,Gepäck,bagaglio,bagagem,bagage
 world.wild_animals,cheetah,فهد,Gepard,ghepardo,chita,jachtluipaard
-world.workplace_tools,conveyor,سير ناقل,Förderband,nastro,,transportband
+world.workplace_tools,conveyor,سير ناقل,Förderband,nastro trasportatore,,transportband
 world.workplace_tools,generator,مولد كهرباء,Generator,generatore,gerador,generator
 world.workplace_tools,scaffold,سقالة,Gerüst,impalcatura,andaime,steiger
 world.workplace_tools,teamwork,عمل جماعي,Teamarbeit,collaborazione,,teamwork
@@ -53,25 +53,25 @@ life.greetings_manners,diplomacy,دبلوماسية,,,diplomacia,diplomatie
 life.greetings_manners,discreet,متحفظ,,,discreto,discreet
 life.greetings_manners,esteem,احترام,,,estima,achting
 life.greetings_manners,excuse,عذر,,,,excuus
-life.greetings_manners,fine,بخير,,,multa,boete
+life.greetings_manners,fine,بخير,,,bem,prima
 life.greetings_manners,formality,رسمية,,,formalidade,formaliteit
 life.greetings_manners,introduction,تعريف,,,introdução,inleiding
 life.greetings_manners,mister,سيد,,,,
 life.greetings_manners,okay,حسنًا,,,,oké
 life.hobbies,baking,خبز الحلويات,,,,bakken
 life.hobbies,horse riding,ركوب الخيل,,,equitação,paardrijden
-life.hobbies,kayaking,تجديف بالكاياك,,,caiaque,kajakken
+life.hobbies,kayaking,تجديف بالكاياك,,,andar de caiaque,kajakken
 life.hobbies,rock climbing,تسلق الصخور,,,escalada,klimsport
 life.kids_play,cartoon,رسوم متحركة,,,,tekenfilm
-life.kids_play,hopscotch,حجلة,,,macaca,hinkelspel
-life.kids_play,rattle,خشخيشة,,,guizo,rammelaar
+life.kids_play,hopscotch,حجلة,,,jogo da macaca,hinkelspel
+life.kids_play,rattle,خشخيشة,,,chocalho,rammelaar
 life.kids_play,rocking horse,حصان هزاز,,,,hobbelpaard
 life.kids_play,see-saw,أرجوحة متوازنة,,,,wip
 life.kids_play,spinning top,فرفارة,,,pião,tol
 life.kids_play,teddy bear,دب محشو,,,ursinho,teddybeer
 life.meat_fish,meat shop,محل لحوم,,,talho,slagerij
 life.meat_fish,ribs,أضلاع,,,costelas,ribben
-life.personal_care,nail polish,طلاء أظافر,,,verniz,nagellak
+life.personal_care,nail polish,طلاء أظافر,,,verniz de unhas,nagellak
 life.personal_care,talcum powder,بودرة تلك,,,talco,talkpoeder
 life.personality,easygoing,سهل التعامل,,,descontraído,gemoedelijk
 life.produce,brussels sprout,كرنب بروكسل,,,,spruitje
@@ -128,7 +128,7 @@ home.doors_windows,window frame,إطار النافذة,,,,raamkozijn
 home.furniture,bean bag,مقعد كيس,,,,zitzak
 home.furniture,rocking chair,كرسي هزاز,,,,schommelstoel
 home.furniture,wooden chest,صندوق خشبي,,,,
-home.garden_clean,cobweb,خيط العنكبوت,,,,spinnenweb
+home.garden_clean,cobweb,نسيج العنكبوت,,,,spinnenweb
 home.garden_clean,dust,غبار,,,,stof
 home.garden_clean,flower bed,حوض زهور,,,,bloembed
 home.garden_clean,sprinkler,رشاش,,,,sproeier
@@ -151,7 +151,7 @@ home.tools_repair,hacksaw,منشار معادن,,,,ijzerzaag
 home.tools_repair,metal file,مبرد,,,,vijl
 home.tools_repair,safety goggles,نظارات واقية,,,,veiligheidsbril
 home.tools_repair,vise,ملزمة,,,,bankschroef
-home.tools_repair,wall plug,رولبلوج,,,,plug
+home.tools_repair,wall plug,سدادة جدارية,,,,plug
 home.tools_repair,workshop,ورشة,,,,werkplaats
 life.appearance,dimples,غمازات,,,,kuiltjes
 life.appearance,elderly,مسن,,,,bejaard

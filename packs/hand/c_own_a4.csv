@@ -61,7 +61,7 @@ home.tools_repair,gauge,مقياس,jauge,Pegel,calibro,calibre,meter
 home.tools_repair,keychain,ميدالية مفاتيح,,Schlüsselanhänger,portachiavi,chaveiro,sleutelhanger
 home.tools_repair,knob,مقبض,bouton,Knauf,pomello,maçaneta,
 home.tools_repair,lever,رافعة,levier,Hebel,leva,alavanca,hefboom
-home.tools_repair,loom,نول,métier,Webstuhl,telaio,tear,weefgetouw
+home.tools_repair,loom,نول,métier à tisser,Webstuhl,telaio,tear,weefgetouw
 home.tools_repair,mallet,مطرقة خشبية,maillet,Holzhammer,mazzuolo,maço,moker
 home.tools_repair,mortar,هاون,mortier,Mörser,mortaio,almofariz,vijzel
 home.tools_repair,net,شبكة,filet,Netz,rete,,net
@@ -86,7 +86,7 @@ home.tools_repair,strap,سير,sangle,Riemen,cinghia,correia,riem
 home.tools_repair,tank,خزان,réservoir,Tank,serbatoio,tanque,tank
 home.tools_repair,thimble,كشتبان,dé,Fingerhut,ditale,dedal,vingerhoed
 home.tools_repair,tong,ملقط كبير,,,,pinça,
-home.tools_repair,trowel,مالج,truelle,Kelle,cazzuola,colher,troffel
+home.tools_repair,trowel,مالج,truelle,Kelle,cazzuola,colher de pedreiro,troffel
 home.tools_repair,valve,صمام,valve,Ventil,valvola,válvula,klep
 home.tools_repair,wedge,إسفين,coin,Keil,cuneo,cunha,wig
 home.tools_repair,winch,ونش,treuil,Winde,verricello,guincho,lier
@@ -146,7 +146,7 @@ life.clothing,slipper,خف,pantoufle,Hausschuh,pantofola,pantufa,pantoffel
 life.clothing,suspenders,حمالات بنطال,bretelles,Hosenträger,bretelle,suspensórios,bretels
 life.clothing,tights,جوارب طويلة,collants,Strumpfhose,calzamaglia,,panty
 life.clothing,velvet,مخمل,velours,Samt,velluto,veludo,fluweel
-life.cooking_methods,brew,خمّر الشاي,brasser,brauen,,,brouwen
+life.cooking_methods,brew,حضّر الشاي,brasser,brauen,,,brouwen
 life.dairy_bakery,bagel,بيغل,bagel,Bagel,bagel,bagel,bagel
 life.dairy_bakery,scone,سكون,scone,Scone,scone,scone,scone
 life.drinks,cocoa,كاكاو,cacao,Kakao,cacao,cacau,cacao
@@ -167,9 +167,9 @@ life.feelings,distress,كرب,détresse,Kummer,angoscia,aflição,nood
 life.feelings,dread,رعب,effroi,Grauen,terrore,pavor,schrik
 life.feelings,empathy,تعاطف,empathie,Empathie,empatia,empatia,empathie
 life.feelings,envy,حسد,envie,Neid,invidia,inveja,afgunst
-life.feelings,frown,عبس,froncer,stirnrunzeln,accigliarsi,franzir,fronsen
+life.feelings,frown,عبس,froncer les sourcils,stirnrunzeln,accigliarsi,franzir a testa,fronsen
 life.feelings,fury,غضب شديد,fureur,Zorn,furia,fúria,furie
-life.feelings,giggle,قهقه,,,risolino,risadinha,giechel
+life.feelings,giggle,ضحك خفيف,,,risolino,risadinha,giechel
 life.feelings,gloom,كآبة,morosité,Düsterkeit,mestizia,melancolia,somberheid
 life.feelings,grief,حزن عميق,chagrin,Trauer,lutto,luto,verdriet
 life.feelings,grin,ابتسامة عريضة,rictus,Grinsen,ghigno,,grijns
@@ -203,7 +203,7 @@ life.food_drink,burger,برغر,hamburger,Hamburger,hamburger,hambúrguer,hambur
 life.food_drink,burrito,بوريتو,burrito,Burrito,burrito,burrito,burrito
 life.food_drink,cornflakes,رقائق الذرة,cornflakes,Cornflakes,cornflakes,cornflakes,cornflakes
 life.food_drink,gravy,مرق اللحم,jus,Bratensoße,sugo,molho,jus
-life.food_drink,honeycomb,قرص عسل,alvéole,Honigwabe,favo,favo,honingraat
+life.food_drink,honeycomb,قرص عسل,rayon de miel,Honigwabe,favo,favo,honingraat
 life.food_drink,hummus,حمص بطحينة,houmous,Hummus,hummus,hummus,hummus
 life.food_drink,lasagna,لازانيا,lasagne,Lasagne,lasagne,lasanha,lasagne
 life.food_drink,noodles,نودلز,nouilles,Nudeln,tagliatelle,massa,noedels
@@ -221,7 +221,7 @@ life.hobbies,circus,سيرك,cirque,Zirkus,circo,circo,circus
 life.hobbies,clown,مهرج,clown,Clown,clown,palhaço,clown
 life.hobbies,easel,حامل لوحة,chevalet,Staffelei,cavalletto,cavalete,ezel
 life.hobbies,firework,ألعاب نارية,,Feuerwerk,,foguete,vuurwerk
-life.hobbies,fireworks,ألعاب نارية,,Feuerwerke,fuochi,fogos,vuurwerken
+life.hobbies,fireworks,ألعاب نارية,,Feuerwerke,fuochi d'artificio,fogos,vuurwerken
 life.hobbies,meditation,تأمل,méditation,Meditation,meditazione,,meditatie
 life.hobbies,parade,موكب,défilé,Umzug,parata,desfile,optocht
 life.hobbies,rehearsal,بروفة,répétition,Probe,prova,ensaio,repetitie
@@ -229,13 +229,13 @@ life.hobbies,scoreboard,لوحة النتائج,,Anzeigetafel,tabellone,placar,s
 life.hobbies,spotlight,كشاف ضوئي,projecteur,Scheinwerfer,riflettore,holofote,schijnwerper
 life.kids_play,carousel,دوامة ملاهي,carrousel,Karussell,giostra,carrossel,draaimolen
 life.kids_play,cradle,مهد,berceau,Wiege,culla,berço,wieg
-life.kids_play,snowman,رجل ثلج,,Schneemann,pupazzo,boneco,sneeuwpop
+life.kids_play,snowman,رجل ثلج,,Schneemann,pupazzo di neve,boneco de neve,sneeuwpop
 life.medical,clot,جلطة,caillot,Gerinnsel,coagulo,coágulo,stolsel
 life.medical,crutch,عكاز,béquille,Krücke,stampella,muleta,kruk
 life.medical,cure,شفاء,remède,Heilmittel,cura,,geneesmiddel
 life.medical,illness,مرض,maladie,Krankheit,malattia,doença,ziekte
 life.medical,syringe,حقنة,seringue,,siringa,,spuit
-life.personal_care,lipstick,أحمر شفاه,rouge,Lippenstift,rossetto,,lippenstift
+life.personal_care,lipstick,أحمر شفاه,rouge à lèvres,Lippenstift,rossetto,,lippenstift
 life.personality,cruelty,قسوة,cruauté,Grausamkeit,crudeltà,crueldade,wreedheid
 life.personality,generosity,كرم,générosité,Großzügigkeit,generosità,generosidade,vrijgevigheid
 life.personality,humility,تواضع,humilité,Demut,umiltà,humildade,nederigheid
@@ -260,7 +260,7 @@ life.shopping,reimbursement,سداد,,Erstattung,,,
 life.shopping,retailer,بائع تجزئة,détaillant,Einzelhändler,dettagliante,retalhista,detailhandelaar
 life.shopping,subscription,اشتراك,abonnement,Abonnement,abbonamento,assinatura,abonnement
 life.shopping,transaction,معاملة,transaction,Transaktion,transazione,transação,transactie
-life.spices_grains,buckwheat,حنطة سوداء,sarrasin,Buchweizen,saraceno,,boekweit
+life.spices_grains,buckwheat,حنطة سوداء,sarrasin,Buchweizen,grano saraceno,,boekweit
 life.spices_grains,chili,فلفل حار,piment,Chili,peperoncino,pimenta,chilipeper
 life.spices_grains,dill,شبت,aneth,Dill,aneto,endro,dille
 life.spices_grains,grain,حبة,céréale,Getreide,cereale,cereal,graan

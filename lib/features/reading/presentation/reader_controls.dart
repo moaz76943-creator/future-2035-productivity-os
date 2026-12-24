@@ -171,7 +171,7 @@ class ReaderControls extends StatelessWidget {
                             min: ReadingPrefs.minRate,
                             max: ReadingPrefs.maxRate,
                             divisions: 32,
-                            semanticFormatterCallback: (v) => '${v.toStringAsFixed(2)}x',
+                            semanticFormatterCallback: (v) => '${fmt.number(v, decimals: 2)}x',
                             onChanged: onRate,
                           ),
                         ),
@@ -185,7 +185,7 @@ class ReaderControls extends StatelessWidget {
                       SizedBox(
                         width: 52,
                         child: Text(
-                          '${prefs.rate.toStringAsFixed(2)}x',
+                          '${fmt.number(prefs.rate, decimals: 2)}x',
                           textAlign: TextAlign.center,
                           style: TextStyle(color: ink, fontWeight: FontWeight.w600),
                         ),
@@ -222,6 +222,7 @@ class _ModeSwitch extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
+    final fmt = context.fmt;
     final ink = style.inkColor;
     final labels = {
       ReadMode.word: l10n.readingModeWord,
@@ -271,7 +272,7 @@ class _ModeSwitch extends StatelessWidget {
                 onPressed: words > 2 ? () => onWords(words - 1) : null,
                 icon: const Icon(Icons.remove_circle_outline_rounded),
               ),
-              Flexible(child: Text(context.fmt.number(words), style: TextStyle(color: ink, fontWeight: FontWeight.w700, fontSize: 16))),
+              Flexible(child: Text(fmt.number(words), style: TextStyle(color: ink, fontWeight: FontWeight.w700, fontSize: 16))),
               IconButton(
                 color: ink,
                 visualDensity: VisualDensity.compact,

@@ -18,7 +18,7 @@ phrases.wishes,get well soon,تمنياتي بالشفاء العاجل,Greitai 
 phrases.wishes,happy new year,عام جديد سعيد,Laimingų Naujųjų metų,Laimīgu Jauno gadu,Head uut aastat,Gleðilegt nýtt ár,Gëzuar Vitin e Ri,Среќна нова година
 phrases.wishes,have a good trip,رحلة سعيدة,Gero kelio,Laimīgu ceļu,Head reisi,Góða ferð,Udhë të mbarë,Среќен пат
 phrases.thanks,many thanks,شكرًا جزيلًا,Labai ačiū,Liels paldies,Suur tänu,Kærar þakkir,Shumë faleminderit,Многу благодарам
-phrases.thanks,thanks a lot,شكرًا لك كثيرًا,Ačiū už viską,Daudz paldies,Tänan väga,Takk kærlega,Ju faleminderit shumë,Најсрдечно благодарам
+phrases.thanks,thanks a lot,شكرًا لك كثيرًا,Labai ačiū,Daudz paldies,Tänan väga,Takk kærlega,Ju faleminderit shumë,Најсрдечно благодарам
 phrases.thanks,I really appreciate it,أقدّر ذلك حقًا,Tikrai vertinu,Es to ļoti novērtēju,Ma hindan seda väga,Ég kann virkilega að meta það,E çmoj shumë,Тоа многу го ценам
 phrases.thanks,thank you for your help,شكرًا على مساعدتك,Ačiū už pagalbą,Paldies par palīdzību,Aitäh abi eest,Takk fyrir hjálpina,Faleminderit për ndihmën,Благодарам за помошта
 phrases.sorry,it is my fault,هذا خطئي,Tai mano kaltė,Tā ir mana vaina,See on minu viga,Þetta er mér að kenna,Është faji im,Тоа е моја грешка
@@ -39,7 +39,7 @@ phrases.shop_try,it is too big,إنه كبير جدًا,Per didelis,Par lielu,Li
 phrases.shop_try,it is too small,إنه صغير جدًا,Per mažas,Par mazu,Liiga väike,Of lítið,Shumë i vogël,Премногу е мал
 phrases.eat_table,a table for two please,طاولة لشخصين من فضلك,"Staliuką dviem, prašau","Galdiņu diviem, lūdzu","Laud kahele, palun","Borð fyrir tvo, takk","Një tavolinë për dy, ju lutem","Маса за двајца, ве молам"
 phrases.eat_order,I would like this,أريد هذا,Norėčiau šito,Es gribētu šo,Ma sooviksin seda,Ég vil fá þetta,Dua këtë,"Ова, ве молам"
-phrases.eat_order,is it spicy,هل هو حار,Ar tai aštru,Vai tas ir ass,Kas see on terav,Er þetta sterkt,A është pikante,Дали е лути
+phrases.eat_order,is it spicy,هل هو حار,Ar tai aštru,Vai tas ir ass,Kas see on terav,Er þetta sterkt,A është pikante,Дали е луто
 phrases.eat_bill,it was very tasty,كان لذيذًا جدًا,Buvo labai skanu,Bija ļoti garšīgi,Oli väga maitsev,Þetta var mjög gott,Ishte shumë e shijshme,Беше многу вкусно
 phrases.eat_bill,the food was delicious,كان الطعام لذيذًا,Maistas buvo skanus,Ēdiens bija lielisks,Toit oli suurepärane,Maturinn var frábær,Ushqimi ishte i shkëlqyer,Храната беше одлична
 phrases.dir_ask,where is the station,أين المحطة,Kur yra stotis,Kur ir stacija,Kus asub jaam,Hvar er stöðin,Ku është stacioni,Каде е станицата
@@ -49,7 +49,7 @@ phrases.transport,one ticket please,تذكرة واحدة من فضلك,"Vieną 
 phrases.transport,where is the bus stop,أين موقف الحافلة,Kur yra autobusų stotelė,Kur ir autobusa pietura,Kus on bussipeatus,Hvar er strætóstoppistöðin,Ku është stacioni i autobusit,Каде е автобуската станица
 phrases.transport,how much is the fare,كم سعر التذكرة,Kiek kainuoja bilietas,Cik maksā biļete,Kui palju pilet maksab,Hvað kostar miðinn,Sa kushton bileta,Колку чини билетот
 phrases.airport,here is my passport,هذا جواز سفري,Čia mano pasas,Šeit ir mana pase,Siin on mu pass,Hér er vegabréfið mitt,Ja pasaporta ime,Еве го мојот пасош
-phrases.pain,I am sick,أنا مريض,Man bloga,Es slimoju,Ma olen haige,Mér líður illa,Nuk ndihem mirë,Не се чувствувам добро
+phrases.pain,I am sick,أنا مريض,Sergu,Es slimoju,Ma olen haige,Mér líður illa,Nuk ndihem mirë,Не се чувствувам добро
 phrases.pain,I have a fever,عندي حمى,Turiu karščiavimą,Man ir drudzis,Mul on palavik,Ég er með hita,Kam temperaturë,Имам температура
 phrases.pain,I have a headache,عندي صداع,Skauda galvą,Man sāp galva,Mul on peavalu,Ég er með höfuðverk,Më dhemb koka,Ме боли главата
 phrases.pain,my stomach hurts,معدتي تؤلمني,Skauda pilvą,Man sāp vēders,Mul valutab kõht,Mig verkjar í magann,Më dhemb stomaku,Ме боли стомакот
@@ -63,7 +63,7 @@ phrases.emergency,where is the nearest hospital,أين أقرب مستشفى,Kur
 phrases.class,I do not understand,لا أفهم,Nesuprantu,Es nesaprotu,Ma ei saa aru,Ég skil ekki,Nuk kuptoj,Не разбирам
 phrases.class,what does this word mean,ماذا تعني هذه الكلمة,Ką reiškia šis žodis,Ko nozīmē šis vārds,Mida see sõna tähendab,Hvað þýðir þetta orð,Çfarë do të thotë kjo fjalë,Што значи овој збор
 phrases.language_help,do you speak English,هل تتحدث الإنجليزية,Ar kalbate angliškai,Vai jūs runājat angliski,Kas te räägite inglise keelt,Talar þú ensku,A flisni anglisht,Зборувате ли англиски
-phrases.language_help,I speak a little,أتحدث قليلًا,Šiek tiek kalbu,Es nedaudz runāju,Räägin natuke,Ég tala smá,Flas pak,Зборувам малку
+phrases.language_help,I speak a little,أتحدث قليلًا,Šiek tiek kalbu,Es nedaudz runāju,Räägin natuke,Ég tala svolítið,Flas pak,Зборувам малку
 phrases.invite,I cannot come,لا أستطيع المجيء,Negaliu ateiti,Es nevaru atnākt,Ma ei saa tulla,Ég get ekki komið,Nuk mund të vij,Не можам да дојдам
 phrases.invite,I would love to,يسعدني ذلك,Labai norėčiau,Ar prieku,Meeleldi,Með ánægju,Me kënaqësi,Со задоволство
 phrases.time_plans,what time is it,كم الساعة,Kiek valandų,Cik ir pulkstenis,Mis kell on,Hvað er klukkan,Sa është ora,Колку е часот
@@ -72,6 +72,6 @@ phrases.time_plans,it is late,الوقت متأخر,Jau vėlu,Ir vēls,On hilja,
 phrases.weather,it is cold,الجو بارد,Šalta,Ir auksti,On külm,Það er kalt,Ftohtë,Студено е
 phrases.weather,it is hot,الجو حار,Karšta,Ir karsts,On kuum,Það er heitt,Nxehtë,Топло е
 phrases.weather,it is raining,تمطر,Lyja,Līst,Sajab vihma,Það rignir,Po bie shi,Врне дожд
-phrases.weather,it is sunny today,الجو مشمس اليوم,Šiandien saulėta,Šodien ir saulains,Täna on päikseline,Það er sólríkt í dag,Sot është me diell,Денес е сончево
+phrases.weather,it is sunny today,الجو مشمس اليوم,Šiandien saulėta,Šodien ir saulains,Täna on päikeseline,Það er sólríkt í dag,Sot është me diell,Денес е сончево
 phrases.weather,what is the weather like,كيف حال الطقس,Koks oras,Kāds ir laiks,Milline ilm on,Hvernig er veðrið,Si është moti,Какво е времето
 phrases.home_talk,dinner is ready,العشاء جاهز,Vakarienė paruošta,Vakariņas ir gatavas,Õhtusöök on valmis,Kvöldmaturinn er tilbúinn,Darka është gati,Вечерата е готова

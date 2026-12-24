@@ -22,7 +22,7 @@ phrases.request,could you speak louder,هل يمكنك التحدث بصوت أ�
 phrases.request,could you give me a moment,هل يمكنك أن تمهلني لحظة,Czy masz chwilę,Bir dakikanı ayırır mısın,Чи не знайдете хвилинку для мене,Máte chvilku,Har du en stund
 phrases.reply,of course not,بالطبع لا,"Oczywiście, że nie",Tabii ki hayır,"Звісно, ні",Samozřejmě že ne,Naturligtvis inte
 phrases.reply,not yet,ليس بعد,Jeszcze nie,Henüz değil,Ще ні,Ještě ne,Inte än
-phrases.reply,I do not mind,لا مانع لدي,Nie mam nic przeciwko,Benim için fark etmez,Мені байдуже,Mně to nevadí,Jag har inget emot det
+phrases.reply,I do not mind,لا مانع لدي,Nie mam nic przeciwko,Benim için fark etmez,Я не проти,Mně to nevadí,Jag har inget emot det
 phrases.reply,that is true,هذا صحيح,To prawda,Bu doğru,Це правда,To je pravda,Det stämmer
 phrases.formal,I hope this finds you well,آمل أن تكون بخير,"Mam nadzieję, że u ciebie wszystko dobrze",Umarım iyisinizdir,"Сподіваюся, у вас усе добре","Doufám, že se vám daří dobře",Jag hoppas att ni mår bra
 phrases.formal,please excuse the late reply,أعتذر عن تأخر الرد,Przepraszam za późną odpowiedź,Geç cevap verdiğim için özür dilerim,Вибачте за пізню відповідь,Omlouvám se za pozdní odpověď,Ursäkta det sena svaret
@@ -40,7 +40,7 @@ phrases.shop_pay,I will pay now,سأدفع الآن,Płacę teraz,Şimdi ödüyo
 phrases.shop_pay,please put it in a bag,ضعه في كيس من فضلك,Proszę włożyć to do torby,Lütfen poşete koyun,"Покладіть це в пакет, будь ласка",Dejte to prosím do tašky,Lägg det i en påse tack
 phrases.shop_pay,do you accept cash,هل تقبلون الدفع نقدًا,Czy przyjmujecie gotówkę,Nakit kabul ediyor musunuz,Чи приймаєте ви готівку,Přijímáte hotovost,Tar ni emot kontanter
 phrases.eat_table,a table please,طاولة من فضلك,Stolik poproszę,Bir masa lütfen,"Столик, будь ласка",Stůl prosím,Ett bord tack
-phrases.eat_table,is this table free,هل هذه الطاولة فارغة,Czy ten stolik jest wolny,Bu masa boş mu,Цей столик вільний,Je tento stůl volný,Är det här bordet ledigt
+phrases.eat_table,is this table free,هل هذه الطاولة شاغرة,Czy ten stolik jest wolny,Bu masa boş mu,Цей столик вільний,Je tento stůl volný,Är det här bordet ledigt
 phrases.eat_table,we would like a table outside,نريد طاولة في الخارج,Prosimy o stolik na zewnątrz,Dışarıda bir masa istiyoruz,Нам потрібен столик надворі,Prosíme o stůl venku,Vi vill gärna ha ett bord utomhus
 phrases.eat_order,I would like tea,أريد شايًا,Poproszę herbatę,Çay istiyorum,"Мені чай, будь ласка",Dám si čaj,Jag vill gärna ha te
 phrases.eat_order,I would like coffee,أريد قهوة,Poproszę kawę,Kahve istiyorum,"Мені каву, будь ласка",Dám si kávu,Jag vill gärna ha kaffe
@@ -52,11 +52,11 @@ phrases.eat_diet,I prefer light food,أفضّل الطعام الخفيف,Wolę 
 phrases.eat_bill,the soup was good,كان الحساء لذيذًا,Zupa była dobra,Çorba güzeldi,Суп був смачним,Polévka byla dobrá,Soppan var god
 phrases.eat_bill,everything was lovely,كان كل شيء رائعًا,Wszystko było wspaniałe,Her şey harikaydı,Усе було чудово,Všechno bylo skvělé,Allt var underbart
 phrases.eat_bill,could we have a receipt,هل يمكننا الحصول على إيصال,Czy możemy dostać paragon,Fiş alabilir miyiz,Можна чек,Můžeme dostat účtenku,Kan vi få ett kvitto
-phrases.dir_ask,go back,ارجع إلى الخلف,Wróć,Geri dön,Поверніться назад,Vraťte se,Gå tillbaka
+phrases.dir_ask,go back,ارجع,Wróć,Geri dön,Поверніться назад,Vraťte se,Gå tillbaka
 phrases.dir_ask,cross the street,اعبر الشارع,Przejdź przez ulicę,Caddeyi geç,Перейдіть вулицю,Přejděte ulici,Korsa gatan
 phrases.dir_ask,take the first street,اتجه إلى الشارع الأول,Skręć w pierwszą ulicę,İlk sokağa gir,Поверніть на першу вулицю,Odbočte na první ulici,Ta första gatan
 phrases.transport,where is the ticket office,أين شباك التذاكر,Gdzie jest kasa biletowa,Bilet gişesi nerede,Де каса,Kde je pokladna,Var finns biljettkontoret
-phrases.transport,is this the right bus,هل هذه الحافلة الصحيحة,Czy to jest dobry autobus,Bu doğru otobüs mü,Це потрібний автобус,Je to správný autobus,Är det här rätt buss
+phrases.transport,is this the right bus,هل هذه الحافلة الصحيحة,Czy to właściwy autobus,Bu doğru otobüs mü,Це потрібний автобус,Je to správný autobus,Är det här rätt buss
 phrases.transport,where does this train go,إلى أين يذهب هذا القطار,Dokąd jedzie ten pociąg,Bu tren nereye gidiyor,Куди їде цей потяг,Kam jede tento vlak,Vart går det här tåget
 phrases.airport,where is passport control,أين مراقبة الجوازات,Gdzie jest kontrola paszportowa,Pasaport kontrolü nerede,Де паспортний контроль,Kde je pasová kontrola,Var är passkontrollen
 phrases.airport,my bag is heavy,حقيبتي ثقيلة,Moja torba jest ciężka,Çantam ağır,Моя сумка важка,Moje taška je těžká,Min väska är tung
@@ -99,8 +99,8 @@ phrases.tech,the sound is too low,الصوت منخفض جدًا,Dźwięk jest z
 phrases.tech,please update the app,حدّث التطبيق من فضلك,Zaktualizuj aplikację proszę,Lütfen uygulamayı güncelle,"Оновіть застосунок, будь ласка",Aktualizujte prosím aplikaci,Uppdatera appen tack
 phrases.feel,I need some sleep,أحتاج إلى النوم قليلًا,Muszę się wyspać,Biraz uykuya ihtiyacım var,Мені потрібно поспати,Potřebuji se vyspat,Jag behöver sova lite
 phrases.feel,I feel calm,أشعر بالهدوء,Czuję spokój,Sakin hissediyorum,Я відчуваю спокій,Cítím klid,Jag känner mig lugn
-phrases.feel,I feel relaxed,أشعر بالراحة,Czuję się swobodnie,Rahat hissediyorum,Мені комфортно,Cítím se uvolněně,Jag känner mig avslappnad
-phrases.opinion,that sounds interesting,يبدو هذا مثيرًا للاهتمام,Brzmi ciekawie,İlginç görünüyor,Звучить цікаво,Zní to zajímavě,Det låter intressant
+phrases.feel,I feel relaxed,أشعر بالاسترخاء,Czuję się swobodnie,Rahat hissediyorum,Мені комфортно,Cítím se uvolněně,Jag känner mig avslappnad
+phrases.opinion,that sounds interesting,يبدو هذا مثيرًا للاهتمام,Brzmi ciekawie,Kulağa ilginç geliyor,Звучить цікаво,Zní to zajímavě,Det låter intressant
 phrases.opinion,it is up to you,الأمر لك,Decyzja należy do ciebie,Karar senin,Вирішуйте самі,Je to na vás,Det är upp till dig
 phrases.opinion,I have no preference,ليس لدي تفضيل,Nie mam preferencji,Tercihim yok,У мене немає переваг,Nemám žádnou preferenci,Det spelar ingen roll för mig
 phrases.friends,I have a close friend,لدي صديق مقرب,Mam bliskiego przyjaciela,Yakın bir arkadaşım var,У мене є близький друг,Mám blízkého přítele,Jag har en nära vän
@@ -111,7 +111,7 @@ phrases.invite,please join us,انضم إلينا من فضلك,Dołącz do nas 
 phrases.invite,let us go together,لنذهب معًا,Chodźmy razem,Birlikte gidelim,Ходімо разом,Pojďme spolu,Vi går tillsammans
 phrases.time_plans,what day is it,ما اليوم,Jaki jest dziś dzień,Bugün günlerden ne,Який сьогодні день,Jaký je dnes den,Vilken dag är det
 phrases.time_plans,I am free tomorrow,غدًا لدي وقت,Jutro mam czas,Yarın boşum,Завтра в мене є час,Zítra mám čas,I morgon har jag tid
-phrases.time_plans,we have plenty of time,لدينا وقت كافٍ,Mamy dużo czasu,Bol vaktimiz var,У нас багато часу,Máme spoustu času,Vi har gott om tid
+phrases.time_plans,we have plenty of time,لدينا متسع كبير من الوقت,Mamy dużo czasu,Bol vaktimiz var,У нас багато часу,Máme spoustu času,Vi har gott om tid
 phrases.weather,it is warm today,الجو دافئ اليوم,Dziś jest ciepło,Bugün hava ılık,Сьогодні тепло,Dnes je teplo,Det är varmt idag
 phrases.weather,the sky is clear,السماء صافية,Niebo jest bezchmurne,Gökyüzü açık,Небо чисте,Obloha je jasná,Himlen är klar
 phrases.weather,it is very humid,الجو رطب جدًا,Jest bardzo wilgotno,Hava çok nemli,Дуже волого,Je velmi vlhko,Det är mycket fuktigt

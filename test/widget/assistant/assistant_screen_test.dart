@@ -131,7 +131,7 @@ void main() {
     );
     await tester.tap(find.widgetWithText(FilledButton, 'Save'));
     await settle(tester);
-    expect(find.text('Only HTTPS endpoints are allowed'), findsOneWidget);
+    expect(find.text('Use an HTTPS address without a key or password'), findsOneWidget);
     expect(find.text('Enter an API key'), findsOneWidget);
     expect(requests, isEmpty);
     await env.dispose();

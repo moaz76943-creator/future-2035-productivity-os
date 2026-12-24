@@ -443,7 +443,7 @@
   "@insightCardsDue": {
     "description": "Rule-based suggestion"
   },
-  "insightAllClear": "Everything is on track. Plan tomorrow or take a mindful break.",
+  "insightAllClear": "Everything is on track. Plan tomorrow or take a calm break.",
   "@insightAllClear": {
     "description": "Rule-based suggestion"
   },
@@ -6057,6 +6057,18 @@
   "@noteImage": {
     "description": "Accessibility label of a picture in a note"
   },
+  "noteImageAlignStart": "Align to start",
+  "@noteImageAlignStart": {
+    "description": "Picture options: align the picture to the side where text starts (left in LTR, right in RTL); do not translate as left"
+  },
+  "noteImageAlignEnd": "Align to end",
+  "@noteImageAlignEnd": {
+    "description": "Picture options: align the picture to the side where text ends (right in LTR, left in RTL); do not translate as right"
+  },
+  "noteImageWidth": "Picture width",
+  "@noteImageWidth": {
+    "description": "Picture options: accessibility label of the picture width slider"
+  },
   "noteAddImage": "Add picture",
   "@noteAddImage": {
     "description": "Toolbar: add a picture to the note"
@@ -6077,7 +6089,7 @@
   "@examDate": {
     "description": "Date picker title"
   },
-  "examToday": "Exam today. Good luck!",
+  "examToday": "Exam today. Trust the work you've done.",
   "@examToday": {
     "description": "Exam is today"
   },
@@ -6775,6 +6787,14 @@
   "@faqGamesA": {
     "description": "FAQ answer"
   },
+  "faqLearnQ": "How do I learn a language here?",
+  "@faqLearnQ": {
+    "description": "FAQ question: the languages unit (/learn)"
+  },
+  "faqLearnA": "Open Languages from Spaces or from the flashcards tab, then choose the language you are learning. Each language holds words, sentences, verbs and stories, with listening and grammar beside them. The daily path builds today's lesson from what is due, and things you answer correctly come back after longer gaps.",
+  "@faqLearnA": {
+    "description": "FAQ answer: where the languages door is, what each language holds, and how the daily path spaces reviews"
+  },
   "inviteFriendTitle": "Invite a friend",
   "@inviteFriendTitle": {
     "description": "Settings About: invite a friend (share sheet)"
@@ -7372,5 +7392,728 @@
   "faqReadingA": "Open “Reading practice” and paste text or import a file. Tap to listen. Press and hold a word or sentence to save it as a flashcard. You can also play nature sounds while you read.",
   "@faqReadingA": {
     "description": "FAQ answer"
+  },
+  "secWords": "Words",
+  "@secWords": {
+    "description": "Section name: the 15,000-word list."
+  },
+  "secSentences": "Sentences",
+  "@secSentences": {
+    "description": "Section name: 5,000 sentences, matched across languages."
+  },
+  "secVerbs": "Verbs",
+  "@secVerbs": {
+    "description": "Section name: verb index with full tables."
+  },
+  "secConversations": "Conversations",
+  "@secConversations": {
+    "description": "Section name: dialogues by situation."
+  },
+  "secCollocations": "Word combinations",
+  "@secCollocations": {
+    "description": "Section name: words that naturally go together. Plain wording, not the linguistics term."
+  },
+  "secGrammar": "Grammar in small steps",
+  "@secGrammar": {
+    "description": "Section name: short grammar lessons."
+  },
+  "secTexts": "Reading texts",
+  "@secTexts": {
+    "description": "Section name: graded texts with questions."
+  },
+  "secNumbersTime": "Numbers, time and dates",
+  "@secNumbersTime": {
+    "description": "Section name."
+  },
+  "secWordFamilies": "Word families",
+  "@secWordFamilies": {
+    "description": "Section name: words built from one root."
+  },
+  "secSynonymsAntonyms": "Similar and opposite words",
+  "@secSynonymsAntonyms": {
+    "description": "Section name. Plain wording beats synonyms/antonyms for most users."
+  },
+  "secCommonErrors": "Common mistakes",
+  "@secCommonErrors": {
+    "description": "Section name."
+  },
+  "secIdioms": "Everyday expressions",
+  "@secIdioms": {
+    "description": "Section name. NOTE: final naming waits on DECISIONS #6; the key is stable, only the label may change."
+  },
+  "secPrepositions": "Prepositions",
+  "@secPrepositions": {
+    "description": "Section name. Languages without prepositions still have the section, covering their particles or case endings, so translate the idea your language uses."
+  },
+  "secLetters": "Letters and script",
+  "@secLetters": {
+    "description": "Addition B2: the writing system, letter by letter."
+  },
+  "secExercises": "Exercises",
+  "@secExercises": {
+    "description": "Addition B4: exercises built from the content."
+  },
+  "secListening": "Listening and dictation",
+  "@secListening": {
+    "description": "Addition B3. Distinct from studyModeListening, which is a card mode."
+  },
+  "secStories": "Stories",
+  "@secStories": {
+    "description": "Addition B8: serialised stories."
+  },
+  "secDialectCompare": "Compare varieties",
+  "@secDialectCompare": {
+    "description": "Addition B6: dialect comparison. 'Varieties' avoids calling a language a dialect."
+  },
+  "learnDailyPath": "Your daily path",
+  "@learnDailyPath": {
+    "description": "Addition B1: the plan built from the level and goal the user picked. No placement test exists."
+  },
+  "learnGoalTracks": "Goal tracks",
+  "@learnGoalTracks": {
+    "description": "Addition B7: five tracks."
+  },
+  "learnDailyChallenge": "Daily challenge",
+  "@learnDailyChallenge": {
+    "description": "Addition B8."
+  },
+  "trackTravel": "Travel",
+  "@trackTravel": {
+    "description": "Goal track: travel."
+  },
+  "trackWork": "Work and interviews",
+  "@trackWork": {
+    "description": "Goal track: work."
+  },
+  "trackTech": "Technology",
+  "@trackTech": {
+    "description": "Goal track: tech."
+  },
+  "trackStudy": "Study and university",
+  "@trackStudy": {
+    "description": "Goal track: study."
+  },
+  "trackExam": "Exam preparation",
+  "@trackExam": {
+    "description": "Goal track: exam."
+  },
+  "exerciseWordMeaning": "What does this word mean?",
+  "@exerciseWordMeaning": {
+    "description": "exercise.word_meaning"
+  },
+  "exerciseFillBlank": "Choose the word that fits the gap.",
+  "@exerciseFillBlank": {
+    "description": "exercise.fill_blank"
+  },
+  "exerciseVerbForm": "Put the verb in the right form.",
+  "@exerciseVerbForm": {
+    "description": "exercise.verb_form"
+  },
+  "exerciseWordOrder": "Put the words in the right order.",
+  "@exerciseWordOrder": {
+    "description": "exercise.word_order"
+  },
+  "exerciseErrorCorrection": "One part of this sentence is wrong. Write it correctly.",
+  "@exerciseErrorCorrection": {
+    "description": "exercise.error_correction"
+  },
+  "packDownloadWithSize": "Download · {size}",
+  "@packDownloadWithSize": {
+    "description": "Button on a section that is not on the device.",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "packDownloading": "Downloading… {percent}",
+  "@packDownloading": {
+    "description": "While a section downloads. percent already carries its % sign.",
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "packOnDevice": "On this device · {size}",
+  "@packOnDevice": {
+    "description": "Downloaded section, with its size.",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "packNotDownloaded": "Not downloaded yet",
+  "@packNotDownloaded": {
+    "description": "Section state."
+  },
+  "packUpdateAvailable": "A newer version is available",
+  "@packUpdateAvailable": {
+    "description": "Manifest has a newer content version."
+  },
+  "packUpdate": "Update",
+  "@packUpdate": {
+    "description": "Button."
+  },
+  "packRemoveDownload": "Remove download",
+  "@packRemoveDownload": {
+    "description": "Frees space. The user does this; nothing is pruned automatically."
+  },
+  "packRemoveConfirmBody": "Your cards and your progress stay. You can download this section again whenever you want.",
+  "@packRemoveConfirmBody": {
+    "description": "Shown before removing a download. This promise is the architecture: content updates never touch user rows."
+  },
+  "packItemCount": "{count, plural, =1{1 item} other{{count} items}}",
+  "@packItemCount": {
+    "description": "Records in a section, from the manifest.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "packChecksumFailed": "The download didn't arrive intact, so nothing was changed. Try again.",
+  "@packChecksumFailed": {
+    "description": "sha256 mismatch. Plain words; no 'checksum' in the UI."
+  },
+  "packNeedsNewerApp": "This content needs a newer version of Deep Focus.",
+  "@packNeedsNewerApp": {
+    "description": "manifest min_app_version is above the installed app."
+  },
+  "packExplanationsIn": "Explanations in {language}",
+  "@packExplanationsIn": {
+    "description": "The seven explanation sections say which language they explain in.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "packNoExplanationsYet": "No explanations in {language} yet. The section is still here, and it will open in the language it has.",
+  "@packNoExplanationsYet": {
+    "description": "Never hide a section and never fall back silently.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "packStorageTitle": "Downloaded languages",
+  "@packStorageTitle": {
+    "description": "Settings screen listing what is on the device, by language and size."
+  },
+  "learnSectionEmpty": "This section is still being prepared for {language}.",
+  "@learnSectionEmpty": {
+    "description": "Section has no file in the manifest for this language.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "learnAddToStudy": "Add to study",
+  "@learnAddToStudy": {
+    "description": "Creates one flashcard from this item, with a stable content key."
+  },
+  "learnInStudy": "Already in your study",
+  "@learnInStudy": {
+    "description": "The item already has a card, so adding again would not duplicate it."
+  },
+  "learnProgressCount": "{done} of {total} done",
+  "@learnProgressCount": {
+    "description": "Section or track progress.",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "learnContinueWhereLeft": "Continue where you left off",
+  "@learnContinueWhereLeft": {
+    "description": "Resume card on the language screen."
+  },
+  "learnQuestionsCount": "{count, plural, =1{1 question} other{{count} questions}}",
+  "@learnQuestionsCount": {
+    "description": "Questions attached to a text or episode.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "learnScore": "{correct} of {total} correct",
+  "@learnScore": {
+    "description": "Result after a set of questions.",
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "learnKeyPhrases": "Key phrases",
+  "@learnKeyPhrases": {
+    "description": "Under a dialogue; each phrase can be added to study."
+  },
+  "learnSearchInSection": "Search in {section}",
+  "@learnSearchInSection": {
+    "description": "Search field hint inside a section.",
+    "placeholders": {
+      "section": {
+        "type": "String"
+      }
+    }
+  },
+  "learnNoResults": "Nothing matches your search.",
+  "@learnNoResults": {
+    "description": "Empty search result."
+  },
+  "learnLevel": "Level {level}",
+  "@learnLevel": {
+    "description": "CEFR level filter, e.g. Level A2. Keep the code itself unchanged.",
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "learnAllLevels": "All levels",
+  "@learnAllLevels": {
+    "description": "Level filter, unfiltered."
+  },
+  "learnConjugation": "Conjugation",
+  "@learnConjugation": {
+    "description": "Verb table title. The tenses and pronouns inside stay in the verb's own language."
+  },
+  "learnPlayAudio": "Play audio",
+  "@learnPlayAudio": {
+    "description": "Accessibility label for the speaker button."
+  },
+  "learnNoVoice": "This device has no voice for {language}, so there's nothing to play. You can add voices in the device settings.",
+  "@learnNoVoice": {
+    "description": "Phone TTS is the only voice. Say so plainly instead of substituting another language.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "learnVerbCellMissing": "The form that was due for review isn't in the current content, so there's no fair way to ask about it. You can read the table, and skipping won't count against you.",
+  "@learnVerbCellMissing": {
+    "description": "A scheduled verb cell the current content no longer holds. The step explains it and records nothing, rather than asking about another cell and storing the answer as evidence about this one."
+  },
+  "learnDictationHint": "Listen, then type what you hear.",
+  "@learnDictationHint": {
+    "description": "Dictation screen."
+  },
+  "learnPlayAgain": "Play again",
+  "@learnPlayAgain": {
+    "description": "Replay the audio."
+  },
+  "learnSlowPlayback": "Slower",
+  "@learnSlowPlayback": {
+    "description": "Slower playback toggle."
+  },
+  "learnLettersHint": "Tap a letter to see its shapes and hear it.",
+  "@learnLettersHint": {
+    "description": "Letters screen. No written pronunciation anywhere in this app."
+  },
+  "learnChallengeIntro": "A short mix from what you're learning. It changes every day, and it takes a few minutes.",
+  "@learnChallengeIntro": {
+    "description": "Daily challenge card."
+  },
+  "learnChallengeDone": "Today's challenge is done. Well done!",
+  "@learnChallengeDone": {
+    "description": "After finishing. No luck, no streak pressure."
+  },
+  "learnDialectPickTwo": "Choose two varieties to compare",
+  "@learnDialectPickTwo": {
+    "description": "Dialect comparison, first step."
+  },
+  "learnPathToday": "Today's plan",
+  "@learnPathToday": {
+    "description": "Daily path, today's slice."
+  },
+  "learnPathMinutesPerDay": "{count, plural, =1{1 minute a day} other{{count} minutes a day}}",
+  "@learnPathMinutesPerDay": {
+    "description": "How much time the user chose for the daily path.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "learnStoryEpisode": "Episode {n}",
+  "@learnStoryEpisode": {
+    "description": "Story episode label.",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "learnGoalDailyLife": "Daily life",
+  "@learnGoalDailyLife": {
+    "description": "Daily-path goal: home, food, shopping, health and family. It is a path goal, not one of the five goal tracks, so it cannot borrow a track name."
+  },
+  "learnPathReadyForLevel": "You have covered most of this level well. Try level {level} when you feel ready.",
+  "@learnPathReadyForLevel": {
+    "description": "Suggestion from measured accuracy, shown once. There is no placement test, so the app suggests and the learner decides; keep the wording an offer, never a verdict.",
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "learnPathConsiderLevel": "This level may be too hard for now. Level {level} may feel easier.",
+  "@learnPathConsiderLevel": {
+    "description": "The same suggestion in the other direction, when a week of answers says the chosen level is punishing rather than teaching. No blame in it.",
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "packNotNativeReviewed": "A native speaker has not reviewed this content yet.",
+  "@packNotNativeReviewed": {
+    "description": "Disclosure on the language screen, from the manifest's native_reviewed flag. Behind a build flag until DECISIONS 16 is decided, and translated now so that decision stays a flag."
+  },
+  "exerciseYours": "Your answer",
+  "@exerciseYours": {
+    "description": "Label above the learner's own order or correction when a mismatch is shown for them to judge. Never beside a red cross."
+  },
+  "exerciseOriginal": "The sentence as written",
+  "@exerciseOriginal": {
+    "description": "Label above the source sentence, whole, in the same panel."
+  },
+  "exerciseOrderMayAlsoBeRight": "This is the sentence's original order. Your order may also be correct in languages with free word order, so this does not count as a mistake.",
+  "@exerciseOrderMayAlsoBeRight": {
+    "description": "Why a different word order is not called wrong. The data stamps every word-order item show_source_order_not_proven_wrong, and this sentence is that stamp in words a learner can read."
+  },
+  "exerciseSelfCheck": "Compare the two and judge for yourself. A different wording can also be correct, so this does not count as a mistake.",
+  "@exerciseSelfCheck": {
+    "description": "The same honesty for a typed correction: a literal match is accepted, another wording is the learner's to judge."
+  },
+  "exerciseIWasWrong": "I really got it wrong",
+  "@exerciseIWasWrong": {
+    "description": "The small optional button that alone turns a mismatch into an Again, because the learner is the one who proved the mistake."
+  },
+  "exerciseOrderGivenFirst": "Given first word",
+  "@exerciseOrderGivenFirst": {
+    "description": "Screen-reader label for the locked first tile, which is given rather than chosen."
+  },
+  "learnDialectOnlyDifferences": "Only sentences with a clear difference worth learning are listed. The rest are written the same way in both, or differ only in wording.",
+  "@learnDialectOnlyDifferences": {
+    "description": "Dialect comparison lists only measured differences, so the screen says the rest agrees instead of letting the list imply the varieties are far apart."
+  },
+  "learnDialectNoFamily": "This language has no other variety in the app yet, so there is nothing to compare it with.",
+  "@learnDialectNoFamily": {
+    "description": "A language with no second variety in the app. No neighbour is substituted for it."
+  },
+  "learnStoryWords": "Words from this episode",
+  "@learnStoryWords": {
+    "description": "Heading over the target words of a story episode, after its questions and before its closing hook. The words themselves and their glosses come from the content, never from here."
+  },
+  "learnStoryNext": "Next episode",
+  "@learnStoryNext": {
+    "description": "Button under a story episode's closing hook that opens the next episode. The episode number follows it; the next title deliberately does not, because a title would answer the hook."
+  },
+  "learnWhoSaidIt": "Who said this?",
+  "@learnWhoSaidIt": {
+    "description": "Question after a dialogue and one replayed line. The two buttons are the speakers' names from the content, never letters, and the speaker's gender is not known, so keep the wording free of it where the language allows."
+  },
+  "learnWhoSaidItHint": "Listen to the whole dialogue, then hear one line again and choose who said it.",
+  "@learnWhoSaidItHint": {
+    "description": "Shown before the play button. The transcript stays hidden until the answer, so this line is what tells the learner the order."
+  },
+  "learnPlayLine": "Play the line",
+  "@learnPlayLine": {
+    "description": "Button that speaks the one line the question asks about. The line is not printed before the answer."
+  },
+  "learnLeechTitle": "Needs a different approach",
+  "@learnLeechTitle": {
+    "description": "Title of the screen listing items the daily path is holding back because they keep not sticking. About the item, never about the learner."
+  },
+  "learnLeechCard": "{count, plural, =1{1 item needs a different approach} other{{count} items need a different approach}}",
+  "@learnLeechCard": {
+    "description": "Quiet card on the daily path while items are held back today. Not a warning.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "learnLeechEmpty": "Nothing is stuck right now.",
+  "@learnLeechEmpty": {
+    "description": "Empty state. Plain, without manufactured celebration."
+  },
+  "learnLeechIntro": "These kept slipping away, so the daily path stopped asking them the same way. Here each one comes back whole first, and the question comes after. Nothing is deleted, and anything you treat or return goes back on the path with its history intact.",
+  "@learnLeechIntro": {
+    "description": "One short paragraph at the top of the list. Says what happened, what this screen does differently, and that nothing is deleted."
+  },
+  "learnLeechKnowThis": "I know this",
+  "@learnLeechKnowThis": {
+    "description": "The learner's own word that they know the item. The only way Easy is ever recorded."
+  },
+  "learnLeechKnown": "Noted. It stays on the path, and it will come back here only if it slips away three more times, each time after it seemed learned again.",
+  "@learnLeechKnown": {
+    "description": "Confirmation after 'I know this'. The three are three full cycles of seeming learned and then slipping, not three slips in one session, and the text says so."
+  },
+  "learnLeechLapses": "{count, plural, =1{slipped away once after it seemed learned} other{slipped away {count} times, each time after it seemed learned}}",
+  "@learnLeechLapses": {
+    "description": "Lapse count in a row's caption. A lapse here is Again from the review state only, so each one came after the item had graduated and seemed learned; the wording must say that, never 'you got it wrong N times'. Retrievability and stability are deliberately not shown.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "learnLeechLastReview": "last reviewed {date}",
+  "@learnLeechLastReview": {
+    "description": "Row caption. The date arrives already formatted for the interface language.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "learnLeechResume": "Bring it back",
+  "@learnLeechResume": {
+    "description": "Undoes a suspension from the set-aside list."
+  },
+  "learnLeechReturn": "Put it back on the path",
+  "@learnLeechReturn": {
+    "description": "Returns the item to the daily queue under watch, without a session and without erasing its history."
+  },
+  "learnLeechReturned": "Back on the path. It will come back here only if it slips away three more times, each time after it seemed learned again — not three slips in one session.",
+  "@learnLeechReturned": {
+    "description": "Confirmation after returning an item. The three is a real rule, not a figure of speech. The three are three full cycles of seeming learned and then slipping, not three slips in one session, and the text says so."
+  },
+  "learnLeechStartSession": "{count, plural, =1{Work on 1 item} other{Work on {count} items}}",
+  "@learnLeechStartSession": {
+    "description": "Button starting an optional treatment session of at most five items.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "learnLeechSuspend": "Set it aside for now",
+  "@learnLeechSuspend": {
+    "description": "The learner's own decision to suspend an item. Reversible, with an immediate undo."
+  },
+  "learnLeechSuspended": "Set aside by you",
+  "@learnLeechSuspended": {
+    "description": "Heading over items the learner suspended themselves, so the decision stays findable."
+  },
+  "learnLeechSuspendedSnack": "Set aside. You can find it at the bottom of this list.",
+  "@learnLeechSuspendedSnack": {
+    "description": "Confirmation with an undo action beside it."
+  },
+  "learnLeechTreatNow": "Work on it now",
+  "@learnLeechTreatNow": {
+    "description": "Action on one item, and the button on the daily path card."
+  },
+  "learnTextWords": "Words for this text",
+  "@learnTextWords": {
+    "description": "Heading above the words a graded text was written around: after the questions on an ordinary reading, before the text itself in a treatment session. Words, never phrases: texts ship no key expressions."
+  },
+  "learnTextWordsNote": "A word may not appear in the text in exactly this form.",
+  "@learnTextWordsNote": {
+    "description": "Quiet line under that heading. The word is shown in its dictionary form and the text often carries it inflected, so the line must not promise this spelling stands in the text."
+  },
+  "learnTextGrammar": "Grammar for this text",
+  "@learnTextGrammar": {
+    "description": "Heading above the grammar cards a graded text practises: after the questions and the words on an ordinary reading, before the text itself in a treatment session. Each card opens on tap; the list is three titles, not three explanations."
+  },
+  "learnRelatedGrammar": "Related grammar",
+  "@learnRelatedGrammar": {
+    "description": "Heading at the end of a grammar card, above the near-neighbour cards the data links it to."
+  },
+  "todayTitle": "Today",
+  "@todayTitle": {
+    "description": "Heading of the today card on the first screen: due cards, today's lesson and one optional drill, with no countdown and no pressure anywhere in it."
+  },
+  "todayReviewsDue": "{count, plural, =1{Review 1 card} other{Review {count} cards}}",
+  "@todayReviewsDue": {
+    "description": "The reviews step of today, capped to a kind dose after days away. Count is the cards shown now, not the whole backlog.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "todayReviewsDeferred": "{count, plural, =1{1 more will wait for your next session.} other{{count} more will wait for your next sessions.}}",
+  "@todayReviewsDeferred": {
+    "description": "Due cards beyond today's dose. They wait; nothing is lost and nothing is overdue in tone.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "todayLesson": "Today's lesson · {count} new · about {minutes} min",
+  "@todayLesson": {
+    "description": "Today's lesson step: new items in the real daily-path plan and about how many minutes the whole lesson takes.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "todayDrillOptional": "Extra practice, if you like: {section}",
+  "@todayDrillOptional": {
+    "description": "One optional practice section, chosen by a fixed rotation by date. It is an invitation, never a duty, and section is already the localized section name.",
+    "placeholders": {
+      "section": {
+        "type": "String"
+      }
+    }
+  },
+  "todayGoalProgress": "{minutes} of {target} minutes today",
+  "@todayGoalProgress": {
+    "description": "Minutes studied today toward the daily goal the learner chose. Hidden when the goal is off.",
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "todayGoalDone": "Today's goal is done. Anything more is a bonus, not a duty.",
+  "@todayGoalDone": {
+    "description": "The daily goal is met. More study is welcome and never owed."
+  },
+  "todayStreakDays": "{count, plural, =1{1 study day} other{{count} study days in a row}}",
+  "@todayStreakDays": {
+    "description": "Study days in a row, said as a plain fact beside the today heading. There is no flame icon and no warning colour; rest pauses the run and a broken run deletes nothing.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "todayRest": "Today is a rest day. Your progress stays exactly as it is.",
+  "@todayRest": {
+    "description": "Today is a declared rest day. It reads as rest, not as failure, and progress stays exactly as it is."
+  },
+  "todayMarkRest": "Make today a rest day",
+  "@todayMarkRest": {
+    "description": "Quiet button on the today card that declares today a rest day before any study."
+  },
+  "todayComeback": "Welcome back. A smaller dose today, so the pile doesn't decide for you.",
+  "@todayComeback": {
+    "description": "Note after an absence: a smaller dose today, so the backlog does not decide for the learner."
+  },
+  "reminderReviewsTitle": "Your cards are ready",
+  "@reminderReviewsTitle": {
+    "description": "Title of the single opt-in come-back reminder when cards are due."
+  },
+  "reminderReviewsBody": "{count, plural, =1{1 card is due for review.} other{{count} cards are due for review.}}",
+  "@reminderReviewsBody": {
+    "description": "Body of that reminder. At most one a day, only at the chosen time, never after studying or on a rest day.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderLessonTitle": "Today's lesson is ready",
+  "@reminderLessonTitle": {
+    "description": "Title of the single opt-in come-back reminder when no cards are due but a lesson waits."
+  },
+  "reminderLessonBody": "A short lesson whenever it suits you today.",
+  "@reminderLessonBody": {
+    "description": "Body of that reminder: a short lesson whenever it suits the learner today."
+  },
+  "settingsReminder": "Daily reminder",
+  "@settingsReminder": {
+    "description": "Settings switch for the daily come-back reminder. It starts off and only this switch turns it on."
+  },
+  "settingsReminderNote": "One reminder a day at the time you choose, and none on days you've already studied or set aside for rest.",
+  "@settingsReminderNote": {
+    "description": "What the reminder promises: one a day at the chosen time, and silence on days already studied or set aside for rest."
+  },
+  "settingsRestWeekday": "Weekly rest day",
+  "@settingsRestWeekday": {
+    "description": "Optional weekly rest day, picked from weekday chips. Tapping the chosen day again clears it."
+  },
+  "settingsGoalOff": "No daily goal",
+  "@settingsGoalOff": {
+    "description": "The zero choice of the daily goal. Off is a real choice, not a goal of nothing."
+  },
+  "learnLevelFoundation": "Foundation",
+  "@learnLevelFoundation": {
+    "description": "Browsing level 1 of 6, on the level chip and the search badge. A name for the material, never a grade of the learner; nothing is locked or tested."
+  },
+  "learnLevelBuilding": "Building",
+  "@learnLevelBuilding": {
+    "description": "Browsing level 2 of 6, on the level chip and the search badge. A name for the material, never a grade of the learner."
+  },
+  "learnLevelExpanding": "Expanding",
+  "@learnLevelExpanding": {
+    "description": "Browsing level 3 of 6, on the level chip and the search badge. A name for the material, never a grade of the learner."
+  },
+  "learnLevelMastery": "Mastery",
+  "@learnLevelMastery": {
+    "description": "Browsing level 4 of 6, on the level chip and the search badge. A name for the material, never a grade of the learner."
+  },
+  "learnLevelAdvanced": "Advanced",
+  "@learnLevelAdvanced": {
+    "description": "Browsing level 5 of 6, on the level chip and the search badge. Thinly authored (precise idioms, prepositions, fine errors and a wide vocabulary), so the name must not oversell it."
+  },
+  "learnLevelLibrary": "Extended library",
+  "@learnLevelLibrary": {
+    "description": "Browsing level 6 of 6: the open library beyond the path. Never a name that hints at a lock, a test or a promotion to earn."
+  },
+  "learnLevelFoundationHint": "The first words, sentences and letters; every language starts here",
+  "@learnLevelFoundationHint": {
+    "description": "One line under the level chips when level 1 is chosen, saying what is actually in it."
+  },
+  "learnLevelBuildingHint": "Whole everyday situations: shops, transport, home and simple work",
+  "@learnLevelBuildingHint": {
+    "description": "One line under the level chips when level 2 is chosen, saying what is actually in it."
+  },
+  "learnLevelExpandingHint": "Opinions, reasons and plans; you handle the unfamiliar, not only the memorized",
+  "@learnLevelExpandingHint": {
+    "description": "One line under the level chips when level 3 is chosen, saying what is actually in it."
+  },
+  "learnLevelMasteryHint": "Precision, shades of meaning and longer texts without translating in your head",
+  "@learnLevelMasteryHint": {
+    "description": "One line under the level chips when level 4 is chosen, saying what is actually in it."
+  },
+  "learnLevelAdvancedHint": "The most precise material we wrote: idioms, prepositions, fine errors and a wide vocabulary",
+  "@learnLevelAdvancedHint": {
+    "description": "One line under the level chips when level 5 is chosen. It describes the thin, precise material that exists, not a full advanced course."
+  },
+  "learnLevelLibraryHint": "Everything beyond the path, open to browse and search whenever you like",
+  "@learnLevelLibraryHint": {
+    "description": "One line under the level chips when the library is chosen: open to browse and search whenever the learner likes."
+  },
+  "learnLevelUnit": "Unit {unit} · {from}–{to}",
+  "@learnLevelUnit": {
+    "description": "Study unit within a level, e.g. Unit 3 · 41–60. A study unit, not a unit of measurement.",
+    "placeholders": {
+      "unit": {
+        "type": "int"
+      },
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
   }
 }

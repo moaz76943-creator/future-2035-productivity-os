@@ -7,7 +7,7 @@ common.ideas,instruction,تعليمات,təlimat
 common.ideas,issue,قضية,məsələ
 common.ideas,loyalty,ولاء,sədaqət
 common.ideas,obstacle,عقبة,əngəl
-common.ideas,occasion,مناسبة,münasibət
+common.ideas,occasion,مناسبة,tədbir
 common.ideas,shortcut,اختصار,qısayol
 common.ideas,virtue,فضيلة,fəzilət
 common.ideas,attitude,موقف,
@@ -18,17 +18,17 @@ common.ideas,mess,فوضى,qarışıqlıq
 common.ideas,reputation,سمعة,
 common.ideas,responsibility,مسؤولية,məsuliyyət
 common.ideas,trick,خدعة,hiylə
-common.objects,wand,عصا سحرية,əsa
+common.objects,wand,عصا سحرية,sehrli çubuq
 home.bedding_laundry,bleach,مبيض,ağardıcı
 home.electronics,earbuds,سماعات أذن,
 home.garden_clean,backyard,فناء خلفي,həyət
 home.garden_clean,sprinkler,رشاش,çiləyici
-home.house_rooms,acorn,بلوطة,palıdmeyvəsi
+home.house_rooms,acorn,بلوطة,palıd qozası
 home.house_rooms,basin,حوض,ləyən
 home.house_rooms,bookmark,فاصل كتاب,əlfəcin
 home.house_rooms,buckle,إبزيم,toqqa
 home.house_rooms,canvas,قماش الرسم,kətan
-home.house_rooms,furnace,فرن صهر,soba
+home.house_rooms,furnace,موقد تدفئة,soba
 home.house_rooms,lobby,ردهة,foye
 home.house_rooms,pail,دلو صغير,vedrə
 home.house_rooms,tenant,مستأجر,kirayəçi
@@ -51,7 +51,7 @@ life.cooking_methods,soak,ينقع,isladmaq
 life.cooking_methods,strain,يصفي,süzmək
 life.dairy_bakery,cupcake,كعكة صغيرة,
 life.dairy_bakery,curd,لبن رائب,
-life.dairy_bakery,lassi,لبن مخيض,ayran
+life.dairy_bakery,lassi,لبن مخيض,lassi
 life.feelings,awe,رهبة,heyrət
 life.feelings,frown,عبس,qaşqabaq
 life.feelings,giggle,قهقه,qıqqıldamaq
@@ -97,7 +97,7 @@ life.spices_grains,rye,جاودار,çovdar
 life.sweets_snacks,crackers,بسكويت مالح,krekerlər
 life.sweets_snacks,pretzels,بريتزل,kringel
 life.sweets_snacks,toffee,توفي,iris
-common.objects,banner,راية,bayraq
+common.objects,banner,راية,pankart
 common.objects,flask,قارورة,kolba
 common.objects,stick,عصا,çubuq
 common.objects,trap,فخ,tələ
@@ -113,7 +113,7 @@ home.house_rooms,vault,قبو,tağ
 home.tools_repair,beam,عارضة,tir
 home.tools_repair,crowbar,عتلة,lom
 home.tools_repair,filter,مرشح,filtr
-home.tools_repair,gauge,مقياس,ölçən
+home.tools_repair,gauge,مقياس,ölçü cihazı
 home.tools_repair,lever,رافعة,qol
 home.tools_repair,loom,نول,dəzgah
 home.tools_repair,mallet,مطرقة خشبية,
@@ -181,7 +181,7 @@ life.personality,selfishness,أنانية,eqoizm
 life.personality,stubbornness,عناد,inadkarlıq
 life.spices_grains,grain,حبة,taxıl
 life.spices_grains,maize,ذرة صفراء,qarğıdalı
-life.sweets_snacks,barfi,فادج,bərfi
+life.sweets_snacks,barfi,حلوى الحليب,bərfi
 life.sweets_snacks,brownie,براوني,brauni
 life.sweets_snacks,cheesecake,تشيز كيك,çizkeyk
 life.sweets_snacks,halwa,حلوى,halva

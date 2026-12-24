@@ -12,8 +12,8 @@ study.verbs_daily,invent,,,keksiä,menciptakan,,आविष्कार कर�
 life.feelings,jealousy,,,mustasukkaisuus,kecemburuan,sự ghen tuông,जलन,ความหึงหวง,,رشک,হিংসা,
 world.common_01,job,,,työ,pekerjaan,công việc,नौकरी,งาน,شغل,ملازمت,চাকরি,pekerjaan
 study.subjects,journalism,,újságírás,journalismi,jurnalisme,báo chí,,วารสารศาสตร์,روزنامه‌نگاری,صحافت,সাংবাদিকতা,kewartawanan
-world.transport_travel,journey,,hosszú utazás,pitkä matka,perjalanan panjang,hành trình dài,,การเดินทางไกล,سفر طولانی,طویل سفر,দীর্ঘ যাত্রা,perjalanan jauh
-study.verbs_daily,justify,,,perustella,membenarkan,biện minh,उचित ठहराना,แก้ตัว,توجیه کردن,جواز پیش کرنا,,
+world.transport_travel,journey,,hosszú utazás,pitkä matka,perjalanan panjang,hành trình dài,,การเดินทางไกล,سفر طولانی,سفر,দীর্ঘ যাত্রা,perjalanan jauh
+study.verbs_daily,justify,,,perustella,membenarkan,biện minh,उचित ठहराना,ให้เหตุผลสนับสนุน,توجیه کردن,جواز پیش کرنا,,
 life.hobbies,kayaking,,kajakozás,melonta,,chèo thuyền kayak,,พายเรือคายัค,,کیاکنگ,কায়াকিং,berkayak
 life.produce,kernel,,,ydin,inti biji,nhân hạt,गिरी,เมล็ดใน,مغز دانه,گری,শাঁস,isi biji
 world.environment,kiosk,,,kioski,kios,ki-ốt,कियोस्क,ซุ้มขายของ,کیوسک,کھوکھا,কিয়স্ক,
@@ -25,7 +25,7 @@ world.common_01,large,,,suuri,besar,,,,,,,
 world.environment,laser,,,laser,laser,laser,लेज़र,เลเซอร์,لیزر,لیزر,লেজার,laser
 study.verbs_daily,launch,,,laukaista,meluncurkan,phóng,प्रक्षेपित करना,ปล่อย,,لانچ کرنا,উৎক্ষেপণ করা,melancarkan
 world.geography,lava,,,laava,lava,dung nham,लावा,ลาวา,گدازه,لاوا,লাভা,lava
-study.verbs_daily,lean,,,nojata,bersandar,dựa,टिकना,เอนพิง,تکیه دادن,ٹیک لگانا,হেলান দেওয়া,bersandar
+study.verbs_daily,lean,,,nojata,bersandar,dựa,झुकना,เอนพิง,تکیه دادن,ٹیک لگانا,হেলান দেওয়া,bersandar
 world.wild_animals,lemur,,maki,,,vượn cáo,लीमर,ลีเมอร์,,لیمر,লেমুর,
 study.verbs_daily,lick,,,nuolla,menjilat,liếm,चाटना,เลีย,لیسیدن,چاٹنا,চাটা,menjilat
 world.safety,life jacket,,mentőmellény,pelastusliivi,jaket pelampung,áo phao,,เสื้อชูชีพ,جلیقه نجات,لائف جیکٹ,লাইফ জ্যাকেট,jaket keselamatan
@@ -41,7 +41,7 @@ world.plants_trees,marigold,,körömvirág,,,hoa cúc vạn thọ,,ดอกด�
 study.verbs_daily,mark,,megjelölni,merkitä,menandai,đánh dấu,,ทำเครื่องหมาย,علامت زدن,نشان لگانا,চিহ্নিত করা,menanda
 life.shopping,markdown,,árleszállítás,,potongan harga,,मूल्य में कटौती,,کاهش قیمت,,মূল্য হ্রাস,potongan harga
 world.shapes_sizes,medium,,közepes,keskikokoinen,sedang,vừa,,ปานกลาง,متوسط,درمیانہ,মাঝারি,
-study.verbs_daily,mend,,,,menambal,vá,मरम्मत करना,ปะ,وصله زدن,مرمت کرنا,মেরামত করা,
+study.verbs_daily,mend,,,,menambal,vá,मरम्मत करना,ปะ,تعمیر کردن,مرمت کرنا,মেরামত করা,
 life.feelings,mercy,,,armo,belas kasihan,lòng thương xót,,ความเมตตา,رحمت,,দয়া,
 study.adjectives,mighty,,,mahtava,perkasa,hùng mạnh,शक्तिशाली,ยิ่งใหญ่,نیرومند,طاقتور,,perkasa
 study.adjectives,mild,,,lauhkea,sedang,ôn hòa,सौम्य,,,,মৃদু,
@@ -54,14 +54,14 @@ study.computing,motherboard,,,emolevy,papan induk,bo mạch chủ,मदरब�
 study.verbs_daily,motivate,,,motivoida,memotivasi,thúc đẩy,,กระตุ้น,انگیزه دادن,,অনুপ্রেরণা দেওয়া,
 world.common_01,movement,,,,gerakan,,,การเคลื่อนไหว,حرکت,حرکت,,pergerakan
 study.verbs_daily,mumble,,,mumista,bergumam,lầm bầm,बुदबुदाना,พึมพำ,زمزمه کردن,بڑبڑانا,বিড়বিড় করা,
-study.verbs_daily,murmur,,suttogás,sorina,bisikan,tiếng thì thầm,,เสียงกระซิบ,زمزمه,سرگوشی,ফিসফিস,bisikan
+study.verbs_daily,murmur,,mormolni,sorina,berbisik,lẩm bẩm,,พึมพำเบาๆ,زمزمه کردن,سرگوشی کرنا,বিড়বিড় করা,berbisik
 world.sea_life,mussel,,,,kerang hijau,,,หอยแมลงภู่,,,,
 study.adjectives,naughty,,,tuhma,nakal,nghịch ngợm,शरारती,ซน,شیطان,شرارتی,দুষ্টু,nakal
 study.verbs_daily,neglect,,,laiminlyödä,mengabaikan,bỏ bê,उपेक्षा करना,,,,অবহেলা করা,
 world.environment,neutron,,,neutroni,neutron,,न्यूट्रॉन,นิวตรอน,نوترون,نیوٹران,নিউট্রন,neutron
-world.space,new moon,,újhold,,bulan baru,trăng non,,จันทร์ดับ,ماه نو,نیا چاند,অমাবস্যা,bulan baru
+world.space,new moon,,újhold,,bulan baru,trăng mới,,จันทร์ดับ,ماه نو,نیا چاند,অমাবস্যা,bulan baru
 study.adjectives,noble,,,jalo,mulia,cao quý,कुलीन,สูงศักดิ์,نجیب,شریف,মহৎ,mulia
-study.verbs_daily,nod,,,nyökätä,mengangguk,gật đầu,सिर हिलाना,พยักหน้า,سر تکان دادن,سر ہلانا,মাথা নাড়ানো,mengangguk
+study.verbs_daily,nod,,,nyökätä,mengangguk,gật đầu,हामी में सिर हिलाना,พยักหน้า,سر تکان دادن,سر ہلانا,মাথা নাড়ানো,mengangguk
 study.adjectives,noisy,,,meluisa,bising,,शोरगुल वाला,,پرسروصدا,شور والا,কোলাহলপূর্ণ,bising
 study.documents,notary,,közjegyző,notaari,notaris,công chứng viên,,โนตารี,سردفتر,نوٹری,নোটারি,
 world.common_01,note,,feljegyzés,muistiinpano,catatan,ghi chú,,,یادداشت,,টীকা,nota
@@ -91,12 +91,12 @@ life.feelings,patience,,,kärsivällisyys,kesabaran,sự kiên nhẫn,धैर�
 world.sea_life,pearl oyster,,gyöngykagyló,,tiram mutiara,trai ngọc,,หอยมุก,صدف مروارید,موتی کی سیپ,মুক্তা ঝিনুক,tiram mutiara
 world.sea_life,perch,,,ahven,,cá rô,पर्च मछली,ปลาเพิร์ช,سوف,پرچ مچھلی,পার্চ মাছ,
 study.verbs_daily,persuade,,,,membujuk,,मना लेना,ชักชวน,,راضی کرنا,রাজি করানো,
-world.farm,pesticide,,növényvédő szer,torjunta-aine,pestisida,thuốc trừ sâu,,ยาฆ่าแมลง,آفت‌کش,کیڑے مار دوا,কীটনাশক,racun perosak
+world.farm,pesticide,,növényvédő szer,torjunta-aine,pestisida,thuốc trừ sâu,,สารกำจัดศัตรูพืช,آفت‌کش,کیڑے مار دوا,কীটনাশক,racun perosak
 world.farm_pets,pet cat,,házi macska,lemmikkikissa,kucing peliharaan,mèo cưng,,แมวเลี้ยง,گربه خانگی,پالتو بلی,পোষা বিড়াল,kucing peliharaan
 world.farm_pets,pet dog,,házi kutya,lemmikkikoira,anjing peliharaan,chó cưng,,สุนัขเลี้ยง,سگ خانگی,پالتو کتا,পোষা কুকুর,anjing peliharaan
 world.farm_pets,pet shop,,állatkereskedés,lemmikkieläinkauppa,toko hewan peliharaan,cửa hàng thú cưng,,ร้านขายสัตว์เลี้ยง,,پالتو جانوروں کی دکان,পোষা প্রাণীর দোকান,kedai haiwan peliharaan
-world.shapes_sizes,petite,,apró termetű,pienikokoinen,mungil,nhỏ nhắn,,ตัวเล็ก,ریزنقش,چھوٹے قد کا,ছোটখাটো,kecil molek
-world.transport_travel,petrol pump,,benzinkút,huoltoasema,pompa bensin,cây xăng,,,,,,pam minyak
+world.shapes_sizes,petite,,apró termetű,pienikokoinen,mungil,nhỏ nhắn,,ตัวเล็ก,ریزنقش,چھوٹے قد کی,ছোটখাটো,kecil molek
+world.transport_travel,petrol pump,,benzinkút,polttoainepumppu,pompa bensin,trụ bơm xăng,,,,,,pam minyak
 world.common_01,picture,,kép,,gambar,,,,تصویر,,,
 study.verbs_daily,pierce,,,lävistää,menusuk,,छेदना,เจาะ,سوراخ کردن,چھیدنا,ছিদ্র করা,
 world.sea_life,pike,,,hauki,ikan tombak,cá chó,पाइक मछली,ปลาไพก์,ماهی پایک,پائیک مچھلی,পাইক মাছ,ikan pike
@@ -110,8 +110,8 @@ study.quantities,plenty,,bőség,runsaus,berlimpah,,,มากมาย,فراو
 world.farm,plough,,eke,aura,bajak,cái cày,,คันไถ,,,,bajak
 world.environment,pollen,,,siitepöly,serbuk sari,phấn hoa,पराग,ละอองเรณู,گرده,,পরাগ,
 life.food_drink,porridge,,,puuro,bubur,cháo,,โจ๊ก,فرنی,,,bubur
-world.water_sea,port city,,kikötőváros,satamakaupunki,kota pelabuhan,thành phố cảng,,เมืองท่า,شهر بندری,بندرگاہ شہر,বন্দর শহর,bandar pelabuhan
-world.farm,poultry farm,,baromfitelep,,peternakan unggas,trang trại gia cầm,,ฟาร์มสัตว์ปีก,مرغداری,مرغی خانہ,পোলট্রি ফার্ম,ladang ayam
+world.water_sea,port city,,kikötőváros,satamakaupunki,kota pelabuhan,thành phố cảng,,เมืองท่า,شهر بندری,بندرگاہی شہر,বন্দর শহর,bandar pelabuhan
+world.farm,poultry farm,,baromfitelep,,peternakan unggas,trang trại gia cầm,,ฟาร์มสัตว์ปีก,مرغداری,پولٹری فارم,পোলট্রি ফার্ম,ladang ayam
 study.quantities,pound,,font,punta,pon,pound,,ปอนด์,پوند,پاؤنڈ,পাউন্ড,paun
 world.geography,prairie,,,preeria,padang rumput,thảo nguyên,,ทุ่งหญ้าแพรี,دشت علفی,گھاس کا میدان,তৃণভূমি,padang rumput
 study.adjectives,precious,,,arvokas,berharga,quý giá,बहुमूल्य,ล้ำค่า,گران‌بها,قیمتی,মূল্যবান,berharga
@@ -119,7 +119,7 @@ study.language_learning,preposition word,,elöljárószó,prepositio,,giới t�
 study.verbs_daily,press,,megnyomni,painaa,menekan,nhấn,,กด,فشار دادن,دبانا,চাপা,
 world.common_01,pressure,,nyomás,paine,tekanan,áp suất,,ความดัน,فشار,دباؤ,চাপ,tekanan
 life.cooking_methods,pressure cook,,gyorsfőzőben főzni,keittää painekattilassa,,nấu bằng nồi áp suất,,ต้มด้วยหม้ออัดแรงดัน,با زودپز پختن,پریشر ککر میں پکانا,প্রেশার কুকারে রান্না করা,memasak dengan periuk tekanan
-study.verbs_daily,pretend,,,teeskennellä,berpura-pura,giả vờ,दिखावा करना,แสร้ง,وانمود کردن,بہانہ کرنا,ভান করা,berpura-pura
+study.verbs_daily,pretend,,,teeskennellä,berpura-pura,giả vờ,होने का दिखावा करना,แสร้ง,وانمود کردن,دکھاوا کرنا,ভান করা,berpura-pura
 study.verbs_daily,prevent,,,estää,mencegah,ngăn ngừa,रोकना,ป้องกัน,جلوگیری کردن,روکنا,প্রতিরোধ করা,mencegah
 world.professions,principal teacher,,iskolaigazgató,rehtori,kepala sekolah,,,ครูใหญ่,,,,
 world.common_01,private,,magán,yksityinen,pribadi,riêng tư,,,خصوصی,نجی,,persendirian
@@ -128,15 +128,15 @@ study.verbs_daily,promote,,,edistää,mempromosikan,quảng bá,बढ़ाव�
 study.verbs_daily,pronounce,,kiejteni,ääntää,mengucapkan,phát âm,,ออกเสียง,تلفظ کردن,تلفظ کرنا,উচ্চারণ করা,menyebut
 study.verbs_daily,propose,,,ehdottaa,mengusulkan,,प्रस्ताव रखना,เสนอ,پیشنهاد دادن,تجویز کرنا,প্রস্তাব করা,mencadangkan
 study.verbs_daily,prove,,,todistaa,membuktikan,chứng minh,सिद्ध करना,พิสูจน์,ثابت کردن,ثابت کرنا,প্রমাণ করা,membuktikan
-world.geography,puddle,,,lätäkkö,genangan,vũng nước,पोखर,แอ่งน้ำ,چاله آب,چھوٹا گڑھا,ডোবা,lopak
+world.geography,puddle,,,lätäkkö,genangan,vũng nước,पानी का छोटा गड्ढा,แอ่งน้ำ,چاله آب,پانی کا چھوٹا جوہڑ,ডোবা,lopak
 study.verbs_daily,punish,,,rangaista,menghukum,trừng phạt,सज़ा देना,ลงโทษ,مجازات کردن,سزا دینا,শাস্তি দেওয়া,menghukum
 world.environment,pupil,,,oppilas,murid,,,,,,,murid
 study.verbs_daily,pursue,,,ajaa takaa,mengejar,theo đuổi,,,,تعاقب کرنا,,
-world.environment,quarry,,,louhos,tambang batu,mỏ đá,खदान,เหมืองหิน,معدن سنگ,پتھر کی کان,পাথরের খনি,kuari
+world.environment,quarry,,,louhos,tambang batu,mỏ đá,पत्थर की खदान,เหมืองหิน,معدن سنگ,پتھر کی کان,পাথরের খনি,kuari
 world.farm_pets,rabbit pet,,házi nyúl,lemmikkikani,kelinci peliharaan,thỏ cưng,,กระต่ายเลี้ยง,خرگوش خانگی,پالتو خرگوش,পোষা খরগোশ,arnab peliharaan
 world.jobs_sports,race track,,versenypálya,kilparata,lintasan balap,đường đua,,สนามแข่ง,پیست مسابقه,ریس ٹریک,রেস ট্র্যাক,litar lumba
 world.environment,radiation,,,säteily,radiasi,bức xạ,विकिरण,รังสี,تابش,تابکاری,বিকিরণ,sinaran
-world.water_sea,raft,,tutaj,lautta,rakit,bè,,แพ,,بیڑا,ভেলা,rakit
+world.water_sea,raft,,tutaj,lautta,rakit,bè,,แพ,,تختوں کی کشتی,ভেলা,rakit
 world.buildings_places,ramp,,,ramppi,jalan landai,dốc,ढलान,ทางลาด,سطح شیب‌دار,ڈھلوان,ঢালু পথ,tanjakan
 world.geography,rapids,,,koski,jeram,thác ghềnh,तेज़ धारा,แก่ง,تندآب,تیز دھارا,খরস্রোত,jeram
 life.kids_play,rattle,,csörgő,,,lục lạc,,กระดิ่งเด็ก,جغجغه,جھنجھنا,ঝুমঝুমি,gegar
@@ -148,13 +148,13 @@ study.verbs_daily,recognize,,,,mengenali,,,,شناختن,پہچاننا,চে�
 study.verbs_daily,recover,,,toipua,pulih,,,ฟื้นตัว,,صحت یاب ہونا,,pulih
 world.shapes_sizes,rectangle shape,,téglalap alakú,suorakulmion muotoinen,berbentuk persegi panjang,,,รูปสี่เหลี่ยมผืนผ้า,مستطیلی,مستطیل نما,আয়তক্ষেত্র আকার,berbentuk segi empat tepat
 study.verbs_daily,reduce,,,vähentää,mengurangi,giảm,घटाना,ลด,کاهش دادن,کم کرنا,কমানো,mengurangkan
-world.sea_life,reef,,zátony,riutta,,rạn,,แนวหินใต้น้ำ,صخره زیرآبی,چٹانی ٹیلہ,,terumbu
+world.sea_life,reef,,zátony,riutta,,rạn,,แนวหินใต้น้ำ,صخره زیرآبی,زیر آب چٹان,,terumbu
 world.jobs_sports,referee whistle,,játékvezetői síp,tuomarin pilli,peluit wasit,còi trọng tài,,นกหวีดกรรมการ,سوت داور,ریفری کی سیٹی,রেফারির বাঁশি,wisel pengadil
-life.hobbies,rehearsal,,,,latihan,buổi diễn tập,रिहर्सल,การซ้อม,تمرین نمایش,ریہرسل,মহড়া,raptai
+life.hobbies,rehearsal,,,,latihan,buổi tập dượt,रिहर्सल,การซ้อม,تمرین نمایش,ریہرسل,মহড়া,raptai
 study.verbs_daily,rejoice,,,iloita,bersukacita,,हर्षित होना,,شادی کردن,خوش ہونا,আনন্দ করা,bergembira
 study.verbs_daily,relax,,,rentoutua,bersantai,thư giãn,,,,,,
 study.verbs_daily,release,,,vapauttaa,membebaskan,thả ra,रिहा करना,ปล่อยตัว,آزاد کردن,رہا کرنا,মুক্তি দেওয়া,membebaskan
-life.feelings,relief,,,helpotus,kelegaan,sự nhẹ nhõm,राहत,ความโล่งใจ,آسودگی,سکون,স্বস্তি,kelegaan
+life.feelings,relief,,,helpotus,kelegaan,sự nhẹ nhõm,राहत,ความโล่งใจ,آسودگی,راحت,স্বস্তি,kelegaan
 study.verbs_daily,rely,,,luottaa,mengandalkan,tin cậy vào,,,تکیه کردن,بھروسا کرنا,ভরসা করা,
 study.verbs_daily,remain,,,jäädä,tetap tinggal,ở lại,बने रहना,คงอยู่,باقی ماندن,باقی رہنا,থেকে যাওয়া,
 study.verbs_daily,remove,,,,menghapus,loại bỏ,हटाना,ถอดออก,برداشتن,ہٹانا,সরিয়ে ফেলা,mengalihkan
@@ -162,14 +162,14 @@ study.verbs_daily,replace,,,korvata,mengganti,thay thế,,,جایگزین کرد
 study.verbs_daily,represent,,,edustaa,mewakili,đại diện,प्रतिनिधित्व करना,เป็นตัวแทน,نمایندگی کردن,نمائندگی کرنا,প্রতিনিধিত্ব করা,mewakili
 study.verbs_daily,request,,,pyytää,meminta,yêu cầu,अनुरोध करना,ร้องขอ,درخواست کردن,درخواست کرنا,অনুরোধ করা,memohon
 study.verbs_daily,require,,,,memerlukan,,आवश्यकता होना,,,درکار ہونا,,memerlukan
-world.safety,rescue,,,pelastus,penyelamatan,cứu hộ,,การช่วยเหลือ,نجات,بچاؤ,উদ্ধার,penyelamatan
+world.safety,rescue,,,pelastaa,penyelamatan,cứu hộ,,การช่วยเหลือ,نجات,بچاؤ,উদ্ধার,penyelamatan
 study.verbs_daily,resist,,,,melawan,chống cự,प्रतिरोध करना,ต่อต้าน,مقاومت کردن,مزاحمت کرنا,,
 study.verbs_daily,restore,,,,memulihkan,khôi phục,बहाल करना,ฟื้นฟู,بازیابی کردن,بحال کرنا,পুনরুদ্ধার করা,memulihkan
 life.shopping,retailer,,,vähittäiskauppias,pengecer,nhà bán lẻ,खुदरा विक्रेता,ผู้ค้าปลีก,خرده‌فروش,پرچون فروش,খুচরা বিক্রেতা,
 study.verbs_daily,retire,,nyugdíjba vonulni,jäädä eläkkeelle,pensiun,nghỉ hưu,,เกษียณ,بازنشسته شدن,ریٹائر ہونا,অবসর নেওয়া,bersara
 study.verbs_daily,reveal,,,,mengungkap,tiết lộ,प्रकट करना,เปิดเผย,آشکار کردن,ظاہر کرنا,,
 world.wild_animals,rhino,,,,badak,tê giác,,,,,গন্ডার,
-life.meat_fish,ribs,,bordák,kylkiluut,tulang rusuk,,,,دنده‌ها,پسلیاں,,
+life.meat_fish,ribs,,bordák,kylkiluut,iga,,,,دنده‌ها,پسلیاں,,
 study.adjectives,rigid,,,jäykkä,kaku,cứng nhắc,,แข็งทื่อ,سفت,,অনমনীয়,kaku
 study.phone_comm,ringtone,,csengőhang,soittoääni,nada dering,nhạc chuông,,,زنگ تلفن,رنگ ٹون,রিংটোন,nada dering
 world.water_sea,river mouth,,folyótorkolat,joensuu,muara sungai,cửa sông,,ปากแม่น้ำ,مصب رودخانه,دریا کا دہانہ,নদীর মোহনা,muara sungai

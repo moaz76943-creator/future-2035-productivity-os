@@ -1,8 +1,8 @@
 branch,en,ar,lt,lv,et,sl,gl,af,sq,mk,be,fil
 world.materials_shop,bracelet,,,aproce,,,,,byzylyk,нараквица,бранзалет,
-world.materials_shop,cash counter,,,,,,,kasregister,,,,
+world.materials_shop,cash counter,,,,,,,toonbank,,,,
 world.materials_shop,earrings,,,,kõrvarõngad,,pendentes,oorbelle,vathë,обетки,завушніцы,
-world.materials_shop,hardware shop,,geležies gaminių parduotuvė,būvmateriālu veikals,tarbekaubapood,trgovina z železnino,ferretería,hardewarewinkel,dyqan ndërtimi,железара,гаспадарчая крама,tindahan ng hardware
+world.materials_shop,hardware shop,,geležies gaminių parduotuvė,saimniecības preču veikals,tarbekaubapood,trgovina z železnino,ferraxaría,ysterwarewinkel,dyqan ndërtimi,железара,гаспадарчая крама,tindahan ng hardware
 world.materials_shop,jeweler,,,juvelieris,juveelitöötaja,zlatar,xoieiro,juwelier,argjendar,златар,ювелір,alahero
 world.materials_shop,necklace,,,,,,,,gjerdan,ѓердан,каралі,
 world.materials_shop,shop owner,,,,,,dono da tenda,winkeleienaar,pronar dyqani,сопственик на продавница,уладальнік крамы,
@@ -22,7 +22,7 @@ life.senses,shine,,,,,,,,,,,
 life.senses,sticky,,,,,lepljiv,,,,леплив,ліпкі,
 life.senses,tasteless,,beskonis,,,,,smaaklos,,без вкус,бяссмакавы,walang lasa
 life.senses,wet,,,,,,,,i lagur,мокар,мокры,
-life.senses,stench,,smarvė,smaka,hais,smrad,fedor,stank,erë e keqe,смрдеа,смурод,
+life.senses,stench,,smarvė,smirdoņa,hais,smrad,fedor,stank,erë e keqe,смрдеа,смурод,
 home.appliances,air fryer,,,gaisa cepeškrāsns,,cvrtnik na vroč zrak,,lugbraaier,fritezë ajri,,аэрагриль,air fryer
 home.appliances,ceiling fan,,lubų ventiliatorius,,laeventilaator,stropni ventilator,ventilador de teito,plafonwaaier,ventilator tavani,тавански вентилатор,столевы вентылятар,bentilador sa kisame
 home.appliances,coffee maker,,,,kohvimasin,aparat za kavo,cafeteira,koffiemasjien,makinë kafeje,апарат за кафе,кававарка,
@@ -51,12 +51,12 @@ world.transport_travel,road trip,,kelionė automobiliu,ceļojums ar automašīnu
 world.transport_travel,toll,,,ceļa nodeva,teetasu,cestnina,peaxe,tolgeld,pagesë rruge,патарина,платная дарога,toll
 world.transport_travel,traffic jam,,,,,,,,,,затор,
 world.transport_travel,train ticket,,traukinio bilietas,vilciena biļete,rongipilet,vlakovna vozovnica,billete de tren,treinkaartjie,biletë treni,билет за воз,білет на цягнік,tiket sa tren
-study.office_tech,binder,,segtuvas,reģistrators,kaustik,,carpeta,,,фасцикла,,binder
-study.office_tech,briefcase,,portfelis,portfelis,diplomaat,aktovka,maletín,aktetas,çantë dore,актовка,партфель,
+study.office_tech,binder,,segtuvas,reģistrators,kiirköitja,,carpeta,,,фасцикла,,binder
+study.office_tech,briefcase,,portfelis,portfelis,diplomaat,aktovka,maletín,aktetas,çantë dokumentesh,актовка,партфель,
 study.office_tech,clipboard,,lenta su spaustuku,planšete,klambrilaud,podloga s sponko,portapapeis,knipbord,bllok me kapëse,табла со штипка,,
 study.office_tech,conference call,,,konferences zvans,konverentskõne,,conferencia telefónica,konferensieoproep,telefonatë konference,конференциски повик,канферэнц-выклік,conference call
 study.office_tech,desk lamp,,stalo lempa,,,,lámpada de mesa,lessenaarlamp,llambë tavoline,,,
-study.office_tech,hole punch,,,caurumsitis,augupuurija,luknjač,perforadora,ponsmasjien,shpues letre,,дзіркапрабівальнік,butas na pamunch
+study.office_tech,hole punch,,,caurumsitis,augupuurija,luknjač,perforadora,ponsmasjien,shpues letre,,дзіркапрабівальнік,pangbutas ng papel
 study.office_tech,ink cartridge,,,tintes kasetne,tindikassett,kartuša s črnilom,cartucho de tinta,inkpatroon,kartoçë boje,,,
 study.office_tech,mouse pad,,pelės kilimėlis,peles paliktnis,hiirematt,podloga za miško,,muismatjie,tapet maus,подлога за глувче,кілімок для мышы,mouse pad
 study.office_tech,scanner,,,,,,,,,,,
@@ -67,7 +67,7 @@ study.office_tech,whiteboard marker,,,,,,,,,,маркер для дошкі,mark
 life.clothing,anorak,,,,,anorak,,,,,,anorak
 life.clothing,bow tie,,,,,,,,,,,bow tie
 life.clothing,coveralls,,,,,,,,,,,coverall
-life.clothing,dungarees,,,,,,pantalóns de peto,,pantallona me kllapa,,,dungaree
+life.clothing,dungarees,,,,,,pantalóns de peto,,pantallona me rripa,,,dungaree
 life.clothing,earmuffs,,ausinės nuo šalčio,,,,,,,,,earmuffs
 life.clothing,fleece jacket,,,,,,,,,,,fleece jacket
 life.clothing,handbag,,rankinė,rokassoma,käekott,ročna torbica,,handsak,çantë dore,ташна,,
@@ -75,7 +75,7 @@ life.clothing,headband,,,,,,,,,,,headband
 life.clothing,joggers,,,,,,,,,,,jogger pants
 life.clothing,knitwear,,,,,,,,,,,knitwear
 life.clothing,lace,,,,,,,,,,,puntas
-life.clothing,leggings,,triko,,,,,beenmaste,,,,
+life.clothing,leggings,,tamprės,,,,,beenmaste,,,,
 life.clothing,locket,,medalionas,medaljons,medaljon,medaljon,medallón,medaljon,medalion,медалјон,медальён,locket
 life.clothing,overalls,,,,,,,,,,,overalls
 life.clothing,pinafore,,,,,,,,,,,pandong
@@ -102,7 +102,7 @@ study.media_news,comedy,,,komēdija,,,,,komedi,комедија,камедыя,
 study.media_news,comment,,,,kommentaar,,comentario,kommentaar,koment,коментар,каментарый,
 study.media_news,editor,,,,toimetaja,,editor,redakteur,redaktor,уредник,рэдактар,
 study.media_news,episode,,,,episood,,episodio,episode,episod,епизода,серыя,episode
-study.media_news,fake news,,,,valeuudised,,noticias falsas,vals nuus,lajme të rreme,лажни вести,ілжывыя навіны,
+study.media_news,fake news,,,,valeuudised,,novas falsas,vals nuus,lajme të rreme,лажни вести,ілжывыя навіны,
 study.media_news,film,,,,,,,film,,,,
 study.media_news,hashtag,,,,,,,,,,,
 study.media_news,reporter,,,,reporter,,reporteiro,verslaggewer,reporter,,рэпарцёр,
@@ -111,13 +111,13 @@ study.media_news,series,,,,,,serie,,serial,серија,серыял,
 study.media_news,share,,,,,,,,,,,
 study.media_news,trailer,,anonsas,treileris,treiler,napovednik,tráiler,voorskou,,трејлер,трэйлер,
 study.media_news,weather report,,,laika ziņas,,,parte meteorolóxico,weerberig,parashikim i motit,,,
-study.media_news,sports news,,sporto naujienos,sporta ziņas,spordiuudised,športne novice,noticias deportivas,sportnuus,lajme sportive,спортски вести,спартыўныя навіны,balita sa palakasan
+study.media_news,sports news,,sporto naujienos,sporta ziņas,spordiuudised,športne novice,novas deportivas,sportnuus,lajme sportive,спортски вести,спартыўныя навіны,balita sa palakasan
 study.questions_pron,another,,,,,,,nog een,një tjetër,,,
 study.questions_pron,anyone,,,jebkurš,,,calquera,enigiemand,kushdo,било кој,хто заўгодна,
 study.questions_pron,anything,,,,,,,,,,,anumang bagay
 study.questions_pron,everybody,,,,,,,,,,,
 study.questions_pron,myself,,,,,,eu mesmo,,,,,sarili ko
-study.questions_pron,nobody,,,,,,,,,,,walang tao
+study.questions_pron,nobody,,,,,,,,,,,walang sinuman
 study.questions_pron,nothing,,,,,,,,,,,
 study.questions_pron,nowhere,,niekur,nekur,mitte kusagil,,en ningures,nêrens,askund,никаде,,
 study.questions_pron,ourselves,,,,,,nós mesmos,onsself,,,,
@@ -162,13 +162,13 @@ world.city_directions,main road,,,,peatee,,,,,,галоўная дарога,pan
 world.city_directions,one way,,vienpusis eismas,vienvirziena iela,ühesuunaline liiklus,enosmerna cesta,sentido único,eenrigting,me një drejtim,еднонасочна улица,аднабаковы рух,isang direksyon
 world.city_directions,pedestrian,,pėsčiasis,,jalakäija,,peón,voetganger,këmbësor,пешак,пешаход,naglalakad
 world.city_directions,roundabout,,,,ringristmik,,rotonda,,rrethrotullim,кружен тек,кальцавая развязка,rotonda
-world.city_directions,side street,,šalutinė gatvė,blakus iela,kõrvaltänav,stranska ulica,rúa lateral,,rrugë anësore,споредна улица,бакавая вуліца,gilid na kalye
+world.city_directions,side street,,šalutinė gatvė,šķērsiela,kõrvaltänav,stranska ulica,rúa lateral,,rrugë anësore,споредна улица,бакавая вуліца,gilid na kalye
 world.city_directions,signboard,,iškaba,izkārtne,,napis,letreiro,naambord,tabelë,натпис,шыльда,
 world.city_directions,suburb,,priemiestis,,eeslinn,,suburbio,voorstad,,предградие,прыгарад,suburb
 world.city_directions,taxi stand,,,,,,,,,,стаянка таксі,istasyon ng taxi
 world.city_directions,town,,,,,,,,,,,
-world.city_directions,underpass,,pasažas,apakšzemes pāreja,,podhod,paso subterráneo,onderdoorgang,nënkalim,подвозник,падземны пераход,underpass
-world.plants_trees,thistle,,,,,,,,gjemb,,,
+world.city_directions,underpass,,požeminė perėja,apakšzemes pāreja,,podhod,paso subterráneo,onderdoorgang,nënkalim,подвозник,падземны пераход,underpass
+world.plants_trees,thistle,,,,,,,,gjembaç,,,
 world.plants_trees,yarrow,,,,,,,,barbunjë,,,
 world.plants_trees,forest tree,,miško medis,meža koks,metsapuu,gozdno drevo,árbore do bosque,bosboom,pemë pylli,шумско дрво,,
 study.verbs_daily,command,,,,,ukazati,,,,,,
@@ -181,14 +181,14 @@ study.adjectives,rigid,,,,,,,,,,,
 study.adjectives,sneaky,,,viltīgs,,,,,dinak,лукав,хітры,
 study.adjectives,tricky,,,,,,,,,,,
 study.adjectives,vast,,,,,,,,,,,
-study.adjectives,witty,,,,,,,,zhdërvjellët,,,
-study.verbs_motion,lurk,,slėptis,slēpties,varitsema,prežati,agocharse,skuil,fshihem,,ховацца,magtago
+study.adjectives,witty,,,,,,,,mendjemprehtë,,,
+study.verbs_motion,lurk,,slėptis,slēpties,varitsema,prežati,agocharse,skuil,fshihem,,хавацца,magtago
 study.verbs_motion,sprawl,,,izstiepties,sirakil olema,razpotegniti se,estirarse,uitgestrek lê,shtrihem,,разваліцца,mahiga nang nakalatag
 life.family_traits,dutiful,,,,,,,,,,,
 life.family_traits,filial,,,,,,filial,kinderlike,,,,pang-anak
-world.space,gravity pull,,sunkio jėga,gravitācijas spēks,gravitatsioonijõud,težnost,,,forca e gravitetit,,сіла цяжару,
-world.space,moon landing,,nusileidimas Mėnulyje,nolaišanās uz Mēness,Kuule maandumine,pristanek na Luni,,maanlanding,zbarkimi në Hënë,слетување на Месечината,пасадка на Месяц,paglapag sa buwan
-world.space,new moon,,jaunatis,,,,,,hëna e re,млад месец,,
+world.space,gravity pull,,sunkio jėga,gravitācijas spēks,gravitatsioonijõud,težnost,,,forcë graviteti,,сіла цяжару,
+world.space,moon landing,,nusileidimas Mėnulyje,nolaišanās uz Mēness,Kuule maandumine,pristanek na Luni,,maanlanding,zbarkim në Hënë,слетување на Месечината,пасадка на Месяц,paglapag sa buwan
+world.space,new moon,,jaunatis,,,,,,hënë e re,млада месечина,,
 home.furniture,highchair,,,,,,,,,детско столче,дзіцячае крэсла,highchair
 home.furniture,wooden chest,,,,,,,,,,драўляная скрыня,
 home.decor_light,paper lantern,,popierinis žibintas,papīra laterna,paberlatern,papirnati lampijon,lanterna de papel,papierlantern,fener letre,хартиен фенер,папяровы ліхтар,parol na papel
@@ -197,7 +197,7 @@ home.living,throw blanket,,,,,,,kombersie,,,,
 home.living,sitting area,,poilsio kampelis,atpūtas stūrītis,istumisnurk,sedežni kotiček,zona de estar,sitgedeelte,cep ndenjeje,катче за седење,зона адпачынку,lugar na upuan
 life.feelings,scowl,,,,,,,,rrudh vetullat,,,
 life.feelings,temper,,,,,,,,,,,ugali
-life.relationships,breadwinner,,šeimos maitintojas,apgādnieks,perekonna ülalpidaja,hranilec družine,sostén da familia,broodwinner,mbajtës i familjes,хранител на семејството,карміцель,naghahanapbuhay
+life.relationships,breadwinner,,šeimos maitintojas,apgādnieks,perekonna ülalpidaja,hranilec družine,sostén da familia,broodwinner,mbajtës i familjes,хранител на семејството,карміцель,tagapaghanapbuhay
 life.relationships,clan,,klanas,klans,,,clan,klan,klan,клан,род,
 life.relationships,engagement,,,,,,,,,,,
 life.relationships,lineage,,,,,rodovnik,liñaxe,afkoms,prejardhje,,радавод,lahi

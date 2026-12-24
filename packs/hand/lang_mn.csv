@@ -16,7 +16,7 @@ home.furniture,coffee table,жижиг ширээ
 home.furniture,mirror,толь
 home.furniture,carpet,хивс
 home.furniture,curtain,хөшиг
-home.furniture,cushion,түшлэгийн дэр
+home.furniture,cushion,зөөлөн дэр
 home.furniture,bench,вандан сандал
 home.furniture,cupboard,ханын шүүгээ
 home.furniture,crib,хүүхдийн ор
@@ -62,8 +62,8 @@ home.tools_repair,toolbox,багажны хайрцаг
 home.tools_repair,tape measure,рулетка
 home.tools_repair,glue,цавуу
 home.tools_repair,paintbrush,будгийн сойз
-home.tools_repair,sandpaper,зүлгүүр
-home.tools_repair,spirit level,тэнцүүлэгч
+home.tools_repair,sandpaper,зүлгүүрийн цаас
+home.tools_repair,spirit level,тэгш хэмжигч
 home.tools_repair,flashlight,гар чийдэн
 home.tools_repair,extension cord,сунгах утас
 home.tools_repair,spanner,боолтны түлхүүр
@@ -108,8 +108,8 @@ home.bedding_laundry,clothesline,хувцас хатаах олс
 home.bedding_laundry,clothes peg,хувцасны хавчаар
 home.bedding_laundry,iron,индүү
 home.bedding_laundry,ironing board,индүүдэх тавиур
-home.bedding_laundry,laundry basket,бохир хувцасны сагс
-home.bedding_laundry,fabric softener,зөөлрүүлэгч
+home.bedding_laundry,laundry basket,хувцасны сагс
+home.bedding_laundry,fabric softener,даавуу зөөлрүүлэгч
 home.bedding_laundry,stain,толбо
 home.bedding_laundry,dryer,хатаагч
 home.bedding_laundry,folded clothes,нугалсан хувцас
@@ -133,7 +133,7 @@ home.cooking_tools,tongs,хавчуур
 home.cooking_tools,peeler,хальслагч
 home.cooking_tools,baking tray,жигнэх тавиур
 home.cooking_tools,lid,таг
-home.cooking_tools,mortar and pestle,бутлуур
+home.cooking_tools,mortar and pestle,"уур, нүдүүр"
 home.cooking_tools,oven mitt,халуун барих бээлий
 home.cooking_tools,blender,холигч
 home.cooking_tools,strainer,шигшүүр
@@ -145,7 +145,7 @@ home.doors_windows,lock,цоож
 home.doors_windows,key,түлхүүр
 home.doors_windows,doorbell,хаалганы хонх
 home.doors_windows,hinge,нугас
-home.doors_windows,gate,гол хаалга
+home.doors_windows,gate,хашааны хаалга
 home.doors_windows,glass,шил
 home.doors_windows,curtain rod,хөшгийн мод
 home.doors_windows,shutter,цонхны хаалт
@@ -219,12 +219,12 @@ life.dairy_bakery,baguette,багет
 life.dairy_bakery,flatbread,хавтгай талх
 life.dairy_bakery,fresh cheese,шинэ бяслаг
 life.dairy_bakery,ghee,шар тос
-life.dairy_bakery,cream cheese,зөөлөн бяслаг
+life.dairy_bakery,cream cheese,цөцгийтэй бяслаг
 life.dairy_bakery,sliced bread,зүссэн талх
 life.dairy_bakery,whole wheat bread,бүтэн үр тарианы талх
 life.dairy_bakery,egg,өндөг
 life.dairy_bakery,baked,жигнэсэн
-life.meat_fish,chicken,тахиа
+life.meat_fish,chicken,тахианы мах
 life.meat_fish,beef,үхрийн мах
 life.meat_fish,lamb,хурганы мах
 life.meat_fish,mutton,хонины мах
@@ -236,10 +236,10 @@ life.meat_fish,minced meat,татсан мах
 life.meat_fish,meatball,махан бөмбөлөг
 life.meat_fish,kebab,шашлык
 life.meat_fish,grilled chicken,шарсан тахиа
-life.meat_fish,roast,бүхэлд нь шарсан мах
+life.meat_fish,roast,шарсан мах
 life.meat_fish,steak,стейк
 life.meat_fish,liver,элэг
-life.meat_fish,turkey,цацагт хяруул
+life.meat_fish,turkey,цацагт хяруулны мах
 life.meat_fish,sardine,сардин
 life.meat_fish,crab,хавч
 life.meat_fish,fish fillet,загасны филе
@@ -259,7 +259,7 @@ life.sweets_snacks,almond,бадам
 life.sweets_snacks,peanut,газрын самар
 life.sweets_snacks,cashew,кашью
 life.sweets_snacks,raisin,хатаасан усан үзэм
-life.sweets_snacks,dates,хурма
+life.sweets_snacks,dates,хасарваань
 life.sweets_snacks,honey,зөгийн бал
 life.sweets_snacks,jam,чанамал
 life.sweets_snacks,pudding,пудинг
@@ -271,7 +271,7 @@ life.sweets_snacks,granola,гранола
 life.sweets_snacks,pancake,блин
 life.sweets_snacks,snack,хөнгөн зууш
 life.sweets_snacks,sugar,элсэн чихэр
-life.sweets_snacks,sweetness,амтлаг
+life.sweets_snacks,sweetness,амтат чанар
 life.sweets_snacks,dessert,амттан
 life.cooking_methods,boil,буцалгах
 life.cooking_methods,fry,хайрах
@@ -280,8 +280,8 @@ life.cooking_methods,grill,шарах
 life.cooking_methods,steam,уураар жигнэх
 life.cooking_methods,roast,шарж болгох
 life.cooking_methods,stir,хутгах
-life.cooking_methods,chop,зүсэх
-life.cooking_methods,slice,хэрчих
+life.cooking_methods,chop,хэрчих
+life.cooking_methods,slice,зүсэх
 life.cooking_methods,peel,хальслах
 life.cooking_methods,mix,холих
 life.cooking_methods,knead,зуурах
@@ -292,7 +292,7 @@ life.cooking_methods,cook,хоол хийх
 life.cooking_methods,heat,халаах
 life.cooking_methods,cool down,хөргөх
 life.cooking_methods,taste,амсах
-life.cooking_methods,serve,хүргэх
+life.cooking_methods,serve,таваглан өгөх
 life.cooking_methods,stew,чанаж болгох
 life.cooking_methods,sprinkle,цацах
 life.cooking_methods,cut into cubes,шоо болгон хэрчих
@@ -327,7 +327,7 @@ life.personal_care,shampoo,шампунь
 life.personal_care,toothbrush,шүдний сойз
 life.personal_care,toothpaste,шүдний оо
 life.personal_care,towel,алчуур
-life.personal_care,comb,самнуур
+life.personal_care,comb,сам
 life.personal_care,razor,сахлын хутга
 life.personal_care,perfume,үнэртэн
 life.personal_care,lotion,лосьон
@@ -402,7 +402,7 @@ life.relationships,classmate,ангийн нөхөр
 life.relationships,teacher,багш
 life.relationships,guest,зочин
 life.relationships,host,эзэн
-life.relationships,relative,төрөл төрөгсөд
+life.relationships,relative,хамаатан
 life.relationships,cousin,үеэл
 life.relationships,uncle,авга ах
 life.relationships,aunt,нагац эгч
@@ -426,7 +426,7 @@ life.shopping,supermarket,супермаркет
 life.shopping,price,үнэ
 life.shopping,discount,хямдрал
 life.shopping,cash,бэлэн мөнгө
-life.shopping,receipt,баримт
+life.shopping,receipt,төлбөрийн баримт
 life.shopping,basket,сагс
 life.shopping,shopping cart,дэлгүүрийн тэрэг
 life.shopping,cashier,кассчин
@@ -444,10 +444,10 @@ life.shopping,bag,цүнх
 life.shopping,shopping list,худалдан авах жагсаалт
 life.shopping,open,нээлттэй
 life.shopping,closed,хаалттай
-life.hobbies,reading,ном унших
+life.hobbies,reading,унших
 life.hobbies,drawing,зураг зурах
 life.hobbies,painting,уран зураг
-life.hobbies,photography,гэрэл зураг
+life.hobbies,photography,гэрэл зураг авах
 life.hobbies,gardening,цэцэрлэгжүүлэлт
 life.hobbies,cooking,хоол бэлтгэх
 life.hobbies,fishing,загасчлах
@@ -552,7 +552,7 @@ study.subjects,literature,уран зохиол
 study.subjects,grammar,хэл зүй
 study.subjects,art,урлаг
 study.subjects,physical education,биеийн тамир
-study.subjects,computer science,мэдээллийн технологи
+study.subjects,computer science,компьютерийн шинжлэх ухаан
 study.subjects,economics,эдийн засаг
 study.subjects,philosophy,гүн ухаан
 study.subjects,psychology,сэтгэл судлал
@@ -639,7 +639,7 @@ study.computing,delete,устгах
 study.phone_comm,phone call,утасны дуудлага
 study.phone_comm,message,зурвас
 study.phone_comm,text message,мессеж
-study.phone_comm,contact,холбоо барих хаяг
+study.phone_comm,contact,холбоо барих
 study.phone_comm,phone number,утасны дугаар
 study.phone_comm,signal,дохио
 study.phone_comm,voicemail,дуут шуудан
@@ -740,7 +740,7 @@ study.verbs_mind,think,бодох
 study.verbs_mind,know,мэдэх
 study.verbs_mind,understand,ойлгох
 study.verbs_mind,remember,санах
-study.verbs_mind,forget,март
+study.verbs_mind,forget,мартах
 study.verbs_mind,believe,итгэх
 study.verbs_mind,decide,шийдэх
 study.verbs_mind,imagine,төсөөлөх
@@ -817,7 +817,7 @@ study.media_news,headline,гарчиг
 study.media_news,article,нийтлэл
 study.media_news,report,сурвалжлага
 study.media_news,journalist,сэтгүүлч
-study.media_news,interview,ярилцлага өгөх
+study.media_news,interview,ярилцлага
 study.media_news,documentary,баримтат кино
 study.media_news,weather forecast,цаг агаарын мэдээ
 study.media_news,advertisement,сурталчилгаа
@@ -887,7 +887,7 @@ study.quantities,many,олон
 study.quantities,few,цөөн
 study.quantities,some,зарим
 study.quantities,all,бүгд
-study.quantities,none,хэн ч үгүй
+study.quantities,none,аль нь ч үгүй
 study.quantities,half,хагас
 study.quantities,quarter,дөрөвний нэг
 study.quantities,double,хоёр дахин
@@ -1073,7 +1073,7 @@ world.farm,hay,хадлан
 world.farm,sheep,хонь
 world.farm,cow,үнээ
 world.farm,goat,ямаа
-world.farm,chicken,тахиа
+world.farm,chicken,тахианы мах
 world.space,sun,нар
 world.space,moon,сар
 world.space,star,од
@@ -1202,12 +1202,12 @@ world.hotel_tourism,key card,түлхүүр карт
 world.hotel_tourism,breakfast included,өглөөний цай багтсан
 world.hotel_tourism,tourist,жуулчин
 world.hotel_tourism,guide,хөтөч
-world.hotel_tourism,tour,аялал жуулчлал
+world.hotel_tourism,tour,аялал
 world.hotel_tourism,souvenir,дурсгалын зүйл
 world.hotel_tourism,postcard,ил захидал
 world.hotel_tourism,sightseeing,үзэсгэлэнт газар үзэх
 world.hotel_tourism,camera,гэрэл зургийн аппарат
-world.hotel_tourism,map,аяллын газрын зураг
+world.hotel_tourism,map,газрын зураг
 world.hotel_tourism,vacation,амралт
 world.hotel_tourism,check out,зочид буудлаас гарах
 world.hotel_tourism,room for one,нэг хүний өрөө
@@ -1219,7 +1219,7 @@ world.hotel_tourism,ancient site,эртний дурсгал
 world.hotel_tourism,travel bag,аяллын цүнх
 world.sports_fitness,exercise,дасгал
 world.sports_fitness,run,гүйлт
-world.sports_fitness,walk,зугаалга
+world.sports_fitness,walk,алхалт
 world.sports_fitness,stretch,сунгах
 world.sports_fitness,push-up,суниах
 world.sports_fitness,sit-up,суугаад босох
@@ -1228,7 +1228,7 @@ world.sports_fitness,gym,биеийн тамирын зал
 world.sports_fitness,coach,дасгалжуулагч
 world.sports_fitness,team sport,багийн спорт
 world.sports_fitness,match,матч
-world.sports_fitness,goal,гол
+world.sports_fitness,goal,гоол
 world.sports_fitness,referee,рефери
 world.sports_fitness,winner,ялагч
 world.sports_fitness,loser,ялагдагч
@@ -1258,7 +1258,7 @@ world.professions,tailor,оёдолчин
 world.professions,carpenter,мужаан
 world.professions,plumber,сантехникч
 world.professions,electrician,цахилгаанчин
-world.professions,mechanic,механик
+world.professions,mechanic,механикч
 world.professions,cook,тогооч
 world.professions,shopkeeper,дэлгүүрийн эзэн
 world.professions,accountant,нягтлан бодогч
@@ -1270,7 +1270,7 @@ world.professions,pharmacist,эм зүйч
 world.workplace_tools,computer desk,компьютерийн ширээ
 world.workplace_tools,stapler,степлер
 world.workplace_tools,scissors,хайч
-world.workplace_tools,ruler,захирагч
+world.workplace_tools,ruler,шугам
 world.workplace_tools,pencil,харандаа
 world.workplace_tools,eraser,баллуур
 world.workplace_tools,marker,маркер
@@ -1408,7 +1408,7 @@ world.wild_animals,squirrel,хэрэм
 world.wild_animals,jackal,шакал
 world.wild_animals,kangaroo,кенгуру
 world.wild_animals,panda,панда
-world.wild_animals,gazelle,цагаан зээр
+world.wild_animals,gazelle,зээр
 world.farm_pets,cat,муур
 world.farm_pets,dog,нохой
 world.farm_pets,horse,морь
@@ -1424,7 +1424,7 @@ world.farm_pets,pigeon,тагтаа
 world.farm_pets,parrot,тоть
 world.farm_pets,fish pet,чимэглэлийн загас
 world.farm_pets,hamster,хомяк
-world.farm_pets,kitten,зулзага
+world.farm_pets,kitten,муурын зулзага
 world.farm_pets,puppy,гөлөг
 world.farm_pets,calf,тугал
 world.farm_pets,lamb animal,хурга
@@ -1587,14 +1587,14 @@ life.produce,peas,вандуй
 life.produce,beans,шош
 life.produce,okra,бамия
 life.produce,radish,редис
-life.produce,beetroot,манжин
+life.produce,beetroot,хүрэн манжин
 life.produce,pumpkin,хулуу
-life.produce,lettuce,салат
+life.produce,lettuce,салатны навч
 life.produce,coriander,кориандр
 life.produce,parsley,яншуй
 life.produce,mint,гаа
 life.produce,green chili,ногоон чинжүү
-life.spices_grains,oil,ургамлын тос
+life.spices_grains,oil,тос
 life.spices_grains,salt,давс
 life.spices_grains,black pepper,хар перец
 life.spices_grains,cumin,зира
@@ -1608,11 +1608,11 @@ life.spices_grains,chickpeas,нут
 life.spices_grains,oats,овъёос
 life.spices_grains,semolina,манна
 life.spices_grains,yeast,мөөгөнцөр
-life.spices_grains,baking powder,жигнэмэгийн нунтаг
+life.spices_grains,baking powder,хөөлгөгч нунтаг
 life.spices_grains,sesame,кунжид
 life.spices_grains,saffron spice,гүргэм
 life.spices_grains,ginger root,цагаан гаа
-life.spices_grains,garlic clove,сармис
+life.spices_grains,garlic clove,сармисны хумс
 life.spices_grains,cooking oil,хоолны тос
 life.clothing,shirt,цамц
 life.clothing,trousers,өмд
@@ -1638,7 +1638,7 @@ life.clothing,cap,бейсболк
 life.clothing,raincoat,борооны цув
 life.clothing,gloves clothing,бээлий
 life.clothing,umbrella,шүхэр
-life.clothing,uniform clothing,албан хувцас
+life.clothing,uniform clothing,дүрэмт хувцас
 home.furniture,sofa bed,задардаг буйдан
 home.furniture,bunk bed,хоёр давхар ор
 home.furniture,dressing table,нүүр будах ширээ
@@ -1658,7 +1658,7 @@ home.house_rooms,stairs,шатан
 home.house_rooms,chimney,яндан
 home.house_rooms,fence,хашлага
 home.tools_repair,paint,будаг
-home.tools_repair,paint roller,будгийн гол
+home.tools_repair,paint roller,будгийн өнхрүүш
 home.tools_repair,wire,утас
 home.tools_repair,pipe,хоолой
 home.tools_repair,tap,цорго
@@ -1696,7 +1696,7 @@ life.drinks,cup of water,аяга ус
 life.drinks,glass,шилэн аяга
 life.drinks,bottle,лонх
 life.drinks,jug,кувшин
-life.drinks,straw,сорогч
+life.drinks,straw,соруул
 life.drinks,sugar in tea,цайнд элсэн чихэр
 life.drinks,black tea,хар цай
 life.drinks,spiced tea,амтлагчтай цай
@@ -1716,7 +1716,7 @@ life.dairy_bakery,omelette,омлет
 life.dairy_bakery,boiled egg,чанасан өндөг
 life.dairy_bakery,fried egg,шарсан өндөг
 life.dairy_bakery,whipped cream,цохисон цөцгий
-life.dairy_bakery,loaf,талхны ширхэг
+life.dairy_bakery,loaf,бүтэн талх
 life.dairy_bakery,crumb,үйрмэг
 life.dairy_bakery,crust,хальс
 life.meat_fish,rice and chicken,тахиатай будаа
@@ -1754,7 +1754,7 @@ life.personal_care,hair dryer,үс хатаагч
 life.personal_care,cream,крем
 life.personal_care,henna,хна
 life.personal_care,kohl,нүдний хар будаг
-life.personal_care,oil massage,тосоор үрэх
+life.personal_care,oil massage,тосон иллэг
 life.medical,sick,өвчтэй
 life.medical,sore throat,хоолой өвдөх
 life.medical,runny nose,хамар гоожих
@@ -1765,7 +1765,7 @@ life.medical,diarrhea,суулгах
 life.medical,rash,тууралт
 life.medical,swelling,хаван
 life.medical,X-ray,рентген
-life.medical,vaccination,вакцин
+life.medical,vaccination,вакцинжуулалт
 life.medical,eye drops,нүдний дусаалга
 life.medical,cough syrup,ханиалгын сироп
 life.medical,painkiller,өвдөлт намдаагч
@@ -1780,8 +1780,8 @@ life.shopping,brand,брэнд
 life.shopping,label,шошго
 life.shopping,fresh,шинэхэн
 life.shopping,packet,уут
-life.shopping,weigh,жин тооцох
-life.shopping,scale shop,жин
+life.shopping,weigh,жигнэх
+life.shopping,scale shop,жинлүүр
 life.shopping,try on,өмсөж үзэх
 life.shopping,fitting room,хувцас солих өрөө
 life.shopping,return,буцаах
@@ -1792,7 +1792,7 @@ life.shopping,order online,онлайнаар захиалах
 life.shopping,shopping mall,худалдааны төв
 life.shopping,grocery store,хүнсний дэлгүүр
 life.hobbies,reading books,ном уншилт
-life.hobbies,painting pictures,зургаар зугаацах
+life.hobbies,painting pictures,зураг зурах
 life.hobbies,taking photos,зураг авах
 life.hobbies,growing plants,ургамал ургуулах
 life.hobbies,bird watching,шувуу ажиглах
@@ -1803,7 +1803,7 @@ life.hobbies,ludo,лудо
 life.hobbies,jigsaw,пазл
 life.hobbies,embroidery,хатгамал
 life.hobbies,pottery,вааран эдлэл
-life.hobbies,woodwork,мод ажил
+life.hobbies,woodwork,мужааны ажил
 life.hobbies,storytelling,үлгэр ярих
 life.hobbies,learning languages,хэл сурах
 life.hobbies,memorizing,цээжлэх

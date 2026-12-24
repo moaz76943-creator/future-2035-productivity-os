@@ -19,6 +19,7 @@ void main() {
       await repo.importParsed(deck, [
         const ImportedCard('bowl', 'Schüssel', tags: 'sec_kitchen_dishes'),
         const ImportedCard('soap', 'Seife', tags: 'sec_bathroom'),
+        const ImportedCard('bed', 'Bett', tags: 'sec_bedroom_bath'), // a tag from before the split
         const ImportedCard('mine', 'meins'),
       ]);
     });
@@ -34,12 +35,13 @@ void main() {
 
     await tester.tap(find.text('Home'));
     await settle(tester);
-    expect(find.text('Bedroom & bathroom'), findsOneWidget); // an old 'bathroom' tag lands here
+    expect(find.text('Bathroom'), findsOneWidget); // the split section, on its own again
+    expect(find.text('Bedroom'), findsOneWidget); // the retired tag follows the first successor
     expect(find.text('Kitchen'), findsOneWidget);
     expect(find.byKey(const Key('studySection')), findsOneWidget);
 
     // Two levels: a section opens straight onto its words.
-    await tester.tap(find.text('Bedroom & bathroom'));
+    await tester.tap(find.text('Bathroom'));
     await settle(tester);
     expect(find.text('soap'), findsOneWidget);
     expect(find.text('bowl'), findsNothing);

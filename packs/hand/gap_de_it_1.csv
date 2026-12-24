@@ -53,7 +53,7 @@ home.furniture,sofa set,طقم كنب,Sofagarnitur,set di divani
 home.furniture,tv stand,حامل تلفاز,Fernsehschrank,mobile TV
 home.furniture,wooden chest,صندوق خشبي,Holztruhe,baule di legno
 home.garden_clean,bird feeder,مغذي طيور,Vogelfutterhaus,mangiatoia per uccelli
-home.garden_clean,cobweb,خيط العنكبوت,Spinnennetz,ragnatela
+home.garden_clean,cobweb,نسيج العنكبوت,Spinnennetz,ragnatela
 home.garden_clean,dust,غبار,Staub,polvere
 home.garden_clean,floor cleaner,منظف أرضيات,Bodenreiniger,detergente per pavimenti
 home.garden_clean,flower bed,حوض زهور,Blumenbeet,aiuola
@@ -116,7 +116,7 @@ life.body_health,pancreas,بنكرياس,Bauchspeicheldrüse,pancreas
 life.body_health,thyroid,غدة درقية,Schilddrüse,tiroide
 life.clothing,coveralls,بدلة عمل,Arbeitsoverall,tuta da lavoro
 life.clothing,dungarees,بنطال بصدرية,,
-life.clothing,knitwear,ملابس صوفية,Strickwaren,maglieria
+life.clothing,knitwear,ملابس محبوكة,Strickwaren,maglieria
 life.clothing,school uniform,زي مدرسي,Schuluniform,divisa scolastica
 life.clothing,track pants,بنطال رياضي,,
 life.cooking_methods,blend,يخلط,mixen,frullare
@@ -131,15 +131,15 @@ life.cooking_methods,soak,ينقع,einweichen,mettere in ammollo
 life.cooking_methods,spread,يدهن,bestreichen,spalmare
 life.cooking_methods,squeeze,يعصر,auspressen,spremere
 life.cooking_methods,strain,يصفي,abseihen,filtrare
-life.daily_routine,reset,إعادة ضبط,zurücksetzen,reimpostare
-life.daily_routine,sanitize,تعقيم,desinfizieren,igienizzare
+life.daily_routine,reset,يعيد الضبط,zurücksetzen,reimpostare
+life.daily_routine,sanitize,يعقم,desinfizieren,igienizzare
 life.dairy_bakery,bread basket,سلة خبز,Brotkorb,cestino del pane
 life.dairy_bakery,bread roll,خبز صغير,,panino
 life.dairy_bakery,brown bread,خبز أسمر,,
 life.dairy_bakery,cheddar,شيدر,Cheddar,cheddar
 life.dairy_bakery,cheese slice,شريحة جبن,Käsescheibe,fetta di formaggio
 life.dairy_bakery,condensed milk,حليب مكثف,Kondensmilch,latte condensato
-life.dairy_bakery,cottage cheese,جبن قريش,Hüttenkäse,ricotta
+life.dairy_bakery,cottage cheese,جبن قريش,Hüttenkäse,fiocchi di latte
 life.dairy_bakery,cupcake,كعكة صغيرة,Cupcake,cupcake
 life.dairy_bakery,fresh cream,قشدة طازجة,frische Sahne,panna fresca
 life.dairy_bakery,mozzarella,موزاريلا,Mozzarella,mozzarella

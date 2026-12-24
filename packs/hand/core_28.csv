@@ -10,7 +10,7 @@ world.directions,offset,versetzt,décalé,desplazado,spostato,deslocado,verschov
 world.directions,vector,Vektor,vecteur,vector,vettore,vetor,vector
 world.directions,zenith,Zenit,zénith,cenit,zenit,zénite,zenit
 world.directions,aligned,ausgerichtet,aligné,alineado,allineato,alinhado,uitgelijnd
-world.directions,bearing,Peilung,relèvement,rumbo,rotta,rumo,peiling
+world.directions,bearing,Peilung,relèvement,rumbo,rilevamento,rumo,peiling
 world.directions,heading,Kurs,cap,rumbo,direzione,direção,koers
 world.directions,lateral,seitlich,latéral,lateral,laterale,lateral,zijdelings
 world.directions,nearest,nächste,le plus proche,más cercano,più vicino,mais próximo,dichtstbijzijnde
@@ -39,7 +39,7 @@ world.directions,contiguous,zusammenhängend,contigu,contiguo,contiguo,contíguo
 world.directions,foreground,Vordergrund,premier plan,primer plano,primo piano,primeiro plano,voorgrond
 world.directions,horizontal,waagerecht,horizontal,horizontal,orizzontale,horizontal,horizontaal
 world.directions,transverse,quer,transversal,transversal,trasversale,transversal,dwars
-world.directions,convergence,Annäherung,convergence,convergencia,convergenza,convergência,convergentie
+world.directions,convergence,Konvergenz,convergence,convergencia,convergenza,convergência,convergentie
 world.directions,coordinates,Koordinaten,coordonnées,coordenadas,coordinate,coordenadas,coördinaten
 world.directions,equidistant,gleich weit entfernt,équidistant,equidistante,equidistante,equidistante,op gelijke afstand
 world.directions,orientation,Ausrichtung,orientation,orientación,orientamento,orientação,oriëntatie
@@ -51,7 +51,7 @@ world.directions,how far,wie weit,à quelle distance,a qué distancia,quanto dis
 world.directions,behind you,hinter Ihnen,derrière vous,detrás de usted,dietro di lei,atrás de si,achter u
 world.directions,north side,Nordseite,côté nord,lado norte,lato nord,lado norte,noordkant
 world.directions,opposite side,gegenüberliegende Seite,côté opposé,lado opuesto,lato opposto,lado oposto,overkant
-world.directions,walking distance,Gehentfernung,à distance de marche,a poca distancia a pie,a pochi passi,a pé,loopafstand
+world.directions,walking distance,Gehentfernung,à distance de marche,a poca distancia a pie,a pochi passi,a uma curta distância a pé,loopafstand
 world.directions,cardinal directions,Himmelsrichtungen,points cardinaux,puntos cardinales,punti cardinali,pontos cardeais,windstreken
 world.directions,on the left,links,à gauche,a la izquierda,a sinistra,à esquerda,links
 world.directions,on the right,rechts,à droite,a la derecha,a destra,à direita,rechts
@@ -62,7 +62,7 @@ life.clothing,vest,Weste,gilet,chaleco,gilet,colete,vest
 life.clothing,cloak,Mantel,manteau,manto,mantello,manto,mantel
 life.clothing,jeans,Jeans,jean,vaqueros,jeans,jeans,spijkerbroek
 life.clothing,shawl,Schal,châle,chal,scialle,xale,sjaal
-life.clothing,smock,Kittel,blouse,blusa,camice,bata,kiel
+life.clothing,smock,Kittel,blouse,blusón,camice,bata,kiel
 life.clothing,stole,Stola,étole,estola,stola,estola,stola
 life.clothing,tunic,Tunika,tunique,túnica,tunica,túnica,tuniek
 life.clothing,anorak,Anorak,anorak,anorak,giacca a vento,anoraque,anorak
@@ -74,15 +74,15 @@ life.clothing,kimono,Kimono,kimono,kimono,kimono,quimono,kimono
 life.clothing,poncho,Poncho,poncho,poncho,poncho,poncho,poncho
 life.clothing,sarong,Sarong,sarong,pareo,sarong,sarongue,sarong
 life.clothing,shorts,Shorts,short,pantalones cortos,pantaloncini,calções,korte broek
-life.clothing,bandana,Bandana,bandana,pañuelo,bandana,bandana,bandana
+life.clothing,bandana,Bandana,bandana,bandana,bandana,bandana,bandana
 life.clothing,garment,Kleidungsstück,vêtement,prenda,indumento,peça de roupa,kledingstuk
 life.clothing,joggers,Jogginghose,pantalon de jogging,pantalón de chándal,pantaloni da jogging,calças de jogging,joggingbroek
 life.clothing,peacoat,Kurzmantel,caban,chaquetón,giaccone,casaco curto,pijjekker
 life.clothing,t-shirt,T-Shirt,t-shirt,camiseta,maglietta,camiseta,t-shirt
 life.clothing,cardigan,Strickjacke,cardigan,rebeca,cardigan,casaco de malha,vest
-life.clothing,headband,Stirnband,bandeau,diadema,fascia,fita de cabelo,haarband
+life.clothing,headband,Stirnband,bandeau,diadema,fascia,faixa de cabelo,haarband
 life.clothing,jumpsuit,Overall,combinaison,mono,tuta intera,macacão,jumpsuit
-life.clothing,overalls,Latzhose,salopette,peto,salopette,jardineiras,tuinbroek
+life.clothing,overalls,Latzhose,salopette,pantalón de peto,salopette,jardineiras,tuinbroek
 life.clothing,overcoat,Mantel,pardessus,abrigo,soprabito,sobretudo,overjas
 life.clothing,pinafore,Trägerkleid,robe chasuble,pichi,scamiciato,jardineira,schortjurk
 life.clothing,rainwear,Regenkleidung,vêtements de pluie,ropa de lluvia,abbigliamento antipioggia,roupa de chuva,regenkleding
@@ -97,7 +97,7 @@ life.clothing,handkerchief,Taschentuch,mouchoir,pañuelo,fazzoletto,lenço,zakdo
 life.clothing,bow tie,Fliege,nœud papillon,pajarita,farfallino,laço,vlinderstrik
 life.clothing,flip flops,Flipflops,tongs,chanclas,infradito,chinelos,teenslippers
 life.clothing,trench coat,Trenchcoat,trench-coat,gabardina,trench,gabardine,trenchcoat
-life.clothing,fleece jacket,Fleecejacke,veste polaire,chaqueta polar,giacca in pile,casaco polar,fleecevest
+life.clothing,fleece jacket,Fleecejacke,veste polaire,chaqueta polar,giacca in pile,casaco polar,fleecejas
 life.clothing,thermal top,Thermoshirt,haut thermique,camiseta térmica,maglia termica,camisola térmica,thermoshirt
 life.restaurant,soup,Suppe,soupe,sopa,zuppa,sopa,soep
 life.restaurant,bland,fad,fade,soso,insipido,insosso,flauw
@@ -108,19 +108,19 @@ life.restaurant,palate,Gaumen,palais,paladar,palato,paladar,gehemelte
 life.restaurant,patron,Stammgast,client,cliente,cliente,cliente,klant
 life.restaurant,pickle,Essiggurke,cornichon,encurtido,sottaceto,conserva,augurk
 life.restaurant,refill,Nachfüllung,recharge,recarga,rabbocco,reabastecimento,bijvulling
-life.restaurant,relish,Würze,condiment,salsa,salsa piccante,molho,relish
+life.restaurant,relish,Relish,condiment,salsa,salsa piccante,molho,relish
 life.restaurant,cuisine,Küche,cuisine,cocina,cucina,culinária,keuken
 life.restaurant,garnish,Garnitur,garniture,guarnición,guarnizione,guarnição,garnering
 life.restaurant,gourmet,Feinschmecker,gourmet,gourmet,buongustaio,gourmet,fijnproever
 life.restaurant,ketchup,Ketchup,ketchup,kétchup,ketchup,ketchup,ketchup
 life.restaurant,portion,Portion,portion,porción,porzione,porção,portie
-life.restaurant,utensil,Besteck,ustensile,utensilio,utensile,utensílio,keukengerei
+life.restaurant,utensil,Utensil,ustensile,utensilio,utensile,utensílio,keukengerei
 life.restaurant,ambiance,Ambiente,ambiance,ambiente,atmosfera,ambiente,sfeer
 life.restaurant,appetite,Appetit,appétit,apetito,appetito,apetite,eetlust
 life.restaurant,beverage,Getränk,boisson,bebida,bevanda,bebida,drank
 life.restaurant,culinary,kulinarisch,culinaire,culinario,culinario,culinário,culinair
-life.restaurant,delicacy,Delikatesse,délice,delicadeza,prelibatezza,iguaria,delicatesse
-life.restaurant,condiment,Gewürz,condiment,condimento,condimento,condimento,specerij
+life.restaurant,delicacy,Delikatesse,délice,manjar,prelibatezza,iguaria,delicatesse
+life.restaurant,condiment,Würzmittel,condiment,condimento,condimento,condimento,smaakmaker
 life.restaurant,seasoning,Gewürzmischung,assaisonnement,aderezo,condimento,tempero,kruiden
 life.restaurant,specialty,Spezialität,spécialité,especialidad,specialità,especialidade,specialiteit
 life.restaurant,succulent,saftig,succulent,suculento,succulento,suculento,sappig
@@ -175,7 +175,7 @@ study.calendar,midsummer,Hochsommer,plein été,pleno verano,solstizio d'estate,
 study.calendar,midwinter,Mitte des Winters,plein hiver,pleno invierno,pieno inverno,pleno inverno,hartje winter
 study.calendar,nightfall,Einbruch der Nacht,tombée de la nuit,anochecer,calar della notte,anoitecer,vallen van de avond
 study.calendar,perennial,mehrjährig,vivace,perenne,perenne,perene,overblijvend
-study.calendar,timeframe,Zeitrahmen,délai,plazo,arco di tempo,prazo,tijdsbestek
+study.calendar,timeframe,Zeitrahmen,laps de temps,marco temporal,arco di tempo,período,tijdsbestek
 study.calendar,transient,vorübergehend,passager,pasajero,passeggero,passageiro,voorbijgaand
 study.calendar,millennium,Jahrtausend,millénaire,milenio,millennio,milénio,millennium
 study.calendar,subsequent,nachfolgend,ultérieur,posterior,successivo,subsequente,daaropvolgend
@@ -198,10 +198,10 @@ study.numbers_time,overdue,überfällig,en retard,atrasado,in ritardo,atrasado,a
 study.numbers_time,duration,Dauer,durée,duración,durata,duração,duur
 study.numbers_time,imminent,bevorstehend,imminent,inminente,imminente,iminente,op handen
 study.numbers_time,interval,Intervall,intervalle,intervalo,intervallo,intervalo,interval
-study.numbers_time,punctual,pünktlich,ponctuel,puntual,puntuale,pontual,punctueel
+study.numbers_time,punctual,pünktlich,ponctuel,puntual,puntuale,pontual,stipt
 study.numbers_time,semester,Semester,semestre,semestre,semestre,semestre,semester
 study.numbers_time,sporadic,sporadisch,sporadique,esporádico,sporadico,esporádico,sporadisch
-study.numbers_time,temporal,zeitlich,temporel,temporal,temporale,temporal,tijdelijk
+study.numbers_time,temporal,zeitlich,temporel,temporal,temporale,temporal,temporeel
 study.numbers_time,timeless,zeitlos,intemporel,atemporal,senza tempo,intemporal,tijdloos
 study.numbers_time,timeline,Zeitleiste,chronologie,cronología,cronologia,cronologia,tijdlijn
 study.numbers_time,milestone,Meilenstein,jalon,hito,pietra miliare,marco,mijlpaal
@@ -210,11 +210,11 @@ study.numbers_time,tentative,vorläufig,provisoire,provisional,provvisorio,provi
 study.numbers_time,timetable,Fahrplan,horaire,horario,orario,horário,dienstregeling
 study.numbers_time,chronology,Chronologie,chronologie,cronología,cronologia,cronologia,chronologie
 study.numbers_time,sequential,aufeinanderfolgend,séquentiel,secuencial,sequenziale,sequencial,opeenvolgend
-study.numbers_time,turnaround,Bearbeitungszeit,délai de traitement,tiempo de respuesta,tempi di consegna,tempo de resposta,doorlooptijd
+study.numbers_time,turnaround,Bearbeitungszeit,délai de traitement,tiempo de respuesta,tempo di risposta,tempo de resposta,doorlooptijd
 study.numbers_time,chronometer,Chronometer,chronomètre,cronómetro,cronometro,cronómetro,chronometer
 study.numbers_time,preliminary,vorläufig,préliminaire,preliminar,preliminare,preliminar,voorlopig
 study.numbers_time,provisional,vorläufig,provisoire,provisional,provvisorio,provisório,voorlopig
 study.numbers_time,punctuality,Pünktlichkeit,ponctualité,puntualidad,puntualità,pontualidade,stiptheid
 study.numbers_time,synchronous,synchron,synchrone,síncrono,sincrono,síncrono,synchroon
 study.numbers_time,asynchronous,asynchron,asynchrone,asíncrono,asincrono,assíncrono,asynchroon
-study.numbers_time,intermittent,zeitweilig,intermittent,intermitente,intermittente,intermitente,onderbroken
+study.numbers_time,intermittent,intermittierend,intermittent,intermitente,intermittente,intermitente,onderbroken

@@ -2,7 +2,7 @@ branch,en,ar,ne
 common.ideas,adventure,مغامرة,
 common.ideas,alliance,تحالف,गठबन्धन
 common.ideas,belief,اعتقاد,विश्वास
-common.ideas,discovery,اكتشاف,आविष्कार
+common.ideas,discovery,اكتشاف,खोज
 common.ideas,evolution,تطور,विकास
 common.ideas,instinct,غريزة,सहजप्रवृत्ति
 common.ideas,tension,توتر,
@@ -16,7 +16,7 @@ home.house_rooms,hammock,أرجوحة شبكية,झोलुङ्गो
 home.house_rooms,mailbox,صندوق البريد,हुलाकबक्स
 home.house_rooms,pail,دلو صغير,बाल्टिन
 life.body_health,bleed,نزف,रक्तस्राव
-life.body_health,cramp,تشنج,काँप
+life.body_health,cramp,تشنج,बाउँडिनु
 life.body_health,fracture,كسر,भाँचिनु
 life.body_health,inflammation,التهاب,सुनिनु
 life.body_health,snore,شخر,घुरुवा
@@ -36,7 +36,7 @@ life.personal_care,tweezers,ملقط,चिम्टी
 life.personality,forgetful,كثير النسيان,बिर्सने
 life.personality,timid,خجول,डरपोक
 life.produce,beet,شمندر,
-life.produce,blackberry,عليق,जामुन
+life.produce,blackberry,عليق,ब्ल्याकबेरी
 life.produce,citrus,حمضيات,सुन्तलाजात
 life.relationships,roommate,رفيق السكن,कोठासाथी
 life.relationships,stepfather,زوج الأم,सौतेलोबुबा

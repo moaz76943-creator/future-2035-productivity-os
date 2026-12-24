@@ -37,6 +37,9 @@ import '../../features/tasks/presentation/task_editor_screen.dart';
 import '../../features/tasks/presentation/tasks_screen.dart';
 import '../../features/trash/presentation/trash_screen.dart';
 import '../../features/sounds/presentation/sounds_screen.dart';
+import '../../features/languages/presentation/language_screen.dart';
+import '../../features/languages/presentation/learn_screen.dart';
+import '../../features/languages/presentation/section_router.dart';
 import '../../features/reading/presentation/reader_screen.dart';
 import '../../features/reading/presentation/reading_library_screen.dart';
 import '../../core/design_system/components/states.dart';
@@ -55,6 +58,16 @@ final routerProvider = Provider<GoRouter>((ref) {
 
   GoRoute page(String path, Widget Function(GoRouterState s) build) =>
       GoRoute(path: path, parentNavigatorKey: rootNavigatorKey, builder: (context, s) => build(s));
+
+  // A learn link without ?back= means "meanings in the interface language",
+  // not English. The plain page helper drops the context, which is how the
+  // silent 'en' default got in.
+  GoRoute learnPage(String path, Widget Function(GoRouterState s, String back) build) => GoRoute(
+    path: path,
+    parentNavigatorKey: rootNavigatorKey,
+    builder: (context, s) =>
+        build(s, s.uri.queryParameters['back'] ?? context.language.tag),
+  );
 
   final router = GoRouter(
     navigatorKey: rootNavigatorKey,
@@ -158,6 +171,16 @@ final routerProvider = Provider<GoRouter>((ref) {
       page(Routes.search, (_) => const SearchScreen()),
       page(Routes.assistant, (_) => const AssistantScreen()),
       page(Routes.sounds, (_) => const SoundsScreen()),
+      page(Routes.learn, (_) => const LearnScreen()),
+      learnPage(
+        '/learn/:lang',
+        (s, back) => LanguageScreen(contentCode: s.pathParameters['lang']!, backTag: back),
+      ),
+      learnPage(
+        '/learn/:lang/:section',
+        (s, back) =>
+            learnSectionPage(s.pathParameters['lang']!, s.pathParameters['section'] ?? '', back),
+      ),
       page(Routes.reading, (_) => const ReadingLibraryScreen()),
       page('/reading/:id', (s) => ReaderScreen(textId: s.pathParameters['id']!)),
       page(Routes.settings, (_) => const SettingsScreen()),

@@ -25,7 +25,7 @@ study.verbs_daily,spill,يسكب,проливать,розливати,rozlewać
 study.verbs_daily,splash,رش,плескать,хлюпати,chlapać,cákat,
 study.verbs_daily,split,يشق,расщеплять,розколювати,rozłupać,štěpit,
 study.verbs_daily,spoil,أفسد,портить,псувати,psuć,kazit,kaziť
-study.verbs_daily,spray,رذاذ,распылять,розпилювати,rozpylać,rozprašovat,rozprašovať
+study.verbs_daily,spray,يرشّ,распылять,розпилювати,rozpylać,rozprašovat,rozprašovať
 study.verbs_daily,squint,حدق بعينين ضيقتين,щуриться,мружитися,mrużyć,přimhouřit,prižmúriť
 study.verbs_daily,stare,يحدّق,пялиться,витріщатися,gapić,zírat,
 study.verbs_daily,steal,يسرق,красть,красти,kraść,krást,
@@ -37,7 +37,7 @@ study.verbs_daily,suffer,يعاني,страдать,страждати,cierpie�
 study.verbs_daily,surrender,استسلم,сдаваться,здаватися,poddawać,vzdát,vzdať
 study.verbs_daily,surround,يحيط,окружать,оточувати,otaczać,obklopit,
 study.verbs_daily,survive,ينجو,выживать,виживати,przeżyć,přežít,
-study.verbs_daily,swell,تورم,опухать,пухнути,puchnąć,otékat,opuchnúť
+study.verbs_daily,swell,يتورم,опухать,пухнути,puchnąć,otékat,opuchnúť
 study.verbs_daily,tackle,عالج,,братися,zająć,zvládnout,zvládnuť
 study.verbs_daily,tame,روّض,приручать,приручати,oswajać,ochočit,skrotiť
 study.verbs_daily,tease,أغاظ مازحا,дразнить,дражнити,,škádlit,škádliť
@@ -71,12 +71,12 @@ study.verbs_daily,work,يعمل,работать,,pracować,,
 study.verbs_daily,wrap,يلفّ,завёртывать,загортати,owijać,zabalit,
 study.verbs_daily,yell,صاح,орать,горлати,wrzeszczeć,ječet,
 study.verbs_daily,yield,أثمر,уступать,поступатися,ustępować,ustoupit,ustúpiť
-study.verbs_daily,zip,أغلق السحاب,,блискавка,suwak,zip,zips
-study.verbs_mind,admire,يعجب,восхищаться,захоплюватися,podziwiać,obdivovat,
+study.verbs_daily,zip,أغلق السحاب,,застібати,zapinać,zapínat,zapínať
+study.verbs_mind,admire,يعجب بـ,восхищаться,захоплюватися,podziwiać,obdivovat,
 study.verbs_mind,dream,يحلم,мечтать,мріяти,marzyć,snít,
 study.verbs_mind,expect,يتوقع,ожидать,очікувати,oczekiwać,očekávat,
 study.verbs_mind,predict,يتنبأ,предсказывать,передбачати,przewidywać,předpovědět,
-study.verbs_mind,reason,يستدل,причина,причина,powód,důvod,
+study.verbs_mind,reason,يستدل,рассуждать,міркувати,rozumować,uvažovat,
 study.verbs_mind,regret,يندم,сожалеть,шкодувати,żałować,litovat,
 study.verbs_mind,solve,يحل,,,rozstrzygać,vyřešit,
 study.verbs_mind,surprise,يفاجئ,удивлять,здивувати,zaskakiwać,překvapit,
@@ -114,18 +114,18 @@ study.verbs_motion,sprawl,تمدد,разваливаться,розвалюва
 study.verbs_motion,sprint,عدا بسرعة,спринтовать,спринтувати,sprintować,sprintovat,šprintovať
 study.verbs_motion,step,يخطو,шагать,крокувати,stąpać,kráčet,
 study.verbs_motion,stoop,انحنى,сутулиться,згорбитися,garbić,shrbit,zhrbiť
-study.verbs_motion,stride,خطوة واسعة,шествовать,,kroczyć,vykračovat,vykračovať
+study.verbs_motion,stride,يخطو,шествовать,,kroczyć,vykračovat,vykračovať
 study.verbs_motion,stroll,تنزه,прогуливаться,прогулюватися,,procházet,prechádzať
 study.verbs_motion,stumble,تعثر,спотыкаться,спотикатися,potykać,klopýtat,klopýtať
 study.verbs_motion,sway,تمايل,качаться,хитатися,kołysać,houpat,hojdať
 study.verbs_motion,throw,يرمي,метать,метати,rzucać,házet,
-study.verbs_motion,tilt,أمال,наклонять,нахиляти,przechylać,naklonit,naklonyť
+study.verbs_motion,tilt,أمال,наклонять,нахиляти,przechylać,naklonit,nakloniť
 study.verbs_motion,trudge,مشى بتثاقل,брести,брести,brnąć,vléci,vliecť
 study.verbs_motion,wander,يتجول,бродить,бродити,wędrować,bloudit,
 study.verbs_motion,wave hand,يلوح,махать,махати,machać,mávat,
-world.birds_insects,bumblebee,دبور,шмель,джміль,trzmiel,čmelák,
+world.birds_insects,bumblebee,نحلة طنانة,шмель,джміль,trzmiel,čmelák,
 world.birds_insects,canary,كناري,канарейка,канарка,kanarek,kanárek,kanárik
-world.birds_insects,centipede,ذات المئة,сороконожка,сколопендра,stonoga,stonožka,
+world.birds_insects,centipede,حريش,сороконожка,сколопендра,stonoga,stonožka,
 world.birds_insects,cicada,زيز,цикада,цикада,cykada,cikáda,cikáda
 world.birds_insects,cocoon,شرنقة,кокон,кокон,kokon,kokon,kokon
 world.birds_insects,dove,يمامة,голубка,голубка,gołąbek,hrdlička,hrdlička
@@ -156,7 +156,7 @@ world.birds_insects,swallow,سنونو,ласточка,ластівка,jaskó�
 world.birds_insects,thrush,سمنة,дрозд,дрізд,drozd,drozd,drozd
 world.birds_insects,tick,قرادة,,,kleszcz,klíště,kliešť
 world.birds_insects,weevil,سوسة,долгоносик,довгоносик,ryjkowiec,nosatec,nosatec
-world.birds_insects,wren,ذعرة,,,strzyżyk,střízlík,oriešok
+world.birds_insects,wren,نمنمة,,,strzyżyk,střízlík,oriešok
 world.buildings_places,dome,قبة,купол,купол,kopuła,kupole,kupola
 world.buildings_places,escalator,سلم متحرك,эскалатор,ескалатор,eskalator,eskalátor,eskalátor
 world.buildings_places,gallery,معرض,галерея,галерея,galeria,galerie,galéria
@@ -194,7 +194,7 @@ world.common_01,available,متاح,доступный,доступний,dostęp
 world.common_01,bad,سيء,плохой,поганий,kiepski,špatný,
 world.common_01,best,الأفضل,лучший,найкращий,najlepszy,nejlepší,
 world.common_01,body,جسم,тело,тіло,ciało,tělo,
-world.common_01,cause,سبب,повод,привід,przyczyna,příčina,
+world.common_01,cause,سبب,причина,причина,przyczyna,příčina,
 world.common_01,children,أطفال,дети,діти,dzieci,děti,
 world.common_01,construction,بناء,стройка,будівництво,budowa,stavba,
 world.common_01,crazy,مجنون,сумасшедший,божевільний,szalony,bláznivý,
@@ -321,7 +321,7 @@ world.environment,pollen,حبوب اللقاح,пыльца,пилок,pyłek,py
 world.environment,pupil,تلميذ,зрачок,зіниця,źrenica,zornice,
 world.environment,quarry,محجر,карьер,кар'єр,kamieniołom,lom,
 world.environment,radiation,إشعاع,излучение,випромінювання,promieniowanie,záření,
-world.environment,sewer,مجرى,канализация,каналізація,kanalizacja,kanalizace,
+world.environment,sewer,مجرور,канализация,каналізація,kanalizacja,kanalizace,
 world.environment,shed,سقيفة,сарай,сарай,szopa,kůlna,
 world.environment,snowflake,ندفة ثلج,снежинка,сніжинка,płatek,vločka,
 world.environment,species,نوع,вид,вид,gatunek,druh,
@@ -331,7 +331,7 @@ world.environment,touchscreen,شاشة لمس,тачскрин,тачскрін,
 world.environment,tsunami,تسونامي,цунами,цунамі,tsunami,tsunami,
 world.environment,whirlwind,دوامة هوائية,вихрь,вихор,wir,vír,
 world.environment,windmill,طاحونة هواء,ветряк,вітряк,wiatrak,větrník,
-world.farm,pesticide,مبيد حشري,пестицид,пестицид,pestycyd,pesticid,
+world.farm,pesticide,مبيد آفات,пестицид,пестицид,pestycyd,pesticid,
 world.farm,plough,محراث,плуг,,pług,pluh,
 world.farm,sickle,منجل,серп,серп,sierp,srp,
 world.farm,sow seeds,يبذر البذور,сеять,сіяти,siać,sít,

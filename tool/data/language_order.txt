@@ -1,5 +1,8 @@
 # Picker order of the app languages (most used and highest-income first).
 # tool/l10n_add_language.py puts a new language at its place in this list.
-en en_GB ar es es_419 pt pt_PT zh zh_Hant fr fr_CA de ru ja ko hi id tr it nl pl uk vi th ms fil
-fa ur bn sv nb da fi cs sk ro hu el bg hr sr sl lt lv et ca ta te mr gu kn ml pa ne si
-az kk uz ka hy mn ky sq bs mk be is eu gl sw af
+# Varieties sit beside their base: a person looking for English or Punjabi
+# should see every one of them in one place, not hunt down the list.
+en en_US en_GB en_CA en_AU en_NZ en_IE en_ZA ar es es_419 pt pt_PT zh zh_Hant fr fr_CA
+de ru ja ko hi id tr it nl pl uk vi th ms fil ceb fa ur bn sv nb nn da fi cs sk ro hu el
+bg hr sr sl lt lv et ca ta te mr gu kn ml pa pa_Arab ne si az kk uz ka hy mn ky tg sq bs
+mk be is eu gl sw af
