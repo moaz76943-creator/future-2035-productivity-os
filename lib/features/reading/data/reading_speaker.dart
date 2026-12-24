@@ -31,7 +31,8 @@ abstract interface class ReadingSpeaker {
 
 /// Phone TextToSpeech through the same `future_os/tts` channel as the cards.
 class ChannelReadingSpeaker implements ReadingSpeaker {
-  ChannelReadingSpeaker([MethodChannel? channel]) : _channel = channel ?? const MethodChannel('future_os/tts') {
+  ChannelReadingSpeaker([MethodChannel? channel])
+    : _channel = channel ?? const MethodChannel('future_os/tts') {
     _channel.setMethodCallHandler((call) async {
       if (call.method == 'range' && call.arguments is Map) {
         final m = call.arguments as Map;
@@ -72,7 +73,8 @@ class ChannelReadingSpeaker implements ReadingSpeaker {
         'volume': volume,
       });
       return switch (code) {
-        'ok' || 'stopped' => TtsResult.ok,
+        'ok' => TtsResult.ok,
+        'stopped' => TtsResult.stopped,
         'language_unavailable' => TtsResult.languageUnavailable,
         'empty' => TtsResult.empty,
         _ => TtsResult.unavailable,
@@ -88,7 +90,12 @@ class ChannelReadingSpeaker implements ReadingSpeaker {
   Future<List<int>?> segment(String text, String tag) async {
     try {
       final r = await _channel.invokeMethod<Object?>('segment', {'text': text, 'languageTag': tag});
-      return r is List ? [for (final v in r) if (v is int) v] : null;
+      return r is List
+          ? [
+              for (final v in r)
+                if (v is int) v,
+            ]
+          : null;
     } on MissingPluginException {
       return null;
     } on PlatformException {

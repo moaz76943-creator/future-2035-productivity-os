@@ -213,7 +213,7 @@ extension _ReviewActions on _ReviewScreenState {
     );
     if (!mounted) return;
     final message = switch (result) {
-      TtsResult.ok || TtsResult.empty => null,
+      TtsResult.ok || TtsResult.stopped || TtsResult.empty => null,
       TtsResult.languageUnavailable => l10n.flashcardsTtsLanguageUnavailable,
       TtsResult.unavailable => l10n.flashcardsTtsUnavailable,
     };

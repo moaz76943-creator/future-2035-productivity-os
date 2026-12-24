@@ -48,7 +48,10 @@ class ReadingPlayer extends Notifier<ReaderState> {
       state = state.copyWith(word: (start: s, end: _spokenBase + r.end));
     });
     // A speed or voice change is heard straight away.
-    ref.listen(readingPrefsProvider.select((p) => (p.rate, p.voice, p.readingVolume, p.ramp)), (a, b) {
+    ref.listen(readingPrefsProvider.select((p) => (p.rate, p.voice, p.readingVolume, p.ramp)), (
+      a,
+      b,
+    ) {
       if (a != b && state.playing && !state.resting) unawaited(_restartUnit());
     });
     ref.listen(readingPrefsProvider.select((p) => p.natureVolume), (_, v) {
@@ -229,7 +232,10 @@ class ReadingPlayer extends Notifier<ReaderState> {
   // ------------------------------------------------------------ A-B and marks
 
   Future<void> markLoopStart() async {
-    state = state.copyWith(loopA: state.start, loopB: state.loopB != null && state.loopB! > state.start ? state.loopB : null);
+    state = state.copyWith(
+      loopA: state.start,
+      loopB: state.loopB != null && state.loopB! > state.start ? state.loopB : null,
+    );
     await _saveLoop();
   }
 
@@ -244,7 +250,8 @@ class ReadingPlayer extends Notifier<ReaderState> {
     await _saveLoop();
   }
 
-  Future<void> _saveLoop() => _repo.setLoop(state.docId, state.looping ? (state.loopA!, state.loopB!) : null);
+  Future<void> _saveLoop() =>
+      _repo.setLoop(state.docId, state.looping ? (state.loopA!, state.loopB!) : null);
 
   Future<void> toggleBookmark() async {
     final at = state.start;
@@ -277,15 +284,19 @@ class ReadingPlayer extends Notifier<ReaderState> {
         final clock = Stopwatch()..start();
         final result = await _speak(speaker, text, chunks.start(i) + lead, prefs, pass, run);
         if (!_active(run)) return;
+        if (result == TtsResult.stopped) {
+          // Cut short by speech elsewhere, not a missing voice: pause
+          // where the learner is, without the voice-missing banner.
+          await pause();
+          return;
+        }
         if (result != TtsResult.ok) {
           state = state.copyWith(problem: result);
           await pause();
           return;
         }
         unawaited(ambient.setLevel(prefs.natureVolume));
-        final gap = prefs.pauseMs < 0
-            ? clock.elapsedMilliseconds.clamp(600, 8000)
-            : prefs.pauseMs;
+        final gap = prefs.pauseMs < 0 ? clock.elapsedMilliseconds.clamp(600, 8000) : prefs.pauseMs;
         if (gap > 0) {
           state = state.copyWith(resting: true, word: null);
           await _wait(gap);
