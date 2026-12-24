@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -6,8 +8,10 @@ import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../core/ids.dart';
 import '../../../shared/widgets/async_value_view.dart';
+import '../application/behaviour_providers.dart';
 import '../domain/content_manifest.dart';
 import '../domain/content_records.dart';
+import '../domain/local_behaviour.dart';
 import '../domain/record_access.dart';
 import '../domain/sentence_verb_links.dart';
 import '../domain/verb_check.dart';
@@ -64,6 +68,28 @@ class _SentenceVerbPageState extends ConsumerState<SentenceVerbPage> {
   /// and the transaction refuses a second write under the same identity
   /// anyway; a fresh visit is a fresh attempt by right.
   final _attemptId = newId();
+
+  late final _behaviour = ref.read(behaviourRepositoryProvider);
+
+  void _count(BehaviourKind kind, String suffix) {
+    // On-device aggregate only: opened, answered and returned are three
+    // facts about the journey, and none of them names this sentence.
+    unawaited(
+      _behaviour.record('$_attemptId-$suffix', kind).catchError((Object _) {}),
+    );
+  }
+
+  @override
+  void initState() {
+    super.initState();
+    _count(BehaviourKind.verbJourneyOpened, 'open');
+  }
+
+  @override
+  void dispose() {
+    _count(BehaviourKind.verbJourneyReturned, 'back');
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -191,7 +217,9 @@ class _SentenceVerbPageState extends ConsumerState<SentenceVerbPage> {
             answer: question.answer,
             answerTag: args.tag,
             instruction: context.l10n.exerciseVerbForm,
-            onAnswered: (ok) => recordProgress(
+            onAnswered: (ok) {
+              _count(BehaviourKind.verbJourneyAnswered, 'answer');
+              recordProgress(
               ref,
               args,
               ContentSection.verbs,
@@ -203,8 +231,9 @@ class _SentenceVerbPageState extends ConsumerState<SentenceVerbPage> {
                 'item_id': widget.link.verbId,
                 'facet': question.facet,
               },
-              attemptId: _attemptId,
-            ),
+                attemptId: _attemptId,
+              );
+            },
           ),
         ],
       ),
