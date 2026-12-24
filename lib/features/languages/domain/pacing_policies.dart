@@ -2,12 +2,13 @@
 // selection fix the parity run against the model exposed.
 //
 // PACING_FIXES.md and PACING_STARVED_SECTIONS.md measured four defects in the
-// Python model and left every trade-off to Omran, so all four constants ship
-// as 'current' and a fingerprint of 238 lessons proves 'current' still plans
-// exactly what it planned before any of this existed. They live together
-// because the alternative is already on record: copies of this logic in a
-// staging tree drifted across 27 files, and constants nobody can see side by
-// side are how a future operator flips half a fix without knowing it.
+// Python model and left every trade-off to Omran. On 2026-12-23 he took the
+// ported bundle, so reviewLoad, selectionParity, verbDose and the leech
+// treatment ship as 'recommended' together, the only combination the guards
+// below accept; 'current' stays as the old planner the tests can still price.
+// They live together because the alternative is already on record: copies of
+// this logic in a staging tree drifted across 27 files, and constants nobody
+// can see side by side are how a future operator flips half a fix blind.
 //
 // The review-load fix, the selection fix and the verb dose are ported here.
 // Grammar cadence, exposure cadence and the near previous stage are named,
@@ -39,10 +40,10 @@ part 'pacing_verb_dose.dart';
 /// budgeted. Measured in the model, not yet ported to this planner.
 const grammarRotationPolicy = 'current';
 
-/// The review-load fix ported below: prevention first, scaled thresholds, a
-/// small new-material floor on backlog days, and leeches set aside with their
-/// treatment surface rather than eating most of every session.
-const reviewLoadPolicy = 'current';
+/// The review-load fix ported below, shipped 'recommended' by Omran's
+/// 2026-12-23 decision: prevention first, scaled thresholds, a small floor
+/// of new material on backlog days, leeches set aside with their surface.
+const reviewLoadPolicy = 'recommended';
 
 /// A conversation per 60 presented items and a graded text per 120. Measured
 /// in the model, not yet ported, and never to be flipped on its own — see the
@@ -57,17 +58,16 @@ const previousStagePolicy = 'current';
 /// rounds them, and a cost tie in the trim drops the section that returns
 /// tomorrow rather than the one that returns next week. See [SelectionFix].
 ///
-/// This one is a defect fix rather than a product trade-off, and it still
-/// ships as 'current', because it changes lessons learners are being given
-/// today and that is Omran's call to make with the price in front of him, not
-/// a detail to smuggle in beside the review-load fix.
-const selectionParityPolicy = 'current';
+/// This one is a defect fix rather than a product trade-off. It ships as
+/// 'recommended' by Omran's 2026-12-23 decision, taken with the price in
+/// front of him, and the verb dose below may not ship without it.
+const selectionParityPolicy = 'recommended';
 
-/// The verb dose from VERB_DOSE.md, Omran's pending decision, so 'current'
-/// like the rest. Recommended protects the rotation verb from the trim,
-/// gives 15 minutes and up one new verb a day inside the same cap and
-/// minutes, and takes every second verb as a gap above A1. See [VerbDose].
-const verbDosePolicy = 'current';
+/// The verb dose from VERB_DOSE.md, shipped 'recommended' by Omran's
+/// 2026-12-23 decision. It protects the rotation verb from the trim, gives
+/// 15 minutes and up one new verb a day inside the same cap and minutes, and
+/// takes every second verb as a gap above A1. See [VerbDose].
+const verbDosePolicy = 'recommended';
 
 /// The policies as one value, so tests can price a combination without
 /// flipping a shipped constant and the app never passes anything at all.

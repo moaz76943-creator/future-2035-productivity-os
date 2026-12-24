@@ -3,10 +3,10 @@
 // turns that plus the SRS state into today's lesson, deterministically.
 //
 // Behaviour mirrors the tested Python model, daily_path.py; the pacing
-// decisions and the review-load fix live in pacing_policies.dart, all of
-// them shipped as 'current'. Nothing here guesses a learner's level: the
-// chosen level only sets an entry point into each section's own order, and
-// the system may suggest a change from measured accuracy, never apply one.
+// decisions and the review-load fix live in pacing_policies.dart, shipped
+// as 'recommended' since Omran's 2026-12-23 decision. Nothing here guesses a
+// learner's level: the chosen level only sets an entry point into each
+// section's own order, and the system may suggest a change, never apply one.
 
 import 'content_srs.dart';
 import 'leech_treatment.dart';
@@ -230,8 +230,8 @@ abstract final class DailyPath {
       for (final s in states.where((s) => !s.isNew)) '${s.ref.section}|${s.ref.itemId}',
     };
     var sections = [...core, ...rotation[dayIndex % 7].where((s) => !core.contains(s))];
-    // The verb dose, all of it dormant under 'current': no quota, a gap
-    // every five and nothing protected is the shipped planner exactly. The
+    // The verb dose, shipped 'recommended': under an explicit 'current' it
+    // is dormant (no quota, a gap every five, nothing protected). The
     // linked flag is read and set aside here, because the app holds no
     // per-language sentence links yet; see VerbDose.
     final dose = VerbDose.options(on: policies.verbDoseOn, stage: p.stage, minutes: capKey);

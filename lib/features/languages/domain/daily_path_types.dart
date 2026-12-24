@@ -64,9 +64,9 @@ class Lesson {
   final int dayIndex;
 
   /// normal | reduced | reviews_only | comeback | backlog. The last one
-  /// exists only under the review-load fix in pacing_policies.dart, where a
-  /// day that would have been reviews-only still carries a small floor of
-  /// new material; under 'current' this planner never produces it.
+  /// exists only under the review-load fix in pacing_policies.dart, shipped
+  /// 'recommended', where a day that would have been reviews-only still
+  /// carries a small floor of new material.
   final String mode;
   final String? suggestion;
   final reviews = <ContentRef>[];
@@ -80,8 +80,8 @@ class Lesson {
 
   /// Leeches held back from today's queue, by identity rather than by count
   /// alone, so the card on the path and the list behind it cannot disagree
-  /// about which items they mean. Empty under the shipped policy, because
-  /// nothing is held back then.
+  /// about which items they mean. Empty only under an explicit 'current',
+  /// because nothing is held back then.
   var setAsideLeeches = <ContentRef>[];
 
   /// Due items that did not fit today's minutes and stay due tomorrow.
@@ -111,7 +111,7 @@ class Lesson {
   /// New material was cut to a trickle because the stock's own expected
   /// reviews already fill the chosen minutes. A number-shaped fact beside
   /// the note, so a screen never has to parse English to explain a short
-  /// lesson; always false under 'current'.
+  /// lesson; always false under an explicit 'current'.
   var loadLimited = false;
 
   int get seconds =>
