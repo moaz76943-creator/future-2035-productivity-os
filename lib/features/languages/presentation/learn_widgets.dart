@@ -226,6 +226,7 @@ class MaterialTile extends StatelessWidget {
     this.meaningTag,
     this.caption,
     this.explanation,
+    this.leading,
     this.trailing = const [],
     this.onTap,
     this.footer,
@@ -244,6 +245,10 @@ class MaterialTile extends StatelessWidget {
   /// that joined string with its tag thrown away. Here it keeps its
   /// direction and a readable size, whatever the interface is doing.
   final ({String text, String tag})? explanation;
+
+  /// Before the text: a word's picture, when it has one. Null — and
+  /// therefore invisible — for every record without one.
+  final Widget? leading;
   final List<Widget> trailing;
   final VoidCallback? onTap;
 
@@ -270,6 +275,7 @@ class MaterialTile extends StatelessWidget {
             padding: const EdgeInsetsDirectional.fromSTEB(Space.md, Space.sm, Space.xs, Space.sm),
             child: Row(
               children: [
+                ?leading,
                 Expanded(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,

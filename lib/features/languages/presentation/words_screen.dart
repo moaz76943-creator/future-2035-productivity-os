@@ -19,6 +19,7 @@ import '../domain/language_codes.dart';
 import 'add_to_study.dart';
 import 'learn_widgets.dart';
 import 'level_filter.dart';
+import 'word_image.dart';
 
 /// The words of one language, by topic, with meanings in the language the
 /// learner chose.
@@ -143,6 +144,7 @@ class _WordsScreenState extends ConsumerState<WordsScreen> {
                 tag: tag,
                 meaning: w.meaning,
                 meaningTag: widget.backTag,
+                leading: WordImage(appKey: w.id, label: w.value),
                 trailing: [
                   SpeakButton(text: w.value, tag: tag),
                   AddToStudyButton(
