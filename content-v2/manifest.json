@@ -640,12 +640,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 160256,
-    "raw_bytes": 982886,
-    "sha256": "32e992cbecfe517d15ee860c8fa1dea34fe635714ca867e8cfae1e747a0ef6a6",
+    "bytes": 162874,
+    "raw_bytes": 1000047,
+    "sha256": "2b32a968c557d7735b4bea3d504a0135dd9db4ff572486454efb439faa6caa71",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 117
    },
    "verbs": {
     "tiers": {
@@ -1077,8 +1078,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2204090,
-    "raw_bytes": 19980313,
+    "bytes": 2206708,
+    "raw_bytes": 19997474,
     "files": 22,
     "records": 30960,
     "level_records": 25027,
@@ -1098,6 +1099,20 @@
       "exact": 1323
      },
      "collocations": 252
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 117,
+     "sentences_with_links": 117,
+     "links": 117,
+     "links_by_evidence": {
+      "phrase": 92,
+      "form": 1,
+      "column_uniform": 24
+     },
+     "dropped": {
+      "duplicate_verb_cell": 2
+     }
     }
    }
   },
@@ -1124,12 +1139,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 195610,
-    "raw_bytes": 1970373,
-    "sha256": "d617ec026caa83b37d351853c06cc7c0346071ebfdb4b56455c34b4e00c5bde2",
+    "bytes": 205206,
+    "raw_bytes": 2039672,
+    "sha256": "8387a5f3842166eb1e4a63923eb1ebda99571dc10c0500e3f4090595a3e28b36",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 467
    },
    "verbs": {
     "tiers": {
@@ -1556,8 +1572,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2554636,
-    "raw_bytes": 25716793,
+    "bytes": 2564232,
+    "raw_bytes": 25786092,
     "files": 23,
     "records": 31654,
     "level_records": 25183,
@@ -1577,6 +1593,16 @@
       "exact": 555
      },
      "collocations": 343
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 467,
+     "sentences_with_links": 467,
+     "links": 483,
+     "links_by_evidence": {
+      "form": 473,
+      "phrase": 10
+     }
     }
    }
   },
@@ -1603,12 +1629,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 167414,
-    "raw_bytes": 1030396,
-    "sha256": "d06cb586e1c7dde62877c1e27ad3ee0ef0953e987383718b3f4488fcc8e1e3fc",
+    "bytes": 183892,
+    "raw_bytes": 1149625,
+    "sha256": "58bb2d1f73762a6759b731f62505d86305816307910d6b00fa6f4fb0f0a4d504",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 805
    },
    "verbs": {
     "tiers": {
@@ -2020,8 +2047,8 @@
      "device_tested": false,
      "note": "eSpeak-NG وحده من مصادرنا"
     },
-    "bytes": 2407055,
-    "raw_bytes": 22894362,
+    "bytes": 2423533,
+    "raw_bytes": 23013591,
     "files": 22,
     "records": 31625,
     "level_records": 25048,
@@ -2041,28 +2068,41 @@
       "exact": 595
      },
      "collocations": 323
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 805,
+     "sentences_with_links": 805,
+     "links": 817,
+     "links_by_evidence": {
+      "form": 817
+     },
+     "dropped": {
+      "duplicate_verb_cell": 1
+     }
     }
    }
   },
   "be": {
    "words": {
-    "records": 14616,
-    "bytes": 194462,
-    "raw_bytes": 1172784,
-    "sha256": "5c7935da55cabc11c63b712445715cf56572bce2656a96ce1d3de1e290e75741",
+    "records": 14617,
+    "bytes": 194469,
+    "raw_bytes": 1172825,
+    "sha256": "d98fe672e936b49a739a57a731578a14f7658f43f6f5f1b647a3d6a7efaeb4b8",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 14616,
+    "source_records": 14617,
     "links": 1673
    },
    "sentences": {
     "records": 5000,
-    "bytes": 193784,
-    "raw_bytes": 1196992,
-    "sha256": "36c1ed846259a5146ee632840cf7752ea93222df7e875abcf3ee0d83f1822903",
+    "bytes": 207565,
+    "raw_bytes": 1296808,
+    "sha256": "c2f0b6914ba47bb3785ed90bf2b9eb79e15a314d450c08bf590fe12ee05a0544",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 633
    },
    "verbs": {
     "tiers": {
@@ -2395,10 +2435,10 @@
     "modules": 30
    },
    "levels": {
-    "records": 25055,
-    "bytes": 223211,
-    "raw_bytes": 4806396,
-    "sha256": "c531890bcdb7c74164e07c5645cc4802658cab66f8ee0c7899ce33b1ca883d0f",
+    "records": 25056,
+    "bytes": 223233,
+    "raw_bytes": 4806595,
+    "sha256": "c8973a06c8c9a07bf6fba2b3218250d7a378f85f0f4d045b1fd38a40fb9dd991",
     "status": "present",
     "explanation_langs": [],
     "by_level": {
@@ -2407,16 +2447,16 @@
      "3": 4263,
      "4": 4868,
      "5": 4139,
-     "6": 4845
+     "6": 4846
     },
     "shelves": {
      "core": 19804,
-     "library": 5251
+     "library": 5252
     },
     "coverage": {
      "words": {
-      "shipped": 14616,
-      "levels": 14616
+      "shipped": 14617,
+      "levels": 14617
      },
      "sentences": {
       "shipped": 5000,
@@ -2518,11 +2558,11 @@
      "device_tested": false,
      "note": "RHVoice وeSpeak-NG؛ لا Google ولا Piper"
     },
-    "bytes": 2513319,
-    "raw_bytes": 23429215,
+    "bytes": 2527129,
+    "raw_bytes": 23529271,
     "files": 23,
-    "records": 31689,
-    "level_records": 25055,
+    "records": 31690,
+    "level_records": 25056,
     "excluded_records": 57,
     "status": "complete",
     "native_reviewed": false,
@@ -2539,6 +2579,17 @@
       "exact": 785
      },
      "collocations": 313
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 633,
+     "sentences_with_links": 633,
+     "links": 656,
+     "links_by_evidence": {
+      "phrase": 288,
+      "form": 355,
+      "column_uniform": 13
+     }
     }
    }
   },
@@ -2565,12 +2616,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 186464,
-    "raw_bytes": 1180270,
-    "sha256": "736772046ebd7e30065f1d18be158e75aefa54781d962d301c5da7c612c9beb3",
+    "bytes": 202268,
+    "raw_bytes": 1299093,
+    "sha256": "17c4e24378f9f2f53f31147d14e9671b5e2114eaabccc48ffd358431faf5dedf",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 755
    },
    "verbs": {
     "tiers": {
@@ -3038,8 +3090,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2561847,
-    "raw_bytes": 25641199,
+    "bytes": 2577651,
+    "raw_bytes": 25760022,
     "files": 23,
     "records": 31697,
     "level_records": 25064,
@@ -3059,6 +3111,16 @@
       "exact": 711
      },
      "collocations": 353
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 755,
+     "sentences_with_links": 755,
+     "links": 805,
+     "links_by_evidence": {
+      "form": 748,
+      "phrase": 57
+     }
     }
    }
   },
@@ -3075,12 +3137,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 197448,
-    "raw_bytes": 1735921,
-    "sha256": "e34e9297a6b404d81603297b0d2383850ad81ed749e57deaaa1d669a315fff15",
+    "bytes": 199137,
+    "raw_bytes": 1739804,
+    "sha256": "c977be744062801586d9c9a0f1df586851e30aeb63d26db76737e438d50efbd6",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 23
    },
    "verbs": {
     "tiers": {
@@ -3527,8 +3590,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2571558,
-    "raw_bytes": 28241739,
+    "bytes": 2573247,
+    "raw_bytes": 28245622,
     "files": 23,
     "records": 31828,
     "level_records": 25197,
@@ -3548,18 +3611,28 @@
       "corpus": 1626
      },
      "collocations": 350
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 23,
+     "sentences_with_links": 23,
+     "links": 23,
+     "links_by_evidence": {
+      "phrase": 17,
+      "column_uniform": 6
+     }
     }
    }
   },
   "bs": {
    "words": {
-    "records": 14579,
-    "bytes": 177558,
-    "raw_bytes": 1031383,
-    "sha256": "4569c9474dea13ffca82a727ed69fa5bad3dcf2ceb2f5eb966d8755e69e71807",
+    "records": 14580,
+    "bytes": 177562,
+    "raw_bytes": 1031414,
+    "sha256": "2a8a0d3650923ded7b46bc9c63376bedcb360a9ba3105e8662813ba02f6c510d",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 14581,
+    "source_records": 14582,
     "held": {
      "records": 2,
      "by_status": {
@@ -3575,12 +3648,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 165245,
-    "raw_bytes": 978869,
-    "sha256": "be3680b6bb851769464781585d8680897be6d7203177f3a2f9b450bd7badbaa4",
+    "bytes": 176195,
+    "raw_bytes": 1069194,
+    "sha256": "b0781e551014099af3443df54be3decb19d4fa9bd61955b6982261e6d0afe3f1",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 621
    },
    "verbs": {
     "tiers": {
@@ -3926,10 +4000,10 @@
     "modules": 30
    },
    "levels": {
-    "records": 24984,
-    "bytes": 222654,
-    "raw_bytes": 4792287,
-    "sha256": "e719a4f14bd50bb9dac1ca73bc2ecf01fb093cfc58b35f9312d5ef36308a5021",
+    "records": 24985,
+    "bytes": 222695,
+    "raw_bytes": 4792486,
+    "sha256": "c15a2f709e2da670dc6d2ffaf4cb765735809fb804a3eb95f377bf072914d4ed",
     "status": "present",
     "explanation_langs": [],
     "by_level": {
@@ -3938,16 +4012,16 @@
      "3": 4184,
      "4": 4889,
      "5": 4182,
-     "6": 4814
+     "6": 4815
     },
     "shelves": {
      "core": 19762,
-     "library": 5222
+     "library": 5223
     },
     "coverage": {
      "words": {
-      "shipped": 14579,
-      "levels": 14579
+      "shipped": 14580,
+      "levels": 14580
      },
      "sentences": {
       "shipped": 5000,
@@ -4045,11 +4119,11 @@
      "device_tested": false,
      "note": "Google وeSpeak-NG؛ لا Piper"
     },
-    "bytes": 2417735,
-    "raw_bytes": 22026525,
+    "bytes": 2428730,
+    "raw_bytes": 22117080,
     "files": 22,
-    "records": 31619,
-    "level_records": 24984,
+    "records": 31620,
+    "level_records": 24985,
     "excluded_records": 56,
     "status": "complete",
     "native_reviewed": false,
@@ -4066,6 +4140,16 @@
       "exact": 870
      },
      "collocations": 343
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 621,
+     "sentences_with_links": 621,
+     "links": 642,
+     "links_by_evidence": {
+      "form": 624,
+      "phrase": 18
+     }
     }
    }
   },
@@ -4092,12 +4176,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 166572,
-    "raw_bytes": 1005337,
-    "sha256": "3b0b11558d194b547e3931f2f02b445f067d79fedbe490ce96060be9bfe0891b",
+    "bytes": 184064,
+    "raw_bytes": 1141688,
+    "sha256": "336b653ab27a3ffb60e8d90ee950b0b7cca3698aceeba02a1d0ddebc3719a82c",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 912
    },
    "verbs": {
     "tiers": {
@@ -4503,8 +4588,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2773418,
-    "raw_bytes": 26965220,
+    "bytes": 2790910,
+    "raw_bytes": 27101571,
     "files": 22,
     "records": 31714,
     "level_records": 25047,
@@ -4524,18 +4609,31 @@
       "exact": 1150
      },
      "collocations": 417
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 912,
+     "sentences_with_links": 912,
+     "links": 961,
+     "links_by_evidence": {
+      "form": 856,
+      "phrase": 105
+     },
+     "dropped": {
+      "duplicate_verb_cell": 1
+     }
     }
    }
   },
   "ceb": {
    "words": {
-    "records": 14515,
-    "bytes": 179393,
-    "raw_bytes": 1060574,
-    "sha256": "54031f6fac3760f57af3de0675434824cf70d69ab34203151de452a3daa98783",
+    "records": 14518,
+    "bytes": 179425,
+    "raw_bytes": 1060682,
+    "sha256": "99d2bd13743eaebc7fa709e14d10741440fbd938e4b524a2c320510c065432fb",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 14516,
+    "source_records": 14519,
     "held": {
      "records": 1,
      "by_status": {
@@ -4550,12 +4648,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 162882,
-    "raw_bytes": 1043074,
-    "sha256": "2d33ce1a9102007a0a3e296439263e2b12d3c0155e14f4ae697bf2a3c72d0ed4",
+    "bytes": 166274,
+    "raw_bytes": 1061468,
+    "sha256": "da0662d8e1297761cbf8f27385eb57465b65c0ecb337c5012cb8af1b4a117fa8",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 120
    },
    "verbs": {
     "tiers": {
@@ -4866,28 +4965,28 @@
     "modules": 30
    },
    "levels": {
-    "records": 24927,
-    "bytes": 222821,
-    "raw_bytes": 4786727,
-    "sha256": "92096ebcedda9ed88eb08fd2ebb6f8ec07f6d0c5aad7e9e8b06d5b082703ba53",
+    "records": 24930,
+    "bytes": 222819,
+    "raw_bytes": 4787318,
+    "sha256": "e34fdab6debd4f50201d82dd184bb1299c8baacc75d201ae554a627430c07b04",
     "status": "present",
     "explanation_langs": [],
     "by_level": {
      "1": 3031,
      "2": 4225,
      "3": 4100,
-     "4": 4699,
+     "4": 4700,
      "5": 4086,
-     "6": 4786
+     "6": 4788
     },
     "shelves": {
-     "core": 19704,
-     "library": 5223
+     "core": 19705,
+     "library": 5225
     },
     "coverage": {
      "words": {
-      "shipped": 14515,
-      "levels": 14515
+      "shipped": 14518,
+      "levels": 14518
      },
      "sentences": {
       "shipped": 5000,
@@ -4985,11 +5084,11 @@
      "device_tested": false,
      "note": "لا صوت موثق في أي مصدر فحصناه؛ fil ليس بديلاً"
     },
-    "bytes": 2112554,
-    "raw_bytes": 21756050,
+    "bytes": 2115976,
+    "raw_bytes": 21775143,
     "files": 22,
-    "records": 31370,
-    "level_records": 24927,
+    "records": 31373,
+    "level_records": 24930,
     "excluded_records": 31,
     "status": "complete",
     "native_reviewed": false,
@@ -5006,6 +5105,16 @@
       "exact": 976
      },
      "collocations": 326
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 120,
+     "sentences_with_links": 120,
+     "links": 120,
+     "links_by_evidence": {
+      "phrase": 27,
+      "column_uniform": 93
+     }
     }
    }
   },
@@ -5022,12 +5131,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 172580,
-    "raw_bytes": 985545,
-    "sha256": "eb707829cae1c6b22be8dad6286b1fd7a9ebd57c1522eadd858872fa3e6bd95f",
+    "bytes": 183941,
+    "raw_bytes": 1076456,
+    "sha256": "b3b8007417382146db253d7e60f137a6ad2f6d6c913196e6bff2b5163a865730",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 627
    },
    "verbs": {
     "tiers": {
@@ -5461,8 +5571,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2449548,
-    "raw_bytes": 22092259,
+    "bytes": 2460909,
+    "raw_bytes": 22183170,
     "files": 22,
     "records": 31670,
     "level_records": 25036,
@@ -5482,6 +5592,15 @@
       "exact": 952
      },
      "collocations": 356
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 627,
+     "sentences_with_links": 627,
+     "links": 640,
+     "links_by_evidence": {
+      "form": 640
+     }
     }
    }
   },
@@ -5508,12 +5627,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 163652,
-    "raw_bytes": 1056837,
-    "sha256": "1c2a582a209d12852b7cea3c31f0673fa251e3d7efbf11b4c53dbcc1d9bf77ec",
+    "bytes": 191465,
+    "raw_bytes": 1295746,
+    "sha256": "9c58f99ceeee808900b53d908b75692ddc835ffb28770a838f257d6d80a5a679",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 1498
    },
    "verbs": {
     "tiers": {
@@ -5937,8 +6057,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2387456,
-    "raw_bytes": 21570404,
+    "bytes": 2415269,
+    "raw_bytes": 21809313,
     "files": 22,
     "records": 31670,
     "level_records": 25020,
@@ -5958,18 +6078,31 @@
       "corpus": 1915
      },
      "collocations": 329
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 1498,
+     "sentences_with_links": 1498,
+     "links": 1619,
+     "links_by_evidence": {
+      "phrase": 746,
+      "column_uniform": 873
+     },
+     "dropped": {
+      "duplicate_verb_cell": 2
+     }
     }
    }
   },
   "de": {
    "words": {
-    "records": 14606,
-    "bytes": 189450,
-    "raw_bytes": 1105461,
-    "sha256": "1e8ce99c3baacb57237bef7da493e38166892ca2b1026e05d77c96968da4eac7",
+    "records": 14608,
+    "bytes": 189464,
+    "raw_bytes": 1105530,
+    "sha256": "45b334b133d09a9bdc87e99bbe43379c659c21fae51e5ce6c58a8d8569510c53",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 14607,
+    "source_records": 14609,
     "held": {
      "records": 1,
      "by_status": {
@@ -5984,12 +6117,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 173888,
-    "raw_bytes": 1017046,
-    "sha256": "5aec7b0c8d843028f165b86d0e37800334789f97b9314fd8797c2a5f81f1e565",
+    "bytes": 185640,
+    "raw_bytes": 1118056,
+    "sha256": "7d67f678c401d78b412efb55f7e7922223b94a46d9de0de5d3334ed800758e88",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 683
    },
    "verbs": {
     "tiers": {
@@ -6309,10 +6443,10 @@
     "modules": 30
    },
    "levels": {
-    "records": 25053,
-    "bytes": 223781,
-    "raw_bytes": 4807185,
-    "sha256": "477b439465fc77ff9f4e63f52b13b16470f1af44f7f0df0237347503a10093f9",
+    "records": 25055,
+    "bytes": 223808,
+    "raw_bytes": 4807583,
+    "sha256": "b7655cc1126a330127207b2534857ec129d848da9fa12aa7e1ad2e7e35e17566",
     "status": "present",
     "explanation_langs": [],
     "by_level": {
@@ -6321,16 +6455,16 @@
      "3": 4283,
      "4": 4850,
      "5": 4153,
-     "6": 4845
+     "6": 4847
     },
     "shelves": {
      "core": 19778,
-     "library": 5275
+     "library": 5277
     },
     "coverage": {
      "words": {
-      "shipped": 14606,
-      "levels": 14606
+      "shipped": 14608,
+      "levels": 14608
      },
      "sentences": {
       "shipped": 5000,
@@ -6427,11 +6561,11 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2465980,
-    "raw_bytes": 21834041,
+    "bytes": 2477773,
+    "raw_bytes": 21935518,
     "files": 22,
-    "records": 31693,
-    "level_records": 25053,
+    "records": 31695,
+    "level_records": 25055,
     "excluded_records": 39,
     "status": "complete",
     "native_reviewed": false,
@@ -6448,6 +6582,19 @@
       "exact": 1357
      },
      "collocations": 282
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 683,
+     "sentences_with_links": 683,
+     "links": 712,
+     "links_by_evidence": {
+      "phrase": 272,
+      "form": 440
+     },
+     "dropped": {
+      "duplicate_verb_cell": 4
+     }
     }
    }
   },
@@ -6464,12 +6611,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 201587,
-    "raw_bytes": 1256592,
-    "sha256": "f813f40f89d202dc678010738362c3d95cf5992017977ad7c7782383da5a727c",
+    "bytes": 216070,
+    "raw_bytes": 1374555,
+    "sha256": "774d0af5bfba880b0ec83e9bfe969c9d37f363e1ab9b0358834cb7f35898d996",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 738
    },
    "verbs": {
     "tiers": {
@@ -6898,8 +7046,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2830135,
-    "raw_bytes": 29772506,
+    "bytes": 2844618,
+    "raw_bytes": 29890469,
     "files": 23,
     "records": 31741,
     "level_records": 25089,
@@ -6919,6 +7067,16 @@
       "exact": 823
      },
      "collocations": 303
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 738,
+     "sentences_with_links": 738,
+     "links": 791,
+     "links_by_evidence": {
+      "form": 787,
+      "phrase": 4
+     }
     }
    }
   },
@@ -6946,12 +7104,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 161116,
-    "raw_bytes": 1226813,
-    "sha256": "9e8fdfb936b23ab46f63b007c17c1a573cb89d9c577d7c25f7b27e664b79cbb5",
+    "bytes": 174223,
+    "raw_bytes": 1320684,
+    "sha256": "2fa8c7d521eed08be58683afe3704ee558a0920c6517c4dd98cef10d6686c290",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 608
    },
    "verbs": {
     "tiers": {
@@ -7354,8 +7513,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2156798,
-    "raw_bytes": 20906693,
+    "bytes": 2169905,
+    "raw_bytes": 21000564,
     "files": 22,
     "records": 31711,
     "level_records": 25052,
@@ -7375,6 +7534,19 @@
       "exact": 2483
      },
      "collocations": 581
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 608,
+     "sentences_with_links": 608,
+     "links": 644,
+     "links_by_evidence": {
+      "phrase": 451,
+      "column_uniform": 193
+     },
+     "dropped": {
+      "duplicate_verb_cell": 3
+     }
     }
    }
   },
@@ -7402,12 +7574,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 156095,
-    "raw_bytes": 994598,
-    "sha256": "317942550e11efd32f3662ff03b25cf28358e95082e3a32fa3a9bc3d323d6e9b",
+    "bytes": 168970,
+    "raw_bytes": 1088156,
+    "sha256": "0f153207944083f9ff85e4ec52899ba0d0b1add85823894af1cdb756e995338f",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 606
    },
    "verbs": {
     "tiers": {
@@ -7817,8 +7990,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2232188,
-    "raw_bytes": 21004452,
+    "bytes": 2245063,
+    "raw_bytes": 21098010,
     "files": 22,
     "records": 31707,
     "level_records": 25052,
@@ -7838,6 +8011,19 @@
       "exact": 2449
      },
      "collocations": 573
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 606,
+     "sentences_with_links": 606,
+     "links": 642,
+     "links_by_evidence": {
+      "phrase": 450,
+      "column_uniform": 192
+     },
+     "dropped": {
+      "duplicate_verb_cell": 3
+     }
     }
    }
   },
@@ -7864,12 +8050,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 156146,
-    "raw_bytes": 994815,
-    "sha256": "53ed573c5532d5259167a634bedb2461b791872a5d931d50660500fa85d9b9f2",
+    "bytes": 169077,
+    "raw_bytes": 1088687,
+    "sha256": "1f0a85a4d93f2193efd0fb3bb9e1988752c1fe5147986a5b3466aba003754f08",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 608
    },
    "verbs": {
     "tiers": {
@@ -8292,8 +8479,8 @@
      "device_tested": false,
      "note": "لا صوت كندي في Google/Piper؛ البديل en-US يمحو اللكنة التي يدرّسها القسم"
     },
-    "bytes": 2167063,
-    "raw_bytes": 20766724,
+    "bytes": 2179994,
+    "raw_bytes": 20860596,
     "files": 22,
     "records": 31802,
     "level_records": 25149,
@@ -8313,6 +8500,19 @@
       "corpus": 3368
      },
      "collocations": 577
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 608,
+     "sentences_with_links": 608,
+     "links": 644,
+     "links_by_evidence": {
+      "phrase": 451,
+      "column_uniform": 193
+     },
+     "dropped": {
+      "duplicate_verb_cell": 3
+     }
     }
    }
   },
@@ -8339,12 +8539,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 156134,
-    "raw_bytes": 994752,
-    "sha256": "85b67edd745c4286fc8f90d9986478da2b39e1c21d9307f63656f0eeb3554c6c",
+    "bytes": 169027,
+    "raw_bytes": 1088330,
+    "sha256": "cb8dc53eed13a856a80a6115dfe9b7e2167d3226913cd359c5ad2dfeb9e934e7",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 606
    },
    "verbs": {
     "tiers": {
@@ -8751,8 +8952,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2211867,
-    "raw_bytes": 20905938,
+    "bytes": 2224760,
+    "raw_bytes": 20999516,
     "files": 22,
     "records": 31702,
     "level_records": 25056,
@@ -8772,6 +8973,19 @@
       "exact": 2436
      },
      "collocations": 576
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 606,
+     "sentences_with_links": 606,
+     "links": 642,
+     "links_by_evidence": {
+      "phrase": 449,
+      "column_uniform": 193
+     },
+     "dropped": {
+      "duplicate_verb_cell": 3
+     }
     }
    }
   },
@@ -8799,12 +9013,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 156156,
-    "raw_bytes": 994776,
-    "sha256": "593d5ea0f6f4eadd11a7fa454460599826f7c950d6ffe027de8283fd1fa651b5",
+    "bytes": 169057,
+    "raw_bytes": 1088355,
+    "sha256": "c85193d1d9fbce966ca52fa9e60db7d7fc7e0f111f366f24868f28040e3a4116",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 606
    },
    "verbs": {
     "tiers": {
@@ -9219,8 +9434,8 @@
      "device_tested": false,
      "note": "لا صوت أيرلندي مجاني موثق؛ en-GB بديل مضلل تعليمياً"
     },
-    "bytes": 2175515,
-    "raw_bytes": 20878463,
+    "bytes": 2188416,
+    "raw_bytes": 20972042,
     "files": 22,
     "records": 31721,
     "level_records": 25062,
@@ -9240,6 +9455,19 @@
       "corpus": 3293
      },
      "collocations": 574
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 606,
+     "sentences_with_links": 606,
+     "links": 642,
+     "links_by_evidence": {
+      "phrase": 449,
+      "column_uniform": 193
+     },
+     "dropped": {
+      "duplicate_verb_cell": 3
+     }
     }
    }
   },
@@ -9267,12 +9495,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 156054,
-    "raw_bytes": 994574,
-    "sha256": "eed536b5381f052a92df52a4d3c75887b2ff82a280adf45e9e3f01fd582ca03b",
+    "bytes": 168939,
+    "raw_bytes": 1088138,
+    "sha256": "8bc25ae367c3edd51725cddff04b4ec434cbf1b8ead7fe5712631221268431b9",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 606
    },
    "verbs": {
     "tiers": {
@@ -9687,8 +9916,8 @@
      "device_tested": false,
      "note": "لا صوت نيوزيلندي؛ en-AU أقرب سمعياً لكنه ليس نيوزيلندياً"
     },
-    "bytes": 2201909,
-    "raw_bytes": 20772634,
+    "bytes": 2214794,
+    "raw_bytes": 20866198,
     "files": 22,
     "records": 31824,
     "level_records": 25170,
@@ -9708,6 +9937,19 @@
       "exact": 2445
      },
      "collocations": 574
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 606,
+     "sentences_with_links": 606,
+     "links": 642,
+     "links_by_evidence": {
+      "phrase": 450,
+      "column_uniform": 192
+     },
+     "dropped": {
+      "duplicate_verb_cell": 3
+     }
     }
    }
   },
@@ -9734,12 +9976,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 156166,
-    "raw_bytes": 994978,
-    "sha256": "3e90821d87cf02d54347b4a14c70dc775dfd6e2aa8a07cc16a2475408cb4b0e7",
+    "bytes": 169094,
+    "raw_bytes": 1088849,
+    "sha256": "d6942337e6493133c6160d5be96eb510751e940eef5b261653dcc6bc2429ecf9",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 608
    },
    "verbs": {
     "tiers": {
@@ -10140,8 +10383,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2196116,
-    "raw_bytes": 20746742,
+    "bytes": 2209044,
+    "raw_bytes": 20840613,
     "files": 22,
     "records": 31721,
     "level_records": 25062,
@@ -10161,6 +10404,19 @@
       "exact": 2408
      },
      "collocations": 574
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 608,
+     "sentences_with_links": 608,
+     "links": 644,
+     "links_by_evidence": {
+      "phrase": 451,
+      "column_uniform": 193
+     },
+     "dropped": {
+      "duplicate_verb_cell": 3
+     }
     }
    }
   },
@@ -10188,12 +10444,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 156048,
-    "raw_bytes": 994599,
-    "sha256": "5616dfa5eb2e14b13423f9111d97433f7769e8ecc557890664cec5ba1d35e520",
+    "bytes": 168920,
+    "raw_bytes": 1088016,
+    "sha256": "4b53d166d8fa59d7e8fb8295389e296570ea295782f6a9ef4032c9b96fb0bf0c",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 605
    },
    "verbs": {
     "tiers": {
@@ -10609,8 +10866,8 @@
      "device_tested": false,
      "note": "لا صوت جنوب أفريقي للإنجليزية (Google عنده af-ZA فقط)"
     },
-    "bytes": 2170965,
-    "raw_bytes": 20849849,
+    "bytes": 2183837,
+    "raw_bytes": 20943266,
     "files": 22,
     "records": 31736,
     "level_records": 25082,
@@ -10630,6 +10887,19 @@
       "exact": 2437
      },
      "collocations": 575
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 605,
+     "sentences_with_links": 605,
+     "links": 641,
+     "links_by_evidence": {
+      "phrase": 449,
+      "column_uniform": 192
+     },
+     "dropped": {
+      "duplicate_verb_cell": 3
+     }
     }
    }
   },
@@ -10646,12 +10916,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 171644,
-    "raw_bytes": 1206809,
-    "sha256": "c0a6e2ec232318ecf1ee32c3cc206a8b94ea9b31ac14a5aa1090d2f27d3621e0",
+    "bytes": 188338,
+    "raw_bytes": 1334150,
+    "sha256": "3316c8096318dda9b16abea9a609e08bdb63a6a2fcb672f115d0885c477e4018",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 854
    },
    "verbs": {
     "tiers": {
@@ -11052,8 +11323,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2571477,
-    "raw_bytes": 25095307,
+    "bytes": 2588171,
+    "raw_bytes": 25222648,
     "files": 22,
     "records": 31827,
     "level_records": 25192,
@@ -11073,6 +11344,19 @@
       "exact": 1225
      },
      "collocations": 430
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 854,
+     "sentences_with_links": 854,
+     "links": 902,
+     "links_by_evidence": {
+      "form": 830,
+      "phrase": 72
+     },
+     "dropped": {
+      "duplicate_verb_cell": 1
+     }
     }
    }
   },
@@ -11099,12 +11383,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 166677,
-    "raw_bytes": 1012219,
-    "sha256": "22fbe3ff394781f892f34c7ab963b77da6215d99b2f8c8504d9de764b85420ee",
+    "bytes": 183048,
+    "raw_bytes": 1140150,
+    "sha256": "49095ad217c1849accd656b9ff8ad2ce61b2b891c0770ae5070853727e24b3fd",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 859
    },
    "verbs": {
     "tiers": {
@@ -11526,8 +11811,8 @@
      "device_tested": false,
      "note": "لا صوت محايد؛ es-US أو es-MX خيار منتجي يجب أن يحسمه Omran"
     },
-    "bytes": 2584237,
-    "raw_bytes": 25334806,
+    "bytes": 2600608,
+    "raw_bytes": 25462737,
     "files": 22,
     "records": 31812,
     "level_records": 25187,
@@ -11547,18 +11832,31 @@
       "exact": 1180
      },
      "collocations": 435
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 859,
+     "sentences_with_links": 859,
+     "links": 906,
+     "links_by_evidence": {
+      "form": 834,
+      "phrase": 72
+     },
+     "dropped": {
+      "duplicate_verb_cell": 1
+     }
     }
    }
   },
   "et": {
    "words": {
-    "records": 14588,
-    "bytes": 163392,
-    "raw_bytes": 926519,
-    "sha256": "68852cf269875f5b55dfffeb0719e45bc6fd233b796825f8c338d121f6a8e36c",
+    "records": 14590,
+    "bytes": 163417,
+    "raw_bytes": 926608,
+    "sha256": "3865ceeff9dd4b10b19cb3f9e30c9872f099adc672df613b39a9d2ddbd830917",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 14589,
+    "source_records": 14591,
     "held": {
      "records": 1,
      "by_status": {
@@ -11573,12 +11871,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 162664,
-    "raw_bytes": 989378,
-    "sha256": "e6d58fe269111cf6c99bf0224e91fbb382887df5a6e73eef007353f706b16c19",
+    "bytes": 178080,
+    "raw_bytes": 1116018,
+    "sha256": "02a12dbda6d7775cae99d3f5ad8fd3a3528f8c02fc1254119fdf908d02f8e75e",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 858
    },
    "verbs": {
     "tiers": {
@@ -11890,10 +12189,10 @@
     "modules": 30
    },
    "levels": {
-    "records": 25000,
-    "bytes": 223289,
-    "raw_bytes": 4798769,
-    "sha256": "7b01699a1c80811cff8663adc6866d9be3debb11ddc5159045bf553addf8d754",
+    "records": 25002,
+    "bytes": 223309,
+    "raw_bytes": 4799155,
+    "sha256": "927612e8a37ab8a21b4429bbb83a970ba30dd51fa4ac0fb1d2b6b60bf5634b4e",
     "status": "present",
     "explanation_langs": [],
     "by_level": {
@@ -11901,17 +12200,17 @@
      "2": 3955,
      "3": 4305,
      "4": 4855,
-     "5": 4126,
+     "5": 4128,
      "6": 4832
     },
     "shelves": {
-     "core": 19742,
+     "core": 19744,
      "library": 5258
     },
     "coverage": {
      "words": {
-      "shipped": 14588,
-      "levels": 14588
+      "shipped": 14590,
+      "levels": 14590
      },
      "sentences": {
       "shipped": 5000,
@@ -12008,11 +12307,11 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2354206,
-    "raw_bytes": 22148384,
+    "bytes": 2369667,
+    "raw_bytes": 22275499,
     "files": 22,
-    "records": 31594,
-    "level_records": 25000,
+    "records": 31596,
+    "level_records": 25002,
     "excluded_records": 34,
     "status": "complete",
     "native_reviewed": false,
@@ -12029,6 +12328,16 @@
       "exact": 691
      },
      "collocations": 251
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 858,
+     "sentences_with_links": 858,
+     "links": 908,
+     "links_by_evidence": {
+      "form": 903,
+      "phrase": 5
+     }
     }
    }
   },
@@ -12055,12 +12364,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 167105,
-    "raw_bytes": 1093830,
-    "sha256": "4b6dc82fcdfb8b52e8f0f072fdd437c40dc8a937793af97d0062217f0e1e57e6",
+    "bytes": 179124,
+    "raw_bytes": 1180533,
+    "sha256": "9915f769a6ce0cc1e81a2136e21521762cac2bab1c3afbdf4af942aade31855d",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 576
    },
    "verbs": {
     "tiers": {
@@ -12483,8 +12793,8 @@
      "device_tested": false,
      "note": "Google وPiper وeSpeak-NG"
     },
-    "bytes": 2446244,
-    "raw_bytes": 23914071,
+    "bytes": 2458263,
+    "raw_bytes": 24000774,
     "files": 22,
     "records": 31658,
     "level_records": 25032,
@@ -12504,6 +12814,16 @@
       "exact": 1105
      },
      "collocations": 318
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 576,
+     "sentences_with_links": 576,
+     "links": 586,
+     "links_by_evidence": {
+      "form": 585,
+      "phrase": 1
+     }
     }
    }
   },
@@ -12520,12 +12840,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 176782,
-    "raw_bytes": 1153436,
-    "sha256": "e0c5916ad1bbe9dd2c1375a226e1861b3a3ccd51eaf502573af4391f16bbb7fe",
+    "bytes": 199956,
+    "raw_bytes": 1346846,
+    "sha256": "d609ff569e3be7820f211ac2204eaf904096b2de16c0f25e97690d86548fe4e7",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 1228
    },
    "verbs": {
     "tiers": {
@@ -12968,8 +13289,8 @@
      "device_tested": false,
      "note": "Google لا يقدّم الفارسية في قائمته المنشورة؛ Piper fa-IR هو الطريق"
     },
-    "bytes": 2327049,
-    "raw_bytes": 22029198,
+    "bytes": 2350223,
+    "raw_bytes": 22222608,
     "files": 23,
     "records": 31781,
     "level_records": 25147,
@@ -12989,6 +13310,17 @@
       "parallel": 1171
      },
      "collocations": 382
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 1228,
+     "sentences_with_links": 1228,
+     "links": 1265,
+     "links_by_evidence": {
+      "form": 1254,
+      "column_uniform": 4,
+      "phrase": 7
+     }
     }
    }
   },
@@ -13015,12 +13347,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 167292,
-    "raw_bytes": 1001303,
-    "sha256": "e21c083241208ccbc0da0adc52c9e3428554c7e44745aab27246bab3c78909b9",
+    "bytes": 182192,
+    "raw_bytes": 1110925,
+    "sha256": "b42b494cf74df1e0272e5dbcd3b84758a5e8763b79815e61edf94beb0e271a2a",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 726
    },
    "verbs": {
     "tiers": {
@@ -13449,8 +13782,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2394982,
-    "raw_bytes": 22428107,
+    "bytes": 2409882,
+    "raw_bytes": 22537729,
     "files": 22,
     "records": 31616,
     "level_records": 25012,
@@ -13470,6 +13803,16 @@
       "exact": 707
      },
      "collocations": 294
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 726,
+     "sentences_with_links": 726,
+     "links": 775,
+     "links_by_evidence": {
+      "form": 755,
+      "phrase": 20
+     }
     }
    }
   },
@@ -13496,12 +13839,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 167097,
-    "raw_bytes": 1045706,
-    "sha256": "d63f8be301a45e72869b4a7606c3acdfbf583609201872ec6bd5ae1b83872b05",
+    "bytes": 183989,
+    "raw_bytes": 1177629,
+    "sha256": "53a7630992965f726bc5ad7c51ea4ad724881139473a9bfb9c4a821066206090",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 826
    },
    "verbs": {
     "tiers": {
@@ -13632,9 +13976,9 @@
    },
    "word_families": {
     "records": 399,
-    "bytes": 50438,
-    "raw_bytes": 379884,
-    "sha256": "20edbdc1417173eb279666090fcf78f6a64e6665609e4572f65578753a9d1476",
+    "bytes": 50447,
+    "raw_bytes": 379836,
+    "sha256": "ea446f5b38aa43879c4449c3ec2b7b8d16c390d99e94be0d1111df7d435d6fd7",
     "status": "present",
     "explanation_langs": [
      "ar"
@@ -13728,9 +14072,9 @@
    },
    "idioms": {
     "records": 500,
-    "bytes": 43388,
-    "raw_bytes": 239221,
-    "sha256": "92dccfc42a11a37a4bea452ed9456de5afef46edba31dce9c148d00787769155",
+    "bytes": 43394,
+    "raw_bytes": 239243,
+    "sha256": "16b439f7226d0bbb7823b652f5b2a7d16351a17acc098079cd8d4ff10ff4fe9b",
     "status": "present",
     "explanation_langs": [
      "ar"
@@ -13954,8 +14298,8 @@
      "device_tested": false,
      "note": "Google فقط من مصادرنا"
     },
-    "bytes": 2207625,
-    "raw_bytes": 21971245,
+    "bytes": 2224532,
+    "raw_bytes": 22103142,
     "files": 22,
     "records": 31510,
     "level_records": 25027,
@@ -13975,6 +14319,16 @@
       "exact": 1229
      },
      "collocations": 367
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 826,
+     "sentences_with_links": 826,
+     "links": 856,
+     "links_by_evidence": {
+      "column_uniform": 514,
+      "phrase": 342
+     }
     }
    }
   },
@@ -14001,12 +14355,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 172166,
-    "raw_bytes": 1012867,
-    "sha256": "fc381262f61bda29bed484ef5903e24f62a6009299b940e46e1230ea55c0f1c4",
+    "bytes": 187654,
+    "raw_bytes": 1127876,
+    "sha256": "e8582e78153e83da3440ca0fece13ed78c034b0e598ddfd45e49a1dff5d5336b",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 747
    },
    "verbs": {
     "tiers": {
@@ -14434,8 +14789,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2532853,
-    "raw_bytes": 23010098,
+    "bytes": 2548341,
+    "raw_bytes": 23125107,
     "files": 22,
     "records": 31635,
     "level_records": 25036,
@@ -14455,18 +14810,28 @@
       "exact": 1102
      },
      "collocations": 403
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 747,
+     "sentences_with_links": 747,
+     "links": 788,
+     "links_by_evidence": {
+      "phrase": 705,
+      "form": 83
+     }
     }
    }
   },
   "fr_CA": {
    "words": {
-    "records": 14620,
-    "bytes": 199353,
-    "raw_bytes": 1226048,
-    "sha256": "8ca6e6bbe1cc9ef179a4e12f4d009abf97be1e2381eef6c083f450464568f5ec",
+    "records": 14621,
+    "bytes": 199360,
+    "raw_bytes": 1226084,
+    "sha256": "f444c36c3c640fb95aa7b75b62343a9cfe914aea22b58aa4c91491af421cb4ae",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 14622,
+    "source_records": 14623,
     "held": {
      "records": 2,
      "by_status": {
@@ -14482,12 +14847,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 172037,
-    "raw_bytes": 1010777,
-    "sha256": "e43b4d5234069dafea35f6f06a219738770d1c76b4bf675f1d21ed04d01dc98d",
+    "bytes": 187455,
+    "raw_bytes": 1125378,
+    "sha256": "f7844dc944b01096d84e31d21785e1490d7890035222fd6435afb51499a37399",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 745
    },
    "verbs": {
     "tiers": {
@@ -14787,10 +15153,10 @@
     "modules": 30
    },
    "levels": {
-    "records": 25040,
-    "bytes": 223797,
-    "raw_bytes": 4810277,
-    "sha256": "5553259f19c3071cbf26022defd157bbdd3079a14fdfbc2f83fe6d09693517ee",
+    "records": 25041,
+    "bytes": 223806,
+    "raw_bytes": 4810476,
+    "sha256": "7f48352f703987ae8c79ba6d42bba84400d6471eb9b2e5bba7c4f278cb7430a0",
     "status": "present",
     "explanation_langs": [],
     "by_level": {
@@ -14799,16 +15165,16 @@
      "3": 4176,
      "4": 5013,
      "5": 4192,
-     "6": 4853
+     "6": 4854
     },
     "shelves": {
      "core": 19761,
-     "library": 5279
+     "library": 5280
     },
     "coverage": {
      "words": {
-      "shipped": 14620,
-      "levels": 14620
+      "shipped": 14621,
+      "levels": 14621
      },
      "sentences": {
       "shipped": 5000,
@@ -14910,11 +15276,11 @@
      "device_tested": false,
      "note": "Google fr-CA وحده؛ Piper وeSpeak-NG فرنسيتهما أوروبية"
     },
-    "bytes": 2521615,
-    "raw_bytes": 22979922,
+    "bytes": 2537049,
+    "raw_bytes": 23094758,
     "files": 22,
-    "records": 31631,
-    "level_records": 25040,
+    "records": 31632,
+    "level_records": 25041,
     "excluded_records": 27,
     "status": "complete",
     "native_reviewed": false,
@@ -14931,28 +15297,39 @@
       "exact": 1139
      },
      "collocations": 402
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 745,
+     "sentences_with_links": 745,
+     "links": 785,
+     "links_by_evidence": {
+      "phrase": 709,
+      "form": 76
+     }
     }
    }
   },
   "gl": {
    "words": {
-    "records": 14619,
-    "bytes": 187971,
-    "raw_bytes": 1152250,
-    "sha256": "b35e35e438f4cd6e15afbaceb5e895a5bc97b2874297ea8dedcefb2a53e63377",
+    "records": 14620,
+    "bytes": 187977,
+    "raw_bytes": 1152285,
+    "sha256": "79761b1fb4adba03009595a6bdcdfdbf2b40a5943bb4d97c6cf43265e78c8fd8",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 14619,
+    "source_records": 14620,
     "links": 1925
    },
    "sentences": {
     "records": 5000,
-    "bytes": 165182,
-    "raw_bytes": 1006423,
-    "sha256": "085616468d405071f1a44c3a711d24193b9fd62e9077230b2a90446fff17f24f",
+    "bytes": 180462,
+    "raw_bytes": 1128019,
+    "sha256": "19f6dd36b9ebd482da48edbc49a5bdb8b9cf2f21bcd388c44c9bdf9914854fa5",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 814
    },
    "verbs": {
     "tiers": {
@@ -15239,10 +15616,10 @@
     "modules": 30
    },
    "levels": {
-    "records": 25047,
-    "bytes": 223524,
-    "raw_bytes": 4807490,
-    "sha256": "35f58914ae00756356de1667ee5f784c6a51c2fd7534859f5a5e93a886cecf00",
+    "records": 25048,
+    "bytes": 223551,
+    "raw_bytes": 4807689,
+    "sha256": "8e9e76759ac004d3a7470df2452865657506b24a7c6c3fe95627bfbdaba052cd",
     "status": "present",
     "explanation_langs": [],
     "by_level": {
@@ -15251,16 +15628,16 @@
      "3": 4267,
      "4": 4760,
      "5": 4125,
-     "6": 4853
+     "6": 4854
     },
     "shelves": {
      "core": 19761,
-     "library": 5286
+     "library": 5287
     },
     "coverage": {
      "words": {
-      "shipped": 14619,
-      "levels": 14619
+      "shipped": 14620,
+      "levels": 14620
      },
      "sentences": {
       "shipped": 5000,
@@ -15358,11 +15735,11 @@
      "device_tested": false,
      "note": "Google فقط؛ لا Piper ولا eSpeak-NG"
     },
-    "bytes": 2536210,
-    "raw_bytes": 24241400,
+    "bytes": 2551523,
+    "raw_bytes": 24363230,
     "files": 22,
-    "records": 31672,
-    "level_records": 25047,
+    "records": 31673,
+    "level_records": 25048,
     "excluded_records": 17,
     "status": "complete",
     "native_reviewed": false,
@@ -15379,6 +15756,19 @@
       "exact": 1126
      },
      "collocations": 417
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 814,
+     "sentences_with_links": 814,
+     "links": 864,
+     "links_by_evidence": {
+      "form": 757,
+      "phrase": 107
+     },
+     "dropped": {
+      "duplicate_verb_cell": 1
+     }
     }
    }
   },
@@ -15406,12 +15796,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 191997,
-    "raw_bytes": 1382157,
-    "sha256": "52c2437286fa3254ed2cacc2f47c5aa5329727484aeb16b3b9c7008ab8a3c6d3",
+    "bytes": 203519,
+    "raw_bytes": 1474008,
+    "sha256": "8197cf19f3be056cd8b99fa27af834e7625d45c98a0ea99ea0de50fc8595c40b",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 558
    },
    "verbs": {
     "tiers": {
@@ -15856,8 +16247,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2429196,
-    "raw_bytes": 27593661,
+    "bytes": 2440718,
+    "raw_bytes": 27685512,
     "files": 23,
     "records": 31761,
     "level_records": 25127,
@@ -15877,6 +16268,17 @@
       "multiword": 237
      },
      "collocations": 315
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 558,
+     "sentences_with_links": 558,
+     "links": 564,
+     "links_by_evidence": {
+      "form": 249,
+      "column_uniform": 286,
+      "phrase": 29
+     }
     }
    }
   },
@@ -15893,12 +16295,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 192910,
-    "raw_bytes": 1385193,
-    "sha256": "7b5df567cbc66696bf144d9fd2e52f1f4dc09ba6e81594a6abb12df500a64980",
+    "bytes": 204595,
+    "raw_bytes": 1466151,
+    "sha256": "d35d5e7fbd0a29d5d674ed4e2b30af3a8b69b7df3ad7d4fb60930b3e9a3e99e1",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 482
    },
    "verbs": {
     "tiers": {
@@ -16334,8 +16737,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2584483,
-    "raw_bytes": 27654713,
+    "bytes": 2596168,
+    "raw_bytes": 27735671,
     "files": 23,
     "records": 31680,
     "level_records": 25162,
@@ -16355,18 +16758,29 @@
       "parallel": 1070
      },
      "collocations": 402
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 482,
+     "sentences_with_links": 482,
+     "links": 495,
+     "links_by_evidence": {
+      "form": 349,
+      "column_uniform": 90,
+      "phrase": 56
+     }
     }
    }
   },
   "hr": {
    "words": {
-    "records": 14616,
-    "bytes": 177174,
-    "raw_bytes": 1025601,
-    "sha256": "d833b41b4288fe5c8242b46f6bb3293fdcb9b39e96a0900eeb4aa18da91167d0",
+    "records": 14617,
+    "bytes": 177179,
+    "raw_bytes": 1025634,
+    "sha256": "b2ab26d4c2c0226ac76d53302a3cd88f7c09e152c540e4e49714b2fd3d24c3c9",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 14617,
+    "source_records": 14618,
     "held": {
      "records": 1,
      "by_status": {
@@ -16381,12 +16795,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 166102,
-    "raw_bytes": 981561,
-    "sha256": "6c03b49f25b74a4a6513733846159d0231d6734a9b2c148d18859ee18755ea7b",
+    "bytes": 177560,
+    "raw_bytes": 1076933,
+    "sha256": "8d0c120d5b13ddcb349f42df8cd7bb5f72b0d3325deea569b56d4124a1867956",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 658
    },
    "verbs": {
     "tiers": {
@@ -16689,10 +17104,10 @@
     "modules": 30
    },
    "levels": {
-    "records": 25043,
-    "bytes": 223714,
-    "raw_bytes": 4807556,
-    "sha256": "e9b3eae7b6e890b9a5fa27379d016ea7e811467d870b077d9bb36f71687fb67d",
+    "records": 25044,
+    "bytes": 223725,
+    "raw_bytes": 4807755,
+    "sha256": "a57625125ca39d3f7cc20610da4f061d1fca1a0d2759244a1d3bd0d07b0937e9",
     "status": "present",
     "explanation_langs": [],
     "by_level": {
@@ -16701,16 +17116,16 @@
      "3": 4365,
      "4": 4812,
      "5": 4134,
-     "6": 4847
+     "6": 4848
     },
     "shelves": {
      "core": 19746,
-     "library": 5297
+     "library": 5298
     },
     "coverage": {
      "words": {
-      "shipped": 14616,
-      "levels": 14616
+      "shipped": 14617,
+      "levels": 14617
      },
      "sentences": {
       "shipped": 5000,
@@ -16808,11 +17223,11 @@
      "device_tested": false,
      "note": "Google وRHVoice؛ لا Piper"
     },
-    "bytes": 2393359,
-    "raw_bytes": 22063826,
+    "bytes": 2404833,
+    "raw_bytes": 22159430,
     "files": 22,
-    "records": 31692,
-    "level_records": 25043,
+    "records": 31693,
+    "level_records": 25044,
     "excluded_records": 34,
     "status": "complete",
     "native_reviewed": false,
@@ -16829,6 +17244,19 @@
       "corpus": 1475
      },
      "collocations": 324
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 658,
+     "sentences_with_links": 658,
+     "links": 676,
+     "links_by_evidence": {
+      "form": 647,
+      "phrase": 29
+     },
+     "dropped": {
+      "duplicate_verb_cell": 1
+     }
     }
    }
   },
@@ -16845,12 +17273,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 173913,
-    "raw_bytes": 1000897,
-    "sha256": "1b54f7d789427781bcf7d2c249afe37d87b9d794ad3c0fdb72896ba38c4205c5",
+    "bytes": 182358,
+    "raw_bytes": 1056793,
+    "sha256": "1cbdbee7745cb86b500212f6c9f4e5023410ac3305d5cd755bb915d43dd462d5",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 388
    },
    "verbs": {
     "tiers": {
@@ -17283,8 +17712,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2428080,
-    "raw_bytes": 21561940,
+    "bytes": 2436525,
+    "raw_bytes": 21617836,
     "files": 22,
     "records": 31622,
     "level_records": 25001,
@@ -17304,6 +17733,16 @@
       "exact": 890
      },
      "collocations": 305
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 388,
+     "sentences_with_links": 388,
+     "links": 391,
+     "links_by_evidence": {
+      "form": 378,
+      "phrase": 13
+     }
     }
    }
   },
@@ -17331,12 +17770,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 185261,
-    "raw_bytes": 1222147,
-    "sha256": "bbf8826d59eea26f566780dd7704a80d4b2562209ca6d814c39e2986dcf65144",
+    "bytes": 200195,
+    "raw_bytes": 1324403,
+    "sha256": "c0e58923d42c598df89e1d2f19d3c9ec9af28a21f864651960682bdf6525fd56",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 651
    },
    "verbs": {
     "tiers": {
@@ -17778,8 +18218,8 @@
      "device_tested": false,
      "note": "Piper hy-AM وeSpeak-NG؛ لا Google"
     },
-    "bytes": 2503598,
-    "raw_bytes": 25174853,
+    "bytes": 2518532,
+    "raw_bytes": 25277109,
     "files": 23,
     "records": 31687,
     "level_records": 25085,
@@ -17799,6 +18239,16 @@
       "corpus": 1052
      },
      "collocations": 323
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 651,
+     "sentences_with_links": 651,
+     "links": 671,
+     "links_by_evidence": {
+      "phrase": 90,
+      "form": 581
+     }
     }
    }
   },
@@ -17825,12 +18275,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 158781,
-    "raw_bytes": 1018608,
-    "sha256": "f1861f2aafc3c7f4e3075851a41df1a55d95bcd95b0a31973f7ec35afeed76d3",
+    "bytes": 164568,
+    "raw_bytes": 1051821,
+    "sha256": "81aecc9f978167c203745b6a4214c5185579f7c9332c17637af093f64b29569f",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 208
    },
    "verbs": {
     "tiers": {
@@ -17843,14 +18294,14 @@
      "tier2": {
       "records": 909,
       "bytes": 451507,
-      "raw_bytes": 7095550,
-      "sha256": "72412ccbb8db481907833d5310725fcbbd3bd2fbc3483c8e2558996127768f0d"
+      "raw_bytes": 7095554,
+      "sha256": "85ddd2fba2886043500c478b96eb14809d5ab9d0316b2888c23e227493e05179"
      },
      "tier3": {
       "records": 270,
-      "bytes": 136369,
-      "raw_bytes": 2160688,
-      "sha256": "78dcfc5fad69111436e01839c551ab256261ac1a4512c1e8236c98f3596fa4d2"
+      "bytes": 136370,
+      "raw_bytes": 2160692,
+      "sha256": "e5fd4105941607141919b6634482e60f8e7b953bcc32afb3f9feb0259005afd6"
      },
      "tier4": {
       "records": 61,
@@ -17961,9 +18412,9 @@
    },
    "word_families": {
     "records": 400,
-    "bytes": 49260,
-    "raw_bytes": 306714,
-    "sha256": "e5a34d8171805e28e9f7e37fa9eea1fa4fed29ba13f9b879bd0fb9977096399a",
+    "bytes": 49264,
+    "raw_bytes": 306720,
+    "sha256": "6a68fdd616f6b08963a836594623bc85894ae2f74ab2209b01799d0f23b2e154",
     "status": "present",
     "explanation_langs": [
      "ar"
@@ -18019,9 +18470,9 @@
    },
    "common_errors": {
     "records": 250,
-    "bytes": 29659,
-    "raw_bytes": 127577,
-    "sha256": "29a143921b6cc512304d5fb1075b17b0b4193eab43e042c2111f3e243a148084",
+    "bytes": 29665,
+    "raw_bytes": 127585,
+    "sha256": "47abfe5effd38e5333b641f198a167ca722545cc17499d3f89bf55a558516150",
     "status": "present",
     "explanation_langs": [
      "ar"
@@ -18041,9 +18492,9 @@
    },
    "prepositions": {
     "records": 96,
-    "bytes": 26736,
-    "raw_bytes": 108612,
-    "sha256": "8eee758daba1fe85bb7c8e3c0a650472e755280f8fda420738b008dcbd533fcd",
+    "bytes": 26738,
+    "raw_bytes": 108614,
+    "sha256": "0c4cbf8cc70be7ce3143d7e9fa799699fde3410c2de7d8e7344622193866c9a4",
     "status": "present",
     "explanation_langs": [
      "ar"
@@ -18098,9 +18549,9 @@
    },
    "stories": {
     "records": 13,
-    "bytes": 86233,
-    "raw_bytes": 295874,
-    "sha256": "8307d461c0ec252f918b39a0e3c44cd2fc19a7d48bbd8d657858aac18c462d32",
+    "bytes": 86234,
+    "raw_bytes": 295887,
+    "sha256": "cd4df0385724793794e13965b7fe767674f7bf82ee9c760881a724dd2b7846ea",
     "status": "present",
     "explanation_langs": [
      "ar"
@@ -18254,8 +18705,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2560199,
-    "raw_bytes": 25946961,
+    "bytes": 2566000,
+    "raw_bytes": 25980211,
     "files": 22,
     "records": 31763,
     "level_records": 25104,
@@ -18275,6 +18726,16 @@
       "exact": 1181
      },
      "collocations": 463
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 208,
+     "sentences_with_links": 208,
+     "links": 209,
+     "links_by_evidence": {
+      "phrase": 163,
+      "column_uniform": 46
+     }
     }
    }
   },
@@ -18301,12 +18762,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 175764,
-    "raw_bytes": 1104730,
-    "sha256": "cb11fef5939bb297289a2dc32c9ca5004c0c125b180810189ef605978e0228b5",
+    "bytes": 190491,
+    "raw_bytes": 1218730,
+    "sha256": "1c46156c369f4f031b90aafa956b009c9fe8a175b27f00d26babaf724de4cc74",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 747
    },
    "verbs": {
     "tiers": {
@@ -18739,8 +19201,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2440083,
-    "raw_bytes": 21945697,
+    "bytes": 2454810,
+    "raw_bytes": 22059697,
     "files": 22,
     "records": 31604,
     "level_records": 25039,
@@ -18760,6 +19222,16 @@
       "multiword": 178
      },
      "collocations": 275
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 747,
+     "sentences_with_links": 747,
+     "links": 782,
+     "links_by_evidence": {
+      "phrase": 676,
+      "form": 106
+     }
     }
    }
   },
@@ -18776,12 +19248,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 165310,
-    "raw_bytes": 983813,
-    "sha256": "8c81e9f0bb52491152b360dcc094a34308aa90c008e5267d0bf70fa60a3b839a",
+    "bytes": 180145,
+    "raw_bytes": 1104590,
+    "sha256": "cc49162a4adc13fa9825d45afed153e65b4b77a5f5a5e146d62d2785ff07c2b5",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 823
    },
    "verbs": {
     "tiers": {
@@ -19189,8 +19662,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2599761,
-    "raw_bytes": 22397075,
+    "bytes": 2614596,
+    "raw_bytes": 22517852,
     "files": 22,
     "records": 31675,
     "level_records": 25043,
@@ -19210,18 +19683,31 @@
       "multiword": 398
      },
      "collocations": 431
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 823,
+     "sentences_with_links": 823,
+     "links": 852,
+     "links_by_evidence": {
+      "form": 811,
+      "phrase": 41
+     },
+     "dropped": {
+      "duplicate_verb_cell": 4
+     }
     }
    }
   },
   "ja": {
    "words": {
-    "records": 14575,
-    "bytes": 203005,
-    "raw_bytes": 1228234,
-    "sha256": "b9ba9299c64e133f7501eed607a411a0cf4bfa9b2b714982006debc9c43c0711",
+    "records": 14576,
+    "bytes": 203020,
+    "raw_bytes": 1228273,
+    "sha256": "7ca3a83fc1d53f6663d9b2cda811a30a81e978f8a197960fc9b00c1d8384587a",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 14576,
+    "source_records": 14577,
     "held": {
      "records": 1,
      "by_status": {
@@ -19236,13 +19722,14 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 225784,
-    "raw_bytes": 1446743,
-    "sha256": "4b9bfb4b9961f34cd11698fb78a47eb34aaf3e71ccbd38bdbac9193d1213af77",
+    "bytes": 249586,
+    "raw_bytes": 1660480,
+    "sha256": "936bc11b6e314625ce0f26e7869138ac81b54601cc1bbdcef18b1e1d22282df1",
     "status": "present",
     "explanation_langs": [],
     "source_records": 5000,
-    "known_spans": 2819
+    "known_spans": 2819,
+    "verb_links": 1307
    },
    "verbs": {
     "tiers": {
@@ -19572,10 +20059,10 @@
     "modules": 30
    },
    "levels": {
-    "records": 26247,
-    "bytes": 230700,
-    "raw_bytes": 5004927,
-    "sha256": "02cfa35eeac7bf169fe386b07163dfff50dc7bc8cd9cf10b9fddf56eb4b27272",
+    "records": 26248,
+    "bytes": 230722,
+    "raw_bytes": 5005126,
+    "sha256": "5ea15869850ab5290766de1ad296e468b0957aafaaab3a8b3618ff5098cdfd8d",
     "status": "present",
     "explanation_langs": [],
     "by_level": {
@@ -19584,16 +20071,16 @@
      "3": 4316,
      "4": 5162,
      "5": 4253,
-     "6": 4808
+     "6": 4809
     },
     "shelves": {
      "core": 21050,
-     "library": 5197
+     "library": 5198
     },
     "coverage": {
      "words": {
-      "shipped": 14575,
-      "levels": 14575
+      "shipped": 14576,
+      "levels": 14576
      },
      "sentences": {
       "shipped": 5000,
@@ -19700,11 +20187,11 @@
      "device_tested": false,
      "note": "Kokoro عنده يابانية؛ قائمة Piper متعارضة بين المصادر (إضافة 2026 لم نتحقق منها). eSpeak-NG نطق جملتنا القصيرة في 5.94 ثانية: يتهجّى أكثر مما يتكلم"
     },
-    "bytes": 2743719,
-    "raw_bytes": 28096885,
+    "bytes": 2767558,
+    "raw_bytes": 28310860,
     "files": 23,
-    "records": 32112,
-    "level_records": 26247,
+    "records": 32113,
+    "level_records": 26248,
     "excluded_records": 40,
     "status": "complete",
     "native_reviewed": false,
@@ -19720,6 +20207,17 @@
       "parallel": 1487
      },
      "collocations": 403
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 1307,
+     "sentences_with_links": 1307,
+     "links": 1353,
+     "links_by_evidence": {
+      "column_uniform": 1345,
+      "phrase": 5,
+      "form": 3
+     }
     }
    }
   },
@@ -19746,12 +20244,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 192273,
-    "raw_bytes": 1380910,
-    "sha256": "e5c4e2ea9f067650931f810cae050353eab4e8cfe1d50ac84f47457b9ddaa9c0",
+    "bytes": 214803,
+    "raw_bytes": 1571864,
+    "sha256": "7abdb54a1e89e11d5de1131acdfdfd850619ad7d616b3dc61db96f27a29a3832",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 1183
    },
    "verbs": {
     "tiers": {
@@ -20196,8 +20695,8 @@
      "device_tested": false,
      "note": "Piper ka-GE وRHVoice وeSpeak-NG؛ لا Google"
     },
-    "bytes": 2680432,
-    "raw_bytes": 28891001,
+    "bytes": 2702962,
+    "raw_bytes": 29081955,
     "files": 23,
     "records": 31656,
     "level_records": 25071,
@@ -20217,6 +20716,19 @@
       "exact": 788
      },
      "collocations": 364
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 1183,
+     "sentences_with_links": 1183,
+     "links": 1227,
+     "links_by_evidence": {
+      "form": 1221,
+      "phrase": 6
+     },
+     "dropped": {
+      "duplicate_verb_cell": 1
+     }
     }
    }
   },
@@ -20244,12 +20756,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 182285,
-    "raw_bytes": 1189754,
-    "sha256": "9f2ba4db5eae6f9232bf2cd02d94e58d55697ff814a410d3072f900ecdae2a42",
+    "bytes": 195733,
+    "raw_bytes": 1289048,
+    "sha256": "176180dd34a470f97c008086bf92796cb63090c7cc2bf0d8d4791d96f8662db3",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 642
    },
    "verbs": {
     "tiers": {
@@ -20708,8 +21221,8 @@
      "device_tested": false,
      "note": "Piper kk-KZ + eSpeak-NG (قاموس kk صغير جداً 1.62KB، جودته مشكوك فيها)"
     },
-    "bytes": 2437776,
-    "raw_bytes": 23444979,
+    "bytes": 2451224,
+    "raw_bytes": 23544273,
     "files": 23,
     "records": 31636,
     "level_records": 25075,
@@ -20729,6 +21242,17 @@
       "exact": 560
      },
      "collocations": 286
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 642,
+     "sentences_with_links": 642,
+     "links": 648,
+     "links_by_evidence": {
+      "form": 623,
+      "phrase": 6,
+      "column_uniform": 19
+     }
     }
    }
   },
@@ -20761,12 +21285,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 197644,
-    "raw_bytes": 1489747,
-    "sha256": "1864e94c985d72c310e7c2fe217207c4b1319b3a50c83ae147cd55dbab6dd173",
+    "bytes": 208516,
+    "raw_bytes": 1566183,
+    "sha256": "a50f97170536c63bb73e3218868f2730984a4f1b7fa7625ed4d27b02a3ffee02",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 439
    },
    "verbs": {
     "tiers": {
@@ -21212,8 +21737,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2395177,
-    "raw_bytes": 26053895,
+    "bytes": 2406049,
+    "raw_bytes": 26130331,
     "files": 23,
     "records": 31699,
     "level_records": 25115,
@@ -21233,6 +21758,16 @@
       "multiword": 174
      },
      "collocations": 329
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 439,
+     "sentences_with_links": 439,
+     "links": 443,
+     "links_by_evidence": {
+      "form": 423,
+      "phrase": 20
+     }
     }
    }
   },
@@ -21249,12 +21784,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 168979,
-    "raw_bytes": 1037408,
-    "sha256": "5501ca96635b08448c60a4a6b5cca6bf3082a99c6ddec4889adfd71bf20546c1",
+    "bytes": 191122,
+    "raw_bytes": 1251212,
+    "sha256": "94863f8494154723fd9f3291a860a4f3e8f8652a8993911a03ee2fe8c77aba0a",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 1330
    },
    "verbs": {
     "tiers": {
@@ -21723,8 +22259,8 @@
      "device_tested": false,
      "note": "Piper ko-KR صوت واحد في القائمة"
     },
-    "bytes": 2846618,
-    "raw_bytes": 33186436,
+    "bytes": 2868761,
+    "raw_bytes": 33400240,
     "files": 23,
     "records": 31762,
     "level_records": 25654,
@@ -21744,18 +22280,31 @@
       "exact": 248
      },
      "collocations": 178
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 1330,
+     "sentences_with_links": 1330,
+     "links": 1331,
+     "links_by_evidence": {
+      "column_uniform": 1328,
+      "phrase": 3
+     },
+     "dropped": {
+      "duplicate_verb_cell": 9
+     }
     }
    }
   },
   "ky": {
    "words": {
-    "records": 14600,
-    "bytes": 184892,
-    "raw_bytes": 1075414,
-    "sha256": "0ba64872718ff7c8064562caeaf7abae08f5ebd22e72be3827dc3eabd09d26c6",
+    "records": 14602,
+    "bytes": 184906,
+    "raw_bytes": 1075494,
+    "sha256": "3484a3769bdf19e5127db978954c60cee04f330b251eb2349ceb0576710c8967",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 14601,
+    "source_records": 14603,
     "held": {
      "records": 1,
      "by_status": {
@@ -21770,12 +22319,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 185160,
-    "raw_bytes": 1211748,
-    "sha256": "d22aee580d2db23183598c534f5e47fc351c80bebc6909d1dc5a26663e7a6caf",
+    "bytes": 201182,
+    "raw_bytes": 1327030,
+    "sha256": "ec230f5fd006c20ef573ead545520519b3e937898b7afcce37917df020d8ee07",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 755
    },
    "verbs": {
     "tiers": {
@@ -22109,10 +22659,10 @@
     "modules": 30
    },
    "levels": {
-    "records": 25053,
-    "bytes": 223095,
-    "raw_bytes": 4805901,
-    "sha256": "cf2d3bb2e9c6d9bde0244e93826a87ed77e190276577ee906cf14dd3346ae9db",
+    "records": 25055,
+    "bytes": 223094,
+    "raw_bytes": 4806299,
+    "sha256": "a9df622ad6da3c4217bb42a7683b15026c6da16b57bc342218278dcee162658c",
     "status": "present",
     "explanation_langs": [],
     "by_level": {
@@ -22121,16 +22671,16 @@
      "3": 4251,
      "4": 4785,
      "5": 4129,
-     "6": 4837
+     "6": 4839
     },
     "shelves": {
      "core": 19820,
-     "library": 5233
+     "library": 5235
     },
     "coverage": {
      "words": {
-      "shipped": 14600,
-      "levels": 14600
+      "shipped": 14602,
+      "levels": 14602
      },
      "sentences": {
       "shipped": 5000,
@@ -22232,11 +22782,11 @@
      "device_tested": false,
      "note": "RHVoice وeSpeak-NG؛ لا Google ولا Piper"
     },
-    "bytes": 2446825,
-    "raw_bytes": 23454792,
+    "bytes": 2462860,
+    "raw_bytes": 23570552,
     "files": 23,
-    "records": 31573,
-    "level_records": 25053,
+    "records": 31575,
+    "level_records": 25055,
     "excluded_records": 48,
     "status": "complete",
     "native_reviewed": false,
@@ -22253,18 +22803,29 @@
       "multiword": 226
      },
      "collocations": 279
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 755,
+     "sentences_with_links": 755,
+     "links": 766,
+     "links_by_evidence": {
+      "form": 742,
+      "phrase": 4,
+      "column_uniform": 20
+     }
     }
    }
   },
   "lt": {
    "words": {
-    "records": 14597,
-    "bytes": 172539,
-    "raw_bytes": 975219,
-    "sha256": "b998aae4bb2f2c3b4af9e604aedd7369b6ffa7ec5924ebf2d40ed56ffde578e8",
+    "records": 14598,
+    "bytes": 172546,
+    "raw_bytes": 975254,
+    "sha256": "17af162bfd39d4672dcf5bf3c93db464fa6c748a9a8952f36065ef0fb770e467",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 14598,
+    "source_records": 14599,
     "held": {
      "records": 1,
      "by_status": {
@@ -22279,12 +22840,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 169404,
-    "raw_bytes": 1000189,
-    "sha256": "7e1bf6e7806a6d9db8ab2b8f8cdd07e73c007d401494d9f70fc2765640939521",
+    "bytes": 184959,
+    "raw_bytes": 1118489,
+    "sha256": "260b4c50812c8b94c63c13719a03ba8faeed7452cc64950c4a0ed071968ac7a6",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 792
    },
    "verbs": {
     "tiers": {
@@ -22589,10 +23151,10 @@
     "modules": 30
    },
    "levels": {
-    "records": 25000,
-    "bytes": 223666,
-    "raw_bytes": 4800142,
-    "sha256": "a6ea863707806ce537ead36043c15662c2653ca2ec7010421bcd401c4bd5caea",
+    "records": 25001,
+    "bytes": 223695,
+    "raw_bytes": 4800341,
+    "sha256": "7e9584c288a23fcd27e06ed467d24afbd34378aac16a4e7219348b19d115d70e",
     "status": "present",
     "explanation_langs": [],
     "by_level": {
@@ -22601,16 +23163,16 @@
      "3": 4192,
      "4": 4945,
      "5": 4188,
-     "6": 4829
+     "6": 4830
     },
     "shelves": {
      "core": 19723,
-     "library": 5277
+     "library": 5278
     },
     "coverage": {
      "words": {
-      "shipped": 14597,
-      "levels": 14597
+      "shipped": 14598,
+      "levels": 14598
      },
      "sentences": {
       "shipped": 5000,
@@ -22707,11 +23269,11 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2300211,
-    "raw_bytes": 20905318,
+    "bytes": 2315802,
+    "raw_bytes": 21023852,
     "files": 22,
-    "records": 31534,
-    "level_records": 25000,
+    "records": 31535,
+    "level_records": 25001,
     "excluded_records": 27,
     "status": "complete",
     "native_reviewed": false,
@@ -22728,6 +23290,17 @@
       "exact": 579
      },
      "collocations": 322
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 792,
+     "sentences_with_links": 792,
+     "links": 827,
+     "links_by_evidence": {
+      "form": 553,
+      "phrase": 227,
+      "column_uniform": 47
+     }
     }
    }
   },
@@ -22754,12 +23327,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 169211,
-    "raw_bytes": 1006060,
-    "sha256": "f88f726cd6959b4385a44e717d3a713f1cc05a2f32022e393e44a208643d6d6f",
+    "bytes": 184533,
+    "raw_bytes": 1121980,
+    "sha256": "bc689d77a098fee182518b47ec1a1c1c6ed6235ab1b3583fc3ce896092617e3c",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 764
    },
    "verbs": {
     "tiers": {
@@ -23181,8 +23755,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2343704,
-    "raw_bytes": 20857080,
+    "bytes": 2359026,
+    "raw_bytes": 20973000,
     "files": 22,
     "records": 31599,
     "level_records": 25013,
@@ -23202,6 +23776,17 @@
       "exact": 663
      },
      "collocations": 313
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 764,
+     "sentences_with_links": 764,
+     "links": 791,
+     "links_by_evidence": {
+      "phrase": 544,
+      "form": 183,
+      "column_uniform": 64
+     }
     }
    }
   },
@@ -23228,12 +23813,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 185412,
-    "raw_bytes": 1205026,
-    "sha256": "621cc90871fbb20f1d0a436ed273aad4ce696f8c0acd0475a117fa02fcd0b257",
+    "bytes": 206602,
+    "raw_bytes": 1375697,
+    "sha256": "1a4c260ef8f7e7480c975b980077bbfb054c19068bb41454b3747dd28d554333",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 1076
    },
    "verbs": {
     "tiers": {
@@ -23684,8 +24270,8 @@
      "device_tested": false,
      "note": "RHVoice وeSpeak-NG؛ لا Google ولا Piper"
     },
-    "bytes": 2662840,
-    "raw_bytes": 27460324,
+    "bytes": 2684030,
+    "raw_bytes": 27630995,
     "files": 23,
     "records": 31702,
     "level_records": 25070,
@@ -23705,6 +24291,19 @@
       "exact": 863
      },
      "collocations": 346
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 1076,
+     "sentences_with_links": 1076,
+     "links": 1152,
+     "links_by_evidence": {
+      "form": 1138,
+      "phrase": 14
+     },
+     "dropped": {
+      "duplicate_verb_cell": 2
+     }
     }
    }
   },
@@ -23731,12 +24330,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 202819,
-    "raw_bytes": 1551112,
-    "sha256": "483a88e28e940f0254113afc1641297cd09aa8fb8b0079deeeee9030fc8d7324",
+    "bytes": 217282,
+    "raw_bytes": 1676387,
+    "sha256": "9f45f9809f0e3575e87d310560e1f364be782463326ea6d1702c2a4c4d1cb549",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 689
    },
    "verbs": {
     "tiers": {
@@ -24184,8 +24784,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2508706,
-    "raw_bytes": 27984053,
+    "bytes": 2523169,
+    "raw_bytes": 28109328,
     "files": 23,
     "records": 31803,
     "level_records": 25176,
@@ -24205,18 +24805,32 @@
       "multiword": 161
      },
      "collocations": 338
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 689,
+     "sentences_with_links": 689,
+     "links": 693,
+     "links_by_evidence": {
+      "column_uniform": 660,
+      "phrase": 32,
+      "form": 1
+     },
+     "dropped": {
+      "duplicate_verb_cell": 1
+     }
     }
    }
   },
   "mn": {
    "words": {
-    "records": 14588,
-    "bytes": 193526,
-    "raw_bytes": 1175567,
-    "sha256": "8e1b718d5ecc44edb4bffd1b1ba84405d12afb495fd252dd4c1bcfa936c449d9",
+    "records": 14589,
+    "bytes": 193540,
+    "raw_bytes": 1175615,
+    "sha256": "7e49f94104de5d953452b9657b8647a3a92aed47f4d54850938e808effe8dc5a",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 14591,
+    "source_records": 14592,
     "held": {
      "records": 3,
      "by_status": {
@@ -24233,12 +24847,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 178302,
-    "raw_bytes": 1191973,
-    "sha256": "2874b976e63da406adf8c3c2525155d49840a6313530d60c2690faa62302ecd3",
+    "bytes": 199594,
+    "raw_bytes": 1376228,
+    "sha256": "cceee846455d934def8820d091e04f82ed0b4d7b4f4ce8675b8406938cb195b6",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 1116
    },
    "verbs": {
     "tiers": {
@@ -24565,10 +25180,10 @@
     "modules": 30
    },
    "levels": {
-    "records": 25042,
-    "bytes": 223755,
-    "raw_bytes": 4806679,
-    "sha256": "43864a6c1de8eae3269e2c2487ecf23443d065a02ac7897b55770599ea8a7955",
+    "records": 25043,
+    "bytes": 223731,
+    "raw_bytes": 4806878,
+    "sha256": "e51f90c1bfdbe376de4021145d42961b4c72b1f8937976df8e070f3b5b917ba0",
     "status": "present",
     "explanation_langs": [],
     "by_level": {
@@ -24577,16 +25192,16 @@
      "3": 4278,
      "4": 4736,
      "5": 4129,
-     "6": 4835
+     "6": 4836
     },
     "shelves": {
      "core": 19760,
-     "library": 5282
+     "library": 5283
     },
     "coverage": {
      "words": {
-      "shipped": 14588,
-      "levels": 14588
+      "shipped": 14589,
+      "levels": 14589
      },
      "sentences": {
       "shipped": 5000,
@@ -24692,11 +25307,11 @@
      "device_tested": false,
      "note": "لا صوت موثق في أي مصدر فحصناه"
     },
-    "bytes": 2441434,
-    "raw_bytes": 24793880,
+    "bytes": 2462716,
+    "raw_bytes": 24978382,
     "files": 23,
-    "records": 31650,
-    "level_records": 25042,
+    "records": 31651,
+    "level_records": 25043,
     "excluded_records": 36,
     "status": "complete",
     "native_reviewed": false,
@@ -24713,6 +25328,20 @@
       "multiword": 264
      },
      "collocations": 404
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 1116,
+     "sentences_with_links": 1116,
+     "links": 1143,
+     "links_by_evidence": {
+      "column_uniform": 1120,
+      "phrase": 22,
+      "form": 1
+     },
+     "dropped": {
+      "duplicate_verb_cell": 3
+     }
     }
    }
   },
@@ -24750,12 +25379,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 192496,
-    "raw_bytes": 1377854,
-    "sha256": "eab7aec806eb58bd96500579b3aad46b8c777610daa99525f6cc890261d30c52",
+    "bytes": 206924,
+    "raw_bytes": 1492645,
+    "sha256": "271256a3bdbb16e0435906c15e7ee27572f747d2ebf0d3e4f78389b069651b17",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 729
    },
    "verbs": {
     "tiers": {
@@ -25211,8 +25841,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2541137,
-    "raw_bytes": 27996139,
+    "bytes": 2555565,
+    "raw_bytes": 28110930,
     "files": 23,
     "records": 31743,
     "level_records": 25118,
@@ -25232,6 +25862,17 @@
       "exact": 810
      },
      "collocations": 339
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 729,
+     "sentences_with_links": 729,
+     "links": 748,
+     "links_by_evidence": {
+      "form": 694,
+      "phrase": 17,
+      "column_uniform": 37
+     }
     }
    }
   },
@@ -25258,12 +25899,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 161326,
-    "raw_bytes": 1035907,
-    "sha256": "47c5fcf202aebc7b9d2f0e5174431e5f84417e87c26601b4ac2683b845360fed",
+    "bytes": 166969,
+    "raw_bytes": 1067799,
+    "sha256": "1b01753cb779682a24e3b91c9601517c9aebfcdc109884c725550e76b1f1f3c2",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 201
    },
    "verbs": {
     "tiers": {
@@ -25686,8 +26328,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2525557,
-    "raw_bytes": 25991919,
+    "bytes": 2531200,
+    "raw_bytes": 26023811,
     "files": 22,
     "records": 31752,
     "level_records": 25089,
@@ -25707,18 +26349,28 @@
       "exact": 1206
      },
      "collocations": 460
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 201,
+     "sentences_with_links": 201,
+     "links": 202,
+     "links_by_evidence": {
+      "phrase": 160,
+      "column_uniform": 42
+     }
     }
    }
   },
   "nb": {
    "words": {
-    "records": 14614,
-    "bytes": 173677,
-    "raw_bytes": 1033725,
-    "sha256": "f636f6c9a0106073be47b1d5c47e32b103017b6f8879b7536edccac32a0bc779",
+    "records": 14615,
+    "bytes": 173683,
+    "raw_bytes": 1033757,
+    "sha256": "c1c06a3581cb336d2f2ecc2e26e7a83ac02916752fafaf8d3df583fcd7c59106",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 14615,
+    "source_records": 14616,
     "held": {
      "records": 1,
      "by_status": {
@@ -25733,12 +26385,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 166458,
-    "raw_bytes": 1220180,
-    "sha256": "8461b3b2aff77eb0a0bc8e7ed483de90edd9b46601f0b563f5bebdda6941647f",
+    "bytes": 196446,
+    "raw_bytes": 1486993,
+    "sha256": "af11b9bbd825c7d635b0f6d154b837b8cb8e0b55e522e3c0bcdfef1a0a0341b9",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 1663
    },
    "verbs": {
     "tiers": {
@@ -26038,10 +26691,10 @@
     "modules": 30
    },
    "levels": {
-    "records": 25041,
-    "bytes": 223799,
-    "raw_bytes": 4807495,
-    "sha256": "8f700200f024fa9925f5130aae70493010e158ed47efe0dcf99a690f6165afaf",
+    "records": 25042,
+    "bytes": 223804,
+    "raw_bytes": 4807694,
+    "sha256": "142678c27bae9e62c1cdaece9fac9bbac16a4e7ce1e0b158f539d2ae2a86dddc",
     "status": "present",
     "explanation_langs": [],
     "by_level": {
@@ -26050,16 +26703,16 @@
      "3": 4251,
      "4": 4856,
      "5": 4206,
-     "6": 4844
+     "6": 4845
     },
     "shelves": {
      "core": 19731,
-     "library": 5310
+     "library": 5311
     },
     "coverage": {
      "words": {
-      "shipped": 14614,
-      "levels": 14614
+      "shipped": 14615,
+      "levels": 14615
      },
      "sentences": {
       "shipped": 5000,
@@ -26156,11 +26809,11 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2348324,
-    "raw_bytes": 22251797,
+    "bytes": 2378323,
+    "raw_bytes": 22518841,
     "files": 22,
-    "records": 31691,
-    "level_records": 25041,
+    "records": 31692,
+    "level_records": 25042,
     "excluded_records": 32,
     "status": "complete",
     "native_reviewed": false,
@@ -26177,6 +26830,20 @@
       "corpus": 1617
      },
      "collocations": 296
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 1663,
+     "sentences_with_links": 1663,
+     "links": 1824,
+     "links_by_evidence": {
+      "phrase": 790,
+      "column_uniform": 1032,
+      "form": 2
+     },
+     "dropped": {
+      "duplicate_verb_cell": 2
+     }
     }
    }
   },
@@ -26216,12 +26883,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 188672,
-    "raw_bytes": 1402298,
-    "sha256": "12ad6aa7110dd97dcb3108c049856f192c475977ffaa5bbdad685808a56fa847",
+    "bytes": 200887,
+    "raw_bytes": 1487816,
+    "sha256": "a7f76210144498f1c9cbed9e9e990f9c37750634dea1972968e1341808b9828f",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 518
    },
    "verbs": {
     "tiers": {
@@ -26667,8 +27335,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2586769,
-    "raw_bytes": 28719432,
+    "bytes": 2598984,
+    "raw_bytes": 28804950,
     "files": 23,
     "records": 31766,
     "level_records": 25141,
@@ -26688,6 +27356,20 @@
       "multiword": 220
      },
      "collocations": 377
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 518,
+     "sentences_with_links": 518,
+     "links": 534,
+     "links_by_evidence": {
+      "form": 482,
+      "column_uniform": 34,
+      "phrase": 18
+     },
+     "dropped": {
+      "duplicate_verb_cell": 1
+     }
     }
    }
   },
@@ -26714,12 +27396,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 165302,
-    "raw_bytes": 980519,
-    "sha256": "80f875a5c454d9625b8e6859fd31cfb6ff4db6926d38348068f7a4fa26d54cd3",
+    "bytes": 171228,
+    "raw_bytes": 1028366,
+    "sha256": "29ab5f918e4d01ded671c00b0166040c4d9d6af4c409ac85834246cdde43ac5c",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 332
    },
    "verbs": {
     "tiers": {
@@ -27143,8 +27826,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2507126,
-    "raw_bytes": 22202118,
+    "bytes": 2513052,
+    "raw_bytes": 22249965,
     "files": 22,
     "records": 31651,
     "level_records": 25019,
@@ -27164,6 +27847,19 @@
       "exact": 1306
      },
      "collocations": 288
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 332,
+     "sentences_with_links": 332,
+     "links": 333,
+     "links_by_evidence": {
+      "phrase": 232,
+      "form": 101
+     },
+     "dropped": {
+      "duplicate_verb_cell": 2
+     }
     }
    }
   },
@@ -27190,12 +27886,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 167709,
-    "raw_bytes": 1220596,
-    "sha256": "e5208920d6e6c6608f7d800cf9e3201f4ff38295dd73ac95a02a9f82e002e58d",
+    "bytes": 194358,
+    "raw_bytes": 1452285,
+    "sha256": "3a5ab952beed5d1f27e273d56693421da4e47fe9fd9d371c983f5d7725ef8c70",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 1480
    },
    "verbs": {
     "tiers": {
@@ -27618,8 +28315,8 @@
      "device_tested": false,
      "note": "النينوشك معيار كتابي لا لغة محكية؛ الصوت النرويجي nb/no لا يطابق إملاءه، فالإملاء الصوتي له غير عادل بنيوياً"
     },
-    "bytes": 2339798,
-    "raw_bytes": 22189742,
+    "bytes": 2366447,
+    "raw_bytes": 22421431,
     "files": 22,
     "records": 31668,
     "level_records": 25036,
@@ -27639,6 +28336,19 @@
       "corpus": 1585
      },
      "collocations": 290
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 1480,
+     "sentences_with_links": 1480,
+     "links": 1586,
+     "links_by_evidence": {
+      "phrase": 740,
+      "column_uniform": 846
+     },
+     "dropped": {
+      "duplicate_verb_cell": 3
+     }
     }
    }
   },
@@ -27669,12 +28379,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 193827,
-    "raw_bytes": 1409972,
-    "sha256": "1eb8bf99bfee3cd12d3839517959d58c38b52fc24556c5ad4dda4a7fc949783c",
+    "bytes": 209641,
+    "raw_bytes": 1526185,
+    "sha256": "957dc59436f5fa7eb9850584fab3888d707ba094ccab65ce74fb02a5f13abbbb",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 691
    },
    "verbs": {
     "tiers": {
@@ -28116,8 +28827,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2495082,
-    "raw_bytes": 26529222,
+    "bytes": 2510896,
+    "raw_bytes": 26645435,
     "files": 23,
     "records": 31618,
     "level_records": 25114,
@@ -28137,6 +28848,20 @@
       "exact": 786
      },
      "collocations": 330
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 691,
+     "sentences_with_links": 691,
+     "links": 709,
+     "links_by_evidence": {
+      "form": 551,
+      "column_uniform": 146,
+      "phrase": 12
+     },
+     "dropped": {
+      "duplicate_verb_cell": 1
+     }
     }
    }
   },
@@ -28163,12 +28888,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 176278,
-    "raw_bytes": 1187522,
-    "sha256": "c3517d5a380054b8e268724b41491e4dff32fed728924c3656fd443d30cd608e",
+    "bytes": 190543,
+    "raw_bytes": 1293110,
+    "sha256": "fb1c8845a45941afbb766a0a5674e7a3d38c8a578c6b33e57713f651fc735a50",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 664
    },
    "verbs": {
     "tiers": {
@@ -28607,8 +29333,8 @@
      "device_tested": false,
      "note": "لا صوت شاهموخي موثق؛ pa-IN يقرأ الغورموخي، والنص العربي الخط لن يُنطق بنجابياً"
     },
-    "bytes": 2357360,
-    "raw_bytes": 24040672,
+    "bytes": 2371625,
+    "raw_bytes": 24146260,
     "files": 23,
     "records": 31587,
     "level_records": 25109,
@@ -28628,6 +29354,20 @@
       "corpus": 1311
      },
      "collocations": 277
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 664,
+     "sentences_with_links": 664,
+     "links": 682,
+     "links_by_evidence": {
+      "form": 527,
+      "column_uniform": 143,
+      "phrase": 12
+     },
+     "dropped": {
+      "duplicate_verb_cell": 2
+     }
     }
    }
   },
@@ -28644,12 +29384,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 174604,
-    "raw_bytes": 1012263,
-    "sha256": "8bbe2d5a6a87c34b95d3f2ff1a6334f596296da215a0fcf6eed6e26b1a1f69dc",
+    "bytes": 187129,
+    "raw_bytes": 1112612,
+    "sha256": "a74d5585db81a28aae3b77154824e182356a4d048ab58ecfb3e88e888c6f1470",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 685
    },
    "verbs": {
     "tiers": {
@@ -29071,8 +29812,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2529625,
-    "raw_bytes": 23637001,
+    "bytes": 2542150,
+    "raw_bytes": 23737350,
     "files": 22,
     "records": 31673,
     "level_records": 25039,
@@ -29092,6 +29833,16 @@
       "exact": 799
      },
      "collocations": 339
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 685,
+     "sentences_with_links": 685,
+     "links": 706,
+     "links_by_evidence": {
+      "form": 678,
+      "phrase": 28
+     }
     }
    }
   },
@@ -29108,12 +29859,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 170265,
-    "raw_bytes": 1158125,
-    "sha256": "6cc4529387c5b728e60900948cff7931f0fbe0ea3905351df18dedce5b0838e1",
+    "bytes": 181912,
+    "raw_bytes": 1248172,
+    "sha256": "e54e180df37013891abe71d2268ac3a54762b3965188e8f2e1fb9a1b5fa13fd3",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 611
    },
    "verbs": {
     "tiers": {
@@ -29519,8 +30271,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2623058,
-    "raw_bytes": 23934415,
+    "bytes": 2634705,
+    "raw_bytes": 24024462,
     "files": 22,
     "records": 31650,
     "level_records": 25048,
@@ -29540,6 +30292,16 @@
       "exact": 1225
      },
      "collocations": 433
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 611,
+     "sentences_with_links": 611,
+     "links": 619,
+     "links_by_evidence": {
+      "phrase": 418,
+      "form": 201
+     }
     }
    }
   },
@@ -29556,12 +30318,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 167408,
-    "raw_bytes": 1010057,
-    "sha256": "8f0a504b6460b44bb38995166cedef881f6ab9d0f17c4d2ba6fe66935a0643f1",
+    "bytes": 184684,
+    "raw_bytes": 1158507,
+    "sha256": "2e0e78a4409561771b6e5b77d3c1f859fd191fb41d92fb698d4299ea9752e819",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 992
    },
    "verbs": {
     "tiers": {
@@ -29968,8 +30731,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2679242,
-    "raw_bytes": 26081342,
+    "bytes": 2696518,
+    "raw_bytes": 26229792,
     "files": 22,
     "records": 31671,
     "level_records": 25049,
@@ -29989,6 +30752,16 @@
       "exact": 1188
      },
      "collocations": 437
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 992,
+     "sentences_with_links": 992,
+     "links": 1015,
+     "links_by_evidence": {
+      "form": 720,
+      "phrase": 295
+     }
     }
    }
   },
@@ -30015,12 +30788,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 170343,
-    "raw_bytes": 1031903,
-    "sha256": "62b69b8894450ecb20c2820cb3e06497ed19493a56c02b1cedb52ec656193545",
+    "bytes": 192463,
+    "raw_bytes": 1206415,
+    "sha256": "e3f52fdbd60185c97cdc486dc125209ff8c67158f24561f4d3efb2b86304759a",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 1131
    },
    "verbs": {
     "tiers": {
@@ -30434,8 +31208,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2475385,
-    "raw_bytes": 22088573,
+    "bytes": 2497505,
+    "raw_bytes": 22263085,
     "files": 22,
     "records": 31703,
     "level_records": 25044,
@@ -30455,18 +31229,31 @@
       "corpus": 1844
      },
      "collocations": 391
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 1131,
+     "sentences_with_links": 1131,
+     "links": 1244,
+     "links_by_evidence": {
+      "form": 1171,
+      "phrase": 73
+     },
+     "dropped": {
+      "duplicate_verb_cell": 3
+     }
     }
    }
   },
   "ru": {
    "words": {
-    "records": 14597,
-    "bytes": 193946,
-    "raw_bytes": 1177766,
-    "sha256": "23218e60c3170478b18c2072fb8553f3bfcfb279e6812120ee1a948fc75f13c6",
+    "records": 14598,
+    "bytes": 193954,
+    "raw_bytes": 1177805,
+    "sha256": "4f0ef3e83894cf11a589e78dff2161420414fb9143744593ac75b8826dab92d3",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 14598,
+    "source_records": 14599,
     "held": {
      "records": 1,
      "by_status": {
@@ -30481,12 +31268,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 193695,
-    "raw_bytes": 1193644,
-    "sha256": "3ea720323f5b0c8a45fe9ab2b9db527d929a0fbe608cea77f0628318681c84c1",
+    "bytes": 208850,
+    "raw_bytes": 1309126,
+    "sha256": "70687a767cd9b0a4364972bf8f65c56d59e5a37c8a5a23b10d0f9512d7deea72",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 727
    },
    "verbs": {
     "tiers": {
@@ -30832,10 +31620,10 @@
     "modules": 30
    },
    "levels": {
-    "records": 25090,
-    "bytes": 223798,
-    "raw_bytes": 4811262,
-    "sha256": "f578dcb0e2d3c54618b62ee836ef7af0bea7ee896179274141824b169b33d5d1",
+    "records": 25091,
+    "bytes": 223784,
+    "raw_bytes": 4811461,
+    "sha256": "b6001d9132b34845f389bac736a5bae50b49f608733164d2d1327930390f1b52",
     "status": "present",
     "explanation_langs": [],
     "by_level": {
@@ -30844,16 +31632,16 @@
      "3": 4333,
      "4": 4835,
      "5": 4145,
-     "6": 4829
+     "6": 4830
     },
     "shelves": {
      "core": 19835,
-     "library": 5255
+     "library": 5256
     },
     "coverage": {
      "words": {
-      "shipped": 14597,
-      "levels": 14597
+      "shipped": 14598,
+      "levels": 14598
      },
      "sentences": {
       "shipped": 5000,
@@ -30954,11 +31742,11 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2599991,
-    "raw_bytes": 23866219,
+    "bytes": 2615140,
+    "raw_bytes": 23981939,
     "files": 23,
-    "records": 31710,
-    "level_records": 25090,
+    "records": 31711,
+    "level_records": 25091,
     "excluded_records": 56,
     "status": "complete",
     "native_reviewed": false,
@@ -30975,6 +31763,16 @@
       "exact": 772
      },
      "collocations": 321
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 727,
+     "sentences_with_links": 727,
+     "links": 751,
+     "links_by_evidence": {
+      "phrase": 484,
+      "form": 267
+     }
     }
    }
   },
@@ -30991,12 +31789,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 195540,
-    "raw_bytes": 1390412,
-    "sha256": "dec1e5a8ead69e6d41b5074904b9fe2c6653beea2d5e54489a6a71d63042cd5d",
+    "bytes": 204318,
+    "raw_bytes": 1446811,
+    "sha256": "580790e212662dc3a8549e8beeb0f9e57b6967f3491831027f5f705cc64af366",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 344
    },
    "verbs": {
     "tiers": {
@@ -31499,8 +32298,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2337635,
-    "raw_bytes": 25096934,
+    "bytes": 2346413,
+    "raw_bytes": 25153333,
     "files": 23,
     "records": 31821,
     "level_records": 25195,
@@ -31520,6 +32319,17 @@
       "exact": 768
      },
      "collocations": 350
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 344,
+     "sentences_with_links": 344,
+     "links": 345,
+     "links_by_evidence": {
+      "form": 286,
+      "phrase": 57,
+      "column_uniform": 2
+     }
     }
    }
   },
@@ -31546,12 +32356,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 173185,
-    "raw_bytes": 988539,
-    "sha256": "71e24f1987eb164fea682093a34ad7314a241cfc879a9b8a8f1f386c0c5e16e3",
+    "bytes": 184676,
+    "raw_bytes": 1083137,
+    "sha256": "6b5f30e49df30e2ecb47018d5dfc5d5727317c572219828aceaa136ae0d863af",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 649
    },
    "verbs": {
     "tiers": {
@@ -32000,8 +32811,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2414700,
-    "raw_bytes": 21864849,
+    "bytes": 2426191,
+    "raw_bytes": 21959447,
     "files": 22,
     "records": 31630,
     "level_records": 24996,
@@ -32021,6 +32832,19 @@
       "exact": 869
      },
      "collocations": 316
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 649,
+     "sentences_with_links": 649,
+     "links": 668,
+     "links_by_evidence": {
+      "form": 666,
+      "phrase": 2
+     },
+     "dropped": {
+      "duplicate_verb_cell": 1
+     }
     }
    }
   },
@@ -32047,12 +32871,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 164636,
-    "raw_bytes": 974126,
-    "sha256": "945b4674b6a45536f756b0badb417225db34deb064e273d41566ba294217884e",
+    "bytes": 174813,
+    "raw_bytes": 1059319,
+    "sha256": "784d4a6d412b9ed9db1bfcb8a04f3a2db066c9e9b76392ff2a980e890e3099f1",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 584
    },
    "verbs": {
     "tiers": {
@@ -32492,8 +33317,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2623649,
-    "raw_bytes": 26129648,
+    "bytes": 2633826,
+    "raw_bytes": 26214841,
     "files": 22,
     "records": 31626,
     "level_records": 24994,
@@ -32513,6 +33338,16 @@
       "exact": 758
      },
      "collocations": 333
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 584,
+     "sentences_with_links": 584,
+     "links": 603,
+     "links_by_evidence": {
+      "form": 601,
+      "phrase": 2
+     }
     }
    }
   },
@@ -32539,12 +33374,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 168164,
-    "raw_bytes": 1013565,
-    "sha256": "0771b5e0f74432e568f96b934ecf232d3031610cb6f55f0aa1c71bf4a0b3e0d1",
+    "bytes": 181731,
+    "raw_bytes": 1109737,
+    "sha256": "5a1ddacd6972b1ff8e8ed1e740bbb012766ac3e8661016ed2f8c5c067966993d",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 646
    },
    "verbs": {
     "tiers": {
@@ -32976,8 +33812,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2640657,
-    "raw_bytes": 25709616,
+    "bytes": 2654224,
+    "raw_bytes": 25805788,
     "files": 22,
     "records": 31587,
     "level_records": 25032,
@@ -32997,18 +33833,31 @@
       "exact": 598
      },
      "collocations": 291
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 646,
+     "sentences_with_links": 646,
+     "links": 683,
+     "links_by_evidence": {
+      "form": 645,
+      "phrase": 38
+     },
+     "dropped": {
+      "duplicate_verb_cell": 1
+     }
     }
    }
   },
   "sr": {
    "words": {
-    "records": 14619,
-    "bytes": 187859,
-    "raw_bytes": 1152102,
-    "sha256": "7dc4c26745895df352fb8c28f55d56df3c9c98629d26eda51b5b8372daf2cd22",
+    "records": 14620,
+    "bytes": 187863,
+    "raw_bytes": 1152141,
+    "sha256": "f8c169a0d2a3fd7f57672e0c97a7502e57f5f90f53cb7d2a7b321214b2af291e",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 14621,
+    "source_records": 14622,
     "held": {
      "records": 2,
      "by_status": {
@@ -33024,12 +33873,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 183562,
-    "raw_bytes": 1169509,
-    "sha256": "ca1566c6d1d31cfc42a0523d4dde73a1bf69673dbd090dceb283602fb6244e10",
+    "bytes": 196615,
+    "raw_bytes": 1272577,
+    "sha256": "63e17a6755bb7c6bc20527347973b4611148d1834e5b131de107aab370c8ab95",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 670
    },
    "verbs": {
     "tiers": {
@@ -33351,10 +34201,10 @@
     "modules": 30
    },
    "levels": {
-    "records": 25076,
-    "bytes": 223981,
-    "raw_bytes": 4812464,
-    "sha256": "08ad9bbf52b7576c43f23ae61e6f1048d10cd14de5a9fba4c5ef95108cb0c2e4",
+    "records": 25077,
+    "bytes": 224005,
+    "raw_bytes": 4812663,
+    "sha256": "97ed8be510e922603a1308fe8c503228ebefdb0f1940682cb738fb8b0a8e4aa5",
     "status": "present",
     "explanation_langs": [],
     "by_level": {
@@ -33363,16 +34213,16 @@
      "3": 4198,
      "4": 4949,
      "5": 4158,
-     "6": 4850
+     "6": 4851
     },
     "shelves": {
      "core": 19782,
-     "library": 5294
+     "library": 5295
     },
     "coverage": {
      "words": {
-      "shipped": 14619,
-      "levels": 14619
+      "shipped": 14620,
+      "levels": 14620
      },
      "sentences": {
       "shipped": 5000,
@@ -33474,11 +34324,11 @@
      "device_tested": false,
      "note": "متوننا سيريلية؛ يجب التحقق على الجهاز أن الصوت يقرأ السيريلية لا اللاتينية وحدها"
     },
-    "bytes": 2505092,
-    "raw_bytes": 24179802,
+    "bytes": 2518173,
+    "raw_bytes": 24283108,
     "files": 23,
-    "records": 31708,
-    "level_records": 25076,
+    "records": 31709,
+    "level_records": 25077,
     "excluded_records": 37,
     "status": "complete",
     "native_reviewed": false,
@@ -33495,18 +34345,28 @@
       "exact": 752
      },
      "collocations": 336
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 670,
+     "sentences_with_links": 670,
+     "links": 705,
+     "links_by_evidence": {
+      "form": 677,
+      "phrase": 28
+     }
     }
    }
   },
   "sv": {
    "words": {
-    "records": 14624,
-    "bytes": 180315,
-    "raw_bytes": 1079756,
-    "sha256": "688f5aa87e2522a35fa1ab15e505ce79ab66e3d8146206a5defdd3e90cef5423",
+    "records": 14625,
+    "bytes": 180323,
+    "raw_bytes": 1079788,
+    "sha256": "a4a7435ba792bea4dfc63aa02c8bab38ec8633223aab3f82522a11517cff27b9",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 14625,
+    "source_records": 14626,
     "held": {
      "records": 1,
      "by_status": {
@@ -33521,12 +34381,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 168799,
-    "raw_bytes": 1192914,
-    "sha256": "2d23984e1cb20625209de4f246fd4aad38e309e3d59b78bb530253a2d6ba5c08",
+    "bytes": 198242,
+    "raw_bytes": 1455687,
+    "sha256": "3f9aafa757cf1ef66e2fd2c21e1e7fc281939bc35015b227a963a64894d26171",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 1644
    },
    "verbs": {
     "tiers": {
@@ -33824,10 +34685,10 @@
     "modules": 30
    },
    "levels": {
-    "records": 25052,
-    "bytes": 223940,
-    "raw_bytes": 4809395,
-    "sha256": "2a822c14d8b259edc00affb2a2a7fa7575c301722f0bf1d1cf74a9c2e7a052db",
+    "records": 25053,
+    "bytes": 223942,
+    "raw_bytes": 4809594,
+    "sha256": "f24a42a828be62a2f174342d62bccc8a20859d2883525a3deeb74e5f5477a901",
     "status": "present",
     "explanation_langs": [],
     "by_level": {
@@ -33836,16 +34697,16 @@
      "3": 4259,
      "4": 4834,
      "5": 4144,
-     "6": 4855
+     "6": 4856
     },
     "shelves": {
      "core": 19752,
-     "library": 5300
+     "library": 5301
     },
     "coverage": {
      "words": {
-      "shipped": 14624,
-      "levels": 14624
+      "shipped": 14625,
+      "levels": 14625
      },
      "sentences": {
       "shipped": 5000,
@@ -33942,11 +34803,11 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2420889,
-    "raw_bytes": 22025544,
+    "bytes": 2450342,
+    "raw_bytes": 22288548,
     "files": 22,
-    "records": 31683,
-    "level_records": 25052,
+    "records": 31684,
+    "level_records": 25053,
     "excluded_records": 30,
     "status": "complete",
     "native_reviewed": false,
@@ -33963,18 +34824,32 @@
       "exact": 1052
      },
      "collocations": 316
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 1644,
+     "sentences_with_links": 1644,
+     "links": 1783,
+     "links_by_evidence": {
+      "phrase": 779,
+      "column_uniform": 1002,
+      "form": 2
+     },
+     "dropped": {
+      "duplicate_verb_cell": 2
+     }
     }
    }
   },
   "sw": {
    "words": {
-    "records": 14526,
-    "bytes": 179165,
-    "raw_bytes": 1056039,
-    "sha256": "a4d939c3272622d1dfcd79e8963464a0fcd8ff3e7d91dc72bc7027b7e4be2488",
+    "records": 14539,
+    "bytes": 179274,
+    "raw_bytes": 1056499,
+    "sha256": "aadf71c20d8f6dfbc30eeff039a4c49e63fbf24040ad7d0170dbbb022a36d7f7",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 14528,
+    "source_records": 14541,
     "held": {
      "records": 2,
      "by_status": {
@@ -33990,12 +34865,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 167893,
-    "raw_bytes": 1354045,
-    "sha256": "ee945d53bbeff6afb4394073c1600133bbf6ead2155cecb1f121901acdd3cf76",
+    "bytes": 188980,
+    "raw_bytes": 1537372,
+    "sha256": "fea6dd208170d3cf1d19d84b113f3da5b7c0d78d65effe8b8576cf4b455e7034",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 1237
    },
    "verbs": {
     "tiers": {
@@ -34355,10 +35231,10 @@
     "modules": 30
    },
    "levels": {
-    "records": 24905,
-    "bytes": 221764,
-    "raw_bytes": 4776889,
-    "sha256": "e46e1b6ebf482e441c43de9b2300943c8eeb6768a7801808d0f3d16ea652f833",
+    "records": 24918,
+    "bytes": 221910,
+    "raw_bytes": 4779476,
+    "sha256": "96661682690d918f42fa2c2769faaee05d1e8f7ff5c520c2fd9ed6815f903a80",
     "status": "present",
     "explanation_langs": [],
     "by_level": {
@@ -34367,16 +35243,16 @@
      "3": 4200,
      "4": 4739,
      "5": 4105,
-     "6": 4778
+     "6": 4791
     },
     "shelves": {
      "core": 19709,
-     "library": 5196
+     "library": 5209
     },
     "coverage": {
      "words": {
-      "shipped": 14526,
-      "levels": 14526
+      "shipped": 14539,
+      "levels": 14539
      },
      "sentences": {
       "shipped": 5000,
@@ -34474,11 +35350,11 @@
      "device_tested": false,
      "note": "Piper sw-CD (الكونغو) بينما Google sw-KE (كينيا)"
     },
-    "bytes": 2310669,
-    "raw_bytes": 22482411,
+    "bytes": 2332011,
+    "raw_bytes": 22668785,
     "files": 22,
-    "records": 31520,
-    "level_records": 24905,
+    "records": 31533,
+    "level_records": 24918,
     "excluded_records": 70,
     "status": "complete",
     "native_reviewed": false,
@@ -34495,6 +35371,20 @@
       "exact": 743
      },
      "collocations": 357
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 1237,
+     "sentences_with_links": 1237,
+     "links": 1268,
+     "links_by_evidence": {
+      "form": 918,
+      "column_uniform": 309,
+      "phrase": 41
+     },
+     "dropped": {
+      "duplicate_verb_cell": 1
+     }
     }
    }
   },
@@ -34534,12 +35424,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 203051,
-    "raw_bytes": 1606661,
-    "sha256": "6f975178f130677db31ffe6d32cf464cd5eaa976ccc1d3730b08cdbc78475897",
+    "bytes": 211711,
+    "raw_bytes": 1661567,
+    "sha256": "c20b7b9afeaae85e4e363f7bb07e7acb1ed99be417e0a4db4f3b34ede68b0ca8",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 309
    },
    "verbs": {
     "tiers": {
@@ -34995,8 +35886,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2480670,
-    "raw_bytes": 28996929,
+    "bytes": 2489330,
+    "raw_bytes": 29051835,
     "files": 23,
     "records": 31602,
     "level_records": 25075,
@@ -35016,6 +35907,17 @@
       "exact": 675
      },
      "collocations": 331
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 309,
+     "sentences_with_links": 309,
+     "links": 312,
+     "links_by_evidence": {
+      "form": 282,
+      "column_uniform": 9,
+      "phrase": 21
+     }
     }
    }
   },
@@ -35046,12 +35948,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 198896,
-    "raw_bytes": 1463910,
-    "sha256": "2b79631574d7e51410c753faea64299b24395a0afa931f199b5c5fea3207870a",
+    "bytes": 208751,
+    "raw_bytes": 1531957,
+    "sha256": "ca424e39587b191d65a695f4e8d5abce455dda68297642ab204408cda2884a47",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 397
    },
    "verbs": {
     "tiers": {
@@ -35500,8 +36403,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2545684,
-    "raw_bytes": 28019643,
+    "bytes": 2555539,
+    "raw_bytes": 28087690,
     "files": 23,
     "records": 31749,
     "level_records": 25141,
@@ -35521,6 +36424,17 @@
       "multiword": 228
      },
      "collocations": 350
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 397,
+     "sentences_with_links": 397,
+     "links": 400,
+     "links_by_evidence": {
+      "form": 365,
+      "column_uniform": 14,
+      "phrase": 21
+     }
     }
    }
   },
@@ -35547,12 +36461,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 183415,
-    "raw_bytes": 1221317,
-    "sha256": "10066c9a1eab8e8e27239924d59a52f521543c4f51fdd6103ba0b52ebbfd78df",
+    "bytes": 205805,
+    "raw_bytes": 1398794,
+    "sha256": "a6f63087b2d1b5f40312198e70c9da1c1a6c3bf164b5d65804131ef887f1b6b2",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 1113
    },
    "verbs": {
     "tiers": {
@@ -35995,8 +36910,8 @@
      "device_tested": false,
      "note": "لا صوت موثق؛ fa قريبة لكنها ليست طاجيكية وخطها مختلف"
     },
-    "bytes": 2301009,
-    "raw_bytes": 22265971,
+    "bytes": 2323399,
+    "raw_bytes": 22443448,
     "files": 23,
     "records": 31751,
     "level_records": 25145,
@@ -36016,6 +36931,19 @@
       "multiword": 229
      },
      "collocations": 280
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 1113,
+     "sentences_with_links": 1113,
+     "links": 1154,
+     "links_by_evidence": {
+      "form": 1045,
+      "phrase": 109
+     },
+     "dropped": {
+      "duplicate_verb_cell": 3
+     }
     }
    }
   },
@@ -36032,13 +36960,14 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 272415,
-    "raw_bytes": 2038803,
-    "sha256": "8e5a020e3f91301d6e0b2b97c270478537f90bc8709abf2e71e1f5a4d37b5c8a",
+    "bytes": 280244,
+    "raw_bytes": 2086757,
+    "sha256": "959654037bf14e2058793d8cb505d747566fd46ce12ccaf2e2d59aafdade0c31",
     "status": "present",
     "explanation_langs": [],
     "source_records": 5000,
-    "known_spans": 3857
+    "known_spans": 3857,
+    "verb_links": 278
    },
    "verbs": {
     "tiers": {
@@ -36461,8 +37390,8 @@
      "device_tested": false,
      "note": "Google وeSpeak-NG؛ لا Piper"
     },
-    "bytes": 2839183,
-    "raw_bytes": 34741847,
+    "bytes": 2847012,
+    "raw_bytes": 34789801,
     "files": 23,
     "records": 31049,
     "level_records": 25206,
@@ -36481,28 +37410,39 @@
       "corpus": 2670
      },
      "collocations": 549
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 278,
+     "sentences_with_links": 278,
+     "links": 280,
+     "links_by_evidence": {
+      "phrase": 93,
+      "column_uniform": 187
+     }
     }
    }
   },
   "tr": {
    "words": {
-    "records": 14620,
-    "bytes": 174169,
-    "raw_bytes": 993962,
-    "sha256": "4414f3abd4a4a43bf1c9eb005f95e7b00f8503ce574593d92e424d300dfe65ec",
+    "records": 14621,
+    "bytes": 174179,
+    "raw_bytes": 993997,
+    "sha256": "e7e424d7651134cee3eee8c27a3dd79934a56bcd40b30a6fb6cc0f38590d517d",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 14620,
+    "source_records": 14621,
     "links": 1566
    },
    "sentences": {
     "records": 5000,
-    "bytes": 163735,
-    "raw_bytes": 997505,
-    "sha256": "6d7579818dbbb423b0373965a51b4770ff1222b8f0d18c262a64c5236224bbde",
+    "bytes": 181639,
+    "raw_bytes": 1125945,
+    "sha256": "07aa475ae75a455af2210088eff8558464bfaaa91a85ad04b7869b4e1fb29c8e",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 877
    },
    "verbs": {
     "tiers": {
@@ -36801,10 +37741,10 @@
     "modules": 30
    },
    "levels": {
-    "records": 25035,
-    "bytes": 223665,
-    "raw_bytes": 4807187,
-    "sha256": "8e7325ec0ebe4af6af08f09224efaa9add4949ae16cc323e59b17f26d452bff8",
+    "records": 25036,
+    "bytes": 223666,
+    "raw_bytes": 4807386,
+    "sha256": "a3a1afc085df858ca2ee37d5930473241fe839eef69f7c425dd4fe2c841d205f",
     "status": "present",
     "explanation_langs": [],
     "by_level": {
@@ -36813,16 +37753,16 @@
      "3": 4120,
      "4": 4967,
      "5": 4202,
-     "6": 4852
+     "6": 4853
     },
     "shelves": {
      "core": 19743,
-     "library": 5292
+     "library": 5293
     },
     "coverage": {
      "words": {
-      "shipped": 14620,
-      "levels": 14620
+      "shipped": 14621,
+      "levels": 14621
      },
      "sentences": {
       "shipped": 5000,
@@ -36919,11 +37859,11 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2510842,
-    "raw_bytes": 22736536,
+    "bytes": 2528757,
+    "raw_bytes": 22865210,
     "files": 22,
-    "records": 31690,
-    "level_records": 25035,
+    "records": 31691,
+    "level_records": 25036,
     "excluded_records": 30,
     "status": "complete",
     "native_reviewed": false,
@@ -36940,6 +37880,19 @@
       "corpus": 1334
      },
      "collocations": 360
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 877,
+     "sentences_with_links": 877,
+     "links": 893,
+     "links_by_evidence": {
+      "form": 890,
+      "column_uniform": 3
+     },
+     "dropped": {
+      "duplicate_verb_cell": 1
+     }
     }
    }
   },
@@ -36966,12 +37919,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 192602,
-    "raw_bytes": 1188662,
-    "sha256": "ddf391499fbaaa552a78f9f7e3796abc07c45f7cf4d78499f15fb079f22ec773",
+    "bytes": 206513,
+    "raw_bytes": 1292621,
+    "sha256": "014ef8e5228aaccf6870d911e67f2fd1738c06beb1dee8035a3f0961acd49732",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 659
    },
    "verbs": {
     "tiers": {
@@ -37427,8 +38381,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2698661,
-    "raw_bytes": 24032081,
+    "bytes": 2712572,
+    "raw_bytes": 24136040,
     "files": 23,
     "records": 31736,
     "level_records": 25069,
@@ -37448,6 +38402,16 @@
       "corpus": 1527
      },
      "collocations": 328
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 659,
+     "sentences_with_links": 659,
+     "links": 676,
+     "links_by_evidence": {
+      "phrase": 418,
+      "form": 258
+     }
     }
    }
   },
@@ -37474,12 +38438,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 178497,
-    "raw_bytes": 1172967,
-    "sha256": "cd36bdffe2360a9ac7667ef6c5e5832dfd8762e019924418a43be2c2c651d24c",
+    "bytes": 190514,
+    "raw_bytes": 1256773,
+    "sha256": "cddc5dff352ba13058f0d3b75d49990bafd6fd6500e657f73a713ca4274c8db0",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 524
    },
    "verbs": {
     "tiers": {
@@ -37906,8 +38871,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2469169,
-    "raw_bytes": 24539309,
+    "bytes": 2481186,
+    "raw_bytes": 24623115,
     "files": 23,
     "records": 31581,
     "level_records": 25111,
@@ -37927,6 +38892,20 @@
       "parallel": 1164
      },
      "collocations": 372
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 524,
+     "sentences_with_links": 524,
+     "links": 541,
+     "links_by_evidence": {
+      "phrase": 52,
+      "form": 352,
+      "column_uniform": 137
+     },
+     "dropped": {
+      "duplicate_verb_cell": 1
+     }
     }
    }
   },
@@ -37955,12 +38934,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 161227,
-    "raw_bytes": 999655,
-    "sha256": "13ea1e329ec2c1fa950577d4e70f6bd0750da7f879fa46c47fde1118ce1bb2cc",
+    "bytes": 176658,
+    "raw_bytes": 1110488,
+    "sha256": "9911182c34cd756658256fe71b8f8b98fad253c8061695d9b143d40aeb0f0d0a",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 753
    },
    "verbs": {
     "tiers": {
@@ -38401,8 +39381,8 @@
      "device_tested": false,
      "note": "RHVoice وeSpeak-NG؛ لا Google ولا Piper"
     },
-    "bytes": 2350032,
-    "raw_bytes": 22449912,
+    "bytes": 2365463,
+    "raw_bytes": 22560745,
     "files": 22,
     "records": 31632,
     "level_records": 25038,
@@ -38422,6 +39402,17 @@
       "corpus": 1333
      },
      "collocations": 347
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 753,
+     "sentences_with_links": 753,
+     "links": 770,
+     "links_by_evidence": {
+      "form": 734,
+      "phrase": 3,
+      "column_uniform": 33
+     }
     }
    }
   },
@@ -38438,12 +39429,13 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 174285,
-    "raw_bytes": 1246150,
-    "sha256": "f2f910746962835f52b26631b57d0107a6478b98a410892f2d86ced65039d072",
+    "bytes": 182840,
+    "raw_bytes": 1299572,
+    "sha256": "8a691e4af8971c367e6e294ee92b3036f7accf3e8c125b90413471c7d6b3bdf7",
     "status": "present",
     "explanation_langs": [],
-    "source_records": 5000
+    "source_records": 5000,
+    "verb_links": 333
    },
    "verbs": {
     "tiers": {
@@ -38868,8 +39860,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2605737,
-    "raw_bytes": 27944110,
+    "bytes": 2614292,
+    "raw_bytes": 27997532,
     "files": 22,
     "records": 31502,
     "level_records": 25095,
@@ -38889,6 +39881,16 @@
       "exact": 374
      },
      "collocations": 455
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 333,
+     "sentences_with_links": 333,
+     "links": 335,
+     "links_by_evidence": {
+      "phrase": 240,
+      "column_uniform": 95
+     }
     }
    }
   },
@@ -38905,13 +39907,14 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 215824,
-    "raw_bytes": 1284580,
-    "sha256": "4651e020c7ad07213758dff84379104cc8d212ac79c06409a1c99cd5c5f8eb41",
+    "bytes": 221111,
+    "raw_bytes": 1316682,
+    "sha256": "235d13b370c7acd4d69c8ae410cc88f0f00078295fd8addff8632a6af844e2d7",
     "status": "present",
     "explanation_langs": [],
     "source_records": 5000,
-    "known_spans": 3035
+    "known_spans": 3035,
+    "verb_links": 205
    },
    "verbs": {
     "tiers": {
@@ -39368,8 +40371,8 @@
      "evidence": "DOCUMENTED",
      "device_tested": false
     },
-    "bytes": 2906337,
-    "raw_bytes": 28429645,
+    "bytes": 2911624,
+    "raw_bytes": 28461747,
     "files": 23,
     "records": 32395,
     "level_records": 26536,
@@ -39388,6 +40391,16 @@
       "exact": 1551
      },
      "collocations": 351
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 205,
+     "sentences_with_links": 205,
+     "links": 208,
+     "links_by_evidence": {
+      "phrase": 38,
+      "column_uniform": 170
+     }
     }
    }
   },
@@ -39404,13 +40417,14 @@
    },
    "sentences": {
     "records": 5000,
-    "bytes": 216051,
-    "raw_bytes": 1280293,
-    "sha256": "47295556313c0443adddf914798f78d2942d0bebae896857aeb2b985309b48d9",
+    "bytes": 220988,
+    "raw_bytes": 1307995,
+    "sha256": "b0b9d39325b700383aa502439c858c64e8bfc6a2bf2f8c16be620c8f9b137499",
     "status": "present",
     "explanation_langs": [],
     "source_records": 5000,
-    "known_spans": 2993
+    "known_spans": 2993,
+    "verb_links": 178
    },
    "verbs": {
     "tiers": {
@@ -39863,8 +40877,8 @@
      "device_tested": false,
      "note": "Google zh-TW وحده يطابق التقليدية التايوانية؛ Piper zh-CN مبسّط"
     },
-    "bytes": 2915103,
-    "raw_bytes": 28565131,
+    "bytes": 2920040,
+    "raw_bytes": 28592833,
     "files": 23,
     "records": 32397,
     "level_records": 26538,
@@ -39883,23 +40897,33 @@
       "corpus": 2352
      },
      "collocations": 346
+    },
+    "verb_links": {
+     "status": "present",
+     "source_records": 178,
+     "sentences_with_links": 178,
+     "links": 180,
+     "links_by_evidence": {
+      "phrase": 33,
+      "column_uniform": 147
+     }
     }
    }
   }
  },
  "totals": {
   "languages": 81,
-  "bytes": 200468623,
-  "raw_bytes": 1971110537,
+  "bytes": 201619600,
+  "raw_bytes": 1980062556,
   "files": 1815,
   "shared_bytes": 1686266,
-  "records": 2566342,
+  "records": 2566377,
   "excluded_records": 2887,
   "section_status": {
    "not_applicable": 48,
    "partial": 1,
    "present": 1490
   },
-  "bytes_with_shared": 202154889
+  "bytes_with_shared": 203305866
  }
 }
