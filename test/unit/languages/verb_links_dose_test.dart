@@ -48,7 +48,7 @@ void main() {
               stage,
               '',
               '',
-              0,
+              i + 1,
               linked && s == 'sentences' && i == 3
                   ? ['verbs-$stage-9']
                   : const [],
@@ -138,15 +138,28 @@ void main() {
       catalog(),
       policies: const PacingPolicies(verbDose: 'current'),
     );
+    final old = plan(
+      catalog(),
+      policies: const PacingPolicies(
+        verbDose: 'current',
+        verbLinks: 'current',
+      ),
+    );
+    // Queue position may still hand over the linked sentence fourth;
+    // dormancy means the preference changes nothing, not that links
+    // are hidden from a learner who reaches them.
     expect(ids(dormant, 'sentences').first, 'sentences-1-0');
-    expect(dormant.linkedNewSentences, 0);
+    expect(
+      dormant.newItems.map((r) => r.key),
+      old.newItems.map((r) => r.key),
+    );
   });
 
   test("the learner's goal outranks a link inside the stage", () {
     final cat = catalog();
     cat['sentences'] = [
       const CatalogItem('sentences', 'plain-travel', 1, 'travel hotel'),
-      const CatalogItem('sentences', 'linked-plain', 1, '', '', 0, ['verbs-1-9']),
+      const CatalogItem('sentences', 'linked-plain', 1, '', '', 1, ['verbs-1-9']),
       for (var i = 0; i < 28; i++) CatalogItem('sentences', 's1-$i', 1),
       for (var i = 0; i < 30; i++) CatalogItem('sentences', 's2-$i', 2),
     ];

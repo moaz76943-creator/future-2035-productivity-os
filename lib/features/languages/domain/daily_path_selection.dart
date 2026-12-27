@@ -37,7 +37,14 @@ List<CatalogItem> _take(
   final words = DailyPath.goals[p.goal] ?? const <String>[];
   bool hit(CatalogItem i) => words.any((w) => i.topic.toLowerCase().contains(w));
   List<CatalogItem> order(List<CatalogItem> xs) {
-    if (words.isEmpty) return xs;
+    // The general goal used to return the catalog order untouched,
+    // which silently disabled any preference: most learners pick
+    // general, so a preference that only orders inside a goal would
+    // reach almost nobody. With nothing preferred the old order
+    // stands exactly; with a preference the keys below apply, and
+    // for the verb (preferFirst, no goal words) that is a stable
+    // partition of its stage-bounded pool, nothing more.
+    if (words.isEmpty && prefer == null) return xs;
     // Bias inside a stage only: letting the goal cross stages put "double
     // boiler" in a beginner's first German lesson, because home words
     // match the daily-life goal while greetings do not. Ranked sections
@@ -50,6 +57,10 @@ List<CatalogItem> _take(
     int preferred(CatalogItem i) => prefer != null && prefer(i) ? 0 : 1;
     final indexed = xs.asMap().entries.toList();
     indexed.sort((a, b) {
+      if (words.isEmpty && preferFirst) {
+        final byPrefer = preferred(a.value).compareTo(preferred(b.value));
+        return byPrefer != 0 ? byPrefer : a.key.compareTo(b.key);
+      }
       final byStage = a.value.stage.compareTo(b.value.stage);
       if (byStage != 0) return byStage;
       if (preferFirst) {
