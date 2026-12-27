@@ -7,8 +7,9 @@ import '../../../core/design_system/tokens.dart';
 import '../../../l10n/gen/app_localizations.dart';
 import '../domain/code_labels.dart';
 import '../domain/content_manifest.dart';
-import '../domain/exercise_grading.dart';
+import '../domain/content_records.dart';
 import '../domain/content_srs.dart';
+import '../domain/exercise_grading.dart';
 import '../domain/lesson_check.dart';
 import '../domain/record_access.dart';
 import 'daily_path_catalog.dart';
@@ -24,6 +25,7 @@ import 'listening_letters.dart';
 import 'more_sections.dart';
 import 'reading_screens.dart';
 import 'record_exercise.dart';
+import 'sentence_verb_page.dart';
 import 'section_common.dart';
 import 'track_items.dart';
 import 'word_links_extras.dart';
@@ -324,9 +326,44 @@ class LessonStep extends ConsumerWidget {
             const SizedBox(height: Space.xs),
             Text(caption, style: context.text.bodyMedium?.copyWith(color: context.lux.ink3)),
           ],
+          ..._verbChips(context, meaning),
         ],
       ),
     );
+  }
+
+  /// The verb cells this sentence proves, as the sentences list already
+  /// shows them: a chip per documented link, opening the table and its
+  /// one question, and nothing at all where the sentence proves no
+  /// cell. The daily lesson was the one place a linked sentence arrived
+  /// without its link; the dose now prefers these sentences above A1,
+  /// so the lesson owes the learner the door the list always had.
+  /// Opening it writes nothing; answering there schedules that cell,
+  /// and the lesson underneath keeps its place either way.
+  List<Widget> _verbChips(BuildContext context, String? meaning) {
+    if (item.section != 'sentences') return const [];
+    final sentence = SentenceItem.parse(record)?.withMeaning(meaning);
+    if (sentence == null || sentence.verbLinks.isEmpty) return const [];
+    final l10n = context.l10n;
+    return [
+      const SizedBox(height: Space.sm),
+      Wrap(
+        spacing: Space.xs,
+        runSpacing: Space.xxs,
+        children: [
+          for (final link in sentence.verbLinks)
+            ActionChip(
+              key: Key('learnLessonSentenceVerb_${sentence.id}_${link.verbId}'),
+              avatar: const Icon(Icons.table_chart_rounded, size: 18),
+              label: Text('${l10n.secVerbs} · ${link.surface}'),
+              onPressed: () => openDetail(
+                context,
+                SentenceVerbPage(args: args, sentence: sentence, link: link),
+              ),
+            ),
+        ],
+      ),
+    ];
   }
 
   /// A verb, once its tier is on the phone. Its table, its check and

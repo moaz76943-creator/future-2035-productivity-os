@@ -9,13 +9,26 @@ part of 'pacing_policies.dart';
 /// a matter of course: a 5-minute A1 learner met 7 verbs in a year and talk
 /// arrived on day 297 at 15 minutes and never at 5 or 10.
 ///
-/// Sentence links stay out on purpose. The model prefers a verb today's own
-/// sentences use, but its links are concept-level, matched on English text
-/// and explicitly in need of a per-language check before the app may claim a
-/// sentence uses a verb, so this planner takes the queue — exactly what the
-/// model does when passed no links, which is the combination the parity run
-/// compares. [options] still carries the linked flag, because dropping it
-/// would lose the model's finding that beginners keep the plain queue.
+/// The model's linked preference stayed out while its links were
+/// concept-level, matched on English text and in need of a per-language
+/// check before the app could claim a sentence uses a verb. That check
+/// now exists and ships: the content-v2 packs carry a validated
+/// `verb_links` field on 57,517 of their 405,000 sentences (59,933
+/// links, measured on the live packs 2026-12-27), each span proved
+/// again on the phone by sentence_verb_links.dart. So above A1 the
+/// planner now does what the model does with links — today's sentences
+/// that prove a cell come first inside their stage, and the day's verb
+/// is one of those cells' verbs when the stage and gap rules allow —
+/// and beginners keep the plain queue, which is the model's finding
+/// the linked flag has carried all along. Where no sentence proves a
+/// cell the lesson is the old lesson, unchanged: absence is data, not
+/// a gap to fill with a guess. See [verbLinkPolicy].
+/// The verb-link preference above, shipped 'recommended' by Omran's
+/// 2026-12-27 decision to exploit the shipped links in the daily dose.
+/// 'current' prices the planner that ignored them, which is how the
+/// dose simulation measures what the links actually reach.
+const verbLinkPolicy = 'recommended';
+
 abstract final class VerbDose {
   /// (daily quota, linked, gap every, protect in the trim).
   ///
