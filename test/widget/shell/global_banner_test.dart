@@ -12,6 +12,7 @@ Widget _app({
   EdgeInsets padding = EdgeInsets.zero,
   EdgeInsets insets = EdgeInsets.zero,
   Widget? page,
+  String? location,
 }) => Directionality(
   textDirection: TextDirection.ltr,
   child: Align(
@@ -29,6 +30,7 @@ Widget _app({
         child: GlobalBanner(
           forceEnabled: enabled,
           ad: ad,
+          location: location,
           child: page ?? const SizedBox.expand(key: _pageKey),
         ),
       ),
@@ -165,6 +167,44 @@ void main() {
     final ad = tester.getRect(find.byKey(_adKey));
     expect(last.bottom, lessThanOrEqualTo(ad.top));
     expect(last.height, 56); // whole, not clipped to what fit
+  });
+
+  _test('the banner steps aside on focus, immersive, review and game', (tester) async {
+    const ad = SizedBox(key: _adKey, width: 320, height: 50);
+    for (final location in [
+      '/focus',
+      '/focus-immersive',
+      '/flashcards-daily',
+      '/flashcards/deck1/review',
+      '/flashcards/deck1/game',
+    ]) {
+      await tester.pumpWidget(_app(ad: ad, location: location));
+      await tester.pumpAndSettle();
+      expect(
+        tester.getSize(find.byKey(_pageKey)).height,
+        800,
+        reason: 'no banner strip under $location',
+      );
+    }
+    // And it is back on an ordinary page, ad still loaded.
+    await tester.pumpWidget(_app(ad: ad, location: '/learn/de/words'));
+    await tester.pumpAndSettle();
+    expect(tester.getSize(find.byKey(_pageKey)).height, 750);
+  });
+
+  _test('a lesson surface suppresses the banner while it is mounted', (tester) async {
+    const ad = SizedBox(key: _adKey, width: 320, height: 50);
+    await tester.pumpWidget(
+      _app(ad: ad, page: const BannerSuppressed(child: SizedBox.expand(key: _pageKey))),
+    );
+    await tester.pumpAndSettle();
+    expect(tester.getSize(find.byKey(_pageKey)).height, 800);
+    expect(bannerSuppression.value, 1);
+
+    await tester.pumpWidget(_app(ad: ad));
+    await tester.pumpAndSettle();
+    expect(bannerSuppression.value, 0);
+    expect(tester.getSize(find.byKey(_pageKey)).height, 750);
   });
 
   _test('where ads never run the child is returned untouched', (tester) async {

@@ -5,6 +5,7 @@ import 'package:drift/drift.dart';
 import '../../../core/database/app_database.dart';
 import '../../../core/ids.dart';
 import '../../../core/time/clock.dart';
+import '../../flashcards/domain/card_extras.dart';
 import '../domain/content_manifest.dart';
 import '../domain/content_records.dart';
 
@@ -115,17 +116,34 @@ class LearningRepository {
     required String back,
     required int contentVersion,
     String tags = '',
+    String? conceptKey,
   }) {
     if (front.trim().isEmpty || back.trim().isEmpty) {
       throw ArgumentError('front/back');
     }
+    // The concept key rides on the card so review can show the concept's
+    // own picture; checked here so a malformed key never reaches storage.
+    final checkedKey = CardExtras.checkedConceptKey(conceptKey);
     return _db.transaction(() async {
     final existing =
         await (_db.select(_db.flashcards)
               ..where((c) => c.contentKey.equals(key))
               ..limit(1))
             .getSingleOrNull();
-    if (existing != null) return (cardId: existing.id, created: false);
+    if (existing != null) {
+      // A card added before its concept key was carried gets it now,
+      // without touching anything the learner wrote on the card.
+      final extras = CardExtras.decode(existing.extra);
+      if (checkedKey != null && extras.conceptKey == null) {
+        await (_db.update(_db.flashcards)..where((c) => c.id.equals(existing.id))).write(
+          FlashcardsCompanion(
+            extra: Value(CardExtras(extras.values, checkedKey).encode()),
+            updatedAt: Value(_clock.nowUtc()),
+          ),
+        );
+      }
+      return (cardId: existing.id, created: false);
+    }
     final id = newId();
     final now = _clock.nowUtc();
     await _db
@@ -137,6 +155,7 @@ class LearningRepository {
             front: front.trim(),
             back: back.trim(),
             tags: Value(tags.trim()),
+            extra: Value(CardExtras(const {}, checkedKey).encode()),
             contentKey: Value(key),
             contentVersion: Value(contentVersion > 0 ? contentVersion : 0),
             createdAt: now,

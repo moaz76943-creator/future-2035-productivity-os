@@ -51,6 +51,23 @@ class Concept {
 
   bool get unclassified => branch == 'world.common_02';
 
+  /// The curated picture key of this concept: `branch` plus the slug of its
+  /// English name (`home.furniture` + `chair` = `home.furniture.chair`).
+  ///
+  /// This is the one bridge between the 15,000-concept matrix and the
+  /// approved picture box, whose keys were minted exactly this way. It is
+  /// derived from the concept itself, never from a word's spelling or its
+  /// translation, so the same concept carries the same picture in every
+  /// language and a different meaning (a different concept) can never
+  /// borrow it. Null when the concept has no branch or English name to
+  /// derive from: no key, no picture, never a guess.
+  String? get pictureKey {
+    final name = en?.trim().toLowerCase() ?? '';
+    final slug = name.replaceAll(RegExp(r'[^a-z0-9]+'), '_').replaceAll(RegExp(r'^_+|_+$'), '');
+    if (branch.isEmpty || slug.isEmpty) return null;
+    return '$branch.$slug';
+  }
+
   static Concept? parse(Map<String, dynamic> j) {
     final id = _s(j, 'id');
     if (id == null) return null;

@@ -80,8 +80,14 @@ class FutureOsApp extends ConsumerWidget {
           data: mq.copyWith(textScaler: mq.textScaler.clamp(maxScaleFactor: 2.0)),
           child: MotionScope(
             reduceMotion: settings.reduceMotion,
-            // One banner under every page, so no screen (now or later) can lose it.
-            child: GlobalBanner(child: child!),
+            // One banner under every page, so no screen (now or later) can
+            // lose it — except the focus/review/game surfaces it steps
+            // aside for, which it knows from the current location.
+            child: ValueListenableBuilder(
+              valueListenable: router.routeInformationProvider,
+              builder: (_, info, _) =>
+                  GlobalBanner(location: info.uri.path, child: child!),
+            ),
           ),
         );
       },

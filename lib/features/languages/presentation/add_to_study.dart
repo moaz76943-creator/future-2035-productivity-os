@@ -26,6 +26,7 @@ Future<void> addContentToStudy(
   required String back,
   required String backTag,
   String tags = '',
+  String? conceptKey,
 }) async {
   if (front.trim().isEmpty || back.trim().isEmpty) return;
   final l10n = context.l10n;
@@ -57,6 +58,7 @@ Future<void> addContentToStudy(
     back: back,
     contentVersion: version,
     tags: tags,
+    conceptKey: conceptKey,
   );
   if (!context.mounted) return;
   ScaffoldMessenger.of(context).showSnackBar(

@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../../app/localization/app_format.dart';
+import '../../../app/shell/global_banner.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../shared/widgets/module_scaffold.dart';
@@ -229,12 +230,15 @@ class _LessonPlayerState extends ConsumerState<LessonPlayer> {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    return ModuleScaffold(
-      title: widget.title ?? l10n.learnPathToday,
-      hue: ModuleHue.flashcards,
-      slivers: [
-        SliverToBoxAdapter(child: _finished ? _summary(context) : _step(context)),
-      ],
+    // A lesson is the learner's work: the ad banner steps aside for it.
+    return BannerSuppressed(
+      child: ModuleScaffold(
+        title: widget.title ?? l10n.learnPathToday,
+        hue: ModuleHue.flashcards,
+        slivers: [
+          SliverToBoxAdapter(child: _finished ? _summary(context) : _step(context)),
+        ],
+      ),
     );
   }
 

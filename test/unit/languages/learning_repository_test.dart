@@ -3,6 +3,7 @@ import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:future_os/core/database/app_database.dart';
 import 'package:future_os/core/time/clock.dart';
+import 'package:future_os/features/flashcards/domain/card_extras.dart';
 import 'package:future_os/features/languages/data/learning_repository.dart';
 import 'package:future_os/features/languages/domain/content_manifest.dart';
 import 'package:future_os/features/languages/domain/content_records.dart';
@@ -145,6 +146,65 @@ void main() {
     expect(row.state, 'done');
     expect(row.correct, 5);
     expect(await repo.watchDoneCounts('pa-Arab-PK').first, {'graded_texts': 1});
+  });
+
+  test('a word added to study carries its concept key for its picture', () async {
+    final id = await deck();
+    final key = contentKey(
+      contentCode: 'de',
+      sectionId: 'words',
+      itemId: 'W00375',
+      backCode: 'ar',
+    );
+    await repo.addToStudy(
+      deckId: id,
+      key: key,
+      front: 'Wasserkocher',
+      back: 'غلاية',
+      contentVersion: 3,
+      conceptKey: 'home.appliances.kettle',
+    );
+    var card = await db.select(db.flashcards).getSingle();
+    expect(CardExtras.decode(card.extra).conceptKey, 'home.appliances.kettle');
+
+    // A card added before the key was carried gets it on the next add,
+    // and a malformed key is never stored.
+    final key2 = contentKey(
+      contentCode: 'de',
+      sectionId: 'words',
+      itemId: 'W00409',
+      backCode: 'ar',
+    );
+    await repo.addToStudy(
+      deckId: id,
+      key: key2,
+      front: 'Spiegel',
+      back: 'مرآة',
+      contentVersion: 3,
+    );
+    await repo.addToStudy(
+      deckId: id,
+      key: key2,
+      front: 'Spiegel',
+      back: 'مرآة',
+      contentVersion: 3,
+      conceptKey: 'home.bathroom.mirror',
+    );
+    card = await (db.select(db.flashcards)..where((c) => c.contentKey.equals(key2))).getSingle();
+    expect(CardExtras.decode(card.extra).conceptKey, 'home.bathroom.mirror');
+
+    await repo.addToStudy(
+      deckId: id,
+      key: contentKey(contentCode: 'de', sectionId: 'words', itemId: 'W9', backCode: 'ar'),
+      front: 'x',
+      back: 'y',
+      contentVersion: 3,
+      conceptKey: 'not a key!',
+    );
+    final bad = await (db.select(db.flashcards)
+          ..where((c) => c.front.equals('x')))
+        .getSingle();
+    expect(CardExtras.decode(bad.extra).conceptKey, isNull);
   });
 
   test('a content key says where a card came from', () {
