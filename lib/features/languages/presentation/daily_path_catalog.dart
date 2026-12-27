@@ -5,6 +5,7 @@ import '../domain/content_manifest.dart';
 import '../domain/content_records.dart';
 import '../domain/daily_path.dart';
 import '../domain/record_access.dart';
+import '../domain/sentence_verb_links.dart';
 import 'story_cast.dart';
 
 /// Sequencing stage, from what each section actually carries.
@@ -87,6 +88,12 @@ List<CatalogItem> catalogItems(
       section == ContentSection.words
           ? concept?.rank ?? 0
           : r.i('concept_rank') ?? 0,
+      // The verbs this sentence proves, validated span by span; a
+      // sentence whose link does not hold carries none, exactly as
+      // its chip would not show. Other sections prove no cell here.
+      section == ContentSection.sentences
+          ? [for (final link in sentenceVerbLinks(r)) link.verbId]
+          : const [],
     ));
   }
   return items;

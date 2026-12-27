@@ -232,9 +232,11 @@ abstract final class DailyPath {
     var sections = [...core, ...rotation[dayIndex % 7].where((s) => !core.contains(s))];
     // The verb dose, shipped 'recommended': under an explicit 'current' it
     // is dormant (no quota, a gap every five, nothing protected). The
-    // linked flag is read and set aside here, because the app holds no
-    // per-language sentence links yet; see VerbDose.
+    // linked flag now has shipped per-language links to act on (see
+    // VerbDose); it stays false for beginners and under an explicit
+    // verbLinks 'current', and either way the plain queue is the lesson.
     final dose = VerbDose.options(on: policies.verbDoseOn, stage: p.stage, minutes: capKey);
+    final linkedOn = dose.$2 && policies.verbLinksOn;
     final quota = dose.$1 == null ? 0 : (dose.$1! < cap ? dose.$1! : cap);
     if (quota > 0) {
       // Verbs last, and the quota comes out of the cap rather than on top of
@@ -265,6 +267,19 @@ abstract final class DailyPath {
         want,
         gapEvery: section == 'verbs' ? dose.$3 : 5,
         crossDay: selectionOn,
+        // Sentences that prove a verb cell first, inside their stage
+        // and behind the learner's goal; the verb today's picked
+        // sentences prove first, inside its stage. Core sections are
+        // picked before the rotation, so by the verb's turn today's
+        // sentences are already in [picked] to be matched against.
+        prefer: !linkedOn
+            ? null
+            : section == 'sentences'
+            ? (i) => i.verbIds.isNotEmpty
+            : section == 'verbs'
+            ? (i) => picked.any((x) => x.verbIds.contains(i.itemId))
+            : null,
+        preferFirst: section == 'verbs',
       );
       if (got.isEmpty) lesson.skippedSections[section] = 'nothing at this stage yet';
       picked.addAll(got);
@@ -279,6 +294,9 @@ abstract final class DailyPath {
           {...seen, ...have},
           cap - picked.length,
           crossDay: selectionOn,
+          prefer: linkedOn && section == 'sentences'
+              ? (i) => i.verbIds.isNotEmpty
+              : null,
         ),
       );
     }
@@ -329,6 +347,17 @@ abstract final class DailyPath {
       ...ContentSrs.interleave(body, key: (r) => r.section),
       ...closing,
     ];
+    // Counted from the final picks, after the trim: a linked sentence
+    // the trim dropped did not reach the learner, and a match it broke
+    // is not a match. Both stay false/zero under honest absence.
+    final linkedSentences = picked.where(
+      (i) => i.section == 'sentences' && i.verbIds.isNotEmpty,
+    );
+    lesson.linkedNewSentences = linkedSentences.length;
+    final provedVerbs = {for (final i in linkedSentences) ...i.verbIds};
+    lesson.verbSentenceMatch = picked.any(
+      (i) => i.section == 'verbs' && provedVerbs.contains(i.itemId),
+    );
     return lesson;
   }
 }

@@ -44,6 +44,7 @@ class CatalogItem {
     this.topic = '',
     this.facet = '',
     this.rank = 0,
+    this.verbIds = const [],
   ]);
 
   final String section;
@@ -54,6 +55,13 @@ class CatalogItem {
 
   /// Concept-frequency rank for words and verbs; 0 for unranked sections.
   final int rank;
+
+  /// The verbs this sentence proves, from its validated `verb_links`
+  /// (see sentence_verb_links.dart); empty for every other section and
+  /// for the majority of sentences, which prove no cell. Absence is the
+  /// ordinary case and the planner treats it as absence, never as a
+  /// reason to invent a link or to hold the sentence back.
+  final List<String> verbIds;
 
   ContentRef ref(String lang) => ContentRef(lang, section, itemId, facet);
 }
@@ -113,6 +121,20 @@ class Lesson {
   /// the note, so a screen never has to parse English to explain a short
   /// lesson; always false under an explicit 'current'.
   var loadLimited = false;
+
+  /// New sentences today that prove a verb cell, counted from the final
+  /// picks after the trim. A number beside the notes, for the same
+  /// reason [loadLimited] is one: a screen or a simulation that wants
+  /// to know whether the verb links reached the learner should not
+  /// have to parse English or re-derive it from the catalog.
+  var linkedNewSentences = 0;
+
+  /// Whether today's new verb is one today's new sentences prove. False
+  /// is honest absence — no linked sentence, no verb today, or the
+  /// proved verb was already seen or sits outside today's stage — and
+  /// never a claim that the verb and the sentences are unrelated in
+  /// the language, only that this lesson does not pair them.
+  var verbSentenceMatch = false;
 
   int get seconds =>
       reviews.fold(0, (a, r) => a + DailyPath.costOf(r.section).$2) +
