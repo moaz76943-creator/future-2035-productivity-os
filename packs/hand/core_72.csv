@@ -5,7 +5,7 @@ world.hotel_tourism,brochure,Broschüre,brochure,folleto,opuscolo,folheto,brochu
 world.airport,business class,Business Class,classe affaires,clase business,business class,classe executiva,businessclass,бизнес-класс,klasa biznes,business sınıfı,бізнес-клас,business třída
 world.airport,cabin crew,Kabinenpersonal,personnel de cabine,tripulación de cabina,personale di cabina,tripulação de cabine,cabinepersoneel,бортпроводники,załoga pokładowa,kabin ekibi,бортпровідники,palubní personál
 world.airport,cancelled flight,annullierter Flug,vol annulé,vuelo cancelado,volo cancellato,voo cancelado,geannuleerde vlucht,отменённый рейс,odwołany lot,iptal edilen uçuş,скасований рейс,zrušený let
-world.hotel_tourism,check in,einchecken,enregistrement,facturación,check-in,check-in,inchecken,регистрация на рейс,odprawa,check-in,реєстрація на рейс,odbavení
+world.hotel_tourism,check in,einchecken,enregistrement,registro de entrada,check-in,check-in,inchecken,регистрация на рейс,odprawa,check-in,реєстрація на рейс,odbavení
 world.hotel_tourism,city tour,Stadtrundfahrt,visite de la ville,recorrido por la ciudad,giro della città,passeio pela cidade,stadstour,экскурсия по городу,zwiedzanie miasta,şehir turu,екскурсія містом,prohlídka města
 world.airport,connecting flight,Anschlussflug,vol de correspondance,vuelo de conexión,volo in coincidenza,voo de conexão,aansluitende vlucht,стыковочный рейс,lot łączony,aktarmalı uçuş,стикувальний рейс,návazný let
 world.airport,control tower,Kontrollturm,tour de contrôle,torre de control,torre di controllo,torre de controle,verkeerstoren,диспетчерская вышка,wieża kontrolna,kontrol kulesi,диспетчерська вежа,řídící věž
@@ -27,7 +27,7 @@ world.hotel_tourism,ticket counter,Fahrkartenschalter,guichet,taquilla,bigliette
 world.hotel_tourism,travel agency,Reisebüro,agence de voyages,agencia de viajes,agenzia di viaggi,agência de viagens,reisbureau,турагентство,biuro podróży,seyahat acentesi,турагентство,cestovní kancelář
 world.hotel_tourism,traveler,Reisender,voyageur,viajero,viaggiatore,viajante,reiziger,путешественник,podróżnik,gezgin,мандрівник,cestovatel
 world.airport,turbulence,Turbulenzen,turbulences,turbulencias,turbolenza,turbulência,turbulentie,турбулентность,turbulencje,türbülans,турбулентність,turbulence
-home.appliances,air fryer,Heißluftfritteuse,friteuse à air,freidora de aire,friggitrice ad aria,fritadeira elétrica,heteluchtfriteuse,аэрогриль,frytkownica beztłuszczowa,hava fritözü,аерофритюрниця,horkovzdušná fritéza
+home.appliances,air fryer,Heißluftfritteuse,friteuse à air,freidora de aire,friggitrice ad aria,fritadeira a ar,heteluchtfriteuse,аэрогриль,frytkownica beztłuszczowa,hava fritözü,аерофритюрниця,horkovzdušná fritéza
 home.appliances,ceiling fan,Deckenventilator,ventilateur de plafond,ventilador de techo,ventilatore a soffitto,ventilador de teto,plafondventilator,потолочный вентилятор,wentylator sufitowy,tavan vantilatörü,стельовий вентилятор,stropní ventilátor
 home.electronics,charging cable,Ladekabel,câble de charge,cable de carga,cavo di ricarica,cabo de carregamento,oplaadkabel,кабель для зарядки,kabel do ładowania,şarj kablosu,кабель для заряджання,nabíjecí kabel
 home.appliances,coffee maker,Kaffeemaschine,machine à café,cafetera,macchina del caffè,cafeteira,koffiezetapparaat,кофемашина,ekspres do kawy,kahve makinesi,кавоварка,kávovar
@@ -39,7 +39,7 @@ home.electronics,fitness tracker,Fitnessarmband,bracelet connecté,pulsera de ac
 home.electronics,game controller,Gamecontroller,manette de jeu,mando de juegos,controller di gioco,controle de videogame,gamecontroller,геймпад,kontroler do gier,oyun kolu,геймпад,herní ovladač
 home.appliances,gas stove,Gasherd,cuisinière à gaz,cocina de gas,fornello a gas,fogão a gás,gasfornuis,газовая плита,kuchenka gazowa,gazlı ocak,газова плита,plynový sporák
 home.appliances,induction cooker,Induktionskochfeld,plaque à induction,placa de inducción,piano a induzione,fogão de indução,inductiekookplaat,индукционная плита,płyta indukcyjna,indüksiyonlu ocak,індукційна плита,indukční vařič
-home.appliances,juicer,Entsafter,centrifugeuse,licuadora,centrifuga,espremedor,sapcentrifuge,соковыжималка,sokowirówka,meyve sıkacağı,соковитискач,odšťavňovač
+home.appliances,juicer,Entsafter,centrifugeuse,exprimidor,centrifuga,espremedor,sapcentrifuge,соковыжималка,sokowirówka,meyve sıkacağı,соковитискач,odšťavňovač
 home.electronics,laptop bag,Laptoptasche,sacoche d'ordinateur,bolso para portátil,borsa per laptop,bolsa de notebook,laptoptas,сумка для ноутбука,torba na laptopa,laptop çantası,сумка для ноутбука,taška na notebook
 home.electronics,memory card,Speicherkarte,carte mémoire,tarjeta de memoria,scheda di memoria,cartão de memória,geheugenkaart,карта памяти,karta pamięci,hafıza kartı,карта пам'яті,paměťová karta
 home.electronics,phone case,Handyhülle,coque de téléphone,funda de móvil,custodia per telefono,capa de celular,telefoonhoesje,чехол для телефона,etui na telefon,telefon kılıfı,чохол для телефону,obal na telefon
@@ -104,7 +104,7 @@ study.exams_study,revision notes,Lernzettel,notes de révision,apuntes de repaso
 study.school,school desk,Schulbank,pupitre,pupitre,banco di scuola,carteira escolar,schoolbank,школьная парта,ławka szkolna,okul sırası,шкільна парта,školní lavice
 study.school,school fees,Schulgeld,frais de scolarité,cuota escolar,rette scolastiche,mensalidade escolar,schoolgeld,плата за обучение,czesne,okul ücreti,плата за навчання,školné
 study.exams_study,seminar,Seminar,séminaire,seminario,seminario,seminário,seminar,семинар,seminarium,seminer,семінар,seminář
-study.exams_study,study group,Lerngruppe,groupe d'étude,grupo de estudio,gruppo di studio,grupo de estudo,studiegroep,учебная группа,grupa naukowa,çalışma grubu,навчальна група,studijní skupina
+study.exams_study,study group,Lerngruppe,groupe d'étude,grupo de estudio,gruppo di studio,grupo de estudo,studiegroep,учебная группа,grupa do wspólnej nauki,çalışma grubu,навчальна група,studijní skupina
 study.exams_study,study plan,Lernplan,plan d'étude,plan de estudio,piano di studio,plano de estudos,studieplan,план обучения,plan nauki,çalışma planı,план навчання,studijní plán
 study.exams_study,thesis,Abschlussarbeit,mémoire,tesis,tesi,tese,scriptie,дипломная работа,praca dyplomowa,tez,дипломна робота,diplomová práce
 study.exams_study,tuition,Nachhilfe,cours particuliers,clases particulares,ripetizioni,aula particular,bijles,репетиторство,korepetycje,özel ders,репетиторство,doučování

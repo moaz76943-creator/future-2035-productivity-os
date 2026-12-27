@@ -1,5 +1,5 @@
 branch,en,ar,nb
-home.appliances,air fryer,قلاية هوائية,frityrkoker
+home.appliances,air fryer,قلاية هوائية,luftfrityrkoker
 home.appliances,ceiling fan,مروحة سقف,takvifte
 home.appliances,coffee maker,آلة صنع القهوة,kaffetrakter
 home.appliances,electric oven,فرن كهربائي,stekeovn
@@ -13,7 +13,7 @@ home.appliances,water purifier,جهاز تنقية المياه,vannrenser
 home.bathroom,faucet,حنفية,vannkran
 home.bathroom,hand towel,منشفة يد,håndkle
 home.bathroom,liquid soap,صابون سائل,
-home.bathroom,loofah,ليفة,svamp
+home.bathroom,loofah,ليفة,luffa
 home.bathroom,scrub brush,فرشاة تنظيف,skrubbebørste
 home.bathroom,shower head,رأس الدش,dusjhode
 home.bathroom,toilet brush,فرشاة المرحاض,toalettbørste
@@ -58,7 +58,7 @@ home.doors_windows,door lock,قفل الباب,dørlås
 home.doors_windows,door mat,ممسحة الباب,dørmatte
 home.doors_windows,doorstep,عتبة,dørstokk
 home.doors_windows,front door,الباب الأمامي,inngangsdør
-home.doors_windows,padlock,قفل صغير,hengelås
+home.doors_windows,padlock,قفل معلّق,hengelås
 home.doors_windows,skylight,نافذة سقفية,takvindu
 home.doors_windows,sliding door,باب منزلق,skyvedør
 home.doors_windows,window frame,إطار النافذة,vindusramme

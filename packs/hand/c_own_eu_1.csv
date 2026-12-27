@@ -32,14 +32,14 @@ common.ideas,possibility,إمكانية,posibilitatea
 common.ideas,responsibility,مسؤولية,erantzukizuna
 common.ideas,virtue,فضيلة,bertutea
 common.objects,crate,صندوق خشبي,kaxa
-common.objects,flask,قارورة,matraza
+common.objects,flask,قارورة,matrazea
 common.objects,purse,محفظة,diruzorroa
 common.objects,stick,عصا,makila
 common.objects,torch,شعلة,linterna
 common.objects,vessel,وعاء,ontzia
 common.verbs,yawn,تثاؤب,aharrausi
 home.bedding_laundry,bleach,مبيض,lixiba
-home.garden_clean,sprinkler,رشاش,ihinztagailu
+home.garden_clean,sprinkler,مرشة ماء,ihinztagailu
 home.house_rooms,basin,حوض,konketa
 home.house_rooms,bookmark,فاصل كتاب,orrimuga
 home.house_rooms,cellar,قبو,
@@ -50,7 +50,7 @@ home.house_rooms,hut,كوخ صغير,txabola
 home.house_rooms,lobby,ردهة,bestibulua
 home.house_rooms,sack,كيس كبير,zakua
 home.house_rooms,saddle,سرج,zela
-home.house_rooms,tile,بلاطة,teila
+home.house_rooms,tile,بلاطة,baldosa
 home.tools_repair,anvil,سندان,ingudea
 home.tools_repair,axle,محور العجلة,ardatza
 home.tools_repair,beam,عارضة,habea
@@ -73,7 +73,7 @@ home.tools_repair,yoke,نير,uztarria
 life.appearance,bald,أصلع,burusoila
 life.appearance,elderly,مسن,
 life.body_health,artery,شريان,arteria
-life.body_health,bleed,نزف,odoljarioa
+life.body_health,bleed,نزف,odolustu
 life.body_health,callus,مسمار القدم,kailua
 life.body_health,cartilage,غضروف,kartilagoa
 life.body_health,cavity,تجويف,barrunbea
@@ -96,7 +96,7 @@ life.clothing,cardigan,كارديجان,kardigana
 life.clothing,fabric,قماش,ehuna
 life.clothing,garment,ثوب,jantzia
 life.clothing,handkerchief,منديل,musuzapia
-life.clothing,headband,عصابة رأس,buruzapia
+life.clothing,headband,عصابة رأس,buruko zinta
 life.clothing,jeans,جينز,bakeroak
 life.clothing,kimono,كيمونو,kimonoa
 life.clothing,shawl,شال,xala
@@ -145,7 +145,7 @@ life.produce,asparagus,هليون,zainzuria
 life.produce,rind,قشرة,azala
 life.relationships,lineage,نسب,
 life.restaurant,condiment,توابل,ongailua
-life.restaurant,hospitality,ضيافة,ostalaritza
+life.restaurant,hospitality,ضيافة,abegi ona
 life.restaurant,mayonnaise,مايونيز,maionesa
 life.restaurant,palate,حاسة التذوق,ahosabaia
 life.restaurant,pickle,مخلل,ozpindua

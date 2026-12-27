@@ -3,7 +3,7 @@ world.farm,cut crops,يحصد المحصول,cosechar,récolter
 world.farm,dairy farm,مزرعة ألبان,granja lechera,ferme laitière
 world.farm,farm land,أرض زراعية,tierra de cultivo,terre agricole
 world.farm,organic farming,زراعة عضوية,agricultura ecológica,agriculture biologique
-world.farm,pesticide,مبيد حشري,pesticida,pesticide
+world.farm,pesticide,مبيد آفات,pesticida,pesticide
 world.farm,plough,محراث,,
 world.farm,poultry farm,مزرعة دواجن,granja avícola,élevage de volailles
 world.farm,rural,ريفي,rural,rural
@@ -149,12 +149,12 @@ world.sports_fitness,trainer,مدرب لياقة,,
 world.sports_fitness,weightlifting,رفع الأثقال,halterofilia,haltérophilie
 world.transport_travel,destination point,وجهة,destino,destination
 world.wild_animals,cheetah,فهد,guepardo,guépard
-world.workplace_tools,conveyor,سير ناقل,cinta transportadora,tapis roulant
+world.workplace_tools,conveyor,سير ناقل,cinta transportadora,tapis transporteur
 world.workplace_tools,desk drawer,درج المكتب,cajón del escritorio,tiroir du bureau
 world.workplace_tools,generator,مولد كهرباء,generador,groupe électrogène
 world.workplace_tools,hard hat,خوذة أمان,casco de obra,
 world.workplace_tools,scaffold,سقالة,andamio,échafaudage
 world.workplace_tools,tool kit,عدة أدوات,caja de herramientas,boîte à outils
 world.workplace_tools,welding,لحام,soldadura,soudure
-world.workplace_tools,work boots,حذاء عمل,botas de trabajo,chaussures de travail
+world.workplace_tools,work boots,حذاء عمل,botas de trabajo,bottes de travail
 world.workplace_tools,work gloves,قفازات عمل,guantes de trabajo,gants de travail

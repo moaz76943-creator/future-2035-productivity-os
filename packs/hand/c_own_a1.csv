@@ -49,7 +49,7 @@ study.verbs_daily,require,يتطلب,requerir,exiger,erfordern,esigere,requerer,
 study.verbs_daily,resemble,شابه,parecerse,ressembler,ähneln,somigliare,assemelhar,lijken
 study.verbs_daily,resist,يقاوم,resistir,résister,widerstehen,resistere,resistir,weerstaan
 study.verbs_daily,restore,يستعيد,restaurar,restaurer,wiederherstellen,restaurare,restaurar,
-study.verbs_daily,retire,تقاعد,jubilarse,retirer,pensionieren,ritirarsi,aposentar,pensioneren
+study.verbs_daily,retire,تقاعد,jubilarse,partir à la retraite,pensionieren,ritirarsi,aposentar,pensioneren
 study.verbs_daily,reveal,يكشف,revelar,révéler,enthüllen,rivelare,revelar,onthullen
 study.verbs_daily,rinse,يشطف,enjuagar,rincer,spülen,risciacquare,enxaguar,spoelen
 study.verbs_daily,ripen,نضج,madurar,mûrir,reifen,maturare,amadurecer,rijpen
@@ -57,7 +57,7 @@ study.verbs_daily,roar,يزأر,rugir,rugir,brüllen,ruggire,rugir,brullen
 study.verbs_daily,rot,تعفن,pudrir,pourrir,verfaulen,marcire,apodrecer,rotten
 study.verbs_daily,rotate,يدور,girar,pivoter,rotieren,ruotare,rodar,roteren
 study.verbs_daily,rub,يفرك,frotar,frotter,reiben,strofinare,esfregar,wrijven
-study.verbs_daily,rush,يندفع,apresurarse,précipiter,eilen,affrettarsi,apressar,haasten
+study.verbs_daily,rush,يندفع,apresurarse,se précipiter,eilen,affrettarsi,apressar,haasten
 study.verbs_daily,satisfy,أرضى,satisfacer,satisfaire,befriedigen,soddisfare,satisfazer,bevredigen
 study.verbs_daily,scare,أخاف,,effrayer,erschrecken,spaventare,assustar,beangstigen
 study.verbs_daily,scatter,يبعثر,esparcir,disperser,verstreuen,disperdere,espalhar,verspreiden
@@ -90,10 +90,10 @@ study.verbs_daily,steal,يسرق,robar,voler,stehlen,rubare,roubar,stelen
 study.verbs_daily,sting,لدغ,picar,piquer,stechen,pungere,picar,steken
 study.verbs_daily,struggle,يكافح,luchar,lutter,kämpfen,lottare,lutar,worstelen
 study.verbs_daily,stuff,حشا,rellenar,farcir,stopfen,riempire,rechear,vullen
-study.verbs_daily,succeed,ينجح,triunfar,réussir,,riuscire,suceder,slagen
+study.verbs_daily,succeed,ينجح,triunfar,réussir,,riuscire,ter sucesso,slagen
 study.verbs_daily,suffer,يعاني,sufrir,souffrir,leiden,soffrire,sofrer,lijden
 study.verbs_daily,suggest,يقترح,sugerir,suggérer,empfehlen,suggerire,sugerir,suggereren
-study.verbs_daily,surrender,استسلم,rendirse,capituler,kapitulieren,arrendersi,render,overgeven
+study.verbs_daily,surrender,استسلم,rendirse,capituler,kapitulieren,arrendersi,render-se,overgeven
 study.verbs_daily,surround,يحيط,rodear,entourer,umgeben,circondare,rodear,omringen
 study.verbs_daily,survive,ينجو,sobrevivir,survivre,überleben,sopravvivere,sobreviver,overleven
 study.verbs_daily,swell,تورم,hincharse,gonfler,anschwellen,gonfiarsi,inchar,zwellen
@@ -129,11 +129,11 @@ study.verbs_daily,witness,يشهد,presenciar,assister,bezeugen,assistere,testem
 study.verbs_daily,wrap,يلفّ,envolver,envelopper,einwickeln,avvolgere,embrulhar,
 study.verbs_daily,yell,صاح,chillar,,,strillare,berrar,
 study.verbs_daily,yield,أثمر,ceder,céder,nachgeben,cedere,ceder,zwichten
-study.verbs_daily,zip,أغلق السحاب,cremallera,fermeture,Reißverschluss,cerniera,ziper,ritssluiting
-study.verbs_mind,reason,يستدل,razón,raison,Grund,ragione,razão,reden
+study.verbs_daily,zip,أغلق السحاب,cerrar la cremallera,fermer la fermeture éclair,zuziehen,chiudere la cerniera,fechar o zíper,dichtritsen
+study.verbs_mind,reason,يستدل,razonar,raisonner,schlussfolgern,ragionare,raciocinar,redeneren
 study.verbs_motion,approach,اقترب,acercarse,approcher,nähern,avvicinarsi,aproximar,naderen
 study.verbs_motion,ascend,صعد,ascender,,,salire,,stijgen
-study.verbs_motion,cast,رمى,moldear,mouler,gießen,fondere,moldar,gieten
+study.verbs_motion,cast,رمى,lanzar,jeter,werfen,lanciare,lançar,werpen
 study.verbs_motion,creep,زحف,reptar,,kriechen,strisciare,rastejar,kruipen
 study.verbs_motion,cringe,انكمش,encogerse,tressaillir,zusammenzucken,sussultare,encolher,huiveren
 study.verbs_motion,crouch,جثم,agacharse,accroupir,kauern,accovacciarsi,agachar,hurken
@@ -146,13 +146,13 @@ study.verbs_motion,jog,هرول,trotar,trottiner,joggen,,,joggen
 study.verbs_motion,leap,وثب,,bondir,,balzare,,
 study.verbs_motion,lurk,ترصد,acechar,guetter,lauern,appostarsi,espreitar,loeren
 study.verbs_motion,plunge,غطس,zambullirse,,eintauchen,immergersi,,storten
-study.verbs_motion,shrug,هز كتفيه,,hausser,achselzucken,scrollare,,schouderophalen
+study.verbs_motion,shrug,هز كتفيه,,hausser les épaules,achselzucken,scrollare le spalle,,schouderophalen
 study.verbs_motion,shudder,ارتعد,estremecerse,frémir,schaudern,rabbrividire,,
 study.verbs_motion,skate,تزلج,patinar,patiner,eislaufen,pattinare,patinar,schaatsen
 study.verbs_motion,skip,قفز بخفة,,,überspringen,,saltar,overslaan
 study.verbs_motion,sprawl,تمدد,tumbarse,étaler,lümmeln,sdraiarsi,esparramar,uitgestrekt
 study.verbs_motion,sprint,عدا بسرعة,esprintar,sprinter,sprinten,scattare,disparar,sprinten
-study.verbs_motion,squat,قرفص,ponerse,squatter,hocken,accucciarsi,,
+study.verbs_motion,squat,قرفص,ponerse en cuclillas,s'accroupir,hocken,accucciarsi,,
 study.verbs_motion,stoop,انحنى,encorvarse,pencher,bücken,curvarsi,curvar,bukken
 study.verbs_motion,stride,خطوة واسعة,zancada,enjambée,Schritt,falcata,passada,stap
 study.verbs_motion,stroll,تنزه,pasear,,schlendern,passeggiare,passear,slenteren
@@ -161,9 +161,9 @@ study.verbs_motion,sway,تمايل,balancearse,osciller,schwanken,ondeggiare,bal
 study.verbs_motion,tilt,أمال,inclinar,incliner,neigen,inclinare,inclinar,kantelen
 study.verbs_motion,trudge,مشى بتثاقل,,traîner,stapfen,arrancare,arrastar,sjokken
 study.verbs_motion,wrestle,صارع,luchar,lutter,ringen,lottare,lutar,worstelen
-world.birds_insects,bumblebee,دبور,abejorro,bourdon,Hummel,bombo,abelhão,hommel
+world.birds_insects,bumblebee,نحلة طنانة,abejorro,bourdon,Hummel,bombo,abelhão,hommel
 world.birds_insects,canary,كناري,canario,canari,Kanarienvogel,canarino,canário,kanarie
-world.birds_insects,centipede,ذات المئة,ciempiés,mille,,centopiedi,,duizendpoot
+world.birds_insects,centipede,ذات المئة قدم,ciempiés,mille-pattes,,centopiedi,,duizendpoot
 world.birds_insects,cicada,زيز,cigarra,cigale,Zikade,cicala,cigarra,cicade
 world.birds_insects,cocoon,شرنقة,capullo,cocon,Kokon,bozzolo,casulo,cocon
 world.birds_insects,dove,يمامة,paloma,colombe,Taube,colomba,pomba,duif
@@ -176,26 +176,26 @@ world.birds_insects,insect,حشرة,insecto,insecte,Insekt,insetto,inseto,insect
 world.birds_insects,jay,قيق,arrendajo,geai,Eichelhäher,ghiandaia,gaio,gaai
 world.birds_insects,lark,قبرة,alondra,alouette,Lerche,allodola,cotovia,leeuwerik
 world.birds_insects,lice,قمل,piojos,poux,Läuse,pidocchi,piolhos,luizen
-world.birds_insects,locust,جراد,langosta,criquet,,locusta,,
+world.birds_insects,locust,جراد,langosta,criquet migrateur,,locusta,,
 world.birds_insects,maggot,يرقة,,asticot,Made,,larva,made
 world.birds_insects,magpie,عقعق,urraca,pie,Elster,gazza,pega,ekster
-world.birds_insects,mantis,سرعوف,mantis,mante,Gottesanbeterin,mantide,louva,bidsprinkhaan
+world.birds_insects,mantis,سرعوف,mantis,mante,Gottesanbeterin,mantide,louva-a-deus,bidsprinkhaan
 world.birds_insects,mite,عث,ácaro,acarien,Milbe,acaro,ácaro,mijt
 world.birds_insects,moth,عثة,polilla,,Motte,falena,,mot
 world.birds_insects,pelican,بجع,pelícano,pélican,Pelikan,pellicano,,pelikaan
 world.birds_insects,pheasant,تدرج,faisán,faisan,Fasan,fagiano,faisão,fazant
 world.birds_insects,quail,سمان,codorniz,caille,Wachtel,quaglia,codorna,kwartel
 world.birds_insects,raven,غراب,,,Rabe,,,raaf
-world.birds_insects,robin,أبو الحناء,petirrojo,rouge,Rotkehlchen,pettirosso,,roodborstje
-world.birds_insects,slug,بزاقة,babosa,limace,Nacktschnecke,lumaca,lesma,naaktslak
+world.birds_insects,robin,أبو الحناء,petirrojo,rouge-gorge,Rotkehlchen,pettirosso,,roodborstje
+world.birds_insects,slug,بزاقة,babosa,limace,Nacktschnecke,limaccia,lesma,naaktslak
 world.birds_insects,starling,زرزور,estornino,étourneau,Star,storno,estorninho,spreeuw
 world.birds_insects,swallow,سنونو,golondrina,hirondelle,Schwalbe,rondine,,zwaluw
 world.birds_insects,thrush,سمنة,tordo,grive,Drossel,tordo,tordo,lijster
 world.birds_insects,tick,قرادة,garrapata,tique,Zecke,zecca,carraça,teek
 world.birds_insects,weevil,سوسة,gorgojo,charançon,Rüsselkäfer,punteruolo,gorgulho,snuitkever
-world.birds_insects,wren,ذعرة,chochín,troglodyte,Zaunkönig,scricciolo,carriça,winterkoning
+world.birds_insects,wren,نمنمة,chochín,troglodyte,Zaunkönig,scricciolo,carriça,winterkoning
 world.buildings_places,dome,قبة,cúpula,coupole,Kuppel,cupola,cúpula,koepel
-world.buildings_places,escalator,سلم متحرك,escalera,escalator,Rolltreppe,scala,escada,roltrap
+world.buildings_places,escalator,سلم متحرك,escalera mecánica,escalator,Rolltreppe,scala mobile,escada rolante,roltrap
 world.buildings_places,gallery,معرض,galería,galerie,Galerie,galleria,galeria,galerij
 world.buildings_places,ramp,منحدر,rampa,rampe,Rampe,rampa,rampa,helling
 world.common_01,alloy,سبيكة,aleación,alliage,Legierung,lega,liga,legering

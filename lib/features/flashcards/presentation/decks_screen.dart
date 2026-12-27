@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../../app/localization/app_format.dart';
+import '../../../app/localization/app_locales.dart';
 import '../../../app/routing/routes.dart';
 import '../../../core/database/app_database.dart';
 import '../../../core/design_system/app_theme.dart';
@@ -17,6 +18,7 @@ import '../../../shared/widgets/async_value_view.dart';
 import '../../../shared/widgets/dialogs.dart';
 import '../../../shared/widgets/glass_page_scaffold.dart';
 import '../../backup/presentation/backup_shield.dart';
+import '../../languages/presentation/section_order.dart';
 import '../application/deck_order.dart';
 import '../application/flashcards_providers.dart';
 import '../domain/world_languages.dart';
@@ -24,7 +26,6 @@ import 'deck_tile_actions.dart';
 import 'widgets/deck_cover.dart';
 import 'widgets/deck_level_icon.dart';
 import 'widgets/starter_sheet.dart';
-import 'widgets/word_packs_sheet.dart';
 import 'widgets/study_summary.dart';
 import 'widgets/deck_form_sheet.dart';
 import '../data/flashcards_repository.dart';
@@ -81,6 +82,10 @@ class DecksScreen extends ConsumerWidget {
   }
 
   void _onMenu(BuildContext context, WidgetRef ref, String value) {
+    // The tiles at the foot of the list are the browsing entrance; this one
+    // costs no scrolling however many decks an organizer keeps, and it moves
+    // no deck down the page to do it.
+    if (value == 'learn') context.push(Routes.learn);
     if (value == 'starter') showStarterDecks(context);
     if (value == 'settings') context.push(Routes.settings);
     if (value == 'arrange') {
@@ -96,7 +101,9 @@ class DecksScreen extends ConsumerWidget {
     final ordered = orderDecks(list, order);
     final allIds = [for (final d in ordered) d.id];
     for (final d in ordered) {
-      groups.putIfAbsent(languageCode(d.frontLang), () => []).add(d);
+      // The whole tag: British and American decks are two languages to the
+      // person studying them, and Shahmukhi is not Gurmukhi.
+      groups.putIfAbsent(d.frontLang, () => []).add(d);
     }
     return SliverMainAxisGroup(
       slivers: [

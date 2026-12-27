@@ -1,15 +1,15 @@
 branch,en,ar,sv,da,nb,ca,ro
 home.electronics,earbuds,سماعات أذن,hörsnäckor,,,,
 home.electronics,fitness tracker,متتبع اللياقة,aktivitetsarmband,aktivitetsmåler,,,
-home.electronics,game controller,ذراع ألعاب,handkontroll,controller,,,joystick
+home.electronics,game controller,ذراع ألعاب,handkontroll,controller,,,controler de jocuri
 home.electronics,laptop bag,حقيبة لابتوب,datorväska,computertaske,,,
 home.electronics,memory card,بطاقة ذاكرة,minneskort,hukommelseskort,,,
-home.electronics,phone case,غطاء الهاتف,mobilskal,mobilcover,,,husă
-home.electronics,sim card,شريحة هاتف,simkort,simkort,,,cartelă
+home.electronics,phone case,غطاء الهاتف,mobilskal,mobilcover,,,husă de telefon
+home.electronics,sim card,شريحة هاتف,simkort,simkort,,,cartelă SIM
 home.electronics,smart speaker,مكبر صوت ذكي,smarthögtalare,smarthøjttaler,,,
-home.electronics,solar panel,لوح شمسي,solpanel,solpanel,,,panou
-home.electronics,video game,لعبة فيديو,datorspel,computerspil,,,joc
-home.electronics,wireless mouse,فأرة لاسلكية,trådlös,trådløs,,,
+home.electronics,solar panel,لوح شمسي,solpanel,solpanel,,,panou solar
+home.electronics,video game,لعبة فيديو,datorspel,computerspil,,,joc video
+home.electronics,wireless mouse,فأرة لاسلكية,trådlös mus,trådløs mus,,,
 home.furniture,bean bag,مقعد كيس,sittsäck,sækkestol,,,puf
 home.furniture,computer chair,كرسي كمبيوتر,,,,,
 home.furniture,dining chair,كرسي طعام,matstol,spisestol,,,
@@ -18,21 +18,21 @@ home.furniture,rocking chair,كرسي هزاز,gungstol,gyngestol,,,
 home.furniture,sofa set,طقم كنب,soffgrupp,sofagruppe,,,
 home.furniture,study table,طاولة دراسة,,,,,
 home.furniture,tv stand,حامل تلفاز,tv-bänk,tv-bord,,,
-home.garden_clean,backyard,فناء خلفي,bakgård,baggård,,pati,curte
+home.garden_clean,backyard,فناء خلفي,bakgård,baggård,,pati,curte din spate
 home.garden_clean,bird feeder,مغذي طيور,fågelmatare,foderbræt,,,
-home.garden_clean,birdhouse,بيت طيور,fågelholk,fuglekasse,fuglekasse,niu,cuib
-home.garden_clean,cobweb,خيط العنكبوت,spindelväv,spindelvæv,,,pânză
+home.garden_clean,birdhouse,بيت طيور,fågelholk,fuglekasse,fuglekasse,caseta per a ocells,căsuță pentru păsări
+home.garden_clean,cobweb,خيط العنكبوت,spindelväv,spindelvæv,,,pânză de păianjen
 home.garden_clean,dust,غبار,damm,støv,,,praf
 home.garden_clean,floor cleaner,منظف أرضيات,golvrengöring,gulvrens,,,
 home.garden_clean,flower bed,حوض زهور,blomsterrabatt,blomsterbed,,,
-home.garden_clean,kennel,بيت كلب,hundgård,hundegård,,gosseria,cușcă
+home.garden_clean,kennel,بيت كلب,hundgård,hundegård,,gosseria,cușcă de câine
 home.garden_clean,seedling,شتلة,planta,kimplante,,,răsad
-home.garden_clean,sprinkler,رشاش,sprinkler,sprinkler,,,aspersor
+home.garden_clean,sprinkler,رشاش ماء,sprinkler,sprinkler,,,aspersor
 home.garden_clean,sweeping,كنس,sopning,fejning,,,măturat
 home.house_rooms,acorn,بلوطة,ekollon,,,,ghindă
 home.house_rooms,antenna,هوائي,antenn,,,,antenă
 home.house_rooms,basin,حوض,handfat,vask,,pica,lavoar
-home.house_rooms,bookmark,فاصل كتاب,bokmärke,,,punt,semn
+home.house_rooms,bookmark,فاصل كتاب,bokmärke,,,punt de llibre,semn de carte
 home.house_rooms,buckle,إبزيم,spänne,,,,cataramă
 home.house_rooms,cabin,كوخ,stuga,,,,cabană
 home.house_rooms,canvas,قماش الرسم,duk,,,,pânză
@@ -43,25 +43,25 @@ home.house_rooms,funnel,قمع,tratt,,,,pâlnie
 home.house_rooms,furnace,فرن صهر,ugn,,,,cuptor
 home.house_rooms,gutter,مزراب,hängränna,tagrende,,canaló,jgheab
 home.house_rooms,hammock,أرجوحة شبكية,hängmatta,,,,hamac
-home.house_rooms,hook,خطاف,krok,,,,cui
+home.house_rooms,hook,خطاف,krok,,,,cârlig
 home.house_rooms,hut,كوخ صغير,koja,,,,colibă
 home.house_rooms,ink,حبر,bläck,,,,cerneală
 home.house_rooms,knot,عقدة,knut,,,,nod
-home.house_rooms,landlord,مالك العقار,hyresvärd,,,,proprietar
+home.house_rooms,landlord,مالك العقار,hyresvärd,,,,proprietar de imobil
 home.house_rooms,lift,مصعد,hiss,elevator,,,lift
 home.house_rooms,lobby,ردهة,lobby,lobby,,,
-home.house_rooms,mailbox,صندوق البريد,brevlåda,,,,cutie
+home.house_rooms,mailbox,صندوق البريد,brevlåda,,,,cutie poștală
 home.house_rooms,mat,حصيرة,matta,måtte,,estora,covoraș
 home.house_rooms,pail,دلو صغير,hink,spand,,galleda,găleată
 home.house_rooms,pebble,حصاة,kiselsten,,,,pietricică
 home.house_rooms,pillar,عمود,pelare,søjle,,pilar,stâlp
-home.house_rooms,playroom,غرفة ألعاب,lekrum,legerum,,,cameră
+home.house_rooms,playroom,غرفة ألعاب,lekrum,legerum,,,cameră de joacă
 home.house_rooms,rack,رف معدني,ställ,stativ,,prestatge,suport
 home.house_rooms,rooftop,سطح المنزل,hustak,,,,
 home.house_rooms,sack,كيس كبير,säck,,,,sac
 home.house_rooms,saddle,سرج,sadel,,,,șa
 home.house_rooms,shelter,مأوى,skydd,ly,,refugi,adăpost
-home.house_rooms,stairwell,بيت الدرج,trapphus,trappeopgang,,,casa
+home.house_rooms,stairwell,بيت الدرج,trapphus,trappeopgang,,,casa scării
 home.house_rooms,tenant,مستأجر,hyresgäst,,,,chiriaș
 home.house_rooms,threshold,عتبة,tröskel,,,,prag
 home.house_rooms,tile,بلاطة,kakel,,,,gresie
@@ -69,13 +69,13 @@ home.house_rooms,tub,حوض استحمام,balja,,,,
 home.house_rooms,vault,قبو,valv,hvælving,,,boltă
 home.house_rooms,veranda,شرفة مظللة,,,,,verandă
 home.house_rooms,whistle,صفارة,visselpipa,,,,fluier
-home.kitchen,casserole dish,طبق كاسرول,ugnsform,ildfast,,,
-home.kitchen,compost bin,حاوية سماد,kompost,kompostbeholder,,,
+home.kitchen,casserole dish,طبق كاسرول,ugnsform,ildfast fad,,,
+home.kitchen,compost bin,حاوية سماد,kompostbehållare,kompostbeholder,,,
 home.kitchen,espresso machine,آلة إسبريسو,espressomaskin,espressomaskine,,,
 home.kitchen,kitchen cabinet,خزانة مطبخ,köksskåp,,,,
 home.kitchen,kitchen counter,رخامية المطبخ,bänkskiva,køkkenbord,,,
-home.kitchen,kitchen timer,مؤقت المطبخ,äggklocka,køkkenur,,,cronometru
-home.kitchen,measuring spoon,ملعقة قياس,måttsked,måleske,,,lingură
+home.kitchen,kitchen timer,مؤقت المطبخ,äggklocka,køkkenur,,,cronometru de bucătărie
+home.kitchen,measuring spoon,ملعقة قياس,måttsked,måleske,,,lingură de măsurat
 home.kitchen,muffin tin,قالب مافن,muffinsform,muffinform,,,
 home.kitchen,parchment paper,ورق زبدة,bakplåtspapper,bagepapir,,,
 home.kitchen,pastry brush,فرشاة معجنات,bakpensel,konditorpensel,,,
@@ -84,9 +84,9 @@ home.kitchen,roasting pan,صينية تحميص,,bradepande,,,
 home.kitchen,serving dish,طبق تقديم,serveringsfat,serveringsfad,,,
 home.kitchen,slotted spoon,ملعقة مثقبة,hålslev,hulske,,,
 home.kitchen,spice rack,رف التوابل,kryddhylla,krydderihylde,,,
-home.kitchen,stand mixer,عجان كهربائي,köksmaskin,køkkenmaskine,,,
+home.kitchen,stand mixer,عجان كهربائي,köksassistent,røremaskine,,,
 home.kitchen,storage container,وعاء تخزين,förvaringsbox,opbevaringsboks,,,
-home.kitchen,waffle iron,صانعة وافل,våffeljärn,vaffeljern,,,vafe
+home.kitchen,waffle iron,صانعة وافل,våffeljärn,vaffeljern,,,aparat de vafe
 home.living,air freshener,معطر جو,luftfräschare,luftfrisker,,,
 home.living,bookcase,مكتبة,bokhylla,,,,
 home.living,coaster,قاعدة كوب,glasunderlägg,glasbrik,,,
@@ -95,9 +95,9 @@ home.living,floor mat,حصيرة أرضية,golvmatta,gulvmåtte,,,
 home.living,indoor plant,نبات داخلي,krukväxt,stueplante,,,
 home.living,magazine rack,حامل مجلات,tidningsställ,magasinholder,,,
 home.living,power outlet,مقبس كهربائي,vägguttag,stikkontakt,,,
-home.living,recliner,كرسي استرخاء,fåtölj,lænestol,,,
+home.living,recliner,كرسي استرخاء,vilfåtölj,hvilestol,,,
 home.living,sofa cover,غطاء أريكة,sofföverdrag,sofabetræk,,,
-home.tools_repair,adhesive tape,شريط لاصق,tejp,,,,bandă
+home.tools_repair,adhesive tape,شريط لاصق,tejp,,,,bandă adezivă
 home.tools_repair,anvil,سندان,städ,ambolt,,enclusa,nicovală
 home.tools_repair,axle,محور العجلة,axel,aksel,,eix,osie
 home.tools_repair,beam,عارضة,balk,bjælke,,biga,grindă
@@ -108,10 +108,10 @@ home.tools_repair,cord,حبل رفيع,sladd,snor,,cordill,șnur
 home.tools_repair,crowbar,عتلة,kofot,koben,,palanca,
 home.tools_repair,filter,مرشح,filter,filter,,filtre,filtru
 home.tools_repair,gauge,مقياس,mätare,måler,,mesurador,manometru
-home.tools_repair,hacksaw,منشار معادن,bågfil,bue,,,ferăstrău
+home.tools_repair,hacksaw,منشار معادن,bågfil,buesav,,,ferăstrău pentru metal
 home.tools_repair,knob,مقبض,knopp,knop,,,buton
-home.tools_repair,lever,رافعة,spak,håndtag,,,pârghie
-home.tools_repair,loom,نول,vävstol,væv,,teler,război
+home.tools_repair,lever,رافعة,spak,løftestang,,,pârghie
+home.tools_repair,loom,نول,vävstol,væv,,teler,război de țesut
 home.tools_repair,mallet,مطرقة خشبية,klubba,,,mall,
 home.tools_repair,mortar,هاون,mortel,mørtel,,,mortar
 home.tools_repair,net,شبكة,nät,net,,xarxa,plasă
@@ -124,7 +124,7 @@ home.tools_repair,reel,بكرة,rulle,rulle,,bobina,bobină
 home.tools_repair,rivet,مسمار برشام,nit,nitte,,reblò,nit
 home.tools_repair,rod,قضيب,stav,,,vareta,tijă
 home.tools_repair,roller,أسطوانة طلاء,,,,corró,rolă
-home.tools_repair,safety goggles,نظارات واقية,skyddsglasögon,,,,ochelari
+home.tools_repair,safety goggles,نظارات واقية,skyddsglasögon,,,,ochelari de protecție
 home.tools_repair,spade,رفش,,spade,,,
 home.tools_repair,spoke,شعاع العجلة,eker,eger,,radi,spiță
 home.tools_repair,spool,بكرة خيط,,spole,,,mosor
@@ -159,14 +159,14 @@ life.body_health,bleed,نزف,blöda,bløde,blø,sagnar,sângera
 life.body_health,blister,بثرة,blåsa,,,,bășică
 life.body_health,blush,احمر خجلا,rodna,rødme,rødme,ruboritzar,roși
 life.body_health,bronchitis,التهاب الشعب الهوائية,bronkit,bronkitis,,,bronșită
-life.body_health,bruise,كدمة,blåmärke,blåt,,,vânătaie
-life.body_health,callus,مسمار القدم,valk,ligtorn,liktorn,durícia,bătătură
+life.body_health,bruise,كدمة,blåmärke,blåt mærke,,,vânătaie
+life.body_health,callus,ثفن,valk,hård hud,hard hud,durícia,bătătură
 life.body_health,cartilage,غضروف,brosk,,,,cartilaj
 life.body_health,cavity,تجويف,karies,hul,hull,càries,carie
 life.body_health,cerebellum,مخيخ,lillhjärnan,lillehjernen,,cerebel,cerebel
 life.body_health,cholesterol,كوليسترول,kolesterol,kolesterol,,,colesterol
 life.body_health,clinic,عيادة,klinik,klinik,,,clinică
-life.body_health,concussion,ارتجاج,hjärnskakning,hjernerystelse,,,comoție
+life.body_health,concussion,ارتجاج,hjärnskakning,hjernerystelse,,,comoție cerebrală
 life.body_health,cramp,تشنج,kramp,,,,crampă
 life.body_health,dandruff,قشرة الرأس,mjäll,skæl,flass,caspa,mătreață
 life.body_health,dehydration,جفاف,uttorkning,dehydrering,,,deshidratare
@@ -179,18 +179,18 @@ life.body_health,dimple,غمازة,smilgrop,,,,gropiță
 life.body_health,disease,مرض,sjukdom,sygdom,,,boală
 life.body_health,dose,جرعة,dos,dosis,,,doză
 life.body_health,eardrum,طبلة الأذن,trumhinna,trommehinde,trommehinne,timpà,timpan
-life.body_health,earlobe,شحمة الأذن,örsnibb,,,,lobul
+life.body_health,earlobe,شحمة الأذن,örsnibb,,,,lobul urechii
 life.body_health,eczema,إكزيما,eksem,eksem,,,eczemă
 life.body_health,esophagus,مريء,matstrupe,,,,esofag
 life.body_health,eyelid,جفن,ögonlock,øjenlåg,øyelokk,parpella,pleoapă
 life.body_health,fatigue,إرهاق,trötthet,træthed,,,oboseală
 life.body_health,flu,إنفلونزا,influensa,influenza,,,gripă
-life.body_health,footprint,أثر قدم,fotspår,fodspor,fotspor,petjada,urmă
+life.body_health,footprint,أثر قدم,fotspår,fodspor,fotspor,petjada,urmă de picior
 life.body_health,fracture,كسر,fraktur,brud,,,fractură
 life.body_health,freckle,نمش,fräkne,,,,pistrui
 life.body_health,hiccup,حازوقة,hicka,,,,sughiț
 life.body_health,hip,ورك,höft,,,,șold
-life.body_health,immune system,جهاز المناعة,immunförsvar,immunforsvar,,,imunitate
+life.body_health,immune system,جهاز المناعة,immunförsvar,immunforsvar,,,sistem imunitar
 life.body_health,infection,عدوى,infektion,infektion,,,infecție
 life.body_health,inflammation,التهاب,inflammation,betændelse,,,inflamație
 life.body_health,insomnia,أرق,sömnlöshet,søvnløshed,,,insomnie
@@ -214,7 +214,7 @@ life.body_health,physiotherapy,علاج طبيعي,sjukgymnastik,fysioterapi,,,k
 life.body_health,pimple,حبة شباب,finne,bums,kviser,gra,coș
 life.body_health,pneumonia,التهاب رئوي,lunginflammation,lungebetændelse,,,pneumonie
 life.body_health,rehabilitation,إعادة تأهيل,rehabilitering,genoptræning,,,reabilitare
-life.body_health,scalp,فروة الرأس,hårbotten,hovedbund,hodebunn,cuir,scalp
+life.body_health,scalp,فروة الرأس,hårbotten,hovedbund,hodebunn,cuir cabellut,scalp
 life.body_health,scar,ندبة,ärr,,,,cicatrice
 life.body_health,snore,شخر,snarka,snorke,snorke,roncar,sforăi
 life.body_health,spit,بصق,spotta,spytte,,escopir,scuipa
@@ -223,10 +223,10 @@ life.body_health,symptom,عَرَض,symtom,symptom,,,simptom
 life.body_health,tonsil,لوزة,halsmandel,,,,amigdală
 life.body_health,urine,بول,urin,urin,urin,orina,urină
 life.body_health,vaccine,لقاح,vaccin,vaccine,,,vaccin
-life.body_health,wink,غمز,blinka,blinke,blunke,picar,clipi
+life.body_health,wink,غمز,blinka med ena ögat,blinke med det ene øje,blunke,picar l'ullet,a face cu ochiul
 life.body_health,womb,رحم,livmoder,livmoder,livmor,úter,uter
 life.clothing,abaya,عباءة,abaya,abaya,abaya,abaya,abaya
-life.clothing,activewear,ملابس رياضية,träningskläder,,,,echipament
+life.clothing,activewear,ملابس رياضية,träningskläder,,,,îmbrăcăminte sport
 life.clothing,attire,زي,klädsel,påklædning,,vestimenta,ținută
 life.clothing,beanie,قبعة صوفية,mössa,hue,,,căciulă
 life.clothing,beret,قبعة بيريه,basker,baret,beret,boina,beretă
@@ -234,14 +234,14 @@ life.clothing,blouse,بلوزة,blus,bluse,bluse,brusa,bluză
 life.clothing,coveralls,بدلة عمل,,kedeldragt,,granota,
 life.clothing,denim,جينز قماش,denim,denim,denim,texà,denim
 life.clothing,dungarees,بنطال بصدرية,snickarbyxor,,,,
-life.clothing,earmuffs,واقيات الأذن,öronskydd,ørevarmere,ørevarmere,orelleres,urechi
+life.clothing,earmuffs,واقيات الأذن,öronskydd,ørevarmere,ørevarmere,orelleres,apărătoare de urechi
 life.clothing,flipflops,شبشب,flipflops,klipklapper,flipflops,xancles,
 life.clothing,gown,ثوب سهرة,,,,,
 life.clothing,handbag,حقيبة يد,handväska,håndtaske,,,geantă
 life.clothing,headwear,أغطية الرأس,huvudbonad,hovedbeklædning,,capell,pălărie
 life.clothing,jersey,قميص رياضي,,trøje,,,jerseu
-life.clothing,kilt,تنورة اسكتلندية,kilt,kilt,kilt,quilt,kilt
-life.clothing,knitwear,ملابس صوفية,stickat,strikvarer,,punt,tricotaje
+life.clothing,kilt,تنورة اسكتلندية,kilt,kilt,kilt,kilt,kilt
+life.clothing,knitwear,ملابس صوفية,stickat,strikvarer,,roba de punt,tricotaje
 life.clothing,kurta,كورتا,kurta,kurta,kurta,kurta,kurta
 life.clothing,lace,دانتيل,spets,blonde,blonde,puntes,dantelă
 life.clothing,leggings,ليغنز,leggings,leggings,leggings,malles,jambiere
@@ -262,13 +262,13 @@ life.clothing,tights,جوارب طويلة,strumpbyxor,strømpebukser,strømpebu
 life.clothing,track pants,بنطال رياضي,träningsbyxor,træningsbukser,treningsbukser,,
 life.clothing,velvet,مخمل,sammet,fløjl,fløyel,vellut,catifea
 life.cooking_methods,blend,يخلط,,,,,amesteca
-life.cooking_methods,brew,خمّر الشاي,brygga,brygge,brygge,infusionar,prepara
+life.cooking_methods,brew,حضّر الشاي,brygga,brygge,brygge,infusionar,a infuza
 life.cooking_methods,defrost,يذيب الثلج,tina,,,,dezgheța
 life.cooking_methods,fill,يحشو,fylla,,,,umple
 life.cooking_methods,grate,يبشر,riva,,,,rade
 life.cooking_methods,grind,يطحن,mala,,,,măcina
-life.cooking_methods,saute,يقلي بسرعة,fräsa,sautere,sautere,saltar,călți
-life.cooking_methods,simmer,يغلي ببطء,,,,,fierbe
+life.cooking_methods,saute,يقلي بسرعة,fräsa,sautere,sautere,saltar,a căli
+life.cooking_methods,simmer,يغلي ببطء,,,,,a fierbe la foc mic
 life.cooking_methods,soak,ينقع,blötlägga,,,,înmuia
 life.cooking_methods,spread,يدهن,breda,,,,întinde
 life.cooking_methods,squeeze,يعصر,krama,,,,strânge
@@ -276,19 +276,19 @@ life.cooking_methods,strain,يصفي,sila,,,,strecura
 life.daily_routine,allocate,تخصيص,tilldela,,,,aloca
 life.daily_routine,doze,غفوة,blunda,døse,,becar,aipi
 life.daily_routine,hydrate,ترطيب,återfukta,hydrere,,hidratar,hidrata
-life.daily_routine,oversleep,الإفراط في النوم,försova,,,,adormi
+life.daily_routine,oversleep,الإفراط في النوم,försova,,,,a dormi prea mult
 life.daily_routine,reset,إعادة ضبط,återställa,,,,reseta
 life.daily_routine,sanitize,تعقيم,desinficera,,,,igieniza
-life.daily_routine,sluggish,خامل,tröglös,,,,
+life.daily_routine,sluggish,خامل,trög,,,,
 life.daily_routine,snooze,غفوة,slumra,,,dormitar,dormita
-life.daily_routine,unwind,استرخاء,koppla,,,relaxar,relaxa
+life.daily_routine,unwind,استرخاء,koppla av,,,relaxar,relaxa
 life.daily_routine,warm-up,إحماء,uppvärmning,,,,încălzire
-life.dairy_bakery,bagel,بيغل,bagel,bagel,bagel,bagel,covrig
+life.dairy_bakery,bagel,بيغل,bagel,bagel,bagel,bagel,bagel
 life.dairy_bakery,bread roll,خبز صغير,småbröd,rundstykke,,,
 life.dairy_bakery,brown bread,خبز أسمر,brunbröd,rugbrød,,,
 life.dairy_bakery,cheddar,شيدر,cheddar,,,,cheddar
-life.dairy_bakery,cheese slice,شريحة جبن,ostskiva,ostehøvl,,,felie
-life.dairy_bakery,condensed milk,حليب مكثف,kondenserad,kondenseret,,,condensat
+life.dairy_bakery,cheese slice,شريحة جبن,ostskiva,osteskive,,,felie de brânză
+life.dairy_bakery,condensed milk,حليب مكثف,kondenserad mjölk,kondenseret mælk,,,lapte condensat
 life.dairy_bakery,cottage cheese,جبن قريش,keso,hytteost,,,
 life.dairy_bakery,cupcake,كعكة صغيرة,cupcake,cupcake,,,
 life.dairy_bakery,fresh cream,قشدة طازجة,,,,,
@@ -296,9 +296,9 @@ life.dairy_bakery,lassi,لبن مخيض,lassi,lassi,lassi,lassi,lassi
 life.dairy_bakery,mozzarella,موزاريلا,mozzarella,,,,mozzarella
 life.dairy_bakery,pastry,معجنات,bakverk,wienerbrød,,,patiserie
 life.dairy_bakery,pita bread,خبز عربي,pitabröd,pitabrød,,,
-life.dairy_bakery,powdered milk,حليب مجفف,mjölkpulver,mælkepulver,,,lapte
+life.dairy_bakery,powdered milk,حليب مجفف,mjölkpulver,mælkepulver,,,lapte praf
 life.dairy_bakery,scone,سكون,scones,scones,scones,scone,scone
-life.dairy_bakery,sour cream,قشدة حامضة,gräddfil,creme,,,
+life.dairy_bakery,sour cream,قشدة حامضة,gräddfil,creme fraiche,,,
 life.dairy_bakery,sourdough,عجين مخمر,surdeg,,,,
 life.drinks,cocoa,كاكاو,kakao,kakao,kakao,cacau,cacao
 life.drinks,cold water,ماء بارد,kallvatten,,,,
@@ -311,7 +311,7 @@ life.drinks,iced tea,شاي مثلج,iste,,,,
 life.drinks,instant coffee,قهوة سريعة,snabbkaffe,,,,nes
 life.drinks,lemon water,ماء بالليمون,citronvatten,citronvand,sitronvann,,
 life.drinks,milk tea,شاي بالحليب,mjölkte,mælkete,melkete,,
-life.drinks,tea bag,كيس شاي,tepåse,tepose,tepose,,plic
+life.drinks,tea bag,كيس شاي,tepåse,tepose,tepose,,plic de ceai
 life.drinks,warm water,ماء دافئ,varmvatten,,,,
 life.family_traits,wise,حكيم,klok,,,,
 life.feelings,ambition,طموح,ambition,,,,ambiție
@@ -319,7 +319,7 @@ life.feelings,anxiety,قلق,ångest,,,ansietat,anxietate
 life.feelings,awe,رهبة,vördnad,ærefrygt,ærefrykt,admiració,uimire
 life.feelings,bliss,نعيم,sällhet,lyksalighed,salighet,felicitat,beatitudine
 life.feelings,boredom,ملل,tristess,,,,plictiseală
-life.feelings,chuckle,ضحك بخفوت,fnissa,klukke,knegge,riure,chicoti
+life.feelings,chuckle,ضحك بخفوت,fnissa,klukke,knegge,riure fluixet,chicoti
 life.feelings,confusion,ارتباك,förvirring,forvirring,forvirring,confusió,confuzie
 life.feelings,curiosity,فضول,nyfikenhet,,,,curiozitate
 life.feelings,delight,بهجة,förtjusning,glæde,fryd,delit,încântare
@@ -333,9 +333,9 @@ life.feelings,empathy,تعاطف,empati,,,,empatie
 life.feelings,envy,حسد,avund,,,,invidie
 life.feelings,frown,عبس,rynka,rynke,rynke,arrufar,încrunta
 life.feelings,fury,غضب شديد,raseri,raseri,raseri,fúria,furie
-life.feelings,giggle,قهقه,fnittra,fnise,fnise,,
+life.feelings,giggle,ضحك بخفوت,fnittra,fnise,fnise,,
 life.feelings,gloom,كآبة,dysterhet,dysterhed,dysterhet,tristesa,tristețe
-life.feelings,grief,حزن عميق,sorg,sorg,sorg,dol,durere
+life.feelings,grief,حزن عميق,sorg,sorg,sorg,dol,jale
 life.feelings,grin,ابتسامة عريضة,flina,grine,flire,somriure,rânji
 life.feelings,groan,أنّ,stöna,stønne,stønne,gemegar,geme
 life.feelings,guilt,ذنب,skuld,skyld,skyld,culpa,vinovăție
@@ -353,8 +353,8 @@ life.feelings,pity,شفقة,medlidande,medlidenhed,medlidenhet,llàstima,
 life.feelings,rage,غيظ,vrede,vrede,,ràbia,mânie
 life.feelings,relief,ارتياح,lättnad,,,,ușurare
 life.feelings,remorse,ندم,ånger,anger,anger,remordiment,remușcare
-life.feelings,scowl,عبوس,sura,surmule,surmule,mirada,încruntare
+life.feelings,scowl,عبوس,sura,surmule,surmule,mirada de desaprovació,încruntare
 life.feelings,shame,خجل,skam,,,,rușine
-life.feelings,sob,نحب,snyfta,hulke,hulke,sanglotar,hohoti
+life.feelings,sob,نحب,snyfta,hulke,hulke,sanglotar,a hohoti de plâns
 life.feelings,sorrow,أسى,,,,dolor,întristare
-life.feelings,sulk,تجهم,tjura,,,emmurriar,mofturi
+life.feelings,sulk,تجهم,tjura,,,emmurriar,a fi bosumflat

@@ -56,6 +56,14 @@ extension _NoteEditorActions on _NoteEditorScreenState {
     await _repo.moveTo(note.id, notebookId: picked.value, projectId: note.projectId);
   }
 
+  /// The same picker the note list offers, because a note is most often
+  /// filed while it is open. The notebook rides along untouched.
+  Future<void> _linkProject(NoteRow note) async {
+    final picked = await pickProject(context, current: note.projectId);
+    if (picked == null) return;
+    await _repo.moveTo(note.id, notebookId: note.notebookId, projectId: picked.value);
+  }
+
   Future<void> _linkTask(List<TaskRow> linked) async {
     final task = await pickTask(context, exclude: {for (final t in linked) t.id});
     if (task == null) return;

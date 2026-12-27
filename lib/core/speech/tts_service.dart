@@ -3,7 +3,13 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 /// Result of a speak request. Text-to-speech is optional: callers show a
 /// message for anything but [ok] and the feature keeps working without it.
-enum TtsResult { ok, unavailable, languageUnavailable, empty }
+///
+/// [stopped] is its own result, not a flavour of [ok]: an utterance cut
+/// short by stop() or a newer request was not heard to the end, and a
+/// graded listening exercise that counted it as heard would grade a
+/// sentence nobody finished speaking. Callers that only announce errors
+/// treat it as silence; callers that unlock a question must not.
+enum TtsResult { ok, stopped, unavailable, languageUnavailable, empty }
 
 /// A voice installed on the device.
 class TtsVoice {
@@ -78,9 +84,8 @@ class PlatformTtsService implements TtsService {
         'await': awaitDone,
       });
       return switch (code) {
-        // "stopped": interrupted by stop() or a newer request; callers that
-        // wait (listen mode) check their own state afterwards.
-        'ok' || 'stopped' => TtsResult.ok,
+        'ok' => TtsResult.ok,
+        'stopped' => TtsResult.stopped,
         'language_unavailable' => TtsResult.languageUnavailable,
         'empty' => TtsResult.empty,
         _ => TtsResult.unavailable,

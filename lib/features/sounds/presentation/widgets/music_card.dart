@@ -59,7 +59,7 @@ class MusicCard extends ConsumerWidget {
                 Slider(
                   key: const Key('soundsMusicVolume'),
                   value: music.volume,
-                  semanticFormatterCallback: (v) => '${(v * 100).round()}%',
+                  semanticFormatterCallback: (v) => context.fmt.percent(v),
                   onChanged: ctrl.setMusicVolume,
                 ),
             ],

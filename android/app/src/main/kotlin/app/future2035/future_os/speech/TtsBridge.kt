@@ -100,9 +100,14 @@ class TtsBridge(private val activity: Activity, messenger: BinaryMessenger) {
             if (tag != null) {
                 val wanted = Locale.forLanguageTag(tag)
                 var lang = engine.setLanguage(wanted)
-                // Fallback within the same language only (es-MX -> es); never another language.
+                // Fallback within the same language only (es-MX -> es); never another language,
+                // and never across a script. A tag that names one (pa-Arab-PK, zh-Hant) is asking
+                // for that writing system: dropping to the base language handed Shahmukhi to a
+                // Gurmukhi voice and called it success. Dart proves the voice before content
+                // speaks, but flashcards and the reader reach this bridge on their own, so the
+                // last guard has to live here.
                 if ((lang == TextToSpeech.LANG_MISSING_DATA || lang == TextToSpeech.LANG_NOT_SUPPORTED) &&
-                    wanted.country.isNotEmpty()) {
+                    wanted.country.isNotEmpty() && wanted.script.isEmpty()) {
                     lang = engine.setLanguage(Locale.forLanguageTag(wanted.language))
                 }
                 if (lang == TextToSpeech.LANG_MISSING_DATA || lang == TextToSpeech.LANG_NOT_SUPPORTED) {

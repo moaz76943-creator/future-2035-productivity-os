@@ -20,7 +20,7 @@ life.body_health,eczema,إكزيما,,eksem,èczema,,eksema
 life.body_health,fatigue,إرهاق,kelelahan,utmattelse,fatiga,únava,pagod
 life.body_health,flu,إنفلونزا,flu,influensa,grip,chrípka,trangkaso
 life.body_health,fracture,كسر,patah tulang,brudd,fractura,,bali
-life.body_health,healthy diet,نظام غذائي صحي,pola makan sehat,sunt kosthold,dieta saludable,zdravá strava,malusog na pagkain
+life.body_health,healthy diet,نظام غذائي صحي,pola makan sehat,sunt kosthold,dieta saludable,zdravá strava,malusog na diyeta
 life.body_health,heart attack,نوبة قلبية,serangan jantung,hjerteinfarkt,infart,srdcový infarkt,atake sa puso
 life.body_health,immune system,جهاز المناعة,sistem imun,immunforsvar,sistema immunitari,imunitný systém,sistemang immune
 life.body_health,infection,عدوى,infeksi,infeksjon,infecció,infekcia,impeksyon
@@ -41,17 +41,17 @@ life.dairy_bakery,cheddar,شيدر,keju cheddar,cheddar,formatge cheddar,,
 life.dairy_bakery,cheese slice,شريحة جبن,keju lembaran,,llesca de formatge,plátok syra,hiwa ng keso
 life.dairy_bakery,condensed milk,حليب مكثف,susu kental,kondensert melk,llet condensada,,
 life.dairy_bakery,cottage cheese,جبن قريش,keju cottage,cottage cheese,,,cottage cheese
-life.dairy_bakery,cupcake,كعكة صغيرة,kue mangkuk,cupcake,cupcake,,cupcake
+life.dairy_bakery,cupcake,كعكة صغيرة,cupcake,cupcake,cupcake,,cupcake
 life.dairy_bakery,fresh cream,قشدة طازجة,krim segar,,nata fresca,čerstvá smotana,sariwang krema
 life.dairy_bakery,mozzarella,موزاريلا,,mozzarella,mozzarella,,
-life.dairy_bakery,pastry,معجنات,kue kering,bakverk,pastisseria,pečivo,pastry
+life.dairy_bakery,pastry,معجنات,pastri,bakverk,pasta,pečivo,pastry
 life.dairy_bakery,pita bread,خبز عربي,roti pita,pitabrød,pa de pita,,pita
 life.dairy_bakery,powdered milk,حليب مجفف,susu bubuk,melkepulver,llet en pols,sušené mlieko,gatas na pulbos
 life.dairy_bakery,sour cream,قشدة حامضة,krim asam,rømme,nata agra,kyslá smotana,maasim na krema
 life.dairy_bakery,sourdough,عجين مخمر,adonan asam,surdeig,massa mare,,
 life.produce,brussels sprout,كرنب بروكسل,,rosenkål,col de Brussel·les,,repolyo ng Brussels
 life.produce,cassava,كسافا,,kassava,iuca,,kamoteng kahoy
-life.produce,corn on the cob,كوز ذرة,jagung bakar,maiskolbe,panotxa,kukuričný klas,mais
+life.produce,corn on the cob,كوز ذرة,jagung bertongkol,maiskolbe,panotxa,kukuričný klas,busal ng mais
 life.produce,dragon fruit,فاكهة التنين,buah naga,,fruita del drac,dračie ovocie,dragon fruit
 life.produce,fruit basket,سلة فواكه,keranjang buah,fruktkurv,cistella de fruita,košík s ovocím,basket ng prutas
 life.produce,jackfruit,جاك فروت,nangka,,jaca,,langka
@@ -61,18 +61,18 @@ life.produce,star fruit,فاكهة النجمة,belimbing,stjernefrukt,carambola
 life.produce,yam,يام,ubi,yams,nyam,jam,ube
 life.restaurant,ambiance,أجواء,suasana,atmosfære,ambient,atmosféra,kapaligiran
 life.restaurant,bland,بلا نكهة,hambar,,insípid,bez chuti,matabang
-life.restaurant,caterer,متعهد حفلات,penyedia katering,,càtering,,
-life.restaurant,condiment,توابل,bumbu pelengkap,krydder,condiment,príchuť,pampalasa
+life.restaurant,caterer,متعهد حفلات,penyedia katering,,empresa de càtering,,
+life.restaurant,condiment,توابل,bumbu pelengkap,krydder,condiment,dochucovadlo,pampalasa
 life.restaurant,culinary,طهوي,kuliner,kulinarisk,culinari,,
 life.restaurant,dessert menu,قائمة الحلويات,menu makanan penutup,,carta de postres,,menu ng panghimagas
 life.restaurant,diner,رواد المطعم,pengunjung restoran,gjest,comensal,hosť,kumakain
 life.restaurant,drinks menu,قائمة المشروبات,menu minuman,,carta de begudes,,menu ng inumin
 life.restaurant,extra spicy,حار جدا,ekstra pedas,ekstra sterk,extra picant,,sobrang maanghang
 life.restaurant,flavorful,لذيذ الطعم,beraroma sedap,smakfull,saborós,,malasa
-life.restaurant,garnish,زينة الطبق,hiasan makanan,pynt,guarnició,ozdoba jedla,palamuti sa pagkain
+life.restaurant,garnish,زينة الطبق,hiasan makanan,garnityr,guarnició,ozdoba jedla,palamuti sa pagkain
 life.restaurant,gourmet,ذواق,,gourmet,gurmet,,
 life.restaurant,hospitality,ضيافة,keramahan,gjestfrihet,hospitalitat,pohostinnosť,pagpapatuloy
-life.restaurant,less salt,ملح أقل,kurang garam,mindre salt,menys sal,menej soli,kaunting asin
+life.restaurant,less salt,ملح أقل,kurang garam,mindre salt,menys sal,menej soli,mas kaunting asin
 life.restaurant,mayonnaise,مايونيز,mayones,majones,maionesa,,
 life.restaurant,no sugar,بدون سكر,tanpa gula,uten sukker,sense sucre,bez cukru,walang asukal
 life.restaurant,omnivore,آكل كل شيء,,altetende,omnívor,,
@@ -80,10 +80,10 @@ life.restaurant,palate,حاسة التذوق,langit-langit mulut,gane,paladar,po
 life.restaurant,reserve a table,حجز طاولة,memesan meja,bestille bord,reservar una taula,rezervovať stôl,
 life.restaurant,seasoning,تتبيلة,bumbu,krydring,,korenie,
 life.restaurant,side dish,طبق جانبي,lauk pendamping,siderett,acompanyament,príloha,kasama sa ulam
-life.restaurant,specialty,تخصص,,spesialitet,especialitat,špecialita,
+life.restaurant,specialty,طبق خاص بالمطعم,,spesialitet,especialitat,špecialita,
 life.restaurant,vegetarian dish,طبق نباتي,hidangan vegetarian,vegetarrett,plat vegetarià,vegetariánske jedlo,pagkaing vegetarian
 life.restaurant,window table,طاولة بجانب النافذة,meja dekat jendela,vindusbord,,stôl pri okne,
-study.business,boss,رئيس,bos,,cap,šéf,amo
+study.business,boss,رئيس العمل,bos,,cap,šéf,amo
 study.business,branch office,فرع,kantor cabang,,sucursal,pobočka,sangay na opisina
 study.business,business card,بطاقة عمل,kartu nama,visittkort,targeta de visita,vizitka,business card
 study.business,competitor,منافس,pesaing,konkurrent,competidor,konkurent,katunggali
@@ -98,8 +98,8 @@ study.business,vacancy,وظيفة شاغرة,lowongan,ledig stilling,vacant,voľ
 study.business,work schedule,جدول العمل,jadwal kerja,arbeidsplan,horari de treball,pracovný rozvrh,iskedyul sa trabaho
 world.professions,actor,ممثل,aktor,skuespiller,actor,herec,aktor
 world.professions,architect,مهندس معماري,arsitek,arkitekt,arquitecte,architekt,arkitekto
-world.professions,barber,حلاق,tukang cukur,frisør,barber,holič,barbero
-world.professions,clerk,موظف,juru tulis,kontorist,oficinista,úradník,
+world.professions,barber,حلاق,tukang cukur,herrefrisør,barber,holič,barbero
+world.professions,clerk,موظف مكتبي,juru tulis,kontorist,oficinista,úradník,
 world.professions,designer,مصمم,desainer,designer,dissenyador,dizajnér,taga-disenyo
 world.professions,fisherman,صياد,nelayan,fisker,pescador,rybár,mangingisda
 world.professions,labourer,عامل,buruh,arbeider,obrer,robotník,manggagawa

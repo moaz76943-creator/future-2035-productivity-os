@@ -36,7 +36,7 @@ I would like a small portion=Aș dori o porție mică|Kis adagot kérek|Haluaisi
 do you have a children menu=Aveți meniu pentru copii|Van gyerekmenüjük|Onko teillä lastenlistaa|Έχετε παιδικό μενού|Имате ли детско меню|Har I en børnemenu""",
  'eat_diet': """I do not eat fish=Nu mănânc pește|Nem eszem halat|En syö kalaa|Δεν τρώω ψάρι|Не ям риба|Jeg spiser ikke fisk
 is it gluten free=Este fără gluten|Gluténmentes|Onko tämä gluteeniton|Είναι χωρίς γλουτένη|Без глутен ли е|Er det glutenfrit""",
- 'eat_bill': """could we have the bill=Putem avea nota de plată|Kérhetnénk a számlát|Voimmeko saada laskun|Μπορούμε να έχουμε τον λογαριασμό|Може ли сметката|Må vi få regningen""",
+ 'eat_bill': """could we have the bill=Putem avea nota de plată|Kérhetnénk a számlát|Voimmeko saada laskun|Μπορείτε να μας φέρετε τον λογαριασμό|Може ли сметката|Må vi få regningen""",
  'pain': """my back hurts=Mă doare spatele|Fáj a hátam|Selkääni sattuu|Πονάει η πλάτη μου|Боли ме гърбът|Jeg har ondt i ryggen
 my throat is sore=Mă doare gâtul|Fáj a torkom|Kurkkuani särkee|Πονάει ο λαιμός μου|Боли ме гърлото|Jeg har ondt i halsen
 my leg hurts=Mă doare piciorul|Fáj a lábam|Jalkaani sattuu|Πονάει το πόδι μου|Боли ме кракът|Jeg har ondt i benet""",
@@ -75,5 +75,5 @@ please close the door=Închide ușa, te rog|Kérlek, csukd be az ajtót|Sulje ov
 I read before bed=Citesc înainte de culcare|Lefekvés előtt olvasok|Luen ennen nukkumaanmenoa|Διαβάζω πριν κοιμηθώ|Чета преди лягане|Jeg læser før sengetid""",
  'smalltalk': """how was your day=Cum a fost ziua ta|Milyen volt a napod|Millainen päiväsi oli|Πώς ήταν η μέρα σου|Как мина денят ти|Hvordan har din dag været
 what do you think of this city=Ce părere ai despre acest oraș|Mit gondolsz erről a városról|Mitä pidät tästä kaupungista|Τι σκέφτεσαι για αυτή την πόλη|Какво мислиш за този град|Hvad synes du om denne by
-do you like it here=Îți place aici|Tetszik itt|Pidätkö täällä olosta|Σου αρέσει εδώ|Харесва ли ти тук|Kan du lide dig her""",
+do you like it here=Îți place aici|Tetszik itt|Pidätkö täällä olosta|Σου αρέσει εδώ|Харесва ли ти тук|Kan du lide at være her""",
 }

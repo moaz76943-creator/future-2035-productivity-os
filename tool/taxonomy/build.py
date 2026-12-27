@@ -96,7 +96,8 @@ def main():
         defaults.setdefault(b, sec)
     json.dump({'version': 2, 'defaults': defaults, 'split': split,
                'oldSections': json.load(open(f'{HERE}/legacy_sections.json')),
-               'leaves': {**{l: sec for l, (_, sec) in sorted(leaves.items()) if l != sec}, **RETIRED}},
+               'leaves': {**{l: sec for l, (_, sec) in sorted(leaves.items()) if l != sec}, **RETIRED},
+               'retired': RETIRED},
               open(f'{HERE}/alias.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'), sort_keys=True)
     sizes = sorted(len(v) for v in count.values())
     print(f'groups {len(groups)} sections {sum(len(g["sections"]) for g in groups)}; '

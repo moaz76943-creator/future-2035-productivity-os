@@ -11,7 +11,7 @@ import 'package:http/testing.dart';
 
 void main() {
   test('catalog identity survives storage without a visible extra field', () {
-    final value = CardExtras(const {}, 'world.wild_animals.bat');
+    final value = const CardExtras({}, 'world.wild_animals.bat');
     expect(value.isEmpty, isTrue);
     expect(
       CardExtras.decode(value.encode()).conceptKey,

@@ -95,6 +95,37 @@ void main() {
     expect(pairedKeys(a, b), {'x.y.2'});
   });
 
+  test('written pronunciation is stripped before the pack is saved', () async {
+    const dirty =
+        '{"names":{"a":"A"},"items":{"a.b.x":"one"},'
+        '"pron":{"a.b.x":"/w/"},"IPA":{"a.b.x":"w"}}';
+    final source = packs(MockClient((_) async => http.Response(dirty, 200)));
+    addTearDown(source.close);
+    expect((await source.load('km')).items['a.b.x'], 'one');
+    final saved = File('${dir.path}/word_packs/km.json').readAsStringSync();
+    expect(saved.contains('pron'), isFalse);
+    expect(saved.contains('IPA'), isFalse);
+  });
+
+  test('a saved pack from before the guard is cleaned on first read', () async {
+    final f = File('${dir.path}/word_packs/km.json')..parent.createSync(recursive: true);
+    f.writeAsStringSync('{"items":[{"id":"x","target":"one","pron":"/w/"}],"pron":{"x":"/w/"}}');
+    final source = packs(MockClient((_) async => http.Response('', 500)));
+    addTearDown(source.close);
+    expect((await source.load('km')).items.values, contains('one'));
+    expect(f.readAsStringSync().contains('pron'), isFalse);
+  });
+
+  test('a clean pack is saved byte for byte, pronoun and all', () async {
+    // Spacing, key order and 1.50 would all change if the guard re-encoded
+    // packs it had nothing to strip from.
+    const clean = '{  "items" : { "a.b.x" : "pronoun" }, "names":{"a":"A"}, "n":1.50 }  ';
+    final source = packs(MockClient((_) async => http.Response(clean, 200)));
+    addTearDown(source.close);
+    expect((await source.load('de')).items['a.b.x'], 'pronoun');
+    expect(File('${dir.path}/word_packs/de.json').readAsStringSync(), clean);
+  });
+
   test('shared concept levels replace position levels for CEFR packs', () {
     final pack = WordPack.parse('{"items":{"a.b.x":"one","a.b.y":"two"}}');
     final shared = pack.withSharedLevels({'a.b.y': 'B2'});

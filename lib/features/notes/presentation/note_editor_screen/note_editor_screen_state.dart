@@ -228,6 +228,8 @@ class _NoteEditorScreenState extends ConsumerState<NoteEditorScreen> with Widget
                     await _showConnections(note.title);
                   case 'move':
                     await _moveNotebook(note);
+                  case 'project':
+                    await _linkProject(note);
                   case 'share':
                     await shareNotes(context, '${_title.text}\n\n${_body.text}');
                   case 'file':
@@ -248,6 +250,11 @@ class _NoteEditorScreenState extends ConsumerState<NoteEditorScreen> with Widget
                   child: Text(l10n.noteConnections),
                 ),
                 PopupMenuItem(value: 'move', child: Text(l10n.noteMoveTo)),
+                PopupMenuItem(
+                  key: const Key('noteProjectItem'),
+                  value: 'project',
+                  child: Text(l10n.noteLinkProject),
+                ),
                 PopupMenuItem(value: 'share', child: Text(l10n.actionShare)),
                 PopupMenuItem(value: 'file', child: Text(l10n.transferTitle)),
                 PopupMenuItem(

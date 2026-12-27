@@ -1,15 +1,15 @@
 branch,en,ar,es,fr,de,it,pt,nl
-life.food_drink,hotdog,هوت دوغ,,hotdog,Hotdog,hotdog,cachorro,hotdog
+life.food_drink,hotdog,هوت دوغ,,hotdog,Hotdog,hotdog,cachorro-quente,hotdog
 life.meat_fish,broiler,دجاج لحم,,,Broiler,broiler,,braadkuiken
-life.meat_fish,meatloaf,رغيف لحم,,pain,Hackbraten,polpettone,bolo,gehaktbrood
+life.meat_fish,meatloaf,رغيف لحم,,pain de viande,Hackbraten,polpettone,bolo de carne,gehaktbrood
 life.restaurant,flavorful,لذيذ الطعم,sabroso,savoureux,schmackhaft,saporito,saboroso,smaakvol
 life.dairy_bakery,lassi,لبن مخيض,lassi,lassi,Lassi,lassi,lassi,lassi
 life.clothing,kurta,كورتا,kurta,kurta,Kurta,kurta,kurta,
 life.clothing,thobe,ثوب,,,,,,thobe
-life.spices_grains,jaggery,دبس السكر,,,,,,
+life.spices_grains,jaggery,سكر قصب غير مكرر,,,,,,
 life.sweets_snacks,halwa,حلوى,halva,halva,Halva,,halva,halva
-life.kids_play,sandcastle,قلعة رملية,,château,Sandburg,castello,castelo,zandkasteel
-world.environment,wavelength,طول موجي,longitud,longueur,Wellenlänge,lunghezza,comprimento,golflengte
+life.kids_play,sandcastle,قلعة رملية,,château de sable,Sandburg,castello di sabbia,castelo de areia,zandkasteel
+world.environment,wavelength,طول موجي,longitud de onda,longueur d'onde,Wellenlänge,lunghezza d'onda,comprimento de onda,golflengte
 world.farm_animals,hen,دجاجة,gallina,poule,,gallina,galinha,
 world.farm_animals,ewe,نعجة,oveja,,,pecora,,
 world.geography,valley floor,قاع الوادي,,,Talboden,fondovalle,,dalbodem
@@ -20,7 +20,7 @@ world.plants_trees,banyan,بانيان,baniano,banian,Banyan,banyan,baniano,bany
 world.plants_trees,peepal,تين مقدس,,,,,pipal,
 world.sports_fitness,kabaddi,كابادي,kabaddi,,Kabaddi,,kabaddi,
 world.water_sea,whirlpool,دوامة ماء,remolino,tourbillon,,,redemoinho,
-world.workplace_tools,ledger,دفتر حسابات,,,,,livro,
+world.workplace_tools,ledger,دفتر حسابات,,,,,livro-razão,
 common.ideas,boundary,حد,,,,,,
 common.ideas,trend,اتجاه عام,,,,,,
 common.objects,picnic,نزهة,,pique-nique,,,,
@@ -31,15 +31,15 @@ home.house_rooms,mailbox,صندوق البريد,,,,,,
 home.tools_repair,keychain,ميدالية مفاتيح,,porte-clés,,,,
 home.tools_repair,rod,قضيب,,,,,haste,
 home.tools_repair,spool,بكرة خيط,,,,,,
-life.clothing,earmuffs,واقيات الأذن,,cache-oreilles,,,protetores,
-life.feelings,giggle,قهقه,,,,,,
+life.clothing,earmuffs,واقيات الأذن,,cache-oreilles,,,protetores de ouvido,
+life.feelings,giggle,ضحك بخفوت,,,,,,
 life.feelings,moan,أنين,,gémissement,,,,
 life.feelings,pity,شفقة,,,,,,
 life.hobbies,firework,ألعاب نارية,,,,,,
 life.hobbies,fireworks,ألعاب نارية,,,,,,
 life.hobbies,scoreboard,لوحة النتائج,,,,,,
 life.kids_play,snowman,رجل ثلج,,,,,,
-life.shopping,barcode,رمز شريطي,,code-barres,,,código,
+life.shopping,barcode,رمز شريطي,,code-barres,,,código de barras,
 study.adjectives,clumsy,أخرق,,,,,,
 study.adjectives,valuable,قيم,,,,,,
 study.computing,firewall,جدار ناري,,pare-feu,,,,
@@ -54,15 +54,15 @@ study.verbs_daily,collapse,ينهار,,s'effondrer,,,,
 study.verbs_daily,crash,تحطم,,s'écraser,,,,
 study.verbs_daily,enable,يمكّن,,activer,,abilitare,,inschakelen
 study.verbs_daily,fade,يتلاشى,,faner,,,,
-study.verbs_daily,glare,رمق بغضب,,,,,,schitteren
+study.verbs_daily,glare,رمق بغضب,,,,,,boos kijken
 study.verbs_daily,intend,نوى,,,,,,
 study.verbs_daily,lean,يتكئ,,s'appuyer,,,,
 study.verbs_daily,mislead,ضلل,,,,,,
-study.verbs_daily,nod,يومئ,,hocher,,,,
+study.verbs_daily,nod,يومئ,,hocher la tête,,,,
 world.farm_animals,foal,مهر صغير,,,,,,
 world.geography,creek,جدول ماء,,,,,,
 world.plants_trees,sapling,شتلة شجرة,,,,,,
-world.plants_trees,stem,جذع,,,,,,
+world.plants_trees,stem,ساق,,,,,,
 world.professions,midwife,قابلة,,sage-femme,,,,
 world.transport_travel,railway,سكة حديد,,,,,,
 world.vehicles,dashboard,لوحة القيادة,,,,,,
@@ -71,9 +71,9 @@ common.ideas,safety,أمان,,,,,,
 home.bedroom,mattress cover,غطاء مرتبة,,,Matratzenbezug,coprimaterasso,,matrasbeschermer
 life.drinks,cold water,ماء بارد,,,,,,
 study.language_learning,grammar rule,قاعدة نحوية,,,Grammatikregel,,,grammaticaregel
-study.math,greater than,أكبر من,,,,,,groter
-study.math,less than,أصغر من,,,,,,kleiner
-study.math,whole number,عدد صحيح,,,Ganzzahl,,,geheel
+study.math,greater than,أكبر من,,,,,,groter dan
+study.math,less than,أصغر من,,,,,,kleiner dan
+study.math,whole number,عدد صحيح,,,Ganzzahl,,,geheel getal
 study.questions_pron,ourselves,أنفسنا,,,,,,onszelf
 study.questions_pron,themselves,أنفسهم,,,,,,zichzelf
 study.questions_pron,yourself,نفسك,,,,,,jezelf
@@ -106,7 +106,7 @@ world.materials,natural gas,غاز طبيعي,,,Erdgas,,,aardgas
 world.materials_shop,fabric shop,محل أقمشة,,,Stoffgeschäft,,,stoffenwinkel
 world.materials_shop,hardware shop,محل أدوات,,,Baumarkt,,,bouwmarkt
 world.materials_shop,shop owner,صاحب المحل,,,Ladenbesitzer,,,winkelier
-world.safety,electric shock,صعقة كهربائية,,,Stromschlag,,,elektrocutie
+world.safety,electric shock,صعقة كهربائية,,,Stromschlag,,,elektrische schok
 world.safety,fire alarm,إنذار حريق,,,Feueralarm,,,brandalarm
 world.safety,life jacket,سترة نجاة,,,Schwimmweste,,,zwemvest
 world.safety,speed bump,مطب,,,Bodenschwelle,,,verkeersdrempel
@@ -126,7 +126,7 @@ home.bedroom,double bed,سرير مزدوج,,,,,,
 home.garden_clean,birdhouse,بيت طيور,,,,,,
 life.body_health,scalp,فروة الرأس,,,,,,
 life.clothing,nightgown,قميص نوم,,,,,,
-life.cooking_methods,brew,خمّر الشاي,,,,,infusão,
+life.cooking_methods,brew,يحضّر الشاي,,,,,preparar,
 life.food_drink,oatmeal,عصيدة الشوفان,,,,,,
 life.kids_play,fishbowl,جرة سمك,,,,,,
 life.relationships,granddaughter,حفيدة,,,,,,
@@ -134,13 +134,13 @@ life.relationships,grandson,حفيد,,,,,,
 study.language_learning,flashcard,بطاقة تعليمية,,,,,,
 study.math,prime number,عدد أولي,,,,,,
 study.quantities,square meter,متر مربع,,,,,,
-study.science_lab,boiling point,درجة الغليان,,,,,ebulição,kookpunt
-study.science_lab,chemical,مادة كيميائية,,,,,químico,
+study.science_lab,boiling point,درجة الغليان,,,,,ponto de ebulição,kookpunt
+study.science_lab,chemical,مادة كيميائية,,,,,produto químico,
 study.verbs_daily,heal,شفي,,,,,,
 study.verbs_daily,knit,يحيك,,,,,,
 study.verbs_daily,miss,اشتاق,,,,,,
 study.verbs_motion,step,يخطو,,,,,,
-world.airport,boarding gate,بوابة الصعود,,,,,portão,
+world.airport,boarding gate,بوابة الصعود,,,,,portão de embarque,
 world.geography,north pole,القطب الشمالي,,,,,,
 world.space,milky way,درب التبانة,,,,,,
 world.space,new moon,المحاق,,,,,,
@@ -149,7 +149,7 @@ world.space,space station,محطة فضائية,,,,,,
 world.sports_fitness,skipping rope,حبل القفز,,,,,,
 world.sports_fitness,weightlifting,رفع الأثقال,,,,,,
 world.vehicles,checkpoint,نقطة تفتيش,,,,,,
-world.water_sea,dock,رصيف,,,,,,
+world.water_sea,dock,رصيف ميناء,,,,,,
 world.jobs_sports,cleaner,عامل نظافة,,,,,,
 world.professions,zookeeper,حارس حديقة حيوان,,,,,,
 world.sea_life,catfish,قرموط,,,,,,
@@ -181,11 +181,11 @@ life.drinks,warm water,ماء دافئ,,,,,,
 life.feelings,grin,ابتسامة عريضة,,,,,,
 life.feelings,mood,مزاج,,,,,,
 life.feelings,rage,غيظ,,,,,,
-life.feelings,sob,نحب,,,,,,
+life.feelings,sob,ينتحب,,,,,,
 life.hobbies,baking,خبز الحلويات,,,,,,
 life.hobbies,bike riding,ركوب الدراجة,,,,,,
-life.hobbies,coin collecting,جمع العملات,,,,,numismática,munten
-life.hobbies,stamp collecting,جمع الطوابع,,,,,filatelia,postzegels
+life.hobbies,coin collecting,جمع العملات,,,,,numismática,munten verzamelen
+life.hobbies,stamp collecting,جمع الطوابع,,,,,filatelia,postzegels verzamelen
 life.kids_play,coloring pencils,أقلام تلوين,,,,,,kleurpotloden
 life.kids_play,paper boat,قارب ورقي,,,,,,
 life.kids_play,paper plane,طائرة ورقية,,,,,,
@@ -200,13 +200,13 @@ life.meat_fish,dried fish,سمك مجفف,,,,,,
 life.meat_fish,duck meat,لحم بط,,,,,,eendenvlees
 life.meat_fish,fish market,سوق السمك,,,,,peixaria,vismarkt
 life.meat_fish,fried fish,سمك مقلي,,,,,,
-life.meat_fish,rabbit meat,لحم أرنب,,,,,coelho,konijnenvlees
+life.meat_fish,rabbit meat,لحم أرنب,,,,,carne de coelho,konijnenvlees
 life.medical,allergy medicine,دواء الحساسية,,,,,antialérgico,antihistaminicum
 life.personal_care,aftershave,عطر بعد الحلاقة,,,,,aftershave,aftershave
 life.personal_care,body lotion,لوشن الجسم,,,,,,bodylotion
 life.personal_care,hair clip,مشبك شعر,,,,,,haarspeld
 life.personal_care,hair gel,جل شعر,,,,,,haargel
-life.personal_care,lip balm,مرطب شفاه,,,,,bálsamo,lippenbalsem
+life.personal_care,lip balm,مرطب شفاه,,,,,bálsamo labial,lippenbalsem
 life.personal_care,shaving cream,كريم حلاقة,,,,,,scheerschuim
 life.personal_care,shower gel,جل استحمام,,,,,,douchegel
 life.personality,open-minded,منفتح,,,,,,ruimdenkend
@@ -219,7 +219,7 @@ life.relationships,sister-in-law,أخت الزوج,,,,,cunhada,schoonzus
 life.relationships,kin,أقارب,,,,,,
 life.relationships,roommate,رفيق السكن,,,,,,
 life.relationships,toddler,طفل صغير,,,,,,
-life.restaurant,caterer,متعهد حفلات,,,,,,
+life.restaurant,caterer,متعهد طعام,,,,,,
 life.shopping,in stock,متوفر,,,,,,
 life.shopping,new arrival,وصل حديثا,,,,,novidade,nieuwkomer
 life.shopping,overpriced,باهظ الثمن,,,,,,
@@ -247,16 +247,16 @@ study.verbs_daily,bump,اصطدم,,,,,esbarrar,
 study.verbs_daily,dip,غمس,,,,,mergulhar,
 study.verbs_daily,engage,يشرك,,,,,,
 study.verbs_daily,irritate,استفز,,,,,,
-study.verbs_daily,juggle,لعب بالكرات,,,,,malabarismo,
+study.verbs_daily,juggle,لعب بالكرات,,,,,fazer malabarismo,
 study.verbs_daily,mourn,حزن على,,,,,lamentar,
 study.verbs_motion,chase,يطارد,,,,,perseguir,
 study.verbs_motion,throw,يرمي,,,,,atirar,
 study.verbs_motion,wave hand,يلوح,,,,,acenar,
-world.environment,sleet,مطر متجمد,,,,,granizo,
+world.environment,sleet,مطر متجمد,,,,,água-neve,
 world.jobs_sports,goalkeeper,حارس مرمى,,,,,guarda-redes,
 world.plants_trees,dandelion,هندباء,,,,,dente-de-leão,
 world.professions,lifeguard,منقذ سباحة,,,,,nadador-salvador,
-world.sports_fitness,table tennis,كرة الطاولة,,,,,ténis,
+world.sports_fitness,table tennis,كرة الطاولة,,,,,ténis de mesa,
 world.workplace_tools,conveyor,سير ناقل,,,,,,
 world.workplace_tools,teamwork,عمل جماعي,,,,,,
 home.bathroom,bath soap,صابون استحمام,,,,,,zeep
@@ -278,7 +278,7 @@ home.bedding_laundry,neck pillow,وسادة رقبة,,,,,,nekkussen
 home.bedroom,bedroom door,باب غرفة النوم,,,,,,slaapkamerdeur
 home.bedroom,bedroom slippers,خف غرفة النوم,,,,,,pantoffels
 home.bedroom,wall mirror,مرآة جدارية,,,,,,wandspiegel
-home.decor_light,decorative plate,طبق زينة,,,,,,siertegel
+home.decor_light,decorative plate,طبق زينة,,,,,,sierbord
 home.decor_light,mirror frame,إطار مرآة,,,,,,spiegellijst
 home.doors_windows,back door,الباب الخلفي,,,,,,achterdeur
 home.doors_windows,doorstep,عتبة الباب,,,,,,

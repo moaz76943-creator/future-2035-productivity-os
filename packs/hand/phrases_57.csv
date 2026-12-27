@@ -1,9 +1,9 @@
 branch,en,ar,pl,tr,uk,cs,sv
 phrases.airport,where is the security check,أين نقطة التفتيش الأمني,Gdzie jest kontrola bezpieczeństwa,Güvenlik kontrolü nerede,Де перевірка безпеки,Kde je bezpečnostní kontrola,Var är säkerhetskontrollen
 phrases.airport,my flight was canceled,أُلغيت رحلتي,Mój lot został odwołany,Uçuşum iptal edildi,Мій рейс скасовано,Můj let byl zrušen,Mitt flyg har ställts in
-phrases.airport,I missed my connecting flight,فاتتني رحلة الربط,Moja przesiadka mi uciekła,Aktarma uçuşumu kaçırdım,Мій стикувальний рейс уже пішов,Přípoj mi ujel,Jag missade mitt anslutningsflyg
+phrases.airport,I missed my connecting flight,فاتتني رحلة الربط,Moja przesiadka mi uciekła,Aktarma uçuşumu kaçırdım,Мій стикувальний рейс уже пішов,Navazující let mi uletěl,Jag missade mitt anslutningsflyg
 phrases.airport,what time do we land,متى سنهبط,O której lądujemy,Saat kaçta ineceğiz,О котрій ми приземляємося,V kolik přistáváme,Hur dags landar vi
-phrases.hotel,could we get fresh towels,هل يمكن أن نحصل على مناشف نظيفة,Czy możemy dostać świeże ręczniki,Temiz havlu alabilir miyiz,Чи можна отримати свіжі рушники,Mohli bychom dostat čerstvé ručníky,Kan vi få rena handdukar
+phrases.hotel,could we get fresh towels,هل يمكن أن نحصل على مناشف نظيفة,Czy możemy dostać świeże ręczniki,Temiz havlu alabilir miyiz,Чи можна отримати свіжі рушники,Mohli bychom dostat čisté ručníky,Kan vi få rena handdukar
 phrases.hotel,what time is breakfast served,متى يُقدَّم الإفطار,O której podawane jest śniadanie,Kahvaltı saat kaçta servis ediliyor,О котрій подають сніданок,V kolik se podává snídaně,När serveras frukosten
 phrases.hotel,where is the elevator,أين المصعد,Gdzie jest winda,Asansör nerede,Де ліфт,Kde je výtah,Var är hissen
 phrases.hotel,is the apartment furnished,هل الشقة مفروشة,Czy mieszkanie jest umeblowane,Daire eşyalı mı,Квартира з меблями,Je byt zařízený,Är lägenheten möblerad
@@ -16,7 +16,7 @@ phrases.hotel,the neighborhood is very family-friendly,الحي مناسب جد�
 phrases.hotel,everything is within walking distance,يمكن الوصول إلى كل شيء سيرًا على الأقدام,Wszystko jest w zasięgu spaceru,Her şey yürüme mesafesinde,Усе в межах пішої доступності,Všechno je v docházkové vzdálenosti,Allt ligger på gångavstånd
 phrases.dir_ask,is it far from here,هل هو بعيد عن هنا,Czy to daleko stąd,Buradan uzak mı,Це далеко звідси,Je to odsud daleko,Är det långt härifrån
 phrases.dir_ask,it is on your right,إنه على يمينك,To jest po twojej prawej stronie,Sağ tarafında,Це праворуч від тебе,Je to po tvé pravé straně,Det är på din högra sida
-phrases.dir_ask,take the second exit,اسلك المخرج الثاني,Wjedź w drugi zjazd,İkinci çıkıştan çık,З'їзди на другому з'їзді,Vyjeď druhým výjezdem,Ta andra avfarten
+phrases.dir_ask,take the second exit,اسلك المخرج الثاني,Zjedź drugim zjazdem,İkinci çıkıştan çık,З'їзди на другому з'їзді,Vyjeď druhým výjezdem,Ta andra avfarten
 phrases.transport,which train goes to downtown,أي قطار يذهب إلى وسط المدينة,Który pociąg jedzie do centrum,Hangi tren şehir merkezine gidiyor,Який потяг їде до центру,Který vlak jede do centra,Vilket tåg går till centrum
 phrases.transport,"fill it up, please",املأ الخزان من فضلك,Proszę do pełna,Depoyu doldurun lütfen,"Повний бак, будь ласка","Plnou nádrž, prosím","Full tank, tack"
 phrases.transport,where can I park here,أين يمكنني ركن السيارة هنا,Gdzie mogę tu zaparkować,Burada nereye park edebilirim,Де тут можна припаркуватися,Kde tu mohu zaparkovat,Var kan jag parkera här
@@ -52,7 +52,7 @@ phrases.emergency,my phone was stolen,سُرق هاتفي,Ukradziono mi telefon,
 phrases.emergency,please evacuate the building,يرجى إخلاء المبنى,Proszę opuścić budynek,Lütfen binayı boşaltın,"Будь ласка, залиште будівлю","Prosím, opusťte budovu","Utrym byggnaden, tack"
 phrases.emergency,please keep a safe distance,يرجى الحفاظ على مسافة آمنة,Proszę zachować bezpieczną odległość,Lütfen güvenli mesafeyi koruyun,"Будь ласка, тримайте безпечну відстань","Prosím, udržujte bezpečný odstup","Håll ett säkert avstånd, tack"
 phrases.pain,I have a sore throat,أشعر بألم في حلقي,Boli mnie gardło,Boğazım ağrıyor,У мене болить горло,Bolí mě v krku,Jag har ont i halsen
-phrases.pain,I have a toothache,أشعر بألم في أسناني,Boli mnie ząb,Dişim ağrıyor,У мене болить зуб,Bolí mě zub,Jag har tandvärk
+phrases.pain,I have a toothache,أشعر بألم في سني,Boli mnie ząb,Dişim ağrıyor,У мене болить зуб,Bolí mě zub,Jag har tandvärk
 phrases.pain,please take a deep breath,تنفس بعمق من فضلك,Proszę weź głęboki oddech,Lütfen derin nefes al,"Глибоко вдихни, будь ласка","Prosím, zhluboka se nadechni","Andas djupt, tack"
 phrases.pain,drink plenty of water,اشرب كثيرًا من الماء,Pij dużo wody,Bol su iç,Пий багато води,Pij hodně vody,Drick mycket vatten
 phrases.pharmacy,where is the nearest pharmacy,أين أقرب صيدلية,Gdzie jest najbliższa apteka,En yakın eczane nerede,Де найближча аптека,Kde je nejbližší lékárna,Var är närmaste apotek

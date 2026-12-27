@@ -2,9 +2,9 @@ branch,en,pa,ne,si,sw,af,gl
 world.directions,flank,ਬਾਜੂ,छेउ,පැත්ත,ubavu,flank,flanco
 world.directions,zenith,ਸਿਖਰ,शिरोबिन्दु,ශීර්ෂය,kilele,toppunt,cénit
 world.directions,aligned,ਇਕ ਸਿੱਧ ਵਿੱਚ,एकै लाइनमा,ඍජුව සිටින,iliyopangwa sawa,belyn,aliñado
-world.directions,lateral,ਪਾਸੇ ਦਾ,पार्श्वीय,පාර්ශ්වීය,ya pembeni,sy-,lateral
+world.directions,lateral,ਪਾਸੇ ਦਾ,पार्श्वीय,පාර්ශ්වීය,ya pembeni,sywaarts,lateral
 world.directions,outward,ਬਾਹਰ ਵੱਲ,बाहिरतिर,පිටතට,nje,na buite,cara fóra
-world.directions,spatial,ਸਥਾਨਕ,स्थानीय,අවකාශීය,ya nafasi,ruimtelik,espacial
+world.directions,spatial,ਸਥਾਨਿਕ,स्थानिक,අවකාශීය,ya nafasi,ruimtelik,espacial
 world.directions,adjacent,ਨਾਲ ਲੱਗਦਾ,छेउछाउको,යාබද,jirani,aangrensend,adxacente
 world.directions,latitude,ਅਕਸ਼ਾਂਸ਼,अक्षांश,අක්ෂාංශ,latitudo,breedtegraad,latitude
 world.directions,vertical,ਖੜ੍ਹਵਾਂ,ठाडो,සිරස්,wima,vertikaal,vertical
@@ -18,7 +18,7 @@ world.directions,foreground,ਅਗਲਾ ਹਿੱਸਾ,अग्रभूम�
 world.directions,horizontal,ਲੇਟਵਾਂ,तेर्सो,තිරස්,mlalo,horisontaal,horizontal
 world.directions,coordinates,ਨਿਰਦੇਸ਼ਾਂਕ,निर्देशाङ्क,ඛණ්ඩාංක,viwianishi,koördinate,coordenadas
 world.directions,orientation,ਦਿਸ਼ਾ,दिशा,දිශානතිය,mwelekeo,oriëntasie,orientación
-world.directions,perpendicular,ਲੰਬ,लम्ब,ලම්බක,wima,loodreg,perpendicular
+world.directions,perpendicular,ਲੰਬ,लम्ब,ලම්බක,inayokutana kwa pembe ya kulia,loodreg,perpendicular
 world.directions,northeast,ਉੱਤਰ-ਪੂਰਬ,उत्तरपूर्व,ඊසාන,kaskazini mashariki,noordoos,nordeste
 world.directions,southwest,ਦੱਖਣ-ਪੱਛਮ,दक्षिणपश्चिम,නිරිත,kusini magharibi,suidwes,suroeste
 world.directions,how far,ਕਿੰਨੀ ਦੂਰ,कति टाढा,කොච්චර දුරද,umbali gani,hoe ver,a que distancia
@@ -38,8 +38,8 @@ world.directions,adjoining,ਨਾਲ ਲੱਗਦਾ,जोडिएको,ය�
 world.directions,intersecting,ਕੱਟਦਾ,काट्ने,ඡේදනය වන,inayokatana,kruisend,secante
 world.directions,north side,ਉੱਤਰੀ ਪਾਸਾ,उत्तरपट्टि,උතුරු පැත්ත,upande wa kaskazini,noordekant,lado norte
 world.directions,opposite side,ਉਲਟ ਪਾਸਾ,उल्टो पट्टि,ඉදිරියෙන් ඇති පැත්ත,upande wa pili,oorkant,lado oposto
-life.clothing,cape,ਚੋਗਾ,खास्टो,කේප්පුව,joho,kaap,capa
-life.clothing,cloak,ਚੋਗਾ,लबादा,,joho,mantel,capa
+life.clothing,cape,ਚੋਗਾ,खास्टो,කේප්පුව,joho,kapmantel,capa
+life.clothing,cloak,ਚੋਗਾ,लबादा,සළුව,joho,mantel,capa
 life.clothing,tunic,ਕਮੀਜ਼,ट्युनिक,ටියුනික්,kanzu fupi,tuniek,túnica
 life.clothing,blazer,ਬਲੇਜ਼ਰ,ब्लेजर,බ්ලේසර්,blezo,blazer,blazer
 life.clothing,hoodie,ਹੁੱਡੀ,हुडी,හූඩි,hudi,kappie-trui,sudadoiro con capucha
@@ -72,10 +72,10 @@ life.clothing,bow tie,ਬੋ ਟਾਈ,बो टाई,බෝ ටයි,tai ya 
 life.clothing,flip flops,ਚੱਪਲਾਂ,चप्पल,ස්ලිපර්,kandambili,plakkies,chinelos
 life.clothing,knitwear,ਬੁਣੇ ਕੱਪੜੇ,बुनेका कपडा,ගෙතූ ඇඳුම්,nguo za sufu,breigoed,roupa de punto
 life.clothing,rainwear,ਬਰਸਾਤੀ,वर्षाको पोशाक,වැසි ඇඳුම්,nguo za mvua,reënklere,roupa de choiva
-life.clothing,workwear,ਕੰਮ ਦੇ ਕੱਪੜੇ,काम गर्ने लुगा,වැඩ ඇඳුම්,sare za kazi,werkklere,roupa de traballo
+life.clothing,workwear,ਕੰਮ ਦੇ ਕੱਪੜੇ,काम गर्ने लुगा,වැඩ ඇඳුම්,nguo za kazi,werkklere,roupa de traballo
 life.clothing,outerwear,ਬਾਹਰੀ ਕੱਪੜੇ,माथिल्लो लुगा,පිටත ඇඳුම්,nguo za nje,buitekleding,roupa de abrigo
 life.clothing,headwear,ਸਿਰ ਦਾ ਪਹਿਰਾਵਾ,शिरवस्त्र,හිස් ආවරණ,vazi la kichwa,hoofbedekking,roupa de cabeza
-life.clothing,fleece jacket,ਫਲੀਸ ਜੈਕੇਟ,फ्लिस ज्याकेट,ෆ්ලීස් ජැකට්,koti la pamba,vagterjas,chaqueta de lá
+life.clothing,fleece jacket,ਫਲੀਸ ਜੈਕੇਟ,फ्लिस ज्याकेट,ෆ්ලීස් ජැකට්,koti la fulisi,vliesjas,chaqueta de lá
 life.clothing,anorak,ਐਨੋਰੈਕ,एनोराक,ඇනෝරැක්,anoraki,anorak,anorak
 life.clothing,joggers,ਜੌਗਰਜ਼,जगर्स,ජොගර්ස්,suruali za kukimbia,jogbroek,pantalóns de correr
 life.clothing,stole,ਸ਼ਾਲ,ओढनी,ශෝලය,stola,stola,estola
@@ -96,10 +96,10 @@ home.colors,magenta,ਮੈਜੈਂਟਾ,म्याजेन्टा,මැ�
 home.colors,platinum,ਪਲੈਟੀਨਮ,प्लाटिनम,ප්ලැටිනම්,platinamu,platinum,platino
 home.colors,ivory,ਹਾਥੀਦੰਦ ਰੰਗ,हात्तीको दाँत रङ,ඇත්දළ වර්ණය,pembe za ndovu,ivoor,marfil
 home.colors,lime,ਨਿੰਬੂ ਹਰਾ,कागती हरियो,දෙහි කොළ,kijani ya limau,lemmetjiegroen,lima
-home.colors,onyx,ਗੋਮੇਦ,गोमेद,ගෝමේද,oniksi,oniks,ónix
+home.colors,onyx,ਓਨਿਕਸ,ओनिक्स,ගෝමේද,oniksi,oniks,ónix
 home.colors,alabaster,ਸੰਗਮਰਮਰੀ,संगमरमरी,අලබස්ටර්,alabasta,albaster,alabastro
-home.colors,jade,ਪੰਨਾ,पन्ना,ජේඩ්,yeshima,jade,xade
-home.colors,moss,ਕਾਈ ਰੰਗ,हरियो झ्याउ,පාසි පැහැය,rangi ya moshi,mosgroen,musgo
+home.colors,jade,ਜੇਡ,जेड,ජේඩ්,yeshima,jade,xade
+home.colors,moss,ਕਾਈ ਰੰਗ,हरियो झ्याउ,පාසි පැහැය,rangi ya kijani cha ukungu,mosgroen,musgo
 home.colors,azure,ਅਸਮਾਨੀ ਨੀਲਾ,आकाशी नीलो,අහස් නිල්,bluu ya anga,asuur,azul celeste
 home.colors,coral,ਮੂੰਗਾ,प्रवाल,කොරල්,rangi ya matumbawe,koraal,coral
 home.colors,lilac,ਹਲਕਾ ਬੈਂਗਣੀ,हल्का बैजनी,ලයිලැක්,zambarau hafifu,lila,lila
@@ -119,9 +119,9 @@ home.colors,cinnamon,ਦਾਲਚੀਨੀ ਰੰਗ,दालचिनी र�
 home.colors,aquamarine,ਐਕੁਆਮਰੀਨ,एक्वामरिन,ඇක්වාමැරීන්,akwamarini,akwamaryn,augamariña
 home.colors,steel,ਸਟੀਲ ਰੰਗ,स्टिल रङ,වානේ,rangi ya chuma,staal,aceiro
 home.colors,fawn,ਹਲਕਾ ਭੂਰਾ,हल्का खैरो,ලා දුඹුරු,kahawia hafifu,ligbruin,marrón claro
-home.colors,umber,ਅੰਬਰ,अम्बर,අම්බර්,amba,omber,sombra
+home.colors,umber,ਅੰਬਰ,अम्बर,අම්බර්,amba,omber,terra de sombra
 home.colors,carmine,ਕਾਰਮਾਈਨ,कार्माइन,කාමයින්,karmini,karmyn,carmín
-home.colors,vermilion,ਸਿੰਦੂਰੀ,सिन्दूर,සින්දූරම්,,vermiljoen,bermellón
+home.colors,vermilion,ਸਿੰਦੂਰੀ,सिन्दूर,සින්දූරම්,nyekundu kali,vermiljoen,bermellón
 home.colors,ultramarine,ਅਲਟਰਾਮਰੀਨ,अल्ट्रामरिन,අල්ට්‍රාමැරීන්,ultramarini,ultramarynblou,ultramar
 home.colors,malachite,ਮਲਾਕਾਈਟ,मालाकाइट,මැලකයිට්,malakaiti,malagiet,malaquita
 home.colors,cerulean,ਅਸਮਾਨੀ,आकाशी,අහස් නිල්,bluu ya anga,hemelsblou,azul ceo

@@ -16,7 +16,7 @@ home.furniture,coffee table,మధ్య బల్ల
 home.furniture,mirror,అద్దం
 home.furniture,carpet,తివాచీ
 home.furniture,curtain,తెర
-home.furniture,cushion,తలగడ
+home.furniture,cushion,కుషన్
 home.furniture,bench,పొడవైన బల్ల
 home.furniture,cupboard,వంటగది అర
 home.furniture,crib,ఊయల
@@ -28,7 +28,7 @@ home.house_rooms,bedroom,పడకగది
 home.house_rooms,kitchen,వంటగది
 home.house_rooms,bathroom,స్నానాల గది
 home.house_rooms,toilet,మరుగుదొడ్డి
-home.house_rooms,hall,సభా మందిరం
+home.house_rooms,hall,హాలు
 home.house_rooms,balcony,బాల్కనీ
 home.house_rooms,garage,వాహనాల షెడ్డు
 home.house_rooms,attic,అటకగది
@@ -50,7 +50,7 @@ home.house_rooms,window sill,కిటికీ అంచు
 home.tools_repair,hammer,సుత్తి
 home.tools_repair,screwdriver,స్క్రూడ్రైవర్
 home.tools_repair,wrench,రెంచి
-home.tools_repair,pliers,కటింగ్ ప్లైయర్
+home.tools_repair,pliers,ప్లయర్స్
 home.tools_repair,saw,రంపం
 home.tools_repair,drill,డ్రిల్
 home.tools_repair,nail,మేకు
@@ -92,7 +92,7 @@ home.electronics,socket,సాకెట్
 home.electronics,switch,స్విచ్చి
 home.electronics,power bank,పవర్ బ్యాంక్
 home.electronics,speaker,స్పీకర్
-home.electronics,display,తెర ప్రదర్శన
+home.electronics,display,డిస్ప్లే
 home.electronics,flash drive,పెన్ డ్రైవ్
 home.electronics,smart watch,స్మార్ట్ గడియారం
 home.bedding_laundry,pillow,దిండు
@@ -101,7 +101,7 @@ home.bedding_laundry,bed sheet,పరుపు దుప్పటి
 home.bedding_laundry,mattress,పరుపు
 home.bedding_laundry,quilt,రజాయి
 home.bedding_laundry,pillowcase,దిండు గలీబు
-home.bedding_laundry,duvet,పల్చని రజాయి
+home.bedding_laundry,duvet,మందపాటి రజాయి
 home.bedding_laundry,detergent,బట్టల సబ్బు పొడి
 home.bedding_laundry,washing machine,బట్టలుతికే యంత్రం
 home.bedding_laundry,clothesline,బట్టలు ఆరేసే తీగ
@@ -149,7 +149,7 @@ home.doors_windows,gate,ప్రవేశ గేటు
 home.doors_windows,glass,గాజు పలక
 home.doors_windows,curtain rod,తెర కడ్డీ
 home.doors_windows,shutter,కిటికీ రెక్క
-home.doors_windows,doorway,గడప
+home.doors_windows,doorway,ద్వారం
 home.doors_windows,frame,చట్రం
 home.doors_windows,screen door,జాలీ తలుపు
 home.doors_windows,blinds,కిటికీ తెరలు
@@ -164,7 +164,7 @@ home.decor_light,vase,పూల కుండీ
 home.decor_light,picture frame,చిత్రపటం చట్రం
 home.decor_light,painting,చిత్రం
 home.decor_light,wallpaper,గోడ కాగితం
-home.decor_light,clock,గోడ గడియారం
+home.decor_light,clock,గడియారం
 home.decor_light,rug,చిన్న తివాచీ
 home.decor_light,flower pot,పూల తొట్టి
 home.decor_light,night light,రాత్రి దీపం
@@ -199,10 +199,10 @@ life.drinks,carrot juice,క్యారెట్ రసం
 life.drinks,ice,మంచు ముక్క
 life.drinks,cold drink,చల్లని పానీయం
 life.drinks,hot drink,వేడి పానీయం
-life.drinks,thirsty,దాహం
+life.drinks,thirsty,దాహంగా ఉన్న
 life.dairy_bakery,bread,రొట్టె
 life.dairy_bakery,butter,వెన్న
-life.dairy_bakery,cheese,జున్ను
+life.dairy_bakery,cheese,చీజ్
 life.dairy_bakery,yogurt,పెరుగు
 life.dairy_bakery,cream,మీగడ
 life.dairy_bakery,cake,కేకు
@@ -217,7 +217,7 @@ life.dairy_bakery,pie,పై
 life.dairy_bakery,muffin,మఫిన్
 life.dairy_bakery,baguette,బాగెట్
 life.dairy_bakery,flatbread,చపాతీ
-life.dairy_bakery,fresh cheese,తాజా జున్ను
+life.dairy_bakery,fresh cheese,తాజా చీజ్
 life.dairy_bakery,ghee,నెయ్యి
 life.dairy_bakery,cream cheese,క్రీమ్ చీజ్
 life.dairy_bakery,sliced bread,ముక్కలుగా కోసిన రొట్టె
@@ -236,7 +236,7 @@ life.meat_fish,minced meat,కీమా
 life.meat_fish,meatball,మాంసం ఉండలు
 life.meat_fish,kebab,కబాబ్
 life.meat_fish,grilled chicken,కాల్చిన కోడి
-life.meat_fish,roast,వేయించిన మాంసం
+life.meat_fish,roast,కాల్చిన మాంసం
 life.meat_fish,steak,స్టేక్
 life.meat_fish,liver,కాలేయం
 life.meat_fish,turkey,టర్కీ కోడి
@@ -247,7 +247,7 @@ life.meat_fish,bone broth,ఎముకల పులుసు
 life.meat_fish,halal meat,హలాల్ మాంసం
 life.meat_fish,fresh fish,తాజా చేప
 life.meat_fish,frozen meat,గడ్డకట్టిన మాంసం
-life.meat_fish,butcher,మాంసం అమ్మేవాడు
+life.meat_fish,butcher,కసాయి
 life.sweets_snacks,chocolate,చాక్లెట్
 life.sweets_snacks,candy,మిఠాయి
 life.sweets_snacks,ice cream,ఐస్ క్రీమ్
@@ -295,7 +295,7 @@ life.cooking_methods,taste,రుచి చూడడం
 life.cooking_methods,serve,వడ్డించడం
 life.cooking_methods,stew,మెల్లగా ఉడికించడం
 life.cooking_methods,sprinkle,చల్లడం
-life.cooking_methods,cut into cubes,చతురస్రాకారంలో కోయడం
+life.cooking_methods,cut into cubes,చిన్న ఘనాకార ముక్కలుగా కోయడం
 life.cooking_methods,cooked,వండిన
 life.restaurant,restaurant,హోటలు
 life.restaurant,menu,భోజన పట్టిక
@@ -308,7 +308,7 @@ life.restaurant,lunch,మధ్యాహ్న భోజనం
 life.restaurant,dinner,రాత్రి భోజనం
 life.restaurant,starter,ప్రారంభ వంటకం
 life.restaurant,main course,ప్రధాన వంటకం
-life.restaurant,tip,బహుమతి సొమ్ము
+life.restaurant,tip,టిప్
 life.restaurant,napkin,నాప్కిన్
 life.restaurant,plate,పళ్లెం
 life.restaurant,fork,ముల్లు చెంచా
@@ -346,7 +346,7 @@ life.personal_care,haircut,జుట్టు కత్తిరింపు
 life.personal_care,beard,గడ్డం
 life.personal_care,clean hands,శుభ్రమైన చేతులు
 life.personal_care,hygiene,పరిశుభ్రత
-life.personal_care,mirror,స్నానాల గది అద్దం
+life.personal_care,mirror,అద్దం
 life.medical,medicine,మందు
 life.medical,tablet,మాత్ర
 life.medical,syrup,మందు సిరప్
@@ -373,11 +373,11 @@ life.medical,recovery,కోలుకోవడం
 life.medical,healthy,ఆరోగ్యవంతమైన
 life.personality,kind,దయగల
 life.personality,honest,నిజాయితీ గల
-life.personality,brave,ధైర్యవంతుడైన
+life.personality,brave,ధైర్యవంతమైన
 life.personality,patient,ఓపికగల
 life.personality,polite,వినయశీలి
-life.personality,generous,ఉదారుడైన
-life.personality,funny,హాస్యప్రియుడైన
+life.personality,generous,ఉదారమైన
+life.personality,funny,హాస్యభరితమైన
 life.personality,smart,తెలివైన
 life.personality,shy,సిగ్గరి
 life.personality,lazy,బద్ధకస్తుడు
@@ -421,7 +421,7 @@ life.relationships,help,సహాయం
 life.relationships,visit,సందర్శన
 life.relationships,promise,వాగ్దానం
 life.shopping,shop,దుకాణం
-life.shopping,market,సంత
+life.shopping,market,మార్కెట్
 life.shopping,supermarket,సూపర్ మార్కెట్
 life.shopping,price,ధర
 life.shopping,discount,రాయితీ
@@ -438,18 +438,18 @@ life.shopping,pay,డబ్బు చెల్లించడం
 life.shopping,change,మిగిలిన చిల్లర
 life.shopping,expensive,ఖరీదైన
 life.shopping,cheap,చవకైన
-life.shopping,size,కొలత
+life.shopping,size,పరిమాణం
 life.shopping,fit,సరిపోవడం
 life.shopping,bag,సంచి
 life.shopping,shopping list,కొనుగోలు జాబితా
 life.shopping,open,తెరిచి ఉన్న
 life.shopping,closed,మూసి ఉన్న
-life.hobbies,reading,చదవడం అలవాటు
+life.hobbies,reading,చదవడం
 life.hobbies,drawing,బొమ్మలు గీయడం
 life.hobbies,painting,చిత్రలేఖనం
 life.hobbies,photography,ఛాయాగ్రహణం
 life.hobbies,gardening,తోటపని
-life.hobbies,cooking,వంట హాబీ
+life.hobbies,cooking,వంట చేయడం
 life.hobbies,fishing,చేపలు పట్టడం
 life.hobbies,hiking,కాలినడక యాత్ర
 life.hobbies,cycling,సైకిల్ తొక్కడం
@@ -478,7 +478,7 @@ life.kids_play,swing,ఉయ్యాల
 life.kids_play,playground,ఆటస్థలం
 life.kids_play,kite,గాలిపటం
 life.kids_play,balloon,బెలూన్
-life.kids_play,crayon,రంగు పెన్సిల్
+life.kids_play,crayon,క్రేయాన్
 life.kids_play,coloring book,రంగులు వేసే పుస్తకం
 life.kids_play,story,కథ
 life.kids_play,hide and seek,దాగుడు మూతలు
@@ -511,7 +511,7 @@ life.appearance,hat,టోపీ
 life.appearance,scarf,మెడ చుట్టు గుడ్డ
 life.appearance,clean clothes,శుభ్రమైన బట్టలు
 life.appearance,pale,పాలిపోయిన
-life.appearance,tanned,ఎండకు కమిలిన
+life.appearance,tanned,ఎండకు నల్లబడిన
 life.appearance,wrinkle,ముడత
 life.appearance,face,ముఖం
 life.appearance,height,ఎత్తు
@@ -523,7 +523,7 @@ life.senses,taste,రుచి తెలిసే శక్తి
 life.senses,touch,స్పర్శ
 life.senses,see,చూడడం
 life.senses,hear,వినడం
-life.senses,feel,అనుభవించడం
+life.senses,feel,అనుభూతి చెందడం
 life.senses,loud noise,పెద్ద శబ్దం
 life.senses,silence,నిశ్శబ్దం
 life.senses,sweet taste,తీపి రుచి
@@ -533,13 +533,13 @@ life.senses,sour taste,పులుపు రుచి
 life.senses,soft,మెత్తని
 life.senses,rough,గరుకు
 life.senses,smooth,నున్నని
-life.senses,hot,వేడి
-life.senses,cold,చలి
+life.senses,hot,వేడైన
+life.senses,cold,చల్లని
 life.senses,fragrant,సువాసనగల
 life.senses,bright light,కళ్లు చెదిరే వెలుతురు
 life.senses,sound,శబ్దం
 life.senses,color,రంగు
-life.senses,blurry,మసక దృష్టి
+life.senses,blurry,మసకగా ఉన్న
 study.subjects,mathematics,గణితం
 study.subjects,science,శాస్త్రం
 study.subjects,physics,భౌతిక శాస్త్రం
@@ -561,9 +561,9 @@ study.subjects,engineering,ఇంజనీరింగ్
 study.subjects,law,న్యాయశాస్త్రం
 study.subjects,astronomy,ఖగోళ శాస్త్రం
 study.subjects,handwriting,చేతి రాత
-study.subjects,reading,చదివే తరగతి
+study.subjects,reading,చదవడం
 study.subjects,spelling,అక్షర క్రమం
-study.subjects,subject,పాఠ్యాంశం
+study.subjects,subject,పాఠ్యవిషయం
 study.math,number,సంఖ్య
 study.math,addition,కూడిక
 study.math,subtraction,తీసివేత
@@ -604,7 +604,7 @@ study.science_lab,temperature,ఉష్ణోగ్రత
 study.science_lab,measurement,కొలత పరిమాణం
 study.science_lab,scale,త్రాసు
 study.science_lab,result,ఫలితం
-study.science_lab,hypothesis,ఊహాత్మక సిద్ధాంతం
+study.science_lab,hypothesis,పరికల్పన
 study.science_lab,observation,పరిశీలన
 study.science_lab,liquid,ద్రవం
 study.science_lab,solid,ఘనం
@@ -625,7 +625,7 @@ study.computing,download,డౌన్‌లోడ్
 study.computing,upload,అప్‌లోడ్
 study.computing,search,వెతుకులాట
 study.computing,click,నొక్కడం
-study.computing,data,సమాచారం
+study.computing,data,డేటా
 study.computing,code,కోడ్
 study.computing,application,యాప్
 study.computing,network,నెట్‌వర్క్
@@ -638,13 +638,13 @@ study.computing,save,భద్రపరచడం
 study.computing,delete,తొలగించడం
 study.phone_comm,phone call,ఫోన్ కాల్
 study.phone_comm,message,సందేశం
-study.phone_comm,text message,వచన సందేశం
+study.phone_comm,text message,టెక్స్ట్ సందేశం
 study.phone_comm,contact,సంప్రదింపు
 study.phone_comm,phone number,ఫోన్ నంబరు
 study.phone_comm,signal,సంకేతం
 study.phone_comm,voicemail,వాయిస్ మెయిల్
 study.phone_comm,video call,వీడియో కాల్
-study.phone_comm,ring,గంట మోగడం
+study.phone_comm,ring,ఫోన్ మోగడం
 study.phone_comm,answer the phone,ఫోన్ ఎత్తడం
 study.phone_comm,hang up,ఫోన్ పెట్టేయడం
 study.phone_comm,busy line,బిజీ లైను
@@ -686,7 +686,7 @@ study.adverbs,everywhere,అన్ని చోట్ల
 study.adverbs,today,ఈ రోజు
 study.adverbs,tomorrow,రేపు
 study.adverbs,yesterday,నిన్న
-study.prepositions,in,లోపల
+study.prepositions,in,లో
 study.prepositions,on,మీద
 study.prepositions,under,కింద
 study.prepositions,above,పైన
@@ -695,15 +695,15 @@ study.prepositions,behind,వెనుక
 study.prepositions,in front of,ముందు
 study.prepositions,next to,పక్కన
 study.prepositions,near,దగ్గరలో
-study.prepositions,inside,లోపలి వైపు
+study.prepositions,inside,లోపల
 study.prepositions,outside,బయట
 study.prepositions,with,తో
 study.prepositions,without,లేకుండా
 study.prepositions,from,నుండి
-study.prepositions,to,వరకు
+study.prepositions,to,కి
 study.prepositions,for,కోసం
 study.prepositions,about,గురించి
-study.prepositions,before,పూర్వం
+study.prepositions,before,ముందు
 study.prepositions,after,తర్వాత
 study.prepositions,during,సమయంలో
 study.prepositions,until,వరకూ
@@ -760,7 +760,7 @@ study.verbs_mind,focus,దృష్టి కేంద్రీకరించ�
 study.verbs_mind,notice,గమనించడం
 study.verbs_mind,realize,గ్రహించడం
 study.verbs_mind,consider,పరిగణించడం
-study.business,company,సంస్థ
+study.business,company,కంపెనీ
 study.business,manager,నిర్వాహకుడు
 study.business,employee,ఉద్యోగి
 study.business,salary,జీతం
@@ -785,7 +785,7 @@ study.business,interview,ముఖాముఖి
 study.business,resume,బయోడేటా
 study.business,trade,వాణిజ్యం
 study.documents,document,పత్రం
-study.documents,form,దరఖాస్తు ఫారం
+study.documents,form,ఫారం
 study.documents,signature,సంతకం
 study.documents,passport,పాస్‌పోర్టు
 study.documents,identity card,గుర్తింపు కార్డు
@@ -832,7 +832,7 @@ study.media_news,subscribe,చందా కట్టడం
 study.media_news,publish,ప్రచురించడం
 study.media_news,read the news,వార్తలు చదవడం
 study.media_news,watch,వీక్షించడం
-study.media_news,broadcast,ప్రసారం
+study.media_news,broadcast,ప్రసారం చేయడం
 study.language_learning,word,పదం
 study.language_learning,sentence,వాక్యం
 study.language_learning,letter,అక్షరం
@@ -858,7 +858,7 @@ study.language_learning,advanced,ఉన్నత స్థాయి
 study.language_learning,memorize,కంఠస్థం చేయడం
 study.language_learning,review,పునశ్చరణ
 study.exams_study,exam,పరీక్ష
-study.exams_study,test,పరీక్షా పత్రం
+study.exams_study,test,చిన్న పరీక్ష
 study.exams_study,grade,శ్రేణి
 study.exams_study,pass,ఉత్తీర్ణులు కావడం
 study.exams_study,fail,తప్పడం
@@ -880,14 +880,14 @@ study.exams_study,university,విశ్వవిద్యాలయం
 study.exams_study,school,పాఠశాల
 study.exams_study,research,పరిశోధన
 study.exams_study,knowledge,జ్ఞానం
-study.exams_study,concentrate,ఏకాగ్రత
-study.quantities,a lot,చాలా ఎక్కువ
+study.exams_study,concentrate,ఏకాగ్రతతో దృష్టి పెట్టడం
+study.quantities,a lot,చాలా
 study.quantities,a little,కొంచెం
 study.quantities,many,అనేక
 study.quantities,few,కొన్ని
-study.quantities,some,కాస్త
+study.quantities,some,కొంత
 study.quantities,all,అన్నీ
-study.quantities,none,ఏదీ కాదు
+study.quantities,none,ఏదీ లేదు
 study.quantities,half,సగం
 study.quantities,quarter,పావు
 study.quantities,double,రెట్టింపు
@@ -923,7 +923,7 @@ study.calendar,January,జనవరి
 study.calendar,February,ఫిబ్రవరి
 study.calendar,March,మార్చి
 study.calendar,April,ఏప్రిల్
-study.calendar,May,మే నెల
+study.calendar,May,మే
 study.calendar,June,జూన్
 study.calendar,July,జూలై
 study.calendar,August,ఆగస్టు
@@ -938,7 +938,7 @@ study.calendar,autumn,శరదృతువు
 study.calendar,winter,శీతాకాలం
 study.calendar,hour,గంట
 study.calendar,minute,నిమిషం
-study.calendar,second,క్షణం
+study.calendar,second,సెకను
 study.calendar,noon,మధ్యాహ్నం
 study.calendar,midnight,అర్ధరాత్రి
 study.calendar,calendar,క్యాలెండరు
@@ -985,7 +985,7 @@ world.water_sea,bay,సింధుశాఖ
 world.water_sea,harbor,ఓడరేవు
 world.water_sea,boat,పడవ
 world.water_sea,ship,ఓడ
-world.water_sea,sail,తెరచాప నడపడం
+world.water_sea,sail,తెరచాప
 world.water_sea,anchor,లంగరు
 world.water_sea,lighthouse,దీపస్తంభం
 world.water_sea,shell,ఆల్చిప్ప
@@ -1034,7 +1034,7 @@ world.plants_trees,leaf,ఆకు
 world.plants_trees,branch,కొమ్మ
 world.plants_trees,root,వేరు
 world.plants_trees,seed,విత్తనం
-world.plants_trees,trunk,మొద్దు
+world.plants_trees,trunk,చెట్టు కాండం
 world.plants_trees,bush,పొద
 world.plants_trees,palm tree,తాటి చెట్టు
 world.plants_trees,olive tree,ఆలివ్ చెట్టు
@@ -1082,7 +1082,7 @@ world.space,earth,భూమి
 world.space,Mars,అంగారక గ్రహం
 world.space,Jupiter,బృహస్పతి
 world.space,Saturn,శని గ్రహం
-world.space,galaxy,పాలపుంత
+world.space,galaxy,గేలక్సీ
 world.space,sky,ఆకాశం
 world.space,cloud,మేఘం
 world.space,comet,తోకచుక్క
@@ -1128,7 +1128,7 @@ world.buildings_places,building,భవనం
 world.buildings_places,school,పాఠశాల భవనం
 world.buildings_places,hospital,ఆసుపత్రి
 world.buildings_places,mosque,మసీదు
-world.buildings_places,library,పుస్తకాలయం
+world.buildings_places,library,గ్రంథాలయం
 world.buildings_places,post office,తపాలా కార్యాలయం
 world.buildings_places,police station,పోలీసు స్టేషను
 world.buildings_places,fire station,అగ్నిమాపక కేంద్రం
@@ -1243,12 +1243,12 @@ world.sports_fitness,sweat,చెమట
 world.sports_fitness,warm up,వార్మప్
 world.sports_fitness,fit,దృఢకాయం
 world.professions,doctor,వైద్యుడు
-world.professions,teacher,ఉపాధ్యాయ వృత్తి
+world.professions,teacher,ఉపాధ్యాయుడు
 world.professions,engineer,ఇంజనీరు
 world.professions,farmer,సేద్యగాడు
 world.professions,driver,డ్రైవరు
 world.professions,pilot,విమాన చోదకుడు
-world.professions,nurse,నర్సు వృత్తి
+world.professions,nurse,నర్సు
 world.professions,lawyer,న్యాయవాది
 world.professions,judge,న్యాయమూర్తి
 world.professions,police officer,పోలీసు అధికారి
@@ -1333,7 +1333,7 @@ world.directions,beside,పక్కనే
 world.directions,middle,నడుమ
 world.directions,where is,ఎక్కడ ఉంది
 world.directions,distance,దూరం
-world.directions,address,ఉనికి
+world.directions,address,చిరునామా
 world.directions,road sign,రహదారి గుర్తు
 world.directions,map reading,పటం చదవడం
 world.directions,lost way,దారి తప్పడం
@@ -1406,7 +1406,7 @@ world.wild_animals,turtle,తాబేలు
 world.wild_animals,rabbit,కుందేలు
 world.wild_animals,squirrel,ఉడుత
 world.wild_animals,jackal,గుంటనక్క
-world.wild_animals,kangaroo,కంగారు
+world.wild_animals,kangaroo,కాంగరూ
 world.wild_animals,panda,పాండా
 world.wild_animals,gazelle,దుప్పి
 world.farm_pets,cat,పిల్లి
@@ -1589,7 +1589,7 @@ life.produce,okra,బెండకాయ
 life.produce,radish,ముల్లంగి
 life.produce,beetroot,బీట్‌రూట్
 life.produce,pumpkin,గుమ్మడికాయ
-life.produce,lettuce,ఆకుకూర
+life.produce,lettuce,లెట్యూస్
 life.produce,coriander,కొత్తిమీర
 life.produce,parsley,పార్స్లీ
 life.produce,mint,పుదీనా
@@ -1628,7 +1628,7 @@ life.clothing,boots,పొడవైన బూట్లు
 life.clothing,pocket,జేబు
 life.clothing,button,గుండీ
 life.clothing,zipper,జిప్పు
-life.clothing,sleeve,చేతి చొక్కా
+life.clothing,sleeve,చొక్కా చేయి
 life.clothing,collar,కాలరు
 life.clothing,pajamas,నిద్ర దుస్తులు
 life.clothing,traditional dress,సంప్రదాయ దుస్తులు

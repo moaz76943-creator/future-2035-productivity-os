@@ -7,7 +7,7 @@ world.transport_travel,petrol pump,,,,,
 world.transport_travel,railway,,鉄道,철도,铁路,鐵路
 world.transport_travel,timetable train,,列車の時刻表,열차 시간표,列车时刻表,列車時刻表
 world.vehicles,battery car,,,전기 자동차,,
-world.vehicles,boarding,,搭乗,탑승,登机,登機
+world.vehicles,boarding,,搭乗,탑승,登乘,登乘
 world.vehicles,checkpoint,,検問所,검문소,检查站,檢查站
 world.vehicles,sledge,,,,,
 world.water_sea,boat trip,,船旅,보트 여행,乘船旅行,乘船旅行
@@ -23,7 +23,7 @@ world.water_sea,port city,,港町,항구 도시,港口城市,港口城市
 world.water_sea,raft,,いかだ,뗏목,木筏,木筏
 world.water_sea,river mouth,,河口,강어귀,河口,河口
 world.water_sea,sea breeze,,海風,바닷바람,海风,海風
-world.water_sea,sea level,,海抜,해수면,海平面,海平面
+world.water_sea,sea level,,海面,해수면,海平面,海平面
 world.water_sea,shipwreck,,難破船,난파선,沉船,沉船
 world.water_sea,swimming sea,,海で泳ぐ,바다에서 수영하다,在海里游泳,在海裡游泳
 world.water_sea,whirlpool,,渦,소용돌이,漩涡,漩渦
@@ -49,7 +49,7 @@ life.cooking_methods,grate,,,강판에 갈다,,
 life.produce,curry leaves,,,커리 잎,咖喱叶,咖哩葉
 life.produce,custard apple,,,슈거애플,番荔枝,番荔枝
 life.produce,raw mango,,,덜 익은 망고,青芒果,青芒果
-life.produce,ridge gourd,,,수세미오이,丝瓜,絲瓜
+life.produce,ridge gourd,,,수세미오이,有棱丝瓜,有稜絲瓜
 life.produce,soursop,,,사워삽,刺果番荔枝,刺果番荔枝
 life.relationships,elder brother,,,형,,
 life.relationships,elder sister,,,누나,,
@@ -58,7 +58,7 @@ life.relationships,mother-in-law,,,시어머니,,
 life.restaurant,flavorful,,,풍미 있는,风味浓郁的,風味濃郁的
 life.restaurant,gourmet,,,미식가,,
 life.restaurant,succulent,,,,,
-life.spices_grains,paprika,,,파프리카,,
+life.spices_grains,paprika,,,파프리카 가루,,
 life.spices_grains,sichuan pepper,,,쓰촨 후추,花椒,花椒
 study.verbs_daily,brush teeth,,,이를 닦다,,
 study.verbs_daily,make the bed,,,침대를 정리하다,,整理床鋪
@@ -69,7 +69,7 @@ common.objects,boot,,,,,
 common.objects,dish,,,,菜肴,菜餚
 common.objects,mud,,,,泥,泥
 common.objects,sandal,,,,,
-home.appliances,vacuum,,,,真空,真空
+home.appliances,vacuum,,,,吸尘器,吸塵器
 home.bedroom,side table,,,,边桌,邊桌
 home.house_rooms,shoe,,,,,
 home.house_rooms,tub,,,,,
@@ -110,7 +110,7 @@ life.spices_grains,lentil,,,,,小扁豆
 life.spices_grains,mace,,,,肉豆蔻皮,肉豆蔻皮
 life.spices_grains,oat,,,,,
 life.spices_grains,red chili powder,,,,红辣椒粉,紅辣椒粉
-life.spices_grains,sumac,,,,漆树粉,漆樹粉
+life.spices_grains,sumac,,,,盐肤木粉,鹽膚木粉
 study.adjectives,accurate,,,,准确的,
 study.adjectives,pleasant,,,,令人愉快的,令人愉快的
 study.adjectives,powerful,,,,,
@@ -159,7 +159,7 @@ common.objects,surface,,,,,表面
 common.people,worker,,,,,工人
 common.qualities,stormy,,,,,暴風雨的
 home.appliances,extension board,,,,,
-home.appliances,radiator,,,,,暖氣機
+home.appliances,radiator,,,,,暖氣片
 home.house_rooms,dustbin,,,,,
 life.clothing,handbag,,,,,手提包
 life.clothing,locket,,,,,項鍊墜盒

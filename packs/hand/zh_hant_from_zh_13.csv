@@ -62,11 +62,11 @@ life.greetings_manners,urbane,文雅
 life.greetings_manners,welcoming,熱情
 phrases.airport,could I have a blanket and a pillow,可以給我一條毯子和一個枕頭嗎
 phrases.airport,"fasten your seatbelt, please",請繫好安全帶
-phrases.airport,here is my passport and boarding pass,這是我的護照和登機牌
+phrases.airport,here is my passport and boarding pass,這是我的護照和登機證
 phrases.airport,how many bags are you checking,你託運幾件行李
 phrases.airport,I lost my suitcase,我的行李箱丟了
 phrases.airport,I need to change my seat,我需要換座位
-phrases.airport,I prefer an aisle seat,我更喜歡靠過道的座位
+phrases.airport,I prefer an aisle seat,我更喜歡靠走道的座位
 phrases.airport,"I would like a window seat, please",我想要靠窗的座位
 phrases.airport,is my flight on time,我的航班準點嗎
 phrases.airport,is the flight on time,航班準點嗎
@@ -85,7 +85,7 @@ phrases.airport,where do I check in,在哪裡辦理登機手續
 phrases.airport,where is passport control,護照檢查處在哪裡
 phrases.airport,where is the arrivals hall,到達大廳在哪裡
 phrases.airport,where is the security check,安檢在哪裡
-phrases.airport,which gate does my flight leave from,我的航班從哪個登機口出發
+phrases.airport,which gate does my flight leave from,我的航班從哪個登機門出發
 phrases.call,can I confirm your phone number,我可以確認一下您的電話號碼嗎
 phrases.call,can I leave a message,我可以留言嗎
 phrases.call,could I speak to the person in charge,我可以和負責人談談嗎
@@ -121,14 +121,14 @@ phrases.class,I forgot my notebook,我忘帶筆記本了
 phrases.class,I got a high grade on the test,我考試得了高分
 phrases.class,I need some help with this,這件事我需要一些幫助
 phrases.class,I need to finish my research paper,我需要完成我的研究論文
-phrases.class,I passed the exam,我透過了考試
+phrases.class,I passed the exam,我通過了考試
 phrases.class,is attendance mandatory,必須出席嗎
 phrases.class,let us review the last chapter,我們來複習最後一章吧
 phrases.class,let us study together at the library,我們一起去圖書館學習吧
 phrases.class,may I go to the restroom,我可以去洗手間嗎
 phrases.class,please listen carefully,請認真聽
 phrases.class,please open your books,請打開書
-phrases.class,what is your major,你的專業是什麼
+phrases.class,what is your major,你的主修是什麼
 phrases.class,when is the assignment due,作業什麼時候截止
 phrases.class,when is the next lesson,下一節課是什麼時候
 phrases.class,where is the lecture hall,階梯教室在哪裡
@@ -158,13 +158,13 @@ phrases.eat_bill,"could I have a receipt, please",可以給我一張收據嗎
 phrases.eat_bill,could we have a receipt,我們可以要一張收據嗎
 phrases.eat_bill,everything was lovely,一切都很棒
 phrases.eat_bill,I will pay for this one,這個我來付
-phrases.eat_bill,let us split the bill,我們平攤賬單吧
-phrases.eat_bill,please bring the check,請把賬單拿來
+phrases.eat_bill,let us split the bill,我們平攤帳單吧
+phrases.eat_bill,please bring the check,請把帳單拿來
 phrases.eat_bill,"thank you, it was lovely",謝謝，真是太棒了
 phrases.eat_bill,the food was very tasty,食物非常好吃
 phrases.eat_bill,the meal was excellent,這頓飯非常棒
 phrases.eat_bill,the soup was good,湯很好喝
-phrases.eat_bill,we would like to pay now,我們現在想結賬
+phrases.eat_bill,we would like to pay now,我們現在想結帳
 phrases.eat_diet,are you allergic to any medication,你對什麼藥物過敏嗎
 phrases.eat_diet,do you have gluten-free options,有無麩質的選擇嗎
 phrases.eat_diet,do you have vegetarian options,你們有素食選擇嗎
@@ -181,8 +181,8 @@ phrases.eat_order,are you ready to order,你們準備好點餐了嗎
 phrases.eat_order,can I get a takeaway box,可以給我一個打包盒嗎
 phrases.eat_order,can I have the same,我要一樣的
 phrases.eat_order,could I have some water,可以給我一些水嗎
-phrases.eat_order,could I see the menu again,可以再看一下選單嗎
-phrases.eat_order,"could I see the menu, please",我可以看看選單嗎
+phrases.eat_order,could I see the menu again,可以再看一下菜單嗎
+phrases.eat_order,"could I see the menu, please",我可以看看菜單嗎
 phrases.eat_order,could we get some more bread,可以再給我們一些麵包嗎
 phrases.eat_order,could we get some water,能給我們一些水嗎
 phrases.eat_order,everything was delicious,一切都很美味
@@ -242,7 +242,7 @@ phrases.feel,I am really excited,我真的很興奮
 phrases.feel,I am really excited about this,我對此真的很期待
 phrases.feel,I am really grateful for this,我真的很感謝這件事
 phrases.feel,I am really looking forward to it,我真的很期待
-phrases.feel,I am so tired,我一點力氣都沒有
+phrases.feel,I am so tired,我好累
 phrases.feel,I am very surprised,我非常驚訝
 phrases.feel,I feel a bit lonely,我感覺有點孤單
 phrases.feel,I feel calm,我感到平靜
@@ -262,7 +262,7 @@ phrases.formal,I appreciate your understanding,感謝您的理解
 phrases.formal,I hope this finds you well,希望您一切都好
 phrases.formal,please excuse the late reply,抱歉回覆晚了
 phrases.formal,please find the attached document,請檢視附件文件
-phrases.formal,thank you for your prompt reply,謝謝你的快速回復
+phrases.formal,thank you for your prompt reply,謝謝你的快速回覆
 phrases.friends,are we still on for tonight,今晚的約定還算數嗎
 phrases.friends,do you have any siblings,你有兄弟姐妹嗎
 phrases.friends,family always comes first,家人永遠排在第一位
@@ -299,7 +299,7 @@ phrases.hello_bye,have a lovely day,祝你有美好的一天
 phrases.hello_bye,have a safe trip home,祝你平安到家
 phrases.hello_bye,how are you doing,你最近怎麼樣
 phrases.hello_bye,how have you been,這段時間過得怎麼樣
-phrases.hello_bye,how is it going,進展如何
+phrases.hello_bye,how is it going,最近怎麼樣
 phrases.hello_bye,I have to go now,我現在得走了
 phrases.hello_bye,I will see you around,回頭見
 phrases.hello_bye,it was great seeing you,見到你真好
@@ -324,7 +324,7 @@ phrases.home_talk,I forgot my keys inside,我把鑰匙忘在裡面了
 phrases.home_talk,I need to cook dinner,我需要做晚飯
 phrases.home_talk,I need to do the laundry,我需要洗衣服
 phrases.home_talk,I need to iron my clothes,我需要熨衣服
-phrases.home_talk,I will water the plants,我來澆花
+phrases.home_talk,I will water the plants,我來澆植物
 phrases.home_talk,let it simmer for ten minutes,小火燉十分鐘
 phrases.home_talk,let us do the dishes,我們一起洗碗吧
 phrases.home_talk,let us organize the closet,我們整理一下衣櫃吧
@@ -358,7 +358,7 @@ phrases.hotel,how much is a room per night,一間房一晚多少錢
 phrases.hotel,how much is the monthly rent,每月房租是多少
 phrases.hotel,I have a booking for tonight,我今晚有預訂
 phrases.hotel,I need a quiet room,我需要一個安靜的房間
-phrases.hotel,"I would like to check in, please",我想辦理登機手續
+phrases.hotel,"I would like to check in, please",我想辦理入住手續
 phrases.hotel,is it in a quiet neighborhood,這是個安靜的街區嗎
 phrases.hotel,is the apartment furnished,這套公寓帶傢俱嗎
 phrases.hotel,my key card is not working,我的房卡打不開了
@@ -370,10 +370,10 @@ phrases.hotel,what floor is the apartment on,這套公寓在幾樓
 phrases.hotel,when can I move in,我什麼時候可以搬進來
 phrases.hotel,where is the breakfast room,早餐廳在哪裡
 phrases.hotel,who do I contact for maintenance,維修要聯絡誰
-phrases.intro,are you new here,你是第一次來嗎
+phrases.intro,are you new here,你是新來的嗎
 phrases.intro,how long have you been here,你來這裡多久了
-phrases.intro,I am a student here,我在這裡學習
-phrases.intro,I am from a small town,我來自一個小城市
+phrases.intro,I am a student here,我是這裡的學生
+phrases.intro,I am from a small town,我來自一個小鎮
 phrases.intro,I am here for work,我來這裡是為了工作
 phrases.intro,I am here on holiday,我來這裡度假
 phrases.intro,I am learning english,我在學英語
@@ -419,10 +419,10 @@ phrases.meeting,can everyone hear me clearly,大家都能聽清楚嗎
 phrases.meeting,could you clarify that point,你能解釋一下這一點嗎
 phrases.meeting,does anyone have any questions,大家有問題嗎
 phrases.meeting,I agree with this plan,我同意這個計劃
-phrases.meeting,I will send the meeting notes shortly,我很快會傳送會議記錄
+phrases.meeting,I will send the meeting notes shortly,我很快會傳送會議紀錄
 phrases.meeting,let us assign action items,我們來分配行動事項吧
 phrases.meeting,let us begin,我們開始吧
-phrases.meeting,let us look at the numbers,我們來看看資料
+phrases.meeting,let us look at the numbers,我們來看看數字
 phrases.meeting,let us review today's agenda,我們來看一下今天的議程
 phrases.meeting,let us schedule a follow-up meeting,我們安排一次後續會議吧
 phrases.meeting,let us stay on topic,我們不要偏離主題
@@ -434,16 +434,16 @@ phrases.meeting,what are our next steps,我們的下一步是什麼
 phrases.meeting,you are on mute,你的麥克風靜音了
 phrases.message,as discussed earlier,正如之前討論的
 phrases.message,check your email,檢視一下你的郵件
-phrases.message,did you get my message,你收到我的資訊了嗎
+phrases.message,did you get my message,你收到我的訊息了嗎
 phrases.message,feel free to reach out anytime,歡迎隨時聯絡我
 phrases.message,for your information,供您參考
 phrases.message,I have copied my colleague on this email,我已把同事抄送到這封郵件
 phrases.message,I hope this email finds you well,希望這封郵件送達時您一切安好
-phrases.message,I will get back to you by tomorrow,我明天之前回復你
-phrases.message,I will let you know by message,我會發資訊告訴你
-phrases.message,I will message you tonight,今晚我給你發資訊
+phrases.message,I will get back to you by tomorrow,我明天之前回覆你
+phrases.message,I will let you know by message,我會傳訊息告訴你
+phrases.message,I will message you tonight,今晚我傳訊息給你
 phrases.message,I will send you a photo,我給你發張照片
-phrases.message,I will text you later,我稍後給你發資訊
+phrases.message,I will text you later,我稍後傳訊息給你
 phrases.message,I will write to you later,我晚點給你寫信
 phrases.message,just a quick reminder,只是一個快速提醒
 phrases.message,let me know if you need anything else,如果還需要什麼請告訴我
@@ -454,14 +454,14 @@ phrases.message,please call me,請給我打電話
 phrases.message,please confirm receipt of this email,請確認收到這封郵件
 phrases.message,please find the file attached,請查收附件
 phrases.message,please let me know what works for you,請告訴我你什麼時間方便
-phrases.message,please reply when you can,方便的時候請回復
+phrases.message,please reply when you can,方便的時候請回覆
 phrases.message,please review the document below,請檢視下面的檔案
-phrases.message,send me a message when you arrive,到了給我發資訊
+phrases.message,send me a message when you arrive,到了傳訊息給我
 phrases.message,send me the address,把地址發給我
 phrases.message,sorry for the late reply,抱歉回覆得晚
 phrases.message,sorry for the late response,抱歉回覆晚了
 phrases.message,thank you for reaching out,謝謝你聯絡我
-phrases.message,thanks for your quick reply,謝謝你的快速回復
+phrases.message,thanks for your quick reply,謝謝你的快速回覆
 phrases.office,can you handle this task,你能處理這項任務嗎
 phrases.office,could you give me an update,可以告訴我最新進展嗎
 phrases.office,do you have any questions for us,你有什麼問題要問我們嗎
@@ -482,7 +482,7 @@ phrases.office,I have five years of experience,我有五年的經驗
 phrases.office,I need a short break,我需要短暫休息
 phrases.office,I need more time for this,我需要更多時間
 phrases.office,I need to take a day off,我需要請一天假
-phrases.office,I will get back to you on that,這件事我會再回復你
+phrases.office,I will get back to you on that,這件事我會再回覆你
 phrases.office,I will send it by evening,我會在晚上之前傳送
 phrases.office,I will take care of it right away,我馬上處理
 phrases.office,let me check my schedule,讓我檢視一下日程
@@ -495,7 +495,7 @@ phrases.office,please send me the final version,請把最終版發給我
 phrases.office,tell me a little about yourself,請簡單介紹一下你自己
 phrases.office,thank you for the opportunity,感謝你給我這個機會
 phrases.office,thank you for your hard work,謝謝你的辛勤工作
-phrases.office,walk me through your resume,請介紹一下你的簡歷
+phrases.office,walk me through your resume,請介紹一下你的履歷
 phrases.office,we are ahead of schedule,我們進度提前了
 phrases.office,what are your career goals,你的職業目標是什麼
 phrases.office,what are your greatest strengths,你最大的優勢是什麼
@@ -560,7 +560,7 @@ phrases.pharmacy,how should I use it,這個怎麼用
 phrases.pharmacy,I need a bandage,我需要繃帶
 phrases.pharmacy,I would like to book an appointment,我想預約
 phrases.pharmacy,is this safe for children,這對兒童安全嗎
-phrases.pharmacy,where is the nearest pharmacy,最近的藥店在哪裡
+phrases.pharmacy,where is the nearest pharmacy,最近的藥局在哪裡
 phrases.reply,above all,最重要的是
 phrases.reply,actually,其實
 phrases.reply,after all,畢竟
@@ -589,7 +589,7 @@ phrases.reply,sure thing,當然
 phrases.reply,that is true,沒錯
 phrases.reply,that sounds good to me,我覺得可以
 phrases.reply,to be clear,說清楚一點
-phrases.request,can I ask you a quick question,我可以問你一個簡單的問題嗎
+phrases.request,can I ask you a quick question,我可以問你一個簡短的問題嗎
 phrases.request,can you show me how it works,你能給我演示一下怎麼用嗎
 phrases.request,could I ask you something,我能問你件事嗎
 phrases.request,could I speak to the manager,我可以和經理談談嗎
@@ -612,7 +612,7 @@ phrases.request,how soon can this be resolved,這個多久能解決
 phrases.request,I am not satisfied with this service,我對這項服務不滿意
 phrases.request,I appreciate your patience,感謝您的耐心等待
 phrases.request,I recommend starting early,我建議早點開始
-phrases.request,I will look into it right away,我馬上去檢視
+phrases.request,I will look into it right away,我馬上去查看
 phrases.request,I would like to file a complaint,我想提出投訴
 phrases.request,let us figure this out together,我們一起解決這個問題吧
 phrases.request,let us keep it simple,我們儘量簡單
@@ -641,7 +641,7 @@ phrases.routine_talk,I am going to take a quick nap,我要小睡一會兒
 phrases.routine_talk,I am going to the gym,我去健身房
 phrases.routine_talk,I am heading to bed now,我現在要去睡覺了
 phrases.routine_talk,I am learning a new language,我在學一門新語言
-phrases.routine_talk,I am looking for a two-bedroom apartment,我在找一套兩居室的公寓
+phrases.routine_talk,I am looking for a two-bedroom apartment,我在找一間兩房公寓
 phrases.routine_talk,I am really into photography,我非常迷戀攝影
 phrases.routine_talk,I brush my teeth,我刷牙
 phrases.routine_talk,I brush my teeth twice a day,我一天刷兩次牙
@@ -664,7 +664,7 @@ phrases.routine_talk,I usually go to bed early,我通常睡得很早
 phrases.routine_talk,I usually wake up early,我通常起得很早
 phrases.routine_talk,I wake up at seven every morning,我每天早上七點起床
 phrases.routine_talk,let us go for a picnic in the park,我們去公園野餐吧
-phrases.routine_talk,let us go hiking this weekend,這個週末我們去遠足吧
+phrases.routine_talk,let us go hiking this weekend,這個週末我們去健行吧
 phrases.routine_talk,let us go to the cinema tonight,我們今晚去看電影吧
 phrases.routine_talk,let us play a game of football,我們踢場足球吧
 phrases.routine_talk,my muscles are really sore,我的肌肉很痠痛
@@ -680,17 +680,17 @@ phrases.routine_talk,the match ended in a draw,比賽以平局結束
 phrases.routine_talk,what are you watching these days,你最近在看什麼
 phrases.routine_talk,what is your favorite hobby,你最喜歡的愛好是什麼
 phrases.routine_talk,what is your favorite sport,你最喜歡什麼運動
-phrases.routine_talk,what kind of movies do you like,你喜歡什麼型別的電影
-phrases.routine_talk,what was the final score,最終比分是多少
+phrases.routine_talk,what kind of movies do you like,你喜歡什麼類型的電影
+phrases.routine_talk,what was the final score,最終比數是多少
 phrases.routine_talk,who won the match last night,昨晚的比賽誰贏了
 phrases.shop_find,can you help me find this,你能幫我找這個嗎
 phrases.shop_find,do you have a basket,你們有籃子嗎
 phrases.shop_find,do you sell phone cases,你們賣手機殼嗎
 phrases.shop_find,do you sell umbrellas,你們賣雨傘嗎
 phrases.shop_find,"I am just looking, thank you",我只是看看，謝謝
-phrases.shop_find,I need a kilo of tomatoes,我需要一公斤西紅柿
+phrases.shop_find,I need a kilo of tomatoes,我需要一公斤番茄
 phrases.shop_find,is there a market nearby,附近有市場嗎
-phrases.shop_find,is there a pharmacy nearby,附近有藥店嗎
+phrases.shop_find,is there a pharmacy nearby,附近有藥局嗎
 phrases.shop_find,is this fruit fresh,這水果新鮮嗎
 phrases.shop_find,is this item in stock,這個商品有現貨嗎
 phrases.shop_find,it needs a little more salt,還需要再加點鹽
@@ -705,9 +705,9 @@ phrases.shop_find,where can I find the batteries,電池在哪裡
 phrases.shop_find,where can I find the dairy products,乳製品在哪裡
 phrases.shop_find,where is the bakery section,麵包區在哪裡
 phrases.shop_find,where is the dairy aisle,乳製品區在哪裡
-phrases.shop_find,which aisle has the rice,大米在哪個通道
+phrases.shop_find,which aisle has the rice,白米在哪一條走道
 phrases.shop_pay,can I get a bag for this,可以給我一個袋子裝這個嗎
-phrases.shop_pay,can I get a gift receipt,可以給我禮品小票嗎
+phrases.shop_pay,can I get a gift receipt,可以給我禮物收據嗎
 phrases.shop_pay,can I pay at the counter,可以在櫃檯付款嗎
 phrases.shop_pay,do you accept cash,你們收現金嗎
 phrases.shop_pay,do you have a bag for this,有裝這個的袋子嗎
@@ -717,14 +717,14 @@ phrases.shop_pay,please keep the change,不用找零了
 phrases.shop_pay,please put it in a bag,請放進袋子裡
 phrases.shop_price,can I exchange this for another size,我可以換成別的尺碼嗎
 phrases.shop_price,can I pay in cash,我可以付現金嗎
-phrases.shop_price,can I renew the contract,我可以續簽合同嗎
+phrases.shop_price,can I renew the contract,我可以續簽合約嗎
 phrases.shop_price,can we agree on a timeline,我們能商定時間表嗎
-phrases.shop_price,can we find a middle ground,我們能找到折中辦法嗎
+phrases.shop_price,can we find a middle ground,我們能找到折衷辦法嗎
 phrases.shop_price,can we work out a deal,我們能談攏嗎
 phrases.shop_price,could you meet me halfway,我們能各讓一步嗎
 phrases.shop_price,do you have a student discount,有學生折扣嗎
 phrases.shop_price,does it include delivery,包括送貨嗎
-phrases.shop_price,does this come with a warranty,這個有保修嗎
+phrases.shop_price,does this come with a warranty,這個有保固嗎
 phrases.shop_price,how much for all of it,全部多少錢
 phrases.shop_price,how much for two of them,兩個多少錢
 phrases.shop_price,I am open to suggestions,我願意聽取建議
@@ -740,13 +740,13 @@ phrases.shop_price,let us discuss the terms clearly,我們把條款說清楚
 phrases.shop_price,let us finalize the agreement today,我們今天完成協議吧
 phrases.shop_price,let us make sure both sides are happy,讓我們確保雙方都滿意
 phrases.shop_price,let us put it in writing,我們把它寫下來吧
-phrases.shop_price,let us read the contract carefully,我們仔細讀一下合同
+phrases.shop_price,let us read the contract carefully,我們仔細讀一下合約
 phrases.shop_price,let us review the details before signing,簽字前我們先核對細節
 phrases.shop_price,that is a bit expensive,有點貴
 phrases.shop_price,that is a fair price,這個價格很合理
 phrases.shop_price,that is too much,這太多了
 phrases.shop_price,that sounds fair to me,聽起來很公平
-phrases.shop_price,that works for me,這對我可行
+phrases.shop_price,that works for me,這樣我可以
 phrases.shop_price,we have a deal,成交
 phrases.shop_price,what if we try it this way,如果我們這樣試試呢
 phrases.shop_price,what is the final price,最終價格是多少
@@ -765,7 +765,7 @@ phrases.shop_try,I need to change my clothes,我需要換衣服
 phrases.shop_try,I prefer casual clothes,我更喜歡休閒的衣服
 phrases.shop_try,I try to walk ten thousand steps a day,我儘量每天走一萬步
 phrases.shop_try,is it machine washable,可以機洗嗎
-phrases.shop_try,is there a dress code,有著裝要求嗎
+phrases.shop_try,is there a dress code,有服裝規定嗎
 phrases.shop_try,it fits perfectly,非常合適
 phrases.shop_try,it is a bit too tight around the waist,腰部有點太緊了
 phrases.shop_try,it is a little short,有點短
@@ -780,7 +780,7 @@ phrases.shop_try,that color really suits you,這個顏色真適合你
 phrases.shop_try,that jacket looks great on you,那件夾克你穿很好看
 phrases.shop_try,the color is too bright,顏色太亮了
 phrases.shop_try,these shoes are very comfortable,這雙鞋非常舒服
-phrases.shop_try,this fabric feels very soft,這面料摸起來很柔軟
+phrases.shop_try,this fabric feels very soft,這布料摸起來很柔軟
 phrases.shop_try,this shirt needs ironing,這件襯衫需要熨一下
 phrases.shop_try,what should I wear tonight,今晚我該穿什麼
 phrases.shop_try,where can I try this on,哪裡可以試穿
@@ -796,13 +796,13 @@ phrases.sights,how much is the entrance fee,門票多少錢
 phrases.sights,how old is this place,這個地方有多古老
 phrases.sights,I really enjoyed visiting this city,我很喜歡參觀這座城市
 phrases.sights,is it open on sundays,星期日開放嗎
-phrases.sights,is the guided tour worth it,導覽遊值得參加嗎
+phrases.sights,is the guided tour worth it,導覽行程值得參加嗎
 phrases.sights,is there a discount for students,學生有優惠嗎
 phrases.sights,is there a map,有地圖嗎
 phrases.sights,is this a good place for photos,這裡適合拍照嗎
 phrases.sights,is this area safe to walk around,這一帶走路安全嗎
 phrases.sights,this view is breathtaking,這景色令人歎為觀止
-phrases.sights,we are visiting for three days,我們會參觀三天
+phrases.sights,we are visiting for three days,我們會在這裡待三天
 phrases.sights,what are the must-see places here,這裡有哪些必去的地方
 phrases.sights,what is that building called,那座建築叫什麼名字
 phrases.sights,what is this place famous for,這個地方以什麼聞名
@@ -833,10 +833,10 @@ phrases.smalltalk,what are your plans for today,你今天有什麼計劃
 phrases.smalltalk,what do you do in your free time,你空閒時間做什麼
 phrases.smalltalk,what do you do on weekends,你週末做什麼
 phrases.smalltalk,what do you like to do,你喜歡做什麼
-phrases.sorry,excuse me for a moment,請稍等一下
+phrases.sorry,excuse me for a moment,不好意思，失陪一下
 phrases.sorry,I am so sorry,非常抱歉
 phrases.sorry,I am sorry about yesterday,對不起昨天的事
-phrases.sorry,I did not hear you properly,我沒聽清你說的話
+phrases.sorry,I did not hear you properly,我沒聽清楚你說的話
 phrases.sorry,it was my mistake,這是我的錯
 phrases.sorry,my apologies for the mix-up,對不起造成了混亂
 phrases.sorry,please forgive me,請原諒我
@@ -848,7 +848,7 @@ phrases.sorry,that was not my intention,這不是我的本意
 phrases.tech,can you restart the computer,你能重啟電腦嗎
 phrases.tech,can you send me the link,你能把連結發給我嗎
 phrases.tech,click on the download button,點選下載按鈕
-phrases.tech,do you have a charger I can borrow,你有我可以用的充電器嗎
+phrases.tech,do you have a charger I can borrow,你有充電器可以借我嗎
 phrases.tech,have you tried restarting it,你試過重啟嗎
 phrases.tech,how do I connect to the printer,怎麼連線印表機
 phrases.tech,how do I connect to the wi-fi,我怎麼連線無線網路
@@ -857,18 +857,18 @@ phrases.tech,how do I turn this on,怎麼打開這個
 phrases.tech,I cannot open the file,我打不開檔案
 phrases.tech,I lost my wi-fi connection,我的無線網路斷了
 phrases.tech,I received a notification,我收到了一條通知
-phrases.tech,log in to your account,登入你的賬戶
+phrases.tech,log in to your account,登入你的帳戶
 phrases.tech,make sure to back up your files,記得備份你的檔案
-phrases.tech,my laptop froze,我的膝上型電腦卡住了
+phrases.tech,my laptop froze,我的筆記型電腦卡住了
 phrases.tech,my phone battery is low,我的手機電量不足
 phrases.tech,my phone is not working,我的手機不能用
 phrases.tech,my storage is almost full,我的儲存空間快滿了
 phrases.tech,please share the file with me,請把檔案分享給我
-phrases.tech,please update the app,請更新這個應用
+phrases.tech,please update the app,請更新這個應用程式
 phrases.tech,please update the software,請更新軟體
 phrases.tech,put your phone on silent mode,請把手機調成靜音
-phrases.tech,remember to log out,記得退出登入
-phrases.tech,the app needs an update,這個應用需要更新
+phrases.tech,remember to log out,記得登出
+phrases.tech,the app needs an update,這個應用程式需要更新
 phrases.tech,the connection is very slow,網路連線非常慢
 phrases.tech,the internet is really slow today,今天網路真的很慢
 phrases.tech,the screen is frozen,螢幕卡住了
@@ -880,7 +880,7 @@ phrases.thanks,"could you repeat that, please",請再說一遍好嗎
 phrases.thanks,do not mention it,別客氣
 phrases.thanks,do not worry about it,別擔心
 phrases.thanks,I am thankful for your support,感謝你的支援
-phrases.thanks,I appreciate your kind words,我很感謝你的好話
+phrases.thanks,I appreciate your kind words,我很感謝你溫暖的話語
 phrases.thanks,my pleasure,不客氣
 phrases.thanks,no problem at all,完全沒問題
 phrases.thanks,please help yourself,請隨意取用
@@ -896,12 +896,12 @@ phrases.thanks,that was very thoughtful of you,你真是太體貼了
 phrases.time_plans,a few days ago,幾天前
 phrases.time_plans,are you free tomorrow,你明天有空嗎
 phrases.time_plans,as soon as possible,儘快
-phrases.time_plans,how long will it take,需要多長時間
+phrases.time_plans,how long will it take,需要多久
 phrases.time_plans,I am free after lunch,午飯後我有空
 phrases.time_plans,I am free tomorrow,明天我有空
 phrases.time_plans,I am free tomorrow morning,明天早上我有空
 phrases.time_plans,I am running a bit late,我會晚到一點
-phrases.time_plans,I will arrive a little early,我會早到一會兒
+phrases.time_plans,I will arrive a little early,我會提早到一點
 phrases.time_plans,I will be right back,我馬上回來
 phrases.time_plans,I will be there at noon,我中午到那裡
 phrases.time_plans,I will be there on time,我會準時到
@@ -920,10 +920,10 @@ phrases.time_plans,what are you doing tonight,你今晚做什麼
 phrases.time_plans,what day is it,今天星期幾
 phrases.time_plans,what time does it open,幾點開門
 phrases.time_plans,what time is it now,現在幾點了
-phrases.transport,"buckle up, everyone",請大家系好安全帶
+phrases.transport,"buckle up, everyone",請大家繫好安全帶
 phrases.transport,check your mirrors before turning,轉彎前檢查後視鏡
-phrases.transport,do I need to change trains,我需要換乘嗎
-phrases.transport,does this bus go to the airport,這輛公交車去機場嗎
+phrases.transport,do I need to change trains,我需要轉車嗎
+phrases.transport,does this bus go to the airport,這班公車有到機場嗎
 phrases.transport,does this train stop at the airport,這趟火車在機場停嗎
 phrases.transport,drive safely,請小心駕駛
 phrases.transport,"fill it up, please",請加滿油
@@ -931,24 +931,24 @@ phrases.transport,follow the GPS directions,按導航指示走
 phrases.transport,how many stops until the station,到車站還有幾站
 phrases.transport,how much is a day ticket,一日票多少錢
 phrases.transport,I am training for a marathon,我在為馬拉松訓練
-phrases.transport,I have a flat tire,我的輪胎爆了
-phrases.transport,is it an automatic or manual car,這是自動擋還是手動擋
+phrases.transport,I have a flat tire,我的輪胎沒氣了
+phrases.transport,is it an automatic or manual car,這是自排還是手排
 phrases.transport,is parking free here,這裡停車免費嗎
 phrases.transport,is there a parking space included,包含停車位嗎
-phrases.transport,is this the right bus,這是正確的公交車嗎
+phrases.transport,is this the right bus,我搭這班公車對嗎
 phrases.transport,keep your eyes on the road,眼睛要看著路
 phrases.transport,let us take the highway,我們走高速公路吧
 phrases.transport,my car broke down,我的車壞了
 phrases.transport,"one ticket to the city center, please",請給我一張去市中心的票
 phrases.transport,please wake me at the next stop,請在下一站叫醒我
-phrases.transport,"slow down, there is a speed bump",慢一點，前面有減速帶
+phrases.transport,"slow down, there is a speed bump",慢一點，前面有減速丘
 phrases.transport,there is road construction ahead,前方有道路施工
 phrases.transport,turn on the headlights,打開大燈
 phrases.transport,watch out,小心
-phrases.transport,we are stuck in traffic,我們堵在路上了
+phrases.transport,we are stuck in traffic,我們塞在路上了
 phrases.transport,what time does the next train arrive,下一趟火車幾點到
 phrases.transport,what time is the last train,末班火車幾點
-phrases.transport,where can I buy a metro card,在哪裡可以買地鐵卡
+phrases.transport,where can I buy a metro card,在哪裡可以買捷運卡
 phrases.transport,where can I get a shopping cart,在哪裡可以拿購物車
 phrases.transport,where can I park here,我在這裡可以停在哪裡
 phrases.transport,where do I get off,我應該在哪裡下車
@@ -956,7 +956,7 @@ phrases.transport,where does this bus stop,這輛公共汽車在哪裡停
 phrases.transport,where does this train go,這列火車去哪裡
 phrases.transport,where is the nearest gas station,最近的加油站在哪裡
 phrases.transport,where is the ticket office,售票處在哪裡
-phrases.transport,which bus goes to the museum,哪路公共汽車去博物館
+phrases.transport,which bus goes to the museum,哪一班公車去博物館
 phrases.transport,which line goes downtown,哪條線去市中心
 phrases.transport,which train goes to downtown,哪趟火車去市中心
 phrases.weather,bring an umbrella,帶把傘
@@ -980,7 +980,7 @@ phrases.weather,it is very windy today,今天風很大
 phrases.weather,it is warm and humid,天氣又暖又潮溼
 phrases.weather,it is warm today,今天很暖和
 phrases.weather,it might snow tomorrow,明天可能下雪
-phrases.weather,let us stay indoors today,我們今天待在家裡吧
+phrases.weather,let us stay indoors today,我們今天待在室內吧
 phrases.weather,the rain has stopped,雨停了
 phrases.weather,the sky is clear,天空很晴朗
 phrases.weather,the sky is clear tonight,今晚天空很晴朗
@@ -1008,9 +1008,9 @@ phrases.wishes,have fun at the party,祝你在派對上玩得開心
 phrases.wishes,I am so happy for you,我為你感到非常高興
 phrases.wishes,I believe in you,我相信你
 phrases.wishes,I wish you all the best,祝你一切順利
-phrases.wishes,"keep going, you are almost there",繼續，你快成功了
+phrases.wishes,"keep going, you are almost there",繼續，你就快到了
 phrases.wishes,keep pushing forward,繼續向前
-phrases.wishes,keep up the good work,繼續保持
+phrases.wishes,keep up the good work,繼續保持好表現
 phrases.wishes,may your new home bring you happiness,願新家給你帶來幸福
 phrases.wishes,mistakes help you grow,錯誤能幫助你成長
 phrases.wishes,never stop learning,學無止境
@@ -1019,7 +1019,7 @@ phrases.wishes,stay focused on your goal,專注於你的目標
 phrases.wishes,stay positive and patient,保持積極和耐心
 phrases.wishes,take it one step at a time,一步一步來
 phrases.wishes,welcome home,歡迎回家
-phrases.wishes,well done on your achievement,你的成就做得很好
+phrases.wishes,well done on your achievement,做得非常好，恭喜你取得這項成就
 phrases.wishes,wishing you continued success,祝你繼續取得成功
 phrases.wishes,you are making great progress,你進步很大
 phrases.wishes,you can do it,你可以的
@@ -1029,7 +1029,7 @@ phrases.wishes,you have got this,你一定行
 study.core_verbs,allocate,分配
 study.core_verbs,architect,架構
 study.core_verbs,articulate,闡述
-study.core_verbs,brainstorm,頭腦風暴
+study.core_verbs,brainstorm,腦力激盪
 study.core_verbs,calibrate,校準
 study.core_verbs,circulate,傳播
 study.core_verbs,conceptualize,構想
@@ -1051,16 +1051,16 @@ study.core_verbs,prototype,試製
 study.core_verbs,quantify,量化
 study.core_verbs,scale,擴大
 study.core_verbs,standardize,標準化
-study.core_verbs,strategize,制定戰略
+study.core_verbs,strategize,制定策略
 study.core_verbs,streamline,精簡
 study.core_verbs,synthesize,綜合
-study.core_verbs,visualize,想象
+study.core_verbs,visualize,想像
 study.grammar_links,accordingly,因此
 study.grammar_links,additionally,另外
 study.grammar_links,assuming,假設
 study.grammar_links,comparatively,相對地
-study.grammar_links,consequently,結果
-study.grammar_links,conversely,相反
+study.grammar_links,consequently,因此
+study.grammar_links,conversely,反之
 study.grammar_links,correspondingly,相應地
 study.grammar_links,evidently,顯然
 study.grammar_links,explicitly,明確地
@@ -1083,7 +1083,7 @@ study.grammar_links,supposing,假如
 study.grammar_links,thereby,由此
 study.grammar_links,thereupon,隨即
 study.grammar_links,whereby,藉以
-study.language_learning,preposition word,介詞
+study.language_learning,preposition word,介系詞
 study.numbers_time,annum,年
 study.numbers_time,asynchronous,非同步的
 study.numbers_time,belated,遲來的
@@ -1110,7 +1110,7 @@ study.numbers_time,provisional,臨時的
 study.numbers_time,punctual,守時的
 study.numbers_time,punctuality,守時
 study.numbers_time,quadrennial,四年一次的
-study.numbers_time,quarterly,每季度一次的
+study.numbers_time,quarterly,每季一次的
 study.numbers_time,rate,速率
 study.numbers_time,ratio,比例
 study.numbers_time,recurrence,重現
@@ -1136,27 +1136,27 @@ study.polite_phrases,I am honored,我深感榮幸
 study.polite_phrases,I am obliged,不勝感激
 study.polite_phrases,I kindly request,我懇請
 study.polite_phrases,I value your input,我重視您的意見
-study.polite_phrases,I would be honored to,我很榮幸
+study.polite_phrases,I would be honored to,我將深感榮幸
 study.polite_phrases,I would be most appreciative,我將非常感謝
 study.polite_phrases,I would be most grateful,我將非常感激
 study.polite_phrases,I would be most obliged,我將不勝感激
 study.polite_phrases,I would like to propose,我想提議
 study.polite_phrases,It would be my pleasure,這是我的榮幸
-study.polite_phrases,Kind regards,祝好
+study.polite_phrases,Kind regards,祝順心
 study.polite_phrases,Kindly let me know,請告知我
 study.polite_phrases,may I have a moment,能給我一點時間嗎
 study.polite_phrases,May I offer my assistance,我能幫您嗎
 study.polite_phrases,May I suggest,我可以建議嗎
 study.polite_phrases,Please accept my apologies,請接受我的歉意
 study.polite_phrases,Please accept my gratitude,請接受我的謝意
-study.polite_phrases,Please advise,請給予建議
+study.polite_phrases,Please advise,煩請告知
 study.polite_phrases,Please allow me to,請允許我
 study.polite_phrases,Please allow me to clarify,請允許我說明
-study.polite_phrases,Please feel free to reach out,請隨時聯絡我們
-study.polite_phrases,Please find attached,請查收附件
+study.polite_phrases,Please feel free to reach out,請隨時聯絡
+study.polite_phrases,Please find attached,隨信附上附件
 study.polite_phrases,Please find enclosed,隨信附上
 study.polite_phrases,please go ahead,請繼續
-study.polite_phrases,please let me know,請讓我知道
+study.polite_phrases,please let me know,請告訴我
 study.polite_phrases,Respectfully,敬上
 study.polite_phrases,Respectfully yours,謹上
 study.polite_phrases,Should you need anything,如果您有需要
@@ -1164,11 +1164,11 @@ study.polite_phrases,sorry for the inconvenience,很抱歉給您帶來不便
 study.polite_phrases,Thank you for your cooperation,感謝您的合作
 study.polite_phrases,thank you for your patience,感謝您的耐心
 study.polite_phrases,that sounds good,聽起來不錯
-study.polite_phrases,Warm regards,致以親切問候
+study.polite_phrases,Warm regards,敬祝安好
 study.polite_phrases,With appreciation,謹致謝意
-study.polite_phrases,With kind regards,致以良好祝願
+study.polite_phrases,With kind regards,祝順心
 study.polite_phrases,Would it be possible to,是否可以
-study.polite_phrases,Yours sincerely,此致敬禮
+study.polite_phrases,Yours sincerely,敬上
 study.subjects,accounting,會計學
 study.subjects,algebra,代數
 study.subjects,Arabic language,阿拉伯語
@@ -1190,11 +1190,11 @@ study.subjects,politics,政治學
 study.subjects,sociology,社會學
 study.subjects,zoology,動物學
 world.farm,bullock cart,牛車
-world.farm,cut crops,收割莊稼
-world.farm,dairy farm,奶牛場
+world.farm,cut crops,收割農作物
+world.farm,dairy farm,乳牛場
 world.farm,farm land,農田
 world.farm,organic farming,有機農業
-world.farm,pesticide,殺蟲劑
+world.farm,pesticide,農藥
 world.farm,poultry farm,家禽養殖場
 world.farm,rural,農村的
 world.farm,sickle,鐮刀
@@ -1209,30 +1209,30 @@ world.jobs_sports,champion,冠軍
 world.jobs_sports,cleaner,清潔工
 world.jobs_sports,coach,教練
 world.jobs_sports,cricket bat,板球拍
-world.jobs_sports,cycling,騎行
+world.jobs_sports,cycling,騎自行車
 world.jobs_sports,goalkeeper,守門員
 world.jobs_sports,interpreter,口譯員
 world.jobs_sports,photographer,攝影師
 world.jobs_sports,race track,賽道
-world.jobs_sports,security guard,保安
+world.jobs_sports,security guard,保全人員
 world.jobs_sports,swimming pool lane,泳道
 world.jobs_sports,tournament,錦標賽
 world.jobs_sports,veterinary doctor,獸醫
 world.jobs_sports,waiter job,服務員
 world.safety,danger sign,危險標誌
 world.safety,electric shock,觸電
-world.safety,emergency number call,撥打急救電話
+world.safety,emergency number call,撥打緊急電話
 world.safety,evacuation,疏散
-world.safety,fire alarm,火災報警器
+world.safety,fire alarm,火災警報器
 world.safety,first aider,急救員
-world.safety,helmet required,必須佩戴頭盔
+world.safety,helmet required,必須戴安全帽
 world.safety,life jacket,救生衣
 world.safety,rescue,救援
-world.safety,speed bump,減速帶
+world.safety,speed bump,減速丘
 world.safety,stay calm,保持冷靜
-world.safety,wet floor,地面溼滑
+world.safety,wet floor,地板濕滑
 world.shapes_sizes,cone shape,圓錐形
-world.shapes_sizes,cube shape,立方形
+world.shapes_sizes,cube shape,立方體形
 world.shapes_sizes,cylinder shape,圓柱形
 world.shapes_sizes,diagonal,對角線
 world.shapes_sizes,extra large,特大

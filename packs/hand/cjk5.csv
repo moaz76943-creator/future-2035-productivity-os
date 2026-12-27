@@ -24,14 +24,14 @@ home.tools_repair,winch,,ウインチ,윈치,绞盘,絞盤
 home.tools_repair,yoke,,くびき,멍에,轭,軛
 life.body_health,antibiotic,,抗生物質,항생제,抗生素,抗生素
 life.body_health,artery,,動脈,동맥,动脉,動脈
-life.body_health,belch,,げっぷ,트림,打嗝,打嗝
+life.body_health,belch,,げっぷ,트림,打饱嗝,打飽嗝
 life.body_health,bleed,,出血する,출혈하다,流血,流血
 life.body_health,blister,,水ぶくれ,물집,水疱,水皰
 life.body_health,blush,,赤面する,얼굴을 붉히다,脸红,臉紅
 life.body_health,callus,,,굳은살,老茧,老繭
 life.body_health,cavity,,虫歯,충치,蛀牙,蛀牙
 life.body_health,cerebellum,,小脳,소뇌,,
-life.body_health,cramp,,けいれん,경련,抽筋,抽筋
+life.body_health,cramp,,こむら返り,근육 경련,抽筋,抽筋
 life.body_health,dandruff,,ふけ,비듬,头皮屑,頭皮屑
 life.body_health,dimple,,,,,
 life.body_health,eardrum,,鼓膜,고막,耳膜,耳膜
@@ -132,7 +132,7 @@ world.environment,whirlwind,,つむじ風,회오리바람,旋风,旋風
 world.environment,windmill,,風車,풍차,风车,風車
 world.wild_animals,alpaca,,アルパカ,알파카,羊驼,
 world.wild_animals,anteater,,アリクイ,개미핥기,食蚁兽,
-world.wild_animals,antler,,枝角,뿔,鹿角,鹿角
+world.wild_animals,antler,,枝角,사슴뿔,鹿角,鹿角
 world.wild_animals,armadillo,,アルマジロ,아르마딜로,犰狳,
 world.wild_animals,baboon,,ヒヒ,비비,狒狒,
 world.wild_animals,badger,,アナグマ,오소리,獾,
@@ -160,7 +160,7 @@ world.wild_animals,otter,,カワウソ,수달,水獭,
 world.wild_animals,panther,,,,黑豹,黑豹
 world.wild_animals,platypus,,カモノハシ,오리너구리,鸭嘴兽,
 world.wild_animals,python,,ニシキヘビ,비단뱀,蟒蛇,蟒蛇
-world.wild_animals,raccoon,,アライグマ,너구리,浣熊,浣熊
+world.wild_animals,raccoon,,アライグマ,라쿤,浣熊,浣熊
 world.wild_animals,rattlesnake,,ガラガラヘビ,방울뱀,响尾蛇,響尾蛇
 world.wild_animals,rhino,,,,,
 world.wild_animals,skunk,,スカンク,스컹크,臭鼬,臭鼬

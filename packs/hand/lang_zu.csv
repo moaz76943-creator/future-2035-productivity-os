@@ -53,7 +53,7 @@ home.tools_repair,wrench,
 home.tools_repair,pliers,
 home.tools_repair,saw,
 home.tools_repair,drill,
-home.tools_repair,nail,uzipho
+home.tools_repair,nail,isipikili
 home.tools_repair,screw,
 home.tools_repair,bolt,
 home.tools_repair,nut,
@@ -410,7 +410,7 @@ life.relationships,grandfather,ubabamkhulu
 life.relationships,grandmother,ugogo
 life.relationships,nephew,
 life.relationships,niece,
-life.relationships,twin,amawele
+life.relationships,twin,iwele
 life.relationships,husband,
 life.relationships,wife,
 life.relationships,in-laws,
@@ -968,7 +968,7 @@ world.geography,continent,
 world.geography,north,enyakatho
 world.geography,south,eningizimu
 world.geography,east,impumalanga
-world.geography,west,ntshonalanga
+world.geography,west,intshonalanga
 world.geography,globe,
 world.water_sea,wave,
 world.water_sea,tide,
@@ -1579,7 +1579,7 @@ life.produce,strawberry,
 life.produce,guava,
 life.produce,papaya,
 life.produce,tomato,utamatisi
-life.produce,potato,amazambane
+life.produce,potato,izambane
 life.produce,eggplant,
 life.produce,cauliflower,
 life.produce,cabbage,

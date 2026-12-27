@@ -2,16 +2,16 @@ branch,en,ms,vi,ko,ja,bn,ar,fa,ur,zh,th,sr
 life.food_drink,sour,masam,chua,신,酸っぱい,টক,حامض,ترش,کھٹا,酸的,เปรี้ยว,кисео
 life.food_drink,spicy,pedas,cay,매운,辛い,ঝাল,حار,تند,مسالے دار,辣的,เผ็ด,љут
 life.food_drink,fresh,segar,tươi,신선한,新鮮な,তাজা,طازج,تازه,تازہ,新鲜的,สด,свеж
-life.food_drink,lemon,lemon,chanh,레몬,レモン,লেবু,ليمون,لیمو,لیموں,柠檬,มะนาว,лимун
+life.food_drink,lemon,lemon,chanh,레몬,レモン,লেবু,ليمون,لیمو,لیموں,柠檬,เลมอน,лимун
 life.food_drink,onion,bawang besar,hành tây,양파,玉ねぎ,পেঁয়াজ,بصل,پیاز,پیاز,洋葱,หัวหอม,црни лук
 life.food_drink,carrot,lobak merah,cà rốt,당근,にんじん,গাজর,جزر,هویج,گاجر,胡萝卜,แครอท,шаргарепа
 life.food_drink,garlic,bawang putih,tỏi,마늘,にんにく,রসুন,ثوم,سیر,لہسن,大蒜,กระเทียม,бели лук
 life.food_drink,ginger,halia,gừng,생강,しょうが,আদা,زنجبيل,زنجبیل,ادرک,姜,ขิง,ђумбир
-life.food_drink,pepper,lada,tiêu,후추,コショウ,গোলমরিচ,فلفل,فلفل,مرچ,胡椒,พริกไทย,бибер
+life.food_drink,pepper,lada,tiêu,후추,コショウ,গোলমরিচ,فلفل,فلفل,کالی مرچ,胡椒,พริกไทย,бибер
 life.food_drink,waffle,wafel,bánh waffle,와플,ワッフル,ওয়াফল,وافل,وافل,ویفل,华夫饼,วาฟเฟิล,вафл
 life.food_drink,falafel,falafel,falafel,팔라펠,ファラフェル,ফালাফেল,فلافل,فلافل,فلافل,炸豆丸子,ฟาลาเฟล,фалафел
 life.food_drink,protein,protein,chất đạm,단백질,タンパク質,প্রোটিন,بروتين,پروتئین,پروٹین,蛋白质,โปรตีน,протеин
-life.food_drink,spinach,bayam,rau chân vịt,시금치,ほうれん草,পালং শাক,سبانخ,اسفناج,پالک,菠菜,ผักโขม,спанаћ
+life.food_drink,spinach,bayam,rau chân vịt,시금치,ほうれん草,পালং শাক,سبانخ,اسفناج,پالک,菠菜,ผักปวยเล้ง,спанаћ
 life.food_drink,vitamin,vitamin,vitamin,비타민,ビタミン,ভিটামিন,فيتامين,ویتامین,وٹامن,维生素,วิตามิน,витамин
 life.food_drink,cucumber,timun,dưa chuột,오이,きゅうり,শসা,خيار,خیار,کھیرا,黄瓜,แตงกวา,краставац
 life.food_drink,pineapple,nanas,dứa,파인애플,パイナップル,আনারস,أناناس,آناناس,انناس,菠萝,สับปะรด,ананас
@@ -48,7 +48,7 @@ life.sweets_snacks,lollipop,lolipop,kẹo mút,막대사탕,ペロペロキャ�
 life.sweets_snacks,pretzels,pretzel,bánh quy xoắn,프레첼,プレッツェル,প্রেটজেল,بريتزل,پرتزل,پریٹزل,椒盐卷饼,เพรทเซล,переци
 life.sweets_snacks,cheesecake,kek keju,bánh phô mai,치즈케이크,チーズケーキ,চিজকেক,تشيز كيك,چیزکیک,چیز کیک,芝士蛋糕,ชีสเค้ก,чизкејк
 life.meat_fish,meat shop,kedai daging,cửa hàng thịt,정육점,肉屋,মাংসের দোকান,محل لحوم,گوشت‌فروشی,گوشت کی دکان,肉店,ร้านขายเนื้อ,месара
-life.meat_fish,fish market,pasar ikan,chợ cá,수산 시장,魚市場,মাছের বাজার,سوق السمك,بازار ماهی,مچھلی منڈی,鱼市,ตลาดปลา,рибарница
+life.meat_fish,fish market,pasar ikan,chợ cá,수산 시장,魚市場,মাছের বাজার,سوق السمك,بازار ماهی,مچھلی منڈی,鱼市,ตลาดปลา,рибља пијаца
 life.meat_fish,dried fish,ikan kering,cá khô,건어물,干物,শুঁটকি মাছ,سمك مجفف,ماهی خشک,خشک مچھلی,鱼干,ปลาแห้ง,сушена риба
 life.meat_fish,fried fish,ikan goreng,cá chiên,생선튀김,魚のフライ,ভাজা মাছ,سمك مقلي,ماهی سرخ‌شده,تلی ہوئی مچھلی,炸鱼,ปลาทอด,пржена риба
 life.meat_fish,grilled fish,ikan bakar,cá nướng,생선구이,焼き魚,পোড়া মাছ,سمك مشوي,ماهی کبابی,گرل کی ہوئی مچھلی,烤鱼,ปลาย่าง,риба на жару
@@ -61,9 +61,9 @@ life.dairy_bakery,pastry,pastri,bánh ngọt,페이스트리,ペストリー,প
 life.dairy_bakery,cheddar,cheddar,phô mai cheddar,체더치즈,チェダーチーズ,চেডার,شيدر,چدار,چیڈر,切达干酪,เชดดาร์,чедар
 life.dairy_bakery,mozzarella,mozzarella,mozzarella,모차렐라,モッツァレラ,মোজারেলা,موزاريلا,موزارلا,موزاریلا,马苏里拉,มอสซาเรลลา,моцарела
 life.dairy_bakery,sour cream,krim masam,kem chua,사워크림,サワークリーム,সাওয়ার ক্রিম,قشدة حامضة,خامه ترش,کھٹی کریم,酸奶油,ซาวครีม,павлака
-life.dairy_bakery,pita bread,roti pita,bánh mì pita,피타 빵,ピタパン,পিটা রুটি,خبز عربي,نان پیتا,پیٹا بریڈ,皮塔饼,ขนมปังพิต้า,пита
+life.dairy_bakery,pita bread,roti pita,bánh mì pita,피타 빵,ピタパン,পিটা রুটি,خبز عربي,نان پیتا,پیٹا بریڈ,皮塔饼,ขนมปังพิต้า,пита хлеб
 life.dairy_bakery,bread roll,,bánh mì cuộn,롤빵,ロールパン,,خبز صغير,,بن,小面包,ขนมปังก้อน,земичка
-life.dairy_bakery,powdered milk,susu serbuk,sữa bột,분유,粉ミルク,গুঁড়ো দুধ,حليب مجفف,شیر خشک,پاؤڈر دودھ,奶粉,นมผง,млеко у праху
+life.dairy_bakery,powdered milk,susu serbuk,sữa bột,분말 우유,粉末ミルク,গুঁড়ো দুধ,حليب مجفف,شیر خشک,پاؤڈر دودھ,奶粉,นมผง,млеко у праху
 life.dairy_bakery,condensed milk,susu pekat,sữa đặc,연유,練乳,কনডেন্সড মিল্ক,حليب مكثف,شیر تغلیظ‌شده,گاڑھا دودھ,炼乳,นมข้นหวาน,згуснуто млеко
 life.dairy_bakery,cottage cheese,keju kotej,phô mai tươi,코티지치즈,カッテージチーズ,কটেজ চিজ,جبن قريش,پنیر کاتج,کاٹیج چیز,农家干酪,คอทเทจชีส,свежи сир
 life.dairy_bakery,fresh cream,krim segar,kem tươi,생크림,生クリーム,ফ্রেশ ক্রিম,قشدة طازجة,خامه تازه,تازہ کریم,鲜奶油,ครีมสด,слатка павлака
@@ -74,9 +74,9 @@ life.drinks,milk tea,teh susu,trà sữa,밀크티,ミルクティー,দুধ 
 life.drinks,cold water,air sejuk,nước lạnh,찬물,冷たい水,ঠান্ডা পানি,ماء بارد,آب سرد,ٹھنڈا پانی,冷水,น้ำเย็น,хладна вода
 life.drinks,ginger tea,teh halia,trà gừng,생강차,しょうが茶,আদা চা,شاي بالزنجبيل,چای زنجبیل,ادرک کی چائے,姜茶,ชาขิง,чај од ђумбира
 life.drinks,herbal tea,teh herba,trà thảo mộc,허브차,ハーブティー,হারবাল চা,شاي أعشاب,دمنوش,ہربل چائے,花草茶,ชาสมุนไพร,биљни чај
-life.drinks,warm water,air suam,nước ấm,따뜻한 물,ぬるま湯,কুসুম গরম পানি,ماء دافئ,آب گرم,گرم پانی,温水,น้ำอุ่น,топла вода
+life.drinks,warm water,air suam,nước ấm,따뜻한 물,ぬるま湯,কুসুম গরম পানি,ماء دافئ,آب ولرم,گرم پانی,温水,น้ำอุ่น,топла вода
 life.drinks,fruit juice,jus buah,nước ép trái cây,과일 주스,フルーツジュース,ফলের রস,عصير فواكه,آبمیوه,پھلوں کا جوس,果汁,น้ำผลไม้,воћни сок
-life.drinks,lemon water,air lemon,nước chanh,레몬수,レモン水,লেবুর পানি,ماء بالليمون,آب لیمو,لیموں پانی,柠檬水,น้ำมะนาว,вода са лимуном
+life.drinks,lemon water,air lemon,nước chanh,레몬수,レモン水,লেবুর পানি,ماء بالليمون,آب لیمو,لیموں پانی,柠檬水,น้ำเลมอน,вода са лимуном
 life.drinks,energy drink,minuman tenaga,nước tăng lực,에너지 드링크,エナジードリンク,এনার্জি ড্রিংক,مشروب طاقة,نوشیدنی انرژی‌زا,انرجی ڈرنک,能量饮料,เครื่องดื่มชูกำลัง,енергетско пиће
 life.drinks,drinking water,air minuman,nước uống,식수,飲料水,পানীয় জল,ماء الشرب,آب آشامیدنی,پینے کا پانی,饮用水,น้ำดื่ม,вода за пиће
 life.drinks,instant coffee,kopi segera,cà phê hòa tan,인스턴트 커피,インスタントコーヒー,ইনস্ট্যান্ট কফি,قهوة سريعة التحضير,قهوه فوری,انسٹنٹ کافی,速溶咖啡,กาแฟสำเร็จรูป,инстант кафа
@@ -97,7 +97,7 @@ home.appliances,water purifier,penapis air,máy lọc nước,정수기,浄水�
 home.electronics,charging cable,kabel pengecas,dây sạc,충전 케이블,充電ケーブル,চার্জিং ক্যাবল,كابل شحن,کابل شارژ,چارجنگ کیبل,充电线,สายชาร์จ,кабл за пуњење
 home.electronics,wireless mouse,tetikus tanpa wayar,chuột không dây,무선 마우스,ワイヤレスマウス,ওয়্যারলেস মাউস,فأرة لاسلكية,ماوس بی‌سیم,وائرلیس ماؤس,无线鼠标,เมาส์ไร้สาย,бежични миш
 home.appliances,water dispenser,dispenser air,máy nước uống,,ウォーターサーバー,ওয়াটার ডিসপেনসার,موزع مياه,آبسردکن,واٹر ڈسپنسر,饮水机,ตู้กดน้ำ,апарат за воду
-home.electronics,game controller,alat kawalan permainan,tay cầm chơi game,게임 컨트롤러,ゲームコントローラー,গেম কন্ট্রোলার,ذراع ألعاب,دسته بازی,گیم کنٹرولر,游戏手柄,จอยเกม,џојстик
+home.electronics,game controller,alat kawalan permainan,tay cầm chơi game,게임 컨트롤러,ゲームコントローラー,গেম কন্ট্রোলার,ذراع ألعاب,دسته بازی,گیم کنٹرولر,游戏手柄,จอยเกม,контролер за игре
 home.electronics,fitness tracker,penjejak kecergasan,vòng đeo theo dõi sức khỏe,피트니스 트래커,フィットネストラッカー,ফিটনেস ট্র্যাকার,متتبع اللياقة,ردیاب تناسب اندام,فٹنس ٹریکر,健身手环,สายรัดข้อมือฟิตเนส,фитнес наруквица
 home.appliances,induction cooker,dapur induksi,bếp từ,인덕션,電磁調理器,ইন্ডাকশন কুকার,موقد حثي,اجاق القایی,انڈکشن چولہا,电磁炉,เตาแม่เหล็กไฟฟ้า,индукциони шпорет
 home.appliances,voltage stabilizer,penstabil voltan,ổn áp,전압 안정기,電圧安定器,ভোল্টেজ স্টেবিলাইজার,منظم جهد,استابیلایزر ولتاژ,وولٹیج اسٹیبلائزر,稳压器,เครื่องปรับแรงดันไฟฟ้า,стабилизатор напона
@@ -117,7 +117,7 @@ home.furniture,computer chair,kerusi komputer,ghế máy tính,컴퓨터 의자,
 home.bedding_laundry,mosquito net,kelambu,màn chống muỗi,모기장,蚊帳,মশারি,ناموسية,پشه‌بند,مچھر دانی,蚊帐,มุ้ง,мрежа против комараца
 home.bedding_laundry,neck pillow,bantal leher,gối cổ,목베개,ネックピロー,নেক পিলো,وسادة عنق,بالش گردن,گردن کا تکیہ,颈枕,หมอนรองคอ,јастук за врат
 home.bedding_laundry,washing powder,serbuk pencuci,bột giặt,세탁 세제,洗濯洗剤,কাপড় ধোয়ার পাউডার,مسحوق غسيل,پودر لباسشویی,کپڑے دھونے کا پاؤڈر,洗衣粉,ผงซักฟอก,прашак за веш
-home.bedding_laundry,laundry bag,beg dobi,túi đựng đồ giặt,세탁 가방,洗濯ネット,লন্ড্রি ব্যাগ,كيس غسيل,کیسه لباس‌شویی,لانڈری بیگ,洗衣袋,ถุงผ้า,торба за веш
+home.bedding_laundry,laundry bag,beg dobi,túi đựng đồ giặt,세탁 가방,洗濯ネット,লন্ড্রি ব্যাগ,كيس غسيل,کیسه لباس‌شویی,لانڈری بیگ,洗衣袋,ถุงใส่ผ้าซัก,торба за веш
 home.bedding_laundry,fitted sheet,cadar bersarung,ga bọc nệm,고무줄 시트,ボックスシーツ,ফিটেড শিট,ملاءة مطاطية,ملحفه کشی,فٹڈ شیٹ,床笠,ผ้าปูที่นอนรัดมุม,чаршав са гумицом
 home.bathroom,faucet,pili air,vòi nước,수도꼭지,蛇口,কল,حنفية,شیر آب,نل,水龙头,ก๊อกน้ำ,славина
 home.bathroom,loofah,span loofah,bông xơ mướp,수세미,ヘチマたわし,,ليفة,لیف,لوفہ,丝瓜络,ใยบวบ,
@@ -159,12 +159,12 @@ home.house_rooms,stairwell,lorong tangga,cầu thang bộ,계단실,階段室,�
 home.house_rooms,lift,lif,thang máy,엘리베이터,エレベーター,লিফট,مصعد,آسانسور,لفٹ,电梯,ลิฟต์,лифт
 home.doors_windows,window frame,bingkai tingkap,khung cửa sổ,창틀,窓枠,জানালার ফ্রেম,إطار النافذة,قاب پنجره,کھڑکی کا فریم,窗框,กรอบหน้าต่าง,оквир прозора
 home.doors_windows,door mat,pelapik pintu,thảm chùi chân,현관 매트,玄関マット,দরজার পাপোশ,ممسحة الباب,پادری,پائیدان,门垫,พรมเช็ดเท้า,отирач
-home.tools_repair,hacksaw,gergaji besi,cưa sắt,쇠톱,金のこ,হ্যাকস,منشار معادن,اره آهن‌بر,ہیکسا,钢锯,เลื่อยเหล็ก,тестера за метал
+home.tools_repair,hacksaw,gergaji besi,cưa sắt,쇠톱,金のこ,হ্যাকসো করাত,منشار معادن,اره آهن‌بر,ہیکسا,钢锯,เลื่อยเหล็ก,тестера за метал
 home.garden_clean,seedling,anak benih,cây giống,모종,苗,চারা,شتلة,نهال,پنیری,幼苗,,
 home.garden_clean,sprinkler,penyiram,vòi tưới,스프링클러,スプリンクラー,স্প্রিংকলার,رشاش,آبپاش,سپرنکلر,洒水器,ที่รดน้ำ,прскалица
 home.garden_clean,flower bed,batas bunga,luống hoa,화단,花壇,ফুলের বাগান,حوض زهور,باغچه گل,پھولوں کی کیاری,花坛,แปลงดอกไม้,цветна леја
 home.tools_repair,hand drill,gerudi tangan,khoan tay,핸드 드릴,ハンドドリル,হ্যান্ড ড্রিল,مثقاب يدوي,دریل دستی,ہینڈ ڈرل,手钻,สว่านมือ,ручна бушилица
-home.tools_repair,pipe wrench,sepana paip,mỏ lết ống,파이프 렌치,パイプレンチ,পাইপ রেঞ্চ,مفتاح أنابيب,آچار لوله,پائپ رنچ,管钳,ประแจจับท่อ,француски кључ
+home.tools_repair,pipe wrench,sepana paip,mỏ lết ống,파이프 렌치,パイプレンチ,পাইপ রেঞ্চ,مفتاح أنابيب,آچار لوله,پائپ رنچ,管钳,ประแจจับท่อ,кључ за цеви
 home.garden_clean,spray bottle,botol semburan,bình xịt,분무기,スプレーボトル,স্প্রে বোতল,زجاجة رش,بطری اسپری,اسپرے کی بوتل,喷雾瓶,ขวดสเปรย์,боца са прскалицом
 home.garden_clean,garbage bag,beg sampah,túi rác,쓰레기봉투,ゴミ袋,ময়লার ব্যাগ,كيس قمامة,کیسه زباله,کچرے کا تھیلا,垃圾袋,ถุงขยะ,кеса за смеће
 home.garden_clean,floor cleaner,pencuci lantai,nước lau sàn,바닥 세정제,床用洗剤,মেঝে পরিষ্কারক,منظف أرضيات,پاک‌کننده کف,فرش صاف کرنے والا,地板清洁剂,น้ำยาถูพื้น,средство за чишћење подова
@@ -173,6 +173,6 @@ home.tools_repair,safety goggles,cermin mata keselamatan,kính bảo hộ,보안
 home.garden_clean,gardening gloves,sarung tangan berkebun,găng tay làm vườn,원예 장갑,園芸用手袋,বাগানের গ্লাভস,قفازات البستنة,دستکش باغبانی,باغبانی کے دستانے,园艺手套,ถุงมือทำสวน,баштенске рукавице
 home.tools_repair,workshop,bengkel,xưởng,작업장,作業場,কর্মশালা,ورشة,کارگاه,ورکشاپ,车间,เวิร์กชอป,радионица
 home.tools_repair,adhesive tape,pita pelekat,băng dính,접착테이프,粘着テープ,আঠালো টেপ,شريط لاصق,چسب نواری,چپکنے والی ٹیپ,胶带,เทปกาว,лепљива трака
-home.garden_clean,mop bucket,baldi mop,xô lau nhà,걸레 양동이,モップバケツ,মপ বালতি,دلو مسح,سطل طی,پوچھا بالٹی,拖把桶,ถังถูพื้น,кофа за брисање
-home.garden_clean,cobweb,sarang labah-labah,mạng nhện,거미줄,クモの巣,মাকড়সার জাল,خيط العنكبوت,تار عنکبوت,مکڑی کا جالا,蜘蛛网,ใยแมงมุม,паучина
+home.garden_clean,mop bucket,baldi mop,xô lau nhà,걸레 양동이,モップバケツ,মপ বালতি,دلو مسح,سطل تی,پوچھا بالٹی,拖把桶,ถังถูพื้น,кофа за брисање
+home.garden_clean,cobweb,sarang labah-labah,mạng nhện,거미줄,クモの巣,মাকড়সার জাল,شبكة العنكبوت,تار عنکبوت,مکڑی کا جالا,蜘蛛网,ใยแมงมุม,паучина
 home.tools_repair,paint can,tin cat,thùng sơn,페인트 통,ペイント缶,রঙের ক্যান,علبة طلاء,قوطی رنگ,پینٹ کا ڈبہ,油漆桶,กระป๋องสี,лименка боје

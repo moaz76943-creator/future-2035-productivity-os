@@ -4,7 +4,7 @@ common.ideas,grace,,liraintasun
 common.ideas,impression,,inpresio
 common.ideas,mold,,lizun
 common.ideas,trick,,trikimailu
-common.objects,beacon,,itsasargi
+common.objects,beacon,,baliza
 common.objects,gadget,,gailu txiki
 common.objects,trap,,zepo
 common.objects,wand,,makila magiko
@@ -25,7 +25,7 @@ home.appliances,extension board,,luzagarri elektriko
 home.appliances,gas stove,,gas-sukalde
 home.appliances,induction cooker,,indukziozko sukalde
 home.appliances,juicer,,zukugailu
-home.appliances,mixer grinder,,ehogailu elektriko
+home.appliances,mixer grinder,,irabiagailu-ehogailu elektriko
 home.appliances,rice cooker,,arroz-egosgailu
 home.appliances,voltage stabilizer,,tentsio-egonkortzaile
 home.appliances,water dispenser,,ur-banagailu
@@ -46,7 +46,7 @@ home.bedding_laundry,bed linen,,oheko arropa
 home.bedding_laundry,clean sheets,,izara garbiak
 home.bedding_laundry,comforter,,
 home.bedding_laundry,dirty clothes,,arropa zikin
-home.bedding_laundry,fitted sheet,,izara doigarri
+home.bedding_laundry,fitted sheet,,gomadun izara
 home.bedding_laundry,fold clothes,,arropa tolestu
 home.bedding_laundry,hand wash clothes,,arropa eskuz garbitu
 home.bedding_laundry,hang clothes,,arropa eseki
@@ -132,7 +132,7 @@ home.garden_clean,gardening gloves,,lorezaintzako eskularruak
 home.garden_clean,hose,,ur-mahuka
 home.garden_clean,mop bucket,,lanbas-ontzi
 home.garden_clean,seedling,,landaretxo
-home.garden_clean,spray bottle,,lainoztagailu
+home.garden_clean,spray bottle,,lainoztatzeko botila
 home.garden_clean,sweeping,,ekortze
 home.garden_clean,window cleaner,,kristal-garbigarri
 home.house_rooms,dressing room,,aldagela
@@ -144,11 +144,11 @@ home.house_rooms,mat,,estera
 home.house_rooms,pail,,balde
 home.house_rooms,pebble,,harri koskor
 home.house_rooms,playroom,,jolasgela
-home.house_rooms,rack,,apalategi metaliko
+home.house_rooms,rack,,apalategi
 home.house_rooms,sitting room,,
 home.house_rooms,stairwell,,eskailera-kaxa
 home.house_rooms,top floor,,goiko solairu
-home.house_rooms,vault,,soto
+home.house_rooms,vault,,ganga
 home.house_rooms,veranda,,ataripe
 home.kitchen,casserole dish,,labeko kazola
 home.kitchen,citrus juicer,,zitriko-zukugailu
@@ -170,20 +170,20 @@ home.kitchen,measuring spoon,,neurtzeko koilara
 home.kitchen,muffin tin,,madalena-molde
 home.kitchen,mug,,katilu
 home.kitchen,parchment paper,,labeko paper
-home.kitchen,pastry brush,,sukaldeko pintzel
+home.kitchen,pastry brush,,gozogintzako pintzel
 home.kitchen,pie dish,,tarta-molde
 home.kitchen,ramekin,,labe-ontzi txiki
 home.kitchen,range hood,,ke-kanpai
 home.kitchen,roasting pan,,erretzeko erretilu
 home.kitchen,salt and pepper,,gatza eta piperbeltza
-home.kitchen,serving dish,,zerbitzatzeko erretilu
+home.kitchen,serving dish,,zerbitzatzeko plater
 home.kitchen,sink,,harraska
 home.kitchen,slotted spoon,,bitsadera
 home.kitchen,soup bowl,,zopa-ontzi
 home.kitchen,spice box,,espezia-kutxa
 home.kitchen,spice rack,,espezia-apal
 home.kitchen,springform pan,,molde desmuntagarri
-home.kitchen,stand mixer,,oragailu elektriko
+home.kitchen,stand mixer,,mahai-gaineko irabiagailu
 home.kitchen,storage container,,gordetzeko ontzi
 home.kitchen,waffle iron,,gofre-makina
 home.living,air freshener,,giro-gozagarri
@@ -191,7 +191,7 @@ home.living,coaster,,edalontzi-azpiko
 home.living,family photo,,familia-argazki
 home.living,floor mat,,lurreko alfonbratxo
 home.living,indoor plant,,barruko landare
-home.living,magazine rack,,aldizkari-ontzi
+home.living,magazine rack,,aldizkari-euskarri
 home.living,newspaper rack,,egunkari-euskarri
 home.living,ottoman,,puf-aulki
 home.living,recliner,,besaulki etzangarri
@@ -300,7 +300,7 @@ life.cooking_methods,soak,,beratu
 life.cooking_methods,spread,,igurtzi
 life.daily_routine,allocate,,esleitu
 life.daily_routine,burnout,,laneko neke kroniko
-life.daily_routine,cool-down,,lasaitze
+life.daily_routine,cool-down,,ariketa osteko lasaitze
 life.daily_routine,dawdle,,luzamendutan ibili
 life.daily_routine,multitask,,hainbat lan batera egin
 life.daily_routine,power-nap,,lo-kuluxka
@@ -329,7 +329,7 @@ life.drinks,energy drink,,edari energetiko
 life.drinks,fruit juice,,fruta-zuku
 life.drinks,ginger tea,,jengibre-te
 life.drinks,herbal tea,,belar-infusio
-life.drinks,iced tea,,te hotz
+life.drinks,iced tea,,izotzdun te
 life.drinks,instant coffee,,berehalako kafe
 life.drinks,lemon water,,limoi-ur
 life.drinks,milk tea,,esnedun te
@@ -341,7 +341,7 @@ life.family_traits,devoted,,leial
 life.feelings,bliss,,dohatsutasun
 life.feelings,chuckle,,barre apala egin
 life.feelings,delight,,gozamen
-life.feelings,dislike,,ezinikusi
+life.feelings,dislike,,gustuko ez izatea
 life.feelings,frown,,kopeta zimurtu
 life.feelings,giggle,,irri-karkara egin
 life.feelings,grin,,irribarre zabal
@@ -372,7 +372,7 @@ life.hobbies,blogging,,blogintza
 life.hobbies,coin collecting,,txanpon-bildumazaletasun
 life.hobbies,firework,,suziri
 life.hobbies,fireworks,,su artifizialak
-life.hobbies,solving puzzles,,igarkizunak ebazte
+life.hobbies,solving puzzles,,buru-hausgarriak ebaztea
 life.hobbies,stamp collecting,,zigilu-bildumazaletasun
 life.hobbies,watching movies,,filmak ikuste
 life.kids_play,cartoon,,marrazki bizidunak
@@ -404,7 +404,7 @@ life.medical,sanitizer,,desinfektatzaile
 life.medical,sick leave,,gaixotasun-baja
 life.personal_care,aftershave,,bizarra moztu ondorengo lozio
 life.personal_care,body lotion,,gorputzeko lozio
-life.personal_care,face mask cream,,aurpegiko maskara
+life.personal_care,face mask cream,,aurpegiko krema-maskara
 life.personal_care,hair clip,,ile-pintza
 life.personal_care,hair gel,,ile-gel
 life.personal_care,lip balm,,ezpainetako balsamo
@@ -415,7 +415,7 @@ life.personal_care,talcum powder,,talko-hauts
 life.personal_care,toothpick,,zotz
 life.personality,adventurous,,abenturazale
 life.personality,easygoing,,tratu errazeko
-life.personality,emotional,,sentibera
+life.personality,emotional,,emozionala
 life.personality,forgetful,,ahazkor
 life.personality,open-minded,,buru irekiko
 life.personality,outgoing,,lagunkoi
@@ -423,7 +423,7 @@ life.produce,arugula,,errukula
 life.produce,bitter gourd,,kalabaza mingots
 life.produce,bottle gourd,,botila-kalabaza
 life.produce,brussels sprout,,Bruselako aza
-life.produce,corn on the cob,,artaburu erre
+life.produce,corn on the cob,,artaburu
 life.produce,cranberry,,ahabi gorri
 life.produce,curry leaves,,curry-hostoak
 life.produce,custard apple,,txirimoia
@@ -471,7 +471,7 @@ life.restaurant,diner,,mahaikide
 life.restaurant,drinks menu,,edari-karta
 life.restaurant,extra spicy,,oso min
 life.restaurant,flavorful,,zaporetsu
-life.restaurant,garnish,,hornidura
+life.restaurant,garnish,,hornigai
 life.restaurant,gourmet,,gastronomia-zale
 life.restaurant,gratuity,,eskupeko
 life.restaurant,less salt,,gatz gutxiago

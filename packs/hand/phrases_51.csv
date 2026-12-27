@@ -2,7 +2,7 @@ branch,en,ar,ko,ja,zh,th
 phrases.smalltalk,how is work going,كيف يسير العمل,일은 어떻게 되어 가요,仕事はどうですか,工作进展如何,งานเป็นอย่างไรบ้าง
 phrases.smalltalk,how is the family,كيف حال العائلة,가족은 어떻게 지내요,ご家族はお元気ですか,家人好吗,ครอบครัวสบายดีไหม
 phrases.smalltalk,do you live nearby,هل تسكن قريبًا,근처에 사세요,近くにお住まいですか,你住在附近吗,อาศัยอยู่แถวนี้ไหม
-phrases.smalltalk,how was the traffic today,كيف كانت حركة المرور اليوم,오늘 교통은 어땠어요,今日の渋滞はどうでしたか,今天路上交通怎么样,วันนี้การจราจรเป็นอย่างไร
+phrases.smalltalk,how was the traffic today,كيف كانت حركة المرور اليوم,오늘 교통은 어땠어요,今日の交通状況はどうでしたか,今天路上交通怎么样,วันนี้การจราจรเป็นอย่างไร
 phrases.smalltalk,have you been here before,هل زرت هذا المكان من قبل,전에 여기 와 본 적 있어요,以前ここに来たことはありますか,你以前来过这里吗,เคยมาที่นี่มาก่อนไหม
 phrases.smalltalk,I know what you mean,أفهم ما تقصد,무슨 말인지 알겠어요,言いたいことはわかります,我明白你的意思,เข้าใจที่คุณหมายถึง
 phrases.time_plans,what is today's date,ما تاريخ اليوم,오늘이 며칠이에요,今日は何日ですか,今天几号,วันนี้วันที่เท่าไร
@@ -17,7 +17,7 @@ phrases.time_plans,what time does it open,متى يفتح,몇 시에 열어요,�
 phrases.time_plans,the day after tomorrow,بعد غد,모레,あさって,后天,มะรืนนี้
 phrases.time_plans,a few days ago,قبل بضعة أيام,며칠 전에,数日前,几天前,เมื่อไม่กี่วันก่อน
 phrases.time_plans,in a couple of hours,بعد ساعتين تقريبًا,두어 시간 뒤에,二、三時間後,几个小时后,ในอีกสองสามชั่วโมง
-phrases.weather,it is a beautiful day,إنه يوم جميل,날씨가 아름다워요,いい天気ですね,今天天气真好,วันนี้อากาศดี
+phrases.weather,it is a beautiful day,إنه يوم جميل,날씨가 정말 좋네요,いい天気ですね,今天天气真好,วันนี้อากาศดี
 phrases.weather,it is boiling hot today,الحر شديد اليوم,오늘 정말 더워요,今日はとても暑いです,今天热得要命,วันนี้ร้อนจัด
 phrases.weather,it is freezing cold outside,البرد قارس في الخارج,밖은 엄청 추워요,外はとても寒いです,外面冷极了,ข้างนอกหนาวจัด
 phrases.weather,it is pouring outside,المطر غزير في الخارج,밖에 비가 쏟아져요,外は土砂降りです,外面下着倾盆大雨,ข้างนอกฝนตกหนัก
@@ -26,11 +26,11 @@ phrases.weather,do not forget your umbrella,لا تنس مظلتك,우산 잊지
 phrases.weather,it is sunny and warm,الجو مشمس ودافئ,화창하고 따뜻해요,晴れて暖かいです,阳光明媚，天气暖和,แดดออกและอบอุ่น
 phrases.weather,it is a bit chilly,الجو بارد قليلًا,조금 쌀쌀해요,少し肌寒いです,有点凉,อากาศเย็นนิดหน่อย
 phrases.weather,it is cloudy today,الجو غائم اليوم,오늘은 흐려요,今日は曇りです,今天多云,วันนี้เมฆมาก
-phrases.weather,it is really humid today,الرطوبة عالية اليوم,오늘은 습도가 높아요,今日はとても蒸し暑いです,今天湿度很高,วันนี้ชื้นมาก
-phrases.weather,there is thick fog outside,ضباب كثيف في الخارج,밖에 안개가 짙어요,外は濃い霧です,外面雾很大,ข้างนอกหมอกหนา
+phrases.weather,it is really humid today,الرطوبة عالية اليوم,오늘은 습도가 높아요,今日はとても湿気が多いです,今天湿度很高,วันนี้ชื้นมาก
+phrases.weather,there is thick fog outside,ضباب كثيف في الخارج,밖에 안개가 짙어요,外は霧が濃いです,外面雾很大,ข้างนอกหมอกหนา
 phrases.weather,it is snowing heavily,الثلج يتساقط بغزارة,눈이 많이 내려요,雪がたくさん降っています,雪下得很大,หิมะตกหนัก
 phrases.weather,there is a storm coming,عاصفة قادمة,폭풍이 다가오고 있어요,嵐が近づいています,暴风雨要来了,พายุกำลังมา
-phrases.weather,let us stay indoors today,لنبقَ في الداخل اليوم,오늘은 집에 있어요,今日は家にいましょう,我们今天待在家里吧,วันนี้อยู่ในบ้านกันเถอะ
+phrases.weather,let us stay indoors today,لنبقَ في الداخل اليوم,오늘은 실내에 머물러요,今日は家にいましょう,我们今天待在家里吧,วันนี้อยู่ในบ้านกันเถอะ
 phrases.eat_order,could we get some water,هل يمكن أن نحصل على بعض الماء,물 좀 주시겠어요,お水をいただけますか,能给我们一些水吗,ขอน้ำหน่อยได้ไหม
 phrases.eat_order,are you ready to order,هل أنتم مستعدون للطلب,주문하시겠어요,ご注文はお決まりですか,你们准备好点餐了吗,พร้อมสั่งอาหารหรือยัง
 phrases.eat_bill,can we split the bill,هل يمكننا تقسيم الحساب,따로 계산할 수 있을까요,分けて支払えますか,可以分开付款吗,แยกจ่ายได้ไหม
@@ -52,7 +52,7 @@ phrases.shop_price,can I renew the contract,هل يمكنني تجديد الع�
 phrases.shop_price,is that your final offer,هل هذا عرضك الأخير,그게 마지막 제안인가요,それが最終提案ですか,这是你们的最终报价吗,นี่คือข้อเสนอสุดท้ายหรือเปล่า
 phrases.shop_price,could you meet me halfway,هل يمكنك التنازل قليلًا لنتفق,서로 조금씩 양보할 수 있을까요,お互い歩み寄れませんか,我们能各让一步吗,เราพบกันครึ่งทางได้ไหม
 phrases.shop_price,think about the long-term benefits,فكّر في المزايا على المدى البعيد,장기적인 이점을 생각해 보세요,長期的な利点も考えてください,想想长远的好处,ลองคิดถึงประโยชน์ระยะยาว
-phrases.shop_price,that sounds fair to me,يبدو ذلك عادلًا,공정하게 들려요,公平だと思います,听起来很公平,ฟังดูยุติธรรม
+phrases.shop_price,that sounds fair to me,يبدو ذلك عادلًا,공정한 것 같아요,公平だと思います,听起来很公平,ฟังดูยุติธรรม
 phrases.shop_price,we have a deal,اتفقنا,그렇게 해요,では決まりですね,成交,ตกลงตามนี้
 phrases.shop_price,it is a win-win situation,هذا في مصلحة الطرفين,서로에게 이로운 상황이에요,双方にとって良い状況です,这是双赢的局面,เป็นสถานการณ์ที่ได้ประโยชน์ทั้งสองฝ่าย
 phrases.shop_price,I am open to suggestions,أرحب بالاقتراحات,제안은 언제든 환영해요,ご提案は歓迎します,我愿意听取建议,ยินดีรับข้อเสนอแนะ
@@ -60,9 +60,9 @@ phrases.shop_price,that works for me,هذا مناسب لي,저는 그게 괜찮
 phrases.shop_try,where are the fitting rooms,أين غرف القياس,탈의실이 어디예요,試着室はどこですか,试衣间在哪里,ห้องลองเสื้ออยู่ที่ไหน
 phrases.shop_try,let us try something new,لنجرب شيئًا جديدًا,새로운 걸 해 봐요,新しいことを試してみましょう,我们试试新东西吧,ลองอะไรใหม่ ๆ กันเถอะ
 phrases.shop_try,what should I wear tonight,ماذا أرتدي الليلة,오늘 밤에 뭘 입을까요,今夜は何を着ればいいですか,今晚我该穿什么,คืนนี้ควรใส่อะไรดี
-phrases.shop_try,is there a dress code,هل هناك زي محدد,복장 규정이 있나요,服装の決まりはありますか,有着装要求吗,มีกฎการแต่งกายไหม
+phrases.shop_try,is there a dress code,هل هناك قواعد للباس,복장 규정이 있나요,服装の決まりはありますか,有着装要求吗,มีกฎการแต่งกายไหม
 phrases.shop_try,I prefer casual clothes,أفضل الملابس غير الرسمية,편한 옷이 좋아요,カジュアルな服が好みです,我更喜欢休闲的衣服,ชอบเสื้อผ้าสบาย ๆ
-phrases.shop_try,this shirt needs ironing,هذا القميص يحتاج إلى كي,이 셔츠는 다림질이 필요해요,このシャツはアイロンが必要です,这件衬衫需要熨一下,เสื้อตัวนี้ต้องรีด
+phrases.shop_try,this shirt needs ironing,هذا القميص يحتاج إلى كي,이 셔츠는 다림질이 필요해요,このシャツはアイロンがけが必要です,这件衬衫需要熨一下,เสื้อตัวนี้ต้องรีด
 phrases.shop_try,that color really suits you,هذا اللون يناسبك كثيرًا,그 색이 정말 잘 어울려요,その色はとてもお似合いです,这个颜色真适合你,สีนั้นเข้ากับคุณมาก
 phrases.shop_try,you look really sharp today,مظهرك أنيق اليوم,오늘 정말 멋져 보여요,今日はとても素敵です,你今天看起来很精神,วันนี้ดูดีมาก
 phrases.shop_try,this fabric feels very soft,هذا القماش ناعم جدًا,이 천은 아주 부드러워요,この生地はとても柔らかいです,这面料摸起来很柔软,ผ้านี้นุ่มมาก
@@ -71,7 +71,7 @@ phrases.shop_try,these shoes are very comfortable,هذا الحذاء مريح �
 phrases.shop_try,put on your jacket,ارتدِ سترتك,재킷을 입으세요,上着を着てください,穿上你的外套,สวมเสื้อแจ็กเก็ต
 phrases.shop_try,roll up your sleeves,شمّر عن ساعديك,소매를 걷으세요,袖をまくってください,把袖子卷起来,พับแขนเสื้อขึ้น
 phrases.shop_try,zip up your coat,أغلق سحاب معطفك,코트 지퍼를 올리세요,コートのファスナーを上げてください,拉上外套的拉链,รูดซิปเสื้อโค้ท
-phrases.shop_try,everything is neat and clean,كل شيء مرتب ونظيف,모든 게 깔끔하고 깨끗해요,すべてきちんと清潔です,一切都整洁干净,ทุกอย่างเรียบร้อยและสะอาด
+phrases.shop_try,everything is neat and clean,كل شيء مرتب ونظيف,모든 게 깔끔하고 깨끗해요,すべてきちんとしていて清潔です,一切都整洁干净,ทุกอย่างเรียบร้อยและสะอาด
 phrases.shop_try,it matches your shirt nicely,يتناسب مع قميصك تمامًا,셔츠랑 잘 어울려요,シャツによく合っています,和你的衬衫很搭,เข้ากับเสื้อเชิ้ตของคุณดี
 phrases.airport,where is the check-in counter,أين مكتب تسجيل الوصول,체크인 카운터가 어디예요,チェックインカウンターはどこですか,值机柜台在哪里,เคาน์เตอร์เช็กอินอยู่ที่ไหน
 phrases.airport,is the flight on time,هل الرحلة في موعدها,비행기는 정시에 출발하나요,フライトは定刻ですか,航班准点吗,เที่ยวบินตรงเวลาไหม

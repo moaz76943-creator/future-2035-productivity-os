@@ -5,6 +5,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:future_os/core/database/app_database.dart';
 import 'package:sqlite3/sqlite3.dart';
 
+import 'old_schema.dart';
+
 /// Schema v9 -> v10 (tasks.color) -> v11 (goals.color): old rows survive and the
 /// new colour is empty (the plain white card).
 void main() {
@@ -17,6 +19,7 @@ void main() {
     await seed.close();
     final raw = sqlite3.open(file.path);
     final now = "'${DateTime.utc(2026, 11).toIso8601String()}'";
+    dropV12AndLaterAdditions(raw);
     raw.execute('ALTER TABLE tasks DROP COLUMN color');
     raw.execute('ALTER TABLE goals DROP COLUMN color');
     raw.execute(
@@ -45,6 +48,7 @@ void main() {
     await seed.close();
     final raw = sqlite3.open(file.path);
     final now = "'${DateTime.utc(2026, 11).toIso8601String()}'";
+    dropV12AndLaterAdditions(raw);
     raw.execute('ALTER TABLE goals DROP COLUMN color');
     raw.execute(
       "INSERT INTO goals (id, title, period, created_at, updated_at) "

@@ -15,7 +15,7 @@ life.personal_care,nail polish,,ネイルポリッシュ,네일 폴리시,指甲
 life.personal_care,shaving cream,,シェービングクリーム,면도 크림,剃须膏,刮鬍膏
 life.personal_care,shower gel,,,샤워젤,,沐浴露
 life.personal_care,sunglasses,,サングラス,선글라스,太阳镜,太陽眼鏡
-life.personal_care,talcum powder,,ベビーパウダー,탈컴 파우더,爽身粉,爽身粉
+life.personal_care,talcum powder,,タルカムパウダー,탈컴 파우더,爽身粉,爽身粉
 life.personal_care,toothpick,,爪楊枝,이쑤시개,牙签,牙籤
 life.personal_care,tweezers,,ピンセット,핀셋,镊子,鑷子
 life.personality,adventurous,,冒険好きな,모험심 강한,爱冒险的,愛冒險的
@@ -31,7 +31,7 @@ life.personality,stubbornness,,頑固さ,고집,,
 life.personality,timid,,臆病な,소심한,胆小的,膽小的
 life.produce,beet,,,,甜菜根,甜菜根
 life.produce,berry,,ベリー,베리,,莓果
-life.produce,corn on the cob,,焼きとうもろこし,,玉米棒,玉米棒
+life.produce,corn on the cob,,軸付きとうもろこし,,玉米棒,玉米棒
 life.produce,fenugreek leaves,,フェヌグリークの葉,호로파 잎,胡芦巴叶,葫蘆巴葉
 life.produce,kale,,ケール,케일,,
 life.produce,kernel,,粒,알갱이,果仁,果仁
@@ -212,7 +212,7 @@ study.math,remainder,,余り,나머지,,
 study.math,sphere,,球,구,,
 study.math,square root,,平方根,제곱근,,
 study.math,statistics,,統計,통계,,
-study.math,whole number,,整数,정수,,
+study.math,whole number,,非負整数,음이 아닌 정수,,
 study.media_news,comedy,,喜劇,희극,喜剧,喜劇
 study.media_news,sequel,,続編,속편,续集,續集
 study.media_news,weather report,,,,,
@@ -255,7 +255,7 @@ study.opposites,theoretical,,理論上の,이론적인,,
 study.opposites,thorough,,徹底的な,철저한,,
 study.phone_comm,ringtone,,着信音,벨소리,铃声,鈴聲
 study.phone_comm,speaker phone,,スピーカーフォン,스피커폰,免提通话,免持通話
-study.polite_phrases,could you please,,恐れ入りますが,죄송하지만,,可以請您
+study.polite_phrases,could you please,,お願いできますか,부탁드려도 될까요,,可以請您
 study.polite_phrases,i am honored,,光栄です,영광입니다,,
 study.polite_phrases,may i offer my assistance,,お手伝いしましょうか,도와 드릴까요,,
 study.polite_phrases,may i suggest,,提案してもよろしいでしょうか,제안해도 될까요,,

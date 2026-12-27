@@ -47,7 +47,7 @@ home.house_rooms,ceiling,столь
 home.house_rooms,floor,падлога
 home.house_rooms,wall,сцяна
 home.house_rooms,window sill,падаконнік
-home.tools_repair,hammer,молат
+home.tools_repair,hammer,малаток
 home.tools_repair,screwdriver,адвёртка
 home.tools_repair,wrench,гаечны ключ
 home.tools_repair,pliers,абцугі
@@ -63,7 +63,7 @@ home.tools_repair,tape measure,рулетка
 home.tools_repair,glue,клей
 home.tools_repair,paintbrush,пэндаль
 home.tools_repair,sandpaper,шклопапера
-home.tools_repair,spirit level,узровень
+home.tools_repair,spirit level,будаўнічы ўзровень
 home.tools_repair,flashlight,ліхтарык
 home.tools_repair,extension cord,падаўжальнік
 home.tools_repair,spanner,рожкавы ключ
@@ -99,17 +99,17 @@ home.bedding_laundry,pillow,падушка
 home.bedding_laundry,blanket,коўдра
 home.bedding_laundry,bed sheet,прасціна
 home.bedding_laundry,mattress,матрац
-home.bedding_laundry,quilt,ватоўка
+home.bedding_laundry,quilt,ватная коўдра
 home.bedding_laundry,pillowcase,навалачка
 home.bedding_laundry,duvet,пуховая коўдра
-home.bedding_laundry,detergent,пральны парашок
+home.bedding_laundry,detergent,мыйны сродак
 home.bedding_laundry,washing machine,пральная машына
 home.bedding_laundry,clothesline,вяроўка для бялізны
 home.bedding_laundry,clothes peg,прышчэпка
 home.bedding_laundry,iron,прас
 home.bedding_laundry,ironing board,прасавальная дошка
 home.bedding_laundry,laundry basket,кошык для бялізны
-home.bedding_laundry,fabric softener,змякчальнік
+home.bedding_laundry,fabric softener,змякчальнік для бялізны
 home.bedding_laundry,stain,пляма
 home.bedding_laundry,dryer,сушылка
 home.bedding_laundry,folded clothes,складзеная вопратка
@@ -130,10 +130,10 @@ home.cooking_tools,measuring cup,мерны кубак
 home.cooking_tools,pressure cooker,скараварка
 home.cooking_tools,teapot,заварнік
 home.cooking_tools,tongs,шчыпцы
-home.cooking_tools,peeler,ачышчальнік
+home.cooking_tools,peeler,прылада для чысткі агародніны
 home.cooking_tools,baking tray,пякарскі ліст
 home.cooking_tools,lid,вечка
-home.cooking_tools,mortar and pestle,ступка
+home.cooking_tools,mortar and pestle,ступка з таўкачыкам
 home.cooking_tools,oven mitt,прыхватка
 home.cooking_tools,blender,блендар
 home.cooking_tools,strainer,сіта
@@ -149,7 +149,7 @@ home.doors_windows,gate,вароты
 home.doors_windows,glass,шкло
 home.doors_windows,curtain rod,карніз
 home.doors_windows,shutter,стаўні
-home.doors_windows,doorway,парог
+home.doors_windows,doorway,дзвярны праём
 home.doors_windows,frame,рама
 home.doors_windows,screen door,дзверы з сеткай
 home.doors_windows,blinds,жалюзі
@@ -161,7 +161,7 @@ home.decor_light,light bulb,лямпачка
 home.decor_light,chandelier,люстра
 home.decor_light,candle,свечка
 home.decor_light,vase,ваза
-home.decor_light,picture frame,рамка для фота
+home.decor_light,picture frame,рамка для карціны
 home.decor_light,painting,карціна
 home.decor_light,wallpaper,шпалеры
 home.decor_light,clock,гадзіннік
@@ -185,13 +185,13 @@ life.drinks,orange juice,апельсінавы сок
 life.drinks,apple juice,яблычны сок
 life.drinks,mineral water,мінеральная вада
 life.drinks,sparkling water,газіраваная вада
-life.drinks,soda,салодкая газіроўка
+life.drinks,soda,газіроўка
 life.drinks,smoothie,смузі
 life.drinks,milkshake,малочны кактэйль
 life.drinks,green tea,зялёная гарбата
 life.drinks,mint tea,мятная гарбата
 life.drinks,hot chocolate,гарачы шакалад
-life.drinks,buttermilk,сыроватка
+life.drinks,buttermilk,маслянка
 life.drinks,yogurt drink,піцёвы ёгурт
 life.drinks,coconut water,кокасавая вада
 life.drinks,pomegranate juice,гранатавы сок
@@ -199,12 +199,12 @@ life.drinks,carrot juice,морквяны сок
 life.drinks,ice,лёд
 life.drinks,cold drink,халодны напой
 life.drinks,hot drink,гарачы напой
-life.drinks,thirsty,хачу піць
+life.drinks,thirsty,сасмяглы
 life.dairy_bakery,bread,хлеб
 life.dairy_bakery,butter,масла
 life.dairy_bakery,cheese,сыр
 life.dairy_bakery,yogurt,ёгурт
-life.dairy_bakery,cream,смятана
+life.dairy_bakery,cream,вяршкі
 life.dairy_bakery,cake,торт
 life.dairy_bakery,biscuit,пячэнне
 life.dairy_bakery,toast,грэнкі
@@ -221,7 +221,7 @@ life.dairy_bakery,fresh cheese,свежы сыр
 life.dairy_bakery,ghee,тапленае масла
 life.dairy_bakery,cream cheese,крэмавы сыр
 life.dairy_bakery,sliced bread,нарэзаны хлеб
-life.dairy_bakery,whole wheat bread,хлеб з цэльнага збожжа
+life.dairy_bakery,whole wheat bread,цэльнапшанічны хлеб
 life.dairy_bakery,egg,яйка
 life.dairy_bakery,baked,запечаны
 life.meat_fish,chicken,курыца
@@ -296,7 +296,7 @@ life.cooking_methods,serve,падаваць
 life.cooking_methods,stew,тушыць
 life.cooking_methods,sprinkle,пасыпаць
 life.cooking_methods,cut into cubes,нарэзаць кубікамі
-life.cooking_methods,cooked,гатовы
+life.cooking_methods,cooked,прыгатаваны
 life.restaurant,restaurant,рэстаран
 life.restaurant,menu,меню
 life.restaurant,waiter,афіцыянт
@@ -321,7 +321,7 @@ life.restaurant,delicious,смачны
 life.restaurant,hungry,галодны
 life.restaurant,full,сыты
 life.restaurant,takeaway,з сабой
-life.restaurant,chef,кухар
+life.restaurant,chef,шэф-кухар
 life.personal_care,soap,мыла
 life.personal_care,shampoo,шампунь
 life.personal_care,toothbrush,зубная шчотка
@@ -340,11 +340,11 @@ life.personal_care,cotton,вата
 life.personal_care,mouthwash,вада для паласкання рота
 life.personal_care,miswak,місвак
 life.personal_care,face wash,сродак для мыцця твару
-life.personal_care,hand wash,вадкае мыла
+life.personal_care,hand wash,сродак для мыцця рук
 life.personal_care,bath,купанне
 life.personal_care,haircut,стрыжка
 life.personal_care,beard,барада
-life.personal_care,clean hands,мыццё рук
+life.personal_care,clean hands,чыстыя рукі
 life.personal_care,hygiene,гігіена
 life.personal_care,mirror,люстэрка
 life.medical,medicine,лекі
@@ -353,7 +353,7 @@ life.medical,syrup,сіроп
 life.medical,injection,укол
 life.medical,bandage,бінт
 life.medical,thermometer,тэрмометр
-life.medical,fever,тэмпература
+life.medical,fever,гарачка
 life.medical,cough,кашаль
 life.medical,cold,прастуда
 life.medical,headache,галаўны боль
@@ -403,7 +403,7 @@ life.relationships,teacher,настаўнік
 life.relationships,guest,госць
 life.relationships,host,гаспадар
 life.relationships,relative,сваяк
-life.relationships,cousin,стрыечны брат
+life.relationships,cousin,стрыечны брат/сястра
 life.relationships,uncle,дзядзька
 life.relationships,aunt,цётка
 life.relationships,grandfather,дзед
@@ -413,7 +413,7 @@ life.relationships,niece,пляменніца
 life.relationships,twin,блізнюк
 life.relationships,husband,муж
 life.relationships,wife,жонка
-life.relationships,in-laws,сваякі
+life.relationships,in-laws,сваякі па шлюбе
 life.relationships,stranger,незнаёмец
 life.relationships,community,супольнасць
 life.relationships,trust,давер
@@ -459,7 +459,7 @@ life.hobbies,puzzle,галаваломка
 life.hobbies,collecting,калекцыянаванне
 life.hobbies,knitting,вязанне
 life.hobbies,sewing,шыццё
-life.hobbies,writing,пісьмо
+life.hobbies,writing,пісанне
 life.hobbies,calligraphy,каліграфія
 life.hobbies,travel,падарожжы
 life.hobbies,camping,кемпінг
@@ -499,7 +499,7 @@ life.appearance,strong,моцны
 life.appearance,young,малады
 life.appearance,old,стары
 life.appearance,beautiful,прыгожы
-life.appearance,handsome,прыгожы мужчына
+life.appearance,handsome,прыгожы
 life.appearance,neat,ахайны
 life.appearance,black hair,чорныя валасы
 life.appearance,long hair,доўгія валасы
@@ -541,7 +541,7 @@ life.senses,sound,гук
 life.senses,color,колер
 life.senses,blurry,размыты
 study.subjects,mathematics,матэматыка
-study.subjects,science,прыродазнаўства
+study.subjects,science,навука
 study.subjects,physics,фізіка
 study.subjects,chemistry,хімія
 study.subjects,biology,біялогія
@@ -586,7 +586,7 @@ study.math,average,сярэдняе значэнне
 study.math,zero,нуль
 study.math,even number,цотны лік
 study.math,odd number,няцотны лік
-study.math,total,агулам
+study.math,total,агульная сума
 study.math,calculate,вылічыць
 study.science_lab,experiment,эксперымент
 study.science_lab,microscope,мікраскоп
@@ -647,7 +647,7 @@ study.phone_comm,video call,відэазванок
 study.phone_comm,ring,званіць
 study.phone_comm,answer the phone,адказаць на званок
 study.phone_comm,hang up,пакласці слухаўку
-study.phone_comm,busy line,заняты нумар
+study.phone_comm,busy line,занятая лінія
 study.phone_comm,wrong number,памылковы нумар
 study.phone_comm,speak slowly,гаварыце павольна
 study.phone_comm,repeat please,паўтарыце калі ласка
@@ -709,7 +709,7 @@ study.prepositions,during,падчас
 study.prepositions,until,аж да
 study.prepositions,across,праз
 study.prepositions,through,скрозь
-study.prepositions,towards,у бок
+study.prepositions,towards,у кірунку
 study.prepositions,around,вакол
 study.verbs_motion,go,ісці
 study.verbs_motion,come,прыйсці
@@ -731,7 +731,7 @@ study.verbs_motion,move,рухацца
 study.verbs_motion,travel,падарожнічаць
 study.verbs_motion,fly,ляцець
 study.verbs_motion,swim,плаваць
-study.verbs_motion,ride,ехаць верхам
+study.verbs_motion,ride,ехаць
 study.verbs_motion,drive,кіраваць
 study.verbs_motion,carry,насіць
 study.verbs_motion,push,штурхаць
@@ -745,12 +745,12 @@ study.verbs_mind,believe,верыць
 study.verbs_mind,decide,вырашаць
 study.verbs_mind,imagine,уяўляць
 study.verbs_mind,learn,вучыцца
-study.verbs_mind,wonder,дзівіцца
+study.verbs_mind,wonder,задумвацца
 study.verbs_mind,guess,здагадвацца
 study.verbs_mind,doubt,сумнявацца
 study.verbs_mind,hope,спадзявацца
 study.verbs_mind,want,хацець
-study.verbs_mind,need,патрэбен
+study.verbs_mind,need,мець патрэбу
 study.verbs_mind,like,падабацца
 study.verbs_mind,prefer,аддаваць перавагу
 study.verbs_mind,choose,выбіраць
@@ -765,11 +765,11 @@ study.business,manager,мэнэджар
 study.business,employee,супрацоўнік
 study.business,salary,заробак
 study.business,contract,кантракт
-study.business,customer service,служба падтрымкі
+study.business,customer service,служба абслугоўвання кліентаў
 study.business,profit,прыбытак
 study.business,price list,прайс-ліст
 study.business,invoice,рахунак-фактура
-study.business,meeting room,канферэнц-зала
+study.business,meeting room,пакой для сустрэч
 study.business,project,праект
 study.business,deadline,тэрмін
 study.business,budget,бюджэт
@@ -795,7 +795,7 @@ study.documents,envelope,канверт
 study.documents,stamp,марка
 study.documents,copy,копія
 study.documents,original,арыгінал
-study.documents,application form,заяўка
+study.documents,application form,бланк заявы
 study.documents,address,адрас
 study.documents,year of birth,год нараджэння
 study.documents,name,імя
@@ -868,9 +868,9 @@ study.exams_study,textbook,падручнік
 study.exams_study,timetable,расклад заняткаў
 study.exams_study,schedule,графік
 study.exams_study,revision,паўтарэнне
-study.exams_study,score,балы
+study.exams_study,score,бал
 study.exams_study,diploma,дыплом
-study.exams_study,degree,ступень
+study.exams_study,degree,навуковая ступень
 study.exams_study,scholarship,стыпендыя
 study.exams_study,semester,семестр
 study.exams_study,lecture,лекцыя
@@ -982,7 +982,7 @@ world.water_sea,rain,дождж
 world.water_sea,flood,паводка
 world.water_sea,dam,плаціна
 world.water_sea,bay,заліў
-world.water_sea,harbor,порт
+world.water_sea,harbor,гавань
 world.water_sea,boat,лодка
 world.water_sea,ship,карабель
 world.water_sea,sail,ветразь
@@ -1019,7 +1019,7 @@ world.countries,Germany,Германія
 world.countries,France,Францыя
 world.countries,Spain,Іспанія
 world.countries,Italy,Італія
-world.countries,United Kingdom,Вялікабрытанія
+world.countries,United Kingdom,Злучанае Каралеўства
 world.countries,United States,Злучаныя Штаты
 world.countries,Canada,Канада
 world.countries,Brazil,Бразілія
@@ -1053,17 +1053,17 @@ world.plants_trees,plant,саджаць
 world.farm,farm,ферма
 world.farm,farmer,фермер
 world.farm,field,поле
-world.farm,crop,ураджай
+world.farm,crop,сельскагаспадарчая культура
 world.farm,harvest,жніво
 world.farm,plow,плуг
 world.farm,tractor,трактар
-world.farm,barn,хлеў
+world.farm,barn,клуня
 world.farm,irrigation,арашэнне
 world.farm,wheat,пшаніца
 world.farm,rice,рыс
 world.farm,corn,кукуруза
 world.farm,barley,ячмень
-world.farm,orchard,сад
+world.farm,orchard,фруктовы сад
 world.farm,greenhouse,цяпліца
 world.farm,fertilizer,угнаенне
 world.farm,soil,глеба
@@ -1101,7 +1101,7 @@ world.space,night sky,начное неба
 world.environment,nature,прырода
 world.environment,environment,навакольнае асяроддзе
 world.environment,pollution,забруджванне
-world.environment,recycling,перапрацоўка
+world.environment,recycling,перапрацоўка адходаў
 world.environment,waste,адходы
 world.environment,climate,клімат
 world.environment,energy saving,эканомія энергіі
@@ -1112,7 +1112,7 @@ world.environment,drought,засуха
 world.environment,earthquake,землятрус
 world.environment,storm,бура
 world.environment,protect,абараняць
-world.environment,save water,эканомія вады
+world.environment,save water,эканоміць ваду
 world.environment,plastic,пластык
 world.environment,trash can,смеццевае вядро
 world.environment,reuse,паўторнае выкарыстанне
@@ -1179,7 +1179,7 @@ world.airport,suitcase,чамадан
 world.airport,passport control,пашпартны кантроль
 world.airport,customs,мытня
 world.airport,gate,выхад
-world.airport,runway,узлётная паласа
+world.airport,runway,узлётна-пасадачная паласа
 world.airport,pilot,пілот
 world.airport,passenger,пасажыр
 world.airport,departure,адпраўленне
@@ -1192,7 +1192,7 @@ world.airport,visa,віза
 world.airport,baggage claim,атрыманне багажу
 world.airport,take off,узлятаць
 world.airport,land,прызямляцца
-world.airport,round trip,квіток туды і назад
+world.airport,round trip,паездка туды і назад
 world.airport,terminal,тэрмінал
 world.hotel_tourism,hotel,гатэль
 world.hotel_tourism,room,нумар
@@ -1219,12 +1219,12 @@ world.hotel_tourism,ancient site,старажытнае месца
 world.hotel_tourism,travel bag,дарожная сумка
 world.sports_fitness,exercise,практыкаванне
 world.sports_fitness,run,бег
-world.sports_fitness,walk,хада
+world.sports_fitness,walk,прагулка
 world.sports_fitness,stretch,расцяжка
 world.sports_fitness,push-up,адцісканні
-world.sports_fitness,sit-up,прэс
+world.sports_fitness,sit-up,пад'ёмы корпуса
 world.sports_fitness,yoga,ёга
-world.sports_fitness,gym,трэнажорная зала
+world.sports_fitness,gym,спартыўная зала
 world.sports_fitness,coach,трэнер
 world.sports_fitness,team sport,камандны спорт
 world.sports_fitness,match,матч
@@ -1238,7 +1238,7 @@ world.sports_fitness,basketball,баскетбол
 world.sports_fitness,volleyball,валейбол
 world.sports_fitness,wrestling,барацьба
 world.sports_fitness,archery,стральба з лука
-world.sports_fitness,jogging,прабежка
+world.sports_fitness,jogging,бег трушком
 world.sports_fitness,sweat,пот
 world.sports_fitness,warm up,размінка
 world.sports_fitness,fit,у форме
@@ -1249,7 +1249,7 @@ world.professions,farmer,земляроб
 world.professions,driver,кіроўца
 world.professions,pilot,пілот
 world.professions,nurse,медсястра
-world.professions,lawyer,адвакат
+world.professions,lawyer,юрыст
 world.professions,judge,суддзя
 world.professions,police officer,паліцэйскі
 world.professions,firefighter,пажарны
@@ -1285,21 +1285,21 @@ world.workplace_tools,gloves,пальчаткі
 world.workplace_tools,safety glasses,ахоўныя акуляры
 world.workplace_tools,uniform,уніформа
 world.workplace_tools,badge,бэйдж
-world.workplace_tools,forklift,пагрузчык
+world.workplace_tools,forklift,вілачны пагрузчык
 world.workplace_tools,crane,кран
 world.workplace_tools,bulldozer,бульдозер
-world.workplace_tools,wheelbarrow,ручная тэлежка
+world.workplace_tools,wheelbarrow,тачка
 world.workplace_tools,workbench,верстак
 world.safety,danger,небяспека
-world.safety,safe,бяспечна
-world.safety,careful,асцярожна
+world.safety,safe,бяспечны
+world.safety,careful,асцярожны
 world.safety,fire,агонь
 world.safety,fire extinguisher,вогнетушыльнік
 world.safety,emergency exit,аварыйны выхад
 world.safety,help,дапамога
 world.safety,police,паліцыя
 world.safety,warning,папярэджанне
-world.safety,alarm,сігналізацыя
+world.safety,alarm,сігнал трывогі
 world.safety,first aid kit,аптэчка
 world.safety,seat belt safety,рэмень бяспекі
 world.safety,helmet safety,ахоўная каска
@@ -1308,19 +1308,19 @@ world.safety,traffic light,святлафор
 world.safety,red light,чырвонае святло
 world.safety,green light,зялёнае святло
 world.safety,speed limit,абмежаванне хуткасці
-world.safety,accident,аварыя
+world.safety,accident,няшчасны выпадак
 world.safety,lost,згубіўшыся
 world.safety,slippery,слізка
 world.safety,do not touch,не кранаць
 world.safety,no entry,уваход забаронены
-world.safety,careful driving,асцярожна кіруйце
+world.safety,careful driving,асцярожнае кіраванне
 world.directions,left,злева
 world.directions,right,справа
 world.directions,straight,прама
 world.directions,up,уверх
 world.directions,down,уніз
-world.directions,here,менавіта тут
-world.directions,there,менавіта там
+world.directions,here,тут
+world.directions,there,там
 world.directions,far,далёка
 world.directions,near,блізка
 world.directions,corner,кут
@@ -1358,11 +1358,11 @@ world.shapes_sizes,flat,плоскі
 world.shapes_sizes,deep hole,глыбокая яма
 world.shapes_sizes,pattern,узор
 world.shapes_sizes,striped,у палоску
-world.shapes_sizes,dotted,у гарошак
+world.shapes_sizes,dotted,у кропку
 world.shapes_sizes,size,памер
 world.shapes_sizes,shape,форма
 world.shapes_sizes,corner point,кутні пункт
-world.materials,wood,дрэва
+world.materials,wood,драўніна
 world.materials,metal,метал
 world.materials,iron metal,жалеза
 world.materials,steel,сталь
@@ -1374,7 +1374,7 @@ world.materials,glass material,шкло
 world.materials,plastic material,пластмаса
 world.materials,rubber,гума
 world.materials,leather,скура
-world.materials,cotton fabric,бавоўна
+world.materials,cotton fabric,баваўняная тканіна
 world.materials,wool,воўна
 world.materials,silk,шоўк
 world.materials,paper material,папера
@@ -1403,13 +1403,13 @@ world.wild_animals,hippopotamus,бегемот
 world.wild_animals,crocodile,кракадзіл
 world.wild_animals,snake,змяя
 world.wild_animals,turtle,чарапаха
-world.wild_animals,rabbit,трусік
+world.wild_animals,rabbit,трус
 world.wild_animals,squirrel,вавёрка
 world.wild_animals,jackal,шакал
 world.wild_animals,kangaroo,кенгуру
 world.wild_animals,panda,панда
 world.wild_animals,gazelle,газель
-world.farm_pets,cat,кошка
+world.farm_pets,cat,кот
 world.farm_pets,dog,сабака
 world.farm_pets,horse,конь
 world.farm_pets,donkey,асёл
@@ -1422,13 +1422,13 @@ world.farm_pets,duck,качка
 world.farm_pets,goose,гусь
 world.farm_pets,pigeon,голуб
 world.farm_pets,parrot,папугай
-world.farm_pets,fish pet,дэкаратыўная рыбка
+world.farm_pets,fish pet,акварыумная рыбка
 world.farm_pets,hamster,хамяк
 world.farm_pets,kitten,кацяня
 world.farm_pets,puppy,шчаня
 world.farm_pets,calf,цялё
 world.farm_pets,lamb animal,ягня
-world.farm_pets,pet food,корм для жывёл
+world.farm_pets,pet food,корм для хатніх жывёл
 world.farm_pets,pet,хатняя жывёла
 world.farm_pets,cage,клетка
 world.farm_pets,leash,павадок
@@ -1436,7 +1436,7 @@ world.birds_insects,bird,птушка
 world.birds_insects,eagle,арол
 world.birds_insects,owl,сава
 world.birds_insects,sparrow,верабей
-world.birds_insects,crow,груган
+world.birds_insects,crow,варона
 world.birds_insects,falcon,сокал
 world.birds_insects,peacock,паўлін
 world.birds_insects,swan,лебедзь
@@ -1468,12 +1468,12 @@ world.sea_life,crab animal,краб
 world.sea_life,lobster,амар
 world.sea_life,seal,цюлень
 world.sea_life,turtle sea,марская чарапаха
-world.sea_life,clam,малюск
-world.sea_life,seaweed,водарасць
+world.sea_life,clam,двухстворкавы малюск
+world.sea_life,seaweed,марская водарасць
 world.sea_life,fin,плавнік
 world.sea_life,scales,луска
 world.sea_life,gills,жабры
-world.sea_life,school of fish,касяк
+world.sea_life,school of fish,касяк рыб
 life.body_health,skin,скура
 life.body_health,lip,губа
 life.body_health,forehead,лоб
@@ -1492,7 +1492,7 @@ life.body_health,lung,лёгкае
 life.body_health,kidney,нырка
 life.body_health,spine,пазваночнік
 life.body_health,vein,вена
-life.body_health,tear,слязінка
+life.body_health,tear,сляза
 life.body_health,voice,голас
 life.relationships,man,мужчына
 life.relationships,woman,жанчына
@@ -1541,7 +1541,7 @@ study.verbs_daily,eat,есці
 study.verbs_daily,drink,піць
 study.verbs_daily,sleep,спаць
 study.verbs_daily,wake up,прачынацца
-study.verbs_daily,wear,апранаць
+study.verbs_daily,wear,насіць
 study.verbs_daily,open,адчыняць
 study.verbs_daily,close,зачыняць
 study.verbs_daily,buy,купляць
@@ -1550,7 +1550,7 @@ study.verbs_daily,meet,сустракацца
 study.verbs_daily,visit,наведваць
 study.verbs_daily,invite,запрашаць
 study.verbs_daily,thank,дзякаваць
-study.verbs_daily,love,кахаць
+study.verbs_daily,love,любіць
 study.verbs_daily,smile,усміхацца
 study.verbs_daily,cry,плакаць
 study.verbs_daily,shout,крычаць
@@ -1581,7 +1581,7 @@ life.produce,papaya,папайя
 life.produce,tomato,памідор
 life.produce,potato,бульба
 life.produce,eggplant,баклажан
-life.produce,cauliflower,каляровая капуста
+life.produce,cauliflower,цвятная капуста
 life.produce,cabbage,капуста
 life.produce,peas,гарох
 life.produce,beans,фасоля
@@ -1597,7 +1597,7 @@ life.produce,green chili,зялёны востры перац
 life.spices_grains,oil,алей
 life.spices_grains,salt,соль
 life.spices_grains,black pepper,чорны перац
-life.spices_grains,cumin,кмін
+life.spices_grains,cumin,зіра
 life.spices_grains,turmeric,куркума
 life.spices_grains,cinnamon,карыца
 life.spices_grains,cardamom,кардамон
@@ -1605,7 +1605,7 @@ life.spices_grains,clove,гваздзік
 life.spices_grains,vinegar,воцат
 life.spices_grains,lentils,сачавіца
 life.spices_grains,chickpeas,нут
-life.spices_grains,oats,аўсяныя шматкі
+life.spices_grains,oats,авёс
 life.spices_grains,semolina,манная крупа
 life.spices_grains,yeast,дрожджы
 life.spices_grains,baking powder,разрыхляльнік
@@ -1622,7 +1622,7 @@ life.clothing,coat,паліто
 life.clothing,sweater,світар
 life.clothing,belt,рэмень
 life.clothing,socks,шкарпэткі
-life.clothing,shoes,абутак
+life.clothing,shoes,туфлі
 life.clothing,sandals,сандалі
 life.clothing,boots,боты
 life.clothing,pocket,кішэня
@@ -1638,7 +1638,7 @@ life.clothing,cap,кепка
 life.clothing,raincoat,плашч-дажджавік
 life.clothing,gloves clothing,пальчаткі
 life.clothing,umbrella,парасон
-life.clothing,uniform clothing,школьная форма
+life.clothing,uniform clothing,уніформа
 home.furniture,sofa bed,канапа-ложак
 home.furniture,bunk bed,двухпавярховы ложак
 home.furniture,dressing table,туалетны столік
@@ -1652,13 +1652,13 @@ home.house_rooms,children's room,дзіцячы пакой
 home.house_rooms,prayer room,малітоўны пакой
 home.house_rooms,terrace,тэраса
 home.house_rooms,porch,ганак
-home.house_rooms,courtyard,унутраны двор
+home.house_rooms,courtyard,двор
 home.house_rooms,pantry,спіжарня
-home.house_rooms,stairs,прыступкі
+home.house_rooms,stairs,лесвіца
 home.house_rooms,chimney,комін
 home.house_rooms,fence,плот
 home.tools_repair,paint,фарба
-home.tools_repair,paint roller,валік
+home.tools_repair,paint roller,валік для фарбы
 home.tools_repair,wire,дрот
 home.tools_repair,pipe,труба
 home.tools_repair,tap,кран
@@ -1670,7 +1670,7 @@ home.tools_repair,measure,вымяраць
 home.tools_repair,tighten,зацягваць
 home.tools_repair,loosen,аслабляць
 home.tools_repair,paint wall,фарбаваць сцяну
-home.electronics,earphones,навушнікі
+home.electronics,earphones,укладныя навушнікі
 home.electronics,microphone,мікрафон
 home.electronics,webcam,вэб-камера
 home.electronics,hard drive,цвёрды дыск
@@ -1686,13 +1686,13 @@ home.electronics,vacuum cleaner,пыласос
 home.electronics,water heater,бойлер
 home.electronics,electric kettle,электрычны чайнік
 home.electronics,remote battery,батарэйка для пульта
-home.electronics,power cut,адключэнне святла
+home.electronics,power cut,адключэнне электрычнасці
 home.electronics,turn on,уключыць
 home.electronics,turn off,выключыць
 home.electronics,charge,зараджаць
-home.electronics,plug in,падключыць
+home.electronics,plug in,уключыць у разетку
 life.drinks,cup of tea,кубак гарбаты
-life.drinks,cup of water,шклянка вады
+life.drinks,cup of water,кубак вады
 life.drinks,glass,шклянка
 life.drinks,bottle,бутэлька
 life.drinks,jug,збан
@@ -1717,10 +1717,10 @@ life.dairy_bakery,boiled egg,вараное яйка
 life.dairy_bakery,fried egg,яечня
 life.dairy_bakery,whipped cream,узбітыя вяршкі
 life.dairy_bakery,loaf,буханка
-life.dairy_bakery,crumb,крошкі
+life.dairy_bakery,crumb,крошка
 life.dairy_bakery,crust,скарынка
 life.meat_fish,rice and chicken,курыца з рысам
-life.meat_fish,fish curry,рыба ў соусе
+life.meat_fish,fish curry,рыба з кары
 life.meat_fish,chicken breast,курыная грудка
 life.meat_fish,goat meat,казіна
 life.meat_fish,sausage,каўбаса
@@ -1744,12 +1744,12 @@ life.restaurant,salt shaker,салонка
 life.restaurant,tray,паднос
 life.personal_care,shaving,галенне
 life.personal_care,brushing teeth,чыстка зубоў
-life.personal_care,washing hair,мыццё галавы
+life.personal_care,washing hair,мыццё валасоў
 life.personal_care,trimming nails,стрыжка пазногцяў
-life.personal_care,combing hair,расчэсванне
+life.personal_care,combing hair,расчэсванне валасоў
 life.personal_care,ablution,абдэст
-life.personal_care,bathroom mirror,люстэрка ў ванне
-life.personal_care,bath towel,банны ручнік
+life.personal_care,bathroom mirror,люстэрка ў ванным пакоі
+life.personal_care,bath towel,ручнік для ванны
 life.personal_care,hair dryer,фен
 life.personal_care,cream,крэм
 life.personal_care,henna,хна
@@ -1779,7 +1779,7 @@ life.shopping,sale,распродаж
 life.shopping,brand,брэнд
 life.shopping,label,этыкетка
 life.shopping,fresh,свежы
-life.shopping,packet,пакет
+life.shopping,packet,пачак
 life.shopping,weigh,узважваць
 life.shopping,scale shop,крамныя вагі
 life.shopping,try on,прымерыць
@@ -1803,7 +1803,7 @@ life.hobbies,ludo,лудо
 life.hobbies,jigsaw,пазл
 life.hobbies,embroidery,вышыўка
 life.hobbies,pottery,ганчарства
-life.hobbies,woodwork,сталярства
+life.hobbies,woodwork,апрацоўка дрэва
 life.hobbies,storytelling,расказванне гісторый
 life.hobbies,learning languages,вывучэнне моў
 life.hobbies,memorizing,завучванне

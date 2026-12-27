@@ -1,3 +1,5 @@
+import 'apostrophe_fold.dart';
+
 /// Script-aware normalization used for local search.
 ///
 /// * Lower-cases Latin, Cyrillic and other cased scripts.
@@ -7,6 +9,8 @@
 ///   and alef maqsura so that "مدرسة" matches "مدرسه".
 /// * Devanagari: removes nukta so variants match.
 /// * Converts Arabic-Indic and Devanagari digits to Western digits.
+/// * Folds apostrophe encodings to one, keeping the mark itself, so a
+///   search typed with `'` finds the entry the content wrote with `’`.
 /// * Collapses whitespace.
 ///
 /// CJK text is left intact; substring search works on it directly.
@@ -83,7 +87,7 @@ abstract final class TextNormalizer {
 
   static String normalize(String input) {
     if (input.isEmpty) return input;
-    final lower = input.toLowerCase();
+    final lower = foldApostrophes(input.toLowerCase());
     final out = StringBuffer();
     var lastWasSpace = false;
     for (final r in lower.runes) {

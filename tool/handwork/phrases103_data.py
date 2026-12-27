@@ -89,7 +89,7 @@ LANG['sl'] = """001 Se vidimo v ponedeljek
 003 To je moj sodelavec
 004 Seveda
 005 Bilo je super te videti
-006 Pozdravi svojo družino
+006 Pozdravi svojo družino v mojem imenu
 007 Zdaj moram iti
 008 Prijetno je bilo govoriti s tabo
 009 Se vidimo
@@ -205,7 +205,7 @@ LANG['nb'] = """001 Vi ses på mandag
 039 Beklager, jeg gjorde en feil
 040 Unnskyld meg et øyeblikk
 041 Beklager bråket
-042 Jeg beklager det i går
+042 Jeg beklager det som skjedde i går
 043 Kan du hjelpe meg med dette
 044 Kan du snakke saktere
 045 Kan du skrive det ned for meg
@@ -285,7 +285,7 @@ LANG['fil'] = """001 Magkita tayo sa Lunes
 039 Pasensya, nagkamali ako
 040 Sandali lang po
 041 Pasensya sa ingay
-042 Humihingi ako ng tawad sa kahapon
+042 Pasensya na sa nangyari kahapon
 043 Matutulungan mo ba ako rito
 044 Maaari ka bang magsalita nang mas mabagal
 045 Maaari mo bang isulat ito para sa akin
@@ -309,11 +309,11 @@ LANG['fil'] = """001 Magkita tayo sa Lunes
 063 Nagbebenta ba kayo ng case ng telepono
 064 Saang pasilyo ang bigas
 065 May stock ba ang item na ito
-066 Saan ko mahahanap ang gatas at keso
+066 Saan ko mahahanap ang mga produktong gawa sa gatas
 067 May botika ba sa malapit
 068 Nasaan ang kahera
 069 Mayroon ba kayong mas malaki
-070 Nasaan ang mga bag pamilihan
+070 Nasaan ang mga supot para sa pamimili
 071 Saan ko mahahanap ang mga baterya
 072 Nagbebenta ba kayo ng payong
 073 Medyo mahal ito
@@ -323,5 +323,5 @@ LANG['fil'] = """001 Magkita tayo sa Lunes
 077 Magkano ang dalawa nito
 078 May diskuwento ba ngayon
 079 Makatarungang presyo iyan
-080 Iyan ba ang pinakamagandang presyo"""
+080 Iyan ba ang pinakamababang presyo"""
 T = build(LANG, A, B)

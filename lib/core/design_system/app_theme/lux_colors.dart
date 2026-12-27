@@ -49,9 +49,9 @@ class LuxColors extends ThemeExtension<LuxColors> {
     glass: Color(0xB8FFFFFF),
     glassBorder: Color(0xCCFFFFFF),
     shadow: Color(0x1A0D7A7E),
-    success: Color(0xFF0E9F6E),
-    warning: Color(0xFFB7791F),
-    danger: Color(0xFFDC3545),
+    success: Color(0xFF0A7350),
+    warning: Color(0xFF8A5A15),
+    danger: Color(0xFFC42B3A),
     isDark: false,
   );
 
@@ -68,9 +68,9 @@ class LuxColors extends ThemeExtension<LuxColors> {
     glass: Color(0xB8FFFFFF),
     glassBorder: Color(0xCCFFFFFF),
     shadow: Color(0x1A0D7A7E),
-    success: Color(0xFF0E9F6E),
-    warning: Color(0xFFB7791F),
-    danger: Color(0xFFDC3545),
+    success: Color(0xFF0A7350),
+    warning: Color(0xFF8A5A15),
+    danger: Color(0xFFC42B3A),
     isDark: false,
   );
 

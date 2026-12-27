@@ -2,10 +2,10 @@ branch,en,ar,nb,da,af,ca,gl,hr,sk,sl,hu,et,lt,eu,is,fil
 study.computing,bandwidth,عرض النطاق,båndbredde,båndbredde,bandwydte,,,propusnost,,,sávszélesség,ribalaius,pralaidumas,banda-zabalera,bandvídd,bandwidth
 study.computing,bug,خلل برمجي,feil,fejl,fout,error,erro,greška,chyba,napaka,hiba,viga,klaida,akats,villa,bug
 study.computing,cache,ذاكرة مؤقتة,hurtigminne,cache,kasgeheue,,caché,,,predpomnilnik,gyorsítótár,vahemälu,talpykla,cachea,skyndiminni,cache
-study.computing,firewall,جدار ناري,brannmur,firewall,brandmuur,tallafocs,devasa,,firewall,,tűzfal,tulemüür,ugniasienė,suebakia,eldveggur,firewall
+study.computing,firewall,جدار ناري,brannmur,firewall,brandmuur,tallafocs,cortalumes,,firewall,,tűzfal,tulemüür,ugniasienė,suebakia,eldveggur,firewall
 study.computing,hyperlink,رابط تشعبي,,,,,,,,,,,,,hlekkur,
 study.computing,inbox,صندوق الوارد,innboks,indbakke,inkassie,safata,caixa,pristigla,schránka,nabiralnik,postaláda,postkast,gautieji,sarrera,,inbox
-study.computing,malware,برمجية خبيثة,skadevare,,wanware,,,zlonamjerni,malware,zlonamerna,kártevő,pahavara,,malwarea,,malware
+study.computing,malware,برمجية خبيثة,skadevare,,wanware,,,zlonamjerni softver,malware,zlonamerna programska oprema,kártevő szoftver,pahavara,,malwarea,,malware
 study.computing,motherboard,اللوحة الأم,hovedkort,bundkort,moederbord,,,,,,alaplap,emaplaat,,,móðurborð,motherboard
 study.computing,spam,بريد مزعج,søppelpost,spam,strooipos,,,,spam,,levélszemét,,šlamštas,spama,,spam
 study.computing,webpage,صفحة ويب,,webside,webblad,,,,webstránka,,,veebileht,tinklalapis,web-orria,,webpage
@@ -24,7 +24,7 @@ life.feelings,envy,حسد,misunnelse,misundelse,afguns,enveja,envexa,zavist,záv
 life.feelings,mercy,رحمة,nåde,nåde,genade,misericòrdia,misericordia,milost,milosť,milost,kegyelem,halastus,gailestingumas,erruki,miskunn,awa
 common.ideas,alliance,تحالف,allianse,alliance,alliansie,aliança,alianza,savez,spojenectvo,zavezništvo,szövetség,liit,aljansas,aliantza,bandalag,alyansa
 common.ideas,barrier,حاجز,barriere,barriere,versperring,barrera,barreira,,bariéra,,,tõke,,oztopo,hindrun,
-common.ideas,capacity,سعة,kapasitet,kapacitet,kapasiteit,,,kapacitet,kapacita,zmogljivost,kapacitás,mahutavus,talpa,ahalmen,geta,kapasidad
+common.ideas,capacity,سعة,kapasitet,kapacitet,kapasiteit,,,kapacitet,kapacita,zmogljivost,kapacitás,mahutavus,talpa,ahalmen,rúmtak,kapasidad
 common.ideas,debate,نقاش,debatt,debat,debat,debat,debate,rasprava,debata,razprava,,arutelu,debatai,eztabaida,umræða,debate
 common.ideas,destiny,مصير,skjebne,skæbne,bestemming,destí,destino,sudbina,osud,usoda,sors,saatus,likimas,patu,örlög,kapalaran
 common.ideas,dilemma,معضلة,dilemma,dilemma,dilemma,dilema,dilema,dilema,dilema,dilema,dilemma,dilemma,dilema,dilema,vandi,dilema

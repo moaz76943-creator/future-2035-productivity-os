@@ -54,7 +54,7 @@ world.farm_animals,kid,جدي,cabrito,chevreau,Zicklein,capretto,cabrito,geitje
 world.farm_animals,mare,فرس,yegua,jument,Stute,giumenta,égua,merrie
 world.farm_animals,stallion,حصان فحل,semental,étalon,Hengst,stallone,garanhão,hengst
 world.farm_pets,mule,بغل,mula,mulet,Maultier,mulo,mula,muildier
-world.farm_pets,pony,مهر,poni,poney,Pony,pony,pônei,pony
+world.farm_pets,pony,حصان صغير,poni,poney,Pony,pony,pônei,pony
 world.geography,algae,طحلب,algas,algues,Algen,alghe,,algen
 world.geography,archipelago,أرخبيل,archipiélago,archipel,Archipel,arcipelago,arquipélago,archipel
 world.geography,brook,جدول,arroyo,ruisseau,Bach,ruscello,riacho,beek
@@ -74,9 +74,9 @@ world.geography,peak,ذروة,pico,pic,Gipfel,picco,pico,piek
 world.geography,prairie,سهل عشبي,pradera,prairie,Prärie,prateria,pradaria,prairie
 world.geography,puddle,بركة صغيرة,charco,flaque,Pfütze,pozzanghera,poça,plas
 world.geography,rapids,منحدرات مائية,rápidos,rapides,Stromschnellen,rapide,corredeiras,stroomversnelling
-world.geography,ridge,سلسلة جبلية,cresta,crête,Kamm,cresta,cume,bergkam
+world.geography,ridge,حافة جبلية,cresta,crête,Kamm,cresta,cume,bergkam
 world.geography,savanna,سافانا,sabana,savane,Savanne,savana,savana,savanne
-world.geography,stalactite,صاعدة كهفية,estalactita,stalactite,Stalaktit,stalattite,estalactite,stalactiet
+world.geography,stalactite,هابطة كهفية,estalactita,stalactite,Stalaktit,stalattite,estalactite,stalactiet
 world.geography,tundra,توندرا,tundra,toundra,Tundra,tundra,tundra,toendra
 world.geography,wetland,أرض رطبة,humedal,,Feuchtgebiet,palude,pântano,moeras
 world.geography,wildfire,حريق غابات,incendio,incendie,Waldbrand,incendio,incêndio,bosbrand
@@ -87,10 +87,10 @@ world.nature_weather,aurora,شفق قطبي,aurora,aurore,Polarlicht,aurora,auro
 world.plants_trees,bud,برعم,yema,bourgeon,Knospe,germoglio,botão,knop
 world.plants_trees,clover,برسيم,trébol,trèfle,Klee,trifoglio,trevo,klaver
 world.plants_trees,daisy,أقحوان,margarita,marguerite,Gänseblümchen,margherita,margarida,madeliefje
-world.plants_trees,dandelion,هندباء,taraxaco,,Löwenzahn,tarassaco,,paardenbloem
+world.plants_trees,dandelion,هندباء برية,taraxaco,,Löwenzahn,tarassaco,,paardenbloem
 world.plants_trees,fern,سرخس,helecho,fougère,Farn,felce,feto,varen
-world.plants_trees,fir,شجرة التنوب,abeto,sapin,Tanne,abete,abeto,spar
-world.plants_trees,grove,بستان,arboleda,bosquet,Hain,boschetto,arvoredo,bosje
+world.plants_trees,fir,شجرة التنوب,abeto,sapin,Tanne,abete,abeto,zilverspar
+world.plants_trees,grove,أيكة,arboleda,bosquet,Hain,boschetto,arvoredo,bosje
 world.plants_trees,hemp,قنب,cáñamo,chanvre,Hanf,canapa,cânhamo,hennep
 world.plants_trees,herb,عشب طبي,,,Kraut,,erva,kruid
 world.plants_trees,ivy,لبلاب,hiedra,lierre,Efeu,edera,hera,klimop
@@ -105,7 +105,7 @@ world.plants_trees,stalk,ساق النبات,tallo,tige,Halm,stelo,caule,stengel
 world.plants_trees,stem,جذع,vástago,,Stängel,fusto,haste,steel
 world.plants_trees,thistle,شوك,cardo,chardon,Distel,cardo,cardo,distel
 world.plants_trees,twig,غصن صغير,ramita,brindille,Zweig,ramoscello,ramo,twijg
-world.plants_trees,yarrow,ألف ورقة,milenrama,achillée,Schafgarbe,achillea,milefólio,duizendblad
+world.plants_trees,yarrow,أخيلية,milenrama,achillée,Schafgarbe,achillea,milefólio,duizendblad
 world.professions,astronomer,عالم فلك,astrónomo,astronome,Astronom,astronomo,astrónomo,astronoom
 world.professions,attorney,محامي,,,Anwalt,,,
 world.professions,biologist,عالم أحياء,biólogo,biologiste,Biologe,biologo,biólogo,bioloog
@@ -173,7 +173,7 @@ world.vehicles,submarine,غواصة,submarino,,Unterseeboot,sommergibile,submari
 world.vehicles,voyage,رحلة بحرية,travesía,traversée,Seereise,traversata,,overtocht
 world.vehicles,wagon,عربة,vagón,wagon,Wagen,vagone,vagão,wagon
 world.vehicles,yacht,يخت,yate,yacht,Yacht,yacht,iate,jacht
-world.water_sea,dock,رصيف,muelle,quai,Dock,,doca,dok
+world.water_sea,dock,رصيف ميناء,muelle,quai,Dock,,doca,dok
 world.water_sea,pier,رصيف بحري,embarcadero,jetée,Pier,pontile,cais,pier
 world.water_sea,shipwreck,حطام سفينة,naufragio,naufrage,Schiffbruch,naufragio,naufrágio,schipbreuk
 world.water_sea,whirlpool,دوامة ماء,,,Strudel,vortice,,draaikolk
@@ -186,7 +186,7 @@ world.wild_animals,badger,غرير,tejón,blaireau,Dachs,tasso,,das
 world.wild_animals,beaver,قندس,castor,castor,Biber,castoro,,bever
 world.wild_animals,cobra,كوبرا,cobra,cobra,Kobra,cobra,,cobra
 world.wild_animals,dinosaur,ديناصور,dinosaurio,dinosaure,Dinosaurier,dinosauro,dinossauro,dinosaurus
-world.wild_animals,ferret,نمس,hurón,furet,Frettchen,furetto,furão,fret
+world.wild_animals,ferret,ابن مقرض,hurón,furet,Frettchen,furetto,furão,fret
 world.wild_animals,gecko,وزغة,gecko,gecko,Gecko,geco,osga,gekko
 world.wild_animals,hare,أرنب بري,liebre,lièvre,Hase,lepre,lebre,haas
 world.wild_animals,hippo,فرس النهر,,,,,,

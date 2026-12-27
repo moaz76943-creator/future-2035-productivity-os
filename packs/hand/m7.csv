@@ -10,8 +10,8 @@ study.verbs_motion,hop,,šokinėti,lēkāt,,skakati,,,hidhem,скокам,,,,hop
 study.verbs_motion,jog,,bėgioti,,sörkima,,,,,,skokka,,бегаць трушком,yüngül qaçmaq,,mag-jogging
 study.verbs_motion,leap,,,,,,,,,скокнувам,,jauzi,скочыць,,kuruka,
 study.verbs_motion,plunge,,pasinerti,iegrimt,,potopiti se,mergullarse,,,се потопувам,steypa sér,,акунацца,,,sumubsob
-study.verbs_motion,shrug,,gūžtelėti,paraustīt plecus,õlgu kehitama,skomizgniti,encoller os ombreiros,skouers optrek,ngre supet,кревам рамења,yppta öxlum,sorbalda kulunkatu,паціснуць плячыма,çiyin çəkmək,kukunja mabega,magkibit-balikat
-study.verbs_motion,skate,,čiuožti,slidot,uisutama,drsati,patinar,skaats,patinoj,се лизгам,skauta,patinatu,катацца на каньках,konkisürmək,kuteleza barafuni,mag-skate
+study.verbs_motion,shrug,,gūžtelėti,paraustīt plecus,õlgu kehitama,skomizgniti,encoller os ombreiros,skouers optrek,ngre supet,кревам рамења,yppta öxlum,sorbaldak altxatu,паціснуць плячыма,çiyin çəkmək,kukunja mabega,magkibit-balikat
+study.verbs_motion,skate,,čiuožti,slidot,uisutama,drsati,patinar,skaats,patinoj,се лизгам,skauta,patinatu,катацца на каньках,konki sürmək,kuteleza barafuni,mag-skate
 study.verbs_motion,sprint,,,,sprintima,,correr a toda velocidade,,vrapoj shpejt,,spretta,korrika azkarrean egin,,sürətlə qaçmaq,kukimbia mbio,tumakbo nang mabilis
 study.verbs_motion,stride,,žingsniuoti,soļot,sammuma,korakati,camiñar con zancadas,,hap hapa,чекорам,,urrats egin,крочыць,,kutembea kwa hatua ndefu,humakbang
 study.verbs_motion,stroll,,vaikštinėti,pastaigāties,jalutama,sprehajati se,,wandel,,шетам,rölta,paseatu,,,,maglakad-lakad
@@ -19,7 +19,7 @@ study.verbs_motion,stumble,,suklupti,paklupt,komistama,spotakniti se,tropezar,st
 study.verbs_motion,sway,,siūbuoti,šūpoties,õõtsuma,zibati se,balancearse,,lëkundem,се лулам,,,хістацца,,kuyumba,umindayog
 study.verbs_motion,tilt,,pakreipti,sasvērt,kallutama,nagniti,inclinar,kantel,anoj,навалувам,,,нахіляць,,kuinamisha,ikiling
 study.verbs_motion,trudge,,vilktis,vilkties,vaevaliselt kõndima,,arrastrar os pés,,,се влечкам,streða,,цягнуцца,,,maglakad nang pagod
-study.verbs_motion,wrestle,,,,maadlema,,,,mundem,,,,,güləşmək,kupigana mieleka,maglaban
+study.verbs_motion,wrestle,,,,maadlema,,,,mundem,,,,,güləşmək,kupigana mieleka,magbuno
 study.verbs_motion,kick,,spirti,spert,,brcniti,patear,skop,godit me këmbë,,,ostikoa eman,,,kupiga teke,
 study.verbs_motion,spin,,,,keerutama,,,,rrotulloj,,,,,fırlatmaq,kuzungusha,
 study.verbs_motion,step,,,spert soli,,,dar un paso,,,,,urratsa eman,,,,
@@ -28,7 +28,7 @@ study.verbs_motion,wander,,,klīst,uitama,tavati,vagar,dwaal,bredh,,,,,,,
 study.verbs_motion,bend,,,liekt,painutama,upogniti,,buig,përkul,свиткувам,,,,,,
 study.verbs_motion,bounce,,atšokti,atlēkt,,odbiti se,rebotar,bons,,се одбивам,,,адскокваць,,,tumalbog
 study.verbs_motion,catch,,,,püüdma,,,vang,,,,,,,,
-study.verbs_motion,chase,,,,taga ajama,,,,,брзам по,,jazarri,,,,
+study.verbs_motion,chase,,,,taga ajama,,,,,бркам,,jazarri,,,,
 study.verbs_motion,crawl,,,,roomama,plaziti se,gatear,,,,,,,,,
 study.verbs_motion,kneel,,klūpėti,ceļos nokrist,põlvitama,klečati,axeonllarse,kniel,gjunjëzohem,клекнувам,,,станавіцца на калені,diz çökmək,kupiga magoti,
 study.verbs_motion,roll,,ridenti,ripot,veerema,kotaliti se,rodar,,,се тркалам,,,,,,
@@ -38,8 +38,8 @@ study.adjectives,cautious,,,,,,,,,,,,,,,
 study.adjectives,cozy,,,omulīgs,,udoben,,,i ngrohtë,удобен,,,утульны,,,
 study.adjectives,crooked,,,greizs,,,,,i shtrembër,крив,,,крывы,,kombo,
 study.adjectives,faint,,,vārgs,,,,,,,,,,,,
-study.adjectives,graceful,,,graciozs,,,,,elegant,грациозен,,,грацыёзны,,mwororo,kaaya-aya
-study.adjectives,grumpy,,,īgns,,,,,,намуртен,,zurrun,буркатлівы,,mwenye hasira,
+study.adjectives,graceful,,,graciozs,,,,,elegant,грациозен,,,грацыёзны,,maridadi,kaaya-aya
+study.adjectives,grumpy,,,īgns,,,,,,намуртен,,haserrekor,буркатлівы,,mwenye hasira,
 study.adjectives,handy,,,ērts,,,,,,,,,зручны,,,madaling gamitin
 study.adjectives,joyful,,,,,,,,,радосен,,,радасны,,,
 study.adjectives,mighty,,,,,,,,i fuqishëm,моќен,,,магутны,,,
@@ -74,14 +74,14 @@ study.adjectives,equal,,,,,,,,,еднаков,,,,,,
 study.adjectives,essential,,,,,,,,thelbësor,суштински,,,істотны,,,
 study.adjectives,exact,,,,,,,,i saktë,,,,,,,
 study.adjectives,excellent,,,,,,,,,одличен,,,,,,
-study.adjectives,exciting,,,,,,,,emocionues,возбудлив,,,,,yenye kusisimua,nakakaaliw
+study.adjectives,exciting,,,,,,,,emocionues,возбудлив,,,,,yenye kusisimua,kapana-panabik
 study.adjectives,familiar,,,,,,,,,,,,,,,
 study.adjectives,fancy,,,,,,,,luksoz,луксузен,fínn,,вытанчаны,dəbdəbəli,ya kifahari,magarbo
 study.adjectives,fierce,,,,,,,,,жесток,,,,,,
 study.adjectives,firm,,,,,,,,,,,,,,,
 study.adjectives,fragile,,,,,,,,,,,,,,,
 study.adjectives,frank,,,,,,,,i çiltër,,,,,,,
-study.adjectives,glad,,,,,,,,,,,,,,furahi,
+study.adjectives,glad,,,,,,,,,,,,,,mwenye furaha,
 study.adjectives,greedy,,,,,,cobizoso,,lakmitar,алчен,,,,,,
 study.adjectives,harsh,,,,,,,,i ashpër,суров,,,,,,
 study.adjectives,idle,,,,,,,,i plogësht,,,,,,,
@@ -94,13 +94,13 @@ study.adjectives,lovely,,,,,,,,,,,,,sevimli,,kaibig-ibig
 study.adjectives,lucky,,,,,,,,,,,,,,,
 study.adjectives,mild,,,,,,,,,благ,,,,,,
 study.adjectives,moist,,,,,,,,i njomë,,,,,,nyevunyevu,basâ-basâ
-study.adjectives,naughty,,,,,,,,i dëmshëm,,,,,,,
+study.adjectives,naughty,,,,,,,,i pabindur,,,,,,,
 study.adjectives,noble,,,,,,,,fisnik,благороден,,,,,,
 study.adjectives,obvious,,,,,,,,,очигледен,,,,aşkar,,halata
 study.adjectives,odd,,,,imelik,,,,,,,,,,,
 study.adjectives,precious,,,,,,,,i çmuar,скапоцен,,,,,,
 study.adjectives,rapid,,,,,,,,,,,,,,,
-study.adjectives,raw,,,,,,,,i papërpunuar,сув,,,,,,
+study.adjectives,raw,,,,,,,,i papërpunuar,суров,,,,,,
 study.adjectives,rigid,,,,,,,,i ngurtë,,,,жорсткі,,,
 study.adjectives,secure,,,,,,,,,,,,,,,
 study.adjectives,shiny,,,,,,,,i shndritshëm,сјаен,,,,,,
@@ -123,5 +123,5 @@ study.adjectives,valuable,,,,,,,,i vlefshëm,,,,,dəyərli,,
 study.adjectives,vast,,didžiulis,,,,,,,,,,,,,
 study.adjectives,wooden,,,,,,,,prej druri,дрвен,,,,,ya mbao,
 study.verbs_motion,escape,,,,,,escapar,ontsnap,shpëtoj,,,,уцячы,,kutoroka,
-study.verbs_motion,hurry,,,,kiirustama,,,haastig,,,,,,,,
+study.verbs_motion,hurry,,,,kiirustama,,,haas,,,,,,,,
 study.verbs_motion,ride,,,,,,,,,,,,,,,

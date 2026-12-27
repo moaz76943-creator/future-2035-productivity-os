@@ -15,14 +15,14 @@ home.house_rooms,cabin,كوخ,ქოხი,տնակ,kulba,daxma,झोपडी,
 world.water_sea,canoe,قارب خفيف,,,kanoe,kanoe,,,,mtumbwi
 world.sea_life,carp,شبوط,კობრი,կարպ,,sazan,,,сазан,
 world.buildings_places,cemetery,مقبرة,სასაფლაო,գերեզմանատուն,qabriston,qəbiristanlıq,स्मशान,శ్మశానం,зират,makaburi
-world.birds_insects,centipede,ذات المئة,,,,,,,,tandu
+world.birds_insects,centipede,حريشة,,,,,,,,tandu
 world.common_01,character,شخصية,პერსონაჟი,,qahramon,personaj,पात्र,పాత్ర,кейіпкер,mhusika
 world.common_01,children,أطفال,ბავშვები,երեխաներ,bolalar,uşaqlar,मुले,పిల్లలు,балалар,watoto
 world.birds_insects,cuckoo,وقواق,გუგული,կկու,kakku,ququ,कोकिळा,కోకిల,көкек,
 world.common_01,culture,ثقافة,კულტურა,մշակույթ,madaniyat,mədəniyyət,संस्कृती,సంస్కృతి,мәдениет,utamaduni
 world.nature_weather,cyclone,إعصار,ციკლონი,ցիկլոն,siklon,siklon,चक्रीवादळ,తుఫాను,циклон,kimbunga
 world.common_01,decision,قرار,გადაწყვეტილება,որոշում,qaror,qərar,निर्णय,నిర్ణయం,шешім,uamuzi
-study.verbs_mind,dream,يحلم,სიზმარი,երազ,tush,röya,स्वप्न,కల,түс,ndoto
+study.verbs_mind,dream,حلم,სიზმარი,երազ,tush,röya,स्वप्न,కల,түс,ndoto
 world.materials_shop,earrings,أقراط,საყურე,ականջօղ,sirg'a,sırğa,कानातले,చెవిపోగులు,сырға,herini
 world.sea_life,eel,ثعبان البحر,გველთევზა,օձաձուկ,ilonbaliq,,,,жыланбалық,mkunga
 world.buildings_places,embassy,سفارة,საელჩო,դեսպանատուն,elchixona,səfirlik,दूतावास,,елшілік,ubalozi
@@ -46,7 +46,7 @@ world.wild_animals,llama,لاما,ლამა,լամա,lama,lama,,లామా,
 world.sea_life,mackerel,ماكريل,სკუმბრია,սկումբրիա,skumbriya,skumbriya,,,скумбрия,
 study.quantities,mile,ميل,მილი,մղոն,mil,mil,मैल,మైలు,миля,maili
 world.birds_insects,moth,عثة,ჩრჩილი,ցեց,kuya,güvə,,,,
-world.hotel_tourism,monument,نصب تذكاري,ძეგლი,հուշարձան,yodgorlik,abidə,स्मारक,స్మారకం,ескерткіш,mnara
+world.hotel_tourism,monument,نصب تذكاري,ძეგლი,հուշարձան,yodgorlik,abidə,स्मारक,స్మారకం,ескерткіш,mnara wa kumbukumbu
 common.ideas,achievement,إنجاز,მიღწევა,ձեռքբերում,yutuq,nailiyyət,,,жетістік,
 common.ideas,activity,نشاط,აქტივობა,գործունեություն,faoliyat,fəaliyyət,क्रियाकलाप,కార్యకలాపం,әрекет,shughuli
 common.ideas,behavior,سلوك,ქცევა,վարք,xulq,davranış,वर्तन,ప్రవర్తన,,tabia
@@ -60,10 +60,10 @@ world.common_01,event,حدث,მოვლენა,իրադարձություն,
 study.science_lab,evidence,دليل,მტკიცებულება,ապացույց,dalil,sübut,पुरावा,సాక్ష్యం,дәлел,ushahidi
 common.ideas,evolution,تطور,ევოლუცია,էվոլյուցիա,evolyutsiya,təkamül,उत्क्रांती,పరిణామం,эволюция,mageuzi
 common.ideas,expression,تعبير,გამოხატვა,արտահայտություն,ifoda,ifadə,अभिव्यक्ती,వ్యక్తీకరణ,өрнек,usemi
-world.common_01,future,مستقبل,მომავალი,ապագա,kelajak,gələcək,भविष्य,భవిష్యత్తు,болашақ,baadaye
+world.common_01,future,مستقبل,მომავალი,ապագա,kelajak,gələcək,भविष्य,భవిష్యత్తు,болашақ,wakati ujao
 world.common_01,growth,نمو,ზრდა,աճ,o'sish,artım,वाढ,పెరుగుదల,өсу,ukuaji
 common.ideas,importance,أهمية,მნიშვნელობა,կարևորություն,ahamiyat,əhəmiyyət,महत्त्व,ప్రాముఖ్యత,маңыздылық,umuhimu
 world.common_01,industry,صناعة,მრეწველობა,արդյունաբերություն,sanoat,sənaye,उद्योग,పరిశ్రమ,өнеркәсіп,viwanda
 common.ideas,influence,نفوذ,გავლენა,,,nüfuz,प्रभाव,,ықпал,ushawishi
 world.common_01,information,معلومات,ინფორმაცია,տեղեկատվություն,axborot,məlumat,माहिती,సమాచారం,ақпарат,habari
-common.ideas,instinct,غريزة,ინსტინქტი,բնազդ,instinkt,instinkt,अंतःप्रेरणा,ప్రవృత్తి,инстинкт,silika
+common.ideas,instinct,غريزة,ინსტინქტი,բնազդ,instinkt,instinkt,सहजप्रवृत्ति,ప్రవృత్తి,инстинкт,silika

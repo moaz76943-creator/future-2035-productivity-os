@@ -1,18 +1,18 @@
 branch,en,ar,nb,sk,hr,ca,hu,da,gl,af,lt,sl,et,lv,pt,id,zh_Hant
 study.adjectives,able,قادر,,schopný,sposoban,capaç,képes,,capaz,,gebantis,zmožen,suuteline,spējīgs,,mampu,能幹
-study.adjectives,absent,غائب,fraværende,neprítomný,odsutan,absent,hiányzó,fraværende,ausente,afwesig,nesantis,odsoten,puuduv,prombūtnē,,absen,缺席
+study.adjectives,absent,غائب,fraværende,neprítomný,odsutan,absent,hiányzó,fraværende,ausente,afwesig,nesantis,odsoten,puuduv,promesošs,,absen,缺席
 study.adjectives,abundant,وفير,rikelig,hojný,obilan,abundant,bőséges,rigelig,abundante,oorvloedig,gausus,obilen,külluslik,bagātīgs,,melimpah,豐富
 study.adjectives,accurate,دقيق,nøyaktig,presný,točan,exacte,pontos,nøjagtig,exacto,akkuraat,tikslus,natančen,täpne,precīzs,,akurat,準確
-study.adjectives,ancient,قديم جدا,eldgammel,starovekú,drevni,antic,ősi,oldtidens,antigo,eeue-oud,senovinis,starodaven,iidne,senlaicīgs,,kuno,古老
-study.adjectives,awkward,محرج,keitete,nemotorný,nespretan,maldestre,ügyetlen,akavet,torpe,lomp,nerangus,nerodna,kohmakas,neveikls,,canggung,尷尬
-study.adjectives,barren,قاحل,karrig,neúrodný,neplodan,erm,terméketlen,goldt,estéril,kaal,nederlingas,nerodoviten,viljatu,neauglīgs,,tandus,貧瘠
+study.adjectives,ancient,قديم جدا,eldgammel,staroveký,drevni,antic,ősi,oldtidens,antigo,eeue-oud,senovinis,starodaven,iidne,senlaicīgs,,kuno,古老
+study.adjectives,awkward,محرج,keitet,nemotorný,nespretan,maldestre,ügyetlen,akavet,torpe,lomp,nerangus,nerodna,kohmakas,neveikls,,canggung,尷尬
+study.adjectives,barren,قاحل,karrig,neúrodný,neplodan,erm,terméketlen,gold,estéril,kaal,nederlingas,nerodoviten,viljatu,neauglīgs,,tandus,貧瘠
 study.adjectives,blank,فارغ,blank,prázdny,prazan,,üres,blank,,leeg,tuščias,prazen,tühi,tukšs,,kosong,空白
 study.adjectives,bold,جريء,dristig,odvážny,hrabar,agosarat,merész,dristig,audaz,gewaagd,drąsus,drzen,julge,drosmīgs,,berani,大膽
 study.adjectives,brief,موجز,kort,stručný,kratak,breu,rövid,kort,breve,kort,trumpas,kratek,lühike,īss,,,簡短
 study.adjectives,brilliant,لامع,strålende,brilantný,briljantan,brillant,ragyogó,strålende,brillante,briljant,puikus,briljanten,särav,spožs,,cemerlang,輝煌
 study.adjectives,broad,عريض,bred,široký,širok,ample,széles,bred,ancho,breed,platus,širok,lai,plats,,lebar,寬闊
 study.adjectives,certain,مؤكد,,,,,,,,,,gotov,,,,pasti,
-study.adjectives,clumsy,أخرق,klønete,,,,,klodset,,,,,,,,kikuk,笨拙
+study.adjectives,clumsy,أخرق,klønet,,,,,klodset,,,,,,,,kikuk,笨拙
 study.adjectives,complex,معقد,kompleks,zložitý,složen,complex,összetett,kompleks,complexo,kompleks,sudėtingas,zapleten,keerukas,sarežģīts,,kompleks,複雜
 study.adjectives,damp,رطب,fuktig,vlhký,vlažan,humit,nyirkos,fugtig,húmido,klam,drėgnas,vlažen,niiske,mitrs,,lembap,潮濕
 study.adjectives,decent,لائق,anstendig,,,decent,tisztességes,anstændig,decente,ordentlik,padorus,,korralik,,,layak,體面
@@ -26,7 +26,7 @@ study.adjectives,equal,متساو,lik,rovnaký,jednak,igual,egyenlő,lige,igual,
 study.adjectives,essential,أساسي,vesentlig,podstatný,bitan,essencial,alapvető,væsentlig,esencial,noodsaaklik,esminis,bistven,,būtisks,,esensial,必要
 study.adjectives,exact,مضبوط,eksakt,,,,,præcis,,presies,,,,,,tepat,精確
 study.adjectives,excellent,ممتاز,utmerket,výborný,izvrstan,,kiváló,fremragende,excelente,uitstekend,,odličen,suurepärane,lielisks,,,優秀
-study.adjectives,exciting,مثير,spennende,vzrušujúci,uzbudljiv,emocionant,izgalmas,spændende,emocionante,opwindend,jaudinantis,razburljiv,põnev,aizraujošs,,menarik,
+study.adjectives,exciting,مثير,spennende,vzrušujúci,uzbudljiv,emocionant,izgalmas,spændende,emocionante,opwindend,jaudinantis,razburljiv,põnev,aizraujošs,,seru,
 study.adjectives,familiar,مألوف,kjent,známy,,familiar,ismerős,bekendt,familiar,,pažįstamas,,tuttav,pazīstams,,akrab,
 study.adjectives,fancy,فاخر,fin,luxusný,otmjen,,díszes,smart,,deftig,prabangus,razkošen,uhke,grezns,,mewah,
 study.adjectives,fierce,شرس,hissig,divoký,žestok,ferotge,vad,voldsom,feroz,wreed,piktas,divji,äge,nikns,,ganas,
@@ -57,9 +57,9 @@ study.adjectives,raw,نيء,rå,surový,sirov,cru,nyers,rå,cru,rou,žalias,suro
 study.adjectives,rigid,جامد,stiv,tuhý,krut,rígid,merev,stiv,ríxido,styf,standus,tog,jäik,ciets,,kaku,
 study.adjectives,secure,آمن,,,,,,,,,,,,,,aman,
 study.adjectives,shiny,لامع,skinnende,lesklý,sjajan,,fényes,skinnende,,blink,blizgus,svetleč,läikiv,spīdīgs,,berkilau,
-study.adjectives,silent,صامت,stille,tichý,tih,silenciós,néma,tavs,silencioso,stil,tylus,tih,vaikne,kluss,,senyap,
+study.adjectives,silent,صامت,stille,tichý,tih,silenciós,csendes,tavs,silencioso,stil,tylus,tih,vaikne,kluss,,senyap,
 study.adjectives,silly,سخيف,dum,hlúpy,glup,ximple,buta,fjollet,parvo,simpel,kvailas,neumen,rumal,muļķīgs,,konyol,
-study.adjectives,slender,نحيل,slank,štíhly,vitak,esvelt,karcsú,slank,esvelto,slank,liekna,vitek,sale,slaids,,ramping,
+study.adjectives,slender,نحيل,slank,štíhly,vitak,esvelt,karcsú,slank,esvelto,slank,lieknas,vitek,sale,slaids,,ramping,
 study.adjectives,steady,ثابت,jevn,stabilný,stabilan,estable,állandó,støt,estable,bestendig,pastovus,stalen,püsiv,stabils,,stabil,
 study.adjectives,steep,حاد الانحدار,bratt,strmý,strm,empinat,meredek,stejl,empinado,steil,status,strm,järsk,stāvs,,curam,
 study.adjectives,stiff,متيبس,,stuhnutý,ukočen,,,,,,sustingęs,trd,,stīvs,,,

@@ -1,33 +1,33 @@
 branch,en,ar,hr,bs,sr,bg,el
-study.verbs_motion,kick,يركل,udarati,udariti,,ритам,κλωτσώ
+study.verbs_motion,kick,يركل,ritnuti,ritnuti,,ритам,κλωτσώ
 study.verbs_motion,kneel,يركع,klečati,klečati,,коленича,γονατίζω
 study.verbs_motion,leap,وثب,,,скочити,,
 study.verbs_motion,lurk,ترصد,vrebati,vrebati,вребати,дебна,παραμονεύω
-study.verbs_motion,roll,يتدحرج,kotrljati,kotrljati,,търкалям,κυλώ
+study.verbs_motion,roll,يتدحرج,kotrljati se,kotrljati se,,търкалям се,κυλώ
 study.verbs_motion,shake,يهز,tresti,tresti,,треса,τινάζω
-study.verbs_motion,shrug,هز كتفيه,slijegati,slijegati,слегати,,σηκώνω
-study.verbs_motion,shudder,ارتعد,stresti,stresti,стрести,потръпвам,ανατριχιάζω
+study.verbs_motion,shrug,هز كتفيه,slijegati ramenima,slijegati ramenima,слегати раменима,,σηκώνω τους ώμους
+study.verbs_motion,shudder,ارتعد,stresti se,stresti se,стрести се,потръпвам,ανατριχιάζω
 study.verbs_motion,skate,تزلج,,,,пързалям,παγοδρομώ
-study.verbs_motion,skip,قفز بخفة,preskočiti,preskočiti,прескочити,прескачам,προσπερνώ
+study.verbs_motion,skip,قفز بخفة,preskočiti,preskočiti,прескочити,прескачам,χοροπηδώ
 study.verbs_motion,sprint,عدا بسرعة,sprintati,sprintati,спринтати,спринтирам,
-study.verbs_motion,squat,قرفص,čučati,čučati,чучати,,κάθομαι
-study.verbs_motion,stoop,انحنى,pognuti,pognuti,погнути,превивам,
-study.verbs_motion,stride,خطوة واسعة,koračati,koračati,корачати,крача,βαδίζω
-study.verbs_motion,stroll,تنزه,šetati,šetati,шетати,разхождам,σεργιανίζω
+study.verbs_motion,squat,قرفص,čučati,čučati,чучати,,κάνω καθίσματα
+study.verbs_motion,stoop,انحنى,pognuti se,pognuti se,погнути се,превивам се,
+study.verbs_motion,stride,يخطو خطوات واسعة,koračati,koračati,корачати,крача,βαδίζω
+study.verbs_motion,stroll,تنزه,šetati,šetati,шетати,разхождам се,σεργιανίζω
 study.verbs_motion,stumble,تعثر,posrnuti,posrnuti,посрнути,препъвам,σκοντάφτω
-study.verbs_motion,sway,تمايل,njihati,njihati,њихати,люлея,ταλαντεύομαι
+study.verbs_motion,sway,تمايل,njihati se,njihati se,њихати се,люлея се,ταλαντεύομαι
 study.verbs_motion,throw,يرمي,bacati,bacati,,,
 study.verbs_motion,tilt,أمال,nagnuti,nagnuti,нагнути,накланям,γέρνω
-study.verbs_motion,trudge,مشى بتثاقل,gaziti,gaziti,газити,влача,
+study.verbs_motion,trudge,مشى بتثاقل,teško hodati,teško hodati,газити,влача се,
 study.verbs_motion,wander,يتجول,lutati,lutati,,скитам,περιπλανιέμαι
 study.verbs_motion,wave hand,يلوح,mahati,mahati,махати,махам,κουνώ
-study.verbs_motion,wrestle,صارع,hrvati,hrvati,рвати,боря,παλεύω
-world.airport,airline,شركة طيران,zrakoplovna,aviokompanija,,авиокомпания,αεροπορική
-world.airport,control tower,برج المراقبة,toranj,toranj,,кула,πύργος
-world.airport,duty free,سوق حرة,bescarinska,bescarinska,,безмитен,αφορολόγητο
+study.verbs_motion,wrestle,صارع,hrvati se,hrvati se,рвати се,боря се,παλεύω
+world.airport,airline,شركة طيران,zrakoplovna tvrtka,aviokompanija,,авиокомпания,αεροπορική εταιρεία
+world.airport,control tower,برج المراقبة,kontrolni toranj,kontrolni toranj,,контролна кула,πύργος ελέγχου
+world.airport,duty free,سوق حرة,bescarinska prodavaonica,bescarinska prodavnica,,безмитен магазин,αφορολόγητο κατάστημα
 world.airport,turbulence,اضطراب جوي,turbulencija,turbulencija,,турбуленция,αναταραχή
 world.birds_insects,canary,كناري,kanarinac,kanarinac,канаринац,канарче,καναρίνι
-world.birds_insects,cicada,زيز,cvrčak,cvrčak,цврчак,цигулар,τζιτζίκι
+world.birds_insects,cicada,زيز,cvrčak,cvrčak,цврчак,цикада,τζιτζίκι
 world.birds_insects,cocoon,شرنقة,čahura,čahura,чахура,пашкул,κουκούλι
 world.birds_insects,crane bird,كركي,ždral,ždral,ждрал,жерав,γερανός
 world.birds_insects,cricket insect,صرصور الليل,zrikavac,zrikavac,зрикавац,щурец,γρύλος
@@ -45,47 +45,47 @@ world.birds_insects,mantis,سرعوف,bogomoljka,bogomoljka,богомољка,�
 world.birds_insects,mite,عث,grinja,grinja,гриња,акар,ακάρεα
 world.birds_insects,pheasant,تدرج,fazan,fazan,фазан,фазан,φασιανός
 world.birds_insects,quail,سمان,prepelica,prepelica,препелица,пъдпъдък,ορτύκι
-world.birds_insects,slug,بزاقة,puž,puž,пуж,охлюв,γυμνοσάλιαγκας
+world.birds_insects,slug,بزاقة,puž golać,puž golać,пуж голаћ,гол охлюв,γυμνοσάλιαγκας
 world.birds_insects,starling,زرزور,čvorak,čvorak,чворак,скорец,ψαρόνι
 world.birds_insects,thrush,سمنة,drozd,drozd,дрозд,дрозд,τσίχλα
 world.birds_insects,tick,قرادة,krpelj,krpelj,крпељ,кърлеж,τσιμπούρι
-world.birds_insects,weevil,سوسة,surlaš,surlaš,сурлаш,хоботник,ρύγχος
+world.birds_insects,weevil,سوسة,surlaš,surlaš,сурлаш,хоботник,σκαθάρι με ρύγχος
 world.birds_insects,wren,ذعرة,carić,carić,царић,орехче,τρυποφράχτης
-world.buildings_places,barber shop,صالون حلاقة,brijač,brijačnica,,бръснарница,κουρείο
+world.buildings_places,barber shop,صالون حلاقة,brijačnica,brijačnica,,бръснарница,κουρείο
 world.buildings_places,beauty salon,صالون تجميل,salon,salon,салон,салон,σαλόνι
-world.buildings_places,bus stand,موقف حافلات,kolodvor,autobusna,,,
+world.buildings_places,bus stand,موقف حافلات,autobusno stajalište,autobusna stanica,,,
 world.buildings_places,cemetery,مقبرة,groblje,groblje,,гробище,νεκροταφείο
 world.buildings_places,dome,قبة,kupola,kupola,купола,купол,θόλος
 world.buildings_places,embassy,سفارة,veleposlanstvo,ambasada,,посолство,πρεσβεία
-world.buildings_places,escalator,سلم متحرك,pokretne,pokretne,покретне,ескалатор,κυλιόμενες
+world.buildings_places,escalator,سلم متحرك,pokretne stepenice,pokretne stepenice,покретне степенице,ескалатор,κυλιόμενες σκάλες
 world.buildings_places,gallery,معرض,galerija,galerija,галерија,галерия,γκαλερί
-world.buildings_places,gym hall,صالة رياضية,dvorana,sala,сала,,γυμναστήριο
-world.buildings_places,petrol station,محطة وقود,benzinska,benzinska,,,
-world.buildings_places,railway station,محطة قطار,,željeznička,,,
-world.buildings_places,shopping centre,مركز تسوق,trgovački,tržni,,мол,εμπορικό
+world.buildings_places,gym hall,صالة رياضية,sportska dvorana,sportska sala,спортска сала,,γυμναστήριο
+world.buildings_places,petrol station,محطة وقود,benzinska postaja,benzinska pumpa,,,
+world.buildings_places,railway station,محطة قطار,,željeznička stanica,,,
+world.buildings_places,shopping centre,مركز تسوق,trgovački centar,tržni centar,,мол,εμπορικό κέντρο
 world.buildings_places,theater,مسرح,kazalište,pozorište,позориште,театър,θέατρο
-world.buildings_places,town hall,دار البلدية,gradska,gradska,,кметство,δημαρχείο
-world.buildings_places,zoo,حديقة حيوان,zoološki,zoološki,,зоопарк,ζωολογικός
+world.buildings_places,town hall,دار البلدية,gradska vijećnica,gradska vijećnica,,кметство,δημαρχείο
+world.buildings_places,zoo,حديقة حيوان,zoološki vrt,zoološki vrt,,зоопарк,ζωολογικός κήπος
 world.city_directions,bus stop,موقف حافلات,stajalište,stajalište,,спирка,στάση
 world.city_directions,flyover,جسر علوي,nadvožnjak,nadvožnjak,,надлез,γέφυρα
 world.city_directions,highway,طريق سريع,autocesta,autoput,,магистрала,αυτοκινητόδρομος
 world.city_directions,main road,الطريق الرئيسي,magistrala,magistrala,,шосе,λεωφόρος
-world.city_directions,one way,اتجاه واحد,jednosmjerna,jednosmjerna,једносмерна,еднопосочна,μονόδρομος
+world.city_directions,one way,اتجاه واحد,jednosmjerna ulica,jednosmjerna ulica,једносмерна улица,еднопосочна улица,μονόδρομος
 world.city_directions,pedestrian,مشاة,pješak,pješak,,пешеходец,πεζός
-world.city_directions,roundabout,دوار,kružni,kružni,,кръгово,κυκλικός
-world.city_directions,side street,شارع جانبي,sporedna,sporedna,споредна,пряка,πάροδος
+world.city_directions,roundabout,دوار,kružni tok,kružni tok,,кръгово,κυκλικός κόμβος
+world.city_directions,side street,شارع جانبي,sporedna ulica,sporedna ulica,споредна улица,пряка,πάροδος
 world.city_directions,signboard,لافتة,ploča,tabla,табла,табела,πινακίδα
 world.city_directions,suburb,ضاحية,predgrađe,predgrađe,,предградие,προάστιο
-world.city_directions,taxi stand,موقف سيارات الأجرة,taksi,taksi,,такси,ταξί
+world.city_directions,taxi stand,موقف سيارات الأجرة,taksi stajalište,taksi stajalište,,стоянка за таксита,πιάτσα ταξί
 world.city_directions,town,بلدة,grad,grad,град,град,πόλη
-world.city_directions,underpass,نفق مشاة,podvožnjak,podvožnjak,подвожњак,подлез,υπόγεια
+world.city_directions,underpass,نفق مشاة,podvožnjak,podvožnjak,подвожњак,подлез,υπόγεια διάβαση
 world.common_01,air,هواء,zrak,zrak,ваздух,въздух,αέρας
 world.common_01,alloy,سبيكة,slitina,legura,легура,сплав,κράμα
 world.common_01,alone,وحيد,sam,sam,,сам,μόνος
 world.common_01,attention,انتباه,pažnja,pažnja,пажња,внимание,προσοχή
 world.common_01,available,متاح,dostupan,dostupan,доступан,наличен,διαθέσιμος
 world.common_01,bad,سيء,loš,loš,лош,лош,κακός
-world.common_01,best,الأفضل,najbolji,najbolji,најбољи,най,άριστος
+world.common_01,best,الأفضل,najbolji,najbolji,најбољи,най-добър,καλύτερος
 world.common_01,cause,سبب,uzrok,uzrok,узрок,причина,αιτία
 world.common_01,children,أطفال,djeca,djeca,деца,деца,παιδιά
 world.common_01,construction,بناء,gradnja,gradnja,,строеж,κατασκευή
@@ -150,7 +150,7 @@ world.common_01,rust,صدأ,hrđa,rđa,рђа,ръжда,σκουριά
 world.common_01,same,نفس,isti,isti,,същият,ίδιος
 world.common_01,sapphire,ياقوت أزرق,safir,safir,сафир,сапфир,ζαφείρι
 world.common_01,section,قسم,odjeljak,odjeljak,одељак,раздел,τμήμα
-world.common_01,sense,حاسة,osjetilo,čulo,чуло,сетиво,αίσθηση
+world.common_01,sense,حاسة,osjet,čulo,чуло,сетиво,αίσθηση
 world.common_01,side,جانب,strana,strana,страна,страна,πλευρά
 world.common_01,similar,مشابه,sličan,sličan,сличан,подобен,παρόμοιος
 world.common_01,situation,وضع,situacija,situacija,ситуација,ситуация,κατάσταση
@@ -196,45 +196,45 @@ world.countries,ukraine,أوكرانيا,Ukrajina,Ukrajina,,Украйна,Ου�
 world.countries,vietnam,فيتنام,Vijetnam,Vijetnam,,Виетнам,Βιετνάμ
 world.countries,yemen,اليمن,Jemen,Jemen,,Йемен,Υεμένη
 world.directions,adjoining,متاخم,susjedan,,,,
-world.directions,intersecting,متقاطع,sjecište,,,,
-world.directions,north side,جهة الشمال,sjever,,север,,
-world.directions,opposite side,الجهة المقابلة,,,наспрам,,
-world.environment,air pollution,تلوث الهواء,,zagađenje,,,
+world.directions,intersecting,متقاطع,koji se sijeku,,,,
+world.directions,north side,جهة الشمال,sjeverna strana,,северна страна,,
+world.directions,opposite side,الجهة المقابلة,,,супротна страна,,
+world.environment,air pollution,تلوث الهواء,,zagađenje vazduha,,,
 world.environment,compost,سماد عضوي,kompost,kompost,,компост,κομπόστ
-world.environment,deforestation,إزالة الغابات,krčenje,krčenje,,обезлесяване,αποψίλωση
+world.environment,deforestation,إزالة الغابات,krčenje šuma,krčenje šuma,,обезлесяване,αποψίλωση
 world.environment,ecosystem,نظام بيئي,ekosustav,ekosistem,екосистем,екосистема,οικοσύστημα
-world.environment,endangered species,أنواع مهددة,ugrožene,ugrožene,,застрашени,απειλούμενα
-world.environment,fossil fuel,وقود أحفوري,fosilno,fosilno,,изкопаемо,ορυκτά
-world.environment,global warming,احتباس حراري,zatopljenje,zagrijavanje,,затопляне,θέρμανση
-world.environment,greenhouse effect,تأثير الصوبة,staklenik,staklenik,,парников,θερμοκήπιο
+world.environment,endangered species,أنواع مهددة,ugrožene vrste,ugrožene vrste,,застрашени видове,απειλούμενα είδη
+world.environment,fossil fuel,وقود أحفوري,fosilno gorivo,fosilno gorivo,,изкопаемо гориво,ορυκτά καύσιμα
+world.environment,global warming,احتباس حراري,globalno zatopljenje,globalno zagrijavanje,,глобално затопляне,παγκόσμια θέρμανση
+world.environment,greenhouse effect,تأثير الصوبة,efekt staklenika,efekat staklenika,,парников ефект,φαινόμενο του θερμοκηπίου
 world.environment,landfill,مكب نفايات,odlagalište,deponija,,сметище,χωματερή
-world.environment,national park,حديقة وطنية,nacionalni,nacionalni,,национален,εθνικό
-world.environment,noise pollution,تلوث ضوضائي,buka,buka,,шум,θόρυβος
-world.environment,ozone layer,طبقة الأوزون,ozon,ozon,,озон,όζον
-world.environment,renewable energy,طاقة متجددة,obnovljiva,obnovljiva,,възобновяема,ανανεώσιμη
-world.environment,water pollution,تلوث المياه,zagađenje,,,,
+world.environment,national park,حديقة وطنية,nacionalni park,nacionalni park,,национален парк,εθνικό πάρκο
+world.environment,noise pollution,تلوث ضوضائي,zagađenje bukom,zagađenje bukom,,шумово замърсяване,ηχορύπανση
+world.environment,ozone layer,طبقة الأوزون,ozonski sloj,ozonski sloj,,озонов слой,στρώμα όζοντος
+world.environment,renewable energy,طاقة متجددة,obnovljiva energija,obnovljiva energija,,възобновяема енергия,ανανεώσιμη ενέργεια
+world.environment,water pollution,تلوث المياه,zagađenje vode,,,,
 world.farm,bullock cart,عربة ثيران,zaprega,zaprega,запрега,каруца,κάρο
-world.farm,cut crops,يحصد المحصول,,,,,θερισμός
-world.farm,dairy farm,مزرعة ألبان,mljekara,mljekara,млекара,мандра,γαλακτοκομείο
+world.farm,cut crops,يحصد المحصول,,,,,θερίζω
+world.farm,dairy farm,مزرعة ألبان,mliječna farma,mliječna farma,млечна фарма,млечна ферма,γαλακτοπαραγωγική φάρμα
 world.farm,farm land,أرض زراعية,oranica,oranica,њива,,
-world.farm,farmhouse,بيت مزرعة,seoska,seoska,сеоска,селска,
-world.farm,organic farming,زراعة عضوية,ekološka,ekološka,еколошка,биоземеделие,βιολογική
+world.farm,farmhouse,بيت مزرعة,seoska kuća,seoska kuća,сеоска кућа,селска къща,
+world.farm,organic farming,زراعة عضوية,ekološka poljoprivreda,ekološka poljoprivreda,еколошка пољопривреда,биоземеделие,βιολογική γεωργία
 world.farm,pesticide,مبيد حشري,pesticid,pesticid,пестицид,пестицид,φυτοφάρμακο
 world.farm,plough,محراث,plug,plug,,плуг,άροτρο
-world.farm,poultry farm,مزرعة دواجن,peradarnik,peradarnik,живинарска,птицеферма,πτηνοτροφείο
+world.farm,poultry farm,مزرعة دواجن,peradarnik,peradarnik,живинарска фарма,птицеферма,πτηνοτροφείο
 world.farm,rural,ريفي,ruralni,ruralni,рурални,селски,αγροτικός
 world.farm,sickle,منجل,srp,srp,срп,сърп,δρεπάνι
 world.farm,sow seeds,يبذر البذور,sijati,sijati,сејати,сея,σπέρνω
-world.farm,sugarcane,قصب السكر,šećerna,šećerna,шећерна,захарна,ζαχαροκάλαμο
+world.farm,sugarcane,قصب السكر,šećerna trska,šećerna trska,шећерна трска,захарна тръстика,ζαχαροκάλαμο
 world.farm,village farmer,مزارع قروي,seljak,seljak,сељак,селянин,χωρικός
 world.farm_animals,bull,ثور,bik,bik,бик,бик,ταύρος
-world.farm_animals,colt,مهر,ždrijebe,ždrijebe,ждребе,жребец,πουλάρι
+world.farm_animals,colt,مهر,ždrijebe,ždrijebe,ждребе,жребче,πουλάρι
 world.farm_animals,duckling,فرخ بط,pače,pače,паче,патенце,παπάκι
 world.farm_animals,ewe,نعجة,ovca,ovca,овца,овца,προβατίνα
 world.farm_animals,foal,مهر صغير,,,,конче,
 world.farm_animals,hen,دجاجة,kokoš,kokoš,кокошка,кокошка,κότα
-world.farm_animals,hound,كلب صيد,pas,pas,пас,хрътка,κυνηγόσκυλο
-world.farm_animals,kid,جدي,jarac,jare,јаре,яре,κατσίκι
+world.farm_animals,hound,كلب صيد,lovački pas,lovački pas,ловачки пас,хрътка,κυνηγόσκυλο
+world.farm_animals,kid,جدي,jare,jare,јаре,яре,κατσίκι
 world.farm_animals,mare,فرس,kobila,kobila,кобила,кобила,φοράδα
 world.farm_animals,stallion,حصان فحل,pastuh,pastuh,пастув,,επιβήτορας
 world.farm_pets,bird cage,قفص طيور,krletka,krletka,,,
@@ -246,7 +246,7 @@ world.farm_pets,mule,بغل,mazga,mazga,мазга,муле,μουλάρι
 world.farm_pets,ox,ثور,vol,vo,во,вол,βόδι
 world.farm_pets,pet cat,قطة أليفة,,,,,
 world.farm_pets,pet dog,كلب أليف,,,,,
-world.farm_pets,pet shop,محل حيوانات أليفة,zoo,zoo,зоо,зоомагазин,κατάστημα
+world.farm_pets,pet shop,محل حيوانات أليفة,trgovina za kućne ljubimce,prodavnica za kućne ljubimce,продавница за кућне љубимце,зоомагазин,κατάστημα κατοικιδίων
 world.farm_pets,pony,مهر,poni,poni,пони,пони,πόνι
 world.farm_pets,rabbit pet,أرنب أليف,kunić,kunić,кунић,заек,κουνέλι
 world.farm_pets,stable,إسطبل,konjušnica,konjušnica,коњушница,конюшня,
@@ -256,7 +256,7 @@ world.geography,archipelago,أرخبيل,arhipelag,arhipelag,архипелаг,
 world.geography,brook,جدول,potok,potok,поток,поток,ρυάκι
 world.geography,canal,قناة,kanal,kanal,канал,канал,κανάλι
 world.geography,cavern,كهف كبير,,pećina,,,σπήλαιο
-world.geography,coastline,ساحل,,,,брегова,ακτογραμμή
+world.geography,coastline,ساحل,,,,брегова линия,ακτογραμμή
 world.geography,cove,خليج صغير,uvala,uvala,увала,залив,όρμος
 world.geography,creek,جدول ماء,potočić,potočić,поточић,ручей,
 world.geography,crest,قمة,greben,greben,,гребен,κορυφογραμμή
@@ -266,41 +266,41 @@ world.geography,gulf,خليج,zaljev,zaljev,залив,,κόλπος
 world.geography,hemisphere,نصف الكرة,hemisfera,hemisfera,,полукълбо,ημισφαίριο
 world.geography,hillside,سفح,,padina,падина,склон,πλαγιά
 world.geography,isthmus,برزخ,prevlaka,prevlaka,превлака,провлак,ισθμός
-world.geography,north pole,القطب الشمالي,sjeverni,sjeverni,,северен,βόρειος
+world.geography,north pole,القطب الشمالي,Sjeverni pol,Sjeverni pol,,Северен полюс,Βόρειος Πόλος
 world.geography,peak,ذروة,vrh,vrh,,връх,κορυφή
 world.geography,ridge,سلسلة جبلية,,,гребен,хребет,
 world.geography,river bank,ضفة النهر,,,,,όχθη
 world.geography,sand dune,كثيب رملي,dina,dina,,дюна,θίνα
 world.geography,savanna,سافانا,savana,savana,савана,савана,σαβάνα
-world.geography,south pole,القطب الجنوبي,južni,južni,,южен,νότιος
+world.geography,south pole,القطب الجنوبي,Južni pol,Južni pol,,Южен полюс,Νότιος Πόλος
 world.geography,strait,مضيق,tjesnac,tjesnac,,проток,στενό
 world.geography,summit,قمة,,,,,
 world.geography,trail,مسار,staza,staza,стаза,пътека,μονοπάτι
 world.geography,tundra,توندرا,tundra,tundra,тундра,тундра,τούντρα
 world.geography,valley floor,قاع الوادي,,,,,
 world.geography,wetland,أرض رطبة,,močvara,,блато,έλος
-world.hotel_tourism,bill payment,دفع الفاتورة,račun,račun,рачун,сметка,λογαριασμός
+world.hotel_tourism,bill payment,دفع الفاتورة,plaćanje računa,plaćanje računa,плаћање рачуна,плащане на сметка,πληρωμή λογαριασμού
 world.hotel_tourism,brochure,كتيب,brošura,brošura,,брошура,φυλλάδιο
 world.hotel_tourism,check in,تسجيل الوصول,prijava,prijava,,регистрация,άφιξη
 world.hotel_tourism,city tour,جولة المدينة,,razgledanje,,,περιήγηση
-world.hotel_tourism,currency exchange,صرف العملات,mjenjačnica,mjenjačnica,,обменно,ανταλλακτήριο
-world.hotel_tourism,extra bed,سرير إضافي,pomoćni,pomoćni,,допълнително,επιπλέον
+world.hotel_tourism,currency exchange,صرف العملات,mjenjačnica,mjenjačnica,,обменно бюро,ανταλλακτήριο
+world.hotel_tourism,extra bed,سرير إضافي,pomoćni krevet,pomoćni krevet,,допълнително легло,επιπλέον κρεβάτι
 world.hotel_tourism,hotel manager,مدير الفندق,hotelijer,hotelijer,хотелијер,хотелиер,ξενοδόχος
-world.hotel_tourism,local food,طعام محلي,domaća,domaća,,местна,τοπική
+world.hotel_tourism,local food,طعام محلي,domaća hrana,domaća hrana,,местна храна,τοπικό φαγητό
 world.hotel_tourism,monument,نصب تذكاري,spomenik,spomenik,,паметник,μνημείο
-world.hotel_tourism,room service,خدمة الغرف,posluga,posluga,,румсървис,υπηρεσία
+world.hotel_tourism,room service,خدمة الغرف,posluga u sobu,posluga u sobi,,румсървис,υπηρεσία δωματίου
 world.hotel_tourism,ruins,آثار,ruševine,ruševine,,руини,ερείπια
 world.hotel_tourism,swimming pool,مسبح,bazen,bazen,,басейн,πισίνα
 world.hotel_tourism,ticket counter,شباك التذاكر,blagajna,blagajna,,каса,ταμείο
 world.hotel_tourism,tour guide,مرشد سياحي,,,,,
-world.hotel_tourism,travel agency,وكالة سفر,agencija,agencija,,агенция,πρακτορείο
+world.hotel_tourism,travel agency,وكالة سفر,putnička agencija,putnička agencija,,агенция,ταξιδιωτικό πρακτορείο
 world.hotel_tourism,traveler,مسافر,putnik,putnik,,,
 world.jobs_sports,architect designer,مصمم معماري,arhitekt,arhitekt,архитект,архитект,αρχιτέκτονας
 world.jobs_sports,cleaner,عامل نظافة,čistač,čistač,чистач,чистач,καθαριστής
-world.jobs_sports,cricket bat,مضرب كريكيت,palica,palica,палица,бухалка,ρόπαλο
+world.jobs_sports,cricket bat,مضرب كريكيت,palica za kriket,palica za kriket,палица за крикет,бухалка за крикет,ρόπαλο κρίκετ
 world.jobs_sports,goalkeeper,حارس مرمى,golman,golman,голман,вратар,τερματοφύλακας
 world.jobs_sports,interpreter,مترجم فوري,tumač,tumač,тумач,преводач,διερμηνέας
-world.jobs_sports,race track,مضمار سباق,trkalište,trkalište,тркалиште,писта,ιππόδρομος
+world.jobs_sports,race track,مضمار سباق,trkalište,trkalište,тркалиште,писта,πίστα αγώνων
 world.jobs_sports,referee whistle,صافرة,pištaljka,pištaljka,пиштаљка,свирка,σφυρίχτρα
 world.jobs_sports,security guard,حارس أمن,zaštitar,zaštitar,заштитар,охранител,φύλακας
 world.jobs_sports,tournament,بطولة,turnir,turnir,турнир,,
@@ -308,40 +308,40 @@ world.jobs_sports,veterinary doctor,بيطري,veterinar,veterinar,ветери�
 world.jobs_sports,waiter job,نادل,konobar,konobar,конобар,сервитьор,σερβιτόρος
 world.materials,bamboo material,خيزران,bambus,bambus,бамбус,бамбук,μπαμπού
 world.materials,brass,نحاس أصفر,mjed,mjed,,месинг,ορείχαλκος
-world.materials,gemstone,حجر كريم,dragulj,dragulj,драгуљ,скъпоценен,πολύτιμος
+world.materials,gemstone,حجر كريم,dragulj,dragulj,драгуљ,скъпоценен камък,πολύτιμος λίθος
 world.materials,jute,جوت,juta,juta,,юта,γιούτα
 world.materials,lead,رصاص,olovo,olovo,,олово,μόλυβδος
-world.materials,natural gas,غاز طبيعي,plin,plin,,газ,αέριο
+world.materials,natural gas,غاز طبيعي,prirodni plin,prirodni plin,,природен газ,φυσικό αέριο
 world.materials,oil crude,نفط,nafta,nafta,нафта,нефт,πετρέλαιο
 world.materials,pearl material,لؤلؤ,biser,biser,,перла,μαργαριτάρι
 world.materials_shop,cash counter,صندوق الدفع,blagajna,blagajna,благајна,,
 world.materials_shop,earrings,أقراط,naušnice,naušnice,,обеци,σκουλαρίκια
-world.materials_shop,fabric shop,محل أقمشة,tkanine,tkanine,тканине,платове,υφάσματα
+world.materials_shop,fabric shop,محل أقمشة,trgovina tkaninama,prodavnica tkanina,продавница тканина,магазин за платове,κατάστημα υφασμάτων
 world.materials_shop,goldsmith ring,خاتم ذهب,prsten,prsten,,пръстен,δαχτυλίδι
 world.materials_shop,hardware shop,محل أدوات,željezarija,željezara,,железария,σιδηρικά
 world.materials_shop,jeweler,صائغ,zlatar,zlatar,,златар,κοσμηματοπώλης
 world.materials_shop,packing,تغليف,pakiranje,pakovanje,паковање,опаковка,συσκευασία
 world.materials_shop,shop owner,صاحب المحل,trgovac,trgovac,,търговец,έμπορος
 world.materials_shop,wholesaler,تاجر جملة,veletrgovac,veletrgovac,,,χονδρέμπορος
-world.nature_weather,aurora,شفق قطبي,polarna,polarna,поларна,полярна,πολικό
+world.nature_weather,aurora,شفق قطبي,polarna svjetlost,polarna svjetlost,поларна светлост,полярно сияние,πολικό σέλας
 world.nature_weather,cloudy,غائم,oblačan,oblačan,,облачен,συννεφιασμένος
-world.nature_weather,cold wave,موجة برد,hladni,hladni,хладни,студ,ψύχος
+world.nature_weather,cold wave,موجة برد,hladni val,hladni talas,хладни талас,студена вълна,κύμα ψύχους
 world.nature_weather,drizzle,رذاذ,rosulja,rosulja,,ръмеж,
 world.nature_weather,forecast,توقعات,prognoza,prognoza,,прогноза,
-world.nature_weather,heatwave,موجة حر,toplinski,toplotni,,жега,καύσωνας
+world.nature_weather,heatwave,موجة حر,toplinski val,toplotni talas,,гореща вълна,καύσωνας
 world.nature_weather,mist,ضباب خفيف,sumaglica,izmaglica,измаглица,омара,αχλή
-world.nature_weather,sandstorm,عاصفة رملية,pješčana,pješčana,,пясъчна,αμμοθύελλα
-world.nature_weather,season change,تغير الفصول,godišnje,godišnje,годишње,сезон,εποχή
-world.nature_weather,sunshine,ضوء الشمس,sunce,sunce,,слънце,ηλιοφάνεια
+world.nature_weather,sandstorm,عاصفة رملية,pješčana oluja,pješčana oluja,,пясъчна буря,αμμοθύελλα
+world.nature_weather,season change,تغير الفصول,promjena godišnjih doba,promjena godišnjih doba,промена годишњих доба,смяна на сезоните,αλλαγή εποχών
+world.nature_weather,sunshine,ضوء الشمس,sunčeva svjetlost,sunčeva svjetlost,,слънчева светлина,ηλιοφάνεια
 world.nature_weather,temperature degree,درجة حرارة,stupanj,stepen,степен,градус,βαθμός
-world.plants_trees,banyan,بانيان,banjan,banjan,бањан,баняново,μπανιάν
+world.plants_trees,banyan,بانيان,banjan,banjan,бањан,баняново дърво,μπανιάν
 world.plants_trees,bud,برعم,pupoljak,pupoljak,пупољак,пъпка,μπουμπούκι
 world.plants_trees,clover,برسيم,djetelina,djetelina,детелина,детелина,τριφύλλι
 world.plants_trees,daisy,أقحوان,tratinčica,tratinčica,тратинчица,маргаритка,μαργαρίτα
 world.plants_trees,dandelion,هندباء,maslačak,maslačak,маслачак,глухарче,πικραλίδα
 world.plants_trees,fern,سرخس,paprat,paprat,папрат,папрат,φτέρη
 world.plants_trees,fir,شجرة التنوب,jela,jela,јела,ела,έλατο
-world.plants_trees,forest tree,شجرة غابة,stablo,stablo,,,
+world.plants_trees,forest tree,شجرة غابة,šumsko stablo,šumsko drvo,,,
 world.plants_trees,grove,بستان,šumarak,šumarak,шумарак,горичка,άλσος
 world.plants_trees,hemp,قنب,konoplja,konoplja,конопља,коноп,κάνναβη
 world.plants_trees,herb,عشب طبي,,,биљка,билка,βότανο
@@ -357,10 +357,10 @@ world.plants_trees,sapling,شتلة شجرة,mladica,mladica,,фиданка,δ�
 world.plants_trees,sprout,برعم,klica,klica,клица,кълн,βλαστός
 world.plants_trees,stalk,ساق النبات,stabljika,stabljika,стабљика,стъбло,κοτσάνι
 world.plants_trees,stem,جذع,,,,стебло,μίσχος
-world.plants_trees,thistle,شوك,čičak,čičak,чичак,магарешки,γαϊδουράγκαθο
-world.plants_trees,twig,غصن صغير,grančica,grančica,грањчица,клонка,κλαδάκι
+world.plants_trees,thistle,شوك,čičak,čičak,чичак,магарешки бодил,γαϊδουράγκαθο
+world.plants_trees,twig,غصن صغير,grančica,grančica,гранчица,клонка,κλαδάκι
 world.plants_trees,vine,كرمة,loza,loza,лоза,лоза,κλήμα
-world.plants_trees,yarrow,ألف ورقة,stolisnik,stolisnik,столисник,бял,αχιλλέα
+world.plants_trees,yarrow,ألف ورقة,stolisnik,stolisnik,столисник,бял равнец,αχιλλέα
 world.professions,astronomer,عالم فلك,astronom,astronom,астроном,астроном,αστρονόμος
 world.professions,attorney,محامي,,advokat,,,
 world.professions,biologist,عالم أحياء,biolog,biolog,биолог,биолог,βιολόγος
@@ -376,14 +376,14 @@ world.professions,diver,غواص,ronilac,ronilac,ронилац,водолаз,�
 world.professions,geologist,عالم جيولوجيا,geolog,geolog,геолог,геолог,γεωλόγος
 world.professions,hairdresser,مصفف شعر,frizer,frizer,фризер,фризьор,κομμωτής
 world.professions,inspector,مفتش,inspektor,inspektor,инспектор,инспектор,επιθεωρητής
-world.professions,janitor,حارس نظافة,domar,domar,домар,портиер,επιστάτης
+world.professions,janitor,حارس نظافة,domar,domar,домар,домакин,επιστάτης
 world.professions,librarian,أمين مكتبة,knjižničar,bibliotekar,библиотекар,библиотекар,βιβλιοθηκάριος
 world.professions,lifeguard,منقذ سباحة,spasilac,spasilac,спасилац,спасител,ναυαγοσώστης
-world.professions,manager boss,مدير,voditelj,menadžer,,мениджър,διευθυντής
+world.professions,manager boss,مدير,menadžer,menadžer,,мениджър,διευθυντής
 world.professions,mason,بناء,klesar,klesar,,,λιθοξόος
 world.professions,merchant,تاجر,,,,търговец,έμπορος
 world.professions,midwife,قابلة,babica,babica,бабица,акушерка,μαία
-world.professions,miner,عامل منجم,rudar,rudar,рудар,миньор,ανθρακωρύχος
+world.professions,miner,عامل منجم,rudar,rudar,рудар,миньор,μεταλλωρύχος
 world.professions,optician,اختصاصي بصريات,optičar,optičar,оптичар,оптик,οπτικός
 world.professions,porter,حمال,nosač,nosač,носач,носач,αχθοφόρος
 world.professions,potter,خزّاف,lončar,lončar,лончар,грънчар,αγγειοπλάστης
@@ -393,36 +393,36 @@ world.professions,sculptor,نحات,kipar,vajar,вајар,скулптор,γλ
 world.professions,shepherd,راعي,pastir,pastir,пастир,овчар,βοσκός
 world.professions,weaver,نسّاج,tkalac,tkalac,ткалац,тъкач,υφαντής
 world.professions,welder,لحّام,zavarivač,zavarivač,,заварчик,συγκολλητής
-world.professions,zookeeper,حارس حديقة حيوان,čuvar,čuvar,чувар,пазач,φύλακας
+world.professions,zookeeper,حارس حديقة حيوان,čuvar zoološkog vrta,čuvar zoološkog vrta,чувар зоолошког врта,пазач в зоопарк,φύλακας ζωολογικού κήπου
 world.safety,be careful,احذر,oprez,oprez,,внимание,προσοχή
 world.safety,danger sign,علامة خطر,,,,,
-world.safety,electric shock,صعقة كهربائية,strujni,strujni,струјни,токов,ηλεκτροπληξία
+world.safety,electric shock,صعقة كهربائية,strujni udar,strujni udar,струјни удар,токов удар,ηλεκτροπληξία
 world.safety,evacuation,إخلاء,evakuacija,evakuacija,евакуација,евакуация,εκκένωση
-world.safety,fire alarm,إنذار حريق,požarni,protivpožarni,противпожарни,пожарна,
-world.safety,first aider,مسعف,spasitelj,spasilac,спасилац,спасител,διασώστης
-world.safety,helmet required,الخوذة إلزامية,kaciga,kaciga,кацига,каска,κράνος
-world.safety,keep out,ممنوع الدخول,zabranjen,zabranjen,забрањен,забранен,απαγορεύεται
-world.safety,life jacket,سترة نجاة,prsluk,prsluk,прслук,жилетка,σωσίβιο
+world.safety,fire alarm,إنذار حريق,požarni alarm,protivpožarni alarm,противпожарни аларм,пожарна аларма,
+world.safety,first aider,مسعف,pružatelj prve pomoći,pružalac prve pomoći,пружалац прве помоћи,оказващ първа помощ,άτομο που παρέχει πρώτες βοήθειες
+world.safety,helmet required,الخوذة إلزامية,kaciga obavezna,kaciga obavezna,кацига обавезна,каската е задължителна,υποχρεωτικό κράνος
+world.safety,keep out,ممنوع الدخول,zabranjen ulaz,zabranjen ulaz,забрањен улаз,забранен вход,απαγορεύεται η είσοδος
+world.safety,life jacket,سترة نجاة,prsluk za spašavanje,prsluk za spašavanje,прслук за спасавање,спасителна жилетка,σωσίβιο
 world.safety,rescue,إنقاذ,spašavanje,spašavanje,спасавање,спасяване,διάσωση
-world.safety,speed bump,مطب,ležeći,ležeći,лежећи,легнал,σαμαράκι
-world.safety,stay calm,ابق هادئا,mirnoća,smirenost,смиреност,спокойствие,ηρεμία
-world.safety,wet floor,أرضية مبللة,mokar,mokar,мокар,мокър,βρεγμένο
-world.safety,zebra crossing,ممر المشاة,zebra,zebra,зебра,,
+world.safety,speed bump,مطب,ležeći policajac,ležeći policajac,лежећи полицајац,легнал полицай,σαμαράκι
+world.safety,stay calm,ابق هادئا,ostani miran,ostani smiren,остани смирен,запази спокойствие,μείνε ήρεμος
+world.safety,wet floor,أرضية مبللة,mokar pod,mokar pod,мокар под,мокър под,βρεγμένο δάπεδο
+world.safety,zebra crossing,ممر المشاة,pješački prijelaz,pješački prelaz,пешачки прелаз,,
 world.sea_life,aquarium,حوض أسماك,akvarij,akvarijum,акваријум,аквариум,ενυδρείο
-world.sea_life,coral reef,شعاب مرجانية,koraljni,koralni,коралан,коралов,κοραλλιογενής
-world.sea_life,crab claw,كماشة,škare,kliješta,клешта,щипка,δαγκάνα
+world.sea_life,coral reef,شعاب مرجانية,koraljni greben,koralni greben,коралан гребен,коралов риф,κοραλλιογενής ύφαλος
+world.sea_life,crab claw,مخلب سرطان البحر,kliješta raka,kliješta,клешта,щипка,δαγκάνα
 world.sea_life,eel,ثعبان البحر,jegulja,jegulja,јегуља,змиорка,χέλι
-world.sea_life,fisherman net,شبكة صياد,mreža,mreža,мрежа,мрежа,δίχτυ
-world.sea_life,fishing boat,قارب صيد,ribarski,ribarski,рибарски,рибарска,ψαρόβαρκα
-world.sea_life,pearl oyster,محارة لؤلؤ,školjka,školjka,,,στρείδι
+world.sea_life,fisherman net,شبكة صياد,ribarska mreža,ribarska mreža,рибарска мрежа,рибарска мрежа,αλιευτικό δίχτυ
+world.sea_life,fishing boat,قارب صيد,ribarski brod,ribarski brod,рибарски брод,рибарска лодка,ψαρόβαρκα
+world.sea_life,pearl oyster,محارة لؤلؤ,školjka biserka,školjka biserka,,,μαργαριτοφόρο στρείδι
 world.sea_life,reef,شعاب,greben,greben,гребен,риф,ύφαλος
 world.sea_life,sea cucumber,خيار البحر,trp,trp,трп,трепанг,ολοθούριο
-world.sea_life,sea turtle,سلحفاة بحرية,morska,morska,морска,морска,θαλάσσια
-world.sea_life,sea urchin,قنفذ البحر,ježinac,ježinac,јежинац,таралеж,αχινός
+world.sea_life,sea turtle,سلحفاة بحرية,morska kornjača,morska kornjača,морска корњача,морска костенурка,θαλάσσια χελώνα
+world.sea_life,sea urchin,قنفذ البحر,ježinac,ježinac,јежинац,морски таралеж,αχινός
 world.sea_life,seashell,صدفة,,,,раковина,κοχύλι
 world.sea_life,squid,حبار,lignja,lignja,лигња,калмар,καλαμάρι
-world.sea_life,stingray,رعاد,raža,raža,раша,скат,σαλάχι
-world.sea_life,swordfish,سمك السيف,sabljarka,sabljarka,сабљарка,меч,ξιφίας
+world.sea_life,stingray,رعاد,raža,raža,ража,скат,σαλάχι
+world.sea_life,swordfish,سمك السيف,sabljarka,sabljarka,сабљарка,риба меч,ξιφίας
 world.sea_life,tuna fish,تونة,tuna,tuna,туна,тон,τόνος
 world.sea_life,whale shark,قرش الحوت,,,,,
 world.shapes_sizes,bulky,ضخم,glomazan,glomazan,гломазан,обемист,ογκώδης

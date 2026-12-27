@@ -1,16 +1,16 @@
 branch,en,ar,es
-common.verbs,borrow,يستعير,pedir
-home.house_rooms,saddle,سرج,silla
-home.tools_repair,pestle,مدق,mano
-life.body_health,nostril,منخر,fosa
-life.body_health,scalp,فروة الرأس,cuero
+common.verbs,borrow,يستعير,pedir prestado
+home.house_rooms,saddle,سرج,silla de montar
+home.tools_repair,pestle,مدق,mano de mortero
+life.body_health,nostril,منخر,fosa nasal
+life.body_health,scalp,فروة الرأس,cuero cabelludo
 life.clothing,earmuffs,واقيات الأذن,orejeras
 life.cooking_methods,brew,خمّر الشاي,elaborar
 life.feelings,moan,أنين,gemir
 life.feelings,sulk,تجهم,enfurruñarse
 life.feelings,thrill,إثارة,emoción
 life.hobbies,firework,ألعاب نارية,cohete
-life.hobbies,fireworks,ألعاب نارية,fuegos
+life.hobbies,fireworks,ألعاب نارية,fuegos artificiales
 life.hobbies,meditation,تأمل,meditación
 life.hobbies,parade,موكب,desfile
 life.hobbies,rehearsal,بروفة,ensayo
@@ -18,7 +18,7 @@ life.hobbies,scoreboard,لوحة النتائج,marcador
 life.hobbies,spotlight,كشاف ضوئي,foco
 life.kids_play,carousel,دوامة ملاهي,tiovivo
 life.kids_play,cradle,مهد,cuna
-life.kids_play,snowman,رجل ثلج,muñeco
+life.kids_play,snowman,رجل ثلج,muñeco de nieve
 life.medical,clot,جلطة,coágulo
 life.medical,crutch,عكاز,muleta
 life.medical,cure,شفاء,cura
@@ -36,8 +36,8 @@ life.personality,timid,خجول,
 life.produce,beet,شمندر,
 life.produce,kernel,نواة,grano
 life.produce,pod,قرن البازلاء,vaina
-life.relationships,toddler,طفل صغير,pequeño
-life.shopping,barcode,رمز شريطي,código
+life.relationships,toddler,طفل صغير,niño pequeño
+life.shopping,barcode,رمز شريطي,código de barras
 life.shopping,cart,عربة تسوق,carrito
 life.shopping,cashback,استرداد نقدي,
 life.shopping,catalog,كتالوج,catálogo
@@ -144,31 +144,31 @@ study.adjectives,vast,واسع,vasto
 study.adjectives,vivid,زاهٍ,vívido
 study.adjectives,wicked,شرير,malvado
 study.adjectives,witty,بارع الفكاهة,
-study.adjectives,wooden,خشبي,leñoso
-study.computing,bandwidth,عرض النطاق,ancho
+study.adjectives,wooden,خشبي,de madera
+study.computing,bandwidth,عرض النطاق,ancho de banda
 study.computing,bug,خلل برمجي,fallo
 study.computing,cache,ذاكرة مؤقتة,caché
 study.computing,firewall,جدار ناري,cortafuegos
 study.computing,hyperlink,رابط تشعبي,
-study.computing,inbox,صندوق الوارد,bandeja
-study.computing,joystick,عصا تحكم,palanca
+study.computing,inbox,صندوق الوارد,bandeja de entrada
+study.computing,joystick,عصا تحكم,palanca de mando
 study.computing,malware,برمجية خبيثة,malware
-study.computing,motherboard,اللوحة الأم,placa
+study.computing,motherboard,اللوحة الأم,placa base
 study.computing,robot,روبوت,robot
-study.computing,spam,بريد مزعج,correo
-study.computing,webpage,صفحة ويب,web
+study.computing,spam,بريد مزعج,correo no deseado
+study.computing,webpage,صفحة ويب,página web
 study.computing,widget,أداة مصغرة,widget
 study.exams_study,course,دورة,curso
 study.grammar_links,assuming,بافتراض,suponiendo
 study.grammar_links,granted,مسلم,concedido
-study.grammar_links,provided,بشرط,siempre
+study.grammar_links,provided,بشرط,siempre que
 study.media_news,comedy,كوميديا,comedia
 study.media_news,sequel,جزء ثانٍ,secuela
 study.numbers_time,biannual,نصف سنوي,semestral
 study.numbers_time,recurrence,تكرار,reaparición
 study.office_tech,briefcase,حقيبة أوراق,maletín
 study.office_tech,clipboard,لوح كتابة,portapapeles
-study.prepositions,along,على طول,junto
+study.prepositions,along,على طول,a lo largo de
 study.prepositions,into,إلى داخل,
 study.prepositions,over,فوق,
 study.quantities,most,معظم,mayoría
@@ -331,12 +331,12 @@ study.verbs_daily,gather,يجمع,reunir
 study.verbs_daily,gaze,حدق,contemplar
 study.verbs_daily,generate,يولد,generar
 study.verbs_daily,glance,يلقي نظرة,ojear
-study.verbs_daily,glare,رمق بغضب,fulminar
+study.verbs_daily,glare,رمق بغضب,mirar con ira
 study.verbs_daily,glow,توهج,brillar
 study.verbs_daily,grab,يمسك,agarrar
 study.verbs_daily,gulp,جرع,tragar
 study.verbs_daily,hang,علّق,colgar
-study.verbs_daily,hatch,فقس,incubar
+study.verbs_daily,hatch,فقس,eclosionar
 study.verbs_daily,haunt,طارد,rondar
 study.verbs_daily,heal,شفي,sanar
 study.verbs_daily,hesitate,يتردد,dudar
@@ -358,7 +358,7 @@ study.verbs_daily,injure,جرح,lesionar
 study.verbs_daily,insist,أصر,insistir
 study.verbs_daily,inspect,يفحص,inspeccionar
 study.verbs_daily,inspire,يلهم,inspirar
-study.verbs_daily,install,يثبت,instalar
+study.verbs_daily,install,يركّب,instalar
 study.verbs_daily,insult,أهان,insultar
 study.verbs_daily,intend,نوى,pretender
 study.verbs_daily,interrupt,يقاطع,interrumpir

@@ -238,7 +238,7 @@ common.people,queen,ملكة,reina
 common.people,sailor,بحار,marinero
 common.people,volunteer,متطوع,voluntario
 common.qualities,awake,مستيقظ,despierto
-common.qualities,bare,عار,desnudo
+common.qualities,bare,عارٍ,desnudo
 common.qualities,chilly,بارد قليلا,fresco
 common.qualities,crisp,مقرمش,crujiente
 common.qualities,cruel,قاسٍ,cruel
@@ -293,7 +293,7 @@ home.decor_light,mosaic,فسيفساء,mosaico
 home.decor_light,ribbon,شريط,cinta
 home.furniture,highchair,كرسي أطفال عال,trona
 home.garden_clean,backyard,فناء خلفي,patio
-home.garden_clean,birdhouse,بيت طيور,casita
+home.garden_clean,birdhouse,بيت طيور,casita para pájaros
 home.garden_clean,kennel,بيت كلب,caseta
 home.house_rooms,acorn,بلوطة,bellota
 home.house_rooms,antenna,هوائي,antena
@@ -410,7 +410,7 @@ life.clothing,attire,زي,atuendo
 life.clothing,beanie,قبعة صوفية,gorro
 life.clothing,beret,قبعة بيريه,boina
 life.clothing,blouse,بلوزة,
-life.clothing,denim,جينز قماش,vaquero
+life.clothing,denim,جينز قماش,tela vaquera
 life.clothing,flipflops,شبشب,
 life.clothing,gown,ثوب سهرة,
 life.clothing,handbag,حقيبة يد,bolso
@@ -449,7 +449,7 @@ life.feelings,empathy,تعاطف,empatía
 life.feelings,envy,حسد,envidia
 life.feelings,frown,عبس,ceño
 life.feelings,fury,غضب شديد,furia
-life.feelings,giggle,قهقه,
+life.feelings,giggle,ضحك بخفوت,
 life.feelings,gloom,كآبة,melancolía
 life.feelings,grief,حزن عميق,pena
 life.feelings,grin,ابتسامة عريضة,sonrisa
@@ -476,7 +476,7 @@ life.feelings,sob,نحب,sollozo
 life.feelings,sorrow,أسى,tristeza
 life.feelings,sulk,تجهم,
 life.feelings,suspicion,شك,sospecha
-life.feelings,sympathy,تعاطف,simpatía
+life.feelings,sympathy,تعاطف,compasión
 life.feelings,temper,مزاج حاد,temperamento
 life.feelings,thrill,إثارة,
 life.feelings,wince,تقلص من الألم,mueca

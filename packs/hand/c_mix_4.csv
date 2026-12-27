@@ -7,7 +7,7 @@ world.common_01,picture,صورة,სურათი,նկար,rasm,şəkil,चि
 world.farm,plough,محراث,გუთანი,գութան,,,,నాగలి,соқа,
 world.environment,pollen,حبوب اللقاح,,ծաղկափոշի,,polen,परागकण,పుప్పొడి,тозаң,chavua
 world.common_01,population,سكان,მოსახლეობა,բնակչություն,aholi,əhali,लोकसंख्या,జనాభా,халық,
-world.water_sea,raft,طوف,ტივი,լաստ,sol,sal,तराफा,తెప్ప,сал,rafu
+world.water_sea,raft,طوف,ტივი,լաստ,sol,sal,तराफा,తెప్ప,сал,chelezo
 world.common_01,rock,صخرة,კლდე,ժայռ,qoya,qaya,खडक,శిల,жартас,mwamba
 world.farm,sickle,منجل,ნამგალი,մանգաղ,o'roq,oraq,विळा,కొడవలి,,mundu
 world.farm,sugarcane,قصب السكر,,շաքարեղեգ,shakarqamish,,ऊस,చెరకు,,miwa
@@ -20,12 +20,12 @@ world.city_directions,town,بلدة,დაბა,,shaharcha,qəsəbə,,పట్
 world.common_01,peace,سلام,მშვიდობა,խաղաղություն,tinchlik,sülh,शांतता,శాంతి,бейбітшілік,amani
 world.common_01,truth,حقيقة,ჭეშმარიტება,ճշմարտություն,haqiqat,həqiqət,सत्य,నిజం,шындық,ukweli
 world.common_01,risk,مخاطرة,რისკი,ռիսկ,xavf,risk,धोका,ప్రమాదం,қауіп,hatari
-study.verbs_mind,reason,يستدل,მიზეზი,պատճառ,sabab,səbəb,कारण,కారణం,себеп,sababu
+study.verbs_mind,reason,سبب,მიზეზი,պատճառ,sabab,səbəb,कारण,కారణం,себеп,sababu
 world.common_01,region,منطقة,რეგიონი,տարածաշրջան,hudud,bölgə,प्रदेश,ప్రాంతం,аймақ,eneo
 world.hotel_tourism,ruins,آثار,ნანგრევები,ավերակներ,xarobalar,xarabalıq,अवशेष,శిథిలాలు,қирандылар,magofu
 study.office_tech,scanner,ماسح ضوئي,სკანერი,սկաներ,skaner,skaner,स्कॅनर,స్కానర్,сканер,skana
-world.transport_travel,platform,رصيف,პლატფორმა,հարթակ,platforma,platforma,व्यासपीठ,వేదిక,платформа,jukwaa
-study.science_lab,solution,محلول,გადაწყვეტა,լուծում,yechim,həll,उपाय,పరిష్కారం,,suluhisho
+world.transport_travel,platform,رصيف,პლატფორმა,հարթակ,platforma,platforma,फलाट,ప్లాట్‌ఫారం,платформа,jukwaa
+study.science_lab,solution,محلول,ხსნარი,լուծույթ,eritma,məhlul,द्रावण,ద్రావణం,,myeyusho
 world.common_01,problem,مشكلة,პრობლემა,խնդիր,muammo,problem,समस्या,సమస్య,мәселе,tatizo
 world.common_01,technology,تكنولوجيا,ტექნოლოგია,տեխնոլոգիա,texnologiya,texnologiya,तंत्रज्ञान,సాంకేతికత,технология,teknolojia
 study.science_lab,sample,عينة,ნიმუში,նմուշ,namuna,nümunə,नमुना,నమూనా,үлгі,sampuli
@@ -49,7 +49,7 @@ common.ideas,trend,اتجاه عام,ტენდენცია,միտում,te
 world.common_01,value,قيمة,ღირებულება,արժեք,qiymat,dəyər,मूल्य,విలువ,құндылық,thamani
 common.ideas,vision,رؤية,ხედვა,տեսլական,,görmə,दृष्टी,దృష్టి,көру,maono
 world.common_01,wish,أمنية,სურვილი,ցանկություն,istak,arzu,इच्छा,కోరిక,тілек,tamaa
-study.verbs_mind,worry,يقلق,შეშფოთება,անհանգստություն,tashvish,narahatlıq,काळजी,ఆందోళన,уайым,wasiwasi
+study.verbs_mind,worry,قلق,შეშფოთება,անհանգստություն,tashvish,narahatlıq,काळजी,ఆందోళన,уайым,wasiwasi
 home.tools_repair,workshop,ورشة,სახელოსნო,արհեստանոց,ustaxona,emalatxana,कार्यशाळा,,шеберхана,karakana
 life.body_health,neuron,عصبون,,նեյրոն,neyron,neyron,चेतापेशी,నాడీకణం,нейрон,nyuroni
 world.environment,nucleus,نواة,ბირთვი,կորիզ,yadro,nüvə,केंद्रक,కేంద్రకం,ядро,kiini
@@ -90,7 +90,7 @@ study.exams_study,thesis,أطروحة,დისერტაცია,ատենա�
 world.jobs_sports,tournament,بطولة,ტურნირი,մրցաշար,turnir,turnir,स्पर्धा,టోర్నమెంట్,турнир,mashindano
 world.common_01,track,مسار,ბილიკი,արահետ,,cığır,पायवाट,బాట,соқпақ,
 common.ideas,trouble,مشكلة,უსიამოვნება,դժվարություն,qiyinchilik,çətinlik,अडचण,ఇబ్బంది,қиындық,shida
-common.ideas,variety,تنوع,მრავალფეროვნება,բազմազանություն,,müxtəliflik,विविधता,వైవిధ్యం,,aina
+common.ideas,variety,تنوع,მრავალფეროვნება,բազմազանություն,,müxtəliflik,विविधता,వైవిధ్యం,,anuwai
 world.common_01,version,نسخة,ვერსია,տարբերակ,versiya,versiya,आवृत्ती,వెర్షన్,нұсқа,toleo
 common.ideas,legend,أسطورة,ლეგენდა,առասպել,afsona,əfsanə,दंतकथा,పురాణం,аңыз,
 common.ideas,landscape,منظر طبيعي,პეიზაჟი,բնապատկեր,manzara,mənzərə,,ప్రకృతిదృశ్యం,,mandhari

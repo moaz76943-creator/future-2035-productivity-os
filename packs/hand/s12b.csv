@@ -1,21 +1,21 @@
 branch,en,ar,lt,lv,sl,et,gl,af,sq,mk,be,fil
 common.ideas,glory,,,,,,,,,,,
-common.ideas,liberty,,,,,,,,liria,,,
-common.ideas,rhyme,,rimas,atskaņa,rima,riim,rima,rym,rima,рима,рыфма,tugma
-common.ideas,rhythm,,ritmas,ritms,ritem,rütm,,ritme,ritmi,ритам,рытм,ritmo
-common.ideas,ruin,,,,razvalina,varemed,ruína,ruïne,rrënoja,урнатина,руіны,
-common.ideas,security,,,,,turvalisus,,sekuriteit,siguria,,,seguridad
+common.ideas,liberty,,,,,,,,liri,,,
+common.ideas,rhyme,,rimas,atskaņa,rima,riim,rima,rym,rimë,рима,рыфма,tugma
+common.ideas,rhythm,,ritmas,ritms,ritem,rütm,,ritme,ritëm,ритам,рытм,ritmo
+common.ideas,ruin,,,,razvalina,varemed,ruína,ruïne,rrënojë,урнатина,руіны,
+common.ideas,security,,,,,turvalisus,,sekuriteit,siguri,,,seguridad
 home.kitchen,mug,,,,lonček,,,,,,кружка,
-world.buildings_places,dome,,kupolas,kupols,kupola,kuppel,cúpula,koepel,kupola,купола,купал,
+world.buildings_places,dome,,kupolas,kupols,kupola,kuppel,cúpula,koepel,kupolë,купола,купал,
 world.buildings_places,escalator,,eskalatorius,eskalators,tekoče stopnice,eskalaator,escaleira mecánica,roltrap,shkallë lëvizëse,ескалатор,эскалатар,
-world.buildings_places,gallery,,galerija,galerija,galerija,galerii,galería,galery,galeria,галерија,галерэя,
+world.buildings_places,gallery,,galerija,galerija,galerija,galerii,galería,galery,galeri,галерија,галерэя,
 world.city_directions,town,,,,,,vila,,,,,
 world.common_01,album,,albumas,albums,album,,,,album,албум,альбом,
-world.common_01,children,,vaikai,bērni,otroci,lapsed,nenos,kinders,fëmijët,деца,дзеці,
+world.common_01,children,,vaikai,bērni,otroci,lapsed,nenos,kinders,fëmijë,деца,дзеці,
 world.common_01,food,,maistas,ēdiens,hrana,toit,,kos,ushqim,храна,,
-world.common_01,body,,kūnas,ķermenis,telo,,,,trupi,тело,цела,
+world.common_01,body,,kūnas,ķermenis,telo,,,,trup,тело,цела,
 world.common_01,note,,pastaba,piezīme,opomba,märkus,,nota,shënim,белешка,нататка,
-world.common_01,track,,takelis,celiņš,steza,,,baan,pista,,,
+world.common_01,track,,takelis,celiņš,steza,,,baan,pistë,,,
 world.common_01,model,,modelis,modelis,model,mudel,modelo,model,,модел,мадэль,
 world.common_01,perfect,,tobulas,perfekts,popoln,täiuslik,perfecto,perfek,i përsosur,совршен,дасканалы,perpekto
 world.common_01,western,,vakarų,rietumu,zahodni,lääne,occidental,westelik,perëndimor,западен,заходні,
@@ -50,7 +50,7 @@ life.hobbies,blogging,,tinklaraščių rašymas,emuāru rakstīšana,pisanje blo
 life.hobbies,watching movies,,filmų žiūrėjimas,filmu skatīšanās,ogled filmov,filmide vaatamine,ver películas,flieks kyk,shikim filmash,гледање филмови,прагляд фільмаў,panonood ng pelikula
 life.hobbies,bike riding,,važiavimas dviračiu,braukšana ar velosipēdu,,rattasõit,ir en bicicleta,,ngasja e biçikletës,возење велосипед,,
 life.hobbies,solving puzzles,,galvosūkių sprendimas,mīklu risināšana,reševanje ugank,mõistatuste lahendamine,resolver crebacabezas,,zgjidhja e enigmave,решавање загатки,развязванне галаваломак,
-world.jobs_sports,referee whistle,,teisėjo švilpukas,tiesneša svilpe,sodniška piščalka,kohtuniku vilet,asubío do árbitro,skeidsregter se fluitjie,bilbili i gjyqtarit,судиска свирка,свісток суддзі,
+world.jobs_sports,referee whistle,,teisėjo švilpukas,tiesneša svilpe,sodniška piščalka,kohtuniku vile,asubío do árbitro,skeidsregter se fluitjie,bilbili i gjyqtarit,судиска свирка,свісток суддзі,
 world.sea_life,sea cucumber,,jūrinis agurkas,jūras gurķis,morska kumara,merikurk,pepino de mar,seekomkommer,kastravec deti,морска краставица,марскі агурок,balatan
 world.sea_life,stingray,,erškėtraja,,,,,,,,,
 world.sea_life,tuna fish,,,,,,,,,,,
@@ -59,17 +59,17 @@ study.phone_comm,emergency number,,pagalbos telefonas,ārkārtas tālrunis,štev
 study.phone_comm,group chat,,grupės pokalbis,grupas čats,,grupivestlus,chat de grupo,groepklets,bisedë grupore,групен разговор,груповы чат,
 study.phone_comm,phone screen,,telefono ekranas,tālruņa ekrāns,,telefoni ekraan,pantalla do teléfono,foonskerm,ekrani i telefonit,екран на телефон,экран тэлефона,screen ng telepono
 study.documents,attested copy,,patvirtinta kopija,apliecināta kopija,overjena kopija,kinnitatud koopia,copia compulsada,gewaarmerkte kopie,kopje e vërtetuar,заверена копија,завераная копія,pinatunayang kopya
-study.documents,notary,,notaras,notārs,notar,notar,notario,notaris,noteri,нотар,натарыус,
+study.documents,notary,,notaras,notārs,notar,notar,notario,notaris,noter,нотар,натарыус,
 study.documents,official letter,,oficialus laiškas,oficiāla vēstule,uradno pismo,ametlik kiri,carta oficial,amptelike brief,letër zyrtare,службено писмо,афіцыйны ліст,opisyal na liham
 study.documents,application letter,,prašymas,iesniegums,,avaldus,carta de solicitude,aansoekbrief,,барање,,liham ng aplikasyon
 study.science_lab,safety rule,,saugos taisyklė,drošības noteikums,varnostno pravilo,ohutusnõue,regra de seguridade,veiligheidsreël,rregull sigurie,безбедносно правило,,tuntunin sa kaligtasan
 study.subjects,arabic language,,arabų kalba,arābu valoda,arabščina,araabia keel,lingua árabe,Arabies,gjuha arabe,арапски јазик,арабская мова,wikang Arabe
 study.subjects,english language,,anglų kalba,angļu valoda,angleščina,inglise keel,lingua inglesa,Engels,gjuha angleze,англиски јазик,англійская мова,wikang Ingles
 study.subjects,hindi language,,hindi kalba,hindi valoda,hindujščina,hindi keel,lingua hindi,Hindi,gjuha hindi,хинди јазик,мова хіндзі,wikang Hindi
-study.subjects,commerce,,,,,,,,tregtia,,,
+study.subjects,commerce,,,,,,,,tregti,,,
 study.subjects,environmental science,,aplinkotyra,vides zinātne,okoljske vede,keskkonnateadus,ciencias ambientais,omgewingskunde,shkenca e mjedisit,науки за животната средина,навука аб навакольным асяроддзі,agham pangkapaligiran
 world.airport,duty free,,be muito prekės,bezmuitas,brezcarinska prodaja,tollivaba,,doeanevry,pa tatim,бесцарински,беспошліны,
 world.hotel_tourism,brochure,,brošiūra,brošūra,brošura,brošüür,folleto,brosjure,broshurë,брошура,брашура,
 world.hotel_tourism,ticket counter,,bilietų kasa,biļešu kase,blagajna za vozovnice,piletikassa,billeteira,kaartjiekantoor,biletaria,билетарница,білетная каса,bilihan ng tiket
 world.hotel_tourism,bill payment,,sąskaitos apmokėjimas,rēķina apmaksa,plačilo računa,arve tasumine,pagamento da factura,rekeningbetaling,pagesa e faturës,плаќање сметка,аплата рахунку,pagbabayad ng bill
-world.jobs_sports,cricket bat,,kriketo lazda,kriketa nūja,kriketna palica,kriketimaila,bate de cricket,krieketkolf,shkop kriketi,стап за крикет,біта для крыкета,pambato sa cricket
+world.jobs_sports,cricket bat,,kriketo lazda,kriketa nūja,kriketna palica,kriketimaila,bate de cricket,krieketkolf,shkop kriketi,стап за крикет,біта для крыкета,pamalo sa cricket

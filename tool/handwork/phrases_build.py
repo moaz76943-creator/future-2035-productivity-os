@@ -27,6 +27,28 @@ if out.is_symlink():
 raw = out.read_bytes() if out.exists() else b''
 rendered = render(m.CODES, rows, raw)
 print('phrases', len(rows))
+# Diff guard: a CSV that differs from its source may carry a review the
+# source never received (the 2026-12-16 review corrected 1,843 CSV cells
+# and no source, and one blind rebuild would have erased them).  The
+# builder cannot tell which side is right, so it refuses unless the caller
+# declares the exact number of differing cells with --allow-cells N.
+if raw and rendered != raw:
+    import csv as _csv, io as _io
+    _a = list(_csv.reader(_io.StringIO(rendered.decode('utf-8-sig'), newline='')))
+    _b = list(_csv.reader(_io.StringIO(raw.decode('utf-8-sig'), newline='')))
+    _cells = [(i, _a[0][j], _a[i][1], _b[i][j], _a[i][j])
+              for i in range(min(len(_a), len(_b))) for j in range(min(len(_a[i]), len(_b[i])))
+              if _a[i][j] != _b[i][j]]
+    _allow = None
+    if '--allow-cells' in sys.argv:
+        _allow = int(sys.argv[sys.argv.index('--allow-cells') + 1])
+    if _allow != len(_cells):
+        for _c in _cells[:20]:
+            print('  DRIFT record %d %s [%s] csv=%r source=%r' % _c)
+        raise SystemExit(
+            f'{OUT} differs from {MOD} in {len(_cells)} cells; refusing to overwrite it. '
+            f'Read the cells, decide which side is right, then rerun with --allow-cells {len(_cells)} '
+            'only if the source should win.')
 
 con = json.loads((Path(P) / 'concepts.json').read_text(encoding='utf-8'))
 class A: pass

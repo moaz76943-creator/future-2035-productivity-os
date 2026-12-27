@@ -91,6 +91,22 @@ def emoji_ok(e):
 
 PHRASE_LIMIT = 120
 
+# Uzbek writes oʻ/gʻ with U+02BB and the tutuq with U+02BC.  Unicode calls both
+# modifier letters rather than Latin ones, so a short correct Uzbek phrase used
+# to fall under the script threshold ("Yomgʻir yogʻayapti" scored 15/17).
+_LATIN_MODIFIERS = '\u02bb\u02bc'
+
+
+def _script_problem(t, script):
+    want = SCRIPTS.get(script)
+    letters = [ch for ch in t if unicodedata.category(ch).startswith('L')]
+    if not want or not letters:
+        return False
+    ok = sum(1 for ch in letters
+             if any(w in unicodedata.name(ch, '') for w in want)
+             or (script == 'Latn' and ch in _LATIN_MODIFIERS))
+    return ok / len(letters) < 0.9
+
 
 def concept_problem(cid, c, screened=True, *, phrase=False):
     if not ID.match(cid):
@@ -113,12 +129,8 @@ def term_problem(term, script, en='', *, phrase=False):
         return 'left in English'
     if re.search(r'\d', t) and not re.search(r'\d', en):
         return 'digits'
-    want = SCRIPTS.get(script)
-    letters = [ch for ch in t if unicodedata.category(ch).startswith('L')]
-    if want and letters:
-        ok = sum(1 for ch in letters if any(w in unicodedata.name(ch, '') for w in want))
-        if ok / len(letters) < 0.9:
-            return f'not in {script} script'
+    if _script_problem(t, script):
+        return f'not in {script} script'
     # No general banned-word scan on translated words: harmless words collide with English ones
     # (Swedish 'sex' = six, 'bra' = good). The concept was already checked in English and
     # the critic rejects any word with a bad meaning in its own language. Money matters have an
@@ -167,11 +179,19 @@ _FIN_RE = re.compile(r'(?<![\w])(?:' + '|'.join(_fin_alt(w) for w in sorted(set(
 _FIN_EXEMPT = re.compile(r'power bank|river bank|bank of|bench|stool|taxi|helmet|percent', re.I)
 
 
+# Borrowing an everyday object is not a money matter, and Italian and Persian
+# use the loan word for it ("prendere in prestito i tuoi appunti", "شارژری داری
+# که بتوانم قرض بگیرم").  Only the borrowing construction leaves; prestito and
+# قرض on their own still count as a loan.
+_FIN_CONTEXT_OK = re.compile(r'prendere in prestito|قرض\s+(?:بگیرم|بگیر|گرفتن|می‌گیرم)', re.I)
+
+
 def finance_term(term, en=''):
     """True when a translated word is about tax, banking, interest, insurance, loans or credit."""
     if en and _FIN_EXEMPT.search(en):
         return False
-    return bool(_FIN_RE.search(unicodedata.normalize('NFC', str(term or ''))))
+    t = _FIN_CONTEXT_OK.sub(' ', unicodedata.normalize('NFC', str(term or '')))
+    return bool(_FIN_RE.search(t))
 
 
 # ---- Unified owner screen: haram / religious / rude / brand-or-person, one rule set for words and phrases ----
@@ -308,12 +328,8 @@ def phrase_problem(text, script='Latn', en=''):
         return 'digits'
     if len(t.split()) > 14:
         return 'too long, explanatory'
-    want = SCRIPTS.get(script)
-    letters = [ch for ch in t if unicodedata.category(ch).startswith('L')]
-    if want and letters:
-        ok = sum(1 for ch in letters if any(w in unicodedata.name(ch, '') for w in want))
-        if ok / len(letters) < 0.9:
-            return f'not in {script} script'
+    if _script_problem(t, script):
+        return f'not in {script} script'
     if _EXPLAIN.search(t) and not _EXPLAIN.search(en):
         return 'explanatory construction'
     cat = cell_screen(t) or screen(t if script == 'Latn' else '')

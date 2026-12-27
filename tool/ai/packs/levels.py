@@ -20,9 +20,80 @@ def cfg():
     return _CACHE
 
 
+LANGS_PATH = os.path.normpath(os.path.join(HERE, '..', '..', '..', 'lib', 'l10n', 'languages.json'))
+_ALIASES = None
+
+
+def _norm(code):
+    return str(code).strip().replace('_', '-').lower()
+
+
+def _aliases():
+    """Declared spellings only: every rules key, plus the code, tag and
+    intl locale lib/l10n/languages.json declares for a registered
+    language (pa-Arab-PK and pa_Arab_PK are pa_Arab, pt-BR is pt because
+    the manifest says pt IS Brazilian, zh-TW is zh_Hant).  Nothing here
+    is derived by truncation, so an undeclared variant stays unknown
+    instead of quietly becoming its neighbour."""
+    global _ALIASES
+    if _ALIASES is None:
+        out = {}
+        for key in cfg().get('languages', {}):
+            out.setdefault(_norm(key), key)
+        try:
+            with open(LANGS_PATH, encoding='utf-8') as f:
+                manifest = json.load(f)
+        except (OSError, ValueError):
+            manifest = []
+        registered = set()
+        for row in manifest:
+            code = row.get('code')
+            if not code:
+                continue
+            registered.add(code)
+            for field in ('code', 'tag', 'intl'):
+                if row.get(field):
+                    out.setdefault(_norm(row[field]), code)
+        _ALIASES = (out, registered)
+    return _ALIASES
+
+
+def resolve_code(code):
+    """The rules-file code a declared spelling names, or None.
+
+    Raises LookupError in the two cases where a silent answer would be
+    a wrong language rather than a missing one: a registered language
+    with no entry in packs/language_rules.json, and an undeclared
+    variant of a known language (fr-BE, pa-Guru-PK, en-IN).  The old
+    code fell back to the base, so pa_Arab was handed the Gurmukhi
+    script and 'never Shahmukhi' for a day, ceb/nn/tg got an empty rule
+    line, and six Englishes took class A.  A wholly unknown code from
+    the historical seed CSVs (bo, cy, dv) still resolves to None and
+    gets the careful default, because no neighbour is being claimed.
+    """
+    aliases, registered = _aliases()
+    hit = aliases.get(_norm(code))
+    if hit is not None:
+        if hit in registered and hit not in cfg().get('languages', {}):
+            raise LookupError(
+                f"{code!r} is the registered language {hit!r}, which has no entry in "
+                "packs/language_rules.json. Write its own entry; do not let it "
+                "inherit a neighbour's script, class or rules.")
+        return hit
+    base = _norm(code).split('-')[0]
+    if base != _norm(code) and (base in aliases or base in {_norm(c) for c in registered}):
+        raise LookupError(
+            f"{code!r} is not a declared spelling of any language in "
+            "lib/l10n/languages.json or packs/language_rules.json, and its base "
+            f"{base!r} is known. Refusing to hand it {base!r}'s script, class or "
+            "rules: register the variant with its own entry, or pass the code "
+            "the manifest declares.")
+    return None
+
+
 def _entry(code):
-    langs = cfg().get('languages', {})
-    return langs.get(code) or langs.get(code.replace('-', '_')) or langs.get(code.split('-')[0].split('_')[0]) or {}
+    resolved = resolve_code(code)
+    return cfg().get('languages', {}).get(resolved, {}) if resolved else {}
 
 
 def lang_script(code):
@@ -30,7 +101,11 @@ def lang_script(code):
 
 
 def lang_class(code):
-    """Ability class letter of a language (A very natural ... D hard, V variant); unknown codes get the default class."""
+    """Ability class letter of a language (A very natural ... D hard, V variant).
+
+    A registered language with no entry, and an undeclared variant of a
+    known one, raise in resolve_code; only a wholly unknown historical
+    code gets the default class."""
     return _entry(code).get('ability') or cfg().get('default_rule_for_other_languages', {}).get('ability', 'D')
 
 
@@ -75,7 +150,10 @@ def max_per_branch():
 
 def scale_for(code):
     scales = cfg().get('scales', {})
-    s = scales.get(code) or scales.get(code.split('-')[0]) or scales.get('default') or {'name': 'CEFR', 'labels': ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']}
+    # The resolved code or the file's declared default, never the base:
+    # zh_Hant has its own HSK entry, and zh-HK must raise rather than
+    # borrow Simplified's scale by truncation.
+    s = scales.get(resolve_code(code)) or scales.get('default') or {'name': 'CEFR', 'labels': ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']}
     return s['name'], s['labels']
 
 

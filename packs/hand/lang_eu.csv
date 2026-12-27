@@ -4,7 +4,7 @@ home.furniture,table,mahai
 home.furniture,sofa,sofa
 home.furniture,bed,ohe
 home.furniture,wardrobe,armairu
-home.furniture,bookshelf,liburutegi
+home.furniture,bookshelf,liburu-apalategia
 home.furniture,desk,idazmahai
 home.furniture,drawer,tiradera
 home.furniture,stool,aulkitxo
@@ -18,7 +18,7 @@ home.furniture,carpet,alfonbra
 home.furniture,curtain,gortina
 home.furniture,cushion,kuxin
 home.furniture,bench,banku
-home.furniture,cupboard,aparador
+home.furniture,cupboard,armairua
 home.furniture,crib,sehaska
 home.furniture,hanger,zintzilikario
 home.furniture,shoe rack,zapata-apal
@@ -48,22 +48,22 @@ home.house_rooms,floor,zoru
 home.house_rooms,wall,horma
 home.house_rooms,window sill,leiho-ertz
 home.tools_repair,hammer,mailu
-home.tools_repair,screwdriver,tornuilu-giltza
+home.tools_repair,screwdriver,bihurkina
 home.tools_repair,wrench,giltza ingelesa
-home.tools_repair,pliers,pintza
+home.tools_repair,pliers,aliketak
 home.tools_repair,saw,zerra
 home.tools_repair,drill,zulagailu
 home.tools_repair,nail,iltze
 home.tools_repair,screw,torloju
 home.tools_repair,bolt,bulon
 home.tools_repair,nut,azkoin
-home.tools_repair,ladder,eskaila eramangarria
+home.tools_repair,ladder,zurubia
 home.tools_repair,toolbox,tresna-kutxa
 home.tools_repair,tape measure,metro-zinta
 home.tools_repair,glue,kola
 home.tools_repair,paintbrush,pintzel
-home.tools_repair,sandpaper,zapi-papera
-home.tools_repair,spirit level,mailatzaile
+home.tools_repair,sandpaper,lixa-papera
+home.tools_repair,spirit level,nibela
 home.tools_repair,flashlight,linterna
 home.tools_repair,extension cord,luzagailu
 home.tools_repair,spanner,giltza finkoa
@@ -106,7 +106,7 @@ home.bedding_laundry,detergent,garbikari
 home.bedding_laundry,washing machine,garbigailu
 home.bedding_laundry,clothesline,arropa-sokak
 home.bedding_laundry,clothes peg,arropa-pintza
-home.bedding_laundry,iron,burdina
+home.bedding_laundry,iron,plantxa
 home.bedding_laundry,ironing board,lisatze-taula
 home.bedding_laundry,laundry basket,arropa-saski
 home.bedding_laundry,fabric softener,biguntzaile
@@ -122,7 +122,7 @@ home.cooking_tools,kettle,irakingailu
 home.cooking_tools,ladle,zopa-kutxara
 home.cooking_tools,spatula,espatula
 home.cooking_tools,whisk,irabiagailu
-home.cooking_tools,grater,birringailu
+home.cooking_tools,grater,arraspa
 home.cooking_tools,colander,iragazki
 home.cooking_tools,cutting board,mozteko taula
 home.cooking_tools,rolling pin,orantza
@@ -133,18 +133,18 @@ home.cooking_tools,tongs,sukaldeko pintza
 home.cooking_tools,peeler,zurritzaile
 home.cooking_tools,baking tray,labe-erretilu
 home.cooking_tools,lid,estalki
-home.cooking_tools,mortar and pestle,mortero
+home.cooking_tools,mortar and pestle,mortairua eta mailua
 home.cooking_tools,oven mitt,labe-eskularru
 home.cooking_tools,blender,irabiagailu elektriko
 home.cooking_tools,strainer,bahe
-home.cooking_tools,apron,mandil
+home.cooking_tools,apron,mantala
 home.doors_windows,door,ate
 home.doors_windows,window,leiho
 home.doors_windows,handle,heldulekua
 home.doors_windows,lock,sarraila
 home.doors_windows,key,giltza
 home.doors_windows,doorbell,txirrina
-home.doors_windows,hinge,bisagra
+home.doors_windows,hinge,gontza
 home.doors_windows,gate,ate nagusia
 home.doors_windows,glass,beira
 home.doors_windows,curtain rod,gortina-barra
@@ -154,7 +154,7 @@ home.doors_windows,frame,marko
 home.doors_windows,screen door,eltxo-sareko atea
 home.doors_windows,blinds,pertsiana
 home.doors_windows,peephole,begiratzeko zuloa
-home.doors_windows,latch,mandar
+home.doors_windows,latch,maratila
 home.doors_windows,knock,ate-joka
 home.decor_light,lamp,lanpara
 home.decor_light,light bulb,bonbilla
@@ -166,9 +166,9 @@ home.decor_light,painting,margolana
 home.decor_light,wallpaper,horma-papera
 home.decor_light,clock,erloju
 home.decor_light,rug,alfonbratxo
-home.decor_light,flower pot,lore-landarontzi
+home.decor_light,flower pot,loreontzia
 home.decor_light,night light,gaueko argia
-home.decor_light,lantern,farol
+home.decor_light,lantern,kriseilua
 home.decor_light,shade,lanpara-pantaila
 home.decor_light,ornament,apaindura
 home.decor_light,sunlight,eguzki-argia
@@ -184,7 +184,7 @@ life.drinks,lemonade,limonada
 life.drinks,orange juice,laranja-zukua
 life.drinks,apple juice,sagar-zukua
 life.drinks,mineral water,ur mineral
-life.drinks,sparkling water,ur gaseosoa
+life.drinks,sparkling water,ur gasduna
 life.drinks,soda,freskagarria
 life.drinks,smoothie,smoothie
 life.drinks,milkshake,esne-irabiakia
@@ -194,7 +194,7 @@ life.drinks,hot chocolate,txokolate beroa
 life.drinks,buttermilk,gurinaren esnea
 life.drinks,yogurt drink,jogurt edangarria
 life.drinks,coconut water,koko-ura
-life.drinks,pomegranate juice,granada-zukua
+life.drinks,pomegranate juice,mingrana-zukua
 life.drinks,carrot juice,azenario-zukua
 life.drinks,ice,izotza
 life.drinks,cold drink,edari hotza
@@ -206,18 +206,18 @@ life.dairy_bakery,cheese,gazta
 life.dairy_bakery,yogurt,jogurta
 life.dairy_bakery,cream,esnegaina
 life.dairy_bakery,cake,pastela
-life.dairy_bakery,biscuit,galleta
+life.dairy_bakery,biscuit,gaileta
 life.dairy_bakery,toast,ogi txigortua
 life.dairy_bakery,bun,opil txiki
 life.dairy_bakery,croissant,kruasana
 life.dairy_bakery,flour,irina
 life.dairy_bakery,dough,ore
 life.dairy_bakery,bakery,okindegi
-life.dairy_bakery,pie,enpanada
+life.dairy_bakery,pie,tarta
 life.dairy_bakery,muffin,mafin
 life.dairy_bakery,baguette,baguette
 life.dairy_bakery,flatbread,ogi lau
-life.dairy_bakery,fresh cheese,gazta fresko
+life.dairy_bakery,fresh cheese,gazta freskoa
 life.dairy_bakery,ghee,gurin garbitu
 life.dairy_bakery,cream cheese,gazta kremosoa
 life.dairy_bakery,sliced bread,xerratutako ogia
@@ -233,7 +233,7 @@ life.meat_fish,shrimp,ganbak
 life.meat_fish,tuna,hegaluzea
 life.meat_fish,salmon,izokina
 life.meat_fish,minced meat,haragi xehea
-life.meat_fish,meatball,albondiga
+life.meat_fish,meatball,haragi-bola
 life.meat_fish,kebab,kebab
 life.meat_fish,grilled chicken,oilasko plantxan
 life.meat_fish,roast,errea
@@ -245,17 +245,17 @@ life.meat_fish,crab,karramarroa
 life.meat_fish,fish fillet,arrain-xerra
 life.meat_fish,bone broth,hezur-salda
 life.meat_fish,halal meat,haragi halal
-life.meat_fish,fresh fish,arrain fresko
+life.meat_fish,fresh fish,arrain freskoa
 life.meat_fish,frozen meat,haragi izoztua
 life.meat_fish,butcher,harakina
 life.sweets_snacks,chocolate,txokolatea
 life.sweets_snacks,candy,gozokia
 life.sweets_snacks,ice cream,izozkia
-life.sweets_snacks,cookie,galleta txokolatezkoa
+life.sweets_snacks,cookie,txokolatezko gaileta
 life.sweets_snacks,chips,patata frijituak
 life.sweets_snacks,popcorn,krispetak
 life.sweets_snacks,nuts,fruitu lehorrak
-life.sweets_snacks,almond,almendra
+life.sweets_snacks,almond,arbendola
 life.sweets_snacks,peanut,kakahuete
 life.sweets_snacks,cashew,anakardo
 life.sweets_snacks,raisin,mahaspasa
@@ -294,13 +294,13 @@ life.cooking_methods,cool down,hozten utzi
 life.cooking_methods,taste,dastatu
 life.cooking_methods,serve,zerbitzatu
 life.cooking_methods,stew,gisatu
-life.cooking_methods,sprinkle,zabaldu
+life.cooking_methods,sprinkle,hautseztatu
 life.cooking_methods,cut into cubes,kubotan ebaki
-life.cooking_methods,cooked,egosia
+life.cooking_methods,cooked,egina
 life.restaurant,restaurant,jatetxe
 life.restaurant,menu,menua
 life.restaurant,waiter,zerbitzari
-life.restaurant,bill,faktura
+life.restaurant,bill,kontua
 life.restaurant,table for two,bi lagunentzako mahaia
 life.restaurant,order,eskatu
 life.restaurant,breakfast,gosaria
@@ -308,14 +308,14 @@ life.restaurant,lunch,bazkaria
 life.restaurant,dinner,afaria
 life.restaurant,starter,lehen platera
 life.restaurant,main course,bigarren platera
-life.restaurant,tip,tipa
+life.restaurant,tip,propina
 life.restaurant,napkin,ahozapia
 life.restaurant,plate,plater
 life.restaurant,fork,sardea
 life.restaurant,spoon,koilara
 life.restaurant,knife,labana
 life.restaurant,cup,kopa
-life.restaurant,bowl,ontzi
+life.restaurant,bowl,katilua
 life.restaurant,reservation,erreserba
 life.restaurant,delicious,goxoa
 life.restaurant,hungry,gose
@@ -332,7 +332,7 @@ life.personal_care,razor,bizar-labana
 life.personal_care,perfume,lurrina
 life.personal_care,lotion,loziona
 life.personal_care,sunscreen,eguzkitako krema
-life.personal_care,nail clipper,iltze-mozkailu
+life.personal_care,nail clipper,azazkal-mozkailua
 life.personal_care,tissue,paperezko zapi
 life.personal_care,deodorant,desodorante
 life.personal_care,hair oil,ile-olioa
@@ -344,7 +344,7 @@ life.personal_care,hand wash,esku-xaboia
 life.personal_care,bath,bainua
 life.personal_care,haircut,ile-mozketa
 life.personal_care,beard,bizarra
-life.personal_care,clean hands,eskuak garbitzea
+life.personal_care,clean hands,esku garbiak
 life.personal_care,hygiene,higiene
 life.personal_care,mirror,ispilu
 life.medical,medicine,sendagaia
@@ -389,7 +389,7 @@ life.personality,creative,sortzailea
 life.personality,modest,xumea
 life.personality,trustworthy,fidagarria
 life.personality,friendly,atsegina
-life.personality,determined,erabakitzailea
+life.personality,determined,irmoa
 life.personality,grateful,esker oneko
 life.personality,stubborn,burugogorra
 life.personality,responsible,arduratsua
@@ -413,7 +413,7 @@ life.relationships,niece,neska iloba
 life.relationships,twin,bikia
 life.relationships,husband,senarra
 life.relationships,wife,emaztea
-life.relationships,in-laws,ezkontza-familia
+life.relationships,in-laws,ezkon-ahaideak
 life.relationships,stranger,arrotz
 life.relationships,community,komunitatea
 life.relationships,trust,konfiantza
@@ -435,7 +435,7 @@ life.shopping,seller,saltzaile
 life.shopping,buy,erosi
 life.shopping,sell,saldu
 life.shopping,pay,ordaindu
-life.shopping,change,itzulia
+life.shopping,change,buelta
 life.shopping,expensive,garestia
 life.shopping,cheap,merkea
 life.shopping,size,neurria
@@ -446,7 +446,7 @@ life.shopping,open,irekita
 life.shopping,closed,itxita
 life.hobbies,reading,irakurketa
 life.hobbies,drawing,marrazketa
-life.hobbies,painting,pintura
+life.hobbies,painting,margolaritza
 life.hobbies,photography,argazkigintza
 life.hobbies,gardening,lorezaintza
 life.hobbies,cooking,sukaldaritza
@@ -456,13 +456,13 @@ life.hobbies,cycling,txirrindularitza
 life.hobbies,swimming,igeriketa
 life.hobbies,chess,xakea
 life.hobbies,puzzle,puzzlea
-life.hobbies,collecting,bilduma
+life.hobbies,collecting,bildumagintza
 life.hobbies,knitting,puntua
 life.hobbies,sewing,josteta
 life.hobbies,writing,idazketa
 life.hobbies,calligraphy,kaligrafia
 life.hobbies,travel,bidaia
-life.hobbies,camping,kanpin
+life.hobbies,camping,kanpaldia
 life.hobbies,football,futbola
 life.hobbies,cricket,kriketa
 life.hobbies,badminton,badmintona
@@ -602,7 +602,7 @@ study.science_lab,electricity,elektrizitatea
 study.science_lab,circuit,zirkuitua
 study.science_lab,temperature,tenperatura
 study.science_lab,measurement,neurketa
-study.science_lab,scale,eskala
+study.science_lab,scale,balantza
 study.science_lab,result,emaitza
 study.science_lab,hypothesis,hipotesia
 study.science_lab,observation,behaketa
@@ -642,11 +642,11 @@ study.phone_comm,text message,SMS
 study.phone_comm,contact,kontaktua
 study.phone_comm,phone number,telefono-zenbakia
 study.phone_comm,signal,seinalea
-study.phone_comm,voicemail,erantzungailua
+study.phone_comm,voicemail,ahots-postontzia
 study.phone_comm,video call,bideo-deia
 study.phone_comm,ring,dei egin
 study.phone_comm,answer the phone,telefonoa hartu
-study.phone_comm,hang up,zintzilikatu
+study.phone_comm,hang up,eskegi
 study.phone_comm,busy line,lerro okupatua
 study.phone_comm,wrong number,zenbaki okerra
 study.phone_comm,speak slowly,hitz egin poliki
@@ -707,7 +707,7 @@ study.prepositions,before,aurretik
 study.prepositions,after,ondoren
 study.prepositions,during,bitartean
 study.prepositions,until,arte
-study.prepositions,across,zeharkatuz
+study.prepositions,across,zehar
 study.prepositions,through,bidez
 study.prepositions,towards,alderantz
 study.prepositions,around,inguruan
@@ -745,7 +745,7 @@ study.verbs_mind,believe,sinetsi
 study.verbs_mind,decide,erabaki
 study.verbs_mind,imagine,irudikatu
 study.verbs_mind,learn,ikasi
-study.verbs_mind,wonder,galdetu
+study.verbs_mind,wonder,neure buruari galdetu
 study.verbs_mind,guess,asmatu
 study.verbs_mind,doubt,zalantzan jarri
 study.verbs_mind,hope,espero izan
@@ -820,7 +820,7 @@ study.media_news,journalist,kazetaria
 study.media_news,interview,elkarrizketa
 study.media_news,documentary,dokumentala
 study.media_news,weather forecast,eguraldi-iragarpena
-study.media_news,advertisement,publizitatea
+study.media_news,advertisement,iragarkia
 study.media_news,source,iturria
 study.media_news,fact,egitatea
 study.media_news,opinion,iritzia
@@ -880,7 +880,7 @@ study.exams_study,university,unibertsitatea
 study.exams_study,school,ikastetxea
 study.exams_study,research,ikerketa
 study.exams_study,knowledge,ezagutza
-study.exams_study,concentrate,arreta bildu
+study.exams_study,concentrate,kontzentratu
 study.quantities,a lot,asko
 study.quantities,a little,pixka bat
 study.quantities,many,anitz
@@ -969,7 +969,7 @@ world.geography,north,iparra
 world.geography,south,hegoa
 world.geography,east,ekialdea
 world.geography,west,mendebaldea
-world.geography,globe,globo
+world.geography,globe,lur-globoa
 world.water_sea,wave,olatua
 world.water_sea,tide,mareak
 world.water_sea,salt water,ur gazia
@@ -992,7 +992,7 @@ world.water_sea,shell,maskorra
 world.water_sea,coral,koralea
 world.water_sea,sand,harea
 world.water_sea,deep,sakona
-world.water_sea,shallow,azaleko
+world.water_sea,shallow,sakonera gutxikoa
 world.water_sea,drop,tanta
 world.countries,country,herrialdea
 world.countries,capital,hiriburua
@@ -1044,9 +1044,9 @@ world.plants_trees,bamboo,banbua
 world.plants_trees,cactus,kaktusa
 world.plants_trees,moss,goroldioa
 world.plants_trees,petal,lore-petaloa
-world.plants_trees,fruit tree,fruta-arbola
-world.plants_trees,mango tree,mango-arbola
-world.plants_trees,banana tree,banana-arbola
+world.plants_trees,fruit tree,fruta-zuhaitza
+world.plants_trees,mango tree,mango-zuhaitza
+world.plants_trees,banana tree,banana-zuhaitza
 world.plants_trees,bloom,loratu
 world.plants_trees,grow,hazi
 world.plants_trees,plant,landatu
@@ -1086,7 +1086,7 @@ world.space,galaxy,galaxia
 world.space,sky,zerua
 world.space,cloud,hodeia
 world.space,comet,kometa
-world.space,rocket,suziria
+world.space,rocket,kohetea
 world.space,astronaut,astronauta
 world.space,telescope,teleskopioa
 world.space,orbit,orbita
@@ -1112,7 +1112,7 @@ world.environment,drought,lehorte
 world.environment,earthquake,lurrikara
 world.environment,storm,ekaitza
 world.environment,protect,babestu
-world.environment,save water,ur aurrezpena
+world.environment,save water,ura aurreztu
 world.environment,plastic,plastikoa
 world.environment,trash can,zabor-ontzia
 world.environment,reuse,berrerabilpena
@@ -1129,7 +1129,7 @@ world.buildings_places,school,eskola
 world.buildings_places,hospital,ospitalea
 world.buildings_places,mosque,meskita
 world.buildings_places,library,liburutegia
-world.buildings_places,post office,posta
+world.buildings_places,post office,posta-bulegoa
 world.buildings_places,police station,polizia-etxea
 world.buildings_places,fire station,suhiltzaile-parkea
 world.buildings_places,market place,plaza
@@ -1165,7 +1165,7 @@ world.vehicles,wheel,gurpila
 world.vehicles,engine,motorra
 world.vehicles,fuel,erregaia
 world.vehicles,tire,pneumatikoa
-world.vehicles,steering wheel,boloia
+world.vehicles,steering wheel,bolantea
 world.vehicles,seat belt,segurtasun-uhala
 world.vehicles,brake,balaztak
 world.vehicles,horn,klaxona
@@ -1205,12 +1205,12 @@ world.hotel_tourism,guide,gidaria
 world.hotel_tourism,tour,bidaia gidatua
 world.hotel_tourism,souvenir,oroigarria
 world.hotel_tourism,postcard,postala
-world.hotel_tourism,sightseeing,ikuskapena
+world.hotel_tourism,sightseeing,bisita turistikoa
 world.hotel_tourism,camera,kamera
 world.hotel_tourism,map,mapa
 world.hotel_tourism,vacation,oporrak
 world.hotel_tourism,check out,gela utzi
-world.hotel_tourism,room for one,gela bakarra
+world.hotel_tourism,room for one,pertsona bakarrarentzako gela
 world.hotel_tourism,double room,gela bikoitza
 world.hotel_tourism,towel service,eskuoihal zerbitzua
 world.hotel_tourism,elevator,igogailua
@@ -1241,7 +1241,7 @@ world.sports_fitness,archery,arku-tiroa
 world.sports_fitness,jogging,trotea
 world.sports_fitness,sweat,izerdia
 world.sports_fitness,warm up,berotzea
-world.sports_fitness,fit,formaren onean
+world.sports_fitness,fit,sasoian
 world.professions,doctor,medikua
 world.professions,teacher,irakaslea
 world.professions,engineer,ingeniaria
@@ -1272,7 +1272,7 @@ world.workplace_tools,stapler,grapagailua
 world.workplace_tools,scissors,guraizeak
 world.workplace_tools,ruler,erregela
 world.workplace_tools,pencil,arkatza
-world.workplace_tools,eraser,borragoma
+world.workplace_tools,eraser,ezabagailua
 world.workplace_tools,marker,errotulagailua
 world.workplace_tools,notepad,oharren koadernoa
 world.workplace_tools,calculator,kalkulagailua
@@ -1438,14 +1438,14 @@ world.birds_insects,owl,hontza
 world.birds_insects,sparrow,txolarrea
 world.birds_insects,crow,belea
 world.birds_insects,falcon,belatza
-world.birds_insects,peacock,pagoa
+world.birds_insects,peacock,pauma
 world.birds_insects,swan,zisnea
 world.birds_insects,ostrich,ostruka
 world.birds_insects,penguin,pinguinoa
 world.birds_insects,bee,erlea
 world.birds_insects,butterfly,tximeleta
 world.birds_insects,ant,inurria
-world.birds_insects,fly,euliak
+world.birds_insects,fly,eulia
 world.birds_insects,mosquito,eltxoa
 world.birds_insects,spider,armiarma
 world.birds_insects,beetle,kakalardoa
@@ -1468,7 +1468,7 @@ world.sea_life,crab animal,karramarroa
 world.sea_life,lobster,otarraina
 world.sea_life,seal,foka
 world.sea_life,turtle sea,itsas dortoka
-world.sea_life,clam,muskuilua
+world.sea_life,clam,txirla
 world.sea_life,seaweed,algak
 world.sea_life,fin,hegatsa
 world.sea_life,scales,ezkatak
@@ -1477,12 +1477,12 @@ world.sea_life,school of fish,arrain-banku
 life.body_health,skin,larruazala
 life.body_health,lip,ezpaina
 life.body_health,forehead,kopeta
-life.body_health,eyebrow,bekainak
+life.body_health,eyebrow,bekaina
 life.body_health,eyelash,betile
 life.body_health,palm,ahurra
 life.body_health,fist,ukabila
 life.body_health,thumb,erpuru
-life.body_health,nail,iltzea
+life.body_health,nail,azkazala
 life.body_health,wrist,eskumuturra
 life.body_health,ankle,orkatila
 life.body_health,toe,behatza
@@ -1597,7 +1597,7 @@ life.produce,green chili,piper berde pikantea
 life.spices_grains,oil,olioa
 life.spices_grains,salt,gatza
 life.spices_grains,black pepper,piper beltza
-life.spices_grains,cumin,ziapea
+life.spices_grains,cumin,kuminoa
 life.spices_grains,turmeric,kurkuma
 life.spices_grains,cinnamon,kanela
 life.spices_grains,cardamom,kardamomoa
@@ -1638,7 +1638,7 @@ life.clothing,cap,txapela
 life.clothing,raincoat,euri-berokia
 life.clothing,gloves clothing,eskularruak
 life.clothing,umbrella,aterkia
-life.clothing,uniform clothing,eskola-uniformea
+life.clothing,uniform clothing,uniformea
 home.furniture,sofa bed,sofa-ohea
 home.furniture,bunk bed,ohe-literak
 home.furniture,dressing table,apaintzeko mahaia
@@ -1646,7 +1646,7 @@ home.furniture,wall shelf,horma-apala
 home.furniture,office chair,bulego-aulkia
 home.furniture,folding chair,aulki tolesgarria
 home.furniture,chest,kutxa
-home.furniture,screen divider,tarteko pantaila
+home.furniture,screen divider,pantaila bereizlea
 home.house_rooms,dining room,jantokia
 home.house_rooms,children's room,haurren gela
 home.house_rooms,prayer room,otoitz-gela
@@ -1658,8 +1658,8 @@ home.house_rooms,stairs,eskailerak
 home.house_rooms,chimney,tximinia
 home.house_rooms,fence,hesia
 home.tools_repair,paint,pintura
-home.tools_repair,paint roller,pintura-arrabioa
-home.tools_repair,wire,haria
+home.tools_repair,paint roller,pintura-arrabola
+home.tools_repair,wire,alanbrea
 home.tools_repair,pipe,hodia
 home.tools_repair,tap,txorrota
 home.tools_repair,leak,ihesa
@@ -1696,7 +1696,7 @@ life.drinks,cup of water,edalontzi bat ur
 life.drinks,glass,edalontzia
 life.drinks,bottle,botila
 life.drinks,jug,pitxerra
-life.drinks,straw,lastoa
+life.drinks,straw,edateko lastoa
 life.drinks,sugar in tea,azukrea tean
 life.drinks,black tea,te beltza
 life.drinks,spiced tea,te espeziatua
@@ -1720,7 +1720,7 @@ life.dairy_bakery,loaf,ogi-hogaza
 life.dairy_bakery,crumb,apurrak
 life.dairy_bakery,crust,ogi-azala
 life.meat_fish,rice and chicken,oilasko arroza
-life.meat_fish,fish curry,arrain-saltsa
+life.meat_fish,fish curry,arrain-currya
 life.meat_fish,chicken breast,oilasko-bularkia
 life.meat_fish,goat meat,ahuntz-haragia
 life.meat_fish,sausage,saltxitxa
@@ -1745,7 +1745,7 @@ life.restaurant,tray,erretilua
 life.personal_care,shaving,bizarra kentzea
 life.personal_care,brushing teeth,hortzak garbitzea
 life.personal_care,washing hair,ilea garbitzea
-life.personal_care,trimming nails,iltzeak mozte
+life.personal_care,trimming nails,azkazalak moztea
 life.personal_care,combing hair,ilea orraztea
 life.personal_care,ablution,abdesta
 life.personal_care,bathroom mirror,bainugelako ispilua
@@ -1768,7 +1768,7 @@ life.medical,X-ray,X izpiak
 life.medical,vaccination,txertoa
 life.medical,eye drops,begi-tantak
 life.medical,cough syrup,eztul-xarabea
-life.medical,painkiller,minkaligabea
+life.medical,painkiller,analgesikoa
 life.medical,ointment,pomada
 life.medical,wheelchair,gurpil-aulkia
 life.medical,crutches,makuluak
@@ -1789,7 +1789,7 @@ life.shopping,refund,dirua itzultzea
 life.shopping,online shopping,online erosketa
 life.shopping,delivery,bidalketa
 life.shopping,order online,online eskatu
-life.shopping,shopping mall,merkatal gunea
+life.shopping,shopping mall,merkataritza-gunea
 life.shopping,grocery store,janari-denda
 life.hobbies,reading books,liburuak irakurtzea
 life.hobbies,painting pictures,irudiak margotzea

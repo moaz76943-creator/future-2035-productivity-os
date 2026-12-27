@@ -69,7 +69,7 @@ common.objects,jar,مرطبان,բանկա
 common.objects,meadow,مرج,մարգագետին
 common.objects,meal,وجبة,ճաշ
 common.objects,pea,بازلاء,ոլոռ
-common.objects,picnic,نزهة,խնջույք
+common.objects,picnic,نزهة,պիկնիկ
 common.objects,surface,سطح,մակերես
 common.objects,vehicle,مركبة,փոխադրամիջոց
 common.objects,wand,عصا سحرية,ցուպիկ
@@ -107,7 +107,7 @@ common.verbs,yawn,تثاؤب,հորանջ
 home.appliances,juicer,عصارة,հյութաքամիչ
 home.bathroom,faucet,حنفية,ծորակ
 home.bedding_laundry,bleach,مبيض,սպիտակեցնող
-home.bedroom,lullaby,تهويدة,օրորոց
+home.bedroom,lullaby,تهويدة,օրորոցային երգ
 home.cooking_tools,sieve,منخل,
 home.doors_windows,doorstep,عتبة,շեմ
 home.doors_windows,skylight,نافذة سقفية,վերնալույս
@@ -115,11 +115,11 @@ home.electronics,earbuds,سماعات أذن,
 home.furniture,highchair,كرسي أطفال عال,
 home.garden_clean,backyard,فناء خلفي,բակ
 home.garden_clean,birdhouse,بيت طيور,թռչնանոց
-home.garden_clean,cobweb,خيط العنكبوت,սարդոստայն
+home.garden_clean,cobweb,نسيج العنكبوت,սարդոստայն
 home.garden_clean,dust,غبار,փոշի
 home.garden_clean,kennel,بيت كلب,շնաբույն
 home.garden_clean,seedling,شتلة,տնկիք
-home.garden_clean,sprinkler,رشاش,ցնցուղ
+home.garden_clean,sprinkler,مرشة ماء,ցնցուղ
 home.garden_clean,sweeping,كنس,ավլում
 home.house_rooms,acorn,بلوطة,կաղին
 home.house_rooms,bookmark,فاصل كتاب,էջանիշ
@@ -251,7 +251,7 @@ life.meat_fish,ribs,أضلاع,կողեր
 life.medical,capsule,كبسولة,պարկուճ
 life.medical,dosage,جرعة,դեղաչափ
 life.medical,stethoscope,سماعة طبية,ստետոսկոպ
-life.medical,syringe,حقنة,ներարկիչ
+life.medical,syringe,محقنة,ներարկիչ
 life.personal_care,lipstick,أحمر شفاه,շրթներկ
 life.personal_care,manicure,مانيكير,մանիկյուր
 life.personal_care,toothpick,عود أسنان,ատամնաշյուղ

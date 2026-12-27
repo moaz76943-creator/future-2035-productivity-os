@@ -40,7 +40,7 @@ life.personal_care,hair gel,,,,,,,,,,,,jeli ya nywele,,,
 life.personal_care,lip balm,,,,,,,,,,,,mafuta ya midomo,,,
 life.personal_care,miswak,,,,,,,,,,,,,,,
 life.personal_care,shaving cream,,,,,,,,,,,,krimu ya kunyolea,,,
-life.personal_care,talcum powder,,talkas,talks,smukec,talk,po de talco,talkpoeier,pudër talku,талк,тальк,pulbos,,,,
+life.personal_care,talcum powder,,talkas,talks,smukec,talkpuder,po de talco,talkpoeier,pudër talku,талк,тальк,pulbos,,,,
 life.personal_care,tweezers,,,,,,,,,,,,,,,
 life.personality,easygoing,,sukalbamas,,sproščen,,,,,,,,,,,
 life.personality,emotional,,,,,,,,,,,,mwenye hisia,,,
@@ -182,7 +182,7 @@ home.kitchen,soup bowl,,sriubos dubuo,zupas bļoda,jušna skleda,supikauss,cunca
 home.kitchen,spice box,,prieskonių dėžutė,garšvielu kastīte,škatla za začimbe,maitseainekarp,caixa de especias,speseryboks,kuti erëzash,кутија за зачини,скрынка для спецый,,,,,
 home.kitchen,springform pan,,atsegama kepimo forma,izjaucamā cepamā forma,snemljivi pekač,lahtikäiv koogivorm,molde desmontable,losboomkoekpan,,калап со обрач,раздымная форма,,,,,
 home.kitchen,water bottle,,,,,,,,,,,bote ng tubig,,,,
-home.kitchen,wooden spoon,,,,,,,,,,,sandok na kahoy,,,,
+home.kitchen,wooden spoon,,,,,,,,,,,kutsarang kahoy,,,,
 home.living,newspaper rack,,laikraščių stovas,avīžu statīvs,stojalo za časopise,ajalehehoidja,,koerantrak,mbajtëse gazetash,држач за весници,падстаўка для газет,,,,,
 home.living,slipcover,,baldų užvalkalas,mēbeļu pārvalks,prevleka za pohištvo,mööblikate,,meubelbedekking,mbulesë mobiljesh,прекривка за мебел,чахол для мэблі,,,,,
 home.tools_repair,adhesive tape,,,,,kleeplint,cinta adhesiva,kleefband,shirit ngjitës,леплива лента,клейкая стужка,,,,,
@@ -272,7 +272,7 @@ life.daily_routine,allocate,,,,,,asignar,toewys,caktoj,доделува,разм
 life.daily_routine,burnout,,,,,,,,,,,labis na pagkapagod,,,,
 life.daily_routine,cool-down,,,,,,,,,,,pagpapahinga,,,,
 life.daily_routine,dawdle,,delsti,,obirati se,,entreterse,sloer,,одолговлекува,марудзіць,magpatumpik-tumpik,,,,
-life.daily_routine,multitask,,atlikti kelias užduotis,veikt vairākus uzdevumus,opravljati več nalog,rööprähklema,facer varias tarefas,veelvuldige take verrig,bëj disa punë njëherësh,работи повеќе работи,выконваць некалькі задач,gumawa ng maraming gawain,,,,
+life.daily_routine,multitask,,atlikti kelias užduotis,veikt vairākus uzdevumus,opravljati več nalog,rööprähklema,facer varias tarefas,veelvuldige take verrig,bëj disa punë njëherësh,врши повеќе задачи истовремено,выконваць некалькі задач,gumawa ng maraming gawain,,,,
 life.daily_routine,mundane,,,,,,,,,секојдневен,,,,,,
 life.daily_routine,oversleep,,,,,,,,,,,matulog nang sobra,,,,
 life.daily_routine,power-nap,,,,,,,,,,,maikling idlip,,,,
@@ -281,7 +281,7 @@ life.daily_routine,reset,,,,,lähtestama,restablecer,terugstel,rivendos,ресе
 life.daily_routine,sanitize,,,,,,,,,,,magdisimpekta,,,,
 life.dairy_bakery,bread basket,,,,,,cesta do pan,,,,хлебніца,basket ng tinapay,,,,
 life.dairy_bakery,cheese slice,,,,,,tallada de queixo,,,,,,,,,
-life.dairy_bakery,curd,,rūgpienis,rūgušpiens,kislo mleko,hapupiim,leite callado,dikmelk,,,сыракваша,,,,,
+life.dairy_bakery,curd,,rūgpienis,rūgušpiens,skuta,kohupiim,leite callado,dikmelk,,,сыракваша,,,,,
 life.drinks,cardamom tea,,kardamono arbata,kardamona tēja,čaj s kardamomom,kardemonitee,té con cardamomo,kardemomtee,çaj me kardamom,чај со кардамом,гарбата з кардамонам,,,,,
 life.drinks,rose water drink,,rožių vandens gėrimas,rožūdens dzēriens,napitek z rožno vodo,roosiveejook,bebida de auga de rosas,rooswaterdrankie,pije me ujë trëndafili,пијалок со розова вода,напой з ружовай вадой,inuming tubig-rosas,,,,
 life.family_traits,dutiful,,,,,,,,,,,,,,,
@@ -301,12 +301,12 @@ life.greetings_manners,okay,,,,,olgu,de acordo,reg so,në rregull,во ред,,s
 life.hobbies,blogging,,,,,,blogueo,blogskryf,blogim,блогирање,вядзенне блога,pagbablog,,,,
 life.hobbies,firework,,,uguņošana,,,,,fishekzjarr,огномет,феерверк,,,,,
 life.hobbies,fireworks,,,,,,,,fishekzjarre,,феерверкі,,,,,
-phrases.eat_bill,the food was delicious,,,,,,a comida estaba deliciosa,die kos was heerlik,,,,,Maturinn var ljúffengur,,Janaria goxoa zegoen,
-phrases.eat_order,i would like this,,,,,,gustaríame isto,ek wil graag hierdie hê,,,,,Ég vil fá þetta,,Hau nahi dut,
-phrases.feel,i am proud of you,,,,ma olen sinu üle uhke,,,,,,,,ég er stoltur af þér,harro naiz zutaz,səninlə fəxr edirəm,
+phrases.eat_bill,the food was delicious,,,,,,a comida estaba deliciosa,die kos was heerlik,,,,,chakula kilikuwa kitamu,,Janaria goxoa zegoen,
+phrases.eat_order,i would like this,,,,,,gustaríame isto,ek wil graag hierdie hê,,,,,ningependa hiki,,Hau nahi dut,
+phrases.feel,i am proud of you,,,,zelo sem ponosen nate,,,,,,,,ninajivunia wewe,ég er stoltur af þér,zutaz harro nago,
 phrases.formal,kindly confirm your attendance,,,,,,,,,,,pakikumpirma ang iyong pagdalo,tafadhali thibitisha kuhudhuria kwako,vinsamlegast staðfestið mætingu,mesedez baieztatu zure bertaratzea,iştirakinizi təsdiqləməyinizi xahiş edirik
 phrases.formal,please accept our sincere apologies,,,,,,,,,,,pakitanggap ang aming taos-pusong paumanhin,tafadhali kubali radhi zetu za dhati,,onartu gure barkamen zintzoena,səmimi üzrxahlığımızı qəbul edin
-phrases.formal,we regret any inconvenience caused,,,,,,,,,,,ikinagagalang namin ang anumang abala,tunaomba radhi kwa usumbufu wowote,við biðjumst velvirðingar á öllum óþægindum,,yaranmış narahatçılığa görə üzr istəyirik
+phrases.formal,we regret any inconvenience caused,,,,,,,,,,,ikinalulungkot namin ang anumang abala,tunaomba radhi kwa usumbufu wowote,við biðjumst velvirðingar á öllum óþægindum,,yaranmış narahatçılığa görə üzr istəyirik
 phrases.formal,we would be grateful for your assistance,,,,,,,,,,,magpapasalamat kami sa iyong tulong,tutashukuru kwa msaada wako,við værum þakklát fyrir aðstoð þína,eskertuko genuke zure laguntza,köməyinizə görə minnətdar olarıq
 phrases.meeting,to sum up,,,,,,,,,,,,kwa ufupi,í stuttu máli,laburbilduz,xülasə etsək
 phrases.meeting,you are on mute,,,,,,,,,,,,umefunga sauti,þú ert á hljóðlausri stillingu,mutatuta zaude,mikrofonun bağlıdır
@@ -316,7 +316,7 @@ phrases.message,check your email,,,,,,,,,,,,angalia barua pepe yako,athugaðu t�
 phrases.message,did you get my message,,,,,,,,,,,,ulipata ujumbe wangu,fékkstu skilaboðin mín,jaso al duzu nire mezua,mesajım sənə çatdı
 phrases.message,for your information,,,,,,,,,,,,kwa taarifa yako,til upplýsingar,zure informaziorako,məlumat üçün
 phrases.message,i am on my way,,,,,,,,,,,,nipo njiani,ég er á leiðinni,bidean nago,yoldayam
-phrases.message,"i am running late, please wait",,,,,,,,,,,,nitachelewa tafadhali subiri,ég verð seinn vinsamlegast bíða,berandu iritsiko naiz mesedez itxaron,gecikəcəyəm zəhmət olmasa gözlə
+phrases.message,"i am running late, please wait",,,,,,,,,,,,nitachelewa tafadhali subiri,ég verð seinn vinsamlegast bíddu,berandu iritsiko naiz mesedez itxaron,gecikəcəyəm zəhmət olmasa gözlə
 phrases.message,i hope this email finds you well,,,,,,,,,,,,natumaini ujumbe huu umekupata ukiwa salama,ég vona að þessi tölvupóstur finni þig heilan,espero dut mezu hau ondo jasotzea,
 phrases.message,i just saw your message,,,,,,,,,,,,nimeona ujumbe wako sasa hivi,ég sá skilaboðin þín rétt í þessu,oraintxe ikusi dut zure mezua,mesajını indicə gördüm
 phrases.message,i will call you later,,,,,,,,,,,,nitakupigia simu baadaye,ég hringi í þig seinna,geroago deituko dizut,sonra sənə zəng edəcəyəm
@@ -348,7 +348,7 @@ phrases.message,sorry for the late response,,,,,,,,,,,,samahani kwa kujibu kwa k
 phrases.message,sorry i missed your call,,,,,,,,,,,,samahani sikupokea simu yako,afsakið að ég missti af símtalinu þínu,barkatu zure deia galdu izana,zəngini qaçırdığım üçün üzr istəyirəm
 phrases.message,thank you for reaching out,,,,,,,,,,,,asante kwa kuwasiliana,takk fyrir að hafa samband,eskerrik asko harremanetan jartzeagatik,əlaqə saxladığın üçün təşəkkürlər
 phrases.message,thanks for your message,,,,,,,,,,,,asante kwa ujumbe wako,takk fyrir skilaboðin,eskerrik asko zure mezuagatik,mesajına görə təşəkkürlər
-phrases.message,thanks for your quick reply,,,,,,,,,,,,asante kwa kujibu haraka,takk fyrir skjót svar,eskerrik asko azkar erantzuteagatik,cəld cavabına görə təşəkkürlər
+phrases.message,thanks for your quick reply,,,,,,,,,,,,asante kwa kujibu haraka,takk fyrir skjótt svar,eskerrik asko azkar erantzuteagatik,cəld cavabına görə təşəkkürlər
 phrases.office,can we talk later,,,,,,,,,,,,tunaweza kuzungumza baadaye,getum við talað seinna,geroago hitz egin dezakegu,sonra danışa bilərik
 phrases.office,could we move the meeting,,,,,,,,,,,,tunaweza kusogeza mkutano,getum við fært fundinn,bilera atzeratu dezakegu,görüşü təxirə sala bilərik
 phrases.office,could you send me the file,,,,,,,,,,,,unaweza kunitumia faili,geturðu sent mér skrána,fitxategia bidal diezadakezu,faylı mənə göndərə bilərsən
@@ -358,7 +358,7 @@ phrases.office,i am at work,,,,,,,,,,,,nipo kazini,ég er í vinnunni,lanean nag
 phrases.office,i am busy right now,,,,,,,,,,,,nina shughuli sasa hivi,ég er upptekinn núna,lanpetuta nago oraintxe,indi məşğulam
 phrases.office,i am in a meeting right now,,,,,,,,,,,,nipo kwenye mkutano sasa hivi,ég er á fundi núna,bileran nago oraintxe,indi iclasdayam
 phrases.office,i am very detail-oriented,,,,,,,,,,,,ninazingatia sana undani,ég legg mikla áherslu á smáatriði,xehetasunak asko zaintzen ditut,detallara çox diqqət edirəm
-phrases.office,i am working from home,,,,,,,,,,,,ninafanya kazi ukiwa nyumbani,ég vinn heiman frá,etxetik ari naiz lanean,evdən işləyirəm
+phrases.office,i am working from home,,,,,,,,,,,,ninafanya kazi nikiwa nyumbani,ég vinn heiman frá,etxetik ari naiz lanean,evdən işləyirəm
 phrases.office,i am working from home today,,,,,,,,,,,,ninafanya kazi nyumbani leo,ég vinn heiman frá í dag,gaur etxetik ari naiz lanean,bu gün evdən işləyirəm
 phrases.office,i am working on it now,,,,,,,,,,,,ninaifanyia kazi sasa,ég er að vinna í því núna,oraintxe ari naiz horretan lanean,indi onun üzərində işləyirəm
 phrases.office,i am working on the report,,,,,,,,,,,,ninafanya kazi kwenye ripoti,ég er að vinna í skýrslunni,txostenean ari naiz lanean,hesabat üzərində işləyirəm
@@ -391,7 +391,7 @@ phrases.office,thank you for your hard work,,,,,,,,,,,,asante kwa bidii yako,tak
 phrases.office,the deadline is tomorrow,,,,,,,,,,,,muda wa mwisho ni kesho,fresturinn er á morgun,azken eguna bihar da,son tarix sabahdır
 phrases.office,walk me through your resume,,,,,,,,,,,,nionyeshe wasifu wako,sýndu mér ferilskrána þína,erakutsi zure curriculuma,cv-ni mənə göstər
 phrases.office,what are your greatest strengths,,,,,,,,,,,,ni zipi nguvu zako kuu,hverjir eru helstu styrkleikar þínir,zeintzuk dira zure indargune nagusiak,ən güclü tərəflərin hansılardır
-phrases.office,what does a typical day look like here,,,,,,,,,,,,siku ya kawaida hér inakuwaje,hvernig lítur dæmigerður dagur út hér,nolakoa izaten da ohiko egun bat hemen,burada adi bir gün necə keçir
+phrases.office,what does a typical day look like here,,,,,,,,,,,,siku ya kawaida hapa inakuwaje,hvernig lítur dæmigerður dagur út hér,nolakoa izaten da ohiko egun bat hemen,burada adi bir gün necə keçir
 phrases.office,what is your biggest achievement,,,,,,,,,,,,mafanikio yako makubwa ni yapi,hvað er þitt mesta afrek,zein da zure lorpenik handiena,ən böyük nailiyyətin nədir
 phrases.office,where is the meeting room,,,,,,,,,,,,chumba cha mikutano kiko wapi,hvar er fundarherbergið,non dago bilera gela,görüş otağı haradadır
 phrases.office,why do you want to work here,,,,,,,,,,,,kwa nini unataka kufanya kazi hapa,af hverju viltu vinna hér,zergatik nahi duzu hemen lan egin,niyə burada işləmək istəyirsən
@@ -437,13 +437,13 @@ phrases.hello_bye,see you next week,,,,,,,,,,,,,sjáumst í næstu viku,datorren
 phrases.hello_bye,see you on monday,,,,,,,,,,,,,sjáumst á mánudaginn,astelehenean ikusiko gara,bazar ertəsi görüşərik
 phrases.hello_bye,talk to you later,,,,,,,,,,,,,heyri í þér síðar,,sonra danışarıq
 phrases.hello_bye,welcome back,,,,,,,,,,,,,,,xoş gəlmisən
-phrases.home_talk,can you help me with the cooking,,,,,,,,,,,,,geturðu hjálpað mér að elda,lagundu aldezazu sukaldatzen,bişirməkdə mənə kömək edə bilərsən
-phrases.home_talk,can you open the window,,,,,,,,,,,,,geturðu opnað gluggann,ireki aldezazu leihoa,pəncərəni aça bilərsən
+phrases.home_talk,can you help me with the cooking,,,,,,,,,,,,,geturðu hjálpað mér að elda,lagundu al dezakezu sukaldatzen,bişirməkdə mənə kömək edə bilərsən
+phrases.home_talk,can you open the window,,,,,,,,,,,,,geturðu opnað gluggann,ireki al dezakezu leihoa,pəncərəni aça bilərsən
 phrases.home_talk,chop the onions finely,,,,,,,,,,,,,saxaðu laukinn smátt,txikitu tipulak fin,soğanı xırda doğra
-phrases.home_talk,could you close the door,,,,,,,,,,,,,geturðu lokað hurðinni,itxi aldezazu atea,qapını bağlaya bilərsən
-phrases.home_talk,could you keep the noise down,,,,,,,,,,,,,geturðu haft hljóðið lægra,zarata gutxitu aldezakezu,səsi azalda bilərsən
-phrases.home_talk,could you turn on the heating,,,,,,,,,,,,,geturðu kveikt á hitanum,piztu aldezakezu berogailua,istiliyi yandıra bilərsən
-phrases.home_talk,could you turn on the light,,,,,,,,,,,,,geturðu kveikt ljósið,piztu aldezakezu argia,işığı yandıra bilərsən
+phrases.home_talk,could you close the door,,,,,,,,,,,,,geturðu lokað hurðinni,itxi al dezakezu atea,qapını bağlaya bilərsən
+phrases.home_talk,could you keep the noise down,,,,,,,,,,,,,geturðu haft hljóðið lægra,zarata gutxitu al dezakezu,səsi azalda bilərsən
+phrases.home_talk,could you turn on the heating,,,,,,,,,,,,,geturðu kveikt á hitanum,piztu al dezakezu berogailua,istiliyi yandıra bilərsən
+phrases.home_talk,could you turn on the light,,,,,,,,,,,,,geturðu kveikt ljósið,piztu al dezakezu argia,işığı yandıra bilərsən
 phrases.home_talk,did you lock the front door,,,,,,,,,,,,,læstirðu útidyrunum,aurreko atea giltzatu duzu,ön qapını kilidlədin
 phrases.home_talk,i am going to sweep the floor,,,,,,,,,,,,,ég ætla að sópa gólfið,zorua ekortzera noa,döşəməni süpürəcəyəm
 phrases.home_talk,i am home,,,,,,,,,,,,,ég er kominn heim,etxean nago,evdəyəm
@@ -464,7 +464,7 @@ phrases.home_talk,please wash your hands,,,,,,,,,,,,,þvoðu þér um hendurnar,
 phrases.home_talk,please wipe the table,,,,,,,,,,,,,,garbitu mahaia,zəhmət olmasa masanı sil
 phrases.home_talk,put the groceries in the fridge,,,,,,,,,,,,,settu matvörurnar í ísskápinn,sartu janariak hozkailuan,ərzaqları soyuducuya qoy
 phrases.home_talk,the house needs cleaning,,,,,,,,,,,,,húsið þarf að þrífa,etxea garbitu behar da,evin təmizlənməyə ehtiyacı var
-phrases.home_talk,turn off the stove,,,,,,,,,,,,,slökktu á eldavélinni,itzali sukaldea,sobaya söndür
+phrases.home_talk,turn off the stove,,,,,,,,,,,,,slökktu á eldavélinni,itzali sukaldea,sobanı söndür
 phrases.home_talk,we need to fix this,,,,,,,,,,,,,við þurfum að laga þetta,hau konpondu behar dugu,bunu təmir etməliyik
 phrases.home_talk,where are my keys,,,,,,,,,,,,,hvar eru lyklarnir mínir,non daude nire giltzak,açarlarım haradadır
 phrases.home_talk,where is the towel,,,,,,,,,,,,,hvar er handklæðið,non dago eskuoihala,dəsmal haradadır
@@ -635,7 +635,7 @@ life.shopping,total price,,,,,,,,,,,kabuuang presyo,bei ya jumla,,,
 life.shopping,transaction,,,,,,,,,,,,muamala,,,
 life.shopping,wholesale,,,,,,,,,,,,,,,
 life.spices_grains,aniseed,,,,,,,,,,,,mbegu za anisi,,,
-life.spices_grains,baking powder,,,,,,,,,,,,hamira ya unga,,,
+life.spices_grains,baking powder,,,,,,,,,,,,unga wa kuumua,,,
 life.spices_grains,basmati rice,,,,,,,,,,,,mchele wa basmati,,basmati arroza,
 life.spices_grains,bay leaf,,,,,,,,,,,,jani la mbei,,,
 life.spices_grains,brown rice,,,,,,,,,,,,mchele wa kahawia,,arroz integral,
@@ -661,7 +661,7 @@ life.spices_grains,mustard seeds,,,,,,,,,,,,mbegu za haradali,,ziape hazi,
 life.spices_grains,oregano,,,,,,,,,,,,oregano,,,
 life.spices_grains,paprika,,,,,,,,,,,,paprika,,,
 life.spices_grains,poppy seeds,,,,,,,,,,,,,,mitxoleta hazi,
-life.spices_grains,red chili powder,,raudonųjų pipirų milteliai,sarkanā čili pulveris,čili v prahu,punase tšilli pulber,po de pemento picante,rooibrandrisiepoeier,pluhur speci djegës,црвен лут пипер во прав,парашок чырвонага чылі,pulbos ng siling pula,unga wa pilipili nyekundu,,pipermin gorri hauts,
+life.spices_grains,red chili powder,,raudonųjų pipirų milteliai,sarkanā čili pulveris,rdeči čili v prahu,punase tšilli pulber,po de pemento picante,rooibrandrisiepoeier,pluhur speci djegës,црвен лут пипер во прав,парашок чырвонага чылі,pulbos ng siling pula,unga wa pilipili nyekundu,,pipermin gorri hauts,
 life.spices_grains,rock salt,,,,,,,,,,,,chumvi ya mawe,,harri-gatz,
 life.spices_grains,rosemary,,,,,,,,,,,,rozmari,,,
 life.spices_grains,sea salt,,,,,,,,,,,,chumvi ya bahari,,,

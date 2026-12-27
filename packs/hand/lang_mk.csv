@@ -18,7 +18,7 @@ home.furniture,carpet,тепих
 home.furniture,curtain,завеса
 home.furniture,cushion,перниче
 home.furniture,bench,клупа
-home.furniture,cupboard,орман за садови
+home.furniture,cupboard,ормар
 home.furniture,crib,колевка
 home.furniture,hanger,закачалка
 home.furniture,shoe rack,полица за чевли
@@ -46,7 +46,7 @@ home.house_rooms,entrance,влез
 home.house_rooms,ceiling,таван
 home.house_rooms,floor,под
 home.house_rooms,wall,ѕид
-home.house_rooms,window sill,клупче на прозорец
+home.house_rooms,window sill,прозорски перваз
 home.tools_repair,hammer,чекан
 home.tools_repair,screwdriver,шрафцигер
 home.tools_repair,wrench,француски клуч
@@ -57,7 +57,7 @@ home.tools_repair,nail,клинец
 home.tools_repair,screw,шраф
 home.tools_repair,bolt,завртка
 home.tools_repair,nut,навртка
-home.tools_repair,ladder,лестви
+home.tools_repair,ladder,скала
 home.tools_repair,toolbox,кутија за алат
 home.tools_repair,tape measure,метар
 home.tools_repair,glue,лепило
@@ -128,12 +128,12 @@ home.cooking_tools,cutting board,даска за сечење
 home.cooking_tools,rolling pin,оклагија
 home.cooking_tools,measuring cup,мерка
 home.cooking_tools,pressure cooker,тенџере под притисок
-home.cooking_tools,teapot,ибрик
+home.cooking_tools,teapot,чајник
 home.cooking_tools,tongs,клешти за готвење
 home.cooking_tools,peeler,лупач
 home.cooking_tools,baking tray,плех за печење
 home.cooking_tools,lid,капак
-home.cooking_tools,mortar and pestle,аван
+home.cooking_tools,mortar and pestle,аван и толчник
 home.cooking_tools,oven mitt,ракавица за рерна
 home.cooking_tools,blender,блендер
 home.cooking_tools,strainer,сито
@@ -149,7 +149,7 @@ home.doors_windows,gate,порта
 home.doors_windows,glass,стакло
 home.doors_windows,curtain rod,шипка за завеса
 home.doors_windows,shutter,капак
-home.doors_windows,doorway,праг
+home.doors_windows,doorway,отвор на врата
 home.doors_windows,frame,рамка
 home.doors_windows,screen door,врата со мрежа
 home.doors_windows,blinds,ролетна
@@ -236,7 +236,7 @@ life.meat_fish,minced meat,мелено месо
 life.meat_fish,meatball,ќофте
 life.meat_fish,kebab,ќебап
 life.meat_fish,grilled chicken,пилешко на скара
-life.meat_fish,roast,печеница
+life.meat_fish,roast,печено месо
 life.meat_fish,steak,бифтек
 life.meat_fish,liver,црн дроб
 life.meat_fish,turkey,мисирка
@@ -254,7 +254,7 @@ life.sweets_snacks,ice cream,сладолед
 life.sweets_snacks,cookie,колаче
 life.sweets_snacks,chips,чипс
 life.sweets_snacks,popcorn,пуканки
-life.sweets_snacks,nuts,ореви
+life.sweets_snacks,nuts,јаткасти плодови
 life.sweets_snacks,almond,бадем
 life.sweets_snacks,peanut,кикирики
 life.sweets_snacks,cashew,индиски орев
@@ -276,7 +276,7 @@ life.sweets_snacks,dessert,десерт
 life.cooking_methods,boil,вари
 life.cooking_methods,fry,пржи
 life.cooking_methods,bake,пече
-life.cooking_methods,grill,вари на скара
+life.cooking_methods,grill,пече на скара
 life.cooking_methods,steam,вари на пареа
 life.cooking_methods,roast,пече во рерна
 life.cooking_methods,stir,меша
@@ -333,7 +333,7 @@ life.personal_care,perfume,парфем
 life.personal_care,lotion,лосион
 life.personal_care,sunscreen,крема за сончање
 life.personal_care,nail clipper,ножички за нокти
-life.personal_care,tissue,хартиена марамче
+life.personal_care,tissue,хартиено марамче
 life.personal_care,deodorant,дезодоранс
 life.personal_care,hair oil,масло за коса
 life.personal_care,cotton,памук
@@ -344,7 +344,7 @@ life.personal_care,hand wash,течен сапун
 life.personal_care,bath,бањање
 life.personal_care,haircut,потстрижување
 life.personal_care,beard,брада
-life.personal_care,clean hands,миење раце
+life.personal_care,clean hands,чисти раце
 life.personal_care,hygiene,хигиена
 life.personal_care,mirror,огледало
 life.medical,medicine,лек
@@ -414,7 +414,7 @@ life.relationships,twin,близнак
 life.relationships,husband,маж
 life.relationships,wife,сопруга
 life.relationships,in-laws,сватови
-life.relationships,stranger,странец
+life.relationships,stranger,непознат човек
 life.relationships,community,заедница
 life.relationships,trust,доверба
 life.relationships,help,помош
@@ -481,7 +481,7 @@ life.kids_play,balloon,балон
 life.kids_play,crayon,воштана боица
 life.kids_play,coloring book,бојанка
 life.kids_play,story,приказна
-life.kids_play,hide and seek,криење
+life.kids_play,hide and seek,криенка
 life.kids_play,jump rope,јаже за скокање
 life.kids_play,marbles,стаклени топчиња
 life.kids_play,toy car,автомобилче
@@ -703,7 +703,7 @@ study.prepositions,from,од
 study.prepositions,to,кон
 study.prepositions,for,за
 study.prepositions,about,во врска со
-study.prepositions,before,порано од
+study.prepositions,before,пред
 study.prepositions,after,по
 study.prepositions,during,за време на
 study.prepositions,until,до
@@ -713,7 +713,7 @@ study.prepositions,towards,накај
 study.prepositions,around,околу
 study.verbs_motion,go,оди
 study.verbs_motion,come,доаѓа
-study.verbs_motion,walk,одат пешки
+study.verbs_motion,walk,оди пешки
 study.verbs_motion,run,трча
 study.verbs_motion,jump,скока
 study.verbs_motion,climb,се качува
@@ -852,7 +852,7 @@ study.language_learning,practice,вежба
 study.language_learning,lesson,час
 study.language_learning,accent,нагласок
 study.language_learning,native speaker,мајчин говорник
-study.language_learning,fluent,течно
+study.language_learning,fluent,течен
 study.language_learning,beginner,почетник
 study.language_learning,advanced,напреден
 study.language_learning,memorize,учи напамет
@@ -883,7 +883,7 @@ study.exams_study,knowledge,знаење
 study.exams_study,concentrate,се концентрира
 study.quantities,a lot,многу
 study.quantities,a little,малку
-study.quantities,many,мнозина
+study.quantities,many,многу
 study.quantities,few,неколку
 study.quantities,some,некои
 study.quantities,all,сите
@@ -1132,7 +1132,7 @@ world.buildings_places,library,библиотека
 world.buildings_places,post office,пошта
 world.buildings_places,police station,полициска станица
 world.buildings_places,fire station,противпожарна станица
-world.buildings_places,market place,пазарче
+world.buildings_places,market place,пазар
 world.buildings_places,park,парк
 world.buildings_places,museum,музеј
 world.buildings_places,stadium,стадион
@@ -1165,7 +1165,7 @@ world.vehicles,wheel,тркало
 world.vehicles,engine,мотор на возило
 world.vehicles,fuel,гориво
 world.vehicles,tire,гума
-world.vehicles,steering wheel,воланот
+world.vehicles,steering wheel,волан
 world.vehicles,seat belt,безбедносен појас
 world.vehicles,brake,сопирачка
 world.vehicles,horn,сирена
@@ -1192,7 +1192,7 @@ world.airport,visa,виза
 world.airport,baggage claim,подигање на багаж
 world.airport,take off,полетува
 world.airport,land,слетува
-world.airport,round trip,повратен билет
+world.airport,round trip,повратно патување
 world.airport,terminal,терминал
 world.hotel_tourism,hotel,хотел
 world.hotel_tourism,room,соба
@@ -1319,8 +1319,8 @@ world.directions,right,десно
 world.directions,straight,право
 world.directions,up,горе
 world.directions,down,долу
-world.directions,here,токму овде
-world.directions,there,токму таму
+world.directions,here,овде
+world.directions,there,таму
 world.directions,far,далеку
 world.directions,near,блиску
 world.directions,corner,агол
@@ -1422,21 +1422,21 @@ world.farm_pets,duck,патка
 world.farm_pets,goose,гуска
 world.farm_pets,pigeon,гулаб
 world.farm_pets,parrot,папагал
-world.farm_pets,fish pet,украсна рипка
+world.farm_pets,fish pet,риба
 world.farm_pets,hamster,хрчак
-world.farm_pets,kitten,мачиња
+world.farm_pets,kitten,маче
 world.farm_pets,puppy,кученце
 world.farm_pets,calf,теле
 world.farm_pets,lamb animal,јагне
 world.farm_pets,pet food,храна за миленичиња
 world.farm_pets,pet,миленик
 world.farm_pets,cage,кафез
-world.farm_pets,leash,каиш
+world.farm_pets,leash,поводник
 world.birds_insects,bird,птица
 world.birds_insects,eagle,орел
 world.birds_insects,owl,бувак
 world.birds_insects,sparrow,врапче
-world.birds_insects,crow,гавран
+world.birds_insects,crow,врана
 world.birds_insects,falcon,сокол
 world.birds_insects,peacock,паун
 world.birds_insects,swan,лебед
@@ -1455,7 +1455,7 @@ world.birds_insects,ladybug,бубамара
 world.birds_insects,wing,крило
 world.birds_insects,nest,гнездо
 world.birds_insects,feather,пердув
-world.birds_insects,beehive,кошница
+world.birds_insects,beehive,кошница за пчели
 world.sea_life,fish,риба
 world.sea_life,whale,кит
 world.sea_life,dolphin,делфин
@@ -1469,11 +1469,11 @@ world.sea_life,lobster,јастог
 world.sea_life,seal,фока
 world.sea_life,turtle sea,морска желка
 world.sea_life,clam,школка
-world.sea_life,seaweed,алги
+world.sea_life,seaweed,морски алги
 world.sea_life,fin,перка
 world.sea_life,scales,лушпи
 world.sea_life,gills,жабри
-world.sea_life,school of fish,јато
+world.sea_life,school of fish,јато риби
 life.body_health,skin,кожа
 life.body_health,lip,усна
 life.body_health,forehead,чело
@@ -1541,7 +1541,7 @@ study.verbs_daily,eat,јаде
 study.verbs_daily,drink,пие
 study.verbs_daily,sleep,спие
 study.verbs_daily,wake up,се буди
-study.verbs_daily,wear,се облекува
+study.verbs_daily,wear,носи
 study.verbs_daily,open,отвора
 study.verbs_daily,close,затвора
 study.verbs_daily,buy,купува
@@ -1551,7 +1551,7 @@ study.verbs_daily,visit,посетува
 study.verbs_daily,invite,поканува
 study.verbs_daily,thank,заблагодарува
 study.verbs_daily,love,сака
-study.verbs_daily,smile,се смее
+study.verbs_daily,smile,се насмевнува
 study.verbs_daily,cry,плаче
 study.verbs_daily,shout,вика гласно
 study.verbs_daily,whisper,шепоти
@@ -1605,7 +1605,7 @@ life.spices_grains,clove,каранфилче
 life.spices_grains,vinegar,оцет
 life.spices_grains,lentils,леќа
 life.spices_grains,chickpeas,наут
-life.spices_grains,oats,овесни снегулки
+life.spices_grains,oats,овес
 life.spices_grains,semolina,гриз
 life.spices_grains,yeast,квасец
 life.spices_grains,baking powder,прашок за пециво
@@ -1638,7 +1638,7 @@ life.clothing,cap,качкет
 life.clothing,raincoat,мантил за дожд
 life.clothing,gloves clothing,ракавици
 life.clothing,umbrella,чадор
-life.clothing,uniform clothing,училишна униформа
+life.clothing,uniform clothing,униформа
 home.furniture,sofa bed,разложлива софа
 home.furniture,bunk bed,кревет на кат
 home.furniture,dressing table,тоалетна маса
@@ -1717,7 +1717,7 @@ life.dairy_bakery,boiled egg,варено јајце
 life.dairy_bakery,fried egg,пржено јајце
 life.dairy_bakery,whipped cream,шлаг
 life.dairy_bakery,loaf,векна
-life.dairy_bakery,crumb,трошки
+life.dairy_bakery,crumb,трошка
 life.dairy_bakery,crust,кора
 life.meat_fish,rice and chicken,пилешко со ориз
 life.meat_fish,fish curry,риба во сос
@@ -1733,7 +1733,7 @@ life.restaurant,buffet,шведска маса
 life.restaurant,fast food,брза храна
 life.restaurant,café,кафуле
 life.restaurant,canteen,кантина
-life.restaurant,sweet dish,сладок оброк
+life.restaurant,sweet dish,слатко јадење
 life.restaurant,spicy food,лута храна
 life.restaurant,not spicy,не е лута
 life.restaurant,water please,"вода, молам"
@@ -1781,7 +1781,7 @@ life.shopping,label,етикета
 life.shopping,fresh,свеж
 life.shopping,packet,пакување
 life.shopping,weigh,мери тежина
-life.shopping,scale shop,ваган во продавница
+life.shopping,scale shop,вага во продавница
 life.shopping,try on,пробува
 life.shopping,fitting room,кабина за пробување
 life.shopping,return,враќање

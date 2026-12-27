@@ -50,14 +50,14 @@ home.house_rooms,window sill,prag dritareje
 home.tools_repair,hammer,çekiç
 home.tools_repair,screwdriver,kaçavidë
 home.tools_repair,wrench,çelës anglez
-home.tools_repair,pliers,pinca
+home.tools_repair,pliers,pincë
 home.tools_repair,saw,sharrë
 home.tools_repair,drill,trapan
 home.tools_repair,nail,gozhdë
 home.tools_repair,screw,vidë
 home.tools_repair,bolt,bulon
 home.tools_repair,nut,dado
-home.tools_repair,ladder,shkallë dore
+home.tools_repair,ladder,shkallë portative
 home.tools_repair,toolbox,kuti veglash
 home.tools_repair,tape measure,metër shiriti
 home.tools_repair,glue,ngjitës
@@ -146,7 +146,7 @@ home.doors_windows,key,çelës
 home.doors_windows,doorbell,zile
 home.doors_windows,hinge,menteshë
 home.doors_windows,gate,portë
-home.doors_windows,glass,xhami
+home.doors_windows,glass,xham
 home.doors_windows,curtain rod,shufër perdesh
 home.doors_windows,shutter,kapak dritareje
 home.doors_windows,doorway,prag
@@ -157,7 +157,7 @@ home.doors_windows,peephole,vrimë spiunimi
 home.doors_windows,latch,shul
 home.doors_windows,knock,trokitje
 home.decor_light,lamp,llambë
-home.decor_light,light bulb,ampull
+home.decor_light,light bulb,poç elektrik
 home.decor_light,chandelier,llambadar
 home.decor_light,candle,qiri
 home.decor_light,vase,vazo
@@ -307,7 +307,7 @@ life.restaurant,breakfast,mëngjes
 life.restaurant,lunch,drekë
 life.restaurant,dinner,darkë
 life.restaurant,starter,antipastë
-life.restaurant,main course,pjata kryesore
+life.restaurant,main course,pjatë kryesore
 life.restaurant,tip,bakshish
 life.restaurant,napkin,pecetë
 life.restaurant,plate,pjatë
@@ -344,7 +344,7 @@ life.personal_care,hand wash,sapun duarsh
 life.personal_care,bath,banjë
 life.personal_care,haircut,prerje flokësh
 life.personal_care,beard,mjekër
-life.personal_care,clean hands,larje duarsh
+life.personal_care,clean hands,duar të pastra
 life.personal_care,hygiene,higjienë
 life.personal_care,mirror,pasqyrë
 life.medical,medicine,ilaç
@@ -361,7 +361,7 @@ life.medical,stomachache,dhimbje stomaku
 life.medical,toothache,dhimbje dhëmbi
 life.medical,pain,dhimbje
 life.medical,wound,plagë
-life.medical,first aid,ndihma e parë
+life.medical,first aid,ndihmë e parë
 life.medical,ambulance,ambulancë
 life.medical,pharmacy,farmaci
 life.medical,nurse,infermiere
@@ -441,7 +441,7 @@ life.shopping,cheap,i lirë
 life.shopping,size,masë
 life.shopping,fit,më bën
 life.shopping,bag,çantë
-life.shopping,shopping list,lista e blerjeve
+life.shopping,shopping list,listë e blerjeve
 life.shopping,open,hapur
 life.shopping,closed,mbyllur
 life.hobbies,reading,lexim
@@ -471,7 +471,7 @@ life.hobbies,learning,të mësuarit
 life.kids_play,toy,lodër
 life.kids_play,ball,top
 life.kids_play,doll,kukull
-life.kids_play,puzzle piece,pjesë enigme
+life.kids_play,puzzle piece,pjesë pazëlli
 life.kids_play,building blocks,kuba ndërtimi
 life.kids_play,slide,rrëshqitëse
 life.kids_play,swing,lëkundëse
@@ -561,7 +561,7 @@ study.subjects,engineering,inxhinieri
 study.subjects,law,drejtësi
 study.subjects,astronomy,astronomi
 study.subjects,handwriting,shkrim dore
-study.subjects,reading,leximi
+study.subjects,reading,lexim
 study.subjects,spelling,drejtshkrim
 study.subjects,subject,lëndë
 study.math,number,numër
@@ -797,7 +797,7 @@ study.documents,copy,kopje
 study.documents,original,origjinal
 study.documents,application form,formular aplikimi
 study.documents,address,adresë
-study.documents,year of birth,viti i lindjes
+study.documents,year of birth,vit i lindjes
 study.documents,name,emër
 study.documents,page,faqe
 study.documents,folder,dosje
@@ -852,7 +852,7 @@ study.language_learning,practice,praktikë
 study.language_learning,lesson,mësim
 study.language_learning,accent,theks
 study.language_learning,native speaker,folës amtar
-study.language_learning,fluent,rrjedhshëm
+study.language_learning,fluent,i rrjedhshëm
 study.language_learning,beginner,fillestar
 study.language_learning,advanced,i avancuar
 study.language_learning,memorize,mësoj përmendësh
@@ -904,7 +904,7 @@ study.quantities,kilometer,kilometër
 study.quantities,centimeter,centimetër
 study.quantities,piece,copë
 study.quantities,bunch,tufë
-study.quantities,enough,mjaftueshëm
+study.quantities,enough,mjaft
 study.quantities,more,më shumë
 study.quantities,less,më pak
 study.calendar,day,ditë
@@ -942,7 +942,7 @@ study.calendar,second,sekondë
 study.calendar,noon,mesditë
 study.calendar,midnight,mesnatë
 study.calendar,calendar,kalendar
-study.calendar,day of the month,dita e muajit
+study.calendar,day of the month,ditë e muajit
 study.calendar,holiday,festë
 study.calendar,Ramadan,Ramazan
 study.calendar,Eid,Bajram
@@ -985,7 +985,7 @@ world.water_sea,bay,gji
 world.water_sea,harbor,port
 world.water_sea,boat,varkë
 world.water_sea,ship,anije
-world.water_sea,sail,vela
+world.water_sea,sail,velë
 world.water_sea,anchor,spirancë
 world.water_sea,lighthouse,far
 world.water_sea,shell,guaskë
@@ -1037,7 +1037,7 @@ world.plants_trees,seed,farë
 world.plants_trees,trunk,trung
 world.plants_trees,bush,shkurre
 world.plants_trees,palm tree,palmë
-world.plants_trees,olive tree,ullar
+world.plants_trees,olive tree,ulli
 world.plants_trees,oak,lis
 world.plants_trees,pine,pishë
 world.plants_trees,bamboo,bambu
@@ -1067,7 +1067,7 @@ world.farm,orchard,pemishte
 world.farm,greenhouse,serë
 world.farm,fertilizer,pleh
 world.farm,soil,dhe
-world.farm,scarecrow,trembës
+world.farm,scarecrow,dordolec
 world.farm,well water,ujë pusi
 world.farm,hay,sanë
 world.farm,sheep,dele
@@ -1097,7 +1097,7 @@ world.space,space,hapësirë
 world.space,light year,vit dritë
 world.space,crescent moon,gjysmëhënë
 world.space,full moon,hënë e plotë
-world.space,night sky,qielli i natës
+world.space,night sky,qiell i natës
 world.environment,nature,natyrë
 world.environment,environment,mjedis
 world.environment,pollution,ndotje
@@ -1117,10 +1117,10 @@ world.environment,plastic,plastikë
 world.environment,trash can,kosh mbeturinash
 world.environment,reuse,ripërdorim
 world.environment,green,jeshile
-world.environment,wildlife,jeta e egër
+world.environment,wildlife,jetë e egër
 world.environment,natural resources,burime natyrore
 world.environment,planet earth,planeti Tokë
-world.environment,temperature rise,rritja e temperaturës
+world.environment,temperature rise,rritje e temperaturës
 world.environment,garbage,plehra
 world.buildings_places,house,shtëpi
 world.buildings_places,apartment,apartament
@@ -1178,7 +1178,7 @@ world.airport,luggage,bagazh
 world.airport,suitcase,valixhe
 world.airport,passport control,kontroll pasaportash
 world.airport,customs,doganë
-world.airport,gate,dalje
+world.airport,gate,portë
 world.airport,runway,pistë
 world.airport,pilot,pilot
 world.airport,passenger,pasagjer
@@ -1189,14 +1189,14 @@ world.airport,check-in,regjistrim
 world.airport,window seat,ulëse në dritare
 world.airport,security check,kontroll sigurie
 world.airport,visa,vizë
-world.airport,baggage claim,marrja e bagazheve
+world.airport,baggage claim,marrje e bagazheve
 world.airport,take off,ngrihem në ajër
 world.airport,land,ulem
 world.airport,round trip,vajtje-ardhje
 world.airport,terminal,terminal
 world.hotel_tourism,hotel,hotel
 world.hotel_tourism,room,dhomë
-world.hotel_tourism,reception,pritje
+world.hotel_tourism,reception,recepsion
 world.hotel_tourism,reservation,rezervim
 world.hotel_tourism,key card,kartë dhome
 world.hotel_tourism,breakfast included,mëngjesi përfshihet
@@ -1209,7 +1209,7 @@ world.hotel_tourism,sightseeing,vizitë turistike
 world.hotel_tourism,camera,aparat fotografik
 world.hotel_tourism,map,hartë
 world.hotel_tourism,vacation,pushime
-world.hotel_tourism,check out,lirimi i dhomës
+world.hotel_tourism,check out,lirim i dhomës
 world.hotel_tourism,room for one,dhomë teke
 world.hotel_tourism,double room,dhomë dyshe
 world.hotel_tourism,towel service,shërbim peshqirësh
@@ -1268,7 +1268,7 @@ world.professions,artist,artist
 world.professions,scientist,shkencëtar
 world.professions,pharmacist,farmacist
 world.workplace_tools,computer desk,tavolinë kompjuteri
-world.workplace_tools,stapler,kapëse zyre
+world.workplace_tools,stapler,makinë qepëse për letra
 world.workplace_tools,scissors,gërshërë
 world.workplace_tools,ruler,vizore
 world.workplace_tools,pencil,laps
@@ -1319,8 +1319,8 @@ world.directions,right,djathtas
 world.directions,straight,drejt
 world.directions,up,lart
 world.directions,down,poshtë
-world.directions,here,pikërisht këtu
-world.directions,there,pikërisht atje
+world.directions,here,këtu
+world.directions,there,atje
 world.directions,far,larg
 world.directions,near,afër
 world.directions,corner,cep
@@ -1335,7 +1335,7 @@ world.directions,where is,ku është
 world.directions,distance,distancë
 world.directions,address,adresë
 world.directions,road sign,shenjë rruge
-world.directions,map reading,leximi i hartës
+world.directions,map reading,lexim i hartës
 world.directions,lost way,humbje rruge
 world.directions,route,itinerar
 world.shapes_sizes,round,rrumbullak
@@ -1389,7 +1389,7 @@ world.materials,ceramic,qeramikë
 world.wild_animals,lion,luan
 world.wild_animals,tiger,tigër
 world.wild_animals,elephant,elefant
-world.wild_animals,bear,ariu
+world.wild_animals,bear,ari
 world.wild_animals,wolf,ujk
 world.wild_animals,fox,dhelpër
 world.wild_animals,deer,dre
@@ -1450,7 +1450,7 @@ world.birds_insects,mosquito,mushkonjë
 world.birds_insects,spider,merimangë
 world.birds_insects,beetle,brumbull
 world.birds_insects,grasshopper,karkalec bari
-world.birds_insects,dragonfly,pilivesa
+world.birds_insects,dragonfly,pilivesë
 world.birds_insects,ladybug,mollëkuqe
 world.birds_insects,wing,krah
 world.birds_insects,nest,fole
@@ -1472,7 +1472,7 @@ world.sea_life,clam,molusk
 world.sea_life,seaweed,alga
 world.sea_life,fin,pendë peshku
 world.sea_life,scales,luspa
-world.sea_life,gills,verza
+world.sea_life,gills,velëza
 world.sea_life,school of fish,tufë peshqish
 life.body_health,skin,lëkurë
 life.body_health,lip,buzë
@@ -1489,7 +1489,7 @@ life.body_health,toe,gisht i këmbës
 life.body_health,waist,bel
 life.body_health,throat,fyt
 life.body_health,lung,mushkëri
-life.body_health,kidney,veshka
+life.body_health,kidney,veshkë
 life.body_health,spine,shtyllë kurrizore
 life.body_health,vein,venë
 life.body_health,tear,lot
@@ -1516,7 +1516,7 @@ life.relationships,crowd,turmë
 life.relationships,pair of friends,dy miq
 study.verbs_daily,give,jap
 study.verbs_daily,take,marr
-study.verbs_daily,make,krijoj
+study.verbs_daily,make,bëj
 study.verbs_daily,say,them
 study.verbs_daily,tell,rrëfej
 study.verbs_daily,sit,ulem
@@ -1638,9 +1638,9 @@ life.clothing,cap,kasketë
 life.clothing,raincoat,pelerinë shiu
 life.clothing,gloves clothing,doreza
 life.clothing,umbrella,çadër
-life.clothing,uniform clothing,uniformë shkollore
+life.clothing,uniform clothing,uniformë
 home.furniture,sofa bed,divan shtrat
-home.furniture,bunk bed,shtrat kateri
+home.furniture,bunk bed,shtrat dykatësh
 home.furniture,dressing table,tavolinë tualeti
 home.furniture,wall shelf,raft muri
 home.furniture,office chair,karrige zyre
@@ -1654,7 +1654,7 @@ home.house_rooms,terrace,tarracë
 home.house_rooms,porch,hajat
 home.house_rooms,courtyard,oborr i brendshëm
 home.house_rooms,pantry,qilar
-home.house_rooms,stairs,shkallët
+home.house_rooms,stairs,shkallë
 home.house_rooms,chimney,oxhak
 home.house_rooms,fence,gardh
 home.tools_repair,paint,bojë
@@ -1710,13 +1710,13 @@ life.dairy_bakery,naan,bukë naan
 life.dairy_bakery,roti,bukë e hollë
 life.dairy_bakery,paratha,bukë e shtresuar
 life.dairy_bakery,sandwich,sandviç
-life.dairy_bakery,pizza,pica
+life.dairy_bakery,pizza,picë
 life.dairy_bakery,cereal,drithëra
 life.dairy_bakery,omelette,omëletë
 life.dairy_bakery,boiled egg,vezë e zier
 life.dairy_bakery,fried egg,vezë syri
 life.dairy_bakery,whipped cream,krem i rrahur
-life.dairy_bakery,loaf,copë buke
+life.dairy_bakery,loaf,bukë
 life.dairy_bakery,crumb,thërrime
 life.dairy_bakery,crust,kore buke
 life.meat_fish,rice and chicken,oriz me pulë
@@ -1748,18 +1748,18 @@ life.personal_care,washing hair,larje e flokëve
 life.personal_care,trimming nails,prerje e thonjve
 life.personal_care,combing hair,krehje
 life.personal_care,ablution,abdest
-life.personal_care,bathroom mirror,pasqyra e banjës
+life.personal_care,bathroom mirror,pasqyrë banje
 life.personal_care,bath towel,peshqir banje
 life.personal_care,hair dryer,tharëse flokësh
 life.personal_care,cream,krem
-life.personal_care,henna,kna
+life.personal_care,henna,këna
 life.personal_care,kohl,surme
 life.personal_care,oil massage,masazh me vaj
 life.medical,sick,i sëmurë
 life.medical,sore throat,dhimbje fyti
 life.medical,runny nose,rrjedhje hundësh
 life.medical,sneeze,teshtij
-life.medical,dizzy,marramendje
+life.medical,dizzy,i marramendur
 life.medical,vomit,vjell
 life.medical,diarrhea,diarre
 life.medical,rash,skuqje
@@ -1769,7 +1769,7 @@ life.medical,vaccination,vaksinim
 life.medical,eye drops,pika për sy
 life.medical,cough syrup,shurup për kollë
 life.medical,painkiller,qetësues dhimbjesh
-life.medical,ointment,vajosje
+life.medical,ointment,pomadë
 life.medical,wheelchair,karrocë invalidi
 life.medical,crutches,paterica
 life.medical,health,shëndet

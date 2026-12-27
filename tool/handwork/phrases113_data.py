@@ -6,7 +6,7 @@ CODES = ['pl', 'tr', 'uk', 'cs', 'sv']
 SCRIPT = {'pl': 'Latn', 'tr': 'Latn', 'uk': 'Cyrl', 'cs': 'Latn', 'sv': 'Latn'}
 
 LANG, T = anchored(CODES, """
-what is that building called=Jak nazywa się ten budynek|O bina ne denir|Як називається та будівля|Jak se jmenuje ta budova|Vad heter den där byggnaden
+what is that building called=Jak nazywa się ten budynek|O binanın adı ne|Як називається та будівля|Jak se jmenuje ta budova|Vad heter den där byggnaden
 can I take photos here=Czy mogę tu robić zdjęcia|Burada fotoğraf çekebilir miyim|Чи можна тут фотографувати|Mohu tady fotit|Får jag ta bilder här
 is the guided tour worth it=Czy warto iść na wycieczkę z przewodnikiem|Rehberli tur buna değer mi|Чи варто йти на екскурсію з гідом|Vyplatí se prohlídka s průvodcem|Är den guidade turen värd det
 where is the best viewpoint=Gdzie jest najlepszy punkt widokowy|En iyi manzara noktası nerede|Де найкращий оглядовий майданчик|Kde je nejlepší vyhlídka|Var är den bästa utsiktspunkten
@@ -75,7 +75,7 @@ I will message you tonight=Napiszę do ciebie dziś wieczorem|Bu akşam sana yaz
 send me the address=Wyślij mi adres|Bana adresi gönder|Надішли мені адресу|Pošli mi adresu|Skicka adressen till mig
 I will let you know by message=Dam ci znać wiadomością|Sana mesajla haber vereceğim|Я повідомлю тобі в повідомленні|Dám ti vědět zprávou|Jag hör av mig med ett meddelande
 my phone battery is low=Mój telefon ma słabą baterię|Telefonumun şarjı az|Батарея телефону майже сіла|Můj telefon má slabou baterii|Min telefon har lite batteri
-the screen is frozen=Ekran się zawiesił|Ekran dondu|Екран завис|Obrazovka je zamrzlá|Skärmen har hängt sig
+the screen is frozen=Ekran się zawiesił|Ekran dondu|Екран завис|Obrazovka zamrzla|Skärmen har hängt sig
 how do I reset the password=Jak zresetować hasło|Şifreyi nasıl sıfırlarım|Як скинути пароль|Jak obnovím heslo|Hur återställer jag lösenordet
 the sound is not working=Dźwięk nie działa|Ses çalışmıyor|Звук не працює|Zvuk nefunguje|Ljudet fungerar inte
 can you restart the computer=Czy można zrestartować komputer|Bilgisayarı yeniden başlatır mısınız|Чи можна перезавантажити комп'ютер|Můžete restartovat počítač|Kan ni starta om datorn

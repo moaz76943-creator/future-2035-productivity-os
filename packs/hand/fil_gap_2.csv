@@ -37,7 +37,7 @@ life.greetings_manners,apology,اعتذار,paumanhin
 life.greetings_manners,dignity,كرامة,dangal
 life.greetings_manners,diplomacy,دبلوماسية,diplomasya
 life.greetings_manners,farewell,وداع,
-life.greetings_manners,gesture,إيماءة,kilos
+life.greetings_manners,gesture,إيماءة,senyas
 life.greetings_manners,introduction,تعريف,pagpapakilala
 life.greetings_manners,praise,مديح,papuri
 life.kids_play,cartoon,رسوم متحركة,kartun
@@ -63,14 +63,14 @@ life.produce,raspberry,توت العليق,raspberi
 life.produce,ripe,ناضج,hinog
 life.produce,tamarind,تمر هندي,sampalok
 life.produce,unripe,غير ناضج,hilaw
-life.relationships,ancestor,جد قديم,ninuno
+life.relationships,ancestor,سلف,ninuno
 life.relationships,anniversary,ذكرى سنوية,anibersaryo
 life.relationships,birthday,عيد ميلاد,kaarawan
 life.relationships,bride,عروس,nobya
 life.relationships,clan,عشيرة,angkan
 life.relationships,companion,رفيق,kasama
-life.relationships,father-in-law,حما,biyenan
-life.relationships,grandson,حفيد,apo
+life.relationships,father-in-law,حما,biyenang lalaki
+life.relationships,grandson,حفيد,apong lalaki
 life.relationships,groom,عريس,nobyo
 life.relationships,newborn,مولود جديد,
 life.relationships,stepfather,زوج الأم,amain
@@ -132,7 +132,7 @@ study.adjectives,mild,معتدل,banayad
 study.adjectives,naughty,شقي,pilyo
 study.adjectives,noble,نبيل,marangal
 study.adjectives,shiny,لامع,makintab
-study.adjectives,silly,سخيف,tanga
+study.adjectives,silly,سخيف,hangal
 study.adjectives,slender,نحيل,balingkinitan
 study.adjectives,steep,حاد الانحدار,matarik
 study.adjectives,strict,صارم,mahigpit
@@ -142,7 +142,7 @@ study.adjectives,unique,فريد,natatangi
 study.adjectives,vague,غامض,malabo
 study.adjectives,valuable,قيم,
 study.adjectives,wooden,خشبي,kahoy
-study.calendar,eve,ليلة,bisperas
+study.calendar,eve,عشية,bisperas
 study.calendar,nightfall,حلول الليل,
 study.calendar,epoch,حقبة,
 study.computing,browser,متصفح,browser

@@ -17,6 +17,10 @@ abstract final class NotificationIds {
   /// The single morning summary.
   static const morningBrief = 4;
 
+  /// The single come-back-tomorrow reminder. One id, because the return
+  /// system only ever decides on one next reminder.
+  static const dailyReturn = 5;
+
   static const _reservedBelow = 1000;
 
   static int task(String taskId) => _hash('task:$taskId');

@@ -16,7 +16,7 @@ home.furniture,coffee table,ಮಧ್ಯದ ಮೇಜು
 home.furniture,mirror,ಕನ್ನಡಿ
 home.furniture,carpet,ರತ್ನಗಂಬಳಿ
 home.furniture,curtain,ಪರದೆ
-home.furniture,cushion,ದಿಂಬು
+home.furniture,cushion,ಮೆತ್ತೆ
 home.furniture,bench,ಉದ್ದನೆಯ ಆಸನ
 home.furniture,cupboard,ಅಡುಗೆ ಮನೆಯ ಕಪಾಟು
 home.furniture,crib,ತೊಟ್ಟಿಲು
@@ -31,7 +31,7 @@ home.house_rooms,toilet,ಶೌಚಾಲಯ
 home.house_rooms,hall,ಸಭಾಂಗಣ
 home.house_rooms,balcony,ಬಾಲ್ಕನಿ
 home.house_rooms,garage,ವಾಹನ ಶೆಡ್
-home.house_rooms,attic,ಮಾಳಿಗೆ ಕೋಣೆ
+home.house_rooms,attic,ಅಟ್ಟದ ಕೋಣೆ
 home.house_rooms,basement,ನೆಲಮಾಳಿಗೆ
 home.house_rooms,roof,ಮೇಲ್ಛಾವಣಿ
 home.house_rooms,corridor,ಕಾರಿಡಾರ್
@@ -101,7 +101,7 @@ home.bedding_laundry,bed sheet,ಹಾಸಿಗೆ ಹೊದಿಕೆ
 home.bedding_laundry,mattress,ಹಾಸಿಗೆ
 home.bedding_laundry,quilt,ರಜಾಯಿ
 home.bedding_laundry,pillowcase,ದಿಂಬಿನ ಕವರ್
-home.bedding_laundry,duvet,ತೆಳುವಾದ ರಜಾಯಿ
+home.bedding_laundry,duvet,ದಪ್ಪ ರಜಾಯಿ
 home.bedding_laundry,detergent,ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ
 home.bedding_laundry,washing machine,ಬಟ್ಟೆ ಒಗೆಯುವ ಯಂತ್ರ
 home.bedding_laundry,clothesline,ಬಟ್ಟೆ ಒಣಗಿಸುವ ಹಗ್ಗ
@@ -113,7 +113,7 @@ home.bedding_laundry,fabric softener,ಬಟ್ಟೆ ಮೃದುಗೊಳಿಸ
 home.bedding_laundry,stain,ಕಲೆ
 home.bedding_laundry,dryer,ಬಟ್ಟೆ ಒಣಗಿಸುವ ಯಂತ್ರ
 home.bedding_laundry,folded clothes,ಮಡಿಚಿದ ಬಟ್ಟೆಗಳು
-home.bedding_laundry,bed cover,ಹಾಸಿಗೆ ಮುಚ್ಚಳ
+home.bedding_laundry,bed cover,ಹಾಸಿಗೆ ಮೇಲುಹೊದಿಕೆ
 home.bedding_laundry,prayer mat,ನಮಾಜ್ ಚಾಪೆ
 home.cooking_tools,pot,ಪಾತ್ರೆ
 home.cooking_tools,pan,ಬಾಣಲೆ
@@ -125,7 +125,7 @@ home.cooking_tools,whisk,ಕಡೆಗೋಲು
 home.cooking_tools,grater,ತುರಿಮಣೆ
 home.cooking_tools,colander,ಜರಡಿ
 home.cooking_tools,cutting board,ತರಕಾರಿ ಕತ್ತರಿಸುವ ಹಲಗೆ
-home.cooking_tools,rolling pin,ಚಪಾತಿ ಲಟ್ಟಣಿಗೆ
+home.cooking_tools,rolling pin,ಲಟ್ಟಣಿಗೆ
 home.cooking_tools,measuring cup,ಅಳತೆ ಕಪ್
 home.cooking_tools,pressure cooker,ಪ್ರೆಷರ್ ಕುಕ್ಕರ್
 home.cooking_tools,teapot,ಚಹಾ ಪಾತ್ರೆ
@@ -145,11 +145,11 @@ home.doors_windows,lock,ಬೀಗ
 home.doors_windows,key,ಬೀಗದ ಕೈ
 home.doors_windows,doorbell,ಬಾಗಿಲ ಗಂಟೆ
 home.doors_windows,hinge,ಕೀಲು
-home.doors_windows,gate,ಮುಖ್ಯ ಗೇಟು
+home.doors_windows,gate,ಗೇಟು
 home.doors_windows,glass,ಗಾಜು
 home.doors_windows,curtain rod,ಪರದೆ ಕೋಲು
 home.doors_windows,shutter,ಕಿಟಕಿ ರೆಕ್ಕೆ
-home.doors_windows,doorway,ಹೊಸ್ತಿಲು
+home.doors_windows,doorway,ದ್ವಾರ
 home.doors_windows,frame,ಚೌಕಟ್ಟು
 home.doors_windows,screen door,ಜಾಲರಿ ಬಾಗಿಲು
 home.doors_windows,blinds,ಕಿಟಕಿ ಪರದೆ
@@ -164,7 +164,7 @@ home.decor_light,vase,ಹೂದಾನಿ
 home.decor_light,picture frame,ಚಿತ್ರದ ಚೌಕಟ್ಟು
 home.decor_light,painting,ವರ್ಣಚಿತ್ರ
 home.decor_light,wallpaper,ಗೋಡೆ ಕಾಗದ
-home.decor_light,clock,ಗೋಡೆ ಗಡಿಯಾರ
+home.decor_light,clock,ಗಡಿಯಾರ
 home.decor_light,rug,ಚಿಕ್ಕ ರತ್ನಗಂಬಳಿ
 home.decor_light,flower pot,ಹೂವಿನ ಕುಂಡ
 home.decor_light,night light,ರಾತ್ರಿ ದೀಪ
@@ -221,7 +221,7 @@ life.dairy_bakery,fresh cheese,ತಾಜಾ ಗಿಣ್ಣು
 life.dairy_bakery,ghee,ತುಪ್ಪ
 life.dairy_bakery,cream cheese,ಕ್ರೀಮ್ ಚೀಸ್
 life.dairy_bakery,sliced bread,ಹೋಳು ಮಾಡಿದ ಬ್ರೆಡ್
-life.dairy_bakery,whole wheat bread,ಗೋಧಿ ಬ್ರೆಡ್
+life.dairy_bakery,whole wheat bread,ಪೂರ್ಣ ಗೋಧಿಯ ಬ್ರೆಡ್
 life.dairy_bakery,egg,ಮೊಟ್ಟೆ
 life.dairy_bakery,baked,ಬೇಯಿಸಿದ
 life.meat_fish,chicken,ಕೋಳಿ ಮಾಂಸ
@@ -286,7 +286,7 @@ life.cooking_methods,peel,ಸಿಪ್ಪೆ ಸುಲಿಯುವುದು
 life.cooking_methods,mix,ಮಿಶ್ರಣ ಮಾಡುವುದು
 life.cooking_methods,knead,ನಾದುವುದು
 life.cooking_methods,pour,ಸುರಿಯುವುದು
-life.cooking_methods,season,ಒಗ್ಗರಣೆ ಹಾಕುವುದು
+life.cooking_methods,season,ಮಸಾಲೆ ಹಾಕುವುದು
 life.cooking_methods,wash vegetables,ತರಕಾರಿ ತೊಳೆಯುವುದು
 life.cooking_methods,cook,ಅಡುಗೆ ಮಾಡುವುದು
 life.cooking_methods,heat,ಬಿಸಿ ಮಾಡುವುದು
@@ -296,7 +296,7 @@ life.cooking_methods,serve,ಬಡಿಸುವುದು
 life.cooking_methods,stew,ನಿಧಾನವಾಗಿ ಬೇಯಿಸುವುದು
 life.cooking_methods,sprinkle,ಚಿಮುಕಿಸುವುದು
 life.cooking_methods,cut into cubes,ಚೌಕಾಕಾರವಾಗಿ ಕತ್ತರಿಸುವುದು
-life.cooking_methods,cooked,ಬೇಯಿಸಿದ ಆಹಾರ
+life.cooking_methods,cooked,ಬೇಯಿಸಿದ
 life.restaurant,restaurant,ಉಪಾಹಾರ ಗೃಹ
 life.restaurant,menu,ಆಹಾರ ಪಟ್ಟಿ
 life.restaurant,waiter,ಬಡಿಸುವವನು
@@ -308,7 +308,7 @@ life.restaurant,lunch,ಮಧ್ಯಾಹ್ನದ ಊಟ
 life.restaurant,dinner,ರಾತ್ರಿಯ ಊಟ
 life.restaurant,starter,ಆರಂಭಿಕ ಖಾದ್ಯ
 life.restaurant,main course,ಮುಖ್ಯ ಖಾದ್ಯ
-life.restaurant,tip,ಬಹುಮಾನದ ಹಣ
+life.restaurant,tip,ಬಕ್ಷೀಸು
 life.restaurant,napkin,ನ್ಯಾಪ್ಕಿನ್
 life.restaurant,plate,ತಟ್ಟೆ
 life.restaurant,fork,ಮುಳ್ಳು ಚಮಚ
@@ -321,7 +321,7 @@ life.restaurant,delicious,ರುಚಿಕರವಾದ
 life.restaurant,hungry,ಹಸಿದ
 life.restaurant,full,ಹೊಟ್ಟೆ ತುಂಬಿದ
 life.restaurant,takeaway,ಪಾರ್ಸೆಲ್ ಊಟ
-life.restaurant,chef,ಅಡುಗೆಯವನು
+life.restaurant,chef,ಮುಖ್ಯ ಅಡುಗೆಯವನು
 life.personal_care,soap,ಸೋಪು
 life.personal_care,shampoo,ಶಾಂಪೂ
 life.personal_care,toothbrush,ಹಲ್ಲುಜ್ಜುವ ಬ್ರಷ್
@@ -346,7 +346,7 @@ life.personal_care,haircut,ಕೂದಲು ಕತ್ತರಿಸುವುದು
 life.personal_care,beard,ಗಡ್ಡ
 life.personal_care,clean hands,ಸ್ವಚ್ಛ ಕೈಗಳು
 life.personal_care,hygiene,ನೈರ್ಮಲ್ಯ
-life.personal_care,mirror,ಸ್ನಾನದ ಕೋಣೆಯ ಕನ್ನಡಿ
+life.personal_care,mirror,ಕನ್ನಡಿ
 life.medical,medicine,ಔಷಧ
 life.medical,tablet,ಮಾತ್ರೆ
 life.medical,syrup,ಔಷಧ ಸಿರಪ್
@@ -386,7 +386,7 @@ life.personality,calm,ಶಾಂತ
 life.personality,curious,ಕುತೂಹಲಿ
 life.personality,careful,ಎಚ್ಚರಿಕೆಯುಳ್ಳ
 life.personality,creative,ಸೃಜನಶೀಲ
-life.personality,modest,ಸರಳ ಸ್ವಭಾವದ
+life.personality,modest,ವಿನಮ್ರ
 life.personality,trustworthy,ನಂಬಿಕಸ್ಥ
 life.personality,friendly,ಸ್ನೇಹಪರ
 life.personality,determined,ದೃಢ ನಿರ್ಧಾರದ
@@ -410,7 +410,7 @@ life.relationships,grandfather,ತಾತ
 life.relationships,grandmother,ಅಜ್ಜಿ
 life.relationships,nephew,ಸೋದರಳಿಯ
 life.relationships,niece,ಸೋದರ ಸೊಸೆ
-life.relationships,twin,ಅವಳಿ ಮಕ್ಕಳು
+life.relationships,twin,ಅವಳಿ
 life.relationships,husband,ಗಂಡ
 life.relationships,wife,ಹೆಂಡತಿ
 life.relationships,in-laws,ಅತ್ತೆ ಮಾವಂದಿರು
@@ -421,7 +421,7 @@ life.relationships,help,ಸಹಾಯ
 life.relationships,visit,ಭೇಟಿ
 life.relationships,promise,ಭರವಸೆ
 life.shopping,shop,ಅಂಗಡಿ
-life.shopping,market,ಸಂತೆ
+life.shopping,market,ಮಾರುಕಟ್ಟೆ
 life.shopping,supermarket,ಸೂಪರ್ ಮಾರ್ಕೆಟ್
 life.shopping,price,ಬೆಲೆ
 life.shopping,discount,ರಿಯಾಯಿತಿ
@@ -435,7 +435,7 @@ life.shopping,seller,ಮಾರಾಟಗಾರ
 life.shopping,buy,ಖರೀದಿಸುವುದು
 life.shopping,sell,ಮಾರುವುದು
 life.shopping,pay,ಹಣ ಪಾವತಿಸುವುದು
-life.shopping,change,ಉಳಿದ ಚಿಲ್ಲರೆ
+life.shopping,change,ಬಾಕಿ ಹಣ
 life.shopping,expensive,ದುಬಾರಿ
 life.shopping,cheap,ಅಗ್ಗದ
 life.shopping,size,ಅಳತೆ
@@ -526,9 +526,9 @@ life.senses,hear,ಕೇಳುವುದು
 life.senses,feel,ಅನುಭವಿಸುವುದು
 life.senses,loud noise,ಜೋರಾದ ಶಬ್ದ
 life.senses,silence,ಮೌನ
-life.senses,sweet taste,ಸಿಹಿ ರುಚಿಯ
+life.senses,sweet taste,ಸಿಹಿ ರುಚಿ
 life.senses,bitter,ಕಹಿ
-life.senses,salty,ಉಪ್ಪು ರುಚಿ
+life.senses,salty,ಉಪ್ಪಾದ
 life.senses,sour taste,ಹುಳಿ ರುಚಿ
 life.senses,soft,ಮೃದುವಾದ
 life.senses,rough,ಒರಟಾದ
@@ -536,10 +536,10 @@ life.senses,smooth,ನಯವಾದ
 life.senses,hot,ಬಿಸಿ
 life.senses,cold,ತಂಪು
 life.senses,fragrant,ಸುವಾಸನೆಯ
-life.senses,bright light,ಕಣ್ಣು ಕುಕ್ಕುವ ಬೆಳಕು
+life.senses,bright light,ಪ್ರಕಾಶಮಾನವಾದ ಬೆಳಕು
 life.senses,sound,ಧ್ವನಿ
 life.senses,color,ಬಣ್ಣ
-life.senses,blurry,ಮಸುಕಾದ ದೃಷ್ಟಿ
+life.senses,blurry,ಮಸುಕಾದ
 study.subjects,mathematics,ಗಣಿತ
 study.subjects,science,ವಿಜ್ಞಾನ
 study.subjects,physics,ಭೌತಶಾಸ್ತ್ರ
@@ -556,12 +556,12 @@ study.subjects,computer science,ಗಣಕ ವಿಜ್ಞಾನ
 study.subjects,economics,ಅರ್ಥಶಾಸ್ತ್ರ
 study.subjects,philosophy,ತತ್ತ್ವಶಾಸ್ತ್ರ
 study.subjects,psychology,ಮನಶ್ಶಾಸ್ತ್ರ
-study.subjects,medicine,ವೈದ್ಯಕೀಯ
+study.subjects,medicine,ವೈದ್ಯಶಾಸ್ತ್ರ
 study.subjects,engineering,ಎಂಜಿನಿಯರಿಂಗ್
 study.subjects,law,ಕಾನೂನು
 study.subjects,astronomy,ಖಗೋಳಶಾಸ್ತ್ರ
-study.subjects,handwriting,ಕೈಬರಹ ಅಭ್ಯಾಸ
-study.subjects,reading,ಓದುವ ತರಗತಿ
+study.subjects,handwriting,ಕೈಬರಹ
+study.subjects,reading,ಓದುವಿಕೆ
 study.subjects,spelling,ಕಾಗುಣಿತ
 study.subjects,subject,ವಿಷಯ
 study.math,number,ಸಂಖ್ಯೆ
@@ -644,7 +644,7 @@ study.phone_comm,phone number,ಫೋನ್ ಸಂಖ್ಯೆ
 study.phone_comm,signal,ಸಂಕೇತ
 study.phone_comm,voicemail,ವಾಯ್ಸ್ ಮೇಲ್
 study.phone_comm,video call,ವೀಡಿಯೊ ಕರೆ
-study.phone_comm,ring,ಗಂಟೆ ಬಾರಿಸುವುದು
+study.phone_comm,ring,ಫೋನ್ ರಿಂಗಾಗುವುದು
 study.phone_comm,answer the phone,ಕರೆ ಸ್ವೀಕರಿಸುವುದು
 study.phone_comm,hang up,ಕರೆ ಕಡಿತಗೊಳಿಸುವುದು
 study.phone_comm,busy line,ಬ್ಯುಸಿ ಲೈನ್
@@ -678,7 +678,7 @@ study.adverbs,carefully,ಎಚ್ಚರಿಕೆಯಿಂದ
 study.adverbs,well,ಚೆನ್ನಾಗಿ
 study.adverbs,very,ತುಂಬಾ
 study.adverbs,too,ಅತಿಯಾಗಿ
-study.adverbs,almost,ಸುಮಾರು
+study.adverbs,almost,ಬಹುತೇಕ
 study.adverbs,only,ಮಾತ್ರ
 study.adverbs,here,ಇಲ್ಲಿ
 study.adverbs,there,ಅಲ್ಲಿ
@@ -700,7 +700,7 @@ study.prepositions,outside,ಹೊರಗೆ
 study.prepositions,with,ಜೊತೆಗೆ
 study.prepositions,without,ಇಲ್ಲದೆ
 study.prepositions,from,ಇಂದ
-study.prepositions,to,ವರೆಗೆ
+study.prepositions,to,ಗೆ
 study.prepositions,for,ಗೋಸ್ಕರ
 study.prepositions,about,ಬಗ್ಗೆ
 study.prepositions,before,ಮೊದಲು
@@ -744,11 +744,11 @@ study.verbs_mind,forget,ಮರೆಯುವುದು
 study.verbs_mind,believe,ನಂಬುವುದು
 study.verbs_mind,decide,ನಿರ್ಧರಿಸುವುದು
 study.verbs_mind,imagine,ಕಲ್ಪಿಸಿಕೊಳ್ಳುವುದು
-study.verbs_mind,learn,ಅಭ್ಯಾಸ ಮಾಡುವುದು
+study.verbs_mind,learn,ಕಲಿಯುವುದು
 study.verbs_mind,wonder,ಆಶ್ಚರ್ಯಪಡುವುದು
 study.verbs_mind,guess,ಊಹಿಸುವುದು
 study.verbs_mind,doubt,ಸಂಶಯಿಸುವುದು
-study.verbs_mind,hope,ನಿರೀಕ್ಷಿಸುವುದು
+study.verbs_mind,hope,ಆಶಿಸುವುದು
 study.verbs_mind,want,ಬಯಸುವುದು
 study.verbs_mind,need,ಅಗತ್ಯವಿರುವುದು
 study.verbs_mind,like,ಇಷ್ಟಪಡುವುದು
@@ -773,7 +773,7 @@ study.business,meeting room,ಸಭಾ ಕೊಠಡಿ
 study.business,project,ಯೋಜನೆ
 study.business,deadline,ಅಂತಿಮ ದಿನಾಂಕ
 study.business,budget,ಆಯವ್ಯಯ
-study.business,client,ಕಕ್ಷಿದಾರ
+study.business,client,ಗ್ರಾಹಕ
 study.business,partner,ಪಾಲುದಾರ
 study.business,market,ಮಾರುಕಟ್ಟೆ
 study.business,product,ಉತ್ಪನ್ನ
@@ -813,7 +813,7 @@ study.media_news,newspaper,ದಿನಪತ್ರಿಕೆ
 study.media_news,magazine,ನಿಯತಕಾಲಿಕೆ
 study.media_news,radio,ಆಕಾಶವಾಣಿ
 study.media_news,television channel,ದೂರದರ್ಶನ ವಾಹಿನಿ
-study.media_news,headline,ಮುಖ್ಯ ಸುದ್ದಿ
+study.media_news,headline,ಶೀರ್ಷಿಕೆ
 study.media_news,article,ಲೇಖನ
 study.media_news,report,ಸುದ್ದಿ ವರದಿ
 study.media_news,journalist,ಪತ್ರಕರ್ತ
@@ -1082,7 +1082,7 @@ world.space,earth,ಭೂಮಿ
 world.space,Mars,ಮಂಗಳ ಗ್ರಹ
 world.space,Jupiter,ಗುರು ಗ್ರಹ
 world.space,Saturn,ಶನಿ ಗ್ರಹ
-world.space,galaxy,ಕ್ಷೀರಪಥ
+world.space,galaxy,ನಕ್ಷತ್ರಪುಂಜ
 world.space,sky,ಆಕಾಶ
 world.space,cloud,ಮೋಡ
 world.space,comet,ಧೂಮಕೇತು
@@ -1101,9 +1101,9 @@ world.space,night sky,ರಾತ್ರಿ ಆಕಾಶ
 world.environment,nature,ಪ್ರಕೃತಿ
 world.environment,environment,ಪರಿಸರ
 world.environment,pollution,ಮಾಲಿನ್ಯ
-world.environment,recycling,ಮರುಬಳಕೆ ಚಕ್ರ
+world.environment,recycling,ಮರುಚಕ್ರೀಕರಣ
 world.environment,waste,ತ್ಯಾಜ್ಯ
-world.environment,climate,ಹವಾಮಾನ ಪರಿಸ್ಥಿತಿ
+world.environment,climate,ವಾಯುಗುಣ
 world.environment,energy saving,ಶಕ್ತಿ ಉಳಿತಾಯ
 world.environment,solar energy,ಸೌರಶಕ್ತಿ
 world.environment,wind energy,ಪವನ ಶಕ್ತಿ
@@ -1243,12 +1243,12 @@ world.sports_fitness,sweat,ಬೆವರು
 world.sports_fitness,warm up,ದೇಹ ಸಿದ್ಧಗೊಳಿಸುವಿಕೆ
 world.sports_fitness,fit,ಸದೃಢ
 world.professions,doctor,ವೈದ್ಯ
-world.professions,teacher,ಶಿಕ್ಷಕ ವೃತ್ತಿ
+world.professions,teacher,ಶಿಕ್ಷಕ
 world.professions,engineer,ಎಂಜಿನಿಯರ್
 world.professions,farmer,ಕೃಷಿಕ
 world.professions,driver,ಚಾಲಕ
 world.professions,pilot,ವಿಮಾನ ಚಾಲಕ
-world.professions,nurse,ದಾದಿ ವೃತ್ತಿ
+world.professions,nurse,ದಾದಿ
 world.professions,lawyer,ವಕೀಲ
 world.professions,judge,ನ್ಯಾಯಾಧೀಶ
 world.professions,police officer,ಪೊಲೀಸ್ ಅಧಿಕಾರಿ
@@ -1266,7 +1266,7 @@ world.professions,programmer,ಪ್ರೋಗ್ರಾಮರ್
 world.professions,writer,ಲೇಖಕ
 world.professions,artist,ಕಲಾವಿದ
 world.professions,scientist,ವಿಜ್ಞಾನಿ
-world.professions,pharmacist,ಔಷಧ ಮಾರಾಟಗಾರ
+world.professions,pharmacist,ಔಷಧ ತಜ್ಞ
 world.workplace_tools,computer desk,ಗಣಕ ಮೇಜು
 world.workplace_tools,stapler,ಸ್ಟೇಪ್ಲರ್
 world.workplace_tools,scissors,ಕತ್ತರಿ
@@ -1333,7 +1333,7 @@ world.directions,beside,ಪಕ್ಕ
 world.directions,middle,ಮಧ್ಯ
 world.directions,where is,ಎಲ್ಲಿದೆ
 world.directions,distance,ಅಂತರ
-world.directions,address,ನೆಲೆ
+world.directions,address,ವಿಳಾಸ
 world.directions,road sign,ರಸ್ತೆ ಸೂಚಕ
 world.directions,map reading,ನಕ್ಷೆ ಓದುವುದು
 world.directions,lost way,ದಾರಿ ತಪ್ಪುವುದು
@@ -1361,7 +1361,7 @@ world.shapes_sizes,striped,ಪಟ್ಟೆಯುಳ್ಳ
 world.shapes_sizes,dotted,ಚುಕ್ಕೆಯುಳ್ಳ
 world.shapes_sizes,size,ಗಾತ್ರ
 world.shapes_sizes,shape,ಆಕಾರ
-world.shapes_sizes,corner point,ತುದಿ
+world.shapes_sizes,corner point,ಮೂಲೆಯ ಬಿಂದು
 world.materials,wood,ಮರದ ಸಾಮಗ್ರಿ
 world.materials,metal,ಲೋಹ
 world.materials,iron metal,ಕಬ್ಬಿಣ
@@ -1408,7 +1408,7 @@ world.wild_animals,squirrel,ಅಳಿಲು
 world.wild_animals,jackal,
 world.wild_animals,kangaroo,ಕಾಂಗರೂ
 world.wild_animals,panda,ಪಾಂಡಾ
-world.wild_animals,gazelle,ಕೃಷ್ಣಮೃಗ
+world.wild_animals,gazelle,ಚಿಗರಿ
 world.farm_pets,cat,ಬೆಕ್ಕು
 world.farm_pets,dog,ನಾಯಿ
 world.farm_pets,horse,ಕುದುರೆ
@@ -1419,7 +1419,7 @@ world.farm_pets,goat farm,ಸಾಕು ಮೇಕೆ
 world.farm_pets,sheep farm,ಸಾಕು ಕುರಿ
 world.farm_pets,rooster,ಹುಂಜ
 world.farm_pets,duck,ಬಾತುಕೋಳಿ
-world.farm_pets,goose,ಹಂಸ
+world.farm_pets,goose,ಹೆಬ್ಬಾತು
 world.farm_pets,pigeon,ಪಾರಿವಾಳ
 world.farm_pets,parrot,ಗಿಳಿ
 world.farm_pets,fish pet,ಸಾಕು ಮೀನು
@@ -1437,7 +1437,7 @@ world.birds_insects,eagle,ಹದ್ದು
 world.birds_insects,owl,ಗೂಬೆ
 world.birds_insects,sparrow,ಗುಬ್ಬಚ್ಚಿ
 world.birds_insects,crow,ಕಾಗೆ
-world.birds_insects,falcon,ಗಿಡುಗ
+world.birds_insects,falcon,ಡೇಗೆ
 world.birds_insects,peacock,ನವಿಲು
 world.birds_insects,swan,ರಾಜಹಂಸ
 world.birds_insects,ostrich,ಆಸ್ಟ್ರಿಚ್
@@ -1448,7 +1448,7 @@ world.birds_insects,ant,ಇರುವೆ
 world.birds_insects,fly,ನೊಣ
 world.birds_insects,mosquito,ಸೊಳ್ಳೆ
 world.birds_insects,spider,ಜೇಡ
-world.birds_insects,beetle,ದುಂಬಿ
+world.birds_insects,beetle,ಜೀರುಂಡೆ
 world.birds_insects,grasshopper,ಮಿಡತೆ
 world.birds_insects,dragonfly,
 world.birds_insects,ladybug,ಲೇಡಿಬಗ್
@@ -1490,10 +1490,10 @@ life.body_health,waist,ಸೊಂಟ
 life.body_health,throat,ಗಂಟಲು
 life.body_health,lung,ಶ್ವಾಸಕೋಶ
 life.body_health,kidney,ಮೂತ್ರಪಿಂಡ
-life.body_health,spine,ಬೆನ್ನುಹುರಿ
-life.body_health,vein,ನರ
+life.body_health,spine,ಬೆನ್ನುಮೂಳೆ
+life.body_health,vein,ಅಭಿಧಮನಿ
 life.body_health,tear,ಕಣ್ಣೀರು
-life.body_health,voice,ಸ್ವರ
+life.body_health,voice,ಧ್ವನಿ
 life.relationships,man,ಪುರುಷ
 life.relationships,woman,ಮಹಿಳೆ
 life.relationships,boy,ಹುಡುಗ
@@ -1589,12 +1589,12 @@ life.produce,okra,ಬೆಂಡೆಕಾಯಿ
 life.produce,radish,ಮೂಲಂಗಿ
 life.produce,beetroot,ಬೀಟ್‌ರೂಟ್
 life.produce,pumpkin,ಕುಂಬಳಕಾಯಿ
-life.produce,lettuce,ಸೊಪ್ಪು
+life.produce,lettuce,ಲೆಟಿಸ್ ಸೊಪ್ಪು
 life.produce,coriander,ಕೊತ್ತಂಬರಿ
 life.produce,parsley,ಪಾರ್ಸ್ಲಿ
 life.produce,mint,ಪುದೀನ
 life.produce,green chili,ಹಸಿರು ಮೆಣಸಿನಕಾಯಿ
-life.spices_grains,oil,ಅಡುಗೆ ಎಣ್ಣೆ
+life.spices_grains,oil,ಎಣ್ಣೆ
 life.spices_grains,salt,ಉಪ್ಪು
 life.spices_grains,black pepper,ಕರಿಮೆಣಸು
 life.spices_grains,cumin,ಜೀರಿಗೆ
@@ -1613,7 +1613,7 @@ life.spices_grains,sesame,ಎಳ್ಳು
 life.spices_grains,saffron spice,ಕೇಸರಿ
 life.spices_grains,ginger root,ಶುಂಠಿ
 life.spices_grains,garlic clove,ಬೆಳ್ಳುಳ್ಳಿ ಎಸಳು
-life.spices_grains,cooking oil,ಸಂಸ್ಕರಿಸಿದ ಎಣ್ಣೆ
+life.spices_grains,cooking oil,ಅಡುಗೆ ಎಣ್ಣೆ
 life.clothing,shirt,ಅಂಗಿ
 life.clothing,trousers,ಪ್ಯಾಂಟ್
 life.clothing,dress,ಉಡುಗೆ
@@ -1716,7 +1716,7 @@ life.dairy_bakery,omelette,ಆಮ್ಲೆಟ್
 life.dairy_bakery,boiled egg,ಬೇಯಿಸಿದ ಮೊಟ್ಟೆ
 life.dairy_bakery,fried egg,ಕರಿದ ಮೊಟ್ಟೆ
 life.dairy_bakery,whipped cream,ಗಿಂಜಿದ ಕೆನೆ
-life.dairy_bakery,loaf,ರೊಟ್ಟಿ ಹೋಳು
+life.dairy_bakery,loaf,ಪೂರ್ಣ ರೊಟ್ಟಿ
 life.dairy_bakery,crumb,ರೊಟ್ಟಿ ಚೂರು
 life.dairy_bakery,crust,ರೊಟ್ಟಿಯ ಹೊರಪದರ
 life.meat_fish,rice and chicken,ಅನ್ನ ಮತ್ತು ಕೋಳಿ
@@ -1773,12 +1773,12 @@ life.medical,ointment,ಮುಲಾಮು
 life.medical,wheelchair,ಗಾಲಿಕುರ್ಚಿ
 life.medical,crutches,ಊರುಗೋಲು
 life.medical,health,ಆರೋಗ್ಯ
-life.medical,rest,ವಿರಾಮ
+life.medical,rest,ವಿಶ್ರಾಂತಿ
 life.shopping,bargain,ಚೌಕಾಸಿ ಮಾಡುವುದು
 life.shopping,sale,ಮಾರಾಟ ರಿಯಾಯಿತಿ
 life.shopping,brand,ಬ್ರಾಂಡ್
 life.shopping,label,ಲೇಬಲ್
-life.shopping,fresh,ಹೊಚ್ಚ ಹೊಸ
+life.shopping,fresh,ತಾಜಾ
 life.shopping,packet,ಪೊಟ್ಟಣ
 life.shopping,weigh,ತೂಕ ಮಾಡುವುದು
 life.shopping,scale shop,ಅಂಗಡಿಯ ತಕ್ಕಡಿ

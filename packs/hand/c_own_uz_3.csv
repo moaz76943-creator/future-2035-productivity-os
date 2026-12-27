@@ -71,7 +71,7 @@ study.verbs_daily,locate,يحدد موقع,joylashtirmoq
 study.verbs_daily,maintain,يصون,
 study.verbs_daily,manage,يدير,uddalamoq
 study.verbs_daily,mend,يرقّع,
-study.verbs_daily,mention,يذكر,eslamoq
+study.verbs_daily,mention,يذكر,tilga olmoq
 study.verbs_daily,mourn,حزن على,
 study.verbs_daily,mumble,يتمتم,ming'irlamoq
 study.verbs_daily,observe,يلاحظ,kuzatmoq
@@ -119,13 +119,13 @@ study.verbs_mind,remind,يذكر,eslatmoq
 study.verbs_mind,solve,يحل,yechmoq
 study.verbs_mind,suspect,يشك,
 study.verbs_motion,sprint,عدا بسرعة,
-world.birds_insects,gnat,بعوضة صغيرة,
-world.birds_insects,raven,غراب,
+world.birds_insects,gnat,برغشة,
+world.birds_insects,raven,غداف,
 world.birds_insects,slug,بزاقة,shilliqqurt
 world.birds_insects,stork,لقلق,laylak
 world.birds_insects,swallow,سنونو,qaldirg'och
 world.birds_insects,termite,نمل أبيض,termit
-world.birds_insects,woodpecker,نقار الخشب,o'ymakor
+world.birds_insects,woodpecker,نقار الخشب,qizilishton
 world.birds_insects,worm,دودة,qurt
 world.city_directions,pedestrian,مشاة,piyoda
 world.city_directions,suburb,ضاحية,chekka
@@ -168,10 +168,10 @@ world.water_sea,current,تيار مائي,oqim
 world.water_sea,foam,رغوة,ko'pik
 world.wild_animals,bison,بيسون,bizon
 world.wild_animals,cheetah,فهد,gepard
-world.wild_animals,moose,أيل,
+world.wild_animals,moose,أيل ضخم,
 world.wild_animals,panther,فهد أسود,
 world.wild_animals,weasel,ابن عرس,
 world.workplace_tools,shift,مناوبة,smena
 world.workplace_tools,supervisor,مشرف,nazoratchi
 world.workplace_tools,teamwork,عمل جماعي,hamkorlik
-study.computing,paste,لصق,xamir
+study.computing,paste,لصق,qoʻyish

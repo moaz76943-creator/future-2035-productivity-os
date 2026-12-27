@@ -4,7 +4,7 @@ study.polite_phrases,yours sincerely,,,올림,此致敬礼,
 study.prepositions,according to,,〜によると,~에 따르면,根据,根據
 study.prepositions,against,,〜に反対して,~에 반대하여,,
 study.prepositions,along,,〜に沿って,~을 따라,沿着,沿著
-study.prepositions,because of,,〜のせいで,~때문에,因为,
+study.prepositions,because of,,〜が原因で,~때문에,因为,
 study.prepositions,beyond,,〜の向こうに,~너머에,超出,超出
 study.prepositions,by means of,,〜によって,~을 통해,通过,透過
 study.prepositions,despite,,〜にもかかわらず,~에도 불구하고,,
@@ -14,7 +14,7 @@ study.prepositions,instead of,,〜の代わりに,~ 대신에,代替,代替
 study.prepositions,into,,〜の中へ,~ 안으로,,
 study.prepositions,over,,〜の上に,~ 위에,,
 study.prepositions,since,,〜以来,~ 이후로,,
-study.quantities,couple,,カップル,커플,,
+study.quantities,couple,,一組,한 쌍,,
 study.quantities,every,,すべての,모든,,每一個
 study.quantities,gallon,,ガロン,갤런,加仑,加侖
 study.quantities,hectare,,ヘクタール,헥타르,公顷,公頃
@@ -101,7 +101,7 @@ world.airport,seat belt sign,,シートベルト着用サイン,안전벨트 착
 world.birds_insects,cricket insect,,コオロギ,귀뚜라미,蟋蟀,蟋蟀
 world.birds_insects,lice,,シラミ,이,虱子,蝨子
 world.buildings_places,beauty salon,,美容院,미용실,美容院,美容院
-world.buildings_places,cottage,,小さな田舎家,작은 시골집,小木屋,小木屋
+world.buildings_places,cottage,,小さな田舎家,작은 시골집,乡间小屋,鄉間小屋
 world.buildings_places,dome,,ドーム,돔,圆顶,圓頂
 world.buildings_places,escalator,,エスカレーター,에스컬레이터,自动扶梯,手扶梯
 world.buildings_places,fort,,砦,요새,堡垒,堡壘
@@ -131,7 +131,7 @@ world.farm,farm land,,農地,농지,农田,
 world.farm,farmhouse,,,농가,农舍,農舍
 world.farm,organic farming,,有機農業,유기농업,有机农业,
 world.farm,pesticide,,農薬,농약,农药,
-world.farm,plough,,鋤,,,
+world.farm,plough,,犁,,,
 world.farm,poultry farm,,養鶏場,양계장,养鸡场,
 world.farm,rural,,田舎の,시골의,乡村的,
 world.farm,sickle,,鎌,낫,镰刀,
@@ -201,7 +201,7 @@ world.nature_weather,season change,,季節の変わり目,환절기,季节更替
 world.nature_weather,temperature degree,,,,,
 world.plants_trees,forest tree,,森の木,숲의 나무,森林里的树,森林裡的樹
 world.plants_trees,neem tree,,ニームの木,님나무,印楝树,印楝樹
-world.plants_trees,peepal,,インドボダイジュ,보리수,菩提树,菩提樹
+world.plants_trees,peepal,,インドボダイジュ,인도보리수,菩提树,菩提樹
 world.plants_trees,yarrow,,ノコギリソウ,서양톱풀,蓍草,蓍草
 world.professions,cashier job,,レジ係の仕事,계산원 일,收银员工作,收銀員工作
 world.professions,principal teacher,,校長先生,교장 선생님,,

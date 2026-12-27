@@ -2,7 +2,7 @@ branch,en,ar,hu,fi,id,vi,hi,th,fa,ur,bn,ms
 study.verbs_daily,afford,,megengedhetni magának,olla varaa,mampu membeli,đủ khả năng,खर्च उठा सकना,มีกำลังซื้อ,توانایی پرداخت داشتن,استطاعت رکھنا,সামর্থ্য থাকা,mampu membeli
 world.common_01,air,,levegő,ilma,udara,,,อากาศ,,,,udara
 world.common_01,alloy,,ötvözet,seos,paduan logam,hợp kim,मिश्रधातु,โลหะผสม,آلیاژ,مرکب دھات,সংকর ধাতু,aloi
-world.wild_animals,antler,,agancs,sarvi,tanduk rusa,gạc hươu,हिरण का सींग,เขากวาง,شاخ گوزن,ہرن کا سینگ,হরিণের শিং,tanduk rusa
+world.wild_animals,antler,,agancs,sarvi,tanduk rusa,gạc hươu,शाखाओं वाला सींग,เขากวาง,شاخ گوزن,ہرن کا سینگ,হরিণের শিং,tanduk rusa
 study.verbs_motion,approach,,megközelíteni,lähestyä,mendekati,tiến lại gần,पास आना,เข้าใกล้,نزدیک شدن,قریب آنا,কাছে আসা,menghampiri
 world.sea_life,aquarium,,,akvaario,akuarium,bể cá,,ตู้ปลา,آکواریوم,ایکویریم,অ্যাকুয়ারিয়াম,akuarium
 world.geography,archipelago,,szigetvilág,saaristo,kepulauan,quần đảo,द्वीपसमूह,หมู่เกาะ,مجمع‌الجزایر,جزائر کا مجموعہ,দ্বীপপুঞ্জ,kepulauan
@@ -19,7 +19,7 @@ world.professions,blacksmith,,kovács,seppä,pandai besi,thợ rèn,लोहा
 world.sports_fitness,bowling,,bowling,keilailu,,bowling,बॉलिंग,โบว์ลิ่ง,بولینگ,بولنگ,বোলিং,boling
 world.plants_trees,bud,,rügy,silmu,kuncup,nụ,कली,ตาดอก,غنچه,کلی,কুঁড়ি,putik
 phrases.office,can you review my draft,,átnéznéd a vázlatomat,voitko tarkistaa luonnokseni,bisakah kamu meninjau draf saya,bạn xem lại bản nháp của tôi được không,क्या आप मेरा मसौदा देख सकते हैं,ช่วยตรวจร่างของฉันได้ไหม,می‌توانید پیش‌نویس من را بررسی کنید,کیا آپ میرا مسودہ دیکھ سکتے ہیں,আপনি কি আমার খসড়াটি দেখতে পারবেন,bolehkah anda menyemak draf saya
-world.vehicles,caravan,,karaván,karavaani,kafilah,đoàn lữ hành,काफ़िला,กองคาราวาน,کاروان,قافلہ,কাফেলা,kafilah
+world.vehicles,caravan,,karaván,asuntovaunu,karavan,xe moóc nhà ở,कैरावैन,พาหนะสำหรับพักอาศัย,کاروان,سفری ٹریلر,কাফেলা,karavan
 world.vehicles,carriage,,hintó,hevosvaunut,kereta kuda,xe ngựa,बग्घी,รถม้า,کالسکه,بگھی,ঘোড়ার গাড়ি,kereta kuda
 study.verbs_motion,cast,,,,melempar,,,,,,,
 world.common_01,cause,,ok,syy,sebab,nguyên nhân,कारण,สาเหตุ,علت,وجہ,,sebab
@@ -27,7 +27,7 @@ world.geography,cavern,,,,gua besar,hang động lớn,विशाल गुफ
 world.professions,chemist,,vegyész,kemisti,ahli kimia,nhà hóa học,रसायनज्ञ,นักเคมี,شیمی‌دان,ماہر کیمیا,রসায়নবিদ,ahli kimia
 world.common_01,children,,gyerekek,lapset,anak-anak,,बच्चे,เด็ก ๆ,کودکان,بچے,শিশুরা,
 world.plants_trees,clover,,here,apila,semanggi,cỏ ba lá,तिपतिया घास,โคลเวอร์,شبدر,برسیم,ক্লোভার,
-study.verbs_daily,coax,,,suostutella,membujuk,dỗ dành,फुसलाना,โน้มน้าว,ترغیب کردن,پھسلانا,,memujuk
+study.verbs_daily,coax,,,suostutella,membujuk,dỗ dành,फुसलाना,โน้มน้าว,ترغیب کردن,بہلا کر منانا,,memujuk
 world.professions,cobbler,,cipész,suutari,tukang sepatu,thợ đóng giày,मोची,ช่างซ่อมรองเท้า,کفاش,موچی,মুচি,tukang kasut
 world.wild_animals,cobra,,kobra,kobra,kobra,rắn hổ mang,नाग,งูเห่า,کبرا,ناگ,কেউটে সাপ,ular tedung
 world.farm_animals,colt,,csikó,varsa,anak kuda jantan,ngựa con đực,,ลูกม้าตัวผู้,کره اسب,گھوڑے کا بچہ,ঘোড়ার বাচ্চা,anak kuda jantan
@@ -35,10 +35,10 @@ phrases.meeting,could you repeat the question,,megismételnéd a kérdést,voisi
 world.geography,cove,,kis öböl,pieni lahti,teluk kecil,vịnh nhỏ,छोटी खाड़ी,อ่าวเล็ก,خلیج کوچک,چھوٹی خلیج,ছোট উপসাগর,teluk kecil
 world.geography,crater,,kráter,kraatteri,kawah,miệng núi lửa,ज्वालामुखी का मुहाना,ปากปล่อง,دهانه آتشفشان,دہانہ,আগ্নেয়গিরির মুখ,kawah
 world.common_01,crazy,,őrült,hullu,gila,điên,पागल,บ้า,دیوانه,پاگل,পাগল,gila
-world.geography,creek,,,,anak sungai,con lạch,नाला,,,,,
+world.geography,creek,,,,anak sungai,con lạch,छोटी धारा,,,,,
 study.verbs_motion,creep,,kúszni,ryömiä,merayap,,,,,,,merayap
-study.verbs_motion,cringe,,,,,co rúm lại,सिकुड़ना,,,سکڑنا,কুঁকড়ে যাওয়া,
-study.verbs_motion,crouch,,guggolni,kyykistyä,berjongkok,cúi người,दुबकना,ย่อตัว,چمباتمه زدن,دبکنا,উবু হয়ে বসা,mencangkung
+study.verbs_motion,cringe,,,,,co rúm lại,सिकुड़ना,,,جھینپ کر سکڑنا,কুঁকড়ে যাওয়া,
+study.verbs_motion,crouch,,guggolni,kyykistyä,berjongkok,cúi người,झुककर बैठना,ย่อตัว,چمباتمه زدن,دبکنا,উবু হয়ে বসা,mencangkung
 world.common_01,culture,,kultúra,kulttuuri,budaya,văn hóa,संस्कृति,วัฒนธรรม,فرهنگ,ثقافت,সংস্কৃতি,budaya
 world.professions,cyclist,,kerékpáros,pyöräilijä,pesepeda,người đi xe đạp,साइकिल चालक,นักปั่นจักรยาน,دوچرخه‌سوار,سائیکل سوار,সাইকেল আরোহী,penunggang basikal
 world.plants_trees,daisy,,,kaunokainen,bunga daisy,hoa cúc,,เดซี่,,,ডেইজি,bunga daisy
@@ -62,7 +62,7 @@ world.farm,farmhouse,,tanya,maalaistalo,rumah pertanian,nhà nông trại,फा
 world.common_01,favorite,,kedvenc,suosikki,favorit,yêu thích,पसंदीदा,ที่ชอบ,مورد علاقه,پسندیدہ,,kegemaran
 world.common_01,female,,nőstény,naaras,betina,giống cái,मादा,,ماده,مادہ,,betina
 world.plants_trees,fern,,páfrány,saniainen,pakis,cây dương xỉ,फर्न,เฟิร์น,سرخس,سرخس,ফার্ন,
-study.verbs_motion,fidget,,,,gelisah,cựa quậy,बेचैन होना,ยุกยิก,,بے چین ہونا,ছটফট করা,
+study.verbs_motion,fidget,,,,bergerak gelisah,cựa quậy,बेचैन होना,ยุกยิก,,بے چین ہونا,ছটফট করা,
 world.common_01,fight,,harcolni,taistella,bertarung,chiến đấu,लड़ना,ต่อสู้,جنگیدن,لڑنا,লড়াই করা,bertempur
 world.common_01,final,,végső,lopullinen,terakhir,,अंतिम,สุดท้าย,,آخری,চূড়ান্ত,akhir
 world.plants_trees,fir,,jegenyefenyő,,cemara,cây linh sam,,ต้นสนเฟอร์,صنوبر,,ফার গাছ,pokok fir
@@ -70,7 +70,7 @@ world.geography,fjord,,fjord,vuono,,vịnh hẹp,फ़्योर्ड,ฟย
 study.verbs_motion,flinch,,összerezzenni,,tersentak,giật mình,सहम जाना,สะดุ้ง,یکه خوردن,سہم جانا,চমকে ওঠা,tersentak
 world.common_01,flint,,kovakő,piikivi,batu api,đá lửa,चकमक पत्थर,หินเหล็กไฟ,سنگ چخماق,چقماق,চকমকি পাথর,batu api
 world.sports_fitness,flipper,,úszóláb,räpylä,sirip selam,chân vịt lặn,फ्लिपर,ฟินว่ายน้ำ,باله شنا,فلپر,ফ্লিপার,sirip selam
-world.farm_animals,foal,,,,anak kuda,ngựa con,बछेड़ा,ลูกม้า,,بچھیرا,বাচ্চা ঘোড়া,anak kuda
+world.farm_animals,foal,,,,anak kuda,ngựa con,बछेरा,ลูกม้า,,بچھیرا,বাচ্চা ঘোড়া,anak kuda
 world.common_01,food,,étel,ruoka,makanan,thức ăn,,อาหาร,غذا,,খাবার,makanan
 world.common_01,future,,jövő,tulevaisuus,masa depan,tương lai,भविष्य,อนาคต,آینده,مستقبل,ভবিষ্যৎ,masa depan
 world.buildings_places,gallery,,galéria,galleria,galeri,phòng trưng bày,दीर्घा,หอศิลป์,گالری,گیلری,গ্যালারি,galeri
@@ -87,11 +87,11 @@ world.sea_life,halibut,,,,,,,,,,,
 study.adjectives,handy,,ügyes,kätevä,cekatan,khéo tay,कुशल,,ماهر,ماہر,দক্ষ,
 world.wild_animals,hare,,mezei nyúl,jänis,,thỏ rừng,जंगली खरगोश,กระต่ายป่า,خرگوش وحشی,جنگلی خرگوش,বন্য খরগোশ,arnab liar
 world.plants_trees,hemp,,kender,hamppu,,gai dầu,,ป่าน,,سن,শণ,
-world.plants_trees,herb,,gyógynövény,yrtti,herba,thảo dược,जड़ी-बूटी,สมุนไพร,گیاه دارویی,جڑی بوٹی,ভেষজ,herba
+world.plants_trees,herb,,gyógynövény,yrtti,herba,thảo dược,जड़ी-बूटी,สมุนไพร,گیاه معطر,جڑی بوٹی,ভেষজ,herba
 world.geography,hillside,,domboldal,rinne,lereng bukit,sườn đồi,पहाड़ी ढलान,ไหล่เขา,دامنه تپه,پہاڑی ڈھلوان,পাহাড়ের ঢাল,lereng bukit
 world.farm_animals,hound,,vadászkutya,ajokoira,anjing pemburu,chó săn,शिकारी कुत्ता,สุนัขล่าสัตว์,سگ شکاری,شکاری کتا,শিকারি কুকুর,anjing pemburu
 phrases.transport,how often do the buses run,,milyen gyakran járnak a buszok,kuinka usein bussit kulkevat,seberapa sering bus berjalan,xe buýt chạy bao lâu một chuyến,बसें कितनी बार चलती हैं,รถบัสวิ่งบ่อยแค่ไหน,اتوبوس‌ها هر چند وقت یک بار می‌آیند,بسیں کتنی بار چلتی ہیں,,berapa kerap bas beroperasi
-world.common_01,human,,emberi,,manusia,thuộc về con người,मानवीय,มนุษย์,انسانی,انسانی,মানবিক,manusia
+world.common_01,human,,emberi,,manusia,thuộc về con người,मानवीय,มนุษย์,انسان,انسان,মানুষ,manusia
 study.polite_phrases,i am at your disposal,,a rendelkezésére állok,olen käytettävissänne,saya siap membantu Anda,tôi sẵn sàng phục vụ bạn,,ยินดีให้บริการ,در خدمت شما هستم,میں آپ کی خدمت میں حاضر ہوں,আমি আপনার সেবায় প্রস্তুত,saya sedia membantu anda
 study.polite_phrases,i am delighted to assist,,örömmel segítek,autan mielelläni,dengan senang hati saya membantu,tôi rất vui được giúp đỡ,,ยินดีช่วยเหลือ,خوشحال می‌شوم کمک کنم,مجھے مدد کر کے خوشی ہوگی,সাহায্য করতে পেরে আনন্দিত,saya gembira membantu
 study.polite_phrases,i am obliged,,hálás vagyok,olen kiitollinen,saya berterima kasih,tôi rất biết ơn,मैं आभारी हूँ,ฉันรู้สึกขอบคุณ,سپاسگزارم,میں شکر گزار ہوں,,saya berterima kasih
@@ -114,7 +114,7 @@ world.professions,inspector,,ellenőr,tarkastaja,inspektur,thanh tra,निर�
 world.geography,isthmus,,földszoros,kannas,tanah genting,eo đất,स्थलसंधि,คอคอด,,برزخ,যোজক,tanah genting
 phrases.shop_try,it does not suit me,,ez nem nekem való,se ei sovi minulle,itu tidak cocok untuk saya,cái này không hợp với tôi,यह मुझे सूट नहीं करता,อันนี้ไม่เหมาะกับฉัน,این به من نمی‌آید,یہ مجھے سوٹ نہیں کرتا,এটা আমার জন্য মানানসই নয়,ini tidak sesuai dengan saya
 world.plants_trees,ivy,,,muratti,tanaman ivy,cây thường xuân,आइवी,ไอวี,پیچک,آئیوی,আইভি,pokok ivy
-world.professions,janitor,,gondnok,talonmies,petugas kebersihan,người gác cổng,सफाईकर्मी,ภารโรง,سرایدار,,ঝাড়ুদার,pembersih
+world.professions,janitor,,gondnok,talonmies,petugas kebersihan,nhân viên tạp vụ,सफाईकर्मी,ภารโรง,سرایدار,,ঝাড়ুদার,pembersih
 study.verbs_motion,jog,,kocogni,hölkätä,berlari kecil,,जॉगिंग करना,,دویدن آهسته,ہلکی دوڑ لگانا,হালকা দৌড়ানো,berjoging
 world.sports_fitness,judo,,dzsúdó,judo,judo,judo,जूडो,ยูโด,جودو,جوڈو,জুডো,judo
 world.farm_animals,kid,,gödölye,,anak kambing,dê con,बकरी का बच्चा,ลูกแพะ,بزغاله,بکری کا بچہ,ছাগলছানা,anak kambing
@@ -129,7 +129,7 @@ world.common_01,level,,szint,taso,tingkat,cấp độ,स्तर,ระดั�
 world.professions,librarian,,könyvtáros,kirjastonhoitaja,pustakawan,thủ thư,पुस्तकालयाध्यक्ष,บรรณารักษ์,کتابدار,لائبریرین,গ্রন্থাগারিক,pustakawan
 world.birds_insects,lice,,tetvek,täit,kutu,chấy,जूँ,เหา,شپش,جوئیں,উকুন,kutu
 world.common_01,life,,élet,elämä,kehidupan,cuộc sống,जीवन,ชีวิต,زندگی,زندگی,জীবন,kehidupan
-world.professions,lifeguard,,vízimentő,hengenpelastaja,penjaga pantai,nhân viên cứu hộ,जीवनरक्षक,ผู้ช่วยชีวิต,نجات‌غریق,نجات دہندہ,লাইফগার্ড,pengawal keselamatan
+world.professions,lifeguard,,vízimentő,hengenpelastaja,penjaga pantai,nhân viên cứu hộ,जीवनरक्षक,ผู้ช่วยชีวิต,نجات‌غریق,لائف گارڈ,লাইফগার্ড,penyelamat
 world.common_01,limestone,,mészkő,kalkkikivi,batu kapur,đá vôi,चूना पत्थर,หินปูน,سنگ آهک,چونے کا پتھر,চুনাপাথর,batu kapur
 world.common_01,list,,lista,luettelo,daftar,danh sách,सूची,รายการ,فهرست,فہرست,তালিকা,senarai
 world.common_01,local,,helyi,paikallinen,lokal,địa phương,स्थानीय,ท้องถิ่น,محلی,مقامی,স্থানীয়,tempatan
@@ -140,12 +140,12 @@ world.sports_fitness,marathon,,maraton,maraton,maraton,ma-ra-tông,मैरा�
 world.farm_animals,mare,,kanca,tamma,kuda betina,ngựa cái,घोड़ी,ม้าตัวเมีย,مادیان,گھوڑی,ঘোটকী,kuda betina
 world.vehicles,mast,,,masto,tiang kapal,cột buồm,मस्तूल,เสากระโดงเรือ,دکل,مستول,মাস্তুল,tiang kapal
 study.polite_phrases,may i have a moment,,kaphatnék egy percet,saisinko hetken aikaa,boleh saya minta waktu sebentar,,क्या मुझे एक पल मिल सकता है,,می‌توانم لحظه‌ای وقت شما را بگیرم,کیا مجھے ایک لمحہ مل سکتا ہے,আমি কি একটু সময় পেতে পারি,boleh saya minta masa sebentar
-world.common_01,medical,,orvosi,lääketieteellinen,medis,y tế,चिकित्सा,ทางการแพทย์,,طبی,চিকিৎসা,
+world.common_01,medical,,orvosi,lääketieteellinen,medis,y tế,चिकित्सीय,ทางการแพทย์,,طبی,চিকিৎসা,
 world.professions,midwife,,szülésznő,kätilö,bidan,nữ hộ sinh,दाई,ผดุงครรภ์,ماما,دایہ,ধাত্রী,bidan
 world.professions,miner,,bányász,kaivostyöläinen,penambang,thợ mỏ,खनिक,คนงานเหมือง,معدنچی,کان کن,খনি শ্রমিক,pelombong
 world.vehicles,minibus,,kisbusz,minibussi,bus mini,xe buýt nhỏ,मिनीबस,รถมินิบัส,مینی‌بوس,منی بس,মিনিবাস,bas mini
 world.common_01,model,,modell,malli,model,mô hình,मॉडल,แบบจำลอง,مدل,,মডেল,model
 world.common_01,modern,,modern,moderni,modern,hiện đại,आधुनिक,ทันสมัย,مدرن,جدید,আধুনিক,moden
 world.wild_animals,mole,,vakond,maamyyrä,tikus tanah,chuột chũi,छछूंदर,ตัวตุ่น,موش کور,چھچھوندر,ছুঁচো,
-world.common_01,moment,,pillanat,hetki,momen,khoảnh khắc,क्षण,,لحظه,لمحہ,মুহূর্ত,detik
+world.common_01,moment,,pillanat,hetki,momen,khoảnh khắc,क्षण,,لحظه,لمحہ,মুহূর্ত,saat
 world.farm_pets,mule,,öszvér,muuli,,con la,खच्चर,ล่อ,قاطر,خچر,খচ্চর,baghal

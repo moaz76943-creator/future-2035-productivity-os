@@ -2,13 +2,13 @@ branch,en,ar,jv
 life.relationships,guardian,وصي,wali
 life.relationships,invitation,دعوة,undhangan
 life.relationships,kin,أقارب,
-life.relationships,leader,قائد,pimpinan
+life.relationships,leader,قائد,pangarsa
 life.relationships,lineage,نسب,trah
 life.relationships,member,عضو,anggota
 life.relationships,offspring,ذرية,turunan
 life.relationships,people,ناس,
 life.relationships,promise,وعد,janji
-life.relationships,teenager,مراهق,remaja
+life.relationships,teenager,مراهق,nom-noman
 life.relationships,trust,ثقة,kapercayan
 life.relationships,uncle,عم,paman
 life.relationships,visit,زيارة,tilik
@@ -39,7 +39,7 @@ life.restaurant,plate,صحن,piring
 life.restaurant,portion,حصة,porsi
 life.restaurant,soup,شوربة,sup
 life.restaurant,succulent,طري,empuk
-life.restaurant,waiter,نادل,pelayan
+life.restaurant,waiter,نادل,laden
 life.restaurant,wholesome,صحي,sehat
 life.senses,blunt,غير حاد,kethul
 life.senses,blurry,ضبابي,burem
@@ -106,7 +106,7 @@ life.sweets_snacks,candy,حلوى,permen
 life.sweets_snacks,caramel,كراميل,karamel
 life.sweets_snacks,cashew,كاجو,mete
 life.sweets_snacks,chips,رقائق البطاطس,kripik
-life.sweets_snacks,chocolate,شوكولاتة,cokelat
+life.sweets_snacks,chocolate,شوكولاتة,coklat
 life.sweets_snacks,dates,تمر,kurma
 life.sweets_snacks,donut,دونات,donat
 life.sweets_snacks,jelly,هلام,jeli
@@ -136,18 +136,18 @@ study.adjectives,certain,مؤكد,mesthi
 study.adjectives,clear,واضح,cetha
 study.adjectives,common,شائع,umum
 study.adjectives,complex,معقد,ruwet
-study.adjectives,cozy,مريح ودافئ,nyaman
+study.adjectives,cozy,مريح ودافئ,kepenak
 study.adjectives,crooked,أعوج,bengkong
 study.adjectives,damp,رطب,lembab
 study.adjectives,decent,لائق,pantes
 study.adjectives,dense,كثيف,ketel
 study.adjectives,distant,بعيد,adoh
-study.adjectives,eager,متحمس,semangat
+study.adjectives,eager,متحمس,greget
 study.adjectives,elegant,أنيق,anggun
 study.adjectives,equal,متساو,padha
 study.adjectives,essential,أساسي,pokok
 study.adjectives,exact,مضبوط,pas
-study.adjectives,exciting,مثير,seru
+study.adjectives,exciting,مثير,nyenengake
 study.adjectives,faint,خافت,samar
 study.adjectives,familiar,مألوف,kulina
 study.adjectives,fancy,فاخر,mewah
@@ -177,7 +177,7 @@ study.adjectives,noisy,صاخب,rame
 study.adjectives,normal,عادي,lumrah
 study.adjectives,obvious,واضح,
 study.adjectives,popular,شعبي,
-study.adjectives,possible,ممكن,mungkin
+study.adjectives,possible,ممكن,bisa
 study.adjectives,rare,نادر,langka
 study.adjectives,raw,نيء,mentah
 study.adjectives,secure,آمن,
@@ -186,20 +186,20 @@ study.adjectives,silent,صامت,meneng
 study.adjectives,silly,سخيف,konyol
 study.adjectives,slender,نحيل,ramping
 study.adjectives,sneaky,ماكر,licik
-study.adjectives,special,خاص,khusus
+study.adjectives,special,خاص,mirunggan
 study.adjectives,steady,ثابت,ajeg
 study.adjectives,stiff,متيبس,kaku
 study.adjectives,strange,غريب,aneh
-study.adjectives,strict,صارم,ketat
+study.adjectives,strict,صارم,kenceng
 study.adjectives,sudden,مفاجئ,dadakan
 study.adjectives,sure,متأكد,yakin
 study.adjectives,tedious,ممل,
-study.adjectives,tender,حنون,lembut
+study.adjectives,tender,حنون,alus
 study.adjectives,tight,ضيق,sesek
 study.adjectives,tough,صلب,atos
 study.adjectives,unique,فريد,unik
 study.adjectives,vast,واسع,jembar
-study.adjectives,vivid,زاهٍ,cerah
+study.adjectives,vivid,زاهٍ,padhang
 study.adjectives,wicked,شرير,jahat
 study.adjectives,wrong,خاطئ,salah
 study.adverbs,again,مرة أخرى,maneh
@@ -270,12 +270,12 @@ study.calendar,monsoon,رياح موسمية,muson
 study.calendar,monthly,شهريا,wulanan
 study.calendar,november,نوفمبر,november
 study.calendar,october,أكتوبر,oktober
-study.calendar,overdue,متأخر,telat
+study.calendar,overdue,متأخر,kasep
 study.calendar,quarterly,ربع سنوي,triwulan
 study.calendar,season,فصل,mangsa
 study.calendar,september,سبتمبر,september
 study.calendar,twilight,الشفق,sandikala
-study.calendar,weekly,أسبوعيا,mingguan
+study.calendar,weekly,أسبوعيا,saben minggu
 study.computing,account,حساب,akun
 study.computing,algorithm,خوارزمية,algoritma
 study.computing,click,ينقر,klik
@@ -330,7 +330,7 @@ study.grammar_links,evidently,من الواضح,jebul
 study.grammar_links,first,أولا,dhisik
 study.grammar_links,formerly,سابقا,biyen
 study.grammar_links,if,إذا,yen
-study.grammar_links,incidentally,بالمناسبة,kebeneran
+study.grammar_links,incidentally,بالمناسبة,ngomong-ngomong
 study.grammar_links,namely,أي,yaiku
 study.grammar_links,next,التالي,sabanjure
 study.grammar_links,notably,خصوصا,utamane
@@ -361,7 +361,7 @@ study.language_learning,pronunciation,نطق,lafal
 study.language_learning,proverb,مثل,paribasan
 study.language_learning,sentence,جملة,ukara
 study.language_learning,synonym,مرادف,dasanama
-study.language_learning,translation,ترجمة,terjemahan
+study.language_learning,translation,ترجمة,jarwan
 study.language_learning,vocabulary,مفردات,tetembungan
 study.math,angle,زاوية,sudut
 study.math,calculate,يحسب,itung
@@ -386,9 +386,9 @@ study.math,power,قوة,pangkat
 study.math,ratio,نسبة,rasio
 study.math,remainder,باقي,turahan
 study.math,sphere,كرة,bola
-study.math,square,مربع,persegi
+study.math,square,مربع,pesagi
 study.math,statistics,إحصاء,statistik
-study.math,total,مجموع,jumlah
+study.math,total,مجموع,gunggung
 study.math,triangle,مثلث,segitiga
 study.media_news,advertisement,إعلان,iklan
 study.media_news,article,مقال,artikel
@@ -450,7 +450,7 @@ study.opposites,rich,غني,sugih
 study.opposites,slow,بطيء,alon
 study.opposites,subjective,ذاتي,subjektif
 study.opposites,superficial,سطحي,cethek
-study.opposites,temporary,مؤقت,sementara
+study.opposites,temporary,مؤقت,sauntara
 study.opposites,theoretical,نظري,teoretis
 study.opposites,thin,رفيع,tipis
 study.opposites,thorough,شامل,tliti
@@ -523,7 +523,7 @@ study.school,recess,استراحة,ngaso
 study.science_lab,cell,خلية,sel
 study.science_lab,circuit,دارة كهربائية,sirkuit
 study.science_lab,conclusion,استنتاج,dudutan
-study.science_lab,dissolve,يذوب,larut
+study.science_lab,dissolve,يذوب,ajur
 study.science_lab,electricity,كهرباء,listrik
 study.science_lab,energy,طاقة,energi
 study.science_lab,evidence,دليل,bukti
@@ -617,7 +617,7 @@ study.verbs_daily,contain,يحتوي,muat
 study.verbs_daily,crush,يسحق,remuk
 study.verbs_daily,cut,يقطع,kethok
 study.verbs_daily,decay,يتعفن,bosok
-study.verbs_daily,decorate,يزين,hias
+study.verbs_daily,decorate,يزين,renggani
 study.verbs_daily,demand,يطالب,tuntut
 study.verbs_daily,destroy,يدمر,rusak
 study.verbs_daily,disappear,يختفي,ilang
@@ -632,7 +632,7 @@ study.verbs_daily,drift,ينجرف,kentir
 study.verbs_daily,earn,يكسب,oleh
 study.verbs_daily,educate,يعلّم,wulang
 study.verbs_daily,embrace,يعانق,rangkul
-study.verbs_daily,emerge,يظهر,muncul
+study.verbs_daily,emerge,يظهر,metu
 study.verbs_daily,endure,يتحمل,tahan
 study.verbs_daily,ensure,يضمن,jamin
 study.verbs_daily,estimate,يقدر,kira
@@ -652,7 +652,7 @@ study.verbs_daily,glance,يلقي نظرة,lirik
 study.verbs_daily,grab,يمسك,cekel
 study.verbs_daily,hug,يعانق,
 study.verbs_daily,hunt,يصطاد,buru
-study.verbs_daily,indicate,يشير,tuduh
+study.verbs_daily,indicate,يشير,tuduhake
 study.verbs_daily,inspect,يفحص,
 study.verbs_daily,install,يثبت,pasang
 study.verbs_daily,interrupt,يقاطع,sela
@@ -717,14 +717,14 @@ study.verbs_daily,sweep,يكنس,sapu
 study.verbs_daily,tell,يخبر,crita
 study.verbs_daily,tickle,يدغدغ,kithik
 study.verbs_daily,tolerate,يتحمل,
-study.verbs_daily,transform,يحول,salin
-study.verbs_daily,tremble,يرتعش,gemeter
+study.verbs_daily,transform,يحول,malih
+study.verbs_daily,tremble,يرتعش,gumeter
 study.verbs_daily,trim,يقصّ,pangkas
 study.verbs_daily,twist,يلوي,plintir
 study.verbs_daily,unite,يوحد,manunggal
 study.verbs_daily,upset,يزعج,ganggu
 study.verbs_daily,vanish,يختفي,
-study.verbs_daily,wait,ينتظر,tunggu
+study.verbs_daily,wait,ينتظر,enteni
 study.verbs_daily,wear,يلبس,anggo
 study.verbs_daily,weave,ينسج,tenun
 study.verbs_daily,whisper,يهمس,bisik
@@ -837,7 +837,7 @@ world.common_01,age,عمر,umur
 world.common_01,air,هواء,hawa
 world.common_01,album,ألبوم,album
 world.common_01,alone,وحيد,dhewekan
-world.common_01,amount,كمية,jumlah
+world.common_01,amount,كمية,gunggung
 world.common_01,attention,انتباه,kawigaten
 world.common_01,bad,سيء,ala
 world.common_01,body,جسم,awak
@@ -848,7 +848,7 @@ world.common_01,character,شخصية,watak
 world.common_01,children,أطفال,bocah
 world.common_01,crazy,مجنون,edan
 world.common_01,culture,ثقافة,budaya
-world.common_01,decision,قرار,keputusan
+world.common_01,decision,قرار,putusan
 world.common_01,different,مختلف,beda
 world.common_01,director,مدير,direktur
 world.common_01,district,حي,kecamatan
@@ -876,7 +876,7 @@ world.common_01,medical,طبي,medis
 world.common_01,model,نموذج,model
 world.common_01,modern,حديث,modern
 world.common_01,moment,لحظة,sedhela
-world.common_01,movement,حركة,gerakan
+world.common_01,movement,حركة,obahan
 world.common_01,movie,فيلم,film
 world.common_01,natural,طبيعي,alami
 world.common_01,note,ملاحظة,cathetan
@@ -898,7 +898,7 @@ world.common_01,quick,سريع,cepet
 world.common_01,real,حقيقي,nyata
 world.common_01,recent,حديث,anyar
 world.common_01,region,منطقة,tlatah
-world.common_01,relationship,علاقة,hubungan
+world.common_01,relationship,علاقة,sesambungan
 world.common_01,response,استجابة,wangsulan
 world.common_01,risk,مخاطرة,risiko
 world.common_01,rock,صخرة,watu
@@ -987,9 +987,9 @@ world.directions,horizontal,أفقي,horizontal
 world.directions,intersection,تقاطع,prapatan
 world.directions,margin,هامش,pinggir
 world.directions,middle,وسط,tengah
-world.directions,opposite,مقابل,sebrang
+world.directions,opposite,مقابل,sabrang
 world.directions,route,مسار,rute
-world.directions,straight,مباشرة,lurus
+world.directions,straight,مباشرة,lempeng
 world.directions,vector,متجه,vektor
 world.directions,vertical,عمودي,vertikal
 world.environment,bacteria,بكتيريا,bakteri
