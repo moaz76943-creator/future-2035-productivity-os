@@ -115,9 +115,18 @@ class TtsBridge(private val activity: Activity, messenger: BinaryMessenger) {
                 }
             }
             if (!voiceName.isNullOrEmpty()) {
-                // A chosen voice is used only if it still exists and speaks this language.
+                // A chosen voice is used only if it still exists and speaks this
+                // language in this script. Chosen voices are stored per language
+                // code, so a Gurmukhi pa-IN voice chosen for one deck used to be
+                // handed Shahmukhi (pa-Arab-PK) from another and read it wrong or
+                // not at all while the call reported success. A script the tag
+                // names must be named by the voice too; region stays the caller's
+                // call, as it is for the learner's own cards.
                 val v = try { engine.voices?.firstOrNull { it.name == voiceName } } catch (e: Exception) { null }
-                if (v != null && (tag == null || v.locale.language == Locale.forLanguageTag(tag).language)) {
+                val wanted = tag?.let { Locale.forLanguageTag(it) }
+                if (v != null && (wanted == null ||
+                        (v.locale.language == wanted.language &&
+                            (wanted.script.isEmpty() || v.locale.script == wanted.script)))) {
                     engine.voice = v
                 }
             }
@@ -127,16 +136,30 @@ class TtsBridge(private val activity: Activity, messenger: BinaryMessenger) {
             // A new request replaces the old one; anyone waiting on it is told so.
             finishAll("stopped")
             val run = ++sequence
-            val clipped = text.take(TextToSpeech.getMaxSpeechInputLength())
-            var lastId = "fos_${run}_0"
+            // Never clip: text longer than the engine's limit used to be cut
+            // mid-sentence and still answer "ok", so a graded listening
+            // exercise could unlock on a sentence nobody heard whole. Split
+            // into engine-sized chunks at word boundaries and queue them all;
+            // the awaited result waits for the last chunk of the last repeat,
+            // and a stop or error on any earlier chunk resolves it as such
+            // (see finishRun), never as heard.
+            val chunks = chunk(text, TextToSpeech.getMaxSpeechInputLength())
+            var lastId = "fos_${run}_0_0"
             val params = Bundle().apply { putFloat(TextToSpeech.Engine.KEY_PARAM_VOLUME, volume) }
-            var code = engine.speak(clipped, TextToSpeech.QUEUE_FLUSH, params, lastId)
-            for (i in 1 until repeat) {
+            var code = TextToSpeech.SUCCESS
+            for (i in 0 until repeat) {
                 if (code != TextToSpeech.SUCCESS) break
-                if (pauseMs > 0) engine.playSilentUtterance(pauseMs, TextToSpeech.QUEUE_ADD, "fos_gap_${run}_$i")
-                lastId = "fos_${run}_$i"
-                code = engine.speak(clipped, TextToSpeech.QUEUE_ADD, params, lastId)
+                if (i > 0 && pauseMs > 0) {
+                    code = engine.playSilentUtterance(pauseMs, TextToSpeech.QUEUE_ADD, "fos_gap_${run}_$i")
+                }
+                for ((j, part) in chunks.withIndex()) {
+                    if (code != TextToSpeech.SUCCESS) break
+                    lastId = "fos_${run}_${i}_$j"
+                    val mode = if (i == 0 && j == 0) TextToSpeech.QUEUE_FLUSH else TextToSpeech.QUEUE_ADD
+                    code = engine.speak(part, mode, params, lastId)
+                }
             }
+            if (code != TextToSpeech.SUCCESS) engine.stop()
             when {
                 code != TextToSpeech.SUCCESS -> result.success("unavailable")
                 await -> pending[lastId] = result
@@ -158,9 +181,45 @@ class TtsBridge(private val activity: Activity, messenger: BinaryMessenger) {
         return list.toIntArray()
     }
 
+    /** Splits [text] into pieces of at most [limit] chars, at the last
+     *  whitespace before the limit when there is one. Concatenating the
+     *  pieces loses only that whitespace; no word is ever cut in half
+     *  unless a single word exceeds the whole limit. */
+    private fun chunk(text: String, limit: Int): List<String> {
+        if (limit <= 0 || text.length <= limit) return listOf(text)
+        val out = mutableListOf<String>()
+        var rest = text
+        while (rest.length > limit) {
+            val cut = rest.lastIndexOfAny(charArrayOf(' ', '\n', '\t'), limit - 1)
+            if (cut <= 0) {
+                out.add(rest.take(limit))
+                rest = rest.drop(limit)
+            } else {
+                out.add(rest.take(cut))
+                rest = rest.drop(cut + 1)
+            }
+        }
+        if (rest.isNotEmpty()) out.add(rest)
+        return out
+    }
+
     private fun finish(id: String?, status: String) {
         if (id == null) return
         main.post { pending.remove(id)?.success(status) }
+    }
+
+    /** A stop or error on any chunk of a run resolves the run's awaited
+     *  result: the last chunk will never speak, and waiting for it would
+     *  hang the caller, while answering "ok" would claim a cut-short
+     *  sentence was heard whole. Done is left to [finish], which only
+     *  the last chunk's id matches. */
+    private fun finishRun(id: String?, status: String) {
+        if (id == null) return
+        val run = id.removePrefix("fos_").removePrefix("gap_").substringBefore('_')
+        main.post {
+            val key = pending.keys.firstOrNull { it.startsWith("fos_${run}_") } ?: return@post
+            pending.remove(key)?.success(status)
+        }
     }
 
     private fun finishAll(status: String) {
@@ -206,10 +265,10 @@ class TtsBridge(private val activity: Activity, messenger: BinaryMessenger) {
                         main.post { channel.invokeMethod("range", mapOf("start" to start, "end" to end)) }
                     }
                     override fun onDone(utteranceId: String?) = finish(utteranceId, "ok")
-                    override fun onStop(utteranceId: String?, interrupted: Boolean) = finish(utteranceId, "stopped")
-                    override fun onError(utteranceId: String?, errorCode: Int) = finish(utteranceId, "unavailable")
+                    override fun onStop(utteranceId: String?, interrupted: Boolean) = finishRun(utteranceId, "stopped")
+                    override fun onError(utteranceId: String?, errorCode: Int) = finishRun(utteranceId, "unavailable")
                     @Deprecated("Deprecated in Java")
-                    override fun onError(utteranceId: String?) = finish(utteranceId, "unavailable")
+                    override fun onError(utteranceId: String?) = finishRun(utteranceId, "unavailable")
                 })
                 val queued = waiting.toList()
                 waiting.clear()

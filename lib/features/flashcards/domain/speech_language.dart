@@ -5,13 +5,43 @@ import 'world_languages.dart';
 /// are read by an Arabic voice and English words by an English one even in a
 /// deck that was never set up. Latin text uses the app language when it is
 /// written in Latin letters, otherwise English.
+///
+/// A script shared by many languages cannot name one of them, and for
+/// four languages the wrong name is worse than none: ceb, mn, tg-TJ and
+/// pa-Arab-PK have no documented free voice, so listening hides for
+/// them rather than borrow a substitute. The script guess used to
+/// defeat that hiding in an unset deck — Cyrillic meant Russian, so
+/// Mongolian and Tajik cards were read by a Russian voice; Arabic
+/// script meant Arabic, so Shahmukhi was read as Arabic; Latin meant
+/// English, so Cebuano was read as English — each called success. When
+/// the app language is one of those four and the text is in its script,
+/// the tag stays that language and the engine answers honestly that it
+/// has no voice. Every other app language keeps the old defaults: a
+/// script guess is a guess either way, and those languages have voices
+/// to guess with.
 String resolveSpeechTag(String text, String tag, String appTag) {
   if (tag.isNotEmpty) return tag;
   final byScript = _scriptLanguage(text);
+  if (byScript != null && _isNoVoiceLanguage(appTag, byScript)) return appTag;
   if (byScript != null && byScript != 'latin') return byScript;
   const latin = {'en', 'es', 'fr', 'pt'};
   final app = languageCode(appTag);
   return latin.contains(app) ? appTag : 'en';
+}
+
+/// Whether [appTag] is one of the four languages with no documented
+/// free voice and [script] (a [_scriptLanguage] key) is its script.
+/// Punjabi is the trap: bare `pa` is Gurmukhi and has a voice;
+/// `pa-Arab-PK` is Shahmukhi and does not, so the script part of the
+/// tag decides, not the code.
+bool _isNoVoiceLanguage(String appTag, String script) {
+  final parts = appTag.replaceAll('_', '-').toLowerCase().split('-');
+  return switch (parts.first) {
+    'ceb' => script == 'latin',
+    'mn' || 'tg' => script == 'ru',
+    'pa' => script == 'ar' && parts.skip(1).contains('arab'),
+    _ => false,
+  };
 }
 
 String? _scriptLanguage(String text) {
