@@ -1,3 +1,4 @@
+import hashlib
 import json
 from pathlib import Path
 import unittest
@@ -36,12 +37,35 @@ class ShardTest(unittest.TestCase):
                 found.update(shard["items"])
             self.assertEqual(found, source["items"])
 
-    def test_actual_v1_identical_2519_and_bounded_conversion(self):
+    def test_actual_v1_preserves_approved_bindings_and_bounded_conversion(self):
         path = Path("content-packs/vocabulary")
         primary = json.loads((path / "app_media_index.json").read_bytes())
         zoom = json.loads((path / "app_media_index_512.json").read_bytes())
         self.assertEqual(primary["items"], zoom["items"])
-        self.assertEqual(len(primary["items"]), 2519)
+        baseline = json.loads(Path("test/fixtures/approved_catalog_baseline.json").read_bytes())
+        self.assertEqual(baseline["version"], 1)
+        protected = set()
+        for group in baseline["groups"]:
+            keys = group["keys"]
+            self.assertTrue(keys)
+            self.assertEqual(len(set(keys)), len(keys))
+            self.assertFalse(protected.intersection(keys))
+            protected.update(keys)
+            for size, index in ((256, primary), (512, zoom)):
+                records = []
+                for key in keys:
+                    card = index["items"][key]
+                    f = index["files"][card]
+                    a = index["archives"][f["archive"]]
+                    records.append([key, card, f["archive"], f["offset"], f["length"],
+                                    f["size"], f["method"], a["name"], a["ref"], a["bytes"]])
+                digest = hashlib.sha256(json.dumps(records, separators=(",", ":"),
+                                                   ensure_ascii=False).encode()).hexdigest()
+                self.assertEqual(digest, group[f"sha256_{size}"], group["name"])
+        self.assertTrue(protected)
+        self.assertEqual(primary["locale_holds"], zoom["locale_holds"])
+        for locale, keys in baseline["locale_holds"].items():
+            self.assertTrue(set(keys).issubset(primary["locale_holds"][locale]), locale)
         docs = build(primary, zoom)
         self.assertLessEqual(max(map(len, docs.values())), MAX_SHARD)
 
