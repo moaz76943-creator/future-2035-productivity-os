@@ -207,6 +207,24 @@ void main() {
     expect(tester.getSize(find.byKey(_pageKey)).height, 750);
   });
 
+  _test('a stepped-aside banner leaves semantics and touches', (tester) async {
+    final handle = tester.ensureSemantics();
+    addTearDown(handle.dispose);
+    const ad = Semantics(
+      label: 'ad',
+      child: SizedBox(key: _adKey, width: 320, height: 50),
+    );
+    await tester.pumpWidget(_app(ad: ad, location: '/focus'));
+    await tester.pumpAndSettle();
+    expect(find.bySemanticsLabel('ad'), findsNothing);
+    expect(tester.getSize(find.byKey(_pageKey)).height, 800);
+
+    await tester.pumpWidget(_app(ad: ad, location: '/'));
+    await tester.pumpAndSettle();
+    expect(find.bySemanticsLabel('ad'), findsOneWidget);
+    expect(tester.getSize(find.byKey(_pageKey)).height, 750);
+  });
+
   _test('where ads never run the child is returned untouched', (tester) async {
     await tester.pumpWidget(
       _app(ad: const SizedBox(key: _adKey, width: 320, height: 50), enabled: false),

@@ -148,18 +148,30 @@ class _GlobalBannerState extends State<GlobalBanner> {
     return Column(
       children: [
         Expanded(child: content),
-        Offstage(
-          offstage: hidden,
-          child: ColoredBox(
-            color: _shown ? DeepFocusVisuals.canvasLight : Colors.transparent,
-            child: Padding(
-              padding: EdgeInsets.only(bottom: _shown ? mq.viewPadding.bottom : 0),
-              child: BannerSlot(
-                forceEnabled: true,
-                onShownChanged: (shown) {
-                  if (mounted && shown != _shown) setState(() => _shown = shown);
-                },
-                child: widget.ad ?? const BottomBannerAdWidget(useProductionUnit: true),
+        // Stepped aside by collapsing to zero height with semantics and
+        // touches excluded, not by Offstage: an offstage platform view
+        // (the ad) crashes semantics geometry when it loads while hidden
+        // (emulator run 52079826532). The ad stays mounted and loaded.
+        SizedBox(
+          height: hidden ? 0 : null,
+          child: ClipRect(
+            child: IgnorePointer(
+              ignoring: hidden,
+              child: ExcludeSemantics(
+                excluding: hidden,
+                child: ColoredBox(
+                  color: _shown ? DeepFocusVisuals.canvasLight : Colors.transparent,
+                  child: Padding(
+                    padding: EdgeInsets.only(bottom: _shown ? mq.viewPadding.bottom : 0),
+                    child: BannerSlot(
+                      forceEnabled: true,
+                      onShownChanged: (shown) {
+                        if (mounted && shown != _shown) setState(() => _shown = shown);
+                      },
+                      child: widget.ad ?? const BottomBannerAdWidget(useProductionUnit: true),
+                    ),
+                  ),
+                ),
               ),
             ),
           ),
