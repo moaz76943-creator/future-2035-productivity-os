@@ -59,15 +59,15 @@ Future<(int, int)> _dimensions(Uint8List bytes) async {
 }
 
 void main() {
-  test('pinned v1 primary/zoom have 1404 identical bindings and both archive families', () {
+  test('pinned v1 primary/zoom have 1500 identical bindings and both archive families', () {
     final primary = jsonDecode(File('$_directory/app_media_index.json').readAsStringSync()) as Map;
     final zoom = jsonDecode(File('$_directory/app_media_index_512.json').readAsStringSync()) as Map;
     expect(primary['format'], 1);
     expect(zoom['format'], 1);
     final items = primary['items'] as Map;
-    expect(items, hasLength(1404));
+    expect(items, hasLength(1500));
     expect(zoom['items'], items);
-    expect(items.containsKey(_phrase), isFalse, reason: 'Muse owns this sentence');
+    expect(items.containsKey(_phrase), isTrue, reason: 'Verified Dot sentence archive restored');
     expect(primary['locale_holds'], zoom['locale_holds']);
     for (final index in [primary, zoom]) {
       final archives = index['archives'] as Map;
@@ -81,6 +81,7 @@ void main() {
   for (final (key, family) in [
     (_word, 'deep-focus-legacy-dual-'),
     (_verb, 'deep-focus-legacy-dual-'),
+    (_phrase, 'deep-focus-dfs-approved-'),
   ]) {
     testWidgets('real bound WebPs reveal and zoom in ReviewScreen: $key', (tester) async {
       final fixture = _RealFixtures();
