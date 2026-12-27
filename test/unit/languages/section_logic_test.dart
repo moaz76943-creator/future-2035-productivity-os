@@ -18,8 +18,18 @@ void main() {
     });
 
     test('languages with no voice stay hidden', () {
+      // All four with no documented free voice, each against the
+      // substitute a base-language check would have borrowed.
       expect(voiceFor('ceb', ['fil-PH', 'en-US']), isFalse);
+      expect(voiceFor('mn', ['ru-RU']), isFalse);
       expect(voiceFor('tg-TJ', ['ru-RU']), isFalse);
+      expect(voiceFor('pa-Arab-PK', ['pa-IN', 'ur-PK', 'ar-SA']), isFalse);
+      // And each appears the moment a real voice for it exists:
+      // hiding is about the phone, not a ban on the language.
+      expect(voiceFor('ceb', ['ceb-PH']), isTrue);
+      expect(voiceFor('mn', ['mn-MN']), isTrue);
+      expect(voiceFor('tg-TJ', ['tg-TJ']), isTrue);
+      expect(voiceFor('pa-Arab-PK', ['pa-Arab-PK']), isTrue);
     });
   });
 
