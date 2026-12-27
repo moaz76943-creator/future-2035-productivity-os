@@ -62,7 +62,7 @@ void main() {
     String goal = 'general',
     PacingPolicies policies = const PacingPolicies(),
   }) => DailyPath.plan(
-    PathProfile(lang: 'de', level: level, goal: goal, minutes: 15),
+    PathProfile(lang: 'de', level: level, goal: goal),
     cat,
     const [],
     now,
