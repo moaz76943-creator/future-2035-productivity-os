@@ -210,9 +210,9 @@ void main() {
   _test('a stepped-aside banner leaves semantics and touches', (tester) async {
     final handle = tester.ensureSemantics();
     addTearDown(handle.dispose);
-    const ad = Semantics(
+    final ad = Semantics(
       label: 'ad',
-      child: SizedBox(key: _adKey, width: 320, height: 50),
+      child: const SizedBox(key: _adKey, width: 320, height: 50),
     );
     await tester.pumpWidget(_app(ad: ad, location: '/focus'));
     await tester.pumpAndSettle();
