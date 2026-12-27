@@ -31,7 +31,7 @@ class CardExtras {
   /// '' for no extras, otherwise compact JSON with trimmed, non-empty values.
   String encode() {
     final out = <String, String>{
-      if (checkedConceptKey(conceptKey) case final key?) 'pack_concept': key,
+      'pack_concept': ?checkedConceptKey(conceptKey),
       for (final f in CardField.values)
         if (this[f] case final v?)
           f.name: v.length > maxLength ? v.substring(0, maxLength) : v,
