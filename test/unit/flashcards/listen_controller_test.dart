@@ -55,6 +55,8 @@ CardRow _card(String id, String front) => CardRow(
   difficulty: 0,
   favorite: false,
   custom: '',
+  contentKey: '',
+  contentVersion: 0,
 );
 
 void main() {

@@ -129,7 +129,7 @@ void main() {
             section: 'words',
             itemId: id,
             result: Value(result),
-            lapsesBefore: 8,
+            lapsesBefore: const Value(8),
             startedAt: now,
             finishedAt: finished ? Value(now) : const Value.absent(),
           ),
