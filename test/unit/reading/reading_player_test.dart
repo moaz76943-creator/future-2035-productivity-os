@@ -142,6 +142,25 @@ void main() {
     expect(c.read(readingPlayerProvider).bookmarks.length, 1);
   });
 
+  test('deleting a bookmark by offset can be undone exactly, position untouched', () async {
+    final id = await doc('Alpha beta. Gamma delta. Epsilon zeta.');
+    c.listen(readingPlayerProvider, (_, _) {});
+    final n = c.read(readingPlayerProvider.notifier);
+    await n.open(id);
+    final at = c.read(readingPlayerProvider).text.indexOf('Gamma');
+    await n.setBookmark(at, true);
+    await n.setBookmark(at, true); // restoring twice never duplicates
+    expect(c.read(readingPlayerProvider).bookmarks, [at]);
+    final start = c.read(readingPlayerProvider).start;
+    await n.setBookmark(at, false);
+    expect(c.read(readingPlayerProvider).bookmarks, isEmpty);
+    expect(c.read(readingPlayerProvider).start, start);
+    await n.setBookmark(at, true); // the undo
+    expect(c.read(readingPlayerProvider).bookmarks, [at]);
+    final row = await c.read(readingRepositoryProvider).get(id);
+    expect(row!.bookmarks, contains('$at'));
+  });
+
   test('shadowing pause waits between repeats and ducks the nature sounds only while speaking', () async {
     final id = await doc('Short one.');
     c.read(readingPrefsProvider.notifier).set(const ReadingPrefs(repeat: 2, pauseMs: 1000));
