@@ -2,6 +2,9 @@ import 'dart:convert';
 
 export 'github_word_packs.dart';
 
+/// Pack file code for an app language tag (pt-BR -> pt, zh-TW -> zh_Hant).
+String packCode(String tag) => tag == 'zh-TW' ? 'zh_Hant' : tag.split('-').first;
+
 /// Downloadable word lists by topic, one file per language, built by the helper
 /// agents on the repository's `content-packs` branch. Only the chosen language
 /// is fetched, on request; nothing about the user is sent. The downloaded file is
