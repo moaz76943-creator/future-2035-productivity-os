@@ -28,6 +28,20 @@ extension WordPackRegroup on WordPack {
     }
 
     final newItems = remap(items);
+    final sources = <String, String>{};
+    final ambiguous = <String>{};
+    for (final key in items.keys) {
+      final next = newKey(key);
+      final source = sourceConceptOf(key);
+      if (source == null || sources.containsKey(next)) {
+        ambiguous.add(next);
+      } else {
+        sources[next] = source;
+      }
+    }
+    for (final key in ambiguous) {
+      sources.remove(key);
+    }
     final seen = <String>{};
     for (final k in newItems.keys) {
       final p = k.split('.');
@@ -55,6 +69,7 @@ extension WordPackRegroup on WordPack {
       fallbackMeanings: remap(fallbackMeanings),
       glosses: remap(glosses),
       branchOrder: branches,
+      sourceConcepts: sources,
     );
   }
 }

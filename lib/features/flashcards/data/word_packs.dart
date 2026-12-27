@@ -16,6 +16,7 @@ class WordPack {
     this.fallbackMeanings = const {},
     this.glosses = const {},
     this.branchOrder = const [],
+    this.sourceConcepts,
   });
 
   /// 'home' and 'home.kitchen' -> title.
@@ -41,6 +42,13 @@ class WordPack {
   /// Branch ids ('home.kitchen') of list packs, in file order. List packs carry
   /// no titles, so their branches are listed here instead of in [names].
   final List<String> branchOrder;
+
+  /// The original catalog IDs after a display-only taxonomy regrouping.
+  /// Remapped collisions are absent rather than guessed.
+  final Map<String, String>? sourceConcepts;
+
+  String? sourceConceptOf(String key) =>
+      !items.containsKey(key) ? null : (sourceConcepts == null ? key : sourceConcepts![key]);
 
   static const _levelOrder = [
     'A1',
@@ -194,6 +202,7 @@ class WordPack {
       fallbackMeanings: fallbackMeanings,
       glosses: glosses,
       branchOrder: branchOrder,
+      sourceConcepts: sourceConcepts,
     );
   }
 

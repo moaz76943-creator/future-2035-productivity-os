@@ -21,6 +21,7 @@ class _FlipCard extends StatelessWidget {
     this.questionItems = const [],
     this.questionImage,
     this.answerImage,
+    this.onZoomAnswerImage,
     this.onPlayQuestionAudio,
     this.onPlayAnswerAudio,
     this.lapses = 0,
@@ -41,6 +42,7 @@ class _FlipCard extends StatelessWidget {
   final List<FieldItem> questionItems;
   final Uint8List? questionImage;
   final Uint8List? answerImage;
+  final VoidCallback? onZoomAnswerImage;
   final VoidCallback? onPlayQuestionAudio;
   final VoidCallback? onPlayAnswerAudio;
 
@@ -200,7 +202,14 @@ class _FlipCard extends StatelessWidget {
                 ),
                 if (answerImage != null) ...[
                   const SizedBox(height: Space.md),
-                  image(answerImage!, 'answerImage'),
+                  if (onZoomAnswerImage != null)
+                    InkWell(
+                      key: const Key('zoomAnswerImage'),
+                      onTap: onZoomAnswerImage,
+                      child: image(answerImage!, 'answerImage'),
+                    )
+                  else
+                    image(answerImage!, 'answerImage'),
                 ],
                 if (onPlayAnswerAudio != null) audio(onPlayAnswerAudio!, 'answerAudio'),
                 for (final (i, f) in items.indexed)
