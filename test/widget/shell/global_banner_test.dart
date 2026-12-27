@@ -209,7 +209,6 @@ void main() {
 
   _test('a stepped-aside banner leaves semantics and touches', (tester) async {
     final handle = tester.ensureSemantics();
-    addTearDown(handle.dispose);
     final ad = Semantics(
       label: 'ad',
       child: const SizedBox(key: _adKey, width: 320, height: 50),
@@ -223,6 +222,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.bySemanticsLabel('ad'), findsOneWidget);
     expect(tester.getSize(find.byKey(_pageKey)).height, 750);
+    handle.dispose();
   });
 
   _test('where ads never run the child is returned untouched', (tester) async {
