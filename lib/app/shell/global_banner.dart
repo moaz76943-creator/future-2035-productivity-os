@@ -1,6 +1,7 @@
 import 'dart:io' show Platform;
 
 import 'package:flutter/foundation.dart' show ValueNotifier;
+import 'package:flutter/scheduler.dart' show SchedulerBinding;
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/ads/bottom_banner_ad_widget.dart';
@@ -28,15 +29,29 @@ class BannerSuppressed extends StatefulWidget {
 }
 
 class _BannerSuppressedState extends State<BannerSuppressed> {
+  // The count changes after the frame, never during it: this widget mounts
+  // and unmounts inside the navigator the banner wraps, and notifying the
+  // banner mid-build (or with the tree locked on dispose) is an error.
+  // One frame of banner at the lesson's entrance is the price, and the
+  // lesson's own transition covers it.
+  bool _counted = false;
+
   @override
   void initState() {
     super.initState();
-    bannerSuppression.value++;
+    SchedulerBinding.instance.addPostFrameCallback((_) {
+      if (!mounted || _counted) return;
+      _counted = true;
+      bannerSuppression.value++;
+    });
   }
 
   @override
   void dispose() {
-    bannerSuppression.value--;
+    if (_counted) {
+      _counted = false;
+      SchedulerBinding.instance.addPostFrameCallback((_) => bannerSuppression.value--);
+    }
     super.dispose();
   }
 
