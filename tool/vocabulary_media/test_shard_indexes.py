@@ -36,12 +36,12 @@ class ShardTest(unittest.TestCase):
                 found.update(shard["items"])
             self.assertEqual(found, source["items"])
 
-    def test_actual_v1_identical_1500_and_bounded_conversion(self):
+    def test_actual_v1_identical_1561_and_bounded_conversion(self):
         path = Path("content-packs/vocabulary")
         primary = json.loads((path / "app_media_index.json").read_bytes())
         zoom = json.loads((path / "app_media_index_512.json").read_bytes())
         self.assertEqual(primary["items"], zoom["items"])
-        self.assertEqual(len(primary["items"]), 1500)
+        self.assertEqual(len(primary["items"]), 1561)
         docs = build(primary, zoom)
         self.assertLessEqual(max(map(len, docs.values())), MAX_SHARD)
 
