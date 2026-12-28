@@ -277,8 +277,8 @@ Future<void> _checkScreen(
   List<String> problems,
   Map<String, int> counts,
 ) async {
-  router.go(Routes.home);
-  await tester.pump(const Duration(seconds: 1));
+  // Directly to the screen: passing through home first would attribute a
+  // home layout exception to whichever screen came next.
   router.go(path);
   await tester.pump(const Duration(seconds: 1));
   await settle(tester);
@@ -298,9 +298,11 @@ Future<void> _checkScreen(
     final error = tester.takeException();
     if (error != null) {
       problems.add('$path @${offset.round()}: layout exception: $error');
+      // ignore: avoid_print
+      print('A11Y_EXCEPTION_DETAILS $path ${error.runtimeType} $error');
       if (error is FlutterErrorDetails) {
         // ignore: avoid_print
-        print('A11Y_EXCEPTION_DETAILS $path ${error.toDiagnosticsNode().toStringDeep()}');
+        print('A11Y_EXCEPTION_DIAG $path ${error.toDiagnosticsNode().toStringDeep()}');
       }
     }
     for (final c in _controls(tester)) {
