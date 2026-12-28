@@ -7763,5 +7763,17 @@
   "packNotNativeReviewed": "A native speaker has not reviewed this content yet.",
   "@packNotNativeReviewed": {
     "description": "Disclosure on the language screen, from the manifest's native_reviewed flag. Behind a build flag until DECISIONS 16 is decided, and translated now so that decision stays a flag."
+  },
+  "learnWhoSaidIt": "Who said this?",
+  "@learnWhoSaidIt": {
+    "description": "Question after a dialogue and one replayed line. The two buttons are the speakers' names from the content, never letters, and the speaker's gender is not known, so keep the wording free of it where the language allows."
+  },
+  "learnWhoSaidItHint": "Listen to the whole dialogue, then hear one line again and choose who said it.",
+  "@learnWhoSaidItHint": {
+    "description": "Shown before the play button. The transcript stays hidden until the answer, so this line is what tells the learner the order."
+  },
+  "learnPlayLine": "Play the line",
+  "@learnPlayLine": {
+    "description": "Button that speaks the one line the question asks about. The line is not printed before the answer."
   }
 }
