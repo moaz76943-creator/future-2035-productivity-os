@@ -296,7 +296,13 @@ Future<void> _checkScreen(
       await settle(tester);
     }
     final error = tester.takeException();
-    if (error != null) problems.add('$path @${offset.round()}: layout exception: $error');
+    if (error != null) {
+      problems.add('$path @${offset.round()}: layout exception: $error');
+      if (error is FlutterErrorDetails) {
+        // ignore: avoid_print
+        print('A11Y_EXCEPTION_DETAILS $path ${error.toStringDeep()}');
+      }
+    }
     for (final c in _controls(tester)) {
       if (!seen.add('${c.role}|${c.label}|${c.rect.width.round()}x${c.rect.height.round()}')) {
         continue;
