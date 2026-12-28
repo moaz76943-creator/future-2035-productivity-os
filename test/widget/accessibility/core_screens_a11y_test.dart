@@ -282,10 +282,13 @@ Future<void> _checkScreen(
   final previousOnError = FlutterError.onError;
   FlutterError.onError = (details) {
     // ignore: avoid_print
-    print('A11Y_EXCEPTION_DIAG $path ${details.toDiagnosticsNode().toStringDeep()}');
+    print(
+      'A11Y_EXCEPTION_DIAG $path library=${details.library} '
+      'context=${details.context?.toStringDeep()} '
+      'exception=${details.exception} stack=${details.stack}',
+    );
     previousOnError?.call(details);
   };
-  addTearDown(() => FlutterError.onError = previousOnError);
   // Directly to the screen: passing through home first would attribute a
   // home layout exception to whichever screen came next.
   router.go(path);
@@ -293,6 +296,7 @@ Future<void> _checkScreen(
   await settle(tester);
   if (router.routerDelegate.currentConfiguration.isError) {
     problems.add('$path: not a registered route');
+    FlutterError.onError = previousOnError;
     return;
   }
   final seen = <String>{};
@@ -348,6 +352,7 @@ Future<void> _checkScreen(
     }
     if (pos == null || offset >= pos.maxScrollExtent) break;
   }
+  FlutterError.onError = previousOnError;
 }
 
 void main() {
