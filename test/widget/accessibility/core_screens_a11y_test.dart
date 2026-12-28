@@ -285,7 +285,7 @@ Future<void> _checkScreen(
     print(
       'A11Y_EXCEPTION_DIAG $path library=${details.library} '
       'context=${details.context?.toStringDeep()} '
-      'exception=${details.exception} stack=${details.stack}',
+      'exception=${details.exception} info=${details.informationCollector?.call().map((d) => d.toStringDeep()).join(' | ')}',
     );
     previousOnError?.call(details);
   };
@@ -391,7 +391,7 @@ void main() {
         print(
           'A11Y_EXCEPTION_DIAG library=${details.library} '
           'context=${details.context?.toStringDeep()} '
-          'exception=${details.exception} stack=${details.stack}',
+          'exception=${details.exception} info=${details.informationCollector?.call().map((d) => d.toStringDeep()).join(' | ')}',
         );
         previousOnError?.call(details);
       };
