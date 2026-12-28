@@ -1686,5 +1686,18 @@
   "learnLevelMasteryHint": "Kesinlik, anlam incelikleri ve zihninizde çevirmeden okunan daha uzun metinler",
   "learnLevelAdvancedHint": "Yazdığımız en kesin malzeme: deyimler, edatlar, ince hatalar ve geniş bir söz varlığı",
   "learnLevelLibraryHint": "Yolun dışında kalan her şey; istediğiniz zaman göz atmak ve aramak için açık",
-  "learnLevelUnit": "Ünite {unit} · {from}–{to}"
+  "learnLevelUnit": "Ünite {unit} · {from}–{to}",
+  "analyticsLearningTitle": "Öğrenme sayaçları",
+  "analyticsLearningNote": "Yalnızca bu cihazda sayılır. Hiçbir yere hiçbir şey gönderilmez.",
+  "analyticsLearningEmpty": "Bu dönemde henüz hiçbir şey sayılmadı. Bir oturumu bitirin veya birkaç karta cevap verin, sayaçlar burada görünsün.",
+  "statSessionCompletion": "Bitmiş oturumlar",
+  "statAgainReviews": "“Tekrar” cevapları",
+  "analyticsAgainDetail": "{total, plural, =1{1 tekrardan {again}} other{{total} tekrardan {again}}}",
+  "statOpenedUnfinished": "Açılmış, bitmemiş",
+  "analyticsTreatmentLabel": "Ek alıştırmadan sonra da kayıp gidiyor",
+  "analyticsTreatmentDetail": "{finished, plural, =1{1 bitmişten {failed} · {unfinished} bitmemiş} other{{finished} bitmişten {failed} · {unfinished} bitmemiş}}",
+  "analyticsStuckTitle": "Cevaplar en çok nerede kayıp gidiyor",
+  "analyticsStuckEmpty": "Bu dönemde henüz puanlanmış cevap yok.",
+  "analyticsStuckDetail": "{attempts, plural, =1{1 cevaptan {again} “Tekrar” idi} other{{attempts} cevaptan {again} “Tekrar” idi}}",
+  "analyticsStuckMore": "{count, plural, =1{1 bölüm daha} other{{count} bölüm daha}}"
 }

@@ -1686,5 +1686,18 @@
   "learnLevelMasteryHint": "Preciznost, nijanse značenja i dulji tekstovi bez prevođenja u glavi",
   "learnLevelAdvancedHint": "Najprecizniji materijal koji smo napisali: idiomi, prijedlozi, sitne pogreške i širok rječnik",
   "learnLevelLibraryHint": "Sve izvan puta, otvoreno za pregledavanje i pretraživanje kad god poželiš",
-  "learnLevelUnit": "Cjelina {unit} · {from}–{to}"
+  "learnLevelUnit": "Cjelina {unit} · {from}–{to}",
+  "analyticsLearningTitle": "Brojači učenja",
+  "analyticsLearningNote": "Broji se samo na ovom uređaju. Ništa se nigdje ne šalje.",
+  "analyticsLearningEmpty": "U ovom razdoblju još ništa nije izbrojeno. Dovršite sesiju ili odgovorite na nekoliko kartica i brojači će se pojaviti ovdje.",
+  "statSessionCompletion": "Dovršene sesije",
+  "statAgainReviews": "Odgovori „Ponovno“",
+  "analyticsAgainDetail": "{total, plural, one{{again} od {total} ponavljanja} few{{again} od {total} ponavljanja} other{{again} od {total} ponavljanja}}",
+  "statOpenedUnfinished": "Otvoreno, nedovršeno",
+  "analyticsTreatmentLabel": "I dalje izmiče nakon dodatne vježbe",
+  "analyticsTreatmentDetail": "{finished, plural, one{{failed} od {finished} dovršenog · {unfinished} nedovršeno} few{{failed} od {finished} dovršena · {unfinished} nedovršeno} other{{failed} od {finished} dovršenih · {unfinished} nedovršeno}}",
+  "analyticsStuckTitle": "Gdje odgovori najčešće izmiču",
+  "analyticsStuckEmpty": "U ovom razdoblju još nema ocijenjenih odgovora.",
+  "analyticsStuckDetail": "{attempts, plural, one{{again} od {attempts} odgovora bio je „Ponovno“} few{{again} od {attempts} odgovora bilo je „Ponovno“} other{{again} od {attempts} odgovora bilo je „Ponovno“}}",
+  "analyticsStuckMore": "{count, plural, one{još {count} odjeljak} few{još {count} odjeljka} other{još {count} odjeljaka}}"
 }

@@ -1686,5 +1686,18 @@
   "learnLevelMasteryHint": "Presisjon, betydningsnyanser og lengre tekster uten å oversette i hodet",
   "learnLevelAdvancedHint": "Det mest presise materialet vi har skrevet: idiomer, preposisjoner, fine feil og et bredt ordforråd",
   "learnLevelLibraryHint": "Alt utenfor stien, åpent å bla i og søke i når du vil",
-  "learnLevelUnit": "Enhet {unit} · {from}–{to}"
+  "learnLevelUnit": "Enhet {unit} · {from}–{to}",
+  "analyticsLearningTitle": "Læringstellere",
+  "analyticsLearningNote": "Telles bare på denne enheten. Ingenting sendes noe sted.",
+  "analyticsLearningEmpty": "Ingenting telt i denne perioden ennå. Fullfør en økt eller svar på noen kort, så vises tellerne her.",
+  "statSessionCompletion": "Fullførte økter",
+  "statAgainReviews": "«Igjen»-svar",
+  "analyticsAgainDetail": "{total, plural, =1{{again} av 1 repetisjon} other{{again} av {total} repetisjoner}}",
+  "statOpenedUnfinished": "Åpnet, ikke fullført",
+  "analyticsTreatmentLabel": "Glipper fortsatt etter ekstra øving",
+  "analyticsTreatmentDetail": "{finished, plural, =1{{failed} av 1 fullført · {unfinished} ikke fullført} other{{failed} av {finished} fullførte · {unfinished} ikke fullført}}",
+  "analyticsStuckTitle": "Hvor svar glipper mest",
+  "analyticsStuckEmpty": "Ingen vurderte svar i denne perioden ennå.",
+  "analyticsStuckDetail": "{attempts, plural, =1{{again} av 1 svar var «Igjen»} other{{again} av {attempts} svar var «Igjen»}}",
+  "analyticsStuckMore": "{count, plural, =1{1 del til} other{{count} deler til}}"
 }

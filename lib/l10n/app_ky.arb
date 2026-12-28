@@ -1686,5 +1686,18 @@
   "learnLevelMasteryHint": "Тактык, маанинин ичке айырмалары жана оюңузда которбой окулуучу узун тексттер",
   "learnLevelAdvancedHint": "Биз жазган эң так материал: идиомалар, жандоочтор, майда каталар жана кең сөздүк",
   "learnLevelLibraryHint": "Жолдон сырткары калгандын баары; каалаган убакта карап чыгууга жана издөөгө ачык",
-  "learnLevelUnit": "Бөлүм {unit} · {from}–{to}"
+  "learnLevelUnit": "Бөлүм {unit} · {from}–{to}",
+  "analyticsLearningTitle": "Окуу эсептегичтери",
+  "analyticsLearningNote": "Бул түзмөктө гана эсептелет. Эч жакка эч нерсе жөнөтүлбөйт.",
+  "analyticsLearningEmpty": "Бул мезгилде азырынча эч нерсе эсептелген жок. Бир сеансты бүтүрүңүз же бир нече картага жооп бериңиз, эсептегичтер бул жерде чыгат.",
+  "statSessionCompletion": "Бүткөн сеанстар",
+  "statAgainReviews": "«Кайра» жооптору",
+  "analyticsAgainDetail": "{total, plural, =1{1 кайталоонун {again}-и} other{{total} кайталоонун {again}-и}}",
+  "statOpenedUnfinished": "Ачылган, бүтө элек",
+  "analyticsTreatmentLabel": "Кошумча көнүгүүдөн кийин да тайгаланып кетет",
+  "analyticsTreatmentDetail": "{finished, plural, =1{1 бүткөндүн {failed}-и · {unfinished} бүтө элек} other{{finished} бүткөндүн {failed}-и · {unfinished} бүтө элек}}",
+  "analyticsStuckTitle": "Жооптор кайда көбүрөөк тайгаланып кетет",
+  "analyticsStuckEmpty": "Бул мезгилде азырынча бааланган жооптор жок.",
+  "analyticsStuckDetail": "{attempts, plural, =1{1 жооптун {again}-и «Кайра» болду} other{{attempts} жооптун {again}-и «Кайра» болду}}",
+  "analyticsStuckMore": "{count, plural, =1{дагы 1 бөлүм} other{дагы {count} бөлүм}}"
 }

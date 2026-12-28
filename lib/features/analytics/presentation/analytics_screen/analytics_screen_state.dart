@@ -152,6 +152,7 @@ class _Body extends ConsumerWidget {
           padding: const EdgeInsets.symmetric(horizontal: Space.page),
           child: _EstimatedCard(minutes: s.estimatedMinutesCompleted),
         ),
+        _LearningCounters(snapshot: s),
         _DayChartCard(
           title: l10n.chartFocusByDay,
           days: s.focusByDay,

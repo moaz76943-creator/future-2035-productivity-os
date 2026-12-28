@@ -1686,5 +1686,18 @@
   "learnLevelMasteryHint": "නිරවද්‍යතාව, අර්ථයේ සියුම් වෙනස්කම් සහ සිතින් පරිවර්තනය නොකර කියවන දිගු පාඨ",
   "learnLevelAdvancedHint": "අප ලියූ වඩාත් නිරවද්‍ය ද්‍රව්‍යය: රූඪි, නිපාත, සියුම් වැරදි සහ පුළුල් වචන මාලාවක්",
   "learnLevelLibraryHint": "මගින් පිටත ඇති සියල්ල, ඔබට අවශ්‍ය ඕනෑම විටෙක බැලීමට හා සෙවීමට විවෘතයි",
-  "learnLevelUnit": "ඒකකය {unit} · {from}–{to}"
+  "learnLevelUnit": "ඒකකය {unit} · {from}–{to}",
+  "analyticsLearningTitle": "ඉගෙනීමේ කවුන්ටර",
+  "analyticsLearningNote": "මෙම උපාංගයේ පමණක් ගණන් කරයි. කිසිවක් කොහෙවත් යවන්නේ නැත.",
+  "analyticsLearningEmpty": "මෙම කාලය තුළ තවම කිසිවක් ගණන් කර නැත. සැසියක් අවසන් කරන්න හෝ කාඩ් කිහිපයකට පිළිතුරු දෙන්න, කවුන්ටර මෙහි පෙනේවි.",
+  "statSessionCompletion": "අවසන් කළ සැසි",
+  "statAgainReviews": "“නැවත” පිළිතුරු",
+  "analyticsAgainDetail": "{total, plural, =1{සමාලෝචන 1කින් {again}} other{සමාලෝචන {total}කින් {again}}}",
+  "statOpenedUnfinished": "විවෘතයි, අවසන් නැත",
+  "analyticsTreatmentLabel": "අමතර පුහුණුවෙන් පසුවත් ගිලිහී යයි",
+  "analyticsTreatmentDetail": "{finished, plural, =1{අවසන් කළ 1කින් {failed} · {unfinished} අවසන් නැත} other{අවසන් කළ {finished}කින් {failed} · {unfinished} අවසන් නැත}}",
+  "analyticsStuckTitle": "පිළිතුරු වැඩියෙන්ම ගිලිහෙන්නේ කොහේද",
+  "analyticsStuckEmpty": "මෙම කාලය තුළ තවම ඇගයූ පිළිතුරු නැත.",
+  "analyticsStuckDetail": "{attempts, plural, =1{පිළිතුරු 1කින් {again} “නැවත” විය} other{පිළිතුරු {attempts}කින් {again} “නැවත” විය}}",
+  "analyticsStuckMore": "{count, plural, =1{තවත් කොටස් 1ක්} other{තවත් කොටස් {count}ක්}}"
 }

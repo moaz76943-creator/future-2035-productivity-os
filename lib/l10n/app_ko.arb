@@ -1686,5 +1686,18 @@
   "learnLevelMasteryHint": "정확함, 의미의 미묘한 차이, 머릿속으로 번역하지 않고 읽는 긴 글",
   "learnLevelAdvancedHint": "저희가 쓴 가장 정확한 자료예요: 관용 표현, 전치사, 세밀한 오류, 폭넓은 어휘",
   "learnLevelLibraryHint": "경로 너머의 모든 것. 언제든 자유롭게 둘러보고 검색할 수 있어요",
-  "learnLevelUnit": "단원 {unit} · {from}–{to}"
+  "learnLevelUnit": "단원 {unit} · {from}–{to}",
+  "analyticsLearningTitle": "학습 카운터",
+  "analyticsLearningNote": "이 기기에서만 셉니다. 어디에도 전송되지 않습니다.",
+  "analyticsLearningEmpty": "이 기간에는 아직 센 것이 없습니다. 세션을 마치거나 카드 몇 장에 답하면 카운터가 여기에 표시됩니다.",
+  "statSessionCompletion": "마친 세션",
+  "statAgainReviews": "“다시” 답변",
+  "analyticsAgainDetail": "{total, plural, other{복습 {total}회 중 {again}회}}",
+  "statOpenedUnfinished": "열었지만 마치지 않음",
+  "analyticsTreatmentLabel": "추가 연습 뒤에도 여전히 빠져나감",
+  "analyticsTreatmentDetail": "{finished, plural, other{마친 {finished}개 중 {failed}개 · 마치지 않음 {unfinished}개}}",
+  "analyticsStuckTitle": "답변이 가장 많이 빠져나가는 곳",
+  "analyticsStuckEmpty": "이 기간에는 아직 채점된 답변이 없습니다.",
+  "analyticsStuckDetail": "{attempts, plural, other{답변 {attempts}개 중 {again}개가 “다시”}}",
+  "analyticsStuckMore": "{count, plural, other{섹션 {count}개 더}}"
 }

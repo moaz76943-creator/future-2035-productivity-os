@@ -1686,5 +1686,18 @@
   "learnLevelMasteryHint": "Dəqiqlik, məna çalarları və başınızda tərcümə etmədən daha uzun mətnlər",
   "learnLevelAdvancedHint": "Yazdığımız ən dəqiq material: idiomlar, qoşmalar, incə səhvlər və geniş lüğət",
   "learnLevelLibraryHint": "Yoldan kənarda qalan hər şey; istədiyiniz vaxt vərəqləmək və axtarmaq üçün açıqdır",
-  "learnLevelUnit": "Bölmə {unit} · {from}–{to}"
+  "learnLevelUnit": "Bölmə {unit} · {from}–{to}",
+  "analyticsLearningTitle": "Öyrənmə sayğacları",
+  "analyticsLearningNote": "Yalnız bu cihazda hesablanır. Heç yerə heç nə göndərilmir.",
+  "analyticsLearningEmpty": "Bu müddətdə hələ heç nə hesablanmayıb. Bir sessiyanı bitirin və ya bir neçə karta cavab verin, sayğaclar burada görünəcək.",
+  "statSessionCompletion": "Bitmiş sessiyalar",
+  "statAgainReviews": "“Yenidən” cavabları",
+  "analyticsAgainDetail": "{total, plural, =1{1 təkrarın {again}-i} other{{total} təkrarın {again}-i}}",
+  "statOpenedUnfinished": "Açılmış, bitməmiş",
+  "analyticsTreatmentLabel": "Əlavə məşqdən sonra da sürüşür",
+  "analyticsTreatmentDetail": "{finished, plural, =1{1 bitmişin {failed}-i · {unfinished} bitməmiş} other{{finished} bitmişin {failed}-i · {unfinished} bitməmiş}}",
+  "analyticsStuckTitle": "Cavabların ən çox sürüşdüyü yer",
+  "analyticsStuckEmpty": "Bu müddətdə hələ qiymətləndirilmiş cavab yoxdur.",
+  "analyticsStuckDetail": "{attempts, plural, =1{1 cavabın {again}-i “Yenidən” idi} other{{attempts} cavabın {again}-i “Yenidən” idi}}",
+  "analyticsStuckMore": "{count, plural, =1{1 bölmə də} other{{count} bölmə də}}"
 }

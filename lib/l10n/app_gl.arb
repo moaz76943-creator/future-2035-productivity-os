@@ -1686,5 +1686,18 @@
   "learnLevelMasteryHint": "Precisión, matices de significado e textos máis longos sen traducir na cabeza",
   "learnLevelAdvancedHint": "O material máis preciso que escribimos: expresións, preposicións, erros finos e un vocabulario amplo",
   "learnLevelLibraryHint": "Todo o que queda fóra do camiño, aberto para explorar e buscar cando queiras",
-  "learnLevelUnit": "Unidade {unit} · {from}–{to}"
+  "learnLevelUnit": "Unidade {unit} · {from}–{to}",
+  "analyticsLearningTitle": "Contadores de aprendizaxe",
+  "analyticsLearningNote": "Cóntase só neste dispositivo. Non se envía nada a ningures.",
+  "analyticsLearningEmpty": "Aínda non se contou nada neste período. Remata unha sesión ou responde unhas tarxetas e os contadores aparecerán aquí.",
+  "statSessionCompletion": "Sesións rematadas",
+  "statAgainReviews": "Respostas «De novo»",
+  "analyticsAgainDetail": "{total, plural, =1{{again} de 1 repaso} other{{again} de {total} repasos}}",
+  "statOpenedUnfinished": "Aberto, sen rematar",
+  "analyticsTreatmentLabel": "Segue escapando tras a práctica extra",
+  "analyticsTreatmentDetail": "{finished, plural, =1{{failed} de 1 rematado · {unfinished} sen rematar} other{{failed} de {finished} rematados · {unfinished} sen rematar}}",
+  "analyticsStuckTitle": "Onde escapan máis as respostas",
+  "analyticsStuckEmpty": "Aínda non hai respostas cualificadas neste período.",
+  "analyticsStuckDetail": "{attempts, plural, =1{{again} de 1 resposta foi «De novo»} other{{again} de {attempts} respostas foron «De novo»}}",
+  "analyticsStuckMore": "{count, plural, =1{1 sección máis} other{{count} seccións máis}}"
 }

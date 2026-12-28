@@ -1686,5 +1686,18 @@
   "learnLevelMasteryHint": "सटीकता, अर्थ के बारीक अंतर और मन में अनुवाद किए बिना लंबे पाठ",
   "learnLevelAdvancedHint": "हमारी लिखी सबसे सटीक सामग्री: मुहावरे, परसर्ग, बारीक गलतियाँ और विस्तृत शब्दावली",
   "learnLevelLibraryHint": "रास्ते से बाहर का सब कुछ, जब चाहें देखने और खोजने के लिए खुला",
-  "learnLevelUnit": "इकाई {unit} · {from}–{to}"
+  "learnLevelUnit": "इकाई {unit} · {from}–{to}",
+  "analyticsLearningTitle": "सीखने के काउंटर",
+  "analyticsLearningNote": "केवल इसी डिवाइस पर गिना जाता है। कहीं कुछ नहीं भेजा जाता।",
+  "analyticsLearningEmpty": "इस अवधि में अभी कुछ नहीं गिना गया है। एक सत्र पूरा करें या कुछ कार्डों के उत्तर दें, काउंटर यहाँ दिखेंगे।",
+  "statSessionCompletion": "पूरे हुए सत्र",
+  "statAgainReviews": "“फिर से” उत्तर",
+  "analyticsAgainDetail": "{total, plural, =1{1 समीक्षा में से {again}} other{{total} समीक्षाओं में से {again}}}",
+  "statOpenedUnfinished": "खुला, अधूरा",
+  "analyticsTreatmentLabel": "अतिरिक्त अभ्यास के बाद भी फिसल जाता है",
+  "analyticsTreatmentDetail": "{finished, plural, =1{1 पूरे में से {failed} · {unfinished} अधूरे} other{{finished} पूरे में से {failed} · {unfinished} अधूरे}}",
+  "analyticsStuckTitle": "उत्तर सबसे ज़्यादा कहाँ फिसलते हैं",
+  "analyticsStuckEmpty": "इस अवधि में अभी कोई मूल्यांकित उत्तर नहीं है।",
+  "analyticsStuckDetail": "{attempts, plural, =1{1 उत्तर में से {again} “फिर से” था} other{{attempts} उत्तरों में से {again} “फिर से” थे}}",
+  "analyticsStuckMore": "{count, plural, =1{1 और अनुभाग} other{{count} और अनुभाग}}"
 }

@@ -1686,5 +1686,18 @@
   "learnLevelMasteryHint": "Дакладнасць, адценні значэння і даўжэйшыя тэксты без перакладу ў галаве",
   "learnLevelAdvancedHint": "Самая дакладная матэрыя, якую мы напісалі: ідыёмы, прыназоўнікі, тонкія памылкі і шырокі слоўнік",
   "learnLevelLibraryHint": "Усё па-за шляхам, адкрытае для прагляду і пошуку ў любы час",
-  "learnLevelUnit": "Раздзел {unit} · {from}–{to}"
+  "learnLevelUnit": "Раздзел {unit} · {from}–{to}",
+  "analyticsLearningTitle": "Лічыльнікі навучання",
+  "analyticsLearningNote": "Лічыцца толькі на гэтай прыладзе. Нічога нікуды не адпраўляецца.",
+  "analyticsLearningEmpty": "У гэтым перыядзе яшчэ нічога не падлічана. Завяршыце сеанс або адкажыце на некалькі картак, і лічыльнікі з'явяцца тут.",
+  "statSessionCompletion": "Завершаныя сеансы",
+  "statAgainReviews": "Адказы «Зноў»",
+  "analyticsAgainDetail": "{total, plural, one{{again} з {total} паўтарэння} few{{again} з {total} паўтарэнняў} many{{again} з {total} паўтарэнняў} other{{again} з {total} паўтарэння}}",
+  "statOpenedUnfinished": "Адкрыта, не завершана",
+  "analyticsTreatmentLabel": "Усё яшчэ выслізгвае пасля дадатковай практыкі",
+  "analyticsTreatmentDetail": "{finished, plural, one{{failed} з {finished} завершанага · {unfinished} не завершана} few{{failed} з {finished} завершаных · {unfinished} не завершана} many{{failed} з {finished} завершаных · {unfinished} не завершана} other{{failed} з {finished} завершанага · {unfinished} не завершана}}",
+  "analyticsStuckTitle": "Дзе адказы выслізгваюць часцей за ўсё",
+  "analyticsStuckEmpty": "У гэтым перыядзе яшчэ няма ацэненых адказаў.",
+  "analyticsStuckDetail": "{attempts, plural, one{{again} з {attempts} адказу было «Зноў»} few{{again} з {attempts} адказаў было «Зноў»} many{{again} з {attempts} адказаў было «Зноў»} other{{again} з {attempts} адказу было «Зноў»}}",
+  "analyticsStuckMore": "{count, plural, one{яшчэ {count} раздзел} few{яшчэ {count} раздзелы} many{яшчэ {count} раздзелаў} other{яшчэ {count} раздзелу}}"
 }

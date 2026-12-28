@@ -1686,5 +1686,18 @@
   "learnLevelMasteryHint": "కచ్చితత్వం, అర్థంలోని సూక్ష్మ తేడాలు మరియు మనసులో అనువదించకుండా చదివే పొడవైన పాఠాలు",
   "learnLevelAdvancedHint": "మేము రాసిన అత్యంత కచ్చితమైన విషయం: జాతీయాలు, విభక్తులు, సూక్ష్మ తప్పులు మరియు విస్తృత పదజాలం",
   "learnLevelLibraryHint": "దారికి వెలుపల ఉన్నదంతా, మీరు కోరుకున్నప్పుడు చూడటానికి, వెతకటానికి తెరిచి ఉంది",
-  "learnLevelUnit": "యూనిట్ {unit} · {from}–{to}"
+  "learnLevelUnit": "యూనిట్ {unit} · {from}–{to}",
+  "analyticsLearningTitle": "నేర్చుకునే కౌంటర్లు",
+  "analyticsLearningNote": "ఈ పరికరంలో మాత్రమే లెక్కించబడుతుంది. ఎక్కడికీ ఏదీ పంపబడదు.",
+  "analyticsLearningEmpty": "ఈ కాలంలో ఇంకా ఏదీ లెక్కించబడలేదు. ఒక సెషన్ పూర్తి చేయండి లేదా కొన్ని కార్డులకు సమాధానం ఇవ్వండి, కౌంటర్లు ఇక్కడ కనిపిస్తాయి.",
+  "statSessionCompletion": "పూర్తయిన సెషన్లు",
+  "statAgainReviews": "“మళ్లీ” సమాధానాలు",
+  "analyticsAgainDetail": "{total, plural, =1{1 సమీక్షలో {again}} other{{total} సమీక్షల్లో {again}}}",
+  "statOpenedUnfinished": "తెరిచారు, పూర్తి కాలేదు",
+  "analyticsTreatmentLabel": "అదనపు అభ్యాసం తర్వాత కూడా జారిపోతుంది",
+  "analyticsTreatmentDetail": "{finished, plural, =1{1 పూర్తయినదానిలో {failed} · {unfinished} పూర్తి కాలేదు} other{{finished} పూర్తయినవాటిలో {failed} · {unfinished} పూర్తి కాలేదు}}",
+  "analyticsStuckTitle": "సమాధానాలు ఎక్కడ ఎక్కువగా జారిపోతాయి",
+  "analyticsStuckEmpty": "ఈ కాలంలో ఇంకా మూల్యాంకనం చేసిన సమాధానాలు లేవు.",
+  "analyticsStuckDetail": "{attempts, plural, =1{1 సమాధానంలో {again} “మళ్లీ” అయింది} other{{attempts} సమాధానాల్లో {again} “మళ్లీ” అయ్యాయి}}",
+  "analyticsStuckMore": "{count, plural, =1{మరో 1 విభాగం} other{మరో {count} విభాగాలు}}"
 }

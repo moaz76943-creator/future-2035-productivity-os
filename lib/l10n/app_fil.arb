@@ -1686,5 +1686,18 @@
   "learnLevelMasteryHint": "Katumpakan, pinong pagkakaiba ng kahulugan at mas mahahabang teksto nang walang pagsasalin sa isip",
   "learnLevelAdvancedHint": "Ang pinakatumpak na materyal na isinulat namin: mga idyoma, pang-ukol, pinong pagkakamali at malawak na bokabularyo",
   "learnLevelLibraryHint": "Lahat ng lagpas sa landas, bukas na tingnan at hanapin anumang oras mo gusto",
-  "learnLevelUnit": "Yunit {unit} · {from}–{to}"
+  "learnLevelUnit": "Yunit {unit} · {from}–{to}",
+  "analyticsLearningTitle": "Mga counter sa pagkatuto",
+  "analyticsLearningNote": "Binibilang lang sa device na ito. Walang ipinapadala kahit saan.",
+  "analyticsLearningEmpty": "Wala pang nabibilang sa panahong ito. Tapusin ang isang session o sagutan ang ilang card at lalabas dito ang mga counter.",
+  "statSessionCompletion": "Natapos na mga session",
+  "statAgainReviews": "Mga sagot na “Muli”",
+  "analyticsAgainDetail": "{total, plural, =1{{again} sa 1 review} other{{again} sa {total} review}}",
+  "statOpenedUnfinished": "Binuksan, hindi natapos",
+  "analyticsTreatmentLabel": "Nakakawala pa rin pagkatapos ng dagdag na pagsasanay",
+  "analyticsTreatmentDetail": "{finished, plural, =1{{failed} sa 1 natapos · {unfinished} hindi natapos} other{{failed} sa {finished} natapos · {unfinished} hindi natapos}}",
+  "analyticsStuckTitle": "Kung saan pinakamakawala ang mga sagot",
+  "analyticsStuckEmpty": "Wala pang na-grade na sagot sa panahong ito.",
+  "analyticsStuckDetail": "{attempts, plural, =1{{again} sa 1 sagot ay “Muli”} other{{again} sa {attempts} sagot ay “Muli”}}",
+  "analyticsStuckMore": "{count, plural, =1{1 pang seksyon} other{{count} pang seksyon}}"
 }
