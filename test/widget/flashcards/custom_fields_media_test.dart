@@ -93,4 +93,42 @@ void main() {
     expect(find.text(l10n.flashcardsPlayAudio), findsNothing);
     await closeEnv(tester, env);
   });
+
+  testWidgets('layout sheet: deleting a custom field offers undo in place', (tester) async {
+    final env = TestEnv();
+    final repo = FlashcardsRepository(env.db, env.clock);
+    late String deck;
+    await tester.runAsync(() async {
+      deck = await repo.createDeck('German', color: 0xFF6C4CFF);
+      await repo.saveLayout(
+        deck,
+        const CardLayout(
+          customFields: [
+            CustomField(id: 'c1', name: 'Plural'),
+            CustomField(id: 'c2', name: 'Article'),
+          ],
+        ),
+      );
+    });
+    await pumpScreen(tester, DeckScreen(deckId: deck), env: env);
+    await settle(tester);
+    await tester.tap(find.byKey(const Key('deckMenu')));
+    await settle(tester);
+    await tester.tap(find.byKey(const Key('deckMenu_layout')));
+    await settle(tester);
+    final l10n = AppLocalizations.of(tester.element(find.byType(DeckScreen)));
+    await tester.ensureVisible(find.byKey(const Key('customDelete_c1')));
+    await settle(tester);
+    await tester.tap(find.byKey(const Key('customDelete_c1')));
+    await settle(tester);
+    expect(find.byKey(const Key('customName_c1')), findsNothing);
+    expect(find.text(l10n.actionUndo), findsOneWidget);
+    await tester.tap(find.text(l10n.actionUndo));
+    await settle(tester);
+    expect(find.byKey(const Key('customName_c1')), findsOneWidget);
+    final layout = (await tester.runAsync(() => repo.layout(deck)))!;
+    expect(layout.customFields.map((f) => f.id), ['c1', 'c2']);
+    expect(layout.customFields.first.name, 'Plural');
+    await closeEnv(tester, env);
+  });
 }
