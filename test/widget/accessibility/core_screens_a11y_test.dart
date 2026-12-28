@@ -287,6 +287,7 @@ Future<void> _checkScreen(
     return;
   }
   final seen = <String>{};
+  final reported = <String>{};
   for (var offset = 0.0; ; offset += _view.height * 0.6) {
     final pos = _mainScroll(tester);
     if (pos != null && offset > 0) {
@@ -300,19 +301,25 @@ Future<void> _checkScreen(
       if (!seen.add('${c.role}|${c.label}|${c.rect.width.round()}x${c.rect.height.round()}')) {
         continue;
       }
-      counts[path] = (counts[path] ?? 0) + 1;
-      if (c.label.isEmpty) {
+      if (reported.add('${c.role}|${c.label}')) counts[path] = (counts[path] ?? 0) + 1;
+      if (c.label.isEmpty && reported.add('unlabeled|${c.role}|${c.rect.center}')) {
         problems.add('$path: unlabeled ${c.role} at ${c.rect}');
       }
-      // Fully inside the viewport only: a partly scrolled-off control reports
-      // its clipped size, and a horizontal row clips its edge items.
+      // Well inside the viewport only: the semantics rect of a control partly
+      // under the pinned header or the floating bottom bar is its clipped
+      // visible slice (a 48px icon button reported 7.5px tall), and a
+      // horizontal row clips its edge items. A genuinely small target is
+      // still caught once scrolling brings it into the middle band.
       final fullyVisible =
-          c.rect.top > 1 &&
-          c.rect.bottom < _view.height - 1 &&
+          c.rect.top > 110 &&
+          c.rect.bottom < _view.height - 110 &&
           c.rect.left > 1 &&
           c.rect.right < _view.width - 1 &&
           !c.inHScroll;
-      if (fullyVisible && c.role != 'textField' && (c.rect.width < 44 || c.rect.height < 44)) {
+      if (fullyVisible &&
+          c.role != 'textField' &&
+          (c.rect.width < 44 || c.rect.height < 44) &&
+          reported.add('small|${c.role}|${c.label}')) {
         problems.add('$path: "${c.label}" touch target ${c.rect.size}');
       }
     }
