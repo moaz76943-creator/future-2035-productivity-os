@@ -277,6 +277,15 @@ Future<void> _checkScreen(
   List<String> problems,
   Map<String, int> counts,
 ) async {
+  // takeException() keeps only the summary; capture the full diagnostics
+  // (which widget, which creator chain) as the framework reports them.
+  final previousOnError = FlutterError.onError;
+  FlutterError.onError = (details) {
+    // ignore: avoid_print
+    print('A11Y_EXCEPTION_DIAG $path ${details.toDiagnosticsNode().toStringDeep()}');
+    previousOnError?.call(details);
+  };
+  addTearDown(() => FlutterError.onError = previousOnError);
   // Directly to the screen: passing through home first would attribute a
   // home layout exception to whichever screen came next.
   router.go(path);
