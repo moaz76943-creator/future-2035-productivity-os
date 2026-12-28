@@ -1,5 +1,3 @@
-import 'dart:math' as math;
-
 /// Tracing a letter by hand, judged by coverage and nothing else.
 ///
 /// This is deliberately not handwriting recognition: no model, no OCR, no
@@ -19,6 +17,8 @@ import 'dart:math' as math;
 /// and a Hangul syllable are both ink in a square, and mirroring either
 /// for the interface direction would teach a backwards letter.
 library;
+
+import 'dart:math' as math;
 
 /// One sampled point of a stroke, normalised to the board square.
 class TracePoint {
