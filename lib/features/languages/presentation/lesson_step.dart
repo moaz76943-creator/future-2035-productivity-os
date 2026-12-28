@@ -18,6 +18,7 @@ import 'explanation_screens.dart';
 import 'learn_widgets.dart';
 import 'letters_screen.dart';
 import 'lesson_check_card.dart';
+import 'dialogue_listening.dart';
 import 'listening_letters.dart';
 import 'more_sections.dart';
 import 'reading_screens.dart';
@@ -69,18 +70,25 @@ class LessonStep extends ConsumerWidget {
   /// and never schedules anything a second time.
   final void Function(int correct, int total) onFinished;
 
-  ContentSection get section => ContentSection.byId(item.section) ?? ContentSection.words;
+  ContentSection get section =>
+      ContentSection.byId(item.section) ?? ContentSection.words;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final check = _check(context, ref);
-    final body = KeyedSubtree(key: const ValueKey('lessonBody'), child: _body(context, ref));
+    final body = KeyedSubtree(
+      key: const ValueKey('lessonBody'),
+      child: _body(context, ref),
+    );
     if (check == null) return body;
     final card = KeyedSubtree(key: const ValueKey('lessonCheck'), child: check);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: review
-          ? [card, if (answered) ...[const SizedBox(height: Space.md), body]]
+          ? [
+              card,
+              if (answered) ...[const SizedBox(height: Space.md), body],
+            ]
           : [body, const SizedBox(height: Space.md), card],
     );
   }
@@ -143,8 +151,10 @@ class LessonStep extends ConsumerWidget {
 
   Widget _body(BuildContext context, WidgetRef ref) {
     final r = record;
-    Column column(List<Widget> children) =>
-        Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: children);
+    Column column(List<Widget> children) => Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: children,
+    );
     // The heading a page would have carried in its title bar. Only the
     // sections whose check lives inside the body get one here: a review
     // card that printed the record's title above its question would often
@@ -162,7 +172,11 @@ class LessonStep extends ConsumerWidget {
       'verbs' => _verb(context, ref),
       'conversations' => titled(column(dialogueBody(context, args, r))),
       'collocations' => column([
-        Directed(r.s('form') ?? '', tag: args.tag, style: context.text.titleLarge),
+        Directed(
+          r.s('form') ?? '',
+          tag: args.tag,
+          style: context.text.titleLarge,
+        ),
         const SizedBox(height: Space.sm),
         ...collocationBody(context, args, r),
       ]),
@@ -185,12 +199,20 @@ class LessonStep extends ConsumerWidget {
       'synonyms_antonyms' => synonymCard(context, args, r),
       'common_errors' => commonErrorCard(context, args, r),
       'idioms' => column([
-        Directed(r.s('idiom') ?? '', tag: args.tag, style: context.text.titleLarge),
+        Directed(
+          r.s('idiom') ?? '',
+          tag: args.tag,
+          style: context.text.titleLarge,
+        ),
         const SizedBox(height: Space.sm),
         ...idiomBody(context, args, r),
       ]),
       'prepositions' => column([
-        Directed(r.s('adposition') ?? '', tag: args.tag, style: context.text.titleLarge),
+        Directed(
+          r.s('adposition') ?? '',
+          tag: args.tag,
+          style: context.text.titleLarge,
+        ),
         const SizedBox(height: Space.sm),
         ...prepositionBody(context, args, r),
       ]),
@@ -204,13 +226,20 @@ class LessonStep extends ConsumerWidget {
       ),
       'listening' =>
         r.s('mode') == 'dialogue_listening'
-            ? DialogueListeningBody(args: args, record: r)
+            ? DialogueListeningBody(
+                args: args,
+                record: r,
+                // A dialogue the builder could not ask about fairly
+                // never calls this, and the player gives it its own
+                // Done button instead of stranding the lesson.
+                onGraded: (ok) => onFinished(ok ? 1 : 0, 1),
+              )
             : DictationBody(
                 args: args,
                 record: r,
                 onGraded: (ok) => onFinished(ok ? 1 : 0, 1),
               ),
-            // A task's title is Arabic because the task is, so it keeps its
+      // A task's title is Arabic because the task is, so it keeps its
       // own tag rather than taking the language being learned.
       'goal_tracks' => column([
         Directed(
@@ -268,7 +297,10 @@ class LessonStep extends ConsumerWidget {
           ],
           if (caption.isNotEmpty) ...[
             const SizedBox(height: Space.xs),
-            Text(caption, style: context.text.bodyMedium?.copyWith(color: context.lux.ink3)),
+            Text(
+              caption,
+              style: context.text.bodyMedium?.copyWith(color: context.lux.ink3),
+            ),
           ],
         ],
       ),
@@ -331,7 +363,10 @@ class LessonStep extends ConsumerWidget {
         return Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: review
-              ? [card, if (answered) ...[const SizedBox(height: Space.md), view]]
+              ? [
+                  card,
+                  if (answered) ...[const SizedBox(height: Space.md), view],
+                ]
               : [view, const SizedBox(height: Space.md), card],
         );
       },

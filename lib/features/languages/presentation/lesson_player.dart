@@ -9,6 +9,7 @@ import '../domain/content_manifest.dart';
 import '../domain/content_srs.dart';
 import '../domain/lesson_check.dart';
 import '../domain/record_access.dart';
+import '../domain/who_said_it.dart';
 import 'daily_path_catalog.dart';
 import 'learn_widgets.dart';
 import 'lesson_step.dart';
@@ -110,9 +111,15 @@ class _LessonPlayerState extends ConsumerState<LessonPlayer> {
     if (choice != null) return true;
     return switch (item.section) {
       'verbs' || 'exercises' => true,
-      'common_errors' => record.s('wrong_form') != null && record.s('correct_form') != null,
-      'listening' => record.s('mode') != 'dialogue_listening',
-      'graded_texts' || 'stories' || 'goal_tracks' => record.maps('questions').isNotEmpty,
+      'common_errors' =>
+        record.s('wrong_form') != null && record.s('correct_form') != null,
+      // A dialogue grades only where the builder found a fair turn and
+      // the pack still holds it; the rest is listening, marked done.
+      'listening' =>
+        record.s('mode') != 'dialogue_listening' || whoSaidIt(record) != null,
+      'graded_texts' ||
+      'stories' ||
+      'goal_tracks' => record.maps('questions').isNotEmpty,
       _ => false,
     };
   }
@@ -139,7 +146,9 @@ class _LessonPlayerState extends ConsumerState<LessonPlayer> {
       title: l10n.learnPathToday,
       hue: ModuleHue.flashcards,
       slivers: [
-        SliverToBoxAdapter(child: _finished ? _summary(context) : _step(context)),
+        SliverToBoxAdapter(
+          child: _finished ? _summary(context) : _step(context),
+        ),
       ],
     );
   }
@@ -216,7 +225,9 @@ class _LessonPlayerState extends ConsumerState<LessonPlayer> {
                 key: const Key('learnLessonNext'),
                 onPressed: _next,
                 child: Text(
-                  _index + 1 >= widget.items.length ? l10n.actionDone : l10n.actionContinue,
+                  _index + 1 >= widget.items.length
+                      ? l10n.actionDone
+                      : l10n.actionContinue,
                 ),
               )
             else if (record != null && !graded)

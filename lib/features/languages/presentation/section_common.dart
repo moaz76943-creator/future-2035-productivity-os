@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../../app/localization/app_format.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
+import '../../../core/text/apostrophe_fold.dart';
 import '../../../shared/widgets/async_value_view.dart';
 import '../../../shared/widgets/module_scaffold.dart';
 import '../application/learn_providers.dart';
@@ -16,6 +17,10 @@ import '../domain/language_codes.dart';
 import '../domain/record_access.dart';
 import 'add_to_study.dart';
 import 'learn_widgets.dart';
+
+// Directed lives with localeOfTag in learn_widgets.dart now; this file was
+// at the 400-line limit before the locale arrived. Callers keep their import.
+export 'learn_widgets.dart' show Directed;
 
 /// The pair every section screen opens with, so no screen re-derives a code
 /// and drifts from the table in language_codes.dart.
@@ -70,6 +75,9 @@ class _SectionListState extends ConsumerState<SectionList> {
   final _search = TextEditingController();
   String _query = '';
 
+  /// Search matches the word, not the keyboard that typed its apostrophe.
+  String _fold(String s) => foldApostrophes(s.toLowerCase(), lang: widget.args.contentCode);
+
   @override
   void dispose() {
     _search.dispose();
@@ -101,7 +109,7 @@ class _SectionListState extends ConsumerState<SectionList> {
               for (final r in all)
                 if ((_level == null || levelOf(r) == _level) &&
                     (_query.isEmpty ||
-                        widget.searchText(r).toLowerCase().contains(_query)))
+                        _fold(widget.searchText(r)).contains(_query)))
                   r,
             ];
             return SliverMainAxisGroup(
@@ -118,7 +126,7 @@ class _SectionListState extends ConsumerState<SectionList> {
                           hintText: l10n.learnSearchInSection(widget.title),
                           prefixIcon: const Icon(Icons.search_rounded),
                         ),
-                        onChanged: (v) => setState(() => _query = v.trim().toLowerCase()),
+                        onChanged: (v) => setState(() => _query = _fold(v.trim())),
                       ),
                       if (levels.length > 1) ...[
                         const SizedBox(height: Space.sm),
@@ -212,21 +220,6 @@ class DetailPage extends StatelessWidget {
         child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: children),
       ),
     ],
-  );
-}
-
-/// Text in its own direction, whatever the interface is doing.
-class Directed extends StatelessWidget {
-  const Directed(this.text, {super.key, required this.tag, this.style});
-
-  final String text;
-  final String tag;
-  final TextStyle? style;
-
-  @override
-  Widget build(BuildContext context) => Directionality(
-    textDirection: directionOfTag(tag),
-    child: Text(text, style: style ?? context.text.bodyLarge),
   );
 }
 

@@ -78,33 +78,69 @@ SupportedLanguage? languageOfContent(String contentCode) {
   return null;
 }
 
-/// Direction of material in [tag], which is not the interface's direction.
-/// A German interface showing Shahmukhi sentences lays the sentences out
-/// right to left and keeps its own buttons where they were.
-TextDirection directionOfTag(String tag) {
+/// The locale of material in [tag], which is not the interface's locale.
+///
+/// A registered tag keeps its own locale, script and region included.
+/// Gloss codes ('ar', 'en') and content spellings ('zh_Hant', 'tg-TJ') are
+/// not always registered full tags, so those are parsed instead of dropped:
+/// failing open used to lay Arabic out backwards, and a Text with no locale
+/// gets the interface's font fallback and line breaking, which is how
+/// Japanese content ends up in a Chinese face.
+Locale localeOfTag(String tag) {
   final known = AppLocales.byTag(tag);
-  if (known != null) return known.isRtl ? TextDirection.rtl : TextDirection.ltr;
-  // Gloss codes ('ar', 'en') and content spellings are not always registered
-  // full tags. Failing open to LTR used to lay Arabic out backwards whenever
-  // a caller passed one; parse the script instead.
+  if (known != null) return known.locale;
   final parts = tag.replaceAll('_', '-').split('-');
   final script = parts.skip(1).where((p) => p.length == 4).firstOrNull;
-  final locale = Locale.fromSubtags(
+  final region = parts.skip(1).where((p) => p.length != 4).firstOrNull;
+  return Locale.fromSubtags(
     languageCode: parts.first.toLowerCase(),
     scriptCode: script == null
         ? null
         : '${script[0].toUpperCase()}${script.substring(1).toLowerCase()}',
+    countryCode: region?.toUpperCase(),
   );
-  return isRtlLocale(locale, AppLocales.rtlDirectionKeys)
-      ? TextDirection.rtl
-      : TextDirection.ltr;
+}
+
+/// Direction of material in [tag], which is not the interface's direction.
+/// A German interface showing Shahmukhi sentences lays the sentences out
+/// right to left and keeps its own buttons where they were.
+TextDirection directionOfTag(String tag) =>
+    isRtlLocale(localeOfTag(tag), AppLocales.rtlDirectionKeys)
+    ? TextDirection.rtl
+    : TextDirection.ltr;
+
+/// Text in its own direction, whatever the interface is doing.
+class Directed extends StatelessWidget {
+  const Directed(this.text, {super.key, required this.tag, this.style});
+
+  final String text;
+  final String tag;
+  final TextStyle? style;
+
+  @override
+  Widget build(BuildContext context) => Directionality(
+    textDirection: directionOfTag(tag),
+    // Direction was only half the tag's job. Without the locale, Flutter
+    // picks fonts and breaks lines for the interface language, so Japanese
+    // material in a Chinese interface could take Chinese glyph shapes.
+    child: Text(
+      text,
+      style: style ?? context.text.bodyLarge,
+      locale: localeOfTag(tag),
+    ),
+  );
 }
 
 /// Says one piece of material out loud in its own language, or says plainly
 /// that the phone has no voice for it. Substituting another language's
 /// voice would teach a pronunciation nobody uses.
 class SpeakButton extends ConsumerWidget {
-  const SpeakButton({super.key, required this.text, required this.tag, this.slow = false});
+  const SpeakButton({
+    super.key,
+    required this.text,
+    required this.tag,
+    this.slow = false,
+  });
 
   final String text;
 
@@ -117,7 +153,9 @@ class SpeakButton extends ConsumerWidget {
     final l10n = context.l10n;
     return IconButton(
       tooltip: slow ? l10n.learnSlowPlayback : l10n.learnPlayAudio,
-      icon: Icon(slow ? Icons.slow_motion_video_rounded : Icons.volume_up_rounded),
+      icon: Icon(
+        slow ? Icons.slow_motion_video_rounded : Icons.volume_up_rounded,
+      ),
       onPressed: () => unawaited(_speak(context, ref)),
     );
   }
@@ -126,12 +164,16 @@ class SpeakButton extends ConsumerWidget {
     final l10n = context.l10n;
     final result = await ref
         .read(ttsServiceProvider)
-        .speak(text, languageTag: codesForTag(tag).speech, rate: slow ? 0.7 : 1.0);
-    if (!context.mounted || result == TtsResult.ok || result == TtsResult.empty) return;
+        .speak(
+          text,
+          languageTag: codesForTag(tag).speech,
+          rate: slow ? 0.7 : 1.0,
+        );
+    if (!context.mounted || result == TtsResult.ok || result == TtsResult.empty)
+      return;
     final name = AppLocales.byTag(tag)?.nativeName ?? tag;
-    ScaffoldMessenger.of(
-      context,
-    ).showSnackBar(SnackBar(content: Text(l10n.learnNoVoice(name))));
+    ScaffoldMessenger.of(context)
+        .showSnackBar(SnackBar(content: Text(l10n.learnNoVoice(name))));
   }
 }
 
@@ -172,7 +214,12 @@ class MaterialTile extends StatelessWidget {
         child: InkWell(
           onTap: onTap,
           child: Padding(
-            padding: const EdgeInsetsDirectional.fromSTEB(Space.md, Space.sm, Space.xs, Space.sm),
+            padding: const EdgeInsetsDirectional.fromSTEB(
+              Space.md,
+              Space.sm,
+              Space.xs,
+              Space.sm,
+            ),
             child: Row(
               children: [
                 Expanded(
@@ -189,7 +236,9 @@ class MaterialTile extends StatelessWidget {
                           textDirection: directionOfTag(meaningTag ?? tag),
                           child: Text(
                             meaning!,
-                            style: context.text.bodyMedium?.copyWith(color: lux.ink2),
+                            style: context.text.bodyMedium?.copyWith(
+                              color: lux.ink2,
+                            ),
                           ),
                         ),
                       ],
@@ -197,7 +246,9 @@ class MaterialTile extends StatelessWidget {
                         const SizedBox(height: Space.xxs),
                         Text(
                           caption!,
-                          style: context.text.labelMedium?.copyWith(color: lux.ink3),
+                          style: context.text.labelMedium?.copyWith(
+                            color: lux.ink3,
+                          ),
                         ),
                       ],
                     ],
@@ -215,7 +266,11 @@ class MaterialTile extends StatelessWidget {
 
 /// "Add to study", or the tick that says it is already there.
 class AddToStudyButton extends StatelessWidget {
-  const AddToStudyButton({super.key, required this.inStudy, required this.onAdd});
+  const AddToStudyButton({
+    super.key,
+    required this.inStudy,
+    required this.onAdd,
+  });
 
   final bool inStudy;
   final VoidCallback onAdd;
@@ -226,7 +281,9 @@ class AddToStudyButton extends StatelessWidget {
     return IconButton(
       tooltip: inStudy ? l10n.learnInStudy : l10n.learnAddToStudy,
       onPressed: inStudy ? null : onAdd,
-      icon: Icon(inStudy ? Icons.check_circle_rounded : Icons.add_circle_outline_rounded),
+      icon: Icon(
+        inStudy ? Icons.check_circle_rounded : Icons.add_circle_outline_rounded,
+      ),
     );
   }
 }

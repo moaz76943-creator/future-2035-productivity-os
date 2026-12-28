@@ -7,6 +7,7 @@ import '../../../core/design_system/tokens.dart';
 import '../../../l10n/gen/app_localizations.dart';
 import '../application/learn_providers.dart';
 import '../domain/content_manifest.dart';
+import '../domain/lesson_check.dart';
 import '../domain/record_access.dart';
 import 'learn_widgets.dart';
 import 'section_common.dart';
@@ -365,8 +366,7 @@ class _ExerciseCardState extends ConsumerState<ExerciseCard> {
         onPressed: _ok == null
             ? () {
                 if (_typed.text.trim().isEmpty) return; // empty is unanswered, not wrong
-                String norm(String s) =>
-                    s.trim().replaceAll(RegExp(r'\s+'), ' ').toLowerCase();
+                String norm(String s) => normalizeAnswer(s, lang: widget.args.tag);
                 _answer(
                   response.strings('accepted_answers').map(norm).contains(norm(_typed.text)),
                 );

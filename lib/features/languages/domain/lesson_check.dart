@@ -18,6 +18,7 @@
 /// first, so the player builds that one from the table it just loaded.
 library;
 
+import '../../../core/text/apostrophe_fold.dart';
 import 'code_labels.dart';
 import 'record_access.dart';
 
@@ -70,8 +71,18 @@ int lessonHash(String s) {
 /// Case and spacing are not the answer. Punctuation and diacritics stay,
 /// because in most of these languages they are part of the spelling being
 /// learned, and quietly accepting a different word helps nobody.
-String normalizeAnswer(String s) =>
-    s.trim().replaceAll(RegExp(r'\s+'), ' ').toLowerCase();
+///
+/// The apostrophe stays too, and only its encoding folds: the content
+/// itself writes one Ukrainian word three ways and teaches a fourth on the
+/// letter card, so grading the codepoint grades the keyboard. [lang] is
+/// the answer's tag or content code where the caller knows it, which is
+/// what lets Uzbek keep `oʻ`/`gʻ` apart from the tutuq; without one the
+/// common fold applies. Distractor distinctness uses this as well, so two
+/// encodings of one word can no longer be offered as two options.
+String normalizeAnswer(String s, {String? lang}) => foldApostrophes(
+  s.trim().replaceAll(RegExp(r'\s+'), ' ').toLowerCase(),
+  lang: lang,
+);
 
 /// The pair for one record, or null where the record cannot be checked.
 ///

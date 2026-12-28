@@ -155,7 +155,9 @@ class _TypedCheckState extends State<TypedCheck> {
 
   void _check() {
     if (_ok != null || _typed.text.trim().isEmpty) return;
-    final ok = widget.accepted.map(normalizeAnswer).contains(normalizeAnswer(_typed.text));
+    final ok = widget.accepted
+        .map((a) => normalizeAnswer(a, lang: widget.tag))
+        .contains(normalizeAnswer(_typed.text, lang: widget.tag));
     setState(() => _ok = ok);
     widget.onAnswered(ok);
   }
