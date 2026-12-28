@@ -1686,5 +1686,18 @@
   "learnLevelMasteryHint": "Tarkkuus, merkitysvivahteet ja pidemmät tekstit ilman päässä kääntämistä",
   "learnLevelAdvancedHint": "Tarkin kirjoittamamme aineisto: idiomit, prepositiot, hienot virheet ja laaja sanasto",
   "learnLevelLibraryHint": "Kaikki polun ulkopuolelle jäävä, avoinna selattavaksi ja haettavaksi milloin haluat",
-  "learnLevelUnit": "Jakso {unit} · {from}–{to}"
+  "learnLevelUnit": "Jakso {unit} · {from}–{to}",
+  "analyticsLearningTitle": "Oppimislaskurit",
+  "analyticsLearningNote": "Lasketaan vain tällä laitteella. Mitään ei lähetetä minnekään.",
+  "analyticsLearningEmpty": "Tällä jaksolla ei ole vielä laskettu mitään. Viimeistele istunto tai vastaa muutamaan korttiin, niin laskurit näkyvät tässä.",
+  "statSessionCompletion": "Viimeistellyt istunnot",
+  "statAgainReviews": "”Uudelleen”-vastaukset",
+  "analyticsAgainDetail": "{total, plural, =1{{again} / 1 kertaus} other{{again} / {total} kertausta}}",
+  "statOpenedUnfinished": "Avattu, ei viimeistelty",
+  "analyticsTreatmentLabel": "Karkaa yhä lisäharjoittelun jälkeenkin",
+  "analyticsTreatmentDetail": "{finished, plural, =1{{failed} / 1 viimeistelty · {unfinished} viimeistelemättä} other{{failed} / {finished} viimeisteltyä · {unfinished} viimeistelemättä}}",
+  "analyticsStuckTitle": "Missä vastaukset karkaavat eniten",
+  "analyticsStuckEmpty": "Tällä jaksolla ei ole vielä arvioituja vastauksia.",
+  "analyticsStuckDetail": "{attempts, plural, =1{{again} / 1 vastaus oli ”Uudelleen”} other{{again} / {attempts} vastausta oli ”Uudelleen”}}",
+  "analyticsStuckMore": "{count, plural, =1{1 osio lisää} other{{count} osiota lisää}}"
 }

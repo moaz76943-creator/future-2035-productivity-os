@@ -1686,5 +1686,18 @@
   "learnLevelMasteryHint": "Нарийвчлал, утгын нарийн ялгаа, дотроо орчуулахгүйгээр унших урт эхүүд",
   "learnLevelAdvancedHint": "Бидний бичсэн хамгийн нарийн материал: хэлц үг, угтвар үг, жижиг алдаа, өргөн үгийн сан",
   "learnLevelLibraryHint": "Замын гадна үлдсэн бүхэн, та хүссэн үедээ үзэх, хайхад нээлттэй",
-  "learnLevelUnit": "Нэгж {unit} · {from}–{to}"
+  "learnLevelUnit": "Нэгж {unit} · {from}–{to}",
+  "analyticsLearningTitle": "Суралцах тоолуурууд",
+  "analyticsLearningNote": "Зөвхөн энэ төхөөрөмж дээр тоолно. Хаашаа ч юу ч илгээхгүй.",
+  "analyticsLearningEmpty": "Энэ хугацаанд одоогоор юу ч тоолоогүй байна. Нэг сессийг дуусгах эсвэл хэдэн картад хариулахад тоолуурууд энд гарна.",
+  "statSessionCompletion": "Дууссан сессүүд",
+  "statAgainReviews": "“Дахин” хариултууд",
+  "analyticsAgainDetail": "{total, plural, =1{1 давталтын {again}} other{{total} давталтын {again}}}",
+  "statOpenedUnfinished": "Нээсэн, дуусаагүй",
+  "analyticsTreatmentLabel": "Нэмэлт дасгалын дараа ч гулсаж байна",
+  "analyticsTreatmentDetail": "{finished, plural, =1{1 дууссангийн {failed} · {unfinished} дуусаагүй} other{{finished} дууссангийн {failed} · {unfinished} дуусаагүй}}",
+  "analyticsStuckTitle": "Хариултууд хаана хамгийн их гулсдаг вэ",
+  "analyticsStuckEmpty": "Энэ хугацаанд одоогоор үнэлэгдсэн хариулт байхгүй.",
+  "analyticsStuckDetail": "{attempts, plural, =1{1 хариултын {again} нь “Дахин” байсан} other{{attempts} хариултын {again} нь “Дахин” байсан}}",
+  "analyticsStuckMore": "{count, plural, =1{дахин 1 хэсэг} other{дахин {count} хэсэг}}"
 }

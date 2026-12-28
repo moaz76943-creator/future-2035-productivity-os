@@ -1686,5 +1686,18 @@
   "learnLevelMasteryHint": "Precisione, sfumature di significato e testi più lunghi senza tradurre nella testa",
   "learnLevelAdvancedHint": "Il materiale più preciso che abbiamo scritto: espressioni idiomatiche, preposizioni, errori sottili e un vocabolario ampio",
   "learnLevelLibraryHint": "Tutto ciò che sta fuori dal percorso, aperto da sfogliare e cercare quando vuoi",
-  "learnLevelUnit": "Unità {unit} · {from}–{to}"
+  "learnLevelUnit": "Unità {unit} · {from}–{to}",
+  "analyticsLearningTitle": "Contatori di apprendimento",
+  "analyticsLearningNote": "Contato solo su questo dispositivo. Non viene inviato nulla da nessuna parte.",
+  "analyticsLearningEmpty": "Non è ancora stato contato nulla in questo periodo. Completa una sessione o rispondi ad alcune schede e i contatori appariranno qui.",
+  "statSessionCompletion": "Sessioni completate",
+  "statAgainReviews": "Risposte «Di nuovo»",
+  "analyticsAgainDetail": "{total, plural, =1{{again} su 1 ripasso} other{{again} su {total} ripassi}}",
+  "statOpenedUnfinished": "Aperto, non completato",
+  "analyticsTreatmentLabel": "Sfugge ancora dopo la pratica extra",
+  "analyticsTreatmentDetail": "{finished, plural, =1{{failed} su 1 completato · {unfinished} non completati} other{{failed} su {finished} completati · {unfinished} non completati}}",
+  "analyticsStuckTitle": "Dove le risposte sfuggono di più",
+  "analyticsStuckEmpty": "Nessuna risposta valutata in questo periodo per ora.",
+  "analyticsStuckDetail": "{attempts, plural, =1{{again} risposta su 1 era «Di nuovo»} other{{again} risposte su {attempts} erano «Di nuovo»}}",
+  "analyticsStuckMore": "{count, plural, =1{1 altra sezione} other{{count} altre sezioni}}"
 }

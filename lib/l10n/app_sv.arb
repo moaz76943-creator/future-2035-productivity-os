@@ -1686,5 +1686,18 @@
   "learnLevelMasteryHint": "Precision, betydelsenyanser och längre texter utan att översätta i huvudet",
   "learnLevelAdvancedHint": "Det mest precisa material vi har skrivit: idiom, prepositioner, fina fel och ett brett ordförråd",
   "learnLevelLibraryHint": "Allt utanför vägen, öppet att bläddra i och söka i när du vill",
-  "learnLevelUnit": "Enhet {unit} · {from}–{to}"
+  "learnLevelUnit": "Enhet {unit} · {from}–{to}",
+  "analyticsLearningTitle": "Inlärningsräknare",
+  "analyticsLearningNote": "Räknas bara på den här enheten. Ingenting skickas någonstans.",
+  "analyticsLearningEmpty": "Ingenting räknat under den här perioden ännu. Avsluta en session eller svara på några kort så visas räknarna här.",
+  "statSessionCompletion": "Avslutade sessioner",
+  "statAgainReviews": "”Igen”-svar",
+  "analyticsAgainDetail": "{total, plural, =1{{again} av 1 repetition} other{{again} av {total} repetitioner}}",
+  "statOpenedUnfinished": "Öppnat, inte avslutat",
+  "analyticsTreatmentLabel": "Glider fortfarande undan efter extra övning",
+  "analyticsTreatmentDetail": "{finished, plural, =1{{failed} av 1 avslutad · {unfinished} inte avslutade} other{{failed} av {finished} avslutade · {unfinished} inte avslutade}}",
+  "analyticsStuckTitle": "Var svar glider undan mest",
+  "analyticsStuckEmpty": "Inga bedömda svar under den här perioden ännu.",
+  "analyticsStuckDetail": "{attempts, plural, =1{{again} av 1 svar var ”Igen”} other{{again} av {attempts} svar var ”Igen”}}",
+  "analyticsStuckMore": "{count, plural, =1{1 del till} other{{count} delar till}}"
 }

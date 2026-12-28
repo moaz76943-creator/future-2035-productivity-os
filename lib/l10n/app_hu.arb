@@ -1686,5 +1686,18 @@
   "learnLevelMasteryHint": "Pontosság, jelentésárnyalatok és hosszabb szövegek fejben fordítás nélkül",
   "learnLevelAdvancedHint": "A legpontosabb anyag, amit írtunk: szólások, elöljárószók, finom hibák és széles szókincs",
   "learnLevelLibraryHint": "Minden, ami az úton kívül esik, szabadon böngészhető és kereshető, amikor csak szeretnéd",
-  "learnLevelUnit": "Egység {unit} · {from}–{to}"
+  "learnLevelUnit": "Egység {unit} · {from}–{to}",
+  "analyticsLearningTitle": "Tanulási számlálók",
+  "analyticsLearningNote": "Csak ezen az eszközön számoljuk. Semmit nem küldünk sehová.",
+  "analyticsLearningEmpty": "Ebben az időszakban még semmit nem számoltunk. Fejezz be egy ülést, vagy válaszolj néhány kártyára, és a számlálók itt megjelennek.",
+  "statSessionCompletion": "Befejezett ülések",
+  "statAgainReviews": "„Újra” válaszok",
+  "analyticsAgainDetail": "{total, plural, =1{{again} / 1 ismétlés} other{{again} / {total} ismétlés}}",
+  "statOpenedUnfinished": "Megnyitva, befejezetlen",
+  "analyticsTreatmentLabel": "Extra gyakorlás után is kicsúszik",
+  "analyticsTreatmentDetail": "{finished, plural, =1{{failed} / 1 befejezett · {unfinished} befejezetlen} other{{failed} / {finished} befejezett · {unfinished} befejezetlen}}",
+  "analyticsStuckTitle": "Hol csúsznak ki leginkább a válaszok",
+  "analyticsStuckEmpty": "Ebben az időszakban még nincs értékelt válasz.",
+  "analyticsStuckDetail": "{attempts, plural, =1{{again} / 1 válasz volt „Újra”} other{{again} / {attempts} válasz volt „Újra”}}",
+  "analyticsStuckMore": "{count, plural, =1{még 1 rész} other{még {count} rész}}"
 }

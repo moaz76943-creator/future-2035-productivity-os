@@ -1686,5 +1686,18 @@
   "learnLevelMasteryHint": "ನಿಖರತೆ, ಅರ್ಥದ ಸೂಕ್ಷ್ಮ ವ್ಯತ್ಯಾಸಗಳು ಮತ್ತು ಮನಸ್ಸಿನಲ್ಲಿ ಅನುವಾದಿಸದೆ ಓದುವ ಉದ್ದವಾದ ಪಠ್ಯಗಳು",
   "learnLevelAdvancedHint": "ನಾವು ಬರೆದ ಅತ್ಯಂತ ನಿಖರವಾದ ಸಾಮಗ್ರಿ: ನುಡಿಗಟ್ಟುಗಳು, ಉಪಸರ್ಗಗಳು, ಸೂಕ್ಷ್ಮ ತಪ್ಪುಗಳು ಮತ್ತು ವಿಶಾಲ ಶಬ್ದಕೋಶ",
   "learnLevelLibraryHint": "ದಾರಿಯ ಹೊರಗಿನ ಎಲ್ಲವೂ, ನಿಮಗೆ ಬೇಕಾದಾಗ ನೋಡಲು ಮತ್ತು ಹುಡುಕಲು ತೆರೆದಿದೆ",
-  "learnLevelUnit": "ಘಟಕ {unit} · {from}–{to}"
+  "learnLevelUnit": "ಘಟಕ {unit} · {from}–{to}",
+  "analyticsLearningTitle": "ಕಲಿಕೆಯ ಕೌಂಟರ್‌ಗಳು",
+  "analyticsLearningNote": "ಈ ಸಾಧನದಲ್ಲಿ ಮಾತ್ರ ಎಣಿಸಲಾಗುತ್ತದೆ. ಎಲ್ಲಿಗೂ ಏನೂ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ.",
+  "analyticsLearningEmpty": "ಈ ಅವಧಿಯಲ್ಲಿ ಇನ್ನೂ ಏನೂ ಎಣಿಕೆಯಾಗಿಲ್ಲ. ಒಂದು ಸೆಷನ್ ಮುಗಿಸಿ ಅಥವಾ ಕೆಲವು ಕಾರ್ಡ್‌ಗಳಿಗೆ ಉತ್ತರಿಸಿ, ಕೌಂಟರ್‌ಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.",
+  "statSessionCompletion": "ಮುಗಿದ ಸೆಷನ್‌ಗಳು",
+  "statAgainReviews": "“ಮತ್ತೆ” ಉತ್ತರಗಳು",
+  "analyticsAgainDetail": "{total, plural, one{{total} ಪರಿಶೀಲನೆಯಲ್ಲಿ {again}} other{{total} ಪರಿಶೀಲನೆಗಳಲ್ಲಿ {again}}}",
+  "statOpenedUnfinished": "ತೆರೆದಿದೆ, ಮುಗಿದಿಲ್ಲ",
+  "analyticsTreatmentLabel": "ಹೆಚ್ಚುವರಿ ಅಭ್ಯಾಸದ ನಂತರವೂ ಜಾರುತ್ತದೆ",
+  "analyticsTreatmentDetail": "{finished, plural, one{{finished} ಮುಗಿದದ್ದರಲ್ಲಿ {failed} · {unfinished} ಮುಗಿದಿಲ್ಲ} other{{finished} ಮುಗಿದವುಗಳಲ್ಲಿ {failed} · {unfinished} ಮುಗಿದಿಲ್ಲ}}",
+  "analyticsStuckTitle": "ಉತ್ತರಗಳು ಎಲ್ಲಿ ಹೆಚ್ಚು ಜಾರುತ್ತವೆ",
+  "analyticsStuckEmpty": "ಈ ಅವಧಿಯಲ್ಲಿ ಇನ್ನೂ ಮೌಲ್ಯಮಾಪನಗೊಂಡ ಉತ್ತರಗಳಿಲ್ಲ.",
+  "analyticsStuckDetail": "{attempts, plural, one{{attempts} ಉತ್ತರದಲ್ಲಿ {again} “ಮತ್ತೆ” ಆಗಿತ್ತು} other{{attempts} ಉತ್ತರಗಳಲ್ಲಿ {again} “ಮತ್ತೆ” ಆಗಿದ್ದವು}}",
+  "analyticsStuckMore": "{count, plural, one{ಇನ್ನೂ {count} ವಿಭಾಗ} other{ಇನ್ನೂ {count} ವಿಭಾಗಗಳು}}"
 }

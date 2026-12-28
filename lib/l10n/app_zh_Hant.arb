@@ -1686,5 +1686,18 @@
   "learnLevelMasteryHint": "準確、含義的細微差別，以及不用在心裡翻譯就能讀的較長文章",
   "learnLevelAdvancedHint": "我們寫過的最精確的內容：慣用語、介系詞、細微錯誤和廣泛的詞彙",
   "learnLevelLibraryHint": "路徑之外的一切，隨時可以瀏覽和搜尋",
-  "learnLevelUnit": "單元 {unit} · {from}–{to}"
+  "learnLevelUnit": "單元 {unit} · {from}–{to}",
+  "analyticsLearningTitle": "學習計數器",
+  "analyticsLearningNote": "只在這台裝置上計數。不會傳送到任何地方。",
+  "analyticsLearningEmpty": "這個時段還沒有計數。完成一次專注或回答幾張卡片，計數器就會顯示在這裡。",
+  "statSessionCompletion": "已完成的專注",
+  "statAgainReviews": "「重來」回答",
+  "analyticsAgainDetail": "{total, plural, other{{total}次複習中有{again}次}}",
+  "statOpenedUnfinished": "已開啟，未完成",
+  "analyticsTreatmentLabel": "額外練習後仍會滑走",
+  "analyticsTreatmentDetail": "{finished, plural, other{已完成{finished}個中有{failed}個 · 未完成{unfinished}個}}",
+  "analyticsStuckTitle": "回答最容易在哪裡滑走",
+  "analyticsStuckEmpty": "這個時段還沒有已評分的回答。",
+  "analyticsStuckDetail": "{attempts, plural, other{{attempts}個回答中有{again}個是「重來」}}",
+  "analyticsStuckMore": "{count, plural, other{還有{count}個部分}}"
 }

@@ -1686,5 +1686,18 @@
   "learnLevelMasteryHint": "Presnosť, odtiene významu a dlhšie texty bez prekladania v hlave",
   "learnLevelAdvancedHint": "To najpresnejšie, čo sme napísali: idiómy, predložky, jemné chyby a široká slovná zásoba",
   "learnLevelLibraryHint": "Všetko mimo cesty, otvorené na prezeranie a hľadanie, kedykoľvek budete chcieť",
-  "learnLevelUnit": "Lekcia {unit} · {from}–{to}"
+  "learnLevelUnit": "Lekcia {unit} · {from}–{to}",
+  "analyticsLearningTitle": "Počítadlá učenia",
+  "analyticsLearningNote": "Počíta sa len na tomto zariadení. Nič sa nikam neposiela.",
+  "analyticsLearningEmpty": "V tomto období sa zatiaľ nič nepočítalo. Dokončite sedenie alebo odpovedzte na pár kartičiek a počítadlá sa objavia tu.",
+  "statSessionCompletion": "Dokončené sedenia",
+  "statAgainReviews": "Odpovede „Znova“",
+  "analyticsAgainDetail": "{total, plural, =1{{again} z 1 opakovania} few{{again} z {total} opakovaní} other{{again} z {total} opakovaní}}",
+  "statOpenedUnfinished": "Otvorené, nedokončené",
+  "analyticsTreatmentLabel": "Aj po ďalšom cvičení stále uniká",
+  "analyticsTreatmentDetail": "{finished, plural, =1{{failed} z 1 dokončeného · {unfinished} nedokončené} few{{failed} z {finished} dokončených · {unfinished} nedokončené} other{{failed} z {finished} dokončených · {unfinished} nedokončené}}",
+  "analyticsStuckTitle": "Kde odpovede unikajú najčastejšie",
+  "analyticsStuckEmpty": "V tomto období zatiaľ nie sú žiadne hodnotené odpovede.",
+  "analyticsStuckDetail": "{attempts, plural, =1{{again} z 1 odpovede bola „Znova“} few{{again} z {attempts} odpovedí bolo „Znova“} other{{again} z {attempts} odpovedí bolo „Znova“}}",
+  "analyticsStuckMore": "{count, plural, =1{ešte 1 časť} few{ešte {count} časti} other{ešte {count} častí}}"
 }

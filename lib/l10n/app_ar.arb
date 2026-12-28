@@ -1686,5 +1686,18 @@
   "learnLevelMasteryHint": "دقة وفروق معنى ونصوص أطول بلا ترجمة ذهنية",
   "learnLevelAdvancedHint": "أدق ما كتبناه: عبارات وحروف جر وأخطاء دقيقة ومفردات واسعة",
   "learnLevelLibraryHint": "كل ما زاد عن المسار، مفتوح وقابل للبحث والتصفح متى شئت",
-  "learnLevelUnit": "الوحدة {unit} · {from}–{to}"
+  "learnLevelUnit": "الوحدة {unit} · {from}–{to}",
+  "analyticsLearningTitle": "عدّادات التعلم",
+  "analyticsLearningNote": "تُحسب على هذا الجهاز فقط. لا يُرسَل أي شيء إلى أي مكان.",
+  "analyticsLearningEmpty": "لا شيء محسوب في هذه المدة بعد. أنهِ جلسة أو أجب عن بضع بطاقات وستظهر العدّادات هنا.",
+  "statSessionCompletion": "جلسات مكتملة",
+  "statAgainReviews": "إجابات «مجدداً»",
+  "analyticsAgainDetail": "{total, plural, zero{{again} من لا مراجعات} one{{again} من مراجعة واحدة} two{{again} من مراجعتين} few{{again} من {total} مراجعات} many{{again} من {total} مراجعة} other{{again} من {total} مراجعة}}",
+  "statOpenedUnfinished": "مفتوحة غير مكتملة",
+  "analyticsTreatmentLabel": "ما زالت تفلت بعد التدريب الإضافي",
+  "analyticsTreatmentDetail": "{finished, plural, zero{{failed} من لا مكتملات · {unfinished} غير مكتملة} one{{failed} من مكتملة واحدة · {unfinished} غير مكتملة} two{{failed} من مكتملتين · {unfinished} غير مكتملة} few{{failed} من {finished} مكتملات · {unfinished} غير مكتملة} many{{failed} من {finished} مكتملة · {unfinished} غير مكتملة} other{{failed} من {finished} مكتملة · {unfinished} غير مكتملة}}",
+  "analyticsStuckTitle": "أين تفلت الإجابات أكثر",
+  "analyticsStuckEmpty": "لا إجابات مُقيَّمة في هذه المدة بعد.",
+  "analyticsStuckDetail": "{attempts, plural, zero{{again} من لا إجابات كانت «مجدداً»} one{{again} من إجابة واحدة كانت «مجدداً»} two{{again} من إجابتين كانتا «مجدداً»} few{{again} من {attempts} إجابات كانت «مجدداً»} many{{again} من {attempts} إجابة كانت «مجدداً»} other{{again} من {attempts} إجابة كانت «مجدداً»}}",
+  "analyticsStuckMore": "{count, plural, zero{لا أقسام أخرى} one{قسم آخر واحد} two{قسمان آخران} few{{count} أقسام أخرى} many{{count} قسماً آخر} other{{count} قسم آخر}}"
 }

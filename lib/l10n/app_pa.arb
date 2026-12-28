@@ -1686,5 +1686,18 @@
   "learnLevelMasteryHint": "ਸਟੀਕਤਾ, ਅਰਥ ਦੇ ਬਾਰੀਕ ਫ਼ਰਕ ਅਤੇ ਮਨ ਵਿੱਚ ਅਨੁਵਾਦ ਕੀਤੇ ਬਿਨਾਂ ਲੰਮੇ ਪਾਠ",
   "learnLevelAdvancedHint": "ਸਾਡੀ ਲਿਖੀ ਸਭ ਤੋਂ ਸਟੀਕ ਸਮੱਗਰੀ: ਮੁਹਾਵਰੇ, ਸੰਬੰਧਕ, ਬਾਰੀਕ ਗ਼ਲਤੀਆਂ ਅਤੇ ਵਿਸ਼ਾਲ ਸ਼ਬਦਾਵਲੀ",
   "learnLevelLibraryHint": "ਰਾਹ ਤੋਂ ਬਾਹਰ ਦਾ ਸਭ ਕੁਝ, ਜਦੋਂ ਚਾਹੋ ਦੇਖਣ ਅਤੇ ਖੋਜਣ ਲਈ ਖੁੱਲ੍ਹਾ",
-  "learnLevelUnit": "ਇਕਾਈ {unit} · {from}–{to}"
+  "learnLevelUnit": "ਇਕਾਈ {unit} · {from}–{to}",
+  "analyticsLearningTitle": "ਸਿੱਖਣ ਦੇ ਕਾਊਂਟਰ",
+  "analyticsLearningNote": "ਸਿਰਫ਼ ਇਸ ਡਿਵਾਈਸ 'ਤੇ ਹੀ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ। ਕਿਤੇ ਕੁਝ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ।",
+  "analyticsLearningEmpty": "ਇਸ ਸਮੇਂ ਵਿੱਚ ਅਜੇ ਕੁਝ ਨਹੀਂ ਗਿਣਿਆ ਗਿਆ। ਇੱਕ ਸੈਸ਼ਨ ਪੂਰਾ ਕਰੋ ਜਾਂ ਕੁਝ ਕਾਰਡਾਂ ਦੇ ਜਵਾਬ ਦਿਓ, ਕਾਊਂਟਰ ਇੱਥੇ ਦਿਖਣਗੇ।",
+  "statSessionCompletion": "ਪੂਰੇ ਹੋਏ ਸੈਸ਼ਨ",
+  "statAgainReviews": "“ਦੁਬਾਰਾ” ਜਵਾਬ",
+  "analyticsAgainDetail": "{total, plural, one{{total} ਸਮੀਖਿਆ ਵਿੱਚੋਂ {again}} other{{total} ਸਮੀਖਿਆਵਾਂ ਵਿੱਚੋਂ {again}}}",
+  "statOpenedUnfinished": "ਖੋਲ੍ਹਿਆ, ਅਧੂਰਾ",
+  "analyticsTreatmentLabel": "ਵਾਧੂ ਅਭਿਆਸ ਤੋਂ ਬਾਅਦ ਵੀ ਤਿਲਕ ਜਾਂਦਾ ਹੈ",
+  "analyticsTreatmentDetail": "{finished, plural, one{{finished} ਪੂਰੇ ਵਿੱਚੋਂ {failed} · {unfinished} ਅਧੂਰੇ} other{{finished} ਪੂਰਿਆਂ ਵਿੱਚੋਂ {failed} · {unfinished} ਅਧੂਰੇ}}",
+  "analyticsStuckTitle": "ਜਵਾਬ ਸਭ ਤੋਂ ਵੱਧ ਕਿੱਥੇ ਤਿਲਕਦੇ ਹਨ",
+  "analyticsStuckEmpty": "ਇਸ ਸਮੇਂ ਵਿੱਚ ਅਜੇ ਮੁਲਾਂਕਣ ਕੀਤੇ ਜਵਾਬ ਨਹੀਂ ਹਨ।",
+  "analyticsStuckDetail": "{attempts, plural, one{{attempts} ਜਵਾਬ ਵਿੱਚੋਂ {again} “ਦੁਬਾਰਾ” ਸੀ} other{{attempts} ਜਵਾਬਾਂ ਵਿੱਚੋਂ {again} “ਦੁਬਾਰਾ” ਸਨ}}",
+  "analyticsStuckMore": "{count, plural, one{{count} ਹੋਰ ਭਾਗ} other{{count} ਹੋਰ ਭਾਗ}}"
 }
