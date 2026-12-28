@@ -50,6 +50,11 @@ class _CardFormSheetState extends ConsumerState<_CardFormSheet> {
     }
   }
 
+  /// Inline undo for a staged media removal/replacement, shown inside the
+  /// sheet for the same reason: a snackbar sits under the sheet's barrier
+  /// and its action can never be tapped while the sheet is open.
+  ({String key, bool hadKey, PickedMedia? previous, String label})? _mediaUndo;
+
   /// Shown inside the sheet: a snackbar would sit under the sheet's barrier.
   String? _mediaError;
   String? _mediaErrorSide;
@@ -149,7 +154,7 @@ class _CardFormSheetState extends ConsumerState<_CardFormSheet> {
     if (!mounted) return;
     // Saved media can no longer be undone; a stale undo would also attach
     // the previous card's media to the next new card.
-    ScaffoldMessenger.maybeOf(context)?.hideCurrentSnackBar();
+    _mediaUndo = null;
     if (another) {
       setState(() {
         _saving = false;

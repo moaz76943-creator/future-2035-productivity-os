@@ -13,29 +13,23 @@ extension _CardFormMedia on _CardFormSheetState {
     final existing = _existing.where((m) => m.side == side && m.kind == kind).firstOrNull;
     final shownName = previous?.name ?? existing?.name ?? '';
     final wasShown = hadKey ? previous != null : existing != null;
-    _update(() => _media[key] = next);
-    if (!wasShown) {
-      // A pending undo from an earlier delete/replace is now stale: tapping
-      // it would silently discard what was just staged.
-      ScaffoldMessenger.maybeOf(context)?.hideCurrentSnackBar();
-      return;
-    }
-    showUndoSnack(
-      context,
-      shownName.isEmpty
-          ? (kind == 'image' ? l10n.flashcardsImage : l10n.flashcardsAudio)
-          : shownName,
-      onUndo: () {
-        if (!mounted) return;
-        _update(() {
-          if (hadKey) {
-            _media[key] = previous;
-          } else {
-            _media.remove(key);
-          }
-        });
-      },
-    );
+    // A pending undo from an earlier delete/replace is stale once something
+    // new is staged: tapping it would silently discard the new file. The
+    // undo itself is an inline row in the sheet (see _mediaRow), because a
+    // snackbar would sit under the sheet's barrier, untappable.
+    _update(() {
+      _media[key] = next;
+      _mediaUndo = wasShown
+          ? (
+              key: key,
+              hadKey: hadKey,
+              previous: previous,
+              label: shownName.isEmpty
+                  ? (kind == 'image' ? l10n.flashcardsImage : l10n.flashcardsAudio)
+                  : shownName,
+            )
+          : null;
+    });
   }
 
   Future<void> _pickMedia(String side, String kind) async {
@@ -141,25 +135,56 @@ extension _CardFormMedia on _CardFormSheetState {
       );
     }
 
+    final undo = _mediaUndo;
     return Padding(
       padding: const EdgeInsets.only(top: Space.xs),
-      child: Wrap(
-        spacing: Space.xs,
-        runSpacing: Space.xs,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          slot('image'),
-          slot('audio'),
-          ActionChip(
-            key: Key('mediaRecord_$side'),
-            avatar: const Icon(Icons.fiber_manual_record_rounded, size: 18),
-            label: Text(l10n.flashcardsRecord),
-            onPressed: () => _record(side),
+          Wrap(
+            spacing: Space.xs,
+            runSpacing: Space.xs,
+            children: [
+              slot('image'),
+              slot('audio'),
+              ActionChip(
+                key: Key('mediaRecord_$side'),
+                avatar: const Icon(Icons.fiber_manual_record_rounded, size: 18),
+                label: Text(l10n.flashcardsRecord),
+                onPressed: () => _record(side),
+              ),
+              if (_mediaError != null && _mediaErrorSide == side)
+                Text(
+                  _mediaError!,
+                  key: Key('mediaError_$side'),
+                  style: context.text.bodySmall?.copyWith(color: context.lux.danger),
+                ),
+            ],
           ),
-          if (_mediaError != null && _mediaErrorSide == side)
-            Text(
-              _mediaError!,
-              key: Key('mediaError_$side'),
-              style: context.text.bodySmall?.copyWith(color: context.lux.danger),
+          if (undo != null && undo.key.startsWith('$side:'))
+            Row(
+              children: [
+                Expanded(
+                  child: Text(
+                    undo.label,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: context.text.bodySmall?.copyWith(color: context.lux.ink2),
+                  ),
+                ),
+                TextButton(
+                  key: const Key('mediaUndo'),
+                  onPressed: () => _update(() {
+                    if (undo.hadKey) {
+                      _media[undo.key] = undo.previous;
+                    } else {
+                      _media.remove(undo.key);
+                    }
+                    _mediaUndo = null;
+                  }),
+                  child: Text(l10n.actionUndo),
+                ),
+              ],
             ),
         ],
       ),
