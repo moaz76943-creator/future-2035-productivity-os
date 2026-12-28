@@ -304,6 +304,12 @@ Future<void> _checkScreen(
         // ignore: avoid_print
         print('A11Y_EXCEPTION_DIAG $path ${error.toDiagnosticsNode().toStringDeep()}');
       }
+      if (error is FlutterError) {
+        for (final d in error.diagnostics) {
+          // ignore: avoid_print
+          print('A11Y_EXCEPTION_DIAG $path ${d.toStringDeep()}');
+        }
+      }
     }
     for (final c in _controls(tester)) {
       if (!seen.add('${c.role}|${c.label}|${c.rect.width.round()}x${c.rect.height.round()}')) {
