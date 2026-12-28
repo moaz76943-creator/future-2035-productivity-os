@@ -84,7 +84,7 @@ class _HandwritingBoardState extends State<HandwritingBoard> {
     try {
       final image = await picture.toImage(side, side);
       try {
-        final data = await image.toByteData(format: ui.ImageByteFormat.rawRgba);
+        final data = await image.toByteData();
         if (data == null) return const {};
         final cells = <int>{};
         const cellPx = side ~/ traceGrid;
@@ -193,7 +193,7 @@ class _HandwritingBoardState extends State<HandwritingBoard> {
             ),
             const Spacer(),
             if (score != null) ...[
-              Icon(Icons.track_changes_rounded, color: Palette.lagoonInk),
+              const Icon(Icons.track_changes_rounded, color: Palette.lagoonInk),
               const SizedBox(width: Space.xxs),
               Text(
                 context.fmt.percent(score.coverage),
@@ -201,7 +201,7 @@ class _HandwritingBoardState extends State<HandwritingBoard> {
                 style: context.text.titleMedium,
               ),
               const SizedBox(width: Space.md),
-              Icon(Icons.border_outer_rounded, color: Palette.ink3),
+              const Icon(Icons.border_outer_rounded, color: Palette.ink3),
               const SizedBox(width: Space.xxs),
               Text(
                 context.fmt.percent(score.stray),
