@@ -63,7 +63,6 @@ import '../data/anki_package.dart';
 import '../data/cards_transfer.dart';
 import '../data/learned_cards_export.dart';
 import '../domain/card_extras.dart';
-import '../domain/card_field_labels.dart';
 import '../domain/learned_export.dart';
 import '../data/flashcards_repository.dart';
 import 'widgets/card_form_sheet.dart';

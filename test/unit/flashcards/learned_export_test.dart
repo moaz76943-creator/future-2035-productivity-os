@@ -140,7 +140,8 @@ void main() {
       final models = jsonDecode(col['models'] as String) as Map<String, dynamic>;
       final model = models.values.single as Map<String, dynamic>;
       expect((model['flds'] as List).length, 5);
-      expect((model['tmpls'] as List).single['qfmt'], '{{Front}}');
+      final tmpl = (model['tmpls'] as List).single as Map<String, dynamic>;
+      expect(tmpl['qfmt'], '{{Front}}');
       final decks = jsonDecode(col['decks'] as String) as Map<String, dynamic>;
       expect(decks.values.map((d) => (d as Map)['name']), contains('My deck'));
 
