@@ -147,6 +147,9 @@ class _CardFormSheetState extends ConsumerState<_CardFormSheet> {
       return;
     }
     if (!mounted) return;
+    // Saved media can no longer be undone; a stale undo would also attach
+    // the previous card's media to the next new card.
+    ScaffoldMessenger.maybeOf(context)?.hideCurrentSnackBar();
     if (another) {
       setState(() {
         _saving = false;

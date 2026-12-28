@@ -1,6 +1,43 @@
 part of '../card_form_sheet.dart';
 
 extension _CardFormMedia on _CardFormSheetState {
+  /// Stages [next] for [key] (null = remove). Replacing or removing media
+  /// that is already shown offers undo restoring the previous staged state,
+  /// so a stray tap never forces re-picking the file or cancelling the form
+  /// (saving would otherwise destroy the old media for good).
+  void _stageMedia(String key, PickedMedia? next) {
+    final l10n = context.l10n;
+    final [side, kind] = key.split(':');
+    final hadKey = _media.containsKey(key);
+    final previous = _media[key];
+    final existing = _existing.where((m) => m.side == side && m.kind == kind).firstOrNull;
+    final shownName = previous?.name ?? existing?.name ?? '';
+    final wasShown = hadKey ? previous != null : existing != null;
+    _update(() => _media[key] = next);
+    if (!wasShown) {
+      // A pending undo from an earlier delete/replace is now stale: tapping
+      // it would silently discard what was just staged.
+      ScaffoldMessenger.maybeOf(context)?.hideCurrentSnackBar();
+      return;
+    }
+    showUndoSnack(
+      context,
+      shownName.isEmpty
+          ? (kind == 'image' ? l10n.flashcardsImage : l10n.flashcardsAudio)
+          : shownName,
+      onUndo: () {
+        if (!mounted) return;
+        _update(() {
+          if (hadKey) {
+            _media[key] = previous;
+          } else {
+            _media.remove(key);
+          }
+        });
+      },
+    );
+  }
+
   Future<void> _pickMedia(String side, String kind) async {
     final l10n = context.l10n;
     _update(() {
@@ -17,7 +54,7 @@ extension _CardFormMedia on _CardFormSheetState {
         _update(() => _mediaError = l10n.flashcardsMediaTooLarge(limit ~/ (1024 * 1024)));
         return;
       }
-      _update(() => _media['$side:$kind'] = picked);
+      _stageMedia('$side:$kind', picked);
     } catch (_) {
       if (mounted) _update(() => _mediaError = l10n.flashcardsImportFileFailed);
     }
@@ -54,7 +91,7 @@ extension _CardFormMedia on _CardFormSheetState {
       );
       return;
     }
-    _update(() => _media['$side:audio'] = PickedMedia(bytes, 'recording.m4a'));
+    _stageMedia('$side:audio', PickedMedia(bytes, 'recording.m4a'));
   }
 
   /// Applies picked / removed media to [cardId].
@@ -99,7 +136,7 @@ extension _CardFormMedia on _CardFormSheetState {
           overflow: TextOverflow.ellipsis,
         ),
         onPressed: () => _pickMedia(side, kind),
-        onDeleted: has ? () => _update(() => _media[key] = null) : null,
+        onDeleted: has ? () => _stageMedia(key, null) : null,
         deleteButtonTooltipMessage: l10n.actionDelete,
       );
     }
