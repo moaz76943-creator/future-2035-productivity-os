@@ -383,6 +383,19 @@ void main() {
         await cards.addCard(id, 'gracias', 'thank you');
         return id;
       });
+      // The first screen lays out during _pumpApp, before any _checkScreen
+      // handler exists, so capture diagnostics from the start.
+      final previousOnError = FlutterError.onError;
+      FlutterError.onError = (details) {
+        // ignore: avoid_print
+        print(
+          'A11Y_EXCEPTION_DIAG library=${details.library} '
+          'context=${details.context?.toStringDeep()} '
+          'exception=${details.exception} stack=${details.stack}',
+        );
+        previousOnError?.call(details);
+      };
+      addTearDown(() => FlutterError.onError = previousOnError);
       final router = await _pumpApp(tester, env, tag);
       final problems = <String>[];
       final counts = <String, int>{};
