@@ -1,4 +1,5 @@
 import 'dart:io';
+import 'dart:typed_data';
 
 import 'package:sqlite3/sqlite3.dart';
 
@@ -72,6 +73,51 @@ void dropV12AndLaterAdditions(Database raw) {
   dropV12Additions(raw);
 }
 
+/// Everything after v5, for the scale and interruption tests that start
+/// from a phone that last updated before FSRS state existed. The drops
+/// mirror `onUpgrade` in reverse: v6 memory state, v7 custom fields and
+/// card media, v8 note pictures, v9 card order, v10/v11 colours, then
+/// v12 and later above.
+void rewindToV5(Database raw) {
+  dropV12AndLaterAdditions(raw);
+  for (final s in [
+    'DROP INDEX IF EXISTS idx_card_media_card',
+    'DROP TABLE card_media',
+    'DROP INDEX IF EXISTS idx_note_images_note',
+    'DROP TABLE note_images',
+    'ALTER TABLE flashcards DROP COLUMN stability',
+    'ALTER TABLE flashcards DROP COLUMN difficulty',
+    'ALTER TABLE flashcards DROP COLUMN last_review_at',
+    'ALTER TABLE flashcards DROP COLUMN favorite',
+    'ALTER TABLE flashcards DROP COLUMN custom',
+    'ALTER TABLE flashcards DROP COLUMN position',
+    'ALTER TABLE tasks DROP COLUMN color',
+    'ALTER TABLE goals DROP COLUMN color',
+  ]) {
+    raw.execute(s);
+  }
+}
+
+/// Everything after v1: [rewindToV5] plus v2 card extras, v3 milestones,
+/// v4 task status/archive and v5 suspension/deck languages. What remains
+/// is the oldest shape a real phone can still be carrying, which makes it
+/// the longest upgrade path there is.
+void rewindToV1(Database raw) {
+  rewindToV5(raw);
+  for (final s in [
+    'ALTER TABLE flashcards DROP COLUMN extra',
+    'DROP INDEX IF EXISTS idx_milestones_project',
+    'DROP TABLE milestones',
+    'ALTER TABLE tasks DROP COLUMN status',
+    'ALTER TABLE tasks DROP COLUMN archived_at',
+    'ALTER TABLE flashcards DROP COLUMN suspended',
+    'ALTER TABLE decks DROP COLUMN front_lang',
+    'ALTER TABLE decks DROP COLUMN back_lang',
+  ]) {
+    raw.execute(s);
+  }
+}
+
 final seedT0 = DateTime.utc(2026, 11, 2, 9, 30);
 final seedT1 = DateTime.utc(2026, 12, 1, 18, 15);
 String sqlTime(DateTime t) => "'${t.toIso8601String()}'";
@@ -89,6 +135,52 @@ List<List<Object?>> rawRows(Database raw, String table, List<String> columns) {
     for (final r in raw.select('SELECT $list FROM "$table" ORDER BY rowid'))
       [for (final c in columns) r[c]],
   ];
+}
+
+/// The columns each of [tables] has right now. Captured before an upgrade
+/// and handed to [snapshotTables] after it, because `ALTER TABLE` appends
+/// new columns at the end: comparing by position across an upgrade would
+/// report every shifted column as changed data.
+Map<String, List<String>> columnsOf(Database raw, Iterable<String> tables) => {
+  for (final t in tables) t: schemaColumns(raw, t),
+};
+
+/// Every row of the tables in [columns], in exactly those columns, as
+/// stored. Blobs are flattened to text so two snapshots compare by value,
+/// not by object identity.
+Map<String, List<List<Object?>>> snapshotTables(
+  Database raw,
+  Map<String, List<String>> columns,
+) => {
+  for (final e in columns.entries)
+    e.key: [
+      for (final row in rawRows(raw, e.key, e.value))
+        [for (final v in row) v is Uint8List ? 'blob:${v.join(',')}' : v],
+    ],
+};
+
+/// Human-readable first differences between two snapshots, capped so a
+/// failure at scale prints a diagnosis instead of ten thousand rows.
+/// Empty means zero rows lost, zero ids changed, zero values changed.
+List<String> snapshotMismatches(
+  Map<String, List<List<Object?>>> before,
+  Map<String, List<List<Object?>>> after,
+) {
+  final out = <String>[];
+  for (final t in before.keys) {
+    final a = before[t]!;
+    final b = after[t] ?? const [];
+    if (a.length != b.length) out.add('$t: ${a.length} rows before, ${b.length} after');
+    for (var i = 0; i < a.length && i < b.length && out.length < 10; i++) {
+      for (var j = 0; j < a[i].length && j < b[i].length; j++) {
+        if (a[i][j] != b[i][j]) {
+          out.add('$t row $i column $j: ${a[i][j]} -> ${b[i][j]}');
+          break;
+        }
+      }
+    }
+  }
+  return out;
 }
 
 void seedV12Rows(Database raw) {

@@ -91,7 +91,12 @@ Future<void> bootstrap() async {
       ),
     );
   } on Object catch (e) {
-    await db?.close();
+    try {
+      await db?.close();
+    } on Object {
+      // A close that throws must not stop the snapshot going back or the
+      // error screen showing; the file is what matters here.
+    }
     try {
       await snapshot?.restore();
     } on Object {

@@ -190,14 +190,31 @@ class _LayoutSheetState extends ConsumerState<_LayoutSheet> {
               IconButton(
                 key: Key('customDelete_${f.id}'),
                 tooltip: l10n.actionDelete,
-                onPressed: () => _save(
-                  l.copyWith(
-                    customFields: [
-                      for (final x in l.customFields)
-                        if (x.id != f.id) x,
-                    ],
-                  ),
-                ),
+                onPressed: () {
+                  final index = l.customFields.indexWhere((x) => x.id == f.id);
+                  _save(
+                    l.copyWith(
+                      customFields: [
+                        for (final x in l.customFields)
+                          if (x.id != f.id) x,
+                      ],
+                    ),
+                  );
+                  showUndoSnack(
+                    context,
+                    f.name,
+                    onUndo: () {
+                      final current = _layout;
+                      if (current == null ||
+                          current.customFields.any((x) => x.id == f.id)) {
+                        return;
+                      }
+                      final fields = [...current.customFields];
+                      fields.insert(index.clamp(0, fields.length), f);
+                      _save(current.copyWith(customFields: fields));
+                    },
+                  );
+                },
                 icon: const Icon(Icons.delete_outline_rounded),
               ),
             ],

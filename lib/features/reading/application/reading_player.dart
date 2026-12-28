@@ -253,10 +253,19 @@ class ReadingPlayer extends Notifier<ReaderState> {
   Future<void> _saveLoop() =>
       _repo.setLoop(state.docId, state.looping ? (state.loopA!, state.loopB!) : null);
 
-  Future<void> toggleBookmark() async {
-    final at = state.start;
+  Future<void> toggleBookmark() =>
+      setBookmark(state.start, !state.bookmarks.contains(state.start));
+
+  /// Adds or removes the bookmark at [offset] without moving the reading
+  /// position, so deleting a mark from the sheet (and undoing it) never
+  /// disturbs where the reader currently is.
+  Future<void> setBookmark(int offset, bool present) async {
     final marks = [...state.bookmarks];
-    if (!marks.remove(at)) marks.add(at);
+    if (present) {
+      if (!marks.contains(offset)) marks.add(offset);
+    } else {
+      marks.remove(offset);
+    }
     marks.sort();
     state = state.copyWith(bookmarks: marks);
     await _repo.setBookmarks(state.docId, marks);
