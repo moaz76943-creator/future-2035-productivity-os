@@ -546,7 +546,7 @@
   "notifFocusDoneTitle": "Einbeitingarlotu lokið",
   "notifFocusDoneBody": "Vel gert. Tími fyrir hlé.",
   "notifBreakDoneTitle": "Hléinu er lokið",
-  "notifBreakDoneBody": "Tilbúin(n) í næstu einbeitingarlotu?",
+  "notifBreakDoneBody": "Tími fyrir næstu einbeitingarlotu?",
   "notifHabitTitle": "Áminning um venju",
   "notifReviewTitle": "Spjöldin eru tilbúin",
   "notifReviewBody": "Stutt upprifjun heldur minninu sterku.",
@@ -655,7 +655,7 @@
   "focusModeLabel": "Stilling tímastillis",
   "focusUpNext": "Næst: {phase}",
   "focusStopwatchHint": "Telur upp þar til þú stöðvar.",
-  "focusOpenHint": "Engin tímamörk. Stöðvaðu þegar þú ert búin(n).",
+  "focusOpenHint": "Engin tímamörk. Stöðvaðu þegar þú hefur lokið.",
   "focusNotificationsDisabledInApp": "Slökkt er á áminningum í stillingum. Þú færð ekki viðvörun þegar lotu lýkur.",
   "focusHistoryItem": "{mode}, {duration}, {when}",
   "goalsFilterAll": "Allt",
@@ -1616,5 +1616,8 @@
   "learnGoalDailyLife": "Daglegt líf",
   "learnPathReadyForLevel": "Þú hefur náð góðum tökum á mestu á þessu stigi. Prófaðu stig {level} þegar þú vilt.",
   "learnPathConsiderLevel": "Þetta stig er kannski of erfitt núna. Stig {level} getur virst auðveldara.",
-  "packNotNativeReviewed": "Móðurmálshafi hefur ekki farið yfir þetta efni enn."
+  "packNotNativeReviewed": "Móðurmálshafi hefur ekki farið yfir þetta efni enn.",
+  "learnWhoSaidIt": "Hver sagði þetta?",
+  "learnWhoSaidItHint": "Hlustaðu á allt samtalið, hlustaðu svo aftur á eina setningu og veldu hver sagði hana.",
+  "learnPlayLine": "Spila setninguna"
 }

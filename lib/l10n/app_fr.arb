@@ -1410,11 +1410,11 @@
   "gameStatsTitle": "Jeux",
   "gameRoundsCount": "{count, plural, one{{count} manche} other{{count} manches}}",
   "faqGamesQ": "Que sont les jeux ?",
-  "faqGamesA": "Six jeux font travailler un paquet sans toucher à ton planning de révision. La manche du jour mélange les cartes les plus difficiles de tous les paquets. Les médailles montrent ton meilleur score : bronze 60 %, argent 80 %, or 95 %.",
+  "faqGamesA": "Six jeux font travailler un paquet sans toucher à votre planning de révision. La manche du jour mélange les cartes les plus difficiles de tous les paquets. Les médailles montrent votre meilleur score : bronze 60 %, argent 80 %, or 95 %.",
   "inviteFriendTitle": "Invite un ami",
   "gameShareChallenge": "J’ai eu {right} sur {total} à \"{game}\". Tu peux me battre ?",
   "notifDailyRoundTitle": "La manche du jour est prête",
-  "notifDailyRoundBody": "Un jeu court garde tes mots frais.",
+  "notifDailyRoundBody": "Un jeu court garde vos mots frais.",
   "settingsDailyRoundReminder": "Rappel de la manche du jour",
   "settingsDailyRoundReminderHint": "Une fois par jour, seulement quand 4 cartes sont jouables. Désactivé par défaut.",
   "packTopicHome": "Maison",
@@ -1616,5 +1616,8 @@
   "learnGoalDailyLife": "Vie quotidienne",
   "learnPathReadyForLevel": "Vous maîtrisez bien la plus grande partie de ce niveau. Essayez le niveau {level} quand vous le souhaitez.",
   "learnPathConsiderLevel": "Ce niveau est peut-être trop difficile pour le moment. Le niveau {level} peut vous sembler plus facile.",
-  "packNotNativeReviewed": "Aucun locuteur natif n'a encore relu ce contenu."
+  "packNotNativeReviewed": "Aucun locuteur natif n'a encore relu ce contenu.",
+  "learnWhoSaidIt": "Qui a dit ça ?",
+  "learnWhoSaidItHint": "Écoutez tout le dialogue, puis réécoutez une réplique et choisissez qui l'a dite.",
+  "learnPlayLine": "Lire la réplique"
 }
