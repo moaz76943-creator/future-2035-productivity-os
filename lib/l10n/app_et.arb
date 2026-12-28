@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Täpsus, tähendusvarjundid ja pikemad tekstid ilma peas tõlkimata",
   "learnLevelAdvancedHint": "Kõige täpsem materjal, mille kirjutasime: idioomid, eessõnad, peened vead ja lai sõnavara",
   "learnLevelLibraryHint": "Kõik, mis jääb teest väljapoole, avatud sirvimiseks ja otsimiseks, millal soovite",
-  "learnLevelUnit": "Üksus {unit} · {from}–{to}"
+  "learnLevelUnit": "Üksus {unit} · {from}–{to}",
+  "exportLearnedCards": "Õpitud kaardid",
+  "exportLearnedSummary": "{total} kaardist õpitud {learned}",
+  "exportWorkbookAnswers": "Vastused"
 }

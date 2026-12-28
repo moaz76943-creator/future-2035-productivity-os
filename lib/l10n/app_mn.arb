@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Нарийвчлал, утгын нарийн ялгаа, дотроо орчуулахгүйгээр унших урт эхүүд",
   "learnLevelAdvancedHint": "Бидний бичсэн хамгийн нарийн материал: хэлц үг, угтвар үг, жижиг алдаа, өргөн үгийн сан",
   "learnLevelLibraryHint": "Замын гадна үлдсэн бүхэн, та хүссэн үедээ үзэх, хайхад нээлттэй",
-  "learnLevelUnit": "Нэгж {unit} · {from}–{to}"
+  "learnLevelUnit": "Нэгж {unit} · {from}–{to}",
+  "exportLearnedCards": "Сурсан картууд",
+  "exportLearnedSummary": "{total} картаас {learned} сурсан",
+  "exportWorkbookAnswers": "Хариултууд"
 }

@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Тактык, маанинин ичке айырмалары жана оюңузда которбой окулуучу узун тексттер",
   "learnLevelAdvancedHint": "Биз жазган эң так материал: идиомалар, жандоочтор, майда каталар жана кең сөздүк",
   "learnLevelLibraryHint": "Жолдон сырткары калгандын баары; каалаган убакта карап чыгууга жана издөөгө ачык",
-  "learnLevelUnit": "Бөлүм {unit} · {from}–{to}"
+  "learnLevelUnit": "Бөлүм {unit} · {from}–{to}",
+  "exportLearnedCards": "Үйрөнгөн карталар",
+  "exportLearnedSummary": "{total} картанын {learned} үйрөнүлдү",
+  "exportWorkbookAnswers": "Жооптор"
 }

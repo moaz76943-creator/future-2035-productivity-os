@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Tikslumas, reikšmės atspalviai ir ilgesni tekstai neverčiant galvoje",
   "learnLevelAdvancedHint": "Tiksliausia medžiaga, kurią parašėme: idiomos, prielinksniai, smulkios klaidos ir platus žodynas",
   "learnLevelLibraryHint": "Viskas už kelio ribų, atvira naršyti ir ieškoti, kada tik norėsite",
-  "learnLevelUnit": "Skyrius {unit} · {from}–{to}"
+  "learnLevelUnit": "Skyrius {unit} · {from}–{to}",
+  "exportLearnedCards": "Išmoktos kortelės",
+  "exportLearnedSummary": "Išmokta {learned} iš {total} kortelių",
+  "exportWorkbookAnswers": "Atsakymai"
 }

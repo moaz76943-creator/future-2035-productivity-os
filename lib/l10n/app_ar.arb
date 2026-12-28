@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "دقة وفروق معنى ونصوص أطول بلا ترجمة ذهنية",
   "learnLevelAdvancedHint": "أدق ما كتبناه: عبارات وحروف جر وأخطاء دقيقة ومفردات واسعة",
   "learnLevelLibraryHint": "كل ما زاد عن المسار، مفتوح وقابل للبحث والتصفح متى شئت",
-  "learnLevelUnit": "الوحدة {unit} · {from}–{to}"
+  "learnLevelUnit": "الوحدة {unit} · {from}–{to}",
+  "exportLearnedCards": "البطاقات المتعلمة",
+  "exportLearnedSummary": "تم تعلّم {learned} من {total} بطاقة",
+  "exportWorkbookAnswers": "الإجابات"
 }

@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Katumpakan, pinong pagkakaiba ng kahulugan at mas mahahabang teksto nang walang pagsasalin sa isip",
   "learnLevelAdvancedHint": "Ang pinakatumpak na materyal na isinulat namin: mga idyoma, pang-ukol, pinong pagkakamali at malawak na bokabularyo",
   "learnLevelLibraryHint": "Lahat ng lagpas sa landas, bukas na tingnan at hanapin anumang oras mo gusto",
-  "learnLevelUnit": "Yunit {unit} · {from}–{to}"
+  "learnLevelUnit": "Yunit {unit} · {from}–{to}",
+  "exportLearnedCards": "Mga natutunang kard",
+  "exportLearnedSummary": "{learned} sa {total} kard ang natutunan",
+  "exportWorkbookAnswers": "Mga sagot"
 }

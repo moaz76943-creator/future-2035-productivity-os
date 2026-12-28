@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "ਸਟੀਕਤਾ, ਅਰਥ ਦੇ ਬਾਰੀਕ ਫ਼ਰਕ ਅਤੇ ਮਨ ਵਿੱਚ ਅਨੁਵਾਦ ਕੀਤੇ ਬਿਨਾਂ ਲੰਮੇ ਪਾਠ",
   "learnLevelAdvancedHint": "ਸਾਡੀ ਲਿਖੀ ਸਭ ਤੋਂ ਸਟੀਕ ਸਮੱਗਰੀ: ਮੁਹਾਵਰੇ, ਸੰਬੰਧਕ, ਬਾਰੀਕ ਗ਼ਲਤੀਆਂ ਅਤੇ ਵਿਸ਼ਾਲ ਸ਼ਬਦਾਵਲੀ",
   "learnLevelLibraryHint": "ਰਾਹ ਤੋਂ ਬਾਹਰ ਦਾ ਸਭ ਕੁਝ, ਜਦੋਂ ਚਾਹੋ ਦੇਖਣ ਅਤੇ ਖੋਜਣ ਲਈ ਖੁੱਲ੍ਹਾ",
-  "learnLevelUnit": "ਇਕਾਈ {unit} · {from}–{to}"
+  "learnLevelUnit": "ਇਕਾਈ {unit} · {from}–{to}",
+  "exportLearnedCards": "ਸਿੱਖੇ ਕਾਰਡ",
+  "exportLearnedSummary": "{total} ਕਾਰਡਾਂ ਵਿੱਚੋਂ {learned} ਸਿੱਖੇ",
+  "exportWorkbookAnswers": "ਜਵਾਬ"
 }

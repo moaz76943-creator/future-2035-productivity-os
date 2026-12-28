@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Usahihi, tofauti ndogo za maana na maandishi marefu bila kutafsiri kichwani",
   "learnLevelAdvancedHint": "Nyenzo sahihi zaidi tuliyoandika: nahau, vihusishi, makosa madogo na msamiati mpana",
   "learnLevelLibraryHint": "Kila kitu kilicho nje ya njia, wazi kuangaliwa na kutafutwa wakati wowote unapotaka",
-  "learnLevelUnit": "Sehemu {unit} · {from}–{to}"
+  "learnLevelUnit": "Sehemu {unit} · {from}–{to}",
+  "exportLearnedCards": "Kadi ulizojifunza",
+  "exportLearnedSummary": "Umejifunza kadi {learned} kati ya {total}",
+  "exportWorkbookAnswers": "Majibu"
 }

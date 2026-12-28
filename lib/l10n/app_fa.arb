@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "دقت، ظرافت‌های معنا و متن‌های بلندتر بدون ترجمهٔ ذهنی",
   "learnLevelAdvancedHint": "دقیق‌ترین چیزی که نوشته‌ایم: اصطلاح‌ها، حرف‌های اضافه، خطاهای ظریف و واژگان گسترده",
   "learnLevelLibraryHint": "هرچه بیرون از مسیر مانده، باز است تا هر وقت خواستید بگردید و جستجو کنید",
-  "learnLevelUnit": "واحد {unit} · {from}–{to}"
+  "learnLevelUnit": "واحد {unit} · {from}–{to}",
+  "exportLearnedCards": "کارت‌های آموخته‌شده",
+  "exportLearnedSummary": "{learned} کارت از {total} کارت آموخته شده است",
+  "exportWorkbookAnswers": "پاسخ‌ها"
 }

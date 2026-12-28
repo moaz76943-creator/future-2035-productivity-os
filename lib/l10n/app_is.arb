@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Nákvæmni, merkingarblæbrigði og lengri textar án þess að þýða í huganum",
   "learnLevelAdvancedHint": "Nákvæmasta efnið sem við skrifuðum: orðatiltæki, forsetningar, fínar villur og breiður orðaforði",
   "learnLevelLibraryHint": "Allt sem er utan leiðarinnar, opið til að fletta í og leita í hvenær sem þú vilt",
-  "learnLevelUnit": "Eining {unit} · {from}–{to}"
+  "learnLevelUnit": "Eining {unit} · {from}–{to}",
+  "exportLearnedCards": "Lærð spjöld",
+  "exportLearnedSummary": "{learned} af {total} spjöldum lærð",
+  "exportWorkbookAnswers": "Svör"
 }

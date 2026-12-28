@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "正確さ、意味の細かな違い、頭の中で訳さずに読む長い文章",
   "learnLevelAdvancedHint": "私たちが書いた最も正確な内容：慣用表現、前置詞、細かな間違い、幅広い語彙",
   "learnLevelLibraryHint": "道のりの先にあるすべて。いつでも自由に眺めて検索できます",
-  "learnLevelUnit": "ユニット {unit} · {from}–{to}"
+  "learnLevelUnit": "ユニット {unit} · {from}–{to}",
+  "exportLearnedCards": "学習済みのカード",
+  "exportLearnedSummary": "{total}枚中{learned}枚を学習済み",
+  "exportWorkbookAnswers": "答え"
 }

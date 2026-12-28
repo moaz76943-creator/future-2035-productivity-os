@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Preciznost, nijanse značenja i dulji tekstovi bez prevođenja u glavi",
   "learnLevelAdvancedHint": "Najprecizniji materijal koji smo napisali: idiomi, prijedlozi, sitne pogreške i širok rječnik",
   "learnLevelLibraryHint": "Sve izvan puta, otvoreno za pregledavanje i pretraživanje kad god poželiš",
-  "learnLevelUnit": "Cjelina {unit} · {from}–{to}"
+  "learnLevelUnit": "Cjelina {unit} · {from}–{to}",
+  "exportLearnedCards": "Naučene kartice",
+  "exportLearnedSummary": "Naučeno {learned} od {total} kartica",
+  "exportWorkbookAnswers": "Odgovori"
 }

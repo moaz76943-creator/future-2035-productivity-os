@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Precisie, betekenisnuances en langere teksten zonder in je hoofd te vertalen",
   "learnLevelAdvancedHint": "Het preciesste materiaal dat we hebben geschreven: idiomen, voorzetsels, fijne fouten en een brede woordenschat",
   "learnLevelLibraryHint": "Alles buiten het pad, open om door te bladeren en te doorzoeken wanneer je wilt",
-  "learnLevelUnit": "Eenheid {unit} · {from}–{to}"
+  "learnLevelUnit": "Eenheid {unit} · {from}–{to}",
+  "exportLearnedCards": "Geleerde kaarten",
+  "exportLearnedSummary": "{learned} van {total} kaarten geleerd",
+  "exportWorkbookAnswers": "Antwoorden"
 }

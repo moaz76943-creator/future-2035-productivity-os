@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "නිරවද්‍යතාව, අර්ථයේ සියුම් වෙනස්කම් සහ සිතින් පරිවර්තනය නොකර කියවන දිගු පාඨ",
   "learnLevelAdvancedHint": "අප ලියූ වඩාත් නිරවද්‍ය ද්‍රව්‍යය: රූඪි, නිපාත, සියුම් වැරදි සහ පුළුල් වචන මාලාවක්",
   "learnLevelLibraryHint": "මගින් පිටත ඇති සියල්ල, ඔබට අවශ්‍ය ඕනෑම විටෙක බැලීමට හා සෙවීමට විවෘතයි",
-  "learnLevelUnit": "ඒකකය {unit} · {from}–{to}"
+  "learnLevelUnit": "ඒකකය {unit} · {from}–{to}",
+  "exportLearnedCards": "ඉගෙන ගත් කාඩ්පත්",
+  "exportLearnedSummary": "කාඩ්පත් {total}කින් {learned}ක් ඉගෙන ගෙන ඇත",
+  "exportWorkbookAnswers": "පිළිතුරු"
 }

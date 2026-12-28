@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Dəqiqlik, məna çalarları və başınızda tərcümə etmədən daha uzun mətnlər",
   "learnLevelAdvancedHint": "Yazdığımız ən dəqiq material: idiomlar, qoşmalar, incə səhvlər və geniş lüğət",
   "learnLevelLibraryHint": "Yoldan kənarda qalan hər şey; istədiyiniz vaxt vərəqləmək və axtarmaq üçün açıqdır",
-  "learnLevelUnit": "Bölmə {unit} · {from}–{to}"
+  "learnLevelUnit": "Bölmə {unit} · {from}–{to}",
+  "exportLearnedCards": "Öyrənilmiş kartlar",
+  "exportLearnedSummary": "{total} kartdan {learned} öyrənilib",
+  "exportWorkbookAnswers": "Cavablar"
 }

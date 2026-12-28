@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Precyzja, odcienie znaczenia i dłuższe teksty bez tłumaczenia w głowie",
   "learnLevelAdvancedHint": "Najbardziej precyzyjny materiał, jaki napisaliśmy: idiomy, przyimki, drobne błędy i szerokie słownictwo",
   "learnLevelLibraryHint": "Wszystko poza ścieżką, otwarte do przeglądania i przeszukiwania, kiedy tylko zechcesz",
-  "learnLevelUnit": "Rozdział {unit} · {from}–{to}"
+  "learnLevelUnit": "Rozdział {unit} · {from}–{to}",
+  "exportLearnedCards": "Nauczone karty",
+  "exportLearnedSummary": "Nauczono {learned} z {total} kart",
+  "exportWorkbookAnswers": "Odpowiedzi"
 }

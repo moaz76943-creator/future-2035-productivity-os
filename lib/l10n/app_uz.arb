@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Aniqlik, maʼno nozikliklari va xayolda tarjima qilmasdan oʻqiladigan uzunroq matnlar",
   "learnLevelAdvancedHint": "Biz yozgan eng aniq material: idiomalar, koʻmakchilar, mayda xatolar va keng lugʻat",
   "learnLevelLibraryHint": "Yoʻldan tashqarida qolgan hammasi; xohlagan vaqtingizda koʻrib chiqish va qidirish uchun ochiq",
-  "learnLevelUnit": "Boʻlim {unit} · {from}–{to}"
+  "learnLevelUnit": "Boʻlim {unit} · {from}–{to}",
+  "exportLearnedCards": "Oʻrganilgan kartalar",
+  "exportLearnedSummary": "{total} kartadan {learned} tasi oʻrganildi",
+  "exportWorkbookAnswers": "Javoblar"
 }

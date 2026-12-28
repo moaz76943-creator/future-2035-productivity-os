@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Presisjon, tydingsnyansar og lengre tekstar utan å omsetje i hovudet",
   "learnLevelAdvancedHint": "Det mest presise materialet vi har skrive: idiom, preposisjonar, fine feil og eit breitt ordforråd",
   "learnLevelLibraryHint": "Alt utanfor stien, ope å bla i og søkje i når du vil",
-  "learnLevelUnit": "Eining {unit} · {from}–{to}"
+  "learnLevelUnit": "Eining {unit} · {from}–{to}",
+  "exportLearnedCards": "Lærte kort",
+  "exportLearnedSummary": "{learned} av {total} kort er lærte",
+  "exportWorkbookAnswers": "Svar"
 }

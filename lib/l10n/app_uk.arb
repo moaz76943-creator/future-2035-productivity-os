@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Точність, відтінки значення й довші тексти без перекладу подумки",
   "learnLevelAdvancedHint": "Найточніший матеріал, який ми написали: ідіоми, прийменники, тонкі помилки й широкий словник",
   "learnLevelLibraryHint": "Усе за межами шляху, відкрите для перегляду й пошуку будь-коли",
-  "learnLevelUnit": "Розділ {unit} · {from}–{to}"
+  "learnLevelUnit": "Розділ {unit} · {from}–{to}",
+  "exportLearnedCards": "Вивчені картки",
+  "exportLearnedSummary": "Вивчено {learned} з {total} карток",
+  "exportWorkbookAnswers": "Відповіді"
 }

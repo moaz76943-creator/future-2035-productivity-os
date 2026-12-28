@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "درستگی، معنی کے باریک فرق اور ذہنی ترجمے کے بغیر لمبے متن",
   "learnLevelAdvancedHint": "ہماری لکھی سب سے درست مواد: محاورے، حروفِ جار، باریک غلطیاں اور وسیع ذخیرۂ الفاظ",
   "learnLevelLibraryHint": "راستے سے باہر کا سب کچھ، جب چاہیں دیکھنے اور تلاش کرنے کے لیے کھلا",
-  "learnLevelUnit": "اکائی {unit} · {from}–{to}"
+  "learnLevelUnit": "اکائی {unit} · {from}–{to}",
+  "exportLearnedCards": "سیکھے گئے کارڈ",
+  "exportLearnedSummary": "{total} کارڈوں میں سے {learned} سیکھ لیے گئے",
+  "exportWorkbookAnswers": "جوابات"
 }

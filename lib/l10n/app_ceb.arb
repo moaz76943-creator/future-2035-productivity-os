@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Katukma, gagmayng kalainan sa kahulogan ug mas taas nga mga teksto nga walay paghubad sa hunahuna",
   "learnLevelAdvancedHint": "Ang labing tukma nga materyal nga among gisulat: mga idyoma, mga preposisyon, gagmayng kasaypanan ug lapad nga bokabularyo",
   "learnLevelLibraryHint": "Ang tanan nga lapas sa agianan, abli nga tan-awon ug pangitaon bisan kanus-a nimo gusto",
-  "learnLevelUnit": "Yunit {unit} · {from}–{to}"
+  "learnLevelUnit": "Yunit {unit} · {from}–{to}",
+  "exportLearnedCards": "Mga kard nga nakat-onan",
+  "exportLearnedSummary": "{learned} sa {total} ka kard ang nakat-onan",
+  "exportWorkbookAnswers": "Mga tubag"
 }

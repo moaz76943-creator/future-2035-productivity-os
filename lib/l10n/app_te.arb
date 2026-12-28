@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "కచ్చితత్వం, అర్థంలోని సూక్ష్మ తేడాలు మరియు మనసులో అనువదించకుండా చదివే పొడవైన పాఠాలు",
   "learnLevelAdvancedHint": "మేము రాసిన అత్యంత కచ్చితమైన విషయం: జాతీయాలు, విభక్తులు, సూక్ష్మ తప్పులు మరియు విస్తృత పదజాలం",
   "learnLevelLibraryHint": "దారికి వెలుపల ఉన్నదంతా, మీరు కోరుకున్నప్పుడు చూడటానికి, వెతకటానికి తెరిచి ఉంది",
-  "learnLevelUnit": "యూనిట్ {unit} · {from}–{to}"
+  "learnLevelUnit": "యూనిట్ {unit} · {from}–{to}",
+  "exportLearnedCards": "నేర్చుకున్న కార్డులు",
+  "exportLearnedSummary": "{total} కార్డులలో {learned} నేర్చుకోబడ్డాయి",
+  "exportWorkbookAnswers": "సమాధానాలు"
 }

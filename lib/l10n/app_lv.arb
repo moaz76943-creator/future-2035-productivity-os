@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Precizitāte, nozīmes nianses un garāki teksti, netulkojot galvā",
   "learnLevelAdvancedHint": "Precīzākais materiāls, ko uzrakstījām: idiomas, prievārdi, smalkas kļūdas un plašs vārdu krājums",
   "learnLevelLibraryHint": "Viss ārpus ceļa, atvērts pārlūkošanai un meklēšanai, kad vien vēlaties",
-  "learnLevelUnit": "Nodaļa {unit} · {from}–{to}"
+  "learnLevelUnit": "Nodaļa {unit} · {from}–{to}",
+  "exportLearnedCards": "Apgūtās kartītes",
+  "exportLearnedSummary": "Apgūtas {learned} no {total} kartītēm",
+  "exportWorkbookAnswers": "Atbildes"
 }

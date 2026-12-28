@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "準確、含義的細微差別，以及不用在心裡翻譯就能讀的較長文章",
   "learnLevelAdvancedHint": "我們寫過的最精確的內容：慣用語、介系詞、細微錯誤和廣泛的詞彙",
   "learnLevelLibraryHint": "路徑之外的一切，隨時可以瀏覽和搜尋",
-  "learnLevelUnit": "單元 {unit} · {from}–{to}"
+  "learnLevelUnit": "單元 {unit} · {from}–{to}",
+  "exportLearnedCards": "已學的卡片",
+  "exportLearnedSummary": "共 {total} 張卡片，已學 {learned} 張",
+  "exportWorkbookAnswers": "答案"
 }

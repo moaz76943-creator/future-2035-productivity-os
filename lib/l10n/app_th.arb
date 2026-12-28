@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "ความแม่นยำ ความต่างเล็กน้อยของความหมาย และข้อความที่ยาวขึ้นโดยไม่ต้องแปลในใจ",
   "learnLevelAdvancedHint": "เนื้อหาที่แม่นยำที่สุดที่เราเขียน สำนวน คำบุพบท ข้อผิดพลาดเล็ก ๆ และคำศัพท์ที่กว้าง",
   "learnLevelLibraryHint": "ทุกอย่างที่อยู่นอกเส้นทาง เปิดให้เลื่อนดูและค้นหาได้ทุกเมื่อที่คุณต้องการ",
-  "learnLevelUnit": "หน่วยที่ {unit} · {from}–{to}"
+  "learnLevelUnit": "หน่วยที่ {unit} · {from}–{to}",
+  "exportLearnedCards": "การ์ดที่เรียนรู้แล้ว",
+  "exportLearnedSummary": "เรียนรู้แล้ว {learned} จาก {total} การ์ด",
+  "exportWorkbookAnswers": "เฉลย"
 }

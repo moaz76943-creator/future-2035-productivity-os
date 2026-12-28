@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "सटीकता, अर्थ के बारीक अंतर और मन में अनुवाद किए बिना लंबे पाठ",
   "learnLevelAdvancedHint": "हमारी लिखी सबसे सटीक सामग्री: मुहावरे, परसर्ग, बारीक गलतियाँ और विस्तृत शब्दावली",
   "learnLevelLibraryHint": "रास्ते से बाहर का सब कुछ, जब चाहें देखने और खोजने के लिए खुला",
-  "learnLevelUnit": "इकाई {unit} · {from}–{to}"
+  "learnLevelUnit": "इकाई {unit} · {from}–{to}",
+  "exportLearnedCards": "सीखे गए कार्ड",
+  "exportLearnedSummary": "{total} कार्डों में से {learned} सीखे गए",
+  "exportWorkbookAnswers": "उत्तर"
 }

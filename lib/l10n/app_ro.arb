@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Precizie, nuanțe de sens și texte mai lungi fără să traduci în minte",
   "learnLevelAdvancedHint": "Cel mai precis material pe care l-am scris: expresii, prepoziții, greșeli fine și un vocabular larg",
   "learnLevelLibraryHint": "Tot ce rămâne în afara traseului, deschis de răsfoit și căutat oricând vrei",
-  "learnLevelUnit": "Unitatea {unit} · {from}–{to}"
+  "learnLevelUnit": "Unitatea {unit} · {from}–{to}",
+  "exportLearnedCards": "Carduri învățate",
+  "exportLearnedSummary": "{learned} din {total} carduri învățate",
+  "exportWorkbookAnswers": "Răspunsuri"
 }

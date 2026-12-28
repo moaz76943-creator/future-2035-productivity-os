@@ -27,6 +27,7 @@ String transferFormatName(BuildContext context, TransferFormat f) => switch (f) 
   TransferFormat.pdf => 'PDF',
   TransferFormat.md => 'Markdown',
   TransferFormat.txt => context.l10n.transferFormatText,
+  TransferFormat.anki => 'Anki',
 };
 
 IconData _icon(TransferFormat f) => switch (f) {
@@ -34,6 +35,7 @@ IconData _icon(TransferFormat f) => switch (f) {
   TransferFormat.docx => Icons.description_outlined,
   TransferFormat.pdf => Icons.picture_as_pdf_outlined,
   TransferFormat.md || TransferFormat.txt => Icons.notes_rounded,
+  TransferFormat.anki => Icons.style_outlined,
 };
 
 /// One sheet for every section: save as Excel/CSV/Word/PDF/…, or import.

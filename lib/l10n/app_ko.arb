@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "정확함, 의미의 미묘한 차이, 머릿속으로 번역하지 않고 읽는 긴 글",
   "learnLevelAdvancedHint": "저희가 쓴 가장 정확한 자료예요: 관용 표현, 전치사, 세밀한 오류, 폭넓은 어휘",
   "learnLevelLibraryHint": "경로 너머의 모든 것. 언제든 자유롭게 둘러보고 검색할 수 있어요",
-  "learnLevelUnit": "단원 {unit} · {from}–{to}"
+  "learnLevelUnit": "단원 {unit} · {from}–{to}",
+  "exportLearnedCards": "학습한 카드",
+  "exportLearnedSummary": "전체 {total}장 중 {learned}장 학습함",
+  "exportWorkbookAnswers": "정답"
 }

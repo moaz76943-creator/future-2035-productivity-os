@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Kesinlik, anlam incelikleri ve zihninizde çevirmeden okunan daha uzun metinler",
   "learnLevelAdvancedHint": "Yazdığımız en kesin malzeme: deyimler, edatlar, ince hatalar ve geniş bir söz varlığı",
   "learnLevelLibraryHint": "Yolun dışında kalan her şey; istediğiniz zaman göz atmak ve aramak için açık",
-  "learnLevelUnit": "Ünite {unit} · {from}–{to}"
+  "learnLevelUnit": "Ünite {unit} · {from}–{to}",
+  "exportLearnedCards": "Öğrenilen kartlar",
+  "exportLearnedSummary": "{total} karttan {learned} tanesi öğrenildi",
+  "exportWorkbookAnswers": "Cevaplar"
 }

@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "სიზუსტე, მნიშვნელობის ნიუანსები და უფრო გრძელი ტექსტები გონებაში თარგმნის გარეშე",
   "learnLevelAdvancedHint": "ყველაზე ზუსტი მასალა, რაც დავწერეთ: იდიომები, წინდებულები, წვრილი შეცდომები და ფართო ლექსიკა",
   "learnLevelLibraryHint": "ყველაფერი გზის მიღმა, ღია დასათვალიერებლად და საძიებლად, როცა მოისურვებთ",
-  "learnLevelUnit": "ნაწილი {unit} · {from}–{to}"
+  "learnLevelUnit": "ნაწილი {unit} · {from}–{to}",
+  "exportLearnedCards": "ნასწავლი ბარათები",
+  "exportLearnedSummary": "ნასწავლია {learned} ბარათი {total}-დან",
+  "exportWorkbookAnswers": "პასუხები"
 }

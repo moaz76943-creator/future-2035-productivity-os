@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Pontosság, jelentésárnyalatok és hosszabb szövegek fejben fordítás nélkül",
   "learnLevelAdvancedHint": "A legpontosabb anyag, amit írtunk: szólások, elöljárószók, finom hibák és széles szókincs",
   "learnLevelLibraryHint": "Minden, ami az úton kívül esik, szabadon böngészhető és kereshető, amikor csak szeretnéd",
-  "learnLevelUnit": "Egység {unit} · {from}–{to}"
+  "learnLevelUnit": "Egység {unit} · {from}–{to}",
+  "exportLearnedCards": "Megtanult kártyák",
+  "exportLearnedSummary": "{total} kártyából {learned} megtanulva",
+  "exportWorkbookAnswers": "Válaszok"
 }

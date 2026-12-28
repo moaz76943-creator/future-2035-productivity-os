@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Tarkkuus, merkitysvivahteet ja pidemmät tekstit ilman päässä kääntämistä",
   "learnLevelAdvancedHint": "Tarkin kirjoittamamme aineisto: idiomit, prepositiot, hienot virheet ja laaja sanasto",
   "learnLevelLibraryHint": "Kaikki polun ulkopuolelle jäävä, avoinna selattavaksi ja haettavaksi milloin haluat",
-  "learnLevelUnit": "Jakso {unit} · {from}–{to}"
+  "learnLevelUnit": "Jakso {unit} · {from}–{to}",
+  "exportLearnedCards": "Opitut kortit",
+  "exportLearnedSummary": "Opittu {learned} korttia {total}:sta",
+  "exportWorkbookAnswers": "Vastaukset"
 }

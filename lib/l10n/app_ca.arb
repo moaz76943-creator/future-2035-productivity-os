@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Precisió, matisos de significat i textos més llargs sense traduir mentalment",
   "learnLevelAdvancedHint": "El material més precís que hem escrit: expressions, preposicions, errors subtils i un vocabulari ampli",
   "learnLevelLibraryHint": "Tot el que queda fora del camí, obert per explorar i cercar quan vulguis",
-  "learnLevelUnit": "Unitat {unit} · {from}–{to}"
+  "learnLevelUnit": "Unitat {unit} · {from}–{to}",
+  "exportLearnedCards": "Targetes apreses",
+  "exportLearnedSummary": "{learned} de {total} targetes apreses",
+  "exportWorkbookAnswers": "Respostes"
 }

@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "درستگی، معنی دے باریک فرق تے من وچ ترجمہ کیتے بغیر لمبے لکھتاں",
   "learnLevelAdvancedHint": "ساڈی لکھی سب توں درست لکھت: محاورے، حرفِ جار، باریک غلطیاں تے وڈا لفظاں دا خزانہ",
   "learnLevelLibraryHint": "راہ توں باہر دا سب کجھ، جدوں چاہو ویکھن تے لبھن لئی کھلا",
-  "learnLevelUnit": "اکائی {unit} · {from}–{to}"
+  "learnLevelUnit": "اکائی {unit} · {from}–{to}",
+  "exportLearnedCards": "سکھے ہوئے کارڈ",
+  "exportLearnedSummary": "{total} کارڈاں وچوں {learned} سکھے",
+  "exportWorkbookAnswers": "جواب"
 }

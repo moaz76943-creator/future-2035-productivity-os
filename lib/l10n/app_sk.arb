@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Presnosť, odtiene významu a dlhšie texty bez prekladania v hlave",
   "learnLevelAdvancedHint": "To najpresnejšie, čo sme napísali: idiómy, predložky, jemné chyby a široká slovná zásoba",
   "learnLevelLibraryHint": "Všetko mimo cesty, otvorené na prezeranie a hľadanie, kedykoľvek budete chcieť",
-  "learnLevelUnit": "Lekcia {unit} · {from}–{to}"
+  "learnLevelUnit": "Lekcia {unit} · {from}–{to}",
+  "exportLearnedCards": "Naučené kartičky",
+  "exportLearnedSummary": "Naučených {learned} z {total} kartičiek",
+  "exportWorkbookAnswers": "Odpovede"
 }

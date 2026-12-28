@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Точност, нюанси на значението и по-дълги текстове без превод наум",
   "learnLevelAdvancedHint": "Най-точният материал, който написахме: идиоми, предлози, фини грешки и богат речник",
   "learnLevelLibraryHint": "Всичко извън пътя, отворено за разглеждане и търсене, когато поискате",
-  "learnLevelUnit": "Раздел {unit} · {from}–{to}"
+  "learnLevelUnit": "Раздел {unit} · {from}–{to}",
+  "exportLearnedCards": "Научени карти",
+  "exportLearnedSummary": "Научени {learned} от {total} карти",
+  "exportWorkbookAnswers": "Отговори"
 }

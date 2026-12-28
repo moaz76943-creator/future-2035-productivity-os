@@ -146,12 +146,18 @@ extension _DeckActions on _DeckScreenState {
     }
   }
 
-  /// The deck as Excel, CSV, Word or PDF (the same columns the import reads).
-  Future<void> _exportFormats(DeckRow deck) {
+  /// The deck as Excel, CSV, Word or PDF (the same columns the import
+  /// reads), and — once something was actually studied — the learned
+  /// cards alone as a printable PDF workbook and an Anki package with
+  /// their schedule.
+  Future<void> _exportFormats(DeckRow deck) async {
     final l10n = context.l10n;
     final rtl = Directionality.of(context) == TextDirection.rtl;
     final encoder = ref.read(transferEncoderProvider);
-    final transfer = CardsTransfer(ref.read(databaseProvider));
+    final db = ref.read(databaseProvider);
+    final transfer = CardsTransfer(db);
+    final learned = await LearnedCardsExport(db).load(deck.id);
+    if (!mounted) return;
     return showTransferSheet(
       context,
       exports: [
@@ -167,6 +173,43 @@ extension _DeckActions on _DeckScreenState {
             await encoder.table(await transfer.table(deck.id, deck.name, l10n, rtl: rtl), f),
           ),
         ),
+        if (learned.cards.isNotEmpty)
+          ExportGroup(
+            label: l10n.exportLearnedCards,
+            formats: const [TransferFormat.pdf, TransferFormat.anki],
+            build: (f) async => (
+              safeFileName(deck.name, f, fallback: 'deck'),
+              switch (f) {
+                TransferFormat.anki => await buildAnkiPackage(
+                  deckName: deck.name,
+                  cards: learned.cards,
+                  fieldNames: [
+                    l10n.cardFront,
+                    l10n.cardBack,
+                    for (final field in CardField.values) cardFieldLabel(l10n, field),
+                  ],
+                  temp: await getTemporaryDirectory(),
+                ),
+                _ => await encoder.doc(
+                  learnedWorkbookDoc(
+                    deckName: deck.name,
+                    cards: learned.cards,
+                    rtl: rtl,
+                    labels: WorkbookLabels(
+                      summary: l10n.exportLearnedSummary(learned.cards.length, learned.total),
+                      practice: l10n.studyMorePractice,
+                      answers: l10n.exportWorkbookAnswers,
+                      example: cardFieldLabel(l10n, CardField.example),
+                      explanation: cardFieldLabel(l10n, CardField.explanation),
+                      notes: cardFieldLabel(l10n, CardField.notes),
+                    ),
+                  ),
+                  f,
+                  textColumnLabel: deck.name,
+                ),
+              },
+            ),
+          ),
       ],
     );
   }

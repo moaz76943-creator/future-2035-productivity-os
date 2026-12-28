@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Saktësi, nuanca kuptimi dhe tekste më të gjata pa përkthyer në mendje",
   "learnLevelAdvancedHint": "Materiali më i saktë që kemi shkruar: shprehje, parafjalë, gabime të holla dhe një fjalor i gjerë",
   "learnLevelLibraryHint": "Gjithçka jashtë shtegut, e hapur për ta shfletuar dhe kërkuar kur të duash",
-  "learnLevelUnit": "Njësia {unit} · {from}–{to}"
+  "learnLevelUnit": "Njësia {unit} · {from}–{to}",
+  "exportLearnedCards": "Kartat e mësuara",
+  "exportLearnedSummary": "{learned} nga {total} karta të mësuara",
+  "exportWorkbookAnswers": "Përgjigjet"
 }

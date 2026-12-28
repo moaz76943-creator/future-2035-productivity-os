@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Дақиқӣ, тобишҳои маъно ва матнҳои дарозтар бе тарҷумаи зеҳнӣ",
   "learnLevelAdvancedHint": "Дақиқтарин маводе, ки мо навиштем: ибораҳои рехта, пешояндҳо, хатоҳои нозук ва луғати васеъ",
   "learnLevelLibraryHint": "Ҳама чизе, ки берун аз роҳ мондааст, барои дидан ва ҷустуҷӯ ҳар вақт хоҳед кушода аст",
-  "learnLevelUnit": "Бахш {unit} · {from}–{to}"
+  "learnLevelUnit": "Бахш {unit} · {from}–{to}",
+  "exportLearnedCards": "Кортҳои омӯхташуда",
+  "exportLearnedSummary": "Аз {total} корт {learned} омӯхта шуд",
+  "exportWorkbookAnswers": "Ҷавобҳо"
 }

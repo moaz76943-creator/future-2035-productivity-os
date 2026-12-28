@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Дәлдік, мағына реңктері және ойда аудармай оқылатын ұзағырақ мәтіндер",
   "learnLevelAdvancedHint": "Біз жазған ең дәл материал: идиомалар, шылаулар, ұсақ қателер және кең сөздік",
   "learnLevelLibraryHint": "Жолдан тыс қалғанның бәрі; қалаған кезде қарап шығуға және іздеуге ашық",
-  "learnLevelUnit": "Бөлім {unit} · {from}–{to}"
+  "learnLevelUnit": "Бөлім {unit} · {from}–{to}",
+  "exportLearnedCards": "Үйренген карталар",
+  "exportLearnedSummary": "{total} картаның {learned} үйренілді",
+  "exportWorkbookAnswers": "Жауаптар"
 }

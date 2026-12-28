@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "ચોકસાઈ, અર્થના સૂક્ષ્મ ભેદ અને મનમાં અનુવાદ કર્યા વિના લાંબા લખાણો",
   "learnLevelAdvancedHint": "અમે લખેલી સૌથી ચોક્કસ સામગ્રી: રૂઢિપ્રયોગો, નામયોગીઓ, સૂક્ષ્મ ભૂલો અને વિશાળ શબ્દભંડોળ",
   "learnLevelLibraryHint": "માર્ગની બહારનું બધું, તમે ઇચ્છો ત્યારે જોવા અને શોધવા માટે ખુલ્લું",
-  "learnLevelUnit": "એકમ {unit} · {from}–{to}"
+  "learnLevelUnit": "એકમ {unit} · {from}–{to}",
+  "exportLearnedCards": "શીખેલા કાર્ડ",
+  "exportLearnedSummary": "{total} કાર્ડમાંથી {learned} શીખ્યા",
+  "exportWorkbookAnswers": "જવાબો"
 }

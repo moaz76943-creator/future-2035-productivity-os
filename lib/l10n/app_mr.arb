@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "अचूकता, अर्थातील बारीक फरक आणि मनात भाषांतर न करता वाचायचे लांब पाठ",
   "learnLevelAdvancedHint": "आम्ही लिहिलेले सर्वात अचूक साहित्य: वाक्प्रचार, शब्दयोगी अव्यये, बारीक चुका आणि विस्तृत शब्दसंग्रह",
   "learnLevelLibraryHint": "मार्गाबाहेरचे सर्व काही, तुम्हाला हवे तेव्हा पाहण्यासाठी आणि शोधण्यासाठी खुले",
-  "learnLevelUnit": "घटक {unit} · {from}–{to}"
+  "learnLevelUnit": "घटक {unit} · {from}–{to}",
+  "exportLearnedCards": "शिकलेले कार्ड",
+  "exportLearnedSummary": "{total} कार्डांपैकी {learned} शिकले",
+  "exportWorkbookAnswers": "उत्तरे"
 }

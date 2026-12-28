@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "ನಿಖರತೆ, ಅರ್ಥದ ಸೂಕ್ಷ್ಮ ವ್ಯತ್ಯಾಸಗಳು ಮತ್ತು ಮನಸ್ಸಿನಲ್ಲಿ ಅನುವಾದಿಸದೆ ಓದುವ ಉದ್ದವಾದ ಪಠ್ಯಗಳು",
   "learnLevelAdvancedHint": "ನಾವು ಬರೆದ ಅತ್ಯಂತ ನಿಖರವಾದ ಸಾಮಗ್ರಿ: ನುಡಿಗಟ್ಟುಗಳು, ಉಪಸರ್ಗಗಳು, ಸೂಕ್ಷ್ಮ ತಪ್ಪುಗಳು ಮತ್ತು ವಿಶಾಲ ಶಬ್ದಕೋಶ",
   "learnLevelLibraryHint": "ದಾರಿಯ ಹೊರಗಿನ ಎಲ್ಲವೂ, ನಿಮಗೆ ಬೇಕಾದಾಗ ನೋಡಲು ಮತ್ತು ಹುಡುಕಲು ತೆರೆದಿದೆ",
-  "learnLevelUnit": "ಘಟಕ {unit} · {from}–{to}"
+  "learnLevelUnit": "ಘಟಕ {unit} · {from}–{to}",
+  "exportLearnedCards": "ಕಲಿತ ಕಾರ್ಡ್‌ಗಳು",
+  "exportLearnedSummary": "{total} ಕಾರ್ಡ್‌ಗಳಲ್ಲಿ {learned} ಕಲಿಯಲಾಗಿದೆ",
+  "exportWorkbookAnswers": "ಉತ್ತರಗಳು"
 }

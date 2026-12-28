@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "নির্ভুলতা, অর্থের সূক্ষ্ম পার্থক্য আর মনে মনে অনুবাদ ছাড়া লম্বা লেখা",
   "learnLevelAdvancedHint": "আমাদের লেখা সবচেয়ে নির্ভুল উপকরণ: বাগধারা, অব্যয়, সূক্ষ্ম ভুল আর বিস্তৃত শব্দভাণ্ডার",
   "learnLevelLibraryHint": "পথের বাইরের সবকিছু, যখন খুশি ঘেঁটে দেখা ও খোঁজার জন্য খোলা",
-  "learnLevelUnit": "ইউনিট {unit} · {from}–{to}"
+  "learnLevelUnit": "ইউনিট {unit} · {from}–{to}",
+  "exportLearnedCards": "শেখা কার্ড",
+  "exportLearnedSummary": "{total}টি কার্ডের মধ্যে {learned}টি শেখা হয়েছে",
+  "exportWorkbookAnswers": "উত্তর"
 }

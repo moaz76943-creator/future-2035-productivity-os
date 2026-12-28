@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Точность, оттенки значения и более длинные тексты без перевода в уме",
   "learnLevelAdvancedHint": "Самый точный материал, который мы написали: идиомы, предлоги, тонкие ошибки и широкий словарь",
   "learnLevelLibraryHint": "Всё за пределами пути, открыто для просмотра и поиска в любое время",
-  "learnLevelUnit": "Раздел {unit} · {from}–{to}"
+  "learnLevelUnit": "Раздел {unit} · {from}–{to}",
+  "exportLearnedCards": "Выученные карточки",
+  "exportLearnedSummary": "Выучено {learned} из {total} карточек",
+  "exportWorkbookAnswers": "Ответы"
 }

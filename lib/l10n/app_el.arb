@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Ακρίβεια, αποχρώσεις νοήματος και μεγαλύτερα κείμενα χωρίς νοερή μετάφραση",
   "learnLevelAdvancedHint": "Το ακριβέστερο υλικό που γράψαμε: ιδιωματισμοί, προθέσεις, λεπτά λάθη και πλούσιο λεξιλόγιο",
   "learnLevelLibraryHint": "Όλα όσα είναι πέρα από τη διαδρομή, ανοιχτά για περιήγηση και αναζήτηση όποτε θέλετε",
-  "learnLevelUnit": "Ενότητα {unit} · {from}–{to}"
+  "learnLevelUnit": "Ενότητα {unit} · {from}–{to}",
+  "exportLearnedCards": "Μαθημένες κάρτες",
+  "exportLearnedSummary": "Μαθημένες {learned} από {total} κάρτες",
+  "exportWorkbookAnswers": "Απαντήσεις"
 }

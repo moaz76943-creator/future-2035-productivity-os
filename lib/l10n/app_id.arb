@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Ketepatan, nuansa makna, dan teks yang lebih panjang tanpa menerjemahkan dalam pikiran",
   "learnLevelAdvancedHint": "Materi paling tepat yang kami tulis: idiom, kata depan, kesalahan halus, dan kosakata yang luas",
   "learnLevelLibraryHint": "Semua yang berada di luar jalur, terbuka untuk dijelajahi dan dicari kapan pun Anda mau",
-  "learnLevelUnit": "Unit {unit} · {from}–{to}"
+  "learnLevelUnit": "Unit {unit} · {from}–{to}",
+  "exportLearnedCards": "Kartu yang dipelajari",
+  "exportLearnedSummary": "{learned} dari {total} kartu telah dipelajari",
+  "exportWorkbookAnswers": "Jawaban"
 }

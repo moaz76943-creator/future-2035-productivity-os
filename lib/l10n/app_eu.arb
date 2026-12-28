@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Zehaztasuna, esanahi ñabardurak eta testu luzeagoak buruan itzuli gabe",
   "learnLevelAdvancedHint": "Idatzi dugun materialik zehatzena: esamoldeak, preposizioak, akats finak eta hiztegi zabala",
   "learnLevelLibraryHint": "Bidetik kanpo geratzen den guztia, nahi duzunean arakatzeko eta bilatzeko irekita",
-  "learnLevelUnit": "Unitatea {unit} · {from}–{to}"
+  "learnLevelUnit": "Unitatea {unit} · {from}–{to}",
+  "exportLearnedCards": "Ikasitako txartelak",
+  "exportLearnedSummary": "{total} txarteletatik {learned} ikasita",
+  "exportWorkbookAnswers": "Erantzunak"
 }

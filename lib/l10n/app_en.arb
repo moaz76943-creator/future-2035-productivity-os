@@ -8115,5 +8115,25 @@
         "type": "int"
       }
     }
+  },
+  "exportLearnedCards": "Learned cards",
+  "@exportLearnedCards": {
+    "description": "Export group holding only the cards the learner has studied"
+  },
+  "exportLearnedSummary": "{learned} of {total} cards learned",
+  "@exportLearnedSummary": {
+    "description": "First line of the learned-cards workbook",
+    "placeholders": {
+      "learned": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "exportWorkbookAnswers": "Answers",
+  "@exportWorkbookAnswers": {
+    "description": "Answer key heading in the printable learned-cards workbook"
   }
 }

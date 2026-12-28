@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Sự chính xác, sắc thái ý nghĩa và những bài dài hơn mà không cần dịch trong đầu",
   "learnLevelAdvancedHint": "Nội dung chính xác nhất chúng tôi đã viết: thành ngữ, giới từ, lỗi tinh vi và vốn từ rộng",
   "learnLevelLibraryHint": "Mọi thứ nằm ngoài lộ trình, mở để xem và tìm kiếm bất cứ khi nào bạn muốn",
-  "learnLevelUnit": "Bài {unit} · {from}–{to}"
+  "learnLevelUnit": "Bài {unit} · {from}–{to}",
+  "exportLearnedCards": "Thẻ đã học",
+  "exportLearnedSummary": "Đã học {learned} trong số {total} thẻ",
+  "exportWorkbookAnswers": "Đáp án"
 }

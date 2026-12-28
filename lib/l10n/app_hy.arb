@@ -1686,5 +1686,8 @@
   "learnLevelMasteryHint": "Ճշգրտություն, իմաստի երանգներ և ավելի երկար տեքստեր՝ առանց մտքում թարգմանելու",
   "learnLevelAdvancedHint": "Մեր գրած ամենաճշգրիտ նյութը՝ դարձվածքներ, նախդիրներ, նուրբ սխալներ և լայն բառապաշար",
   "learnLevelLibraryHint": "Ճանապարհից դուրս մնացած ամեն ինչը՝ բաց թերթելու և փնտրելու համար, երբ ցանկանաք",
-  "learnLevelUnit": "Բաժին {unit} · {from}–{to}"
+  "learnLevelUnit": "Բաժին {unit} · {from}–{to}",
+  "exportLearnedCards": "Սովորած քարտեր",
+  "exportLearnedSummary": "{total} քարտից սովորվել է {learned}",
+  "exportWorkbookAnswers": "Պատասխաններ"
 }
