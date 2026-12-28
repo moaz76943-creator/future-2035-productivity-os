@@ -15,16 +15,16 @@ abstract final class DeepFocusAssets {
   static const String appLeafMark = 'assets/images/ui/app_logo_mark.webp';
   static const String focusFullscreenBg = 'assets/images/ui/focus_fullscreen_bg.webp';
 
-  static const String quickTask = 'assets/images/home_cards/tasks.png';
-  static const String quickNote = 'assets/images/home_cards/notes.png';
-  static const String quickEvent = 'assets/images/home_cards/calendar.png';
-  static const String quickGoal = 'assets/images/home_cards/goals.png';
-  static const String homeHeaderMountains = 'assets/images/home_header/header_mountains.png';
-  static const String bannerCalendar = 'assets/images/home_banners/calendar.png';
-  static const String bannerGoals = 'assets/images/home_banners/goals.png';
-  static const String bannerNotes = 'assets/images/home_banners/notes.png';
-  static const String bannerHabits = 'assets/images/home_banners/habits.png';
-  static const String bannerSounds = 'assets/images/home_banners/sounds.png';
+  static const String quickTask = 'assets/images/home_cards/tasks.webp';
+  static const String quickNote = 'assets/images/home_cards/notes.webp';
+  static const String quickEvent = 'assets/images/home_cards/calendar.webp';
+  static const String quickGoal = 'assets/images/home_cards/goals.webp';
+  static const String homeHeaderMountains = 'assets/images/home_header/header_mountains.webp';
+  static const String bannerCalendar = 'assets/images/home_banners/calendar.webp';
+  static const String bannerGoals = 'assets/images/home_banners/goals.webp';
+  static const String bannerNotes = 'assets/images/home_banners/notes.webp';
+  static const String bannerHabits = 'assets/images/home_banners/habits.webp';
+  static const String bannerSounds = 'assets/images/home_banners/sounds.webp';
   static const String quickFocus = 'assets/images/actions/action_focus.webp';
   static const String startMyDay = 'assets/images/actions/action_start_day.webp';
 
