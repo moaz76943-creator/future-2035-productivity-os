@@ -54,6 +54,13 @@ class FutureOsApp extends ConsumerWidget {
     final words = ref.watch(customWordsProvider).value ?? const <String, Map<String, String>>{};
     // Language names in the app language for flashcard deck languages.
     ref.watch(languageNamesProvider(locale.toLanguageTag()));
+
+    final brightness = switch (settings.theme) {
+      ThemePreference.light => Brightness.light,
+      ThemePreference.dark => Brightness.dark,
+      ThemePreference.system => MediaQuery.platformBrightnessOf(context),
+    };
+
     return MaterialApp.router(
       debugShowCheckedModeBanner: false,
       onGenerateTitle: (context) => AppLocalizations.of(context).appName,
@@ -62,17 +69,22 @@ class FutureOsApp extends ConsumerWidget {
       supportedLocales: AppLocales.locales,
       localizationsDelegates: AppLocales.delegatesWith(words),
       theme: AppTheme.build(
-        // Older installs retain their saved choice. Both palettes stay light.
         brightness: Brightness.light,
-        soft: switch (settings.theme) {
-          ThemePreference.light => false,
-          ThemePreference.system => MediaQuery.platformBrightnessOf(context) != Brightness.light,
-          ThemePreference.dark => true,
-        },
+        soft: false,
         locale: locale,
         accent: AppAccents.of(settings.accent),
       ),
-      themeMode: ThemeMode.light,
+      darkTheme: AppTheme.build(
+        brightness: Brightness.dark,
+        soft: true, // Temporary: soft mint as dark until full dark tokens land
+        locale: locale,
+        accent: AppAccents.of(settings.accent),
+      ),
+      themeMode: switch (settings.theme) {
+        ThemePreference.light => ThemeMode.light,
+        ThemePreference.dark => ThemeMode.dark,
+        ThemePreference.system => ThemeMode.system,
+      },
       builder: (context, child) {
         final mq = MediaQuery.of(context);
         return MediaQuery(
