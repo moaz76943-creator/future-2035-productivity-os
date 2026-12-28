@@ -1692,12 +1692,12 @@
   "analyticsLearningEmpty": "ایس ویلے وچ اجے کجھ نہیں گنیا گیا۔ اک سیشن پورا کرو یا کجھ کارڈاں دے جواب دیو، کاؤنٹر ایتھے دسّن گے۔",
   "statSessionCompletion": "پورے ہوئے سیشن",
   "statAgainReviews": "”فیر“ جواب",
-  "analyticsAgainDetail": "{total, plural, =1{1 جائزے وچوں {again}} other{{total} جائزاں وچوں {again}}}",
+  "analyticsAgainDetail": "{total, plural, one{{total} جائزے وچوں {again}} other{{total} جائزاں وچوں {again}}}",
   "statOpenedUnfinished": "کھولیا، ادھورا",
   "analyticsTreatmentLabel": "ودھ مشق توں بعد وی تِلک جاندا اے",
-  "analyticsTreatmentDetail": "{finished, plural, =1{1 پورے وچوں {failed} · {unfinished} ادھورے} other{{finished} پوریاں وچوں {failed} · {unfinished} ادھورے}}",
+  "analyticsTreatmentDetail": "{finished, plural, one{{finished} پورے وچوں {failed} · {unfinished} ادھورے} other{{finished} پوریاں وچوں {failed} · {unfinished} ادھورے}}",
   "analyticsStuckTitle": "جواب سب توں ودھ کتھے تِلکدے نیں",
   "analyticsStuckEmpty": "ایس ویلے وچ اجے جانچے ہوئے جواب نہیں نیں۔",
-  "analyticsStuckDetail": "{attempts, plural, =1{1 جواب وچوں {again} ”فیر“ سی} other{{attempts} جواباں وچوں {again} ”فیر“ سن}}",
-  "analyticsStuckMore": "{count, plural, =1{1 ہور حصہ} other{{count} ہور حصے}}"
+  "analyticsStuckDetail": "{attempts, plural, one{{attempts} جواب وچوں {again} ”فیر“ سی} other{{attempts} جواباں وچوں {again} ”فیر“ سن}}",
+  "analyticsStuckMore": "{count, plural, one{{count} ہور حصہ} other{{count} ہور حصے}}"
 }

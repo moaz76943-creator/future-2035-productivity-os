@@ -1692,12 +1692,12 @@
   "analyticsLearningEmpty": "در این بازه هنوز چیزی شمرده نشده است. یک جلسه را تمام کنید یا به چند کارت پاسخ دهید تا شمارنده‌ها اینجا دیده شوند.",
   "statSessionCompletion": "جلسه‌های تمام‌شده",
   "statAgainReviews": "پاسخ‌های «دوباره»",
-  "analyticsAgainDetail": "{total, plural, =1{{again} از 1 مرور} other{{again} از {total} مرور}}",
+  "analyticsAgainDetail": "{total, plural, one{{again} از {total} مرور} other{{again} از {total} مرور}}",
   "statOpenedUnfinished": "بازشده، تمام‌نشده",
   "analyticsTreatmentLabel": "پس از تمرین اضافه هم هنوز از دست می‌رود",
-  "analyticsTreatmentDetail": "{finished, plural, =1{{failed} از 1 تمام‌شده · {unfinished} تمام‌نشده} other{{failed} از {finished} تمام‌شده · {unfinished} تمام‌نشده}}",
+  "analyticsTreatmentDetail": "{finished, plural, one{{failed} از {finished} تمام‌شده · {unfinished} تمام‌نشده} other{{failed} از {finished} تمام‌شده · {unfinished} تمام‌نشده}}",
   "analyticsStuckTitle": "پاسخ‌ها بیشتر کجا از دست می‌روند",
   "analyticsStuckEmpty": "در این بازه هنوز پاسخ نمره‌داری نیست.",
-  "analyticsStuckDetail": "{attempts, plural, =1{{again} از 1 پاسخ «دوباره» بود} other{{again} از {attempts} پاسخ «دوباره» بود}}",
-  "analyticsStuckMore": "{count, plural, =1{1 بخش دیگر} other{{count} بخش دیگر}}"
+  "analyticsStuckDetail": "{attempts, plural, one{{again} از {attempts} پاسخ «دوباره» بود} other{{again} از {attempts} پاسخ «دوباره» بود}}",
+  "analyticsStuckMore": "{count, plural, one{{count} بخش دیگر} other{{count} بخش دیگر}}"
 }

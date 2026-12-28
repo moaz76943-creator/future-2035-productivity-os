@@ -1692,12 +1692,12 @@
   "analyticsLearningEmpty": "এই সময়ে এখনো কিছু গণনা হয়নি। একটি সেশন শেষ করুন বা কয়েকটি কার্ডের উত্তর দিন, কাউন্টারগুলো এখানে দেখা যাবে।",
   "statSessionCompletion": "সম্পন্ন সেশন",
   "statAgainReviews": "“আবার” উত্তর",
-  "analyticsAgainDetail": "{total, plural, =1{1টি পর্যালোচনার মধ্যে {again}টি} other{{total}টি পর্যালোচনার মধ্যে {again}টি}}",
+  "analyticsAgainDetail": "{total, plural, one{{total}টি পর্যালোচনার মধ্যে {again}টি} other{{total}টি পর্যালোচনার মধ্যে {again}টি}}",
   "statOpenedUnfinished": "খোলা, অসম্পন্ন",
   "analyticsTreatmentLabel": "অতিরিক্ত অনুশীলনের পরও পিছলে যাচ্ছে",
-  "analyticsTreatmentDetail": "{finished, plural, =1{1টি সম্পন্নের মধ্যে {failed}টি · {unfinished}টি অসম্পন্ন} other{{finished}টি সম্পন্নের মধ্যে {failed}টি · {unfinished}টি অসম্পন্ন}}",
+  "analyticsTreatmentDetail": "{finished, plural, one{{finished}টি সম্পন্নের মধ্যে {failed}টি · {unfinished}টি অসম্পন্ন} other{{finished}টি সম্পন্নের মধ্যে {failed}টি · {unfinished}টি অসম্পন্ন}}",
   "analyticsStuckTitle": "উত্তর সবচেয়ে বেশি কোথায় পিছলে যায়",
   "analyticsStuckEmpty": "এই সময়ে এখনো মূল্যায়িত উত্তর নেই।",
-  "analyticsStuckDetail": "{attempts, plural, =1{1টি উত্তরের মধ্যে {again}টি ছিল “আবার”} other{{attempts}টি উত্তরের মধ্যে {again}টি ছিল “আবার”}}",
-  "analyticsStuckMore": "{count, plural, =1{আরও 1টি বিভাগ} other{আরও {count}টি বিভাগ}}"
+  "analyticsStuckDetail": "{attempts, plural, one{{attempts}টি উত্তরের মধ্যে {again}টি ছিল “আবার”} other{{attempts}টি উত্তরের মধ্যে {again}টি ছিল “আবার”}}",
+  "analyticsStuckMore": "{count, plural, one{আরও {count}টি বিভাগ} other{আরও {count}টি বিভাগ}}"
 }

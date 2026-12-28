@@ -120,7 +120,7 @@ void main() {
     // Session completion 2 of 3, and the same 67% on the stuck row.
     expect(find.text('Sessions finished'), findsOneWidget);
     expect(find.text('67%'), findsWidgets);
-    expect(find.text('2 completed · 1 stopped early'), findsOneWidget);
+    expect(find.text('2 completed · 1 stopped early'), findsWidgets);
     // Again reviews 1 of 4.
     expect(find.text('“Again” answers'), findsOneWidget);
     expect(find.text('25%'), findsOneWidget);

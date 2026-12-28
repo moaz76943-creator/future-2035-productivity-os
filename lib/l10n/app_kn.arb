@@ -1692,12 +1692,12 @@
   "analyticsLearningEmpty": "ಈ ಅವಧಿಯಲ್ಲಿ ಇನ್ನೂ ಏನೂ ಎಣಿಕೆಯಾಗಿಲ್ಲ. ಒಂದು ಸೆಷನ್ ಮುಗಿಸಿ ಅಥವಾ ಕೆಲವು ಕಾರ್ಡ್‌ಗಳಿಗೆ ಉತ್ತರಿಸಿ, ಕೌಂಟರ್‌ಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.",
   "statSessionCompletion": "ಮುಗಿದ ಸೆಷನ್‌ಗಳು",
   "statAgainReviews": "“ಮತ್ತೆ” ಉತ್ತರಗಳು",
-  "analyticsAgainDetail": "{total, plural, =1{1 ಪರಿಶೀಲನೆಯಲ್ಲಿ {again}} other{{total} ಪರಿಶೀಲನೆಗಳಲ್ಲಿ {again}}}",
+  "analyticsAgainDetail": "{total, plural, one{{total} ಪರಿಶೀಲನೆಯಲ್ಲಿ {again}} other{{total} ಪರಿಶೀಲನೆಗಳಲ್ಲಿ {again}}}",
   "statOpenedUnfinished": "ತೆರೆದಿದೆ, ಮುಗಿದಿಲ್ಲ",
   "analyticsTreatmentLabel": "ಹೆಚ್ಚುವರಿ ಅಭ್ಯಾಸದ ನಂತರವೂ ಜಾರುತ್ತದೆ",
-  "analyticsTreatmentDetail": "{finished, plural, =1{1 ಮುಗಿದದ್ದರಲ್ಲಿ {failed} · {unfinished} ಮುಗಿದಿಲ್ಲ} other{{finished} ಮುಗಿದವುಗಳಲ್ಲಿ {failed} · {unfinished} ಮುಗಿದಿಲ್ಲ}}",
+  "analyticsTreatmentDetail": "{finished, plural, one{{finished} ಮುಗಿದದ್ದರಲ್ಲಿ {failed} · {unfinished} ಮುಗಿದಿಲ್ಲ} other{{finished} ಮುಗಿದವುಗಳಲ್ಲಿ {failed} · {unfinished} ಮುಗಿದಿಲ್ಲ}}",
   "analyticsStuckTitle": "ಉತ್ತರಗಳು ಎಲ್ಲಿ ಹೆಚ್ಚು ಜಾರುತ್ತವೆ",
   "analyticsStuckEmpty": "ಈ ಅವಧಿಯಲ್ಲಿ ಇನ್ನೂ ಮೌಲ್ಯಮಾಪನಗೊಂಡ ಉತ್ತರಗಳಿಲ್ಲ.",
-  "analyticsStuckDetail": "{attempts, plural, =1{1 ಉತ್ತರದಲ್ಲಿ {again} “ಮತ್ತೆ” ಆಗಿತ್ತು} other{{attempts} ಉತ್ತರಗಳಲ್ಲಿ {again} “ಮತ್ತೆ” ಆಗಿದ್ದವು}}",
-  "analyticsStuckMore": "{count, plural, =1{ಇನ್ನೂ 1 ವಿಭಾಗ} other{ಇನ್ನೂ {count} ವಿಭಾಗಗಳು}}"
+  "analyticsStuckDetail": "{attempts, plural, one{{attempts} ಉತ್ತರದಲ್ಲಿ {again} “ಮತ್ತೆ” ಆಗಿತ್ತು} other{{attempts} ಉತ್ತರಗಳಲ್ಲಿ {again} “ಮತ್ತೆ” ಆಗಿದ್ದವು}}",
+  "analyticsStuckMore": "{count, plural, one{ಇನ್ನೂ {count} ವಿಭಾಗ} other{ಇನ್ನೂ {count} ವಿಭಾಗಗಳು}}"
 }
