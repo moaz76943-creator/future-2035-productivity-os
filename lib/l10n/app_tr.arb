@@ -1616,5 +1616,8 @@
   "learnGoalDailyLife": "Günlük hayat",
   "learnPathReadyForLevel": "Bu seviyenin çoğunu iyi öğrendin. Hazır hissettiğinde {level} seviyesini dene.",
   "learnPathConsiderLevel": "Bu seviye şimdilik çok zor olabilir. {level} seviyesi daha kolay gelebilir.",
-  "packNotNativeReviewed": "Ana dili konuşuru bu içeriği henüz gözden geçirmedi."
+  "packNotNativeReviewed": "Ana dili konuşuru bu içeriği henüz gözden geçirmedi.",
+  "learnWhoSaidIt": "Bunu kim söyledi?",
+  "learnWhoSaidItHint": "Önce konuşmanın tamamını dinle, sonra bir cümleyi yeniden duyup onu kimin söylediğini seç.",
+  "learnPlayLine": "Cümleyi oynat"
 }

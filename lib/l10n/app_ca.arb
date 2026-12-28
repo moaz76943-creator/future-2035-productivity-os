@@ -1616,5 +1616,8 @@
   "learnGoalDailyLife": "Vida quotidiana",
   "learnPathReadyForLevel": "Has dominat bé la major part d'aquest nivell. Prova el nivell {level} quan et sentis a punt.",
   "learnPathConsiderLevel": "Aquest nivell pot ser massa difícil ara mateix. El nivell {level} et pot resultar més fàcil.",
-  "packNotNativeReviewed": "Encara cap parlant natiu ha revisat aquest contingut."
+  "packNotNativeReviewed": "Encara cap parlant natiu ha revisat aquest contingut.",
+  "learnWhoSaidIt": "Qui ha dit això?",
+  "learnWhoSaidItHint": "Escolta tot el diàleg, després torna a sentir una frase i tria qui l'ha dita.",
+  "learnPlayLine": "Reprodueix la frase"
 }
