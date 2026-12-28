@@ -104,6 +104,10 @@ bool bannerSuppressedForLocation(String? location) {
 class _GlobalBannerState extends State<GlobalBanner> {
   bool _shown = false;
 
+  /// Latched once the strip is first visible: the ad subtree (a platform
+  /// view) is only mounted while visible, never while stepped aside.
+  bool _adMounted = false;
+
   bool get _enabled => widget.forceEnabled ?? Platform.isAndroid;
 
   @override
@@ -136,6 +140,7 @@ class _GlobalBannerState extends State<GlobalBanner> {
     // page again. The widget tree keeps one shape either way, so the
     // navigator is never rebuilt from scratch.
     final onScreen = _shown && !hidden;
+    if (!hidden) _adMounted = true;
     final content = MediaQuery(
       data: onScreen
           ? mq.copyWith(
@@ -148,17 +153,25 @@ class _GlobalBannerState extends State<GlobalBanner> {
     return Column(
       children: [
         Expanded(child: content),
-        // Stepped aside by collapsing to zero height with semantics and
-        // touches excluded, not by Offstage: an offstage platform view
-        // (the ad) crashes semantics geometry when it loads while hidden
-        // (emulator run 52079826532). The ad stays mounted and loaded.
+        // Stepped aside by collapsing to zero height, clipped, touches
+        // ignored and semantics marked hidden — never by Offstage and
+        // never by toggling ExcludeSemantics around the ad: a platform
+        // view whose semantics branch is blocked/excluded and later
+        // unblocked crashes semantics geometry (Null check in
+        // _updateSemanticsNodeGeometry; emulator runs 52079826532 with
+        // Offstage, then 52106951848, 52154116365 and 52303492678 with
+        // toggling ExcludeSemantics). The ad subtree is mounted only
+        // while visible (see _adMounted) and the loaded ad is inserted
+        // only while visible (see BottomBannerAdWidget.visible); once
+        // mounted it stays mounted and loaded, so returning to a normal
+        // page shows it at once with no reload and no flicker.
         SizedBox(
           height: hidden ? 0 : null,
           child: ClipRect(
             child: IgnorePointer(
               ignoring: hidden,
-              child: ExcludeSemantics(
-                excluding: hidden,
+              child: Semantics(
+                hidden: hidden,
                 child: ColoredBox(
                   color: _shown ? DeepFocusVisuals.canvasLight : Colors.transparent,
                   child: Padding(
@@ -168,7 +181,10 @@ class _GlobalBannerState extends State<GlobalBanner> {
                       onShownChanged: (shown) {
                         if (mounted && shown != _shown) setState(() => _shown = shown);
                       },
-                      child: widget.ad ?? const BottomBannerAdWidget(useProductionUnit: true),
+                      child: !_adMounted
+                          ? const SizedBox.shrink()
+                          : widget.ad ??
+                                BottomBannerAdWidget(useProductionUnit: true, visible: !hidden),
                     ),
                   ),
                 ),

@@ -93,7 +93,7 @@ void main() {
 
     test('the app-wide banner asks for the production unit (Release decides which is used)', () {
       final banner = File('lib/app/shell/global_banner.dart').readAsStringSync();
-      expect(banner, contains('BottomBannerAdWidget(useProductionUnit: true)'));
+      expect(banner, contains('BottomBannerAdWidget(useProductionUnit: true, visible: !hidden)'));
     });
 
     test('exactly one banner exists, and the app puts it under every page', () {

@@ -207,7 +207,12 @@ void main() {
     expect(tester.getSize(find.byKey(_pageKey)).height, 750);
   });
 
-  _test('a stepped-aside banner leaves semantics and touches', (tester) async {
+  _test('the ad mounts only while visible and stays mounted stepped aside', (tester) async {
+    // Regression contract for the emulator semantics crash: the ad (a
+    // platform view) must never be mounted, nor its semantics branch
+    // excluded/unexcluded, while the strip is stepped aside. It mounts
+    // on the first visible frame, then stays mounted, collapsed,
+    // touch-ignored and semantics-hidden while stepped aside.
     final handle = tester.ensureSemantics();
     final ad = Semantics(
       label: 'ad',
@@ -215,13 +220,29 @@ void main() {
     );
     await tester.pumpWidget(_app(ad: ad, location: '/focus'));
     await tester.pumpAndSettle();
+    expect(find.byKey(_adKey), findsNothing, reason: 'not mounted while stepped aside');
     expect(find.bySemanticsLabel('ad'), findsNothing);
     expect(tester.getSize(find.byKey(_pageKey)).height, 800);
 
     await tester.pumpWidget(_app(ad: ad, location: '/'));
     await tester.pumpAndSettle();
+    expect(find.byKey(_adKey), findsOneWidget);
     expect(find.bySemanticsLabel('ad'), findsOneWidget);
+    expect(
+      tester.getSemantics(find.bySemanticsLabel('ad')).flagsCollection.isHidden,
+      isFalse,
+    );
     expect(tester.getSize(find.byKey(_pageKey)).height, 750);
+
+    await tester.pumpWidget(_app(ad: ad, location: '/focus'));
+    await tester.pumpAndSettle();
+    expect(find.byKey(_adKey), findsOneWidget, reason: 'stays mounted, no reload');
+    expect(
+      tester.getSemantics(find.bySemanticsLabel('ad')).flagsCollection.isHidden,
+      isTrue,
+      reason: 'semantics hidden, not excluded, while stepped aside',
+    );
+    expect(tester.getSize(find.byKey(_pageKey)).height, 800);
     handle.dispose();
   });
 
