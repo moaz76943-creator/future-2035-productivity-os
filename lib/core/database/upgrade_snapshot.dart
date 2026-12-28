@@ -59,6 +59,22 @@ class UpgradeSnapshot {
         return null;
       }
       await part.rename(copy.path);
+      // The checkpoint above is best effort: a reader holding the log
+      // open leaves committed rows only in `-wal`, and a copy of the main
+      // file alone would restore a database missing them. Carry the log
+      // beside the copy whenever it still holds anything; replaying it
+      // over a main file that already folded those frames is harmless.
+      final wal = File('${dbFile.path}-wal');
+      if (wal.existsSync() && wal.lengthSync() > 0) {
+        final walPart = File('${copy.path}-wal.part');
+        await wal.copy(walPart.path);
+        if (walPart.lengthSync() != wal.lengthSync()) {
+          await walPart.delete();
+          await copy.delete();
+          return null;
+        }
+        await walPart.rename('${copy.path}-wal');
+      }
       return UpgradeSnapshot._(dbFile, copy, folder);
     } on Object {
       return null;
@@ -68,14 +84,22 @@ class UpgradeSnapshot {
   /// The upgrade worked: keep this copy, drop all but the newest [keepCount].
   Future<void> commit() async {
     try {
+      // Newest by modification time, never by name: 'db-v9-to-...' sorts
+      // after 'db-v13-to-...' as text, so name order kept the oldest copy
+      // and pruned a newer one.
       final copies = _folder
           .listSync()
           .whereType<File>()
           .where((f) => f.path.endsWith('.bak'))
           .toList()
-        ..sort((a, b) => b.path.compareTo(a.path));
+        ..sort((a, b) {
+          final byTime = b.lastModifiedSync().compareTo(a.lastModifiedSync());
+          return byTime != 0 ? byTime : b.path.compareTo(a.path);
+        });
       for (final old in copies.skip(keepCount)) {
         await old.delete();
+        final wal = File('${old.path}-wal');
+        if (wal.existsSync()) await wal.delete();
       }
     } on Object {
       // Housekeeping only.
@@ -92,5 +116,13 @@ class UpgradeSnapshot {
     final part = File('${_db.path}.restoring');
     await _copy.copy(part.path);
     await part.rename(_db.path);
+    // Put the log back with the file it belongs to (see prepare). The
+    // shared-memory file is never restored; SQLite rebuilds it.
+    final walCopy = File('${_copy.path}-wal');
+    if (walCopy.existsSync()) {
+      final walPart = File('${_db.path}-wal.restoring');
+      await walCopy.copy(walPart.path);
+      await walPart.rename('${_db.path}-wal');
+    }
   }
 }
