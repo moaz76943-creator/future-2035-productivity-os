@@ -165,7 +165,14 @@ void main() {
       ),
     );
     await settle(tester);
-    expect(find.text('old.png'), findsNothing);
+    // The undo snack itself carries the file name, so scope to the chip.
+    expect(
+      find.descendant(
+        of: find.byKey(const Key('media_front_image')),
+        matching: find.text('old.png'),
+      ),
+      findsNothing,
+    );
     expect(find.text(l10n.actionUndo), findsOneWidget);
     await tester.tap(find.text(l10n.actionUndo));
     await settle(tester);
